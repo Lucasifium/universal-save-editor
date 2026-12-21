@@ -341,9 +341,9 @@ fn counts_under(cx: &GameCtx, base: &str, cap: i64, keep: impl Fn(&str) -> bool)
 
 // ------------------------------------------------------------------ Elden Ring
 
-/// The base game's crafting materials (cookbook ingredients). Elden Ring lets a slot hold 999
+/// The crafting materials (cookbook ingredients). Elden Ring lets a slot hold 999
 /// of each, in the pouch and in the chest.
-const ELDEN_RING: [&str; 67] = [
+const ELDEN_RING: [&str; 107] = [
     "Sliver of Meat", "Beast Liver", "Lump of Flesh", "Beast Blood", "Old Fang", "Budding Horn", "Flight Pinion",
     "Four-Toed Fowl Foot", "Turtle Neck Meat", "Human Bone Shard", "Great Dragonfly Head", "Slumbering Egg", "Crab Eggs",
     "Land Octopus Ovary", "Miranda Powder", "Strip of White Flesh", "Thin Beast Bones", "Hefty Beast Bone", "String",
@@ -356,6 +356,15 @@ const ELDEN_RING: [&str; 67] = [
     "Glintstone Firefly", "Golden Centipede", "Silver Tear Husk", "Gold-Tinged Excrement", "Blood-Tainted Excrement",
     "Cave Moss", "Budding Cave Moss", "Crystal Cave Moss", "Yellow Ember", "Volcanic Stone", "Formic Rock",
     "Gravel Stone",
+    // Shadow of the Erdtree.
+    "Beast Horn", "Spirit Calculus", "Pearlescent Scale", "Scorpion Liver", "Fly Mold", "Rada Fruit",
+    "Redflesh Mushroom", "Whiteflesh Mushroom", "Knot Resin", "Dewgem", "Black Pyrefly", "Glintslab Firefly",
+    "Yellow Fulgurbloom", "Shadow Sunflower", "Toxic Mossling", "Scarlet Bud", "Sanguine Amaryllis",
+    "Frozen Maggot", "Deep-Purple Lily", "Nectarblood Burgeon", "Winter-Lantern Fly", "Swollen Grape",
+    "Grave Keeper's Brainpan", "Horn-Strewn Excrement", "Gas Stone", "Ghostflame Bloom", "Grave Cricket",
+    "Dragon's Calorbloom", "Finger Mimic", "Empyrean-Blood Burgeon", "Congealed Putrescence", "Roundrock",
+    "Spiritgrave Stone", "Rauh Burrow", "Ember of Messmer", "Blessed Bone Shard", "Red Fulgurbloom", "Nailstone",
+    "Sharp Gravel Stone", "Furnace Visage",
 ];
 
 fn elden_ring(cx: &GameCtx) -> Vec<Stack> {
@@ -781,6 +790,13 @@ mod tests {
 
     fn edits(cx: &GameCtx) -> HashMap<String, Value> {
         cx.edits.iter().cloned().collect()
+    }
+
+    #[test]
+    fn elden_ring_materials_hold_999() {
+        for m in super::ELDEN_RING {
+            assert_eq!(crate::fmt::er_inv::most_carried(m), Some(999), "{m}");
+        }
     }
 
     #[test]

@@ -747,6 +747,137 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# src/game_ui/simple/specs/part_02.rs
+
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.
+= %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher içindeki bir .sav (ilk oyun). Yükleme ekranındaki newbucks da sizinkiyle değişir. En yüksek değerinizin üstündeki enerjiyi oyun düşürür. Bir yuvanın eşyasını adıyla seçin, sonra sayısını girin. Bir yuvayı boşaltmak için "Empty slot" seçin. Tankınızdan büyük sayıları oyun düşürebilir. Plort pazarında 0 tam fiyat öder.
+
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\MonomiPark\\SlimeRancher2; the one ending in _0 is the newest of its slot. The load screen's newbucks are changed with yours. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Extra tanks and the water tank can be added but not taken away.
+= %USERPROFILE%\AppData\LocalLow\MonomiPark\SlimeRancher2 içindeki bir .sav; _0 ile biten, yuvasının en yenisidir. Yükleme ekranındaki newbucks da sizinkiyle değişir. Bir yuvanın eşyasını adıyla seçin, sonra sayısını girin. Bir yuvayı boşaltmak için "Empty slot" seçin. Ek tanklar ve su tankı eklenebilir ama çıkarılamaz.
+
+Refinery
+= Rafineri
+
+Plort market
+= Plort pazarı
+
+Upgrade parts
+= Yükseltme parçaları
+
+Silos and feeders
+= Silolar ve yemlikler
+
+Corral upgrades
+= Ağıl yükseltmeleri
+
+Coop upgrades
+= Kümes yükseltmeleri
+
+Garden upgrades
+= Bahçe yükseltmeleri
+
+Silo upgrades
+= Silo yükseltmeleri
+
+Raises every plort and Slime Science resource in the refinery to 999, the most it holds of each.
+= Rafinerideki her plortu ve Slime Bilimi kaynağını, alabildiği en yüksek sayı olan 999'a çıkarır.
+
+Rainbow Coins
+= Gökkuşağı Paraları
+
+Sprinkles
+= Renkli Şekerler
+
+Heart Module
+= Kalp Modülü
+
+Regenerator
+= Yenileyici
+
+Power Injector
+= Güç Enjektörü
+
+Tank Booster
+= Tank Güçlendirici
+
+Extra Tank
+= Ek Tank
+
+Water Tank
+= Su Tankı
+
+Tank Guard
+= Tank Koruyucu
+
+Dash Boots
+= Koşu Botları
+
+Pulse Wave
+= Darbe Dalgası
+
+Resource Harvester
+= Kaynak Toplayıcı
+
+Golden Sureshot
+= Altın Keskin Atış
+
+Shadow Sureshot
+= Gölge Keskin Atış
+
+Drone Archive Key
+= Drone Arşivi Anahtarı
+
+High Walls
+= Yüksek Duvarlar
+
+Air Net
+= Hava Ağı
+
+Solar Shield
+= Güneş Kalkanı
+
+Music Box
+= Müzik Kutusu
+
+Vitamizer
+= Vitamin Verici
+
+Sprinkler
+= Fıskiye
+
+Scareslime
+= Slime Korkuluğu
+
+Storage 2
+= Depo 2
+
+Storage 3
+= Depo 3
+
+Storage 4
+= Depo 4
+
+Improved Storage Capacity
+= Artırılmış Depo Kapasitesi
+
+Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, the refinery, the plort market, and the items in the vacpack and ranch storage slots
+= Oyun ekranı: newbucks (yükleme ekranındaki kopya da değişir), sağlık, enerji, radyasyon ve slime anahtarları, vacpack yükseltmeleri, rafineri, plort pazarı ve vacpack ile çiftlik deposundaki eşyalar
+
+Game screen: newbucks and the other currencies, health and energy, the vacpack upgrades with their levels, upgrade parts, the refinery, the items in the vacpack and silos, and the upgrades of each corral, coop, garden and silo
+= Oyun ekranı: newbucks ve diğer para birimleri, sağlık ve enerji, seviyeleriyle vacpack yükseltmeleri, yükseltme parçaları, rafineri, vacpack ve silolardaki eşyalar ve her ağılın, kümesin, bahçenin ve silonun yükseltmeleri
+
+<date>_<slot>_<n>.sav (0 is the newest)
+= <date>_<slot>_<n>.sav (0 en yenisi)
+
+Sets how flooded the market is with each plort to 0. Prices drop again as you sell.
+= Pazarın her plorta doygunluğunu 0 yapar. Sattıkça fiyatlar yine düşer.
+
+Full price for all plorts
+= Tüm plortlar tam fiyat
+
+Every plort is at full price already.
+= Tüm plortlar zaten tam fiyatta.
+
 # src/game_ui/cult.rs
 
 Unknown ({0})
@@ -12337,9 +12468,6 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game an
 A .a7s save (Documents\\Anno 1800\\accounts\\<id>\\<profile>\\savegame). Coins are your company's money; the load screen's figure is changed with them. Other amounts of your company's storage are in the Tree, by GUID.
 = Bir .a7s kaydı (Documents\Anno 1800\accounts\<id>\<profile>\savegame). Jetonlar şirketinizin parasıdır; yükleme ekranındaki rakam bunlarla değişir. Şirketinizin deposundaki diğer miktarlar Ağaç'ta GUID'ye göre bulunur.
 
-A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game; Slime Rancher 2 isn't read yet). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Vacpack slots take a game item id (the list shows the name); a slot with no item or no count is emptied, and counts above your tank's size may be cut back by the game.
-= %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher içindeki bir .sav (ilk oyun; Slime Rancher 2 henüz okunmuyor). Yükleme ekranındaki newbuck değeri sizinkilerle değişir. Maksimumunuzun üzerindeki enerji oyun tarafından kısılır. Sırt çantası yuvaları oyunun eşya kimliğini alır (liste adı gösterir); eşyası veya miktarı olmayan yuva boşaltılır ve tank boyutunu aşan miktarları oyun kısaltabilir.
-
 A .savegame from Saved Games\\Tyranny (a zip; its MobileObjects.save is edited, the rest is kept). Money, camping supplies, and each character's experience, attributes, skill points and skills.
 = Saved Games\Tyranny içindeki bir .savegame (bir zip; MobileObjects.save dosyası düzenlenir, geri kalanı korunur). Para, kamp malzemeleri ve her karakterin deneyimi, özellikleri, yetenek puanları ve yetenekleri.
 
@@ -17634,6 +17762,9 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = Burada eklediğiniz bir şeyi çıkarmak için (boş) seçin. Kuşanılanlar veya hızlı slottakiler değiştirilemez ve bir silahın seviyesi sahip olabileceği sınırlar içinde kalır.
+
+Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
+= Bir eşyayı çıkarmak için (boş) seçin. Kuşanılanlar veya hızlı slottakiler yerinde kalır, anahtar eşyalar çıkarılamaz ve bir silahın seviyesi sahip olabileceği sınırlar içinde kalır.
 
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = Her Djinni'yi kimin tuttuğunu seçin: ayarlı, beklemede veya kimse. Oyun sınıfı ve Psynergy'yi, kendi menüsünde Djinn'i bir sonraki değiştirişinizde ayarlı Djinn'den hesaplar; bu yüzden yükledikten sonra Djinn menüsünü açın ve birini yeniden ayarlayın. Hikâyenin verdiği Djinn dünyada toplanmış olarak işaretlenmez: oyun onları yeniden sunabilir.
@@ -28165,9 +28296,6 @@ Game screen: munny, difficulty, magic levels, the ten party members' level, expe
 Game screen: name, gold, experience, play time, party members and the item, weapon and armor ids; the save's .NET BinaryFormatter data is opened and written back. Checked on public saves
 = Oyun ekranı: ad, altın, deneyim, oynama süresi, ekip üyeleri ile eşya, silah ve zırh kimlikleri; kaydın .NET BinaryFormatter verisi açılır ve geri yazılır. Herkese açık kayıtlarda denetlendi
 
-Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, and the items in the vacpack's slots and the ranch's storage slots, changed in place. Checked on public saves of version 1.4; Slime Rancher 2 isn't read yet
-= Oyun ekranı: newbucks (yükleme ekranındaki kopya onu izler), can, enerji, radyasyon ve balçık anahtarları, yerinde değiştirilir. Sürüm 1.4 genel kayıtlarla kontrol edildi; Slime Rancher 2 henüz okunmuyor (süpürge yükseltmeleri ile süpürgenin ve çiftlik deposunun yuvalarındaki eşyalar, yerinde değiştirilir)
-
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file
 = Oyun ekranı: külçeler, galibiyetler, ölümler ve oynanan oyunlar ile her ajan, eşya, özellik ve kat için kilidinin açık olup olmadığı ve maliyeti. Herkese açık bir kilit açma dosyasında denetlendi
 
@@ -38163,9 +38291,6 @@ Vacpack slots
 Ranch storage slots
 = Çiftlik depo yuvaları
 
-Item id
-= Eşya kimliği
-
 Skill cards
 = Beceri kartları
 
@@ -39353,8 +39478,8 @@ Storehouse
 Other gear
 = Diğer ekipman
 
-Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited.
-= Eşyalar, Anahtar eşyalar ve Depo eşyalarını (eşyalar, malzemeler, anahtarlar) listeler: bir eşyayı ya da miktarını (999'a kadar) değiştirin veya eklemek için sondaki boş yuvalardan birine bir eşya seçin. Silahlar, zırhlar, tılsımlar ve Savaş Külleri sayılır, düzenlenmez.
+Items, Key items and Storage list your goods; weapons, armor, talismans and Ashes of War have lists of their own. Change an item or its quantity, or pick an item for one of the empty slots at the end to add it. A quantity stops at the most the game lets you carry or store.
+= Eşyalar, Anahtar eşyalar ve Depo eşyalarını listeler; silahların, zırhların, tılsımların ve Savaş Küllerinin kendi listeleri vardır. Bir eşyayı ya da miktarını değiştirin veya eklemek için sondaki boş yuvalardan birine bir eşya seçin. Miktar, oyunun taşımanıza veya depolamanıza izin verdiği en yüksek sayıda durur.
 
 Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
 = Seviye niteliklerinizden, HP, FP ve dayanıklılık da oyun yüklenirken bunlardan hesaplanır. Yükleme ekranı, oyun içinde kaydedene kadar eski seviyeyi göstermeye devam eder. Kaydetmeden önce oyunu kapatın. Başka bir karakter yuvası seçmek için Araçlar › Bu arşivdeki başka bir dosyayı aç komutunu kullanın.
@@ -40514,6 +40639,175 @@ Learn
 
 Learn ability
 = Yetenek öğren
+
+# src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
+
+Flask of Crimson Tears charges
+= Kızıl Gözyaşı Şişesi dolumu
+
+Flask of Cerulean Tears charges
+= Gök Mavisi Gözyaşı Şişesi dolumu
+
+Flask upgrade level
+= Şişe geliştirme seviyesi
+
+Wondrous Physick, first tear
+= Mucizevi İksir, birinci gözyaşı
+
+Wondrous Physick, second tear
+= Mucizevi İksir, ikinci gözyaşı
+
+Great Rune
+= Büyük Rün
+
+Talisman Pouches
+= Tılsım Keseleri
+
+Flasks and Great Rune
+= Şişeler ve Büyük Rün
+
+The two flasks share up to 14 charges and go up to +12.
+= İki şişe en fazla 14 dolumu paylaşır ve +12'ye kadar çıkar.
+
+Crystal Tears and Great Runes are picked from the ones you carry. A Great Rune shows here once it's restored at its Divine Tower, and its effect starts when you use a Rune Arc in the game.
+= Kristal Gözyaşları ve Büyük Rünler taşıdıklarınız arasından seçilir. Bir Büyük Rün, İlahi Kulesi'nde gücü geri getirildiğinde burada görünür ve etkisi oyunda Rün Yayı kullandığınızda başlar.
+
+Each Talisman Pouch opens one more talisman slot, up to three.
+= Her Tılsım Kesesi bir tılsım yuvası daha açar, en fazla üç.
+
+Bell bearings
+= Çan bilyeleri
+
+Hand in every bell bearing
+= Tüm çan bilyelerini teslim et
+
+A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
+= İşaretli bir çan bilyesi, Yuvarlak Masa Kalesi'ndeki İkiz Bakirelere verilmiş sayılır, böylece onun mallarını satarlar. Hâlâ taşıdığınız bir bilye eşyalarınızda kalır.
+
+Ash of War
+= Savaş Külü
+
+# src/game_ui/crafting.rs (Elden Ring: Shadow of the Erdtree materials)
+
+Beast Horn
+= Beast Horn
+
+Black Pyrefly
+= Black Pyrefly
+
+Blessed Bone Shard
+= Blessed Bone Shard
+
+Congealed Putrescence
+= Congealed Putrescence
+
+Deep-Purple Lily
+= Deep-Purple Lily
+
+Dewgem
+= Dewgem
+
+Dragon's Calorbloom
+= Dragon's Calorbloom
+
+Ember of Messmer
+= Ember of Messmer
+
+Empyrean-Blood Burgeon
+= Empyrean-Blood Burgeon
+
+Finger Mimic
+= Finger Mimic
+
+Fly Mold
+= Fly Mold
+
+Frozen Maggot
+= Frozen Maggot
+
+Furnace Visage
+= Furnace Visage
+
+Gas Stone
+= Gas Stone
+
+Ghostflame Bloom
+= Ghostflame Bloom
+
+Glintslab Firefly
+= Glintslab Firefly
+
+Grave Cricket
+= Grave Cricket
+
+Grave Keeper's Brainpan
+= Grave Keeper's Brainpan
+
+Horn-Strewn Excrement
+= Horn-Strewn Excrement
+
+Knot Resin
+= Knot Resin
+
+Nailstone
+= Nailstone
+
+Nectarblood Burgeon
+= Nectarblood Burgeon
+
+Pearlescent Scale
+= Pearlescent Scale
+
+Rada Fruit
+= Rada Fruit
+
+Rauh Burrow
+= Rauh Burrow
+
+Red Fulgurbloom
+= Red Fulgurbloom
+
+Redflesh Mushroom
+= Redflesh Mushroom
+
+Roundrock
+= Roundrock
+
+Sanguine Amaryllis
+= Sanguine Amaryllis
+
+Scarlet Bud
+= Scarlet Bud
+
+Scorpion Liver
+= Scorpion Liver
+
+Shadow Sunflower
+= Shadow Sunflower
+
+Sharp Gravel Stone
+= Sharp Gravel Stone
+
+Spirit Calculus
+= Spirit Calculus
+
+Spiritgrave Stone
+= Spiritgrave Stone
+
+Swollen Grape
+= Swollen Grape
+
+Toxic Mossling
+= Toxic Mossling
+
+Whiteflesh Mushroom
+= Whiteflesh Mushroom
+
+Winter-Lantern Fly
+= Winter-Lantern Fly
+
+Yellow Fulgurbloom
+= Yellow Fulgurbloom
 
 Add an enchantment
 = Büyü ekle

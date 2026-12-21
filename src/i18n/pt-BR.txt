@@ -747,6 +747,137 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Procurar de novo nos discos
 
+# src/game_ui/simple/specs/part_02.rs
+
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.
+= Um .sav em %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher (o primeiro jogo). Os newbucks da tela de carregamento mudam com os seus. O jogo corta a energia acima do seu máximo. Escolha o item de um espaço pelo nome e depois defina a quantidade. Escolha "Empty slot" para esvaziar um. O jogo pode cortar quantidades maiores que o seu tanque. No mercado de plorts, 0 paga o preço cheio.
+
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\MonomiPark\\SlimeRancher2; the one ending in _0 is the newest of its slot. The load screen's newbucks are changed with yours. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Extra tanks and the water tank can be added but not taken away.
+= Um .sav em %USERPROFILE%\AppData\LocalLow\MonomiPark\SlimeRancher2; o que termina em _0 é o mais recente do seu slot. Os newbucks da tela de carregamento mudam com os seus. Escolha o item de um espaço pelo nome e depois defina a quantidade. Escolha "Empty slot" para esvaziar um. Tanques extras e o tanque de água podem ser adicionados, mas não removidos.
+
+Refinery
+= Refinaria
+
+Plort market
+= Mercado de plorts
+
+Upgrade parts
+= Peças de melhoria
+
+Silos and feeders
+= Silos e comedouros
+
+Corral upgrades
+= Melhorias dos currais
+
+Coop upgrades
+= Melhorias dos galinheiros
+
+Garden upgrades
+= Melhorias das hortas
+
+Silo upgrades
+= Melhorias dos silos
+
+Raises every plort and Slime Science resource in the refinery to 999, the most it holds of each.
+= Leva cada plort e recurso de Ciência Slime da refinaria a 999, o máximo que ela guarda de cada um.
+
+Rainbow Coins
+= Moedas arco-íris
+
+Sprinkles
+= Granulados
+
+Heart Module
+= Módulo de coração
+
+Regenerator
+= Regenerador
+
+Power Injector
+= Injetor de energia
+
+Tank Booster
+= Reforço de tanque
+
+Extra Tank
+= Tanque extra
+
+Water Tank
+= Tanque de água
+
+Tank Guard
+= Proteção de tanque
+
+Dash Boots
+= Botas de corrida
+
+Pulse Wave
+= Onda de pulso
+
+Resource Harvester
+= Coletor de recursos
+
+Golden Sureshot
+= Tiro certeiro dourado
+
+Shadow Sureshot
+= Tiro certeiro sombrio
+
+Drone Archive Key
+= Chave do arquivo de drones
+
+High Walls
+= Muros altos
+
+Air Net
+= Rede aérea
+
+Solar Shield
+= Escudo solar
+
+Music Box
+= Caixa de música
+
+Vitamizer
+= Vitaminador
+
+Sprinkler
+= Irrigador
+
+Scareslime
+= Espantaslime
+
+Storage 2
+= Armazém 2
+
+Storage 3
+= Armazém 3
+
+Storage 4
+= Armazém 4
+
+Improved Storage Capacity
+= Maior capacidade de armazenamento
+
+Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, the refinery, the plort market, and the items in the vacpack and ranch storage slots
+= Tela do jogo: newbucks (a cópia da tela de carregamento acompanha), vida, energia, radiação e chaves slime, as melhorias da mochila aspiradora, a refinaria, o mercado de plorts e os itens da mochila aspiradora e dos espaços de armazenamento do rancho
+
+Game screen: newbucks and the other currencies, health and energy, the vacpack upgrades with their levels, upgrade parts, the refinery, the items in the vacpack and silos, and the upgrades of each corral, coop, garden and silo
+= Tela do jogo: newbucks e as outras moedas, vida e energia, as melhorias da mochila aspiradora com seus níveis, peças de melhoria, a refinaria, os itens da mochila aspiradora e dos silos, e as melhorias de cada curral, galinheiro, horta e silo
+
+<date>_<slot>_<n>.sav (0 is the newest)
+= <date>_<slot>_<n>.sav (0 é o mais recente)
+
+Sets how flooded the market is with each plort to 0. Prices drop again as you sell.
+= Zera a saturação do mercado de cada plort. Os preços caem de novo quando você vende.
+
+Full price for all plorts
+= Preço cheio para todos os plorts
+
+Every plort is at full price already.
+= Todos os plorts já estão com o preço cheio.
+
 # src/game_ui/cult.rs
 
 Unknown ({0})
@@ -12363,9 +12494,6 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game an
 A .a7s save (Documents\\Anno 1800\\accounts\\<id>\\<profile>\\savegame). Coins are your company's money; the load screen's figure is changed with them. Other amounts of your company's storage are in the Tree, by GUID.
 = Um save .a7s (Documents\Anno 1800\accounts\<id>\<profile>\savegame). As moedas são o dinheiro da sua empresa; o valor da tela de carregamento muda com elas. Outras quantidades do estoque da sua empresa estão na Árvore, por GUID.
 
-A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game; Slime Rancher 2 isn't read yet). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Vacpack slots take a game item id (the list shows the name); a slot with no item or no count is emptied, and counts above your tank's size may be cut back by the game.
-= Um .sav em %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher (o primeiro jogo; Slime Rancher 2 ainda não é lido). Os newbucks da tela de carregamento mudam junto com os seus. A energia acima do seu máximo é reduzida pelo jogo. Os espaços da mochila aceitam um ID de item do jogo (a lista mostra o nome); um espaço sem item ou sem quantidade é esvaziado, e o jogo pode cortar quantidades acima do tamanho do tanque.
-
 A .savegame from Saved Games\\Tyranny (a zip; its MobileObjects.save is edited, the rest is kept). Money, camping supplies, and each character's experience, attributes, skill points and skills.
 = Um .savegame de Saved Games\Tyranny (um zip; seu MobileObjects.save é editado e o resto é mantido). Dinheiro, suprimentos de acampamento e, de cada personagem, experiência, atributos, pontos de habilidade e habilidades.
 
@@ -17613,6 +17741,9 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = Escolha (empty) para remover algo que você adicionou aqui. O que está equipado ou em um espaço rápido não pode ser trocado, e o nível de uma arma permanece dentro do que ela pode ter.
+
+Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
+= Escolha (empty) para remover um item. O que está equipado ou em um espaço rápido fica onde está, itens-chave não podem ser removidos e o nível de uma arma permanece dentro do que ela pode ter.
 
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = Escolha quem segura cada Djinni, ativo, em espera ou ninguém. O jogo calcula a classe e a Psynergy a partir dos Djinn ativos na próxima vez que você mudar de Djinn no menu deles, então abra o menu de Djinn e ative um de novo após carregar. Os Djinn dados pela história não são marcados como coletados no mundo: o jogo pode oferecê-los de novo.
@@ -28147,9 +28278,6 @@ Game screen: munny, difficulty, magic levels, the ten party members' level, expe
 Game screen: name, gold, experience, play time, party members and the item, weapon and armor ids; the save's .NET BinaryFormatter data is opened and written back. Checked on public saves
 = Tela do jogo: nome, ouro, experiência, tempo de jogo, membros do grupo e os ids de itens, armas e armaduras; os dados .NET BinaryFormatter do save são abertos e gravados de volta. Verificado em saves públicos
 
-Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, and the items in the vacpack's slots and the ranch's storage slots, changed in place. Checked on public saves of version 1.4; Slime Rancher 2 isn't read yet
-= Tela do jogo: newbucks (a cópia da tela de carregamento acompanha), saúde, energia, radiação e chaves de slime, alterados no próprio arquivo. Verificado em saves públicos da versão 1.4; o Slime Rancher 2 ainda não é lido (as melhorias da mochila aspiradora e os itens nos espaços dela e do armazenamento do rancho, alterados no lugar)
-
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file
 = Tela do jogo: nuggets, vitórias, mortes e partidas jogadas, e cada agente, item, traço e andar com a indicação de se está desbloqueado e seu custo. Verificado em um arquivo público de desbloqueios
 
@@ -38134,9 +38262,6 @@ Vacpack slots
 Ranch storage slots
 = Espaços de armazenamento do rancho
 
-Item id
-= ID do item
-
 Skill cards
 = Cartas de habilidade
 
@@ -39324,8 +39449,8 @@ Storehouse
 Other gear
 = Outro equipamento
 
-Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited.
-= Itens, Itens-chave e Armazenamento listam seus bens (itens, materiais, chaves): mude um item ou a quantidade dele (até 999), ou escolha um item para um dos espaços vazios no fim para adicioná-lo. Armas, armaduras, talismãs e Cinzas de Guerra são contados, não editados.
+Items, Key items and Storage list your goods; weapons, armor, talismans and Ashes of War have lists of their own. Change an item or its quantity, or pick an item for one of the empty slots at the end to add it. A quantity stops at the most the game lets you carry or store.
+= Itens, Itens-chave e Armazenamento listam seus bens; armas, armaduras, talismãs e Cinzas de Guerra têm listas próprias. Mude um item ou a quantidade dele, ou escolha um item para um dos espaços vazios no fim para adicioná-lo. A quantidade vai até o máximo que o jogo deixa carregar ou guardar.
 
 Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
 = O nível é calculado a partir dos seus atributos, e PV, PF e vigor a partir deles quando o jogo carrega. A tela de carregamento continua mostrando o nível antigo até você salvar no jogo. Feche o jogo antes de salvar. Use Ferramentas › Abrir outro arquivo deste pacote para escolher outro espaço de personagem.
@@ -40485,6 +40610,175 @@ Learn
 
 Learn ability
 = Aprender habilidade
+
+# src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
+
+Flask of Crimson Tears charges
+= Cargas do frasco de lágrimas carmesins
+
+Flask of Cerulean Tears charges
+= Cargas do frasco de lágrimas cerúleas
+
+Flask upgrade level
+= Nível dos frascos
+
+Wondrous Physick, first tear
+= Physick milagroso, primeira lágrima
+
+Wondrous Physick, second tear
+= Physick milagroso, segunda lágrima
+
+Great Rune
+= Grande Runa
+
+Talisman Pouches
+= Bolsas de talismã
+
+Flasks and Great Rune
+= Frascos e Grande Runa
+
+The two flasks share up to 14 charges and go up to +12.
+= Os dois frascos dividem até 14 cargas e vão até +12.
+
+Crystal Tears and Great Runes are picked from the ones you carry. A Great Rune shows here once it's restored at its Divine Tower, and its effect starts when you use a Rune Arc in the game.
+= As lágrimas de cristal e as Grandes Runas são escolhidas entre as que você carrega. Uma Grande Runa aparece aqui depois de restaurada na Torre Divina dela, e o efeito começa quando você usa um Arco Rúnico no jogo.
+
+Each Talisman Pouch opens one more talisman slot, up to three.
+= Cada bolsa de talismã abre mais um espaço de talismã, até três.
+
+Bell bearings
+= Rolamentos de sino
+
+Hand in every bell bearing
+= Entregar todos os rolamentos de sino
+
+A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
+= Um rolamento de sino marcado conta como entregue às Donzelas Gêmeas na Mesa Redonda, então elas vendem os itens dele. Se você ainda carrega um, ele continua nos seus itens.
+
+Ash of War
+= Cinza de Guerra
+
+# src/game_ui/crafting.rs (Elden Ring: Shadow of the Erdtree materials)
+
+Beast Horn
+= Beast Horn
+
+Black Pyrefly
+= Black Pyrefly
+
+Blessed Bone Shard
+= Blessed Bone Shard
+
+Congealed Putrescence
+= Congealed Putrescence
+
+Deep-Purple Lily
+= Deep-Purple Lily
+
+Dewgem
+= Dewgem
+
+Dragon's Calorbloom
+= Dragon's Calorbloom
+
+Ember of Messmer
+= Ember of Messmer
+
+Empyrean-Blood Burgeon
+= Empyrean-Blood Burgeon
+
+Finger Mimic
+= Finger Mimic
+
+Fly Mold
+= Fly Mold
+
+Frozen Maggot
+= Frozen Maggot
+
+Furnace Visage
+= Furnace Visage
+
+Gas Stone
+= Gas Stone
+
+Ghostflame Bloom
+= Ghostflame Bloom
+
+Glintslab Firefly
+= Glintslab Firefly
+
+Grave Cricket
+= Grave Cricket
+
+Grave Keeper's Brainpan
+= Grave Keeper's Brainpan
+
+Horn-Strewn Excrement
+= Horn-Strewn Excrement
+
+Knot Resin
+= Knot Resin
+
+Nailstone
+= Nailstone
+
+Nectarblood Burgeon
+= Nectarblood Burgeon
+
+Pearlescent Scale
+= Pearlescent Scale
+
+Rada Fruit
+= Rada Fruit
+
+Rauh Burrow
+= Rauh Burrow
+
+Red Fulgurbloom
+= Red Fulgurbloom
+
+Redflesh Mushroom
+= Redflesh Mushroom
+
+Roundrock
+= Roundrock
+
+Sanguine Amaryllis
+= Sanguine Amaryllis
+
+Scarlet Bud
+= Scarlet Bud
+
+Scorpion Liver
+= Scorpion Liver
+
+Shadow Sunflower
+= Shadow Sunflower
+
+Sharp Gravel Stone
+= Sharp Gravel Stone
+
+Spirit Calculus
+= Spirit Calculus
+
+Spiritgrave Stone
+= Spiritgrave Stone
+
+Swollen Grape
+= Swollen Grape
+
+Toxic Mossling
+= Toxic Mossling
+
+Whiteflesh Mushroom
+= Whiteflesh Mushroom
+
+Winter-Lantern Fly
+= Winter-Lantern Fly
+
+Yellow Fulgurbloom
+= Yellow Fulgurbloom
 
 Add an enchantment
 = Adicionar um encantamento
