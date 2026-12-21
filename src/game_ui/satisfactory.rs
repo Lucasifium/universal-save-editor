@@ -16,9 +16,7 @@ const ACCENT: Color32 = Color32::from_rgb(232, 150, 52);
 const LIST_MAX: usize = 200;
 
 /// The button's hover text (also in `crafting::about`).
-pub const ABOUT: &str = "Raises the ores, ingots and parts already in your inventory and storage containers to their stack size \
-(100 for ores and ingots, 200 or 500 for most parts). Fluids, radioactive items, Space Elevator parts, creature remains, \
-ammunition, equipment, power slugs and artifacts are left alone, as is the Dimensional Depot.";
+pub const ABOUT: &str = tx("Raises the ores, ingots and parts already in your inventory and storage containers to their stack size (100 for ores and ingots, 200 or 500 for most parts). Fluids, radioactive items, Space Elevator parts, creature remains, ammunition, equipment, power slugs and artifacts are left alone, as is the Dimensional Depot.");
 
 const UNLOCKS: &[&str] = &[tx("Milestones"), tx("MAM research"), tx("Alternate recipes"), tx("AWESOME Shop"), tx("Other unlocks")];
 const SLUGS: &[(&str, &str)] = &[
@@ -112,12 +110,15 @@ fn inventories(ui: &mut Ui, cx: &mut GameCtx) {
     let q = filter_box(ui, "satisfactory_filter", &tr("item or building"));
     // Rows are built only for the inventories shown, so a big factory stays smooth.
     let name = |i: usize| cx.text(&format!("/Inventories/{i}/Name")).unwrap_or_default();
-    let has_stacks = |i: usize| cx.get(&format!("/Inventories/{i}/Stacks")).and_then(Value::as_array).is_some_and(|a| !a.is_empty());
+    // An empty container is listed too when something can be put in it.
+    let listed = |i: usize| ["Stacks", "New items"].iter().any(|k| cx.get(&format!("/Inventories/{i}/{k}")).and_then(Value::as_array).is_some_and(|a| !a.is_empty()));
     let mut total_matching = 0;
     let mut matching: Vec<(usize, String, Vec<Row>)> = vec![];
-    for i in 0..total {
+    let mut order: Vec<usize> = (0..total).collect();
+    order.sort_by_key(|&i| cx.get(&format!("/Inventories/{i}/Stacks/0")).is_none());
+    for i in order {
         if q.is_empty() {
-            if !has_stacks(i) {
+            if !listed(i) {
                 continue;
             }
             total_matching += 1;
@@ -128,8 +129,9 @@ fn inventories(ui: &mut Ui, cx: &mut GameCtx) {
         }
         let n = name(i);
         let all = rows(cx, i);
-        let shown: Vec<Row> = if n.to_lowercase().contains(&q) { all } else { all.into_iter().filter(|r| r.item.to_lowercase().contains(&q)).collect() };
-        if shown.is_empty() {
+        let named = n.to_lowercase().contains(&q);
+        let shown: Vec<Row> = if named { all } else { all.into_iter().filter(|r| r.item.to_lowercase().contains(&q)).collect() };
+        if shown.is_empty() && !(named && listed(i)) {
             continue;
         }
         total_matching += 1;

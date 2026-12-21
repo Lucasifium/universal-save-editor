@@ -747,6 +747,23 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Laufwerke erneut durchsuchen
 
+# src/game_ui/palworld.rs
+
+Storage {0}
+= Lager {0}
+
+item name
+= Gegenstandsname
+
+The save doesn't say whose storage is whose: filter by an item you hold to find yours. Eggs, key items and gear aren't listed.
+= Der Spielstand verrät nicht, wem welches Lager gehört: Filtere nach einem Gegenstand, den du bei dir hast, um deines zu finden. Eier, Schlüsselgegenstände und Ausrüstung sind nicht aufgeführt.
+
+Raises the ores, ingots, wood, seeds, Pal drops and crafted parts already in this world's inventories and storage to 9,999 each, the most the game keeps in one stack. Every player and base is included. Gold, eggs, key items, food and gear are left alone.
+= Erhöht die Erze, Barren, das Holz, die Samen, die Pal-Beute und die gefertigten Teile, die schon in den Inventaren und Lagern dieser Welt liegen, auf je 9.999, so viel wie das Spiel in einem Stapel hält. Alle Spieler und Basen sind einbezogen. Gold, Eier, Schlüsselgegenstände, Nahrung und Ausrüstung bleiben unverändert.
+
+Raises the ores, ingots and parts already in your inventory and storage containers to their stack size (100 for ores and ingots, 200 or 500 for most parts). Fluids, radioactive items, Space Elevator parts, creature remains, ammunition, equipment, power slugs and artifacts are left alone, as is the Dimensional Depot.
+= Erhöht die Erze, Barren und Teile, die schon in deinem Inventar und deinen Lagercontainern liegen, auf ihre Stapelgröße (100 bei Erzen und Barren, 200 oder 500 bei den meisten Teilen). Flüssigkeiten, radioaktive Gegenstände, Weltraumlift-Teile, Überreste von Kreaturen, Munition, Ausrüstung, Energieschnecken und Artefakte bleiben unverändert, ebenso das Dimensionsdepot.
+
 # src/fmt/satisfactory.rs
 
 Materials your world already holds somewhere can be added to an empty slot of your own inventory or a storage container.

@@ -747,6 +747,23 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Relancer la recherche sur les lecteurs
 
+# src/game_ui/palworld.rs
+
+Storage {0}
+= Stockage {0}
+
+item name
+= nom de l'objet
+
+The save doesn't say whose storage is whose: filter by an item you hold to find yours. Eggs, key items and gear aren't listed.
+= La sauvegarde ne dit pas à qui appartient chaque stockage : filtrez par un objet que vous avez pour trouver le vôtre. Les œufs, les objets clés et l'équipement ne sont pas listés.
+
+Raises the ores, ingots, wood, seeds, Pal drops and crafted parts already in this world's inventories and storage to 9,999 each, the most the game keeps in one stack. Every player and base is included. Gold, eggs, key items, food and gear are left alone.
+= Porte les minerais, lingots, bois, graines, butins de Pals et pièces fabriquées déjà présents dans les inventaires et stockages de ce monde à 9 999 chacun, le maximum d'une pile dans le jeu. Tous les joueurs et toutes les bases sont inclus. L'or, les œufs, les objets clés, la nourriture et l'équipement ne changent pas.
+
+Raises the ores, ingots and parts already in your inventory and storage containers to their stack size (100 for ores and ingots, 200 or 500 for most parts). Fluids, radioactive items, Space Elevator parts, creature remains, ammunition, equipment, power slugs and artifacts are left alone, as is the Dimensional Depot.
+= Porte les minerais, lingots et pièces déjà dans votre inventaire et vos conteneurs à leur taille de pile (100 pour les minerais et lingots, 200 ou 500 pour la plupart des pièces). Les fluides, objets radioactifs, pièces de l'ascenseur spatial, restes de créatures, munitions, équipements, limaces électriques et artefacts ne changent pas, tout comme le dépôt dimensionnel.
+
 # src/fmt/satisfactory.rs
 
 Materials your world already holds somewhere can be added to an empty slot of your own inventory or a storage container.

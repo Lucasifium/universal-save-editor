@@ -56,6 +56,7 @@ pub fn about(game: Game) -> &'static str {
              the Children's Cores (a story item) aren't in the list and are left alone, as are recovery items and key items."
         }
         Game::Satisfactory => super::satisfactory::ABOUT,
+        Game::PalworldWorld => super::palworld::ABOUT,
         Game::Ff16 => {
             "Raises every material in the Materials list to its stack size as the game's Items menu shows it: 99 for \
              most, 999 for Desert Rose, Valley Madder, Briar Clam Shell, Clutchmine and Iron Filings, and 9999 for \
@@ -118,6 +119,7 @@ pub fn stacks(game: Game, cx: &GameCtx) -> Result<Vec<Stack>, &'static str> {
         Game::Nier => Ok(nier(cx)),
         Game::Ff16 => Ok(ff16(cx)),
         Game::Satisfactory => Ok(super::satisfactory::material_stacks(cx)),
+        Game::PalworldWorld => Ok(super::palworld::material_stacks(cx)),
         Game::EldenRing => Ok(elden_ring(cx)),
         Game::Andromeda => Ok(andromeda(cx)),
         Game::DeathStranding2 => Ok(death_stranding2(cx)),

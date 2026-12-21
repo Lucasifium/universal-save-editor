@@ -747,6 +747,23 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜索驱动器
 
+# src/game_ui/palworld.rs
+
+Storage {0}
+= 储物{0}
+
+item name
+= 物品名称
+
+The save doesn't say whose storage is whose: filter by an item you hold to find yours. Eggs, key items and gear aren't listed.
+= 存档不会注明储物属于谁：按你持有的物品筛选即可找到自己的。蛋、关键物品和装备不会列出。
+
+Raises the ores, ingots, wood, seeds, Pal drops and crafted parts already in this world's inventories and storage to 9,999 each, the most the game keeps in one stack. Every player and base is included. Gold, eggs, key items, food and gear are left alone.
+= 将此世界的背包和储物中已有的矿石、金属锭、木材、种子、帕鲁掉落物和加工零件各提升到9,999，即游戏单堆的上限。包括所有玩家和据点。金币、蛋、关键物品、食物和装备保持不变。
+
+Raises the ores, ingots and parts already in your inventory and storage containers to their stack size (100 for ores and ingots, 200 or 500 for most parts). Fluids, radioactive items, Space Elevator parts, creature remains, ammunition, equipment, power slugs and artifacts are left alone, as is the Dimensional Depot.
+= 将背包和储物箱中已有的矿石、金属锭和零件提升到堆叠上限（矿石和金属锭为100，大多数零件为200或500）。流体、放射性物品、太空电梯部件、生物残骸、弹药、装备、能量蛞蝓、神器以及维度仓库保持不变。
+
 # src/fmt/satisfactory.rs
 
 Materials your world already holds somewhere can be added to an empty slot of your own inventory or a storage container.

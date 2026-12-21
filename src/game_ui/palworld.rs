@@ -1,5 +1,5 @@
 //! Palworld world (`Level.sav`): every player's level and stat points, and every Pal's level,
-//! rank, talents (IVs), souls and passive skills. Fields the save leaves out (a Pal at level 1,
+//! rank, talents (IVs), souls and passive skills, and the item stacks in every storage. Fields the save leaves out (a Pal at level 1,
 //! a stat at 0) show their default and are added to the save when changed; see
 //! `fmt::gvas_pal`.
 
@@ -22,6 +22,13 @@ const MAX_TALENT: f64 = 100.0;
 const MAX_RANK: f64 = 5.0;
 // cap: souls (statue of power) per stat, palworld-save-pal's limit.
 const MAX_SOULS: f64 = 20.0;
+const ITEMS: &str = "/worldSaveData/ItemContainerSaveData";
+/// Storages listed at once; the filter narrows a big world down.
+const STORAGE_MAX: usize = 100;
+
+/// The button's hover text (also in `crafting::about`).
+pub const ABOUT: &str = tx("Raises the ores, ingots, wood, seeds, Pal drops and crafted parts already in this world's inventories and storage to 9,999 each, the most the game keeps in one stack. Every player and base is included. Gold, eggs, key items, food and gear are left alone.");
+
 /// Pals listed at once; the filter narrows a big world down.
 const LIST_MAX: usize = 300;
 
@@ -103,6 +110,10 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         }
         ui.weak(tr("Raising the level doesn't give the stat points the game hands out on level-up: add them to Unused stat points."));
     });
+    if cx.get(ITEMS).and_then(Value::as_object).is_some_and(|m| !m.is_empty()) {
+        super::crafting::button(super::Game::PalworldWorld, ui, cx);
+        panel(ui, "Items", |ui| items(ui, cx));
+    }
     panel(ui, "Pals", |ui| {
         if pals.is_empty() {
             ui.weak(tr("No Pals in this world yet."));
@@ -110,6 +121,60 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         }
         pal_list(ui, cx, &pals);
     });
+}
+
+/// Every stack as (count's pointer, item, count), storage by storage.
+fn storages(cx: &GameCtx) -> Vec<Vec<(String, &'static pal::Item, i64)>> {
+    let Some(Value::Object(m)) = cx.get(ITEMS) else { return vec![] };
+    m.iter()
+        .map(|(id, slots)| {
+            let base = join(ITEMS, id);
+            let slots = slots.as_object().into_iter().flatten();
+            slots.filter_map(|(k, s)| Some((format!("{}/Count", join(&base, k)), pal::item(s.get("Item")?.as_str()?)?, s.get("Count")?.as_i64()?))).collect()
+        })
+        .collect()
+}
+
+/// The material stacks "Max crafting materials" raises.
+pub fn material_stacks(cx: &GameCtx) -> Vec<super::crafting::Stack> {
+    let all = storages(cx).into_iter().flatten();
+    all.filter(|(p, item, _)| item.material && cx.can_edit(p))
+        .map(|(p, item, have)| super::crafting::Stack { paths: vec![p], name: item.name.to_string(), have, cap: item.cap as i64, create: vec![] })
+        .collect()
+}
+
+fn items(ui: &mut Ui, cx: &mut GameCtx) {
+    let q = filter_box(ui, "pal_world_items", &tr("item name"));
+    let mut list: Vec<(usize, Vec<_>)> = storages(cx)
+        .into_iter()
+        .enumerate()
+        .map(|(i, s)| (i, s.into_iter().filter(|r| q.is_empty() || r.1.name.to_lowercase().contains(&q)).collect::<Vec<_>>()))
+        .filter(|(_, s)| !s.is_empty())
+        .collect();
+    // The fullest first: a player's own inventory and the big chests.
+    list.sort_by_key(|(_, s)| std::cmp::Reverse(s.len()));
+    if list.is_empty() {
+        ui.weak(tr("No stacks match the filter."));
+        return;
+    }
+    if list.len() > STORAGE_MAX {
+        ui.weak(trf("Showing {0} of {1}; type in the filter to find the rest.", &[&STORAGE_MAX, &list.len()]));
+    }
+    egui::ScrollArea::vertical().show_list(ui, "pal_world_storages", 420.0, |ui| {
+        ui.set_width(ui.available_width());
+        for (n, (i, stacks)) in list.iter().take(STORAGE_MAX).enumerate() {
+            let mut names: Vec<&str> = stacks.iter().map(|r| r.1.name).collect();
+            names.dedup();
+            let more = if names.len() > 3 { ", \u{2026}" } else { "" };
+            names.truncate(3);
+            let title = format!("{}  \u{00B7}  {}{more}", trf("Storage {0}", &[&(i + 1)]), names.join(", "));
+            egui::CollapsingHeader::new(title).id_salt(("pal_world_storage", i)).default_open(n == 0 || !q.is_empty()).show(ui, |ui| {
+                let rows: Vec<(&str, &str, f32)> = stacks.iter().map(|(p, item, _)| (item.name, p.as_str(), 90.0)).collect();
+                cx.value_grid(ui, ("pal_world_stacks", i), &rows);
+            });
+        }
+    });
+    ui.weak(tr("The save doesn't say whose storage is whose: filter by an item you hold to find yours. Eggs, key items and gear aren't listed."));
 }
 
 fn player_card(ui: &mut Ui, cx: &mut GameCtx, p: &str, i: usize) {

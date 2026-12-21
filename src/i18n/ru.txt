@@ -747,6 +747,23 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# src/game_ui/palworld.rs
+
+Storage {0}
+= Хранилище {0}
+
+item name
+= название предмета
+
+The save doesn't say whose storage is whose: filter by an item you hold to find yours. Eggs, key items and gear aren't listed.
+= В сохранении не указано, чьё это хранилище: отфильтруйте по предмету, который у вас есть, чтобы найти своё. Яйца, ключевые предметы и снаряжение не показаны.
+
+Raises the ores, ingots, wood, seeds, Pal drops and crafted parts already in this world's inventories and storage to 9,999 each, the most the game keeps in one stack. Every player and base is included. Gold, eggs, key items, food and gear are left alone.
+= Поднимает руду, слитки, древесину, семена, добычу с палов и детали, которые уже лежат в инвентарях и хранилищах этого мира, до 9999 каждого, это предел одной стопки в игре. Учитываются все игроки и базы. Золото, яйца, ключевые предметы, еда и снаряжение не меняются.
+
+Raises the ores, ingots and parts already in your inventory and storage containers to their stack size (100 for ores and ingots, 200 or 500 for most parts). Fluids, radioactive items, Space Elevator parts, creature remains, ammunition, equipment, power slugs and artifacts are left alone, as is the Dimensional Depot.
+= Поднимает руду, слитки и детали, которые уже лежат в вашем инвентаре и контейнерах, до размера стопки (100 для руды и слитков, 200 или 500 для большинства деталей). Жидкости, радиоактивные предметы, детали космического лифта, останки существ, боеприпасы, снаряжение, энергослизни и артефакты не меняются, как и пространственное хранилище.
+
 # src/fmt/satisfactory.rs
 
 Materials your world already holds somewhere can be added to an empty slot of your own inventory or a storage container.

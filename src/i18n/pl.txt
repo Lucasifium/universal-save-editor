@@ -747,6 +747,23 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Przeszukaj dyski ponownie
 
+# src/game_ui/palworld.rs
+
+Storage {0}
+= Magazyn {0}
+
+item name
+= nazwa przedmiotu
+
+The save doesn't say whose storage is whose: filter by an item you hold to find yours. Eggs, key items and gear aren't listed.
+= Zapis nie mówi, czyj jest dany magazyn: przefiltruj po przedmiocie, który masz, aby znaleźć swój. Jaja, kluczowe przedmioty i ekwipunek nie są wymienione.
+
+Raises the ores, ingots, wood, seeds, Pal drops and crafted parts already in this world's inventories and storage to 9,999 each, the most the game keeps in one stack. Every player and base is included. Gold, eggs, key items, food and gear are left alone.
+= Podnosi rudy, sztabki, drewno, nasiona, łupy z Pali i wytworzone części, które już są w ekwipunkach i magazynach tego świata, do 9999 każda, czyli najwięcej, ile gra mieści w jednym stosie. Dotyczy wszystkich graczy i baz. Złoto, jaja, kluczowe przedmioty, jedzenie i ekwipunek pozostają bez zmian.
+
+Raises the ores, ingots and parts already in your inventory and storage containers to their stack size (100 for ores and ingots, 200 or 500 for most parts). Fluids, radioactive items, Space Elevator parts, creature remains, ammunition, equipment, power slugs and artifacts are left alone, as is the Dimensional Depot.
+= Podnosi rudy, sztabki i części, które już są w twoim ekwipunku i kontenerach, do rozmiaru stosu (100 dla rud i sztabek, 200 lub 500 dla większości części). Płyny, przedmioty radioaktywne, części windy kosmicznej, szczątki stworzeń, amunicja, wyposażenie, ślimaki energetyczne i artefakty pozostają bez zmian, podobnie jak magazyn wymiarowy.
+
 # src/fmt/satisfactory.rs
 
 Materials your world already holds somewhere can be added to an empty slot of your own inventory or a storage container.

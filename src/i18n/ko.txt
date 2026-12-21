@@ -747,6 +747,23 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# src/game_ui/palworld.rs
+
+Storage {0}
+= 보관함 {0}
+
+item name
+= 아이템 이름
+
+The save doesn't say whose storage is whose: filter by an item you hold to find yours. Eggs, key items and gear aren't listed.
+= 세이브에는 보관함의 주인이 적혀 있지 않습니다. 가지고 있는 아이템으로 필터링하면 내 보관함을 찾을 수 있습니다. 알, 중요 아이템, 장비는 표시되지 않습니다.
+
+Raises the ores, ingots, wood, seeds, Pal drops and crafted parts already in this world's inventories and storage to 9,999 each, the most the game keeps in one stack. Every player and base is included. Gold, eggs, key items, food and gear are left alone.
+= 이 월드의 인벤토리와 보관함에 이미 있는 광석, 주괴, 목재, 씨앗, 팰 전리품, 가공 부품을 게임이 한 묶음에 담는 최대치인 9,999개로 올립니다. 모든 플레이어와 거점이 포함됩니다. 금화, 알, 중요 아이템, 음식, 장비는 그대로 둡니다.
+
+Raises the ores, ingots and parts already in your inventory and storage containers to their stack size (100 for ores and ingots, 200 or 500 for most parts). Fluids, radioactive items, Space Elevator parts, creature remains, ammunition, equipment, power slugs and artifacts are left alone, as is the Dimensional Depot.
+= 인벤토리와 보관함에 이미 있는 광석, 주괴, 부품을 묶음 크기까지 올립니다(광석과 주괴는 100, 대부분의 부품은 200 또는 500). 액체, 방사성 아이템, 우주 엘리베이터 부품, 생물 잔해, 탄약, 장비, 파워 슬러그, 유물, 차원 저장소는 그대로 둡니다.
+
 # src/fmt/satisfactory.rs
 
 Materials your world already holds somewhere can be added to an empty slot of your own inventory or a storage container.

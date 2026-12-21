@@ -747,6 +747,23 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# src/game_ui/palworld.rs
+
+Storage {0}
+= 保管場所{0}
+
+item name
+= アイテム名
+
+The save doesn't say whose storage is whose: filter by an item you hold to find yours. Eggs, key items and gear aren't listed.
+= どの保管場所が誰のものかはセーブに記録されていません。持っているアイテムで絞り込むと自分のものが見つかります。タマゴ、大事なもの、装備は表示されません。
+
+Raises the ores, ingots, wood, seeds, Pal drops and crafted parts already in this world's inventories and storage to 9,999 each, the most the game keeps in one stack. Every player and base is included. Gold, eggs, key items, food and gear are left alone.
+= このワールドの持ち物と保管場所にある鉱石、インゴット、木材、種、パルの素材、加工部品を、1スタックの上限である9,999個にします。すべてのプレイヤーと拠点が対象です。金貨、タマゴ、大事なもの、食料、装備は変わりません。
+
+Raises the ores, ingots and parts already in your inventory and storage containers to their stack size (100 for ores and ingots, 200 or 500 for most parts). Fluids, radioactive items, Space Elevator parts, creature remains, ammunition, equipment, power slugs and artifacts are left alone, as is the Dimensional Depot.
+= インベントリと保管コンテナにある鉱石、インゴット、部品をスタック上限まで増やします（鉱石とインゴットは100、ほとんどの部品は200または500）。液体、放射性アイテム、宇宙エレベーターの部品、生物の残骸、弾薬、装備、パワースラッグ、アーティファクト、次元デポは変わりません。
+
 # src/fmt/satisfactory.rs
 
 Materials your world already holds somewhere can be added to an empty slot of your own inventory or a storage container.
