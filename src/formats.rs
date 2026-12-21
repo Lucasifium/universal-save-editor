@@ -115,6 +115,8 @@ pub enum Layer {
     NulPadded(usize),
     /// UTF-16 text (converted to UTF-8 for editing), with or without a byte-order mark.
     Utf16 { big_endian: bool, bom: bool },
+    /// Text in an older code page (its name, such as `Shift_JIS`).
+    CodePage(&'static str),
     /// gzip stream (magic 1F 8B).
     Gzip,
     /// Raw zlib stream.
@@ -168,6 +170,8 @@ pub enum Layer {
     RpgMzZlib,
     /// JavaScript `escape()` encoding (TyranoScript / TyranoBuilder `.sav`).
     JsEscape,
+    /// JavaScript `encodeURIComponent()` encoding (newer TyranoScript `.sav`).
+    UriEscape,
     /// Every byte XORed with a single key (simple obfuscation).
     Xor(u8),
     /// XOR with a repeating text key some games are known to use (Slay the Spire: "key").
@@ -274,6 +278,10 @@ pub enum Layer {
     HogwartsDb { head: Arc<Vec<u8>>, size_at: usize, count_at: usize, tail: Arc<Vec<u8>>, block: u64 },
     /// Easy Save 3 (Unity) AES-128-CBC encryption.
     Es3 { password: String, iv: Vec<u8> },
+    /// KiriKiri's scrambled or packed text, and a picture in front of it.
+    KiriKiri { wrap: fmt::kirikiri::Wrap, original: Arc<Vec<u8>> },
+    /// Godot `FileAccess.open_compressed`, and packed resources.
+    GodotPack { info: fmt::godot_pack::Info, original: Arc<Vec<u8>> },
     /// Godot `FileAccess.open_encrypted_with_pass`.
     GodotEnc(fmt::crypto::GodotEnc),
     /// Terraria player (`.plr`) encryption.
@@ -492,6 +500,7 @@ impl Layer {
             Layer::JsonByPath { .. } => "JSON lines (one object per node path)".into(),
             Layer::Base64Values { .. } => "One base64 value per line".into(),
             Layer::NulPadded(_) => "JSON followed by a NUL byte".into(),
+            Layer::CodePage(name) => format!("{name} text"),
             Layer::Utf16 { big_endian, bom } => {
                 format!("UTF-16 {}{}", if *big_endian { "BE" } else { "LE" }, if *bom { "" } else { " (no BOM)" })
             }
@@ -526,7 +535,7 @@ impl Layer {
             Layer::Base64Lines { .. } => "Base64 (wrapped lines)".into(),
             Layer::LzString => "LZString".into(),
             Layer::RpgMzZlib => "zlib-as-text (RPG Maker MZ)".into(),
-            Layer::JsEscape => "URL-escaped (TyranoScript)".into(),
+            Layer::JsEscape | Layer::UriEscape => "URL-escaped (TyranoScript)".into(),
             Layer::Xor(k) => format!("XOR 0x{k:02X}"),
             Layer::XorKey(k) => match KNOWN_XOR_KEYS.iter().find(|(_, key)| key.as_bytes() == k.as_bytes()) {
                 Some((game, _)) if !game.is_empty() => format!("XOR with {game}'s key"),
@@ -577,6 +586,8 @@ impl Layer {
             Layer::HogwartsDb { block: 0, .. } => "Hogwarts Legacy save (database)".into(),
             Layer::HogwartsDb { .. } => "Hogwarts Legacy save (database, compressed)".into(),
             Layer::Es3 { .. } => "Easy Save 3 encryption".into(),
+            Layer::KiriKiri { .. } => "KiriKiri text".into(),
+            Layer::GodotPack { .. } => "Godot compression".into(),
             Layer::GodotEnc(_) => "Godot encryption".into(),
             Layer::Terraria => "Terraria player encryption".into(),
             Layer::Supergiant { .. } => "Supergiant save (checksum + LZ4)".into(),
@@ -992,7 +1003,16 @@ fn decode_here(raw: &[u8], opts: &Options) -> Decoded {
     crate::progress::stage(crate::progress::Stage::Values);
     let content = match cyberpunk {
         Some(doc) => Content::Tree(Box::new(doc)),
-        None => classify(data, opts, json_seen),
+        None => match classify(data, opts, json_seen) {
+            Content::Binary(b) => match code_page_text(&b, &opts.ext) {
+                Some((layer, c)) => {
+                    layers.push(layer);
+                    c
+                }
+                None => Content::Binary(b),
+            },
+            c => c,
+        },
     };
     // A checksum kept fixed shows as zeros: it is filled in when the file is saved.
     let content = match (opts.sum, content) {
@@ -1360,6 +1380,15 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::JsonByPath { ends_with_newline } => json_by_path_close(&data, *ends_with_newline)?,
         Layer::Base64Values { crlf } => base64_values_close(&data, *crlf)?,
         Layer::NulPadded(n) => [data, vec![0u8; *n]].concat(),
+        Layer::CodePage(name) => {
+            let text = std::str::from_utf8(&data).map_err(|e| e.to_string())?;
+            let page = encoding_rs::Encoding::for_label(name.as_bytes()).ok_or("unknown code page")?;
+            let (out, _, bad) = page.encode(text);
+            if bad {
+                return Err(format!("This game keeps its text in {name}, which doesn't have all of these letters"));
+            }
+            out.into_owned()
+        }
         Layer::Utf16 { big_endian, bom } => {
             let s = String::from_utf8(data).map_err(|_| "UTF-16 layer needs text".to_string())?;
             let mut out = match (bom, big_endian) {
@@ -1444,6 +1473,10 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
             // RPG Maker MZ uses pako.deflate(level 1, to:"string") and writes that string as UTF-8.
             let zipped = compress(ZlibEncoder::new(Vec::new(), Compression::new(1)), &data)?.finish().map_err(io)?;
             zipped.iter().map(|&b| b as char).collect::<String>().into_bytes()
+        }
+        Layer::UriEscape => {
+            let s = String::from_utf8(data).map_err(|_| "escaped layer needs text".to_string())?;
+            uri_escape(&s).into_bytes()
         }
         Layer::JsEscape => {
             let s = String::from_utf8(data).map_err(|_| "escaped layer needs text".to_string())?;
@@ -1583,6 +1616,15 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
             out
         }
         Layer::Es3 { password, iv } => fmt::crypto::es3_encrypt(&data, password, iv)?,
+        // Packed again only when something changed: another packer gives other bytes.
+        Layer::KiriKiri { wrap, original } => match fmt::kirikiri::unwrap(original) {
+            Some((_, same)) if same == data => original.to_vec(),
+            _ => fmt::kirikiri::wrap(&data, wrap)?,
+        },
+        Layer::GodotPack { info, original } => match fmt::godot_pack::unpack(original) {
+            Some((_, same)) if same == data => original.to_vec(),
+            _ => fmt::godot_pack::pack(&data, info)?,
+        },
         Layer::GodotEnc(info) => fmt::crypto::godot_encrypt(&data, info)?,
         Layer::Terraria => fmt::crypto::terraria_encrypt(&data),
         Layer::Supergiant { header } => fmt::luabins::close(header, &data),
@@ -2434,6 +2476,12 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
             return Some((Layer::Zstd, v));
         }
     }
+    if let Some((wrap, v)) = fmt::kirikiri::unwrap(data) {
+        return Some((Layer::KiriKiri { wrap, original: Arc::new(data.to_vec()) }, v));
+    }
+    if let Some((info, v)) = fmt::godot_pack::unpack(data) {
+        return Some((Layer::GodotPack { info, original: Arc::new(data.to_vec()) }, v));
+    }
     if data.starts_with(b"\xff\x06\x00\x00sNaPpY") {
         let mut v = Vec::new();
         if snap::read::FrameDecoder::new(data).read_to_end(&mut v).is_ok() {
@@ -2831,6 +2879,13 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         return Some(r);
     }
     if trimmed.contains('%') && !trimmed.contains(char::is_whitespace) {
+        // Letters outside ASCII written as UTF-8 also read as `escape()`'s own, but wrongly.
+        if let Some(plain) = uri_unescape(trimmed) {
+            let other = !plain.is_ascii() || js_escape(&plain) != trimmed;
+            if other && parse_json(plain.trim()).is_some() && uri_escape(&plain) == trimmed {
+                return Some((Layer::UriEscape, plain.into_bytes()));
+            }
+        }
         if let Some(plain) = js_unescape(trimmed) {
             if parse_json(plain.trim()).is_some() && js_escape(&plain) == trimmed {
                 return Some((Layer::JsEscape, plain.into_bytes()));
@@ -3627,6 +3682,26 @@ fn js_escape(s: &str) -> String {
     out
 }
 
+/// JavaScript `encodeURIComponent()`.
+fn uri_escape(s: &str) -> String {
+    s.bytes().map(|b| if b.is_ascii_alphanumeric() || b"-_.!~*'()".contains(&b) { char::from(b).to_string() } else { format!("%{b:02X}") }).collect()
+}
+
+/// JavaScript `decodeURIComponent()`.
+fn uri_unescape(s: &str) -> Option<String> {
+    let b = s.as_bytes();
+    let (mut out, mut i) = (Vec::with_capacity(b.len()), 0);
+    while i < b.len() {
+        let code = (b[i] == b'%').then(|| u8::from_str_radix(s.get(i + 1..i + 3)?, 16).ok());
+        out.push(match code {
+            Some(c) => c?,
+            None => b[i],
+        });
+        i += if code.is_some() { 3 } else { 1 };
+    }
+    String::from_utf8(out).ok()
+}
+
 /// JavaScript `unescape()`.
 fn js_unescape(s: &str) -> Option<String> {
     let b = s.as_bytes();
@@ -3650,6 +3725,26 @@ fn js_unescape(s: &str) -> Option<String> {
 }
 
 /// `json`: what the data reads as when taken as JSON, when that is already known.
+/// Structured text in the code page of the PC it was made on: JSON, INI, XML and the like that
+/// open once they are read as what they are.
+fn code_page_text(data: &[u8], ext: &str) -> Option<(Layer, Content)> {
+    let text_only = |b: &u8| *b >= 0x20 && *b != 0x7F || matches!(b, b'\t' | b'\n' | b'\r' | 0x0C);
+    if data.len() > 32 << 20 || !data.iter().all(text_only) || std::str::from_utf8(data).is_ok() {
+        return None;
+    }
+    let page = fmt::lcf::code_page(data);
+    let text = page.decode_without_bom_handling_and_without_replacement(data)?;
+    // A file with letters written in a way the page itself wouldn't write can't be given back.
+    if page.encode(&text).0 != data {
+        return None;
+    }
+    let content = match parse_json(text.trim()) {
+        Some(value) => Content::Json { value: value.into(), layout: Layout::Like((*text).into()) },
+        None => Content::Tree(Box::new(fmt::parse_text(&text, ext)?)),
+    };
+    Some((Layer::CodePage(page.name()), content))
+}
+
 fn classify(data: Vec<u8>, opts: &Options, json: Option<Option<Value>>) -> Content {
     if pickle::looks_like_pickle(&data) {
         if let Ok(doc) = pickle::parse(&data) {
@@ -3680,6 +3775,9 @@ fn classify(data: Vec<u8>, opts: &Options, json: Option<Option<Value>>) -> Conte
                 Content::Tree(Box::new(doc))
             } else if is_printable(&text) && !crate::progress::was_too_big(text.len()) {
                 Content::Text(text)
+            } else if let Some(doc) = fmt::parse_binary_late(text.as_bytes()) {
+                // Small numbers and plain letters are valid text even in a binary file.
+                Content::Tree(Box::new(doc))
             } else {
                 Content::Binary(text.into_bytes())
             }
@@ -3942,6 +4040,28 @@ mod tests {
         let opts = Options::for_path(std::path::Path::new("tests/fixtures/ffr_GameSaveData0.sav"));
         let d = decode_with(&raw, &opts);
         assert_eq!(encode(&d.layers, &d.content).unwrap(), raw, "{:?}", d.layers);
+    }
+
+    #[test]
+    fn text_in_an_older_code_page_opens_by_name() {
+        let ini = "[Player]\r\nName=NAME\r\nGold=120\r\nLevel=3\r\nMap=2\r\n";
+        for (page, name) in [("Shift_JIS", "\u{52C7}\u{8005}\u{30E6}\u{30A6}"), ("GBK", "\u{5C0F}\u{660E}\u{5F20}"), ("EUC-KR", "\u{AE40}\u{CCA0}\u{C218}"), ("windows-1251", "\u{0418}\u{0432}\u{0430}\u{043D}"), ("windows-1252", "Jos\u{E9}")] {
+            let enc = encoding_rs::Encoding::for_label(page.as_bytes()).unwrap();
+            for text in [ini.replace("NAME", name), format!("{{\"name\": \"{name}\", \"gold\": 120}}")] {
+                let raw = enc.encode(&text).0.into_owned();
+                let d = decode(&raw);
+                assert_eq!(d.layers, vec![Layer::CodePage(enc.name())], "{text}");
+                assert_eq!(encode(&d.layers, &d.content).unwrap(), raw);
+                let (shown, ptr) = match &d.content {
+                    Content::Json { value, .. } => ((**value).clone(), "/name"),
+                    Content::Tree(t) => ((*t.view).clone(), "/Player/Name"),
+                    other => panic!("{}", other.kind()),
+                };
+                assert_eq!(shown.pointer(ptr).unwrap(), name, "{page}");
+            }
+        }
+        assert!(encode(&[Layer::CodePage("Shift_JIS")], &Content::Text("\u{0E01}".into())).is_err());
+        assert!(decode(b"Jos\xE9 says hello.\nNothing here has a name.\n").layers.is_empty());
     }
 
     #[test]
@@ -4326,6 +4446,16 @@ mod tests {
         }
     }
 
+    /// A small Godot 3 save has only low bytes and plain letters, which makes it valid text.
+    #[test]
+    fn a_binary_save_that_is_valid_text_opens() {
+        let raw = [&[18, 0, 0, 0, 1, 0, 0, 0, 4, 0, 0, 0, 4, 0, 0, 0][..], b"gold", &[2, 0, 0, 0, 90, 0, 0, 0]].concat();
+        let d = decode(&raw);
+        let Content::Tree(t) = &d.content else { panic!() };
+        assert_eq!(*t.view, serde_json::json!({"gold": 90}));
+        assert_eq!(encode(&d.layers, &d.content).unwrap(), raw);
+    }
+
     #[test]
     fn js_escape_matches_javascript() {
         // Expected values from JavaScript's escape().
@@ -4339,6 +4469,13 @@ mod tests {
         let d = decode(raw.as_bytes());
         assert_eq!(d.layers, vec![Layer::JsEscape]);
         assert_eq!(encode(&d.layers, &d.content).unwrap(), raw.as_bytes());
+        // And from encodeURIComponent().
+        assert_eq!(uri_escape("A-z_0.9*'()~!/ \u{00E9}\u{65E5}"), "A-z_0.9*'()~!%2F%20%C3%A9%E6%97%A5");
+        let raw = uri_escape("{\"name\":\"\u{65E5}\u{672C}\",\"gold\":10}");
+        let d = decode(raw.as_bytes());
+        assert_eq!((d.layers.as_slice(), get_json(&d.content, "/name")), (&[Layer::UriEscape][..], "\u{65E5}\u{672C}".into()));
+        assert_eq!(encode(&d.layers, &d.content).unwrap(), raw.as_bytes());
+        assert!(uri_unescape("%E6%97").is_none() && uri_unescape("%u65E5").is_none() && uri_unescape("%4").is_none());
     }
 
     #[test]

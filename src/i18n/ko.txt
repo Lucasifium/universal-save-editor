@@ -42840,9 +42840,6 @@ These are the game's own variable names; values inside characters or other objec
 
 # RPG Maker and Ren'Py
 
-Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
-= Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, 암호화) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
-
 Ren'Py persistent data
 = Ren'Py 공유 데이터
 
@@ -42935,3 +42932,39 @@ this file has a checksum or signature the editor can't work out, so the game wou
 
 The start of this file holds a number the editor doesn't know. If the game refuses the changed save, that number is probably a checksum: restore the backup.
 = 이 파일의 시작 부분에 편집기가 모르는 숫자가 있습니다. 바꾼 세이브를 게임이 거부하면 그 숫자는 체크섬일 가능성이 큽니다. 백업을 복원하세요.
+
+# RPG Maker and Ren'Py
+
+Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · GameMaker · KiriKiri · WOLF RPG Editor · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+= Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, 암호화) · GameMaker · KiriKiri · WOLF RPG Editor · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+
+# src/game_ui/story.rs
+
+at the passage {0}
+= 현재 장면: {0}
+
+in the script {0}
+= 스크립트: {0}
+
+# src/games.rs
+
+<game>-<date>.save, exported from the game's Saves menu
+= <game>-<date>.save (게임의 저장 메뉴에서 내보낸 파일)
+
+Game screen: the story's variables (numbers, on/off flags and texts) and what the game's own parts keep, with a filter; the file every save shares also unlocks the gallery and the endings
+= 게임 화면: 이야기의 변수(숫자, 켜짐/꺼짐 플래그, 텍스트)와 게임 고유의 데이터, 필터 포함. 모든 저장이 공유하는 파일에서는 갤러리와 엔딩도 해금할 수 있습니다
+
+Game screen: the story's variables as they are at the moment you saved (numbers, on/off flags, texts and lists), with money and the like up front and a filter. Works on saves exported to disk from the game's own menu
+= 게임 화면: 저장한 순간의 이야기 변수(숫자, 켜짐/꺼짐 플래그, 텍스트, 목록). 돈 같은 값은 맨 위에 표시되고 필터가 있습니다. 게임 메뉴에서 파일로 내보낸 저장에 사용합니다
+
+Game screen: the story's variables in every save slot (numbers, on/off flags, texts and lists), and the variables all slots share, with a button for the gallery and the endings
+= 게임 화면: 각 저장 슬롯의 이야기 변수(숫자, 켜짐/꺼짐 플래그, 텍스트, 목록)와 모든 슬롯이 공유하는 변수, 갤러리와 엔딩용 버튼 포함
+
+the game's own folder
+= 게임 자체 폴더
+
+Naninovel
+= Naninovel
+
+Twine
+= Twine

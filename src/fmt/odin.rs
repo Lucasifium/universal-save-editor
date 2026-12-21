@@ -12,11 +12,21 @@ use crate::tree::{child, f32_value, int_in, num, round_f32, unique_key, Backend,
 use serde_json::{Map, Value};
 use std::collections::HashMap;
 
-/// The data starts with a reference node whose type name is the first entry.
+/// The data starts with a node (maybe with a name of its own) whose type name follows.
 pub fn looks(d: &[u8]) -> bool {
-    d.len() > 16 && d[0] == 2 && d[1] == 0x2F && d[2..6] == [0, 0, 0, 0] && d[6] <= 1 && {
-        let n = i32::from_le_bytes([d[7], d[8], d[9], d[10]]);
-        (1..=512).contains(&n)
+    if d.len() <= 16 || !(1..=4).contains(&d[0]) {
+        return false;
+    }
+    let mut w = Walk::new(d);
+    w.pos = 1;
+    // A name or a type is short and plain: anything else isn't one.
+    let short = |w: &mut Walk| {
+        let n = d.get(w.pos + 1..w.pos + 5).map_or(-1, |b| i32::from_le_bytes([b[0], b[1], b[2], b[3]]));
+        (1..=512).contains(&n) && w.string().is_ok_and(|(s, _)| !s.contains(char::is_control))
+    };
+    (d[0] % 2 == 0 || short(&mut w)) && d.get(w.pos) == Some(&0x2F) && {
+        w.pos += 5;
+        short(&mut w)
     }
 }
 
@@ -136,13 +146,19 @@ struct Walk<'a> {
     targets: Vec<Target>,
     depth: usize,
     entries: usize,
+    /// The type named first, which is the save's own.
+    first_type: Option<String>,
 }
 
 const MAX_ENTRIES: usize = 20_000_000;
 /// Arrays of plain numbers up to this many elements are opened value by value.
 const SMALL_ARRAY: usize = 256;
 
-impl Walk<'_> {
+impl<'a> Walk<'a> {
+    fn new(d: &'a [u8]) -> Self {
+        Walk { d, pos: 0, types: HashMap::new(), targets: vec![], depth: 0, entries: 0, first_type: None }
+    }
+
     fn take(&mut self, n: usize) -> Result<&[u8], String> {
         let end = self.pos.checked_add(n).filter(|e| *e <= self.d.len()).ok_or("the save ends early")?;
         let s = &self.d[self.pos..end];
@@ -191,6 +207,7 @@ impl Walk<'_> {
                 let id = self.i32()?;
                 let (name, _) = self.string()?;
                 self.types.insert(id, name.clone());
+                self.first_type.get_or_insert_with(|| name.clone());
                 Ok(Some(name))
             }
             0x30 => {
@@ -431,16 +448,38 @@ impl Walk<'_> {
     }
 }
 
+/// The key of a dictionary's entry, as text.
+fn pair_key(n: &N) -> Option<String> {
+    let N::Node(kv) = n else { return None };
+    match &kv[..] {
+        [(Some(k), N::Leaf(key, _) | N::Plain(key)), (Some(v), _)] if k == "$k" && v == "$v" => Some(key.as_str().map_or_else(|| key.to_string(), str::to_string)),
+        _ => None,
+    }
+}
+
 /// Decide the shape: named fields make an object; a node with only unnamed entries (a list, a
 /// vector) is its array or its values; unnamed entries beside named ones go under `items`.
-fn build(n: N, ptr: &str, editable: &mut HashMap<String, usize>) -> Value {
+///
+/// `by_key`: a dictionary, which is a list of `$k` and `$v` pairs, shows as an object.
+fn build(n: N, ptr: &str, editable: &mut HashMap<String, usize>, by_key: bool) -> Value {
     match n {
+        N::Array(items) if by_key && !items.is_empty() && items.iter().all(|i| pair_key(i).is_some()) => {
+            let mut out = Map::new();
+            for i in items {
+                let key = unique_key(&out, &pair_key(&i).unwrap_or_default());
+                if let N::Node(mut kv) = i {
+                    let v = build(kv.pop().map_or(N::Plain(Value::Null), |p| p.1), &child(ptr, &key), editable, by_key);
+                    out.insert(key, v);
+                }
+            }
+            Value::Object(out)
+        }
         N::Leaf(v, id) => {
             editable.insert(ptr.to_string(), id);
             v
         }
         N::Plain(v) => v,
-        N::Array(items) => Value::Array(items.into_iter().enumerate().map(|(i, c)| build(c, &format!("{ptr}/{i}"), editable)).collect()),
+        N::Array(items) => Value::Array(items.into_iter().enumerate().map(|(i, c)| build(c, &format!("{ptr}/{i}"), editable, by_key)).collect()),
         N::Node(kids) => {
             let (mut named, mut unnamed) = (vec![], vec![]);
             for (k, c) in kids {
@@ -451,26 +490,29 @@ fn build(n: N, ptr: &str, editable: &mut HashMap<String, usize>) -> Value {
             }
             if named.is_empty() {
                 if unnamed.len() == 1 && matches!(unnamed[0], N::Array(_)) {
-                    return build(unnamed.pop().unwrap_or(N::Plain(Value::Null)), ptr, editable);
+                    return build(unnamed.pop().unwrap_or(N::Plain(Value::Null)), ptr, editable, by_key);
                 }
-                return build(N::Array(unnamed), ptr, editable);
+                return build(N::Array(unnamed), ptr, editable, by_key);
             }
             let mut out = Map::new();
             for (k, c) in named {
                 let key = unique_key(&out, &k);
-                let v = build(c, &child(ptr, &key), editable);
+                let v = build(c, &child(ptr, &key), editable, by_key);
                 out.insert(key, v);
             }
             if !unnamed.is_empty() {
                 let key = unique_key(&out, "items");
                 let c = if unnamed.len() == 1 { unnamed.pop().unwrap_or(N::Plain(Value::Null)) } else { N::Array(unnamed) };
-                let v = build(c, &child(ptr, &key), editable);
+                let v = build(c, &child(ptr, &key), editable, by_key);
                 out.insert(key, v);
             }
             Value::Object(out)
         }
     }
 }
+
+/// The save types of the games with a screen of their own, which counts on the lists as they are.
+const OWN_SCREEN: [&str; 3] = ["GameInstance", "SaveGame", "MetaSaveData"];
 
 /// The root type decides which game's name the kind carries.
 fn kind_name(root_type: &str, view: &Value) -> &'static str {
@@ -487,23 +529,18 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
         return Err("not an Odin Serializer save".into());
     }
-    let mut w = Walk { d, pos: 0, types: HashMap::new(), targets: vec![], depth: 0, entries: 0 };
-    let code = w.u8()?;
-    // Peek the root's type name for the kind: it is the first entry after the tag.
-    let root_type = {
-        let save = w.pos;
-        let t = w.type_entry()?.unwrap_or_default();
-        w.pos = save;
-        w.types.clear();
-        t
-    };
-    let (_, root) = w.entry(code)?;
-    if w.pos != d.len() && !(w.pos + 1 == d.len() && d[w.pos] == 0x31) {
-        return Err("data after the end of the save".into());
+    let mut w = Walk::new(d);
+    // Usually one node; a game that writes its values one by one has several, each with a name.
+    let mut roots = vec![];
+    while w.pos < d.len() && !(w.pos + 1 == d.len() && d[w.pos] == 0x31) {
+        let code = w.u8()?;
+        roots.push(w.entry(code)?);
     }
+    let root_type = w.first_type.take().unwrap_or_default();
+    let root = if roots.len() == 1 { roots.remove(0).1 } else { N::Node(roots) };
     let mut editable = HashMap::new();
-    let view = build(root, "", &mut editable);
-    if !view.is_object() {
+    let view = build(root, "", &mut editable, !OWN_SCREEN.contains(&root_type.split(',').next().unwrap_or_default().trim()));
+    if !(view.is_object() || view.is_array()) {
         return Err("not an Odin Serializer save".into());
     }
     let kind = kind_name(&root_type, &view);
@@ -604,7 +641,7 @@ pub(crate) mod tests {
     fn reads_values_and_round_trips() {
         let raw = sample();
         assert!(looks(&raw));
-        let mut doc = parse(&raw).unwrap();
+        let doc = parse(&raw).unwrap();
         assert_eq!(doc.kind_name, "Spiritfarer save");
         assert_eq!(doc.to_bytes().unwrap(), raw);
         assert_eq!(doc.view.pointer("/_currency").unwrap(), 83685);
@@ -637,6 +674,39 @@ pub(crate) mod tests {
         assert!(doc.set("/_currency", Value::from(i64::MAX)).is_err());
         assert!(doc.set("/_currency", Value::from("many")).is_err());
         assert!(doc.set("/_res/1", Value::from(0.5)).is_err());
+    }
+
+    #[test]
+    fn dictionaries_and_several_roots_show_by_name() {
+        let mut d = vec![2, 0x2F, 0, 0, 0, 0];
+        s16(&mut d, "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Int32, mscorlib]], mscorlib");
+        d.extend(0i32.to_le_bytes());
+        d.push(6);
+        d.extend(2i64.to_le_bytes());
+        for (k, v) in [("Gold", 5), ("Wood", 7)] {
+            d.extend([4, 0x2E]);
+            named_str(&mut d, "$k", k);
+            named_int(&mut d, "$v", v);
+            d.push(5);
+        }
+        d.extend([7, 5]);
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(*doc.view, serde_json::json!({"Gold": 5, "Wood": 7}));
+        doc.set("/Wood", Value::from(70)).unwrap();
+        assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view, doc.view);
+
+        // Two values written one after the other, each with a name.
+        let mut d = vec![];
+        for (i, name) in ["first", "second"].iter().enumerate() {
+            d.push(3);
+            s16(&mut d, name);
+            d.push(0x2F);
+            d.extend((i as i32).to_le_bytes());
+            s16(&mut d, "Game.Part, Assembly-CSharp");
+            named_int(&mut d, "value", i as i32);
+            d.push(5);
+        }
+        assert_eq!(*parse(&d).unwrap().view, serde_json::json!({"first": {"value": 0}, "second": {"value": 1}}));
     }
 
     #[test]
