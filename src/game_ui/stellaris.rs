@@ -3,9 +3,9 @@
 //! leader in full (`STELLARIS_FIELDS` in `fmt/pdx.rs`), however big the galaxy.
 
 use super::screens2::filter_box;
-use super::{fact, panel, words, GameCtx};
+use super::{columns, fact, panel, words, GameCtx};
 use crate::fmt::pdx::bodies::{self, Item};
-use crate::i18n::{tr, trf};
+use crate::i18n::{tr, tr_any, trf};
 use crate::json_view::pointer_escape;
 use crate::widgets::{self, ListBox};
 use eframe::egui::{self, Color32, RichText, Ui};
@@ -1332,6 +1332,41 @@ fn planet_row(ui: &mut Ui, cx: &mut GameCtx, pid: i64, player: i64, kinds: &[Str
 }
 
 /// The Leaders page: the player's leaders with their level and age.
+/// The three fields of research: what is being researched, how far it is and the stored points,
+/// then the names of the known technologies.
+pub fn research(ui: &mut Ui, cx: &mut GameCtx, player: i64) {
+    let base = format!("/country/{player}/tech_status");
+    panel(ui, "Research", |ui| {
+        if cx.get(&base).is_none() {
+            ui.weak(tr("This empire has no research in the save."));
+            return;
+        }
+        let fields = [("Physics", "physics_queue"), ("Society", "society_queue"), ("Engineering", "engineering_queue")];
+        columns(ui, 300.0, fields.len(), |ui, i| {
+            let (label, queue) = fields[i];
+            ui.strong(tr_any(label));
+            let now = format!("{base}/{queue}/0");
+            match cx.text(&format!("{now}/technology")) {
+                Some(t) => ui.label(words(t.trim_start_matches("tech_"))), // i18n-ok: a technology id from the save, made readable
+                None => ui.weak(tr("Nothing being researched")),
+            };
+            for (label, p) in [("Progress", format!("{now}/progress")), ("Stored points", format!("{base}/stored_techpoints/{i}"))] {
+                if cx.get(&p).is_some() {
+                    cx.row_fixed(ui, label, &p, 150.0, 110.0);
+                }
+            }
+            ui.add_space(6.0);
+        });
+        ui.weak(tr("A technology is finished when its progress reaches its cost. Stored points speed up research until they run out."));
+        ui.add_space(6.0);
+        let known: Vec<String> = match cx.get(&base) {
+            Some(Value::Object(m)) => m.iter().filter(|(k, _)| k.split(" (").next() == Some("technology")).filter_map(|(_, v)| Some(words(v.as_str()?.trim_start_matches("tech_")))).collect(),
+            _ => vec![],
+        };
+        super::paradox::known_list(ui, "st_known", known);
+    });
+}
+
 pub fn leaders(ui: &mut Ui, cx: &mut GameCtx, player: i64) {
     let mut rows: Vec<(String, String)> = match cx.get("/leaders") {
         Some(Value::Object(m)) => m

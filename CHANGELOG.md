@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Crusader Kings III: a full screen for your ruler. Edit gold, prestige, piety, skills, health and stress, swap personality, education and inherited traits by name, and do the same for your spouses and children.
+- Hearts of Iron IV: edit your generals', field marshals' and admirals' skills, party popularity, fuel, convoys and nuclear bombs.
+- Europa Universalis IV: edit the abilities of your ruler, heir, consort, generals and admirals, technology levels and estate loyalty. Compressed saves now open on your own country.
+- XCOM: Enemy Unknown and Enemy Within: edit scientists, engineers and each country's panic, or calm every country at once.
+- XCOM 2: set back the Avatar Project.
+- Civilization V: a new screen with every civilization's gold, the last turn, the victory conditions and the game options.
+- Civilization VII: a new screen with every civilization's gold and influence. Saves from current versions of the game work too.
+- Stellaris: edit the progress of what you are researching and your stored research points.
+- Europa Universalis V, Victoria 3 and Imperator: Rome: screens for the country you play, with its money, manpower, technology and rulers. Ironman saves work too.
 - Star Wars: Zero Company: new screen for credits, Intel, focus points, bonds, spare gear and zone influence.
 - Samson: A Tyndalston Story: new screen for money, debt, skill points, painkillers, health and adrenaline.
 - Heroes of Might and Magic: Olden Era: new screen for every side's resources and the heroes' movement, mana, experience and armies.
@@ -80,6 +89,8 @@
 - Several kinds of damaged file that could close the program are now refused with an error.
 - Screen readers now read the name of more fields, and Preferences and the Save manager start with the keyboard on their first control.
 - Notes on many game screens, warnings about risky values and the reasons a value is read-only now follow your language.
+- Fixed text that showed in the wrong language: folder hints and game screen descriptions in Japanese, and many location and event names in German, Spanish, French, Portuguese, Japanese and Chinese.
+- Super Mario Sunshine location names no longer show stray formatting codes.
 - More names are translated, RimWorld needs show as percentages, and Tears of the Kingdom lists more materials by name.
 - Final Fantasy XII The Zodiac Age: new game screen. Edit gil, levels, stats, jobs, licenses, gambits and gear, and set how many of every item and piece of loot you own.
 
