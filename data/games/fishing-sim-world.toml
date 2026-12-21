@@ -1,0 +1,20 @@
+name = "Fishing Sim World"
+tab = "Angler"
+accent = [60, 140, 170]
+kind = "Unreal Engine save (UserProfile)"
+markers = ["/PlayerData/lp", "/PlayerData/LoadOuts", "/PlayerData/TournamentInfo"]
+subtitle = 'FSWUserProfile.sav from AppData\Local\FishingGame\Saved\SaveGames. Points to spend, level and experience, and every species you caught with your best weight. Tackle stays in the Tree. Close the game first.'
+tiles = [
+    ["Points", "/PlayerData/lp"],
+    ["Level", "/PlayerData/Level"],
+    ["Experience", "/PlayerData/xp"],
+]
+
+[[tables]]
+title = "Fish caught"
+path = "/PlayerData/fish"
+name = ["/Name"]
+cols = [
+    ["Caught", "/Quantity"],
+    ["Best weight", "/BestWeight"],
+]

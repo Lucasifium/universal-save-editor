@@ -10,6 +10,33 @@
 - Torment: Tides of Numenera: new screen for shins, XP, health and stat pools of the whole party, and supplies.
 - Vampyr: new screen for shillings, XP, health, blood, ammunition, serums and crafting materials.
 - Might and Magic VII: new screen for gold, food, classes, attributes, resistances, skills and spells.
+- Cat Quest II: new screen for level, experience, gold and the levels of equipped gear and spells.
+- Death's Door: new screen for soul energy, stats, life seeds and shrine shards.
+- Monster Sanctuary: new screen for gold and the level, experience and skill points of every monster.
+- Wobbly Life: new screen for money.
+- Infernax: new screen for money, experience, levels, lives, keys and morality.
+- Tails of Iron: new screen for health, ammunition and unlocked weapon types.
+- Yooka-Laylee: new screen for Pagies, quills, boosters, extenders and Play Coins.
+- Yooka-Laylee and the Impossible Lair: new screen for quills, T.W.I.T. Coins and tonic ingredients.
+- Timespinner: new screen for money, experience and the health, aura and sand upgrades.
+- Startup Company: new screen for cash, experience, research points and the components in stock.
+- Hellpoint: new screen for axions, health and energy.
+- The Tenants: new screen for money, level, skill points and unlocks.
+- Minoria: new screen for money, level, health, attack and defense.
+- Momodora: Reverie Under the Moonlight: new screen for munny and health.
+- Morbid: The Seven Acolytes: new screen for experience, skill points, potions and blessing levels.
+- The Persistence: new screen for FAB chips, stem cells, Erebus tokens and DNA upgrades.
+- Grain Rot: new screen for scraps, gold, artifacts and the dungeon record.
+- Fishing Sim World: new screen for points, level, experience and the fish log.
+- This Is the Police: new screen for money, staff limits, faction standing and every officer.
+- This Is the Police 2: new screen for money, tabs, debt and the skills of every officer.
+- Shovel Knight: Treasure Trove: new screen for gold and the health and magic upgrades of each slot.
+- FNaF World: new screen for Faz Tokens and character levels.
+- Dead Age 2: new screen for medals and the level, points and health of your survivors.
+- Ultimate Fishing Simulator: new screen for money, level, experience and skill points.
+- Mr. Prepper: new screen for the count of every item you carry or store, money included.
+- Yoku's Island Express: new screen for fruit and the collected totals.
+- Volcanoids: new screen for the difficulty settings, health and inventory.
 - Persona 5 Royal: add Personas to Joker's empty slots and register any Persona in the compendium. Skill, weapon, gun and accessory names now match the game.
 - Persona 4 Golden: edit the party's levels, stats and skills, Social Link ranks and the compendium, and add new Personas. Setting a level sets its experience too.
 - Persona 3 Reload: edit items, difficulty, Personas and their skills, party stats and the compendium. Episode Aigis saves open too. Ken and Koromaru are no longer swapped.

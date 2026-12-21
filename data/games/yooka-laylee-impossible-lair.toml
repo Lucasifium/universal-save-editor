@@ -1,0 +1,16 @@
+name = "Yooka-Laylee and the Impossible Lair"
+tab = "Player"
+accent = [120, 90, 200]
+markers = ["/player/TrowzaTokenCount", "/player/QuillCount"]
+subtitle = 'slot-patch-0.dat (1, 2) from AppData\LocalLow\Playtonic Ltd\Yooka-Laylee and the Impossible Lair. Quills, T.W.I.T. Coins, tonic ingredients and play time. Close the game first.'
+tiles = [
+    ["Quills", "/player/QuillCount"],
+    ["T.W.I.T. Coins", "/player/TrowzaTokenCount"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Butterflies", "/player/ButterflyCount"],
+    ["Tonic ingredients", "/player/TonicIngredientsCount"],
+]

@@ -876,6 +876,659 @@ Pick a Persona in the empty place to add it, or None to let the last one go. The
 Nothing was saved: an unticked change can't be put back while another one stays. Untick both, or use Undo.
 = Hiçbir şey kaydedilmedi: işareti kaldırılan bir değişiklik, başka biri kaldıkça geri alınamaz. İkisinin de işaretini kaldır ya da Geri Al'ı kullan.
 
+# data/games, indies
+
+%USERPROFILE%\\AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and the Impossible Lair
+= %USERPROFILE%\AppData\LocalLow\Playtonic Ltd\Yooka-Laylee and the Impossible Lair
+
+0.save (1, 2) from Steam\\userdata\\<account>\\334940\\remote, or AppData\\Roaming\\Villa Gorilla\\Yoku's Island Express. Fruit, collected totals and what you carry. Close the game first.
+= Steam\userdata\<account>\334940\remote ya da AppData\Roaming\Villa Gorilla\Yoku's Island Express içindeki 0.save (1, 2). Meyveler ve toplananların toplamları. Önce oyunu kapat.
+
+A .sav file from AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves. The world's difficulty settings, and the health and inventory of the first player. The drillship's storage stays in the Tree. Close the game first.
+= AppData\LocalLow\Volcanoid\Volcanoids\Saves içindeki *.sav. Dünyanın zorluk ayarları ile ilk oyuncunun canı ve envanteri. Matkap gemisinin deposu Ağaç sekmesinde kalır. Önce oyunu kapat.
+
+Acolyte
+= Acolyte
+
+Alcoholism
+= Alkolizm
+
+Animdude
+= Animdude
+
+Attack group size
+= Saldırı grubu boyutu
+
+Aura upgrades
+= Aura yükseltmeleri
+
+Axions
+= Aksiyonlar
+
+Balloon Boy
+= Balloon Boy
+
+Best weight
+= En iyi ağırlık
+
+Blessing levels
+= Kutsama seviyeleri
+
+Bonnie
+= Bonnie
+
+Boxes
+= Kutular
+
+Bullets
+= Mermiler
+
+Butterflies
+= Kelebekler
+
+Butterfly Boosters found
+= Bulunan Butterfly Boosters
+
+Campaign+
+= Campaign+
+
+Casino chips spent
+= Harcanan kumarhane fişleri
+
+Casual mode
+= Rahat mod
+
+Cat's equipment
+= Kedinin ekipmanı
+
+Cat's spells
+= Kedinin büyüleri
+
+Caught
+= Yakalanan
+
+Character levels
+= Karakter seviyeleri
+
+Chica
+= Chica
+
+City Hall standing
+= Belediye ile ilişki
+
+Clones used
+= Kullanılan klonlar
+
+Coffee
+= Coffee
+
+Components and modules
+= Bileşenler ve modüller
+
+Crying Child
+= Crying Child
+
+Damage enemies take
+= Düşmanların aldığı hasar
+
+Damage players take
+= Oyuncuların aldığı hasar
+
+Dark matter level
+= Karanlık madde seviyesi
+
+Debt
+= Borç
+
+Defense group size
+= Savunma grubu boyutu
+
+Department
+= Departman
+
+Deposit richness
+= Yatak zenginliği
+
+Detective places
+= Dedektif kadrosu
+
+Dog's equipment
+= Köpeğin ekipmanı
+
+Dog's spells
+= Köpeğin büyüleri
+
+Dungeon level
+= Zindan seviyesi
+
+Dungeons lost
+= Kaybedilen zindanlar
+
+Dungeons won
+= Kazanılan zindanlar
+
+Endo-01
+= Endo-01
+
+Endo-02
+= Endo-02
+
+Endoplush
+= Endoplush
+
+Enemy drillship difficulty
+= Düşman matkap gemisi zorluğu
+
+Enemy respawn rate
+= Düşman yeniden doğma hızı
+
+Erebus tokens
+= Erebus jetonları
+
+Eruption frequency
+= Patlama sıklığı
+
+Expert storage
+= Uzman deposu
+
+FSWUserProfile.sav from AppData\\Local\\FishingGame\\Saved\\SaveGames. Points to spend, level and experience, and every species you caught with your best weight. Tackle stays in the Tree. Close the game first.
+= AppData\Local\FishingGame\Saved\SaveGames içindeki FSWUserProfile.sav. Puanlar, seviye, deneyim ve yakaladığın balıklar. Balıkçılık takımı Ağaç sekmesinde kalır. Önce oyunu kapat.
+
+Fab chips
+= FAB çipleri
+
+Faz Tokens
+= Faz Tokens
+
+Final quest completed
+= Son görev tamamlandı
+
+Four-month lease
+= Dört aylık kira
+
+Fourth bank offer
+= Dördüncü banka teklifi
+
+Foxy
+= Foxy
+
+Fredbear
+= Fredbear
+
+Freddy
+= Freddy
+
+Fruit collected in all
+= Toplanan toplam meyve
+
+Funtime Foxy
+= Funtime Foxy
+
+Game screen: FAB chips, stem cells, Erebus tokens and DNA upgrade levels for each game mode
+= Oyun ekranı: her oyun modu için FAB çipleri, kök hücreler, Erebus jetonları ve DNA seviyeleri
+
+Game screen: Faz Tokens and the level of every character
+= Oyun ekranı: Faz Tokens ve her karakterin seviyesi
+
+Game screen: axions, health, energy and the healing charge
+= Oyun ekranı: aksiyonlar, can, enerji ve iyileştirme yükü
+
+Game screen: cash, experience, research points and every component and module in stock
+= Oyun ekranı: para, deneyim, araştırma puanları ve stoktaki tüm bileşenler ile modüller
+
+Game screen: experience, skill points, sanity, potions and the level of every blessing
+= Oyun ekranı: deneyim, yetenek puanları, akıl sağlığı, iksirler ve her kutsamanın seviyesi
+
+Game screen: fruit and the collected totals
+= Oyun ekranı: meyveler ve toplananların toplamları
+
+Game screen: gold and the health and magic upgrades of every save slot, and the Showdown gems
+= Oyun ekranı: her slotun altını, can ve büyü yükseltmeleri ve Showdown mücevherleri
+
+Game screen: gold, and the level, experience and skill points of every monster you keep
+= Oyun ekranı: altın ve sahip olduğun her canavarın seviyesi, deneyimi ve yetenek puanları
+
+Game screen: health, ammunition and the unlocked weapon types
+= Oyun ekranı: can, cephane ve açılmış silah türleri
+
+Game screen: level, experience, gold, New Game+ and the levels of the gear and spells both heroes have on
+= Oyun ekranı: seviye, deneyim, altın, New Game+ ve iki kahramanın üzerindeki ekipman ile büyülerin seviyeleri
+
+Game screen: money for each player of the save
+= Oyun ekranı: kayıttaki her oyuncunun parası
+
+Game screen: money, experience, and the health, aura and sand upgrades
+= Oyun ekranı: para, deneyim ve can, aura, kum yükseltmeleri
+
+Game screen: money, experience, power, life and magic levels, lives, keys and morality of each save slot
+= Oyun ekranı: her slotun parası, deneyimi, güç, yaşam ve büyü seviyeleri, canları, anahtarları ve ahlakı
+
+Game screen: money, level, experience, maximum health and the attack and defense figures
+= Oyun ekranı: para, seviye, deneyim, azami can ile saldırı ve savunma değerleri
+
+Game screen: money, level, experience, score and skill points
+= Oyun ekranı: para, seviye, deneyim, skor ve yetenek puanları
+
+Game screen: money, level, experience, skill points and unlocked leases, bank offers and storage
+= Oyun ekranı: para, seviye, deneyim, yetenek puanları ve açılmış kira sözleşmeleri, banka teklifleri ile depolar
+
+Game screen: money, salary, the staff limit, the standing with City Hall and the mafia, and every officer and detective
+= Oyun ekranı: para, maaş, personel sınırı, belediye ve mafya ile ilişki, tüm memurlar ve dedektifler
+
+Game screen: money, tabs, debt and the skills of every officer
+= Oyun ekranı: para, Tabs, borç ve tüm memurların yetenekleri
+
+Game screen: munny, health and maximum health
+= Oyun ekranı: munny, can ve azami can
+
+Game screen: points, level, experience and the fish you caught
+= Oyun ekranı: puanlar, seviye, deneyim ve yakaladığın balıklar
+
+Game screen: quills, T.W.I.T. Coins, butterflies and tonic ingredients
+= Oyun ekranı: tüyler, T.W.I.T. Coins, kelebekler ve tonik malzemeleri
+
+Game screen: scraps, gold and artifacts in the stash, the day and the dungeon record
+= Oyun ekranı: zuladaki hurda, altın ve eserler, gün ve zindan karnesi
+
+Game screen: soul energy, the four stats, life seeds and shrine shards
+= Oyun ekranı: ruh enerjisi, dört nitelik, yaşam tohumları ve tapınak parçaları
+
+Game screen: the day, the workbench level and the count of every item in the backpack and boxes
+= Oyun ekranı: gün, tezgâh seviyesi ve sırt çantası ile kutulardaki her eşyanın sayısı
+
+Game screen: the medals, and the level, experience, points, health and stamina of everyone in the camp
+= Oyun ekranı: madalyalar ve kamptaki herkesin seviyesi, deneyimi, puanları, canı ve dayanıklılığı
+
+Game screen: the world's difficulty settings and the first player's health and inventory
+= Oyun ekranı: dünyanın zorluk ayarları ile ilk oyuncunun canı ve envanteri
+
+Game screen: unspent Pagies, quills paid to Trowzer, and the booster, extender and Play Coin totals
+= Oyun ekranı: harcanmamış Pagies, Trowzer'a ödenen tüyler ve Booster, Extender, Play Coin toplamları
+
+Gas tanks
+= Gaz tankları
+
+Golden Freddy
+= Golden Freddy
+
+Gunslinger
+= Gunslinger
+
+Healer
+= Healer
+
+Healing charge
+= İyileştirme yükü
+
+Health level
+= Can seviyesi
+
+Health upgrades
+= Can yükseltmeleri
+
+Imperial units
+= İngiliz birimleri
+
+JJ
+= JJ
+
+Jack Boyd
+= Jack Boyd
+
+Jack-O-Bonnie
+= Jack-O-Bonnie
+
+Jack-O-Chica
+= Jack-O-Chica
+
+Krombi
+= Krombi
+
+Landmark group size
+= Simge yapı grubu boyutu
+
+Largest salary
+= En yüksek maaş
+
+Laziness
+= Tembellik
+
+Life seeds
+= Yaşam tohumları
+
+Mafia standing
+= Mafya ile ilişki
+
+Magic shards not used yet
+= Kullanılmamış büyü parçaları
+
+Magic upgrades
+= Büyü yükseltmeleri
+
+Mangle
+= Mangle
+
+Marionette
+= Marionette
+
+Master storage
+= Usta deposu
+
+Maximum gas
+= Azami gaz
+
+Medium storage
+= Orta depo
+
+Melee level
+= Yakın dövüş seviyesi
+
+Monsters in storage
+= Depodaki canavarlar
+
+Monsters on the farm
+= Çiftlikteki canavarlar
+
+Mr. Chipper
+= Mr. Chipper
+
+Negotiation
+= Müzakere
+
+Nightmare BB
+= Nightmare BB
+
+Nightmare Bonnie
+= Nightmare Bonnie
+
+Nightmare Chica
+= Nightmare Chica
+
+Nightmare Foxy
+= Nightmare Foxy
+
+Nightmare Fredbear
+= Nightmare Fredbear
+
+Nightmare Freddy
+= Nightmare Freddy
+
+Nightmarionne
+= Nightmarionne
+
+Officer places
+= Memur kadrosu
+
+Officers and detectives
+= Memurlar ve dedektifler
+
+Open houses completed
+= Tamamlanan ev gezmeleri
+
+PROFILE_0 (one file per profile) from AppData\\LocalLow\\PlayWay\\UltimateFishing. Money, level, experience, score and skill points. Rods, reels and bait stay in the Tree. Close the game first.
+= AppData\LocalLow\PlayWay\UltimateFishing içindeki PROFILE_0 (profil başına bir dosya). Para, seviye, deneyim, skor ve yetenek puanları. Oltalar, makaralar ve yemler Ağaç sekmesinde kalır. Önce oyunu kapat.
+
+Paper Pals
+= Paper Pals
+
+People in the camp
+= Kamptaki insanlar
+
+Phantom BB
+= Phantom BB
+
+Phantom Chica
+= Phantom Chica
+
+Phantom Foxy
+= Phantom Foxy
+
+Phantom Freddy
+= Phantom Freddy
+
+Phantom Mangle
+= Phantom Mangle
+
+Phantom Marionette
+= Phantom Marionette
+
+Play Coins found
+= Bulunan Play Coins
+
+PlayerProfile.JSON from the game's install folder, TOI_Data\\Resources\\SaveFiles. Health, ammunition, difficulty and the weapon types you can use. Close the game first.
+= <oyun klasörü>\TOI_Data\Resources\SaveFiles içindeki PlayerProfile.JSON. Can, cephane ve açılmış silah türleri. Önce oyunu kapat.
+
+Plushtrap
+= Plushtrap
+
+Power Extenders found
+= Bulunan Power Extenders
+
+Power level
+= Güç seviyesi
+
+Professionalism
+= Profesyonellik
+
+Purpleguy
+= Purpleguy
+
+Quest group size
+= Görev grubu boyutu
+
+Quills
+= Tüyler
+
+Quills paid to Trowzer
+= Trowzer'a ödenen tüyler
+
+RWQFSFASXC
+= RWQFSFASXC
+
+Renting single rooms
+= Tek oda kiralama
+
+SWAT effectiveness
+= SWAT etkinliği
+
+SWAT endurance
+= SWAT dayanıklılığı
+
+Sand upgrades
+= Kum yükseltmeleri
+
+Sane
+= Sane
+
+Sanity potions
+= Akıl sağlığı iksirleri
+
+Save.xml from AppData\\LocalLow\\Weappy\\This Is The Police 2. The last finished day, which is the one Continue loads: money, tabs, debt and the skills, energy and experience of every officer. Close the game first.
+= AppData\LocalLow\Weappy\This Is The Police 2 içindeki Save.xml. Devam Et'in yüklediği son tamamlanan gün düzenlenir. Para, Tabs, borç ve tüm memurların yetenekleri. Önce oyunu kapat.
+
+Save.xml from AppData\\LocalLow\\Weappy\\This Is The Police. The last finished day, which is the one Continue loads: money, salary, staff limit, the standing with City Hall and the mafia, and every officer and detective. Close the game first.
+= AppData\LocalLow\Weappy\This Is The Police içindeki Save.xml. Devam Et'in yüklediği son tamamlanan gün düzenlenir. Para, maaş, personel sınırı, belediye ve mafya ile ilişki, tüm memurlar ve dedektifler. Önce oyunu kapat.
+
+Save1.json (one file per slot) from AppData\\LocalLow\\SilentDreams\\DeadAge2. Level, experience, talent and attribute points, health and stamina of the party and the people in your camp, and the medals kept between runs. Close the game first.
+= AppData\LocalLow\SilentDreams\DeadAge2 içindeki Save1.json (slot başına bir dosya). Madalyalar ve kamptaki herkesin seviyesi, deneyimi, puanları, canı ve dayanıklılığı. Önce oyunu kapat.
+
+SaveGame_0_0.sav (the host's save) from AppData\\Local\\Helden\\Saved\\SaveGames. The scraps, gold and artifacts in the stash, the day and the dungeon record. Close the game first.
+= AppData\Local\Helden\Saved\SaveGames içindeki SaveGame_0_0.sav (ev sahibinin kaydı). Zuladaki hurda, altın ve eserler, gün ve zindan karnesi. Önce oyunu kapat.
+
+Save_slot1.sav (2, 3) from AppData\\LocalLow\\Acid Nerve\\DeathsDoor\\SAVEDATA. Soul energy, the four stats, life seeds and shrine shards. Close the game first.
+= AppData\LocalLow\Acid Nerve\DeathsDoor\SAVEDATA içindeki Save_slot1.sav (2, 3). Ruh enerjisi, dört nitelik, yaşam tohumları ve tapınak parçaları. Önce oyunu kapat.
+
+Savegame1.dat (one file per slot) from Documents\\My Games\\Monster Sanctuary\\<user id>. Gold, and the level, experience and skill points of every monster in your party, storage and on the farm. Items are kept as numbers and stay in the Tree. Close the game first.
+= Documents\My Games\Monster Sanctuary\<user id> içindeki Savegame1.dat (slot başına bir dosya). Altın ve sahip olduğun her canavarın seviyesi, deneyimi ve yetenek puanları. Eşyalar numara olarak saklanır ve Ağaç sekmesinde kalır. Önce oyunu kapat.
+
+Scraps
+= Hurdalar
+
+Second bank offer
+= İkinci banka teklifi
+
+Shadow
+= Shadow
+
+Shadow Freddy
+= Shadow Freddy
+
+Shooting
+= Atıcılık
+
+Showdown gems
+= Showdown mücevherleri
+
+Shroomer
+= Shroomer
+
+Six-month lease
+= Altı aylık kira
+
+Slot 10
+= Slot 10
+
+Slugs exploded
+= Patlatılan sümüklü böcekler
+
+Soul energy
+= Ruh enerjisi
+
+Spears
+= Mızraklar
+
+Spring Bonnie
+= Spring Bonnie
+
+Springtrap
+= Springtrap
+
+Stealth level
+= Sinsilik seviyesi
+
+Stem cells
+= Kök hücreler
+
+Stoutness
+= Stoutness
+
+Survivalist
+= Survivalist
+
+SystemPlayer.sav (and LocalPlayer_2 to 4 for split-screen players) from AppData\\LocalLow\\RubberBandGames\\Wobbly Life\\Save. The money of that player. Clothes, pets and presents are kept as ids and stay in the Tree. Close the game first.
+= AppData\LocalLow\RubberBandGames\Wobbly Life\Save içindeki SystemPlayer.sav (bölünmüş ekranda LocalPlayer_2-4). Kayıttaki her oyuncunun parası. Kıyafetler, evcil hayvanlar ve hediyeler numara olarak saklanır ve Ağaç sekmesinde kalır. Önce oyunu kapat.
+
+SystemPlayer.sav, LocalPlayer_2.sav (split screen)
+= SystemPlayer.sav, LocalPlayer_2.sav (bölünmüş ekran)
+
+T.W.I.T. Coins
+= T.W.I.T. Coins
+
+TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experience, kills and the health, aura and sand upgrades you found. Items are kept as numbers and stay in the Tree. Close the game first.
+= Saved Games\Timespinner\Timespinner\AllPlayers içindeki TSSave.sav. Para, deneyim ve can, aura, kum yükseltmeleri. Eşyalar numara olarak saklanır ve Ağaç sekmesinde kalır. Önce oyunu kapat.
+
+Tabs
+= Tabs
+
+Tenants housed
+= Yerleştirilen kiracılar
+
+The .hp file of your character from AppData\\LocalLow\\Cradle Games\\Hellpoint. Axions, health and energy. Items are kept as ids and stay in the Tree. Close the game first.
+= AppData\LocalLow\Cradle Games\Hellpoint içindeki *.hp. Aksiyonlar, can, enerji ve iyileştirme yükü. Eşyalar numara olarak saklanır ve Ağaç sekmesinde kalır. Önce oyunu kapat.
+
+The .prp file of your game from the Saves folder in the game's install folder. The day, the workbench level and the count of every item you carry or keep in boxes, with money among them. Close the game first.
+= <oyun klasörü>\Saves içindeki *.prp. Gün, tezgâh seviyesi ve sırt çantası ile kutulardaki her eşyanın sayısı. Önce oyunu kapat.
+
+Third bank offer
+= Üçüncü banka teklifi
+
+Tonic ingredients
+= Tonik malzemeleri
+
+Toy Bonnie
+= Toy Bonnie
+
+Toy Chica
+= Toy Chica
+
+Toy Freddy
+= Toy Freddy
+
+Twelve-month lease
+= On iki aylık kira
+
+Two-handed hammers
+= Çift elli çekiçler
+
+Two-handed spears
+= Çift elli mızraklar
+
+Two-handed swords
+= Çift elli kılıçlar
+
+Two-month lease
+= İki aylık kira
+
+Unlocked weapons
+= Açılmış silahlar
+
+Unspent Pagies
+= Harcanmamış Pagies
+
+Vitality shards not used yet
+= Kullanılmamış canlılık parçaları
+
+Warnings received
+= Alınan uyarılar
+
+Withered Bonnie
+= Withered Bonnie
+
+Withered Chica
+= Withered Chica
+
+Withered Foxy
+= Withered Foxy
+
+Withered Freddy
+= Withered Freddy
+
+fnafw1 (2, 3) from AppData\\Roaming\\MMFApplications. Faz Tokens and the level of every character you have. Close the game first.
+= AppData\Roaming\MMFApplications içindeki fnafw1 (2, 3). Faz Tokens ve her karakterin seviyesi. Önce oyunu kapat.
+
+infernax.666 from AppData\\LocalLow\\Berzerk Studio\\Infernax. For each save slot: money, experience, power, life and magic levels, lives, keys and morality. Close the game first.
+= AppData\LocalLow\Berzerk Studio\Infernax içindeki infernax.666. Her slotun parası, deneyimi, güç, yaşam ve büyü seviyeleri, canları, anahtarları ve ahlakı. Önce oyunu kapat.
+
+persistencesaveslot from Steam\\userdata\\<account>\\1140100\\remote. FAB chips, stem cells, Erebus tokens and the four DNA upgrade levels, for the campaign, Survivalist and Campaign+. Close the game first.
+= Steam\userdata\<account>\1140100\remote içindeki persistencesaveslot. Her oyun modu için FAB çipleri, kök hücreler, Erebus jetonları ve DNA seviyeleri. Önce oyunu kapat.
+
+profile0.msav (one file per slot) from AppData\\Local\\Morbid\\savegame. Experience, skill points, sanity, potions and the level of every blessing. Close the game first.
+= AppData\Local\Morbid\savegame içindeki profile0.msav (slot başına bir dosya). Deneyim, yetenek puanları, akıl sağlığı, iksirler ve her kutsamanın seviyesi. Önce oyunu kapat.
+
+save0.sav (one file per slot) from AppData\\LocalLow\\Ancient Forge Studio\\The Tenants\\Save Files. Money, level, experience, skill points and the leases, bank offers and storage you unlocked. Close the game first.
+= AppData\LocalLow\Ancient Forge Studio\The Tenants\Save Files içindeki save0.sav (slot başına bir dosya). Para, seviye, deneyim, yetenek puanları ve açılmış kira sözleşmeleri, banka teklifleri ile depolar. Önce oyunu kapat.
+
+save0.sav (one file per slot) from AppData\\LocalLow\\BOMBSERVICE\\Minoria\\saves. Money, level, experience, maximum health and the attack and defense figures. Items are kept as numbers and stay in the Tree. Close the game first.
+= AppData\LocalLow\BOMBSERVICE\Minoria\saves içindeki save0.sav (slot başına bir dosya). Para, seviye, deneyim, azami can ile saldırı ve savunma değerleri. Eşyalar numara olarak saklanır ve Ağaç sekmesinde kalır. Önce oyunu kapat.
+
+save_file1.dat (one file per slot) from Documents\\Cat Quest II. Level, experience, gold, New Game+ and the levels of the gear and spells both heroes have on. Close the game first.
+= Documents\Cat Quest II içindeki save_file1.dat (slot başına bir dosya). Seviye, deneyim, altın, New Game+ ve iki kahramanın üzerindeki ekipman ile büyülerin seviyeleri. Önce oyunu kapat.
+
+savedata.bin from AppData\\Roaming\\Yacht Club Games\\Shovel Knight. Gold and the health and magic upgrades of the first ten save slots, and the gems of Shovel Knight Showdown. Close the game first.
+= AppData\Roaming\Yacht Club Games\Shovel Knight içindeki savedata.bin. Her slotun altını, can ve büyü yükseltmeleri ve Showdown mücevherleri. Önce oyunu kapat.
+
+sg_<company>.json from Saved Games\\Startup Company. Cash, experience, research points and the components and modules in stock. Close the game first.
+= Saved Games\Startup Company içindeki sg_<company>.json. Para, deneyim, araştırma puanları ve stoktaki tüm bileşenler ile modüller. Önce oyunu kapat.
+
+slot-patch-0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and the Impossible Lair. Quills, T.W.I.T. Coins, tonic ingredients and play time. Close the game first.
+= AppData\LocalLow\Playtonic Ltd\Yooka-Laylee and the Impossible Lair içindeki slot-patch-0.dat (1, 2). Tüyler, T.W.I.T. Coins, kelebekler ve tonik malzemeleri. Önce oyunu kapat.
+
+slot0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee. Unspent Pagies, the quills already paid to Trowzer, and the health, energy and play coin totals. What you collected in each world stays in the Tree. Close the game first.
+= AppData\LocalLow\Playtonic Ltd\Yooka-Laylee içindeki slot0.dat (1, 2). Harcanmamış Pagies, Trowzer'a ödenen tüyler ve Booster, Extender, Play Coin toplamları. Her dünyada topladıkların Ağaç sekmesinde kalır. Önce oyunu kapat.
+
+slot1.sav (one file per slot) from AppData\\Local\\MomodoraRUtM. Munny, health and maximum health. Items are kept as numbers and stay in the Tree. Close the game first.
+= AppData\Local\MomodoraRUtM içindeki slot1.sav (slot başına bir dosya). Munny, can ve azami can. Eşyalar numara olarak saklanır ve Ağaç sekmesinde kalır. Önce oyunu kapat.
+
 # src/game_ui/ffpr.rs, src/formats.rs
 
 The Sims 4 save: the file grows when you save. Close the game first.

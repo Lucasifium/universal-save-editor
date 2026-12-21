@@ -1,0 +1,34 @@
+name = "Dead Age 2"
+tab = "Camp"
+accent = [140, 160, 60]
+markers = ["/camp/playerResorces", "/persistentManager/medals"]
+subtitle = 'Save1.json (one file per slot) from AppData\LocalLow\SilentDreams\DeadAge2. Level, experience, talent and attribute points, health and stamina of the party and the people in your camp, and the medals kept between runs. Close the game first.'
+tiles = [
+    ["Medals", "/persistentManager/medals"],
+]
+
+[[tables]]
+title = "Party"
+path = "/camp/party"
+name = ["/characterId"]
+cols = [
+    ["Level", "/level"],
+    ["Experience", "/exp"],
+    ["Talent points", "/talentPoints"],
+    ["Attribute points", "/attributePoints"],
+    ["Health", "/healthPoints"],
+    ["Stamina", "/stamina"],
+]
+
+[[tables]]
+title = "People in the camp"
+path = "/camp/inhabitants"
+name = ["/characterId"]
+cols = [
+    ["Level", "/level"],
+    ["Experience", "/exp"],
+    ["Talent points", "/talentPoints"],
+    ["Attribute points", "/attributePoints"],
+    ["Health", "/healthPoints"],
+    ["Stamina", "/stamina"],
+]

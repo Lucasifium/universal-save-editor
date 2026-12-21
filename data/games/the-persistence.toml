@@ -1,0 +1,45 @@
+name = "The Persistence"
+tab = "Clone"
+accent = [70, 120, 200]
+kind = "Unreal Engine save (PersistenceSaveGame)"
+markers = ["/CoreGameData/CoreStats/FabChips", "/CoreGameData/CoreStats/StemCells"]
+subtitle = 'persistencesaveslot from Steam\userdata\<account>\1140100\remote. FAB chips, stem cells, Erebus tokens and the four DNA upgrade levels, for the campaign, Survivalist and Campaign+. Close the game first.'
+
+[[sections]]
+title = "Campaign"
+rows = [
+    ["Fab chips", "/CoreGameData/CoreStats/FabChips"],
+    ["Stem cells", "/CoreGameData/CoreStats/StemCells"],
+    ["Erebus tokens", "/CoreGameData/CoreStats/ErebusTokens"],
+    ["Health level", "/CoreGameData/CoreStats/DNASequencerSettings/HealthLevel"],
+    ["Dark matter level", "/CoreGameData/CoreStats/DNASequencerSettings/DarkMatterLevel"],
+    ["Melee level", "/CoreGameData/CoreStats/DNASequencerSettings/MeleeLevel"],
+    ["Stealth level", "/CoreGameData/CoreStats/DNASequencerSettings/QuietnessLevel"],
+    ["Clones used", "/CoreGameData/CoreStats/LifeCycle"],
+]
+
+[[sections]]
+title = "Survivalist"
+rows = [
+    ["Fab chips", "/CoreGameData_Survivalist/CoreStats/FabChips"],
+    ["Stem cells", "/CoreGameData_Survivalist/CoreStats/StemCells"],
+    ["Erebus tokens", "/CoreGameData_Survivalist/CoreStats/ErebusTokens"],
+    ["Health level", "/CoreGameData_Survivalist/CoreStats/DNASequencerSettings/HealthLevel"],
+    ["Dark matter level", "/CoreGameData_Survivalist/CoreStats/DNASequencerSettings/DarkMatterLevel"],
+    ["Melee level", "/CoreGameData_Survivalist/CoreStats/DNASequencerSettings/MeleeLevel"],
+    ["Stealth level", "/CoreGameData_Survivalist/CoreStats/DNASequencerSettings/QuietnessLevel"],
+    ["Clones used", "/CoreGameData_Survivalist/CoreStats/LifeCycle"],
+]
+
+[[sections]]
+title = "Campaign+"
+rows = [
+    ["Fab chips", "/CoreGameData_CampaignPlus/CoreStats/FabChips"],
+    ["Stem cells", "/CoreGameData_CampaignPlus/CoreStats/StemCells"],
+    ["Erebus tokens", "/CoreGameData_CampaignPlus/CoreStats/ErebusTokens"],
+    ["Health level", "/CoreGameData_CampaignPlus/CoreStats/DNASequencerSettings/HealthLevel"],
+    ["Dark matter level", "/CoreGameData_CampaignPlus/CoreStats/DNASequencerSettings/DarkMatterLevel"],
+    ["Melee level", "/CoreGameData_CampaignPlus/CoreStats/DNASequencerSettings/MeleeLevel"],
+    ["Stealth level", "/CoreGameData_CampaignPlus/CoreStats/DNASequencerSettings/QuietnessLevel"],
+    ["Clones used", "/CoreGameData_CampaignPlus/CoreStats/LifeCycle"],
+]

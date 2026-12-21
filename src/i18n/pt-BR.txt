@@ -876,6 +876,659 @@ Pick a Persona in the empty place to add it, or None to let the last one go. The
 Nothing was saved: an unticked change can't be put back while another one stays. Untick both, or use Undo.
 = Nada foi salvo: uma alteração desmarcada não pode ser desfeita enquanto outra permanecer. Desmarque as duas ou use Desfazer.
 
+# data/games, indies
+
+%USERPROFILE%\\AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and the Impossible Lair
+= %USERPROFILE%\AppData\LocalLow\Playtonic Ltd\Yooka-Laylee and the Impossible Lair
+
+0.save (1, 2) from Steam\\userdata\\<account>\\334940\\remote, or AppData\\Roaming\\Villa Gorilla\\Yoku's Island Express. Fruit, collected totals and what you carry. Close the game first.
+= 0.save (1, 2) de Steam\userdata\<account>\334940\remote ou AppData\Roaming\Villa Gorilla\Yoku's Island Express. Frutas e os totais do que foi coletado. Feche o jogo primeiro.
+
+A .sav file from AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves. The world's difficulty settings, and the health and inventory of the first player. The drillship's storage stays in the Tree. Close the game first.
+= *.sav de AppData\LocalLow\Volcanoid\Volcanoids\Saves. As configurações de dificuldade do mundo e a vida e o inventário do primeiro jogador. O depósito da nave perfuradora fica na Árvore. Feche o jogo primeiro.
+
+Acolyte
+= Acolyte
+
+Alcoholism
+= Alcoolismo
+
+Animdude
+= Animdude
+
+Attack group size
+= Tamanho do grupo de ataque
+
+Aura upgrades
+= Melhorias de aura
+
+Axions
+= Áxions
+
+Balloon Boy
+= Balloon Boy
+
+Best weight
+= Melhor peso
+
+Blessing levels
+= Níveis das bênçãos
+
+Bonnie
+= Bonnie
+
+Boxes
+= Caixas
+
+Bullets
+= Balas
+
+Butterflies
+= Borboletas
+
+Butterfly Boosters found
+= Butterfly Boosters encontrados
+
+Campaign+
+= Campaign+
+
+Casino chips spent
+= Fichas de cassino gastas
+
+Casual mode
+= Modo casual
+
+Cat's equipment
+= Equipamento do gato
+
+Cat's spells
+= Feitiços do gato
+
+Caught
+= Pescados
+
+Character levels
+= Níveis dos personagens
+
+Chica
+= Chica
+
+City Hall standing
+= Relação com a prefeitura
+
+Clones used
+= Clones usados
+
+Coffee
+= Coffee
+
+Components and modules
+= Componentes e módulos
+
+Crying Child
+= Crying Child
+
+Damage enemies take
+= Dano que os inimigos sofrem
+
+Damage players take
+= Dano que os jogadores sofrem
+
+Dark matter level
+= Nível de matéria escura
+
+Debt
+= Dívida
+
+Defense group size
+= Tamanho do grupo de defesa
+
+Department
+= Departamento
+
+Deposit richness
+= Riqueza das jazidas
+
+Detective places
+= Vagas de detetives
+
+Dog's equipment
+= Equipamento do cachorro
+
+Dog's spells
+= Feitiços do cachorro
+
+Dungeon level
+= Nível da masmorra
+
+Dungeons lost
+= Masmorras perdidas
+
+Dungeons won
+= Masmorras vencidas
+
+Endo-01
+= Endo-01
+
+Endo-02
+= Endo-02
+
+Endoplush
+= Endoplush
+
+Enemy drillship difficulty
+= Dificuldade das naves perfuradoras inimigas
+
+Enemy respawn rate
+= Taxa de reaparecimento dos inimigos
+
+Erebus tokens
+= Fichas Erebus
+
+Eruption frequency
+= Frequência das erupções
+
+Expert storage
+= Depósito avançado
+
+FSWUserProfile.sav from AppData\\Local\\FishingGame\\Saved\\SaveGames. Points to spend, level and experience, and every species you caught with your best weight. Tackle stays in the Tree. Close the game first.
+= FSWUserProfile.sav de AppData\Local\FishingGame\Saved\SaveGames. Pontos, nível, experiência e os peixes pescados. O equipamento de pesca fica na Árvore. Feche o jogo primeiro.
+
+Fab chips
+= Chips FAB
+
+Faz Tokens
+= Faz Tokens
+
+Final quest completed
+= Missão final concluída
+
+Four-month lease
+= Contrato de quatro meses
+
+Fourth bank offer
+= Quarta oferta do banco
+
+Foxy
+= Foxy
+
+Fredbear
+= Fredbear
+
+Freddy
+= Freddy
+
+Fruit collected in all
+= Frutas coletadas no total
+
+Funtime Foxy
+= Funtime Foxy
+
+Game screen: FAB chips, stem cells, Erebus tokens and DNA upgrade levels for each game mode
+= Tela do jogo: chips FAB, células-tronco, fichas Erebus e níveis de DNA de cada modo de jogo
+
+Game screen: Faz Tokens and the level of every character
+= Tela do jogo: Faz Tokens e o nível de cada personagem
+
+Game screen: axions, health, energy and the healing charge
+= Tela do jogo: áxions, vida, energia e a carga de cura
+
+Game screen: cash, experience, research points and every component and module in stock
+= Tela do jogo: dinheiro, experiência, pontos de pesquisa e todos os componentes e módulos em estoque
+
+Game screen: experience, skill points, sanity, potions and the level of every blessing
+= Tela do jogo: experiência, pontos de habilidade, sanidade, poções e o nível de cada bênção
+
+Game screen: fruit and the collected totals
+= Tela do jogo: frutas e os totais do que foi coletado
+
+Game screen: gold and the health and magic upgrades of every save slot, and the Showdown gems
+= Tela do jogo: ouro e as melhorias de vida e magia de cada slot, e as gemas de Showdown
+
+Game screen: gold, and the level, experience and skill points of every monster you keep
+= Tela do jogo: ouro, e o nível, a experiência e os pontos de habilidade de todos os seus monstros
+
+Game screen: health, ammunition and the unlocked weapon types
+= Tela do jogo: vida, munição e os tipos de arma desbloqueados
+
+Game screen: level, experience, gold, New Game+ and the levels of the gear and spells both heroes have on
+= Tela do jogo: nível, experiência, ouro, New Game+ e os níveis do equipamento e dos feitiços em uso pelos dois heróis
+
+Game screen: money for each player of the save
+= Tela do jogo: dinheiro de cada jogador do save
+
+Game screen: money, experience, and the health, aura and sand upgrades
+= Tela do jogo: dinheiro, experiência e as melhorias de vida, aura e areia
+
+Game screen: money, experience, power, life and magic levels, lives, keys and morality of each save slot
+= Tela do jogo: dinheiro, experiência, níveis de poder, vida e magia, vidas, chaves e moralidade de cada slot
+
+Game screen: money, level, experience, maximum health and the attack and defense figures
+= Tela do jogo: dinheiro, nível, experiência, vida máxima e os valores de ataque e defesa
+
+Game screen: money, level, experience, score and skill points
+= Tela do jogo: dinheiro, nível, experiência, pontuação e pontos de habilidade
+
+Game screen: money, level, experience, skill points and unlocked leases, bank offers and storage
+= Tela do jogo: dinheiro, nível, experiência, pontos de habilidade e os contratos, ofertas do banco e depósitos desbloqueados
+
+Game screen: money, salary, the staff limit, the standing with City Hall and the mafia, and every officer and detective
+= Tela do jogo: dinheiro, salário, limite de pessoal, relação com a prefeitura e a máfia, e todos os policiais e detetives
+
+Game screen: money, tabs, debt and the skills of every officer
+= Tela do jogo: dinheiro, Tabs, dívida e as habilidades de todos os policiais
+
+Game screen: munny, health and maximum health
+= Tela do jogo: munny, vida e vida máxima
+
+Game screen: points, level, experience and the fish you caught
+= Tela do jogo: pontos, nível, experiência e os peixes pescados
+
+Game screen: quills, T.W.I.T. Coins, butterflies and tonic ingredients
+= Tela do jogo: penas, T.W.I.T. Coins, borboletas e ingredientes de tônicos
+
+Game screen: scraps, gold and artifacts in the stash, the day and the dungeon record
+= Tela do jogo: sucatas, ouro e artefatos do estoque, o dia e o histórico de masmorras
+
+Game screen: soul energy, the four stats, life seeds and shrine shards
+= Tela do jogo: energia de almas, os quatro atributos, sementes de vida e fragmentos de santuário
+
+Game screen: the day, the workbench level and the count of every item in the backpack and boxes
+= Tela do jogo: o dia, o nível da bancada e a quantidade de cada item na mochila e nas caixas
+
+Game screen: the medals, and the level, experience, points, health and stamina of everyone in the camp
+= Tela do jogo: as medalhas, e o nível, a experiência, os pontos, a vida e o vigor de todos no acampamento
+
+Game screen: the world's difficulty settings and the first player's health and inventory
+= Tela do jogo: as configurações de dificuldade do mundo e a vida e o inventário do primeiro jogador
+
+Game screen: unspent Pagies, quills paid to Trowzer, and the booster, extender and Play Coin totals
+= Tela do jogo: Pagies não gastas, penas pagas a Trowzer e os totais de Boosters, Extenders e Play Coins
+
+Gas tanks
+= Tanques de gás
+
+Golden Freddy
+= Golden Freddy
+
+Gunslinger
+= Gunslinger
+
+Healer
+= Healer
+
+Healing charge
+= Carga de cura
+
+Health level
+= Nível de vida
+
+Health upgrades
+= Melhorias de vida
+
+Imperial units
+= Unidades imperiais
+
+JJ
+= JJ
+
+Jack Boyd
+= Jack Boyd
+
+Jack-O-Bonnie
+= Jack-O-Bonnie
+
+Jack-O-Chica
+= Jack-O-Chica
+
+Krombi
+= Krombi
+
+Landmark group size
+= Tamanho do grupo nos marcos
+
+Largest salary
+= Maior salário
+
+Laziness
+= Preguiça
+
+Life seeds
+= Sementes de vida
+
+Mafia standing
+= Relação com a máfia
+
+Magic shards not used yet
+= Fragmentos de magia não usados
+
+Magic upgrades
+= Melhorias de magia
+
+Mangle
+= Mangle
+
+Marionette
+= Marionette
+
+Master storage
+= Depósito mestre
+
+Maximum gas
+= Gás máximo
+
+Medium storage
+= Depósito médio
+
+Melee level
+= Nível corpo a corpo
+
+Monsters in storage
+= Monstros guardados
+
+Monsters on the farm
+= Monstros na fazenda
+
+Mr. Chipper
+= Mr. Chipper
+
+Negotiation
+= Negociação
+
+Nightmare BB
+= Nightmare BB
+
+Nightmare Bonnie
+= Nightmare Bonnie
+
+Nightmare Chica
+= Nightmare Chica
+
+Nightmare Foxy
+= Nightmare Foxy
+
+Nightmare Fredbear
+= Nightmare Fredbear
+
+Nightmare Freddy
+= Nightmare Freddy
+
+Nightmarionne
+= Nightmarionne
+
+Officer places
+= Vagas de policiais
+
+Officers and detectives
+= Policiais e detetives
+
+Open houses completed
+= Visitas abertas concluídas
+
+PROFILE_0 (one file per profile) from AppData\\LocalLow\\PlayWay\\UltimateFishing. Money, level, experience, score and skill points. Rods, reels and bait stay in the Tree. Close the game first.
+= PROFILE_0 (um arquivo por perfil) de AppData\LocalLow\PlayWay\UltimateFishing. Dinheiro, nível, experiência, pontuação e pontos de habilidade. Varas, molinetes e iscas ficam na Árvore. Feche o jogo primeiro.
+
+Paper Pals
+= Paper Pals
+
+People in the camp
+= Pessoas no acampamento
+
+Phantom BB
+= Phantom BB
+
+Phantom Chica
+= Phantom Chica
+
+Phantom Foxy
+= Phantom Foxy
+
+Phantom Freddy
+= Phantom Freddy
+
+Phantom Mangle
+= Phantom Mangle
+
+Phantom Marionette
+= Phantom Marionette
+
+Play Coins found
+= Play Coins encontradas
+
+PlayerProfile.JSON from the game's install folder, TOI_Data\\Resources\\SaveFiles. Health, ammunition, difficulty and the weapon types you can use. Close the game first.
+= PlayerProfile.JSON de <pasta do jogo>\TOI_Data\Resources\SaveFiles. Vida, munição e os tipos de arma desbloqueados. Feche o jogo primeiro.
+
+Plushtrap
+= Plushtrap
+
+Power Extenders found
+= Power Extenders encontrados
+
+Power level
+= Nível de poder
+
+Professionalism
+= Profissionalismo
+
+Purpleguy
+= Purpleguy
+
+Quest group size
+= Tamanho do grupo de missão
+
+Quills
+= Penas
+
+Quills paid to Trowzer
+= Penas pagas a Trowzer
+
+RWQFSFASXC
+= RWQFSFASXC
+
+Renting single rooms
+= Aluguel de quartos avulsos
+
+SWAT effectiveness
+= Eficácia da SWAT
+
+SWAT endurance
+= Resistência da SWAT
+
+Sand upgrades
+= Melhorias de areia
+
+Sane
+= Sane
+
+Sanity potions
+= Poções de sanidade
+
+Save.xml from AppData\\LocalLow\\Weappy\\This Is The Police 2. The last finished day, which is the one Continue loads: money, tabs, debt and the skills, energy and experience of every officer. Close the game first.
+= Save.xml de AppData\LocalLow\Weappy\This Is The Police 2. Vale o último dia concluído, o que Continuar carrega. Dinheiro, Tabs, dívida e as habilidades de todos os policiais. Feche o jogo primeiro.
+
+Save.xml from AppData\\LocalLow\\Weappy\\This Is The Police. The last finished day, which is the one Continue loads: money, salary, staff limit, the standing with City Hall and the mafia, and every officer and detective. Close the game first.
+= Save.xml de AppData\LocalLow\Weappy\This Is The Police. Vale o último dia concluído, o que Continuar carrega. Dinheiro, salário, limite de pessoal, relação com a prefeitura e a máfia, e todos os policiais e detetives. Feche o jogo primeiro.
+
+Save1.json (one file per slot) from AppData\\LocalLow\\SilentDreams\\DeadAge2. Level, experience, talent and attribute points, health and stamina of the party and the people in your camp, and the medals kept between runs. Close the game first.
+= Save1.json (um arquivo por slot) de AppData\LocalLow\SilentDreams\DeadAge2. As medalhas, e o nível, a experiência, os pontos, a vida e o vigor de todos no acampamento. Feche o jogo primeiro.
+
+SaveGame_0_0.sav (the host's save) from AppData\\Local\\Helden\\Saved\\SaveGames. The scraps, gold and artifacts in the stash, the day and the dungeon record. Close the game first.
+= SaveGame_0_0.sav (o save do anfitrião) de AppData\Local\Helden\Saved\SaveGames. Sucatas, ouro e artefatos do estoque, o dia e o histórico de masmorras. Feche o jogo primeiro.
+
+Save_slot1.sav (2, 3) from AppData\\LocalLow\\Acid Nerve\\DeathsDoor\\SAVEDATA. Soul energy, the four stats, life seeds and shrine shards. Close the game first.
+= Save_slot1.sav (2, 3) de AppData\LocalLow\Acid Nerve\DeathsDoor\SAVEDATA. Energia de almas, os quatro atributos, sementes de vida e fragmentos de santuário. Feche o jogo primeiro.
+
+Savegame1.dat (one file per slot) from Documents\\My Games\\Monster Sanctuary\\<user id>. Gold, and the level, experience and skill points of every monster in your party, storage and on the farm. Items are kept as numbers and stay in the Tree. Close the game first.
+= Savegame1.dat (um arquivo por slot) de Documents\My Games\Monster Sanctuary\<user id>. Ouro, e o nível, a experiência e os pontos de habilidade de todos os seus monstros. Os itens são salvos como números e ficam na Árvore. Feche o jogo primeiro.
+
+Scraps
+= Sucatas
+
+Second bank offer
+= Segunda oferta do banco
+
+Shadow
+= Shadow
+
+Shadow Freddy
+= Shadow Freddy
+
+Shooting
+= Tiro
+
+Showdown gems
+= Gemas de Showdown
+
+Shroomer
+= Shroomer
+
+Six-month lease
+= Contrato de seis meses
+
+Slot 10
+= Slot 10
+
+Slugs exploded
+= Lesmas explodidas
+
+Soul energy
+= Energia de almas
+
+Spears
+= Lanças
+
+Spring Bonnie
+= Spring Bonnie
+
+Springtrap
+= Springtrap
+
+Stealth level
+= Nível de furtividade
+
+Stem cells
+= Células-tronco
+
+Stoutness
+= Stoutness
+
+Survivalist
+= Survivalist
+
+SystemPlayer.sav (and LocalPlayer_2 to 4 for split-screen players) from AppData\\LocalLow\\RubberBandGames\\Wobbly Life\\Save. The money of that player. Clothes, pets and presents are kept as ids and stay in the Tree. Close the game first.
+= SystemPlayer.sav (e LocalPlayer_2 a 4 em tela dividida) de AppData\LocalLow\RubberBandGames\Wobbly Life\Save. Dinheiro de cada jogador do save. Roupas, animais e presentes são salvos como números e ficam na Árvore. Feche o jogo primeiro.
+
+SystemPlayer.sav, LocalPlayer_2.sav (split screen)
+= SystemPlayer.sav, LocalPlayer_2.sav (tela dividida)
+
+T.W.I.T. Coins
+= T.W.I.T. Coins
+
+TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experience, kills and the health, aura and sand upgrades you found. Items are kept as numbers and stay in the Tree. Close the game first.
+= TSSave.sav de Saved Games\Timespinner\Timespinner\AllPlayers. Dinheiro, experiência e as melhorias de vida, aura e areia. Os itens são salvos como números e ficam na Árvore. Feche o jogo primeiro.
+
+Tabs
+= Tabs
+
+Tenants housed
+= Inquilinos alojados
+
+The .hp file of your character from AppData\\LocalLow\\Cradle Games\\Hellpoint. Axions, health and energy. Items are kept as ids and stay in the Tree. Close the game first.
+= *.hp de AppData\LocalLow\Cradle Games\Hellpoint. Áxions, vida, energia e a carga de cura. Os itens são salvos como números e ficam na Árvore. Feche o jogo primeiro.
+
+The .prp file of your game from the Saves folder in the game's install folder. The day, the workbench level and the count of every item you carry or keep in boxes, with money among them. Close the game first.
+= *.prp de <pasta do jogo>\Saves. O dia, o nível da bancada e a quantidade de cada item na mochila e nas caixas. Feche o jogo primeiro.
+
+Third bank offer
+= Terceira oferta do banco
+
+Tonic ingredients
+= Ingredientes de tônicos
+
+Toy Bonnie
+= Toy Bonnie
+
+Toy Chica
+= Toy Chica
+
+Toy Freddy
+= Toy Freddy
+
+Twelve-month lease
+= Contrato de doze meses
+
+Two-handed hammers
+= Martelos de duas mãos
+
+Two-handed spears
+= Lanças de duas mãos
+
+Two-handed swords
+= Espadas de duas mãos
+
+Two-month lease
+= Contrato de dois meses
+
+Unlocked weapons
+= Armas desbloqueadas
+
+Unspent Pagies
+= Pagies não gastas
+
+Vitality shards not used yet
+= Fragmentos de vitalidade não usados
+
+Warnings received
+= Advertências recebidas
+
+Withered Bonnie
+= Withered Bonnie
+
+Withered Chica
+= Withered Chica
+
+Withered Foxy
+= Withered Foxy
+
+Withered Freddy
+= Withered Freddy
+
+fnafw1 (2, 3) from AppData\\Roaming\\MMFApplications. Faz Tokens and the level of every character you have. Close the game first.
+= fnafw1 (2, 3) de AppData\Roaming\MMFApplications. Faz Tokens e o nível de cada personagem. Feche o jogo primeiro.
+
+infernax.666 from AppData\\LocalLow\\Berzerk Studio\\Infernax. For each save slot: money, experience, power, life and magic levels, lives, keys and morality. Close the game first.
+= infernax.666 de AppData\LocalLow\Berzerk Studio\Infernax. Dinheiro, experiência, níveis de poder, vida e magia, vidas, chaves e moralidade de cada slot. Feche o jogo primeiro.
+
+persistencesaveslot from Steam\\userdata\\<account>\\1140100\\remote. FAB chips, stem cells, Erebus tokens and the four DNA upgrade levels, for the campaign, Survivalist and Campaign+. Close the game first.
+= persistencesaveslot de Steam\userdata\<account>\1140100\remote. Chips FAB, células-tronco, fichas Erebus e níveis de DNA de cada modo de jogo. Feche o jogo primeiro.
+
+profile0.msav (one file per slot) from AppData\\Local\\Morbid\\savegame. Experience, skill points, sanity, potions and the level of every blessing. Close the game first.
+= profile0.msav (um arquivo por slot) de AppData\Local\Morbid\savegame. Experiência, pontos de habilidade, sanidade, poções e o nível de cada bênção. Feche o jogo primeiro.
+
+save0.sav (one file per slot) from AppData\\LocalLow\\Ancient Forge Studio\\The Tenants\\Save Files. Money, level, experience, skill points and the leases, bank offers and storage you unlocked. Close the game first.
+= save0.sav (um arquivo por slot) de AppData\LocalLow\Ancient Forge Studio\The Tenants\Save Files. Dinheiro, nível, experiência, pontos de habilidade e os contratos, ofertas do banco e depósitos desbloqueados. Feche o jogo primeiro.
+
+save0.sav (one file per slot) from AppData\\LocalLow\\BOMBSERVICE\\Minoria\\saves. Money, level, experience, maximum health and the attack and defense figures. Items are kept as numbers and stay in the Tree. Close the game first.
+= save0.sav (um arquivo por slot) de AppData\LocalLow\BOMBSERVICE\Minoria\saves. Dinheiro, nível, experiência, vida máxima e os valores de ataque e defesa. Os itens são salvos como números e ficam na Árvore. Feche o jogo primeiro.
+
+save_file1.dat (one file per slot) from Documents\\Cat Quest II. Level, experience, gold, New Game+ and the levels of the gear and spells both heroes have on. Close the game first.
+= save_file1.dat (um arquivo por slot) de Documents\Cat Quest II. Nível, experiência, ouro, New Game+ e os níveis do equipamento e dos feitiços em uso pelos dois heróis. Feche o jogo primeiro.
+
+savedata.bin from AppData\\Roaming\\Yacht Club Games\\Shovel Knight. Gold and the health and magic upgrades of the first ten save slots, and the gems of Shovel Knight Showdown. Close the game first.
+= savedata.bin de AppData\Roaming\Yacht Club Games\Shovel Knight. Ouro e as melhorias de vida e magia de cada slot, e as gemas de Showdown. Feche o jogo primeiro.
+
+sg_<company>.json from Saved Games\\Startup Company. Cash, experience, research points and the components and modules in stock. Close the game first.
+= sg_<company>.json de Saved Games\Startup Company. Dinheiro, experiência, pontos de pesquisa e todos os componentes e módulos em estoque. Feche o jogo primeiro.
+
+slot-patch-0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and the Impossible Lair. Quills, T.W.I.T. Coins, tonic ingredients and play time. Close the game first.
+= slot-patch-0.dat (1, 2) de AppData\LocalLow\Playtonic Ltd\Yooka-Laylee and the Impossible Lair. Penas, T.W.I.T. Coins, borboletas e ingredientes de tônicos. Feche o jogo primeiro.
+
+slot0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee. Unspent Pagies, the quills already paid to Trowzer, and the health, energy and play coin totals. What you collected in each world stays in the Tree. Close the game first.
+= slot0.dat (1, 2) de AppData\LocalLow\Playtonic Ltd\Yooka-Laylee. Pagies não gastas, penas pagas a Trowzer e os totais de Boosters, Extenders e Play Coins. O que você coletou em cada mundo fica na Árvore. Feche o jogo primeiro.
+
+slot1.sav (one file per slot) from AppData\\Local\\MomodoraRUtM. Munny, health and maximum health. Items are kept as numbers and stay in the Tree. Close the game first.
+= slot1.sav (um arquivo por slot) de AppData\Local\MomodoraRUtM. Munny, vida e vida máxima. Os itens são salvos como números e ficam na Árvore. Feche o jogo primeiro.
+
 # src/game_ui/ffpr.rs, src/formats.rs
 
 The Sims 4 save: the file grows when you save. Close the game first.

@@ -1,0 +1,53 @@
+name = "Infernax"
+tab = "Slots"
+accent = [190, 40, 40]
+markers = ["/game0/metaPerso/xp", "/game0/metaStoryProgress"]
+subtitle = 'infernax.666 from AppData\LocalLow\Berzerk Studio\Infernax. For each save slot: money, experience, power, life and magic levels, lives, keys and morality. Close the game first.'
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Money", "/game0/metaPerso/money"],
+    ["Experience", "/game0/metaPerso/xp"],
+    ["Power level", "/game0/metaPerso/powerLvl"],
+    ["Life level", "/game0/metaPerso/lifeLvl"],
+    ["Magic level", "/game0/metaPerso/magicLvl"],
+    ["Lives", "/game0/metaPerso/lives"],
+    ["Keys", "/game0/metaPerso/keys"],
+    ["Morality", "/game0/moralityScore"],
+    ["Days passed", "/game0/numDaysPassed"],
+    ["Deaths", "/game0/numDeaths"],
+    ["Casual mode", "/game0/isCasualMode"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Money", "/game1/metaPerso/money"],
+    ["Experience", "/game1/metaPerso/xp"],
+    ["Power level", "/game1/metaPerso/powerLvl"],
+    ["Life level", "/game1/metaPerso/lifeLvl"],
+    ["Magic level", "/game1/metaPerso/magicLvl"],
+    ["Lives", "/game1/metaPerso/lives"],
+    ["Keys", "/game1/metaPerso/keys"],
+    ["Morality", "/game1/moralityScore"],
+    ["Days passed", "/game1/numDaysPassed"],
+    ["Deaths", "/game1/numDeaths"],
+    ["Casual mode", "/game1/isCasualMode"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Money", "/game2/metaPerso/money"],
+    ["Experience", "/game2/metaPerso/xp"],
+    ["Power level", "/game2/metaPerso/powerLvl"],
+    ["Life level", "/game2/metaPerso/lifeLvl"],
+    ["Magic level", "/game2/metaPerso/magicLvl"],
+    ["Lives", "/game2/metaPerso/lives"],
+    ["Keys", "/game2/metaPerso/keys"],
+    ["Morality", "/game2/moralityScore"],
+    ["Days passed", "/game2/numDaysPassed"],
+    ["Deaths", "/game2/numDeaths"],
+    ["Casual mode", "/game2/isCasualMode"],
+]

@@ -1,0 +1,15 @@
+name = "Wobbly Life"
+tab = "Player"
+accent = [240, 120, 140]
+kind = ".NET BinaryFormatter (SavePlayerPersistentData)"
+markers = ["/MiscData/money", "/PetData", "/WardrobeData"]
+subtitle = 'SystemPlayer.sav (and LocalPlayer_2 to 4 for split-screen players) from AppData\LocalLow\RubberBandGames\Wobbly Life\Save. The money of that player. Clothes, pets and presents are kept as ids and stay in the Tree. Close the game first.'
+tiles = [
+    ["Money", "/MiscData/money"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Money", "/MiscData/money"],
+]

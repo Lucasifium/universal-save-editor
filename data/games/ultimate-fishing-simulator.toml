@@ -1,0 +1,19 @@
+name = "Ultimate Fishing Simulator"
+tab = "Angler"
+accent = [50, 150, 120]
+kind = "Easy Save 2 file"
+markers = ["/playersMoney", "/playersLevel", "/currentEquipment_ROD"]
+subtitle = 'PROFILE_0 (one file per profile) from AppData\LocalLow\PlayWay\UltimateFishing. Money, level, experience, score and skill points. Rods, reels and bait stay in the Tree. Close the game first.'
+tiles = [
+    ["Money", "/playersMoney"],
+    ["Level", "/playersLevel"],
+    ["Skill points", "/skillPoints"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Experience", "/playersExperience"],
+    ["Score", "/playersScore"],
+    ["Imperial units", "/imperialUnits"],
+]

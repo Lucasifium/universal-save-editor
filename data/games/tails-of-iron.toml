@@ -1,0 +1,30 @@
+name = "Tails of Iron"
+tab = "Redgi"
+accent = [170, 90, 60]
+markers = ["/m_ArrowAmmoCount", "/m_CollectedBluePrints", "/MaxHealth"]
+subtitle = '''PlayerProfile.JSON from the game's install folder, TOI_Data\Resources\SaveFiles. Health, ammunition, difficulty and the weapon types you can use. Close the game first.'''
+tiles = [
+    ["Health", "/Health"],
+    ["Maximum health", "/MaxHealth"],
+]
+
+[[sections]]
+title = "Ammunition"
+rows = [
+    ["Arrows", "/m_ArrowAmmoCount"],
+    ["Bolts", "/m_BoltAmmoCount"],
+    ["Spears", "/m_SpearAmmoCount"],
+    ["Bullets", "/m_BulletAmmoCount"],
+]
+
+[[sections]]
+title = "Unlocked weapons"
+rows = [
+    ["Two-handed swords", "/m_TwoHandedSwordsUnlocked"],
+    ["Two-handed spears", "/m_TwoHandedSpearUnlocked"],
+    ["Two-handed hammers", "/m_TwoHandedHammerUnlocked"],
+    ["Bows", "/m_RangeBowsUnlocked"],
+    ["Crossbows", "/m_RangeCrossbowsUnlocked"],
+    ["Guns", "/m_RangeGunsUnlocked"],
+    ["Poison", "/m_PoisonUnlocked"],
+]
