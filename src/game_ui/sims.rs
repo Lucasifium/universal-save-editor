@@ -142,7 +142,7 @@ pub fn show4(ui: &mut Ui, cx: &mut GameCtx) {
                     });
                 }
             }
-            for (g, title) in [("Needs", tr("Needs")), ("Skills", tr("Skills"))] {
+            for (g, title) in [("Job level", tr("Job level")), ("Needs", tr("Needs")), ("Skills", tr("Skills"))] {
                 let rows: Vec<(String, String)> = keys(cx, &format!("{s}/{g}")).into_iter().map(|k| (k.clone(), format!("{s}/{g}/{}", pointer_escape(&k)))).collect();
                 if !rows.is_empty() {
                     ui.add_space(4.0);
@@ -157,7 +157,7 @@ pub fn show4(ui: &mut Ui, cx: &mut GameCtx) {
             relationships(ui, cx, &s, &format!("sims4_{t}_{n}_rel"));
         });
     }
-    ui.weak(tr("Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and jobs are shown only. A teen's or grown-up's personality traits can be swapped for others, one for one; pick only traits from packs you have. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first."));
+    ui.weak(tr("Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. A job's level stays on the career's current track or branch, and gives no promotion rewards. Skills and jobs from packs whose highest level isn't known are listed but not changed. A teen's or grown-up's personality traits can be swapped for others, one for one; pick only traits from packs you have. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first."));
 }
 
 /// A Sims 4 Sim's friendship and romance with each other Sim, A to Z, in a box of its own.
