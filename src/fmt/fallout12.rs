@@ -527,11 +527,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
-    let mut note = format!(
-        "{game} character from SAVE.DAT. Hit points, level, experience, skill points, S.P.E.C.I.A.L., skills, kills and inventory counts are changed in place."
+    let mut note = crate::i18n::trf(
+        "{0} character from SAVE.DAT. Hit points, level, experience, skill points, S.P.E.C.I.A.L., skills, kills and inventory counts are changed in place.",
+        &[&game],
     );
     if l.ambiguous {
-        note.push_str(" The inventory could be read in more than one way, so its counts are shown but can't be changed.");
+        note.push(' ');
+        note.push_str(crate::i18n::tr("The inventory could be read in more than one way, so its counts are shown but can't be changed."));
     }
     Ok(doc.with_note(note))
 }

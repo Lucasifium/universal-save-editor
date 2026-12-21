@@ -349,6 +349,7 @@ pub mod minishcap;
 pub mod mldt;
 pub mod nintendo;
 pub mod xc3;
+pub mod xc3_tables;
 pub mod mk64;
 pub mod fzerox;
 pub mod mpk;

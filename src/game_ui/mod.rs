@@ -145,6 +145,7 @@ mod mhwilds;
 mod ffpr;
 pub mod rpgmaker;
 mod woh;
+mod xc3;
 
 use crate::i18n::{tr, tr_any, trf};
 use crate::theme;
