@@ -8124,9 +8124,6 @@ Moves
 Moves, dream nail and travel
 = Ruchy, paznokieć snów i podróże
 
-Moves: {0}
-= Ruchy: {0}
-
 Moxie XP
 = PD Moxie
 
@@ -11546,6 +11543,30 @@ Untrained skills aren't written in the save, so they can't be raised here (spend
 
 Up to 999 of each item. Items you don't have yet can't be added here.
 = Do 999 sztuk każdego przedmiotu. Przedmiotów, których jeszcze nie masz, nie można tu dodać.
+
+Item to add
+= Przedmiot do dodania
+
+Up to 999 of each item.
+= Do 999 sztuk każdego przedmiotu.
+
+Remove {0}
+= Usuń: {0}
+
+Poké Ball
+= Poké Ball
+
+Turning this off leaves the Pokémon that is the head.
+= Po wyłączeniu zostaje Pokémon, który jest głową.
+
+Move
+= Ruch
+
+PP Ups
+= PP Up
+
+Add a move
+= Dodaj ruch
 
 Upgrade count
 = Liczba ulepszeń
@@ -17199,9 +17220,6 @@ EVs in all: {0} of 510
 Factions ({0})
 = Frakcje ({0})
 
-Holds {0}
-= Trzyma: {0}
-
 How many are in each stack (items that don't stack are 1). Names are the item's record (folder: file name).
 = Ile jest w każdym stosie (przedmioty, które się nie układają w stosy, mają 1). Nazwy to rekord przedmiotu (folder: nazwa pliku).
 
@@ -17324,9 +17342,6 @@ east
 
 game version {0}
 = wersja gry {0}
-
-head #{0}, body #{1}
-= głowa nr {0}, ciało nr {1}
 
 holding the {0}
 = trzyma: {0}
@@ -27930,8 +27945,14 @@ Game screen: money, HP and Kiryu's five experience pools; decrypted, with its ch
 Game screen: money, camping supplies and each character's experience, attribute and talent points, attributes and skills. The save's zip is repacked; the rest of its data is kept. Checked on a public save
 = Ekran gry: pieniądze, zapasy obozowe oraz doświadczenie, punkty atrybutów i talentów, atrybuty i umiejętności każdej postaci. Zip zapisu jest pakowany ponownie; reszta jego danych jest zachowywana. Sprawdzono na publicznym zapisie
 
-Game screen: money, coins, Battle Points, badges and the difficulty; every Pokémon in the party and PC boxes (fusions shown with their head and body) with level and Exp. kept in step, nature, shiny, happiness, IVs and EVs, and stats worked out again with the game's own formula; and how many of each item is in the bag. Checked on real saves (game versions 5 and 6)
-= Ekran gry: pieniądze, monety, Battle Points, odznaki i poziom trudności; każdy Pokémon w drużynie i boksach PC (fuzje pokazywane z głową i ciałem) z poziomem i Exp. aktualizowanymi na bieżąco, natura, shiny, szczęście, IV i EV, a statystyki wyliczane ponownie według własnego wzoru gry; oraz ile każdego przedmiotu jest w torbie. Sprawdzono na prawdziwych zapisach (wersje gry 5 i 6)
+%USERPROFILE%\Saved Games\<game> (newer ones %APPDATA%\<game>)
+= %USERPROFILE%\Saved Games\<game> (nowsze %APPDATA%\<game>)
+
+Game screen: money, coins and badges; every Pokémon in the party and PC boxes with its nickname, level, Exp. Points, happiness, IVs, EVs and PP; and how many of each item is in the bag. Works with fan games made with Pokémon Essentials that save to Game.rxdata, older versions included
+= Ekran gry: pieniądze, monety i odznaki; każdy Pokémon w drużynie i boksach PC z pseudonimem, poziomem, punktami doświadczenia, szczęściem, IV, EV i PP; oraz liczba każdego przedmiotu w torbie. Dla fanowskich gier zrobionych w Pokémon Essentials, które zapisują do Game.rxdata, także starszych wersji
+
+Game screen: money, coins, Battle Points, badges and the difficulty; every Pokémon in the party and PC boxes, with its species or the head and body of its fusion, nickname, level, nature, Ability, shiny, held item, moves, IVs and EVs, with the stats kept in step; and the bag, where you can change counts and add or remove items
+= Ekran gry: pieniądze, monety, Battle Points, odznaki i poziom trudności; każdy Pokémon w drużynie i boksach PC z gatunkiem albo głową i ciałem fuzji, pseudonimem, poziomem, naturą, zdolnością, shiny, trzymanym przedmiotem, ruchami, IV i EV, a statystyki zmieniają się razem z nimi; oraz torba, w której można zmieniać liczbę przedmiotów, dodawać je i usuwać
 
 Game screen: money, each ranger's level, XP, hit points, attributes, skills by name and unspent points, item quantities, fame and faction reputation; unpacked (LZF) and packed again on save.
 = Ekran gry: pieniądze, poziom, XP, punkty życia, atrybuty, umiejętności według nazw i niewydane punkty każdego strażnika, ilości przedmiotów, sława i reputacja frakcji; rozpakowywane (LZF) i pakowane ponownie przy zapisie.
@@ -40419,3 +40440,20 @@ Learn
 
 Learn ability
 = Naucz umiejętności
+
+# src/game_ui/essentials_classic.rs
+
+Pokémon fan game
+= Fanowska gra Pokémon
+
+The save only keeps the number of each item. The names are in the game's own files.
+= Zapis przechowuje tylko numer każdego przedmiotu. Nazwy są w plikach gry.
+
+Pokémon number {0}
+= Pokémon numer {0}
+
+This Pokémon isn't one of the main games', or this game changed it, so its level isn't shown and its stats change when it next levels up.
+= Tego Pokémona nie ma w głównych grach albo ta gra go zmieniła, więc jego poziom nie jest pokazany, a statystyki zmienią się przy następnym awansie.
+
+Move {0}
+= Ruch {0}

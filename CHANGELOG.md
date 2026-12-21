@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Pokémon Infinite Fusion: change a Pokémon's species or fusion, moves, Ability, held item, Poké Ball and nickname, and add or remove bag items.
+- Pokémon fan games made with Pokémon Essentials have a screen of their own: money, badges, party, PC boxes and bag.
+
 ## 0.9.15
 
 > S.T.A.L.K.E.R., Fallout 1 and 2, XCOM 2 and Gran Turismo edits

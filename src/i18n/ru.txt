@@ -8124,9 +8124,6 @@ Moves
 Moves, dream nail and travel
 = Приёмы, ноготь снов и перемещение
 
-Moves: {0}
-= Приёмы: {0}
-
 Moxie XP
 = Опыт Moxie
 
@@ -11546,6 +11543,30 @@ Untrained skills aren't written in the save, so they can't be raised here (spend
 
 Up to 999 of each item. Items you don't have yet can't be added here.
 = До 999 каждого предмета. Предметы, которых у вас ещё нет, добавить здесь нельзя.
+
+Item to add
+= Добавляемый предмет
+
+Up to 999 of each item.
+= До 999 каждого предмета.
+
+Remove {0}
+= Убрать: {0}
+
+Poké Ball
+= Покебол
+
+Turning this off leaves the Pokémon that is the head.
+= Если выключить, останется покемон, который был головой.
+
+Move
+= Приём
+
+PP Ups
+= PP Up
+
+Add a move
+= Добавить приём
 
 Upgrade count
 = Количество улучшений
@@ -17199,9 +17220,6 @@ EVs in all: {0} of 510
 Factions ({0})
 = Фракции ({0})
 
-Holds {0}
-= Держит: {0}
-
 How many are in each stack (items that don't stack are 1). Names are the item's record (folder: file name).
 = Сколько предметов в каждой стопке (у предметов без стопок — 1). Названия — записи предметов (папка: имя файла).
 
@@ -17324,9 +17342,6 @@ east
 
 game version {0}
 = версия игры {0}
-
-head #{0}, body #{1}
-= голова №{0}, тело №{1}
 
 holding the {0}
 = держит: {0}
@@ -27930,8 +27945,14 @@ Game screen: money, HP and Kiryu's five experience pools; decrypted, with its ch
 Game screen: money, camping supplies and each character's experience, attribute and talent points, attributes and skills. The save's zip is repacked; the rest of its data is kept. Checked on a public save
 = Экран игры: деньги, походные припасы, а также опыт, очки атрибутов и талантов, атрибуты и навыки каждого персонажа. Zip сохранения пакуется заново; остальные его данные сохраняются. Проверено на публичном сохранении
 
-Game screen: money, coins, Battle Points, badges and the difficulty; every Pokémon in the party and PC boxes (fusions shown with their head and body) with level and Exp. kept in step, nature, shiny, happiness, IVs and EVs, and stats worked out again with the game's own formula; and how many of each item is in the bag. Checked on real saves (game versions 5 and 6)
-= Экран игры: деньги, монеты, Battle Points, значки и сложность; каждый покемон в отряде и боксах ПК (слияния показываются с головой и телом) с синхронизированными уровнем и Exp., характером, shiny, счастьем, IV и EV, а характеристики пересчитываются по собственной формуле игры; а также количество каждого предмета в сумке. Проверено на настоящих сохранениях (версии игры 5 и 6)
+%USERPROFILE%\Saved Games\<game> (newer ones %APPDATA%\<game>)
+= %USERPROFILE%\Saved Games\<game> (новые %APPDATA%\<game>)
+
+Game screen: money, coins and badges; every Pokémon in the party and PC boxes with its nickname, level, Exp. Points, happiness, IVs, EVs and PP; and how many of each item is in the bag. Works with fan games made with Pokémon Essentials that save to Game.rxdata, older versions included
+= Экран игры: деньги, монеты и значки; каждый покемон в отряде и боксах ПК: прозвище, уровень, очки опыта, счастье, IV, EV и PP; а также количество каждого предмета в сумке. Для фанатских игр на Pokémon Essentials, которые сохраняются в Game.rxdata, включая старые версии
+
+Game screen: money, coins, Battle Points, badges and the difficulty; every Pokémon in the party and PC boxes, with its species or the head and body of its fusion, nickname, level, nature, Ability, shiny, held item, moves, IVs and EVs, with the stats kept in step; and the bag, where you can change counts and add or remove items
+= Экран игры: деньги, монеты, Battle Points, значки и сложность; каждый покемон в отряде и боксах ПК: вид или голова и тело слияния, прозвище, уровень, характер, способность, shiny, удерживаемый предмет, приёмы, IV и EV, а характеристики подстраиваются; и сумка, где можно менять количество, добавлять и убирать предметы
 
 Game screen: money, each ranger's level, XP, hit points, attributes, skills by name and unspent points, item quantities, fame and faction reputation; unpacked (LZF) and packed again on save.
 = Экран игры: деньги, а также уровень, XP, очки здоровья, атрибуты, навыки по названиям и нераспределённые очки каждого рейнджера, количества предметов, слава и репутация фракций; распаковывается (LZF) и снова упаковывается при сохранении.
@@ -40417,3 +40438,20 @@ Learn
 
 Learn ability
 = Изучить умение
+
+# src/game_ui/essentials_classic.rs
+
+Pokémon fan game
+= Фанатская игра про покемонов
+
+The save only keeps the number of each item. The names are in the game's own files.
+= В сохранении есть только номер каждого предмета. Названия лежат в файлах самой игры.
+
+Pokémon number {0}
+= Покемон номер {0}
+
+This Pokémon isn't one of the main games', or this game changed it, so its level isn't shown and its stats change when it next levels up.
+= Этого покемона нет в основных играх или эта игра его изменила, поэтому уровень не показан, а характеристики изменятся при следующем повышении уровня.
+
+Move {0}
+= Приём {0}
