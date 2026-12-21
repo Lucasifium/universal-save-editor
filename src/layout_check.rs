@@ -303,6 +303,22 @@ fn sample(bytes: Vec<u8>, file: &str) -> Option<(Game, Decoded)> {
     (!matches!(game, Game::Simple(_))).then_some((game, d))
 }
 
+/// A Bedrock world's settings (`level.dat`).
+fn bedrock_world() -> Vec<u8> {
+    crate::fmt::nbt::tests::from_view(true, true, &json!({"LevelName": "My World", "StorageVersion": 10, "GameType": 0, "Difficulty": 2, "commandsEnabled": 0, "Time": 6000,
+        "SpawnX": 0, "SpawnY": 64, "SpawnZ": 0, "randomtickspeed": 1, "spawnradius": 5, "lastOpenedWithVersion": [1, 21, 50, 7, 0],
+        "dodaylightcycle": 1, "doweathercycle": 1, "keepinventory": 0, "mobgriefing": 1, "pvp": 1, "showcoordinates": 0, "falldamage": 1, "firedamage": 1,
+        "domobspawning": 1, "dofiretick": 1, "tntexplodes": 1, "naturalregeneration": 1, "showdeathmessages": 1, "doimmediaterespawn": 0}))
+}
+
+/// A 26.1 or later world's rules file.
+fn game_rules() -> Vec<u8> {
+    let on = ["advance_time", "fall_damage", "keep_inventory", "mob_griefing", "raids", "spawn_mobs", "spawn_patrols", "spawn_phantoms", "spawn_wandering_traders", "tnt_explodes"];
+    let mut data: serde_json::Map<String, Value> = on.iter().map(|k| (format!("minecraft:{k}"), 1.into())).collect();
+    data.extend(["random_tick_speed", "respawn_radius", "fire_spread_radius_around_player", "max_entity_cramming"].map(|k| (format!("minecraft:{k}"), 24.into())));
+    crate::fmt::nbt::tests::from_view(false, false, &json!({"DataVersion": 5141, "data": data}))
+}
+
 /// The samples the readers' own tests build: (bytes, a file name to open them under).
 pub(crate) fn samples() -> Vec<(Vec<u8>, &'static str)> {
     use crate::fmt::*;
@@ -349,16 +365,16 @@ pub(crate) fn samples() -> Vec<(Vec<u8>, &'static str)> {
         (pdxbin::tests::eu4(), "save.eu4"),
         (ds2::tests::data(), "checkpoint.dat"),
         (crate::game_ui::stardew::tests::sample(), "Test_123456"),
+        (nbt::tests::java_world(), "level.dat"),
+        (game_rules(), "game_rules.dat"),
+        (bedrock_world(), "level.dat"),
+        (nbt::tests::bedrock_sample(), "player.nbt"),
     ]
 }
 
 /// Keys a screen looks for before it reads anything else (so a made-up save reaches its panels).
 fn seed(g: Game) -> Value {
     match g {
-        Game::MinecraftBedrock => json!({"LevelName": "My World", "StorageVersion": 10, "GameType": 0, "Difficulty": 2, "commandsEnabled": 0, "Time": 6000,
-            "SpawnX": 0, "SpawnY": 64, "SpawnZ": 0, "randomtickspeed": 1, "spawnradius": 5, "lastOpenedWithVersion": [1, 21, 50, 7, 0],
-            "dodaylightcycle": 1, "doweathercycle": 1, "keepinventory": 0, "mobgriefing": 1, "pvp": 1, "showcoordinates": 0, "falldamage": 1, "firedamage": 1,
-            "domobspawning": 1, "dofiretick": 1, "tntexplodes": 1, "naturalregeneration": 1, "showdeathmessages": 1, "doimmediaterespawn": 0}),
         Game::Ff7 => json!({"Slot 1": {"Location": "Midgar", "Party": {"Cloud": {}, "Barret": {}, "Tifa": {}}}}),
         Game::Ff9 => json!({"Slot 1": {"Gil": 900, "Party": {"Zidane": {}, "Vivi": {}, "Steiner": {}}}}),
         Game::DeathStranding1 => json!({"Facilities": {"Capital Knot City": {}, "Lake Knot City": {}, "Port Knot City": {}}}),

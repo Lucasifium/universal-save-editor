@@ -48,8 +48,7 @@ pub fn about(game: Game) -> &'static str {
         Game::Minecraft => {
             "Raises ingots, nuggets, raw ores, gems, redstone, coal, string, leather, feathers, bones, gunpowder, \
              blaze rods and other crafting materials in the inventory and ender chest to 64. Ender pearls, eyes \
-             of ender, nether stars and other progression items are left alone. Stacks of one item may have no \
-             count in newer saves and aren't changed."
+             of ender, nether stars and other progression items are left alone."
         }
         Game::Nier => {
             "Raises every material in the Materials list (ores, alloys, screws, gears, cables, batteries, machine parts, \
@@ -751,35 +750,30 @@ fn valheim(cx: &GameCtx) -> Vec<Stack> {
 
 // ------------------------------------------------------------------ Minecraft
 
-/// Java Edition item ids (without `minecraft:`) of crafting materials that stack to 64.
-const MINECRAFT: [&str; 50] = [
+/// Item ids (without `minecraft:`) of crafting materials that stack to 64, in both editions.
+const MINECRAFT: [&str; 51] = [
     "iron_ingot", "gold_ingot", "copper_ingot", "netherite_ingot", "netherite_scrap", "iron_nugget", "gold_nugget",
     "raw_iron", "raw_gold", "raw_copper", "diamond", "emerald", "lapis_lazuli", "redstone", "coal", "charcoal",
     "quartz", "amethyst_shard", "string", "leather", "rabbit_hide", "feather", "bone", "bone_meal", "gunpowder",
     "slime_ball", "blaze_rod", "blaze_powder", "flint", "paper", "sugar", "stick", "glowstone_dust",
-    "prismarine_shard", "prismarine_crystals", "phantom_membrane", "clay_ball", "brick", "nether_brick",
+    "prismarine_shard", "prismarine_crystals", "phantom_membrane", "clay_ball", "brick", "nether_brick", "netherbrick",
     "magma_cream", "ghast_tear", "ink_sac", "glow_ink_sac", "honeycomb", "nether_wart", "shulker_shell",
     "turtle_scute", "scute", "armadillo_scute", "breeze_rod",
 ];
 
 fn minecraft(cx: &GameCtx) -> Vec<Stack> {
+    let section = pointer_escape(crate::fmt::nbt::slots::SECTION);
     let mut out = vec![];
-    // The character inside level.dat, or the top of a player file.
-    let base = if cx.get("/Data/Player").is_some() { "/Data/Player" } else { "" };
-    for list in [format!("{base}/Inventory"), format!("{base}/EnderItems")] {
-        let list = list.as_str();
-        let Some(Value::Array(items)) = cx.get(list) else { continue };
-        for i in 0..items.len() {
-            let p = format!("{list}/{i}");
-            let id = cx.text(&format!("{p}/id")).unwrap_or_default();
-            let short = id.strip_prefix("minecraft:").unwrap_or(&id);
-            if !MINECRAFT.contains(&short) {
-                continue;
+    for list in ["Inventory", "Ender chest"] {
+        let base = format!("/{section}/{list}");
+        let Some(Value::Array(rows)) = cx.get(&base) else { continue };
+        for (i, r) in rows.iter().enumerate() {
+            let id = r.get("Item").and_then(Value::as_str).unwrap_or_default();
+            let short = id.strip_prefix("minecraft:").unwrap_or(id);
+            let p = format!("{base}/{i}/Count");
+            if let (true, Some(have)) = (MINECRAFT.contains(&short), cx.int(&p)) {
+                out.push(Stack { paths: vec![p], name: short.to_string(), have, cap: 64, create: vec![] });
             }
-            // Before 1.20.5 the count is a byte named Count; since then an int named count.
-            let Some(c) = ["Count", "count"].iter().map(|k| format!("{p}/{k}")).find(|q| cx.int(q).is_some()) else { continue };
-            let have = cx.int(&c).unwrap_or(0);
-            out.push(Stack { paths: vec![c], name: short.to_string(), have, cap: 64, create: vec![] });
         }
     }
     out
@@ -852,22 +846,20 @@ mod tests {
     }
 
     #[test]
-    fn minecraft_both_count_spellings() {
-        let root = json!({"Data": {"Player": {
+    fn minecraft_inventory_and_ender_chest() {
+        let root = json!({"Item slots": {
             "Inventory": [
-                {"Slot": 0, "id": "minecraft:iron_ingot", "Count": 10},
-                {"Slot": 1, "id": "minecraft:ender_pearl", "Count": 3},
-                {"Slot": 2, "id": "minecraft:diamond", "Count": 64},
-                {"Slot": 3, "id": "minecraft:nether_star", "Count": 1}
+                {"Item": "minecraft:iron_ingot", "Count": 10}, {"Item": "minecraft:ender_pearl", "Count": 3}, {"Item": "minecraft:diamond", "Count": 64},
+                {"Item": "minecraft:nether_star", "Count": 1}, {"Item": "", "Count": 0}
             ],
-            "EnderItems": [{"Slot": 0, "id": "minecraft:string", "count": 2}, {"Slot": 1, "id": "minecraft:coal"}]
-        }}});
+            "Ender chest": [{"Item": "minecraft:string", "Count": 2}]
+        }});
         let mut cx = ctx(&root);
         assert_eq!(apply(Game::Minecraft, &mut cx), 2);
         let e = edits(&cx);
         assert_eq!(e.len(), 2);
-        assert_eq!(e["/Data/Player/Inventory/0/Count"], 64);
-        assert_eq!(e["/Data/Player/EnderItems/0/count"], 64);
+        assert_eq!(e["/Item slots/Inventory/0/Count"], 64);
+        assert_eq!(e["/Item slots/Ender chest/0/Count"], 64);
     }
 
     #[test]

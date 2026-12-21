@@ -4966,9 +4966,6 @@ Click a square to change it.
 Click an artifact to switch it on or off.
 = Açmak veya kapatmak için bir kalıntıya tıklayın.
 
-Click an item to change it. Empty slots can't be filled from here (use the Tree tab).
-= Değiştirmek için bir eşyaya tıklayın. Boş yuvalar buradan doldurulamaz (Ağaç sekmesini kullanın).
-
 Click damage
 = Tıklama hasarı
 
@@ -6545,9 +6542,6 @@ Game clock
 
 Game mode
 = Oyun modu
-
-Game mode: 0 Survival, 1 Creative, 2 Adventure, 3 Spectator. Health and food go up to 20.
-= Oyun modu: 0 Hayatta Kalma, 1 Yaratıcı, 2 Macera, 3 İzleyici. Sağlık ve yiyecek 20'ye kadar çıkar.
 
 Game settings
 = Oyun ayarları
@@ -8220,9 +8214,6 @@ Money earned in total
 
 Money invested with the banker
 = Bankere yatırılan para
-
-Money is counted in silver (100 = 1 gold, with copper as the decimals); technology points (red, green and blue) are in the Tree under _res_v
-= Para gümüş olarak sayılır (100 = 1 altın, bakır ondalık olarak); teknoloji puanları (kırmızı, yeşil ve mavi) ağaçta _res_v altındadır
 
 Money shown on screen
 = Ekranda gösterilen para
@@ -27976,9 +27967,6 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set. The 20th-anniversary build hasn't been checked
 = Oyun ekranı: sağlık, zırh, kıyafet gücü, türe göre cephane ve her silahın şarjörleri, yerinde değiştirilir. Oyunun sıfır olduğu için dışarıda bıraktığı değerler (zırh yok, boş şarjör) ayarlanamaz. yıl dönümü sürümü denetlenmedi
 
-Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the count of each stack the player carries)
-= Oyun ekranı: sağlık, yiyecek, XP, oyun modu, dünya ayarları, envanter ve ender sandığı (her eşyanın büyüleri ve hasarıyla, level.dat veya dünyanın oyuncu dosyalarından); zaten taşınan külçeleri, ham cevherleri, mücevherleri, ipi, deriyi ve diğer malzemeleri 64'e dolduran, ender incilerine, ender gözlerine ve diğer ilerleme eşyalarına dokunmayan bir Üretim malzemelerini en üste çıkar düğmesiyle. Bedrock Edition da açılır: bir dünyanın level.dat dosyası (oyun modu, zorluk, hileler, oyun kuralları) ve dışa aktarılmış bir . mcworld (oyuncunun taşıdığı her yığının sayısı)
-
 Game screen: health, food, water, sleep, the five skills and the day count. Checked on a public save
 = Oyun ekranı: sağlık, yiyecek, su, uyku, beş yetenek ve gün sayısı. Herkese açık bir kayıtta denetlendi
 
@@ -37422,17 +37410,11 @@ Minecraft player
 Enchantments
 = Büyüler
 
-Stored enchantments
-= Saklanan büyüler
-
 Enchantment {0}
 = Büyü {0}
 
 This world keeps its players in separate files. Open one from the world's playerdata folder (players/data in the newest versions) to edit a player.
 = Bu dünya oyuncularını ayrı dosyalarda tutar. Bir oyuncuyu düzenlemek için dünyanın playerdata klasöründen (en yeni sürümlerde players/data) birini aç.
-
-Enchantment levels from 1 to 255 are accepted, and levels above the game's usual limit work. Adding or removing an enchantment isn't possible here (use the Tree tab).
-= 1 ile 255 arasındaki büyü seviyeleri kabul edilir ve olağan sınırın üstündeki seviyeler oyunda çalışır. Büyü eklemek veya kaldırmak burada mümkün değil (Ağaç sekmesini kullan).
 
 Ender chest
 = Ender sandığı
@@ -39345,12 +39327,6 @@ Minecraft (Bedrock)
 World's game mode
 = Dünyanın oyun modu
 
-{0} (slot {1})
-= {0} (yuva {1})
-
-Only the number in each stack can be changed; empty slots stay empty. Most stacks hold up to 64, some (eggs, snowballs, ender pearls, signs) 16, and tools and armour 1. The world's database is written again inside the .mcworld when you save; import the edited .mcworld into the game.
-= Yalnızca her yığındaki sayı değiştirilebilir; boş yuvalar boş kalır. Çoğu yığın 64'e kadar, bazıları (yumurta, kartopu, ender incisi, tabela) 16'ya kadar, aletler ve zırhlar 1 alır. Kaydettiğinizde dünyanın veritabanı .mcworld içinde yeniden yazılır; düzenlenen .mcworld'ü oyuna içe aktarın.
-
 # data/games/nioh-2.toml (items)
 Smithing materials
 = Demircilik malzemeleri
@@ -40732,6 +40708,162 @@ Winter-Lantern Fly
 Yellow Fulgurbloom
 = Yellow Fulgurbloom
 
+Add an enchantment
+= Büyü ekle
+
+Advancement messages
+= İlerleme mesajları
+
+Angry mobs calm down when you die
+= Kızgın yaratıklar sen ölünce sakinleşir
+
+Armour and off hand
+= Zırh ve ikinci el
+
+Torso
+= Gövde
+
+Click a slot to change it. An empty slot can be given an item.
+= Değiştirmek için bir yuvaya tıkla. Boş bir yuvaya eşya konabilir.
+
+Day time
+= Günün saati
+
+Dimension
+= Boyut
+
+Ender pearls vanish on death
+= Ender incileri ölünce kaybolur
+
+Feet
+= Ayaklar
+
+Fire spread distance
+= Ateşin yayılma mesafesi
+
+Food goes up to 20. XP progress runs from 0 to 1, the next level.
+= Yemek en fazla 20 olur. XP ilerlemesi 0'dan 1'e, yani sonraki seviyeye gider.
+
+Game mode for new players
+= Yeni oyuncular için oyun modu
+
+Hotbar {0}
+= Hızlı çubuk {0}
+
+Import the edited .mcworld into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
+= Kaydettikten sonra düzenlenen .mcworld dosyasını oyuna aktar. Bedrock'ta yapı blokları eklenemez, ama aletler, zırh, yemek, malzemeler ve diğer eşyalar eklenebilir.
+
+Inside it
+= İçindekiler
+
+Items can only be added to saves from Java 1.13 or later.
+= Eşyalar yalnızca Java 1.13 veya sonrasının kayıtlarına eklenebilir.
+
+Lava sources form
+= Lav kaynakları oluşur
+
+Legs
+= Bacaklar
+
+Levels go up to 255. The game keeps levels above its usual limit.
+= Seviyeler 255'e kadar çıkar. Oyun, alışılmış sınırın üstündeki seviyeleri korur.
+
+Locator bar
+= Konum çubuğu
+
+Max enchantment levels
+= Büyü seviyelerini en üste çıkar
+
+Mob crowding limit
+= Yaratık kalabalığı sınırı
+
+Monster spawning
+= Canavar doğması
+
+Nether
+= Nether
+
+Nether portals work
+= Nether geçitleri çalışır
+
+No enchantment is below its highest level.
+= Hiçbir büyü en yüksek seviyesinin altında değil.
+
+Nothing is damaged.
+= Hasarlı bir şey yok.
+
+Off hand
+= İkinci el
+
+Overworld
+= Üst Dünya
+
+Patrols
+= Devriyeler
+
+Pick a spot with room to stand. A player inside a block takes damage.
+= Ayakta duracak yeri olan bir nokta seç. Bloğun içindeki oyuncu hasar alır.
+
+Raids
+= Baskınlar
+
+Raids turned off
+= Baskınlar kapalı
+
+Raining
+= Yağmur
+
+Raises every enchantment already on an item to the highest level the game gives it, such as Sharpness 5. Higher levels stay as they are.
+= Eşyalarda bulunan her büyüyü oyunun verdiği en yüksek seviyeye çıkarır, örneğin Keskinlik 5. Daha yüksek seviyeler olduğu gibi kalır.
+
+Remove item
+= Eşyayı kaldır
+
+Repair all items
+= Tüm eşyaları onar
+
+Respawn point
+= Yeniden doğma noktası
+
+Sets the damage of every tool, weapon and armour piece in the inventory, armour slots and ender chest to 0.
+= Envanterdeki, zırh yuvalarındaki ve ender sandığındaki her alet, silah ve zırh parçasının hasarını 0 yapar.
+
+Snow layers
+= Kar katmanları
+
+Spawner blocks work
+= Yaratık üreticiler çalışır
+
+The End
+= End
+
+The bed or respawn anchor the player used last. Without one there, they return to the world's spawn point.
+= Oyuncunun en son kullandığı yatak veya yeniden doğma çapası. Orada artık yoksa oyuncu dünyanın doğma noktasına döner.
+
+The game rules are in data/minecraft/game_rules.dat in the world's folder. Open that file to change them.
+= Oyun kuralları, dünyanın klasöründeki data/minecraft/game_rules.dat dosyasında. Değiştirmek için o dosyayı aç.
+
+Thundering
+= Fırtına
+
+Vines spread
+= Sarmaşıklar yayılır
+
+Wandering traders
+= Gezgin tüccarlar
+
+Wardens
+= Muhafızlar
+
+Water sources form
+= Su kaynakları oluşur
+
+XP progress
+= XP ilerlemesi
+
+Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the player's items, health, XP and position)
+= Oyun ekranı: sağlık, yemek, XP, oyun modu, konum, dünya ayarları ve oyun kuralları, ayrıca envanterin, zırhın ve ender sandığının her yuvası. Boş yuvaları doldur, eşyaları değiştir veya kaldır, sayıları ayarla, aletleri onar, büyü ekle veya kaldır. level.dat dosyasını, bir dünyanın oyuncu dosyalarını ve game_rules.dat dosyasını açar. Üretim malzemelerini en üste çıkar düğmesi, taşınan külçeleri, ham cevherleri, değerli taşları, ipi, deriyi ve diğer malzemeleri 64'e tamamlar; ender incilerine, ender gözlerine ve diğer ilerleme eşyalarına dokunmaz. Bedrock Edition da açılır: bir dünyanın level.dat dosyası (oyun modu, zorluk, hileler, oyun kuralları) ve dışa aktarılmış bir .mcworld (oyuncunun eşyaları, sağlığı, XP'si ve konumu)
+
 Chapter 2 or later
 = 2. Bölüm veya sonrası
 
@@ -40752,3 +40884,26 @@ Phone numbers
 
 Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
 = Oyun ekranı: 1-5. bölümlerde grup istatistikleri, ekipman ve büyüler, Karanlık Dünya eşyaları, önemli eşyalar, silahlar, zırhlar ve depo adlarıyla, kara dolarlar ve Aydınlık Dünya. Dosyanın her satırı düzenlenebilir.
+
+Money is counted in silver (100 = 1 gold, with copper as the decimals). Items are listed by the game's own ids.
+= Para gümüş olarak sayılır (100 = 1 altın, bakır ondalık kısımdır). Eşyalar oyunun kendi kimlikleriyle listelenir.
+
+Red points
+= Kırmızı puan
+
+Green points
+= Yeşil puan
+
+Blue points
+= Mavi puan
+
+Tools and gear
+= Aletler ve ekipman
+
+Keeper
+= Bekçi
+This save ({0} MB) is too big to open as a tree in the browser version, so it is shown as hex. Use the desktop app for this one, or use Value search.
+= Bu kayıt ({0} MB) tarayıcı sürümünde ağaç olarak açılamayacak kadar büyük, bu yüzden onaltılık gösteriliyor. Bunun için masaüstü uygulamasını veya Değer aramasını kullanın.
+
+it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
+= tarayıcı sürümü için çok büyük ({0} MB, en fazla {1} MB olabilir). Bunun için masaüstü uygulamasını kullanın.
