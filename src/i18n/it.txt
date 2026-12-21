@@ -40149,6 +40149,75 @@ Magic and abilities
 Learn all magic
 = Impara tutte le magie
 
+Action
+= Azione
+
+Clan points
+= Punti clan
+
+Each FFXII_0NN file is one save slot. FFXII_000 is the autosave, which is shown only. The bag holds up to 99 of each thing.
+= Ogni file FFXII_0NN è uno slot di salvataggio. FFXII_000 è il salvataggio automatico, solo in visualizzazione. La borsa contiene fino a 99 unità di ogni oggetto.
+
+FFXII_001 … (one file per slot)
+= FFXII_001 … (un file per slot)
+
+First job
+= Primo job
+
+Second job
+= Secondo job
+
+Gambit setup
+= Impostazione gambit
+
+Gambits
+= Gambit
+
+Game screen: gil and clan points, each character's level, experience, license points, stats, jobs, gear, licenses and gambits, every item, weapon, armor, accessory and piece of loot by name with a Max crafting materials button, and the magicks, technicks and gambits you own. The save is unpacked and packed again with its checksum rewritten; the autosave (slot 000) is shown only
+= Schermata del gioco: guil e punti clan, livello, esperienza, punti licenza, statistiche, job, equipaggiamento, licenze e gambit di ogni personaggio, tutti gli oggetti, le armi, le armature, gli accessori e i bottini per nome con un pulsante per portare al massimo i materiali, e le magie, le tecniche e i gambit posseduti. Il salvataggio viene aperto e richiuso con il checksum riscritto; il salvataggio automatico (slot 000) è solo in visualizzazione
+
+Get all gambits
+= Ottieni tutti i gambit
+
+Jobs and gear
+= Job ed equipaggiamento
+
+Learn all licenses
+= Impara tutte le licenze
+
+Learn all magicks
+= Impara tutte le magie
+
+Learn all technicks
+= Impara tutte le tecniche
+
+License points
+= Punti licenza
+
+Licenses
+= Licenze
+
+Magick power
+= Potenza magica
+
+Magicks
+= Magie
+
+Technicks
+= Tecniche
+
+Quickenings, Espers and the second license board are shown only. Pick a second job under Jobs and gear to open the second board.
+= Apoteosi, Esper e seconda scacchiera delle licenze sono solo in visualizzazione. Scegli un secondo job in «Job ed equipaggiamento» per aprire la seconda scacchiera.
+
+Sets all loot the bazaar makes goods from to 99, the most the bag holds. Teleport Stones and loot for quests are left alone.
+= Porta a 99, il massimo della borsa, tutti i bottini con cui il bazar crea merci. Pietre del teletrasporto e bottini delle missioni restano invariati.
+
+The party gets any gambit, magick or technick you pick here. The character still needs the license to use it.
+= Il gruppo ottiene ogni gambit, magia o tecnica scelta qui. Al personaggio serve comunque la licenza per usarla.
+
+This is the game's autosave, which is shown only. Save in the game and open that save to change it.
+= Questo è il salvataggio automatico del gioco, solo in visualizzazione. Salva nel gioco e apri quel salvataggio per modificarlo.
+
 Ability {0}
 = Abilità {0}
 
@@ -40867,6 +40936,219 @@ Learn
 Learn ability
 = Impara abilità
 
+# src/game_ui/simple/classic_specs.rs
+
+Add weapons
+= Aggiungi armi
+Amulet sockets
+= Incavi dell'amuleto
+Barbara
+= Barbara
+Body armor (%)
+= Giubbotto antiproiettile (%)
+Bullets that hit
+= Proiettili a segno
+Businesses
+= Attività
+Carried items
+= Oggetti trasportati
+Catalina's robberies
+= Rapine di Catalina
+Chi
+= Chi
+Chi (maximum)
+= Chi (massimo)
+Clip
+= Caricatore
+Cloth, leather and thread
+= Stoffa, pelle e filo
+Crane
+= Gru
+Criminals killed
+= Criminali uccisi
+Delivered
+= Consegnato
+Denise
+= Denise
+Dreamers' Mazes cleared
+= Labirinti dei sogni completati
+Fighting styles
+= Stili di combattimento
+Fires extinguished
+= Incendi spenti
+Focus (maximum)
+= Concentrazione (massimo)
+Franklin
+= Franklin
+Franklin's weapons
+= Armi di Franklin
+GTA3sfN.sav in Documents\\Rockstar Games\\GTA III Definitive Edition\\Profiles\\<id>. The save has no health, armor or weapons in it: the game hands those out again when it loads. Ticking a stunt jump also adds its point to the progress. Close the game first.
+= GTA3sfN.sav in Documents\Rockstar Games\GTA III Definitive Edition\Profiles\<id>. Il salvataggio non contiene salute, armatura o armi: il gioco le riassegna al caricamento. Spuntare un salto acrobatico aggiunge anche il suo punto ai progressi. Chiudi prima il gioco.
+GTASAsfN.sav in Documents\\Rockstar Games\\GTA San Andreas Definitive Edition\\Profiles\\<id>. The story table says which mission each contact offers next. Skipping missions leaves out everything they would have changed, such as new areas and contacts, so keep a backup. Close the game first.
+= GTASAsfN.sav in Documents\Rockstar Games\GTA San Andreas Definitive Edition\Profiles\<id>. La tabella della storia indica la prossima missione di ogni contatto. Saltando le missioni manca tutto ciò che avrebbero cambiato, come nuove zone e nuovi contatti, quindi tieni un backup. Chiudi prima il gioco.
+GTAVCsfN.sav in Documents\\Rockstar Games\\GTA Vice City Definitive Edition\\Profiles\\<id>. A weapon picked for a slot comes with ammo. Close the game first.
+= GTAVCsfN.sav in Documents\Rockstar Games\GTA Vice City Definitive Edition\Profiles\<id>. L'arma scelta per uno slot arriva con le munizioni. Chiudi prima il gioco.
+Game screen (story mode, PC): cash, health, armor, special ability, wanted level and skills of all three characters, their weapons with attachments, businesses, collectibles, the 100% checklist, statistics and the clock
+= Schermata del gioco (modalità storia, PC): denaro, salute, giubbotto, abilità speciale, livello di sospetto e abilità dei tre personaggi, le loro armi con accessori, attività, collezionabili, la lista del 100%, statistiche e orologio
+Game screen: guilders, kingsguilders and tokens, difficulty, each party member's experience, HP and MP, and all 554 remedies, sweets, meals, ingredients and materials by name, with a Max crafting materials button
+= Schermata del gioco: fiorini, fiorini reali e gettoni, difficoltà, esperienza, PV e PM di ogni membro del gruppo e tutti i 554 rimedi, dolci, piatti, ingredienti e materiali per nome, con un pulsante per portare al massimo i materiali
+Game screen: money, health, armor and weapons by slot, body stats, skills, girlfriends, collectibles, territories and statistics, the next mission of 24 story contacts, the clock and weather
+= Schermata del gioco: denaro, salute, armatura e armi per slot, statistiche fisiche, abilità, fidanzate, collezionabili, territori e statistiche, la prossima missione di 24 contatti della storia, orologio e meteo
+Game screen: money, health, armor and weapons by slot, hidden packages, mission rewards such as infinite sprint, the clock and weather, side jobs and statistics
+= Schermata del gioco: denaro, salute, armatura e armi per slot, pacchi nascosti, ricompense delle missioni come lo scatto infinito, orologio e meteo, lavori secondari e statistiche
+Game screen: money, hidden packages, the twenty unique stunt jumps, mission rewards such as infinite sprint, the clock and weather, and statistics
+= Schermata del gioco: denaro, pacchi nascosti, i venti salti acrobatici unici, ricompense delle missioni come lo scatto infinito, orologio e meteo, e statistiche
+Game screen: silver, level, experience, attributes, conversation skills, alignment, health, chi and focus, appearance and follower levels; fighting styles, gems and carried items are shown by name
+= Schermata del gioco: argento, livello, esperienza, attributi, abilità di conversazione, allineamento, salute, chi e concentrazione, aspetto e livello dei seguaci; stili di combattimento, gemme e oggetti trasportati sono mostrati per nome
+Gang tags sprayed
+= Tag delle gang coperti
+Gem
+= Gemma
+Girlfriends
+= Fidanzate
+Grand Theft Auto V save: decrypted, and its checksum written again and encrypted when you save.
+= Salvataggio di Grand Theft Auto V: decifrato; al salvataggio il checksum viene riscritto e il file cifrato di nuovo.
+Grip
+= Impugnatura
+Guilders
+= Fiorini
+Headshots
+= Colpi alla testa
+Health, chi and focus
+= Salute, chi e concentrazione
+Helena
+= Helena
+Higgledy sweets
+= Dolci per i Cicciottelli
+Highest Firefighter level
+= Livello più alto da pompiere
+Highest Paramedic level
+= Livello più alto da paramedico
+Highest Vigilante level
+= Livello più alto da vigilante
+Highest damage in one hit
+= Danno massimo in un colpo
+Hobbies and pastimes
+= Hobby e passatempi
+Ice cream sold
+= Gelati venduti
+Import and export cars
+= Auto di import-export
+Intimidation
+= Intimidazione
+Katie
+= Katie
+Kingsguilders
+= Fiorini reali
+Lives saved
+= Vite salvate
+Maximum armor
+= Armatura massima
+Meals
+= Piatti
+Meals cooked
+= Piatti cucinati
+Michael
+= Michael
+Michael's weapons
+= Armi di Michael
+Millie
+= Millie
+Next mission
+= Prossima missione
+Ore, wood and other materials
+= Minerali, legno e altri materiali
+Passed
+= Superate
+Photos taken
+= Foto scattate
+Pizzas delivered
+= Pizze consegnate
+Playing as
+= Personaggio in uso
+Property destroyed ($)
+= Danni alle proprietà ($)
+Property owned
+= Proprietà possedute
+Rampages passed
+= Massacri superati
+Random events
+= Eventi casuali
+Remedies
+= Rimedi
+Rifle
+= Fucile
+SGTA5nnnn in Documents\\Rockstar Games\\GTA V\\Profiles\\<id> (story mode on PC; GTA Online is kept on Rockstar's servers and can't be edited). Close the game and turn off cloud saves in the Rockstar Games Launcher first, or the old save may come back. Collectible counts, the checklist and the completion figure are kept in step with each other. Ticking the checklist changes the record only: it doesn't play the activity for you.
+= SGTA5nnnn in Documents\Rockstar Games\GTA V\Profiles\<id> (modalità storia su PC; GTA Online è sui server di Rockstar e non si può modificare). Chiudi il gioco e disattiva prima i salvataggi cloud nel Rockstar Games Launcher, altrimenti può tornare il vecchio salvataggio. Il numero di collezionabili, la lista e la percentuale di completamento restano coerenti. Spuntare la lista cambia solo il registro: non gioca l'attività al posto tuo.
+Safehouse visits
+= Visite ai rifugi
+Save title
+= Titolo del salvataggio
+Saved on
+= Salvato il
+Scope
+= Mirino
+Sets every ingredient and crafting material in this list to 999, the most the game holds, including the ones you haven't found yet. Remedies, sweets and meals are left alone.
+= Porta ogni ingrediente e materiale di questa lista a 999, il massimo del gioco, compresi quelli non ancora trovati. Rimedi, dolci e piatti restano com'erano.
+Side jobs
+= Lavori secondari
+Side quests finished
+= Missioni secondarie completate
+Skills used
+= Abilità usate
+Skirmishes won
+= Schermaglie vinte
+Special ability (%)
+= Abilità speciale (%)
+Spell upgrades
+= Potenziamenti degli incantesimi
+Spent on clothes ($)
+= Speso in vestiti ($)
+Spent on weapons ($)
+= Speso in armi ($)
+Strangers and freaks
+= Sconosciuti e svitati
+Suppressor
+= Silenziatore
+Taxi fares
+= Corse in taxi
+Territories held
+= Territori controllati
+This Ni no Kuni II save is cut short or damaged.
+= Questo salvataggio di Ni no Kuni II è incompleto o danneggiato.
+Time fought (seconds)
+= Tempo di combattimento (secondi)
+Time used (seconds)
+= Tempo di utilizzo (secondi)
+Tint
+= Tinta
+Total
+= Totale
+Total damage dealt
+= Danno totale inflitto
+Trevor
+= Trevor
+Trevor's weapons
+= Armi di Trevor
+Unique jumps done
+= Salti unici completati
+Unique stunt jumps
+= Salti acrobatici unici
+Wanted level
+= Livello di sospetto
+Wanted stars attained
+= Stelle di sospetto ottenute
+Wanted stars evaded
+= Stelle di sospetto seminate
+Weapon upgrades
+= Potenziamenti delle armi
+Weapons made
+= Armi create
+data.bin in the USERDATA00 … USERDATA31 and AUTOSAVE folders of Steam\\userdata\\<account>\\589360\\remote. Every item is listed, held or not: give one you don't have a count to add it, or set a count to 0 to take the item out. Close the game and turn Steam Cloud off for it first, or the old save may come back. Saves from before the expansions have room for fewer items, so some you don't have are missing from their lists.
+= data.bin nelle cartelle USERDATA00 … USERDATA31 e AUTOSAVE di Steam\userdata\<account>\589360\remote. Sono elencati tutti gli oggetti, posseduti o no: assegna una quantità a uno che ti manca per aggiungerlo, o imposta 0 per toglierlo. Chiudi il gioco e disattiva prima Steam Cloud per esso, altrimenti può tornare il vecchio salvataggio. I salvataggi precedenti alle espansioni hanno meno spazio, quindi nelle loro liste mancano alcuni oggetti che non hai.
+save.sac in the save\\<save name> folders where the game is installed. Alignment runs from 0 (Closed Fist) to 255 (Open Palm), with 128 in the middle. Raising the level here gives no attribute points by itself: set those under Unspent attribute points.
+= save.sac nelle cartelle save\<save name> dove è installato il gioco. L'allineamento va da 0 (Pugno Chiuso) a 255 (Palmo Aperto), con 128 al centro. Alzare qui il livello non dà punti attributo: impostali nei punti attributo non spesi.
+
 Pokémon fan game
 = Fangame Pokémon
 
@@ -41233,6 +41515,83 @@ Phone numbers
 
 Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
 = Schermata di gioco: statistiche, equipaggiamento e magie del gruppo, oggetti del Mondo Oscuro, oggetti chiave, armi, armature e deposito per nome, dollari oscuri e il Mondo della Luce, nei capitoli da 1 a 5. Ogni riga del file si può modificare.
+
+# src/game_ui/simple/classic_specs.rs (labels)
+
+Body (health)
+= Corpo (salute)
+Charm (persuasion)
+= Fascino (persuasione)
+Closed Fist to Open Palm
+= Da Pugno Chiuso a Palmo Aperto
+Mind (focus)
+= Mente (concentrazione)
+Saved game
+= Partita salvata
+Spirit (chi)
+= Spirito (chi)
+
+# Mount & Blade: With Fire & Sword
+
+Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, your party's troops, wounded and prisoners, and your inventory, with items and troops by name
+= Schermata di gioco: oro, esperienza, punti non assegnati, attributi, competenze nelle armi e abilità del tuo personaggio e degli eroi del gruppo, truppe, feriti e prigionieri del gruppo e il tuo inventario, con i nomi di oggetti e truppe
+Grenade Throwing
+= Lancio di granate
+Shooting from Horseback
+= Tiro a cavallo
+sg00.sav and the others from Documents\\Mount&Blade With Fire and Sword\\Savegames\\<module>. New items are plain and go into free inventory slots you can see. Singleplayer saves only. Close the game first.
+= sg00.sav e gli altri in Documents\Mount&Blade With Fire and Sword\Savegames\<module>. I nuovi oggetti sono di qualità normale e vanno negli spazi liberi visibili dell'inventario. Solo salvataggi in giocatore singolo. Chiudi prima il gioco.
+
+# Torment: Tides of Numenera, Vampyr, Might and Magic VII
+
+<save name>.mm7 from the game's Saves folder. Attributes and resistances are the base values, before items and spells. A skill at level 0 hasn't been learned. Close the game first.
+= <nome>.mm7 dalla cartella Saves del gioco. Attributi e resistenze sono i valori base, senza oggetti e incantesimi. Un'abilità a livello 0 non è stata appresa. Chiudi prima il gioco.
+<save name>.ttn from %USERPROFILE%\\AppData\\LocalLow\\InXile Entertainment\\Torment\\Saves. The base value of a pool is its full size before bonuses from gear and effects. Supplies you already carry can be changed. Close the game first.
+= <nome>.ttn in %USERPROFILE%\AppData\LocalLow\InXile Entertainment\Torment\Saves. Il valore base di una riserva è la sua dimensione piena senza i bonus di equipaggiamento ed effetti. Si possono cambiare le scorte che hai già. Chiudi prima il gioco.
+Arcomage losses
+= Sconfitte ad Arcomage
+Arcomage wins
+= Vittorie ad Arcomage
+Blood level
+= Livello di sangue
+Bounties collected
+= Taglie riscosse
+Companions outside the party
+= Compagni fuori dal gruppo
+Fine
+= Multa
+Game screen: gold, food, alignment and fines, each party member's class, level, experience, skill points, health, spell points, attributes and resistances, every skill's level and rank, and which spells are learned
+= Schermata di gioco: oro, cibo, allineamento e multe, classe, livello, esperienza, punti abilità, salute, punti incantesimo, attributi e resistenze di ogni membro del gruppo, livello e grado di ogni abilità e incantesimi appresi
+Game screen: shillings, XP to spend, health, blood, deaths, and the count of every serum, kind of ammunition and crafting material you have carried
+= Schermata di gioco: scellini, PE da spendere, salute, sangue, morti e la quantità di ogni siero, tipo di munizioni e materiale da creazione che hai già avuto
+Game screen: shins, and for you and every companion the tier, the XP left to spend and the health, might, speed and intellect pools, plus how many of each healing item and other supplies you carry
+= Schermata di gioco: shin e, per te e ogni compagno, il grado, i PE da spendere e le riserve di salute, potenza, velocità e intelletto, oltre al numero di oggetti curativi e altre scorte che hai
+GameSave_Slot<n>.sav from %LOCALAPPDATA%\\AVGame\\Saved\\SaveGames. The level goes up when you spend XP in the game. Items are listed once you have carried them. Close the game first.
+= GameSave_Slot<n>.sav in %LOCALAPPDATA%\AVGame\Saved\SaveGames. Il livello sale quando spendi PE nel gioco. Gli oggetti compaiono dopo che li hai avuti con te. Chiudi prima il gioco.
+Gold in the bank
+= Oro in banca
+Health (base)
+= Salute (base)
+Intellect (base)
+= Intelletto (base)
+Might (base)
+= Potenza (base)
+Party money
+= Denaro del gruppo
+Prison terms
+= Condanne al carcere
+Scrap and valuables
+= Rottami e oggetti di valore
+Shillings
+= Scellini
+Shins
+= Shin
+Skill resets
+= Azzeramenti delle abilità
+Speed (base)
+= Velocità (base)
+XP to spend
+= PE da spendere
 
 Money is counted in silver (100 = 1 gold, with copper as the decimals). Items are listed by the game's own ids.
 = Il denaro è contato in argento (100 = 1 oro, con il rame come decimali). Gli oggetti sono elencati con gli ID del gioco.

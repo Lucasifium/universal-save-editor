@@ -180,6 +180,8 @@ fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
         };
     }
     let n: u64 = match l.kind {
+        // A single bit shown as a tick (see `Builder::tick`).
+        _ if l.range.is_none() && l.names.is_none() && matches!(l.bits, Some((_, 1, 0))) => u64::from(v.as_bool().ok_or("tick or untick it")?),
         Kind::F32 => {
             let f = v.as_f64().filter(|f| f.is_finite()).ok_or("expected a number")?;
             if let Some((lo, hi)) = l.range {
@@ -560,6 +562,19 @@ impl<'a> Builder<'a> {
         Some(shown)
     }
 
+    /// One bit of the value at `at`, shown as a tick. The other bits stay as they are.
+    pub fn tick(&mut self, path: &[&str], at: usize, kind: Kind, bit: u32) -> Option<Value> {
+        let raw = read(self.d, at, kind, self.big_endian)?.as_u64()?;
+        let shown = Value::Bool(raw >> bit & 1 == 1);
+        let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
+        let id = self.leaves.len();
+        self.leaves.push(Leaf { at, kind, big_endian: self.big_endian, range: None, names: None, also: vec![], also_as: vec![], also_less: vec![], values: None, tag: None, bits: Some((bit, 1, 0)) });
+        self.editable.insert(ptr, id);
+        let last = path[path.len() - 1].to_string();
+        self.slot(path)?.insert(last, shown.clone());
+        Some(shown)
+    }
+
     /// Like `pick`, for a bit field (`width` bits from `shift`) of the value at `at`.
     pub fn pick_bits(&mut self, path: &[&str], at: usize, kind: Kind, shift: u32, width: u32, options: &[(String, u64)]) -> Option<Value> {
         let raw = (read(self.d, at, kind, self.big_endian)?.as_u64()? >> shift) & ((1u64 << width) - 1);
@@ -698,6 +713,14 @@ mod tests {
         bf.set("/qty", Value::from(30)).unwrap();
         bf.set("/id", Value::from("Nut")).unwrap();
         assert_eq!(bf.to_bytes().unwrap(), vec![0xB5, 0xEA, 0, 2]);
+        let mut b = Builder::new(&[0b101, 0, 0, 0]);
+        assert_eq!(b.tick(&["a"], 0, Kind::U32, 0), Some(Value::Bool(true)));
+        assert_eq!(b.tick(&["b"], 0, Kind::U32, 9), Some(Value::Bool(false)));
+        let mut ticks = b.finish("ticks", Checksum::None);
+        assert!(ticks.set("/a", Value::from(3)).is_err());
+        ticks.set("/a", Value::Bool(false)).unwrap();
+        ticks.set("/b", Value::Bool(true)).unwrap();
+        assert_eq!(ticks.to_bytes().unwrap(), vec![0b100, 2, 0, 0]);
         let out = doc.to_bytes().unwrap();
         assert_eq!(&out[..4], &500i32.to_le_bytes());
         assert_eq!(out[8], 0);

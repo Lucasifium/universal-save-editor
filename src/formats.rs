@@ -201,10 +201,14 @@ pub enum Layer {
     Rdr1,
     /// Red Dead Redemption 2 (PC): AES `RSAV` data with a checksum per frame.
     Rdr2,
+    /// Grand Theft Auto V story save (AES, checksum).
+    Gta5,
     /// Final Fantasy IX (Steam): every section of SavedData_ww.dat encrypted on its own.
     Ff9,
     /// Persona 5 Royal (PC): encrypted, zlib-packed game data; `head` is the file up to the data, decrypted.
     P5r { head: Arc<Vec<u8>> },
+    /// Final Fantasy XII (PC): RC4 over zlib; `turn` picks the key.
+    Ff12 { turn: u32 },
     /// Final Fantasy XIII (PC): the plain header, then 8-byte blocks encrypted one by one.
     Ff13 { head: Arc<Vec<u8>> },
     /// Final Fantasy Resonance: an SVHD header, then AES-256-ECB encrypted Unreal data.
@@ -446,6 +450,8 @@ pub enum Layer {
     Larian { archive: Arc<Vec<u8>>, file: String },
     /// Wasteland 3 `.xml`: a `Key:=Value` text header, then the XML packed with LZF.
     Wasteland3 { original: Arc<Vec<u8>> },
+    /// Torment: Tides of Numenera `SaveGame.sav`: one LZF stream around blocks of JSON.
+    Numenera { original: Arc<Vec<u8>> },
     /// Godot-style JSON lines (Luck be a Landlord): one object per line, each with its own
     /// `path`. Opened as one object keyed by those paths; `ends_with_newline` is whether the
     /// last line ends in a line break.
@@ -520,9 +526,11 @@ impl Layer {
             Layer::OblivionRemastered(_) => "Oblivion Remastered save (compressed blocks)".into(),
             Layer::Pbz(_) => "Phantom Blade Zero save (encrypted slots)".into(),
             Layer::Rdr1 => "Red Dead Redemption save encryption (CRC-32)".into(),
+            Layer::Gta5 => "Grand Theft Auto V save encryption (checksum)".into(),
             Layer::Rdr2 => "Red Dead Redemption 2 save encryption (checksums)".into(),
             Layer::Ff9 => "Final Fantasy IX save encryption".into(),
             Layer::P5r { .. } => "Persona 5 Royal save (encrypted, zlib)".into(),
+            Layer::Ff12 { .. } => "Final Fantasy XII save encryption".into(),
             Layer::Ff13 { .. } => "Final Fantasy XIII save encryption".into(),
             Layer::Ffr { .. } => "Final Fantasy Resonance save encryption".into(),
             Layer::MetroPlayer { .. } => "Metro level save (LZ4)".into(),
@@ -629,6 +637,7 @@ impl Layer {
             Layer::Torchlight2 => "Torchlight II save (scrambled, checksum)".into(),
             Layer::Larian { file, .. } => format!("Larian save package ({file})"),
             Layer::Wasteland3 { .. } => "Wasteland 3 save (LZF)".to_string(),
+            Layer::Numenera { .. } => "Torment: Tides of Numenera save (LZF)".to_string(),
             Layer::Dbpf { .. } => "The Sims 2 package (DBPF)".to_string(),
             Layer::Dbpf4 { .. } => "The Sims 4 save (DBPF 2.1)".to_string(),
             Layer::Dbpf3 { .. } => "The Sims 3 save (DBPF 2.0)".to_string(),
@@ -964,7 +973,7 @@ fn generic_unzip(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
                 // Decoding a big entry just to rank it is slow (Stellaris' gamestate is tens
                 // of MB): text-looking big entries count as editable without it.
                 let editable = if len > 1 << 20 {
-                    !bytes[..len.min(4096)].contains(&0) || fmt::pdxbin::looks(&bytes) || fmt::pillars::looks(&bytes)
+                    !bytes[..len.min(4096)].contains(&0) || fmt::pdxbin::looks(&bytes) || fmt::pillars::looks(&bytes) || fmt::numenera::packed(&bytes)
                 } else {
                     !matches!(decode(&bytes).content, Content::Binary(_))
                 };
@@ -1355,6 +1364,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Ds2(w) => fmt::ds2::pack(w, &data)?,
         Layer::Ds1(w) => fmt::ds1::pack(w, &data)?,
         Layer::P5r { head } => fmt::p5r::pack(head, &data),
+        Layer::Ff12 { turn } => fmt::ff12::pack(*turn, &data)?,
         Layer::Ff13 { head } => fmt::ff13::pack(head, &data),
         Layer::Ffr { head } => fmt::ffr::pack(head, &data),
         Layer::MetroPlayer { head } => fmt::metro::pack_player(head, &data),
@@ -1379,6 +1389,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Pbz(l) => fmt::pbz::pack(l, &data)?,
         Layer::Rdr1 => fmt::rdr::pack_1(&data)?,
         Layer::Rdr2 => fmt::rdr::pack_2(&data)?,
+        Layer::Gta5 => fmt::gta5::pack(&data)?,
         Layer::PalworldOodle => {
             let packed = crate::oodle::compress(&data).ok_or("Couldn't pack the save again (no compression library found)")?;
             let mut out = (data.len() as u32).to_le_bytes().to_vec();
@@ -1538,6 +1549,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Torchlight2 => fmt::torchlight2::pack(&data),
         Layer::Larian { archive, file } => fmt::larian::save(archive, file, &data)?,
         Layer::Wasteland3 { original } => fmt::wasteland3::pack(original, &data)?,
+        Layer::Numenera { original } => fmt::numenera::pack(original, &data)?,
         Layer::Es2Wrap { version } => {
             let packed = compress(ZlibEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?;
             let mut out = vec![0xDE, 0xC0, 0xDE, 0x00];
@@ -1842,6 +1854,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         if let Some(xml) = fmt::wasteland3::open(data) {
             return Some((Layer::Wasteland3 { original: Arc::new(data.to_vec()) }, xml));
         }
+    }
+    if let Some(blocks) = fmt::numenera::open(data) {
+        return Some((Layer::Numenera { original: Arc::new(data.to_vec()) }, blocks));
     }
     if data.starts_with(b"CIV7") {
         if let Some((info, un)) = fmt::civ7::open(data) {
@@ -2294,6 +2309,11 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
             return Some((Layer::MetroDezp { layout: Arc::new(layout) }, p));
         }
     }
+    if data.starts_with(b"SAFH") {
+        if let Some((turn, p)) = fmt::ff12::unpack(data) {
+            return Some((Layer::Ff12 { turn }, p));
+        }
+    }
     if data.starts_with(b"SVHD") {
         if let Some((head, p)) = fmt::ffr::unpack(data) {
             return Some((Layer::Ffr { head: Arc::new(head) }, p));
@@ -2367,6 +2387,12 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         if let Some(p) = fmt::rdr::unpack_1(data) {
             ctx.hint = Some(tx("Red Dead Redemption save: decrypted, and encrypted again with its CRC-32 when you save.").into());
             return Some((Layer::Rdr1, p));
+        }
+    }
+    if fmt::gta5::looks_packed(data) {
+        if let Some(p) = fmt::gta5::unpack(data) {
+            ctx.hint = Some(tx("Grand Theft Auto V save: decrypted, and its checksum written again and encrypted when you save.").into());
+            return Some((Layer::Gta5, p));
         }
     }
     if fmt::rdr::looks_2(data) {
