@@ -1158,6 +1158,55 @@ pub fn civ6(ui: &mut Ui, cx: &mut GameCtx) {
     }
 }
 
+pub fn civ7(ui: &mut Ui, cx: &mut GameCtx) {
+    let accent = Color32::from_rgb(170, 125, 70);
+    let mut sub = vec![cx.int("/Game/Turn").map(|t| trf("Turn {0}", &[&t])).unwrap_or_default()];
+    for k in ["Age", "Speed", "Map size", "Difficulty"] {
+        if let Some(v) = cx.text(&format!("/Game/{k}")) {
+            sub.push(format!("{}: {v}", crate::i18n::tr_any(k)));
+        }
+    }
+    let civs: Vec<String> = match cx.get("/Civilizations") {
+        Some(Value::Object(m)) => m.keys().map(|k| join("/Civilizations", k)).collect(),
+        _ => vec![],
+    };
+    hero(ui, accent, "Civilization VII", &sub.join("  \u{00B7}  "), |ui| {
+        let humans = civs.iter().filter(|c| cx.text(&format!("{c}/Played by")).as_deref() == Some("Human")).count();
+        fact(ui, "Civilizations", &civs.len().to_string(), accent);
+        fact(ui, "Human players", &humans.to_string(), accent);
+    });
+    panel(ui, "Civilizations", |ui| {
+        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("civ7_scroll").show_locked(ui, |ui| {
+            egui::Grid::new("civ7_grid").num_columns(6).striped(true).spacing([14.0, 6.0]).show(ui, |ui| {
+                for h in ["Civilization", "Leader", "Played by", "Alive", "Gold", "Influence"] {
+                    ui.strong(crate::i18n::tr_any(h));
+                }
+                ui.end_row();
+                for c in &civs {
+                    ui.label(cx.text(&format!("{c}/Civilization")).unwrap_or_default());
+                    ui.label(cx.text(&format!("{c}/Leader")).unwrap_or_default());
+                    ui.label(crate::i18n::tr_any(&cx.text(&format!("{c}/Played by")).unwrap_or_default()));
+                    ui.label(match cx.get(&format!("{c}/Alive")).and_then(Value::as_bool) {
+                        Some(true) => tr("Yes"),
+                        Some(false) => tr("Defeated"),
+                        None => "",
+                    });
+                    for k in ["Gold", "Influence"] {
+                        let p = format!("{c}/{k}");
+                        if cx.get(&p).is_some() {
+                            cx.compact(ui, &p, 100.0);
+                        } else {
+                            ui.label("");
+                        }
+                    }
+                    ui.end_row();
+                }
+            });
+        });
+        ui.weak(tr("Gold and influence are whole numbers up to 8,000,000. Civilizations you haven't met yet are listed too."));
+    });
+}
+
 // ------------------------------------------------------------------ Diablo II
 
 pub fn diablo2(ui: &mut Ui, cx: &mut GameCtx) {

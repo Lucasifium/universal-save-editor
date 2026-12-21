@@ -62,6 +62,7 @@ Chrono Trigger (SNES)	sample	public fixture from the Game-Saves repository
 Civilization IV: Beyond the Sword	sample	public fixtures from the c4lib and civ4save repositories (12 unmodded saves)
 Civ5	sample	public fixtures from the js-civ5save, civ5-saveparser, Civ5Mapper and civ5-pbem-server repositories
 Civ6	sample	public fixture from the civ6-save-parser repository
+Civ7	sample	public fixtures from the civ7-save-parser and Civ7Saves repositories
 Clicker Heroes	sample	public fixture from the clicker-heroes-save-decoder repository
 Cookie Clicker	sample	public exported save text from a web-page repository
 Core Keeper	sample	public fixture from the core-keeper-save-editor repository

@@ -747,6 +747,16 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# src/formats.rs
+
+Civilization VII save: unpacked for you and packed again on save. Each civilization's gold and influence are on the game screen; any other number can be found with Value search.
+= Сохранение Civilization VII: распаковано и снова упаковывается при сохранении. Золото и влияние каждой цивилизации — на экране игры; любое другое число можно найти поиском значений.
+
+# src/games.rs
+
+Game screen: every civilization's gold and influence, with its leader, who plays it, the turn, age, speed and map size. The packed game data is packed again on save
+= Экран игры: золото и влияние каждой цивилизации, её лидер, кто за неё играет, ход, эпоха, скорость и размер карты. Упакованные данные игры снова упаковываются при сохранении
+
 # src/fmt/civ5.rs
 
 Last turn
@@ -888,6 +898,9 @@ Game screen: gold, manpower, stability, prestige, estate satisfaction, societal 
 = Экран игры: золото, людские ресурсы, стабильность, престиж, довольство сословий, общественные ценности и способности правителя, наследника и супруга. Сохранения Ironman можно править, и они остаются Ironman. Текстовые сохранения режима отладки тоже открываются
 
 # src/game_ui/screens2.rs
+
+Gold and influence are whole numbers up to 8,000,000. Civilizations you haven't met yet are listed too.
+= Золото и влияние — целые числа до 8 000 000. В списке есть и цивилизации, которые вы ещё не встретили.
 
 Calm every country
 = Успокоить все страны
@@ -29412,9 +29425,6 @@ The save's SHA-1 checksum and zlib packing are handled, so the unpacked data can
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = Распаковывается для поиска значений (найдите известное вам число, затем измените его); при сохранении упаковывается снова
 
-Unpacked for Value search and packed again on save (the header, chunk layout and footer are kept). Players' gold and influence are on the Tree for the game versions that keep them in the known place. Checked on public sample saves for unpack and repack
-= Распаковывается для поиска значений и упаковывается снова при сохранении (заголовок, структура блоков и завершающая часть сохраняются). Золото и влияние игроков — в Дереве для версий игры, которые хранят их в известном месте. Распаковка и повторная упаковка проверены на публичных образцах сохранений
-
 Unpacked for Value search: the RC4 encryption and zlib chunks are removed and put back, with the save's MD5 written again
 = Распаковывается для поиска значений: шифрование RC4 и блоки zlib снимаются и возвращаются обратно, а MD5 сохранения записывается заново
 
@@ -38666,6 +38676,27 @@ Game screen: money, renown and the count of every item by name in the inventory'
 
 # src/game_ui/stellaris.rs
 
+This empire has no research in the save.
+= В сохранении нет исследований этой империи.
+
+Physics
+= Физика
+
+Society
+= Общество
+
+Engineering
+= Инженерия
+
+Nothing being researched
+= Ничего не исследуется
+
+Stored points
+= Накопленные очки
+
+A technology is finished when its progress reaches its cost. Stored points speed up research until they run out.
+= Технология готова, когда прогресс достигает её стоимости. Накопленные очки ускоряют исследования, пока не закончатся.
+
 A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems.
 = Колония может менять класс только между пригодными для жизни классами; звёзды, поселения, кольцевые миры и другие построенные или особые тела сохраняют свой. Пригодность, районы и рабочие места игра пересчитает сама. Смена месторождения заменяет его другим видом, который уже есть в галактике. Гиперпуть добавляется или обрывается с обоих концов; длина нового равна расстоянию между системами.
 
@@ -39438,9 +39469,6 @@ Baldur's Gate 3 save: the party summary is shown read-only.
 
 Larian save package: its game data is unpacked here and packed again, with the package checksum, when you save.
 = Пакет сохранения Larian: его игровые данные распаковываются здесь и при сохранении запаковываются обратно с контрольной суммой пакета.
-
-Civilization VII save: unpacked for you and packed again on save. Where the save keeps its players' gold and influence in a known place they are on the Tree; any other number can be found with Value search.
-= Сохранение Civilization VII: распаковано за вас и запаковывается обратно при сохранении. Где сохранение хранит золото и влияние игроков в известном месте, они есть в Дереве; любое другое число можно найти поиском значения.
 
 Unreal save with a length in front: unpacked for you and packed again on save.
 = Сохранение Unreal с длиной в начале: распаковано за вас и запаковывается обратно при сохранении.

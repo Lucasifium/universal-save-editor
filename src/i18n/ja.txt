@@ -747,6 +747,16 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# src/formats.rs
+
+Civilization VII save: unpacked for you and packed again on save. Each civilization's gold and influence are on the game screen; any other number can be found with Value search.
+= Civilization VII のセーブ：自動で展開され、保存時に再び圧縮されます。各文明のゴールドと影響力はゲーム画面にあり、その他の数値は値検索で見つけられます。
+
+# src/games.rs
+
+Game screen: every civilization's gold and influence, with its leader, who plays it, the turn, age, speed and map size. The packed game data is packed again on save
+= ゲーム画面：各文明のゴールドと影響力、指導者、操作しているプレイヤー、ターン、時代、速度、マップサイズ。圧縮されたゲームデータは保存時に再び圧縮されます
+
 # src/fmt/civ5.rs
 
 Last turn
@@ -888,6 +898,9 @@ Game screen: gold, manpower, stability, prestige, estate satisfaction, societal 
 = ゲーム画面：ゴールド、人的資源、安定度、威信、身分の満足度、社会的価値観、君主・後継者・配偶者の能力。アイアンマンのセーブも編集でき、アイアンマンのままです。デバッグモードのテキストセーブも開けます
 
 # src/game_ui/screens2.rs
+
+Gold and influence are whole numbers up to 8,000,000. Civilizations you haven't met yet are listed too.
+= ゴールドと影響力は8,000,000までの整数です。まだ出会っていない文明も表示されます。
 
 Calm every country
 = すべての国を落ち着かせる
@@ -29503,9 +29516,6 @@ The save's SHA-1 checksum and zlib packing are handled, so the unpacked data can
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = 値の検索用に展開します (知っている数値を探してから変更します)。保存時に再び圧縮します
 
-Unpacked for Value search and packed again on save (the header, chunk layout and footer are kept). Players' gold and influence are on the Tree for the game versions that keep them in the known place. Checked on public sample saves for unpack and repack
-= 値の検索用に展開し、保存時に再び圧縮します (ヘッダー、チャンク構成、フッターは保たれます)。既知の位置にプレイヤーのゴールドと影響力を持つゲームバージョンでは、それらがツリーに表示されます。展開と再圧縮は公開サンプルのセーブで確認済みですが
-
 Unpacked for Value search: the RC4 encryption and zlib chunks are removed and put back, with the save's MD5 written again
 = 値の検索用に展開します: RC4 暗号化と zlib チャンクは取り除かれて元に戻され、セーブの MD5 は書き直されます
 
@@ -38747,6 +38757,27 @@ Game screen: money, renown and the count of every item by name in the inventory'
 
 # src/game_ui/stellaris.rs
 
+This empire has no research in the save.
+= この帝国の研究データはセーブにありません。
+
+Physics
+= 物理学
+
+Society
+= 社会学
+
+Engineering
+= 工学
+
+Nothing being researched
+= 研究中の技術なし
+
+Stored points
+= 備蓄ポイント
+
+A technology is finished when its progress reaches its cost. Stored points speed up research until they run out.
+= 技術は進捗がコストに達すると完了します。備蓄ポイントはなくなるまで研究を速めます。
+
 A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems.
 = 植民地のクラスは居住可能なクラスの間でのみ変更できます。恒星、ハビタット、リングワールドなど建造された特殊な天体はそのままです。居住性、地区、職業はゲームが自動で再計算します。資源を変えると、銀河にすでにある別の種類に置き換わります。ハイパーレーンは両端で追加・切断され、新しいレーンの長さは2つの星系の距離になります。
 
@@ -39519,9 +39550,6 @@ Baldur's Gate 3 save: the party summary is shown read-only.
 
 Larian save package: its game data is unpacked here and packed again, with the package checksum, when you save.
 = Larian のセーブパッケージ：ゲームデータはここで展開され、保存時にパッケージのチェックサムとともに再パックされます。
-
-Civilization VII save: unpacked for you and packed again on save. Where the save keeps its players' gold and influence in a known place they are on the Tree; any other number can be found with Value search.
-= Civilization VII のセーブ：自動で展開され、保存時に再パックされます。プレイヤーのゴールドと影響力が既知の場所にある場合はツリーに表示されます。それ以外の数値は値の検索で探せます。
 
 Unreal save with a length in front: unpacked for you and packed again on save.
 = 先頭に長さがある Unreal のセーブ：自動で展開され、保存時に再パックされます。

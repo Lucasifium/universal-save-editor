@@ -747,6 +747,16 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜尋驅動器
 
+# src/formats.rs
+
+Civilization VII save: unpacked for you and packed again on save. Each civilization's gold and influence are on the game screen; any other number can be found with Value search.
+= 《文明 VII》存檔：自動解包，儲存時重新打包。每個文明的金幣和影響力在遊戲畫面上；其他數字可以用數值搜尋找到。
+
+# src/games.rs
+
+Game screen: every civilization's gold and influence, with its leader, who plays it, the turn, age, speed and map size. The packed game data is packed again on save
+= 遊戲畫面：每個文明的金幣和影響力，以及領袖、操控者、回合、時代、速度和地圖大小。壓縮的遊戲資料在儲存時會重新壓縮
+
 # src/fmt/civ5.rs
 
 Last turn
@@ -888,6 +898,9 @@ Game screen: gold, manpower, stability, prestige, estate satisfaction, societal 
 = 遊戲介面：金幣、人力、穩定度、威望、階層滿意度、社會價值觀，以及統治者、繼承人和配偶的能力。鐵人存檔可以編輯，並保持鐵人模式。除錯模式的文字存檔也能開啟
 
 # src/game_ui/screens2.rs
+
+Gold and influence are whole numbers up to 8,000,000. Civilizations you haven't met yet are listed too.
+= 金幣和影響力為不超過 8,000,000 的整數。尚未遇到的文明也會列出。
 
 Calm every country
 = 安撫所有國家
@@ -29470,9 +29483,6 @@ The save's SHA-1 checksum and zlib packing are handled, so the unpacked data can
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = 會解包以供數值搜尋（查詢一個你知道的數字，然後修改它）；儲存時重新打包
 
-Unpacked for Value search and packed again on save (the header, chunk layout and footer are kept). Players' gold and influence are on the Tree for the game versions that keep them in the known place. Checked on public sample saves for unpack and repack
-= 會解包以供數值搜尋，並在儲存時重新打包（頭部、資料塊佈局和尾部都會保留）。對於將玩家金幣和影響力儲存在已知位置的遊戲版本，它們會顯示在樹狀檢視中。已在公開的樣本存檔上檢查解包和重新打包
-
 Unpacked for Value search: the RC4 encryption and zlib chunks are removed and put back, with the save's MD5 written again
 = 會解包以供數值搜尋：RC4 加密和 zlib 資料塊會被去除並重新套上，同時重新寫入存檔的 MD5
 
@@ -38718,6 +38728,27 @@ Game screen: money, renown and the count of every item by name in the inventory'
 
 # src/game_ui/stellaris.rs
 
+This empire has no research in the save.
+= 存檔中沒有該帝國的研究資料。
+
+Physics
+= 物理學
+
+Society
+= 社會學
+
+Engineering
+= 工程學
+
+Nothing being researched
+= 沒有正在研究的科技
+
+Stored points
+= 儲存的點數
+
+A technology is finished when its progress reaches its cost. Stored points speed up research until they run out.
+= 進度達到所需點數時，科技即完成。儲存的點數會加快研究，直到用完為止。
+
 A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems.
 = 殖民地只能在宜居類別之間更換類別；恆星、棲息地、環形世界及其他建造或特殊天體維持原樣。宜居度、區劃和職位由遊戲自行重新計算。更改礦藏會把它換成銀河中已有的另一種。超空間航道會在兩端同時新增或切斷；新航道的長度等於兩個星系之間的距離。
 
@@ -39490,9 +39521,6 @@ Baldur's Gate 3 save: the party summary is shown read-only.
 
 Larian save package: its game data is unpacked here and packed again, with the package checksum, when you save.
 = Larian 存檔包：遊戲資料在此解包，儲存時連同包校驗和重新打包。
-
-Civilization VII save: unpacked for you and packed again on save. Where the save keeps its players' gold and influence in a known place they are on the Tree; any other number can be found with Value search.
-= 文明 VII 存檔：已為你解包，儲存時重新打包。如果存檔把玩家的金幣和影響力放在已知位置，它們會顯示在樹中；其他數字可用數值搜尋找到。
 
 Unreal save with a length in front: unpacked for you and packed again on save.
 = 開頭帶長度的 Unreal 存檔：已為你解包，儲存時重新打包。

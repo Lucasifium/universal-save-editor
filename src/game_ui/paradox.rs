@@ -659,9 +659,9 @@ fn hoi4_commanders(ui: &mut Ui, cx: &mut GameCtx, people: &[(String, &'static st
     });
 }
 
-/// Trait ids of a list, or of a single value, made readable.
+/// Trait ids of a list, or of a single value, made readable; codes without a known name are left out.
 fn trait_list(v: Option<&Value>) -> String {
-    let one = |v: &Value| v.as_str().map(|t| words(t.trim_start_matches("trait_")));
+    let one = |v: &Value| v.as_str().filter(|t| !t.starts_with("0x")).map(|t| words(t.trim_start_matches("trait_")));
     match v {
         Some(Value::Array(a)) => a.iter().filter_map(one).collect::<Vec<_>>().join(", "),
         Some(v) => one(v).unwrap_or_default(),
@@ -670,7 +670,7 @@ fn trait_list(v: Option<&Value>) -> String {
 }
 
 /// Names of what has been researched, folded away.
-fn known_list(ui: &mut Ui, id: &str, mut known: Vec<String>) {
+pub(super) fn known_list(ui: &mut Ui, id: &str, mut known: Vec<String>) {
     known.sort();
     egui::CollapsingHeader::new(trf("Researched technologies: {0}", &[&known.len()])).id_salt(id).show(ui, |ui| {
         ui.label(known.join(", ")); // i18n-ok: technology ids from the save, made readable

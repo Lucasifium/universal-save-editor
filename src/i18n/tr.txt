@@ -747,6 +747,16 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# src/formats.rs
+
+Civilization VII save: unpacked for you and packed again on save. Each civilization's gold and influence are on the game screen; any other number can be found with Value search.
+= Civilization VII kaydı: sizin için açılır ve kaydederken yeniden paketlenir. Her uygarlığın altını ve nüfuzu oyun ekranındadır; diğer sayılar değer aramasıyla bulunabilir.
+
+# src/games.rs
+
+Game screen: every civilization's gold and influence, with its leader, who plays it, the turn, age, speed and map size. The packed game data is packed again on save
+= Oyun ekranı: her uygarlığın altını ve nüfuzu, lideri, kimin oynadığı, tur, çağ, hız ve harita boyutu. Paketlenmiş oyun verisi kaydederken yeniden paketlenir
+
 # src/fmt/civ5.rs
 
 Last turn
@@ -888,6 +898,9 @@ Game screen: gold, manpower, stability, prestige, estate satisfaction, societal 
 = Oyun ekranı: altın, insan gücü, istikrar, prestij, zümre memnuniyeti, toplumsal değerler ve hükümdarının, varisinin ve eşinin yetenekleri. Ironman kayıtları düzenlenebilir ve Ironman kalır. Debug modundaki metin kayıtları da açılır
 
 # src/game_ui/screens2.rs
+
+Gold and influence are whole numbers up to 8,000,000. Civilizations you haven't met yet are listed too.
+= Altın ve nüfuz 8.000.000'a kadar tam sayıdır. Henüz karşılaşmadığınız uygarlıklar da listelenir.
 
 Calm every country
 = Tüm ülkeleri sakinleştir
@@ -29412,9 +29425,6 @@ The save's SHA-1 checksum and zlib packing are handled, so the unpacked data can
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = Değer arama için açılır (bildiğiniz bir sayıyı bulun, sonra değiştirin); kaydederken yeniden paketlenir
 
-Unpacked for Value search and packed again on save (the header, chunk layout and footer are kept). Players' gold and influence are on the Tree for the game versions that keep them in the known place. Checked on public sample saves for unpack and repack
-= Değer arama için açılır ve kaydederken yeniden paketlenir (başlık, parça düzeni ve alt bilgi korunur). Oyuncuların altını ve etkisi, bunları bilinen yerde tutan oyun sürümleri için Ağaç'ta. Açma ve yeniden paketleme herkese açık örnek kayıtlarda denetlendi
-
 Unpacked for Value search: the RC4 encryption and zlib chunks are removed and put back, with the save's MD5 written again
 = Değer arama için açılır: RC4 şifrelemesi ve zlib parçaları çıkarılıp geri konur, kaydın MD5 değeri yeniden yazılır
 
@@ -38666,6 +38676,27 @@ Game screen: money, renown and the count of every item by name in the inventory'
 
 # src/game_ui/stellaris.rs
 
+This empire has no research in the save.
+= Bu imparatorluğun kayıtta araştırması yok.
+
+Physics
+= Fizik
+
+Society
+= Toplum
+
+Engineering
+= Mühendislik
+
+Nothing being researched
+= Araştırılan bir şey yok
+
+Stored points
+= Birikmiş puan
+
+A technology is finished when its progress reaches its cost. Stored points speed up research until they run out.
+= Bir teknoloji, ilerlemesi maliyetine ulaşınca tamamlanır. Birikmiş puanlar bitene kadar araştırmayı hızlandırır.
+
 A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems.
 = Bir koloninin sınıfı yalnızca yaşanabilir sınıflar arasında değişebilir; yıldızlar, habitatlar, halka dünyalar ve diğer inşa edilmiş ya da özel cisimler kendi sınıfını korur. Yaşanabilirliği, bölgeleri ve işleri oyun kendisi yeniden hesaplar. Bir kaynak yatağını değiştirmek onu galakside zaten olan başka bir türle değiştirir. Bir hiper şerit iki uçta birlikte eklenir ya da kesilir; yenisinin uzunluğu iki sistem arasındaki mesafedir.
 
@@ -39438,9 +39469,6 @@ Baldur's Gate 3 save: the party summary is shown read-only.
 
 Larian save package: its game data is unpacked here and packed again, with the package checksum, when you save.
 = Larian kayıt paketi: oyun verisi burada açılır ve kaydederken paket sağlama toplamıyla yeniden paketlenir.
-
-Civilization VII save: unpacked for you and packed again on save. Where the save keeps its players' gold and influence in a known place they are on the Tree; any other number can be found with Value search.
-= Civilization VII kaydı: sizin için açıldı ve kaydederken yeniden paketlenir. Kayıt oyuncuların altınını ve etkisini bilinen bir yerde tutuyorsa bunlar Ağaç'tadır; diğer her sayı Değer araması ile bulunabilir.
 
 Unreal save with a length in front: unpacked for you and packed again on save.
 = Başında uzunluk olan Unreal kaydı: sizin için açıldı ve kaydederken yeniden paketlenir.

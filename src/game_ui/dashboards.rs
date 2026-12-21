@@ -1491,10 +1491,11 @@ pub fn paradox(ui: &mut Ui, cx: &mut GameCtx, kind: &str) {
                 }
             }
         });
-        let names: Vec<String> = ["Empire", "Systems", "Leaders"].iter().map(|s| s.to_string()).collect();
+        let names: Vec<String> = ["Empire", "Systems", "Leaders", "Research"].iter().map(|s| s.to_string()).collect();
         match super::pages(ui, "st_tab", &names) {
             1 => return super::stellaris::systems(ui, cx, id, accent),
             2 => return super::stellaris::leaders(ui, cx, id),
+            3 => return super::stellaris::research(ui, cx, id),
             _ => {}
         }
         if cx.get(&format!("{c}/new_name")).is_some() {

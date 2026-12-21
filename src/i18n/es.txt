@@ -747,6 +747,16 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Buscar de nuevo en las unidades
 
+# src/formats.rs
+
+Civilization VII save: unpacked for you and packed again on save. Each civilization's gold and influence are on the game screen; any other number can be found with Value search.
+= Partida de Civilization VII: se desempaqueta y se vuelve a empaquetar al guardar. El oro y la influencia de cada civilización están en la pantalla del juego; cualquier otro número se encuentra con la búsqueda de valores.
+
+# src/games.rs
+
+Game screen: every civilization's gold and influence, with its leader, who plays it, the turn, age, speed and map size. The packed game data is packed again on save
+= Pantalla del juego: el oro y la influencia de cada civilización, con su líder, quién la juega, el turno, la era, la velocidad y el tamaño del mapa. Los datos empaquetados se vuelven a empaquetar al guardar
+
 # src/fmt/civ5.rs
 
 Last turn
@@ -888,6 +898,9 @@ Game screen: gold, manpower, stability, prestige, estate satisfaction, societal 
 = Pantalla del juego: oro, recursos humanos, estabilidad, prestigio, satisfacción de los estamentos, valores sociales y las capacidades de tu gobernante, heredero y consorte. Las partidas Ironman se pueden editar y siguen siendo Ironman. También se abren las partidas de texto del modo debug
 
 # src/game_ui/screens2.rs
+
+Gold and influence are whole numbers up to 8,000,000. Civilizations you haven't met yet are listed too.
+= El oro y la influencia son números enteros hasta 8.000.000. También aparecen las civilizaciones que aún no has encontrado.
 
 Calm every country
 = Calmar todos los países
@@ -29417,9 +29430,6 @@ The save's SHA-1 checksum and zlib packing are handled, so the unpacked data can
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = Desempaquetado para la Búsqueda de valores (encuentre un número que conozca y luego cámbielo); se vuelve a empaquetar al guardar
 
-Unpacked for Value search and packed again on save (the header, chunk layout and footer are kept). Players' gold and influence are on the Tree for the game versions that keep them in the known place. Checked on public sample saves for unpack and repack
-= Desempaquetado para la Búsqueda de valores y vuelto a empaquetar al guardar (se conservan la cabecera, la estructura de fragmentos y el pie). El oro y la influencia de los jugadores están en el Árbol para las versiones del juego que los guardan en el lugar conocido. Comprobado con partidas de muestra públicas en cuanto a desempaquetar y volver a empaquetar
-
 Unpacked for Value search: the RC4 encryption and zlib chunks are removed and put back, with the save's MD5 written again
 = Desempaquetado para la Búsqueda de valores: el cifrado RC4 y los fragmentos zlib se quitan y se vuelven a poner, con el MD5 de la partida reescrito
 
@@ -38658,6 +38668,27 @@ Game screen: money, renown and the count of every item by name in the inventory'
 
 # src/game_ui/stellaris.rs
 
+This empire has no research in the save.
+= Este imperio no tiene investigación en la partida.
+
+Physics
+= Física
+
+Society
+= Sociedad
+
+Engineering
+= Ingeniería
+
+Nothing being researched
+= Nada en investigación
+
+Stored points
+= Puntos almacenados
+
+A technology is finished when its progress reaches its cost. Stored points speed up research until they run out.
+= Una tecnología se completa cuando su progreso alcanza su coste. Los puntos almacenados aceleran la investigación hasta que se agotan.
+
 A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems.
 = Una colonia solo puede cambiar entre clases habitables; las estrellas, hábitats, mundos anillo y otros cuerpos construidos o especiales conservan la suya. El juego recalcula por sí mismo la habitabilidad, los distritos y los empleos. Cambiar un depósito lo sustituye por otro tipo que ya existe en la galaxia. Una hiperruta se añade o se corta en ambos extremos; una nueva mide la distancia entre los dos sistemas.
 
@@ -39430,9 +39461,6 @@ Baldur's Gate 3 save: the party summary is shown read-only.
 
 Larian save package: its game data is unpacked here and packed again, with the package checksum, when you save.
 = Paquete de partida de Larian: sus datos de juego se desempaquetan aquí y se vuelven a empaquetar, con la suma de comprobación del paquete, al guardar.
-
-Civilization VII save: unpacked for you and packed again on save. Where the save keeps its players' gold and influence in a known place they are on the Tree; any other number can be found with Value search.
-= Partida de Civilization VII: desempaquetada por ti y empaquetada de nuevo al guardar. Donde la partida guarda el oro y la influencia de los jugadores en un lugar conocido, están en el Árbol; cualquier otro número se encuentra con la búsqueda de valores.
 
 Unreal save with a length in front: unpacked for you and packed again on save.
 = Partida de Unreal con una longitud delante: desempaquetada por ti y empaquetada de nuevo al guardar.
