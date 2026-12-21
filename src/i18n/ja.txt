@@ -747,6 +747,146 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# src/fmt/civ5.rs
+
+Last turn
+= 最終ターン
+
+Era
+= 時代
+
+Single player
+= シングルプレイヤー
+
+Multiplayer
+= マルチプレイヤー
+
+Hotseat
+= ホットシート
+
+Domination
+= 制覇
+
+Cultural
+= 文化
+
+Victory conditions
+= 勝利条件
+
+Game options
+= ゲームオプション
+
+Quick combat
+= 高速戦闘
+
+Quick movement
+= 高速移動
+
+No barbarians
+= 蛮族なし
+
+Raging barbarians
+= 怒れる蛮族
+
+No ancient ruins
+= 古代遺跡なし
+
+No city razing
+= 都市の破壊なし
+
+One-city challenge
+= 1都市チャレンジ
+
+Allow policy saving
+= 社会政策の保留を許可
+
+Allow promotion saving
+= 昇進の保留を許可
+
+Complete kills
+= 完全な殲滅
+
+Always war
+= 常に戦争
+
+Always peace
+= 常に平和
+
+No changing war or peace
+= 戦争と平和の変更なし
+
+New random seed
+= 新しい乱数シード
+
+Random personalities
+= ランダムな性格
+
+No science
+= 科学なし
+
+No policies
+= 社会政策なし
+
+No happiness
+= 幸福度なし
+
+No religion
+= 宗教なし
+
+No espionage
+= スパイ活動なし
+
+No World Congress
+= 世界会議なし
+
+Simultaneous turns
+= 同時ターン
+
+Dynamic turns
+= 動的ターン
+
+Pitboss server
+= Pitbossサーバー
+
+No start bias
+= 開始位置の傾向なし
+
+Turn timer
+= ターンタイマー
+
+No tutorial
+= チュートリアルなし
+
+Culture overview hidden
+= 文化の概要を隠す
+
+Lock mods
+= MODを固定
+
+Gold shows from the fourth turn on, for games where every civilization's treasury can be told apart.
+= ゴールドは、各文明の国庫を区別できるゲームで4ターン目から表示されます。
+
+The game ends on its last turn only while the time victory is on. A last turn of 0 means there is no limit.
+= 時間による勝利が有効な場合のみ、ゲームは最終ターンで終了します。最終ターンが0なら制限はありません。
+
+What already happened in the game stays when an option changes.
+= オプションを変えても、すでに起きたことはそのままです。
+
+Game screen: every civilization's gold, the last turn, the victory conditions and the game options (barbarians, city razing, policy saving and the rest). The packed game data is packed again on save
+= ゲーム画面：各文明のゴールド、最終ターン、勝利条件、ゲームオプション（蛮族、都市の破壊、社会政策の保留など）。圧縮されたゲームデータは保存時に再び圧縮されます
+
+Game screen: your ruler's gold, prestige, piety, influence, renown, skills, health, stress, dread and lifestyle experience. Personality, education and inherited traits can be swapped or removed by name, for you, your spouses and your children. Ironman saves can be edited and stay ironman
+= ゲーム画面：君主のゴールド、威信、信仰心、影響力、名声、能力、健康、ストレス、恐怖、ライフスタイル経験値。性格・教育・遺伝の特性は、自分・配偶者・子供について名前で入れ替えや削除ができます。アイアンマンのセーブも編集でき、アイアンマンのままです
+
+Game screen: the treasury, investment pool, infamy and the progress of each technology. Ironman saves can be edited and stay ironman. Fields outside this screen show as numbers
+= ゲーム画面：国庫、投資プール、悪名、各技術の進捗。アイアンマンのセーブも編集でき、アイアンマンのままです。この画面以外の項目は番号で表示されます
+
+Game screen: gold, manpower, political influence, stability and the country's other values, technology levels, and the ruler's attributes. Ironman saves can be edited and stay ironman
+= ゲーム画面：ゴールド、人的資源、政治的影響力、安定度などの国の値、技術レベル、君主の能力。アイアンマンのセーブも編集でき、アイアンマンのままです
+
+Game screen: gold, manpower, stability, prestige, estate satisfaction, societal values, and the abilities of your ruler, heir and consort. Ironman saves can be edited and stay ironman. Debug-mode text saves open too
+= ゲーム画面：ゴールド、人的資源、安定度、威信、身分の満足度、社会的価値観、君主・後継者・配偶者の能力。アイアンマンのセーブも編集でき、アイアンマンのままです。デバッグモードのテキストセーブも開けます
+
 # src/game_ui/screens2.rs
 
 Calm every country
@@ -27895,9 +28035,6 @@ BALDUR.gam (BALDUR.SAV holds the areas)
 
 BISLPSP02124GRA-S00 (one file per save, in a numbered folder)
 = BISLPSP02124GRA-S00 (un fichier par sauvegarde, dans un dossier numéroté)
-
-Binary saves (the game's default, and ironman) are edited in place and stay binary, with names read from the save's own string table. Debug-mode text saves open too
-= Les sauvegardes binaires (par défaut dans le jeu, et ironman) sont modifiées sur place et restent binaires, avec les noms lus dans la table de chaînes de la sauvegarde. Les sauvegardes texte du mode debug s'ouvrent aussi
 
 Binary saves (the game's default, and ironman) are edited in place and stay binary; the game doesn't publish its field names, so most fields show as numbers unless you add a token file. Debug-mode text saves open with every name
 = Les sauvegardes binaires (par défaut dans le jeu, et ironman) sont modifiées sur place et restent binaires ; le jeu ne publie pas les noms de ses champs, donc la plupart des champs s'affichent sous forme de nombres, sauf si vous ajoutez un fichier de jetons. Les sauvegardes texte du mode debug s'ouvrent avec tous leurs noms

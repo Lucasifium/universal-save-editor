@@ -747,6 +747,146 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Buscar de nuevo en las unidades
 
+# src/fmt/civ5.rs
+
+Last turn
+= Último turno
+
+Era
+= Era
+
+Single player
+= Un jugador
+
+Multiplayer
+= Multijugador
+
+Hotseat
+= Por turnos en el mismo equipo
+
+Domination
+= Dominación
+
+Cultural
+= Cultural
+
+Victory conditions
+= Condiciones de victoria
+
+Game options
+= Opciones de partida
+
+Quick combat
+= Combate rápido
+
+Quick movement
+= Movimiento rápido
+
+No barbarians
+= Sin bárbaros
+
+Raging barbarians
+= Bárbaros enfurecidos
+
+No ancient ruins
+= Sin ruinas antiguas
+
+No city razing
+= Sin arrasar ciudades
+
+One-city challenge
+= Desafío de una ciudad
+
+Allow policy saving
+= Permitir guardar políticas
+
+Allow promotion saving
+= Permitir guardar ascensos
+
+Complete kills
+= Eliminación total
+
+Always war
+= Siempre en guerra
+
+Always peace
+= Siempre en paz
+
+No changing war or peace
+= Sin cambios de guerra o paz
+
+New random seed
+= Nueva semilla aleatoria
+
+Random personalities
+= Personalidades aleatorias
+
+No science
+= Sin ciencia
+
+No policies
+= Sin políticas
+
+No happiness
+= Sin felicidad
+
+No religion
+= Sin religión
+
+No espionage
+= Sin espionaje
+
+No World Congress
+= Sin Congreso Mundial
+
+Simultaneous turns
+= Turnos simultáneos
+
+Dynamic turns
+= Turnos dinámicos
+
+Pitboss server
+= Servidor Pitboss
+
+No start bias
+= Sin preferencia de inicio
+
+Turn timer
+= Límite de tiempo por turno
+
+No tutorial
+= Sin tutorial
+
+Culture overview hidden
+= Resumen de cultura oculto
+
+Lock mods
+= Bloquear mods
+
+Gold shows from the fourth turn on, for games where every civilization's treasury can be told apart.
+= El oro aparece desde el cuarto turno, en partidas donde se puede distinguir el tesoro de cada civilización.
+
+The game ends on its last turn only while the time victory is on. A last turn of 0 means there is no limit.
+= La partida solo acaba en el último turno si la victoria por tiempo está activada. Un último turno de 0 significa que no hay límite.
+
+What already happened in the game stays when an option changes.
+= Lo que ya ha pasado en la partida se mantiene al cambiar una opción.
+
+Game screen: every civilization's gold, the last turn, the victory conditions and the game options (barbarians, city razing, policy saving and the rest). The packed game data is packed again on save
+= Pantalla del juego: el oro de cada civilización, el último turno, las condiciones de victoria y las opciones de partida (bárbaros, arrasar ciudades, guardar políticas y demás). Los datos comprimidos se vuelven a comprimir al guardar
+
+Game screen: your ruler's gold, prestige, piety, influence, renown, skills, health, stress, dread and lifestyle experience. Personality, education and inherited traits can be swapped or removed by name, for you, your spouses and your children. Ironman saves can be edited and stay ironman
+= Pantalla del juego: oro, prestigio, piedad, influencia, renombre, habilidades, salud, estrés, temor y experiencia de estilo de vida de tu gobernante. Los rasgos de personalidad, educación y herencia se cambian o quitan por nombre, para ti, tus cónyuges y tus hijos. Las partidas Ironman se pueden editar y siguen siendo Ironman
+
+Game screen: the treasury, investment pool, infamy and the progress of each technology. Ironman saves can be edited and stay ironman. Fields outside this screen show as numbers
+= Pantalla del juego: el tesoro, el fondo de inversión, la infamia y el progreso de cada tecnología. Las partidas Ironman se pueden editar y siguen siendo Ironman. Los campos fuera de esta pantalla aparecen como números
+
+Game screen: gold, manpower, political influence, stability and the country's other values, technology levels, and the ruler's attributes. Ironman saves can be edited and stay ironman
+= Pantalla del juego: oro, recursos humanos, influencia política, estabilidad y los demás valores del país, niveles de tecnología y atributos del gobernante. Las partidas Ironman se pueden editar y siguen siendo Ironman
+
+Game screen: gold, manpower, stability, prestige, estate satisfaction, societal values, and the abilities of your ruler, heir and consort. Ironman saves can be edited and stay ironman. Debug-mode text saves open too
+= Pantalla del juego: oro, recursos humanos, estabilidad, prestigio, satisfacción de los estamentos, valores sociales y las capacidades de tu gobernante, heredero y consorte. Las partidas Ironman se pueden editar y siguen siendo Ironman. También se abren las partidas de texto del modo debug
+
 # src/game_ui/screens2.rs
 
 Calm every country
@@ -27809,9 +27949,6 @@ BALDUR.gam (BALDUR.SAV holds the areas)
 
 BISLPSP02124GRA-S00 (one file per save, in a numbered folder)
 = BISLPSP02124GRA-S00 (un archivo por partida, en una carpeta numerada)
-
-Binary saves (the game's default, and ironman) are edited in place and stay binary, with names read from the save's own string table. Debug-mode text saves open too
-= Las partidas binarias (las predeterminadas del juego y las de ironman) se editan en el sitio y siguen siendo binarias, con los nombres leídos de la propia tabla de cadenas de la partida. También se abren las partidas de texto del modo de depuración
 
 Binary saves (the game's default, and ironman) are edited in place and stay binary; the game doesn't publish its field names, so most fields show as numbers unless you add a token file. Debug-mode text saves open with every name
 = Las partidas binarias (las predeterminadas del juego y las de ironman) se editan en el sitio y siguen siendo binarias; el juego no publica los nombres de sus campos, así que la mayoría de los campos se muestran como números salvo que añada un archivo de tokens. Las partidas de texto del modo de depuración se abren con todos los nombres

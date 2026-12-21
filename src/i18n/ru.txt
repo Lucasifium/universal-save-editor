@@ -747,6 +747,146 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# src/fmt/civ5.rs
+
+Last turn
+= Последний ход
+
+Era
+= Эпоха
+
+Single player
+= Одиночная игра
+
+Multiplayer
+= Сетевая игра
+
+Hotseat
+= Игра на одном компьютере
+
+Domination
+= Завоевание
+
+Cultural
+= Культурная
+
+Victory conditions
+= Условия победы
+
+Game options
+= Параметры игры
+
+Quick combat
+= Быстрый бой
+
+Quick movement
+= Быстрое перемещение
+
+No barbarians
+= Без варваров
+
+Raging barbarians
+= Разъярённые варвары
+
+No ancient ruins
+= Без древних руин
+
+No city razing
+= Без разрушения городов
+
+One-city challenge
+= Игра с одним городом
+
+Allow policy saving
+= Разрешить откладывать общественные институты
+
+Allow promotion saving
+= Разрешить откладывать повышения
+
+Complete kills
+= Полное уничтожение
+
+Always war
+= Постоянная война
+
+Always peace
+= Постоянный мир
+
+No changing war or peace
+= Война и мир неизменны
+
+New random seed
+= Новое начальное случайное число
+
+Random personalities
+= Случайные характеры
+
+No science
+= Без науки
+
+No policies
+= Без общественных институтов
+
+No happiness
+= Без счастья
+
+No religion
+= Без религии
+
+No espionage
+= Без шпионажа
+
+No World Congress
+= Без Всемирного конгресса
+
+Simultaneous turns
+= Одновременные ходы
+
+Dynamic turns
+= Динамические ходы
+
+Pitboss server
+= Сервер Pitboss
+
+No start bias
+= Без предпочтений старта
+
+Turn timer
+= Таймер хода
+
+No tutorial
+= Без обучения
+
+Culture overview hidden
+= Обзор культуры скрыт
+
+Lock mods
+= Закрепить моды
+
+Gold shows from the fourth turn on, for games where every civilization's treasury can be told apart.
+= Золото показывается с четвёртого хода в играх, где можно различить казну каждой цивилизации.
+
+The game ends on its last turn only while the time victory is on. A last turn of 0 means there is no limit.
+= Игра заканчивается на последнем ходу, только если включена победа по времени. Последний ход 0 означает отсутствие ограничения.
+
+What already happened in the game stays when an option changes.
+= При смене параметра всё, что уже произошло в игре, остаётся.
+
+Game screen: every civilization's gold, the last turn, the victory conditions and the game options (barbarians, city razing, policy saving and the rest). The packed game data is packed again on save
+= Экран игры: золото каждой цивилизации, последний ход, условия победы и параметры игры (варвары, разрушение городов, откладывание институтов и прочее). Сжатые данные игры при сохранении сжимаются снова
+
+Game screen: your ruler's gold, prestige, piety, influence, renown, skills, health, stress, dread and lifestyle experience. Personality, education and inherited traits can be swapped or removed by name, for you, your spouses and your children. Ironman saves can be edited and stay ironman
+= Экран игры: золото, престиж, благочестие, влияние, известность, навыки, здоровье, стресс, страх и опыт образа жизни вашего правителя. Черты характера, образования и наследственные можно менять и убирать по названию у вас, ваших супругов и детей. Сохранения Ironman можно править, и они остаются Ironman
+
+Game screen: the treasury, investment pool, infamy and the progress of each technology. Ironman saves can be edited and stay ironman. Fields outside this screen show as numbers
+= Экран игры: казна, инвестиционный фонд, дурная слава и прогресс каждой технологии. Сохранения Ironman можно править, и они остаются Ironman. Поля вне этого экрана показаны номерами
+
+Game screen: gold, manpower, political influence, stability and the country's other values, technology levels, and the ruler's attributes. Ironman saves can be edited and stay ironman
+= Экран игры: золото, людские ресурсы, политическое влияние, стабильность и другие показатели страны, уровни технологий и характеристики правителя. Сохранения Ironman можно править, и они остаются Ironman
+
+Game screen: gold, manpower, stability, prestige, estate satisfaction, societal values, and the abilities of your ruler, heir and consort. Ironman saves can be edited and stay ironman. Debug-mode text saves open too
+= Экран игры: золото, людские ресурсы, стабильность, престиж, довольство сословий, общественные ценности и способности правителя, наследника и супруга. Сохранения Ironman можно править, и они остаются Ironman. Текстовые сохранения режима отладки тоже открываются
+
 # src/game_ui/screens2.rs
 
 Calm every country
@@ -27804,9 +27944,6 @@ BALDUR.gam (BALDUR.SAV holds the areas)
 
 BISLPSP02124GRA-S00 (one file per save, in a numbered folder)
 = BISLPSP02124GRA-S00 (один файл на сохранение, в папке с номером)
-
-Binary saves (the game's default, and ironman) are edited in place and stay binary, with names read from the save's own string table. Debug-mode text saves open too
-= Двоичные сохранения (по умолчанию в игре, и режим ironman) редактируются на месте и остаются двоичными, а имена берутся из собственной таблицы строк сохранения. Текстовые сохранения режима отладки тоже открываются
 
 Binary saves (the game's default, and ironman) are edited in place and stay binary; the game doesn't publish its field names, so most fields show as numbers unless you add a token file. Debug-mode text saves open with every name
 = Двоичные сохранения (по умолчанию в игре, и режим ironman) редактируются на месте и остаются двоичными; игра не публикует названия своих полей, поэтому большинство полей отображаются как числа, пока вы не добавите файл токенов. Текстовые сохранения режима отладки открываются со всеми именами

@@ -206,6 +206,9 @@ pub struct Found {
     pub tracked: HashSet<String>,
 }
 
+/// Most parts picked out for one country; real saves have a few hundred commanders at most.
+const MOST: usize = 2000;
+
 /// Most family members listed beside the ruler.
 const FAMILY: usize = 60;
 
@@ -255,7 +258,7 @@ pub fn find(nav: &dyn Nav) -> Found {
             if let Some(estates) = government.and_then(|g| nav.child(g, "estates")).filter(|e| e.block) {
                 nav.each(estates, &mut |_, v| {
                     out.focus.extend(nav.id(v).map(|e| format!("/estate_manager/database/{e}")));
-                    true
+                    out.focus.len() < MOST
                 });
             }
         }
@@ -292,7 +295,7 @@ pub fn hoi4_leaders(nav: &dyn Nav, tag: &str) -> Vec<String> {
                     if owner.is_some_and(|o| nav.text(o) == tag) && LEADERS.iter().any(|r| nav.child(v, r).is_some()) {
                         out.push(if *n == 1 { format!("/character_manager/{group}/{key}") } else { format!("/character_manager/{group}/{key} ({n})") });
                     }
-                    true
+                    out.len() < MOST
                 });
             }
             true

@@ -747,6 +747,146 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# src/fmt/civ5.rs
+
+Last turn
+= Son tur
+
+Era
+= Çağ
+
+Single player
+= Tek oyunculu
+
+Multiplayer
+= Çok oyunculu
+
+Hotseat
+= Aynı bilgisayarda sırayla
+
+Domination
+= Hakimiyet
+
+Cultural
+= Kültürel
+
+Victory conditions
+= Zafer koşulları
+
+Game options
+= Oyun seçenekleri
+
+Quick combat
+= Hızlı savaş
+
+Quick movement
+= Hızlı hareket
+
+No barbarians
+= Barbar yok
+
+Raging barbarians
+= Öfkeli barbarlar
+
+No ancient ruins
+= Antik harabe yok
+
+No city razing
+= Şehir yıkma yok
+
+One-city challenge
+= Tek şehir mücadelesi
+
+Allow policy saving
+= Politika biriktirmeye izin ver
+
+Allow promotion saving
+= Terfi biriktirmeye izin ver
+
+Complete kills
+= Tam imha
+
+Always war
+= Her zaman savaş
+
+Always peace
+= Her zaman barış
+
+No changing war or peace
+= Savaş ve barış değişmez
+
+New random seed
+= Yeni rastgele tohum
+
+Random personalities
+= Rastgele kişilikler
+
+No science
+= Bilim yok
+
+No policies
+= Politika yok
+
+No happiness
+= Mutluluk yok
+
+No religion
+= Din yok
+
+No espionage
+= Casusluk yok
+
+No World Congress
+= Dünya Kongresi yok
+
+Simultaneous turns
+= Eşzamanlı turlar
+
+Dynamic turns
+= Dinamik turlar
+
+Pitboss server
+= Pitboss sunucusu
+
+No start bias
+= Başlangıç tercihi yok
+
+Turn timer
+= Tur zamanlayıcısı
+
+No tutorial
+= Eğitim yok
+
+Culture overview hidden
+= Kültür özeti gizli
+
+Lock mods
+= Modları kilitle
+
+Gold shows from the fourth turn on, for games where every civilization's treasury can be told apart.
+= Altın, her uygarlığın hazinesinin ayırt edilebildiği oyunlarda dördüncü turdan itibaren görünür.
+
+The game ends on its last turn only while the time victory is on. A last turn of 0 means there is no limit.
+= Oyun, yalnızca süre zaferi açıkken son turda biter. Son turun 0 olması sınır olmadığı anlamına gelir.
+
+What already happened in the game stays when an option changes.
+= Bir seçenek değiştiğinde oyunda daha önce olanlar aynı kalır.
+
+Game screen: every civilization's gold, the last turn, the victory conditions and the game options (barbarians, city razing, policy saving and the rest). The packed game data is packed again on save
+= Oyun ekranı: her uygarlığın altını, son tur, zafer koşulları ve oyun seçenekleri (barbarlar, şehir yıkma, politika biriktirme ve diğerleri). Sıkıştırılmış oyun verisi kaydederken yeniden sıkıştırılır
+
+Game screen: your ruler's gold, prestige, piety, influence, renown, skills, health, stress, dread and lifestyle experience. Personality, education and inherited traits can be swapped or removed by name, for you, your spouses and your children. Ironman saves can be edited and stay ironman
+= Oyun ekranı: hükümdarının altını, prestiji, dindarlığı, nüfuzu, ünü, yetenekleri, sağlığı, stresi, korkusu ve yaşam tarzı deneyimi. Kişilik, eğitim ve kalıtsal özellikler sen, eşlerin ve çocukların için adıyla değiştirilebilir veya kaldırılabilir. Ironman kayıtları düzenlenebilir ve Ironman kalır
+
+Game screen: the treasury, investment pool, infamy and the progress of each technology. Ironman saves can be edited and stay ironman. Fields outside this screen show as numbers
+= Oyun ekranı: hazine, yatırım havuzu, kötü ün ve her teknolojinin ilerlemesi. Ironman kayıtları düzenlenebilir ve Ironman kalır. Bu ekranın dışındaki alanlar numara olarak görünür
+
+Game screen: gold, manpower, political influence, stability and the country's other values, technology levels, and the ruler's attributes. Ironman saves can be edited and stay ironman
+= Oyun ekranı: altın, insan gücü, siyasi nüfuz, istikrar ve ülkenin diğer değerleri, teknoloji seviyeleri ve hükümdarın nitelikleri. Ironman kayıtları düzenlenebilir ve Ironman kalır
+
+Game screen: gold, manpower, stability, prestige, estate satisfaction, societal values, and the abilities of your ruler, heir and consort. Ironman saves can be edited and stay ironman. Debug-mode text saves open too
+= Oyun ekranı: altın, insan gücü, istikrar, prestij, zümre memnuniyeti, toplumsal değerler ve hükümdarının, varisinin ve eşinin yetenekleri. Ironman kayıtları düzenlenebilir ve Ironman kalır. Debug modundaki metin kayıtları da açılır
+
 # src/game_ui/screens2.rs
 
 Calm every country
@@ -27804,9 +27944,6 @@ BALDUR.gam (BALDUR.SAV holds the areas)
 
 BISLPSP02124GRA-S00 (one file per save, in a numbered folder)
 = BISLPSP02124GRA-S00 (her kayıt için bir dosya, numaralı bir klasörde)
-
-Binary saves (the game's default, and ironman) are edited in place and stay binary, with names read from the save's own string table. Debug-mode text saves open too
-= İkili kayıtlar (oyunun varsayılanı ve ironman) yerinde düzenlenir ve ikili kalır; adlar kaydın kendi dize tablosundan okunur. Hata ayıklama modundaki metin kayıtları da açılır
 
 Binary saves (the game's default, and ironman) are edited in place and stay binary; the game doesn't publish its field names, so most fields show as numbers unless you add a token file. Debug-mode text saves open with every name
 = İkili kayıtlar (oyunun varsayılanı ve ironman) yerinde düzenlenir ve ikili kalır; oyun alan adlarını yayımlamadığından, bir belirteç dosyası eklemezseniz çoğu alan sayı olarak görünür. Hata ayıklama modundaki metin kayıtları tüm adlarla açılır

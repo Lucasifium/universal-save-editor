@@ -747,6 +747,146 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# src/fmt/civ5.rs
+
+Last turn
+= 마지막 턴
+
+Era
+= 시대
+
+Single player
+= 싱글플레이
+
+Multiplayer
+= 멀티플레이
+
+Hotseat
+= 핫시트
+
+Domination
+= 정복
+
+Cultural
+= 문화
+
+Victory conditions
+= 승리 조건
+
+Game options
+= 게임 옵션
+
+Quick combat
+= 빠른 전투
+
+Quick movement
+= 빠른 이동
+
+No barbarians
+= 야만인 없음
+
+Raging barbarians
+= 성난 야만인
+
+No ancient ruins
+= 고대 유적 없음
+
+No city razing
+= 도시 파괴 없음
+
+One-city challenge
+= 도시 하나로 도전
+
+Allow policy saving
+= 정책 저장 허용
+
+Allow promotion saving
+= 승급 저장 허용
+
+Complete kills
+= 완전 섬멸
+
+Always war
+= 항상 전쟁
+
+Always peace
+= 항상 평화
+
+No changing war or peace
+= 전쟁과 평화 고정
+
+New random seed
+= 새 난수 시드
+
+Random personalities
+= 무작위 성격
+
+No science
+= 과학 없음
+
+No policies
+= 정책 없음
+
+No happiness
+= 행복 없음
+
+No religion
+= 종교 없음
+
+No espionage
+= 첩보 없음
+
+No World Congress
+= 세계 의회 없음
+
+Simultaneous turns
+= 동시 턴
+
+Dynamic turns
+= 동적 턴
+
+Pitboss server
+= Pitboss 서버
+
+No start bias
+= 시작 지형 선호 없음
+
+Turn timer
+= 턴 타이머
+
+No tutorial
+= 튜토리얼 없음
+
+Culture overview hidden
+= 문화 개요 숨김
+
+Lock mods
+= 모드 잠금
+
+Gold shows from the fourth turn on, for games where every civilization's treasury can be told apart.
+= 각 문명의 국고를 구분할 수 있는 게임에서는 4턴부터 골드가 표시됩니다.
+
+The game ends on its last turn only while the time victory is on. A last turn of 0 means there is no limit.
+= 시간 승리가 켜져 있을 때만 마지막 턴에 게임이 끝납니다. 마지막 턴이 0이면 제한이 없습니다.
+
+What already happened in the game stays when an option changes.
+= 옵션을 바꿔도 이미 일어난 일은 그대로 남습니다.
+
+Game screen: every civilization's gold, the last turn, the victory conditions and the game options (barbarians, city razing, policy saving and the rest). The packed game data is packed again on save
+= 게임 화면: 각 문명의 골드, 마지막 턴, 승리 조건, 게임 옵션(야만인, 도시 파괴, 정책 저장 등). 압축된 게임 데이터는 저장할 때 다시 압축됩니다
+
+Game screen: your ruler's gold, prestige, piety, influence, renown, skills, health, stress, dread and lifestyle experience. Personality, education and inherited traits can be swapped or removed by name, for you, your spouses and your children. Ironman saves can be edited and stay ironman
+= 게임 화면: 통치자의 골드, 위신, 신앙심, 영향력, 명성, 능력치, 건강, 스트레스, 공포, 생활양식 경험치. 성격, 교육, 유전 특성을 본인과 배우자, 자녀에 대해 이름으로 바꾸거나 없앨 수 있습니다. 철인 모드 저장도 편집할 수 있고 철인 모드로 유지됩니다
+
+Game screen: the treasury, investment pool, infamy and the progress of each technology. Ironman saves can be edited and stay ironman. Fields outside this screen show as numbers
+= 게임 화면: 국고, 투자 기금, 악명, 각 기술의 진행도. 철인 모드 저장도 편집할 수 있고 철인 모드로 유지됩니다. 이 화면 밖의 항목은 번호로 표시됩니다
+
+Game screen: gold, manpower, political influence, stability and the country's other values, technology levels, and the ruler's attributes. Ironman saves can be edited and stay ironman
+= 게임 화면: 골드, 인력, 정치적 영향력, 안정도와 국가의 다른 수치, 기술 레벨, 통치자의 능력치. 철인 모드 저장도 편집할 수 있고 철인 모드로 유지됩니다
+
+Game screen: gold, manpower, stability, prestige, estate satisfaction, societal values, and the abilities of your ruler, heir and consort. Ironman saves can be edited and stay ironman. Debug-mode text saves open too
+= 게임 화면: 골드, 인력, 안정도, 위신, 신분 만족도, 사회 가치, 통치자와 후계자, 배우자의 능력치. 철인 모드 저장도 편집할 수 있고 철인 모드로 유지됩니다. 디버그 모드의 텍스트 저장도 열립니다
+
 # src/game_ui/screens2.rs
 
 Calm every country
@@ -27804,9 +27944,6 @@ BALDUR.gam (BALDUR.SAV holds the areas)
 
 BISLPSP02124GRA-S00 (one file per save, in a numbered folder)
 = BISLPSP02124GRA-S00 (세이브당 파일 하나, 번호가 붙은 폴더 안)
-
-Binary saves (the game's default, and ironman) are edited in place and stay binary, with names read from the save's own string table. Debug-mode text saves open too
-= 바이너리 세이브(게임 기본값 및 아이언맨)는 그 자리에서 편집되며 바이너리로 유지되고, 이름은 세이브 자체의 문자열 테이블에서 읽습니다. 디버그 모드 텍스트 세이브도 열 수 있습니다
 
 Binary saves (the game's default, and ironman) are edited in place and stay binary; the game doesn't publish its field names, so most fields show as numbers unless you add a token file. Debug-mode text saves open with every name
 = 바이너리 세이브(게임 기본값 및 아이언맨)는 그 자리에서 편집되며 바이너리로 유지됩니다. 게임이 필드 이름을 공개하지 않으므로 토큰 파일을 추가하지 않으면 대부분의 필드가 숫자로 표시됩니다. 디버그 모드 텍스트 세이브는 모든 이름과 함께 열립니다

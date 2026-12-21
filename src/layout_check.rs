@@ -76,7 +76,7 @@ const HAND: &[Game] = &[
     Game::EldenRing, Game::DarkSouls3, Game::DarkSouls2, Game::DarkSouls1, Game::Sekiro, Game::Terraria, Game::TerrariaWorld, Game::Pokemon,
     Game::InfiniteFusion, Game::Bethesda, Game::Hades, Game::Stardew, Game::Minecraft, Game::MinecraftBedrock, Game::Balatro, Game::BalatroMeta, Game::HollowKnight, Game::SlayTheSpire,
     Game::RpgMaker, Game::Onimusha, Game::Paradox, Game::RimWorld, Game::Subnautica, Game::OxygenNotIncluded, Game::GreenHell, Game::ReSlot,
-    Game::Hogwarts, Game::RenPy, Game::MassEffect, Game::Xcom, Game::Xcom2, Game::Civ6, Game::Diablo2, Game::Diablo2Stash, Game::Pathfinder, Game::Ff7,
+    Game::Hogwarts, Game::RenPy, Game::MassEffect, Game::Xcom, Game::Xcom2, Game::Civ5, Game::Civ6, Game::Diablo2, Game::Diablo2Stash, Game::Pathfinder, Game::Ff7,
     Game::Ff7Remake, Game::HogwartsDb, Game::Ff9, Game::DyingLight2, Game::DyingLight, Game::Witcher3, Game::Cyberpunk, Game::Kenshi,
     Game::KenshiSquad, Game::Palworld, Game::PalworldWorld, Game::P3r, Game::P4g, Game::Ffx2, Game::P5r, Game::Ffx, Game::Metro, Game::Yakuza0, Game::YakuzaDe,
     Game::Kiwami, Game::Ffxv, Game::DeathStranding2, Game::DeathStranding1, Game::Andromeda, Game::Gow2018, Game::GowRagnarok, Game::Cairn,
@@ -96,7 +96,7 @@ fn listed(g: Game) -> bool {
     match g {
         EldenRing | DarkSouls3 | DarkSouls2 | DarkSouls1 | Sekiro | Terraria | TerrariaWorld | Pokemon | InfiniteFusion | Bethesda | Hades | Stardew
         | Minecraft | MinecraftBedrock | Balatro | BalatroMeta | HollowKnight | SlayTheSpire | RpgMaker | Onimusha | Paradox | RimWorld | Subnautica | OxygenNotIncluded | GreenHell
-        | ReSlot | Hogwarts | RenPy | MassEffect | Xcom | Xcom2 | Civ6 | Diablo2 | Diablo2Stash | Pathfinder | Ff7 | Ff7Remake | HogwartsDb | Ff9 | DyingLight2
+        | ReSlot | Hogwarts | RenPy | MassEffect | Xcom | Xcom2 | Civ5 | Civ6 | Diablo2 | Diablo2Stash | Pathfinder | Ff7 | Ff7Remake | HogwartsDb | Ff9 | DyingLight2
         | DyingLight | Witcher3 | Cyberpunk | Kenshi | KenshiSquad | Palworld | PalworldWorld | P3r | P4g | Ffx2 | P5r | Ffx | Metro | Yakuza0 | YakuzaDe | Kiwami
         | Ffxv | DeathStranding2 | DeathStranding1 | Andromeda | Gow2018 | GowRagnarok | Cairn | Borderlands | Borderlands3 | Wonderlands
         | TruckSim | X4 | Mgsv | TotalWar | GrimDawn | TitanQuest | Torchlight2 | Fallout12 | DeusEx | Kotor | Nwn | Infinity | DragonAge
@@ -352,6 +352,7 @@ pub(crate) fn samples() -> Vec<(Vec<u8>, &'static str)> {
         (larian::tests::dos2_save(), "save.lsv"),
         (kenshi::tests::sample(), "quick.save"),
         (cyberpunk::tests::synthetic(), "sav.dat"),
+        (civ5::tests::sample(), "AutoSave.Civ5Save"),
         (civ6::tests::sample(), "AutoSave.Civ6Save"),
         (titanquest::tests::sample(), "Player.chr"),
         (borderlands3::tests::sample(), "1.sav"),

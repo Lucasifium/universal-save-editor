@@ -403,7 +403,7 @@ pub enum Layer {
     /// Civilization V `.Civ5Save`: an uncompressed header, then the game as one zlib stream
     /// cut into chunks of up to 64 KiB, each after its u32 length (`chunked`; very old saves
     /// may hold one plain stream), then (older builds) a trailer kept as it is.
-    Civ5 { header: Arc<Vec<u8>>, chunked: bool, trailer: Arc<Vec<u8>> },
+    Civ5 { chunked: bool, trailer: Arc<Vec<u8>> },
     /// CD Projekt RED's chunked saves (Cyberpunk 2077 `sav.dat`, The Witcher 3 `.sav`): a
     /// header with an `FZLC` table of LZ4 chunks, then a footer.
     /// `tagged`: each chunk starts "4ZLX" and its unpacked size (Cyberpunk).
@@ -815,14 +815,14 @@ fn decode_here(raw: &[u8], opts: &Options) -> Decoded {
         Some(Layer::Dqb2 { .. }) => fmt::dqb2::parse(&data).ok(),
         // Europa Universalis IV and Crusader Kings II keep the date and the player beside
         // the game state, in the archive's `meta` entry.
-        Some(Layer::ZipEntry { archive, name }) if name == "gamestate" && fmt::pdxbin::looks(&data) => {
+        Some(Layer::ZipEntry { archive, name }) if name == "gamestate" && (data.starts_with(b"EU4txt") || fmt::pdxbin::looks(&data)) => {
             let mut meta = Vec::new();
             if let Ok(mut zip) = zip::ZipArchive::new(Cursor::new(archive.as_slice())) {
                 if let Ok(mut f) = zip.by_name("meta") {
                     let _ = f.read_to_end(&mut meta);
                 }
             }
-            fmt::pdxbin::parse_with_meta(&data, &meta).ok()
+            if data.starts_with(b"EU4txt") { fmt::pdx::parse_with_meta(&data, &meta).ok() } else { fmt::pdxbin::parse_with_meta(&data, &meta).ok() }
         }
         _ => None,
     } };
@@ -1071,6 +1071,17 @@ fn pdx_sav_wrap(original: &[u8], zip_at: usize, data: &[u8]) -> Result<Vec<u8>, 
             prefix.truncate(h.len);
             prefix[15..23].copy_from_slice(format!("{n:08x}").as_bytes());
             prefix.extend_from_slice(&data[..n]);
+        }
+    }
+    if !h.binary() && !inline.is_empty() && !data.starts_with(inline) {
+        // Text: the copy is the `meta_data={ … }` block the game state starts with.
+        if let (Some(old), Some(new)) = (fmt::pdx::first_block(inline), fmt::pdx::first_block(data)) {
+            if inline[old..].iter().all(u8::is_ascii_whitespace) && data[..new].starts_with(b"meta_data") {
+                let text = [&data[..new], &inline[old..]].concat();
+                prefix.truncate(h.len);
+                prefix[15..23].copy_from_slice(format!("{:08x}", text.len()).as_bytes());
+                prefix.extend(text);
+            }
         }
     }
     let mut meta_entry = None;
@@ -1610,12 +1621,14 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
             out.extend(body);
             out
         }
-        Layer::Civ5 { header, chunked, trailer } => {
+        Layer::Civ5 { chunked, trailer } => {
             // Written the way the game does: everything, then a sync flush and no final block,
             // cut into 64 KiB chunks.
-            let mut out = header.as_ref().clone();
+            // The header is edited with the game data and may have changed.
+            let (start, data) = fmt::civ5::split(&data).ok_or("the start of the unpacked data was changed, so it can't be packed again")?;
+            let mut out = start.to_vec();
             let mut e = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::new(6));
-            e.write_all(&data).map_err(|e| e.to_string())?;
+            e.write_all(data).map_err(|e| e.to_string())?;
             e.flush().map_err(|e| e.to_string())?;
             if *chunked {
                 for c in e.get_ref().chunks(CIV5_CHUNK) {
@@ -2866,8 +2879,8 @@ fn peel_civ5(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
     });
     if let Some((at, plain, end)) = chunked {
         civ5_hint(data, at, ctx);
-        let layer = Layer::Civ5 { header: Arc::new(data[..at].to_vec()), chunked: true, trailer: Arc::new(data[end..].to_vec()) };
-        return Some((layer, plain));
+        let layer = Layer::Civ5 { chunked: true, trailer: Arc::new(data[end..].to_vec()) };
+        return Some((layer, fmt::civ5::join(&data[..at], &plain)));
     }
     // Otherwise the first zlib stream that unpacks completely and runs to the end of the file.
     let (at, plain) = (0..data.len().min(1 << 20).saturating_sub(2)).find_map(|i| {
@@ -2886,7 +2899,7 @@ fn peel_civ5(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
         (plain.len() > 1024 && i + d.total_in() as usize == data.len()).then_some((i, plain))
     })?;
     civ5_hint(data, at, ctx);
-    Some((Layer::Civ5 { header: Arc::new(data[..at].to_vec()), chunked: false, trailer: Arc::new(vec![]) }, plain))
+    Some((Layer::Civ5 { chunked: false, trailer: Arc::new(vec![]) }, fmt::civ5::join(&data[..at], &plain)))
 }
 
 /// What the save's header says about the game, as the hint above the data.
@@ -4506,15 +4519,16 @@ mod civ5_tests {
         }
         let mut header = b"CIV5\x08\x00\x00\x00".to_vec();
         header.extend(b"\x0B\x00\x00\x00HANDICAP_KING".iter());
-        let layer = Layer::Civ5 { header: Arc::new(header.clone()), chunked: true, trailer: Arc::new(b"\x01\x00\x00\x00tail".to_vec()) };
-        let file = wrap(&layer, plain.clone()).unwrap();
+        let layer = Layer::Civ5 { chunked: true, trailer: Arc::new(b"\x01\x00\x00\x00tail".to_vec()) };
+        let both = fmt::civ5::join(&header, &plain);
+        let file = wrap(&layer, both.clone()).unwrap();
+        assert!(file.starts_with(&header));
         assert!(file.len() > header.len() + 2 * CIV5_CHUNK, "needs several chunks");
         let opts = Options::default();
         let mut ctx = Ctx { opts: &opts, zip_entries: vec![], hint: None };
         let (back, data) = peel_civ5(&file, &mut ctx).unwrap();
-        assert_eq!(data, plain);
-        let Layer::Civ5 { header: h, chunked, trailer } = &back else { panic!() };
-        assert_eq!(h.as_slice(), header.as_slice());
+        assert_eq!(data, both);
+        let Layer::Civ5 { chunked, trailer } = &back else { panic!() };
         assert!(*chunked);
         assert_eq!(trailer.as_slice(), b"\x01\x00\x00\x00tail");
         assert_eq!(wrap(&back, data).unwrap(), file);

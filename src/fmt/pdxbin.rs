@@ -23,7 +23,7 @@ use std::sync::Arc;
 
 const SECTION_BUDGET: usize = 6_000;
 /// Blocks nested deeper than this are not listed (real saves stay far below it).
-const MAX_DEPTH: usize = 256;
+pub(super) const MAX_DEPTH: usize = 256;
 const FOCUS_BUDGET: usize = 400_000;
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Hash)]
@@ -608,6 +608,8 @@ struct Builder<'a> {
     leaf_ptrs: Vec<u32>,
     editable: PtrMap,
     focus: Vec<String>,
+    /// Those of `focus` in the section being read.
+    near: Vec<String>,
     budget: usize,
     depth: usize,
     /// Field ids seen without a name.
@@ -810,7 +812,28 @@ impl Builder<'_> {
     }
 
     fn focused(&self, ptr: &str) -> bool {
-        self.focus.iter().any(|f| super::pdx::on_path(f, ptr))
+        self.near.iter().any(|f| super::pdx::on_path(f, ptr))
+    }
+
+    /// Gives plain list items that turned out to share their block with keys the numbered keys
+    /// they are shown under, before a key such as `0` can claim an item's old path.
+    fn number_items(&mut self, ptr: &str, kv: &mut Map<String, Value>, list: &mut Vec<Value>, items: &[(usize, usize)]) {
+        for (i, v) in list.drain(..).enumerate() {
+            let (index, first) = items[i];
+            let last = items.get(i + 1).map_or(self.leaves.len(), |n| n.1);
+            let key = unique_key(kv, &format!("#{}", index + 1));
+            let (from, to) = (format!("{ptr}/{index}"), format!("{ptr}/{}", esc(&key)));
+            for leaf in first..last {
+                let old = self.editable.ptr(self.leaf_ptrs[leaf]);
+                if old == from || old.starts_with(&format!("{from}/")) {
+                    let new = format!("{to}{}", &old[from.len()..]);
+                    self.editable.remove(&old);
+                    self.editable.insert_str(&new, leaf);
+                    self.leaf_ptrs[leaf] = self.editable.node_or_add(&new).unwrap_or(ROOT);
+                }
+            }
+            kv.insert(key, v);
+        }
     }
 
     /// The items of a block (its `{` already taken), up to its `}` (or the end of the data
@@ -820,8 +843,8 @@ impl Builder<'_> {
         let mut list: Vec<Value> = vec![];
         let mut hidden = 0usize;
         let mut repeats: HashMap<String, usize> = HashMap::new();
-        let mut item_leaves: Vec<usize> = vec![];
-        let mut list_index: Vec<usize> = vec![];
+        // The index and first leaf of each plain list item, for `number_items`.
+        let mut items: Vec<(usize, usize)> = vec![];
         let mut index = 0usize;
         loop {
             let Some(t) = self.peek() else { break };
@@ -842,11 +865,12 @@ impl Builder<'_> {
             }
             if keyed {
                 self.pos = t.end + 2;
-                if self.budget == 0 && self.focus.is_empty() {
+                if self.budget == 0 && self.near.is_empty() {
                     // Nothing more is listed here: count the value without naming it.
                     hidden += 1 + self.skip_value().saturating_sub(1);
                     continue;
                 }
+                self.number_items(ptr, &mut kv, &mut list, &items);
                 let name = self.key_text(t);
                 let key = match kv.contains_key(&name) {
                     false => name.clone(),
@@ -862,6 +886,9 @@ impl Builder<'_> {
                     }
                 };
                 let p = format!("{ptr}/{}", esc(&key));
+                if top {
+                    self.near = self.focus.iter().filter(|f| super::pdx::on_path(f, &p)).cloned().collect();
+                }
                 let focus = self.focused(&p);
                 if !focus && self.budget == 0 {
                     hidden += 1 + self.skip_value().saturating_sub(1);
@@ -879,23 +906,29 @@ impl Builder<'_> {
                 kv.insert(key, v);
             } else {
                 // Items past the budget are counted, not kept, so a huge list costs no memory.
-                if self.budget == 0 && self.focus.is_empty() {
+                if self.budget == 0 && self.near.is_empty() {
                     hidden += self.skip_value().max(1);
                     index += 1;
                     continue;
                 }
-                let p = format!("{ptr}/{index}");
+                let numbered = !kv.is_empty();
+                let key = if numbered { unique_key(&kv, &format!("#{}", index + 1)) } else { index.to_string() };
+                let p = format!("{ptr}/{}", esc(&key));
                 if self.budget == 0 && !self.focused(&p) {
                     hidden += self.skip_value().max(1);
                     index += 1;
                     continue;
                 }
-                item_leaves.push(self.leaves.len());
-                list_index.push(index);
-                index += 1;
                 self.budget = self.budget.saturating_sub(1);
+                let first = self.leaves.len();
                 let v = self.value(&p, "");
-                list.push(v);
+                if numbered {
+                    kv.insert(key, v);
+                } else {
+                    items.push((index, first));
+                    list.push(v);
+                }
+                index += 1;
             }
         }
         if hidden > 0 {
@@ -905,25 +938,7 @@ impl Builder<'_> {
         if kv.is_empty() {
             return Value::Array(list);
         }
-        if !list.is_empty() {
-            // Keys and plain values together: keep the plain ones under numbered keys.
-            let end = self.leaves.len();
-            for (i, v) in list.into_iter().enumerate() {
-                let key = unique_key(&kv, &format!("#{}", list_index[i] + 1));
-                let (from, to) = (format!("{ptr}/{}", list_index[i]), format!("{ptr}/{}", esc(&key)));
-                let last = item_leaves.get(i + 1).copied().unwrap_or(end);
-                for leaf in item_leaves[i]..last {
-                    let old = self.editable.ptr(self.leaf_ptrs[leaf]);
-                    if old == from || old.starts_with(&format!("{from}/")) {
-                        let new = format!("{to}{}", &old[from.len()..]);
-                        self.editable.remove(&old);
-                        self.editable.insert_str(&new, leaf);
-                        self.leaf_ptrs[leaf] = self.editable.node_or_add(&new).unwrap_or(ROOT);
-                    }
-                }
-                kv.insert(key, v);
-            }
-        }
+        self.number_items(ptr, &mut kv, &mut list, &items);
         Value::Object(kv)
     }
 }
@@ -1011,7 +1026,8 @@ impl Backend for BinBackend {
         out.extend_from_slice(&self.data[at..]);
         if let (Some((field, _)), true) = (self.meta, meta_delta != 0) {
             let old = std::str::from_utf8(&out[field..field + 8]).ok().and_then(|h| i64::from_str_radix(h, 16).ok()).ok_or("the save's header can't be read")?;
-            out[field..field + 8].copy_from_slice(format!("{:08x}", old + meta_delta).as_bytes());
+            let len = u32::try_from(old + meta_delta).map_err(|_| "the save's header can't be read")?;
+            out[field..field + 8].copy_from_slice(format!("{len:08x}").as_bytes());
         }
         Ok(out)
     }
@@ -1214,7 +1230,7 @@ fn parse_full(d: &[u8], game: Game, lookup: &[String], side: &[u8]) -> Result<Tr
     let mut focus = focus_paths(d, start, &fl, &names);
     let mut beside = Map::new();
     if side.len() > start && side[..start] == d[..start] {
-        let mut m = Builder { d: side, pos: start, fl, names: &names, lookup, leaves: vec![], leaf_ptrs: vec![], editable: PtrMap::new(), focus: vec![], budget: SECTION_BUDGET, depth: 0, unnamed: 0, named: 0, bad: false };
+        let mut m = Builder { d: side, pos: start, fl, names: &names, lookup, leaves: vec![], leaf_ptrs: vec![], editable: PtrMap::new(), focus: vec![], near: vec![], budget: SECTION_BUDGET, depth: 0, unnamed: 0, named: 0, bad: false };
         if let Value::Object(top) = m.block("", true) {
             beside = top;
         }
@@ -1229,7 +1245,7 @@ fn parse_full(d: &[u8], game: Game, lookup: &[String], side: &[u8]) -> Result<Tr
         let tag = focus.first().and_then(|p| p.strip_prefix("/countries/")).unwrap_or_default().to_string();
         focus.extend(super::pdx_player::hoi4_leaders(&nav, &tag));
     }
-    let mut b = Builder { d, pos: start, fl, names: &names, lookup, leaves: vec![], leaf_ptrs: vec![], editable: PtrMap::new(), focus, budget: SECTION_BUDGET, depth: 0, unnamed: 0, named: 0, bad: false };
+    let mut b = Builder { d, pos: start, fl, names: &names, lookup, leaves: vec![], leaf_ptrs: vec![], editable: PtrMap::new(), focus, near: vec![], budget: SECTION_BUDGET, depth: 0, unnamed: 0, named: 0, bad: false };
     let mut view = b.block("", true);
     if b.bad || view.as_object().is_none_or(|m| m.len() < 2) {
         return Err("not a Paradox binary save".into());

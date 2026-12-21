@@ -4,9 +4,10 @@
 
 - Crusader Kings III: a full screen for your ruler. Edit gold, prestige, piety, skills, health and stress, swap personality, education and inherited traits by name, and do the same for your spouses and children.
 - Hearts of Iron IV: edit your generals', field marshals' and admirals' skills, party popularity, fuel, convoys and nuclear bombs.
-- Europa Universalis IV: edit the abilities of your ruler, heir, consort, generals and admirals, technology levels and estate loyalty.
+- Europa Universalis IV: edit the abilities of your ruler, heir, consort, generals and admirals, technology levels and estate loyalty. Compressed saves now open on your own country.
 - XCOM: Enemy Unknown and Enemy Within: edit scientists, engineers and each country's panic, or calm every country at once.
 - XCOM 2: set back the Avatar Project.
+- Civilization V: a new screen with every civilization's gold, the last turn, the victory conditions and the game options.
 - Europa Universalis V, Victoria 3 and Imperator: Rome: screens for the country you play, with its money, manpower, technology and rulers. Ironman saves work too.
 - Elden Ring: weapons, armor and Ashes of War you add are registered in the save the way the game does it. You can now remove any item that isn't equipped, quantities stop at the most the game lets you carry or store, Shadow of the Erdtree weapon types can be upgraded, and the item lists open on more characters.
 - Elden Ring: set flask charges and level, the Wondrous Physick's tears, the equipped Great Rune and Talisman Pouches. Fit Ashes of War on weapons, and tick the bell bearings the Twin Maiden Husks have.

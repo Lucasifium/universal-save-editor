@@ -677,18 +677,19 @@ fn known_list(ui: &mut Ui, id: &str, mut known: Vec<String>) {
     });
 }
 
-/// Europa Universalis IV: the history entry of the ruler, heir, consort or leader that the
-/// country's `key` block names by number. The skills are kept there, not beside the number.
-fn eu4_person(cx: &GameCtx, c: &str, id: i64) -> Option<String> {
-    let mut at = None;
-    for (date, day) in cx.get(&format!("{c}/history"))?.as_object()? {
+/// Europa Universalis IV: the history entries of rulers, heirs, consorts and leaders by the
+/// number the country's own blocks name them by. Their skills are kept only there.
+fn eu4_people(cx: &GameCtx, c: &str) -> std::collections::HashMap<i64, String> {
+    let mut out = std::collections::HashMap::new();
+    let days = cx.get(&format!("{c}/history")).and_then(Value::as_object);
+    for (date, day) in days.into_iter().flatten() {
         for (k, who) in day.as_object().into_iter().flatten() {
-            if who.pointer("/id/id").and_then(Value::as_i64) == Some(id) && who.get("name").is_some() {
-                at = Some(format!("{c}/history/{date}/{k}"));
+            if let (Some(id), true) = (who.pointer("/id/id").and_then(Value::as_i64), who.get("name").is_some()) {
+                out.insert(id, format!("{c}/history/{date}/{k}"));
             }
         }
     }
-    at
+    out
 }
 
 /// The numbers under every `key`, `key (2)`, … block of the country.
@@ -698,9 +699,10 @@ fn eu4_ids(cx: &GameCtx, c: &str, key: &str) -> Vec<i64> {
 }
 
 pub fn eu4_realm(ui: &mut Ui, cx: &mut GameCtx, c: &str) {
+    let all = eu4_people(cx, c);
     let mut people: Vec<(&str, String)> = vec![];
     for (label, key) in [("Ruler", "monarch"), ("Heir", "heir"), ("Consort", "queen")] {
-        people.extend(eu4_ids(cx, c, key).into_iter().filter_map(|id| eu4_person(cx, c, id)).map(|p| (label, p)));
+        people.extend(eu4_ids(cx, c, key).into_iter().filter_map(|id| all.get(&id).cloned()).map(|p| (label, p)));
     }
     if !people.is_empty() {
         panel(ui, "Ruler and family", |ui| {
@@ -715,7 +717,7 @@ pub fn eu4_realm(ui: &mut Ui, cx: &mut GameCtx, c: &str) {
             ui.weak(tr("Abilities run from 0 to 6."));
         });
     }
-    let leaders: Vec<(String, String)> = eu4_ids(cx, c, "leader").into_iter().filter_map(|id| eu4_person(cx, c, id)).map(|p| (cx.text(&format!("{p}/name")).unwrap_or_default(), p)).collect();
+    let leaders: Vec<(String, String)> = eu4_ids(cx, c, "leader").into_iter().filter_map(|id| all.get(&id).cloned()).map(|p| (cx.text(&format!("{p}/name")).unwrap_or_default(), p)).collect();
     if !leaders.is_empty() {
         panel(ui, "Generals and admirals", |ui| {
             egui::ScrollArea::vertical().show_list(ui, "eu4_leaders", 300.0, |ui| {

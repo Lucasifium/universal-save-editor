@@ -182,6 +182,7 @@ pub enum Game {
     MassEffect,
     Xcom,
     Xcom2,
+    Civ5,
     Civ6,
     Diablo2,
     Diablo2Stash,
@@ -311,7 +312,7 @@ impl Game {
             Game::Hades => crate::i18n::tx("House"),
             Game::RpgMaker => crate::i18n::tx("Party"),
             Game::Paradox => crate::i18n::tx("Empire"),
-            Game::Civ6 => crate::i18n::tx("Civilizations"),
+            Game::Civ5 | Game::Civ6 => crate::i18n::tx("Civilizations"),
             Game::Diablo2 => crate::i18n::tx("Character"),
             Game::Diablo2Stash => crate::i18n::tx("Stash"),
             Game::Pathfinder => crate::i18n::tx("Party"),
@@ -432,6 +433,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         k if k.starts_with("Mass Effect") && has("/Shepard") => Game::MassEffect,
         "XCOM: Enemy Unknown game data" => Game::Xcom,
         "XCOM 2 game data" => Game::Xcom2,
+        crate::fmt::civ5::KIND => Game::Civ5,
         "Civilization VI save" => Game::Civ6,
         "Diablo II character" => Game::Diablo2,
         "Diablo II shared stash" => Game::Diablo2Stash,
@@ -945,6 +947,7 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::MassEffect => screens2::mass_effect(ui, cx),
         Game::Xcom => screens2::xcom(ui, cx),
         Game::Xcom2 => screens2::xcom2(ui, cx),
+        Game::Civ5 => screens2::civ5(ui, cx),
         Game::Civ6 => screens2::civ6(ui, cx),
         Game::Diablo2 => screens2::diablo2(ui, cx),
         Game::Diablo2Stash => screens2::diablo2_stash(ui, cx),
@@ -2043,6 +2046,7 @@ mod tests {
         assert_eq!(detect("Mass Effect 3 save", &json!({"Shepard": {"Level": 60}})), Some(Game::MassEffect));
         assert_eq!(detect("XCOM: Enemy Unknown game data", &json!({})), Some(Game::Xcom));
         assert_eq!(detect("XCOM 2 game data", &json!({})), Some(Game::Xcom2));
+        assert_eq!(detect(crate::fmt::civ5::KIND, &json!({})), Some(Game::Civ5));
         assert_eq!(detect("Civilization VI save", &json!({})), Some(Game::Civ6));
         assert_eq!(detect("Diablo II character", &json!({})), Some(Game::Diablo2));
         assert_eq!(detect("Divinity: Original Sin 2 save", &json!({})), Some(Game::Dos2));
