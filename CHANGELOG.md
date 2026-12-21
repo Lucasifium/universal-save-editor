@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Deltarune: items, gear, storage and spells are listed by name, including in Chapter 2 and later.
+
 ## 0.9.15
 
 > S.T.A.L.K.E.R., Fallout 1 and 2, XCOM 2 and Gran Turismo edits

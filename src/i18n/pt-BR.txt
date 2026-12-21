@@ -4629,9 +4629,6 @@ Chapter
 Chapters
 = Capítulos
 
-Chapters 2–4: the inventory's place in the file isn't mapped yet; every line is under Other lines (Advanced).
-= Capítulos 2–4: o lugar do inventário no arquivo ainda não foi mapeado; todas as linhas estão em Outras linhas (Avançado).
-
 Chapters unlocked
 = Capítulos desbloqueados
 
@@ -6331,9 +6328,6 @@ Gambling
 
 Game clock
 = Relógio do jogo
-
-Game item numbers; 0 is an empty slot.
-= Números de itens do jogo; 0 é um slot vazio.
 
 Game mode
 = Modo de jogo
@@ -13109,9 +13103,6 @@ Chain
 
 Chapter 1
 = Capítulo 1
-
-Chapter 2, 3 or 4
-= Capítulo 2, 3 ou 4
 
 Character & ship
 = Personagem e navio
@@ -27270,9 +27261,6 @@ Game screen: CP (money) and its limit, PP, garage size and the race records. Che
 Game screen: Candles of Hope (profile), Relics, torch and inventory (run.json), heroes' HP and stress (actors.json). Checked on saves made before the Kingdoms update; Kingdoms' own files aren't covered
 = Tela do jogo: Candles of Hope (perfil), Relics, tocha e inventário (run.json), HP e estresse dos heróis (actors.json). Verificado em saves feitos antes da atualização Kingdoms; os arquivos próprios do Kingdoms não são cobertos
 
-Game screen: Chapter 1 fully (party, inventory as item numbers, Light World); Chapters 2–4: dark dollars and the party's stats and equipment. Every line of the file can be edited.
-= Tela do jogo: Capítulo 1 por completo (grupo, inventário como números de itens, Light World); Capítulos 2–4: dark dollars e os atributos e equipamentos do grupo. Todas as linhas do arquivo podem ser editadas.
-
 Game screen: Chris or Jill, health, poison, ink ribbons used, the eight inventory slots and all 48 item box slots with item and quantity (Director's Cut saves too). Checked on public saves
 = Tela do jogo: Chris ou Jill, saúde, veneno, fitas de tinta usadas, os oito slots de inventário e todos os 48 slots do baú de itens com item e quantidade (saves do Director's Cut também). Verificado em saves públicos
 
@@ -28560,8 +28548,8 @@ data000.sav (and the other slots)
 file0 (file9 is a copy; undertale.ini is the load menu)
 = file0 (file9 é uma cópia; undertale.ini é o menu de carregamento)
 
-filech1_0 … filech4_2 (chapter and slot; dr.ini is the load menu)
-= filech1_0 … filech4_2 (capítulo e slot; dr.ini é o menu de carregamento)
+filech1_0 … filech5_2 (chapter and slot; dr.ini is the load menu)
+= filech1_0 … filech5_2 (capítulo e slot; dr.ini é o menu de carregamento)
 
 game (no extension)
 = game (sem extensão)
@@ -40388,3 +40376,24 @@ Learn
 
 Learn ability
 = Aprender habilidade
+
+Chapter 2 or later
+= Capítulo 2 ou posterior
+
+Changing key items can stop the story from moving on.
+= Alterar itens-chave pode travar a história.
+
+Changing a Weapon or Armor box keeps the old gear bonus. Equip from the inventory in the game to get the new one.
+= Mudar a caixa de arma ou armadura mantém o bônus antigo. Equipe pelo inventário no jogo para receber o novo.
+
+Pick things that exist in the chapter you are playing.
+= Escolha coisas que existem no capítulo que você está jogando.
+
+Storage holds 24 items in Chapters 2 and 3, 36 in Chapter 4 and 48 in Chapter 5.
+= O depósito guarda 24 itens nos capítulos 2 e 3, 36 no 4 e 48 no 5.
+
+Phone numbers
+= Números de telefone
+
+Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
+= Tela do jogo: atributos, equipamentos e magias do grupo, itens do Mundo Sombrio, itens-chave, armas, armaduras e depósito por nome, dólares sombrios e o Mundo da Luz, nos capítulos 1 a 5. Todas as linhas do arquivo podem ser editadas.
