@@ -129,6 +129,12 @@ pub fn note_too_big(len: usize) {
     TOO_BIG.with(|c| c.set(Some(len)));
 }
 
+/// Did a reader just give up on a save of about `len` bytes? (White space around a text isn't
+/// passed to its reader.) A text that long is too much for the Text view too.
+pub fn was_too_big(len: usize) -> bool {
+    TOO_BIG.with(|c| c.get()).is_some_and(|n| n <= len && len - n <= len / 100)
+}
+
 /// The size of the save a reader gave up on since the last call, if there was one.
 pub fn take_too_big() -> Option<usize> {
     TOO_BIG.with(|c| c.take())

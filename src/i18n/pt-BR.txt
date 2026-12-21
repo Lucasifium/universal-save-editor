@@ -8244,9 +8244,6 @@ Money earned in total
 Money invested with the banker
 = Dinheiro investido com o banqueiro
 
-Money is counted in silver (100 = 1 gold, with copper as the decimals); technology points (red, green and blue) are in the Tree under _res_v
-= O dinheiro é contado em prata (100 = 1 de ouro, com o cobre como decimais); os pontos de tecnologia (vermelhos, verdes e azuis) estão na árvore, em _res_v
-
 Money shown on screen
 = Dinheiro exibido na tela
 
@@ -17625,6 +17622,9 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = Escolha (empty) para remover algo que você adicionou aqui. O que está equipado ou em um espaço rápido não pode ser trocado, e o nível de uma arma permanece dentro do que ela pode ter.
+
+Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
+= Escolha (empty) para remover um item. O que está equipado ou em um espaço rápido fica onde está, itens-chave não podem ser removidos e o nível de uma arma permanece dentro do que ela pode ter.
 
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = Escolha quem segura cada Djinni, ativo, em espera ou ninguém. O jogo calcula a classe e a Psynergy a partir dos Djinn ativos na próxima vez que você mudar de Djinn no menu deles, então abra o menu de Djinn e ative um de novo após carregar. Os Djinn dados pela história não são marcados como coletados no mundo: o jogo pode oferecê-los de novo.
@@ -39363,8 +39363,8 @@ Storehouse
 Other gear
 = Outro equipamento
 
-Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited.
-= Itens, Itens-chave e Armazenamento listam seus bens (itens, materiais, chaves): mude um item ou a quantidade dele (até 999), ou escolha um item para um dos espaços vazios no fim para adicioná-lo. Armas, armaduras, talismãs e Cinzas de Guerra são contados, não editados.
+Items, Key items and Storage list your goods; weapons, armor, talismans and Ashes of War have lists of their own. Change an item or its quantity, or pick an item for one of the empty slots at the end to add it. A quantity stops at the most the game lets you carry or store.
+= Itens, Itens-chave e Armazenamento listam seus bens; armas, armaduras, talismãs e Cinzas de Guerra têm listas próprias. Mude um item ou a quantidade dele, ou escolha um item para um dos espaços vazios no fim para adicioná-lo. A quantidade vai até o máximo que o jogo deixa carregar ou guardar.
 
 Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
 = O nível é calculado a partir dos seus atributos, e PV, PF e vigor a partir deles quando o jogo carrega. A tela de carregamento continua mostrando o nível antigo até você salvar no jogo. Feche o jogo antes de salvar. Use Ferramentas › Abrir outro arquivo deste pacote para escolher outro espaço de personagem.
@@ -40603,6 +40603,175 @@ Learn
 Learn ability
 = Aprender habilidade
 
+# src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
+
+Flask of Crimson Tears charges
+= Cargas do frasco de lágrimas carmesins
+
+Flask of Cerulean Tears charges
+= Cargas do frasco de lágrimas cerúleas
+
+Flask upgrade level
+= Nível dos frascos
+
+Wondrous Physick, first tear
+= Physick milagroso, primeira lágrima
+
+Wondrous Physick, second tear
+= Physick milagroso, segunda lágrima
+
+Great Rune
+= Grande Runa
+
+Talisman Pouches
+= Bolsas de talismã
+
+Flasks and Great Rune
+= Frascos e Grande Runa
+
+The two flasks share up to 14 charges and go up to +12.
+= Os dois frascos dividem até 14 cargas e vão até +12.
+
+Crystal Tears and Great Runes are picked from the ones you carry. A Great Rune shows here once it's restored at its Divine Tower, and its effect starts when you use a Rune Arc in the game.
+= As lágrimas de cristal e as Grandes Runas são escolhidas entre as que você carrega. Uma Grande Runa aparece aqui depois de restaurada na Torre Divina dela, e o efeito começa quando você usa um Arco Rúnico no jogo.
+
+Each Talisman Pouch opens one more talisman slot, up to three.
+= Cada bolsa de talismã abre mais um espaço de talismã, até três.
+
+Bell bearings
+= Rolamentos de sino
+
+Hand in every bell bearing
+= Entregar todos os rolamentos de sino
+
+A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
+= Um rolamento de sino marcado conta como entregue às Donzelas Gêmeas na Mesa Redonda, então elas vendem os itens dele. Se você ainda carrega um, ele continua nos seus itens.
+
+Ash of War
+= Cinza de Guerra
+
+# src/game_ui/crafting.rs (Elden Ring: Shadow of the Erdtree materials)
+
+Beast Horn
+= Beast Horn
+
+Black Pyrefly
+= Black Pyrefly
+
+Blessed Bone Shard
+= Blessed Bone Shard
+
+Congealed Putrescence
+= Congealed Putrescence
+
+Deep-Purple Lily
+= Deep-Purple Lily
+
+Dewgem
+= Dewgem
+
+Dragon's Calorbloom
+= Dragon's Calorbloom
+
+Ember of Messmer
+= Ember of Messmer
+
+Empyrean-Blood Burgeon
+= Empyrean-Blood Burgeon
+
+Finger Mimic
+= Finger Mimic
+
+Fly Mold
+= Fly Mold
+
+Frozen Maggot
+= Frozen Maggot
+
+Furnace Visage
+= Furnace Visage
+
+Gas Stone
+= Gas Stone
+
+Ghostflame Bloom
+= Ghostflame Bloom
+
+Glintslab Firefly
+= Glintslab Firefly
+
+Grave Cricket
+= Grave Cricket
+
+Grave Keeper's Brainpan
+= Grave Keeper's Brainpan
+
+Horn-Strewn Excrement
+= Horn-Strewn Excrement
+
+Knot Resin
+= Knot Resin
+
+Nailstone
+= Nailstone
+
+Nectarblood Burgeon
+= Nectarblood Burgeon
+
+Pearlescent Scale
+= Pearlescent Scale
+
+Rada Fruit
+= Rada Fruit
+
+Rauh Burrow
+= Rauh Burrow
+
+Red Fulgurbloom
+= Red Fulgurbloom
+
+Redflesh Mushroom
+= Redflesh Mushroom
+
+Roundrock
+= Roundrock
+
+Sanguine Amaryllis
+= Sanguine Amaryllis
+
+Scarlet Bud
+= Scarlet Bud
+
+Scorpion Liver
+= Scorpion Liver
+
+Shadow Sunflower
+= Shadow Sunflower
+
+Sharp Gravel Stone
+= Sharp Gravel Stone
+
+Spirit Calculus
+= Spirit Calculus
+
+Spiritgrave Stone
+= Spiritgrave Stone
+
+Swollen Grape
+= Swollen Grape
+
+Toxic Mossling
+= Toxic Mossling
+
+Whiteflesh Mushroom
+= Whiteflesh Mushroom
+
+Winter-Lantern Fly
+= Winter-Lantern Fly
+
+Yellow Fulgurbloom
+= Yellow Fulgurbloom
+
 Add an enchantment
 = Adicionar um encantamento
 
@@ -40779,3 +40948,26 @@ Phone numbers
 
 Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
 = Tela do jogo: atributos, equipamentos e magias do grupo, itens do Mundo Sombrio, itens-chave, armas, armaduras e depósito por nome, dólares sombrios e o Mundo da Luz, nos capítulos 1 a 5. Todas as linhas do arquivo podem ser editadas.
+
+Money is counted in silver (100 = 1 gold, with copper as the decimals). Items are listed by the game's own ids.
+= O dinheiro é contado em prata (100 = 1 ouro, com o cobre nas casas decimais). Os itens aparecem pelos IDs do jogo.
+
+Red points
+= Pontos vermelhos
+
+Green points
+= Pontos verdes
+
+Blue points
+= Pontos azuis
+
+Tools and gear
+= Ferramentas e equipamentos
+
+Keeper
+= Coveiro
+This save ({0} MB) is too big to open as a tree in the browser version, so it is shown as hex. Use the desktop app for this one, or use Value search.
+= Este save ({0} MB) é grande demais para abrir como árvore na versão do navegador, então é mostrado em hexadecimal. Use o aplicativo para computador para este, ou use a busca de valores.
+
+it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
+= ele é grande demais para a versão do navegador ({0} MB, e o máximo é {1} MB). Use o aplicativo para computador para este.
