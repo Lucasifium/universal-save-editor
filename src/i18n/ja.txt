@@ -4710,9 +4710,6 @@ Chapter
 Chapters
 = チャプター
 
-Chapters 2–4: the inventory's place in the file isn't mapped yet; every line is under Other lines (Advanced).
-= チャプター2–4：インベントリのファイル内の位置はまだ特定されていません。すべての行はその他の行（詳細）にあります。
-
 Chapters unlocked
 = 解放済みチャプター
 
@@ -6437,9 +6434,6 @@ Gambling
 
 Game clock
 = ゲーム内時計
-
-Game item numbers; 0 is an empty slot.
-= ゲームのアイテム番号。0は空きスロット。
 
 Game mode
 = ゲームモード
@@ -13190,9 +13184,6 @@ Chain
 
 Chapter 1
 = 第1章
-
-Chapter 2, 3 or 4
-= 第2・3・4章
 
 Character & ship
 = キャラクターと船
@@ -27441,9 +27432,6 @@ Game screen: CP (money) and its limit, PP, garage size and the race records. Che
 Game screen: Candles of Hope (profile), Relics, torch and inventory (run.json), heroes' HP and stress (actors.json). Checked on saves made before the Kingdoms update; Kingdoms' own files aren't covered
 = ゲーム画面: Candles of Hope (プロフィール)、Relics、トーチとインベントリ (run.json)、ヒーローの HP とストレス (actors.json)。Kingdoms アップデート前に作成されたセーブで確認済みです。Kingdoms 専用のファイルは対象外です
 
-Game screen: Chapter 1 fully (party, inventory as item numbers, Light World); Chapters 2–4: dark dollars and the party's stats and equipment. Every line of the file can be edited.
-= ゲーム画面: チャプター 1 のすべて (パーティ、アイテム番号で表したインベントリ、Light World)。チャプター 2〜4: ダークダラーとパーティのステータスおよび装備。ファイルのすべての行を編集できます。
-
 Game screen: Chris or Jill, health, poison, ink ribbons used, the eight inventory slots and all 48 item box slots with item and quantity (Director's Cut saves too). Checked on public saves
 = ゲーム画面: Chris または Jill、体力、毒、使用したインクリボン、8 つのインベントリスロット、アイテムボックスの全 48 スロットのアイテムと数量 (Director's Cut のセーブにも対応)。公開セーブで確認済みですが
 
@@ -28728,8 +28716,8 @@ data000.sav (and the other slots)
 file0 (file9 is a copy; undertale.ini is the load menu)
 = file0 (file9 はコピー。undertale.ini はロードメニュー)
 
-filech1_0 … filech4_2 (chapter and slot; dr.ini is the load menu)
-= filech1_0 … filech4_2 (チャプターとスロット。dr.ini はロードメニュー)
+filech1_0 … filech5_2 (chapter and slot; dr.ini is the load menu)
+= filech1_0 … filech5_2 (チャプターとスロット。dr.ini はロードメニュー)
 
 game (no extension)
 = game (拡張子なし)
@@ -40542,3 +40530,24 @@ Learn
 
 Learn ability
 = アビリティを習得
+
+Chapter 2 or later
+= チャプター2以降
+
+Changing key items can stop the story from moving on.
+= 大事なものを変えると、ストーリーが進まなくなることがあります。
+
+Changing a Weapon or Armor box keeps the old gear bonus. Equip from the inventory in the game to get the new one.
+= 武器や防具の欄を変えても、装備ボーナスは前のままです。ゲーム内で持ち物から装備すると新しいボーナスになります。
+
+Pick things that exist in the chapter you are playing.
+= 遊んでいるチャプターに存在するものを選んでください。
+
+Storage holds 24 items in Chapters 2 and 3, 36 in Chapter 4 and 48 in Chapter 5.
+= 倉庫に入る数は、チャプター2と3で24個、4で36個、5で48個です。
+
+Phone numbers
+= 電話番号
+
+Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
+= ゲーム画面：チャプター1〜5のパーティーの能力値・装備・呪文、ダークワールドのアイテム・大事なもの・武器・防具・倉庫を名前で表示し、ダークドルとライトワールドも編集できます。ファイルの全行を編集できます。
