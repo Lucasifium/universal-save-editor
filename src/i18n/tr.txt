@@ -41570,3 +41570,75 @@ Genderless
 
 Alolan
 = Alola
+
+Checksums and the signature are redone automatically. Changing a Pokémon's level also sets its experience and stats. Use the file you export from your console (Checkpoint, JKSM, JKSV) or from an emulator.
+= Sağlama toplamları ve imza otomatik olarak yenilenir. Bir Pokémon'un seviyesini değiştirmek deneyimini ve istatistiklerini de ayarlar. Konsolundan (Checkpoint, JKSM, JKSV) veya bir emülatörden dışa aktardığın dosyayı kullan.
+
+Not seen
+= Görülmedi
+
+Caught
+= Yakalandı
+
+Effort levels
+= Çaba seviyeleri
+
+Dynamax Level
+= Dynamax Seviyesi
+
+Gigantamax
+= Gigantamax
+
+Tera Type
+= Tera Türü
+
+Alpha
+= Alfa
+
+Hyper Training
+= Hiper Antrenman
+
+Satchel
+= Heybe
+
+Picnic ingredients
+= Piknik malzemeleri
+
+All badges
+= Tüm rozetler
+
+Gives you every gym badge you don't have yet.
+= Henüz sahip olmadığın tüm salon rozetlerini verir.
+
+Heal the party
+= Takımı iyileştir
+
+Restores the HP of every Pokémon in the party.
+= Takımdaki tüm Pokémon'ların HP'sini yeniler.
+
+Raises every IV of the Pokémon in the party to its limit.
+= Takımdaki Pokémon'ların tüm IV değerlerini sınırına çıkarır.
+
+Pokédex: see all
+= Pokédex: hepsini gör
+
+Marks every Pokémon in the Pokédex you haven't met as seen.
+= Pokédex'te karşılaşmadığın tüm Pokémon'ları görüldü olarak işaretler.
+
+Pokédex: catch all
+= Pokédex: hepsini yakala
+
+Marks every Pokémon in the Pokédex as caught.
+= Pokédex'teki tüm Pokémon'ları yakalandı olarak işaretler.
+
+{0} of {2} seen, {1} caught
+= {2} Pokémon'dan {0} görüldü, {1} yakalandı
+
+You have caught them all.
+= Hepsini yakaladın.
+
+To add an item you don't have, type its name in the filter and set how many you want.
+= Sahip olmadığın bir eşyayı eklemek için filtreye adını yaz ve kaç tane istediğini belirle.
+
+Pokédex
+= Pokédex

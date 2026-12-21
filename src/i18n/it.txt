@@ -41576,3 +41576,75 @@ Genderless
 
 Alolan
 = Alola
+
+Checksums and the signature are redone automatically. Changing a Pokémon's level also sets its experience and stats. Use the file you export from your console (Checkpoint, JKSM, JKSV) or from an emulator.
+= Checksum e firma vengono rifatti automaticamente. Cambiando il livello di un Pokémon cambiano anche esperienza e statistiche. Usa il file esportato dalla console (Checkpoint, JKSM, JKSV) o da un emulatore.
+
+Not seen
+= Non visto
+
+Caught
+= Catturato
+
+Effort levels
+= Livelli di impegno
+
+Dynamax Level
+= Livello Dynamax
+
+Gigantamax
+= Gigamax
+
+Tera Type
+= Teratipo
+
+Alpha
+= Alfa
+
+Hyper Training
+= Allenamento pro
+
+Satchel
+= Borsa a tracolla
+
+Picnic ingredients
+= Ingredienti da picnic
+
+All badges
+= Tutte le medaglie
+
+Gives you every gym badge you don't have yet.
+= Ti dà tutte le medaglie delle palestre che ti mancano.
+
+Heal the party
+= Cura la squadra
+
+Restores the HP of every Pokémon in the party.
+= Ripristina i PS di tutti i Pokémon in squadra.
+
+Raises every IV of the Pokémon in the party to its limit.
+= Porta al massimo tutti gli IV dei Pokémon in squadra.
+
+Pokédex: see all
+= Pokédex: vedi tutti
+
+Marks every Pokémon in the Pokédex you haven't met as seen.
+= Segna come visti tutti i Pokémon del Pokédex che non hai incontrato.
+
+Pokédex: catch all
+= Pokédex: cattura tutti
+
+Marks every Pokémon in the Pokédex as caught.
+= Segna come catturati tutti i Pokémon del Pokédex.
+
+{0} of {2} seen, {1} caught
+= {0} visti su {2}, {1} catturati
+
+You have caught them all.
+= Li hai catturati tutti.
+
+To add an item you don't have, type its name in the filter and set how many you want.
+= Per aggiungere uno strumento che non hai, scrivi il suo nome nel filtro e imposta la quantità.
+
+Pokédex
+= Pokédex

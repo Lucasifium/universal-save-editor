@@ -41570,3 +41570,75 @@ Genderless
 
 Alolan
 = Алола
+
+Checksums and the signature are redone automatically. Changing a Pokémon's level also sets its experience and stats. Use the file you export from your console (Checkpoint, JKSM, JKSV) or from an emulator.
+= Контрольные суммы и подпись пересчитываются автоматически. При смене уровня покемона меняются и его опыт, и характеристики. Используйте файл, выгруженный с консоли (Checkpoint, JKSM, JKSV) или из эмулятора.
+
+Not seen
+= Не встречен
+
+Caught
+= Пойман
+
+Effort levels
+= Уровни усилий
+
+Dynamax Level
+= Уровень Динамакса
+
+Gigantamax
+= Гигантамакс
+
+Tera Type
+= Тера-тип
+
+Alpha
+= Альфа
+
+Hyper Training
+= Гипертренировка
+
+Satchel
+= Сумка
+
+Picnic ingredients
+= Продукты для пикника
+
+All badges
+= Все значки
+
+Gives you every gym badge you don't have yet.
+= Выдаёт все значки залов, которых у вас ещё нет.
+
+Heal the party
+= Вылечить команду
+
+Restores the HP of every Pokémon in the party.
+= Восстанавливает HP всех покемонов в команде.
+
+Raises every IV of the Pokémon in the party to its limit.
+= Повышает все IV покемонов в команде до предела.
+
+Pokédex: see all
+= Покедекс: встретить всех
+
+Marks every Pokémon in the Pokédex you haven't met as seen.
+= Отмечает всех ещё не встреченных покемонов в Покедексе как встреченных.
+
+Pokédex: catch all
+= Покедекс: поймать всех
+
+Marks every Pokémon in the Pokédex as caught.
+= Отмечает всех покемонов в Покедексе как пойманных.
+
+{0} of {2} seen, {1} caught
+= Встречено {0} из {2}, поймано {1}
+
+You have caught them all.
+= Вы поймали всех.
+
+To add an item you don't have, type its name in the filter and set how many you want.
+= Чтобы добавить предмет, которого у вас нет, введите его название в фильтр и укажите количество.
+
+Pokédex
+= Покедекс

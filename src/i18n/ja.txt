@@ -41653,3 +41653,75 @@ Genderless
 
 Alolan
 = アローラ
+
+Checksums and the signature are redone automatically. Changing a Pokémon's level also sets its experience and stats. Use the file you export from your console (Checkpoint, JKSM, JKSV) or from an emulator.
+= チェックサムと署名は自動で作り直されます。ポケモンのレベルを変えると経験値と能力値も合わせて変わります。本体から書き出したファイル（Checkpoint、JKSM、JKSV）かエミュレーターのファイルを使ってください。
+
+Not seen
+= 未発見
+
+Caught
+= 捕まえた
+
+Effort levels
+= がんばレベル
+
+Dynamax Level
+= ダイマックスレベル
+
+Gigantamax
+= キョダイマックス
+
+Tera Type
+= テラスタイプ
+
+Alpha
+= オヤブン
+
+Hyper Training
+= すごいとっくん
+
+Satchel
+= ポーチ
+
+Picnic ingredients
+= ピクニックの食材
+
+All badges
+= すべてのバッジ
+
+Gives you every gym badge you don't have yet.
+= まだ持っていないジムバッジをすべて入手します。
+
+Heal the party
+= 手持ちを回復
+
+Restores the HP of every Pokémon in the party.
+= 手持ちのポケモン全員の HP を回復します。
+
+Raises every IV of the Pokémon in the party to its limit.
+= 手持ちのポケモンの個体値をすべて上限まで上げます。
+
+Pokédex: see all
+= 図鑑: すべて見つけた
+
+Marks every Pokémon in the Pokédex you haven't met as seen.
+= 図鑑でまだ出会っていないポケモンをすべて「見つけた」にします。
+
+Pokédex: catch all
+= 図鑑: すべて捕まえた
+
+Marks every Pokémon in the Pokédex as caught.
+= 図鑑のポケモンをすべて「捕まえた」にします。
+
+{0} of {2} seen, {1} caught
+= {2} 匹中 {0} 匹を発見、{1} 匹を捕獲
+
+You have caught them all.
+= すべて捕まえました。
+
+To add an item you don't have, type its name in the filter and set how many you want.
+= 持っていない道具を追加するには、フィルターに名前を入力して個数を設定します。
+
+Pokédex
+= ポケモン図鑑

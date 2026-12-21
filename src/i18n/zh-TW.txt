@@ -41622,3 +41622,75 @@ Genderless
 
 Alolan
 = 阿羅拉
+
+Checksums and the signature are redone automatically. Changing a Pokémon's level also sets its experience and stats. Use the file you export from your console (Checkpoint, JKSM, JKSV) or from an emulator.
+= 總和檢查碼與簽章會自動重做。修改寶可夢的等級時，經驗值和能力值也會隨之調整。請使用從主機匯出的檔案（Checkpoint、JKSM、JKSV）或模擬器中的檔案。
+
+Not seen
+= 未見過
+
+Caught
+= 已捕捉
+
+Effort levels
+= 努力等級
+
+Dynamax Level
+= 極巨化等級
+
+Gigantamax
+= 超極巨化
+
+Tera Type
+= 太晶屬性
+
+Alpha
+= 頭目
+
+Hyper Training
+= 極限特訓
+
+Satchel
+= 隨身包
+
+Picnic ingredients
+= 野餐食材
+
+All badges
+= 全部徽章
+
+Gives you every gym badge you don't have yet.
+= 取得所有尚未擁有的道館徽章。
+
+Heal the party
+= 治療同行隊伍
+
+Restores the HP of every Pokémon in the party.
+= 恢復同行隊伍中所有寶可夢的 HP。
+
+Raises every IV of the Pokémon in the party to its limit.
+= 將同行隊伍中寶可夢的個體值全部提升到上限。
+
+Pokédex: see all
+= 圖鑑：全部見過
+
+Marks every Pokémon in the Pokédex you haven't met as seen.
+= 將圖鑑中尚未遇到的寶可夢全部標記為見過。
+
+Pokédex: catch all
+= 圖鑑：全部捕捉
+
+Marks every Pokémon in the Pokédex as caught.
+= 將圖鑑中的寶可夢全部標記為已捕捉。
+
+{0} of {2} seen, {1} caught
+= 共 {2} 種，見過 {0} 種，已捕捉 {1} 種
+
+You have caught them all.
+= 你已經全部捕捉了。
+
+To add an item you don't have, type its name in the filter and set how many you want.
+= 要新增沒有的道具，請在篩選框中輸入名稱並設定數量。
+
+Pokédex
+= 寶可夢圖鑑

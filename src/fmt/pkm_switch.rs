@@ -1,8 +1,9 @@
-//! Pokémon Sword / Shield and Scarlet / Violet (Nintendo Switch) `main` saves. The file is a list of
+//! Pokémon Sword / Shield, Legends: Arceus and Scarlet / Violet (Nintendo Switch) `main` saves. The file is a list of
 //! keyed blocks, scrambled with a fixed pad and per-block xorshift streams and sealed with a SHA-256.
 //! The scheme and the block keys follow PKHeX (GPL-3.0).
 
-use super::pkm::{decode_text, name_of, names, Builder, Field, Finish, Gen, Slot, Txt};
+use super::pkm::{decode_text, Builder, EXPORTED, Field, Finish, Gen, Slot, Txt};
+use super::pkm_rules::Edition;
 use crate::tree::{esc, TreeDoc};
 use serde_json::{Map, Value};
 use sha2::{Digest, Sha256};
@@ -41,6 +42,15 @@ const SV_LAYOUT: u32 = 0x1972_2c89;
 const SV_MONEY: u32 = 0x4F35_D0DD;
 const SV_LP: u32 = 0xADB4_FE17;
 const SV_BP: u32 = 0x66A3_3824;
+// Legends: Arceus keeps its party, trainer and box names under Sword and Shield's keys.
+const PLA_BOX: u32 = 0x47E1_CEAB;
+const PLA_TIME: u32 = 0xC4FA_7C8C;
+const PLA_MONEY: u32 = 0x3279_D927;
+const PLA_SATCHEL: u32 = 0x9FE2_790A;
+const PLA_SATCHEL_UPGRADES: u32 = 0x75CE_2CF6;
+const PLA_KEY_ITEMS: u32 = 0x59A4_D0C3;
+const PLA_STORAGE: u32 = 0x8E43_4F0D;
+const PLA_RECIPES: u32 = 0xF5D9_F4A5;
 
 fn xor_pad(d: &mut [u8]) {
     for (i, b) in d.iter_mut().enumerate() {
@@ -213,37 +223,48 @@ pub fn looks(d: &[u8]) -> bool {
     seal(&d[..d.len() - 32]) == d[d.len() - 32..]
 }
 
-fn rd32(d: &[u8], o: usize) -> u32 {
-    u32::from_le_bytes(d[o..o + 4].try_into().unwrap())
-}
-
 const LONG: usize = 0x22;
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Sword / Shield or Scarlet / Violet save".into());
+        return Err("not a Sword / Shield, Legends: Arceus or Scarlet / Violet save".into());
     }
     let (raw, idx) = unpack(d)?;
-    let sv = idx.contains_key(&SV_PARTY);
-    let swsh = idx.contains_key(&SWSH_PARTY);
-    if sv == swsh {
-        return Err("unrecognised Pokémon save".into());
-    }
-    let g = if sv { Gen::G9 } else { Gen::G8 };
+    let edition = match (idx.contains_key(&SV_PARTY), idx.contains_key(&SWSH_PARTY), idx.contains_key(&PLA_BOX)) {
+        (true, false, _) => Edition::ScarletViolet,
+        (false, true, false) => Edition::SwordShield,
+        (false, true, true) => Edition::LegendsArceus,
+        _ => return Err("unrecognised Pokémon save".into()),
+    };
+    let sv = edition == Edition::ScarletViolet;
+    let pla = edition == Edition::LegendsArceus;
+    let g = match edition {
+        Edition::ScarletViolet => Gen::G9,
+        Edition::LegendsArceus => Gen::G8a,
+        _ => Gen::G8,
+    };
     let blk = |k: u32, min: usize| -> Result<usize, String> {
         match idx.get(&k) {
             Some(b) if b.len >= min => Ok(b.off),
             _ => Err("unrecognised Pokémon save".into()),
         }
     };
-    let (status, party, boxes, items, layout, time) = if sv {
-        (blk(SV_STATUS, 0x70)?, blk(SV_PARTY, 6 * 344 + 1)?, blk(SV_BOX, 32 * 30 * 344)?, blk(SV_ITEM, 3000 * 16)?, blk(SV_LAYOUT, 32 * LONG)?, blk(SV_TIME, 12)?)
+    // Legends: Arceus has a block for each pocket instead of one for the whole bag.
+    let (status, party, boxes, items, layout, time) = if pla {
+        (blk(SWSH_STATUS, 0x40)?, blk(SWSH_PARTY, 6 * g.party() + 1)?, blk(PLA_BOX, 32 * 30 * g.stored())?, 0, blk(SWSH_LAYOUT, 32 * LONG)?, blk(PLA_TIME, 4)?)
+    } else if sv {
+        (blk(SV_STATUS, 0x10 + 0x1A)?, blk(SV_PARTY, 6 * 344 + 1)?, blk(SV_BOX, 32 * 30 * 344)?, blk(SV_ITEM, 3000 * 16)?, blk(SV_LAYOUT, 32 * LONG)?, blk(SV_TIME, 12)?)
     } else {
         (blk(SWSH_STATUS, 0xD4)?, blk(SWSH_PARTY, 6 * 344 + 1)?, blk(SWSH_BOX, 32 * 30 * 344)?, blk(SWSH_ITEM, 0x11F8 + 64 * 4)?, blk(SWSH_LAYOUT, 32 * LONG)?, blk(SWSH_TIME, 4)?)
     };
-    let (ver_off, id_off, name_off) = if sv { (4, 0, 0x10) } else { (0xA4, 0xA0, 0xB0) };
+    let (ver_off, id_off, name_off) = match edition {
+        Edition::ScarletViolet => (4, 0, 0x10),
+        Edition::LegendsArceus => (0x14, 0x10, 0x20),
+        _ => (0xA4, 0xA0, 0xB0),
+    };
     let ver = raw[status + ver_off];
     let kind = match (sv, ver) {
+        _ if pla => "Pokémon Legends: Arceus",
         (false, 44) => "Pokémon Sword",
         (false, 45) => "Pokémon Shield",
         (false, _) => "Pokémon Sword / Shield",
@@ -251,14 +272,19 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         (true, 51) => "Pokémon Violet",
         (true, _) => "Pokémon Scarlet / Violet",
     };
-    let mut b = Builder::default();
+    let mut b = Builder::new(edition);
     let mut root = Map::new();
     let mut tr = Map::new();
     b.text(&mut tr, "/Trainer", "Name", &raw, status + name_off, 0x1A, 12, Txt::U16Z);
     b.add(&mut tr, "/Trainer", "Gender", Value::from(if raw[status + ver_off + 1] == 1 { "Girl" } else { "Boy" }), Some(Field::Gender { off: status + ver_off + 1 }));
     tr.insert("Trainer ID".into(), Value::from(u16::from_le_bytes([raw[status + id_off], raw[status + id_off + 1]])));
     tr.insert("Secret ID".into(), Value::from(u16::from_le_bytes([raw[status + id_off + 2], raw[status + id_off + 3]])));
-    if sv {
+    if pla {
+        b.int(&mut tr, "/Trainer", "Money", &raw, blk(PLA_MONEY, 4)?, 4, 9_999_999);
+        b.int(&mut tr, "/Trainer", "Play time (hours)", &raw, time, 2, 999);
+        b.int(&mut tr, "/Trainer", "Play time (minutes)", &raw, time + 2, 1, 59);
+        b.int(&mut tr, "/Trainer", "Play time (seconds)", &raw, time + 3, 1, 59);
+    } else if sv {
         b.int(&mut tr, "/Trainer", "Money", &raw, blk(SV_MONEY, 4)?, 4, 9_999_999);
         if let Ok(o) = blk(SV_LP, 4) {
             b.int(&mut tr, "/Trainer", "League Points", &raw, o, 4, 9_999_999);
@@ -293,56 +319,22 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     root.insert("Party".into(), Value::Object(pm));
 
     let mut bag = Map::new();
-    if sv {
-        let t = names();
-        const POUCHES: [(&str, u32); 11] = [
-            ("Medicine", 999),
-            ("Poké Balls", 999),
-            ("Battle items", 999),
-            ("Berries", 999),
-            ("Items", 999),
-            ("TMs", 1),
-            ("Treasures", 999),
-            ("Picnic ingredients", 999),
-            ("Key items", 1),
-            ("Materials", 999),
-            ("Recipes", 1),
-        ];
-        let mut pockets: Vec<Map<String, Value>> = vec![Map::new(); POUCHES.len()];
-        for i in 0..3000 {
-            let at = items + i * 16;
-            let (pouch, count) = (rd32(&raw, at) as usize, rd32(&raw, at + 4));
-            if count == 0 || pouch >= POUCHES.len() || count > 1_000_000 {
-                continue;
-            }
-            let title = POUCHES[pouch].0;
-            let nm = name_of(&t.items, i);
-            if pockets[pouch].contains_key(&nm) {
-                continue;
-            }
-            let sp = format!("/Bag/{}/{}", esc(title), esc(&nm));
-            let mut s = Map::new();
-            b.add(&mut s, &sp, "Quantity", Value::from(count), Some(Field::ItemQty { off: at, slot: Slot::Sv, max: POUCHES[pouch].1 }));
-            pockets[pouch].insert(nm, Value::Object(s));
+    if pla {
+        let (satchel, keys, storage, recipes) = (blk(PLA_SATCHEL, 675 * 4)?, blk(PLA_KEY_ITEMS, 100 * 4)?, blk(PLA_STORAGE, 180 * 4)?, blk(PLA_RECIPES, 70 * 4)?);
+        // The satchel grows with its upgrades. Whatever is past that stays in sight too.
+        let upgrades = blk(PLA_SATCHEL_UPGRADES, 4).map_or(0, |o| u16::from_le_bytes([raw[o], raw[o + 1]]) as usize);
+        let used = (0..675).take_while(|i| raw[satchel + i * 4..satchel + i * 4 + 2] != [0, 0]).count();
+        let slots = (upgrades + 20).max(used).min(675);
+        for (kind, (off, slots)) in [(satchel, slots), (storage, 180), (keys, 100), (recipes, 70)].into_iter().enumerate() {
+            b.pocket(&mut bag, kind, &raw, off, slots, Slot::Pair);
         }
-        for (i, m) in pockets.into_iter().enumerate() {
-            if !m.is_empty() {
-                bag.insert(POUCHES[i].0.into(), Value::Object(m));
-            }
+    } else if sv {
+        for kind in 0..10 {
+            b.flat_pocket(&mut bag, kind, &raw, items, Slot::Sv(kind as u8));
         }
     } else {
-        for &(title, off, slots, max) in &[
-            ("Medicine", 0x0000usize, 60usize, 999u32),
-            ("Poké Balls", 0x00F0, 30, 999),
-            ("Battle items", 0x0168, 20, 999),
-            ("Berries", 0x01B8, 80, 999),
-            ("Items", 0x02F8, 550, 999),
-            ("TMs & TRs", 0x0B90, 210, 1),
-            ("Treasures", 0x0ED8, 100, 999),
-            ("Candy", 0x1068, 100, 999),
-            ("Key items", 0x11F8, 64, 1),
-        ] {
-            b.pocket(&mut bag, title, &raw, items + off, slots, Slot::Swsh, 4, max, g);
+        for (kind, (off, slots)) in [(0x0000, 60), (0x00F0, 30), (0x0168, 20), (0x01B8, 80), (0x02F8, 550), (0x0B90, 210), (0x0ED8, 100), (0x1068, 100), (0x11F8, 64)].into_iter().enumerate() {
+            b.pocket(&mut bag, kind, &raw, items + off, slots, Slot::Swsh);
         }
     }
     root.insert("Bag".into(), Value::Object(bag));
@@ -357,10 +349,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.text(&mut m, &bp, "Box name", &raw, nm, LONG, 16, Txt::U16Z);
         }
         for s in 0..30 {
-            let addr = boxes + (bx * 30 + s) * g.party();
+            let addr = boxes + (bx * 30 + s) * if pla { g.stored() } else { g.party() };
             let k = format!("Slot {}", s + 1);
             let ptr = format!("{bp}/{}", esc(&k));
-            if let Some(v) = b.mon(g, &raw, addr, true, &ptr) {
+            if let Some(v) = b.mon(g, &raw, addr, !pla, &ptr) {
                 m.insert(k, v);
             }
         }
@@ -368,10 +360,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     root.insert("PC boxes".into(), Value::Object(bm));
 
-    let note = "The save's seal is rebuilt automatically. Changing a Pokémon's level also sets its experience and stats. \
-                Use the `main` file from your console (JKSV, Checkpoint) or from an emulator. \
-                Only items you already own are listed in the Scarlet / Violet bag.";
-    Ok(b.finish(g, raw, root, kind, Finish::Custom(finish, vec![]), note))
+    Ok(b.finish(g, raw, root, kind, Finish::Custom(finish, vec![]), EXPORTED))
 }
 
 #[cfg(test)]
@@ -416,26 +405,6 @@ mod tests {
     #[test]
     #[ignore]
     fn real_saves() {
-        let dir = std::env::var("PKM_SAMPLES").expect("PKM_SAMPLES");
-        for e in std::fs::read_dir(dir).unwrap().flatten() {
-            let d = std::fs::read(e.path()).unwrap();
-            if !looks(&d) {
-                continue;
-            }
-            let mut doc = parse(&d).unwrap();
-            println!("{} -> {} {}", e.path().display(), doc.kind_name, doc.view["Trainer"]);
-            if let Some(Value::Object(p)) = doc.view.get("Party") {
-                for (k, v) in p {
-                    println!("  {k}: {} lv{} {} nature {} shiny {} stats {}", v["Species"], v["Level"], v["Nickname"], v["Nature"], v["Shiny"], v["Stats"]);
-                }
-            }
-            super::super::pkm::verify_party_stats(&doc.view, if doc.kind_name.contains("Sword") || doc.kind_name.contains("Shield") { Gen::G8 } else { Gen::G9 });
-            assert_eq!(doc.to_bytes().unwrap(), d, "unchanged save must be written back identically");
-            doc.set("/Trainer/Money", Value::from(1234)).unwrap();
-            let out = doc.to_bytes().unwrap();
-            let again = parse(&out).unwrap();
-            assert_eq!(again.view.pointer("/Trainer/Money").unwrap(), 1234);
-            println!("  edited money ok");
-        }
+        super::super::pkm::check_real_saves(looks, parse, |k| if k.contains("Arceus") { Gen::G8a } else if k.contains("Sword") || k.contains("Shield") { Gen::G8 } else { Gen::G9 });
     }
 }

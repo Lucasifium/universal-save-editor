@@ -41575,3 +41575,75 @@ Genderless
 
 Alolan
 = 알로라
+
+Checksums and the signature are redone automatically. Changing a Pokémon's level also sets its experience and stats. Use the file you export from your console (Checkpoint, JKSM, JKSV) or from an emulator.
+= 체크섬과 서명은 자동으로 다시 만들어집니다. 포켓몬의 레벨을 바꾸면 경험치와 능력치도 함께 바뀝니다. 본체에서 내보낸 파일(Checkpoint, JKSM, JKSV)이나 에뮬레이터의 파일을 사용하세요.
+
+Not seen
+= 발견 안 함
+
+Caught
+= 잡음
+
+Effort levels
+= 노력 레벨
+
+Dynamax Level
+= 다이맥스 레벨
+
+Gigantamax
+= 거다이맥스
+
+Tera Type
+= 테라스탈 타입
+
+Alpha
+= 우두머리
+
+Hyper Training
+= 대단한 특훈
+
+Satchel
+= 파우치
+
+Picnic ingredients
+= 피크닉 재료
+
+All badges
+= 모든 배지
+
+Gives you every gym badge you don't have yet.
+= 아직 없는 체육관 배지를 모두 얻습니다.
+
+Heal the party
+= 파티 회복
+
+Restores the HP of every Pokémon in the party.
+= 파티에 있는 모든 포켓몬의 HP를 회복합니다.
+
+Raises every IV of the Pokémon in the party to its limit.
+= 파티에 있는 포켓몬의 개체값을 모두 최대로 올립니다.
+
+Pokédex: see all
+= 도감: 모두 발견
+
+Marks every Pokémon in the Pokédex you haven't met as seen.
+= 도감에서 아직 만나지 못한 포켓몬을 모두 발견한 것으로 표시합니다.
+
+Pokédex: catch all
+= 도감: 모두 잡음
+
+Marks every Pokémon in the Pokédex as caught.
+= 도감의 모든 포켓몬을 잡은 것으로 표시합니다.
+
+{0} of {2} seen, {1} caught
+= {2}마리 중 {0}마리 발견, {1}마리 잡음
+
+You have caught them all.
+= 모두 잡았습니다.
+
+To add an item you don't have, type its name in the filter and set how many you want.
+= 없는 도구를 추가하려면 필터에 이름을 입력하고 개수를 정하세요.
+
+Pokédex
+= 포켓몬 도감
