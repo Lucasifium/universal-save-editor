@@ -747,6 +747,20 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Laufwerke erneut durchsuchen
 
+# src/fmt/bethesda.rs, src/game_ui/dashboards.rs
+
+Gold, skills and the number of each carried item can be changed.
+= Gold, Fertigkeiten und die Anzahl jedes getragenen Gegenstands können geändert werden.
+
+Skills can be changed. Items and gold can't be read in this save.
+= Fertigkeiten können geändert werden. Gegenstände und Gold lassen sich in diesem Spielstand nicht lesen.
+
+Gold and the number of each carried item can be changed. Skills can't be changed here.
+= Gold und die Anzahl jedes getragenen Gegenstands können geändert werden. Fertigkeiten lassen sich hier nicht ändern.
+
+A perk can be raised to its top rank. This uses no perk points, and ranks can't be taken away. Skill and perk requirements aren't checked. Vampire Lord and werewolf perks aren't listed.
+= Ein Talent lässt sich bis zu seinem höchsten Rang erhöhen. Das verbraucht keine Talentpunkte, und Ränge lassen sich nicht wieder entfernen. Fertigkeits- und Talentvoraussetzungen werden nicht geprüft. Talente für Vampirfürst und Werwolf werden nicht aufgeführt.
+
 # src/game_ui/ffpr.rs, src/formats.rs
 
 The Sims 4 save: the file grows when you save. Close the game first.
@@ -39172,9 +39186,6 @@ Arrows and bolts
 Potions and food
 = Tränke und Nahrung
 
-Gold and the number of each carried item can be changed. Skills and perks can't be changed here.
-= Gold und die Anzahl jedes getragenen Gegenstands können geändert werden. Fertigkeiten und Vorteile lassen sich hier nicht ändern.
-
 How many of each item the character carries. Items without a name (weapons, armour, books, items from mods) are shown by the game's item number. Quest items are shown but can't be changed.
 = Wie viele Exemplare jedes Gegenstands die Figur trägt. Gegenstände ohne Namen (Waffen, Rüstungen, Bücher, Gegenstände aus Mods) werden mit der Gegenstandsnummer des Spiels angezeigt. Questgegenstände werden angezeigt, können aber nicht geändert werden.
 
@@ -39570,12 +39581,6 @@ Enchanting
 
 Each skill's level, 15 to 100. The Skill Increases statistic moves with it; the character's level and perk points don't change.
 = Die Stufe jeder Fertigkeit, 15 bis 100. Die Statistik „Skill Increases“ ändert sich mit; Stufe und Talentpunkte der Figur bleiben gleich.
-
-Gold, skills and the number of each carried item can be changed. Perks can't be changed here.
-= Gold, Fertigkeiten und die Anzahl jedes getragenen Gegenstands können geändert werden. Talente lassen sich hier nicht ändern.
-
-Skills can be changed. Items, gold and perks can't be read in this save.
-= Fertigkeiten können geändert werden. Gegenstände, Gold und Talente lassen sich in diesem Spielstand nicht lesen.
 
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves

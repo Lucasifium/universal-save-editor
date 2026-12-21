@@ -322,7 +322,7 @@ enum Field {
     /// The player's level: in the player's base record (its change form's data at `npc_at`,
     /// 16-bit) and the header (`raw`). In Fallout 4 the experience follows it.
     Level { npc_at: usize, header_at: usize, xp: Option<Fo4Xp> },
-    /// A Fallout 4 perk of the S.P.E.C.I.A.L. chart: the reference id of each of its ranks
+    /// A perk of Fallout 4's S.P.E.C.I.A.L. chart or a Skyrim skill tree: the reference id of each of its ranks
     /// (a form each, rank 1 first) and how many the character has. Ranks can be added.
     PerkChart { ranks: Vec<[u8; 3]>, have: u8 },
     /// A Skyrim item the character doesn't carry yet (reference id), to add with a count.
@@ -390,7 +390,7 @@ struct BethBackend {
     player: Option<PlayerForm>,
     /// The player's base record (NPC_ 0x000007) change form, unpacked, when the level is offered.
     npc: Option<PlayerForm>,
-    /// Fallout 4: where the perk runs are in the player's form (perks can be added).
+    /// Where the perk runs are in the player's form (perks can be added).
     perk_span: Option<std::ops::Range<usize>>,
     /// Skyrim: where the item list is in the player's form (its count, its end).
     inv_span: Option<(usize, usize)>,
@@ -516,7 +516,7 @@ impl Backend for BethBackend {
                     return Ok(data);
                 }
                 let span = self.perk_span.clone().ok_or("no perk list")?;
-                achr::fallout4_perks_with(&data, span, &perks_added).ok_or_else(|| "the perk list could not be changed".to_string())
+                achr::perks_with(&data, span, &perks_added).ok_or_else(|| "the perk list could not be changed".to_string())
             };
             let items = |data: Vec<u8>| -> Result<Vec<u8>, String> {
                 if items_added.is_empty() {
@@ -883,7 +883,7 @@ fn fallout4_perk_groups(data: &[u8], ids: &[u32], editable: &mut HashMap<String,
     let table = fallout4_perks();
     let named = |p: [u8; 3]| item_form(p, ids).and_then(|f| table.get(&f));
     let (list, span) = achr::fallout4_perks(data, |p| named(p).is_some())?;
-    let mut ranks: std::collections::BTreeMap<&str, Vec<u8>> = Default::default();
+    let mut ranks = PerkRanks::new();
     let mut groups: std::collections::BTreeMap<&str, Map<String, Value>> = Default::default();
     let mut new_fields = Vec::new();
     for e in &list {
@@ -914,32 +914,91 @@ fn fallout4_perk_groups(data: &[u8], ids: &[u32], editable: &mut HashMap<String,
             return None;
         }
     }
-    // Every chart perk: the base-game forms of its ranks, rank 1 first.
-    let mut chart: std::collections::BTreeMap<&str, Vec<(u8, u32)>> = Default::default();
+    // Every chart perk: the base-game forms of its ranks.
+    let mut chart = PerkForms::new();
     for (&id, &(name, rank, group)) in table {
         if group == "Perks" && rank > 0 && id < 0x40_0000 {
             chart.entry(name).or_default().push((rank, id));
         }
     }
-    let map = groups.entry("Perks").or_default();
-    for (name, mut forms) in chart {
-        forms.sort_unstable();
-        let have = ranks.get(name).map_or(0, Vec::len);
-        // Every rank known, one form each, or the perk is shown only.
-        let whole = forms.iter().map(|f| f.0).eq(1..=forms.len() as u8);
-        if whole && forms.len() > have {
-            let refs = forms.iter().map(|&(_, id)| [0x40 | (id >> 16) as u8, (id >> 8) as u8, id as u8]).collect();
-            new_fields.push((format!("/Perks/Perks/{}", crate::tree::esc(name)), Field::PerkChart { ranks: refs, have: have as u8 }));
-        }
-        if have > 0 || whole {
-            map.insert(name.into(), Value::from(have));
-        }
-    }
+    perk_rows("/Perks/Perks", chart, &ranks, groups.entry("Perks").or_default(), &mut new_fields);
     for (path, f) in new_fields {
         editable.insert(path, fields.len());
         fields.push(f);
     }
     Some((groups.into_iter().filter(|(_, m)| !m.is_empty()).map(|(g, m)| (g.to_string(), Value::Object(m))).collect(), span))
+}
+
+/// The forms of each perk's ranks: (rank, form id) by perk name.
+type PerkForms<'a> = std::collections::BTreeMap<&'a str, Vec<(u8, u32)>>;
+/// The ranks a character has of each perk, by perk name.
+type PerkRanks<'a> = std::collections::BTreeMap<&'a str, Vec<u8>>;
+
+/// Lists perks whose every rank is a form of its own (`forms`) under `base` with the rank
+/// held, 0 when not taken. One whose ranks are all known, and held from the first one up
+/// without a gap, can be raised.
+fn perk_rows<'a>(base: &str, forms: PerkForms<'a>, held: &PerkRanks<'a>, map: &mut Map<String, Value>, fields: &mut Vec<(String, Field)>) {
+    for (name, mut forms) in forms {
+        forms.sort_unstable();
+        let ranks = held.get(name).map_or(&[][..], Vec::as_slice);
+        let have = ranks.len();
+        let whole = forms.iter().map(|f| f.0).eq(1..=forms.len() as u8);
+        if whole && forms.len() > have && ranks.iter().copied().eq(1..=have as u8) {
+            let refs = forms.iter().map(|&(_, id)| [0x40 | (id >> 16) as u8, (id >> 8) as u8, id as u8]).collect();
+            fields.push((format!("{base}/{}", crate::tree::esc(name)), Field::PerkChart { ranks: refs, have: have as u8 }));
+        }
+        if have > 0 || whole {
+            map.insert(name.into(), Value::from(have));
+        }
+    }
+}
+
+/// Skyrim's perks from the 18 skill trees: (form id, name, rank, skill). Facts from UESP's
+/// skill pages.
+fn skyrim_perks() -> &'static [(u32, &'static str, u8, &'static str)] {
+    static T: std::sync::OnceLock<Vec<(u32, &'static str, u8, &'static str)>> = std::sync::OnceLock::new();
+    T.get_or_init(|| {
+        include_str!("data/skyrim_perks.tsv")
+            .lines()
+            .filter_map(|l| {
+                let mut c = l.split('\t');
+                let id = u32::from_str_radix(c.next()?, 16).ok()?;
+                Some((id, c.next()?, c.next()?.parse().ok()?, c.next()?))
+            })
+            .collect()
+    })
+}
+
+/// The player's Skyrim perks by skill (name to rank, 0 when not taken) and where the perk
+/// runs are. Perks from outside the skill trees (standing stones, blessings, Vampire Lord,
+/// werewolf, mods) stay in the save and aren't listed.
+fn skyrim_perk_groups(data: &[u8], ids: &[u32], editable: &mut HashMap<String, usize>, fields: &mut Vec<Field>) -> Option<(Map<String, Value>, std::ops::Range<usize>)> {
+    let table: HashMap<u32, (&str, u8, &str)> = skyrim_perks().iter().map(|&(id, name, rank, skill)| (id, (name, rank, skill))).collect();
+    let named = |p: [u8; 3]| item_form(p, ids).and_then(|f| table.get(&f));
+    let (list, span) = achr::skyrim_perks(data, |p| named(p).is_some())?;
+    let mut trees: std::collections::BTreeMap<&str, (PerkForms, PerkRanks)> = Default::default();
+    for (&id, &(name, rank, skill)) in &table {
+        trees.entry(skill).or_default().0.entry(name).or_default().push((rank, id));
+    }
+    for &(name, rank, skill) in list.into_iter().filter_map(named) {
+        trees.entry(skill).or_default().1.entry(name).or_default().push(rank);
+    }
+    let mut out = Map::new();
+    let mut new_fields = Vec::new();
+    for (skill, (forms, mut held)) in trees {
+        for r in held.values_mut() {
+            r.sort_unstable();
+            r.dedup();
+        }
+        let mut map = Map::new();
+        perk_rows(&format!("/Perks/{skill}"), forms, &held, &mut map, &mut new_fields);
+        out.insert(skill.into(), Value::Object(map));
+    }
+    for (path, f) in new_fields {
+        editable.insert(path, fields.len());
+        fields.push(f);
+    }
+    Some((out, span))
 }
 
 /// Skyrim items the character doesn't carry and can be given, by section and name, each
@@ -1243,6 +1302,18 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         _ => player = None,
     }
+    // Skyrim perks.
+    if c.game == Game::Skyrim && !enderal {
+        let had = player.is_some();
+        let form = player.take().or_else(|| player_form(&body, table));
+        if let Some((map, span)) = form.as_ref().and_then(|p| skyrim_perk_groups(&p.data, &form_ids(&body, table), &mut editable, &mut fields)) {
+            perk_map = Some(map);
+            perk_span = Some(span);
+        }
+        if had || perk_map.is_some() {
+            player = form;
+        }
+    }
     // Skyrim skills, only when they add up with the "Skill Increases" statistic: every race
     // starts with 305 skill levels in all (15 each, +10 for one and +5 for five), so the
     // levels gained are the sum less 305. Legendary skills and console changes break this,
@@ -1334,14 +1405,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let has_items = player.is_some();
     let has_special = special_map.is_some();
     let has_skills = skill_map.is_some();
-    let has_gold = root.contains_key("Gold") || root.contains_key("Items");
+    let has_gold = ["Gold", "Items", "Add items"].iter().any(|k| root.contains_key(*k));
     // The level's record is kept only when the level is offered.
     if !level_note {
         npc = None;
     }
     let has_add = root.contains_key("Add items");
     let fo4 = c.game == Game::Fallout4;
-    let fo4_perks = perk_span.is_some();
+    let has_perks = perk_span.is_some();
     let backend = BethBackend { raw: d.to_vec(), body, fields, texts, player, npc: npc.map(|(f, _)| f), perk_span, inv_span, skill_base };
     let doc = TreeDoc::new(Value::Object(root), editable, name, Box::new(backend)).with_advanced(vec!["Global variables".into()]);
     use crate::i18n::tx;
@@ -1360,17 +1431,17 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     } else if has_items && fo4 {
         tx("Caps can be changed. Items and SPECIAL can't be changed here.")
     } else if has_skills && has_gold {
-        tx("Gold, skills and the number of each carried item can be changed. Perks can't be changed here.")
+        tx("Gold, skills and the number of each carried item can be changed.")
     } else if has_skills {
-        tx("Skills can be changed. Items, gold and perks can't be read in this save.")
-    } else if has_items {
-        tx("Gold and the number of each carried item can be changed. Skills and perks can't be changed here.")
+        tx("Skills can be changed. Items and gold can't be read in this save.")
+    } else if has_gold {
+        tx("Gold and the number of each carried item can be changed. Skills can't be changed here.")
     } else {
         tx("Items, gold and skills can't be read in this save, so they can't be changed here; the game's console can change them.")
     });
-    if fo4 && fo4_perks {
+    if has_perks {
         note.push(tx("Perk ranks can be added; they use no perk points and can't be taken away here."));
-    } else if fo4 {
+    } else {
         note.push(tx("Perks can't be changed here."));
     }
     if has_add {
@@ -1382,6 +1453,20 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
 #[cfg(test)]
 mod tests {
+    #[test]
+    fn skyrim_perk_table_is_whole() {
+        let t = super::skyrim_perks();
+        let ids: std::collections::HashSet<u32> = t.iter().map(|p| p.0).collect();
+        assert_eq!((t.len(), ids.len()), (251, 251));
+        let mut trees: std::collections::BTreeMap<(&str, &str), Vec<u8>> = Default::default();
+        for &(_, name, rank, skill) in t {
+            trees.entry((skill, name)).or_default().push(rank);
+        }
+        assert_eq!(trees.len(), 180);
+        assert_eq!(trees.keys().map(|k| k.0).collect::<std::collections::HashSet<_>>().len(), 18);
+        assert!(trees.values().all(|r| r.iter().copied().eq(1..=r.len() as u8)));
+    }
+
     #[test]
     fn cyrillic_code_page_names_are_not_garbled() {
         // "Привет" and "Ёжик" in Windows-1251, a Latin name with one accent, and a lone accented letter.
@@ -1672,7 +1757,7 @@ mod tests {
             }
             if let Some(m) = doc.view.get("Perks").and_then(Value::as_object).cloned() {
                 let counts: Vec<String> = m.iter().map(|(k, v)| format!("{k} {}", v.as_object().map_or(0, |o| o.len()))).collect();
-                let paths: Vec<String> = doc.editable.keys().filter(|k| k.starts_with("/Perks/") && !k.starts_with("/Perks/Perks/")).cloned().collect();
+                let paths: Vec<String> = doc.editable.keys().filter(|k| c.game == Game::Fallout4 && k.starts_with("/Perks/") && !k.starts_with("/Perks/Perks/")).cloned().collect();
                 println!("   perks: {} | {} editable", counts.join(", "), paths.len());
                 let mut edited = doc.clone();
                 for k in &paths {
@@ -1698,7 +1783,7 @@ mod tests {
                     println!("   level {was} -> {to}: xp {} / {}", again.view["Save"]["Experience"], again.view["Save"]["Experience for next level"]);
                 }
             }
-            let charts: Vec<String> = doc.editable.keys().filter(|k| k.starts_with("/Perks/Perks/")).cloned().collect();
+            let charts: Vec<String> = doc.editable.keys().filter(|k| k.starts_with(if c.game == Game::Skyrim { "/Perks/" } else { "/Perks/Perks/" })).cloned().collect();
             if !charts.is_empty() {
                 let mut edited = doc.clone();
                 let mut raised = 0;
@@ -1723,11 +1808,11 @@ mod tests {
                 }
                 let again = parse(&edited.to_bytes().unwrap()).unwrap();
                 assert!(edited.agrees_with(&again), "{}", p.display());
-                for (n, k) in picked.iter().enumerate() {
-                    let item = k.replacen("/Add items/", "/Items/", 1);
-                    assert_eq!(again.view.pointer(&item), Some(&Value::from(n as i64 + 1)), "{item}");
-                    assert!(again.view.pointer(k).is_none());
-                }
+                // Added up, as two items of one name are told apart by a number that can change.
+                let total = |d: &TreeDoc| d.view["Items"].as_object().unwrap().values().flat_map(|s| s.as_object().unwrap().values()).filter_map(Value::as_i64).sum::<i64>();
+                assert_eq!(total(&again) - total(&doc), (1..=picked.len() as i64).sum::<i64>());
+                // Offered no longer.
+                assert_eq!(again.editable.keys().filter(|k| k.starts_with("/Add items/")).count(), adds.len() - picked.len());
                 println!("   add items: {} offered, {} added", adds.len(), picked.len());
             }
             if let Some(m) = doc.view.get("Skills").and_then(Value::as_object).cloned() {

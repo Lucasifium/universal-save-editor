@@ -747,6 +747,20 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# src/fmt/bethesda.rs, src/game_ui/dashboards.rs
+
+Gold, skills and the number of each carried item can be changed.
+= Altın, beceriler ve taşınan her eşyanın sayısı değiştirilebilir.
+
+Skills can be changed. Items and gold can't be read in this save.
+= Beceriler değiştirilebilir. Bu kayıtta eşyalar ve altın okunamıyor.
+
+Gold and the number of each carried item can be changed. Skills can't be changed here.
+= Altın ve taşınan her eşyanın adedi değiştirilebilir. Beceriler burada değiştirilemez.
+
+A perk can be raised to its top rank. This uses no perk points, and ranks can't be taken away. Skill and perk requirements aren't checked. Vampire Lord and werewolf perks aren't listed.
+= Bir avantaj en yüksek derecesine kadar yükseltilebilir. Bu, avantaj puanı harcamaz ve dereceler geri alınamaz. Beceri ve avantaj koşulları denetlenmez. Vampir Lordu ve kurt adam avantajları listelenmez.
+
 # src/game_ui/ffpr.rs, src/formats.rs
 
 The Sims 4 save: the file grows when you save. Close the game first.
@@ -39171,9 +39185,6 @@ Arrows and bolts
 Potions and food
 = İksirler ve yiyecek
 
-Gold and the number of each carried item can be changed. Skills and perks can't be changed here.
-= Altın ve taşınan her eşyanın adedi değiştirilebilir. Beceriler ve yetenekler burada değiştirilemez.
-
 How many of each item the character carries. Items without a name (weapons, armour, books, items from mods) are shown by the game's item number. Quest items are shown but can't be changed.
 = Karakterin her eşyadan kaç tane taşıdığı. Adı olmayan eşyalar (silahlar, zırhlar, kitaplar, mod eşyaları) oyunun eşya numarasıyla gösterilir. Görev eşyaları gösterilir ama değiştirilemez.
 
@@ -39569,12 +39580,6 @@ Enchanting
 
 Each skill's level, 15 to 100. The Skill Increases statistic moves with it; the character's level and perk points don't change.
 = Her becerinin seviyesi, 15 ile 100 arası. "Skill Increases" istatistiği de birlikte değişir; karakterin seviyesi ve yetenek puanları değişmez.
-
-Gold, skills and the number of each carried item can be changed. Perks can't be changed here.
-= Altın, beceriler ve taşınan her eşyanın sayısı değiştirilebilir. Avantajlar burada değiştirilemez.
-
-Skills can be changed. Items, gold and perks can't be read in this save.
-= Beceriler değiştirilebilir. Bu kayıtta eşyalar, altın ve avantajlar okunamıyor.
 
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves
