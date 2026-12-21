@@ -392,7 +392,15 @@ impl Party {
         }
     }
 
+    fn as_read(&self, c: usize, slot: usize) -> u16 {
+        u16_at(&self.data, CHARS + c * RECORD + GEAR + 2 * slot)
+    }
+
     fn fits(&self, view: &Value, c: usize, slot: usize, id: u16) -> bool {
+        // What the save held in a hand can be put back.
+        if slot < 2 && id == self.as_read(c, slot) && [NONE, self.as_read(c, 1 - slot)].contains(&self.shown_gear(view, c, 1 - slot)) {
+            return true;
+        }
         if id == NONE {
             return slot > 0;
         }
@@ -420,7 +428,7 @@ impl Party {
         let mut n = i64::from(worn(&self.data, id));
         for c in (0..PARTY.len()).filter(|&c| joined(&self.data, c)) {
             for slot in 0..5 {
-                n += i64::from(self.shown_gear(view, c, slot) == id) - i64::from(u16_at(&self.data, CHARS + c * RECORD + GEAR + 2 * slot) == id);
+                n += i64::from(self.shown_gear(view, c, slot) == id) - i64::from(self.as_read(c, slot) == id);
             }
         }
         n
@@ -508,6 +516,13 @@ impl Backend for Party {
         // Gear first: what is worn decides the least that can be owned.
         let gear = |l: &Leaf| matches!(l, Leaf::Gear(..));
         let (first, rest): (Vec<_>, Vec<_>) = changes.iter().map(|(i, v)| (self.leaves[*i], v)).partition(|(l, _)| gear(l));
+        // All of it comes off before any goes on, so a piece passed to another character isn't
+        // counted twice on the way.
+        for (l, _) in &first {
+            if let Leaf::Gear(c, slot) = *l {
+                wear(&mut d, c, slot, NONE)?;
+            }
+        }
         for (l, v) in first.into_iter().chain(rest) {
             self.put(&mut d, l, v)?;
         }
@@ -902,6 +917,28 @@ mod tests {
         assert_eq!((worn(&out, arrows), quantity(&out, arrows)), (1, 1));
         assert_eq!((worn(&out, 0x1001), quantity(&out, 0x1001)), (0, 0));
         assert_eq!(listed(&out, &LISTS[1]), [bow]);
+    }
+
+    #[test]
+    fn a_piece_passed_on_is_counted_once() {
+        let mut d = blank();
+        d[SUMMARY + 4] = 5;
+        let mut doc = parse(&seal(d)).unwrap();
+        let sword = gear_names().by_id[&0x1001].clone();
+        let bow = (0x1000..0x10C8).find(|&i| gear_kind(i) == "Bow").unwrap();
+        doc.set("/Characters/Vaan/Weapon", Value::from(name_of(bow))).unwrap();
+        doc.set("/Characters/Penelo/Weapon", Value::from(sword.clone())).unwrap();
+        doc.set("/Characters/Vaan/Weapon", Value::from(sword)).unwrap();
+        doc.set("/Characters/Penelo/Weapon", Value::from(EMPTY)).unwrap();
+        doc.set("/Characters/Penelo/Weapon", Value::from(name_of(bow))).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!((worn(&out, bow), quantity(&out, bow)), (1, 1));
+        doc.set("/Characters/Penelo/Weapon", Value::from(EMPTY)).unwrap();
+        doc.set("/Characters/Penelo/Accessory", Value::from("Bangle")).unwrap();
+        doc.set("/Characters/Vaan/Accessory", Value::from("Bangle")).unwrap();
+        doc.set("/Characters/Penelo/Accessory", Value::from(EMPTY)).unwrap();
+        let out = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!(*at(&out, "/Accessories/Bangle"), *at(&doc, "/Accessories/Bangle"));
     }
 
     #[test]
