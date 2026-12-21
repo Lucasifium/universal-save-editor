@@ -150,7 +150,7 @@ fn items_panel(ui: &mut Ui, cx: &mut GameCtx, items: &[Item]) {
     let groups: Vec<(&str, Vec<&Item>)> = groups.iter().map(|(n, f)| (*n, items.iter().filter(|i| f(i)).collect::<Vec<_>>())).filter(|(_, v)| !v.is_empty()).collect();
     let labels: Vec<String> = groups.iter().map(|(n, v)| format!("{} ({})", tr_any(n), v.len())).collect();
     let (_, shown) = &groups[tabs(ui, "le_items", &labels).min(groups.len() - 1)];
-    let low: Vec<(usize, usize)> = shown.iter().filter(|it| it.editable()).flat_map(|it| it.rolls().into_iter().map(move |k| (it.index, k))).filter(|(i, k)| cx.can_edit(&le::byte_ptr(*i, *k)) && cx.int(&le::byte_ptr(*i, *k)).is_some_and(|v| v < ROLL_MAX)).collect();
+    let low: Vec<(usize, usize)> = shown.iter().flat_map(|it| it.rolls().into_iter().map(move |k| (it.index, k))).filter(|(i, k)| cx.can_edit(&le::byte_ptr(*i, *k)) && cx.int(&le::byte_ptr(*i, *k)).is_some_and(|v| v < ROLL_MAX)).collect();
     if ui
         .add_enabled(!low.is_empty(), egui::Button::new(tr("Max all rolls")))
         .on_hover_text(tr("Sets every implicit, affix and unique roll of the items listed here to the top of its range (the tiers stay as they are)."))
@@ -172,9 +172,6 @@ fn items_panel(ui: &mut Ui, cx: &mut GameCtx, items: &[Item]) {
             egui::CollapsingHeader::new(head).id_salt(("le_item", it.index)).show(ui, |ui| item_body(ui, cx, it)); // i18n-ok: an item name from the game
         }
     });
-    if shown.iter().any(|it| !it.editable()) {
-        ui.weak(tr("Items saved by newer game versions are only shown: their layout hasn't been checked against a real save yet."));
-    }
     ui.weak(tr("A roll goes from 0 to 255 across the range its affix has at its tier: 255 is the top. Forging potential goes up to 63."));
 }
 
@@ -184,40 +181,33 @@ fn item_body(ui: &mut Ui, cx: &mut GameCtx, it: &Item) {
         ui.weak(tr("Nothing to change on this item."));
         return;
     }
-    let edit = it.editable();
-    if !edit {
-        ui.weak(tr("This item was saved by a newer game version whose item layout hasn't been checked against a real save, so it is only shown."));
-    }
     egui::Grid::new(("le_item_grid", it.index)).num_columns(2).striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
         if let Some(k) = it.fp {
             // From version 4 on the top two bits hold the forging potential's kind.
             let keep = if it.version >= 4 { 0xC0 } else { 0 };
             ui.label(tr("Forging potential"));
-            byte(ui, cx, &le::byte_ptr(it.index, k), le::FP_MAX, keep, edit, tr("Forging potential"));
+            byte(ui, cx, &le::byte_ptr(it.index, k), le::FP_MAX, keep, tr("Forging potential"));
             ui.end_row();
         }
         for (n, k) in it.implicits.iter().enumerate() {
             let name = trf("Implicit {0}", &[&(n + 1)]);
             ui.label(&name); // i18n-ok: translated above
-            byte(ui, cx, &le::byte_ptr(it.index, *k), ROLL_MAX, 0, edit, &name);
+            byte(ui, cx, &le::byte_ptr(it.index, *k), ROLL_MAX, 0, &name);
             ui.end_row();
         }
         for (n, k) in it.unique_rolls.iter().enumerate() {
             let name = trf("Unique roll {0}", &[&(n + 1)]);
             ui.label(&name); // i18n-ok: translated above
-            byte(ui, cx, &le::byte_ptr(it.index, *k), ROLL_MAX, 0, edit, &name);
+            byte(ui, cx, &le::byte_ptr(it.index, *k), ROLL_MAX, 0, &name);
             ui.end_row();
         }
         for a in &it.affixes {
             let name = format!("{} (T{})", le::affix_name(a.id).map_or_else(|| trf("Affix {0}", &[&a.id]), str::to_string), a.tier);
             ui.label(&name); // i18n-ok: an affix name from the game
-            byte(ui, cx, &le::byte_ptr(it.index, a.roll), ROLL_MAX, 0, edit, &name);
+            byte(ui, cx, &le::byte_ptr(it.index, a.roll), ROLL_MAX, 0, &name);
             ui.end_row();
         }
     });
-    if !edit {
-        return;
-    }
     let low: Vec<usize> = rolls.into_iter().filter(|k| cx.can_edit(&le::byte_ptr(it.index, *k)) && cx.int(&le::byte_ptr(it.index, *k)).is_some_and(|v| v < ROLL_MAX)).collect();
     if ui.add_enabled(!low.is_empty(), egui::Button::new(tr("Max rolls"))).clicked() {
         for k in low {
@@ -228,10 +218,10 @@ fn item_body(ui: &mut Ui, cx: &mut GameCtx, it: &Item) {
 
 /// An editor for one byte of an item, 0 to `max`, leaving the bits in `keep` as they are. A
 /// value already outside that range, or on an item that isn't `edit`able, is only shown.
-fn byte(ui: &mut Ui, cx: &mut GameCtx, p: &str, max: i64, keep: i64, edit: bool, name: &str) {
+fn byte(ui: &mut Ui, cx: &mut GameCtx, p: &str, max: i64, keep: i64, name: &str) {
     let Some(raw) = cx.int(p) else { return };
     let mut v = raw & !keep;
-    if !edit || !(0..=max).contains(&v) || !cx.can_edit(p) {
+    if !(0..=max).contains(&v) || !cx.can_edit(p) {
         ui.label(v.to_string()); // i18n-ok: a number
         return;
     }

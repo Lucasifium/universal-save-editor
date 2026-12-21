@@ -158,7 +158,8 @@ impl Tools {
                     ui.label(trf("For games that keep a save as several files: backs up every file in {0} as one backup ({1} files, {2}). Restoring puts the folder back exactly as it was.", &[&dir.display(), &c.files.len(), &size(c.bytes)]));
                     ui.weak(tr("These backups are kept in the editor's own backups folder, never in the save folder."));
                     ui.horizontal_wrapped(|ui| {
-                        ui.add(TextEdit::singleline(&mut self.folder_name).hint_text(tr("backup name, e.g. before the boss")).desired_width(fit(ui.ctx(), 260.0)));
+                        let typed = ui.add(TextEdit::singleline(&mut self.folder_name).hint_text(tr("backup name, e.g. before the boss")).desired_width(fit(ui.ctx(), 260.0)));
+                        crate::widgets::named(typed, egui::WidgetType::TextEdit, tr("backup name, e.g. before the boss"));
                         let ready = !self.folder_name.trim().is_empty() && !c.files.is_empty();
                         if ui.add_enabled(ready, egui::Button::new(tr("Back up the whole folder"))).on_disabled_hover_text(tr("Type a name for the backup first")).clicked() {
                             act = Some(Act::FolderBackup(self.folder_name.clone()));
@@ -177,10 +178,12 @@ impl Tools {
             for v in &list {
                 ui.horizontal_wrapped(|ui| {
                     let when = backups::describe(v.when);
-                    ui.label(match &v.name {
+                    let label = match &v.name {
                         Some(n) => format!("\u{201C}{n}\u{201D} \u{00B7} {when} ({})", size(v.size)),
                         None => format!("{when} ({})", size(v.size)),
-                    });
+                    };
+                    ui.label(&label);
+                    let of_row = |r: egui::Response, what: &str| crate::widgets::named(r, egui::WidgetType::Button, &format!("{what}: {label}"));
                     self.mark(ui, &v.path);
                     match self.folder_confirm.clone() {
                         Some((p, is_restore)) if p == v.path => {
@@ -198,10 +201,10 @@ impl Tools {
                             }
                         }
                         _ => {
-                            if crate::widgets::small_button(ui, tr("Restore this backup")).on_hover_text(tr("Puts the whole folder back as it was in this backup. The folder as it is now is backed up first, so you can undo it.")).clicked() {
+                            if of_row(crate::widgets::small_button(ui, tr("Restore this backup")).on_hover_text(tr("Puts the whole folder back as it was in this backup. The folder as it is now is backed up first, so you can undo it.")), tr("Restore this backup")).clicked() {
                                 self.folder_confirm = Some((v.path.clone(), true));
                             }
-                            if crate::widgets::small_button(ui, tr("Delete backup")).on_hover_text(tr("Permanently removes this backup")).clicked() {
+                            if of_row(crate::widgets::small_button(ui, tr("Delete backup")).on_hover_text(tr("Permanently removes this backup")), tr("Delete backup")).clicked() {
                                 self.folder_confirm = Some((v.path.clone(), false));
                             }
                         }

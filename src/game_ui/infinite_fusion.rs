@@ -290,8 +290,8 @@ fn mon_card(ui: &mut Ui, cx: &mut GameCtx, m: &str, id: &str) {
             ui.end_row();
             for (k, label, stat) in STATS {
                 ui.label(crate::i18n::tr_any(label));
-                cx.editor(ui, &f(&format!("@iv/{k}")), 44.0);
-                cx.editor(ui, &f(&format!("@ev/{k}")), 52.0);
+                cx.editor_named(ui, &f(&format!("@iv/{k}")), 44.0, &format!("{}, {}", crate::i18n::tr_any(label), tr("IV (0–31)")));
+                cx.editor_named(ui, &f(&format!("@ev/{k}")), 52.0, &format!("{}, {}", crate::i18n::tr_any(label), tr("EV (0–252)")));
                 let c = if cx.modified(&f(stat)) { crate::theme::fg(ui, crate::theme::MODIFIED) } else { ui.visuals().strong_text_color() };
                 ui.label(RichText::new(cx.int(&f(stat)).map_or_else(String::new, |v| v.to_string())).color(c));
                 ui.end_row();

@@ -39,10 +39,7 @@ fn unpack(d: &[u8]) -> Option<(Vec<Seg>, Vec<u8>)> {
         for i in 0..n {
             let (bc, bu) = (be(d, p + 16 + 8 * i)? as usize, be(d, p + 20 + 8 * i)? as usize);
             let data = d.get(at..at.checked_add(bc)?)?;
-            let out = std::panic::catch_unwind(|| lzokay_native::decompress_all(data, Some(bu))).ok()?.ok()?;
-            if out.len() != bu {
-                return None;
-            }
+            let out = super::lzo1x::decompress(data, bu)?;
             rec.extend(out);
             at += bc;
         }

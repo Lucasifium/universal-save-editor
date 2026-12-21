@@ -407,7 +407,8 @@ fn bg3(plain: &[u8], archive: &[u8], pkg: &lspk::Package) -> Option<TreeDoc> {
         b.info(&["Save", k], v);
     }
     if let Some(d) = info.get("Difficulty").and_then(Value::as_array) {
-        let d: Vec<&str> = d.iter().filter_map(Value::as_str).collect();
+        // Entries read "DifficultyMedium", "RulesetLarian": the standard ruleset goes without saying.
+        let d: Vec<&str> = d.iter().filter_map(Value::as_str).filter(|v| *v != "RulesetLarian").map(|v| v.trim_start_matches("Difficulty").trim_start_matches("Ruleset")).collect();
         b.info(&["Save", "Difficulty"], d.join(", "));
     }
     if let Some(p) = info.get("Platform").and_then(Value::as_str) {

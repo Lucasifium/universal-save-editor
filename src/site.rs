@@ -174,8 +174,28 @@ pub(crate) fn single_player_only(name: &str) -> bool {
 
 /// Games whose saves need the downloaded app.
 fn needs_app(g: &GameInfo) -> bool {
-    matches!(g.name, "Palworld" | "Hogwarts Legacy")
+    NEEDS_APP.contains(&g.name)
 }
+
+/// Saves the browser version can't open: databases, Flash shared objects, and saves packed with
+/// a compression library that only an installed game provides.
+const NEEDS_APP: &[&str] = &[
+    "Atomic Heart",
+    "Death Stranding (Director's Cut)",
+    "Deathloop",
+    "Drakensang: River of Time",
+    "Drakensang: The Dark Eye",
+    "F1 Manager 2022",
+    "Flash and AIR games (.sol saves)",
+    "Hogwarts Legacy",
+    "Mewgenics",
+    "Palworld",
+    "Project Zomboid",
+    "Subnautica 2",
+    "The Elder Scrolls IV: Oblivion Remastered",
+    "Vintage Story",
+    "Youtubers Life",
+];
 
 /// One short line for a game card: what the page says can be edited, without asides
 /// (parentheses) or notes on how the file is unpacked and checked.
@@ -987,7 +1007,7 @@ pub(super) const FAQ: &[(&str, &str)] = &[
     ("Do I have to upload my save?", "No. The download is a program that runs on your own computer, offline. <a href=\"{0}\">The browser version</a> runs inside the page, also on your computer, and never sends the save anywhere."),
     ("Will the game still load an edited save?", "The editor writes the save back in the game's own format and reads the new file back to check it before anything is replaced. The download also backs up the old file first, so if the game doesn't like a change, restore it from <em>Backups</em>. A game can still trip over a value it never expects, like an item you can't have yet, so change a little at a time."),
     ("Does it work on Steam Deck, Linux and Mac?", "Yes. There are downloads for Windows, Linux and macOS. On Linux and the Steam Deck, <em>Find my game's saves</em> also looks in the Proton and Wine folders where Steam Play keeps the saves of Windows games."),
-    ("What can't the browser version do?", "<a href=\"{0}\">The browser version</a> can't search your folders for saves or back them up, so open the save yourself and keep a copy. Saving downloads the edited file. In Chrome and Edge it can write to the same file instead. After the first visit it works without a connection. Palworld and Hogwarts Legacy saves, and other SQLite saves, need the download."),
+    ("What can't the browser version do?", "<a href=\"{0}\">The browser version</a> can't search your folders for saves or back them up, so open the save yourself and keep a copy. Saving downloads the edited file. In Chrome and Edge it can write to the same file instead. After the first visit it works without a connection. Database saves, Flash saves and some compressed saves (Palworld and Hogwarts Legacy among them) need the download."),
     ("Can I use edited saves online?", "Keep them to single-player. In online or multiplayer modes an edited save can break the game's rules or get your account flagged."),
     ("My game isn't listed. Can I still edit it?", "Often, yes. Saves in common formats open as a list of named values. For the rest, value search finds a number you know, like your gold, so you can change it. You can also <a href=\"{1}\">ask for the game</a>."),
     ("Why does Windows warn me about the download?", "The downloads aren't code-signed yet, so Windows doesn't recognise them. Click <em>More info</em>, then <em>Run anyway</em>. To check a download, compare it with <code>SHA256SUMS.txt</code> on the <a href=\"{2}\">releases page</a>, using <code>certutil -hashfile &lt;file&gt; SHA256</code> on Windows, <code>shasum -a 256 &lt;file&gt;</code> on macOS or <code>sha256sum &lt;file&gt;</code> on Linux."),
@@ -1548,20 +1568,22 @@ fn build_site() {
             r#"<section class="hero game"><div><h1>{h} save editor</h1>
 <p class="lead">{lead}</p>
 <div class="badges"><span class="badge free">Free</span><span class="badge">Offline</span><span class="badge">{lvl}</span>{confirmed}</div>
-<a class="btn" href="{DOWNLOAD}">Download for free</a><a class="btn alt" href="../{WEB_APP}">Use it in your browser</a></div></section>
+<a class="btn" href="{DOWNLOAD}">Download for free</a>{web_button}</div></section>
 <h2>What you can edit</h2>
 <div class="card what">{what}</div>
 {shot}<h2>Where {n} keeps its saves</h2>
 <div class="card"><p>Folder: <code>{folder}</code></p><p>Files: <code>{files}</code></p><p>{find}</p></div>
 <h2>How to edit your {n} save</h2>
 <ol>
-<li><a href=#download>Download the editor</a> and run it, or <a href="../{WEB_APP}">open it in your browser</a>.</li>
+<li><a href=#download>Download the editor</a> and run it{or_web}.</li>
 <li>Close the game, so it doesn't write over your changes.</li>
 <li>Choose <em>Find my game's saves</em>, pick <strong>{n}</strong> and open your save (or drag the save file onto the window).</li>
 <li>Change what you want, then <em>Save</em>. The editor checks the new file and backs up the old one first.</li>
 </ol>
 {guide}{faq}{in_game}{related}"#,
             lead = format!("{} {FREE_LINE}", game_lead(g).replace("{0}", &esc(g.name))),
+            web_button = if needs_app(g) { String::new() } else { format!(r#"<a class="btn alt" href="../{WEB_APP}">Use it in your browser</a>"#) },
+            or_web = if needs_app(g) { String::new() } else { format!(r#", or <a href="../{WEB_APP}">open it in your browser</a>"#) },
             find = if needs_app(g) {
                 "In the downloaded editor, <em>Find my game's saves</em> lists them for you.".to_string()
             } else {
@@ -2252,5 +2274,17 @@ mod single_player_list_tests {
             assert!(!single_player_only(online), "{online} has an online mode");
         }
         assert!(single_player_only("Deltarune"));
+    }
+}
+
+#[cfg(test)]
+mod needs_app_tests {
+    use super::*;
+
+    #[test]
+    fn every_name_is_a_listed_game() {
+        for n in NEEDS_APP {
+            assert!(crate::games::GAMES.iter().any(|g| g.name == *n), "{n} is not in the games list");
+        }
     }
 }
