@@ -40421,3 +40421,216 @@ Learn
 
 Learn ability
 = 능력 습득
+
+# src/game_ui/simple/classic_specs.rs
+
+Add weapons
+= 무기 추가
+Amulet sockets
+= 부적 소켓
+Barbara
+= 바버라
+Body armor (%)
+= 방탄복 (%)
+Bullets that hit
+= 명중한 총알
+Businesses
+= 사업체
+Carried items
+= 소지한 아이템
+Catalina's robberies
+= 카탈리나의 강도질
+Chi
+= 기
+Chi (maximum)
+= 기(최대)
+Clip
+= 탄창
+Cloth, leather and thread
+= 천, 가죽, 실
+Crane
+= 크레인
+Criminals killed
+= 처치한 범죄자
+Delivered
+= 배달 완료
+Denise
+= 데니스
+Dreamers' Mazes cleared
+= 클리어한 꿈의 미궁
+Fighting styles
+= 전투 유파
+Fires extinguished
+= 진압한 화재
+Focus (maximum)
+= 집중(최대)
+Franklin
+= 프랭클린
+Franklin's weapons
+= 프랭클린의 무기
+GTA3sfN.sav in Documents\\Rockstar Games\\GTA III Definitive Edition\\Profiles\\<id>. The save has no health, armor or weapons in it: the game hands those out again when it loads. Ticking a stunt jump also adds its point to the progress. Close the game first.
+= Documents\\Rockstar Games\\GTA III Definitive Edition\\Profiles\\<id>의 GTA3sfN.sav. 체력, 방어구, 무기는 세이브에 없으며 불러올 때 게임이 다시 지급합니다. 스턴트 점프를 체크하면 진행도에도 1점이 더해집니다. 먼저 게임을 종료하세요.
+GTASAsfN.sav in Documents\\Rockstar Games\\GTA San Andreas Definitive Edition\\Profiles\\<id>. The story table says which mission each contact offers next. Skipping missions leaves out everything they would have changed, such as new areas and contacts, so keep a backup. Close the game first.
+= Documents\\Rockstar Games\\GTA San Andreas Definitive Edition\\Profiles\\<id>의 GTASAsfN.sav. 스토리 표는 각 인물이 다음에 주는 임무를 보여 줍니다. 임무를 건너뛰면 새 지역이나 인물처럼 그 임무로 바뀌었을 내용이 빠지므로 백업을 남겨 두세요. 먼저 게임을 종료하세요.
+GTAVCsfN.sav in Documents\\Rockstar Games\\GTA Vice City Definitive Edition\\Profiles\\<id>. A weapon picked for a slot comes with ammo. Close the game first.
+= Documents\\Rockstar Games\\GTA Vice City Definitive Edition\\Profiles\\<id>의 GTAVCsfN.sav. 슬롯에 고른 무기에는 탄약이 함께 들어갑니다. 먼저 게임을 종료하세요.
+Game screen (story mode, PC): cash, health, armor, special ability, wanted level and skills of all three characters, their weapons with attachments, businesses, collectibles, the 100% checklist, statistics and the clock
+= 게임 화면(스토리 모드, PC): 세 주인공의 현금, 체력, 방탄복, 특수 능력, 수배 등급, 능력치, 무기와 부착물, 사업체, 수집품, 100% 체크리스트, 통계, 시각
+Game screen: guilders, kingsguilders and tokens, difficulty, each party member's experience, HP and MP, and all 554 remedies, sweets, meals, ingredients and materials by name, with a Max crafting materials button
+= 게임 화면: 길더, 왕국 자금, 토큰, 난이도, 파티원의 경험치와 HP, MP, 이름이 표시된 약, 과자, 요리, 식재료, 소재 554종. 제작 재료 최대 버튼 포함
+Game screen: money, health, armor and weapons by slot, body stats, skills, girlfriends, collectibles, territories and statistics, the next mission of 24 story contacts, the clock and weather
+= 게임 화면: 돈, 체력, 방어구, 슬롯별 무기, 신체 능력치, 스킬, 여자친구, 수집품, 영역, 통계, 스토리 인물 24명의 다음 임무, 시각과 날씨
+Game screen: money, health, armor and weapons by slot, hidden packages, mission rewards such as infinite sprint, the clock and weather, side jobs and statistics
+= 게임 화면: 돈, 체력, 방어구, 슬롯별 무기, 숨겨진 소포, 무한 질주 같은 임무 보상, 시각과 날씨, 부업, 통계
+Game screen: money, hidden packages, the twenty unique stunt jumps, mission rewards such as infinite sprint, the clock and weather, and statistics
+= 게임 화면: 돈, 숨겨진 소포, 고유 스턴트 점프 20곳, 무한 질주 같은 임무 보상, 시각과 날씨, 통계
+Game screen: silver, level, experience, attributes, conversation skills, alignment, health, chi and focus, appearance and follower levels; fighting styles, gems and carried items are shown by name
+= 게임 화면: 은화, 레벨, 경험치, 능력치, 대화 기술, 성향, 체력과 기, 집중, 외모, 동료 레벨. 전투 유파, 보석, 소지품은 이름으로 표시
+Gang tags sprayed
+= 덧칠한 갱 태그
+Gem
+= 보석
+Girlfriends
+= 여자친구
+Grand Theft Auto V save: decrypted, and its checksum written again and encrypted when you save.
+= Grand Theft Auto V 세이브: 복호화됨. 저장할 때 체크섬을 다시 쓰고 암호화합니다.
+Grip
+= 손잡이
+Guilders
+= 길더
+Headshots
+= 헤드샷
+Health, chi and focus
+= 체력, 기, 집중
+Helena
+= 헬레나
+Higgledy sweets
+= 훈냐 과자
+Highest Firefighter level
+= 소방관 최고 레벨
+Highest Paramedic level
+= 구급대원 최고 레벨
+Highest Vigilante level
+= 자경단 최고 레벨
+Highest damage in one hit
+= 한 방 최대 피해
+Hobbies and pastimes
+= 취미와 여가
+Ice cream sold
+= 판매한 아이스크림
+Import and export cars
+= 수출입 차량
+Intimidation
+= 위협
+Katie
+= 케이티
+Kingsguilders
+= 왕국 자금
+Lives saved
+= 구한 생명
+Maximum armor
+= 최대 방어구
+Meals
+= 요리
+Meals cooked
+= 만든 요리
+Michael
+= 마이클
+Michael's weapons
+= 마이클의 무기
+Millie
+= 밀리
+Next mission
+= 다음 임무
+Ore, wood and other materials
+= 광석, 목재, 기타 재료
+Passed
+= 완료
+Photos taken
+= 찍은 사진
+Pizzas delivered
+= 배달한 피자
+Playing as
+= 플레이 중인 캐릭터
+Property destroyed ($)
+= 파괴한 재산 ($)
+Property owned
+= 보유한 부동산
+Rampages passed
+= 완료한 난동
+Random events
+= 무작위 사건
+Remedies
+= 약
+Rifle
+= 소총
+SGTA5nnnn in Documents\\Rockstar Games\\GTA V\\Profiles\\<id> (story mode on PC; GTA Online is kept on Rockstar's servers and can't be edited). Close the game and turn off cloud saves in the Rockstar Games Launcher first, or the old save may come back. Collectible counts, the checklist and the completion figure are kept in step with each other. Ticking the checklist changes the record only: it doesn't play the activity for you.
+= Documents\\Rockstar Games\\GTA V\\Profiles\\<id>의 SGTA5nnnn(PC 스토리 모드. GTA 온라인은 Rockstar 서버에 저장되어 편집할 수 없습니다). 먼저 게임을 종료하고 Rockstar Games Launcher의 클라우드 저장을 끄세요. 그러지 않으면 이전 세이브로 돌아갈 수 있습니다. 수집품 수, 체크리스트, 완료율은 서로 맞게 유지됩니다. 체크리스트는 기록만 바꾸며 활동을 대신 해 주지는 않습니다.
+Safehouse visits
+= 은신처 방문 횟수
+Save title
+= 세이브 제목
+Saved on
+= 저장한 날짜
+Scope
+= 조준경
+Sets every ingredient and crafting material in this list to 999, the most the game holds, including the ones you haven't found yet. Remedies, sweets and meals are left alone.
+= 이 목록의 모든 식재료와 제작 재료를 아직 찾지 못한 것까지 포함해 게임 최대치인 999로 설정합니다. 약, 과자, 요리는 그대로 둡니다.
+Side jobs
+= 부업
+Side quests finished
+= 완료한 보조 퀘스트
+Skills used
+= 사용한 스킬
+Skirmishes won
+= 승리한 진군 전투
+Special ability (%)
+= 특수 능력 (%)
+Spell upgrades
+= 주문 강화
+Spent on clothes ($)
+= 옷에 쓴 돈 ($)
+Spent on weapons ($)
+= 무기에 쓴 돈 ($)
+Strangers and freaks
+= 이방인과 괴짜
+Suppressor
+= 소음기
+Taxi fares
+= 택시 운행
+Territories held
+= 보유한 영역
+This Ni no Kuni II save is cut short or damaged.
+= 이 니노쿠니 2 세이브는 잘렸거나 손상되었습니다.
+Time fought (seconds)
+= 전투 시간(초)
+Time used (seconds)
+= 사용 시간(초)
+Tint
+= 색상
+Total
+= 전체
+Total damage dealt
+= 총 가한 피해
+Trevor
+= 트레버
+Trevor's weapons
+= 트레버의 무기
+Unique jumps done
+= 성공한 고유 점프
+Unique stunt jumps
+= 고유 스턴트 점프
+Wanted level
+= 수배 등급
+Wanted stars attained
+= 받은 수배 별
+Wanted stars evaded
+= 따돌린 수배 별
+Weapon upgrades
+= 무기 강화
+Weapons made
+= 만든 무기
+data.bin in the USERDATA00 … USERDATA31 and AUTOSAVE folders of Steam\\userdata\\<account>\\589360\\remote. Every item is listed, held or not: give one you don't have a count to add it, or set a count to 0 to take the item out. Close the game and turn Steam Cloud off for it first, or the old save may come back.
+= Steam\\userdata\\<account>\\589360\\remote의 USERDATA00 … USERDATA31 및 AUTOSAVE 폴더에 있는 data.bin. 보유 여부와 관계없이 모든 아이템이 표시됩니다. 없는 아이템에 수량을 넣으면 추가되고, 0으로 하면 제거됩니다. 먼저 게임을 종료하고 이 게임의 Steam 클라우드를 끄세요. 그러지 않으면 이전 세이브로 돌아갈 수 있습니다.
+save.sac in the save\\<save name> folders where the game is installed. Alignment runs from 0 (Closed Fist) to 255 (Open Palm), with 128 in the middle. Raising the level here gives no attribute points by itself: set those under Unspent attribute points.
+= 게임 설치 위치의 save\\<save name> 폴더에 있는 save.sac. 성향은 0(닫힌 주먹)부터 255(열린 손바닥)까지이며 128이 중간입니다. 여기서 레벨을 올려도 능력치 포인트는 생기지 않으니 미사용 능력치 포인트에서 설정하세요.

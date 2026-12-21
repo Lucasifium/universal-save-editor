@@ -196,6 +196,8 @@ pub enum Layer {
     Rdr1,
     /// Red Dead Redemption 2 (PC): AES `RSAV` data with a checksum per frame.
     Rdr2,
+    /// Grand Theft Auto V story save (AES, checksum).
+    Gta5,
     /// Final Fantasy IX (Steam): every section of SavedData_ww.dat encrypted on its own.
     Ff9,
     /// Persona 5 Royal (PC): encrypted, zlib-packed game data; `head` is the file up to the data, decrypted.
@@ -509,6 +511,7 @@ impl Layer {
             Layer::OblivionRemastered(_) => "Oblivion Remastered save (compressed blocks)".into(),
             Layer::Pbz(_) => "Phantom Blade Zero save (encrypted slots)".into(),
             Layer::Rdr1 => "Red Dead Redemption save encryption (CRC-32)".into(),
+            Layer::Gta5 => "Grand Theft Auto V save encryption (checksum)".into(),
             Layer::Rdr2 => "Red Dead Redemption 2 save encryption (checksums)".into(),
             Layer::Ff9 => "Final Fantasy IX save encryption".into(),
             Layer::P5r { .. } => "Persona 5 Royal save (encrypted, zlib)".into(),
@@ -1334,6 +1337,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Pbz(l) => fmt::pbz::pack(l, &data)?,
         Layer::Rdr1 => fmt::rdr::pack_1(&data)?,
         Layer::Rdr2 => fmt::rdr::pack_2(&data)?,
+        Layer::Gta5 => fmt::gta5::pack(&data)?,
         Layer::PalworldOodle => {
             let packed = crate::oodle::compress(&data).ok_or("Couldn't pack the save again (no compression library found)")?;
             let mut out = (data.len() as u32).to_le_bytes().to_vec();
@@ -2316,6 +2320,12 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         if let Some(p) = fmt::rdr::unpack_1(data) {
             ctx.hint = Some(tx("Red Dead Redemption save: decrypted, and encrypted again with its CRC-32 when you save.").into());
             return Some((Layer::Rdr1, p));
+        }
+    }
+    if fmt::gta5::looks_packed(data) {
+        if let Some(p) = fmt::gta5::unpack(data) {
+            ctx.hint = Some(tx("Grand Theft Auto V save: decrypted, and its checksum written again and encrypted when you save.").into());
+            return Some((Layer::Gta5, p));
         }
     }
     if fmt::rdr::looks_2(data) {

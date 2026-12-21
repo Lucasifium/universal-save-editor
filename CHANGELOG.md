@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Grand Theft Auto V: new screen for story mode saves on PC, with cash, skills, weapons, businesses, collectibles and the 100% checklist.
+- Grand Theft Auto III, Vice City and San Andreas - The Definitive Edition: new screens for money, statistics and collectibles, plus weapons, side jobs, skills and story progress where the game saves them.
+- Ni no Kuni II: new screen for money, the party and every item by name, with a Max crafting materials button.
+- Jade Empire: new screen for silver, attributes, alignment, health, chi, focus and follower levels.
+
 ## 0.9.15
 
 > S.T.A.L.K.E.R., Fallout 1 and 2, XCOM 2 and Gran Turismo edits

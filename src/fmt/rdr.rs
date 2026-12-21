@@ -49,7 +49,7 @@ fn le32(d: &[u8], at: usize) -> Option<u32> {
     Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
 }
 
-fn be32(d: &[u8], at: usize) -> Option<u32> {
+pub(super) fn be32(d: &[u8], at: usize) -> Option<u32> {
     Some(u32::from_be_bytes(d.get(at..at + 4)?.try_into().ok()?))
 }
 
@@ -316,13 +316,13 @@ const KEY_2: [u8; 32] = [
     0x86, 0xFF, 0x41, 0xDF, 0x41, 0x0F,
 ];
 const HEAD_2: usize = 0x110;
-const CHKS_SEED: u32 = 0x3FAC_7125;
+pub(super) const CHKS_SEED: u32 = 0x3FAC_7125;
 
 pub fn looks_2(d: &[u8]) -> bool {
     d.len() > HEAD_2 + 64 && (d.len() - HEAD_2) % 16 == 0 && be32(d, 0) == Some(4)
 }
 
-fn ecb_2(body: &mut [u8], encrypt: bool) {
+pub(super) fn ecb_2(body: &mut [u8], encrypt: bool) {
     let c = aes::Aes256::new(GenericArray::from_slice(&KEY_2));
     for b in body.chunks_exact_mut(16) {
         let b = GenericArray::from_mut_slice(b);
@@ -386,17 +386,17 @@ pub fn pack_2(plain: &[u8]) -> Result<Vec<u8>, String> {
 }
 
 /// Case-sensitive hash of a parser (structure or member) name.
-fn ph(s: &str) -> u32 {
+pub(super) fn ph(s: &str) -> u32 {
     jenkins_oaat(s.as_bytes(), 0)
 }
 
 #[derive(Clone, Copy)]
-struct Member {
-    hash: u32,
-    kind: u8,
-    sub: u8,
-    off: u16,
-    reference: u32,
+pub(super) struct Member {
+    pub hash: u32,
+    pub kind: u8,
+    pub sub: u8,
+    pub off: u16,
+    pub reference: u32,
 }
 
 impl Member {
@@ -405,13 +405,13 @@ impl Member {
     }
 }
 
-struct Frame {
+pub(super) struct Frame {
     /// (structure, absolute start, length).
-    blocks: Vec<(u32, usize, usize)>,
-    structs: HashMap<u32, (usize, Vec<Member>)>,
+    pub blocks: Vec<(u32, usize, usize)>,
+    pub structs: HashMap<u32, (usize, Vec<Member>)>,
 }
 
-fn frame(p: &[u8], start: usize, end: usize) -> Option<Frame> {
+pub(super) fn frame(p: &[u8], start: usize, end: usize) -> Option<Frame> {
     let mut parts = HashMap::new();
     let mut at = start;
     for tag in [b"PSIN", b"PMAP", b"PSCH", b"PSIG"] {

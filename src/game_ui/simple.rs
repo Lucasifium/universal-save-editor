@@ -11,6 +11,7 @@ use eframe::egui::{self, Color32, Ui};
 use serde_json::Value;
 
 mod choices;
+mod classic_specs;
 pub mod cuphead_ids;
 pub mod gungeon_flags;
 pub mod families;
@@ -36,7 +37,7 @@ pub use specs::SPECS;
 pub fn all() -> &'static [&'static Spec] {
     static ALL: std::sync::OnceLock<Vec<&'static Spec>> = std::sync::OnceLock::new();
     ALL.get_or_init(|| {
-        let mut all: Vec<&'static Spec> = SPECS.iter().chain(specs_more::MORE.iter()).chain(specs_np3::NP3.iter()).collect();
+        let mut all: Vec<&'static Spec> = SPECS.iter().chain(specs_more::MORE.iter()).chain(specs_np3::NP3.iter()).chain(classic_specs::CLASSIC.iter()).collect();
         // The games described in data/games come last.
         all.extend(defs::load().into_iter().map(|s| &*Box::leak(Box::new(s))));
         all

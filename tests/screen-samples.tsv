@@ -549,3 +549,9 @@ Balatro profile	none	no public profile.jkr found; synthetic only
 Nioh 3	sample	public decrypted PC save from alfizari/Nioh-3-Save-Editor (PC/decr_SAVEDATA.BIN, data part after the 0x158 header)
 Kingdom Come: Deliverance	sample	public saves from savegameworld.com (kingdom_come_deliverance_save_pack, 11 saves of one playthrough) and savegame.pro
 Trimps	sample	public exported saves from an open-source repository (MIT)
+Grand Theft Auto V	sample	public PC story saves from savegameworld.com (5 downloads, most at 100%)
+Grand Theft Auto III - The Definitive Edition	sample	public test files of the GTA DE Save Editor (MIT)
+Grand Theft Auto: Vice City - The Definitive Edition	sample	public test files of the GTA DE Save Editor (MIT)
+Grand Theft Auto: San Andreas - The Definitive Edition	sample	public test files of the GTA DE Save Editor (MIT)
+Ni no Kuni II: Revenant Kingdom	sample	public PC saves from savegame.pro and savegameworld.com
+Jade Empire: Special Edition	sample	public PC saves from savegame.pro (87 saves of one playthrough)

@@ -40424,3 +40424,216 @@ Learn
 
 Learn ability
 = Apprendre une capacité
+
+# src/game_ui/simple/classic_specs.rs
+
+Add weapons
+= Ajouter des armes
+Amulet sockets
+= Emplacements de l'amulette
+Barbara
+= Barbara
+Body armor (%)
+= Gilet pare-balles (%)
+Bullets that hit
+= Balles ayant touché
+Businesses
+= Commerces
+Carried items
+= Objets transportés
+Catalina's robberies
+= Braquages de Catalina
+Chi
+= Chi
+Chi (maximum)
+= Chi (maximum)
+Clip
+= Chargeur
+Cloth, leather and thread
+= Tissu, cuir et fil
+Crane
+= Grue
+Criminals killed
+= Criminels tués
+Delivered
+= Livré
+Denise
+= Denise
+Dreamers' Mazes cleared
+= Labyrinthes des rêves terminés
+Fighting styles
+= Styles de combat
+Fires extinguished
+= Incendies éteints
+Focus (maximum)
+= Concentration (maximum)
+Franklin
+= Franklin
+Franklin's weapons
+= Armes de Franklin
+GTA3sfN.sav in Documents\\Rockstar Games\\GTA III Definitive Edition\\Profiles\\<id>. The save has no health, armor or weapons in it: the game hands those out again when it loads. Ticking a stunt jump also adds its point to the progress. Close the game first.
+= GTA3sfN.sav dans Documents\\Rockstar Games\\GTA III Definitive Edition\\Profiles\\<id>. La sauvegarde ne contient ni santé, ni armure, ni armes : le jeu les redonne au chargement. Cocher une cascade ajoute aussi son point à la progression. Fermez d'abord le jeu.
+GTASAsfN.sav in Documents\\Rockstar Games\\GTA San Andreas Definitive Edition\\Profiles\\<id>. The story table says which mission each contact offers next. Skipping missions leaves out everything they would have changed, such as new areas and contacts, so keep a backup. Close the game first.
+= GTASAsfN.sav dans Documents\\Rockstar Games\\GTA San Andreas Definitive Edition\\Profiles\\<id>. Le tableau de l'histoire indique la prochaine mission de chaque contact. Sauter des missions fait manquer tout ce qu'elles auraient changé, comme de nouvelles zones et de nouveaux contacts : gardez une copie. Fermez d'abord le jeu.
+GTAVCsfN.sav in Documents\\Rockstar Games\\GTA Vice City Definitive Edition\\Profiles\\<id>. A weapon picked for a slot comes with ammo. Close the game first.
+= GTAVCsfN.sav dans Documents\\Rockstar Games\\GTA Vice City Definitive Edition\\Profiles\\<id>. Une arme choisie pour un emplacement est fournie avec des munitions. Fermez d'abord le jeu.
+Game screen (story mode, PC): cash, health, armor, special ability, wanted level and skills of all three characters, their weapons with attachments, businesses, collectibles, the 100% checklist, statistics and the clock
+= Écran de jeu (mode histoire, PC) : argent, santé, gilet, capacité spéciale, indice de recherche et compétences des trois personnages, leurs armes et accessoires, commerces, objets à collectionner, liste des 100 %, statistiques et horloge
+Game screen: guilders, kingsguilders and tokens, difficulty, each party member's experience, HP and MP, and all 554 remedies, sweets, meals, ingredients and materials by name, with a Max crafting materials button
+= Écran de jeu : guildes, guildes royales et jetons, difficulté, expérience, PV et PM de chaque membre du groupe, et les 554 remèdes, sucreries, plats, ingrédients et matériaux par leur nom, avec un bouton pour mettre les matériaux d'artisanat au maximum
+Game screen: money, health, armor and weapons by slot, body stats, skills, girlfriends, collectibles, territories and statistics, the next mission of 24 story contacts, the clock and weather
+= Écran de jeu : argent, santé, armure et armes par emplacement, statistiques corporelles, compétences, petites amies, objets à collectionner, territoires et statistiques, prochaine mission de 24 contacts de l'histoire, horloge et météo
+Game screen: money, health, armor and weapons by slot, hidden packages, mission rewards such as infinite sprint, the clock and weather, side jobs and statistics
+= Écran de jeu : argent, santé, armure et armes par emplacement, colis cachés, récompenses de mission comme le sprint illimité, horloge et météo, petits boulots et statistiques
+Game screen: money, hidden packages, the twenty unique stunt jumps, mission rewards such as infinite sprint, the clock and weather, and statistics
+= Écran de jeu : argent, colis cachés, les vingt cascades uniques, récompenses de mission comme le sprint illimité, horloge et météo, et statistiques
+Game screen: silver, level, experience, attributes, conversation skills, alignment, health, chi and focus, appearance and follower levels; fighting styles, gems and carried items are shown by name
+= Écran de jeu : argent, niveau, expérience, attributs, compétences de dialogue, alignement, santé, chi et concentration, apparence et niveau des compagnons ; styles de combat, gemmes et objets transportés sont affichés par leur nom
+Gang tags sprayed
+= Tags de gang recouverts
+Gem
+= Gemme
+Girlfriends
+= Petites amies
+Grand Theft Auto V save: decrypted, and its checksum written again and encrypted when you save.
+= Sauvegarde de Grand Theft Auto V : déchiffrée ; la somme de contrôle est réécrite et le tout rechiffré à l'enregistrement.
+Grip
+= Poignée
+Guilders
+= Guildes
+Headshots
+= Tirs à la tête
+Health, chi and focus
+= Santé, chi et concentration
+Helena
+= Helena
+Higgledy sweets
+= Friandises pour Mousses
+Highest Firefighter level
+= Meilleur niveau de pompier
+Highest Paramedic level
+= Meilleur niveau d'ambulancier
+Highest Vigilante level
+= Meilleur niveau de justicier
+Highest damage in one hit
+= Dégâts max. en un coup
+Hobbies and pastimes
+= Loisirs et passe-temps
+Ice cream sold
+= Glaces vendues
+Import and export cars
+= Voitures d'import-export
+Intimidation
+= Intimidation
+Katie
+= Katie
+Kingsguilders
+= Guildes royales
+Lives saved
+= Vies sauvées
+Maximum armor
+= Armure maximale
+Meals
+= Plats
+Meals cooked
+= Plats cuisinés
+Michael
+= Michael
+Michael's weapons
+= Armes de Michael
+Millie
+= Millie
+Next mission
+= Mission suivante
+Ore, wood and other materials
+= Minerai, bois et autres matériaux
+Passed
+= Réussies
+Photos taken
+= Photos prises
+Pizzas delivered
+= Pizzas livrées
+Playing as
+= Personnage joué
+Property destroyed ($)
+= Dégâts matériels ($)
+Property owned
+= Propriétés possédées
+Rampages passed
+= Carnages réussis
+Random events
+= Événements aléatoires
+Remedies
+= Remèdes
+Rifle
+= Fusil
+SGTA5nnnn in Documents\\Rockstar Games\\GTA V\\Profiles\\<id> (story mode on PC; GTA Online is kept on Rockstar's servers and can't be edited). Close the game and turn off cloud saves in the Rockstar Games Launcher first, or the old save may come back. Collectible counts, the checklist and the completion figure are kept in step with each other. Ticking the checklist changes the record only: it doesn't play the activity for you.
+= SGTA5nnnn dans Documents\\Rockstar Games\\GTA V\\Profiles\\<id> (mode histoire sur PC ; GTA Online est conservé sur les serveurs de Rockstar et ne peut pas être modifié). Fermez le jeu et désactivez d'abord les sauvegardes cloud dans le Rockstar Games Launcher, sinon l'ancienne sauvegarde peut revenir. Le nombre d'objets, la liste et le pourcentage de progression restent cohérents. Cocher la liste ne change que le suivi : l'activité n'est pas jouée à votre place.
+Safehouse visits
+= Visites en planque
+Save title
+= Titre de la sauvegarde
+Saved on
+= Enregistrée le
+Scope
+= Lunette
+Sets every ingredient and crafting material in this list to 999, the most the game holds, including the ones you haven't found yet. Remedies, sweets and meals are left alone.
+= Met chaque ingrédient et matériau d'artisanat de cette liste à 999, le maximum du jeu, y compris ceux que vous n'avez pas encore trouvés. Les remèdes, sucreries et plats ne changent pas.
+Side jobs
+= Petits boulots
+Side quests finished
+= Quêtes annexes terminées
+Skills used
+= Compétences utilisées
+Skirmishes won
+= Escarmouches gagnées
+Special ability (%)
+= Capacité spéciale (%)
+Spell upgrades
+= Améliorations de sorts
+Spent on clothes ($)
+= Dépensé en vêtements ($)
+Spent on weapons ($)
+= Dépensé en armes ($)
+Strangers and freaks
+= Inconnus et détraqués
+Suppressor
+= Silencieux
+Taxi fares
+= Courses de taxi
+Territories held
+= Territoires contrôlés
+This Ni no Kuni II save is cut short or damaged.
+= Cette sauvegarde de Ni no Kuni II est incomplète ou endommagée.
+Time fought (seconds)
+= Temps de combat (secondes)
+Time used (seconds)
+= Temps d'utilisation (secondes)
+Tint
+= Teinte
+Total
+= Total
+Total damage dealt
+= Dégâts totaux infligés
+Trevor
+= Trevor
+Trevor's weapons
+= Armes de Trevor
+Unique jumps done
+= Sauts uniques réussis
+Unique stunt jumps
+= Cascades uniques
+Wanted level
+= Indice de recherche
+Wanted stars attained
+= Étoiles de recherche obtenues
+Wanted stars evaded
+= Étoiles de recherche semées
+Weapon upgrades
+= Améliorations d'armes
+Weapons made
+= Armes fabriquées
+data.bin in the USERDATA00 … USERDATA31 and AUTOSAVE folders of Steam\\userdata\\<account>\\589360\\remote. Every item is listed, held or not: give one you don't have a count to add it, or set a count to 0 to take the item out. Close the game and turn Steam Cloud off for it first, or the old save may come back.
+= data.bin dans les dossiers USERDATA00 … USERDATA31 et AUTOSAVE de Steam\\userdata\\<account>\\589360\\remote. Tous les objets sont listés, possédés ou non : donnez une quantité à un objet manquant pour l'ajouter, ou mettez 0 pour le retirer. Fermez le jeu et désactivez d'abord Steam Cloud pour celui-ci, sinon l'ancienne sauvegarde peut revenir.
+save.sac in the save\\<save name> folders where the game is installed. Alignment runs from 0 (Closed Fist) to 255 (Open Palm), with 128 in the middle. Raising the level here gives no attribute points by itself: set those under Unspent attribute points.
+= save.sac dans les dossiers save\\<save name> du dossier d'installation du jeu. L'alignement va de 0 (Poing fermé) à 255 (Paume ouverte), avec 128 au milieu. Augmenter le niveau ici ne donne pas de points d'attribut : réglez-les dans les points d'attribut non dépensés.
