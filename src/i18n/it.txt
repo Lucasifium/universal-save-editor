@@ -8037,9 +8037,6 @@ Money earned in total
 Money invested with the banker
 = Denaro investito presso il banchiere
 
-Money is counted in silver (100 = 1 gold, with copper as the decimals); technology points (red, green and blue) are in the Tree under _res_v
-= Il denaro è conteggiato in argento (100 = 1 oro, con il rame come decimali); i punti tecnologia (rossi, verdi e blu) si trovano nell'albero sotto _res_v
-
 Money shown on screen
 = Denaro mostrato sullo schermo
 
@@ -40431,3 +40428,21 @@ Phone numbers
 
 Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
 = Schermata di gioco: statistiche, equipaggiamento e magie del gruppo, oggetti del Mondo Oscuro, oggetti chiave, armi, armature e deposito per nome, dollari oscuri e il Mondo della Luce, nei capitoli da 1 a 5. Ogni riga del file si può modificare.
+
+Money is counted in silver (100 = 1 gold, with copper as the decimals). Items are listed by the game's own ids.
+= Il denaro è contato in argento (100 = 1 oro, con il rame come decimali). Gli oggetti sono elencati con gli ID del gioco.
+
+Red points
+= Punti rossi
+
+Green points
+= Punti verdi
+
+Blue points
+= Punti blu
+
+Tools and gear
+= Attrezzi ed equipaggiamento
+
+Keeper
+= Custode

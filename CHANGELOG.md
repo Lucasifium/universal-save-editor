@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Graveyard Keeper: edit technology points, energy and the counts of the items you carry.
 - Deltarune: items, gear, storage and spells are listed by name, including in Chapter 2 and later.
 
 ## 0.9.15
