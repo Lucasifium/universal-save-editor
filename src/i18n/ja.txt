@@ -29682,6 +29682,9 @@ the first bytes ({0})
 the original save
 = 元のセーブデータ
 
+the file is marked read-only. Turn that off in the file's properties, then try again
+= ファイルが読み取り専用になっています。ファイルのプロパティで解除してから、もう一度お試しください
+
 the written file read back differently from what was written
 = 書き込んだファイルを読み戻すと内容が異なっていました
 
@@ -41375,3 +41378,18 @@ House upgrades
 
 Deepest mine level
 = 鉱山の最深階
+
+Changing a Pokémon's level, IVs, AVs, nature or friendship also sets its stats and CP. Your partner Pokémon can't be changed into another one. This works on saves you extract from your console (JKSV, Checkpoint) or from a Switch emulator.
+= ポケモンのレベル、個体値、AV、せいかく、なかよし度を変えると、能力値とCPも合わせて変わります。相棒のポケモンは別のポケモンに変えられません。本体から取り出したセーブ（JKSV、Checkpoint）やSwitchエミュレーターのセーブで使えます。
+
+Rival's name
+= ライバルの名前
+
+TMs
+= わざマシン
+
+Genderless
+= せいべつふめい
+
+Alolan
+= アローラ

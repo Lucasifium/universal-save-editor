@@ -10,6 +10,7 @@
 - Monster Hunter Wilds: add items and decorations, and edit the item pouch.
 - Monster Hunter: World (saves from before Iceborne): edit the item and ammo pouches.
 - Pokémon Infinite Fusion: change a Pokémon's species or fusion, moves, Ability, held item, Poké Ball and nickname, and add or remove bag items.
+- Pokémon: Let's Go, Pikachu! and Let's Go, Eevee! saves open: change species, Alolan forms, levels, IVs, AVs, moves and the bag. Stats and CP follow.
 - Pokémon fan games made with Pokémon Essentials have a screen of their own: money, badges, party, PC boxes and bag.
 - Browser version: Minecraft Bedrock worlds now open. Before, they stopped the page.
 - Browser version: the XCOM 2 profile file no longer stops the page.
@@ -38,6 +39,11 @@
 - Morrowind: items and spells are listed by name and new ones can be added. Faction rank and reputation can be edited.
 - Oblivion: add base-game items and learn spells. Names in saves from a Russian Windows show in the right letters.
 - Big saves open in about half the time and use far less memory, so more late-game X4: Foundations saves open in full. The browser version says when a file is too big for it.
+- JSON saves keep the layout the game gave them. Only the values you change are rewritten.
+- A save marked read-only is left as it is, with a message saying how to turn that off.
+- If the game writes the save while the editor is still preparing its own copy, the game's file is kept.
+- Backups work for saves with very long file names.
+- Several kinds of damaged file that could close the program are now refused with an error.
 - Screen readers now read the name of more fields, and Preferences and the Save manager start with the keyboard on their first control.
 - More names are translated, RimWorld needs show as percentages, and Tears of the Kingdom lists more materials by name.
 

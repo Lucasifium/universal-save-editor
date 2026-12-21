@@ -615,13 +615,13 @@ mod tests {
         for path in &paths {
             let raw = std::fs::read(path).unwrap();
             let d = decode_with(&raw, &Options::for_path(path));
-            let Content::Json { value, pretty } = &d.content else { panic!("{path:?}: not JSON") };
+            let Content::Json { value, layout } = &d.content else { panic!("{path:?}: not JSON") };
             assert_eq!(super::super::detect("JSON", value), Some(super::super::Game::Silksong), "{path:?}");
             assert_eq!(encode(&d.layers, &d.content).unwrap(), raw, "{path:?}: round trip");
             let mut v = value.clone();
             let geo = v["playerData"]["geo"].as_i64().unwrap();
             v["playerData"]["geo"] = json!(geo + 1);
-            let out = encode(&d.layers, &Content::Json { value: v.clone(), pretty: *pretty }).unwrap();
+            let out = encode(&d.layers, &Content::Json { value: v.clone(), layout: layout.clone() }).unwrap();
             let Content::Json { value: b, .. } = decode_with(&out, &Options::default()).content else { panic!("{path:?}: edited save isn't JSON") };
             assert_eq!(b, v, "{path:?}: only rosaries changed");
         }

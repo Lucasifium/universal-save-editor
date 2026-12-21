@@ -219,7 +219,7 @@ fn container(d: &[u8]) -> Result<Container, String> {
     };
     let mut r = R { d, i: magic };
     let header_size = r.u32()? as usize;
-    let header_end = r.i + header_size;
+    let header_end = r.i.checked_add(header_size).ok_or("truncated save")?;
     let version = r.u32()?;
     let save_number = r.u32()?;
     let mut h = Map::new();
@@ -259,10 +259,11 @@ fn container(d: &[u8]) -> Result<Container, String> {
         return Err("unexpected save header layout".into());
     }
     let bpp = if game == Game::Skyrim && version < 12 { 3 } else { 4 };
-    let prefix = header_end + width * height * bpp;
-    if prefix > d.len() {
-        return Err("truncated save".into());
-    }
+    let prefix = width
+        .checked_mul(height)
+        .and_then(|n| n.checked_mul(bpp)?.checked_add(header_end))
+        .filter(|&p| p <= d.len())
+        .ok_or("truncated save")?;
     Ok(Container { game, prefix, compression, header: h, level_at, xp_at, texts })
 }
 
@@ -279,7 +280,7 @@ fn decompress(d: &[u8], c: &Container) -> Result<Vec<u8>, String> {
                 return Err("unexpected data after the compressed save".into());
             }
             let out = match c.compression {
-                Compression::Lz4 => lz4_flex::block::decompress(body, len).map_err(|e| e.to_string())?,
+                Compression::Lz4 => super::lz4_block(body, len).ok_or("the compressed save doesn't unpack")?,
                 _ => {
                     let mut out = Vec::new();
                     flate2::read::ZlibDecoder::new(body).read_to_end(&mut out).map_err(|e| e.to_string())?;

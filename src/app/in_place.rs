@@ -72,7 +72,7 @@ impl App {
         if !formats::companion_files(path, &bytes).is_empty() {
             // Files the game checks against this save can only be handed over beside it, as
             // downloads, so the save goes the same way.
-            let r = write_save(path, &doc.layers, &doc.content, &doc.opts);
+            let r = write_save(path, &doc.layers, &doc.content, &doc.opts, None);
             if self.finish_save(path, r, false) {
                 self.after_save(then);
             }

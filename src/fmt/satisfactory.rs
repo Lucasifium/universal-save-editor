@@ -155,7 +155,7 @@ impl<'a> Rd<'a> {
             return Some(String::new());
         }
         if n < 0 {
-            let b = self.take(n.unsigned_abs() as usize * 2)?;
+            let b = self.take((n.unsigned_abs() as usize).saturating_mul(2))?;
             let units: Vec<u16> = b.chunks_exact(2).map(|c| u16::from_le_bytes([c[0], c[1]])).collect();
             return Some(String::from_utf16_lossy(&units[..units.len() - 1]));
         }
@@ -165,7 +165,7 @@ impl<'a> Rd<'a> {
     /// Skips a string without building it.
     fn skip_str(&mut self) -> Option<()> {
         let n = self.i32()?;
-        let len = if n < 0 { n.unsigned_abs() as usize * 2 } else { n as usize };
+        let len = if n < 0 { (n.unsigned_abs() as usize).saturating_mul(2) } else { n as usize };
         self.skip(len)
     }
     /// A blob length: 32 bits, then (from Unreal 5 on) 32 more that are zero.

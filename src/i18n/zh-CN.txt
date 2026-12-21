@@ -29655,6 +29655,9 @@ the first bytes ({0})
 the original save
 = 原始存档
 
+the file is marked read-only. Turn that off in the file's properties, then try again
+= 该文件被设为只读。请在文件属性中取消只读，然后重试
+
 the written file read back differently from what was written
 = 写入的文件读回后与写入内容不一致
 
@@ -41343,3 +41346,18 @@ House upgrades
 
 Deepest mine level
 = 矿井最深层数
+
+Changing a Pokémon's level, IVs, AVs, nature or friendship also sets its stats and CP. Your partner Pokémon can't be changed into another one. This works on saves you extract from your console (JKSV, Checkpoint) or from a Switch emulator.
+= 更改宝可梦的等级、个体值、AV、性格或亲密度时，能力值和CP也会随之更新。搭档宝可梦不能换成其他宝可梦。适用于从主机（JKSV、Checkpoint）或Switch模拟器中提取的存档。
+
+Rival's name
+= 劲敌的名字
+
+TMs
+= 招式学习器
+
+Genderless
+= 无性别
+
+Alolan
+= 阿罗拉

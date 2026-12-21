@@ -120,7 +120,7 @@ fn layout(d: &[u8]) -> Result<Layout, String> {
     }
     c.skip(8 + 32)?;
     let globals = c.u16()? as usize;
-    c.skip(globals * 8)?;
+    c.skip(globals.saturating_mul(8))?;
     for _ in 0..4 {
         let n = c.u16()? as usize;
         c.skip(n)?;

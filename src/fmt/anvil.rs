@@ -239,9 +239,7 @@ fn unpack(ctype: u8, comp: &[u8], us: usize) -> Option<Vec<u8>> {
     if comp.len() == us {
         return Some(comp.to_vec());
     }
-    // LZO packs at most a few hundred bytes into one: a larger plain size in the header is
-    // damage, and making room for it could ask for gigabytes.
-    if us > comp.len().saturating_mul(1024).saturating_add(1 << 20) {
+    if us > super::plain_limit(comp.len()) {
         return None;
     }
     match ctype {

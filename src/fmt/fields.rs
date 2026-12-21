@@ -378,6 +378,8 @@ impl Backend for FieldsBackend {
     fn normalize(&self, leaf: usize, v: Value) -> Value {
         match self.leaves[leaf].kind {
             Kind::F32 => crate::tree::round_f32(v),
+            // Above 16,777,216 a 32-bit float can't hold every whole number.
+            Kind::F32Int => v.as_i64().map_or(v, |n| Value::from(n as f32 as i64)),
             // Money is shown as a decimal number, so `500` and `500.0` are the same amount.
             Kind::CentsF32 | Kind::CentsI32 | Kind::TenthsI32 | Kind::PercentF32 | Kind::PercentU8 => v.as_f64().map_or(v, crate::tree::num),
             _ => v,
