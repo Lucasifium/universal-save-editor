@@ -259,6 +259,7 @@ My Hero One's Justice 2	sample	public save from savegameworld.com (pc-my-hero-on
 My Summer Car	sample	public saves from savegameworld.com (pc-my-summer-car-savegame variants)
 Mystic Quest (SNES)	sample	public fixture from the game-tools-collection repository
 Mystical Ninja Starring Goemon	sample	public fixture from the game-tools-collection repository
+Naninovel	sample	public test fixtures of the SavePrism project
 Necromunda: Hired Gun	sample	public saves from savegame.pro (pc-necromunda-hired-gun-savegame)
 Need for Speed: Most Wanted (2005)	sample	public fixture from the Savegames repository
 Need for Speed: Underground 2	sample	public career profile from savegame.pro
@@ -382,6 +383,7 @@ Stranded Deep	sample	public save from a save-sharing site
 Streets of Rogue	sample	public fixture from the Rogue_Save_Editor_UnlockTool repository
 Subnautica	sample	public 100% save from a save-sharing site (only gameinfo.json is edited)
 Subnautica 2	none	no public save found
+SugarCube	sample	public test fixtures of the SavePrism project
 SULFUR	sample	public save from a save-sharing site
 Super Kirby Clash	sample	public sample save from the savegame-editors repository (MIT)
 Super Mario 64	sample	public fixture from the game-tools-collection repository
@@ -445,6 +447,7 @@ Trails in the Sky 1st Chapter	none	no public save found
 Travellers Rest	sample	public saves from a save-sharing site
 TruckSim	sample	public Euro Truck Simulator 2 and American Truck Simulator profiles (text saves) from an open-source repository
 Tyranny	sample	public save from a save-sharing site
+Tyrano	sample	public test fixtures of the SavePrism project
 ULTRAKILL	sample	public test saves from an open-source editor repository
 Undertale	sample	public save files from three open-source repositories
 Undertale Yellow	sample	public practice/speedrun save pack
@@ -481,6 +484,7 @@ X-COM: UFO Defense and Terror from the Deep (original saves)	sample	public origi
 X4	sample	public late-game saves (147 and 166 MB XML) from savegame.pro; opened with the credits-only reader
 Xcom	sample	public saves from a save-sharing site (XCOM: Enemy Unknown)
 Xcom2	sample	public saves from a save-sharing site (XCOM 2 and XCOM: Chimera Squad)
+Xenoblade Chronicles 2	sample	public 100% save from a save game site
 Xenoblade Chronicles 3	sample	public test save (chapter 5, save version 10) from an open-source editor repository
 Yakuza 3 Remastered	sample	public fixture from the Game-Saves repository
 Yakuza 4 Remastered	sample	public fixture from the Game-Saves repository
@@ -575,3 +579,4 @@ Grand Theft Auto: Vice City - The Definitive Edition	sample	public test files of
 Grand Theft Auto: San Andreas - The Definitive Edition	sample	public test files of the GTA DE Save Editor (MIT)
 Ni no Kuni II: Revenant Kingdom	sample	public PC saves from savegame.pro and savegameworld.com
 Jade Empire: Special Edition	sample	public PC saves from savegame.pro (87 saves of one playthrough)
+Dragon Quest XI S	sample	public PC saves from two save-sharing sites

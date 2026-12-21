@@ -3163,7 +3163,6 @@ Progress to next level
 A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction ranks, carried items and spells. Items and spells can be added.
 = Una partida .ess de Morrowind: nivel, oro, los ocho atributos, las 27 habilidades, salud, fatiga y magia, rangos en las facciones, objetos que llevas y hechizos. Se pueden añadir objetos y hechizos.
 
-
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = Un .pcsave de AppData\LocalLow\niceplay games\Potion Craft\SavesSteam (se muestra en dos partes: el nombre y el día de la partida, y luego el estado del juego). Cierra el juego antes de editar.
 
@@ -4316,9 +4315,6 @@ save-<name>-<number>.json. Meat is the money; muscle, mysticality, moxie and eve
 Play time, Adol's and Laxia's equipment and every item you hold, by item id (up to 999 each). Both checksums are updated when you save.
 = Tiempo de juego, el equipo de Adol y Laxia y todos los objetos que tienes, por id de objeto (hasta 999 cada uno). Ambas sumas de comprobación se actualizan al guardar.
 
-Each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to the item's own maximum). The CRC is updated when you save.
-= Nivel, PS, PM, estadísticas y experiencia de cada miembro del grupo, y la cantidad de cada objeto en cada bolsa (hasta el máximo del objeto). El CRC se actualiza al guardar.
-
 Gold, gems, facility and weapon materials, each officer's attack, defence and health, and the weapon-compatibility stars. The checksums are updated when you save.
 = Oro, gemas, materiales de instalaciones y de armas, el ataque, defensa y salud de cada oficial y las estrellas de compatibilidad de armas. Las sumas de comprobación se actualizan al guardar.
 
@@ -4588,7 +4584,6 @@ A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\
 # src/game_ui/simple/specs.rs (console screens)
 An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added.
 = Una partida .ess de Oblivion: nivel, oro, los ocho atributos, las 21 habilidades, salud base, objetos que llevas y hechizos. Se pueden añadir objetos y hechizos.
-
 
 100 coins
 = 100 monedas
@@ -28545,9 +28540,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 Game screen: each party member's experience, vitality, gold and item stack sizes, on the same screen as Original Sin 2; the save package is unpacked and packed again. Checked on a public save
 = Pantalla del juego: la experiencia, vitalidad, oro y tamaños de pila de objetos de cada miembro del grupo, en la misma pantalla que Original Sin 2; el paquete de la partida se desempaqueta y se vuelve a empaquetar. Comprobado con una partida pública
 
-Game screen: each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to each item's maximum). The encrypted save is opened and its CRC kept right. Checked on a public save
-= Pantalla del juego: el nivel, HP, MP, estadísticas y experiencia de cada miembro del grupo, y las cantidades de objetos de cada bolsa (hasta el máximo de cada objeto). La partida cifrada se abre y se mantiene correcto su CRC. Comprobado con una partida pública
-
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save.
 = Pantalla del juego: la experiencia, vitalidad, atributos, habilidades, talentos, habilidades aprendidas, puntos sin gastar y oro de cada personaje jugador y el tamaño de pila de cada objeto que lleva, y añadir objetos a la bolsa de un personaje (cualquier tipo que se encuentre en un inventario de la partida); se vuelve a empaquetar con la suma de verificación del paquete al guardar.
 
@@ -30302,7 +30294,6 @@ YoRHa
 # src/fmt/*.rs file notes, Bonus stat, Broken
 Level, gold, attributes, skills, base health, carried items and spells of an Oblivion .ess save. Items and spells can be added.
 = Nivel, oro, atributos, habilidades, salud base, objetos que llevas y hechizos de una partida .ess de Oblivion. Se pueden añadir objetos y hechizos.
-
 
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = Un archivo de personaje. En una carpeta de partidas el juego carga al jugador desde el .sav: abre ese (player.bic se actualiza con él).
@@ -37506,7 +37497,6 @@ Tick a spell to learn it, as if the character had read its spell tome. Known spe
 The character's own values, before gear and perks. Health, magicka and stamina start at 100, and one of them grows by 10 at each level. The game adds 5 to the carry weight for every level put into stamina.
 = Los valores propios del personaje, sin equipo ni ventajas. La salud, la magicka y la resistencia empiezan en 100, y una de ellas sube 10 en cada nivel. El juego suma 5 al peso máximo por cada nivel dedicado a la resistencia.
 
-
 Text encoding
 = Codificación del texto
 
@@ -39703,7 +39693,6 @@ Carry weight
 Dragon souls
 = Almas de dragón
 
-
 Arrows and bolts
 = Flechas y virotes
 
@@ -40541,6 +40530,84 @@ Magic and abilities
 
 Learn all magic
 = Aprender toda la magia
+
+A PC save (data000.sav and the other slots).
+= Una partida de PC (data000.sav y las demás ranuras).
+
+Deftness
+= Destreza
+
+Magical might
+= Poder mágico
+
+Magical mending
+= Poder curativo
+
+Mini medals
+= Minimedallas
+
+Perfectionist pearls
+= Perlas de perfeccionista
+
+Sets everything used in forging to 99, the most the bag holds. Key items are left alone.
+= Pone en 99, el máximo de la bolsa, todo lo que se usa para forjar. Los objetos clave no se tocan.
+
+Game screen: gold, mini medals, Perfectionist's Pearls and casino tokens, every party member's level and stats, and items and equipment by name with ones you don't have yet. Max crafting materials fills up everything used in forging
+= Pantalla del juego: oro, minimedallas, perlas de perfeccionista y fichas de casino, el nivel y los atributos de cada miembro del grupo, y objetos y equipo por nombre, incluidos los que aún no tienes. «Materiales de fabricación al máximo» rellena todo lo que se usa para forjar
+
+bf2savefile.sav (title id 0100E95004038000)
+= bf2savefile.sav (ID de título 0100E95004038000)
+
+Game screen: gold, every driver's bonus experience, SP, ideas and weapon points, and items by name (collectibles, core crystals, core chips, accessories, aux cores, pouch items, boosters, treasure), with Max crafting materials (99 each)
+= Pantalla del juego: oro, experiencia extra, SP, ideas y puntos de arma de cada piloto, y todos los objetos por su nombre (coleccionables, cristales núcleo, chips de núcleo, accesorios, núcleos auxiliares, objetos de la bolsa, potenciadores, tesoros), con Máx. materiales de fabricación (99 de cada uno)
+
+A Switch save from an emulator or a dump (bf2savefile.sav).
+= Una partida de Switch de un emulador o un volcado (bf2savefile.sav).
+
+Aux cores
+= Núcleos auxiliares
+
+Unrefined aux cores
+= Núcleos auxiliares sin refinar
+
+Boosters
+= Potenciadores
+
+Truth
+= Verdad
+
+Compassion
+= Compasión
+
+Justice
+= Justicia
+
+Core chips
+= Chips de núcleo
+
+Core crystals
+= Cristales núcleo
+
+Drivers
+= Pilotos
+
+Ether crystals
+= Cristales de éter
+
+Pouch items
+= Objetos de la bolsa
+
+Salvage cylinders
+= Cilindros de rescate
+
+Treasure
+= Tesoros
+
+The points left to spend on arts. Only the weapons a driver has used are listed.
+= Los puntos que quedan para gastar en artes. Solo aparecen las armas que el piloto ya ha usado.
+
+Sets everything used to refine aux cores to 99, the most the game holds. Quest items are left alone.
+= Pone en 99, el máximo del juego, todo lo que se usa para refinar núcleos auxiliares. Los objetos de misión no se tocan.
 
 Learn all abilities
 = Aprender todas las habilidades
@@ -42788,9 +42855,6 @@ These are the game's own variable names; values inside characters or other objec
 
 # RPG Maker and Ren'Py
 
-Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
-= Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, cifrado) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
-
 Ren'Py persistent data
 = Datos compartidos de Ren'Py
 
@@ -42811,3 +42875,40 @@ Right leg
 
 This map file only holds the copy of JC Denton from when he last left this map; the game loads him from the map you were on when saving (its name is in SaveInfo.dxs in the same folder). Open that map's .dxs file to edit him; this copy is shown read-only.
 = Este archivo de mapa solo guarda la copia de JC Denton de la última vez que salió de este mapa; el juego lo carga desde el mapa en el que estabas al guardar (su nombre está en SaveInfo.dxs, en la misma carpeta). Abre el archivo .dxs de ese mapa para editarlo; esta copia se muestra solo para lectura.
+
+# RPG Maker and Ren'Py
+
+Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · GameMaker · KiriKiri · WOLF RPG Editor · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+= Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, cifrado) · GameMaker · KiriKiri · WOLF RPG Editor · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+
+# src/game_ui/story.rs
+
+at the passage {0}
+= en el pasaje {0}
+
+in the script {0}
+= en el guion {0}
+
+# src/games.rs
+
+<game>-<date>.save, exported from the game's Saves menu
+= <game>-<date>.save, exportado desde el menú de guardado del juego
+
+Game screen: the story's variables (numbers, on/off flags and texts) and what the game's own parts keep, with a filter; the file every save shares also unlocks the gallery and the endings
+= Pantalla de juego: las variables de la historia (números, marcas y textos) y lo que guardan las partes propias del juego, con un filtro; el archivo que comparten todas las partidas también desbloquea la galería y los finales
+
+Game screen: the story's variables as they are at the moment you saved (numbers, on/off flags, texts and lists), with money and the like up front and a filter. Works on saves exported to disk from the game's own menu
+= Pantalla de juego: las variables de la historia tal como estaban al guardar (números, marcas, textos y listas), con el dinero y similares delante y un filtro. Sirve para las partidas exportadas a disco desde el menú del juego
+
+Game screen: the story's variables in every save slot (numbers, on/off flags, texts and lists), and the variables all slots share, with a button for the gallery and the endings
+= Pantalla de juego: las variables de la historia en cada ranura (números, marcas, textos y listas) y las que comparten todas las ranuras, con un botón para la galería y los finales
+
+the game's own folder
+= la carpeta del propio juego
+
+Naninovel
+= Naninovel
+
+Twine
+= Twine
+

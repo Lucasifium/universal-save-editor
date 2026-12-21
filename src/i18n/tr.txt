@@ -3163,7 +3163,6 @@ Progress to next level
 A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction ranks, carried items and spells. Items and spells can be added.
 = Bir Morrowind .ess kaydı: seviye, altın, sekiz özellik, 27 becerinin tümü, sağlık, yorgunluk ve magicka, grup rütbeleri, taşınan eşyalar ve büyüler. Eşya ve büyü eklenebilir.
 
-
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = AppData\LocalLow\niceplay games\Potion Craft\SavesSteam içinden bir .pcsave dosyası (iki parça olarak gösterilir: kaydın adı ve günü, ardından oyun durumu). Düzenlemeden önce oyunu kapatın.
 
@@ -4316,9 +4315,6 @@ save-<name>-<number>.json. Meat is the money; muscle, mysticality, moxie and eve
 Play time, Adol's and Laxia's equipment and every item you hold, by item id (up to 999 each). Both checksums are updated when you save.
 = Oynama süresi, Adol ve Laxia'nın ekipmanı ve sahip olduğunuz her eşya, eşya kimliğine göre (her biri en fazla 999). Her iki sağlama toplamı da kaydederken güncellenir.
 
-Each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to the item's own maximum). The CRC is updated when you save.
-= Her parti üyesinin seviyesi, HP'si, MP'si, istatistikleri ve deneyimi ile her çantadaki eşya sayıları (eşyanın kendi üst sınırına kadar). CRC kaydederken güncellenir.
-
 Gold, gems, facility and weapon materials, each officer's attack, defence and health, and the weapon-compatibility stars. The checksums are updated when you save.
 = Altın, mücevherler, tesis ve silah malzemeleri, her subayın saldırı, savunma ve sağlığı ile silah uyumluluğu yıldızları. Sağlama toplamları kaydederken güncellenir.
 
@@ -4588,7 +4584,6 @@ A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\
 # src/game_ui/simple/specs.rs (console screens)
 An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added.
 = Bir Oblivion .ess kaydı: seviye, altın, sekiz özellik, 21 becerinin tümü, temel sağlık, taşınan eşyalar ve büyüler. Eşya ve büyü eklenebilir.
-
 
 100 coins
 = 100 madeni para
@@ -28534,9 +28529,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 Game screen: each party member's experience, vitality, gold and item stack sizes, on the same screen as Original Sin 2; the save package is unpacked and packed again. Checked on a public save
 = Oyun ekranı: her parti üyesinin deneyimi, canlılığı, altını ve eşya yığın boyutları, Original Sin 2 ile aynı ekranda; kayıt paketi açılır ve yeniden paketlenir. Herkese açık bir kayıtta denetlendi
 
-Game screen: each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to each item's maximum). The encrypted save is opened and its CRC kept right. Checked on a public save
-= Oyun ekranı: her parti üyesinin seviyesi, HP'si, MP'si, istatistikleri ve deneyimi ile her çantadaki eşya sayıları (her eşyanın azami değerine kadar). Şifreli kayıt açılır ve CRC'si doğru tutulur. Herkese açık bir kayıtta denetlendi
-
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save.
 = Oyun ekranı: her oyuncu karakterinin deneyimi, canlılığı, nitelikleri, yetenekleri, kabiliyetleri, öğrendiği becerileri, harcanmamış puanları ve altını ile taşınan her eşyanın yığın boyutu ve bir karakterin çantasına eşya ekleme (kayıttaki bir envanterde bulunan her tür); kaydederken paket sağlama toplamıyla yeniden paketlenir.
 
@@ -30294,7 +30286,6 @@ YoRHa
 # src/fmt/*.rs file notes, Bonus stat, Broken
 Level, gold, attributes, skills, base health, carried items and spells of an Oblivion .ess save. Items and spells can be added.
 = Bir Oblivion .ess kaydının seviyesi, altını, özellikleri, becerileri, temel sağlığı, taşınan eşyaları ve büyüleri. Eşya ve büyü eklenebilir.
-
 
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = Bir karakter dosyası. Bir kayıt klasöründe oyun oyuncuyu .sav dosyasından yükler: onu açın (player.bic onunla birlikte güncellenir).
@@ -37505,7 +37496,6 @@ Tick a spell to learn it, as if the character had read its spell tome. Known spe
 The character's own values, before gear and perks. Health, magicka and stamina start at 100, and one of them grows by 10 at each level. The game adds 5 to the carry weight for every level put into stamina.
 = Karakterin ekipman ve yetenekler hariç kendi değerleri. Sağlık, magicka ve dayanıklılık 100'den başlar ve her seviyede biri 10 artar. Oyun, dayanıklılığa verilen her seviye için taşıma ağırlığına 5 ekler.
 
-
 Text encoding
 = Metin kodlaması
 
@@ -39702,7 +39692,6 @@ Carry weight
 Dragon souls
 = Ejderha ruhları
 
-
 Arrows and bolts
 = Oklar ve cıvatalar
 
@@ -40540,6 +40529,84 @@ Magic and abilities
 
 Learn all magic
 = Tüm büyüleri öğren
+
+A PC save (data000.sav and the other slots).
+= Bir PC kaydı (data000.sav ve diğer yuvalar).
+
+Deftness
+= El becerisi
+
+Magical might
+= Saldırı büyüsü gücü
+
+Magical mending
+= İyileştirme büyüsü gücü
+
+Mini medals
+= Mini madalyalar
+
+Perfectionist pearls
+= Mükemmeliyetçi incileri
+
+Sets everything used in forging to 99, the most the bag holds. Key items are left alone.
+= Demircilikte kullanılan her şeyi çantanın üst sınırı olan 99 yapar. Anahtar eşyalara dokunulmaz.
+
+Game screen: gold, mini medals, Perfectionist's Pearls and casino tokens, every party member's level and stats, and items and equipment by name with ones you don't have yet. Max crafting materials fills up everything used in forging
+= Oyun ekranı: altın, mini madalyalar, mükemmeliyetçi incileri ve kumarhane jetonları, her grup üyesinin seviyesi ve özellikleri, henüz sahip olmadıkların da dahil adlarıyla eşyalar ve ekipman. “Üretim malzemelerini en üste çıkar” demircilikte kullanılan her şeyi doldurur
+
+bf2savefile.sav (title id 0100E95004038000)
+= bf2savefile.sav (oyun kimliği 0100E95004038000)
+
+Game screen: gold, every driver's bonus experience, SP, ideas and weapon points, and items by name (collectibles, core crystals, core chips, accessories, aux cores, pouch items, boosters, treasure), with Max crafting materials (99 each)
+= Oyun ekranı: altın, her sürücünün bonus deneyimi, SP'si, fikirleri ve silah puanları, adlarıyla tüm eşyalar (koleksiyon eşyaları, çekirdek kristalleri, çekirdek çipleri, aksesuarlar, yardımcı çekirdekler, kese eşyaları, güçlendiriciler, hazineler) ve en fazla üretim malzemesi (her biri 99)
+
+A Switch save from an emulator or a dump (bf2savefile.sav).
+= Emülatörden veya dökümden alınmış Switch kaydı (bf2savefile.sav).
+
+Aux cores
+= Yardımcı çekirdekler
+
+Unrefined aux cores
+= İşlenmemiş yardımcı çekirdekler
+
+Boosters
+= Güçlendiriciler
+
+Truth
+= Hakikat
+
+Compassion
+= Merhamet
+
+Justice
+= Adalet
+
+Core chips
+= Çekirdek çipleri
+
+Core crystals
+= Çekirdek kristalleri
+
+Drivers
+= Sürücüler
+
+Ether crystals
+= Eter kristalleri
+
+Pouch items
+= Kese eşyaları
+
+Salvage cylinders
+= Kurtarma tüpleri
+
+Treasure
+= Hazineler
+
+The points left to spend on arts. Only the weapons a driver has used are listed.
+= Sanatlara harcanabilecek kalan puanlar. Yalnızca sürücünün kullandığı silahlar listelenir.
+
+Sets everything used to refine aux cores to 99, the most the game holds. Quest items are left alone.
+= Yardımcı çekirdekleri işlemekte kullanılan her şeyi oyunun üst sınırı olan 99 yapar. Görev eşyalarına dokunulmaz.
 
 Learn all abilities
 = Tüm yetenekleri öğren
@@ -42627,9 +42694,6 @@ These are the game's own variable names; values inside characters or other objec
 
 # RPG Maker and Ren'Py
 
-Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
-= Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, şifreli) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
-
 Ren'Py persistent data
 = Ortak Ren'Py verileri
 
@@ -42650,3 +42714,40 @@ Right leg
 
 This map file only holds the copy of JC Denton from when he last left this map; the game loads him from the map you were on when saving (its name is in SaveInfo.dxs in the same folder). Open that map's .dxs file to edit him; this copy is shown read-only.
 = Bu harita dosyası yalnızca JC Denton'ın bu haritadan son ayrıldığı andaki kopyasını tutar; oyun onu kaydederken bulunduğunuz haritadan yükler (adı aynı klasördeki SaveInfo.dxs dosyasındadır). Düzenlemek için o haritanın .dxs dosyasını açın; bu kopya salt okunur gösterilir.
+
+# RPG Maker and Ren'Py
+
+Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · GameMaker · KiriKiri · WOLF RPG Editor · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+= Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, şifreli) · GameMaker · KiriKiri · WOLF RPG Editor · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+
+# src/game_ui/story.rs
+
+at the passage {0}
+= bölüm: {0}
+
+in the script {0}
+= senaryo: {0}
+
+# src/games.rs
+
+<game>-<date>.save, exported from the game's Saves menu
+= <game>-<date>.save, oyunun kayıt menüsünden dışa aktarılan dosya
+
+Game screen: the story's variables (numbers, on/off flags and texts) and what the game's own parts keep, with a filter; the file every save shares also unlocks the gallery and the endings
+= Oyun ekranı: hikâyenin değişkenleri (sayılar, açık/kapalı işaretler ve metinler) ve oyunun kendi bölümlerinin tuttukları, filtreyle; tüm kayıtların paylaştığı dosya galeriyi ve sonları da açar
+
+Game screen: the story's variables as they are at the moment you saved (numbers, on/off flags, texts and lists), with money and the like up front and a filter. Works on saves exported to disk from the game's own menu
+= Oyun ekranı: kaydettiğin andaki hikâye değişkenleri (sayılar, açık/kapalı işaretler, metinler ve listeler), para ve benzerleri en üstte, filtreyle. Oyunun menüsünden diske aktarılan kayıtlar içindir
+
+Game screen: the story's variables in every save slot (numbers, on/off flags, texts and lists), and the variables all slots share, with a button for the gallery and the endings
+= Oyun ekranı: her kayıt yuvasındaki hikâye değişkenleri (sayılar, açık/kapalı işaretler, metinler ve listeler) ve tüm yuvaların paylaştığı değişkenler, galeri ve sonlar için bir düğmeyle
+
+the game's own folder
+= oyunun kendi klasörü
+
+Naninovel
+= Naninovel
+
+Twine
+= Twine
+
