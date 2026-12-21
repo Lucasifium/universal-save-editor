@@ -747,6 +747,71 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜尋驅動器
 
+# src/game_ui/sotf.rs
+
+Bring back {0}
+= 復活{0}
+
+Heal {0}
+= 治療{0}
+
+Befriend {0}
+= 與{0}成為摯友
+
+Adds one of this item. Set the count in the list afterwards.
+= 新增一個此物品。之後可在清單中設定數量。
+
+Affection to 100, with no fear or anger left.
+= 好感度設為 100，並清除恐懼和憤怒。
+
+Alive again with full health, energy and water.
+= 復活，並且生命、精力和水分全滿。
+
+Already full.
+= 已滿。
+
+Also untick the death in GameStateSaveData.json, in the same folder. The game reads both files.
+= 還要在同一資料夾的 GameStateSaveData.json 中取消死亡勾選。遊戲會讀取這兩個檔案。
+
+Anger
+= 憤怒
+
+Each goes from 0 to 100. The save leaves out the ones that are 0.
+= 每項為 0 到 100。存檔不會寫入為 0 的項目。
+
+Fear
+= 恐懼
+
+Health, energy and hydration to 100.
+= 生命、精力和水分設為 100。
+
+Kelvin
+= 凱文
+
+Virginia
+= 維吉尼亞
+
+Kelvin and Virginia aren't in this save yet.
+= 此存檔中還沒有凱文和維吉尼亞。
+
+Kelvin is dead
+= 凱文已死亡
+
+Virginia is dead
+= 維吉尼亞已死亡
+
+SaveData.json. How Kelvin and Virginia are doing.
+= SaveData.json。凱文和維吉尼亞的狀態。
+
+PlayerStateSaveData.json, PlayerInventorySaveData.json, SaveData.json (open one file at a time)
+= PlayerStateSaveData.json、PlayerInventorySaveData.json、SaveData.json（每次開啟一個檔案）
+
+The survivor's needs and inventory are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
+= 顯示倖存者的狀態和物品欄；存檔其餘部分保持原樣。最大數量 -1 表示遊戲不設上限。
+
+Game screens for PlayerStateSaveData.json (health, stamina, hydration, rest, strength) and PlayerInventorySaveData.json (items carried by name, and more to add), with a Max crafting materials button that fills logs, sticks, rocks, bones, cloth, wire, rope, leaves and other materials to the game's own carrying limits. SaveData.json has Kelvin and Virginia: their health, energy and affection, and a button that brings them back if they died
+= PlayerStateSaveData.json（生命、體力、水分、休息、力量）和 PlayerInventorySaveData.json（按名稱顯示攜帶物品，並可新增更多）的畫面，帶有按鈕可將原木、樹枝、石頭、骨頭、布、電線、繩子、樹葉等材料補滿到遊戲的攜帶上限。SaveData.json 中有凱文和維吉尼亞：生命、精力和好感度，以及在他們死亡後復活的按鈕
+
 # src/game_ui/simple/specs/part_02.rs (The Forest)
 
 Fullness (%)
@@ -28713,9 +28778,6 @@ Game screen: your money, with the map, mount, play time and difficulty shown; th
 Game screen: zeni, every unlockable character and form, and the count of every Z-item and Dragon Ball (Budokai Tenkaichi 2 and Sparking! NEO); the obtained flags and the save's checksum are written again. Checked on public saves
 = 遊戲畫面：zeni、每個可解鎖的角色和形態，以及每個 Z-item 和龍珠的數量（Budokai Tenkaichi 2 和 Sparking! NEO）；已獲得標誌和存檔的總和檢查碼會重新寫入。已在公開存檔上檢查
 
-Game screens for PlayerStateSaveData.json (health, stamina, hydration, rest, strength) and PlayerInventorySaveData.json (items carried by name), with a Max crafting materials button that fills logs, sticks, rocks, bones, cloth, wire, rope, leaves and other materials to the game's own carrying limits. The JSON held inside the save's strings is opened and written back as strings. Checked on a public sample save
-= PlayerStateSaveData.json（生命值、耐力、水分、休息、力量）和 PlayerInventorySaveData.json（按名稱列出的攜帶物品）的遊戲畫面，並帶有「製作材料拉滿」按鈕，可將原木、樹枝、石頭、骨頭、布料、電線、繩索、樹葉及其他材料補滿至遊戲自身的攜帶上限。存檔字串中包含的 JSON 會被開啟，並以字串形式寫回。已在公開的樣本存檔上檢查
-
 Game screens for the save's own files: Money.json (bank balance, net worth, lifetime earnings), Rank.json (rank, tier, XP), Time.json (days, time of day) and Game.json (organisation name, seed, console). Checked on a public sample save
 = 存檔自身各檔案的遊戲畫面：Money.json（銀行餘額、淨資產、累計收入）、Rank.json（等級、階位、XP）、Time.json（天數、一天中的時間）和 Game.json（組織名稱、種子、主控台）。已在公開的樣本存檔上檢查
 
@@ -28835,9 +28897,6 @@ PlayerSave<N>.sav (not the QuickSave and GameConfig files)
 
 PlayerSave_N.sav (with dated backups)
 = PlayerSave_N.sav（帶有按日期命名的備份）
-
-PlayerStateSaveData.json, PlayerInventorySaveData.json (open one file at a time)
-= PlayerStateSaveData.json、PlayerInventorySaveData.json（每次開啟一個檔案）
 
 RDR2SAVE0.SAV, REDDEAD2HCOR0.SAV, RDR2ZOMBIESAVE0.SAV … (the PC port's own names)
 = RDR2SAVE0.SAV、REDDEAD2HCOR0.SAV、RDR2ZOMBIESAVE0.SAV …（PC 移植版自己的命名）
@@ -39905,9 +39964,6 @@ Set how many of each decoration the hunter owns, or add one that isn't there yet
 The item box has no free slot left.
 = 道具箱沒有空位了。
 
-Puts one of this item in the box. Set the count in the list afterwards.
-= 在箱中放入一個該道具，之後可在清單中設定數量。
-
 Sunbreak items can be added once the save has a Master Rank.
 = 存檔擁有大師等級後才能新增「破曉」的道具。
 
@@ -41947,9 +42003,6 @@ Very large amounts can overflow the game's own limit and wrap around to a negati
 
 Anno 1800 save: the game data is unpacked to read your coins and packed again when you save, which takes a few seconds on a large save.
 = Anno 1800 存檔：讀取金幣時會解包遊戲資料，儲存時重新打包，大型存檔需要幾秒鐘。
-
-Only the inventory amounts are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
-= 只顯示物品欄數量；存檔其餘部分保持原樣。最大數量 -1 表示遊戲不設上限。
 
 Only the Ark's resources and the Techpriests' levels are shown; the rest of Meta.sav is kept exactly as it was. SaveState.sav (the game's checksum of this file) is updated when you save.
 = 只顯示方舟資源和機械神甫的等級；Meta.sav 其餘部分保持原樣。儲存時會更新 SaveState.sav（遊戲對此檔案的總和檢查碼）。

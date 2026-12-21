@@ -747,6 +747,71 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Przeszukaj dyski ponownie
 
+# src/game_ui/sotf.rs
+
+Bring back {0}
+= Przywróć do życia: {0}
+
+Heal {0}
+= Ulecz: {0}
+
+Befriend {0}
+= Zaprzyjaźnij się: {0}
+
+Adds one of this item. Set the count in the list afterwards.
+= Dodaje jedną sztukę tego przedmiotu. Liczbę ustaw potem na liście.
+
+Affection to 100, with no fear or anger left.
+= Sympatia na 100, bez strachu i gniewu.
+
+Alive again with full health, energy and water.
+= Znów żyje, z pełnym zdrowiem, energią i nawodnieniem.
+
+Already full.
+= Już pełne.
+
+Also untick the death in GameStateSaveData.json, in the same folder. The game reads both files.
+= Odznacz też śmierć w pliku GameStateSaveData.json w tym samym folderze. Gra czyta oba pliki.
+
+Anger
+= Gniew
+
+Each goes from 0 to 100. The save leaves out the ones that are 0.
+= Każda wartość mieści się od 0 do 100. Zapis pomija te równe 0.
+
+Fear
+= Strach
+
+Health, energy and hydration to 100.
+= Zdrowie, energia i nawodnienie na 100.
+
+Kelvin
+= Kelvin
+
+Virginia
+= Virginia
+
+Kelvin and Virginia aren't in this save yet.
+= Kelvina i Virginii jeszcze nie ma w tym zapisie.
+
+Kelvin is dead
+= Kelvin nie żyje
+
+Virginia is dead
+= Virginia nie żyje
+
+SaveData.json. How Kelvin and Virginia are doing.
+= SaveData.json. Jak się mają Kelvin i Virginia.
+
+PlayerStateSaveData.json, PlayerInventorySaveData.json, SaveData.json (open one file at a time)
+= PlayerStateSaveData.json, PlayerInventorySaveData.json, SaveData.json (otwieraj po jednym pliku)
+
+The survivor's needs and inventory are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
+= Pokazane są potrzeby i ekwipunek ocalałego; reszta zapisu pozostaje bez zmian. Maksymalna ilość -1 oznacza, że gra nie ustala limitu.
+
+Game screens for PlayerStateSaveData.json (health, stamina, hydration, rest, strength) and PlayerInventorySaveData.json (items carried by name, and more to add), with a Max crafting materials button that fills logs, sticks, rocks, bones, cloth, wire, rope, leaves and other materials to the game's own carrying limits. SaveData.json has Kelvin and Virginia: their health, energy and affection, and a button that brings them back if they died
+= Ekrany dla PlayerStateSaveData.json (zdrowie, wytrzymałość, nawodnienie, odpoczynek, siła) i PlayerInventorySaveData.json (noszone przedmioty z nazwami i kolejne do dodania), z przyciskiem, który uzupełnia kłody, patyki, kamienie, kości, tkaninę, drut, linę, liście i inne materiały do limitów gry. SaveData.json zawiera Kelvina i Virginię: zdrowie, energię i sympatię oraz przycisk, który przywraca ich do życia
+
 # src/game_ui/simple/specs/part_02.rs (The Forest)
 
 Fullness (%)
@@ -28715,9 +28780,6 @@ Game screen: your money, with the map, mount, play time and difficulty shown; th
 Game screen: zeni, every unlockable character and form, and the count of every Z-item and Dragon Ball (Budokai Tenkaichi 2 and Sparking! NEO); the obtained flags and the save's checksum are written again. Checked on public saves
 = Ekran gry: zeni, każda postać i forma do odblokowania oraz liczba każdego Z-itemu i Smoczej Kuli (Budokai Tenkaichi 2 i Sparking! NEO); flagi zdobycia i suma kontrolna zapisu są zapisywane ponownie. Sprawdzono na publicznych zapisach
 
-Game screens for PlayerStateSaveData.json (health, stamina, hydration, rest, strength) and PlayerInventorySaveData.json (items carried by name), with a Max crafting materials button that fills logs, sticks, rocks, bones, cloth, wire, rope, leaves and other materials to the game's own carrying limits. The JSON held inside the save's strings is opened and written back as strings. Checked on a public sample save
-= Ekrany gry dla PlayerStateSaveData.json (zdrowie, wytrzymałość, nawodnienie, odpoczynek, siła) i PlayerInventorySaveData.json (noszone przedmioty według nazwy), z przyciskiem Maksymalna liczba materiałów do wytwarzania, który napełnia kłody, patyki, kamienie, kości, tkaninę, drut, linę, liście i inne materiały do własnych limitów noszenia gry. JSON zawarty w ciągach znaków zapisu jest otwierany i zapisywany z powrotem jako ciągi znaków. Sprawdzono na publicznym przykładowym zapisie
-
 Game screens for the save's own files: Money.json (bank balance, net worth, lifetime earnings), Rank.json (rank, tier, XP), Time.json (days, time of day) and Game.json (organisation name, seed, console). Checked on a public sample save
 = Ekrany gry dla własnych plików zapisu: Money.json (saldo bankowe, wartość netto, zarobki w całym okresie), Rank.json (ranga, poziom, XP), Time.json (dni, pora dnia) i Game.json (nazwa organizacji, ziarno, konsola). Sprawdzono na publicznym przykładowym zapisie
 
@@ -28837,9 +28899,6 @@ PlayerSave<N>.sav (not the QuickSave and GameConfig files)
 
 PlayerSave_N.sav (with dated backups)
 = PlayerSave_N.sav (z kopiami zapasowymi z datami)
-
-PlayerStateSaveData.json, PlayerInventorySaveData.json (open one file at a time)
-= PlayerStateSaveData.json, PlayerInventorySaveData.json (otwieraj po jednym pliku naraz)
 
 RDR2SAVE0.SAV, REDDEAD2HCOR0.SAV, RDR2ZOMBIESAVE0.SAV … (the PC port's own names)
 = RDR2SAVE0.SAV, REDDEAD2HCOR0.SAV, RDR2ZOMBIESAVE0.SAV … (własne nazwy wersji na PC)
@@ -39913,9 +39972,6 @@ Set how many of each decoration the hunter owns, or add one that isn't there yet
 The item box has no free slot left.
 = W skrzyni na przedmioty nie ma już wolnego miejsca.
 
-Puts one of this item in the box. Set the count in the list afterwards.
-= Wkłada jedną sztukę tego przedmiotu do skrzyni. Liczbę ustaw potem na liście.
-
 Sunbreak items can be added once the save has a Master Rank.
 = Przedmioty z Sunbreak można dodać, gdy zapis ma rangę mistrzowską.
 
@@ -41955,9 +42011,6 @@ Very large amounts can overflow the game's own limit and wrap around to a negati
 
 Anno 1800 save: the game data is unpacked to read your coins and packed again when you save, which takes a few seconds on a large save.
 = Zapis Anno 1800: dane gry są rozpakowywane, aby odczytać monety, i pakowane ponownie przy zapisie, co przy dużym zapisie trwa kilka sekund.
-
-Only the inventory amounts are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
-= Pokazane są tylko liczby w ekwipunku; reszta zapisu pozostaje bez zmian. Maksimum -1 oznacza, że gra nie ustawia limitu.
 
 Only the Ark's resources and the Techpriests' levels are shown; the rest of Meta.sav is kept exactly as it was. SaveState.sav (the game's checksum of this file) is updated when you save.
 = Pokazane są tylko zasoby Arki i poziomy technokapłanów; reszta Meta.sav pozostaje bez zmian. SaveState.sav (suma kontrolna tego pliku) jest aktualizowany przy zapisie.

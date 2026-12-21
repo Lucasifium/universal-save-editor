@@ -747,6 +747,71 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# src/game_ui/sotf.rs
+
+Bring back {0}
+= Вернуть к жизни: {0}
+
+Heal {0}
+= Вылечить: {0}
+
+Befriend {0}
+= Подружиться: {0}
+
+Adds one of this item. Set the count in the list afterwards.
+= Добавляет одну штуку этого предмета. Количество затем задайте в списке.
+
+Affection to 100, with no fear or anger left.
+= Привязанность до 100, без страха и злости.
+
+Alive again with full health, energy and water.
+= Снова в живых, с полным здоровьем, энергией и водой.
+
+Already full.
+= Уже на максимуме.
+
+Also untick the death in GameStateSaveData.json, in the same folder. The game reads both files.
+= Снимите также отметку о смерти в GameStateSaveData.json в той же папке. Игра читает оба файла.
+
+Anger
+= Злость
+
+Each goes from 0 to 100. The save leaves out the ones that are 0.
+= Каждое значение от 0 до 100. Нулевые в сохранение не записываются.
+
+Fear
+= Страх
+
+Health, energy and hydration to 100.
+= Здоровье, энергия и вода до 100.
+
+Kelvin
+= Кельвин
+
+Virginia
+= Вирджиния
+
+Kelvin and Virginia aren't in this save yet.
+= Кельвина и Вирджинии ещё нет в этом сохранении.
+
+Kelvin is dead
+= Кельвин мёртв
+
+Virginia is dead
+= Вирджиния мертва
+
+SaveData.json. How Kelvin and Virginia are doing.
+= SaveData.json. Как дела у Кельвина и Вирджинии.
+
+PlayerStateSaveData.json, PlayerInventorySaveData.json, SaveData.json (open one file at a time)
+= PlayerStateSaveData.json, PlayerInventorySaveData.json, SaveData.json (открывайте по одному файлу)
+
+The survivor's needs and inventory are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
+= Показаны потребности и инвентарь выжившего; остальная часть сохранения остаётся как была. Максимум -1 означает, что игра не ставит ограничения.
+
+Game screens for PlayerStateSaveData.json (health, stamina, hydration, rest, strength) and PlayerInventorySaveData.json (items carried by name, and more to add), with a Max crafting materials button that fills logs, sticks, rocks, bones, cloth, wire, rope, leaves and other materials to the game's own carrying limits. SaveData.json has Kelvin and Virginia: their health, energy and affection, and a button that brings them back if they died
+= Экраны для PlayerStateSaveData.json (здоровье, выносливость, вода, отдых, сила) и PlayerInventorySaveData.json (предметы по названиям и добавление новых) с кнопкой, которая доводит брёвна, палки, камни, кости, ткань, провода, верёвку, листья и другие материалы до пределов игры. В SaveData.json есть Кельвин и Вирджиния: здоровье, энергия, привязанность и кнопка, возвращающая их к жизни
+
 # src/game_ui/simple/specs/part_02.rs (The Forest)
 
 Fullness (%)
@@ -28715,9 +28780,6 @@ Game screen: your money, with the map, mount, play time and difficulty shown; th
 Game screen: zeni, every unlockable character and form, and the count of every Z-item and Dragon Ball (Budokai Tenkaichi 2 and Sparking! NEO); the obtained flags and the save's checksum are written again. Checked on public saves
 = Экран игры: дзени, каждый доступный для разблокировки персонаж и форма, а также количество каждого Z-предмета и Dragon Ball (Budokai Tenkaichi 2 и Sparking! NEO); флаги полученного и контрольная сумма сохранения записываются заново. Проверено на публичных сохранениях
 
-Game screens for PlayerStateSaveData.json (health, stamina, hydration, rest, strength) and PlayerInventorySaveData.json (items carried by name), with a Max crafting materials button that fills logs, sticks, rocks, bones, cloth, wire, rope, leaves and other materials to the game's own carrying limits. The JSON held inside the save's strings is opened and written back as strings. Checked on a public sample save
-= Экраны игры для PlayerStateSaveData.json (здоровье, выносливость, гидратация, отдых, сила) и PlayerInventorySaveData.json (переносимые предметы по названию), с кнопкой «Максимум материалов для крафта», заполняющей брёвна, палки, камни, кости, ткань, проволоку, верёвку, листья и другие материалы до собственных пределов переноски игры. JSON, хранящийся внутри строк сохранения, открывается и записывается обратно как строки. Проверено на публичном образце сохранения
-
 Game screens for the save's own files: Money.json (bank balance, net worth, lifetime earnings), Rank.json (rank, tier, XP), Time.json (days, time of day) and Game.json (organisation name, seed, console). Checked on a public sample save
 = Экраны игры для собственных файлов сохранения: Money.json (баланс в банке, чистая стоимость, доход за всё время), Rank.json (ранг, уровень, XP), Time.json (дни, время суток) и Game.json (название организации, seed, консоль). Проверено на публичном образце сохранения
 
@@ -28837,9 +28899,6 @@ PlayerSave<N>.sav (not the QuickSave and GameConfig files)
 
 PlayerSave_N.sav (with dated backups)
 = PlayerSave_N.sav (с резервными копиями с датами)
-
-PlayerStateSaveData.json, PlayerInventorySaveData.json (open one file at a time)
-= PlayerStateSaveData.json, PlayerInventorySaveData.json (открывайте по одному файлу)
 
 RDR2SAVE0.SAV, REDDEAD2HCOR0.SAV, RDR2ZOMBIESAVE0.SAV … (the PC port's own names)
 = RDR2SAVE0.SAV, REDDEAD2HCOR0.SAV, RDR2ZOMBIESAVE0.SAV … (собственные имена версии для ПК)
@@ -39910,9 +39969,6 @@ Set how many of each decoration the hunter owns, or add one that isn't there yet
 The item box has no free slot left.
 = В ящике для предметов нет свободных мест.
 
-Puts one of this item in the box. Set the count in the list afterwards.
-= Кладёт в ящик один такой предмет. Количество затем задайте в списке.
-
 Sunbreak items can be added once the save has a Master Rank.
 = Предметы Sunbreak можно добавлять, когда в сохранении есть мастер-ранг.
 
@@ -41952,9 +42008,6 @@ Very large amounts can overflow the game's own limit and wrap around to a negati
 
 Anno 1800 save: the game data is unpacked to read your coins and packed again when you save, which takes a few seconds on a large save.
 = Сохранение Anno 1800: данные игры распаковываются, чтобы прочитать монеты, и снова упаковываются при сохранении, что на большом файле занимает несколько секунд.
-
-Only the inventory amounts are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
-= Показаны только количества в инвентаре; остальное в сохранении остаётся как было. Максимум -1 означает, что игра не задаёт предела.
 
 Only the Ark's resources and the Techpriests' levels are shown; the rest of Meta.sav is kept exactly as it was. SaveState.sav (the game's checksum of this file) is updated when you save.
 = Показаны только ресурсы Ковчега и уровни техножрецов; остальное в Meta.sav остаётся как было. SaveState.sav (контрольная сумма этого файла) обновляется при сохранении.

@@ -888,6 +888,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
             if s.name == "Raft" {
                 super::raft::show(ui, cx);
             }
+            if s.name == "Sons of the Forest: companions" {
+                super::sotf::companions(ui, cx);
+            }
             if s.name == "No Man's Sky" {
                 super::nms::show(ui, cx);
             }
@@ -928,6 +931,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     }
                     if s.name == "Monster Hunter Rise" {
                         super::mhrise::add_item(ui, cx, l);
+                    }
+                    if s.name == "Sons of the Forest: inventory" {
+                        super::sotf::add_item(ui, cx, l.names);
                     }
                     if s.name == "Monster Hunter Wilds" {
                         super::mhwilds::add_item(ui, cx, l);

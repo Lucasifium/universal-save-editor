@@ -747,6 +747,71 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# src/game_ui/sotf.rs
+
+Bring back {0}
+= {0}: hayata döndür
+
+Heal {0}
+= {0}: iyileştir
+
+Befriend {0}
+= {0}: arkadaş ol
+
+Adds one of this item. Set the count in the list afterwards.
+= Bu eşyadan bir tane ekler. Sayısını sonra listeden ayarlayın.
+
+Affection to 100, with no fear or anger left.
+= Sevgi 100 olur, korku ve öfke kalmaz.
+
+Alive again with full health, energy and water.
+= Tam sağlık, enerji ve suyla yeniden hayatta.
+
+Already full.
+= Zaten dolu.
+
+Also untick the death in GameStateSaveData.json, in the same folder. The game reads both files.
+= Aynı klasördeki GameStateSaveData.json dosyasında da ölüm işaretini kaldırın. Oyun iki dosyayı da okur.
+
+Anger
+= Öfke
+
+Each goes from 0 to 100. The save leaves out the ones that are 0.
+= Her biri 0 ile 100 arasındadır. Kayıt, 0 olanları yazmaz.
+
+Fear
+= Korku
+
+Health, energy and hydration to 100.
+= Sağlık, enerji ve su 100 olur.
+
+Kelvin
+= Kelvin
+
+Virginia
+= Virginia
+
+Kelvin and Virginia aren't in this save yet.
+= Kelvin ve Virginia henüz bu kayıtta yok.
+
+Kelvin is dead
+= Kelvin öldü
+
+Virginia is dead
+= Virginia öldü
+
+SaveData.json. How Kelvin and Virginia are doing.
+= SaveData.json. Kelvin ve Virginia'nın durumu.
+
+PlayerStateSaveData.json, PlayerInventorySaveData.json, SaveData.json (open one file at a time)
+= PlayerStateSaveData.json, PlayerInventorySaveData.json, SaveData.json (her seferinde bir dosya açın)
+
+The survivor's needs and inventory are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
+= Hayatta kalanın ihtiyaçları ve envanteri gösterilir; kaydın geri kalanı olduğu gibi kalır. En fazla miktar -1 ise oyun sınır koymuyor demektir.
+
+Game screens for PlayerStateSaveData.json (health, stamina, hydration, rest, strength) and PlayerInventorySaveData.json (items carried by name, and more to add), with a Max crafting materials button that fills logs, sticks, rocks, bones, cloth, wire, rope, leaves and other materials to the game's own carrying limits. SaveData.json has Kelvin and Virginia: their health, energy and affection, and a button that brings them back if they died
+= PlayerStateSaveData.json (sağlık, dayanıklılık, su, dinlenme, güç) ve PlayerInventorySaveData.json (taşınan eşyalar adlarıyla ve eklenebilecek başkaları) ekranları; kütük, sopa, taş, kemik, kumaş, tel, ip, yaprak ve diğer malzemeleri oyunun taşıma sınırlarına dolduran bir düğmeyle. SaveData.json'da Kelvin ve Virginia var: sağlıkları, enerjileri, sevgileri ve öldülerse geri getiren bir düğme
+
 # src/game_ui/simple/specs/part_02.rs (The Forest)
 
 Fullness (%)
@@ -28715,9 +28780,6 @@ Game screen: your money, with the map, mount, play time and difficulty shown; th
 Game screen: zeni, every unlockable character and form, and the count of every Z-item and Dragon Ball (Budokai Tenkaichi 2 and Sparking! NEO); the obtained flags and the save's checksum are written again. Checked on public saves
 = Oyun ekranı: zeni, açılabilen her karakter ve form ile her Z-item ve Ejderha Topu'nun sayısı (Budokai Tenkaichi 2 ve Sparking! NEO); edinildi bayrakları ve kaydın sağlama toplamı yeniden yazılır. Herkese açık kayıtlarda denetlendi
 
-Game screens for PlayerStateSaveData.json (health, stamina, hydration, rest, strength) and PlayerInventorySaveData.json (items carried by name), with a Max crafting materials button that fills logs, sticks, rocks, bones, cloth, wire, rope, leaves and other materials to the game's own carrying limits. The JSON held inside the save's strings is opened and written back as strings. Checked on a public sample save
-= PlayerStateSaveData.json (can, dayanıklılık, su dengesi, dinlenme, güç) ve PlayerInventorySaveData.json (taşınan eşyalar adıyla) için oyun ekranları; kütükleri, dalları, kayaları, kemikleri, kumaşı, teli, ipi, yaprakları ve diğer malzemeleri oyunun kendi taşıma sınırlarına dolduran Üretim malzemelerini en üste çıkar düğmesiyle. Kaydın dizeleri içinde tutulan JSON açılır ve dize olarak geri yazılır. Herkese açık bir örnek kayıtta denetlendi
-
 Game screens for the save's own files: Money.json (bank balance, net worth, lifetime earnings), Rank.json (rank, tier, XP), Time.json (days, time of day) and Game.json (organisation name, seed, console). Checked on a public sample save
 = Kaydın kendi dosyaları için oyun ekranları: Money.json (banka bakiyesi, net değer, ömür boyu kazançlar), Rank.json (rütbe, kademe, XP), Time.json (günler, günün saati) ve Game.json (kuruluş adı, tohum, konsol). Herkese açık bir örnek kayıtta denetlendi
 
@@ -28837,9 +28899,6 @@ PlayerSave<N>.sav (not the QuickSave and GameConfig files)
 
 PlayerSave_N.sav (with dated backups)
 = PlayerSave_N.sav (tarihli yedeklerle)
-
-PlayerStateSaveData.json, PlayerInventorySaveData.json (open one file at a time)
-= PlayerStateSaveData.json, PlayerInventorySaveData.json (her seferinde bir dosya açın)
 
 RDR2SAVE0.SAV, REDDEAD2HCOR0.SAV, RDR2ZOMBIESAVE0.SAV … (the PC port's own names)
 = RDR2SAVE0.SAV, REDDEAD2HCOR0.SAV, RDR2ZOMBIESAVE0.SAV … (PC sürümünün kendi adları)
@@ -39910,9 +39969,6 @@ Set how many of each decoration the hunter owns, or add one that isn't there yet
 The item box has no free slot left.
 = Eşya sandığında boş yer kalmadı.
 
-Puts one of this item in the box. Set the count in the list afterwards.
-= Bu eşyadan bir tane sandığa koyar. Sayıyı sonra listeden ayarla.
-
 Sunbreak items can be added once the save has a Master Rank.
 = Sunbreak eşyaları, kayıtta usta rütbesi olduğunda eklenebilir.
 
@@ -41952,9 +42008,6 @@ Very large amounts can overflow the game's own limit and wrap around to a negati
 
 Anno 1800 save: the game data is unpacked to read your coins and packed again when you save, which takes a few seconds on a large save.
 = Anno 1800 kaydı: paralarınızı okumak için oyun verisi açılır ve kaydederken yeniden paketlenir; büyük kayıtlarda birkaç saniye sürer.
-
-Only the inventory amounts are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
-= Yalnızca envanter adetleri gösterilir; kaydın geri kalanı olduğu gibi korunur. Azami adet -1, oyunun sınır koymadığı anlamına gelir.
 
 Only the Ark's resources and the Techpriests' levels are shown; the rest of Meta.sav is kept exactly as it was. SaveState.sav (the game's checksum of this file) is updated when you save.
 = Yalnızca Ark kaynakları ve Teknik Rahiplerin seviyeleri gösterilir; Meta.sav dosyasının geri kalanı olduğu gibi korunur. SaveState.sav (oyunun bu dosya için sağlama toplamı) kaydederken güncellenir.

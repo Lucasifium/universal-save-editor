@@ -161,7 +161,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.inside(d, put_back);
     b.agree_by(agrees);
     Ok(b.finish_with(KIND, Checksum::None, Some(add_items))
-        .with_note("The survivor's needs and inventory are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit."))
+        .with_note(crate::i18n::tx("The survivor's needs and inventory are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.")))
 }
 
 /// The player's own values: the game's field, the name shown, how it's kept and its highest value.

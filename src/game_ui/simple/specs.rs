@@ -40,6 +40,7 @@ pub static SPECS: &[Spec] = &[
     SOTF_STATE,
     SOTF_GAME,
     SOTF_WEATHER,
+    SOTF_WORLD,
     SOTF_ITEMS,
     DMD,
     CUPHEAD,

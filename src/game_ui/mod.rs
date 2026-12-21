@@ -53,6 +53,7 @@ mod nier;
 mod nioh2;
 mod nightreign;
 mod sims;
+mod sotf;
 mod screens2;
 pub mod stellaris;
 pub use screens2::STORY_BACKUP_REQUEST;

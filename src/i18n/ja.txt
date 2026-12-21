@@ -747,6 +747,71 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# src/game_ui/sotf.rs
+
+Bring back {0}
+= {0}を生き返らせる
+
+Heal {0}
+= {0}を回復させる
+
+Befriend {0}
+= {0}と親友になる
+
+Adds one of this item. Set the count in the list afterwards.
+= このアイテムを1個追加します。個数はあとで一覧で設定してください。
+
+Affection to 100, with no fear or anger left.
+= 好感度を100にし、恐怖と怒りをなくします。
+
+Alive again with full health, energy and water.
+= 体力、エネルギー、水分が満タンの状態で生き返ります。
+
+Already full.
+= すでに満タンです。
+
+Also untick the death in GameStateSaveData.json, in the same folder. The game reads both files.
+= 同じフォルダーの GameStateSaveData.json でも死亡のチェックを外してください。ゲームは両方のファイルを読みます。
+
+Anger
+= 怒り
+
+Each goes from 0 to 100. The save leaves out the ones that are 0.
+= それぞれ0から100までです。0のものはセーブに書かれません。
+
+Fear
+= 恐怖
+
+Health, energy and hydration to 100.
+= 体力、エネルギー、水分を100にします。
+
+Kelvin
+= ケルビン
+
+Virginia
+= バージニア
+
+Kelvin and Virginia aren't in this save yet.
+= このセーブにはまだケルビンとバージニアがいません。
+
+Kelvin is dead
+= ケルビンは死亡
+
+Virginia is dead
+= バージニアは死亡
+
+SaveData.json. How Kelvin and Virginia are doing.
+= SaveData.json。ケルビンとバージニアの状態。
+
+PlayerStateSaveData.json, PlayerInventorySaveData.json, SaveData.json (open one file at a time)
+= PlayerStateSaveData.json、PlayerInventorySaveData.json、SaveData.json (1つずつ開いてください)
+
+The survivor's needs and inventory are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
+= 生存者の状態と持ち物を表示します。セーブの残りはそのまま保たれます。最大数の -1 はゲームに上限がないことを表します。
+
+Game screens for PlayerStateSaveData.json (health, stamina, hydration, rest, strength) and PlayerInventorySaveData.json (items carried by name, and more to add), with a Max crafting materials button that fills logs, sticks, rocks, bones, cloth, wire, rope, leaves and other materials to the game's own carrying limits. SaveData.json has Kelvin and Virginia: their health, energy and affection, and a button that brings them back if they died
+= PlayerStateSaveData.json (体力、スタミナ、水分、休息、筋力) と PlayerInventorySaveData.json (所持アイテムの名前表示と追加) の画面。丸太、枝、石、骨、布、ワイヤー、ロープ、葉などの素材をゲームの所持上限まで満たすボタン付き。SaveData.json ではケルビンとバージニアの体力、エネルギー、好感度を編集でき、死亡していれば生き返らせるボタンもあります
+
 # src/game_ui/simple/specs/part_02.rs (The Forest)
 
 Fullness (%)
@@ -28713,9 +28778,6 @@ Game screen: your money, with the map, mount, play time and difficulty shown; th
 Game screen: zeni, every unlockable character and form, and the count of every Z-item and Dragon Ball (Budokai Tenkaichi 2 and Sparking! NEO); the obtained flags and the save's checksum are written again. Checked on public saves
 = ゲーム画面: ゼニー、アンロック可能なすべてのキャラクターとフォーム、すべての Z アイテムとドラゴンボールの数 (Budokai Tenkaichi 2 と Sparking! NEO)。入手済みフラグとセーブのチェックサムは書き直されます。公開セーブで確認済みですが
 
-Game screens for PlayerStateSaveData.json (health, stamina, hydration, rest, strength) and PlayerInventorySaveData.json (items carried by name), with a Max crafting materials button that fills logs, sticks, rocks, bones, cloth, wire, rope, leaves and other materials to the game's own carrying limits. The JSON held inside the save's strings is opened and written back as strings. Checked on a public sample save
-= PlayerStateSaveData.json (体力、スタミナ、水分、休息、筋力) と PlayerInventorySaveData.json (所持品を名前別に表示) のゲーム画面。丸太、棒、石、骨、布、ワイヤー、ロープ、葉、その他の素材をゲーム自身の携行上限まで増やす「クラフト素材を最大に」ボタン付き。セーブの文字列に含まれる JSON は開き、文字列として書き戻します。公開サンプルのセーブで確認済みですが
-
 Game screens for the save's own files: Money.json (bank balance, net worth, lifetime earnings), Rank.json (rank, tier, XP), Time.json (days, time of day) and Game.json (organisation name, seed, console). Checked on a public sample save
 = セーブ自身のファイルごとのゲーム画面: Money.json (銀行残高、純資産、通算収益)、Rank.json (ランク、ティア、XP)、Time.json (日数、時刻)、Game.json (組織名、シード、コンソール)。公開サンプルのセーブで確認済みですが
 
@@ -28835,9 +28897,6 @@ PlayerSave<N>.sav (not the QuickSave and GameConfig files)
 
 PlayerSave_N.sav (with dated backups)
 = PlayerSave_N.sav (日付付きのバックアップ付き)
-
-PlayerStateSaveData.json, PlayerInventorySaveData.json (open one file at a time)
-= PlayerStateSaveData.json、PlayerInventorySaveData.json (1 ファイルずつ開きます)
 
 RDR2SAVE0.SAV, REDDEAD2HCOR0.SAV, RDR2ZOMBIESAVE0.SAV … (the PC port's own names)
 = RDR2SAVE0.SAV、REDDEAD2HCOR0.SAV、RDR2ZOMBIESAVE0.SAV … (PC 版独自の名前)
@@ -39900,9 +39959,6 @@ Set how many of each decoration the hunter owns, or add one that isn't there yet
 The item box has no free slot left.
 = アイテムボックスに空きがありません。
 
-Puts one of this item in the box. Set the count in the list afterwards.
-= このアイテムを1個ボックスに入れます。個数はその後リストで設定してください。
-
 Sunbreak items can be added once the save has a Master Rank.
 = サンブレイクのアイテムは、セーブにマスターランクがあれば追加できます。
 
@@ -42102,9 +42158,6 @@ Very large amounts can overflow the game's own limit and wrap around to a negati
 
 Anno 1800 save: the game data is unpacked to read your coins and packed again when you save, which takes a few seconds on a large save.
 = Anno 1800のセーブ：コインを読み取るためにゲームデータを展開し、保存時に再圧縮します。大きなセーブでは数秒かかります。
-
-Only the inventory amounts are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
-= 所持品の個数のみ表示します。セーブの他の部分はそのまま保持されます。最大数が-1の場合、ゲームに上限はありません。
 
 Only the Ark's resources and the Techpriests' levels are shown; the rest of Meta.sav is kept exactly as it was. SaveState.sav (the game's checksum of this file) is updated when you save.
 = アークの資源とテックプリーストのレベルのみ表示します。Meta.savの他の部分はそのまま保持されます。SaveState.sav（このファイルのチェックサム）は保存時に更新されます。

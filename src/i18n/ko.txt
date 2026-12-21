@@ -747,6 +747,71 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# src/game_ui/sotf.rs
+
+Bring back {0}
+= {0} 되살리기
+
+Heal {0}
+= {0} 회복시키기
+
+Befriend {0}
+= {0}와(과) 친해지기
+
+Adds one of this item. Set the count in the list afterwards.
+= 이 아이템을 1개 추가합니다. 개수는 이후 목록에서 설정하세요.
+
+Affection to 100, with no fear or anger left.
+= 호감도를 100으로 올리고 두려움과 분노를 없앱니다.
+
+Alive again with full health, energy and water.
+= 체력, 에너지, 수분이 가득 찬 상태로 되살아납니다.
+
+Already full.
+= 이미 가득 찼습니다.
+
+Also untick the death in GameStateSaveData.json, in the same folder. The game reads both files.
+= 같은 폴더의 GameStateSaveData.json에서도 사망 표시를 해제하세요. 게임은 두 파일을 모두 읽습니다.
+
+Anger
+= 분노
+
+Each goes from 0 to 100. The save leaves out the ones that are 0.
+= 각 값은 0부터 100까지입니다. 0인 값은 세이브에 기록되지 않습니다.
+
+Fear
+= 두려움
+
+Health, energy and hydration to 100.
+= 체력, 에너지, 수분을 100으로 올립니다.
+
+Kelvin
+= 켈빈
+
+Virginia
+= 버지니아
+
+Kelvin and Virginia aren't in this save yet.
+= 이 세이브에는 아직 켈빈과 버지니아가 없습니다.
+
+Kelvin is dead
+= 켈빈 사망
+
+Virginia is dead
+= 버지니아 사망
+
+SaveData.json. How Kelvin and Virginia are doing.
+= SaveData.json. 켈빈과 버지니아의 상태입니다.
+
+PlayerStateSaveData.json, PlayerInventorySaveData.json, SaveData.json (open one file at a time)
+= PlayerStateSaveData.json, PlayerInventorySaveData.json, SaveData.json (한 번에 하나씩 여세요)
+
+The survivor's needs and inventory are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
+= 생존자의 상태와 소지품을 표시하며, 세이브의 나머지는 그대로 유지됩니다. 최대 수량 -1은 게임에 제한이 없다는 뜻입니다.
+
+Game screens for PlayerStateSaveData.json (health, stamina, hydration, rest, strength) and PlayerInventorySaveData.json (items carried by name, and more to add), with a Max crafting materials button that fills logs, sticks, rocks, bones, cloth, wire, rope, leaves and other materials to the game's own carrying limits. SaveData.json has Kelvin and Virginia: their health, energy and affection, and a button that brings them back if they died
+= PlayerStateSaveData.json(체력, 기력, 수분, 휴식, 근력)과 PlayerInventorySaveData.json(소지 아이템 이름 표시 및 추가) 화면. 통나무, 막대기, 돌, 뼈, 천, 전선, 밧줄, 잎 등 재료를 게임의 소지 한도까지 채우는 버튼이 있습니다. SaveData.json에는 켈빈과 버지니아의 체력, 에너지, 호감도와 죽었을 때 되살리는 버튼이 있습니다
+
 # src/game_ui/simple/specs/part_02.rs (The Forest)
 
 Fullness (%)
@@ -28715,9 +28780,6 @@ Game screen: your money, with the map, mount, play time and difficulty shown; th
 Game screen: zeni, every unlockable character and form, and the count of every Z-item and Dragon Ball (Budokai Tenkaichi 2 and Sparking! NEO); the obtained flags and the save's checksum are written again. Checked on public saves
 = 게임 화면: 제니, 해금 가능한 모든 캐릭터와 폼, 모든 Z 아이템과 드래곤볼의 개수(Budokai Tenkaichi 2 및 Sparking! NEO). 획득 플래그와 세이브의 체크섬이 다시 기록됩니다. 공개 세이브로 확인했으며
 
-Game screens for PlayerStateSaveData.json (health, stamina, hydration, rest, strength) and PlayerInventorySaveData.json (items carried by name), with a Max crafting materials button that fills logs, sticks, rocks, bones, cloth, wire, rope, leaves and other materials to the game's own carrying limits. The JSON held inside the save's strings is opened and written back as strings. Checked on a public sample save
-= PlayerStateSaveData.json(체력, 스태미나, 수분, 휴식, 힘)과 PlayerInventorySaveData.json(소지한 아이템, 이름 기준)용 게임 화면. 제작 재료 최대로 버튼은 통나무, 막대기, 돌, 뼈, 천, 철사, 밧줄, 나뭇잎 등 재료를 게임 자체의 소지 한도까지 채웁니다. 세이브의 문자열 안에 들어 있는 JSON은 열었다가 문자열로 다시 기록합니다. 공개 샘플 세이브로 확인했으며
-
 Game screens for the save's own files: Money.json (bank balance, net worth, lifetime earnings), Rank.json (rank, tier, XP), Time.json (days, time of day) and Game.json (organisation name, seed, console). Checked on a public sample save
 = 세이브 자체 파일용 게임 화면: Money.json(은행 잔액, 순자산, 누적 수입), Rank.json(랭크, 티어, XP), Time.json(일수, 시간대), Game.json(조직 이름, 시드, 콘솔). 공개 샘플 세이브로 확인했으며
 
@@ -28837,9 +28899,6 @@ PlayerSave<N>.sav (not the QuickSave and GameConfig files)
 
 PlayerSave_N.sav (with dated backups)
 = PlayerSave_N.sav (날짜가 붙은 백업 포함)
-
-PlayerStateSaveData.json, PlayerInventorySaveData.json (open one file at a time)
-= PlayerStateSaveData.json, PlayerInventorySaveData.json (한 번에 파일 하나씩 여세요)
 
 RDR2SAVE0.SAV, REDDEAD2HCOR0.SAV, RDR2ZOMBIESAVE0.SAV … (the PC port's own names)
 = RDR2SAVE0.SAV, REDDEAD2HCOR0.SAV, RDR2ZOMBIESAVE0.SAV … (PC 버전 고유의 이름)
@@ -39915,9 +39974,6 @@ Set how many of each decoration the hunter owns, or add one that isn't there yet
 The item box has no free slot left.
 = 아이템 상자에 빈 칸이 없습니다.
 
-Puts one of this item in the box. Set the count in the list afterwards.
-= 이 아이템을 상자에 1개 넣습니다. 개수는 그다음 목록에서 정하세요.
-
 Sunbreak items can be added once the save has a Master Rank.
 = 선브레이크 아이템은 세이브에 마스터 랭크가 있으면 추가할 수 있습니다.
 
@@ -42117,9 +42173,6 @@ Very large amounts can overflow the game's own limit and wrap around to a negati
 
 Anno 1800 save: the game data is unpacked to read your coins and packed again when you save, which takes a few seconds on a large save.
 = Anno 1800 세이브: 코인을 읽기 위해 게임 데이터의 압축을 풀고 저장할 때 다시 압축합니다. 큰 세이브는 몇 초 걸립니다.
-
-Only the inventory amounts are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
-= 인벤토리 수량만 표시하며 세이브의 나머지는 그대로 유지합니다. 최대 수량 -1은 게임에 제한이 없다는 뜻입니다.
 
 Only the Ark's resources and the Techpriests' levels are shown; the rest of Meta.sav is kept exactly as it was. SaveState.sav (the game's checksum of this file) is updated when you save.
 = 아크의 자원과 테크프리스트의 레벨만 표시하며 Meta.sav의 나머지는 그대로 유지합니다. SaveState.sav(이 파일에 대한 게임의 체크섬)는 저장할 때 갱신됩니다.
