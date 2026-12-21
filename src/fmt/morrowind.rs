@@ -339,7 +339,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             if knows {
                 b.info(&["Spells", school, name], true);
             } else {
-                b.tick(&["Spells", school, name], format!("S{id}"));
+                b.choose(&["Spells", school, name], format!("S{id}"));
             }
         }
     }

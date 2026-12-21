@@ -519,7 +519,7 @@ impl<'a> Builder<'a> {
 
     /// A box to tick for something the file doesn't hold yet (a spell to learn), now unticked:
     /// when it's ticked, `tag` and "true" go to the `Post` step.
-    pub fn tick(&mut self, path: &[&str], tag: String) {
+    pub fn choose(&mut self, path: &[&str], tag: String) {
         let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
         let id = self.leaves.len();
         self.leaves.push(Leaf { at: 0, kind: Kind::B8, big_endian: false, range: None, names: None, also: vec![], also_as: vec![], also_less: vec![], values: None, tag: Some(tag.into()), bits: None });

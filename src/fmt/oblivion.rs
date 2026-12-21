@@ -588,7 +588,7 @@ fn list_spells(b: &mut Builder, known: &[u32], made: &HashMap<u32, String>, add:
             if knows {
                 b.info(&["Spells", school, name], true);
             } else {
-                b.tick(&["Spells", school, name], format!("S{id:X}"));
+                b.choose(&["Spells", school, name], format!("S{id:X}"));
             }
         }
     }
