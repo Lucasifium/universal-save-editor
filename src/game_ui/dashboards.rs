@@ -226,7 +226,9 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
     }
     let mut groups = keys(cx, "/Perks");
     if !groups.is_empty() {
+        // Fallout 4's groups; Skyrim has one per skill, A to Z.
         const PERKS: [&str; 4] = ["Perks", "Magazines", "Bobbleheads", "Companions"];
+        let skyrim = cx.get("/Perks/Smithing").is_some();
         groups.sort_by_key(|g| PERKS.iter().position(|o| o == g).unwrap_or(PERKS.len()));
         panel(ui, "Perks", |ui| {
             let shown: Vec<String> = groups
@@ -235,7 +237,8 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
                     "Magazines" => tr("Magazines"),
                     "Bobbleheads" => tr("Bobbleheads"),
                     "Companions" => tr("Companions"),
-                    _ => tr("Perks"),
+                    "Perks" => tr("Perks"),
+                    skill => crate::i18n::tr_any(skill),
                 })
                 .map(str::to_string)
                 .collect();
@@ -244,6 +247,10 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
             let mut rows: Vec<(String, String)> = keys(cx, &base).into_iter().map(|k| (k.clone(), join(&base, &k))).collect();
             super::sort_by_name(&mut rows);
             egui::ScrollArea::vertical().show_list(ui, ("beth_perks_s", t), 300.0, |ui| super::fit_rows(ui, cx, ("beth_pk", t), &rows, 90.0, 84.0));
+            if skyrim {
+                ui.weak(tr("A perk can be raised to its top rank. This uses no perk points, and ranks can't be taken away. Skill and perk requirements aren't checked. Vampire Lord and werewolf perks aren't listed."));
+                return;
+            }
             ui.weak(tr("The rank of each base-game perk; for a magazine, the issues read. A perk of the S.P.E.C.I.A.L. chart can be raised to its top rank (it uses no perk points, and ranks can't be taken away), and so can the issues read of a magazine whose issues all raise one perk. Level and S.P.E.C.I.A.L. requirements aren't checked. Perks from add-ons aren't listed."));
         });
     }

@@ -747,6 +747,19 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# src/fmt/bethesda.rs, src/game_ui/dashboards.rs
+
+Gold, skills and the number of each carried item can be changed.
+= Altın, beceriler ve taşınan her eşyanın sayısı değiştirilebilir.
+
+Skills can be changed. Items and gold can't be read in this save.
+= Beceriler değiştirilebilir. Bu kayıtta eşyalar ve altın okunamıyor.
+
+Gold and the number of each carried item can be changed. Skills can't be changed here.
+= Altın ve taşınan her eşyanın adedi değiştirilebilir. Beceriler burada değiştirilemez.
+
+A perk can be raised to its top rank. This uses no perk points, and ranks can't be taken away. Skill and perk requirements aren't checked. Vampire Lord and werewolf perks aren't listed.
+= Bir avantaj en yüksek derecesine kadar yükseltilebilir. Bu, avantaj puanı harcamaz ve dereceler geri alınamaz. Beceri ve avantaj koşulları denetlenmez. Vampir Lordu ve kurt adam avantajları listelenmez.
 Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
 = Para, sosyal nitelikler, sırdaş rütbeleri, eşyalar, Joker'in Persona'ları ve rehber ile her Phantom Thief'in seviyesi, istatistikleri ve yetenekleri.
 
@@ -27995,9 +28008,6 @@ Game screen: drachmae, XP, ability points and hard leather. The save is unscramb
 Game screen: each character's health, attack, defence, special bars and skill slots. The encrypted save is opened and its checksum kept right. Checked on a public save
 = Oyun ekranı: her karakterin sağlığı, saldırısı, savunması, özel çubukları ve yetenek slotları. Şifreli kayıt açılır ve sağlama toplamı doğru tutulur. Herkese açık bir kayıtta denetlendi
 
-Game screen: each character's name, soul level, souls, humanity and the eight attributes, with HP and stamina shown (the item list of this edition is not read yet). The save's MD5 checksums are rewritten. Checked on a public save (the character stats read as plausible values and a changed save keeps its checksums)
-= Oyun ekranı: her karakterin adı, ruh seviyesi, ruhları, insanlığı ve sekiz niteliği, HP ve dayanıklılık gösterilerek (bu sürümün eşya listesi henüz okunmuyor). Kaydın MD5 sağlama toplamları yeniden yazılır. Herkese açık bir kayıtta denetlendi (karakter istatistikleri makul değerler olarak okundu ve değiştirilmiş bir kayıt sağlama toplamlarını korur)
-
 Game screen: each custom character's level, experience, attribute points and the six attributes. Checked on a public save
 = Oyun ekranı: her özel karakterin seviyesi, deneyimi, nitelik puanları ve altı niteliği. Herkese açık bir kayıtta denetlendi
 
@@ -37086,9 +37096,6 @@ Unlock base game bonfires
 Unlock DLC bonfires
 = DLC ateşlerinin kilidini aç
 
-A ticked area has all its bonfires lit, so you can warp to them. Areas marked (DLC) need the DLC. An area with only some bonfires lit shows unticked.
-= İşaretli bir bölgenin tüm ateşleri yanar, böylece oralara ışınlanabilirsiniz. (DLC) ile işaretli bölgeler için DLC gerekir. Yalnızca bazı ateşleri yanan bir bölge işaretsiz görünür.
-
 A ticked boss is marked defeated: the fight is gone and its rewards and story steps don't happen, so quests that wait for a boss can get stuck. Unticking brings the boss back to fight again.
 = İşaretli bir patron yenilmiş sayılır: dövüş ortadan kalkar, ödülleri ve hikâye adımları gerçekleşmez; bu yüzden bir patronu bekleyen görevler takılabilir. İşareti kaldırmak patronu yeniden dövüşmek için geri getirir.
 
@@ -39218,9 +39225,6 @@ Arrows and bolts
 Potions and food
 = İksirler ve yiyecek
 
-Gold and the number of each carried item can be changed. Skills and perks can't be changed here.
-= Altın ve taşınan her eşyanın adedi değiştirilebilir. Beceriler ve yetenekler burada değiştirilemez.
-
 How many of each item the character carries. Items without a name (weapons, armour, books, items from mods) are shown by the game's item number. Quest items are shown but can't be changed.
 = Karakterin her eşyadan kaç tane taşıdığı. Adı olmayan eşyalar (silahlar, zırhlar, kitaplar, mod eşyaları) oyunun eşya numarasıyla gösterilir. Görev eşyaları gösterilir ama değiştirilemez.
 
@@ -39609,12 +39613,6 @@ Enchanting
 
 Each skill's level, 15 to 100. The Skill Increases statistic moves with it; the character's level and perk points don't change.
 = Her becerinin seviyesi, 15 ile 100 arası. "Skill Increases" istatistiği de birlikte değişir; karakterin seviyesi ve yetenek puanları değişmez.
-
-Gold, skills and the number of each carried item can be changed. Perks can't be changed here.
-= Altın, beceriler ve taşınan her eşyanın sayısı değiştirilebilir. Avantajlar burada değiştirilemez.
-
-Skills can be changed. Items, gold and perks can't be read in this save.
-= Beceriler değiştirilebilir. Bu kayıtta eşyalar, altın ve avantajlar okunamıyor.
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves
 = Oyun ekranı: gil, hikâye ilerlemesi ve Triple Triad kaydı, grubun deneyimi, HP'si ve istatistik bonusları, depolanmış tüm büyüler, Guardian Force'lar, çanta ve Triple Triad kartları (2000 PC sürümünün kayıtları da). Kayıt açılıp yeniden paketlenir ve CRC değeri yeniden yazılır. Herkese açık kayıtlarda denendi
@@ -40848,6 +40846,102 @@ Learn
 
 Learn ability
 = Yetenek öğren
+
+Estus Flasks
+= Estus mataraları
+
+Estus Flask uses
+= Estus matarası kullanımı
+
+Ashen Estus Flask uses
+= Kül Estus matarası kullanımı
+
+Flask level
+= Matara seviyesi
+
+The two flasks share up to 15 uses. A new number counts from your next rest at a bonfire. Both flasks have the same level, up to +10.
+= İki matara en fazla 15 kullanımı paylaşır. Yeni sayı, bir ateşte bir sonraki dinlenmenizden itibaren geçerli olur. İki mataranın seviyesi aynıdır, en fazla +10.
+
+Attuned spells
+= Uyumlanan büyüler
+
+Attunement slot {0}
+= Büyü yuvası {0}
+
+Your Attunement is too low to attune a spell. Raise it to get the first slot.
+= Attunement değeriniz büyü uyumlamak için çok düşük. İlk yuvayı almak için yükseltin.
+
+Pick from the spells you carry. Your Attunement decides how many slots you have. A spell stays in your items while it is attuned.
+= Taşıdığınız büyülerden seçin. Kaç yuvanız olduğunu Attunement belirler. Uyumlanan bir büyü eşyalarınızda kalır.
+
+A ticked bonfire is lit, so you can warp to it. Areas marked (DLC) need the DLC.
+= İşaretli bir ateş yanar, böylece oraya ışınlanabilirsiniz. (DLC) ile işaretli bölgeler için DLC gerekir.
+
+A ticked gesture is unlocked, so you can pick it in the gesture menu.
+= İşaretli bir jestin kilidi açıktır, jest menüsünden seçebilirsiniz.
+
+Unlock every gesture
+= Tüm jestlerin kilidini aç
+
+Items, Key items, Storage, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's level and infusion, or pick something for one of the empty slots at the end to add it.
+= Eşyalar, Anahtar eşyalar, Depo, Silahlar, Zırhlar ve Yüzükler sahip olduklarınızı listeler: bir eşyayı ya da miktarını, bir silahın seviyesini ve aşılamasını değiştirin ya da sondaki boş yuvalardan birine bir şey seçerek ekleyin.
+
+Soul level, HP, FP and Stamina are worked out from your attributes.
+= Ruh seviyesi, HP, FP ve dayanıklılık niteliklerinizden hesaplanır.
+
+The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
+= Yükleme ekranı, oyun içinde kaydedene kadar eski seviyeyi göstermeye devam eder. Kaydetmeden önce oyunu kapatın. Başka bir karakter yuvası seçmek için Araçlar › Bu arşivdeki başka bir dosyayı aç komutunu kullanın.
+
+Rings
+= Yüzükler
+
+Talismans
+= Tılsımlar
+
+Ashes of War
+= Savaş külleri
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 13 characters.
+= Yeni isim, karakteri yükleyip kaydettiğinde oyunda görünür; o zamana kadar karakter listesi eskisini gösterebilir. En fazla 13 karakter.
+
+Covenant
+= Antlaşma
+
+Covenants
+= Antlaşmalar
+
+Each one gives 20 Estus.
+= Her biri 20 Estus verir.
+
+Kindle every lit bonfire
+= Yanan tüm ateşleri harla
+
+The Estus Flask goes up to +7. A higher level restores more HP.
+= Estus matarası en fazla +7 olur. Seviye yükseldikçe daha çok HP yeniler.
+
+The bonfires you have lit in the maps you have been to. 0 is lit (5 Estus) and 3 is kindled as far as it goes (20 Estus).
+= Gittiğiniz haritalarda yaktığınız ateşler. 0 yanan ateştir (5 Estus), 3 ise sonuna kadar harlanmış ateştir (20 Estus).
+
+What you have offered to each covenant decides your rank in it. Rewards for a rank are still given by the covenant in the game.
+= Her antlaşmaya sunduklarınız oradaki rütbenizi belirler. Rütbe ödüllerini yine oyunda antlaşma verir.
+
+Worked out from your attributes.
+= Niteliklerinizden hesaplanır.
+
+Soul level, HP and Stamina are worked out from your attributes.
+= Ruh seviyesi, HP ve dayanıklılık niteliklerinizden hesaplanır.
+
+Items, Key items, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
+= Eşyalar, Anahtar eşyalar, Silahlar, Zırhlar ve Yüzükler sahip olduklarınızı listeler: bir eşyayı ya da miktarını, bir silahın veya zırhın seviyesini, bir silahın aşılamasını değiştirin ya da sondaki boş yuvalardan birine bir şey seçerek ekleyin.
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 14 characters.
+= Yeni isim, karakteri yükleyip kaydettiğinde oyunda görünür; o zamana kadar karakter listesi eskisini gösterebilir. En fazla 14 karakter.
+
+Soul level is worked out from your attributes.
+= Ruh seviyesi niteliklerinizden hesaplanır.
+
+Items, Item box, Weapons, Armor, Rings and Key items list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
+= Eşyalar, Eşya sandığı, Silahlar, Zırhlar, Yüzükler ve Anahtar eşyalar sahip olduklarınızı listeler: bir eşyayı ya da miktarını, bir silahın veya zırhın seviyesini, bir silahın aşılamasını değiştirin ya da sondaki boş yuvalardan birine bir şey seçerek ekleyin.
 
 # src/game_ui/simple/classic_specs.rs
 

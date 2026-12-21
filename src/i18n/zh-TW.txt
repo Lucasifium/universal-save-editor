@@ -747,6 +747,19 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜尋驅動器
 
+# src/fmt/bethesda.rs, src/game_ui/dashboards.rs
+
+Gold, skills and the number of each carried item can be changed.
+= 可以修改金幣、技能以及攜帶的每種物品的數量。
+
+Skills can be changed. Items and gold can't be read in this save.
+= 可以修改技能。無法讀取此存檔中的物品和金幣。
+
+Gold and the number of each carried item can be changed. Skills can't be changed here.
+= 可以變更金幣和攜帶的每種物品的數量。技能無法在此變更。
+
+A perk can be raised to its top rank. This uses no perk points, and ranks can't be taken away. Skill and perk requirements aren't checked. Vampire Lord and werewolf perks aren't listed.
+= 特長可以提升到最高等級。不消耗特技點，等級也無法降低。不檢查技能和前置特長的要求。吸血鬼領主和狼人的特長不會列出。
 Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
 = 金錢、社會能力、協力者等級、物品、Joker 的人格面具和人格面具全書，以及每位怪盜團成員的等級、屬性與技能。
 
@@ -28053,9 +28066,6 @@ Game screen: drachmae, XP, ability points and hard leather. The save is unscramb
 Game screen: each character's health, attack, defence, special bars and skill slots. The encrypted save is opened and its checksum kept right. Checked on a public save
 = 遊戲畫面：每位角色的生命值、攻擊、防禦、特殊條和技能槽。加密的存檔會被開啟，並保持其總和檢查碼正確。已在公開存檔上檢查
 
-Game screen: each character's name, soul level, souls, humanity and the eight attributes, with HP and stamina shown (the item list of this edition is not read yet). The save's MD5 checksums are rewritten. Checked on a public save (the character stats read as plausible values and a changed save keeps its checksums)
-= 遊戲畫面：每位角色的名稱、靈魂等級、souls、humanity 和八項屬性，並顯示 HP 和耐力（此版本的物品清單暫未讀取）。存檔的 MD5 總和檢查碼會重新寫入。已在公開存檔上檢查（角色屬性讀取為合理數值，且修改後的存檔保持總和檢查碼有效）
-
 Game screen: each custom character's level, experience, attribute points and the six attributes. Checked on a public save
 = 遊戲畫面：每個自定義角色的等級、經驗、屬性點和六項屬性。已在公開存檔上檢查
 
@@ -37138,9 +37148,6 @@ Unlock base game bonfires
 Unlock DLC bonfires
 = 解鎖 DLC 篝火
 
-A ticked area has all its bonfires lit, so you can warp to them. Areas marked (DLC) need the DLC. An area with only some bonfires lit shows unticked.
-= 勾選的區域所有篝火都會被點燃，你可以傳送過去。標有 (DLC) 的區域需要 DLC。只點燃了部分篝火的區域顯示為未勾選。
-
 A ticked boss is marked defeated: the fight is gone and its rewards and story steps don't happen, so quests that wait for a boss can get stuck. Unticking brings the boss back to fight again.
 = 勾選的首領會被標記為已擊敗：戰鬥不再出現，獎勵和劇情步驟也不會發生，因此等待該首領的任務可能卡住。取消勾選會讓首領回來，可以再次挑戰。
 
@@ -39270,9 +39277,6 @@ Arrows and bolts
 Potions and food
 = 藥水和食物
 
-Gold and the number of each carried item can be changed. Skills and perks can't be changed here.
-= 可以變更金幣和攜帶的每種物品的數量。技能和天賦無法在此變更。
-
 How many of each item the character carries. Items without a name (weapons, armour, books, items from mods) are shown by the game's item number. Quest items are shown but can't be changed.
 = 角色攜帶的每種物品的數量。沒有名稱的物品（武器、護甲、書籍、模組物品）以遊戲的物品編號顯示。任務物品會顯示，但無法變更。
 
@@ -39661,12 +39665,6 @@ Enchanting
 
 Each skill's level, 15 to 100. The Skill Increases statistic moves with it; the character's level and perk points don't change.
 = 每項技能的等級，15 到 100。統計項「Skill Increases」會隨之變化；角色等級和特長點數不變。
-
-Gold, skills and the number of each carried item can be changed. Perks can't be changed here.
-= 可以修改金幣、技能以及攜帶的每種物品的數量。特長無法在此修改。
-
-Skills can be changed. Items, gold and perks can't be read in this save.
-= 可以修改技能。無法讀取此存檔中的物品、金幣和特長。
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves
 = 遊戲畫面：金幣（Gil）、劇情進度與 Triple Triad 戰績、隊伍的經驗值、HP 與屬性加成、所有已儲備的魔法、守護神（GF）、背包與 Triple Triad 卡牌（也支援 2000 年 PC 版的存檔）。存檔會先解壓縮再重新壓縮，並重新寫入 CRC。已在公開存檔上檢查
@@ -40900,6 +40898,102 @@ Learn
 
 Learn ability
 = 學習技能
+
+Estus Flasks
+= 原素瓶
+
+Estus Flask uses
+= 原素瓶使用次數
+
+Ashen Estus Flask uses
+= 原素灰瓶使用次數
+
+Flask level
+= 原素瓶強化等級
+
+The two flasks share up to 15 uses. A new number counts from your next rest at a bonfire. Both flasks have the same level, up to +10.
+= 兩個瓶子共用最多 15 次使用次數。新的次數從下次在篝火休息時生效。兩個瓶子的強化等級相同，最高 +10。
+
+Attuned spells
+= 已記憶的法術
+
+Attunement slot {0}
+= 記憶空格 {0}
+
+Your Attunement is too low to attune a spell. Raise it to get the first slot.
+= 調和太低，無法記憶法術。提高它即可獲得第一個空格。
+
+Pick from the spells you carry. Your Attunement decides how many slots you have. A spell stays in your items while it is attuned.
+= 從攜帶的法術中選擇。空格數量由調和決定。已記憶的法術會留在物品中。
+
+A ticked bonfire is lit, so you can warp to it. Areas marked (DLC) need the DLC.
+= 勾選的篝火會被點燃，你可以傳送過去。標有 (DLC) 的區域需要 DLC。
+
+A ticked gesture is unlocked, so you can pick it in the gesture menu.
+= 勾選的手勢已解鎖，可以在手勢選單中選擇。
+
+Unlock every gesture
+= 解鎖全部手勢
+
+Items, Key items, Storage, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's level and infusion, or pick something for one of the empty slots at the end to add it.
+= 物品、關鍵物品、儲存、武器、防具和戒指列出你擁有的東西：可以更改物品或數量、武器的強化等級和灌注，也可以在末尾的空欄位中選擇物品來新增。
+
+Soul level, HP, FP and Stamina are worked out from your attributes.
+= 靈魂等級、HP、FP 和耐力由屬性得出。
+
+The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
+= 在遊戲內存檔之前，載入畫面仍顯示舊等級。儲存前請關閉遊戲。要選擇其他角色欄位，請使用 工具 › 開啟此壓縮包中的其他檔案。
+
+Rings
+= 戒指
+
+Talismans
+= 護符
+
+Ashes of War
+= 戰灰
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 13 characters.
+= 新名字會在你載入並儲存角色後顯示於遊戲中；在此之前角色清單可能仍顯示舊名字。最多 13 個字元。
+
+Covenant
+= 誓約
+
+Covenants
+= 所有誓約
+
+Each one gives 20 Estus.
+= 每個篝火補充 20 次原素瓶。
+
+Kindle every lit bonfire
+= 將所有已點燃的篝火傳火
+
+The Estus Flask goes up to +7. A higher level restores more HP.
+= 原素瓶最高 +7。等級越高，恢復的 HP 越多。
+
+The bonfires you have lit in the maps you have been to. 0 is lit (5 Estus) and 3 is kindled as far as it goes (20 Estus).
+= 你在去過的地圖中點燃的篝火。0 表示已點燃（原素瓶 5 次），3 表示傳火到最高（原素瓶 20 次）。
+
+What you have offered to each covenant decides your rank in it. Rewards for a rank are still given by the covenant in the game.
+= 向各誓約獻上的數量決定你在其中的等級。等級獎勵仍由遊戲中的誓約發放。
+
+Worked out from your attributes.
+= 由屬性得出。
+
+Soul level, HP and Stamina are worked out from your attributes.
+= 靈魂等級、HP 和耐力由屬性得出。
+
+Items, Key items, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
+= 物品、關鍵物品、武器、防具和戒指列出你擁有的東西：可以更改物品或數量、武器和防具的強化等級、武器的灌注，也可以在末尾的空欄位中選擇物品來新增。
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 14 characters.
+= 新名字會在你載入並儲存角色後顯示於遊戲中；在此之前角色清單可能仍顯示舊名字。最多 14 個字元。
+
+Soul level is worked out from your attributes.
+= 靈魂等級由屬性得出。
+
+Items, Item box, Weapons, Armor, Rings and Key items list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
+= 物品、物品箱、武器、防具、戒指和關鍵物品列出你擁有的東西：可以更改物品或數量、武器和防具的強化等級、武器的灌注，也可以在末尾的空欄位中選擇物品來新增。
 
 # src/game_ui/simple/classic_specs.rs
 
