@@ -69,7 +69,7 @@ fn subs(d: &[u8], start: usize, len: usize) -> Vec<([u8; 4], usize, usize)> {
     while at + 8 <= end {
         let Ok(tag) = <[u8; 4]>::try_from(&d[at..at + 4]) else { break };
         let Some(size) = u32at(d, at + 4) else { break };
-        if at + 8 + size > end {
+        if (at + 8).saturating_add(size) > end {
             break;
         }
         out.push((tag, at + 8, size));

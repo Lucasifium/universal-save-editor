@@ -1,0 +1,61 @@
+name = "Torment: Tides of Numenera"
+tab = "Party"
+accent = [70, 130, 170]
+kind = "Torment: Tides of Numenera save"
+markers = ["/Party"]
+subtitle = '''<save name>.ttn from %USERPROFILE%\AppData\LocalLow\InXile Entertainment\Torment\Saves. The base value of a pool is its full size before bonuses from gear and effects. Supplies you already carry can be changed. Close the game first.'''
+tiles = [
+    ["Shins", "/Shins"],
+]
+
+[[sections]]
+title = "Party money"
+rows = [
+    ["Shins", "/Shins"],
+]
+
+[[tables]]
+title = "Party members"
+path = "/Party"
+name = ["/Name"]
+cols = [
+    ["Tier", "/Tier"],
+    ["XP to spend", "/XP to spend"],
+    ["Health", "/Health"],
+    ["Might", "/Might"],
+    ["Speed", "/Speed"],
+    ["Intellect", "/Intellect"],
+]
+
+[[tables]]
+title = "Base stats"
+path = "/Party"
+name = ["/Name"]
+cols = [
+    ["Health (base)", "/Health (base)"],
+    ["Might (base)", "/Might (base)"],
+    ["Speed (base)", "/Speed (base)"],
+    ["Intellect (base)", "/Intellect (base)"],
+]
+
+[[tables]]
+title = "Companions outside the party"
+path = "/Away"
+name = ["/Name"]
+cols = [
+    ["Tier", "/Tier"],
+    ["XP to spend", "/XP to spend"],
+    ["Health", "/Health"],
+    ["Health (base)", "/Health (base)"],
+    ["Might", "/Might"],
+    ["Might (base)", "/Might (base)"],
+    ["Speed", "/Speed"],
+    ["Speed (base)", "/Speed (base)"],
+    ["Intellect", "/Intellect"],
+    ["Intellect (base)", "/Intellect (base)"],
+]
+
+[[lists]]
+title = "Supplies"
+path = "/Supplies"
+shape = "map"

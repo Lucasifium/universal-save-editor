@@ -1,0 +1,43 @@
+name = "Vampyr"
+tab = "Character"
+accent = [150, 40, 45]
+kind = "Vampyr save"
+markers = ["/Player/Shillings"]
+subtitle = '''GameSave_Slot<n>.sav from %LOCALAPPDATA%\AVGame\Saved\SaveGames. The level goes up when you spend XP in the game. Items are listed once you have carried them. Close the game first.'''
+tiles = [
+    ["Shillings", "/Player/Shillings"],
+    ["XP to spend", "/Player/XP to spend"],
+    ["Level", "/Player/Level"],
+]
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Shillings", "/Player/Shillings"],
+    ["XP to spend", "/Player/XP to spend"],
+    ["Level", "/Player/Level"],
+    ["Health", "/Player/Health"],
+    ["Blood level", "/Player/Blood"],
+    ["Deaths", "/Player/Deaths"],
+    ["Skill resets", "/Player/Skill resets"],
+]
+
+[[lists]]
+title = "Consumables"
+path = "/Consumables"
+shape = "map"
+
+[[lists]]
+title = "Ammunition"
+path = "/Ammunition"
+shape = "map"
+
+[[lists]]
+title = "Crafting materials"
+path = "/Materials"
+shape = "map"
+
+[[lists]]
+title = "Scrap and valuables"
+path = "/Scrap"
+shape = "map"

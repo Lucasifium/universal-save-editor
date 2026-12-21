@@ -349,7 +349,7 @@ fn classes(d: &[u8], from: usize, to: usize) -> Option<Vec<Class>> {
         if n == 0x7F {
             n = 0;
         }
-        let mut fields = Vec::with_capacity(n);
+        let mut fields = Vec::with_capacity(n.min(4096));
         for _ in 0..n {
             let l = vi_be(d, &mut p)?;
             let f = String::from_utf8_lossy(d.get(p..p.checked_add(l)?)?).into_owned();

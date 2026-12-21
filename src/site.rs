@@ -889,7 +889,7 @@ fn pokemon_body(rows: &[(String, String)], pages: &[(&str, String)]) -> String {
 <p>Red, Blue and Yellow; Gold, Silver and Crystal; Ruby, Sapphire, Emerald, FireRed and LeafGreen.</p>
 <div class="card">{gen13}</div>
 <h2>Generations IV to IX</h2>
-<p>Diamond, Pearl and Platinum; HeartGold and SoulSilver; Black and White, Black 2 and White 2; X and Y; Omega Ruby and Alpha Sapphire; Sun and Moon, Ultra Sun and Ultra Moon; Sword and Shield; Scarlet and Violet.</p>
+<p>Diamond, Pearl and Platinum; HeartGold and SoulSilver; Black and White, Black 2 and White 2; X and Y; Omega Ruby and Alpha Sapphire; Sun and Moon, Ultra Sun and Ultra Moon; Let's Go, Pikachu! and Let's Go, Eevee!; Sword and Shield; Scarlet and Violet.</p>
 <div class="card">{gen49}</div>
 <h2>How to edit your Pokémon save</h2>
 <ol>
@@ -911,8 +911,8 @@ fn pokemon_body(rows: &[(String, String)], pages: &[(&str, String)]) -> String {
 <p>Pokémon is a trademark of its owners. This editor is not affiliated with or endorsed by them.</p>
 <p><a href="../#games">See all {n} supported games</a></p>
 "#,
-        gen13 = row("Pokémon (Gen I"),
-        gen49 = row("Pokémon (Gen IV"),
+        gen13 = row("Pokémon (Gen I–"),
+        gen49 = row("Pokémon (Gen IV–"),
         n = crate::games::count_label(),
     )
 }
@@ -1402,6 +1402,8 @@ fn live_queue_names(skip: &[String], exists: &dyn Fn(&str) -> bool) -> Vec<Strin
 #[test]
 #[ignore]
 fn build_site() {
+    // The newest games on the home page come from the git history, which a shallow clone cuts short.
+    assert!(!std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join(".git/shallow").exists(), "this clone is shallow: run `git fetch --unshallow` first");
     let out = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("docs");
     // Keep the bracketed game count in the README and Cargo.toml current.
     for f in ["README.md", "GAMES.md", "Cargo.toml"] {

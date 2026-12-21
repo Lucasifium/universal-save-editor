@@ -38,7 +38,7 @@ fn fstring(d: &[u8], at: usize) -> Option<(String, usize)> {
         let s = d.get(at + 4..at + 4 + n)?;
         Some((s.iter().take_while(|&&c| c != 0).map(|&c| super::bethesda_cp1252(c)).collect(), at + 4 + n))
     } else {
-        let n = 2 * n.unsigned_abs() as usize;
+        let n = (n.unsigned_abs() as usize).saturating_mul(2);
         let s = d.get(at + 4..at + 4 + n)?;
         let u: Vec<u16> = s.chunks(2).map(|c| u16::from_le_bytes([c[0], c[1]])).take_while(|&x| x != 0).collect();
         Some((String::from_utf16_lossy(&u), at + 4 + n))
@@ -74,7 +74,7 @@ impl<'a> Pkg<'a> {
             let cid = u32_at(d, e)? as i32;
             let class = if cid < 0 { classes.get((-cid - 1) as usize).cloned().unwrap_or_default() } else { String::new() };
             let (size, off) = (u32_at(d, e + 32)? as usize, u32_at(d, e + 36)? as usize);
-            if off + size > d.len() {
+            if off.saturating_add(size) > d.len() {
                 return None;
             }
             exports.push((class, off, size));
