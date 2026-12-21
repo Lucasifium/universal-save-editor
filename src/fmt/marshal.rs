@@ -43,6 +43,9 @@ struct P<'a> {
     pos: usize,
     syms: Vec<String>,
     leaves: Vec<Leaf>,
+    /// How many objects were read so far, and the classes among them, for the links to them.
+    objects: i64,
+    classes: HashMap<i64, String>,
     editable: HashMap<String, usize>,
     /// Inside a Game_Variables or Game_Switches object.
     slots: Slots,
@@ -188,7 +191,13 @@ impl P<'_> {
         }
         let start = self.pos;
         let sub = |key: &str| ptr.map(|p| child(p, key));
-        Ok(match self.byte()? {
+        let tag = self.byte()?;
+        // Everything but these is an object, which a later link names by its place in the file.
+        let object = self.objects;
+        if !matches!(tag, b'0' | b'T' | b'F' | b'i' | b':' | b';' | b'I' | b'e' | b'C' | b'@') {
+            self.objects += 1;
+        }
+        Ok(match tag {
             b'0' => match ptr {
                 Some(p) if essentials::nil_editable(p) => self.leaf(ptr, start, Kind::NilBool, Value::Null),
                 // Entry 0 is never used.
@@ -257,7 +266,8 @@ impl P<'_> {
             b'[' => {
                 let n = self.count()?;
                 let mut out = Vec::with_capacity(n.min(4096));
-                let mut whole = INT_LISTS.contains(&last_key(ptr));
+                // An empty party may be of characters rather than numbers (XP).
+                let mut whole = INT_LISTS.contains(&last_key(ptr)) && (n > 0 || last_key(ptr) != "@actors");
                 for i in 0..n {
                     whole &= self.d.get(self.pos) == Some(&b'i');
                     out.push(self.value(ptr.map(|p| format!("{p}/{i}")).as_deref(), depth + 1)?);
@@ -328,7 +338,11 @@ impl P<'_> {
                 self.symbol()?;
                 self.value(ptr, depth + 1)?
             }
-            b'c' | b'm' | b'M' => Value::String(format!("<class {}>", String::from_utf8_lossy(&self.bytes()?))),
+            b'c' | b'm' | b'M' => {
+                let class = format!("<class {}>", String::from_utf8_lossy(&self.bytes()?));
+                self.classes.insert(object, class.clone());
+                Value::String(class)
+            }
             b'/' => {
                 let src = self.bytes()?;
                 self.byte()?;
@@ -341,7 +355,7 @@ impl P<'_> {
             }
             b'@' => {
                 let i = self.long()?;
-                Value::String(format!("<same object as #{i}>"))
+                Value::String(self.classes.get(&i).cloned().unwrap_or_else(|| format!("<same object as #{i}>")))
             }
             t => return Err(format!("unknown Marshal type 0x{t:02X} at byte {start}")),
         })
@@ -632,7 +646,7 @@ fn relink(d: &[u8], scalars: &HashMap<usize, (usize, Vec<u8>)>, syms: &HashMap<u
             Ok(())
         }
     }
-    let mut w = W { p: P { d, pos: 0, syms: vec![], leaves: vec![], editable: HashMap::new(), slots: Slots::None }, out: Vec::with_capacity(d.len() + 64), scalars, syms, new_syms: HashMap::new() };
+    let mut w = W { p: P { d, pos: 0, syms: vec![], leaves: vec![], objects: 0, classes: HashMap::new(), editable: HashMap::new(), slots: Slots::None }, out: Vec::with_capacity(d.len() + 64), scalars, syms, new_syms: HashMap::new() };
     while w.p.pos < d.len() {
         if w.p.take(2)? != [4, 8] {
             return Err("not Ruby Marshal 4.8".into());
@@ -646,13 +660,15 @@ fn relink(d: &[u8], scalars: &HashMap<usize, (usize, Vec<u8>)>, syms: &HashMap<u
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let mut p = P { d, pos: 0, syms: vec![], leaves: vec![], editable: HashMap::new(), slots: Slots::None };
+    let mut p = P { d, pos: 0, syms: vec![], leaves: vec![], objects: 0, classes: HashMap::new(), editable: HashMap::new(), slots: Slots::None };
     let mut parts = Vec::new();
     while p.pos < d.len() {
         if p.take(2)? != [4, 8] {
             return Err("not Ruby Marshal 4.8".into());
         }
         p.syms.clear();
+        p.objects = 0;
+        p.classes.clear();
         let ptr = format!("/Part {}", parts.len() + 1);
         parts.push(p.value(Some(&ptr), 0)?);
     }
@@ -717,7 +733,7 @@ pub(crate) mod tests {
     fn long_encoding_round_trips() {
         for x in [0, 1, 122, 123, -1, -123, -124, 255, 256, -256, 65535, -65536, 1 << 20, i32::MAX as i64, i32::MIN as i64] {
             let b = w_long(x);
-            let mut p = P { d: &b, pos: 0, syms: vec![], leaves: vec![], editable: HashMap::new(), slots: Slots::None };
+            let mut p = P { d: &b, pos: 0, syms: vec![], leaves: vec![], objects: 0, classes: HashMap::new(), editable: HashMap::new(), slots: Slots::None };
             assert_eq!(p.long().unwrap(), x, "value {x}");
             assert_eq!(p.pos, b.len());
         }
@@ -823,6 +839,16 @@ pub(crate) mod tests {
     }
 
     /// Lists change size, a variable the game never wrote takes a number, and only entry 0 stays closed.
+    /// A class is written out once and then linked to by its place among the objects before it.
+    #[test]
+    fn links_to_a_class_give_its_name() {
+        // [1.5, "a", Kernel, link to the class, link to the text], after another dump.
+        let d = b"\x04\x08[\x06c\x08Foo\x04\x08[\x0af\x081.5\"\x06ac\x0bKernel@\x08@\x07";
+        let doc = parse(d).unwrap();
+        assert_eq!(doc.view.pointer("/Part 2/3").unwrap(), "<class Kernel>");
+        assert_eq!(doc.view.pointer("/Part 2/4").unwrap(), "<same object as #2>");
+    }
+
     #[test]
     fn lists_and_empty_slots_can_be_written() {
         use serde_json::json;

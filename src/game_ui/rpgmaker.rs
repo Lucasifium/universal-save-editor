@@ -101,7 +101,7 @@ fn tied(cx: &mut GameCtx, l: &Layout, db: Option<&Db>, a: &rm::Actor, add: impl 
         .iter()
         .filter_map(|(p, v)| {
             let twin = format!("{copy}{}", p.strip_prefix(&a.base)?);
-            cx.get(&twin).is_some().then(|| (twin, v.clone()))
+            cx.can_edit(&twin).then(|| (twin, v.clone()))
         })
         .collect();
     cx.edits.extend(twins);

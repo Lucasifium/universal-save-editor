@@ -155,35 +155,45 @@ fn write_array(a: &[(u32, Chunks)]) -> Vec<u8> {
 // ------------------------------------------------------------------ text
 
 /// The code page a file's text is in: these games keep it in the one of the PC they were made on.
-fn guess(texts: &[&[u8]]) -> &'static Encoding {
+/// `None` when plain English letters are all there is, which look the same in every one of them.
+fn guess(texts: &[&[u8]]) -> Option<&'static Encoding> {
     let all: Vec<u8> = texts.join(&b'\n');
-    if std::str::from_utf8(&all).is_ok() {
-        return encoding_rs::UTF_8;
+    if all.is_ascii() {
+        return None;
     }
+    Some(if std::str::from_utf8(&all).is_ok() { encoding_rs::UTF_8 } else { code_page(&all) })
+}
+
+fn code_page(all: &[u8]) -> &'static Encoding {
     // Japanese games are by far the most common; Western accents seldom make whole Shift-JIS text.
-    let (t, _, bad) = encoding_rs::SHIFT_JIS.decode(&all);
-    let kana = t.chars().filter(|c| matches!(c, '\u{3040}'..='\u{30FF}' | '\u{4E00}'..='\u{9FFF}')).count();
-    if !bad && kana > 0 {
+    // One accented letter and the plain one after it can: a lone kanji inside a word proves nothing.
+    let (t, _, bad) = encoding_rs::SHIFT_JIS.decode(all);
+    let kana = |c: char| matches!(c, '\u{3040}'..='\u{30FF}');
+    let wide = |c: char| kana(c) || matches!(c, '\u{4E00}'..='\u{9FFF}');
+    let words = t.lines().any(|l| l.chars().any(kana) || (!l.is_empty() && l.chars().all(wide)) || l.chars().zip(l.chars().skip(1)).any(|(a, b)| wide(a) && wide(b)));
+    if !bad && words {
         return encoding_rs::SHIFT_JIS;
     }
-    for e in [encoding_rs::GBK, encoding_rs::BIG5, encoding_rs::EUC_KR] {
-        let (t, _, bad) = e.decode(&all);
+    for e in [encoding_rs::EUC_KR, encoding_rs::GBK, encoding_rs::BIG5] {
+        let (t, _, bad) = e.decode(all);
         let wide = t.chars().filter(|c| *c >= '\u{3000}').count();
         let high = all.iter().filter(|b| **b >= 0x80).count();
         // Two bytes to a character throughout: a Western text has single accented letters.
-        if !bad && wide * 2 == high {
+        // Korean text also reads as Chinese, but Chinese text seldom reads as Hangul alone.
+        let korean = e != encoding_rs::EUC_KR || t.chars().filter(|c| !c.is_ascii()).all(|c| matches!(c, '\u{AC00}'..='\u{D7A3}'));
+        if !bad && wide * 2 == high && korean {
             return e;
         }
     }
     encoding_rs::WINDOWS_1252
 }
 
-fn text(e: &'static Encoding, b: &[u8]) -> String {
+fn text(e: Option<&'static Encoding>, b: &[u8]) -> String {
     // A lone 1 stands for "the name in the game's database".
     if b == [1] {
         return String::new();
     }
-    e.decode_without_bom_handling(b).0.into_owned()
+    e.unwrap_or(encoding_rs::WINDOWS_1252).decode_without_bom_handling(b).0.into_owned()
 }
 
 // ------------------------------------------------------------------ the save
@@ -223,7 +233,7 @@ struct Lsd {
     system: Chunks,
     actors: Vec<(u32, Chunks)>,
     party: Chunks,
-    enc: &'static Encoding,
+    enc: Option<&'static Encoding>,
     leaves: Vec<Leaf>,
 }
 
@@ -346,9 +356,12 @@ impl Lsd {
 
     fn bytes_of(&self, v: &Value) -> Result<Vec<u8>, String> {
         let s = v.as_str().ok_or("must be text")?;
-        let (b, _, bad) = self.enc.encode(s);
+        let Some(enc) = self.enc else {
+            return if s.chars().all(|c| matches!(c, ' '..='~')) { Ok(s.as_bytes().to_vec()) } else { Err("This save has only plain English letters, so what else its game can show isn't known".into()) };
+        };
+        let (b, _, bad) = enc.encode(s);
         if bad || s.contains(['\n', '\r', '\u{1}']) {
-            return Err(format!("This game keeps its text in {}, which doesn't have all of these letters", self.enc.name()));
+            return Err(format!("This game keeps its text in {}, which doesn't have all of these letters", enc.name()));
         }
         Ok(b.into_owned())
     }
@@ -524,17 +537,18 @@ pub fn exp_at(is_2003: bool, base: f64, inflation: f64, correction: f64, level: 
     let mut sum = 0i64;
     if is_2003 {
         for i in 1..=level {
-            sum += (base + i as f64 * inflation + correction) as i64;
+            sum = sum.saturating_add((base + i as f64 * inflation + correction) as i64);
         }
     } else {
         let (mut base, mut inflation) = (base, 1.5 + inflation * 0.01);
         for _ in 0..level {
-            sum += (correction + base) as i64;
+            sum = sum.saturating_add((correction + base) as i64);
             base *= inflation;
             inflation = ((level + 1) as f64 * 0.002 + 0.8) * (inflation - 1.0) + 1.0;
         }
     }
-    sum.min(9_999_999)
+    // The most a character can have.
+    sum.min(if is_2003 { 9_999_999 } else { 999_999 })
 }
 
 /// The names in `RPG_RT.ldb`, and the map names in `RPG_RT.lmt`.
@@ -553,6 +567,7 @@ pub fn database(ldb: &[u8], lmt: Option<&[u8]>) -> Db {
         Entry {
             name: c.get(0x01).map(|b| text(enc, b).trim().to_string()).unwrap_or_default(),
             kind: 0,
+            two_weapons: c.int(0x15).is_some_and(|n| n != 0),
             max_level: c.int(0x08).unwrap_or(if out.is_2003 { 99 } else { 50 }),
             learns: learns.iter().map(|(_, l)| (l.int(0x01).unwrap_or(1), l.int(0x02).unwrap_or(1))).collect(),
             curve: [c.int(0x29).unwrap_or(default), c.int(0x2A).unwrap_or(default), c.int(0x2B).unwrap_or(0)].map(|n| n as f64).to_vec(),
@@ -676,6 +691,28 @@ pub(crate) mod tests {
         // What wasn't touched keeps its uses; the new entries have none.
         let s = Lsd::read(&doc.to_bytes().unwrap()).unwrap();
         assert_eq!(s.items().unwrap(), [(2, 99, 0), (4, 3, 1), (9, 1, 0)]);
+    }
+
+    #[test]
+    fn code_pages_are_told_apart() {
+        let of = |b: &[u8]| guess(&[b]).map(Encoding::name);
+        assert_eq!(of(b"Alex"), None);
+        assert_eq!(of("Jäger".as_bytes()), Some("UTF-8"));
+        assert_eq!(of(b"J\xE4ger"), Some("windows-1252"));
+        for (s, e) in [("ユウ", encoding_rs::SHIFT_JIS), ("剣士", encoding_rs::SHIFT_JIS), ("영웅", encoding_rs::EUC_KR), ("勇者小明的冒险", encoding_rs::GBK)] {
+            assert_eq!(of(&e.encode(s).0), Some(e.name()), "{s}");
+        }
+    }
+
+    /// The 2000 curve grows without end: a high level stops at the most a character can have.
+    #[test]
+    fn levels_never_run_over() {
+        for level in [1, 49, 98, 998] {
+            assert!((1..=999_999).contains(&exp_at(false, 30.0, 30.0, 0.0, level)));
+            assert!((1..=9_999_999).contains(&exp_at(true, 300.0, 300.0, 0.0, level)));
+        }
+        assert_eq!(exp_at(false, 30.0, 30.0, 0.0, 1), 30);
+        assert_eq!(exp_at(false, 9e9, 9e9, 0.0, 998), 999_999);
     }
 
     #[test]

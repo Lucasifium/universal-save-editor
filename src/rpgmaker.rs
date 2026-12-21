@@ -147,12 +147,21 @@ impl Layout {
     /// What the character at `base` wears.
     pub fn slots(&self, root: &Value, base: &str, db: Option<&Db>) -> Vec<Slot> {
         let armor = |i: i64, ptr: String| Slot { ptr, kind: Kind::Armor, part: Some(i) };
+        // Only the game's data says who holds a second weapon in place of a shield.
+        let two = || {
+            let class = root.pointer(&self.field(root, base, Field::Class)).and_then(Value::as_i64).filter(|c| *c > 0 && self.engine == Engine::Lcf);
+            let id = self.actors.iter().find(|a| a.base == base).map(|a| a.id);
+            root.pointer(&format!("{base}/@two_swords_style")).and_then(Value::as_bool) == Some(true) || db.is_some_and(|d| class.and_then(|c| d.classes.get(&c)).or_else(|| d.actors.get(&id?)).is_some_and(|e| e.two_weapons))
+        };
         match self.engine {
             Engine::Xp | Engine::Vx => {
                 let mut out = vec![Slot { ptr: format!("{base}/@weapon_id"), kind: Kind::Weapon, part: None }];
                 // The database numbers these four kinds of armor from 0.
                 out.extend((1..=4).map(|i| armor(i - 1, format!("{base}/@armor{i}_id"))));
                 out.retain(|s| root.pointer(&s.ptr).is_some());
+                if self.engine == Engine::Vx && two() {
+                    out.iter_mut().filter(|s| s.ptr.ends_with("/@armor1_id")).for_each(|s| (s.kind, s.part) = (Kind::Weapon, None));
+                }
                 // A game that wears a piece elsewhere numbers its places its own way.
                 let own = |s: &Slot| root.pointer(&s.ptr).and_then(Value::as_i64).and_then(|id| db?.armors.get(&id)).is_some_and(|e| s.part.is_some_and(|p| p != e.kind));
                 if out.iter().any(|s| s.kind == Kind::Armor && own(s)) {
@@ -161,36 +170,27 @@ impl Layout {
                 out
             }
             Engine::Lcf => {
-                let ids: Vec<Slot> = (0..5)
+                let two = two();
+                (0..5)
                     .map(|i| {
                         let ptr = format!("{base}/Equipment/{i}");
-                        if i == 0 { Slot { ptr, kind: Kind::Weapon, part: Some(1) } } else { armor(i + 1, ptr) }
+                        if i == 0 || (i == 1 && two) { Slot { ptr, kind: Kind::Weapon, part: Some(1) } } else { armor(i + 1, ptr) }
                     })
                     .filter(|s| root.pointer(&s.ptr).is_some())
-                    .collect();
-                ids
+                    .collect()
             }
             Engine::MvMz | Engine::Ace => {
                 let (key, id) = if self.engine == Engine::Ace { ("@equips", "@item_id") } else { ("_equips", "_itemId") };
                 let Some(p) = list(root, &format!("{base}/{key}")) else { return vec![] };
                 let n = root.pointer(&p).and_then(Value::as_array).map_or(0, Vec::len);
-                let mut armor_class: Option<String> = None;
                 let mut out = vec![];
                 for i in 0..n {
                     let at = format!("{p}/{i}");
                     let worn = root.pointer(&format!("{at}/{id}")).and_then(Value::as_i64).unwrap_or(0);
                     let kind = if self.engine == Engine::Ace {
-                        // The class of the worn thing is written in full once and then as a link to it.
-                        let class = root.pointer(&format!("{at}/@class")).and_then(Value::as_str).unwrap_or("");
-                        if class.contains("Armor") {
-                            armor_class = Some(class.to_string());
-                        }
-                        match class {
-                            c if c.contains("Weapon") => Some(Kind::Weapon),
-                            c if c.contains("Armor") => Some(Kind::Armor),
-                            // A link: a weapon only ever sits first in the engine's own five slots.
-                            c if c.starts_with('<') && i > 0 && (armor_class.is_some() || n == 5) => Some(Kind::Armor),
-                            c if c.starts_with('<') && i == 0 => Some(Kind::Weapon),
+                        match root.pointer(&format!("{at}/@class")).and_then(Value::as_str) {
+                            Some("<class RPG::Weapon>") => Some(Kind::Weapon),
+                            Some("<class RPG::Armor>") => Some(Kind::Armor),
                             _ => None,
                         }
                     } else {
@@ -370,7 +370,7 @@ fn ruby(root: &Value) -> Option<Layout> {
         gold: format!("{party}/@gold"),
         steps: format!("{party}/@steps"),
         frames: frames.filter(|p| root.pointer(p).is_some_and(Value::is_number)).map(|p| (p, if engine == Engine::Xp { 40.0 } else { 60.0 })),
-        members: list.iter().all(Value::is_i64).then_some(members),
+        members: (engine != Engine::Xp && list.iter().all(Value::is_i64)).then_some(members),
         actors,
         items: format!("{party}/@items"),
         weapons: Some(format!("{party}/@weapons")),
@@ -401,6 +401,8 @@ pub struct Entry {
     /// Items: 1 is an ordinary item that is used up. Armor: the part of the body it goes on. In
     /// 2000 and 2003, the item's type.
     pub kind: i64,
+    /// Characters and classes that hold a second weapon where the shield goes.
+    pub two_weapons: bool,
     /// Characters: the highest level.
     pub max_level: i64,
     /// Classes (or characters): (level, skill) learned on the way up.
@@ -540,7 +542,8 @@ pub fn load(engine: Engine, dir: &Path) -> Db {
                 .unwrap_or_default();
             let curve = get(e, "exp_params", "expParams").as_array().map(|a| a.iter().filter_map(Value::as_f64).collect()).unwrap_or_default();
             let max_level = [("max_level", "maxLevel"), ("final_level", "finalLevel")].iter().find_map(|(r, j)| get(e, r, j).as_i64()).unwrap_or(0);
-            out.insert(id, Entry { name, kind, max_level, learns, curve });
+            let two_weapons = get(e, "two_swords_style", "").as_bool() == Some(true);
+            out.insert(id, Entry { name, kind, two_weapons, max_level, learns, curve });
         }
         out
     };
@@ -592,7 +595,7 @@ pub fn load(engine: Engine, dir: &Path) -> Db {
 pub fn exp_for(l: &Layout, root: &Value, a: &Actor, db: Option<&Db>, level: i64) -> Option<i64> {
     let int = |f: Field| root.pointer(&l.field(root, &a.base, f)).and_then(Value::as_i64);
     let (now, exp) = (int(Field::Level)?, int(Field::Exp)?);
-    if !(1..=999).contains(&level) || now < 1 {
+    if !(1..=999).contains(&level) || !(1..=999).contains(&now) {
         return None;
     }
     let curve: Box<dyn Fn(i64) -> Option<i64>> = match l.engine {
@@ -650,6 +653,30 @@ mod tests {
         assert_eq!(l.actors[0].base, "/actors/_data/@a/1");
         assert_eq!(l.field(&mv, &l.actors[0].base, Field::Skills), "/actors/_data/@a/1/_skills/@a");
         assert!(locate(&json!({"party": 3, "actors": 1})).is_none());
+    }
+
+    /// A character who holds two weapons keeps the second where others keep the shield.
+    #[test]
+    fn a_second_weapon_is_a_weapon() {
+        let hero = json!({"@mp": 1, "@weapon_id": 3, "@armor1_id": 4, "@armor2_id": 5});
+        let vx = json!({"Part 1": {"__class__": "Game_Party", "@gold": 1, "@actors": [1]}, "Part 2": {"__class__": "Game_Actors", "@data": [null, hero]}, "Part 3": 1});
+        let l = locate(&vx).unwrap();
+        let kinds = |two_weapons: bool| {
+            let db = Db { actors: [(1, Entry { two_weapons, ..Entry::default() })].into(), ..Db::default() };
+            l.slots(&vx, &l.actors[0].base, Some(&db)).iter().map(|s| s.kind).collect::<Vec<_>>()
+        };
+        assert_eq!(kinds(true), [Kind::Weapon, Kind::Weapon, Kind::Armor]);
+        assert_eq!(kinds(false), [Kind::Weapon, Kind::Armor, Kind::Armor]);
+        let ace = json!({"Part 1": {"party": {"__class__": "Game_Party", "@gold": 1, "@actors": [1]}, "actors": {"__class__": "Game_Actors", "@data": [null, {"@param_plus": [], "@equips": [{"@class": "<class RPG::Weapon>", "@item_id": 1}, {"@class": "<class RPG::Weapon>", "@item_id": 2}, {"@class": "<class RPG::Armor>", "@item_id": 1}]}]}}});
+        let l = locate(&ace).unwrap();
+        assert_eq!(l.slots(&ace, &l.actors[0].base, None).iter().map(|s| s.kind).collect::<Vec<_>>(), [Kind::Weapon, Kind::Weapon, Kind::Armor]);
+    }
+
+    /// XP keeps whole characters in the party: an empty party isn't a list of numbers.
+    #[test]
+    fn an_empty_xp_party_is_left_alone() {
+        let xp = json!({"Part 1": {"__class__": "Game_Party", "@gold": 1, "@actors": []}, "Part 2": {"__class__": "Game_Actors", "@data": [null, {"@sp": 1}]}});
+        assert!(locate(&xp).unwrap().members.is_none());
     }
 
     #[test]
