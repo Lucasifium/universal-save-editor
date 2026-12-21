@@ -40162,6 +40162,75 @@ Magic and abilities
 Learn all magic
 = 學會全部魔法
 
+Action
+= 行動
+
+Clan points
+= 獵人公會點數
+
+Each FFXII_0NN file is one save slot. FFXII_000 is the autosave, which is shown only. The bag holds up to 99 of each thing.
+= 每個 FFXII_0NN 檔案是一個存檔欄位。FFXII_000 是自動存檔，僅供檢視。背包中每種物品最多 99 個。
+
+FFXII_001 … (one file per slot)
+= FFXII_001 …（每個存檔欄位一個檔案）
+
+First job
+= 第一職業
+
+Second job
+= 第二職業
+
+Gambit setup
+= 戰術配置
+
+Gambits
+= 戰術
+
+Game screen: gil and clan points, each character's level, experience, license points, stats, jobs, gear, licenses and gambits, every item, weapon, armor, accessory and piece of loot by name with a Max crafting materials button, and the magicks, technicks and gambits you own. The save is unpacked and packed again with its checksum rewritten; the autosave (slot 000) is shown only
+= 遊戲畫面：吉爾和獵人公會點數，每名角色的等級、經驗、執照點數、屬性、職業、裝備、執照和戰術，按名稱列出的全部道具、武器、防具、飾品和戰利品（附製作材料全滿按鈕），以及已有的魔法、技能和戰術。存檔解包後編輯，再重寫檢查碼並打包；自動存檔（000 號）僅供檢視
+
+Get all gambits
+= 獲得全部戰術
+
+Jobs and gear
+= 職業與裝備
+
+Learn all licenses
+= 學會全部執照
+
+Learn all magicks
+= 學會全部魔法
+
+Learn all technicks
+= 學會全部技能
+
+License points
+= 執照點數
+
+Licenses
+= 執照
+
+Magick power
+= 魔力
+
+Magicks
+= 魔法
+
+Technicks
+= 技能
+
+Quickenings, Espers and the second license board are shown only. Pick a second job under Jobs and gear to open the second board.
+= 靈力絕技、召喚獸和第二執照盤僅供檢視。要開啟第二執照盤，請在「職業與裝備」中選擇第二職業。
+
+Sets all loot the bazaar makes goods from to 99, the most the bag holds. Teleport Stones and loot for quests are left alone.
+= 將市集用來製作商品的所有戰利品設為背包上限 99 個。傳送石和任務用戰利品保持不變。
+
+The party gets any gambit, magick or technick you pick here. The character still needs the license to use it.
+= 隊伍會獲得在此選擇的戰術、魔法或技能。角色仍需擁有對應執照才能使用。
+
+This is the game's autosave, which is shown only. Save in the game and open that save to change it.
+= 這是遊戲的自動存檔，僅供檢視。請在遊戲中存檔後開啟該存檔進行修改。
+
 Ability {0}
 = 能力 {0}
 
@@ -41315,71 +41384,17 @@ House upgrades
 Deepest mine level
 = 礦井最深層數
 
-Action
-= 行動
+Changing a Pokémon's level, IVs, AVs, nature or friendship also sets its stats and CP. Your partner Pokémon can't be changed into another one. This works on saves you extract from your console (JKSV, Checkpoint) or from a Switch emulator.
+= 變更寶可夢的等級、個體值、AV、性格或親密度時，能力值和CP也會隨之更新。搭檔寶可夢不能換成其他寶可夢。適用於從主機（JKSV、Checkpoint）或Switch模擬器中取出的存檔。
 
-Clan points
-= 獵人公會點數
+Rival's name
+= 勁敵的名字
 
-Each FFXII_0NN file is one save slot. FFXII_000 is the autosave, which is shown only. The bag holds up to 99 of each thing.
-= 每個 FFXII_0NN 檔案是一個存檔欄位。FFXII_000 是自動存檔，僅供檢視。背包中每種物品最多 99 個。
+TMs
+= 招式學習器
 
-FFXII_001 … (one file per slot)
-= FFXII_001 …（每個存檔欄位一個檔案）
+Genderless
+= 無性別
 
-First job
-= 第一職業
-
-Second job
-= 第二職業
-
-Gambit setup
-= 戰術配置
-
-Gambits
-= 戰術
-
-Game screen: gil and clan points, each character's level, experience, license points, stats, jobs, gear, licenses and gambits, every item, weapon, armor, accessory and piece of loot by name with a Max crafting materials button, and the magicks, technicks and gambits you own. The save is unpacked and packed again with its checksum rewritten; the autosave (slot 000) is shown only
-= 遊戲畫面：吉爾和獵人公會點數，每名角色的等級、經驗、執照點數、屬性、職業、裝備、執照和戰術，按名稱列出的全部道具、武器、防具、飾品和戰利品（附製作材料全滿按鈕），以及已有的魔法、技能和戰術。存檔解包後編輯，再重寫檢查碼並打包；自動存檔（000 號）僅供檢視
-
-Get all gambits
-= 獲得全部戰術
-
-Jobs and gear
-= 職業與裝備
-
-Learn all licenses
-= 學會全部執照
-
-Learn all magicks
-= 學會全部魔法
-
-Learn all technicks
-= 學會全部技能
-
-License points
-= 執照點數
-
-Licenses
-= 執照
-
-Magick power
-= 魔力
-
-Magicks
-= 魔法
-
-Technicks
-= 技能
-
-Quickenings, Espers and the second license board are shown only. Pick a second job under Jobs and gear to open the second board.
-= 靈力絕技、召喚獸和第二執照盤僅供檢視。要開啟第二執照盤，請在「職業與裝備」中選擇第二職業。
-
-Sets all loot the bazaar makes goods from to 99, the most the bag holds. Teleport Stones and loot for quests are left alone.
-= 將市集用來製作商品的所有戰利品設為背包上限 99 個。傳送石和任務用戰利品保持不變。
-
-The party gets any gambit, magick or technick you pick here. The character still needs the license to use it.
-= 隊伍會獲得在此選擇的戰術、魔法或技能。角色仍需擁有對應執照才能使用。
-
-This is the game's autosave, which is shown only. Save in the game and open that save to change it.
-= 這是遊戲的自動存檔，僅供檢視。請在遊戲中存檔後開啟該存檔進行修改。
+Alolan
+= 阿羅拉

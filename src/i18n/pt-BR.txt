@@ -40082,6 +40082,75 @@ Magic and abilities
 Learn all magic
 = Aprender todas as magias
 
+Action
+= Ação
+
+Clan points
+= Pontos do clã
+
+Each FFXII_0NN file is one save slot. FFXII_000 is the autosave, which is shown only. The bag holds up to 99 of each thing.
+= Cada arquivo FFXII_0NN é um espaço de salvamento. FFXII_000 é o salvamento automático, apenas exibido. A bolsa comporta até 99 de cada coisa.
+
+FFXII_001 … (one file per slot)
+= FFXII_001 … (um arquivo por espaço)
+
+First job
+= Primeiro job
+
+Second job
+= Segundo job
+
+Gambit setup
+= Configurar gambits
+
+Gambits
+= Gambits
+
+Game screen: gil and clan points, each character's level, experience, license points, stats, jobs, gear, licenses and gambits, every item, weapon, armor, accessory and piece of loot by name with a Max crafting materials button, and the magicks, technicks and gambits you own. The save is unpacked and packed again with its checksum rewritten; the autosave (slot 000) is shown only
+= Tela do jogo: gil e pontos do clã, nível, experiência, pontos de licença, atributos, jobs, equipamento, licenças e gambits de cada personagem, todos os itens, armas, armaduras, acessórios e espólios por nome com um botão para maximizar os materiais de criação, e suas magias, técnicas e gambits. O salvamento é descompactado e compactado de novo com a soma de verificação reescrita; o salvamento automático (espaço 000) é apenas exibido
+
+Get all gambits
+= Obter todos os gambits
+
+Jobs and gear
+= Jobs e equipamento
+
+Learn all licenses
+= Aprender todas as licenças
+
+Learn all magicks
+= Aprender todas as magias
+
+Learn all technicks
+= Aprender todas as técnicas
+
+License points
+= Pontos de licença
+
+Licenses
+= Licenças
+
+Magick power
+= Poder mágico
+
+Magicks
+= Magias
+
+Technicks
+= Técnicas
+
+Quickenings, Espers and the second license board are shown only. Pick a second job under Jobs and gear to open the second board.
+= Quickenings, Espers e o segundo tabuleiro de licenças são apenas exibidos. Escolha um segundo job em “Jobs e equipamento” para abrir o segundo tabuleiro.
+
+Sets all loot the bazaar makes goods from to 99, the most the bag holds. Teleport Stones and loot for quests are left alone.
+= Define em 99, o máximo da bolsa, todos os espólios com que o bazar cria mercadorias. Pedras de teletransporte e espólios de missões não mudam.
+
+The party gets any gambit, magick or technick you pick here. The character still needs the license to use it.
+= O grupo recebe qualquer gambit, magia ou técnica escolhida aqui. O personagem ainda precisa da licença para usá-la.
+
+This is the game's autosave, which is shown only. Save in the game and open that save to change it.
+= Este é o salvamento automático do jogo, apenas exibido. Salve no jogo e abra esse arquivo para alterá-lo.
+
 Ability {0}
 = Habilidade {0}
 
@@ -41235,71 +41304,17 @@ House upgrades
 Deepest mine level
 = Nível mais fundo da mina
 
-Action
-= Ação
+Changing a Pokémon's level, IVs, AVs, nature or friendship also sets its stats and CP. Your partner Pokémon can't be changed into another one. This works on saves you extract from your console (JKSV, Checkpoint) or from a Switch emulator.
+= Mudar o nível, os IVs, os AVs, a natureza ou a amizade de um Pokémon também ajusta os atributos e o PC dele. Seu Pokémon parceiro não pode ser trocado por outro. Funciona com saves extraídos do console (JKSV, Checkpoint) ou de um emulador de Switch.
 
-Clan points
-= Pontos do clã
+Rival's name
+= Nome do rival
 
-Each FFXII_0NN file is one save slot. FFXII_000 is the autosave, which is shown only. The bag holds up to 99 of each thing.
-= Cada arquivo FFXII_0NN é um espaço de salvamento. FFXII_000 é o salvamento automático, apenas exibido. A bolsa comporta até 99 de cada coisa.
+TMs
+= TMs
 
-FFXII_001 … (one file per slot)
-= FFXII_001 … (um arquivo por espaço)
+Genderless
+= Sem gênero
 
-First job
-= Primeiro job
-
-Second job
-= Segundo job
-
-Gambit setup
-= Configurar gambits
-
-Gambits
-= Gambits
-
-Game screen: gil and clan points, each character's level, experience, license points, stats, jobs, gear, licenses and gambits, every item, weapon, armor, accessory and piece of loot by name with a Max crafting materials button, and the magicks, technicks and gambits you own. The save is unpacked and packed again with its checksum rewritten; the autosave (slot 000) is shown only
-= Tela do jogo: gil e pontos do clã, nível, experiência, pontos de licença, atributos, jobs, equipamento, licenças e gambits de cada personagem, todos os itens, armas, armaduras, acessórios e espólios por nome com um botão para maximizar os materiais de criação, e suas magias, técnicas e gambits. O salvamento é descompactado e compactado de novo com a soma de verificação reescrita; o salvamento automático (espaço 000) é apenas exibido
-
-Get all gambits
-= Obter todos os gambits
-
-Jobs and gear
-= Jobs e equipamento
-
-Learn all licenses
-= Aprender todas as licenças
-
-Learn all magicks
-= Aprender todas as magias
-
-Learn all technicks
-= Aprender todas as técnicas
-
-License points
-= Pontos de licença
-
-Licenses
-= Licenças
-
-Magick power
-= Poder mágico
-
-Magicks
-= Magias
-
-Technicks
-= Técnicas
-
-Quickenings, Espers and the second license board are shown only. Pick a second job under Jobs and gear to open the second board.
-= Quickenings, Espers e o segundo tabuleiro de licenças são apenas exibidos. Escolha um segundo job em “Jobs e equipamento” para abrir o segundo tabuleiro.
-
-Sets all loot the bazaar makes goods from to 99, the most the bag holds. Teleport Stones and loot for quests are left alone.
-= Define em 99, o máximo da bolsa, todos os espólios com que o bazar cria mercadorias. Pedras de teletransporte e espólios de missões não mudam.
-
-The party gets any gambit, magick or technick you pick here. The character still needs the license to use it.
-= O grupo recebe qualquer gambit, magia ou técnica escolhida aqui. O personagem ainda precisa da licença para usá-la.
-
-This is the game's autosave, which is shown only. Save in the game and open that save to change it.
-= Este é o salvamento automático do jogo, apenas exibido. Salve no jogo e abra esse arquivo para alterá-lo.
+Alolan
+= Alola

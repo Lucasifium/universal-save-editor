@@ -461,6 +461,7 @@ pub mod plistf;
 pub mod pokemon12;
 pub mod pkm;
 pub mod pkm_3ds;
+pub mod pkm_lgpe;
 pub mod pkm_nds;
 pub mod pkm_switch;
 pub mod pokemon3;
@@ -850,6 +851,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if pkm_3ds::looks(d) {
         if let Ok(t) = pkm_3ds::parse(d) {
+            return Some(t);
+        }
+    }
+    if pkm_lgpe::looks(d) {
+        if let Ok(t) = pkm_lgpe::parse(d) {
             return Some(t);
         }
     }
