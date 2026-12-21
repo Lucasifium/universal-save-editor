@@ -621,7 +621,7 @@ impl Backend for XmlBackend {
         }
         if let Some(bp) = &self.backpack {
             let picked: Vec<(backpack::Field, &Value)> = changes.iter().filter_map(|(id, v)| if let Leaf::Slot(f) = &self.leaves[*id] { Some((*f, v)) } else { None }).collect();
-            for (s, e, b) in bp.patch(&picked) {
+            for (s, e, b) in bp.patch(&picked)? {
                 cut.push((s, e));
                 p.add(s, e, b);
             }

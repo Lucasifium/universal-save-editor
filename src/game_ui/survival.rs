@@ -407,12 +407,14 @@ fn valheim_unlocks(ui: &mut Ui, cx: &mut GameCtx) {
         return;
     }
     panel(ui, "Unlocks", |ui| {
-        egui::Grid::new("vh_unlocks").num_columns(3).spacing([14.0, 4.0]).show(ui, |ui| {
+        egui::Grid::new("vh_unlocks").num_columns(2).spacing([14.0, 4.0]).show(ui, |ui| {
             for (title, key, known) in &rows {
                 let base = join("/Unlock", key);
                 let Some(missing) = cx.int(&join(&base, "Missing")) else { continue };
-                ui.label(&**title); // i18n-ok: already translated
-                ui.label(trf("{0} known, {1} not yet", &[&cx.int(&join("/Progress", known)).unwrap_or(0), &missing]));
+                ui.vertical(|ui| {
+                    ui.label(&**title); // i18n-ok: already translated
+                    ui.weak(trf("{0} known, {1} not yet", &[&cx.int(&join("/Progress", known)).unwrap_or(0), &missing]));
+                });
                 if missing > 0 {
                     cx.editor_named(ui, &join(&base, "All"), 120.0, title);
                 }

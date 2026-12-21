@@ -595,6 +595,10 @@ fn rebuild(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Resul
     for (slot, (name, stack, quality)) in slots {
         let Some((x, y)) = slot.split_once(',').and_then(|(x, y)| Some((x.parse::<i32>().ok()?, y.parse::<i32>().ok()?))) else { continue };
         let old = at.items.iter().position(|i| i.slot == (x, y));
+        let (most, best) = item_named(name).map_or((1, 1), |i| (i.stack.max(1), i.quality.max(1)));
+        if !(1..=most).contains(&stack) || !(1..=best).contains(&quality) {
+            return Err(format!("Inventory slot {slot}: that stack or quality doesn't fit the item picked for it."));
+        }
         if name == REMOVE {
             if let Some(i) = old {
                 records.insert(i, vec![]);
@@ -1329,7 +1333,7 @@ pub mod tests {
             let sword = item("SwordIron").unwrap();
             // Two synthetic items share a slot before version 108; the packed ones don't.
             let packed = doc.view.pointer("/Inventory/Wood").is_some();
-            for (p, v) in [("Item", Value::from(sword.name.clone())), ("Stack", 40.into()), ("Quality", 3.into())] {
+            for (p, v) in [("Item", Value::from(sword.name.clone())), ("Quality", 3.into())] {
                 doc.set(&format!("/New items/7,3/{p}"), v).unwrap();
             }
             doc.set("/New items/6,3/Item", Value::from("Wood")).unwrap();

@@ -166,24 +166,27 @@ impl Backpack {
         }
     }
 
-    /// The new text of every slot that was given something else, with its place in the file.
-    pub fn patch(&self, changes: &[(Field, &Value)]) -> Vec<(usize, usize, Vec<u8>)> {
+    /// The new text of every slot that was given something else, with its place in the file. A
+    /// count or quality that the slot's new item can't have (or that has no new item) is refused.
+    pub fn patch(&self, changes: &[(Field, &Value)]) -> Result<Vec<(usize, usize, Vec<u8>)>, String> {
         let of = |slot: usize, part: Part| changes.iter().find(|(f, _)| f.slot == slot && f.part == part).map(|(_, v)| *v);
         let mut out = vec![];
         for (n, s) in self.slots.iter().enumerate() {
-            let Some(what) = of(n, Part::Item).and_then(Value::as_str) else { continue };
-            let text = match item_named(what) {
-                Some(item) => {
-                    let stack = of(n, Part::Stack).and_then(Value::as_i64).unwrap_or(1).clamp(1, item.stack());
-                    let quality = of(n, Part::Quality).and_then(Value::as_str).and_then(|q| QUALITIES.iter().find(|x| x.0 == q)).filter(|_| item.has_quality()).map_or(0, |q| q.1);
-                    self.element(item, stack, quality, s.indent.as_deref())
-                }
-                None if what == REMOVE => "<Item xsi:nil=\"true\" />".to_string(),
+            let what = of(n, Part::Item).and_then(Value::as_str);
+            let item = what.and_then(item_named);
+            let stack = of(n, Part::Stack).and_then(Value::as_i64).unwrap_or(1);
+            let quality = of(n, Part::Quality).and_then(Value::as_str).and_then(|q| QUALITIES.iter().find(|x| x.0 == q)).map_or(0, |q| q.1);
+            if stack > item.map_or(1, Item::stack) || quality > 0 && !item.is_some_and(Item::has_quality) {
+                return Err(format!("backpack slot {}: that stack or quality doesn't fit the item picked for it", n + 1));
+            }
+            let text = match item {
+                Some(item) => self.element(item, stack, quality, s.indent.as_deref()),
+                None if what == Some(REMOVE) => "<Item xsi:nil=\"true\" />".to_string(),
                 None => continue,
             };
             out.push((s.span.0, s.span.1, text.into_bytes()));
         }
-        out
+        Ok(out)
     }
 
     /// A new item as the game writes it.
@@ -305,7 +308,7 @@ mod tests {
     fn puts_swaps_and_takes_items() {
         let mut doc = parse(PRETTY).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), PRETTY.as_bytes());
-        for (p, v) in [("0/Item", json!(REMOVE)), ("1/Item", json!("Parsnip")), ("1/Stack", json!(40)), ("1/Quality", json!("Iridium")), ("2/Item", json!("Galaxy Sword")), ("2/Stack", json!(9))] {
+        for (p, v) in [("0/Item", json!(REMOVE)), ("1/Item", json!("Parsnip")), ("1/Stack", json!(40)), ("1/Quality", json!("Iridium")), ("2/Item", json!("Galaxy Sword"))] {
             doc.set(&format!("/New items/{p}"), v).unwrap().expect("exists");
         }
         // An edit inside the item that goes away goes with it.
@@ -318,6 +321,12 @@ mod tests {
         let at = |p: &str| again.view.pointer(&format!("/SaveGame/player/items/Item/{p}")).cloned().unwrap_or_default();
         assert_eq!((at("1/name"), at("1/itemId"), at("1/stack"), at("1/quality")), (json!("Parsnip"), json!(24), json!(40), json!(4)));
         assert_eq!((at("2/itemId"), at("2/stack"), at("2/maxDamage")), (json!(4), json!(1), json!(80)));
+        for (p, v) in [("2/Stack", json!(9)), ("0/Quality", json!("Gold"))] {
+            let mut doc = parse(PRETTY).unwrap();
+            doc.set("/New items/2/Item", json!("Galaxy Sword")).unwrap();
+            doc.set(&format!("/New items/{p}"), v).unwrap();
+            assert!(doc.to_bytes().is_err(), "{p}");
+        }
         assert!(doc.set("/New items/1/Item", json!("Nonsense")).is_err());
         assert!(doc.set("/New items/1/Stack", json!(1000)).is_err());
     }
@@ -342,7 +351,7 @@ mod tests {
         let slot = (0..36).find(|n| doc.view.pointer(&format!("/New items/{n}/Item")) == Some(&json!(EMPTY))).unwrap();
         for i in items().iter().step_by(40) {
             doc.set(&format!("/New items/{slot}/Item"), json!(i.name)).unwrap();
-            doc.set(&format!("/New items/{slot}/Stack"), json!(STACK)).unwrap();
+            doc.set(&format!("/New items/{slot}/Stack"), json!(i.stack())).unwrap();
             let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
             let again = parse(&out).unwrap();
             assert!(doc.agrees_with(&again), "{}", i.name);
