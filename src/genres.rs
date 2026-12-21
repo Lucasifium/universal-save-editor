@@ -632,7 +632,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Watch Dogs 2", "action"),
     ("WEBFISHING", "simulation"),
     ("West of Loathing", "rpg"),
-    ("while True: learn()", "puzzle"),
+    ("while True: learn()", "action"),
     ("Winter Burrow", "survival"),
     ("Wizard of Legend", "roguelike"),
     ("Wobbly Life", "simulation"),
