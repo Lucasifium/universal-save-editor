@@ -747,6 +747,71 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# src/game_ui: Nioh 2, S.T.A.L.K.E.R., Salt and Sanctuary
+
+Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Items are listed by name. You can change how many consumables, smithing materials and ammunition you have, and the level, familiarity and effects of your gear. Edit offline only
+= Экран игры: амрита, золото, уровень, восемь характеристик и опыт каждого мастерства оружия, ниндзюцу и онмё. Предметы показаны по названиям. Можно изменить количество расходников, кузнечных материалов и боеприпасов, а также уровень, освоенность и эффекты снаряжения. Правьте только офлайн
+
+Game screen: level, salt, gold, kills, deaths, sanctuary rests, corruption, the playthrough number, your creed, and your standing and devotion with each creed
+= Экран игры: уровень, соль, золото, убийства, смерти, отдых в святилищах, порча, номер прохождения, ваша вера, а также отношение и преданность каждой вере
+
+Game screen: money, rank and reputation, how many supplies and ammo boxes you carry, the rounds in each box, and the condition of weapons and suits. The save may change size
+= Экран игры: деньги, ранг и репутация, количество припасов и коробок с патронами, патроны в каждой коробке, состояние оружия и костюмов. Размер сохранения может измениться
+
+Close the game first. Salt and gold are what you carry.
+= Сначала закройте игру. Соль и золото — это то, что вы носите с собой.
+
+datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Devotion runs from 0 to 7, and -1 means you left that creed.
+= datN.slv в папке savedata игры (по одному файлу на персонажа). Соль и золото — то, что персонаж носит с собой. Преданность бывает от 0 до 7, а -1 означает, что вы покинули эту веру.
+
+<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
+= <name>.sav (Shadow of Chernobyl, Clear Sky) или <name>.scop (Call of Pripyat) из папки savedgames игры. Деньги, ранг и репутация, количество припасов и коробок с патронами и износ оружия и костюмов. Сначала закройте игру.
+
+Close the game first. New supplies and ammo boxes go into the backpack, and what you wear or have in a slot stays.
+= Сначала закройте игру. Новые припасы и коробки с патронами попадают в рюкзак, а то, что надето или лежит в слоте, остаётся.
+
+How much familiarity a piece can reach depends on its rarity. An effect's number is the value the save keeps, which isn't always the number the game shows. Effects without a number box can't be changed.
+= До какой освоенности дойдёт предмет, зависит от его редкости. Число эффекта — значение из сохранения, оно не всегда совпадает с тем, что показывает игра. Эффекты без числового поля изменить нельзя.
+
+Ammo boxes
+= Коробки с патронами
+
+Condition (%)
+= Состояние (%)
+
+Rounds
+= Патроны
+
+Creed
+= Вера
+
+Creed standing
+= Отношение вер
+
+Creed devotion
+= Преданность вере
+
+The Iron Ones
+= The Iron Ones
+
+Devara's Light
+= Devara's Light
+
+The Three
+= The Three
+
+The Stone Roots
+= The Stone Roots
+
+Order of the Betrayer
+= Order of the Betrayer
+
+The House of Splendor
+= The House of Splendor
+
+Keepers of Fire and Sky
+= Keepers of Fire and Sky
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
@@ -4629,9 +4694,6 @@ Chapter
 Chapters
 = Главы
 
-Chapters 2–4: the inventory's place in the file isn't mapped yet; every line is under Other lines (Advanced).
-= Главы 2–4: место инвентаря в файле пока не определено; все строки находятся в разделе «Другие строки» (Дополнительно).
-
 Chapters unlocked
 = Открыто глав
 
@@ -6361,9 +6423,6 @@ Gambling
 
 Game clock
 = Игровые часы
-
-Game item numbers; 0 is an empty slot.
-= Номера предметов игры; 0 — пустой слот.
 
 Game mode
 = Режим игры
@@ -12039,9 +12098,6 @@ chest name or item
 count
 = количество
 
-datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Items and the skill tree are not edited yet.
-= datN.slv в папке savedata игры (по одному файлу на персонажа). Соль и золото — то, что персонаж носит с собой. Предметы и дерево навыков пока не редактируются.
-
 defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
 = defaultES2File.txt (items.txt содержит предметы магазина). Деньги указаны в марках. Потребности меняются от 0 (в порядке) до 100 (потеря сознания); голод, жажду и остальное лучше установить низкими.
 
@@ -13031,9 +13087,6 @@ Chain
 
 Chapter 1
 = Глава 1
-
-Chapter 2, 3 or 4
-= Глава 2, 3 или 4
 
 Character & ship
 = Персонаж и корабль
@@ -27288,9 +27341,6 @@ Game screen: CP (money) and its limit, PP, garage size and the race records. Che
 Game screen: Candles of Hope (profile), Relics, torch and inventory (run.json), heroes' HP and stress (actors.json). Checked on saves made before the Kingdoms update; Kingdoms' own files aren't covered
 = Экран игры: Candles of Hope (профиль), Relics, факел и инвентарь (run.json), HP и стресс героев (actors.json). Проверено на сохранениях, сделанных до обновления Kingdoms; собственные файлы Kingdoms не охвачены
 
-Game screen: Chapter 1 fully (party, inventory as item numbers, Light World); Chapters 2–4: dark dollars and the party's stats and equipment. Every line of the file can be edited.
-= Экран игры: глава 1 полностью (отряд, инвентарь в виде номеров предметов, Светлый мир); главы 2–4: тёмные доллары, характеристики и снаряжение отряда. Можно править каждую строку файла.
-
 Game screen: Chris or Jill, health, poison, ink ribbons used, the eight inventory slots and all 48 item box slots with item and quantity (Director's Cut saves too). Checked on public saves
 = Экран игры: Крис или Джилл, здоровье, яд, использованные чернильные ленты, восемь слотов инвентаря и все 48 слотов сундука с предметом и количеством (сохранения Director's Cut тоже). Проверено на публичных сохранениях
 
@@ -27872,9 +27922,6 @@ Game screen: level, hit points, skill points and difficulty, and the level and q
 
 Game screen: level, money, lives, the charging station and total haul; each player's health and upgrades; the items in the truck and bought in total. Decrypted and encrypted again on save. Checked on a public save
 = Экран игры: уровень, деньги, жизни, зарядная станция и общая добыча; здоровье и улучшения каждого игрока; предметы в грузовике и купленные в общей сложности. Расшифровывается и снова шифруется при сохранении. Проверено на публичном сохранении
-
-Game screen: level, salt, gold, kills, deaths, sanctuary rests, corruption and the playthrough number. Items and the skill tree are not edited yet. Checked on public saves
-= Экран игры: уровень, соль, золото, убийства, смерти, отдых в святилищах, порча и номер прохождения. Предметы и дерево навыков пока не редактируются. Проверено на публичных сохранениях
 
 Game screen: life and mana, permanent upgrades, inventory, equipment and storage as item grids, with a Max crafting materials button (characters from 1.4.4 on) that fills the ores, bars, gems, woods, monster drops and other materials you already have to 9999, leaving critters, fish and boss summons alone.
 = Экран игры: жизнь и мана, постоянные улучшения, инвентарь, снаряжение и хранилище в виде сеток предметов, с кнопкой «Максимум материалов для крафта» (для персонажей начиная с 1.4.4), которая доводит до 9999 руды, слитки, самоцветы, дерево, дроп с монстров и прочие уже имеющиеся материалы, не затрагивая животных, рыбу и призывы боссов.
@@ -28578,8 +28625,8 @@ data000.sav (and the other slots)
 file0 (file9 is a copy; undertale.ini is the load menu)
 = file0 (file9 — копия; undertale.ini — меню загрузки)
 
-filech1_0 … filech4_2 (chapter and slot; dr.ini is the load menu)
-= filech1_0 … filech4_2 (глава и слот; dr.ini — меню загрузки)
+filech1_0 … filech5_2 (chapter and slot; dr.ini is the load menu)
+= filech1_0 … filech5_2 (глава и слот; dr.ini — меню загрузки)
 
 game (no extension)
 = game (без расширения)
@@ -29476,9 +29523,6 @@ Close the game first. Life counts quarters: 4 is one cell (the game's most is 15
 
 Close the game first. Money is stored divided by 10; the game's cap is 99,990. Achievements aren't shown.
 = Сначала закройте игру. Деньги хранятся поделёнными на 10; предел в игре — 99 990. Достижения не показаны.
-
-Close the game first. Salt and gold are what you carry; items and the skill tree are not edited yet.
-= Сначала закройте игру. Соль и золото — это то, что вы носите с собой; предметы и дерево навыков пока не редактируются.
 
 Close the game first. Skill points are what the skill tree spends. Unlocked abilities are kept as text that changes length, so they are left alone.
 = Сначала закройте игру. Очки навыков — это то, что тратит дерево навыков. Открытые способности хранятся как текст, длина которого меняется, поэтому их не трогают.
@@ -36466,9 +36510,6 @@ Vows
 Close the game first. Edit offline only: Nioh 2 has online play, and edited values may be flagged. The save is decrypted and encrypted again for you.
 = Сначала закройте игру. Правьте только офлайн: в Nioh 2 есть онлайн-режим, и изменённые значения могут быть замечены. Сохранение автоматически расшифровывается и шифруется заново.
 
-Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Every item is listed by name, and the counts of consumables, smithing materials and ammunition can be changed; gear is shown with its level, familiarity and effects. The save is decrypted and encrypted again. Edit offline only. Checked on a public save
-= Экран игры: амрита, золото, уровень, восемь характеристик и опыт каждого мастерства оружия, ниндзюцу и онмё. Каждый предмет показан по названию, а количество расходников, кузнечных материалов и боеприпасов можно изменить; снаряжение показано с уровнем, освоенностью и эффектами. Сохранение расшифровывается и шифруется заново. Правьте только офлайн. Проверено на публичном сохранении
-
 SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and accessories are listed with their level, familiarity and effects, other items by name. Edit offline only, and close the game first.
 = SAVEDATA.BIN из Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00. Амрита, золото, уровень, восемь характеристик и опыт каждого мастерства оружия, ниндзюцу и онмё. А также каждый предмет по названию: количество расходников, кузнечных материалов и боеприпасов можно менять (от 1 до 9 999); оружие, доспехи, ядра душ и аксессуары показаны с уровнем, освоенностью и эффектами, прочие предметы — по названию. Правьте только офлайн и сначала закройте игру.
 
@@ -36606,15 +36647,6 @@ Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay'
 = Пронумерованные файлы .save в папке сохранений Ubisoft Connect (420, 856 или 969). Деньги Аджая, изменяемые на месте; прогресс показан так же, как в списке сохранений.
 
 # S.T.A.L.K.E.R.
-
-<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Your money; the carried items are listed by their game names. The save is unpacked and packed again for you. Close the game first.
-= <name>.sav (Shadow of Chernobyl, Clear Sky) или <name>.scop (Call of Pripyat) из папки savedgames игры. Ваши деньги; предметы в рюкзаке перечислены по их игровым именам. Сохранение распаковывается и снова упаковывается за вас. Сначала закройте игру.
-
-Close the game first. The save is packed again for you; only the money, rank, reputation and ammo (rounds, boxes added or taken out) are changed.
-= Сначала закройте игру. Сохранение будет упаковано заново; меняются только деньги, ранг, репутация и боеприпасы (патроны, добавленные или убранные коробки).
-
-Game screen: the money, rank and reputation of the player's character, with name, health and the carried items; the rounds in each ammo box can be changed and boxes added or taken out (other items read only). The save is unpacked and packed again (LZO) and may change size. Checked on public saves of all three games
-= Экран игры: деньги, ранг и репутация персонажа, с именем, здоровьем и предметами в рюкзаке; патроны в каждой коробке можно менять, коробки добавлять или убирать (остальные предметы только для чтения). Сохранение распаковывается и снова упаковывается (LZO) и может менять размер. Проверено на публичных сохранениях всех трёх игр
 
 Health (%)
 = Здоровье (%)
@@ -39720,9 +39752,6 @@ Gear ({0})
 a name or an effect
 = название или эффект
 
-Gear is shown, not changed: how much familiarity a piece can reach depends on its rarity, and each effect has its own range. An effect's number is the value the save keeps, which isn't always the number the game shows.
-= Снаряжение только показывается, не меняется: до какой освоенности дойдёт предмет, зависит от его редкости, а у каждого эффекта свой диапазон. Число эффекта — значение из сохранения, оно не всегда совпадает с тем, что показывает игра.
-
 # src/fmt/totk.rs
 Shields
 = Щиты
@@ -40426,3 +40455,24 @@ This is a Flash save (.sol), which the browser version can't open. The downloade
 
 This save is packed with a compression library that the browser version can't use. The downloaded app can open it when a game that has the library is installed (for example Sekiro or a Telltale game).
 = Это сохранение упаковано библиотекой сжатия, которую браузерная версия не может использовать. Скачанное приложение откроет его, если установлена игра с этой библиотекой (например, Sekiro или игра Telltale).
+
+Chapter 2 or later
+= Глава 2 или позже
+
+Changing key items can stop the story from moving on.
+= Изменение ключевых предметов может застопорить сюжет.
+
+Changing a Weapon or Armor box keeps the old gear bonus. Equip from the inventory in the game to get the new one.
+= При замене оружия или брони в этих полях остаётся старый бонус. Наденьте вещь из инвентаря в самой игре, чтобы получить новый.
+
+Pick things that exist in the chapter you are playing.
+= Выбирайте то, что есть в главе, которую вы проходите.
+
+Storage holds 24 items in Chapters 2 and 3, 36 in Chapter 4 and 48 in Chapter 5.
+= Хранилище вмещает 24 предмета в главах 2 и 3, 36 в главе 4 и 48 в главе 5.
+
+Phone numbers
+= Телефонные номера
+
+Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
+= Экран игры: характеристики, снаряжение и заклинания отряда, предметы Тёмного мира, ключевые предметы, оружие, броня и хранилище по названиям, тёмные доллары и Светлый мир в главах 1–5. Любую строку файла можно изменить.

@@ -5,6 +5,10 @@
 - Browser version: Minecraft Bedrock worlds now open. Before, they stopped the page.
 - Browser version: the XCOM 2 profile file no longer stops the page.
 - Browser version: saves it can't open now say so and point to the download.
+- Nioh 2: change the level, familiarity and effect values of weapons, armour, soul cores and accessories.
+- S.T.A.L.K.E.R.: set how many medkits, food, grenades and ammo boxes you carry, and repair weapons and suits.
+- Salt and Sanctuary: change your creed, and your standing and devotion with each one.
+- Deltarune: items, gear, storage and spells are listed by name, including in Chapter 2 and later.
 
 ## 0.9.15
 
