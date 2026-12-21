@@ -243,7 +243,7 @@ fn unpack(ctype: u8, comp: &[u8], us: usize) -> Option<Vec<u8>> {
         return None;
     }
     match ctype {
-        0 | 1 => std::panic::catch_unwind(|| lzokay_native::decompress_all(comp, Some(us))).ok()?.ok().filter(|v| v.len() == us),
+        0 | 1 => super::lzo1x::decompress(comp, us),
         2 => lzo2a_decode(comp, us),
         _ => None,
     }

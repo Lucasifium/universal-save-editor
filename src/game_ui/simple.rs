@@ -796,12 +796,14 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                                     let short = short_item_name(&name);
                                     let resp = ui.label(short.clone());
                                     if short != name {
-                                        resp.on_hover_text(name);
+                                        resp.on_hover_text(name.as_str());
                                     }
                                 }
                                 for (ci, (_, k)) in used.iter().map(|&ci| (ci, &t.cols[ci])) {
                                     let p = resolve(cx.root, &cell_path(t_path, key, k));
                                     if cx.get(&p).is_some() {
+                                        let row = if name.is_empty() { format!("#{}", r + 1) } else { short_item_name(&name) };
+                                        cx.name_value(ui, &p, &format!("{row}, {}", tr_text(t.cols[ci].0)));
                                         // A column that mixes small and big numbers gets no −/+ at all, so its boxes line up.
                                         if mixed[ci] {
                                             cx.compact(ui, &p, widths[ci]);
@@ -875,7 +877,13 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                         let grid = egui::Grid::new(("simple_list", i, li, col)).num_columns(2).spacing([14.0, 4.0]).max_col_width((ui.available_width() - 110.0 - 14.0 - 84.0).max(90.0));
                         grid.show(ui, |ui| {
                             for (name, p) in &shown[range] {
-                                cx.label(ui, name, p);
+                                // Long tables of names are the game's own item names: left as they are
+                                // rather than translating the few that match a word of the editor.
+                                if l.names.len() > 100 {
+                                    cx.label_as_is(ui, name, p);
+                                } else {
+                                    cx.label(ui, name, p);
+                                }
                                 let n = cx.edits.len();
                                 ui.horizontal(|ui| cx.editor(ui, p, 110.0));
                                 if cx.edits.len() > n {

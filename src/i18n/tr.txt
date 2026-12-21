@@ -12399,9 +12399,6 @@ career/playerAttributes.json inside a career save slot's newest autosave folder 
 carried
 = taşınan
 
-chest name or item
-= sandık adı veya eşya
-
 count
 = adet
 
@@ -12428,12 +12425,6 @@ generalprogress.bepis in the save slot folder. Each weapon variant is 1 when own
 
 in hand
 = elde
-
-item
-= eşya
-
-item name
-= eşya adı
 
 level {0} at {1}
 = seviye {0}, {1} noktasında
@@ -12929,7 +12920,7 @@ Steps
 = Adımlar
 
 Vigor
-= Güç
+= Canlılık
 
 Slot 1: party
 = Slot 1: grup
@@ -36817,9 +36808,6 @@ Hatchet
 Onmyo magic
 = Onmyo büyüsü
 
-Proficiency experience
-= Ustalık deneyimi
-
 Samurai
 = Samuray
 
@@ -39492,9 +39480,6 @@ World's game mode
 = Dünyanın oyun modu
 
 # data/games/nioh-2.toml (items)
-Smithing materials
-= Demircilik malzemeleri
-
 Soul cores
 = Ruh çekirdekleri
 
@@ -39899,9 +39884,6 @@ No needs found.
 Need
 = İhtiyaç
 
-From 0 (empty) to 1 (full).
-= 0 (boş) ile 1 (dolu) arası.
-
 Health conditions
 = Sağlık durumları
 
@@ -39998,9 +39980,6 @@ Familiarity
 
 Gear ({0})
 = Ekipman ({0})
-
-a name or an effect
-= bir ad ya da etki
 
 # src/fmt/totk.rs
 Shields
@@ -40691,6 +40670,15 @@ Learn
 Learn ability
 = Yetenek öğren
 
+This save is a database, which the browser version can't open. The downloaded app can.
+= Bu kayıt bir veritabanı ve tarayıcı sürümü onu açamıyor. İndirilen uygulama açabilir.
+
+This is a Flash save (.sol), which the browser version can't open. The downloaded app can.
+= Bu bir Flash kaydı (.sol) ve tarayıcı sürümü onu açamıyor. İndirilen uygulama açabilir.
+
+This save is packed with a compression library that the browser version can't use. The downloaded app can open it when a game that has the library is installed (for example Sekiro or a Telltale game).
+= Bu kayıt, tarayıcı sürümünün kullanamadığı bir sıkıştırma kitaplığıyla paketlenmiş. Kitaplığı içeren bir oyun (örneğin Sekiro veya bir Telltale oyunu) kuruluysa indirilen uygulama kaydı açabilir.
+
 # src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
 
 Flask of Crimson Tears charges
@@ -41059,3 +41047,48 @@ This save ({0} MB) is too big to open as a tree in the browser version, so it is
 
 it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
 = tarayıcı sürümü için çok büyük ({0} MB, en fazla {1} MB olabilir). Bunun için masaüstü uygulamasını kullanın.
+
+From 0% (empty) to 100% (full).
+= %0 (boş) ile %100 (dolu) arası.
+
+Grade (0-4)
+= Seviye (0-4)
+
+Move {0}
+= Hareket {0}
+
+Under construction
+= Yapım aşamasında
+
+Level comes from experience ({0} for level 99).
+= Seviye deneyime göre belirlenir (99. seviye için {0}).
+
+Drinking
+= İçki
+
+Reading
+= Okuma
+
+Horsemanship
+= Binicilik
+
+Pickpocketing
+= Yankesicilik
+
+Mace
+= Gürz
+
+{0} by enemies
+= düşmanlardan {0}
+
+{0} by players
+= oyunculardan {0}
+
+Backpack slots
+= Sırt çantası yuvaları
+
+House upgrades
+= Ev yükseltmeleri
+
+Deepest mine level
+= En derin maden katı

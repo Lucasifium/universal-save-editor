@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Browser version: Minecraft Bedrock worlds now open. Before, they stopped the page.
+- Browser version: the XCOM 2 profile file no longer stops the page.
+- Browser version: saves it can't open now say so and point to the download.
 - Elden Ring: weapons, armor and Ashes of War you add are registered in the save the way the game does it. You can now remove any item that isn't equipped, quantities stop at the most the game lets you carry or store, Shadow of the Erdtree weapon types can be upgraded, and the item lists open on more characters.
 - Elden Ring: set flask charges and level, the Wondrous Physick's tears, the equipped Great Rune and Talisman Pouches. Fit Ashes of War on weapons, and tick the bell bearings the Twin Maiden Husks have.
 - Graveyard Keeper: edit technology points, energy and the counts of the items you carry.
@@ -26,6 +29,8 @@
 - If the game writes the save while the editor is still preparing its own copy, the game's file is kept.
 - Backups work for saves with very long file names.
 - Several kinds of damaged file that could close the program are now refused with an error.
+- Screen readers now read the name of more fields, and Preferences and the Save manager start with the keyboard on their first control.
+- More names are translated, RimWorld needs show as percentages, and Tears of the Kingdom lists more materials by name.
 
 ## 0.9.15
 

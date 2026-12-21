@@ -12399,9 +12399,6 @@ career/playerAttributes.json inside a career save slot's newest autosave folder 
 carried
 = przenoszone
 
-chest name or item
-= nazwa skrzyni lub przedmiot
-
 count
 = liczba
 
@@ -12428,12 +12425,6 @@ generalprogress.bepis in the save slot folder. Each weapon variant is 1 when own
 
 in hand
 = w ręku
-
-item
-= przedmiot
-
-item name
-= nazwa przedmiotu
 
 level {0} at {1}
 = poziom {0} przy {1}
@@ -36819,9 +36810,6 @@ Hatchet
 Onmyo magic
 = Magia onmyo
 
-Proficiency experience
-= Doświadczenie biegłości
-
 Samurai
 = Samuraj
 
@@ -39494,9 +39482,6 @@ World's game mode
 = Tryb gry świata
 
 # data/games/nioh-2.toml (items)
-Smithing materials
-= Materiały kowalskie
-
 Soul cores
 = Rdzenie duszy
 
@@ -39901,9 +39886,6 @@ No needs found.
 Need
 = Potrzeba
 
-From 0 (empty) to 1 (full).
-= Od 0 (puste) do 1 (pełne).
-
 Health conditions
 = Stany zdrowia
 
@@ -40000,9 +39982,6 @@ Familiarity
 
 Gear ({0})
 = Ekwipunek ({0})
-
-a name or an effect
-= nazwa lub efekt
 
 # src/fmt/totk.rs
 Shields
@@ -40693,6 +40672,15 @@ Learn
 Learn ability
 = Naucz umiejętności
 
+This save is a database, which the browser version can't open. The downloaded app can.
+= Ten zapis to baza danych, której wersja przeglądarkowa nie otworzy. Pobrana aplikacja to potrafi.
+
+This is a Flash save (.sol), which the browser version can't open. The downloaded app can.
+= To zapis Flash (.sol), którego wersja przeglądarkowa nie otworzy. Pobrana aplikacja to potrafi.
+
+This save is packed with a compression library that the browser version can't use. The downloaded app can open it when a game that has the library is installed (for example Sekiro or a Telltale game).
+= Ten zapis jest spakowany biblioteką kompresji, której wersja przeglądarkowa nie może użyć. Pobrana aplikacja otworzy go, gdy zainstalowana jest gra z tą biblioteką (na przykład Sekiro albo gra studia Telltale).
+
 # src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
 
 Flask of Crimson Tears charges
@@ -41061,3 +41049,48 @@ This save ({0} MB) is too big to open as a tree in the browser version, so it is
 
 it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
 = jest zbyt duży dla wersji przeglądarkowej ({0} MB, a maksimum to {1} MB). Użyj do niego aplikacji na komputer.
+
+From 0% (empty) to 100% (full).
+= Od 0% (pusto) do 100% (pełne).
+
+Grade (0-4)
+= Poziom (0-4)
+
+Move {0}
+= Ruch {0}
+
+Under construction
+= W budowie
+
+Level comes from experience ({0} for level 99).
+= Poziom wynika z doświadczenia ({0} dla poziomu 99).
+
+Drinking
+= Picie
+
+Reading
+= Czytanie
+
+Horsemanship
+= Jeździectwo
+
+Pickpocketing
+= Kradzież kieszonkowa
+
+Mace
+= Maczuga
+
+{0} by enemies
+= {0} od wrogów
+
+{0} by players
+= {0} od graczy
+
+Backpack slots
+= Miejsca w plecaku
+
+House upgrades
+= Rozbudowy domu
+
+Deepest mine level
+= Najgłębszy poziom kopalni

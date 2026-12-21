@@ -12399,9 +12399,6 @@ career/playerAttributes.json inside a career save slot's newest autosave folder 
 carried
 = 소지 중
 
-chest name or item
-= 상자 이름 또는 아이템
-
 count
 = 개수
 
@@ -12428,12 +12425,6 @@ generalprogress.bepis in the save slot folder. Each weapon variant is 1 when own
 
 in hand
 = 손에 든 것
-
-item
-= 아이템
-
-item name
-= 아이템 이름
 
 level {0} at {1}
 = 레벨 {0} / {1}
@@ -36819,9 +36810,6 @@ Hatchet
 Onmyo magic
 = 음양술
 
-Proficiency experience
-= 숙련도 경험치
-
 Samurai
 = 사무라이
 
@@ -39494,9 +39482,6 @@ World's game mode
 = 월드의 게임 모드
 
 # data/games/nioh-2.toml (items)
-Smithing materials
-= 대장장이 재료
-
 Soul cores
 = 혼대
 
@@ -39903,9 +39888,6 @@ No needs found.
 Need
 = 욕구
 
-From 0 (empty) to 1 (full).
-= 0(비어 있음)에서 1(가득)까지.
-
 Health conditions
 = 건강 상태
 
@@ -40002,9 +39984,6 @@ Familiarity
 
 Gear ({0})
 = 장비 ({0})
-
-a name or an effect
-= 이름 또는 효과
 
 # src/fmt/totk.rs
 Shields
@@ -40695,6 +40674,15 @@ Learn
 Learn ability
 = 능력 습득
 
+This save is a database, which the browser version can't open. The downloaded app can.
+= 이 세이브는 데이터베이스 형식이라 브라우저 버전에서는 열 수 없습니다. 다운로드한 앱에서는 열 수 있습니다.
+
+This is a Flash save (.sol), which the browser version can't open. The downloaded app can.
+= 이것은 Flash 세이브(.sol)라서 브라우저 버전에서는 열 수 없습니다. 다운로드한 앱에서는 열 수 있습니다.
+
+This save is packed with a compression library that the browser version can't use. The downloaded app can open it when a game that has the library is installed (for example Sekiro or a Telltale game).
+= 이 세이브는 브라우저 버전에서 사용할 수 없는 압축 라이브러리로 압축되어 있습니다. 해당 라이브러리가 있는 게임(예: Sekiro 또는 Telltale 게임)이 설치되어 있으면 다운로드한 앱에서 열 수 있습니다.
+
 # src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
 
 Flask of Crimson Tears charges
@@ -41063,3 +41051,48 @@ This save ({0} MB) is too big to open as a tree in the browser version, so it is
 
 it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
 = 브라우저 버전에서 열기에는 너무 큽니다({0} MB, 최대 {1} MB). 데스크톱 앱에서 여세요.
+
+From 0% (empty) to 100% (full).
+= 0%(비어 있음)부터 100%(가득 참)까지.
+
+Grade (0-4)
+= 등급 (0-4)
+
+Move {0}
+= 기술 {0}
+
+Under construction
+= 건설 중
+
+Level comes from experience ({0} for level 99).
+= 레벨은 경험치로 정해집니다(레벨 99는 {0}).
+
+Drinking
+= 음주
+
+Reading
+= 독서
+
+Horsemanship
+= 승마
+
+Pickpocketing
+= 소매치기
+
+Mace
+= 철퇴
+
+{0} by enemies
+= 적에게 {0}회
+
+{0} by players
+= 플레이어에게 {0}회
+
+Backpack slots
+= 배낭 칸 수
+
+House upgrades
+= 집 업그레이드
+
+Deepest mine level
+= 광산 최하층
