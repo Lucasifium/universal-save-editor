@@ -747,6 +747,421 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
+
+Unlock every blueprint found
+= Открыть все найденные чертежи
+
+Pays off the blueprints already handed to the Collector, and adds no others.
+= Оплачивает чертежи, уже отданные Коллекционеру, и не добавляет новых.
+
+Unlock every blueprint
+= Открыть все чертежи
+
+Every weapon, skill, mutation, aspect, outfit, head and upgrade. Those from an expansion need that expansion installed.
+= Всё оружие, навыки, мутации, аспекты, костюмы, головы и улучшения. Для содержимого дополнения оно должно быть установлено.
+
+Handed in. Cells put in so far: {0}
+= Сдан. Вложено клеток: {0}
+
+A ticked blueprint is paid off, so the item turns up in runs. Outfits and heads can be worn at the Tailor.
+= Отмеченный чертёж оплачен, и предмет появляется в забегах. Костюмы и головы надеваются у Портного.
+
+Finish the Legendary Forge
+= Завершить Легендарную кузницу
+
+Puts in the cells for all three qualities: 500, 3,000 and 10,000.
+= Вкладывает клетки во все три уровня качества: 500, 3000 и 10 000.
+
+Legendary Forge
+= Легендарная кузница
+
+Cells for quality {0}
+= Клетки на качество {0}
+
+Each quality has to be full before the next one can be raised.
+= Следующее качество можно повышать, только когда заполнено предыдущее.
+
+Unlock all of Boss Rush
+= Открыть весь Boss Rush
+
+Opens every Boss Rush stage and every part of its statue.
+= Открывает все этапы Boss Rush и все части статуи.
+
+Boss Rush
+= Boss Rush
+
+Stages unlocked: {0} of {1}
+= Открыто этапов: {0} из {1}
+
+Statue parts unlocked: {0} of {1}
+= Открыто частей статуи: {0} из {1}
+
+Stage {0}
+= Этап {0}
+
+Gold for the next run
+= Золото на следующий забег
+
+Boss Stem Cells active
+= Активные стволовые клетки боссов
+
+Runs won
+= Выигранные забеги
+
+Next run
+= Следующий забег
+
+Runs won in a row
+= Побед подряд
+
+Outfit
+= Костюм
+
+Gold is what the Gold Reserves upgrade carried over from the last run. Boss Stem Cells set the difficulty, so activate only as many as you own.
+= Золото — это то, что улучшение Gold Reserves сохранило с прошлого забега. Стволовые клетки боссов задают сложность, поэтому включайте не больше, чем есть.
+
+Runes and Boss Stem Cells
+= Руны и стволовые клетки боссов
+
+Boss Stem Cells
+= Стволовые клетки боссов
+
+Runes open new paths between biomes. Each Boss Stem Cell makes one more difficulty available.
+= Руны открывают новые пути между биомами. Каждая стволовая клетка босса даёт ещё один уровень сложности.
+
+Get every rune
+= Получить все руны
+
+All the runes and the Training Room key. Boss Stem Cells are left as they are.
+= Все руны и ключ от тренировочного зала. Стволовые клетки боссов не меняются.
+
+Most gold in a run
+= Больше всего золота за забег
+
+Most cells in a run
+= Больше всего клеток за забег
+
+Cells earned
+= Получено клеток
+
+Cells spent
+= Потрачено клеток
+
+Cells lost
+= Потеряно клеток
+
+Flasks used
+= Использовано фляг
+
+Curses survived
+= Пережито проклятий
+
+Teleports used
+= Использовано телепортов
+
+Cursed chests opened
+= Открыто проклятых сундуков
+
+Daily runs won
+= Выигранные ежедневные забеги
+
+Timed doors reached
+= Успели к дверям на время
+
+No-hit doors reached
+= Двери без урона
+
+HP Regeneration
+= Восстановление ОЗ
+
+Life Steal
+= Вампиризм
+
+Melee Damage
+= Урон ближнего боя
+
+Ranged Damage
+= Урон дальнего боя
+
+Elemental Damage
+= Урон стихиями
+
+Attack Speed
+= Скорость атаки
+
+Crit Chance
+= Шанс крита
+
+Engineering
+= Инженерия
+
+Range
+= Дальность
+
+Bagged materials
+= Материалы в мешке
+
+These are the stats before the bonuses a weapon class or an item works out during a wave.
+= Это характеристики без бонусов, которые класс оружия или предмет добавляет во время волны.
+
+Danger levels
+= Уровни опасности
+
+Unlock Danger 5 for every character
+= Открыть опасность 5 всем персонажам
+
+Every character in the save can be played on any Danger level, on every map listed for them.
+= Каждым персонажем из сохранения можно играть на любом уровне опасности на всех указанных для него картах.
+
+The highest Danger level each character can be started on. The game goes up to Danger 5.
+= Наибольший уровень опасности, на котором можно начать каждым персонажем. В игре он доходит до 5.
+
+Covers the base game and every expansion this save already has something from.
+= Охватывает основную игру и каждое дополнение, из которого в сохранении уже что-то есть.
+
+A ticked character can be picked for a run.
+= Отмеченного персонажа можно выбрать для забега.
+
+Unlock every character
+= Открыть всех персонажей
+
+A ticked item can turn up in the shop and in crates.
+= Отмеченный предмет может появиться в магазине и в ящиках.
+
+Unlock every item
+= Открыть все предметы
+
+A ticked weapon can turn up in the shop.
+= Отмеченное оружие может появиться в магазине.
+
+Unlock every weapon
+= Открыть всё оружие
+
+Enemies killed from afar
+= Враги, убитые издалека
+
+Materials collected
+= Собрано материалов
+
+Trees killed
+= Уничтожено деревьев
+
+Steps taken
+= Сделано шагов
+
+Runs started
+= Начато забегов
+
+Dig sites dug up
+= Раскопано мест
+
+{0}: {1} golden eggs
+= {0}: золотых яиц: {1}
+
+Each number is how many eggs went into that stat. The character's total and the save's total follow.
+= Каждое число — сколько яиц ушло в эту характеристику. Итоги персонажа и сохранения обновляются сами.
+
+A ticked character can be played. Characters from an expansion need that expansion installed.
+= Отмеченным персонажем можно играть. Для персонажей дополнения оно должно быть установлено.
+
+Stages
+= Уровни
+
+Stages from an expansion need that expansion installed.
+= Для уровней дополнения оно должно быть установлено.
+
+Unlock every stage
+= Открыть все уровни
+
+Hyper mode can be turned on for a ticked stage.
+= На отмеченном уровне можно включить гиперрежим.
+
+Unlock every Hyper mode
+= Открыть все гиперрежимы
+
+Weapons and passive items
+= Оружие и пассивные предметы
+
+A ticked one can be offered when you level up. Evolutions need no unlocking, so they aren't listed.
+= Отмеченное может выпасть при повышении уровня. Эволюции открывать не нужно, поэтому их нет в списке.
+
+Arcanas also need the Randomazzo relic, and Darkanas the Darkasso.
+= Арканам также нужна реликвия Randomazzo, а Darkana — Darkasso.
+
+Unlock every Arcana
+= Открыть все арканы
+
+Relics open up parts of the game such as Arcanas, Limit Break and new stages, so tick only what you want to skip ahead to.
+= Реликвии открывают части игры: арканы, Limit Break, новые уровни. Отмечайте только то, что хотите получить раньше времени.
+
+Every save starts with this one.
+= С этого начинается любое сохранение.
+
+Dead Cells save: its checksum and compression are handled for you. A run in progress is kept as it is, so change things between runs.
+= Сохранение Dead Cells: контрольная сумма и сжатие обрабатываются автоматически. Текущий забег не меняется, поэтому вносите правки между забегами.
+
+Game screen: characters, items and weapons unlocked by name, the highest Danger level of every character, and the materials, level and stats of the run in progress
+= Экран игры: открытые персонажи, предметы и оружие по названиям, наибольший уровень опасности каждого персонажа, а также материалы, уровень и характеристики текущего забега
+
+Game screen: runes, Boss Stem Cells, every blueprint by name, the Legendary Forge, Boss Rush, outfits and statistics. The checksum is worked out again on save
+= Экран игры: руны, стволовые клетки боссов, все чертежи по названиям, Легендарная кузница, Boss Rush, костюмы и статистика. Контрольная сумма пересчитывается при сохранении
+
+Game screen: coins, power-up ranks, golden eggs, and every character, stage, weapon, Arcana and relic by name. The checksum is worked out again on save.
+= Экран игры: монеты, ранги усилений, золотые яйца, а также все персонажи, уровни, оружие, арканы и реликвии по названиям. Контрольная сумма пересчитывается при сохранении.
+
+# # src/game_ui/brotato.rs
+
+Brotato
+= Brotato
+
+Dead Cells
+= Dead Cells
+
+Crash Zone
+= Crash Zone
+
+The Abyss
+= The Abyss
+
+The Jungle
+= The Jungle
+
+# # src/game_ui/dead_cells.rs
+
+Weapons and skills
+= Оружие и навыки
+
+Mutations
+= Мутации
+
+Aspects
+= Аспекты
+
+Newer additions
+= Более новые добавления
+
+# src/game_ui/noita.rs
+
+A full flask or pouch holds 1000.
+= Полная фляга или мешочек вмещает 1000.
+
+Always cast
+= Всегда применяется
+
+Container
+= Ёмкость
+
+Every spell already has unlimited uses.
+= У всех заклинаний уже неограниченные применения.
+
+Every spell in your wands and your bag can be cast without running out.
+= Все заклинания в жезлах и сумке можно применять без ограничений.
+
+Flasks and pouches
+= Фляги и мешочки
+
+Heal fully
+= Полностью вылечить
+
+Health and gold
+= Здоровье и золото
+
+Health is already full.
+= Здоровье уже полное.
+
+Keep the capacity at least as high as the last slot in use. A spell set to always cast goes off with every shot.
+= Вместимость должна быть не меньше номера последней занятой ячейки. Заклинание с отметкой «Всегда применяется» срабатывает при каждом выстреле.
+
+Noita
+= Noita
+
+Powder pouch
+= Мешочек с порошком
+
+Sets health to the maximum.
+= Ставит здоровье на максимум.
+
+Spells in the bag
+= Заклинания в сумке
+
+The game shows health as 25 times the number stored here.
+= Игра показывает здоровье как сохранённое здесь число, умноженное на 25.
+
+This wand has no spells.
+= В этом жезле нет заклинаний.
+
+Unlimited uses for every spell
+= Неограниченные применения всех заклинаний
+
+Uses left
+= Осталось применений
+
+player.xml from the save00 folder. Close the game first.
+= player.xml из папки save00. Сначала закройте игру.
+
+Game screen: gold and health, each wand's statistics, every spell in your wands and bag by name (swap it for another, set its uses or make it always cast), and what the flasks and powder pouches hold (player.xml)
+= Экран игры: золото и здоровье, параметры каждого жезла, все заклинания в жезлах и сумке по именам (замена на другое, число применений, постоянное применение) и содержимое фляг и мешочков с порошком (player.xml)
+
+# src/game_ui/simple: Rogue Legacy 2
+
+Aether
+= Эфир
+
+Burdens needed (1 = normal)
+= Нужно бремён (1 = обычно)
+
+Enemy damage (1 = normal)
+= Урон врагов (1 = обычный)
+
+Enemy health (1 = normal)
+= Здоровье врагов (1 = обычное)
+
+First trait
+= Первая черта
+
+Second trait
+= Вторая черта
+
+Game screen: gold, ore, aether and the Living Safe, the heir's name, class, weapon, talent, spell and traits, New Game Plus and the house rules (Player.rc2dat). The other files open as .NET data with every value by name
+= Экран игры: золото, руда, эфир и живой сейф, имя, класс, оружие, талант, заклинание и черты наследника, New Game Plus и домашние правила (Player.rc2dat). Остальные файлы открываются как данные .NET, все значения по именам
+
+Gold given to Charon
+= Золото, отданное Харону
+
+Gold in the Living Safe
+= Золото в живом сейфе
+
+Heir's name
+= Имя наследника
+
+Highest New Game Plus beaten
+= Наивысший пройденный New Game Plus
+
+House rules
+= Домашние правила
+
+House rules on
+= Домашние правила включены
+
+No contact damage
+= Без урона от касания
+
+No trait
+= Нет черты
+
+No traits
+= Без черт
+
+Speed while aiming (1 = normal)
+= Скорость при прицеливании (1 = обычная)
+
+Talent
+= Талант
+
+Player.rc2dat from AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves (.NET BinaryFormatter, changed in place). Gold, ore and aether, the current heir and the house rules. Close the game first.
+= Player.rc2dat из AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves (.NET BinaryFormatter, меняется на месте). Золото, руда и эфир, нынешний наследник и домашние правила. Сначала закройте игру.
+
 # src/formats.rs
 
 Civilization VII save: unpacked for you and packed again on save. Each civilization's gold and influence are on the game screen; any other number can be found with Value search.
@@ -8142,9 +8557,6 @@ Health (Endurance pool)
 Health (maximum)
 = Здоровье (максимум)
 
-Health (shown value = stored x 25)
-= Здоровье (показываемое значение = сохранённое x 25)
-
 Health (stored)
 = Здоровье (сохранённое)
 
@@ -12247,9 +12659,6 @@ The large key
 The level follows from experience; points not yet spent can be spent in the game. Vitality is the current value.
 = Уровень определяется опытом; нерастраченные очки можно потратить в игре. Vitality — текущее значение.
 
-The lists themselves are in the Tree tab.
-= Сами списки находятся на вкладке «Дерево».
-
 The load menu shows the name, LV and time from undertale.ini in the same folder; the game itself loads file0.
 = Меню загрузки показывает имя, LV и время из undertale.ini в той же папке; сама игра загружает file0.
 
@@ -14170,12 +14579,6 @@ Chapter 1
 Character & ship
 = Персонаж и корабль
 
-Characters bought
-= Куплено персонажей
-
-Characters unlocked
-= Открыто персонажей
-
 Charm notches
 = Слоты оберегов
 
@@ -15107,9 +15510,6 @@ Item
 
 Item upgrades
 = Улучшения предметов
-
-Items found
-= Найдено предметов
 
 JSON
 = JSON
@@ -16194,9 +16594,6 @@ Stagecoach armour
 Stagecoach wheels
 = Колёса дилижанса
 
-Stages unlocked
-= Открытые этапы
-
 Stalwart Shell
 = Stalwart Shell
 
@@ -16541,12 +16938,6 @@ Weapon AT
 
 Weapon Modding
 = Модификация оружия
-
-Weapons found
-= Найдено оружия
-
-Weapons unlocked
-= Открыто оружия
 
 Weaversong
 = Weaversong
@@ -28441,9 +28832,6 @@ Game screen: coins, each brother's level, experience, HP, BP, Power, Defense, Sp
 Game screen: coins, extra prestige, landing permissions, and the health, food, water, oxygen, sleep and morale of every colonist and the condition of every bot. Checked on public saves
 = Экран игры: монеты, дополнительный престиж, разрешения на посадку, а также здоровье, еда, вода, кислород, сон и мораль каждого колониста и состояние каждого бота. Проверено на публичных сохранениях
 
-Game screen: coins, power-up ranks and what's unlocked; the checksum is worked out again on save.
-= Экран игры: монеты, ранги усилений и то, что открыто; контрольная сумма пересчитывается при сохранении.
-
 Game screen: coins, removal and reroll tokens, spins, the floor, the rent due and the run's progress. The save's JSON lines are opened as one object keyed by each node's path and written back line by line. Checked on a public save
 = Экран игры: монеты, жетоны удаления и переброса, прокрутки, этаж, предстоящая арендная плата и прогресс забега. Строки JSON сохранения открываются как один объект с ключом по пути каждого узла и записываются обратно построчно. Проверено на публичном сохранении
 
@@ -28707,9 +29095,6 @@ Game screen: gold, experience, ability scores, hit points, alignment, skills and
 
 Game screen: gold, gems, facility and weapon materials, and each officer's attack, defence, health and weapon-compatibility stars. The encrypted save is opened and both checksums kept right. Checked on a public save
 = Экран игры: золото, самоцветы, материалы для сооружений и оружия, а также атака, защита, здоровье и звёзды совместимости с оружием каждого офицера. Зашифрованное сохранение открывается, обе контрольные суммы остаются верными. Проверено на публичном сохранении
-
-Game screen: gold, health, each wand's statistics (mana, capacity, recharge, cast delay, spread) and its spells' uses left from player.xml. Checked on a public save
-= Экран игры: золото, здоровье, характеристики каждого жезла (мана, вместимость, перезарядка, задержка выстрела, разброс) и оставшиеся использования его заклинаний из player.xml. Проверено на публичном сохранении
 
 Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secrets found and finished runs. Plain JSON; checked on a public save
 = Экран игры: золото, железо, сталь, кровь, jotunjarn, руды и bloodstone, найденные секреты и завершённые забеги. Обычный JSON; проверено на публичном сохранении
@@ -29299,9 +29684,6 @@ Neighborhood.iff (one per neighbourhood: UserData, UserData2 …)
 OKAMI (all 30 save slots in one file)
 = OKAMI (все 30 слотов сохранения в одном файле)
 
-Opens as .NET data: gold (GoldCollected), ore (EquipmentOreCollected) and aether (RuneOreCollected) in Player.rc2dat, with every other value by name. Values are changed in place; there is no checksum
-= Открывается как данные .NET: золото (GoldCollected), руда (EquipmentOreCollected) и эфир (RuneOreCollected) в Player.rc2dat, а остальные значения — по имени. Значения меняются на месте; контрольной суммы нет
-
 Opens as JSON (with its byte-order mark kept): the session in each slot, every value by name. Most numbers are stored as text ("4355"), so keep them in quotes
 = Открывается как JSON (с сохранением метки порядка байтов): сессия в каждом слоте, каждое значение по имени. Большинство чисел хранится как текст ("4355"), поэтому оставляйте их в кавычках
 
@@ -29334,9 +29716,6 @@ Opens as JSON: party, recruited stars, items, runes and story flags, every value
 
 Opens as JSON: the hex header and base64 wrapper are removed and put back, so every value is shown by name (health and special upgrades, keys, deaths, play time and the packed room, boss and item lists). Checked on a public save
 = Открывается как JSON: шестнадцатеричный заголовок и оболочка base64 снимаются и возвращаются обратно, поэтому каждое значение показано по имени (улучшения здоровья и особые улучшения, ключи, смерти, время игры и упакованные списки комнат, боссов и предметов). Проверено на публичном сохранении
-
-Opens as JSON: the run in progress and the progress file, every value by name
-= Открывается как JSON: текущий забег и файл прогресса, каждое значение по имени
 
 Opens as JSON: unlocks, progression and stats, every value by name. The save's AES encryption is removed and put back on save (saves up to version 1.0.17)
 = Открывается как JSON: разблокировки, прогресс и статистика, каждое значение по имени. Шифрование AES сохранения снимается и накладывается обратно при сохранении
@@ -29442,9 +29821,6 @@ The emulator's save folder: Snes9x keeps <ROM name>.srm in Saves\\, bsnes and hi
 
 The emulator's save folder: mGBA and VisualBoyAdvance-M keep <ROM name>.sav next to the ROM (or in the save folder set in their options)
 = Папка сохранений эмулятора: mGBA и VisualBoyAdvance-M хранят <ROM name>.sav рядом с ROM (или в папке сохранений, заданной в их параметрах)
-
-The save's SHA-1 checksum and zlib packing are handled, so the unpacked data can be changed in the hex view or found with the value search (cells, gold) and saved back for the game to accept
-= Контрольная сумма SHA-1 и упаковка zlib сохранения обрабатываются, поэтому распакованные данные можно изменить в шестнадцатеричном виде или найти через поиск значений (клетки, золото) и сохранить обратно так, чтобы игра их приняла.
 
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = Распаковывается для поиска значений (найдите известное вам число, затем измените его); при сохранении упаковывается снова
@@ -39578,9 +39954,6 @@ This looks like an encrypted Kingdom Hearts III save, but the Steam account that
 FANTASIAN Neo Dimension save: one save slot is open, decrypted (Tools › Open another file in this archive lists the others). It is encrypted again on save and the other slots are left as they were.
 = Сохранение FANTASIAN Neo Dimension: открыт один слот, расшифрованный (Инструменты › Открыть другой файл в этом архиве показывает остальные). При сохранении он шифруется обратно, другие слоты остаются как были.
 
-Dead Cells save: its checksum and compression are handled for you. The values inside are hxbit binary data, so use the value search to find gold or cells.
-= Сохранение Dead Cells: контрольная сумма и сжатие обрабатываются за вас. Значения внутри — двоичные данные hxbit, поэтому ищите золото или клетки поиском значения.
-
 DOOM Eternal save: decrypted with your Steam account and encrypted again on save. game.details carries a checksum the editor doesn't work out, so change values in profile.bin. Close the game first and turn Steam Cloud off for it.
 = Сохранение DOOM Eternal: расшифровано вашей учётной записью Steam и шифруется обратно при сохранении. В game.details есть контрольная сумма, которую редактор не пересчитывает, поэтому меняйте значения в profile.bin. Сначала закройте игру и отключите для неё Steam Cloud.
 
@@ -40809,33 +41182,6 @@ Shuffle
 
 Uses left (-1: unlimited)
 = Осталось использований (-1: без ограничений)
-
-player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells (by its slot among the carried items; slots holding flasks stay empty) can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
-= player.xml из папки save00 (сначала закройте игру). Золото и здоровье (игра показывает значение, умноженное на 25), характеристики каждого жезла и оставшиеся использования каждого заклинания. Заклинания жезла (по его слоту среди носимых предметов; слоты с флаконами остаются пустыми) здесь нельзя добавить или убрать, а его вместимость должна оставаться не меньше числа заклинаний. Перки — это сущности внутри файла, в Дереве.
-
-Slot 1 spells
-= Заклинания слота 1
-
-Slot 2 spells
-= Заклинания слота 2
-
-Slot 3 spells
-= Заклинания слота 3
-
-Slot 4 spells
-= Заклинания слота 4
-
-Slot 5 spells
-= Заклинания слота 5
-
-Slot 6 spells
-= Заклинания слота 6
-
-Slot 7 spells
-= Заклинания слота 7
-
-Slot 8 spells
-= Заклинания слота 8
 
 # src/game_ui/last_epoch.rs
 
