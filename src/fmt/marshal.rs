@@ -198,7 +198,7 @@ impl P<'_> {
             b'l' => {
                 let sign = self.byte()?;
                 let shorts = self.count()?;
-                let mag = self.take(shorts * 2)?.to_vec();
+                let mag = self.take(shorts.saturating_mul(2))?.to_vec();
                 let mut x: i128 = 0;
                 if mag.len() <= 15 {
                     for (i, b) in mag.iter().enumerate() {

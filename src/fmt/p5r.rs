@@ -83,7 +83,53 @@ pub fn unpack(d: &[u8]) -> Option<(Vec<u8>, Vec<u8>)> {
     Some((p[..at].to_vec(), data))
 }
 
+/// The load screen's own copy of the protagonist's level (a byte at +9 and "PLV:nn" in its
+/// text), brought in line with the game data. `None` when it already is.
+fn with_level(head: &[u8], data: &[u8]) -> Option<Vec<u8>> {
+    if !looks(data) {
+        return None;
+    }
+    let level = u32_at(data, TABLE + 0x20);
+    let flags = u32_at(head, 0x2C);
+    let mut screen = if flags & 1 != 0 {
+        let mut out = vec![];
+        std::io::Read::read_to_end(&mut flate2::read::ZlibDecoder::new(head.get(0x40..u16_at(head, 0x22))?), &mut out).ok()?;
+        out
+    } else {
+        head.get(0x40..u16_at(head, 0x20))?.to_vec()
+    };
+    let old = usize::from(*screen.get(9)?);
+    if screen.len() != SCREEN_LEN || old == level || !(1..=99).contains(&level) {
+        return None;
+    }
+    screen[9] = level as u8;
+    let end = screen[SCREEN_TEXT..].iter().position(|&b| b == 0).map_or(screen.len(), |n| SCREEN_TEXT + n);
+    let mut text = screen[SCREEN_TEXT..end].to_vec();
+    let was = format!("PLV:{old} ").into_bytes();
+    if let Some(at) = text.windows(was.len()).position(|w| w == was) {
+        text.splice(at..at + was.len(), format!("PLV:{level} ").into_bytes());
+        // One byte stays free for the end of the text.
+        if SCREEN_TEXT + text.len() < screen.len() {
+            screen[SCREEN_TEXT..].fill(0);
+            screen[SCREEN_TEXT..SCREEN_TEXT + text.len()].copy_from_slice(&text);
+        }
+    }
+    let mut out = head[..0x40].to_vec();
+    if flags & 1 != 0 {
+        let mut z = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::best());
+        std::io::Write::write_all(&mut z, &screen).ok()?;
+        let z = z.finish().ok()?;
+        out[0x22..0x24].copy_from_slice(&u16::try_from(0x40 + z.len()).ok()?.to_le_bytes());
+        out.extend(z);
+    } else {
+        out.extend(screen);
+    }
+    out.resize(align(out.len()), 0);
+    Some(out)
+}
+
 pub fn pack(head: &[u8], data: &[u8]) -> Vec<u8> {
+    let head = &with_level(head, data).unwrap_or_else(|| head.to_vec())[..];
     let mut out = head.to_vec();
     let flags = u32_at(head, 0x2C);
     out[0x24..0x28].copy_from_slice(&(data.len() as u32).to_le_bytes());
@@ -114,15 +160,18 @@ pub fn pack(head: &[u8], data: &[u8]) -> Vec<u8> {
 //
 // Worked out from sample PC saves (data version 0x31): ten party records of 0x2B0 bytes
 // from 0x18 — the character's number at +0x10, HP +0x14, SP +0x18, the protagonist's own
-// level +0x20 and experience +0x24, then 12 Persona slots of 0x30 bytes from +0x4C (the
+// level +0x20 and experience +0x24, then 12 Persona slots of 0x30 bytes from +0x4C (flags
+// +0, 1 = in use; the
 // Persona layout as documented for the PS4 saves: id +2, level +4, experience +8, eight
 // skills, then strength, magic, endurance, agility and luck from +0x1C). The party's
 // levels are their Persona's. A second copy of the table sits at 0x18528. Money is the
 // u32 at 0x35C0.
 
 use super::fields::{Builder, Checksum, Kind};
+use super::p5r_forms::FORMS;
 use super::p5r_items::ITEMS;
-use super::p5r_tables::{PERSONAS, SKILLS, TRAITS};
+use super::p5r_tables::{OTHER_SKILLS, PERSONAS, SKILLS, TRAITS};
+use super::persona::{self, by_id, Kinds, MAX_EXP};
 use crate::tree::TreeDoc;
 
 pub const DATA_LEN: usize = 0x30720;
@@ -130,6 +179,13 @@ const TABLE: usize = 0x18;
 const COPY: usize = 0x18528;
 const REC: usize = 0x2B0;
 const MONEY: usize = 0x35C0;
+/// The compendium: a Persona record per Persona id, from 1 (flag 1 = registered).
+const COMPENDIUM: usize = 0x4270;
+const PERSONA: usize = 0x30;
+const STOCK: usize = 12;
+/// The load screen's data and where its text starts.
+const SCREEN_LEN: usize = 0x190;
+const SCREEN_TEXT: usize = 0x90;
 /// Item counts: one byte per item, by category (title, first byte, how many, the item
 /// number of the first, what can be changed). A second copy of each list sits 0x18510 bytes
 /// further on and is written too while it matches.
@@ -197,26 +253,48 @@ fn item_name(id: u16) -> Option<&'static str> {
 
 const NAMES: [&str; 10] = ["Joker", "Ryuji", "Morgana", "Ann", "Yusuke", "Makoto", "Haru", "Futaba", "Akechi", "Kasumi"];
 
-/// The choices for a Persona, trait or skill field, sorted by name; the current value is
-/// always one of them (an id missing from the table shows as "#id"), and "None" is id 0.
-fn options(table: &[(u16, &str)], none: bool, cur: u16) -> Vec<(String, u64)> {
-    let mut v: Vec<(String, u64)> = table.iter().map(|&(i, n)| (n.to_string(), u64::from(i))).collect();
-    v.sort_by_key(|a| a.0.to_lowercase());
-    if none {
-        v.insert(0, ("None".to_string(), 0));
-    }
-    if !v.iter().any(|(_, i)| *i == u64::from(cur)) {
-        v.insert(0, (format!("#{cur}"), u64::from(cur)));
-    }
-    v
-}
-
 fn id(d: &[u8], c: usize) -> usize {
     u32_at(d, TABLE + REC * c + 0x10)
 }
 
 pub fn looks(d: &[u8]) -> bool {
     d.len() == DATA_LEN && (0..10).all(|c| id(d, c) == c + 1)
+}
+
+/// The experience a carried Persona's level starts at (the same sum as the game, in 32-bit
+/// floats; every compendium entry of the sample saves agrees).
+fn persona_exp(level: i64) -> i64 {
+    if level < 2 {
+        return 0;
+    }
+    let l = level as f32;
+    ((l * l * l) * (3.7f32 - 0.019f32 * l)).floor() as i64 + 10
+}
+
+/// The same for the protagonist and the party.
+fn party_exp(level: i64) -> i64 {
+    if level < 2 { 0 } else { level * level * level * 7 / 5 + 10 }
+}
+
+/// Completes the Personas that were added (`touched`: where values were written): a slot is
+/// marked as in use, and a new compendium entry gets its data.
+fn settle(d: &mut Vec<u8>, touched: &[usize]) {
+    let touched: std::collections::HashSet<usize> = touched.iter().copied().collect();
+    for base in [0, ITEM_COPY] {
+        for slot in 0..STOCK {
+            let at = base + TABLE + 0x4C + PERSONA * slot;
+            if touched.contains(&(at + 2)) && d[at + 2..at + 4] != [0, 0] {
+                d[at] |= 1;
+            }
+        }
+        for f in FORMS {
+            let at = base + COMPENDIUM + PERSONA * (usize::from(f.id) - 1);
+            let rec = &mut d[at..at + PERSONA];
+            if touched.contains(&at) && rec[0] & 1 == 1 && rec[2..4] == [0, 0] {
+                persona::write_form(rec, f, persona_exp);
+            }
+        }
+    }
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -238,39 +316,38 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         f("SP", 0x18, Kind::I32, 0, 999, 4);
         if c == 0 {
             f("Level", 0x20, Kind::I32, 1, 99, 4);
-            f("Experience", 0x24, Kind::I32, 0, 99_999_999, 4);
+            f("Experience", 0x24, Kind::I32, 0, MAX_EXP, 4);
         }
-        for slot in 0..if c == 0 { 12 } else { 1 } {
+        for slot in 0..if c == 0 { STOCK } else { 1 } {
             let p = 0x4C + 0x30 * slot;
             let pid = u16::from_le_bytes([d[r + p + 2], d[r + p + 3]]);
-            if pid == 0 {
+            if pid == 0 && c != 0 {
                 continue;
             }
+            // The second copy can hold another Persona here: written only when it's the same.
+            let same = d.get(twin + p..twin + p + PERSONA) == d.get(r + p..r + p + PERSONA);
             let label = if c == 0 { format!("Persona {:02}", slot + 1) } else { "Persona".to_string() };
-            let mut g = |k: &str, o: usize, kind: Kind, lo: i64, hi: i64, n: usize| {
-                b.ranged(&[who, &label, k], r + p + o, kind, lo, hi);
-                if same(p + o, n) {
-                    b.mirror(&[who, &label, k], twin + p + o);
-                }
-            };
-            g("Level", 4, Kind::U8, 1, 99, 1);
-            g("Experience", 8, Kind::I32, 0, 99_999_999, 4);
-            for (i, s) in ["Strength", "Magic", "Endurance", "Agility", "Luck"].into_iter().enumerate() {
-                g(s, 0x1C + i, Kind::U8, 1, 99, 1);
+            let mut list: Vec<(u16, &str)> = vec![];
+            if c == 0 {
+                // Any Persona of the compendium, or the one that's there.
+                list.extend(FORMS.iter().map(|f| (f.id, f.name)));
+                list.extend(PERSONAS.iter().filter(|e| e.0 == pid && by_id(FORMS, pid).is_none()));
             }
-            // Names: the Persona (id +2), its trait (+6) and eight skills (+0x0C).
-            let mut pk = |k: &str, o: usize, table: &[(u16, &str)], none: bool| {
-                let cur = u16::from_le_bytes([d[r + p + o], d[r + p + o + 1]]);
-                let list = options(table, none, cur);
-                if b.pick(&[who, &label, k], r + p + o, Kind::U16, &list).is_some() && same(p + o, 2) {
-                    b.mirror(&[who, &label, k], twin + p + o);
+            let kinds = Kinds { personas: if c == 0 { &list } else { PERSONAS }, traits: TRAITS, skills: SKILLS, more_skills: OTHER_SKILLS };
+            persona::record(&mut b, &[who, &label], r + p, same.then_some(twin + p), &kinds);
+        }
+    }
+    for f in FORMS {
+        let at = COMPENDIUM + PERSONA * (usize::from(f.id) - 1);
+        let path = ["Compendium", f.name];
+        match d[at] {
+            0 => {
+                b.field(&path, at, Kind::B8);
+                if d.get(at + ITEM_COPY..at + ITEM_COPY + PERSONA) == Some(&d[at..at + PERSONA]) {
+                    b.mirror(&path, at + ITEM_COPY);
                 }
-            };
-            pk("Persona", 2, PERSONAS, false);
-            pk("Trait", 6, TRAITS, true);
-            for i in 0..8 {
-                pk(&format!("Skill {}", i + 1), 0x0C + 2 * i, SKILLS, true);
             }
+            flag => b.info(&path, flag & 1 == 1),
         }
     }
     // Money: after the item counts (found by comparing saves from different days).
@@ -336,14 +413,30 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
-    Ok(b.finish("Persona 5 Royal save", Checksum::None).with_note(
-        crate::i18n::tx("Money, social stats, Confidant ranks, item counts, and HP, SP, levels, experience and Persona stats for the Phantom Thieves (a party member's level is their Persona's)."),
-    ))
+    let mut doc = b.finish("Persona 5 Royal save", Checksum::Touched(settle)).with_note(crate::i18n::tx("Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief."));
+    let mut levels: Vec<(String, persona::Curve)> = vec![("/Joker".into(), party_exp)];
+    levels.extend(NAMES[1..].iter().map(|n| (format!("/{n}/Persona"), party_exp as persona::Curve)));
+    persona::link(
+        &mut doc,
+        persona::Links {
+            forms: FORMS,
+            exp_key: "Experience",
+            slots: (1..=STOCK).map(|n| format!("/Joker/Persona {n:02}")).collect(),
+            curve: persona_exp,
+            levels,
+            skills: persona::names(SKILLS),
+            traits: persona::names(TRAITS),
+            original: Default::default(),
+            fixed: Default::default(),
+        },
+    );
+    Ok(doc)
 }
 
 #[cfg(test)]
-mod tests {
+pub mod tests {
     use super::*;
+    use crate::fmt::persona::NONE;
 
     #[test]
     fn crc_check_value() {
@@ -381,6 +474,7 @@ mod tests {
         put(&mut d, slot + 6, 78);
         put(&mut d, slot + 0x0C, 82);
         put(&mut d, slot + 0x0E, 9999);
+        put(&mut d, slot + 0x1A, 442);
         let (a, b) = (COPY..COPY + REC * 10, TABLE..TABLE + REC * 10);
         let table = d[b.clone()].to_vec();
         d[a].copy_from_slice(&table);
@@ -391,20 +485,169 @@ mod tests {
         assert_eq!(get(&doc, "Skill 1"), Some("Pulinpa".into()));
         assert_eq!(get(&doc, "Skill 2"), Some("#9999".into()));
         assert_eq!(get(&doc, "Skill 3"), Some("None".into()));
-        doc.set("/Joker/Persona 01/Persona", "Lucifer (#230)".into()).unwrap();
+        assert_eq!(get(&doc, "Skill 8"), Some("Analysis (#442)".into()), "a navigator's skill has a name but isn't offered");
+        assert!(doc.choices("/Joker/Persona 01/Skill 1").is_some_and(|c| !c.contains(&"Analysis (#442)".to_string())));
+        doc.set("/Joker/Persona 01/Skill 3", "Pulinpa".into()).unwrap();
+        assert_eq!(get(&doc, "Skill 1"), Some("None".into()), "a skill is known once");
+        doc.set("/Joker/Persona 01/Skill 1", "Pulinpa".into()).unwrap();
         doc.set("/Joker/Persona 01/Skill 3", "Agi".into()).unwrap();
         let out = doc.to_bytes().unwrap();
         for base in [slot, slot - TABLE + COPY] {
-            assert_eq!(u16::from_le_bytes([out[base + 2], out[base + 3]]), 230);
+            assert_eq!(u16::from_le_bytes([out[base + 2], out[base + 3]]), 81);
             assert_eq!(u16::from_le_bytes([out[base + 0x10], out[base + 0x11]]), 10);
             assert_eq!(u16::from_le_bytes([out[base + 0x0E], out[base + 0x0F]]), 9999);
         }
         // Names are unique, so every one maps back to a single id.
-        for t in [PERSONAS, SKILLS, TRAITS] {
+        for t in [vec![PERSONAS], vec![SKILLS, OTHER_SKILLS], vec![TRAITS]] {
+            let t = t.concat();
             let mut n: Vec<&str> = t.iter().map(|e| e.1).collect();
             n.sort();
             n.dedup();
             assert_eq!(n.len(), t.len());
+        }
+    }
+
+    pub fn blank() -> Vec<u8> {
+        let mut d = vec![0u8; DATA_LEN];
+        for c in 0..10 {
+            for base in [TABLE, COPY] {
+                d[base + REC * c + 0x10] = c as u8 + 1;
+            }
+        }
+        d
+    }
+
+    /// A Persona picked for an empty slot arrives as it starts out, in use and registered;
+    /// putting the slot back leaves the file as it was.
+    #[test]
+    fn a_new_persona_starts_out_complete() {
+        let mut d = blank();
+        // The second copy already holds something else in slot 2.
+        d[COPY + 0x4C + PERSONA] = 1;
+        d[COPY + 0x4C + PERSONA + 2] = 9;
+        let mut doc = parse(&d).unwrap();
+        assert!(doc.set("/Joker/Persona 01/Level", 5.into()).is_err(), "nothing there yet");
+        doc.set("/Joker/Persona 01/Persona", "Jack Frost".into()).unwrap();
+        assert!(doc.set("/Joker/Persona 02/Persona", "Jack Frost".into()).is_err(), "one of each");
+        doc.set("/Joker/Persona 02/Persona", "Metatron".into()).unwrap();
+        assert_eq!(doc.view["Compendium"]["Jack Frost"], true);
+        let out = doc.to_bytes().unwrap();
+        let first = TABLE + 0x4C;
+        let rec = &out[first..first + PERSONA];
+        assert_eq!((rec[0], rec[2], rec[4]), (1, 5, 11));
+        assert_eq!(u32_at(rec, 8), persona_exp(11) as usize);
+        assert_eq!((u16_at(rec, 0x0C), u16_at(rec, 0x0E), u16_at(rec, 0x10), u16_at(rec, 0x12)), (20, 386, 329, 0));
+        assert_eq!(rec[0x1C..0x21], [8, 9, 7, 9, 7]);
+        assert_eq!(&out[first + ITEM_COPY..first + ITEM_COPY + PERSONA], rec);
+        assert_eq!(&out[COMPENDIUM + 4 * PERSONA..COMPENDIUM + 5 * PERSONA], rec);
+        assert_eq!(&out[COMPENDIUM + ITEM_COPY + 4 * PERSONA..COMPENDIUM + ITEM_COPY + 5 * PERSONA], rec);
+        assert_eq!(out[first + PERSONA + 2], 1);
+        assert_eq!(&out[COPY + 0x4C + PERSONA..COPY + 0x4C + 2 * PERSONA], &d[COPY + 0x4C + PERSONA..COPY + 0x4C + 2 * PERSONA]);
+        assert_eq!(parse(&out).unwrap().view, doc.view);
+        doc.set("/Joker/Persona 01/Level", 12.into()).unwrap();
+        assert_eq!(doc.view["Joker"]["Persona 01"]["Experience"], persona_exp(12));
+        for (k, v) in [("/Joker/Persona 01/Persona", NONE.into()), ("/Joker/Persona 02/Persona", NONE.into()), ("/Compendium/Jack Frost", false.into()), ("/Compendium/Metatron", false.into())] {
+            let v: serde_json::Value = v;
+            doc.set(k, v).unwrap();
+        }
+        assert_eq!(doc.to_bytes().unwrap(), d);
+    }
+
+    /// Reverting puts back the file's own Persona, in whatever order the values come.
+    #[test]
+    fn a_carried_persona_comes_back_as_it_was() {
+        let mut d = blank();
+        let at = TABLE + 0x4C;
+        persona::write_form(&mut d[at..at + PERSONA], by_id(FORMS, 5).unwrap(), persona_exp);
+        d[at] = 1;
+        (d[at + 4], d[at + 8], d[at + 0x20]) = (20, 77, 50);
+        let mut doc = parse(&d).unwrap();
+        let (was, values) = (doc.view.clone(), doc.view["Joker"]["Persona 01"].clone());
+        doc.set("/Joker/Persona 01/Persona", "Metatron".into()).unwrap();
+        assert_eq!(doc.view["Joker"]["Persona 01"]["Luck"], 42);
+        doc.set("/Compendium/Metatron", false.into()).unwrap();
+        for back in [false, true] {
+            let mut keys: Vec<_> = values.as_object().unwrap().iter().collect();
+            if back {
+                keys.reverse();
+            }
+            let mut doc = doc.clone();
+            for (k, v) in keys {
+                doc.set(&format!("/Joker/Persona 01/{k}"), v.clone()).unwrap();
+            }
+            assert_eq!(doc.view, was);
+            assert_eq!(doc.to_bytes().unwrap(), d);
+        }
+    }
+
+    #[test]
+    fn a_persona_fits_in_one_slot() {
+        let mut d = blank();
+        let at = TABLE + 0x4C;
+        persona::write_form(&mut d[at..at + PERSONA], by_id(FORMS, 5).unwrap(), persona_exp);
+        d[at] = 1;
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Joker/Persona 01/Persona", "Pixie".into()).unwrap();
+        doc.set("/Joker/Persona 02/Persona", "Jack Frost".into()).unwrap();
+        // Not even back where the file had it, while another slot holds it.
+        assert!(doc.set("/Joker/Persona 01/Persona", "Jack Frost".into()).is_err());
+        // Twice in the file: that can be put back.
+        d.copy_within(at..at + PERSONA, at + PERSONA);
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Joker/Persona 01/Persona", "Pixie".into()).unwrap();
+        doc.set("/Joker/Persona 01/Persona", "Jack Frost".into()).unwrap();
+        assert_eq!(doc.view["Joker"]["Persona 01"], doc.view["Joker"]["Persona 02"]);
+    }
+
+    #[test]
+    fn levels_bring_their_experience() {
+        assert_eq!([4, 5, 15, 30, 36, 45, 60].map(party_exp), [99, 185, 4735, 37810, 65328, 127585, 302410]);
+        assert_eq!((persona_exp(1), persona_exp(98), persona_exp(99)), (0, 1_729_921, 1_764_984));
+        assert!(FORMS.windows(2).all(|w| w[0].id < w[1].id));
+        for f in FORMS {
+            assert!(f.skills.iter().all(|s| SKILLS.iter().any(|e| e.0 == *s)) && f.skills.len() <= 8, "{}", f.name);
+            assert!(TRAITS.iter().any(|e| e.0 == f.trait_id), "{}", f.name);
+        }
+        let mut names: Vec<&str> = FORMS.iter().map(|f| f.name).collect();
+        names.sort_unstable();
+        assert!(names.windows(2).all(|w| w[0] != w[1]));
+    }
+
+    /// The load screen shows the protagonist's level from its own copy.
+    #[test]
+    fn load_screen_level_follows() {
+        for flags in [0u32, 3] {
+            let mut screen = vec![0u8; SCREEN_LEN];
+            screen[9] = 9;
+            let text = b"4/24(Sun) Evening,Leblanc\nPLV:9 Player\nPLAY TIME:1h 2m\n";
+            screen[SCREEN_TEXT..SCREEN_TEXT + text.len()].copy_from_slice(text);
+            let mut head = vec![0u8; 0x40];
+            head[..4].copy_from_slice(b"DATA");
+            head[0x20..0x22].copy_from_slice(&(0x40 + SCREEN_LEN as u16).to_le_bytes());
+            head[0x2C..0x30].copy_from_slice(&flags.to_le_bytes());
+            if flags & 1 == 1 {
+                let mut z = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::fast());
+                std::io::Write::write_all(&mut z, &screen).unwrap();
+                screen = z.finish().unwrap();
+                head[0x22..0x24].copy_from_slice(&(0x40 + screen.len() as u16).to_le_bytes());
+            }
+            head.extend(screen);
+            head.resize(align(head.len()), 0);
+            let mut d = blank();
+            d[TABLE + 0x20] = 9;
+            assert!(with_level(&head, &d).is_none(), "nothing to change");
+            d[TABLE + 0x20] = 42;
+            let (h, back) = unpack(&pack(&head, &d)).unwrap();
+            assert_eq!(back, d);
+            let raw = if flags & 1 == 1 {
+                let mut out = vec![];
+                std::io::Read::read_to_end(&mut flate2::read::ZlibDecoder::new(&h[0x40..u16_at(&h, 0x22)]), &mut out).unwrap();
+                out
+            } else {
+                h[0x40..0x40 + SCREEN_LEN].to_vec()
+            };
+            assert_eq!(raw[9], 42);
+            assert!(raw[SCREEN_TEXT..].starts_with(b"4/24(Sun) Evening,Leblanc\nPLV:42 Player\nPLAY TIME:1h 2m\n\0"));
         }
     }
 
@@ -427,7 +670,7 @@ mod tests {
         let medicine = 0x2530 + 1;
         d[medicine] = 3;
         d[medicine + ITEM_COPY] = 3;
-        d[0x2930 + 49] = 1;
+        d[0x2930 + 200] = 1;
         let mut doc = parse(&d).unwrap();
         let name = item_name(0x2001).unwrap();
         let ptr = format!("/Items/Consumables/{name}");
@@ -437,8 +680,8 @@ mod tests {
         assert_eq!(doc.view.pointer("/Confidants/Chariot (Ryuji)/Rank").unwrap(), 4);
         assert!(doc.editable.contains_key("/Confidants/Chariot (Ryuji)/Rank"));
         assert!(!doc.editable.contains_key("/Confidants/Fool (Igor)/Rank"), "the story sets this one");
-        assert_eq!(doc.view.pointer("/Items/Key items/Item 9031").unwrap(), 1);
-        assert!(!doc.editable.contains_key("/Items/Key items/Item 9031"));
+        assert_eq!(doc.view.pointer("/Items/Key items/Item 90C8").unwrap(), 1);
+        assert!(!doc.editable.contains_key("/Items/Key items/Item 90C8"));
         assert!(doc.view.pointer("/Items/Key items").unwrap().as_object().unwrap().len() == 1, "only held key items");
         assert!(doc.set(&ptr, MAX_ITEM.into()).is_ok());
         assert!(doc.set(&ptr, (MAX_ITEM + 1).into()).is_err());
@@ -452,6 +695,16 @@ mod tests {
         let changed = out.iter().zip(&d).filter(|(a, b)| a != b).count();
         assert_eq!(changed, 5);
         assert_eq!(parse(&out).unwrap().view.pointer(&ptr).unwrap(), 99);
+    }
+
+    /// Numbers taken from the sample saves: what new characters start with, and the first card.
+    #[test]
+    fn item_names_match_the_bag() {
+        for (id, name) in [(0x1025, "Normal Rod"), (0x106C, "Leather Whip"), (0x10AD, "Brass Knuckles"), (0x701F, "Model Gun"), (0x7040, "Slingshot"), (0x3001, "Hip Glasses"), (0x9066, "Castle Map"), (0x4001, "Agi")] {
+            assert_eq!(item_name(id), Some(name));
+        }
+        let skill = |id: u16| SKILLS.iter().find(|e| e.0 == id).map(|e| e.1);
+        assert_eq!((skill(800), skill(906), skill(987)), (Some("Counter"), Some("Hama Boost"), Some("Almighty Amp")));
     }
 
     #[test]
@@ -491,6 +744,22 @@ mod tests {
             for (k, v) in &edits {
                 assert_eq!(back.view.pointer(k).unwrap(), *v, "{k}");
             }
+            assert_eq!(back.view, doc.view);
+            // A Persona for the first empty slot, the whole compendium and a new level.
+            let mut doc = parse(&data).unwrap();
+            doc.set("/Joker/Level", 77.into()).unwrap();
+            for f in FORMS {
+                let _ = doc.set(&format!("/Compendium/{}", f.name), true.into());
+            }
+            if let Some(i) = (1..=STOCK).find(|i| doc.view["Joker"][format!("Persona {i:02}")]["Persona"] == NONE) {
+                doc.set(&format!("/Joker/Persona {i:02}/Persona"), "Yoshitsune".into()).unwrap();
+            }
+            let file = pack(&h, &doc.to_bytes().unwrap());
+            if let Ok(out) = std::env::var("SAVE_EDITOR_P5R_OUT") {
+                let name = path.parent().and_then(|p| p.file_name()).unwrap().to_string_lossy().into_owned();
+                std::fs::write(std::path::Path::new(&out).join(name + ".DAT"), &file).unwrap();
+            }
+            let back = parse(&unpack(&file).unwrap().1).unwrap();
             assert_eq!(back.view, doc.view);
             n += 1;
         }

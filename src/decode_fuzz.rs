@@ -222,3 +222,72 @@ fn truncated_and_flipped_copies_of_valid_files_never_panic() {
     std::panic::set_hook(prev);
     report(&failures);
 }
+
+/// Files that nest without end, one for each reader that follows nesting. Every level takes
+/// stack space, and running out of it closes the program (or the browser page) at once.
+#[test]
+fn endless_nesting_is_refused() {
+    const N: usize = 60_000;
+    let many = |head: &[u8], unit: &[u8], mid: &[u8], tail: &[u8]| [head, &unit.repeat(N), mid, &tail.repeat(N)].concat();
+    let sized = |unit: &dyn Fn(usize) -> Vec<u8>, end: &[u8], levels: usize| {
+        // From the inside out: each level says how long it is.
+        let mut parts = vec![end.to_vec()];
+        let mut len = end.len();
+        for _ in 0..levels {
+            let u = unit(len);
+            len += u.len();
+            parts.push(u);
+        }
+        parts.reverse();
+        parts.concat()
+    };
+    let mut files: Vec<(&str, &str, Vec<u8>)> = vec![
+        ("JSON lists", "json", many(b"", b"[", b"", b"]")),
+        ("JSON objects", "json", many(b"", b"{\"a\":", b"1", b"}")),
+        ("JSON, cut off", "json", many(b"", b"[", b"", b"")),
+        ("XML", "xml", many(b"<?xml version=\"1.0\"?>", b"<a>", b"1", b"</a>")),
+        ("property list", "plist", [many(b"<?xml version=\"1.0\"?><plist version=\"1.0\">", b"<array>", b"", b"</array>"), b"</plist>".to_vec()].concat()),
+        ("property list, dicts", "plist", [many(b"<?xml version=\"1.0\"?><plist version=\"1.0\">", b"<dict><key>a</key>", b"<true/>", b"</dict>"), b"</plist>".to_vec()].concat()),
+        ("TOML", "toml", many(b"a = ", b"[", b"", b"]")),
+        ("TOML tables", "toml", many(b"a = ", b"{b=", b"1", b"}")),
+        ("YAML", "yaml", [&b"a: "[..], &b"[".repeat(5000), &b"]".repeat(5000)].concat()),
+        ("Lua", "lua", many(b"return ", b"{", b"", b"}")),
+        ("Lua, named", "lua", many(b"local a = ", b"{b=", b"1", b"}\n")),
+        ("ConfigNode", "sfs", many(b"GAME\n{\n", b"NODE\n{\n", b"a = 1\n", b"}\n")),
+        ("Paradox text", "sav", many(b"version=\"1\"\n", b"a={", b"b=1", b"}")),
+        ("MessagePack", "dat", many(b"", &[0x91], &[1], b"")),
+        ("MessagePack maps", "dat", many(b"", &[0x81, 0xA1, b'a'], &[1], b"")),
+        ("CBOR", "dat", many(b"", &[0x81], &[1], b"")),
+        ("CBOR maps", "dat", many(b"", &[0xA1, 0x61, b'a'], &[1], b"")),
+        ("Ruby Marshal", "rvdata2", many(&[4, 8], &[b'[', 6], b"i\x06", b"")),
+        ("pickle", "save", many(&[0x80, 2], b"(", b"K\x01", b"t")),
+        ("pickle lists", "save", many(&[0x80, 2], b"(K\x01", b"K\x02", b"l")),
+        ("PHP", "sav", many(b"", b"a:1:{i:0;", b"i:1;", b"}")),
+        ("NBT", "dat", many(&[10, 0, 0], &[10, 0, 1, b'a'], b"", &[0])),
+        ("NBT lists", "dat", many(&[10, 0, 0, 9, 0, 1, b'a'], &[9, 0, 0, 0, 1], &[1, 0, 0, 0, 0], b"")),
+        ("Haxe", "sol", many(b"", b"oy1:a", b"i1", b"g")),
+        ("Haxe lists", "sol", many(b"", b"a", b"i1", b"h")),
+        ("S-expression", "sav", many(b"", b"(a ", b"", b")")),
+        ("Godot text", "tres", many(b"[gd_resource type=\"Resource\" format=3]\n[resource]\na = ", b"[", b"", b"]")),
+        ("Godot config", "cfg", many(b"[a]\nb=", b"{\"a\": ", b"1", b"}")),
+        ("VDF", "vdf", many(b"", b"\"a\"\n{\n", b"\"b\" \"1\"\n", b"}\n")),
+    ];
+    files.push(("BSON", "bson", sized(&|n| [&((n + 8) as i32).to_le_bytes()[..], &[3, b'a', 0]].concat(), &[5, 0, 0, 0, 0], 60_000).into_iter().chain(vec![0; 60_000]).collect()));
+    std::thread::Builder::new()
+        .stack_size(if cfg!(debug_assertions) { 16 << 20 } else { 2 << 20 })
+        .spawn(move || {
+            // One case alone: SAVE_EDITOR_NEST="property list".
+            let only = std::env::var("SAVE_EDITOR_NEST").ok();
+            for (name, ext, d) in files.into_iter().filter(|f| only.as_deref().is_none_or(|o| o == f.0)) {
+                eprintln!("{name}: {} bytes", d.len());
+                let t = std::time::Instant::now();
+                let opts = Options { ext: ext.into(), ..Default::default() };
+                let x = decode_with(&d, &opts);
+                let _ = encode(&x.layers, &x.content);
+                eprintln!("  {} in {:?}", x.content.kind(), t.elapsed());
+            }
+        })
+        .unwrap()
+        .join()
+        .unwrap();
+}

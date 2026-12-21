@@ -200,7 +200,7 @@ fn objects(d: &[u8]) -> Vec<(String, String, usize, usize)> {
         let Some((class, p)) = fstring(d, p) else { continue };
         let Some(len) = u32_at(d, p) else { continue };
         let props = p + 4;
-        if inst.is_empty() || class.is_empty() || props + len as usize > d.len() {
+        if inst.is_empty() || class.is_empty() || props.saturating_add(len as usize) > d.len() {
             continue;
         }
         out.push((inst, class, props, len as usize));

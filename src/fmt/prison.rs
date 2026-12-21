@@ -7,7 +7,7 @@
 //! item, 0 not started to 1 done) are shown; a value is rewritten on its own, so the rest of the
 //! (often 10 MB) file stays byte for byte.
 
-use crate::tree::{child, text_to_value, value_to_text, Backend, Patches, TreeDoc};
+use crate::tree::{child, plain_decimal, text_to_value, value_to_text, Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
 
@@ -29,6 +29,10 @@ struct PaBackend {
 }
 
 impl Backend for PaBackend {
+    fn normalize(&self, _leaf: usize, v: Value) -> Value {
+        plain_decimal(v)
+    }
+
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         let mut p = Patches::default();
         for (id, v) in changes {

@@ -375,6 +375,8 @@ impl Backend for FieldsBackend {
     fn normalize(&self, leaf: usize, v: Value) -> Value {
         match self.leaves[leaf].kind {
             Kind::F32 => crate::tree::round_f32(v),
+            // Above 16,777,216 a 32-bit float can't hold every whole number.
+            Kind::F32Int => v.as_i64().map_or(v, |n| Value::from(n as f32 as i64)),
             // Money is shown as a decimal number, so `500` and `500.0` are the same amount.
             Kind::CentsF32 | Kind::CentsI32 | Kind::TenthsI32 | Kind::PercentF32 | Kind::PercentU8 => v.as_f64().map_or(v, crate::tree::num),
             _ => v,
@@ -395,6 +397,22 @@ impl Backend for FieldsBackend {
 
     fn clone_box(&self) -> Box<dyn Backend> {
         Box::new(self.clone())
+    }
+}
+
+/// What a field can be set to: names and the values they stand for.
+pub struct Choices {
+    names: Arc<Vec<String>>,
+    values: Arc<Vec<u64>>,
+}
+
+impl Choices {
+    pub fn new(options: &[(String, u64)]) -> Self {
+        Choices { names: Arc::new(options.iter().map(|(n, _)| n.clone()).collect()), values: Arc::new(options.iter().map(|(_, v)| *v).collect()) }
+    }
+
+    pub fn has(&self, v: u64) -> bool {
+        self.values.contains(&v)
     }
 }
 
@@ -446,16 +464,20 @@ impl<'a> Builder<'a> {
     /// A value that can only be one of `options` (name, raw value), shown as a drop-down.
     /// The current value must be one of them; otherwise nothing is added.
     pub fn pick(&mut self, path: &[&str], at: usize, kind: Kind, options: &[(String, u64)]) -> Option<Value> {
+        self.pick_from(path, at, kind, &Choices::new(options))
+    }
+
+    /// Like `pick`, with a list that many fields share.
+    pub fn pick_from(&mut self, path: &[&str], at: usize, kind: Kind, options: &Choices) -> Option<Value> {
         let raw = read(self.d, at, kind, self.big_endian)?.as_u64()?;
-        let i = options.iter().position(|(_, v)| *v == raw)?;
-        let names: Arc<Vec<String>> = Arc::new(options.iter().map(|(n, _)| n.clone()).collect());
-        let values: Arc<Vec<u64>> = Arc::new(options.iter().map(|(_, v)| *v).collect());
+        let i = options.values.iter().position(|v| *v == raw)?;
         let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
         let id = self.leaves.len();
+        let (names, values) = (options.names.clone(), options.values.clone());
         self.leaves.push(Leaf { at, kind, big_endian: self.big_endian, range: None, names: Some(names), also: vec![], also_as: vec![], also_less: vec![], values: Some(values), tag: None, bits: None });
         self.editable.insert(ptr, id);
         let last = path[path.len() - 1].to_string();
-        let shown = Value::String(options[i].0.clone());
+        let shown = Value::String(options.names[i].clone());
         self.slot(path)?.insert(last, shown.clone());
         Some(shown)
     }

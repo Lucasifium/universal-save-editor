@@ -29,6 +29,11 @@ pub trait Backend: std::fmt::Debug + Send + Sync {
     fn check_with(&self, leaf: usize, v: &Value, _view: &Value) -> Result<(), String> {
         self.check(leaf, v)
     }
+    /// Why this value can't go in even if it's the one the file held (it no longer fits the
+    /// other values).
+    fn refuses(&self, _leaf: usize, _v: &Value, _view: &Value) -> Option<String> {
+        None
+    }
     /// Number of extra places kept in sync with a leaf (e.g. Ren'Py rollback history).
     fn linked(&self, _leaf: usize) -> usize {
         0
@@ -101,6 +106,9 @@ impl Backend for Limited {
         }
         self.inner.check_with(leaf, v, view)
     }
+    fn refuses(&self, leaf: usize, v: &Value, view: &Value) -> Option<String> {
+        self.inner.refuses(leaf, v, view)
+    }
     fn linked(&self, leaf: usize) -> usize {
         self.inner.linked(leaf)
     }
@@ -150,6 +158,9 @@ impl Backend for Follows {
     fn check_with(&self, leaf: usize, v: &Value, view: &Value) -> Result<(), String> {
         self.inner.check_with(leaf, v, view)
     }
+    fn refuses(&self, leaf: usize, v: &Value, view: &Value) -> Option<String> {
+        self.inner.refuses(leaf, v, view)
+    }
     fn linked(&self, leaf: usize) -> usize {
         self.inner.linked(leaf)
     }
@@ -179,6 +190,66 @@ impl Backend for Follows {
     }
     fn clone_box(&self) -> Box<dyn Backend> {
         Box::new(Follows { inner: self.inner.clone(), leaf: self.leaf, source: self.source.clone(), target: self.target.clone(), rule: self.rule })
+    }
+}
+
+/// How the values of one format depend on each other, by pointer (see `TreeDoc::rule`).
+pub trait Rules: std::fmt::Debug + Send + Sync {
+    /// Like `Backend::derived`, for the value at `ptr`.
+    fn derived(&self, ptr: &str, view: &Value) -> Vec<(String, Value)>;
+    /// Like `Backend::check_with`; the format's own check has already passed.
+    fn check(&self, ptr: &str, v: &Value, view: &Value) -> Result<(), String>;
+}
+
+/// A format's own backend, plus rules that link its values.
+#[derive(Debug)]
+struct Ruled {
+    inner: Arc<dyn Backend>,
+    pointers: Arc<HashMap<usize, String>>,
+    rules: Arc<dyn Rules>,
+}
+
+impl Backend for Ruled {
+    fn write(&self, view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
+        self.inner.write(view, changes)
+    }
+    fn normalize(&self, leaf: usize, v: Value) -> Value {
+        self.inner.normalize(leaf, v)
+    }
+    fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
+        self.inner.check(leaf, v)
+    }
+    fn check_with(&self, leaf: usize, v: &Value, view: &Value) -> Result<(), String> {
+        self.inner.check_with(leaf, v, view)?;
+        self.pointers.get(&leaf).map_or(Ok(()), |p| self.rules.check(p, v, view))
+    }
+    fn refuses(&self, leaf: usize, v: &Value, view: &Value) -> Option<String> {
+        self.pointers.get(&leaf).and_then(|p| self.rules.check(p, v, view).err()).or_else(|| self.inner.refuses(leaf, v, view))
+    }
+    fn linked(&self, leaf: usize) -> usize {
+        self.inner.linked(leaf)
+    }
+    fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {
+        let mut out = self.inner.derived(leaf, view);
+        if let Some(p) = self.pointers.get(&leaf) {
+            out.extend(self.rules.derived(p, view));
+        }
+        out
+    }
+    fn choices(&self, leaf: usize, view: &Value) -> Option<Arc<Vec<String>>> {
+        self.inner.choices(leaf, view)
+    }
+    fn reshapes(&self, leaf: usize) -> bool {
+        self.inner.reshapes(leaf)
+    }
+    fn attachment(&self) -> Option<Arc<dyn std::any::Any + Send + Sync>> {
+        self.inner.attachment()
+    }
+    fn read_only_reason(&self, view: &Value, ptr: &str) -> Option<String> {
+        self.inner.read_only_reason(view, ptr)
+    }
+    fn clone_box(&self) -> Box<dyn Backend> {
+        Box::new(Ruled { inner: self.inner.clone(), pointers: self.pointers.clone(), rules: self.rules.clone() })
     }
 }
 
@@ -310,7 +381,7 @@ impl TreeDoc {
                     // The value the file itself held can always be put back (undo, or typing it
                     // again), even when it is outside the range the format allows for edits:
                     // otherwise undo after editing such a value would leave the edit in place.
-                    let as_read = self.original.pointer(ptr) == Some(&v) && self.backend.check(leaf, &v).is_err() && !self.reshaped();
+                    let as_read = self.original.pointer(ptr) == Some(&v) && self.backend.check(leaf, &v).is_err() && !self.reshaped() && self.backend.refuses(leaf, &v, &self.view).is_none();
                     if !as_read {
                         return Err(e);
                     }
@@ -398,6 +469,13 @@ impl TreeDoc {
     pub fn follow(&mut self, source: &str, target: &str, rule: fn(i64) -> i64) {
         let Some(&leaf) = self.editable.get(source) else { return };
         self.backend = Arc::new(Follows { inner: self.backend.clone(), leaf, source: source.into(), target: target.into(), rule });
+    }
+
+    /// Links values that belong together: `rules` can refuse an edit or change other values
+    /// along with it.
+    pub fn rule(&mut self, rules: Arc<dyn Rules>) {
+        let pointers = Arc::new(self.editable.iter().map(|(p, l)| (l, p)).collect());
+        self.backend = Arc::new(Ruled { inner: self.backend.clone(), pointers, rules });
     }
 
     /// Hands `extra` to the game screen as `attachment()` (data it draws from that isn't in
@@ -642,6 +720,21 @@ pub fn text_to_value(s: &str) -> Value {
     Value::String(t.to_string())
 }
 
+/// A number written out in full ("300000.0", not "3e5"), the way it reads back from a text
+/// format: `text_to_value` keeps anything with an exponent as text. Other values pass through.
+pub fn plain_decimal(v: Value) -> Value {
+    let Value::Number(n) = &v else { return v };
+    if !n.to_string().contains(['e', 'E']) {
+        return v;
+    }
+    let Some(f) = n.as_f64().filter(|f| f.is_finite()) else { return v };
+    let mut t = format!("{f}");
+    if !t.contains('.') {
+        t.push_str(".0");
+    }
+    serde_json::from_str::<Number>(&t).map_or(v, Value::Number)
+}
+
 /// Format an edited value back as text, matching the original's true/false style.
 pub fn value_to_text(orig: &str, v: &Value) -> String {
     match v {
@@ -788,6 +881,18 @@ impl Patches {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    /// Every number a text format stores reads back as the same number.
+    #[test]
+    fn plain_decimals_read_back_from_text() {
+        for f in [3e38, -3.5e38, 1e300, 1.5e-7, 5e-324, f64::MAX, 0.1, 1e16, 2.0, -0.0] {
+            let v = plain_decimal(num(f));
+            assert_eq!(v.as_f64(), Some(f));
+            assert_eq!(text_to_value(&value_to_text("0.5", &v)), v, "{f}");
+        }
+        assert_eq!(plain_decimal(Value::from(12)), Value::from(12));
+        assert_eq!(plain_decimal("1e5".into()), Value::from("1e5"));
+    }
 
     #[test]
     fn changed_pointers_are_what_a_lookup_of_every_pointer_finds() {

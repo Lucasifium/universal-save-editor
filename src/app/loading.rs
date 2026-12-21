@@ -215,7 +215,10 @@ impl App {
             Err(e) => return self.fail(trf("Couldn't open {0}: {1}", &[&path.display(), &io_reason(&e)])),
         };
         let stamp = safety::stamp_with(stamp, &raw);
-        let prepared = Prepared { stamp, ..prepare(path, formats::decode_with(&raw, &opts)) };
+        let Some(prepared) = saving::guarded(|| prepare(path, formats::decode_with(&raw, &opts))) else {
+            return self.fail(tr("Opening the file stopped unexpectedly."));
+        };
+        let prepared = Prepared { stamp, ..prepared };
         self.finish_load(path, opts, raw.len(), prepared);
     }
 

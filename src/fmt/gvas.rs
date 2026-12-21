@@ -148,7 +148,7 @@ impl P<'_> {
             Ok(String::from_utf8_lossy(&b[..b.len() - 1]).into_owned())
         } else {
             let units = n.unsigned_abs() as usize;
-            let b = self.take(units * 2)?;
+            let b = self.take(units.saturating_mul(2))?;
             let u: Vec<u16> = b.chunks(2).map(|c| u16::from_le_bytes([c[0], c[1]])).collect();
             Ok(String::from_utf16_lossy(&u[..u.len() - 1]))
         }
@@ -398,7 +398,7 @@ impl P<'_> {
                 let vt = if ty == "MapProperty" { self.fstring()? } else { String::new() };
                 self.guid()?;
                 let start = self.pos;
-                if self.pos + size > self.d.len() {
+                if self.pos.saturating_add(size) > self.d.len() {
                     return Err("property runs past the file".into());
                 }
                 let value = self.value_or_skip(start, size, |p| p.legacy_container(&kt, &vt, ptr, &chain));
@@ -711,7 +711,7 @@ impl P<'_> {
                 let name = self.fstring()?;
                 let class = self.fstring()?;
                 let size = self.i32()?;
-                Ok(!name.is_empty() && class.starts_with('/') && size >= 0 && self.pos + size as usize <= end)
+                Ok(!name.is_empty() && class.starts_with('/') && size >= 0 && self.pos.saturating_add(size as usize) <= end)
             })()
             .unwrap_or(false);
         self.pos = at;
@@ -1107,7 +1107,7 @@ fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: boo
     if !(0..10_000).contains(&n) {
         return Err("bad custom version count".into());
     }
-    p.take(n as usize * 20)?;
+    p.take((n as usize).saturating_mul(20))?;
     let class = p.fstring()?;
     p.pal = class.starts_with("/Script/Pal.") && PAL_CHARACTERS.with(|c| c.get());
     p.pal_world = class == "/Script/Pal.PalWorldSaveGame";
@@ -1167,6 +1167,19 @@ fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: boo
 #[cfg(test)]
 pub(crate) mod tests {
     use super::*;
+
+    /// Doubling this length wraps to nothing where a size has 32 bits, as it does in a browser.
+    #[test]
+    fn a_text_length_too_big_to_double_is_refused() {
+        let mut d = i32::MIN.to_le_bytes().to_vec();
+        d.extend([0; 16]);
+        for n in [i32::MIN, i32::MIN + 1, -(1 << 30), i32::MAX] {
+            d[..4].copy_from_slice(&n.to_le_bytes());
+            let stopped = std::cell::Cell::new(None);
+            let mut p = P { d: &d, pos: 0, leaves: vec![], editable: Vec::new(), full_types: false, lwc: false, stopped: &stopped, pal: false, pal_early: None, passive_lists: HashMap::new(), pal_world: false, skip_next: false, drop_next: false, limit: d.len(), last_chain: Arc::new([]) };
+            assert!(p.fstring().is_err(), "{n}");
+        }
+    }
 
     fn fs(s: &str) -> Vec<u8> {
         fstring_bytes(s)
