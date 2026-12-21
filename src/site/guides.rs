@@ -80,15 +80,16 @@ pub(super) const GUIDES: &[Guide] = &[
 <h3>What can be changed</h3>
 <ul>
 <li><strong>Gold, steps and play time.</strong> The party's gold is the number most people want.</li>
-<li><strong>Each party member.</strong> Name, level, experience, HP, MP and TP, the bonuses added to each stat, and the skills they have learned (by number).</li>
-<li><strong>Items, weapons and armor.</strong> Shown by their number in the game's database. Change a count, remove an entry, or add one.</li>
+<li><strong>Each party member.</strong> Name, level, experience, HP, MP and TP, the bonuses added to each stat, what they wear, and the skills they know. Changing a level sets the experience it starts at.</li>
+<li><strong>Items, weapons and armor.</strong> Change a count, remove an entry, or add one.</li>
+<li><strong>Variables, switches and map events.</strong> The game's own story counters, and what each event remembers (an opened chest, for example).</li>
 </ul>
-<p>The game's database is what gives a number its name, and it isn't part of the save: item 1 is whatever the game's maker put first. The names are in the game's <code>data</code> folder (<code>Items.json</code>, <code>Weapons.json</code>, <code>Armors.json</code>, <code>Skills.json</code>). Open the one you need in a text editor to look a number up.</p>
+<p>The game's database is what gives a number its name, and it isn't part of the save: item 1 is whatever the game's maker put first. The names are in the game's <code>data</code> folder. When the save sits inside the game's folder the editor finds them by itself. Otherwise point it there with <em>Tools › Locate game data folder</em>.</p>
 <h3>Things to know</h3>
 <ul>
 <li>Only add item numbers that exist in the game's database: an unknown number can stop the game when the item is shown.</li>
-<li>Change a level and its experience together. The game works the level out from the experience when the party next gains any, so a level raised on its own can drop back.</li>
-<li>Switches and variables that a game's story uses are kept in the save too, under the game's own system data. Change them one at a time and keep a backup.</li>
+<li>Without the game's data the editor can't tell how much experience a level needs. Raise both then, because the game works the level out from the experience when the party next gains any.</li>
+<li>Switches and variables drive the game's story. Change them one at a time and keep a backup.</li>
 <li>The editor has a ready-made <em>max gold</em> preset for these games, which only ever raises the number.</li>
 <li>Close the game first. Plugin-heavy games may add their own data to the save; it opens as part of the same tree.</li>
 </ul>"#,
@@ -112,13 +113,14 @@ pub(super) const GUIDES: &[Guide] = &[
 </ul>
 <h3>What can be changed</h3>
 <ul>
-<li><strong>Gold and steps.</strong></li>
-<li><strong>The party and every actor.</strong> Level, experience, HP, SP and the stat bonuses.</li>
-<li><strong>Items, weapons and armor you carry.</strong> Listed by database number.</li>
+<li><strong>Gold, steps and play time.</strong></li>
+<li><strong>The party and every actor.</strong> Level, experience, HP, SP or MP, stat bonuses, equipment and skills.</li>
+<li><strong>Items, weapons and armor you carry.</strong> Change a count, remove an entry, or add one.</li>
+<li><strong>Variables, switches and map events.</strong> The game's own story counters. Change few, and keep a backup.</li>
 </ul>
 <h3>Things to know</h3>
 <ul>
-<li>Numbers refer to the game's database, which lives in the game's <code>Data</code> folder (<code>Items.rxdata</code> and similar) and is not part of the save. The game's own item screen is the quickest way to match a number to a name: note the order of the items you carry.</li>
+<li>Numbers refer to the game's database, which lives in the game's <code>Data</code> folder (<code>Items.rxdata</code> and similar) and is not part of the save. When the save sits inside the game's folder the editor reads the names from there. Otherwise point it there with <em>Tools › Locate game data folder</em>.</li>
 <li>Keep the item numbers you add inside the database's range, or the game may stop when it draws the item.</li>
 <li>Close the game before you edit, and keep the backup the editor makes until you have tried the edit in the game.</li>
 </ul>"#,

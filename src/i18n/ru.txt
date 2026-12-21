@@ -2606,9 +2606,6 @@ Cleared Difficulty
 Compass
 = Компас
 
-Count
-= Количество
-
 Damage Total
 = Всего урона
 
@@ -2867,9 +2864,6 @@ Day
 Deaths
 = Смерти
 
-Difficulty
-= Сложность
-
 Diplomacy
 = Дипломатия
 
@@ -2893,9 +2887,6 @@ Enemies destroyed
 
 Enhance
 = Улучшить
-
-Experience
-= Опыт
 
 Fame
 = Слава
@@ -3004,9 +2995,6 @@ HP
 
 Haste
 = Ускорение
-
-Health
-= Здоровье
 
 HoloCoins
 = HoloCoins
@@ -3143,12 +3131,6 @@ Close the emulator first. The level reached is the number of the level you can p
 Close the emulator first. A stock number is how many you own (99 at most; key items 0 or 1). The Final Mix only items (synthesis materials) are listed for every release but only matter in Final Mix.
 = Сначала закройте эмулятор. Число на складе — сколько у вас есть (не больше 99; ключевые предметы — 0 или 1). Предметы только для Final Mix (материалы для синтеза) перечислены для всех версий, но имеют значение только в Final Mix.
 
-Health
-= Здоровье
-
-Magic
-= Магия
-
 Rupees
 = Рупии
 
@@ -3157,9 +3139,6 @@ Rupees max
 
 Death Count
 = Количество смертей
-
-Age
-= Возраст
 
 Location
 = Местоположение
@@ -3230,9 +3209,6 @@ Clock upgrades
 Clock upgrades bought
 = Куплено улучшений часов
 
-Coins
-= Монеты
-
 Consumables
 = Расходуемые предметы
 
@@ -3260,17 +3236,8 @@ Current floor
 DNA fragments
 = Фрагменты ДНК
 
-Day
-= День
-
-Deaths
-= Смерти
-
 Editing
 = Редактирование
-
-Effects
-= Эффекты
 
 Endless mode
 = Бесконечный режим
@@ -3313,12 +3280,6 @@ Highest sector
 
 Highest unlocked floor
 = Высший открытый этаж
-
-House
-= Дом
-
-Hunger
-= Голод
 
 Knife upgrades
 = Улучшения ножа
@@ -3371,9 +3332,6 @@ Mastery points to spend
 Meat
 = Мясо
 
-Inventory
-= Инвентарь
-
 Item limit
 = Лимит предметов
 
@@ -3397,9 +3355,6 @@ Kaine 3: recovery items
 
 Karma
 = Карма
-
-Level
-= Уровень
 
 Level (shown minus one)
 = Уровень (показан -1)
@@ -3713,9 +3668,6 @@ Beli and the quantity of every coin you already own (by coin id). The object che
 Each custom character's level, experience, attribute points and the six attributes (up to 100). The save has no checksum we know of.
 = Уровень, опыт, очки атрибутов и шесть атрибутов (до 100) каждого собственного персонажа. У сохранения нет известной нам контрольной суммы.
 
-Quantity
-= Количество
-
 RQProfile.sav from %LOCALAPPDATA%\\RoboQuest\\Saved\\SaveGames. Wrenches, difficulty, class and statistics.
 = RQProfile.sav из %LOCALAPPDATA%\RoboQuest\Saved\SaveGames. Гаечные ключи, сложность, класс и статистика.
 
@@ -3821,9 +3773,6 @@ Trap parts
 Trip
 = Поездка
 
-Units
-= Единицы
-
 Upgrade level
 = Уровень улучшения
 
@@ -3886,9 +3835,6 @@ steamcampaign01.sav from %APPDATA%\\Glaiel Games\\Mewgenics\\<Steam id>\\saves (
 
 user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots (unpacked with the key derived from the file name, and packed again).
 = user_progression.dat из %LOCALAPPDATA%\Saber\WWZ\client\storage\slots (распаковывается ключом, полученным из имени файла, и упаковывается обратно).
-
-Credits
-= Кредиты
 
 Days
 = Дни
@@ -4223,9 +4169,6 @@ ADF
 
 ADR classes (bitmask 0–63)
 = Классы ADR (битовая маска 0–63)
-
-AGI +
-= AGI +
 
 AGL
 = AGL
@@ -4578,9 +4521,6 @@ Thief
 playerdata_… from Noble Muffins\\Thief Simulator\\Profile_N in AppData\\LocalLow. Cash, level, experience and skill points. Close the game first.
 = playerdata_… из Noble Muffins\Thief Simulator\Profile_N в AppData\LocalLow. Наличные, уровень, опыт и очки навыков. Сначала закройте игру.
 
-Cash
-= Наличные
-
 Hard mode
 = Сложный режим
 
@@ -4773,23 +4713,8 @@ Armies
 Armorer
 = Оружейник
 
-Armour (by database number)
-= Броня (по номеру в базе данных)
-
 Army
 = Армия
-
-Arrow capacity upgrades (0-7)
-= Улучшения вместимости стрел (0-7)
-
-An emulator's .eep save (512 or 2048 bytes). Per file: caps, keys, switches, secret stars, each course's six stars, 100-coin star, cannon and coin record.
-= Сохранение эмулятора .eep (512 или 2048 байт). Для каждого файла: кепки, ключи, переключатели, секретные звёзды, шесть звёзд каждой трассы, звезда за 100 монет, пушка и рекорд по монетам.
-
-An emulator's 8 KiB .srm / .sav save. Per Samus slot: energy and reserve tanks, missiles, super missiles, power bombs, play time and which beams, suits and boots she has and has equipped.
-= Сохранение эмулятора .srm / .sav, 8 КиБ. Для каждого слота Samus: энергетические и резервные баки, ракеты, суперракеты, силовые бомбы, время игры, а также какие лучи, костюмы и ботинки у неё есть и надеты.
-
-An emulator's 8 KiB .srm / .sav save. Per slot: hearts, magic, rupees, bombs and arrows with their upgrades, the sword, shield, tunic and every item, and the four bottles.
-= Сохранение эмулятора .srm / .sav, 8 КиБ. Для каждого слота: сердца, магия, рупии, бомбы и стрелы с улучшениями, меч, щит, туника и все предметы, а также четыре бутылки.
 
 Arrow capacity upgrades (0-7)
 = Улучшения вместимости стрел (0-7)
@@ -5196,15 +5121,6 @@ Bomb damage
 Bombchu
 = Bombchu
 
-Basement key
-= Ключ от подвала
-
-Basement key door open
-= Дверь подвала открыта ключом
-
-Bomb capacity upgrades (0-7)
-= Улучшения вместимости бомб (0-7)
-
 Bombos medallion
 = Медальон Bombos
 
@@ -5303,9 +5219,6 @@ Bow
 
 Bows
 = Луки
-
-Bow
-= Лук
 
 Bowser in the Dark World (red coins)
 = Bowser in the Dark World (красные монеты)
@@ -5432,12 +5345,6 @@ Cane of Byrna
 Cane of Somaria
 = Cane of Somaria
 
-Cane of Byrna
-= Cane of Byrna
-
-Cane of Somaria
-= Cane of Somaria
-
 Cannon open
 = Пушка открыта
 
@@ -5464,9 +5371,6 @@ Carried
 
 Cars exploded
 = Взорвано машин
-
-Cash
-= Наличные
 
 Cash ($)
 = Наличные ($)
@@ -5557,9 +5461,6 @@ Charge Flame Efficiency
 
 Charge Jump
 = Charge Jump
-
-Cavern of the Metal Cap
-= Cavern of the Metal Cap
 
 Charge beam
 = Заряженный луч
@@ -5990,9 +5891,6 @@ Cultures defeated
 Cure
 = Лечение
 
-Currencies
-= Валюты
-
 Current
 = Текущее
 
@@ -6040,9 +5938,6 @@ DEF
 
 DEX
 = DEX
-
-DEX +
-= DEX +
 
 DF (accessory)
 = DF (дополнительное)
@@ -6108,9 +6003,6 @@ Day time 0 is sunrise, 6000 noon, 13000 night.
 = Время суток 0 — рассвет, 6000 — полдень, 13000 — ночь.
 
 # src/game_ui/simple/specs_more.rs
-
-Houses sold
-= Продано домов
 
 The <SteamID>.json in a save's folder under AppData\\LocalLow\\Beam Team Games\\Stranded Deep\\Data. Health, food, water and sleep, the five skills and the day count. Close the game before editing.
 = <SteamID>.json в папке сохранения в AppData\LocalLow\Beam Team Games\Stranded Deep\Data. Здоровье, еда, вода и сон, пять навыков и счётчик дней. Закройте игру перед редактированием.
@@ -6670,9 +6562,6 @@ Evasion
 Eve
 = Eve
 
-Every actor (copied in when someone joins the party)
-= Все актёры (копируются при вступлении кого-либо в отряд)
-
 Every ammo SDU to the highest black market level.
 = Все боеприпасы SDU до наивысшего уровня чёрного рынка.
 
@@ -6838,9 +6727,6 @@ Fame and reputation
 Family friends
 = Друзья семьи
 
-Farm
-= Ферма
-
 Farming
 = Земледелие
 
@@ -6966,15 +6852,6 @@ File 3: songs
 
 File 3: spiritual stones
 = Файл 3: духовные камни
-
-Coin record
-= Запись монет
-
-Energy tanks (max energy)
-= Энергобаки (максимум энергии)
-
-Ether medallion
-= Ether medallion
 
 File A
 = Файл A
@@ -7383,18 +7260,6 @@ Gloom-shroom
 
 = Datei D: Kurse
 
-Files in use
-= Используемые файлы
-
-Fire rod
-= Fire rod
-
-Gallery key
-= Ключ галереи
-
-Gallery key door open
-= Дверь галереи открыта
-
 Gloves
 = Перчатки
 
@@ -7572,12 +7437,6 @@ Hadern shell points
 Half Light
 = Half Light
 
-Grappling beam
-= Луч-крюк
-
-Gravity suit
-= Гравитационный костюм
-
 Half magic use
 = Половинный расход магии
 
@@ -7607,9 +7466,6 @@ Hands per round
 
 Happiness
 = Счастье
-
-Hard mode
-= Сложный режим
 
 Hard points put into each skill (20 is the most the game allows from points; items add more on top).
 = Очки, вложенные в каждый навык (из очков можно получить максимум 20; предметы добавляют сверх этого).
@@ -7791,15 +7647,6 @@ Homes are tile positions; they're shown on the Map.
 Honor
 = Честь
 
-Health (8 per heart)
-= Здоровье (8 на сердце)
-
-Heart pieces
-= Части сердца
-
-Hi-jump boots
-= Hi-jump boots
-
 Hookshot
 = Hookshot
 
@@ -7851,9 +7698,6 @@ Humanity level
 Hunter (Julianna) unlocked
 = Охотник (Джулианна) открыт
 
-Hunting
-= Охота
-
 Hylian Shield
 = Hylian Shield
 
@@ -7862,9 +7706,6 @@ I
 
 I understand, let me edit
 = Я понимаю, дайте редактировать
-
-INT +
-= INT +
 
 Ice Arrow
 = Ice Arrow
@@ -8097,9 +7938,6 @@ Item Switch
 Item stacks
 = Стопки предметов
 
-Items (by database number)
-= Предметы (по номеру в базе данных)
-
 Items (ids)
 = Предметы (id)
 
@@ -8234,12 +8072,6 @@ LIGLOB.DAT from a save slot folder (GAME_1 to GAME_10) of the original game. The
 
 LV
 = LV
-
-Ice beam
-= Ледяной луч
-
-Ice rod
-= Ледяной жезл
 
 Lamp
 = Лампа
@@ -8411,9 +8243,6 @@ Lo Wang
 
 Loaded
 = Загружено
-
-Loan
-= Кредит
 
 Loan limit
 = Лимит кредита
@@ -8607,9 +8436,6 @@ Max EP
 Max GMP
 = Макс. GMP
 
-Max HP +
-= Макс. HP +
-
 Max HP includes bonuses; base HP is before them.
 = Максимальное HP включает бонусы; базовое HP указано без них.
 
@@ -8630,9 +8456,6 @@ Max RP
 
 Max SP
 = Макс. SP
-
-Max SP +
-= Макс. SP +
 
 Max Syrup Jar
 = Макс. банок сиропа
@@ -8659,9 +8482,6 @@ Max gold
 = Макс. золото
 
 = Magischer Hammer
-
-Magic mirror
-= Волшебное зеркало
 
 Max health (8 per heart)
 = Макс. здоровье (8 на сердце)
@@ -8822,12 +8642,6 @@ Minuet of Forest
 Minute
 = Минута
 
-Minutes played
-= Минут сыграно
-
-Metal Cap switch
-= Переключатель Metal Cap
-
 Mips (first star)
 = Mips (первая звезда)
 
@@ -8950,9 +8764,6 @@ Monsters defeated
 
 Months passed
 = Прошло месяцев
-
-Mood
-= Настроение
 
 Moon pearl
 = Лунная жемчужина
@@ -9479,9 +9290,6 @@ Parry
 Party (read-only)
 = Отряд (только чтение)
 
-Party (what the menu and battles use)
-= Отряд (используется в меню и боях)
-
 Party and records
 = Отряд и рекорды
 
@@ -9596,21 +9404,6 @@ Plank width
 Plasma
 = Плазма
 
-Moat drained
-= Ров осушен
-
-Moon pearl
-= Moon pearl
-
-Morphing ball
-= Morphing ball
-
-Mushroom / magic powder
-= Гриб / волшебный порошок
-
-Pegasus boots
-= Pegasus boots
-
 Plasma beam
 = Plasma beam
 
@@ -9619,9 +9412,6 @@ Plate
 
 Platform
 = Платформа
-
-Play time
-= Время игры
 
 Play time (frames, 60 a second)
 = Время игры (кадры, 60 в секунду)
@@ -10133,9 +9923,6 @@ Research points
 Research totals are progress toward the current projects. The empire is the one you play (player 1).
 = Суммы исследований — это прогресс текущих проектов. Империя — та, за которую вы играете (игрок 1).
 
-Quake medallion
-= Quake medallion
-
 Reserve energy
 = Резервная энергия
 
@@ -10316,9 +10103,6 @@ SP
 STR
 = STR
 
-STR +
-= STR +
-
 Sacrifices
 = Жертвы
 
@@ -10342,9 +10126,6 @@ Salt
 
 Salts
 = Соли
-
-Rupees in the fairy pond
-= Рупии в пруду фей
 
 Samus A
 = Samus A
@@ -10408,9 +10189,6 @@ SaveGame00.sav / SaveGameNN.sav. The zlib-packed actor records are opened and pa
 
 SaveGameData0.sav (the SAVE header and zlib packing are handled). pg, difficulty, each party member's level, experience, HP, MP and special ability points, and the item counts.
 = SaveGameData0.sav (заголовок SAVE и упаковка zlib обрабатываются). pg, сложность, уровень, опыт, HP, MP и очки особых способностей каждого члена группы, а также количество предметов.
-
-SaveN.rxdata. Items, weapons and armour are listed by their number in the game's database (Data/Items.rxdata), with how many you carry. HP and SP above the maximum are cut back by the game. The save keeps the party and every actor as separate copies, so change a party member in both tables.
-= SaveN.rxdata. Предметы, оружие и броня перечислены по их номеру в базе данных игры (Data/Items.rxdata) с указанием количества. HP и SP выше максимума игра обрезает. Сохранение хранит группу и каждого актора отдельными копиями, поэтому изменяйте члена группы в обеих таблицах.
 
 Save_N_v10.as in the game's save folder (the game's own packing is opened and closed for you; the character file player.dat is shown). The party and the money are here; other entries are the levels. Rubles are the Money item in the player's inventory.
 = Save_N_v10.as в папке сохранений игры (собственная упаковка игры распаковывается и закрывается за вас; показан файл персонажа player.dat). Здесь находятся группа и деньги; остальные записи — уровни. Рубли — это предмет Money в инвентаре игрока.
@@ -10658,15 +10436,6 @@ Shell: Tiel
 Shells
 = Панцири
 
-Screw attack
-= Винтовая атака
-
-Secret slide star
-= Секретная звезда на горке
-
-Secret slide star (under 21 s)
-= Секретная звезда на горке (быстрее 21 с)
-
 Shield
 = Щит
 
@@ -10793,9 +10562,6 @@ Skill levels
 Skill levels go from 0 to 100.
 = Уровни навыков — от 0 до 100.
 
-Skill names are in the game's data files; the numbers are their ids.
-= Названия навыков находятся в файлах данных игры; числа — их идентификаторы.
-
 Skill of Wolf
 = Skill of Wolf
 
@@ -10804,9 +10570,6 @@ Skill orbs
 
 Skill points (total)
 = Очки навыков (всего)
-
-Skill points to spend
-= Очки навыков для распределения
 
 Skill test modifier (%)
 = Модификатор проверки навыка (%)
@@ -11159,33 +10922,6 @@ Spare ammunition stored in the backpack, as the wrist display counts it.
 Spark Flame
 = Spark Flame
 
-Shovel / flute
-= Лопата / флейта
-
-Slot 1
-= Слот 1
-
-Slot 1: items
-= Слот 1: предметы
-
-Slot 2
-= Слот 2
-
-Slot 2: items
-= Слот 2: предметы
-
-Slot 3
-= Слот 3
-
-Slot 3: items
-= Слот 3: предметы
-
-Slots in use
-= Занято слотов
-
-Space jump
-= Прыжок в космосе
-
 Spazer
 = Spazer
 
@@ -11279,9 +11015,6 @@ Spriggan
 Spring / Winter: At the highest platform of the tree
 = Весна / зима: на самой высокой платформе дерева
 
-Speed booster
-= Ускоритель
-
 Spring ball
 = Шар-пружина
 
@@ -11331,15 +11064,6 @@ Year
 = Год
 
 # src/game_ui/simple/specs_more.rs
-
-Quest points
-= Очки заданий
-
-Customers served
-= Обслужено клиентов
-
-Staff
-= Персонал
 
 Staff have guard keys
 = У персонала есть ключи охраны
@@ -11637,12 +11361,6 @@ Suspension damage
 
 Swimming
 = Плавание
-
-Super missiles
-= Суперракеты
-
-Super missiles (max)
-= Суперракеты (макс.)
 
 Sword
 = Меч
@@ -11977,9 +11695,6 @@ The weapons Alyx has. Their upgrades and loaded rounds aren't edited here.
 These are the current amounts; the most a character can have comes from its armour and food, and the game keeps the current amount within it.
 = Это текущие количества; максимум для персонажа определяется его бронёй и едой, и игра удерживает текущее количество в его пределах.
 
-These are the game's own variable names; values inside characters or other objects are shown as name.value. Each save keeps its own copy; the Values tab also shows lists.
-= Это собственные имена переменных игры; значения внутри персонажей и других объектов показаны как name.value. Каждое сохранение хранит свою копию; вкладка «Значения» также показывает списки.
-
 Thirst
 = Жажда
 
@@ -12207,18 +11922,6 @@ Totals
 
 Tourists
 = Туристы
-
-The Secret Aquarium
-= The Secret Aquarium
-
-Toad (Clock Room)
-= Toad (Clock Room)
-
-Toad (Gallery)
-= Toad (Gallery)
-
-Toad (Hazy Maze Cave)
-= Toad (Hazy Maze Cave)
 
 Tower of the Wing Cap
 = Tower of the Wing Cap
@@ -12460,15 +12163,6 @@ Vanish Cap switch
 Vanity mastery XP
 = Опыт мастерства Vanity
 
-Tunic
-= Tunic
-
-Vanish Cap Under the Moat
-= Vanish Cap Under the Moat
-
-Vanish Cap switch
-= Vanish Cap switch
-
 Varia suit
 = Varia suit
 
@@ -12625,9 +12319,6 @@ Weapon: Parasite Gun
 Weapon: Trebuchaxe
 = Оружие: Trebuchaxe
 
-Weapons (by database number)
-= Оружие (по номеру в базе данных)
-
 Weapons and armor (ids per party member)
 = Оружие и броня (id для каждого члена отряда)
 
@@ -12685,12 +12376,6 @@ Wildnisleben
 Will and the shop
 = Will и магазин
 
-Free points
-= Свободные очки
-
-Salary
-= Зарплата
-
 A slot_N_steam.json save. Each hero's experience and whether the hero is unlocked, and the gems, stars, food and fame of a run in progress.
 = Сохранение slot_N_steam.json. Опыт каждого героя и открыт ли герой, а также самоцветы, звёзды, еда и слава текущего забега.
 
@@ -12700,14 +12385,8 @@ Stars
 Run in progress
 = Текущий забег
 
-Loot
-= Добыча
-
 Guild experience
 = Опыт гильдии
-
-Heroes
-= Герои
 
 resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. The caravan's renown and supplies and each hero's rank, kills and stat bonuses. Several figures are stored as text; keep them whole numbers.
 = resume.save.json или sav_*.save.json из %APPDATA%\TheBannerSaga3\Local Store\save\saga3. Известность и припасы каравана, а также ранг, убийства и бонусы характеристик каждого героя. Несколько величин хранятся как текст; оставляйте их целыми числами.
@@ -12739,9 +12418,6 @@ Varl
 Battles won
 = Выиграно сражений
 
-Rank
-= Ранг
-
 Willpower
 = Сила воли
 
@@ -12750,9 +12426,6 @@ Win streak
 
 Wind
 = Ветер
-
-Wave beam
-= Wave beam
 
 Wing Cap switch
 = Wing Cap switch
@@ -13401,12 +13074,6 @@ GameUnlocks.dat in Documents\\Streets of Rogue\\CloudData. Nuggets buy unlocks; 
 
 = Flügel-Mario über dem Regenbogen
 
-X-ray scope
-= Рентгеновский прицел
-
-Zora's flippers
-= Zora's flippers
-
 # src/game_ui/simple/specs.rs (Final Fantasy VI SNES)
 
 An emulator's 8 KiB .srm / .sav save. Per slot: gil, steps and play time, every party member's level, HP, MP, experience, stats, esper and equipment, and the inventory's items and quantities.
@@ -13414,9 +13081,6 @@ An emulator's 8 KiB .srm / .sav save. Per slot: gil, steps and play time, every 
 
 Esper
 = Эспер
-
-MP
-= MP
 
 Magic power
 = Магическая сила
@@ -13426,15 +13090,6 @@ Relic 1
 
 Relic 2
 = Реликвия 2
-
-Speed
-= Скорость
-
-Stamina
-= Выносливость
-
-Steps
-= Шаги
 
 Vigor
 = Жизненная сила
@@ -14035,9 +13690,6 @@ Crafts
 Creative
 = Творческий
 
-Crew
-= Экипаж
-
 Crew size
 = Размер экипажа
 
@@ -14268,9 +13920,6 @@ Dying Light save (2015)
 
 Each dew adds to one of Kratos's stats.
 = Каждая капля росы добавляет очки к одной из характеристик Кратоса.
-
-Easy
-= Лёгкая
 
 Egg
 = Яйцо
@@ -14670,9 +14319,6 @@ Hamlet
 
 Hands left
 = Осталось рук
-
-Hard
-= Трудная
 
 Hard Ass
 = Hard Ass
@@ -15177,9 +14823,6 @@ Moon Dust
 Moonstone
 = Moonstone
 
-Morale
-= Боевой дух
-
 Morgana
 = Morgana
 
@@ -15245,9 +14888,6 @@ No item matches.
 
 No perks yet
 = Пока нет умений
-
-Normal
-= Обычный
 
 Not discovered yet
 = Пока не обнаружено
@@ -16314,9 +15954,6 @@ White Titanite Chunk
 White Titanite Slab
 = White Titanite Slab
 
-Will
-= Воля
-
 Window scale
 = Масштаб окна
 
@@ -16326,29 +15963,14 @@ Exertion
 The gamesave file in AppData\\LocalLow\\Buckshot Software\\Project Warlock\\Steam\\<id>. Score, lives, health, mana, the four stats, points to spend and every weapon's ammunition.
 = Файл сохранения игры в AppData\LocalLow\Buckshot Software\Project Warlock\Steam\<id>. Счёт, жизни, здоровье, мана, четыре характеристики, очки для распределения и боезапас каждого оружия.
 
-Lives
-= Жизни
-
-Score
-= Счёт
-
 Warlock
 = Warlock
 
 Experience needed
 = Требуется опыта
 
-Maximum health
-= Максимальное здоровье
-
-Mana
-= Мана
-
 Maximum mana
 = Максимальная мана
-
-Vitality
-= Живучесть
 
 Wisdom
 = Мудрость
@@ -16379,9 +16001,6 @@ Yakuza 0 save
 
 Yakuza Kiwami save
 = Сохранение Yakuza Kiwami
-
-Year
-= Год
 
 Yellow Ember
 = Yellow Ember
@@ -16476,9 +16095,6 @@ Pistol
 Submachine gun
 = Пистолет-пулемёт
 
-Shotgun
-= Дробовик
-
 Dynamite
 = Динамит
 
@@ -16506,9 +16122,6 @@ Tokens
 Races
 = Гонки
 
-Campaign
-= Кампания
-
 Tokens (profile copy, keep equal)
 = Жетоны (копия в профиле, держите равными)
 
@@ -16520,21 +16133,6 @@ Races (profile copy, keep equal)
 
 Total race time (seconds)
 = Общее время гонок (секунды)
-
-Cash
-= Наличные
-
-Thief
-= Вор
-
-Hard mode
-= Сложный режим
-
-New Game Plus
-= New Game Plus
-
-Times noticed
-= Раз замечен
 
 # src/game_ui/simple/specs.rs (Atelier)
 GAMEDATA00 to GAMEDATA30 from Documents\KoeiTecmo\A17\SAVEDATA (the original 2017 release). Cole and Tess exchange tickets; item qualities and recipes are left alone.
@@ -16555,26 +16153,11 @@ The script variables of the save (chapter, quest and story flags) and the dialog
 Hit
 = Попадание
 
-Magic defense
-= Магическая защита
-
 Silver points
 = Серебряные очки
 
 Tech points
 = Очки техник
-
-Continues
-= Продолжения
-
-Lives
-= Жизни
-
-Maximum health
-= Максимальное здоровье
-
-Powers
-= Силы
 
 A PlayStation save (memory card, .mcs, .psx or .psv). Continues, lives, health, the powers, and every level's unlock and Electoon cages. The level totals and the completion rate in the save's title are written again.
 = Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Продолжения, жизни, здоровье, силы, а также открытие каждого уровня и клетки Electoon. Итоги по уровням и процент прохождения в заголовке сохранения записываются заново.
@@ -17044,9 +16627,6 @@ Rocky Road
 Roswell
 = Roswell
 
-Run
-= Run
-
 Rune Glifberg: Downhill Jam
 = Rune Glifberg: Downhill Jam
 
@@ -17450,9 +17030,6 @@ Burnt mana
 Drink
 = Питьё
 
-Time scale
-= Масштаб времени
-
 Campaign1.sav from %LOCALAPPDATA%\\Streumon\\Necromunda\\Saved\\SaveGames. Credits, level, experience and each faction's reputation experience (the game also keeps a last-seen copy that follows it). Close the game before editing.
 = Campaign1.sav из %LOCALAPPDATA%\Streumon\Necromunda\Saved\SaveGames. Кредиты, уровень, опыт и опыт репутации каждой фракции (игра также хранит копию последнего показанного значения, она обновляется вместе с ним). Перед редактированием закройте игру.
 
@@ -17461,15 +17038,6 @@ Hired Gun
 
 Faction experience
 = Опыт фракции
-
-Station
-= Станция
-
-Popularity level
-= Уровень популярности
-
-Gas station level
-= Уровень заправки
 
 A .sav from %LOCALAPPDATA%\\FTR3\\Saved\\SaveGames. Money, prestige and the fuel in the truck. Close the game before editing.
 = Файл .sav из %LOCALAPPDATA%\FTR3\Saved\SaveGames. Деньги, престиж и топливо в грузовике. Перед редактированием закройте игру.
@@ -17581,9 +17149,6 @@ Minute length (milliseconds)
 Muscle
 = Мускулатура
 
-Pistol
-= Пистолет
-
 Prostitutes pay you
 = Проститутки платят вам
 
@@ -17622,12 +17187,6 @@ Save_v<version>.ggm from AppData\\LocalLow\\Entertainment Forge\\Gladiator Manag
 
 Guild
 = Гильдия
-
-Iron
-= Железо
-
-Stone
-= Камень
 
 Mana crystals
 = Кристаллы маны
@@ -17668,9 +17227,6 @@ Long distance
 
 Sense
 = Чутьё
-
-Angler
-= Рыбак
 
 dredge-save0.bin (and 1, 2) from AppData\\LocalLow\\Black Salt Games\\DREDGE (.NET BinaryFormatter, read and written in place). Funds, hull tier, sanity and catch counts. Close the game first.
 = dredge-save0.bin (а также 1, 2) из AppData\LocalLow\Black Salt Games\DREDGE (.NET BinaryFormatter, чтение и запись на месте). Средства, уровень корпуса, рассудок и число уловов. Сначала закройте игру.
@@ -17716,18 +17272,6 @@ Adventurer
 
 CharN.charc from AppData\\LocalLow\\Nine Dots Studio\\Outward\\Saves\\<id>\\<save> (gzip-compressed XML, unpacked and packed again). Silver, vitals and needs. Close the game first.
 = CharN.charc из AppData\LocalLow\Nine Dots Studio\Outward\Saves\<id>\<save> (сжатый gzip XML, распаковывается и упаковывается заново). Серебро, жизненные показатели и потребности. Сначала закройте игру.
-
-Drink
-= Питьё
-
-Burnt health
-= Сожжённое здоровье
-
-Burnt stamina
-= Сожжённая выносливость
-
-Burnt mana
-= Сожжённая мана
 
 A save .sav from %LOCALAPPDATA%\\Supraland\\Saved\\SaveGames (Unreal GVAS). Coins, the coin limit, sword damage and counters. Close the game first.
 = Файл сохранения .sav из %LOCALAPPDATA%\Supraland\Saved\SaveGames (Unreal GVAS). Монеты, лимит монет, урон меча и счётчики. Сначала закройте игру.
@@ -17811,9 +17355,6 @@ Change perk ranks
 
 Charm {0}
 = Амулет {0}
-
-Class {0}. The game works the level out from EXP the next time EXP changes, so raise both: the EXP a level needs depends on the class's curve in the game's data.
-= Класс {0}. Игра вычисляет уровень по опыту при следующем изменении опыта, поэтому повышайте оба значения: опыт, необходимый для уровня, зависит от кривой класса в данных игры.
 
 Consumables, key items and cosmetics you carry; 99 at most of each.
 = Расходуемые предметы, ключевые предметы и косметика, которые у вас есть; не более 99 каждого.
@@ -17925,9 +17466,6 @@ saved {0}
 
 {0} blind next
 = Следующая слепая ставка: {0}
-
-{0} carried ({1})
-= {0} переносится ({1})
 
 {0} cinematics seen
 = Просмотрено роликов: {0}
@@ -23675,9 +23213,6 @@ Spell room
 Relic room
 = Комната реликвий
 
-Maximum mana
-= Максимум маны
-
 Mana recovery
 = Восстановление маны
 
@@ -27769,9 +27304,6 @@ none found
 {0} found
 = Найдено: {0}
 
-{0} has no System.json — pick the game's data folder.
-= В {0} нет System.json — выберите папку данных игры.
-
 {0} has no names to import: {1}.
 = В {0} нет имён для импорта: {1}.
 
@@ -28596,9 +28128,6 @@ Game screen: gold, rubies, hero souls, ancient souls, zones reached, multipliers
 
 Game screen: gold, runs, wins, streaks and play time. The JSON held inside the save's strings is opened and written back as strings. Checked on a public sample save
 = Экран игры: золото, забеги, победы, серии и время игры. JSON внутри строк сохранения открывается и записывается обратно как строки. Проверено на публичном образце сохранения
-
-Game screen: gold, steps, the party and every actor (level, EXP, HP, SP and stat bonuses) and the items, weapons and armour you carry, by database number. Checked on public To the Moon saves
-= Экран игры: золото, шаги, отряд и каждый актёр (уровень, EXP, HP, SP и бонусы к характеристикам), а также носимые предметы, оружие и броня по номерам базы данных. Проверено на публичных сохранениях To the Moon
 
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save. Checked on a public save
 = Экран игры: золото, запас EXP Додзё, общие очки навыков и запас мастерства оружия, а также древесина, минералы и ткань замка; расшифровывается номером вашей учётной записи Steam и снова шифруется при сохранении. Проверено на публичном сохранении
@@ -29545,9 +29074,6 @@ Games:
 Game engines:
 = Игровые движки:
 
-Ren'Py · RPG Maker MV/MZ/XP/VX/VX Ace · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
-= Ren'Py · RPG Maker MV/MZ/XP/VX/VX Ace · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, с шифрованием) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
-
 Data formats:
 = Форматы данных:
 
@@ -29854,9 +29380,6 @@ Saving stopped unexpectedly. Your changes are still here but not saved. Save aga
 Search
 = Поиск
 
-Select the game's data folder (it contains System.json)
-= Выберите папку с данными игры (в ней лежит System.json)
-
 Set {0} to {1}
 = Задать {0}: {1}
 
@@ -30090,9 +29613,6 @@ Your saves are not changed.
 
 An emulator's 8 KiB .sav save. Per slot: health, heart pieces, rupees, deaths, sword and shield levels, bombs, bombchus and every kind of seed.
 = Сохранение эмулятора .sav размером 8 КиБ. Для каждого слота: здоровье, части сердец, рупии, смерти, уровни меча и щита, бомбы, бомбчу и все виды семян.
-
-Bombchus
-= Бомбчу
 
 Boomerang level
 = Уровень бумеранга
@@ -31167,9 +30687,6 @@ Husk cult
 
 Clowns
 = Клоуны
-
-Experience points
-= Очки опыта
 
 Electrical
 = Электрика
@@ -36628,9 +36145,6 @@ Raising the level doesn't give the stat points the game hands out on level-up: a
 = Повышение уровня не даёт очков характеристик, которые игра выдаёт за уровень: добавьте их в «Свободные очки характеристик».
 
 # Madden NFL screen
-Players
-= Игроки
-
 Overall
 = Общий
 
@@ -40290,9 +39804,6 @@ Set how many of each decoration the hunter owns, or add one that isn't there yet
 The item box has no free slot left.
 = В ящике для предметов нет свободных мест.
 
-Item to add
-= Предмет для добавления
-
 Puts one of this item in the box. Set the count in the list afterwards.
 = Кладёт в ящик один такой предмет. Количество затем задайте в списке.
 
@@ -42114,3 +41625,133 @@ Genderless
 Alolan
 = Алола
 
+# RPG Maker and Ren'Py
+
+(no name)
+= (без имени)
+
+A name left empty is the one in the game's data.
+= Пустое имя означает имя из данных игры.
+
+Add someone…
+= Добавить кого-нибудь…
+
+Add…
+= Добавить…
+
+Carried items to 99
+= Носимые предметы до 99
+
+Changing the level sets the EXP it starts at. HP and MP above the maximum are cut back by the game.
+= Смена уровня задаёт и опыт, с которого он начинается. HP и MP выше максимума игра урежет.
+
+Every ordinary item the party carries is at 99 already.
+= Все обычные предметы группы уже по 99.
+
+Every skill the character learns on the way up to this level in the normal game.
+= Все навыки, которые персонаж в обычной игре изучает к этому уровню.
+
+Forget this skill
+= Забыть этот навык
+
+Items and equipment
+= Предметы и снаряжение
+
+Learn a skill…
+= Изучить навык…
+
+Learn the skills of this level
+= Изучить навыки этого уровня
+
+Map events
+= События на картах
+
+Playthrough
+= Прохождение
+
+Raises the healing and other ordinary items the party already carries to 99 each. Key items are left alone.
+= Доводит до 99 лечебные и другие обычные предметы, которые уже есть у группы. Ключевые предметы не меняются.
+
+Select the game's folder
+= Выберите папку игры
+
+Shows the first {0} of {1}. Use the filter to find others.
+= Показаны первые {0} из {1}. Остальные ищите фильтром.
+
+Switches
+= Переключатели
+
+The game works the level out from EXP the next time EXP is gained, so raise both.
+= Игра пересчитает уровень по опыту, когда опыт будет получен снова, поэтому повышайте и то и другое.
+
+The numbers are the pieces' places in the game's database. 0 means nothing is worn.
+= Числа указывают место вещи в базе данных игры. 0 означает, что ничего не надето.
+
+The party
+= Группа
+
+The story decides who should be there. Someone added or removed at the wrong time can confuse a scene.
+= Кто должен быть в группе, решает сюжет. Если добавить или убрать кого-то не вовремя, сцена может сбиться.
+
+What the events on each map remember, such as an opened chest or a talk already had. Turning one off usually lets it happen again.
+= То, что помнят события на каждой карте, например открытый сундук или состоявшийся разговор. Если выключить, обычно всё происходит снова.
+
+What you pick is worn at once. The piece it replaces isn't put back in the bag.
+= Выбранное сразу надевается. Снятая вещь не возвращается в сумку.
+
+map or event
+= карта или событие
+
+name, number or value
+= имя, номер или значение
+
+{0} has no RPG Maker data files. Pick the game's own folder.
+= В папке {0} нет файлов данных RPG Maker. Выберите папку самой игры.
+
+{0}, event {1}, switch {2}
+= {0}, событие {1}, переключатель {2}
+
+# RPG Maker and Ren'Py
+
+Battles fought
+= Проведено боёв
+
+Battles escaped
+= Побегов из боя
+
+Battles lost
+= Проиграно боёв
+
+Inside each game's folder, beside RPG_RT.exe
+= В папке самой игры, рядом с RPG_RT.exe
+
+# RPG Maker and Ren'Py
+
+{0} lines and scenes seen
+= Просмотрено реплик и сцен: {0}
+
+Turns on every flag here that is named after an ending, a gallery picture or an achievement.
+= Включает здесь все флаги, названные по концовке, картинке галереи или достижению.
+
+Unlock gallery and endings
+= Открыть галерею и концовки
+
+They are all on already.
+= Все уже включены.
+
+Lists
+= Списки
+
+This file is shared by every save of the game.
+= Этот файл общий для всех сохранений игры.
+
+These are the game's own variable names; values inside characters or other objects are shown as name.value. Each save keeps its own copy.
+= Это собственные имена переменных игры. Значения внутри персонажей и других объектов показаны как имя.значение. У каждого сохранения своя копия.
+
+# RPG Maker and Ren'Py
+
+Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+= Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, с шифрованием) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+
+Ren'Py persistent data
+= Общие данные Ren'Py
