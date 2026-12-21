@@ -1045,10 +1045,10 @@ pub(super) const MORROWIND: Spec = Spec {
     accent: (170, 140, 90),
     kind: Some(crate::fmt::morrowind::KIND),
     markers: &["/Attributes/Strength"],
-    subtitle: "A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, and the inventory counts by item id. Checked on public saves.",
+    subtitle: "A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction ranks, carried items and spells. Items and spells can be added.",
     tiles: &[("Level", "/Character/Level"), ("Gold", "/Character/Gold")],
     sections: &[
-        Section { title: "Character", rows: &[("Level", "/Character/Level"), ("Gold", "/Character/Gold")] },
+        Section { title: "Character", rows: &[("Level", "/Character/Level"), ("Progress to next level", "/Character/Progress to next level"), ("Gold", "/Character/Gold")] },
         Section {
             title: "Vitals (now and full)",
             rows: &[
@@ -1106,20 +1106,9 @@ pub(super) const MORROWIND: Spec = Spec {
             ],
         },
     ],
-    lists: &[List { title: "Inventory (item id: count)", path: "/Inventory", shape: Shape::Map, names: &[], max: None }],
+    lists: &[],
     tables: &[],
 };
-
-/// Carried items, in the sections of the game's own inventory. Keys, quest items and items
-/// without a name are shown only.
-pub(super) const OBLIVION_ITEMS: &[List] = &[
-    List { title: "Weapons", path: "/Inventory/Weapons", shape: Shape::Map, names: &[], max: None },
-    List { title: "Armor and clothing", path: "/Inventory/Armor and clothing", shape: Shape::Map, names: &[], max: None },
-    List { title: "Potions and ingredients", path: "/Inventory/Potions and ingredients", shape: Shape::Map, names: &[], max: None },
-    List { title: "Misc", path: "/Inventory/Misc", shape: Shape::Map, names: &[], max: None },
-    List { title: "Keys and quest items (shown only)", path: "/Inventory/Keys and quest items", shape: Shape::Map, names: &[], max: None },
-    List { title: "Unlisted items (shown only)", path: "/Inventory/Other", shape: Shape::Map, names: &[], max: None },
-];
 
 pub(super) const OBLIVION: Spec = Spec {
     name: "The Elder Scrolls IV: Oblivion",
@@ -1127,7 +1116,7 @@ pub(super) const OBLIVION: Spec = Spec {
     accent: (120, 150, 80),
     kind: Some(crate::fmt::oblivion::KIND),
     markers: &["/Attributes/Strength"],
-    subtitle: "An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health and the carried items by name. Checked on public saves.",
+    subtitle: "An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added.",
     tiles: &[("Level", "/Character/Level"), ("Gold", "/Character/Gold")],
     sections: &[
         Section { title: "Character", rows: &[("Level", "/Character/Level"), ("Gold", "/Character/Gold"), ("Base health", "/Character/Base health")] },
@@ -1171,7 +1160,7 @@ pub(super) const OBLIVION: Spec = Spec {
             ],
         },
     ],
-    lists: OBLIVION_ITEMS,
+    lists: &[],
     tables: &[],
 };
 
@@ -1184,7 +1173,7 @@ pub(super) const OBLIVION_REMASTERED: Spec = Spec {
     subtitle: tx("An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside it."),
     tiles: OBLIVION.tiles,
     sections: OBLIVION.sections,
-    lists: OBLIVION_ITEMS,
+    lists: &[],
     tables: &[],
 };
 
