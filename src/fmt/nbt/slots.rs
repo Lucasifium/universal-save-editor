@@ -1,0 +1,708 @@
+//! The slots of a Minecraft player: every inventory, armour and ender chest slot with its item,
+//! count, damage and enchantments in one shape, whichever way the game version stores them, so
+//! that empty slots can be filled and items replaced, removed and enchanted.
+//!
+//! | Game | item | count | damage | enchantments |
+//! |---|---|---|---|---|
+//! | Java before 1.13 | `id` | `Count` byte | `Damage` short | `tag.ench`, by number |
+//! | Java 1.13 to 1.20.4 | `id` | `Count` byte | `tag.Damage` | `tag.Enchantments`, by name |
+//! | Java since 1.20.5 | `id` | `count` int | `components` | `components`, name to level |
+//! | Bedrock | `Name` | `Count` byte | `tag.Damage` | `tag.ench`, by number |
+//!
+//! Java leaves empty slots out of the list. Bedrock keeps them, with an empty name.
+
+use super::{get, get_mut, Tag};
+use std::collections::HashMap;
+use std::sync::OnceLock;
+
+/// The section of the tree these are shown under.
+pub const SECTION: &str = "Item slots";
+/// Highest enchantment level the game reads.
+pub const MAX_LEVEL: i64 = 255;
+/// Highest count an item stack can have since Java 1.20.5.
+pub const MAX_COUNT: i64 = 99;
+
+/// An item of the game: which versions have it, how it stacks and how long it lasts.
+#[derive(Debug)]
+pub struct Item {
+    pub id: &'static str,
+    since: i64,
+    until: i64,
+    pub stack: i64,
+    /// Uses before it breaks; 0 when it doesn't wear out.
+    pub durability: i64,
+    groups: Vec<&'static str>,
+    java: bool,
+    bedrock: bool,
+}
+
+/// An enchantment, with its usual top level and its numbers where the game stores numbers.
+#[derive(Debug)]
+pub struct Enchantment {
+    pub id: &'static str,
+    since: i64,
+    until: i64,
+    pub max: i64,
+    group: &'static str,
+    legacy: Option<i64>,
+    bedrock: Option<i64>,
+}
+
+fn rows(text: &'static str) -> impl Iterator<Item = Vec<&'static str>> {
+    text.lines().filter(|l| !l.starts_with('#') && !l.is_empty()).map(|l| l.split('\t').collect())
+}
+
+fn number(s: &str) -> Option<i64> {
+    s.parse().ok()
+}
+
+/// Every item of Java Edition since 1.13, and the Bedrock ones that aren't blocks.
+pub fn items() -> &'static [Item] {
+    static ITEMS: OnceLock<Vec<Item>> = OnceLock::new();
+    ITEMS.get_or_init(|| {
+        rows(include_str!("../data/minecraft_items.tsv"))
+            .map(|r| Item {
+                id: r[0],
+                since: number(r[1]).unwrap_or(i64::MAX),
+                until: number(r[2]).unwrap_or(i64::MAX),
+                stack: number(r[3]).unwrap_or(1),
+                durability: number(r[4]).unwrap_or(0),
+                groups: r[5].split(',').filter(|g| !g.is_empty()).collect(),
+                java: r[6].contains('j'),
+                bedrock: r[6].contains('b'),
+            })
+            .collect()
+    })
+}
+
+pub fn enchantments() -> &'static [Enchantment] {
+    static LIST: OnceLock<Vec<Enchantment>> = OnceLock::new();
+    LIST.get_or_init(|| {
+        rows(include_str!("../data/minecraft_enchantments.tsv"))
+            .map(|r| Enchantment {
+                id: r[0],
+                since: number(r[1]).unwrap_or(0),
+                until: number(r[2]).unwrap_or(i64::MAX),
+                max: number(r[3]).unwrap_or(1),
+                group: r[4],
+                legacy: number(r[5]),
+                bedrock: number(r[6]),
+            })
+            .collect()
+    })
+}
+
+/// The table's entry for an item id, with or without `minecraft:`.
+pub fn item(id: &str) -> Option<&'static Item> {
+    static BY_ID: OnceLock<HashMap<&'static str, usize>> = OnceLock::new();
+    let by = BY_ID.get_or_init(|| items().iter().enumerate().map(|(i, it)| (it.id, i)).collect());
+    let short = id.strip_prefix("minecraft:").unwrap_or(id);
+    by.get(short).map(|&i| &items()[i])
+}
+
+/// How a player file stores its items.
+#[derive(Clone, Copy, Debug, PartialEq)]
+pub enum Edition {
+    Bedrock,
+    /// Java, with the world's data version (0 when the file is too old to have one).
+    Java(i64),
+}
+
+/// Data versions where Java's storage changed.
+const FLATTENING: i64 = 1519;
+const COMPONENTS: i64 = 3837;
+const FLAT_ENCHANTMENTS: i64 = 4325;
+
+impl Edition {
+    /// Can new items be written? Before 1.13 an id alone doesn't say which item it is.
+    pub fn adds(self) -> bool {
+        !matches!(self, Edition::Java(v) if v < FLATTENING)
+    }
+    fn components(self) -> bool {
+        matches!(self, Edition::Java(v) if v >= COMPONENTS)
+    }
+    /// Enchantments are stored as numbers.
+    fn numbered(self) -> bool {
+        self == Edition::Bedrock || !self.adds()
+    }
+    /// Can `it` be stored in this version? (On Bedrock a block needs its block state too, so
+    /// only the other items can.)
+    fn knows(self, it: &Item) -> bool {
+        match self {
+            Edition::Bedrock => it.bedrock,
+            Edition::Java(v) => self.adds() && it.since <= v && v < it.until,
+        }
+    }
+    /// Is `it` an item to offer: one that is complete with nothing but its id?
+    pub fn offers(self, it: &Item) -> bool {
+        self.knows(it) && (self == Edition::Bedrock || it.java)
+    }
+    fn enchantment_number(self, e: &Enchantment) -> Option<i64> {
+        if self == Edition::Bedrock { e.bedrock } else { e.legacy }
+    }
+    pub fn has(self, e: &Enchantment) -> bool {
+        match self {
+            Edition::Java(v) if self.adds() => e.since <= v && v < e.until,
+            _ => self.enchantment_number(e).is_some(),
+        }
+    }
+    /// The enchantments of this version that suit `item`; all of them for an enchanted book.
+    pub fn suitable(self, item_id: &str) -> Vec<&'static Enchantment> {
+        let Some(it) = item(item_id) else { return vec![] };
+        enchantments().iter().filter(|e| self.has(e) && (it.id == BOOK || it.groups.contains(&e.group))).collect()
+    }
+    /// The most of `item` one slot may hold.
+    pub fn count_limit(self, item_id: &str) -> i64 {
+        match (self.components(), item(item_id)) {
+            (true, Some(it)) => it.stack,
+            (true, None) => MAX_COUNT,
+            _ => 127,
+        }
+    }
+}
+
+const BOOK: &str = "enchanted_book";
+
+fn is_book(id: &str) -> bool {
+    id.strip_prefix("minecraft:").unwrap_or(id) == BOOK
+}
+
+/// What one slot holds. `item` is empty for an empty slot.
+#[derive(Clone, Debug, Default, PartialEq)]
+pub struct Stack {
+    pub item: String,
+    pub count: i64,
+    pub damage: i64,
+    /// Enchantment (without `minecraft:`; `#7` for a number the table doesn't know) and level.
+    pub enchantments: Vec<(String, i64)>,
+}
+
+/// Enchantments as one line of text: `sharpness 5, unbreaking 3`.
+pub fn text(list: &[(String, i64)]) -> String {
+    list.iter().map(|(n, l)| format!("{n} {l}")).collect::<Vec<_>>().join(", ")
+}
+
+pub fn from_text(s: &str) -> Result<Vec<(String, i64)>, String> {
+    let mut out: Vec<(String, i64)> = vec![];
+    for part in s.split(',').map(str::trim).filter(|p| !p.is_empty()) {
+        let (name, level) = part.rsplit_once(' ').ok_or("write each enchantment as its name and level, like sharpness 5")?;
+        let name = name.trim();
+        let name = name.strip_prefix("minecraft:").unwrap_or(name).to_string();
+        let level = level.parse().map_err(|_| "the level must be a whole number".to_string())?;
+        if out.iter().any(|(n, _)| *n == name) {
+            return Err(format!("{name} is there twice"));
+        }
+        out.push((name, level));
+    }
+    Ok(out)
+}
+
+/// Where a slot's item is kept.
+#[derive(Clone, Debug)]
+enum Home {
+    /// In a list of items that each say their slot.
+    List { list: Vec<usize>, slot: i8 },
+    /// Under a name in the player's `equipment` (Java since 1.21.5).
+    Equipment(&'static str),
+    /// Always there, empty or not (Bedrock).
+    Fixed,
+}
+
+#[derive(Clone, Debug)]
+pub struct Slot {
+    /// Pointer of the slot's row under `/Item slots`.
+    pub row: String,
+    home: Home,
+    /// Path to the item, when the slot isn't empty.
+    pub at: Option<Vec<usize>>,
+    /// Where the tree shows that item.
+    pub pointer: Option<String>,
+    pub was: Stack,
+}
+
+#[derive(Clone, Debug)]
+pub struct Slots {
+    pub edition: Edition,
+    player: Vec<usize>,
+    pub slots: Vec<Slot>,
+    /// Items no slot shows because another one has the same slot number.
+    doubled: usize,
+}
+
+fn field<'a>(t: &'a Tag, key: &str) -> Option<(usize, &'a Tag)> {
+    let Tag::Compound(f) = t else { return None };
+    f.iter().position(|(k, _)| k == key).map(|i| (i, &f[i].1))
+}
+
+fn value<'a>(t: &'a Tag, key: &str) -> Option<&'a Tag> {
+    field(t, key).map(|(_, v)| v)
+}
+
+fn int(t: &Tag) -> Option<i64> {
+    match t {
+        Tag::Byte(v) => Some(i64::from(*v)),
+        Tag::Short(v) => Some(i64::from(*v)),
+        Tag::Int(v) => Some(i64::from(*v)),
+        Tag::Long(v) => Some(*v),
+        _ => None,
+    }
+}
+
+fn string(t: &Tag) -> Option<&str> {
+    if let Tag::String(s) = t { Some(s) } else { None }
+}
+
+fn child(path: &[usize], i: usize) -> Vec<usize> {
+    let mut p = path.to_vec();
+    p.push(i);
+    p
+}
+
+/// Sets `key` in a compound, keeping the type a number is already stored with.
+fn put(t: &mut Tag, key: &str, v: Tag) -> Result<(), String> {
+    let Tag::Compound(f) = t else { return Err("an item isn't stored as expected".into()) };
+    match f.iter_mut().find(|(k, _)| k == key) {
+        Some((_, old)) => match (int(old), int(&v)) {
+            (Some(_), Some(n)) => super::set(old, None, &n.into())?,
+            _ => *old = v,
+        },
+        None => f.push((key.to_string(), v)),
+    }
+    Ok(())
+}
+
+fn remove(t: &mut Tag, key: &str) {
+    if let Tag::Compound(f) = t {
+        f.retain(|(k, _)| k != key);
+    }
+}
+
+/// The compound under `key`, made if it isn't there.
+fn section<'a>(t: &'a mut Tag, key: &str) -> Result<&'a mut Tag, String> {
+    let Tag::Compound(f) = t else { return Err("an item isn't stored as expected".into()) };
+    let i = f.iter().position(|(k, _)| k == key).unwrap_or_else(|| {
+        f.push((key.to_string(), Tag::Compound(vec![])));
+        f.len() - 1
+    });
+    match &mut f[i].1 {
+        t @ Tag::Compound(_) => Ok(t),
+        _ => Err(format!("the item's {key} isn't stored as expected")),
+    }
+}
+
+/// Drops `key` when it is an empty compound: an item with an empty one doesn't stack.
+fn prune(t: &mut Tag, key: &str) {
+    if matches!(value(t, key), Some(Tag::Compound(f)) if f.is_empty()) {
+        remove(t, key);
+    }
+}
+
+impl Edition {
+    fn id_key(self) -> &'static str {
+        if self == Edition::Bedrock { "Name" } else { "id" }
+    }
+    pub fn count_key(self) -> &'static str {
+        if self.components() { "count" } else { "Count" }
+    }
+    /// Where an item's damage is: the compound's key, if it is in one, and its own.
+    fn damage_key(self) -> (Option<&'static str>, &'static str) {
+        match self {
+            _ if self.components() => (Some("components"), "minecraft:damage"),
+            Edition::Java(_) if !self.adds() => (None, "Damage"),
+            _ => (Some("tag"), "Damage"),
+        }
+    }
+    fn enchantments_key(self, id: &str) -> (&'static str, &'static str) {
+        match (self, is_book(id)) {
+            (Edition::Bedrock, _) => ("tag", "ench"),
+            (_, true) if self.components() => ("components", "minecraft:stored_enchantments"),
+            _ if self.components() => ("components", "minecraft:enchantments"),
+            (_, true) => ("tag", "StoredEnchantments"),
+            _ if self.adds() => ("tag", "Enchantments"),
+            _ => ("tag", "ench"),
+        }
+    }
+
+    fn enchantment_name(self, id: &Tag) -> Option<String> {
+        match id {
+            Tag::String(s) => Some(s.strip_prefix("minecraft:").unwrap_or(s).to_string()),
+            n => {
+                let n = int(n)?;
+                Some(enchantments().iter().find(|e| self.enchantment_number(e) == Some(n)).map_or_else(|| format!("#{n}"), |e| e.id.to_string()))
+            }
+        }
+    }
+
+    /// An enchantment's id as this version stores it.
+    fn enchantment_id(self, name: &str) -> Result<Tag, String> {
+        if !self.numbered() {
+            return Ok(Tag::String(if name.contains(':') { name.to_string() } else { format!("minecraft:{name}") }));
+        }
+        let n = match name.strip_prefix('#') {
+            Some(n) => n.parse().ok(),
+            None => enchantments().iter().find(|e| e.id == name).and_then(|e| self.enchantment_number(e)).and_then(|n| i16::try_from(n).ok()),
+        };
+        n.map(Tag::Short).ok_or_else(|| format!("{name} isn't an enchantment of this version"))
+    }
+
+    /// The enchantments of an item, each with the path of its level below the item.
+    pub(super) fn read_enchantments(self, it: &Tag, id: &str) -> Vec<(String, i64, Vec<usize>)> {
+        let (outer, key) = self.enchantments_key(id);
+        let Some((o, list)) = field(it, outer).and_then(|(o, t)| field(t, key).map(|(i, l)| (vec![o, i], l))) else { return vec![] };
+        match list {
+            Tag::List(_, l) => l
+                .iter()
+                .enumerate()
+                .filter_map(|(i, e)| {
+                    let (at, level) = field(e, "lvl")?;
+                    Some((self.enchantment_name(value(e, "id")?)?, int(level)?, [&o[..], &[i, at]].concat()))
+                })
+                .collect(),
+            Tag::Compound(_) => {
+                // 1.20.5 to 1.21.4 keep the levels one compound further in.
+                let (o, map) = match field(list, "levels") {
+                    Some((i, m @ Tag::Compound(_))) => (child(&o, i), m),
+                    _ => (o, list),
+                };
+                let Tag::Compound(f) = map else { return vec![] };
+                f.iter()
+                    .enumerate()
+                    .filter_map(|(i, (k, v))| Some((k.strip_prefix("minecraft:").unwrap_or(k).to_string(), int(v)?, child(&o, i))))
+                    .collect()
+            }
+            _ => vec![],
+        }
+    }
+
+    /// Path of an item's stored damage, below the item.
+    pub(super) fn damage_at(self, it: &Tag) -> Option<Vec<usize>> {
+        let (outer, key) = self.damage_key();
+        let (path, t) = match outer {
+            Some(o) => field(it, o).map(|(i, t)| (vec![i], t))?,
+            None => (vec![], it),
+        };
+        field(t, key).filter(|(_, v)| int(v).is_some()).map(|(i, _)| child(&path, i))
+    }
+
+    fn read(self, it: &Tag) -> Option<Stack> {
+        let id = string(value(it, self.id_key())?)?.to_string();
+        if id.is_empty() {
+            return None;
+        }
+        Some(Stack {
+            count: value(it, self.count_key()).and_then(int).unwrap_or(1),
+            damage: self.damage_at(it).and_then(|p| int(get(it, &p)?)).unwrap_or(0),
+            enchantments: self.read_enchantments(it, &id).into_iter().map(|(n, l, _)| (n, l)).collect(),
+            item: id,
+        })
+    }
+
+    /// Changes the item `it` from `was` to `want`.
+    fn change(self, it: &mut Tag, was: &Stack, want: &Stack) -> Result<(), String> {
+        let wears = |id: &str| item(id).is_some_and(|i| i.durability > 0);
+        if want.item != was.item {
+            // Between two tools (or to an item of a mod) the item keeps what else it had, such as
+            // its name; anything else starts as a plain new item.
+            if !(wears(&was.item) && wears(&want.item)) && item(&want.item).is_some() {
+                remove(it, "tag");
+                remove(it, "components");
+            } else {
+                let (outer, key) = self.enchantments_key(&was.item);
+                if (outer, key) != self.enchantments_key(&want.item) && value(it, outer).is_some() {
+                    remove(section(it, outer)?, key);
+                }
+            }
+            remove(it, "Block");
+            put(it, self.id_key(), Tag::String(want.item.clone()))?;
+        }
+        if want.count != value(it, self.count_key()).and_then(int).unwrap_or(1) {
+            put(it, self.count_key(), if self.components() { Tag::Int(want.count as i32) } else { Tag::Byte(i8::try_from(want.count).map_err(|_| "The count must be between 1 and 127")?) })?;
+        }
+        let has = self.damage_at(it).and_then(|p| int(get(it, &p)?)).unwrap_or(0);
+        if want.damage != has {
+            let n = i32::try_from(want.damage).map_err(|_| "that much damage can't be stored")?;
+            match self.damage_key() {
+                (Some(outer), key) => put(section(it, outer)?, key, Tag::Int(n))?,
+                (None, key) => put(it, key, Tag::Short(n as i16))?,
+            }
+        }
+        self.write_enchantments(it, want)?;
+        prune(it, "tag");
+        prune(it, "components");
+        Ok(())
+    }
+
+    fn write_enchantments(self, it: &mut Tag, want: &Stack) -> Result<(), String> {
+        let has = self.read_enchantments(it, &want.item);
+        if has.len() == want.enchantments.len() && has.iter().zip(&want.enchantments).all(|((n, l, _), (wn, wl))| n == wn && l == wl) {
+            return Ok(());
+        }
+        let (outer, key) = self.enchantments_key(&want.item);
+        if want.enchantments.is_empty() {
+            remove(section(it, outer)?, key);
+            return Ok(());
+        }
+        let level = |l: i64| i32::try_from(l).map_err(|_| "that level can't be stored".to_string());
+        let gone = |name: &str| !want.enchantments.iter().any(|(n, _)| n == name);
+        let outer = section(it, outer)?;
+        if self.components() {
+            let flat = matches!(self, Edition::Java(v) if v >= FLAT_ENCHANTMENTS);
+            let new = value(outer, key).is_none();
+            let mut map = section(outer, key)?;
+            if value(map, "levels").is_some() || (new && !flat) {
+                map = section(map, "levels")?;
+            }
+            if let Tag::Compound(f) = map {
+                f.retain(|(k, _)| !gone(k.strip_prefix("minecraft:").unwrap_or(k)));
+            }
+            for (n, l) in &want.enchantments {
+                put(map, &if n.contains(':') { n.clone() } else { format!("minecraft:{n}") }, Tag::Int(level(*l)?))?;
+            }
+            return Ok(());
+        }
+        if value(outer, key).is_none() {
+            put(outer, key, Tag::List(10, vec![]))?;
+        }
+        let Some((i, _)) = field(outer, key) else { return Err("the item's enchantments can't be stored".into()) };
+        let Some(Tag::List(kind, list)) = get_mut(outer, &[i]) else { return Err("the item's enchantments aren't stored as expected".into()) };
+        *kind = 10;
+        let name = |e: &Tag| value(e, "id").and_then(|id| self.enchantment_name(id));
+        list.retain(|e| name(e).is_none_or(|n| !gone(&n)));
+        for (n, l) in &want.enchantments {
+            let l = i16::try_from(*l).map_err(|_| "that level can't be stored")?;
+            match list.iter_mut().find(|e| name(e).as_deref() == Some(n)) {
+                Some(e) => put(e, "lvl", Tag::Short(l))?,
+                None => list.push(Tag::Compound(vec![("id".into(), self.enchantment_id(n)?), ("lvl".into(), Tag::Short(l))])),
+            }
+        }
+        Ok(())
+    }
+
+    /// A new item for `slot` (none for equipment, which doesn't say its slot).
+    fn new_item(self, slot: Option<i8>, want: &Stack) -> Result<Tag, String> {
+        let mut f = vec![];
+        if let Some(s) = slot {
+            f.push(("Slot".to_string(), Tag::Byte(s)));
+        }
+        f.push((self.id_key().to_string(), Tag::String(want.item.clone())));
+        f.push((self.count_key().to_string(), if self.components() { Tag::Int(1) } else { Tag::Byte(1) }));
+        let mut t = Tag::Compound(f);
+        self.change(&mut t, &Stack { item: want.item.clone(), ..Stack::default() }, want)?;
+        Ok(t)
+    }
+}
+
+const ARMOUR: [(&str, i8, &str); 5] = [("Head", 103, "head"), ("Chest", 102, "chest"), ("Legs", 101, "legs"), ("Feet", 100, "feet"), ("Off hand", -106, "offhand")];
+
+/// Finds the player and their slots; `None` when the file has no player with an inventory.
+pub(super) fn find(root: &Tag, little_endian: bool) -> Option<Slots> {
+    let player: Vec<usize> = match field(root, "Data").and_then(|(i, d)| field(d, "Player").map(|(j, _)| vec![i, j])) {
+        Some(p) => p,
+        None => vec![],
+    };
+    let p = get(root, &player)?;
+    let (inventory, Tag::List(kind, items)) = field(p, "Inventory")? else { return None };
+    if !(*kind == 10 || items.is_empty()) {
+        return None;
+    }
+    if little_endian {
+        if value(p, "identifier").and_then(string) != Some("minecraft:player") {
+            return None;
+        }
+        return Some(bedrock(p));
+    }
+    if value(p, "foodLevel").is_none() && value(p, "playerGameType").is_none() {
+        return None;
+    }
+    let version = value(p, "DataVersion").or_else(|| value(value(root, "Data")?, "DataVersion")).and_then(int).unwrap_or(0);
+    // Snapshots between two versions: go by how the items themselves are stored.
+    let spelled = |key: &str| items.iter().any(|it| value(it, key).is_some());
+    let edition = Edition::Java(match (spelled("count"), spelled("Count")) {
+        (true, false) => version.max(COMPONENTS),
+        (false, true) => version.min(COMPONENTS - 1),
+        _ => version,
+    });
+    let mut slots = vec![];
+    let listed = |list: Vec<usize>, items: &[Tag], row: String, slot: i8| {
+        let i = items.iter().position(|it| value(it, "Slot").and_then(int) == Some(i64::from(slot)));
+        let was = i.and_then(|i| edition.read(&items[i]));
+        Slot { row, pointer: None, at: i.filter(|_| was.is_some()).map(|i| child(&list, i)), was: was.unwrap_or_default(), home: Home::List { list, slot } }
+    };
+    let list = child(&player, inventory);
+    for s in 0..36i8 {
+        slots.push(listed(list.clone(), items, format!("Inventory/{s}"), s));
+    }
+    let equipment = field(p, "equipment");
+    for (name, slot, key) in ARMOUR {
+        let s = listed(list.clone(), items, format!("Armour/{name}"), slot);
+        if s.at.is_some() || !(equipment.is_some() || version >= FLAT_ENCHANTMENTS) {
+            slots.push(s);
+            continue;
+        }
+        let found = equipment.and_then(|(e, t)| field(t, key).map(|(i, it)| (child(&child(&player, e), i), edition.read(it))));
+        let (at, was) = match found {
+            Some((at, Some(was))) => (Some(at), was),
+            _ => (None, Stack::default()),
+        };
+        slots.push(Slot { row: s.row, home: Home::Equipment(key), at, pointer: None, was });
+    }
+    if let Some((e, Tag::List(kind, items))) = field(p, "EnderItems") {
+        if *kind == 10 || items.is_empty() {
+            for s in 0..27i8 {
+                slots.push(listed(child(&player, e), items, format!("Ender chest/{s}"), s));
+            }
+        }
+    }
+    let mut found = Slots { edition, player, slots, doubled: 0 };
+    found.doubled = found.count_doubled(root);
+    Some(found)
+}
+
+fn bedrock(p: &Tag) -> Slots {
+    let mut slots = vec![];
+    let mut add = |list: &str, name: &dyn Fn(usize) -> Option<String>| {
+        let Some((l, Tag::List(10, items))) = field(p, list) else { return };
+        for (i, it) in items.iter().enumerate() {
+            // An item without a name tag isn't one this could empty or fill.
+            if let (Some(row), true) = (name(i), value(it, "Name").is_some() && value(it, "Count").is_some()) {
+                let was = Edition::Bedrock.read(it).filter(|s| s.count > 0).unwrap_or_default();
+                slots.push(Slot { row, home: Home::Fixed, at: Some(vec![l, i]), pointer: None, was });
+            }
+        }
+    };
+    add("Inventory", &|i| Some(format!("Inventory/{i}")));
+    add("Armor", &|i| ARMOUR[..4].get(i).map(|a| format!("Armour/{}", a.0)));
+    add("Offhand", &|i| (i == 0).then(|| "Armour/Off hand".to_string()));
+    add("EnderChestInventory", &|i| Some(format!("Ender chest/{i}")));
+    Slots { edition: Edition::Bedrock, player: vec![], slots, doubled: 0 }
+}
+
+impl Slots {
+    /// Writes the wanted stacks (by index into `slots`) and checks that they read back.
+    pub(super) fn apply(&self, root: &mut Tag, wanted: &[(usize, Stack)], little_endian: bool) -> Result<(), String> {
+        const MISSING: &str = "couldn't locate an edited slot";
+        let ed = self.edition;
+        let mut emptied: Vec<Vec<usize>> = vec![];
+        for (i, want) in wanted {
+            let slot = &self.slots[*i];
+            match (&slot.at, want.item.is_empty()) {
+                (Some(at), true) if matches!(slot.home, Home::Fixed) => {
+                    let it = get_mut(root, at).ok_or(MISSING)?;
+                    ["tag", "Block"].iter().for_each(|k| remove(it, k));
+                    put(it, "Name", Tag::String(String::new()))?;
+                    put(it, "Count", Tag::Byte(0))?;
+                    put(it, "Damage", Tag::Short(0))?;
+                }
+                (Some(at), true) => emptied.push(at.clone()),
+                (Some(at), false) => {
+                    let it = get_mut(root, at).ok_or(MISSING)?;
+                    // The levels may already have been set one by one: start from what is there.
+                    let was = ed.read(it).unwrap_or_default();
+                    ed.change(it, &was, want)?;
+                }
+                (None, true) => {}
+                (None, false) => match &slot.home {
+                    Home::List { list, slot } => {
+                        let new = ed.new_item(Some(*slot), want)?;
+                        let Some(Tag::List(kind, items)) = get_mut(root, list) else { return Err(MISSING.into()) };
+                        *kind = 10;
+                        items.push(new);
+                    }
+                    Home::Equipment(key) => {
+                        let new = ed.new_item(None, want)?;
+                        let player = get_mut(root, &self.player).ok_or(MISSING)?;
+                        put(section(player, "equipment")?, key, new)?;
+                    }
+                    Home::Fixed => return Err(MISSING.into()),
+                },
+            }
+        }
+        // Last to first, so the places of the others still hold.
+        emptied.sort();
+        for at in emptied.iter().rev() {
+            let (Some((&i, parent)), true) = (at.split_last(), !at.is_empty()) else { return Err(MISSING.into()) };
+            match get_mut(root, parent) {
+                Some(Tag::List(kind, items)) if i < items.len() => {
+                    items.remove(i);
+                    if items.is_empty() {
+                        *kind = 0;
+                    }
+                }
+                Some(Tag::Compound(f)) if i < f.len() => {
+                    f.remove(i);
+                }
+                _ => return Err(MISSING.into()),
+            }
+        }
+        let after = find(root, little_endian).ok_or("the player can't be read after the change")?;
+        for (i, want) in wanted {
+            let sorted = |s: &Stack| {
+                let mut s = s.clone();
+                s.enchantments.sort();
+                s
+            };
+            let now = after.slots.iter().find(|s| s.row == self.slots[*i].row).map(|s| sorted(&s.was));
+            if now != Some(sorted(want)) {
+                return Err(format!("slot {} can't hold that item; nothing was written", self.slots[*i].row));
+            }
+        }
+        if after.doubled > self.doubled {
+            return Err("two items would share a slot; nothing was written".into());
+        }
+        Ok(())
+    }
+
+    fn count_doubled(&self, root: &Tag) -> usize {
+        let mut lists: Vec<&Vec<usize>> = self.slots.iter().filter_map(|s| if let Home::List { list, .. } = &s.home { Some(list) } else { None }).collect();
+        lists.dedup();
+        lists
+            .iter()
+            .filter_map(|l| if let Tag::List(_, items) = get(root, l)? { Some(items) } else { None })
+            .map(|items| {
+                let mut seen: Vec<i64> = items.iter().filter_map(|i| value(i, "Slot").and_then(int)).collect();
+                let all = seen.len();
+                seen.sort_unstable();
+                seen.dedup();
+                all - seen.len()
+            })
+            .sum()
+    }
+
+    /// Checks a new item id for slot `i`.
+    pub fn check_item(&self, i: usize, id: &str) -> Result<(), String> {
+        if id == self.slots[i].was.item || id.is_empty() {
+            return Ok(());
+        }
+        let part = |s: &str, more: &str| !s.is_empty() && s.chars().all(|c| c.is_ascii_lowercase() || c.is_ascii_digit() || "_-.".contains(c) || more.contains(c));
+        let Some((space, name)) = id.split_once(':').filter(|(a, b)| part(a, "") && part(b, "/")) else {
+            return Err("an item id looks like minecraft:diamond".into());
+        };
+        if !self.edition.adds() {
+            return if self.slots[i].at.is_some() { Ok(()) } else { Err("items can only be added to saves from Java 1.13 or later".into()) };
+        }
+        if space == "minecraft" && !item(name).is_some_and(|it| self.edition.knows(it)) {
+            return Err(format!("this version of the game has no item called {name} that can be added here"));
+        }
+        Ok(())
+    }
+
+    /// Checks an enchantment list for slot `i` holding `item_id`.
+    pub fn check_enchantments(&self, i: usize, list: &[(String, i64)]) -> Result<(), String> {
+        let was = &self.slots[i].was.enchantments;
+        for (name, level) in list {
+            let before = was.iter().find(|(n, _)| n == name);
+            if before.is_some_and(|(_, l)| l == level) {
+                continue;
+            }
+            if !(1..=MAX_LEVEL).contains(level) {
+                return Err(format!("the level must be between 1 and {MAX_LEVEL}"));
+            }
+            let known = enchantments().iter().any(|e| e.id == name && self.edition.has(e));
+            let modded = !self.edition.numbered() && name.contains(':') && !name.contains(char::is_whitespace);
+            if before.is_none() && !known && !modded {
+                return Err(format!("this version of the game has no enchantment called {name}"));
+            }
+        }
+        Ok(())
+    }
+}

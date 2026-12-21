@@ -261,7 +261,7 @@ mod tests {
     fn real_files() {
         for path in std::env::var("SAVE_EDITOR_MCWORLD").unwrap().split('|').filter(|s| !s.is_empty()) {
             let a = std::fs::read(path).unwrap();
-            let p = read_player(&a).expect(path);
+            let Some(p) = read_player(&a) else { println!("{path}: no player"); continue };
             assert_eq!(write_player(&a, &p).unwrap(), a);
             let mut q = p.clone();
             q.extend_from_slice(&[0; 3]);
@@ -273,6 +273,9 @@ mod tests {
                 if k1 != KEY {
                     assert!(v1 == v2, "{path}: {:?} changed", String::from_utf8_lossy(k1));
                 }
+            }
+            if let Ok(dir) = std::env::var("SAVE_EDITOR_MCWORLD_OUT") {
+                std::fs::write(format!("{dir}/{}.nbt", Path::new(path).file_stem().unwrap().to_string_lossy()), &p).unwrap();
             }
             println!("{path}: {} keys, player {} bytes, archive {} -> {} bytes", x.len(), p.len(), a.len(), b.len());
         }

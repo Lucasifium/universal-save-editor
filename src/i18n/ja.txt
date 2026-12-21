@@ -4810,9 +4810,6 @@ Click a square to change it.
 Click an artifact to switch it on or off.
 = アーティファクトをクリックしてオン/オフを切り替えます。
 
-Click an item to change it. Empty slots can't be filled from here (use the Tree tab).
-= アイテムをクリックして変更します。空のスロットはここでは埋められません（ツリータブを使用）。
-
 Click damage
 = クリックダメージ
 
@@ -6378,9 +6375,6 @@ Game item numbers; 0 is an empty slot.
 
 Game mode
 = ゲームモード
-
-Game mode: 0 Survival, 1 Creative, 2 Adventure, 3 Spectator. Health and food go up to 20.
-= ゲームモード: 0 サバイバル、1 クリエイティブ、2 アドベンチャー、3 スペクテイター。体力と満腹度は最大20。
 
 Game settings
 = ゲーム設定
@@ -27895,9 +27889,6 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set. The 20th-anniversary build hasn't been checked
 = ゲーム画面: 体力、アーマー、スーツのパワー、種類別の弾薬と各武器のマガジン。その場で変更します。ゲームが 0 のため省略した値 (アーマーなし、空のマガジン) は設定できません。20 周年記念ビルドは確認していません
 
-Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the count of each stack the player carries)
-= ゲーム画面: 体力、満腹度、XP、ゲームモード、ワールド設定、インベントリ、エンダーチェスト(各アイテムのエンチャントとダメージ付き、level.dat またはワールドのプレイヤーファイルから)。すでに所持しているインゴット、原石、宝石、糸、革などの素材を 64 まで増やす「クラフト素材を最大に」ボタン付きで、エンダーパール、エンダーアイ、その他の進行用アイテムは変更しません。統合版も開けます：ワールドのlevel.dat（ゲームモード、難易度、チート、ゲームルール）と
-
 Game screen: health, food, water, sleep, the five skills and the day count. Checked on a public save
 = ゲーム画面: 体力、食料、水、睡眠、5 つのスキル、日数。公開セーブで確認済みですが
 
@@ -37356,17 +37347,11 @@ Minecraft player
 Enchantments
 = エンチャント
 
-Stored enchantments
-= 保存されたエンチャント
-
 Enchantment {0}
 = エンチャント {0}
 
 This world keeps its players in separate files. Open one from the world's playerdata folder (players/data in the newest versions) to edit a player.
 = このワールドはプレイヤーを別々のファイルに保存しています。プレイヤーを編集するには、ワールドのplayerdataフォルダ(最新バージョンではplayers/data)から1つ開いてください。
-
-Enchantment levels from 1 to 255 are accepted, and levels above the game's usual limit work. Adding or removing an enchantment isn't possible here (use the Tree tab).
-= エンチャントのレベルは1〜255まで指定でき、通常の上限を超えるレベルもゲーム内で機能します。ここではエンチャントの追加や削除はできません(ツリータブを使ってください)。
 
 Ender chest
 = エンダーチェスト
@@ -39279,12 +39264,6 @@ Minecraft (Bedrock)
 World's game mode
 = ワールドのゲームモード
 
-{0} (slot {1})
-= {0}(スロット{1})
-
-Only the number in each stack can be changed; empty slots stay empty. Most stacks hold up to 64, some (eggs, snowballs, ender pearls, signs) 16, and tools and armour 1. The world's database is written again inside the .mcworld when you save; import the edited .mcworld into the game.
-= 変更できるのは各スタックの個数だけで、空のスロットは空のままです。ほとんどのスタックは64個まで、一部(卵、雪玉、エンダーパール、看板)は16個、道具と防具は1個です。保存すると.mcworld内のワールドのデータベースが書き直されます。編集した.mcworldをゲームにインポートしてください。
-
 # data/games/nioh-2.toml (items)
 Smithing materials
 = 鍛冶素材
@@ -40501,3 +40480,159 @@ Learn
 
 Learn ability
 = アビリティを習得
+
+Add an enchantment
+= エンチャントを追加
+
+Advancement messages
+= 進捗メッセージ
+
+Angry mobs calm down when you die
+= 死亡すると怒ったモブが落ち着く
+
+Armour and off hand
+= 防具とオフハンド
+
+Torso
+= 胴
+
+Click a slot to change it. An empty slot can be given an item.
+= スロットをクリックすると変更できます。空のスロットにはアイテムを入れられます。
+
+Day time
+= 時刻
+
+Dimension
+= ディメンション
+
+Ender pearls vanish on death
+= 死亡時にエンダーパールが消える
+
+Feet
+= 足
+
+Fire spread distance
+= 火の延焼距離
+
+Food goes up to 20. XP progress runs from 0 to 1, the next level.
+= 食料は20までです。経験値の進み具合は0から1までで、1で次のレベルになります。
+
+Game mode for new players
+= 新しいプレイヤーのゲームモード
+
+Hotbar {0}
+= ホットバー {0}
+
+Import the edited .mcworld into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
+= 保存したら、編集した .mcworld をゲームにインポートしてください。Bedrockでは建築ブロックは追加できませんが、道具、防具、食料、素材などのアイテムは追加できます。
+
+Inside it
+= 中身
+
+Items can only be added to saves from Java 1.13 or later.
+= アイテムを追加できるのは Java 1.13 以降のセーブだけです。
+
+Lava sources form
+= 溶岩源ができる
+
+Legs
+= 脚
+
+Levels go up to 255. The game keeps levels above its usual limit.
+= レベルは255までです。通常の上限を超えたレベルもゲームで保たれます。
+
+Locator bar
+= ロケーターバー
+
+Max enchantment levels
+= エンチャントを最大レベルに
+
+Mob crowding limit
+= モブの密集上限
+
+Monster spawning
+= モンスターのスポーン
+
+Nether
+= ネザー
+
+Nether portals work
+= ネザーポータルが使える
+
+No enchantment is below its highest level.
+= 最高レベルに届いていないエンチャントはありません。
+
+Nothing is damaged.
+= 傷んだアイテムはありません。
+
+Off hand
+= オフハンド
+
+Overworld
+= オーバーワールド
+
+Patrols
+= 襲撃隊
+
+Pick a spot with room to stand. A player inside a block takes damage.
+= 立てる広さのある場所を選んでください。ブロックの中にいるプレイヤーはダメージを受けます。
+
+Raids
+= 襲撃
+
+Raids turned off
+= 襲撃をオフ
+
+Raining
+= 雨
+
+Raises every enchantment already on an item to the highest level the game gives it, such as Sharpness 5. Higher levels stay as they are.
+= アイテムに付いているエンチャントをすべて、ダメージ増加5のようなゲームの最高レベルまで上げます。それより高いレベルはそのままです。
+
+Remove item
+= アイテムを削除
+
+Repair all items
+= すべてのアイテムを修理
+
+Respawn point
+= リスポーン地点
+
+Sets the damage of every tool, weapon and armour piece in the inventory, armour slots and ender chest to 0.
+= インベントリ、防具欄、エンダーチェストにある道具、武器、防具のダメージをすべて0にします。
+
+Snow layers
+= 積雪の層数
+
+Spawner blocks work
+= スポナーが動く
+
+The End
+= ジ・エンド
+
+The bed or respawn anchor the player used last. Without one there, they return to the world's spawn point.
+= プレイヤーが最後に使ったベッドかリスポーンアンカーです。そこになくなっている場合は、ワールドのスポーン地点に戻ります。
+
+The game rules are in data/minecraft/game_rules.dat in the world's folder. Open that file to change them.
+= ゲームルールは、ワールドのフォルダーにある data/minecraft/game_rules.dat に入っています。変更するにはそのファイルを開いてください。
+
+Thundering
+= 雷雨
+
+Vines spread
+= ツタが広がる
+
+Wandering traders
+= 行商人
+
+Wardens
+= ウォーデン
+
+Water sources form
+= 水源ができる
+
+XP progress
+= 経験値の進み具合
+
+Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the player's items, health, XP and position)
+= ゲーム画面: 体力、食料、経験値、ゲームモード、位置、ワールド設定、ゲームルールに加え、インベントリ、防具、エンダーチェストのすべてのスロット。空のスロットを埋める、アイテムを入れ替える・削除する、個数を変える、道具を修理する、エンチャントを追加・削除することができます。level.dat、ワールドのプレイヤーファイル、game_rules.dat を開けます。「クラフト素材を最大に」ボタンは、所持しているインゴット、原石、宝石、糸、革などの素材を64まで増やし、エンダーパール、エンダーアイなどの進行アイテムはそのままにします。Bedrock Edition も開けます: ワールドの level.dat(ゲームモード、難易度、チート、ゲームルール)と、書き出した .mcworld(プレイヤーのアイテム、体力、経験値、位置)
