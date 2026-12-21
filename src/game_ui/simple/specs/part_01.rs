@@ -1460,10 +1460,28 @@ pub(super) const GRAVEYARD_KEEPER: Spec = Spec {
     accent: (120, 150, 70),
     kind: Some(crate::fmt::gk::KIND),
     markers: &["/_inventory/_params/_money"],
-    subtitle: "Money is counted in silver (100 = 1 gold, with copper as the decimals); technology points (red, green and blue) are in the Tree under _res_v",
-    tiles: &[("Money (silver)", "/_inventory/_params/_money"), ("Health", "/_inventory/_params/_hp")],
-    sections: &[],
-    lists: &[],
+    subtitle: "Money is counted in silver (100 = 1 gold, with copper as the decimals). Items are listed by the game's own ids.",
+    tiles: &[
+        ("Money (silver)", "/_inventory/_params/_money"),
+        ("Red points", "/_inventory/_params/^_res_type=r/_res_v"),
+        ("Green points", "/_inventory/_params/^_res_type=g/_res_v"),
+        ("Blue points", "/_inventory/_params/^_res_type=b/_res_v"),
+    ],
+    sections: &[Section {
+        title: "Keeper",
+        rows: &[
+            ("Money (silver)", "/_inventory/_params/_money"),
+            ("Red points", "/_inventory/_params/^_res_type=r/_res_v"),
+            ("Green points", "/_inventory/_params/^_res_type=g/_res_v"),
+            ("Blue points", "/_inventory/_params/^_res_type=b/_res_v"),
+            ("Health", "/_inventory/_params/_hp"),
+            ("Energy", "/_inventory/_params/^_res_type=energy/_res_v"),
+        ],
+    }],
+    lists: &[
+        List { title: "Inventory", path: "/_inventory/inventory", shape: Shape::Array { id_key: "id", qty_keys: &["value"], empty: &[""] }, names: &[], max: None },
+        List { title: "Tools and gear", path: "/_inventory/secondary_inventory", shape: Shape::Array { id_key: "id", qty_keys: &["value"], empty: &[""] }, names: &[], max: None },
+    ],
     tables: &[],
 };
 

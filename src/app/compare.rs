@@ -110,13 +110,14 @@ impl App {
         match self.model.by_ptr.get(p) {
             Some(&i) => {
                 let r = &self.model.rows[i];
-                let section = &self.model.sections[r.section].title;
+                let section = &self.model.sections[r.section()].title;
                 let mut parts: Vec<&str> = Vec::new();
                 if section != "General" {
                     parts.push(section);
                 }
-                if !r.context().is_empty() {
-                    parts.push(r.context());
+                let context = self.model.context(i);
+                if !context.is_empty() {
+                    parts.push(&context);
                 }
                 parts.push(r.name());
                 parts.join(" \u{203A} ")
@@ -251,7 +252,7 @@ mod tests {
     use serde_json::json;
 
     fn j(v: Value) -> Content {
-        Content::Json { value: v, pretty: true }
+        Content::Json { value: v.into(), pretty: true }
     }
 
     #[test]

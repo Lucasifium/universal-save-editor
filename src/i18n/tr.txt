@@ -8215,9 +8215,6 @@ Money earned in total
 Money invested with the banker
 = Bankere yatırılan para
 
-Money is counted in silver (100 = 1 gold, with copper as the decimals); technology points (red, green and blue) are in the Tree under _res_v
-= Para gümüş olarak sayılır (100 = 1 altın, bakır ondalık olarak); teknoloji puanları (kırmızı, yeşil ve mavi) ağaçta _res_v altındadır
-
 Money shown on screen
 = Ekranda gösterilen para
 
@@ -40694,6 +40691,29 @@ Phone numbers
 
 Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
 = Oyun ekranı: 1-5. bölümlerde grup istatistikleri, ekipman ve büyüler, Karanlık Dünya eşyaları, önemli eşyalar, silahlar, zırhlar ve depo adlarıyla, kara dolarlar ve Aydınlık Dünya. Dosyanın her satırı düzenlenebilir.
+
+Money is counted in silver (100 = 1 gold, with copper as the decimals). Items are listed by the game's own ids.
+= Para gümüş olarak sayılır (100 = 1 altın, bakır ondalık kısımdır). Eşyalar oyunun kendi kimlikleriyle listelenir.
+
+Red points
+= Kırmızı puan
+
+Green points
+= Yeşil puan
+
+Blue points
+= Mavi puan
+
+Tools and gear
+= Aletler ve ekipman
+
+Keeper
+= Bekçi
+This save ({0} MB) is too big to open as a tree in the browser version, so it is shown as hex. Use the desktop app for this one, or use Value search.
+= Bu kayıt ({0} MB) tarayıcı sürümünde ağaç olarak açılamayacak kadar büyük, bu yüzden onaltılık gösteriliyor. Bunun için masaüstü uygulamasını veya Değer aramasını kullanın.
+
+it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
+= tarayıcı sürümü için çok büyük ({0} MB, en fazla {1} MB olabilir). Bunun için masaüstü uygulamasını kullanın.
 
 From 0% (empty) to 100% (full).
 = %0 (boş) ile %100 (dolu) arası.

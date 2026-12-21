@@ -52,8 +52,10 @@ impl App {
         {
             // The browser hands over the dropped file's contents, not a path.
             if let Some((name, bytes)) = ctx.input(|i| i.raw.dropped_files.iter().find_map(|f| Some((f.name.clone(), f.bytes.clone()?)))) {
-                let p = crate::web::keep(&name, &bytes);
-                self.request_open(p);
+                if !crate::web::refuse_too_big(bytes.len() as f64) {
+                    let p = crate::web::keep(&name, &bytes);
+                    self.request_open(p);
+                }
             }
             if let Some(p) = crate::web::take_picked() {
                 let what = self.web_asked.take();
