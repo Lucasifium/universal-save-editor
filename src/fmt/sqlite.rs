@@ -2,10 +2,10 @@
 //! Tables are shown as lists of rows; edits are applied with real SQL `UPDATE`s on a
 //! temporary copy, so the database stays internally consistent.
 
-use crate::tree::{child, int_in, num, Backend, TreeDoc};
+use crate::pointers::{PtrMap, ROOT};
+use crate::tree::{esc, int_in, num, Backend, TreeDoc};
 use rusqlite::{types::ValueRef, Connection, OpenFlags};
 use serde_json::{Map, Value};
-use std::collections::HashMap;
 use std::path::PathBuf;
 use std::sync::atomic::{AtomicUsize, Ordering};
 
@@ -13,9 +13,9 @@ const MAX_ROWS: usize = 5000;
 
 #[derive(Clone, Debug)]
 struct Cell {
-    table: String,
     rowid: i64,
-    column: String,
+    /// Which of `SqliteBackend::columns` it is in.
+    column: u32,
     is_int: bool,
 }
 
@@ -23,6 +23,8 @@ struct Cell {
 struct SqliteBackend {
     raw: Vec<u8>,
     cells: Vec<Cell>,
+    /// (table, column) names.
+    columns: Vec<(String, String)>,
 }
 
 /// A temporary copy of the database that's deleted when dropped.
@@ -64,7 +66,8 @@ impl Backend for SqliteBackend {
             conn.execute_batch("BEGIN").map_err(err)?;
             for (id, v) in changes {
                 let c = &self.cells[*id];
-                let sql = format!("UPDATE {} SET {} = ?1 WHERE rowid = ?2", quote(&c.table), quote(&c.column));
+                let (table, column) = &self.columns[c.column as usize];
+                let sql = format!("UPDATE {} SET {} = ?1 WHERE rowid = ?2", quote(table), quote(column));
                 let param: rusqlite::types::Value = match v {
                     Value::Bool(b) => (*b as i64).into(),
                     Value::String(s) => s.clone().into(),
@@ -144,8 +147,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     };
     let mut root = Map::new();
     let mut cells = Vec::new();
-    let mut editable = HashMap::new();
+    let mut columns = Vec::new();
+    let mut editable = PtrMap::new();
     let mut truncated = false;
+    let most = crate::memory::most_values();
     for (table, sql) in tables {
         let without_rowid = sql.to_uppercase().contains("WITHOUT ROWID");
         let flag_cols = boolean_columns(&sql);
@@ -159,6 +164,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let mut st = conn.prepare(&query).map_err(err)?;
         let names: Vec<String> = st.column_names().map(|s| s.to_string()).collect();
         let first_col = if without_rowid { 0 } else { 1 };
+        let table_columns = columns.len();
+        columns.extend(names.iter().map(|n| (table.clone(), n.clone())));
+        let table_node = editable.child_or_add(ROOT, &esc(&table));
+        // Per column: is it one of the 0/1 columns, and one of the keys?
+        let traits: Vec<(bool, bool)> = names.iter().map(|n| n.to_lowercase()).map(|n| (flag_cols.contains(&n), key_cols.contains(&n))).collect();
         let mut rows_out = Vec::new();
         let mut rows = st.query([]).map_err(err)?;
         while let Some(row) = rows.next().map_err(err)? {
@@ -168,13 +178,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
             let i = rows_out.len();
             let rowid: Option<i64> = if without_rowid { None } else { row.get(0).ok() };
-            let mut m = Map::new();
+            let row_node = editable.item_or_add(table_node, i);
+            let mut m = Map::with_capacity(names.len());
             for (c, name) in names.iter().enumerate().skip(first_col) {
-                let ptr = child(&format!("{}/{i}", child("", &table)), name);
+                let (is_flag, is_key) = traits[c];
                 let (v, is_int) = match row.get_ref(c).map_err(err)? {
                     ValueRef::Null => (Value::Null, false),
                     // Columns constrained to 0/1 are shown as switches.
-                    ValueRef::Integer(x @ (0 | 1)) if flag_cols.contains(&name.to_lowercase()) => (Value::Bool(x == 1), true),
+                    ValueRef::Integer(x @ (0 | 1)) if is_flag => (Value::Bool(x == 1), true),
                     ValueRef::Integer(x) => (Value::from(x), true),
                     ValueRef::Real(x) => (num(x), false),
                     ValueRef::Text(t) => (Value::String(String::from_utf8_lossy(t).into_owned()), false),
@@ -182,18 +193,22 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 };
                 let is_blob = matches!(row.get_ref(c).map_err(err)?, ValueRef::Blob(_));
                 // IDs (primary keys / unique columns) stay read-only: changing them breaks references.
-                let is_key = key_cols.contains(&name.to_lowercase());
                 if let (Some(rowid), false, false, false) = (rowid, v.is_null(), is_blob, is_key) {
-                    editable.insert(ptr, cells.len());
-                    cells.push(Cell { table: table.clone(), rowid, column: name.clone(), is_int });
+                    let node = editable.child_or_add(row_node, &esc(name));
+                    editable.set(node, cells.len());
+                    cells.push(Cell { rowid, column: (table_columns + c) as u32, is_int });
                 }
                 m.insert(name.clone(), v);
             }
             rows_out.push(Value::Object(m));
+            if cells.len() as u64 > most {
+                crate::progress::note_too_big(d.len());
+                return Err("too big for the tree view".into());
+            }
         }
         root.insert(table, Value::Array(rows_out));
     }
     drop(conn);
-    let doc = TreeDoc::new(Value::Object(root), editable, "SQLite database", Box::new(SqliteBackend { raw: d.to_vec(), cells }));
+    let doc = TreeDoc::new(Value::Object(root), editable, "SQLite database", Box::new(SqliteBackend { raw: d.to_vec(), cells, columns }));
     Ok(if truncated { doc.with_note(format!("Large tables: only the first {MAX_ROWS} rows of each table are shown.")) } else { doc })
 }

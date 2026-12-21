@@ -172,7 +172,7 @@ impl App {
                                 let named = stellaris.then(|| crate::game_ui::stellaris::change_line(cv, bv, ptr)).flatten();
                                 let (name, context) = match (&named, self.model.by_ptr.get(ptr.as_str())) {
                                     (Some((at, _, _)), _) => (at.clone(), String::new()),
-                                    (None, Some(&i)) => (review::value_name(on_game, self.model.rows[i].name()), self.model.rows[i].context().to_string()),
+                                    (None, Some(&i)) => (review::value_name(on_game, self.model.rows[i].name()), self.model.context(i)),
                                     (None, None) => (ptr.clone(), String::new()),
                                 };
                                 if ui.link(RichText::new(&name).strong()).on_hover_text(tr("Show in list")).clicked() {

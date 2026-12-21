@@ -8233,9 +8233,6 @@ Money earned in total
 Money invested with the banker
 = 投资给银行家的金钱
 
-Money is counted in silver (100 = 1 gold, with copper as the decimals); technology points (red, green and blue) are in the Tree under _res_v
-= 金钱以银币计数(100 = 1 金币，铜币为小数部分);科技点数(红、绿、蓝)位于树中的 _res_v 下
-
 Money shown on screen
 = 屏幕显示的金钱
 
@@ -17707,6 +17704,9 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = 选择 (empty) 可移除你在此添加的物品。已装备或在快捷栏中的物品无法更换，武器等级也会保持在其允许的范围内。
+
+Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
+= 选择 (empty) 可移除物品。已装备或在快捷栏中的物品会保持不动，关键物品无法移除，武器等级也会保持在其允许的范围内。
 
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = 选择每只 Djinni 由谁持有：装备中、待命或无人持有。下次在 Djinn 菜单中更换 Djinn 时，游戏会根据装备中的 Djinn 计算职业和 Psynergy，所以读取存档后请打开 Djinn 菜单并重新设置一只。剧情赠送的 Djinn 不会在世界中标记为已收集：游戏可能会再次提供。
@@ -39416,8 +39416,8 @@ Storehouse
 Other gear
 = 其他装备
 
-Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited.
-= 物品、关键物品和存储列出你的物品（物品、材料、钥匙）：可更改物品或其数量（最多 999），或在末尾的空格中选一个物品来添加。武器、防具、护符和战灰只计数，不可编辑。
+Items, Key items and Storage list your goods; weapons, armor, talismans and Ashes of War have lists of their own. Change an item or its quantity, or pick an item for one of the empty slots at the end to add it. A quantity stops at the most the game lets you carry or store.
+= 物品、关键物品和存储列出你的物品；武器、防具、护符和战灰各有自己的列表。可更改物品或其数量，或在末尾的空格中选一个物品来添加。数量以游戏允许携带或存放的上限为止。
 
 Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
 = 等级由属性得出，HP、FP 和耐力在游戏加载时由属性计算。在游戏内存档之前，加载画面仍显示旧等级。保存前请关闭游戏。要选择其他角色栏位，请使用 工具 › 打开此压缩包中的其他文件。
@@ -40680,6 +40680,175 @@ Soul level is worked out from your attributes.
 Items, Item box, Weapons, Armor, Rings and Key items list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
 = 物品、物品箱、武器、防具、戒指和关键物品列出你拥有的东西：可以更改物品或数量、武器和防具的强化等级、武器的灌注，也可以在末尾的空栏位中选择物品来添加。
 
+# src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
+
+Flask of Crimson Tears charges
+= 红露滴圣杯瓶次数
+
+Flask of Cerulean Tears charges
+= 蓝露滴圣杯瓶次数
+
+Flask upgrade level
+= 圣杯瓶强化等级
+
+Wondrous Physick, first tear
+= 灵药圣杯瓶，第一种露滴
+
+Wondrous Physick, second tear
+= 灵药圣杯瓶，第二种露滴
+
+Great Rune
+= 大卢恩
+
+Talisman Pouches
+= 护符皮袋
+
+Flasks and Great Rune
+= 圣杯瓶和大卢恩
+
+The two flasks share up to 14 charges and go up to +12.
+= 两种圣杯瓶合计最多 14 次，最高强化到 +12。
+
+Crystal Tears and Great Runes are picked from the ones you carry. A Great Rune shows here once it's restored at its Divine Tower, and its effect starts when you use a Rune Arc in the game.
+= 结晶露滴和大卢恩从你携带的当中选择。大卢恩在对应的神授塔恢复力量后会出现在这里，在游戏中使用卢恩弯弧后开始生效。
+
+Each Talisman Pouch opens one more talisman slot, up to three.
+= 每个护符皮袋多开一个护符栏位，最多三个。
+
+Bell bearings
+= 铃珠
+
+Hand in every bell bearing
+= 交出所有铃珠
+
+A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
+= 勾选的铃珠视为已交给圆桌厅堂的双胞胎老妪，她们会出售对应的商品。你仍携带的铃珠会留在物品中。
+
+Ash of War
+= 战灰
+
+# src/game_ui/crafting.rs (Elden Ring: Shadow of the Erdtree materials)
+
+Beast Horn
+= Beast Horn
+
+Black Pyrefly
+= Black Pyrefly
+
+Blessed Bone Shard
+= Blessed Bone Shard
+
+Congealed Putrescence
+= Congealed Putrescence
+
+Deep-Purple Lily
+= Deep-Purple Lily
+
+Dewgem
+= Dewgem
+
+Dragon's Calorbloom
+= Dragon's Calorbloom
+
+Ember of Messmer
+= Ember of Messmer
+
+Empyrean-Blood Burgeon
+= Empyrean-Blood Burgeon
+
+Finger Mimic
+= Finger Mimic
+
+Fly Mold
+= Fly Mold
+
+Frozen Maggot
+= Frozen Maggot
+
+Furnace Visage
+= Furnace Visage
+
+Gas Stone
+= Gas Stone
+
+Ghostflame Bloom
+= Ghostflame Bloom
+
+Glintslab Firefly
+= Glintslab Firefly
+
+Grave Cricket
+= Grave Cricket
+
+Grave Keeper's Brainpan
+= Grave Keeper's Brainpan
+
+Horn-Strewn Excrement
+= Horn-Strewn Excrement
+
+Knot Resin
+= Knot Resin
+
+Nailstone
+= Nailstone
+
+Nectarblood Burgeon
+= Nectarblood Burgeon
+
+Pearlescent Scale
+= Pearlescent Scale
+
+Rada Fruit
+= Rada Fruit
+
+Rauh Burrow
+= Rauh Burrow
+
+Red Fulgurbloom
+= Red Fulgurbloom
+
+Redflesh Mushroom
+= Redflesh Mushroom
+
+Roundrock
+= Roundrock
+
+Sanguine Amaryllis
+= Sanguine Amaryllis
+
+Scarlet Bud
+= Scarlet Bud
+
+Scorpion Liver
+= Scorpion Liver
+
+Shadow Sunflower
+= Shadow Sunflower
+
+Sharp Gravel Stone
+= Sharp Gravel Stone
+
+Spirit Calculus
+= Spirit Calculus
+
+Spiritgrave Stone
+= Spiritgrave Stone
+
+Swollen Grape
+= Swollen Grape
+
+Toxic Mossling
+= Toxic Mossling
+
+Whiteflesh Mushroom
+= Whiteflesh Mushroom
+
+Winter-Lantern Fly
+= Winter-Lantern Fly
+
+Yellow Fulgurbloom
+= Yellow Fulgurbloom
+
 Add an enchantment
 = 添加附魔
 
@@ -40856,3 +41025,26 @@ Phone numbers
 
 Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
 = 游戏界面：第1至5章的队伍属性、装备和法术，暗世界道具、关键道具、武器、防具和仓库均按名称显示，另有暗元与光世界。文件的每一行都可以编辑。
+
+Money is counted in silver (100 = 1 gold, with copper as the decimals). Items are listed by the game's own ids.
+= 金钱以银币计算（100 = 1 金币，小数部分为铜币）。物品按游戏内部 ID 列出。
+
+Red points
+= 红色点数
+
+Green points
+= 绿色点数
+
+Blue points
+= 蓝色点数
+
+Tools and gear
+= 工具和装备
+
+Keeper
+= 守墓人
+This save ({0} MB) is too big to open as a tree in the browser version, so it is shown as hex. Use the desktop app for this one, or use Value search.
+= 此存档（{0} MB）太大，无法在浏览器版本中以树形打开，因此以十六进制显示。请使用桌面版应用打开它，或使用数值搜索。
+
+it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
+= 文件对浏览器版本来说太大（{0} MB，上限为 {1} MB）。请使用桌面版应用打开它。

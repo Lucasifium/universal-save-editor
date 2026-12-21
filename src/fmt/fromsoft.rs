@@ -51,7 +51,17 @@ impl Inventory {
         each!(self, i => i.write(out, view, changes))
     }
     fn reshapes(&self, leaf: usize) -> bool {
-        matches!(self, Inventory::DarkSouls2(i) if i.reshapes(leaf))
+        match self {
+            Inventory::DarkSouls2(i) => i.reshapes(leaf),
+            Inventory::EldenRing(i) => i.reshapes(leaf),
+            _ => false,
+        }
+    }
+    fn check_with(&self, leaf: usize, v: &Value, view: &Value) -> Result<(), String> {
+        match self {
+            Inventory::EldenRing(i) => i.check_with(leaf, v, view),
+            _ => Ok(()),
+        }
     }
 }
 use super::souls_stats::{self, Bar};
@@ -163,6 +173,12 @@ fn find_er(d: &[u8]) -> Option<usize> {
     attr_blocks(d, 8, 0x100).find(|&o| {
         let sum: u32 = (0..8).map(|i| u32_at(d, o + i * 4)).sum();
         o >= 0x40 && u32_at(d, o + 0x2C) + 79 == sum && name_at(d, o + 0x60).is_some()
+    })
+    // An edited character's level can be off; the item table still ends right before it.
+    .or_else(|| {
+        let o = er_inv::after_table(d)?;
+        let fits = (0..8).all(|i| (1..=99).contains(&u32_at(d, o + i * 4))) && (1..=713).contains(&u32_at(d, o + 0x2C));
+        (fits && name_at(d, o + 0x60).is_some()).then_some(o)
     })
 }
 
@@ -375,6 +391,9 @@ impl Backend for SlotBackend {
             _ => {}
         }
         self.check(leaf, v)?;
+        if let Some(inv) = self.inv(leaf) {
+            return inv.check_with(leaf, v, view);
+        }
         let (Some(rule), Some(n)) = (&self.level, v.as_i64()) else { return Ok(()) };
         if !self.attr_leaves.contains(&leaf) {
             return Ok(());
@@ -574,7 +593,7 @@ fn parse_er(d: &[u8]) -> Result<TreeDoc, String> {
     // Shown as one note, each sentence group in the player's language.
     let mut note = vec![];
     if b.inv.is_some() {
-        note.push(tx("Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited."));
+        note.push(tx("Items, Key items and Storage list your goods; weapons, armor, talismans and Ashes of War have lists of their own. Change an item or its quantity, or pick an item for one of the empty slots at the end to add it. A quantity stops at the most the game lets you carry or store."));
     }
     note.push(tx("Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools \u{203A} Open another file in this archive to pick another character slot."));
     let note = note.into_iter().map(tr_any).collect::<Vec<_>>().join(" ");
@@ -793,9 +812,25 @@ mod tests {
         assert_eq!(v(&doc, "/Key items/Slot 1/Item"), "Stonesword Key");
         assert_eq!(v(&doc, "/Storage/Slot 1/Quantity"), 400);
         assert!(v(&doc, "/Items/Slot 3").is_null(), "only the empty slots at the end are offered");
+        // Each item has its own limit, and only goes in a list the game keeps it in.
+        assert!(doc.set("/Storage/Slot 1889/Item", Value::from("Rune Arc")).is_ok());
+        assert!(doc.set("/Storage/Slot 1889/Quantity", Value::from(601)).is_err());
+        doc.set("/Storage/Slot 1889/Quantity", Value::from(600)).unwrap();
+        doc.set("/Storage/Slot 1889/Item", Value::from(sekiro_inv::EMPTY)).unwrap();
+        assert!(doc.set("/Items/Slot 2625/Item", Value::from("Stonesword Key")).is_err(), "a key item");
+        assert!(doc.set("/Key items/Slot 369/Item", Value::from("Smithing Stone [1]")).is_err(), "not a key item");
+        // Throwing pots take up a Cracked Pot each.
+        assert!(doc.set("/Items/Slot 2625/Item", Value::from("Fire Pot")).is_err(), "no Cracked Pot");
+        doc.set("/Key items/Slot 369/Item", Value::from("Cracked Pot")).unwrap();
+        doc.set("/Key items/Slot 369/Quantity", Value::from(3)).unwrap();
+        doc.set("/Items/Slot 2625/Item", Value::from("Fire Pot")).unwrap();
+        assert!(doc.set("/Items/Slot 2625/Quantity", Value::from(4)).is_err());
+        for p in ["/Items/Slot 2625/Item", "/Key items/Slot 369/Item"] {
+            doc.set(p, Value::from(sekiro_inv::EMPTY)).unwrap();
+        }
         assert_eq!(v(&doc, "/Items/Slot 2625/Item"), sekiro_inv::EMPTY);
 
-        assert!(doc.set("/Items/Slot 1/Item", Value::from(sekiro_inv::EMPTY)).is_err(), "not one of the offered slots");
+        assert!(doc.set("/Key items/Slot 1/Item", Value::from(sekiro_inv::EMPTY)).is_err(), "key items stay");
         assert!(doc.set("/Items/Slot 2/Item", Value::from("Smithing Stone [2]")).is_err(), "in a quick slot");
         assert!(doc.set("/Items/Slot 1/Quantity", Value::from(1000)).is_err());
         doc.set("/Items/Slot 2/Quantity", Value::from(20)).unwrap();
@@ -814,13 +849,16 @@ mod tests {
         assert_eq!(v(&doc, "/Items/Slot 2662/Item"), "Great Ghost Glovewort");
 
         let out = doc.to_bytes().unwrap();
-        assert_eq!(parse(&out).unwrap().view, doc.view, "saving reads back exactly what's on screen");
+        let back = parse(&out).unwrap();
+        assert!(doc.reshaped() && doc.agrees_with(&back));
+        assert_eq!(v(&back, "/Items/Slot 3/Item"), "Smithing Stone [2]", "new items follow the last one");
+        assert_eq!(v(&back, "/Items/Slot 40/Item"), "Great Ghost Glovewort");
         let inv = base + 0x370;
         assert_eq!(u32_at(&out, inv), 2 + 38, "carried count");
-        let e = inv + 4 + 2624 * 12;
+        let e = inv + 4 + 2 * 12;
         assert_eq!([u32_at(&out, e), u32_at(&out, e + 4), u32_at(&out, e + 8)], [0xB000_0000 | 10101, 999, 100]);
         let next = inv + 4 + 0xA80 * 12 + 4 + 0x180 * 12;
-        assert_eq!([u32_at(&out, next), u32_at(&out, next + 4)], [10 + 38, 100 + 38]);
+        assert_eq!([u32_at(&out, next), u32_at(&out, next + 4)], [0x180 + 39, 100 + 38], "the last slot used, and the order after the last item's");
         let st = storage_at(&out, base).unwrap();
         assert_eq!(u32_at(&out, st), 1);
         assert_eq!(u32_at(&out, st + 8), 999);
@@ -841,9 +879,11 @@ mod tests {
         let with = |d: &[u8]| parse(d).unwrap().view;
         let ok = with(&d);
         assert!(ok.get("Storage").is_some() && ok.get("Sites of Grace").is_some());
-        // Late-patch saves can count a couple more storage entries than are present.
+        // Some saves count a couple more storage entries than are present.
         let at = storage_at(&d, base).unwrap();
         put32(&mut d, at, 2);
+        assert_eq!(with(&d), ok);
+        put32(&mut d, at, 200);
         let off = with(&d);
         assert!(off.get("Storage").is_none(), "an unchecked storage list isn't shown");
         assert_eq!(off.get("Sites of Grace"), ok.get("Sites of Grace"), "the flags are still read");
@@ -893,11 +933,7 @@ mod tests {
         doc.set("/Memorised spells/Slot 2", Value::from("[Incantation] Catch Flame")).unwrap();
         doc.set("/Memorised spells/Slot 1", Value::from("(empty)")).unwrap();
         assert!(doc.set("/Items/Slot 3/Item", Value::from("(empty)")).is_err(), "a memorised spell stays in the items");
-        // Memorised in this session, then swapped away in the items: refused on save.
-        let mut swap = parse(&d).unwrap();
-        swap.set("/Memorised spells/Slot 2", Value::from("[Sorcery] Glintstone Arc")).unwrap();
-        swap.set("/Items/Slot 2/Item", Value::from("Smithing Stone [1]")).unwrap();
-        assert!(swap.to_bytes().is_err(), "the memorised spell would no longer be carried");
+        assert!(doc.set("/Items/Slot 3/Item", Value::from("Smithing Stone [1]")).is_err());
         let out = doc.to_bytes().unwrap();
         assert_eq!(parse(&out).unwrap().view, doc.view, "saving reads back exactly what's on screen");
         assert_eq!([u32_at(&out, gestures), u32_at(&out, gestures + 4), u32_at(&out, gestures + 8)], [0, 3, 15]);
@@ -912,6 +948,7 @@ mod tests {
         use crate::fmt::er_equip::{ARMOR, TALISMANS, WEAPONS};
         use crate::fmt::er_inv::tests::{add_handle, blank, mark_end, wear, with_table};
         let mut d = vec![0u8; ER_SLOT];
+        put32(&mut d, 0, 100); // a slot from patch 1.0x
         // Heavy Dagger +5, and a Longsword that's worn.
         let base = with_table(&mut d, &[(0x8080_0010, 1_000_000 + 100 + 5), (0x8080_0011, 2_000_000)]);
         for i in 0..8 {
@@ -935,7 +972,6 @@ mod tests {
         doc.set("/Weapons/Slot 1/Affinity", Value::from("Keen")).unwrap();
         assert!(doc.set("/Weapons/Slot 1/Level", Value::from(26)).is_err());
         assert!(doc.set("/Weapons/Slot 2/Item", Value::from("Dagger")).is_err(), "worn");
-        assert!(doc.set("/Weapons/Slot 1/Item", Value::from(sekiro_inv::EMPTY)).is_err(), "not added here");
 
         // Adding: a weapon that can take affinities, armor and a talisman.
         let (&(_, sword, _, _), somber) = (
@@ -955,23 +991,223 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.len(), d.len());
         let back = parse(&out).unwrap();
-        assert_eq!(back.view, doc.view, "saving reads back exactly what's on screen");
+        assert!(doc.agrees_with(&back));
+        assert_eq!(v(&back, "/Talismans/Slot 3/Item"), TALISMANS[0].1);
+        assert_eq!(v(&back, "/Armor/Slot 4/Item"), ARMOR[0].1);
+        assert_eq!(v(&back, "/Weapons/Slot 5/Item"), sword);
+        assert_eq!(v(&back, "/Weapons/Slot 5/Level"), 25);
+        assert_eq!(v(&back, "/Weapons/Slot 6/Item"), somber.1);
         // The character data moved by the two new weapons and the armor (13 + 13 + 8 bytes).
         let moved = super::find_er(&out).unwrap();
         assert_eq!(moved, base + 34);
         assert_eq!(u32_at(&out, moved + 0x370), 2 + 4, "carried count");
-        assert_eq!(u32_at(&out, 0x20 + 4), 1_000_000 + 200 + 25, "Keen Dagger +25");
+        // New entries take the first free indexes, and each index has its place.
+        assert_eq!([u32_at(&out, 0x20), u32_at(&out, 0x20 + 4)], [0x9080_0000, 0x1000_0000 | ARMOR[0].0]);
+        assert_eq!([u32_at(&out, 0x20 + 16), u32_at(&out, 0x20 + 20)], [0x8080_0001, WEAPONS.iter().find(|w| w.1 == sword).unwrap().0 + 25]);
+        assert_eq!(u32_at(&out, 0x20 + 37), 0x8080_0002);
+        let dagger = 0x20 + 16 + 42 + 13 * 8;
+        assert_eq!([u32_at(&out, dagger), u32_at(&out, dagger + 4)], [0x8080_0010, 1_000_000 + 200 + 25], "Keen Dagger +25");
+        // Everything new was put on the list of items ever acquired, in order.
+        let have = super::er_inv::tests::acquired(&out, moved);
+        assert_eq!(have.len(), 5, "the dagger's new level and affinity too");
+        assert!(have.windows(2).all(|w| w[0] < w[1]) && have.contains(&(1_000_000 + 200 + 25)) && have.contains(&(0x2000_0000 | TALISMANS[0].0)));
 
         // Removing what was added puts the item table back as it was.
         let mut doc2 = back;
-        for p in ["/Weapons/Slot 2593/Item", "/Weapons/Slot 2594/Item", "/Armor/Slot 2561/Item", "/Talismans/Slot 2545/Item"] {
+        for p in ["/Talismans/Slot 3/Item", "/Armor/Slot 4/Item", "/Weapons/Slot 5/Item", "/Weapons/Slot 6/Item"] {
             doc2.set(p, Value::from(sekiro_inv::EMPTY)).unwrap();
         }
         let out2 = doc2.to_bytes().unwrap();
-        assert_eq!(parse(&out2).unwrap().view, doc2.view);
+        assert!(doc2.agrees_with(&parse(&out2).unwrap()));
         assert_eq!(super::find_er(&out2), Some(base));
-        assert_eq!(out2[0x20 + 42..base], d[0x20 + 42..base], "the free table entries are back");
+        assert_eq!(out2[0x20..0x20 + 16 * 8], d[0x20..0x20 + 16 * 8], "the free table entries are back");
         assert_eq!(u32_at(&out2, base + 0x370), 2);
+    }
+
+    /// Entries from the current patch: orders are doubled and the list of items ever acquired
+    /// has short entries; arrows and refillable goods go on the refill list.
+    #[test]
+    fn elden_ring_current_patch_additions() {
+        use crate::fmt::er_inv::tests::{acquired, add_handle, blank, mark_end, refills, with_table};
+        let mut d = vec![0u8; ER_SLOT];
+        put32(&mut d, 0, 250);
+        let base = with_table(&mut d, &[(0x8080_0000, 2_000_000)]);
+        for i in 0..8 {
+            put32(&mut d, base + i * 4, 10);
+        }
+        put32(&mut d, base + 0x2C, 1);
+        put_name(&mut d, base + 0x60, "Tarnished");
+        blank(&mut d, base, 1);
+        add_handle(&mut d, base, 0, 0, 0x8080_0000, 1);
+        mark_end(&mut d, base);
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Weapons/Slot 2593/Item", Value::from("Arrow")).unwrap();
+        doc.set("/Weapons/Slot 2593/Quantity", Value::from(99)).unwrap();
+        assert!(doc.set("/Weapons/Slot 2593/Quantity", Value::from(100)).is_err());
+        doc.set("/Weapons/Slot 2594/Item", Value::from("Milady")).unwrap();
+        assert!(doc.view.pointer("/Weapons/Slot 2594/Quantity").unwrap() == 1);
+        doc.set("/Items/Slot 2625/Item", Value::from("Throwing Dagger")).unwrap();
+        doc.set("/Ashes of War/Slot 2529/Item", Value::from(crate::fmt::er_equip::ASHES[0].1)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out.len(), d.len());
+        assert!(doc.agrees_with(&parse(&out).unwrap()));
+        let moved = super::find_er(&out).unwrap();
+        assert_eq!(moved, base + 2 * 13);
+        // The Ash of War comes first, though its index isn't.
+        assert_eq!(u32_at(&out, 0x20) >> 28, 0xC);
+        assert_eq!(u32_at(&out, 0x20 + 8), 0x8080_0000);
+        let e = moved + 0x374;
+        assert_eq!([0, 1, 2, 3, 4].map(|i| u32_at(&out, e + i * 12 + 8)), [50, 200, 202, 204, 206], "twice the order");
+        assert_eq!(acquired(&out, moved).len(), 4);
+        assert_eq!(refills(&out, moved), [(0, 0), (50_000_000, 1), (0x4000_0000 | 1700, 1)]);
+    }
+
+    /// Flasks, physick tears, the Great Rune, talisman pouches and fitting an Ash of War.
+    #[test]
+    fn elden_ring_flasks_tears_runes_and_ashes() {
+        use crate::fmt::er_inv::tests::{add, add_handle, blank, mark_end, with_table};
+        let mut d = vec![0u8; ER_SLOT];
+        put32(&mut d, 0, 250);
+        let base = with_table(&mut d, &[(0x8080_0000, 2_000_000)]);
+        for i in 0..8 {
+            put32(&mut d, base + i * 4, 10);
+        }
+        put32(&mut d, base + 0x2C, 1);
+        put_name(&mut d, base + 0x60, "Tarnished");
+        d[base + 0xC5] = 3;
+        d[base + 0xC6] = 1;
+        d[base + 0x8A] = 1;
+        blank(&mut d, base, 1);
+        add_handle(&mut d, base, 0, 0, 0x8080_0000, 1);
+        for (slot, id, n) in [(1, 1001, 3), (2, 1051, 1), (3, 11000, 1), (4, 11001, 1)] {
+            add(&mut d, base, 0, slot, id, n);
+        }
+        for (slot, id, n) in [(0, 10040, 1), (1, 10030, 2), (2, 191, 1)] {
+            add(&mut d, base, 1, slot, id, n);
+        }
+        mark_end(&mut d, base);
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d, "unchanged");
+        let v = |doc: &TreeDoc, p: &str| doc.view.pointer(p).cloned().unwrap_or(Value::Null);
+        assert_eq!([v(&doc, "/Flasks/Crimson Tears charges"), v(&doc, "/Flasks/Cerulean Tears charges"), v(&doc, "/Flasks/Flask level")], [3, 1, 0]);
+
+        // Charges fill the flask, and both together stay within the game's 14.
+        doc.set("/Flasks/Crimson Tears charges", Value::from(10)).unwrap();
+        assert_eq!(v(&doc, "/Items/Slot 2/Quantity"), 10);
+        assert!(doc.set("/Flasks/Cerulean Tears charges", Value::from(8)).is_err());
+        doc.set("/Flasks/Crimson Tears charges", Value::from(6)).unwrap();
+        doc.set("/Flasks/Cerulean Tears charges", Value::from(8)).unwrap();
+        assert!(doc.set("/Flasks/Crimson Tears charges", Value::from(15)).is_err());
+        // One level for both flasks.
+        doc.set("/Flasks/Flask level", Value::from(12)).unwrap();
+        assert!(doc.set("/Flasks/Flask level", Value::from(13)).is_err());
+        assert_eq!([v(&doc, "/Items/Slot 2/Item"), v(&doc, "/Items/Slot 3/Item")], ["Flask of Crimson Tears +12", "Flask of Cerulean Tears +12"]);
+
+        // A tear goes in one of the two slots, and has to be carried.
+        let tears = doc.choices("/Flasks/Physick tear 1").unwrap();
+        assert_eq!(tears.len(), 3);
+        doc.set("/Flasks/Physick tear 1", Value::from(tears[1].clone())).unwrap();
+        assert!(!doc.choices("/Flasks/Physick tear 2").unwrap().contains(&tears[1]));
+        assert!(doc.set("/Flasks/Physick tear 2", Value::from(tears[1].clone())).is_err());
+        doc.set("/Flasks/Physick tear 2", Value::from(tears[2].clone())).unwrap();
+
+        let rune = doc.choices("/Great Rune/Equipped").unwrap()[1].clone();
+        doc.set("/Great Rune/Equipped", Value::from(rune)).unwrap();
+
+        doc.set("/Character/Talisman pouches", Value::from(3)).unwrap();
+        assert!(doc.set("/Character/Talisman pouches", Value::from(4)).is_err());
+        doc.set("/Key items/Slot 2/Quantity", Value::from(5)).unwrap();
+
+        // An Ash of War picked in this same edit goes on a weapon that can have it, once.
+        let ash = "Ash of War: Bloodhound's Step";
+        let ash = doc.choices("/Ashes of War/Slot 2529/Item").unwrap().iter().find(|n| ash.ends_with(n.as_str())).unwrap().clone();
+        assert_eq!(doc.choices("/Weapons/Slot 1/Ash of War").unwrap().len(), 1, "none to fit yet");
+        doc.set("/Ashes of War/Slot 2529/Item", Value::from(ash.clone())).unwrap();
+        doc.set("/Weapons/Slot 1/Ash of War", Value::from(ash.clone())).unwrap();
+        doc.set("/Weapons/Slot 2593/Item", Value::from("Dagger")).unwrap();
+        assert!(!doc.choices("/Weapons/Slot 2593/Ash of War").unwrap().contains(&ash), "already on another weapon");
+        assert!(doc.set("/Weapons/Slot 2593/Ash of War", Value::from(ash.clone())).is_err());
+
+        let out = doc.to_bytes().unwrap();
+        let back = parse(&out).unwrap();
+        assert!(doc.agrees_with(&back));
+        for p in ["/Flasks", "/Great Rune", "/Character/Talisman pouches", "/Weapons/Slot 1"] {
+            assert_eq!(v(&back, p), v(&doc, p), "{p}");
+        }
+        assert_eq!([v(&back, "/Key items/Slot 1/Quantity"), v(&back, "/Key items/Slot 2/Quantity")], [3, 5]);
+        let moved = super::find_er(&out).unwrap();
+        assert_eq!([out[moved + 0xC5], out[moved + 0xC6], out[moved + 0x8A]], [6, 8, 3]);
+
+        // What's in use can't be taken away.
+        let mut doc = back;
+        assert!(doc.set("/Key items/Slot 3/Item", Value::from(sekiro_inv::EMPTY)).is_err());
+        assert!(doc.set("/Items/Slot 4/Item", Value::from(sekiro_inv::EMPTY)).is_err());
+        assert!(doc.set("/Ashes of War/Slot 6/Item", Value::from(sekiro_inv::EMPTY)).is_err());
+        assert!(doc.set("/Character/Talisman pouches", Value::from(2)).is_err());
+        assert!(doc.set("/Key items/Slot 1/Quantity", Value::from(2)).is_err());
+        // Putting single values back can't leave the flasks at two levels or a tear in both slots.
+        doc.set("/Flasks/Flask level", Value::from(3)).unwrap();
+        doc.set("/Items/Slot 3/Item", Value::from("Flask of Cerulean Tears +12")).unwrap();
+        assert_eq!([v(&doc, "/Flasks/Flask level"), v(&doc, "/Items/Slot 2/Item")], [Value::from(12), "Flask of Crimson Tears +12".into()]);
+        let (one, two) = (v(&doc, "/Flasks/Physick tear 1"), v(&doc, "/Flasks/Physick tear 2"));
+        doc.set("/Flasks/Physick tear 1", Value::from(sekiro_inv::EMPTY)).unwrap();
+        doc.set("/Flasks/Physick tear 2", one.clone()).unwrap();
+        assert!(doc.set("/Flasks/Physick tear 1", one.clone()).is_err());
+        doc.set("/Flasks/Physick tear 2", two).unwrap();
+        // Nor a tear that isn't carried any more.
+        doc.set("/Items/Slot 4/Item", Value::from("Rune Arc")).unwrap();
+        doc.set("/Flasks/Physick tear 1", one.clone()).unwrap();
+        assert!(doc.to_bytes().is_err());
+        doc.set("/Flasks/Physick tear 1", Value::from(sekiro_inv::EMPTY)).unwrap();
+        // An ash that doesn't fit the weapon put back comes off with it.
+        doc.set("/Weapons/Slot 1/Item", Value::from("Longbow")).unwrap();
+        assert_eq!(v(&doc, "/Weapons/Slot 1/Ash of War"), sekiro_inv::EMPTY);
+        doc.set("/Ashes of War/Slot 2529/Item", Value::from("Mighty Shot")).unwrap();
+        doc.set("/Weapons/Slot 1/Ash of War", Value::from("Mighty Shot")).unwrap();
+        doc.set("/Weapons/Slot 1/Item", Value::from("Longsword")).unwrap();
+        assert_eq!(v(&doc, "/Weapons/Slot 1/Ash of War"), sekiro_inv::EMPTY);
+        doc.set("/Ashes of War/Slot 2529/Item", Value::from(sekiro_inv::EMPTY)).unwrap();
+        assert!(doc.agrees_with(&parse(&doc.to_bytes().unwrap()).unwrap()));
+
+        // Two of the same ash: taking the fitted one away leaves the other on the weapon.
+        doc.set("/Weapons/Slot 1/Ash of War", Value::from(ash.clone())).unwrap();
+        doc.set("/Ashes of War/Slot 2529/Item", Value::from(ash.clone())).unwrap();
+        doc.set("/Ashes of War/Slot 6/Item", Value::from(sekiro_inv::EMPTY)).unwrap();
+        let mut doc = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!(v(&doc, "/Weapons/Slot 1/Ash of War"), ash.as_str());
+        doc.set("/Weapons/Slot 1/Ash of War", Value::from(sekiro_inv::EMPTY)).unwrap();
+        let slot = doc.view["Ashes of War"].as_object().unwrap().iter().find(|(_, v)| v["Item"] == ash.as_str()).unwrap().0.clone();
+        doc.set(&format!("/Ashes of War/{slot}/Item"), Value::from(sekiro_inv::EMPTY)).unwrap();
+        assert!(doc.agrees_with(&parse(&doc.to_bytes().unwrap()).unwrap()));
+    }
+
+    /// The last item taken away and another added in one save, and an entry left at none.
+    #[test]
+    fn elden_ring_swaps_and_empty_stacks() {
+        use crate::fmt::er_inv::tests::{add, add_handle, blank, mark_end, with_table};
+        let mut d = vec![0u8; ER_SLOT];
+        let base = with_table(&mut d, &[(0x8080_0000, 2_000_000), (0x8080_0001, 1_000_000)]);
+        for i in 0..8 {
+            put32(&mut d, base + i * 4, 10);
+        }
+        put32(&mut d, base + 0x2C, 1);
+        put_name(&mut d, base + 0x60, "Tarnished");
+        blank(&mut d, base, 0);
+        add_handle(&mut d, base, 0, 0, 0x8080_0000, 1);
+        add(&mut d, base, 0, 1, 1700, 0);
+        add_handle(&mut d, base, 0, 2, 0x8080_0001, 1);
+        mark_end(&mut d, base);
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Weapons/Slot 3/Item", Value::from(sekiro_inv::EMPTY)).unwrap();
+        doc.set("/Weapons/Slot 2593/Item", Value::from("Uchigatana")).unwrap();
+        doc.set("/Items/Slot 2/Quantity", Value::from(4)).unwrap();
+        doc.set("/Items/Slot 2/Quantity", Value::from(0)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        let back = parse(&out).unwrap();
+        assert!(doc.agrees_with(&back));
+        assert_eq!(back.view.pointer("/Weapons/Slot 4/Item").unwrap(), "Uchigatana");
+        assert_eq!(back.view.pointer("/Items/Slot 2/Quantity").unwrap(), 0);
+        assert_eq!(super::find_er(&out), Some(base));
     }
 
     #[test]

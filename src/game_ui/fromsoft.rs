@@ -217,6 +217,7 @@ pub fn show(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
     if g == Game::EldenRing {
         progress(ui, cx);
         spells(ui, cx);
+        flasks(ui, cx);
     } else {
         super::souls::show(g, ui, cx);
     }
@@ -437,7 +438,7 @@ fn item_lists(g: Game, ui: &mut Ui, cx: &mut GameCtx, accent: Color32) {
                     title: if empty { String::new() } else { title },
                     count: cx.int(&format!("{p}/Quantity")),
                     empty,
-                    modified: ["Item", "Quantity", "Level", "Affinity", "Infusion"].iter().any(|f| cx.modified(&format!("{p}/{f}"))),
+                    modified: ["Item", "Quantity", "Level", "Affinity", "Ash of War", "Infusion"].iter().any(|f| cx.modified(&format!("{p}/{f}"))),
                     tint: None,
                 }
             })
@@ -469,9 +470,11 @@ fn item_lists(g: Game, ui: &mut Ui, cx: &mut GameCtx, accent: Color32) {
                 cx.grid_row(ui, "Quantity", &format!("{p}/Quantity"), 100.0);
                 cx.grid_row(ui, "Level", &format!("{p}/Level"), 100.0);
                 cx.grid_row(ui, "Affinity", &format!("{p}/Affinity"), 160.0);
+                cx.grid_row(ui, "Ash of War", &format!("{p}/Ash of War"), 260.0);
                 cx.grid_row(ui, "Infusion", &format!("{p}/Infusion"), 160.0);
             });
             ui.weak(match g {
+                Game::EldenRing => tr("Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have."),
                 Game::Sekiro => tr("Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped here."),
                 _ => {
                     tr("Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.")
@@ -483,7 +486,7 @@ fn item_lists(g: Game, ui: &mut Ui, cx: &mut GameCtx, accent: Color32) {
 
 /// Elden Ring: Sites of Grace, bosses, cookbooks, whetblades, map fragments, summoning pools and colosseums, as ticks.
 fn progress(ui: &mut Ui, cx: &mut GameCtx) {
-    let mut lists: Vec<&str> = vec!["Sites of Grace", "Bosses defeated", "Cookbooks", "Whetblades", "Map fragments", "Summoning pools", "Colosseums"];
+    let mut lists: Vec<&str> = vec!["Sites of Grace", "Bosses defeated", "Cookbooks", "Whetblades", "Map fragments", "Summoning pools", "Colosseums", "Bell bearings"];
     // Last, so the other tabs keep their places when a save has no gesture list.
     if cx.get("/Gestures").is_some() {
         lists.push("Gestures");
@@ -508,8 +511,8 @@ fn progress(ui: &mut Ui, cx: &mut GameCtx) {
             let dlc_extra: std::collections::HashSet<&str> = crate::fmt::er_inv::dlc_extras().collect();
             let dlc_pools: std::collections::HashSet<&str> = crate::fmt::er_inv::dlc_pools().collect();
             let dlc_gestures: std::collections::HashSet<&str> = crate::fmt::er_inv::dlc_gestures().collect();
-            match t {
-                0 => {
+            match lists[t] {
+                "Sites of Grace" => {
                     if super::quick_button(ui, tr("Unlock base game graces"), "") {
                         tick(cx, &|k| !dlc.contains(k));
                     }
@@ -517,12 +520,12 @@ fn progress(ui: &mut Ui, cx: &mut GameCtx) {
                         tick(cx, &|k| dlc.contains(k));
                     }
                 }
-                1 => {
+                "Bosses defeated" => {
                     if super::quick_button(ui, tr("Mark every boss defeated"), tr("Bosses marked defeated stay gone; their rewards aren't given.")) {
                         tick(cx, &|_| true);
                     }
                 }
-                2 => {
+                "Cookbooks" => {
                     if super::quick_button(ui, tr("Unlock base game cookbooks"), "") {
                         tick(cx, &|k| !dlc_extra.contains(k));
                     }
@@ -530,12 +533,12 @@ fn progress(ui: &mut Ui, cx: &mut GameCtx) {
                         tick(cx, &|k| dlc_extra.contains(k));
                     }
                 }
-                3 => {
+                "Whetblades" => {
                     if super::quick_button(ui, tr("Unlock every whetblade"), "") {
                         tick(cx, &|_| true);
                     }
                 }
-                5 => {
+                "Summoning pools" => {
                     if super::quick_button(ui, tr("Unlock base game summoning pools"), "") {
                         tick(cx, &|k| !dlc_pools.contains(k));
                     }
@@ -543,12 +546,17 @@ fn progress(ui: &mut Ui, cx: &mut GameCtx) {
                         tick(cx, &|k| dlc_pools.contains(k));
                     }
                 }
-                6 => {
+                "Bell bearings" => {
+                    if super::quick_button(ui, tr("Hand in every bell bearing"), "") {
+                        tick(cx, &|_| true);
+                    }
+                }
+                "Colosseums" => {
                     if super::quick_button(ui, tr("Unlock every colosseum"), "") {
                         tick(cx, &|_| true);
                     }
                 }
-                7 => {
+                "Gestures" => {
                     if super::quick_button(ui, tr("Unlock base game gestures"), "") {
                         tick(cx, &|k| !dlc_gestures.contains(k));
                     }
@@ -576,14 +584,15 @@ fn progress(ui: &mut Ui, cx: &mut GameCtx) {
                 }
             }
         });
-        ui.weak(match t {
-            0 => tr("Graces you unlock show up on the map for fast travel. Shadow of the Erdtree graces need the DLC."),
-            1 => tr("Only the boss flag is changed, so the encounter is gone and its rewards and story steps don't happen. Quests that wait for a boss can get stuck."),
-            2 => tr("A ticked cookbook counts as read, so its recipes are known. The book itself isn't added to your items."),
-            3 => tr("A ticked whetblade can be chosen at a Site of Grace once you carry the Whetstone Knife."),
-            5 => tr("A ticked summoning pool is activated, so you can summon helpers there. Pools are named by their area; the game gives them no names."),
-            6 => tr("A ticked colosseum is unlocked for player-versus-player battles."),
-            7 => tr("A ticked gesture is unlocked, so you can put it on your gesture wheel in the game. Gestures on your wheel stay ticked; pre-order and unused gestures aren't listed."),
+        ui.weak(match lists[t] {
+            "Sites of Grace" => tr("Graces you unlock show up on the map for fast travel. Shadow of the Erdtree graces need the DLC."),
+            "Bosses defeated" => tr("Only the boss flag is changed, so the encounter is gone and its rewards and story steps don't happen. Quests that wait for a boss can get stuck."),
+            "Cookbooks" => tr("A ticked cookbook counts as read, so its recipes are known. The book itself isn't added to your items."),
+            "Whetblades" => tr("A ticked whetblade can be chosen at a Site of Grace once you carry the Whetstone Knife."),
+            "Summoning pools" => tr("A ticked summoning pool is activated, so you can summon helpers there. Pools are named by their area; the game gives them no names."),
+            "Colosseums" => tr("A ticked colosseum is unlocked for player-versus-player battles."),
+            "Bell bearings" => tr("A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items."),
+            "Gestures" => tr("A ticked gesture is unlocked, so you can put it on your gesture wheel in the game. Gestures on your wheel stay ticked; pre-order and unused gestures aren't listed."),
             _ => tr("Ticked map pieces are shown on your map."),
         });
     });
@@ -600,6 +609,38 @@ fn spells(ui: &mut Ui, cx: &mut GameCtx) {
             }
         });
         ui.weak(tr("Pick a spell you carry for each memory slot you have; each Memory Stone adds a slot. A spell can be in one slot only, and one that is memorised stays in your items."));
+    });
+}
+
+/// Elden Ring: flask charges and level, the physick's tears, the Great Rune and talisman pouches.
+fn flasks(ui: &mut Ui, cx: &mut GameCtx) {
+    let rows: Vec<(&str, &str, f32)> = [
+        (tr("Flask of Crimson Tears charges"), "/Flasks/Crimson Tears charges", 100.0),
+        (tr("Flask of Cerulean Tears charges"), "/Flasks/Cerulean Tears charges", 100.0),
+        (tr("Flask upgrade level"), "/Flasks/Flask level", 100.0),
+        (tr("Wondrous Physick, first tear"), "/Flasks/Physick tear 1", 200.0),
+        (tr("Wondrous Physick, second tear"), "/Flasks/Physick tear 2", 200.0),
+        (tr("Great Rune"), "/Great Rune/Equipped", 200.0),
+        (tr("Talisman Pouches"), "/Character/Talisman pouches", 100.0),
+    ]
+    .into_iter()
+    .filter(|(_, p, _)| cx.get(p).is_some())
+    .collect();
+    if rows.is_empty() {
+        return;
+    }
+    let has = |p: &str| rows.iter().any(|r| r.1.starts_with(p));
+    panel(ui, "Flasks and Great Rune", |ui| {
+        cx.value_grid(ui, "er_flasks", &rows);
+        if has("/Flasks/C") {
+            ui.weak(tr("The two flasks share up to 14 charges and go up to +12."));
+        }
+        if has("/Flasks/P") || has("/Great Rune") {
+            ui.weak(tr("Crystal Tears and Great Runes are picked from the ones you carry. A Great Rune shows here once it's restored at its Divine Tower, and its effect starts when you use a Rune Arc in the game."));
+        }
+        if has("/Character") {
+            ui.weak(tr("Each Talisman Pouch opens one more talisman slot, up to three."));
+        }
     });
 }
 
@@ -663,6 +704,7 @@ mod tests {
         assert_eq!((list.len(), max), (39, 999));
         for m in &list {
             assert!(crate::fmt::er_inv::good_id(m).is_some(), "{m}");
+            assert_eq!(crate::fmt::er_inv::most_carried(m), Some(999), "{m}");
         }
     }
 

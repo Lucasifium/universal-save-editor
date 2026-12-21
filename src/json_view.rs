@@ -6,7 +6,7 @@ use crate::theme;
 use crate::widgets;
 use eframe::egui::{self, text::LayoutJob, CollapsingHeader, Color32, FontId, TextFormat, TextStyle, Ui};
 use serde_json::{Map, Value};
-use std::collections::{HashMap, HashSet};
+use std::collections::HashSet;
 
 /// Containers with more children than this are split into collapsible pages.
 const PAGE: usize = 100;
@@ -17,7 +17,7 @@ pub fn pointer_escape(key: &str) -> String {
 
 pub struct TreeCtx<'a> {
     pub names: &'a Names,
-    pub editable: Option<&'a HashMap<String, usize>>,
+    pub editable: Option<&'a crate::pointers::PtrMap>,
     pub baseline: &'a Value,
     pub show_raw_keys: bool,
     /// Screen x where value editors start, so they line up at every depth.
