@@ -27,6 +27,7 @@
 - Minecraft Java and Bedrock: fill empty slots, swap or remove items, and add or remove enchantments in the inventory, armour slots and ender chest. The player's position, the game rules and a Repair all items button are new too.
 - Big saves open in about half the time and use far less memory, so more late-game X4: Foundations saves open in full. The browser version says when a file is too big for it.
 - Screen readers now read the name of more fields, and Preferences and the Save manager start with the keyboard on their first control.
+- Notes on many game screens that still showed in English now follow your language.
 - More names are translated, RimWorld needs show as percentages, and Tears of the Kingdom lists more materials by name.
 
 ## 0.9.15
