@@ -165,6 +165,9 @@ pub fn read(d: &[u8], at: usize, kind: Kind, be: bool) -> Option<Value> {
 }
 
 fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
+    if l.tag.is_some() && l.kind == Kind::B8 {
+        return v.as_bool().map(|_| vec![]).ok_or_else(|| "tick or untick it".into());
+    }
     if l.tag.is_some() && l.names.is_none() {
         let (lo, hi) = l.range.unwrap_or((0, 0));
         return int_in(v, lo.into(), hi.into(), "This value").map(|_| vec![]);
@@ -512,6 +515,16 @@ impl<'a> Builder<'a> {
         self.leaves.push(Leaf { at: 0, kind: Kind::I32, big_endian: false, range: Some((lo, hi)), names: None, also: vec![], also_as: vec![], also_less: vec![], values: None, tag: Some(tag.into()), bits: None });
         self.editable.insert(ptr, id);
         self.info(path, n);
+    }
+
+    /// A box to tick for something the file doesn't hold yet (a spell to learn), now unticked:
+    /// when it's ticked, `tag` and "true" go to the `Post` step.
+    pub fn choose(&mut self, path: &[&str], tag: String) {
+        let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
+        let id = self.leaves.len();
+        self.leaves.push(Leaf { at: 0, kind: Kind::B8, big_endian: false, range: None, names: None, also: vec![], also_as: vec![], also_less: vec![], values: None, tag: Some(tag.into()), bits: None });
+        self.editable.insert(ptr, id);
+        self.info(path, false);
     }
 
     fn field_with(&mut self, path: &[&str], at: usize, kind: Kind, range: Option<(i64, i64)>, names: Option<Arc<Vec<String>>>) -> Option<Value> {
