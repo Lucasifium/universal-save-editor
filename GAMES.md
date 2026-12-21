@@ -345,7 +345,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Kingdom Come: Deliverance II | *Henry*: groschen and everything he carries, by name in groups (weapons, clothing and armour, herbs, food and potions, documents and more). Counts of ammunition, herbs, food, potions and crafting materials can be changed. The place and the number of items carried are shown too. From a `.whs` save. |
 | Kingdom Hearts Final Mix (1.5+2.5 ReMIX, PC) | *Sora*: munny, difficulty, magic levels, the ten party members' level, experience, HP, MP, AP, strength, defense and weapon, and the stock of every item, for each save slot in `KHFM_WW.png`. |
 | Kingdom Hearts II Final Mix (1.5+2.5 ReMIX, PC) | *Sora*: munny, difficulty, magic levels, each party member's level, experience, HP, MP and bonuses, and the stock of every item, for each save slot in `KHIIFM_WW.png`. |
-| Kingdom Hearts III (PC) | *Sora*: munny (the earned and spent totals follow), level, EXP, the bonus stats, Sora, Donald and Goofy's HP and MP, every synthesis material with a *Max crafting materials* button, the items already held, and the consumables (potions, ethers, elixirs, refocusers, Panacea, Tent and the four boosts), which can also be added when none are held. |
+| Kingdom Hearts III (PC) | *Sora*: munny (the earned and spent totals follow), level, EXP, the bonus stats, Sora, Donald and Goofy's HP and MP, every synthesis material with a *Max crafting materials* button, and the items already held. You can add consumables, cooking ingredients, Keyblades, staves, shields, armor and accessories, and teach Sora any ability. A Critical Mode save can be lowered to another difficulty. |
 | Kingdom Rush | *Kingdom*: gems, the difficulty, the upgrade ranks (archers, barracks, mages, engineers, rain of fire, reinforcements) and each hero's experience, from `slot_N.lua`. |
 | Kingdom Rush 5: Alliance TD | *Alliance*: gems, the difficulty, the upgrade ranks, the consumables and each hero's experience, from `slot_N.lua`. |
 | Kingdom Rush Frontiers | *Kingdom*: gems, the difficulty, the upgrade ranks and each hero's experience, from `slot_N.lua`. Same screen as Kingdom Rush. |
@@ -449,7 +449,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Ni no Kuni II: Revenant Kingdom | *Saved game*: guilders, kingsguilders, tokens and difficulty. *Party*: each member's experience, HP and MP. *Items*: all 554 remedies, sweets, meals, ingredients and materials by name, with a Max crafting materials button (999 each). *Statistics*. |
 | Ni no Kuni: Wrath of the White Witch Remastered | *Party*: each character's and familiar's level, HP, MP and six stats, from `savedata00` and the other slots. Turn Steam Cloud off for the game first. |
 | NieR Replicant ver.1.22474487139... | *Slots*: health, level, experience, money, recovery items and materials, with Max crafting materials (99 each), from `GAMEDATA`. |
-| NieR:Automata | Money, experience (with the level it gives), item and material counts (99 each), weapon levels (1 to 4) and a *Max crafting materials* button for the Materials list. |
+| NieR:Automata | Money, experience (with the level it gives), every recovery item and material by name (99 each), weapons and their levels (1 to 4), plug-in chips (level, storage cost, new chips) and a *Max crafting materials* button. |
 | Nine Sols | *Yi*: gold, level, experience, skill points left, total skill level and the death count. *Story*: the credits, second playthrough and ending flags, from `flags.sav`. |
 | Nioh 2 | *Samurai*: amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name, from `SAVEDATA.BIN`. Counts of consumables, smithing materials and ammunition can be set from 1 to 9,999. Tea sets and key items are listed. Weapons, armour, soul cores and accessories have an editable level, familiarity (up to the limit of their rarity) and effect values. Some effects are shown only. Edit offline only. |
 | Nioh 3 | *Samurai*: amrita, gold, the seven attributes, and every item by name, from `SAVEDATA.BIN`. Counts of carried and stored consumables and materials can be set from 1 to 9,999. Keys, texts and summoning seals are shown only, and weapons, armour, soul cores and accessories are listed with their level. The layouts of four game versions are recognised, but only the first has been confirmed. Edit offline only. |
@@ -893,7 +893,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Game | Screen |
 |---|---|
 | Super Smash Bros. Ultimate | *Main*: gold, tickets, hammers, snacks, SP and the spirit board item counts, from Switch `system_data.bin`. |
-| Xenoblade Chronicles 3 | *Party*: gold, play time, every character's level, experience and bonus experience, and the amounts of ether cylinders, gem crystals and collectibles by id. Switch saves from an emulator or a dump. |
+| Xenoblade Chronicles 3 | Gold, Nopon Coins, ether cylinders, play time, every character's level and experience, class ranks and unlocks for the six main characters, gem levels, and all collectibles and accessories by name, with Max crafting materials (99 each). Switch saves from an emulator or a dump. |
 
 </details>
 

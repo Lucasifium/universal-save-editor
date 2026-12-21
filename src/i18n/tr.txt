@@ -4581,9 +4581,6 @@ A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for yo
 A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.
 = SaveGames klasöründeki bir Slot veya Autosave dosyası. Hurda ve silah parçaları Ark'ın ortak stokudur; her ekip üyesinin kendi seviyesi, sağlığı ve mutasyon puanları vardır.
 
-A Switch save from an emulator or a dump (bf3game*.sav). Gold, play time, each character's level and experience, and the cylinder, gem and collectible amounts.
-= Bir emülatörden veya dökümden Switch kaydı (bf3game*.sav). Altın, oynama süresi, her karakterin seviyesi ve deneyimi ile silindir, mücevher ve koleksiyon eşyası miktarları.
-
 A Switch system_data.bin (decrypted). Gold, tickets, hammers, snacks, SP and the spirit board item counts.
 = Bir Switch system_data.bin (şifresi çözülmüş). Altın, biletler, çekiçler, atıştırmalıklar, SP ve ruh tahtası eşya sayıları.
 
@@ -7668,9 +7665,6 @@ Gear is shown with its slot, marks and serial check; its parts need the game's i
 
 Gearbox damage
 = Şanzıman hasarı
-
-Gem crystals
-= Mücevher kristalleri
 
 Geralt of Rivia
 = Rivialı Geralt
@@ -16512,9 +16506,6 @@ Close the emulator first. The save is the decrypted system0.dat.
 Close the emulator first. The save is the decrypted system_data.bin.
 = Önce emülatörü kapatın. Kayıt, şifresi çözülmüş system_data.bin dosyasıdır.
 
-Close the game first. Item names are not stored in the save, so items show by id; amounts above 99 are not allowed because the game caps stacks there.
-= Önce oyunu kapatın. Eşya adları kayıtta saklanmaz, bu yüzden eşyalar kimliğiyle gösterilir; oyun yığınları orada sınırladığı için 99'un üzerindeki miktarlara izin verilmez.
-
 Close the game or emulator first. Weapons, armour and key items are not edited. Item names show in English.
 = Önce oyunu veya emülatörü kapatın. Silahlar, zırhlar ve anahtar eşyalar düzenlenmez. Eşya adları İngilizce gösterilir.
 
@@ -17827,9 +17818,6 @@ Change perk ranks
 Charm {0}
 = Tılsım {0}
 
-Consumables, key items and cosmetics you carry; 99 at most of each.
-= Taşınan sarf malzemeleri, anahtar eşyalar ve kozmetikler; her birinden en fazla 99.
-
 Cycle {0}  ·  {1} duplicants  ·  Oxygen Not Included
 = Döngü {0}  ·  {1} duplicant  ·  Oxygen Not Included
 
@@ -17886,9 +17874,6 @@ Upgrade and selling materials; 99 is the most of one the game holds.
 
 Vehicles ({0})
 = Araçlar ({0})
-
-Weapons you own and their level (1–4); upgrading needs no materials once set here.
-= Sahip olunan silahlar ve seviyeleri (1–4); burada ayarlandıktan sonra yükseltme malzeme gerektirmez.
 
 age {0}
 = yaş {0}
@@ -28585,9 +28570,6 @@ Game screen: gold, level, experience, HP, MP, knife and clock upgrades, the seve
 Game screen: gold, level, experience, the four attributes and the attribute and passive skill points to spend, difficulty and league, from a character file. Checked on a public save
 = Oyun ekranı: bir karakter dosyasından altın, seviye, deneyim, dört nitelik ile harcanacak nitelik ve pasif yetenek puanları, zorluk ve lig. Herkese açık bir kayıtta denetlendi
 
-Game screen: gold, play time, every character's level, experience and bonus experience, and the amounts of ether cylinders, gem crystals and collectibles (by id, up to the game's stack size). Checked on a public save
-= Oyun ekranı: altın, oynama süresi, her karakterin seviyesi, deneyimi ve bonus deneyimi ile eter silindirleri, mücevher kristalleri ve koleksiyon eşyalarının miktarları (kimliğe göre, oyunun yığın boyutuna kadar). Herkese açık bir kayıtta denetlendi
-
 Game screen: gold, popularity, karma, experience and the whole inventory (ingredients, crafted potions). The .pcsave is decoded to JSON and encoded again on save. Checked on a public save
 = Oyun ekranı: altın, popülerlik, karma, deneyim ve tüm envanter (malzemeler, üretilen iksirler). .pcsave JSON'a çözülür ve kaydederken yeniden kodlanır. Herkese açık bir kayıtta denetlendi
 
@@ -28743,9 +28725,6 @@ Game screen: money, coins, Battle Points, badges and the difficulty; every Poké
 
 Game screen: money, each ranger's level, XP, hit points, attributes, skills by name and unspent points, item quantities, fame and faction reputation; unpacked (LZF) and packed again on save.
 = Oyun ekranı: para, her korucunun seviyesi, XP'si, can puanları, nitelikleri, adlarıyla yetenekleri ve harcanmamış puanları, eşya miktarları, şöhret ve hizip itibarı; kaydederken açılır (LZF) ve yeniden paketlenir.
-
-Game screen: money, experience (with the level it gives), item and material counts, weapon levels, and Max crafting materials. Checked on a real save
-= Oyun ekranı: para, deneyim (verdiği seviyeyle), eşya ve malzeme sayıları, silah seviyeleri ve Üretim malzemelerini en üste çıkar. Gerçek bir kayıtta denetlendi
 
 Game screen: money, experience and skill orbs for each of the five playable characters. The save has no checksum. Checked on a public save
 = Oyun ekranı: beş oynanabilir karakterin her biri için para, deneyim ve yetenek küreleri. Kaydın sağlama toplamı yoktur. Herkese açık bir kayıtta denetlendi
@@ -40415,6 +40394,78 @@ Magic and abilities
 Learn all magic
 = Tüm büyüleri öğren
 
+Learn all abilities
+= Tüm yetenekleri öğren
+
+Close the game first. Weapons, gear and abilities added here still have to be equipped in the game's menu.
+= Önce oyunu kapatın. Burada eklenen silah, ekipman ve yetenekleri oyunun menüsünden kuşanmanız gerekir.
+
+Game screen: gold, Nopon Coins, ether cylinders, every character's level and experience, class ranks and unlocks, gem levels, collectibles and accessories by name, and Max crafting materials (99 each)
+= Oyun ekranı: altın, Nopon Paraları, eter silindirleri, her karakterin seviyesi ve deneyimi, sınıf rütbeleri ve kilitleri, mücevher seviyeleri, adlarıyla koleksiyon eşyaları ve aksesuarlar, üretim malzemelerini en üst düzeye çıkarma (her biri 99)
+
+Game screen: money, experience (with the level it gives), every item and material by name, weapons and their levels, plug-in chips, and Max crafting materials
+= Oyun ekranı: para, deneyim (verdiği seviyeyle), adlarıyla tüm eşyalar ve malzemeler, silahlar ve seviyeleri, eklenti çipleri ve üretim malzemelerini en üst düzeye çıkarma
+
+Class ranks
+= Sınıf rütbeleri
+
+Nopon Coins (Silver)
+= Nopon Paraları (gümüş)
+
+Nopon Coins (Gold)
+= Nopon Paraları (altın)
+
+A Switch save from an emulator or a dump (bf3game*.sav).
+= Bir emülatörden veya dökümden alınmış Switch kaydı (bf3game*.sav).
+
+Sets everything gem recipes use to 99, the most the game holds. Quest items are left alone.
+= Mücevher tariflerinin kullandığı her şeyi oyundaki üst sınır olan 99 yapar. Görev eşyalarına dokunulmaz.
+
+Set a class at 0 to 1 to unlock it. Ranks stop at 10 until the class is ascended in the game, then at 20. Classes nobody has yet come with their hero.
+= Bir sınıfı açmak için 0'dan 1'e getir. Sınıf oyunda yükseltilene kadar rütbe 10'da, sonra 20'de durur. Henüz kimsede olmayan sınıflar kahramanlarıyla gelir.
+
+Set A
+= Set A
+
+Set B
+= Set B
+
+Set C
+= Set C
+
+Set a weapon you don't have to 1 to get it. The highest level is 4. Weapons the story hands out are listed once you have them.
+= Sahip olmadığın bir silahı almak için 1 yap. En yüksek seviye 4'tür. Hikâyenin verdiği silahlar, sende olduğunda listelenir.
+
+Recovery items and boosts go from 0 to 99. Key items and cosmetics show once you have them.
+= İyileştirme ve güçlendirme eşyaları 0 ile 99 arasındadır. Önemli eşyalar ve kozmetikler, sende olduğunda görünür.
+
+Lowest storage cost for all chips
+= Tüm çipler için en düşük depolama maliyeti
+
+Gives every chip the smallest storage cost its level can have, so more of them fit.
+= Her çipe seviyesinin izin verdiği en düşük maliyeti verir, böylece daha fazlası sığar.
+
+{0} of {1} chips
+= {0}/{1} çip
+
+Add a chip
+= Çip ekle
+
+Chip
+= Çip
+
+Storage cost
+= Depolama maliyeti
+
+Installed in
+= Takılı olduğu yer
+
+Plug-in chips
+= Eklenti çipleri
+
+Levels go from 0 to 8. An installed chip can only grow into room the set already uses, so take it out in the game first.
+= Seviyeler 0 ile 8 arasındadır. Takılı bir çip yalnızca setin zaten kullandığı alan içinde büyüyebilir, bu yüzden önce oyunda çıkar.
+
 Action
 = Eylem
 
@@ -40961,9 +41012,6 @@ Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ 
 
 Game screen: gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and the count of each usable item, food and synthesis material by name. Checked on public saves
 = Oyun ekranı: gald (kayıt listesinde de), dokuz karakterin seviyesi, deneyimi, HP, TP ve temel değerleri ile her kullanılabilir eşya, yiyecek ve sentez malzemesinin sayısı (adıyla). Herkese açık kayıtlarda denetlendi
-
-Munny, level and experience, each character's HP, MP and boosts, synthesis materials, the items already in the inventory and the consumables (which can be added). Munny earned is moved with munny so the two totals still agree.
-= Munny, seviye ve deneyim, her karakterin HP, MP ve güçlendirmeleri, sentez malzemeleri, envanterde zaten olan eşyalar ve tüketilebilir eşyalar (eklenebilir). İki toplam tutsun diye kazanılan munny, munny ile birlikte kaydırılır.
 
 TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and how many of each usable item, food and synthesis material the party carries (0 to 99; an item set from 0 is added). Without the Grade Shop's Max 99 Items bonus the game holds only 15 of a usable item or food.
 = Steam remote klasöründeki TLSaveData0_NN. Gald (kayıt listesinde de), dokuz karakterin seviyesi, deneyimi, HP, TP ve temel değerleri ile partinin taşıdığı her kullanılabilir eşya, yiyecek ve sentez malzemesinin sayısı (0-99; 0'dan ayarlanan eşya eklenir). Grade Shop'taki Max 99 Items bonusu olmadan oyun bir kullanılabilir eşya ya da yiyecekten yalnızca 15 tane tutar.

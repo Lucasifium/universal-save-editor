@@ -4581,9 +4581,6 @@ A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for yo
 A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.
 = SaveGames 폴더의 Slot 또는 Autosave 파일입니다. 고철과 무기 부품은 방주의 공용 재고이며, 각 분대원은 자신의 레벨, 체력, 돌연변이 포인트를 가집니다.
 
-A Switch save from an emulator or a dump (bf3game*.sav). Gold, play time, each character's level and experience, and the cylinder, gem and collectible amounts.
-= 에뮬레이터 또는 덤프의 Switch 세이브(bf3game*.sav). 골드, 플레이 시간, 각 캐릭터의 레벨과 경험치, 실린더, 보석, 수집품 수량을 편집합니다.
-
 A Switch system_data.bin (decrypted). Gold, tickets, hammers, snacks, SP and the spirit board item counts.
 = Switch system_data.bin(복호화됨). 골드, 티켓, 해머, 간식, SP, 정령 보드 아이템 개수를 편집합니다.
 
@@ -7668,9 +7665,6 @@ Gear is shown with its slot, marks and serial check; its parts need the game's i
 
 Gearbox damage
 = 변속기 손상
-
-Gem crystals
-= 보석 결정
 
 Geralt of Rivia
 = Geralt of Rivia
@@ -16512,9 +16506,6 @@ Close the emulator first. The save is the decrypted system0.dat.
 Close the emulator first. The save is the decrypted system_data.bin.
 = 먼저 에뮬레이터를 종료하세요. 세이브는 복호화된 system_data.bin입니다.
 
-Close the game first. Item names are not stored in the save, so items show by id; amounts above 99 are not allowed because the game caps stacks there.
-= 먼저 게임을 종료하세요. 아이템 이름은 세이브에 저장되지 않으므로 아이템은 id로 표시됩니다. 게임이 한 묶음을 99개로 제한하므로 99개를 넘는 수량은 허용되지 않습니다.
-
 Close the game or emulator first. Weapons, armour and key items are not edited. Item names show in English.
 = 먼저 게임 또는 에뮬레이터를 종료하세요. 무기, 방어구, 핵심 아이템은 편집하지 않습니다. 아이템 이름은 영어로 표시됩니다.
 
@@ -17827,9 +17818,6 @@ Change perk ranks
 Charm {0}
 = 참 {0}
 
-Consumables, key items and cosmetics you carry; 99 at most of each.
-= 소지한 소모품, 핵심 아이템, 치장 아이템입니다. 각각 최대 99개입니다.
-
 Cycle {0}  ·  {1} duplicants  ·  Oxygen Not Included
 = {0}주기  ·  듀플리컨트 {1}명  ·  Oxygen Not Included
 
@@ -17886,9 +17874,6 @@ Upgrade and selling materials; 99 is the most of one the game holds.
 
 Vehicles ({0})
 = 탈것({0})
-
-Weapons you own and their level (1–4); upgrading needs no materials once set here.
-= 보유한 무기와 그 레벨(1–4)입니다. 여기서 설정하면 강화에 재료가 필요하지 않습니다.
 
 age {0}
 = 나이 {0}
@@ -28585,9 +28570,6 @@ Game screen: gold, level, experience, HP, MP, knife and clock upgrades, the seve
 Game screen: gold, level, experience, the four attributes and the attribute and passive skill points to spend, difficulty and league, from a character file. Checked on a public save
 = 게임 화면: 캐릭터 파일의 골드, 레벨, 경험치, 네 가지 속성, 사용할 속성 및 패시브 스킬 포인트, 난이도, 리그. 공개 세이브로 확인했습니다
 
-Game screen: gold, play time, every character's level, experience and bonus experience, and the amounts of ether cylinders, gem crystals and collectibles (by id, up to the game's stack size). Checked on a public save
-= 게임 화면: 골드, 플레이 시간, 모든 캐릭터의 레벨, 경험치, 보너스 경험치, 에테르 실린더, 보석 결정, 수집품의 수량(id별, 게임의 스택 크기까지). 공개 세이브로 확인했습니다
-
 Game screen: gold, popularity, karma, experience and the whole inventory (ingredients, crafted potions). The .pcsave is decoded to JSON and encoded again on save. Checked on a public save
 = 게임 화면: 골드, 인기도, 카르마, 경험치와 전체 인벤토리(재료, 제작한 포션), 식물, 버섯. .pcsave는 JSON으로 디코딩하고 저장할 때 다시 인코딩합니다. 공개 세이브로 확인했습니다
 
@@ -28743,9 +28725,6 @@ Game screen: money, coins, Battle Points, badges and the difficulty; every Poké
 
 Game screen: money, each ranger's level, XP, hit points, attributes, skills by name and unspent points, item quantities, fame and faction reputation; unpacked (LZF) and packed again on save.
 = 게임 화면: 돈, 각 레인저의 레벨, XP, 체력, 속성, 이름별 스킬과 미사용 포인트, 아이템 수량, 명성, 진영 평판. 압축 해제(LZF) 후 저장할 때 다시 압축합니다.
-
-Game screen: money, experience (with the level it gives), item and material counts, weapon levels, and Max crafting materials. Checked on a real save
-= 게임 화면: 돈, 경험치(그에 따른 레벨 포함), 아이템 및 재료 개수, 무기 레벨, 그리고 제작 재료 최대로. 실제 세이브로 확인했습니다
 
 Game screen: money, experience and skill orbs for each of the five playable characters. The save has no checksum. Checked on a public save
 = 게임 화면: 플레이 가능한 다섯 캐릭터 각각의 돈, 경험치, 스킬 오브. 세이브에 체크섬이 없습니다. 공개 세이브로 확인했습니다
@@ -40420,6 +40399,78 @@ Magic and abilities
 Learn all magic
 = 모든 마법 습득
 
+Learn all abilities
+= 모든 어빌리티 습득
+
+Close the game first. Weapons, gear and abilities added here still have to be equipped in the game's menu.
+= 먼저 게임을 종료하세요. 여기서 추가한 무기, 장비, 어빌리티는 게임 메뉴에서 장착해야 합니다.
+
+Game screen: gold, Nopon Coins, ether cylinders, every character's level and experience, class ranks and unlocks, gem levels, collectibles and accessories by name, and Max crafting materials (99 each)
+= 게임 화면: 골드, 노폰 코인, 에테르 실린더, 각 캐릭터의 레벨과 경험치, 클래스 랭크와 해금, 젬 레벨, 이름으로 표시되는 수집품과 액세서리, 제작 재료 최대(각 99)
+
+Game screen: money, experience (with the level it gives), every item and material by name, weapons and their levels, plug-in chips, and Max crafting materials
+= 게임 화면: 돈, 경험치(해당 레벨 표시), 이름으로 표시되는 모든 아이템과 재료, 무기와 레벨, 플러그인 칩, 제작 재료 최대
+
+Class ranks
+= 클래스 랭크
+
+Nopon Coins (Silver)
+= 노폰 코인(은)
+
+Nopon Coins (Gold)
+= 노폰 코인(금)
+
+A Switch save from an emulator or a dump (bf3game*.sav).
+= 에뮬레이터 또는 덤프한 Switch 세이브(bf3game*.sav)입니다.
+
+Sets everything gem recipes use to 99, the most the game holds. Quest items are left alone.
+= 젬 제작에 쓰는 모든 재료를 게임 최대치인 99로 설정합니다. 퀘스트 아이템은 그대로 둡니다.
+
+Set a class at 0 to 1 to unlock it. Ranks stop at 10 until the class is ascended in the game, then at 20. Classes nobody has yet come with their hero.
+= 0인 클래스를 1로 바꾸면 해금됩니다. 랭크는 게임에서 클래스 상한을 해제하기 전에는 10, 이후에는 20까지입니다. 아직 아무도 없는 클래스는 해당 히어로와 함께 얻습니다.
+
+Set A
+= 세트 A
+
+Set B
+= 세트 B
+
+Set C
+= 세트 C
+
+Set a weapon you don't have to 1 to get it. The highest level is 4. Weapons the story hands out are listed once you have them.
+= 없는 무기는 1로 설정하면 얻습니다. 최고 레벨은 4입니다. 스토리에서 받는 무기는 얻은 뒤에 표시됩니다.
+
+Recovery items and boosts go from 0 to 99. Key items and cosmetics show once you have them.
+= 회복 아이템과 강화 아이템은 0에서 99까지입니다. 중요 아이템과 외형 아이템은 얻은 뒤에 표시됩니다.
+
+Lowest storage cost for all chips
+= 모든 칩의 용량을 최소로
+
+Gives every chip the smallest storage cost its level can have, so more of them fit.
+= 각 칩을 해당 레벨의 최소 용량으로 바꿔 더 많이 장착할 수 있게 합니다.
+
+{0} of {1} chips
+= 칩 {0}/{1}개
+
+Add a chip
+= 칩 추가
+
+Chip
+= 칩
+
+Storage cost
+= 용량
+
+Installed in
+= 장착 위치
+
+Plug-in chips
+= 플러그인 칩
+
+Levels go from 0 to 8. An installed chip can only grow into room the set already uses, so take it out in the game first.
+= 레벨은 0에서 8까지입니다. 장착한 칩은 세트가 이미 쓰는 용량 안에서만 커질 수 있으니 먼저 게임에서 빼 주세요.
+
 Action
 = 행동
 
@@ -40966,9 +41017,6 @@ Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ 
 
 Game screen: gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and the count of each usable item, food and synthesis material by name. Checked on public saves
 = 게임 화면: 갈드(세이브 목록에도 표시), 9명 모두의 레벨, 경험치, HP, TP, 기본 능력치, 그리고 각 사용 아이템, 식재료, 합성 소재의 개수(이름으로 표시). 공개 세이브로 확인
-
-Munny, level and experience, each character's HP, MP and boosts, synthesis materials, the items already in the inventory and the consumables (which can be added). Munny earned is moved with munny so the two totals still agree.
-= 먼니, 레벨과 경험치, 각 캐릭터의 HP, MP, 부스트, 합성 소재, 이미 인벤토리에 있는 아이템, 그리고 소모품(추가 가능). 두 합계가 맞도록 획득 먼니는 먼니와 함께 옮겨집니다.
 
 TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and how many of each usable item, food and synthesis material the party carries (0 to 99; an item set from 0 is added). Without the Grade Shop's Max 99 Items bonus the game holds only 15 of a usable item or food.
 = Steam remote 폴더의 TLSaveData0_NN. 갈드(세이브 목록에도 표시), 9명 모두의 레벨, 경험치, HP, TP, 기본 능력치, 그리고 파티가 가진 사용 아이템, 식재료, 합성 소재의 개수(0~99. 0에서 설정한 아이템은 추가됩니다). 그레이드 숍의 '아이템 최대 99개' 보너스가 없으면 게임은 사용 아이템이나 식재료를 15개까지만 가집니다.

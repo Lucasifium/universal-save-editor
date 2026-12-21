@@ -4581,9 +4581,6 @@ A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for yo
 A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.
 = Файл Slot или Autosave в папке SaveGames. Лом и детали оружия — общий запас Ковчега; у каждого члена отряда есть свой уровень, здоровье и очки мутаций.
 
-A Switch save from an emulator or a dump (bf3game*.sav). Gold, play time, each character's level and experience, and the cylinder, gem and collectible amounts.
-= Сохранение Switch из эмулятора или дампа (bf3game*.sav). Золото, время игры, уровень и опыт каждого персонажа, а также количества цилиндров, самоцветов и предметов коллекции.
-
 A Switch system_data.bin (decrypted). Gold, tickets, hammers, snacks, SP and the spirit board item counts.
 = Файл Switch system_data.bin (расшифрованный). Золото, билеты, молотки, закуски, SP и количества предметов духовной доски.
 
@@ -7668,9 +7665,6 @@ Gear is shown with its slot, marks and serial check; its parts need the game's i
 
 Gearbox damage
 = Повреждение коробки передач
-
-Gem crystals
-= Кристаллы самоцветов
 
 Geralt of Rivia
 = Geralt of Rivia
@@ -16512,9 +16506,6 @@ Close the emulator first. The save is the decrypted system0.dat.
 Close the emulator first. The save is the decrypted system_data.bin.
 = Сначала закройте эмулятор. Сохранение — это расшифрованный system_data.bin.
 
-Close the game first. Item names are not stored in the save, so items show by id; amounts above 99 are not allowed because the game caps stacks there.
-= Сначала закройте игру. Названия предметов не хранятся в сохранении, поэтому предметы показаны по id; количество больше 99 недопустимо, так как игра ограничивает стопки этим значением.
-
 Close the game or emulator first. Weapons, armour and key items are not edited. Item names show in English.
 = Сначала закройте игру или эмулятор. Оружие, броня и ключевые предметы не редактируются. Названия предметов показаны на английском.
 
@@ -17827,9 +17818,6 @@ Change perk ranks
 Charm {0}
 = Амулет {0}
 
-Consumables, key items and cosmetics you carry; 99 at most of each.
-= Расходуемые предметы, ключевые предметы и косметика, которые у вас есть; не более 99 каждого.
-
 Cycle {0}  ·  {1} duplicants  ·  Oxygen Not Included
 = Цикл {0}  ·  дубликантов: {1}  ·  Oxygen Not Included
 
@@ -17886,9 +17874,6 @@ Upgrade and selling materials; 99 is the most of one the game holds.
 
 Vehicles ({0})
 = Транспорт ({0})
-
-Weapons you own and their level (1–4); upgrading needs no materials once set here.
-= Ваше оружие и его уровень (1–4); после установки здесь для улучшения материалы не нужны.
 
 age {0}
 = возраст {0}
@@ -28585,9 +28570,6 @@ Game screen: gold, level, experience, HP, MP, knife and clock upgrades, the seve
 Game screen: gold, level, experience, the four attributes and the attribute and passive skill points to spend, difficulty and league, from a character file. Checked on a public save
 = Экран игры: золото, уровень, опыт, четыре атрибута и очки атрибутов и пассивных навыков для распределения, сложность и лига из файла персонажа. Проверено на публичном сохранении
 
-Game screen: gold, play time, every character's level, experience and bonus experience, and the amounts of ether cylinders, gem crystals and collectibles (by id, up to the game's stack size). Checked on a public save
-= Экран игры: золото, время игры, уровень, опыт и бонусный опыт каждого персонажа, а также количество эфирных цилиндров, кристаллов самоцветов и коллекционных предметов (по id, до размера стопки игры). Проверено на публичном сохранении
-
 Game screen: gold, popularity, karma, experience and the whole inventory (ingredients, crafted potions). The .pcsave is decoded to JSON and encoded again on save. Checked on a public save
 = Экран игры: золото, популярность, карма, опыт и весь инвентарь (ингредиенты, сваренные зелья). Файл .pcsave декодируется в JSON и снова кодируется при сохранении. Проверено на публичном сохранении
 
@@ -28743,9 +28725,6 @@ Game screen: money, coins, Battle Points, badges and the difficulty; every Poké
 
 Game screen: money, each ranger's level, XP, hit points, attributes, skills by name and unspent points, item quantities, fame and faction reputation; unpacked (LZF) and packed again on save.
 = Экран игры: деньги, а также уровень, XP, очки здоровья, атрибуты, навыки по названиям и нераспределённые очки каждого рейнджера, количества предметов, слава и репутация фракций; распаковывается (LZF) и снова упаковывается при сохранении.
-
-Game screen: money, experience (with the level it gives), item and material counts, weapon levels, and Max crafting materials. Checked on a real save
-= Экран игры: деньги, опыт (с уровнем, который он даёт), количество предметов и материалов, уровни оружия и «Максимум материалов для крафта». Проверено на настоящем сохранении
 
 Game screen: money, experience and skill orbs for each of the five playable characters. The save has no checksum. Checked on a public save
 = Экран игры: деньги, опыт и сферы навыков каждого из пяти играбельных персонажей. У сохранения нет контрольной суммы. Проверено на публичном сохранении
@@ -40415,6 +40394,78 @@ Magic and abilities
 Learn all magic
 = Выучить всю магию
 
+Learn all abilities
+= Выучить все способности
+
+Close the game first. Weapons, gear and abilities added here still have to be equipped in the game's menu.
+= Сначала закройте игру. Добавленное здесь оружие, снаряжение и способности нужно ещё надеть в меню игры.
+
+Game screen: gold, Nopon Coins, ether cylinders, every character's level and experience, class ranks and unlocks, gem levels, collectibles and accessories by name, and Max crafting materials (99 each)
+= Экран игры: золото, монеты нопонов, эфирные цилиндры, уровень и опыт каждого персонажа, ранги и открытие классов, уровни самоцветов, коллекционные предметы и аксессуары по названиям и максимум материалов для крафта (по 99)
+
+Game screen: money, experience (with the level it gives), every item and material by name, weapons and their levels, plug-in chips, and Max crafting materials
+= Экран игры: деньги, опыт (с уровнем, который он даёт), все предметы и материалы по названиям, оружие и его уровни, чипы и максимум материалов для крафта
+
+Class ranks
+= Ранги классов
+
+Nopon Coins (Silver)
+= Монеты нопонов (серебро)
+
+Nopon Coins (Gold)
+= Монеты нопонов (золото)
+
+A Switch save from an emulator or a dump (bf3game*.sav).
+= Сохранение Switch из эмулятора или дампа (bf3game*.sav).
+
+Sets everything gem recipes use to 99, the most the game holds. Quest items are left alone.
+= Ставит 99, максимум в игре, всему, что нужно для создания самоцветов. Предметы заданий не меняются.
+
+Set a class at 0 to 1 to unlock it. Ranks stop at 10 until the class is ascended in the game, then at 20. Classes nobody has yet come with their hero.
+= Поставьте 1 вместо 0, чтобы открыть класс. Ранг ограничен 10, пока класс не возвышен в игре, затем 20. Классы, которых ещё ни у кого нет, приходят со своим героем.
+
+Set A
+= Набор A
+
+Set B
+= Набор B
+
+Set C
+= Набор C
+
+Set a weapon you don't have to 1 to get it. The highest level is 4. Weapons the story hands out are listed once you have them.
+= Поставьте 1 у оружия, которого у вас нет, чтобы получить его. Высший уровень — 4. Сюжетное оружие появляется в списке, когда оно у вас есть.
+
+Recovery items and boosts go from 0 to 99. Key items and cosmetics show once you have them.
+= Лечащие и усиливающие предметы — от 0 до 99. Ключевые и косметические предметы появляются, когда они у вас есть.
+
+Lowest storage cost for all chips
+= Минимальный размер всех чипов
+
+Gives every chip the smallest storage cost its level can have, so more of them fit.
+= Даёт каждому чипу наименьший размер для его уровня, чтобы их поместилось больше.
+
+{0} of {1} chips
+= Чипов: {0} из {1}
+
+Add a chip
+= Добавить чип
+
+Chip
+= Чип
+
+Storage cost
+= Размер
+
+Installed in
+= Установлен в
+
+Plug-in chips
+= Чипы
+
+Levels go from 0 to 8. An installed chip can only grow into room the set already uses, so take it out in the game first.
+= Уровни — от 0 до 8. Установленный чип может вырасти только в пределах места, уже занятого набором, поэтому сначала снимите его в игре.
+
 Action
 = Действие
 
@@ -40961,9 +41012,6 @@ Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ 
 
 Game screen: gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and the count of each usable item, food and synthesis material by name. Checked on public saves
 = Экран игры: гальды (также в списке сохранений), уровень, опыт, HP, TP и базовые характеристики всех девяти персонажей, а также количество каждого используемого предмета, еды и материала для синтеза по названию. Проверено на публичных сохранениях
-
-Munny, level and experience, each character's HP, MP and boosts, synthesis materials, the items already in the inventory and the consumables (which can be added). Munny earned is moved with munny so the two totals still agree.
-= Манни, уровень и опыт, HP, MP и бонусы каждого персонажа, материалы для синтеза, предметы, уже лежащие в инвентаре, и расходники (их можно добавить). Заработанные манни сдвигаются вместе с манни, чтобы обе суммы сходились.
 
 TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and how many of each usable item, food and synthesis material the party carries (0 to 99; an item set from 0 is added). Without the Grade Shop's Max 99 Items bonus the game holds only 15 of a usable item or food.
 = TLSaveData0_NN в папке remote Steam. Гальды (также в списке сохранений), уровень, опыт, HP, TP и базовые характеристики всех девяти персонажей, а также сколько у отряда каждого используемого предмета, еды и материала для синтеза (от 0 до 99; предмет, заданный с 0, добавляется). Без бонуса «Макс. 99 предметов» из магазина Grade игра хранит только 15 штук используемого предмета или еды.
