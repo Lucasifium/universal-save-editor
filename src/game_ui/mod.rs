@@ -40,6 +40,7 @@ pub mod nms;
 mod satisfactory;
 pub mod raft;
 mod raft_items;
+mod essentials_classic;
 mod infinite_fusion;
 mod pokemon;
 mod expedition33;
@@ -160,6 +161,8 @@ pub enum Game {
     TerrariaWorld,
     Pokemon,
     InfiniteFusion,
+    /// Another fan game made with Pokémon Essentials.
+    Essentials,
     Bethesda,
     Hades,
     Stardew,
@@ -277,6 +280,7 @@ impl Game {
             Game::Hades => "Hades",
             Game::LastEpoch => "Last Epoch",
             Game::InfiniteFusion => "Pok\u{00E9}mon Infinite Fusion",
+            Game::Essentials => "Pok\u{00E9}mon fan game",
             Game::Stardew => "Stardew Valley",
             Game::Minecraft => "Minecraft",
             Game::MinecraftBedrock => "Minecraft (Bedrock)",
@@ -303,7 +307,7 @@ impl Game {
     /// Name of the tab that shows the screen.
     pub fn tab_label(self) -> &'static str {
         match self {
-            Game::Pokemon | Game::InfiniteFusion => crate::i18n::tx("Trainer"),
+            Game::Pokemon | Game::InfiniteFusion | Game::Essentials => crate::i18n::tx("Trainer"),
             Game::TerrariaWorld => crate::i18n::tx("World"),
             Game::Terraria | Game::Minecraft | Game::Stardew => crate::i18n::tx("Player"),
             Game::Balatro | Game::SlayTheSpire => crate::i18n::tx("Run"),
@@ -405,7 +409,8 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         "Terraria player" => Game::Terraria,
         "Terraria world" => Game::TerrariaWorld,
         k if k.starts_with("Pok\u{00E9}mon") => Game::Pokemon,
-        crate::fmt::essentials::KIND => Game::InfiniteFusion,
+        crate::fmt::essentials::KIND if crate::fmt::essentials::is_infinite_fusion(root) => Game::InfiniteFusion,
+        crate::fmt::essentials::KIND | crate::fmt::essentials_classic::KIND => Game::Essentials,
         "Fallout 1 save" | "Fallout 2 save" => Game::Fallout12,
         "Deus Ex map save" | "Deus Ex save info" => Game::DeusEx,
         k if (k.starts_with("Skyrim") || k.starts_with("Fallout") || k.starts_with("Enderal")) && has("/Save") => Game::Bethesda,
@@ -851,6 +856,8 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::TerrariaWorld => terraria_world::show(ui, cx),
         Game::Pokemon => pokemon::show(ui, cx),
         Game::InfiniteFusion => infinite_fusion::show(ui, cx),
+        Game::Essentials if crate::fmt::essentials_classic::parts(cx.root).is_some() => essentials_classic::show(ui, cx),
+        Game::Essentials => infinite_fusion::show(ui, cx),
         Game::Bethesda => dashboards::bethesda(ui, cx),
         Game::Hades => dashboards::hades(ui, cx),
         Game::Stardew => dashboards::stardew(ui, cx),

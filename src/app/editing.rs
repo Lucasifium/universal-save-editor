@@ -193,7 +193,10 @@ impl App {
                 // Undo/redo only restores values that were valid before, so this can't fail.
                 let _ = self.set_value(ptr, if undo { before.clone() } else { after.clone() });
                 if let Some(Doc { content: Content::Tree(t), .. }) = &mut self.doc {
-                    t.take_derived();
+                    // What followed from the change is put back as it was, not worked out again.
+                    for (p, was, _) in t.take_derived() {
+                        t.set_plain(&p, was);
+                    }
                     for (p, b, a) in extra.iter() {
                         t.set_plain(p, if undo { b.clone() } else { a.clone() });
                     }

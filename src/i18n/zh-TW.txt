@@ -997,6 +997,21 @@ Loyalty fills from 0 to 100, then the follower is ready to level up. A follower 
 Remove {0}
 = 移除{0}
 
+Poké Ball
+= 精靈球
+
+Turning this off leaves the Pokémon that is the head.
+= 關閉後會保留作為頭部的寶可夢。
+
+Move
+= 招式
+
+PP Ups
+= PP提升劑
+
+Add a move
+= 新增招式
+
 Add a trait…
 = 新增特質…
 
@@ -8508,9 +8523,6 @@ Moves
 Moves, dream nail and travel
 = 招式、夢之釘與旅行
 
-Moves: {0}
-= 招式:{0}
-
 Moxie XP
 = Moxie 經驗
 
@@ -11982,6 +11994,12 @@ Untrained skills aren't written in the save, so they can't be raised here (spend
 
 Up to 999 of each item. Items you don't have yet can't be added here.
 = 每種物品最多999個。尚未擁有的物品無法在此新增。
+
+Item to add
+= 要新增的物品
+
+Up to 999 of each item.
+= 每種物品最多999個。
 
 Upgrade count
 = 升級數量
@@ -17605,9 +17623,6 @@ EVs in all: {0} of 510
 Factions ({0})
 = 勢力 ({0})
 
-Holds {0}
-= 攜帶 {0}
-
 How many are in each stack (items that don't stack are 1). Names are the item's record (folder: file name).
 = 每組的數量（不可堆疊的物品為 1）。名稱為物品的記錄（資料夾：檔名）。
 
@@ -17730,9 +17745,6 @@ east
 
 game version {0}
 = 遊戲版本 {0}
-
-head #{0}, body #{1}
-= 頭 #{0}，身體 #{1}
 
 holding the {0}
 = 手持{0}
@@ -28318,8 +28330,14 @@ Game screen: money, HP and Kiryu's five experience pools; decrypted, with its ch
 Game screen: money, camping supplies and each character's experience, attribute and talent points, attributes and skills. The save's zip is repacked; the rest of its data is kept. Checked on a public save
 = 遊戲畫面：金錢、露營補給，以及每位角色的經驗、屬性點和天賦點、屬性和技能。存檔的 zip 會被重新打包；其餘資料保持不變。已在公開存檔上檢查
 
-Game screen: money, coins, Battle Points, badges and the difficulty; every Pokémon in the party and PC boxes (fusions shown with their head and body) with level and Exp. kept in step, nature, shiny, happiness, IVs and EVs, and stats worked out again with the game's own formula; and how many of each item is in the bag. Checked on real saves (game versions 5 and 6)
-= 遊戲畫面：金錢、硬幣、Battle Points、徽章和難度；隊伍和 PC 箱子中的每隻 Pokémon（融合體會顯示其頭部和身體），其等級和經驗值會同步更新，另有性格、閃光、親密度、個體值和努力值，屬性值按遊戲自身的公式重新計算；以及背包中每種物品的數量。已在真實存檔（遊戲版本 5 和 6）上檢查
+%USERPROFILE%\Saved Games\<game> (newer ones %APPDATA%\<game>)
+= %USERPROFILE%\Saved Games\<game> (較新的 %APPDATA%\<game>)
+
+Game screen: money, coins and badges; every Pokémon in the party and PC boxes with its nickname, level, Exp. Points, happiness, IVs, EVs and PP; and how many of each item is in the bag. Works with fan games made with Pokémon Essentials that save to Game.rxdata, older versions included
+= 遊戲畫面：金錢、硬幣和徽章；隊伍和 PC 箱子中每隻寶可夢的暱稱、等級、經驗值、親密度、個體值、努力值和 PP；以及背包中每種物品的數量。適用於以 Pokémon Essentials 製作、存檔為 Game.rxdata 的同人遊戲，包括舊版本
+
+Game screen: money, coins, Battle Points, badges and the difficulty; every Pokémon in the party and PC boxes, with its species or the head and body of its fusion, nickname, level, nature, Ability, shiny, held item, moves, IVs and EVs, with the stats kept in step; and the bag, where you can change counts and add or remove items
+= 遊戲畫面：金錢、硬幣、Battle Points、徽章和難度；隊伍和 PC 箱子中的每隻寶可夢，包括種類或融合體的頭部和身體、暱稱、等級、性格、特性、閃光、攜帶物品、招式、個體值和努力值，能力值會隨之更新；以及背包，可修改數量、新增或移除物品
 
 Game screen: money, each ranger's level, XP, hit points, attributes, skills by name and unspent points, item quantities, fame and faction reputation; unpacked (LZF) and packed again on save.
 = 遊戲畫面：金錢、每位遊俠的等級、XP、生命值、屬性、按名稱列出的技能和未分配點數、物品數量、名望和派系聲望；會解包（LZF），並在儲存時重新打包。
@@ -40811,6 +40829,18 @@ Learn
 
 Learn ability
 = 學習技能
+
+Pokémon fan game
+= 寶可夢同人遊戲
+
+The save only keeps the number of each item. The names are in the game's own files.
+= 存檔只保存每種物品的編號，名稱在遊戲自己的檔案裡。
+
+Pokémon number {0}
+= 寶可夢編號 {0}
+
+This Pokémon isn't one of the main games', or this game changed it, so its level isn't shown and its stats change when it next levels up.
+= 這隻寶可夢不屬於正作，或被這款遊戲改動過，因此不顯示等級，能力值會在下次升級時變化。
 
 This save is a database, which the browser version can't open. The downloaded app can.
 = 此存檔是一個資料庫，瀏覽器版無法開啟。下載版可以開啟。
