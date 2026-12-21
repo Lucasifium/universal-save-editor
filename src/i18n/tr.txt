@@ -899,6 +899,9 @@ Game screen: gold, manpower, stability, prestige, estate satisfaction, societal 
 
 # src/game_ui/screens2.rs
 
+AI
+= YZ
+
 Gold and influence are whole numbers up to 8,000,000. Civilizations you haven't met yet are listed too.
 = Altın ve nüfuz 8.000.000'a kadar tam sayıdır. Henüz karşılaşmadığınız uygarlıklar da listelenir.
 

@@ -1161,7 +1161,7 @@ pub fn civ6(ui: &mut Ui, cx: &mut GameCtx) {
 pub fn civ7(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(170, 125, 70);
     let mut sub = vec![cx.int("/Game/Turn").map(|t| trf("Turn {0}", &[&t])).unwrap_or_default()];
-    for k in ["Age", "Speed", "Map size", "Difficulty"] {
+    for k in ["Era", "Speed", "Map size", "Difficulty"] {
         if let Some(v) = cx.text(&format!("/Game/{k}")) {
             sub.push(format!("{}: {v}", crate::i18n::tr_any(k)));
         }

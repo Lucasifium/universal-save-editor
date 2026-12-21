@@ -899,6 +899,9 @@ Game screen: gold, manpower, stability, prestige, estate satisfaction, societal 
 
 # src/game_ui/screens2.rs
 
+AI
+= KI
+
 Gold and influence are whole numbers up to 8,000,000. Civilizations you haven't met yet are listed too.
 = Gold und Einfluss sind ganze Zahlen bis 8.000.000. Zivilisationen, denen Sie noch nicht begegnet sind, stehen ebenfalls in der Liste.
 

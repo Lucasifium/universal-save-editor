@@ -899,6 +899,9 @@ Game screen: gold, manpower, stability, prestige, estate satisfaction, societal 
 
 # src/game_ui/screens2.rs
 
+AI
+= AI
+
 Gold and influence are whole numbers up to 8,000,000. Civilizations you haven't met yet are listed too.
 = 금과 영향력은 8,000,000까지의 정수입니다. 아직 만나지 않은 문명도 표시됩니다.
 

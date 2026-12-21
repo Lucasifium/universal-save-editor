@@ -272,7 +272,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     if let Some(t) = number(h, &game, TURN) {
         about.insert("Turn".into(), t.into());
     }
-    for (label, marker, prefix) in [("Age", AGE, "AGE_"), ("Speed", SPEED, "GAMESPEED_"), ("Map size", MAP_SIZE, "MAPSIZE_"), ("Difficulty", DIFFICULTY, "DIFFICULTY_")] {
+    for (label, marker, prefix) in [("Era", AGE, "AGE_"), ("Speed", SPEED, "GAMESPEED_"), ("Map size", MAP_SIZE, "MAPSIZE_"), ("Difficulty", DIFFICULTY, "DIFFICULTY_")] {
         if let Some(t) = text(h, &game, marker) {
             about.insert(label.into(), pretty(&t, prefix).into());
         }
