@@ -10070,8 +10070,8 @@ Reputation (x10)
 Reputation points
 = 평판 포인트
 
-Reputation runs from -25000 (nemesis) to 25000 (revered, the most). "Faction N" are factions the editor has no name for.
-= 평판은 -25000(숙적)에서 25000(존경받음, 최고)까지입니다. "Faction N"은 편집기에 이름이 없는 진영입니다.
+Reputation runs from -20000 (nemesis) to 25000 (revered, the most). "Faction N" are factions the editor has no name for.
+= 평판은 -20000(숙적)에서 25000(존경받음, 최고)까지입니다. "Faction N"은 편집기에 이름이 없는 진영입니다.
 
 Requiem of Spirit
 = Requiem of Spirit
@@ -42457,3 +42457,13 @@ Dragon Age: Inquisition
 
 Game screen: gold, power, influence, perk points and shards, each party member's experience and ability points, and the stack sizes of the crafting materials, research items and valuables in the inventory. Materials you don't have can be added.
 = 게임 화면: 골드, 권력, 영향력, 특전 포인트, 파편, 각 파티원의 경험치와 능력 포인트, 인벤토리의 제작 재료, 연구 아이템, 귀중품 개수. 없는 재료도 추가할 수 있습니다.
+
+# Titan Quest
+Masteries allowed
+= 허용된 마스터리 수
+
+Skill points bought back
+= 되산 기술 점수
+
+The game allows two masteries, the second from level 8. Each skill point bought back makes the next one cost more, so 0 brings the price back to the start.
+= 마스터리는 두 개까지 고를 수 있으며 두 번째는 레벨 8부터입니다. 기술 점수를 되살 때마다 다음 비용이 오르므로 0으로 하면 처음 가격으로 돌아갑니다.

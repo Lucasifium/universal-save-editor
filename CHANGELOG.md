@@ -63,7 +63,8 @@
 - The Sims 4: set a Sim's job level.
 - Blasphemous: add or take out prayers and relics.
 - Final Fantasy I, III and IV Pixel Remaster: characters can learn and forget spells.
-- Titan Quest: change the kill and death counters.
+- Titan Quest: change the kill and death counters, how many masteries a character may pick, and what buying skill points back costs. The masteries show by name.
+- Grim Dawn: factions, classes and masteries show by name.
 - Deltarune: items, gear, storage and spells are listed by name, including in Chapter 2 and later.
 - Minecraft Java and Bedrock: fill empty slots, swap or remove items, and add or remove enchantments in the inventory, armour slots and ender chest. The player's position, the game rules and a Repair all items button are new too.
 - Skyrim: set health, magicka, stamina, carry weight and dragon souls, and learn spells from a list sorted by school.

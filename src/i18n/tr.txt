@@ -10070,8 +10070,8 @@ Reputation (x10)
 Reputation points
 = İtibar puanları
 
-Reputation runs from -25000 (nemesis) to 25000 (revered, the most). "Faction N" are factions the editor has no name for.
-= İtibar -25000 (düşman) ile 25000 (saygı duyulan, en yüksek) arasındadır. "Faction N", düzenleyicinin adını bilmediği hiziplerdir.
+Reputation runs from -20000 (nemesis) to 25000 (revered, the most). "Faction N" are factions the editor has no name for.
+= İtibar -20000 (düşman) ile 25000 (saygı duyulan, en yüksek) arasındadır. "Faction N", düzenleyicinin adını bilmediği hiziplerdir.
 
 Requiem of Spirit
 = Requiem of Spirit
@@ -42292,3 +42292,13 @@ Dragon Age: Inquisition
 
 Game screen: gold, power, influence, perk points and shards, each party member's experience and ability points, and the stack sizes of the crafting materials, research items and valuables in the inventory. Materials you don't have can be added.
 = Oyun ekranı: altın, güç, nüfuz, avantaj puanları ve parçalar, her grup üyesinin deneyimi ve yetenek puanları, envanterdeki üretim malzemelerinin, araştırma eşyalarının ve değerli eşyaların sayıları. Sahip olmadığın malzemeler eklenebilir.
+
+# Titan Quest
+Masteries allowed
+= İzin verilen ustalıklar
+
+Skill points bought back
+= Geri alınan yetenek puanları
+
+The game allows two masteries, the second from level 8. Each skill point bought back makes the next one cost more, so 0 brings the price back to the start.
+= Oyun iki ustalığa izin verir, ikincisi 8. seviyeden itibaren açılır. Geri alınan her yetenek puanı sonrakini pahalılaştırır, 0 yapmak fiyatı başa döndürür.

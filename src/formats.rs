@@ -1516,7 +1516,8 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
             if data.len() != sizes.iter().map(|&n| n as usize).sum::<usize>() {
                 // The Witcher 3's chunks are all as big as the first, except the last.
                 // Cyberpunk's section table holds positions in the data, so it stays the same size.
-                let full = sizes[0] as usize;
+                // A lone chunk is that last one, so the size the game uses stands in for it.
+                let full = if sizes.len() == 1 { sizes[0].max(0x10_0000) } else { sizes[0] } as usize;
                 let room = (prefix.len() - fzlc - 12) / 12;
                 if *tagged || full == 0 || data.is_empty() || data.len().div_ceil(full) > room {
                     return Err("this save's data can't change size".into());

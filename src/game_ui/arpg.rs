@@ -72,7 +72,7 @@ fn subtitle(parts: Vec<String>) -> String {
 pub fn grim_dawn(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(201, 124, 44);
     let name = cx.text("/Character/Name").filter(|n| !n.is_empty()).unwrap_or_else(|| "Character".into());
-    let mut sub = vec![cx.text("/Character/Class tag").unwrap_or_default()];
+    let mut sub = vec![cx.text("/Character/Class").unwrap_or_default()];
     if cx.flag("/Character/Hardcore") {
         sub.push(crate::i18n::tr("Hardcore").into());
     }
@@ -141,6 +141,9 @@ pub fn grim_dawn(ui: &mut Ui, cx: &mut GameCtx) {
         _ => vec![],
     };
     if !factions.is_empty() {
+        // The unnamed ones last.
+        let (unnamed, mut factions): (Vec<_>, Vec<_>) = factions.into_iter().partition(|f| f.starts_with("Faction "));
+        factions.extend(unnamed);
         panel(ui, "Factions", |ui| {
             for f in &factions {
                 let base = join("/Factions", f);
@@ -150,7 +153,7 @@ pub fn grim_dawn(ui: &mut Ui, cx: &mut GameCtx) {
                     cx.compact(ui, &join(&base, "Unlocked"), 70.0);
                 });
             }
-            ui.weak(tr("Reputation runs from -25000 (nemesis) to 25000 (revered, the most). \"Faction N\" are factions the editor has no name for."));
+            ui.weak(tr("Reputation runs from -20000 (nemesis) to 25000 (revered, the most). \"Faction N\" are factions the editor has no name for."));
         });
     }
 }
@@ -160,7 +163,7 @@ pub fn grim_dawn(ui: &mut Ui, cx: &mut GameCtx) {
 pub fn titan_quest(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(64, 128, 196);
     let name = cx.text("/Character/Name").filter(|n| !n.is_empty()).unwrap_or_else(|| "Hero".into());
-    let sub = vec![cx.text("/Character/Class").unwrap_or_default(), cx.text("/Character/Class tag").unwrap_or_default()];
+    let sub = vec![cx.text("/Character/Masteries").unwrap_or_default()];
     hero(ui, accent, &name, &subtitle(sub), |ui| {
         for (label, p) in [("Level", "/Character/Level"), ("Experience", "/Character/Experience"), ("Gold", "/Character/Money")] {
             cx.tile(ui, label, p, accent);
@@ -176,7 +179,13 @@ pub fn titan_quest(ui: &mut Ui, cx: &mut GameCtx) {
             });
         } else {
             panel(ui, "Unspent points", |ui| {
-                cx.open_attributes(ui, &[("Attribute points", "/Points/Attribute points"), ("Skill points", "/Points/Skill points")]);
+                cx.open_attributes(ui, &[
+                    ("Attribute points", "/Points/Attribute points"),
+                    ("Skill points", "/Points/Skill points"),
+                    ("Masteries allowed", "/Points/Masteries allowed"),
+                    ("Skill points bought back", "/Points/Skill points bought back"),
+                ]);
+                ui.weak(tr("The game allows two masteries, the second from level 8. Each skill point bought back makes the next one cost more, so 0 brings the price back to the start."));
             });
             panel(ui, "Record", |ui| {
                 cx.open_attributes(ui, &[("Kills", "/Statistics/Kills"), ("Deaths", "/Statistics/Deaths")]);

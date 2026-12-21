@@ -3361,17 +3361,26 @@ pub fn inquisition(ui: &mut Ui, cx: &mut GameCtx) {
     let party = keys_of(cx, &base);
     if !party.is_empty() {
         panel(ui, "Party", |ui| {
-            egui::Grid::new("dai_party").striped(true).spacing([12.0, 4.0]).show(ui, |ui| {
-                ui.strong("");
-                ui.strong(tr("Experience"));
-                ui.strong(tr("Ability points"));
-                ui.end_row();
-                for n in &party {
-                    let p = join(&base, n);
-                    ui.label(tr_any(n));
-                    cx.compact(ui, &join(&p, "Experience"), 80.0);
-                    cx.compact(ui, &join(&p, "Ability points"), 60.0);
-                    ui.end_row();
+            // Two tables side by side where they fit.
+            let tables = if ui.available_width() >= 760.0 { 2 } else { 1 };
+            ui.horizontal_top(|ui| {
+                for (i, part) in party.chunks(party.len().div_ceil(tables)).enumerate() {
+                    if i > 0 {
+                        ui.add_space(32.0);
+                    }
+                    egui::Grid::new(("dai_party", i)).striped(true).spacing([16.0, 4.0]).show(ui, |ui| {
+                        ui.strong("");
+                        ui.strong(tr("Experience"));
+                        ui.strong(tr("Ability points"));
+                        ui.end_row();
+                        for n in part {
+                            let p = join(&base, n);
+                            ui.label(tr_any(n));
+                            cx.compact(ui, &join(&p, "Experience"), 100.0);
+                            cx.compact(ui, &join(&p, "Ability points"), 80.0);
+                            ui.end_row();
+                        }
+                    });
                 }
             });
             ui.weak(tr("Ability points are the ones not spent yet."));

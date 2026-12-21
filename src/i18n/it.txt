@@ -10070,8 +10070,8 @@ Reputation (x10)
 Reputation points
 = Punti reputazione
 
-Reputation runs from -25000 (nemesis) to 25000 (revered, the most). "Faction N" are factions the editor has no name for.
-= La reputazione va da -25000 (nemesi) a 25000 (venerato, il massimo). «Faction N» sono fazioni per cui l'editor non ha un nome.
+Reputation runs from -20000 (nemesis) to 25000 (revered, the most). "Faction N" are factions the editor has no name for.
+= La reputazione va da -20000 (nemesi) a 25000 (venerato, il massimo). «Faction N» sono fazioni per cui l'editor non ha un nome.
 
 Requiem of Spirit
 = Requiem of Spirit
@@ -42455,3 +42455,13 @@ Dragon Age: Inquisition
 
 Game screen: gold, power, influence, perk points and shards, each party member's experience and ability points, and the stack sizes of the crafting materials, research items and valuables in the inventory. Materials you don't have can be added.
 = Schermata del gioco: oro, potere, influenza, punti vantaggio e frammenti, esperienza e punti abilità di ogni membro del gruppo, e le quantità di materiali di fabbricazione, oggetti di ricerca e oggetti di valore nell'inventario. Si possono aggiungere i materiali che non hai.
+
+# Titan Quest
+Masteries allowed
+= Maestrie consentite
+
+Skill points bought back
+= Punti abilità riscattati
+
+The game allows two masteries, the second from level 8. Each skill point bought back makes the next one cost more, so 0 brings the price back to the start.
+= Il gioco consente due maestrie, la seconda dal livello 8. Ogni punto abilità riscattato rende più caro il successivo, quindi con 0 il prezzo torna quello iniziale.

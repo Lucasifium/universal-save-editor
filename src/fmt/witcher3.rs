@@ -619,7 +619,8 @@ impl Tables {
         }
         let roots = u32_at(d, rb + 2)?;
         let n = u32_at(d, sc + 2)?;
-        if rb + 6 + 6 * roots != names.at || sc + 6 + 8 * n + 6 != d.len() {
+        let fits = |head: usize, each: usize, count: usize, end: usize| count.checked_mul(each).and_then(|b| b.checked_add(head)) == Some(end);
+        if !fits(rb + 6, 6, roots, names.at) || !fits(sc + 12, 8, n, d.len()) {
             return None;
         }
         let parts = (0..n).map(|k| Some((u32_at(d, sc + 6 + 8 * k)?.checked_sub(names.base)?, u32_at(d, sc + 10 + 8 * k)?))).collect::<Option<_>>()?;

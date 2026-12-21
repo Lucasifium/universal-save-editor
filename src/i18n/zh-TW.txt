@@ -10052,8 +10052,8 @@ Reputation (x10)
 Reputation points
 = 聲望點數
 
-Reputation runs from -25000 (nemesis) to 25000 (revered, the most). "Faction N" are factions the editor has no name for.
-= 聲望範圍為 -25000(死敵)至 25000(崇敬，最高)。「Faction N」是編輯器不知道名稱的勢力。
+Reputation runs from -20000 (nemesis) to 25000 (revered, the most). "Faction N" are factions the editor has no name for.
+= 聲望範圍為 -20000(死敵)至 25000(崇敬，最高)。「Faction N」是編輯器不知道名稱的勢力。
 
 Requiem of Spirit
 = Requiem of Spirit
@@ -42287,3 +42287,13 @@ Dragon Age: Inquisition
 
 Game screen: gold, power, influence, perk points and shards, each party member's experience and ability points, and the stack sizes of the crafting materials, research items and valuables in the inventory. Materials you don't have can be added.
 = 遊戲畫面：金幣、勢力、影響力、特長點和碎片，每名隊員的經驗值和技能點，以及物品欄中製作材料、研究物品和貴重物品的數量。可以加入你沒有的材料。
+
+# Titan Quest
+Masteries allowed
+= 可選專精數
+
+Skill points bought back
+= 已贖回的技能點
+
+The game allows two masteries, the second from level 8. Each skill point bought back makes the next one cost more, so 0 brings the price back to the start.
+= 遊戲允許選擇兩個專精，第二個從 8 級開始。每贖回一個技能點，下一個就更貴，設為 0 可恢復最初的價格。

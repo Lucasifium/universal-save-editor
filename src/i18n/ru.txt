@@ -10070,8 +10070,8 @@ Reputation (x10)
 Reputation points
 = Очки репутации
 
-Reputation runs from -25000 (nemesis) to 25000 (revered, the most). "Faction N" are factions the editor has no name for.
-= Репутация варьируется от -25000 (враг) до 25000 (почитаемый, максимум). «Faction N» — фракции, для которых у редактора нет названия.
+Reputation runs from -20000 (nemesis) to 25000 (revered, the most). "Faction N" are factions the editor has no name for.
+= Репутация варьируется от -20000 (враг) до 25000 (почитаемый, максимум). «Faction N» — фракции, для которых у редактора нет названия.
 
 Requiem of Spirit
 = Requiem of Spirit
@@ -42292,3 +42292,13 @@ Dragon Age: Inquisition
 
 Game screen: gold, power, influence, perk points and shards, each party member's experience and ability points, and the stack sizes of the crafting materials, research items and valuables in the inventory. Materials you don't have can be added.
 = Экран игры: золото, сила, влияние, очки преимуществ и осколки, опыт и очки способностей каждого члена отряда, а также количество материалов для ремесла, предметов для исследований и ценностей в инвентаре. Можно добавить материалы, которых у вас нет.
+
+# Titan Quest
+Masteries allowed
+= Доступно мастерств
+
+Skill points bought back
+= Выкуплено очков умений
+
+The game allows two masteries, the second from level 8. Each skill point bought back makes the next one cost more, so 0 brings the price back to the start.
+= В игре можно выбрать два мастерства, второе — с 8-го уровня. Каждое выкупленное очко умений делает следующее дороже, поэтому 0 возвращает начальную цену.

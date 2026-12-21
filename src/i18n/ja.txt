@@ -10048,8 +10048,8 @@ Reputation (x10)
 Reputation points
 = 評判ポイント
 
-Reputation runs from -25000 (nemesis) to 25000 (revered, the most). "Faction N" are factions the editor has no name for.
-= 評判は-25000(宿敵)から25000(崇拝、最大)までです。「Faction N」はエディターが名前を把握していない勢力です。
+Reputation runs from -20000 (nemesis) to 25000 (revered, the most). "Faction N" are factions the editor has no name for.
+= 評判は-20000(宿敵)から25000(崇拝、最大)までです。「Faction N」はエディターが名前を把握していない勢力です。
 
 Requiem of Spirit
 = Requiem of Spirit
@@ -42442,3 +42442,13 @@ Dragon Age: Inquisition
 
 Game screen: gold, power, influence, perk points and shards, each party member's experience and ability points, and the stack sizes of the crafting materials, research items and valuables in the inventory. Materials you don't have can be added.
 = ゲーム画面：ゴールド、パワー、影響力、特典ポイント、シャード、パーティ各メンバーの経験値とアビリティポイント、インベントリのクラフト素材、研究アイテム、貴重品の個数。持っていない素材も追加できます。
+
+# Titan Quest
+Masteries allowed
+= 選択可能なマスタリー数
+
+Skill points bought back
+= 買い戻したスキルポイント
+
+The game allows two masteries, the second from level 8. Each skill point bought back makes the next one cost more, so 0 brings the price back to the start.
+= マスタリーは2つまで選べ、2つ目はレベル8からです。スキルポイントを買い戻すたびに次の費用が上がるので、0にすると最初の価格に戻ります。
