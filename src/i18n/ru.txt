@@ -36796,6 +36796,15 @@ Game screen (read only): the game version, scenario and mods from the save's lev
 = Экран игры (только чтение): версия игры, сценарий и моды из level-init.dat сохранения (Factorio 2.x). Ничего не редактируется. Проверено на публичном сохранении
 
 # src/game_ui/dashboards.rs (Skyrim / Fallout 4 text encoding)
+Tick a spell to learn it, as if the character had read its spell tome. Known spells stay ticked and can't be forgotten here.
+= Отметьте заклинание, чтобы выучить его, как будто персонаж прочитал его том. Известные заклинания остаются отмеченными, забыть их здесь нельзя.
+
+The character's own values, before gear and perks. Health, magicka and stamina start at 100, and one of them grows by 10 at each level. The game adds 5 to the carry weight for every level put into stamina.
+= Собственные значения персонажа без снаряжения и способностей. Здоровье, магия и запас сил начинаются со 100, и с каждым уровнем одно из них растёт на 10. За каждый уровень, вложенный в запас сил, игра добавляет 5 к переносимому весу.
+
+spell name
+= название заклинания
+
 
 Text encoding
 = Кодировка текста
@@ -39000,6 +39009,15 @@ Dragon Age II
 = Dragon Age II
 
 # src/fmt/bethesda.rs
+Health, magicka, stamina, carry weight and dragon souls can be changed, and spells can be learned.
+= Можно изменить здоровье, магию, запас сил, переносимый вес и души драконов, а также выучить заклинания.
+
+Carry weight
+= Переносимый вес
+
+Dragon souls
+= Души драконов
+
 
 Arrows and bolts
 = Стрелы и болты

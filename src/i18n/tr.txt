@@ -36796,6 +36796,15 @@ Game screen (read only): the game version, scenario and mods from the save's lev
 = Oyun ekranı (salt okunur): kaydın level-init.dat dosyasındaki oyun sürümü, senaryo ve modlar (Factorio 2.x). Hiçbir şey düzenlenmez. Herkese açık bir kayıtta denetlendi
 
 # src/game_ui/dashboards.rs (Skyrim / Fallout 4 text encoding)
+Tick a spell to learn it, as if the character had read its spell tome. Known spells stay ticked and can't be forgotten here.
+= Bir büyüyü öğrenmek için işaretleyin; karakter büyü kitabını okumuş gibi olur. Bilinen büyüler işaretli kalır ve burada unutturulamaz.
+
+The character's own values, before gear and perks. Health, magicka and stamina start at 100, and one of them grows by 10 at each level. The game adds 5 to the carry weight for every level put into stamina.
+= Karakterin ekipman ve yetenekler hariç kendi değerleri. Sağlık, magicka ve dayanıklılık 100'den başlar ve her seviyede biri 10 artar. Oyun, dayanıklılığa verilen her seviye için taşıma ağırlığına 5 ekler.
+
+spell name
+= büyü adı
+
 
 Text encoding
 = Metin kodlaması
@@ -39000,6 +39009,15 @@ Dragon Age II
 = Dragon Age II
 
 # src/fmt/bethesda.rs
+Health, magicka, stamina, carry weight and dragon souls can be changed, and spells can be learned.
+= Sağlık, magicka, dayanıklılık, taşıma ağırlığı ve ejderha ruhları değiştirilebilir, büyüler öğrenilebilir.
+
+Carry weight
+= Taşıma ağırlığı
+
+Dragon souls
+= Ejderha ruhları
+
 
 Arrows and bolts
 = Oklar ve cıvatalar

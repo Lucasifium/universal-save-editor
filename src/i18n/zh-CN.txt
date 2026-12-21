@@ -36847,6 +36847,15 @@ Game screen (read only): the game version, scenario and mods from the save's lev
 = 游戏界面（只读）：存档 level-init.dat 中的游戏版本、剧本和模组（Factorio 2.x）。不做任何编辑。已用公开存档检查
 
 # src/game_ui/dashboards.rs (Skyrim / Fallout 4 text encoding)
+Tick a spell to learn it, as if the character had read its spell tome. Known spells stay ticked and can't be forgotten here.
+= 勾选咒语即可学会，如同角色读过对应的咒语书。已学会的咒语保持勾选，不能在这里遗忘。
+
+The character's own values, before gear and perks. Health, magicka and stamina start at 100, and one of them grows by 10 at each level. The game adds 5 to the carry weight for every level put into stamina.
+= 角色自身的数值，不含装备和技能加成。生命值、法力和耐力从 100 开始，每升一级其中一项增加 10。每次选择耐力，游戏会把负重增加 5。
+
+spell name
+= 咒语名称
+
 
 Text encoding
 = 文本编码
@@ -39051,6 +39060,15 @@ Dragon Age II
 = Dragon Age II
 
 # src/fmt/bethesda.rs
+Health, magicka, stamina, carry weight and dragon souls can be changed, and spells can be learned.
+= 可以更改生命值、法力、耐力、负重和龙魂，也可以学习咒语。
+
+Carry weight
+= 负重
+
+Dragon souls
+= 龙魂
+
 
 Arrows and bolts
 = 箭矢和弩箭

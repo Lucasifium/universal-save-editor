@@ -36798,6 +36798,15 @@ Game screen (read only): the game version, scenario and mods from the save's lev
 = Schermata di gioco (sola lettura): la versione del gioco, lo scenario e le mod dal level-init.dat del salvataggio (Factorio 2.x). Non si modifica nulla. Verificato su un salvataggio pubblico
 
 # src/game_ui/dashboards.rs (Skyrim / Fallout 4 text encoding)
+Tick a spell to learn it, as if the character had read its spell tome. Known spells stay ticked and can't be forgotten here.
+= Spunta un incantesimo per impararlo, come se il personaggio ne avesse letto il tomo. Gli incantesimi noti restano spuntati e qui non si possono dimenticare.
+
+The character's own values, before gear and perks. Health, magicka and stamina start at 100, and one of them grows by 10 at each level. The game adds 5 to the carry weight for every level put into stamina.
+= I valori propri del personaggio, senza equipaggiamento né talenti. Salute, magicka e resistenza partono da 100 e a ogni livello una di esse aumenta di 10. Il gioco aggiunge 5 al peso trasportabile per ogni livello speso in resistenza.
+
+spell name
+= nome dell'incantesimo
+
 
 Text encoding
 = Codifica del testo
@@ -39002,6 +39011,15 @@ Dragon Age II
 = Dragon Age II
 
 # src/fmt/bethesda.rs
+Health, magicka, stamina, carry weight and dragon souls can be changed, and spells can be learned.
+= Salute, magicka, resistenza, peso trasportabile e anime di drago si possono modificare e si possono imparare incantesimi.
+
+Carry weight
+= Peso trasportabile
+
+Dragon souls
+= Anime di drago
+
 
 Arrows and bolts
 = Frecce e dardi

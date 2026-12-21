@@ -112,6 +112,9 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
         if cx.get("/Caps").is_some() {
             cx.tile(ui, "Caps", "/Caps", accent);
         }
+        if cx.get("/Dragon souls").is_some() {
+            cx.tile(ui, "Dragon souls", "/Dragon souls", accent);
+        }
     });
     ui.weak(tr("The character's name, level and location are shown as the game recorded them; the values below can be edited."));
     header.picker(ui);
@@ -120,6 +123,12 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
         panel(ui, "S.P.E.C.I.A.L.", |ui| {
             object_columns(ui, cx, "beth_special", "/S.P.E.C.I.A.L.", |k| crate::i18n::tr_any(k).to_string());
             ui.weak(tr("The character's own values (books and bobbleheads included), 1 to 100. Derived values such as health and carry weight follow in the game."));
+        });
+    }
+    if cx.get("/Attributes").is_some() {
+        panel(ui, "Attributes", |ui| {
+            object_columns(ui, cx, "beth_attributes", "/Attributes", |k| crate::i18n::tr_any(k).to_string());
+            ui.weak(tr("The character's own values, before gear and perks. Health, magicka and stamina start at 100, and one of them grows by 10 at each level. The game adds 5 to the carry weight for every level put into stamina."));
         });
     }
     if cx.get("/Skills").is_some() {
@@ -149,6 +158,19 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
             super::sort_by_name(&mut rows);
             egui::ScrollArea::vertical().show_list(ui, ("beth_perks_s", t), 300.0, |ui| super::fit_rows(ui, cx, ("beth_pk", t), &rows, 90.0, 84.0));
             ui.weak(tr("The rank of each base-game perk; for a magazine, the issues read. A perk of the S.P.E.C.I.A.L. chart can be raised to its top rank (it uses no perk points, and ranks can't be taken away), and so can the issues read of a magazine whose issues all raise one perk. Level and S.P.E.C.I.A.L. requirements aren't checked. Perks from add-ons aren't listed."));
+        });
+    }
+    let schools = keys(cx, "/Spells");
+    if !schools.is_empty() {
+        panel(ui, "Spells", |ui| {
+            let shown: Vec<String> = schools.iter().map(|s| crate::i18n::tr_any(s).to_string()).collect();
+            let t = tabs(ui, "beth_spells", &shown);
+            let base = join("/Spells", &schools[t]);
+            let q = super::screens2::filter_box(ui, "beth_spells_q", tr("spell name"));
+            let mut rows: Vec<(String, String)> = keys(cx, &base).into_iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).map(|k| (k.clone(), join(&base, &k))).collect();
+            super::sort_by_name(&mut rows);
+            egui::ScrollArea::vertical().show_list(ui, ("beth_spells_s", t), 300.0, |ui| super::fit_rows(ui, cx, ("beth_sp", t), &rows, 60.0, 40.0));
+            ui.weak(tr("Tick a spell to learn it, as if the character had read its spell tome. Known spells stay ticked and can't be forgotten here."));
         });
     }
     let mut parts = keys(cx, "/Items");

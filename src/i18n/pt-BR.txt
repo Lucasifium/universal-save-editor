@@ -36767,6 +36767,15 @@ Game screen (read only): the game version, scenario and mods from the save's lev
 = Tela do jogo (só leitura): a versão do jogo, o cenário e os mods do level-init.dat do save (Factorio 2.x). Nada é editado. Verificado em um save público
 
 # src/game_ui/dashboards.rs (Skyrim / Fallout 4 text encoding)
+Tick a spell to learn it, as if the character had read its spell tome. Known spells stay ticked and can't be forgotten here.
+= Marque um feitiço para aprendê-lo, como se o personagem tivesse lido o tomo. Os feitiços conhecidos continuam marcados e não podem ser esquecidos aqui.
+
+The character's own values, before gear and perks. Health, magicka and stamina start at 100, and one of them grows by 10 at each level. The game adds 5 to the carry weight for every level put into stamina.
+= Os valores próprios do personagem, sem equipamento nem vantagens. Saúde, magicka e vigor começam em 100, e um deles aumenta 10 a cada nível. O jogo soma 5 à capacidade de carga para cada nível posto em vigor.
+
+spell name
+= nome do feitiço
+
 
 Text encoding
 = Codificação do texto
@@ -38971,6 +38980,15 @@ Dragon Age II
 = Dragon Age II
 
 # src/fmt/bethesda.rs
+Health, magicka, stamina, carry weight and dragon souls can be changed, and spells can be learned.
+= É possível alterar a saúde, a magicka, o vigor, a capacidade de carga e as almas de dragão, além de aprender feitiços.
+
+Carry weight
+= Capacidade de carga
+
+Dragon souls
+= Almas de dragão
+
 
 Arrows and bolts
 = Flechas e virotes

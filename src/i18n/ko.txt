@@ -36798,6 +36798,15 @@ Game screen (read only): the game version, scenario and mods from the save's lev
 = 게임 화면(읽기 전용): 세이브의 level-init.dat에 있는 게임 버전, 시나리오, 모드(Factorio 2.x). 아무것도 편집하지 않습니다. 공개 세이브로 확인했습니다
 
 # src/game_ui/dashboards.rs (Skyrim / Fallout 4 text encoding)
+Tick a spell to learn it, as if the character had read its spell tome. Known spells stay ticked and can't be forgotten here.
+= 주문을 선택하면 캐릭터가 주문서를 읽은 것처럼 배웁니다. 이미 아는 주문은 선택된 채로 유지되며 여기서 잊게 할 수 없습니다.
+
+The character's own values, before gear and perks. Health, magicka and stamina start at 100, and one of them grows by 10 at each level. The game adds 5 to the carry weight for every level put into stamina.
+= 장비와 퍽을 제외한 캐릭터 자체의 값입니다. 체력, 매지카, 스태미나는 100에서 시작하고 레벨이 오를 때마다 그중 하나가 10 늘어납니다. 스태미나를 고를 때마다 게임이 최대 소지 무게를 5 늘립니다.
+
+spell name
+= 주문 이름
+
 
 Text encoding
 = 텍스트 인코딩
@@ -39002,6 +39011,15 @@ Dragon Age II
 = Dragon Age II
 
 # src/fmt/bethesda.rs
+Health, magicka, stamina, carry weight and dragon souls can be changed, and spells can be learned.
+= 체력, 매지카, 스태미나, 최대 소지 무게, 드래곤 영혼을 바꿀 수 있고 주문을 배울 수 있습니다.
+
+Carry weight
+= 최대 소지 무게
+
+Dragon souls
+= 드래곤 영혼
+
 
 Arrows and bolts
 = 화살과 볼트
