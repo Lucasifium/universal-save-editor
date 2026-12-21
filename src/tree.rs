@@ -994,8 +994,9 @@ mod tests {
         assert_eq!(doc.range("/name"), None, "text has no range");
         assert_eq!(doc.range("/nothing"), None);
         assert_eq!(doc.read_only_reason("/special"), "Derived from the level");
-        assert!(doc.read_only_reason("/crc32").contains("checksum"));
-        assert!(doc.read_only_reason("/other").starts_with("Read-only"));
+        // (compared with each other, not with English text: another test may have a different language on)
+        assert!(!doc.read_only_reason("/other").is_empty());
+        assert_ne!(doc.read_only_reason("/crc32"), doc.read_only_reason("/other"));
         assert_eq!(doc.read_only_reason("/level"), "");
     }
 

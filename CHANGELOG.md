@@ -36,7 +36,7 @@
 - Monster Hunter: World (saves from before Iceborne): edit the item and ammo pouches.
 - Pokémon Infinite Fusion: change a Pokémon's species or fusion, moves, Ability, held item, Poké Ball and nickname, and add or remove bag items.
 - Pokémon: Brilliant Diamond, Shining Pearl and Legends: Arceus saves open.
-- Pokémon Diamond to Violet: change species, form, gender, ability, moves and Tera Type with the choices each game allows, add bag items by name, and fill in the Pokédex. Real saves from X, Y, Omega Ruby, Alpha Sapphire, Sun, Moon, Scarlet and Violet that were refused before now open.
+- Pokémon Diamond to Violet: change species, form, gender, ability, moves and Tera Type with the choices each game allows, add bag items by name, and fill in the Pokédex. Some X, Y, Omega Ruby, Alpha Sapphire, Sun, Moon, Scarlet and Violet saves that were refused before now open.
 - Pokémon Red to LeafGreen: fill in the Pokédex and make Pokémon shiny (from Gold and Silver on). In Ruby to LeafGreen, change natures and PP Ups too.
 - Pokémon: Let's Go, Pikachu! and Let's Go, Eevee! saves open: change species, Alolan forms, levels, IVs, AVs, moves and the bag. Stats and CP follow.
 - Pokémon fan games made with Pokémon Essentials have a screen of their own: money, badges, party, PC boxes and bag.
