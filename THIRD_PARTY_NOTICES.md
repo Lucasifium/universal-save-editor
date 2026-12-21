@@ -226,6 +226,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [CultOfTheLamb-SaveEditor (Cult of the Lamb: what each doctrine unlocks)](https://github.com/Gu-BRA/CultOfTheLamb-SaveEditor) | Fabio Barcelona, Gu-BRA | MIT |
 | [lamb-mp-decoder (Cult of the Lamb `.mp` envelope: key, IV, AES and LZ4 blocks; facts, no code)](https://github.com/matthewmmorrow/lamb-mp-decoder) | Matthew Morrow | MIT |
 | [SavePrism (Slime Rancher record framing; facts, no code)](https://github.com/huseyincancalti/saveprism) | Hüseyin Can Çaltı | MIT |
+| [SRML (Slime Rancher: the order of the player record's last lists; facts, no code)](https://github.com/SlimeRancherModding/SRML) | SlimeRancherModding | GPL-3.0 |
+| [SR2SE (Slime Rancher 2 save layout, item names, upgrade and plot numbers; facts, no code)](https://github.com/Microb4ek/SlimeRancher2-save-editor-SR2SE) | Microb4ek and SR2SE contributors | MIT |
 | [FileDBReader (Anno FileDB / BBDom layout; facts, no code)](https://github.com/anno-mods/FileDBReader) | anno-mods | facts only (no licence file; no code used) |
 | [RDAExplorer (Anno RDA 2.2 archive layout; facts, no code)](https://github.com/lysannschlegel/RDAExplorer) | lysannschlegel | facts only (no licence file; no code used) |
 | [astroneer-save (Astroneer container: magic, sizes and the 4 KiB zlib window; facts, no code)](https://github.com/NotFabii/astroneer-save-editor) | NotFabii | MIT |

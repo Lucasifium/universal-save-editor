@@ -747,6 +747,137 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Buscar de nuevo en las unidades
 
+# src/game_ui/simple/specs/part_02.rs
+
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. A slot with no item or no count is emptied, and counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.
+= Un .sav en %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher (el primer juego). Los newbucks de la pantalla de carga cambian con los tuyos. El juego recorta la energía por encima de tu máximo. Elige el objeto de un hueco por su nombre y luego pon la cantidad. Un hueco sin objeto o sin cantidad se vacía, y el juego puede recortar las cantidades mayores que tu tanque. En el mercado de plorts, 0 paga el precio completo.
+
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\MonomiPark\\SlimeRancher2; the one ending in _0 is the newest of its slot. The load screen's newbucks are changed with yours. Pick an item for a slot by name, then set its count. Extra tanks and the water tank can be added but not taken away.
+= Un .sav en %USERPROFILE%\AppData\LocalLow\MonomiPark\SlimeRancher2; el que termina en _0 es el más reciente de su ranura. Los newbucks de la pantalla de carga cambian con los tuyos. Elige el objeto de un hueco por su nombre y luego pon la cantidad. Los tanques extra y el tanque de agua se pueden añadir, pero no quitar.
+
+Refinery
+= Refinería
+
+Plort market
+= Mercado de plorts
+
+Upgrade parts
+= Piezas de mejora
+
+Silos and feeders
+= Silos y comederos
+
+Corral upgrades
+= Mejoras de corrales
+
+Coop upgrades
+= Mejoras de gallineros
+
+Garden upgrades
+= Mejoras de huertos
+
+Silo upgrades
+= Mejoras de silos
+
+Raises every plort and Slime Science resource in the refinery to 999, the most it holds of each.
+= Sube cada plort y recurso de Ciencia Slime de la refinería a 999, el máximo que guarda de cada uno.
+
+Rainbow Coins
+= Monedas arcoíris
+
+Sprinkles
+= Virutas
+
+Heart Module
+= Módulo de corazón
+
+Regenerator
+= Regenerador
+
+Power Injector
+= Inyector de energía
+
+Tank Booster
+= Potenciador de tanque
+
+Extra Tank
+= Tanque extra
+
+Water Tank
+= Tanque de agua
+
+Tank Guard
+= Protector de tanque
+
+Dash Boots
+= Botas veloces
+
+Pulse Wave
+= Onda de pulso
+
+Resource Harvester
+= Recolector de recursos
+
+Golden Sureshot
+= Tiro certero dorado
+
+Shadow Sureshot
+= Tiro certero sombrío
+
+Drone Archive Key
+= Llave del archivo de drones
+
+High Walls
+= Muros altos
+
+Air Net
+= Red aérea
+
+Solar Shield
+= Escudo solar
+
+Music Box
+= Caja de música
+
+Vitamizer
+= Vitaminador
+
+Sprinkler
+= Aspersor
+
+Scareslime
+= Espantaslimes
+
+Storage 2
+= Almacén 2
+
+Storage 3
+= Almacén 3
+
+Storage 4
+= Almacén 4
+
+Improved Storage Capacity
+= Mayor capacidad de almacenamiento
+
+Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, the refinery, the plort market, and the items in the vacpack and ranch storage slots
+= Pantalla del juego: newbucks (la copia de la pantalla de carga los sigue), salud, energía, radiación y llaves slime, las mejoras de la mochila aspiradora, la refinería, el mercado de plorts y los objetos de la mochila aspiradora y de los huecos de almacén del rancho
+
+Game screen: newbucks and the other currencies, health and energy, the vacpack upgrades with their levels, upgrade parts, the refinery, the items in the vacpack and silos, and the upgrades of each corral, coop, garden and silo
+= Pantalla del juego: newbucks y las otras monedas, salud y energía, las mejoras de la mochila aspiradora con sus niveles, piezas de mejora, la refinería, los objetos de la mochila aspiradora y los silos, y las mejoras de cada corral, gallinero, huerto y silo
+
+<date>_<slot>_<n>.sav (0 is the newest)
+= <date>_<slot>_<n>.sav (0 es la más reciente)
+
+Sets how flooded the market is with each plort to 0. Prices drop again as you sell.
+= Pone a 0 la saturación del mercado de cada plort. Los precios vuelven a bajar cuando vendes.
+
+Full price for all plorts
+= Precio completo para todos los plorts
+
+Every plort is at full price already.
+= Todos los plorts ya están a precio completo.
+
 # src/game_ui/cult.rs
 
 Unknown ({0})
@@ -12388,9 +12519,6 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game an
 
 A .a7s save (Documents\\Anno 1800\\accounts\\<id>\\<profile>\\savegame). Coins are your company's money; the load screen's figure is changed with them. Other amounts of your company's storage are in the Tree, by GUID.
 = Una partida .a7s (Documents\Anno 1800\accounts\<id>\<profile>\savegame). Las monedas son el dinero de su empresa; con ellas se cambia la cifra de la pantalla de carga. Otras cantidades del almacén de su empresa están en el Árbol, por GUID.
-
-A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game; Slime Rancher 2 isn't read yet). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Vacpack slots take a game item id (the list shows the name); a slot with no item or no count is emptied, and counts above your tank's size may be cut back by the game.
-= Un .sav en %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher (el primer juego; Slime Rancher 2 aún no se lee). Los newbucks de la pantalla de carga se cambian con los suyos. El juego reduce la energía que supere su máximo. Los huecos de la mochila toman un ID de objeto del juego (la lista muestra el nombre); un hueco sin objeto o sin cantidad se vacía, y el juego puede recortar cantidades superiores al tamaño de tu tanque.
 
 A .savegame from Saved Games\\Tyranny (a zip; its MobileObjects.save is edited, the rest is kept). Money, camping supplies, and each character's experience, attributes, skill points and skills.
 = Un .savegame de Saved Games\Tyranny (un zip; se edita su MobileObjects.save y se conserva el resto). Dinero, suministros de acampada y la experiencia, los atributos, los puntos de habilidad y las habilidades de cada personaje.
@@ -28191,9 +28319,6 @@ Game screen: munny, difficulty, magic levels, the ten party members' level, expe
 Game screen: name, gold, experience, play time, party members and the item, weapon and armor ids; the save's .NET BinaryFormatter data is opened and written back. Checked on public saves
 = Pantalla del juego: nombre, oro, experiencia, tiempo de juego, miembros del grupo y los ids de objetos, armas y armaduras; los datos .NET BinaryFormatter de la partida se abren y se escriben de nuevo. Comprobado con partidas públicas
 
-Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, and the items in the vacpack's slots and the ranch's storage slots, changed in place. Checked on public saves of version 1.4; Slime Rancher 2 isn't read yet
-= Pantalla del juego: newbucks (la copia de la pantalla de carga las sigue), salud, energía, radiación y llaves de slime, modificados en el sitio. Slime Rancher 2 aún no se lee (las mejoras de la mochila aspiradora y los objetos de sus huecos y de los huecos de almacén del rancho, cambiados en el sitio)
-
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file
 = Pantalla del juego: pepitas, victorias, muertes y partidas jugadas, y cada agente, objeto, rasgo y piso con si está desbloqueado y su coste. Comprobado con un archivo de desbloqueos público
 
@@ -38184,9 +38309,6 @@ Vacpack slots
 
 Ranch storage slots
 = Huecos de almacén del rancho
-
-Item id
-= ID de objeto
 
 Skill cards
 = Cartas de habilidad

@@ -747,6 +747,137 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# src/game_ui/simple/specs/part_02.rs
+
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. A slot with no item or no count is emptied, and counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.
+= %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher에 있는 .sav (첫 번째 게임). 불러오기 화면의 Newbucks도 함께 바뀝니다. 최대치를 넘는 에너지는 게임이 줄입니다. 칸의 아이템을 이름으로 고른 다음 수량을 입력하세요. 아이템이나 수량이 없는 칸은 비워지고, 탱크 용량을 넘는 수량은 게임이 줄일 수 있습니다. 플로트 시장에서는 0이 정가입니다.
+
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\MonomiPark\\SlimeRancher2; the one ending in _0 is the newest of its slot. The load screen's newbucks are changed with yours. Pick an item for a slot by name, then set its count. Extra tanks and the water tank can be added but not taken away.
+= %USERPROFILE%\AppData\LocalLow\MonomiPark\SlimeRancher2에 있는 .sav. _0으로 끝나는 파일이 해당 슬롯의 최신 파일입니다. 불러오기 화면의 Newbucks도 함께 바뀝니다. 칸의 아이템을 이름으로 고른 다음 수량을 입력하세요. 추가 탱크와 물탱크는 추가할 수 있지만 뺄 수는 없습니다.
+
+Refinery
+= 정제소
+
+Plort market
+= 플로트 시장
+
+Upgrade parts
+= 업그레이드 부품
+
+Silos and feeders
+= 사일로와 급이기
+
+Corral upgrades
+= 우리 업그레이드
+
+Coop upgrades
+= 닭장 업그레이드
+
+Garden upgrades
+= 텃밭 업그레이드
+
+Silo upgrades
+= 사일로 업그레이드
+
+Raises every plort and Slime Science resource in the refinery to 999, the most it holds of each.
+= 정제소의 모든 플로트와 슬라임 과학 자원을 보관 한도인 999로 올립니다.
+
+Rainbow Coins
+= 무지개 코인
+
+Sprinkles
+= 스프링클
+
+Heart Module
+= 하트 모듈
+
+Regenerator
+= 재생기
+
+Power Injector
+= 파워 인젝터
+
+Tank Booster
+= 탱크 부스터
+
+Extra Tank
+= 추가 탱크
+
+Water Tank
+= 물탱크
+
+Tank Guard
+= 탱크 가드
+
+Dash Boots
+= 대시 부츠
+
+Pulse Wave
+= 펄스 웨이브
+
+Resource Harvester
+= 자원 수확기
+
+Golden Sureshot
+= 황금 명사수
+
+Shadow Sureshot
+= 그림자 명사수
+
+Drone Archive Key
+= 드론 기록 보관소 열쇠
+
+High Walls
+= 높은 벽
+
+Air Net
+= 공중 그물
+
+Solar Shield
+= 태양 차단막
+
+Music Box
+= 오르골
+
+Vitamizer
+= 비타민 공급기
+
+Sprinkler
+= 스프링클러
+
+Scareslime
+= 슬라임 허수아비
+
+Storage 2
+= 보관 2
+
+Storage 3
+= 보관 3
+
+Storage 4
+= 보관 4
+
+Improved Storage Capacity
+= 보관 용량 증가
+
+Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, the refinery, the plort market, and the items in the vacpack and ranch storage slots
+= 게임 화면: Newbucks(불러오기 화면의 값도 함께 바뀜), 체력, 에너지, 방사능, 슬라임 열쇠, 진공 가방 업그레이드, 정제소, 플로트 시장, 진공 가방과 목장 보관 칸의 아이템
+
+Game screen: newbucks and the other currencies, health and energy, the vacpack upgrades with their levels, upgrade parts, the refinery, the items in the vacpack and silos, and the upgrades of each corral, coop, garden and silo
+= 게임 화면: Newbucks와 다른 화폐, 체력과 에너지, 진공 가방 업그레이드와 레벨, 업그레이드 부품, 정제소, 진공 가방과 사일로의 아이템, 우리, 닭장, 텃밭, 사일로별 업그레이드
+
+<date>_<slot>_<n>.sav (0 is the newest)
+= <date>_<slot>_<n>.sav (0이 최신)
+
+Sets how flooded the market is with each plort to 0. Prices drop again as you sell.
+= 모든 플로트의 시장 포화도를 0으로 만듭니다. 팔면 가격이 다시 내려갑니다.
+
+Full price for all plorts
+= 모든 플로트 정가로
+
+Every plort is at full price already.
+= 모든 플로트가 이미 정가입니다.
+
 # src/game_ui/cult.rs
 
 Unknown ({0})
@@ -12354,9 +12485,6 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game an
 
 A .a7s save (Documents\\Anno 1800\\accounts\\<id>\\<profile>\\savegame). Coins are your company's money; the load screen's figure is changed with them. Other amounts of your company's storage are in the Tree, by GUID.
 = .a7s 세이브입니다(Documents\Anno 1800\accounts\<id>\<profile>\savegame). 코인은 회사의 자금이며, 불러오기 화면에 표시되는 수치도 이에 따라 바뀝니다. 회사 창고의 다른 수량은 트리에서 GUID별로 볼 수 있습니다.
-
-A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game; Slime Rancher 2 isn't read yet). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Vacpack slots take a game item id (the list shows the name); a slot with no item or no count is emptied, and counts above your tank's size may be cut back by the game.
-= %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher의 .sav입니다(첫 번째 게임이며 Slime Rancher 2는 아직 읽지 않습니다). 불러오기 화면의 newbucks는 내 newbucks에 따라 바뀝니다. 최대치를 넘는 에너지는 게임에서 잘라냅니다. 진공 가방 칸에는 게임의 아이템 ID를 넣습니다(목록에 이름이 표시됨). 아이템이나 수량이 없는 칸은 비워지며, 탱크 크기를 넘는 수량은 게임이 줄일 수 있습니다.
 
 A .savegame from Saved Games\\Tyranny (a zip; its MobileObjects.save is edited, the rest is kept). Money, camping supplies, and each character's experience, attributes, skill points and skills.
 = Saved Games\Tyranny의 .savegame입니다(zip이며 그 안의 MobileObjects.save를 편집하고 나머지는 그대로 둡니다). 돈, 야영 물자, 각 캐릭터의 경험치, 능력치, 스킬 포인트, 스킬이 들어 있습니다.
@@ -28186,9 +28314,6 @@ Game screen: munny, difficulty, magic levels, the ten party members' level, expe
 Game screen: name, gold, experience, play time, party members and the item, weapon and armor ids; the save's .NET BinaryFormatter data is opened and written back. Checked on public saves
 = 게임 화면: 이름, 골드, 경험치, 플레이 시간, 파티원, 아이템/무기/방어구 ID. 세이브의 .NET BinaryFormatter 데이터를 열고 다시 기록합니다. 공개 세이브로 확인했으며
 
-Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, and the items in the vacpack's slots and the ranch's storage slots, changed in place. Checked on public saves of version 1.4; Slime Rancher 2 isn't read yet
-= 게임 화면: newbucks(로드 화면의 사본도 함께 변경), 체력, 에너지, 방사능, 슬라임 열쇠. 제자리에서 변경됩니다. 버전 1.4로 확인했습니다. Slime Rancher 2는 아직 읽을 수 없습니다 (진공 가방 업그레이드와 진공 가방 칸 및 목장 저장 칸의 아이템을 그 자리에서 변경)
-
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file
 = 게임 화면: 너깃, 승리, 사망, 플레이한 게임 수, 그리고 모든 요원, 아이템, 특성, 층의 해금 여부와 비용. 공개된 해금 파일로 확인했으며
 
@@ -38194,9 +38319,6 @@ Vacpack slots
 
 Ranch storage slots
 = 목장 저장 칸
-
-Item id
-= 아이템 ID
 
 Skill cards
 = 스킬 카드

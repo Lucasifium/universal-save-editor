@@ -1590,7 +1590,7 @@ pub(super) const SLIME_RANCHER: Spec = Spec {
     accent: (230, 120, 170),
     kind: Some(crate::fmt::slime::KIND),
     markers: &["/Player/Newbucks"],
-    subtitle: "A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game; Slime Rancher 2 isn't read yet). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Vacpack slots take a game item id (the list shows the name); a slot with no item or no count is emptied, and counts above your tank's size may be cut back by the game.",
+    subtitle: "A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. A slot with no item or no count is emptied, and counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.",
     tiles: &[("Newbucks", "/Player/Newbucks"), ("Slime keys", "/Player/Slime keys")],
     sections: &[
         Section {
@@ -1623,23 +1623,134 @@ pub(super) const SLIME_RANCHER: Spec = Spec {
             ],
         },
     ],
-    lists: &[],
+    lists: &[
+        List {
+            title: "Refinery",
+            path: "/Refinery",
+            shape: Shape::Map,
+            names: &[],
+            max: Some(Max {
+                ids: crate::fmt::slime_items::REFINERY,
+                cap: crate::fmt::slime::MAX_REFINERY,
+                caps: &[],
+                estimate: false,
+                label: "",
+                about: "Raises every plort and Slime Science resource in the refinery to 999, the most it holds of each.",
+            }),
+        },
+        List { title: "Plort market", path: "/Market", shape: Shape::Map, names: &[], max: None },
+    ],
     tables: &[
         Table {
             title: "Vacpack slots",
             path: "/Pack",
             name: &["/Item"],
             only: &[],
-            cols: &[("Item id", "/Item"), ("Count", "/Count")],
-            names: crate::fmt::slime_items::ITEMS,
+            cols: &[("Item", "/Item"), ("Count", "/Count")],
+            names: &[],
         },
         Table {
             title: "Ranch storage slots",
             path: "/Storage",
             name: &["/Item"],
             only: &[],
-            cols: &[("Item id", "/Item"), ("Count", "/Count")],
-            names: crate::fmt::slime_items::ITEMS,
+            cols: &[("Item", "/Item"), ("Count", "/Count")],
+            names: &[],
+        },
+    ],
+};
+
+// ------------------------------------------------------------------ Slime Rancher 2
+
+pub(super) const SLIME_RANCHER_2: Spec = Spec {
+    name: "Slime Rancher 2",
+    tab: "Ranch",
+    accent: (240, 130, 150),
+    kind: Some(crate::fmt::slime2::KIND),
+    markers: &["/Player/Newbucks"],
+    subtitle: "A .sav in %USERPROFILE%\\AppData\\LocalLow\\MonomiPark\\SlimeRancher2; the one ending in _0 is the newest of its slot. The load screen's newbucks are changed with yours. Pick an item for a slot by name, then set its count. Extra tanks and the water tank can be added but not taken away.",
+    tiles: &[("Newbucks", "/Player/Newbucks"), ("Rainbow Coins", "/Player/Rainbow Coins"), ("Sprinkles", "/Player/Sprinkles")],
+    sections: &[
+        Section {
+            title: "Beatrix",
+            rows: &[
+                ("Newbucks", "/Player/Newbucks"), ("Rainbow Coins", "/Player/Rainbow Coins"), ("Sprinkles", "/Player/Sprinkles"),
+                ("Health", "/Player/Health"), ("Energy", "/Player/Energy"), ("Radiation", "/Player/Radiation"),
+            ],
+        },
+        Section {
+            title: "Upgrades",
+            rows: &[
+                ("Heart Module", "/Upgrades/Heart Module"),
+                ("Power Core", "/Upgrades/Power Core"),
+                ("Regenerator", "/Upgrades/Regenerator"),
+                ("Power Injector", "/Upgrades/Power Injector"),
+                ("Tank Booster", "/Upgrades/Tank Booster"),
+                ("Extra Tank", "/Upgrades/Extra Tank"),
+                ("Water Tank", "/Upgrades/Water Tank"),
+                ("Tank Guard", "/Upgrades/Tank Guard"),
+                ("Dash Boots", "/Upgrades/Dash Boots"),
+                ("Jetpack", "/Upgrades/Jetpack"),
+                ("Pulse Wave", "/Upgrades/Pulse Wave"),
+                ("Resource Harvester", "/Upgrades/Resource Harvester"),
+                ("Golden Sureshot", "/Upgrades/Golden Sureshot"),
+                ("Shadow Sureshot", "/Upgrades/Shadow Sureshot"),
+                ("Drone Archive Key", "/Upgrades/Drone Archive Key"),
+            ],
+        },
+    ],
+    lists: &[
+        List { title: "Refinery", path: "/Refinery", shape: Shape::Map, names: &[], max: None },
+        List { title: "Upgrade parts", path: "/Upgrade parts", shape: Shape::Map, names: &[], max: None },
+    ],
+    tables: &[
+        Table {
+            title: "Vacpack slots",
+            path: "/Pack",
+            name: &["/Item"],
+            only: &[],
+            cols: &[("Item", "/Item"), ("Count", "/Count")],
+            names: &[],
+        },
+        Table {
+            title: "Silos and feeders",
+            path: "/Storage",
+            name: &["/Place"],
+            only: &[],
+            cols: &[("Item", "/Item"), ("Count", "/Count")],
+            names: &[],
+        },
+        Table {
+            title: "Corral upgrades",
+            path: "/Plots/Corrals",
+            name: &[],
+            only: &[],
+            cols: &[("High Walls", "/High Walls"), ("Air Net", "/Air Net"), ("Solar Shield", "/Solar Shield"), ("Music Box", "/Music Box")],
+            names: &[],
+        },
+        Table {
+            title: "Coop upgrades",
+            path: "/Plots/Coops",
+            name: &[],
+            only: &[],
+            cols: &[("High Walls", "/High Walls"), ("Vitamizer", "/Vitamizer")],
+            names: &[],
+        },
+        Table {
+            title: "Garden upgrades",
+            path: "/Plots/Gardens",
+            name: &[],
+            only: &[],
+            cols: &[("Sprinkler", "/Sprinkler"), ("Scareslime", "/Scareslime")],
+            names: &[],
+        },
+        Table {
+            title: "Silo upgrades",
+            path: "/Plots/Silos",
+            name: &[],
+            only: &[],
+            cols: &[("Storage 2", "/Storage 2"), ("Storage 3", "/Storage 3"), ("Storage 4", "/Storage 4"), ("Improved Storage Capacity", "/Improved Storage Capacity")],
+            names: &[],
         },
     ],
 };
