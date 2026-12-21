@@ -29591,6 +29591,9 @@ the first bytes ({0})
 the original save
 = oryginalny zapis
 
+the file is marked read-only. Turn that off in the file's properties, then try again
+= plik jest oznaczony jako tylko do odczytu. Wyłącz to we właściwościach pliku i spróbuj ponownie
+
 the written file read back differently from what was written
 = zapisany plik po ponownym odczycie różni się od tego, co zapisano
 

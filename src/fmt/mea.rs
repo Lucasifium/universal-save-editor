@@ -90,7 +90,7 @@ struct Bits<'a> {
 
 impl Bits<'_> {
     fn u(&mut self, n: usize) -> Result<u64, String> {
-        if self.p + n > self.len {
+        if self.p.saturating_add(n) > self.len {
             return Err("the save ends too soon".into());
         }
         let mut v = 0u64;
@@ -105,7 +105,7 @@ impl Bits<'_> {
         Ok(self.u(32)? as u32 as i32)
     }
     fn skip(&mut self, n: usize) -> Result<(), String> {
-        if self.p + n > self.len {
+        if self.p.saturating_add(n) > self.len {
             return Err("the save ends too soon".into());
         }
         self.p += n;

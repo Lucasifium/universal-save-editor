@@ -1403,6 +1403,8 @@ fn live_queue_names(skip: &[String], exists: &dyn Fn(&str) -> bool) -> Vec<Strin
 #[test]
 #[ignore]
 fn build_site() {
+    // The newest games on the home page come from the git history, which a shallow clone cuts short.
+    assert!(!std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join(".git/shallow").exists(), "this clone is shallow: run `git fetch --unshallow` first");
     let out = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("docs");
     // Keep the bracketed game count in the README and Cargo.toml current.
     for f in ["README.md", "GAMES.md", "Cargo.toml"] {

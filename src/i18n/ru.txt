@@ -29591,6 +29591,9 @@ the first bytes ({0})
 the original save
 = исходное сохранение
 
+the file is marked read-only. Turn that off in the file's properties, then try again
+= файл помечен как «только для чтения». Снимите эту отметку в свойствах файла и попробуйте снова
+
 the written file read back differently from what was written
 = записанный файл при чтении оказался не таким, каким был записан
 

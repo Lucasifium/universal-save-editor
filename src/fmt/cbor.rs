@@ -27,6 +27,20 @@ fn get_mut<'a>(v: &'a mut C, path: &[usize]) -> Option<&'a mut C> {
     Some(cur)
 }
 
+/// The value at `path`, without copying the document (asked for every edited value).
+fn get<'a>(v: &'a C, path: &[usize]) -> Option<&'a C> {
+    let mut cur = v;
+    for &i in path {
+        cur = match cur {
+            C::Map(m) => &m.get(i)?.1,
+            C::Array(a) => a.get(i)?,
+            C::Tag(_, inner) if i == 0 => inner.as_ref(),
+            _ => return None,
+        };
+    }
+    Some(cur)
+}
+
 fn convert(orig: &C, v: &Value) -> Result<C, String> {
     Ok(match orig {
         C::Bool(_) => C::Bool(v.as_bool().ok_or("must be on/off")?),
@@ -60,8 +74,7 @@ impl Backend for CborBackend {
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
-        let mut t = self.tree.clone();
-        convert(get_mut(&mut t, &self.paths[leaf]).ok_or("missing value")?, v).map(|_| ())
+        convert(get(&self.tree, &self.paths[leaf]).ok_or("missing value")?, v).map(|_| ())
     }
 
     fn clone_box(&self) -> Box<dyn Backend> {

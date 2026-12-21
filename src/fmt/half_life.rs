@@ -55,7 +55,7 @@ fn records(d: &[u8], start: usize, end: usize) -> Vec<Rec> {
     while o + 4 <= end {
         let len = u16::from_le_bytes([d[o], d[o + 1]]) as usize;
         let tok = u16::from_le_bytes([d[o + 2], d[o + 3]]);
-        if o + 4 + len > end {
+        if (o + 4).saturating_add(len) > end {
             break;
         }
         out.push(Rec { tok, at: o + 4, len });
@@ -95,7 +95,7 @@ fn directory(d: &[u8], mut o: usize) -> Option<Vec<(String, usize, usize)>> {
             return None;
         }
         let start = o + 264;
-        if start + n > d.len() {
+        if start.saturating_add(n) > d.len() {
             return None;
         }
         out.push((name, start, n));

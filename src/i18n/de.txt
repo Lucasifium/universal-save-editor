@@ -29597,6 +29597,9 @@ the first bytes ({0})
 the original save
 = den ursprünglichen Spielstand
 
+the file is marked read-only. Turn that off in the file's properties, then try again
+= die Datei ist schreibgeschützt. Schalte das in den Eigenschaften der Datei aus und versuche es dann erneut
+
 the written file read back differently from what was written
 = die geschriebene Datei ließ sich nicht unverändert zurücklesen
 

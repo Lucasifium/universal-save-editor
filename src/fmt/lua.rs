@@ -474,6 +474,8 @@ struct DstPlayerBackend {
     tail: Vec<u8>,
     /// Leaves of the stack counts.
     counts: Vec<usize>,
+    /// Leaf of an item's prefab name → where `/Inventory` shows it, and the name's own place.
+    names: HashMap<usize, (String, String)>,
 }
 
 impl Backend for DstPlayerBackend {
@@ -496,6 +498,15 @@ impl Backend for DstPlayerBackend {
             return Err("a stack holds a whole number from 1".into());
         }
         Ok(())
+    }
+
+    fn normalize(&self, leaf: usize, v: Value) -> Value {
+        self.lua.normalize(leaf, v)
+    }
+
+    fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {
+        let Some((shown, name)) = self.names.get(&leaf) else { return vec![] };
+        view.pointer(name).map(|v| vec![(shown.clone(), v.clone())]).unwrap_or_default()
     }
 
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -522,6 +533,7 @@ pub fn parse_dst_player(d: &[u8]) -> Result<TreeDoc, String> {
     let (root, editable, spans) = (&mut doc_parts.0, &mut doc_parts.1, doc_parts.2);
     let mut stacks = vec![];
     let mut counts = vec![];
+    let mut names = HashMap::new();
     let mut from = |base: &str, root: &Value| {
         if let Some(Value::Object(items)) = root.pointer(base) {
             for (k, it) in items {
@@ -541,13 +553,17 @@ pub fn parse_dst_player(d: &[u8]) -> Result<TreeDoc, String> {
     for (i, (name, ptr, leaf)) in stacks.into_iter().enumerate() {
         let count = root.pointer(&ptr).cloned().unwrap_or(Value::Null);
         list.push(serde_json::json!({ "Item": name, "Count": count }));
+        let prefab = ptr.replace("/data/stackable/stack", "/prefab");
+        if let Some(&l) = editable.get(&prefab) {
+            names.insert(l, (format!("/Inventory/{i}/Item"), prefab));
+        }
         editable.insert(format!("/Inventory/{i}/Count"), leaf);
         counts.push(leaf);
     }
     if let Value::Object(m) = root {
         m.insert("Inventory".into(), Value::Array(list));
     }
-    let backend = DstPlayerBackend { lua: LuaBackend { raw: text.to_string(), spans }, tail: tail.to_vec(), counts };
+    let backend = DstPlayerBackend { lua: LuaBackend { raw: text.to_string(), spans }, tail: tail.to_vec(), counts, names };
     Ok(TreeDoc::new(doc_parts.0, doc_parts.1, DST_PLAYER, Box::new(backend)))
 }
 
@@ -595,8 +611,10 @@ mod tests {
         assert!(doc.set("/Inventory/0/Count", Value::from(0)).is_err());
         assert!(doc.set("/Inventory/0/Count", Value::from(2.5)).is_err());
         doc.set("/data/health/health", Value::from(150)).unwrap();
+        doc.set("/data/inventory/items/5/prefab", "boards".into()).unwrap();
+        assert_eq!(doc.view.pointer("/Inventory/1/Item").unwrap(), "boards");
         let out = doc.to_bytes().unwrap();
-        assert_eq!(out[3 + text.len() + 2..], d[3 + text.len()..], "the tail is kept");
+        assert_eq!(out[3 + text.len() + 5..], d[3 + text.len()..], "the tail is kept");
         let back = parse_dst_player(&out).unwrap();
         assert_eq!(back.view.pointer("/Inventory/1/Count").unwrap(), 20);
         assert_eq!(back.view.pointer("/data/health/health").unwrap(), 150);

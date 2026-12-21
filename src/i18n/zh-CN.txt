@@ -29655,6 +29655,9 @@ the first bytes ({0})
 the original save
 = 原始存档
 
+the file is marked read-only. Turn that off in the file's properties, then try again
+= 该文件被设为只读。请在文件属性中取消只读，然后重试
+
 the written file read back differently from what was written
 = 写入的文件读回后与写入内容不一致
 

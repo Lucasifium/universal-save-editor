@@ -152,7 +152,7 @@ fn split(d: &[u8]) -> Option<Parts> {
     let seed: [u8; 4] = data[4..8].try_into().ok()?;
     let body = xor(&data[8..], &key(seed));
     let n = u32::from_le_bytes(body.get(..4)?.try_into().ok()?) as usize;
-    if n > 255 || 4 + n > body.len() {
+    if n > 255 || 4usize.saturating_add(n) > body.len() {
         return None;
     }
     Some(Parts {
@@ -217,7 +217,7 @@ fn fix_md5(p: &mut [u8]) {
         return;
     }
     let n = u32::from_le_bytes(p[0x1FC..0x200].try_into().unwrap()) as usize;
-    if 0x200 + n > p.len() {
+    if 0x200usize.saturating_add(n) > p.len() {
         return;
     }
     use md5::Digest;
@@ -256,8 +256,12 @@ fn facility_table(p: &[u8]) -> Option<usize> {
 }
 
 pub fn looks_data(p: &[u8]) -> bool {
-    p.len() > 0x200 && u32::from_le_bytes(p[0x1FC..0x200].try_into().unwrap()) as usize + 0x200 <= p.len() && {
-        let mut q = p[..0x200 + u32::from_le_bytes(p[0x1FC..0x200].try_into().unwrap()) as usize].to_vec();
+    if p.len() <= 0x200 {
+        return false;
+    }
+    let size = u32::from_le_bytes(p[0x1FC..0x200].try_into().unwrap()) as usize;
+    size <= p.len() - 0x200 && {
+        let mut q = p[..0x200 + size].to_vec();
         let before = q[0x1EC..0x1FC].to_vec();
         fix_md5(&mut q);
         q[0x1EC..0x1FC] == before[..]
@@ -339,6 +343,16 @@ mod tests {
         }
         fix_md5(&mut p);
         p
+    }
+
+    #[test]
+    fn a_size_past_the_end_is_refused() {
+        for n in [u32::MAX, u32::MAX - 0x1FF, 0x8000_0000, 0x1001] {
+            let mut p = image();
+            p[0x1FC..0x200].copy_from_slice(&n.to_le_bytes());
+            assert!(!looks_data(&p), "{n}");
+        }
+        assert!(!looks_data(&image()[..0x200]));
     }
 
     #[test]

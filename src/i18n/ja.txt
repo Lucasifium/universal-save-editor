@@ -29682,6 +29682,9 @@ the first bytes ({0})
 the original save
 = 元のセーブデータ
 
+the file is marked read-only. Turn that off in the file's properties, then try again
+= ファイルが読み取り専用になっています。ファイルのプロパティで解除してから、もう一度お試しください
+
 the written file read back differently from what was written
 = 書き込んだファイルを読み戻すと内容が異なっていました
 

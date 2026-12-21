@@ -29649,6 +29649,9 @@ the first bytes ({0})
 the original save
 = 原始存檔
 
+the file is marked read-only. Turn that off in the file's properties, then try again
+= 該檔案被設為唯讀。請在檔案內容中取消唯讀，然後再試一次
+
 the written file read back differently from what was written
 = 寫入的檔案讀回後與寫入內容不一致
 
