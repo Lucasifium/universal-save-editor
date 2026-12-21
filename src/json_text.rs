@@ -9,6 +9,7 @@ use std::sync::Arc;
 
 /// How the JSON of a file is laid out.
 #[derive(Clone, Debug)]
+#[cfg_attr(not(test), allow(dead_code))]
 pub enum Layout {
     Compact,
     Pretty,
