@@ -30182,9 +30182,6 @@ Raises every gift to 999, the most the game holds, including ones you don't own 
 Raises every crafting material to 999, the limit the game shows (many are at 999 in a completed save), including ones you don't own yet.
 = Her üretim malzemesini oyunun gösterdiği sınır olan 999'a çıkarır (tamamlanmış bir kayıtta çoğu 999'dadır), henüz sahip olmadıklarınız da dahil.
 
-Game screen: units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: stack amounts, raw materials added to empty slots, a Max crafting materials button (each stack to the limit stored with it) and technology repaired and recharged. The save's LZ4 chunks are unpacked with the scrambled keys shown by name and packed again, and the mf_ file beside it is made to agree. Checked on a public save
-= Oyun ekranı: birimler, nanitler ve quicksilver ile Exosuit, yıldız gemileri, çoklu aletler, yük gemisi ve depolama konteynerlerinin her envanteri: yığın miktarları, boş yuvalara ham madde ekleme, Üretim malzemelerini en üste çıkar düğmesi (her yığın kendisiyle saklanan sınıra kadar), teknoloji onarma ve şarj etme. Kaydın LZ4 blokları adlarıyla gösterilen karıştırılmış anahtarlarla açılır ve yeniden paketlenir, yanındaki mf_ dosyası da uyumlu hâle getirilir. Herkese açık bir kayıtta denendi
-
 Nanites
 = Nanitler
 
@@ -36120,6 +36117,18 @@ New Game+ cycle
 = Yeni Oyun+ döngüsü
 
 # src/game_ui/nms.rs
+
+Add item:
+= Eşya ekle:
+
+Unlock every slot
+= Tüm yuvaları aç
+
+Unlocks the slots still missing from this inventory's grid.
+= Bu envanterin ızgarasında henüz eksik olan yuvaları açar.
+
+Game screen: units, nanites and quicksilver, the class of every starship, multi-tool and freighter, and every inventory: stack amounts, raw materials, crafted products and trade goods added to empty slots, slots unlocked, a Max crafting materials button (each stack to the limit stored with it) and technology repaired and recharged. The mf_ file beside the save is made to agree
+= Oyun ekranı: birim, nanit ve cıva, her yıldız gemisi, çoklu alet ve yük gemisinin sınıfı ve tüm envanterler: miktarlar, boş yuvalara eklenen hammadde, ürün ve ticaret malları, yuva açma, malzemeleri en üste çıkaran düğme (her yığın kayıtlı sınırına kadar) ve teknoloji onarımı ile şarjı. Kaydın yanındaki mf_ dosyası da uyumlu hale getirilir
 
 Repair and recharge technology
 = Teknolojiyi onar ve şarj et

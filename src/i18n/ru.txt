@@ -30182,9 +30182,6 @@ Raises every gift to 999, the most the game holds, including ones you don't own 
 Raises every crafting material to 999, the limit the game shows (many are at 999 in a completed save), including ones you don't own yet.
 = Доводит каждый материал для крафта до 999 — предела, который показывает игра (во многом завершённом сохранении у многих материалов именно столько), включая те, которых у вас ещё нет.
 
-Game screen: units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: stack amounts, raw materials added to empty slots, a Max crafting materials button (each stack to the limit stored with it) and technology repaired and recharged. The save's LZ4 chunks are unpacked with the scrambled keys shown by name and packed again, and the mf_ file beside it is made to agree. Checked on a public save
-= Экран игры: юниты, наниты и ртуть, а также каждый инвентарь экзокостюма, кораблей, мультитулов, грузовоза и контейнеров хранения: количество в стопках, сырьё в свободные ячейки, кнопка «Максимум материалов для крафта» (каждая стопка до предела, сохранённого вместе с ней), ремонт и зарядка технологий. Блоки LZ4 сохранения распаковываются с перемешанными ключами, показанными по названиям, и упаковываются заново, а файл mf_ рядом с ним приводится в соответствие. Проверено на публичном сохранении
-
 Nanites
 = Наниты
 
@@ -36120,6 +36117,18 @@ New Game+ cycle
 = Цикл Новой игры+
 
 # src/game_ui/nms.rs
+
+Add item:
+= Добавить предмет:
+
+Unlock every slot
+= Открыть все ячейки
+
+Unlocks the slots still missing from this inventory's grid.
+= Открывает ячейки, которых ещё не хватает в сетке этого инвентаря.
+
+Game screen: units, nanites and quicksilver, the class of every starship, multi-tool and freighter, and every inventory: stack amounts, raw materials, crafted products and trade goods added to empty slots, slots unlocked, a Max crafting materials button (each stack to the limit stored with it) and technology repaired and recharged. The mf_ file beside the save is made to agree
+= Игровой экран: юниты, наниты и ртуть, класс каждого звездолёта, мультитула и грузового корабля, а также все инвентари: количество, сырьё, изделия и товары в свободные ячейки, открытие ячеек, кнопка максимума материалов (каждая стопка до сохранённого предела), ремонт и зарядка технологий. Файл mf_ рядом с сохранением приводится в соответствие
 
 Repair and recharge technology
 = Починить и зарядить технологии

@@ -29,14 +29,44 @@ const SUBSTANCE_CAP: i64 = 9999;
 pub fn item_name(id: &str) -> String {
     match NAMES.iter().find(|(i, _)| *i == id) {
         Some((_, n)) => (*n).to_string(),
-        None => id.trim_start_matches('^').split('#').next().unwrap_or(id).to_string(),
+        None => {
+            let id = id.trim_start_matches('^').split('#').next().unwrap_or(id);
+            item(id).map_or(id, |i| i.name).to_string()
+        }
     }
+}
+
+/// An item that isn't a raw material. `stack` is its stack size before the inventory's
+/// multiplier, for the crafted products and trade goods that can be added.
+struct Item {
+    id: &'static str,
+    name: &'static str,
+    stack: Option<i64>,
+}
+
+/// Products, trade goods, technology, upgrades, food and curiosities, sorted by id.
+fn items() -> &'static [Item] {
+    static T: std::sync::OnceLock<Vec<Item>> = std::sync::OnceLock::new();
+    T.get_or_init(|| {
+        let rows = include_str!("../fmt/data/nms_items.tsv").lines().filter(|l| !l.starts_with('#'));
+        rows.filter_map(|l| {
+            let mut c = l.split('\t');
+            Some(Item { id: c.next()?, name: c.next()?, stack: c.next().and_then(|n| n.parse().ok()) })
+        })
+        .collect()
+    })
+}
+
+fn item(id: &str) -> Option<&'static Item> {
+    items().binary_search_by(|i| i.id.cmp(id)).ok().map(|i| &items()[i])
 }
 
 /// Kinds of slot and the key of a slot's cell, as the save stores them.
 static SUBSTANCE: &str = "Substance";
+static PRODUCT: &str = "Product";
 static TECHNOLOGY: &str = "Technology";
 static INDEX: &str = "Index";
+static SIDES: (&str, &str) = ("Width", "Height");
 
 fn kind(slot: &Value) -> &str {
     slot.pointer("/Type/InventoryType").and_then(Value::as_str).unwrap_or("")
@@ -69,17 +99,54 @@ pub fn substance_cap(inv: &Value) -> i64 {
         .unwrap_or(SUBSTANCE_CAP)
 }
 
+/// The stack limit a product gets in this inventory. The game multiplies each item's own stack
+/// size by a number that depends on the inventory and the difficulty; it is read off the
+/// products already there, and is 1 when there are none.
+fn product_cap(inv: &Value, stack: i64) -> i64 {
+    let slots = inv.get("Slots").and_then(Value::as_array);
+    let times = slots.into_iter().flatten().filter(|s| kind(s) == PRODUCT).filter_map(|s| {
+        let own = item(s.get("Id")?.as_str()?.trim_start_matches('^'))?.stack?;
+        let max = s.get("MaxAmount")?.as_i64()?;
+        (max > 0 && max % own == 0).then_some(max / own)
+    });
+    stack * times.min().unwrap_or(1)
+}
+
+/// What can be added to an inventory: `(name, id, whether it is a product, stack limit there)`, A to Z.
+fn addable(inv: &Value) -> Vec<(&'static str, &'static str, bool, i64)> {
+    let raw = substance_cap(inv);
+    let mut list: Vec<_> = NAMES.iter().filter(|(i, _)| RAW.contains(i)).map(|(i, n)| (*n, *i, false, raw)).collect();
+    list.extend(items().iter().filter_map(|i| Some((i.name, i.id, true, product_cap(inv, i.stack?)))));
+    list.sort();
+    list
+}
+
+/// Cells of the inventory's grid that aren't unlocked, added after the unlocked ones; `None` when
+/// all are.
+fn all_cells(inv: &Value) -> Option<Value> {
+    let side = |k: &str| inv.get(k).and_then(Value::as_i64).filter(|n| (1..=20).contains(n));
+    let (w, h) = (side(SIDES.0)?, side(SIDES.1)?);
+    let mut cells = inv.get("ValidSlotIndices")?.as_array()?.clone();
+    let have: Vec<(i64, i64)> = cells.iter().filter_map(cell).collect();
+    let more: Vec<Value> = (0..h).flat_map(|y| (0..w).map(move |x| (x, y))).filter(|c| !have.contains(c)).map(|(x, y)| json!({"X": x, "Y": y})).collect();
+    if more.is_empty() || have.is_empty() {
+        return None;
+    }
+    cells.extend(more);
+    Some(Value::Array(cells))
+}
+
 /// The inventory's slot list with a new stack of `id` in its first empty cell, or `None` when
 /// every unlocked cell is taken. The new slot copies the fields of a stack already there, so it
 /// has whatever extra fields this game version stores.
-pub fn with_material(inv: &Value, id: &str, amount: i64) -> Option<Value> {
+fn with_item(inv: &Value, id: &str, product: bool, cap: i64, amount: i64) -> Option<Value> {
     let (x, y) = *free_cells(inv).first()?;
-    let cap = substance_cap(inv);
+    let of = if product { PRODUCT } else { SUBSTANCE };
     let mut slots = inv.get("Slots").and_then(Value::as_array).cloned().unwrap_or_default();
-    let mut slot = slots.iter().find(|s| kind(s) == SUBSTANCE).or_else(|| slots.first()).cloned().filter(Value::is_object).unwrap_or_else(|| json!({}));
+    let mut slot = slots.iter().find(|s| kind(s) == of).or_else(|| slots.first()).cloned().filter(Value::is_object).unwrap_or_else(|| json!({}));
     let o = slot.as_object_mut()?;
-    o.insert("Type".into(), json!({"InventoryType": SUBSTANCE}));
-    o.insert("Id".into(), json!(id));
+    o.insert("Type".into(), json!({"InventoryType": of}));
+    o.insert("Id".into(), json!(format!("^{}", id.trim_start_matches('^'))));
     o.insert("Amount".into(), json!(amount.clamp(1, cap)));
     o.insert("MaxAmount".into(), json!(cap));
     o.insert("DamageFactor".into(), json!(0.0));
@@ -258,7 +325,9 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             let primary = cx.int(&format!("{p}/PrimaryShip")).and_then(|i| owned.iter().position(|(_, s)| *s as i64 == i)).unwrap_or(0);
             let k = pick(ui, "nms_ship", &names, primary);
             ui.add_space(4.0);
-            group(ui, cx, &format!("nms_ship_{k}"), &ship_group(cx.root, &p, owned[k].1));
+            let invs = ship_group(cx.root, &p, owned[k].1);
+            class_pick(ui, cx, &format!("nms_ship_class_{k}"), &invs.iter().map(|i| i.1.as_str()).collect::<Vec<_>>());
+            group(ui, cx, &format!("nms_ship_{k}"), &invs);
         });
     }
     let tools = multitools(cx.root, &p);
@@ -267,12 +336,16 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             let names: Vec<String> = tools.iter().map(|(n, _)| n.clone()).collect();
             let k = pick(ui, "nms_tool", &names, 0);
             ui.add_space(4.0);
+            class_pick(ui, cx, &format!("nms_tool_class_{k}"), &[tools[k].1.as_str()]);
             inventory(ui, cx, &format!("nms_tool_{k}"), &tools[k].1, false);
         });
     }
     let fr = freighter(cx.root, &p);
     if !fr.is_empty() {
-        panel(ui, "Freighter", |ui| group(ui, cx, "nms_freighter", &fr));
+        panel(ui, "Freighter", |ui| {
+            class_pick(ui, cx, "nms_freighter_class", &fr.iter().map(|i| i.1.as_str()).collect::<Vec<_>>());
+            group(ui, cx, "nms_freighter", &fr);
+        });
     }
     let st = storage(cx.root, &p);
     if !st.is_empty() {
@@ -330,9 +403,14 @@ fn inventory(ui: &mut Ui, cx: &mut GameCtx, id: &str, p: &str, items: bool) {
                 cx.set(&ptr, v);
             }
         }
+        if let Some(cells) = all_cells(&inv) {
+            if ui.button(tr("Unlock every slot")).on_hover_text(tr("Unlocks the slots still missing from this inventory's grid.")).clicked() {
+                cx.set(&format!("{p}/ValidSlotIndices"), cells);
+            }
+        }
     });
     if items {
-        add_material(ui, cx, id, p, &inv, !free.is_empty());
+        add_item(ui, cx, id, p, &inv, !free.is_empty());
     }
     let mut stacks: Vec<(String, String)> = vec![];
     let mut tech: Vec<(String, String, bool)> = vec![];
@@ -391,23 +469,23 @@ fn inventory(ui: &mut Ui, cx: &mut GameCtx, id: &str, p: &str, items: bool) {
     }
 }
 
-/// "Add material": puts a new stack of a raw material in the first empty slot.
-fn add_material(ui: &mut Ui, cx: &mut GameCtx, id: &str, p: &str, inv: &Value, room: bool) {
-    let cap = substance_cap(inv);
-    let mut list: Vec<(&str, &str)> = NAMES.iter().copied().filter(|(i, _)| RAW.contains(i)).collect();
-    list.sort_by_key(|(_, n)| *n);
+/// "Add item": puts a new stack of a raw material, crafted product or trade good in the first
+/// empty slot.
+fn add_item(ui: &mut Ui, cx: &mut GameCtx, id: &str, p: &str, inv: &Value, room: bool) {
+    let list = addable(inv);
+    let names: Vec<String> = list.iter().map(|i| i.0.to_string()).collect();
     let key = ui.make_persistent_id((id, "add"));
-    let (mut k, mut count) = ui.data(|d| d.get_temp::<(usize, i64)>(key)).unwrap_or((0, cap));
+    let (mut k, mut count) = ui.data(|d| d.get_temp::<(usize, i64)>(key)).unwrap_or((0, i64::MAX));
     k = k.min(list.len() - 1);
+    count = count.min(list[k].3);
     let mut add = false;
     ui.horizontal_wrapped(|ui| {
-        ui.label(tr("Add material:"));
-        egui::ComboBox::from_id_salt((id, "add_pick")).selected_text(list[k].1).show_ui(ui, |ui| {
-            for (i, (_, n)) in list.iter().enumerate() {
-                ui.selectable_value(&mut k, i, *n);
-            }
-        });
-        ui.add(egui::DragValue::new(&mut count).range(1..=cap));
+        ui.label(tr("Add item:"));
+        if let Some(Value::String(n)) = crate::widgets::choice_editor_named(ui, &format!("{id}_add_pick"), &names[k], &names, 220.0, tr("Item to add")) {
+            k = names.iter().position(|x| *x == n).unwrap_or(k);
+            count = list[k].3;
+        }
+        ui.add(egui::DragValue::new(&mut count).range(1..=list[k].3));
         add = ui
             .add_enabled(room, egui::Button::new(tr("Add")))
             .on_hover_text(tr("Puts a new stack in the first empty slot of this inventory."))
@@ -416,10 +494,32 @@ fn add_material(ui: &mut Ui, cx: &mut GameCtx, id: &str, p: &str, inv: &Value, r
     });
     ui.data_mut(|d| d.insert_temp(key, (k, count)));
     if add {
-        if let Some(slots) = with_material(inv, list[k].0, count) {
+        let (_, item, product, cap) = list[k];
+        if let Some(slots) = with_item(inv, item, product, cap, count) {
             cx.set(&format!("{p}/Slots"), slots);
         }
     }
+}
+
+/// The class (C, B, A or S) of a ship, multi-tool or freighter, set in each of its inventories.
+fn class_pick(ui: &mut Ui, cx: &mut GameCtx, id: &str, invs: &[&str]) {
+    let paths: Vec<String> = invs.iter().map(|p| format!("{p}/Class/InventoryClass")).filter(|p| cx.get(p).is_some_and(Value::is_string)).collect();
+    let Some(now) = paths.first().and_then(|p| cx.text(p)) else { return };
+    let list = ["C", "B", "A", "S"].map(String::from);
+    if !list.contains(&now) {
+        return;
+    }
+    ui.horizontal(|ui| {
+        ui.label(tr("Class"));
+        if let Some(v) = crate::widgets::choice_editor_named(ui, id, &now, &list, 70.0, tr("Class")) {
+            for p in &paths {
+                cx.set(p, v.clone());
+            }
+        }
+        if paths.iter().any(|p| cx.modified(p)) {
+            super::note_edited(ui);
+        }
+    });
 }
 
 #[cfg(test)]
@@ -446,7 +546,7 @@ mod tests {
 
     #[test]
     fn a_material_goes_in_the_first_empty_slot_with_the_inventory_stack_limit() {
-        let slots = with_material(&inv(), "^LAND1", 50_000).unwrap();
+        let slots = with_item(&inv(), "^LAND1", false, 9999, 50_000).unwrap();
         let a = slots.as_array().unwrap();
         assert_eq!(a.len(), 5);
         assert_eq!(a[4], json!({"Type": {"InventoryType": "Substance"}, "Id": "^LAND1", "Amount": 9999, "MaxAmount": 9999, "DamageFactor": 0.0, "FullyInstalled": true, "Index": {"X": 1, "Y": 1}}));
@@ -458,7 +558,30 @@ mod tests {
     fn a_full_inventory_takes_no_new_material() {
         let mut v = inv();
         v["ValidSlotIndices"] = json!([{"X": 0, "Y": 0}, {"X": 1, "Y": 0}]);
-        assert!(with_material(&v, "^LAND1", 5).is_none());
+        assert!(with_item(&v, "^LAND1", false, 9999, 5).is_none());
+    }
+
+    #[test]
+    fn a_product_gets_the_inventory_multiplier() {
+        assert!(items().windows(2).all(|w| w[0].id < w[1].id));
+        let mut v = inv();
+        assert_eq!(product_cap(&v, 2), 2);
+        v["Slots"][1] = json!({"Type": {"InventoryType": "Product"}, "Id": "^CASING", "Amount": 1, "MaxAmount": 20, "Index": {"X": 1, "Y": 0}});
+        assert_eq!(product_cap(&v, 1), 10);
+        let slots = with_item(&v, "ULTRAPROD2", true, 10, 99).unwrap();
+        assert_eq!((&slots[4]["Id"], &slots[4]["Amount"], &slots[4]["Type"]["InventoryType"]), (&json!("^ULTRAPROD2"), &json!(10), &json!("Product")));
+        assert_eq!(item_name("^ULTRAPROD2"), "Stasis Device");
+        assert_eq!(item_name("^UP_SMG1#12345"), "Pulse Spitter C-Class Upgrade");
+    }
+
+    #[test]
+    fn unlocking_adds_the_missing_cells_after_the_unlocked_ones() {
+        let cells = all_cells(&inv()).unwrap();
+        let c = cells.as_array().unwrap();
+        assert_eq!(c.len(), 9);
+        assert_eq!(c[..6], inv()["ValidSlotIndices"].as_array().unwrap()[..]);
+        assert_eq!(all_cells(&json!({"Width": 3, "Height": 3, "ValidSlotIndices": cells})), None);
+        assert_eq!(all_cells(&json!({"Width": 9999, "Height": 3, "ValidSlotIndices": [{"X": 0, "Y": 0}]})), None);
     }
 
     #[test]
@@ -483,7 +606,7 @@ mod tests {
     #[test]
     fn names_drop_the_caret_and_seed() {
         assert_eq!(item_name("^FUEL1"), "Carbon");
-        assert_eq!(item_name("^UP_HAZX#36993"), "UP_HAZX");
+        assert_eq!(item_name("^NOT_KNOWN#36993"), "NOT_KNOWN");
     }
 
     /// Public sample saves (not in the repository): `NMS_SAMPLES=<folder with save*.hg>`.
@@ -503,13 +626,16 @@ mod tests {
             let mut d = crate::formats::decode(&raw);
             let crate::formats::Content::Json { value, .. } = &mut d.content else { panic!("{name} is not JSON") };
             let p = player(value);
-            // The first inventory with room for a material.
+            // The first inventory with room for a material and a product.
             let mut groups = exosuit(value, &p);
             groups.extend(freighter(value, &p));
             groups.extend(storage(value, &p));
-            let Some((_, inv_p, _)) = groups.into_iter().find(|(_, ip, items)| *items && !free_cells(value.pointer(ip).unwrap()).is_empty()) else { continue };
+            let Some((_, inv_p, _)) = groups.into_iter().find(|(_, ip, items)| *items && free_cells(value.pointer(ip).unwrap()).len() > 1) else { continue };
             let before = value.clone();
-            let slots = with_material(value.pointer(&inv_p).unwrap(), "^LAND1", 123).unwrap();
+            let mut inv = value.pointer(&inv_p).unwrap().clone();
+            inv["Slots"] = with_item(&inv, "^LAND1", false, substance_cap(&inv), 123).unwrap();
+            let cap = product_cap(&inv, 1);
+            let slots = with_item(&inv, "ULTRAPROD2", true, cap, 1).unwrap();
             *value.pointer_mut(&format!("{inv_p}/Slots")).unwrap() = slots.clone();
             let ships = ships(value, &p);
             let mut repairs = vec![];
@@ -518,11 +644,15 @@ mod tests {
                     repairs.extend(repair_edits(value, &ip));
                 }
             }
+            repairs.extend(ships.first().map(|(_, i)| (format!("{p}/ShipOwnership/{i}/Inventory/Class/InventoryClass"), json!("A"))));
             for (ptr, v) in &repairs {
                 *value.pointer_mut(ptr).unwrap() = v.clone();
             }
             let edited = value.clone();
             let out = crate::formats::encode(&d.layers, &d.content).unwrap();
+            if let Ok(to) = std::env::var("NMS_OUT") {
+                std::fs::write(format!("{to}/{name}"), &out).unwrap();
+            }
             let back = crate::formats::decode(&out);
             let crate::formats::Content::Json { value: v2, .. } = &back.content else { panic!() };
             assert_eq!(v2, &edited, "{name}");

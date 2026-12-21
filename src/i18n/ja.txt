@@ -30177,9 +30177,6 @@ Raises every gift to 999, the most the game holds, including ones you don't own 
 Raises every crafting material to 999, the limit the game shows (many are at 999 in a completed save), including ones you don't own yet.
 = まだ所持していないものも含め、すべての素材をゲームが表示する上限の999にします（クリア済みセーブでは多くが999です）。
 
-Game screen: units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: stack amounts, raw materials added to empty slots, a Max crafting materials button (each stack to the limit stored with it) and technology repaired and recharged. The save's LZ4 chunks are unpacked with the scrambled keys shown by name and packed again, and the mf_ file beside it is made to agree. Checked on a public save
-= ゲーム画面: ユニット、ナナイト、クイックシルバー、そしてエクソスーツ、宇宙船、マルチツール、貨物船、保管コンテナの各インベントリ: スタックの数量、空き枠への原材料の追加、最大クラフト素材ボタン(各スタックに保存されている上限まで)、テクノロジーの修理と充電。セーブのLZ4ブロックを展開し、難読化されたキーを名前で表示して再び圧縮し、隣のmf_ファイルも合わせて更新します。公開セーブで確認済み
-
 Nanites
 = ナナイト
 
@@ -36108,6 +36105,18 @@ New Game+ cycle
 = 周回(NG+)
 
 # src/game_ui/nms.rs
+
+Add item:
+= アイテムを追加:
+
+Unlock every slot
+= 全スロットを解放
+
+Unlocks the slots still missing from this inventory's grid.
+= このインベントリのマス目でまだ使えないスロットを解放します。
+
+Game screen: units, nanites and quicksilver, the class of every starship, multi-tool and freighter, and every inventory: stack amounts, raw materials, crafted products and trade goods added to empty slots, slots unlocked, a Max crafting materials button (each stack to the limit stored with it) and technology repaired and recharged. The mf_ file beside the save is made to agree
+= ゲーム画面: ユニット、ナノマシン、水銀、すべての宇宙船・マルチツール・貨物船のクラス、全インベントリの個数、空きスロットへの原料・製品・交易品の追加、スロットの解放、クラフト素材を最大にするボタン (各スタックに保存された上限まで)、テクノロジーの修理と充填。セーブと並ぶ mf_ ファイルも合わせて更新します
 
 Repair and recharge technology
 = テクノロジーを修理して充電

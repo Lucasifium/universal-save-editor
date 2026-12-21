@@ -30185,9 +30185,6 @@ Raises every gift to 999, the most the game holds, including ones you don't own 
 Raises every crafting material to 999, the limit the game shows (many are at 999 in a completed save), including ones you don't own yet.
 = 모든 제작 재료를 게임이 표시하는 한도인 999로 올립니다 (완료된 세이브에서는 많은 재료가 999입니다). 아직 갖고 있지 않은 것도 포함됩니다.
 
-Game screen: units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: stack amounts, raw materials added to empty slots, a Max crafting materials button (each stack to the limit stored with it) and technology repaired and recharged. The save's LZ4 chunks are unpacked with the scrambled keys shown by name and packed again, and the mf_ file beside it is made to agree. Checked on a public save
-= 게임 화면: 유닛, 나나이트, 퀵실버, 그리고 엑소슈트, 우주선, 멀티툴, 화물선, 보관 컨테이너의 모든 인벤토리: 더미 수량, 빈칸에 원자재 추가, 제작 재료 최대로 버튼 (각 더미는 함께 저장된 한도까지), 기술 수리 및 충전. 세이브의 LZ4 청크는 이름으로 표시되는 스크램블된 키로 풀리고 다시 압축되며, 옆의 mf_ 파일도 이에 맞춰집니다. 공개된 세이브로 확인했습니다
-
 Nanites
 = 나나이트
 
@@ -36123,6 +36120,18 @@ New Game+ cycle
 = 회차(NG+)
 
 # src/game_ui/nms.rs
+
+Add item:
+= 아이템 추가:
+
+Unlock every slot
+= 모든 칸 해제
+
+Unlocks the slots still missing from this inventory's grid.
+= 이 인벤토리 격자에서 아직 잠긴 칸을 해제합니다.
+
+Game screen: units, nanites and quicksilver, the class of every starship, multi-tool and freighter, and every inventory: stack amounts, raw materials, crafted products and trade goods added to empty slots, slots unlocked, a Max crafting materials button (each stack to the limit stored with it) and technology repaired and recharged. The mf_ file beside the save is made to agree
+= 게임 화면: 유닛, 나나이트, 수은, 모든 우주선·멀티툴·화물선의 등급, 모든 인벤토리의 수량, 빈 칸에 원자재·제작품·교역품 추가, 칸 해제, 제작 재료 최대 버튼(각 묶음에 저장된 한도까지), 기술 수리와 충전. 세이브 옆의 mf_ 파일도 맞춰 갱신됩니다
 
 Repair and recharge technology
 = 기술 수리 및 충전

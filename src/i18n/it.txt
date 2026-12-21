@@ -30185,9 +30185,6 @@ Raises every gift to 999, the most the game holds, including ones you don't own 
 Raises every crafting material to 999, the limit the game shows (many are at 999 in a completed save), including ones you don't own yet.
 = Porta ogni materiale di creazione a 999, il limite mostrato dal gioco (molti sono a 999 in un salvataggio completato), compresi quelli che non possiedi ancora.
 
-Game screen: units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: stack amounts, raw materials added to empty slots, a Max crafting materials button (each stack to the limit stored with it) and technology repaired and recharged. The save's LZ4 chunks are unpacked with the scrambled keys shown by name and packed again, and the mf_ file beside it is made to agree. Checked on a public save
-= Schermata Gioco: unità, nanite e quicksilver, e ogni inventario di Exosuit, astronavi, multiattrezzi, cargo e contenitori di stoccaggio: quantità delle pile, materie prime aggiunte negli slot liberi, un pulsante Materiali di creazione al massimo (ogni pila al limite memorizzato con essa) e tecnologia riparata e ricaricata. I blocchi LZ4 del salvataggio vengono decompressi con le chiavi rimescolate mostrate per nome e ricompressi, e il file mf_ accanto viene fatto concordare. Verificato su un salvataggio pubblico
-
 Nanites
 = Nanite
 
@@ -36123,6 +36120,18 @@ New Game+ cycle
 = Ciclo di Nuova partita+
 
 # src/game_ui/nms.rs
+
+Add item:
+= Aggiungi oggetto:
+
+Unlock every slot
+= Sblocca tutti gli spazi
+
+Unlocks the slots still missing from this inventory's grid.
+= Sblocca gli spazi che ancora mancano nella griglia di questo inventario.
+
+Game screen: units, nanites and quicksilver, the class of every starship, multi-tool and freighter, and every inventory: stack amounts, raw materials, crafted products and trade goods added to empty slots, slots unlocked, a Max crafting materials button (each stack to the limit stored with it) and technology repaired and recharged. The mf_ file beside the save is made to agree
+= Schermata di gioco: unità, naniti e mercurio, la classe di ogni astronave, multi-strumento e cargo, e tutti gli inventari: quantità, materie prime, prodotti e merci aggiunti negli spazi liberi, spazi sbloccati, un pulsante per i materiali al massimo (ogni pila fino al limite salvato) e tecnologia riparata e ricaricata. Il file mf_ accanto al salvataggio viene aggiornato di conseguenza
 
 Repair and recharge technology
 = Ripara e ricarica la tecnologia

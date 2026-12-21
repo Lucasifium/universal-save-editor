@@ -30177,9 +30177,6 @@ Raises every gift to 999, the most the game holds, including ones you don't own 
 Raises every crafting material to 999, the limit the game shows (many are at 999 in a completed save), including ones you don't own yet.
 = 將每種製作材料提升到遊戲顯示的上限 999（在已通關的存檔中許多都是 999），包括你還沒有的。
 
-Game screen: units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: stack amounts, raw materials added to empty slots, a Max crafting materials button (each stack to the limit stored with it) and technology repaired and recharged. The save's LZ4 chunks are unpacked with the scrambled keys shown by name and packed again, and the mf_ file beside it is made to agree. Checked on a public save
-= 遊戲畫面:單位、奈米機器人和水銀，以及外骨骼服、星艦、多功能工具、貨運飛船和儲存容器的每個庫存:堆疊數量、向空格加入原材料、「最大製作材料」按鈕(每個堆疊提升到其儲存的上限)以及修復並充能科技。存檔的 LZ4 資料塊會被解壓，加擾的鍵以名稱顯示並重新壓縮，旁邊的 mf_ 檔案也會同步調整。已在公開存檔上檢查
-
 Nanites
 = 奈米機器人
 
@@ -36115,6 +36112,18 @@ New Game+ cycle
 = 週目（NG+）
 
 # src/game_ui/nms.rs
+
+Add item:
+= 新增物品：
+
+Unlock every slot
+= 解鎖所有欄位
+
+Unlocks the slots still missing from this inventory's grid.
+= 解鎖此物品欄網格中尚未開放的欄位。
+
+Game screen: units, nanites and quicksilver, the class of every starship, multi-tool and freighter, and every inventory: stack amounts, raw materials, crafted products and trade goods added to empty slots, slots unlocked, a Max crafting materials button (each stack to the limit stored with it) and technology repaired and recharged. The mf_ file beside the save is made to agree
+= 遊戲畫面：單位、奈米和水銀，每艘星艦、多功能工具和貨船的等級，以及所有物品欄：數量、向空欄位新增原材料、製成品和貿易品、解鎖欄位、製作材料最大化按鈕（每組補到其儲存的上限），以及修復並充能科技。存檔旁的 mf_ 檔案會同步更新
 
 Repair and recharge technology
 = 修復並充能科技
