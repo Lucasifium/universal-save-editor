@@ -82,6 +82,7 @@ pub mod madden;
 pub mod madmax;
 pub mod bugfables;
 pub mod cookieclicker;
+pub mod cotl;
 pub mod hotlinemiami;
 pub mod looseson;
 pub mod shifted;
