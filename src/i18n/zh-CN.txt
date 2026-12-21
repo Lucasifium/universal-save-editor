@@ -747,6 +747,125 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜索驱动器
 
+# src/game_ui/cult.rs
+
+Unknown ({0})
+= 未知({0})
+
+Add an item…
+= 添加物品…
+
+e.g. bone
+= 例如：骨头
+
+An added item starts at 1: type the amount you want. Story items, meals and the weapons of quests are only shown when the save already has them.
+= 新添加的物品数量为 1，请输入想要的数量。剧情物品、料理和任务武器只有在存档已拥有时才会显示。
+
+Loyalty
+= 忠诚度
+
+Life expectancy
+= 预期寿命
+
+Exhaustion
+= 疲惫
+
+Starvation
+= 饥饿
+
+Dissent
+= 异议
+
+Feed, rest and heal everyone
+= 让所有人吃饱、休息并痊愈
+
+Fills every follower's food and rest and clears illness, exhaustion and starvation.
+= 填满所有信徒的食物和休息，并清除疾病、疲惫和饥饿。
+
+Fill everyone's loyalty
+= 填满所有人的忠诚度
+
+Fills every follower's loyalty bar, so each can level up at the next talk.
+= 填满每位信徒的忠诚度条，下次对话时即可升级。
+
+Loyalty fills from 0 to 100, then the follower is ready to level up. A follower past their life expectancy can die of old age.
+= 忠诚度从 0 涨到 100，之后信徒即可升级。超过预期寿命的信徒可能会老死。
+
+Remove {0}
+= 移除{0}
+
+Add a trait…
+= 添加特质…
+
+Work and Worship
+= 工作与崇拜
+
+Possessions
+= 财产
+
+Sustenance
+= 食粮
+
+Afterlife
+= 来世
+
+Law and Order
+= 法律与秩序
+
+Sins
+= 罪孽
+
+Both
+= 两者
+
+Declared doctrines
+= 已颁布的教义
+
+Not declared yet
+= 尚未颁布
+
+Swap a doctrine you have declared for the other one of its pair. The ritual, building or trait it brings is swapped with it.
+= 把已颁布的教义换成同一对中的另一条。它带来的仪式、建筑或特质也会一起更换。
+
+Tarot cards
+= 塔罗牌
+
+Curses
+= 诅咒
+
+Fleeces
+= 羊毛披风
+
+Follower forms
+= 信徒外形
+
+Comes from the story, a boss, an event or an expansion: shown only.
+= 来自剧情、首领、活动或扩展内容：仅供查看。
+
+Being worn: take it off in the game first.
+= 正在穿戴：请先在游戏中脱下。
+
+The only one left: the game needs at least one.
+= 只剩这一个：游戏至少需要一个。
+
+Adds the ones you don't have yet. What comes from the story, a boss, an event or an expansion you don't have is left out.
+= 添加你还没有的条目。来自剧情、首领、活动或你未拥有的扩展内容的条目不会添加。
+
+A ticked entry is unlocked. Unticking a weapon or a curse keeps it from turning up on a crusade.
+= 勾选的条目已解锁。取消勾选某件武器或诅咒后，它不会再在圣战中出现。
+
+Cult name
+= 教派名称
+
+Sins level
+= 罪孽等级
+
+Game screen: level, hearts and fervour, the cult's name, faith and levels, every item by name with new ones added, each follower's level, loyalty, needs and traits, a swap for each doctrine you declared, and tarot cards, relics, weapons, curses, fleeces, outfits and follower forms to unlock. Opens the encrypted slots of version 1.5 and later and the older JSON ones
+= 游戏界面：等级、红心和狂热，教派的名称、信仰和等级，所有物品按名称列出并可添加新物品，每位信徒的等级、忠诚度、需求和特质，更换已颁布的教义，以及可解锁的塔罗牌、圣物、武器、诅咒、羊毛披风、服装和信徒外形。可打开 1.5 及更高版本的加密存档和更早的 JSON 存档
+
+slot_0.mp, slot_1.mp … (slot_0.json before version 1.5)
+= slot_0.mp、slot_1.mp …(1.5 版本之前为 slot_0.json)
+
 # src/game_ui: Nioh 2, S.T.A.L.K.E.R., Salt and Sanctuary
 
 Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Items are listed by name. You can change how many consumables, smithing materials and ammunition you have, and the level, familiarity and effects of your gear. Edit offline only
@@ -4859,9 +4978,6 @@ Click a square to change it.
 Click an artifact to switch it on or off.
 = 点击神器可开启或关闭。
 
-Click an item to change it. Empty slots can't be filled from here (use the Tree tab).
-= 点击物品可进行更改。此处无法填充空栏位（请使用“树”标签页）。
-
 Click damage
 = 点击伤害
 
@@ -6424,9 +6540,6 @@ Game clock
 
 Game mode
 = 游戏模式
-
-Game mode: 0 Survival, 1 Creative, 2 Adventure, 3 Spectator. Health and food go up to 20.
-= 游戏模式:0 生存,1 创造,2 冒险,3 旁观。生命值和饥饿值最高 20。
 
 Game settings
 = 游戏设置
@@ -27918,9 +28031,6 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set. The 20th-anniversary build hasn't been checked
 = 游戏界面：生命值、护甲、防护服电量、各类弹药以及每件武器的弹匣，就地修改。游戏因数值为零而未记录的项目（无护甲、空弹匣）无法设置。
 
-Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the count of each stack the player carries)
-= 游戏界面：生命值、饥饿值、XP、游戏模式、世界设置、物品栏和末影箱(含每件物品的附魔和损耗，来自 level.dat 或世界的玩家文件)，并带有“制作材料拉满”按钮，可将已携带的金属锭、原矿、宝石、线、皮革及其他材料补满至 64，末影珍珠、末影之眼及其他进度物品不受影响。也能打开基岩版：世界的 level.dat（游戏模式、难度、作弊、游戏规则）和导出的 .mcworld（玩家携带的每一堆物品的数量）
-
 Game screen: health, food, water, sleep, the five skills and the day count. Checked on a public save
 = 游戏界面：生命值、食物、水、睡眠、五项技能和天数。已在公开存档上检查
 
@@ -27953,9 +28063,6 @@ Game screen: how many episodes of each of the three games are unlocked, the volu
 
 Game screen: level and experience (to 40), skill points, gold (to 2 billion), moon orbs (to 16,000), Lost Souls, the six hero stats (1 to 30), the chaos level up to the highest unlocked, and ammo; gear is listed (slot, favourite/junk), not edited. The profile (profile.sav): Skeleton Keys, Myth Rank, bank and lost loot SDUs, and unlocking every cosmetic. Encrypted again on save.
 = 游戏界面：等级和经验（最高 40 级）、技能点、金币（最多 20 亿）、月之宝珠（最多 16,000）、迷失之魂、六项英雄属性（1 到 30）、最高到已解锁等级的混乱等级和弹药；装备只列出（栏位、收藏/垃圾标记），不可编辑。档案（profile.sav）：骷髅钥匙、神话等级、银行和失物招领 SDU，以及解锁全部外观。保存时会重新加密。
-
-Game screen: level, XP, hearts and fervour, cult faith, level and doctrine levels, and the inventory by item name. Checked on a public sample save
-= 游戏界面：等级、XP、心和 fervour、教团信仰、等级和教义等级，以及按物品名称列出的物品栏。已在公开的样本存档上检查
 
 Game screen: level, experience, ability points, life and energy cells, keystones, mapstones, deaths, and every skill and ability-tree upgrade to tick on or off; the load menu's copy of life and energy is kept in step. Definitive Edition and the original. Checked on a public save
 = 游戏界面：等级、经验、能力点、生命和能量单元、keystone、mapstone、死亡次数，以及每项可勾选开关的技能和能力树升级；读取菜单中的生命和能量副本会同步更新。适用于 Definitive Edition 和原版。已在公开存档上检查
@@ -28790,9 +28897,6 @@ slot saves
 
 slot1_save01.ff8 (the auto save) … slot2_save30.ff8
 = slot1_save01.ff8（自动存档）… slot2_save30.ff8
-
-slot_0.json … (the .json save; a .mp file is a different format)
-= slot_0.json …（.json 存档；.mp 文件是另一种格式）
 
 system_data.bin (title id 01006A800016E000)
 = system_data.bin（title id 01006A800016E000）
@@ -37378,17 +37482,11 @@ Minecraft player
 Enchantments
 = 附魔
 
-Stored enchantments
-= 存储的附魔
-
 Enchantment {0}
 = 附魔 {0}
 
 This world keeps its players in separate files. Open one from the world's playerdata folder (players/data in the newest versions) to edit a player.
 = 此世界把玩家保存在单独的文件里。要编辑玩家，请打开世界 playerdata 文件夹(最新版本为 players/data)中的一个文件。
-
-Enchantment levels from 1 to 255 are accepted, and levels above the game's usual limit work. Adding or removing an enchantment isn't possible here (use the Tree tab).
-= 接受 1 到 255 的附魔等级，超过游戏常规上限的等级在游戏中也有效。这里不能添加或移除附魔(请使用“树”标签)。
 
 Ender chest
 = 末影箱
@@ -39301,12 +39399,6 @@ Minecraft (Bedrock)
 World's game mode
 = 世界的游戏模式
 
-{0} (slot {1})
-= {0}（第 {1} 格）
-
-Only the number in each stack can be changed; empty slots stay empty. Most stacks hold up to 64, some (eggs, snowballs, ender pearls, signs) 16, and tools and armour 1. The world's database is written again inside the .mcworld when you save; import the edited .mcworld into the game.
-= 只能修改每一堆的数量；空格子保持为空。大多数物品一堆最多 64 个，部分（鸡蛋、雪球、末影珍珠、告示牌）16 个，工具和盔甲 1 个。保存时会在 .mcworld 内重写世界数据库；请把编辑后的 .mcworld 导入游戏。
-
 # data/games/nioh-2.toml (items)
 Smithing materials
 = 锻造材料
@@ -40590,6 +40682,162 @@ Learn
 
 Learn ability
 = 学习技能
+
+Add an enchantment
+= 添加附魔
+
+Advancement messages
+= 进度消息
+
+Angry mobs calm down when you die
+= 死亡后愤怒的生物会平静下来
+
+Armour and off hand
+= 护甲和副手
+
+Torso
+= 躯干
+
+Click a slot to change it. An empty slot can be given an item.
+= 点击格子即可修改。空格子可以放入物品。
+
+Day time
+= 一天中的时间
+
+Dimension
+= 维度
+
+Ender pearls vanish on death
+= 死亡时末影珍珠消失
+
+Feet
+= 脚部
+
+Fire spread distance
+= 火焰蔓延距离
+
+Food goes up to 20. XP progress runs from 0 to 1, the next level.
+= 食物最高为 20。经验进度从 0 到 1，到 1 即升级。
+
+Game mode for new players
+= 新玩家的游戏模式
+
+Hotbar {0}
+= 快捷栏 {0}
+
+Import the edited .mcworld into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
+= 保存后，把修改过的 .mcworld 导入游戏。基岩版不能添加建筑方块，但可以添加工具、护甲、食物、材料和其他物品。
+
+Inside it
+= 内含物品
+
+Items can only be added to saves from Java 1.13 or later.
+= 只有 Java 1.13 或更高版本的存档才能添加物品。
+
+Lava sources form
+= 形成熔岩源
+
+Legs
+= 腿部
+
+Levels go up to 255. The game keeps levels above its usual limit.
+= 等级最高为 255。超出通常上限的等级在游戏中会保留。
+
+Locator bar
+= 定位栏
+
+Max enchantment levels
+= 附魔等级拉满
+
+Mob crowding limit
+= 生物拥挤上限
+
+Monster spawning
+= 怪物生成
+
+Nether
+= 下界
+
+Nether portals work
+= 下界传送门可用
+
+No enchantment is below its highest level.
+= 没有低于最高等级的附魔。
+
+Nothing is damaged.
+= 没有损坏的物品。
+
+Off hand
+= 副手
+
+Overworld
+= 主世界
+
+Patrols
+= 灾厄巡逻队
+
+Pick a spot with room to stand. A player inside a block takes damage.
+= 请选择有空间站立的位置。卡在方块里的玩家会受到伤害。
+
+Raids
+= 袭击
+
+Raids turned off
+= 关闭袭击
+
+Raining
+= 下雨
+
+Raises every enchantment already on an item to the highest level the game gives it, such as Sharpness 5. Higher levels stay as they are.
+= 把物品上已有的每个附魔提升到游戏给予的最高等级，例如锋利 5。更高的等级保持不变。
+
+Remove item
+= 移除物品
+
+Repair all items
+= 修复所有物品
+
+Respawn point
+= 重生点
+
+Sets the damage of every tool, weapon and armour piece in the inventory, armour slots and ender chest to 0.
+= 把物品栏、护甲格和末影箱中所有工具、武器和护甲的损坏值设为 0。
+
+Snow layers
+= 积雪层数
+
+Spawner blocks work
+= 刷怪笼可用
+
+The End
+= 末地
+
+The bed or respawn anchor the player used last. Without one there, they return to the world's spawn point.
+= 玩家最后使用的床或重生锚。如果那里已经没有，玩家会回到世界出生点。
+
+The game rules are in data/minecraft/game_rules.dat in the world's folder. Open that file to change them.
+= 游戏规则在世界文件夹的 data/minecraft/game_rules.dat 中。打开该文件即可修改。
+
+Thundering
+= 雷暴
+
+Vines spread
+= 藤蔓蔓延
+
+Wandering traders
+= 流浪商人
+
+Wardens
+= 监守者
+
+Water sources form
+= 形成水源
+
+XP progress
+= 经验进度
+
+Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the player's items, health, XP and position)
+= 游戏界面：生命、食物、经验、游戏模式、位置、世界设置和游戏规则，以及物品栏、护甲和末影箱的每个格子。可以填充空格子，更换或移除物品，设置数量，修复工具，添加或移除附魔。可打开 level.dat、世界的玩家文件和 game_rules.dat。“制作材料拉满”按钮会把已携带的锭、粗矿、宝石、线、皮革等材料补到 64，不会改动末影珍珠、末影之眼等进度物品。也能打开基岩版：世界的 level.dat（游戏模式、难度、作弊、游戏规则）和导出的 .mcworld（玩家的物品、生命、经验和位置）
 
 Chapter 2 or later
 = 第2章及以后
