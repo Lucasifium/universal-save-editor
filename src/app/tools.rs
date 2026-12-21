@@ -582,7 +582,7 @@ impl App {
         let ext = d.path.extension().map(|e| e.to_string_lossy().to_lowercase()).unwrap_or_default();
         let magic = Self::header_bytes(data);
         let size = data.len();
-        let sum = d.opts.sum;
+        let sum = d.opts.sum.or_else(|| d.layers.iter().find_map(|l| if let Layer::Sum(s) = l { Some(*s) } else { None }));
         let mut choice = None;
         modal(ctx, tr("Use these names for every save of this game"), |ui| {
             ui.set_max_width(fit(ctx, 440.0));
@@ -689,7 +689,7 @@ impl App {
                     }
                 });
             });
-            let left = h.results.len();
+            let left = h.found();
             let steps: [(&str, String); 4] = [
                 (tr("Search"), tr("In the game, look at a number you want to change (gold, ammo, a stat) and save. Type it in Value search below and press Search.").into()),
                 (
@@ -697,7 +697,7 @@ impl App {
                     if h.all_locations {
                         tr("Every location is in play. Make the value go up or down in the game, save, then pick Increased or Decreased and press Refine.").into()
                     } else {
-                        trf("{0} places hold that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left.", &[&left])
+                        trf("{0} places hold that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left. Have an older save with another number? Type that number and press Refine with another save.", &[&left])
                     },
                 ),
                 (
@@ -729,7 +729,7 @@ impl App {
             }
             ui.add_space(2.0);
             ui.horizontal_wrapped(|ui| {
-                ui.weak(tr("No luck? Try another number type, or"));
+                ui.weak(tr("No luck? Untick Aligned or try Big-endian. A game can also keep its number multiplied or hidden: start with Unknown starting value instead, or"));
                 ui.hyperlink_to(tr("ask for this game"), REQUEST_GAME);
             });
         });
@@ -749,7 +749,7 @@ impl App {
     /// game has finished writing a new copy.
     #[cfg(not(target_arch = "wasm32"))]
     pub(super) fn poll_auto_refine(&mut self, ctx: &egui::Context, now: f64) {
-        let scanning = self.hex.searched && (self.hex.all_locations || !self.hex.results.is_empty());
+        let scanning = self.hex.scanning();
         let Some(path) = self.doc.as_ref().filter(|d| matches!(d.content, Content::Binary(_))).map(|d| d.path.clone()) else { return };
         if !self.hex.auto_refine || !scanning {
             self.hex.watch = None;

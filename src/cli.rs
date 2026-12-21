@@ -145,6 +145,7 @@ fn patch(a: &Args) -> Result<(), String> {
     };
     let inner = d.layers.iter().rev().find_map(|l| match l {
         formats::Layer::ZipEntry { name, .. } | formats::Layer::Copeck { name, .. } => Some(name.clone()),
+        formats::Layer::Packed(p) => Some(p.name().to_string()),
         formats::Layer::Ps2Card { file, .. } => Some(file.name.clone()),
         formats::Layer::PsSave { name, .. } => Some(name.clone()),
         _ => None,

@@ -31,6 +31,7 @@ The builds are not code-signed yet, so Windows SmartScreen may warn about a new 
 - Lists every change in words before it writes, so you can untick anything you don't want.
 - Checks that the new file reads back exactly before it touches your save, and tells you if the game changed the file in the meantime.
 - Compares a save with another one, which helps when you are looking for a value.
+- Searches saves it doesn't know for a number of any type, and narrows the results with a second save.
 - Opens several saves in tabs, and copies values from one to another.
 - Runs from the command line for scripts and batch edits.
 - Comes in 13 languages: English, German, Spanish, French, Italian, Polish, Turkish, Russian, Brazilian Portuguese, Japanese, Korean and Chinese (simplified and traditional).

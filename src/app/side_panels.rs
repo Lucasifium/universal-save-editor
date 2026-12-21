@@ -35,6 +35,21 @@ pub(super) fn type_combo(ui: &mut egui::Ui, id: &str, ty: &mut NumType) {
     });
 }
 
+/// The number type to search for, with "Any number" (whatever way the game stores it) first.
+fn search_type_combo(ui: &mut egui::Ui, h: &mut HexState) {
+    let any = tr("Any number");
+    let shown = if h.search_any { any } else { h.search_type.name() };
+    egui::ComboBox::from_id_salt("search_type").selected_text(shown).width(120.0).show_named(ui, tr("Type"), |ui| {
+        ui.selectable_value(&mut h.search_any, true, any).on_hover_text(tr("Looks for the number in every size and as a decimal number, so you don't have to know how the game stores it"));
+        for t in NumType::ALL {
+            if ui.selectable_label(!h.search_any && h.search_type == t, t.name()).clicked() {
+                h.search_any = false;
+                h.search_type = t;
+            }
+        }
+    });
+}
+
 impl App {
     pub(super) fn changes_panel(&mut self, ctx: &egui::Context, now: f64) {
         let mut revert: Vec<(String, Value)> = vec![];
@@ -240,6 +255,7 @@ impl App {
             return;
         }
         let mut refine = false;
+        let mut refine_with = false;
         let mut labels_changed = false;
         let mut byte_edit: Option<(usize, Vec<u8>)> = None;
         let mut status: Option<Result<String, String>> = None;
@@ -319,6 +335,30 @@ impl App {
                     if h.labels.is_empty() {
                         ui.weak(tr("Binary saves have no names. Find a value with Value search, click it, then name it here \u{2014} names are remembered for this file."));
                     }
+                    let mut forget = false;
+                    let mut take = None;
+                    match &h.names_from {
+                        NamesFrom::Here => {}
+                        NamesFrom::OtherSave => {
+                            ui.weak(tr("These names come from another save of this game. Check that the numbers look right before you change one: some games move their data around."));
+                            forget = crate::widgets::small_button(ui, tr("Don't use them here")).clicked();
+                        }
+                        NamesFrom::Offered(names) => {
+                            ui.weak(trf("Another save of this game has {0} named values, but it isn't the same size, so they may sit elsewhere in this one.", &[&names.len()]));
+                            if crate::widgets::small_button(ui, tr("Try them here")).clicked() {
+                                take = Some(names.clone());
+                            }
+                        }
+                    }
+                    if forget {
+                        h.labels.clear();
+                        h.label_edits.clear();
+                        h.names_from = NamesFrom::Here;
+                    }
+                    if let Some(names) = take {
+                        h.labels = names;
+                        h.names_from = NamesFrom::OtherSave;
+                    }
                     let mut remove = None;
                     for (&off, l) in &h.labels {
                         ui.horizontal(|ui| {
@@ -387,10 +427,10 @@ impl App {
                             show_guide = true;
                         }
                     }
-                    let scanning = h.searched && (h.all_locations || !h.results.is_empty());
+                    let scanning = h.scanning();
                     let mut start = false;
                     ui.horizontal(|ui| {
-                        type_combo(ui, "search_type", &mut h.search_type);
+                        search_type_combo(ui, h);
                         let mode = if scanning { &mut h.next_mode } else { &mut h.first_mode };
                         let modes: &[hex_view::ScanMode] = if scanning { &hex_view::ScanMode::NEXT } else { &hex_view::ScanMode::FIRST };
                         egui::ComboBox::from_id_salt("scan_mode").selected_text(mode.name()).width(140.0).show_named(ui, mode.name(), |ui| {
@@ -414,7 +454,7 @@ impl App {
                             }
                         });
                     }
-                    ui.horizontal(|ui| {
+                    ui.horizontal_wrapped(|ui| {
                         if ui.button(if scanning { tr("Start over") } else { tr("Search") }).clicked() {
                             if scanning {
                                 h.set_results(Vec::new());
@@ -429,6 +469,13 @@ impl App {
                             .clicked()
                         {
                             refine = true;
+                        }
+                        if scanning
+                            && ui.button(tr("Refine with another save\u{2026}"))
+                                .on_hover_text(tr("Pick an older or newer save of the same game. The test above is applied to that save, and only the places that pass it are kept; this save stays open."))
+                                .clicked()
+                        {
+                            refine_with = true;
                         }
                         crate::widgets::checkbox(ui, &mut h.aligned, tr("Aligned")).on_hover_text(tr("Only test offsets that are a multiple of the value size. Faster, and how most games store numbers."));
                     });
@@ -446,21 +493,26 @@ impl App {
                         ui.label(tr("Every location is still in play."));
                     }
                     if h.searched {
-                        ui.label(if h.results.len() >= hex_view::MAX_RESULTS { trf("{0} result(s) (capped)", &[&h.results.len()]) } else { trf("{0} result(s)", &[&h.results.len()]) });
+                        let n = h.found();
+                        ui.label(if h.results.len() >= hex_view::MAX_RESULTS { trf("{0} result(s) (capped)", &[&n]) } else { trf("{0} result(s)", &[&n]) });
+                        if n == 0 && !h.all_locations {
+                            ui.weak(tr("Nothing holds that number. Untick Aligned, try Big-endian below, or start with Unknown starting value. Some games keep a number multiplied (12.50 as 1250) or as text."));
+                        }
                         let mut jump = None;
                         ScrollArea::vertical().show_list(ui, "results", 220.0, |ui| {
-                            for &off in h.results.iter().take(1000) {
-                                let cur = hex_view::read_value(h.search_type, data, off, h.big_endian).unwrap_or_default();
+                            for &(off, ty) in h.shown.iter().take(1000) {
+                                let cur = hex_view::read_value(ty, data, off, h.big_endian).unwrap_or_default();
                                 let name = h.labels.get(&off).map(|l| format!("  [{}]", l.name)).unwrap_or_default();
-                                if ui.selectable_label(off == h.selected, RichText::new(format!("0x{off:08X}   {cur}{name}")).monospace()).clicked() {
-                                    jump = Some(off);
+                                let kind = if h.search_any { format!("  {}", ty.name()) } else { String::new() };
+                                if ui.selectable_label(off == h.selected, RichText::new(format!("0x{off:08X}   {cur}{kind}{name}")).monospace()).clicked() {
+                                    jump = Some((off, ty));
                                 }
                             }
                         });
-                        if let Some(o) = jump {
+                        if let Some((o, ty)) = jump {
                             h.jump(o);
-                            h.edit_type = h.search_type;
-                            h.edit_text = hex_view::read_value(h.search_type, data, o, h.big_endian).unwrap_or_default();
+                            h.edit_type = ty;
+                            h.edit_text = hex_view::read_value(ty, data, o, h.big_endian).unwrap_or_default();
                         }
                     }
                 });
@@ -546,6 +598,9 @@ impl App {
         }
         if refine {
             self.refine_from_disk();
+        }
+        if refine_with {
+            self.ask(Ask::RefineWith, None, None);
         }
         if let Some(e) = open_entry {
             self.reopen_with(|o| o.zip_entry = Some(e));

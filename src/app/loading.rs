@@ -271,6 +271,7 @@ impl App {
         self.game_section.clear();
         self.advanced_tab = Tab::Values;
         self.search.clear();
+        self.text_find = Default::default();
         self.collapsed.clear();
         self.collapsed_gen += 1;
         self.raw_error = None;
@@ -326,25 +327,46 @@ impl App {
         Some(PathBuf::from(p))
     }
 
+    /// The names given to places in this save. A save with none of its own gets those from
+    /// another save of the same game when both are the same size, as the places then match in
+    /// most games; otherwise they are only offered.
     pub(super) fn load_labels(&mut self) {
+        self.load_own_labels();
+        let Some(Doc { path, content: Content::Binary(b), .. }) = &self.doc else { return };
+        if !self.hex.labels.is_empty() {
+            return;
+        }
+        let Some(kept) = crate::hexnames::Store::load().of(path) else { return };
+        let labels: BTreeMap<usize, OffsetLabel> = kept.labels.into_iter().filter(|(o, l)| o + l.ty.size() <= b.len()).collect();
+        if labels.is_empty() {
+            return;
+        }
+        if kept.size == b.len() {
+            self.hex.labels = labels;
+            self.hex.names_from = NamesFrom::OtherSave;
+        } else {
+            self.hex.names_from = NamesFrom::Offered(labels);
+        }
+    }
+
+    fn load_own_labels(&mut self) {
         let Some(path) = self.labels_path() else { return };
         let Ok(text) = crate::vfs::read_to_string(path) else { return };
         let Ok(v) = serde_json::from_str::<Value>(&text) else { return };
-        for l in v["labels"].as_array().into_iter().flatten() {
-            let (Some(off), Some(name), Some(ty)) =
-                (l["offset"].as_u64(), l["name"].as_str(), l["type"].as_str().and_then(NumType::from_name))
-            else {
-                continue;
-            };
-            self.hex.labels.insert(off as usize, OffsetLabel { name: name.to_string(), ty });
-        }
+        self.hex.labels = crate::hexnames::read_list(&v["labels"]);
     }
 
     pub(super) fn save_labels(&mut self) {
         let Some(path) = self.labels_path() else { return };
-        let list: Vec<Value> =
-            self.hex.labels.iter().map(|(o, l)| json!({"offset": o, "name": l.name, "type": l.ty.name()})).collect();
-        let result = if list.is_empty() {
+        self.hex.names_from = NamesFrom::Here;
+        // Kept for the game's other saves too.
+        if let Some(Doc { path: save, content: Content::Binary(b), .. }) = &self.doc {
+            if let Err(e) = crate::hexnames::Store::load().keep(save, b.len(), &self.hex.labels) {
+                self.fail(trf("Couldn't save names to {0}: {1}", &[&"hexnames.json", &io_reason(&e)]));
+            }
+        }
+        let list = crate::hexnames::write_list(&self.hex.labels);
+        let result = if self.hex.labels.is_empty() {
             if crate::vfs::exists(&path) { crate::vfs::remove_file(&path) } else { Ok(()) }
         } else {
             crate::vfs::write(&path, serde_json::to_string_pretty(&json!({ "labels": list })).unwrap())
@@ -404,6 +426,36 @@ impl App {
         self.edit_gen += 1;
         self.recompute_dirty();
         self.info(trf("Re-read the file: {0} \u{203A} {1} possible locations.", &[&before, &after]));
+    }
+
+    /// Keeps the places of a value search that also pass the chosen test in another save of the
+    /// same game. The open save stays as it is.
+    pub(super) fn refine_with(&mut self, other: &Path) {
+        let Some(d) = &self.doc else { return };
+        let Content::Binary(here) = &d.content else { return };
+        let raw = match crate::vfs::read(other) {
+            Ok(r) => r,
+            Err(e) => return self.fail(trf("Couldn't open {0}: {1}", &[&other.display(), &io_reason(&e)])),
+        };
+        // Read the way the open save was, up to its own path and extension.
+        let own = formats::Options::for_path(other);
+        let opts = formats::Options { ext: own.ext, path: own.path, sum: d.opts.sum, ..d.opts.clone() };
+        let there = formats::decode_with(&raw, &opts);
+        let Content::Binary(there) = there.content else {
+            return self.fail(tr("Those two files aren't the same kind of save, so they can't be compared."));
+        };
+        let same_size = here.len() == there.len();
+        match self.hex.refine(here, &there) {
+            Err(e) => self.fail(e),
+            Ok((before, after)) => {
+                let mut said = trf("Checked against {0}: {1} \u{203A} {2} possible locations.", &[&file_name(other), &before, &after]);
+                if !same_size {
+                    said.push(' ');
+                    said.push_str(tr("The two saves differ in size, so a value may sit in another place in each."));
+                }
+                self.info(said);
+            }
+        }
     }
 
     /// Re-read the open file with changed decode options (password, zip entry).

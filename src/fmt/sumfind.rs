@@ -90,14 +90,22 @@ impl Algo {
                 h.sum() as u64
             }
             Algo::Crc32c => {
-                let mut c = !0u32;
-                for &b in d {
-                    c ^= b as u32;
-                    for _ in 0..8 {
-                        c = if c & 1 != 0 { (c >> 1) ^ 0x82F6_3B78 } else { c >> 1 };
+                const TABLE: [u32; 256] = {
+                    let mut t = [0u32; 256];
+                    let mut i = 0;
+                    while i < 256 {
+                        let mut c = i as u32;
+                        let mut k = 0;
+                        while k < 8 {
+                            c = (c >> 1) ^ (0x82F6_3B78 & (c & 1).wrapping_neg());
+                            k += 1;
+                        }
+                        t[i] = c;
+                        i += 1;
                     }
-                }
-                !c as u64
+                    t
+                };
+                !d.iter().fold(!0u32, |c, &b| (c >> 8) ^ TABLE[usize::from(c as u8 ^ b)]) as u64
             }
             Algo::Adler32 => {
                 let (mut a, mut b) = (1u32, 0u32);
@@ -155,7 +163,7 @@ impl Algo {
     }
 
     /// The bytes stored for `d`'s checksum.
-    fn bytes(self, d: &[u8], be: bool) -> Vec<u8> {
+    pub(super) fn bytes(self, d: &[u8], be: bool) -> Vec<u8> {
         match self {
             Algo::Md5 => Md5::digest(d).to_vec(),
             Algo::Sha1 => Sha1::digest(d).to_vec(),
@@ -277,6 +285,59 @@ pub fn find(d: &[u8], others: &[Vec<u8>]) -> Vec<Sum> {
     out
 }
 
+/// The checksums that a file holds beyond doubt, found without being asked: only kinds that
+/// don't match by chance (32 bits or more), in the places games keep them, and, when there is
+/// more than one, only if all of them can be kept right together.
+pub fn auto(d: &[u8]) -> Vec<Sum> {
+    let n = d.len();
+    if !(24..=16 << 20).contains(&n) {
+        return vec![];
+    }
+    let mut out: Vec<Sum> = vec![];
+    for algo in [Algo::Sha256, Algo::Sha1, Algo::Md5, Algo::Crc32, Algo::Crc32c, Algo::Fnv1a32, Algo::Adler32] {
+        let w = algo.width();
+        // The slower ones on big files would hold up opening them.
+        if n < w + 16 || (algo != Algo::Crc32 && n > 2 << 20) || (algo == Algo::Adler32 && n < 512) {
+            continue;
+        }
+        let head: Vec<usize> = (0..=if algo.is_hash() { 32 } else { 64 }).step_by(4).filter(|at| at + w + 16 <= n).collect();
+        let tail = [n - w, n - w - 4, n - w - 8];
+        let places = head.iter().map(|&at| (at, [Span::After, Span::Zeroed])).chain(tail.iter().map(|&at| (at, [Span::Before, Span::Zeroed])));
+        for (at, spans) in places {
+            // Checksum bytes look random; sizes and counters have zeros in them.
+            if d[at..at + w].iter().filter(|&&b| b == 0).count() > w / 4 || out.iter().any(|s| at < s.at + s.algo.width() && s.at < at + w) {
+                continue;
+            }
+            let orders: &[bool] = if algo.is_hash() { &[false] } else { &[false, true] };
+            let hit = spans.iter().flat_map(|&span| orders.iter().map(move |&be| Sum { algo, at, be, span })).find(|s| s.holds(d));
+            out.extend(hit);
+        }
+    }
+    // Changes a byte none of them holds and sees whether they can all be made right again.
+    let free = (0..n).rev().find(|&i| out.iter().all(|s| i < s.at || i >= s.at + s.algo.width()));
+    let mut trial = d.to_vec();
+    if let Some(i) = free {
+        trial[i] ^= 0x55;
+    }
+    if fix_all(&out, &mut trial).is_err() {
+        out.clear();
+    }
+    out
+}
+
+/// Writes every checksum again, in whatever order leaves them all right.
+pub fn fix_all(sums: &[Sum], d: &mut [u8]) -> Result<(), String> {
+    for _ in 0..=sums.len() {
+        if sums.iter().all(|s| s.holds(d)) {
+            return Ok(());
+        }
+        for s in sums {
+            s.fix(d)?;
+        }
+    }
+    Err("the file's checksums can't be worked out together".into())
+}
+
 /// Fix-ups chosen for files, kept in the settings folder so they apply whenever the file opens.
 #[cfg(not(target_arch = "wasm32"))]
 fn store() -> Option<std::path::PathBuf> {
@@ -355,6 +416,30 @@ mod tests {
             s.fix(&mut d).unwrap();
             assert!(s.holds(&d));
         }
+    }
+
+    #[test]
+    fn finds_strong_checksums_on_its_own() {
+        let base: Vec<u8> = (0..3000u32).map(|i| (i * 31 % 251) as u8).collect();
+        for s in [
+            Sum { algo: Algo::Crc32, at: 12, be: false, span: Span::After },
+            Sum { algo: Algo::Crc32, at: base.len() - 4, be: true, span: Span::Before },
+            Sum { algo: Algo::Sha1, at: 0, be: false, span: Span::After },
+            Sum { algo: Algo::Md5, at: 8, be: false, span: Span::Zeroed },
+        ] {
+            let mut d = base.clone();
+            s.fix(&mut d).unwrap();
+            assert_eq!(auto(&d), vec![s]);
+        }
+        assert_eq!(auto(&base), vec![]);
+        assert_eq!(auto(&[0; 4000]), vec![]);
+        // A header checksum over everything after it, the trailing one included.
+        let (tail, head) = (Sum { algo: Algo::Crc32, at: base.len() - 4, be: false, span: Span::Before }, Sum { algo: Algo::Crc32, at: 0, be: false, span: Span::After });
+        let mut d = base.clone();
+        // The trailing one covers the header too, so the two can't both hold.
+        tail.fix(&mut d).unwrap();
+        head.fix(&mut d).unwrap();
+        assert_eq!(auto(&d), vec![head]);
     }
 
     #[test]

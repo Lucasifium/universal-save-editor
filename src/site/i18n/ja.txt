@@ -234,8 +234,8 @@ It lists the games whose saves are on your computer, newest first. It also looks
 If the game or a cloud sync changes a save after you open it, the editor asks before writing over it.
 = 開いた後でゲームやクラウド同期がセーブデータを変更した場合、エディターは上書きする前に確認します。
 
-For games without a screen, value search finds a number you know, like your gold, or one you don't, like a health bar: save, play, save again and keep what went up or down.
-= 専用画面のないゲームでは、値の検索で、所持金のように分かっている数値や、体力ゲージのように分からない数値を見つけられます。セーブして遊び、もう一度セーブして、増えた値や減った値を残していきます。
+For games without a screen, value search finds a number you know, like your gold, or one you don't, like a health bar: save, play, save again and keep what went up or down. An older save can narrow the results too.
+= 専用画面のないゲームでは、値の検索で、所持金のように分かっている数値や、体力ゲージのように分からない数値を見つけられます。セーブして遊び、もう一度セーブして、増えた値や減った値を残していきます。以前のセーブデータを使って絞り込むこともできます。
 
 You can name the values you found and use those names for every save of that game, or share them with others as a small template file.
 = 見つけた値に名前を付けて、そのゲームのすべてのセーブデータで使ったり、小さなテンプレートファイルとしてほかの人と共有したりできます。

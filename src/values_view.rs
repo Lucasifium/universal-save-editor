@@ -404,6 +404,52 @@ fn value_contains(v: &Value, needle: &str) -> bool {
     widgets::display(v).to_lowercase().contains(needle)
 }
 
+/// A search for numbers: `=250`, `>100`, `<=5` or `10..20`, alone or after a name (`gold >100`).
+#[derive(Clone, Copy, Debug, PartialEq)]
+struct NumberTest {
+    lo: f64,
+    hi: f64,
+    /// Whether `lo` and `hi` themselves count.
+    ends: (bool, bool),
+}
+
+impl NumberTest {
+    /// The test at the end of a search, and the text in front of it.
+    fn split(needle: &str) -> Option<(NumberTest, &str)> {
+        let at = needle.find(['=', '<', '>']).or_else(|| needle.rfind(char::is_whitespace).map(|i| i + 1)).unwrap_or(0);
+        let (text, test) = (needle[..at].trim(), needle[at..].trim());
+        let num = |s: &str| s.trim().replace(',', "").parse::<f64>().ok().filter(|n| n.is_finite());
+        let (inf, t) = (f64::INFINITY, test);
+        let made = |lo, hi, ends| Some(NumberTest { lo, hi, ends });
+        let test = if let Some(r) = t.strip_prefix(">=") {
+            made(num(r)?, inf, (true, true))
+        } else if let Some(r) = t.strip_prefix("<=") {
+            made(-inf, num(r)?, (true, true))
+        } else if let Some(r) = t.strip_prefix('>') {
+            made(num(r)?, inf, (false, true))
+        } else if let Some(r) = t.strip_prefix('<') {
+            made(-inf, num(r)?, (true, false))
+        } else if let Some(r) = t.strip_prefix('=') {
+            made(num(r)?, num(r)?, (true, true))
+        } else {
+            let (a, b) = t.split_once("..")?;
+            let (a, b) = (num(a)?, num(b)?);
+            made(a.min(b), a.max(b), (true, true))
+        };
+        test.map(|t| (t, text))
+    }
+
+    /// Does a value pass? Numbers a game keeps as text count too.
+    fn passes(&self, v: &Value) -> bool {
+        let n = match v {
+            Value::Number(n) => n.as_f64(),
+            Value::String(s) => s.trim().parse().ok(),
+            _ => None,
+        };
+        n.is_some_and(|n| (n > self.lo || (self.ends.0 && n == self.lo)) && (n < self.hi || (self.ends.1 && n == self.hi)))
+    }
+}
+
 /// Rows to display after search / section collapse / advanced filtering.
 pub fn filter(model: &Model, root: &Value, needle: &str, advanced: bool, collapsed: &HashSet<usize>) -> Vec<Disp> {
     filter_with(model, root, needle, advanced, collapsed, &[], false)
@@ -432,7 +478,9 @@ pub fn filter_with(model: &Model, root: &Value, needle: &str, advanced: bool, co
             group(Group::Pinned, pinned, &mut out);
         }
     }
-    let search = Search { needle: &needle, contexts: if needle.is_empty() { Vec::new() } else { model.contexts.matching(&needle) } };
+    let test = NumberTest::split(&needle);
+    let text = test.map_or(needle.as_str(), |t| t.1);
+    let search = Search { needle: text, contexts: if text.is_empty() { Vec::new() } else { model.contexts.matching(text) } };
     // (The browser has one thread and can't start another.)
     let threads = std::thread::available_parallelism().map_or(1, |n| n.get());
     let mut start = 0;
@@ -443,7 +491,11 @@ pub fn filter_with(model: &Model, root: &Value, needle: &str, advanced: bool, co
         if advanced || !section.advanced {
             let wanted = |i: usize| {
                 let r = &model.rows[i];
-                (advanced || r.editable) && (needle.is_empty() || search.text_matches(model, i) || model.value(root, i).is_some_and(|v| value_contains(v, &needle)))
+                (advanced || r.editable)
+                    && match test {
+                        Some((t, _)) => model.value(root, i).is_some_and(|v| t.passes(v)) && (text.is_empty() || search.text_matches(model, i)),
+                        None => needle.is_empty() || search.text_matches(model, i) || model.value(root, i).is_some_and(|v| value_contains(v, &needle)),
+                    }
             };
             let hits: Vec<usize> = if needle.is_empty() || end - start < PARALLEL_ROWS || threads == 1 {
                 (start..end).filter(|&i| wanted(i)).collect()
@@ -861,6 +913,24 @@ mod tests {
             assert_eq!(value_contains(&v, needle), widgets::display(&v).to_lowercase().contains(needle), "{v} / {needle}");
             assert_eq!(value_contains(&v, needle), want, "{v} / {needle}");
         }
+    }
+
+    #[test]
+    fn number_searches() {
+        let root = json!({"Player": {"gold": 1250, "gems": 25, "hp": 87.5, "score": "250"}, "Shop": {"gold": 25}});
+        let model = build(&root, &Names::default(), None);
+        let hits = |q: &str| {
+            let rows = filter(&model, &root, q, true, &HashSet::new());
+            rows.iter().filter_map(|d| if let Disp::Item(i) = d { model.value(&root, *i).cloned() } else { None }).collect::<Vec<_>>()
+        };
+        assert_eq!(hits("=25"), [json!(25), json!(25)]);
+        assert_eq!(hits(">100"), [json!(1250), json!("250")]);
+        assert_eq!(hits("80..90"), [json!(87.5)]);
+        assert_eq!(hits("gold <100"), [json!(25)]);
+        assert_eq!(hits("gold 1,000..2,000"), [json!(1250)]);
+        assert_eq!(hits("25").len(), 4, "plain digits still search in the text of a value");
+        assert_eq!(NumberTest::split("<b>"), None);
+        assert_eq!(NumberTest::split("a..b"), None);
     }
 
     #[test]
