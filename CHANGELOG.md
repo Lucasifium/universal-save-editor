@@ -3,6 +3,7 @@
 ## Unreleased
 
 - Cult of the Lamb: opens the saves of version 1.5 and later. Add items, edit followers and their traits, swap doctrines, and unlock tarot cards, relics, weapons, fleeces and more.
+- Deltarune: items, gear, storage and spells are listed by name, including in Chapter 2 and later.
 
 ## 0.9.15
 
