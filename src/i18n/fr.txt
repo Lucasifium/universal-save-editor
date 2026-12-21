@@ -747,6 +747,39 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Relancer la recherche sur les lecteurs
 
+Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
+= Argent, aptitudes sociales, rangs des confidents, objets, Personas de Joker et compendium, ainsi que le niveau, les stats et les compétences de chaque Phantom Thief.
+
+Compendium
+= Compendium
+
+Compendium ({0} of {1})
+= Compendium ({0} sur {1})
+
+e.g. Jack Frost
+= p. ex. Jack Frost
+
+Register every Persona
+= Enregistrer toutes les Personas
+
+Every Persona is already registered.
+= Toutes les Personas sont déjà enregistrées.
+
+Fills the compendium. Personas you already have there keep their level and skills.
+= Remplit le compendium. Les Personas déjà présentes gardent leur niveau et leurs compétences.
+
+Click a Persona to register it as it starts out, ready to summon from the compendium. The ones already registered stay as they are.
+= Cliquez sur une Persona pour l'enregistrer dans son état de départ et pouvoir l'invoquer depuis le compendium. Celles déjà enregistrées ne changent pas.
+
+Pick a Persona for one of Joker's slots, empty ones included, and it arrives as it starts out: level, stats, trait and skills. For the others only the name changes.
+= Choisissez une Persona pour un emplacement de Joker, même vide : elle arrive dans son état de départ, avec niveau, stats, trait et compétences. Pour les autres, seul le nom change.
+
+Setting a level also sets the experience it starts at. Stats stay as they are.
+= Changer le niveau règle aussi l'expérience à laquelle il commence. Les stats ne changent pas.
+
+Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium
+= Écran de jeu : argent, aptitudes sociales, rangs des confidents et nombre de chaque objet par son nom, ainsi que PV, PS, niveau, expérience, stats, trait et compétences des Personas de Joker et de chaque membre du groupe. Ajoutez des Personas aux emplacements vides de Joker et enregistrez n'importe laquelle dans le compendium
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
@@ -37700,12 +37733,6 @@ Skill {0}
 Personas, traits and skills
 = Personas, traits et compétences
 
-Changing a Persona's name leaves its level, stats, skills and trait as they are: set those as well. Names, skills and traits come from the game's own tables.
-= Changer une Persona ne modifie ni son niveau, ni ses stats, ni ses compétences, ni son trait : réglez-les aussi. Les noms, compétences et traits viennent des tables du jeu.
-
-Game screen: money, social stats, Confidant ranks and the count of every item by name, and for Joker and each party member the HP, SP, levels, experience and stats of their Personas, with each Persona, its trait and its eight skills chosen by name from lists (Joker's own Personas included). The encrypted, compressed save is opened and packed again with its checksums kept right. Checked on public saves
-= Écran de jeu : argent, aptitudes sociales, rangs des confidents et le nombre de chaque objet par nom et, pour Joker et chaque membre du groupe, PV, PM, niveaux, expérience et stats de leurs Personas, avec chaque Persona, son trait et ses huit compétences choisis par nom dans des listes (y compris les Personas de Joker). La sauvegarde chiffrée et compressée est ouverte puis recompactée avec des sommes de contrôle correctes. Vérifié sur des sauvegardes publiques
-
 # src/game_ui/screens2.rs (Diablo II items)
 Where
 = Emplacement
@@ -39048,9 +39075,6 @@ How many of each item you carry (up to 99; outfits 0 or 1). Key items are shown,
 
 Only Confidants already met are listed. Ranks go to 10; ranks the story raises (Igor, Morgana, Caroline and Justine, Mishima, Yoshida and Sae) are shown, not changed. Raising a rank skips its scenes and the abilities they give may not unlock.
 = Seuls les confidents déjà rencontrés sont listés. Les rangs vont jusqu'à 10 ; ceux que l'histoire augmente (Igor, Morgana, Caroline et Justine, Mishima, Yoshida et Sae) sont affichés, pas modifiés. Monter un rang saute ses scènes et les capacités qu'elles donnent peuvent ne pas se débloquer.
-
-Money, social stats, Confidant ranks, item counts, and HP, SP, levels, experience and Persona stats for the Phantom Thieves (a party member's level is their Persona's).
-= Argent, aptitudes sociales, rangs des confidents, nombre d'objets, et PV, PS, niveaux, expérience et statistiques de Persona des Phantom Thieves (le niveau d'un membre du groupe est celui de sa Persona).
 
 # src/game_ui/fallout3nv.rs
 

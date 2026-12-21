@@ -747,6 +747,39 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜尋驅動器
 
+Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
+= 金錢、社會能力、協力者等級、物品、Joker 的人格面具和人格面具全書，以及每位怪盜團成員的等級、屬性與技能。
+
+Compendium
+= 人格面具全書
+
+Compendium ({0} of {1})
+= 人格面具全書（{0}/{1}）
+
+e.g. Jack Frost
+= 例如 Jack Frost
+
+Register every Persona
+= 登錄全部人格面具
+
+Every Persona is already registered.
+= 所有人格面具都已登錄。
+
+Fills the compendium. Personas you already have there keep their level and skills.
+= 填滿人格面具全書。已登錄的人格面具保持原有等級與技能。
+
+Click a Persona to register it as it starts out, ready to summon from the compendium. The ones already registered stay as they are.
+= 點擊人格面具即可按初始狀態登錄，之後可從全書中召喚。已登錄的保持不變。
+
+Pick a Persona for one of Joker's slots, empty ones included, and it arrives as it starts out: level, stats, trait and skills. For the others only the name changes.
+= 為 Joker 的任一欄位（包括空位）選擇人格面具，它會以初始的等級、屬性、特性與技能加入。其他成員只會改變名稱。
+
+Setting a level also sets the experience it starts at. Stats stay as they are.
+= 更改等級時，經驗值也會設為該等級的起始值。屬性保持不變。
+
+Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium
+= 遊戲介面：金錢、社會能力、協力者等級、依名稱列出的每種物品數量，以及 Joker 和每位隊員的人格面具的 HP、SP、等級、經驗、屬性、特性與技能。可為 Joker 的空位新增人格面具，並將任意人格面具登錄到全書
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
@@ -37745,12 +37778,6 @@ Skill {0}
 Personas, traits and skills
 = 人格面具、特性與技能
 
-Changing a Persona's name leaves its level, stats, skills and trait as they are: set those as well. Names, skills and traits come from the game's own tables.
-= 更換人格面具不會改變其等級、屬性、技能與特性，請一併設定。名稱、技能與特性來自遊戲內建的資料表。
-
-Game screen: money, social stats, Confidant ranks and the count of every item by name, and for Joker and each party member the HP, SP, levels, experience and stats of their Personas, with each Persona, its trait and its eight skills chosen by name from lists (Joker's own Personas included). The encrypted, compressed save is opened and packed again with its checksums kept right. Checked on public saves
-= 遊戲介面：金錢、社會能力、協力者等級和每種物品的數量（依名稱），以及怪盜和每位隊友的人格面具的 HP、SP、等級、經驗與屬性；人格面具本身、特性與八個技能可依名稱從清單中選擇（包括主角自己的人格面具）。加密壓縮的存檔會被開啟並重新封裝，檢查碼保持正確。已在公開存檔上檢查
-
 # src/game_ui/screens2.rs (Diablo II items)
 Where
 = 位置
@@ -39093,9 +39120,6 @@ How many of each item you carry (up to 99; outfits 0 or 1). Key items are shown,
 
 Only Confidants already met are listed. Ranks go to 10; ranks the story raises (Igor, Morgana, Caroline and Justine, Mishima, Yoshida and Sae) are shown, not changed. Raising a rank skips its scenes and the abilities they give may not unlock.
 = 只列出已經結識的協力者。等級最高 10；由劇情提升的等級（伊果、摩爾加納、卡蘿莉娜與賈絲汀、三島、吉田、冴）僅顯示，不會修改。提升等級會跳過相應劇情，其帶來的能力可能不會解鎖。
-
-Money, social stats, Confidant ranks, item counts, and HP, SP, levels, experience and Persona stats for the Phantom Thieves (a party member's level is their Persona's).
-= 金錢、社會能力、協力者等級、物品數量，以及怪盜團的 HP、SP、等級、經驗和人格面具能力（隊員的等級就是其人格面具的等級）。
 
 # src/game_ui/fallout3nv.rs
 

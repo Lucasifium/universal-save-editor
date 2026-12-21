@@ -2263,12 +2263,44 @@ pub fn p5r(ui: &mut Ui, cx: &mut GameCtx) {
         cx.tile(ui, "HP", "/Joker/HP", accent);
         cx.tile(ui, "SP", "/Joker/SP", accent);
     });
-    let pages = ["Phantom Thieves".to_string(), "Confidants and social stats".into(), "Items".into()];
+    let pages = ["Phantom Thieves".to_string(), "Compendium".into(), "Confidants and social stats".into(), "Items".into()];
     match super::pages(ui, "p5r_tab", &pages) {
         0 => p5r_party(ui, cx),
-        1 => p5r_bonds(ui, cx),
+        1 => persona_compendium(ui, cx, accent),
+        2 => p5r_bonds(ui, cx),
         _ => p5r_items(ui, cx),
     }
+}
+
+/// A Persona game's compendium: a chip per Persona, on when it's registered.
+fn persona_compendium(ui: &mut Ui, cx: &mut GameCtx, accent: Color32) {
+    let mut all = keys_of(cx, "/Compendium");
+    all.sort_by_key(|k| k.to_lowercase());
+    if all.is_empty() {
+        return;
+    }
+    let left: Vec<String> = all.iter().map(|k| join("/Compendium", k)).filter(|p| !cx.flag(p) && cx.can_edit(p)).collect();
+    if super::quick_action(ui, tr("Register every Persona"), tr("Fills the compendium. Personas you already have there keep their level and skills."), !left.is_empty(), tr("Every Persona is already registered.")) {
+        for p in &left {
+            cx.set(p, Value::Bool(true));
+        }
+    }
+    let on = all.iter().filter(|k| cx.flag(&join("/Compendium", k))).count();
+    panel(ui, &trf("Compendium ({0} of {1})", &[&on, &all.len()]), |ui| {
+        let q = filter_box(ui, "persona_compendium_q", tr("e.g. Jack Frost"));
+        let shown: Vec<&String> = all.iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).collect();
+        if shown.is_empty() {
+            ui.weak(tr("None match."));
+        }
+        egui::ScrollArea::vertical().show_list(ui, "persona_compendium", 420.0, |ui| {
+            ui.horizontal_wrapped(|ui| {
+                for k in shown {
+                    cx.chip(ui, k, &join("/Compendium", k), accent);
+                }
+            });
+        });
+        ui.weak(tr("Click a Persona to register it as it starts out, ready to summon from the compendium. The ones already registered stay as they are."));
+    });
 }
 
 fn p5r_bonds(ui: &mut Ui, cx: &mut GameCtx) {
@@ -2380,18 +2412,26 @@ fn p5r_party(ui: &mut Ui, cx: &mut GameCtx) {
         grid(ui, cx, "p5r_party", &party, true);
         ui.weak(tr("A party member's level and stats are their Persona's."));
     });
-    let personas: Vec<(String, String)> = match cx.get("/Joker") {
+    let slots: Vec<(String, String)> = match cx.get("/Joker") {
         Some(Value::Object(m)) => m.keys().filter(|k| k.starts_with("Persona ")).map(|k| (k.clone(), join("/Joker", k))).collect(),
         _ => vec![],
     };
+    let empty = |cx: &GameCtx, base: &str| cx.text(&join(base, "Persona")).is_some_and(|t| t == "None");
+    // "01 Arsene": which slot, and who is in it.
+    let personas: Vec<(String, String)> = slots
+        .iter()
+        .filter(|(_, base)| !empty(cx, base))
+        .map(|(k, base)| (format!("{} {}", k.trim_start_matches("Persona "), cx.text(&join(base, "Persona")).unwrap_or_default()), base.clone()))
+        .collect();
     if !personas.is_empty() {
         panel(ui, "Joker's Personas", |ui| {
             grid(ui, cx, "p5r_personas", &personas, false);
+            ui.weak(tr("Setting a level also sets the experience it starts at. Stats stay as they are."));
         });
     }
     // Who each Persona is, its trait and its skills (names from the game's tables).
     let mut named: Vec<(String, String)> = party.clone();
-    named.extend(personas);
+    named.extend(slots);
     named.retain(|(_, base)| cx.get(&join(base, "Persona")).is_some());
     if !named.is_empty() {
         panel(ui, "Personas, traits and skills", |ui| {
@@ -2407,6 +2447,10 @@ fn p5r_party(ui: &mut Ui, cx: &mut GameCtx) {
                     for (label, base) in &named {
                         ui.label(label); // i18n-ok: a name or value from the save, or already translated
                         cx.compact(ui, &join(base, "Persona"), 150.0);
+                        if empty(cx, base) {
+                            ui.end_row();
+                            continue;
+                        }
                         cx.compact(ui, &join(base, "Trait"), 150.0);
                         for i in 1..=8 {
                             cx.compact(ui, &join(base, &format!("Skill {i}")), 130.0);
@@ -2415,7 +2459,7 @@ fn p5r_party(ui: &mut Ui, cx: &mut GameCtx) {
                     }
                 });
             });
-            ui.weak(tr("Changing a Persona's name leaves its level, stats, skills and trait as they are: set those as well. Names, skills and traits come from the game's own tables."));
+            ui.weak(tr("Pick a Persona for one of Joker's slots, empty ones included, and it arrives as it starts out: level, stats, trait and skills. For the others only the name changes."));
         });
     }
 }

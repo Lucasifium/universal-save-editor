@@ -170,6 +170,63 @@ impl Backend for Follows {
     }
 }
 
+/// How the values of one format depend on each other, by pointer (see `TreeDoc::rule`).
+pub trait Rules: std::fmt::Debug + Send + Sync {
+    /// Like `Backend::derived`, for the value at `ptr`.
+    fn derived(&self, ptr: &str, view: &Value) -> Vec<(String, Value)>;
+    /// Like `Backend::check_with`; the format's own check has already passed.
+    fn check(&self, ptr: &str, v: &Value, view: &Value) -> Result<(), String>;
+}
+
+/// A format's own backend, plus rules that link its values.
+#[derive(Debug)]
+struct Ruled {
+    inner: Box<dyn Backend>,
+    pointers: Arc<HashMap<usize, String>>,
+    rules: Arc<dyn Rules>,
+}
+
+impl Backend for Ruled {
+    fn write(&self, view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
+        self.inner.write(view, changes)
+    }
+    fn normalize(&self, leaf: usize, v: Value) -> Value {
+        self.inner.normalize(leaf, v)
+    }
+    fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
+        self.inner.check(leaf, v)
+    }
+    fn check_with(&self, leaf: usize, v: &Value, view: &Value) -> Result<(), String> {
+        self.inner.check_with(leaf, v, view)?;
+        self.pointers.get(&leaf).map_or(Ok(()), |p| self.rules.check(p, v, view))
+    }
+    fn linked(&self, leaf: usize) -> usize {
+        self.inner.linked(leaf)
+    }
+    fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {
+        let mut out = self.inner.derived(leaf, view);
+        if let Some(p) = self.pointers.get(&leaf) {
+            out.extend(self.rules.derived(p, view));
+        }
+        out
+    }
+    fn choices(&self, leaf: usize, view: &Value) -> Option<Arc<Vec<String>>> {
+        self.inner.choices(leaf, view)
+    }
+    fn reshapes(&self, leaf: usize) -> bool {
+        self.inner.reshapes(leaf)
+    }
+    fn attachment(&self) -> Option<Arc<dyn std::any::Any + Send + Sync>> {
+        self.inner.attachment()
+    }
+    fn read_only_reason(&self, view: &Value, ptr: &str) -> Option<String> {
+        self.inner.read_only_reason(view, ptr)
+    }
+    fn clone_box(&self) -> Box<dyn Backend> {
+        Box::new(Ruled { inner: self.inner.clone(), pointers: self.pointers.clone(), rules: self.rules.clone() })
+    }
+}
+
 #[derive(Clone, Debug)]
 pub struct TreeDoc {
     /// Friendly display tree shown/edited in the UI.
@@ -325,6 +382,13 @@ impl TreeDoc {
     pub fn follow(&mut self, source: &str, target: &str, rule: fn(i64) -> i64) {
         let Some(&leaf) = self.editable.get(source) else { return };
         self.backend = Box::new(Follows { inner: self.backend.clone(), leaf, source: source.into(), target: target.into(), rule });
+    }
+
+    /// Links values that belong together: `rules` can refuse an edit or change other values
+    /// along with it.
+    pub fn rule(&mut self, rules: Arc<dyn Rules>) {
+        let pointers = Arc::new(self.editable.iter().map(|(p, &l)| (l, p.clone())).collect());
+        self.backend = Box::new(Ruled { inner: self.backend.clone(), pointers, rules });
     }
 
     /// Hands `extra` to the game screen as `attachment()` (data it draws from that isn't in

@@ -747,6 +747,39 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
+= 所持金、パラメータ、コープのランク、アイテム、ジョーカーのペルソナとペルソナ全書、そして怪盗団それぞれのレベル・能力値・スキル。
+
+Compendium
+= ペルソナ全書
+
+Compendium ({0} of {1})
+= ペルソナ全書（{0}/{1}）
+
+e.g. Jack Frost
+= 例: Jack Frost
+
+Register every Persona
+= すべてのペルソナを登録
+
+Every Persona is already registered.
+= すべてのペルソナが登録済みです。
+
+Fills the compendium. Personas you already have there keep their level and skills.
+= ペルソナ全書を埋めます。登録済みのペルソナはレベルもスキルもそのままです。
+
+Click a Persona to register it as it starts out, ready to summon from the compendium. The ones already registered stay as they are.
+= ペルソナをクリックすると初期状態で登録され、全書から呼び出せるようになります。登録済みのものは変わりません。
+
+Pick a Persona for one of Joker's slots, empty ones included, and it arrives as it starts out: level, stats, trait and skills. For the others only the name changes.
+= ジョーカーの枠（空きも可）でペルソナを選ぶと、レベル・能力値・特性・スキルが初期状態で入ります。ほかの仲間は名前だけが変わります。
+
+Setting a level also sets the experience it starts at. Stats stay as they are.
+= レベルを変えると、経験値もそのレベルの開始値になります。能力値はそのままです。
+
+Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium
+= ゲーム画面：所持金、パラメータ、コープのランク、すべてのアイテムの所持数、そしてジョーカーと仲間のペルソナの HP・SP・レベル・経験値・能力値・特性・スキル。ジョーカーの空き枠にペルソナを追加したり、好きなペルソナを全書に登録したりできます
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
@@ -37775,12 +37808,6 @@ Skill {0}
 Personas, traits and skills
 = ペルソナ・特性・スキル
 
-Changing a Persona's name leaves its level, stats, skills and trait as they are: set those as well. Names, skills and traits come from the game's own tables.
-= ペルソナを変更しても、レベル・能力値・スキル・特性はそのままです。必要に応じて個別に設定してください。名前・スキル・特性はゲーム自身のデータ表に基づきます。
-
-Game screen: money, social stats, Confidant ranks and the count of every item by name, and for Joker and each party member the HP, SP, levels, experience and stats of their Personas, with each Persona, its trait and its eight skills chosen by name from lists (Joker's own Personas included). The encrypted, compressed save is opened and packed again with its checksums kept right. Checked on public saves
-= ゲーム画面：お金、パラメータ、コープのランク、各アイテムの所持数（名前付き）と、ジョーカーおよび各仲間のペルソナのHP・SP・レベル・経験値・能力値。ペルソナ本体・特性・8つのスキルを一覧から名前で選べます（ジョーカー自身のペルソナを含む）。暗号化・圧縮されたセーブを開き
-
 # src/game_ui/screens2.rs (Diablo II items)
 Where
 = 場所
@@ -39123,9 +39150,6 @@ How many of each item you carry (up to 99; outfits 0 or 1). Key items are shown,
 
 Only Confidants already met are listed. Ranks go to 10; ranks the story raises (Igor, Morgana, Caroline and Justine, Mishima, Yoshida and Sae) are shown, not changed. Raising a rank skips its scenes and the abilities they give may not unlock.
 = すでに出会ったコープのみ表示します。ランクは 10 まで。物語で上がるランク（イゴール、モルガナ、カロリーヌ＆ジュスティーヌ、三島、吉田、冴）は表示のみで変更しません。ランクを上げるとそのイベントは飛ばされ、得られる能力が解放されないことがあります。
-
-Money, social stats, Confidant ranks, item counts, and HP, SP, levels, experience and Persona stats for the Phantom Thieves (a party member's level is their Persona's).
-= 所持金、パラメータ、コープのランク、アイテムの所持数、そして怪盗団の HP・SP・レベル・経験値・ペルソナのステータス（仲間のレベルはそのペルソナのレベルです）。
 
 # src/game_ui/fallout3nv.rs
 

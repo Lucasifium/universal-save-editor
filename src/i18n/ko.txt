@@ -747,6 +747,39 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
+= 돈, 소셜 스탯, 협력자 랭크, 아이템, 조커의 페르소나와 페르소나 전서, 그리고 괴도단 각자의 레벨, 능력치, 스킬.
+
+Compendium
+= 페르소나 전서
+
+Compendium ({0} of {1})
+= 페르소나 전서 ({0}/{1})
+
+e.g. Jack Frost
+= 예: Jack Frost
+
+Register every Persona
+= 모든 페르소나 등록
+
+Every Persona is already registered.
+= 모든 페르소나가 이미 등록되어 있습니다.
+
+Fills the compendium. Personas you already have there keep their level and skills.
+= 페르소나 전서를 채웁니다. 이미 등록된 페르소나의 레벨과 스킬은 그대로입니다.
+
+Click a Persona to register it as it starts out, ready to summon from the compendium. The ones already registered stay as they are.
+= 페르소나를 클릭하면 처음 상태로 등록되어 전서에서 불러낼 수 있습니다. 이미 등록된 것은 그대로입니다.
+
+Pick a Persona for one of Joker's slots, empty ones included, and it arrives as it starts out: level, stats, trait and skills. For the others only the name changes.
+= 조커의 슬롯(빈 슬롯 포함)에 페르소나를 고르면 레벨, 능력치, 특성, 스킬이 처음 상태로 들어갑니다. 다른 동료는 이름만 바뀝니다.
+
+Setting a level also sets the experience it starts at. Stats stay as they are.
+= 레벨을 바꾸면 경험치도 그 레벨의 시작 값으로 바뀝니다. 능력치는 그대로입니다.
+
+Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium
+= 게임 화면: 돈, 소셜 스탯, 협력자 랭크, 모든 아이템의 개수, 그리고 조커와 각 동료의 페르소나 HP, SP, 레벨, 경험치, 능력치, 특성, 스킬. 조커의 빈 슬롯에 페르소나를 추가하고 어떤 페르소나든 전서에 등록할 수 있습니다
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
@@ -37695,12 +37728,6 @@ Skill {0}
 Personas, traits and skills
 = 페르소나, 특성, 스킬
 
-Changing a Persona's name leaves its level, stats, skills and trait as they are: set those as well. Names, skills and traits come from the game's own tables.
-= 페르소나를 바꿔도 레벨, 능력치, 스킬, 특성은 그대로입니다. 필요하면 따로 설정하세요. 이름, 스킬, 특성은 게임 자체의 표에서 가져왔습니다.
-
-Game screen: money, social stats, Confidant ranks and the count of every item by name, and for Joker and each party member the HP, SP, levels, experience and stats of their Personas, with each Persona, its trait and its eight skills chosen by name from lists (Joker's own Personas included). The encrypted, compressed save is opened and packed again with its checksums kept right. Checked on public saves
-= 게임 화면: 돈, 소셜 스탯, 협력자 랭크, 이름별 모든 아이템 개수, 그리고 조커와 각 파티원의 페르소나 HP, SP, 레벨, 경험치, 능력치. 페르소나, 특성, 스킬 8개를 목록에서 이름으로 고를 수 있습니다(조커 본인의 페르소나 포함). 암호화·압축된 세이브를 열고 체크섬을 올바르게 유지한 채 다시 묶습니다. 공개 세이브로 확인했습니다
-
 # src/game_ui/screens2.rs (Diablo II items)
 Where
 = 위치
@@ -39043,9 +39070,6 @@ How many of each item you carry (up to 99; outfits 0 or 1). Key items are shown,
 
 Only Confidants already met are listed. Ranks go to 10; ranks the story raises (Igor, Morgana, Caroline and Justine, Mishima, Yoshida and Sae) are shown, not changed. Raising a rank skips its scenes and the abilities they give may not unlock.
 = 이미 만난 협력자만 나옵니다. 랭크는 10까지이며, 이야기로 오르는 랭크(이고르, 모르가나, 카롤린과 쥐스틴, 미시마, 요시다, 사에)는 보여 주기만 하고 바꾸지 않습니다. 랭크를 올리면 그 이벤트를 건너뛰어 얻는 능력이 열리지 않을 수 있습니다.
-
-Money, social stats, Confidant ranks, item counts, and HP, SP, levels, experience and Persona stats for the Phantom Thieves (a party member's level is their Persona's).
-= 돈, 소셜 스탯, 협력자 랭크, 아이템 개수, 그리고 괴도단의 HP, SP, 레벨, 경험치, 페르소나 스탯(동료의 레벨은 그 페르소나의 레벨입니다).
 
 # src/game_ui/fallout3nv.rs
 

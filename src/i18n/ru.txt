@@ -747,6 +747,39 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
+= Деньги, социальные качества, ранги конфидантов, предметы, Персоны Джокера и компендиум, а также уровень, характеристики и навыки каждого из Phantom Thieves.
+
+Compendium
+= Компендиум
+
+Compendium ({0} of {1})
+= Компендиум ({0} из {1})
+
+e.g. Jack Frost
+= напр. Jack Frost
+
+Register every Persona
+= Записать всех Персон
+
+Every Persona is already registered.
+= Все Персоны уже записаны.
+
+Fills the compendium. Personas you already have there keep their level and skills.
+= Заполняет компендиум. Уже записанные Персоны сохраняют уровень и навыки.
+
+Click a Persona to register it as it starts out, ready to summon from the compendium. The ones already registered stay as they are.
+= Нажмите на Персону, чтобы записать её в начальном виде и призывать из компендиума. Уже записанные не меняются.
+
+Pick a Persona for one of Joker's slots, empty ones included, and it arrives as it starts out: level, stats, trait and skills. For the others only the name changes.
+= Выберите Персону для любой ячейки Джокера, даже пустой, и она появится в начальном виде: уровень, характеристики, черта и навыки. У остальных меняется только имя.
+
+Setting a level also sets the experience it starts at. Stats stay as they are.
+= При смене уровня опыт становится начальным для этого уровня. Характеристики не меняются.
+
+Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium
+= Экран игры: деньги, социальные качества, ранги конфидантов и количество каждого предмета по названию, а также HP, SP, уровень, опыт, характеристики, черта и навыки Персон Джокера и каждого члена команды. Добавляйте Персон в пустые ячейки Джокера и записывайте любую в компендиум
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
@@ -37693,12 +37726,6 @@ Skill {0}
 Personas, traits and skills
 = Персоны, черты и навыки
 
-Changing a Persona's name leaves its level, stats, skills and trait as they are: set those as well. Names, skills and traits come from the game's own tables.
-= Смена Персоны не меняет её уровень, характеристики, навыки и черту: задайте их отдельно. Названия, навыки и черты взяты из таблиц самой игры.
-
-Game screen: money, social stats, Confidant ranks and the count of every item by name, and for Joker and each party member the HP, SP, levels, experience and stats of their Personas, with each Persona, its trait and its eight skills chosen by name from lists (Joker's own Personas included). The encrypted, compressed save is opened and packed again with its checksums kept right. Checked on public saves
-= Экран игры: деньги, социальные качества, ранги конфидантов и количество каждого предмета по названию и, для Джокера и каждого члена команды, HP, SP, уровни, опыт и характеристики их Персон; саму Персону, её черту и восемь навыков можно выбрать по названию из списков (включая собственные Персоны Джокера). Зашифрованное сжатое сохранение открывается и упаковывается заново с верными контрольными суммами. Проверено на публичных сохранениях
-
 # src/game_ui/screens2.rs (Diablo II items)
 Where
 = Где
@@ -39041,9 +39068,6 @@ How many of each item you carry (up to 99; outfits 0 or 1). Key items are shown,
 
 Only Confidants already met are listed. Ranks go to 10; ranks the story raises (Igor, Morgana, Caroline and Justine, Mishima, Yoshida and Sae) are shown, not changed. Raising a rank skips its scenes and the abilities they give may not unlock.
 = Показаны только уже встреченные конфиданты. Ранги идут до 10; ранги, которые повышает сюжет (Игорь, Моргана, Каролина и Жюстина, Мисима, Ёсида и Саэ), показаны, но не меняются. Повышение ранга пропускает его сцены, и способности, которые они дают, могут не открыться.
-
-Money, social stats, Confidant ranks, item counts, and HP, SP, levels, experience and Persona stats for the Phantom Thieves (a party member's level is their Persona's).
-= Деньги, социальные качества, ранги конфидантов, количество предметов, а также HP, SP, уровни, опыт и характеристики Персон у Phantom Thieves (уровень члена команды — это уровень его Персоны).
 
 # src/game_ui/fallout3nv.rs
 

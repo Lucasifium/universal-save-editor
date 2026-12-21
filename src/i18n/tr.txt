@@ -747,6 +747,39 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
+= Para, sosyal nitelikler, sırdaş rütbeleri, eşyalar, Joker'in Persona'ları ve rehber ile her Phantom Thief'in seviyesi, istatistikleri ve yetenekleri.
+
+Compendium
+= Rehber
+
+Compendium ({0} of {1})
+= Rehber ({0}/{1})
+
+e.g. Jack Frost
+= örn. Jack Frost
+
+Register every Persona
+= Tüm Persona'ları kaydet
+
+Every Persona is already registered.
+= Tüm Persona'lar zaten kayıtlı.
+
+Fills the compendium. Personas you already have there keep their level and skills.
+= Rehberi doldurur. Zaten kayıtlı olan Persona'lar seviyelerini ve yeteneklerini korur.
+
+Click a Persona to register it as it starts out, ready to summon from the compendium. The ones already registered stay as they are.
+= Bir Persona'yı başlangıç hâliyle kaydetmek ve rehberden çağırabilmek için tıklayın. Zaten kayıtlı olanlar olduğu gibi kalır.
+
+Pick a Persona for one of Joker's slots, empty ones included, and it arrives as it starts out: level, stats, trait and skills. For the others only the name changes.
+= Joker'in boş olanlar dahil bir yuvasına Persona seçin; seviyesi, istatistikleri, özelliği ve yetenekleriyle başlangıç hâlinde gelir. Diğerlerinde yalnızca isim değişir.
+
+Setting a level also sets the experience it starts at. Stats stay as they are.
+= Seviyeyi değiştirmek, deneyimi de o seviyenin başlangıç değerine getirir. İstatistikler aynı kalır.
+
+Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium
+= Oyun ekranı: para, sosyal nitelikler, sırdaş rütbeleri ve adıyla her eşyanın sayısı ile Joker'in ve her ekip üyesinin Persona'larının HP, SP, seviye, deneyim, istatistik, özellik ve yetenekleri. Joker'in boş yuvalarına Persona ekleyin ve dilediğinizi rehbere kaydedin
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
@@ -37693,12 +37726,6 @@ Skill {0}
 Personas, traits and skills
 = Persona'lar, özellikler ve yetenekler
 
-Changing a Persona's name leaves its level, stats, skills and trait as they are: set those as well. Names, skills and traits come from the game's own tables.
-= Bir Persona'yı değiştirmek seviyesini, istatistiklerini, yeteneklerini ve özelliğini değiştirmez: onları da ayarlayın. İsimler, yetenekler ve özellikler oyunun kendi tablolarından gelir.
-
-Game screen: money, social stats, Confidant ranks and the count of every item by name, and for Joker and each party member the HP, SP, levels, experience and stats of their Personas, with each Persona, its trait and its eight skills chosen by name from lists (Joker's own Personas included). The encrypted, compressed save is opened and packed again with its checksums kept right. Checked on public saves
-= Oyun ekranı: para, sosyal nitelikler, sırdaş rütbeleri, her eşyanın adıyla sayısı ve Joker ile her ekip üyesi için Persona'larının HP, SP, seviye, deneyim ve istatistikleri; her Persona, özelliği ve sekiz yeteneği listelerden adıyla seçilir (Joker'in kendi Persona'ları dahil). Şifreli, sıkıştırılmış kayıt açılır ve doğru sağlama toplamlarıyla yeniden paketlenir. Herkese açık kayıtlarda denendi
-
 # src/game_ui/screens2.rs (Diablo II items)
 Where
 = Yer
@@ -39041,9 +39068,6 @@ How many of each item you carry (up to 99; outfits 0 or 1). Key items are shown,
 
 Only Confidants already met are listed. Ranks go to 10; ranks the story raises (Igor, Morgana, Caroline and Justine, Mishima, Yoshida and Sae) are shown, not changed. Raising a rank skips its scenes and the abilities they give may not unlock.
 = Yalnızca tanışılmış sırdaşlar listelenir. Rütbeler 10'a kadar çıkar; hikâyenin yükselttiği rütbeler (Igor, Morgana, Caroline ve Justine, Mishima, Yoshida ve Sae) gösterilir, değiştirilmez. Bir rütbeyi yükseltmek sahnelerini atlar ve verdikleri yetenekler açılmayabilir.
-
-Money, social stats, Confidant ranks, item counts, and HP, SP, levels, experience and Persona stats for the Phantom Thieves (a party member's level is their Persona's).
-= Para, sosyal nitelikler, sırdaş rütbeleri, eşya sayıları ve Phantom Thieves'in HP, SP, seviye, deneyim ve Persona değerleri (bir ekip üyesinin seviyesi Persona'sınınkidir).
 
 # src/game_ui/fallout3nv.rs
 
