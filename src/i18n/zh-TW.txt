@@ -27986,9 +27986,6 @@ BALDUR.gam (BALDUR.SAV holds the areas)
 BISLPSP02124GRA-S00 (one file per save, in a numbered folder)
 = BISLPSP02124GRA-S00（每個存檔一個檔案，位於編號資料夾中）
 
-Binary saves (the game's default, and ironman) are edited in place and stay binary; the game doesn't publish its field names, so most fields show as numbers unless you add a token file. Debug-mode text saves open with every name
-= 二進位存檔（遊戲預設格式及鐵人模式）會就地編輯並保持二進位格式；遊戲未公開其欄位名稱，因此除非新增令牌檔案，大多數字段只顯示為數字。除錯模式的文字存檔開啟時會顯示所有名稱
-
 Campaign<n>\\<slot>\\save.CSF (the player), <level>.level (each area)
 = Campaign<n>\<slot>\save.CSF（玩家），<level>.level（各區域）
 

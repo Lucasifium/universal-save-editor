@@ -297,7 +297,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
             o.insert("Civilization".into(), pretty(&c, "CIVILIZATION_").into());
         }
         if let Some(t) = number(h, &fields, PLAYED_BY).filter(|t| matches!(t, 1 | 3)) {
-            o.insert("Played by".into(), if t == 3 { "Human" } else { "AI" }.into());
+            o.insert("Played by".into(), if t == 3 { "Human" } else { crate::i18n::tx("AI") }.into());
         }
         if let Some(a) = number(h, &fields, ALIVE).filter(|a| *a <= 1) {
             o.insert("Alive".into(), (a == 1).into());

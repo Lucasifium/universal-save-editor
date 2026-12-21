@@ -11,6 +11,7 @@
 //! turn's change can't be anything else, and the blocks come in player order. Gold is offered
 //! only when there is one block for each player.
 
+use crate::i18n::tx;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::sync::Arc;
@@ -130,7 +131,7 @@ fn turn_limit(h: &[u8], map: &str) -> Option<usize> {
     (u32_at(h, at)? == 0 && u32_at(h, at + 12)? == SLOTS as u32).then_some(at + 4)
 }
 
-const VICTORIES: [&str; 5] = ["Time", "Science", "Domination", "Cultural", "Diplomatic"];
+const VICTORIES: [&str; 5] = [tx("Time"), tx("Science"), tx("Domination"), tx("Cultural"), tx("Diplomatic")];
 
 /// The victory conditions: a count of five and a flag each, 21 bytes after the turn timer's
 /// three texts, followed by the next list of slots.
@@ -172,38 +173,38 @@ fn options(h: &[u8]) -> Option<(usize, Vec<GameOption>, usize)> {
 /// Options a save can be given even where it doesn't list them, with the names the game's
 /// set-up screen uses. The second list needs an expansion.
 const OPTIONS: [(&str, &str); 21] = [
-    ("GAMEOPTION_QUICK_COMBAT", "Quick combat"),
-    ("GAMEOPTION_QUICK_MOVEMENT", "Quick movement"),
-    ("GAMEOPTION_NO_BARBARIANS", "No barbarians"),
-    ("GAMEOPTION_RAGING_BARBARIANS", "Raging barbarians"),
-    ("GAMEOPTION_NO_GOODY_HUTS", "No ancient ruins"),
-    ("GAMEOPTION_NO_CITY_RAZING", "No city razing"),
-    ("GAMEOPTION_ONE_CITY_CHALLENGE", "One-city challenge"),
-    ("GAMEOPTION_POLICY_SAVING", "Allow policy saving"),
-    ("GAMEOPTION_PROMOTION_SAVING", "Allow promotion saving"),
-    ("GAMEOPTION_COMPLETE_KILLS", "Complete kills"),
-    ("GAMEOPTION_ALWAYS_WAR", "Always war"),
-    ("GAMEOPTION_ALWAYS_PEACE", "Always peace"),
-    ("GAMEOPTION_NO_CHANGING_WAR_PEACE", "No changing war or peace"),
-    ("GAMEOPTION_NEW_RANDOM_SEED", "New random seed"),
-    ("GAMEOPTION_RANDOM_PERSONALITIES", "Random personalities"),
-    ("GAMEOPTION_NO_SCIENCE", "No science"),
-    ("GAMEOPTION_NO_POLICIES", "No policies"),
-    ("GAMEOPTION_NO_HAPPINESS", "No happiness"),
-    ("GAMEOPTION_NO_RELIGION", "No religion"),
-    ("GAMEOPTION_NO_ESPIONAGE", "No espionage"),
-    ("GAMEOPTION_NO_LEAGUES", "No World Congress"),
+    ("GAMEOPTION_QUICK_COMBAT", tx("Quick combat")),
+    ("GAMEOPTION_QUICK_MOVEMENT", tx("Quick movement")),
+    ("GAMEOPTION_NO_BARBARIANS", tx("No barbarians")),
+    ("GAMEOPTION_RAGING_BARBARIANS", tx("Raging barbarians")),
+    ("GAMEOPTION_NO_GOODY_HUTS", tx("No ancient ruins")),
+    ("GAMEOPTION_NO_CITY_RAZING", tx("No city razing")),
+    ("GAMEOPTION_ONE_CITY_CHALLENGE", tx("One-city challenge")),
+    ("GAMEOPTION_POLICY_SAVING", tx("Allow policy saving")),
+    ("GAMEOPTION_PROMOTION_SAVING", tx("Allow promotion saving")),
+    ("GAMEOPTION_COMPLETE_KILLS", tx("Complete kills")),
+    ("GAMEOPTION_ALWAYS_WAR", tx("Always war")),
+    ("GAMEOPTION_ALWAYS_PEACE", tx("Always peace")),
+    ("GAMEOPTION_NO_CHANGING_WAR_PEACE", tx("No changing war or peace")),
+    ("GAMEOPTION_NEW_RANDOM_SEED", tx("New random seed")),
+    ("GAMEOPTION_RANDOM_PERSONALITIES", tx("Random personalities")),
+    ("GAMEOPTION_NO_SCIENCE", tx("No science")),
+    ("GAMEOPTION_NO_POLICIES", tx("No policies")),
+    ("GAMEOPTION_NO_HAPPINESS", tx("No happiness")),
+    ("GAMEOPTION_NO_RELIGION", tx("No religion")),
+    ("GAMEOPTION_NO_ESPIONAGE", tx("No espionage")),
+    ("GAMEOPTION_NO_LEAGUES", tx("No World Congress")),
 ];
 /// Names for options that are only shown where the save lists them.
 const OTHER: [(&str, &str); 8] = [
-    ("GAMEOPTION_SIMULTANEOUS_TURNS", "Simultaneous turns"),
-    ("GAMEOPTION_DYNAMIC_TURNS", "Dynamic turns"),
-    ("GAMEOPTION_PITBOSS", "Pitboss server"),
-    ("GAMEOPTION_DISABLE_START_BIAS", "No start bias"),
-    ("GAMEOPTION_END_TURN_TIMER_ENABLED", "Turn timer"),
-    ("GAMEOPTION_NO_TUTORIAL", "No tutorial"),
-    ("GAMEOPTION_NO_CULTURE_OVERVIEW_UI", "Culture overview hidden"),
-    ("GAMEOPTION_LOCK_MODS", "Lock mods"),
+    ("GAMEOPTION_SIMULTANEOUS_TURNS", tx("Simultaneous turns")),
+    ("GAMEOPTION_DYNAMIC_TURNS", tx("Dynamic turns")),
+    ("GAMEOPTION_PITBOSS", tx("Pitboss server")),
+    ("GAMEOPTION_DISABLE_START_BIAS", tx("No start bias")),
+    ("GAMEOPTION_END_TURN_TIMER_ENABLED", tx("Turn timer")),
+    ("GAMEOPTION_NO_TUTORIAL", tx("No tutorial")),
+    ("GAMEOPTION_NO_CULTURE_OVERVIEW_UI", tx("Culture overview hidden")),
+    ("GAMEOPTION_LOCK_MODS", tx("Lock mods")),
 ];
 /// Which of `OPTIONS` only mean something with an expansion.
 const EXPANSION: usize = 18;
@@ -289,7 +290,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let map = words[6].rsplit(['/', '\\']).next().unwrap_or("");
     b.info(&["Game", "Map"], map.rsplit_once('.').map_or(map, |x| x.0).replace('_', " "));
-    if let Some(m) = u32_at(h, 4).filter(|v| *v >= 7).and([crate::i18n::tx("Single player"), crate::i18n::tx("Multiplayer"), crate::i18n::tx("Hotseat")].get(mode as usize)) {
+    if let Some(m) = u32_at(h, 4).filter(|v| *v >= 7).and([tx("Single player"), tx("Multiplayer"), tx("Hotseat")].get(mode as usize)) {
         b.info(&["Game", "Mode"], *m);
     }
     if let Some(at) = turn_limit(h, &words[6]) {

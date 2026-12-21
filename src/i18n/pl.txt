@@ -27988,9 +27988,6 @@ BALDUR.gam (BALDUR.SAV holds the areas)
 BISLPSP02124GRA-S00 (one file per save, in a numbered folder)
 = BISLPSP02124GRA-S00 (jeden plik na zapis, w ponumerowanym folderze)
 
-Binary saves (the game's default, and ironman) are edited in place and stay binary; the game doesn't publish its field names, so most fields show as numbers unless you add a token file. Debug-mode text saves open with every name
-= Zapisy binarne (domyślne w grze, oraz ironman) są edytowane w miejscu i pozostają binarne; gra nie publikuje nazw swoich pól, więc większość pól pokazuje się jako liczby, chyba że dodasz plik tokenów. Zapisy tekstowe z trybu debugowania otwierają się ze wszystkimi nazwami
-
 Campaign<n>\\<slot>\\save.CSF (the player), <level>.level (each area)
 = Campaign<n>\<slot>\save.CSF (gracz), <level>.level (każdy obszar)
 
