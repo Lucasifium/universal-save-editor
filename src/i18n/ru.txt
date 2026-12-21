@@ -749,6 +749,21 @@ Search the drives again
 
 # data/games (2025 and 2026 games)
 
+Game screen: credits, skill points, upgrade components and skills of every character
+= Экран игры: кредиты, очки навыков, детали для улучшений и навыки каждого персонажа
+
+Game screen: every player's health, hunger, thirst and carried items, and the world's hunger, thirst and stamina rates
+= Экран игры: здоровье, голод, жажда и предметы каждого игрока, а также скорость голода, жажды и расхода выносливости в мире
+
+Game screen: money, level, bait, rod upgrades, the camp loan, quests and the fishing journal
+= Экран игры: деньги, уровень, наживка, улучшения удочки, кредит за лагерь, задания и журнал рыбака
+
+Game screen: research points, ammo and the items in the backpack
+= Экран игры: очки исследований, патроны и предметы в рюкзаке
+
+Game screen: the crew's money, the day and the views counted towards the quota
+= Экран игры: деньги команды, день и просмотры, засчитанные в квоту
+
 SaveProfiles.sav from %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Credits, skill points, upgrade components and skills of every character. Each skill goes up to 20. Close the game first.
 = SaveProfiles.sav из %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Кредиты, очки навыков, детали для улучшений и навыки каждого персонажа. Каждый навык растёт до 20. Сначала закройте игру.
 
@@ -844,9 +859,6 @@ Views towards the quota
 
 <world name>.sav from %LOCALAPPDATA%\MISERY\Saved\SaveGames. Every player's health, hunger and thirst, how many of each item they carry (roubles too), and the world's hunger, thirst and stamina rates. A rate of 1 is normal. Players are numbered in the order they joined. Large worlds take a few seconds to open. Close the game first.
 = <имя мира>.sav из %LOCALAPPDATA%\MISERY\Saved\SaveGames. Здоровье, голод и жажда каждого игрока, количество переносимых предметов (и рублей), а также скорость голода, жажды и расхода выносливости в мире. Скорость 1 обычная. Игроки пронумерованы в порядке входа. Большие миры открываются несколько секунд. Сначала закройте игру.
-
-Bunker
-= Бункер
 
 Hunger rate
 = Скорость голода

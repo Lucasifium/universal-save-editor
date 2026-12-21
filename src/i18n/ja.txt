@@ -749,6 +749,21 @@ Search the drives again
 
 # data/games (2025 and 2026 games)
 
+Game screen: credits, skill points, upgrade components and skills of every character
+= ゲーム画面: 各キャラクターのクレジット、スキルポイント、強化用部品、スキル
+
+Game screen: every player's health, hunger, thirst and carried items, and the world's hunger, thirst and stamina rates
+= ゲーム画面: 各プレイヤーの体力、空腹、渇き、持ち物と、ワールドの空腹・渇き・スタミナの速さ
+
+Game screen: money, level, bait, rod upgrades, the camp loan, quests and the fishing journal
+= ゲーム画面: お金、レベル、エサ、釣り竿の強化、キャンプのローン、クエスト、釣り図鑑
+
+Game screen: research points, ammo and the items in the backpack
+= ゲーム画面: 研究ポイント、弾薬、バックパックのアイテム
+
+Game screen: the crew's money, the day and the views counted towards the quota
+= ゲーム画面: チームのお金、日数、ノルマに数えられた再生数
+
 SaveProfiles.sav from %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Credits, skill points, upgrade components and skills of every character. Each skill goes up to 20. Close the game first.
 = %LOCALAPPDATA%\TheAscent\Saved\SaveGames の SaveProfiles.sav。各キャラクターのクレジット、スキルポイント、強化用部品、スキルを編集できます。スキルは 20 まで上がります。先にゲームを終了してください。
 
@@ -844,9 +859,6 @@ Views towards the quota
 
 <world name>.sav from %LOCALAPPDATA%\MISERY\Saved\SaveGames. Every player's health, hunger and thirst, how many of each item they carry (roubles too), and the world's hunger, thirst and stamina rates. A rate of 1 is normal. Players are numbered in the order they joined. Large worlds take a few seconds to open. Close the game first.
 = %LOCALAPPDATA%\MISERY\Saved\SaveGames の <ワールド名>.sav。各プレイヤーの体力、空腹、のどの渇き、持ち物の数（ルーブルも）、ワールドの空腹・渇き・スタミナの速さを編集できます。速さは 1 が標準です。プレイヤーは参加した順に番号が付きます。大きなワールドは開くのに数秒かかります。先にゲームを終了してください。
-
-Bunker
-= バンカー
 
 Hunger rate
 = 空腹の速さ

@@ -749,6 +749,21 @@ Search the drives again
 
 # data/games (2025 and 2026 games)
 
+Game screen: credits, skill points, upgrade components and skills of every character
+= Ekran gry: kredyty, punkty umiejętności, komponenty ulepszeń i umiejętności każdej postaci
+
+Game screen: every player's health, hunger, thirst and carried items, and the world's hunger, thirst and stamina rates
+= Ekran gry: zdrowie, głód, pragnienie i przedmioty każdego gracza oraz tempo głodu, pragnienia i zużycia kondycji w świecie
+
+Game screen: money, level, bait, rod upgrades, the camp loan, quests and the fishing journal
+= Ekran gry: pieniądze, poziom, przynęty, ulepszenia wędki, pożyczka na obóz, zadania i dziennik wędkarski
+
+Game screen: research points, ammo and the items in the backpack
+= Ekran gry: punkty badań, amunicja i przedmioty w plecaku
+
+Game screen: the crew's money, the day and the views counted towards the quota
+= Ekran gry: pieniądze ekipy, dzień i wyświetlenia zaliczone do limitu
+
 SaveProfiles.sav from %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Credits, skill points, upgrade components and skills of every character. Each skill goes up to 20. Close the game first.
 = SaveProfiles.sav z %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Kredyty, punkty umiejętności, komponenty ulepszeń i umiejętności każdej postaci. Każda umiejętność rośnie do 20. Najpierw zamknij grę.
 
@@ -844,9 +859,6 @@ Views towards the quota
 
 <world name>.sav from %LOCALAPPDATA%\MISERY\Saved\SaveGames. Every player's health, hunger and thirst, how many of each item they carry (roubles too), and the world's hunger, thirst and stamina rates. A rate of 1 is normal. Players are numbered in the order they joined. Large worlds take a few seconds to open. Close the game first.
 = <nazwa świata>.sav z %LOCALAPPDATA%\MISERY\Saved\SaveGames. Zdrowie, głód i pragnienie każdego gracza, liczba noszonych przedmiotów (także rubli) oraz tempo głodu, pragnienia i zużycia kondycji w świecie. Tempo 1 jest normalne. Gracze są ponumerowani w kolejności dołączenia. Duże światy otwierają się kilka sekund. Najpierw zamknij grę.
-
-Bunker
-= Bunkier
 
 Hunger rate
 = Tempo głodu

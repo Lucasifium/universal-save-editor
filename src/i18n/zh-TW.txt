@@ -749,6 +749,21 @@ Search the drives again
 
 # data/games (2025 and 2026 games)
 
+Game screen: credits, skill points, upgrade components and skills of every character
+= 遊戲畫面：每個角色的信用點、技能點、升級組件和技能
+
+Game screen: every player's health, hunger, thirst and carried items, and the world's hunger, thirst and stamina rates
+= 遊戲畫面：每名玩家的生命、飢餓、口渴和攜帶物品，以及世界的飢餓、口渴和體力消耗速度
+
+Game screen: money, level, bait, rod upgrades, the camp loan, quests and the fishing journal
+= 遊戲畫面：金錢、等級、魚餌、釣竿升級、營地貸款、任務和釣魚圖鑑
+
+Game screen: research points, ammo and the items in the backpack
+= 遊戲畫面：研究點數、彈藥和背包中的物品
+
+Game screen: the crew's money, the day and the views counted towards the quota
+= 遊戲畫面：團隊的金錢、天數和計入指標的觀看次數
+
 SaveProfiles.sav from %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Credits, skill points, upgrade components and skills of every character. Each skill goes up to 20. Close the game first.
 = %LOCALAPPDATA%\TheAscent\Saved\SaveGames 中的 SaveProfiles.sav。可編輯每個角色的信用點、技能點、升級組件和技能。每項技能最高 20。請先關閉遊戲。
 
@@ -844,9 +859,6 @@ Views towards the quota
 
 <world name>.sav from %LOCALAPPDATA%\MISERY\Saved\SaveGames. Every player's health, hunger and thirst, how many of each item they carry (roubles too), and the world's hunger, thirst and stamina rates. A rate of 1 is normal. Players are numbered in the order they joined. Large worlds take a few seconds to open. Close the game first.
 = %LOCALAPPDATA%\MISERY\Saved\SaveGames 中的 <世界名稱>.sav。可編輯每名玩家的生命、飢餓和口渴、攜帶的各種物品數量（包括盧布），以及世界的飢餓、口渴和體力消耗速度。速度 1 為正常。玩家按加入順序編號。大型世界需要幾秒鐘才能開啟。請先關閉遊戲。
-
-Bunker
-= 掩體
 
 Hunger rate
 = 飢餓速度

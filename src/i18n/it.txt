@@ -749,6 +749,21 @@ Search the drives again
 
 # data/games (2025 and 2026 games)
 
+Game screen: credits, skill points, upgrade components and skills of every character
+= Schermata del gioco: crediti, punti abilità, componenti di potenziamento e abilità di ogni personaggio
+
+Game screen: every player's health, hunger, thirst and carried items, and the world's hunger, thirst and stamina rates
+= Schermata del gioco: salute, fame, sete e oggetti di ogni giocatore, e i ritmi di fame, sete e resistenza del mondo
+
+Game screen: money, level, bait, rod upgrades, the camp loan, quests and the fishing journal
+= Schermata del gioco: denaro, livello, esche, potenziamenti della canna, il prestito del campo, missioni e il diario di pesca
+
+Game screen: research points, ammo and the items in the backpack
+= Schermata del gioco: punti ricerca, munizioni e gli oggetti nello zaino
+
+Game screen: the crew's money, the day and the views counted towards the quota
+= Schermata del gioco: il denaro della squadra, il giorno e le visualizzazioni contate per la quota
+
 SaveProfiles.sav from %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Credits, skill points, upgrade components and skills of every character. Each skill goes up to 20. Close the game first.
 = SaveProfiles.sav da %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Crediti, punti abilità, componenti di potenziamento e abilità di ogni personaggio. Ogni abilità arriva a 20. Chiudi prima il gioco.
 
@@ -844,9 +859,6 @@ Views towards the quota
 
 <world name>.sav from %LOCALAPPDATA%\MISERY\Saved\SaveGames. Every player's health, hunger and thirst, how many of each item they carry (roubles too), and the world's hunger, thirst and stamina rates. A rate of 1 is normal. Players are numbered in the order they joined. Large worlds take a few seconds to open. Close the game first.
 = <nome del mondo>.sav da %LOCALAPPDATA%\MISERY\Saved\SaveGames. Salute, fame e sete di ogni giocatore, quanti oggetti porta di ogni tipo (anche i rubli) e i ritmi di fame, sete e resistenza del mondo. Un ritmo di 1 è normale. I giocatori sono numerati in ordine di arrivo. I mondi grandi richiedono qualche secondo per aprirsi. Chiudi prima il gioco.
-
-Bunker
-= Bunker
 
 Hunger rate
 = Ritmo della fame

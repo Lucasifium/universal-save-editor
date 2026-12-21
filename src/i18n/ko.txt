@@ -749,6 +749,21 @@ Search the drives again
 
 # data/games (2025 and 2026 games)
 
+Game screen: credits, skill points, upgrade components and skills of every character
+= 게임 화면: 각 캐릭터의 크레딧, 스킬 포인트, 강화 부품, 스킬
+
+Game screen: every player's health, hunger, thirst and carried items, and the world's hunger, thirst and stamina rates
+= 게임 화면: 각 플레이어의 체력, 허기, 갈증, 소지품과 월드의 허기, 갈증, 스태미나 속도
+
+Game screen: money, level, bait, rod upgrades, the camp loan, quests and the fishing journal
+= 게임 화면: 돈, 레벨, 미끼, 낚싯대 강화, 캠프 대출, 퀘스트, 낚시 일지
+
+Game screen: research points, ammo and the items in the backpack
+= 게임 화면: 연구 포인트, 탄약, 배낭 속 아이템
+
+Game screen: the crew's money, the day and the views counted towards the quota
+= 게임 화면: 팀의 돈, 날짜, 할당량에 반영된 조회수
+
 SaveProfiles.sav from %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Credits, skill points, upgrade components and skills of every character. Each skill goes up to 20. Close the game first.
 = %LOCALAPPDATA%\TheAscent\Saved\SaveGames의 SaveProfiles.sav. 각 캐릭터의 크레딧, 스킬 포인트, 강화 부품, 스킬을 편집합니다. 스킬은 20까지 올라갑니다. 게임을 종료하세요.
 
@@ -844,9 +859,6 @@ Views towards the quota
 
 <world name>.sav from %LOCALAPPDATA%\MISERY\Saved\SaveGames. Every player's health, hunger and thirst, how many of each item they carry (roubles too), and the world's hunger, thirst and stamina rates. A rate of 1 is normal. Players are numbered in the order they joined. Large worlds take a few seconds to open. Close the game first.
 = %LOCALAPPDATA%\MISERY\Saved\SaveGames의 <월드 이름>.sav. 각 플레이어의 체력, 허기, 갈증, 소지품 개수(루블 포함), 월드의 허기, 갈증, 스태미나 속도를 편집합니다. 속도 1이 보통입니다. 플레이어 번호는 참가한 순서입니다. 큰 월드는 여는 데 몇 초 걸립니다. 게임을 종료하세요.
-
-Bunker
-= 벙커
 
 Hunger rate
 = 허기 속도

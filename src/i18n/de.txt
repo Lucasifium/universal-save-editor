@@ -749,6 +749,21 @@ Search the drives again
 
 # data/games (2025 and 2026 games)
 
+Game screen: credits, skill points, upgrade components and skills of every character
+= Spielansicht: Credits, Fertigkeitspunkte, Upgrade-Komponenten und Fertigkeiten jedes Charakters
+
+Game screen: every player's health, hunger, thirst and carried items, and the world's hunger, thirst and stamina rates
+= Spielansicht: Gesundheit, Hunger, Durst und getragene Gegenstände jedes Spielers sowie die Raten der Welt für Hunger, Durst und Ausdauer
+
+Game screen: money, level, bait, rod upgrades, the camp loan, quests and the fishing journal
+= Spielansicht: Geld, Stufe, Köder, Angelverbesserungen, das Darlehen, Aufträge und das Angeltagebuch
+
+Game screen: research points, ammo and the items in the backpack
+= Spielansicht: Forschungspunkte, Munition und die Gegenstände im Rucksack
+
+Game screen: the crew's money, the day and the views counted towards the quota
+= Spielansicht: das Geld der Crew, der Tag und die für die Quote gezählten Aufrufe
+
 SaveProfiles.sav from %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Credits, skill points, upgrade components and skills of every character. Each skill goes up to 20. Close the game first.
 = SaveProfiles.sav aus %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Credits, Fertigkeitspunkte, Upgrade-Komponenten und Fertigkeiten jedes Charakters. Jede Fertigkeit geht bis 20. Spiel vorher schließen.
 
@@ -844,9 +859,6 @@ Views towards the quota
 
 <world name>.sav from %LOCALAPPDATA%\MISERY\Saved\SaveGames. Every player's health, hunger and thirst, how many of each item they carry (roubles too), and the world's hunger, thirst and stamina rates. A rate of 1 is normal. Players are numbered in the order they joined. Large worlds take a few seconds to open. Close the game first.
 = <Weltname>.sav aus %LOCALAPPDATA%\MISERY\Saved\SaveGames. Gesundheit, Hunger und Durst jedes Spielers, die Anzahl der getragenen Gegenstände (auch Rubel) und die Raten der Welt für Hunger, Durst und Ausdauer. Der Wert 1 ist normal. Die Spieler sind in der Reihenfolge ihres Beitritts nummeriert. Große Welten brauchen ein paar Sekunden zum Öffnen. Spiel vorher schließen.
-
-Bunker
-= Bunker
 
 Hunger rate
 = Hungerrate

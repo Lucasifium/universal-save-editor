@@ -749,6 +749,21 @@ Search the drives again
 
 # data/games (2025 and 2026 games)
 
+Game screen: credits, skill points, upgrade components and skills of every character
+= Écran de jeu : crédits, points de compétence, composants d'amélioration et compétences de chaque personnage
+
+Game screen: every player's health, hunger, thirst and carried items, and the world's hunger, thirst and stamina rates
+= Écran de jeu : la santé, la faim, la soif et les objets de chaque joueur, et les taux de faim, de soif et d'endurance du monde
+
+Game screen: money, level, bait, rod upgrades, the camp loan, quests and the fishing journal
+= Écran de jeu : argent, niveau, appâts, améliorations de la canne, prêt du camp, quêtes et journal de pêche
+
+Game screen: research points, ammo and the items in the backpack
+= Écran de jeu : points de recherche, munitions et objets du sac à dos
+
+Game screen: the crew's money, the day and the views counted towards the quota
+= Écran de jeu : l'argent de l'équipe, le jour et les vues comptées pour le quota
+
 SaveProfiles.sav from %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Credits, skill points, upgrade components and skills of every character. Each skill goes up to 20. Close the game first.
 = SaveProfiles.sav de %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Crédits, points de compétence, composants d'amélioration et compétences de chaque personnage. Chaque compétence va jusqu'à 20. Fermez d'abord le jeu.
 
@@ -844,9 +859,6 @@ Views towards the quota
 
 <world name>.sav from %LOCALAPPDATA%\MISERY\Saved\SaveGames. Every player's health, hunger and thirst, how many of each item they carry (roubles too), and the world's hunger, thirst and stamina rates. A rate of 1 is normal. Players are numbered in the order they joined. Large worlds take a few seconds to open. Close the game first.
 = <nom du monde>.sav de %LOCALAPPDATA%\MISERY\Saved\SaveGames. La santé, la faim et la soif de chaque joueur, la quantité de chaque objet transporté (roubles compris) et les taux de faim, de soif et d'endurance du monde. Un taux de 1 est normal. Les joueurs sont numérotés par ordre d'arrivée. Les grands mondes mettent quelques secondes à s'ouvrir. Fermez d'abord le jeu.
-
-Bunker
-= Bunker
 
 Hunger rate
 = Taux de faim
