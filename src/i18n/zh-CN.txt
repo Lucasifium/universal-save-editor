@@ -4294,9 +4294,6 @@ A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for yo
 A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.
 = SaveGames 文件夹中的 Slot 或 Autosave 文件。废料和武器零件是方舟的共享库存；每名小队成员都有各自的等级、生命值和变异点数。
 
-A Switch save from an emulator or a dump (bf3game*.sav). Gold, play time, each character's level and experience, and the cylinder, gem and collectible amounts.
-= 来自模拟器或转储的 Switch 存档（bf3game*.sav）。金币、游戏时间、各角色的等级和经验，以及圆筒、宝石和收集品的数量。
-
 A Switch system_data.bin (decrypted). Gold, tickets, hammers, snacks, SP and the spirit board item counts.
 = Switch 的 system_data.bin（已解密）。金币、门票、锤子、零食、SP 以及灵魂板道具的数量。
 
@@ -7336,9 +7333,6 @@ Gear is shown with its slot, marks and serial check; its parts need the game's i
 
 Gearbox damage
 = 变速箱损坏
-
-Gem crystals
-= 宝石水晶
 
 Geralt of Rivia
 = 利维亚的杰洛特
@@ -16201,9 +16195,6 @@ Close the emulator first. The save is the decrypted system0.dat.
 Close the emulator first. The save is the decrypted system_data.bin.
 = 请先关闭模拟器。存档是已解密的 system_data.bin。
 
-Close the game first. Item names are not stored in the save, so items show by id; amounts above 99 are not allowed because the game caps stacks there.
-= 请先关闭游戏。存档中不保存道具名称，因此道具按 ID 显示；游戏将堆叠上限设为 99,所以不允许超过 99 的数量。
-
 Close the game or emulator first. Weapons, armour and key items are not edited. Item names show in English.
 = 请先关闭游戏或模拟器。不会编辑武器、护甲和关键道具。道具名称以英文显示。
 
@@ -17513,9 +17504,6 @@ Change perk ranks
 Charm {0}
 = 护符 {0}
 
-Consumables, key items and cosmetics you carry; 99 at most of each.
-= 携带的消耗品、关键物品和外观物品；每种最多 99 个。
-
 Cycle {0}  ·  {1} duplicants  ·  Oxygen Not Included
 = 第 {0} 周期  ·  {1} 名复制人  ·  Oxygen Not Included
 
@@ -17572,9 +17560,6 @@ Upgrade and selling materials; 99 is the most of one the game holds.
 
 Vehicles ({0})
 = 车辆（{0}）
-
-Weapons you own and their level (1–4); upgrading needs no materials once set here.
-= 你拥有的武器及其等级（1–4）；在此设置后升级无需材料。
 
 age {0}
 = 年龄 {0}
@@ -28274,9 +28259,6 @@ Game screen: gold, level, experience, HP, MP, knife and clock upgrades, the seve
 Game screen: gold, level, experience, the four attributes and the attribute and passive skill points to spend, difficulty and league, from a character file. Checked on a public save
 = 游戏界面：来自角色文件的金币、等级、经验、四项属性、可用的属性点和被动技能点、难度和联赛。已在公开存档上检查
 
-Game screen: gold, play time, every character's level, experience and bonus experience, and the amounts of ether cylinders, gem crystals and collectibles (by id, up to the game's stack size). Checked on a public save
-= 游戏界面：金币、游戏时间、每位角色的等级、经验和额外经验，以及 ether cylinder、gem crystal 和收藏品的数量（按 ID，最多到游戏的堆叠上限）。已在公开存档上检查
-
 Game screen: gold, popularity, karma, experience and the whole inventory (ingredients, crafted potions). The .pcsave is decoded to JSON and encoded again on save. Checked on a public save
 = 游戏界面：金币、人气、业力、经验和整个物品栏（原料、已制作的药水）。.pcsave 会被解码为 JSON，并在保存时重新编码。已在公开存档上检查
 
@@ -28432,9 +28414,6 @@ Game screen: money, coins, Battle Points, badges and the difficulty; every Poké
 
 Game screen: money, each ranger's level, XP, hit points, attributes, skills by name and unspent points, item quantities, fame and faction reputation; unpacked (LZF) and packed again on save.
 = 游戏界面：金钱、每位游侠的等级、XP、生命值、属性、按名称列出的技能和未分配点数、物品数量、名望和派系声望；会解包（LZF），并在保存时重新打包。
-
-Game screen: money, experience (with the level it gives), item and material counts, weapon levels, and Max crafting materials. Checked on a real save
-= 游戏界面：金钱、经验（及其对应的等级）、物品和材料数量、武器等级，以及“制作材料拉满”。已在真实存档上检查
 
 Game screen: money, experience and skill orbs for each of the five playable characters. The save has no checksum. Checked on a public save
 = 游戏界面：五位可玩角色各自的金钱、经验和技能宝珠。该存档没有校验和。已在公开存档上检查
@@ -40076,6 +40055,78 @@ Magic and abilities
 Learn all magic
 = 学会全部魔法
 
+Learn all abilities
+= 学会全部能力
+
+Close the game first. Weapons, gear and abilities added here still have to be equipped in the game's menu.
+= 请先关闭游戏。在这里添加的武器、装备和能力还需要在游戏菜单中装备。
+
+Game screen: gold, Nopon Coins, ether cylinders, every character's level and experience, class ranks and unlocks, gem levels, collectibles and accessories by name, and Max crafting materials (99 each)
+= 游戏界面：金币、诺彭硬币、以太气瓶、每个角色的等级和经验值、职业等级与解锁、宝石等级、按名称列出的收集品和饰品，以及制作材料全满（各99）
+
+Game screen: money, experience (with the level it gives), every item and material by name, weapons and their levels, plug-in chips, and Max crafting materials
+= 游戏界面：金钱、经验值（附对应等级）、按名称列出的所有道具和素材、武器及其等级、插件芯片，以及制作材料全满
+
+Class ranks
+= 职业等级
+
+Nopon Coins (Silver)
+= 诺彭硬币（银）
+
+Nopon Coins (Gold)
+= 诺彭硬币（金）
+
+A Switch save from an emulator or a dump (bf3game*.sav).
+= 来自模拟器或导出的 Switch 存档（bf3game*.sav）。
+
+Sets everything gem recipes use to 99, the most the game holds. Quest items are left alone.
+= 将宝石配方用到的所有材料设为游戏上限99。任务物品保持不变。
+
+Set a class at 0 to 1 to unlock it. Ranks stop at 10 until the class is ascended in the game, then at 20. Classes nobody has yet come with their hero.
+= 将为0的职业设为1即可解锁。在游戏中突破该职业之前等级上限为10，之后为20。尚无人拥有的职业会随对应的英雄加入。
+
+Set A
+= A组
+
+Set B
+= B组
+
+Set C
+= C组
+
+Set a weapon you don't have to 1 to get it. The highest level is 4. Weapons the story hands out are listed once you have them.
+= 将没有的武器设为1即可获得。最高等级为4。剧情给予的武器在拥有后才会列出。
+
+Recovery items and boosts go from 0 to 99. Key items and cosmetics show once you have them.
+= 恢复和强化道具的范围为0到99。关键道具和外观道具在拥有后才会显示。
+
+Lowest storage cost for all chips
+= 所有芯片设为最低占用
+
+Gives every chip the smallest storage cost its level can have, so more of them fit.
+= 将每个芯片设为其等级的最小占用，以便装入更多芯片。
+
+{0} of {1} chips
+= {0}/{1} 个芯片
+
+Add a chip
+= 添加芯片
+
+Chip
+= 芯片
+
+Storage cost
+= 占用
+
+Installed in
+= 已装入
+
+Plug-in chips
+= 插件芯片
+
+Levels go from 0 to 8. An installed chip can only grow into room the set already uses, so take it out in the game first.
+= 等级为0到8。已装入的芯片只能在该组已占用的空间内变大，请先在游戏中取下。
+
 Action
 = 行动
 
@@ -40622,9 +40673,6 @@ Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ 
 
 Game screen: gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and the count of each usable item, food and synthesis material by name. Checked on public saves
 = 游戏界面：加尔德（也显示在存档列表中）、九名角色的等级、经验值、HP、TP 和基础属性，以及每种可用物品、食材和合成素材的数量（按名称）。已在公开存档上检查
-
-Munny, level and experience, each character's HP, MP and boosts, synthesis materials, the items already in the inventory and the consumables (which can be added). Munny earned is moved with munny so the two totals still agree.
-= Munny、等级和经验值、每个角色的 HP、MP 和强化、合成素材、已在物品栏中的物品，以及消耗品（可以添加）。获得的 Munny 会随 Munny 一起调整，使两个总数仍然一致。
 
 TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and how many of each usable item, food and synthesis material the party carries (0 to 99; an item set from 0 is added). Without the Grade Shop's Max 99 Items bonus the game holds only 15 of a usable item or food.
 = Steam remote 文件夹中的 TLSaveData0_NN。加尔德（也显示在存档列表中）、九名角色的等级、经验值、HP、TP 和基础属性，以及队伍携带的每种可用物品、食材和合成素材的数量（0 到 99；从 0 设置的物品会被添加）。 没有等级商店的“物品上限 99”特典时，游戏中每种可用物品或食材最多只能持有 15 个。

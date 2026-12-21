@@ -31,7 +31,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
 }
 
 /// A box per entry of a map of true/false values, A to Z, and a button that ticks them all.
-fn ticks(ui: &mut Ui, cx: &mut GameCtx, base: &str, all: &str) {
+pub(super) fn ticks(ui: &mut Ui, cx: &mut GameCtx, base: &str, all: &str) {
     let Some(Value::Object(m)) = cx.get(base) else { return };
     let mut rows: Vec<(String, String)> = m.keys().map(|k| (k.clone(), format!("{base}/{}", pointer_escape(k)))).collect();
     rows.sort_by(|a, b| super::simple::natural_cmp(&a.0, &b.0));

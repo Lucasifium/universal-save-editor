@@ -4296,9 +4296,6 @@ A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for yo
 A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.
 = Un archivo de Slot o Autosave en la carpeta SaveGames. La chatarra y las piezas de arma son el almacén compartido del Arca; cada miembro del escuadrón tiene su propio nivel, salud y puntos de mutación.
 
-A Switch save from an emulator or a dump (bf3game*.sav). Gold, play time, each character's level and experience, and the cylinder, gem and collectible amounts.
-= Una partida de Switch de un emulador o volcado (bf3game*.sav). Oro, tiempo de juego, nivel y experiencia de cada personaje, y las cantidades de cilindros, gemas y coleccionables.
-
 A Switch system_data.bin (decrypted). Gold, tickets, hammers, snacks, SP and the spirit board item counts.
 = Un system_data.bin de Switch (descifrado). Oro, entradas, martillos, aperitivos, SP y las cantidades de objetos del tablero de espíritus.
 
@@ -7346,9 +7343,6 @@ Gear is shown with its slot, marks and serial check; its parts need the game's i
 
 Gearbox damage
 = Daño de la caja de cambios
-
-Gem crystals
-= Cristales de gema
 
 Geralt of Rivia
 = Geralt de Rivia
@@ -16253,9 +16247,6 @@ Close the emulator first. The save is the decrypted system0.dat.
 Close the emulator first. The save is the decrypted system_data.bin.
 = Cierra primero el emulador. La partida es el system_data.bin descifrado.
 
-Close the game first. Item names are not stored in the save, so items show by id; amounts above 99 are not allowed because the game caps stacks there.
-= Cierra primero el juego. Los nombres de los objetos no se guardan en la partida, así que se muestran por id; no se permiten cantidades superiores a 99 porque el juego limita ahí las pilas.
-
 Close the game or emulator first. Weapons, armour and key items are not edited. Item names show in English.
 = Cierra primero el juego o el emulador. Las armas, armaduras y objetos clave no se editan. Los nombres de los objetos aparecen en inglés.
 
@@ -17517,9 +17508,6 @@ Change perk ranks
 Charm {0}
 = Amuleto {0}
 
-Consumables, key items and cosmetics you carry; 99 at most of each.
-= Consumibles, objetos clave y cosméticos que llevas; 99 como máximo de cada uno.
-
 Cycle {0}  ·  {1} duplicants  ·  Oxygen Not Included
 = Ciclo {0}  ·  {1} duplicantes  ·  Oxygen Not Included
 
@@ -17576,9 +17564,6 @@ Upgrade and selling materials; 99 is the most of one the game holds.
 
 Vehicles ({0})
 = Vehículos ({0})
-
-Weapons you own and their level (1–4); upgrading needs no materials once set here.
-= Armas que posees y su nivel (1–4); mejorar no necesita materiales una vez fijado aquí.
 
 age {0}
 = edad {0}
@@ -28281,9 +28266,6 @@ Game screen: gold, level, experience, HP, MP, knife and clock upgrades, the seve
 Game screen: gold, level, experience, the four attributes and the attribute and passive skill points to spend, difficulty and league, from a character file. Checked on a public save
 = Pantalla del juego: oro, nivel, experiencia, los cuatro atributos y los puntos de atributo y de habilidad pasiva por gastar, dificultad y liga, de un archivo de personaje. Comprobado con una partida pública
 
-Game screen: gold, play time, every character's level, experience and bonus experience, and the amounts of ether cylinders, gem crystals and collectibles (by id, up to the game's stack size). Checked on a public save
-= Pantalla del juego: oro, tiempo de juego, el nivel, experiencia y experiencia de bonificación de cada personaje, y las cantidades de cilindros de éter, cristales de gema y coleccionables (por id, hasta el tamaño de pila del juego). Comprobado con una partida pública
-
 Game screen: gold, popularity, karma, experience and the whole inventory (ingredients, crafted potions). The .pcsave is decoded to JSON and encoded again on save. Checked on a public save
 = Pantalla del juego: oro, popularidad, karma, experiencia y todo el inventario (ingredientes, pociones elaboradas). El .pcsave se decodifica a JSON y se vuelve a codificar al guardar. Comprobado con una partida pública
 
@@ -28439,9 +28421,6 @@ Game screen: money, coins, Battle Points, badges and the difficulty; every Poké
 
 Game screen: money, each ranger's level, XP, hit points, attributes, skills by name and unspent points, item quantities, fame and faction reputation; unpacked (LZF) and packed again on save.
 = Pantalla del juego: dinero, el nivel, XP, puntos de golpe, atributos, habilidades por nombre y puntos sin gastar de cada ranger, cantidades de objetos, fama y reputación de facción; se desempaqueta (LZF) y se vuelve a empaquetar al guardar.
-
-Game screen: money, experience (with the level it gives), item and material counts, weapon levels, and Max crafting materials. Checked on a real save
-= Pantalla del juego: dinero, experiencia (con el nivel que da), cantidades de objetos y materiales, niveles de armas, y «Materiales de fabricación al máximo». Comprobado con una partida real
 
 Game screen: money, experience and skill orbs for each of the five playable characters. The save has no checksum. Checked on a public save
 = Pantalla del juego: dinero, experiencia y orbes de habilidad de cada uno de los cinco personajes jugables. La partida no tiene suma de verificación. Comprobado con una partida pública
@@ -40083,6 +40062,78 @@ Magic and abilities
 Learn all magic
 = Aprender toda la magia
 
+Learn all abilities
+= Aprender todas las habilidades
+
+Close the game first. Weapons, gear and abilities added here still have to be equipped in the game's menu.
+= Cierra primero el juego. Las armas, el equipo y las habilidades que añadas aquí se equipan después en el menú del juego.
+
+Game screen: gold, Nopon Coins, ether cylinders, every character's level and experience, class ranks and unlocks, gem levels, collectibles and accessories by name, and Max crafting materials (99 each)
+= Pantalla del juego: oro, monedas nopon, cilindros de éter, nivel y experiencia de cada personaje, rangos y desbloqueo de clases, niveles de gemas, coleccionables y accesorios por nombre, y Materiales al máximo (99 de cada uno)
+
+Game screen: money, experience (with the level it gives), every item and material by name, weapons and their levels, plug-in chips, and Max crafting materials
+= Pantalla del juego: dinero, experiencia (con el nivel que da), todos los objetos y materiales por nombre, armas y sus niveles, chips de mejora y Materiales al máximo
+
+Class ranks
+= Rangos de clase
+
+Nopon Coins (Silver)
+= Monedas nopon (plata)
+
+Nopon Coins (Gold)
+= Monedas nopon (oro)
+
+A Switch save from an emulator or a dump (bf3game*.sav).
+= Una partida de Switch de un emulador o un volcado (bf3game*.sav).
+
+Sets everything gem recipes use to 99, the most the game holds. Quest items are left alone.
+= Pone a 99, el máximo del juego, todo lo que usan las recetas de gemas. Los objetos de misión no se tocan.
+
+Set a class at 0 to 1 to unlock it. Ranks stop at 10 until the class is ascended in the game, then at 20. Classes nobody has yet come with their hero.
+= Cambia una clase de 0 a 1 para desbloquearla. El rango llega a 10 hasta que la clase asciende en el juego, y luego a 20. Las clases que nadie tiene aún llegan con su héroe.
+
+Set A
+= Conjunto A
+
+Set B
+= Conjunto B
+
+Set C
+= Conjunto C
+
+Set a weapon you don't have to 1 to get it. The highest level is 4. Weapons the story hands out are listed once you have them.
+= Pon a 1 un arma que no tengas para conseguirla. El nivel máximo es 4. Las armas que da la historia aparecen cuando ya las tienes.
+
+Recovery items and boosts go from 0 to 99. Key items and cosmetics show once you have them.
+= Los objetos de curación y de mejora van de 0 a 99. Los objetos clave y cosméticos aparecen cuando ya los tienes.
+
+Lowest storage cost for all chips
+= Coste de memoria mínimo para todos los chips
+
+Gives every chip the smallest storage cost its level can have, so more of them fit.
+= Da a cada chip el menor coste de memoria que permite su nivel, para que quepan más.
+
+{0} of {1} chips
+= {0} de {1} chips
+
+Add a chip
+= Añadir un chip
+
+Chip
+= Chip
+
+Storage cost
+= Coste de memoria
+
+Installed in
+= Instalado en
+
+Plug-in chips
+= Chips de mejora
+
+Levels go from 0 to 8. An installed chip can only grow into room the set already uses, so take it out in the game first.
+= Los niveles van de 0 a 8. Un chip instalado solo puede crecer en el espacio que el conjunto ya usa, así que quítalo antes en el juego.
+
 Action
 = Acción
 
@@ -40629,9 +40680,6 @@ Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ 
 
 Game screen: gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and the count of each usable item, food and synthesis material by name. Checked on public saves
 = Pantalla del juego: gald (también en la lista de partidas), nivel, experiencia, PV, PT y estadísticas base de los nueve personajes, y la cantidad de cada objeto utilizable, comida y material de síntesis por nombre. Comprobado con partidas públicas
-
-Munny, level and experience, each character's HP, MP and boosts, synthesis materials, the items already in the inventory and the consumables (which can be added). Munny earned is moved with munny so the two totals still agree.
-= Munny, nivel y experiencia, PV, PM y potenciadores de cada personaje, materiales de síntesis, los objetos que ya están en el inventario y los consumibles (que se pueden añadir). El munny ganado se mueve con el munny para que ambos totales sigan cuadrando.
 
 TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and how many of each usable item, food and synthesis material the party carries (0 to 99; an item set from 0 is added). Without the Grade Shop's Max 99 Items bonus the game holds only 15 of a usable item or food.
 = TLSaveData0_NN en la carpeta remote de Steam. Gald (también en la lista de partidas), nivel, experiencia, PV, PT y estadísticas base de los nueve personajes, y cuántos objetos utilizables, comida y materiales de síntesis lleva el grupo (0 a 99; un objeto puesto desde 0 se añade). Sin la bonificación «Máx. 99 objetos» de la tienda de Grado, el juego solo guarda 15 de un objeto utilizable o comida.
