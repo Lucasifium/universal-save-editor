@@ -747,6 +747,125 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜尋驅動器
 
+# src/game_ui/cult.rs
+
+Unknown ({0})
+= 未知({0})
+
+Add an item…
+= 新增物品…
+
+e.g. bone
+= 例如：骨頭
+
+An added item starts at 1: type the amount you want. Story items, meals and the weapons of quests are only shown when the save already has them.
+= 新增的物品數量為 1，請輸入想要的數量。劇情物品、料理和任務武器只有在存檔已擁有時才會顯示。
+
+Loyalty
+= 忠誠度
+
+Life expectancy
+= 預期壽命
+
+Exhaustion
+= 疲憊
+
+Starvation
+= 飢餓
+
+Dissent
+= 異議
+
+Feed, rest and heal everyone
+= 讓所有人吃飽、休息並痊癒
+
+Fills every follower's food and rest and clears illness, exhaustion and starvation.
+= 填滿所有信徒的食物和休息，並清除疾病、疲憊和飢餓。
+
+Fill everyone's loyalty
+= 填滿所有人的忠誠度
+
+Fills every follower's loyalty bar, so each can level up at the next talk.
+= 填滿每位信徒的忠誠度條，下次對話時即可升級。
+
+Loyalty fills from 0 to 100, then the follower is ready to level up. A follower past their life expectancy can die of old age.
+= 忠誠度從 0 漲到 100，之後信徒即可升級。超過預期壽命的信徒可能會老死。
+
+Remove {0}
+= 移除{0}
+
+Add a trait…
+= 新增特質…
+
+Work and Worship
+= 工作與崇拜
+
+Possessions
+= 財產
+
+Sustenance
+= 食糧
+
+Afterlife
+= 來世
+
+Law and Order
+= 法律與秩序
+
+Sins
+= 罪孽
+
+Both
+= 兩者
+
+Declared doctrines
+= 已頒布的教義
+
+Not declared yet
+= 尚未頒布
+
+Swap a doctrine you have declared for the other one of its pair. The ritual, building or trait it brings is swapped with it.
+= 把已頒布的教義換成同一對中的另一條。它帶來的儀式、建築或特質也會一起更換。
+
+Tarot cards
+= 塔羅牌
+
+Curses
+= 詛咒
+
+Fleeces
+= 羊毛披風
+
+Follower forms
+= 信徒外形
+
+Comes from the story, a boss, an event or an expansion: shown only.
+= 來自劇情、頭目、活動或擴充內容：僅供檢視。
+
+Being worn: take it off in the game first.
+= 正在穿戴：請先在遊戲中脫下。
+
+The only one left: the game needs at least one.
+= 只剩這一個：遊戲至少需要一個。
+
+Adds the ones you don't have yet. What comes from the story, a boss, an event or an expansion you don't have is left out.
+= 新增你還沒有的項目。來自劇情、頭目、活動或你未擁有的擴充內容的項目不會新增。
+
+A ticked entry is unlocked. Unticking a weapon or a curse keeps it from turning up on a crusade.
+= 勾選的項目已解鎖。取消勾選某件武器或詛咒後，它不會再在聖戰中出現。
+
+Cult name
+= 教派名稱
+
+Sins level
+= 罪孽等級
+
+Game screen: level, hearts and fervour, the cult's name, faith and levels, every item by name with new ones added, each follower's level, loyalty, needs and traits, a swap for each doctrine you declared, and tarot cards, relics, weapons, curses, fleeces, outfits and follower forms to unlock. Opens the encrypted slots of version 1.5 and later and the older JSON ones
+= 遊戲畫面：等級、紅心和狂熱，教派的名稱、信仰和等級，所有物品按名稱列出並可新增物品，每位信徒的等級、忠誠度、需求和特質，更換已頒布的教義，以及可解鎖的塔羅牌、聖物、武器、詛咒、羊毛披風、服裝和信徒外形。可開啟 1.5 及更高版本的加密存檔和更早的 JSON 存檔
+
+slot_0.mp, slot_1.mp … (slot_0.json before version 1.5)
+= slot_0.mp、slot_1.mp …(1.5 版本之前為 slot_0.json)
+
 # src/game_ui: Nioh 2, S.T.A.L.K.E.R., Salt and Sanctuary
 
 Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Items are listed by name. You can change how many consumables, smithing materials and ammunition you have, and the level, familiarity and effects of your gear. Edit offline only
@@ -27939,9 +28058,6 @@ Game screen: how many episodes of each of the three games are unlocked, the volu
 Game screen: level and experience (to 40), skill points, gold (to 2 billion), moon orbs (to 16,000), Lost Souls, the six hero stats (1 to 30), the chaos level up to the highest unlocked, and ammo; gear is listed (slot, favourite/junk), not edited. The profile (profile.sav): Skeleton Keys, Myth Rank, bank and lost loot SDUs, and unlocking every cosmetic. Encrypted again on save.
 = 遊戲畫面：等級和經驗（最高 40 級）、技能點、金幣（最多 20 億）、月之寶珠（最多 16,000）、迷失之魂、六項英雄屬性（1 到 30）、最高到已解鎖等級的混亂等級和彈藥；裝備只列出（欄位、收藏/垃圾標記），不可編輯。設定檔（profile.sav）：骷髏鑰匙、神話等級、銀行和失物招領 SDU，以及解鎖全部外觀。儲存時會重新加密。
 
-Game screen: level, XP, hearts and fervour, cult faith, level and doctrine levels, and the inventory by item name. Checked on a public sample save
-= 遊戲畫面：等級、XP、心和 fervour、教團信仰、等級和教義等級，以及按物品名稱列出的物品欄。已在公開的樣本存檔上檢查
-
 Game screen: level, experience, ability points, life and energy cells, keystones, mapstones, deaths, and every skill and ability-tree upgrade to tick on or off; the load menu's copy of life and energy is kept in step. Definitive Edition and the original. Checked on a public save
 = 遊戲畫面：等級、經驗、能力點、生命和能量單元、keystone、mapstone、死亡次數，以及每項可勾選開關的技能和能力樹升級；讀取選單中的生命和能量副本會同步更新。適用於 Definitive Edition 和原版。已在公開存檔上檢查
 
@@ -28775,9 +28891,6 @@ slot saves
 
 slot1_save01.ff8 (the auto save) … slot2_save30.ff8
 = slot1_save01.ff8（自動存檔）… slot2_save30.ff8
-
-slot_0.json … (the .json save; a .mp file is a different format)
-= slot_0.json …（.json 存檔；.mp 檔案是另一種格式）
 
 system_data.bin (title id 01006A800016E000)
 = system_data.bin（title id 01006A800016E000）
