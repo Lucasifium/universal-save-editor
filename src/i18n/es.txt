@@ -33040,6 +33040,24 @@ Game screen: red and gold orbs. The save is decrypted with the game's key and it
 = Pantalla del juego: orbes rojos y dorados. La partida se descifra con la clave del juego y su suma de comprobación se rehace al guardar; edita sin conexión (el juego tiene funciones en línea). Comprobado con una partida pública
 
 # Monster Hunter: World
+Item pouch (hunter 1)
+= Bolsa de objetos (cazador 1)
+
+Ammo pouch (hunter 1)
+= Bolsa de munición (cazador 1)
+
+Item pouch (hunter 2)
+= Bolsa de objetos (cazador 2)
+
+Ammo pouch (hunter 2)
+= Bolsa de munición (cazador 2)
+
+Item pouch (hunter 3)
+= Bolsa de objetos (cazador 3)
+
+Ammo pouch (hunter 3)
+= Bolsa de munición (cazador 3)
+
 Ammo box (hunter 1)
 = Caja de munición (cazador 1)
 
@@ -33085,8 +33103,8 @@ Hunter 2
 Hunter 3
 = Cazador 3
 
-Game screen: each hunter's zenny and research points and the stacks in the item, ammo, material and decoration boxes, from SAVEDATA1000 (the encryption is undone and redone with the signature). Saves from before Iceborne only: saves written since Iceborne are not supported yet. Checked on a public save
-= Pantalla del juego: los zenis y puntos de investigación de cada cazador y las pilas de las cajas de objetos, munición, materiales y adornos, de SAVEDATA1000 (el cifrado se quita y se vuelve a poner con su firma). Solo partidas de antes de Iceborne: las guardadas desde Iceborne aún no son compatibles. Comprobado con una partida pública
+Game screen: each hunter's zenny and research points, the stacks in the item, ammo, material and decoration boxes, and the item and ammo pouches, from SAVEDATA1000. Only saves from before Iceborne open; saves written since Iceborne are not supported yet
+= Pantalla del juego: los zenis y puntos de investigación de cada cazador, las pilas de las cajas de objetos, munición, materiales y adornos, y las bolsas de objetos y munición, de SAVEDATA1000. Solo se abren las partidas anteriores a Iceborne; las guardadas desde Iceborne aún no son compatibles
 
 HR points
 = Puntos de RC
@@ -33097,8 +33115,8 @@ Hunter rank
 Zenny
 = Zenis
 
-SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Iceborne (decrypted, then encrypted and signed again on save); saves written since Iceborne are not supported yet. The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999). Ranks, pouches, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
-= SAVEDATA1000 de Steam\userdata\<account>\582010\remote, de antes de Iceborne (se descifra y al guardar se vuelve a cifrar y firmar); las partidas guardadas desde Iceborne aún no son compatibles. Los zenis y puntos de investigación de cada cazador y las pilas de las cajas de objetos, munición, materiales y adornos (de 1 a 9999). Rangos, bolsas, equipo y lo demás quedan en el Árbol. Cierra antes el juego y deja que Steam Cloud termine de sincronizar, o podría restaurar su propia copia. Otros jugadores ven a tu cazador en línea, así que usa valores que el juego podría dar.
+SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Iceborne (decrypted, then encrypted and signed again on save); saves written since Iceborne are not supported yet. The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999) and in the item and ammo pouches (up to the carry limit). Ranks, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
+= SAVEDATA1000 de Steam\userdata\<account>\582010\remote, de antes de Iceborne (se descifra y al guardar se vuelve a cifrar y firmar); las partidas guardadas desde Iceborne aún no son compatibles. Los zenis y puntos de investigación de cada cazador y las pilas de las cajas de objetos, munición, materiales y adornos (de 1 a 9999) y de las bolsas de objetos y munición (hasta el máximo que se puede llevar). Rangos, equipo y lo demás quedan en el Árbol. Cierra antes el juego y deja que Steam Cloud termine de sincronizar, o podría restaurar su propia copia. Otros jugadores ven a tu cazador en línea, así que usa valores que el juego podría dar.
 
 # 7 Days to Die
 <id>.ttp from %APPDATA%\\7DaysToDie\\Saves\\<world>\\<save>\\Player (on a server, in its Saves folder). The player level, unspent skill points and the five attributes (1 to 10), read from the progression block; checked on player files of versions 1.0 to 2.x (file versions 55 and 57). Perks, books, inventory and the rest stay in the Tree. Close the game or stop the server first; on servers that use EasyAntiCheat, change only your own worlds.
@@ -33108,8 +33126,11 @@ Game screen: the player level, unspent skill points and the five attributes from
 = Pantalla del juego: el nivel del jugador, los puntos de habilidad sin gastar y los cinco atributos de un archivo de jugador .ttp (solo se lee el bloque de progreso y se modifica en su sitio, así que el resto del archivo queda igual). Comprobado con archivos de jugador públicos de las versiones 1.0 a 2.x
 
 # Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
-data001Slot.bin from Steam\\userdata\\<account>\\2246340\\remote\\win64_save (opened with your Steam account and encrypted again on save). Each hunter's zenny, Guild Points and Hunter Rank points, and the items in each hunter's item box. Hunter Rank follows from the points when the game loads. Close the game and turn Steam Cloud off for the game first.
-= data001Slot.bin de Steam\userdata\<account>\2246340\remote\win64_save (se abre con tu cuenta de Steam y se vuelve a cifrar al guardar). El zenny, los Puntos del Gremio y los puntos de rango de cazador de cada cazador, y los objetos de la caja de objetos de cada cazador. El rango de cazador se deduce de los puntos al cargar el juego. Cierra el juego y desactiva Steam Cloud para el juego antes.
+Raises every crafting material in the item box to 9,999, the most the box holds of one item. Only materials already in the box are raised. Consumables, ammo, trade-in goods and collaboration items stay as they are.
+= Sube cada material de fabricación del baúl a 9.999, lo máximo que guarda de un objeto. Solo cambian los materiales que ya están en el baúl. Consumibles, munición, artículos de venta y objetos de colaboración no se tocan.
+
+data001Slot.bin from Steam\\userdata\\<account>\\2246340\\remote\\win64_save (opened with your Steam account and encrypted again on save). Each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box, item pouch and decorations. Hunter Rank follows from the points when the game loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin de Steam\userdata\<account>\2246340\remote\win64_save (se abre con tu cuenta de Steam y se vuelve a cifrar al guardar). El zenny, los Puntos del Gremio y los puntos de rango de cazador de cada cazador, y la caja de objetos, la bolsa de objetos y las joyas de cada cazador. El rango de cazador se deduce de los puntos al cargar el juego. Cierra el juego y desactiva Steam Cloud para el juego antes.
 
 Item box: hunter 1
 = Caja de objetos: cazador 1
@@ -33129,8 +33150,8 @@ Guild Points
 Hunter Rank points
 = Puntos de RC
 
-data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box, the decoration box and the charms in the equipment box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
-= data001Slot.bin to data003Slot.bin (un cazador cada uno) de Steam\userdata\<account>\1446780\remote\win64_save (se abre con tu cuenta de Steam y se vuelve a cifrar al guardar). Zenny, Puntos Kamura, rango de cazador, rango maestro y nivel de investigación de anomalías con sus puntos, la caja de objetos, la caja de joyas y los amuletos de la caja de equipo. Un rango por encima de lo que ha desbloqueado tu progreso de misiones lo vuelve a bajar el juego al cargar. Cierra el juego y desactiva Steam Cloud para el juego antes.
+data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box and pouch, armour upgrade levels, decorations and charms. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin to data003Slot.bin (un cazador cada uno) de Steam\userdata\<account>\1446780\remote\win64_save (se abre con tu cuenta de Steam y se vuelve a cifrar al guardar). Zenny, Puntos Kamura, rango de cazador, rango maestro y nivel de investigación de anomalías con sus puntos, el baúl y la bolsa de objetos, los niveles de armadura, las joyas y los amuletos. Un rango por encima de lo que ha desbloqueado tu progreso de misiones lo vuelve a bajar el juego al cargar. Cierra el juego y desactiva Steam Cloud para el juego antes.
 
 Kamura Points
 = Puntos Kamura
@@ -33171,11 +33192,11 @@ data000.bin (the last save) or data001Slot.bin (the inn save) from Steam\\userda
 Game screen: gold and Rift Crystals. Decrypted with your Steam account (plain and compressed saves) and encrypted again on save. Built from the game's field names; no public save to check it on yet
 = Pantalla del juego: oro y cristales de la fisura. Se descifra con tu cuenta de Steam (partidas normales y comprimidas) y se vuelve a cifrar al guardar. Hecha a partir de los nombres de campo del juego; aún no hay partida pública para comprobarla
 
-Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box with item names, the decoration box (counts by name, add new decorations) and the charms in the equipment box (both skills and their levels, slots). Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save
-= Pantalla del juego: zenny, Puntos Kamura, rango de cazador, rango maestro y nivel de investigación de anomalías con sus puntos, la caja de objetos con nombres, la caja de joyas (cantidades por nombre, añadir joyas nuevas) y los amuletos de la caja de equipo (ambas habilidades con sus niveles, ranuras). Se descifra con tu cuenta de Steam y se vuelve a cifrar al guardar; también se abren las partidas anteriores a la actualización de 2023, que no están cifradas. Comprobada en una partida pública
+Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box by name with items you can add and a Max crafting materials button, pouch counts, armour upgrade levels, the decoration box and the charms in the equipment box, which you can also add. Encrypted saves open with your Steam account; saves from before the 2023 update open without it
+= Pantalla del juego: zenny, puntos de Kamura, rango de cazador, rango maestro y nivel de investigación de anomalías con sus puntos, la caja de objetos por nombre con objetos que puedes añadir y un botón para maximizar los materiales de fabricación, cantidades de la bolsa, niveles de mejora de la armadura, la caja de joyas y los talismanes de la caja de equipo, que también puedes añadir. Las partidas cifradas se abren con tu cuenta de Steam; las anteriores a la actualización de 2023, sin ella
 
-Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save
-= Pantalla del juego: el zenny, los Puntos del Gremio y los puntos de rango de cazador de cada cazador, y la caja de objetos de cada cazador con nombres. Se descifra con tu cuenta de Steam y se vuelve a cifrar al guardar. Comprobada en una partida plantilla pública
+Game screen: each hunter's zenny, Guild Points and Hunter Rank points, the item box by name with items you can add, pouch counts, and the decorations each hunter owns, which you can also add. Encrypted saves open with your Steam account
+= Pantalla del juego: zenny, Puntos del Gremio y puntos de rango de cazador de cada cazador, la caja de objetos por nombre con objetos que puedes añadir, cantidades de la bolsa y las joyas de cada cazador, que también puedes añadir. Las partidas cifradas se abren con tu cuenta de Steam
 
 Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save
 = Pantalla del juego: pesetas, espinelas y las cantidades de todo lo que hay en el maletín, por nombre (armas, munición, hierbas, tesoros, objetos clave y amuletos). Se descifra con tu cuenta de Steam y se vuelve a cifrar al guardar (comprobado byte a byte con un archivo de prueba público). Probado con una partida pública
@@ -39654,6 +39675,78 @@ Choose Remove to heal a condition completely (an injury, a disease, an addiction
 = Elige Quitar para curar un estado por completo (una herida, una enfermedad, una adicción o una parte que falta). Una gravedad menor es una recuperación parcial.
 
 # src/game_ui/mhrise.rs
+
+Fill the pouch of hunter {0}
+= Llenar la bolsa del cazador {0}
+
+Item pouch of hunter {0} ({1})
+= Bolsa de objetos del cazador {0} ({1})
+
+Decorations of hunter {0} ({1})
+= Joyas del cazador {0} ({1})
+
+Decorations ({0})
+= Joyas ({0})
+
+Set how many of each decoration the hunter owns, or add one that isn't there yet.
+= Elige cuántas joyas de cada tipo tiene el cazador o añade una que todavía no esté.
+
+The item box has no free slot left.
+= El baúl de objetos no tiene huecos libres.
+
+Item to add
+= Objeto que añadir
+
+Puts one of this item in the box. Set the count in the list afterwards.
+= Pone uno de este objeto en el baúl. Después ajusta la cantidad en la lista.
+
+Sunbreak items can be added once the save has a Master Rank.
+= Los objetos de Sunbreak se pueden añadir cuando la partida tiene rango maestro.
+
+Item pouch ({0})
+= Bolsa de objetos ({0})
+
+Fills every stack in the pouch to the most a hunter can carry of that item.
+= Llena cada montón de la bolsa hasta el máximo que un cazador puede llevar de ese objeto.
+
+Fill the pouch
+= Llenar la bolsa
+
+Every stack is already full.
+= Todos los montones ya están llenos.
+
+Carry limit
+= Límite
+
+The normal pouch and the ammo and coating pouch. Change what is in them in the game.
+= La bolsa normal y la de munición y revestimientos. Lo que llevan dentro se cambia en el juego.
+
+Armour ({0})
+= Armadura ({0})
+
+Raises every armour piece in the equipment box to its highest level. No zenny or armour spheres are spent.
+= Sube cada pieza de armadura de la caja de equipo a su nivel máximo. No se gastan zenny ni esferas de armadura.
+
+Upgrade all armour
+= Mejorar toda la armadura
+
+e.g. helm
+= p. ej. helm
+
+Highest level
+= Nivel máximo
+
+In the game the highest levels open up with your rank.
+= En el juego, los niveles más altos se desbloquean con tu rango.
+
+Add a charm
+= Añadir un amuleto
+
+Puts a rarity 7 charm with one skill in a free slot. Set its skills, levels and slots in the list.
+= Pone un amuleto de rareza 7 con una habilidad en un hueco libre. Ajusta sus habilidades, niveles y ranuras en la lista.
+
+The equipment box has no free slot left.
+= La caja de equipo no tiene huecos libres.
 
 A skill's level goes from 1 to that skill's highest level. Slots read largest first (3-2-1 is one level 3, one level 2 and one level 1 slot) and can be changed only while no decoration is set in the charm.
 = El nivel de una habilidad va de 1 a su nivel máximo. Las ranuras se leen de mayor a menor (3-2-1 es una ranura de nivel 3, una de nivel 2 y una de nivel 1) y solo se pueden cambiar si el amuleto no tiene ninguna joya puesta.

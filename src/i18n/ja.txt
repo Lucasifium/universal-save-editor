@@ -33126,6 +33126,24 @@ Game screen: red and gold orbs. The save is decrypted with the game's key and it
 = ゲーム画面: レッドオーブとゴールドオーブ。セーブはゲームの鍵で復号され、保存時にチェックサムを作り直します。オフラインで編集してください（このゲームにはオンライン機能があります）。公開セーブで確認済み
 
 # Monster Hunter: World
+Item pouch (hunter 1)
+= アイテムポーチ（ハンター1）
+
+Ammo pouch (hunter 1)
+= 弾薬ポーチ（ハンター1）
+
+Item pouch (hunter 2)
+= アイテムポーチ（ハンター2）
+
+Ammo pouch (hunter 2)
+= 弾薬ポーチ（ハンター2）
+
+Item pouch (hunter 3)
+= アイテムポーチ（ハンター3）
+
+Ammo pouch (hunter 3)
+= 弾薬ポーチ（ハンター3）
+
 Ammo box (hunter 1)
 = 弾薬ボックス（ハンター1）
 
@@ -33171,8 +33189,8 @@ Hunter 2
 Hunter 3
 = ハンター3
 
-Game screen: each hunter's zenny and research points and the stacks in the item, ammo, material and decoration boxes, from SAVEDATA1000 (the encryption is undone and redone with the signature). Saves from before Iceborne only: saves written since Iceborne are not supported yet. Checked on a public save
-= ゲーム画面: SAVEDATA1000 から各ハンターのゼニーと調査ポイント、アイテム・弾薬・素材・装飾品ボックスの所持数（暗号化と署名を解除して保存時に戻します）。アイスボーン以前のセーブのみ対応で、アイスボーン以後のセーブにはまだ対応していません。公開セーブで確認済み
+Game screen: each hunter's zenny and research points, the stacks in the item, ammo, material and decoration boxes, and the item and ammo pouches, from SAVEDATA1000. Only saves from before Iceborne open; saves written since Iceborne are not supported yet
+= ゲーム画面: SAVEDATA1000 の各ハンターのゼニーと調査ポイント、アイテム・弾薬・素材・装飾品ボックスの所持数、アイテムポーチと弾薬ポーチ。開けるのはアイスボーン以前のセーブのみで、アイスボーン以後のセーブにはまだ対応していません
 
 HR points
 = HRポイント
@@ -33183,8 +33201,8 @@ Hunter rank
 Zenny
 = ゼニー
 
-SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Iceborne (decrypted, then encrypted and signed again on save); saves written since Iceborne are not supported yet. The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999). Ranks, pouches, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
-= Steam\userdata\<account>\582010\remote の SAVEDATA1000（アイスボーン以前のセーブ。読み込み時に復号し、保存時に再び暗号化と署名を行います）。アイスボーン以後に書かれたセーブにはまだ対応していません。各ハンターのゼニーと調査ポイント、アイテム・弾薬・素材・装飾品ボックスの所持数（1〜9,999）。ランク、ポーチ、装備などはツリーにあります。先にゲームを閉じ、Steam クラウドの同期が終わるのを待ってください。そうしないと元のコピーに戻されることがあります。オンラインでは他のプレイヤーにハンターが見えるので、ゲームで得られる範囲の値にしてください。
+SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Iceborne (decrypted, then encrypted and signed again on save); saves written since Iceborne are not supported yet. The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999) and in the item and ammo pouches (up to the carry limit). Ranks, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
+= Steam\userdata\<account>\582010\remote の SAVEDATA1000（アイスボーン以前のセーブ。読み込み時に復号し、保存時に再び暗号化と署名を行います）。アイスボーン以後に書かれたセーブにはまだ対応していません。各ハンターのゼニーと調査ポイント、アイテム・弾薬・素材・装飾品ボックスの所持数（1〜9,999）と、アイテム・弾薬ポーチの所持数（持てる上限まで）。ランク、装備などはツリーにあります。先にゲームを閉じ、Steam クラウドの同期が終わるのを待ってください。そうしないと元のコピーに戻されることがあります。オンラインでは他のプレイヤーにハンターが見えるので、ゲームで得られる範囲の値にしてください。
 
 # 7 Days to Die
 <id>.ttp from %APPDATA%\\7DaysToDie\\Saves\\<world>\\<save>\\Player (on a server, in its Saves folder). The player level, unspent skill points and the five attributes (1 to 10), read from the progression block; checked on player files of versions 1.0 to 2.x (file versions 55 and 57). Perks, books, inventory and the rest stay in the Tree. Close the game or stop the server first; on servers that use EasyAntiCheat, change only your own worlds.
@@ -33194,8 +33212,11 @@ Game screen: the player level, unspent skill points and the five attributes from
 = ゲーム画面: プレイヤーの .ttp ファイルからプレイヤーレベル、未使用のスキルポイント、5 つの能力値（進行ブロックだけを読み取ってその場で書き換えるため、ファイルの他の部分はそのままです）。バージョン 1.0〜2.x の公開プレイヤーファイルで確認済み
 
 # Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
-data001Slot.bin from Steam\\userdata\\<account>\\2246340\\remote\\win64_save (opened with your Steam account and encrypted again on save). Each hunter's zenny, Guild Points and Hunter Rank points, and the items in each hunter's item box. Hunter Rank follows from the points when the game loads. Close the game and turn Steam Cloud off for the game first.
-= data001Slot.bin（場所：Steam\userdata\<account>\2246340\remote\win64_save）。Steamアカウントで開き、保存時に再び暗号化します。各ハンターのゼニー、ギルドポイント、ハンターランクポイントと、各ハンターのアイテムボックスの中身。ハンターランクはゲームの読み込み時にポイントから決まります。先にゲームを閉じ、このゲームのSteamクラウドをオフにしてください。
+Raises every crafting material in the item box to 9,999, the most the box holds of one item. Only materials already in the box are raised. Consumables, ammo, trade-in goods and collaboration items stay as they are.
+= アイテムボックス内の生産素材をすべて、1種類の上限である9,999個にします。増えるのは既にボックスにある素材だけです。消耗品、弾、換金アイテム、コラボアイテムは変わりません。
+
+data001Slot.bin from Steam\\userdata\\<account>\\2246340\\remote\\win64_save (opened with your Steam account and encrypted again on save). Each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box, item pouch and decorations. Hunter Rank follows from the points when the game loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin（場所：Steam\userdata\<account>\2246340\remote\win64_save）。Steamアカウントで開き、保存時に再び暗号化します。各ハンターのゼニー、ギルドポイント、ハンターランクポイントと、各ハンターのアイテムボックス、アイテムポーチ、装飾品。ハンターランクはゲームの読み込み時にポイントから決まります。先にゲームを閉じ、このゲームのSteamクラウドをオフにしてください。
 
 Item box: hunter 1
 = アイテムボックス：ハンター1
@@ -33215,8 +33236,8 @@ Guild Points
 Hunter Rank points
 = ハンターランクポイント
 
-data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box, the decoration box and the charms in the equipment box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
-= data001Slot.bin to data003Slot.bin（1ファイルにハンター1人。場所：Steam\userdata\<account>\1446780\remote\win64_save）。Steamアカウントで開き、保存時に再び暗号化します。ゼニー、カムラポイント、ハンターランク、マスターランク、傀異研究レベルとそれぞれのポイント、アイテムボックス、装飾品ボックス、装備ボックスの護石。クエストの進行で解放された上限を超えるランクは、読み込み時にゲームが下げ直します。先にゲームを閉じ、このゲームのSteamクラウドをオフにしてください。
+data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box and pouch, armour upgrade levels, decorations and charms. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin to data003Slot.bin（1ファイルにハンター1人。場所：Steam\userdata\<account>\1446780\remote\win64_save）。Steamアカウントで開き、保存時に再び暗号化します。ゼニー、カムラポイント、ハンターランク、マスターランク、傀異研究レベルとそれぞれのポイント、アイテムボックスとアイテムポーチ、防具の強化レベル、装飾品、護石を編集できます。クエストの進行で解放された上限を超えるランクは、読み込み時にゲームが下げ直します。先にゲームを閉じ、このゲームのSteamクラウドをオフにしてください。
 
 Kamura Points
 = カムラポイント
@@ -33257,11 +33278,11 @@ data000.bin (the last save) or data001Slot.bin (the inn save) from Steam\\userda
 Game screen: gold and Rift Crystals. Decrypted with your Steam account (plain and compressed saves) and encrypted again on save. Built from the game's field names; no public save to check it on yet
 = ゲーム画面：ゴールドとリムクリスタル。Steamアカウントで復号し（通常と圧縮のセーブ）、保存時に再び暗号化します。ゲームのフィールド名から作成。確認できる公開セーブはまだなく
 
-Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box with item names, the decoration box (counts by name, add new decorations) and the charms in the equipment box (both skills and their levels, slots). Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save
-= ゲーム画面：ゼニー、カムラポイント、ハンターランク、マスターランク、傀異研究レベルとそれぞれのポイント、アイテム名つきのアイテムボックス、装飾品ボックス（名前ごとの個数、新しい装飾品の追加）、装備ボックスの護石（2つのスキルとレベル、スロット）。Steamアカウントで復号し、保存時に再び暗号化します。暗号化されていない2023年のアップデート以前のセーブも開けます。公開セーブで確認済み
+Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box by name with items you can add and a Max crafting materials button, pouch counts, armour upgrade levels, the decoration box and the charms in the equipment box, which you can also add. Encrypted saves open with your Steam account; saves from before the 2023 update open without it
+= ゲーム画面：ゼニー、カムラポイント、ハンターランク、マスターランク、傀異研究レベルとそれぞれのポイント、名前つきのアイテムボックス（アイテムの追加と製作素材を最大にするボタンつき）、ポーチの所持数、防具の強化レベル、装飾品ボックス、装備ボックスの護石（追加もできます）。暗号化されたセーブはSteamアカウントで開き、2023年のアップデート以前のセーブはそのまま開けます
 
-Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save
-= ゲーム画面：各ハンターのゼニー、ギルドポイント、ハンターランクポイントと、アイテム名つきの各ハンターのアイテムボックス。Steamアカウントで復号し、保存時に再び暗号化します。公開されているひな形セーブで確認済み
+Game screen: each hunter's zenny, Guild Points and Hunter Rank points, the item box by name with items you can add, pouch counts, and the decorations each hunter owns, which you can also add. Encrypted saves open with your Steam account
+= ゲーム画面：各ハンターのゼニー、ギルドポイント、ハンターランクポイント、名前つきのアイテムボックス（アイテムの追加もできます）、ポーチの所持数、各ハンターの装飾品（追加もできます）。暗号化されたセーブはSteamアカウントで開きます
 
 Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save
 = ゲーム画面：ペセタ、スピネル、アタッシュケース内のすべての数を名前で表示（武器、弾薬、ハーブ、財宝、キーアイテム、チャーム）。Steam アカウントで復号し、保存時に再び暗号化します（公開テストファイルで 1 バイトずつ確認済み）。公開セーブで確認済み
@@ -39746,6 +39767,78 @@ Choose Remove to heal a condition completely (an injury, a disease, an addiction
 = 「削除」を選ぶと、状態（怪我、病気、依存、欠損部位）を完全に治せます。重症度を下げると部分的な回復になります。
 
 # src/game_ui/mhrise.rs
+
+Fill the pouch of hunter {0}
+= ハンター{0}のポーチを補充
+
+Item pouch of hunter {0} ({1})
+= ハンター{0}のアイテムポーチ ({1})
+
+Decorations of hunter {0} ({1})
+= ハンター{0}の装飾品 ({1})
+
+Decorations ({0})
+= 装飾品 ({0})
+
+Set how many of each decoration the hunter owns, or add one that isn't there yet.
+= ハンターが持つ装飾品の数を種類ごとに変更できます。まだない装飾品も追加できます。
+
+The item box has no free slot left.
+= アイテムボックスに空きがありません。
+
+Item to add
+= 追加するアイテム
+
+Puts one of this item in the box. Set the count in the list afterwards.
+= このアイテムを1個ボックスに入れます。個数はその後リストで設定してください。
+
+Sunbreak items can be added once the save has a Master Rank.
+= サンブレイクのアイテムは、セーブにマスターランクがあれば追加できます。
+
+Item pouch ({0})
+= アイテムポーチ ({0})
+
+Fills every stack in the pouch to the most a hunter can carry of that item.
+= ポーチ内のすべてのアイテムを、ハンターが持てる上限まで補充します。
+
+Fill the pouch
+= ポーチを補充
+
+Every stack is already full.
+= すべて上限まで入っています。
+
+Carry limit
+= 所持上限
+
+The normal pouch and the ammo and coating pouch. Change what is in them in the game.
+= 通常のポーチと、弾・ビン用のポーチです。中身の入れ替えはゲーム内で行ってください。
+
+Armour ({0})
+= 防具 ({0})
+
+Raises every armour piece in the equipment box to its highest level. No zenny or armour spheres are spent.
+= 装備ボックスの防具をすべて最大レベルにします。ゼニーや鎧玉は消費しません。
+
+Upgrade all armour
+= 防具をすべて強化
+
+e.g. helm
+= 例: helm
+
+Highest level
+= 最大レベル
+
+In the game the highest levels open up with your rank.
+= ゲームでは、高いレベルはランクが上がると解放されます。
+
+Add a charm
+= 護石を追加
+
+Puts a rarity 7 charm with one skill in a free slot. Set its skills, levels and slots in the list.
+= レア度7でスキル1つの護石を空きスロットに入れます。スキル、レベル、スロットはリストで設定してください。
+
+The equipment box has no free slot left.
+= 装備ボックスに空きがありません。
 
 A skill's level goes from 1 to that skill's highest level. Slots read largest first (3-2-1 is one level 3, one level 2 and one level 1 slot) and can be changed only while no decoration is set in the charm.
 = スキルのレベルは1からそのスキルの最大レベルまで。スロットは大きい順に表示します（3-2-1 はLv3、Lv2、Lv1のスロットが1つずつ）。護石に装飾品が付いていない間だけ変更できます。

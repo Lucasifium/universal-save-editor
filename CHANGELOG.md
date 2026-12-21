@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Monster Hunter Rise: add items and charms, fill the pouch, upgrade armour and max crafting materials. Sunbreak items now show by name.
+- Monster Hunter Wilds: add items and decorations, and edit the item pouch.
+- Monster Hunter: World (saves from before Iceborne): edit the item and ammo pouches.
 - Nioh 2: change the level, familiarity and effect values of weapons, armour, soul cores and accessories.
 - S.T.A.L.K.E.R.: set how many medkits, food, grenades and ammo boxes you carry, and repair weapons and suits.
 - Salt and Sanctuary: change your creed, and your standing and devotion with each one.

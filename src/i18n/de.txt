@@ -33049,6 +33049,24 @@ Game screen: red and gold orbs. The save is decrypted with the game's key and it
 = Spielbildschirm: rote und goldene Orbs. Der Spielstand wird mit dem Schlüssel des Spiels entschlüsselt und seine Prüfsumme beim Speichern neu berechnet; offline bearbeiten (das Spiel hat Online-Funktionen). An einem öffentlichen Spielstand geprüft
 
 # Monster Hunter: World
+Item pouch (hunter 1)
+= Itembeutel (Jäger 1)
+
+Ammo pouch (hunter 1)
+= Munitionsbeutel (Jäger 1)
+
+Item pouch (hunter 2)
+= Itembeutel (Jäger 2)
+
+Ammo pouch (hunter 2)
+= Munitionsbeutel (Jäger 2)
+
+Item pouch (hunter 3)
+= Itembeutel (Jäger 3)
+
+Ammo pouch (hunter 3)
+= Munitionsbeutel (Jäger 3)
+
 Ammo box (hunter 1)
 = Munitionskiste (Jäger 1)
 
@@ -33094,8 +33112,8 @@ Hunter 2
 Hunter 3
 = Jäger 3
 
-Game screen: each hunter's zenny and research points and the stacks in the item, ammo, material and decoration boxes, from SAVEDATA1000 (the encryption is undone and redone with the signature). Saves from before Iceborne only: saves written since Iceborne are not supported yet. Checked on a public save
-= Spielbildschirm: Zenny und Forschungspunkte jedes Jägers und die Stapel in den Gegenstands-, Munitions-, Material- und Dekorationskisten aus SAVEDATA1000 (die Verschlüsselung wird samt Signatur aufgehoben und wiederhergestellt). Nur Spielstände von vor Iceborne: Spielstände seit Iceborne werden noch nicht unterstützt. An einem öffentlichen Spielstand geprüft
+Game screen: each hunter's zenny and research points, the stacks in the item, ammo, material and decoration boxes, and the item and ammo pouches, from SAVEDATA1000. Only saves from before Iceborne open; saves written since Iceborne are not supported yet
+= Spielbildschirm: Zenny und Forschungspunkte jedes Jägers, die Stapel in den Gegenstands-, Munitions-, Material- und Dekorationskisten sowie Item- und Munitionsbeutel aus SAVEDATA1000. Nur Spielstände von vor Iceborne öffnen sich; Spielstände seit Iceborne werden noch nicht unterstützt
 
 HR points
 = JR-Punkte
@@ -33106,8 +33124,8 @@ Hunter rank
 Zenny
 = Zenny
 
-SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Iceborne (decrypted, then encrypted and signed again on save); saves written since Iceborne are not supported yet. The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999). Ranks, pouches, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
-= SAVEDATA1000 aus Steam\userdata\<account>\582010\remote, von vor Iceborne (beim Speichern entschlüsselt, dann wieder verschlüsselt und signiert); Spielstände seit Iceborne werden noch nicht unterstützt. Zenny und Forschungspunkte jedes Jägers sowie die Stapel in den Gegenstands-, Munitions-, Material- und Dekorationskisten (1 bis 9.999). Ränge, Beutel, Ausrüstung und der Rest stehen im Baum. Spiel vorher schließen und Steam Cloud fertig synchronisieren lassen, sonst kann es seine eigene Kopie zurückspielen. Andere Spieler sehen deinen Jäger online, also nur Werte verwenden, die das Spiel auch geben könnte.
+SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Iceborne (decrypted, then encrypted and signed again on save); saves written since Iceborne are not supported yet. The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999) and in the item and ammo pouches (up to the carry limit). Ranks, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
+= SAVEDATA1000 aus Steam\userdata\<account>\582010\remote, von vor Iceborne (beim Speichern entschlüsselt, dann wieder verschlüsselt und signiert); Spielstände seit Iceborne werden noch nicht unterstützt. Zenny und Forschungspunkte jedes Jägers sowie die Stapel in den Gegenstands-, Munitions-, Material- und Dekorationskisten (1 bis 9.999) und in Item- und Munitionsbeutel (bis zum Traglimit). Ränge, Ausrüstung und der Rest stehen im Baum. Spiel vorher schließen und Steam Cloud fertig synchronisieren lassen, sonst kann es seine eigene Kopie zurückspielen. Andere Spieler sehen deinen Jäger online, also nur Werte verwenden, die das Spiel auch geben könnte.
 
 # 7 Days to Die
 <id>.ttp from %APPDATA%\\7DaysToDie\\Saves\\<world>\\<save>\\Player (on a server, in its Saves folder). The player level, unspent skill points and the five attributes (1 to 10), read from the progression block; checked on player files of versions 1.0 to 2.x (file versions 55 and 57). Perks, books, inventory and the rest stay in the Tree. Close the game or stop the server first; on servers that use EasyAntiCheat, change only your own worlds.
@@ -33117,8 +33135,11 @@ Game screen: the player level, unspent skill points and the five attributes from
 = Spielbildschirm: Spielerstufe, freie Skillpunkte und die fünf Attribute aus einer Spielerdatei .ttp (nur der Fortschrittsblock wird gelesen und an Ort und Stelle geändert, der Rest der Datei bleibt, wie er war). An öffentlichen Spielerdateien der Spielversionen 1.0 bis 2.x geprüft
 
 # Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
-data001Slot.bin from Steam\\userdata\\<account>\\2246340\\remote\\win64_save (opened with your Steam account and encrypted again on save). Each hunter's zenny, Guild Points and Hunter Rank points, and the items in each hunter's item box. Hunter Rank follows from the points when the game loads. Close the game and turn Steam Cloud off for the game first.
-= data001Slot.bin aus Steam\userdata\<account>\2246340\remote\win64_save (mit deinem Steam-Konto geöffnet und beim Speichern wieder verschlüsselt). Zenny, Gildenpunkte und Jägerrang-Punkte jedes Jägers sowie die Gegenstände in der Itemkiste jedes Jägers. Der Jägerrang ergibt sich beim Laden aus den Punkten. Schließe vorher das Spiel und schalte Steam Cloud für das Spiel aus.
+Raises every crafting material in the item box to 9,999, the most the box holds of one item. Only materials already in the box are raised. Consumables, ammo, trade-in goods and collaboration items stay as they are.
+= Hebt jedes Herstellungsmaterial in der Itemkiste auf 9.999, das Höchste, was die Kiste von einem Item fasst. Nur Materialien, die schon in der Kiste liegen, werden erhöht. Verbrauchsitems, Munition, Tauschwaren und Kollaborations-Items bleiben unverändert.
+
+data001Slot.bin from Steam\\userdata\\<account>\\2246340\\remote\\win64_save (opened with your Steam account and encrypted again on save). Each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box, item pouch and decorations. Hunter Rank follows from the points when the game loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin aus Steam\userdata\<account>\2246340\remote\win64_save (mit deinem Steam-Konto geöffnet und beim Speichern wieder verschlüsselt). Zenny, Gildenpunkte und Jägerrang-Punkte jedes Jägers sowie Itemkiste, Itembeutel und Schmuck jedes Jägers. Der Jägerrang ergibt sich beim Laden aus den Punkten. Schließe vorher das Spiel und schalte Steam Cloud für das Spiel aus.
 
 Item box: hunter 1
 = Itemkiste: Jäger 1
@@ -33138,8 +33159,8 @@ Guild Points
 Hunter Rank points
 = Jägerrang-Punkte
 
-data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box, the decoration box and the charms in the equipment box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
-= data001Slot.bin to data003Slot.bin (je ein Jäger) aus Steam\userdata\<account>\1446780\remote\win64_save (mit deinem Steam-Konto geöffnet und beim Speichern wieder verschlüsselt). Zenny, Kamura-Punkte, Jägerrang, Meisterrang und Anomalieforschungsstufe mit ihren Punkten sowie die Itemkiste, die Schmuckkiste und die Talismane in der Ausrüstungskiste. Ein Rang über dem, was dein Questfortschritt freigeschaltet hat, wird vom Spiel beim Laden wieder gesenkt. Schließe vorher das Spiel und schalte Steam Cloud für das Spiel aus.
+data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box and pouch, armour upgrade levels, decorations and charms. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin to data003Slot.bin (je ein Jäger) aus Steam\userdata\<account>\1446780\remote\win64_save (mit deinem Steam-Konto geöffnet und beim Speichern wieder verschlüsselt). Zenny, Kamura-Punkte, Jägerrang, Meisterrang und Anomalieforschungsstufe mit ihren Punkten sowie Itemkiste und Itembeutel, Rüstungsstufen, Schmuck und Talismane. Ein Rang über dem, was dein Questfortschritt freigeschaltet hat, wird vom Spiel beim Laden wieder gesenkt. Schließe vorher das Spiel und schalte Steam Cloud für das Spiel aus.
 
 Kamura Points
 = Kamura-Punkte
@@ -33180,11 +33201,11 @@ data000.bin (the last save) or data001Slot.bin (the inn save) from Steam\\userda
 Game screen: gold and Rift Crystals. Decrypted with your Steam account (plain and compressed saves) and encrypted again on save. Built from the game's field names; no public save to check it on yet
 = Spielbildschirm: Gold und Riftkristalle. Mit deinem Steam-Konto entschlüsselt (normale und komprimierte Spielstände) und beim Speichern wieder verschlüsselt. Aus den Feldnamen des Spiels gebaut; noch kein öffentlicher Spielstand zum Prüfen
 
-Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box with item names, the decoration box (counts by name, add new decorations) and the charms in the equipment box (both skills and their levels, slots). Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save
-= Spielbildschirm: Zenny, Kamura-Punkte, Jägerrang, Meisterrang und Anomalieforschungsstufe mit ihren Punkten sowie die Itemkiste mit Gegenstandsnamen, die Schmuckkiste (Anzahl nach Name, neuen Schmuck hinzufügen) und die Talismane in der Ausrüstungskiste (beide Fertigkeiten mit Stufen, Slots). Mit deinem Steam-Konto entschlüsselt und beim Speichern wieder verschlüsselt; unverschlüsselte Spielstände von vor dem Update 2023 öffnen sich ebenfalls. An einem öffentlichen Spielstand geprüft
+Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box by name with items you can add and a Max crafting materials button, pouch counts, armour upgrade levels, the decoration box and the charms in the equipment box, which you can also add. Encrypted saves open with your Steam account; saves from before the 2023 update open without it
+= Spielbildschirm: Zenny, Kamura-Punkte, Jägerrang, Meisterrang und Anomalieforschungsstufe mit ihren Punkten, die Itemkiste nach Namen mit hinzufügbaren Gegenständen und einer Schaltfläche zum Maximieren der Herstellungsmaterialien, Mengen im Beutel, Rüstungsstufen, die Schmuckkiste und die Talismane in der Ausrüstungskiste, die du auch hinzufügen kannst. Verschlüsselte Spielstände öffnen sich mit deinem Steam-Konto, Spielstände von vor dem Update 2023 auch ohne
 
-Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save
-= Spielbildschirm: Zenny, Gildenpunkte und Jägerrang-Punkte jedes Jägers sowie die Itemkiste jedes Jägers mit Gegenstandsnamen. Mit deinem Steam-Konto entschlüsselt und beim Speichern wieder verschlüsselt. An einem öffentlichen Vorlagen-Spielstand geprüft
+Game screen: each hunter's zenny, Guild Points and Hunter Rank points, the item box by name with items you can add, pouch counts, and the decorations each hunter owns, which you can also add. Encrypted saves open with your Steam account
+= Spielbildschirm: Zenny, Gildenpunkte und Jägerrang-Punkte jedes Jägers, die Itemkiste nach Namen mit hinzufügbaren Gegenständen, Mengen im Beutel und der Schmuck jedes Jägers, den du auch hinzufügen kannst. Verschlüsselte Spielstände öffnen sich mit deinem Steam-Konto
 
 Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save
 = Spielansicht: Peseten, Spinelle und die Anzahl von allem im Aktenkoffer, mit Namen (Waffen, Munition, Kräuter, Schätze, Schlüsselgegenstände und Anhänger). Mit deinem Steam-Konto entschlüsselt und beim Speichern wieder verschlüsselt (an einer öffentlichen Testdatei Byte für Byte geprüft). An einem öffentlichen Spielstand geprüft
@@ -39663,6 +39684,78 @@ Choose Remove to heal a condition completely (an injury, a disease, an addiction
 = Wähle Entfernen, um einen Zustand vollständig zu heilen (Verletzung, Krankheit, Sucht oder fehlendes Körperteil). Ein niedrigerer Schweregrad ist eine teilweise Erholung.
 
 # src/game_ui/mhrise.rs
+
+Fill the pouch of hunter {0}
+= Beutel von Jäger {0} auffüllen
+
+Item pouch of hunter {0} ({1})
+= Itembeutel von Jäger {0} ({1})
+
+Decorations of hunter {0} ({1})
+= Schmuck von Jäger {0} ({1})
+
+Decorations ({0})
+= Schmuck ({0})
+
+Set how many of each decoration the hunter owns, or add one that isn't there yet.
+= Lege fest, wie viele von jedem Schmuck der Jäger besitzt, oder füge einen hinzu, der noch fehlt.
+
+The item box has no free slot left.
+= Die Itemkiste hat keinen freien Platz mehr.
+
+Item to add
+= Hinzuzufügendes Item
+
+Puts one of this item in the box. Set the count in the list afterwards.
+= Legt eines dieser Items in die Kiste. Stelle die Anzahl danach in der Liste ein.
+
+Sunbreak items can be added once the save has a Master Rank.
+= Sunbreak-Items lassen sich hinzufügen, sobald der Spielstand einen Meisterrang hat.
+
+Item pouch ({0})
+= Itembeutel ({0})
+
+Fills every stack in the pouch to the most a hunter can carry of that item.
+= Füllt jeden Stapel im Beutel bis zur Höchstmenge, die ein Jäger von diesem Item tragen kann.
+
+Fill the pouch
+= Beutel auffüllen
+
+Every stack is already full.
+= Jeder Stapel ist bereits voll.
+
+Carry limit
+= Traglimit
+
+The normal pouch and the ammo and coating pouch. Change what is in them in the game.
+= Der normale Beutel und der Beutel für Munition und Beschichtungen. Was darin liegt, änderst du im Spiel.
+
+Armour ({0})
+= Rüstung ({0})
+
+Raises every armour piece in the equipment box to its highest level. No zenny or armour spheres are spent.
+= Hebt jedes Rüstungsteil in der Ausrüstungskiste auf seine höchste Stufe. Zenny und Rüstkugeln werden nicht verbraucht.
+
+Upgrade all armour
+= Alle Rüstungen verbessern
+
+e.g. helm
+= z. B. helm
+
+Highest level
+= Höchste Stufe
+
+In the game the highest levels open up with your rank.
+= Im Spiel werden die höchsten Stufen mit deinem Rang freigeschaltet.
+
+Add a charm
+= Talisman hinzufügen
+
+Puts a rarity 7 charm with one skill in a free slot. Set its skills, levels and slots in the list.
+= Legt einen Talisman der Seltenheit 7 mit einer Fertigkeit auf einen freien Platz. Fertigkeiten, Stufen und Schmuckplätze stellst du in der Liste ein.
+
+The equipment box has no free slot left.
+= Die Ausrüstungskiste hat keinen freien Platz mehr.
 
 A skill's level goes from 1 to that skill's highest level. Slots read largest first (3-2-1 is one level 3, one level 2 and one level 1 slot) and can be changed only while no decoration is set in the charm.
 = Die Stufe einer Fertigkeit reicht von 1 bis zu ihrer höchsten Stufe. Slots stehen vom größten zum kleinsten (3-2-1 heißt ein Slot der Stufe 3, einer der Stufe 2 und einer der Stufe 1) und lassen sich nur ändern, solange kein Schmuck im Talisman steckt.

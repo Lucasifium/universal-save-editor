@@ -33048,6 +33048,24 @@ Game screen: red and gold orbs. The save is decrypted with the game's key and it
 = Экран игры: красные и золотые сферы. Сохранение расшифровывается ключом игры, а контрольная сумма пересчитывается при записи; редактируйте офлайн (в игре есть онлайн-функции). Проверено на публичном сохранении
 
 # Monster Hunter: World
+Item pouch (hunter 1)
+= Сумка для предметов (охотник 1)
+
+Ammo pouch (hunter 1)
+= Сумка для боеприпасов (охотник 1)
+
+Item pouch (hunter 2)
+= Сумка для предметов (охотник 2)
+
+Ammo pouch (hunter 2)
+= Сумка для боеприпасов (охотник 2)
+
+Item pouch (hunter 3)
+= Сумка для предметов (охотник 3)
+
+Ammo pouch (hunter 3)
+= Сумка для боеприпасов (охотник 3)
+
 Ammo box (hunter 1)
 = Ящик боеприпасов (охотник 1)
 
@@ -33093,8 +33111,8 @@ Hunter 2
 Hunter 3
 = Охотник 3
 
-Game screen: each hunter's zenny and research points and the stacks in the item, ammo, material and decoration boxes, from SAVEDATA1000 (the encryption is undone and redone with the signature). Saves from before Iceborne only: saves written since Iceborne are not supported yet. Checked on a public save
-= Экран игры: зенни и очки исследований каждого охотника и стопки в ящиках предметов, боеприпасов, материалов и украшений из SAVEDATA1000 (шифрование снимается и накладывается снова вместе с подписью). Только сохранения до Iceborne: записанные после Iceborne пока не поддерживаются. Проверено на общедоступном сохранении
+Game screen: each hunter's zenny and research points, the stacks in the item, ammo, material and decoration boxes, and the item and ammo pouches, from SAVEDATA1000. Only saves from before Iceborne open; saves written since Iceborne are not supported yet
+= Экран игры: зенни и очки исследований каждого охотника, стопки в ящиках предметов, боеприпасов, материалов и украшений, а также сумки для предметов и боеприпасов из SAVEDATA1000. Открываются только сохранения до Iceborne; записанные после Iceborne пока не поддерживаются
 
 HR points
 = Очки РО
@@ -33105,8 +33123,8 @@ Hunter rank
 Zenny
 = Зенни
 
-SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Iceborne (decrypted, then encrypted and signed again on save); saves written since Iceborne are not supported yet. The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999). Ranks, pouches, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
-= SAVEDATA1000 из Steam\userdata\<account>\582010\remote, до Iceborne (расшифровывается, а при сохранении снова шифруется и подписывается); сохранения, записанные после Iceborne, пока не поддерживаются. Зенни и очки исследований каждого охотника и стопки в ящиках предметов, боеприпасов, материалов и украшений (от 1 до 9999). Ранги, подсумки, снаряжение и остальное — в Дереве. Сначала закройте игру и дождитесь окончания синхронизации Steam Cloud, иначе он может вернуть свою копию. Другие игроки видят вашего охотника в сети, поэтому ставьте значения, которые могла бы дать игра.
+SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Iceborne (decrypted, then encrypted and signed again on save); saves written since Iceborne are not supported yet. The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999) and in the item and ammo pouches (up to the carry limit). Ranks, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
+= SAVEDATA1000 из Steam\userdata\<account>\582010\remote, до Iceborne (расшифровывается, а при сохранении снова шифруется и подписывается); сохранения, записанные после Iceborne, пока не поддерживаются. Зенни и очки исследований каждого охотника и стопки в ящиках предметов, боеприпасов, материалов и украшений (от 1 до 9999), а также в сумках для предметов и боеприпасов (до предела переноски). Ранги, снаряжение и остальное — в Дереве. Сначала закройте игру и дождитесь окончания синхронизации Steam Cloud, иначе он может вернуть свою копию. Другие игроки видят вашего охотника в сети, поэтому ставьте значения, которые могла бы дать игра.
 
 # 7 Days to Die
 <id>.ttp from %APPDATA%\\7DaysToDie\\Saves\\<world>\\<save>\\Player (on a server, in its Saves folder). The player level, unspent skill points and the five attributes (1 to 10), read from the progression block; checked on player files of versions 1.0 to 2.x (file versions 55 and 57). Perks, books, inventory and the rest stay in the Tree. Close the game or stop the server first; on servers that use EasyAntiCheat, change only your own worlds.
@@ -33116,8 +33134,11 @@ Game screen: the player level, unspent skill points and the five attributes from
 = Экран игры: уровень игрока, неизрасходованные очки навыков и пять атрибутов из файла игрока .ttp (читается и правится на месте только блок прогресса, остальная часть файла не меняется). Проверено на общедоступных файлах игрока версий 1.0–2.x
 
 # Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
-data001Slot.bin from Steam\\userdata\\<account>\\2246340\\remote\\win64_save (opened with your Steam account and encrypted again on save). Each hunter's zenny, Guild Points and Hunter Rank points, and the items in each hunter's item box. Hunter Rank follows from the points when the game loads. Close the game and turn Steam Cloud off for the game first.
-= data001Slot.bin из Steam\userdata\<account>\2246340\remote\win64_save (открывается вашей учётной записью Steam и снова шифруется при сохранении). Зенни, очки гильдии и очки ранга охотника каждого охотника, а также предметы в ящике предметов каждого охотника. Ранг охотника вычисляется из очков при загрузке игры. Сначала закройте игру и отключите для неё Steam Cloud.
+Raises every crafting material in the item box to 9,999, the most the box holds of one item. Only materials already in the box are raised. Consumables, ammo, trade-in goods and collaboration items stay as they are.
+= Поднимает количество каждого материала для изготовления в ящике до 9999, предела для одного предмета. Увеличиваются только материалы, которые уже есть в ящике. Расходники, боеприпасы, товары на продажу и предметы коллабораций не меняются.
+
+data001Slot.bin from Steam\\userdata\\<account>\\2246340\\remote\\win64_save (opened with your Steam account and encrypted again on save). Each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box, item pouch and decorations. Hunter Rank follows from the points when the game loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin из Steam\userdata\<account>\2246340\remote\win64_save (открывается вашей учётной записью Steam и снова шифруется при сохранении). Зенни, очки гильдии и очки ранга охотника каждого охотника, а также ящик предметов, сумка для предметов и украшения каждого охотника. Ранг охотника вычисляется из очков при загрузке игры. Сначала закройте игру и отключите для неё Steam Cloud.
 
 Item box: hunter 1
 = Ящик предметов: охотник 1
@@ -33137,8 +33158,8 @@ Guild Points
 Hunter Rank points
 = Очки ранга охотника
 
-data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box, the decoration box and the charms in the equipment box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
-= data001Slot.bin to data003Slot.bin (по одному охотнику) из Steam\userdata\<account>\1446780\remote\win64_save (открываются вашей учётной записью Steam и снова шифруются при сохранении). Зенни, очки Камуры, ранг охотника, мастер-ранг и уровень исследования аномалий с их очками, а также ящик предметов, ящик украшений и талисманы в ящике снаряжения. Ранг выше открытого прогрессом заданий игра при загрузке снова понижает. Сначала закройте игру и отключите для неё Steam Cloud.
+data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box and pouch, armour upgrade levels, decorations and charms. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin to data003Slot.bin (по одному охотнику) из Steam\userdata\<account>\1446780\remote\win64_save (открываются вашей учётной записью Steam и снова шифруются при сохранении). Зенни, очки Камуры, ранг охотника, мастер-ранг и уровень исследования аномалий с их очками, а также ящик и сумка для предметов, уровни брони, украшения и талисманы. Ранг выше открытого прогрессом заданий игра при загрузке снова понижает. Сначала закройте игру и отключите для неё Steam Cloud.
 
 Kamura Points
 = Очки Камуры
@@ -33179,11 +33200,11 @@ data000.bin (the last save) or data001Slot.bin (the inn save) from Steam\\userda
 Game screen: gold and Rift Crystals. Decrypted with your Steam account (plain and compressed saves) and encrypted again on save. Built from the game's field names; no public save to check it on yet
 = Экран игры: золото и кристаллы разлома. Расшифровывается вашей учётной записью Steam (обычные и сжатые сохранения) и снова шифруется при сохранении. Построен по именам полей игры; публичного сохранения для проверки пока нет
 
-Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box with item names, the decoration box (counts by name, add new decorations) and the charms in the equipment box (both skills and their levels, slots). Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save
-= Экран игры: зенни, очки Камуры, ранг охотника, мастер-ранг и уровень исследования аномалий с их очками, а также ящик предметов с названиями, ящик украшений (количество по названию, добавление новых украшений) и талисманы в ящике снаряжения (оба навыка с уровнями, ячейки). Расшифровывается вашей учётной записью Steam и снова шифруется при сохранении; открываются и незашифрованные сохранения до обновления 2023 года. Проверен на публичном сохранении
+Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box by name with items you can add and a Max crafting materials button, pouch counts, armour upgrade levels, the decoration box and the charms in the equipment box, which you can also add. Encrypted saves open with your Steam account; saves from before the 2023 update open without it
+= Экран игры: зенни, очки Камуры, ранг охотника, ранг мастера и уровень исследования аномалий с их очками, ящик предметов по названиям с возможностью добавлять предметы и кнопкой максимума материалов для крафта, количество в сумке, уровни улучшения брони, ящик украшений и талисманы в ящике снаряжения, которые тоже можно добавлять. Зашифрованные сохранения открываются с вашей учётной записью Steam, а сделанные до обновления 2023 года — без неё
 
-Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save
-= Экран игры: зенни, очки гильдии и очки ранга охотника каждого охотника, а также ящик предметов каждого охотника с названиями. Расшифровывается вашей учётной записью Steam и снова шифруется при сохранении. Проверен на публичном сохранении-шаблоне
+Game screen: each hunter's zenny, Guild Points and Hunter Rank points, the item box by name with items you can add, pouch counts, and the decorations each hunter owns, which you can also add. Encrypted saves open with your Steam account
+= Экран игры: зенни, очки гильдии и очки ранга охотника каждого охотника, ящик предметов по названиям с возможностью добавлять предметы, количество в сумке и украшения каждого охотника, которые тоже можно добавлять. Зашифрованные сохранения открываются с вашей учётной записью Steam
 
 Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save
 = Экран игры: песеты, шпинели и количество всего в кейсе, по названиям (оружие, патроны, травы, сокровища, ключевые предметы и брелоки). Расшифровывается с вашей учётной записью Steam и снова шифруется при сохранении (проверено побайтово на общедоступном тестовом файле). Проверено на общедоступном сохранении
@@ -39662,6 +39683,78 @@ Choose Remove to heal a condition completely (an injury, a disease, an addiction
 = Выберите «Удалить», чтобы полностью вылечить состояние (травму, болезнь, зависимость или отсутствующую часть тела). Меньшая тяжесть означает частичное выздоровление.
 
 # src/game_ui/mhrise.rs
+
+Fill the pouch of hunter {0}
+= Заполнить сумку охотника {0}
+
+Item pouch of hunter {0} ({1})
+= Сумка для предметов охотника {0} ({1})
+
+Decorations of hunter {0} ({1})
+= Украшения охотника {0} ({1})
+
+Decorations ({0})
+= Украшения ({0})
+
+Set how many of each decoration the hunter owns, or add one that isn't there yet.
+= Укажите, сколько каждого украшения есть у охотника, или добавьте то, которого ещё нет.
+
+The item box has no free slot left.
+= В ящике для предметов нет свободных мест.
+
+Item to add
+= Предмет для добавления
+
+Puts one of this item in the box. Set the count in the list afterwards.
+= Кладёт в ящик один такой предмет. Количество затем задайте в списке.
+
+Sunbreak items can be added once the save has a Master Rank.
+= Предметы Sunbreak можно добавлять, когда в сохранении есть мастер-ранг.
+
+Item pouch ({0})
+= Сумка для предметов ({0})
+
+Fills every stack in the pouch to the most a hunter can carry of that item.
+= Заполняет каждую стопку в сумке до предела, который охотник может нести.
+
+Fill the pouch
+= Заполнить сумку
+
+Every stack is already full.
+= Все стопки уже полны.
+
+Carry limit
+= Предел
+
+The normal pouch and the ammo and coating pouch. Change what is in them in the game.
+= Обычная сумка и сумка для боеприпасов и покрытий. Их содержимое меняется в игре.
+
+Armour ({0})
+= Броня ({0})
+
+Raises every armour piece in the equipment box to its highest level. No zenny or armour spheres are spent.
+= Поднимает каждую деталь брони в ящике снаряжения до высшего уровня. Зенни и сферы брони не тратятся.
+
+Upgrade all armour
+= Улучшить всю броню
+
+e.g. helm
+= напр. helm
+
+Highest level
+= Высший уровень
+
+In the game the highest levels open up with your rank.
+= В игре высшие уровни открываются с ростом ранга.
+
+Add a charm
+= Добавить талисман
+
+Puts a rarity 7 charm with one skill in a free slot. Set its skills, levels and slots in the list.
+= Кладёт на свободное место талисман редкости 7 с одним навыком. Навыки, уровни и слоты задайте в списке.
+
+The equipment box has no free slot left.
+= В ящике снаряжения нет свободных мест.
 
 A skill's level goes from 1 to that skill's highest level. Slots read largest first (3-2-1 is one level 3, one level 2 and one level 1 slot) and can be changed only while no decoration is set in the charm.
 = Уровень навыка — от 1 до его наивысшего уровня. Ячейки читаются от большей к меньшей (3-2-1 — по одной ячейке уровней 3, 2 и 1); их можно менять, только пока в талисман не вставлено ни одно украшение.

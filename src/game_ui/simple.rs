@@ -847,6 +847,12 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                             apply_max(cx, l);
                         }
                     }
+                    if s.name == "Monster Hunter Rise" {
+                        super::mhrise::add_item(ui, cx, l);
+                    }
+                    if s.name == "Monster Hunter Wilds" {
+                        super::mhwilds::add_item(ui, cx, l);
+                    }
                     let q = filter(ui, &format!("{i}/{li}"), list.len());
                     let mut shown: Vec<(String, &String)> = list.iter().map(|(id, p)| (name_of(l, id), p)).filter(|(name, _)| q.is_empty() || name.to_lowercase().contains(&q)).collect();
                     // A to Z, as the other lists of names are; entries without a name of their
@@ -886,7 +892,10 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
         super::gungeon::show(ui, cx);
     }
     if s.name == "Monster Hunter Rise" {
-        super::mhrise::show(ui, cx);
+        super::mhrise::show(ui, cx, &s.lists[0]);
+    }
+    if s.name == "Monster Hunter Wilds" {
+        super::mhwilds::show(ui, cx, s.lists);
     }
     if s.name == "Final Fantasy Pixel Remaster (I-VI)" {
         super::ffpr::show(ui, cx);
