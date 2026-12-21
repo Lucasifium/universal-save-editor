@@ -1174,14 +1174,36 @@ pub(super) const SALT: Spec = Spec {
     accent: (196, 180, 150),
     kind: Some(crate::fmt::saltsanc::KIND),
     markers: &["/Character/Salt", "/Character/Gold"],
-    subtitle: "datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Items and the skill tree are not edited yet.",
+    subtitle: "datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Devotion runs from 0 to 7, and -1 means you left that creed.",
     tiles: &[("Salt", "/Character/Salt"), ("Gold", "/Character/Gold"), ("Level", "/Character/Level")],
     sections: &[Section {
         title: "Character",
         rows: &[
             ("Level", "/Character/Level"), ("Salt", "/Character/Salt"), ("Gold", "/Character/Gold"), ("Kills", "/Character/Kills"),
             ("Deaths", "/Character/Deaths"), ("Sanctuary rests", "/Character/Sanctuary rests"), ("Corruption", "/Character/Corruption"),
-            ("Playthrough (0 = first)", "/Character/Playthrough"),
+            ("Playthrough (0 = first)", "/Character/Playthrough"), ("Creed", "/Character/Creed"),
+        ],
+    }, Section {
+        title: "Creed standing",
+        rows: &[
+            ("The Iron Ones", "/Creed standing/The Iron Ones"),
+            ("Devara's Light", "/Creed standing/Devara's Light"),
+            ("The Three", "/Creed standing/The Three"),
+            ("The Stone Roots", "/Creed standing/The Stone Roots"),
+            ("Order of the Betrayer", "/Creed standing/Order of the Betrayer"),
+            ("The House of Splendor", "/Creed standing/The House of Splendor"),
+            ("Keepers of Fire and Sky", "/Creed standing/Keepers of Fire and Sky"),
+        ],
+    }, Section {
+        title: "Creed devotion",
+        rows: &[
+            ("The Iron Ones", "/Creed devotion/The Iron Ones"),
+            ("Devara's Light", "/Creed devotion/Devara's Light"),
+            ("The Three", "/Creed devotion/The Three"),
+            ("The Stone Roots", "/Creed devotion/The Stone Roots"),
+            ("Order of the Betrayer", "/Creed devotion/Order of the Betrayer"),
+            ("The House of Splendor", "/Creed devotion/The House of Splendor"),
+            ("Keepers of Fire and Sky", "/Creed devotion/Keepers of Fire and Sky"),
         ],
     }],
     lists: &[],

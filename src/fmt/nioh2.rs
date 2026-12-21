@@ -5,9 +5,8 @@
 //! taken from the data after the header.
 
 use super::fields::{Builder, Checksum, Kind};
-use super::nioh2_effects::EFFECTS;
+use super::nioh2_effects::{Cap, EFFECTS};
 use super::nioh2_items::{ITEMS, KINDS};
-use serde_json::{json, Value};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Nioh 2 save";
@@ -27,14 +26,18 @@ const ATTRS: [(&str, usize); 8] = [
     ("Magic", 0x1C4924),
     ("Courage", 0x1C4928),
 ];
-const PROFS: [(&str, usize); 9] = [
+const PROFS: [(&str, usize); 13] = [
     ("Sword", 0x1C4A8C),
     ("Dual swords", 0x1C4A98),
+    ("Spear", 0x1C4AA4),
     ("Axe", 0x1C4AB0),
     ("Kusarigama", 0x1C4ABC),
     ("Odachi", 0x1C4AC8),
     ("Tonfa", 0x1C4AD4),
     ("Hatchet", 0x1C4AE0),
+    ("Switchglaive", 0x1C4AEC),
+    ("Splitstaff", 0x1C4AF8),
+    ("Fists", 0x1C4B04),
     ("Ninjutsu", 0x1C4B58),
     ("Onmyo magic", 0x1C4B64),
 ];
@@ -88,10 +91,31 @@ fn effect(id: u32) -> String {
 const EFFECTS_AT: usize = 0x30;
 const EFFECT_SLOTS: usize = 7;
 const EFFECT_SIZE: usize = 12;
+/// The highest level gear reaches.
+const GEAR_LEVEL: i64 = 150;
 
-/// Every filled gear slot by group and name, with its level (u16 at +6), familiarity (u32 at
-/// +0xC, a hundred times what the game shows) and effects, all shown only: the most familiarity a
-/// piece can have depends on its rarity, and an effect value's range depends on the effect.
+/// The most familiarity a piece can have, by its rarity (common, uncommon, rare, exotic, divine,
+/// ethereal); soul cores have no rarity and no familiarity.
+fn familiarity_cap(rarity: u8) -> Option<i64> {
+    [300, 300, 600, 900, 999, 999].get(usize::from(rarity)).copied()
+}
+
+/// The highest value an effect may be set to, or None when its value can't be judged: it is
+/// already past the listed limit, or a share is so far below it that the unit is in doubt.
+fn effect_cap(id: u32, now: u32) -> Option<i64> {
+    let i = EFFECTS.binary_search_by_key(&u16::try_from(id).ok()?, |e| e.0).ok()?;
+    let cap = match EFFECTS[i].2 {
+        Cap::None => return None,
+        Cap::Whole(n) => n,
+        Cap::Part(n) if now <= n / 100 => n / 100,
+        Cap::Part(n) if now.saturating_mul(3) >= n => n,
+        Cap::Part(_) => return None,
+    };
+    (now <= cap && cap > 0).then_some(i64::from(cap))
+}
+
+/// Every filled gear slot by group and name, with its level (u16 at +6, again at +8),
+/// familiarity (u32 at +0xC, a hundred times what the game shows) and effects.
 fn gear(b: &mut Builder, d: &[u8]) {
     let mut seen = Seen::new();
     for s in 0..GEAR_SLOTS {
@@ -114,21 +138,39 @@ fn gear(b: &mut Builder, d: &[u8]) {
         let k = seen.entry((grp, name.clone())).or_default();
         *k += 1;
         let label = if *k > 1 { format!("{name} ({k})") } else { name };
-        let u32_at = |at: usize| u32::from_le_bytes([rec[at], rec[at + 1], rec[at + 2], rec[at + 3]]);
-        let effects: Vec<Value> = (0..EFFECT_SLOTS)
-            .map(|e| EFFECTS_AT + e * EFFECT_SIZE)
-            .filter(|&at| u32_at(at) != u32::MAX)
-            .map(|at| match u32_at(at + 4) {
-                0 => Value::from(effect(u32_at(at))),
-                v => Value::from(format!("{} ({v})", effect(u32_at(at)))),
-            })
-            .collect();
-        let row = json!({
-            "Level": u16::from_le_bytes([rec[6], rec[7]]),
-            "Familiarity": u32_at(0xC) / 100,
-            "Effects": effects,
-        });
-        b.info(&["Gear", grp, &label], row);
+        let u32_at = |at: usize| u32at(rec, at);
+        let (level, base) = (u16::from_le_bytes([rec[6], rec[7]]), u16::from_le_bytes([rec[8], rec[9]]));
+        let path = ["Gear", grp, &label, "Level"];
+        if (1..=GEAR_LEVEL).contains(&i64::from(level)) {
+            b.ranged(&path, o + 6, Kind::U16, 1, GEAR_LEVEL);
+            if base == level {
+                b.mirror(&path, o + 8);
+            }
+        } else {
+            b.info(&path, level);
+        }
+        if let Some(cap) = familiarity_cap(rec[0x14]) {
+            let path = ["Gear", grp, &label, "Familiarity"];
+            if i64::from(u32_at(0xC)) <= cap * 100 {
+                b.ranged(&path, o + 0xC, Kind::CentsI32, 0, cap);
+            } else {
+                b.info(&path, u32_at(0xC) / 100);
+            }
+        }
+        let mut names = Seen::new();
+        for at in (0..EFFECT_SLOTS).map(|e| EFFECTS_AT + e * EFFECT_SIZE).filter(|&at| u32_at(at) != u32::MAX) {
+            let name = effect(u32_at(at));
+            let k = names.entry(("", name.clone())).or_default();
+            *k += 1;
+            let name = if *k > 1 { format!("{name} ({k})") } else { name };
+            let path = ["Gear", grp, &label, "Effects", &name];
+            match effect_cap(u32_at(at), u32_at(at + 4)) {
+                Some(cap) => {
+                    b.ranged(&path, o + at + 4, Kind::U32, 0, cap);
+                }
+                None => b.info(&path, u32_at(at + 4)),
+            }
+        }
     }
 }
 
@@ -235,7 +277,9 @@ mod tests {
         let sword = ITEMS.iter().find(|e| e.1 == "Wooden Sword").unwrap().0;
         d[g..g + 2].copy_from_slice(&sword.to_le_bytes());
         d[g + 4] = 1;
-        d[g + 6..g + 8].copy_from_slice(&150u16.to_le_bytes());
+        d[g + 6..g + 8].copy_from_slice(&120u16.to_le_bytes());
+        d[g + 8..g + 10].copy_from_slice(&120u16.to_le_bytes());
+        d[g + 0x14] = 4;
         d[g + 0xC..g + 0x10].copy_from_slice(&99_900u32.to_le_bytes());
         let crit = EFFECTS.iter().find(|e| e.1 == "Melee Damage (Critical)").unwrap().0;
         for e in 0..EFFECT_SLOTS {
@@ -252,15 +296,37 @@ mod tests {
         assert_eq!(doc.view.pointer(p).unwrap(), 12);
         assert!(!doc.editable.contains_key("/Items/Key items/Righteous Jasper"));
         let sword = doc.view.pointer("/Gear/Weapons/Wooden Sword").unwrap();
-        assert_eq!(sword["Level"], 150);
-        assert_eq!(sword["Familiarity"], 999);
-        assert_eq!(sword["Effects"], json!(["Melee Damage (Critical) (86)", "Effect E401"]));
-        assert!(!doc.editable.keys().any(|k| k.starts_with("/Gear")), "gear is shown only");
+        assert_eq!(sword["Level"], 120);
+        assert_eq!(sword["Familiarity"], 999.0);
+        assert_eq!(sword["Effects"], serde_json::json!({"Melee Damage (Critical)": 86, "Effect E401": 0}));
+        assert!(!doc.editable.contains_key("/Gear/Weapons/Wooden Sword/Effects/Effect E401"));
+        let w = "/Gear/Weapons/Wooden Sword";
+        assert!(doc.set(&format!("{w}/Familiarity"), 1000.into()).is_err());
+        assert!(doc.set(&format!("{w}/Level"), 151.into()).is_err());
+        assert!(doc.set(&format!("{w}/Effects/Melee Damage (Critical)"), 5000.into()).is_err());
+        let mut geared = parse(&d).unwrap();
+        geared.set(&format!("{w}/Level"), 150.into()).unwrap();
+        geared.set(&format!("{w}/Familiarity"), 500.into()).unwrap();
+        geared.set(&format!("{w}/Effects/Melee Damage (Critical)"), 87.into()).unwrap();
+        let out = geared.to_bytes().unwrap();
+        assert_eq!(out[g + 6..g + 10], [150, 0, 150, 0]);
+        assert_eq!(u32at(&out, g + 0xC), 50_000);
+        assert_eq!(u32at(&out, g + EFFECTS_AT + 4), 87);
         assert!(doc.set(p, serde_json::Value::from(0)).is_err());
         doc.set(p, serde_json::Value::from(MAX_COUNT)).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(u16::from_le_bytes([out[ITEMS_AT + 4], out[ITEMS_AT + 5]]), 9_999);
         assert_eq!(out.iter().zip(&d).filter(|(a, b)| a != b).count(), 2);
+    }
+
+    #[test]
+    fn effect_limits_follow_the_unit() {
+        let share = |c: u32| EFFECTS.iter().find(|e| e.2 == Cap::Part(c)).unwrap().0.into();
+        assert_eq!(effect_cap(share(300), 245), Some(300));
+        assert_eq!(effect_cap(share(300), 3), Some(3));
+        assert_eq!(effect_cap(share(300), 20), None, "too far from either unit");
+        assert_eq!(effect_cap(share(300), 126_247), None);
+        assert_eq!(effect_cap(0x1_0000, 5), None);
     }
 
     #[test]
@@ -282,11 +348,13 @@ mod tests {
         let gear = doc.view.pointer("/Gear").unwrap().as_object().unwrap();
         for (g, v) in gear {
             let v = v.as_object().unwrap();
-            let unnamed = v.values().flat_map(|p| p["Effects"].as_array().unwrap()).filter(|e| e.as_str().unwrap().starts_with("Effect ")).count();
+            let unnamed = v.values().filter_map(|p| p["Effects"].as_object()).flat_map(|e| e.keys()).filter(|e| e.starts_with("Effect ")).count();
             println!("{g}: {} ({unnamed} effects without a name)", v.len());
         }
         let k = doc.editable.keys().find(|k| k.starts_with("/Items/Consumables/")).unwrap().clone();
         doc.set(&k, serde_json::Value::from(42)).unwrap();
+        let gear: Vec<&String> = doc.editable.keys().filter(|k| k.starts_with("/Gear/")).collect();
+        println!("{} gear values can be changed", gear.len());
         let back = parse(&doc.to_bytes().unwrap()).unwrap();
         assert_eq!(back.view.pointer(&k).unwrap(), 42);
         assert_eq!(back.view, doc.view);
