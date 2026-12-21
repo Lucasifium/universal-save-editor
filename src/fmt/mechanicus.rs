@@ -186,7 +186,7 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
     root.insert("Techpriests".into(), Value::Array(priests));
     let backend = MechBackend { raw: text.as_bytes().to_vec(), leaves };
     let mut doc = TreeDoc::new(Value::Object(root), editable, KIND, Box::new(backend));
-    doc.note = Some("Only the Ark's resources and the Techpriests' levels are shown; the rest of Meta.sav is kept exactly as it was. SaveState.sav (the game's checksum of this file) is updated when you save.".into());
+    doc.note = Some(crate::i18n::tx("Only the Ark's resources and the Techpriests' levels are shown; the rest of Meta.sav is kept exactly as it was. SaveState.sav (the game's checksum of this file) is updated when you save.").into());
     Ok(doc)
 }
 

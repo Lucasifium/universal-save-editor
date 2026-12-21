@@ -221,9 +221,10 @@ impl Template {
                 b.mirror(&p, f.at);
             }
         }
-        let mut note = format!("Opened with your template {file}: the values it names, changed in place.");
+        let mut note = crate::i18n::trf("Opened with your template {0}: the values it names, changed in place.", &[&file]);
         if let Some(s) = self.sum {
-            note.push_str(&format!(" Its checksum ({}) is written again on save.", s.describe()));
+            note.push(' ');
+            note.push_str(&crate::i18n::trf("Its checksum ({0}) is written again on save.", &[&s.describe()]));
         }
         b.finish(&format!("{} save (your template)", self.game), Checksum::None).with_note(note)
     }

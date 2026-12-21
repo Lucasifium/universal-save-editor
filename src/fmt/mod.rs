@@ -2,6 +2,8 @@
 
 pub mod adventure_creator;
 pub mod bedrock_db;
+pub mod balatro_cards;
+pub mod spire_ids;
 pub mod bethesda;
 pub mod borderlands;
 pub mod bl_serial;
@@ -356,6 +358,7 @@ pub mod minishcap;
 pub mod mldt;
 pub mod nintendo;
 pub mod xc3;
+pub mod xc3_tables;
 pub mod mk64;
 pub mod fzerox;
 pub mod mpk;
@@ -387,6 +390,7 @@ pub mod oracle;
 pub mod zelda_lttp;
 pub mod alphaprotocol;
 pub mod isaac;
+pub mod isaac_names;
 pub mod wukong;
 pub mod zero_company;
 pub mod uprops;
