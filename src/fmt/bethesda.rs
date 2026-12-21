@@ -943,7 +943,8 @@ fn perk_rows<'a>(base: &str, forms: PerkForms<'a>, held: &PerkRanks<'a>, map: &m
         let ranks = held.get(name).map_or(&[][..], Vec::as_slice);
         let have = ranks.len();
         let whole = forms.iter().map(|f| f.0).eq(1..=forms.len() as u8);
-        if whole && forms.len() > have && ranks.iter().copied().eq(1..=have as u8) {
+        // A perk already at its top rank keeps a box too, so it reads "/ 5" like the others.
+        if whole && (forms.len() > have || (have > 1 && forms.len() == have)) && ranks.iter().copied().eq(1..=have as u8) {
             let refs = forms.iter().map(|&(_, id)| [0x40 | (id >> 16) as u8, (id >> 8) as u8, id as u8]).collect();
             fields.push((format!("{base}/{}", crate::tree::esc(name)), Field::PerkChart { ranks: refs, have: have as u8 }));
         }

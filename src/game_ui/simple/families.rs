@@ -50,7 +50,7 @@ pub fn family_accent(game: Game) -> Option<Color32> {
         Game::EldenRing | Game::DarkSouls3 | Game::DarkSouls2 | Game::DarkSouls1 | Game::Sekiro => return Some(rgb((201, 168, 92))),
         Game::Ffx | Game::Ffx2 | Game::Ff7 | Game::Ff7Remake | Game::Ff9 | Game::Ffxv | Game::Ff16 | Game::FfResonance => Some("Final Fantasy"),
         Game::Yakuza0 | Game::YakuzaDe | Game::Kiwami => Some("Yakuza"),
-        Game::P4g | Game::P5r => return Some(rgb((230, 190, 30))),
+        Game::P4g | Game::P5r | Game::P5s => return Some(rgb((230, 190, 30))),
         Game::DyingLight | Game::DyingLight2 => return Some(rgb((190, 100, 40))),
         Game::Gow2018 | Game::GowRagnarok => return Some(rgb((170, 40, 30))),
         Game::Xcom | Game::Xcom2 => return Some(rgb((60, 120, 200))),
