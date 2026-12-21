@@ -551,7 +551,7 @@ mod tests {
         }
         let back = cotl::parse(&t.to_bytes().unwrap()).unwrap();
         assert_eq!(back.view, t.view);
-        back.view
+        (*back.view).clone()
     }
 
     #[test]
@@ -645,7 +645,7 @@ mod tests {
             let name = f.remove("_name").unwrap();
             f.insert("Name".into(), name);
         }
-        for (root, tree) in [(&t.view, Some(&t)), (&old, None)] {
+        for (root, tree) in [(&*t.view, Some(&t)), (&old, None)] {
             let ctx = egui::Context::default();
             crate::theme::install_fonts(&ctx);
             for w in [360.0, 1200.0] {

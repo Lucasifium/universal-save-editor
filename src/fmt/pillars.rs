@@ -1396,7 +1396,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     root.insert("Objects".into(), all);
     let back = Back { raw: Arc::new(d.to_vec()), leaves: Arc::new(leaves) };
-    let doc = TreeDoc::new(Value::Object(root), ed.into_iter().collect(), KIND, Box::new(back)).with_advanced(vec!["Objects".into()]);
+    let doc = TreeDoc::new(Value::Object(root), ed.into_iter().collect::<crate::pointers::PtrMap>(), KIND, Box::new(back)).with_advanced(vec!["Objects".into()]);
     Ok(doc)
 }
 

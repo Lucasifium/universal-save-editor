@@ -40782,3 +40782,8 @@ Tools and gear
 
 Keeper
 = 守墓人
+This save ({0} MB) is too big to open as a tree in the browser version, so it is shown as hex. Use the desktop app for this one, or use Value search.
+= 此存檔（{0} MB）太大，無法在瀏覽器版本中以樹狀開啟，因此以十六進位顯示。請使用桌面版應用開啟它，或使用數值搜尋。
+
+it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
+= 檔案對瀏覽器版本來說太大（{0} MB，上限為 {1} MB）。請使用桌面版應用開啟它。

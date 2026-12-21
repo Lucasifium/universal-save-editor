@@ -40737,3 +40737,8 @@ Tools and gear
 
 Keeper
 = Gardien
+This save ({0} MB) is too big to open as a tree in the browser version, so it is shown as hex. Use the desktop app for this one, or use Value search.
+= Cette sauvegarde ({0} Mo) est trop grosse pour s'ouvrir en arborescence dans la version navigateur, elle est donc affichée en hexadécimal. Utilisez l'application de bureau pour celle-ci, ou la recherche de valeur.
+
+it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
+= il est trop gros pour la version navigateur ({0} Mo, pour un maximum de {1} Mo). Utilisez l'application de bureau pour celui-ci.
