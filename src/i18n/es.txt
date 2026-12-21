@@ -41111,3 +41111,18 @@ House upgrades
 
 Deepest mine level
 = Nivel más profundo de la mina
+
+Changing a Pokémon's level, IVs, AVs, nature or friendship also sets its stats and CP. Your partner Pokémon can't be changed into another one. This works on saves you extract from your console (JKSV, Checkpoint) or from a Switch emulator.
+= Al cambiar el nivel, los IV, los AV, la naturaleza o la amistad de un Pokémon también se ajustan sus estadísticas y sus PC. Tu Pokémon compañero no se puede cambiar por otro. Funciona con partidas extraídas de la consola (JKSV, Checkpoint) o de un emulador de Switch.
+
+Rival's name
+= Nombre del rival
+
+TMs
+= MT
+
+Genderless
+= Sin género
+
+Alolan
+= Alola

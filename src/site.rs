@@ -890,7 +890,7 @@ fn pokemon_body(rows: &[(String, String)], pages: &[(&str, String)]) -> String {
 <p>Red, Blue and Yellow; Gold, Silver and Crystal; Ruby, Sapphire, Emerald, FireRed and LeafGreen.</p>
 <div class="card">{gen13}</div>
 <h2>Generations IV to IX</h2>
-<p>Diamond, Pearl and Platinum; HeartGold and SoulSilver; Black and White, Black 2 and White 2; X and Y; Omega Ruby and Alpha Sapphire; Sun and Moon, Ultra Sun and Ultra Moon; Sword and Shield; Scarlet and Violet.</p>
+<p>Diamond, Pearl and Platinum; HeartGold and SoulSilver; Black and White, Black 2 and White 2; X and Y; Omega Ruby and Alpha Sapphire; Sun and Moon, Ultra Sun and Ultra Moon; Let's Go, Pikachu! and Let's Go, Eevee!; Sword and Shield; Scarlet and Violet.</p>
 <div class="card">{gen49}</div>
 <h2>How to edit your Pokémon save</h2>
 <ol>
@@ -912,8 +912,8 @@ fn pokemon_body(rows: &[(String, String)], pages: &[(&str, String)]) -> String {
 <p>Pokémon is a trademark of its owners. This editor is not affiliated with or endorsed by them.</p>
 <p><a href="../#games">See all {n} supported games</a></p>
 "#,
-        gen13 = row("Pokémon (Gen I"),
-        gen49 = row("Pokémon (Gen IV"),
+        gen13 = row("Pokémon (Gen I–"),
+        gen49 = row("Pokémon (Gen IV–"),
         n = crate::games::count_label(),
     )
 }
