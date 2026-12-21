@@ -627,9 +627,9 @@ fn flasks(ui: &mut Ui, cx: &mut GameCtx) {
         (tr("Flask of Crimson Tears charges"), "/Flasks/Crimson Tears charges", 100.0),
         (tr("Flask of Cerulean Tears charges"), "/Flasks/Cerulean Tears charges", 100.0),
         (tr("Flask upgrade level"), "/Flasks/Flask level", 100.0),
-        (tr("Wondrous Physick, first tear"), "/Flasks/Physick tear 1", 260.0),
-        (tr("Wondrous Physick, second tear"), "/Flasks/Physick tear 2", 260.0),
-        (tr("Great Rune"), "/Great Rune/Equipped", 260.0),
+        (tr("Wondrous Physick, first tear"), "/Flasks/Physick tear 1", 200.0),
+        (tr("Wondrous Physick, second tear"), "/Flasks/Physick tear 2", 200.0),
+        (tr("Great Rune"), "/Great Rune/Equipped", 200.0),
         (tr("Talisman Pouches"), "/Character/Talisman pouches", 100.0),
     ]
     .into_iter()
@@ -640,11 +640,7 @@ fn flasks(ui: &mut Ui, cx: &mut GameCtx) {
     }
     let has = |p: &str| rows.iter().any(|r| r.1.starts_with(p));
     panel(ui, "Flasks and Great Rune", |ui| {
-        egui::Grid::new("er_flasks").num_columns(2).spacing([12.0, 6.0]).show(ui, |ui| {
-            for (l, p, w) in &rows {
-                cx.grid_row(ui, l, p, *w);
-            }
-        });
+        cx.value_grid(ui, "er_flasks", &rows);
         if has("/Flasks/C") {
             ui.weak(tr("The two flasks share up to 14 charges and go up to +12."));
         }

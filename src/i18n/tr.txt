@@ -747,6 +747,125 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# src/game_ui/cult.rs
+
+Unknown ({0})
+= Bilinmeyen ({0})
+
+Add an item…
+= Eşya ekle…
+
+e.g. bone
+= ör. kemik
+
+An added item starts at 1: type the amount you want. Story items, meals and the weapons of quests are only shown when the save already has them.
+= Eklenen eşya 1 adetle başlar: istediğin miktarı yaz. Hikâye eşyaları, yemekler ve görev silahları yalnızca kayıtta zaten varsa gösterilir.
+
+Loyalty
+= Sadakat
+
+Life expectancy
+= Yaşam süresi
+
+Exhaustion
+= Bitkinlik
+
+Starvation
+= Açlık
+
+Dissent
+= Muhalefet
+
+Feed, rest and heal everyone
+= Herkesi doyur, dinlendir ve iyileştir
+
+Fills every follower's food and rest and clears illness, exhaustion and starvation.
+= Tüm takipçilerin yemek ve dinlenmesini doldurur, hastalığı, bitkinliği ve açlığı giderir.
+
+Fill everyone's loyalty
+= Herkesin sadakatini doldur
+
+Fills every follower's loyalty bar, so each can level up at the next talk.
+= Her takipçinin sadakat çubuğunu doldurur, böylece bir sonraki konuşmada seviye atlayabilirler.
+
+Loyalty fills from 0 to 100, then the follower is ready to level up. A follower past their life expectancy can die of old age.
+= Sadakat 0'dan 100'e dolar, sonra takipçi seviye atlayabilir. Yaşam süresini aşan takipçi yaşlılıktan ölebilir.
+
+Remove {0}
+= Kaldır: {0}
+
+Add a trait…
+= Özellik ekle…
+
+Work and Worship
+= Çalışma ve İbadet
+
+Possessions
+= Mülkiyet
+
+Sustenance
+= Geçim
+
+Afterlife
+= Ahiret
+
+Law and Order
+= Kanun ve Düzen
+
+Sins
+= Günahlar
+
+Both
+= İkisi de
+
+Declared doctrines
+= İlan edilen doktrinler
+
+Not declared yet
+= Henüz ilan edilmedi
+
+Swap a doctrine you have declared for the other one of its pair. The ritual, building or trait it brings is swapped with it.
+= İlan ettiğin bir doktrini çiftindeki diğeriyle değiştir. Getirdiği ayin, bina veya özellik de onunla birlikte değişir.
+
+Tarot cards
+= Tarot kartları
+
+Curses
+= Lanetler
+
+Fleeces
+= Postlar
+
+Follower forms
+= Takipçi biçimleri
+
+Comes from the story, a boss, an event or an expansion: shown only.
+= Hikâyeden, bir patrondan, bir etkinlikten veya genişlemeden gelir: yalnızca gösterilir.
+
+Being worn: take it off in the game first.
+= Giyiliyor: önce oyunda çıkar.
+
+The only one left: the game needs at least one.
+= Kalan son öğe: oyunun en az bir tane bulundurması gerekir.
+
+Adds the ones you don't have yet. What comes from the story, a boss, an event or an expansion you don't have is left out.
+= Henüz sende olmayanları ekler. Hikâyeden, bir patrondan, bir etkinlikten veya sende olmayan bir genişlemeden gelenler atlanır.
+
+A ticked entry is unlocked. Unticking a weapon or a curse keeps it from turning up on a crusade.
+= İşaretli öğe açılmıştır. İşareti kaldırılan silah veya lanet seferlerde karşına çıkmaz.
+
+Cult name
+= Kült adı
+
+Sins level
+= Günah seviyesi
+
+Game screen: level, hearts and fervour, the cult's name, faith and levels, every item by name with new ones added, each follower's level, loyalty, needs and traits, a swap for each doctrine you declared, and tarot cards, relics, weapons, curses, fleeces, outfits and follower forms to unlock. Opens the encrypted slots of version 1.5 and later and the older JSON ones
+= Oyun ekranı: seviye, kalpler ve şevk, kültün adı, inancı ve seviyeleri, tüm eşyalar adlarıyla ve yenilerini ekleme, her takipçinin seviyesi, sadakati, ihtiyaçları ve özellikleri, ilan edilen her doktrin için değiş tokuş ve açılabilecek tarot kartları, kutsal emanetler, silahlar, lanetler, postlar, kıyafetler ve takipçi biçimleri. 1.5 ve sonraki sürümlerin şifreli kayıtlarını ve eski JSON kayıtlarını açar
+
+slot_0.mp, slot_1.mp … (slot_0.json before version 1.5)
+= slot_0.mp, slot_1.mp … (1.5 sürümünden önce slot_0.json)
+
 # src/game_ui: Nioh 2, S.T.A.L.K.E.R., Salt and Sanctuary
 
 Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Items are listed by name. You can change how many consumables, smithing materials and ammunition you have, and the level, familiarity and effects of your gear. Edit offline only
@@ -27893,9 +28012,6 @@ Game screen: how many episodes of each of the three games are unlocked, the volu
 Game screen: level and experience (to 40), skill points, gold (to 2 billion), moon orbs (to 16,000), Lost Souls, the six hero stats (1 to 30), the chaos level up to the highest unlocked, and ammo; gear is listed (slot, favourite/junk), not edited. The profile (profile.sav): Skeleton Keys, Myth Rank, bank and lost loot SDUs, and unlocking every cosmetic. Encrypted again on save.
 = Oyun ekranı: seviye ve deneyim (40'a kadar), yetenek puanları, altın (2 milyara kadar), ay küreleri (16.000'e kadar), Kayıp Ruhlar, altı kahraman özelliği (1 ile 30 arası), açılan en yükseğe kadar kaos seviyesi ve cephane; teçhizat listelenir (slot, favori/çöp), düzenlenmez. Profil (profile.sav): iskelet anahtarlar, Efsane Rütbesi, banka ve kayıp ganimet SDU'ları ve tüm kozmetiklerin açılması. Kaydederken yeniden şifrelenir.
 
-Game screen: level, XP, hearts and fervour, cult faith, level and doctrine levels, and the inventory by item name. Checked on a public sample save
-= Oyun ekranı: seviye, XP, kalpler ve coşku, tarikat inancı, seviye ve doktrin seviyeleri ile eşya adına göre envanter. Herkese açık bir örnek kayıtta denetlendi
-
 Game screen: level, experience, ability points, life and energy cells, keystones, mapstones, deaths, and every skill and ability-tree upgrade to tick on or off; the load menu's copy of life and energy is kept in step. Definitive Edition and the original. Checked on a public save
 = Oyun ekranı: seviye, deneyim, yetenek puanları, can ve enerji hücreleri, keystone'lar, mapstone'lar, ölümler ve açılıp kapatılacak her yetenek ve yetenek ağacı yükseltmesi; yükleme menüsündeki can ve enerji kopyası uyumlu tutulur. Definitive Edition ve orijinal. Herkese açık bir kayıtta denetlendi
 
@@ -28729,9 +28845,6 @@ slot saves
 
 slot1_save01.ff8 (the auto save) … slot2_save30.ff8
 = slot1_save01.ff8 (otomatik kayıt) … slot2_save30.ff8
-
-slot_0.json … (the .json save; a .mp file is a different format)
-= slot_0.json … (.json kaydı; .mp dosyası farklı bir biçimdir)
 
 system_data.bin (title id 01006A800016E000)
 = system_data.bin (title id 01006A800016E000)
