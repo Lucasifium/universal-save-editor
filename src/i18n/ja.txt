@@ -39746,12 +39746,6 @@ Enchanting
 Each skill's level, 15 to 100. The Skill Increases statistic moves with it; the character's level and perk points don't change.
 = 各スキルのレベル（15～100）。統計「Skill Increases」も合わせて変わります。キャラクターのレベルとパークポイントは変わりません。
 
-Gold, skills and the number of each carried item can be changed. Perks can't be changed here.
-= ゴールド、スキル、所持している各アイテムの数を変更できます。パークはここでは変更できません。
-
-Skills can be changed. Items, gold and perks can't be read in this save.
-= スキルを変更できます。このセーブではアイテム、ゴールド、パークを読み取れません。
-
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves
 = ゲーム画面：ギル、ストーリーの進行とトリプルトライアドの戦績、パーティの経験値・HP・能力ボーナス、所持している全ての魔法、ガーディアンフォース、バッグ、トリプルトライアドのカード（2000年のPC版のセーブにも対応）。セーブは展開して再びパックされ、CRCも書き直されます。公開セーブで確認済みで
 

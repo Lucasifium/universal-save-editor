@@ -39637,12 +39637,6 @@ Enchanting
 Each skill's level, 15 to 100. The Skill Increases statistic moves with it; the character's level and perk points don't change.
 = O nível de cada habilidade, de 15 a 100. A estatística "Skill Increases" muda junto; o nível do personagem e os pontos de vantagem não mudam.
 
-Gold, skills and the number of each carried item can be changed. Perks can't be changed here.
-= É possível mudar o ouro, as habilidades e a quantidade de cada item carregado. As vantagens não podem ser mudadas aqui.
-
-Skills can be changed. Items, gold and perks can't be read in this save.
-= As habilidades podem ser mudadas. Itens, ouro e vantagens não podem ser lidos neste save.
-
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves
 = Tela do jogo: guis, progresso da história e histórico de Triple Triad, experiência, PV e bônus de atributos do grupo, toda a magia guardada, as Guardian Forces, a bolsa e as cartas de Triple Triad (também saves da versão de PC de 2000). O save é descompactado e compactado de novo, e o seu CRC é escrito outra vez. Verificado em saves públicos
 

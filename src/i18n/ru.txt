@@ -39665,12 +39665,6 @@ Enchanting
 Each skill's level, 15 to 100. The Skill Increases statistic moves with it; the character's level and perk points don't change.
 = Уровень каждого навыка, от 15 до 100. Статистика «Skill Increases» меняется вместе с ним; уровень персонажа и очки перков не меняются.
 
-Gold, skills and the number of each carried item can be changed. Perks can't be changed here.
-= Можно изменить золото, навыки и число каждого переносимого предмета. Перки здесь изменить нельзя.
-
-Skills can be changed. Items, gold and perks can't be read in this save.
-= Можно изменить навыки. Предметы, золото и перки в этом сохранении прочитать нельзя.
-
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves
 = Экран игры: гил, прогресс сюжета и счёт Triple Triad, опыт, HP и бонусы к характеристикам группы, вся имеющаяся магия, Guardian Forces, сумка и карты Triple Triad (также сохранения PC-версии 2000 года). Сохранение распаковывается и запаковывается заново, а его CRC записывается снова. Проверено на публичных сохранениях
 

@@ -39665,12 +39665,6 @@ Enchanting
 Each skill's level, 15 to 100. The Skill Increases statistic moves with it; the character's level and perk points don't change.
 = Her becerinin seviyesi, 15 ile 100 arası. "Skill Increases" istatistiği de birlikte değişir; karakterin seviyesi ve yetenek puanları değişmez.
 
-Gold, skills and the number of each carried item can be changed. Perks can't be changed here.
-= Altın, beceriler ve taşınan her eşyanın sayısı değiştirilebilir. Avantajlar burada değiştirilemez.
-
-Skills can be changed. Items, gold and perks can't be read in this save.
-= Beceriler değiştirilebilir. Bu kayıtta eşyalar, altın ve avantajlar okunamıyor.
-
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves
 = Oyun ekranı: gil, hikâye ilerlemesi ve Triple Triad kaydı, grubun deneyimi, HP'si ve istatistik bonusları, depolanmış tüm büyüler, Guardian Force'lar, çanta ve Triple Triad kartları (2000 PC sürümünün kayıtları da). Kayıt açılıp yeniden paketlenir ve CRC değeri yeniden yazılır. Herkese açık kayıtlarda denendi
 
