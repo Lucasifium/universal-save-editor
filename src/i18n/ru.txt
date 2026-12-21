@@ -40750,6 +40750,219 @@ Learn
 Learn ability
 = Изучить умение
 
+# src/game_ui/simple/classic_specs.rs
+
+Add weapons
+= Добавить оружие
+Amulet sockets
+= Гнёзда амулета
+Barbara
+= Барбара
+Body armor (%)
+= Бронежилет (%)
+Bullets that hit
+= Попавших пуль
+Businesses
+= Предприятия
+Carried items
+= Переносимые предметы
+Catalina's robberies
+= Ограбления Каталины
+Chi
+= Ци
+Chi (maximum)
+= Ци (максимум)
+Clip
+= Магазин
+Cloth, leather and thread
+= Ткань, кожа и нити
+Crane
+= Кран
+Criminals killed
+= Убито преступников
+Delivered
+= Доставлено
+Denise
+= Дениз
+Dreamers' Mazes cleared
+= Пройдено лабиринтов снов
+Fighting styles
+= Боевые стили
+Fires extinguished
+= Потушено пожаров
+Focus (maximum)
+= Концентрация (максимум)
+Franklin
+= Франклин
+Franklin's weapons
+= Оружие Франклина
+GTA3sfN.sav in Documents\\Rockstar Games\\GTA III Definitive Edition\\Profiles\\<id>. The save has no health, armor or weapons in it: the game hands those out again when it loads. Ticking a stunt jump also adds its point to the progress. Close the game first.
+= GTA3sfN.sav в Documents\Rockstar Games\GTA III Definitive Edition\Profiles\<id>. Здоровья, брони и оружия в сохранении нет: игра выдаёт их заново при загрузке. Отмеченный трюковой прыжок добавляет и свой балл к прогрессу. Сначала закройте игру.
+GTASAsfN.sav in Documents\\Rockstar Games\\GTA San Andreas Definitive Edition\\Profiles\\<id>. The story table says which mission each contact offers next. Skipping missions leaves out everything they would have changed, such as new areas and contacts, so keep a backup. Close the game first.
+= GTASAsfN.sav в Documents\Rockstar Games\GTA San Andreas Definitive Edition\Profiles\<id>. Таблица сюжета показывает, какое задание каждый персонаж даст следующим. При пропуске заданий не произойдёт ничего из того, что они меняют, например не откроются новые районы и персонажи, поэтому сохраните копию. Сначала закройте игру.
+GTAVCsfN.sav in Documents\\Rockstar Games\\GTA Vice City Definitive Edition\\Profiles\\<id>. A weapon picked for a slot comes with ammo. Close the game first.
+= GTAVCsfN.sav в Documents\Rockstar Games\GTA Vice City Definitive Edition\Profiles\<id>. Выбранное для ячейки оружие получает боеприпасы. Сначала закройте игру.
+Game screen (story mode, PC): cash, health, armor, special ability, wanted level and skills of all three characters, their weapons with attachments, businesses, collectibles, the 100% checklist, statistics and the clock
+= Экран игры (сюжетный режим, ПК): деньги, здоровье, броня, особая способность, уровень розыска и навыки трёх героев, их оружие с модулями, предприятия, коллекционные предметы, список для 100%, статистика и часы
+Game screen: guilders, kingsguilders and tokens, difficulty, each party member's experience, HP and MP, and all 554 remedies, sweets, meals, ingredients and materials by name, with a Max crafting materials button
+= Экран игры: гульдены, королевские гульдены и жетоны, сложность, опыт, ОЗ и ОМ каждого члена отряда и все 554 лекарства, сладости, блюда, ингредиенты и материалы по названиям, с кнопкой максимума материалов
+Game screen: money, health, armor and weapons by slot, body stats, skills, girlfriends, collectibles, territories and statistics, the next mission of 24 story contacts, the clock and weather
+= Экран игры: деньги, здоровье, броня и оружие по ячейкам, параметры тела, навыки, подруги, коллекционные предметы, территории и статистика, следующее задание 24 сюжетных персонажей, часы и погода
+Game screen: money, health, armor and weapons by slot, hidden packages, mission rewards such as infinite sprint, the clock and weather, side jobs and statistics
+= Экран игры: деньги, здоровье, броня и оружие по ячейкам, скрытые посылки, награды за задания, например бесконечный бег, часы и погода, подработки и статистика
+Game screen: money, hidden packages, the twenty unique stunt jumps, mission rewards such as infinite sprint, the clock and weather, and statistics
+= Экран игры: деньги, скрытые посылки, двадцать уникальных трюковых прыжков, награды за задания, например бесконечный бег, часы и погода, статистика
+Game screen: silver, level, experience, attributes, conversation skills, alignment, health, chi and focus, appearance and follower levels; fighting styles, gems and carried items are shown by name
+= Экран игры: серебро, уровень, опыт, характеристики, навыки общения, мировоззрение, здоровье, ци и концентрация, внешность и уровни спутников; боевые стили, самоцветы и предметы показаны по названиям
+Gang tags sprayed
+= Закрашено граффити банд
+Gem
+= Самоцвет
+Girlfriends
+= Подруги
+Grand Theft Auto V save: decrypted, and its checksum written again and encrypted when you save.
+= Сохранение Grand Theft Auto V: расшифровано; при сохранении контрольная сумма записывается заново, и файл снова шифруется.
+Grip
+= Рукоять
+Guilders
+= Гульдены
+Headshots
+= Выстрелы в голову
+Health, chi and focus
+= Здоровье, ци и концентрация
+Helena
+= Хелена
+Higgledy sweets
+= Сладости для хиггледи
+Highest Firefighter level
+= Лучший уровень пожарного
+Highest Paramedic level
+= Лучший уровень медика
+Highest Vigilante level
+= Лучший уровень линчевателя
+Highest damage in one hit
+= Наибольший урон одним ударом
+Hobbies and pastimes
+= Хобби и развлечения
+Ice cream sold
+= Продано мороженого
+Import and export cars
+= Машины на экспорт и импорт
+Intimidation
+= Запугивание
+Katie
+= Кэти
+Kingsguilders
+= Королевские гульдены
+Lives saved
+= Спасено жизней
+Maximum armor
+= Максимум брони
+Meals
+= Блюда
+Meals cooked
+= Приготовлено блюд
+Michael
+= Майкл
+Michael's weapons
+= Оружие Майкла
+Millie
+= Милли
+Next mission
+= Следующее задание
+Ore, wood and other materials
+= Руда, дерево и другие материалы
+Passed
+= Пройдено
+Photos taken
+= Сделано фото
+Pizzas delivered
+= Доставлено пицц
+Playing as
+= Играем за
+Property destroyed ($)
+= Ущерб имуществу ($)
+Property owned
+= Купленная недвижимость
+Rampages passed
+= Пройдено побоищ
+Random events
+= Случайные события
+Remedies
+= Лекарства
+Rifle
+= Винтовка
+SGTA5nnnn in Documents\\Rockstar Games\\GTA V\\Profiles\\<id> (story mode on PC; GTA Online is kept on Rockstar's servers and can't be edited). Close the game and turn off cloud saves in the Rockstar Games Launcher first, or the old save may come back. Collectible counts, the checklist and the completion figure are kept in step with each other. Ticking the checklist changes the record only: it doesn't play the activity for you.
+= SGTA5nnnn в Documents\Rockstar Games\GTA V\Profiles\<id> (сюжетный режим на ПК; GTA Online хранится на серверах Rockstar и не редактируется). Сначала закройте игру и отключите облачные сохранения в Rockstar Games Launcher, иначе может вернуться старое сохранение. Число собранных предметов, список и процент прохождения согласуются друг с другом. Отметка в списке меняет только запись: само занятие за вас не проходится.
+Safehouse visits
+= Посещений убежищ
+Save title
+= Название сохранения
+Saved on
+= Сохранено
+Scope
+= Прицел
+Sets every ingredient and crafting material in this list to 999, the most the game holds, including the ones you haven't found yet. Remedies, sweets and meals are left alone.
+= Устанавливает 999, максимум в игре, для каждого ингредиента и материала в списке, включая ещё не найденные. Лекарства, сладости и блюда не меняются.
+Side jobs
+= Подработки
+Side quests finished
+= Завершено побочных заданий
+Skills used
+= Применено умений
+Skirmishes won
+= Выиграно стычек
+Special ability (%)
+= Особая способность (%)
+Spell upgrades
+= Улучшений заклинаний
+Spent on clothes ($)
+= Потрачено на одежду ($)
+Spent on weapons ($)
+= Потрачено на оружие ($)
+Strangers and freaks
+= Незнакомцы и чудаки
+Suppressor
+= Глушитель
+Taxi fares
+= Поездок такси
+Territories held
+= Территорий под контролем
+This Ni no Kuni II save is cut short or damaged.
+= Это сохранение Ni no Kuni II обрезано или повреждено.
+Time fought (seconds)
+= Время в бою (секунды)
+Time used (seconds)
+= Время применения (секунды)
+Tint
+= Окраска
+Total
+= Всего
+Total damage dealt
+= Всего нанесено урона
+Trevor
+= Тревор
+Trevor's weapons
+= Оружие Тревора
+Unique jumps done
+= Выполнено уникальных прыжков
+Unique stunt jumps
+= Уникальные трюковые прыжки
+Wanted level
+= Уровень розыска
+Wanted stars attained
+= Получено звёзд розыска
+Wanted stars evaded
+= Сброшено звёзд розыска
+Weapon upgrades
+= Улучшений оружия
+Weapons made
+= Изготовлено оружия
+data.bin in the USERDATA00 … USERDATA31 and AUTOSAVE folders of Steam\\userdata\\<account>\\589360\\remote. Every item is listed, held or not: give one you don't have a count to add it, or set a count to 0 to take the item out. Close the game and turn Steam Cloud off for it first, or the old save may come back. Saves from before the expansions have room for fewer items, so some you don't have are missing from their lists.
+= data.bin в папках USERDATA00 … USERDATA31 и AUTOSAVE в Steam\userdata\<account>\589360\remote. В списке есть все предметы, даже отсутствующие у вас: укажите количество, чтобы добавить предмет, или 0, чтобы убрать его. Сначала закройте игру и отключите для неё Steam Cloud, иначе может вернуться старое сохранение. В сохранениях, сделанных до выхода дополнений, меньше места, поэтому части отсутствующих у вас предметов в их списках нет.
+save.sac in the save\\<save name> folders where the game is installed. Alignment runs from 0 (Closed Fist) to 255 (Open Palm), with 128 in the middle. Raising the level here gives no attribute points by itself: set those under Unspent attribute points.
+= save.sac в папках save\<save name> там, где установлена игра. Мировоззрение идёт от 0 (Закрытый кулак) до 255 (Открытая ладонь), середина 128. Повышение уровня здесь само по себе не даёт очков характеристик: задайте их в нераспределённых очках.
+
 Pokémon fan game
 = Фанатская игра про покемонов
 
@@ -41116,6 +41329,83 @@ Phone numbers
 
 Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
 = Экран игры: характеристики, снаряжение и заклинания отряда, предметы Тёмного мира, ключевые предметы, оружие, броня и хранилище по названиям, тёмные доллары и Светлый мир в главах 1–5. Любую строку файла можно изменить.
+
+# src/game_ui/simple/classic_specs.rs (labels)
+
+Body (health)
+= Тело (здоровье)
+Charm (persuasion)
+= Обаяние (убеждение)
+Closed Fist to Open Palm
+= От Сжатого кулака до Открытой ладони
+Mind (focus)
+= Разум (концентрация)
+Saved game
+= Сохранение
+Spirit (chi)
+= Дух (ци)
+
+# Mount & Blade: With Fire & Sword
+
+Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, your party's troops, wounded and prisoners, and your inventory, with items and troops by name
+= Экран игры: золото, опыт, нераспределённые очки, характеристики, владение оружием и навыки вашего персонажа и героев отряда, войска, раненые и пленные отряда и инвентарь, с названиями предметов и войск
+Grenade Throwing
+= Метание гранат
+Shooting from Horseback
+= Стрельба верхом
+sg00.sav and the others from Documents\\Mount&Blade With Fire and Sword\\Savegames\\<module>. New items are plain and go into free inventory slots you can see. Singleplayer saves only. Close the game first.
+= sg00.sav и остальные из Documents\Mount&Blade With Fire and Sword\Savegames\<module>. Новые предметы обычного качества попадают в видимые свободные ячейки инвентаря. Только сохранения одиночной игры. Сначала закройте игру.
+
+# Torment: Tides of Numenera, Vampyr, Might and Magic VII
+
+<save name>.mm7 from the game's Saves folder. Attributes and resistances are the base values, before items and spells. A skill at level 0 hasn't been learned. Close the game first.
+= <имя>.mm7 из папки Saves игры. Характеристики и сопротивления — базовые значения, без предметов и заклинаний. Навык уровня 0 ещё не изучен. Сначала закройте игру.
+<save name>.ttn from %USERPROFILE%\\AppData\\LocalLow\\InXile Entertainment\\Torment\\Saves. The base value of a pool is its full size before bonuses from gear and effects. Supplies you already carry can be changed. Close the game first.
+= <имя>.ttn из %USERPROFILE%\AppData\LocalLow\InXile Entertainment\Torment\Saves. Базовое значение запаса — его полный размер без бонусов снаряжения и эффектов. Можно менять количество припасов, которые уже есть. Сначала закройте игру.
+Arcomage losses
+= Поражения в Аркомаг
+Arcomage wins
+= Победы в Аркомаг
+Blood level
+= Запас крови
+Bounties collected
+= Полученные награды
+Companions outside the party
+= Спутники вне отряда
+Fine
+= Штраф
+Game screen: gold, food, alignment and fines, each party member's class, level, experience, skill points, health, spell points, attributes and resistances, every skill's level and rank, and which spells are learned
+= Экран игры: золото, еда, мировоззрение и штрафы, класс, уровень, опыт, очки навыков, здоровье, очки магии, характеристики и сопротивления каждого члена отряда, уровень и ранг каждого навыка и изученные заклинания
+Game screen: shillings, XP to spend, health, blood, deaths, and the count of every serum, kind of ammunition and crafting material you have carried
+= Экран игры: шиллинги, доступный опыт, здоровье, кровь, смерти и количество каждой сыворотки, вида боеприпасов и материала для создания, что у вас были
+Game screen: shins, and for you and every companion the tier, the XP left to spend and the health, might, speed and intellect pools, plus how many of each healing item and other supplies you carry
+= Экран игры: шины, а для вас и каждого спутника ранг, доступный опыт и запасы здоровья, мощи, скорости и интеллекта, а также количество лечебных и других припасов
+GameSave_Slot<n>.sav from %LOCALAPPDATA%\\AVGame\\Saved\\SaveGames. The level goes up when you spend XP in the game. Items are listed once you have carried them. Close the game first.
+= GameSave_Slot<n>.sav из %LOCALAPPDATA%\AVGame\Saved\SaveGames. Уровень растёт, когда вы тратите опыт в игре. Предметы видны, если они у вас уже были. Сначала закройте игру.
+Gold in the bank
+= Золото в банке
+Health (base)
+= Здоровье (базовое)
+Intellect (base)
+= Интеллект (базовый)
+Might (base)
+= Мощь (базовая)
+Party money
+= Деньги отряда
+Prison terms
+= Тюремные сроки
+Scrap and valuables
+= Хлам и ценности
+Shillings
+= Шиллинги
+Shins
+= Шины
+Skill resets
+= Сбросы навыков
+Speed (base)
+= Скорость (базовая)
+XP to spend
+= Доступный опыт
 
 Money is counted in silver (100 = 1 gold, with copper as the decimals). Items are listed by the game's own ids.
 = Деньги считаются в серебре (100 = 1 золотой, медь идёт после запятой). Предметы показаны под внутренними именами игры.
