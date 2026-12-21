@@ -747,6 +747,11 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Procurar de novo nos discos
 
+# src/game_ui/isaac.rs, src/games.rs
+
+Game screen: Eden tokens, win streaks, deaths and the other counters, every achievement, seen collectible and challenge by name, and each character's completion marks, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again
+= Tela do jogo: fichas de Eden, sequências de vitórias, mortes e os outros contadores, todas as conquistas, itens vistos e desafios pelo nome, e as marcas de conclusão de cada personagem, para Rebirth, Afterbirth, Afterbirth+ e Repentance. A soma de verificação é gravada de novo
+
 # src/game_ui/isaac.rs
 
 Basement
@@ -927,6 +932,148 @@ Ascension mode
 
 Final act
 = Ato final
+
+# src/fmt/bethesda.rs, src/game_ui/dashboards.rs
+
+Gold, skills and the number of each carried item can be changed.
+= É possível mudar o ouro, as habilidades e a quantidade de cada item carregado.
+
+Skills can be changed. Items and gold can't be read in this save.
+= As habilidades podem ser mudadas. Itens e ouro não podem ser lidos neste save.
+
+Gold and the number of each carried item can be changed. Skills can't be changed here.
+= O ouro e a quantidade de cada item carregado podem ser alterados. Habilidades não podem ser alteradas aqui.
+
+A perk can be raised to its top rank. This uses no perk points, and ranks can't be taken away. Skill and perk requirements aren't checked. Vampire Lord and werewolf perks aren't listed.
+= Uma vantagem pode subir até o nível máximo. Isso não gasta pontos de vantagem, e os níveis não podem ser retirados. Os requisitos de habilidade e de outras vantagens não são verificados. As vantagens de lorde vampiro e de lobisomem não são listadas.
+Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
+= Dinheiro, atributos sociais, níveis de confidentes, itens, as Personas do Joker e o compêndio, além do nível, dos atributos e das habilidades de cada Phantom Thief.
+
+Compendium
+= Compêndio
+
+Compendium ({0} of {1})
+= Compêndio ({0} de {1})
+
+e.g. Jack Frost
+= ex.: Jack Frost
+
+Register every Persona
+= Registrar todas as Personas
+
+Every Persona is already registered.
+= Todas as Personas já estão registradas.
+
+Fills the compendium. Personas you already have there keep their level and skills.
+= Preenche o compêndio. As Personas que já estão lá mantêm o nível e as habilidades.
+
+Click a Persona to register it as it starts out, ready to summon from the compendium. The ones already registered stay as they are.
+= Clique em uma Persona para registrá-la como ela começa e poder invocá-la pelo compêndio. As já registradas ficam como estão.
+
+Pick a Persona for one of Joker's slots, empty ones included, and it arrives as it starts out: level, stats, trait and skills. For the others only the name changes.
+= Escolha uma Persona para um espaço do Joker, mesmo vazio, e ela chega como começa: nível, atributos, característica e habilidades. Nos outros só o nome muda.
+
+Setting a level also sets the experience it starts at. Stats stay as they are.
+= Mudar o nível também ajusta a experiência em que ele começa. Os atributos ficam como estão.
+
+Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium
+= Tela do jogo: dinheiro, atributos sociais, níveis de confidentes e a quantidade de cada item pelo nome, e HP, SP, nível, experiência, atributos, característica e habilidades das Personas do Joker e de cada membro do grupo. Adicione Personas aos espaços vazios do Joker e registre qualquer uma no compêndio
+
+Game screen: yen, difficulty, every item by name, the Personas you carry and the compendium, each party member's level, stats and skills, the three social stats and every Social Link rank. Also opens Episode Aigis saves
+= Tela do jogo: ienes, dificuldade, cada item pelo nome, as Personas que você carrega e o compêndio, o nível, os atributos e as habilidades de cada membro do grupo, os três atributos sociais e o rank de cada Social Link. Também abre saves de Episode Aigis
+
+Yen, difficulty, items, Personas and the compendium, party levels, stats and skills, social stats and Social Link ranks.
+= Ienes, dificuldade, itens, Personas e compêndio, níveis, atributos e habilidades do grupo, atributos sociais e ranks de Social Link.
+
+Level and stats
+= Nível e atributos
+
+Personas and skills
+= Personas e habilidades
+
+Social Links and stats
+= Social Links e atributos
+
+Event items
+= Itens de evento
+
+Merciless
+= Impiedoso
+
+Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills. DLC Personas are listed once the save has them.
+= Escolha uma Persona para qualquer espaço, mesmo vazio, e ela chega como começa, com nível, atributos e habilidades próprios. As Personas de DLC aparecem na lista quando o save já as tem.
+
+Points in each stat. The top rank needs 230 in Academics, 100 in Charm and 80 in Courage.
+= Pontos de cada atributo. O nível máximo pede 230 em estudos, 100 em charme e 80 em coragem.
+
+Only the links you have started are listed. Raising a rank skips its scenes.
+= Só aparecem os links já iniciados. Subir um rank pula as cenas dele.
+
+How many of each item you carry, up to 99. Costumes are 0 or 1. Event items are shown, not changed.
+= Quantos de cada item você carrega, até 99. Trajes são 0 ou 1. Itens de evento são só mostrados.
+
+Yen, level, social stats, Social Link ranks, items, Personas and the compendium, and the party's levels, stats and skills. Keep the .binslot file beside it, as saving updates both.
+= Ienes, nível, atributos sociais, ranks de Social Link, itens, Personas e compêndio, e os níveis, atributos e habilidades do grupo. Deixe o arquivo .binslot ao lado do save, pois salvar atualiza os dois.
+
+Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills.
+= Escolha uma Persona para qualquer espaço, mesmo vazio, e ela chega como começa, com nível, atributos e habilidades próprios.
+
+Friends who haven't joined yet are listed too. The game may set them again when they join.
+= Os amigos que ainda não entraram também aparecem. O jogo pode redefinir os valores quando eles entrarem.
+
+Only the links you have started are listed. The ranks the story raises are shown, not changed. Raising a rank skips its scenes.
+= Só aparecem os links já iniciados. Os ranks que a história sobe são mostrados, não alterados. Subir um rank pula as cenas dele.
+
+Game screen: yen, social stats, Social Link ranks, every item by name, the Personas you carry and the compendium, and each party member's level, stats and skills
+= Tela do jogo: ienes, atributos sociais, ranks de Social Link, cada item pelo nome, as Personas que você leva e o compêndio, e o nível, os atributos e as habilidades de cada membro do grupo
+
+Ailment remedies
+= Remédios para estados
+
+Cooking ingredients
+= Ingredientes de cozinha
+
+Game screen: money, Persona points and BOND points, every item by name, the party's levels and skills, and the Personas you carry with the compendium, for each save slot
+= Tela do jogo: em cada slot de save, dinheiro, pontos de Persona e de BOND, todos os itens pelo nome, os níveis e habilidades do grupo, e as Personas que você carrega com o compêndio
+
+How many of each item you carry, up to 99. Equipped gear isn't counted.
+= Quantos você carrega de cada item, até 99. O equipamento em uso não é contado.
+
+Level and skills
+= Nível e habilidades
+
+Money, items, the party's levels and skills, and the Personas you carry, for each save slot.
+= Dinheiro, itens, níveis e habilidades do grupo e as Personas que você carrega, em cada slot de save.
+
+Persona 5 Strikers
+= Persona 5 Strikers
+
+Persona 5 Strikers save
+= Save de Persona 5 Strikers
+
+Persona points
+= Pontos de Persona
+
+Personas you carry
+= Personas que você carrega
+
+Save slot {0}
+= Slot de save {0}
+
+Setting a level also sets the experience it starts at. Futaba always has the protagonist's level.
+= Mudar o nível também ajusta a experiência com que ele começa. Futaba sempre tem o nível do protagonista.
+
+Setting a level also sets the experience it starts at. Skills fill up from the first slot, and only the last one can be removed.
+= Mudar o nível também ajusta a experiência com que ele começa. As habilidades ocupam os espaços em ordem, e só a última pode ser removida.
+
+Unspent BOND points
+= Pontos BOND não gastos
+
+Pick a Persona in the empty place to add it, or None to let the last one go. The one in use has to stay.
+= Escolha uma Persona no espaço vazio para adicioná-la, ou Nenhuma para soltar a última. A que está em uso precisa ficar.
+
+Nothing was saved: an unticked change can't be put back while another one stays. Untick both, or use Undo.
+= Nada foi salvo: uma alteração desmarcada não pode ser desfeita enquanto outra permanecer. Desmarque as duas ou use Desfazer.
 
 # src/game_ui/ffpr.rs, src/formats.rs
 
@@ -1177,6 +1324,21 @@ Loyalty fills from 0 to 100, then the follower is ready to level up. A follower 
 
 Remove {0}
 = Remover {0}
+
+Poké Ball
+= Poké Bola
+
+Turning this off leaves the Pokémon that is the head.
+= Ao desativar, fica o Pokémon que é a cabeça.
+
+Move
+= Golpe
+
+PP Ups
+= PP Ups
+
+Add a move
+= Adicionar um golpe
 
 Add a trait…
 = Adicionar uma característica…
@@ -3369,9 +3531,6 @@ Each character's health, attack, defence, special bars and skill slots (a level-
 
 Beli and the quantity of every coin you already own (by coin id). The object checksums are updated when you save.
 = Beli e a quantidade de cada moeda que você já tem (por id da moeda). As somas de verificação dos objetos são atualizadas ao salvar.
-
-For each save slot: money, Persona points, BOND points and the stacks you already hold of consumables, cooking ingredients, incenses, remedies and skill cards. The checksum is updated when you save.
-= Para cada slot: dinheiro, pontos de Persona, pontos de VÍNCULO e as pilhas de consumíveis, ingredientes de culinária, incensos, remédios e cartas de habilidade que você já tem. A soma de verificação é atualizada ao salvar.
 
 Each custom character's level, experience, attribute points and the six attributes (up to 100). The save has no checksum we know of.
 = Nível, experiência, pontos de atributo e os seis atributos (até 100) de cada personagem personalizado. O save não tem nenhuma soma de verificação que conheçamos.
@@ -8685,9 +8844,6 @@ Moves
 Moves, dream nail and travel
 = Movimentos, prego dos sonhos e viagem
 
-Moves: {0}
-= Golpes: {0}
-
 Moxie XP
 = XP de Moxie
 
@@ -11631,7 +11787,6 @@ The maximum before items and bonuses; the game adds those on top
 The names are the game's own variables; hover over a section's flag to guess what it does, or leave the rest alone.
 = Os nomes são as variáveis do próprio jogo; passe o mouse sobre o flag de uma seção para adivinhar o que faz, ou deixe o resto em paz.
 
-
 The number is the entry's id in the game's database (the order of the list in the editor, starting at 1). Most games cap a stack at 99.
 = O número é o id da entrada no banco de dados do jogo (a ordem da lista no editor, começando em 1). A maioria dos jogos limita uma pilha a 99.
 
@@ -11691,9 +11846,6 @@ These are the current amounts; the most a character can have comes from its armo
 
 These are the game's own variable names; values inside characters or other objects are shown as name.value. Each save keeps its own copy; the Values tab also shows lists.
 = Estes são os nomes de variáveis do próprio jogo; valores dentro de personagens ou outros objetos aparecem como name.value. Cada save tem sua própria cópia; a aba Valores também mostra listas.
-
-These are the points behind each stat's rank. The level follows the experience when the game loads it, so change both together.
-= Estes são os pontos por trás do rank de cada atributo. O nível segue a experiência quando o jogo o carrega, então altere os dois juntos.
 
 Thirst
 = Sede
@@ -12141,6 +12293,12 @@ Untrained skills aren't written in the save, so they can't be raised here (spend
 
 Up to 999 of each item. Items you don't have yet can't be added here.
 = Até 999 de cada item. Itens que você ainda não tem não podem ser adicionados aqui.
+
+Item to add
+= Item a adicionar
+
+Up to 999 of each item.
+= Até 999 de cada item.
 
 Ups
 = Ups
@@ -13174,9 +13332,6 @@ Aeonian Butterfly
 Aeons
 = Aeons
 
-Aigis
-= Aigis
-
 Aim
 = Mira
 
@@ -13185,9 +13340,6 @@ Air experience
 
 Akechi
 = Akechi
-
-Akihiko
-= Akihiko
 
 Albinauric Bloodclot
 = Albinauric Bloodclot
@@ -14221,9 +14373,6 @@ Fusion
 Futaba
 = Futaba
 
-Fuuka
-= Fuuka
-
 GREED
 = GANÂNCIA
 
@@ -14586,17 +14735,11 @@ Joni's Blessing
 Junk
 = Lixo
 
-Junpei
-= Junpei
-
 KILLS
 = KILLS
 
 Kasumi
 = Kasumi
-
-Ken
-= Ken
 
 Kenshi save
 = Save de Kenshi
@@ -14639,9 +14782,6 @@ Known recipes
 
 Knuts
 = Knuts
-
-Koromaru
-= Koromaru
 
 Kratos
 = Kratos
@@ -14885,9 +15025,6 @@ Miquella's Lily
 
 Miranda Powder
 = Miranda Powder
-
-Mitsuru
-= Mitsuru
 
 Mobility
 = Mobilidade
@@ -15449,9 +15586,6 @@ Shell Shards
 
 Shepard
 = Shepard
-
-Shinjiro
-= Shinjiro
 
 Ship speed
 = Velocidade da nave
@@ -16103,9 +16237,6 @@ Yggdrasil's Dew
 
 Your squad
 = Seu esquadrão
-
-Yukari
-= Yukari
 
 Yuna
 = Yuna
@@ -17674,9 +17805,6 @@ EVs in all: {0} of 510
 Factions ({0})
 = Facções ({0})
 
-Holds {0}
-= Segura {0}
-
 How many are in each stack (items that don't stack are 1). Names are the item's record (folder: file name).
 = Quantos há em cada pilha (itens que não empilham são 1). Os nomes são o registro do item (pasta: nome do arquivo).
 
@@ -17799,9 +17927,6 @@ east
 
 game version {0}
 = versão do jogo {0}
-
-head #{0}, body #{1}
-= cabeça #{0}, corpo #{1}
 
 holding the {0}
 = segurando {0}
@@ -27781,9 +27906,6 @@ Game screen: Clams, each friend's level, heart and juice in Headspace and Farawa
 Game screen: DNA fragments, the pilot's records and every perk with its level and lock, from CurrentPlayerSave.sav (the unlocked perks and blueprints stay in the Tree). Checked on a public save
 = Tela do jogo: fragmentos de DNA, os recordes do piloto e cada perk com seu nível e bloqueio, a partir de CurrentPlayerSave.sav (os perks e projetos desbloqueados ficam na Árvore). Verificado em um save público
 
-Game screen: Eden tokens, win streaks, deaths and the other counters, and every achievement, seen collectible and challenge as an unlock flag, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again. Checked on public saves of all four versions
-= Tela do jogo: Eden tokens, sequências de vitórias, mortes e os outros contadores, e cada conquista, colecionável visto e desafio como uma flag de desbloqueio, para Rebirth, Afterbirth, Afterbirth+ e Repentance. O checksum do save é gravado de novo. Verificado em saves públicos das quatro versões
-
 Game screen: Ergo, level, humanity, the six stats, and every item's count. Checked on a public save
 = Tela do jogo: Ergo, nível, humanidade, os seis atributos e a quantidade de cada item. Verificado em um save público
 
@@ -28012,9 +28134,6 @@ Game screen: drachmae, XP, ability points and hard leather. The save is unscramb
 Game screen: each character's health, attack, defence, special bars and skill slots. The encrypted save is opened and its checksum kept right. Checked on a public save
 = Tela do jogo: saúde, ataque, defesa, barras especiais e slots de habilidade de cada personagem. O save criptografado é aberto e seu checksum mantido correto. Verificado em um save público
 
-Game screen: each character's name, soul level, souls, humanity and the eight attributes, with HP and stamina shown (the item list of this edition is not read yet). The save's MD5 checksums are rewritten. Checked on a public save (the character stats read as plausible values and a changed save keeps its checksums)
-= Tela do jogo: nome, nível de alma, almas, humanidade e os oito atributos de cada personagem, com HP e stamina mostrados (a lista de itens desta edição ainda não é lida). Os checksums MD5 do save são regravados. Verificado em um save público (os atributos do personagem aparecem como valores plausíveis e um save alterado mantém seus checksums)
-
 Game screen: each custom character's level, experience, attribute points and the six attributes. Checked on a public save
 = Tela do jogo: nível, experiência, pontos de atributo e os seis atributos de cada personagem personalizado. Verificado em um save público
 
@@ -28146,9 +28265,6 @@ Game screen: for each of the three slots the treasures you hold, the medals and 
 
 Game screen: for each player slot the best time of all twenty missions on every difficulty, all cheats and the control options. The slot's Rare sum is made again on save. Checked on public saves
 = Tela do jogo: para cada slot de jogador, o melhor tempo de todas as vinte missões em cada dificuldade, todos os cheats e as opções de controle. A soma Rare do slot é refeita ao salvar. Verificado em saves públicos
-
-Game screen: for each save slot, money, Persona points, BOND points and the consumable, cooking, incense, remedy and skill-card stacks you hold. The encrypted save is opened and its checksum kept right. Checked on a public save
-= Tela do jogo: para cada slot de save, dinheiro, pontos de Persona, pontos de BOND e as pilhas de consumíveis, culinária, incenso, remédios e cartas de habilidade que você tem. O save criptografado é aberto e seu checksum mantido correto. Verificado em um save público
 
 Game screen: for each slot health (in quarter hearts), magic, rupees, the equipment and wallet, every item, bag and quantity, the figurines, the dungeons' maps, compasses and keys, the songs and quest items and the events (Big Octos, mini-games, postbox and more). Opens the .gci of the NTSC, PAL, Japanese and Korean discs; the sum is made again and the sword, shield and bracelet flags follow the equipment you pick. The heart piece flags, day time and map location are left out. Checked on public saves
 = Tela do jogo: para cada slot, saúde (em quartos de coração), magia, rupees, o equipamento e a carteira, cada item, bolsa e quantidade, as estatuetas, os mapas, bússolas e chaves das masmorras, as canções e itens de missão e os eventos (Big Octos, minijogos, caixa de correio e mais). Abre o .gci dos discos NTSC, PAL, japonês e coreano; a soma é refeita e as flags de espada, escudo e bracelete seguem o equipamento que você escolher. As flags de pedaço de coração, a hora do dia e o local no mapa ficam de fora. Verificado em saves públicos
@@ -28390,8 +28506,14 @@ Game screen: money, HP and Kiryu's five experience pools; decrypted, with its ch
 Game screen: money, camping supplies and each character's experience, attribute and talent points, attributes and skills. The save's zip is repacked; the rest of its data is kept. Checked on a public save
 = Tela do jogo: dinheiro, suprimentos de acampamento e a experiência, pontos de atributo e de talento, atributos e habilidades de cada personagem. O zip do save é recompactado; o resto dos dados é mantido. Verificado em um save público
 
-Game screen: money, coins, Battle Points, badges and the difficulty; every Pokémon in the party and PC boxes (fusions shown with their head and body) with level and Exp. kept in step, nature, shiny, happiness, IVs and EVs, and stats worked out again with the game's own formula; and how many of each item is in the bag. Checked on real saves (game versions 5 and 6)
-= Tela do jogo: dinheiro, moedas, Battle Points, insígnias e a dificuldade; cada Pokémon do grupo e das caixas do PC (fusões mostradas com cabeça e corpo) com nível e Exp. mantidos em sincronia, natureza, shiny, felicidade, IVs e EVs, e atributos recalculados com a fórmula do próprio jogo; e quantos de cada item há na bolsa. Verificado em saves reais (versões 5 e 6 do jogo)
+%USERPROFILE%\Saved Games\<game> (newer ones %APPDATA%\<game>)
+= %USERPROFILE%\Saved Games\<game> (os mais novos %APPDATA%\<game>)
+
+Game screen: money, coins and badges; every Pokémon in the party and PC boxes with its nickname, level, Exp. Points, happiness, IVs, EVs and PP; and how many of each item is in the bag. Works with fan games made with Pokémon Essentials that save to Game.rxdata, older versions included
+= Tela do jogo: dinheiro, moedas e insígnias; cada Pokémon do grupo e das caixas do PC com apelido, nível, pontos de Exp., felicidade, IVs, EVs e PP; e quantos de cada item há na bolsa. Funciona com fangames feitos com Pokémon Essentials que salvam em Game.rxdata, inclusive versões antigas
+
+Game screen: money, coins, Battle Points, badges and the difficulty; every Pokémon in the party and PC boxes, with its species or the head and body of its fusion, nickname, level, nature, Ability, shiny, held item, moves, IVs and EVs, with the stats kept in step; and the bag, where you can change counts and add or remove items
+= Tela do jogo: dinheiro, moedas, Battle Points, insígnias e a dificuldade; cada Pokémon do grupo e das caixas do PC, com sua espécie ou a cabeça e o corpo da fusão, apelido, nível, natureza, habilidade, shiny, item segurado, golpes, IVs e EVs, com os atributos acompanhando; e a bolsa, onde você pode mudar quantidades e adicionar ou remover itens
 
 Game screen: money, each ranger's level, XP, hit points, attributes, skills by name and unspent points, item quantities, fame and faction reputation; unpacked (LZF) and packed again on save.
 = Tela do jogo: dinheiro, e o nível, XP, pontos de vida, atributos, habilidades por nome e pontos não gastos de cada ranger, quantidades de itens, fama e reputação de facção; descompactado (LZF) e compactado de novo ao salvar.
@@ -28734,9 +28856,6 @@ Game screen: which campaign missions are marked complete. Checked on a public sa
 
 Game screen: wrenches, wrenches spent, difficulty, class, player level and the run statistics. Plain Unreal GVAS; checked on a public save
 = Tela do jogo: chaves inglesas, chaves inglesas gastas, dificuldade, classe, nível do jogador e as estatísticas da partida. Unreal GVAS simples; verificado em um save público
-
-Game screen: yen, each party member's level, experience, HP and SP, the three social stats and every Social Link rank. Opens Steam saves (decrypted and re-encrypted for you). Checked on public sample saves
-= Tela do jogo: ienes, o nível, experiência, HP e SP de cada membro do grupo, os três atributos sociais e o rank de cada Social Link. Abre saves da Steam (descriptografados e criptografados de novo para você). Verificado em saves de exemplo públicos
 
 Game screen: your PMC's level, experience, skills, trader standing, health and the roubles, dollars and euros stacks in the stash. The profile is a plain JSON file. Checked on a public profile
 = Tela do jogo: o nível, experiência, habilidades, reputação com comerciantes, saúde da sua PMC e as pilhas de rublos, dólares e euros no baú. O perfil é um arquivo JSON simples. Verificado em um perfil público
@@ -29614,6 +29733,9 @@ the first bytes ({0})
 the original save
 = o save original
 
+the file is marked read-only. Turn that off in the file's properties, then try again
+= o arquivo está marcado como somente leitura. Desative isso nas propriedades do arquivo e tente de novo
+
 the written file read back differently from what was written
 = o arquivo gravado foi lido de volta diferente do que foi gravado
 
@@ -29831,8 +29953,8 @@ A character save (1.sav, 2.sav …) from Documents\\My Games\\Borderlands 4\\Sav
 Alyx as saved in the current map. The save's description in the game's Load menu (its health, resin and ammo) is written when the game saves, so it shows the old numbers until you save again.
 = Alyx como salva no mapa atual. A descrição do save no menu Carregar do jogo (saúde, resina e munição) é escrita quando o jogo salva, então mostra os números antigos até você salvar de novo.
 
-Big sections show their first few thousand values; your own country is shown in full. \n         The game may stop awarding achievements for an edited ironman campaign.
-= As seções grandes mostram seus primeiros milhares de valores; o seu próprio país é mostrado por inteiro. \n         O jogo pode parar de conceder conquistas em uma campanha ironman editada.
+Big sections show their first few thousand values; your own country is shown in full. The game may stop awarding achievements for an edited ironman campaign.
+= As seções grandes mostram seus primeiros milhares de valores; o seu próprio país é mostrado por inteiro. O jogo pode parar de conceder conquistas em uma campanha ironman editada.
 
 Bonus stat {0}
 = Bônus de atributo {0}
@@ -29840,17 +29962,11 @@ Bonus stat {0}
 Broken
 = Quebrado
 
-Checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats; empty bag slots \n         move to the end like in the game. Close the game in your emulator before saving, and don't load a save state afterwards.
-= Os checksums são corrigidos automaticamente. Mudar o nível de um Pokémon também define sua experiência e atributos; espaços vazios da mochila \n         vão para o fim, como no jogo. Feche o jogo no emulador antes de salvar e não carregue um save state depois.
-
 Chuck's level, PP, money and the five level-up stats. The checksum is updated when you save.
 = Nível, PP, dinheiro e os cinco atributos de subida de nível do Chuck. O checksum é atualizado ao salvar.
 
 Close Cairn (or go back to its title screen) before saving: the game keeps the slot file locked while a climb is loaded. Added items go at the bottom of the bag; “Shake up bag” in the game settles them.
 = Feche o Cairn (ou volte à tela de título) antes de salvar: o jogo mantém o arquivo do slot bloqueado enquanto uma escalada está carregada. Os itens adicionados vão para o fim da mochila; “Shake up bag” no jogo os arruma.
-
-Close OpenXcom first. Saving rewrites the data part of the file, so its comments and spacing are not kept. \n         The money is Funds > Current; the soldiers of every base are in one list, each with the name of its base.
-= Feche o OpenXcom primeiro. Salvar reescreve a parte de dados do arquivo, então os comentários e o espaçamento não são mantidos. \n         O dinheiro é Funds > Current; os soldados de todas as bases ficam em uma só lista, cada um com o nome da sua base.
 
 Close Terraria (or at least go back to the title screen) before saving, or the game will overwrite your edit.
 = Feche o Terraria (ou ao menos volte à tela de título) antes de salvar, ou o jogo vai sobrescrever sua edição.
@@ -29879,9 +29995,6 @@ Close the emulator first. Star bits are kept per course; a course's six stars an
 Close the emulator first. Strength, defense and the other derived stats are worked out by the game from level and equipment, so they're not shown. Each slot's sum is rewritten on save.
 = Feche o emulador primeiro. Força, defesa e os outros atributos derivados são calculados pelo jogo a partir do nível e do equipamento, então não são mostrados. A soma de cada slot é reescrita ao salvar.
 
-Close the game (and DOSBox) first. The game's money is a signed 32-bit number: keep it well under 2,000,000,000, \n         because monthly income is added to it and a total past the limit wraps around.
-= Feche o jogo (e o DOSBox) primeiro. O dinheiro do jogo é um número de 32 bits com sinal: mantenha-o bem abaixo de 2.000.000.000, \n         pois a renda mensal é somada a ele e um total acima do limite dá a volta.
-
 Close the game and turn off Ubisoft Connect cloud saves first. Followers raise your level; each number is stored in only as many bytes as it needs, so a small value can be raised only up to 255 or 65,535 until the game itself saves a bigger one; research points are only saved while you have some unspent.
 = Feche o jogo e desative os saves na nuvem da Ubisoft Connect primeiro. Seguidores aumentam seu nível; cada número é guardado em apenas os bytes de que precisa, então um valor pequeno só pode subir até 255 ou 65.535 até o próprio jogo salvar um maior; os pontos de pesquisa só são salvos enquanto você tem algum sem gastar.
 
@@ -29899,9 +30012,6 @@ Close the game first. Cash is in cents (500000 is $5,000). The level is stored c
 
 Close the game first. Cash is in cents (500000 is $5,000). The save's checksum is rewritten. Changing the respect level alone doesn't change the respect the game thinks you have earned, so set total respect with it.
 = Feche o jogo primeiro. O dinheiro está em centavos (500000 é $5.000). O checksum do save é reescrito. Mudar só o nível de respeito não muda o respeito que o jogo acha que você ganhou, então defina o respeito total junto.
-
-Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). \n         The park's chunk is unpacked and packed again on save, with the file's sum written right.
-= Feche o jogo primeiro. Dinheiro, empréstimo e taxas estão em unidades inteiras da moeda com uma casa decimal (o jogo guarda décimos). \n         O bloco do parque é descompactado e compactado de novo ao salvar, com a soma do arquivo gravada corretamente.
 
 Close the game first. Edit a copy of a SAVEn.GAM, then load it in the game. The treasury and research points are the values the game itself keeps.
 = Feche o jogo primeiro. Edite uma cópia de um SAVEn.GAM e depois carregue-a no jogo. O tesouro e os pontos de pesquisa são os valores que o próprio jogo guarda.
@@ -29981,38 +30091,17 @@ Each of the four playable characters' money (it is kept apart), experience, skil
 Each slot's checksum is updated when you save. Max HP/MP are recalculated by the game from level and equipment when needed.
 = O checksum de cada slot é atualizado ao salvar. O HP/MP máximo é recalculado pelo jogo a partir do nível e do equipamento quando necessário.
 
-Edits go into the newest of the two copies the game keeps, and checksums are fixed automatically. \n         Changing a Pokémon's level also sets its experience and stats. Close the game in your emulator before saving, \n         and don't load a save state afterwards (that would overwrite the edit).
-= As edições vão para a mais nova das duas cópias que o jogo mantém, e os checksums são corrigidos automaticamente. \n         Mudar o nível de um Pokémon também define sua experiência e atributos. Feche o jogo no emulador antes de salvar \n         e não carregue um save state depois (isso sobrescreveria a edição).
-
-Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `driver_player`. \n         Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.
-= Save do Euro Truck Simulator 2 / American Truck Simulator. O dinheiro está em `bank`, experiência e habilidades em `driver_player`. \n         Floats escritos como `&3f000000` são mostrados como números. Salvo de novo na forma empacotada do próprio jogo quando veio empacotado. Desative o Steam Cloud primeiro, ou o save antigo pode voltar.
-
-Every saved game in game.sav (newest first): XP, hacksilver and resources, the equipment each one owns, and \n         equipment to add at its base level. Pick the save by its title and date; the slot number can differ from the \n         game's list.
-= Cada jogo salvo em game.sav (o mais novo primeiro): XP, hacksilver e recursos, o equipamento que cada um possui e \n         equipamento a adicionar em seu nível base. Escolha o save pelo título e data; o número do slot pode diferir \n         da lista do jogo.
-
-Every saved object's numbers, by class (money is in Group › Main › Cash). Text and links between \n         objects are shown but not changed.
-= Os números de cada objeto salvo, por classe (o dinheiro está em Group › Main › Cash). Textos e vínculos entre \n         objetos são mostrados, mas não alterados.
-
-Fields whose names aren't known yet show as #hash. Numbers, ticks and choices can be edited; \n         use Tools › Compare with another save to find a value you know.
-= Campos cujos nomes ainda não são conhecidos aparecem como #hash. Números, ticks e escolhas podem ser editados; \n         use Ferramentas › Comparar com outro save para encontrar um valor que você conhece.
-
 Food, seafood and crafting materials (up to 999 each), the valuables (virtue, tokens, tickets), ammunition, style experience and training orbs. The wrapper's checksum is rewritten.
 = Comida, frutos do mar e materiais de criação (até 999 cada), os valiosos (virtude, fichas, bilhetes), munição, experiência de estilo e orbes de treino. O checksum do invólucro é reescrito.
 
 Frank's level, PP, maximum health and skills. The block checksums are updated when you save.
 = Nível, PP, saúde máxima e habilidades do Frank. Os checksums dos blocos são atualizados ao salvar.
 
-Frank's level, PP, money and the five level-up stats (the load screen's copy is kept in step). The \n         checksums are updated when you save.
-= Nível, PP, dinheiro e os cinco atributos de subida de nível do Frank (a cópia da tela de carregar é mantida em sincronia). Os \n         checksums são atualizados ao salvar.
-
 GAMEDATA slot files from Documents\\KoeiTecmo\\A18\\SAVEDATA (the original 2017 release). Cole; item qualities and recipes are left alone.
 = Arquivos de slot GAMEDATA de Documents\\KoeiTecmo\\A18\\SAVEDATA (o lançamento original de 2017). Cole; qualidades de itens e receitas ficam intactas.
 
 GAMEDATA00 to GAMEDATA30 from Documents\\KoeiTecmo\\A17\\SAVEDATA (the original 2017 release). Cole and Tess exchange tickets; item qualities and recipes are left alone.
 = GAMEDATA00 a GAMEDATA30 de Documents\\KoeiTecmo\\A17\\SAVEDATA (o lançamento original de 2017). Cole e Tess trocam bilhetes; qualidades de itens e receitas ficam intactas.
-
-GLOBALVARS.res: the story's global flags and numbers (who you saved, light and dark side choices, quest steps), by the game's own names. \n         Changing one doesn't replay the scene behind it, and flags that contradict each other can confuse later dialogue.
-= GLOBALVARS.res: as flags e números globais da história (quem você salvou, escolhas do lado luz e trevas, etapas de missões), pelos nomes do próprio jogo. \n         Mudar um não reproduz de novo a cena por trás dele, e flags que se contradizem podem confundir diálogos posteriores.
 
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\\userdata\\<account>\\311340\\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = Tela do jogo: GMP (e a carteira da FOB), pontos de heroísmo e demônio, todos os membros da equipe da Mother Base (rank, habilidade, seção, moral, proficiência, bônus de atributo; botões para promover todos a S++ e moral máxima), estoques de recursos com um botão Max crafting materials, um botão para abrir todas as seções da Mother Base e os contadores da Mother Base e de estatísticas gerais; todas as outras variáveis do save estão na Árvore com os nomes de variável do próprio jogo. A criptografia e o checksum do save são refeitos ao gravar. Os saves do Ground Zeroes (mgsv_gz_save_data_gl_en0/1 em Steam\\userdata\\<account>\\311340\\remote) são descriptografados para a visualização hexadecimal, com o checksum refeito ao gravar. Testado em um save real
@@ -30071,15 +30160,6 @@ Some abilities grow stronger with these totals, such as Frog Drop with frogs cau
 Gil, ability points, medals, each character's experience waiting to be banked (spend it by resting) and item amounts. Levels, HP and stats are shown; the game works them out from experience.
 = Gil, pontos de habilidade, medalhas, a experiência de cada personagem esperando para ser acumulada (gaste-a descansando) e quantidades de itens. Níveis, HP e atributos são mostrados; o jogo os calcula a partir da experiência.
 
-Gil, items, key items, every character's and aeon's HP, MP, stats, abilities and overdrives, and the Monster Arena captures. \n         The checksum is updated when you save.
-= Gil, itens, itens-chave, HP, MP, atributos, habilidades e overdrives de cada personagem e aeon, e as capturas da Monster Arena. \n         O checksum é atualizado ao salvar.
-
-Gil, the inventory and materia (add, remove and change amounts), party levels, HP, MP and experience. The game \n         may recalculate max HP and MP from level and equipment when it loads. Weapons aren't listed.
-= Gil, o inventário e as materias (adicionar, remover e mudar quantidades), níveis, HP, MP e experiência do grupo. O jogo \n         pode recalcular o HP e MP máximos a partir do nível e do equipamento ao carregar. As armas não são listadas.
-
-HQ resources and soldiers (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base \n         value together. Values the game left at their default aren't written in the save, so they can't be changed here.
-= Os recursos e soldados da QG (rank, abates, missões, atributos) podem ser alterados. Um atributo define seu valor atual, máximo e base \n         juntos. Valores que o jogo deixou no padrão não são gravados no save, então não podem ser alterados aqui.
-
 Kiryu's and Majima's money and CP, the takings waiting in the real estate and cabaret businesses, and the difficulty.
 = Dinheiro e CP de Kiryu e Majima, a féria esperando nos negócios imobiliários e de cabaré, e a dificuldade.
 
@@ -30089,23 +30169,14 @@ Kiryu's money and the experience he hasn't spent yet.
 Kiryu's money, the hostess club's money and his experience. The save has no checksum; close the game first.
 = Dinheiro de Kiryu, dinheiro do clube de hostess e sua experiência. O save não tem checksum; feche o jogo primeiro.
 
-Level, experience, fame, gold, unspent points, the four stats, health, mana and item stacks. The save is \n         scrambled again and its checksum updated when you save.
-= Nível, experiência, fama, ouro, pontos não gastos, os quatro atributos, saúde, mana e pilhas de itens. O save é \n         embaralhado de novo e seu checksum atualizado ao salvar.
-
 Level, experience, gold, attributes, unspent points and skill points; the file's size and checksum are fixed when you save. Gold can be at most 10,000 × level on the character.
 = Nível, experiência, ouro, atributos, pontos não gastos e pontos de habilidade; o tamanho e o checksum do arquivo são corrigidos ao salvar. O ouro pode ser no máximo 10.000 × o nível do personagem.
-
-Level, experience, money, unspent points, the five attributes and skill levels (skills show the game's \n         internal record names). This file has no checksum; values are changed in place.
-= Nível, experiência, dinheiro, pontos não gastos, os cinco atributos e níveis de habilidade (as habilidades mostram os \n         nomes de registro internos do jogo). Este arquivo não tem checksum; os valores são alterados no lugar.
 
 Level, gold, attributes, skills, base health and carried items of an Oblivion .ess save. Checked on public saves. Back up the save first.
 = Nível, ouro, atributos, habilidades, saúde base e itens carregados de um save .ess do Oblivion. Faça um backup do save antes.
 
 Level, gold, attributes, skills, health, fatigue, magicka and the inventory counts of a Morrowind .ess save. Checked on public saves. Back up the save first.
 = Nível, ouro, atributos, habilidades, saúde, fadiga, magicka e as contagens do inventário de um save .ess do Morrowind. Faça um backup do save antes.
-
-Military-grade rounds (the metro's money) and the ammunition Artyom carries at the start of this level. \n         The level's own save (the auto save) keeps the current state.
-= Balas de uso militar (o dinheiro do metrô) e a munição que Artyom carrega no início deste nível. \n         O save do próprio nível (o auto save) mantém o estado atual.
 
 Mira, DP, medals, Sepith, play time, difficulty, every character's stats and the bonding values. Both checksums are updated when you save.
 = Mira, DP, medalhas, Sepith, tempo de jogo, dificuldade, os atributos de cada personagem e os valores de vínculo. Os dois checksums são atualizados ao salvar.
@@ -30119,26 +30190,11 @@ Money, experience and skill orbs for each of the five playable characters. The s
 Money, health, rune points, the base attributes, order points, tourists, lumber, material stone and fertilizer. The save's CRC is written again on save.
 = Dinheiro, saúde, pontos de runa, os atributos base, pontos de ordem, turistas, madeira, pedra de material e fertilizante. O CRC do save é gravado de novo ao salvar.
 
-Money, level, experience, unspent points, attributes, skill ranks and item stacks. Skills and items show the \n         game's internal record names (the real names are in the game's own database). The save is encrypted again \n         and its checksums updated when you save.
-= Dinheiro, nível, experiência, pontos não gastos, atributos, ranks de habilidade e pilhas de itens. Habilidades e itens mostram os \n         nomes de registro internos do jogo (os nomes reais estão no banco de dados do próprio jogo). O save é criptografado de novo \n         e seus checksums atualizados ao salvar.
-
 Numbers and ticks of every saved object can be edited (soldier stats, money…); names and other text are shown as they are.
 = Números e ticks de cada objeto salvo podem ser editados (atributos de soldados, dinheiro…); nomes e outros textos são mostrados como estão.
 
 One squad of a Kenshi save (a file in the save's platoon folder). The player's squads are the files named after your faction, "Nameless" unless you renamed it.
 = Um esquadrão de um save do Kenshi (um arquivo na pasta platoon do save). Os esquadrões do jogador são os arquivos com o nome da sua facção, “Nameless” a menos que você a tenha renomeado.
-
-PARTYTABLE.res: credits, party XP and (KOTOR II) influence, components and chemicals. The player and the party \n         members' stats are in SAVEGAME.sav in the same folder.
-= PARTYTABLE.res: créditos, XP do grupo e (KOTOR II) influência, componentes e substâncias químicas. O jogador e os atributos dos \n         membros do grupo estão em SAVEGAME.sav na mesma pasta.
-
-Ryder's credits, crafting materials and research data, and each squad member's level and \n         skill points. A level change is copied to the member's progression data too.
-= Créditos, materiais de criação e dados de pesquisa de Ryder, e o nível e os \n         pontos de habilidade de cada membro do esquadrão. Uma mudança de nível é copiada também para os dados de progressão do membro.
-
-SAVEGAME.sav: the player and the party members. Credits, party XP, influence, components and chemicals are in \n         PARTYTABLE.res in the same folder.
-= SAVEGAME.sav: o jogador e os membros do grupo. Créditos, XP do grupo, influência, componentes e substâncias químicas estão em \n         PARTYTABLE.res na mesma pasta.
-
-Shepard, resources and the squad from player.sav. Paragon and Renegade live in state.sav \n         (pick it from the archive's entries).
-= Shepard, recursos e o esquadrão de player.sav. Paragon e Renegade ficam em state.sav \n         (escolha-o nas entradas do arquivo).
 
 Silver Eagles, salts and lockpicks, and the infusion levels you've picked (a kind you've never picked has no entry yet). The save's MD5 is written again on save.
 = Silver Eagles, sais e gazuas, e os níveis de infusão que você escolheu (um tipo que você nunca escolheu ainda não tem entrada). O MD5 do save é gravado de novo ao salvar.
@@ -30148,15 +30204,6 @@ Sims are listed by their file name (user00012 is Characters\\User00012.iff, whic
 
 Sims are listed by their id; their names are in the character files. Edited parts are stored uncompressed when you save. Change the file while the game is closed.
 = Os Sims são listados pelo id; seus nomes estão nos arquivos de personagem. As partes editadas são guardadas sem compactação ao salvar. Altere o arquivo com o jogo fechado.
-
-Skill tree levels (every copy the save keeps is changed together). The game may recalculate a level \n         from the points earned in that tree.
-= Níveis da árvore de habilidades (todas as cópias que o save mantém são alteradas juntas). O jogo pode recalcular um nível \n         a partir dos pontos ganhos naquela árvore.
-
-Terra tokens, terraformation levels, your gauges, the game settings and the raw materials in your backpack. \n         Every item takes one backpack slot, so a material count can't go past the free slots. Close the game before saving.
-= Terra tokens, níveis de terraformação, seus medidores, as configurações do jogo e as matérias-primas da sua mochila. \n         Cada item ocupa um slot da mochila, então a quantidade de um material não pode passar dos slots livres. Feche o jogo antes de salvar.
-
-The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, and whose turn it is \n         can be changed (as hotseat and Play Your Damn Turn games do). Gold, faith and the map are in the packed part of the save, which isn't mapped.
-= As configurações do jogo e suas civilizações. Cada civilização pode ser entregue a um jogador humano ou à IA, e de quem é o turno \n         pode ser alterado (como nos jogos hotseat e Play Your Damn Turn). Ouro, fé e o mapa estão na parte empacotada do save, que não foi mapeada.
 
 The player as saved in the current map. Values that are zero (no armour, an empty magazine) aren't stored by the game, so they can't be set here.
 = O jogador como salvo no mapa atual. Valores zero (sem armadura, pente vazio) não são guardados pelo jogo, então não podem ser definidos aqui.
@@ -30170,21 +30217,11 @@ The player faction's cats. Each squad's characters (stats, health) are in the sa
 This character comes from an early-access version of Starbound (before 1.0); the game converts it when it loads, and the screen shows only what that older layout has.
 = Este personagem vem de uma versão de acesso antecipado do Starbound (antes da 1.0); o jogo o converte ao carregar, e a tela mostra só o que aquele layout antigo tem.
 
-Variables are named by the hash of their Lua name; the few the Player screen uses are named. \n         The save's MD5 and encryption are redone on save. Turn off Steam Cloud first, and edit the file the game reads (in 311340\\remote for the PC version), not only the backup copy.
-= As variáveis são nomeadas pelo hash do seu nome em Lua; as poucas que a tela Jogador usa têm nome. \n         O MD5 e a criptografia do save são refeitos ao salvar. Desative o Steam Cloud primeiro e edite o arquivo que o jogo lê (em 311340\\remote na versão de PC), não só a cópia de backup.
-
-XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources, Yggdrasil's dew, health and rage, \n         the level of each piece of equipment, and new pieces to add (campaign saves).
-= XP de Kratos, Atreus e Freya, hacksilver e as outras moedas, recursos, orvalho de Yggdrasil, saúde e fúria, \n         o nível de cada peça de equipamento e novas peças a adicionar (saves de campanha).
-
 YAML: saving rewrites the file, so comments and custom formatting are not kept.
 = YAML: salvar reescreve o arquivo, então comentários e formatação personalizada não são mantidos.
 
-
 Yen, level, experience, social stats, the Persona slots in use and every item count. The matching .BINslot file's checksum is updated when you save. Key items are left out (the game needs a flag as well).
 = Ienes, nível, experiência, atributos sociais, os slots de Persona em uso e a contagem de cada item. O checksum do arquivo .BINslot correspondente é atualizado ao salvar. Os itens-chave ficam de fora (o jogo precisa também de uma flag).
-
-Yen, party HP, SP, level and experience, social stats and Social Link ranks. A value the game left at zero has no record in the file and is not listed.
-= Ienes, HP do grupo, SP, nível e experiência, atributos sociais e ranks de Social Link. Um valor que o jogo deixou em zero não tem registro no arquivo e não é listado.
 
 pifo.ifo: the player as this auto-save keeps it (the game loads the player from here).
 = pifo.ifo: o jogador como este auto save o mantém (o jogo carrega o jogador daqui).
@@ -33438,6 +33475,24 @@ Game screen: red and gold orbs. The save is decrypted with the game's key and it
 = Tela do jogo: orbes vermelhos e dourados. O save é descriptografado com a chave do jogo e sua soma de verificação refeita ao salvar; edite offline (o jogo tem recursos online). Verificado em um save público
 
 # Monster Hunter: World
+Item pouch (hunter 1)
+= Bolsa de itens (caçador 1)
+
+Ammo pouch (hunter 1)
+= Bolsa de munição (caçador 1)
+
+Item pouch (hunter 2)
+= Bolsa de itens (caçador 2)
+
+Ammo pouch (hunter 2)
+= Bolsa de munição (caçador 2)
+
+Item pouch (hunter 3)
+= Bolsa de itens (caçador 3)
+
+Ammo pouch (hunter 3)
+= Bolsa de munição (caçador 3)
+
 Ammo box (hunter 1)
 = Caixa de munição (caçador 1)
 
@@ -33483,8 +33538,8 @@ Hunter 2
 Hunter 3
 = Caçador 3
 
-Game screen: each hunter's zenny and research points and the stacks in the item, ammo, material and decoration boxes, from SAVEDATA1000 (the encryption is undone and redone with the signature). Saves from before Iceborne only: saves written since Iceborne are not supported yet. Checked on a public save
-= Tela do jogo: zenny e pontos de pesquisa de cada caçador e as pilhas nas caixas de itens, munição, materiais e joias, do SAVEDATA1000 (a criptografia é removida e refeita com a assinatura). Só saves de antes de Iceborne: os gravados desde Iceborne ainda não são suportados. Verificado em um save público
+Game screen: each hunter's zenny and research points, the stacks in the item, ammo, material and decoration boxes, and the item and ammo pouches, from SAVEDATA1000. Only saves from before Iceborne open; saves written since Iceborne are not supported yet
+= Tela do jogo: zenny e pontos de pesquisa de cada caçador, as pilhas nas caixas de itens, munição, materiais e joias, e as bolsas de itens e munição, de SAVEDATA1000. Só abrem saves anteriores a Iceborne; os gravados desde Iceborne ainda não são suportados
 
 HR points
 = Pontos de RC
@@ -33495,8 +33550,8 @@ Hunter rank
 Zenny
 = Zenny
 
-SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Iceborne (decrypted, then encrypted and signed again on save); saves written since Iceborne are not supported yet. The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999). Ranks, pouches, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
-= SAVEDATA1000 em Steam\userdata\<account>\582010\remote, de antes de Iceborne (descriptografado e, ao salvar, criptografado e assinado de novo); saves gravados desde Iceborne ainda não são suportados. Zenny e pontos de pesquisa de cada caçador e as pilhas nas caixas de itens, munição, materiais e joias (de 1 a 9.999). Ranks, bolsas, equipamentos e o resto ficam na Árvore. Feche o jogo antes e deixe o Steam Cloud terminar de sincronizar, senão ele pode pôr a própria cópia de volta. Outros jogadores veem seu caçador online, então use valores que o jogo poderia dar.
+SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Iceborne (decrypted, then encrypted and signed again on save); saves written since Iceborne are not supported yet. The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999) and in the item and ammo pouches (up to the carry limit). Ranks, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
+= SAVEDATA1000 em Steam\userdata\<account>\582010\remote, de antes de Iceborne (descriptografado e, ao salvar, criptografado e assinado de novo); saves gravados desde Iceborne ainda não são suportados. Zenny e pontos de pesquisa de cada caçador e as pilhas nas caixas de itens, munição, materiais e joias (de 1 a 9.999) e nas bolsas de itens e munição (até o limite de transporte). Ranks, equipamentos e o resto ficam na Árvore. Feche o jogo antes e deixe o Steam Cloud terminar de sincronizar, senão ele pode pôr a própria cópia de volta. Outros jogadores veem seu caçador online, então use valores que o jogo poderia dar.
 
 # 7 Days to Die
 <id>.ttp from %APPDATA%\\7DaysToDie\\Saves\\<world>\\<save>\\Player (on a server, in its Saves folder). The player level, unspent skill points and the five attributes (1 to 10), read from the progression block; checked on player files of versions 1.0 to 2.x (file versions 55 and 57). Perks, books, inventory and the rest stay in the Tree. Close the game or stop the server first; on servers that use EasyAntiCheat, change only your own worlds.
@@ -33506,8 +33561,11 @@ Game screen: the player level, unspent skill points and the five attributes from
 = Tela do jogo: o nível do jogador, os pontos de habilidade não gastos e os cinco atributos de um arquivo de jogador .ttp (só o bloco de progresso é lido e alterado no lugar, então o resto do arquivo fica como estava). Verificado em arquivos de jogador públicos das versões 1.0 a 2.x
 
 # Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
-data001Slot.bin from Steam\\userdata\\<account>\\2246340\\remote\\win64_save (opened with your Steam account and encrypted again on save). Each hunter's zenny, Guild Points and Hunter Rank points, and the items in each hunter's item box. Hunter Rank follows from the points when the game loads. Close the game and turn Steam Cloud off for the game first.
-= data001Slot.bin de Steam\userdata\<account>\2246340\remote\win64_save (aberto com sua conta Steam e criptografado de novo ao salvar). Zenny, Pontos da Guilda e pontos de Posto de Caçador de cada caçador, e os itens da caixa de itens de cada caçador. O Posto de Caçador vem dos pontos quando o jogo carrega. Feche o jogo e desative o Steam Cloud para o jogo antes.
+Raises every crafting material in the item box to 9,999, the most the box holds of one item. Only materials already in the box are raised. Consumables, ammo, trade-in goods and collaboration items stay as they are.
+= Eleva cada material de criação do baú a 9.999, o máximo de um item. Só aumentam os materiais que já estão no baú. Consumíveis, munição, itens de venda e itens de colaboração ficam como estão.
+
+data001Slot.bin from Steam\\userdata\\<account>\\2246340\\remote\\win64_save (opened with your Steam account and encrypted again on save). Each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box, item pouch and decorations. Hunter Rank follows from the points when the game loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin de Steam\userdata\<account>\2246340\remote\win64_save (aberto com sua conta Steam e criptografado de novo ao salvar). Zenny, Pontos da Guilda e pontos de Posto de Caçador de cada caçador, e a caixa de itens, a bolsa de itens e as joias de cada caçador. O Posto de Caçador vem dos pontos quando o jogo carrega. Feche o jogo e desative o Steam Cloud para o jogo antes.
 
 Item box: hunter 1
 = Caixa de itens: caçador 1
@@ -33527,8 +33585,8 @@ Guild Points
 Hunter Rank points
 = Pontos de PC
 
-data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box, the decoration box and the charms in the equipment box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
-= data001Slot.bin to data003Slot.bin (um caçador cada) de Steam\userdata\<account>\1446780\remote\win64_save (abertos com sua conta Steam e criptografados de novo ao salvar). Zenny, Pontos Kamura, Posto de Caçador, Posto de Mestre e nível de Pesquisa de Anomalias com seus pontos, a caixa de itens, a caixa de joias e os amuletos da caixa de equipamento. Um posto acima do que seu progresso de missões liberou é reduzido de novo pelo jogo ao carregar. Feche o jogo e desative o Steam Cloud para o jogo antes.
+data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box and pouch, armour upgrade levels, decorations and charms. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin to data003Slot.bin (um caçador cada) de Steam\userdata\<account>\1446780\remote\win64_save (abertos com sua conta Steam e criptografados de novo ao salvar). Zenny, Pontos Kamura, Posto de Caçador, Posto de Mestre e nível de Pesquisa de Anomalias com seus pontos, o baú e a bolsa de itens, os níveis das armaduras, as joias e os amuletos. Um posto acima do que seu progresso de missões liberou é reduzido de novo pelo jogo ao carregar. Feche o jogo e desative o Steam Cloud para o jogo antes.
 
 Kamura Points
 = Pontos Kamura
@@ -33569,11 +33627,11 @@ data000.bin (the last save) or data001Slot.bin (the inn save) from Steam\\userda
 Game screen: gold and Rift Crystals. Decrypted with your Steam account (plain and compressed saves) and encrypted again on save. Built from the game's field names; no public save to check it on yet
 = Tela do jogo: ouro e Cristais da Fenda. Descriptografado com sua conta Steam (salvamentos normais e compactados) e criptografado de novo ao salvar. Feita a partir dos nomes de campo do jogo; ainda sem salvamento público para conferir
 
-Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box with item names, the decoration box (counts by name, add new decorations) and the charms in the equipment box (both skills and their levels, slots). Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save
-= Tela do jogo: zenny, Pontos Kamura, Posto de Caçador, Posto de Mestre e nível de Pesquisa de Anomalias com seus pontos, a caixa de itens com nomes, a caixa de joias (quantidades por nome, adicionar joias novas) e os amuletos da caixa de equipamento (as duas habilidades com seus níveis, slots). Descriptografado com sua conta Steam e criptografado de novo ao salvar; salvamentos de antes da atualização de 2023, que não são criptografados, também abrem. Conferida em um salvamento público
+Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box by name with items you can add and a Max crafting materials button, pouch counts, armour upgrade levels, the decoration box and the charms in the equipment box, which you can also add. Encrypted saves open with your Steam account; saves from before the 2023 update open without it
+= Tela do jogo: zenny, Pontos de Kamura, Posto de Caçador, Posto de Mestre e nível de Pesquisa de Anomalias com seus pontos, a caixa de itens por nome com itens que você pode adicionar e um botão para maximizar os materiais de fabricação, quantidades da bolsa, níveis de melhoria da armadura, a caixa de joias e os talismãs da caixa de equipamentos, que você também pode adicionar. Saves criptografados abrem com sua conta Steam; os anteriores à atualização de 2023 abrem sem ela
 
-Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save
-= Tela do jogo: zenny, Pontos da Guilda e pontos de Posto de Caçador de cada caçador, e a caixa de itens de cada caçador com nomes. Descriptografado com sua conta Steam e criptografado de novo ao salvar. Conferida em um salvamento modelo público
+Game screen: each hunter's zenny, Guild Points and Hunter Rank points, the item box by name with items you can add, pouch counts, and the decorations each hunter owns, which you can also add. Encrypted saves open with your Steam account
+= Tela do jogo: zenny, Pontos da Guilda e pontos de Posto de Caçador de cada caçador, a caixa de itens por nome com itens que você pode adicionar, quantidades da bolsa e as joias de cada caçador, que você também pode adicionar. Saves criptografados abrem com sua conta Steam
 
 Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save
 = Tela do jogo: pesetas, espinélios e as quantidades de tudo na maleta, por nome (armas, munição, ervas, tesouros, itens-chave e amuletos). Descriptografado com sua conta Steam e criptografado de novo ao salvar (verificado byte a byte em um arquivo de teste público). Verificado em um save público
@@ -37133,9 +37191,6 @@ Unlock base game bonfires
 Unlock DLC bonfires
 = Desbloquear fogueiras da DLC
 
-A ticked area has all its bonfires lit, so you can warp to them. Areas marked (DLC) need the DLC. An area with only some bonfires lit shows unticked.
-= Uma área marcada tem todas as fogueiras acesas, então você pode viajar até elas. As áreas marcadas com (DLC) exigem a DLC. Uma área com apenas algumas fogueiras acesas aparece desmarcada.
-
 A ticked boss is marked defeated: the fight is gone and its rewards and story steps don't happen, so quests that wait for a boss can get stuck. Unticking brings the boss back to fight again.
 = Um chefe marcado conta como derrotado: a luta some, as recompensas e os passos da história não acontecem, então missões que esperam por um chefe podem travar. Desmarcar traz o chefe de volta para lutar de novo.
 
@@ -38094,12 +38149,6 @@ Skill {0}
 Personas, traits and skills
 = Personas, características e habilidades
 
-Changing a Persona's name leaves its level, stats, skills and trait as they are: set those as well. Names, skills and traits come from the game's own tables.
-= Trocar uma Persona não muda o nível, os atributos, as habilidades nem a característica: ajuste-os também. Os nomes, habilidades e características vêm das tabelas do próprio jogo.
-
-Game screen: money, social stats, Confidant ranks and the count of every item by name, and for Joker and each party member the HP, SP, levels, experience and stats of their Personas, with each Persona, its trait and its eight skills chosen by name from lists (Joker's own Personas included). The encrypted, compressed save is opened and packed again with its checksums kept right. Checked on public saves
-= Tela do jogo: dinheiro, atributos sociais, níveis de confidentes e a quantidade de cada item pelo nome e, para Joker e cada membro do grupo, PV, PS, níveis, experiência e atributos das suas Personas, com cada Persona, sua característica e suas oito habilidades escolhidas pelo nome em listas (inclusive as Personas do próprio Joker). O save criptografado e comprimido é aberto e empacotado de novo com as somas de verificação corretas. Verificado em saves públicos
-
 # src/game_ui/screens2.rs (Diablo II items)
 Where
 = Local
@@ -38283,7 +38332,6 @@ Training manuals
 
 Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up.
 = Tela do jogo: dinheiro, renome e a quantidade de cada item por nome nas abas do inventário (com um botão «Maximizar tudo» por aba, nunca para itens-chave) e os pontos de motivação de Bravura, Conhecimento e Liderança. A criptografia do save é removida e recolocada. O renome só muda o posto e a capacidade de habilidades, não as recompensas de uma promoção de verdade.
-
 
 # src/game_ui/stellaris.rs
 
@@ -38470,14 +38518,8 @@ Personas
 {0} weapons
 = Armas de {0}
 
-Level and experience aren't worked out from each other, so change both. A Persona's skills are the eight it has learned now; the game still teaches it the rest as it levels.
-= Nível e experiência não são calculados um a partir do outro, então altere os dois. As habilidades de uma Persona são as oito que ela aprendeu agora; o jogo ensina o resto conforme ela sobe de nível.
-
 The count of each item you can carry, from 0 to 99. Key items are left out.
 = A quantidade de cada item que você pode carregar, de 0 a 99. Itens-chave ficam de fora.
-
-Yen, level, experience, social stats, the Persona slots in use (level, experience, stats, skills) and the item counts. The matching .binslot file's checksum is updated when you save. Key items are left out.
-= Ienes, nível, experiência, atributos sociais, os espaços de Persona em uso (nível, experiência, atributos, habilidades) e as quantidades de itens. A soma de verificação do arquivo .binslot correspondente é atualizada ao salvar. Itens-chave ficam de fora.
 
 # src/game_ui/stellaris.rs
 
@@ -38553,7 +38595,6 @@ Add this body to the system
 {0} deposits
 = {0} depósitos
 
-
 # src/game_ui/stellaris.rs
 
 Add a deposit
@@ -38577,12 +38618,10 @@ New: {0}
 Type a new name; it is kept when you leave the field.
 = Digite um novo nome; ele é mantido quando você sai do campo.
 
-
 # src/game_ui/stellaris.rs
 
 Body:
 = Corpo:
-
 
 # src/game_ui/stellaris.rs
 
@@ -38603,7 +38642,6 @@ Cut when you save
 
 Keep this hyperlane
 = Manter esta hiper-rota
-
 
 # src/game_ui/stellaris.rs
 
@@ -38636,7 +38674,6 @@ A colony is offered planet features only: resource deposits are mined from orbit
 
 Resource deposits are mined from orbit; planet features work once the body is colonised.
 = Depósitos de recursos são extraídos da órbita; características planetárias funcionam quando o corpo é colonizado.
-
 
 # src/game_ui/stellaris.rs
 
@@ -38672,7 +38709,6 @@ A new system is written with its star when you save; open the save again to add 
 
 New systems
 = Novos sistemas
-
 
 # src/game_ui/stellaris.rs
 
@@ -38772,7 +38808,6 @@ Weapon skins
 
 Weapon trinkets
 = Berloques de arma
-
 
 # src/game_ui/stellaris.rs
 
@@ -39041,7 +39076,6 @@ This file should hold JSON but couldn't be read as JSON (line {0}, column {1}), 
 Missing a game?
 = Falta algum jogo?
 
-
 # src/formats.rs (notes about games' saves), src/app/home.rs, src/app/palette.rs
 
 No saves were found in the usual places on this computer. If your game keeps them somewhere else, use Open a file… above.
@@ -39230,7 +39264,6 @@ This is an encrypted Capcom (RE Engine) save, but none of the Steam accounts on 
 This save is packed with a compression library that this program doesn't include, and none was found on this computer. It is found automatically when a game that uses it is installed (for example Sekiro or Telltale games); or open the save on a computer that has one.
 = Este save é compactado com uma biblioteca de compressão que este programa não inclui, e nenhuma foi encontrada neste computador. Ela é encontrada sozinha quando um jogo que a usa está instalado (por exemplo Sekiro ou jogos da Telltale); ou abra o save em um computador que a tenha.
 
-
 Game screen: gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The save's gzip blocks are unpacked and packed again with the header and preview kept. Checked on public late-game saves
 = Tela do jogo: ouro, experiência, níveis de atributos e pontos de habilidade do herói e de cada companheiro, e os tamanhos das pilhas dos inventários do grupo e do herói. Os blocos gzip do jogo salvo são descompactados e compactados de novo, mantendo o cabeçalho e a prévia. Verificado em saves públicos de fim de jogo
 
@@ -39274,9 +39307,6 @@ Arrows and bolts
 
 Potions and food
 = Poções e comida
-
-Gold and the number of each carried item can be changed. Skills and perks can't be changed here.
-= O ouro e a quantidade de cada item carregado podem ser alterados. Habilidades e vantagens não podem ser alteradas aqui.
 
 How many of each item the character carries. Items without a name (weapons, armour, books, items from mods) are shown by the game's item number. Quest items are shown but can't be changed.
 = Quantas unidades de cada item o personagem carrega. Itens sem nome (armas, armaduras, livros, itens de mods) são mostrados pelo número de item do jogo. Itens de missão são mostrados, mas não podem ser alterados.
@@ -39436,9 +39466,6 @@ How many of each item you carry (up to 99; outfits 0 or 1). Key items are shown,
 
 Only Confidants already met are listed. Ranks go to 10; ranks the story raises (Igor, Morgana, Caroline and Justine, Mishima, Yoshida and Sae) are shown, not changed. Raising a rank skips its scenes and the abilities they give may not unlock.
 = Só aparecem confidentes já conhecidos. Os níveis vão até 10; os que a história sobe (Igor, Morgana, Caroline e Justine, Mishima, Yoshida e Sae) são mostrados, não alterados. Subir um nível pula suas cenas e as habilidades que elas dão podem não ser liberadas.
-
-Money, social stats, Confidant ranks, item counts, and HP, SP, levels, experience and Persona stats for the Phantom Thieves (a party member's level is their Persona's).
-= Dinheiro, atributos sociais, níveis de confidentes, quantidades de itens, e HP, SP, níveis, experiência e atributos de Persona dos Phantom Thieves (o nível de um membro do grupo é o da sua Persona).
 
 # src/game_ui/fallout3nv.rs
 
@@ -39617,7 +39644,6 @@ The game's settings and its civilisations. Each civilisation can be handed to a 
 Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
 = Passe uma civilização a um humano ou à IA, mude de quem é a vez (em partidas hotseat ou na nuvem quando alguém sai) ou defina o ouro dela. Fé, cidades e unidades ficam na parte compactada do save, ainda não mapeada.
 
-
 Game screen: amrita, gold, the seven attributes, and every item by name: the counts of consumables and materials can be changed, gear is listed with its level. The save is decrypted, its checksum made again and encrypted again. Edit offline only. Checked on a public save
 = Tela do jogo: amrita, ouro, os sete atributos e cada item pelo nome: as quantidades de consumíveis e materiais podem ser alteradas, o equipamento aparece com seu nível. O save é descriptografado, sua soma de verificação refeita e criptografado de novo. Edite apenas offline. Verificado em um save público
 
@@ -39670,13 +39696,6 @@ Enchanting
 
 Each skill's level, 15 to 100. The Skill Increases statistic moves with it; the character's level and perk points don't change.
 = O nível de cada habilidade, de 15 a 100. A estatística "Skill Increases" muda junto; o nível do personagem e os pontos de vantagem não mudam.
-
-Gold, skills and the number of each carried item can be changed. Perks can't be changed here.
-= É possível mudar o ouro, as habilidades e a quantidade de cada item carregado. As vantagens não podem ser mudadas aqui.
-
-Skills can be changed. Items, gold and perks can't be read in this save.
-= As habilidades podem ser mudadas. Itens, ouro e vantagens não podem ser lidos neste save.
-
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves
 = Tela do jogo: guis, progresso da história e histórico de Triple Triad, experiência, PV e bônus de atributos do grupo, toda a magia guardada, as Guardian Forces, a bolsa e as cartas de Triple Triad (também saves da versão de PC de 2000). O save é descompactado e compactado de novo, e o seu CRC é escrito outra vez. Verificado em saves públicos
@@ -39765,7 +39784,6 @@ Each character can hold only their own weapons.
 The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
 = As materias que você carrega e seus AP; 16.777.215 indica dominada. Escolha um tipo em um espaço vazio para adicionar uma materia (ela começa dominada; reduza os AP se quiser).
 
-
 # src/game_ui/survival.rs (Valheim unlocks)
 Biomes
 = Biomas
@@ -39839,7 +39857,6 @@ A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam 
 Company
 = Empresa
 
-
 # src/game_ui/octopath.rs
 
 Job skills
@@ -39905,7 +39922,6 @@ Supers owned
 
 The game's own markers for bosses beaten, shop items unlocked and helpers met. A ticked flag is in the save. Unticking one makes the game treat it as not yet reached, and ticking one the game would only set itself later can skip a scene, so change them only when you know what a flag does.
 = Os marcadores do próprio jogo para chefes derrotados, itens da loja desbloqueados e ajudantes encontrados. Uma marca ativada está no salvamento. Desmarcar uma faz o jogo tratá-la como ainda não alcançada, e marcar uma que o jogo só definiria depois pode pular uma cena; mude-as só se souber o que cada uma faz.
-
 
 Weapons owned
 = Armas que tem
@@ -40011,6 +40027,78 @@ Choose Remove to heal a condition completely (an injury, a disease, an addiction
 
 # src/game_ui/mhrise.rs
 
+Fill the pouch of hunter {0}
+= Encher a bolsa do caçador {0}
+
+Item pouch of hunter {0} ({1})
+= Bolsa de itens do caçador {0} ({1})
+
+Decorations of hunter {0} ({1})
+= Joias do caçador {0} ({1})
+
+Decorations ({0})
+= Joias ({0})
+
+Set how many of each decoration the hunter owns, or add one that isn't there yet.
+= Defina quantas joias de cada tipo o caçador tem ou adicione uma que ainda não esteja lá.
+
+The item box has no free slot left.
+= O baú de itens não tem mais espaço livre.
+
+Item to add
+= Item a adicionar
+
+Puts one of this item in the box. Set the count in the list afterwards.
+= Coloca um deste item no baú. Depois ajuste a quantidade na lista.
+
+Sunbreak items can be added once the save has a Master Rank.
+= Os itens de Sunbreak podem ser adicionados quando o save tem Posto de Mestre.
+
+Item pouch ({0})
+= Bolsa de itens ({0})
+
+Fills every stack in the pouch to the most a hunter can carry of that item.
+= Enche cada pilha da bolsa até o máximo que um caçador pode levar desse item.
+
+Fill the pouch
+= Encher a bolsa
+
+Every stack is already full.
+= Todas as pilhas já estão cheias.
+
+Carry limit
+= Limite
+
+The normal pouch and the ammo and coating pouch. Change what is in them in the game.
+= A bolsa normal e a de munição e revestimentos. Troque o conteúdo delas no jogo.
+
+Armour ({0})
+= Armadura ({0})
+
+Raises every armour piece in the equipment box to its highest level. No zenny or armour spheres are spent.
+= Eleva cada peça de armadura da caixa de equipamento ao nível máximo. Nenhum zenny ou esfera de armadura é gasto.
+
+Upgrade all armour
+= Melhorar toda a armadura
+
+e.g. helm
+= ex.: helm
+
+Highest level
+= Nível máximo
+
+In the game the highest levels open up with your rank.
+= No jogo, os níveis mais altos são liberados conforme seu posto.
+
+Add a charm
+= Adicionar um amuleto
+
+Puts a rarity 7 charm with one skill in a free slot. Set its skills, levels and slots in the list.
+= Coloca um amuleto de raridade 7 com uma habilidade em um espaço livre. Ajuste habilidades, níveis e encaixes na lista.
+
+The equipment box has no free slot left.
+= A caixa de equipamento não tem mais espaço livre.
+
 A skill's level goes from 1 to that skill's highest level. Slots read largest first (3-2-1 is one level 3, one level 2 and one level 1 slot) and can be changed only while no decoration is set in the charm.
 = O nível de uma habilidade vai de 1 ao nível máximo dela. Os slots são lidos do maior para o menor (3-2-1 é um slot de nível 3, um de nível 2 e um de nível 1) e só podem ser mudados enquanto nenhuma joia estiver no amuleto.
 
@@ -40047,7 +40135,6 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 Skill {0} level
 = Nível da habilidade {0}
 
-
 # src/game_ui/ffpr.rs
 
 Arms
@@ -40061,6 +40148,75 @@ Magic and abilities
 
 Learn all magic
 = Aprender todas as magias
+
+Action
+= Ação
+
+Clan points
+= Pontos do clã
+
+Each FFXII_0NN file is one save slot. FFXII_000 is the autosave, which is shown only. The bag holds up to 99 of each thing.
+= Cada arquivo FFXII_0NN é um espaço de salvamento. FFXII_000 é o salvamento automático, apenas exibido. A bolsa comporta até 99 de cada coisa.
+
+FFXII_001 … (one file per slot)
+= FFXII_001 … (um arquivo por espaço)
+
+First job
+= Primeiro job
+
+Second job
+= Segundo job
+
+Gambit setup
+= Configurar gambits
+
+Gambits
+= Gambits
+
+Game screen: gil and clan points, each character's level, experience, license points, stats, jobs, gear, licenses and gambits, every item, weapon, armor, accessory and piece of loot by name with a Max crafting materials button, and the magicks, technicks and gambits you own. The save is unpacked and packed again with its checksum rewritten; the autosave (slot 000) is shown only
+= Tela do jogo: gil e pontos do clã, nível, experiência, pontos de licença, atributos, jobs, equipamento, licenças e gambits de cada personagem, todos os itens, armas, armaduras, acessórios e espólios por nome com um botão para maximizar os materiais de criação, e suas magias, técnicas e gambits. O salvamento é descompactado e compactado de novo com a soma de verificação reescrita; o salvamento automático (espaço 000) é apenas exibido
+
+Get all gambits
+= Obter todos os gambits
+
+Jobs and gear
+= Jobs e equipamento
+
+Learn all licenses
+= Aprender todas as licenças
+
+Learn all magicks
+= Aprender todas as magias
+
+Learn all technicks
+= Aprender todas as técnicas
+
+License points
+= Pontos de licença
+
+Licenses
+= Licenças
+
+Magick power
+= Poder mágico
+
+Magicks
+= Magias
+
+Technicks
+= Técnicas
+
+Quickenings, Espers and the second license board are shown only. Pick a second job under Jobs and gear to open the second board.
+= Quickenings, Espers e o segundo tabuleiro de licenças são apenas exibidos. Escolha um segundo job em “Jobs e equipamento” para abrir o segundo tabuleiro.
+
+Sets all loot the bazaar makes goods from to 99, the most the bag holds. Teleport Stones and loot for quests are left alone.
+= Define em 99, o máximo da bolsa, todos os espólios com que o bazar cria mercadorias. Pedras de teletransporte e espólios de missões não mudam.
+
+The party gets any gambit, magick or technick you pick here. The character still needs the license to use it.
+= O grupo recebe qualquer gambit, magia ou técnica escolhida aqui. O personagem ainda precisa da licença para usá-la.
+
+This is the game's autosave, which is shown only. Save in the game and open that save to change it.
+= Este é o salvamento automático do jogo, apenas exibido. Salve no jogo e abra esse arquivo para alterá-lo.
 
 Ability {0}
 = Habilidade {0}
@@ -40617,10 +40773,8 @@ Line {0}, column {1}: {2}
 Dye colour
 = Cor do tingimento
 
-
 Enchantment level
 = Nível de encantamento
-
 
 Default colour
 = Cor padrão
@@ -40681,7 +40835,6 @@ Block up
 
 Block up plus
 = Bloqueio ++
-
 
 Fragments
 = Fragmentos
@@ -40782,6 +40935,327 @@ Learn
 
 Learn ability
 = Aprender habilidade
+
+Estus Flasks
+= Frascos de Estus
+
+Estus Flask uses
+= Usos do Frasco de Estus
+
+Ashen Estus Flask uses
+= Usos do Frasco de Estus Cinzento
+
+Flask level
+= Nível dos frascos
+
+The two flasks share up to 15 uses. A new number counts from your next rest at a bonfire. Both flasks have the same level, up to +10.
+= Os dois frascos dividem até 15 usos. O novo número vale a partir do seu próximo descanso em uma fogueira. Os dois frascos têm o mesmo nível, até +10.
+
+Attuned spells
+= Feitiços sintonizados
+
+Attunement slot {0}
+= Espaço de sintonia {0}
+
+Your Attunement is too low to attune a spell. Raise it to get the first slot.
+= Sua Sintonia é baixa demais para sintonizar um feitiço. Aumente-a para ganhar o primeiro espaço.
+
+Pick from the spells you carry. Your Attunement decides how many slots you have. A spell stays in your items while it is attuned.
+= Escolha entre os feitiços que você carrega. Sua Sintonia define quantos espaços você tem. Um feitiço continua nos seus itens enquanto está sintonizado.
+
+A ticked bonfire is lit, so you can warp to it. Areas marked (DLC) need the DLC.
+= Uma fogueira marcada está acesa, então você pode viajar até ela. As áreas marcadas com (DLC) exigem a DLC.
+
+A ticked gesture is unlocked, so you can pick it in the gesture menu.
+= Um gesto marcado está desbloqueado e você pode escolhê-lo no menu de gestos.
+
+Unlock every gesture
+= Desbloquear todos os gestos
+
+Items, Key items, Storage, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's level and infusion, or pick something for one of the empty slots at the end to add it.
+= Itens, Itens-chave, Armazenamento, Armas, Armadura e Anéis listam o que você tem: mude um item ou sua quantidade, o nível e a infusão de uma arma, ou escolha algo para um dos espaços vazios no fim para adicioná-lo.
+
+Soul level, HP, FP and Stamina are worked out from your attributes.
+= Nível de alma, PV, PF e vigor são calculados a partir dos seus atributos.
+
+The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
+= A tela de carregamento continua mostrando o nível antigo até você salvar no jogo. Feche o jogo antes de salvar. Use Ferramentas › Abrir outro arquivo deste pacote para escolher outro espaço de personagem.
+
+Rings
+= Anéis
+
+Talismans
+= Talismãs
+
+Ashes of War
+= Cinzas da Guerra
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 13 characters.
+= Um novo nome aparece no jogo depois que você carrega e salva o personagem; a lista de personagens pode manter o antigo até lá. Até 13 caracteres.
+
+Covenant
+= Pacto
+
+Covenants
+= Pactos
+
+Each one gives 20 Estus.
+= Cada uma dá 20 de Estus.
+
+Kindle every lit bonfire
+= Avivar todas as fogueiras acesas
+
+The Estus Flask goes up to +7. A higher level restores more HP.
+= O Frasco de Estus vai até +7. Um nível maior recupera mais PV.
+
+The bonfires you have lit in the maps you have been to. 0 is lit (5 Estus) and 3 is kindled as far as it goes (20 Estus).
+= As fogueiras que você acendeu nos mapas visitados. 0 é acesa (5 de Estus) e 3 é avivada ao máximo (20 de Estus).
+
+What you have offered to each covenant decides your rank in it. Rewards for a rank are still given by the covenant in the game.
+= O que você ofereceu a cada pacto decide seu posto nele. As recompensas de um posto ainda são dadas pelo pacto no jogo.
+
+Worked out from your attributes.
+= Calculado a partir dos seus atributos.
+
+Soul level, HP and Stamina are worked out from your attributes.
+= Nível de alma, PV e vigor são calculados a partir dos seus atributos.
+
+Items, Key items, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
+= Itens, Itens-chave, Armas, Armadura e Anéis listam o que você tem: mude um item ou sua quantidade, o nível de uma arma ou armadura, a infusão de uma arma, ou escolha algo para um dos espaços vazios no fim para adicioná-lo.
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 14 characters.
+= Um novo nome aparece no jogo depois que você carrega e salva o personagem; a lista de personagens pode manter o antigo até lá. Até 14 caracteres.
+
+Soul level is worked out from your attributes.
+= O nível de alma é calculado a partir dos seus atributos.
+
+Items, Item box, Weapons, Armor, Rings and Key items list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
+= Itens, Baú de itens, Armas, Armadura, Anéis e Itens-chave listam o que você tem: mude um item ou sua quantidade, o nível de uma arma ou armadura, a infusão de uma arma, ou escolha algo para um dos espaços vazios no fim para adicioná-lo.
+
+# src/game_ui/simple/classic_specs.rs
+
+Add weapons
+= Adicionar armas
+Amulet sockets
+= Encaixes do amuleto
+Barbara
+= Barbara
+Body armor (%)
+= Colete à prova de balas (%)
+Bullets that hit
+= Balas que acertaram
+Businesses
+= Negócios
+Carried items
+= Itens carregados
+Catalina's robberies
+= Assaltos da Catalina
+Chi
+= Chi
+Chi (maximum)
+= Chi (máximo)
+Clip
+= Carregador
+Cloth, leather and thread
+= Tecido, couro e linha
+Crane
+= Guindaste
+Criminals killed
+= Criminosos mortos
+Delivered
+= Entregue
+Denise
+= Denise
+Dreamers' Mazes cleared
+= Labirintos dos sonhos concluídos
+Fighting styles
+= Estilos de luta
+Fires extinguished
+= Incêndios apagados
+Focus (maximum)
+= Foco (máximo)
+Franklin
+= Franklin
+Franklin's weapons
+= Armas do Franklin
+GTA3sfN.sav in Documents\\Rockstar Games\\GTA III Definitive Edition\\Profiles\\<id>. The save has no health, armor or weapons in it: the game hands those out again when it loads. Ticking a stunt jump also adds its point to the progress. Close the game first.
+= GTA3sfN.sav em Documents\Rockstar Games\GTA III Definitive Edition\Profiles\<id>. O save não guarda saúde, colete nem armas: o jogo os entrega de novo ao carregar. Marcar um salto acrobático também soma o ponto dele ao progresso. Feche o jogo antes.
+GTASAsfN.sav in Documents\\Rockstar Games\\GTA San Andreas Definitive Edition\\Profiles\\<id>. The story table says which mission each contact offers next. Skipping missions leaves out everything they would have changed, such as new areas and contacts, so keep a backup. Close the game first.
+= GTASAsfN.sav em Documents\Rockstar Games\GTA San Andreas Definitive Edition\Profiles\<id>. A tabela da história mostra qual missão cada contato oferece a seguir. Pular missões deixa de fora tudo o que elas mudariam, como novas áreas e contatos, então guarde um backup. Feche o jogo antes.
+GTAVCsfN.sav in Documents\\Rockstar Games\\GTA Vice City Definitive Edition\\Profiles\\<id>. A weapon picked for a slot comes with ammo. Close the game first.
+= GTAVCsfN.sav em Documents\Rockstar Games\GTA Vice City Definitive Edition\Profiles\<id>. A arma escolhida para um espaço já vem com munição. Feche o jogo antes.
+Game screen (story mode, PC): cash, health, armor, special ability, wanted level and skills of all three characters, their weapons with attachments, businesses, collectibles, the 100% checklist, statistics and the clock
+= Tela do jogo (modo história, PC): dinheiro, saúde, colete, habilidade especial, nível de procurado e habilidades dos três personagens, suas armas com acessórios, negócios, colecionáveis, a lista dos 100%, estatísticas e o relógio
+Game screen: guilders, kingsguilders and tokens, difficulty, each party member's experience, HP and MP, and all 554 remedies, sweets, meals, ingredients and materials by name, with a Max crafting materials button
+= Tela do jogo: guilders, guilders do reino e fichas, dificuldade, experiência, PV e PM de cada membro do grupo e todos os 554 remédios, doces, refeições, ingredientes e materiais pelo nome, com um botão de materiais de criação no máximo
+Game screen: money, health, armor and weapons by slot, body stats, skills, girlfriends, collectibles, territories and statistics, the next mission of 24 story contacts, the clock and weather
+= Tela do jogo: dinheiro, saúde, colete e armas por espaço, atributos corporais, habilidades, namoradas, colecionáveis, territórios e estatísticas, a próxima missão de 24 contatos da história, relógio e clima
+Game screen: money, health, armor and weapons by slot, hidden packages, mission rewards such as infinite sprint, the clock and weather, side jobs and statistics
+= Tela do jogo: dinheiro, saúde, colete e armas por espaço, pacotes escondidos, recompensas de missões como a corrida infinita, relógio e clima, trabalhos paralelos e estatísticas
+Game screen: money, hidden packages, the twenty unique stunt jumps, mission rewards such as infinite sprint, the clock and weather, and statistics
+= Tela do jogo: dinheiro, pacotes escondidos, os vinte saltos acrobáticos únicos, recompensas de missões como a corrida infinita, relógio e clima, e estatísticas
+Game screen: silver, level, experience, attributes, conversation skills, alignment, health, chi and focus, appearance and follower levels; fighting styles, gems and carried items are shown by name
+= Tela do jogo: prata, nível, experiência, atributos, habilidades de conversa, alinhamento, saúde, chi e foco, aparência e níveis dos seguidores; estilos de luta, gemas e itens carregados aparecem pelo nome
+Gang tags sprayed
+= Pichações de gangues cobertas
+Gem
+= Gema
+Girlfriends
+= Namoradas
+Grand Theft Auto V save: decrypted, and its checksum written again and encrypted when you save.
+= Save de Grand Theft Auto V: descriptografado; ao salvar, o checksum é regravado e o arquivo é criptografado de novo.
+Grip
+= Empunhadura
+Guilders
+= Guilders
+Headshots
+= Tiros na cabeça
+Health, chi and focus
+= Saúde, chi e foco
+Helena
+= Helena
+Higgledy sweets
+= Doces para higgledies
+Highest Firefighter level
+= Maior nível de bombeiro
+Highest Paramedic level
+= Maior nível de paramédico
+Highest Vigilante level
+= Maior nível de justiceiro
+Highest damage in one hit
+= Maior dano em um golpe
+Hobbies and pastimes
+= Hobbies e passatempos
+Ice cream sold
+= Sorvetes vendidos
+Import and export cars
+= Carros de importação e exportação
+Intimidation
+= Intimidação
+Katie
+= Katie
+Kingsguilders
+= Guilders do reino
+Lives saved
+= Vidas salvas
+Maximum armor
+= Colete máximo
+Meals
+= Refeições
+Meals cooked
+= Refeições preparadas
+Michael
+= Michael
+Michael's weapons
+= Armas do Michael
+Millie
+= Millie
+Next mission
+= Próxima missão
+Ore, wood and other materials
+= Minério, madeira e outros materiais
+Passed
+= Concluídas
+Photos taken
+= Fotos tiradas
+Pizzas delivered
+= Pizzas entregues
+Playing as
+= Jogando com
+Property destroyed ($)
+= Propriedade destruída ($)
+Property owned
+= Propriedades compradas
+Rampages passed
+= Matanças concluídas
+Random events
+= Eventos aleatórios
+Remedies
+= Remédios
+Rifle
+= Rifle
+SGTA5nnnn in Documents\\Rockstar Games\\GTA V\\Profiles\\<id> (story mode on PC; GTA Online is kept on Rockstar's servers and can't be edited). Close the game and turn off cloud saves in the Rockstar Games Launcher first, or the old save may come back. Collectible counts, the checklist and the completion figure are kept in step with each other. Ticking the checklist changes the record only: it doesn't play the activity for you.
+= SGTA5nnnn em Documents\Rockstar Games\GTA V\Profiles\<id> (modo história no PC; o GTA Online fica nos servidores da Rockstar e não pode ser editado). Feche o jogo e desative antes os saves na nuvem no Rockstar Games Launcher, ou o save antigo pode voltar. O número de colecionáveis, a lista e a porcentagem concluída ficam de acordo entre si. Marcar a lista muda só o registro: não joga a atividade por você.
+Safehouse visits
+= Visitas ao esconderijo
+Save title
+= Título do save
+Saved on
+= Salvo em
+Scope
+= Mira
+Sets every ingredient and crafting material in this list to 999, the most the game holds, including the ones you haven't found yet. Remedies, sweets and meals are left alone.
+= Põe cada ingrediente e material de criação desta lista em 999, o máximo do jogo, inclusive os que você ainda não encontrou. Remédios, doces e refeições não mudam.
+Side jobs
+= Trabalhos paralelos
+Side quests finished
+= Missões secundárias concluídas
+Skills used
+= Habilidades usadas
+Skirmishes won
+= Escaramuças vencidas
+Special ability (%)
+= Habilidade especial (%)
+Spell upgrades
+= Melhorias de feitiços
+Spent on clothes ($)
+= Gasto em roupas ($)
+Spent on weapons ($)
+= Gasto em armas ($)
+Strangers and freaks
+= Estranhos e doidos
+Suppressor
+= Silenciador
+Taxi fares
+= Corridas de táxi
+Territories held
+= Territórios dominados
+This Ni no Kuni II save is cut short or damaged.
+= Este save de Ni no Kuni II está incompleto ou danificado.
+Time fought (seconds)
+= Tempo de luta (segundos)
+Time used (seconds)
+= Tempo de uso (segundos)
+Tint
+= Pintura
+Total
+= Total
+Total damage dealt
+= Dano total causado
+Trevor
+= Trevor
+Trevor's weapons
+= Armas do Trevor
+Unique jumps done
+= Saltos únicos concluídos
+Unique stunt jumps
+= Saltos acrobáticos únicos
+Wanted level
+= Nível de procurado
+Wanted stars attained
+= Estrelas de procurado obtidas
+Wanted stars evaded
+= Estrelas de procurado despistadas
+Weapon upgrades
+= Melhorias de armas
+Weapons made
+= Armas criadas
+data.bin in the USERDATA00 … USERDATA31 and AUTOSAVE folders of Steam\\userdata\\<account>\\589360\\remote. Every item is listed, held or not: give one you don't have a count to add it, or set a count to 0 to take the item out. Close the game and turn Steam Cloud off for it first, or the old save may come back. Saves from before the expansions have room for fewer items, so some you don't have are missing from their lists.
+= data.bin nas pastas USERDATA00 … USERDATA31 e AUTOSAVE de Steam\userdata\<account>\589360\remote. Todos os itens aparecem, tendo ou não: dê uma quantidade a um que falta para adicioná-lo, ou ponha 0 para retirá-lo. Feche o jogo e desative antes o Steam Cloud para ele, ou o save antigo pode voltar. Saves de antes das expansões têm menos espaço, então faltam nas listas alguns itens que você não tem.
+save.sac in the save\\<save name> folders where the game is installed. Alignment runs from 0 (Closed Fist) to 255 (Open Palm), with 128 in the middle. Raising the level here gives no attribute points by itself: set those under Unspent attribute points.
+= save.sac nas pastas save\<save name> onde o jogo está instalado. O alinhamento vai de 0 (Punho Fechado) a 255 (Palma Aberta), com 128 no meio. Aumentar o nível aqui não dá pontos de atributo: defina-os nos pontos de atributo não gastos.
+
+Pokémon fan game
+= Fangame de Pokémon
+
+The save only keeps the number of each item. The names are in the game's own files.
+= O save só guarda o número de cada item. Os nomes ficam nos arquivos do jogo.
+
+Pokémon number {0}
+= Pokémon número {0}
+
+This Pokémon isn't one of the main games', or this game changed it, so its level isn't shown and its stats change when it next levels up.
+= Este Pokémon não é dos jogos principais ou foi alterado por este jogo, então o nível não aparece e os atributos mudam quando ele subir de nível.
 
 This save is a database, which the browser version can't open. The downloaded app can.
 = Este save é um banco de dados, que a versão do navegador não consegue abrir. O aplicativo baixado consegue.
@@ -41138,6 +41612,83 @@ Phone numbers
 Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
 = Tela do jogo: atributos, equipamentos e magias do grupo, itens do Mundo Sombrio, itens-chave, armas, armaduras e depósito por nome, dólares sombrios e o Mundo da Luz, nos capítulos 1 a 5. Todas as linhas do arquivo podem ser editadas.
 
+# src/game_ui/simple/classic_specs.rs (labels)
+
+Body (health)
+= Corpo (vida)
+Charm (persuasion)
+= Charme (persuasão)
+Closed Fist to Open Palm
+= De Punho Fechado a Palma Aberta
+Mind (focus)
+= Mente (foco)
+Saved game
+= Jogo salvo
+Spirit (chi)
+= Espírito (chi)
+
+# Mount & Blade: With Fire & Sword
+
+Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, your party's troops, wounded and prisoners, and your inventory, with items and troops by name
+= Tela do jogo: ouro, experiência, pontos não gastos, atributos, proficiências com armas e habilidades do seu personagem e dos heróis do grupo, tropas, feridos e prisioneiros do grupo e o inventário, com os nomes de itens e tropas
+Grenade Throwing
+= Arremesso de granadas
+Shooting from Horseback
+= Tiro a cavalo
+sg00.sav and the others from Documents\\Mount&Blade With Fire and Sword\\Savegames\\<module>. New items are plain and go into free inventory slots you can see. Singleplayer saves only. Close the game first.
+= sg00.sav e os outros de Documents\Mount&Blade With Fire and Sword\Savegames\<module>. Os itens novos têm qualidade normal e vão para espaços livres visíveis do inventário. Só saves de um jogador. Feche o jogo antes.
+
+# Torment: Tides of Numenera, Vampyr, Might and Magic VII
+
+<save name>.mm7 from the game's Saves folder. Attributes and resistances are the base values, before items and spells. A skill at level 0 hasn't been learned. Close the game first.
+= <nome>.mm7 da pasta Saves do jogo. Atributos e resistências são os valores base, sem itens nem magias. Uma habilidade no nível 0 não foi aprendida. Feche o jogo antes.
+<save name>.ttn from %USERPROFILE%\\AppData\\LocalLow\\InXile Entertainment\\Torment\\Saves. The base value of a pool is its full size before bonuses from gear and effects. Supplies you already carry can be changed. Close the game first.
+= <nome>.ttn de %USERPROFILE%\AppData\LocalLow\InXile Entertainment\Torment\Saves. O valor base de uma reserva é o tamanho total sem bônus de equipamento e efeitos. Dá para mudar os suprimentos que você já carrega. Feche o jogo antes.
+Arcomage losses
+= Derrotas no Arcomage
+Arcomage wins
+= Vitórias no Arcomage
+Blood level
+= Nível de sangue
+Bounties collected
+= Recompensas coletadas
+Companions outside the party
+= Companheiros fora do grupo
+Fine
+= Multa
+Game screen: gold, food, alignment and fines, each party member's class, level, experience, skill points, health, spell points, attributes and resistances, every skill's level and rank, and which spells are learned
+= Tela do jogo: ouro, comida, alinhamento e multas, a classe, nível, experiência, pontos de habilidade, vida, pontos de magia, atributos e resistências de cada membro do grupo, o nível e o grau de cada habilidade e as magias aprendidas
+Game screen: shillings, XP to spend, health, blood, deaths, and the count of every serum, kind of ammunition and crafting material you have carried
+= Tela do jogo: xelins, XP para gastar, vida, sangue, mortes e a quantidade de cada soro, tipo de munição e material de criação que você já carregou
+Game screen: shins, and for you and every companion the tier, the XP left to spend and the health, might, speed and intellect pools, plus how many of each healing item and other supplies you carry
+= Tela do jogo: shins e, para você e cada companheiro, o grau, o XP para gastar e as reservas de vida, poder, velocidade e intelecto, além de quantos itens de cura e outros suprimentos você carrega
+GameSave_Slot<n>.sav from %LOCALAPPDATA%\\AVGame\\Saved\\SaveGames. The level goes up when you spend XP in the game. Items are listed once you have carried them. Close the game first.
+= GameSave_Slot<n>.sav de %LOCALAPPDATA%\AVGame\Saved\SaveGames. O nível sobe quando você gasta XP no jogo. Os itens aparecem depois que você já os carregou. Feche o jogo antes.
+Gold in the bank
+= Ouro no banco
+Health (base)
+= Saúde (base)
+Intellect (base)
+= Intelecto (base)
+Might (base)
+= Poder (base)
+Party money
+= Dinheiro do grupo
+Prison terms
+= Prisões
+Scrap and valuables
+= Sucata e objetos de valor
+Shillings
+= Xelins
+Shins
+= Shins
+Skill resets
+= Redefinições de habilidades
+Speed (base)
+= Velocidade (base)
+XP to spend
+= XP para gastar
+
 Money is counted in silver (100 = 1 gold, with copper as the decimals). Items are listed by the game's own ids.
 = O dinheiro é contado em prata (100 = 1 ouro, com o cobre nas casas decimais). Os itens aparecem pelos IDs do jogo.
 
@@ -41205,3 +41756,116 @@ House upgrades
 
 Deepest mine level
 = Nível mais fundo da mina
+
+# multi-line game notes
+Checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats; empty bag slots move to the end like in the game. Close the game in your emulator before saving, and don't load a save state afterwards.
+= As somas de verificação são corrigidas automaticamente. Mudar o nível de um Pokémon também ajusta a experiência e os atributos; os espaços vazios da bolsa vão para o fim, como no jogo. Feche o jogo no emulador antes de salvar e não carregue um save state depois.
+
+Close OpenXcom first. Saving rewrites the data part of the file, so its comments and spacing are not kept. The money is Funds > Current; the soldiers of every base are in one list, each with the name of its base.
+= Feche o OpenXcom primeiro. Salvar reescreve a parte de dados do arquivo, então os comentários e o espaçamento não são mantidos. O dinheiro está em Funds > Current; os soldados de todas as bases ficam em uma única lista, cada um com o nome da sua base.
+
+Close the game (and DOSBox) first. The game's money is a signed 32-bit number: keep it well under 2,000,000,000, because monthly income is added to it and a total past the limit wraps around.
+= Feche o jogo (e o DOSBox) primeiro. O dinheiro do jogo é um número de 32 bits com sinal: mantenha-o bem abaixo de 2.000.000.000, porque a renda mensal é somada a ele e um total acima do limite dá a volta.
+
+Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). The park's chunk is unpacked and packed again on save, with the file's sum written right.
+= Feche o jogo primeiro. Dinheiro, empréstimo e taxas estão em unidades inteiras da moeda com uma casa decimal (o jogo guarda décimos). O bloco do parque é descompactado e compactado de novo ao salvar, com a soma do arquivo gravada corretamente.
+
+Close the game first. The save's signature is written again when you save. Cards, decks and unlocks are not edited.
+= Feche o jogo primeiro. A assinatura do save é gravada de novo ao salvar. Cartas, baralhos e desbloqueios não são editados.
+
+Close the game first. The save's two checksums are written again when you save. Level only changes the number the game shows; the stat points a level gives are not added.
+= Feche o jogo primeiro. As duas somas de verificação do save são gravadas de novo ao salvar. O nível só muda o número que o jogo mostra; os pontos de atributo que um nível dá não são adicionados.
+
+Edits go into the newest of the two copies the game keeps, and checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. Close the game in your emulator before saving, and don't load a save state afterwards (that would overwrite the edit).
+= As edições vão para a mais recente das duas cópias que o jogo guarda, e as somas de verificação são corrigidas automaticamente. Mudar o nível de um Pokémon também ajusta a experiência e os atributos. Feche o jogo no emulador antes de salvar e não carregue um save state depois (ele sobrescreveria a edição).
+
+Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `driver_player`. Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.
+= Save de Euro Truck Simulator 2 / American Truck Simulator. O dinheiro está em `bank`, a experiência e as habilidades em `driver_player`. Decimais escritos como `&3f000000` aparecem como números. Se veio compactado, é salvo de novo no formato compactado do jogo. Desative o Steam Cloud antes, ou o save antigo pode voltar.
+
+Every saved game in game.sav (newest first): XP, hacksilver and resources, the equipment each one owns, and equipment to add at its base level. Pick the save by its title and date; the slot number can differ from the game's list.
+= Todos os jogos salvos em game.sav (os mais novos primeiro): XP, prata e recursos, o equipamento de cada um e equipamento para adicionar no nível base. Escolha o save pelo título e pela data; o número do slot pode ser diferente da lista do jogo.
+
+Every saved object's numbers, by class (money is in Group › Main › Cash). Text and links between objects are shown but not changed.
+= Os números de cada objeto salvo, por classe (o dinheiro está em Group › Main › Cash). Textos e ligações entre objetos são mostrados, mas não alterados.
+
+Fields whose names aren't known yet show as #hash. Numbers, ticks and choices can be edited; use Tools › Compare with another save to find a value you know.
+= Campos cujos nomes ainda não são conhecidos aparecem como #hash. Números, caixas e escolhas podem ser editados; use Ferramentas › Comparar com outro save para achar um valor que você conhece.
+
+Frank's level, PP, money and the five level-up stats (the load screen's copy is kept in step). The checksums are updated when you save.
+= Nível, PP, dinheiro e os cinco atributos de subida de nível do Frank (a cópia da tela de carregamento acompanha). As somas de verificação são atualizadas ao salvar.
+
+GLOBALVARS.res: the story's global flags and numbers (who you saved, light and dark side choices, quest steps), by the game's own names. Changing one doesn't replay the scene behind it, and flags that contradict each other can confuse later dialogue.
+= GLOBALVARS.res: as marcações e números globais da história (quem você salvou, escolhas do lado da luz e do lado sombrio, etapas de missões), com os nomes do próprio jogo. Mudar um não repete a cena por trás dele, e marcações que se contradizem podem confundir diálogos posteriores.
+
+Gear is read from each item's serial; names and parts need the game's own tables, so they aren't shown or changed. Level goes from 1 to {0} and changes the item's stats with it. Equipped gear can't be removed; Copy puts the item's BL2(…) code on the clipboard.
+= O equipamento é lido do número de série de cada item; nomes e peças precisam das tabelas do próprio jogo, por isso não são mostrados nem alterados. O nível vai de 1 a {0} e muda junto os atributos do item. Equipamento em uso não pode ser removido; Copiar coloca o código BL2(…) do item na área de transferência.
+
+Gil, items, key items, every character's and aeon's HP, MP, stats, abilities and overdrives, and the Monster Arena captures. The checksum is updated when you save.
+= Gil, itens, itens-chave, HP, MP, atributos, habilidades e overdrives de cada personagem e aeon, e as capturas da Arena de Monstros. A soma de verificação é atualizada ao salvar.
+
+Gil, the inventory and materia (add, remove and change amounts), party levels, HP, MP and experience. The game may recalculate max HP and MP from level and equipment when it loads. Weapons aren't listed.
+= Gil, inventário e materias (adicionar, remover e mudar quantidades), níveis, HP, MP e experiência do grupo. O jogo pode recalcular o HP e MP máximos pelo nível e equipamento ao carregar. As armas não são listadas.
+
+HQ resources and soldiers (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base value together. Values the game left at their default aren't written in the save, so they can't be changed here.
+= Os recursos do QG e os soldados (patente, abates, missões, atributos) podem ser alterados. Um atributo define de uma vez o valor atual, o máximo e o base. Valores que o jogo deixou no padrão não são gravados no save, então não podem ser alterados aqui.
+
+Level goes from 1 to {0}; parts, anointments and Mayhem level are kept as they are. Rarity shows when the item's own data names it. Equipped gear can't be removed; Copy puts the item's BL3(…) code on the clipboard. The character's level follows experience: changing one sets the other.
+= O nível vai de 1 a {0}; peças, unções e nível de Caos são mantidos. A raridade aparece quando os dados do item a informam. Equipamento em uso não pode ser removido; Copiar coloca o código BL3(…) do item na área de transferência. O nível do personagem segue a experiência: mudar um ajusta o outro.
+
+Level, experience, fame, gold, unspent points, the four stats, health, mana and item stacks. The save is scrambled again and its checksum updated when you save.
+= Nível, experiência, fama, ouro, pontos não gastos, os quatro atributos, vida, mana e pilhas de itens. Ao salvar, o save é embaralhado de novo e a soma de verificação atualizada.
+
+Level, experience, money, unspent points, the five attributes and skill levels (skills show the game's internal record names). This file has no checksum; values are changed in place.
+= Nível, experiência, dinheiro, pontos não gastos, os cinco atributos e níveis de habilidade (as habilidades mostram os nomes internos do jogo). Este arquivo não tem soma de verificação; os valores são alterados no lugar.
+
+Military-grade rounds (the metro's money) and the ammunition Artyom carries at the start of this level. The level's own save (the auto save) keeps the current state.
+= Balas militares (o dinheiro do metrô) e a munição que Artyom carrega no começo desta fase. O save próprio da fase (o automático) mantém o estado atual.
+
+Money, level, experience, unspent points, attributes, skill ranks and item stacks. Skills and items show the game's internal record names (the real names are in the game's own database). The save is encrypted again and its checksums updated when you save.
+= Dinheiro, nível, experiência, pontos não gastos, atributos, graus de habilidade e pilhas de itens. Habilidades e itens mostram os nomes internos do jogo (os nomes reais estão no banco de dados do jogo). Ao salvar, o save é criptografado de novo e as somas de verificação atualizadas.
+
+PARTYTABLE.res: credits, party XP and (KOTOR II) influence, components and chemicals. The player and the party members' stats are in SAVEGAME.sav in the same folder.
+= PARTYTABLE.res: créditos, XP do grupo e (em KOTOR II) influência, componentes e produtos químicos. Os atributos do jogador e do grupo estão em SAVEGAME.sav, na mesma pasta.
+
+Ryder's credits, crafting materials and research data, and each squad member's level and skill points. A level change is copied to the member's progression data too.
+= Créditos de Ryder, materiais de criação e dados de pesquisa, e o nível e os pontos de habilidade de cada membro do esquadrão. Uma mudança de nível também é copiada para os dados de progressão do membro.
+
+SAVEGAME.sav: the player and the party members. Credits, party XP, influence, components and chemicals are in PARTYTABLE.res in the same folder.
+= SAVEGAME.sav: o jogador e os membros do grupo. Créditos, XP do grupo, influência, componentes e produtos químicos estão em PARTYTABLE.res, na mesma pasta.
+
+Shepard, resources and the squad from player.sav. Paragon and Renegade live in state.sav (pick it from the archive's entries).
+= Shepard, recursos e o esquadrão de player.sav. Paragon e Renegado ficam em state.sav (escolha-o entre as entradas do arquivo).
+
+Skill tree levels (every copy the save keeps is changed together). The game may recalculate a level from the points earned in that tree.
+= Níveis da árvore de habilidades (todas as cópias do save são alteradas juntas). O jogo pode recalcular um nível pelos pontos ganhos naquela árvore.
+
+Terra tokens, terraformation levels, your gauges, the game settings and the raw materials in your backpack. Every item takes one backpack slot, so a material count can't go past the free slots. Close the game before saving.
+= Fichas Terra, níveis de terraformação, seus medidores, as configurações do jogo e as matérias-primas na sua mochila. Cada item ocupa um espaço da mochila, então a quantidade de um material não pode passar dos espaços livres. Feche o jogo antes de salvar.
+
+The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, and whose turn it is can be changed (as hotseat and Play Your Damn Turn games do). Gold, faith and the map are in the packed part of the save, which isn't mapped.
+= As configurações do jogo e suas civilizações. Cada civilização pode passar para um jogador humano ou para a IA, e é possível mudar de quem é o turno (como em partidas hotseat e do Play Your Damn Turn). Ouro, fé e o mapa ficam na parte compactada do save, que não está mapeada.
+
+Variables are named by the hash of their Lua name; the few the Player screen uses are named. The save's MD5 and encryption are redone on save. Turn off Steam Cloud first, and edit the file the game reads (in 311340\\remote for the PC version), not only the backup copy.
+= As variáveis têm o nome do hash do nome Lua; as poucas que a tela Jogador usa têm nome. O MD5 e a criptografia do save são refeitos ao salvar. Desative o Steam Cloud antes e edite o arquivo que o jogo lê (em 311340\\remote na versão de PC), não só a cópia de backup.
+
+XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources, Yggdrasil's dew, health and rage, the level of each piece of equipment, and new pieces to add (campaign saves).
+= XP de Kratos, Atreus e Freya, prata e as outras moedas, recursos, orvalho de Yggdrasil, vida e fúria, o nível de cada peça de equipamento e peças novas para adicionar (saves de campanha).
+
+{0} slots, {1} carried, {2} free. Raising a count adds items to the backpack; lowering it removes some.
+= {0} espaços, {1} ocupados, {2} livres. Aumentar uma quantidade coloca itens na mochila; diminuir retira alguns.
+
+Changing a Pokémon's level, IVs, AVs, nature or friendship also sets its stats and CP. Your partner Pokémon can't be changed into another one. This works on saves you extract from your console (JKSV, Checkpoint) or from a Switch emulator.
+= Mudar o nível, os IVs, os AVs, a natureza ou a amizade de um Pokémon também ajusta os atributos e o PC dele. Seu Pokémon parceiro não pode ser trocado por outro. Funciona com saves extraídos do console (JKSV, Checkpoint) ou de um emulador de Switch.
+
+Rival's name
+= Nome do rival
+
+TMs
+= TMs
+
+Genderless
+= Sem gênero
+
+Alolan
+= Alola
+

@@ -1,0 +1,692 @@
+REPEL	Repel	1	h	5
+SUPERREPEL	Super Repel	1	h	5
+MAXREPEL	Max Repel	1	h	5
+BLACKFLUTE	Black Flute	1	h	5
+WHITEFLUTE	White Flute	1	h	5
+HONEY	Honey	1	h	5
+ESCAPEROPE	Escape Rope	1	h	5
+REDSHARD	Red Shard	1	h	5
+YELLOWSHARD	Yellow Shard	1	h	5
+BLUESHARD	Blue Shard	1	h	5
+GREENSHARD	Green Shard	1	h	5
+FIRESTONE	Fire Stone	1	h	5
+THUNDERSTONE	Thunder Stone	1	h	5
+WATERSTONE	Water Stone	1	h	5
+LEAFSTONE	Leaf Stone	1	h	5
+MOONSTONE	Moon Stone	1	h	5
+SUNSTONE	Sun Stone	1	h	5
+DUSKSTONE	Dusk Stone	1	h	5
+DAWNSTONE	Dawn Stone	1	h	5
+SHINYSTONE	Shiny Stone	1	h	5
+REDAPRICORN	Red Apricorn	1	h	5
+YELLOWAPRICORN	Yellow Apricorn	1	h	5
+BLUEAPRICORN	Blue Apricorn	1	h	5
+GREENAPRICORN	Green Apricorn	1	h	5
+PINKAPRICORN	Pink Apricorn	1	h	5
+WHITEAPRICORN	White Apricorn	1	h	5
+BLACKAPRICORN	Black Apricorn	1	h	5
+HELIXFOSSIL	Helix Fossil	1	h	5
+DOMEFOSSIL	Dome Fossil	1	h	5
+OLDAMBER	Old Amber	1	h	5
+ROOTFOSSIL	Root Fossil	1	h	5
+CLAWFOSSIL	Claw Fossil	1	h	5
+SKULLFOSSIL	Skull Fossil	1	h	5
+ARMORFOSSIL	Armor Fossil	1	h	5
+COVERFOSSIL	unknown_item	1	-	5
+PLUMEFOSSIL	unknown_item	1	-	5
+PRETTYWING	Pretty Wing	1	h	5
+TINYMUSHROOM	Tiny Mushroom	1	h	5
+BIGMUSHROOM	Big Mushroom	1	h	5
+BALMMUSHROOM	Balm Mushroom	1	h	5
+PEARL	Pearl	1	h	5
+BIGPEARL	Big Pearl	1	h	5
+PEARLSTRING	Pearl String	1	h	5
+STARDUST	Stardust	1	h	5
+STARPIECE	Star Piece	1	h	5
+COMETSHARD	Comet Shard	1	h	5
+NUGGET	Nugget	1	h	5
+BIGNUGGET	Big Nugget	1	h	5
+HEARTSCALE	Heart Scale	1	h	5
+SLOWPOKETAIL	Slowpoke Tail	1	h	5
+RAREBONE	Rare Bone	1	h	5
+RELICCOPPER	Relic Copper	1	h	5
+RELICSILVER	Relic Silver	1	h	5
+RELICGOLD	Relic Gold	1	h	5
+RELICVASE	Relic Vase	1	h	5
+RELICBAND	Relic Band	1	h	5
+RELICSTATUE	Relic Statue	1	h	5
+RELICCROWN	Relic Crown	1	h	5
+GROWTHMULCH	Growth Mulch	1	h	5
+DAMPMULCH	Damp Mulch	1	h	5
+STABLEMULCH	Stable Mulch	1	h	5
+GOOEYMULCH	Gooey Mulch	1	h	5
+SHOALSALT	Shoal Salt	1	h	5
+SHOALSHELL	Shoal Shell	1	h	5
+AIRBALLOON	Air Balloon	1	h	5
+BRIGHTPOWDER	Bright Powder	1	h	5
+EVIOLITE	Eviolite	1	h	5
+FLOATSTONE	Float Stone	1	h	5
+DESTINYKNOT	Destiny Knot	1	h	5
+ROCKYHELMET	Rocky Helmet	1	h	5
+EJECTBUTTON	Eject Button	1	h	5
+REDCARD	Red Card	1	h	5
+SHEDSHELL	Shed Shell	1	h	5
+SMOKEBALL	Smoke Ball	1	h	5
+LUCKYEGG	Lucky Egg	1	h	5
+EXPSHARE	Exp. Share	1	h	5
+AMULETCOIN	Amulet Coin	1	h	5
+SOOTHEBELL	Soothe Bell	1	h	5
+CLEANSETAG	Cleanse Tag	1	h	5
+CHOICEBAND	Choice Band	1	h	5
+CHOICESPECS	Choice Specs	1	h	5
+CHOICESCARF	Choice Scarf	1	h	5
+HEATROCK	Heat Rock	1	h	5
+DAMPROCK	Damp Rock	1	h	5
+SMOOTHROCK	Smooth Rock	1	h	5
+ICYROCK	Icy Rock	1	h	5
+LIGHTCLAY	Light Clay	1	h	5
+GRIPCLAW	Grip Claw	1	h	5
+BINDINGBAND	Binding Band	1	h	5
+BIGROOT	Big Root	1	h	5
+BLACKSLUDGE	Black Sludge	1	h	5
+LEFTOVERS	Leftovers	1	h	5
+SHELLBELL	Shell Bell	1	h	5
+MENTALHERB	Mental Herb	1	h	5
+WHITEHERB	White Herb	1	h	5
+POWERHERB	Power Herb	1	h	5
+ABSORBBULB	Absorb Bulb	1	h	5
+CELLBATTERY	Cell Battery	1	h	5
+LIFEORB	Life Orb	1	h	5
+EXPERTBELT	Expert Belt	1	h	5
+METRONOME	Metronome	1	h	5
+MUSCLEBAND	Muscle Band	1	h	5
+WISEGLASSES	Wise Glasses	1	h	5
+RAZORCLAW	Razor Claw	1	h	5
+SCOPELENS	Scope Lens	1	h	5
+WIDELENS	Wide Lens	1	h	5
+ZOOMLENS	Zoom Lens	1	h	5
+KINGSROCK	King's Rock	1	h	5
+RAZORFANG	Razor Fang	1	h	5
+LAGGINGTAIL	Lagging Tail	1	h	5
+QUICKCLAW	Quick Claw	1	h	5
+FOCUSBAND	Focus Band	1	h	5
+FOCUSSASH	Focus Sash	1	h	5
+FLAMEORB	Flame Orb	1	h	5
+TOXICORB	Toxic Orb	1	h	5
+STICKYBARB	Sticky Barb	1	h	5
+IRONBALL	Iron Ball	1	h	5
+RINGTARGET	Ring Target	1	h	5
+MACHOBRACE	Macho Brace	1	h	5
+POWERWEIGHT	Power Weight	1	h	5
+POWERBRACER	Power Bracer	1	h	5
+POWERBELT	Power Belt	1	h	5
+POWERLENS	Power Lens	1	h	5
+POWERBAND	Power Band	1	h	5
+POWERANKLET	Power Anklet	1	h	5
+LAXINCENSE	Lax Incense	1	h	5
+FULLINCENSE	Full Incense	1	h	5
+LUCKINCENSE	Luck Incense	1	h	5
+PUREINCENSE	Pure Incense	1	h	5
+SEAINCENSE	Sea Incense	1	h	5
+WAVEINCENSE	Wave Incense	1	h	5
+ROSEINCENSE	Rose Incense	1	h	5
+ODDINCENSE	Odd Incense	1	h	5
+ROCKINCENSE	Rock Incense	1	h	5
+CHARCOAL	Charcoal	1	h	5
+MYSTICWATER	Mystic Water	1	h	5
+MAGNET	Magnet	1	h	5
+MIRACLESEED	Miracle Seed	1	h	5
+NEVERMELTICE	Never-Melt Ice	1	h	5
+BLACKBELT	Black Belt	1	h	5
+POISONBARB	Poison Barb	1	h	5
+SOFTSAND	Soft Sand	1	h	5
+SHARPBEAK	Sharp Beak	1	h	5
+TWISTEDSPOON	Twisted Spoon	1	h	5
+SILVERPOWDER	Silver Powder	1	h	5
+HARDSTONE	Hard Stone	1	h	5
+SPELLTAG	Spell Tag	1	h	5
+DRAGONFANG	Dragon Fang	1	h	5
+BLACKGLASSES	Black Glasses	1	h	5
+METALCOAT	Metal Coat	1	h	5
+SILKSCARF	Silk Scarf	1	h	5
+FLAMEPLATE	Flame Plate	1	h	5
+SPLASHPLATE	Splash Plate	1	h	5
+ZAPPLATE	Zap Plate	1	h	5
+MEADOWPLATE	Meadow Plate	1	h	5
+ICICLEPLATE	Icicle Plate	1	h	5
+FISTPLATE	Fist Plate	1	h	5
+TOXICPLATE	Toxic Plate	1	h	5
+EARTHPLATE	Earth Plate	1	h	5
+SKYPLATE	Sky Plate	1	h	5
+MINDPLATE	Mind Plate	1	h	5
+INSECTPLATE	Insect Plate	1	h	5
+STONEPLATE	Stone Plate	1	h	5
+SPOOKYPLATE	Spooky Plate	1	h	5
+DRACOPLATE	Draco Plate	1	h	5
+DREADPLATE	Dread Plate	1	h	5
+IRONPLATE	Iron Plate	1	h	5
+FIREGEM	Fire Gem	1	h	5
+WATERGEM	Water Gem	1	h	5
+ELECTRICGEM	Electric Gem	1	h	5
+GRASSGEM	Grass Gem	1	h	5
+ICEGEM	Ice Gem	1	h	5
+FIGHTINGGEM	Fighting Gem	1	h	5
+POISONGEM	Poison Gem	1	h	5
+GROUNDGEM	Ground Gem	1	h	5
+FLYINGGEM	Flying Gem	1	h	5
+PSYCHICGEM	Psychic Gem	1	h	5
+BUGGEM	Bug Gem	1	h	5
+ROCKGEM	Rock Gem	1	h	5
+GHOSTGEM	Ghost Gem	1	h	5
+DRAGONGEM	Dragon Gem	1	h	5
+DARKGEM	Dark Gem	1	h	5
+STEELGEM	Steel Gem	1	h	5
+NORMALGEM	Normal Gem	1	h	5
+LIGHTBALL	Light Ball	1	h	5
+LUCKYPUNCH	Lucky Punch	1	h	5
+METALPOWDER	Metal Powder	1	h	5
+QUICKPOWDER	Quick Powder	1	h	5
+THICKCLUB	Thick Club	1	h	5
+STICK	Stick	1	h	5
+SOULDEW	Soul Dew	1	h	5
+DEEPSEATOOTH	Deep Sea Tooth	1	h	5
+DEEPSEASCALE	Deep Sea Scale	1	h	5
+ADAMANTORB	Adamant Orb	1	h	5
+LUSTROUSORB	Lustrous Orb	1	h	5
+GRISEOUSORB	Griseous Orb	1	h	5
+DOUSEDRIVE	Douse Drive	1	h	5
+SHOCKDRIVE	Shock Drive	1	h	5
+BURNDRIVE	Burn Drive	1	h	5
+CHILLDRIVE	Chill Drive	1	h	5
+EVERSTONE	Everstone	1	h	5
+DRAGONSCALE	Dragon Scale	1	h	5
+UPGRADE	Upgrade	1	h	5
+DUBIOUSDISC	Dubious Disc	1	h	5
+PROTECTOR	Protector	1	h	5
+ELECTIRIZER	Electirizer	1	h	5
+MAGMARIZER	Magmarizer	1	h	5
+REAPERCLOTH	Reaper Cloth	1	h	5
+PRISMSCALE	Prism Scale	1	h	5
+OVALSTONE	Oval Stone	1	h	5
+REDSCARF	Red Scarf	1	h	5
+BLUESCARF	Blue Scarf	1	h	5
+PINKSCARF	Pink Scarf	1	h	5
+GREENSCARF	Green Scarf	1	h	5
+YELLOWSCARF	Yellow Scarf	1	h	5
+DNASPLICERS	DNA Splicers	1	h	5
+FUSIONREPEL	Fusion Incense	1	h	5
+SUPERSPLICERS	Super Splicers	1	h	5
+SAFARISOUVENIR	Safari Souvenir	1	h	5
+OLDBOOT	Old Boot	1	h	5
+MISTSTONE	Mist Stone	1	h	5
+DEVOLUTIONSPRAY	Devolution Spray	1	h	5
+TRANSGENDERSTONE	Gender Stone	1	h	5
+WHITEFLAG	White Flag	1	h	5
+FAIRYGEM	Fairy Gem	1	h	5
+DNAREVERSER	DNA Reverser	1	h	5
+INCUBATOR	Super Incubator	1	h	5
+POISONMUSHROOM	PoisonMushroom	1	h	5
+MANKEYPAW	Mankey Paw	1	h	5
+DIAMOND	Diamond	1	h	5
+DIAMONDNECKLACE	Diamond Necklace	1	h	5
+GOLDRING	Gold Ring	1	h	5
+SEADRAFIN	Seadra Fin	1	h	5
+ABILITYCAPSULE	Ability Capsule	1	h	5
+ANCIENTSTONE	unknown_item	1	-	5
+ICESTONE	Ice Stone	1	h	5
+SECRETCAPSULE	Secret Capsule	1	h	5
+ODDKEYSTONE_FULL	unknown_item	1	-	5
+DYNAMITE	Dynamite	1	-	5
+MAGNETSTONE	Magnet Stone	1	h	5
+PIXIEPLATE	Pixie Plate	1	h	5
+OLDPENDANT	Old Pendant	1	h	5
+BELLSPROUTSTATUE	Bellsprout Statues	1	h	5
+INCUBATOR_NORMAL	Incubator	1	h	5
+LINKINGCORD	Linking Cord	1	h	5
+JAWFOSSIL	Jaw Fossil	1	h	6.2
+ASSAULTVEST	Assault Vest	1	h	6.2
+SAFETYGOGGLES	Safety Goggles	1	h	6.2
+PROTECTIVEPADS	Protective Pads	1	h	6.2
+TERRAINEXTENDER	Terrain Extender	1	h	6.2
+ELECTRICSEED	Electric Seed	1	h	6.2
+PSYCHICSEED	Psychic Seed	1	h	6.2
+MISTYSEED	Misty Seed	1	h	6.2
+GRASSYSEED	Grassy Seed	1	h	6.2
+LUMINOUSMOSS	Luminous Moss	1	h	6.2
+SNOWBALL	Snowball	1	h	6.2
+WEAKNESSPOLICY	Weakness Policy	1	h	6.2
+ADRENALINEORB	Adrenaline Orb	1	h	6.2
+SAILFOSSIL	Sail Fossil	1	h	6.2
+NECROZIUM	Necrozium	1	h	6.2
+WHIPPEDDREAM	Whipped Dream	1	h	6.4
+POTION	Potion	2	h	5
+SUPERPOTION	Super Potion	2	h	5
+HYPERPOTION	Hyper Potion	2	h	5
+MAXPOTION	Max Potion	2	h	5
+FULLRESTORE	Full Restore	2	h	5
+SACREDASH	Sacred Ash	2	h	5
+AWAKENING	Awakening	2	h	5
+ANTIDOTE	Antidote	2	h	5
+BURNHEAL	Burn Heal	2	h	5
+PARLYZHEAL	Paralyze Heal	2	h	5
+ICEHEAL	Ice Heal	2	h	5
+FULLHEAL	Full Heal	2	h	5
+LAVACOOKIE	Lava Cookie	2	h	5
+OLDGATEAU	Old Gateau	2	h	5
+CASTELIACONE	Casteliacone	2	h	5
+REVIVE	Revive	2	h	5
+MAXREVIVE	Max Revive	2	h	5
+BERRYJUICE	Berry Juice	2	h	5
+RAGECANDYBAR	Rage Candy Bar	2	h	5
+SWEETHEART	Sweet Heart	2	h	5
+FRESHWATER	Fresh Water	2	h	5
+SODAPOP	Soda Pop	2	h	5
+LEMONADE	Lemonade	2	h	5
+MOOMOOMILK	Moomoo Milk	2	h	5
+ENERGYPOWDER	Energy Powder	2	h	5
+ENERGYROOT	Energy Root	2	h	5
+HEALPOWDER	Heal Powder	2	h	5
+REVIVALHERB	Revival Herb	2	h	5
+ETHER	Ether	2	h	5
+MAXETHER	Max Ether	2	h	5
+ELIXIR	Elixir	2	h	5
+MAXELIXIR	Max Elixir	2	h	5
+PPUP	PP Up	2	h	5
+PPMAX	PP Max	2	h	5
+HPUP	HP Up	2	h	5
+PROTEIN	Protein	2	h	5
+IRON	Iron	2	h	5
+CALCIUM	Calcium	2	h	5
+ZINC	Zinc	2	h	5
+CARBOS	Carbos	2	h	5
+HEALTHWING	Health Wing	2	h	5
+MUSCLEWING	Muscle Wing	2	h	5
+RESISTWING	Resist Wing	2	h	5
+GENIUSWING	Genius Wing	2	h	5
+CLEVERWING	Clever Wing	2	h	5
+SWIFTWING	Swift Wing	2	h	5
+RARECANDY	Rare Candy	2	h	5
+COFFEE	Coffee	2	h	5
+PIZZA	Pizza	2	h	5
+DAMAGEUP	unknown_item	2	-	5
+ACCURACYUP	unknown_item	2	-	5
+ROCKETMEAL	Rocket Meal	2	h	5
+FANCYMEAL	Fancy Meal	2	h	5
+SACREDPOTION	Secret Potion	2	h	5
+BANANA	Banana	2	h	5
+GOLDENBANANA	Golden Banana	2	h	5
+DEBUGCANDY	Unknown item	2	-	6.2
+MASTERBALL	Master Ball	3	h	5
+ULTRABALL	Ultra Ball	3	h	5
+GREATBALL	Great Ball	3	h	5
+POKEBALL	Poké Ball	3	h	5
+SAFARIBALL	Safari Ball	3	h	5
+SPORTBALL	Sport Ball	3	h	5
+NETBALL	Net Ball	3	h	5
+DIVEBALL	Dive Ball	3	h	5
+NESTBALL	Nest Ball	3	h	5
+REPEATBALL	Repeat Ball	3	h	5
+TIMERBALL	Timer Ball	3	h	5
+LUXURYBALL	Luxury Ball	3	h	5
+PREMIERBALL	Premier Ball	3	h	5
+DUSKBALL	Dusk Ball	3	h	5
+HEALBALL	Heal Ball	3	h	5
+QUICKBALL	Quick Ball	3	h	5
+CHERISHBALL	Cherish Ball	3	h	5
+FASTBALL	Fast Ball	3	h	5
+LEVELBALL	Level Ball	3	h	5
+LUREBALL	Lure Ball	3	h	5
+HEAVYBALL	Heavy Ball	3	h	5
+LOVEBALL	Love Ball	3	h	5
+FRIENDBALL	Friend Ball	3	h	5
+MOONBALL	Moon Ball	3	h	5
+GENDERBALL	Gender Ball	3	h	5
+TRADEBALL	Boost Ball	3	h	5
+ABILITYBALL	Ability Ball	3	h	5
+VIRUSBALL	Virus Ball	3	h	5
+SHINYBALL	Glitter Ball	3	h	5
+PERFECTBALL	Perfect Ball	3	h	5
+DREAMBALL	Dream Ball	3	h	5
+TOXICBALL	Toxic Ball	3	h	5
+SPARKBALL	Spark Ball	3	h	5
+SCORCHBALL	Scorch Ball	3	h	5
+FROSTBALL	Frost Ball	3	h	5
+PUREBALL	Pure Ball	3	h	5
+STATUSBALL	Status Ball	3	h	5
+CANDYBALL	Candy Ball	3	h	5
+FIRECRACKER	Firecracker	3	h	5
+ROCKETBALL	Rocket Ball	3	h	5
+FUSIONBALL	Fusion Ball	3	h	5
+INVISIBALL	Invisiball	3	h	5
+TM01	TM01 Hone Claws	4	b	5
+TM02	TM02 Dragon Claw	4	b	5
+TM03	TM03 Psyshock	4	b	5
+TM04	TM04 Calm Mind	4	b	5
+TM05	TM05 Roar	4	b	5
+TM06	TM06 Toxic	4	b	5
+TM07	TM07 Hail	4	b	5
+TM08	TM08 Bulk Up	4	b	5
+TM09	TM09 Venoshock	4	b	5
+TM10	TM10 Hidden Power	4	b	5
+TM11	TM11 Sunny Day	4	b	5
+TM12	TM12 Taunt	4	b	5
+TM13	TM13 Ice Beam	4	b	5
+TM14	TM14 Blizzard	4	b	5
+TM15	TM15 Hyper Beam	4	b	5
+TM16	TM16 Light Screen	4	b	5
+TM17	TM17 Protect	4	b	5
+TM18	TM18 Rain Dance	4	b	5
+TM19	TM19 Telekinesis	4	b	5
+TM20	TM20 Safeguard	4	b	5
+TM21	TM21 Frustration	4	b	5
+TM22	TM22 Solar Beam	4	b	5
+TM23	TM23 Smack Down	4	b	5
+TM24	TM24 Thunderbolt	4	b	5
+TM25	TM25 Thunder	4	b	5
+TM26	TM26 Earthquake	4	b	5
+TM27	TM27 Return	4	b	5
+TM28	TM28 Dig	4	b	5
+TM29	TM29 Psychic	4	b	5
+TM30	TM30 Shadow Ball	4	b	5
+TM31	TM31 Brick Break	4	b	5
+TM32	TM32 Double Team	4	b	5
+TM33	TM33 Reflect	4	b	5
+TM34	TM34 Sludge Wave	4	b	5
+TM35	TM35 Flamethrower	4	b	5
+TM36	TM36 Sludge Bomb	4	b	5
+TM37	TM37 Sandstorm	4	b	5
+TM38	TM38 Fire Blast	4	b	5
+TM39	TM39 Rock Tomb	4	b	5
+TM40	TM40 Aerial Ace	4	b	5
+TM41	TM41 Torment	4	b	5
+TM42	TM42 Facade	4	b	5
+TM43	TM43 Flame Charge	4	b	5
+TM44	TM44 Rest	4	b	5
+TM45	TM45 Attract	4	b	5
+TM46	TM46 Thief	4	b	5
+TM47	TM47 Low Sweep	4	b	5
+TM48	TM48 Round	4	b	5
+TM49	TM49 Echoed Voice	4	b	5
+TM50	TM50 Overheat	4	b	5
+TM51	TM51 Ally Switch	4	b	5
+TM52	TM52 Focus Blast	4	b	5
+TM53	TM53 Energy Ball	4	b	5
+TM54	TM54 False Swipe	4	b	5
+TM55	TM55 Water Pulse	4	b	5
+TM56	TM56 Fling	4	b	5
+TM57	TM57 Charge Beam	4	b	5
+TM58	TM58 Sky Drop	4	b	5
+TM59	TM59 Incinerate	4	b	5
+TM60	TM60 Quash	4	b	5
+TM61	TM61 Will-O-Wisp	4	b	5
+TM62	TM62 Acrobatics	4	b	5
+TM63	TM63 Embargo	4	b	5
+TM64	TM64 Explosion	4	b	5
+TM65	TM65 Shadow Claw	4	b	5
+TM66	TM66 Payback	4	b	5
+TM67	TM67 Retaliate	4	b	5
+TM68	TM68 Giga Impact	4	b	5
+TM69	TM69 Rock Polish	4	b	5
+TM70	TM70 Roost	4	b	5
+TM71	TM71 Stone Edge	4	b	5
+TM72	TM72 Volt Switch	4	b	5
+TM73	TM73 Thunder Wave	4	b	5
+TM74	TM74 Gyro Ball	4	b	5
+TM75	TM75 Swords Dance	4	b	5
+TM76	TM76 Struggle Bug	4	b	5
+TM77	TM77 Psych Up	4	b	5
+TM78	TM78 Bulldoze	4	b	5
+TM79	TM79 Frost Breath	4	b	5
+TM80	TM80 Rock Throw	4	b	5
+TM81	TM81 X-Scissor	4	b	5
+TM82	TM82 Dragon Tail	4	b	5
+TM83	TM83 Work Up	4	b	5
+TM84	TM84 Poison Jab	4	b	5
+TM85	TM85 Dream Eater	4	b	5
+TM86	TM86 Grass Knot	4	b	5
+TM87	TM87 Swagger	4	b	5
+TM88	TM88 Sleep Talk	4	b	5
+TM89	TM89 U-turn	4	b	5
+TM90	TM90 Substitute	4	b	5
+TM91	TM91 Flash Cannon	4	b	5
+TM92	TM92 Trick Room	4	b	5
+TM93	TM93 Wild Charge	4	b	5
+TM94	TM94 Rock Smash	4	b	5
+TM95	TM95 Snarl	4	b	5
+HM01	HM01 Cut	4	-	5
+HM02	HM02 Fly	4	-	5
+HM03	HM03 Surf	4	-	5
+HM04	HM04 Strength	4	-	5
+HM05	HM05 Waterfall	4	-	5
+HM06	HM06 Dive	4	-	5
+HM07	HM07 Teleport	4	-	5
+HM08	HM08 Flash	4	-	5
+TM96	TM96 Moonblast	4	b	5
+TM97	TM97 Nasty Plot	4	b	5
+TM98	TM98 Baton Pass	4	b	5
+TM99	TM99 Quiver Dance	4	b	5
+TM100	TM100 Defog	4	b	5
+TM101	TM101 Dragon Dance	4	b	5
+TM102	TM102 Spore	4	b	5
+TM103	TM103 Toxic Spikes	4	b	5
+TM104	TM104 Recover	4	b	5
+TM105	TM105 Aqua Jet	4	b	5
+TM108	TM108 Sky Attack	4	b	5
+TM106	TM106 Draining Kiss	4	b	5
+TM107	TM107 Play Rough	4	b	5
+HM09	HM09 Bounce	4	-	5
+HM10	HM10 Rock Climb	4	-	5
+TM109	TM109 Brutal Swing	4	b	5
+TM110	TM110 Aurora Veil	4	b	5
+TM111	TM111 Dazzling Gleam	4	b	5
+TM112	TM112 Focus Punch	4	b	5
+TM113	TM113 Infestation	4	b	5
+TM114	TM114 Leech Life	4	b	5
+TM115	TM115 Power-Up Punch	4	b	5
+TM116	TM116 Shock Wave	4	b	5
+TM117	TM117 Smart Strike	4	b	5
+TM118	TM118 Steel Wing	4	b	5
+TM119	TM119 Stomping Tantrum	4	b	5
+TM120	TM120 Throat Chop	4	b	5
+TM00	TM00 Counterfeit	4	-	5
+TM121	TM121 Scald	4	b	5
+CHERIBERRY	Cheri Berry	5	h	5
+CHESTOBERRY	Chesto Berry	5	h	5
+PECHABERRY	Pecha Berry	5	h	5
+RAWSTBERRY	Rawst Berry	5	h	5
+ASPEARBERRY	Aspear Berry	5	h	5
+LEPPABERRY	Leppa Berry	5	h	5
+ORANBERRY	Oran Berry	5	h	5
+PERSIMBERRY	Persim Berry	5	h	5
+LUMBERRY	Lum Berry	5	h	5
+SITRUSBERRY	Sitrus Berry	5	h	5
+FIGYBERRY	Figy Berry	5	h	5
+WIKIBERRY	Wiki Berry	5	h	5
+MAGOBERRY	Mago Berry	5	h	5
+AGUAVBERRY	Aguav Berry	5	h	5
+IAPAPABERRY	Iapapa Berry	5	h	5
+RAZZBERRY	Razz Berry	5	h	5
+BLUKBERRY	Bluk Berry	5	h	5
+NANABBERRY	Nanab Berry	5	h	5
+WEPEARBERRY	Wepear Berry	5	h	5
+PINAPBERRY	Pinap Berry	5	h	5
+POMEGBERRY	Pomeg Berry	5	h	5
+KELPSYBERRY	Kelpsy Berry	5	h	5
+QUALOTBERRY	Qualot Berry	5	h	5
+HONDEWBERRY	Hondew Berry	5	h	5
+GREPABERRY	Grepa Berry	5	h	5
+TAMATOBERRY	Tamato Berry	5	h	5
+CORNNBERRY	Cornn Berry	5	h	5
+MAGOSTBERRY	Magost Berry	5	h	5
+RABUTABERRY	Rabuta Berry	5	h	5
+NOMELBERRY	Nomel Berry	5	h	5
+SPELONBERRY	Spelon Berry	5	h	5
+PAMTREBERRY	Pamtre Berry	5	h	5
+WATMELBERRY	Watmel Berry	5	h	5
+DURINBERRY	Durin Berry	5	h	5
+BELUEBERRY	Belue Berry	5	h	5
+OCCABERRY	Occa Berry	5	h	5
+PASSHOBERRY	Passho Berry	5	h	5
+WACANBERRY	Wacan Berry	5	h	5
+RINDOBERRY	Rindo Berry	5	h	5
+YACHEBERRY	Yache Berry	5	h	5
+CHOPLEBERRY	Chople Berry	5	h	5
+KEBIABERRY	Kebia Berry	5	h	5
+SHUCABERRY	Shuca Berry	5	h	5
+COBABERRY	Coba Berry	5	h	5
+PAYAPABERRY	Payapa Berry	5	h	5
+TANGABERRY	Tanga Berry	5	h	5
+CHARTIBERRY	Charti Berry	5	h	5
+KASIBBERRY	Kasib Berry	5	h	5
+HABANBERRY	Haban Berry	5	h	5
+COLBURBERRY	Colbur Berry	5	h	5
+BABIRIBERRY	Babiri Berry	5	h	5
+CHILANBERRY	Chilan Berry	5	h	5
+LIECHIBERRY	Liechi Berry	5	h	5
+GANLONBERRY	Ganlon Berry	5	h	5
+SALACBERRY	Salac Berry	5	h	5
+PETAYABERRY	Petaya Berry	5	h	5
+APICOTBERRY	Apicot Berry	5	h	5
+LANSATBERRY	Lansat Berry	5	h	5
+STARFBERRY	Starf Berry	5	h	5
+ENIGMABERRY	Enigma Berry	5	h	5
+MICLEBERRY	Micle Berry	5	h	5
+CUSTAPBERRY	Custap Berry	5	h	5
+JABOCABERRY	Jaboca Berry	5	h	5
+ROWAPBERRY	Rowap Berry	5	h	5
+PINKANBERRY	Pinkan Berry	5	-	6.4
+GRASSMAIL	Grass Mail	6	b	5
+FLAMEMAIL	Flame Mail	6	b	5
+BUBBLEMAIL	Bubble Mail	6	b	5
+BLOOMMAIL	Bloom Mail	6	b	5
+TUNNELMAIL	Tunnel Mail	6	b	5
+STEELMAIL	Steel Mail	6	b	5
+HEARTMAIL	Heart Mail	6	b	5
+SNOWMAIL	Snow Mail	6	b	5
+SPACEMAIL	Space Mail	6	b	5
+AIRMAIL	Air Mail	6	b	5
+MOSAICMAIL	Mosaic Mail	6	b	5
+BRICKMAIL	Brick Mail	6	b	5
+XATTACK	X Attack	7	h	5
+XATTACK2	XX Attack	7	h	5
+XATTACK3	XXX Attack	7	h	5
+XATTACK6	XXXX Attack	7	h	5
+XDEFENSE	X Defense	7	h	5
+XDEFENSE2	XX Defense	7	h	5
+XDEFENSE3	XXX Defense	7	h	5
+XDEFENSE6	XXXX Defense	7	h	5
+XSPATK	X Sp. Atk	7	h	5
+XSPATK2	XX Sp. Atk	7	h	5
+XSPATK3	XXX Sp. Atk	7	h	5
+XSPATK6	XXXX Sp. Atk	7	h	5
+XSPDEF	X Sp. Def	7	h	5
+XSPDEF2	XX Sp. Def	7	h	5
+XSPDEF3	XXX Sp. Def	7	h	5
+XSPDEF6	XXXX Sp. Def	7	h	5
+XSPEED	X Speed	7	h	5
+XSPEED2	XX Speed	7	h	5
+XSPEED3	XXX Speed	7	h	5
+XSPEED6	XXXX Speed	7	h	5
+XACCURACY	X Accuracy	7	h	5
+XACCURACY2	XX Accuracy	7	h	5
+XACCURACY3	XXX Accuracy	7	h	5
+XACCURACY6	XXXX Accuracy	7	h	5
+DIREHIT	Dire Hit	7	h	5
+DIREHIT2	Super Dire Hit	7	h	5
+DIREHIT3	Hyper Dire Hit	7	h	5
+GUARDSPEC	Guard Spec.	7	h	5
+RESETURGE	Reset Urge	7	h	5
+ABILITYURGE	Ability Urge	7	h	5
+ITEMURGE	Item Urge	7	h	5
+ITEMDROP	Item Drop	7	h	5
+BLUEFLUTE	Blue Flute	7	h	5
+YELLOWFLUTE	Yellow Flute	7	h	5
+REDFLUTE	Red Flute	7	h	5
+POKEDOLL	Poké Doll	7	h	5
+FLUFFYTAIL	Fluffy Tail	7	h	5
+POKETOY	Poké Toy	7	h	5
+SKINNYLATTE	Latte	7	h	5
+BEER	Beer	7	h	5
+SHOOTER	Tequila	7	h	5
+ODDKEYSTONE	Odd Keystone	8	-	5
+BICYCLE	Bicycle	8	-	5
+OLDROD	Old Rod	8	-	5
+GOODROD	Good Rod	8	-	5
+SUPERROD	Super Rod	8	-	5
+ITEMFINDER	Itemfinder	8	-	5
+DOWSINGMACHINE	Dowsing Machine	8	-	5
+POKERADAR	Poké Radar	8	-	5
+TOWNMAP	Town Map	8	-	5
+POKEFLUTE	Poké Flute	8	-	5
+COINCASE	Coin Case	8	-	5
+SOOTSACK	Soot Sack	8	-	5
+SILPHSCOPE	Silph Scope	8	-	5
+DEVONSCOPE	Quest Journal	8	-	5
+SQUIRTBOTTLE	Squirtbottle	8	-	5
+SPRAYDUCK	Mareanie Doll	8	-	5
+WAILMERPAIL	Golbat Boots	8	-	5
+GRACIDEA	Spaceship Part	8	-	5
+AURORATICKET	Navel Ticket	8	-	5
+OLDSEAMAP	Old Sea Map	8	-	5
+REVEALGLASS	Weather Tracker	8	-	5
+OVALCHARM	Oval Charm	8	-	5
+SHINYCHARM	Shiny Charm	8	-	5
+SSTICKET	S.S.Ticket	8	-	5
+KRABBYLEGS	Krabby Legs	8	-	5
+LOVELETTER	Love Letter	8	-	5
+MASTERBALLPROTO	Master Ball	8	-	5
+MACHETE	Shears	8	-	5
+PICKAXE	Pickaxe	8	-	5
+LANTERN	Lantern	8	-	5
+SURFBOARD	Surfboard	8	-	5
+TELEPORTER	Teleporter	8	-	5
+SCUBAGEAR	Scuba Gear	8	-	5
+LEVER	Dolly	8	-	5
+DEBUGGER	Debugger	8	-	5
+WOODENPLANKS	Wooden Planks	8	-	5
+BRICKS	Bricks	8	-	5
+ROCKETID	Team Rocket ID	8	-	5
+POKEDEX	PokéDex	8	-	5
+CARDKEY	Card Key	8	-	5
+CAPTAINSKEY	Captain's Key	8	-	5
+INFINITESPLICERS	Infinite Splicers	8	-	5
+EXPALL	Exp. All	8	-	5
+OAKSPARCEL	Parcel	8	-	5
+POWERPLANTKEY	Power Plant Key	8	-	5
+MANSIONKEY	Seagallop Pass	8	-	5
+EXPALLOFF	Exp. All	8	-	5
+GASMASK	Gas Mask	8	-	5
+ICEPICK	Ice Pick	8	-	5
+RACEBIKE	Racing Bicycle	8	-	5
+MAGICBOOTS	Magic Boots	8	-	5
+GSBALL	GS Ball	8	-	5
+MAGNETPASS	Train Pass	8	-	5
+BERSERKGENE	Berserk Gene	8	-	5
+AZUREFLUTE	Azure Flute	8	-	5
+RUBY	Ruby	8	-	5
+SAPPHIRE	Sapphire	8	-	5
+EMERALD	Emerald	8	-	5
+NETWORKCHIP	Network Adapter	8	-	5
+DEMHARDMODE	Dem's Badge	8	-	5
+LIGHTSTONE	Light Stone	8	-	5
+DARKSTONE	Dark Stone	8	-	5
+BRONZEEMBLEM	Bronze emblem	8	-	5
+SILVEREMBLEM	Silver emblem	8	-	5
+GOLDEMBLEM	Gold emblem	8	-	5
+CLIMBINGGEAR	Climbing Gear	8	-	5
+JETPACK	Jetpack	8	-	5
+INFINITEREVERSERS	Infinite Reversers	8	-	5
+INFINITESPLICERS2	Infinite Splicers	8	-	5
+DREAMMIRROR	Dream Mirror	8	-	5
+BOXLINK	Box Link	8	-	6.2
+STRANGEPRISM	Strange Prism	8	-	6.2
+STRANGEPLANT	Strange Fruit	8	-	6.2
+REGITABLET	Regi Tablet	8	-	6.2
+BANDLOGO	MMMMemorabilia	8	-	6.2
+SLEEPINGBAG	Sleeping Bag	8	-	6.2
+LUNARFEATHER	Lunar Feather	8	-	6.2
+CORRUPTEDFEATHER	Corrupted Feather	8	-	6.2
+BEDROOMKEY	Bedroom Key	8	-	6.4
+ROCKETUNIFORM	Rocket Uniform	8	-	6.4
+LIFTKEY	Lift Key	8	-	6.4
+EMERGENCYWHISTLE	Emergency Whistle	8	-	6.4

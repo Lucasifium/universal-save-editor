@@ -185,12 +185,18 @@ pub fn show(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
                     }
                 }
                 ui.add_space(4.0);
-                ui.weak(tr("Worked out by the game from your attributes when it loads."));
-                if matches!(g, Game::EldenRing | Game::DarkSouls3) && cx.get("/Character/Name").is_some() {
+                ui.weak(if matches!(g, Game::EldenRing | Game::DarkSouls2) { tr("Worked out by the game from your attributes when it loads.") } else { tr("Worked out from your attributes.") });
+                if matches!(g, Game::EldenRing | Game::DarkSouls3 | Game::DarkSouls2 | Game::DarkSouls1) && cx.get("/Character/Name").is_some() {
                     ui.add_space(8.0);
                     let rows: Vec<(&str, &str)> = [("Name", "/Character/Name"), (tr("New Game+ cycle"), "/Character/New Game+ cycle"), (tr("Scadutree Blessing"), "/Character/Scadutree Blessing"), (tr("Revered Spirit Ash Blessing"), "/Character/Revered Spirit Ash Blessing")].into_iter().filter(|(_, p)| cx.get(p).is_some()).collect();
                     egui_grid(ui, cx, &rows);
-                    ui.weak(tr("A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 16 characters."));
+                    ui.weak(if g == Game::DarkSouls1 {
+                        tr("A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 13 characters.")
+                    } else if g == Game::DarkSouls2 {
+                        tr("A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 14 characters.")
+                    } else {
+                        tr("A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 16 characters.")
+                    });
                     if cx.get("/Character/Scadutree Blessing").is_some() {
                         ui.weak(tr("Blessing levels from Shadow of the Erdtree: Scadutree Blessing up to 20 and Revered Spirit Ash Blessing up to 10. They only matter if you own the DLC."));
                     }
@@ -208,9 +214,13 @@ pub fn show(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
         attributes(ui, cx);
         status(ui, cx);
     }
-    progress(g, ui, cx);
-    spells(ui, cx);
-    flasks(ui, cx);
+    if g == Game::EldenRing {
+        progress(ui, cx);
+        spells(ui, cx);
+        flasks(ui, cx);
+    } else {
+        super::souls::show(g, ui, cx);
+    }
     item_lists(g, ui, cx, lk.accent);
     if g != Game::Sekiro {
         ui.label(RichText::new(trf("Raise attributes here and your {0} follows; change your {1} in the tile above.", &[&in_sentence(lk.level), &in_sentence(lk.currency)])).weak());
@@ -307,13 +317,15 @@ fn slot_of(cx: &GameCtx, base: &str, item: &str) -> Option<String> {
     m.iter().find(|(_, v)| v.get("Item").and_then(|x| x.as_str()) == Some(item)).map(|(k, _)| format!("{base}/{}", pointer_escape(k)))
 }
 
+const LISTS: [&str; 9] = ["Items", "Key items", "Item box", "Storage", "Weapons", "Armor", "Talismans", "Ashes of War", "Rings"];
+
 /// Carried items, key items and storage as grids (and Sekiro's learned skills).
 fn item_lists(g: Game, ui: &mut Ui, cx: &mut GameCtx, accent: Color32) {
     if cx.get("/Items").is_none() {
         return;
     }
     panel(ui, "Inventory", |ui| {
-        let mut names: Vec<String> = ["Items", "Key items", "Item box", "Storage", "Weapons", "Armor", "Talismans", "Ashes of War", "Rings"].iter().filter(|s| cx.get(&format!("/{s}")).is_some()).map(|s| s.to_string()).collect();
+        let mut names: Vec<String> = LISTS.iter().filter(|s| cx.get(&format!("/{s}")).is_some()).map(|s| s.to_string()).collect();
         let skills = g == Game::Sekiro;
         if skills {
             names.push("Skills & tools".into());
@@ -472,16 +484,11 @@ fn item_lists(g: Game, ui: &mut Ui, cx: &mut GameCtx, accent: Color32) {
     });
 }
 
-/// Elden Ring: Sites of Grace, bosses, cookbooks, whetblades, map fragments, summoning pools and colosseums, as ticks;
-/// Dark Souls III: bonfires and bosses.
-fn progress(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
-    let mut lists: Vec<&str> = match g {
-        Game::EldenRing => vec!["Sites of Grace", "Bosses defeated", "Cookbooks", "Whetblades", "Map fragments", "Summoning pools", "Colosseums", "Bell bearings"],
-        Game::DarkSouls3 => vec!["Bonfires", "Bosses defeated"],
-        _ => return,
-    };
+/// Elden Ring: Sites of Grace, bosses, cookbooks, whetblades, map fragments, summoning pools and colosseums, as ticks.
+fn progress(ui: &mut Ui, cx: &mut GameCtx) {
+    let mut lists: Vec<&str> = vec!["Sites of Grace", "Bosses defeated", "Cookbooks", "Whetblades", "Map fragments", "Summoning pools", "Colosseums", "Bell bearings"];
     // Last, so the other tabs keep their places when a save has no gesture list.
-    if g == Game::EldenRing && cx.get("/Gestures").is_some() {
+    if cx.get("/Gestures").is_some() {
         lists.push("Gestures");
     }
     if cx.get(lists[0]).is_none() && cx.get(&format!("/{}", lists[0])).is_none() {
@@ -489,7 +496,7 @@ fn progress(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
     }
     panel(ui, "Progress", |ui| {
         let names: Vec<String> = lists.iter().map(|s| s.to_string()).collect();
-        let t = tabs(ui, if g == Game::DarkSouls3 { "ds3_progress_tab" } else { "er_progress_tab" }, &names);
+        let t = tabs(ui, "er_progress_tab", &names);
         let base = format!("/{}", lists[t]);
         let Some(serde_json::Value::Object(m)) = cx.get(&base).cloned() else { return };
         let on = m.values().filter(|v| v.as_bool() == Some(true)).count();
@@ -504,19 +511,6 @@ fn progress(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
             let dlc_extra: std::collections::HashSet<&str> = crate::fmt::er_inv::dlc_extras().collect();
             let dlc_pools: std::collections::HashSet<&str> = crate::fmt::er_inv::dlc_pools().collect();
             let dlc_gestures: std::collections::HashSet<&str> = crate::fmt::er_inv::dlc_gestures().collect();
-            let ds3_dlc: std::collections::HashSet<&str> = crate::fmt::ds3_inv::dlc_flags().collect();
-            if g == Game::DarkSouls3 {
-                if t == 0 {
-                    if super::quick_button(ui, tr("Unlock base game bonfires"), "") {
-                        tick(cx, &|k| !ds3_dlc.contains(k));
-                    }
-                    if super::quick_button(ui, tr("Unlock DLC bonfires"), tr("Only useful if you own the DLC")) {
-                        tick(cx, &|k| ds3_dlc.contains(k));
-                    }
-                } else if super::quick_button(ui, tr("Mark every boss defeated"), tr("Bosses marked defeated stay gone; their rewards aren't given.")) {
-                    tick(cx, &|_| true);
-                }
-            } else {
             match lists[t] {
                 "Sites of Grace" => {
                     if super::quick_button(ui, tr("Unlock base game graces"), "") {
@@ -579,7 +573,6 @@ fn progress(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
                     }
                 }
             }
-            }
         });
         egui::ScrollArea::vertical().show_list(ui, ("er_progress", t), 320.0, |ui| {
             for (k, v) in &m {
@@ -591,17 +584,15 @@ fn progress(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
                 }
             }
         });
-        ui.weak(match (g, lists[t]) {
-            (Game::DarkSouls3, "Bonfires") => tr("A ticked area has all its bonfires lit, so you can warp to them. Areas marked (DLC) need the DLC. An area with only some bonfires lit shows unticked."),
-            (Game::DarkSouls3, _) => tr("A ticked boss is marked defeated: the fight is gone and its rewards and story steps don't happen, so quests that wait for a boss can get stuck. Unticking brings the boss back to fight again."),
-            (_, "Sites of Grace") => tr("Graces you unlock show up on the map for fast travel. Shadow of the Erdtree graces need the DLC."),
-            (_, "Bosses defeated") => tr("Only the boss flag is changed, so the encounter is gone and its rewards and story steps don't happen. Quests that wait for a boss can get stuck."),
-            (_, "Cookbooks") => tr("A ticked cookbook counts as read, so its recipes are known. The book itself isn't added to your items."),
-            (_, "Whetblades") => tr("A ticked whetblade can be chosen at a Site of Grace once you carry the Whetstone Knife."),
-            (_, "Summoning pools") => tr("A ticked summoning pool is activated, so you can summon helpers there. Pools are named by their area; the game gives them no names."),
-            (_, "Colosseums") => tr("A ticked colosseum is unlocked for player-versus-player battles."),
-            (_, "Bell bearings") => tr("A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items."),
-            (_, "Gestures") => tr("A ticked gesture is unlocked, so you can put it on your gesture wheel in the game. Gestures on your wheel stay ticked; pre-order and unused gestures aren't listed."),
+        ui.weak(match lists[t] {
+            "Sites of Grace" => tr("Graces you unlock show up on the map for fast travel. Shadow of the Erdtree graces need the DLC."),
+            "Bosses defeated" => tr("Only the boss flag is changed, so the encounter is gone and its rewards and story steps don't happen. Quests that wait for a boss can get stuck."),
+            "Cookbooks" => tr("A ticked cookbook counts as read, so its recipes are known. The book itself isn't added to your items."),
+            "Whetblades" => tr("A ticked whetblade can be chosen at a Site of Grace once you carry the Whetstone Knife."),
+            "Summoning pools" => tr("A ticked summoning pool is activated, so you can summon helpers there. Pools are named by their area; the game gives them no names."),
+            "Colosseums" => tr("A ticked colosseum is unlocked for player-versus-player battles."),
+            "Bell bearings" => tr("A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items."),
+            "Gestures" => tr("A ticked gesture is unlocked, so you can put it on your gesture wheel in the game. Gestures on your wheel stay ticked; pre-order and unused gestures aren't listed."),
             _ => tr("Ticked map pieces are shown on your map."),
         });
     });

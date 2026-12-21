@@ -24,6 +24,7 @@ mod deus_ex;
 mod dragon_age;
 mod fallout12;
 mod fromsoft;
+mod souls;
 pub mod minecraft;
 mod golden_sun;
 mod half_life;
@@ -43,11 +44,13 @@ pub mod nms;
 mod satisfactory;
 pub mod raft;
 mod raft_items;
+mod essentials_classic;
 mod infinite_fusion;
 mod pokemon;
 mod expedition33;
 mod ffr;
 mod fallout3nv;
+mod ff12;
 mod ff16;
 mod nier;
 mod nioh2;
@@ -141,6 +144,7 @@ mod trucks;
 mod x4;
 mod mgsv;
 mod mhrise;
+mod mhwilds;
 mod ffpr;
 mod woh;
 
@@ -162,6 +166,8 @@ pub enum Game {
     TerrariaWorld,
     Pokemon,
     InfiniteFusion,
+    /// Another fan game made with Pokémon Essentials.
+    Essentials,
     Bethesda,
     Hades,
     Stardew,
@@ -205,6 +211,7 @@ pub enum Game {
     P4g,
     Ffx2,
     P5r,
+    P5s,
     Ffx,
     Metro,
     Yakuza0,
@@ -280,6 +287,7 @@ impl Game {
             Game::Hades => "Hades",
             Game::LastEpoch => "Last Epoch",
             Game::InfiniteFusion => "Pok\u{00E9}mon Infinite Fusion",
+            Game::Essentials => "Pok\u{00E9}mon fan game",
             Game::Stardew => "Stardew Valley",
             Game::Minecraft => "Minecraft",
             Game::MinecraftBedrock => "Minecraft (Bedrock)",
@@ -307,7 +315,7 @@ impl Game {
     /// Name of the tab that shows the screen.
     pub fn tab_label(self) -> &'static str {
         match self {
-            Game::Pokemon | Game::InfiniteFusion => crate::i18n::tx("Trainer"),
+            Game::Pokemon | Game::InfiniteFusion | Game::Essentials => crate::i18n::tx("Trainer"),
             Game::TerrariaWorld => crate::i18n::tx("World"),
             Game::Terraria | Game::Minecraft | Game::Stardew => crate::i18n::tx("Player"),
             Game::Isaac => crate::i18n::tx("Basement"),
@@ -338,7 +346,7 @@ impl Game {
             Game::P3r => crate::i18n::tx("Protagonist"),
             Game::P4g => crate::i18n::tx("Protagonist"),
             Game::Ffx2 => crate::i18n::tx("Gullwings"),
-            Game::P5r => crate::i18n::tx("Phantom Thieves"),
+            Game::P5r | Game::P5s => crate::i18n::tx("Phantom Thieves"),
             Game::Ffx => crate::i18n::tx("Party"),
             Game::Metro => crate::i18n::tx("Artyom"),
             Game::Yakuza0 => crate::i18n::tx("Kiryu & Majima"),
@@ -410,7 +418,8 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         "Terraria player" => Game::Terraria,
         "Terraria world" => Game::TerrariaWorld,
         k if k.starts_with("Pok\u{00E9}mon") => Game::Pokemon,
-        crate::fmt::essentials::KIND => Game::InfiniteFusion,
+        crate::fmt::essentials::KIND if crate::fmt::essentials::is_infinite_fusion(root) => Game::InfiniteFusion,
+        crate::fmt::essentials::KIND | crate::fmt::essentials_classic::KIND => Game::Essentials,
         "Fallout 1 save" | "Fallout 2 save" => Game::Fallout12,
         "Deus Ex map save" | "Deus Ex save info" => Game::DeusEx,
         k if (k.starts_with("Skyrim") || k.starts_with("Fallout") || k.starts_with("Enderal")) && has("/Save") => Game::Bethesda,
@@ -456,6 +465,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         "Persona 4 Golden save" => Game::P4g,
         "Final Fantasy X-2 save" => Game::Ffx2,
         "Persona 5 Royal save" => Game::P5r,
+        "Persona 5 Strikers save" => Game::P5s,
         "Final Fantasy X save" => Game::Ffx,
         "Metro player save" => Game::Metro,
         "Yakuza 0 save" => Game::Yakuza0,
@@ -857,6 +867,8 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::TerrariaWorld => terraria_world::show(ui, cx),
         Game::Pokemon => pokemon::show(ui, cx),
         Game::InfiniteFusion => infinite_fusion::show(ui, cx),
+        Game::Essentials if crate::fmt::essentials_classic::parts(cx.root).is_some() => essentials_classic::show(ui, cx),
+        Game::Essentials => infinite_fusion::show(ui, cx),
         Game::Bethesda => dashboards::bethesda(ui, cx),
         Game::Hades => dashboards::hades(ui, cx),
         Game::Stardew => dashboards::stardew(ui, cx),
@@ -889,6 +901,7 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::P4g => screens2::p4g(ui, cx),
         Game::Ffx2 => screens2::ffx2(ui, cx),
         Game::P5r => screens2::p5r(ui, cx),
+        Game::P5s => screens2::p5s(ui, cx),
         Game::Ffx => screens2::ffx(ui, cx),
         Game::Metro => screens2::metro(ui, cx),
         Game::Yakuza0 => screens2::yakuza0(ui, cx),

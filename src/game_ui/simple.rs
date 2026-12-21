@@ -11,6 +11,7 @@ use eframe::egui::{self, Color32, Ui};
 use serde_json::Value;
 
 mod choices;
+mod classic_specs;
 pub mod cuphead_ids;
 pub mod gungeon_flags;
 pub mod families;
@@ -36,7 +37,7 @@ pub use specs::SPECS;
 pub fn all() -> &'static [&'static Spec] {
     static ALL: std::sync::OnceLock<Vec<&'static Spec>> = std::sync::OnceLock::new();
     ALL.get_or_init(|| {
-        let mut all: Vec<&'static Spec> = SPECS.iter().chain(specs_more::MORE.iter()).chain(specs_np3::NP3.iter()).collect();
+        let mut all: Vec<&'static Spec> = SPECS.iter().chain(specs_more::MORE.iter()).chain(specs_np3::NP3.iter()).chain(classic_specs::CLASSIC.iter()).collect();
         // The games described in data/games come last.
         all.extend(defs::load().into_iter().map(|s| &*Box::leak(Box::new(s))));
         all
@@ -679,7 +680,10 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
         s.sections.iter().map(|sec| (sec, rows_of(sec))).filter(|(_, rows)| rows.iter().any(|(_, p)| cx.get(p).is_some())).collect();
     columns(ui, 360.0, visible.len(), |ui, k| {
         let (sec, rows) = &visible[k];
-        panel(ui, &tr_text(sec.title), |ui| {
+        // `panel` translates the title itself; only a "Name: rest" title needs help here. (Twice
+        // turned the German for "Attributes" into the German for "Attribute".)
+        let known = crate::i18n::tr_any(sec.title) != sec.title;
+        panel(ui, if known { sec.title.to_string() } else { tr_text(sec.title) }.as_str(), |ui| {
             let shown: Vec<&(&str, String)> = rows.iter().filter(|(_, p)| cx.get(p).is_some()).collect();
             // In columns where the window is wide, so a long panel doesn't leave most of it empty.
             super::row_columns(ui, 380.0, shown.len(), |ui, range, col| {
@@ -862,6 +866,12 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                             apply_max(cx, l);
                         }
                     }
+                    if s.name == "Monster Hunter Rise" {
+                        super::mhrise::add_item(ui, cx, l);
+                    }
+                    if s.name == "Monster Hunter Wilds" {
+                        super::mhwilds::add_item(ui, cx, l);
+                    }
                     let q = filter(ui, &format!("{i}/{li}"), list.len());
                     let mut shown: Vec<(String, &String)> = list.iter().map(|(id, p)| (name_of(l, id), p)).filter(|(name, _)| q.is_empty() || name.to_lowercase().contains(&q)).collect();
                     // A to Z, as the other lists of names are; entries without a name of their
@@ -913,10 +923,16 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
         super::gungeon::show(ui, cx);
     }
     if s.name == "Monster Hunter Rise" {
-        super::mhrise::show(ui, cx);
+        super::mhrise::show(ui, cx, &s.lists[0]);
+    }
+    if s.name == "Monster Hunter Wilds" {
+        super::mhwilds::show(ui, cx, s.lists);
     }
     if s.name == "Final Fantasy Pixel Remaster (I-VI)" {
         super::ffpr::show(ui, cx);
+    }
+    if s.kind == Some(crate::fmt::ff12::KIND) {
+        super::ff12::show(ui, cx);
     }
 }
 

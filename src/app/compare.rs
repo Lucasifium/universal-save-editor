@@ -252,7 +252,7 @@ mod tests {
     use serde_json::json;
 
     fn j(v: Value) -> Content {
-        Content::Json { value: v.into(), pretty: true }
+        Content::Json { value: v.into(), layout: crate::formats::Layout::Pretty }
     }
 
     #[test]

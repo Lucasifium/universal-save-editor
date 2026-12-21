@@ -67,6 +67,7 @@ pub static SPECS: &[Spec] = &[
     BITBURNER,
     TERRA_INVICTA,
     PRISON,
+    FF12,
     FF13,
     SONIC_MANIA,
     CAVE_STORY_PLUS,

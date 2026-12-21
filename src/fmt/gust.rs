@@ -29,7 +29,7 @@ fn roots(d: &[u8]) -> Option<Vec<(String, usize, usize)>> {
     let mut cur = 32;
     while cur + 8 < d.len() {
         let sz = le32(d, cur);
-        if sz < 8 || cur + sz > d.len() {
+        if sz < 8 || cur.saturating_add(sz) > d.len() {
             break;
         }
         let end = d[cur + 4..cur + sz].iter().position(|&b| b == 0)? + cur + 4;

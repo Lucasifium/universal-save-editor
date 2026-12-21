@@ -2,6 +2,27 @@
 
 ## Unreleased
 
+- Dark Souls Remastered and Prepare to Die Edition: change your name, New Game+ cycle, covenant, bosses, bonfire kindling and Estus Flask level, and pick a weapon's infusion or an armor's level. Items can now be edited in the Prepare to Die Edition too.
+- Dark Souls II: Scholar of the First Sin: change your name and New Game+ cycle, infuse weapons, level armor, and add gestures and items in the item box. Every item now stops at the game's own limits. Adding the Dagger, Longsword, Knight set and some others now gives you the real item.
+- Dark Souls III: add key items, attune spells, split and level the Estus Flasks, and tick single bonfires and gestures. Item counts stop at the game's own limits, and added weapons and armor are now stored the way the game stores its own.
+- Grand Theft Auto V: new screen for story mode saves on PC, with cash, skills, weapons, businesses, collectibles and the 100% checklist.
+- Grand Theft Auto III, Vice City and San Andreas - The Definitive Edition: new screens for money, statistics and collectibles, plus weapons, side jobs, skills and story progress where the game saves them.
+- Ni no Kuni II: new screen for money, the party and every item by name, with a Max crafting materials button.
+- Jade Empire: new screen for silver, attributes, alignment, health, chi, focus and follower levels.
+- Mount & Blade: With Fire & Sword: new screen for gold, attributes, skills, companions, troops, prisoners and inventory.
+- Torment: Tides of Numenera: new screen for shins, XP, health and stat pools of the whole party, and supplies.
+- Vampyr: new screen for shillings, XP, health, blood, ammunition, serums and crafting materials.
+- Might and Magic VII: new screen for gold, food, classes, attributes, resistances, skills and spells.
+- Persona 5 Royal: add Personas to Joker's empty slots and register any Persona in the compendium. Skill, weapon, gun and accessory names now match the game.
+- Persona 4 Golden: edit the party's levels, stats and skills, Social Link ranks and the compendium, and add new Personas. Setting a level sets its experience too.
+- Persona 3 Reload: edit items, difficulty, Personas and their skills, party stats and the compendium. Episode Aigis saves open too. Ken and Koromaru are no longer swapped.
+- Persona 5 Strikers: add any item, change the party's levels and skills, carry new Personas and fill the compendium.
+- Monster Hunter Rise: add items and charms, fill the pouch, upgrade armour and max crafting materials. Sunbreak items now show by name.
+- Monster Hunter Wilds: add items and decorations, and edit the item pouch.
+- Monster Hunter: World (saves from before Iceborne): edit the item and ammo pouches.
+- Pokémon Infinite Fusion: change a Pokémon's species or fusion, moves, Ability, held item, Poké Ball and nickname, and add or remove bag items.
+- Pokémon: Let's Go, Pikachu! and Let's Go, Eevee! saves open: change species, Alolan forms, levels, IVs, AVs, moves and the bag. Stats and CP follow.
+- Pokémon fan games made with Pokémon Essentials have a screen of their own: money, badges, party, PC boxes and bag.
 - Browser version: Minecraft Bedrock worlds now open. Before, they stopped the page.
 - Browser version: the XCOM 2 profile file no longer stops the page.
 - Browser version: saves it can't open now say so and point to the download.
@@ -17,6 +38,7 @@
 - Slay the Spire: pick cards, relics and potions by name, upgrade the whole deck at once, and set energy, cards drawn and orb slots.
 - The Binding of Isaac: Rebirth: achievements, collectibles and challenges are listed by name, and completion marks can be set for each character. Several counters were showing the wrong number, and the first Rebirth's saves did not open. Both are fixed.
 - Salt and Sanctuary: change your creed, and your standing and devotion with each one.
+- Skyrim: raise the perks of all 18 skill trees, without perk points.
 - XCOM 2: move a soldier's weapon or armour to another tier.
 - Tears of the Kingdom: upgrade armour, from 0 to 4.
 - Last Epoch: items from current game versions can be edited.
@@ -27,8 +49,15 @@
 - Deltarune: items, gear, storage and spells are listed by name, including in Chapter 2 and later.
 - Minecraft Java and Bedrock: fill empty slots, swap or remove items, and add or remove enchantments in the inventory, armour slots and ender chest. The player's position, the game rules and a Repair all items button are new too.
 - Big saves open in about half the time and use far less memory, so more late-game X4: Foundations saves open in full. The browser version says when a file is too big for it.
+- JSON saves keep the layout the game gave them. Only the values you change are rewritten.
+- A save marked read-only is left as it is, with a message saying how to turn that off.
+- If the game writes the save while the editor is still preparing its own copy, the game's file is kept.
+- Backups work for saves with very long file names.
+- Several kinds of damaged file that could close the program are now refused with an error.
 - Screen readers now read the name of more fields, and Preferences and the Save manager start with the keyboard on their first control.
+- Notes on many game screens that still showed in English now follow your language.
 - More names are translated, RimWorld needs show as percentages, and Tears of the Kingdom lists more materials by name.
+- Final Fantasy XII The Zodiac Age: new game screen. Edit gil, levels, stats, jobs, licenses, gambits and gear, and set how many of every item and piece of loot you own.
 
 ## 0.9.15
 

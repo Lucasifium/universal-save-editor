@@ -6,7 +6,7 @@
 //! The list is read into a tree whose values are patched in place in the text, so everything
 //! the screen doesn't touch is written back as it was.
 
-use crate::tree::{child, num, text_to_value, value_to_text, Backend, Patches, TreeDoc};
+use crate::tree::{child, num, plain_decimal, text_to_value, value_to_text, Backend, Patches, TreeDoc};
 use base64::engine::{general_purpose::GeneralPurposeConfig, DecodePaddingMode, GeneralPurpose};
 use base64::{alphabet, Engine};
 use serde_json::{Map, Value};
@@ -130,6 +130,10 @@ impl GdBackend {
 }
 
 impl Backend for GdBackend {
+    fn normalize(&self, _leaf: usize, v: Value) -> Value {
+        plain_decimal(v)
+    }
+
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         let mut p = Patches::default();
         for (leaf, v) in changes {
