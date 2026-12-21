@@ -30,8 +30,8 @@ Attack on Titan 3	none	no public save found; synthetic chunks only
 Attack on Titan 3 (Motivation)	none	no public save found; synthetic chunks only
 Axiom Verge	sample	public save from savegame.pro, decrypted with the game's fixed key
 BALL x PIT	sample	public release asset of the VdustR/game-save-ball-pit editor repository (a maxed v1.301 save)
-Balatro	none	no public save found
-BalatroMeta	none	no public meta.jkr found; synthetic only
+Balatro	sample	public run saves from an open-source repository, made with mods; the save of an unmodded run is synthetic
+BalatroMeta	sample	public meta.jkr from an open-source repository
 Banjo-Kazooie	sample	public fixture from the game-tools-collection repository
 Banjo-Tooie	sample	public fixture from the game-tools-collection repository
 Batman: Arkham City	sample	public fixture from the ArkhamSaveParser repository
@@ -61,7 +61,9 @@ Chef: A Restaurant Tycoon Game	sample	public saves from a save-sharing site
 Chrono Cross	sample	public fixture from the game-tools-collection repository
 Chrono Trigger (SNES)	sample	public fixture from the Game-Saves repository
 Civilization IV: Beyond the Sword	sample	public fixtures from the c4lib and civ4save repositories (12 unmodded saves)
+Civ5	sample	public fixtures from the js-civ5save, civ5-saveparser, Civ5Mapper and civ5-pbem-server repositories
 Civ6	sample	public fixture from the civ6-save-parser repository
+Civ7	sample	public fixtures from the civ7-save-parser and Civ7Saves repositories
 Clicker Heroes	sample	public fixture from the clicker-heroes-save-decoder repository
 Content Warning	sample	public save from a save-sharing site
 Cookie Clicker	sample	public exported save text from a web-page repository
@@ -287,7 +289,7 @@ PC Building Simulator	sample	public saves from savegameworld.com (pc-pc-building
 Palworld	sample	public fixture from the pygvas repository
 PalworldWorld	sample	public fixtures from the palworld-save-tools repository
 Paper Mario	sample	public fixture from the game-tools-collection repository
-Paradox	sample	public Stellaris 4.4, 4.5 and 4.6 saves from the test data of an open-source galaxy editor
+Paradox	sample	public Stellaris 4.4, 4.5 and 4.6 saves from the test data of an open-source galaxy editor; public CK3, EU5, Victoria 3 and Imperator saves from the test fixtures of the jomini parser
 Pathfinder	sample	public saves from savegameworld.com (Kingmaker and Wrath of the Righteous)
 Pathway	sample	public save from savegame.pro (pc-pathway-savegame)
 Phasmophobia	sample	public save from savegameworld.com (pc-phasmaphobia-savegame-180lvl; older file layout)
@@ -403,7 +405,7 @@ Terraria	sample	public player file (file version 319, Terraria 1.4.5) from an op
 TerrariaWorld	none	no public save found
 The Ascent	sample	public save from a save-sharing site
 The Banner Saga 3	sample	public fixture from the Game-Saves repository
-The Binding of Isaac: Rebirth	sample	public fixture from the isaac-save-installer repository
+Isaac	sample	public saves of all four versions from a save-sharing site
 The Bouncer	sample	public fixture from the game-tools-collection repository
 The Elder Scrolls II: Daggerfall (Daggerfall Unity)	none	no public save found
 The Elder Scrolls III: Morrowind	sample	public fixture from the Game-Saves repository
@@ -564,7 +566,7 @@ Necesse	sample	public world with four player files from the necesse-saves reposi
 Vintage Story	sample	public world (.vcdbs) from the VintageStorySaves repository on GitHub
 Slay the Spire character record	sample	public preferences files from a GitHub repository
 Slay the Spire unlock progress	sample	public preferences files from a GitHub repository
-Balatro profile	none	no public profile.jkr found; synthetic only
+Balatro profile	sample	public profile.jkr from an open-source repository
 Nioh 3	sample	public decrypted PC save from alfizari/Nioh-3-Save-Editor (PC/decr_SAVEDATA.BIN, data part after the 0x158 header)
 Kingdom Come: Deliverance	sample	public saves from savegameworld.com (kingdom_come_deliverance_save_pack, 11 saves of one playthrough) and savegame.pro
 Trimps	sample	public exported saves from an open-source repository (MIT)

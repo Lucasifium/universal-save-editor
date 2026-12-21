@@ -1139,6 +1139,8 @@ pub(super) const KH3: Spec = Spec {
             }),
         },
         List { title: "Items", path: "/Items", shape: Shape::Map, names: &[], max: None },
+        List { title: "Weapons", path: "/Weapons", shape: Shape::Map, names: &[], max: None },
+        List { title: "Armor and accessories", path: "/Armor and accessories", shape: Shape::Map, names: &[], max: None },
     ],
     tables: &[],
 };
