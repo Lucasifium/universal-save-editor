@@ -122,11 +122,14 @@ pub struct Spec {
     pub tables: &'static [Table],
 }
 
+/// Its packed saves (1.5 and later) read as the same tree as its JSON ones, so one spec has both.
+const COTL: &str = "Cult of the Lamb";
+
 impl Spec {
     pub(crate) fn matches(&self, kind: &str, root: &Value) -> bool {
         let kind_ok = match self.kind {
             Some(k) => kind == k,
-            None => kind == "JSON",
+            None => kind == "JSON" || (kind == crate::fmt::cotl::KIND && self.name == COTL),
         };
         kind_ok && self.markers.iter().all(|m| root.pointer(&resolve(root, m)).is_some())
     }
@@ -160,7 +163,7 @@ static HASH_KEYS: [&str; 2] = ["_Hash", "Hash"];
 ///   nesting differ between games, versions and saves; a field with a distinctive name is
 ///   found wherever it is.
 pub fn resolve(root: &Value, p: &str) -> String {
-    if !p.contains("/@") && !p.contains("/=") && !p.contains("/**/") {
+    if !p.contains("/@") && !p.contains("/=") && !p.contains("/**/") && !p.contains("/^") {
         return p.to_string();
     }
     if p.contains("/**/") {
@@ -194,6 +197,16 @@ fn resolve_steps(root: &Value, p: &str) -> String {
             }
             cur = Some(found);
             i += if stop { 2 } else { 1 };
+            continue;
+        }
+        // `^names=wanted/values`: two arrays side by side. The entry of `values` at the place
+        // where `names` holds `wanted`.
+        if let Some((names, wanted)) = seg.strip_prefix('^').and_then(|s| s.split_once('=')) {
+            let at = cur.and_then(|c| c.get(names)).and_then(Value::as_array).and_then(|a| a.iter().position(|v| v.as_str() == Some(wanted)));
+            let (Some(at), Some(values)) = (at, segs.get(i + 1)) else { return "/\u{0}no such entry".to_string() };
+            out.push_str(&format!("/{values}/{at}"));
+            cur = cur.and_then(|c| c.get(*values)).and_then(|a| a.get(at));
+            i += 2;
             continue;
         }
         let seg = match (seg.strip_prefix('@').and_then(|h| h.parse::<u64>().ok()), cur) {
@@ -879,6 +892,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
             }
         }
     }
+    if s.name == COTL {
+        super::cult::show(ui, cx);
+    }
     if s.name == "Cuphead" {
         super::cuphead::show(ui, cx);
     }
@@ -915,6 +931,13 @@ pub(crate) mod tests {
             }
             cur = o.entry(k.clone()).or_insert(json!({}));
         }
+    }
+
+    #[test]
+    fn a_step_can_look_up_the_same_place_in_the_array_beside() {
+        let v = serde_json::json!({"p": {"keys": ["a", "r"], "values": [1, 7]}});
+        assert_eq!(super::resolve(&v, "/p/^keys=r/values"), "/p/values/1");
+        assert!(super::resolve(&v, "/p/^keys=x/values").starts_with("/\u{0}"));
     }
 
     #[test]

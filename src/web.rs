@@ -82,6 +82,19 @@ pub async fn start(canvas_id: String) -> Result<(), JsValue> {
         .await
 }
 
+/// The biggest file the page takes. It is held twice while it is read, and a page has at most
+/// 4 GB to itself.
+const MOST_MB: usize = 512;
+
+/// Is a file of `len` bytes more than the page can hold? If it is, `take_pick_error` says so.
+pub fn refuse_too_big(len: f64) -> bool {
+    let mb = (len / 1048576.0).ceil() as usize;
+    if mb > MOST_MB {
+        PICK_ERROR.with(|f| *f.borrow_mut() = Some(crate::i18n::trf("it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.", &[&mb, &MOST_MB])));
+    }
+    mb > MOST_MB
+}
+
 /// Keeps a file the user gave the page, under its own name, and returns where it is. A handle
 /// picked earlier under that name and not yet settled is let go.
 pub fn keep(name: &str, data: &[u8]) -> PathBuf {
@@ -103,6 +116,9 @@ pub fn pick_file(ctx: &egui::Context) {
     let inp = input.clone();
     let on_change = Closure::once_into_js(move || {
         let Some(file) = inp.files().and_then(|f| f.get(0)) else { return };
+        if refuse_too_big(file.size()) {
+            return ctx.request_repaint();
+        }
         wasm_bindgen_futures::spawn_local(async move {
             let Ok(buf) = wasm_bindgen_futures::JsFuture::from(file.array_buffer()).await else { return };
             let data = js_sys::Uint8Array::new(&buf).to_vec();
@@ -143,7 +159,11 @@ pub fn pick_file_in_place(ctx: &egui::Context) {
             Ok(v) if v.is_null() || v.is_undefined() => {}
             Ok(v) => {
                 let name = field_text(&v, "name");
-                let data = js_sys::Uint8Array::new(&field(&v, "data")).to_vec();
+                let data = js_sys::Uint8Array::new(&field(&v, "data"));
+                if refuse_too_big(data.length().into()) {
+                    return ctx.request_repaint();
+                }
+                let data = data.to_vec();
                 let p = keep(&name, &data);
                 PENDING.with(|h| h.borrow_mut().insert(p.clone(), field(&v, "handle")));
                 PICKED.with(|q| q.borrow_mut().push(p));

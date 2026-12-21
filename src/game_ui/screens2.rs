@@ -2294,19 +2294,24 @@ fn p5s_party(ui: &mut Ui, cx: &mut GameCtx, base: &str) {
 fn p5s_personas(ui: &mut Ui, cx: &mut GameCtx, base: &str) {
     let list = join(base, "Carried");
     let slots: Vec<(String, String)> = keys_of(cx, &list).into_iter().map(|k| (cx.text(&join(&list, &k)).unwrap_or_default(), join(&list, &k))).collect();
+    let all = join(base, "Personas");
+    let mut held: Vec<(String, String)> = slots.iter().filter(|(n, _)| n != "None").map(|(n, _)| (n.clone(), join(&all, n))).collect();
     if slots.is_empty() {
-        return;
+        // The list couldn't be read: every Persona's level and skills instead.
+        held = keys_of(cx, &all).into_iter().map(|n| (n.clone(), join(&all, &n))).collect();
     }
-    let held: Vec<(String, String)> = slots.iter().filter(|(n, _)| n != "None").map(|(n, _)| (n.clone(), join(&join(base, "Personas"), n))).collect();
-    panel(ui, "Personas you carry", |ui| {
+    let carried = |ui: &mut Ui, cx: &mut GameCtx| {
         ui.horizontal_wrapped(|ui| {
             // The filled places and the next empty one.
             for (_, p) in slots.iter().take(held.len() + 1) {
                 cx.compact(ui, p, 150.0);
             }
         });
-        ui.weak(tr("Pick a Persona in the empty place to add it, or None to let one go. The one in use has to stay."));
-    });
+        ui.weak(tr("Pick a Persona in the empty place to add it, or None to let the last one go. The one in use has to stay."));
+    };
+    if !slots.is_empty() {
+        panel(ui, "Personas you carry", |ui| carried(ui, cx));
+    }
     panel(ui, "Level and skills", |ui| {
         egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("p5s_personas_s").show_locked(ui, |ui| {
             egui::Grid::new("p5s_personas").striped(true).spacing([10.0, 4.0]).show(ui, |ui| {

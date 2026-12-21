@@ -39,7 +39,7 @@ const LEVEL: usize = 42;
 const SKILL: usize = 44;
 const ID: usize = 60;
 const REGISTERED: usize = 63;
-/// The carried Personas' ids, then (at +22) which of them is in use and (at +23) how many fit.
+/// The carried Personas' ids, then (at +22) the place of the one in use and (at +23) how many fit.
 const STOCK: usize = 0x832CA;
 const STOCK_SLOTS: usize = 10;
 const EMPTY: u16 = 0xFFFF;
@@ -104,26 +104,15 @@ fn records_ok(d: &[u8], base: usize) -> bool {
         usize::from(u16_at(d, at + ID)) == n / 2 && (1..=99).contains(&u16_at(d, at + LEVEL))
     }) && (0..16).all(|c| {
         let at = base + LEVELS + CHARACTER * c;
-        (1..=99).contains(&u16_at(d, at)) && usize::from(u16_at(d, at + 2)) == c
+        // Everyone but the protagonist has a Persona of their own; Sophia's changes in the story.
+        let own = usize::from(u16_at(d, at + 4));
+        let fits = !(1..10).contains(&c) || own == c || (c == 8 && own == 10);
+        (1..=99).contains(&u16_at(d, at)) && usize::from(u16_at(d, at + 2)) == c && fits
     })
 }
 
 fn registered_at(base: usize, id: usize) -> [usize; 2] {
     [0, 1].map(|half| base + RECORDS + RECORD * (2 * id + half) + REGISTERED)
-}
-
-/// Keeps "which Persona is in use" on the same Persona after the list has changed.
-fn settle(d: &mut Vec<u8>, touched: &[usize]) {
-    for slot in 1..10 {
-        let at = HEADER + slot * SLOT + STOCK;
-        if touched.iter().any(|t| (at..at + 2 * STOCK_SLOTS).contains(t)) {
-            let used = u16_at(d, HEADER + slot * SLOT + LEVELS + 4);
-            if let Some(i) = (0..STOCK_SLOTS).find(|i| u16_at(d, at + 2 * i) == used) {
-                d[at + 22] = i as u8;
-            }
-        }
-    }
-    p5s_fix(d);
 }
 
 /// Shows the eight skills of the record at `at`.
@@ -233,13 +222,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if b.is_empty() {
         return Err("no occupied save slot".into());
     }
-    let mut doc = b.finish(KIND_P5S, Checksum::Touched(settle)).with_note(crate::i18n::tx("Money, items, the party's levels and skills, and the Personas you carry, for each save slot."));
-    let original = doc.editable.keys().filter(|p| p.ends_with("/Level") || p.ends_with("/Experience")).filter_map(|p| Some((p.clone(), doc.view.pointer(p)?.clone()))).collect();
+    let mut doc = b.finish(KIND_P5S, Checksum::Custom(p5s_fix)).with_note(crate::i18n::tx("Money, items, the party's levels and skills, and the Personas you carry, for each save slot."));
+    let original = doc.editable.iter().map(|(p, _)| p).filter(|p| p.ends_with("/Level") || p.ends_with("/Experience")).filter_map(|p| Some((p.clone(), doc.view.pointer(&p)?.clone()))).collect();
     doc.rule(Arc::new(Links { used, original }));
     Ok(doc)
 }
 
-/// Keeps levels with their experience, the carried Personas without gaps and skills known once.
+/// Keeps levels with their experience, and the carried Personas and skills known once and without
+/// gaps.
 #[derive(Debug)]
 struct Links {
     /// The Persona the protagonist uses, by save slot (pointer).
@@ -248,27 +238,16 @@ struct Links {
     original: HashMap<String, Value>,
 }
 
-/// The carried Personas of the slot at `list`, empty places left out.
-fn names<'v>(view: &'v Value, list: &str) -> Vec<&'v str> {
-    view.pointer(list).and_then(Value::as_object).into_iter().flat_map(|m| m.values()).filter_map(Value::as_str).filter(|n| *n != NONE).collect()
-}
-
-/// Splits "/Save slot 1/Carried/Persona 02" into "/Save slot 1" and "/Save slot 1/Carried".
-fn carried_list(ptr: &str) -> Option<(&str, &str)> {
-    let list = ptr.rsplit_once('/')?.0;
-    Some((list.strip_suffix("/Carried")?, list))
+/// "/Save slot 1" of "/Save slot 1/Carried/Persona 02".
+fn carried_slot(ptr: &str) -> Option<&str> {
+    ptr.rsplit_once('/')?.0.strip_suffix("/Carried")
 }
 
 impl Rules for Links {
     fn derived(&self, ptr: &str, view: &Value) -> Vec<(String, Value)> {
-        if let Some((slot, list)) = carried_list(ptr) {
-            let held = names(view, list);
-            let keys = view.pointer(list).and_then(Value::as_object).map(|m| m.keys()).into_iter().flatten();
-            let mut out: Vec<(String, Value)> = keys.enumerate().map(|(i, k)| (format!("{list}/{k}"), Value::from(held.get(i).copied().unwrap_or(NONE)))).collect();
-            if let Some(name) = view.pointer(ptr).and_then(Value::as_str).filter(|n| *n != NONE) {
-                out.push((format!("{slot}/Compendium/{}", crate::tree::esc(name)), true.into()));
-            }
-            return out;
+        if let Some(slot) = carried_slot(ptr) {
+            let name = view.pointer(ptr).and_then(Value::as_str).filter(|n| *n != NONE);
+            return name.map_or(vec![], |n| vec![(format!("{slot}/Compendium/{}", crate::tree::esc(n)), true.into())]);
         }
         let Some(base) = ptr.strip_suffix("/Level") else { return vec![] };
         let exp = format!("{base}/Experience");
@@ -286,12 +265,21 @@ impl Rules for Links {
         if new == old {
             return Ok(());
         }
-        if let Some((slot, list)) = carried_list(ptr) {
+        if let Some(slot) = carried_slot(ptr) {
             if self.used.get(slot) == Some(&old) {
                 return Err("The Persona in use has to stay. Switch to another one in the game first".into());
             }
-            if new != NONE && names(view, list).contains(&new) {
+            let list = view.pointer(&format!("{slot}/Carried")).and_then(Value::as_object);
+            let held: Vec<&str> = list.into_iter().flat_map(|m| m.values()).filter_map(Value::as_str).filter(|n| *n != NONE).collect();
+            if new == NONE {
+                // The game keeps the list without gaps.
+                return if held.last() == Some(&old) { Ok(()) } else { Err("Only the last Persona can be removed. Swap this one for another instead".into()) };
+            }
+            if held.contains(&new) {
                 return Err("This Persona is already in another slot".into());
+            }
+            if old == NONE && !ptr.ends_with(&format!("/Persona {:02}", held.len() + 1)) {
+                return Err("Fill the first empty slot".into());
             }
             return Ok(());
         }
@@ -347,25 +335,26 @@ mod tests {
 
     #[test]
     fn personas_are_added_and_removed_without_gaps() {
-        let d = sample();
+        let mut d = sample();
         let base = HEADER + SLOT;
+        // Pisaca, Arsene (in use), Pixie.
+        d[base + STOCK..base + STOCK + 6].copy_from_slice(&[25, 0, 0, 0, 12, 0]);
+        p5s_fix(&mut d);
         let mut t = parse(&d).unwrap();
         assert_eq!(t.to_bytes().unwrap(), d);
         assert_eq!(t.view["Save slot 1"]["Carried"].as_object().unwrap().len(), 8);
         let slot = |n: u8| format!("/Save slot 1/Carried/Persona {n:02}");
-        assert!(t.set(&slot(3), json!("Pixie")).is_err());
-        assert!(t.set(&slot(2), json!("Thor")).is_err());
-        assert!(t.set(&slot(2), json!("None")).is_err());
-        // Placed in the last slot, it moves up to the first empty one and is registered.
-        t.set(&slot(8), json!("Thor")).unwrap();
-        assert_eq!(t.view.pointer(&slot(3)), Some(&json!("Thor")));
-        assert_eq!(t.view.pointer(&slot(8)), Some(&json!("None")));
+        for (n, name) in [(4, "Pixie"), (2, "Thor"), (2, "None"), (1, "None"), (5, "Thor"), (8, "None")] {
+            assert_eq!(t.set(&slot(n), json!(name)).is_err(), n != 8, "{n} {name}");
+        }
+        t.set(&slot(4), json!("Thor")).unwrap();
         assert_eq!(t.view["Save slot 1"]["Compendium"]["Thor"], true);
-        // Without the first one, Arsene is still the one in use.
-        t.set(&slot(1), json!("None")).unwrap();
+        t.set(&slot(4), json!("None")).unwrap();
+        t.set(&slot(3), json!("None")).unwrap();
+        t.set(&slot(1), json!("Thor")).unwrap();
         let out = t.to_bytes().unwrap();
-        assert_eq!(out[base + STOCK..base + STOCK + 6], [0, 0, 50, 0, 0xff, 0xff]);
-        assert_eq!(out[base + STOCK + 22..base + STOCK + 24], [0, 8]);
+        assert_eq!(out[base + STOCK..base + STOCK + 6], [50, 0, 0, 0, 0xff, 0xff]);
+        assert_eq!(out[base + STOCK + 22..base + STOCK + 24], [1, 8]);
         assert_eq!(registered_at(base, 50).map(|at| out[at]), [1, 1]);
         assert_eq!(parse(&out).unwrap().view, t.view);
     }
@@ -416,6 +405,9 @@ mod tests {
         d[base + STOCK + 2] = 12;
         assert!(parse(&d).unwrap().view["Save slot 1"].get("Carried").is_none());
         let mut d = sample();
+        d[base + LEVELS + 2 * CHARACTER + 4] = 1;
+        assert!(parse(&d).unwrap().view["Save slot 1"].get("Party").is_none());
+        let mut d = sample();
         d[base + RECORDS + ID] = 9;
         let t = parse(&d).unwrap();
         assert!(t.view["Save slot 1"].get("Party").is_none());
@@ -460,9 +452,8 @@ mod tests {
             println!("{s}: {} {}", t.view[&s]["Carried"], t.view[&s]["Party"]);
             assert!(t.view.as_object().unwrap().values().all(|s| s.get("Carried").is_some() && s.get("Party").is_some()));
             let free = PERSONAS.iter().enumerate().find(|(i, p)| carried(*i) && !t.view[&s]["Carried"].as_object().unwrap().values().any(|v| v == *p)).unwrap().1;
-            let first = t.view[&s]["Carried"].as_object().unwrap().iter().find(|(k, _)| t.clone().set(&format!("/{s}/Carried/{k}"), json!("None")).is_ok()).unwrap().0.clone();
-            t.set(&format!("/{s}/Carried/{first}"), json!("None")).unwrap();
-            t.set(&format!("/{s}/Carried/Persona 10"), json!(free)).unwrap();
+            let place = t.view[&s]["Carried"].as_object().unwrap().iter().find(|(_, v)| **v == json!("None")).unwrap().0.clone();
+            t.set(&format!("/{s}/Carried/{place}"), json!(free)).unwrap();
             t.set(&format!("/{s}/Personas/{free}/Level"), json!(44)).unwrap();
             t.set(&format!("/{s}/Party/Protagonist/Level"), json!(70)).unwrap();
             t.set(&format!("/{s}/Party/Sophia/Level"), json!(71)).unwrap();

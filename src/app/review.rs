@@ -105,7 +105,7 @@ impl App {
                         let (name, context, group) = match self.model.by_ptr.get(p.as_str()) {
                             Some(&i) => {
                                 let r = &self.model.rows[i];
-                                (value_name(self.tab == Tab::Game, r.name()), r.context().to_string(), self.model.sections[r.section].title.clone())
+                                (value_name(self.tab == Tab::Game, r.name()), self.model.context(i), self.model.sections[r.section()].title.clone())
                             }
                             None => (p.clone(), String::new(), String::new()),
                         };
@@ -143,8 +143,9 @@ impl App {
         }
     }
 
-    /// Puts back the changes unticked in the dialog. Returns how many lines were dropped.
-    pub(super) fn drop_unticked(&mut self, lines: &[Line]) -> usize {
+    /// Puts back the changes unticked in the dialog. Returns how many lines were dropped, or
+    /// `None` (and says so) when a change that stays keeps one of them from going back.
+    pub(super) fn drop_unticked(&mut self, lines: &[Line]) -> Option<usize> {
         let base = self.doc.as_ref().map(|d| &d.baseline);
         let mut values = vec![];
         let mut bytes = vec![];
@@ -163,19 +164,31 @@ impl App {
         let start = self.undo.len();
         // Its own Undo step, not folded into the edit it puts back.
         self.last_edit = None;
-        self.apply_edits(values, f64::NEG_INFINITY);
+        // One value may only fit once another is back: again, as long as that helps.
+        loop {
+            let before = values.len();
+            self.apply_edits(values.clone(), f64::NEG_INFINITY);
+            values.retain(|(p, v)| self.doc.as_ref().and_then(|d| root(&d.content)).and_then(|r| r.pointer(p)) != Some(v));
+            if values.is_empty() || values.len() == before {
+                break;
+            }
+        }
         for (o, b) in bytes {
             self.apply_bytes(o, b);
         }
         // One Undo brings back everything that was dropped.
         self.group_undo_from(start);
-        n
+        if !values.is_empty() {
+            self.fail(tr("Nothing was saved: an unticked change can't be put back while another one stays. Untick both, or use Undo."));
+            return None;
+        }
+        Some(n)
     }
 
     /// "Save" in the dialog: puts back what was unticked, then saves the rest.
     fn save_reviewed(&mut self) {
         let Some(r) = self.save_review.take() else { return };
-        let dropped = self.drop_unticked(&r.lines);
+        let Some(dropped) = self.drop_unticked(&r.lines) else { return };
         if !self.dirty {
             return self.info(tr("Nothing left to save: the unticked changes were put back, and the file wasn't changed. Undo brings them back."));
         }
@@ -325,8 +338,7 @@ impl App {
                 self.running = r.running.clone();
                 if r.running.is_none() && !self.settings.confirm_save {
                     let Some(r) = self.save_review.take() else { return };
-                    self.drop_unticked(&r.lines);
-                    if self.dirty {
+                    if self.drop_unticked(&r.lines).is_some() && self.dirty {
                         self.save_to(&r.path);
                     }
                 }
@@ -475,6 +487,35 @@ pub(super) mod tests {
         app.undo_redo(true);
         app.undo_redo(true);
         assert_eq!(val(&app, ""), states[0]);
+    }
+
+    /// Unticking what other changes rest on: put back in the order that works, and nothing is
+    /// saved when one that stays is in the way.
+    #[test]
+    fn unticked_changes_go_back_or_nothing_is_saved() {
+        let mut head = vec![0u8; 0x40];
+        head[..4].copy_from_slice(b"DATA");
+        head[0x20] = 0x40;
+        let mut plain = crate::fmt::p5r::parse(&crate::fmt::p5r::tests::blank()).unwrap();
+        plain.set("/Joker/Persona 01/Persona", json!("Pixie")).unwrap();
+        let plain = plain.to_bytes().unwrap();
+        let f = Fixture::new("review-order", &crate::fmt::p5r::pack(&head, &plain));
+        let before = std::fs::read(&f.path).unwrap();
+        let (one, two) = ("/Joker/Persona 01/Persona", "/Joker/Persona 02/Persona");
+        for all in [true, false] {
+            let mut app = f.app();
+            for (p, v) in [(one, "Jack Frost"), (two, "Pixie")] {
+                app.apply_edit(p.into(), json!(v), 0.0);
+                app.last_edit = None;
+            }
+            app.save_clicked();
+            for l in &mut app.save_review.as_mut().unwrap().lines {
+                l.keep = !all && !matches!(&l.undo, Undo::Value(p) if p == one);
+            }
+            app.save_reviewed();
+            assert_eq!(std::fs::read(&f.path).unwrap(), before);
+            assert!(app.status.starts_with(if all { "Nothing left to save" } else { "Nothing was saved" }), "{}", app.status);
+        }
     }
 
     #[test]
