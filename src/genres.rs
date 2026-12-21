@@ -597,4 +597,11 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Ys VIII: Lacrimosa of DANA", "rpg"),
     ("Ys: The Oath in Felghana", "rpg"),
     ("Yu-Gi-Oh! Legacy of the Duelist", "strategy"),
+    ("The Witcher: Enhanced Edition", "rpg"),
+    ("Freelancer", "simulation"),
+    ("Dead Space (2008)", "action"),
+    ("Shadowrun Returns", "rpg"),
+    ("Shadowrun: Dragonfall - Director's Cut", "rpg"),
+    ("Shadowrun: Hong Kong", "rpg"),
+    ("Fable Anniversary", "rpg"),
 ];

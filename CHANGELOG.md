@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Fable Anniversary: new screen for gold, morality, renown, age and experience.
+- Fable: The Lost Chapters: added the experience left to spend. Edits now go to the hero in the current region; before, a save that had visited more than one region could change an older copy instead.
+- The Witcher: Enhanced Edition: new screen for orens, experience, talents, toxicity, ingredients and food, with a Max crafting materials button.
+- Freelancer: new screen for credits, level, missions and your standing with every faction.
+- Dead Space (2008): new screen for credits, power nodes, health, air, stasis and ammunition.
+- Shadowrun Returns, Dragonfall and Hong Kong: new screens for nuyen and attributes, at every point a save can go back to.
 - Grand Theft Auto V: new screen for story mode saves on PC, with cash, skills, weapons, businesses, collectibles and the 100% checklist.
 - Grand Theft Auto III, Vice City and San Andreas - The Definitive Edition: new screens for money, statistics and collectibles, plus weapons, side jobs, skills and story progress where the game saves them.
 - Ni no Kuni II: new screen for money, the party and every item by name, with a Max crafting materials button.

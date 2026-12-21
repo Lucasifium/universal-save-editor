@@ -28719,8 +28719,8 @@ Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10)
 Game screen: the gold and the materials you own in each of the nine campaign slots; all encrypted blocks and their seeds are rewritten. Checked on a public save
 = ゲーム画面: 9 つのキャンペーンスロットそれぞれの所持ゴールドと素材。すべての暗号化ブロックとそのシードは書き直されます。公開セーブで確認済みですが
 
-Game screen: the hero's gold, morality, renown level and age. The save's packing and checksum are undone and made again on save. Checked on public saves
-= ゲーム画面: 主人公のゴールド、道徳値、名声レベル、年齢。セーブの圧縮とチェックサムは解除され、保存時に作り直されます。公開セーブで確認済みですが
+Game screen: the hero's gold, morality, renown level, age, and the general, strength, skill and will experience left to spend
+= ゲーム画面: 主人公のゴールド、道徳値、名声レベル、年齢と、まだ使っていない全般・力・技・意志の経験値
 
 Game screen: the level you have reached, every gem, both keys and the volumes; the gem and key counts, the completion rate and the checksum are written again. Checked on public saves
 = ゲーム画面: 到達したレベル、すべてのジェム、2 つの鍵、音量。ジェムと鍵の数、達成率、チェックサムは書き直されます。公開セーブで確認済みですが
@@ -41739,3 +41739,64 @@ Genderless
 Alolan
 = アローラ
 
+# The Witcher: Enhanced Edition, Freelancer, Dead Space, Shadowrun
+
+<save id>.sav from %LOCALAPPDATA%\\Harebrained Schemes\\Shadowrun Returns\\Saves (the newest file is your last save). Attributes are the points put into them, without what the metatype and cyberware add. The save also holds every earlier point the game can go back to. Close the game first.
+= %LOCALAPPDATA%\Harebrained Schemes\Shadowrun Returns\Saves の <セーブID>.sav(いちばん新しいファイルが最後のセーブです)。能力値は割り振ったポイントで、メタタイプやサイバーウェアの分は含みません。セーブには、ゲームが戻れる以前の地点もすべて入っています。先にゲームを終了してください。
+<save id>.sav from %LOCALAPPDATA%\\Harebrained Schemes\\Shadowrun Dragonfall Director's Cut\\Saves (the newest file is your last save). Attributes are the points put into them, without what the metatype and cyberware add. The save also holds every earlier point the game can go back to. Close the game first.
+= %LOCALAPPDATA%\Harebrained Schemes\Shadowrun Dragonfall Director's Cut\Saves の <セーブID>.sav(いちばん新しいファイルが最後のセーブです)。能力値は割り振ったポイントで、メタタイプやサイバーウェアの分は含みません。セーブには、ゲームが戻れる以前の地点もすべて入っています。先にゲームを終了してください。
+<save id>.sav from %LOCALAPPDATA%\\Harebrained Schemes\\Shadowrun Hong Kong\\Saves (the newest file is your last save). Attributes are the points put into them, without what the metatype and cyberware add. The save also holds every earlier point the game can go back to. Close the game first.
+= %LOCALAPPDATA%\Harebrained Schemes\Shadowrun Hong Kong\Saves の <セーブID>.sav(いちばん新しいファイルが最後のセーブです)。能力値は割り振ったポイントで、メタタイプやサイバーウェアの分は含みません。セーブには、ゲームが戻れる以前の地点もすべて入っています。先にゲームを終了してください。
+<save name>.TheWitcherSave from Documents\\The Witcher\\saves. Talents are the ones you still have to spend. Experience counts towards the next level the next time you earn some. Ingredients and food can go up to a full stack; the rest of the bag is shown only. Close the game first.
+= Documents\The Witcher\saves の <名前>.TheWitcherSave。タレントはまだ使っていない分です。経験値は、次に経験値を得たときにレベルアップへ反映されます。材料と食べ物は1スタックいっぱいまで増やせます。ほかの持ち物は表示のみです。先にゲームを終了してください。
+Raises every alchemy ingredient you carry to 50, a full stack. Quest items are left alone.
+= 持っている錬金術の材料をすべて50個(1スタックの上限)にします。クエストアイテムは変えません。
+<save name>.fl from Documents\\My Games\\Freelancer\\Accts\\SinglePlayer. Standing with a faction runs from -0.91 (hostile) through 0 (neutral) to 0.91 (friendly). Close the game first.
+= Documents\My Games\Freelancer\Accts\SinglePlayer の <名前>.fl。勢力の評判は -0.91(敵対)から 0(中立)、0.91(友好)までです。先にゲームを終了してください。
+ds_slot_NN.deadspacesaved from Documents\\Electronic Arts\\Dead Space (the number is the slot). Health, air and stasis go no higher than the fully upgraded RIG holds. The number beside a weapon is the ammunition loaded in it. The game's checksums are made again when you save. Close the game first.
+= Documents\Electronic Arts\Dead Space の ds_slot_NN.deadspacesaved(数字はスロット)。体力、酸素、ステイシスは、最大まで強化したRIGの上限までです。武器の横の数字は装填中の弾数です。チェックサムは保存時に計算し直します。先にゲームを終了してください。
+Nuyen
+= ニューイェン
+Scene
+= シーン
+Runner
+= ランナー
+Latest point
+= 最新の地点
+Earlier points
+= 以前の地点
+Toxicity
+= 毒性
+Bronze talents
+= 銅のタレント
+Silver talents
+= 銀のタレント
+Gold talents
+= 金のタレント
+Ships destroyed
+= 撃破した船
+Navies and police
+= 軍と警察
+Guilds and independents
+= ギルドと独立勢力
+Outlaws
+= 無法者
+Game screen: orens, experience, unspent bronze, silver and gold talents, toxicity, and how many of each alchemy ingredient and food you carry, with a Max crafting materials button. Potions and other items are shown
+= ゲーム画面:オレン、経験値、未使用の銅・銀・金のタレント、毒性、錬金術の材料と食べ物の個数(材料を最大にするボタン付き)。霊薬などほかの持ち物は表示のみ
+Game screen: credits, level, ships destroyed, missions, and your standing with 47 factions by name
+= ゲーム画面:クレジット、レベル、撃破した船、ミッション、47の勢力ごとの評判
+Game screen: credits, power nodes, health, air and stasis, and the ammunition in the inventory and the safe. Other items are shown
+= ゲーム画面:クレジット、パワーノード、体力、酸素、ステイシス、持ち物と保管庫の弾薬。ほかのアイテムは表示のみ
+Game screen: nuyen and the points put into Body, Quickness, Strength, Charisma, Intelligence and Willpower, for your last save and for every earlier point the game can go back to
+= ゲーム画面:ニューイェンと、強靭力、敏捷力、筋力、魅力、知力、意志力に割り振ったポイント。最後のセーブと、ゲームが戻れる以前の各地点の分
+
+# Fable Anniversary
+
+AutoSave or a Manual - Save file in Documents\\My Games\\FableHD\\Saves\\<hero>. Morality runs from -2,000 (evil) to 2,000 (good), and the hero ages up to 65. Experience is what is left to spend at the Guild. Close the game first.
+= Documents\My Games\FableHD\Saves\<主人公> の AutoSave または Manual - Save ファイル。道徳値は -2,000(悪)から 2,000(善)まで、主人公は65歳まで年を取ります。経験値はギルドでまだ使っていない分です。先にゲームを終了してください。
+General experience
+= 全般経験値
+Strength experience
+= 力の経験値
+Will experience
+= 意志の経験値

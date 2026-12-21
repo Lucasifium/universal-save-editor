@@ -1406,7 +1406,7 @@ pub(super) const FABLE: Spec = Spec {
     markers: &["/Hero/Gold"],
     subtitle: "AutoSave or a Manual - Save file in Documents\\My Games\\Fable\\Saves\\<hero name>. Morality runs from evil (negative) to good (positive); the game keeps it within its own limits. Age changes how old the hero looks.",
     tiles: &[("Gold", "/Hero/Gold"), ("Morality", "/Hero/Morality"), ("Renown level", "/Hero/Renown level")],
-    sections: &[Section { title: "Hero", rows: &[("Gold", "/Hero/Gold"), ("Morality", "/Hero/Morality"), ("Renown level", "/Hero/Renown level"), ("Age", "/Hero/Age")] }],
+    sections: &[Section { title: "Hero", rows: &[("Gold", "/Hero/Gold"), ("Morality", "/Hero/Morality"), ("Renown level", "/Hero/Renown level"), ("Age", "/Hero/Age")] }, Section { title: "Experience", rows: &[("General experience", "/Hero/General experience"), ("Strength experience", "/Hero/Strength experience"), ("Skill experience", "/Hero/Skill experience"), ("Will experience", "/Hero/Will experience")] }],
     lists: &[],
     tables: &[],
 };

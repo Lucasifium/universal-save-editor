@@ -28686,8 +28686,8 @@ Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10)
 Game screen: the gold and the materials you own in each of the nine campaign slots; all encrypted blocks and their seeds are rewritten. Checked on a public save
 = 遊戲畫面：九個戰役存檔位各自的金幣和你擁有的材料；所有加密區塊及其種子都會重新寫入。已在公開存檔上檢查
 
-Game screen: the hero's gold, morality, renown level and age. The save's packing and checksum are undone and made again on save. Checked on public saves
-= 遊戲畫面：主角的金幣、道德值、聲望等級和年齡。存檔的打包和總和檢查碼會被還原，並在儲存時重新生成。已在公開存檔上檢查
+Game screen: the hero's gold, morality, renown level, age, and the general, strength, skill and will experience left to spend
+= 遊戲畫面：主角的金幣、道德值、聲望等級和年齡，以及尚未使用的通用、力量、技巧和意志經驗
 
 Game screen: the level you have reached, every gem, both keys and the volumes; the gem and key counts, the completion rate and the checksum are written again. Checked on public saves
 = 遊戲畫面：你已到達的關卡、每顆寶石、兩把鑰匙和音量；寶石和鑰匙數量、完成率和總和檢查碼會重新寫入。已在公開存檔上檢查
@@ -41708,3 +41708,64 @@ Genderless
 Alolan
 = 阿羅拉
 
+# The Witcher: Enhanced Edition, Freelancer, Dead Space, Shadowrun
+
+<save id>.sav from %LOCALAPPDATA%\\Harebrained Schemes\\Shadowrun Returns\\Saves (the newest file is your last save). Attributes are the points put into them, without what the metatype and cyberware add. The save also holds every earlier point the game can go back to. Close the game first.
+= %LOCALAPPDATA%\Harebrained Schemes\Shadowrun Returns\Saves 中的 <存檔ID>.sav（最新的檔案就是最近一次存檔）。屬性是投入的點數，不含超人類種族和賽博改造的加成。存檔還保存了遊戲可以返回的每個早期節點。請先關閉遊戲。
+<save id>.sav from %LOCALAPPDATA%\\Harebrained Schemes\\Shadowrun Dragonfall Director's Cut\\Saves (the newest file is your last save). Attributes are the points put into them, without what the metatype and cyberware add. The save also holds every earlier point the game can go back to. Close the game first.
+= %LOCALAPPDATA%\Harebrained Schemes\Shadowrun Dragonfall Director's Cut\Saves 中的 <存檔ID>.sav（最新的檔案就是最近一次存檔）。屬性是投入的點數，不含超人類種族和賽博改造的加成。存檔還保存了遊戲可以返回的每個早期節點。請先關閉遊戲。
+<save id>.sav from %LOCALAPPDATA%\\Harebrained Schemes\\Shadowrun Hong Kong\\Saves (the newest file is your last save). Attributes are the points put into them, without what the metatype and cyberware add. The save also holds every earlier point the game can go back to. Close the game first.
+= %LOCALAPPDATA%\Harebrained Schemes\Shadowrun Hong Kong\Saves 中的 <存檔ID>.sav（最新的檔案就是最近一次存檔）。屬性是投入的點數，不含超人類種族和賽博改造的加成。存檔還保存了遊戲可以返回的每個早期節點。請先關閉遊戲。
+<save name>.TheWitcherSave from Documents\\The Witcher\\saves. Talents are the ones you still have to spend. Experience counts towards the next level the next time you earn some. Ingredients and food can go up to a full stack; the rest of the bag is shown only. Close the game first.
+= Documents\The Witcher\saves 中的 <名稱>.TheWitcherSave。天賦是尚未使用的點數。經驗會在你下次獲得經驗時計入升級。材料和食物最多可到一整組；包裡的其他物品僅供檢視。請先關閉遊戲。
+Raises every alchemy ingredient you carry to 50, a full stack. Quest items are left alone.
+= 把攜帶的每種煉金材料提高到 50，即一整組。任務物品不變。
+<save name>.fl from Documents\\My Games\\Freelancer\\Accts\\SinglePlayer. Standing with a faction runs from -0.91 (hostile) through 0 (neutral) to 0.91 (friendly). Close the game first.
+= Documents\My Games\Freelancer\Accts\SinglePlayer 中的 <名稱>.fl。各勢力的聲望從 -0.91（敵對）經 0（中立）到 0.91（友好）。請先關閉遊戲。
+ds_slot_NN.deadspacesaved from Documents\\Electronic Arts\\Dead Space (the number is the slot). Health, air and stasis go no higher than the fully upgraded RIG holds. The number beside a weapon is the ammunition loaded in it. The game's checksums are made again when you save. Close the game first.
+= Documents\Electronic Arts\Dead Space 中的 ds_slot_NN.deadspacesaved（數字是存檔位）。生命、氧氣和靜止能量不會超過完全升級的 RIG 的上限。武器旁的數字是已裝填的彈藥。儲存時會重新計算校驗和。請先關閉遊戲。
+Nuyen
+= 新日圓
+Scene
+= 場景
+Runner
+= 狂奔者
+Latest point
+= 最近節點
+Earlier points
+= 早期節點
+Toxicity
+= 毒性
+Bronze talents
+= 銅天賦
+Silver talents
+= 銀天賦
+Gold talents
+= 金天賦
+Ships destroyed
+= 擊毀飛船
+Navies and police
+= 海軍與警察
+Guilds and independents
+= 行會與獨立勢力
+Outlaws
+= 不法之徒
+Game screen: orens, experience, unspent bronze, silver and gold talents, toxicity, and how many of each alchemy ingredient and food you carry, with a Max crafting materials button. Potions and other items are shown
+= 遊戲畫面：奧倫、經驗、未使用的銅、銀、金天賦、毒性，以及每種煉金材料和食物的數量，並有把材料加滿的按鈕。藥劑和其他物品僅供檢視
+Game screen: credits, level, ships destroyed, missions, and your standing with 47 factions by name
+= 遊戲畫面：積分、等級、擊毀飛船、任務，以及 47 個勢力的聲望（按名稱）
+Game screen: credits, power nodes, health, air and stasis, and the ammunition in the inventory and the safe. Other items are shown
+= 遊戲畫面：積分、能量節點、生命、氧氣和靜止能量，以及物品欄和保險箱中的彈藥。其他物品僅供檢視
+Game screen: nuyen and the points put into Body, Quickness, Strength, Charisma, Intelligence and Willpower, for your last save and for every earlier point the game can go back to
+= 遊戲畫面：新日圓，以及投入體質、敏捷、力量、魅力、智力和意志的點數，包括最近一次存檔和遊戲可以返回的每個早期節點
+
+# Fable Anniversary
+
+AutoSave or a Manual - Save file in Documents\\My Games\\FableHD\\Saves\\<hero>. Morality runs from -2,000 (evil) to 2,000 (good), and the hero ages up to 65. Experience is what is left to spend at the Guild. Close the game first.
+= Documents\My Games\FableHD\Saves\<主角> 中的 AutoSave 或 Manual - Save 檔案。道德值從 -2,000（邪惡）到 2,000（善良），主角最多老到 65 歲。經驗是還能在公會使用的部分。請先關閉遊戲。
+General experience
+= 通用經驗
+Strength experience
+= 力量經驗
+Will experience
+= 意志經驗

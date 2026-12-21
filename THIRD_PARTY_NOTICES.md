@@ -304,6 +304,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [JadeForge (Jade Empire save layout, value limits, item and style names)](https://github.com/mztikk/jade_empire_save_editor) | Nils Feierabend | MIT |
 | [ninokuni2-editor (Ni no Kuni II save records; facts only, no code)](https://github.com/Coridyn/ninokuni2-editor) | Coridyn | facts only, credited |
 | [Ni no Kuni II item ids and names (a community id list on the FearLess Cheat Engine forum; facts only, checked against public saves)](https://fearlessrevolution.com/viewtopic.php?t=6294) | FearLess Cheat Engine community | facts only (ids and names), credited |
+| [Freelancer-2D (Freelancer faction names, read as facts; no code or files copied)](https://github.com/flathack/Freelancer-2D) | flathack | MIT |
+| [Dead-Space-PC-Save-Editor (Dead Space item ids and block tags, read as facts; no code copied)](https://github.com/malkhal/Dead-Space-PC-Save-Editor) | malkhal | none stated |
 
 Copyright notices of the projects above whose code or tables were used:
 

@@ -28628,8 +28628,8 @@ Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10)
 Game screen: the gold and the materials you own in each of the nine campaign slots; all encrypted blocks and their seeds are rewritten. Checked on a public save
 = Oyun ekranı: dokuz kampanya yuvasının her birinde altın ve sahip olduğunuz malzemeler; tüm şifreli bloklar ve tohumları yeniden yazılır. Herkese açık bir kayıtta denetlendi
 
-Game screen: the hero's gold, morality, renown level and age. The save's packing and checksum are undone and made again on save. Checked on public saves
-= Oyun ekranı: kahramanın altını, ahlakı, şöhret seviyesi ve yaşı. Kaydın paketlemesi ve sağlama toplamı geri alınır ve kaydederken yeniden oluşturulur. Herkese açık kayıtlarda denetlendi
+Game screen: the hero's gold, morality, renown level, age, and the general, strength, skill and will experience left to spend
+= Oyun ekranı: kahramanın altını, ahlakı, şöhret seviyesi ve yaşı ile harcanmamış genel, güç, beceri ve irade deneyimi
 
 Game screen: the level you have reached, every gem, both keys and the volumes; the gem and key counts, the completion rate and the checksum are written again. Checked on public saves
 = Oyun ekranı: ulaştığınız seviye, her mücevher, iki anahtar ve ciltler; mücevher ve anahtar sayıları, tamamlanma oranı ve sağlama toplamı yeniden yazılır. Herkese açık kayıtlarda denetlendi
@@ -41656,3 +41656,64 @@ Genderless
 Alolan
 = Alola
 
+# The Witcher: Enhanced Edition, Freelancer, Dead Space, Shadowrun
+
+<save id>.sav from %LOCALAPPDATA%\\Harebrained Schemes\\Shadowrun Returns\\Saves (the newest file is your last save). Attributes are the points put into them, without what the metatype and cyberware add. The save also holds every earlier point the game can go back to. Close the game first.
+= %LOCALAPPDATA%\Harebrained Schemes\Shadowrun Returns\Saves içindeki <kayıt kimliği>.sav (en yeni dosya son kaydınızdır). Nitelikler, metatip ve siber donanımın kattıkları olmadan harcanan puanlardır. Kayıt, oyunun dönebileceği önceki her noktayı da tutar. Önce oyunu kapatın.
+<save id>.sav from %LOCALAPPDATA%\\Harebrained Schemes\\Shadowrun Dragonfall Director's Cut\\Saves (the newest file is your last save). Attributes are the points put into them, without what the metatype and cyberware add. The save also holds every earlier point the game can go back to. Close the game first.
+= %LOCALAPPDATA%\Harebrained Schemes\Shadowrun Dragonfall Director's Cut\Saves içindeki <kayıt kimliği>.sav (en yeni dosya son kaydınızdır). Nitelikler, metatip ve siber donanımın kattıkları olmadan harcanan puanlardır. Kayıt, oyunun dönebileceği önceki her noktayı da tutar. Önce oyunu kapatın.
+<save id>.sav from %LOCALAPPDATA%\\Harebrained Schemes\\Shadowrun Hong Kong\\Saves (the newest file is your last save). Attributes are the points put into them, without what the metatype and cyberware add. The save also holds every earlier point the game can go back to. Close the game first.
+= %LOCALAPPDATA%\Harebrained Schemes\Shadowrun Hong Kong\Saves içindeki <kayıt kimliği>.sav (en yeni dosya son kaydınızdır). Nitelikler, metatip ve siber donanımın kattıkları olmadan harcanan puanlardır. Kayıt, oyunun dönebileceği önceki her noktayı da tutar. Önce oyunu kapatın.
+<save name>.TheWitcherSave from Documents\\The Witcher\\saves. Talents are the ones you still have to spend. Experience counts towards the next level the next time you earn some. Ingredients and food can go up to a full stack; the rest of the bag is shown only. Close the game first.
+= Documents\The Witcher\saves içindeki <ad>.TheWitcherSave. Yetenekler henüz harcamadıklarınızdır. Deneyim, bir dahaki sefere kazandığınızda sonraki seviyeye sayılır. Malzemeler ve yiyecekler dolu bir yığına kadar çıkar; çantanın geri kalanı yalnızca gösterilir. Önce oyunu kapatın.
+Raises every alchemy ingredient you carry to 50, a full stack. Quest items are left alone.
+= Taşıdığınız her simya malzemesini tam bir yığın olan 50'ye çıkarır. Görev eşyalarına dokunulmaz.
+<save name>.fl from Documents\\My Games\\Freelancer\\Accts\\SinglePlayer. Standing with a faction runs from -0.91 (hostile) through 0 (neutral) to 0.91 (friendly). Close the game first.
+= Documents\My Games\Freelancer\Accts\SinglePlayer içindeki <ad>.fl. Bir gruptaki itibarınız -0,91 (düşman) ile 0,91 (dost) arasındadır; 0 tarafsızdır. Önce oyunu kapatın.
+ds_slot_NN.deadspacesaved from Documents\\Electronic Arts\\Dead Space (the number is the slot). Health, air and stasis go no higher than the fully upgraded RIG holds. The number beside a weapon is the ammunition loaded in it. The game's checksums are made again when you save. Close the game first.
+= Documents\Electronic Arts\Dead Space içindeki ds_slot_NN.deadspacesaved (sayı yuvadır). Sağlık, hava ve durağanlık, tamamen geliştirilmiş RIG'in kapasitesini aşmaz. Bir silahın yanındaki sayı yüklü mermidir. Sağlama toplamları kaydederken yeniden hesaplanır. Önce oyunu kapatın.
+Nuyen
+= Nuyen
+Scene
+= Sahne
+Runner
+= Koşucu
+Latest point
+= Son nokta
+Earlier points
+= Önceki noktalar
+Toxicity
+= Zehirlilik
+Bronze talents
+= Bronz yetenekler
+Silver talents
+= Gümüş yetenekler
+Gold talents
+= Altın yetenekler
+Ships destroyed
+= Yok edilen gemiler
+Navies and police
+= Donanma ve polis
+Guilds and independents
+= Loncalar ve bağımsızlar
+Outlaws
+= Kanun kaçakları
+Game screen: orens, experience, unspent bronze, silver and gold talents, toxicity, and how many of each alchemy ingredient and food you carry, with a Max crafting materials button. Potions and other items are shown
+= Oyun ekranı: oren, deneyim, harcanmamış bronz, gümüş ve altın yetenekler, zehirlilik, her simya malzemesinin ve yiyeceğin sayısı ve malzemeleri dolduran bir düğme. İksirler ve diğer eşyalar gösterilir
+Game screen: credits, level, ships destroyed, missions, and your standing with 47 factions by name
+= Oyun ekranı: krediler, seviye, yok edilen gemiler, görevler ve adlarıyla 47 gruptaki itibarınız
+Game screen: credits, power nodes, health, air and stasis, and the ammunition in the inventory and the safe. Other items are shown
+= Oyun ekranı: krediler, güç düğümleri, sağlık, hava ve durağanlık ile envanterdeki ve kasadaki mermiler. Diğer eşyalar gösterilir
+Game screen: nuyen and the points put into Body, Quickness, Strength, Charisma, Intelligence and Willpower, for your last save and for every earlier point the game can go back to
+= Oyun ekranı: nuyen ile beden, çabukluk, güç, karizma, zekâ ve iradeye harcanan puanlar; son kaydınız ve oyunun dönebileceği önceki her nokta için
+
+# Fable Anniversary
+
+AutoSave or a Manual - Save file in Documents\\My Games\\FableHD\\Saves\\<hero>. Morality runs from -2,000 (evil) to 2,000 (good), and the hero ages up to 65. Experience is what is left to spend at the Guild. Close the game first.
+= Documents\My Games\FableHD\Saves\<kahraman> içindeki AutoSave ya da bir Manual - Save dosyası. Ahlak -2.000 (kötü) ile 2.000 (iyi) arasındadır ve kahraman 65 yaşına kadar yaşlanır. Deneyim, Lonca'da harcanmamış olandır. Önce oyunu kapatın.
+General experience
+= Genel deneyim
+Strength experience
+= Güç deneyimi
+Will experience
+= İrade deneyimi

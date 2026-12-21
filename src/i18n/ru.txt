@@ -28628,8 +28628,8 @@ Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10)
 Game screen: the gold and the materials you own in each of the nine campaign slots; all encrypted blocks and their seeds are rewritten. Checked on a public save
 = Экран игры: золото и имеющиеся материалы в каждом из девяти слотов кампании; все зашифрованные блоки и их начальные значения перезаписываются. Проверено на публичном сохранении
 
-Game screen: the hero's gold, morality, renown level and age. The save's packing and checksum are undone and made again on save. Checked on public saves
-= Экран игры: золото, мораль, уровень известности и возраст героя. Упаковка и контрольная сумма сохранения снимаются и создаются заново при сохранении. Проверено на публичных сохранениях
+Game screen: the hero's gold, morality, renown level, age, and the general, strength, skill and will experience left to spend
+= Экран игры: золото, мораль, уровень известности и возраст героя, а также неизрасходованный опыт: общий, силы, ловкости и воли
 
 Game screen: the level you have reached, every gem, both keys and the volumes; the gem and key counts, the completion rate and the checksum are written again. Checked on public saves
 = Экран игры: достигнутый уровень, все самоцветы, оба ключа и тома; количество самоцветов и ключей, процент прохождения и контрольная сумма записываются заново. Проверено на публичных сохранениях
@@ -41656,3 +41656,64 @@ Genderless
 Alolan
 = Алола
 
+# The Witcher: Enhanced Edition, Freelancer, Dead Space, Shadowrun
+
+<save id>.sav from %LOCALAPPDATA%\\Harebrained Schemes\\Shadowrun Returns\\Saves (the newest file is your last save). Attributes are the points put into them, without what the metatype and cyberware add. The save also holds every earlier point the game can go back to. Close the game first.
+= <id сохранения>.sav из %LOCALAPPDATA%\Harebrained Schemes\Shadowrun Returns\Saves (самый новый файл — последнее сохранение). Атрибуты — это вложенные очки без прибавки от метатипа и киберимплантов. В сохранении есть и все прежние точки, к которым игра может вернуться. Сначала закройте игру.
+<save id>.sav from %LOCALAPPDATA%\\Harebrained Schemes\\Shadowrun Dragonfall Director's Cut\\Saves (the newest file is your last save). Attributes are the points put into them, without what the metatype and cyberware add. The save also holds every earlier point the game can go back to. Close the game first.
+= <id сохранения>.sav из %LOCALAPPDATA%\Harebrained Schemes\Shadowrun Dragonfall Director's Cut\Saves (самый новый файл — последнее сохранение). Атрибуты — это вложенные очки без прибавки от метатипа и киберимплантов. В сохранении есть и все прежние точки, к которым игра может вернуться. Сначала закройте игру.
+<save id>.sav from %LOCALAPPDATA%\\Harebrained Schemes\\Shadowrun Hong Kong\\Saves (the newest file is your last save). Attributes are the points put into them, without what the metatype and cyberware add. The save also holds every earlier point the game can go back to. Close the game first.
+= <id сохранения>.sav из %LOCALAPPDATA%\Harebrained Schemes\Shadowrun Hong Kong\Saves (самый новый файл — последнее сохранение). Атрибуты — это вложенные очки без прибавки от метатипа и киберимплантов. В сохранении есть и все прежние точки, к которым игра может вернуться. Сначала закройте игру.
+<save name>.TheWitcherSave from Documents\\The Witcher\\saves. Talents are the ones you still have to spend. Experience counts towards the next level the next time you earn some. Ingredients and food can go up to a full stack; the rest of the bag is shown only. Close the game first.
+= <имя>.TheWitcherSave из Documents\The Witcher\saves. Таланты — те, что ещё не потрачены. Опыт засчитается в следующий уровень, когда вы снова его получите. Ингредиенты и еду можно довести до полной стопки, остальное в сумке только показано. Сначала закройте игру.
+Raises every alchemy ingredient you carry to 50, a full stack. Quest items are left alone.
+= Доводит каждый алхимический ингредиент в сумке до 50, полной стопки. Предметы заданий не меняются.
+<save name>.fl from Documents\\My Games\\Freelancer\\Accts\\SinglePlayer. Standing with a faction runs from -0.91 (hostile) through 0 (neutral) to 0.91 (friendly). Close the game first.
+= <имя>.fl из Documents\My Games\Freelancer\Accts\SinglePlayer. Отношение фракции — от -0,91 (враждебное) через 0 (нейтральное) до 0,91 (дружеское). Сначала закройте игру.
+ds_slot_NN.deadspacesaved from Documents\\Electronic Arts\\Dead Space (the number is the slot). Health, air and stasis go no higher than the fully upgraded RIG holds. The number beside a weapon is the ammunition loaded in it. The game's checksums are made again when you save. Close the game first.
+= ds_slot_NN.deadspacesaved из Documents\Electronic Arts\Dead Space (число — номер ячейки). Здоровье, воздух и стазис не превышают запаса полностью улучшенного RIG. Число рядом с оружием — заряженные боеприпасы. Контрольные суммы пересчитываются при сохранении. Сначала закройте игру.
+Nuyen
+= Нуйены
+Scene
+= Сцена
+Runner
+= Раннер
+Latest point
+= Последняя точка
+Earlier points
+= Прежние точки
+Toxicity
+= Токсичность
+Bronze talents
+= Бронзовые таланты
+Silver talents
+= Серебряные таланты
+Gold talents
+= Золотые таланты
+Ships destroyed
+= Уничтожено кораблей
+Navies and police
+= Флот и полиция
+Guilds and independents
+= Гильдии и независимые
+Outlaws
+= Преступники
+Game screen: orens, experience, unspent bronze, silver and gold talents, toxicity, and how many of each alchemy ingredient and food you carry, with a Max crafting materials button. Potions and other items are shown
+= Экран игры: орены, опыт, непотраченные бронзовые, серебряные и золотые таланты, токсичность и количество каждого алхимического ингредиента и еды, с кнопкой заполнения материалов. Эликсиры и прочие предметы показаны
+Game screen: credits, level, ships destroyed, missions, and your standing with 47 factions by name
+= Экран игры: кредиты, уровень, уничтоженные корабли, миссии и отношение 47 фракций по названиям
+Game screen: credits, power nodes, health, air and stasis, and the ammunition in the inventory and the safe. Other items are shown
+= Экран игры: кредиты, энергоблоки, здоровье, воздух и стазис, а также боеприпасы в инвентаре и сейфе. Остальные предметы показаны
+Game screen: nuyen and the points put into Body, Quickness, Strength, Charisma, Intelligence and Willpower, for your last save and for every earlier point the game can go back to
+= Экран игры: нуйены и очки, вложенные в телосложение, быстроту, силу, харизму, интеллект и волю, для последнего сохранения и каждой прежней точки, к которой игра может вернуться
+
+# Fable Anniversary
+
+AutoSave or a Manual - Save file in Documents\\My Games\\FableHD\\Saves\\<hero>. Morality runs from -2,000 (evil) to 2,000 (good), and the hero ages up to 65. Experience is what is left to spend at the Guild. Close the game first.
+= AutoSave или файл Manual - Save в Documents\My Games\FableHD\Saves\<герой>. Мораль — от -2000 (зло) до 2000 (добро), герой стареет до 65 лет. Опыт — то, что ещё можно потратить в Гильдии. Сначала закройте игру.
+General experience
+= Общий опыт
+Strength experience
+= Опыт силы
+Will experience
+= Опыт воли

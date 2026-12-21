@@ -414,6 +414,11 @@ pub mod dw4h;
 pub mod falcom;
 mod falcom_tables;
 pub mod mm7;
+pub mod solasta;
+pub mod witcher1;
+pub mod freelancer;
+pub mod deadspace1;
+pub mod shadowrun;
 pub mod numenera;
 pub mod vampyr;
 pub mod obsidian;
@@ -1212,6 +1217,31 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if bloodborne::looks(d) {
         if let Ok(t) = bloodborne::parse(d) {
+            return Some(t);
+        }
+    }
+    if solasta::looks(d) {
+        if let Some(t) = solasta::parse(d) {
+            return Some(t);
+        }
+    }
+    if witcher1::looks(d) {
+        if let Some(t) = witcher1::parse(d) {
+            return Some(t);
+        }
+    }
+    if freelancer::looks(d) {
+        if let Some(t) = freelancer::parse(d) {
+            return Some(t);
+        }
+    }
+    if deadspace1::looks(d) {
+        if let Some(t) = deadspace1::parse(d) {
+            return Some(t);
+        }
+    }
+    if shadowrun::looks(d) {
+        if let Some(t) = shadowrun::parse(d) {
             return Some(t);
         }
     }

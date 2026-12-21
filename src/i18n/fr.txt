@@ -28642,8 +28642,8 @@ Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10)
 Game screen: the gold and the materials you own in each of the nine campaign slots; all encrypted blocks and their seeds are rewritten. Checked on a public save
 = Écran de jeu : l'or et les matériaux que vous possédez dans chacun des neuf emplacements de campagne ; tous les blocs chiffrés et leurs graines sont réécrits. Vérifié sur une sauvegarde publique
 
-Game screen: the hero's gold, morality, renown level and age. The save's packing and checksum are undone and made again on save. Checked on public saves
-= Écran de jeu : or, moralité, niveau de renommée et âge du héros. La compression et la somme de contrôle de la sauvegarde sont défaites puis refaites à l'enregistrement. Vérifié sur des sauvegardes publiques
+Game screen: the hero's gold, morality, renown level, age, and the general, strength, skill and will experience left to spend
+= Écran de jeu : or, moralité, niveau de renommée et âge du héros, et l'expérience générale, de force, d'adresse et de volonté restant à dépenser
 
 Game screen: the level you have reached, every gem, both keys and the volumes; the gem and key counts, the completion rate and the checksum are written again. Checked on public saves
 = Écran de jeu : niveau atteint, chaque gemme, les deux clés et les volumes ; le nombre de gemmes et de clés, le taux de complétion et la somme de contrôle sont réécrits. Vérifié sur des sauvegardes publiques
@@ -41663,3 +41663,64 @@ Genderless
 Alolan
 = Alola
 
+# The Witcher: Enhanced Edition, Freelancer, Dead Space, Shadowrun
+
+<save id>.sav from %LOCALAPPDATA%\\Harebrained Schemes\\Shadowrun Returns\\Saves (the newest file is your last save). Attributes are the points put into them, without what the metatype and cyberware add. The save also holds every earlier point the game can go back to. Close the game first.
+= <id de la sauvegarde>.sav dans %LOCALAPPDATA%\Harebrained Schemes\Shadowrun Returns\Saves (le fichier le plus récent est votre dernière sauvegarde). Les attributs sont les points investis, sans ce qu'ajoutent le métatype et le cyberware. La sauvegarde contient aussi chaque point antérieur auquel le jeu peut revenir. Fermez d'abord le jeu.
+<save id>.sav from %LOCALAPPDATA%\\Harebrained Schemes\\Shadowrun Dragonfall Director's Cut\\Saves (the newest file is your last save). Attributes are the points put into them, without what the metatype and cyberware add. The save also holds every earlier point the game can go back to. Close the game first.
+= <id de la sauvegarde>.sav dans %LOCALAPPDATA%\Harebrained Schemes\Shadowrun Dragonfall Director's Cut\Saves (le fichier le plus récent est votre dernière sauvegarde). Les attributs sont les points investis, sans ce qu'ajoutent le métatype et le cyberware. La sauvegarde contient aussi chaque point antérieur auquel le jeu peut revenir. Fermez d'abord le jeu.
+<save id>.sav from %LOCALAPPDATA%\\Harebrained Schemes\\Shadowrun Hong Kong\\Saves (the newest file is your last save). Attributes are the points put into them, without what the metatype and cyberware add. The save also holds every earlier point the game can go back to. Close the game first.
+= <id de la sauvegarde>.sav dans %LOCALAPPDATA%\Harebrained Schemes\Shadowrun Hong Kong\Saves (le fichier le plus récent est votre dernière sauvegarde). Les attributs sont les points investis, sans ce qu'ajoutent le métatype et le cyberware. La sauvegarde contient aussi chaque point antérieur auquel le jeu peut revenir. Fermez d'abord le jeu.
+<save name>.TheWitcherSave from Documents\\The Witcher\\saves. Talents are the ones you still have to spend. Experience counts towards the next level the next time you earn some. Ingredients and food can go up to a full stack; the rest of the bag is shown only. Close the game first.
+= <nom>.TheWitcherSave dans Documents\The Witcher\saves. Les talents sont ceux qu'il vous reste à dépenser. L'expérience compte pour le niveau suivant dès que vous en gagnez à nouveau. Les ingrédients et la nourriture vont jusqu'à une pile complète ; le reste du sac est seulement affiché. Fermez d'abord le jeu.
+Raises every alchemy ingredient you carry to 50, a full stack. Quest items are left alone.
+= Porte à 50, une pile complète, chaque ingrédient d'alchimie que vous portez. Les objets de quête ne changent pas.
+<save name>.fl from Documents\\My Games\\Freelancer\\Accts\\SinglePlayer. Standing with a faction runs from -0.91 (hostile) through 0 (neutral) to 0.91 (friendly). Close the game first.
+= <nom>.fl dans Documents\My Games\Freelancer\Accts\SinglePlayer. La réputation auprès d'une faction va de -0,91 (hostile) à 0,91 (amicale), 0 étant neutre. Fermez d'abord le jeu.
+ds_slot_NN.deadspacesaved from Documents\\Electronic Arts\\Dead Space (the number is the slot). Health, air and stasis go no higher than the fully upgraded RIG holds. The number beside a weapon is the ammunition loaded in it. The game's checksums are made again when you save. Close the game first.
+= ds_slot_NN.deadspacesaved dans Documents\Electronic Arts\Dead Space (le nombre est l'emplacement). Santé, air et stase ne dépassent pas ce que contient le RIG entièrement amélioré. Le nombre à côté d'une arme est la munition chargée. Les sommes de contrôle sont recalculées à l'enregistrement. Fermez d'abord le jeu.
+Nuyen
+= Nuyen
+Scene
+= Scène
+Runner
+= Runner
+Latest point
+= Dernier point
+Earlier points
+= Points antérieurs
+Toxicity
+= Toxicité
+Bronze talents
+= Talents de bronze
+Silver talents
+= Talents d'argent
+Gold talents
+= Talents d'or
+Ships destroyed
+= Vaisseaux détruits
+Navies and police
+= Marines et polices
+Guilds and independents
+= Guildes et indépendants
+Outlaws
+= Hors-la-loi
+Game screen: orens, experience, unspent bronze, silver and gold talents, toxicity, and how many of each alchemy ingredient and food you carry, with a Max crafting materials button. Potions and other items are shown
+= Écran de jeu : orens, expérience, talents de bronze, d'argent et d'or à dépenser, toxicité et quantité de chaque ingrédient d'alchimie et de nourriture, avec un bouton pour remplir les matériaux. Les potions et autres objets sont affichés
+Game screen: credits, level, ships destroyed, missions, and your standing with 47 factions by name
+= Écran de jeu : crédits, niveau, vaisseaux détruits, missions et votre réputation auprès de 47 factions par leur nom
+Game screen: credits, power nodes, health, air and stasis, and the ammunition in the inventory and the safe. Other items are shown
+= Écran de jeu : crédits, nœuds d'énergie, santé, air et stase, et les munitions de l'inventaire et du coffre. Les autres objets sont affichés
+Game screen: nuyen and the points put into Body, Quickness, Strength, Charisma, Intelligence and Willpower, for your last save and for every earlier point the game can go back to
+= Écran de jeu : nuyen et points investis en constitution, rapidité, force, charisme, intelligence et volonté, pour votre dernière sauvegarde et chaque point antérieur auquel le jeu peut revenir
+
+# Fable Anniversary
+
+AutoSave or a Manual - Save file in Documents\\My Games\\FableHD\\Saves\\<hero>. Morality runs from -2,000 (evil) to 2,000 (good), and the hero ages up to 65. Experience is what is left to spend at the Guild. Close the game first.
+= AutoSave ou un fichier Manual - Save dans Documents\My Games\FableHD\Saves\<héros>. La moralité va de -2 000 (mal) à 2 000 (bien) et le héros vieillit jusqu'à 65 ans. L'expérience est ce qu'il reste à dépenser à la Guilde. Fermez d'abord le jeu.
+General experience
+= Expérience générale
+Strength experience
+= Expérience de force
+Will experience
+= Expérience de volonté

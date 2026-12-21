@@ -28628,8 +28628,8 @@ Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10)
 Game screen: the gold and the materials you own in each of the nine campaign slots; all encrypted blocks and their seeds are rewritten. Checked on a public save
 = 게임 화면: 골드와 보유한 재료를 아홉 개 캠페인 슬롯별로 표시. 모든 암호화된 블록과 시드가 다시 기록됩니다. 공개 세이브로 확인했으며
 
-Game screen: the hero's gold, morality, renown level and age. The save's packing and checksum are undone and made again on save. Checked on public saves
-= 게임 화면: 영웅의 골드, 도덕성, 명성 레벨, 나이. 세이브의 압축과 체크섬은 해제되었다가 저장할 때 다시 만들어집니다. 공개 세이브로 확인했으며
+Game screen: the hero's gold, morality, renown level, age, and the general, strength, skill and will experience left to spend
+= 게임 화면: 영웅의 골드, 도덕성, 명성 레벨, 나이와 아직 쓰지 않은 일반, 힘, 기술, 의지 경험치
 
 Game screen: the level you have reached, every gem, both keys and the volumes; the gem and key counts, the completion rate and the checksum are written again. Checked on public saves
 = 게임 화면: 도달한 레벨, 모든 보석, 열쇠 두 개, 볼륨. 보석과 열쇠 개수, 완료율, 체크섬이 다시 기록됩니다. 공개 세이브로 확인했으며
@@ -41661,3 +41661,64 @@ Genderless
 Alolan
 = 알로라
 
+# The Witcher: Enhanced Edition, Freelancer, Dead Space, Shadowrun
+
+<save id>.sav from %LOCALAPPDATA%\\Harebrained Schemes\\Shadowrun Returns\\Saves (the newest file is your last save). Attributes are the points put into them, without what the metatype and cyberware add. The save also holds every earlier point the game can go back to. Close the game first.
+= %LOCALAPPDATA%\Harebrained Schemes\Shadowrun Returns\Saves의 <세이브 ID>.sav (가장 최근 파일이 마지막 세이브입니다). 능력치는 투자한 점수이며 메타타입과 사이버웨어로 더해지는 값은 빠져 있습니다. 세이브에는 게임이 되돌아갈 수 있는 이전 지점도 모두 들어 있습니다. 먼저 게임을 종료하세요.
+<save id>.sav from %LOCALAPPDATA%\\Harebrained Schemes\\Shadowrun Dragonfall Director's Cut\\Saves (the newest file is your last save). Attributes are the points put into them, without what the metatype and cyberware add. The save also holds every earlier point the game can go back to. Close the game first.
+= %LOCALAPPDATA%\Harebrained Schemes\Shadowrun Dragonfall Director's Cut\Saves의 <세이브 ID>.sav (가장 최근 파일이 마지막 세이브입니다). 능력치는 투자한 점수이며 메타타입과 사이버웨어로 더해지는 값은 빠져 있습니다. 세이브에는 게임이 되돌아갈 수 있는 이전 지점도 모두 들어 있습니다. 먼저 게임을 종료하세요.
+<save id>.sav from %LOCALAPPDATA%\\Harebrained Schemes\\Shadowrun Hong Kong\\Saves (the newest file is your last save). Attributes are the points put into them, without what the metatype and cyberware add. The save also holds every earlier point the game can go back to. Close the game first.
+= %LOCALAPPDATA%\Harebrained Schemes\Shadowrun Hong Kong\Saves의 <세이브 ID>.sav (가장 최근 파일이 마지막 세이브입니다). 능력치는 투자한 점수이며 메타타입과 사이버웨어로 더해지는 값은 빠져 있습니다. 세이브에는 게임이 되돌아갈 수 있는 이전 지점도 모두 들어 있습니다. 먼저 게임을 종료하세요.
+<save name>.TheWitcherSave from Documents\\The Witcher\\saves. Talents are the ones you still have to spend. Experience counts towards the next level the next time you earn some. Ingredients and food can go up to a full stack; the rest of the bag is shown only. Close the game first.
+= Documents\The Witcher\saves의 <이름>.TheWitcherSave. 재능은 아직 쓰지 않은 것입니다. 경험치는 다음에 경험치를 얻을 때 레벨에 반영됩니다. 재료와 음식은 한 묶음이 가득 찰 때까지 늘릴 수 있고 나머지 소지품은 표시만 됩니다. 먼저 게임을 종료하세요.
+Raises every alchemy ingredient you carry to 50, a full stack. Quest items are left alone.
+= 가지고 있는 모든 연금술 재료를 한 묶음의 최대치인 50개로 올립니다. 퀘스트 아이템은 그대로 둡니다.
+<save name>.fl from Documents\\My Games\\Freelancer\\Accts\\SinglePlayer. Standing with a faction runs from -0.91 (hostile) through 0 (neutral) to 0.91 (friendly). Close the game first.
+= Documents\My Games\Freelancer\Accts\SinglePlayer의 <이름>.fl. 세력 평판은 -0.91(적대)에서 0(중립)을 거쳐 0.91(우호)까지입니다. 먼저 게임을 종료하세요.
+ds_slot_NN.deadspacesaved from Documents\\Electronic Arts\\Dead Space (the number is the slot). Health, air and stasis go no higher than the fully upgraded RIG holds. The number beside a weapon is the ammunition loaded in it. The game's checksums are made again when you save. Close the game first.
+= Documents\Electronic Arts\Dead Space의 ds_slot_NN.deadspacesaved (숫자는 슬롯). 체력, 산소, 스태시스는 완전히 강화한 RIG의 한도까지입니다. 무기 옆 숫자는 장전된 탄약입니다. 체크섬은 저장할 때 다시 계산됩니다. 먼저 게임을 종료하세요.
+Nuyen
+= 누옌
+Scene
+= 장면
+Runner
+= 러너
+Latest point
+= 최근 지점
+Earlier points
+= 이전 지점
+Toxicity
+= 독성
+Bronze talents
+= 청동 재능
+Silver talents
+= 은 재능
+Gold talents
+= 금 재능
+Ships destroyed
+= 파괴한 함선
+Navies and police
+= 해군과 경찰
+Guilds and independents
+= 길드와 독립 세력
+Outlaws
+= 무법자
+Game screen: orens, experience, unspent bronze, silver and gold talents, toxicity, and how many of each alchemy ingredient and food you carry, with a Max crafting materials button. Potions and other items are shown
+= 게임 화면: 오렌, 경험치, 남은 청동·은·금 재능, 독성, 연금술 재료와 음식의 수량(재료를 최대로 채우는 버튼 포함). 물약과 다른 아이템은 표시만 됩니다
+Game screen: credits, level, ships destroyed, missions, and your standing with 47 factions by name
+= 게임 화면: 크레딧, 레벨, 파괴한 함선, 임무, 47개 세력의 이름별 평판
+Game screen: credits, power nodes, health, air and stasis, and the ammunition in the inventory and the safe. Other items are shown
+= 게임 화면: 크레딧, 파워 노드, 체력, 산소, 스태시스, 인벤토리와 보관함의 탄약. 다른 아이템은 표시만 됩니다
+Game screen: nuyen and the points put into Body, Quickness, Strength, Charisma, Intelligence and Willpower, for your last save and for every earlier point the game can go back to
+= 게임 화면: 누옌과 신체, 민첩, 힘, 매력, 지능, 의지력에 투자한 점수. 마지막 세이브와 게임이 되돌아갈 수 있는 이전 지점 모두
+
+# Fable Anniversary
+
+AutoSave or a Manual - Save file in Documents\\My Games\\FableHD\\Saves\\<hero>. Morality runs from -2,000 (evil) to 2,000 (good), and the hero ages up to 65. Experience is what is left to spend at the Guild. Close the game first.
+= Documents\My Games\FableHD\Saves\<영웅>의 AutoSave 또는 Manual - Save 파일. 도덕성은 -2,000(악)에서 2,000(선)까지이고 영웅은 65세까지 나이를 먹습니다. 경험치는 길드에서 아직 쓰지 않은 양입니다. 먼저 게임을 종료하세요.
+General experience
+= 일반 경험치
+Strength experience
+= 힘 경험치
+Will experience
+= 의지 경험치
