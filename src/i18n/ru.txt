@@ -1418,6 +1418,663 @@ Save slot 9
 Save slot 10
 = Слот сохранения 10
 
+# src/formats.rs
+
+Civilization VII save: unpacked for you and packed again on save. Each civilization's gold and influence are on the game screen; any other number can be found with Value search.
+= Сохранение Civilization VII: распаковано и снова упаковывается при сохранении. Золото и влияние каждой цивилизации — на экране игры; любое другое число можно найти поиском значений.
+
+# src/games.rs
+
+Game screen: every civilization's gold and influence, with its leader, who plays it, the turn, age, speed and map size. The packed game data is packed again on save
+= Экран игры: золото и влияние каждой цивилизации, её лидер, кто за неё играет, ход, эпоха, скорость и размер карты. Упакованные данные игры снова упаковываются при сохранении
+
+# src/fmt/civ5.rs
+
+Last turn
+= Последний ход
+
+Era
+= Эпоха
+
+Single player
+= Одиночная игра
+
+Multiplayer
+= Сетевая игра
+
+Hotseat
+= Игра на одном компьютере
+
+Domination
+= Завоевание
+
+Cultural
+= Культурная
+
+Victory conditions
+= Условия победы
+
+Game options
+= Параметры игры
+
+Quick combat
+= Быстрый бой
+
+Quick movement
+= Быстрое перемещение
+
+No barbarians
+= Без варваров
+
+Raging barbarians
+= Разъярённые варвары
+
+No ancient ruins
+= Без древних руин
+
+No city razing
+= Без разрушения городов
+
+One-city challenge
+= Игра с одним городом
+
+Allow policy saving
+= Разрешить откладывать общественные институты
+
+Allow promotion saving
+= Разрешить откладывать повышения
+
+Complete kills
+= Полное уничтожение
+
+Always war
+= Постоянная война
+
+Always peace
+= Постоянный мир
+
+No changing war or peace
+= Война и мир неизменны
+
+New random seed
+= Новое начальное случайное число
+
+Random personalities
+= Случайные характеры
+
+No science
+= Без науки
+
+No policies
+= Без общественных институтов
+
+No happiness
+= Без счастья
+
+No religion
+= Без религии
+
+No espionage
+= Без шпионажа
+
+No World Congress
+= Без Всемирного конгресса
+
+Simultaneous turns
+= Одновременные ходы
+
+Dynamic turns
+= Динамические ходы
+
+Pitboss server
+= Сервер Pitboss
+
+No start bias
+= Без предпочтений старта
+
+Turn timer
+= Таймер хода
+
+No tutorial
+= Без обучения
+
+Culture overview hidden
+= Обзор культуры скрыт
+
+Lock mods
+= Закрепить моды
+
+Gold shows from the fourth turn on, for games where every civilization's treasury can be told apart.
+= Золото показывается с четвёртого хода в играх, где можно различить казну каждой цивилизации.
+
+The game ends on its last turn only while the time victory is on. A last turn of 0 means there is no limit.
+= Игра заканчивается на последнем ходу, только если включена победа по времени. Последний ход 0 означает отсутствие ограничения.
+
+What already happened in the game stays when an option changes.
+= При смене параметра всё, что уже произошло в игре, остаётся.
+
+Game screen: every civilization's gold, the last turn, the victory conditions and the game options (barbarians, city razing, policy saving and the rest). The packed game data is packed again on save
+= Экран игры: золото каждой цивилизации, последний ход, условия победы и параметры игры (варвары, разрушение городов, откладывание институтов и прочее). Сжатые данные игры при сохранении сжимаются снова
+
+Game screen: your ruler's gold, prestige, piety, influence, renown, skills, health, stress, dread and lifestyle experience. Personality, education and inherited traits can be swapped or removed by name, for you, your spouses and your children. Ironman saves can be edited and stay ironman
+= Экран игры: золото, престиж, благочестие, влияние, известность, навыки, здоровье, стресс, страх и опыт образа жизни вашего правителя. Черты характера, образования и наследственные можно менять и убирать по названию у вас, ваших супругов и детей. Сохранения Ironman можно править, и они остаются Ironman
+
+Game screen: the treasury, investment pool, infamy and the progress of each technology. Ironman saves can be edited and stay ironman. Fields outside this screen show as numbers
+= Экран игры: казна, инвестиционный фонд, дурная слава и прогресс каждой технологии. Сохранения Ironman можно править, и они остаются Ironman. Поля вне этого экрана показаны номерами
+
+Game screen: gold, manpower, political influence, stability and the country's other values, technology levels, and the ruler's attributes. Ironman saves can be edited and stay ironman
+= Экран игры: золото, людские ресурсы, политическое влияние, стабильность и другие показатели страны, уровни технологий и характеристики правителя. Сохранения Ironman можно править, и они остаются Ironman
+
+Game screen: gold, manpower, stability, prestige, estate satisfaction, societal values, and the abilities of your ruler, heir and consort. Ironman saves can be edited and stay ironman. Debug-mode text saves open too
+= Экран игры: золото, людские ресурсы, стабильность, престиж, довольство сословий, общественные ценности и способности правителя, наследника и супруга. Сохранения Ironman можно править, и они остаются Ironman. Текстовые сохранения режима отладки тоже открываются
+
+# src/game_ui/screens2.rs
+
+Civilization VII
+= Civilization VII
+
+AI
+= ИИ
+
+Gold and influence are whole numbers up to 8,000,000. Civilizations you haven't met yet are listed too.
+= Золото и влияние — целые числа до 8 000 000. В списке есть и цивилизации, которые вы ещё не встретили.
+
+Calm every country
+= Успокоить все страны
+
+0 is calm. A country that has left the council shows −1 and stays out.
+= 0 — спокойно. Страна, покинувшая совет, показывает −1 и не возвращается.
+
+Avatar Project
+= Проект «Аватар»
+
+Fortress
+= Крепость
+
+Facility: {0}
+= Объект: {0}
+
+The progress bar is the sum of these. Set them to 0 to push the project back.
+= Шкала прогресса — это сумма этих значений. Поставьте 0, чтобы отбросить проект назад.
+
+# src/game_ui/paradox.rs
+
+Abilities run from 0 to 6.
+= Способности — от 0 до 6.
+
+Generals and admirals
+= Генералы и адмиралы
+
+Maneuver
+= Маневр
+
+Siege
+= Осада
+
+From 0 to 6. A skill that is 0 isn't in the save, so it is left blank.
+= От 0 до 6. Нулевого значения в сохранении нет, поэтому поле пустое.
+
+Technology levels run from 0 to 32.
+= Уровни технологий — от 0 до 32.
+
+Estate loyalty
+= Лояльность сословий
+
+In percent, from 0 to 100.
+= В процентах, от 0 до 100.
+
+Crusader Kings III
+= Crusader Kings III
+
+Europa Universalis V save
+= Сохранение Europa Universalis V
+
+Europa Universalis V
+= Europa Universalis V
+
+Victoria 3 save
+= Сохранение Victoria 3
+
+Victoria 3
+= Victoria 3
+
+Imperator: Rome save
+= Сохранение Imperator: Rome
+
+Imperator: Rome
+= Imperator: Rome
+
+Field marshal
+= Фельдмаршал
+
+Corps commander
+= Командир корпуса
+
+Admiral
+= Адмирал
+
+Commanders
+= Командующие
+
+Nuclear bombs
+= Ядерные бомбы
+
+Convoys
+= Конвои
+
+Party popularity
+= Популярность партий
+
+Planning or maneuvering
+= Планирование или маневрирование
+
+Logistics or coordination
+= Логистика или координация
+
+Fuel storage holds {0}.
+= Хранилище топлива вмещает {0}.
+
+In percent. Together they should make 100; now they make {0}.
+= В процентах. В сумме должно быть 100, сейчас {0}.
+
+The four skills are saved on their own, so raising the level doesn't raise them. Traits are shown, not edited.
+= Четыре навыка хранятся отдельно, поэтому повышение уровня их не увеличивает. Черты только показаны.
+
+These are the character's own points. Traits, perks, artifacts and the spouse add to them in the game.
+= Это собственные очки персонажа. В игре к ним прибавляются черты, навыки, артефакты и супруг.
+
+Every 100 stress is one stress level, up to level 3 at 300. A value that is 0 isn't in the save and isn't listed. Health and fertility go on changing with age and traits.
+= Каждые 100 стресса — один уровень, до 3-го уровня при 300. Значения, равного 0, в сохранении нет, и оно не показано. Здоровье и плодовитость продолжают меняться с возрастом и чертами.
+
+Nothing here yet in this save.
+= В этом сохранении здесь пока ничего нет.
+
+The totals decide your levels of fame, devotion and dynasty splendor. Dread and court grandeur go up to 100.
+= Итоговые значения определяют уровни славы, благочестия и великолепия династии. Страх и величие двора — до 100.
+
+Every 1,000 points give one perk point in that lifestyle.
+= Каждые 1000 очков дают одно очко навыка в этом образе жизни.
+
+Perks taken: {0}
+= Взято навыков: {0}
+
+This save doesn't name its traits, so they can't be edited.
+= В этом сохранении нет названий черт, поэтому изменить их нельзя.
+
+A character has three as a rule. Ticking one takes out its opposite.
+= Обычно у персонажа их три. Отметка одной убирает противоположную.
+
+These earn experience or belong to the story, so they are shown and not edited.
+= Они копят опыт или связаны с сюжетом, поэтому показаны без изменения.
+
+Family
+= Семья
+
+Spouse
+= Супруг(а)
+
+Concubine
+= Наложница
+
+Betrothed
+= Обручён
+
+Prowess
+= Доблесть
+
+Health and stress
+= Здоровье и стресс
+
+Fertility
+= Плодовитость
+
+Realm and dynasty
+= Держава и династия
+
+Dread
+= Страх
+
+Herd
+= Стадо
+
+Merit
+= Заслуги
+
+Court grandeur
+= Величие двора
+
+Prestige earned in total
+= Всего получено престижа
+
+Piety earned in total
+= Всего получено набожности
+
+Influence earned in total
+= Всего получено влияния
+
+Renown earned in total
+= Всего получено известности
+
+Lifestyle experience
+= Опыт образа жизни
+
+Inborn traits
+= Врождённые черты
+
+Lifestyle traits
+= Черты образа жизни
+
+Coping with stress
+= Борьба со стрессом
+
+Illnesses and wounds
+= Болезни и раны
+
+Combat training
+= Боевая подготовка
+
+Looks
+= Внешность
+
+Other traits
+= Другие черты
+
+Government power
+= Власть правительства
+
+War exhaustion
+= Военная усталость
+
+Religious influence
+= Религиозное влияние
+
+Purity
+= Чистота
+
+Righteousness
+= Праведность
+
+Estate satisfaction
+= Довольство сословий
+
+Consort
+= Консорт
+
+Ruler and family
+= Правитель и семья
+
+Societal values
+= Общественные ценности
+
+Investment pool
+= Инвестиционный фонд
+
+Infamy
+= Дурная слава
+
+Economy
+= Экономика
+
+Political influence
+= Политическое влияние
+
+Military experience
+= Военный опыт
+
+Tyranny
+= Тирания
+
+Aggressive expansion
+= Агрессивная экспансия
+
+Centralization
+= Централизация
+
+Martial level
+= Уровень военного дела
+
+Martial progress
+= Прогресс военного дела
+
+Civic level
+= Уровень гражданского дела
+
+Civic progress
+= Прогресс гражданского дела
+
+Oratory level
+= Уровень ораторского дела
+
+Oratory progress
+= Прогресс ораторского дела
+
+Religious level
+= Уровень религии
+
+Religious progress
+= Прогресс религии
+
+Zeal
+= Рвение
+
+Prominence
+= Известность
+
+Manpower and sailors count thousands: 0.3 is 300 men. Values the country doesn't have yet aren't in the save.
+= Людские ресурсы и моряки считаются тысячами: 0,3 — это 300 человек. Значений, которых у страны ещё нет, нет и в сохранении.
+
+From 0 to 1: 0.5 is 50%.
+= От 0 до 1: 0,5 — это 50 %.
+
+Abilities run from 0 to 100.
+= Способности — от 0 до 100.
+
+From −100 (fully the first of the two) to 100 (fully the second).
+= От −100 (полностью первое из двух) до 100 (полностью второе).
+
+Credit limit: {0}. A treasury below 0 is debt.
+= Кредитный лимит: {0}. Казна ниже 0 — это долг.
+
+Researching: {0}
+= Исследуется: {0}
+
+No technology has progress in this save yet.
+= В этом сохранении пока нет прогресса ни по одной технологии.
+
+Innovation already put into each technology.
+= Инновации, уже вложенные в каждую технологию.
+
+Researched technologies: {0}
+= Исследовано технологий: {0}
+
+Manpower counts thousands. Stability runs from 0 to 100.
+= Людские ресурсы считаются тысячами. Стабильность — от 0 до 100.
+# src/game_ui/isaac.rs, src/games.rs
+
+Game screen: Eden tokens, win streaks, deaths and the other counters, every achievement, seen collectible and challenge by name, and each character's completion marks, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again
+= Экран игры: жетоны Эдема, серии побед, смерти и другие счётчики, все достижения, найденные предметы и испытания по названиям, а также отметки прохождения каждого персонажа; для Rebirth, Afterbirth, Afterbirth+ и Repentance. Контрольная сумма записывается заново
+
+# src/game_ui/isaac.rs
+
+Basement
+= Подвал
+
+Complete every challenge
+= Завершить все испытания
+
+Completion marks
+= Отметки прохождения
+
+Fills the Collection page of the stats menu.
+= Заполняет страницу коллекции в меню статистики.
+
+Get every completion mark
+= Получить все отметки
+
+Gives every character every mark on hard, and Greedier for Greed mode. What the marks unlock is on the Achievements tab.
+= Даёт каждому персонажу все отметки на высокой сложности, а для режима Greed — Greedier. То, что они открывают, находится на вкладке достижений.
+
+Greedier
+= Greedier
+
+Mark every collectible as seen
+= Отметить все предметы как найденные
+
+Not done
+= Не пройдено
+
+The Binding of Isaac
+= The Binding of Isaac
+
+The Binding of Isaac: Rebirth
+= The Binding of Isaac: Rebirth
+
+Ticks every achievement in the save, so every character, item and floor they unlock is available.
+= Отмечает все достижения в сохранении: открываемые ими персонажи, предметы и этажи станут доступны.
+
+Ticks every challenge as done.
+= Отмечает все испытания как пройденные.
+
+Unlock every achievement
+= Открыть все достижения
+
+Mom's Heart kills
+= Побед над Mom's Heart
+
+Pills eaten
+= Съедено таблеток
+
+Arcades entered
+= Посещено аркад
+
+Blood donations
+= Сдачи крови
+
+Angel deals taken
+= Принято сделок с ангелом
+
+Devil deals taken
+= Принято сделок с дьяволом
+
+# src/game_ui/balatro.rs, src/game_ui/spire.rs
+
+Add a card
+= Добавить карту
+
+Add a card…
+= Добавить карту…
+
+Add a relic
+= Добавить реликвию
+
+Add a relic…
+= Добавить реликвию…
+
+All suits
+= Все масти
+
+Card suit
+= Масть
+
+Cards drawn each turn
+= Карт берётся за ход
+
+Cards: {0}
+= Карты: {0}
+
+Choose…
+= Выбрать…
+
+Counter
+= Счётчик
+
+Discard pile
+= Сброс
+
+Draw pile
+= Колода добора
+
+In play
+= В игре
+
+Edition
+= Издание
+
+Enhancement
+= Улучшение
+
+Seal
+= Печать
+
+No edition
+= Без издания
+
+No seal
+= Без печати
+
+Set all {0} cards shown to
+= Задать всем показанным картам ({0})
+
+Sells for
+= Цена продажи
+
+Stickers
+= Наклейки
+
+Eternal
+= Вечный
+
+Perishable
+= Скоропортящийся
+
+Rental
+= Арендованный
+
+Empty slot
+= Пустая ячейка
+
+Energy each turn
+= Энергии за ход
+
+Orb slots
+= Ячейки сфер
+
+Relics: {0}
+= Реликвии: {0}
+
+Upgrade the whole deck
+= Улучшить всю колоду
+
+Upgrades every card that isn't upgraded yet. Curses and statuses stay as they are.
+= Улучшает все ещё не улучшенные карты. Проклятия и состояния остаются как есть.
+
+Every card is already upgraded.
+= Все карты уже улучшены.
+
+Most cards take one upgrade. Searing Blow can be upgraded any number of times.
+= Большинство карт улучшается один раз. Searing Blow можно улучшать сколько угодно.
+
+What a relic gives when you pick it up (max HP, gold, extra energy) isn't added with it. Set those yourself on the other tabs.
+= То, что реликвия даёт при получении (макс. ОЗ, золото, доп. энергия), вместе с ней не добавляется. Задайте это сами на других вкладках.
+
+The three keys unlock the Heart; Final act lets the run go on to Act 4.
+= Три ключа открывают путь к Сердцу; «Последний акт» позволяет перейти в акт 4.
+
+Emerald key
+= Изумрудный ключ
+
+Ruby key
+= Рубиновый ключ
+
+Sapphire key
+= Сапфировый ключ
+
+Ascension mode
+= Режим восхождения
+
+Final act
+= Последний акт
+
 # data/games (2025 and 2026 games)
 
 Game screen: credits, skill points, upgrade components and skills of every character
@@ -5618,9 +6275,6 @@ Basement key
 Basement key door open
 = Дверь подвала открыта ключом
 
-Basements cleared
-= Подвалов зачищено
-
 Bash
 = Удар щитом
 
@@ -6069,9 +6723,6 @@ Cave
 
 Cavern of the Metal Cap
 = Cavern of the Metal Cap
-
-Caves cleared
-= Пещер пройдено
 
 Centaurian
 = Центаврианин
@@ -6818,9 +7469,6 @@ Demon level
 
 Demon points
 = Очки демонов
-
-Depths cleared
-= Глубин пройдено
 
 Derived values (max hit points, action points, carry weight…) are stored as their own numbers: changing S.P.E.C.I.A.L. doesn't change them.
 = Производные значения (максимум очков здоровья, очки действий, грузоподъёмность…) хранятся как отдельные числа: изменение S.P.E.C.I.A.L. их не меняет.
@@ -8345,9 +8993,6 @@ How many of each item is in the stack, by the item's tag. The game may cut a sta
 How many of each item you own. The shop sells them one at a time; the save itself takes any number.
 = Сколько каждого предмета у вас есть. Магазин продаёт их по одному; в сам файл сохранения можно записать любое число.
 
-How many times the card was upgraded (0 = not upgraded; most cards take 1)
-= Сколько раз карта была улучшена (0 = не улучшена; большинство карт улучшаются 1 раз)
-
 Hub score
 = Счёт хаба
 
@@ -9354,9 +9999,6 @@ Modifier
 
 Mods and DLC
 = Моды и DLC
-
-Mom kills
-= Убийства мамы
 
 Monarch power
 = Власть монарха
@@ -12348,9 +12990,6 @@ The save's summary lists no party.
 The size of each bar. Prayer Beads and Gourd Seeds raise them in the game.
 = Размер каждой полосы. Prayer Beads и Gourd Seeds увеличивают их в игре.
 
-The three keys unlock the Heart; Final act lets the run go on to Act 4. Ids must be the game's own (a wrong one can stop the run loading); removing a relic also drops its counter.
-= Три ключа открывают Heart; Final act позволяет забегу продолжиться до Акта 4. Id должны быть собственными id игры (неверный может помешать загрузке забега); удаление реликвии также убирает её счётчик.
-
 The tier of each item in your loadout: 0, 1 or 2 for tiers I, II and III. A tier also has to be unlocked (next tab).
 = Ранг каждого предмета в вашем снаряжении: 0, 1 или 2 для рангов I, II и III. Ранг также должен быть открыт (следующая вкладка).
 
@@ -12797,9 +13436,6 @@ Item to add
 
 Up to 999 of each item.
 = До 999 каждого предмета.
-
-Upgrade count
-= Количество улучшений
 
 Ups
 = Ups
@@ -13266,9 +13902,6 @@ drgs.dat. Plain JSON; close the game before editing.
 e.g. Smithing
 = напр., Smithing
 
-edition
-= издание
-
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat. Для редактирования сохранение расшифровывается, а при сохранении шифруется снова. Гил достигает 9 999 999, предметы и компоненты — 99. ОЗ, сила и магия — собственные значения персонажа без оружия и аксессуаров.
 
@@ -13289,9 +13922,6 @@ max
 
 not met yet
 = ещё не выполнено
-
-persistentgamedata1.dat (Rebirth), ab_ / abp_ (Afterbirth, Afterbirth+) or rep_ / rep+ (Repentance), in the Steam remote folder. Counters, achievements, collectibles seen and challenges; each unlock is 0 (locked) or 1 (unlocked), numbered as in the game's own lists. The checksum is written again on save.
-= persistentgamedata1.dat (Rebirth), ab_ / abp_ (Afterbirth, Afterbirth+) или rep_ / rep+ (Repentance) в удалённой папке Steam. Счётчики, достижения, виденные предметы и испытания; каждая разблокировка равна 0 (закрыта) или 1 (открыта) и пронумерована так же, как в списках самой игры. Контрольная сумма записывается заново при сохранении.
 
 pg
 = pg
@@ -13326,9 +13956,6 @@ savegameN.sav in the Steam remote folder. Each of the four playable characters k
 savegameN.sav in the Steam remote folder. The save has no checksum; close the game first.
 = savegameN.sav в удалённой папке Steam. В сохранении нет контрольной суммы; сначала закройте игру.
 
-sells for
-= продаётся за
-
 sr3save_NN.sr3s_pc. Cash is kept in cents; the save's checksum is rewritten.
 = sr3save_NN.sr3s_pc. Наличные хранятся в центах; контрольная сумма сохранения записывается заново.
 
@@ -13355,9 +13982,6 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game an
 
 {0} blueprints known
 = Известно чертежей: {0}
-
-{0} cards in the deck (edit them in the Tree tab).
-= Карт в колоде: {0} (редактируйте их на вкладке «Дерево»).
 
 {0} codex entries
 = Записей кодекса: {0}
@@ -28173,12 +28797,6 @@ BALDUR.gam (BALDUR.SAV holds the areas)
 BISLPSP02124GRA-S00 (one file per save, in a numbered folder)
 = BISLPSP02124GRA-S00 (один файл на сохранение, в папке с номером)
 
-Binary saves (the game's default, and ironman) are edited in place and stay binary, with names read from the save's own string table. Debug-mode text saves open too
-= Двоичные сохранения (по умолчанию в игре, и режим ironman) редактируются на месте и остаются двоичными, а имена берутся из собственной таблицы строк сохранения. Текстовые сохранения режима отладки тоже открываются
-
-Binary saves (the game's default, and ironman) are edited in place and stay binary; the game doesn't publish its field names, so most fields show as numbers unless you add a token file. Debug-mode text saves open with every name
-= Двоичные сохранения (по умолчанию в игре, и режим ironman) редактируются на месте и остаются двоичными; игра не публикует названия своих полей, поэтому большинство полей отображаются как числа, пока вы не добавите файл токенов. Текстовые сохранения режима отладки открываются со всеми именами
-
 Campaign<n>\\<slot>\\save.CSF (the player), <level>.level (each area)
 = Campaign<n>\<slot>\save.CSF (игрок), <level>.level (каждая область)
 
@@ -28331,9 +28949,6 @@ Game screen: Clams, each friend's level, heart and juice in Headspace and Farawa
 
 Game screen: DNA fragments, the pilot's records and every perk with its level and lock, from CurrentPlayerSave.sav (the unlocked perks and blueprints stay in the Tree). Checked on a public save
 = Экран игры: фрагменты ДНК, рекорды пилота и каждая способность с её уровнем и блокировкой из CurrentPlayerSave.sav (открытые способности и чертежи остаются в дереве). Проверено на публичном сохранении
-
-Game screen: Eden tokens, win streaks, deaths and the other counters, and every achievement, seen collectible and challenge as an unlock flag, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again. Checked on public saves of all four versions
-= Экран игры: жетоны Эдема, серии побед, смерти и другие счётчики, а также каждое достижение, виденный предмет коллекции и испытание в виде флага открытия для Rebirth, Afterbirth, Afterbirth+ и Repentance. Контрольная сумма сохранения переписывается. Проверено на публичных сохранениях всех четырёх версий
 
 Game screen: Ergo, level, humanity, the six stats, and every item's count. Checked on a public save
 = Экран игры: Ergo, уровень, человечность, шесть характеристик и количество каждого предмета. Проверено на публичном сохранении
@@ -29505,9 +30120,6 @@ The save's SHA-1 checksum and zlib packing are handled, so the unpacked data can
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = Распаковывается для поиска значений (найдите известное вам число, затем измените его); при сохранении упаковывается снова
 
-Unpacked for Value search and packed again on save (the header, chunk layout and footer are kept). Players' gold and influence are on the Tree for the game versions that keep them in the known place. Checked on public sample saves for unpack and repack
-= Распаковывается для поиска значений и упаковывается снова при сохранении (заголовок, структура блоков и завершающая часть сохраняются). Золото и влияние игроков — в Дереве для версий игры, которые хранят их в известном месте. Распаковка и повторная упаковка проверены на публичных образцах сохранений
-
 Unpacked for Value search: the RC4 encryption and zlib chunks are removed and put back, with the save's MD5 written again
 = Распаковывается для поиска значений: шифрование RC4 и блоки zlib снимаются и возвращаются обратно, а MD5 сохранения записывается заново
 
@@ -30414,9 +31026,6 @@ Close the game first (and turn off Steam cloud saves).
 
 Close the game first.
 = Сначала закройте игру.
-
-Close the game first. Achievements, items seen and challenges are 0 (locked) or 1 (unlocked), numbered as in the game's own lists; the checksum is written again on save.
-= Сначала закройте игру. Достижения, увиденные предметы и испытания принимают значения 0 (закрыто) или 1 (открыто) и пронумерованы как в собственных списках игры; контрольная сумма записывается заново при сохранении.
 
 Close the game first. Cash is in cents (500000 is $5,000). The level is stored counting from 0, so 49 is the top level. Changing the level alone doesn't change the respect the game thinks you have earned, so set total respect with it. The save's checksum is rewritten.
 = Сначала закройте игру. Наличные указаны в центах (500000 — это $5 000). Уровень хранится со счётом от 0, поэтому 49 — максимальный уровень. Изменение одного только уровня не меняет уважение, которое, по мнению игры, вы заработали, поэтому задайте вместе с ним общее уважение. Контрольная сумма сохранения переписывается.
@@ -38768,6 +39377,27 @@ Game screen: money, renown and the count of every item by name in the inventory'
 
 # src/game_ui/stellaris.rs
 
+This empire has no research in the save.
+= В сохранении нет исследований этой империи.
+
+Physics
+= Физика
+
+Society
+= Общество
+
+Engineering
+= Инженерия
+
+Nothing being researched
+= Ничего не исследуется
+
+Stored points
+= Накопленные очки
+
+A technology is finished when its progress reaches its cost. Stored points speed up research until they run out.
+= Технология готова, когда прогресс достигает её стоимости. Накопленные очки ускоряют исследования, пока не закончатся.
+
 A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems.
 = Колония может менять класс только между пригодными для жизни классами; звёзды, поселения, кольцевые миры и другие построенные или особые тела сохраняют свой. Пригодность, районы и рабочие места игра пересчитает сама. Смена месторождения заменяет его другим видом, который уже есть в галактике. Гиперпуть добавляется или обрывается с обоих концов; длина нового равна расстоянию между системами.
 
@@ -39540,9 +40170,6 @@ Baldur's Gate 3 save: the party summary is shown read-only.
 
 Larian save package: its game data is unpacked here and packed again, with the package checksum, when you save.
 = Пакет сохранения Larian: его игровые данные распаковываются здесь и при сохранении запаковываются обратно с контрольной суммой пакета.
-
-Civilization VII save: unpacked for you and packed again on save. Where the save keeps its players' gold and influence in a known place they are on the Tree; any other number can be found with Value search.
-= Сохранение Civilization VII: распаковано за вас и запаковывается обратно при сохранении. Где сохранение хранит золото и влияние игроков в известном месте, они есть в Дереве; любое другое число можно найти поиском значения.
 
 Unreal save with a length in front: unpacked for you and packed again on save.
 = Сохранение Unreal с длиной в начале: распаковано за вас и запаковывается обратно при сохранении.
