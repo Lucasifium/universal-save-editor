@@ -644,6 +644,63 @@ pub(super) const XC2: Spec = Spec {
     }],
 };
 
+// ------------------------------------------------------------------ Dragon Quest XI S
+
+pub(super) const DQ11: Spec = Spec {
+    name: "Dragon Quest XI S",
+    tab: "Party",
+    accent: (90, 150, 235),
+    kind: Some(crate::fmt::dq11::KIND),
+    markers: &["/Characters"],
+    subtitle: "A PC save (data000.sav and the other slots).",
+    tiles: &[
+        ("Gold", "/Party/Gold"),
+        ("Mini medals", "/Party/Mini medals"),
+        ("Perfectionist pearls", "/Party/Perfectionist pearls"),
+        ("Casino tokens", "/Party/Casino tokens"),
+    ],
+    sections: &[],
+    lists: &[
+        List {
+            title: "Items",
+            path: "/Items",
+            shape: Shape::Map,
+            names: &[],
+            max: Some(Max {
+                ids: &crate::fmt::dq11_items::MATERIALS,
+                cap: crate::fmt::dq11::STACK,
+                caps: &[],
+                estimate: false,
+                label: "",
+                about: "Sets everything used in forging to 99, the most the bag holds. Key items are left alone.",
+            }),
+        },
+        List { title: "Equipment", path: "/Equipment", shape: Shape::Map, names: &[], max: None },
+    ],
+    tables: &[Table {
+        title: "Characters",
+        path: "/Characters",
+        name: &[],
+        cols: &[
+            ("Level", "/Level"),
+            ("Experience", "/Experience"),
+            ("HP", "/HP"),
+            ("Max HP", "/Max HP"),
+            ("MP", "/MP"),
+            ("Max MP", "/Max MP"),
+            ("Attack", "/Attack"),
+            ("Defence", "/Defence"),
+            ("Agility", "/Agility"),
+            ("Deftness", "/Deftness"),
+            ("Charm", "/Charm"),
+            ("Magical might", "/Magical might"),
+            ("Magical mending", "/Magical mending"),
+        ],
+        only: &[],
+        names: &[],
+    }],
+};
+
 // ------------------------------------------------------------------ Xenoblade Chronicles 3
 
 pub(super) const XC3: Spec = Spec {

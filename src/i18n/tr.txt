@@ -4316,9 +4316,6 @@ save-<name>-<number>.json. Meat is the money; muscle, mysticality, moxie and eve
 Play time, Adol's and Laxia's equipment and every item you hold, by item id (up to 999 each). Both checksums are updated when you save.
 = Oynama süresi, Adol ve Laxia'nın ekipmanı ve sahip olduğunuz her eşya, eşya kimliğine göre (her biri en fazla 999). Her iki sağlama toplamı da kaydederken güncellenir.
 
-Each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to the item's own maximum). The CRC is updated when you save.
-= Her parti üyesinin seviyesi, HP'si, MP'si, istatistikleri ve deneyimi ile her çantadaki eşya sayıları (eşyanın kendi üst sınırına kadar). CRC kaydederken güncellenir.
-
 Gold, gems, facility and weapon materials, each officer's attack, defence and health, and the weapon-compatibility stars. The checksums are updated when you save.
 = Altın, mücevherler, tesis ve silah malzemeleri, her subayın saldırı, savunma ve sağlığı ile silah uyumluluğu yıldızları. Sağlama toplamları kaydederken güncellenir.
 
@@ -28534,9 +28531,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 Game screen: each party member's experience, vitality, gold and item stack sizes, on the same screen as Original Sin 2; the save package is unpacked and packed again. Checked on a public save
 = Oyun ekranı: her parti üyesinin deneyimi, canlılığı, altını ve eşya yığın boyutları, Original Sin 2 ile aynı ekranda; kayıt paketi açılır ve yeniden paketlenir. Herkese açık bir kayıtta denetlendi
 
-Game screen: each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to each item's maximum). The encrypted save is opened and its CRC kept right. Checked on a public save
-= Oyun ekranı: her parti üyesinin seviyesi, HP'si, MP'si, istatistikleri ve deneyimi ile her çantadaki eşya sayıları (her eşyanın azami değerine kadar). Şifreli kayıt açılır ve CRC'si doğru tutulur. Herkese açık bir kayıtta denetlendi
-
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save.
 = Oyun ekranı: her oyuncu karakterinin deneyimi, canlılığı, nitelikleri, yetenekleri, kabiliyetleri, öğrendiği becerileri, harcanmamış puanları ve altını ile taşınan her eşyanın yığın boyutu ve bir karakterin çantasına eşya ekleme (kayıttaki bir envanterde bulunan her tür); kaydederken paket sağlama toplamıyla yeniden paketlenir.
 
@@ -40540,6 +40534,30 @@ Magic and abilities
 
 Learn all magic
 = Tüm büyüleri öğren
+
+A PC save (data000.sav and the other slots).
+= Bir PC kaydı (data000.sav ve diğer yuvalar).
+
+Deftness
+= El becerisi
+
+Magical might
+= Saldırı büyüsü gücü
+
+Magical mending
+= İyileştirme büyüsü gücü
+
+Mini medals
+= Mini madalyalar
+
+Perfectionist pearls
+= Mükemmeliyetçi incileri
+
+Sets everything used in forging to 99, the most the bag holds. Key items are left alone.
+= Demircilikte kullanılan her şeyi çantanın üst sınırı olan 99 yapar. Anahtar eşyalara dokunulmaz.
+
+Game screen: gold, mini medals, Perfectionist's Pearls and casino tokens, every party member's level and stats, and items and equipment by name with ones you don't have yet. Max crafting materials fills up everything used in forging
+= Oyun ekranı: altın, mini madalyalar, mükemmeliyetçi incileri ve kumarhane jetonları, her grup üyesinin seviyesi ve özellikleri, henüz sahip olmadıkların da dahil adlarıyla eşyalar ve ekipman. “Üretim malzemelerini en üste çıkar” demircilikte kullanılan her şeyi doldurur
 
 bf2savefile.sav (title id 0100E95004038000)
 = bf2savefile.sav (oyun kimliği 0100E95004038000)
