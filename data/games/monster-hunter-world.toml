@@ -3,7 +3,7 @@ tab = "Hunters"
 accent = [200, 150, 70]
 kind = "Monster Hunter: World save"
 markers = ["/Hunters/0/Slot", "/Format"]
-subtitle = '''SAVEDATA1000 from Steam\userdata\<account>\582010\remote, from before Iceborne (decrypted, then encrypted and signed again on save); saves written since Iceborne are not supported yet. The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999). Ranks, pouches, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.'''
+subtitle = '''SAVEDATA1000 from Steam\userdata\<account>\582010\remote, from before Iceborne (decrypted, then encrypted and signed again on save); saves written since Iceborne are not supported yet. The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999) and in the item and ammo pouches (up to the carry limit). Ranks, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.'''
 tiles = [
     ["Zenny", "/Hunters/0/Zenny"],
     ["Research points", "/Hunters/0/Research points"],
@@ -71,6 +71,20 @@ id_key = "Item"
 qty_keys = ["Count"]
 
 [[lists]]
+title = "Item pouch (hunter 1)"
+path = "/Hunters/0/Item pouch"
+shape = "array"
+id_key = "Item"
+qty_keys = ["Count"]
+
+[[lists]]
+title = "Ammo pouch (hunter 1)"
+path = "/Hunters/0/Ammo pouch"
+shape = "array"
+id_key = "Item"
+qty_keys = ["Count"]
+
+[[lists]]
 title = "Item box (hunter 2)"
 path = "/Hunters/1/Item box"
 shape = "array"
@@ -99,6 +113,20 @@ id_key = "Item"
 qty_keys = ["Count"]
 
 [[lists]]
+title = "Item pouch (hunter 2)"
+path = "/Hunters/1/Item pouch"
+shape = "array"
+id_key = "Item"
+qty_keys = ["Count"]
+
+[[lists]]
+title = "Ammo pouch (hunter 2)"
+path = "/Hunters/1/Ammo pouch"
+shape = "array"
+id_key = "Item"
+qty_keys = ["Count"]
+
+[[lists]]
 title = "Item box (hunter 3)"
 path = "/Hunters/2/Item box"
 shape = "array"
@@ -122,6 +150,20 @@ qty_keys = ["Count"]
 [[lists]]
 title = "Decoration box (hunter 3)"
 path = "/Hunters/2/Decoration box"
+shape = "array"
+id_key = "Item"
+qty_keys = ["Count"]
+
+[[lists]]
+title = "Item pouch (hunter 3)"
+path = "/Hunters/2/Item pouch"
+shape = "array"
+id_key = "Item"
+qty_keys = ["Count"]
+
+[[lists]]
+title = "Ammo pouch (hunter 3)"
+path = "/Hunters/2/Ammo pouch"
 shape = "array"
 id_key = "Item"
 qty_keys = ["Count"]

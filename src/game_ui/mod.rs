@@ -139,6 +139,7 @@ mod trucks;
 mod x4;
 mod mgsv;
 mod mhrise;
+mod mhwilds;
 mod ffpr;
 mod woh;
 

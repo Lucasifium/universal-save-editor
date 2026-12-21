@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Monster Hunter Rise: add items and charms, fill the pouch, upgrade armour and max crafting materials. Sunbreak items now show by name.
+- Monster Hunter Wilds: add items and decorations, and edit the item pouch.
+- Monster Hunter: World (saves from before Iceborne): edit the item and ammo pouches.
 - Pokémon Infinite Fusion: change a Pokémon's species or fusion, moves, Ability, held item, Poké Ball and nickname, and add or remove bag items.
 - Pokémon fan games made with Pokémon Essentials have a screen of their own: money, badges, party, PC boxes and bag.
 - Browser version: Minecraft Bedrock worlds now open. Before, they stopped the page.

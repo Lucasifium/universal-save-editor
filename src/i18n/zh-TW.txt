@@ -33395,6 +33395,24 @@ Game screen: red and gold orbs. The save is decrypted with the game's key and it
 = 遊戲畫面：紅色和金色魔石。存檔用遊戲的金鑰解密，儲存時重新產生校驗和；請離線編輯（遊戲有線上功能）。已用公開存檔檢查
 
 # Monster Hunter: World
+Item pouch (hunter 1)
+= 隨身道具袋（獵人 1）
+
+Ammo pouch (hunter 1)
+= 彈藥袋（獵人 1）
+
+Item pouch (hunter 2)
+= 隨身道具袋（獵人 2）
+
+Ammo pouch (hunter 2)
+= 彈藥袋（獵人 2）
+
+Item pouch (hunter 3)
+= 隨身道具袋（獵人 3）
+
+Ammo pouch (hunter 3)
+= 彈藥袋（獵人 3）
+
 Ammo box (hunter 1)
 = 彈藥箱（獵人 1）
 
@@ -33440,8 +33458,8 @@ Hunter 2
 Hunter 3
 = 獵人 3
 
-Game screen: each hunter's zenny and research points and the stacks in the item, ammo, material and decoration boxes, from SAVEDATA1000 (the encryption is undone and redone with the signature). Saves from before Iceborne only: saves written since Iceborne are not supported yet. Checked on a public save
-= 遊戲畫面：SAVEDATA1000 中每位獵人的金幣和調查點數，以及道具、彈藥、素材和裝飾品箱中的數量（加密和簽章會被解開並在儲存時重新加上）。僅支援冰原之前的存檔，冰原之後寫入的存檔暫不支援。已在公開存檔上檢查
+Game screen: each hunter's zenny and research points, the stacks in the item, ammo, material and decoration boxes, and the item and ammo pouches, from SAVEDATA1000. Only saves from before Iceborne open; saves written since Iceborne are not supported yet
+= 遊戲畫面：SAVEDATA1000 中每位獵人的金幣和調查點數，道具、彈藥、素材和裝飾品箱中的數量，以及隨身道具袋和彈藥袋。僅能開啟冰原之前的存檔，冰原之後寫入的存檔暫不支援
 
 HR points
 = HR 點數
@@ -33452,8 +33470,8 @@ Hunter rank
 Zenny
 = 金幣
 
-SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Iceborne (decrypted, then encrypted and signed again on save); saves written since Iceborne are not supported yet. The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999). Ranks, pouches, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
-= Steam\userdata\<account>\582010\remote 中的 SAVEDATA1000，冰原之前的存檔（讀取時解密，儲存時重新加密並簽章）；冰原之後寫入的存檔暫不支援。每位獵人的金幣和調查點數，以及道具、彈藥、素材和裝飾品箱中的數量（1 到 9,999）。等級、道具袋、裝備等留在樹中。請先關閉遊戲，並等 Steam 雲端同步完成，否則它可能放回自己的副本。線上時其他玩家能看到你的獵人，請使用遊戲中可能獲得的數值。
+SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Iceborne (decrypted, then encrypted and signed again on save); saves written since Iceborne are not supported yet. The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999) and in the item and ammo pouches (up to the carry limit). Ranks, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
+= Steam\userdata\<account>\582010\remote 中的 SAVEDATA1000，冰原之前的存檔（讀取時解密，儲存時重新加密並簽章）；冰原之後寫入的存檔暫不支援。每位獵人的金幣和調查點數，以及道具、彈藥、素材和裝飾品箱中的數量（1 到 9,999），還有隨身道具袋和彈藥袋中的數量（不超過攜帶上限）。等級、裝備等留在樹中。請先關閉遊戲，並等 Steam 雲端同步完成，否則它可能放回自己的副本。線上時其他玩家能看到你的獵人，請使用遊戲中可能獲得的數值。
 
 # 7 Days to Die
 <id>.ttp from %APPDATA%\\7DaysToDie\\Saves\\<world>\\<save>\\Player (on a server, in its Saves folder). The player level, unspent skill points and the five attributes (1 to 10), read from the progression block; checked on player files of versions 1.0 to 2.x (file versions 55 and 57). Perks, books, inventory and the rest stay in the Tree. Close the game or stop the server first; on servers that use EasyAntiCheat, change only your own worlds.
@@ -33463,8 +33481,11 @@ Game screen: the player level, unspent skill points and the five attributes from
 = 遊戲畫面：玩家 .ttp 檔案中的玩家等級、未使用的技能點和五項屬性（只讀取並原地修改進度區塊，檔案其餘部分保持不變）。已在 1.0 到 2.x 版本的公開玩家檔案上檢查
 
 # Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
-data001Slot.bin from Steam\\userdata\\<account>\\2246340\\remote\\win64_save (opened with your Steam account and encrypted again on save). Each hunter's zenny, Guild Points and Hunter Rank points, and the items in each hunter's item box. Hunter Rank follows from the points when the game loads. Close the game and turn Steam Cloud off for the game first.
-= data001Slot.bin，位於 Steam\userdata\<account>\2246340\remote\win64_save（以你的 Steam 帳號開啟，儲存時重新加密）。每位獵人的金錢（Zenny）、公會點數與獵人等級點數，以及每位獵人道具箱中的道具。獵人等級會在遊戲讀取時由點數決定。請先關閉遊戲，並為該遊戲關閉 Steam 雲端。
+Raises every crafting material in the item box to 9,999, the most the box holds of one item. Only materials already in the box are raised. Consumables, ammo, trade-in goods and collaboration items stay as they are.
+= 將道具箱中的每種製作素材提高到9,999，即單種道具的上限。只提高箱中已有的素材，消耗品、彈藥、換金道具和聯動道具保持不變。
+
+data001Slot.bin from Steam\\userdata\\<account>\\2246340\\remote\\win64_save (opened with your Steam account and encrypted again on save). Each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box, item pouch and decorations. Hunter Rank follows from the points when the game loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin，位於 Steam\userdata\<account>\2246340\remote\win64_save（以你的 Steam 帳號開啟，儲存時重新加密）。每位獵人的金錢（Zenny）、公會點數與獵人等級點數，以及每位獵人的道具箱、隨身道具袋和裝飾品。獵人等級會在遊戲讀取時由點數決定。請先關閉遊戲，並為該遊戲關閉 Steam 雲端。
 
 Item box: hunter 1
 = 道具箱：獵人 1
@@ -33484,8 +33505,8 @@ Guild Points
 Hunter Rank points
 = 獵人等級點數
 
-data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box, the decoration box and the charms in the equipment box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
-= data001Slot.bin to data003Slot.bin（每個檔案一位獵人），位於 Steam\userdata\<account>\1446780\remote\win64_save（以你的 Steam 帳號開啟，儲存時重新加密）。金錢（Zenny）、炎火點數、獵人等級、大師等級與傀異研究等級及其點數，以及道具箱、裝飾品箱和裝備箱中的護石。高於任務進度已解鎖上限的等級，會在遊戲讀取時被遊戲降回。請先關閉遊戲，並為該遊戲關閉 Steam 雲端。
+data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box and pouch, armour upgrade levels, decorations and charms. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin to data003Slot.bin（每個檔案一位獵人），位於 Steam\userdata\<account>\1446780\remote\win64_save（以你的 Steam 帳號開啟，儲存時重新加密）。金錢（Zenny）、炎火點數、獵人等級、大師等級與傀異研究等級及其點數，以及道具箱和隨身道具袋、防具強化等級、裝飾品和護石。高於任務進度已解鎖上限的等級，會在遊戲讀取時被遊戲降回。請先關閉遊戲，並為該遊戲關閉 Steam 雲端。
 
 Kamura Points
 = 炎火點數
@@ -33526,11 +33547,11 @@ data000.bin (the last save) or data001Slot.bin (the inn save) from Steam\\userda
 Game screen: gold and Rift Crystals. Decrypted with your Steam account (plain and compressed saves) and encrypted again on save. Built from the game's field names; no public save to check it on yet
 = 遊戲畫面：金幣與裂隙水晶。以你的 Steam 帳號解密（一般與壓縮存檔），儲存時重新加密。依遊戲的欄位名稱製作；尚無公開存檔可供核對
 
-Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box with item names, the decoration box (counts by name, add new decorations) and the charms in the equipment box (both skills and their levels, slots). Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save
-= 遊戲畫面：金錢（Zenny）、炎火點數、獵人等級、大師等級與傀異研究等級及其點數，以及附道具名稱的道具箱、裝飾品箱（依名稱的數量，新增裝飾品）和裝備箱中的護石（兩個技能及等級、鑲嵌槽）。以你的 Steam 帳號解密，儲存時重新加密；2023 年更新之前未加密的存檔也能開啟。已在公開存檔上核對
+Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box by name with items you can add and a Max crafting materials button, pouch counts, armour upgrade levels, the decoration box and the charms in the equipment box, which you can also add. Encrypted saves open with your Steam account; saves from before the 2023 update open without it
+= 遊戲畫面：金錢（Zenny）、炎火點數、獵人等級、大師等級與傀異研究等級及其點數，依名稱列出的道具箱（可加入道具，並有製作素材全滿按鈕）、隨身道具袋數量、防具強化等級、裝飾品箱，以及裝備箱中也可加入的護石。加密的存檔用你的 Steam 帳號開啟，2023 年更新之前的存檔可直接開啟
 
-Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save
-= 遊戲畫面：每位獵人的金錢（Zenny）、公會點數與獵人等級點數，以及每位獵人附道具名稱的道具箱。以你的 Steam 帳號解密，儲存時重新加密。已在一個公開的範本存檔上核對
+Game screen: each hunter's zenny, Guild Points and Hunter Rank points, the item box by name with items you can add, pouch counts, and the decorations each hunter owns, which you can also add. Encrypted saves open with your Steam account
+= 遊戲畫面：每位獵人的金錢（Zenny）、公會點數與獵人等級點數，依名稱列出並可加入道具的道具箱、隨身道具袋數量，以及每位獵人也可加入的裝飾品。加密的存檔用你的 Steam 帳號開啟
 
 Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save
 = 遊戲畫面：比塞塔、尖晶石以及手提箱中所有物品的數量，依名稱顯示（武器、彈藥、草藥、寶物、關鍵道具和吊飾）。用你的 Steam 帳號解密，儲存時重新加密（已用公開測試檔逐位元組檢查）。已用公開存檔檢查
@@ -39967,6 +39988,78 @@ Choose Remove to heal a condition completely (an injury, a disease, an addiction
 = 選擇「移除」可徹底治癒某個狀況（傷口、疾病、成癮或缺失部位）。較低的嚴重程度表示部分恢復。
 
 # src/game_ui/mhrise.rs
+
+Fill the pouch of hunter {0}
+= 補滿獵人 {0} 的道具袋
+
+Item pouch of hunter {0} ({1})
+= 獵人 {0} 的隨身道具袋 ({1})
+
+Decorations of hunter {0} ({1})
+= 獵人 {0} 的裝飾品 ({1})
+
+Decorations ({0})
+= 裝飾品 ({0})
+
+Set how many of each decoration the hunter owns, or add one that isn't there yet.
+= 設定獵人擁有的每種裝飾品數量，或加入還沒有的裝飾品。
+
+The item box has no free slot left.
+= 道具箱沒有空位了。
+
+Item to add
+= 要新增的道具
+
+Puts one of this item in the box. Set the count in the list afterwards.
+= 在箱中放入一個該道具，之後可在清單中設定數量。
+
+Sunbreak items can be added once the save has a Master Rank.
+= 存檔擁有大師等級後才能新增「破曉」的道具。
+
+Item pouch ({0})
+= 隨身道具袋 ({0})
+
+Fills every stack in the pouch to the most a hunter can carry of that item.
+= 將袋中每種道具補滿到獵人可攜帶的上限。
+
+Fill the pouch
+= 補滿道具袋
+
+Every stack is already full.
+= 所有道具都已補滿。
+
+Carry limit
+= 攜帶上限
+
+The normal pouch and the ammo and coating pouch. Change what is in them in the game.
+= 一般道具袋以及彈藥和瓶的袋子。袋中放什麼請在遊戲內更換。
+
+Armour ({0})
+= 防具 ({0})
+
+Raises every armour piece in the equipment box to its highest level. No zenny or armour spheres are spent.
+= 將裝備箱中的每件防具升至最高等級，不消耗金錢和鎧玉。
+
+Upgrade all armour
+= 強化全部防具
+
+e.g. helm
+= 例如 helm
+
+Highest level
+= 最高等級
+
+In the game the highest levels open up with your rank.
+= 遊戲中，較高的等級會隨獵人等級解鎖。
+
+Add a charm
+= 新增護石
+
+Puts a rarity 7 charm with one skill in a free slot. Set its skills, levels and slots in the list.
+= 在空位放入一個帶一個技能的稀有度7護石，之後可在清單中設定技能、等級和孔位。
+
+The equipment box has no free slot left.
+= 裝備箱沒有空位了。
 
 A skill's level goes from 1 to that skill's highest level. Slots read largest first (3-2-1 is one level 3, one level 2 and one level 1 slot) and can be changed only while no decoration is set in the charm.
 = 技能等級從 1 到該技能的最高等級。鑲嵌槽依大到小顯示（3-2-1 表示 3 級、2 級、1 級槽各一個），只有護石上沒有鑲嵌裝飾品時才能變更。

@@ -434,10 +434,61 @@ pub fn parse_at(d: &[u8], start: usize) -> Result<TreeDoc, String> {
 
 fn doc(d: &[u8], (view, leaves, editable, _): Parsed) -> Result<TreeDoc, String> {
     let backend = ReeBackend { data: std::sync::Arc::new(d.to_vec()), leaves };
-    Ok(TreeDoc::new(view, editable, "RE Engine save", Box::new(backend)).with_note(
+    let mut doc = TreeDoc::new(view, editable, "RE Engine save", Box::new(backend)).with_note(
         crate::i18n::tx("Fields whose names aren't known yet show as #hash. Numbers, ticks and choices can be edited; \
          use Tools \u{203A} Compare with another save to find a value you know."),
-    ))
+    );
+    limit_mhrise(&mut doc);
+    limit_mhwilds(&mut doc);
+    Ok(doc)
+}
+
+/// The same for the hunters of a Monster Hunter Wilds save.
+fn limit_mhwilds(doc: &mut TreeDoc) {
+    let mut held: Vec<(Vec<String>, i64, i64)> = vec![];
+    for (key, v) in doc.view.as_object().into_iter().flatten() {
+        for (n, hunter) in v.get("_Data").and_then(Value::as_array).into_iter().flatten().enumerate() {
+            if hunter.pointer("/_BasicData/Money").is_none() || hunter.pointer("/_Item/_BoxItem").is_none() {
+                continue;
+            }
+            let at = format!("/{}/_Data/{n}", esc(key));
+            let counts = |list: &str| -> Vec<String> {
+                let n = hunter.pointer(list).and_then(Value::as_array).map_or(0, Vec::len);
+                (0..n).map(|i| format!("{at}{list}/{i}/Num")).collect()
+            };
+            held.push((vec![format!("{at}/_BasicData/Money"), format!("{at}/_BasicData/Point")], 0, 99_999_999));
+            held.push((counts("/_Item/_BoxItem"), 1, 9999));
+            held.push((counts("/_Equip/_AccessoryBox"), 1, 99));
+        }
+    }
+    for (pointers, lo, hi) in held {
+        doc.limit(&pointers, lo, hi);
+    }
+}
+
+/// Holds the numbers of a Monster Hunter Rise hunter to what the game keeps: money and points up
+/// to 99,999,999, ranks, 9,999 of an item and 99 of a decoration.
+fn limit_mhrise(doc: &mut TreeDoc) {
+    let mut held: Vec<(Vec<String>, i64, i64)> = vec![];
+    for (key, v) in doc.view.as_object().into_iter().flatten() {
+        let at = format!("/{}", esc(key));
+        let counts = |list: &str, num: &str| -> Vec<String> {
+            let n = v.pointer(list).and_then(Value::as_array).map_or(0, Vec::len);
+            (0..n).map(|i| format!("{at}{list}/{i}{num}")).collect()
+        };
+        if v.pointer("/_Data1/_HandMoney/_Value").is_some() && v.pointer("/_Data1/_ItemBox/_InventoryList").is_some() {
+            held.push((vec![format!("{at}/_Data1/_HandMoney/_Value"), format!("{at}/_Data1/_VillagePointData/_Point")], 0, 99_999_999));
+            held.push((counts("/_Data1/_ItemBox/_InventoryList", "/_ItemCount/_Num"), 1, 9999));
+            held.push((counts("/_Data1/_PlDecoBoxInventoryDataList", "/_Num"), 1, 99));
+        } else if v.get("_HunterRank").is_some() && v.get("_HunterRankPoint").is_some() {
+            held.push((vec![format!("{at}/_HunterRank")], 1, 999));
+            held.push((vec![format!("{at}/_MasterRank")], 0, 999));
+            held.push((vec![format!("{at}/_MysteryResearchLevel")], 0, 300));
+        }
+    }
+    for (pointers, lo, hi) in held {
+        doc.limit(&pointers, lo, hi);
+    }
 }
 
 #[cfg(test)]
