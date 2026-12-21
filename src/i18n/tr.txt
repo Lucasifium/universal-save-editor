@@ -747,148 +747,6 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
-# src/fmt/bethesda.rs, src/game_ui/dashboards.rs
-
-Gold, skills and the number of each carried item can be changed.
-= Altın, beceriler ve taşınan her eşyanın sayısı değiştirilebilir.
-
-Skills can be changed. Items and gold can't be read in this save.
-= Beceriler değiştirilebilir. Bu kayıtta eşyalar ve altın okunamıyor.
-
-Gold and the number of each carried item can be changed. Skills can't be changed here.
-= Altın ve taşınan her eşyanın adedi değiştirilebilir. Beceriler burada değiştirilemez.
-
-A perk can be raised to its top rank. This uses no perk points, and ranks can't be taken away. Skill and perk requirements aren't checked. Vampire Lord and werewolf perks aren't listed.
-= Bir avantaj en yüksek derecesine kadar yükseltilebilir. Bu, avantaj puanı harcamaz ve dereceler geri alınamaz. Beceri ve avantaj koşulları denetlenmez. Vampir Lordu ve kurt adam avantajları listelenmez.
-Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
-= Para, sosyal nitelikler, sırdaş rütbeleri, eşyalar, Joker'in Persona'ları ve rehber ile her Phantom Thief'in seviyesi, istatistikleri ve yetenekleri.
-
-Compendium
-= Rehber
-
-Compendium ({0} of {1})
-= Rehber ({0}/{1})
-
-e.g. Jack Frost
-= örn. Jack Frost
-
-Register every Persona
-= Tüm Persona'ları kaydet
-
-Every Persona is already registered.
-= Tüm Persona'lar zaten kayıtlı.
-
-Fills the compendium. Personas you already have there keep their level and skills.
-= Rehberi doldurur. Zaten kayıtlı olan Persona'lar seviyelerini ve yeteneklerini korur.
-
-Click a Persona to register it as it starts out, ready to summon from the compendium. The ones already registered stay as they are.
-= Bir Persona'yı başlangıç hâliyle kaydetmek ve rehberden çağırabilmek için tıklayın. Zaten kayıtlı olanlar olduğu gibi kalır.
-
-Pick a Persona for one of Joker's slots, empty ones included, and it arrives as it starts out: level, stats, trait and skills. For the others only the name changes.
-= Joker'in boş olanlar dahil bir yuvasına Persona seçin; seviyesi, istatistikleri, özelliği ve yetenekleriyle başlangıç hâlinde gelir. Diğerlerinde yalnızca isim değişir.
-
-Setting a level also sets the experience it starts at. Stats stay as they are.
-= Seviyeyi değiştirmek, deneyimi de o seviyenin başlangıç değerine getirir. İstatistikler aynı kalır.
-
-Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium
-= Oyun ekranı: para, sosyal nitelikler, sırdaş rütbeleri ve adıyla her eşyanın sayısı ile Joker'in ve her ekip üyesinin Persona'larının HP, SP, seviye, deneyim, istatistik, özellik ve yetenekleri. Joker'in boş yuvalarına Persona ekleyin ve dilediğinizi rehbere kaydedin
-
-Game screen: yen, difficulty, every item by name, the Personas you carry and the compendium, each party member's level, stats and skills, the three social stats and every Social Link rank. Also opens Episode Aigis saves
-= Oyun ekranı: yen, zorluk, adıyla her eşya, taşıdığınız Persona'lar ve rehber, her ekip üyesinin seviyesi, istatistikleri ve yetenekleri, üç sosyal istatistik ve her sosyal bağın derecesi. Episode Aigis kayıtlarını da açar
-
-Yen, difficulty, items, Personas and the compendium, party levels, stats and skills, social stats and Social Link ranks.
-= Yen, zorluk, eşyalar, Persona'lar ve rehber, ekibin seviyeleri, istatistikleri ve yetenekleri, sosyal istatistikler ve sosyal bağ dereceleri.
-
-Level and stats
-= Seviye ve istatistikler
-
-Personas and skills
-= Persona'lar ve yetenekler
-
-Social Links and stats
-= Sosyal bağlar ve istatistikler
-
-Event items
-= Olay eşyaları
-
-Merciless
-= Acımasız
-
-Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills. DLC Personas are listed once the save has them.
-= Boş olanlar dahil herhangi bir yuvaya Persona seçin; kendi seviyesi, istatistikleri ve yetenekleriyle başlangıç hâlinde gelir. DLC Persona'ları, kayıtta varsa listelenir.
-
-Points in each stat. The top rank needs 230 in Academics, 100 in Charm and 80 in Courage.
-= Her istatistiğin puanı. En yüksek derece için Akademik bilgi 230, Çekicilik 100 ve Yiğitlik 80 gerekir.
-
-Only the links you have started are listed. Raising a rank skips its scenes.
-= Yalnızca başlattığınız bağlar listelenir. Dereceyi yükseltmek sahnelerini atlar.
-
-How many of each item you carry, up to 99. Costumes are 0 or 1. Event items are shown, not changed.
-= Her eşyadan kaç tane taşıdığınız, en fazla 99. Kostümler 0 veya 1'dir. Olay eşyaları yalnızca gösterilir.
-
-Yen, level, social stats, Social Link ranks, items, Personas and the compendium, and the party's levels, stats and skills. Keep the .binslot file beside it, as saving updates both.
-= Yen, seviye, sosyal istatistikler, sosyal bağ dereceleri, eşyalar, Persona'lar ve rehber ile ekibin seviyeleri, istatistikleri ve yetenekleri. .binslot dosyasını yanında tutun; kaydederken ikisi de güncellenir.
-
-Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills.
-= Boş olanlar dahil herhangi bir yuvaya Persona seçin; kendi seviyesi, istatistikleri ve yetenekleriyle başlangıç hâlinde gelir.
-
-Friends who haven't joined yet are listed too. The game may set them again when they join.
-= Henüz katılmamış arkadaşlar da listelenir. Oyun, katıldıklarında değerlerini yeniden belirleyebilir.
-
-Only the links you have started are listed. The ranks the story raises are shown, not changed. Raising a rank skips its scenes.
-= Yalnızca başlattığınız bağlar listelenir. Hikâyenin yükselttiği dereceler gösterilir, değiştirilmez. Dereceyi yükseltmek sahnelerini atlar.
-
-Game screen: yen, social stats, Social Link ranks, every item by name, the Personas you carry and the compendium, and each party member's level, stats and skills
-= Oyun ekranı: yen, sosyal istatistikler, sosyal bağ dereceleri, adıyla her eşya, taşıdığınız Persona'lar ve rehber ile her ekip üyesinin seviyesi, istatistikleri ve yetenekleri
-
-Ailment remedies
-= Durum tedavileri
-
-Cooking ingredients
-= Yemek malzemeleri
-
-Game screen: money, Persona points and BOND points, every item by name, the party's levels and skills, and the Personas you carry with the compendium, for each save slot
-= Oyun ekranı: her kayıt slotu için para, Persona puanları ve BOND puanları, adlarıyla tüm eşyalar, grubun seviyeleri ve yetenekleri, taşıdığın Persona'lar ve rehber
-
-How many of each item you carry, up to 99. Equipped gear isn't counted.
-= Her eşyadan kaç tane taşıdığın, en fazla 99. Kuşanılan ekipman sayılmaz.
-
-Level and skills
-= Seviye ve yetenekler
-
-Money, items, the party's levels and skills, and the Personas you carry, for each save slot.
-= Her kayıt slotu için para, eşyalar, grubun seviyeleri ve yetenekleri ve taşıdığın Persona'lar.
-
-Persona 5 Strikers
-= Persona 5 Strikers
-
-Persona 5 Strikers save
-= Persona 5 Strikers kaydı
-
-Persona points
-= Persona puanları
-
-Personas you carry
-= Taşıdığın Persona'lar
-
-Save slot {0}
-= Kayıt slotu {0}
-
-Setting a level also sets the experience it starts at. Futaba always has the protagonist's level.
-= Seviyeyi değiştirmek, o seviyenin başladığı deneyimi de ayarlar. Futaba'nın seviyesi her zaman başkarakterle aynıdır.
-
-Setting a level also sets the experience it starts at. Skills fill up from the first slot, and only the last one can be removed.
-= Seviyeyi değiştirmek, o seviyenin başladığı deneyimi de ayarlar. Yetenekler ilk yerden başlayarak dolar ve yalnızca sonuncusu kaldırılabilir.
-
-Unspent BOND points
-= Harcanmamış BOND puanları
-
-Pick a Persona in the empty place to add it, or None to let the last one go. The one in use has to stay.
-= Eklemek için boş yerde bir Persona seç, sonuncuyu bırakmak için Yok'u seç. Kullanılan Persona kalmak zorunda.
-
-Nothing was saved: an unticked change can't be put back while another one stays. Untick both, or use Undo.
-= Hiçbir şey kaydedilmedi: işareti kaldırılan bir değişiklik, başka biri kaldıkça geri alınamaz. İkisinin de işaretini kaldır ya da Geri Al'ı kullan.
-
 # data/games, indies
 
 %USERPROFILE%\\AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and the Impossible Lair
@@ -1044,10 +902,10 @@ Eruption frequency
 Expert storage
 = Uzman deposu
 
-FSWUserProfile.sav from AppData\\Local\\FishingGame\\Saved\\SaveGames. Points to spend, level and experience, and every species you caught with your best weight. Tackle stays in the Tree. Close the game first.
+FSWUserProfile.sav from AppData\\Local\\FishingGame\\Saved\\SaveGames. Points to spend, level and experience, and the fish you caught at each lake with your best weight. Tackle stays in the Tree. Close the game first.
 = AppData\Local\FishingGame\Saved\SaveGames içindeki FSWUserProfile.sav. Puanlar, seviye, deneyim ve yakaladığın balıklar. Balıkçılık takımı Ağaç sekmesinde kalır. Önce oyunu kapat.
 
-Fab chips
+FAB chips
 = FAB çipleri
 
 Faz Tokens
@@ -1308,7 +1166,7 @@ Phantom Marionette
 Play Coins found
 = Bulunan Play Coins
 
-PlayerProfile.JSON from the game's install folder, TOI_Data\\Resources\\SaveFiles. Health, ammunition, difficulty and the weapon types you can use. Close the game first.
+PlayerProfile.JSON from the game's install folder, TOI_Data\\Resources\\SaveFiles. Health, ammunition and the weapon types you can use. Close the game first.
 = <oyun klasörü>\TOI_Data\Resources\SaveFiles içindeki PlayerProfile.JSON. Can, cephane ve açılmış silah türleri. Önce oyunu kapat.
 
 Plushtrap
@@ -1541,6 +1399,148 @@ slot0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee. Unspent Pa
 
 slot1.sav (one file per slot) from AppData\\Local\\MomodoraRUtM. Munny, health and maximum health. Items are kept as numbers and stay in the Tree. Close the game first.
 = AppData\Local\MomodoraRUtM içindeki slot1.sav (slot başına bir dosya). Munny, can ve azami can. Eşyalar numara olarak saklanır ve Ağaç sekmesinde kalır. Önce oyunu kapat.
+
+# src/fmt/bethesda.rs, src/game_ui/dashboards.rs
+
+Gold, skills and the number of each carried item can be changed.
+= Altın, beceriler ve taşınan her eşyanın sayısı değiştirilebilir.
+
+Skills can be changed. Items and gold can't be read in this save.
+= Beceriler değiştirilebilir. Bu kayıtta eşyalar ve altın okunamıyor.
+
+Gold and the number of each carried item can be changed. Skills can't be changed here.
+= Altın ve taşınan her eşyanın adedi değiştirilebilir. Beceriler burada değiştirilemez.
+
+A perk can be raised to its top rank. This uses no perk points, and ranks can't be taken away. Skill and perk requirements aren't checked. Vampire Lord and werewolf perks aren't listed.
+= Bir avantaj en yüksek derecesine kadar yükseltilebilir. Bu, avantaj puanı harcamaz ve dereceler geri alınamaz. Beceri ve avantaj koşulları denetlenmez. Vampir Lordu ve kurt adam avantajları listelenmez.
+Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
+= Para, sosyal nitelikler, sırdaş rütbeleri, eşyalar, Joker'in Persona'ları ve rehber ile her Phantom Thief'in seviyesi, istatistikleri ve yetenekleri.
+
+Compendium
+= Rehber
+
+Compendium ({0} of {1})
+= Rehber ({0}/{1})
+
+e.g. Jack Frost
+= örn. Jack Frost
+
+Register every Persona
+= Tüm Persona'ları kaydet
+
+Every Persona is already registered.
+= Tüm Persona'lar zaten kayıtlı.
+
+Fills the compendium. Personas you already have there keep their level and skills.
+= Rehberi doldurur. Zaten kayıtlı olan Persona'lar seviyelerini ve yeteneklerini korur.
+
+Click a Persona to register it as it starts out, ready to summon from the compendium. The ones already registered stay as they are.
+= Bir Persona'yı başlangıç hâliyle kaydetmek ve rehberden çağırabilmek için tıklayın. Zaten kayıtlı olanlar olduğu gibi kalır.
+
+Pick a Persona for one of Joker's slots, empty ones included, and it arrives as it starts out: level, stats, trait and skills. For the others only the name changes.
+= Joker'in boş olanlar dahil bir yuvasına Persona seçin; seviyesi, istatistikleri, özelliği ve yetenekleriyle başlangıç hâlinde gelir. Diğerlerinde yalnızca isim değişir.
+
+Setting a level also sets the experience it starts at. Stats stay as they are.
+= Seviyeyi değiştirmek, deneyimi de o seviyenin başlangıç değerine getirir. İstatistikler aynı kalır.
+
+Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium
+= Oyun ekranı: para, sosyal nitelikler, sırdaş rütbeleri ve adıyla her eşyanın sayısı ile Joker'in ve her ekip üyesinin Persona'larının HP, SP, seviye, deneyim, istatistik, özellik ve yetenekleri. Joker'in boş yuvalarına Persona ekleyin ve dilediğinizi rehbere kaydedin
+
+Game screen: yen, difficulty, every item by name, the Personas you carry and the compendium, each party member's level, stats and skills, the three social stats and every Social Link rank. Also opens Episode Aigis saves
+= Oyun ekranı: yen, zorluk, adıyla her eşya, taşıdığınız Persona'lar ve rehber, her ekip üyesinin seviyesi, istatistikleri ve yetenekleri, üç sosyal istatistik ve her sosyal bağın derecesi. Episode Aigis kayıtlarını da açar
+
+Yen, difficulty, items, Personas and the compendium, party levels, stats and skills, social stats and Social Link ranks.
+= Yen, zorluk, eşyalar, Persona'lar ve rehber, ekibin seviyeleri, istatistikleri ve yetenekleri, sosyal istatistikler ve sosyal bağ dereceleri.
+
+Level and stats
+= Seviye ve istatistikler
+
+Personas and skills
+= Persona'lar ve yetenekler
+
+Social Links and stats
+= Sosyal bağlar ve istatistikler
+
+Event items
+= Olay eşyaları
+
+Merciless
+= Acımasız
+
+Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills. DLC Personas are listed once the save has them.
+= Boş olanlar dahil herhangi bir yuvaya Persona seçin; kendi seviyesi, istatistikleri ve yetenekleriyle başlangıç hâlinde gelir. DLC Persona'ları, kayıtta varsa listelenir.
+
+Points in each stat. The top rank needs 230 in Academics, 100 in Charm and 80 in Courage.
+= Her istatistiğin puanı. En yüksek derece için Akademik bilgi 230, Çekicilik 100 ve Yiğitlik 80 gerekir.
+
+Only the links you have started are listed. Raising a rank skips its scenes.
+= Yalnızca başlattığınız bağlar listelenir. Dereceyi yükseltmek sahnelerini atlar.
+
+How many of each item you carry, up to 99. Costumes are 0 or 1. Event items are shown, not changed.
+= Her eşyadan kaç tane taşıdığınız, en fazla 99. Kostümler 0 veya 1'dir. Olay eşyaları yalnızca gösterilir.
+
+Yen, level, social stats, Social Link ranks, items, Personas and the compendium, and the party's levels, stats and skills. Keep the .binslot file beside it, as saving updates both.
+= Yen, seviye, sosyal istatistikler, sosyal bağ dereceleri, eşyalar, Persona'lar ve rehber ile ekibin seviyeleri, istatistikleri ve yetenekleri. .binslot dosyasını yanında tutun; kaydederken ikisi de güncellenir.
+
+Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills.
+= Boş olanlar dahil herhangi bir yuvaya Persona seçin; kendi seviyesi, istatistikleri ve yetenekleriyle başlangıç hâlinde gelir.
+
+Friends who haven't joined yet are listed too. The game may set them again when they join.
+= Henüz katılmamış arkadaşlar da listelenir. Oyun, katıldıklarında değerlerini yeniden belirleyebilir.
+
+Only the links you have started are listed. The ranks the story raises are shown, not changed. Raising a rank skips its scenes.
+= Yalnızca başlattığınız bağlar listelenir. Hikâyenin yükselttiği dereceler gösterilir, değiştirilmez. Dereceyi yükseltmek sahnelerini atlar.
+
+Game screen: yen, social stats, Social Link ranks, every item by name, the Personas you carry and the compendium, and each party member's level, stats and skills
+= Oyun ekranı: yen, sosyal istatistikler, sosyal bağ dereceleri, adıyla her eşya, taşıdığınız Persona'lar ve rehber ile her ekip üyesinin seviyesi, istatistikleri ve yetenekleri
+
+Ailment remedies
+= Durum tedavileri
+
+Cooking ingredients
+= Yemek malzemeleri
+
+Game screen: money, Persona points and BOND points, every item by name, the party's levels and skills, and the Personas you carry with the compendium, for each save slot
+= Oyun ekranı: her kayıt slotu için para, Persona puanları ve BOND puanları, adlarıyla tüm eşyalar, grubun seviyeleri ve yetenekleri, taşıdığın Persona'lar ve rehber
+
+How many of each item you carry, up to 99. Equipped gear isn't counted.
+= Her eşyadan kaç tane taşıdığın, en fazla 99. Kuşanılan ekipman sayılmaz.
+
+Level and skills
+= Seviye ve yetenekler
+
+Money, items, the party's levels and skills, and the Personas you carry, for each save slot.
+= Her kayıt slotu için para, eşyalar, grubun seviyeleri ve yetenekleri ve taşıdığın Persona'lar.
+
+Persona 5 Strikers
+= Persona 5 Strikers
+
+Persona 5 Strikers save
+= Persona 5 Strikers kaydı
+
+Persona points
+= Persona puanları
+
+Personas you carry
+= Taşıdığın Persona'lar
+
+Save slot {0}
+= Kayıt slotu {0}
+
+Setting a level also sets the experience it starts at. Futaba always has the protagonist's level.
+= Seviyeyi değiştirmek, o seviyenin başladığı deneyimi de ayarlar. Futaba'nın seviyesi her zaman başkarakterle aynıdır.
+
+Setting a level also sets the experience it starts at. Skills fill up from the first slot, and only the last one can be removed.
+= Seviyeyi değiştirmek, o seviyenin başladığı deneyimi de ayarlar. Yetenekler ilk yerden başlayarak dolar ve yalnızca sonuncusu kaldırılabilir.
+
+Unspent BOND points
+= Harcanmamış BOND puanları
+
+Pick a Persona in the empty place to add it, or None to let the last one go. The one in use has to stay.
+= Eklemek için boş yerde bir Persona seç, sonuncuyu bırakmak için Yok'u seç. Kullanılan Persona kalmak zorunda.
+
+Nothing was saved: an unticked change can't be put back while another one stays. Untick both, or use Undo.
+= Hiçbir şey kaydedilmedi: işareti kaldırılan bir değişiklik, başka biri kaldıkça geri alınamaz. İkisinin de işaretini kaldır ya da Geri Al'ı kullan.
 
 # src/game_ui/ffpr.rs, src/formats.rs
 

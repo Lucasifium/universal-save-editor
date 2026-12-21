@@ -747,148 +747,6 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
-# src/fmt/bethesda.rs, src/game_ui/dashboards.rs
-
-Gold, skills and the number of each carried item can be changed.
-= ゴールド、スキル、所持している各アイテムの数を変更できます。
-
-Skills can be changed. Items and gold can't be read in this save.
-= スキルを変更できます。このセーブではアイテムとゴールドを読み取れません。
-
-Gold and the number of each carried item can be changed. Skills can't be changed here.
-= ゴールドと、所持している各アイテムの個数を変更できます。スキルはここでは変更できません。
-
-A perk can be raised to its top rank. This uses no perk points, and ranks can't be taken away. Skill and perk requirements aren't checked. Vampire Lord and werewolf perks aren't listed.
-= パークは最大ランクまで上げられます。パークポイントは消費せず、ランクを下げることはできません。スキルや前提パークの条件は確認しません。吸血鬼の王とウェアウルフのパークは表示されません。
-Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
-= 所持金、パラメータ、コープのランク、アイテム、ジョーカーのペルソナとペルソナ全書、そして怪盗団それぞれのレベル・能力値・スキル。
-
-Compendium
-= ペルソナ全書
-
-Compendium ({0} of {1})
-= ペルソナ全書（{0}/{1}）
-
-e.g. Jack Frost
-= 例: Jack Frost
-
-Register every Persona
-= すべてのペルソナを登録
-
-Every Persona is already registered.
-= すべてのペルソナが登録済みです。
-
-Fills the compendium. Personas you already have there keep their level and skills.
-= ペルソナ全書を埋めます。登録済みのペルソナはレベルもスキルもそのままです。
-
-Click a Persona to register it as it starts out, ready to summon from the compendium. The ones already registered stay as they are.
-= ペルソナをクリックすると初期状態で登録され、全書から呼び出せるようになります。登録済みのものは変わりません。
-
-Pick a Persona for one of Joker's slots, empty ones included, and it arrives as it starts out: level, stats, trait and skills. For the others only the name changes.
-= ジョーカーの枠（空きも可）でペルソナを選ぶと、レベル・能力値・特性・スキルが初期状態で入ります。ほかの仲間は名前だけが変わります。
-
-Setting a level also sets the experience it starts at. Stats stay as they are.
-= レベルを変えると、経験値もそのレベルの開始値になります。能力値はそのままです。
-
-Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium
-= ゲーム画面：所持金、パラメータ、コープのランク、すべてのアイテムの所持数、そしてジョーカーと仲間のペルソナの HP・SP・レベル・経験値・能力値・特性・スキル。ジョーカーの空き枠にペルソナを追加したり、好きなペルソナを全書に登録したりできます
-
-Game screen: yen, difficulty, every item by name, the Personas you carry and the compendium, each party member's level, stats and skills, the three social stats and every Social Link rank. Also opens Episode Aigis saves
-= ゲーム画面: 円、難易度、すべてのアイテム、所持ペルソナとペルソナ全書、パーティメンバーそれぞれのレベル・能力値・スキル、3 つの人間パラメータ、すべてのコミュのランク。Episode Aigis のセーブも開けます
-
-Yen, difficulty, items, Personas and the compendium, party levels, stats and skills, social stats and Social Link ranks.
-= 円、難易度、アイテム、ペルソナとペルソナ全書、仲間のレベル・能力値・スキル、人間パラメータ、コミュのランク。
-
-Level and stats
-= レベルと能力値
-
-Personas and skills
-= ペルソナとスキル
-
-Social Links and stats
-= コミュと人間パラメータ
-
-Event items
-= イベントアイテム
-
-Merciless
-= MANIAC
-
-Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills. DLC Personas are listed once the save has them.
-= どの枠（空きも可）でもペルソナを選ぶと、そのペルソナ本来のレベル・能力値・スキルで入ります。DLC のペルソナは、セーブが持っている場合だけ一覧に出ます。
-
-Points in each stat. The top rank needs 230 in Academics, 100 in Charm and 80 in Courage.
-= 各パラメータのポイント。最高ランクには学識 230、魅力 100、勇気 80 が必要です。
-
-Only the links you have started are listed. Raising a rank skips its scenes.
-= 始まっているコミュだけが表示されます。ランクを上げると、そのイベントは見られません。
-
-How many of each item you carry, up to 99. Costumes are 0 or 1. Event items are shown, not changed.
-= 各アイテムの所持数（最大 99）。コスチュームは 0 か 1 です。イベントアイテムは表示のみです。
-
-Yen, level, social stats, Social Link ranks, items, Personas and the compendium, and the party's levels, stats and skills. Keep the .binslot file beside it, as saving updates both.
-= 円、レベル、人間パラメータ、コミュのランク、アイテム、ペルソナとペルソナ全書、仲間のレベル・能力値・スキル。.binslot ファイルは同じ場所に置いてください。保存時に両方が更新されます。
-
-Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills.
-= どの枠（空きも可）でもペルソナを選ぶと、そのペルソナ本来のレベル・能力値・スキルで入ります。
-
-Friends who haven't joined yet are listed too. The game may set them again when they join.
-= まだ加入していない仲間も表示されます。加入時にゲームが値を設定し直すことがあります。
-
-Only the links you have started are listed. The ranks the story raises are shown, not changed. Raising a rank skips its scenes.
-= 始まっているコミュだけが表示されます。物語で上がるランクは表示のみです。ランクを上げると、そのイベントは見られません。
-
-Game screen: yen, social stats, Social Link ranks, every item by name, the Personas you carry and the compendium, and each party member's level, stats and skills
-= ゲーム画面: 円、人間パラメータ、コミュのランク、名前つきの全アイテム、所持ペルソナとペルソナ全書、仲間それぞれのレベル・能力値・スキル
-
-Ailment remedies
-= 状態異常の回復薬
-
-Cooking ingredients
-= 料理の材料
-
-Game screen: money, Persona points and BOND points, every item by name, the party's levels and skills, and the Personas you carry with the compendium, for each save slot
-= ゲーム画面：セーブスロットごとに、所持金、ペルソナポイント、BONDポイント、名前つきの全アイテム、仲間のレベルとスキル、所持ペルソナとペルソナ全書
-
-How many of each item you carry, up to 99. Equipped gear isn't counted.
-= 各アイテムの所持数です（最大99）。装備中のものは数に入りません。
-
-Level and skills
-= レベルとスキル
-
-Money, items, the party's levels and skills, and the Personas you carry, for each save slot.
-= セーブスロットごとの所持金、アイテム、仲間のレベルとスキル、所持ペルソナ。
-
-Persona 5 Strikers
-= ペルソナ5 スクランブル
-
-Persona 5 Strikers save
-= Persona 5 Strikers のセーブ
-
-Persona points
-= ペルソナポイント
-
-Personas you carry
-= 所持ペルソナ
-
-Save slot {0}
-= セーブスロット{0}
-
-Setting a level also sets the experience it starts at. Futaba always has the protagonist's level.
-= レベルを変えると、経験値もそのレベルの開始値になります。双葉のレベルは常に主人公と同じです。
-
-Setting a level also sets the experience it starts at. Skills fill up from the first slot, and only the last one can be removed.
-= レベルを変えると、経験値もそのレベルの開始値になります。スキルは最初の枠から順に埋まり、外せるのは最後のものだけです。
-
-Unspent BOND points
-= 未使用のBONDポイント
-
-Pick a Persona in the empty place to add it, or None to let the last one go. The one in use has to stay.
-= 空きの枠でペルソナを選ぶと追加され、最後の枠で「なし」を選ぶと手放します。使用中のペルソナは外せません。
-
-Nothing was saved: an unticked change can't be put back while another one stays. Untick both, or use Undo.
-= 保存していません：チェックを外した変更は、ほかの変更が残っていると元に戻せません。両方のチェックを外すか、「元に戻す」を使ってください。
-
 # data/games, indies
 
 %USERPROFILE%\\AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and the Impossible Lair
@@ -1044,10 +902,10 @@ Eruption frequency
 Expert storage
 = 上級の保管庫
 
-FSWUserProfile.sav from AppData\\Local\\FishingGame\\Saved\\SaveGames. Points to spend, level and experience, and every species you caught with your best weight. Tackle stays in the Tree. Close the game first.
+FSWUserProfile.sav from AppData\\Local\\FishingGame\\Saved\\SaveGames. Points to spend, level and experience, and the fish you caught at each lake with your best weight. Tackle stays in the Tree. Close the game first.
 = AppData\Local\FishingGame\Saved\SaveGames の FSWUserProfile.sav。ポイント、レベル、経験値、釣った魚。釣り具は「ツリー」に残ります。先にゲームを終了してください。
 
-Fab chips
+FAB chips
 = FABチップ
 
 Faz Tokens
@@ -1308,7 +1166,7 @@ Phantom Marionette
 Play Coins found
 = 見つけた Play Coin
 
-PlayerProfile.JSON from the game's install folder, TOI_Data\\Resources\\SaveFiles. Health, ammunition, difficulty and the weapon types you can use. Close the game first.
+PlayerProfile.JSON from the game's install folder, TOI_Data\\Resources\\SaveFiles. Health, ammunition and the weapon types you can use. Close the game first.
 = <ゲームのインストールフォルダー>\TOI_Data\Resources\SaveFiles の PlayerProfile.JSON。体力、弾薬、解放済みの武器種。先にゲームを終了してください。
 
 Plushtrap
@@ -1541,6 +1399,148 @@ slot0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee. Unspent Pa
 
 slot1.sav (one file per slot) from AppData\\Local\\MomodoraRUtM. Munny, health and maximum health. Items are kept as numbers and stay in the Tree. Close the game first.
 = AppData\Local\MomodoraRUtM の slot1.sav（スロットごとに1ファイル）。マニー、体力、最大体力。アイテムは番号で保存されているため、「ツリー」に残ります。先にゲームを終了してください。
+
+# src/fmt/bethesda.rs, src/game_ui/dashboards.rs
+
+Gold, skills and the number of each carried item can be changed.
+= ゴールド、スキル、所持している各アイテムの数を変更できます。
+
+Skills can be changed. Items and gold can't be read in this save.
+= スキルを変更できます。このセーブではアイテムとゴールドを読み取れません。
+
+Gold and the number of each carried item can be changed. Skills can't be changed here.
+= ゴールドと、所持している各アイテムの個数を変更できます。スキルはここでは変更できません。
+
+A perk can be raised to its top rank. This uses no perk points, and ranks can't be taken away. Skill and perk requirements aren't checked. Vampire Lord and werewolf perks aren't listed.
+= パークは最大ランクまで上げられます。パークポイントは消費せず、ランクを下げることはできません。スキルや前提パークの条件は確認しません。吸血鬼の王とウェアウルフのパークは表示されません。
+Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
+= 所持金、パラメータ、コープのランク、アイテム、ジョーカーのペルソナとペルソナ全書、そして怪盗団それぞれのレベル・能力値・スキル。
+
+Compendium
+= ペルソナ全書
+
+Compendium ({0} of {1})
+= ペルソナ全書（{0}/{1}）
+
+e.g. Jack Frost
+= 例: Jack Frost
+
+Register every Persona
+= すべてのペルソナを登録
+
+Every Persona is already registered.
+= すべてのペルソナが登録済みです。
+
+Fills the compendium. Personas you already have there keep their level and skills.
+= ペルソナ全書を埋めます。登録済みのペルソナはレベルもスキルもそのままです。
+
+Click a Persona to register it as it starts out, ready to summon from the compendium. The ones already registered stay as they are.
+= ペルソナをクリックすると初期状態で登録され、全書から呼び出せるようになります。登録済みのものは変わりません。
+
+Pick a Persona for one of Joker's slots, empty ones included, and it arrives as it starts out: level, stats, trait and skills. For the others only the name changes.
+= ジョーカーの枠（空きも可）でペルソナを選ぶと、レベル・能力値・特性・スキルが初期状態で入ります。ほかの仲間は名前だけが変わります。
+
+Setting a level also sets the experience it starts at. Stats stay as they are.
+= レベルを変えると、経験値もそのレベルの開始値になります。能力値はそのままです。
+
+Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium
+= ゲーム画面：所持金、パラメータ、コープのランク、すべてのアイテムの所持数、そしてジョーカーと仲間のペルソナの HP・SP・レベル・経験値・能力値・特性・スキル。ジョーカーの空き枠にペルソナを追加したり、好きなペルソナを全書に登録したりできます
+
+Game screen: yen, difficulty, every item by name, the Personas you carry and the compendium, each party member's level, stats and skills, the three social stats and every Social Link rank. Also opens Episode Aigis saves
+= ゲーム画面: 円、難易度、すべてのアイテム、所持ペルソナとペルソナ全書、パーティメンバーそれぞれのレベル・能力値・スキル、3 つの人間パラメータ、すべてのコミュのランク。Episode Aigis のセーブも開けます
+
+Yen, difficulty, items, Personas and the compendium, party levels, stats and skills, social stats and Social Link ranks.
+= 円、難易度、アイテム、ペルソナとペルソナ全書、仲間のレベル・能力値・スキル、人間パラメータ、コミュのランク。
+
+Level and stats
+= レベルと能力値
+
+Personas and skills
+= ペルソナとスキル
+
+Social Links and stats
+= コミュと人間パラメータ
+
+Event items
+= イベントアイテム
+
+Merciless
+= MANIAC
+
+Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills. DLC Personas are listed once the save has them.
+= どの枠（空きも可）でもペルソナを選ぶと、そのペルソナ本来のレベル・能力値・スキルで入ります。DLC のペルソナは、セーブが持っている場合だけ一覧に出ます。
+
+Points in each stat. The top rank needs 230 in Academics, 100 in Charm and 80 in Courage.
+= 各パラメータのポイント。最高ランクには学識 230、魅力 100、勇気 80 が必要です。
+
+Only the links you have started are listed. Raising a rank skips its scenes.
+= 始まっているコミュだけが表示されます。ランクを上げると、そのイベントは見られません。
+
+How many of each item you carry, up to 99. Costumes are 0 or 1. Event items are shown, not changed.
+= 各アイテムの所持数（最大 99）。コスチュームは 0 か 1 です。イベントアイテムは表示のみです。
+
+Yen, level, social stats, Social Link ranks, items, Personas and the compendium, and the party's levels, stats and skills. Keep the .binslot file beside it, as saving updates both.
+= 円、レベル、人間パラメータ、コミュのランク、アイテム、ペルソナとペルソナ全書、仲間のレベル・能力値・スキル。.binslot ファイルは同じ場所に置いてください。保存時に両方が更新されます。
+
+Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills.
+= どの枠（空きも可）でもペルソナを選ぶと、そのペルソナ本来のレベル・能力値・スキルで入ります。
+
+Friends who haven't joined yet are listed too. The game may set them again when they join.
+= まだ加入していない仲間も表示されます。加入時にゲームが値を設定し直すことがあります。
+
+Only the links you have started are listed. The ranks the story raises are shown, not changed. Raising a rank skips its scenes.
+= 始まっているコミュだけが表示されます。物語で上がるランクは表示のみです。ランクを上げると、そのイベントは見られません。
+
+Game screen: yen, social stats, Social Link ranks, every item by name, the Personas you carry and the compendium, and each party member's level, stats and skills
+= ゲーム画面: 円、人間パラメータ、コミュのランク、名前つきの全アイテム、所持ペルソナとペルソナ全書、仲間それぞれのレベル・能力値・スキル
+
+Ailment remedies
+= 状態異常の回復薬
+
+Cooking ingredients
+= 料理の材料
+
+Game screen: money, Persona points and BOND points, every item by name, the party's levels and skills, and the Personas you carry with the compendium, for each save slot
+= ゲーム画面：セーブスロットごとに、所持金、ペルソナポイント、BONDポイント、名前つきの全アイテム、仲間のレベルとスキル、所持ペルソナとペルソナ全書
+
+How many of each item you carry, up to 99. Equipped gear isn't counted.
+= 各アイテムの所持数です（最大99）。装備中のものは数に入りません。
+
+Level and skills
+= レベルとスキル
+
+Money, items, the party's levels and skills, and the Personas you carry, for each save slot.
+= セーブスロットごとの所持金、アイテム、仲間のレベルとスキル、所持ペルソナ。
+
+Persona 5 Strikers
+= ペルソナ5 スクランブル
+
+Persona 5 Strikers save
+= Persona 5 Strikers のセーブ
+
+Persona points
+= ペルソナポイント
+
+Personas you carry
+= 所持ペルソナ
+
+Save slot {0}
+= セーブスロット{0}
+
+Setting a level also sets the experience it starts at. Futaba always has the protagonist's level.
+= レベルを変えると、経験値もそのレベルの開始値になります。双葉のレベルは常に主人公と同じです。
+
+Setting a level also sets the experience it starts at. Skills fill up from the first slot, and only the last one can be removed.
+= レベルを変えると、経験値もそのレベルの開始値になります。スキルは最初の枠から順に埋まり、外せるのは最後のものだけです。
+
+Unspent BOND points
+= 未使用のBONDポイント
+
+Pick a Persona in the empty place to add it, or None to let the last one go. The one in use has to stay.
+= 空きの枠でペルソナを選ぶと追加され、最後の枠で「なし」を選ぶと手放します。使用中のペルソナは外せません。
+
+Nothing was saved: an unticked change can't be put back while another one stays. Untick both, or use Undo.
+= 保存していません：チェックを外した変更は、ほかの変更が残っていると元に戻せません。両方のチェックを外すか、「元に戻す」を使ってください。
 
 # src/game_ui/ffpr.rs, src/formats.rs
 

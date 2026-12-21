@@ -8,7 +8,7 @@ subtitle = 'persistencesaveslot from Steam\userdata\<account>\1140100\remote. FA
 [[sections]]
 title = "Campaign"
 rows = [
-    ["Fab chips", "/CoreGameData/CoreStats/FabChips"],
+    ["FAB chips", "/CoreGameData/CoreStats/FabChips"],
     ["Stem cells", "/CoreGameData/CoreStats/StemCells"],
     ["Erebus tokens", "/CoreGameData/CoreStats/ErebusTokens"],
     ["Health level", "/CoreGameData/CoreStats/DNASequencerSettings/HealthLevel"],
@@ -21,7 +21,7 @@ rows = [
 [[sections]]
 title = "Survivalist"
 rows = [
-    ["Fab chips", "/CoreGameData_Survivalist/CoreStats/FabChips"],
+    ["FAB chips", "/CoreGameData_Survivalist/CoreStats/FabChips"],
     ["Stem cells", "/CoreGameData_Survivalist/CoreStats/StemCells"],
     ["Erebus tokens", "/CoreGameData_Survivalist/CoreStats/ErebusTokens"],
     ["Health level", "/CoreGameData_Survivalist/CoreStats/DNASequencerSettings/HealthLevel"],
@@ -34,7 +34,7 @@ rows = [
 [[sections]]
 title = "Campaign+"
 rows = [
-    ["Fab chips", "/CoreGameData_CampaignPlus/CoreStats/FabChips"],
+    ["FAB chips", "/CoreGameData_CampaignPlus/CoreStats/FabChips"],
     ["Stem cells", "/CoreGameData_CampaignPlus/CoreStats/StemCells"],
     ["Erebus tokens", "/CoreGameData_CampaignPlus/CoreStats/ErebusTokens"],
     ["Health level", "/CoreGameData_CampaignPlus/CoreStats/DNASequencerSettings/HealthLevel"],

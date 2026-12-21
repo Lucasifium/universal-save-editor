@@ -3,7 +3,7 @@ tab = "Angler"
 accent = [60, 140, 170]
 kind = "Unreal Engine save (UserProfile)"
 markers = ["/PlayerData/lp", "/PlayerData/LoadOuts", "/PlayerData/TournamentInfo"]
-subtitle = 'FSWUserProfile.sav from AppData\Local\FishingGame\Saved\SaveGames. Points to spend, level and experience, and every species you caught with your best weight. Tackle stays in the Tree. Close the game first.'
+subtitle = 'FSWUserProfile.sav from AppData\Local\FishingGame\Saved\SaveGames. Points to spend, level and experience, and the fish you caught at each lake with your best weight. Tackle stays in the Tree. Close the game first.'
 tiles = [
     ["Points", "/PlayerData/lp"],
     ["Level", "/PlayerData/Level"],
@@ -17,4 +17,26 @@ name = ["/Name"]
 cols = [
     ["Caught", "/Quantity"],
     ["Best weight", "/BestWeight"],
+]
+names = [
+    ["BlackCrappie", "Black crappie"],
+    ["BlackCrappie_Trophy", "Black crappie (trophy)"],
+    ["WhiteCrappie", "White crappie"],
+    ["WhiteCrappie_Trophy", "White crappie (trophy)"],
+    ["LargemouthBass", "Largemouth bass"],
+    ["LargemouthBass_Trophy", "Largemouth bass (trophy)"],
+    ["SmallmouthBass", "Smallmouth bass"],
+    ["SmallmouthBass_Trophy", "Smallmouth bass (trophy)"],
+    ["SpottedBass", "Spotted bass"],
+    ["SpottedBass_Trophy", "Spotted bass (trophy)"],
+    ["Bluegill", "Bluegill"],
+    ["Bluegill_Trophy", "Bluegill (trophy)"],
+    ["YellowPerch", "Yellow perch"],
+    ["YellowPerch_Trophy", "Yellow perch (trophy)"],
+    ["ChainPickerel", "Chain pickerel"],
+    ["ChainPickerel_Trophy", "Chain pickerel (trophy)"],
+    ["Walleye", "Walleye"],
+    ["Walleye_Trophy", "Walleye (trophy)"],
+    ["Pike", "Pike"],
+    ["Pike_Trophy", "Pike (trophy)"],
 ]

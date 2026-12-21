@@ -747,148 +747,6 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
-# src/fmt/bethesda.rs, src/game_ui/dashboards.rs
-
-Gold, skills and the number of each carried item can be changed.
-= Можно изменить золото, навыки и число каждого переносимого предмета.
-
-Skills can be changed. Items and gold can't be read in this save.
-= Можно изменить навыки. Предметы и золото в этом сохранении прочитать нельзя.
-
-Gold and the number of each carried item can be changed. Skills can't be changed here.
-= Можно изменить золото и количество каждого переносимого предмета. Навыки здесь изменить нельзя.
-
-A perk can be raised to its top rank. This uses no perk points, and ranks can't be taken away. Skill and perk requirements aren't checked. Vampire Lord and werewolf perks aren't listed.
-= Перк можно поднять до высшего ранга. Очки перков не тратятся, а ранги нельзя убрать. Требования к навыкам и другим перкам не проверяются. Перки вампира-лорда и оборотня не показаны.
-Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
-= Деньги, социальные качества, ранги конфидантов, предметы, Персоны Джокера и компендиум, а также уровень, характеристики и навыки каждого из Phantom Thieves.
-
-Compendium
-= Компендиум
-
-Compendium ({0} of {1})
-= Компендиум ({0} из {1})
-
-e.g. Jack Frost
-= напр. Jack Frost
-
-Register every Persona
-= Записать всех Персон
-
-Every Persona is already registered.
-= Все Персоны уже записаны.
-
-Fills the compendium. Personas you already have there keep their level and skills.
-= Заполняет компендиум. Уже записанные Персоны сохраняют уровень и навыки.
-
-Click a Persona to register it as it starts out, ready to summon from the compendium. The ones already registered stay as they are.
-= Нажмите на Персону, чтобы записать её в начальном виде и призывать из компендиума. Уже записанные не меняются.
-
-Pick a Persona for one of Joker's slots, empty ones included, and it arrives as it starts out: level, stats, trait and skills. For the others only the name changes.
-= Выберите Персону для любой ячейки Джокера, даже пустой, и она появится в начальном виде: уровень, характеристики, черта и навыки. У остальных меняется только имя.
-
-Setting a level also sets the experience it starts at. Stats stay as they are.
-= При смене уровня опыт становится начальным для этого уровня. Характеристики не меняются.
-
-Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium
-= Экран игры: деньги, социальные качества, ранги конфидантов и количество каждого предмета по названию, а также HP, SP, уровень, опыт, характеристики, черта и навыки Персон Джокера и каждого члена команды. Добавляйте Персон в пустые ячейки Джокера и записывайте любую в компендиум
-
-Game screen: yen, difficulty, every item by name, the Personas you carry and the compendium, each party member's level, stats and skills, the three social stats and every Social Link rank. Also opens Episode Aigis saves
-= Экран игры: иены, сложность, каждый предмет по названию, ваши Персоны и компендиум, уровень, характеристики и навыки каждого члена отряда, три социальных параметра и ранг каждой Social Link. Открывает и сохранения Episode Aigis
-
-Yen, difficulty, items, Personas and the compendium, party levels, stats and skills, social stats and Social Link ranks.
-= Иены, сложность, предметы, Персоны и компендиум, уровни, характеристики и навыки отряда, социальные параметры и ранги Social Link.
-
-Level and stats
-= Уровень и характеристики
-
-Personas and skills
-= Персоны и навыки
-
-Social Links and stats
-= Social Links и параметры
-
-Event items
-= Предметы событий
-
-Merciless
-= Беспощадно
-
-Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills. DLC Personas are listed once the save has them.
-= Выберите Персону для любой ячейки, даже пустой, и она появится в начальном виде со своим уровнем, характеристиками и навыками. Персоны из DLC есть в списке, если они уже есть в сохранении.
-
-Points in each stat. The top rank needs 230 in Academics, 100 in Charm and 80 in Courage.
-= Очки каждого параметра. Для высшего ранга нужно 230 учёбы, 100 обаяния и 80 смелости.
-
-Only the links you have started are listed. Raising a rank skips its scenes.
-= Показаны только начатые связи. При повышении ранга его сцены пропускаются.
-
-How many of each item you carry, up to 99. Costumes are 0 or 1. Event items are shown, not changed.
-= Сколько у вас каждого предмета, до 99. Костюмы — 0 или 1. Предметы событий только показаны.
-
-Yen, level, social stats, Social Link ranks, items, Personas and the compendium, and the party's levels, stats and skills. Keep the .binslot file beside it, as saving updates both.
-= Иены, уровень, социальные параметры, ранги Social Link, предметы, Персоны и компендиум, а также уровни, характеристики и навыки отряда. Держите файл .binslot рядом: при сохранении обновляются оба.
-
-Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills.
-= Выберите Персону для любой ячейки, даже пустой, и она появится в начальном виде со своим уровнем, характеристиками и навыками.
-
-Friends who haven't joined yet are listed too. The game may set them again when they join.
-= Друзья, которые ещё не присоединились, тоже показаны. Игра может задать их значения заново, когда они присоединятся.
-
-Only the links you have started are listed. The ranks the story raises are shown, not changed. Raising a rank skips its scenes.
-= Показаны только начатые связи. Ранги, которые повышает сюжет, показаны, но не меняются. При повышении ранга его сцены пропускаются.
-
-Game screen: yen, social stats, Social Link ranks, every item by name, the Personas you carry and the compendium, and each party member's level, stats and skills
-= Экран игры: иены, социальные параметры, ранги Social Link, все предметы по названиям, ваши Персоны и компендиум, а также уровень, характеристики и навыки каждого члена отряда
-
-Ailment remedies
-= Лекарства от недугов
-
-Cooking ingredients
-= Ингредиенты для готовки
-
-Game screen: money, Persona points and BOND points, every item by name, the party's levels and skills, and the Personas you carry with the compendium, for each save slot
-= Экран игры: для каждого слота сохранения деньги, очки Персон и очки BOND, все предметы по названиям, уровни и навыки отряда, а также ваши Персоны и компендиум
-
-How many of each item you carry, up to 99. Equipped gear isn't counted.
-= Сколько у вас каждого предмета, до 99. Надетое снаряжение не считается.
-
-Level and skills
-= Уровень и навыки
-
-Money, items, the party's levels and skills, and the Personas you carry, for each save slot.
-= Деньги, предметы, уровни и навыки отряда и ваши Персоны для каждого слота сохранения.
-
-Persona 5 Strikers
-= Persona 5 Strikers
-
-Persona 5 Strikers save
-= Сохранение Persona 5 Strikers
-
-Persona points
-= Очки Персон
-
-Personas you carry
-= Ваши Персоны
-
-Save slot {0}
-= Слот сохранения {0}
-
-Setting a level also sets the experience it starts at. Futaba always has the protagonist's level.
-= Смена уровня меняет и опыт, с которого он начинается. У Футабы всегда уровень протагониста.
-
-Setting a level also sets the experience it starts at. Skills fill up from the first slot, and only the last one can be removed.
-= Смена уровня меняет и опыт, с которого он начинается. Навыки заполняют места по порядку, и убрать можно только последний.
-
-Unspent BOND points
-= Неизрасходованные очки BOND
-
-Pick a Persona in the empty place to add it, or None to let the last one go. The one in use has to stay.
-= Выберите Персону в пустом месте, чтобы добавить её, или «Нет», чтобы убрать последнюю. Используемая Персона должна остаться.
-
-Nothing was saved: an unticked change can't be put back while another one stays. Untick both, or use Undo.
-= Ничего не сохранено: снятое изменение нельзя вернуть, пока остаётся другое. Снимите оба или используйте «Отменить».
-
 # data/games, indies
 
 %USERPROFILE%\\AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and the Impossible Lair
@@ -1044,10 +902,10 @@ Eruption frequency
 Expert storage
 = Экспертный склад
 
-FSWUserProfile.sav from AppData\\Local\\FishingGame\\Saved\\SaveGames. Points to spend, level and experience, and every species you caught with your best weight. Tackle stays in the Tree. Close the game first.
+FSWUserProfile.sav from AppData\\Local\\FishingGame\\Saved\\SaveGames. Points to spend, level and experience, and the fish you caught at each lake with your best weight. Tackle stays in the Tree. Close the game first.
 = FSWUserProfile.sav из AppData\Local\FishingGame\Saved\SaveGames. Очки, уровень, опыт и пойманная рыба. Снасти остаются в «Дереве». Сначала закройте игру.
 
-Fab chips
+FAB chips
 = Чипы FAB
 
 Faz Tokens
@@ -1308,7 +1166,7 @@ Phantom Marionette
 Play Coins found
 = Найдено Play Coins
 
-PlayerProfile.JSON from the game's install folder, TOI_Data\\Resources\\SaveFiles. Health, ammunition, difficulty and the weapon types you can use. Close the game first.
+PlayerProfile.JSON from the game's install folder, TOI_Data\\Resources\\SaveFiles. Health, ammunition and the weapon types you can use. Close the game first.
 = PlayerProfile.JSON из <папка игры>\TOI_Data\Resources\SaveFiles. Здоровье, боеприпасы и открытые виды оружия. Сначала закройте игру.
 
 Plushtrap
@@ -1541,6 +1399,148 @@ slot0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee. Unspent Pa
 
 slot1.sav (one file per slot) from AppData\\Local\\MomodoraRUtM. Munny, health and maximum health. Items are kept as numbers and stay in the Tree. Close the game first.
 = slot1.sav (по файлу на слот) из AppData\Local\MomodoraRUtM. Манни, здоровье и максимум здоровья. Предметы хранятся в виде номеров и остаются в «Дереве». Сначала закройте игру.
+
+# src/fmt/bethesda.rs, src/game_ui/dashboards.rs
+
+Gold, skills and the number of each carried item can be changed.
+= Можно изменить золото, навыки и число каждого переносимого предмета.
+
+Skills can be changed. Items and gold can't be read in this save.
+= Можно изменить навыки. Предметы и золото в этом сохранении прочитать нельзя.
+
+Gold and the number of each carried item can be changed. Skills can't be changed here.
+= Можно изменить золото и количество каждого переносимого предмета. Навыки здесь изменить нельзя.
+
+A perk can be raised to its top rank. This uses no perk points, and ranks can't be taken away. Skill and perk requirements aren't checked. Vampire Lord and werewolf perks aren't listed.
+= Перк можно поднять до высшего ранга. Очки перков не тратятся, а ранги нельзя убрать. Требования к навыкам и другим перкам не проверяются. Перки вампира-лорда и оборотня не показаны.
+Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
+= Деньги, социальные качества, ранги конфидантов, предметы, Персоны Джокера и компендиум, а также уровень, характеристики и навыки каждого из Phantom Thieves.
+
+Compendium
+= Компендиум
+
+Compendium ({0} of {1})
+= Компендиум ({0} из {1})
+
+e.g. Jack Frost
+= напр. Jack Frost
+
+Register every Persona
+= Записать всех Персон
+
+Every Persona is already registered.
+= Все Персоны уже записаны.
+
+Fills the compendium. Personas you already have there keep their level and skills.
+= Заполняет компендиум. Уже записанные Персоны сохраняют уровень и навыки.
+
+Click a Persona to register it as it starts out, ready to summon from the compendium. The ones already registered stay as they are.
+= Нажмите на Персону, чтобы записать её в начальном виде и призывать из компендиума. Уже записанные не меняются.
+
+Pick a Persona for one of Joker's slots, empty ones included, and it arrives as it starts out: level, stats, trait and skills. For the others only the name changes.
+= Выберите Персону для любой ячейки Джокера, даже пустой, и она появится в начальном виде: уровень, характеристики, черта и навыки. У остальных меняется только имя.
+
+Setting a level also sets the experience it starts at. Stats stay as they are.
+= При смене уровня опыт становится начальным для этого уровня. Характеристики не меняются.
+
+Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium
+= Экран игры: деньги, социальные качества, ранги конфидантов и количество каждого предмета по названию, а также HP, SP, уровень, опыт, характеристики, черта и навыки Персон Джокера и каждого члена команды. Добавляйте Персон в пустые ячейки Джокера и записывайте любую в компендиум
+
+Game screen: yen, difficulty, every item by name, the Personas you carry and the compendium, each party member's level, stats and skills, the three social stats and every Social Link rank. Also opens Episode Aigis saves
+= Экран игры: иены, сложность, каждый предмет по названию, ваши Персоны и компендиум, уровень, характеристики и навыки каждого члена отряда, три социальных параметра и ранг каждой Social Link. Открывает и сохранения Episode Aigis
+
+Yen, difficulty, items, Personas and the compendium, party levels, stats and skills, social stats and Social Link ranks.
+= Иены, сложность, предметы, Персоны и компендиум, уровни, характеристики и навыки отряда, социальные параметры и ранги Social Link.
+
+Level and stats
+= Уровень и характеристики
+
+Personas and skills
+= Персоны и навыки
+
+Social Links and stats
+= Social Links и параметры
+
+Event items
+= Предметы событий
+
+Merciless
+= Беспощадно
+
+Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills. DLC Personas are listed once the save has them.
+= Выберите Персону для любой ячейки, даже пустой, и она появится в начальном виде со своим уровнем, характеристиками и навыками. Персоны из DLC есть в списке, если они уже есть в сохранении.
+
+Points in each stat. The top rank needs 230 in Academics, 100 in Charm and 80 in Courage.
+= Очки каждого параметра. Для высшего ранга нужно 230 учёбы, 100 обаяния и 80 смелости.
+
+Only the links you have started are listed. Raising a rank skips its scenes.
+= Показаны только начатые связи. При повышении ранга его сцены пропускаются.
+
+How many of each item you carry, up to 99. Costumes are 0 or 1. Event items are shown, not changed.
+= Сколько у вас каждого предмета, до 99. Костюмы — 0 или 1. Предметы событий только показаны.
+
+Yen, level, social stats, Social Link ranks, items, Personas and the compendium, and the party's levels, stats and skills. Keep the .binslot file beside it, as saving updates both.
+= Иены, уровень, социальные параметры, ранги Social Link, предметы, Персоны и компендиум, а также уровни, характеристики и навыки отряда. Держите файл .binslot рядом: при сохранении обновляются оба.
+
+Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills.
+= Выберите Персону для любой ячейки, даже пустой, и она появится в начальном виде со своим уровнем, характеристиками и навыками.
+
+Friends who haven't joined yet are listed too. The game may set them again when they join.
+= Друзья, которые ещё не присоединились, тоже показаны. Игра может задать их значения заново, когда они присоединятся.
+
+Only the links you have started are listed. The ranks the story raises are shown, not changed. Raising a rank skips its scenes.
+= Показаны только начатые связи. Ранги, которые повышает сюжет, показаны, но не меняются. При повышении ранга его сцены пропускаются.
+
+Game screen: yen, social stats, Social Link ranks, every item by name, the Personas you carry and the compendium, and each party member's level, stats and skills
+= Экран игры: иены, социальные параметры, ранги Social Link, все предметы по названиям, ваши Персоны и компендиум, а также уровень, характеристики и навыки каждого члена отряда
+
+Ailment remedies
+= Лекарства от недугов
+
+Cooking ingredients
+= Ингредиенты для готовки
+
+Game screen: money, Persona points and BOND points, every item by name, the party's levels and skills, and the Personas you carry with the compendium, for each save slot
+= Экран игры: для каждого слота сохранения деньги, очки Персон и очки BOND, все предметы по названиям, уровни и навыки отряда, а также ваши Персоны и компендиум
+
+How many of each item you carry, up to 99. Equipped gear isn't counted.
+= Сколько у вас каждого предмета, до 99. Надетое снаряжение не считается.
+
+Level and skills
+= Уровень и навыки
+
+Money, items, the party's levels and skills, and the Personas you carry, for each save slot.
+= Деньги, предметы, уровни и навыки отряда и ваши Персоны для каждого слота сохранения.
+
+Persona 5 Strikers
+= Persona 5 Strikers
+
+Persona 5 Strikers save
+= Сохранение Persona 5 Strikers
+
+Persona points
+= Очки Персон
+
+Personas you carry
+= Ваши Персоны
+
+Save slot {0}
+= Слот сохранения {0}
+
+Setting a level also sets the experience it starts at. Futaba always has the protagonist's level.
+= Смена уровня меняет и опыт, с которого он начинается. У Футабы всегда уровень протагониста.
+
+Setting a level also sets the experience it starts at. Skills fill up from the first slot, and only the last one can be removed.
+= Смена уровня меняет и опыт, с которого он начинается. Навыки заполняют места по порядку, и убрать можно только последний.
+
+Unspent BOND points
+= Неизрасходованные очки BOND
+
+Pick a Persona in the empty place to add it, or None to let the last one go. The one in use has to stay.
+= Выберите Персону в пустом месте, чтобы добавить её, или «Нет», чтобы убрать последнюю. Используемая Персона должна остаться.
+
+Nothing was saved: an unticked change can't be put back while another one stays. Untick both, or use Undo.
+= Ничего не сохранено: снятое изменение нельзя вернуть, пока остаётся другое. Снимите оба или используйте «Отменить».
 
 # src/game_ui/ffpr.rs, src/formats.rs
 

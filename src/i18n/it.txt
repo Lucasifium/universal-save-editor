@@ -747,148 +747,6 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Cerca di nuovo nei dischi
 
-# src/fmt/bethesda.rs, src/game_ui/dashboards.rs
-
-Gold, skills and the number of each carried item can be changed.
-= Si possono cambiare l'oro, le abilità e il numero di ogni oggetto trasportato.
-
-Skills can be changed. Items and gold can't be read in this save.
-= Le abilità si possono cambiare. Oggetti e oro non si possono leggere in questo salvataggio.
-
-Gold and the number of each carried item can be changed. Skills can't be changed here.
-= Si possono cambiare l'oro e la quantità di ogni oggetto trasportato. Le abilità non si possono cambiare qui.
-
-A perk can be raised to its top rank. This uses no perk points, and ranks can't be taken away. Skill and perk requirements aren't checked. Vampire Lord and werewolf perks aren't listed.
-= Un vantaggio si può alzare fino al grado massimo. Non consuma punti vantaggio e i gradi non si possono togliere. I requisiti di abilità e di altri vantaggi non vengono controllati. I vantaggi di signore dei vampiri e lupo mannaro non sono elencati.
-Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
-= Denaro, statistiche sociali, gradi dei confidenti, oggetti, le Persona di Joker e il compendio, più livello, statistiche e abilità di ogni Phantom Thief.
-
-Compendium
-= Compendio
-
-Compendium ({0} of {1})
-= Compendio ({0} di {1})
-
-e.g. Jack Frost
-= es. Jack Frost
-
-Register every Persona
-= Registra tutte le Persona
-
-Every Persona is already registered.
-= Tutte le Persona sono già registrate.
-
-Fills the compendium. Personas you already have there keep their level and skills.
-= Riempie il compendio. Le Persona già presenti mantengono livello e abilità.
-
-Click a Persona to register it as it starts out, ready to summon from the compendium. The ones already registered stay as they are.
-= Fai clic su una Persona per registrarla nella sua forma iniziale e poterla evocare dal compendio. Quelle già registrate restano come sono.
-
-Pick a Persona for one of Joker's slots, empty ones included, and it arrives as it starts out: level, stats, trait and skills. For the others only the name changes.
-= Scegli una Persona per uno degli slot di Joker, anche vuoto: arriva nella sua forma iniziale, con livello, statistiche, tratto e abilità. Per gli altri cambia solo il nome.
-
-Setting a level also sets the experience it starts at. Stats stay as they are.
-= Cambiando il livello si imposta anche l'esperienza da cui parte. Le statistiche restano come sono.
-
-Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium
-= Schermata di gioco: denaro, statistiche sociali, gradi dei confidenti e quantità di ogni oggetto per nome, e PS, PM, livello, esperienza, statistiche, tratto e abilità delle Persona di Joker e di ogni membro del gruppo. Aggiungi Persona agli slot vuoti di Joker e registrane una qualsiasi nel compendio
-
-Game screen: yen, difficulty, every item by name, the Personas you carry and the compendium, each party member's level, stats and skills, the three social stats and every Social Link rank. Also opens Episode Aigis saves
-= Schermata del gioco: yen, difficoltà, ogni oggetto per nome, le Persona che porti e il compendio, livello, statistiche e abilità di ogni membro del gruppo, le tre statistiche sociali e il grado di ogni legame sociale. Apre anche i salvataggi di Episode Aigis
-
-Yen, difficulty, items, Personas and the compendium, party levels, stats and skills, social stats and Social Link ranks.
-= Yen, difficoltà, oggetti, Persona e compendio, livelli, statistiche e abilità del gruppo, statistiche sociali e gradi dei legami sociali.
-
-Level and stats
-= Livello e statistiche
-
-Personas and skills
-= Persona e abilità
-
-Social Links and stats
-= Legami e statistiche sociali
-
-Event items
-= Oggetti evento
-
-Merciless
-= Spietato
-
-Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills. DLC Personas are listed once the save has them.
-= Scegli una Persona per qualsiasi slot, anche vuoto: arriva nella sua forma iniziale, con livello, statistiche e abilità propri. Le Persona dei DLC compaiono quando il salvataggio le possiede.
-
-Points in each stat. The top rank needs 230 in Academics, 100 in Charm and 80 in Courage.
-= Punti in ogni statistica. Il grado massimo richiede 230 in studio, 100 in fascino e 80 in coraggio.
-
-Only the links you have started are listed. Raising a rank skips its scenes.
-= Sono elencati solo i legami già iniziati. Alzare un grado salta le sue scene.
-
-How many of each item you carry, up to 99. Costumes are 0 or 1. Event items are shown, not changed.
-= Quanti ne porti di ogni oggetto, fino a 99. I costumi sono 0 o 1. Gli oggetti evento sono solo mostrati.
-
-Yen, level, social stats, Social Link ranks, items, Personas and the compendium, and the party's levels, stats and skills. Keep the .binslot file beside it, as saving updates both.
-= Yen, livello, statistiche sociali, gradi dei legami sociali, oggetti, Persona e compendio, e i livelli, le statistiche e le abilità del gruppo. Lascia il file .binslot accanto al salvataggio: salvando si aggiornano entrambi.
-
-Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills.
-= Scegli una Persona per qualsiasi slot, anche vuoto: arriva nella sua forma iniziale, con livello, statistiche e abilità propri.
-
-Friends who haven't joined yet are listed too. The game may set them again when they join.
-= Sono elencati anche gli amici che non si sono ancora uniti. Il gioco può reimpostarne i valori quando si uniscono.
-
-Only the links you have started are listed. The ranks the story raises are shown, not changed. Raising a rank skips its scenes.
-= Sono elencati solo i legami già iniziati. I gradi alzati dalla storia sono mostrati, non modificati. Alzare un grado salta le sue scene.
-
-Game screen: yen, social stats, Social Link ranks, every item by name, the Personas you carry and the compendium, and each party member's level, stats and skills
-= Schermata del gioco: yen, statistiche sociali, gradi dei legami sociali, ogni oggetto per nome, le Persona che porti e il compendio, e livello, statistiche e abilità di ogni membro del gruppo
-
-Ailment remedies
-= Rimedi per gli stati
-
-Cooking ingredients
-= Ingredienti da cucina
-
-Game screen: money, Persona points and BOND points, every item by name, the party's levels and skills, and the Personas you carry with the compendium, for each save slot
-= Schermata di gioco: per ogni slot di salvataggio, denaro, punti Persona e punti BOND, tutti gli oggetti per nome, livelli e abilità del gruppo, le Persona che porti e il compendio
-
-How many of each item you carry, up to 99. Equipped gear isn't counted.
-= Quanti ne porti di ogni oggetto, fino a 99. L'equipaggiamento indossato non è contato.
-
-Level and skills
-= Livello e abilità
-
-Money, items, the party's levels and skills, and the Personas you carry, for each save slot.
-= Denaro, oggetti, livelli e abilità del gruppo e le Persona che porti, per ogni slot di salvataggio.
-
-Persona 5 Strikers
-= Persona 5 Strikers
-
-Persona 5 Strikers save
-= Salvataggio di Persona 5 Strikers
-
-Persona points
-= Punti Persona
-
-Personas you carry
-= Persona che porti
-
-Save slot {0}
-= Slot di salvataggio {0}
-
-Setting a level also sets the experience it starts at. Futaba always has the protagonist's level.
-= Cambiando il livello cambia anche l'esperienza con cui inizia. Futaba ha sempre il livello del protagonista.
-
-Setting a level also sets the experience it starts at. Skills fill up from the first slot, and only the last one can be removed.
-= Cambiando il livello cambia anche l'esperienza con cui inizia. Le abilità si riempiono dal primo posto e solo l'ultima si può togliere.
-
-Unspent BOND points
-= Punti BOND non spesi
-
-Pick a Persona in the empty place to add it, or None to let the last one go. The one in use has to stay.
-= Scegli una Persona nel posto vuoto per aggiungerla, o Nessuno per lasciare l'ultima. Quella in uso deve restare.
-
-Nothing was saved: an unticked change can't be put back while another one stays. Untick both, or use Undo.
-= Non è stato salvato nulla: una modifica deselezionata non può essere ripristinata finché ne resta un'altra. Deseleziona entrambe o usa Annulla.
-
 # data/games, indies
 
 %USERPROFILE%\\AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and the Impossible Lair
@@ -1044,10 +902,10 @@ Eruption frequency
 Expert storage
 = Magazzino esperto
 
-FSWUserProfile.sav from AppData\\Local\\FishingGame\\Saved\\SaveGames. Points to spend, level and experience, and every species you caught with your best weight. Tackle stays in the Tree. Close the game first.
+FSWUserProfile.sav from AppData\\Local\\FishingGame\\Saved\\SaveGames. Points to spend, level and experience, and the fish you caught at each lake with your best weight. Tackle stays in the Tree. Close the game first.
 = FSWUserProfile.sav da AppData\Local\FishingGame\Saved\SaveGames. Punti, livello, esperienza e pesci catturati. L'attrezzatura resta nell'Albero. Chiudi prima il gioco.
 
-Fab chips
+FAB chips
 = Chip FAB
 
 Faz Tokens
@@ -1308,7 +1166,7 @@ Phantom Marionette
 Play Coins found
 = Play Coins trovate
 
-PlayerProfile.JSON from the game's install folder, TOI_Data\\Resources\\SaveFiles. Health, ammunition, difficulty and the weapon types you can use. Close the game first.
+PlayerProfile.JSON from the game's install folder, TOI_Data\\Resources\\SaveFiles. Health, ammunition and the weapon types you can use. Close the game first.
 = PlayerProfile.JSON da <cartella del gioco>\TOI_Data\Resources\SaveFiles. Salute, munizioni e tipi di armi sbloccati. Chiudi prima il gioco.
 
 Plushtrap
@@ -1541,6 +1399,148 @@ slot0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee. Unspent Pa
 
 slot1.sav (one file per slot) from AppData\\Local\\MomodoraRUtM. Munny, health and maximum health. Items are kept as numbers and stay in the Tree. Close the game first.
 = slot1.sav (un file per slot) da AppData\Local\MomodoraRUtM. Munny, salute e salute massima. Gli oggetti sono salvati come numeri e restano nell'Albero. Chiudi prima il gioco.
+
+# src/fmt/bethesda.rs, src/game_ui/dashboards.rs
+
+Gold, skills and the number of each carried item can be changed.
+= Si possono cambiare l'oro, le abilità e il numero di ogni oggetto trasportato.
+
+Skills can be changed. Items and gold can't be read in this save.
+= Le abilità si possono cambiare. Oggetti e oro non si possono leggere in questo salvataggio.
+
+Gold and the number of each carried item can be changed. Skills can't be changed here.
+= Si possono cambiare l'oro e la quantità di ogni oggetto trasportato. Le abilità non si possono cambiare qui.
+
+A perk can be raised to its top rank. This uses no perk points, and ranks can't be taken away. Skill and perk requirements aren't checked. Vampire Lord and werewolf perks aren't listed.
+= Un vantaggio si può alzare fino al grado massimo. Non consuma punti vantaggio e i gradi non si possono togliere. I requisiti di abilità e di altri vantaggi non vengono controllati. I vantaggi di signore dei vampiri e lupo mannaro non sono elencati.
+Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
+= Denaro, statistiche sociali, gradi dei confidenti, oggetti, le Persona di Joker e il compendio, più livello, statistiche e abilità di ogni Phantom Thief.
+
+Compendium
+= Compendio
+
+Compendium ({0} of {1})
+= Compendio ({0} di {1})
+
+e.g. Jack Frost
+= es. Jack Frost
+
+Register every Persona
+= Registra tutte le Persona
+
+Every Persona is already registered.
+= Tutte le Persona sono già registrate.
+
+Fills the compendium. Personas you already have there keep their level and skills.
+= Riempie il compendio. Le Persona già presenti mantengono livello e abilità.
+
+Click a Persona to register it as it starts out, ready to summon from the compendium. The ones already registered stay as they are.
+= Fai clic su una Persona per registrarla nella sua forma iniziale e poterla evocare dal compendio. Quelle già registrate restano come sono.
+
+Pick a Persona for one of Joker's slots, empty ones included, and it arrives as it starts out: level, stats, trait and skills. For the others only the name changes.
+= Scegli una Persona per uno degli slot di Joker, anche vuoto: arriva nella sua forma iniziale, con livello, statistiche, tratto e abilità. Per gli altri cambia solo il nome.
+
+Setting a level also sets the experience it starts at. Stats stay as they are.
+= Cambiando il livello si imposta anche l'esperienza da cui parte. Le statistiche restano come sono.
+
+Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium
+= Schermata di gioco: denaro, statistiche sociali, gradi dei confidenti e quantità di ogni oggetto per nome, e PS, PM, livello, esperienza, statistiche, tratto e abilità delle Persona di Joker e di ogni membro del gruppo. Aggiungi Persona agli slot vuoti di Joker e registrane una qualsiasi nel compendio
+
+Game screen: yen, difficulty, every item by name, the Personas you carry and the compendium, each party member's level, stats and skills, the three social stats and every Social Link rank. Also opens Episode Aigis saves
+= Schermata del gioco: yen, difficoltà, ogni oggetto per nome, le Persona che porti e il compendio, livello, statistiche e abilità di ogni membro del gruppo, le tre statistiche sociali e il grado di ogni legame sociale. Apre anche i salvataggi di Episode Aigis
+
+Yen, difficulty, items, Personas and the compendium, party levels, stats and skills, social stats and Social Link ranks.
+= Yen, difficoltà, oggetti, Persona e compendio, livelli, statistiche e abilità del gruppo, statistiche sociali e gradi dei legami sociali.
+
+Level and stats
+= Livello e statistiche
+
+Personas and skills
+= Persona e abilità
+
+Social Links and stats
+= Legami e statistiche sociali
+
+Event items
+= Oggetti evento
+
+Merciless
+= Spietato
+
+Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills. DLC Personas are listed once the save has them.
+= Scegli una Persona per qualsiasi slot, anche vuoto: arriva nella sua forma iniziale, con livello, statistiche e abilità propri. Le Persona dei DLC compaiono quando il salvataggio le possiede.
+
+Points in each stat. The top rank needs 230 in Academics, 100 in Charm and 80 in Courage.
+= Punti in ogni statistica. Il grado massimo richiede 230 in studio, 100 in fascino e 80 in coraggio.
+
+Only the links you have started are listed. Raising a rank skips its scenes.
+= Sono elencati solo i legami già iniziati. Alzare un grado salta le sue scene.
+
+How many of each item you carry, up to 99. Costumes are 0 or 1. Event items are shown, not changed.
+= Quanti ne porti di ogni oggetto, fino a 99. I costumi sono 0 o 1. Gli oggetti evento sono solo mostrati.
+
+Yen, level, social stats, Social Link ranks, items, Personas and the compendium, and the party's levels, stats and skills. Keep the .binslot file beside it, as saving updates both.
+= Yen, livello, statistiche sociali, gradi dei legami sociali, oggetti, Persona e compendio, e i livelli, le statistiche e le abilità del gruppo. Lascia il file .binslot accanto al salvataggio: salvando si aggiornano entrambi.
+
+Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills.
+= Scegli una Persona per qualsiasi slot, anche vuoto: arriva nella sua forma iniziale, con livello, statistiche e abilità propri.
+
+Friends who haven't joined yet are listed too. The game may set them again when they join.
+= Sono elencati anche gli amici che non si sono ancora uniti. Il gioco può reimpostarne i valori quando si uniscono.
+
+Only the links you have started are listed. The ranks the story raises are shown, not changed. Raising a rank skips its scenes.
+= Sono elencati solo i legami già iniziati. I gradi alzati dalla storia sono mostrati, non modificati. Alzare un grado salta le sue scene.
+
+Game screen: yen, social stats, Social Link ranks, every item by name, the Personas you carry and the compendium, and each party member's level, stats and skills
+= Schermata del gioco: yen, statistiche sociali, gradi dei legami sociali, ogni oggetto per nome, le Persona che porti e il compendio, e livello, statistiche e abilità di ogni membro del gruppo
+
+Ailment remedies
+= Rimedi per gli stati
+
+Cooking ingredients
+= Ingredienti da cucina
+
+Game screen: money, Persona points and BOND points, every item by name, the party's levels and skills, and the Personas you carry with the compendium, for each save slot
+= Schermata di gioco: per ogni slot di salvataggio, denaro, punti Persona e punti BOND, tutti gli oggetti per nome, livelli e abilità del gruppo, le Persona che porti e il compendio
+
+How many of each item you carry, up to 99. Equipped gear isn't counted.
+= Quanti ne porti di ogni oggetto, fino a 99. L'equipaggiamento indossato non è contato.
+
+Level and skills
+= Livello e abilità
+
+Money, items, the party's levels and skills, and the Personas you carry, for each save slot.
+= Denaro, oggetti, livelli e abilità del gruppo e le Persona che porti, per ogni slot di salvataggio.
+
+Persona 5 Strikers
+= Persona 5 Strikers
+
+Persona 5 Strikers save
+= Salvataggio di Persona 5 Strikers
+
+Persona points
+= Punti Persona
+
+Personas you carry
+= Persona che porti
+
+Save slot {0}
+= Slot di salvataggio {0}
+
+Setting a level also sets the experience it starts at. Futaba always has the protagonist's level.
+= Cambiando il livello cambia anche l'esperienza con cui inizia. Futaba ha sempre il livello del protagonista.
+
+Setting a level also sets the experience it starts at. Skills fill up from the first slot, and only the last one can be removed.
+= Cambiando il livello cambia anche l'esperienza con cui inizia. Le abilità si riempiono dal primo posto e solo l'ultima si può togliere.
+
+Unspent BOND points
+= Punti BOND non spesi
+
+Pick a Persona in the empty place to add it, or None to let the last one go. The one in use has to stay.
+= Scegli una Persona nel posto vuoto per aggiungerla, o Nessuno per lasciare l'ultima. Quella in uso deve restare.
+
+Nothing was saved: an unticked change can't be put back while another one stays. Untick both, or use Undo.
+= Non è stato salvato nulla: una modifica deselezionata non può essere ripristinata finché ne resta un'altra. Deseleziona entrambe o usa Annulla.
 
 # src/game_ui/ffpr.rs, src/formats.rs
 

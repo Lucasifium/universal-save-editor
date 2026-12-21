@@ -747,148 +747,6 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜索驱动器
 
-# src/fmt/bethesda.rs, src/game_ui/dashboards.rs
-
-Gold, skills and the number of each carried item can be changed.
-= 可以修改金币、技能以及携带的每种物品的数量。
-
-Skills can be changed. Items and gold can't be read in this save.
-= 可以修改技能。无法读取此存档中的物品和金币。
-
-Gold and the number of each carried item can be changed. Skills can't be changed here.
-= 可以更改金币和携带的每种物品的数量。技能无法在此更改。
-
-A perk can be raised to its top rank. This uses no perk points, and ranks can't be taken away. Skill and perk requirements aren't checked. Vampire Lord and werewolf perks aren't listed.
-= 特长可以提升到最高等级。不消耗特技点，等级也无法降低。不检查技能和前置特长的要求。吸血鬼领主和狼人的特长不会列出。
-Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
-= 金钱、社会能力、协力者等级、物品、Joker 的人格面具和人格面具全书，以及每位怪盗团成员的等级、属性和技能。
-
-Compendium
-= 人格面具全书
-
-Compendium ({0} of {1})
-= 人格面具全书（{0}/{1}）
-
-e.g. Jack Frost
-= 例如 Jack Frost
-
-Register every Persona
-= 登记全部人格面具
-
-Every Persona is already registered.
-= 所有人格面具都已登记。
-
-Fills the compendium. Personas you already have there keep their level and skills.
-= 填满人格面具全书。已登记的人格面具保持原有等级和技能。
-
-Click a Persona to register it as it starts out, ready to summon from the compendium. The ones already registered stay as they are.
-= 点击人格面具即可按初始状态登记，之后可从全书中召唤。已登记的保持不变。
-
-Pick a Persona for one of Joker's slots, empty ones included, and it arrives as it starts out: level, stats, trait and skills. For the others only the name changes.
-= 为 Joker 的任一栏位（包括空位）选择人格面具，它会以初始的等级、属性、特性和技能加入。其他成员只会改变名称。
-
-Setting a level also sets the experience it starts at. Stats stay as they are.
-= 更改等级时，经验值也会设为该等级的起始值。属性保持不变。
-
-Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium
-= 游戏界面：金钱、社会能力、协力者等级、按名称列出的每种物品数量，以及 Joker 和每位队员的人格面具的 HP、SP、等级、经验、属性、特性和技能。可为 Joker 的空位添加人格面具，并将任意人格面具登记到全书
-
-Game screen: yen, difficulty, every item by name, the Personas you carry and the compendium, each party member's level, stats and skills, the three social stats and every Social Link rank. Also opens Episode Aigis saves
-= 游戏界面：日元、难度、按名称列出的每种物品、携带的人格面具和人格面具全书、每位队员的等级、属性和技能、三项社交属性以及每个 Social Link 等级。也能打开 Episode Aigis 存档
-
-Yen, difficulty, items, Personas and the compendium, party levels, stats and skills, social stats and Social Link ranks.
-= 日元、难度、物品、人格面具和人格面具全书、队伍的等级、属性和技能、社交属性以及 Social Link 等级。
-
-Level and stats
-= 等级和属性
-
-Personas and skills
-= 人格面具和技能
-
-Social Links and stats
-= Social Link 和属性
-
-Event items
-= 事件物品
-
-Merciless
-= 无情
-
-Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills. DLC Personas are listed once the save has them.
-= 为任一栏位（包括空位）选择人格面具，它会以自身初始的等级、属性和技能加入。DLC 人格面具只在存档已拥有时列出。
-
-Points in each stat. The top rank needs 230 in Academics, 100 in Charm and 80 in Courage.
-= 各项属性的点数。最高等级需要学力 230、魅力 100、勇气 80。
-
-Only the links you have started are listed. Raising a rank skips its scenes.
-= 只列出已开始的 Social Link。提升等级会跳过相应剧情。
-
-How many of each item you carry, up to 99. Costumes are 0 or 1. Event items are shown, not changed.
-= 每种物品的携带数量，最多 99。服装为 0 或 1。事件物品仅供查看。
-
-Yen, level, social stats, Social Link ranks, items, Personas and the compendium, and the party's levels, stats and skills. Keep the .binslot file beside it, as saving updates both.
-= 日元、等级、社交属性、Social Link 等级、物品、人格面具和人格面具全书，以及队伍的等级、属性和技能。请将 .binslot 文件放在旁边，保存时两者都会更新。
-
-Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills.
-= 为任一栏位（包括空位）选择人格面具，它会以自身初始的等级、属性和技能加入。
-
-Friends who haven't joined yet are listed too. The game may set them again when they join.
-= 尚未加入的伙伴也会列出。他们加入时，游戏可能会重新设定其数值。
-
-Only the links you have started are listed. The ranks the story raises are shown, not changed. Raising a rank skips its scenes.
-= 只列出已开始的 Social Link。由剧情提升的等级仅显示，不会修改。提升等级会跳过相应剧情。
-
-Game screen: yen, social stats, Social Link ranks, every item by name, the Personas you carry and the compendium, and each party member's level, stats and skills
-= 游戏界面：日元、社交属性、Social Link 等级、按名称列出的所有物品、携带的人格面具和人格面具全书，以及每位队员的等级、属性和技能
-
-Ailment remedies
-= 异常状态药品
-
-Cooking ingredients
-= 烹饪食材
-
-Game screen: money, Persona points and BOND points, every item by name, the party's levels and skills, and the Personas you carry with the compendium, for each save slot
-= 游戏界面：每个存档位的金钱、Persona 点数和 BOND 点数、按名称列出的所有物品、队伍的等级和技能，以及携带的 Persona 和人格面具全书
-
-How many of each item you carry, up to 99. Equipped gear isn't counted.
-= 每种物品的携带数量，最多 99。已装备的不计算在内。
-
-Level and skills
-= 等级和技能
-
-Money, items, the party's levels and skills, and the Personas you carry, for each save slot.
-= 每个存档位的金钱、物品、队伍的等级和技能，以及携带的 Persona。
-
-Persona 5 Strikers
-= 女神异闻录5 对决：幽灵先锋
-
-Persona 5 Strikers save
-= Persona 5 Strikers 存档
-
-Persona points
-= Persona 点数
-
-Personas you carry
-= 携带的 Persona
-
-Save slot {0}
-= 存档位 {0}
-
-Setting a level also sets the experience it starts at. Futaba always has the protagonist's level.
-= 更改等级时，经验值也会设为该等级的起始值。双叶的等级始终与主角相同。
-
-Setting a level also sets the experience it starts at. Skills fill up from the first slot, and only the last one can be removed.
-= 更改等级时，经验值也会设为该等级的起始值。技能从第一格起依次填入，只能移除最后一个。
-
-Unspent BOND points
-= 未使用的 BOND 点数
-
-Pick a Persona in the empty place to add it, or None to let the last one go. The one in use has to stay.
-= 在空位选择 Persona 即可添加，在最后一格选择“无”则移除。正在使用的必须保留。
-
-Nothing was saved: an unticked change can't be put back while another one stays. Untick both, or use Undo.
-= 未保存任何内容：有其他更改保留时，取消勾选的更改无法还原。请两项都取消勾选，或使用撤销。
-
 # data/games, indies
 
 %USERPROFILE%\\AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and the Impossible Lair
@@ -1044,10 +902,10 @@ Eruption frequency
 Expert storage
 = 专家仓库
 
-FSWUserProfile.sav from AppData\\Local\\FishingGame\\Saved\\SaveGames. Points to spend, level and experience, and every species you caught with your best weight. Tackle stays in the Tree. Close the game first.
+FSWUserProfile.sav from AppData\\Local\\FishingGame\\Saved\\SaveGames. Points to spend, level and experience, and the fish you caught at each lake with your best weight. Tackle stays in the Tree. Close the game first.
 = AppData\Local\FishingGame\Saved\SaveGames 中的 FSWUserProfile.sav。点数、等级、经验和捕获的鱼。钓具留在“树状”中。请先关闭游戏。
 
-Fab chips
+FAB chips
 = FAB 芯片
 
 Faz Tokens
@@ -1308,7 +1166,7 @@ Phantom Marionette
 Play Coins found
 = 找到的 Play Coin
 
-PlayerProfile.JSON from the game's install folder, TOI_Data\\Resources\\SaveFiles. Health, ammunition, difficulty and the weapon types you can use. Close the game first.
+PlayerProfile.JSON from the game's install folder, TOI_Data\\Resources\\SaveFiles. Health, ammunition and the weapon types you can use. Close the game first.
 = <游戏安装文件夹>\TOI_Data\Resources\SaveFiles 中的 PlayerProfile.JSON。生命值、弹药和已解锁的武器类型。请先关闭游戏。
 
 Plushtrap
@@ -1541,6 +1399,148 @@ slot0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee. Unspent Pa
 
 slot1.sav (one file per slot) from AppData\\Local\\MomodoraRUtM. Munny, health and maximum health. Items are kept as numbers and stay in the Tree. Close the game first.
 = AppData\Local\MomodoraRUtM 中的 slot1.sav（每个存档位一个文件）。Munny、生命值和最大生命值。物品以编号保存，留在“树状”中。请先关闭游戏。
+
+# src/fmt/bethesda.rs, src/game_ui/dashboards.rs
+
+Gold, skills and the number of each carried item can be changed.
+= 可以修改金币、技能以及携带的每种物品的数量。
+
+Skills can be changed. Items and gold can't be read in this save.
+= 可以修改技能。无法读取此存档中的物品和金币。
+
+Gold and the number of each carried item can be changed. Skills can't be changed here.
+= 可以更改金币和携带的每种物品的数量。技能无法在此更改。
+
+A perk can be raised to its top rank. This uses no perk points, and ranks can't be taken away. Skill and perk requirements aren't checked. Vampire Lord and werewolf perks aren't listed.
+= 特长可以提升到最高等级。不消耗特技点，等级也无法降低。不检查技能和前置特长的要求。吸血鬼领主和狼人的特长不会列出。
+Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
+= 金钱、社会能力、协力者等级、物品、Joker 的人格面具和人格面具全书，以及每位怪盗团成员的等级、属性和技能。
+
+Compendium
+= 人格面具全书
+
+Compendium ({0} of {1})
+= 人格面具全书（{0}/{1}）
+
+e.g. Jack Frost
+= 例如 Jack Frost
+
+Register every Persona
+= 登记全部人格面具
+
+Every Persona is already registered.
+= 所有人格面具都已登记。
+
+Fills the compendium. Personas you already have there keep their level and skills.
+= 填满人格面具全书。已登记的人格面具保持原有等级和技能。
+
+Click a Persona to register it as it starts out, ready to summon from the compendium. The ones already registered stay as they are.
+= 点击人格面具即可按初始状态登记，之后可从全书中召唤。已登记的保持不变。
+
+Pick a Persona for one of Joker's slots, empty ones included, and it arrives as it starts out: level, stats, trait and skills. For the others only the name changes.
+= 为 Joker 的任一栏位（包括空位）选择人格面具，它会以初始的等级、属性、特性和技能加入。其他成员只会改变名称。
+
+Setting a level also sets the experience it starts at. Stats stay as they are.
+= 更改等级时，经验值也会设为该等级的起始值。属性保持不变。
+
+Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium
+= 游戏界面：金钱、社会能力、协力者等级、按名称列出的每种物品数量，以及 Joker 和每位队员的人格面具的 HP、SP、等级、经验、属性、特性和技能。可为 Joker 的空位添加人格面具，并将任意人格面具登记到全书
+
+Game screen: yen, difficulty, every item by name, the Personas you carry and the compendium, each party member's level, stats and skills, the three social stats and every Social Link rank. Also opens Episode Aigis saves
+= 游戏界面：日元、难度、按名称列出的每种物品、携带的人格面具和人格面具全书、每位队员的等级、属性和技能、三项社交属性以及每个 Social Link 等级。也能打开 Episode Aigis 存档
+
+Yen, difficulty, items, Personas and the compendium, party levels, stats and skills, social stats and Social Link ranks.
+= 日元、难度、物品、人格面具和人格面具全书、队伍的等级、属性和技能、社交属性以及 Social Link 等级。
+
+Level and stats
+= 等级和属性
+
+Personas and skills
+= 人格面具和技能
+
+Social Links and stats
+= Social Link 和属性
+
+Event items
+= 事件物品
+
+Merciless
+= 无情
+
+Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills. DLC Personas are listed once the save has them.
+= 为任一栏位（包括空位）选择人格面具，它会以自身初始的等级、属性和技能加入。DLC 人格面具只在存档已拥有时列出。
+
+Points in each stat. The top rank needs 230 in Academics, 100 in Charm and 80 in Courage.
+= 各项属性的点数。最高等级需要学力 230、魅力 100、勇气 80。
+
+Only the links you have started are listed. Raising a rank skips its scenes.
+= 只列出已开始的 Social Link。提升等级会跳过相应剧情。
+
+How many of each item you carry, up to 99. Costumes are 0 or 1. Event items are shown, not changed.
+= 每种物品的携带数量，最多 99。服装为 0 或 1。事件物品仅供查看。
+
+Yen, level, social stats, Social Link ranks, items, Personas and the compendium, and the party's levels, stats and skills. Keep the .binslot file beside it, as saving updates both.
+= 日元、等级、社交属性、Social Link 等级、物品、人格面具和人格面具全书，以及队伍的等级、属性和技能。请将 .binslot 文件放在旁边，保存时两者都会更新。
+
+Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills.
+= 为任一栏位（包括空位）选择人格面具，它会以自身初始的等级、属性和技能加入。
+
+Friends who haven't joined yet are listed too. The game may set them again when they join.
+= 尚未加入的伙伴也会列出。他们加入时，游戏可能会重新设定其数值。
+
+Only the links you have started are listed. The ranks the story raises are shown, not changed. Raising a rank skips its scenes.
+= 只列出已开始的 Social Link。由剧情提升的等级仅显示，不会修改。提升等级会跳过相应剧情。
+
+Game screen: yen, social stats, Social Link ranks, every item by name, the Personas you carry and the compendium, and each party member's level, stats and skills
+= 游戏界面：日元、社交属性、Social Link 等级、按名称列出的所有物品、携带的人格面具和人格面具全书，以及每位队员的等级、属性和技能
+
+Ailment remedies
+= 异常状态药品
+
+Cooking ingredients
+= 烹饪食材
+
+Game screen: money, Persona points and BOND points, every item by name, the party's levels and skills, and the Personas you carry with the compendium, for each save slot
+= 游戏界面：每个存档位的金钱、Persona 点数和 BOND 点数、按名称列出的所有物品、队伍的等级和技能，以及携带的 Persona 和人格面具全书
+
+How many of each item you carry, up to 99. Equipped gear isn't counted.
+= 每种物品的携带数量，最多 99。已装备的不计算在内。
+
+Level and skills
+= 等级和技能
+
+Money, items, the party's levels and skills, and the Personas you carry, for each save slot.
+= 每个存档位的金钱、物品、队伍的等级和技能，以及携带的 Persona。
+
+Persona 5 Strikers
+= 女神异闻录5 对决：幽灵先锋
+
+Persona 5 Strikers save
+= Persona 5 Strikers 存档
+
+Persona points
+= Persona 点数
+
+Personas you carry
+= 携带的 Persona
+
+Save slot {0}
+= 存档位 {0}
+
+Setting a level also sets the experience it starts at. Futaba always has the protagonist's level.
+= 更改等级时，经验值也会设为该等级的起始值。双叶的等级始终与主角相同。
+
+Setting a level also sets the experience it starts at. Skills fill up from the first slot, and only the last one can be removed.
+= 更改等级时，经验值也会设为该等级的起始值。技能从第一格起依次填入，只能移除最后一个。
+
+Unspent BOND points
+= 未使用的 BOND 点数
+
+Pick a Persona in the empty place to add it, or None to let the last one go. The one in use has to stay.
+= 在空位选择 Persona 即可添加，在最后一格选择“无”则移除。正在使用的必须保留。
+
+Nothing was saved: an unticked change can't be put back while another one stays. Untick both, or use Undo.
+= 未保存任何内容：有其他更改保留时，取消勾选的更改无法还原。请两项都取消勾选，或使用撤销。
 
 # src/game_ui/ffpr.rs, src/formats.rs
 
