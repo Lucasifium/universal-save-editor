@@ -813,6 +813,21 @@ Only the links you have started are listed. Raising a rank skips its scenes.
 How many of each item you carry, up to 99. Costumes are 0 or 1. Event items are shown, not changed.
 = Combien vous portez de chaque objet, jusqu'à 99. Les costumes valent 0 ou 1. Les objets d'événement sont seulement affichés.
 
+Yen, level, social stats, Social Link ranks, items, Personas and the compendium, and the party's levels, stats and skills. Keep the .binslot file beside it, as saving updates both.
+= Yens, niveau, stats sociales, rangs des liens sociaux, objets, Personas et compendium, ainsi que les niveaux, stats et compétences du groupe. Laissez le fichier .binslot à côté : l'enregistrement met les deux à jour.
+
+Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills.
+= Choisissez une Persona pour n'importe quel emplacement, même vide : elle arrive dans son état de départ, avec son niveau, ses stats et ses compétences.
+
+Friends who haven't joined yet are listed too. The game may set them again when they join.
+= Les amis qui n'ont pas encore rejoint le groupe sont aussi listés. Le jeu peut redéfinir leurs valeurs à leur arrivée.
+
+Only the links you have started are listed. The ranks the story raises are shown, not changed. Raising a rank skips its scenes.
+= Seuls les liens déjà commencés sont listés. Les rangs que l'histoire augmente sont affichés, pas modifiés. Augmenter un rang saute ses scènes.
+
+Game screen: yen, social stats, Social Link ranks, every item by name, the Personas you carry and the compendium, and each party member's level, stats and skills
+= Écran du jeu : yens, stats sociales, rangs des liens sociaux, chaque objet par son nom, les Personas que vous portez et le compendium, ainsi que le niveau, les stats et les compétences de chaque membre du groupe
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
@@ -11179,9 +11194,6 @@ These are the current amounts; the most a character can have comes from its armo
 
 These are the game's own variable names; values inside characters or other objects are shown as name.value. Each save keeps its own copy; the Values tab also shows lists.
 = Ce sont les noms de variables propres au jeu ; les valeurs dans les personnages ou autres objets s'affichent sous la forme name.value. Chaque sauvegarde a sa propre copie ; l'onglet Valeurs affiche aussi les listes.
-
-These are the points behind each stat's rank. The level follows the experience when the game loads it, so change both together.
-= Ce sont les points derrière le rang de chaque stat. Le niveau suit l'expérience au chargement du jeu, modifiez donc les deux ensemble.
 
 Thirst
 = Soif
@@ -38094,14 +38106,8 @@ Personas
 {0} weapons
 = Armes de {0}
 
-Level and experience aren't worked out from each other, so change both. A Persona's skills are the eight it has learned now; the game still teaches it the rest as it levels.
-= Le niveau et l'expérience ne se déduisent pas l'un de l'autre, modifiez donc les deux. Les compétences d'une Persona sont les huit qu'elle a apprises actuellement ; le jeu lui apprend le reste en montant de niveau.
-
 The count of each item you can carry, from 0 to 99. Key items are left out.
 = La quantité de chaque objet que vous pouvez porter, de 0 à 99. Les objets clés sont exclus.
-
-Yen, level, experience, social stats, the Persona slots in use (level, experience, stats, skills) and the item counts. The matching .binslot file's checksum is updated when you save. Key items are left out.
-= Yens, niveau, expérience, statistiques sociales, les emplacements de Persona utilisés (niveau, expérience, statistiques, compétences) et les quantités d'objets. La somme de contrôle du fichier .binslot correspondant est mise à jour à l'enregistrement. Les objets clés sont exclus.
 
 # src/game_ui/stellaris.rs
 

@@ -813,6 +813,21 @@ Only the links you have started are listed. Raising a rank skips its scenes.
 How many of each item you carry, up to 99. Costumes are 0 or 1. Event items are shown, not changed.
 = Сколько у вас каждого предмета, до 99. Костюмы — 0 или 1. Предметы событий только показаны.
 
+Yen, level, social stats, Social Link ranks, items, Personas and the compendium, and the party's levels, stats and skills. Keep the .binslot file beside it, as saving updates both.
+= Иены, уровень, социальные параметры, ранги Social Link, предметы, Персоны и компендиум, а также уровни, характеристики и навыки отряда. Держите файл .binslot рядом: при сохранении обновляются оба.
+
+Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills.
+= Выберите Персону для любой ячейки, даже пустой, и она появится в начальном виде со своим уровнем, характеристиками и навыками.
+
+Friends who haven't joined yet are listed too. The game may set them again when they join.
+= Друзья, которые ещё не присоединились, тоже показаны. Игра может задать их значения заново, когда они присоединятся.
+
+Only the links you have started are listed. The ranks the story raises are shown, not changed. Raising a rank skips its scenes.
+= Показаны только начатые связи. Ранги, которые повышает сюжет, показаны, но не меняются. При повышении ранга его сцены пропускаются.
+
+Game screen: yen, social stats, Social Link ranks, every item by name, the Personas you carry and the compendium, and each party member's level, stats and skills
+= Экран игры: иены, социальные параметры, ранги Social Link, все предметы по названиям, ваши Персоны и компендиум, а также уровень, характеристики и навыки каждого члена отряда
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
@@ -11159,9 +11174,6 @@ These are the current amounts; the most a character can have comes from its armo
 
 These are the game's own variable names; values inside characters or other objects are shown as name.value. Each save keeps its own copy; the Values tab also shows lists.
 = Это собственные имена переменных игры; значения внутри персонажей и других объектов показаны как name.value. Каждое сохранение хранит свою копию; вкладка «Значения» также показывает списки.
-
-These are the points behind each stat's rank. The level follows the experience when the game loads it, so change both together.
-= Это очки, стоящие за рангом каждой характеристики. Уровень определяется опытом при загрузке игрой, поэтому меняйте оба значения вместе.
 
 Thirst
 = Жажда
@@ -38087,14 +38099,8 @@ Personas
 {0} weapons
 = Оружие: {0}
 
-Level and experience aren't worked out from each other, so change both. A Persona's skills are the eight it has learned now; the game still teaches it the rest as it levels.
-= Уровень и опыт не вычисляются друг из друга, поэтому меняйте оба. Навыки Персоны — это восемь выученных сейчас; остальные игра дает по мере роста уровня.
-
 The count of each item you can carry, from 0 to 99. Key items are left out.
 = Количество каждого предмета, который можно носить, от 0 до 99. Ключевые предметы исключены.
-
-Yen, level, experience, social stats, the Persona slots in use (level, experience, stats, skills) and the item counts. The matching .binslot file's checksum is updated when you save. Key items are left out.
-= Иены, уровень, опыт, социальные характеристики, занятые слоты Персон (уровень, опыт, характеристики, навыки) и количество предметов. Контрольная сумма соответствующего файла .binslot обновляется при сохранении. Ключевые предметы исключены.
 
 # src/game_ui/stellaris.rs
 

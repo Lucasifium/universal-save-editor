@@ -813,6 +813,21 @@ Only the links you have started are listed. Raising a rank skips its scenes.
 How many of each item you carry, up to 99. Costumes are 0 or 1. Event items are shown, not changed.
 = 每种物品的携带数量，最多 99。服装为 0 或 1。事件物品仅供查看。
 
+Yen, level, social stats, Social Link ranks, items, Personas and the compendium, and the party's levels, stats and skills. Keep the .binslot file beside it, as saving updates both.
+= 日元、等级、社交属性、Social Link 等级、物品、人格面具和人格面具全书，以及队伍的等级、属性和技能。请将 .binslot 文件放在旁边，保存时两者都会更新。
+
+Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills.
+= 为任一栏位（包括空位）选择人格面具，它会以自身初始的等级、属性和技能加入。
+
+Friends who haven't joined yet are listed too. The game may set them again when they join.
+= 尚未加入的伙伴也会列出。他们加入时，游戏可能会重新设定其数值。
+
+Only the links you have started are listed. The ranks the story raises are shown, not changed. Raising a rank skips its scenes.
+= 只列出已开始的 Social Link。由剧情提升的等级仅显示，不会修改。提升等级会跳过相应剧情。
+
+Game screen: yen, social stats, Social Link ranks, every item by name, the Personas you carry and the compendium, and each party member's level, stats and skills
+= 游戏界面：日元、社交属性、Social Link 等级、按名称列出的所有物品、携带的人格面具和人格面具全书，以及每位队员的等级、属性和技能
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
@@ -11232,9 +11247,6 @@ These are the current amounts; the most a character can have comes from its armo
 
 These are the game's own variable names; values inside characters or other objects are shown as name.value. Each save keeps its own copy; the Values tab also shows lists.
 = 这些是游戏自身的变量名；角色或其他对象内的值显示为 name.value。每个存档都有自己的副本；“值”标签页也会显示列表。
-
-These are the points behind each stat's rank. The level follows the experience when the game loads it, so change both together.
-= 这些是每项属性等级背后的点数。游戏加载时等级随经验而定，因此请同时修改两者。
 
 Thirst
 = 口渴
@@ -38138,14 +38150,8 @@ Personas
 {0} weapons
 = {0}的武器
 
-Level and experience aren't worked out from each other, so change both. A Persona's skills are the eight it has learned now; the game still teaches it the rest as it levels.
-= 等级和经验值不会互相推算，请两者一起修改。Persona 的技能是它当前学会的八个；升级时游戏会继续教它其余的技能。
-
 The count of each item you can carry, from 0 to 99. Key items are left out.
 = 你可携带的每种物品的数量,0 到 99。关键物品不包含在内。
-
-Yen, level, experience, social stats, the Persona slots in use (level, experience, stats, skills) and the item counts. The matching .binslot file's checksum is updated when you save. Key items are left out.
-= 日元、等级、经验值、社交能力、使用中的 Persona 栏位(等级、经验值、能力值、技能)和物品数量。保存时会更新对应 .binslot 文件的校验和。关键物品不包含在内。
 
 # src/game_ui/stellaris.rs
 

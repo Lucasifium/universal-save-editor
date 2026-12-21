@@ -813,6 +813,21 @@ Only the links you have started are listed. Raising a rank skips its scenes.
 How many of each item you carry, up to 99. Costumes are 0 or 1. Event items are shown, not changed.
 = 各アイテムの所持数（最大 99）。コスチュームは 0 か 1 です。イベントアイテムは表示のみです。
 
+Yen, level, social stats, Social Link ranks, items, Personas and the compendium, and the party's levels, stats and skills. Keep the .binslot file beside it, as saving updates both.
+= 円、レベル、人間パラメータ、コミュのランク、アイテム、ペルソナとペルソナ全書、仲間のレベル・能力値・スキル。.binslot ファイルは同じ場所に置いてください。保存時に両方が更新されます。
+
+Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills.
+= どの枠（空きも可）でもペルソナを選ぶと、そのペルソナ本来のレベル・能力値・スキルで入ります。
+
+Friends who haven't joined yet are listed too. The game may set them again when they join.
+= まだ加入していない仲間も表示されます。加入時にゲームが値を設定し直すことがあります。
+
+Only the links you have started are listed. The ranks the story raises are shown, not changed. Raising a rank skips its scenes.
+= 始まっているコミュだけが表示されます。物語で上がるランクは表示のみです。ランクを上げると、そのイベントは見られません。
+
+Game screen: yen, social stats, Social Link ranks, every item by name, the Personas you carry and the compendium, and each party member's level, stats and skills
+= ゲーム画面: 円、人間パラメータ、コミュのランク、名前つきの全アイテム、所持ペルソナとペルソナ全書、仲間それぞれのレベル・能力値・スキル
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
@@ -11253,9 +11268,6 @@ These are the current amounts; the most a character can have comes from its armo
 
 These are the game's own variable names; values inside characters or other objects are shown as name.value. Each save keeps its own copy; the Values tab also shows lists.
 = ゲーム独自の変数名です。キャラクターなどのオブジェクト内の値はname.valueの形式で表示されます。各セーブに独自のコピーがあり、「値」タブにはリストも表示されます。
-
-These are the points behind each stat's rank. The level follows the experience when the game loads it, so change both together.
-= 各ステータスのランクの元になるポイントです。レベルはゲームの読み込み時に経験値から決まるため、両方を一緒に変更してください。
 
 Thirst
 = 渇き
@@ -38169,14 +38181,8 @@ Personas
 {0} weapons
 = {0}の武器
 
-Level and experience aren't worked out from each other, so change both. A Persona's skills are the eight it has learned now; the game still teaches it the rest as it levels.
-= レベルと経験値は互いに自動計算されないため、両方を変更してください。ペルソナのスキルは現在覚えている8つで、レベルが上がるとゲームが残りを覚えさせます。
-
 The count of each item you can carry, from 0 to 99. Key items are left out.
 = 所持できる各アイテムの数(0〜99)。キーアイテムは含まれません。
-
-Yen, level, experience, social stats, the Persona slots in use (level, experience, stats, skills) and the item counts. The matching .binslot file's checksum is updated when you save. Key items are left out.
-= 円、レベル、経験値、社会ステータス、使用中のペルソナ枠(レベル、経験値、ステータス、スキル)、アイテム数。保存時に対応する.binslotファイルのチェックサムが更新されます。キーアイテムは含まれません。
 
 # src/game_ui/stellaris.rs
 

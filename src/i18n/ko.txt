@@ -813,6 +813,21 @@ Only the links you have started are listed. Raising a rank skips its scenes.
 How many of each item you carry, up to 99. Costumes are 0 or 1. Event items are shown, not changed.
 = 각 아이템의 소지 개수입니다(최대 99). 코스튬은 0 또는 1입니다. 이벤트 아이템은 표시만 됩니다.
 
+Yen, level, social stats, Social Link ranks, items, Personas and the compendium, and the party's levels, stats and skills. Keep the .binslot file beside it, as saving updates both.
+= 엔, 레벨, 사회 능력치, Social Link 랭크, 아이템, 페르소나와 페르소나 전서, 파티의 레벨, 능력치, 스킬. .binslot 파일을 같은 곳에 두세요. 저장하면 둘 다 갱신됩니다.
+
+Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills.
+= 어느 슬롯(빈 슬롯 포함)이든 페르소나를 고르면 고유의 레벨, 능력치, 스킬을 가진 처음 상태로 들어갑니다.
+
+Friends who haven't joined yet are listed too. The game may set them again when they join.
+= 아직 합류하지 않은 친구도 표시됩니다. 합류할 때 게임이 값을 다시 정할 수 있습니다.
+
+Only the links you have started are listed. The ranks the story raises are shown, not changed. Raising a rank skips its scenes.
+= 시작한 링크만 표시됩니다. 이야기로 오르는 랭크는 보여 주기만 합니다. 랭크를 올리면 해당 장면은 건너뜁니다.
+
+Game screen: yen, social stats, Social Link ranks, every item by name, the Personas you carry and the compendium, and each party member's level, stats and skills
+= 게임 화면: 엔, 사회 능력치, Social Link 랭크, 이름으로 표시되는 모든 아이템, 가지고 있는 페르소나와 페르소나 전서, 파티원 각각의 레벨, 능력치, 스킬
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
@@ -11159,9 +11174,6 @@ These are the current amounts; the most a character can have comes from its armo
 
 These are the game's own variable names; values inside characters or other objects are shown as name.value. Each save keeps its own copy; the Values tab also shows lists.
 = 게임 자체의 변수 이름입니다. 캐릭터나 다른 오브젝트 안의 값은 name.value로 표시됩니다. 각 세이브는 자신의 사본을 보관하며, 값 탭에는 목록도 표시됩니다.
-
-These are the points behind each stat's rank. The level follows the experience when the game loads it, so change both together.
-= 각 능력치의 랭크 뒤에 있는 포인트입니다. 레벨은 게임이 불러올 때 경험치를 따르므로 둘을 함께 변경하세요.
 
 Thirst
 = 갈증
@@ -38089,14 +38101,8 @@ Personas
 {0} weapons
 = {0}의 무기
 
-Level and experience aren't worked out from each other, so change both. A Persona's skills are the eight it has learned now; the game still teaches it the rest as it levels.
-= 레벨과 경험치는 서로에게서 계산되지 않으므로 둘 다 바꾸세요. 페르소나의 스킬은 현재 배운 여덟 개이며, 레벨이 오르면 게임이 나머지를 가르쳐 줍니다.
-
 The count of each item you can carry, from 0 to 99. Key items are left out.
 = 소지할 수 있는 각 아이템의 수(0~99). 키 아이템은 제외됩니다.
-
-Yen, level, experience, social stats, the Persona slots in use (level, experience, stats, skills) and the item counts. The matching .binslot file's checksum is updated when you save. Key items are left out.
-= 엔, 레벨, 경험치, 사회 능력치, 사용 중인 페르소나 슬롯(레벨, 경험치, 능력치, 스킬), 아이템 수. 저장할 때 해당 .binslot 파일의 체크섬이 갱신됩니다. 키 아이템은 제외됩니다.
 
 # src/game_ui/stellaris.rs
 

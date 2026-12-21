@@ -3,17 +3,86 @@
 //! 3348 and the five social stats from 3336. The game also keeps an MD5 of each save in
 //! the matching `.binslot` (bytes 0x18–0x27), which is updated when the save is written
 //! (see `formats::companion_files`). The same tool gives the item counts (one byte per item id
-//! from 136) and the twelve Persona slots of 48 bytes from 2700 (Persona id, level, total
-//! experience, eight 16-bit skill ids, five stats); names come from `p4g_tables`.
+//! from 136), the twelve Persona slots of 48 bytes from 2700 (the record of `persona`), the
+//! party members' own Personas (132 bytes each from 3500), the Social Links (16 bytes each from
+//! 6512: who +0, rank +2) and the compendium (a Persona record per number from 9688); names
+//! come from `p4g_tables`.
 
 use super::fields::{Builder, Checksum, Kind};
+use super::p4g_forms::FORMS;
 use super::p4g_tables::{ITEMS, PERSONAS, SKILLS};
+use super::persona::{self, by_id, Kinds, MAX_EXP};
 use crate::tree::TreeDoc;
 use std::collections::HashSet;
 
 const INVENTORY: usize = 136;
 const SLOTS: usize = 2700;
 const PERSONA_SIZE: usize = 48;
+const STOCK: usize = 12;
+/// The party's Personas, in the order of `PARTY`.
+const PARTY_PERSONAS: usize = 3500;
+const PARTY_SIZE: usize = 132;
+const PARTY: [&str; 7] = ["Yosuke", "Chie", "Yukiko", "Rise", "Kanji", "Naoto", "Teddie"];
+const COMPENDIUM: usize = 9688;
+const LINKS: usize = 6512;
+const LINK_SLOTS: usize = 23;
+/// Who each Social Link number is; `false` = the story raises the rank (shown, not changed).
+/// The romantic and the friendly version of a link have a number each.
+const LINK_NAMES: [(u8, &str, bool); 34] = [
+    (1, "Investigation Team (Fool)", false),
+    (2, "Nanako (Justice)", true),
+    (3, "Rise (Lovers)", true),
+    (4, "Rise (Lovers, romance)", true),
+    (5, "Yukiko (Priestess)", true),
+    (6, "Yukiko (Priestess, romance)", true),
+    (7, "Yosuke (Magician)", true),
+    (8, "Dojima (Hierophant)", true),
+    (9, "Sayoko (Devil)", true),
+    (10, "Kanji (Emperor)", true),
+    (11, "Chie (Chariot)", true),
+    (12, "Chie (Chariot, romance)", true),
+    (13, "Fox (Hermit)", true),
+    (14, "Naoto (Fortune)", true),
+    (15, "Naoto (Fortune, romance)", true),
+    (16, "Kou (Strength)", true),
+    (17, "Daisuke (Strength)", true),
+    (18, "Naoki (Hanged Man)", true),
+    (19, "Hisano (Death)", true),
+    (20, "Margaret (Empress)", true),
+    (21, "Ai (Moon)", true),
+    (22, "Ai (Moon, romance)", true),
+    (23, "Shu (Tower)", true),
+    (24, "Teddie (Star)", false),
+    (25, "Yumi (Sun)", true),
+    (26, "Yumi (Sun, romance)", true),
+    (27, "Ayane (Sun)", true),
+    (28, "Ayane (Sun, romance)", true),
+    (29, "Eri (Temperance)", true),
+    (30, "Seekers of Truth (Judgement)", false),
+    (31, "Adachi (Jester)", false),
+    (32, "Adachi (Hunger)", false),
+    (33, "Marie (Aeon)", true),
+    (34, "Marie (Aeon, romance)", true),
+];
+
+/// The experience a carried Persona's level starts at: the sample saves' compendium has 111
+/// Personas still at the level they start with, from 2 to 69, and all agree.
+fn persona_exp(level: i64) -> i64 {
+    if level < 2 { 0 } else { level * level * level * (51_800 - 266 * level) / 10_000 + 10 }
+}
+
+/// The same for the party (their seven records in the sample saves agree) and the protagonist.
+fn party_exp(level: i64) -> i64 {
+    if level < 2 { 0 } else { level * level * level * 196 / 100 + 14 }
+}
+
+fn u16_at(d: &[u8], at: usize) -> u16 {
+    d.get(at..at + 2).map_or(0, |b| u16::from_le_bytes([b[0], b[1]]))
+}
+
+fn persona_name(id: u16) -> Option<&'static str> {
+    PERSONAS.get(usize::from(id)).copied().filter(|n| !n.is_empty())
+}
 
 pub fn looks(d: &[u8]) -> bool {
     if d.len() <= 10_000 {
@@ -28,8 +97,24 @@ pub fn looks(d: &[u8]) -> bool {
     let ends = d.get(16 + 2 * n..18 + 2 * n) == Some(&[0, 0]);
     // The protagonist's level, and the first Persona slot in use with a known Persona.
     let level = d[3290];
-    let persona = u16::from_le_bytes([d[SLOTS + 2], d[SLOTS + 3]]);
-    n > 0 && ends && (1..=99).contains(&level) && d[SLOTS] == 1 && (1..=PERSONAS.len() as u16).contains(&persona)
+    n > 0 && ends && (1..=99).contains(&level) && d[SLOTS] == 1 && (1..=PERSONAS.len() as u16).contains(&u16_at(d, SLOTS + 2))
+}
+
+/// Completes the Personas that were added (`touched`: where values were written): a slot is
+/// marked as in use, and a new compendium entry gets its data.
+fn settle(d: &mut Vec<u8>, touched: &[usize]) {
+    for slot in 0..STOCK {
+        let at = SLOTS + PERSONA_SIZE * slot;
+        if touched.contains(&(at + 2)) && u16_at(d, at + 2) != 0 {
+            d[at] |= 1;
+        }
+    }
+    for f in FORMS {
+        let at = COMPENDIUM + PERSONA_SIZE * (usize::from(f.id) - 1);
+        if touched.contains(&at) && d[at] & 1 == 1 && u16_at(d, at + 2) == 0 {
+            persona::write_form(&mut d[at..at + PERSONA_SIZE], f, persona_exp);
+        }
+    }
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -39,34 +124,49 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     b.ranged(&["Protagonist", "Yen"], 88, Kind::U32, 0, 9_999_999);
     b.ranged(&["Protagonist", "Level"], 3290, Kind::U8, 1, 99);
-    b.ranged(&["Protagonist", "Total experience"], 3348, Kind::U32, 0, 99_999_999);
+    b.ranged(&["Protagonist", "Experience"], 3348, Kind::U32, 0, MAX_EXP);
     for (i, s) in ["Knowledge", "Courage", "Diligence", "Understanding", "Expression"].iter().enumerate() {
         b.ranged(&["Social stats", s], 3336 + 2 * i, Kind::U16, 0, 999);
     }
-    let mut skills: Vec<(String, u64)> = vec![(crate::i18n::tx("None").to_string(), 0)];
-    skills.extend(SKILLS.iter().map(|(id, n)| (n.to_string(), *id as u64)));
-    for i in 0..12 {
+    for (i, who) in PARTY.into_iter().enumerate() {
+        let at = PARTY_PERSONAS + PARTY_SIZE * i;
+        let Some(name) = persona_name(u16_at(d, at + 2)).filter(|_| d[at] == 1) else { continue };
+        b.info(&["Party", who, "Persona"], name);
+        persona::record(&mut b, &["Party", who], at, None, &Kinds { personas: &[], traits: &[], skills: SKILLS, more_skills: &[] });
+    }
+    for i in 0..STOCK {
         let at = SLOTS + i * PERSONA_SIZE;
-        let Some(h) = d.get(at..at + PERSONA_SIZE) else { break };
-        let id = u16::from_le_bytes([h[2], h[3]]) as usize;
-        if h[0] == 0 || id == 0 {
+        let id = u16_at(d, at + 2);
+        // Any Persona of the compendium, or the one that's there.
+        let mut list: Vec<(u16, &str)> = FORMS.iter().map(|f| (f.id, f.name)).collect();
+        if by_id(FORMS, id).is_none() {
+            list.extend(persona_name(id).map(|n| (id, n)));
+        }
+        persona::record(&mut b, &["Personas", &format!("Persona {:02}", i + 1)], at, None, &Kinds { personas: &list, traits: &[], skills: SKILLS, more_skills: &[] });
+    }
+    for f in FORMS {
+        let at = COMPENDIUM + PERSONA_SIZE * (usize::from(f.id) - 1);
+        let Some(rec) = d.get(at..at + PERSONA_SIZE) else { break };
+        let path = ["Compendium", f.name];
+        if rec.iter().all(|&x| x == 0) {
+            b.field(&path, at, Kind::B8);
+        } else {
+            b.info(&path, rec[0] & 1 == 1);
+        }
+    }
+    let mut met = HashSet::new();
+    for slot in 0..LINK_SLOTS {
+        let at = LINKS + 16 * slot;
+        let (who, rank) = (d[at], d[at + 2]);
+        let Some(&(_, name, editable)) = LINK_NAMES.iter().find(|l| l.0 == who) else { continue };
+        // A number seen twice (damaged data) keeps its first slot only.
+        if !met.insert(who) {
             continue;
         }
-        let name = PERSONAS.get(id).copied().filter(|n| !n.is_empty()).unwrap_or("Unknown Persona");
-        let slot = format!("Slot {} {}", i + 1, name);
-        b.ranged(&["Personas", &slot, "Level"], at + 4, Kind::U8, 1, 99);
-        b.ranged(&["Personas", &slot, "Total experience"], at + 8, Kind::U32, 0, 99_999_999);
-        for (k, s) in ["Strength", "Magic", "Endurance", "Agility", "Luck"].iter().enumerate() {
-            b.ranged(&["Personas", &slot, s], at + 28 + k, Kind::U8, 1, 99);
-        }
-        for k in 0..8 {
-            let label = format!("Skill {}", k + 1);
-            let off = at + 12 + 2 * k;
-            if b.pick(&["Personas", &slot, &label], off, Kind::U16, &skills).is_none() {
-                // A skill id this table doesn't know: shown, not editable.
-                let raw = u16::from_le_bytes([d[off], d[off + 1]]);
-                b.info(&["Personas", &slot, &label], format!("#{raw}"));
-            }
+        if editable && (1..=10).contains(&rank) {
+            b.ranged(&["Social links", name], at + 2, Kind::U8, 1, 10);
+        } else {
+            b.info(&["Social links", name], u64::from(rank));
         }
     }
     let mut seen = HashSet::new();
@@ -78,9 +178,23 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let label = if seen.insert((*cat, *name)) { name.to_string() } else { format!("{name} (#{id})") };
         b.ranged(&["Items", cat, &label], at, Kind::U8, 0, 99);
     }
-    Ok(b.finish("Persona 4 Golden save", Checksum::None).with_note(
-        crate::i18n::tx("Yen, level, experience, social stats, the Persona slots in use (level, experience, stats, skills) and the item counts. The matching .binslot file's checksum is updated when you save. Key items are left out."),
-    ))
+    let mut doc = b.finish("Persona 4 Golden save", Checksum::Touched(settle)).with_note(crate::i18n::tx("Yen, level, social stats, Social Link ranks, items, Personas and the compendium, and the party's levels, stats and skills. Keep the .binslot file beside it, as saving updates both."));
+    let mut levels: Vec<(String, persona::Curve)> = vec![("/Protagonist".into(), party_exp)];
+    levels.extend(PARTY.iter().map(|n| (format!("/Party/{n}"), party_exp as persona::Curve)));
+    persona::link(
+        &mut doc,
+        persona::Links {
+            forms: FORMS,
+            exp_key: "Experience",
+            slots: (1..=STOCK).map(|n| format!("/Personas/Persona {n:02}")).collect(),
+            curve: persona_exp,
+            levels,
+            skills: persona::names(SKILLS),
+            traits: Default::default(),
+            original: Default::default(),
+        },
+    );
+    Ok(doc)
 }
 
 #[cfg(test)]
@@ -105,14 +219,15 @@ mod tests {
         let d = sample();
         let mut t = parse(&d).unwrap();
         let s = serde_json::to_string(t.view_and_editable().0).unwrap();
-        assert!(s.contains("Slot 1 Izanagi") && s.contains("\"Agi\""));
+        assert!(s.contains("Izanagi") && s.contains("\"Agi\""));
         let item = ITEMS.iter().find(|(id, _, _)| *id == 769).unwrap();
         t.set(&format!("/Items/{}/{}", item.1, item.2), serde_json::json!(40)).unwrap();
-        t.set("/Personas/Slot 1 Izanagi/Level", serde_json::json!(30)).unwrap();
-        t.set("/Personas/Slot 1 Izanagi/Skill 2", serde_json::json!("Agilao")).unwrap();
+        t.set("/Personas/Persona 01/Level", serde_json::json!(30)).unwrap();
+        t.set("/Personas/Persona 01/Skill 2", serde_json::json!("Agilao")).unwrap();
         let out = t.to_bytes().unwrap();
         assert_eq!(out[INVENTORY + 769], 40);
         assert_eq!(out[SLOTS + 4], 30);
+        assert_eq!(&out[SLOTS + 8..SLOTS + 12], &118_324u32.to_le_bytes());
         assert_eq!(&out[SLOTS + 14..SLOTS + 16], &2u16.to_le_bytes());
         assert_eq!(out.len(), d.len());
     }
@@ -130,6 +245,63 @@ mod tests {
         let mut e = d.clone();
         e[SLOTS] = 0;
         assert!(!looks(&e));
+    }
+
+    /// A new Persona arrives as it starts out, in use and registered; the slot can be emptied
+    /// again. Everybody's level brings its experience, and only links that are started show.
+    #[test]
+    fn a_new_persona_starts_out_complete() {
+        let mut d = sample();
+        d.resize(COMPENDIUM + PERSONA_SIZE * 256, 0);
+        let yosuke = PARTY_PERSONAS;
+        d[yosuke..yosuke + 5].copy_from_slice(&[1, 0, 192, 0, 3]);
+        d[LINKS..LINKS + 3].copy_from_slice(&[7, 0, 1]);
+        d[LINKS + 16..LINKS + 19].copy_from_slice(&[1, 0, 2]);
+        let mut t = parse(&d).unwrap();
+        assert_eq!(t.view["Party"]["Yosuke"]["Persona"], "Jiraiya");
+        assert!(t.view["Party"].get("Chie").is_none());
+        assert_eq!(t.view["Social links"].as_object().unwrap().len(), 2);
+        assert!(!t.editable.contains_key("/Social links/Investigation Team (Fool)"));
+        assert!(t.set("/Personas/Persona 02/Level", 5.into()).is_err());
+        assert!(t.set("/Personas/Persona 02/Persona", "Izanagi".into()).is_err());
+        t.set("/Personas/Persona 02/Persona", "Pixie".into()).unwrap();
+        assert_eq!(t.view["Compendium"]["Pixie"], true);
+        let empty = {
+            let mut t = t.clone();
+            t.set("/Personas/Persona 02/Persona", "None".into()).unwrap();
+            t.set("/Compendium/Pixie", false.into()).unwrap();
+            t.to_bytes().unwrap()
+        };
+        assert_eq!(empty, d);
+        t.set("/Party/Yosuke/Level", 55.into()).unwrap();
+        t.set("/Protagonist/Level", 34.into()).unwrap();
+        t.set("/Social links/Yosuke (Magician)", 10.into()).unwrap();
+        let out = t.to_bytes().unwrap();
+        let pixie = by_id(FORMS, FORMS.iter().find(|f| f.name == "Pixie").unwrap().id).unwrap();
+        let mut rec = [0u8; PERSONA_SIZE];
+        rec[0] = 1;
+        persona::write_form(&mut rec, pixie, persona_exp);
+        assert_eq!(rec[8], 51);
+        assert_eq!(out[SLOTS + PERSONA_SIZE..SLOTS + 2 * PERSONA_SIZE], rec);
+        let at = COMPENDIUM + PERSONA_SIZE * (usize::from(pixie.id) - 1);
+        assert_eq!(out[at..at + PERSONA_SIZE], rec);
+        assert_eq!(&out[yosuke + 8..yosuke + 12], &326_109u32.to_le_bytes());
+        assert_eq!(&out[3348..3352], &77_049u32.to_le_bytes());
+        assert_eq!(out[LINKS + 2], 10);
+        assert_eq!(parse(&out).unwrap().view, t.view);
+    }
+
+    #[test]
+    fn tables_agree() {
+        assert_eq!([2, 20, 46, 69].map(persona_exp), [51, 37_194, 385_110, 1_098_741]);
+        assert_eq!([3, 15, 25, 55].map(party_exp), [66, 6_629, 30_639, 326_109]);
+        assert!(FORMS.windows(2).all(|w| w[0].id < w[1].id));
+        for f in FORMS {
+            assert_eq!(persona_name(f.id), Some(f.name));
+            assert!(f.skills.len() <= 8 && f.skills.iter().all(|s| SKILLS.iter().any(|e| e.0 == *s)), "{}", f.name);
+        }
+        let names: HashSet<_> = FORMS.iter().map(|f| f.name).collect();
+        assert_eq!(names.len(), FORMS.len());
     }
 
     #[test]
@@ -164,6 +336,19 @@ mod tests {
             let mut t = parse(&d).unwrap();
             println!("{}", serde_json::to_string(t.view_and_editable().0).unwrap().chars().take(900).collect::<String>());
             assert_eq!(t.to_bytes().unwrap(), d);
+            // The whole compendium, a Persona for the first empty slot and new levels.
+            for f in FORMS {
+                let _ = t.set(&format!("/Compendium/{}", f.name), true.into());
+            }
+            t.set("/Personas/Persona 02/Persona", "Yoshitsune".into()).unwrap();
+            t.set("/Protagonist/Level", 50.into()).unwrap();
+            t.set("/Party/Naoto/Level", 60.into()).unwrap();
+            t.set("/Party/Yosuke/Skill 8", "Garudyne".into()).unwrap();
+            let out = t.to_bytes().unwrap();
+            assert_eq!(parse(&out).unwrap().view, t.view);
+            if let Ok(to) = std::env::var("P4G_OUT") {
+                std::fs::write(std::path::Path::new(&to).join(std::path::Path::new(f).file_name().unwrap()), out).unwrap();
+            }
         }
     }
 }

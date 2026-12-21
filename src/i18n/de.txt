@@ -813,6 +813,21 @@ Only the links you have started are listed. Raising a rank skips its scenes.
 How many of each item you carry, up to 99. Costumes are 0 or 1. Event items are shown, not changed.
 = Wie viele du von jedem Gegenstand trägst, bis zu 99. Kostüme sind 0 oder 1. Ereignisgegenstände werden nur angezeigt.
 
+Yen, level, social stats, Social Link ranks, items, Personas and the compendium, and the party's levels, stats and skills. Keep the .binslot file beside it, as saving updates both.
+= Yen, Stufe, soziale Werte, Social-Link-Ränge, Gegenstände, Personas und Kompendium sowie Stufen, Werte und Fertigkeiten der Gruppe. Lass die .binslot-Datei daneben liegen, beim Speichern werden beide aktualisiert.
+
+Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills.
+= Wähle für einen Platz eine Persona, auch für leere: Sie kommt in ihrer Anfangsform, mit eigener Stufe, Werten und Fertigkeiten.
+
+Friends who haven't joined yet are listed too. The game may set them again when they join.
+= Freunde, die noch nicht beigetreten sind, stehen auch in der Liste. Das Spiel setzt ihre Werte beim Beitritt vielleicht neu.
+
+Only the links you have started are listed. The ranks the story raises are shown, not changed. Raising a rank skips its scenes.
+= Nur begonnene Links sind aufgeführt. Ränge, die die Geschichte erhöht, werden angezeigt, nicht geändert. Wird ein Rang erhöht, entfallen seine Szenen.
+
+Game screen: yen, social stats, Social Link ranks, every item by name, the Personas you carry and the compendium, and each party member's level, stats and skills
+= Spielansicht: Yen, soziale Werte, Social-Link-Ränge, alle Gegenstände mit Namen, die mitgeführten Personas und das Kompendium sowie Stufe, Werte und Fertigkeiten jedes Gruppenmitglieds
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
@@ -11162,9 +11177,6 @@ These are the current amounts; the most a character can have comes from its armo
 
 These are the game's own variable names; values inside characters or other objects are shown as name.value. Each save keeps its own copy; the Values tab also shows lists.
 = Dies sind die eigenen Variablennamen des Spiels; Werte in Figuren oder anderen Objekten werden als name.value angezeigt. Jeder Spielstand hat seine eigene Kopie; der Tab Werte zeigt auch Listen.
-
-These are the points behind each stat's rank. The level follows the experience when the game loads it, so change both together.
-= Dies sind die Punkte hinter dem Rang jedes Werts. Der Level folgt der Erfahrung, wenn das Spiel ihn lädt, ändern Sie daher beide zusammen.
 
 Thirst
 = Durst
@@ -38088,14 +38100,8 @@ Personas
 {0} weapons
 = Waffen: {0}
 
-Level and experience aren't worked out from each other, so change both. A Persona's skills are the eight it has learned now; the game still teaches it the rest as it levels.
-= Level und Erfahrung werden nicht auseinander berechnet, ändere also beides. Die Fertigkeiten einer Persona sind die acht, die sie gerade gelernt hat; beim Aufsteigen bringt ihr das Spiel den Rest weiter bei.
-
 The count of each item you can carry, from 0 to 99. Key items are left out.
 = Die Anzahl jedes Gegenstands, den du tragen kannst, von 0 bis 99. Schlüsselgegenstände fehlen.
-
-Yen, level, experience, social stats, the Persona slots in use (level, experience, stats, skills) and the item counts. The matching .binslot file's checksum is updated when you save. Key items are left out.
-= Yen, Level, Erfahrung, soziale Werte, die belegten Persona-Plätze (Level, Erfahrung, Werte, Fertigkeiten) und die Gegenstandsanzahlen. Die Prüfsumme der zugehörigen .binslot-Datei wird beim Speichern aktualisiert. Schlüsselgegenstände fehlen.
 
 # src/game_ui/stellaris.rs
 

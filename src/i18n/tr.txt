@@ -813,6 +813,21 @@ Only the links you have started are listed. Raising a rank skips its scenes.
 How many of each item you carry, up to 99. Costumes are 0 or 1. Event items are shown, not changed.
 = Her eşyadan kaç tane taşıdığınız, en fazla 99. Kostümler 0 veya 1'dir. Olay eşyaları yalnızca gösterilir.
 
+Yen, level, social stats, Social Link ranks, items, Personas and the compendium, and the party's levels, stats and skills. Keep the .binslot file beside it, as saving updates both.
+= Yen, seviye, sosyal istatistikler, sosyal bağ dereceleri, eşyalar, Persona'lar ve rehber ile ekibin seviyeleri, istatistikleri ve yetenekleri. .binslot dosyasını yanında tutun; kaydederken ikisi de güncellenir.
+
+Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills.
+= Boş olanlar dahil herhangi bir yuvaya Persona seçin; kendi seviyesi, istatistikleri ve yetenekleriyle başlangıç hâlinde gelir.
+
+Friends who haven't joined yet are listed too. The game may set them again when they join.
+= Henüz katılmamış arkadaşlar da listelenir. Oyun, katıldıklarında değerlerini yeniden belirleyebilir.
+
+Only the links you have started are listed. The ranks the story raises are shown, not changed. Raising a rank skips its scenes.
+= Yalnızca başlattığınız bağlar listelenir. Hikâyenin yükselttiği dereceler gösterilir, değiştirilmez. Dereceyi yükseltmek sahnelerini atlar.
+
+Game screen: yen, social stats, Social Link ranks, every item by name, the Personas you carry and the compendium, and each party member's level, stats and skills
+= Oyun ekranı: yen, sosyal istatistikler, sosyal bağ dereceleri, adıyla her eşya, taşıdığınız Persona'lar ve rehber ile her ekip üyesinin seviyesi, istatistikleri ve yetenekleri
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
@@ -11159,9 +11174,6 @@ These are the current amounts; the most a character can have comes from its armo
 
 These are the game's own variable names; values inside characters or other objects are shown as name.value. Each save keeps its own copy; the Values tab also shows lists.
 = Bunlar oyunun kendi değişken adlarıdır; karakterlerin veya diğer nesnelerin içindeki değerler ad.değer olarak gösterilir. Her kayıt kendi kopyasını tutar; Değerler sekmesi listeleri de gösterir.
-
-These are the points behind each stat's rank. The level follows the experience when the game loads it, so change both together.
-= Bunlar her istatistiğin rütbesinin arkasındaki puanlardır. Seviye, oyun yüklerken deneyimi izler, bu yüzden ikisini birlikte değiştirin.
 
 Thirst
 = Susuzluk
@@ -38087,14 +38099,8 @@ Personas
 {0} weapons
 = {0} silahları
 
-Level and experience aren't worked out from each other, so change both. A Persona's skills are the eight it has learned now; the game still teaches it the rest as it levels.
-= Seviye ve tecrübe birbirinden hesaplanmaz, bu yüzden ikisini de değiştir. Bir Persona'nın becerileri şu an öğrendiği sekiz beceridir; oyun kalanını seviye atladıkça öğretir.
-
 The count of each item you can carry, from 0 to 99. Key items are left out.
 = Taşıyabileceğin her eşyanın sayısı, 0 ile 99 arası. Anahtar eşyalar dahil değildir.
-
-Yen, level, experience, social stats, the Persona slots in use (level, experience, stats, skills) and the item counts. The matching .binslot file's checksum is updated when you save. Key items are left out.
-= Yen, seviye, tecrübe, sosyal istatistikler, kullanımdaki Persona yuvaları (seviye, tecrübe, istatistikler, beceriler) ve eşya sayıları. İlgili .binslot dosyasının sağlama toplamı kaydederken güncellenir. Anahtar eşyalar dahil değildir.
 
 # src/game_ui/stellaris.rs
 

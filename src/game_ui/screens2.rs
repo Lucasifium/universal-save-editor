@@ -2132,7 +2132,7 @@ pub fn p3r(ui: &mut Ui, cx: &mut GameCtx) {
     pages.push("Items".into());
     match super::pages(ui, "p3r_tab", &pages) {
         0 => p3r_party(ui, cx, leader),
-        1 => p3r_personas(ui, cx),
+        1 => persona_stock(ui, cx, "p3r", tr("Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills. DLC Personas are listed once the save has them.")),
         2 => persona_compendium(ui, cx, accent),
         3 if bonds => p3r_bonds(ui, cx),
         _ => p3r_items(ui, cx),
@@ -2157,18 +2157,29 @@ fn p3r_party(ui: &mut Ui, cx: &mut GameCtx, leader: &str) {
     panel(ui, "Skills", |ui| persona_names(ui, cx, "p3r_party_skills", &party, false));
 }
 
-fn p3r_personas(ui: &mut Ui, cx: &mut GameCtx) {
+/// The carried Personas under `/Personas`: level and stats, then who they are and their skills.
+fn persona_stock(ui: &mut Ui, cx: &mut GameCtx, id: &str, note: &str) {
     let (slots, filled) = persona_slots(cx, "/Personas");
     if !filled.is_empty() {
         panel(ui, "Level and stats", |ui| {
-            persona_numbers(ui, cx, "p3r_personas", &filled, false);
+            persona_numbers(ui, cx, &format!("{id}_personas"), &filled, false);
             ui.weak(tr("Setting a level also sets the experience it starts at. Stats stay as they are."));
         });
     }
     panel(ui, "Personas and skills", |ui| {
-        persona_names(ui, cx, "p3r_names", &slots, false);
-        ui.weak(tr("Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills. DLC Personas are listed once the save has them."));
+        persona_names(ui, cx, &format!("{id}_names"), &slots, false);
+        ui.weak(note); // i18n-ok: translated by the caller
     });
+}
+
+fn social_links(ui: &mut Ui, cx: &mut GameCtx, id: &str, note: &str) {
+    let rows: Vec<(String, String)> = keys_of(cx, "/Social links").into_iter().map(|k| (k.clone(), join("/Social links", &k))).collect();
+    if !rows.is_empty() {
+        panel(ui, "Social Links", |ui| {
+            value_rows(ui, cx, id, &rows);
+            ui.weak(note); // i18n-ok: translated by the caller
+        });
+    }
 }
 
 fn p3r_bonds(ui: &mut Ui, cx: &mut GameCtx) {
@@ -2177,13 +2188,7 @@ fn p3r_bonds(ui: &mut Ui, cx: &mut GameCtx) {
         value_rows(ui, cx, "p3r_soc", &rows);
         ui.weak(tr("Points in each stat. The top rank needs 230 in Academics, 100 in Charm and 80 in Courage."));
     });
-    let rows: Vec<(String, String)> = keys_of(cx, "/Social links").into_iter().map(|k| (k.clone(), join("/Social links", &k))).collect();
-    if !rows.is_empty() {
-        panel(ui, "Social Links", |ui| {
-            value_rows(ui, cx, "p3r_links", &rows);
-            ui.weak(tr("Only the links you have started are listed. Raising a rank skips its scenes."));
-        });
-    }
+    social_links(ui, cx, "p3r_links", tr("Only the links you have started are listed. Raising a rank skips its scenes."));
 }
 
 fn p3r_items(ui: &mut Ui, cx: &mut GameCtx) {
@@ -2202,43 +2207,41 @@ pub fn p4g(ui: &mut Ui, cx: &mut GameCtx) {
     hero(ui, accent, "Persona 4 Golden", "Protagonist", |ui| {
         cx.tile(ui, "Yen", "/Protagonist/Yen", accent);
         cx.tile(ui, "Level", "/Protagonist/Level", accent);
-        cx.tile(ui, "Total experience", "/Protagonist/Total experience", accent);
+        cx.tile(ui, "Experience", "/Protagonist/Experience", accent);
     });
+    let pages = ["Party".to_string(), "Personas".into(), "Compendium".into(), "Social Links and stats".into(), "Items".into()];
+    match super::pages(ui, "p4g_tab", &pages) {
+        0 => p4g_party(ui, cx),
+        1 => persona_stock(ui, cx, "p4g", tr("Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills.")),
+        2 => persona_compendium(ui, cx, accent),
+        3 => p4g_bonds(ui, cx),
+        _ => {
+            const ORDER: [&str; 11] = ["Consumables", "Materials", "Skill cards", "Books", "Vegetables", "Fish", "Bugs", "Minerals", "Armor", "Accessories", "Costumes"];
+            persona_items(ui, cx, "p4g_items", &ORDER, tr("The count of each item you can carry, from 0 to 99. Key items are left out."));
+        }
+    }
+}
+
+fn p4g_party(ui: &mut Ui, cx: &mut GameCtx) {
+    let party: Vec<(String, String)> = keys_of(cx, "/Party").into_iter().map(|k| (k.clone(), join("/Party", &k))).collect();
+    if party.is_empty() {
+        return;
+    }
+    panel(ui, "Party", |ui| {
+        persona_numbers(ui, cx, "p4g_party", &party, false);
+        ui.weak(tr("Setting a level also sets the experience it starts at. Stats stay as they are."));
+        ui.weak(tr("Friends who haven't joined yet are listed too. The game may set them again when they join."));
+    });
+    panel(ui, "Skills", |ui| persona_names(ui, cx, "p4g_party_skills", &party, false));
+}
+
+fn p4g_bonds(ui: &mut Ui, cx: &mut GameCtx) {
     panel(ui, "Social stats", |ui| {
         let rows: Vec<(String, String)> = ["Knowledge", "Courage", "Diligence", "Understanding", "Expression"].iter().map(|s| (s.to_string(), join("/Social stats", s))).collect();
         value_rows(ui, cx, "p4g_soc", &rows);
-        ui.weak(tr("These are the points behind each stat's rank. The level follows the experience when the game loads it, so change both together."));
+        ui.weak(tr("Points in each social stat; the game works out the rank from them (0 to 999)."));
     });
-    let slots = keys_of(cx, "/Personas");
-    if !slots.is_empty() {
-        panel(ui, "Personas", |ui| {
-            let i = tabs(ui, "p4g_persona", &slots);
-            let base = join("/Personas", &slots[i]);
-            let stats: Vec<(String, String)> = ["Level", "Total experience", "Strength", "Magic", "Endurance", "Agility", "Luck"].iter().map(|k| (k.to_string(), join(&base, k))).collect();
-            value_rows(ui, cx, "p4g_persona_stats", &stats);
-            let skills: Vec<(String, String)> = (1..=8).map(|n| (format!("Skill {n}"), join(&base, &format!("Skill {n}")))).collect();
-            value_rows(ui, cx, "p4g_persona_skills", &skills);
-            ui.weak(tr("Level and experience aren't worked out from each other, so change both. A Persona's skills are the eight it has learned now; the game still teaches it the rest as it levels."));
-        });
-    }
-    let cats = keys_of(cx, "/Items");
-    if !cats.is_empty() {
-        panel(ui, "Items", |ui| {
-            let labels: Vec<String> = cats
-                .iter()
-                .map(|c| match c.strip_suffix(" weapons") {
-                    Some(who) => trf("{0} weapons", &[&who]),
-                    None => c.clone(),
-                })
-                .collect();
-            let i = tabs(ui, "p4g_item_cat", &labels);
-            let q = filter_box(ui, "p4g_items_q", tr("e.g. potion"));
-            let base = join("/Items", &cats[i]);
-            let rows: Vec<(String, String)> = keys_of(cx, &base).into_iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).map(|k| (k.clone(), join(&base, &k))).collect();
-            egui::ScrollArea::vertical().show_list(ui, ("p4g_items", i), 320.0, |ui| value_rows(ui, cx, "p4g_items_grid", &rows));
-            ui.weak(tr("The count of each item you can carry, from 0 to 99. Key items are left out."));
-        });
-    }
+    social_links(ui, cx, "p4g_links", tr("Only the links you have started are listed. The ranks the story raises are shown, not changed. Raising a rank skips its scenes."));
 }
 
 // ------------------------------------------------------------------ Final Fantasy X-2
@@ -2402,7 +2405,14 @@ fn persona_items(ui: &mut Ui, cx: &mut GameCtx, id: &str, order: &[&str], note: 
     // Keep the game's order of the lists rather than A-Z.
     parts.sort_by_key(|p| order.iter().position(|o| o == p).unwrap_or(order.len()));
     panel(ui, "Items", |ui| {
-        let names: Vec<String> = parts.iter().map(|p| crate::i18n::tr_any(p).to_string()).collect();
+        let names: Vec<String> = parts
+            .iter()
+            .map(|p| match p.strip_suffix(" weapons") {
+                Some("Protagonist") => trf("{0} weapons", &[&tr("Protagonist")]),
+                Some(who) if cx.get(&join("/Party", who)).is_some() => trf("{0} weapons", &[&who]),
+                _ => crate::i18n::tr_any(p).to_string(),
+            })
+            .collect();
         let t = tabs(ui, id, &names);
         let base = join("/Items", &parts[t]);
         let q = filter_box(ui, &format!("{id}_q"), tr("item name"));
