@@ -2,7 +2,7 @@
 //! kept in each part's `SerializedData`, a property list of its own packed into a byte array.
 
 use super::fields::{Builder, Checksum, Kind};
-use super::uprops::{get, int, int_at, text, u32_at, Prop, Props};
+use super::uprops::{get, int, int_at, props4 as props, structs4 as structs, text, u32_at, Prop, Props};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "The Ascent save";
@@ -21,41 +21,6 @@ const SKILLS: [(&str, &str); 8] = [
 
 pub fn looks(d: &[u8]) -> bool {
     d.starts_with(b"GVAS") && super::find_bytes(&d[..d.len().min(16 << 10)], CLASS).is_some()
-}
-
-/// The property list at `at` the way Unreal 4 writes it, up to its closing "None", and where it ends.
-fn props(d: &[u8], mut at: usize) -> Option<(Props, usize)> {
-    let mut out = Props::new();
-    loop {
-        let (name, next) = text(d, at)?;
-        if name == "None" {
-            return Some((out, next));
-        }
-        if name.is_empty() {
-            return None;
-        }
-        let (ty, next) = text(d, next)?;
-        let size = u32_at(d, next)?;
-        let mut from = match ty.as_str() {
-            "StructProperty" => text(d, next + 8)?.1 + 16,
-            "ArrayProperty" | "ByteProperty" | "EnumProperty" | "SetProperty" => text(d, next + 8)?.1,
-            "MapProperty" => text(d, text(d, next + 8)?.1)?.1,
-            "BoolProperty" => next + 9,
-            _ => next + 8,
-        };
-        from += if *d.get(from)? == 0 { 1 } else { 17 };
-        let end = from.checked_add(size).filter(|&e| e <= d.len())?;
-        out.push(Prop { name, ty, at: from, end });
-        at = end;
-    }
-}
-
-/// Where the first element of an array of structs starts, and how many there are.
-fn structs(d: &[u8], p: &Prop) -> Option<(usize, usize)> {
-    let n = u32_at(d, p.at).filter(|&n| p.ty == "ArrayProperty" && n <= p.end - p.at)?;
-    let at = text(d, text(d, p.at + 4)?.1)?.1;
-    let at = text(d, at + 8)?.1 + 17;
-    (at <= p.end).then_some((n, at))
 }
 
 /// The property list packed into one of a character's parts.

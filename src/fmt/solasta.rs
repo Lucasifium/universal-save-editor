@@ -108,7 +108,7 @@ impl Span {
     }
 
     /// One entry of an attribute dictionary.
-    fn attribute(self, d: &[u8], name: &str) -> Option<Attribute> {
+    fn score_of(self, d: &[u8], name: &str) -> Option<Attribute> {
         let all = self.child(d, "Attributes")?;
         let mut at = sized(d, all.from, all.to)?;
         while at < all.to {
@@ -236,18 +236,18 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         let name = unique_key(&names, full.trim());
         names.insert(name.clone(), Value::Null);
         let at = |field| ["Heroes", name.as_str(), field];
-        if let Some(a) = hero.attribute(d, "CharacterLevel") {
+        if let Some(a) = hero.score_of(d, "CharacterLevel") {
             b.info(&at("Level"), a.value);
         }
-        if let Some(a) = hero.attribute(d, "Experience") {
+        if let Some(a) = hero.score_of(d, "Experience") {
             a.show(&mut b, &at("Experience"), 0, a.max);
         }
-        if let (Some(p), Some(a)) = (hero.number(d, "CurrentHitPoints"), hero.attribute(d, "HitPoints")) {
+        if let (Some(p), Some(a)) = (hero.number(d, "CurrentHitPoints"), hero.score_of(d, "HitPoints")) {
             b.ranged(&at("Hit points"), p, Kind::I32, 0, a.value.max(1));
             b.info(&at("Most hit points"), a.value);
         }
         for ability in ABILITIES {
-            if let Some(a) = hero.attribute(d, ability) {
+            if let Some(a) = hero.score_of(d, ability) {
                 a.show_base(&mut b, &at(ability));
             }
         }
@@ -256,7 +256,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
             items(d, bag, 0, &mut found);
         }
         for item in found {
-            let (Some(id), Some(a)) = (item.leaf(d, "ItemDefinition"), item.attribute(d, "ItemStackCount")) else { continue };
+            let (Some(id), Some(a)) = (item.leaf(d, "ItemDefinition"), item.score_of(d, "ItemStackCount")) else { continue };
             let group = if id.starts_with("Ingredient_") { "Ingredients" } else { "Other stacks" };
             let key = unique_key(&stacks, &format!("{} ({first})", readable(&id)));
             stacks.insert(key.clone(), Value::Null);
@@ -295,7 +295,7 @@ mod tests {
         [s(name), sized_up([sized_up(fields.concat()), children.concat()].concat())].concat()
     }
 
-    fn attribute(name: &str, base: i32, current: i32, max: i32, editable: i32) -> Vec<u8> {
+    fn score_of(name: &str, base: i32, current: i32, max: i32, editable: i32) -> Vec<u8> {
         let fields = vec![int("BaseValue", base), int("MinValue", 0), int("MaxEditableValue", editable), int("MaxValue", max), int("CurrentValue", current)];
         let bonus = node("ActiveModifiersItem", vec![field("Operation", &s(if current > 20 { "Force" } else { "Additive" }))], vec![]);
         let bonuses = if base == current { vec![] } else { vec![bonus] };
@@ -303,12 +303,12 @@ mod tests {
     }
 
     fn item(id: &str, count: i32, max: i32) -> Vec<u8> {
-        let children = vec![node("Attributes", vec![int("Count", 1)], vec![attribute("ItemStackCount", count, count, max, 0)]), node("ItemDefinition", vec![], vec![s(id)])];
+        let children = vec![node("Attributes", vec![int("Count", 1)], vec![score_of("ItemStackCount", count, count, max, 0)]), node("ItemDefinition", vec![], vec![s(id)])];
         node("InventorySlotsItem", vec![], vec![node("EquipedItem", vec![int("Guid", 7)], children)])
     }
 
     fn made_up() -> Vec<u8> {
-        let attributes = vec![attribute("Strength", 15, 15, 1000, 20), attribute("Wisdom", 17, 18, 1000, 20), attribute("Charisma", 9, 21, 1000, 20), attribute("Experience", 300, 300, 84999, 0), attribute("HitPoints", 30, 30, 1000, 0)];
+        let attributes = vec![score_of("Strength", 15, 15, 1000, 20), score_of("Wisdom", 17, 18, 1000, 20), score_of("Charisma", 9, 21, 1000, 20), score_of("Experience", 300, 300, 84999, 0), score_of("HitPoints", 30, 30, 1000, 0)];
         let bag = node("CharacterInventory", vec![], vec![item("Ingredient_Enchant_Blood_Gem", 2, 20), item("PotionOfHealing", 1, 20)]);
         let hero = node("RulesetCharacter", vec![field("Name", &s("Ada")), field("SurName", &s("Vale")), int("CurrentHitPoints", 12)], vec![node("Attributes", vec![int("Count", 5)], attributes), bag]);
         let coins = (0..5).map(|n| node("CurrencyAmountsItem", vec![], vec![(n * 10i32).to_le_bytes().to_vec()])).collect();
@@ -337,7 +337,7 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.len(), d.len());
         let hero = party(&out).unwrap().path(&out, &["CharactersList", "CharactersListItem", "RulesetCharacter"]).unwrap();
-        let in_use = |name| hero.attribute(&out, name).unwrap().value;
+        let in_use = |name| hero.score_of(&out, name).unwrap().value;
         assert_eq!([in_use("Strength"), in_use("Wisdom"), in_use("Charisma"), in_use("Experience")], [20, 13, 21, 84999]);
         let again = parse(&out).unwrap();
         assert_eq!(*again.view, *doc.view);

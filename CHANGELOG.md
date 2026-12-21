@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Psychonauts 2: new screen for Psitanium, upgrade points, PSI Cards, keys, Dream Fluffs and pins.
+- MechWarrior 5: Mercenaries: new screen for C-Bills, pilot experience and skill limits, stored weapons and equipment, and faction standing.
+- King's Bounty II: new screen for gold, mana, talent points, scrolls, gear and reserve units.
+- Solasta: Crown of the Magister: new screen for the party's money, experience, hit points, ability scores and ingredients, with a Max crafting materials button.
 - Fable Anniversary: new screen for gold, morality, renown, age and experience.
 - Fable: The Lost Chapters: added the experience left to spend. Edits now go to the hero in the current region; before, a save that had visited more than one region could change an older copy instead.
 - The Witcher: Enhanced Edition: new screen for orens, experience, talents, toxicity, ingredients and food, with a Max crafting materials button.

@@ -615,4 +615,8 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Shadowrun: Dragonfall - Director's Cut", "rpg"),
     ("Shadowrun: Hong Kong", "rpg"),
     ("Fable Anniversary", "rpg"),
+    ("Solasta: Crown of the Magister", "rpg"),
+    ("MechWarrior 5: Mercenaries", "simulation"),
+    ("King's Bounty II", "rpg"),
+    ("Psychonauts 2", "action"),
 ];

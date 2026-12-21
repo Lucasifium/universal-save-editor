@@ -42214,3 +42214,85 @@ Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unit
 Ren'Py persistent data
 = Ortak Ren'Py verileri
 
+# Solasta: Crown of the Magister
+
+<number>.sav, QuickSave or AutoSave from %USERPROFILE%\\AppData\\LocalLow\\Tactical Adventures\\Solasta\\Saves. Ability scores are the ones before race, class and equipment bonuses, and go up to 20. A stack goes up to the most the game puts in one slot. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Tactical Adventures\Solasta\Saves içindeki <numara>.sav, QuickSave ya da AutoSave. Yetenek puanları ırk, sınıf ve ekipman bonuslarından önceki değerlerdir ve 20'ye kadar çıkar. Bir yığın, oyunun tek göze koyduğu en yüksek sayıya kadar çıkar. Önce oyunu kapatın.
+Raises every crafting ingredient the party carries to a full stack: 20 for most, 6 or 10 for a few. The save holds the limit of each one.
+= Grubun taşıdığı her üretim malzemesini tam yığına çıkarır: çoğunda 20, bazılarında 6 ya da 10. Her birinin sınırı kayıtta yazılıdır.
+Platinum
+= Platin
+Electrum
+= Elektrum
+Most hit points
+= En yüksek can puanı
+Other stacks
+= Diğer yığınlar
+
+# MechWarrior 5: Mercenaries, King's Bounty II
+
+<long code>.sav from %LOCALAPPDATA%\\MW5Mercs\\Saved\\SaveGames\\<campaign> (Campaign.json beside it lists which save is which). Weapons and equipment are the ones in cold storage. A pilot stops gaining experience in a skill at 20,000, and a skill can't pass its limit. Close the game first.
+= %LOCALAPPDATA%\MW5Mercs\Saved\SaveGames\<sefer> içindeki <uzun kod>.sav (hangi kaydın hangisi olduğu yanındaki Campaign.json'da yazar). Silahlar ve ekipman depodakilerdir. Bir pilot 20.000'de o beceride deneyim kazanmayı bırakır ve hiçbir beceri sınırını geçmez. Önce oyunu kapatın.
+SaveSlot, AutosaveSlot or QuicksaveSlot files from %LOCALAPPDATA%\\KingsBounty2\\Saved\\SaveGames. Unused talent points, scrolls, gear and the units in reserve can be changed; the army in the field is shown. Item and unit names come from the game's files and can differ a little from the ones on screen. Close the game first.
+= %LOCALAPPDATA%\KingsBounty2\Saved\SaveGames içindeki SaveSlot, AutosaveSlot ya da QuicksaveSlot dosyaları. Boştaki yetenek puanları, parşömenler, ekipman ve yedek birlikler değiştirilebilir; sahadaki ordu yalnızca gösterilir. Adlar oyun dosyalarından gelir ve ekrandakilerden biraz farklı olabilir. Önce oyunu kapatın.
+C-Bills
+= C-Bills
+Pilot experience
+= Pilot deneyimi
+Pilot skill limits
+= Pilot beceri sınırları
+Ballistics
+= Balistik
+Heat management
+= Isı yönetimi
+Faction standing
+= Gruplarla ilişki
+Reserve
+= Yedek
+Scrolls
+= Parşömenler
+Talent points earned
+= Kazanılan yetenek puanı
+
+# Psychonauts 2
+
+Psychonauts2Save files from %LOCALAPPDATA%\\Psychonauts2\\Saved\\SaveGames (_A is the autosave). Your wallet decides how much Psitanium fits: 100 at first, then 1,000 and 5,000. Pin names come from the game's files and can differ from the ones in the shop. Close the game first.
+= %LOCALAPPDATA%\Psychonauts2\Saved\SaveGames içindeki Psychonauts2Save dosyaları (_A otomatik kayıttır). Ne kadar Psitanium sığacağını cüzdan belirler: önce 100, sonra 1.000 ve 5.000. Rozet adları oyun dosyalarından gelir ve mağazadakilerden farklı olabilir. Önce oyunu kapatın.
+Psitanium
+= Psitanium
+Upgrade points
+= Yükseltme puanları
+PSI Cards
+= PSI kartları
+PSI Challenge Cores
+= PSI görev çekirdekleri
+Supply Chest Keys
+= Sandık anahtarları
+Dream Fluffs
+= Rüya pamukları
+Reviving Dream Fluffs
+= Diriltici rüya pamukları
+PSI Challenge Markers
+= PSI görev işaretleri
+Nuggets of Wisdom
+= Bilgelik külçeleri
+Half-A-Minds
+= Yarım zihinler
+Pins
+= Rozetler
+
+# Descriptions
+
+Game screen: the party's money, every hero's experience, hit points and ability scores, and the count of each ingredient and stackable item, with a Max crafting materials button
+= Oyun ekranı: grubun parası, her kahramanın deneyimi, can puanı ve yetenek puanları, her malzemenin ve yığınlanabilir eşyanın sayısı; üretim malzemelerini en yükseğe çıkaran düğmeyle
+Game screen: C-Bills, every pilot's experience and limit in six skills, the weapons and equipment in cold storage, and your standing with each faction
+= Oyun ekranı: C-Bills, her pilotun altı becerideki deneyimi ve sınırı, depodaki silahlar ve ekipman, her grupla ilişkin
+Game screen: gold, mana, talent points, scrolls, gear and the units in reserve, with the army in the field shown
+= Oyun ekranı: altın, mana, yetenek puanları, parşömenler, ekipman ve yedek birlikler; sahadaki ordu gösterilir
+Game screen: Psitanium, upgrade points, PSI Cards and Cores, Supply Chest Keys, Dream Fluffs, and which pins you own
+= Oyun ekranı: Psitanium, yükseltme puanları, PSI kartları ve çekirdekleri, sandık anahtarları, rüya pamukları ve sahip olduğun rozetler
+
+# Psychonauts 2, hero
+
+Raz
+= Raz

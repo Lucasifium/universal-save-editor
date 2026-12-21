@@ -432,6 +432,9 @@ pub mod dw4h;
 pub mod falcom;
 mod falcom_tables;
 pub mod mm7;
+pub mod kbii;
+pub mod mw5;
+pub mod psychonauts2;
 pub mod solasta;
 pub mod witcher1;
 pub mod freelancer;
@@ -1235,6 +1238,21 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if bloodborne::looks(d) {
         if let Ok(t) = bloodborne::parse(d) {
+            return Some(t);
+        }
+    }
+    if kbii::looks(d) {
+        if let Ok(t) = kbii::parse(d) {
+            return Some(t);
+        }
+    }
+    if psychonauts2::looks(d) {
+        if let Ok(t) = psychonauts2::parse(d) {
+            return Some(t);
+        }
+    }
+    if mw5::looks(d) {
+        if let Ok(t) = mw5::parse(d) {
             return Some(t);
         }
     }

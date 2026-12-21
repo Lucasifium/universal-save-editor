@@ -18237,7 +18237,7 @@ Changing story flags and choices can break quests, soft-lock the game or stop it
 = ストーリーフラグや選択を変更すると、クエストが壊れたり、ゲームが進行不能になったり、クリアできなくなったりすることがあります。実験的な機能として扱い、セーブを最後まで進められる保証はありませんので、理解した上でのみ使用してください。元に戻せるよう、先にバックアップを取ってください（バックアップ › セーブ管理を開く で復元できます）。保存時には元のファイルも自動的にバックアップされます。
 
 Level and difficulty here are what the load screen shows. Gold, experience, talent points and the inventory are kept in the game's compressed database inside this save, which can't be edited yet.
-= ここでのレベルと難易度はロード画面に表示される値です。ゴールド、経験値、才能ポイント、インベントリはこのセーブ内のゲームの圧縮データベースに保存されており、まだ編集できません。
+= ここでのレベルと難易度はロード画面に表示される値です。ゴールド、経験値、タレントポイント、インベントリはこのセーブ内のゲームの圧縮データベースに保存されており、まだ編集できません。
 
 Click a flag to turn it on or off. These are the game's own story records: changing one doesn't replay the scene behind it, and flags that contradict each other (alive and dead, two romances) can confuse later scenes, so change few at a time and keep the backup.
 = フラグをクリックするとオン／オフを切り替えられます。これらはゲーム自身のストーリー記録です。変更しても該当シーンは再生されず、矛盾するフラグ（生存と死亡、二重の恋愛など）は後のシーンを混乱させることがあるため、一度に変更する数は少なくし、バックアップを残してください。
@@ -39749,7 +39749,7 @@ Hit points can be set from 1 to the maximum, which follows from class, level and
 # data/games: single-player and cloud-slot screens
 
 <name>.save from Documents\\Barotrauma\\Saves (single player). The campaign's money, levels passed, reputation with each faction, and your crew's experience, salary, talent points and skills. The file holds the submarine as well; it is kept as it is. Close the game first.
-= Documents\Barotrauma\Saves（シングルプレイ）の <name>.save。キャンペーンの資金、クリアしたレベル、各勢力との評判、そしてクルーの経験値、給与、才能ポイント、スキルを編集できます。ファイルには潜水艦も含まれますが、そのまま保持されます。先にゲームを終了してください。
+= Documents\Barotrauma\Saves（シングルプレイ）の <name>.save。キャンペーンの資金、クリアしたレベル、各勢力との評判、そしてクルーの経験値、給与、タレントポイント、スキルを編集できます。ファイルには潜水艦も含まれますが、そのまま保持されます。先にゲームを終了してください。
 
 A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam Cloud holds). The company's cash, fans, research points, staff limit and level. Close the game first.
 = Game Dev Tycoon の単独のセーブスロット（Steam クラウドが保持するコピー）。会社の資金、ファン、研究ポイント、スタッフ上限、レベル。先にゲームを終了してください。
@@ -42364,3 +42364,85 @@ Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unit
 Ren'Py persistent data
 = Ren'Pyの共有データ
 
+# Solasta: Crown of the Magister
+
+<number>.sav, QuickSave or AutoSave from %USERPROFILE%\\AppData\\LocalLow\\Tactical Adventures\\Solasta\\Saves. Ability scores are the ones before race, class and equipment bonuses, and go up to 20. A stack goes up to the most the game puts in one slot. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Tactical Adventures\Solasta\Saves の <番号>.sav、QuickSave、AutoSave。能力値は種族・クラス・装備のボーナスを加える前の値で、20 までです。スタックはゲームが1枠に入れる上限までです。先にゲームを終了してください。
+Raises every crafting ingredient the party carries to a full stack: 20 for most, 6 or 10 for a few. The save holds the limit of each one.
+= パーティが持つ製作素材をすべて満杯のスタックにします。ほとんどは 20、一部は 6 か 10 です。上限はセーブに入っています。
+Platinum
+= プラチナ
+Electrum
+= エレクトラム
+Most hit points
+= 最大ヒットポイント
+Other stacks
+= その他のスタック
+
+# MechWarrior 5: Mercenaries, King's Bounty II
+
+<long code>.sav from %LOCALAPPDATA%\\MW5Mercs\\Saved\\SaveGames\\<campaign> (Campaign.json beside it lists which save is which). Weapons and equipment are the ones in cold storage. A pilot stops gaining experience in a skill at 20,000, and a skill can't pass its limit. Close the game first.
+= %LOCALAPPDATA%\MW5Mercs\Saved\SaveGames\<キャンペーン> の <長いコード>.sav(どのセーブかは隣の Campaign.json に書かれています)。武器と装備は倉庫にあるものです。各スキルの経験値は 20,000 で止まり、スキルは上限を超えません。先にゲームを終了してください。
+SaveSlot, AutosaveSlot or QuicksaveSlot files from %LOCALAPPDATA%\\KingsBounty2\\Saved\\SaveGames. Unused talent points, scrolls, gear and the units in reserve can be changed; the army in the field is shown. Item and unit names come from the game's files and can differ a little from the ones on screen. Close the game first.
+= %LOCALAPPDATA%\KingsBounty2\Saved\SaveGames の SaveSlot、AutosaveSlot、QuicksaveSlot ファイル。未使用のタレントポイント、巻物、装備、予備の部隊を変更できます。出陣中の軍隊は表示のみです。名前はゲームのファイルのもので、画面上と少し違うことがあります。先にゲームを終了してください。
+C-Bills
+= Cビル
+Pilot experience
+= パイロットの経験値
+Pilot skill limits
+= パイロットのスキル上限
+Ballistics
+= 実弾
+Heat management
+= 放熱管理
+Faction standing
+= 勢力との関係
+Reserve
+= 予備
+Scrolls
+= 巻物
+Talent points earned
+= 獲得したタレントポイント
+
+# Psychonauts 2
+
+Psychonauts2Save files from %LOCALAPPDATA%\\Psychonauts2\\Saved\\SaveGames (_A is the autosave). Your wallet decides how much Psitanium fits: 100 at first, then 1,000 and 5,000. Pin names come from the game's files and can differ from the ones in the shop. Close the game first.
+= %LOCALAPPDATA%\Psychonauts2\Saved\SaveGames の Psychonauts2Save ファイル(_A はオートセーブ)。持てるサイタニウムは財布で決まり、最初は 100、次に 1,000、5,000 です。ピンの名前はゲームのファイルのもので、店の表示と違うことがあります。先にゲームを終了してください。
+Psitanium
+= サイタニウム
+Upgrade points
+= 強化ポイント
+PSI Cards
+= PSIカード
+PSI Challenge Cores
+= PSIチャレンジコア
+Supply Chest Keys
+= 補給箱の鍵
+Dream Fluffs
+= ドリームフラフ
+Reviving Dream Fluffs
+= 復活ドリームフラフ
+PSI Challenge Markers
+= PSIチャレンジマーカー
+Nuggets of Wisdom
+= 知恵のかけら
+Half-A-Minds
+= 半分の心
+Pins
+= ピン
+
+# Descriptions
+
+Game screen: the party's money, every hero's experience, hit points and ability scores, and the count of each ingredient and stackable item, with a Max crafting materials button
+= ゲーム画面: パーティの所持金、各ヒーローの経験値・ヒットポイント・能力値、素材とスタックできるアイテムの数。クラフト素材を最大にするボタンつき
+Game screen: C-Bills, every pilot's experience and limit in six skills, the weapons and equipment in cold storage, and your standing with each faction
+= ゲーム画面: Cビル、各パイロットの6つのスキルの経験値と上限、倉庫の武器と装備、各勢力との関係
+Game screen: gold, mana, talent points, scrolls, gear and the units in reserve, with the army in the field shown
+= ゲーム画面: ゴールド、マナ、タレントポイント、巻物、装備、予備の部隊。出陣中の軍隊は表示のみ
+Game screen: Psitanium, upgrade points, PSI Cards and Cores, Supply Chest Keys, Dream Fluffs, and which pins you own
+= ゲーム画面: サイタニウム、強化ポイント、PSIカードとコア、補給箱の鍵、ドリームフラフ、持っているピン
+
+# Psychonauts 2, hero
+
+Raz
+= ラズ

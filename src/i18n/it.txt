@@ -42377,3 +42377,85 @@ Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unit
 Ren'Py persistent data
 = Dati condivisi di Ren'Py
 
+# Solasta: Crown of the Magister
+
+<number>.sav, QuickSave or AutoSave from %USERPROFILE%\\AppData\\LocalLow\\Tactical Adventures\\Solasta\\Saves. Ability scores are the ones before race, class and equipment bonuses, and go up to 20. A stack goes up to the most the game puts in one slot. Close the game first.
+= <numero>.sav, QuickSave o AutoSave da %USERPROFILE%\AppData\LocalLow\Tactical Adventures\Solasta\Saves. Le caratteristiche sono quelle prima dei bonus di razza, classe ed equipaggiamento e arrivano a 20. Una pila arriva al massimo che il gioco mette in uno spazio. Chiudi prima il gioco.
+Raises every crafting ingredient the party carries to a full stack: 20 for most, 6 or 10 for a few. The save holds the limit of each one.
+= Porta ogni ingrediente da creazione del gruppo a una pila piena: 20 per la maggior parte, 6 o 10 per alcuni. Il salvataggio contiene il limite di ciascuno.
+Platinum
+= Platino
+Electrum
+= Electrum
+Most hit points
+= Punti ferita massimi
+Other stacks
+= Altre pile
+
+# MechWarrior 5: Mercenaries, King's Bounty II
+
+<long code>.sav from %LOCALAPPDATA%\\MW5Mercs\\Saved\\SaveGames\\<campaign> (Campaign.json beside it lists which save is which). Weapons and equipment are the ones in cold storage. A pilot stops gaining experience in a skill at 20,000, and a skill can't pass its limit. Close the game first.
+= <codice lungo>.sav da %LOCALAPPDATA%\MW5Mercs\Saved\SaveGames\<campagna> (Campaign.json, accanto, indica quale salvataggio è quale). Armi ed equipaggiamento sono quelli in magazzino. A 20.000 un pilota smette di guadagnare esperienza in un'abilità, e nessuna supera il suo limite. Chiudi prima il gioco.
+SaveSlot, AutosaveSlot or QuicksaveSlot files from %LOCALAPPDATA%\\KingsBounty2\\Saved\\SaveGames. Unused talent points, scrolls, gear and the units in reserve can be changed; the army in the field is shown. Item and unit names come from the game's files and can differ a little from the ones on screen. Close the game first.
+= File SaveSlot, AutosaveSlot o QuicksaveSlot da %LOCALAPPDATA%\KingsBounty2\Saved\SaveGames. Si possono cambiare i punti talento liberi, le pergamene, l'equipaggiamento e le unità di riserva; l'esercito in campo è solo mostrato. I nomi vengono dai file del gioco e possono differire un po' da quelli a schermo. Chiudi prima il gioco.
+C-Bills
+= C-Bills
+Pilot experience
+= Esperienza dei piloti
+Pilot skill limits
+= Limiti di abilità dei piloti
+Ballistics
+= Balistica
+Heat management
+= Gestione del calore
+Faction standing
+= Reputazione con le fazioni
+Reserve
+= Riserva
+Scrolls
+= Pergamene
+Talent points earned
+= Punti talento ottenuti
+
+# Psychonauts 2
+
+Psychonauts2Save files from %LOCALAPPDATA%\\Psychonauts2\\Saved\\SaveGames (_A is the autosave). Your wallet decides how much Psitanium fits: 100 at first, then 1,000 and 5,000. Pin names come from the game's files and can differ from the ones in the shop. Close the game first.
+= File Psychonauts2Save da %LOCALAPPDATA%\Psychonauts2\Saved\SaveGames (_A è il salvataggio automatico). Il portafoglio decide quanto psitanio ci sta: 100 all'inizio, poi 1.000 e 5.000. I nomi delle spille vengono dai file del gioco e possono differire da quelli del negozio. Chiudi prima il gioco.
+Psitanium
+= Psitanio
+Upgrade points
+= Punti potenziamento
+PSI Cards
+= Carte PSI
+PSI Challenge Cores
+= Nuclei sfida PSI
+Supply Chest Keys
+= Chiavi dei forzieri
+Dream Fluffs
+= Fiocchi onirici
+Reviving Dream Fluffs
+= Fiocchi onirici rianimanti
+PSI Challenge Markers
+= Segnalini sfida PSI
+Nuggets of Wisdom
+= Pepite di saggezza
+Half-A-Minds
+= Mezze menti
+Pins
+= Spille
+
+# Descriptions
+
+Game screen: the party's money, every hero's experience, hit points and ability scores, and the count of each ingredient and stackable item, with a Max crafting materials button
+= Schermata di gioco: il denaro del gruppo, l'esperienza, i punti ferita e le caratteristiche di ogni eroe, e la quantità di ogni ingrediente e oggetto impilabile, con un pulsante per portare al massimo i materiali di creazione
+Game screen: C-Bills, every pilot's experience and limit in six skills, the weapons and equipment in cold storage, and your standing with each faction
+= Schermata di gioco: C-Bills, l'esperienza e il limite di ogni pilota in sei abilità, le armi e l'equipaggiamento in magazzino e la tua reputazione con ogni fazione
+Game screen: gold, mana, talent points, scrolls, gear and the units in reserve, with the army in the field shown
+= Schermata di gioco: oro, mana, punti talento, pergamene, equipaggiamento e unità di riserva; l'esercito in campo è mostrato
+Game screen: Psitanium, upgrade points, PSI Cards and Cores, Supply Chest Keys, Dream Fluffs, and which pins you own
+= Schermata di gioco: psitanio, punti potenziamento, carte e nuclei PSI, chiavi dei forzieri, fiocchi onirici e quali spille possiedi
+
+# Psychonauts 2, hero
+
+Raz
+= Raz

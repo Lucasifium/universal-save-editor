@@ -42208,3 +42208,85 @@ Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unit
 Ren'Py persistent data
 = Ren'Py 共享数据
 
+# Solasta: Crown of the Magister
+
+<number>.sav, QuickSave or AutoSave from %USERPROFILE%\\AppData\\LocalLow\\Tactical Adventures\\Solasta\\Saves. Ability scores are the ones before race, class and equipment bonuses, and go up to 20. A stack goes up to the most the game puts in one slot. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Tactical Adventures\Solasta\Saves 中的 <编号>.sav、QuickSave 或 AutoSave。属性值是未计入种族、职业和装备加成的数值，最高 20。一叠最多为游戏单格的上限。请先关闭游戏。
+Raises every crafting ingredient the party carries to a full stack: 20 for most, 6 or 10 for a few. The save holds the limit of each one.
+= 把队伍携带的每种制作材料补满一叠：大多数为 20，少数为 6 或 10。每种的上限都写在存档里。
+Platinum
+= 铂金
+Electrum
+= 琥珀金
+Most hit points
+= 最大生命值
+Other stacks
+= 其他堆叠物品
+
+# MechWarrior 5: Mercenaries, King's Bounty II
+
+<long code>.sav from %LOCALAPPDATA%\\MW5Mercs\\Saved\\SaveGames\\<campaign> (Campaign.json beside it lists which save is which). Weapons and equipment are the ones in cold storage. A pilot stops gaining experience in a skill at 20,000, and a skill can't pass its limit. Close the game first.
+= %LOCALAPPDATA%\MW5Mercs\Saved\SaveGames\<战役> 中的 <长代码>.sav（旁边的 Campaign.json 写明了各存档的对应关系）。武器和装备是仓库里的。单项技能的经验到 20,000 就不再增加，技能也不会超过其上限。请先关闭游戏。
+SaveSlot, AutosaveSlot or QuicksaveSlot files from %LOCALAPPDATA%\\KingsBounty2\\Saved\\SaveGames. Unused talent points, scrolls, gear and the units in reserve can be changed; the army in the field is shown. Item and unit names come from the game's files and can differ a little from the ones on screen. Close the game first.
+= %LOCALAPPDATA%\KingsBounty2\Saved\SaveGames 中的 SaveSlot、AutosaveSlot 或 QuicksaveSlot 文件。可以修改未使用的天赋点、卷轴、装备和预备部队；出战的军队只作显示。名称来自游戏文件，可能与游戏内略有不同。请先关闭游戏。
+C-Bills
+= C-Bills
+Pilot experience
+= 驾驶员经验
+Pilot skill limits
+= 驾驶员技能上限
+Ballistics
+= 实弹
+Heat management
+= 热量管理
+Faction standing
+= 阵营声望
+Reserve
+= 预备
+Scrolls
+= 卷轴
+Talent points earned
+= 已获得的天赋点
+
+# Psychonauts 2
+
+Psychonauts2Save files from %LOCALAPPDATA%\\Psychonauts2\\Saved\\SaveGames (_A is the autosave). Your wallet decides how much Psitanium fits: 100 at first, then 1,000 and 5,000. Pin names come from the game's files and can differ from the ones in the shop. Close the game first.
+= %LOCALAPPDATA%\Psychonauts2\Saved\SaveGames 中的 Psychonauts2Save 文件（_A 是自动存档）。钱包决定能装多少 Psitanium：最初 100，之后 1,000 和 5,000。徽章名称来自游戏文件，可能与商店里的不同。请先关闭游戏。
+Psitanium
+= Psitanium
+Upgrade points
+= 升级点数
+PSI Cards
+= PSI 卡
+PSI Challenge Cores
+= PSI 挑战核心
+Supply Chest Keys
+= 补给箱钥匙
+Dream Fluffs
+= 梦之绒
+Reviving Dream Fluffs
+= 复活梦之绒
+PSI Challenge Markers
+= PSI 挑战标记
+Nuggets of Wisdom
+= 智慧金块
+Half-A-Minds
+= 半个心智
+Pins
+= 徽章
+
+# Descriptions
+
+Game screen: the party's money, every hero's experience, hit points and ability scores, and the count of each ingredient and stackable item, with a Max crafting materials button
+= 游戏界面：队伍的金钱，每位英雄的经验、生命值和属性值，以及每种材料和可堆叠物品的数量，带有制作材料全满按钮
+Game screen: C-Bills, every pilot's experience and limit in six skills, the weapons and equipment in cold storage, and your standing with each faction
+= 游戏界面：C-Bills、每名驾驶员六项技能的经验和上限、仓库里的武器和装备，以及各阵营的声望
+Game screen: gold, mana, talent points, scrolls, gear and the units in reserve, with the army in the field shown
+= 游戏界面：金币、法力、天赋点、卷轴、装备和预备部队，并显示出战的军队
+Game screen: Psitanium, upgrade points, PSI Cards and Cores, Supply Chest Keys, Dream Fluffs, and which pins you own
+= 游戏界面：Psitanium、升级点数、PSI 卡和核心、补给箱钥匙、梦之绒，以及拥有哪些徽章
+
+# Psychonauts 2, hero
+
+Raz
+= Raz
