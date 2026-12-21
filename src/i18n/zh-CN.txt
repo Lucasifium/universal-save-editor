@@ -747,6 +747,23 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜索驱动器
 
+# src/game_ui/simple/specs/part_02.rs (The Forest)
+
+Fullness (%)
+= 饱腹度 (%)
+
+Thirst (%)
+= 口渴 (%)
+
+Flashlight battery
+= 手电筒电量
+
+The __RESUME__ file of a single-player or multiplayer slot. Set an amount under Add items to carry something new; story items aren't listed.
+= 单人或多人存档位中的 __RESUME__ 文件。在“添加物品”下设置数量即可携带新物品；剧情物品未列出。
+
+Game screen: health, stamina, energy, fullness, thirst, sanity and strength, every item the player carries with the game's own limit, more than 80 tools, weapons, foods and materials to add, and a Max crafting materials button
+= 游戏界面：生命值、耐力、精力、饱腹度、口渴、理智和力量，玩家携带的每件物品及游戏自身上限，可添加的 80 多种工具、武器、食物和材料，以及制作材料最大化按钮
+
 # src/game_ui/survival.rs (Subnautica)
 
 Add one
@@ -11601,9 +11618,6 @@ The Steam version's save (a text key, then base64 of raw-deflated JSON; both han
 
 The Vigilante
 = The Vigilante
-
-The __RESUME__ file of a single-player or multiplayer slot. The inventory holds what the player carries; the game's own limit for each item is stored with it (Max amount, -1 for no limit).
-= 单人或多人槽位的 __RESUME__ 文件。物品栏包含玩家携带的物品；每件物品的游戏自身上限一并存储(Max amount,-1 表示无上限)。
 
 The character's name, level and location are shown as the game recorded them; the values below can be edited.
 = 角色的名称、等级和位置按游戏记录原样显示；下方的值可以编辑。
@@ -28023,9 +28037,6 @@ Game screen: every faction's treasury, yours first, with a button to fill it. Th
 
 Game screen: every file in the flash with its coins, each party member's level, experience, HP/PP, base stats and items, and the Djinn per element (give one to a character, set it or put it on standby, or take it away); in Golden Sun, the story choices the password carries into The Lost Age; checksums kept right.
 = 游戏界面：闪存中的每个文件及其硬币、每位队伍成员的等级、经验、HP/PP、基础属性和物品，以及每种元素的 Djinn（可分配给角色、设为装备或待命，或收回）；在 Golden Sun 中，还有密码带入 The Lost Age 的剧情选择；校验和保持正确。
-
-Game screen: every item the player carries with its amount and the game's stored limit, with a Max crafting materials button that raises the plain materials to those limits. Only the amounts change; the rest of the save stays byte for byte. Checked on public saves
-= 游戏界面：玩家携带的每件物品及其数量和游戏中存储的上限，并带有“制作材料拉满”按钮，可将普通材料补至这些上限。只有数量会改变；存档的其余部分保持逐字节不变。已在公开存档上检查
 
 Game screen: every party member's level, experience, attributes, skills and free points, and each inventory (rubles are the Money item). The save's gzip packing is opened and closed for you. Checked on a public save
 = 游戏界面：每位队伍成员的等级、经验、属性、技能和未分配点数，以及每个物品栏（卢布即 Money 物品）。存档的 gzip 压缩会为你解开并重新压缩。已在公开存档上检查

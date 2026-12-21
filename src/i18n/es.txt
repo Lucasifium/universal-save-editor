@@ -747,6 +747,23 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Buscar de nuevo en las unidades
 
+# src/game_ui/simple/specs/part_02.rs (The Forest)
+
+Fullness (%)
+= Saciedad (%)
+
+Thirst (%)
+= Sed (%)
+
+Flashlight battery
+= Batería de la linterna
+
+The __RESUME__ file of a single-player or multiplayer slot. Set an amount under Add items to carry something new; story items aren't listed.
+= El archivo __RESUME__ de una partida de un jugador o multijugador. Pon una cantidad en Añadir objetos para llevar algo nuevo; los objetos de la historia no aparecen.
+
+Game screen: health, stamina, energy, fullness, thirst, sanity and strength, every item the player carries with the game's own limit, more than 80 tools, weapons, foods and materials to add, and a Max crafting materials button
+= Pantalla del juego: salud, resistencia, energía, saciedad, sed, cordura y fuerza, cada objeto que lleva el jugador con el límite del propio juego, más de 80 herramientas, armas, alimentos y materiales para añadir y un botón para maximizar los materiales de fabricación
+
 # src/game_ui/survival.rs (Subnautica)
 
 Add one
@@ -11607,9 +11624,6 @@ The Steam version's save (a text key, then base64 of raw-deflated JSON; both han
 
 The Vigilante
 = The Vigilante
-
-The __RESUME__ file of a single-player or multiplayer slot. The inventory holds what the player carries; the game's own limit for each item is stored with it (Max amount, -1 for no limit).
-= El archivo __RESUME__ de una ranura de un jugador o multijugador. El inventario contiene lo que lleva el jugador; el límite del juego para cada objeto se guarda con él (Max amount, -1 para sin límite).
 
 The character's name, level and location are shown as the game recorded them; the values below can be edited.
 = El nombre, el nivel y la ubicación del personaje se muestran tal como los registró el juego; los valores de abajo se pueden editar.
@@ -28030,9 +28044,6 @@ Game screen: every faction's treasury, yours first, with a button to fill it. Th
 
 Game screen: every file in the flash with its coins, each party member's level, experience, HP/PP, base stats and items, and the Djinn per element (give one to a character, set it or put it on standby, or take it away); in Golden Sun, the story choices the password carries into The Lost Age; checksums kept right.
 = Pantalla del juego: cada archivo de la memoria flash con sus monedas, el nivel, experiencia, HP/PP, estadísticas base y objetos de cada miembro del grupo, y los Djinn por elemento (dárselo a un personaje, fijarlo o ponerlo en espera, o quitarlo); en Golden Sun, las decisiones de la historia que la contraseña lleva a The Lost Age; sumas de verificación correctas.
-
-Game screen: every item the player carries with its amount and the game's stored limit, with a Max crafting materials button that raises the plain materials to those limits. Only the amounts change; the rest of the save stays byte for byte. Checked on public saves
-= Pantalla del juego: cada objeto que lleva el jugador con su cantidad y el límite guardado por el juego, con un botón «Materiales de fabricación al máximo» que sube los materiales simples hasta esos límites. Solo cambian las cantidades; el resto de la partida queda byte por byte igual. Comprobado con partidas públicas
 
 Game screen: every party member's level, experience, attributes, skills and free points, and each inventory (rubles are the Money item). The save's gzip packing is opened and closed for you. Checked on a public save
 = Pantalla del juego: el nivel, experiencia, atributos, habilidades y puntos libres de cada miembro del grupo, y cada inventario (los rublos son el objeto Money). El empaquetado gzip de la partida se abre y se cierra por usted. Comprobado con una partida pública

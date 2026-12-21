@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- The Forest: set health, thirst, sanity, strength and the other needs, and add tools, weapons, food and materials by name.
 - Subnautica: open scene-objects.bin to set health, food, water and oxygen, charge your batteries, add materials and supplies to the inventory and learn blueprints.
 - Stardew Valley: click a backpack slot to add, swap or remove an item by name (version 1.6).
 - Terraria characters: set the finished angler quests and the golf score.
