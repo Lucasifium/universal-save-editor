@@ -373,7 +373,7 @@ Stellar Blade	sample	public fixture from the StellarBlade-save-converter reposit
 Stoneshard	none	no public save found
 Stranded Deep	sample	public save from a save-sharing site
 Streets of Rogue	sample	public fixture from the Rogue_Save_Editor_UnlockTool repository
-Subnautica	sample	public 100% save from a save-sharing site (only gameinfo.json is edited)
+Subnautica	sample	public 100% save from a save-sharing site (gameinfo.json, scene-objects.bin)
 Subnautica 2	none	no public save found
 Super Kirby Clash	sample	public sample save from the savegame-editors repository (MIT)
 Super Mario 64	sample	public fixture from the game-tools-collection repository

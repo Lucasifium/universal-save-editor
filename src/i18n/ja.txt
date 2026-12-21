@@ -747,6 +747,65 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# src/game_ui/survival.rs (Subnautica)
+
+Add one
+= 1個追加
+
+Batteries
+= バッテリー
+
+Charge all batteries
+= すべてのバッテリーを充電
+
+Every battery is full.
+= すべて満充電です。
+
+Every blueprint is learned.
+= すべての設計図を習得済みです。
+
+Fill the free cells
+= 空きマスを埋める
+
+Fills the battery in every tool you carry.
+= 持っている道具のバッテリーをすべて満タンにします。
+
+Filter blueprints…
+= 設計図を絞り込む…
+
+Learn all blueprints
+= すべての設計図を習得
+
+Learns every blueprint in the list.
+= 一覧の設計図をすべて習得します。
+
+Items can't be added here: the size of something you carry isn't known.
+= ここにはアイテムを追加できません。持ち物の中に大きさの分からないものがあります。
+
+Materials and supplies can be changed into each other. Tools, equipment and anything tied to the story stay as they are.
+= 素材と消耗品は互いに変更できます。道具、装備、ストーリーに関わるものはそのままです。
+
+The Neptune rocket and other story blueprints aren't listed.
+= ネプチューンロケットなどストーリーの設計図は一覧にありません。
+
+{0} of {1} cells free
+= 空きマス {0} / {1}
+
+{0} of {1} learned
+= 習得済み {0} / {1}
+
+{0} items carried
+= 所持品 {0}個
+
+Health, food, the inventory and blueprints are in scene-objects.bin next to this file.
+= 体力、食料、持ち物、設計図は、このファイルの隣にある scene-objects.bin に入っています。
+
+Game screen: health, food, water and oxygen, battery charge, the inventory with 41 materials and supplies to add by name, over 100 blueprints and the game mode
+= ゲーム画面: 体力、食料、水、酸素、バッテリー残量、名前で追加できる41種類の素材と消耗品を含む持ち物、100以上の設計図、ゲームモード
+
+Game screen: health, food, water and oxygen, battery charge and the game mode
+= ゲーム画面: 体力、食料、水、酸素、バッテリー残量、ゲームモード
+
 # src/fmt/bethesda.rs, src/game_ui/dashboards.rs
 
 Gold, skills and the number of each carried item can be changed.
@@ -7722,9 +7781,6 @@ Inventory (item id: count)
 
 Inventory and storage
 = インベントリと保管庫
-
-Inventory, health and blueprints are in global-objects.bin next to this file, which isn't editable yet.
-= インベントリ、体力、設計図はこのファイルと同じ場所のglobal-objects.binにあり、まだ編集できません。
 
 Invincible
 = 無敵
@@ -29138,8 +29194,8 @@ game0.sav (game1.sav … one per slot)
 game_data.sav (one per slot folder, with caption.sav and the screenshot)
 = game_data.sav (スロットフォルダーごとに 1 つ。caption.sav とスクリーンショット付き)
 
-gameinfo.json (game mode)
-= gameinfo.json (ゲームモード)
+scene-objects.bin (the player), gameinfo.json (game mode)
+= scene-objects.bin (プレイヤー)、gameinfo.json (ゲームモード)
 
 gameplay slot files
 = ゲームプレイのスロットファイル

@@ -487,6 +487,7 @@ pub mod sqlite;
 #[cfg(not(target_arch = "wasm32"))]
 pub mod gdt;
 pub mod starbound;
+pub mod subnautica;
 pub mod terraria;
 pub mod terraria_world;
 pub mod tomlf;
@@ -1899,6 +1900,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if wasteland3::looks(d) {
         if let Ok(t) = wasteland3::parse(d) {
+            return Some(t);
+        }
+    }
+    if subnautica::looks(d) {
+        if let Ok(t) = subnautica::parse(d) {
             return Some(t);
         }
     }

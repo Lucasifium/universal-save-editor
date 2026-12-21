@@ -747,6 +747,65 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Cerca di nuovo nei dischi
 
+# src/game_ui/survival.rs (Subnautica)
+
+Add one
+= Aggiungi uno
+
+Batteries
+= Batterie
+
+Charge all batteries
+= Carica tutte le batterie
+
+Every battery is full.
+= Tutte le batterie sono cariche.
+
+Every blueprint is learned.
+= Tutti i progetti sono stati appresi.
+
+Fill the free cells
+= Riempi le caselle libere
+
+Fills the battery in every tool you carry.
+= Ricarica la batteria di ogni strumento che porti.
+
+Filter blueprints…
+= Filtra i progetti…
+
+Learn all blueprints
+= Impara tutti i progetti
+
+Learns every blueprint in the list.
+= Impara tutti i progetti dell'elenco.
+
+Items can't be added here: the size of something you carry isn't known.
+= Qui non si possono aggiungere oggetti: non si conosce la dimensione di qualcosa che porti.
+
+Materials and supplies can be changed into each other. Tools, equipment and anything tied to the story stay as they are.
+= Materiali e provviste si possono scambiare tra loro. Strumenti, equipaggiamento e tutto ciò che riguarda la storia restano come sono.
+
+The Neptune rocket and other story blueprints aren't listed.
+= Il razzo Neptune e gli altri progetti della storia non sono elencati.
+
+{0} of {1} cells free
+= {0} caselle libere su {1}
+
+{0} of {1} learned
+= {0} appresi su {1}
+
+{0} items carried
+= {0} oggetti trasportati
+
+Health, food, the inventory and blueprints are in scene-objects.bin next to this file.
+= Salute, cibo, inventario e progetti sono in scene-objects.bin, accanto a questo file.
+
+Game screen: health, food, water and oxygen, battery charge, the inventory with 41 materials and supplies to add by name, over 100 blueprints and the game mode
+= Schermata del gioco: salute, cibo, acqua e ossigeno, carica delle batterie, l'inventario con 41 materiali e provviste da aggiungere per nome, oltre 100 progetti e la modalità di gioco
+
+Game screen: health, food, water and oxygen, battery charge and the game mode
+= Schermata del gioco: salute, cibo, acqua e ossigeno, carica delle batterie e la modalità di gioco
+
 # src/fmt/bethesda.rs, src/game_ui/dashboards.rs
 
 Gold, skills and the number of each carried item can be changed.
@@ -7706,9 +7765,6 @@ Inventory (item id: count)
 
 Inventory and storage
 = Inventario e deposito
-
-Inventory, health and blueprints are in global-objects.bin next to this file, which isn't editable yet.
-= Inventario, salute e progetti sono in global-objects.bin accanto a questo file, che per ora non è modificabile.
 
 Invincible
 = Invincibile
@@ -29047,8 +29103,8 @@ game0.sav (game1.sav … one per slot)
 game_data.sav (one per slot folder, with caption.sav and the screenshot)
 = game_data.sav (uno per cartella di slot, con caption.sav e lo screenshot)
 
-gameinfo.json (game mode)
-= gameinfo.json (modalità di gioco)
+scene-objects.bin (the player), gameinfo.json (game mode)
+= scene-objects.bin (il giocatore), gameinfo.json (modalità di gioco)
 
 gameplay slot files
 = file di slot di gioco

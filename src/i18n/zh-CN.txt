@@ -747,6 +747,65 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜索驱动器
 
+# src/game_ui/survival.rs (Subnautica)
+
+Add one
+= 添加一个
+
+Batteries
+= 电池
+
+Charge all batteries
+= 充满所有电池
+
+Every battery is full.
+= 所有电池都已充满。
+
+Every blueprint is learned.
+= 所有蓝图都已学会。
+
+Fill the free cells
+= 填满空格
+
+Fills the battery in every tool you carry.
+= 把携带的每件工具的电池充满。
+
+Filter blueprints…
+= 筛选蓝图…
+
+Learn all blueprints
+= 学会所有蓝图
+
+Learns every blueprint in the list.
+= 学会列表中的所有蓝图。
+
+Items can't be added here: the size of something you carry isn't known.
+= 无法在此添加物品：你携带的某件物品大小未知。
+
+Materials and supplies can be changed into each other. Tools, equipment and anything tied to the story stay as they are.
+= 材料和补给可以互相更换。工具、装备以及与剧情有关的物品保持不变。
+
+The Neptune rocket and other story blueprints aren't listed.
+= 海王星火箭和其他剧情蓝图未列出。
+
+{0} of {1} cells free
+= 空格 {0} / {1}
+
+{0} of {1} learned
+= 已学会 {0} / {1}
+
+{0} items carried
+= 携带 {0} 件物品
+
+Health, food, the inventory and blueprints are in scene-objects.bin next to this file.
+= 生命值、食物、物品栏和蓝图都在此文件旁边的 scene-objects.bin 中。
+
+Game screen: health, food, water and oxygen, battery charge, the inventory with 41 materials and supplies to add by name, over 100 blueprints and the game mode
+= 游戏界面：生命值、食物、水和氧气，电池电量，物品栏（可按名称添加 41 种材料和补给），100 多个蓝图以及游戏模式
+
+Game screen: health, food, water and oxygen, battery charge and the game mode
+= 游戏界面：生命值、食物、水和氧气，电池电量以及游戏模式
+
 # src/fmt/bethesda.rs, src/game_ui/dashboards.rs
 
 Gold, skills and the number of each carried item can be changed.
@@ -7715,9 +7774,6 @@ Inventory (item id: count)
 
 Inventory and storage
 = 物品栏和仓库
-
-Inventory, health and blueprints are in global-objects.bin next to this file, which isn't editable yet.
-= 物品栏、生命值和蓝图位于此文件旁的 global-objects.bin 中，暂不可编辑。
 
 Invincible
 = 无敌
@@ -29111,8 +29167,8 @@ game0.sav (game1.sav … one per slot)
 game_data.sav (one per slot folder, with caption.sav and the screenshot)
 = game_data.sav（每个存档位文件夹一个，附带 caption.sav 和截图）
 
-gameinfo.json (game mode)
-= gameinfo.json（游戏模式）
+scene-objects.bin (the player), gameinfo.json (game mode)
+= scene-objects.bin（玩家）、gameinfo.json（游戏模式）
 
 gameplay slot files
 = 游戏进度存档位文件

@@ -747,6 +747,65 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# src/game_ui/survival.rs (Subnautica)
+
+Add one
+= 하나 추가
+
+Batteries
+= 배터리
+
+Charge all batteries
+= 모든 배터리 충전
+
+Every battery is full.
+= 모든 배터리가 가득 찼습니다.
+
+Every blueprint is learned.
+= 모든 설계도를 배웠습니다.
+
+Fill the free cells
+= 빈 칸 채우기
+
+Fills the battery in every tool you carry.
+= 가지고 있는 모든 도구의 배터리를 가득 채웁니다.
+
+Filter blueprints…
+= 설계도 필터…
+
+Learn all blueprints
+= 모든 설계도 배우기
+
+Learns every blueprint in the list.
+= 목록의 모든 설계도를 배웁니다.
+
+Items can't be added here: the size of something you carry isn't known.
+= 여기에는 아이템을 추가할 수 없습니다. 가지고 있는 물건 중 크기를 알 수 없는 것이 있습니다.
+
+Materials and supplies can be changed into each other. Tools, equipment and anything tied to the story stay as they are.
+= 재료와 보급품은 서로 바꿀 수 있습니다. 도구, 장비, 스토리와 관련된 것은 그대로 둡니다.
+
+The Neptune rocket and other story blueprints aren't listed.
+= 넵튠 로켓과 다른 스토리 설계도는 목록에 없습니다.
+
+{0} of {1} cells free
+= 빈 칸 {0} / {1}
+
+{0} of {1} learned
+= 배움 {0} / {1}
+
+{0} items carried
+= 소지품 {0}개
+
+Health, food, the inventory and blueprints are in scene-objects.bin next to this file.
+= 체력, 음식, 소지품, 설계도는 이 파일 옆의 scene-objects.bin에 있습니다.
+
+Game screen: health, food, water and oxygen, battery charge, the inventory with 41 materials and supplies to add by name, over 100 blueprints and the game mode
+= 게임 화면: 체력, 음식, 물, 산소, 배터리 충전량, 이름으로 추가할 수 있는 재료와 보급품 41종이 있는 소지품, 100개가 넘는 설계도, 게임 모드
+
+Game screen: health, food, water and oxygen, battery charge and the game mode
+= 게임 화면: 체력, 음식, 물, 산소, 배터리 충전량, 게임 모드
+
 # src/fmt/bethesda.rs, src/game_ui/dashboards.rs
 
 Gold, skills and the number of each carried item can be changed.
@@ -7706,9 +7765,6 @@ Inventory (item id: count)
 
 Inventory and storage
 = 인벤토리와 보관함
-
-Inventory, health and blueprints are in global-objects.bin next to this file, which isn't editable yet.
-= 인벤토리, 체력, 설계도는 이 파일 옆의 global-objects.bin에 있으며, 아직 편집할 수 없습니다.
 
 Invincible
 = 무적
@@ -29047,8 +29103,8 @@ game0.sav (game1.sav … one per slot)
 game_data.sav (one per slot folder, with caption.sav and the screenshot)
 = game_data.sav (슬롯 폴더당 하나, caption.sav와 스크린샷 포함)
 
-gameinfo.json (game mode)
-= gameinfo.json (게임 모드)
+scene-objects.bin (the player), gameinfo.json (game mode)
+= scene-objects.bin (플레이어), gameinfo.json (게임 모드)
 
 gameplay slot files
 = 게임플레이 슬롯 파일

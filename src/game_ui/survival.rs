@@ -439,6 +439,110 @@ fn valheim_unlocks(ui: &mut Ui, cx: &mut GameCtx) {
     });
 }
 
+/// Subnautica's `scene-objects.bin`: the player.
+pub fn subnautica(ui: &mut Ui, cx: &mut GameCtx) {
+    let accent = Color32::from_rgb(40, 160, 190);
+    let bag = keys(cx, "/Inventory");
+    // Only the first game's blueprints are listed.
+    let title = if cx.get("/Blueprints").is_some() { "Subnautica" } else { "Subnautica: Below Zero" };
+    hero(ui, accent, title, &trf("{0} items carried", &[&bag.len()]), |ui| {
+        for k in [tx("Health"), tx("Food"), tx("Water"), tx("Oxygen")] {
+            cx.tile(ui, k, &join("/Player", k), accent);
+        }
+    });
+    let batteries = keys(cx, "/Batteries");
+    if !batteries.is_empty() {
+        panel(ui, "Batteries", |ui| {
+            let names: Vec<String> = batteries.iter().map(|k| cx.text(&format!("/Batteries/{k}/In")).unwrap_or_default()).collect();
+            let rows: Vec<(&str, String, f32)> = batteries.iter().zip(&names).map(|(k, n)| (n.as_str(), format!("/Batteries/{k}/Charge"), 90.0)).collect();
+            cx.value_grid(ui, "sn_batteries", &rows);
+        });
+        let low: Vec<(String, i64)> = batteries
+            .iter()
+            .filter_map(|k| Some((format!("/Batteries/{k}/Charge"), cx.int(&format!("/Batteries/{k}/Capacity"))?)))
+            .filter(|(p, full)| cx.num(p).is_some_and(|n| n < *full as f64))
+            .collect();
+        if super::quick_action(ui, tr("Charge all batteries"), tr("Fills the battery in every tool you carry."), !low.is_empty(), tr("Every battery is full.")) {
+            low.into_iter().for_each(|(p, full)| cx.set(&p, Value::from(full as f64)));
+        }
+    }
+    subnautica_bag(ui, cx, &bag);
+    subnautica_blueprints(ui, cx);
+}
+
+/// What the player carries: a material can be turned into another, and free cells take new ones.
+fn subnautica_bag(ui: &mut Ui, cx: &mut GameCtx, bag: &[String]) {
+    use crate::fmt::subnautica::{CELLS, EMPTY};
+    let cells: Vec<String> = keys(cx, "/New items").iter().map(|k| join("/New items", k)).collect();
+    let (used, open): (Vec<String>, Vec<String>) = cells.iter().cloned().partition(|p| cx.text(p).is_some_and(|t| t != EMPTY));
+    panel(ui, "Inventory", |ui| {
+        if let Some(first) = cells.first() {
+            ui.label(trf("{0} of {1} cells free", &[&open.len(), &CELLS]));
+            let names = cx.tree.and_then(|t| t.choices(first)).unwrap_or_default();
+            let id = ui.id().with("sn_add");
+            let picked = ui.data(|d| d.get_temp::<String>(id)).unwrap_or_else(|| "Titanium".into());
+            ui.horizontal_wrapped(|ui| {
+                if let Some(Value::String(v)) = crate::widgets::choice_editor_named(ui, "sn_add", &picked, names.get(1..).unwrap_or_default(), 200.0, tr("Item")) {
+                    ui.data_mut(|d| d.insert_temp(id, v));
+                }
+                ui.add_enabled_ui(!open.is_empty(), |ui| {
+                    if ui.button(tr("Add one")).clicked() {
+                        cx.set(&open[0], picked.clone().into());
+                    }
+                    if ui.button(tr("Fill the free cells")).clicked() {
+                        open.iter().for_each(|p| cx.set(p, picked.clone().into()));
+                    }
+                });
+            });
+        } else if !bag.is_empty() {
+            ui.weak(tr("Items can't be added here: the size of something you carry isn't known."));
+        }
+        ui.add_space(4.0);
+        let held: Vec<String> = bag.iter().map(|k| format!("/Inventory/{k}/Item")).chain(used).collect();
+        egui::ScrollArea::vertical().show_list(ui, "sn_bag", 420.0, |ui| {
+            columns(ui, 240.0, held.len(), |ui, i| {
+                if cx.can_edit(&held[i]) {
+                    cx.editor_named(ui, &held[i], 220.0, tr("Item"));
+                } else {
+                    ui.label(crate::i18n::tr_any(&cx.text(&held[i]).unwrap_or_default()));
+                }
+            });
+        });
+        ui.weak(tr("Materials and supplies can be changed into each other. Tools, equipment and anything tied to the story stay as they are."));
+    });
+}
+
+fn subnautica_blueprints(ui: &mut Ui, cx: &mut GameCtx) {
+    use crate::fmt::subnautica::LEARNED;
+    let names = keys(cx, "/Blueprints");
+    if names.is_empty() {
+        return;
+    }
+    let knows = |cx: &GameCtx, n: &str| cx.text(&join("/Blueprints", n)).is_some_and(|t| t == LEARNED);
+    let left: Vec<String> = names.iter().filter(|n| !knows(cx, n)).cloned().collect();
+    panel(ui, "Blueprints", |ui| {
+        ui.label(trf("{0} of {1} learned", &[&(names.len() - left.len()), &names.len()]));
+        let query = filter(ui, "sn_blueprints", tr("Filter blueprints…"));
+        let shown: Vec<&String> = names.iter().filter(|n| query.is_empty() || n.to_lowercase().contains(&query)).collect();
+        egui::ScrollArea::vertical().show_list(ui, "sn_blueprint_list", 360.0, |ui| {
+            columns(ui, 260.0, shown.len(), |ui, i| {
+                let p = join("/Blueprints", shown[i]);
+                let mut on = knows(cx, shown[i]);
+                ui.add_enabled_ui(cx.can_edit(&p), |ui| {
+                    if crate::widgets::checkbox(ui, &mut on, shown[i]).changed() {
+                        let v = if on { LEARNED.into() } else { cx.baseline.pointer(&p).cloned().unwrap_or_default() };
+                        cx.set(&p, v);
+                    }
+                });
+            });
+        });
+        ui.weak(tr("The Neptune rocket and other story blueprints aren't listed."));
+    });
+    if super::quick_action(ui, tr("Learn all blueprints"), tr("Learns every blueprint in the list."), !left.is_empty(), tr("Every blueprint is learned.")) {
+        left.iter().for_each(|n| cx.set(&join("/Blueprints", n), LEARNED.into()));
+    }
+}
+
 /// The save keys skills by number ("Skill 250"); this gives the name the game shows.
 /// Numbers from consolelogreece/wasteland-3-save-editor (MIT), `js/metaData.js`.
 fn wasteland3_skill(key: &str) -> String {

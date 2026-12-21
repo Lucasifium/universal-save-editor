@@ -747,6 +747,65 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# src/game_ui/survival.rs (Subnautica)
+
+Add one
+= Bir tane ekle
+
+Batteries
+= Piller
+
+Charge all batteries
+= Tüm pilleri şarj et
+
+Every battery is full.
+= Tüm piller dolu.
+
+Every blueprint is learned.
+= Tüm planlar öğrenildi.
+
+Fill the free cells
+= Boş hücreleri doldur
+
+Fills the battery in every tool you carry.
+= Taşıdığınız her aletin pilini doldurur.
+
+Filter blueprints…
+= Planları filtrele…
+
+Learn all blueprints
+= Tüm planları öğren
+
+Learns every blueprint in the list.
+= Listedeki tüm planları öğrenir.
+
+Items can't be added here: the size of something you carry isn't known.
+= Buraya eşya eklenemez: taşıdığınız bir şeyin boyutu bilinmiyor.
+
+Materials and supplies can be changed into each other. Tools, equipment and anything tied to the story stay as they are.
+= Malzemeler ve erzak birbiriyle değiştirilebilir. Aletler, ekipman ve hikâyeyle ilgili her şey olduğu gibi kalır.
+
+The Neptune rocket and other story blueprints aren't listed.
+= Neptune roketi ve diğer hikâye planları listede yer almaz.
+
+{0} of {1} cells free
+= {1} hücrenin {0} tanesi boş
+
+{0} of {1} learned
+= {1} plandan {0} tanesi öğrenildi
+
+{0} items carried
+= Taşınan eşya: {0}
+
+Health, food, the inventory and blueprints are in scene-objects.bin next to this file.
+= Sağlık, yiyecek, envanter ve planlar bu dosyanın yanındaki scene-objects.bin içindedir.
+
+Game screen: health, food, water and oxygen, battery charge, the inventory with 41 materials and supplies to add by name, over 100 blueprints and the game mode
+= Oyun ekranı: sağlık, yiyecek, su ve oksijen, pil şarjı, adıyla eklenebilen 41 malzeme ve erzakla envanter, 100'den fazla plan ve oyun modu
+
+Game screen: health, food, water and oxygen, battery charge and the game mode
+= Oyun ekranı: sağlık, yiyecek, su ve oksijen, pil şarjı ve oyun modu
+
 # src/fmt/bethesda.rs, src/game_ui/dashboards.rs
 
 Gold, skills and the number of each carried item can be changed.
@@ -7706,9 +7765,6 @@ Inventory (item id: count)
 
 Inventory and storage
 = Envanter ve depo
-
-Inventory, health and blueprints are in global-objects.bin next to this file, which isn't editable yet.
-= Envanter, sağlık ve planlar bu dosyanın yanındaki global-objects.bin içindedir; bu dosya henüz düzenlenemez.
 
 Invincible
 = Yenilmez
@@ -29047,8 +29103,8 @@ game0.sav (game1.sav … one per slot)
 game_data.sav (one per slot folder, with caption.sav and the screenshot)
 = game_data.sav (yuva klasörü başına bir tane, caption.sav ve ekran görüntüsüyle)
 
-gameinfo.json (game mode)
-= gameinfo.json (oyun modu)
+scene-objects.bin (the player), gameinfo.json (game mode)
+= scene-objects.bin (oyuncu), gameinfo.json (oyun modu)
 
 gameplay slot files
 = oyun yuvası dosyaları

@@ -747,6 +747,65 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# src/game_ui/survival.rs (Subnautica)
+
+Add one
+= Добавить один
+
+Batteries
+= Батареи
+
+Charge all batteries
+= Зарядить все батареи
+
+Every battery is full.
+= Все батареи заряжены.
+
+Every blueprint is learned.
+= Все чертежи изучены.
+
+Fill the free cells
+= Заполнить свободные ячейки
+
+Fills the battery in every tool you carry.
+= Полностью заряжает батарею каждого инструмента, который вы несёте.
+
+Filter blueprints…
+= Фильтр чертежей…
+
+Learn all blueprints
+= Изучить все чертежи
+
+Learns every blueprint in the list.
+= Изучает все чертежи из списка.
+
+Items can't be added here: the size of something you carry isn't known.
+= Сюда нельзя добавить предметы: размер одного из ваших предметов неизвестен.
+
+Materials and supplies can be changed into each other. Tools, equipment and anything tied to the story stay as they are.
+= Материалы и припасы можно менять друг на друга. Инструменты, снаряжение и всё, что связано с сюжетом, остаётся как есть.
+
+The Neptune rocket and other story blueprints aren't listed.
+= Ракета «Нептун» и другие сюжетные чертежи в список не входят.
+
+{0} of {1} cells free
+= Свободно ячеек: {0} из {1}
+
+{0} of {1} learned
+= Изучено: {0} из {1}
+
+{0} items carried
+= Предметов при себе: {0}
+
+Health, food, the inventory and blueprints are in scene-objects.bin next to this file.
+= Здоровье, еда, инвентарь и чертежи хранятся в файле scene-objects.bin рядом с этим.
+
+Game screen: health, food, water and oxygen, battery charge, the inventory with 41 materials and supplies to add by name, over 100 blueprints and the game mode
+= Экран игры: здоровье, еда, вода и кислород, заряд батарей, инвентарь с 41 материалом и припасом для добавления по названию, более 100 чертежей и режим игры
+
+Game screen: health, food, water and oxygen, battery charge and the game mode
+= Экран игры: здоровье, еда, вода и кислород, заряд батарей и режим игры
+
 # src/fmt/bethesda.rs, src/game_ui/dashboards.rs
 
 Gold, skills and the number of each carried item can be changed.
@@ -7706,9 +7765,6 @@ Inventory (item id: count)
 
 Inventory and storage
 = Инвентарь и хранилище
-
-Inventory, health and blueprints are in global-objects.bin next to this file, which isn't editable yet.
-= Инвентарь, здоровье и чертежи находятся в global-objects.bin рядом с этим файлом; его пока нельзя редактировать.
 
 Invincible
 = Неуязвимость
@@ -29047,8 +29103,8 @@ game0.sav (game1.sav … one per slot)
 game_data.sav (one per slot folder, with caption.sav and the screenshot)
 = game_data.sav (по одному в папке каждого слота, вместе с caption.sav и скриншотом)
 
-gameinfo.json (game mode)
-= gameinfo.json (режим игры)
+scene-objects.bin (the player), gameinfo.json (game mode)
+= scene-objects.bin (игрок), gameinfo.json (режим игры)
 
 gameplay slot files
 = файлы игровых слотов

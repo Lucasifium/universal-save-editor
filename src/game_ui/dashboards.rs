@@ -1756,7 +1756,7 @@ pub fn subnautica(ui: &mut Ui, cx: &mut GameCtx) {
                 }
             }
         });
-        ui.weak(tr("Inventory, health and blueprints are in global-objects.bin next to this file, which isn't editable yet."));
+        ui.weak(tr("Health, food, the inventory and blueprints are in scene-objects.bin next to this file."));
     });
 }
 

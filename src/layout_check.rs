@@ -331,6 +331,7 @@ pub(crate) fn samples() -> Vec<(Vec<u8>, &'static str)> {
         (dragonage::tests::sample(), "save.das"),
         (infinity::tests::sample(), "BALDUR.gam"),
         (xcom2::tests::sample(), "save_1"),
+        (subnautica::tests::sample(), "scene-objects.bin"),
         (valheim::tests::synthetic(37), "hero.fch"),
         (valheim::tests::synthetic_packed(), "hero.fch"),
         (luabins::tests::hades2_sample(), "Profile1.sav"),
