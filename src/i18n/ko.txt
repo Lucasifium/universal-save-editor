@@ -747,6 +747,125 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# src/game_ui/cult.rs
+
+Unknown ({0})
+= 알 수 없음 ({0})
+
+Add an item…
+= 아이템 추가…
+
+e.g. bone
+= 예: 뼈
+
+An added item starts at 1: type the amount you want. Story items, meals and the weapons of quests are only shown when the save already has them.
+= 추가한 아이템은 1개로 시작하니 원하는 수량을 입력하세요. 스토리 아이템, 요리, 퀘스트 무기는 세이브에 이미 있을 때만 표시됩니다.
+
+Loyalty
+= 충성심
+
+Life expectancy
+= 기대 수명
+
+Exhaustion
+= 탈진
+
+Starvation
+= 굶주림
+
+Dissent
+= 반항심
+
+Feed, rest and heal everyone
+= 모두 먹이고 쉬게 하고 치료하기
+
+Fills every follower's food and rest and clears illness, exhaustion and starvation.
+= 모든 추종자의 음식과 휴식을 채우고 질병, 탈진, 굶주림을 없앱니다.
+
+Fill everyone's loyalty
+= 모두의 충성심 채우기
+
+Fills every follower's loyalty bar, so each can level up at the next talk.
+= 모든 추종자의 충성심 막대를 채워 다음 대화 때 레벨을 올릴 수 있게 합니다.
+
+Loyalty fills from 0 to 100, then the follower is ready to level up. A follower past their life expectancy can die of old age.
+= 충성심은 0에서 100까지 차고, 가득 차면 추종자의 레벨을 올릴 수 있습니다. 기대 수명을 넘긴 추종자는 노환으로 죽을 수 있습니다.
+
+Remove {0}
+= {0} 제거
+
+Add a trait…
+= 특성 추가…
+
+Work and Worship
+= 노동과 숭배
+
+Possessions
+= 소유물
+
+Sustenance
+= 식량
+
+Afterlife
+= 사후 세계
+
+Law and Order
+= 법과 질서
+
+Sins
+= 죄악
+
+Both
+= 둘 다
+
+Declared doctrines
+= 선포한 교리
+
+Not declared yet
+= 아직 선포하지 않음
+
+Swap a doctrine you have declared for the other one of its pair. The ritual, building or trait it brings is swapped with it.
+= 선포한 교리를 짝이 되는 다른 교리로 바꿉니다. 교리가 주는 의식, 건물, 특성도 함께 바뀝니다.
+
+Tarot cards
+= 타로 카드
+
+Curses
+= 저주
+
+Fleeces
+= 플리스
+
+Follower forms
+= 추종자 모습
+
+Comes from the story, a boss, an event or an expansion: shown only.
+= 스토리, 보스, 이벤트 또는 확장팩에서 얻는 것으로, 표시만 됩니다.
+
+Being worn: take it off in the game first.
+= 착용 중입니다. 먼저 게임에서 벗으세요.
+
+The only one left: the game needs at least one.
+= 마지막 하나입니다. 게임에는 적어도 하나가 필요합니다.
+
+Adds the ones you don't have yet. What comes from the story, a boss, an event or an expansion you don't have is left out.
+= 아직 없는 것을 추가합니다. 스토리, 보스, 이벤트 또는 없는 확장팩에서 얻는 것은 제외됩니다.
+
+A ticked entry is unlocked. Unticking a weapon or a curse keeps it from turning up on a crusade.
+= 체크된 항목은 해금된 것입니다. 무기나 저주의 체크를 풀면 성전에서 나오지 않습니다.
+
+Cult name
+= 교단 이름
+
+Sins level
+= 죄악 레벨
+
+Game screen: level, hearts and fervour, the cult's name, faith and levels, every item by name with new ones added, each follower's level, loyalty, needs and traits, a swap for each doctrine you declared, and tarot cards, relics, weapons, curses, fleeces, outfits and follower forms to unlock. Opens the encrypted slots of version 1.5 and later and the older JSON ones
+= 게임 화면: 레벨, 하트와 열정, 교단의 이름, 믿음, 레벨, 이름으로 표시되는 모든 아이템과 새 아이템 추가, 추종자별 레벨, 충성심, 욕구, 특성, 선포한 교리 바꾸기, 그리고 해금할 수 있는 타로 카드, 유물, 무기, 저주, 플리스, 의상, 추종자 모습. 버전 1.5 이후의 암호화된 세이브와 이전 JSON 세이브를 엽니다
+
+slot_0.mp, slot_1.mp … (slot_0.json before version 1.5)
+= slot_0.mp, slot_1.mp … (버전 1.5 이전은 slot_0.json)
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
@@ -27840,9 +27959,6 @@ Game screen: how many episodes of each of the three games are unlocked, the volu
 Game screen: level and experience (to 40), skill points, gold (to 2 billion), moon orbs (to 16,000), Lost Souls, the six hero stats (1 to 30), the chaos level up to the highest unlocked, and ammo; gear is listed (slot, favourite/junk), not edited. The profile (profile.sav): Skeleton Keys, Myth Rank, bank and lost loot SDUs, and unlocking every cosmetic. Encrypted again on save.
 = 게임 화면: 레벨과 경험치(40까지), 스킬 포인트, 골드(20억까지), 문 오브(16,000까지), 잃어버린 영혼, 영웅 능력치 6종(1~30), 해금된 최고 단계까지의 카오스 단계, 탄약. 장비는 나열만 하며(슬롯, 즐겨찾기/잡동사니) 편집하지 않습니다. 프로필(profile.sav): 해골 열쇠, 신화 등급, 은행과 분실물 SDU, 모든 치장품 해금. 저장할 때 다시 암호화합니다.
 
-Game screen: level, XP, hearts and fervour, cult faith, level and doctrine levels, and the inventory by item name. Checked on a public sample save
-= 게임 화면: 레벨, XP, 하트와 열정, 교단 신앙, 레벨, 교리 레벨, 그리고 아이템 이름별 인벤토리. 공개 샘플 세이브로 확인했습니다
-
 Game screen: level, experience, ability points, life and energy cells, keystones, mapstones, deaths, and every skill and ability-tree upgrade to tick on or off; the load menu's copy of life and energy is kept in step. Definitive Edition and the original. Checked on a public save
 = 게임 화면: 레벨, 경험치, 능력 포인트, 생명 및 에너지 셀, keystone, mapstone, 사망 횟수, 그리고 켜거나 끌 수 있는 모든 스킬 및 능력 트리 업그레이드. 불러오기 메뉴에 표시되는 생명과 에너지 사본도 함께 맞춥니다. Definitive Edition과 오리지널. 공개 세이브로 확인했습니다
 
@@ -28679,9 +28795,6 @@ slot saves
 
 slot1_save01.ff8 (the auto save) … slot2_save30.ff8
 = slot1_save01.ff8 (자동 저장) … slot2_save30.ff8
-
-slot_0.json … (the .json save; a .mp file is a different format)
-= slot_0.json … (.json 세이브이며, .mp 파일은 다른 형식)
 
 system_data.bin (title id 01006A800016E000)
 = system_data.bin (title id 01006A800016E000)
