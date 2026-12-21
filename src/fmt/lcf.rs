@@ -164,7 +164,8 @@ fn guess(texts: &[&[u8]]) -> Option<&'static Encoding> {
     Some(if std::str::from_utf8(&all).is_ok() { encoding_rs::UTF_8 } else { code_page(&all) })
 }
 
-fn code_page(all: &[u8]) -> &'static Encoding {
+/// The code page of a text that isn't UTF-8.
+pub fn code_page(all: &[u8]) -> &'static Encoding {
     // Japanese games are by far the most common; Western accents seldom make whole Shift-JIS text.
     // One accented letter and the plain one after it can: a lone kanji inside a word proves nothing.
     let (t, _, bad) = encoding_rs::SHIFT_JIS.decode(all);
@@ -182,8 +183,20 @@ fn code_page(all: &[u8]) -> &'static Encoding {
         // Korean text also reads as Chinese, but Chinese text seldom reads as Hangul alone.
         let korean = e != encoding_rs::EUC_KR || t.chars().filter(|c| !c.is_ascii()).all(|c| matches!(c, '\u{AC00}'..='\u{D7A3}'));
         if !bad && wide * 2 == high && korean {
+            // Russian text can pass for Chinese too, but only as characters hardly anybody uses.
+            let rare = t.chars().filter(|c| *c >= '\u{3000}').filter(|c| e.encode(c.encode_utf8(&mut [0; 4])).0[0] >= 0xD8).count();
+            if all.iter().all(|b| !(0x80..0xC0).contains(b)) && rare * 2 >= wide {
+                return encoding_rs::WINDOWS_1251;
+            }
             return e;
         }
+    }
+    // Russian words are capital and small letters of the upper half throughout; accented letters
+    // stand alone.
+    let high = |b: &u8| *b >= 0xC0;
+    let pairs = all.windows(2).filter(|w| high(&w[0]) && high(&w[1])).count();
+    if pairs * 2 > all.iter().filter(|b| high(b)).count() {
+        return encoding_rs::WINDOWS_1251;
     }
     encoding_rs::WINDOWS_1252
 }
@@ -699,7 +712,7 @@ pub(crate) mod tests {
         assert_eq!(of(b"Alex"), None);
         assert_eq!(of("Jäger".as_bytes()), Some("UTF-8"));
         assert_eq!(of(b"J\xE4ger"), Some("windows-1252"));
-        for (s, e) in [("ユウ", encoding_rs::SHIFT_JIS), ("剣士", encoding_rs::SHIFT_JIS), ("영웅", encoding_rs::EUC_KR), ("勇者小明的冒险", encoding_rs::GBK)] {
+        for (s, e) in [("ユウ", encoding_rs::SHIFT_JIS), ("剣士", encoding_rs::SHIFT_JIS), ("영웅", encoding_rs::EUC_KR), ("勇者小明的冒险", encoding_rs::GBK), ("Иван", encoding_rs::WINDOWS_1251), ("Ночной город", encoding_rs::WINDOWS_1251)] {
             assert_eq!(of(&e.encode(s).0), Some(e.name()), "{s}");
         }
     }
