@@ -140,6 +140,7 @@ mod survival;
 mod terraria;
 mod terraria_world;
 mod torment;
+mod story;
 mod totalwar;
 mod trucks;
 mod x4;
@@ -191,6 +192,9 @@ pub enum Game {
     ReSlot,
     Hogwarts,
     RenPy,
+    SugarCube,
+    Tyrano,
+    Naninovel,
     MassEffect,
     Xcom,
     Xcom2,
@@ -303,6 +307,9 @@ impl Game {
             Game::Isaac => "The Binding of Isaac: Rebirth",
             Game::Pathfinder => "Pathfinder",
             Game::RenPy => "Ren'Py",
+            Game::SugarCube => "Twine",
+            Game::Tyrano => "TyranoScript",
+            Game::Naninovel => "Naninovel",
             Game::Phasmophobia => "Phasmophobia",
             Game::LethalCompany => "Lethal Company",
             Game::Repo => "R.E.P.O.",
@@ -336,7 +343,7 @@ impl Game {
             Game::RimWorld | Game::OxygenNotIncluded => crate::i18n::tx("Colony"),
             Game::Subnautica | Game::ReSlot => crate::i18n::tx("Slot"),
             Game::GreenHell => crate::i18n::tx("Survivor"),
-            Game::RenPy => crate::i18n::tx("Story"),
+            Game::RenPy | Game::SugarCube | Game::Tyrano | Game::Naninovel => crate::i18n::tx("Story"),
             Game::MassEffect => crate::i18n::tx("Shepard"),
             Game::Xcom | Game::Xcom2 => crate::i18n::tx("HQ"),
             Game::Ff7 | Game::Ff7Remake | Game::Ff9 => crate::i18n::tx("Party"),
@@ -448,6 +455,9 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         _ if screens2::is_hogwarts(root) => Game::Hogwarts,
         "SQLite database" if screens2::is_hogwarts_db(root) => Game::HogwartsDb,
         k if screens2::is_renpy(k, root) => Game::RenPy,
+        _ if story::is_sugarcube(root) => Game::SugarCube,
+        _ if story::is_naninovel(root) => Game::Naninovel,
+        _ if story::is_tyrano(root) => Game::Tyrano,
         k if k.starts_with("Mass Effect") && has("/Shepard") => Game::MassEffect,
         "XCOM: Enemy Unknown game data" => Game::Xcom,
         "XCOM 2 game data" => Game::Xcom2,
@@ -969,6 +979,9 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::Ff16 => ff16::show(ui, cx),
         Game::Simple(i) => simple::show(i, ui, cx),
         Game::RenPy => screens2::renpy(ui, cx),
+        Game::SugarCube => story::sugarcube(ui, cx),
+        Game::Tyrano => story::tyrano(ui, cx),
+        Game::Naninovel => story::naninovel(ui, cx),
         Game::MassEffect => screens2::mass_effect(ui, cx),
         Game::Xcom => screens2::xcom(ui, cx),
         Game::Xcom2 => screens2::xcom2(ui, cx),

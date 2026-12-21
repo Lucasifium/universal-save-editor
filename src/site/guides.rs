@@ -182,7 +182,8 @@ pub(super) const GUIDES: &[Guide] = &[
 <ul>
 <li><strong>Numbers and text.</strong> Whole numbers, decimals and names are changed in place. The editor also fixes the size fields the format keeps for each property, so the file stays consistent when text gets longer or shorter.</li>
 <li><strong>True/false flags.</strong> They open as ticks.</li>
-<li><strong>Lists and maps.</strong> Saves written by Unreal Engine 5.4 and newer describe their lists, sets and maps fully, so the entries are shown one by one. Older saves show them as data that cannot be edited yet.</li>
+<li><strong>Lists and maps.</strong> The entries are shown one by one, in old and new saves, and the values inside them can be edited. Entries can't be added or taken out.</li>
+<li><strong>Item names and choices.</strong> In a game without a screen of its own, item and row names can be changed too. A choice from a fixed list, such as a difficulty, can become any other one the save already uses.</li>
 <li><strong>Whatever the editor doesn't understand</strong> is shown read-only, and left exactly as it was.</li>
 </ul>
 <h2>How to find the value you want</h2>
@@ -211,9 +212,9 @@ pub(super) const GUIDES: &[Guide] = &[
         anchor: "godot-guide",
         slug: "godot-save-editor",
         title: "Godot Save Editor | Universal Save Editor",
-        desc: "Free, offline save editor for Godot games: open JSON, config and binary Variant saves from the game's user folder, change values, and back up first.",
-        lead: "Godot games keep their saves in a <code>user://</code> folder, in whatever format the developer picked. Universal Save Editor opens the common ones (JSON, config files, binary Variant files and password-protected files), shows each value by name, and backs up every save first. It works offline.",
-        blurb: "Godot: the app_userdata folder, JSON, config and binary saves, and encrypted files.",
+        desc: "Free, offline save editor for Godot games: open JSON, config, resource and binary saves from the game's user folder, change values, and back up first.",
+        lead: "Godot games keep their saves in a <code>user://</code> folder, in whatever format the developer picked. Universal Save Editor opens the common ones (JSON, config files, resource files, binary Variant files and password-protected files), shows each value by name, and backs up every save first. It works offline.",
+        blurb: "Godot: the app_userdata folder, JSON, config, resource and binary saves, and encrypted files.",
         where_rows: &[
             ("Windows", r"%APPDATA%\Godot\app_userdata\<project>"),
             ("Linux", "~/.local/share/godot/app_userdata/<project>"),
@@ -224,10 +225,11 @@ pub(super) const GUIDES: &[Guide] = &[
 <h2>The formats</h2>
 <ul>
 <li><strong>JSON</strong> (<code>.json</code>, and often <code>.save</code> or <code>.dat</code> files that hold text). The most common choice. Opens as a tree of named values.</li>
-<li><strong>Config files</strong> (<code>.cfg</code>, <code>.ini</code>), Godot's <code>ConfigFile</code> format with <code>[sections]</code> and <code>key=value</code> lines. Opens as sections of named values.</li>
-<li><strong>Binary Variant files</strong> written with <code>store_var</code> in Godot 4. Opens as a typed tree (numbers, text, lists, dictionaries, vectors). The editor only accepts a file if writing it back unchanged would reproduce it byte for byte; a file that uses a type it doesn't know opens as raw data instead of risking a bad save.</li>
+<li><strong>Config files</strong> (<code>.cfg</code>, <code>.ini</code>), Godot's <code>ConfigFile</code> format with <code>[sections]</code> and <code>key=value</code> lines. Opens as sections of named values, including the lists and dictionaries inside them.</li>
+<li><strong>Binary Variant files</strong> written with <code>store_var</code> in Godot 3 or 4. Opens as a typed tree (numbers, text, lists, dictionaries, vectors). The editor only accepts a file if writing it back unchanged would reproduce it byte for byte; a file that uses a type it doesn't know opens as raw data instead of risking a bad save.</li>
 <li><strong>Password-protected files</strong> (<code>open_encrypted_with_pass</code>). They need the game's password: use <em>Tools &rsaquo; Decrypt with password</em>, and the file is encrypted again with the same password on save. The editor cannot guess a password; some games publish theirs, or their community does.</li>
-<li><strong>Resource files</strong> (<code>.tres</code>, <code>.res</code>, <code>.scn</code>) are not decoded: they open as text or as raw data, where value search finds a number you know.</li>
+<li><strong>Resource files</strong> (<code>.tres</code>, <code>.res</code>), which many games save with <code>ResourceSaver</code>. The values of the main resource and of the ones inside it open by name.</li>
+<li><strong>Compressed files</strong> (<code>open_compressed</code> and compressed <code>.res</code> files) are unpacked on opening and packed the same way on saving.</li>
 </ul>
 <h2>What can be changed</h2>
 <p>Numbers, text and true/false values in whatever the file holds: coins, health, experience, unlocked levels, settings. A game with a screen of its own in the editor (for example <em>Luck be a Landlord</em>) shows its values under familiar names.</p>
@@ -236,7 +238,7 @@ pub(super) const GUIDES: &[Guide] = &[
 <li>Close the game before you edit, and keep the backup the editor makes.</li>
 <li>Godot stores whole numbers and decimals as different types, and a game that expects a whole number can fail on a decimal. The editor keeps the type the file had.</li>
 <li>A game's exported data (<code>.pck</code> files) is not a save and isn't touched. Settings that the game keeps in <code>project.godot</code> are not saves either.</li>
-<li>Games made with Godot 3 may use a different binary layout. JSON, config and text saves open the same in both.</li>
+<li>Links from one resource to another file or node are shown but can't be changed.</li>
 </ul>"#,
         faq: &[
             ("How do I find a Godot game's save folder?", "Open <code>%APPDATA%\\Godot\\app_userdata</code> (Windows) and look for the folder named after the game. If it isn't there, the game uses its own folder name directly under <code>%APPDATA%</code>. The editor's <em>Find my game's saves</em> lists these for the games it knows."),
