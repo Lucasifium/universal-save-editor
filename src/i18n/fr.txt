@@ -40508,3 +40508,12 @@ Soul level, HP and Stamina are worked out from your attributes.
 
 Items, Key items, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
 = Objets, Objets clés, Armes, Armure et Anneaux listent ce que vous avez : changez un objet ou sa quantité, le niveau d'une arme ou d'une armure, l'infusion d'une arme, ou choisissez quelque chose pour un des emplacements vides à la fin pour l'ajouter.
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 14 characters.
+= Un nouveau nom apparaît en jeu une fois le personnage chargé puis sauvegardé ; la liste des personnages peut garder l'ancien d'ici là. Jusqu'à 14 caractères.
+
+Soul level is worked out from your attributes.
+= Le niveau d'âme est calculé à partir de vos attributs.
+
+Items, Item box, Weapons, Armor, Rings and Key items list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
+= Objets, Coffre à objets, Armes, Armure, Anneaux et Objets clés listent ce que vous avez : changez un objet ou sa quantité, le niveau d'une arme ou d'une armure, l'infusion d'une arme, ou choisissez quelque chose pour un des emplacements vides à la fin pour l'ajouter.

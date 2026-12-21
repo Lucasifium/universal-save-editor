@@ -40585,3 +40585,12 @@ Soul level, HP and Stamina are worked out from your attributes.
 
 Items, Key items, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
 = アイテム、大事なもの、武器、防具、指輪に持ち物が並びます。アイテムや個数、武器と防具の強化段階、武器のインフュージョンを変えられます。末尾の空きスロットで何かを選ぶと追加されます。
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 14 characters.
+= 新しい名前は、キャラクターを読み込んで保存するとゲーム内に反映されます。それまでキャラクター一覧には古い名前が残ることがあります。最大14文字。
+
+Soul level is worked out from your attributes.
+= ソウルレベルは能力値から計算されます。
+
+Items, Item box, Weapons, Armor, Rings and Key items list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
+= アイテム、アイテムボックス、武器、防具、指輪、大事なものに持ち物が並びます。アイテムや個数、武器と防具の強化段階、武器のインフュージョンを変えられます。末尾の空きスロットで何かを選ぶと追加されます。

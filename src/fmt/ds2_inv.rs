@@ -1,13 +1,15 @@
 //! Dark Souls II: Scholar of the First Sin's item lists, at fixed places in the character
 //! slot: everything owned (carried, and in Bonfire storage, marked by a flag) and the key
-//! items. An entry is 16 bytes: item id, flags (0x100: in the item box), quantity (for
-//! weapons, armor and rings the durability, as a float), and the upgrade level (low byte;
-//! a weapon's infusion in the next). An unused entry has id 0. Equipment is referred to by
+//! items. An entry is 16 bytes: item id, flags (0x100: in the item box), quantity (a spell's
+//! casts; for weapons, armor and rings the durability, as a float), and the upgrade level
+//! (low byte; a weapon's infusion in the next). An unused entry has id 0. Equipment is referred to by
 //! its position in the list (a table of 16-bit positions), so entries never move here.
-//! Checked against a sample save, alfizari's Dark-Souls-2-Save-Editor and er-save-manager's
-//! notes on the format.
+//! Levels, infusions, quantities and durability stop where the game's own tables stop them
+//! (`ds2_data`). Checked against public saves, alfizari's Dark-Souls-2-Save-Editor and
+//! er-save-manager's notes on the format.
 
-use super::ds2_items::{ARMOR, GOODS, KEY_ITEMS, RINGS, WEAPONS};
+use super::ds2_data;
+use super::ds2_items::{ARMOR, GOODS, KEY_ITEMS, LOST, RINGS, WEAPONS};
 use super::er_inv::{Names, NO_AFFINITY};
 use super::sekiro_inv::EMPTY;
 use crate::tree::int_in;
@@ -23,16 +25,18 @@ const KEY: (usize, usize) = (0x10E34, 0x11DF4);
 /// ammunition, belt items and spells.
 const EQUIP_INDEX: usize = 0x11E34;
 const EQUIP_INDEX_COUNT: usize = 42;
+/// The first of the four ammunition positions in that table, and the quantities of the
+/// equipped ammunition (u16 each), which the game keeps apart.
+const EQUIP_AMMO: usize = 14;
+const AMMO_QUANTITY: usize = 0x260;
 const IN_BOX: u32 = 0x100;
-const MAX_CARRIED: i128 = 99;
-const MAX_BOXED: i128 = 999;
 pub const INFUSIONS: [&str; 10] = ["Normal", "Fire", "Magic", "Lightning", "Dark", "Poison", "Bleed", "Raw", "Enchanted", "Mundane"];
-/// Durability for new equipment when the save has nothing to copy it from (low enough to
-/// stay under any item's maximum; the game repairs it at a bonfire).
-const DEFAULT_DURABILITY: [f32; 3] = [30.0, 35.0, 70.0];
-
 fn u32_at(d: &[u8], o: usize) -> u32 {
     d.get(o..o + 4).map_or(0, |b| u32::from_le_bytes(b.try_into().unwrap()))
+}
+
+fn u16_at(d: &[u8], o: usize) -> u16 {
+    d.get(o..o + 2).map_or(0, |b| u16::from_le_bytes(b.try_into().unwrap()))
 }
 
 fn put(d: &mut [u8], o: usize, v: u32) {
@@ -71,6 +75,51 @@ fn names(kind: Kind) -> &'static Names {
     })[kind as usize]
 }
 
+/// An item's name; one the game doesn't have keeps its number, so it isn't taken for the real one.
+fn name_of(kind: Kind, id: u32) -> String {
+    match LOST.iter().find(|l| l.0 == id) {
+        Some((_, n, _)) => format!("{n} (#{id})"),
+        None => names(kind).name(id, kind.word()),
+    }
+}
+
+/// What an empty slot can take: "(empty)", then every item of the kind the game hands out.
+fn offers(kind: Kind) -> &'static Vec<String> {
+    static O: OnceLock<[Vec<String>; 5]> = OnceLock::new();
+    &O.get_or_init(|| {
+        [Kind::Good, Kind::Weapon, Kind::Armor, Kind::Ring, Kind::Key].map(|k| {
+            let n = names(k);
+            n.all.iter().filter(|s| n.by_name.get(*s).is_none_or(|id| ds2_data::HIDDEN.binary_search(id).is_err())).cloned().collect()
+        })
+    })[kind as usize]
+}
+
+/// Highest level, durability and infusions (bits) of a weapon, armor or ring.
+fn limits(id: u32) -> Option<(u32, u16, u16)> {
+    if let Ok(i) = ds2_data::WEAPONS.binary_search_by_key(&id, |w| w.0) {
+        let w = ds2_data::WEAPONS[i];
+        return Some((w.1 as u32, w.2, w.3));
+    }
+    if let Ok(i) = ds2_data::ARMOR.binary_search_by_key(&id, |a| a.0) {
+        return Some((ds2_data::ARMOR[i].1 as u32, ds2_data::ARMOR[i].2, 0));
+    }
+    ds2_data::RINGS.binary_search_by_key(&id, |r| r.0).ok().map(|i| (0, ds2_data::RINGS[i].1, 0))
+}
+
+/// Infusions a weapon takes (indexes into `INFUSIONS`); none when it can't be infused.
+fn infusions(id: u32) -> Vec<usize> {
+    let bits = limits(id).map_or(0, |l| l.2);
+    (0..INFUSIONS.len()).filter(|i| bits & !1 != 0 && bits >> i & 1 == 1).collect()
+}
+
+/// Most of an item that can be held, and how many a new one starts with (a spell its casts).
+fn held(id: u32) -> (u32, u32) {
+    if let Ok(i) = ds2_data::SPELLS.binary_search_by_key(&id, |s| s.0) {
+        return (ds2_data::SPELLS[i].2 as u32, ds2_data::SPELLS[i].1 as u32);
+    }
+    (ds2_data::HELD.binary_search_by_key(&id, |h| h.0).map_or(99, |i| ds2_data::HELD[i].1 as u32), 1)
+}
+
 /// An item's kind by id (the save doesn't say; ids of different kinds overlap in range).
 fn kind_of(id: u32) -> Option<Kind> {
     static K: OnceLock<HashMap<u32, Kind>> = OnceLock::new();
@@ -81,10 +130,17 @@ fn kind_of(id: u32) -> Option<Kind> {
                 m.insert(i, k);
             }
         }
+        for &(i, _, k) in LOST {
+            m.insert(i, [Kind::Good, Kind::Weapon, Kind::Armor, Kind::Ring, Kind::Key][k as usize]);
+        }
         m
     })
     .get(&id)
     .copied()
+}
+
+fn is_there(name: &str) -> String {
+    format!("{name} is there already \u{2014} change its quantity instead")
 }
 
 #[derive(Clone, Debug)]
@@ -94,42 +150,47 @@ struct Row {
     ptrs: [Option<String>; 4],
     id: Option<u32>,
     orig_name: String,
-    /// The level it had (the highest it may go when that's above +5).
+    /// The quantity, level and infusion it had.
+    qty: u32,
     level: u32,
+    infusion: u32,
     boxed: bool,
     equipped: bool,
     offered: bool,
+    /// Where the game keeps this entry's quantity again, for equipped ammunition.
+    ammo: Option<usize>,
 }
 
 #[derive(Clone, Debug)]
 pub struct Inventory {
     rows: Vec<Row>,
     first_leaf: usize,
-    /// Durability to give new equipment, by id (an owned copy's) and by kind (the lowest owned).
-    durability: HashMap<u32, u32>,
-    durability_kind: [u32; 3],
 }
 
-/// Unused entries offered for new items, as (kind, first position, count): far enough into
-/// the list that the game can still put items it moves to the box after them.
-const OFFERED: [(Kind, usize, usize); 4] = [(Kind::Ring, 1904, 16), (Kind::Armor, 1920, 32), (Kind::Weapon, 1952, 32), (Kind::Good, 1984, 64)];
+/// Unused entries offered for new items, as (kind, first position, count, in the box): far
+/// enough into the list that the game can still put items it moves to the box after them.
+const OFFERED: [(Kind, usize, usize, bool); 5] =
+    [(Kind::Ring, 1904, 16, false), (Kind::Armor, 1920, 32, false), (Kind::Weapon, 1952, 32, false), (Kind::Good, 1984, 64, false), (Kind::Good, 2048, 32, true)];
 const OFFERED_KEYS: usize = 16;
 
-fn offered_kind(i: usize) -> Option<Kind> {
-    OFFERED.iter().find(|(_, s, n)| (*s..s + n).contains(&i)).map(|(k, _, _)| *k)
+fn offered_kind(i: usize) -> Option<(Kind, bool)> {
+    OFFERED.iter().find(|(_, s, n, _)| (*s..s + n).contains(&i)).map(|(k, _, _, b)| (*k, *b))
+}
+
+/// The infusion shown for a weapon.
+fn infusion_name(id: Option<u32>, infusion: u32) -> &'static str {
+    match id {
+        Some(i) if infusion != 0 || !infusions(i).is_empty() => INFUSIONS.get(infusion as usize).copied().unwrap_or(NO_AFFINITY),
+        _ => NO_AFFINITY,
+    }
 }
 
 pub fn build(d: &[u8], first_leaf: usize, root: &mut Map<String, Value>, editable: &mut HashMap<String, usize>) -> Option<Inventory> {
     if d.len() < EQUIP_INDEX + EQUIP_INDEX_COUNT * 2 {
         return None;
     }
-    let equipped: BTreeSet<usize> = (0..EQUIP_INDEX_COUNT)
-        .map(|i| u16::from_le_bytes([d[EQUIP_INDEX + i * 2], d[EQUIP_INDEX + i * 2 + 1]]))
-        .filter(|&p| p != 0xFFFF)
-        .map(|p| p as usize)
-        .collect();
-    let mut inv = Inventory { rows: vec![], first_leaf, durability: HashMap::new(), durability_kind: DEFAULT_DURABILITY.map(f32::to_bits) };
-    let mut lowest: [Option<f32>; 3] = [None; 3];
+    let worn: Vec<usize> = (0..EQUIP_INDEX_COUNT).map(|i| u16_at(d, EQUIP_INDEX + i * 2) as usize).collect();
+    let mut inv = Inventory { rows: vec![], first_leaf };
     let mut sections: Vec<(&str, Map<String, Value>)> =
         ["Items", "Item box", "Weapons", "Armor", "Rings", "Key items"].iter().map(|s| (*s, Map::new())).collect();
     let n_main = (MAIN.1 - MAIN.0) / ENTRY;
@@ -138,9 +199,9 @@ pub fn build(d: &[u8], first_leaf: usize, root: &mut Map<String, Value>, editabl
         for i in 0..n {
             let off = start + i * ENTRY;
             let (id, flags, qty, extra) = (u32_at(d, off), u32_at(d, off + 4), u32_at(d, off + 8), u32_at(d, off + 12));
-            let offered = if list == 0 { offered_kind(i) } else { (i >= n - OFFERED_KEYS).then_some(Kind::Key) };
+            let offered = if list == 0 { offered_kind(i) } else { (i >= n - OFFERED_KEYS).then_some((Kind::Key, false)) };
             let kind = match (id, offered) {
-                (0, Some(k)) => k,
+                (0, Some((k, _))) => k,
                 (0, None) => continue,
                 (id, _) if list == 1 => kind_of(id).filter(|k| *k == Kind::Key).unwrap_or(Kind::Key),
                 (id, _) => match kind_of(id) {
@@ -148,15 +209,7 @@ pub fn build(d: &[u8], first_leaf: usize, root: &mut Map<String, Value>, editabl
                     Some(k) => k,
                 },
             };
-            let boxed = flags & IN_BOX != 0;
-            if id != 0 && kind.equipment() {
-                let e = kind as usize - 1;
-                let f = f32::from_bits(qty);
-                inv.durability.entry(id).and_modify(|q| *q = (*q).max(qty)).or_insert(qty);
-                if f.is_finite() && f > 0.0 && lowest[e].is_none_or(|l| f < l) {
-                    lowest[e] = Some(f);
-                }
-            }
+            let boxed = if id == 0 { offered.is_some_and(|o| o.1) } else { flags & IN_BOX != 0 };
             let sec = match kind {
                 Kind::Good if boxed => 1,
                 Kind::Good => 0,
@@ -164,7 +217,7 @@ pub fn build(d: &[u8], first_leaf: usize, root: &mut Map<String, Value>, editabl
                 k => k as usize + 1,
             };
             let key = format!("Slot {}", i + 1);
-            let name = if id == 0 { EMPTY.to_string() } else { names(kind).name(id, kind.word()) };
+            let name = if id == 0 { EMPTY.to_string() } else { name_of(kind, id) };
             let base = format!("/{}/{key}", sections[sec].0);
             let mut slot = Map::new();
             let mut ptrs: [Option<String>; 4] = Default::default();
@@ -174,11 +227,13 @@ pub fn build(d: &[u8], first_leaf: usize, root: &mut Map<String, Value>, editabl
                 slot.insert("Quantity".into(), Value::from(if id == 0 { 0 } else { qty }));
                 ptrs[1] = Some(format!("{base}/Quantity"));
             }
-            if kind == Kind::Weapon {
+            if matches!(kind, Kind::Weapon | Kind::Armor) {
                 slot.insert("Level".into(), Value::from(extra & 0xFF));
-                let inf = if id == 0 { NO_AFFINITY } else { INFUSIONS.get(((extra >> 8) & 0xFF) as usize).copied().unwrap_or(NO_AFFINITY) };
-                slot.insert("Infusion".into(), Value::from(inf));
                 ptrs[2] = Some(format!("{base}/Level"));
+            }
+            if kind == Kind::Weapon {
+                slot.insert("Infusion".into(), Value::from(infusion_name((id != 0).then_some(id), extra >> 8 & 0xFF)));
+                ptrs[3] = Some(format!("{base}/Infusion"));
             }
             if boxed && kind != Kind::Good {
                 slot.insert("In the item box".into(), Value::from(true));
@@ -196,16 +251,14 @@ pub fn build(d: &[u8], first_leaf: usize, root: &mut Map<String, Value>, editabl
                 ptrs,
                 id: (id != 0).then_some(id),
                 orig_name: name,
+                qty,
                 level: extra & 0xFF,
+                infusion: extra >> 8 & 0xFF,
                 boxed,
-                equipped: list == 0 && equipped.contains(&i),
-                offered: offered == Some(kind),
+                equipped: list == 0 && worn.contains(&i),
+                offered: offered.is_some_and(|o| o.0 == kind),
+                ammo: (0..4).find(|&k| list == 0 && worn[EQUIP_AMMO + k] == i).map(|k| AMMO_QUANTITY + k * 2).filter(|&at| qty != 0 && u16_at(d, at) as u32 == qty),
             });
-        }
-    }
-    for (e, l) in lowest.iter().enumerate() {
-        if let Some(l) = l {
-            inv.durability_kind[e] = l.to_bits();
         }
     }
     for (s, m) in sections {
@@ -224,9 +277,23 @@ impl Inventory {
         self.row(leaf).is_some()
     }
 
-    /// An item in the box, emptied, is no longer listed there (an empty entry has no box flag).
+    /// An item in the box, emptied, is no longer listed there (an empty entry has no box flag),
+    /// except in the entries that are always offered for the box.
     pub fn reshapes(&self, leaf: usize) -> bool {
-        self.row(leaf).is_some_and(|(r, f)| f == 0 && r.boxed)
+        self.row(leaf).is_some_and(|(r, f)| f == 0 && r.boxed && !(r.offered && Self::for_box(r)))
+    }
+
+    /// One of the entries offered for the item box.
+    fn for_box(row: &Row) -> bool {
+        OFFERED.iter().any(|(_, s, n, b)| *b && (MAIN.0 + s * ENTRY..MAIN.0 + (s + n) * ENTRY).contains(&row.off))
+    }
+
+    /// The id a row shows: by name, or the one it had.
+    fn id_in(row: &Row, name: &str) -> Option<u32> {
+        if name == row.orig_name {
+            return row.id;
+        }
+        names(row.kind).by_name.get(name).copied()
     }
 
     fn get<'a>(row: &Row, view: &'a Value, f: usize) -> Option<&'a Value> {
@@ -236,13 +303,17 @@ impl Inventory {
     pub fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         let (row, f) = self.row(leaf).ok_or("unknown value")?;
         match f {
-            1 => return int_in(v, 0, if row.boxed { MAX_BOXED } else { MAX_CARRIED }, "Quantity").map(|_| ()),
-            2 => return int_in(v, 0, 10, "Level").map(|_| ()),
+            1 => return int_in(v, 0, 999.max(row.qty) as i128, "Quantity").map(|_| ()),
+            2 => return int_in(v, 0, 10.max(row.level) as i128, "Level").map(|_| ()),
+            3 => {
+                let known = v.as_str().is_some_and(|s| s == NO_AFFINITY || INFUSIONS.contains(&s));
+                return if known { Ok(()) } else { Err("pick an infusion from the list".into()) };
+            }
             _ => {}
         }
         let name = v.as_str().ok_or("pick an item from the list")?;
         let what = row.kind.word().to_lowercase();
-        if name != row.orig_name && name != EMPTY && !names(row.kind).by_name.contains_key(name) {
+        if name != row.orig_name && !offers(row.kind).iter().any(|n| n == name) {
             return Err(format!("\u{201C}{name}\u{201D} isn't a Dark Souls II {what}"));
         }
         if row.equipped && name != row.orig_name {
@@ -254,12 +325,23 @@ impl Inventory {
         Ok(())
     }
 
-    /// Weapons stay within +5, or the level they had if that's higher (unique weapons stop
-    /// at +5 and the save doesn't say which those are).
+    pub fn check_with(&self, leaf: usize, v: &Value, view: &Value) -> Result<(), String> {
+        self.check(leaf, v)?;
+        let Some((row, 0)) = self.row(leaf) else { return Ok(()) };
+        let name = v.as_str().unwrap_or(EMPTY);
+        if name != EMPTY && name != row.orig_name && self.taken(row, view).contains(name) {
+            return Err(is_there(name));
+        }
+        Ok(())
+    }
+
+    /// An empty slot holds nothing, and levels, infusions and quantities stay within what the
+    /// item can have (or had).
     pub fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {
-        let Some((row, _)) = self.row(leaf) else { return vec![] };
+        let Some((row, f)) = self.row(leaf) else { return vec![] };
         let name = Self::get(row, view, 0).and_then(Value::as_str).unwrap_or(EMPTY);
-        let empty = name == EMPTY;
+        let id = if name == EMPTY { None } else { Self::id_in(row, name) };
+        let same = id.is_some() && id == row.id;
         let mut out = vec![];
         let mut set = |f: usize, v: Value| {
             if let Some(p) = &row.ptrs[f] {
@@ -268,45 +350,58 @@ impl Inventory {
                 }
             }
         };
-        let qty = Self::get(row, view, 1).and_then(Value::as_u64).unwrap_or(0);
-        set(1, Value::from(if empty { 0 } else { qty.max(1) }));
-        if row.kind == Kind::Weapon {
-            let max = if name == row.orig_name { row.level.max(5) } else { 5 } as u64;
-            let level = Self::get(row, view, 2).and_then(Value::as_u64).unwrap_or(0);
-            set(2, Value::from(if empty { 0 } else { level.min(max) }));
-            if row.id.is_none() || name != row.orig_name {
-                if let Some(p) = &row.ptrs[0] {
-                    let inf = p.replace("/Item", "/Infusion");
-                    let v = Value::from(if empty { NO_AFFINITY } else { INFUSIONS[0] });
-                    if view.pointer(&inf) != Some(&v) {
-                        out.push((inf, v));
-                    }
-                }
-            }
-        }
+        let qty = Self::get(row, view, 1).and_then(Value::as_u64).unwrap_or(0) as u32;
+        set(
+            1,
+            Value::from(id.map_or(0, |i| {
+                let (most, first) = held(i);
+                // A spell just picked starts with its own casts.
+                let qty = if f == 0 && !same && (qty == 0 || first > 1) { first } else { qty };
+                qty.clamp(1, most.max(if same { row.qty } else { 1 }))
+            })),
+        );
+        let shown = Self::get(row, view, 3).and_then(Value::as_str).unwrap_or(NO_AFFINITY);
+        let allowed = id.map_or(vec![], infusions);
+        let picked = INFUSIONS.iter().position(|i| *i == shown);
+        let infusion = picked.filter(|i| allowed.contains(i) || same && *i as u32 == row.infusion).unwrap_or(0) as u32;
+        // An infusion the game doesn't know stays as it is until another is picked.
+        let odd = same && picked.is_none() && row.infusion as usize >= INFUSIONS.len();
+        set(3, Value::from(if odd { NO_AFFINITY } else { infusion_name(id, infusion) }));
+        let level = Self::get(row, view, 2).and_then(Value::as_u64).unwrap_or(0) as u32;
+        set(2, Value::from(id.map_or(0, |i| level.min(limits(i).map_or(0, |l| l.0).max(if same { row.level } else { 0 })))));
         out
+    }
+
+    /// What the other rows of the list hold, for items kept once with a quantity.
+    fn taken<'a>(&self, row: &Row, view: &'a Value) -> BTreeSet<&'a str> {
+        if row.kind.equipment() {
+            return BTreeSet::new();
+        }
+        let others = self.rows.iter().filter(|r| r.kind == row.kind && r.boxed == row.boxed && r.off != row.off);
+        others.filter_map(|r| Self::get(r, view, 0).and_then(Value::as_str)).filter(|n| *n != EMPTY).collect()
     }
 
     pub fn choices(&self, leaf: usize, view: &Value) -> Option<Arc<Vec<String>>> {
         let (row, f) = self.row(leaf)?;
+        if f == 3 {
+            let name = Self::get(row, view, 0).and_then(Value::as_str).unwrap_or(EMPTY);
+            let id = if name == EMPTY { None } else { Self::id_in(row, name) };
+            let mut all: Vec<String> = id.map_or(vec![], infusions).iter().map(|&i| INFUSIONS[i].to_string()).collect();
+            let now = Self::get(row, view, 3).and_then(Value::as_str).unwrap_or(NO_AFFINITY);
+            if !all.iter().any(|a| a == now) {
+                all.insert(0, now.to_string());
+            }
+            return Some(Arc::new(all));
+        }
         if f != 0 {
             return None;
         }
-        let taken: BTreeSet<&str> = if matches!(row.kind, Kind::Good | Kind::Key) {
-            self.rows
-                .iter()
-                .filter(|r| r.kind == row.kind && r.boxed == row.boxed && r.ptrs[0] != row.ptrs[0])
-                .filter_map(|r| Self::get(r, view, 0).and_then(Value::as_str))
-                .filter(|n| *n != EMPTY)
-                .collect()
-        } else {
-            BTreeSet::new()
-        };
-        let mut all: Vec<String> = names(row.kind).all.iter().filter(|n| !taken.contains(n.as_str())).cloned().collect();
-        if row.id.is_some() && !row.offered {
+        let taken = self.taken(row, view);
+        let mut all: Vec<String> = offers(row.kind).iter().filter(|n| !taken.contains(n.as_str())).cloned().collect();
+        if row.id.is_some() && (row.equipped || !row.offered) {
             all.retain(|n| n != EMPTY);
         }
-        if row.orig_name != EMPTY && !names(row.kind).by_name.contains_key(&row.orig_name) {
+        if !all.contains(&row.orig_name) {
             all.insert(0, row.orig_name.clone());
         }
         Some(Arc::new(all))
@@ -321,13 +416,8 @@ impl Inventory {
             let qty = Self::get(row, view, 1).and_then(Value::as_u64).unwrap_or(1) as u32;
             let level = Self::get(row, view, 2).and_then(Value::as_u64).unwrap_or(0) as u32;
             let what = row.kind.word().to_lowercase();
-            let id = if name == EMPTY {
-                None
-            } else if name == row.orig_name {
-                row.id
-            } else {
-                Some(*names(row.kind).by_name.get(name).ok_or_else(|| format!("\u{201C}{name}\u{201D} isn't a Dark Souls II {what}"))?)
-            };
+            let id = if name == EMPTY { None } else { Some(Self::id_in(row, name).ok_or_else(|| format!("\u{201C}{name}\u{201D} isn't a Dark Souls II {what}"))?) };
+            let shown = Self::get(row, view, 3).and_then(Value::as_str).unwrap_or(NO_AFFINITY);
             let o = row.off;
             match (row.id, id) {
                 (None, None) => {}
@@ -339,18 +429,28 @@ impl Inventory {
                     }
                     put(out, o, id);
                     if was.is_none() {
-                        put(out, o + 4, 0);
+                        put(out, o + 4, if row.boxed { IN_BOX } else { 0 });
                     }
-                    match row.kind {
-                        Kind::Good | Kind::Key => put(out, o + 8, qty.max(1)),
-                        k if new => put(out, o + 8, self.durability.get(&id).copied().unwrap_or(self.durability_kind[k as usize - 1])),
-                        _ => {}
+                    if !row.kind.equipment() {
+                        put(out, o + 8, qty.max(1));
+                        if let Some(at) = row.ammo.filter(|_| !new) {
+                            out[at..at + 2].copy_from_slice(&(qty.max(1) as u16).to_le_bytes());
+                        }
+                    } else if new {
+                        put(out, o + 8, limits(id).map_or(30.0, |l| l.1 as f32).to_bits());
+                    }
+                    if new {
+                        put(out, o + 12, 0);
+                    }
+                    if matches!(row.kind, Kind::Weapon | Kind::Armor) {
+                        out[o + 12] = level as u8;
                     }
                     if row.kind == Kind::Weapon {
-                        let extra = if new { 0 } else { u32_at(out, o + 12) & !0xFF };
-                        put(out, o + 12, extra | (level & 0xFF));
-                    } else if new {
-                        put(out, o + 12, 0);
+                        if let Some(i) = INFUSIONS.iter().position(|n| *n == shown) {
+                            out[o + 13] = i as u8;
+                        } else if new || !infusions(id).is_empty() && row.infusion as usize == 0 {
+                            out[o + 13] = 0;
+                        }
                     }
                 }
             }
@@ -358,7 +458,7 @@ impl Inventory {
         for (kind, boxed, id) in added {
             let n = self.rows.iter().filter(|r| r.kind == kind && r.boxed == boxed && u32_at(out, r.off) == id).count();
             if n > 1 {
-                return Err(format!("{} is there already \u{2014} change its quantity instead", names(kind).name(id, kind.word())));
+                return Err(is_there(&name_of(kind, id)));
             }
         }
         Ok(())

@@ -46,7 +46,9 @@ const MAX_AMMO: u32 = 999;
 /// The flame's levels are 100 apart, unlike any other weapon's.
 const FLAMES: [u32; 2] = [1_330_000, 1_332_000];
 const DARKSIGN: u32 = 117;
+/// Bare fists and bare body parts: what the game puts on when something is taken off.
 const UNARMED: u32 = 900_000;
+const BARE: [u32; 4] = [900_000, 901_000, 902_000, 903_000];
 /// What the story hands out: the Lord Souls and the Lordvessel.
 const STORY: std::ops::RangeInclusive<u32> = 2500..=2510;
 /// Highest level of an infusable weapon by infusion.
@@ -215,7 +217,12 @@ pub fn is_estus(good: u32) -> bool {
 }
 
 fn is_fixed(kind: Kind, id: u32) -> bool {
-    kind.stacks() && (is_estus(id) || id == DARKSIGN)
+    match kind {
+        Kind::Weapon => item_of(kind, id) == UNARMED,
+        Kind::Armor => BARE.contains(&item_of(kind, id)),
+        Kind::Ring => false,
+        Kind::Good | Kind::Key => is_estus(id) || id == DARKSIGN,
+    }
 }
 
 /// What an empty slot can take: "(empty)", then every name of the kind the game hands out.
@@ -225,8 +232,8 @@ fn offers(kind: Kind) -> &'static Vec<String> {
         [Kind::Good, Kind::Weapon, Kind::Armor, Kind::Ring, Kind::Key].map(|k| {
             let n = names(k);
             let real = |id: u32| match k {
-                Kind::Weapon => is_ammo(id) && id % 100_000 != 99_000 || id != UNARMED && info(id).is_some(),
-                Kind::Armor => ARMOR_INFO.binary_search_by_key(&id, |a| a.0).is_ok(),
+                Kind::Weapon => is_ammo(id) && id % 100_000 != 99_000 || !is_fixed(k, id) && info(id).is_some(),
+                Kind::Armor => !is_fixed(k, id) && ARMOR_INFO.binary_search_by_key(&id, |a| a.0).is_ok(),
                 Kind::Ring => true,
                 _ => GOODS_KNOWN.binary_search(&id).is_ok() && KEY_GOODS.contains(&id) == (k == Kind::Key) && !is_fixed(k, id) && !STORY.contains(&id),
             };
@@ -484,6 +491,9 @@ impl Inventory {
         if f != 0 {
             return None;
         }
+        if row.id.is_some_and(|id| is_fixed(row.kind, id)) {
+            return Some(Arc::new(vec![row.orig_name.clone()]));
+        }
         let taken = self.taken(row, view);
         let mut all: Vec<String> = offers(row.kind).iter().filter(|n| !taken.contains(n.as_str())).cloned().collect();
         if row.id.is_some() && (row.in_use || !row.offered) {
@@ -547,7 +557,7 @@ impl Inventory {
                 put(out, o + 20, durability(row.kind, base, infusion));
             }
             put(out, o + 4, id);
-            put(out, o + 8, if row.kind.stacks() || (row.kind == Kind::Weapon && is_ammo(id)) { qty.max(1) } else { 1 });
+            put(out, o + 8, if row.kind.stacks() || row.kind == Kind::Weapon { qty.max(1) } else { 1 });
             for &at in &row.equipped_ids {
                 put(out, at, id);
             }

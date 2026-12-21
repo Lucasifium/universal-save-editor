@@ -185,13 +185,15 @@ pub fn show(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
                     }
                 }
                 ui.add_space(4.0);
-                ui.weak(if g == Game::EldenRing { tr("Worked out by the game from your attributes when it loads.") } else { tr("Worked out from your attributes.") });
-                if matches!(g, Game::EldenRing | Game::DarkSouls3 | Game::DarkSouls1) && cx.get("/Character/Name").is_some() {
+                ui.weak(if matches!(g, Game::EldenRing | Game::DarkSouls2) { tr("Worked out by the game from your attributes when it loads.") } else { tr("Worked out from your attributes.") });
+                if matches!(g, Game::EldenRing | Game::DarkSouls3 | Game::DarkSouls2 | Game::DarkSouls1) && cx.get("/Character/Name").is_some() {
                     ui.add_space(8.0);
                     let rows: Vec<(&str, &str)> = [("Name", "/Character/Name"), (tr("New Game+ cycle"), "/Character/New Game+ cycle"), (tr("Scadutree Blessing"), "/Character/Scadutree Blessing"), (tr("Revered Spirit Ash Blessing"), "/Character/Revered Spirit Ash Blessing")].into_iter().filter(|(_, p)| cx.get(p).is_some()).collect();
                     egui_grid(ui, cx, &rows);
                     ui.weak(if g == Game::DarkSouls1 {
                         tr("A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 13 characters.")
+                    } else if g == Game::DarkSouls2 {
+                        tr("A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 14 characters.")
                     } else {
                         tr("A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 16 characters.")
                     });

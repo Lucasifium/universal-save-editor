@@ -120,6 +120,9 @@ const DS1_ATTRS: [(&str, usize); 8] = [
 pub const DS1_CLASSES: [&str; 10] = ["Warrior", "Knight", "Wanderer", "Thief", "Bandit", "Hunter", "Sorcerer", "Pyromancer", "Cleric", "Deprived"];
 /// Each class's attribute total minus its starting soul level: soul level = total − this.
 const DS1_LEVEL_MINUS: [u32; 10] = [82, 81, 83, 81, 82, 82, 79, 83, 82, 82];
+/// Dark Souls II's starting classes by number; the others aren't playable.
+const DS2_CLASSES: [(u8, &str); 8] = [(1, "Warrior"), (2, "Knight"), (4, "Bandit"), (6, "Cleric"), (7, "Sorcerer"), (8, "Explorer"), (9, "Swordsman"), (10, "Deprived")];
+const DS2_CYCLE: usize = 0x408;
 /// Dark Souls II: (name, offset in the slot); 16-bit, stored in this order (not the menu's).
 const DS2_ATTRS: [(&str, usize); 9] = [
     ("Vigor", 0x24),
@@ -272,6 +275,8 @@ struct Field {
     derived: bool,
     /// A UTF-16 text of at most `max` characters, in `width` bytes (the rest zeroed).
     text: bool,
+    /// The stored number is this much higher than the one shown.
+    plus: u64,
 }
 
 /// Level = sum of these leaves − `minus`.
@@ -331,7 +336,7 @@ impl Backend for SlotBackend {
                 }
                 continue;
             }
-            let n = int_in(v, f.min, f.max, f.what)? as u64;
+            let n = int_in(v, f.min, f.max, f.what)? as u64 + f.plus;
             for &o in &f.offs {
                 out[o..o + f.width].copy_from_slice(&n.to_le_bytes()[..f.width]);
             }
@@ -366,6 +371,7 @@ impl Backend for SlotBackend {
         match self.inv(leaf) {
             Some(Inventory::DarkSouls3(i)) => return i.check_with(leaf, v, view),
             Some(Inventory::DarkSouls1(i)) => return i.check_with(leaf, v, view),
+            Some(Inventory::DarkSouls2(i)) => return i.check_with(leaf, v, view),
             _ => {}
         }
         self.check(leaf, v)?;
@@ -482,7 +488,7 @@ impl<'a> Builder<'a> {
         let v = self.read(offs[0], width);
         self.section(sec).insert(key.into(), Value::from(v));
         self.editable.insert(format!("/{sec}/{key}"), self.fields.len());
-        self.fields.push(Field { offs: offs.to_vec(), width, min, max, what, derived: false, text: false });
+        self.fields.push(Field { offs: offs.to_vec(), width, min, max, what, derived: false, text: false, plus: 0 });
         self.fields.len() - 1
     }
 
@@ -492,7 +498,7 @@ impl<'a> Builder<'a> {
         let v = name_at(self.d, offs[0]).unwrap_or_default();
         self.section(sec).insert(key.into(), Value::from(v));
         self.editable.insert(format!("/{sec}/{key}"), self.fields.len());
-        self.fields.push(Field { offs: offs.to_vec(), width, min: 0, max: max as i128, what: "Name", derived: false, text: true });
+        self.fields.push(Field { offs: offs.to_vec(), width, min: 0, max: max as i128, what: "Name", derived: false, text: true, plus: 0 });
     }
 
     /// A bar shown under Status that follows an attribute; `at` is its current value, with the
@@ -604,27 +610,31 @@ fn parse_ds3(d: &[u8]) -> Result<TreeDoc, String> {
 }
 
 fn parse_ds2(d: &[u8]) -> Result<TreeDoc, String> {
+    use crate::i18n::tx;
     if !is_ds2(d) {
         return Err("no Dark Souls II character in this slot".into());
     }
     let mut b = Builder::new(d);
-    b.show("Character", "Name", name_at(d, 0x3C4).unwrap_or_default());
+    b.text("Character", "Name", &[0x3C4], 64, 14);
+    if let Some(&(_, class)) = DS2_CLASSES.iter().find(|c| c.0 as u64 == b.read(0x404, 4)) {
+        b.show("Character", "Starting class", class);
+    }
     b.num("Character", "Soul level", &[0x3C], 4, (1, 838), "Soul level");
     b.num("Character", "Souls", &[0x40], 4, CURRENCY, "Souls");
     b.show("Character", "Soul memory", b.read(0x44, 4));
+    // The first playthrough is stored as 1.
+    let cycle = b.read(DS2_CYCLE, 4);
+    if (1..=8).contains(&cycle) {
+        let leaf = b.num("Character", "New Game+ cycle", &[DS2_CYCLE], 4, (0, 7), "New Game+ cycle");
+        b.fields[leaf].plus = 1;
+        b.show("Character", "New Game+ cycle", cycle - 1);
+    }
     let attrs: Vec<usize> = DS2_ATTRS.iter().map(|(a, o)| b.num("Attributes", a, &[*o], 2, ATTR, "Attributes")).collect();
     b.show("Status", "HP", b.read(0x4C, 4));
     b.inv = ds2_inv::build(d, b.fields.len(), &mut b.root, &mut b.editable).map(Inventory::DarkSouls2);
-    Ok(b.finish(
-        Game::DarkSouls2,
-        Some(("Character", "Soul level", 53)),
-        attrs,
-        "Items, Item box, Weapons, Armor, Rings and Key items list what you have: change an item or its quantity \
-         (99 carried, 999 in the box), a weapon's level (up to +5, or more if it's there already), \
-         or pick something for one of the empty slots at the end to add it. \
-         Soul level is worked out from your attributes. The load screen keeps showing the old values until you rest at a bonfire. \
-         Close the game before saving. Use Tools \u{203A} Open another file in this archive to pick another character slot.",
-    ))
+    let items = tx("Items, Item box, Weapons, Armor, Rings and Key items list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.");
+    let note = souls_note(b.inv.is_some().then_some(items), tx("Soul level is worked out from your attributes."));
+    Ok(b.finish(Game::DarkSouls2, Some(("Character", "Soul level", 53)), attrs, &note))
 }
 
 /// Dark Souls: how much was offered to each covenant (one byte each).
@@ -1072,20 +1082,67 @@ mod tests {
         e(&mut d, 0, [1_230_000, 0, 60f32.to_bits(), 2]);
         e(&mut d, 1, [60_010_000, 0, 3, 0]);
         d[0x11E34..0x11E36].copy_from_slice(&0u16.to_le_bytes());
+        // Equipped arrows, whose quantity is kept twice, and a boxed item.
+        e(&mut d, 2, [60_760_000, 0, 40, 0]);
+        d[0x11E34 + 28..0x11E34 + 30].copy_from_slice(&2u16.to_le_bytes());
+        d[0x260..0x262].copy_from_slice(&40u16.to_le_bytes());
+        e(&mut d, 3, [60_010_000, 0x100, 20, 0]);
+        // A dagger as another tool wrote it, with an id the game has no item for.
+        e(&mut d, 4, [900_008_400, 0, 60f32.to_bits(), 0]);
+        put32(&mut d, 0x404, 2);
+        put32(&mut d, 0x408, 1);
+        put_name(&mut d, 0x3C4, "Bearer");
         let mut doc = parse(&d).unwrap();
         let v = |doc: &TreeDoc, p: &str| doc.view.pointer(p).cloned().unwrap_or(Value::Null);
         assert_eq!(v(&doc, "/Weapons/Slot 1/Item"), "Broadsword");
         assert_eq!(v(&doc, "/Weapons/Slot 1/Level"), 2);
         assert_eq!(v(&doc, "/Items/Slot 2/Item"), "Lifegem");
         assert!(doc.set("/Weapons/Slot 1/Item", Value::from("Dagger")).is_err(), "worn");
+        assert_eq!(v(&doc, "/Weapons/Slot 5/Item"), "Dagger (#900008400)");
+        doc.set("/Weapons/Slot 5/Item", Value::from("Dagger")).unwrap();
         doc.set("/Weapons/Slot 1/Level", Value::from(9)).unwrap();
-        assert_eq!(v(&doc, "/Weapons/Slot 1/Level"), 5, "+5 at most");
-        doc.set("/Weapons/Slot 1953/Item", Value::from("Dagger")).unwrap();
+        assert!(doc.set("/Weapons/Slot 1/Level", Value::from(11)).is_err());
+        doc.set("/Weapons/Slot 1/Infusion", Value::from("Raw")).unwrap();
+        // A boss weapon stops at +5.
+        doc.set("/Weapons/Slot 1953/Item", Value::from("Drakewing Ultra Greatsword")).unwrap();
+        doc.set("/Weapons/Slot 1953/Level", Value::from(9)).unwrap();
+        assert_eq!(v(&doc, "/Weapons/Slot 1953/Level"), 5);
+        // A staff only takes some of the infusions.
+        doc.set("/Weapons/Slot 1954/Item", Value::from("Witchtree Branch")).unwrap();
+        assert_eq!(*doc.choices("/Weapons/Slot 1954/Infusion").unwrap(), ["Normal", "Magic", "Dark"]);
+        doc.set("/Weapons/Slot 1954/Infusion", Value::from("Fire")).unwrap();
+        assert_eq!(v(&doc, "/Weapons/Slot 1954/Infusion"), "Normal");
+        doc.set("/Armor/Slot 1921/Item", Value::from("Knight Helm")).unwrap();
+        doc.set("/Armor/Slot 1921/Level", Value::from(10)).unwrap();
+        doc.set("/Items/Slot 3/Quantity", Value::from(999)).unwrap();
+        doc.set("/Item box/Slot 2049/Item", Value::from("Titanite Slab")).unwrap();
+        assert!(doc.set("/Item box/Slot 2050/Item", Value::from("Lifegem")).is_err(), "in the box already");
+        doc.set("/Items/Slot 1985/Item", Value::from("Soul Arrow")).unwrap();
+        assert_eq!(v(&doc, "/Items/Slot 1985/Quantity"), 30, "a spell's casts");
+        doc.set("/Items/Slot 1985/Quantity", Value::from(99)).unwrap();
+        assert_eq!(v(&doc, "/Items/Slot 1985/Quantity"), 40);
+        doc.set("/Key items/Slot 252/Item", Value::from("Gesture: Joy")).unwrap();
+        assert_eq!(v(&doc, "/Character/Starting class"), "Knight");
+        assert_eq!(v(&doc, "/Character/New Game+ cycle"), 0);
+        doc.set("/Character/New Game+ cycle", Value::from(7)).unwrap();
+        doc.set("/Character/Name", Value::from("Fourteen chars")).unwrap();
+        assert!(doc.set("/Character/Name", Value::from("Fifteen letters")).is_err());
         doc.set("/Rings/Slot 1905/Item", Value::from("Life Ring")).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(parse(&out).unwrap().view, doc.view);
-        let o = 0x1E30 + 1952 * 16;
-        assert_eq!(u32_at(&out, o + 8), 60f32.to_bits(), "a new weapon gets an owned weapon's durability");
+        let at = |slot: usize| (0..4).map(|k| u32_at(&out, 0x1E30 + slot * 16 + k * 4)).collect::<Vec<u32>>();
+        assert_eq!(at(0), [1_230_000, 0, 60f32.to_bits(), 0x709]);
+        assert_eq!(at(4)[0], 1_000_000);
+        assert_eq!(at(1920), [21_050_100, 0, 80f32.to_bits(), 10], "with the game's own durability");
+        assert_eq!(at(2048)[1..3], [0x100, 1]);
+        assert_eq!(u16_at(&out, 0x260), 999, "both copies of the equipped arrows");
+        assert_eq!(u32_at(&out, 0x408), 8);
+        // Emptied again, the box entry is still offered.
+        let mut doc = parse(&out).unwrap();
+        doc.set("/Item box/Slot 2049/Item", Value::from("(empty)")).unwrap();
+        doc.set("/Items/Slot 1985/Item", Value::from("(empty)")).unwrap();
+        let back = doc.to_bytes().unwrap();
+        assert_eq!(parse(&back).unwrap().view, doc.view);
     }
 
     #[test]
@@ -1200,7 +1257,7 @@ mod tests {
         }
         d[fire + 14] = 1;
         // Quelaag is flag 9, the Taurus Demon 11010901.
-        let (quelaag, taurus) = (flags + 2, flags + 0x500 + 2 * 0x500 + 128 + 900 / 32 * 4 + 3);
+        let (quelaag, taurus) = (flags + 2, flags + 0x500 + 2 * 0x500 + 900 / 32 * 4 + 3);
         d[quelaag] = 0x40 | 0x01;
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);

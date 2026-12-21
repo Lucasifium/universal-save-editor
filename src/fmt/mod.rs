@@ -140,6 +140,7 @@ pub fn known_goods(game: &str) -> std::collections::HashSet<&'static str> {
 pub mod ds2_inv;
 mod ds1_data;
 mod ds1_inv;
+mod ds2_data;
 mod ds2_items;
 mod ds1_items;
 pub mod ds1_more;

@@ -259,8 +259,8 @@ impl More {
                     let level = int_in(v, *was as i128, 3, "Kindling")? as u8 + 1;
                     out[*at] = level * 10;
                     // In the map the character is in, the fire's size is kept next to it.
-                    if out[*at + 6] == *was as u8 + 1 {
-                        out[*at + 6] = level;
+                    if let Some(size) = out.get_mut(*at + 6).filter(|s| **s == *was as u8 + 1) {
+                        *size = level;
                     }
                 }
                 What::Covenant => out[COVENANT] = COVENANTS.iter().position(|c| Some(*c) == v.as_str()).ok_or("pick a covenant from the list")? as u8,

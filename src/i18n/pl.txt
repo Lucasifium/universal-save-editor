@@ -40503,3 +40503,12 @@ Soul level, HP and Stamina are worked out from your attributes.
 
 Items, Key items, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
 = Przedmioty, Przedmioty fabularne, Broń, Pancerze i Pierścienie pokazują, co masz: zmień przedmiot lub jego ilość, poziom broni lub pancerza, infuzję broni albo wybierz coś dla jednego z pustych miejsc na końcu, aby to dodać.
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 14 characters.
+= Nowe imię pojawi się w grze po wczytaniu i zapisaniu postaci; do tego czasu lista postaci może pokazywać stare. Do 14 znaków.
+
+Soul level is worked out from your attributes.
+= Poziom duszy wynika z atrybutów.
+
+Items, Item box, Weapons, Armor, Rings and Key items list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
+= Przedmioty, Skrzynia na przedmioty, Broń, Pancerze, Pierścienie i Przedmioty fabularne pokazują, co masz: zmień przedmiot lub jego ilość, poziom broni lub pancerza, infuzję broni albo wybierz coś dla jednego z pustych miejsc na końcu, aby to dodać.

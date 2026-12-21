@@ -40501,3 +40501,12 @@ Soul level, HP and Stamina are worked out from your attributes.
 
 Items, Key items, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
 = Eşyalar, Anahtar eşyalar, Silahlar, Zırhlar ve Yüzükler sahip olduklarınızı listeler: bir eşyayı ya da miktarını, bir silahın veya zırhın seviyesini, bir silahın aşılamasını değiştirin ya da sondaki boş yuvalardan birine bir şey seçerek ekleyin.
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 14 characters.
+= Yeni isim, karakteri yükleyip kaydettiğinde oyunda görünür; o zamana kadar karakter listesi eskisini gösterebilir. En fazla 14 karakter.
+
+Soul level is worked out from your attributes.
+= Ruh seviyesi niteliklerinizden hesaplanır.
+
+Items, Item box, Weapons, Armor, Rings and Key items list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
+= Eşyalar, Eşya sandığı, Silahlar, Zırhlar, Yüzükler ve Anahtar eşyalar sahip olduklarınızı listeler: bir eşyayı ya da miktarını, bir silahın veya zırhın seviyesini, bir silahın aşılamasını değiştirin ya da sondaki boş yuvalardan birine bir şey seçerek ekleyin.
