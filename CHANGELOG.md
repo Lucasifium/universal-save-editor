@@ -52,6 +52,9 @@
 - Slime Rancher: pick items by name, set the refinery's counts, and bring plort prices back to full.
 - Nioh 2: change the level, familiarity and effect values of weapons, armour, soul cores and accessories.
 - S.T.A.L.K.E.R.: set how many medkits, food, grenades and ammo boxes you carry, and repair weapons and suits.
+- Balatro: change the rank, suit, enhancement, edition and seal of any card in your deck, and the edition of your jokers. Runs played with Steamodded and big-number mods open too.
+- Slay the Spire: pick cards, relics and potions by name, upgrade the whole deck at once, and set energy, cards drawn and orb slots.
+- The Binding of Isaac: Rebirth: achievements, collectibles and challenges are listed by name, and completion marks can be set for each character. Several counters were showing the wrong number, and the first Rebirth's saves did not open. Both are fixed.
 - Salt and Sanctuary: change your creed, and your standing and devotion with each one.
 - Skyrim: raise the perks of all 18 skill trees, without perk points.
 - XCOM 2: move a soldier's weapon or armour to another tier.

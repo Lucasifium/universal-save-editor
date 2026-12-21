@@ -747,6 +747,192 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# src/game_ui/isaac.rs, src/games.rs
+
+Game screen: Eden tokens, win streaks, deaths and the other counters, every achievement, seen collectible and challenge by name, and each character's completion marks, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again
+= 게임 화면: 에덴 토큰, 연승, 죽은 횟수와 그 밖의 카운터, 모든 업적·본 수집품·도전 과제의 이름별 목록, 각 캐릭터의 완료 표식. Rebirth, Afterbirth, Afterbirth+, Repentance 지원. 세이브의 체크섬을 다시 기록합니다
+
+# src/game_ui/isaac.rs
+
+Basement
+= 지하실
+
+Complete every challenge
+= 모든 도전 과제 완료
+
+Completion marks
+= 완료 표식
+
+Fills the Collection page of the stats menu.
+= 통계 메뉴의 수집품 페이지를 채웁니다.
+
+Get every completion mark
+= 모든 완료 표식 얻기
+
+Gives every character every mark on hard, and Greedier for Greed mode. What the marks unlock is on the Achievements tab.
+= 모든 캐릭터에게 어려움 난이도의 표식을 전부 주고, Greed 모드는 Greedier로 설정합니다. 표식으로 해금되는 것은 업적 탭에 있습니다.
+
+Greedier
+= Greedier
+
+Mark every collectible as seen
+= 모든 수집품을 본 것으로 표시
+
+Not done
+= 미완료
+
+The Binding of Isaac
+= The Binding of Isaac
+
+The Binding of Isaac: Rebirth
+= The Binding of Isaac: Rebirth
+
+Ticks every achievement in the save, so every character, item and floor they unlock is available.
+= 세이브의 모든 업적을 체크해, 업적으로 해금되는 캐릭터, 아이템, 층을 모두 사용할 수 있게 합니다.
+
+Ticks every challenge as done.
+= 모든 도전 과제를 완료로 체크합니다.
+
+Unlock every achievement
+= 모든 업적 해금
+
+Mom's Heart kills
+= Mom's Heart 처치
+
+Pills eaten
+= 먹은 알약
+
+Arcades entered
+= 들어간 오락실
+
+Blood donations
+= 헌혈 횟수
+
+Angel deals taken
+= 천사 거래 횟수
+
+Devil deals taken
+= 악마 거래 횟수
+
+# src/game_ui/balatro.rs, src/game_ui/spire.rs
+
+Add a card
+= 카드 추가
+
+Add a card…
+= 카드 추가…
+
+Add a relic
+= 유물 추가
+
+Add a relic…
+= 유물 추가…
+
+All suits
+= 모든 무늬
+
+Card suit
+= 무늬
+
+Cards drawn each turn
+= 턴마다 뽑는 카드
+
+Cards: {0}
+= 카드: {0}
+
+Choose…
+= 선택…
+
+Counter
+= 카운터
+
+Discard pile
+= 버린 카드
+
+Draw pile
+= 뽑을 카드
+
+In play
+= 플레이 중
+
+Edition
+= 에디션
+
+Enhancement
+= 강화
+
+Seal
+= 인장
+
+No edition
+= 에디션 없음
+
+No seal
+= 인장 없음
+
+Set all {0} cards shown to
+= 표시된 카드 {0}장을 한꺼번에 변경
+
+Sells for
+= 판매가
+
+Stickers
+= 스티커
+
+Eternal
+= 영원
+
+Perishable
+= 소멸성
+
+Rental
+= 대여
+
+Empty slot
+= 빈 슬롯
+
+Energy each turn
+= 턴마다 에너지
+
+Orb slots
+= 구체 슬롯
+
+Relics: {0}
+= 유물: {0}
+
+Upgrade the whole deck
+= 덱 전체 강화
+
+Upgrades every card that isn't upgraded yet. Curses and statuses stay as they are.
+= 아직 강화하지 않은 카드를 모두 강화합니다. 저주와 상태이상은 그대로 둡니다.
+
+Every card is already upgraded.
+= 모든 카드가 이미 강화되었습니다.
+
+Most cards take one upgrade. Searing Blow can be upgraded any number of times.
+= 대부분의 카드는 한 번만 강화할 수 있습니다. Searing Blow는 몇 번이든 강화할 수 있습니다.
+
+What a relic gives when you pick it up (max HP, gold, extra energy) isn't added with it. Set those yourself on the other tabs.
+= 유물을 얻을 때 받는 것(최대 체력, 골드, 추가 에너지)은 함께 더해지지 않습니다. 다른 탭에서 직접 설정하세요.
+
+The three keys unlock the Heart; Final act lets the run go on to Act 4.
+= 세 열쇠를 모으면 심장으로 가는 길이 열립니다. ‘최종 막’을 켜면 4막까지 이어집니다.
+
+Emerald key
+= 에메랄드 열쇠
+
+Ruby key
+= 루비 열쇠
+
+Sapphire key
+= 사파이어 열쇠
+
+Ascension mode
+= 승천 모드
+
+Final act
+= 최종 막
+
 # data/games (2025 and 2026 games)
 
 Game screen: credits, skill points, upgrade components and skills of every character
@@ -4947,9 +5133,6 @@ Basement key
 Basement key door open
 = 지하실 열쇠 문 열림
 
-Basements cleared
-= 클리어한 지하실
-
 Bash
 = 강타
 
@@ -5398,9 +5581,6 @@ Cave
 
 Cavern of the Metal Cap
 = Cavern of the Metal Cap
-
-Caves cleared
-= 클리어한 동굴
 
 Centaurian
 = 센타우리인
@@ -6147,9 +6327,6 @@ Demon level
 
 Demon points
 = 악마 포인트
-
-Depths cleared
-= 클리어한 심층
 
 Derived values (max hit points, action points, carry weight…) are stored as their own numbers: changing S.P.E.C.I.A.L. doesn't change them.
 = 파생 값(최대 체력, 행동 포인트, 소지 무게 등)은 각각 별도의 숫자로 저장되므로 S.P.E.C.I.A.L.을 바꿔도 변하지 않습니다.
@@ -7674,9 +7851,6 @@ How many of each item is in the stack, by the item's tag. The game may cut a sta
 How many of each item you own. The shop sells them one at a time; the save itself takes any number.
 = 보유한 각 아이템의 수량입니다. 상점은 한 번에 하나씩 판매하지만, 세이브 자체에는 어떤 수량이든 저장할 수 있습니다.
 
-How many times the card was upgraded (0 = not upgraded; most cards take 1)
-= 카드를 업그레이드한 횟수 (0 = 업그레이드 안 함, 대부분의 카드는 1회까지)
-
 Hub score
 = 허브 점수
 
@@ -8683,9 +8857,6 @@ Modifier
 
 Mods and DLC
 = 모드 및 DLC
-
-Mom kills
-= 엄마 처치 수
 
 Monarch power
 = 군주의 권력
@@ -11677,9 +11848,6 @@ The save's summary lists no party.
 The size of each bar. Prayer Beads and Gourd Seeds raise them in the game.
 = 각 바의 크기입니다. 게임에서는 Prayer Beads와 Gourd Seeds로 늘릴 수 있습니다.
 
-The three keys unlock the Heart; Final act lets the run go on to Act 4. Ids must be the game's own (a wrong one can stop the run loading); removing a relic also drops its counter.
-= 세 개의 열쇠가 Heart를 엽니다. Final act는 플레이가 Act 4로 이어지게 합니다. id는 게임 자체의 것이어야 하며 (잘못된 값은 플레이 불러오기를 막을 수 있음), 유물을 제거하면 그 카운터도 함께 삭제됩니다.
-
 The tier of each item in your loadout: 0, 1 or 2 for tiers I, II and III. A tier also has to be unlocked (next tab).
 = 장비에 있는 각 아이템의 티어입니다. 티어 I, II, III에 대해 0, 1, 2입니다. 티어도 해금되어 있어야 합니다 (다음 탭).
 
@@ -12126,9 +12294,6 @@ Item to add
 
 Up to 999 of each item.
 = 아이템마다 최대 999개.
-
-Upgrade count
-= 업그레이드 횟수
 
 Ups
 = Ups
@@ -12595,9 +12760,6 @@ drgs.dat. Plain JSON; close the game before editing.
 e.g. Smithing
 = 예: Smithing
 
-edition
-= 에디션
-
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat입니다. 세이브는 편집을 위해 복호화되고 저장할 때 다시 암호화됩니다. 길은 최대 9,999,999, 아이템과 소재는 최대 99까지 올릴 수 있습니다. HP, 힘, 마력은 무기와 액세서리를 뺀 캐릭터 자체 수치입니다.
 
@@ -12618,9 +12780,6 @@ max
 
 not met yet
 = 아직 달성하지 못함
-
-persistentgamedata1.dat (Rebirth), ab_ / abp_ (Afterbirth, Afterbirth+) or rep_ / rep+ (Repentance), in the Steam remote folder. Counters, achievements, collectibles seen and challenges; each unlock is 0 (locked) or 1 (unlocked), numbered as in the game's own lists. The checksum is written again on save.
-= Steam 원격 폴더의 persistentgamedata1.dat(Rebirth), ab_ / abp_(Afterbirth, Afterbirth+) 또는 rep_ / rep+(Repentance)입니다. 카운터, 업적, 확인한 수집품과 챌린지가 들어 있으며, 각 해금은 게임 자체 목록의 번호에 따라 0(잠김) 또는 1(해금)입니다. 체크섬은 저장할 때 다시 기록됩니다.
 
 pg
 = pg
@@ -12655,9 +12814,6 @@ savegameN.sav in the Steam remote folder. Each of the four playable characters k
 savegameN.sav in the Steam remote folder. The save has no checksum; close the game first.
 = Steam 원격 폴더의 savegameN.sav입니다. 이 세이브에는 체크섬이 없으므로 먼저 게임을 종료하세요.
 
-sells for
-= 판매가
-
 sr3save_NN.sr3s_pc. Cash is kept in cents; the save's checksum is rewritten.
 = sr3save_NN.sr3s_pc입니다. 현금은 센트 단위로 보관되며 세이브의 체크섬은 다시 기록됩니다.
 
@@ -12684,9 +12840,6 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game an
 
 {0} blueprints known
 = 알고 있는 설계도 {0}개
-
-{0} cards in the deck (edit them in the Tree tab).
-= 덱의 카드 {0}장(트리 탭에서 편집하세요).
 
 {0} codex entries
 = 코덱스 항목 {0}개
@@ -27661,9 +27814,6 @@ Game screen: Clams, each friend's level, heart and juice in Headspace and Farawa
 Game screen: DNA fragments, the pilot's records and every perk with its level and lock, from CurrentPlayerSave.sav (the unlocked perks and blueprints stay in the Tree). Checked on a public save
 = 게임 화면: DNA 조각, 파일럿의 기록, 그리고 CurrentPlayerSave.sav의 모든 퍽과 그 레벨 및 잠금(해금된 퍽과 설계도는 트리에 남음). 공개 세이브로 확인했습니다
 
-Game screen: Eden tokens, win streaks, deaths and the other counters, and every achievement, seen collectible and challenge as an unlock flag, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again. Checked on public saves of all four versions
-= 게임 화면: Eden 토큰, 연승 기록, 사망 횟수 및 기타 카운터, 그리고 Rebirth, Afterbirth, Afterbirth+, Repentance의 모든 업적, 확인한 수집품, 도전 과제(해금 플래그로 표시). 세이브의 체크섬은 다시 기록됩니다. 네 버전의 공개 세이브로 확인했습니다
-
 Game screen: Ergo, level, humanity, the six stats, and every item's count. Checked on a public save
 = 게임 화면: Ergo, 레벨, 인간성, 능력치 6종, 모든 아이템의 개수. 공개 세이브로 확인했습니다
 
@@ -29746,9 +29896,6 @@ Close the game first (and turn off Steam cloud saves).
 
 Close the game first.
 = 먼저 게임을 종료하세요.
-
-Close the game first. Achievements, items seen and challenges are 0 (locked) or 1 (unlocked), numbered as in the game's own lists; the checksum is written again on save.
-= 먼저 게임을 종료하세요. 업적, 확인한 아이템, 도전 과제는 0(잠김) 또는 1(해제)이며 게임 자체 목록의 번호를 따릅니다. 체크섬은 저장할 때 다시 기록됩니다.
 
 Close the game first. Cash is in cents (500000 is $5,000). The level is stored counting from 0, so 49 is the top level. Changing the level alone doesn't change the respect the game thinks you have earned, so set total respect with it. The save's checksum is rewritten.
 = 먼저 게임을 종료하세요. 현금은 센트 단위입니다 (500000은 $5,000). 레벨은 0부터 세어 저장되므로 49가 최고 레벨입니다. 레벨만 바꾸면 게임이 얻었다고 보는 리스펙트는 바뀌지 않으므로 총 리스펙트도 함께 설정하세요. 세이브의 체크섬은 다시 기록됩니다.
