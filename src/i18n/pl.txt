@@ -40419,3 +40419,12 @@ Learn
 
 Learn ability
 = Naucz umiejętności
+
+This save is a database, which the browser version can't open. The downloaded app can.
+= Ten zapis to baza danych, której wersja przeglądarkowa nie otworzy. Pobrana aplikacja to potrafi.
+
+This is a Flash save (.sol), which the browser version can't open. The downloaded app can.
+= To zapis Flash (.sol), którego wersja przeglądarkowa nie otworzy. Pobrana aplikacja to potrafi.
+
+This save is packed with a compression library that the browser version can't use. The downloaded app can open it when a game that has the library is installed (for example Sekiro or a Telltale game).
+= Ten zapis jest spakowany biblioteką kompresji, której wersja przeglądarkowa nie może użyć. Pobrana aplikacja otworzy go, gdy zainstalowana jest gra z tą biblioteką (na przykład Sekiro albo gra studia Telltale).

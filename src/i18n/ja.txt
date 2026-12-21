@@ -40501,3 +40501,12 @@ Learn
 
 Learn ability
 = アビリティを習得
+
+This save is a database, which the browser version can't open. The downloaded app can.
+= このセーブはデータベース形式のため、ブラウザー版では開けません。ダウンロード版なら開けます。
+
+This is a Flash save (.sol), which the browser version can't open. The downloaded app can.
+= これは Flash のセーブ（.sol）で、ブラウザー版では開けません。ダウンロード版なら開けます。
+
+This save is packed with a compression library that the browser version can't use. The downloaded app can open it when a game that has the library is installed (for example Sekiro or a Telltale game).
+= このセーブは、ブラウザー版では使えない圧縮ライブラリでパックされています。そのライブラリを持つゲーム（例：SEKIRO や Telltale のゲーム）がインストールされていれば、ダウンロード版で開けます。

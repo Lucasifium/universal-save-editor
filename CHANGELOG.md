@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Browser version: Minecraft Bedrock worlds now open. Before, they stopped the page.
+- Browser version: the XCOM 2 profile file no longer stops the page.
+- Browser version: saves it can't open now say so and point to the download.
+
 ## 0.9.15
 
 > S.T.A.L.K.E.R., Fallout 1 and 2, XCOM 2 and Gran Turismo edits

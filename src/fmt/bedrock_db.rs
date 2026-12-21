@@ -4,10 +4,10 @@
 //! zlib, id 2, or raw deflate, id 4), the player is read or written there, and the database's
 //! files replace the old `db/` set in a new archive, which is read back before it is used.
 
-use rusty_leveldb::env::Env;
+use rusty_leveldb::env::{Env, FileLock, Logger, RandomAccess};
 use rusty_leveldb::{Compressor, CompressorList, MemEnv, Options, Status, StatusCode, DB};
 use std::io::{Cursor, Read, Write};
-use std::path::Path;
+use std::path::{Path, PathBuf};
 use std::rc::Rc;
 
 /// The archive entry the player is shown under (it is not a file of the archive).
@@ -60,7 +60,7 @@ fn open(archive: &[u8]) -> Result<(DB, Rc<Box<dyn Env>>), String> {
         return Err("the world is too big to open".into());
     }
     let mut zip = zip::ZipArchive::new(Cursor::new(archive)).map_err(|e| e.to_string())?;
-    let env: Rc<Box<dyn Env>> = Rc::new(Box::new(MemEnv::new()));
+    let env: Rc<Box<dyn Env>> = Rc::new(Box::new(Clocked(MemEnv::new())));
     env.mkdir(Path::new("db")).map_err(|e| e.to_string())?;
     let mut total = 0usize;
     for i in 0..zip.len() {
@@ -95,6 +95,60 @@ fn open(archive: &[u8]) -> Result<(DB, Rc<Box<dyn Env>>), String> {
     opt.create_if_missing = false;
     opt.reuse_logs = false;
     Ok((DB::open("db", opt).map_err(|e| e.to_string())?, env))
+}
+
+/// The database kept in memory, told the time in a way that also works in the browser.
+struct Clocked(MemEnv);
+
+impl Env for Clocked {
+    fn open_sequential_file(&self, p: &Path) -> rusty_leveldb::Result<Box<dyn Read>> {
+        self.0.open_sequential_file(p)
+    }
+    fn open_random_access_file(&self, p: &Path) -> rusty_leveldb::Result<Box<dyn RandomAccess>> {
+        self.0.open_random_access_file(p)
+    }
+    fn open_writable_file(&self, p: &Path) -> rusty_leveldb::Result<Box<dyn Write>> {
+        self.0.open_writable_file(p)
+    }
+    fn open_appendable_file(&self, p: &Path) -> rusty_leveldb::Result<Box<dyn Write>> {
+        self.0.open_appendable_file(p)
+    }
+    fn exists(&self, p: &Path) -> rusty_leveldb::Result<bool> {
+        self.0.exists(p)
+    }
+    fn children(&self, p: &Path) -> rusty_leveldb::Result<Vec<PathBuf>> {
+        self.0.children(p)
+    }
+    fn size_of(&self, p: &Path) -> rusty_leveldb::Result<usize> {
+        self.0.size_of(p)
+    }
+    fn delete(&self, p: &Path) -> rusty_leveldb::Result<()> {
+        self.0.delete(p)
+    }
+    fn mkdir(&self, p: &Path) -> rusty_leveldb::Result<()> {
+        self.0.mkdir(p)
+    }
+    fn rmdir(&self, p: &Path) -> rusty_leveldb::Result<()> {
+        self.0.rmdir(p)
+    }
+    fn rename(&self, a: &Path, b: &Path) -> rusty_leveldb::Result<()> {
+        self.0.rename(a, b)
+    }
+    fn lock(&self, p: &Path) -> rusty_leveldb::Result<FileLock> {
+        self.0.lock(p)
+    }
+    fn unlock(&self, l: FileLock) -> rusty_leveldb::Result<()> {
+        self.0.unlock(l)
+    }
+    fn new_logger(&self, p: &Path) -> rusty_leveldb::Result<Logger> {
+        self.0.new_logger(p)
+    }
+    fn micros(&self) -> u64 {
+        (crate::platform::unix_nanos() / 1000) as u64
+    }
+    fn sleep_for(&self, micros: u32) {
+        self.0.sleep_for(micros)
+    }
 }
 
 /// The local player's NBT in a world archive. (The database library can panic on a damaged

@@ -1549,20 +1549,22 @@ fn build_site() {
             r#"<section class="hero game"><div><h1>{h} save editor</h1>
 <p class="lead">{lead}</p>
 <div class="badges"><span class="badge free">Free</span><span class="badge">Offline</span><span class="badge">{lvl}</span>{confirmed}</div>
-<a class="btn" href="{DOWNLOAD}">Download for free</a><a class="btn alt" href="../{WEB_APP}">Use it in your browser</a></div></section>
+<a class="btn" href="{DOWNLOAD}">Download for free</a>{web_button}</div></section>
 <h2>What you can edit</h2>
 <div class="card what">{what}</div>
 {shot}<h2>Where {n} keeps its saves</h2>
 <div class="card"><p>Folder: <code>{folder}</code></p><p>Files: <code>{files}</code></p><p>{find}</p></div>
 <h2>How to edit your {n} save</h2>
 <ol>
-<li><a href=#download>Download the editor</a> and run it, or <a href="../{WEB_APP}">open it in your browser</a>.</li>
+<li><a href=#download>Download the editor</a> and run it{or_web}.</li>
 <li>Close the game, so it doesn't write over your changes.</li>
 <li>Choose <em>Find my game's saves</em>, pick <strong>{n}</strong> and open your save (or drag the save file onto the window).</li>
 <li>Change what you want, then <em>Save</em>. The editor checks the new file and backs up the old one first.</li>
 </ol>
 {guide}{faq}{in_game}{related}"#,
             lead = format!("{} {FREE_LINE}", game_lead(g).replace("{0}", &esc(g.name))),
+            web_button = if needs_app(g) { String::new() } else { format!(r#"<a class="btn alt" href="../{WEB_APP}">Use it in your browser</a>"#) },
+            or_web = if needs_app(g) { String::new() } else { format!(r#", or <a href="../{WEB_APP}">open it in your browser</a>"#) },
             find = if needs_app(g) {
                 "In the downloaded editor, <em>Find my game's saves</em> lists them for you.".to_string()
             } else {
@@ -2253,5 +2255,17 @@ mod single_player_list_tests {
             assert!(!single_player_only(online), "{online} has an online mode");
         }
         assert!(single_player_only("Deltarune"));
+    }
+}
+
+#[cfg(test)]
+mod needs_app_tests {
+    use super::*;
+
+    #[test]
+    fn every_name_is_a_listed_game() {
+        for n in NEEDS_APP {
+            assert!(crate::games::GAMES.iter().any(|g| g.name == *n), "{n} is not in the games list");
+        }
     }
 }

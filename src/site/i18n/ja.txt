@@ -291,8 +291,8 @@ FAQ
 What can't the browser version do?
 = ブラウザー版でできないことは？
 
-<a href="{0}">The browser version</a> can't search your folders for saves or back them up, so open the save yourself and keep a copy. Saving downloads the edited file. In Chrome and Edge it can write to the same file instead. After the first visit it works without a connection. Palworld and Hogwarts Legacy saves, and other SQLite saves, need the download.
-= <a href="{0}">ブラウザー版</a>はフォルダーからセーブデータを探したり、バックアップを取ったりできないので、セーブデータは自分で開き、コピーを取っておいてください。保存すると編集したファイルがダウンロードされます。ChromeとEdgeでは同じファイルに書き込むこともできます。一度開けば、その後は接続なしでも使えます。PalworldとHogwarts Legacyのセーブデータや、そのほかのSQLiteのセーブデータにはダウンロード版が必要です。
+<a href="{0}">The browser version</a> can't search your folders for saves or back them up, so open the save yourself and keep a copy. Saving downloads the edited file. In Chrome and Edge it can write to the same file instead. After the first visit it works without a connection. Database saves, Flash saves and some compressed saves (Palworld and Hogwarts Legacy among them) need the download.
+= <a href="{0}">ブラウザー版</a>はフォルダーからセーブデータを探したり、バックアップを取ったりできないので、セーブデータは自分で開き、コピーを取っておいてください。保存すると編集したファイルがダウンロードされます。ChromeとEdgeでは同じファイルに書き込むこともできます。一度開けば、その後は接続なしでも使えます。データベース形式のセーブ、Flash のセーブ、一部の圧縮されたセーブ（Palworld や Hogwarts Legacy など）にはダウンロード版が必要です。
 
 Keep them to single-player. In online or multiplayer modes an edited save can break the game's rules or get your account flagged.
 = シングルプレイだけで使ってください。オンラインやマルチプレイのモードでは、編集したセーブデータがゲームのルールに反したり、アカウントが目を付けられたりすることがあります。
@@ -380,3 +380,9 @@ Players have confirmed {0} games so far.
 
 The offline download and the browser version are both free, with no ads or tracking.
 = オフラインのダウンロード版もブラウザー版も無料で、広告もトラッキングもありません。
+
+In the downloaded editor, <em>Find my game's saves</em> lists them for you.
+= ダウンロード版では、<em>自分のゲームのセーブデータを探す</em>が一覧にしてくれます。
+
+<a href="{0}">Download the editor</a> and run it.
+= <a href="{0}">エディターをダウンロード</a>して起動してください。

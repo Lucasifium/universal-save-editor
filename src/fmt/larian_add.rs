@@ -194,9 +194,7 @@ fn put_i64(v: i64) -> Vec<u8> {
 pub(super) fn random_guid(taken: &HashSet<[u8; 16]>) -> [u8; 16] {
     use std::hash::{BuildHasher, Hasher};
     let state = std::collections::hash_map::RandomState::new();
-    let mut n = std::time::SystemTime::now()
-        .duration_since(std::time::UNIX_EPOCH)
-        .map_or(0, |d| d.as_nanos() as u64);
+    let mut n = crate::platform::unix_nanos() as u64;
     loop {
         let mut g = [0u8; 16];
         for half in g.chunks_mut(8) {

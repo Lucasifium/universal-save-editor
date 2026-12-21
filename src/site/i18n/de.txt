@@ -291,8 +291,8 @@ FAQ
 What can't the browser version do?
 = Was kann die Browser-Version nicht?
 
-<a href="{0}">The browser version</a> can't search your folders for saves or back them up, so open the save yourself and keep a copy. Saving downloads the edited file. In Chrome and Edge it can write to the same file instead. After the first visit it works without a connection. Palworld and Hogwarts Legacy saves, and other SQLite saves, need the download.
-= <a href="{0}">Die Browser-Version</a> kann deine Ordner nicht nach Spielständen durchsuchen und sie nicht sichern. Öffne den Spielstand also selbst und behalte eine Kopie. Beim Speichern wird die bearbeitete Datei heruntergeladen. In Chrome und Edge kann sie stattdessen in dieselbe Datei schreiben. Nach dem ersten Besuch funktioniert sie auch ohne Verbindung. Spielstände von Palworld und Hogwarts Legacy und andere SQLite-Spielstände brauchen die Download-Version.
+<a href="{0}">The browser version</a> can't search your folders for saves or back them up, so open the save yourself and keep a copy. Saving downloads the edited file. In Chrome and Edge it can write to the same file instead. After the first visit it works without a connection. Database saves, Flash saves and some compressed saves (Palworld and Hogwarts Legacy among them) need the download.
+= <a href="{0}">Die Browser-Version</a> kann deine Ordner nicht nach Spielständen durchsuchen und sie nicht sichern. Öffne den Spielstand also selbst und behalte eine Kopie. Beim Speichern wird die bearbeitete Datei heruntergeladen. In Chrome und Edge kann sie stattdessen in dieselbe Datei schreiben. Nach dem ersten Besuch funktioniert sie auch ohne Verbindung. Datenbank-Spielstände, Flash-Spielstände und manche komprimierten Spielstände (darunter Palworld und Hogwarts Legacy) brauchen die Download-Version.
 
 Keep them to single-player. In online or multiplayer modes an edited save can break the game's rules or get your account flagged.
 = Nur im Einzelspielermodus. In Online- oder Mehrspielermodi kann ein bearbeiteter Spielstand gegen die Regeln des Spiels verstoßen oder dein Konto auffällig machen.
@@ -380,3 +380,9 @@ Players have confirmed {0} games so far.
 
 The offline download and the browser version are both free, with no ads or tracking.
 = Die Offline-Version zum Herunterladen und die Browser-Version sind beide kostenlos, ohne Werbung und ohne Tracking.
+
+In the downloaded editor, <em>Find my game's saves</em> lists them for you.
+= In der heruntergeladenen Version listet <em>Spielstände meines Spiels finden</em> sie für dich auf.
+
+<a href="{0}">Download the editor</a> and run it.
+= <a href="{0}">Lade den Editor herunter</a> und starte ihn.
