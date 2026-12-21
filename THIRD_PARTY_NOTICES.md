@@ -7,6 +7,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | What | By | Licence |
 |---|---|---|
 | [LastEpochBuilder (Last Epoch save and item layout notes; item, affix, unique and skill names and passive and skill tree shapes)](https://github.com/weksil/LastEpochBuilder) | Kirill Mamontov | MIT |
+| [le-save-editor (Last Epoch item layout and test vectors)](https://github.com/IgorBabayan/le-save-editor) | Igor Babayan | MIT |
 | [CyberCAT-SimpleGUI (Cyberpunk 2077 item names and item classes) and CyberCAT (inventory layout)](https://github.com/Deweh/CyberCAT-SimpleGUI) | DeweySalt, Mathies Föls | MIT |
 | [WolvenKit (Cyberpunk 2077 save item layout, read for facts)](https://github.com/WolvenKit/WolvenKit) | WolvenKit contributors | GPL-3.0 |
 | [cp2077-save-editor (Cyberpunk 2077 object package reader, ported; where V's level, street cred, attributes and points are kept)](https://github.com/niposch/cp2077-save-editor) | niposch | MIT |
@@ -16,6 +17,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Elden Ring Nightreign save editor (save layout; relic, effect and effect pool tables)](https://github.com/alfizari/Elden-Ring-Nightreign-Save-Editor) | alfizari | MIT |
 | [Dark Souls Remastered and Sekiro save editors (item tables)](https://github.com/alfizari/Sekiro-Save-Editor) | alfizari | Apache-2.0 |
 | [Nioh 2 save editor (save offsets, item and gear slot layout, item and effect names)](https://github.com/alfizari/Nioh-2-Save-Editor) | alfizari | Apache-2.0 |
+| [EldenRing-SaveForge (Elden Ring carry and storage limits, upgrade levels and affinities of the Shadow of the Erdtree weapon types, which weapons take which Ashes of War, and bell bearing flags)](https://github.com/oisis/EldenRing-SaveForge) | oisis | GPL-3.0 |
 | [ER-Save-Editor (Elden Ring item names)](https://github.com/ClayAmore/ER-Save-Editor) | ClayAmore | Apache-2.0 |
 | [elden-ring-weapon-calculator (weapon upgrade levels and affinities)](https://github.com/ThomasJClark/elden-ring-weapon-calculator) | Tom Clark | MIT |
 | [MandarinJuice (encrypted save layer, ported)](https://github.com/mi5hmash/MandarinJuice) | Michał Gębicki | MIT |
@@ -28,14 +30,18 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [rgg_save_tool_py (Yakuza / Like a Dragon keys and checksums)](https://github.com/plyrthn/rgg_save_tool_py) | James and contributors | MIT |
 | [W3SavegameEditor (The Witcher 3 save layout)](https://github.com/Atvaark/W3SavegameEditor) | Atvaark | MIT |
 | [RE_RSZ (RE Engine field names)](https://github.com/alphazolam/RE_RSZ) | alphazolam | MIT |
+| [mhdb-wilds-data (Monster Hunter Wilds item carry limits and decoration names)](https://github.com/LartTyler/mhdb-wilds-data) | Tyler Lartonoix | GPL-3.0 |
+| [mhrice.info (Monster Hunter Rise item carry limits and armour upgrade steps, read for facts)](https://mhrise.mhrice.info/) | wwylele | facts only |
 | [Resident Evil 2 (2019) item and weapon ids (a community id list posted on the FearLess Cheat Engine forum, used for the names of `data/games/resident-evil-2-2019.toml`; facts only, checked against public saves)](https://fearlessrevolution.com/viewtopic.php?t=8539&start=45) | CJBok | facts only (ids and names), credited |
 | [Kingdom Come: Deliverance II item ids and names (the community item-id spreadsheet for the game's console commands, used for `src/fmt/kcd2_items.rs`; facts only, checked against public saves)](https://docs.google.com/spreadsheets/d/1xsfcoyXC-GfMUSIHaiDaRpRfzAvNJxG-XL4hCwj1_W4) | Toshio Riko | facts only (ids and names), credited |
 | [Resident Evil 4 (2023) item ids and English names (the game's item-name lookup table published in REEngine-Modding-Documentation, used for `data/games/resident-evil-4-2023.toml`; facts only, checked against a public save)](https://github.com/Havens-Night/REEngine-Modding-Documentation) | Havens-Night and contributors | facts only (ids and names), credited |
-| [P3R Save Lab (Persona 3 Reload save layout and field positions; sample saves used for checks only, not included)](https://github.com/Luckyseer/p3r-save-editor) | P3R Save Lab contributors | MIT |
+| [P3R Save Lab, now Persona Save Lab (Persona 3 Reload save layout and field positions; Persona 3 Reload and Persona 5 Royal item and skill names, and how each Persona starts out; sample saves used for checks only, not included)](https://github.com/Luckyseer/p3r-save-editor) | P3R Save Lab contributors | MIT |
 | [HyoutaTools (Tales of Vesperia save section table and field positions)](https://github.com/AdmiralCurtiss/HyoutaTools) | AdmiralCurtiss | MIT |
 | [sa2-gardening-tools and SA2SaveUtility (Sonic Adventure 2 Chao garden checksum and field positions, ported)](https://github.com/mattadatta/sa2-gardening-tools) | mattadatta, dfrood | GPL-3.0 |
 | [ArkhamSaveParser (Batman: Arkham City save container and record layout; its test saves used for checks only, not included)](https://github.com/ShikenNuggets/ArkhamSaveParser) | ShikenNuggets | MIT |
 | [P3R-Save-EnDecryptor (Persona 3 Reload Steam save encryption)](https://github.com/illusionyy/P3R-Save-EnDecryptor) | illusion0001 | MIT |
+| [Persona 5 Strikers Scramble Save Editor (Persona 5 Strikers item names and positions, Persona ids)](https://github.com/Amuyea-gbatemp/Persona-5-Strikers-Scramble-Save-Editor) | Amuyea | GPL-3.0 |
+| [Megami Tensei Fusion Tool (how each Persona 4 Golden Persona starts out; Persona 5 Strikers Persona and skill names)](https://github.com/aqiu384/megaten-fusion-tool) | aqiu384 | Unlicense |
 | [P4G Save Tool (Persona 4 Golden field positions, item, skill and Persona names)](https://github.com/fendevel/P4G-Save-Tool) | Jack P. Fenech | MIT |
 | [save-editors by BtEtta (Final Fantasy XIII party record and item list positions, item and component names; ported)](https://github.com/BtEtta/save-editors) | BtEtta | GPL-3.0 |
 | [ff9SaveLib (Final Fantasy IX save field order, used to place the item list and party records)](https://github.com/EuanFH/ff9SaveLib) | EuanFH | GPL-3.0 |
@@ -74,7 +80,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Eternity Keeper (Pillars of Eternity save reading: the binary object format and the declared type of each game class's fields, ported to Rust in src/fmt/pillars.rs; its public fixture saves were used for checks only, not included)](https://github.com/ktully/eternity-keeper) | the Eternity Keeper authors (2015) | GPL-3.0 |
 | [Underrail Save Editor (global.dat wrapper and the names of the player object's members; facts only, no code; the fixture saves of the respec editor were used for checks only, not included)](https://github.com/Chromdioxyde/underrail-save-editor) | Chromdioxyde | GPL-3.0 |
 | [project-zomboid-save-editor (Project Zomboid players.db player record layout; facts only, no code; the sample database was used for checks only, not included)](https://github.com/alexjthomson/project-zomboid-save-editor) | alexjthomson | no licence given, so facts only (file layout), credited |
-| [ree-save-editor (RE Engine save layout; the Resident Evil 2, 3, 7 and Village "Autostrong" Blowfish keys and file layout, ported; public Resident Evil 2, 3, 7 and Village sample saves from savegame.pro used for checks only, not included)](https://github.com/kvasszn/ree-save-editor) | kvasszn | GPL-3.0 |
+| [ree-save-editor (RE Engine save layout; Monster Hunter Wilds decoration ids; the Resident Evil 2, 3, 7 and Village "Autostrong" Blowfish keys and file layout, ported; public Resident Evil 2, 3, 7 and Village sample saves from savegame.pro used for checks only, not included)](https://github.com/kvasszn/ree-save-editor) | kvasszn | GPL-3.0 |
 | [civ6-save-parser (Civilization VI save layout, ported)](https://github.com/pydt/civ6-save-parser) | Mike Rosack and playyourdamnturn.com | MIT |
 | [civ6-cheat (Civilization VI gold markers and chunked packing, ported)](https://github.com/iqqmuT/civ6-cheat) | Tuomas Jaakola, Mike Rosack and playyourdamnturn.com | MIT |
 | [halbu (Diablo II character layout, skill names)](https://github.com/feored/halbu) | feor | MIT |
@@ -229,6 +235,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [CultOfTheLamb-SaveEditor (Cult of the Lamb: what each doctrine unlocks)](https://github.com/Gu-BRA/CultOfTheLamb-SaveEditor) | Fabio Barcelona, Gu-BRA | MIT |
 | [lamb-mp-decoder (Cult of the Lamb `.mp` envelope: key, IV, AES and LZ4 blocks; facts, no code)](https://github.com/matthewmmorrow/lamb-mp-decoder) | Matthew Morrow | MIT |
 | [SavePrism (Slime Rancher record framing; facts, no code)](https://github.com/huseyincancalti/saveprism) | Hüseyin Can Çaltı | MIT |
+| [SRML (Slime Rancher: the order of the player record's last lists; facts, no code)](https://github.com/SlimeRancherModding/SRML) | SlimeRancherModding | GPL-3.0 |
+| [SR2SE (Slime Rancher 2 save layout, item names, upgrade and plot numbers; facts, no code)](https://github.com/Microb4ek/SlimeRancher2-save-editor-SR2SE) | Microb4ek and SR2SE contributors | MIT |
 | [FileDBReader (Anno FileDB / BBDom layout; facts, no code)](https://github.com/anno-mods/FileDBReader) | anno-mods | facts only (no licence file; no code used) |
 | [RDAExplorer (Anno RDA 2.2 archive layout; facts, no code)](https://github.com/lysannschlegel/RDAExplorer) | lysannschlegel | facts only (no licence file; no code used) |
 | [astroneer-save (Astroneer container: magic, sizes and the 4 KiB zlib window; facts, no code)](https://github.com/NotFabii/astroneer-save-editor) | NotFabii | MIT |
@@ -295,6 +303,7 @@ Copyright notices of the projects above whose code or tables were used:
 - Elden Ring Nightreign save editor (relic, effect and effect pool tables): Copyright (c) 2024 Ahmed. Licensed under MIT.
 - Dark Souls Remastered and Sekiro save editors (item tables): alfizari. Licensed under Apache-2.0.
 - Nioh 2 save editor (item and effect names): alfizari. Licensed under Apache-2.0.
+- EldenRing-SaveForge (Elden Ring carry and storage limits, weapon and Ash of War data, bell bearing flags): oisis. Licensed under GPL-3.0.
 - ER-Save-Editor (Elden Ring item names): ClayAmore. Licensed under Apache-2.0.
 - elden-ring-weapon-calculator (weapon upgrade levels and affinities): Copyright (c) 2022 Tom Clark <tom@tclark.io>. Licensed under MIT.
 - MandarinJuice (encrypted save layer, ported): Copyright (c) 2026 Michał Gębicki. Licensed under MIT.
@@ -313,7 +322,7 @@ Copyright notices of the projects above whose code or tables were used:
 - grim-dawn-save-editor (Grim Dawn character block layouts, ported): Copyright (c) 2026 Zez (kraken444444). Licensed under MIT.
 - GDParser (Grim Dawn save encryption): Copyright (c) 2021 Christopher David Elison. Licensed under MIT.
 - TQVaultAE (Titan Quest save key/value layout): Copyright (c) 2006-2012 Brandon Wallace. Licensed under MIT.
-- P3R Save Lab (Persona 3 Reload save layout and field positions): Copyright (c) 2026 P3R Save Lab contributors. Licensed under MIT.
+- P3R Save Lab (Persona 3 Reload save layout and field positions; Persona 3 Reload and Persona 5 Royal item and skill names and Persona data): Copyright (c) 2026 P3R Save Lab contributors. Licensed under MIT.
 - P3R-Save-EnDecryptor (Persona 3 Reload Steam save encryption): Copyright (c) 2024 illusion0001. Licensed under MIT.
 - P4G Save Tool (Persona 4 Golden field positions, item, skill and Persona names): Copyright (c) 2016 Jack P. Fenech. Licensed under MIT.
 - bl3-cli-saveedit (Borderlands 3 save and profile keys, currency and key hashes, experience table, SDU limits, item flags, item serial layout, gear codes, gear tables and cosmetics lists): Copyright (c) 2020-2021 CJ Kucera (cj@apocalyptech.com). Licensed under Zlib. Altered: rewritten in Rust; the tables were trimmed to object names.

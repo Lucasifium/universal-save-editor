@@ -2,11 +2,34 @@
 
 ## Unreleased
 
+- Persona 5 Royal: add Personas to Joker's empty slots and register any Persona in the compendium. Skill, weapon, gun and accessory names now match the game.
+- Persona 4 Golden: edit the party's levels, stats and skills, Social Link ranks and the compendium, and add new Personas. Setting a level sets its experience too.
+- Persona 3 Reload: edit items, difficulty, Personas and their skills, party stats and the compendium. Episode Aigis saves open too. Ken and Koromaru are no longer swapped.
+- Persona 5 Strikers: add any item, change the party's levels and skills, carry new Personas and fill the compendium.
+- Monster Hunter Rise: add items and charms, fill the pouch, upgrade armour and max crafting materials. Sunbreak items now show by name.
+- Monster Hunter Wilds: add items and decorations, and edit the item pouch.
+- Monster Hunter: World (saves from before Iceborne): edit the item and ammo pouches.
+- Pokémon Infinite Fusion: change a Pokémon's species or fusion, moves, Ability, held item, Poké Ball and nickname, and add or remove bag items.
+- Pokémon fan games made with Pokémon Essentials have a screen of their own: money, badges, party, PC boxes and bag.
+- Browser version: Minecraft Bedrock worlds now open. Before, they stopped the page.
+- Browser version: the XCOM 2 profile file no longer stops the page.
+- Browser version: saves it can't open now say so and point to the download.
+- Elden Ring: weapons, armor and Ashes of War you add are registered in the save the way the game does it. You can now remove any item that isn't equipped, quantities stop at the most the game lets you carry or store, Shadow of the Erdtree weapon types can be upgraded, and the item lists open on more characters.
+- Elden Ring: set flask charges and level, the Wondrous Physick's tears, the equipped Great Rune and Talisman Pouches. Fit Ashes of War on weapons, and tick the bell bearings the Twin Maiden Husks have.
 - Graveyard Keeper: edit technology points, energy and the counts of the items you carry.
 - Cult of the Lamb: opens the saves of version 1.5 and later. Add items, edit followers and their traits, swap doctrines, and unlock tarot cards, relics, weapons, fleeces and more.
+- Slime Rancher 2: a new screen for newbucks, upgrades, the refinery, the vacpack, silos and ranch plots.
+- Slime Rancher: pick items by name, set the refinery's counts, and bring plort prices back to full.
 - Nioh 2: change the level, familiarity and effect values of weapons, armour, soul cores and accessories.
 - S.T.A.L.K.E.R.: set how many medkits, food, grenades and ammo boxes you carry, and repair weapons and suits.
 - Salt and Sanctuary: change your creed, and your standing and devotion with each one.
+- XCOM 2: move a soldier's weapon or armour to another tier.
+- Tears of the Kingdom: upgrade armour, from 0 to 4.
+- Last Epoch: items from current game versions can be edited.
+- The Sims 4: set a Sim's job level.
+- Blasphemous: add or take out prayers and relics.
+- Final Fantasy I, III and IV Pixel Remaster: characters can learn and forget spells.
+- Titan Quest: change the kill and death counters.
 - Deltarune: items, gear, storage and spells are listed by name, including in Chapter 2 and later.
 - Minecraft Java and Bedrock: fill empty slots, swap or remove items, and add or remove enchantments in the inventory, armour slots and ender chest. The player's position, the game rules and a Repair all items button are new too.
 - Skyrim: set health, magicka, stamina, carry weight and dragon souls, and learn spells from a list sorted by school.
@@ -15,6 +38,8 @@
 - Morrowind: items and spells are listed by name and new ones can be added. Faction rank and reputation can be edited.
 - Oblivion: add base-game items and learn spells. Names in saves from a Russian Windows show in the right letters.
 - Big saves open in about half the time and use far less memory, so more late-game X4: Foundations saves open in full. The browser version says when a file is too big for it.
+- Screen readers now read the name of more fields, and Preferences and the Save manager start with the keyboard on their first control.
+- More names are translated, RimWorld needs show as percentages, and Tears of the Kingdom lists more materials by name.
 
 ## 0.9.15
 

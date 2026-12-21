@@ -64,8 +64,8 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         }
     });
     let help = tr("How many of each item the character carries. A stack with condition or other details on it (most weapons and armour) is shown but can't be changed, and neither can keys. Items without a name are shown by the game's item number.");
-    super::dashboards::grouped(ui, cx, tr("Inventory"), "/Items", tr("item name"), help);
-    super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("item name"), tr("Ammo, food, chems and crafting parts the character doesn't carry. Set a count and save; the items join the inventory."));
+    super::dashboards::grouped(ui, cx, tr("Inventory"), "/Items", help);
+    super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Ammo, food, chems and crafting parts the character doesn't carry. Set a count and save; the items join the inventory."));
     let names_at = |cx: &GameCtx, base: &str| -> Vec<(String, String)> {
         match cx.get(base) {
             Some(serde_json::Value::Object(m)) => m.keys().map(|k| (k.clone(), format!("{base}/{}", crate::json_view::pointer_escape(k)))).collect(),

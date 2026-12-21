@@ -31,7 +31,7 @@ pub struct Wrap {
 const DW8_SIZE: usize = 0xb7f49;
 const PW3_SIZE: usize = 0x135d04;
 const PW4_SIZE: usize = 0x27161C;
-const P5S_SIZE: usize = 0x55DEA0;
+pub(super) const P5S_SIZE: usize = 0x55DEA0;
 const DW8_INNER: u32 = 0x1310_0200;
 
 pub const KIND_DW8: &str = "Dynasty Warriors 8: Xtreme Legends save";
@@ -151,30 +151,11 @@ fn pw4_fix(d: &mut Vec<u8>) {
     }
 }
 
-// ---- Persona 5 Strikers slots
-const P5S_HEADER: usize = 0x1C;
-const P5S_SLOT: usize = 0x88DF4 + 2 * 33;
-const P5S_NAME: usize = 0x87842;
-
-fn p5s_fix(d: &mut Vec<u8>) {
+pub(super) fn p5s_fix(d: &mut Vec<u8>) {
     let n = d.len();
     if n > 4 {
         d[n - 4] = byte_sum(&d[..n - 4]);
     }
-}
-
-fn p5s_occupied(d: &[u8], slot: usize) -> bool {
-    let base = P5S_HEADER + slot * P5S_SLOT;
-    if d[base..base + 2] == [0xff, 0xff] {
-        return false;
-    }
-    [P5S_NAME, P5S_NAME + 33].iter().all(|off| {
-        let name = &d[base + off..base + off + 33];
-        match name.iter().position(|b| *b == 0) {
-            Some(n) if name[0] != 0 => std::str::from_utf8(&name[..n]).is_ok_and(|s| !s.chars().any(|c| c.is_control())),
-            _ => false,
-        }
-    })
 }
 
 /// Opens a file of one of the four games: (how to write it back, plain data).
@@ -283,39 +264,6 @@ const DW8_NAMES: [&str; 42] = [
     "Xiaoqiao", "Fuxi", "Nuwa", "Ziluan",
 ];
 
-const CONSUMABLES: [(usize, &str); 34] = [
-    (0x869B2, "Adhesive Bandage"), (0x869B8, "Medicine"), (0x869DA, "Devil Fruit"), (0x869DC, "Life Stone"), (0x869DE, "Bead"), (0x869E0, "Bead Chain"),
-    (0x869EE, "Soul Drop"), (0x869F0, "Snuff Soul"), (0x869F2, "Chewing Soul"), (0x869F4, "Soul Food"), (0x869F6, "Soma"), (0x86A02, "Revival Bead"),
-    (0x86A04, "Balm of Life"), (0x86A06, "Rescue Pill"), (0x86A08, "Resuscitation Pill"), (0x86AA2, "Leblanc Coffee"), (0x86AA4, "Gyutan Stew"),
-    (0x86AA6, "Salmon Bowl"), (0x86AA8, "Leblanc Curry"), (0x86AAA, "Miso Ramen"), (0x86AAC, "Jingisukan"), (0x86AAE, "Seafood Bowl"),
-    (0x86AB0, "Okinawa Soba"), (0x86AB2, "Kyoto Curry"), (0x86AB4, "Goya Chanpuru"), (0x86AB6, "Goat Soup"), (0x86AB8, "Churrasco"),
-    (0x86ABA, "Obanzai"), (0x86ABC, "Okonomiyaki"), (0x86ABE, "Crab Hot Pot"), (0x86AC0, "Osaka Sushi"), (0x86AC2, "Kushikatsu"),
-    (0x86AC4, "Master Coffee"), (0x86AC8, "Master Curry"),
-];
-
-const INGREDIENTS: [(usize, &str); 20] = [
-    (0x86B06, "Select Coffee Beans"), (0x86B08, "Salmon"), (0x86B0A, "Gyutan"), (0x86B0C, "Carrot"), (0x86B0E, "Onion"), (0x86B10, "Pork"), (0x86B12, "Rice"),
-    (0x86B14, "Flour"), (0x86B16, "Miso"), (0x86B18, "Lamb Meat"), (0x86B1A, "Cabbage"), (0x86B1C, "Tuna"), (0x86B1E, "Egg"), (0x86B20, "Beef"),
-    (0x86B22, "Cooking Awamori"), (0x86B24, "Goya"), (0x86B26, "Tofu"), (0x86B28, "Goat Meat"), (0x86B2A, "Kamo-Nasu Eggplant"), (0x86B2C, "Crab"),
-];
-
-const INCENSES: [(usize, &str); 7] = [
-    (0x869C6, "Power Incense"), (0x869C8, "Magic Incense"), (0x869CA, "Guard Incense"), (0x869CC, "Speed Incense"), (0x869CE, "Luck Incense"),
-    (0x869D0, "HP Incense"), (0x869D2, "SP Incense"),
-];
-
-const REMEDIES: [(usize, &str); 9] = [
-    (0x86A16, "Hot and Sour Tea"), (0x86A18, "Super Jolt"), (0x86A1A, "Mental Floss"), (0x86A1C, "Donut-Worry"), (0x86A1E, "Soothing Towel"),
-    (0x86A20, "Wide Eye Drops"), (0x86A22, "Repentance Ashes"), (0x86A24, "Hiranya"), (0x86A26, "Amrita Soda"),
-];
-
-const SKILL_CARDS: [(usize, &str); 24] = [
-    (0x871CA, "Agi"), (0x871CC, "Agilao"), (0x871CE, "Agidyne"), (0x871D2, "Maragi"), (0x871DA, "Bufu"), (0x871DC, "Bufula"), (0x871DE, "Bufudyne"),
-    (0x871E2, "Mabufu"), (0x871EA, "Zio"), (0x871EC, "Zionga"), (0x871EE, "Ziodyne"), (0x871F2, "Mazio"), (0x871FA, "Garu"), (0x871FC, "Garula"),
-    (0x871FE, "Garudyne"), (0x87202, "Magaru"), (0x8720A, "Psi"), (0x87212, "Mapsi"), (0x8721A, "Frei"), (0x87222, "Mafrei"), (0x8722A, "Kouha"),
-    (0x8723E, "Eiha"), (0x87272, "Dia"), (0x87278, "Media"),
-];
-
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     if d.len() == DW8_SIZE - 5 {
@@ -361,35 +309,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Ok(b.finish(KIND_PW4, Checksum::Custom(pw4_fix)).with_note(crate::i18n::tr("Beli and the quantity of every coin you already own (by coin id). The object checksums are updated when you save.")));
     }
     if d.len() == P5S_SIZE {
-        let groups: [(&str, &[(usize, &str)]); 5] = [
-            ("Consumables", &CONSUMABLES),
-            ("Cooking ingredients", &INGREDIENTS),
-            ("Incenses", &INCENSES),
-            ("Ailment remedies", &REMEDIES),
-            ("Skill cards", &SKILL_CARDS),
-        ];
-        for slot in 1..10 {
-            if !p5s_occupied(d, slot) {
-                continue;
-            }
-            let base = P5S_HEADER + slot * P5S_SLOT;
-            let s = format!("Save slot {slot}");
-            b.ranged(&[&s, "Money"], base + 0x8788E, Kind::U32, 0, 9_999_999);
-            b.ranged(&[&s, "Persona points"], base + 0x87892, Kind::U32, 0, 9_999_999);
-            b.ranged(&[&s, "Unspent BOND points"], base + 0x876E2, Kind::U32, 0, 999);
-            for (group, items) in groups {
-                for (rel, name) in items {
-                    let at = base + rel;
-                    if d[at + 1] == 0 && (1..=99).contains(&d[at]) {
-                        b.ranged(&[&s, group, name], at, Kind::U8, 1, 99);
-                    }
-                }
-            }
-        }
-        if b.is_empty() {
-            return Err("no occupied save slot".into());
-        }
-        return Ok(b.finish(KIND_P5S, Checksum::Custom(p5s_fix)).with_note(crate::i18n::tr("For each save slot: money, Persona points, BOND points and the stacks you already hold of consumables, cooking ingredients, incenses, remedies and skill cards. The checksum is updated when you save.")));
+        return super::p5s::parse(d);
     }
     Err("not a Koei Tecmo save".into())
 }

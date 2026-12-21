@@ -1724,7 +1724,7 @@ pub(super) const BLASPHEMOUS: Spec = Spec {
     accent: (150, 20, 30),
     kind: None,
     markers: &["/commonElements/ID_STATS/currentValues/Purge", "/commonElements/ID_PERSISTENT_MANAGER"],
-    subtitle: "savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt, and what you own by name: rosary beads and sword hearts can be added or taken out; prayers, relics, bones and quest items are shown only, as owning them early can break the story.",
+    subtitle: "Tears of Atonement, current health and fervour, the upgrade levels of each stat and the flask count. Rosary beads, prayers, relics and sword hearts can be added or taken out. Bones and quest items are shown only, because owning them early can break the story.",
     tiles: &[
         ("Tears of Atonement", "/commonElements/ID_STATS/currentValues/Purge"),
         ("Health", "/commonElements/ID_STATS/currentValues/Life"),
@@ -1820,7 +1820,7 @@ pub(super) const BLASPHEMOUS: Spec = Spec {
         List {
             title: "Prayers",
             path: "/commonElements/ID_INVENTORY/ownPrayers",
-            shape: Shape::Ids { free: &[], keep: &["/commonElements/ID_INVENTORY/wearPrayers"] },
+            shape: Shape::Ids { free: &["PR01", "PR03", "PR04", "PR05", "PR07", "PR08", "PR09", "PR10", "PR11", "PR12", "PR14", "PR15", "PR16", "PR101", "PR201", "PR202", "PR203"], keep: &["/commonElements/ID_INVENTORY/wearPrayers"] },
             names: &[
                 ("PR01", "Seguiriya to your Eyes like Stars"),
                 ("PR03", "Debla of the Lights"),
@@ -1845,7 +1845,7 @@ pub(super) const BLASPHEMOUS: Spec = Spec {
         List {
             title: "Relics",
             path: "/commonElements/ID_INVENTORY/ownRellics",
-            shape: Shape::Ids { free: &[], keep: &["/commonElements/ID_INVENTORY/wearRellics"] },
+            shape: Shape::Ids { free: &["RE01", "RE02", "RE03", "RE04", "RE05", "RE07", "RE10"], keep: &["/commonElements/ID_INVENTORY/wearRellics"] },
             names: &[
                 ("RE01", "Blood Perpetuated in Sand"),
                 ("RE02", "Incorrupt Hand of the Fraternal Master"),

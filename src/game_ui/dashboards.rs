@@ -29,7 +29,7 @@ fn grid(ui: &mut Ui, cx: &mut GameCtx, id: &str, rows: &[(&str, String)]) {
 
 /// A panel for an object of groups (`/Items/Weapons/Iron Dagger`): a tab per group, a box to
 /// filter by name and the group's rows A to Z. Nothing when the object is missing or empty.
-pub(super) fn grouped(ui: &mut Ui, cx: &mut GameCtx, title: &str, path: &str, hint: &str, help: &str) {
+pub(super) fn grouped(ui: &mut Ui, cx: &mut GameCtx, title: &str, path: &str, help: &str) {
     // Tabs in a fixed order, the catch-all last; any other name (a school of magic) A to Z before it.
     const ORDER: [&str; 21] = [
         tx("Weapons"),
@@ -65,7 +65,7 @@ pub(super) fn grouped(ui: &mut Ui, cx: &mut GameCtx, title: &str, path: &str, hi
         let shown: Vec<String> = groups.iter().map(|g| crate::i18n::tr_any(g).to_string()).collect();
         let t = tabs(ui, path, &shown);
         let base = join(path, &groups[t]);
-        let q = super::screens2::filter_box(ui, path, hint);
+        let q = super::screens2::filter_box(ui, path, tr("Type to filter…"));
         let mut rows: Vec<(String, String)> = keys(cx, &base).into_iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).map(|k| (k.clone(), join(&base, &k))).collect();
         super::sort_by_name(&mut rows);
         egui::ScrollArea::vertical().show_list(ui, (path, "list", t), 380.0, |ui| super::fit_rows(ui, cx, (path, "rows", t), &rows, 90.0, 84.0));
@@ -81,9 +81,9 @@ pub(super) fn elder_scrolls(ui: &mut Ui, cx: &mut GameCtx, morrowind: bool) {
     } else {
         tr("How many of each item the character carries. Keys, quest items and items from mods or made in the game are shown but can't be changed.")
     };
-    grouped(ui, cx, tr("Inventory"), "/Inventory", tr("item name"), help);
-    grouped(ui, cx, tr("Add items"), "/Add items", tr("item name"), tr("Base-game items the character doesn't carry. Set a count and save; the items join the inventory."));
-    grouped(ui, cx, tr("Spells"), "/Spells", tr("spell name"), tr("Tick a spell to learn it, as if the character had bought it. Known spells stay ticked and can't be forgotten here."));
+    grouped(ui, cx, tr("Inventory"), "/Inventory", help);
+    grouped(ui, cx, tr("Add items"), "/Add items", tr("Base-game items the character doesn't carry. Set a count and save; the items join the inventory."));
+    grouped(ui, cx, tr("Spells"), "/Spells", tr("Tick a spell to learn it, as if the character had bought it. Known spells stay ticked and can't be forgotten here."));
     let factions = keys(cx, "/Factions");
     if factions.is_empty() {
         return;
@@ -247,14 +247,14 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("The rank of each base-game perk; for a magazine, the issues read. A perk of the S.P.E.C.I.A.L. chart can be raised to its top rank (it uses no perk points, and ranks can't be taken away), and so can the issues read of a magazine whose issues all raise one perk. Level and S.P.E.C.I.A.L. requirements aren't checked. Perks from add-ons aren't listed."));
         });
     }
-    grouped(ui, cx, tr("Spells"), "/Spells", tr("spell name"), tr("Tick a spell to learn it, as if the character had read its spell tome. Known spells stay ticked and can't be forgotten here."));
+    grouped(ui, cx, tr("Spells"), "/Spells", tr("Tick a spell to learn it, as if the character had read its spell tome. Known spells stay ticked and can't be forgotten here."));
     let help = if fallout {
         tr("How many of each item the character carries. Items without a name (armour, clothing, weapon mods, items from mods) are shown by the game's item number. Items with mods, condition or a name of their own, keys and holotapes are shown but can't be changed.")
     } else {
         tr("How many of each item the character carries. Items without a name (weapons, armour, books, items from mods) are shown by the game's item number. Quest items are shown but can't be changed.")
     };
-    grouped(ui, cx, tr("Inventory"), "/Items", tr("item name"), help);
-    grouped(ui, cx, tr("Add items"), "/Add items", tr("item name"), tr("Base-game items the character doesn't carry. Set a count and save; the items join the inventory."));
+    grouped(ui, cx, tr("Inventory"), "/Items", help);
+    grouped(ui, cx, tr("Add items"), "/Add items", tr("Base-game items the character doesn't carry. Set a count and save; the items join the inventory."));
     if cx.get("/Game time").is_some() {
         panel(ui, "Game time", |ui| object_columns(ui, cx, "beth_time", "/Game time", |k| k.to_string()));
     }
@@ -424,7 +424,7 @@ fn hades_more(ui: &mut Ui, cx: &mut GameCtx, two: bool) {
                     cx.label(ui, name, level);
                     cx.compact(ui, level, 70.0);
                     if cx.get(unlocked).is_some() {
-                        cx.editor(ui, unlocked, 40.0);
+                        cx.editor_named(ui, unlocked, 40.0, &format!("{}, {}", crate::i18n::tr_any(name), tr("Unlocked")));
                     } else {
                         ui.weak("\u{2013}");
                     }
@@ -456,7 +456,7 @@ fn hades_more(ui: &mut Ui, cx: &mut GameCtx, two: bool) {
                     cx.editor(ui, &count, 80.0);
                     if !narrow {
                         if cx.get(&got).is_some() {
-                            cx.editor(ui, &got, 40.0);
+                            cx.editor_named(ui, &got, 40.0, &format!("{}, {}", hades_keepsake(k, two), tr("Received")));
                         } else {
                             ui.weak("\u{2013}");
                         }
@@ -543,7 +543,7 @@ pub fn stardew(ui: &mut Ui, cx: &mut GameCtx) {
             if let (Some(h), Some(m)) = (cx.num(&join(p, "stamina")), cx.num(&join(p, "maxStamina"))) {
                 meter(ui, "Energy", h, m, Color32::from_rgb(220, 180, 50));
             }
-            grid(ui, cx, "sdv_health", &[("Max health", join(p, "maxHealth")), ("Max energy", join(p, "maxStamina")), ("Backpack slots", join(p, "maxItems")), ("House upgrades", join(p, "houseUpgradeLevel")), ("Deepest mine level", join(p, "deepestMineLevel"))]);
+            grid(ui, cx, "sdv_health", &[("Max health", join(p, "maxHealth")), ("Max energy", join(p, "maxStamina")), (crate::i18n::tx("Backpack slots"), join(p, "maxItems")), (crate::i18n::tx("House upgrades"), join(p, "houseUpgradeLevel")), (crate::i18n::tx("Deepest mine level"), join(p, "deepestMineLevel"))]);
         });
     };
     let right = |ui: &mut Ui, cx: &mut GameCtx| {
@@ -723,15 +723,16 @@ pub fn balatro(ui: &mut Ui, cx: &mut GameCtx) {
             egui::Grid::new(("bal_cards", title)).num_columns(3).striped(true).spacing([12.0, 4.0]).show(ui, |ui| {
                 for c in &cards {
                     let cp = join(area, c);
-                    ui.label(RichText::new(cx.text(&format!("{cp}/label")).unwrap_or_else(|| c.clone())).strong());
+                    let card = cx.text(&format!("{cp}/label")).unwrap_or_else(|| c.clone());
+                    ui.label(RichText::new(&card).strong());
                     ui.horizontal(|ui| {
                         ui.weak(tr("sells for"));
-                        cx.editor(ui, &format!("{cp}/sell_cost"), 50.0);
+                        cx.editor_named(ui, &format!("{cp}/sell_cost"), 50.0, &format!("{card}, {}", tr("sells for")));
                     });
                     ui.horizontal(|ui| {
                         if cx.get(&format!("{cp}/edition")).is_some() {
                             ui.weak(tr("edition"));
-                            cx.editor(ui, &format!("{cp}/edition/type"), 90.0);
+                            cx.editor_named(ui, &format!("{cp}/edition/type"), 90.0, &format!("{card}, {}", tr("edition")));
                         }
                     });
                     ui.end_row();
@@ -752,7 +753,12 @@ pub fn balatro(ui: &mut Ui, cx: &mut GameCtx) {
                     let hp = join("/GAME/hands", h);
                     ui.label(h.as_str());
                     for f in ["level", "chips", "mult"] {
-                        ui.horizontal(|ui| cx.editor(ui, &format!("{hp}/{f}"), 60.0));
+                        let column = match f {
+                            "level" => tr("Level"),
+                            "chips" => tr("Chips"),
+                            _ => tr("Mult"),
+                        };
+                        ui.horizontal(|ui| cx.editor_named(ui, &format!("{hp}/{f}"), 60.0, &format!("{h}, {column}")));
                     }
                     ui.end_row();
                 }
@@ -993,13 +999,13 @@ pub fn slay_the_spire(ui: &mut Ui, cx: &mut GameCtx) {
                 for (n, it) in items.iter().enumerate() {
                     let ip = format!("{p}/{n}");
                     if it.is_object() {
-                        cx.editor(ui, &format!("{ip}/id"), 150.0);
+                        cx.editor_named(ui, &format!("{ip}/id"), 150.0, &tr("Card"));
                         ui.horizontal(|ui| {
                             ui.weak("+").on_hover_text(tr("Upgrade count"));
-                            cx.editor(ui, &format!("{ip}/upgrades"), 34.0);
+                            cx.editor_named(ui, &format!("{ip}/upgrades"), 34.0, &tr("Upgrades"));
                         });
                     } else {
-                        cx.editor(ui, &ip, 150.0);
+                        cx.editor_named(ui, &ip, 150.0, &tr("Card"));
                         ui.label("");
                     }
                     if crate::widgets::small_button(ui, "\u{00D7}").on_hover_text(tr("Remove")).clicked() {
@@ -1155,7 +1161,7 @@ pub fn rpg_maker(ui: &mut Ui, cx: &mut GameCtx) {
             egui::Grid::new(("rm_inv", key)).num_columns(3).striped(true).spacing([10.0, 3.0]).show(ui, |ui| {
                 for id in ids {
                     ui.label(format!("#{id}"));
-                    cx.editor(ui, &format!("{base}/{id}"), 70.0);
+                    cx.editor_named(ui, &format!("{base}/{id}"), 70.0, &format!("#{id}"));
                     if crate::widgets::small_button(ui, "\u{00D7}").on_hover_text(tr("Remove from the party")).clicked() {
                         let mut left = held.clone();
                         left.remove(id);
@@ -1275,6 +1281,39 @@ const ONIMUSHA_LOOKS: [(&str, &[i64]); 3] = [
     ("Outfits", &[413, 5932, 14381, 18152, 14134, 24143, 28924, 32509]),
     ("Haori coats", &[28716, 8133, 30419, 28160, 31281, 30505, 16477, 9549, 18329, 13169, 13810, 26655, 24318]),
 ];
+
+/// A value kept as 0 to 1, shown and typed as a percentage.
+fn percent_box(ui: &mut Ui, cx: &mut GameCtx, p: &str, name: &str) {
+    let Some(v) = cx.num(p) else { return };
+    let editable = cx.can_edit(p);
+    let mut pct = v * 100.0;
+    let modified = cx.modified(p);
+    if modified {
+        super::note_edited(ui);
+    }
+    let color = if modified { crate::theme::fg(ui, crate::theme::MODIFIED) } else { ui.visuals().text_color() };
+    ui.horizontal(|ui| {
+        ui.scope(|ui| {
+            ui.visuals_mut().override_text_color = Some(color);
+            let drag = egui::DragValue::new(&mut pct).range(0.0..=100.0).clamp_existing_to_range(false).max_decimals(1).suffix("%");
+            let r = ui.add_enabled(editable, drag);
+            r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, editable, name));
+            if r.changed() && percent_changed(v, pct) {
+                cx.set(p, Value::from(pct.clamp(0.0, 100.0) / 100.0));
+            }
+        });
+        let opts = crate::widgets::EditOpts { tree: cx.tree, baseline: Some(cx.baseline), name: None, spoken: Some(name), kind: None, show_in_tree: false, reset_button: true };
+        if let Some(orig) = cx.get(p).cloned().and_then(|cur| crate::widgets::reset_button(ui, p, &cur, editable, &opts)) {
+            cx.set(p, orig);
+        }
+    });
+}
+
+/// Whether `pct` differs from what a percent box shows for `v`. Leaving a focused box hands
+/// the shown, rounded number back, which must not count as an edit.
+fn percent_changed(v: f64, pct: f64) -> bool {
+    (pct * 10.0 - (v * 1000.0).round()).abs() > 1e-6
+}
 
 /// The "Appearances" panel: which looks the game offers, and buttons to unlock the rest.
 fn onimusha_appearances(ui: &mut Ui, cx: &mut GameCtx) {
@@ -1652,11 +1691,11 @@ pub fn rimworld(ui: &mut Ui, cx: &mut GameCtx) {
                 ui.end_row();
                 for k in &needs {
                     ui.label(words(k));
-                    cx.cell(ui, &join(&format!("{base}/Needs"), k), 100.0);
+                    percent_box(ui, cx, &join(&format!("{base}/Needs"), k), &words(k));
                     ui.end_row();
                 }
             });
-            ui.weak(tr("From 0 (empty) to 1 (full)."));
+            ui.weak(tr("From 0% (empty) to 100% (full)."));
         });
         let health = keys(cx, &format!("{base}/Health"));
         egui::CollapsingHeader::new(tr("Health conditions")).id_salt(("rw_health", t)).show(ui, |ui| {
@@ -1716,7 +1755,7 @@ pub fn rimworld(ui: &mut Ui, cx: &mut GameCtx) {
             egui::Grid::new("rw_silver_g").num_columns(2).striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
                 for s in &stacks {
                     ui.label(s); // i18n-ok: a name or value from the save, or already translated
-                    cx.editor(ui, &join("/Silver", s), 100.0);
+                    cx.editor_named(ui, &join("/Silver", s), 100.0, s);
                     ui.end_row();
                 }
             });
@@ -1835,5 +1874,16 @@ mod hades_name_tests {
         assert_eq!(super::hades_keepsake("ForceAresBoonKeepsake", false), "Blood-Filled Vial");
         assert_eq!(super::hades_keepsake("ReincarnationKeepsake", false), "Lucky Tooth");
         assert_eq!(super::hades_keepsake("ReincarnationKeepsake", true), "Luckier Tooth");
+    }
+}
+
+#[cfg(test)]
+mod percent_tests {
+    #[test]
+    fn leaving_a_percent_box_is_not_an_edit() {
+        assert!(!super::percent_changed(0.734562, 73.5));
+        assert!(!super::percent_changed(1.0, 100.0));
+        assert!(super::percent_changed(0.734562, 73.0));
+        assert!(super::percent_changed(0.5, 75.0));
     }
 }

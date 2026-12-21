@@ -116,6 +116,7 @@ DyingLight2	sample	public fixture from the DL2_Save_Editor repository
 Dynasty Warriors 4 Hyper	sample	public saves from a save-sharing site
 Dynasty Warriors 7: Xtreme Legends Definitive Edition	sample	public saves from a save-sharing site
 ENDER LILIES: Quietus of the Knights	sample	public saves from a save-sharing site
+Essentials	sample	public fixture from the pkmnz-save-editor repository
 EVERSPACE	sample	public saves from a save-sharing site
 EldenRing	sample	public fixture from the Game-Saves repository; summoning pools, colosseums and blessing levels also read on a public Shadow of the Erdtree era save (six character slots)
 Enter the Gungeon	sample	public saves from a save-sharing site
@@ -271,9 +272,10 @@ Ori and the Blind Forest	sample	public fixture from the Game-Saves repository
 Outer Wilds	sample	public fixture from the Game-Saves repository
 Outward	sample	public saves from savegame.pro (pc-outward-savegame)
 OxygenNotIncluded	sample	public fixture from the oni-save-parser repository
-P3r	none	no public save found
+P3r	sample	public Steam saves shared on GameBanana
 P4g	sample	public 2020 PC save pack from savegame.pro
 P5r	sample	public fixture from the persona-5-royal-save repository
+P5s	sample	two public PC saves from a save-sharing site, seven save slots in all
 PAYDAY 2	sample	public save from savegameworld.com (pc-payday-2-savegame)
 PC Building Simulator	sample	public saves from savegameworld.com (pc-pc-building-simulator-savegame)
 Palworld	sample	public fixture from the pygvas repository
@@ -351,6 +353,7 @@ Slay the Spire 2	sample	public progress.save from open-source repositories (disc
 SlayTheSpire	sample	public fixture from the spireslayer repository
 Sleeping Dogs	sample	public fixture from the Game-Saves repository
 Slime Rancher	sample	public practice/speedrun save pack
+Slime Rancher 2	sample	public early access save from a save-parser repository; the 1.1 to 1.3 layouts are covered by made-up saves
 SnowRunner	sample	public CompleteSave.cfg files from three open-source repositories
 Sonic Adventure 2	sample	public save files from a save-sharing site
 Sonic Mania	sample	public fixture from the sonic-mania-save-editor repository

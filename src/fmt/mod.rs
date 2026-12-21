@@ -46,6 +46,7 @@ pub mod re5;
 pub mod anno;
 pub mod fable;
 pub mod slime;
+pub mod slime2;
 pub mod slime_items;
 pub mod hzd;
 pub mod hzd_items;
@@ -92,6 +93,7 @@ pub mod hld;
 pub mod payday2;
 pub mod wwz;
 pub mod ffpr;
+pub mod ffpr_magic;
 pub mod ffpr_names;
 pub mod fantasian;
 pub mod kh3;
@@ -144,8 +146,10 @@ mod ds2_items;
 mod ds1_items;
 mod ds3_flags;
 mod ds3_items;
+mod er_ashes;
 mod er_equip;
 mod er_flags;
+mod er_limits;
 pub mod slot_copy;
 pub mod autostrong;
 pub mod citrus;
@@ -168,6 +172,7 @@ pub mod oni_map;
 pub mod owlcat;
 pub(crate) mod ree;
 pub mod mhrise_names;
+pub mod mhwilds_names;
 mod ree_names;
 mod ree_names_more;
 pub(crate) mod er_items;
@@ -194,7 +199,10 @@ pub mod moai;
 pub mod hades_data;
 pub mod luabins;
 pub mod essentials;
+pub mod essentials_classic;
+pub mod pif;
 pub mod marshal;
+mod marshal_graph;
 pub mod msgpack;
 pub mod nightreign;
 pub mod ninesols;
@@ -259,8 +267,13 @@ pub mod redpkg;
 mod cyberpunk_names;
 pub mod kenshi;
 pub mod p3r;
+mod p3r_forms;
+mod p3r_tables;
 pub mod p4g;
+mod p4g_forms;
 mod p4g_tables;
+mod p5s;
+mod p5s_tables;
 pub mod ao;
 pub mod p3p;
 mod p3p_tables;
@@ -270,7 +283,9 @@ pub mod dead_rising;
 pub mod ff13;
 pub mod ff13_tables;
 pub mod ffr;
+mod persona;
 pub mod p5r;
+mod p5r_forms;
 mod p5r_items;
 mod p5r_tables;
 pub mod astlibra;
@@ -683,6 +698,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if let Some(t) = nfsu2::parse(d) {
         return Some(t);
+    }
+    if slime2::looks(d) {
+        if let Some(t) = slime2::parse(d) {
+            return Some(t);
+        }
     }
     if slime::looks(d) {
         if let Some(t) = slime::parse(d) {

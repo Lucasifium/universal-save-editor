@@ -291,8 +291,8 @@ FAQ
 What can't the browser version do?
 = 浏览器版有哪些做不到的？
 
-<a href="{0}">The browser version</a> can't search your folders for saves or back them up, so open the save yourself and keep a copy. Saving downloads the edited file. In Chrome and Edge it can write to the same file instead. After the first visit it works without a connection. Palworld and Hogwarts Legacy saves, and other SQLite saves, need the download.
-= <a href="{0}">浏览器版</a>不能在你的文件夹中查找存档，也不能备份，所以请自己打开存档并保留一份副本。保存时会下载编辑后的文件。在 Chrome 和 Edge 中，它也可以写回同一个文件。第一次访问之后，没有网络也能使用。Palworld 和 Hogwarts Legacy 的存档以及其他 SQLite 存档需要下载版。
+<a href="{0}">The browser version</a> can't search your folders for saves or back them up, so open the save yourself and keep a copy. Saving downloads the edited file. In Chrome and Edge it can write to the same file instead. After the first visit it works without a connection. Database saves, Flash saves and some compressed saves (Palworld and Hogwarts Legacy among them) need the download.
+= <a href="{0}">浏览器版</a>不能在你的文件夹中查找存档，也不能备份，所以请自己打开存档并保留一份副本。保存时会下载编辑后的文件。在 Chrome 和 Edge 中，它也可以写回同一个文件。第一次访问之后，没有网络也能使用。数据库存档、Flash 存档和部分压缩存档（包括 Palworld 和 Hogwarts Legacy）需要下载版。
 
 Keep them to single-player. In online or multiplayer modes an edited save can break the game's rules or get your account flagged.
 = 只在单人模式中使用。在在线或多人模式中，编辑过的存档可能违反游戏规则，或让你的账号被标记。

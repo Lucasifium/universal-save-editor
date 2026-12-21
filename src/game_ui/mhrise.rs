@@ -1,13 +1,17 @@
-//! Monster Hunter Rise: the decoration box and the charms in the equipment box, drawn below the
-//! item box of the screen in `data/games/monster-hunter-rise.toml`.
+//! Monster Hunter Rise: the item pouch, the armour's upgrade levels, the decoration box and the
+//! charms in the equipment box, drawn below the item box of the screen in
+//! `data/games/monster-hunter-rise.toml`, plus the pick that adds an item to that box.
 
 use super::screens2::{filter_box, value_rows};
+use super::simple::List;
 use super::{panel, GameCtx};
-use crate::fmt::mhrise_names::{DECORATIONS, SKILLS};
+use crate::fmt::mhrise_names::{armor, item, level_points, items, DECORATIONS, SKILLS};
 use crate::i18n::{tr, trf};
 use crate::widgets::{choice_editor_named, ListBox};
 use eframe::egui::{self, RichText, Ui};
 use serde_json::Value;
+use std::collections::{HashMap, HashSet};
+use std::sync::OnceLock;
 
 const DECO_BOX: &str = "/**/_PlDecoBoxInventoryDataList";
 const EQUIP_BOX: &str = "/**/_EquipBox/_WeaponArmorInventoryList";
@@ -16,6 +20,13 @@ const EMPTY: i64 = 0;
 const WEAPON: i64 = 1;
 const ARMOR: i64 = 2;
 const CHARM: i64 = 3;
+/// `snow.data.DataDef.PlTalismanId` of a rarity 7 charm, the best a save without Sunbreak can hold.
+const CHARM_R7: i64 = 0x1010_0006;
+/// The id the game keeps in an unused item slot.
+const NO_ITEM: i64 = 0x0400_0000;
+/// Items from here on came with Sunbreak.
+const SUNBREAK_ITEMS: u32 = 68_159_441;
+const MASTER_RANK: &str = "/**/?_MasterRankPoint/_MasterRank";
 
 fn deco_name(id: i64) -> String {
     DECORATIONS.iter().find(|d| i64::from(d.0) == id).map_or_else(|| trf("Decoration {0}", &[&id]), |d| d.1.to_string())
@@ -26,7 +37,7 @@ fn skill(id: i64) -> Option<&'static (u32, &'static str, u8)> {
 }
 
 /// Entries of an array, as pointers.
-fn entries(cx: &GameCtx, path: &str) -> Vec<String> {
+pub(super) fn entries(cx: &GameCtx, path: &str) -> Vec<String> {
     let p = super::simple::resolve(cx.root, path);
     match cx.get(&p) {
         Some(Value::Array(a)) => (0..a.len()).map(|i| format!("{p}/{i}")).collect(),
@@ -34,7 +45,211 @@ fn entries(cx: &GameCtx, path: &str) -> Vec<String> {
     }
 }
 
-pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
+/// The item's name from the item box list, which has them all.
+fn item_name(l: &List, id: i64) -> String {
+    static NAMES: OnceLock<HashMap<i64, &'static str>> = OnceLock::new();
+    let names = NAMES.get_or_init(|| l.names.iter().filter_map(|(id, n)| Some((id.parse().ok()?, *n))).collect());
+    names.get(&id).map_or_else(|| trf("Item {0}", &[&id]), |n| n.to_string())
+}
+
+/// The id and count pointers of an item slot.
+fn slot_ptrs(p: &str) -> (String, String) {
+    (format!("{p}/_ItemCount/_Id"), format!("{p}/_ItemCount/_Num"))
+}
+
+/// Above the item box: a pick that puts an item the box doesn't have yet in its first free slot.
+pub fn add_item(ui: &mut Ui, cx: &mut GameCtx, l: &List) {
+    let slots = entries(cx, l.path);
+    let held: HashSet<i64> = slots.iter().filter_map(|p| cx.int(&slot_ptrs(p).0)).collect();
+    let Some((id_p, num_p)) = slots.iter().map(|p| slot_ptrs(p)).find(|(i, n)| cx.int(i) == Some(NO_ITEM) && cx.int(n) == Some(0)) else {
+        ui.weak(tr("The item box has no free slot left."));
+        return;
+    };
+    if !(cx.can_edit(&id_p) && cx.can_edit(&num_p)) {
+        return;
+    }
+    let master = cx.int(&super::simple::resolve(cx.root, MASTER_RANK)).is_some_and(|r| r > 0);
+    let missing: Vec<(String, i64)> =
+        items().iter().filter(|i| i.addable && (master || i.id < SUNBREAK_ITEMS) && !held.contains(&i64::from(i.id))).map(|i| (item_name(l, i64::from(i.id)), i64::from(i.id))).collect();
+    if missing.is_empty() {
+        return;
+    }
+    if let Some(id) = add_row(ui, "mhr_item_add", missing, tr("Item to add")) {
+        cx.set(&id_p, Value::from(id));
+        cx.set(&num_p, Value::from(1));
+    }
+    if !master {
+        ui.weak(tr("Sunbreak items can be added once the save has a Master Rank."));
+    }
+}
+
+/// A pick of the items `missing` from a box and an Add button; the id to add once it is pressed.
+pub(super) fn add_row(ui: &mut Ui, id_src: &str, mut missing: Vec<(String, i64)>, label: &str) -> Option<i64> {
+    missing.sort();
+    let names: Vec<String> = missing.iter().map(|m| m.0.clone()).collect();
+    let add = ui.horizontal_wrapped(|ui| {
+        let pick = remembered_pick(ui, id_src, &names, label);
+        ui.button(tr("Add")).on_hover_text(tr("Puts one of this item in the box. Set the count in the list afterwards.")).clicked().then_some(pick)
+    });
+    let pick = add.inner?;
+    missing.iter().find(|m| m.0 == pick).map(|m| m.1)
+}
+
+/// A drop-down whose pick is kept between frames, falling back to the first name.
+fn remembered_pick(ui: &mut Ui, id_src: &str, names: &[String], label: &str) -> String {
+    let id = egui::Id::new(id_src);
+    let mut pick = ui.data(|d| d.get_temp::<String>(id)).filter(|p| names.contains(p)).unwrap_or_else(|| names[0].clone());
+    if let Some(Value::String(v)) = choice_editor_named(ui, id_src, &pick, names, 240.0, label) {
+        pick = v;
+    }
+    ui.data_mut(|d| d.insert_temp(id, pick.clone()));
+    pick
+}
+
+/// The item pouch and the ammo and coating pouch: a count per filled slot, up to what the
+/// game lets a hunter carry of that item.
+fn pouch(ui: &mut Ui, cx: &mut GameCtx, l: &List) {
+    let mut rows: Vec<(String, String, i64)> = vec![];
+    for list in ["/**/_ItemPouch/_NormalInventoryList", "/**/_ItemPouch/_BulletBottleInventoryList"] {
+        for p in entries(cx, list) {
+            let (id_p, num_p) = slot_ptrs(&p);
+            let Some(id) = cx.int(&id_p).filter(|&id| id != NO_ITEM && id != 0) else { continue };
+            // A slot whose carry limit isn't known is shown with its own count as the limit.
+            let cap = item(id).map_or_else(|| cx.int(&num_p).unwrap_or(1), |i| i64::from(i.carry));
+            rows.push((item_name(l, id), num_p, cap));
+        }
+    }
+    pouch_panel(ui, cx, 0, &trf("Item pouch ({0})", &[&rows.len()]), tr("Fill the pouch"), &rows);
+}
+
+/// A pouch as a table of `(name, count pointer, carry limit)` rows, with a button that fills it.
+/// `hunter` tells the tables of a save with several hunters apart.
+pub(super) fn pouch_panel(ui: &mut Ui, cx: &mut GameCtx, hunter: usize, title: &str, fill: &str, rows: &[(String, String, i64)]) {
+    if rows.is_empty() {
+        return;
+    }
+    panel(ui, title, |ui| {
+        let low: Vec<(String, i64)> = rows.iter().filter(|(_, p, cap)| cx.can_edit(p) && cx.int(p).is_some_and(|n| n < *cap)).map(|(_, p, cap)| (p.clone(), *cap)).collect();
+        let tip = tr("Fills every stack in the pouch to the most a hunter can carry of that item.");
+        if super::quick_action(ui, fill, tip, !low.is_empty(), tr("Every stack is already full.")) {
+            for (p, cap) in low {
+                cx.set(&p, Value::from(cap));
+            }
+        }
+        egui::ScrollArea::vertical().show_list(ui, ("mhr_pouch", hunter), 320.0, |ui| {
+            egui::Grid::new(("mhr_pouch_grid", hunter)).num_columns(3).spacing([14.0, 4.0]).striped(true).show(ui, |ui| {
+                ui.label("");
+                super::grid_head(ui, tr("Count"));
+                super::grid_head(ui, tr("Carry limit"));
+                ui.end_row();
+                for (name, p, cap) in rows {
+                    cx.label(ui, name, p);
+                    number_cell(ui, cx, p, *cap, name);
+                    ui.label(cap.to_string());
+                    ui.end_row();
+                }
+            });
+        });
+        ui.weak(tr("The normal pouch and the ammo and coating pouch. Change what is in them in the game."));
+    });
+}
+
+/// A number box held to 1..=`max`; a value already above it stays until it is changed.
+fn number_cell(ui: &mut Ui, cx: &mut GameCtx, p: &str, max: i64, name: &str) {
+    let Some(have) = cx.int(p) else {
+        ui.label("");
+        return;
+    };
+    if !cx.can_edit(p) {
+        ui.label(have.to_string());
+        return;
+    }
+    if cx.modified(p) {
+        super::note_edited(ui);
+    }
+    let mut v = have;
+    let r = ui.add_sized([60.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut v).range(1..=max).clamp_existing_to_range(false).speed(0.1));
+    r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, name));
+    if v != have {
+        cx.set(p, Value::from(v));
+    }
+}
+
+/// Every armour piece in the equipment box with its upgrade level, up to the level the game
+/// lets that piece reach.
+fn armour(ui: &mut Ui, cx: &mut GameCtx) {
+    let mut rows: Vec<(&'static str, String, &'static [i64])> = entries(cx, EQUIP_BOX)
+        .into_iter()
+        .filter(|p| cx.int(&format!("{p}/_IdType")) == Some(ARMOR))
+        .filter_map(|p| {
+            let a = armor(cx.int(&format!("{p}/_IdVal"))?)?;
+            Some((a.name, format!("{p}/_BuildupPoint"), level_points(a.table)?))
+        })
+        .collect();
+    if rows.is_empty() {
+        return;
+    }
+    rows.sort_by_key(|r| r.0);
+    panel(ui, &trf("Armour ({0})", &[&rows.len()]), |ui| {
+        let low: Vec<(String, i64)> =
+            rows.iter().filter_map(|(_, p, pts)| pts.last().map(|top| (p.clone(), *top))).filter(|(p, top)| cx.can_edit(p) && cx.int(p).is_some_and(|n| n < *top)).collect();
+        let tip = tr("Raises every armour piece in the equipment box to its highest level. No zenny or armour spheres are spent.");
+        if super::quick_action(ui, tr("Upgrade all armour"), tip, !low.is_empty(), tr("Every piece is already fully upgraded.")) {
+            for (p, top) in low {
+                cx.set(&p, Value::from(top));
+            }
+        }
+        let q = filter_box(ui, "mhr_armour_q", tr("e.g. helm"));
+        let shown: Vec<_> = rows.iter().filter(|r| q.is_empty() || r.0.to_lowercase().contains(&q)).collect();
+        egui::ScrollArea::vertical().show_list(ui, "mhr_armour", 360.0, |ui| {
+            egui::Grid::new("mhr_armour_grid").num_columns(3).spacing([14.0, 4.0]).striped(true).show(ui, |ui| {
+                ui.label("");
+                super::grid_head(ui, tr("Level"));
+                super::grid_head(ui, tr("Highest level"));
+                ui.end_row();
+                for (name, p, pts) in shown {
+                    cx.label(ui, name, p);
+                    armour_level(ui, cx, name, p, pts);
+                    ui.label(pts.len().to_string());
+                    ui.end_row();
+                }
+            });
+        });
+        ui.weak(tr("In the game the highest levels open up with your rank."));
+    });
+}
+
+/// The level a piece has with `have` upgrade points; `points[n]` is what level n + 1 takes.
+fn level_of(points: &[i64], have: i64) -> i64 {
+    points.iter().rposition(|&p| p <= have).map_or(1, |i| i as i64 + 1)
+}
+
+fn armour_level(ui: &mut Ui, cx: &mut GameCtx, name: &str, p: &str, points: &[i64]) {
+    let Some(have) = cx.int(p) else {
+        ui.label("");
+        return;
+    };
+    let level = level_of(points, have);
+    if !cx.can_edit(p) || points.len() < 2 {
+        ui.label(level.to_string());
+        return;
+    }
+    if cx.modified(p) {
+        super::note_edited(ui);
+    }
+    let mut v = level;
+    let r = ui.add_sized([60.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut v).range(1..=points.len() as i64).speed(0.05));
+    r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, name));
+    if v != level {
+        if let Some(pts) = usize::try_from(v - 1).ok().and_then(|i| points.get(i)) {
+            cx.set(p, Value::from(*pts));
+        }
+    }
+}
+
+pub fn show(ui: &mut Ui, cx: &mut GameCtx, l: &List) {
+    pouch(ui, cx, l);
+    armour(ui, cx);
     decorations(ui, cx);
     charms(ui, cx);
 }
@@ -48,30 +263,22 @@ fn decorations(ui: &mut Ui, cx: &mut GameCtx) {
     let held: Vec<(i64, String)> = slots.iter().filter_map(|p| cx.int(&format!("{p}/_Id")).filter(|&id| id != 0).map(|id| (id, p.clone()))).collect();
     let free = slots.iter().find(|p| cx.int(&format!("{p}/_Id")) == Some(0) && cx.int(&format!("{p}/_Num")) == Some(0) && cx.can_edit(&format!("{p}/_Id")) && cx.can_edit(&format!("{p}/_Num")));
     panel(ui, &trf("Decoration box ({0})", &[&held.len()]), |ui| {
-        let q = filter_box(ui, "mhr_deco_q", tr("e.g. attack"));
-        let mut rows: Vec<(String, String)> = held.iter().map(|(id, p)| (deco_name(*id), format!("{p}/_Num"))).filter(|(n, _)| q.is_empty() || n.to_lowercase().contains(&q)).collect();
-        rows.sort_by(|a, b| a.0.cmp(&b.0));
-        if !rows.is_empty() {
-            egui::ScrollArea::vertical().show_list(ui, "mhr_deco", 320.0, |ui| value_rows(ui, cx, "mhr_deco_grid", &rows));
-        }
         let missing: Vec<String> = DECORATIONS.iter().filter(|d| !held.iter().any(|h| h.0 == i64::from(d.0))).map(|d| d.1.to_string()).collect();
         if let Some(p) = free.filter(|_| !missing.is_empty()) {
             ui.horizontal_wrapped(|ui| {
-                let id = egui::Id::new("mhr_deco_add");
-                let mut pick = ui.data(|d| d.get_temp::<String>(id)).unwrap_or_else(|| missing[0].clone());
-                if !missing.contains(&pick) {
-                    pick = missing[0].clone();
-                }
-                if let Some(Value::String(v)) = choice_editor_named(ui, "mhr_deco_add_pick", &pick, &missing, 240.0, &tr("Decoration to add")) {
-                    pick = v;
-                }
-                ui.data_mut(|d| d.insert_temp(id, pick.clone()));
+                let pick = remembered_pick(ui, "mhr_deco_add", &missing, tr("Decoration to add"));
                 if ui.button(tr("Add")).on_hover_text(tr("Puts one of this decoration in the box; set the count in the list afterwards.")).clicked() {
                     if let Some(d) = DECORATIONS.iter().find(|d| d.1 == pick) {
                         add_decoration(cx, &slots, p, i64::from(d.0));
                     }
                 }
             });
+        }
+        let q = filter_box(ui, "mhr_deco_q", tr("e.g. attack"));
+        let mut rows: Vec<(String, String)> = held.iter().map(|(id, p)| (deco_name(*id), format!("{p}/_Num"))).filter(|(n, _)| q.is_empty() || n.to_lowercase().contains(&q)).collect();
+        rows.sort_by(|a, b| a.0.cmp(&b.0));
+        if !rows.is_empty() {
+            egui::ScrollArea::vertical().show_list(ui, "mhr_deco", 320.0, |ui| value_rows(ui, cx, "mhr_deco_grid", &rows));
         }
         ui.weak(tr("Set how many of each decoration the box holds, or add one it doesn't have yet. Sunbreak decorations are listed too: use them only in a save with the expansion."));
     });
@@ -83,6 +290,10 @@ fn add_decoration(cx: &mut GameCtx, slots: &[String], free: &str, id: i64) {
     let Some(end) = slots.iter().position(|p| p == free) else { return };
     let ptrs = |p: &String| (format!("{p}/_Id"), format!("{p}/_Num"));
     if !slots[..=end].iter().all(|p| cx.can_edit(&ptrs(p).0) && cx.can_edit(&ptrs(p).1)) {
+        return;
+    }
+    // Every count moves with its decoration, so one the box can't take leaves it all as it is.
+    if slots[..end].iter().any(|p| !cx.int(&ptrs(p).1).is_some_and(|n| (1..=99).contains(&n))) {
         return;
     }
     let before: Vec<(i64, i64)> = slots[..end].iter().map(|p| (cx.int(&ptrs(p).0).unwrap_or(0), cx.int(&ptrs(p).1).unwrap_or(0))).collect();
@@ -119,6 +330,7 @@ fn charms(ui: &mut Ui, cx: &mut GameCtx) {
     let charms: Vec<String> = all.iter().filter(|p| kind(cx, p) == CHARM).cloned().collect();
     panel(ui, &trf("Charms ({0})", &[&charms.len()]), |ui| {
         ui.weak(trf("Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.", &[&weapons, &armor, &charms.len(), &free]));
+        add_charm(ui, cx, &all);
         if charms.is_empty() {
             ui.weak(tr("This save has no charms."));
             return;
@@ -155,6 +367,26 @@ fn charms(ui: &mut Ui, cx: &mut GameCtx) {
         });
         ui.weak(tr("A skill's level goes from 1 to that skill's highest level. Slots read largest first (3-2-1 is one level 3, one level 2 and one level 1 slot) and can be changed only while no decoration is set in the charm."));
     });
+}
+
+/// Puts a rarity 7 charm with one skill in the first free slot of the equipment box.
+fn add_charm(ui: &mut Ui, cx: &mut GameCtx, all: &[String]) {
+    let first = &SKILLS[0];
+    let new = |p: &str| -> [(String, i64); 4] {
+        [
+            (format!("{p}/_IdType"), CHARM),
+            (format!("{p}/_IdVal"), CHARM_R7),
+            (format!("{p}/_TalismanSkillIdList/0"), i64::from(first.0)),
+            (format!("{p}/_TalismanSkillLvList/0"), 1),
+        ]
+    };
+    let free = all.iter().find(|p| cx.int(&format!("{p}/_IdType")) == Some(EMPTY) && new(p).iter().all(|(q, _)| cx.int(q) == Some(0) && cx.can_edit(q)));
+    let tip = tr("Puts a rarity 7 charm with one skill in a free slot. Set its skills, levels and slots in the list.");
+    if super::quick_action(ui, tr("Add a charm"), tip, free.is_some(), tr("The equipment box has no free slot left.")) {
+        for (q, v) in free.iter().flat_map(|p| new(p)) {
+            cx.set(&q, Value::from(v));
+        }
+    }
 }
 
 /// A charm's skill `k` (a drop-down) and its level.
@@ -202,7 +434,7 @@ fn skill_cells(ui: &mut Ui, cx: &mut GameCtx, p: &str, k: usize, names: &[String
             if cx.modified(&lv_p) {
                 super::note_edited(ui);
             }
-            let r = ui.add(egui::DragValue::new(&mut v).range(1..=i64::from(s.2)).speed(0.05));
+            let r = ui.add(egui::DragValue::new(&mut v).range(1..=i64::from(s.2)).clamp_existing_to_range(false).speed(0.05));
             r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, trf("Skill {0} level", &[&(k + 1)])));
             if v != lv {
                 cx.set(&lv_p, Value::from(v));
@@ -304,6 +536,38 @@ mod tests {
         assert_eq!(insert_sorted(&[(1, 90), (6, 3), (10, 2)], 2), [(1, 90), (2, 1), (6, 3), (10, 2)]);
         assert_eq!(insert_sorted(&[(1, 90)], 200), [(1, 90), (200, 1)]);
         assert_eq!(insert_sorted(&[], 5), [(5, 1)]);
+    }
+
+    #[test]
+    fn armour_levels_follow_the_upgrade_points() {
+        let a = armor(202_375_168).unwrap();
+        assert_eq!((a.name, a.table), ("Kamura Head Scarf", 0));
+        let p = level_points(a.table).unwrap();
+        assert_eq!((p.len(), p[1], p[2], p[3]), (34, 1, 2, 4));
+        for (i, pts) in p.iter().enumerate() {
+            assert_eq!(level_of(p, *pts), i as i64 + 1);
+        }
+        assert_eq!(level_of(p, 3), 3, "between two levels");
+        assert_eq!(level_of(p, 1 << 40), 34);
+        // A fully upgraded rarity 10 piece.
+        assert_eq!(level_points(29).unwrap().last(), Some(&31_600));
+        assert!(level_points(30).is_none());
+    }
+
+    #[test]
+    fn items_have_names_and_carry_limits() {
+        let spec = crate::game_ui::simple::all().iter().find(|s| s.name == "Monster Hunter Rise").unwrap();
+        let l = &spec.lists[0];
+        assert!(items().len() > 1700);
+        assert!(items().iter().all(|i| i.carry > 0 && !item_name(l, i64::from(i.id)).starts_with("Item ")));
+        let potion = item(68_157_446).unwrap();
+        assert!(potion.addable && potion.carry == 10 && item_name(l, 68_157_446) == "Potion");
+        // Supply items only exist inside a quest.
+        let first_aid = items().iter().find(|i| item_name(l, i64::from(i.id)) == "First-aid Med").unwrap();
+        assert!(!first_aid.addable);
+        let max = l.max.as_ref().unwrap();
+        assert_eq!(max.cap, 9999);
+        assert!(!max.ids.contains(&"68157446"), "a potion isn't a material");
     }
 
     #[test]
