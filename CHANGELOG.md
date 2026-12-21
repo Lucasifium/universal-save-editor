@@ -4,6 +4,7 @@
 
 - Persona 5 Royal: add Personas to Joker's empty slots and register any Persona in the compendium. Skill, weapon, gun and accessory names now match the game.
 - Persona 3 Reload: edit items, difficulty, Personas and their skills, party stats and the compendium. Episode Aigis saves open too. Ken and Koromaru are no longer swapped.
+- Deltarune: items, gear, storage and spells are listed by name, including in Chapter 2 and later.
 
 ## 0.9.15
 

@@ -233,6 +233,7 @@ pub mod me1;
 pub mod me1le;
 pub mod fallout12;
 pub mod fos;
+pub mod deltarune_items;
 pub mod deusex;
 pub mod xcom2;
 pub mod sn2;
