@@ -524,7 +524,7 @@ impl<'a> Builder<'a> {
     pub fn choose(&mut self, path: &[&str], tag: String) {
         let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
         let id = self.leaves.len();
-        self.leaves.push(Leaf { at: 0, kind: Kind::B8, big_endian: false, range: None, names: None, also: vec![], also_as: vec![], also_less: vec![], values: None, tag: Some(tag.into()), bits: None });
+        self.leaves.push(Leaf { at: 0, kind: Kind::B8, big_endian: false, range: None, names: None, also: vec![], also_as: vec![], also_less: vec![], values: None, tag: Some(tag.into()), bits: None, moves: false });
         self.editable.insert(ptr, id);
         self.info(path, false);
     }
@@ -570,7 +570,7 @@ impl<'a> Builder<'a> {
         let shown = Value::Bool(raw >> bit & 1 == 1);
         let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
         let id = self.leaves.len();
-        self.leaves.push(Leaf { at, kind, big_endian: self.big_endian, range: None, names: None, also: vec![], also_as: vec![], also_less: vec![], values: None, tag: None, bits: Some((bit, 1, 0)) });
+        self.leaves.push(Leaf { at, kind, big_endian: self.big_endian, range: None, names: None, also: vec![], also_as: vec![], also_less: vec![], values: None, tag: None, bits: Some((bit, 1, 0)), moves: false });
         self.editable.insert(ptr, id);
         let last = path[path.len() - 1].to_string();
         self.slot(path)?.insert(last, shown.clone());
