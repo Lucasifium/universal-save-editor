@@ -40991,3 +40991,72 @@ This save ({0} MB) is too big to open as a tree in the browser version, so it is
 
 it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
 = ブラウザー版で開くには大きすぎます（{0} MB、上限は {1} MB）。デスクトップ版のアプリで開いてください。
+
+Action
+= 行動
+
+Clan points
+= クランポイント
+
+Each FFXII_0NN file is one save slot. FFXII_000 is the autosave, which is shown only. The bag holds up to 99 of each thing.
+= FFXII_0NNのファイル1つがセーブスロット1つです。FFXII_000はオートセーブで、表示のみです。持ち物はそれぞれ99個まで持てます。
+
+FFXII_001 … (one file per slot)
+= FFXII_001 …（スロットごとに1ファイル）
+
+First job
+= 1つ目のジョブ
+
+Second job
+= 2つ目のジョブ
+
+Gambit setup
+= ガンビット設定
+
+Gambits
+= ガンビット
+
+Game screen: gil and clan points, each character's level, experience, license points, stats, jobs, gear, licenses and gambits, every item, weapon, armor, accessory and piece of loot by name with a Max crafting materials button, and the magicks, technicks and gambits you own. The save is unpacked and packed again with its checksum rewritten; the autosave (slot 000) is shown only
+= ゲーム画面：ギルとクランポイント、各キャラクターのレベル、経験値、ライセンスポイント、能力値、ジョブ、装備、ライセンス、ガンビット、名前つきのアイテム・武器・防具・アクセサリ・お宝（クラフト素材を最大にするボタンつき）、習得した魔法・技・ガンビット。セーブは展開して編集し、チェックサムを書き直して戻します。オートセーブ（スロット000）は表示のみです
+
+Get all gambits
+= すべてのガンビットを入手
+
+Jobs and gear
+= ジョブと装備
+
+Learn all licenses
+= すべてのライセンスを習得
+
+Learn all magicks
+= すべての魔法を習得
+
+Learn all technicks
+= すべての技を習得
+
+License points
+= ライセンスポイント
+
+Licenses
+= ライセンス
+
+Magick power
+= 魔力
+
+Magicks
+= 魔法
+
+Technicks
+= 技
+
+Quickenings, Espers and the second license board are shown only. Pick a second job under Jobs and gear to open the second board.
+= ミストナック、召喚獣、2枚目のライセンスボードは表示のみです。2枚目を開くには「ジョブと装備」で2つ目のジョブを選んでください。
+
+Sets all loot the bazaar makes goods from to 99, the most the bag holds. Teleport Stones and loot for quests are left alone.
+= 交易品の材料になるお宝をすべて、持てる上限の99個にします。テレポストーンとクエスト用のお宝はそのままです。
+
+The party gets any gambit, magick or technick you pick here. The character still needs the license to use it.
+= ここで選んだガンビット、魔法、技はパーティのものになります。使うにはそのキャラクターのライセンスが必要です。
+
+This is the game's autosave, which is shown only. Save in the game and open that save to change it.
+= これはゲームのオートセーブで、表示のみです。変更するには、ゲーム内でセーブしてそのファイルを開いてください。

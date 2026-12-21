@@ -40907,3 +40907,72 @@ This save ({0} MB) is too big to open as a tree in the browser version, so it is
 
 it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
 = tarayıcı sürümü için çok büyük ({0} MB, en fazla {1} MB olabilir). Bunun için masaüstü uygulamasını kullanın.
+
+Action
+= Eylem
+
+Clan points
+= Klan puanı
+
+Each FFXII_0NN file is one save slot. FFXII_000 is the autosave, which is shown only. The bag holds up to 99 of each thing.
+= Her FFXII_0NN dosyası bir kayıt yuvasıdır. FFXII_000 otomatik kayıttır ve yalnızca gösterilir. Çantaya her şeyden en fazla 99 tane sığar.
+
+FFXII_001 … (one file per slot)
+= FFXII_001 … (yuva başına bir dosya)
+
+First job
+= İlk meslek
+
+Second job
+= İkinci meslek
+
+Gambit setup
+= Gambit ayarı
+
+Gambits
+= Gambitler
+
+Game screen: gil and clan points, each character's level, experience, license points, stats, jobs, gear, licenses and gambits, every item, weapon, armor, accessory and piece of loot by name with a Max crafting materials button, and the magicks, technicks and gambits you own. The save is unpacked and packed again with its checksum rewritten; the autosave (slot 000) is shown only
+= Oyun ekranı: gil ve klan puanı, her karakterin seviyesi, deneyimi, lisans puanı, nitelikleri, meslekleri, ekipmanı, lisansları ve gambitleri, adıyla listelenen tüm eşya, silah, zırh, aksesuar ve ganimetler ile üretim malzemelerini en üste çıkaran düğme, sahip olduğunuz büyüler, teknikler ve gambitler. Kayıt açılır ve sağlaması yeniden yazılarak paketlenir; otomatik kayıt (yuva 000) yalnızca gösterilir
+
+Get all gambits
+= Tüm gambitleri al
+
+Jobs and gear
+= Meslekler ve ekipman
+
+Learn all licenses
+= Tüm lisansları öğren
+
+Learn all magicks
+= Tüm büyüleri öğren
+
+Learn all technicks
+= Tüm teknikleri öğren
+
+License points
+= Lisans puanı
+
+Licenses
+= Lisanslar
+
+Magick power
+= Büyü gücü
+
+Magicks
+= Büyüler
+
+Technicks
+= Teknikler
+
+Quickenings, Espers and the second license board are shown only. Pick a second job under Jobs and gear to open the second board.
+= Quickening'ler, Esper'ler ve ikinci lisans tahtası yalnızca gösterilir. İkinci tahtayı açmak için "Meslekler ve ekipman" bölümünde ikinci bir meslek seçin.
+
+Sets all loot the bazaar makes goods from to 99, the most the bag holds. Teleport Stones and loot for quests are left alone.
+= Pazarın ürün yaptığı tüm ganimetleri çantanın sınırı olan 99'a çıkarır. Işınlanma taşları ve görev ganimetleri değişmez.
+
+The party gets any gambit, magick or technick you pick here. The character still needs the license to use it.
+= Burada seçtiğiniz her gambit, büyü veya tekniği grup kazanır. Karakterin onu kullanması için yine de lisansı gerekir.
+
+This is the game's autosave, which is shown only. Save in the game and open that save to change it.
+= Bu, oyunun otomatik kaydıdır ve yalnızca gösterilir. Değiştirmek için oyunda kaydedip o kaydı açın.

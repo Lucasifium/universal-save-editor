@@ -190,6 +190,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Final Fantasy VII Remake Intergrade", "rpg"),
     ("Final Fantasy VIII Remastered", "rpg"),
     ("Final Fantasy X / X-2 HD Remaster", "rpg"),
+    ("Final Fantasy XII The Zodiac Age", "rpg"),
     ("Final Fantasy XIII", "rpg"),
     ("Final Fantasy XV", "rpg"),
     ("Final Fantasy XVI", "rpg"),

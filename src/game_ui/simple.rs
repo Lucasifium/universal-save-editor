@@ -907,6 +907,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     if s.name == "Final Fantasy Pixel Remaster (I-VI)" {
         super::ffpr::show(ui, cx);
     }
+    if s.kind == Some(crate::fmt::ff12::KIND) {
+        super::ff12::show(ui, cx);
+    }
 }
 
 /// The widest a table's column heading gets before it wraps.
