@@ -355,7 +355,10 @@ impl NbtBackend {
         if item.is_empty() {
             return Ok(Stack::default());
         }
-        Ok(Stack { item, count: int("Count"), damage: int("Damage"), enchantments: slots::from_text(at("Enchantments").and_then(Value::as_str).unwrap_or_default())? })
+        let text = at("Enchantments").and_then(Value::as_str).unwrap_or_default();
+        let was = &self.rows()[i].was;
+        let enchantments = if text == slots::text(&was.enchantments) { was.enchantments.clone() } else { slots::from_text(text)? };
+        Ok(Stack { item, count: int("Count"), damage: int("Damage"), enchantments })
     }
 
     fn rows(&self) -> &[slots::Slot] {
@@ -506,7 +509,7 @@ impl Backend for NbtBackend {
         match &self.leaves[leaf] {
             Leaf::Level(_, i) => {
                 let text = |k: &str| view.pointer(&row(*i, k)).and_then(Value::as_str).unwrap_or_default();
-                let mut list = slots::from_text(text("Enchantments")).unwrap_or_default();
+                let Ok(mut list) = slots::from_text(text("Enchantments")) else { return vec![] };
                 for (n, p) in &self.shown[*i].levels {
                     if let (Some(e), Some(l)) = (list.iter_mut().find(|(m, _)| m == n), view.pointer(p).and_then(Value::as_i64)) {
                         e.1 = l;
@@ -529,6 +532,9 @@ impl Backend for NbtBackend {
                         now.count = now.count.min(slots::item(&now.item).map_or(i64::MAX, |it| it.stack));
                     }
                     now.damage = 0;
+                    if self.rows()[*i].enchantments_fixed() {
+                        now.enchantments.clear();
+                    }
                     if slots::item(&now.item).is_some() {
                         let suits = slots.edition.suitable(&now.item);
                         now.enchantments.retain(|(n, _)| n.contains(':') && !suits.is_empty() || suits.iter().any(|e| e.id == n));
@@ -718,7 +724,8 @@ fn show_slots(root: &Tag, view: &mut Value, b: &mut B, slots: &Slots) -> Vec<Sho
         b.share(show.count.as_deref().unwrap_or(""), &format!("{row}/Count"), Leaf::Count(i, filled && show.count.is_some()));
         if let Some(it) = it.filter(|_| filled) {
             show.damage = slots.edition.damage_at(it).and_then(at);
-            for (name, _, path) in slots.edition.read_enchantments(it, &s.was.item) {
+            let fixed = s.enchantments_fixed();
+            for (name, _, path) in slots.edition.read_enchantments(it, &s.was.item).into_iter().filter(|_| !fixed) {
                 let Some(p) = at(path) else { continue };
                 if let Some(&l) = b.editable.get(&p) {
                     if let Leaf::Tag(path) = b.leaves[l].clone() {
@@ -729,7 +736,9 @@ fn show_slots(root: &Tag, view: &mut Value, b: &mut B, slots: &Slots) -> Vec<Sho
             }
         }
         b.share(show.damage.as_deref().unwrap_or(""), &format!("{row}/Damage"), Leaf::Damage(i, show.damage.is_some()));
-        b.add(&format!("{row}/Enchantments"), Leaf::Enchantments(i));
+        if !s.enchantments_fixed() {
+            b.add(&format!("{row}/Enchantments"), Leaf::Enchantments(i));
+        }
         let stack = serde_json::json!({ "Item": s.was.item, "Count": s.was.count, "Damage": s.was.damage, "Enchantments": slots::text(&s.was.enchantments) });
         let (list, name) = s.row.split_once('/').unwrap_or(("", &s.row));
         let rows = section.entry(list).or_insert_with(|| if name == "0" { Value::Array(vec![]) } else { Value::Object(Map::new()) });
@@ -1086,6 +1095,54 @@ pub(crate) mod tests {
         let again = parse(&doc.to_bytes().unwrap()).unwrap();
         assert!(doc.view == again.view || (doc.reshaped() && doc.agrees_with(&again)));
         again
+    }
+
+    /// An item with the same enchantment twice keeps both, whatever else is changed on it.
+    #[test]
+    fn a_doubled_enchantment_stays() {
+        use Tag::*;
+        let e = |l: i16| compound(vec![("id", String("minecraft:sharpness".into())), ("lvl", Short(l))]);
+        let sword = compound(vec![
+            ("Slot", Byte(0)),
+            ("id", String("minecraft:iron_sword".into())),
+            ("Count", Byte(1)),
+            ("tag", compound(vec![("Damage", Int(7)), ("Enchantments", List(10, vec![e(3), e(0)]))])),
+        ]);
+        let root = compound(vec![("DataVersion", Int(3465)), ("foodLevel", Int(20)), ("Inventory", List(10, vec![sword]))]);
+        let mut doc = parse(&write(&Nbt { le: false, header: None, root_name: std::string::String::new(), root })).unwrap();
+        assert!(!doc.editable.contains_key(&format!("/{SECTION}/Inventory/0/Enchantments")));
+        assert_eq!(at(&doc, "Inventory/0/Enchantments"), "sharpness 3, sharpness 0");
+        doc.set("/Inventory/0/tag/Enchantments/0/lvl", 9.into()).unwrap().expect("editable");
+        put(&mut doc, "Inventory/0/Damage", 0).unwrap();
+        let levels = |d: &TreeDoc| (0..2).map(|i| d.view.pointer(&format!("/Inventory/0/tag/Enchantments/{i}/lvl")).cloned().unwrap()).collect::<Vec<_>>();
+        let again = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!(levels(&again), [9, 0]);
+        assert_eq!(at(&again, "Inventory/0/Damage"), 0);
+        put(&mut doc, "Inventory/0/Item", "minecraft:diamond_sword").unwrap();
+        let again = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!((at(&again, "Inventory/0/Item"), at(&again, "Inventory/0/Enchantments")), (&"minecraft:diamond_sword".into(), &"".into()));
+    }
+
+    /// Replacing a Bedrock item doesn't leave the old one's kind behind (an arrow from a potion
+    /// would be a tipped one), and a list with a broken entry isn't offered.
+    #[test]
+    fn a_replaced_bedrock_item_is_plain() {
+        let mut nbt = read(&bedrock_sample(), true, false).unwrap();
+        let set_tag = |nbt: &mut Nbt, key: &str, v: Option<Tag>| {
+            let Tag::Compound(p) = &mut nbt.root else { unreachable!() };
+            let Tag::List(_, l) = &mut p.iter_mut().find(|(k, _)| k == "Inventory").unwrap().1 else { unreachable!() };
+            let Tag::Compound(it) = &mut l[3] else { unreachable!() };
+            it.retain(|(k, _)| k != key);
+            it.extend(v.map(|v| (key.to_string(), v)));
+        };
+        set_tag(&mut nbt, "Damage", Some(Tag::Short(22)));
+        let mut doc = parse(&write(&nbt)).unwrap();
+        put(&mut doc, "Inventory/3/Item", "minecraft:arrow").unwrap();
+        assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view.pointer("/Inventory/3/Damage").unwrap(), 0);
+        set_tag(&mut nbt, "Count", None);
+        let doc = parse(&write(&nbt)).unwrap();
+        assert!(doc.view.pointer(&format!("/{SECTION}/Inventory")).is_none());
+        assert_eq!(at(&doc, "Ender chest/1/Count"), 30);
     }
 
     fn at<'a>(doc: &'a TreeDoc, p: &str) -> &'a Value {

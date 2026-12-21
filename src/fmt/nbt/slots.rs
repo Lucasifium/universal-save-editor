@@ -220,6 +220,14 @@ pub struct Slot {
     pub was: Stack,
 }
 
+impl Slot {
+    /// The item has enchantments a line of text can't hold, such as one of them twice: they stay
+    /// as they are unless the item is replaced.
+    pub fn enchantments_fixed(&self) -> bool {
+        from_text(&text(&self.was.enchantments)).ok().as_ref() != Some(&self.was.enchantments)
+    }
+}
+
 #[derive(Clone, Debug)]
 pub struct Slots {
     pub edition: Edition,
@@ -412,7 +420,11 @@ impl Edition {
                     remove(section(it, outer)?, key);
                 }
             }
-            remove(it, "Block");
+            if self == Edition::Bedrock {
+                // Its block, and which kind of it (the colour, the potion), are the old item's.
+                remove(it, "Block");
+                put(it, "Damage", Tag::Short(0))?;
+            }
             put(it, self.id_key(), Tag::String(want.item.clone()))?;
         }
         if want.count != value(it, self.count_key()).and_then(int).unwrap_or(1) {
@@ -562,9 +574,13 @@ fn bedrock(p: &Tag) -> Slots {
     let mut slots = vec![];
     let mut add = |list: &str, name: &dyn Fn(usize) -> Option<String>| {
         let Some((l, Tag::List(10, items))) = field(p, list) else { return };
+        // An entry without a name tag isn't one this could empty or fill, and the rows would no
+        // longer be in step with the slots without it.
+        if !items.iter().all(|it| value(it, "Name").is_some() && value(it, "Count").is_some()) {
+            return;
+        }
         for (i, it) in items.iter().enumerate() {
-            // An item without a name tag isn't one this could empty or fill.
-            if let (Some(row), true) = (name(i), value(it, "Name").is_some() && value(it, "Count").is_some()) {
+            if let Some(row) = name(i) {
                 let was = Edition::Bedrock.read(it).filter(|s| s.count > 0).unwrap_or_default();
                 slots.push(Slot { row, home: Home::Fixed, at: Some(vec![l, i]), pointer: None, was });
             }
@@ -583,6 +599,14 @@ impl Slots {
         const MISSING: &str = "couldn't locate an edited slot";
         let ed = self.edition;
         let mut emptied: Vec<Vec<usize>> = vec![];
+        let mut wanted = wanted.to_vec();
+        for (i, want) in &mut wanted {
+            let slot = &self.slots[*i];
+            if let (Some(at), true) = (&slot.at, slot.enchantments_fixed() && want.item == slot.was.item) {
+                want.enchantments = get(root, at).and_then(|it| ed.read(it)).ok_or(MISSING)?.enchantments;
+            }
+        }
+        let wanted = &wanted;
         for (i, want) in wanted {
             let slot = &self.slots[*i];
             match (&slot.at, want.item.is_empty()) {

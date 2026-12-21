@@ -389,6 +389,11 @@ fn slot_details(ui: &mut Ui, cx: &mut GameCtx, slots: &Slots, id: &str, row: &st
 /// list to add another from.
 fn enchantment_rows(ui: &mut Ui, cx: &mut GameCtx, slots: &Slots, id: &str, row: &str, item: &str) {
     let p = join(row, "Enchantments");
+    if !cx.can_edit(&p) {
+        // The same enchantment twice: shown as it is.
+        cx.value_grid(ui, (id, "fixed"), &[("Enchantments", &p, 220.0)]);
+        return;
+    }
     let list = slots::from_text(&cx.text(&p).unwrap_or_default()).unwrap_or_default();
     let more: Vec<&slots::Enchantment> = slots.edition.suitable(item).into_iter().filter(|e| !list.iter().any(|(n, _)| n == e.id)).collect();
     if list.is_empty() && more.is_empty() {
@@ -397,6 +402,7 @@ fn enchantment_rows(ui: &mut Ui, cx: &mut GameCtx, slots: &Slots, id: &str, row:
     ui.add_space(4.0);
     cx.label(ui, "Enchantments", &p);
     let mut now = list.clone();
+    let mut gone = None;
     // An empty grid would leave a gap.
     if !list.is_empty() {
         egui::Grid::new((id, "enchantments")).num_columns(3).spacing([12.0, 6.0]).show(ui, |ui| {
@@ -410,7 +416,7 @@ fn enchantment_rows(ui: &mut Ui, cx: &mut GameCtx, slots: &Slots, id: &str, row:
                     now[i].1 = v.as_i64().unwrap_or(*level).clamp(1, slots::MAX_LEVEL);
                 }
                 if widgets::small_button(ui, tr("Remove")).clicked() {
-                    now[i].1 = 0;
+                    gone = Some(i);
                 }
                 ui.end_row();
             }
@@ -425,7 +431,9 @@ fn enchantment_rows(ui: &mut Ui, cx: &mut GameCtx, slots: &Slots, id: &str, row:
             }
         }
     }
-    now.retain(|(_, l)| *l > 0);
+    if let Some(i) = gone {
+        now.remove(i);
+    }
     if now != list {
         cx.set(&p, slots::text(&now).into());
     }
