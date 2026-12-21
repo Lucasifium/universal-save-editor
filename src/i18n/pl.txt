@@ -39917,6 +39917,60 @@ Magic and abilities
 Learn all magic
 = Naucz całej magii
 
+bf2savefile.sav (title id 0100E95004038000)
+= bf2savefile.sav (ID tytułu 0100E95004038000)
+
+Game screen: gold, every driver's bonus experience, SP, ideas and weapon points, and items by name (collectibles, core crystals, core chips, accessories, aux cores, pouch items, boosters, treasure), with Max crafting materials (99 each)
+= Ekran gry: złoto, dodatkowe doświadczenie, SP, idee i punkty broni każdego kierującego oraz wszystkie przedmioty z nazwami (przedmioty kolekcjonerskie, kryształy rdzeniowe, chipy rdzeniowe, akcesoria, rdzenie pomocnicze, przedmioty z sakwy, wzmacniacze, skarby), z maksymalną liczbą materiałów (po 99)
+
+A Switch save from an emulator or a dump (bf2savefile.sav).
+= Zapis ze Switcha z emulatora lub zrzutu (bf2savefile.sav).
+
+Aux cores
+= Rdzenie pomocnicze
+
+Unrefined aux cores
+= Nieoszlifowane rdzenie pomocnicze
+
+Boosters
+= Wzmacniacze
+
+Truth
+= Prawda
+
+Compassion
+= Współczucie
+
+Justice
+= Sprawiedliwość
+
+Core chips
+= Chipy rdzeniowe
+
+Core crystals
+= Kryształy rdzeniowe
+
+Drivers
+= Kierujący
+
+Ether crystals
+= Kryształy eteru
+
+Pouch items
+= Przedmioty z sakwy
+
+Salvage cylinders
+= Butle do wydobycia
+
+Treasure
+= Skarby
+
+The points left to spend on arts. Only the weapons a driver has used are listed.
+= Punkty, które można jeszcze wydać na sztuki. Widać tylko bronie, których kierujący już używał.
+
+Sets everything used to refine aux cores to 99, the most the game holds. Quest items are left alone.
+= Ustawia wszystko, czego używa się do szlifowania rdzeni pomocniczych, na 99, czyli maksimum w grze. Przedmioty z zadań pozostają bez zmian.
+
 Learn all abilities
 = Naucz wszystkich zdolności
 
