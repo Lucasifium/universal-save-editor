@@ -9,6 +9,9 @@ mod arpg;
 mod borderlands;
 mod cult;
 mod cuphead;
+mod balatro;
+mod isaac;
+mod spire;
 mod gungeon;
 mod cairn;
 mod coop;
@@ -21,6 +24,7 @@ mod deus_ex;
 mod dragon_age;
 mod fallout12;
 mod fromsoft;
+mod souls;
 pub mod minecraft;
 mod golden_sun;
 mod half_life;
@@ -142,7 +146,9 @@ mod mgsv;
 mod mhrise;
 mod mhwilds;
 mod ffpr;
+pub mod rpgmaker;
 mod woh;
+mod xc3;
 
 use crate::i18n::{tr, tr_any, trf};
 use crate::theme;
@@ -173,6 +179,7 @@ pub enum Game {
     BalatroMeta,
     HollowKnight,
     SlayTheSpire,
+    Isaac,
     RpgMaker,
     Onimusha,
     Paradox,
@@ -290,6 +297,7 @@ impl Game {
             Game::Silksong => "Hollow Knight: Silksong",
             Game::HollowKnight => "Hollow Knight",
             Game::SlayTheSpire => "Slay the Spire",
+            Game::Isaac => "The Binding of Isaac: Rebirth",
             Game::Pathfinder => "Pathfinder",
             Game::RenPy => "Ren'Py",
             Game::Phasmophobia => "Phasmophobia",
@@ -312,6 +320,7 @@ impl Game {
             Game::Pokemon | Game::InfiniteFusion | Game::Essentials => crate::i18n::tx("Trainer"),
             Game::TerrariaWorld => crate::i18n::tx("World"),
             Game::Terraria | Game::Minecraft | Game::Stardew => crate::i18n::tx("Player"),
+            Game::Isaac => crate::i18n::tx("Basement"),
             Game::Balatro | Game::SlayTheSpire => crate::i18n::tx("Run"),
             Game::BalatroMeta => crate::i18n::tx("Collection"),
             Game::Hades => crate::i18n::tx("House"),
@@ -427,7 +436,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         _ if has("/playerData/geo") => Game::HollowKnight,
         _ if has("/current_health") && has("/relics") && has("/cards") => Game::SlayTheSpire,
         _ if has("/party/_stressEnergyCount") && simple::detect(kind, root).is_some() => return simple::detect(kind, root).map(Game::Simple),
-        _ if has("/actors/_data/@a") && has("/party/_actors/@a") => Game::RpgMaker,
+        _ if crate::rpgmaker::locate(root).is_some_and(|l| l.engine == crate::rpgmaker::Engine::MvMz) => Game::RpgMaker,
         "RE Engine save" if dashboards::ree_slots(root).is_some() => Game::Onimusha,
         "RE Engine save" if screens2::is_re_slot(root) => Game::ReSlot,
         ".NET BinaryFormatter stream" if screens2::is_green_hell(root) => Game::GreenHell,
@@ -442,6 +451,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         "Civilization VI save" => Game::Civ6,
         "Diablo II character" => Game::Diablo2,
         "Diablo II shared stash" => Game::Diablo2Stash,
+        k if k == crate::fmt::isaac::KIND => Game::Isaac,
         "Undertale save" => Game::Undertale,
         k if k.starts_with("Deltarune save") => Game::Deltarune,
         "Vampire Survivors save" => Game::VampireSurvivors,
@@ -524,7 +534,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         "Stellaris save" | "Hearts of Iron IV save" | "Europa Universalis IV save" | "Europa Universalis III save" | "Crusader Kings II save" | "Crusader Kings III save" | "Paradox save" => Game::Paradox,
         k if k.ends_with(" save (binary)") && crate::fmt::pdxbin::is_kind(k) => Game::Paradox,
         "JSON" if crate::fmt::last_epoch::is_character(root) => Game::LastEpoch,
-        _ => return simple::detect(kind, root).map(Game::Simple),
+        _ => return simple::detect(kind, root).map(Game::Simple).or_else(|| crate::rpgmaker::locate(root).map(|_| Game::RpgMaker)),
     })
 }
 
@@ -869,8 +879,9 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::Balatro => dashboards::balatro(ui, cx),
         Game::BalatroMeta => dashboards::balatro_meta(ui, cx),
         Game::HollowKnight => dashboards::hollow_knight(ui, cx),
-        Game::SlayTheSpire => dashboards::slay_the_spire(ui, cx),
-        Game::RpgMaker => dashboards::rpg_maker(ui, cx),
+        Game::SlayTheSpire => spire::show(ui, cx),
+        Game::Isaac => isaac::show(ui, cx),
+        Game::RpgMaker => rpgmaker::show(ui, cx),
         Game::Onimusha => dashboards::onimusha(ui, cx),
         Game::RimWorld => dashboards::rimworld(ui, cx),
         Game::Subnautica => dashboards::subnautica(ui, cx),

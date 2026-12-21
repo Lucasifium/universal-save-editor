@@ -74,7 +74,7 @@ const HEIGHT: f32 = 800.0;
 /// Every hand-written screen (the table-driven ones are `Game::Simple`).
 const HAND: &[Game] = &[
     Game::EldenRing, Game::DarkSouls3, Game::DarkSouls2, Game::DarkSouls1, Game::Sekiro, Game::Terraria, Game::TerrariaWorld, Game::Pokemon,
-    Game::InfiniteFusion, Game::Essentials, Game::Bethesda, Game::Hades, Game::Stardew, Game::Minecraft, Game::MinecraftBedrock, Game::Balatro, Game::BalatroMeta, Game::HollowKnight, Game::SlayTheSpire,
+    Game::InfiniteFusion, Game::Essentials, Game::Bethesda, Game::Hades, Game::Stardew, Game::Minecraft, Game::MinecraftBedrock, Game::Balatro, Game::BalatroMeta, Game::HollowKnight, Game::SlayTheSpire, Game::Isaac,
     Game::RpgMaker, Game::Onimusha, Game::Paradox, Game::RimWorld, Game::Subnautica, Game::OxygenNotIncluded, Game::GreenHell, Game::ReSlot,
     Game::Hogwarts, Game::RenPy, Game::MassEffect, Game::Xcom, Game::Xcom2, Game::Civ6, Game::Diablo2, Game::Diablo2Stash, Game::Pathfinder, Game::Ff7,
     Game::Ff7Remake, Game::HogwartsDb, Game::Ff9, Game::DyingLight2, Game::DyingLight, Game::Witcher3, Game::Cyberpunk, Game::Kenshi,
@@ -95,7 +95,7 @@ fn listed(g: Game) -> bool {
     use Game::*;
     match g {
         EldenRing | DarkSouls3 | DarkSouls2 | DarkSouls1 | Sekiro | Terraria | TerrariaWorld | Pokemon | InfiniteFusion | Essentials | Bethesda | Hades | Stardew
-        | Minecraft | MinecraftBedrock | Balatro | BalatroMeta | HollowKnight | SlayTheSpire | RpgMaker | Onimusha | Paradox | RimWorld | Subnautica | OxygenNotIncluded | GreenHell
+        | Minecraft | MinecraftBedrock | Balatro | BalatroMeta | HollowKnight | SlayTheSpire | Isaac | RpgMaker | Onimusha | Paradox | RimWorld | Subnautica | OxygenNotIncluded | GreenHell
         | ReSlot | Hogwarts | RenPy | MassEffect | Xcom | Xcom2 | Civ6 | Diablo2 | Diablo2Stash | Pathfinder | Ff7 | Ff7Remake | HogwartsDb | Ff9 | DyingLight2
         | DyingLight | Witcher3 | Cyberpunk | Kenshi | KenshiSquad | Palworld | PalworldWorld | P3r | P4g | Ffx2 | P5r | P5s | Ffx | Metro | Yakuza0 | YakuzaDe | Kiwami
         | Ffxv | DeathStranding2 | DeathStranding1 | Andromeda | Gow2018 | GowRagnarok | Cairn | Borderlands | Borderlands3 | Wonderlands
@@ -362,6 +362,8 @@ pub(crate) fn samples() -> Vec<(Vec<u8>, &'static str)> {
         (nwn::tests::save(), "savegame.sav"),
         (darkest::tests::estate(), "persist.estate.json"),
         (marshal::tests::essentials_sample(), "Game.rxdata"),
+        (marshal::tests::xp_sample(), "Save1.rxdata"),
+        (lcf::tests::sample(), "Save01.lsd"),
         (marshal::tests::infinite_fusion_sample(), "File A.rxdata"),
         (marshal::tests::classic_sample(), "Game.rxdata"),
         (me1::tests::sample(), "save.MassEffectSave"),
@@ -401,7 +403,7 @@ fn seed(g: Game) -> Value {
         Game::TotalWar => json!({"Factions": {"rome": {}, "carthage": {}, "egypt": {}}}),
         Game::RpgMaker => json!({"actors": {"_data": {"@a": [null, {"_name": "Hero", "_level": 5, "_hp": 100, "_mp": 20}]}}, "party": {"_actors": {"@a": [1]}, "_gold": 100}}),
         Game::Onimusha => json!({"Slots": {"Data": [{"_Data": {"_ResourceData": {"PlayTime": 100}}, "Subtitle": "Chapter 1\tCastle"}]}}),
-        Game::RenPy => json!({"Variables": {"money": 10, "name": "Player", "love": 3}}),
+        Game::RenPy => json!({"Variables": {"money": 10, "name": "Player", "love": 3, "met_captain": true, "bag": ["Rope", "Lamp"], "scores": [3, 5]}}),
         Game::HogwartsDb => json!({
             "MiscDataDynamic": [{"DataOwner": "ExperienceManager", "DataName": "ExperiencePoints", "DataValue": "100"}, {"DataOwner": "Player0", "DataName": "PerkPoints", "DataValue": "2"}],
             "InventoryDynamic": [{"CharacterID": "Player0", "HolderID": "ResourceInventory", "ItemID": "Knuts", "Count": 500}]

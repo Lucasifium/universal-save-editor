@@ -391,9 +391,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if let Some(map) = save_info(&pkg, &mut b) {
         let file = if map.is_empty() { "the map's .dxs file".to_string() } else { format!("{map}.dxs") };
         b.info(&["Save", "Open to edit JC"], file.clone());
-        return Ok(b.finish("Deus Ex save info", Checksum::None).with_note(format!(
-            "This is the save's SaveInfo.dxs (description, date and current map). JC Denton is in {file} in the same folder: open that file to edit him."
-        )));
+        return Ok(b.finish("Deus Ex save info", Checksum::None).with_note(crate::i18n::trf("This is the save's SaveInfo.dxs (description, date and current map). JC Denton is in {0} in the same folder: open that file to edit him.", &[&file])));
     }
 
     let objs: Vec<Option<Vec<Prop>>> = (0..pkg.exports.len()).map(|i| pkg.props(i)).collect();
@@ -519,10 +517,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
 
     let note = if is_live {
-        "JC Denton from the map he was on when the game was saved. Values the game left out (full health, untrained skills, level-1 augmentations) aren't in the file, so they can't be changed here."
+        crate::i18n::tx("JC Denton from the map he was on when the game was saved. Values the game left out (full health, untrained skills, level-1 augmentations) aren't in the file, so they can't be changed here.")
             .to_string()
     } else {
-        "This map file only holds the copy of JC Denton from when he last left this map; the game loads him from the map named in the folder's SaveInfo.dxs. Open that map's .dxs file to edit him."
+        crate::i18n::tx("This map file only holds the copy of JC Denton from when he last left this map; the game loads him from the map named in the folder's SaveInfo.dxs. Open that map's .dxs file to edit him.")
             .to_string()
     };
     Ok(b.finish("Deus Ex map save", Checksum::None).with_note(note))

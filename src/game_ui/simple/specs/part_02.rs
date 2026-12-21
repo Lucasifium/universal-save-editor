@@ -85,33 +85,6 @@ pub(super) const ULTRAKILL: Spec = Spec {
     tables: &[],
 };
 
-// ------------------------------------------------------------------ RPG Maker XP games
-
-pub(super) const RPGXP_ACTOR_COLS: &[(&str, &str)] = &[
-    ("Level", "/@level"), ("EXP", "/@exp"), ("HP", "/@hp"), ("SP", "/@sp"), ("Max HP +", "/@maxhp_plus"), ("Max SP +", "/@maxsp_plus"),
-    ("STR +", "/@str_plus"), ("DEX +", "/@dex_plus"), ("AGI +", "/@agi_plus"), ("INT +", "/@int_plus"),
-];
-
-pub(super) const RPGXP: Spec = Spec {
-    name: "RPG Maker XP game",
-    tab: "Party",
-    accent: (90, 130, 200),
-    kind: Some("RPG Maker XP/VX/Ace (Ruby Marshal)"),
-    markers: &["/Part 9/@gold", "/Part 8/@data", "/Part 9/@items"],
-    subtitle: "SaveN.rxdata. Items, weapons and armour are listed by their number in the game's database (Data/Items.rxdata), with how many you carry. HP and SP above the maximum are cut back by the game. The save keeps the party and every actor as separate copies, so change a party member in both tables.",
-    tiles: &[("Gold", "/Part 9/@gold"), ("Steps", "/Part 9/@steps")],
-    sections: &[],
-    lists: &[
-        List { title: "Items (by database number)", path: "/Part 9/@items", shape: Shape::Map, names: &[], max: None },
-        List { title: "Weapons (by database number)", path: "/Part 9/@weapons", shape: Shape::Map, names: &[], max: None },
-        List { title: "Armour (by database number)", path: "/Part 9/@armors", shape: Shape::Map, names: &[], max: None },
-    ],
-    tables: &[
-        Table { title: "Party (what the menu and battles use)", path: "/Part 9/@actors", name: &["/@name"], only: &[], cols: RPGXP_ACTOR_COLS, names: &[] },
-        Table { title: "Every actor (copied in when someone joins the party)", path: "/Part 8/@data", name: &["/@name"], only: &[], cols: RPGXP_ACTOR_COLS, names: &[] },
-    ],
-};
-
 // ------------------------------------------------------------------ Resident Evil 5
 
 pub(super) const RE5: Spec = Spec {

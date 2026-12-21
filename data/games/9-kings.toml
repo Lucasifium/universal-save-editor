@@ -1,0 +1,135 @@
+name = "9 Kings"
+tab = "Kings"
+accent = [196, 150, 60]
+markers = ["/KingSettingsDictionary/SerializedValue/KingOfNothing/TotalXP", "/GameStatistics/SerializedValue/PlayedGames"]
+subtitle = '''9KingsSettings.json from AppData\LocalLow\SadSocket\9Kings. The experience of every king, which kings and challenges are unlocked, and the extra game modes. Level 99 takes 727,850 experience. Close the game first.'''
+tiles = [
+    ["Runs played", "/GameStatistics/SerializedValue/PlayedGames"],
+    ["Runs won", "/GameStatistics/SerializedValue/WonGames"],
+]
+
+[[sections]]
+title = "Game modes"
+rows = [
+    ["Quest mode unlocked", "/GameStatistics/SerializedValue/IsQuestModeUnlocked"],
+    ["Multiplayer unlocked", "/GameStatistics/SerializedValue/IsMultiplayerModeUnlocked"],
+]
+
+[[sections]]
+title = "Statistics"
+rows = [
+    ["Runs played", "/GameStatistics/SerializedValue/PlayedGames"],
+    ["Runs won", "/GameStatistics/SerializedValue/WonGames"],
+    ["Perfect wins", "/GameStatistics/SerializedValue/PerfectWonGames"],
+]
+
+[[tables]]
+title = "Kings"
+path = "/KingSettingsDictionary/SerializedValue"
+cols = [
+    ["Experience", "/TotalXP"],
+    ["Unlocked", "/IsEnabled"],
+    ["Times played", "/TimesPlayed"],
+]
+names = [
+    ["KingOfNothing", "King of Nothing"],
+    ["KingOfSpells", "King of Spells"],
+    ["KingOfBlood", "King of Blood"],
+    ["KingOfGreed", "King of Greed"],
+    ["KingOfNature", "King of Nature"],
+    ["KingOfProgress", "King of Progress"],
+    ["KingOfStone", "King of Stone"],
+    ["KingOfNomads", "King of Nomads"],
+    ["KingOfKings", "King of Time"],
+    ["KingOfJoker", "Joker"],
+]
+
+[[tables]]
+title = "Challenges"
+path = "/ChallengeSettingsDictionary/SerializedValue"
+cols = [
+    ["Unlocked", "/IsUnlocked"],
+]
+names = [
+    ["Challenge_BloodRevolt", "Blood Revolt"],
+    ["Challenge_BloodTotalWar", "Blood Total War"],
+    ["Challenge_Bombermen", "Bombermen"],
+    ["Challenge_Crossroads", "Crossroads"],
+    ["Challenge_Imperium", "Imperium"],
+    ["Challenge_Necropolis", "Necropolis"],
+    ["Challenge_RootsAndVeins", "Roots and Veins"],
+    ["Challenge_Sanctum", "Sanctum"],
+    ["Challenge_Slaughterhouse", "Slaughterhouse"],
+    ["Challenge_BeaconValley", "Beacon Valley"],
+    ["Challenge_BloodMoney", "Blood Money"],
+    ["Challenge_BreakEven", "Break Even"],
+    ["Challenge_Deforestation", "Deforestation"],
+    ["Challenge_Fugitive", "Fugitive"],
+    ["Challenge_Goats", "Goats"],
+    ["Challenge_GreedRevolt", "Greed Revolt"],
+    ["Challenge_GreedTotalWar", "Greed Total War"],
+    ["Challenge_ShoppingSpree", "Shopping Spree"],
+    ["Challenge_Arboretum", "Arboretum"],
+    ["Challenge_Boarnanza", "Boarnanza"],
+    ["Challenge_Elftopia", "Elftopia"],
+    ["Challenge_Mycotocracy", "Mycotocracy"],
+    ["Challenge_NatureRevolt", "Nature Revolt"],
+    ["Challenge_NatureTotalWar", "Nature Total War"],
+    ["Challenge_ProgressBad", "Progress Bad"],
+    ["Challenge_Replication", "Replication"],
+    ["Challenge_SlimeRanch", "Slime Ranch"],
+    ["Challenge_Battlecamp", "Battlecamp"],
+    ["Challenge_Caravan", "Caravan"],
+    ["Challenge_NomadsRevolt", "Nomads Revolt"],
+    ["Challenge_NomadsTotalWar", "Nomads Total War"],
+    ["Challenge_Nowhereland", "Nowhereland"],
+    ["Challenge_Riots", "Riots"],
+    ["Challenge_Rubblekingdom", "Rubble Kingdom"],
+    ["Challenge_SalvationDay", "Salvation Day"],
+    ["Challenge_Unification", "Unification"],
+    ["Challenge_BrokeAsHell", "Broke as Hell"],
+    ["Challenge_Colorfoe", "Colorfoe"],
+    ["Challenge_Farmlands", "Farmlands"],
+    ["Challenge_Furnaces", "Furnaces"],
+    ["Challenge_HuntingGame", "Hunting Game"],
+    ["Challenge_NothingRevolt", "Nothing Revolt"],
+    ["Challenge_NothingTotalWar", "Nothing Total War"],
+    ["Challenge_Ridge", "Ridge"],
+    ["Challenge_RoyalGuard", "Royal Guard"],
+    ["Challenge_AgainstTheVoid", "Against the Void"],
+    ["Challenge_Futurists", "Futurists"],
+    ["Challenge_Infertility", "Infertility"],
+    ["Challenge_Landfill", "Landfill"],
+    ["Challenge_Overproduction", "Overproduction"],
+    ["Challenge_ProgressRevolt", "Progress Revolt"],
+    ["Challenge_ProgressTotalWar", "Progress Total War"],
+    ["Challenge_TotalDefense", "Total Defense"],
+    ["Challenge_Universe25", "Universe 25"],
+    ["Challenge_FeebleArmy", "Feeble Army"],
+    ["Challenge_Gigantafield", "Gigantafield"],
+    ["Challenge_GreatLibrary", "Great Library"],
+    ["Challenge_Incantation", "Incantation"],
+    ["Challenge_Northlands", "Northlands"],
+    ["Challenge_Rite", "Rite"],
+    ["Challenge_SpellsRevolt", "Spells Revolt"],
+    ["Challenge_SpellsTotalWar", "Spells Total War"],
+    ["Challenge_Spired", "Spired"],
+    ["Challenge_Chasm", "Chasm"],
+    ["Challenge_Gachaland", "Gachaland"],
+    ["Challenge_Minefield", "Minefield"],
+    ["Challenge_Restructuring", "Restructuring"],
+    ["Challenge_Siege", "Siege"],
+    ["Challenge_StoneRevolt", "Stone Revolt"],
+    ["Challenge_StoneTotalWar", "Stone Total War"],
+    ["Challenge_TheWall", "The Wall"],
+    ["Challenge_TrebuchetValley", "Trebuchet Valley"],
+    ["Challenge_Blitz", "Blitz"],
+    ["Challenge_CoinAge", "Coin Age"],
+    ["Challenge_LastStand", "Last Stand"],
+    ["Challenge_RushHour", "Rush Hour"],
+    ["Challenge_Terraforming", "Terraforming"],
+    ["Challenge_TimeRevolt", "Time Revolt"],
+    ["Challenge_TimeTotalWar", "Time Total War"],
+    ["Challenge_TimeTraveler", "Time Traveler"],
+    ["Challenge_Tomeland", "Tomeland"],
+]

@@ -214,8 +214,9 @@ mod tests {
         for l in &LANGS[1..] {
             let pairs = parse(l.catalog);
             assert!(!pairs.is_empty(), "{} catalog is empty", l.code);
+            let gone: Vec<&String> = pairs.iter().map(|(k, _)| k).filter(|k| !keys.contains(*k)).collect();
+            assert!(gone.is_empty(), "{}: not in the program any more: {gone:?}", l.code);
             for (k, t) in &pairs {
-                assert!(keys.contains(k), "{}: \"{k}\" is not in the program any more", l.code);
                 assert_eq!(placeholders(k), placeholders(t), "{}: placeholders differ for \"{k}\"", l.code);
             }
         }
@@ -403,7 +404,7 @@ mod tests {
     #[test]
     fn file_notes_are_marked_for_translation() {
         let src = program_source();
-        let bare: Vec<&str> = src.lines().filter(|l| l.contains("with_note(\"") || l.contains("with_note( \"")).collect();
+        let bare: Vec<&str> = src.lines().filter(|l| l.contains("with_note(\"") || l.contains("with_note( \"") || l.contains(".note = Some(\"")).collect();
         assert!(bare.is_empty(), "{} file note(s) are bare literals; wrap them in crate::i18n::tx(..): {:?}", bare.len(), &bare[..bare.len().min(3)]);
     }
 

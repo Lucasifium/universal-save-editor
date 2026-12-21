@@ -224,12 +224,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         story += usize::from(added.is_some());
     }
     let note = if story > 0 {
-        "Geralt's crowns, level, and unspent skill points and experience, and the story's facts by quest (the choices made, who lived, \
+        crate::i18n::tx("Geralt's crowns, level, and unspent skill points and experience, and the story's facts by quest (the choices made, who lived, \
          who was helped). The game works out the level from the experience, so raise both together. Turning a fact off sets it to 0: \
-         scenes that only check whether a fact was ever recorded still see it."
+         scenes that only check whether a fact was ever recorded still see it.")
     } else {
-        "Geralt's crowns, level, and unspent skill points and experience. The game works out the level from the \
-         experience, so raise both together."
+        crate::i18n::tx("Geralt's crowns, level, and unspent skill points and experience. The game works out the level from the \
+         experience, so raise both together.")
     };
     Ok(b.finish("The Witcher 3 game data", Checksum::None).with_note(note))
 }

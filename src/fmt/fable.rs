@@ -335,7 +335,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     let kind = if s.outer.is_some() { KIND_ANNIVERSARY } else { KIND };
     let mut doc = TreeDoc::new(Value::Object(root), edit, kind, Box::new(B(s)));
     doc.note =
-        Some("Fable save: unpacked for you, with its checksum made again when you save.".into());
+        Some(crate::i18n::tx("Fable save: unpacked for you, with its checksum made again when you save.").into());
     Some(doc)
 }
 

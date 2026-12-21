@@ -1,0 +1,881 @@
+absorb agility	Absorb Agility	Mysticism	a
+absorb agility [ranged]	Absorb Agility [Ranged]	Mysticism
+absorb endurance	Absorb Endurance	Mysticism	a
+absorb endurance [ranged]	Absorb Endurance [Ranged]	Mysticism
+absorb fatigue	Absorb Fatigue	Mysticism	a
+absorb fatigue [ranged]	Absorb Fatigue [Ranged]	Mysticism	a
+absorb health	Absorb Health	Mysticism	a
+absorb health [ranged]	Absorb Health [Ranged]	Mysticism
+absorb intelligence	Absorb Intelligence	Mysticism	a
+absorb intelligence [ranged]	Absorb Intelligence [Ranged]	Mysticism
+absorb luck	Absorb Luck	Mysticism	a
+absorb luck [ranged]	Absorb Luck [Ranged]	Mysticism
+absorb personality	Absorb Personality	Mysticism	a
+absorb personality [ranged]	Absorb Personality [Ranged]	Mysticism
+absorb speed	Absorb Speed	Mysticism	a
+absorb speed [ranged]	Absorb Speed [Ranged]	Mysticism	a
+absorb spell points	Absorb Spell Points	Mysticism
+absorb spell points [ranged]	Absorb Spell Points [Ranged]	Mysticism
+absorb strength	Absorb Strength	Mysticism	a
+absorb strength [ranged]	Absorb Strength [Ranged]	Mysticism
+absorb willpower	Absorb Willpower	Mysticism	a
+absorb willpower [ranged]	Absorb Willpower [Ranged]	Mysticism
+alad's caliginy	Alad's Caliginy	Illusion	a
+alit bite	Alit Bite	Destruction
+almalexia's grace	Almalexia's Grace	Mysticism	a
+almsivi intervention	Almsivi Intervention	Mysticism	a
+Almsivi Restoration	Almsivi Restoration	Restoration
+Almsivi Restore Fighter	Almsivi Restore Fighter	Restoration
+Almsivi Restore Mage	Almsivi Restore Mage	Restoration
+Almsivi Restore Other	Almsivi Restore Other	Restoration
+Almsivi Restore Stealth	Almsivi Restore Stealth	Restoration
+aralor's intervention	Aralor's Intervention	Restoration
+argonian breathing	Water Breathing	Alteration
+armor eater	Armor Eater	Destruction	a
+Aryon_rest	Aryon's Rest	Destruction
+ash curse: fatigue	Ash Curse: Fatigue	Destruction
+ash curse: health	Ash Curse: Health	Destruction
+ash curse: spell points	Ash Curse: Spell Points	Destruction
+ash feast	Ash Feast	Destruction
+assured balanced armor	Assured Balanced Armor	Restoration
+assured deep biting	Assured Deep Biting	Restoration
+assured denial	Assured Denial	Restoration
+assured enterprise	Assured Enterprise	Restoration
+assured fleetness	Assured Fleetness	Restoration
+assured fluid evasion	Assured Fluid Evasion	Restoration
+assured glib speech	Assured Glib Speech	Restoration
+assured golden wisdom	Assured Golden Wisdom	Restoration
+assured green wisdom	Assured Green Wisdom	Restoration
+assured hewing	Assured Hewing	Restoration
+assured horny fist	Assured Horny Fist	Restoration
+assured impaling thrust	Assured Impaling Thrust	Restoration
+assured leaping	Assured Leaping	Restoration
+assured martial craft	Assured Martial Craft	Restoration
+assured nimble armor	Assured Nimble Armor	Restoration
+assured red wisdom	Assured Red Wisdom	Restoration
+assured safekeeping	Assured Safekeeping	Restoration
+assured silver wisdom	Assured Silver Wisdom	Restoration
+assured smiting	Assured Smiting	Restoration
+assured stalking	Assured Stalking	Restoration
+assured stolid armor	Assured Stolid Armor	Restoration
+assured sublime wisdom	Assured Sublime Wisdom	Restoration
+assured sureflight	Assured Sureflight	Restoration
+assured swiftblade	Assured Swiftblade	Restoration
+assured transcendant wisdom	Assured Transcendant Wisdom	Restoration
+assured transfiguring wisdom	Assured Transfiguring Wisdom	Restoration
+assured unseen wisdom	Assured Unseen Wisdom	Restoration
+baleful glower	Baleful Glower	Illusion
+balyna's antidote	Balyna's Antidote	Restoration	a
+balyna's efficacious balm	Balyna's Efficacious Balm	Restoration	a
+balyna's perfect balm	Balyna's Perfect Balm	Restoration	a
+balyna's soothing balm	Balyna's Soothing Balm	Restoration	a
+beggar's nose spell	Beggar's Nose	Mysticism
+black hand	Black Hand	Destruction	a
+blessed touch	Blessed Touch	Conjuration	a
+blessed word	Blessed Word	Conjuration
+blightguard	Blightguard	Restoration
+blind	Blind	Illusion
+blindself	Blind	Illusion
+blood despair	Blood Despair	Destruction	a
+blood gift	Blood Gift	Restoration	a
+blood of the north	Blood of the North	Restoration
+blood sacrifice	Blood Sacrifice	Destruction
+blood_rage_unique	Blood Rage	Restoration
+bone guard	Bone Guard	Conjuration
+bound battle-axe	Bound Battle-Axe	Conjuration	a
+bound boots	Bound Boots	Conjuration	a
+bound cuirass	Bound Cuirass	Conjuration	a
+bound dagger	Bound Dagger	Conjuration
+bound gauntlets	Bound Gauntlets	Conjuration	a
+bound helm	Bound Helm	Conjuration	a
+bound longbow	Bound Longbow	Conjuration	a
+bound longsword	Bound Longsword	Conjuration	a
+bound mace	Bound Mace	Conjuration	a
+bound shield	Bound Shield	Conjuration	a
+bound spear	Bound Spear	Conjuration	a
+brevusa's averted eyes	Brevusa's Averted Eyes	Illusion	a
+buoyancy	Buoyancy	Alteration	a
+burden	Burden	Alteration	a
+burden of sin	Burden of Sin	Alteration	a
+burden touch	Burden Touch	Alteration
+burning touch	Burning Touch	Destruction
+calm creature	Calm Creature	Illusion	a
+calm humanoid	Calm Humanoid	Illusion	a
+calming touch	Calming Touch	Illusion	a
+chameleon	Chameleon	Illusion
+charisma	Charisma	Restoration	a
+charm mortal	Charm Mortal	Illusion	a
+charming touch	Charming Touch	Illusion	a
+clench	Clench	Destruction	a
+clumsiness	Clumsiness	Destruction
+clumsy touch	Clumsy Touch	Destruction	a
+colovia's grace	Colovia's Grace	Restoration
+command beast	Command Beast	Conjuration
+command creature	Command Creature	Conjuration	a
+command humanoid	Command Humanoid	Conjuration	a
+commanding touch	Commanding Touch	Conjuration	a
+concealment	Concealment	Illusion	a
+crimson despair	Crimson Despair	Mysticism	a
+cruel earwig	Cruel Earwig	Illusion
+cruel firebloom	Cruel Firebloom	Destruction	a
+cruel noise	Cruel Noise	Illusion	a
+cruel weary	Cruel Weary	Alteration	a
+crushing burden	Crushing Burden	Alteration	a
+crushing burden of sin	Crushing Burden of Sin	Alteration	a
+crushing burden touch	Crushing Burden Touch	Alteration	a
+crying eye	Crying Eye	Illusion	a
+Cure Blight Disease	Cure Blight Disease	Restoration
+Cure Blight_Self	Cure Blight Disease	Restoration	a
+cure common disease	Cure Common Disease	Restoration	a
+cure common disease other	Cure Common Disease on Other	Restoration	a
+cure common disease victim	Cure Common Disease Victim	Restoration	a
+cure corprus disease	Cure Corprus Disease	Restoration
+cure corpus disease	Cure Corpus Disease	Restoration
+cure poison	Cure Poison	Restoration	a
+cure poison touch	Cure Poison on Touch	Restoration
+cure_blight_target	Aryon's Blight Cure	Restoration
+curse agility	Curse Agility	Destruction
+curse endurance	Curse Endurance	Destruction
+curse fatigue	Curse Fatigue	Destruction
+curse health	Curse Health	Destruction
+curse intelligence	Curse Intelligence	Destruction
+curse luck	Curse Luck	Destruction
+curse personality	Curse Personality	Destruction
+curse speed	Curse Speed	Destruction
+curse spell points	Curse Spell Points	Destruction
+curse strength	Curse Strength	Destruction
+curse willpower	Curse Willpower	Destruction
+daedric agility	Daedric Agility	Restoration
+daedric bite	Daedric Bite	Destruction	a
+daedric endurance	Daedric Endurance	Restoration
+daedric fatigue	Daedric Fatigue	Restoration	a
+daedric health	Daedric Health	Restoration	a
+daedric intelligence	Daedric Intelligence	Restoration
+daedric luck	Daedric Luck	Restoration
+daedric personality	Daedric Personality	Restoration
+daedric speed	Daedric Speed	Restoration
+daedric strength	Daedric Strength	Restoration
+daedric willpower	Daedric Willpower	Restoration	a
+dagoth's bosom	Dagoth's Bosom	Destruction
+deadly poison	Deadly Poison	Destruction	a
+deadly poison [ranged]	Deadly Poison [Ranged]	Destruction
+demoralize beast	Demoralize Beast	Illusion	a
+demoralize creature	Demoralize Creature	Illusion	a
+demoralize humanoid	Demoralize Humanoid	Mysticism	a
+demoralizing touch	Demoralizing Touch	Mysticism	a
+detect enchantment	Detect Enchantment	Mysticism	a
+detect_creature	Detect Creature	Mysticism
+detect_key	Detect Key	Mysticism	a
+dire earwig	Dire Earwig	Illusion	a
+dire noise	Dire Noise	Illusion	a
+dire weakness to fire	Dire Weakness to Fire	Destruction	a
+dire weakness to frost	Dire Weakness to Frost	Destruction	a
+dire weakness to magicka	Dire Weakness to Magicka	Destruction	a
+dire weakness to poison	Dire Weakness to Poison	Destruction	a
+dire weakness to shock	Dire Weakness to Shock	Destruction	a
+dire weary	Dire Weary	Alteration	a
+disintegrate armor	Disintegrate Armor	Destruction
+disintegrate weapon	Disintegrate Weapon	Destruction
+dispel	Dispel	Mysticism	a
+distracting touch	Distracting Touch	Destruction	a
+distraction	Distraction	Destruction	a
+divine aid	Divine Aid	Restoration	a
+divine intervention	Divine Intervention	Mysticism	a
+doze	Doze	Destruction	a
+drain acrobatics	Drain Acrobatics	Destruction
+drain alchemy	Drain Alchemy	Destruction
+drain alteration	Drain Alteration	Destruction
+drain armorer	Drain Armorer	Destruction
+drain athletics	Drain Athletics	Destruction	a
+drain axe	Drain Axe	Destruction
+drain block	Drain Block	Destruction	a
+drain blood	Drain Blood	Destruction	a
+drain blunt weapon	Drain Blunt Weapon	Destruction
+drain conjuration	Drain Conjuration	Destruction
+drain destruction	Drain Destruction	Destruction	a
+drain enchant	Drain Enchant	Destruction
+drain hand-to-hand	Drain Hand-to-Hand	Destruction
+drain health_fatigue	Life Force	Mysticism
+drain heavy armor	Drain Heavy Armor	Destruction
+drain illusion	Drain Illusion	Destruction
+drain light armor	Drain Light Armor	Destruction
+drain long blade	Drain Long Blade	Destruction
+drain marksman	Drain Marksman	Destruction
+drain medium armor	Drain Medium Armor	Destruction
+drain mercantile	Drain Mercantile	Destruction
+drain mysticism	Drain Mysticism	Destruction
+drain restoration	Drain Restoration	Destruction
+drain security	Drain Security	Destruction
+drain short blade	Drain Short Blade	Destruction
+drain sneak	Drain Sneak	Destruction
+drain spear	Drain Spear	Destruction
+drain speechcraft	Drain Speechcraft	Destruction
+drain unarmored	Drain Unarmored	Destruction
+Dratha_Spite	Dratha's Spite	Destruction
+dread curse: agility	Dread Curse: Agility	Destruction
+dread curse: endurance	Dread Curse: Endurance	Destruction
+dread curse: fatigue	Dread Curse: Fatigue	Destruction
+dread curse: health	Dread Curse: Health	Destruction
+dread curse: intelligence	Dread Curse: Intelligence	Destruction
+dread curse: luck	Dread Curse: Luck	Destruction
+dread curse: personality	Dread Curse: Personality	Destruction
+dread curse: speed	Dread Curse: Speed	Destruction
+dread curse: spell points	Dread Curse: Spell Points	Destruction
+dread curse: strength	Dread Curse: Strength	Destruction
+dread curse: willpower	Dread Curse: Willpower	Destruction
+dynamic balanced armor	Sanguine Balanced Armor	Restoration
+dynamic deep biting	Sanguine Deep Biting	Restoration
+dynamic denial	Sanguine Denial	Restoration
+dynamic enterprise	Sanguine Enterprise	Restoration
+dynamic fleetness	Sanguine Fleetness	Restoration
+dynamic fluid evasion	Sanguine Fluid Evasion	Restoration
+dynamic glib speech	Sanguine Glib Speech	Restoration
+dynamic golden wisdom	Sanguine Golden Wisdom	Restoration
+dynamic green wisdom	Sanguine Green Wisdom	Restoration
+dynamic hewing	Sanguine Hewing	Restoration
+dynamic horny fist	Sanguine Horny Fist	Restoration
+dynamic impaling thrust	Sanguine Impaling Thrust	Restoration
+dynamic martial craft	Sanguine Martial Craft	Restoration
+dynamic nimble armor	Sanguine Nimble Armor	Restoration
+dynamic red wisdom	Sanguine Red Wisdom	Restoration
+dynamic safekeeping	Sanguine Safekeeping	Restoration
+dynamic silver wisdom	Sanguine Silver Wisdom	Restoration
+dynamic smiting	Sanguine Smiting	Restoration
+dynamic stalking	Sanguine Stalking	Restoration
+dynamic stolid armor	Sanguine Stolid Armor	Restoration
+dynamic sublime wisdom	Sanguine Sublime Wisdom	Restoration
+dynamic sureflight	Sanguine Sureflight	Restoration
+dynamic swiftblade	Sanguine Swiftblade	Restoration
+dynamic transfiguring wisdom	Sanguine Transfiguring Wisdom	Restoration
+dynamic unseen wisdom	Sanguine Unseen Wisdom	Restoration
+earwig	Earwig	Illusion	a
+emasculate	Emasculate	Destruction	a
+emperor's blessing	Emperor's Blessing	Restoration
+energy leech	Energy Leech	Mysticism	a
+enervate	Enervate	Destruction	a
+enervating touch	Enervating Touch	Destruction
+enrichment	Enrichment	Restoration	a
+erelvam's wild sty	Erelvam's Wild Sty	Illusion	a
+evil eye	Evil Eye	Destruction	a
+exhausting touch	Exhausting Touch	Destruction	a
+exhaustion	Exhaustion	Destruction
+eye of night	Eye of Night	Illusion
+eye of talos	Eye of Talos	Restoration
+far silence	Far Silence	Illusion	a
+father ahaz	Father Ahaz	Illusion
+father's hand	Father's Hand	Illusion	a
+feather	Feather	Alteration	a
+feet of notorgo	Feet of Notorgo	Restoration	a
+felms' glory	Felms' Glory	Restoration
+fenrick's doorjam	Fenrick's Doorjam	Alteration	a
+fierce fire shield	Fierce Fire Shield	Alteration
+fierce frost shield	Fierce Frost Shield	Alteration
+fierce shock shield	Fierce Shock Shield	Alteration
+fifth barrier	Fifth Barrier	Alteration	a
+fire barrier	Fire Barrier	Alteration	a
+fire bite	Fire Bite	Destruction
+fire shield	Fire Shield	Alteration	a
+fire storm	Fire Storm	Destruction	a
+fire_fathasa_unique	Fire Barrier	Alteration
+fireball	Fireball	Destruction	a
+Fireball_large	Greater Fireball	Destruction	a
+firebloom	Firebloom	Destruction
+firefist	Firefist	Destruction
+first barrier	First Barrier	Alteration	a
+five fingers of pain	Five Fingers of Pain	Destruction
+flame	Flame	Destruction
+flamebolt	Flamebolt	Destruction
+flameguard	Flameguard	Restoration	a
+flay spirit	Flay Spirit	Destruction	a
+flay spirit [ranged]	Flay Spirit [Ranged]	Destruction
+fleabite	Fleabite	Destruction	a
+force bolt	Force Bolt	Destruction
+fortify acrobatics skill	Fortify Acrobatics Skill	Restoration
+fortify alchemy skill	Fortify Alchemy Skill	Restoration
+fortify alteration skill	Fortify Alteration Skill	Restoration
+fortify armorer skill	Fortify Armorer Skill	Restoration
+fortify athletics skill	Fortify Athletics Skill	Restoration
+fortify axe skill	Fortify Axe Skill	Restoration
+fortify block skill	Fortify Block Skill	Restoration
+fortify blunt weapons skill	Fortify Blunt Weapons Skill	Restoration
+fortify conjuration skill	Fortify Conjuration Skill	Restoration
+fortify destruction skill	Fortify Destruction Skill	Restoration
+fortify enchant skill	Fortify Enchant Skill	Restoration
+fortify hand to hand skill	Fortify Hand to Hand Skill	Restoration
+fortify heavy armor skill	Fortify Heavy Armor Skill	Restoration
+fortify illusion skill	Fortify Illusion Skill	Restoration
+fortify light armor skill	Fortify Light Armor Skill	Restoration
+fortify long blade skill	Fortify Long Blade Skill	Restoration
+fortify marksman skill	Fortify Marksman Skill	Restoration
+fortify medium armor skill	Fortify Medium Armor Skill	Restoration
+fortify mercantile skill	Fortify Mercantile Skill	Restoration
+fortify mysticism skill	Fortify Mysticism Skill	Restoration
+fortify restoration skill	Fortify Restoration Skill	Restoration
+fortify security skill	Fortify Security Skill	Restoration
+fortify short blade skill	Fortify Short Blade Skill	Restoration
+fortify sneak skill	Fortify Sneak Skill	Restoration
+fortify spear skill	Fortify Spear Skill	Restoration
+fortify speechcraft skill	Fortify Speechcraft Skill	Restoration
+fortify unarmored skill	Fortify Unarmored Skill	Restoration
+fortitude	Fortitude	Restoration	a
+fourth barrier	Fourth Barrier	Alteration	a
+free action	Free Action	Restoration
+freezing touch	Freezing Touch	Destruction
+frenzy beast	Frenzy Beast	Illusion	a
+frenzy creature	Frenzy Creature	Illusion	a
+frenzy humanoid	Frenzy Humanoid	Illusion
+frenzying touch	Frenzying Touch	Illusion	a
+frost barrier	Frost Barrier	Alteration	a
+frost bolt	Frost Bolt	Destruction
+frost shield	Frost Shield	Alteration	a
+frost storm	Frost Storm	Destruction	a
+frost_shield	Frost Shield	Alteration	a
+frostball	Frostball	Destruction
+Frostball_large	Greater Frostball	Destruction	a
+frostbite	Frostbite	Destruction	a
+frostbloom	Frostbloom	Destruction
+frostfist	Frostfist	Destruction
+frostguard	Frostguard	Restoration	a
+fuddle	Fuddle	Destruction	a
+gash spirit	Gash Spirit	Destruction	a
+gash spirit [ranged]	Gash Spirit [Ranged]	Destruction	a
+Ghost Curse	Ghost Curse	Destruction
+ghost guard	Ghost Guard	Conjuration
+ghost_snake	Ghost Snake	Illusion
+god's fire	God's Fire	Destruction	a
+god's frost	God's Frost	Destruction	a
+god's spark	God's Spark	Destruction
+golanar's eye-maze	Golanar's Eye-Maze	Illusion	a
+Gothren_gout	Gothren's Gout	Illusion
+grave curse: agility	Grave Curse: Agilitiy	Destruction
+grave curse: endurance	Grave Curse: Endurance	Destruction
+grave curse: fatigue	Grave Curse: Fatigue	Destruction
+grave curse: health	Grave Curse: Health	Destruction
+grave curse: intelligence	Grave Curse: Intelligence	Destruction
+grave curse: luck	Grave Curse: Luck	Destruction
+grave curse: personality	Grave Curse: Personality	Destruction
+grave curse: speed	Grave Curse: Speed	Destruction
+grave curse: spell points	Grave Curse: Magicka	Destruction
+grave curse: strength	Grave Curse: Strength	Destruction
+grave curse: willpower	Grave Curse: Willpower	Destruction
+great burden of sin	Great Burden of Sin	Alteration	a
+great feather	Great Feather	Alteration	a
+great heal companion	Great Heal Companion	Restoration
+great levitate	Great Levitate	Alteration
+great open	Great Open	Alteration
+great resist common disease	Great Resist Common Disease	Restoration	a
+great resist corprus disease	Great Resist Corprus Disease	Restoration
+great resist corpus disease	Great Resist Corpus Disease	Restoration
+great resist fire	Great Resist Fire	Restoration	a
+great resist frost	Great Resist Frost	Restoration	a
+great resist magicka	Great Resist Magicka	Restoration	a
+great resist shock	Great Resist Shock	Restoration
+greater resist poison	Greater Resist Poison	Restoration	a
+gripes	Gripes	Destruction
+hand of araynys	Hand of Araynys	Destruction
+hand of azura	Hand of Dagoth	Restoration
+hand of dagoth	Hand of Dagoth	Destruction
+hand of decay	Hand of Decay	Destruction
+hand of endus	Hand of Endus	Conjuration
+hand of gilvoth	Hand of Gilvoth	Destruction
+hand of odros	Hand of Odros	Destruction
+hand of sleep	Hand of Sleep	Destruction
+hand of the hart-king	Hand of the Hart-King	Restoration
+hand of tureynul	Hand of Tureynul	Destruction
+hand of uthol	Hand of Uthol	Mysticism
+hand of vemyn	Hand of Vemyn	Destruction
+hand of vivec	Hand of Vivec	Destruction
+heal companion	Heal Companion	Restoration	a
+HealingTouch_SP_uniq	Vivec's Touch	Restoration
+heartbite	Heartbite	Destruction	a
+hearth heal	Hearth Heal	Restoration
+heavy burden	Heavy Burden	Alteration	a
+heavy burden touch	Heavy Burden Touch	Alteration	a
+hex	Hex	Destruction	a
+hide	Hide	Illusion	a
+holy touch	Holy Touch	Conjuration	a
+holy word	Holy Word	Conjuration	a
+hornhand	Hornhand	Destruction	a
+icarian_flight	Icarian Flight	Restoration
+imperial acrobatics skill	Imperial Acrobatics Skill	Restoration
+imperial alchemy skill	Imperial Alchemy Skill	Restoration
+imperial alteration skill	Imperial Alteration Skill	Restoration
+imperial armorer skill	Imperial Armorer Skill	Restoration
+imperial athletics skill	Imperial Athletics Skill	Restoration
+imperial axe skill	Imperial Axe Skill	Restoration
+imperial block skill	Imperial Block Skill	Restoration
+imperial blunt weapon skill	Imperial Blunt Weapon Skill	Restoration
+imperial conjuration skill	Imperial Conjuration Skill	Restoration
+imperial destruction skill	Imperial Destruction Skill	Restoration
+imperial enchant skill	Imperial Enchant Skill	Restoration
+imperial hand to hand skill	Imperial Hand to Hand Skill	Restoration
+imperial heavy armor skill	Imperial Heavy Armor Skill	Restoration
+imperial illusion skill	Imperial Illusion Skill	Restoration
+imperial light armor skill	Imperial Light Armor Skill	Restoration
+imperial long blade skill	Imperial Long Blade Skill	Restoration
+imperial marksman skill	Imperial Marksman Skill	Restoration
+imperial medium armor skill	Imperial Medium Armor Skill	Restoration
+imperial mercantile skill	Imperial Mercantile Skill	Restoration
+imperial mysticism skill	Imperial Mysticism Skill	Restoration
+imperial restoration skill	Imperial Restoration Skill	Restoration
+imperial security skill	Imperial Security Skill	Restoration
+imperial short blade skill	Imperial Short Blade Skill	Restoration
+imperial sneak skill	Imperial Sneak Skill	Restoration
+imperial spear skill	Imperial Spear Skill	Restoration
+imperial speechcraft skill	Imperial Speechcraft Skill	Restoration
+imperial unarmored skill	Imperial Unarmored Skill	Restoration
+invisibility	Invisibility	Illusion	a
+iron will	Iron Will	Restoration	a
+ironhand	Ironhand	Destruction
+jack of trades	Jack of Trades	Restoration	a
+jump	Jump	Alteration
+knuckle luck	Knuckle Luck	Destruction
+kwama_poison	Kwama Poison	Destruction
+lady's grace shrine	Lady's Grace	Restoration
+levitate	Levitate	Alteration	a
+light	Light	Illusion	a
+lightning bolt	Lightning Bolt	Destruction	a
+lightning shield	Lightning Shield	Alteration	a
+lightning storm	Lightning Storm	Destruction	a
+llivam's reversal	Llivam's Reversal	Mysticism	a
+lock	Lock	Alteration
+lustidrike_cocktail	Lustidrike Cocktail	Restoration
+magicka leech	Magicka Leech	Destruction	a
+magickguard	Magickguard	Restoration	a
+mark	Mark	Mysticism	a
+masteful stolid armor	Masterful Stolid Armor	Restoration
+masterful balanced armor	Masterful Balanced Armor	Restoration
+masterful deep biting	Masterful Deep Biting	Restoration
+masterful denial	Masterful Denial	Restoration
+masterful enterprise	Masterful Enterprise	Restoration
+masterful fleetness	Masterful Fleetness	Restoration
+masterful fluid evasion	Masterful Fluid Evasion	Restoration
+masterful glib speech	Masterful Glib Speech	Restoration
+masterful golden wisdom	Masterful Golden Wisdom	Restoration
+masterful green wisdom	Masterful Green Wisdom	Restoration
+masterful hewing	Masterful Hewing	Restoration
+masterful horny fist	Masterful Horny Fist	Restoration
+masterful impaling thrust	Masterful Impaling Thrust	Restoration
+masterful leaping	Masterful Leaping	Restoration
+masterful martial craft	Masterful Martial Craft	Restoration
+masterful nimble armor	Masterful Nimble Armor	Restoration
+masterful red wisdom	Masterful Red Wisdom	Restoration
+masterful safekeeping	Masterful Safekeeping	Restoration
+masterful silver wisdom	Masterful Silver Wisdom	Restoration
+masterful smiting	Masterful Smiting	Restoration
+masterful stalking	Masterful Stalking	Restoration
+masterful sublime wisdom	Masterful Sublime Wisdom	Restoration
+masterful sureflight	Masterful Sureflight	Restoration
+masterful swiftblade	Masterful Swiftblade	Restoration
+masterful transcendant wisdom	Masterful Transcendant Wisdom	Restoration
+masterful transfiguring wisdom	Masterful Transfiguring Wisdom	Restoration
+masterful unseen wisdom	Masterful Unseen Wisdom	Restoration
+medusa's gaze	Medusa's Gaze	Illusion	a
+meris' warding	Meris' Warding	Restoration
+meris's warding	Meris's Warding	Restoration
+misfortunate touch	Misfortunate Touch	Destruction
+misfortune	Misfortune	Destruction
+mother's kiss	Mother's Kiss	Restoration	a
+nchuleftingth_trap_sp	Dire Viper	Destruction
+nibenay's wit	Nibenay's Wit	Restoration
+night-eye	Night-Eye	Illusion	a
+nimbleness	Nimbleness	Restoration	a
+noise	Noise	Illusion
+Ogrul's_Lucky_Again	Ogrul's Lucky-Again	Restoration
+Ogrul's_Quick_Again	Ogrul's Quick-Again	Restoration
+Ogrul's_Staunch_Again	Ogrul's Staunch-Again	Restoration
+Ogrul's_Strong_Again	Ogrul's Strong-Again	Restoration
+olms' benediction	Olms' Benediction	Restoration
+ondusi's open door	Ondusi's Open Door	Alteration	a
+open	Open	Alteration
+orc's strength	Orc Strength	Restoration	a
+ordeal of st. olms	Ordeal of St. Olms	Destruction	a
+panacea	Panacea	Restoration	a
+paralysis	Paralysis	Illusion	a
+poet's whim	Poet's Whim	Restoration	a
+poison	Poison	Destruction	a
+poison_powerful	Toxic Cloud	Destruction	a
+poisonbloom	Poisonbloom	Destruction	a
+poisonguard	Poisonguard	Restoration	a
+poisonous touch	Poisonous Touch	Destruction	a
+potent poison	Potent Poison	Destruction	a
+potent poison [ranged]	Potent Poison [Ranged]	Destruction
+powerwell	Powerwell	Restoration	a
+purge magic	Purge Magic	Mysticism	a
+Quicksilver	Quicksilver	Restoration	a
+rally beast	Rally Beast	Illusion	a
+rally creature	Rally Creature	Illusion	a
+rally humanoid	Rally Humanoid	Illusion	a
+rallying touch	Rallying Touch	Illusion	a
+rapid regenerate	Rapid Regenerate	Restoration	a
+recall	Recall	Mysticism	a
+red despair	Red Despair	Mysticism
+reflect	Reflect	Mysticism	a
+regenerate	Regenerate	Restoration	a
+reman's girdle	Reman's Girdle	Restoration
+resist cold	Resist Cold	Restoration
+resist common disease	Resist Common Disease	Restoration	a
+resist corprus disease	Resist Corprus Disease	Restoration
+resist fire	Resist Fire	Restoration	a
+resist frost	Resist Frost	Restoration	a
+resist magicka	Resist Magicka	Restoration	a
+resist paralysis	Resist Paralysis	Restoration	a
+resist poison	Resist Poison	Restoration	a
+resist shock	Resist Shock	Restoration	a
+rest of st. merris	Rest of St. Merris	Restoration	a
+restore agility	Restore Agility	Restoration	a
+restore attributes	Restore Attributes	Restoration
+restore endurance	Restore Endurance	Restoration	a
+Restore Fighter	Restore Fighter	Restoration
+restore intelligence	Restore Intelligence	Restoration	a
+restore luck	Restore Luck	Restoration	a
+Restore Mage	Restore Mage	Restoration
+Restore Other	Restore Other	Restoration
+restore personality	Restore Personality	Restoration	a
+restore speed	Restore Speed	Restoration	a
+Restore Stealth	Restore Stealth	Restoration
+restore strength	Restore Strength	Restoration	a
+restore willpower	Restore Willpower	Restoration	a
+righteousness	Righteousness	Mysticism	a
+rilm's cure	Rilm's Cure	Restoration	a
+rilm's gift	Rilm's Gift	Restoration	a
+rilm's grace	Rilm's Grace	Restoration
+roris' bloom	Roris' Bloom	Restoration
+roris's bloom	Roris's Bloom	Restoration
+saguine leaping	Saguine Leaping	Restoration
+saintly touch	Saintly Touch	Conjuration	a
+saintly word	Saintly Word	Conjuration	a
+sanctuary	Sanctuary	Illusion
+sanil's murdrum	Sanil's Murdrum	Restoration
+scourge blade	Scourge Blade	Destruction	a
+scrib_paralysis	Paralysis	Illusion
+second barrier	Second Barrier	Alteration	a
+self dispel	Self Dispel	Mysticism
+seryn's blessing	Seryn's Blessing	Restoration	a
+seryn's gift	Seryn's Gift	Restoration	a
+seryn's shield	Seryn's Shield	Restoration
+shadow form	Shadow Form	Illusion	a
+shadow weave	Shadow Weave	Illusion	a
+shadowmask	Shadowmask	Illusion	a
+shalidor's mirror	Shalidor's Mirror	Mysticism	a
+shalk_firebite	Shalk's Fire Bite	Destruction
+shard	Shard	Destruction
+sheogorath's blessing	Sheogorath's Blessing	Restoration
+shield	Shield	Alteration
+shield of st. delyn	Shield of St. Delyn	Restoration
+shield of the armiger	Shield of the Armiger	Restoration	a
+shock	Shock	Destruction	a
+shock barrier	Shock Barrier	Alteration	a
+shock shield	Shock Shield	Alteration
+shockball	Shockball	Destruction	a
+shockball_large	Greater Shockball	Destruction
+shockbite	Shockbite	Destruction
+shockbloom	Shockbloom	Destruction	a
+shockguard	Shockguard	Restoration	a
+shocking touch	Shocking Touch	Destruction
+shrine acrobatics skill	Shrine Acrobatics Skill	Restoration
+shrine alchemy skill	Shrine Alchemy Skill	Restoration
+shrine alteration skill	Shrine Alteration Skill	Restoration
+shrine armorer skill	Shrine Armorer Skill	Restoration
+shrine athletics skill	Shrine Athletics Skill	Restoration
+shrine axe skill	Shrine Axe Skill	Restoration
+shrine block skill	Shrine Block Skill	Restoration
+shrine blunt weapon skill	Shrine Blunt Weapon Skill	Restoration
+shrine conjuration skill	Shrine Conjuration Skill	Restoration
+shrine destruction skill	Shrine Destruction Skill	Restoration
+shrine enchant skill	Shrine Enchant Skill	Restoration
+shrine hand to hand skill	Shrine Hand to Hand Skill	Restoration
+shrine heavy armor skill	Shrine Heavy Armor Skill	Restoration
+shrine illusion skill	Shrine Illusion Skill	Restoration
+shrine light armor skill	Shrine Light Armor Skill	Restoration
+shrine long blade skill	Shrine Long Blade Skill	Restoration
+shrine marksman skill	Shrine Marksman Skill	Restoration
+shrine medium armor skill	Shrine Medium Armor Skill	Restoration
+shrine mercantile skill	Shrine Mercantile Skill	Restoration
+shrine mysticism skill	Shrine Mysticism Skill	Restoration
+shrine restoration skill	Shrine Restoration Skill	Restoration
+shrine security skill	Shrine Security Skill	Restoration
+shrine short blade skill	Shrine Short Blade Skill	Restoration
+shrine sneak skill	Shrine Sneak Skill	Restoration
+shrine spear skill	Shrine Spear Skill	Restoration
+shrine speechcraft skill	Shrine Speechcraft Skill	Restoration
+shrine unarmored skill	Shrine Unarmored Skill	Restoration
+shrine_alddaedroth_sp	Blessings of the Fourth Corner	Restoration
+shrine_aldsotha_sp	Blessings of the Second Corner	Restoration
+shrine_balur2_sp	Blessings of the Third Corner	Restoration
+shrine_balur_sp	Command of the Third Corner	Conjuration
+shrine_dagonfel_sp	Blessings of the First Corner	Restoration
+shrine_ghostgate_sp	Ghostgate Shrine Blessing	Restoration
+shrine_gnisis_sp	Gnisis Shrine Blessing	Restoration
+shrine_koalcave_sp	Koal Cave Blessing	Restoration
+shrine_kummu_sp	Fields of Kummu Blessing	Alteration
+shrine_maargan_npc_sp	Maar Gan Blessings	Restoration
+shrine_maargan_sp	Maar Gan Shrine	Restoration
+shrine_mountkand_sp	Mount Kand Shrine	Restoration
+shrine_palace_sp	Palace Blessings	Restoration
+shrine_puzzle_sp	Puzzle Canal Blessings	Alteration
+shrine_sanctus_sp	Sanctus Shrine	Restoration
+shrine_stopmoon_sp	Stop the Moon Blessings	Alteration
+silence	Silence	Illusion	a
+sixth barrier	Sixth Barrier	Alteration	a
+skillmephala_sp	Mephala's Skill	Illusion
+skylamp's shadow	Skylamp's Shadow	Restoration
+slave belt	Slave Belt	Mysticism
+sleep	Sleep	Destruction	a
+slowfall	Slowfall	Alteration	a
+smite the ungodly	Smite the Ungodly	Destruction
+soothe the savage beast	Soothe the Savage Beast	Illusion
+sotha's grace	Sotha's Grace	Illusion	a
+sotha's mirror	Sotha's Mirror	Mysticism	a
+soul of sotha sil	Soul of Sotha Sil	Restoration
+soul trap	Soul Trap	Mysticism	a
+soulpinch	Soulpinch	Destruction	a
+sp_glyphofweakness	Glyph of Weakness	Destruction
+SP_HVaultTrap	Electrical Discharge	Destruction
+sp_nchurdamzsummon	Summon Hrelvesuu	Conjuration
+sp_rangedheal	Healing Word	Restoration
+sp_touchprotect	Warding Touch	Alteration
+spark	Spark	Destruction	a
+spell absorption	Spell Absorption	Mysticism	a
+spell drain	Spell Drain	Destruction
+sphere of negation	Sphere of Negation	Destruction
+spider touch	Spider Touch	Illusion
+spirit knife	Spirit Knife	Destruction	a
+spirit of nerevar	Spirit of Nerevar	Restoration
+spite	Spite	Destruction	a
+spite touch	Spite Touch	Destruction
+stamina	Stamina	Restoration	a
+star-curse	Star-Curse	Destruction
+sting	Sting	Destruction
+stormhand	Stormhand	Destruction	a
+strain	Strain	Destruction
+straining touch	Straining Touch	Destruction
+strength leech	Strength Leech	Destruction	a
+strong feather	Strong Feather	Alteration	a
+strong fire shield	Strong Fire Shield	Alteration	a
+strong frost shield	Strong Frost Shield	Alteration	a
+strong heal companion	Strong Heal Companion	Restoration
+strong levitate	Strong Levitate	Alteration	a
+strong open	Strong Open	Alteration	a
+strong reflect	Strong Reflect	Mysticism	a
+strong resist corprus disease	Strong Resist Corprus Disease	Restoration
+strong resist corpus disease	Strong Resist Corpus Disease	Restoration
+strong resist fire	Strong Resist Fire	Restoration	a
+strong resist frost	Strong Resist Frost	Restoration	a
+strong resist magicka	Strong Resist Magicka	Restoration	a
+strong resist poison	Strong Resist Poison	Restoration	a
+strong resist shock	Strong Resist Shock	Restoration	a
+strong shock shield	Strong Shock Shield	Alteration	a
+strong spelldrinker	Strong Spelldrinker	Mysticism	a
+stumble	Stumble	Destruction	a
+suicide_test	suicide	Destruction
+summon ancestral ghost	Summon Ancestral Ghost	Conjuration
+summon bonelord	Summon Bonelord	Conjuration	a
+summon clanfear	Summon Clannfear	Conjuration	a
+summon daedroth	Summon Daedroth	Conjuration	a
+summon dremora	Summon Dremora	Conjuration	a
+summon flame atronach	Summon Flame Atronach	Conjuration	a
+summon frost atronach	Summon Frost Atronach	Conjuration	a
+summon golden saint	Summon Golden Saint	Conjuration	a
+summon greater bonewalker	Summon Greater Bonewalker	Conjuration	a
+summon hunger	Summon Hunger	Conjuration	a
+summon least bonewalker	Summon Least Bonewalker	Conjuration	a
+summon scamp	Summon Scamp	Conjuration	a
+summon skeletal minion	Summon Skeletal Minion	Conjuration	a
+summon storm atronach	Summon Storm Atronach	Conjuration	a
+summon winged twilight	Summon Winged Twilight	Conjuration	a
+summon_centurion_unique	Dwemer Animunculi	Conjuration
+surpassing balanced armor	Surpassing Balanced Armor	Restoration
+surpassing deep biting	Surpassing Deep Biting	Restoration
+surpassing denial	Surpassing Denial	Restoration
+surpassing enterprise	Surpassing Enterprise	Restoration
+surpassing fleetness	Surpassing Fleetness	Restoration
+surpassing fluid evasion	Surpassing Fluid Evasion	Restoration
+surpassing glib speech	Surpassing Glib Speech	Restoration
+surpassing golden wisdom	Surpassing Golden Wisdom	Restoration
+surpassing green wisdom	Surpassing Green Wisdom	Restoration
+surpassing hewing	Surpassing Hewing	Restoration
+surpassing horny fist	Surpassing Horny Fist	Restoration
+surpassing impaling thrust	Surpassing Impaling Thrust	Restoration
+surpassing leaping	Surpassing Leaping	Restoration
+surpassing martial craft	Surpassing Martial Craft	Restoration
+surpassing nimble armor	Surpassing Nimble Armor	Restoration
+surpassing red wisdom	Surpassing Red Wisdom	Restoration
+surpassing safekeeping	Surpassing Safekeeping	Restoration
+surpassing silver wisdom	Surpassing Silver Wisdom	Restoration
+surpassing smiting	Surpassing Smiting	Restoration
+surpassing stalking	Surpassing Stalking	Restoration
+surpassing stolid armor	Surpassing Stolid Armor	Restoration
+surpassing sublime wisdom	Surpassing Sublime Wisdom	Restoration
+surpassing sunlight	Surpassing Sunlight	Restoration
+surpassing swiftblade	Surpassing Swiftblade	Restoration
+surpassing transcendant wisdom	Surpassing Transcendant Wisdom	Restoration
+surpassing transfiguring wisdom	Surpassing Transfiguring Wisdom	Restoration
+surpassing unseen wisdom	Surpassing Unseen Wisdom	Restoration
+Swimmer's_Blessing	Swimmer's Blessing	Alteration	a
+Tap Energy	Tap Energy	Mysticism
+telekinesis	Telekinesis	Mysticism	a
+temptation	Temptation	Destruction	a
+tempting touch	Tempting Touch	Destruction
+test_spell	Test Spell	Destruction
+tevral's hawkshaw	Tevral's Hawkshaw	Mysticism	a
+the dove's promise	The Dove's Promise	Restoration
+the eight gifts	The Eight Gifts	Restoration
+the eight wonders	The Eight Wonders	Restoration
+the moth-wing mirror	The Moth-Wing Mirror	Mysticism
+the red diamond	The Red Diamond	Mysticism
+the rock of llothis	The Rock of Llothis	Restoration
+third barrier	Third Barrier	Alteration	a
+tinur's hoptoad	Tinur's Hoptoad	Alteration	a
+torpor	Torpor	Destruction	a
+torpor touch	Torpor Touch	Destruction
+touch dispel	Touch Dispel	Mysticism
+touchdrain acrobatics	TouchDrain Acrobatics	Destruction
+touchdrain alchemy	TouchDrain Alchemy	Destruction
+touchdrain alteration	TouchDrain Alteration	Destruction
+touchdrain armorer	TouchDrain Armorer	Destruction
+touchdrain athletics	TouchDrain Athletics	Destruction
+touchdrain axe	TouchDrain Axe	Destruction
+touchdrain block	TouchDrain Block	Destruction
+touchdrain blunt weapon	TouchDrain Blunt Weapon	Destruction
+touchdrain conjuration	TouchDrain Conjuration	Destruction
+touchdrain destruction	TouchDrain Destruction	Destruction
+touchdrain enchant	TouchDrain Enchant	Destruction
+touchdrain hand to hand	TouchDrain Hand to Hand	Destruction
+touchdrain heavy armor	TouchDrain Heavy Armor	Destruction
+touchdrain illusion	TouchDrain Illusion	Destruction
+touchdrain light armor	TouchDrain Light Armor	Destruction
+touchdrain long blade	TouchDrain Long Blade	Destruction
+touchdrain marksman	TouchDrain Marksman	Destruction
+touchdrain medium armor	TouchDrain Medium Armor	Destruction
+touchdrain mercantile	TouchDrain Mercantile	Destruction
+touchdrain mysticism	TouchDrain Mysticism	Destruction
+touchdrain restoration	TouchDrain Restoration	Destruction
+touchdrain security	TouchDrain Security	Destruction
+touchdrain short blade	TouchDrain Short Blade	Destruction
+touchdrain sneak	TouchDrain Sneak	Destruction
+touchdrain spear	TouchDrain Spear	Destruction
+touchdrain speechcraft	TouchDrain Speechcraft	Destruction
+touchdrain unarmored	TouchDrain Unarmored	Destruction
+tranasa's spelltrap	Tranasa's Spelltrap	Mysticism	a
+trap_fire00	Fire Trap	Destruction
+trap_frost00	Frost Trap	Destruction
+trap_health00	Lifeforce Trap	Destruction
+trap_paralyze00	Paralysis Trap	Illusion
+trap_poison00	Poison Trap	Destruction
+trap_shock00	Shock Trap	Destruction
+trap_silence00	Silence Trap	Illusion
+Troll Strength	Troll Strength	Restoration	a
+troll's blood	Troll's Blood	Restoration
+turn of the wheel	Turn of the Wheel	Restoration	a
+turn undead	Turn Undead	Conjuration	a
+ulms juicedaw's feather	Ulms's Juicedaw's Feather	Alteration	a
+vampire levitate	Vampire Fly	Alteration
+vampire touch	Vampire Touch	Mysticism
+vampire's kiss	Vampire's Kiss	Destruction
+variable resist common disease	Variable Resist Common Disease	Restoration	a
+variable resist corprus disease	Variable Resist Corprus Disease	Restoration
+variable resist corpus disease	Variable Resist Corpus Disease	Restoration
+variable resist fire	Variable Resist Fire	Restoration	a
+variable resist frost	Variable Resist Frost	Restoration	a
+variable resist magicka	Variable Resist Magicka	Restoration	a
+variable resist poison	Variable Resist Poison	Restoration	a
+variable resist shock	Variable Resist Shock	Restoration	a
+veloth's benison	Veloth's Benison	Restoration	a
+veloth's gift	Veloth's Gift	Restoration
+veloth's grace	Veloth's Grace	Restoration	a
+veloth's indwelling	Veloth's Indwelling	Restoration
+vigor	Vigor	Restoration	a
+viper	Viper	Destruction
+viperbite	Viperbite	Destruction
+viperbolt	Viperbolt	Destruction	a
+vitality	Vitality	Restoration	a
+vivec's feast	Vivec's Feast	Mysticism	a
+vivec's fury	Vivec's Fury	Restoration
+vivec's humility	Vivec's Humility	Restoration
+vivec's kiss	Vivec's Kiss	Alteration	a
+vivec's mercy	Vivec's Mercy	Restoration	a
+vivec's mystery	Vivec's Mystery	Restoration
+vivec's tears	Vivec's Tears	Restoration	a
+vivec's_wrath	Vivec's Wrath	Destruction
+water breathing	Water Breathing	Alteration	a
+water walking	Water Walking	Alteration
+weak spelldrinker	Weak Spelldrinker	Mysticism	a
+weakening touch	Weakening Touch	Destruction
+weakness	Weakness	Destruction
+weakness to blight disease	Weakness to Blight Disease	Destruction
+weakness to common disease	Weakness to Common Disease	Destruction	a
+weakness to corprus disease	Weakness to Corprus Disease	Destruction
+weakness to corpus disease	Weakness to Corpus Disease	Destruction
+weakness to fire	Weakness to Fire	Destruction	a
+weakness to frost	Weakness to Frost	Destruction
+weakness to magicka	Weakness to Magicka	Destruction
+weakness to poison	Weakness to Poison	Destruction
+weakness to shock	Weakness to Shock	Destruction
+weapon eater	Weapon Eater	Destruction	a
+weariness	Weariness	Destruction
+weary	Weary	Alteration	a
+wearying touch	Wearying Touch	Destruction	a
+weeping wound	Weeping Wound	Destruction
+wild clumsiness	Wild Clumsiness	Destruction
+wild distraction	Wild Distraction	Destruction	a
+wild earwig	Wild Earwig	Illusion	a
+wild exhaustion	Wild Exhaustion	Destruction	a
+wild flay spirit	Wild Flay Spirit	Destruction	a
+wild fortify acrobatics skill	Wild Fortify Acrobatics Skill	Restoration
+wild fortify alchemy skill	Wild Fortify Alchemy Skill	Restoration
+wild fortify alteration skill	Wild Fortify Alteration Skill	Restoration
+wild fortify armorer skill	Wild Fortify Armorer Skill	Restoration
+wild fortify athletics skill	Wild Fortify Athletics Skill	Restoration
+wild fortify axe skill	Wild Fortify Axe Skill	Restoration
+wild fortify block skill	Wild Fortify Block Skill	Restoration
+wild fortify blunt weapon skill	Wild Fortify Blunt Weapon Skill	Restoration
+wild fortify conjuration skill	Wild Fortify Conjuration Skill	Restoration
+wild fortify destruction skill	Wild Fortify Destruction Skill	Restoration
+wild fortify enchant skill	Wild Fortify Enchant Skill	Restoration
+wild fortify hand to hand skill	Wild Fortify Hand to Hand Skill	Restoration
+wild fortify heavy armor skill	Wild Fortify Heavy Armor Skill	Restoration
+wild fortify light armor skill	Wild Fortify Light Armor Skill	Restoration
+wild fortify long blade skill	Wild Fortify Long Blade Skill	Restoration
+wild fortify marksman skill	Wild Fortify Marksman Skill	Restoration
+wild fortify medium armor skill	Wild Fortify Medium Armor Skill	Restoration
+wild fortify mercantile skill	Wild Fortify Mercantile Skill	Restoration
+wild fortify mysticism skill	Wild Fortify Mysticism Skill	Restoration
+wild fortify restoration skill	Wild Fortify Restoration Skill	Restoration
+wild fortify security skill	Wild Fortify Security Skill	Restoration
+wild fortify short blade skill	Wild Fortify Short Blade Skill	Restoration
+wild fortify sneak skill	Wild Fortify Sneak Skill	Restoration
+wild fortify spear skill	Wild Fortify Spear Skill	Restoration
+wild fortify speechcraft skill	Wild Fortify Speechcraft Skill	Restoration
+wild fortify unarmored skill	Wild Fortify Unarmored Skill	Restoration
+wild levitate	Wild Levitate	Alteration	a
+wild misfortune	Wild Misfortune	Destruction
+wild open	Wild Open	Alteration	a
+wild reflect	Wild Reflect	Mysticism	a
+wild shockbloom	Wild Shockbloom	Destruction
+wild spelldrinker	Wild Spelldrinker	Mysticism	a
+wild spite	Wild Spite	Destruction
+wild strain	Wild Strain	Destruction
+wild temptation	Wild Temptation	Destruction
+wild torpor	Wild Torpor	Destruction
+wild weakness	Wild Weakness	Destruction
+wild weeping wound	Wild Weeping Wound	Destruction
+wisdom	Wisdom	Restoration	a
+wizard rend	Wizard Rend	Destruction
+wizard's fire	Wizard's Fire	Destruction
+woe	Woe	Destruction	a
+wound	Wound	Destruction
+wounding touch	Wounding Touch	Destruction
+wrath of araynys	Wrath of Araynys	Destruction
+wrath of dagoth	Wrath of Dagoth	Destruction
+wrath of endus	Wrath of Endus	Conjuration
+wrath of gilvoth	Wrath of Gilvoth	Destruction
+wrath of odros	Wrath of Odros	Destruction
+wrath of tureynul	Wrath of Tureynul	Destruction
+wrath of uthol	Wrath of Uthol	Destruction
+wrath of vemyn	Wrath of Vemyn	Destruction
+wrath of vivec	Wrath of Vivec	Destruction
+wulfharth's cups	Wulfharth's Cups	Restoration
+ysmir's cough	Ysmir's Cough	Restoration
+Zenithar_blessing	Zenithar's Blessing	Restoration
+Zenithar_gospel	Zenithar's Gospel	Restoration	a

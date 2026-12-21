@@ -1,0 +1,41 @@
+name = "Samson: A Tyndalston Story"
+tab = "Samson"
+accent = [186, 92, 60]
+kind = "Samson: A Tyndalston Story save"
+markers = ["/Samson/Money"]
+subtitle = '''SaveGame.sav (or SaveGame_Checkpoint_StartOfDay.sav) from %LOCALAPPDATA%\Samson\Saved\SaveGames. Money, debt, skill points, painkillers, health and adrenaline. The skill branches and collectibles are shown only. Close the game first.'''
+tiles = [
+    ["Money", "/Samson/Money"],
+    ["Debt", "/Samson/Debt"],
+    ["Day", "/Samson/Day"],
+]
+
+[[sections]]
+title = "Samson"
+rows = [
+    ["Money", "/Samson/Money"],
+    ["Debt", "/Samson/Debt"],
+    ["Skill points", "/Samson/Skill points"],
+    ["Painkillers", "/Samson/Painkillers"],
+    ["Health", "/Samson/Health"],
+    ["Adrenaline", "/Samson/Adrenaline"],
+    ["Level", "/Samson/Level"],
+    ["Day", "/Samson/Day"],
+]
+
+[[sections]]
+title = "Skill points spent"
+rows = [
+    ["Instinct", "/Skill branches/Instinct"],
+    ["Tactics", "/Skill branches/Tactics"],
+    ["Aggression", "/Skill branches/Aggression"],
+    ["Cunning", "/Skill branches/Cunning"],
+]
+
+[[sections]]
+title = "Collectibles found"
+rows = [
+    ["Combat magazines", "/Collectibles/Combat magazines"],
+    ["Car magazines", "/Collectibles/Car magazines"],
+    ["Sandwich boards", "/Collectibles/Sandwich boards"],
+]

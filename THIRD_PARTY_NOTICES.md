@@ -6,6 +6,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 
 | What | By | Licence |
 |---|---|---|
+| [Star Wars: Zero Company Save Editor (where the campaign values, gear, focus points and bonds are kept)](https://github.com/starmast/zero-company-save-editor) | Zero Company Save Editor contributors | MIT |
 | [LastEpochBuilder (Last Epoch save and item layout notes; item, affix, unique and skill names and passive and skill tree shapes)](https://github.com/weksil/LastEpochBuilder) | Kirill Mamontov | MIT |
 | [le-save-editor (Last Epoch item layout and test vectors)](https://github.com/IgorBabayan/le-save-editor) | Igor Babayan | MIT |
 | [CyberCAT-SimpleGUI (Cyberpunk 2077 item names and item classes) and CyberCAT (inventory layout)](https://github.com/Deweh/CyberCAT-SimpleGUI) | DeweySalt, Mathies Föls | MIT |
@@ -15,6 +16,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [IdolRecomp-Saints-Row-The-Third save format notes (Saints Row: The Third save offsets and checksum)](https://github.com/PurrsianMilkman/IdolRecomp-Saints-Row-The-Third) | Purrsian | MIT |
 | [Elden Ring, Dark Souls III, Dark Souls II save editors (item, weapon and flag tables)](https://github.com/alfizari/Elden-Ring-Save-Editor) | alfizari | MIT |
 | [Elden Ring Nightreign save editor (save layout; relic, effect and effect pool tables)](https://github.com/alfizari/Elden-Ring-Nightreign-Save-Editor) | alfizari | MIT |
+| [er-save-manager 1.7.0 (Dark Souls and Dark Souls III carry limits, durabilities and event flags)](https://github.com/Hapfel1/er-save-manager) | Hapfel | MIT |
+| [SoulSplitter (Dark Souls bonfire ids and names, boss and event flags)](https://github.com/FrankvdStam/SoulSplitter) | FrankvdStam and contributors | GPL-3.0 |
 | [Dark Souls Remastered and Sekiro save editors (item tables)](https://github.com/alfizari/Sekiro-Save-Editor) | alfizari | Apache-2.0 |
 | [Nioh 2 save editor (save offsets, item and gear slot layout, item and effect names)](https://github.com/alfizari/Nioh-2-Save-Editor) | alfizari | Apache-2.0 |
 | [EldenRing-SaveForge (Elden Ring carry and storage limits, upgrade levels and affinities of the Shadow of the Erdtree weapon types, which weapons take which Ashes of War, and bell bearing flags)](https://github.com/oisis/EldenRing-SaveForge) | oisis | GPL-3.0 |
@@ -26,6 +29,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [LimebrellaSharp (Resident Evil 4 "Lime" save layer, ported)](https://github.com/mi5hmash/LimebrellaSharp) | Michał Gębicki | MIT |
 | [AutostrongSharp ("Autostrong" save layer; the Devil May Cry 5 key from its game profile, ported; public Devil May Cry 5 sample save from savegame.pro used for checks only, not included)](https://github.com/mi5hmash/AutostrongSharp) | Michał Gębicki | MIT |
 | [oni-save-parser (Oxygen Not Included save layout)](https://github.com/RoboPhred/oni-save-parser) | RoboPhred | MIT |
+| [liblcf (RPG Maker 2000 and 2003 save and database chunk numbers)](https://github.com/EasyRPG/liblcf) | liblcf authors | MIT |
 | [Gibbed.MassEffect2 / Gibbed.MassEffect3 (Mass Effect save layout)](https://github.com/gibbed/Gibbed.MassEffect3) | Rick (gibbed) | Zlib |
 | [rgg_save_tool_py (Yakuza / Like a Dragon keys and checksums)](https://github.com/plyrthn/rgg_save_tool_py) | James and contributors | MIT |
 | [W3SavegameEditor (The Witcher 3 save layout)](https://github.com/Atvaark/W3SavegameEditor) | Atvaark | MIT |
@@ -112,6 +116,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [BZH Ao no Kiseki save editor (Trails to Azure / Ao no Kiseki save offsets and checksum)](https://github.com/424778940z/BZH_AO_NO_KISEKI_Savedata_Editor), in the form adapted for the NISA and KAI releases by [ao-save-editor](https://github.com/lmaple0/ao-save-editor) (container details; facts only) | 424778940z; lmaple0 | GPL-3.0 (BZH); facts only (ao-save-editor), credited |
 | [TTWLSaveEditor (Tiny Tina's Wonderlands save type, experience formula and currencies, ported), itself after BL3SaveEditor and Gibbed's Borderlands 3 tools](https://github.com/xcier/TTWLSaveEditor) | xcier and contributors | GPL-3.0 |
 | [SII_Decrypt by Mario Gruber, and its C++ port SII-Decrypt-cpp (ScsC wrapper layout and key for Euro Truck Simulator 2 and American Truck Simulator saves, ported)](https://github.com/liam-dong/SII-Decrypt-cpp) | TheLazyTomcat (Mario Gruber); liam-dong | MPL-2.0; MIT |
+| [isaac-save-edit-script and isaac-savefile-editor (The Binding of Isaac: Rebirth section layout and checksum table, ported; achievement, item and challenge names)](https://github.com/jamesthejellyfish/isaac-save-edit-script) | jamesthejellyfish, bbibbubbang | MIT |
+| [REPENTOGON documentation, isaac-unlock-helper and Binding-of-Isaac-Rebirth-Wii-U-to-PC-Save-File-Converter (counter numbers, completion mark bits and the steps of the first Rebirth's checksum; facts only)](https://github.com/TeamREPENTOGON/REPENTOGON) | TeamREPENTOGON, kij-exe, akh5l | facts only, no code copied, credited |
+| [balatro-workshop (Balatro card, enhancement and edition values; facts only)](https://github.com/nostrus-dominion/balatro-workshop) | nostrus-dominion | MPL-2.0; facts only, no code copied, credited |
 | [ets-vibes game.sii notes (unit and property names of Euro Truck Simulator 2 saves; facts only)](https://github.com/CarlosEduJs/ets-vibes) | CarlosEduJs | facts only (file layouts and names), credited |
 | [total-war-save-parser (Total War ESF save layout: records, blocks, value types and the compressed campaign block; layout read, new implementation)](https://github.com/IMRZ/total-war-save-parser), after the PackFileManager EsfLib | IMRZ and MrSoul42 | MIT |
 | [tpp-mod (Metal Gear Solid V staff, resource and variable bit layouts, and skill and section names; ported)](https://github.com/alicealys/tpp-mod) | alicealys and contributors | GPL-3.0 |
@@ -211,7 +218,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [game-tools-collection (Castlevania: Aria of Sorrow save layout)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Paper Mario: The Thousand-Year Door save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Super Mario RPG save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
-| [recordkeeper (Xenoblade Chronicles 3 save layout: play time, gold, character and item slot offsets)](https://github.com/roccodev/recordkeeper) | RoccoDev | LGPL-3.0 (library); combined here under GPL-3.0 |
+| [Xenoblade Data (Xenoblade Chronicles 3 item, gem, class and character names, class points)](https://xenobladedata.github.io/) | xenobladedata contributors | facts only (names and numbers), credited |
+| [recordkeeper (Xenoblade Chronicles 3 save layout: play time, gold, characters, classes, gem levels and item slots)](https://github.com/roccodev/recordkeeper) | RoccoDev | LGPL-3.0 (library); combined here under GPL-3.0 |
 | [MLDT_SE (Mario & Luigi: Dream Team save offsets and item names)](https://github.com/Cefo14/MLDT_SE) | Cefo14 | MIT |
 | [savegame-editors (Super Smash Bros. Ultimate, Mario Kart 7 and Super Kirby Clash save offsets; Mario Kart 7 checksum; Breath of the Wild value hashes, item ids, English names (datamined by MrCheeze) and stack limits; Tears of the Kingdom value hashes, item ids, English names (compiled by Echocolat, Exincracci, HylianLZ, Karlos007 and tingod) and stack limits)](https://github.com/marcrobledo/savegame-editors) | Marc Robledo | MIT |
 | [game-tools-collection (PlayStation save layouts, ids and names: Castlevania: Symphony of the Night, Final Fantasy VIII, Final Fantasy Tactics, Chrono Cross, Resident Evil, Crash Bandicoot, Crash Team Racing, Gran Turismo (including garage car and colour names), Kingdom Hearts, Kingdom Hearts II, .hack / Infection, Mutation, Outbreak and Quarantine, Devil May Cry, Dragon Quest VIII, Grandia II, The Bouncer, Dead or Alive 2, Dragon Ball Z: Budokai Tenkaichi 2, Shin Megami Tensei: Lucifer's Call, Grandia, Kagero: Deception II, Rayman, Silent Hill, Tekken, Tekken 2, Tekken 3, Tony Hawk's Skateboarding)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
@@ -265,6 +273,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [golden_sun_save_converter and golden_sun_password_exporter (Golden Sun save blocks and checksum)](https://github.com/Hambaka/golden_sun_save_converter) | Hambaka | MIT |
 | [NieR.Automata.Editor (NieR:Automata save layout, item and weapon names, experience table)](https://github.com/MysteryDash/NieR.Automata.Editor) | Alexandre Quoniou | MIT |
 | [nierautomatasaveeditor (NieR:Automata money, experience and item offsets)](https://github.com/atilion/nierautomatasaveeditor) | atilion | MIT; offsets only, credited |
+| [nier-automata-save-editor (NieR:Automata plug-in chip layout and names)](https://github.com/x07x08/nier-automata-save-editor) | x07x08 | Unlicense |
 | [NieRAutomata_LVL-EXP_Editor (NieR:Automata experience offset)](https://github.com/Aemony/NieRAutomata_LVL-EXP_Editor) | Aemony | MIT; offset only, credited |
 | [NieRAutomata_Inventory_Editor (NieR:Automata 99-per-slot item limit)](https://github.com/Aemony/NieRAutomata_Inventory_Editor) | Aemony | facts only (item limit), credited |
 | [NieR:Automata Wiki (which items are in the Materials list)](https://nierautomata.wiki.fextralife.com/Materials) | Fextralife wiki contributors | facts only (item names and categories), credited |
@@ -311,6 +320,7 @@ Copyright notices of the projects above whose code or tables were used:
 
 - Elden Ring, Dark Souls III, Dark Souls II save editors (item, weapon and flag tables): Copyright (c) 2024 Ahmed. Licensed under MIT.
 - Elden Ring Nightreign save editor (relic, effect and effect pool tables): Copyright (c) 2024 Ahmed. Licensed under MIT.
+- er-save-manager 1.7.0 (Dark Souls and Dark Souls III carry limits, durabilities and event flags): Copyright (c) 2026 Hapfel. Licensed under MIT.
 - Dark Souls Remastered and Sekiro save editors (item tables): alfizari. Licensed under Apache-2.0.
 - Nioh 2 save editor (item and effect names): alfizari. Licensed under Apache-2.0.
 - EldenRing-SaveForge (Elden Ring carry and storage limits, weapon and Ash of War data, bell bearing flags): oisis. Licensed under GPL-3.0.
@@ -320,6 +330,7 @@ Copyright notices of the projects above whose code or tables were used:
 - AutostrongSharp ("Autostrong" save layer and the Devil May Cry 5 key, ported): Copyright (c) 2026 Michał Gębicki. Licensed under MIT.
 - ree-save-editor (RE Engine "Autostrong" keys and layout, ported): kvasszn. Licensed under GPL-3.0.
 - oni-save-parser (Oxygen Not Included save layout): Copyright (c) 2018 RoboPhred. Licensed under MIT.
+- liblcf (RPG Maker 2000 and 2003 save and database chunk numbers): Copyright (c) 2014-2025 liblcf authors. Licensed under MIT.
 - Gibbed.MassEffect2 / Gibbed.MassEffect3 (Mass Effect save layout): Copyright (c) 2012, 2021 Rick (rick 'at' gibbed 'dot' us). Licensed under Zlib.
 - rgg_save_tool_py (Yakuza / Like a Dragon keys and checksums): Copyright (c) 2023 James. Licensed under MIT.
 - civ6-save-parser (Civilization VI save layout, ported): Copyright (c) 2017 Mike Rosack and playyourdamnturn.com. Licensed under MIT.
