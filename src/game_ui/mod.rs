@@ -7,6 +7,7 @@
 
 mod arpg;
 mod borderlands;
+mod cult;
 mod cuphead;
 mod gungeon;
 mod cairn;
