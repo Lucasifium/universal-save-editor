@@ -3163,7 +3163,6 @@ Progress to next level
 A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction ranks, carried items and spells. Items and spells can be added.
 = Una partida .ess de Morrowind: nivel, oro, los ocho atributos, las 27 habilidades, salud, fatiga y magia, rangos en las facciones, objetos que llevas y hechizos. Se pueden añadir objetos y hechizos.
 
-
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = Un .pcsave de AppData\LocalLow\niceplay games\Potion Craft\SavesSteam (se muestra en dos partes: el nombre y el día de la partida, y luego el estado del juego). Cierra el juego antes de editar.
 
@@ -4585,7 +4584,6 @@ A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\
 # src/game_ui/simple/specs.rs (console screens)
 An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added.
 = Una partida .ess de Oblivion: nivel, oro, los ocho atributos, las 21 habilidades, salud base, objetos que llevas y hechizos. Se pueden añadir objetos y hechizos.
-
 
 100 coins
 = 100 monedas
@@ -30297,7 +30295,6 @@ YoRHa
 Level, gold, attributes, skills, base health, carried items and spells of an Oblivion .ess save. Items and spells can be added.
 = Nivel, oro, atributos, habilidades, salud base, objetos que llevas y hechizos de una partida .ess de Oblivion. Se pueden añadir objetos y hechizos.
 
-
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = Un archivo de personaje. En una carpeta de partidas el juego carga al jugador desde el .sav: abre ese (player.bic se actualiza con él).
 
@@ -37500,7 +37497,6 @@ Tick a spell to learn it, as if the character had read its spell tome. Known spe
 The character's own values, before gear and perks. Health, magicka and stamina start at 100, and one of them grows by 10 at each level. The game adds 5 to the carry weight for every level put into stamina.
 = Los valores propios del personaje, sin equipo ni ventajas. La salud, la magicka y la resistencia empiezan en 100, y una de ellas sube 10 en cada nivel. El juego suma 5 al peso máximo por cada nivel dedicado a la resistencia.
 
-
 Text encoding
 = Codificación del texto
 
@@ -39696,7 +39692,6 @@ Carry weight
 
 Dragon souls
 = Almas de dragón
-
 
 Arrows and bolts
 = Flechas y virotes
@@ -42854,6 +42849,24 @@ These are the game's own variable names; values inside characters or other objec
 
 Ren'Py persistent data
 = Datos compartidos de Ren'Py
+
+Minor
+= Menor
+
+Left arm
+= Brazo izquierdo
+
+Right arm
+= Brazo derecho
+
+Left leg
+= Pierna izquierda
+
+Right leg
+= Pierna derecha
+
+This map file only holds the copy of JC Denton from when he last left this map; the game loads him from the map you were on when saving (its name is in SaveInfo.dxs in the same folder). Open that map's .dxs file to edit him; this copy is shown read-only.
+= Este archivo de mapa solo guarda la copia de JC Denton de la última vez que salió de este mapa; el juego lo carga desde el mapa en el que estabas al guardar (su nombre está en SaveInfo.dxs, en la misma carpeta). Abre el archivo .dxs de ese mapa para editarlo; esta copia se muestra solo para lectura.
 
 # RPG Maker and Ren'Py
 

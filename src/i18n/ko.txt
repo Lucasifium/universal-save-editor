@@ -3163,7 +3163,6 @@ Progress to next level
 A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction ranks, carried items and spells. Items and spells can be added.
 = Morrowind .ess 세이브: 레벨, 골드, 여덟 가지 능력치, 27개 기술 전부, 체력, 피로, 매지카, 세력 계급, 소지품과 주문. 아이템과 주문을 추가할 수 있습니다.
 
-
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = AppData\LocalLow\niceplay games\Potion Craft\SavesSteam의 .pcsave 파일입니다 (세이브 이름과 날짜, 게임 상태의 두 부분으로 표시됩니다). 편집하기 전에 게임을 종료하세요.
 
@@ -4585,7 +4584,6 @@ A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\
 # src/game_ui/simple/specs.rs (console screens)
 An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added.
 = Oblivion .ess 세이브: 레벨, 골드, 여덟 가지 능력치, 21개 기술 전부, 기본 체력, 소지품과 주문. 아이템과 주문을 추가할 수 있습니다.
-
 
 100 coins
 = 100 코인
@@ -30289,7 +30287,6 @@ YoRHa
 Level, gold, attributes, skills, base health, carried items and spells of an Oblivion .ess save. Items and spells can be added.
 = Oblivion .ess 세이브의 레벨, 골드, 능력치, 기술, 기본 체력, 소지품과 주문입니다. 아이템과 주문을 추가할 수 있습니다.
 
-
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = 캐릭터 파일입니다. 세이브 폴더에서는 게임이 .sav에서 플레이어를 불러오므로 그 파일을 여세요 (player.bic도 함께 갱신됩니다).
 
@@ -33155,7 +33152,7 @@ Survival and crafting
 = 생존 및 제작
 
 The badge beside each game says how far editing goes: Screen (a screen of its own), Values (every value by name) or Hex (find a number you know, then change it).
-= 각 게임 옆의 배지는 편집 범위를 나타냅니다: Screen(전용 화면), Values(모든 값을 이름으로), Hex(아는 숫자를 찾아 변경).
+= 각 게임 옆의 배지는 편집 범위를 나타냅니다: 화면(전용 화면), 값(모든 값을 이름으로), Hex(아는 숫자를 찾아 변경).
 
 The most this field takes. Click to set it to {0}.
 = 이 필드에 입력할 수 있는 최댓값입니다. 클릭하면 {0}(으)로 설정됩니다.
@@ -37502,7 +37499,6 @@ Tick a spell to learn it, as if the character had read its spell tome. Known spe
 The character's own values, before gear and perks. Health, magicka and stamina start at 100, and one of them grows by 10 at each level. The game adds 5 to the carry weight for every level put into stamina.
 = 장비와 퍽을 제외한 캐릭터 자체의 값입니다. 체력, 매지카, 스태미나는 100에서 시작하고 레벨이 오를 때마다 그중 하나가 10 늘어납니다. 스태미나를 고를 때마다 게임이 최대 소지 무게를 5 늘립니다.
 
-
 Text encoding
 = 텍스트 인코딩
 
@@ -39698,7 +39694,6 @@ Carry weight
 
 Dragon souls
 = 드래곤 영혼
-
 
 Arrows and bolts
 = 화살과 볼트
@@ -42858,6 +42853,24 @@ These are the game's own variable names; values inside characters or other objec
 
 Ren'Py persistent data
 = Ren'Py 공유 데이터
+
+Minor
+= 마이너
+
+Left arm
+= 왼팔
+
+Right arm
+= 오른팔
+
+Left leg
+= 왼다리
+
+Right leg
+= 오른다리
+
+This map file only holds the copy of JC Denton from when he last left this map; the game loads him from the map you were on when saving (its name is in SaveInfo.dxs in the same folder). Open that map's .dxs file to edit him; this copy is shown read-only.
+= 이 맵 파일에는 JC Denton이 이 맵을 마지막으로 떠났을 때의 사본만 있습니다. 게임은 저장할 때 있던 맵에서 불러옵니다(이름은 같은 폴더의 SaveInfo.dxs에 있습니다). 편집하려면 그 맵의 .dxs 파일을 여세요. 이 사본은 읽기 전용입니다.
 
 # RPG Maker and Ren'Py
 
