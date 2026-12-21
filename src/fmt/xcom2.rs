@@ -496,6 +496,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                     let r: Vec<&str> = pp.iter().map(String::as_str).collect();
                     if kind == Kind::I32 {
                         b.ranged(&r, x.at, kind, 0, i32::MAX as i64);
+                        // The rank decides which abilities can be learned.
+                        if label == "Rank" {
+                            b.moves(&r);
+                        }
                     } else {
                         b.field(&r, x.at, kind);
                     }
@@ -776,6 +780,17 @@ pub(crate) mod tests {
         let mut back = back;
         back.set(&format!("/Soldiers/{}/Forget ability/Rank 1.2: PistolStandardShot", crate::tree::esc(&key)), json!("Forget")).unwrap();
         assert_eq!(back.to_bytes().unwrap(), d);
+    }
+
+    #[test]
+    fn a_changed_rank_reads_back() {
+        for rank in [0, 1, 7] {
+            let mut doc = parse(&sample()).unwrap();
+            doc.set("/Soldiers/0020 Ana Test/Rank", rank.into()).unwrap();
+            let back = parse(&doc.to_bytes().unwrap()).unwrap();
+            assert_eq!(back.view.pointer("/Soldiers/0020 Ana Test/Rank"), Some(&rank.into()));
+            assert!(doc.reshaped() && doc.agrees_with(&back), "{rank}");
+        }
     }
 
     #[test]

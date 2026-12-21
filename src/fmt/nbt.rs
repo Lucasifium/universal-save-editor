@@ -786,6 +786,11 @@ fn limit_attributes(view: &Value, b: &mut B) -> Vec<(String, String)> {
             _ => continue,
         };
         if view.pointer(twin).is_some_and(Value::is_number) {
+            if let (Some(&t), true) = (b.editable.get(twin), lo <= hi) {
+                if let Leaf::Tag(path) = b.leaves[t].clone() {
+                    b.leaves[t] = Leaf::Between(path, lo, hi);
+                }
+            }
             twins.push((p, twin.to_string()));
         }
     }
@@ -920,6 +925,7 @@ pub(crate) mod tests {
         assert_eq!(v(&doc, "/Attributes/1/Current"), 0.25);
         assert!(doc.set("/Attributes/2/Current", 21.into()).is_err());
         assert!(doc.set("/Attributes/0/Current", (-1).into()).is_err());
+        assert!(doc.set("/PlayerLevel", i32::MAX.into()).is_err() && doc.set("/PlayerLevel", (-1).into()).is_err());
         doc.set("/Attributes/2/Current", 5.5.into()).unwrap().expect("editable");
         let again = parse(&doc.to_bytes().unwrap()).unwrap();
         assert_eq!(doc.view, again.view);

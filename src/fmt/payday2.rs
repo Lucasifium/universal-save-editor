@@ -204,6 +204,9 @@ fn rebuild(skel: &Node, v: &Value) -> Result<Node, String> {
             let same = old.parse::<f64>().is_ok_and(|o| format!("{o}") == format!("{f}"));
             Node::Str { s: if same { old.clone() } else { enc_number(f) }, enc: true }
         }
+        (Node::Str { .. }, Value::String(s)) if s.chars().any(|c| c == '\0' || c as u32 > 0xFF) => {
+            return Err(format!("\"{s}\" has a character this save can't hold (only Latin letters and signs)"));
+        }
         (Node::Str { enc, .. }, Value::String(s)) => Node::Str { s: s.clone(), enc: *enc },
         (Node::Float(_), Value::Number(n)) => Node::Float(n.as_f64().unwrap_or(0.0) as f32),
         (Node::Byte(_), Value::Number(_)) => Node::Byte(int_in(v, 0, 255, "This number")? as u8),
@@ -312,6 +315,15 @@ pub fn pack(original: &[u8], json: &[u8]) -> Result<Vec<u8>, String> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn a_text_the_save_cannot_hold_is_refused() {
+        let was = Node::Str { s: "room".into(), enc: true };
+        assert!(rebuild(&was, &"caf\u{e9}".into()).is_ok());
+        for s in ["\u{6f22}", "\u{1f3ae}", "a\0b"] {
+            assert!(rebuild(&was, &s.into()).is_err());
+        }
+    }
 
     fn sample() -> Vec<u8> {
         let game = Node::Dict(vec![

@@ -612,6 +612,42 @@ impl TreeDoc {
         })
     }
 
+    /// Many screens list only what the save has some of, so a count set to 0 (or a text left
+    /// empty) is off the list when the file is read back. Is that the only way `other` (the file read back) differs from here?
+    pub fn emptied_in(&self, other: &TreeDoc) -> bool {
+        fn is_zero(v: &Value) -> bool {
+            v.as_f64() == Some(0.0)
+        }
+        // A count that was edited to 0, a list of only those, or the row of one such item (a few
+        // fields, nothing else edited). A bigger group that is gone means something is wrong.
+        fn emptied(cur: &Value, orig: Option<&Value>) -> bool {
+            match (cur, orig) {
+                (Value::Object(c), Some(Value::Object(o))) => {
+                    let gone = c.iter().filter(|(k, v)| emptied(v, o.get(*k))).count();
+                    gone == c.len() && gone > 0 || gone > 0 && c.len() <= 8 && c.iter().all(|(k, v)| o.get(k) == Some(v) || emptied(v, o.get(k)))
+                }
+                (Value::String(c), Some(Value::String(o))) => c.is_empty() && !o.is_empty(),
+                (c, Some(o)) => is_zero(c) && o.is_number() && !is_zero(o),
+                _ => false,
+            }
+        }
+        fn same(cur: &Value, orig: Option<&Value>, read: &Value) -> bool {
+            match (cur, read) {
+                _ if cur == read => true,
+                (Value::Object(c), Value::Object(r)) => {
+                    let o = orig.and_then(Value::as_object);
+                    r.keys().all(|k| c.contains_key(k))
+                        && c.iter().all(|(k, v)| {
+                            let was = o.and_then(|o| o.get(k));
+                            r.get(k).map_or_else(|| emptied(v, was), |r| same(v, was, r))
+                        })
+                }
+                _ => false,
+            }
+        }
+        self.kind_name == other.kind_name && same(&self.view, Some(&self.original), &other.view)
+    }
+
     pub fn to_bytes(&self) -> Result<Vec<u8>, String> {
         self.backend.write(&self.view, &self.changes())
     }

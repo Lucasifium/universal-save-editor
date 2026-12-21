@@ -521,9 +521,9 @@ impl Backend for WbBackend {
     }
 
     /// Item counts move items between slots: the free-slot count changes, and an item set to 0
-    /// leaves the list.
+    /// leaves the list. Skills do too: Inventory Management decides how many slots can be used.
     fn reshapes(&self, leaf: usize) -> bool {
-        matches!(self.fields.get(leaf), Some(Field::Items { .. }))
+        matches!(self.fields.get(leaf), Some(Field::Items { .. } | Field::Nibble { .. }))
     }
 
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -779,6 +779,19 @@ pub(crate) mod tests {
         }
         w.z(42 * 4).i(2).slots(0).slots(0).z(32);
         w.0
+    }
+
+    #[test]
+    fn a_changed_inventory_skill_reads_back() {
+        let raw = sample();
+        for n in [0, 10] {
+            let mut doc = parse(&raw).unwrap();
+            doc.set("/Player/Skills/Inventory Management", json!(n)).unwrap();
+            let back = parse(&doc.to_bytes().unwrap()).unwrap();
+            assert_eq!(back.view.pointer("/Player/Skills/Inventory Management"), Some(&json!(n)));
+            let tree = |t: TreeDoc| crate::formats::Content::Tree(Box::new(t));
+            assert!(crate::formats::verified(&tree(back), &tree(doc)), "{n}");
+        }
     }
 
     #[test]
