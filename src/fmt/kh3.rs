@@ -154,6 +154,8 @@ const CONSUMABLES: [(u16, u16); 3] = [(1, 11), (17, 21), (589, 647)];
 const WEAPONS: [(u16, u16); 1] = [(25, 39)];
 const PARTY_WEAPONS: [u16; 14] = [45, 47, 49, 51, 53, 55, 57, 65, 67, 69, 71, 73, 75, 77];
 const EQUIPMENT: [(u16, u16); 3] = [(125, 173), (175, 177), (225, 274)];
+/// Key items, Keyblade forms and Secret Reports, which are only shown.
+const KEY_ITEMS: [(u16, u16); 3] = [(654, 665), (681, 703), (814, 826)];
 /// The ability words of one character, and what one looks like when it isn't there and when it is
 /// learned but not turned on.
 const ABILITIES: usize = 0x160;
@@ -203,6 +205,10 @@ pub fn parse(d: &[u8]) -> Result<crate::tree::TreeDoc, String> {
     b.field(&["Sora", "Total EXP"], 0x24, Kind::U32);
     b.field(&["Sora", "Play time (seconds)"], 0x20, Kind::U32);
     b.field(&["Sora", "Enemies defeated"], 0x70, Kind::U32);
+    // The game keeps this count twice.
+    if word(d, 0x504) == word(d, 0x70) {
+        b.mirror(&["Sora", "Enemies defeated"], 0x504);
+    }
     b.field(&["Sora", "Crabs collected"], 0x17EC, Kind::I32);
     for (k, at) in [("Bonus HP", 0xB49C), ("Bonus MP", 0xB4A0), ("Bonus strength", 0xB4A4), ("Bonus magic", 0xB4A8), ("Bonus defense", 0xB4AC)] {
         b.field(&["Sora", k], at, Kind::I32);
@@ -244,13 +250,16 @@ pub fn parse(d: &[u8]) -> Result<crate::tree::TreeDoc, String> {
         }
         let key = if seen.insert(name) { name.to_string() } else { format!("{name} ({id})") };
         let have = i64::from(d[at]);
+        if within(&KEY_ITEMS, id) {
+            b.info(&["Key items", &key], have);
+            continue;
+        }
         // A piece of gear counts as held while someone wears it, so it can't be taken away here.
-        let (group, lo, hi) = if weapon(id) {
-            ("Weapons", have.min(1), 1)
-        } else if within(&EQUIPMENT, id) {
-            ("Armor and accessories", have.min(1), 99)
-        } else {
-            ("Items", 0, 99)
+        let (group, lo, hi) = match id {
+            25..=102 => ("Weapons", have.min(1), 1),
+            125..=336 => ("Armor and accessories", have.min(1), 99),
+            _ if addable(id) => ("Items", 0, 99),
+            _ => ("Items", have.min(1), 99),
         };
         b.ranged(&[group, &key], at, Kind::U8, lo, hi.max(have));
     }
@@ -436,7 +445,12 @@ mod tests {
     #[test]
     fn adds_gear_and_abilities_and_leaves_critical() {
         use crate::formats::{verified, Content};
-        let p = fixture(3, 7);
+        let mut p = fixture(3, 7);
+        for id in [78, 654] {
+            p[INVENTORY + id * 2] = 1;
+            p[INVENTORY + id * 2 + 1] = 0x0D;
+        }
+        reseal(&mut p).unwrap();
         let mut doc = parse(&p).unwrap();
         doc.set("/Save/Difficulty", "Proud".into()).unwrap();
         doc.set("/Weapons/Ultima Weapon", 1.into()).unwrap();
@@ -445,6 +459,11 @@ mod tests {
         assert!(doc.set("/Armor and accessories/Ability Ring", 0.into()).is_err(), "it may be worn");
         assert!(doc.view.pointer("/Weapons/Midnight Blue").is_none());
         doc.set("/Items/Black Truffle", 9.into()).unwrap();
+        assert!(doc.set("/Weapons/Ultima Weapon", 0.into()).is_ok(), "it wasn't held before");
+        doc.set("/Weapons/Ultima Weapon", 1.into()).unwrap();
+        assert!(doc.set("/Weapons/Save the King+", 0.into()).is_err(), "it may be worn");
+        assert_eq!(doc.view.pointer("/Key items/Gummiphone"), Some(&1.into()));
+        assert!(!doc.editable.contains_key("/Key items/Gummiphone"));
         doc.set("/Abilities/Glide", true.into()).unwrap();
         assert!(!doc.editable.contains_key("/Abilities/Block"), "already learned");
         let out = doc.to_bytes().unwrap();
