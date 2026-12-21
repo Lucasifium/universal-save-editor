@@ -1,0 +1,45 @@
+# id	first data version	gone from data version	usual top level	item group	number before Java 1.13	number in Bedrock
+aqua_affinity	1519		1	head_armor	6	8
+bane_of_arthropods	1519		5	weapon	18	11
+binding_curse	1519		1	equippable	10	27
+blast_protection	1519		4	armor	3	3
+breach	3953		4	mace		40
+channeling	1519		1	trident		32
+density	3953		5	mace		39
+depth_strider	1519		3	foot_armor	8	7
+efficiency	1519		5	mining	32	15
+feather_falling	1519		4	foot_armor	2	2
+fire_aspect	1519		2	fire_aspect	20	13
+fire_protection	1519		4	armor	1	1
+flame	1519		1	bow	50	21
+fortune	1519		3	mining_loot	35	18
+frost_walker	1519		2	foot_armor	9	25
+impaling	1519		5	trident		29
+infinity	1519		1	bow	51	22
+knockback	1519		2	melee_weapon	19	12
+looting	1519		3	melee_weapon	21	14
+loyalty	1519		3	trident		31
+luck_of_the_sea	1519		3	fishing	61	23
+lunge	4671		3	lunge		41
+lure	1519		3	fishing	62	24
+mending	1519		1	durability	70	26
+multishot	1952		1	crossbow		33
+piercing	1952		4	crossbow		34
+power	1519		5	bow	48	19
+projectile_protection	1519		4	armor	4	4
+protection	1519		4	armor	0	0
+punch	1519		2	bow	49	20
+quick_charge	1952		3	crossbow		35
+respiration	1519		3	head_armor	5	6
+riptide	1519		3	trident		30
+sharpness	1519		5	sharp_weapon	16	9
+silk_touch	1519		1	mining_loot	33	16
+smite	1519		5	weapon	17	10
+soul_speed	2566		3	foot_armor		36
+sweeping	1519	3837	3	sweeping	22	
+sweeping_edge	3953		3	sweeping		
+swift_sneak	3105		3	leg_armor		37
+thorns	1519		3	armor	7	5
+unbreaking	1519		3	durability	34	17
+vanishing_curse	1519		1	vanishing	71	28
+wind_burst	3953		3	mace		38

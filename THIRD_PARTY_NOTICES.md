@@ -212,6 +212,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [final_fantasy_pixel_remaster_save_decrypter (Pixel Remaster key derivation, cipher parameters and file layering, ported)](https://github.com/ReverseTelnet/final_fantasy_pixel_remaster_save_decrypter) | ReverseTelnet | GPL-3.0 |
 | [ffpr-save-cypher (Pixel Remaster 256-bit-block Rijndael padding and layout; facts, no code)](https://github.com/KiameV/ffpr-save-cypher) and [final-fantasy-pr-save-editor (save field names; equipment, magic and ability names, ported)](https://github.com/KiameV/final-fantasy-pr-save-editor) | KiameV | MIT |
 | [ffr-save-editor (Final Fantasy Resonance save container, field names, item, character and level data, ported)](https://github.com/jesus-seijas-sp/ffr-save-editor) and [ffr-save-tracker (the container key)](https://github.com/zabo-dev/ffr-save-tracker) | Jesús Seijas; zabo-dev | MIT |
+| [minecraft-data (Minecraft item ids, stack sizes, durability and enchantments of Java and Bedrock Edition)](https://github.com/PrismarineJS/minecraft-data) | PrismarineJS contributors | MIT |
+| [mcmeta (item, enchantment and version lists from Minecraft's own data generator; facts, no code)](https://github.com/misode/mcmeta) | misode | MIT |
+| [Geyser (Bedrock Edition enchantment numbers; facts, no code)](https://github.com/GeyserMC/Geyser) | GeyserMC contributors | MIT |
 | [MCDSaveEdit and DungeonTools (Minecraft Dungeons save key, header and JSON field names; facts only)](https://github.com/CutFlame/MCDSaveEdit) | CutFlame | MIT (MCDSaveEdit); AGPL-3.0 (DungeonTools), facts only |
 | [stoneshard-save-editor (Stoneshard save layout, MD5 salt and character fields; facts only)](https://github.com/denbkh/stoneshard-save-editor) | denbkh | Apache-2.0 |
 | [lib.remnant2.saves (Remnant 2 save header, chunks and CRC-32; facts, no code)](https://github.com/AndrewSav/lib.remnant2.saves) | Andrew Savinykh | MIT |
@@ -222,6 +225,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [FableDecomp (Fable: The Lost Chapters save container, checksum, entity cells and hero stat fields; facts, no code)](https://github.com/BuffJesus/FableDecomp) | FableDecomp contributors | MIT |
 | [HZDCoreEditor (Horizon Zero Dawn save layout; facts, no code)](https://github.com/Nukem9/HZDCoreEditor) | Nukem9 | No licence stated; facts only |
 | [hfw-gameplay-tweaks and hzdr-gameplay-tweaks (item GUID and name pairs for Horizon Forbidden West and Zero Dawn resources; facts, no code)](https://github.com/Nukem9/hfw-gameplay-tweaks) | Nukem9 | No licence stated; facts only |
+| [cotl-api (Cult of the Lamb 1.5 save fields by position, and item, trait, card, relic, weapon, fleece, outfit, form and doctrine names)](https://github.com/CotL-tools/api) | Roman Chursanov | MIT |
+| [CultOfTheLamb-SaveEditor (Cult of the Lamb: what each doctrine unlocks)](https://github.com/Gu-BRA/CultOfTheLamb-SaveEditor) | Fabio Barcelona, Gu-BRA | MIT |
+| [lamb-mp-decoder (Cult of the Lamb `.mp` envelope: key, IV, AES and LZ4 blocks; facts, no code)](https://github.com/matthewmmorrow/lamb-mp-decoder) | Matthew Morrow | MIT |
 | [SavePrism (Slime Rancher record framing; facts, no code)](https://github.com/huseyincancalti/saveprism) | Hüseyin Can Çaltı | MIT |
 | [FileDBReader (Anno FileDB / BBDom layout; facts, no code)](https://github.com/anno-mods/FileDBReader) | anno-mods | facts only (no licence file; no code used) |
 | [RDAExplorer (Anno RDA 2.2 archive layout; facts, no code)](https://github.com/lysannschlegel/RDAExplorer) | lysannschlegel | facts only (no licence file; no code used) |

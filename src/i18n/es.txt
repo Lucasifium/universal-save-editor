@@ -747,6 +747,125 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Buscar de nuevo en las unidades
 
+# src/game_ui/cult.rs
+
+Unknown ({0})
+= Desconocido ({0})
+
+Add an item…
+= Añadir un objeto…
+
+e.g. bone
+= p. ej. hueso
+
+An added item starts at 1: type the amount you want. Story items, meals and the weapons of quests are only shown when the save already has them.
+= Un objeto añadido empieza en 1: escribe la cantidad que quieras. Los objetos de la historia, las comidas y las armas de misiones solo aparecen si la partida ya los tiene.
+
+Loyalty
+= Lealtad
+
+Life expectancy
+= Esperanza de vida
+
+Exhaustion
+= Agotamiento
+
+Starvation
+= Inanición
+
+Dissent
+= Disidencia
+
+Feed, rest and heal everyone
+= Alimentar, descansar y curar a todos
+
+Fills every follower's food and rest and clears illness, exhaustion and starvation.
+= Llena la comida y el descanso de todos los seguidores y quita la enfermedad, el agotamiento y la inanición.
+
+Fill everyone's loyalty
+= Llenar la lealtad de todos
+
+Fills every follower's loyalty bar, so each can level up at the next talk.
+= Llena la barra de lealtad de cada seguidor para que pueda subir de nivel la próxima vez que habléis.
+
+Loyalty fills from 0 to 100, then the follower is ready to level up. A follower past their life expectancy can die of old age.
+= La lealtad se llena de 0 a 100 y entonces el seguidor puede subir de nivel. Un seguidor que supera su esperanza de vida puede morir de viejo.
+
+Remove {0}
+= Quitar {0}
+
+Add a trait…
+= Añadir un rasgo…
+
+Work and Worship
+= Trabajo y adoración
+
+Possessions
+= Posesiones
+
+Sustenance
+= Sustento
+
+Afterlife
+= Más allá
+
+Law and Order
+= Ley y orden
+
+Sins
+= Pecados
+
+Both
+= Ambas
+
+Declared doctrines
+= Doctrinas declaradas
+
+Not declared yet
+= Aún sin declarar
+
+Swap a doctrine you have declared for the other one of its pair. The ritual, building or trait it brings is swapped with it.
+= Cambia una doctrina declarada por la otra de su pareja. El ritual, edificio o rasgo que otorga cambia con ella.
+
+Tarot cards
+= Cartas de tarot
+
+Curses
+= Maldiciones
+
+Fleeces
+= Vellones
+
+Follower forms
+= Formas de seguidor
+
+Comes from the story, a boss, an event or an expansion: shown only.
+= Viene de la historia, un jefe, un evento o una expansión: solo se muestra.
+
+Being worn: take it off in the game first.
+= Lo lleva alguien puesto: quítalo antes en el juego.
+
+The only one left: the game needs at least one.
+= Es el último: el juego necesita al menos uno.
+
+Adds the ones you don't have yet. What comes from the story, a boss, an event or an expansion you don't have is left out.
+= Añade los que aún no tienes. Se deja fuera lo que viene de la historia, un jefe, un evento o una expansión que no tienes.
+
+A ticked entry is unlocked. Unticking a weapon or a curse keeps it from turning up on a crusade.
+= Lo marcado está desbloqueado. Si desmarcas un arma o una maldición, deja de aparecer en las cruzadas.
+
+Cult name
+= Nombre del culto
+
+Sins level
+= Nivel de pecados
+
+Game screen: level, hearts and fervour, the cult's name, faith and levels, every item by name with new ones added, each follower's level, loyalty, needs and traits, a swap for each doctrine you declared, and tarot cards, relics, weapons, curses, fleeces, outfits and follower forms to unlock. Opens the encrypted slots of version 1.5 and later and the older JSON ones
+= Pantalla de juego: nivel, corazones y fervor, el nombre, la fe y los niveles del culto, todos los objetos por su nombre y otros nuevos, el nivel, la lealtad, las necesidades y los rasgos de cada seguidor, un cambio para cada doctrina declarada y cartas de tarot, reliquias, armas, maldiciones, vellones, atuendos y formas de seguidor para desbloquear. Abre las ranuras cifradas de la versión 1.5 y posteriores y las antiguas en JSON
+
+slot_0.mp, slot_1.mp … (slot_0.json before version 1.5)
+= slot_0.mp, slot_1.mp … (slot_0.json antes de la versión 1.5)
+
 # src/game_ui: Nioh 2, S.T.A.L.K.E.R., Salt and Sanctuary
 
 Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Items are listed by name. You can change how many consumables, smithing materials and ammunition you have, and the level, familiarity and effects of your gear. Edit offline only
@@ -4855,9 +4974,6 @@ Click a square to change it.
 Click an artifact to switch it on or off.
 = Haga clic en un artefacto para activarlo o desactivarlo.
 
-Click an item to change it. Empty slots can't be filled from here (use the Tree tab).
-= Haga clic en un objeto para cambiarlo. Las ranuras vacías no se pueden llenar desde aquí (use la pestaña Árbol).
-
 Click damage
 = Daño por clic
 
@@ -6404,9 +6520,6 @@ Game clock
 
 Game mode
 = Modo de juego
-
-Game mode: 0 Survival, 1 Creative, 2 Adventure, 3 Spectator. Health and food go up to 20.
-= Modo de juego: 0 Supervivencia, 1 Creativo, 2 Aventura, 3 Espectador. La salud y la comida llegan hasta 20.
 
 Game settings
 = Ajustes del juego
@@ -27850,9 +27963,6 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set. The 20th-anniversary build hasn't been checked
 = Pantalla del juego: salud, armadura, energía del traje, munición por tipo y los cargadores de cada arma, modificados en el sitio. Los valores que el juego omitió por ser cero (sin armadura, un cargador vacío) no se pueden establecer. º aniversario
 
-Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the count of each stack the player carries)
-= Pantalla del juego: salud, comida, XP, modo de juego, ajustes del mundo, inventario y cofre de Ender con los encantamientos y el daño de cada objeto, desde level.dat o los archivos de jugador de un mundo, con un botón «Materiales de fabricación al máximo» que llena hasta 64 los lingotes, minerales en bruto, gemas, hilo, cuero y otros materiales que ya lleva, sin tocar las perlas de Ender, los ojos de Ender y otros objetos de progresión. También abre la Bedrock Edition: el level.dat de un mundo (modo de juego, dificultad, trucos, reglas del juego) y un . mcworld exportado (la cantidad de cada pila que lleva el jugador)
-
 Game screen: health, food, water, sleep, the five skills and the day count. Checked on a public save
 = Pantalla del juego: salud, comida, agua, sueño, las cinco habilidades y el recuento de días. Comprobado con una partida pública
 
@@ -27885,9 +27995,6 @@ Game screen: how many episodes of each of the three games are unlocked, the volu
 
 Game screen: level and experience (to 40), skill points, gold (to 2 billion), moon orbs (to 16,000), Lost Souls, the six hero stats (1 to 30), the chaos level up to the highest unlocked, and ammo; gear is listed (slot, favourite/junk), not edited. The profile (profile.sav): Skeleton Keys, Myth Rank, bank and lost loot SDUs, and unlocking every cosmetic. Encrypted again on save.
 = Pantalla del juego: nivel y experiencia (hasta 40), puntos de habilidad, oro (hasta 2000 millones), orbes lunares (hasta 16 000), Almas perdidas, los seis atributos de héroe (1 a 30), el nivel de caos hasta el máximo desbloqueado y munición; el equipo se lista (ranura, favorito/basura), no se edita. El perfil (profile.sav): llaves esqueleto, rango mítico, SDU del banco y de objetos perdidos, y desbloquear todos los cosméticos. Se cifra de nuevo al guardar.
-
-Game screen: level, XP, hearts and fervour, cult faith, level and doctrine levels, and the inventory by item name. Checked on a public sample save
-= Pantalla del juego: nivel, XP, corazones y fervor, fe del culto, nivel y niveles de doctrina, y el inventario por nombre de objeto. Comprobado con una partida de muestra pública
 
 Game screen: level, experience, ability points, life and energy cells, keystones, mapstones, deaths, and every skill and ability-tree upgrade to tick on or off; the load menu's copy of life and energy is kept in step. Definitive Edition and the original. Checked on a public save
 = Pantalla del juego: nivel, experiencia, puntos de habilidad, celdas de vida y de energía, piedras clave, piedras de mapa, muertes, y cada mejora de habilidad y del árbol de habilidades para activar o desactivar; la copia de vida y energía del menú de carga se mantiene sincronizada. Definitive Edition y el original. Comprobado con una partida pública
@@ -28722,9 +28829,6 @@ slot saves
 
 slot1_save01.ff8 (the auto save) … slot2_save30.ff8
 = slot1_save01.ff8 (el guardado automático) … slot2_save30.ff8
-
-slot_0.json … (the .json save; a .mp file is a different format)
-= slot_0.json … (la partida .json; un archivo .mp es de otro formato)
 
 system_data.bin (title id 01006A800016E000)
 = system_data.bin (id de título 01006A800016E000)
@@ -37286,17 +37390,11 @@ Minecraft player
 Enchantments
 = Encantamientos
 
-Stored enchantments
-= Encantamientos almacenados
-
 Enchantment {0}
 = Encantamiento {0}
 
 This world keeps its players in separate files. Open one from the world's playerdata folder (players/data in the newest versions) to edit a player.
 = Este mundo guarda a sus jugadores en archivos aparte. Abre uno de la carpeta playerdata del mundo (players/data en las versiones más recientes) para editar a un jugador.
-
-Enchantment levels from 1 to 255 are accepted, and levels above the game's usual limit work. Adding or removing an enchantment isn't possible here (use the Tree tab).
-= Se aceptan niveles de encantamiento de 1 a 255, y los niveles por encima del límite habitual funcionan en el juego. Aquí no se pueden añadir ni quitar encantamientos (usa la pestaña Árbol).
 
 Ender chest
 = Cofre de Ender
@@ -39209,12 +39307,6 @@ Minecraft (Bedrock)
 World's game mode
 = Modo de juego del mundo
 
-{0} (slot {1})
-= {0} (espacio {1})
-
-Only the number in each stack can be changed; empty slots stay empty. Most stacks hold up to 64, some (eggs, snowballs, ender pearls, signs) 16, and tools and armour 1. The world's database is written again inside the .mcworld when you save; import the edited .mcworld into the game.
-= Solo se puede cambiar la cantidad de cada pila; los espacios vacíos siguen vacíos. La mayoría de las pilas llegan a 64, algunas (huevos, bolas de nieve, perlas de ender, carteles) a 16, y las herramientas y armaduras a 1. La base de datos del mundo se vuelve a escribir dentro del . mcworld al guardar; importa el .
-
 # data/games/nioh-2.toml (items)
 Soul cores
 = Núcleos de alma
@@ -40418,6 +40510,162 @@ Learn
 Learn ability
 = Aprender habilidad
 
+Add an enchantment
+= Añadir un encantamiento
+
+Advancement messages
+= Mensajes de progresos
+
+Angry mobs calm down when you die
+= Las criaturas enfadadas se calman cuando mueres
+
+Armour and off hand
+= Armadura y mano secundaria
+
+Torso
+= Torso
+
+Click a slot to change it. An empty slot can be given an item.
+= Haz clic en un hueco para cambiarlo. A un hueco vacío se le puede dar un objeto.
+
+Day time
+= Hora del día
+
+Dimension
+= Dimensión
+
+Ender pearls vanish on death
+= Las perlas de ender desaparecen al morir
+
+Feet
+= Pies
+
+Fire spread distance
+= Distancia de propagación del fuego
+
+Food goes up to 20. XP progress runs from 0 to 1, the next level.
+= La comida llega a 20. El progreso de XP va de 0 a 1, el siguiente nivel.
+
+Game mode for new players
+= Modo de juego para jugadores nuevos
+
+Hotbar {0}
+= Barra rápida {0}
+
+Import the edited .mcworld into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
+= Importa el .mcworld editado en el juego después de guardar. En Bedrock no se pueden añadir bloques de construcción, pero sí herramientas, armaduras, comida, materiales y otros objetos.
+
+Inside it
+= Contenido
+
+Items can only be added to saves from Java 1.13 or later.
+= Solo se pueden añadir objetos a partidas de Java 1.13 o posterior.
+
+Lava sources form
+= Se forman fuentes de lava
+
+Legs
+= Piernas
+
+Levels go up to 255. The game keeps levels above its usual limit.
+= Los niveles llegan a 255. El juego conserva los niveles por encima de su límite habitual.
+
+Locator bar
+= Barra localizadora
+
+Max enchantment levels
+= Encantamientos al nivel máximo
+
+Mob crowding limit
+= Límite de criaturas amontonadas
+
+Monster spawning
+= Aparición de monstruos
+
+Nether
+= Nether
+
+Nether portals work
+= Los portales del Nether funcionan
+
+No enchantment is below its highest level.
+= Ningún encantamiento está por debajo de su nivel más alto.
+
+Nothing is damaged.
+= No hay nada dañado.
+
+Off hand
+= Mano secundaria
+
+Overworld
+= Superficie
+
+Patrols
+= Patrullas
+
+Pick a spot with room to stand. A player inside a block takes damage.
+= Elige un sitio con espacio para estar de pie. Un jugador dentro de un bloque recibe daño.
+
+Raids
+= Invasiones
+
+Raids turned off
+= Invasiones desactivadas
+
+Raining
+= Lluvia
+
+Raises every enchantment already on an item to the highest level the game gives it, such as Sharpness 5. Higher levels stay as they are.
+= Sube cada encantamiento que ya tenga un objeto al nivel más alto que da el juego, como Filo 5. Los niveles superiores se quedan como están.
+
+Remove item
+= Quitar objeto
+
+Repair all items
+= Reparar todos los objetos
+
+Respawn point
+= Punto de reaparición
+
+Sets the damage of every tool, weapon and armour piece in the inventory, armour slots and ender chest to 0.
+= Pone a 0 el daño de todas las herramientas, armas y piezas de armadura del inventario, los huecos de armadura y el cofre de Ender.
+
+Snow layers
+= Capas de nieve
+
+Spawner blocks work
+= Los generadores funcionan
+
+The End
+= El End
+
+The bed or respawn anchor the player used last. Without one there, they return to the world's spawn point.
+= La cama o el nexo de reaparición que el jugador usó por última vez. Si ya no está ahí, vuelve al punto de aparición del mundo.
+
+The game rules are in data/minecraft/game_rules.dat in the world's folder. Open that file to change them.
+= Las reglas del juego están en data/minecraft/game_rules.dat, en la carpeta del mundo. Abre ese archivo para cambiarlas.
+
+Thundering
+= Tormenta
+
+Vines spread
+= Las enredaderas se extienden
+
+Wandering traders
+= Vendedores ambulantes
+
+Wardens
+= Wardens
+
+Water sources form
+= Se forman fuentes de agua
+
+XP progress
+= Progreso de XP
+
+Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the player's items, health, XP and position)
+= Pantalla de juego: salud, comida, XP, modo de juego, posición, ajustes del mundo y reglas del juego, además de cada hueco del inventario, la armadura y el cofre de Ender. Llena huecos vacíos, cambia o quita objetos, ajusta cantidades, repara herramientas y añade o quita encantamientos. Abre level.dat, los archivos de jugador de un mundo y game_rules.dat, con un botón Materiales de fabricación al máximo que llena hasta 64 los lingotes, minerales en bruto, gemas, hilo, cuero y otros materiales que ya llevas, sin tocar las perlas de ender, los ojos de ender ni otros objetos de progreso. También abre Bedrock Edition: el level.dat de un mundo (modo de juego, dificultad, trucos, reglas del juego) y un .mcworld exportado (los objetos, la salud, la XP y la posición del jugador)
+
 Chapter 2 or later
 = Capítulo 2 o posterior
 
@@ -40468,15 +40716,6 @@ Pickpocketing
 
 Mace
 = Maza
-
-Day time
-= Hora del día
-
-Raining
-= Lloviendo
-
-Thundering
-= Tormenta
 
 {0} by enemies
 = {0} por enemigos
