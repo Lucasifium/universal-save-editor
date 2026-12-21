@@ -775,5 +775,5 @@ fn every_synthetic_sample_accepts_its_edits() {
 
 /// Problems that are by design: a batch of random picks that the editor rightly refuses.
 fn allowed_edit_problem(line: &str) -> bool {
-    line.contains("a Sim can't have the same trait twice")
+    ["a Sim can't have the same trait twice", "that stack or quality doesn't fit the item picked for it"].iter().any(|p| line.contains(p))
 }

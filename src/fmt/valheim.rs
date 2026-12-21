@@ -595,16 +595,15 @@ fn rebuild(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Resul
     for (slot, (name, stack, quality)) in slots {
         let Some((x, y)) = slot.split_once(',').and_then(|(x, y)| Some((x.parse::<i32>().ok()?, y.parse::<i32>().ok()?))) else { continue };
         let old = at.items.iter().position(|i| i.slot == (x, y));
-        let (most, best) = item_named(name).map_or((1, 1), |i| (i.stack.max(1), i.quality.max(1)));
-        if !(1..=most).contains(&stack) || !(1..=best).contains(&quality) {
-            return Err(format!("Inventory slot {slot}: that stack or quality doesn't fit the item picked for it."));
-        }
         if name == REMOVE {
             if let Some(i) = old {
                 records.insert(i, vec![]);
                 count -= 1;
             }
         } else if let Some(item) = item_named(name) {
+            if !(1..=item.stack.max(1)).contains(&stack) || !(1..=item.quality.max(1)).contains(&quality) {
+                return Err(format!("Inventory slot {slot}: that stack or quality doesn't fit the item picked for it."));
+            }
             let record = new_record(iv, item, (x, y), stack, quality);
             match old {
                 Some(i) => drop(records.insert(i, record)),
