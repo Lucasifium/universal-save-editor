@@ -126,7 +126,6 @@ fn readme_row(g: &GameInfo, rows: &[(String, String)]) -> Option<(usize, String)
     }
     // Games the table lists under another name.
     let alias = match g.name {
-        n if n.starts_with("Dark Souls") => Some("Elden Ring, Dark Souls"),
         n if n.starts_with("Enderal") => Some("Skyrim, Fallout 4"),
         "Final Fantasy X / X-2 HD Remaster" => Some("Final Fantasy X (HD Remaster"),
         n if n.starts_with("Mass Effect Legendary Edition (ME2") || n.starts_with("Mass Effect Legendary Edition (ME3") => Some("Mass Effect 2, Mass Effect 3"),
@@ -146,7 +145,7 @@ fn readme_row(g: &GameInfo, rows: &[(String, String)]) -> Option<(usize, String)
     let mut best: Option<(usize, &String)> = None;
     for (games, desc) in rows {
         let cell = norm(games);
-        // Pieces of the first cell: "Elden Ring, Dark Souls III / II / I" -> each listed game.
+        // Pieces of the first cell: "Fable, Fable II / III" -> each listed game.
         let pieces: Vec<String> = games.split([',', '/']).map(norm).filter(|p| !p.is_empty()).collect();
         let score = if cell == name || cell == short {
             100

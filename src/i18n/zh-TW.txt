@@ -36772,9 +36772,6 @@ Unlock base game bonfires
 Unlock DLC bonfires
 = 解鎖 DLC 篝火
 
-A ticked area has all its bonfires lit, so you can warp to them. Areas marked (DLC) need the DLC. An area with only some bonfires lit shows unticked.
-= 勾選的區域所有篝火都會被點燃，你可以傳送過去。標有 (DLC) 的區域需要 DLC。只點燃了部分篝火的區域顯示為未勾選。
-
 A ticked boss is marked defeated: the fight is gone and its rewards and story steps don't happen, so quests that wait for a boss can get stuck. Unticking brings the boss back to fight again.
 = 勾選的首領會被標記為已擊敗：戰鬥不再出現，獎勵和劇情步驟也不會發生，因此等待該首領的任務可能卡住。取消勾選會讓首領回來，可以再次挑戰。
 
@@ -40469,3 +40466,57 @@ Learn
 
 Learn ability
 = 學習技能
+
+Estus Flasks
+= 原素瓶
+
+Estus Flask uses
+= 原素瓶使用次數
+
+Ashen Estus Flask uses
+= 原素灰瓶使用次數
+
+Flask level
+= 原素瓶強化等級
+
+The two flasks share up to 15 uses. A new number counts from your next rest at a bonfire. Both flasks have the same level, up to +10.
+= 兩個瓶子共用最多 15 次使用次數。新的次數從下次在篝火休息時生效。兩個瓶子的強化等級相同，最高 +10。
+
+Attuned spells
+= 已記憶的法術
+
+Attunement slot {0}
+= 記憶空格 {0}
+
+Your Attunement is too low to attune a spell. Raise it to get the first slot.
+= 調和太低，無法記憶法術。提高它即可獲得第一個空格。
+
+Pick from the spells you carry. Your Attunement decides how many slots you have. A spell stays in your items while it is attuned.
+= 從攜帶的法術中選擇。空格數量由調和決定。已記憶的法術會留在物品中。
+
+A ticked bonfire is lit, so you can warp to it. Areas marked (DLC) need the DLC.
+= 勾選的篝火會被點燃，你可以傳送過去。標有 (DLC) 的區域需要 DLC。
+
+A ticked gesture is unlocked, so you can pick it in the gesture menu.
+= 勾選的手勢已解鎖，可以在手勢選單中選擇。
+
+Unlock every gesture
+= 解鎖全部手勢
+
+Items, Key items, Storage, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's level and infusion, or pick something for one of the empty slots at the end to add it.
+= 物品、關鍵物品、儲存、武器、防具和戒指列出你擁有的東西：可以更改物品或數量、武器的強化等級和灌注，也可以在末尾的空欄位中選擇物品來新增。
+
+Soul level, HP, FP and Stamina are worked out from your attributes.
+= 靈魂等級、HP、FP 和耐力由屬性得出。
+
+The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
+= 在遊戲內存檔之前，載入畫面仍顯示舊等級。儲存前請關閉遊戲。要選擇其他角色欄位，請使用 工具 › 開啟此壓縮包中的其他檔案。
+
+Rings
+= 戒指
+
+Talismans
+= 護符
+
+Ashes of War
+= 戰灰

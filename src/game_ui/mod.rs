@@ -20,6 +20,7 @@ mod deus_ex;
 mod dragon_age;
 mod fallout12;
 mod fromsoft;
+mod souls;
 pub mod minecraft;
 mod golden_sun;
 mod half_life;

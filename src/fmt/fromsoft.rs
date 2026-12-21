@@ -54,6 +54,7 @@ impl Inventory {
         matches!(self, Inventory::DarkSouls2(i) if i.reshapes(leaf))
     }
 }
+use super::souls_stats::{self, Bar};
 use crate::tree::{int_in, Backend, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
@@ -104,6 +105,7 @@ const DS3_ATTRS: [(&str, usize); 9] = [
     ("Faith", 0x18),
     ("Luck", 0x1C),
 ];
+const DS3_CLASSES: [&str; 10] = ["Knight", "Mercenary", "Warrior", "Herald", "Thief", "Assassin", "Sorcerer", "Pyromancer", "Cleric", "Deprived"];
 /// Dark Souls (Remastered): (name, offset); one byte each, eight bytes apart.
 const DS1_ATTRS: [(&str, usize); 8] = [
     ("Vitality", 0x90),
@@ -290,9 +292,21 @@ struct SlotBackend {
     attr_leaves: Vec<usize>,
     /// Item lists (leaves after `fields`).
     inv: Option<Inventory>,
+    /// HP and the like, which follow an attribute.
+    bars: Vec<Bar>,
 }
 
 impl SlotBackend {
+    /// The bars set by this attribute, with its value in the view.
+    fn bars_of<'a>(&'a self, leaf: usize, view: &'a Value) -> impl Iterator<Item = (&'a Bar, u32)> {
+        self.bars.iter().filter(move |b| self.attr_ptr(leaf) == Some(&b.attribute)).filter_map(|b| Some((b, view.pointer(&b.attribute)?.as_u64()? as u32)))
+    }
+
+    fn attr_ptr(&self, leaf: usize) -> Option<&String> {
+        let i = self.attr_leaves.iter().position(|&l| l == leaf)?;
+        self.level.as_ref()?.attr_ptrs.get(i)
+    }
+
     fn inv(&self, leaf: usize) -> Option<&Inventory> {
         self.inv.as_ref().filter(|i| i.owns(leaf))
     }
@@ -321,6 +335,11 @@ impl Backend for SlotBackend {
             for &o in &f.offs {
                 out[o..o + f.width].copy_from_slice(&n.to_le_bytes()[..f.width]);
             }
+            for (bar, value) in self.bars_of(*leaf, view) {
+                for (o, v) in bar.at.into_iter().zip(bar.at_level(&self.raw, value).into_iter().flatten()) {
+                    out[o..o + 4].copy_from_slice(&v.to_le_bytes());
+                }
+            }
         }
         // Items last: adding a weapon or armor moves everything after the item table.
         if let Some(inv) = &self.inv {
@@ -344,6 +363,9 @@ impl Backend for SlotBackend {
     }
 
     fn check_with(&self, leaf: usize, v: &Value, view: &Value) -> Result<(), String> {
+        if let Some(Inventory::DarkSouls3(i)) = self.inv(leaf) {
+            return i.check_with(leaf, v, view);
+        }
         self.check(leaf, v)?;
         let (Some(rule), Some(n)) = (&self.level, v.as_i64()) else { return Ok(()) };
         if !self.attr_leaves.contains(&leaf) {
@@ -373,7 +395,13 @@ impl Backend for SlotBackend {
             return vec![];
         }
         let sum: u64 = rule.attr_ptrs.iter().map(|p| view.pointer(p).and_then(Value::as_u64).unwrap_or(0)).sum();
-        vec![(rule.level_ptr.clone(), Value::from(sum.saturating_sub(rule.minus)))]
+        let mut out = vec![(rule.level_ptr.clone(), Value::from(sum.saturating_sub(rule.minus)))];
+        for (bar, value) in self.bars_of(leaf, view) {
+            let [now, most] = bar.shown(&self.raw, value);
+            out.push((format!("/Status/{}", bar.name), Value::from(now)));
+            out.push((format!("/Status/Max {}", bar.name), Value::from(most)));
+        }
+        out
     }
 
     fn choices(&self, leaf: usize, view: &Value) -> Option<Arc<Vec<String>>> {
@@ -422,11 +450,12 @@ struct Builder<'a> {
     editable: HashMap<String, usize>,
     fields: Vec<Field>,
     inv: Option<Inventory>,
+    bars: Vec<Bar>,
 }
 
 impl<'a> Builder<'a> {
     fn new(d: &'a [u8]) -> Self {
-        Self { d, root: Map::new(), editable: HashMap::new(), fields: vec![], inv: None }
+        Self { d, root: Map::new(), editable: HashMap::new(), fields: vec![], inv: None, bars: vec![] }
     }
 
     fn section(&mut self, s: &str) -> &mut Map<String, Value> {
@@ -463,6 +492,15 @@ impl<'a> Builder<'a> {
         self.fields.push(Field { offs: vec![off], width, min: 0, max: max as i128, what: "Name", derived: false, text: true });
     }
 
+    /// A bar shown under Status that follows an attribute; `at` is its current value, with the
+    /// highest and the base value behind it.
+    fn bar(&mut self, name: &'static str, attribute: &str, at: usize, rule: fn(u32) -> u32) {
+        pools(self, &[(name, at)]);
+        let attribute = format!("/Attributes/{attribute}");
+        let was = self.root.get("Attributes").and_then(|a| a.pointer(&attribute[11..])).and_then(Value::as_u64).unwrap_or(0) as u32;
+        self.bars.push(Bar { name, attribute, was, at: [at, at + 4, at + 8], rule });
+    }
+
     fn finish(mut self, game: Game, level: Option<(&str, &str, u64)>, attr_leaves: Vec<usize>, note: &str) -> TreeDoc {
         let level = level.map(|(sec, key, minus)| {
             let p = format!("/{sec}/{key}");
@@ -473,7 +511,7 @@ impl<'a> Builder<'a> {
             let attr_ptrs = attr_leaves.iter().filter_map(|l| self.editable.iter().find(|(_, v)| *v == l).map(|(k, _)| k.clone())).collect();
             LevelRule { level_ptr: p, level_leaf, attr_ptrs, minus }
         });
-        let backend = SlotBackend { raw: self.d.to_vec(), fields: self.fields, level, attr_leaves, inv: self.inv };
+        let backend = SlotBackend { raw: self.d.to_vec(), fields: self.fields, level, attr_leaves, inv: self.inv, bars: self.bars };
         TreeDoc::new(Value::Object(self.root), self.editable, game.name(), Box::new(backend)).with_note(note)
     }
 }
@@ -534,32 +572,31 @@ fn parse_er(d: &[u8]) -> Result<TreeDoc, String> {
     Ok(b.finish(Game::EldenRing, Some(("Character", "Level", 79)), attrs, &note))
 }
 
+/// The Dark Souls screens' note, each part in the player's language.
+fn souls_note(items: Option<&'static str>, worked_out: &'static str) -> String {
+    use crate::i18n::{tr_any, tx};
+    let end = tx("The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools \u{203A} Open another file in this archive to pick another character slot.");
+    items.into_iter().chain([worked_out, end]).map(tr_any).collect::<Vec<_>>().join(" ")
+}
+
 fn parse_ds3(d: &[u8]) -> Result<TreeDoc, String> {
     let base = find_ds3(d).ok_or("no Dark Souls III character in this slot")?;
     let mut b = Builder::new(d);
     b.text("Character", "Name", base + 0x44, 0x20, 16);
+    if let Some(class) = DS3_CLASSES.get(b.read(base + 0x6A, 1) as usize) {
+        b.show("Character", "Starting class", *class);
+    }
     b.num("Character", "Soul level", &[base + 0x2C], 4, (1, 802), "Soul level");
     b.num("Character", "Souls", &[base + 0x30], 4, CURRENCY, "Souls");
-    // Only with the item lists found: the walk to the cycle starts from them.
-    let scanned = ds3_inv::build(d, base, 0, &mut Map::new(), &mut HashMap::new()).is_some();
-    if let Some(l) = ds3_inv::layout(d, base).filter(|_| scanned) {
-        b.num("Character", "New Game+ cycle", &[l.new_game_plus], 2, (0, 7), "New Game+ cycle");
-    }
     b.show("Character", "Soul memory", b.read(base + 0x34, 4));
     let attrs: Vec<usize> = DS3_ATTRS.iter().map(|(a, o)| b.num("Attributes", a, &[base + o], 4, ATTR, "Attributes")).collect();
-    pools(&mut b, &[("HP", base - 0x2C), ("FP", base - 0x20), ("Stamina", base - 0x10)]);
+    b.bar("HP", "Vigor", base - 0x2C, souls_stats::ds3_hp);
+    b.bar("FP", "Attunement", base - 0x20, souls_stats::ds3_fp);
+    b.bar("Stamina", "Endurance", base - 0x10, souls_stats::ds3_stamina);
     b.inv = ds3_inv::build(d, base, b.fields.len(), &mut b.root, &mut b.editable).map(Inventory::DarkSouls3);
-    let items = if b.inv.is_some() {
-        "Items, Storage, Weapons, Armor and Rings list what you have: change an item or its quantity (99 carried, 600 stored), \
-         a weapon's level and infusion, or pick something for one of the empty slots at the end to add it. "
-    } else {
-        ""
-    };
-    let note = format!(
-        "{items}Soul level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. \
-         The load screen keeps showing the old level until you save in-game. Close the game before saving. \
-         Use Tools \u{203A} Open another file in this archive to pick another character slot."
-    );
+    use crate::i18n::tx;
+    let items = tx("Items, Key items, Storage, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's level and infusion, or pick something for one of the empty slots at the end to add it.");
+    let note = souls_note(b.inv.is_some().then_some(items), tx("Soul level, HP, FP and Stamina are worked out from your attributes."));
     Ok(b.finish(Game::DarkSouls3, Some(("Character", "Soul level", 89)), attrs, &note))
 }
 
@@ -929,38 +966,91 @@ mod tests {
 
     #[test]
     fn dark_souls_3_items() {
-        use crate::fmt::ds3_inv::tests::{add, wear, with_table};
+        use crate::fmt::ds3_inv::tests::{add, wear, with_table, worn_ids};
         let mut d = vec![0u8; DS3_SLOT];
         // A Long Sword +3 in the item table, worn.
-        let base = with_table(&mut d, &[(0x8081_0010, 2_000_003)]);
+        let base = with_table(&mut d, &[(0x8080_0000, 2_010_003)]);
         for (i, v) in [12u32, 10, 11, 13, 12, 9, 9, 7].iter().enumerate() {
             put32(&mut d, base + i * 4, *v);
         }
         put32(&mut d, base + 0x28, 15);
         put32(&mut d, base + 0x2C, 9);
         put_name(&mut d, base + 0x44, "Ash");
-        add(&mut d, base, 0, 0, 0x8081_0010, 2_000_003, 1);
+        for (o, v) in [(0x2C, 454), (0x28, 454), (0x24, 454)] {
+            put32(&mut d, base - o, v);
+        }
+        add(&mut d, base, 0, 0, 0x8080_0000, 2_010_003, 1);
         add(&mut d, base, 0, 1, 0xB000_03E8, 0x4000_03E8, 4); // Titanite Shard
-        wear(&mut d, base, 0x8081_0010);
+        add(&mut d, base, 0, 2, 0xB000_0124, 0x4000_0124, 4); // Firebomb
+        add(&mut d, base, 0, 3, 0xB013_D620, 0x4013_D620, 1); // Soul Arrow
+        add(&mut d, base, 0, 4, 0xB000_0097, 0x4000_0097, 3); // Estus Flask
+        add(&mut d, base, 0, 5, 0xB000_00BE, 0x4000_00BE, 1); // Ashen Estus Flask, empty
+        add(&mut d, base, 2, 0, 0xB000_07D1, 0x4000_07D1, 1); // Lift Chamber Key
+        wear(&mut d, base, 0);
+        (d[base + 0xBE], d[base + 0xBF]) = (3, 1);
         let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d, "unchanged, it saves byte for byte");
         let v = |doc: &TreeDoc, p: &str| doc.view.pointer(p).cloned().unwrap_or(Value::Null);
         assert_eq!(v(&doc, "/Weapons/Slot 1/Level"), 3);
         assert_eq!(v(&doc, "/Items/Slot 2/Item"), "Titanite Shard");
+        assert_eq!(v(&doc, "/Key items/Slot 1/Item"), "Lift Chamber Key");
         assert!(doc.set("/Weapons/Slot 1/Item", Value::from("Dagger")).is_err(), "worn");
         doc.set("/Weapons/Slot 1/Level", Value::from(10)).unwrap();
         doc.set("/Items/Slot 2/Quantity", Value::from(99)).unwrap();
         assert!(doc.set("/Items/Slot 2/Quantity", Value::from(100)).is_err());
+        doc.set("/Items/Slot 3/Quantity", Value::from(99)).unwrap();
+        assert_eq!(v(&doc, "/Items/Slot 3/Quantity"), 20, "no more Firebombs than that");
+        assert!(doc.set("/Items/Slot 5/Item", Value::from("Firebomb")).is_err(), "the flask stays");
+        assert!(doc.set("/Key items/Slot 1/Item", Value::from("Cell Key")).is_err(), "key items stay");
         // A new weapon in the reserved slots (0x780 - 64 - 32 = 1824).
         doc.set("/Weapons/Slot 1825/Item", Value::from("Dagger")).unwrap();
         doc.set("/Weapons/Slot 1825/Infusion", Value::from("Sharp")).unwrap();
         assert!(doc.set("/Weapons/Slot 1825/Level", Value::from(11)).is_err());
         doc.set("/Weapons/Slot 1825/Level", Value::from(10)).unwrap();
+        doc.set("/Weapons/Slot 1826/Item", Value::from("Talisman")).unwrap();
+        doc.set("/Weapons/Slot 1826/Level", Value::from(10)).unwrap();
+        assert_eq!(v(&doc, "/Weapons/Slot 1826/Level"), 10, "no infusions, but plain titanite");
+        // Attributes move the level and the bars.
+        doc.set("/Attributes/Vigor", Value::from(27)).unwrap();
+        assert_eq!((v(&doc, "/Status/Max HP"), v(&doc, "/Status/HP")), (Value::from(1000), Value::from(1000)));
+        // Flasks and spells.
+        assert!(doc.set("/Flasks/Estus Flask uses", Value::from(15)).is_err(), "the flasks share 15");
+        doc.set("/Flasks/Estus Flask uses", Value::from(14)).unwrap();
+        doc.set("/Flasks/Flask level", Value::from(10)).unwrap();
+        assert_eq!(v(&doc, "/Items/Slot 6/Item"), "Ashen Estus Flask +10");
+        assert!(doc.set("/Attuned spells/Slot 1", Value::from("Soul Stream")).is_err(), "not carried");
+        assert!(doc.set("/Attuned spells/Slot 2", Value::from("Soul Arrow")).is_err(), "one slot at Attunement 10");
+        doc.set("/Attuned spells/Slot 1", Value::from("Soul Arrow")).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.len(), d.len());
         assert_eq!(&out[out.len() - 13..], &d[d.len() - 13..], "the slot's last bytes stay");
         let back = parse(&out).unwrap();
         assert_eq!(back.view, doc.view);
-        assert_eq!(super::find_ds3(&out), Some(base + 52), "the item table grew by one weapon");
+        assert_eq!(super::find_ds3(&out), Some(base + 104), "the item table grew by two weapons");
+        let moved = base + 104;
+        for (pair, off, len) in [(0x10, 0, 104), (0x18, 0, 104), (0x28, 104, 0), (0x30, 104, 0), (0x38, 104, 0), (0x58, 104, 0)] {
+            assert_eq!([u32_at(&out, pair), u32_at(&out, pair + 4)], [u32_at(&d, pair) + off, u32_at(&d, pair + 4) + len], "section {pair:#x}");
+        }
+        let entry = |i: usize| (0..4).map(|k| u32_at(&out, moved + 0x2E8 + i * 16 + k * 4)).collect::<Vec<u32>>();
+        assert_eq!(entry(1824)[..3], [0x8080_0001, 1_000_210, 1], "its handle is its place in the item table");
+        assert_eq!(entry(1824)[3] & 0xFFF, 0x80 + 1824);
+        assert_eq!([u32_at(&out, 0x70 + 60 + 8), u32_at(&out, 0x70 + 60 + 16)], [50, 1], "a Dagger's durability");
+        assert_eq!(u32_at(&out, moved + 0x2E8 + 0x8808), 0x80 + 1825, "the highest index in use");
+        assert_eq!(u32_at(&out, moved + 0x2E4), 6 + 2);
+        for at in worn_ids(&out, moved) {
+            assert_eq!(u32_at(&out, at), 2_010_010, "both copies of the worn weapon's id");
+        }
+        assert_eq!(out[moved + 0x6F], 10);
+        assert_eq!([entry(4)[1], entry(5)[1]], [0x4000_00AB, 0x4000_00D2], "a filled and an empty flask");
+        // Taking the weapons out again gives the table its old length.
+        let mut doc = back;
+        for i in [1825, 1826] {
+            doc.set(&format!("/Weapons/Slot {i}/Item"), Value::from(sekiro_inv::EMPTY)).unwrap();
+        }
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(parse(&out).unwrap().view, doc.view);
+        assert_eq!(out[0x10..0x60], d[0x10..0x60], "the sections are where they were");
+        assert_eq!(out[0x70 + 60..base - 0x34], d[0x70 + 60..base - 0x34]);
     }
 
     #[test]
@@ -1096,7 +1186,7 @@ mod tests {
 
     #[test]
     fn dark_souls_3_flags_name_and_cycle() {
-        use crate::fmt::ds3_inv::tests::with_table;
+        use crate::fmt::ds3_inv::tests::{cycle_at, flags_at, with_table};
         let mut d = vec![0u8; DS3_SLOT];
         let base = with_table(&mut d, &[]);
         for (i, v) in [12u32, 10, 11, 13, 12, 9, 9, 7].iter().enumerate() {
@@ -1105,42 +1195,43 @@ mod tests {
         put32(&mut d, base + 0x28, 15);
         put32(&mut d, base + 0x2C, 9);
         put_name(&mut d, base + 0x44, "Ash");
-        let l = ds3_inv::layout(&d, base).expect("the flags are inside the slot");
-        d[l.new_game_plus] = 2;
-        // Iudex Gundyr's byte holds other bits too; High Wall's bonfires are a 16-bit value, Road of Sacrifices only half set.
-        d[l.flags + 23254] = 0xFF;
-        d[l.flags + 3953..l.flags + 3955].copy_from_slice(&0xEC40u16.to_le_bytes());
-        d[l.flags + 11633..l.flags + 11635].copy_from_slice(&0x0080u16.to_le_bytes());
+        let (flags, cycle) = (flags_at(&d), cycle_at(&d));
+        // Iudex Gundyr's byte (flags 14000800 to 807) holds other bits too.
+        let gundyr = flags + 18 * 1280 + 100 + 3;
+        d[gundyr] = 0xFF;
+        // The High Wall's first bonfire, lit through its second flag.
+        let wall = flags + 3 * 1280 + 2;
+        d[wall] = 0x40;
         let mut doc = parse(&d).unwrap();
-        assert_eq!(doc.view.pointer("/Character/New Game+ cycle").unwrap(), 2);
-        assert_eq!(doc.view.pointer("/Bosses defeated/Iudex Gundyr").unwrap(), true);
-        assert_eq!(doc.view.pointer("/Bosses defeated/Vordt of the Boreal Valley").unwrap(), false);
-        assert_eq!(doc.view.pointer("/Bonfires/High Wall of Lothric").unwrap(), true);
-        assert_eq!(doc.view.pointer("/Bonfires/Road of Sacrifices").unwrap(), false);
+        let v = |doc: &TreeDoc, p: &str| doc.view.pointer(p).cloned().unwrap_or(Value::Null);
+        assert_eq!(v(&doc, "/Character/New Game+ cycle"), 0);
+        assert_eq!(v(&doc, "/Bosses defeated/Iudex Gundyr"), true);
+        assert_eq!(v(&doc, "/Bosses defeated/Vordt of the Boreal Valley"), false);
+        assert_eq!(v(&doc, "/Bonfires/High Wall of Lothric"), true);
+        assert_eq!(v(&doc, "/Bonfires/High Wall of Lothric: Tower on the Wall"), false);
+        assert_eq!(v(&doc, "/Gestures/Beckon"), false);
         doc.set("/Bosses defeated/Iudex Gundyr", Value::from(false)).unwrap();
         doc.set("/Bosses defeated/Vordt of the Boreal Valley", Value::from(true)).unwrap();
-        doc.set("/Bonfires/Road of Sacrifices", Value::from(true)).unwrap();
+        doc.set("/Bonfires/High Wall of Lothric: Tower on the Wall", Value::from(true)).unwrap();
         doc.set("/Bonfires/High Wall of Lothric", Value::from(false)).unwrap();
-        assert!(doc.set("/Bonfires/Road of Sacrifices", Value::from("yes")).is_err());
+        doc.set("/Gestures/Praise the Sun", Value::from(true)).unwrap();
+        assert!(doc.set("/Bonfires/High Wall of Lothric", Value::from("yes")).is_err());
         doc.set("/Character/New Game+ cycle", Value::from(5)).unwrap();
         assert!(doc.set("/Character/New Game+ cycle", Value::from(8)).is_err());
         doc.set("/Character/Name", Value::from("Maiden \u{00C9}lise")).unwrap();
         assert!(doc.set("/Character/Name", Value::from("")).is_err());
         assert!(doc.set("/Character/Name", Value::from("12345678901234567")).is_err());
         let out = doc.to_bytes().unwrap();
-        assert_eq!(out[l.flags + 23254], 0x1F, "only the boss's own bits are cleared");
-        assert_eq!(out[l.flags + 4054], 0xC0);
-        assert_eq!(u16_at(&out, l.flags + 11633), 0xFF80);
-        assert_eq!(u16_at(&out, l.flags + 3953), 0);
-        assert_eq!(out[l.new_game_plus], 5);
-        assert_eq!(out[l.new_game_plus + 1], 0);
+        assert_eq!(out[gundyr], 0x1F, "only the boss's own bits are cleared");
+        assert_eq!(out[flags + 3 * 1280 + 103], 0xC0);
+        assert_eq!([out[wall], out[wall + 1]], [0, 0x04]);
+        assert_eq!([out[cycle], out[flags + 5]], [5, 0x01], "the cycle and flag 55 instead of 50");
         let back = parse(&out).unwrap();
-        assert_eq!(back.view.pointer("/Character/Name").unwrap(), "Maiden \u{00C9}lise");
+        assert_eq!(v(&back, "/Character/Name"), "Maiden \u{00C9}lise");
         assert_eq!(back.view, doc.view);
         // A cycle that isn't a number a game could hold is not trusted.
-        d[l.new_game_plus] = 200;
-        d[l.new_game_plus + 1] = 1;
-        assert!(parse(&d).unwrap().view.pointer("/Character/New Game+ cycle").is_none());
+        d[cycle] = 200;
+        assert_eq!(v(&parse(&d).unwrap(), "/Character/New Game+ cycle"), Value::Null);
     }
 
     #[test]
@@ -1301,17 +1392,30 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), sekiro_slot(t));
     }
 
-    /// Real slots dumped by `bughunt::dump_fromsoft_slots` (SAVE_EDITOR_SLOTS = folder).
+    /// Real slots dumped by `bughunt::dump_fromsoft_slots` (SAVE_EDITOR_SLOTS = folder). With
+    /// SAVE_EDITOR_EDITS (a JSON object of pointers and values) each is also edited and
+    /// written next to itself as `.edited`.
     #[test]
     #[ignore]
     fn real_slots() {
         let dir = std::env::var("SAVE_EDITOR_SLOTS").expect("SAVE_EDITOR_SLOTS");
         for e in std::fs::read_dir(dir).unwrap().flatten() {
             let d = std::fs::read(e.path()).unwrap();
-            if let Ok(doc) = parse(&d) {
+            let Ok(mut doc) = parse(&d) else { continue };
+            assert_eq!(doc.to_bytes().unwrap(), d, "unchanged slot must round-trip");
+            let Ok(edits) = std::env::var("SAVE_EDITOR_EDITS") else {
                 println!("{}: {}\n  {}", e.file_name().to_string_lossy(), doc.kind_name, doc.view);
-                assert_eq!(doc.to_bytes().unwrap(), d, "unchanged slot must round-trip");
+                continue;
+            };
+            let edits: Map<String, Value> = serde_json::from_str(&edits).unwrap();
+            for (p, v) in edits {
+                if let Err(why) = doc.set(&p, v) {
+                    println!("{}: {p}: {why}", e.file_name().to_string_lossy());
+                }
             }
+            let out = doc.to_bytes().unwrap();
+            assert_eq!(parse(&out).unwrap().view, doc.view, "saving reads back exactly what's on screen");
+            std::fs::write(e.path().with_extension("edited"), out).unwrap();
         }
     }
 }

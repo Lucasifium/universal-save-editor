@@ -36722,9 +36722,6 @@ Unlock base game bonfires
 Unlock DLC bonfires
 = Odblokuj ogniska z DLC
 
-A ticked area has all its bonfires lit, so you can warp to them. Areas marked (DLC) need the DLC. An area with only some bonfires lit shows unticked.
-= Zaznaczony obszar ma zapalone wszystkie ogniska, więc możesz się do nich przenieść. Obszary oznaczone (DLC) wymagają DLC. Obszar z zapalonymi tylko niektórymi ogniskami jest pokazany jako niezaznaczony.
-
 A ticked boss is marked defeated: the fight is gone and its rewards and story steps don't happen, so quests that wait for a boss can get stuck. Unticking brings the boss back to fight again.
 = Zaznaczony boss jest oznaczony jako pokonany: walka znika, nie otrzymasz nagród ani kroków fabuły, więc zadania czekające na bossa mogą utknąć. Odznaczenie przywraca bossa do ponownej walki.
 
@@ -40419,3 +40416,57 @@ Learn
 
 Learn ability
 = Naucz umiejętności
+
+Estus Flasks
+= Butelki Estusa
+
+Estus Flask uses
+= Użycia butelki Estusa
+
+Ashen Estus Flask uses
+= Użycia popielnej butelki Estusa
+
+Flask level
+= Poziom butelek
+
+The two flasks share up to 15 uses. A new number counts from your next rest at a bonfire. Both flasks have the same level, up to +10.
+= Obie butelki dzielą się maksymalnie 15 użyciami. Nowa liczba działa od następnego odpoczynku przy ognisku. Obie butelki mają ten sam poziom, najwyżej +10.
+
+Attuned spells
+= Dostrojone zaklęcia
+
+Attunement slot {0}
+= Miejsce na zaklęcie {0}
+
+Your Attunement is too low to attune a spell. Raise it to get the first slot.
+= Twój Attunement jest za niski, by dostroić zaklęcie. Podnieś go, aby dostać pierwsze miejsce.
+
+Pick from the spells you carry. Your Attunement decides how many slots you have. A spell stays in your items while it is attuned.
+= Wybierz spośród zaklęć, które masz przy sobie. Attunement decyduje o liczbie miejsc. Dostrojone zaklęcie pozostaje w przedmiotach.
+
+A ticked bonfire is lit, so you can warp to it. Areas marked (DLC) need the DLC.
+= Zaznaczone ognisko jest zapalone, więc możesz się do niego przenieść. Obszary oznaczone (DLC) wymagają DLC.
+
+A ticked gesture is unlocked, so you can pick it in the gesture menu.
+= Zaznaczony gest jest odblokowany, więc możesz go wybrać w menu gestów.
+
+Unlock every gesture
+= Odblokuj wszystkie gesty
+
+Items, Key items, Storage, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's level and infusion, or pick something for one of the empty slots at the end to add it.
+= Przedmioty, Przedmioty fabularne, Magazyn, Broń, Pancerze i Pierścienie pokazują, co masz: zmień przedmiot lub jego ilość, poziom i infuzję broni albo wybierz coś dla jednego z pustych miejsc na końcu, aby to dodać.
+
+Soul level, HP, FP and Stamina are worked out from your attributes.
+= Poziom duszy, PZ, PS i wytrzymałość wynikają z atrybutów.
+
+The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
+= Ekran wczytywania pokazuje stary poziom, dopóki nie zapiszesz w grze. Zamknij grę przed zapisaniem. Użyj Narzędzia › Otwórz inny plik z tego archiwum, aby wybrać inne miejsce postaci.
+
+Rings
+= Pierścienie
+
+Talismans
+= Talizmany
+
+Ashes of War
+= Popioły wojny

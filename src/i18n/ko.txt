@@ -36722,9 +36722,6 @@ Unlock base game bonfires
 Unlock DLC bonfires
 = DLC 화톳불 해금
 
-A ticked area has all its bonfires lit, so you can warp to them. Areas marked (DLC) need the DLC. An area with only some bonfires lit shows unticked.
-= 체크한 지역은 모든 화톳불이 켜진 상태가 되어 그곳으로 이동할 수 있습니다. (DLC)로 표시된 지역은 DLC가 필요합니다. 일부 화톳불만 켜진 지역은 체크 해제로 표시됩니다.
-
 A ticked boss is marked defeated: the fight is gone and its rewards and story steps don't happen, so quests that wait for a boss can get stuck. Unticking brings the boss back to fight again.
 = 체크한 보스는 처치한 것으로 표시됩니다. 전투가 사라지고 보상과 스토리 진행도 일어나지 않으므로, 보스를 기다리는 퀘스트가 막힐 수 있습니다. 체크를 해제하면 보스가 돌아와 다시 싸울 수 있습니다.
 
@@ -40421,3 +40418,57 @@ Learn
 
 Learn ability
 = 능력 습득
+
+Estus Flasks
+= 에스트 병
+
+Estus Flask uses
+= 에스트 병 사용 횟수
+
+Ashen Estus Flask uses
+= 재의 에스트 병 사용 횟수
+
+Flask level
+= 병 강화 단계
+
+The two flasks share up to 15 uses. A new number counts from your next rest at a bonfire. Both flasks have the same level, up to +10.
+= 두 병의 사용 횟수는 합쳐서 최대 15회입니다. 바꾼 횟수는 다음에 화톳불에서 쉴 때부터 적용됩니다. 두 병의 강화 단계는 같으며 최대 +10입니다.
+
+Attuned spells
+= 기억한 마법
+
+Attunement slot {0}
+= 기억 슬롯 {0}
+
+Your Attunement is too low to attune a spell. Raise it to get the first slot.
+= Attunement가 낮아 마법을 기억할 수 없습니다. 올리면 첫 번째 슬롯이 열립니다.
+
+Pick from the spells you carry. Your Attunement decides how many slots you have. A spell stays in your items while it is attuned.
+= 소지한 마법 중에서 고르세요. 슬롯 수는 Attunement에 따라 정해집니다. 기억한 마법은 아이템에 남아 있습니다.
+
+A ticked bonfire is lit, so you can warp to it. Areas marked (DLC) need the DLC.
+= 체크한 화톳불은 켜진 상태가 되어 그곳으로 이동할 수 있습니다. (DLC)로 표시된 지역은 DLC가 필요합니다.
+
+A ticked gesture is unlocked, so you can pick it in the gesture menu.
+= 체크한 제스처는 해금되어 제스처 메뉴에서 고를 수 있습니다.
+
+Unlock every gesture
+= 모든 제스처 해금
+
+Items, Key items, Storage, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's level and infusion, or pick something for one of the empty slots at the end to add it.
+= 아이템, 핵심 아이템, 보관함, 무기, 방어구, 반지에 가진 것이 나옵니다. 아이템이나 수량, 무기의 강화 단계와 주입을 바꾸거나, 끝에 있는 빈 슬롯에서 골라 추가하세요.
+
+Soul level, HP, FP and Stamina are worked out from your attributes.
+= 영혼 레벨, HP, FP, 스태미나는 능력치에서 계산됩니다.
+
+The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
+= 게임 안에서 저장하기 전까지 로딩 화면에는 이전 레벨이 표시됩니다. 저장하기 전에 게임을 닫으세요. 다른 캐릭터 슬롯을 고르려면 도구 › 이 아카이브의 다른 파일 열기를 사용하세요.
+
+Rings
+= 반지
+
+Talismans
+= 탈리스만
+
+Ashes of War
+= 전회의 재

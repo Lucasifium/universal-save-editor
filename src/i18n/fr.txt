@@ -36727,9 +36727,6 @@ Unlock base game bonfires
 Unlock DLC bonfires
 = Débloquer les feux de camp du DLC
 
-A ticked area has all its bonfires lit, so you can warp to them. Areas marked (DLC) need the DLC. An area with only some bonfires lit shows unticked.
-= Une zone cochée a tous ses feux de camp allumés, vous pouvez donc vous y téléporter. Les zones marquées (DLC) nécessitent le DLC. Une zone dont seuls certains feux de camp sont allumés apparaît décochée.
-
 A ticked boss is marked defeated: the fight is gone and its rewards and story steps don't happen, so quests that wait for a boss can get stuck. Unticking brings the boss back to fight again.
 = Un boss coché est marqué comme vaincu : le combat disparaît, ses récompenses et les étapes de l'histoire n'ont pas lieu, si bien que les quêtes qui attendent un boss peuvent rester bloquées. Décocher le boss le fait revenir pour le combattre à nouveau.
 
@@ -40424,3 +40421,57 @@ Learn
 
 Learn ability
 = Apprendre une capacité
+
+Estus Flasks
+= Fioles d'Estus
+
+Estus Flask uses
+= Utilisations de la fiole d'Estus
+
+Ashen Estus Flask uses
+= Utilisations de la fiole d'Estus cendrée
+
+Flask level
+= Niveau des fioles
+
+The two flasks share up to 15 uses. A new number counts from your next rest at a bonfire. Both flasks have the same level, up to +10.
+= Les deux fioles se partagent jusqu'à 15 utilisations. Un nouveau nombre compte à partir de votre prochain repos à un feu de camp. Les deux fioles ont le même niveau, jusqu'à +10.
+
+Attuned spells
+= Sorts harmonisés
+
+Attunement slot {0}
+= Emplacement de sort {0}
+
+Your Attunement is too low to attune a spell. Raise it to get the first slot.
+= Votre Harmonie est trop faible pour harmoniser un sort. Augmentez-la pour obtenir le premier emplacement.
+
+Pick from the spells you carry. Your Attunement decides how many slots you have. A spell stays in your items while it is attuned.
+= Choisissez parmi les sorts que vous portez. Votre Harmonie détermine le nombre d'emplacements. Un sort reste dans vos objets tant qu'il est harmonisé.
+
+A ticked bonfire is lit, so you can warp to it. Areas marked (DLC) need the DLC.
+= Un feu de camp coché est allumé, vous pouvez donc vous y téléporter. Les zones marquées (DLC) nécessitent le DLC.
+
+A ticked gesture is unlocked, so you can pick it in the gesture menu.
+= Un geste coché est débloqué, vous pouvez donc le choisir dans le menu des gestes.
+
+Unlock every gesture
+= Débloquer tous les gestes
+
+Items, Key items, Storage, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's level and infusion, or pick something for one of the empty slots at the end to add it.
+= Objets, Objets clés, Stockage, Armes, Armure et Anneaux listent ce que vous avez : changez un objet ou sa quantité, le niveau et l'infusion d'une arme, ou choisissez quelque chose pour un des emplacements vides à la fin pour l'ajouter.
+
+Soul level, HP, FP and Stamina are worked out from your attributes.
+= Le niveau d'âme, les PV, les PC et l'endurance sont calculés à partir de vos attributs.
+
+The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
+= L'écran de chargement affiche l'ancien niveau jusqu'à ce que vous sauvegardiez en jeu. Fermez le jeu avant d'enregistrer. Utilisez Outils › Ouvrir un autre fichier de cette archive pour choisir un autre emplacement de personnage.
+
+Rings
+= Anneaux
+
+Talismans
+= Talismans
+
+Ashes of War
+= Cendres de guerre
