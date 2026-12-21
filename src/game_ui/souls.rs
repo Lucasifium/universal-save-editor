@@ -1,5 +1,5 @@
 //! Dark Souls: what lies beyond the shared character sheet and inventory (`fromsoft`):
-//! the flasks, attuned spells, bonfires, bosses and gestures.
+//! the flasks, attuned spells, covenants, bonfires, bosses and gestures.
 
 use super::{panel, quick_button, tabs, Game, GameCtx};
 use crate::i18n::{tr, trf};
@@ -11,6 +11,8 @@ use serde_json::Value;
 pub(super) fn show(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
     flasks(ui, cx);
     spells(ui, cx);
+    covenants(ui, cx);
+    kindling(ui, cx);
     progress(g, ui, cx);
 }
 
@@ -32,6 +34,10 @@ fn flasks(ui: &mut Ui, cx: &mut GameCtx) {
     }
     panel(ui, "Estus Flasks", |ui| {
         grid(ui, cx, "flasks", 100.0, &rows);
+        if rows.len() == 1 {
+            ui.weak(tr("The Estus Flask goes up to +7. A higher level restores more HP."));
+            return;
+        }
         ui.weak(tr("The two flasks share up to 15 uses. A new number counts from your next rest at a bonfire. Both flasks have the same level, up to +10."));
     });
 }
@@ -53,11 +59,47 @@ fn spells(ui: &mut Ui, cx: &mut GameCtx) {
     });
 }
 
+/// The covenant and what was offered to each.
+fn covenants(ui: &mut Ui, cx: &mut GameCtx) {
+    let Some(Value::Object(m)) = cx.get("/Covenants").cloned() else { return };
+    panel(ui, "Covenants", |ui| {
+        grid(ui, cx, "covenant", 200.0, &[("Covenant".into(), "/Covenants/Covenant".into())]);
+        ui.add_space(6.0);
+        ui.label(RichText::new(tr("Offerings")).strong());
+        let rows: Vec<(String, String)> = m.keys().filter(|k| *k != "Covenant").map(|k| (k.clone(), format!("/Covenants/{}", pointer_escape(k)))).collect();
+        grid(ui, cx, "offerings", 100.0, &rows);
+        ui.weak(tr("What you have offered to each covenant decides your rank in it. Rewards for a rank are still given by the covenant in the game."));
+    });
+}
+
+/// Bonfires that are lit, and how far each is kindled.
+fn kindling(ui: &mut Ui, cx: &mut GameCtx) {
+    let Some(Value::Object(m)) = cx.get("/Bonfires kindled").cloned() else { return };
+    panel(ui, "Bonfires", |ui| {
+        let rows: Vec<(String, String)> = m.keys().map(|k| (k.clone(), format!("/Bonfires kindled/{}", pointer_escape(k)))).collect();
+        if quick_button(ui, tr("Kindle every lit bonfire"), tr("Each one gives 20 Estus.")) {
+            for (_, p) in &rows {
+                cx.set(p, Value::from(3));
+            }
+        }
+        egui::ScrollArea::vertical().show_list(ui, "souls_kindling", 320.0, |ui| grid(ui, cx, "kindling", 100.0, &rows));
+        ui.weak(tr("The bonfires you have lit in the maps you have been to. 0 is lit (5 Estus) and 3 is kindled as far as it goes (20 Estus)."));
+    });
+}
+
 /// What a list's ticks mean, and its buttons: (label, hover text, which entries).
 struct List {
     key: &'static str,
     note: &'static str,
     buttons: Vec<(&'static str, &'static str, fn(&str) -> bool)>,
+}
+
+fn bosses() -> List {
+    List {
+        key: "Bosses defeated",
+        note: tr("A ticked boss is marked defeated: the fight is gone and its rewards and story steps don't happen, so quests that wait for a boss can get stuck. Unticking brings the boss back to fight again."),
+        buttons: vec![(tr("Mark every boss defeated"), tr("Bosses marked defeated stay gone; their rewards aren't given."), |_| true)],
+    }
 }
 
 fn lists(g: Game) -> Vec<List> {
@@ -70,13 +112,10 @@ fn lists(g: Game) -> Vec<List> {
                 note: tr("A ticked bonfire is lit, so you can warp to it. Areas marked (DLC) need the DLC."),
                 buttons: vec![(tr("Unlock base game bonfires"), "", base), (tr("Unlock DLC bonfires"), tr("Only useful if you own the DLC"), dlc)],
             },
-            List {
-                key: "Bosses defeated",
-                note: tr("A ticked boss is marked defeated: the fight is gone and its rewards and story steps don't happen, so quests that wait for a boss can get stuck. Unticking brings the boss back to fight again."),
-                buttons: vec![(tr("Mark every boss defeated"), tr("Bosses marked defeated stay gone; their rewards aren't given."), |_| true)],
-            },
+            bosses(),
             List { key: "Gestures", note: tr("A ticked gesture is unlocked, so you can pick it in the gesture menu."), buttons: vec![(tr("Unlock every gesture"), "", |_| true)] },
         ],
+        Game::DarkSouls1 => vec![bosses()],
         _ => vec![],
     }
 }

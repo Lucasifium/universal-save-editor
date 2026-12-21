@@ -40475,3 +40475,36 @@ Talismans
 
 Ashes of War
 = Cendres de guerre
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 13 characters.
+= Un nouveau nom apparaît en jeu une fois le personnage chargé puis sauvegardé ; la liste des personnages peut garder l'ancien d'ici là. Jusqu'à 13 caractères.
+
+Covenant
+= Serment
+
+Covenants
+= Serments
+
+Each one gives 20 Estus.
+= Chacun donne 20 Estus.
+
+Kindle every lit bonfire
+= Embraser tous les feux de camp allumés
+
+The Estus Flask goes up to +7. A higher level restores more HP.
+= La fiole d'Estus va jusqu'à +7. Un niveau plus élevé rend plus de PV.
+
+The bonfires you have lit in the maps you have been to. 0 is lit (5 Estus) and 3 is kindled as far as it goes (20 Estus).
+= Les feux de camp que vous avez allumés dans les zones visitées. 0 : allumé (5 Estus), 3 : embrasé au maximum (20 Estus).
+
+What you have offered to each covenant decides your rank in it. Rewards for a rank are still given by the covenant in the game.
+= Ce que vous avez offert à chaque serment détermine votre rang. Les récompenses d'un rang sont toujours remises par le serment en jeu.
+
+Worked out from your attributes.
+= Calculé à partir de vos attributs.
+
+Soul level, HP and Stamina are worked out from your attributes.
+= Le niveau d'âme, les PV et l'endurance sont calculés à partir de vos attributs.
+
+Items, Key items, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
+= Objets, Objets clés, Armes, Armure et Anneaux listent ce que vous avez : changez un objet ou sa quantité, le niveau d'une arme ou d'une armure, l'infusion d'une arme, ou choisissez quelque chose pour un des emplacements vides à la fin pour l'ajouter.

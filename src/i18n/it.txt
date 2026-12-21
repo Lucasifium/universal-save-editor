@@ -40473,3 +40473,36 @@ Talismans
 
 Ashes of War
 = Ceneri di guerra
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 13 characters.
+= Un nuovo nome compare nel gioco dopo aver caricato e salvato il personaggio; fino ad allora l'elenco dei personaggi può mostrare il vecchio. Fino a 13 caratteri.
+
+Covenant
+= Patto
+
+Covenants
+= Patti
+
+Each one gives 20 Estus.
+= Ognuno dà 20 Estus.
+
+Kindle every lit bonfire
+= Ravviva tutti i falò accesi
+
+The Estus Flask goes up to +7. A higher level restores more HP.
+= La fiaschetta Estus arriva a +7. Un livello più alto ripristina più PS.
+
+The bonfires you have lit in the maps you have been to. 0 is lit (5 Estus) and 3 is kindled as far as it goes (20 Estus).
+= I falò che hai acceso nelle mappe visitate. 0 è acceso (5 Estus) e 3 è ravvivato al massimo (20 Estus).
+
+What you have offered to each covenant decides your rank in it. Rewards for a rank are still given by the covenant in the game.
+= Ciò che hai offerto a ogni patto decide il tuo rango. Le ricompense di un rango le dà sempre il patto nel gioco.
+
+Worked out from your attributes.
+= Ricavato dagli attributi.
+
+Soul level, HP and Stamina are worked out from your attributes.
+= Livello anima, PS e vigore vengono ricavati dagli attributi.
+
+Items, Key items, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
+= Oggetti, Oggetti chiave, Armi, Armature e Anelli elencano ciò che hai: cambia un oggetto o la sua quantità, il livello di un'arma o di un'armatura, l'infusione di un'arma, o scegli qualcosa per uno degli slot vuoti in fondo per aggiungerlo.

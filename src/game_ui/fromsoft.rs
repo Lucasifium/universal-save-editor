@@ -185,12 +185,16 @@ pub fn show(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
                     }
                 }
                 ui.add_space(4.0);
-                ui.weak(tr("Worked out by the game from your attributes when it loads."));
-                if matches!(g, Game::EldenRing | Game::DarkSouls3) && cx.get("/Character/Name").is_some() {
+                ui.weak(if g == Game::EldenRing { tr("Worked out by the game from your attributes when it loads.") } else { tr("Worked out from your attributes.") });
+                if matches!(g, Game::EldenRing | Game::DarkSouls3 | Game::DarkSouls1) && cx.get("/Character/Name").is_some() {
                     ui.add_space(8.0);
                     let rows: Vec<(&str, &str)> = [("Name", "/Character/Name"), (tr("New Game+ cycle"), "/Character/New Game+ cycle"), (tr("Scadutree Blessing"), "/Character/Scadutree Blessing"), (tr("Revered Spirit Ash Blessing"), "/Character/Revered Spirit Ash Blessing")].into_iter().filter(|(_, p)| cx.get(p).is_some()).collect();
                     egui_grid(ui, cx, &rows);
-                    ui.weak(tr("A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 16 characters."));
+                    ui.weak(if g == Game::DarkSouls1 {
+                        tr("A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 13 characters.")
+                    } else {
+                        tr("A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 16 characters.")
+                    });
                     if cx.get("/Character/Scadutree Blessing").is_some() {
                         ui.weak(tr("Blessing levels from Shadow of the Erdtree: Scadutree Blessing up to 20 and Revered Spirit Ash Blessing up to 10. They only matter if you own the DLC."));
                     }

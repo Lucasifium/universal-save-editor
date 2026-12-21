@@ -40519,3 +40519,36 @@ Talismans
 
 Ashes of War
 = 战灰
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 13 characters.
+= 新名字在你载入并保存角色后显示在游戏中；在此之前角色列表可能仍显示旧名字。最多 13 个字符。
+
+Covenant
+= 誓约
+
+Covenants
+= 所有誓约
+
+Each one gives 20 Estus.
+= 每个篝火补充 20 次原素瓶。
+
+Kindle every lit bonfire
+= 将所有已点燃的篝火传火
+
+The Estus Flask goes up to +7. A higher level restores more HP.
+= 原素瓶最高 +7。等级越高，恢复的 HP 越多。
+
+The bonfires you have lit in the maps you have been to. 0 is lit (5 Estus) and 3 is kindled as far as it goes (20 Estus).
+= 你在去过的地图中点燃的篝火。0 表示已点燃（原素瓶 5 次），3 表示传火到最高（原素瓶 20 次）。
+
+What you have offered to each covenant decides your rank in it. Rewards for a rank are still given by the covenant in the game.
+= 向各誓约献上的数量决定你在其中的等级。等级奖励仍由游戏中的誓约发放。
+
+Worked out from your attributes.
+= 由属性得出。
+
+Soul level, HP and Stamina are worked out from your attributes.
+= 灵魂等级、HP 和耐力由属性得出。
+
+Items, Key items, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
+= 物品、关键物品、武器、防具和戒指列出你拥有的东西：可以更改物品或数量、武器和防具的强化等级、武器的灌注，也可以在末尾的空栏位中选择物品来添加。

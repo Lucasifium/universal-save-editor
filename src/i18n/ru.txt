@@ -40468,3 +40468,36 @@ Talismans
 
 Ashes of War
 = Пеплы войны
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 13 characters.
+= Новое имя появится в игре после загрузки и сохранения персонажа; до этого список персонажей может показывать старое. До 13 символов.
+
+Covenant
+= Ковенант
+
+Covenants
+= Ковенанты
+
+Each one gives 20 Estus.
+= Каждый даёт 20 эстуса.
+
+Kindle every lit bonfire
+= Разжечь все зажжённые костры
+
+The Estus Flask goes up to +7. A higher level restores more HP.
+= Фляга с эстусом улучшается до +7. Чем выше уровень, тем больше ОЗ она восстанавливает.
+
+The bonfires you have lit in the maps you have been to. 0 is lit (5 Estus) and 3 is kindled as far as it goes (20 Estus).
+= Костры, которые вы зажгли в посещённых местах. 0: зажжён (5 эстуса), 3: разожжён до предела (20 эстуса).
+
+What you have offered to each covenant decides your rank in it. Rewards for a rank are still given by the covenant in the game.
+= Ранг в ковенанте зависит от того, сколько вы ему поднесли. Награды за ранг по-прежнему выдаёт сам ковенант в игре.
+
+Worked out from your attributes.
+= Вычисляется из ваших характеристик.
+
+Soul level, HP and Stamina are worked out from your attributes.
+= Уровень души, ОЗ и выносливость вычисляются из ваших характеристик.
+
+Items, Key items, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
+= В разделах «Предметы», «Ключевые предметы», «Оружие», «Броня» и «Кольца» показано, что у вас есть: измените предмет или его количество, уровень оружия или брони, настой оружия или выберите что-нибудь для пустой ячейки в конце, чтобы добавить.

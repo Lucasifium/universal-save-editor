@@ -40469,3 +40469,36 @@ Talismans
 
 Ashes of War
 = Kriegsaschen
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 13 characters.
+= Ein neuer Name erscheint im Spiel, sobald du den Charakter lädst und speicherst; die Charakterliste kann bis dahin den alten zeigen. Bis zu 13 Zeichen.
+
+Covenant
+= Eid
+
+Covenants
+= Eide
+
+Each one gives 20 Estus.
+= Jedes gibt 20 Estus.
+
+Kindle every lit bonfire
+= Alle entzündeten Leuchtfeuer verstärken
+
+The Estus Flask goes up to +7. A higher level restores more HP.
+= Der Estus-Flakon geht bis +7. Eine höhere Stufe stellt mehr TP wieder her.
+
+The bonfires you have lit in the maps you have been to. 0 is lit (5 Estus) and 3 is kindled as far as it goes (20 Estus).
+= Die Leuchtfeuer, die du in den besuchten Gebieten entzündet hast. 0 heißt entzündet (5 Estus), 3 heißt voll verstärkt (20 Estus).
+
+What you have offered to each covenant decides your rank in it. Rewards for a rank are still given by the covenant in the game.
+= Was du einem Eid dargebracht hast, bestimmt deinen Rang darin. Die Belohnungen für einen Rang gibt weiterhin der Eid im Spiel.
+
+Worked out from your attributes.
+= Ergibt sich aus deinen Attributen.
+
+Soul level, HP and Stamina are worked out from your attributes.
+= Seelenlevel, TP und Ausdauer ergeben sich aus deinen Attributen.
+
+Items, Key items, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
+= Gegenstände, Schlüsselgegenstände, Waffen, Rüstung und Ringe zeigen, was du hast: Ändere einen Gegenstand oder seine Menge, die Stufe einer Waffe oder Rüstung, die Infusion einer Waffe, oder wähle etwas für einen der leeren Plätze am Ende, um es hinzuzufügen.

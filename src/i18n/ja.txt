@@ -40552,3 +40552,36 @@ Talismans
 
 Ashes of War
 = 戦灰
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 13 characters.
+= 新しい名前は、キャラクターを読み込んで保存するとゲーム内に反映されます。それまでキャラクター一覧には古い名前が残ることがあります。最大13文字。
+
+Covenant
+= 誓約
+
+Covenants
+= 誓約一覧
+
+Each one gives 20 Estus.
+= それぞれエストを20回分補充できます。
+
+Kindle every lit bonfire
+= 灯した篝火をすべて注ぎ火
+
+The Estus Flask goes up to +7. A higher level restores more HP.
+= エスト瓶は+7まで強化できます。段階が高いほどHPの回復量が増えます。
+
+The bonfires you have lit in the maps you have been to. 0 is lit (5 Estus) and 3 is kindled as far as it goes (20 Estus).
+= 訪れたマップで灯した篝火です。0は灯しただけの状態（エスト5回分）、3は注ぎ火を最大まで行った状態（エスト20回分）です。
+
+What you have offered to each covenant decides your rank in it. Rewards for a rank are still given by the covenant in the game.
+= 各誓約に捧げた数でランクが決まります。ランクの報酬は、これまでどおりゲーム内で誓約から受け取ります。
+
+Worked out from your attributes.
+= 能力値から計算されます。
+
+Soul level, HP and Stamina are worked out from your attributes.
+= ソウルレベル、HP、スタミナは能力値から計算されます。
+
+Items, Key items, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
+= アイテム、大事なもの、武器、防具、指輪に持ち物が並びます。アイテムや個数、武器と防具の強化段階、武器のインフュージョンを変えられます。末尾の空きスロットで何かを選ぶと追加されます。

@@ -40470,3 +40470,36 @@ Talismans
 
 Ashes of War
 = Popioły wojny
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 13 characters.
+= Nowe imię pojawi się w grze po wczytaniu i zapisaniu postaci; do tego czasu lista postaci może pokazywać stare. Do 13 znaków.
+
+Covenant
+= Przymierze
+
+Covenants
+= Przymierza
+
+Each one gives 20 Estus.
+= Każde daje 20 Estusa.
+
+Kindle every lit bonfire
+= Rozpal wszystkie zapalone ogniska
+
+The Estus Flask goes up to +7. A higher level restores more HP.
+= Butelka Estusa ma najwyżej poziom +7. Wyższy poziom przywraca więcej PZ.
+
+The bonfires you have lit in the maps you have been to. 0 is lit (5 Estus) and 3 is kindled as far as it goes (20 Estus).
+= Ogniska, które rozpalono na odwiedzonych mapach. 0 to ognisko zapalone (5 Estusa), a 3 rozpalone do końca (20 Estusa).
+
+What you have offered to each covenant decides your rank in it. Rewards for a rank are still given by the covenant in the game.
+= To, co ofiarowano przymierzu, decyduje o randze. Nagrody za rangę nadal daje przymierze w grze.
+
+Worked out from your attributes.
+= Wynika z atrybutów.
+
+Soul level, HP and Stamina are worked out from your attributes.
+= Poziom duszy, PZ i wytrzymałość wynikają z atrybutów.
+
+Items, Key items, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
+= Przedmioty, Przedmioty fabularne, Broń, Pancerze i Pierścienie pokazują, co masz: zmień przedmiot lub jego ilość, poziom broni lub pancerza, infuzję broni albo wybierz coś dla jednego z pustych miejsc na końcu, aby to dodać.

@@ -10,7 +10,7 @@
 //! (Dark Souls III / Elden Ring souls next to the name), alfizari's Dark Souls II and
 //! Sekiro editors (stat offsets). Items are in `sekiro_inv` and `er_inv`.
 
-use super::{ds1_inv, ds2_inv, ds3_inv, er_inv, sekiro_inv};
+use super::{ds1_inv, ds1_more, ds2_inv, ds3_inv, er_inv, sekiro_inv};
 
 /// A game's item lists (their leaves come after the numeric fields).
 #[derive(Clone, Debug)]
@@ -204,7 +204,7 @@ pub fn ptde_pad(d: &[u8]) -> Option<Vec<u8>> {
     if d.len() != DS1_SLOT - 12 {
         return None;
     }
-    // The first 8 bytes are not in the file; they mark the slot so no item list is read from it.
+    // The first 8 bytes are not in the file; they mark the slot, whose item list starts earlier.
     let mut p = b"PTDE\0\0\0\0".to_vec();
     p.extend_from_slice(d);
     p.extend_from_slice(&[0; 4]);
@@ -363,8 +363,10 @@ impl Backend for SlotBackend {
     }
 
     fn check_with(&self, leaf: usize, v: &Value, view: &Value) -> Result<(), String> {
-        if let Some(Inventory::DarkSouls3(i)) = self.inv(leaf) {
-            return i.check_with(leaf, v, view);
+        match self.inv(leaf) {
+            Some(Inventory::DarkSouls3(i)) => return i.check_with(leaf, v, view),
+            Some(Inventory::DarkSouls1(i)) => return i.check_with(leaf, v, view),
+            _ => {}
         }
         self.check(leaf, v)?;
         let (Some(rule), Some(n)) = (&self.level, v.as_i64()) else { return Ok(()) };
@@ -484,12 +486,13 @@ impl<'a> Builder<'a> {
         self.fields.len() - 1
     }
 
-    /// An editable text of up to `max` characters stored as UTF-16 in `width` bytes at `off`.
-    fn text(&mut self, sec: &str, key: &str, off: usize, width: usize, max: usize) {
-        let v = name_at(self.d, off).unwrap_or_default();
+    /// An editable text of up to `max` characters stored as UTF-16 in `width` bytes
+    /// at every offset in `offs`.
+    fn text(&mut self, sec: &str, key: &str, offs: &[usize], width: usize, max: usize) {
+        let v = name_at(self.d, offs[0]).unwrap_or_default();
         self.section(sec).insert(key.into(), Value::from(v));
         self.editable.insert(format!("/{sec}/{key}"), self.fields.len());
-        self.fields.push(Field { offs: vec![off], width, min: 0, max: max as i128, what: "Name", derived: false, text: true });
+        self.fields.push(Field { offs: offs.to_vec(), width, min: 0, max: max as i128, what: "Name", derived: false, text: true });
     }
 
     /// A bar shown under Status that follows an attribute; `at` is its current value, with the
@@ -540,7 +543,7 @@ fn pools(b: &mut Builder, pools: &[(&str, usize)]) {
 fn parse_er(d: &[u8]) -> Result<TreeDoc, String> {
     let base = find_er(d).ok_or("no Elden Ring character in this slot")?;
     let mut b = Builder::new(d);
-    b.text("Character", "Name", base + 0x60, 0x22, 16);
+    b.text("Character", "Name", &[base + 0x60], 0x22, 16);
     let class = d.get(base + 0x60 + 0x23).copied().unwrap_or(255) as usize;
     b.show("Character", "Starting class", ER_CLASSES.get(class).copied().unwrap_or("Unknown"));
     b.num("Character", "Level", &[base + 0x2C], 4, (1, 713), "Level");
@@ -582,7 +585,7 @@ fn souls_note(items: Option<&'static str>, worked_out: &'static str) -> String {
 fn parse_ds3(d: &[u8]) -> Result<TreeDoc, String> {
     let base = find_ds3(d).ok_or("no Dark Souls III character in this slot")?;
     let mut b = Builder::new(d);
-    b.text("Character", "Name", base + 0x44, 0x20, 16);
+    b.text("Character", "Name", &[base + 0x44], 0x20, 16);
     if let Some(class) = DS3_CLASSES.get(b.read(base + 0x6A, 1) as usize) {
         b.show("Character", "Starting class", *class);
     }
@@ -624,34 +627,31 @@ fn parse_ds2(d: &[u8]) -> Result<TreeDoc, String> {
     ))
 }
 
+/// Dark Souls: how much was offered to each covenant (one byte each).
+const DS1_OFFERINGS: usize = 0x13D;
+
 fn parse_ds1(d: &[u8]) -> Result<TreeDoc, String> {
+    use crate::i18n::tx;
     let class = ds1_class(d).ok_or("no Dark Souls character in this slot")?;
     let mut b = Builder::new(d);
-    b.show("Character", "Name", name_at(d, 0xF8).unwrap_or_default());
+    // Remastered keeps the name twice; what follows it is left as it is.
+    let twice = name_at(d, 0xF8) == name_at(d, 0x17C);
+    b.text("Character", "Name", if twice { &[0xF8, 0x17C] } else { &[0xF8] }, 28, 13);
     b.show("Character", "Starting class", DS1_CLASSES[class]);
     b.num("Character", "Soul level", &[0xE0], 2, (1, 713), "Soul level");
     b.num("Character", "Souls", &[0xE4], 4, CURRENCY, "Souls");
     b.num("Character", "Humanity", &[0xD4], 1, (0, 99), "Humanity");
     let attrs: Vec<usize> = DS1_ATTRS.iter().map(|(a, o)| b.num("Attributes", a, &[*o], 1, ATTR, "Attributes")).collect();
-    pools(&mut b, &[("HP", 0x64), ("Stamina", 0x80)]);
-    let ptde = d.starts_with(b"PTDE");
-    if !ptde {
-        b.inv = ds1_inv::build(d, b.fields.len(), &mut b.root, &mut b.editable).map(Inventory::DarkSouls1);
+    b.bar("HP", "Vitality", 0x64, souls_stats::ds1_hp);
+    b.bar("Stamina", "Endurance", 0x80, souls_stats::ds1_stamina);
+    for (i, name) in ds1_more::COVENANTS[3..].iter().enumerate() {
+        b.num("Covenants", name, &[DS1_OFFERINGS + i], 1, (0, 99), "Offerings");
     }
-    Ok(b.finish(
-        Game::DarkSouls1,
-        Some(("Character", "Soul level", DS1_LEVEL_MINUS[class] as u64)),
-        attrs,
-        if ptde {
-            "Prepare to Die Edition: the name, soul level, souls, humanity and attributes are edited (soul level is worked out from your attributes, and HP and Stamina from those when the game loads); the item list of this edition is not read yet. \
-             Close the game before saving. Use Tools \u{203A} Open another file in this archive to pick another character slot."
-        } else {
-            "Items, Key items, Weapons, Armor and Rings list what you have: change an item or its quantity (up to 99), \
-             a weapon's level (up to +5, or more if it's there already), or pick something for one of the empty slots at the end to add it. \
-             Soul level is worked out from your attributes, and HP and Stamina from those when the game loads. \
-             Close the game before saving. Use Tools \u{203A} Open another file in this archive to pick another character slot."
-        },
-    ))
+    let ptde = d.starts_with(b"PTDE");
+    b.inv = ds1_inv::build(d, ptde, b.fields.len(), &mut b.root, &mut b.editable).map(Inventory::DarkSouls1);
+    let items = tx("Items, Key items, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.");
+    let note = souls_note(b.inv.is_some().then_some(items), tx("Soul level, HP and Stamina are worked out from your attributes."));
+    Ok(b.finish(Game::DarkSouls1, Some(("Character", "Soul level", DS1_LEVEL_MINUS[class] as u64)), attrs, &note))
 }
 
 fn parse_sekiro(d: &[u8]) -> Result<TreeDoc, String> {
@@ -1117,18 +1117,22 @@ mod tests {
         assert_eq!(v(&doc, "/Attributes/Endurance"), 10);
         doc.set("/Attributes/Vitality", Value::from(14)).unwrap();
         doc.set("/Items/Slot 66/Quantity", Value::from(99)).unwrap();
-        doc.set("/Weapons/Slot 65/Level", Value::from(6)).unwrap();
-        assert_eq!(v(&doc, "/Weapons/Slot 65/Level"), 5, "+5 at most here");
-        doc.set("/Weapons/Slot 65/Level", Value::from(5)).unwrap();
+        assert!(doc.set("/Weapons/Slot 65/Level", Value::from(16)).is_err());
+        doc.set("/Weapons/Slot 65/Level", Value::from(12)).unwrap();
+        // An infusion goes up to a level of its own.
+        doc.set("/Weapons/Slot 65/Infusion", Value::from("Lightning")).unwrap();
+        assert_eq!(v(&doc, "/Weapons/Slot 65/Level"), 5);
+        doc.set("/Weapons/Slot 65/Infusion", Value::from("Normal")).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(parse(&out).unwrap().view, doc.view);
         assert_eq!(out[0xA8], 20);
         assert_eq!(u32_at(&out, 0x360 + 64 * 28 + 4), 201_005);
         assert_eq!(u32_at(&out, 0x304 + 4), 201_005, "the equipped copy follows");
+        assert_eq!(out[0x169], 5, "the best weapon level reached");
         assert!(doc.set("/Weapons/Slot 65/Item", Value::from("Dagger")).is_err(), "equipped");
         assert!(doc.set("/Items/Slot 66/Item", Value::from("(empty)")).is_err(), "not one of the slots for new items");
 
-        // Adding: a second Longsword (copies the first's sort key and durability), a ring,
+        // Adding: a second Longsword (with the game's own menu place and durability), a ring,
         // armor and a material, in the slots kept for new items.
         let mut doc = parse(&out).unwrap();
         assert_eq!(counts(&out), (2, 0, 65));
@@ -1137,6 +1141,8 @@ mod tests {
         assert_eq!(v(&doc, "/Weapons/Slot 1953/Infusion"), "Normal");
         doc.set("/Rings/Slot 1905/Item", Value::from("Havel's Ring")).unwrap();
         doc.set("/Armor/Slot 1921/Item", Value::from("Catarina Helm")).unwrap();
+        doc.set("/Armor/Slot 1921/Level", Value::from(7)).unwrap();
+        assert_eq!(v(&doc, "/Armor/Slot 1921/Level"), 5, "twinkling titanite armor stops at +5");
         doc.set("/Items/Slot 1985/Item", Value::from("Green Titanite Shard")).unwrap();
         doc.set("/Items/Slot 1985/Quantity", Value::from(12)).unwrap();
         assert!(!doc.choices("/Items/Slot 1986/Item").unwrap().contains(&"Titanite Shard".to_string()), "already carried");
@@ -1144,8 +1150,8 @@ mod tests {
         assert_eq!(parse(&added).unwrap().view, doc.view, "saving reads back what's on screen");
         assert_eq!(counts(&added), (6, 0, 1984));
         let e = |d: &[u8], slot: usize| (0..7).map(|k| u32_at(d, 0x360 + slot * 28 + k * 4)).collect::<Vec<u32>>();
-        assert_eq!(e(&added, 1952), vec![0, 201_004, 1, (7 << 12) | 1952, 1, 200, 0]);
-        assert_eq!(e(&added, 1984)[..5], [4 << 28, 1020, 12, 1984, 1]);
+        assert_eq!(e(&added, 1952), vec![0, 201_004, 1, (11100 << 12) | 1952, 1, 200, 0]);
+        assert_eq!([e(&added, 1984)[..3].to_vec(), vec![e(&added, 1984)[3] & 0xFFF, e(&added, 1984)[4]]].concat(), [4 << 28, 1020, 12, 1984, 1]);
         assert_eq!(e(&added, 1904)[..2], [2 << 28, 100]);
 
         // Removing what was added.
@@ -1157,6 +1163,108 @@ mod tests {
         assert_eq!(parse(&removed).unwrap().view, doc.view);
         assert_eq!(counts(&removed).0, 2);
         assert_eq!(e(&removed, 1952)[4], 0, "unused again");
+    }
+
+    /// The flags of a Dark Souls slot follow a record that isn't at a fixed place.
+    fn ds1_flags(d: &mut [u8]) -> usize {
+        let at = 0x1F000;
+        d[at..at + 10].copy_from_slice(&[0xFF, 0xFF, 0xFF, 0xFF, 1, 2, 3, 0, 0, 8]);
+        at + 13
+    }
+
+    #[test]
+    fn dark_souls_1_progress() {
+        use crate::fmt::ds1_inv::tests::{add, blank, equip};
+        let mut d = vec![0u8; DS1_SLOT];
+        blank(&mut d);
+        for ((_, o), v) in DS1_ATTRS.iter().zip([14u8, 10, 10, 11, 11, 10, 9, 11]) {
+            d[*o] = v;
+        }
+        d[0x11E] = 1;
+        d[0xE0] = 5;
+        for (o, v) in [(0x64, 659), (0x68, 659), (0x6C, 659), (0x80, 91), (0x84, 91), (0x88, 91)] {
+            put32(&mut d, o, v);
+        }
+        put_name(&mut d, 0xF8, "Oscar");
+        put_name(&mut d, 0x17C, "Oscar");
+        add(&mut d, 64, 4, 203, 1); // Estus Flask +1, filled
+        equip(&mut d, 64);
+        let flags = ds1_flags(&mut d);
+        put32(&mut d, flags - 0xC13, 1);
+        // Firelink Shrine, lit; the Undead Burg one, never lit.
+        let fire = flags + 0x17000;
+        for (i, (id, state)) in [(1_021_960, 10), (1_011_962, 0)].into_iter().enumerate() {
+            put32(&mut d, fire + i * 16, 11);
+            put32(&mut d, fire + i * 16 + 4, id);
+            put32(&mut d, fire + i * 16 + 8, state);
+        }
+        d[fire + 14] = 1;
+        // Quelaag is flag 9, the Taurus Demon 11010901.
+        let (quelaag, taurus) = (flags + 2, flags + 0x500 + 2 * 0x500 + 128 + 900 / 32 * 4 + 3);
+        d[quelaag] = 0x40 | 0x01;
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        let v = |doc: &TreeDoc, p: &str| doc.view.pointer(p).cloned().unwrap_or(Value::Null);
+        assert_eq!(v(&doc, "/Character/New Game+ cycle"), 1);
+        assert_eq!(v(&doc, "/Flasks/Flask level"), 1);
+        assert_eq!(v(&doc, "/Bosses defeated/Chaos Witch Quelaag"), true);
+        assert_eq!(v(&doc, "/Bosses defeated/Taurus Demon"), false);
+        assert_eq!(v(&doc, "/Bonfires kindled/Firelink Shrine"), 0);
+        assert_eq!(v(&doc, "/Bonfires kindled/Undead Burg"), Value::Null, "only lit bonfires are listed");
+        assert_eq!(v(&doc, "/Covenants/Covenant"), "None");
+        assert!(doc.set("/Character/Name", Value::from("Fourteen chars")).is_err());
+        doc.set("/Character/Name", Value::from("Solaire")).unwrap();
+        doc.set("/Character/New Game+ cycle", Value::from(6)).unwrap();
+        assert!(doc.set("/Character/New Game+ cycle", Value::from(7)).is_err());
+        doc.set("/Flasks/Flask level", Value::from(3)).unwrap();
+        assert_eq!(v(&doc, "/Items/Slot 65/Item"), "Estus Flask+3", "the item follows");
+        assert!(!doc.editable.contains_key("/Items/Slot 65/Item"), "only through its level");
+        doc.set("/Bonfires kindled/Firelink Shrine", Value::from(3)).unwrap();
+        doc.set("/Bosses defeated/Chaos Witch Quelaag", Value::from(false)).unwrap();
+        doc.set("/Bosses defeated/Taurus Demon", Value::from(true)).unwrap();
+        doc.set("/Covenants/Covenant", Value::from("Warrior of Sunlight")).unwrap();
+        doc.set("/Covenants/Warrior of Sunlight", Value::from(10)).unwrap();
+        doc.set("/Attributes/Vitality", Value::from(30)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        let back = parse(&out).unwrap();
+        assert_eq!(back.view, doc.view);
+        assert_eq!(out[0xF8..0x114], out[0x17C..0x198], "both copies of the name");
+        assert_eq!(u32_at(&out, flags - 0xC13), 6);
+        assert_eq!([u32_at(&out, 0x360 + 64 * 28 + 4), u32_at(&out, 0x304 + 4)], [207, 207]);
+        assert_eq!([out[fire + 8], out[fire + 14]], [40, 4]);
+        assert_eq!(out[quelaag], 0x01, "only the boss's own bit is cleared");
+        assert_eq!(out[taurus], 0x04);
+        assert_eq!([out[0x163], out[0x13D]], [3, 10]);
+        assert_eq!([0x64, 0x68, 0x6C].map(|o| u32_at(&out, o)), [souls_stats::ds1_hp(30); 3]);
+        // Two such records, or none: nothing that depends on the flags is offered.
+        let mut twice = d.clone();
+        twice[0x1E100..0x1E10A].copy_from_slice(&[0xFF, 0xFF, 0xFF, 0xFF, 1, 2, 3, 0, 0, 8]);
+        assert_eq!(v(&parse(&twice).unwrap(), "/Bosses defeated"), Value::Null);
+    }
+
+    #[test]
+    fn prepare_to_die_items() {
+        use crate::fmt::ds1_inv::tests::{add, blank};
+        let mut d = vec![0u8; DS1_SLOT];
+        blank(&mut d);
+        add(&mut d, 64, 0, 201_003, 1);
+        // The same list lies 0x88 bytes earlier, in a slot marked as this edition's.
+        d.copy_within(0x298.., 0x298 - 0x88);
+        for ((_, o), v) in DS1_ATTRS.iter().zip([14u8, 10, 10, 11, 11, 10, 9, 11]) {
+            d[*o] = v;
+        }
+        d[0x11E] = 1;
+        d[0xE0] = 5;
+        put_name(&mut d, 0xF8, "Oscar");
+        d[..8].copy_from_slice(b"PTDE\0\0\0\0");
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Weapons/Slot 65/Level", Value::from(15)).unwrap();
+        doc.set("/Rings/Slot 1905/Item", Value::from("Havel's Ring")).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(parse(&out).unwrap().view, doc.view);
+        assert_eq!(u32_at(&out, 0x360 - 0x88 + 64 * 28 + 4), 201_015);
+        assert_eq!([u32_at(&out, 0x354 - 0x88), u32_at(&out, 0xE360 - 0x88)], [2, 1904]);
+        assert_eq!(out[0x169], d[0x169], "Remastered only");
     }
 
     #[test]

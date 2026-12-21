@@ -138,9 +138,11 @@ pub fn known_goods(game: &str) -> std::collections::HashSet<&'static str> {
     t.iter().map(|g| g.1).collect()
 }
 pub mod ds2_inv;
-pub mod ds1_inv;
+mod ds1_data;
+mod ds1_inv;
 mod ds2_items;
 mod ds1_items;
+pub mod ds1_more;
 mod ds3_data;
 mod ds3_flags;
 mod ds3_items;

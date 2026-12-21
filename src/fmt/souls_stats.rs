@@ -41,6 +41,31 @@ pub fn ds3_stamina(endurance: u32) -> u32 {
     }
 }
 
+/// Dark Souls: max HP by Vitality from 1. The tables are from er-save-manager 1.7.0 (MIT,
+/// Copyright (c) 2026 Hapfel).
+#[rustfmt::skip]
+const DS1_HP: [u16; 99] = [
+    400, 415, 433, 451, 471, 490, 511, 531, 552, 573, 594, 616, 638, 659, 682, 698, 719, 742, 767, 793,
+    821, 849, 878, 908, 938, 970, 1001, 1034, 1066, 1100, 1123, 1147, 1170, 1193, 1216, 1239, 1261, 1283, 1304, 1325,
+    1346, 1366, 1386, 1405, 1424, 1442, 1458, 1474, 1489, 1500, 1508, 1517, 1526, 1535, 1544, 1553, 1562, 1571, 1580, 1588,
+    1597, 1606, 1615, 1623, 1632, 1641, 1649, 1658, 1666, 1675, 1683, 1692, 1700, 1709, 1717, 1725, 1734, 1742, 1750, 1758,
+    1767, 1775, 1783, 1791, 1799, 1807, 1814, 1822, 1830, 1837, 1845, 1852, 1860, 1867, 1874, 1881, 1888, 1894, 1900,
+];
+/// Dark Souls: stamina by Endurance from 1 to 40, where it stops.
+#[rustfmt::skip]
+const DS1_STAMINA: [u8; 40] = [
+    80, 81, 82, 83, 84, 86, 87, 88, 90, 91, 93, 95, 97, 98, 100, 102, 104, 106, 108, 110,
+    112, 115, 117, 119, 121, 124, 126, 129, 131, 133, 136, 139, 141, 144, 146, 149, 152, 154, 157, 160,
+];
+
+pub fn ds1_hp(vitality: u32) -> u32 {
+    u32::from(DS1_HP[vitality.clamp(1, 99) as usize - 1])
+}
+
+pub fn ds1_stamina(endurance: u32) -> u32 {
+    u32::from(DS1_STAMINA[endurance.clamp(1, 40) as usize - 1])
+}
+
 /// A bar: current, highest and base value (u32 each) and the attribute that sets the base.
 #[derive(Clone, Debug)]
 pub struct Bar {
@@ -95,6 +120,14 @@ mod tests {
             assert_eq!(ds3_stamina(level), stamina, "Endurance {level}");
         }
         assert_eq!((ds3_hp(1), ds3_hp(99), ds3_fp(99), ds3_stamina(1)), (300, 1400, 450, 83));
+    }
+
+    #[test]
+    fn dark_souls_1_bars() {
+        for (level, hp) in [(1, 400), (14, 659), (30, 1100), (50, 1500), (99, 1900)] {
+            assert_eq!(ds1_hp(level), hp, "Vitality {level}");
+        }
+        assert_eq!((ds1_stamina(1), ds1_stamina(40), ds1_stamina(99)), (80, 160, 160));
     }
 
     #[test]
