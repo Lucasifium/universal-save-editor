@@ -3,7 +3,7 @@ tab = "Hunter"
 accent = [200, 140, 60]
 kind = "RE Engine save"
 markers = ["/**/_BasicData/HunterPoint", "/**/_BasicData/Money", "/**/_Item/_BoxItem"]
-subtitle = '''data001Slot.bin from Steam\userdata\<account>\2246340\remote\win64_save (opened with your Steam account and encrypted again on save). Each hunter's zenny, Guild Points and Hunter Rank points, and the items in each hunter's item box. Hunter Rank follows from the points when the game loads. Close the game and turn Steam Cloud off for the game first.'''
+subtitle = '''data001Slot.bin from Steam\userdata\<account>\2246340\remote\win64_save (opened with your Steam account and encrypted again on save). Each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box, item pouch and decorations. Hunter Rank follows from the points when the game loads. Close the game and turn Steam Cloud off for the game first.'''
 
 [[tables]]
 title = "Hunters"

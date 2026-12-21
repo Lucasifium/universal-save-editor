@@ -537,10 +537,15 @@ impl TreeDoc {
         self.editable.get(ptr).map_or(0, |&l| self.backend.linked(l))
     }
 
+    /// Can the value at `ptr` change the file's layout (a list that takes or loses entries)?
+    pub fn reshapes(&self, ptr: &str) -> bool {
+        self.editable.get(ptr).is_some_and(|&leaf| self.backend.reshapes(leaf))
+    }
+
     /// Has an edit that changes the file's layout been made?
     pub fn reshaped(&self) -> bool {
         match self.changed_pointers() {
-            Some(changed) => changed.iter().any(|ptr| self.editable.get(ptr).is_some_and(|&leaf| self.backend.reshapes(leaf))),
+            Some(changed) => changed.iter().any(|ptr| self.reshapes(ptr)),
             None => self.editable.nodes().any(|(n, leaf)| self.backend.reshapes(leaf) && self.editable.look_up(&self.view, n) != self.editable.look_up(&self.original, n)),
         }
     }

@@ -9,11 +9,12 @@
 //!
 //! Ported with credit: the Blowfish layer, the SHA-1 signature and the slot offsets from
 //! MHW-Save-Editor by AsteriskAmpersand and contributors (GPL-3.0). Item names are from
-//! mhw-save-editor by Emanem (GPL-3.0).
+//! mhw-save-editor by Emanem (GPL-3.0), carry limits from the MHW-Save-Editor item list.
 //!
-//! The screen edits zenny, research points and the counts in the item, ammo, material and
-//! decoration boxes. Everything is patched in the decrypted bytes and encrypted again, so a
-//! save written without changes is the same file.
+//! The screen edits zenny, research points, the counts in the item, ammo, material and
+//! decoration boxes, and the counts in the item and ammo pouches up to each item's carry limit.
+//! Everything is patched in the decrypted bytes and encrypted again, so a save written without
+//! changes is the same file.
 
 use crate::tree::{int_in, Backend, TreeDoc};
 use blowfish::cipher::generic_array::GenericArray;
@@ -32,7 +33,7 @@ const BASE_SLOT: usize = 0x3004DC;
 const BASE_SLOT_SIZE: usize = 0xF6110;
 const STEAM_ID: usize = 0x28;
 const MAX_MONEY: i128 = 99_999_999;
-const MAX_BOX: i128 = 9999;
+const MAX_BOX: u32 = 9999;
 
 fn bf() -> blowfish::BlowfishLE {
     blowfish::BlowfishLE::new_from_slice(KEY).expect("fixed key length is valid")
@@ -107,15 +108,16 @@ pub fn encrypt(plain: &[u8]) -> Result<Vec<u8>, String> {
 
 // ---- tree ----
 
-fn names() -> &'static HashMap<u32, &'static str> {
-    static N: OnceLock<HashMap<u32, &'static str>> = OnceLock::new();
+/// Per item id: how many a pouch carries, and the name.
+fn items() -> &'static HashMap<u32, (u32, &'static str)> {
+    static N: OnceLock<HashMap<u32, (u32, &'static str)>> = OnceLock::new();
     N.get_or_init(|| {
         include_str!("data/mhw_items.tsv")
             .lines()
             .filter(|l| !l.starts_with('#'))
             .filter_map(|l| {
-                let (id, name) = l.split_once('\t')?;
-                Some((id.parse().ok()?, name))
+                let mut f = l.split('\t');
+                Some((f.next()?.parse().ok()?, (f.next()?.parse().ok()?, f.next()?)))
             })
             .collect()
     })
@@ -124,7 +126,8 @@ fn names() -> &'static HashMap<u32, &'static str> {
 #[derive(Clone, Copy, Debug)]
 enum Field {
     Money,
-    Count,
+    /// A stack in a box or a pouch, up to this many.
+    Count(u32),
 }
 
 #[derive(Clone, Debug)]
@@ -164,8 +167,8 @@ impl Backend for MhwBackend {
 fn range(f: Field) -> (i128, i128) {
     match f {
         Field::Money => (0, MAX_MONEY),
-        // A stack the box holds; 0 would leave an id with nothing, so the least is 1.
-        Field::Count => (1, MAX_BOX),
+        // 0 would leave an id with nothing, so the least is 1.
+        Field::Count(most) => (1, i128::from(most)),
     }
 }
 
@@ -184,8 +187,9 @@ impl Build<'_> {
         }
     }
 
-    /// `count` (id, amount) pairs at `off`; only the filled ones are listed.
-    fn items(&mut self, o: &mut Map<String, Value>, ptr: &str, key: &str, off: usize, count: usize, edit: bool) {
+    /// `count` (id, amount) pairs at `off`; only the filled ones are listed. A box holds up to
+    /// `MAX_BOX` of anything, a pouch up to the item's carry limit.
+    fn items(&mut self, o: &mut Map<String, Value>, ptr: &str, key: &str, off: usize, count: usize, pouch: bool) {
         let mut arr = vec![];
         let base = crate::tree::child(ptr, key);
         for i in 0..count {
@@ -194,10 +198,12 @@ impl Build<'_> {
             if id == 0 || n == 0 {
                 continue;
             }
-            let item = names().get(&id).map_or_else(|| json!(id.to_string()), |s| json!(s));
-            if edit {
+            let known = items().get(&id);
+            let item = known.map_or_else(|| json!(id.to_string()), |i| json!(i.1));
+            let most = if pouch { known.map(|i| i.0) } else { Some(MAX_BOX) };
+            if let Some(most) = most.filter(|&m| m > 1) {
                 self.editable.insert(format!("{base}/{}/Count", arr.len()), self.leaves.len());
-                self.leaves.push((at + 4, Field::Count));
+                self.leaves.push((at + 4, Field::Count(most)));
             }
             arr.push(json!({"Item": item, "Id": id, "Count": n}));
         }
@@ -240,17 +246,17 @@ pub fn parse(raw: &[u8]) -> Result<TreeDoc, String> {
         for (k, off, edit) in rows {
             b.num(&mut o, &ptr, k, s + off, edit);
         }
-        // (pouch, ammo pouch, item box, ammo box, material box, decoration box): offset, slots
+        // (pouch, ammo pouch, item box, ammo box, material box, decoration box): offset, slots, pouch
         let lists: [(&str, usize, usize, bool); 6] = [
-            ("Item pouch", s + 0xa2c79, 24, false),
-            ("Ammo pouch", s + 0xa2d39, 16, false),
-            ("Item box", s + 0xa2ed9, 200, true),
-            ("Ammo box", s + 0xa3519, 200, true),
-            ("Material box", s + 0xa3b59, 800, true),
-            ("Decoration box", s + 0xa5459, 200, true),
+            ("Item pouch", s + 0xa2c79, 24, true),
+            ("Ammo pouch", s + 0xa2d39, 16, true),
+            ("Item box", s + 0xa2ed9, 200, false),
+            ("Ammo box", s + 0xa3519, 200, false),
+            ("Material box", s + 0xa3b59, 800, false),
+            ("Decoration box", s + 0xa5459, 200, false),
         ];
-        for (k, off, count, edit) in lists {
-            b.items(&mut o, &ptr, k, off, count, edit);
+        for (k, off, count, pouch) in lists {
+            b.items(&mut o, &ptr, k, off, count, pouch);
         }
         hunters.push(Value::Object(o));
     }
@@ -286,6 +292,10 @@ mod tests {
         d[items + 4..items + 8].copy_from_slice(&10u32.to_le_bytes());
         d[items + 8..items + 12].copy_from_slice(&5000u32.to_le_bytes());
         d[items + 12..items + 16].copy_from_slice(&3u32.to_le_bytes());
+        // Mega Potion x3 in the item pouch
+        let pouch = s + 0xa2c79;
+        d[pouch..pouch + 4].copy_from_slice(&2u32.to_le_bytes());
+        d[pouch + 4..pouch + 8].copy_from_slice(&3u32.to_le_bytes());
         d
     }
 
@@ -302,9 +312,11 @@ mod tests {
         assert_eq!(v.pointer("/Hunters/0/Item box/0/Item").unwrap(), "Potion");
         assert_eq!(v.pointer("/Hunters/0/Item box/1/Item").unwrap(), "5000");
         assert!(v.pointer("/Hunters/1/Zenny").is_none());
-        assert!(!doc.editable.contains_key("/Hunters/0/Hunter rank") && !doc.editable.contains_key("/Hunters/0/Item pouch/0/Count"));
+        assert!(!doc.editable.contains_key("/Hunters/0/Hunter rank"));
         assert!(doc.set("/Hunters/0/Zenny", json!(100_000_000)).is_err());
         assert!(doc.set("/Hunters/0/Item box/0/Count", json!(0)).is_err());
+        assert!(doc.set("/Hunters/0/Item pouch/0/Count", json!(11)).is_err());
+        doc.set("/Hunters/0/Item pouch/0/Count", json!(10)).unwrap();
         doc.set("/Hunters/0/Zenny", json!(99_999_999)).unwrap();
         doc.set("/Hunters/0/Research points", json!(1)).unwrap();
         doc.set("/Hunters/0/Item box/0/Count", json!(9999)).unwrap();
@@ -313,6 +325,7 @@ mod tests {
         let back = parse(&out).unwrap();
         assert_eq!(back.view.pointer("/Hunters/0/Zenny").unwrap(), 99_999_999);
         assert_eq!(back.view.pointer("/Hunters/0/Research points").unwrap(), 1);
+        assert_eq!(back.view.pointer("/Hunters/0/Item pouch/0/Count").unwrap(), 10);
         assert_eq!(back.view.pointer("/Hunters/0/Item box/0/Count").unwrap(), 9999);
         assert_eq!(back.view.pointer("/Hunters/0/Item box/1/Count").unwrap(), 3);
     }

@@ -125,7 +125,7 @@ pub(crate) fn edit_test_capped(raw: &[u8], opts: &Options, report: &mut Vec<Stri
         if !orphans.is_empty() {
             report.push(format!("EDITABLE FIELDS MISSING FROM VIEW: {orphans:?}"));
         }
-        let containers = t.editable.keys().filter(|p| t.view.pointer(p).is_some_and(|v| v.is_object() || v.is_array())).count();
+        let containers = t.editable.keys().filter(|p| t.view.pointer(p).is_some_and(|v| v.is_object() || v.is_array()) && !t.reshapes(p)).count();
         if containers > 0 {
             report.push(format!("EDITABLE ENTRIES THAT ARE NOT VALUES: {containers}"));
         }

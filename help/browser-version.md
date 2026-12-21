@@ -18,4 +18,4 @@ After the first visit the page and the program are kept by the browser, so it al
 
 ## What it can't do
 
-It can't search your folders (*Find my game's saves*), keep backups the way the app does, or open SQLite saves and the saves of Palworld and Hogwarts Legacy. Japanese, Korean and Chinese names may show as boxes, because the page can't reach system fonts. Use the downloaded app for those.
+It can't search your folders (*Find my game's saves*), keep backups the way the app does, or open database saves (SQLite), Flash saves, or saves packed with a compression library that comes with a game, such as those of Palworld, Hogwarts Legacy, Atomic Heart and Deathloop. Japanese, Korean and Chinese names may show as boxes, because the page can't reach system fonts. Use the downloaded app for those.

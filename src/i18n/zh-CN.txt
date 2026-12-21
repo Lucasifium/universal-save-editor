@@ -1126,6 +1126,21 @@ Loyalty fills from 0 to 100, then the follower is ready to level up. A follower 
 Remove {0}
 = 移除{0}
 
+Poké Ball
+= 精灵球
+
+Turning this off leaves the Pokémon that is the head.
+= 关闭后会保留作为头部的宝可梦。
+
+Move
+= 招式
+
+PP Ups
+= PP提升剂
+
+Add a move
+= 添加招式
+
 Add a trait…
 = 添加特质…
 
@@ -8634,9 +8649,6 @@ Moves
 Moves, dream nail and travel
 = 招式、梦之钉与旅行
 
-Moves: {0}
-= 招式:{0}
-
 Moxie XP
 = Moxie 经验
 
@@ -12107,6 +12119,12 @@ Untrained skills aren't written in the save, so they can't be raised here (spend
 
 Up to 999 of each item. Items you don't have yet can't be added here.
 = 每种物品最多999个。尚未拥有的物品无法在此添加。
+
+Item to add
+= 要添加的物品
+
+Up to 999 of each item.
+= 每种物品最多999个。
 
 Upgrade count
 = 升级数量
@@ -17706,9 +17724,6 @@ EVs in all: {0} of 510
 Factions ({0})
 = 势力 ({0})
 
-Holds {0}
-= 携带 {0}
-
 How many are in each stack (items that don't stack are 1). Names are the item's record (folder: file name).
 = 每组的数量（不可堆叠的物品为 1）。名称为物品的记录（文件夹：文件名）。
 
@@ -17831,9 +17846,6 @@ east
 
 game version {0}
 = 游戏版本 {0}
-
-head #{0}, body #{1}
-= 头 #{0}，身体 #{1}
 
 holding the {0}
 = 手持{0}
@@ -28416,8 +28428,14 @@ Game screen: money, HP and Kiryu's five experience pools; decrypted, with its ch
 Game screen: money, camping supplies and each character's experience, attribute and talent points, attributes and skills. The save's zip is repacked; the rest of its data is kept. Checked on a public save
 = 游戏界面：金钱、露营补给，以及每位角色的经验、属性点和天赋点、属性和技能。存档的 zip 会被重新打包；其余数据保持不变。已在公开存档上检查
 
-Game screen: money, coins, Battle Points, badges and the difficulty; every Pokémon in the party and PC boxes (fusions shown with their head and body) with level and Exp. kept in step, nature, shiny, happiness, IVs and EVs, and stats worked out again with the game's own formula; and how many of each item is in the bag. Checked on real saves (game versions 5 and 6)
-= 游戏界面：金钱、硬币、Battle Points、徽章和难度；队伍和 PC 箱子中的每只 Pokémon（融合体会显示其头部和身体），其等级和经验值会同步更新，另有性格、闪光、亲密度、个体值和努力值，属性值按游戏自身的公式重新计算；以及背包中每种物品的数量。已在真实存档（游戏版本 5 和 6）上检查
+%USERPROFILE%\Saved Games\<game> (newer ones %APPDATA%\<game>)
+= %USERPROFILE%\Saved Games\<game> (较新的 %APPDATA%\<game>)
+
+Game screen: money, coins and badges; every Pokémon in the party and PC boxes with its nickname, level, Exp. Points, happiness, IVs, EVs and PP; and how many of each item is in the bag. Works with fan games made with Pokémon Essentials that save to Game.rxdata, older versions included
+= 游戏界面：金钱、硬币和徽章；队伍和 PC 箱子中每只宝可梦的昵称、等级、经验值、亲密度、个体值、努力值和 PP；以及背包中每种物品的数量。适用于用 Pokémon Essentials 制作、存档为 Game.rxdata 的同人游戏，包括旧版本
+
+Game screen: money, coins, Battle Points, badges and the difficulty; every Pokémon in the party and PC boxes, with its species or the head and body of its fusion, nickname, level, nature, Ability, shiny, held item, moves, IVs and EVs, with the stats kept in step; and the bag, where you can change counts and add or remove items
+= 游戏界面：金钱、硬币、Battle Points、徽章和难度；队伍和 PC 箱子中的每只宝可梦，包括种类或融合体的头部和身体、昵称、等级、性格、特性、闪光、携带物品、招式、个体值和努力值，能力值会随之更新；以及背包，可修改数量、添加或移除物品
 
 Game screen: money, each ranger's level, XP, hit points, attributes, skills by name and unspent points, item quantities, fame and faction reputation; unpacked (LZF) and packed again on save.
 = 游戏界面：金钱、每位游侠的等级、XP、生命值、属性、按名称列出的技能和未分配点数、物品数量、名望和派系声望；会解包（LZF），并在保存时重新打包。
@@ -33457,6 +33475,24 @@ Game screen: red and gold orbs. The save is decrypted with the game's key and it
 = 游戏界面：红色和金色魔石。存档用游戏的密钥解密，保存时重新生成校验和；请离线编辑（游戏有在线功能）。已用公开存档检查
 
 # Monster Hunter: World
+Item pouch (hunter 1)
+= 随身物品袋（猎人 1）
+
+Ammo pouch (hunter 1)
+= 弹药袋（猎人 1）
+
+Item pouch (hunter 2)
+= 随身物品袋（猎人 2）
+
+Ammo pouch (hunter 2)
+= 弹药袋（猎人 2）
+
+Item pouch (hunter 3)
+= 随身物品袋（猎人 3）
+
+Ammo pouch (hunter 3)
+= 弹药袋（猎人 3）
+
 Ammo box (hunter 1)
 = 弹药箱（猎人 1）
 
@@ -33502,8 +33538,8 @@ Hunter 2
 Hunter 3
 = 猎人 3
 
-Game screen: each hunter's zenny and research points and the stacks in the item, ammo, material and decoration boxes, from SAVEDATA1000 (the encryption is undone and redone with the signature). Saves from before Iceborne only: saves written since Iceborne are not supported yet. Checked on a public save
-= 游戏界面：SAVEDATA1000 中每位猎人的金币和调查点数，以及道具、弹药、素材和装饰品箱中的数量（加密和签名会被解开并在保存时重新加上）。仅支持冰原之前的存档，冰原之后写入的存档暂不支持。已在公开存档上检查
+Game screen: each hunter's zenny and research points, the stacks in the item, ammo, material and decoration boxes, and the item and ammo pouches, from SAVEDATA1000. Only saves from before Iceborne open; saves written since Iceborne are not supported yet
+= 游戏界面：SAVEDATA1000 中每位猎人的金币和调查点数，道具、弹药、素材和装饰品箱中的数量，以及随身物品袋和弹药袋。仅能打开冰原之前的存档，冰原之后写入的存档暂不支持
 
 HR points
 = HR 点数
@@ -33514,8 +33550,8 @@ Hunter rank
 Zenny
 = 金币
 
-SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Iceborne (decrypted, then encrypted and signed again on save); saves written since Iceborne are not supported yet. The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999). Ranks, pouches, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
-= Steam\userdata\<account>\582010\remote 中的 SAVEDATA1000，冰原之前的存档（读取时解密，保存时重新加密并签名）；冰原之后写入的存档暂不支持。每位猎人的金币和调查点数，以及道具、弹药、素材和装饰品箱中的数量（1 到 9,999）。等级、道具袋、装备等留在树中。请先关闭游戏，并等 Steam 云同步完成，否则它可能放回自己的副本。在线时其他玩家能看到你的猎人，请使用游戏中可能获得的数值。
+SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Iceborne (decrypted, then encrypted and signed again on save); saves written since Iceborne are not supported yet. The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999) and in the item and ammo pouches (up to the carry limit). Ranks, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
+= Steam\userdata\<account>\582010\remote 中的 SAVEDATA1000，冰原之前的存档（读取时解密，保存时重新加密并签名）；冰原之后写入的存档暂不支持。每位猎人的金币和调查点数，以及道具、弹药、素材和装饰品箱中的数量（1 到 9,999），还有随身物品袋和弹药袋中的数量（不超过携带上限）。等级、装备等留在树中。请先关闭游戏，并等 Steam 云同步完成，否则它可能放回自己的副本。在线时其他玩家能看到你的猎人，请使用游戏中可能获得的数值。
 
 # 7 Days to Die
 <id>.ttp from %APPDATA%\\7DaysToDie\\Saves\\<world>\\<save>\\Player (on a server, in its Saves folder). The player level, unspent skill points and the five attributes (1 to 10), read from the progression block; checked on player files of versions 1.0 to 2.x (file versions 55 and 57). Perks, books, inventory and the rest stay in the Tree. Close the game or stop the server first; on servers that use EasyAntiCheat, change only your own worlds.
@@ -33525,8 +33561,11 @@ Game screen: the player level, unspent skill points and the five attributes from
 = 游戏界面：玩家 .ttp 文件中的玩家等级、未使用的技能点和五项属性（只读取并原地修改进度块，文件其余部分保持不变）。已在 1.0 到 2.x 版本的公开玩家文件上检查
 
 # Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
-data001Slot.bin from Steam\\userdata\\<account>\\2246340\\remote\\win64_save (opened with your Steam account and encrypted again on save). Each hunter's zenny, Guild Points and Hunter Rank points, and the items in each hunter's item box. Hunter Rank follows from the points when the game loads. Close the game and turn Steam Cloud off for the game first.
-= data001Slot.bin，位于 Steam\userdata\<account>\2246340\remote\win64_save（用你的 Steam 账户打开，保存时重新加密）。每位猎人的金钱（Zenny）、公会点数和猎人等级点数，以及每位猎人物品箱中的物品。猎人等级会在游戏读取时由点数决定。请先关闭游戏，并为该游戏关闭 Steam 云。
+Raises every crafting material in the item box to 9,999, the most the box holds of one item. Only materials already in the box are raised. Consumables, ammo, trade-in goods and collaboration items stay as they are.
+= 将物品箱中的每种制作素材提高到9,999，即单种物品的上限。只提高箱中已有的素材，消耗品、弹药、换金物品和联动物品保持不变。
+
+data001Slot.bin from Steam\\userdata\\<account>\\2246340\\remote\\win64_save (opened with your Steam account and encrypted again on save). Each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box, item pouch and decorations. Hunter Rank follows from the points when the game loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin，位于 Steam\userdata\<account>\2246340\remote\win64_save（用你的 Steam 账户打开，保存时重新加密）。每位猎人的金钱（Zenny）、公会点数和猎人等级点数，以及每位猎人的物品箱、随身物品袋和装饰品。猎人等级会在游戏读取时由点数决定。请先关闭游戏，并为该游戏关闭 Steam 云。
 
 Item box: hunter 1
 = 物品箱：猎人 1
@@ -33546,8 +33585,8 @@ Guild Points
 Hunter Rank points
 = 猎人等级点数
 
-data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box, the decoration box and the charms in the equipment box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
-= data001Slot.bin to data003Slot.bin（每个文件一位猎人），位于 Steam\userdata\<account>\1446780\remote\win64_save（用你的 Steam 账户打开，保存时重新加密）。金钱（Zenny）、炎火点数、猎人等级、大师等级和傀异研究等级及其点数，以及物品箱、装饰品箱和装备箱中的护石。高于任务进度已解锁上限的等级，会在游戏读取时被游戏降回。请先关闭游戏，并为该游戏关闭 Steam 云。
+data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box and pouch, armour upgrade levels, decorations and charms. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin to data003Slot.bin（每个文件一位猎人），位于 Steam\userdata\<account>\1446780\remote\win64_save（用你的 Steam 账户打开，保存时重新加密）。金钱（Zenny）、炎火点数、猎人等级、大师等级和傀异研究等级及其点数，以及物品箱和随身物品袋、防具强化等级、装饰品和护石。高于任务进度已解锁上限的等级，会在游戏读取时被游戏降回。请先关闭游戏，并为该游戏关闭 Steam 云。
 
 Kamura Points
 = 炎火点数
@@ -33588,11 +33627,11 @@ data000.bin (the last save) or data001Slot.bin (the inn save) from Steam\\userda
 Game screen: gold and Rift Crystals. Decrypted with your Steam account (plain and compressed saves) and encrypted again on save. Built from the game's field names; no public save to check it on yet
 = 游戏界面：金币和裂隙水晶。用你的 Steam 账户解密（普通和压缩存档），保存时重新加密。根据游戏的字段名制作；尚无公开存档可供核对
 
-Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box with item names, the decoration box (counts by name, add new decorations) and the charms in the equipment box (both skills and their levels, slots). Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save
-= 游戏界面：金钱（Zenny）、炎火点数、猎人等级、大师等级和傀异研究等级及其点数，以及带物品名的物品箱、装饰品箱（按名称的数量，添加新装饰品）和装备箱中的护石（两个技能及等级、镶嵌槽）。用你的 Steam 账户解密，保存时重新加密；2023 年更新之前未加密的存档也能打开。已在公开存档上核对
+Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box by name with items you can add and a Max crafting materials button, pouch counts, armour upgrade levels, the decoration box and the charms in the equipment box, which you can also add. Encrypted saves open with your Steam account; saves from before the 2023 update open without it
+= 游戏界面：金钱（Zenny）、炎火点数、猎人等级、大师等级和傀异研究等级及其点数，按名称列出的物品箱（可添加物品，并有制作素材全满按钮）、随身物品袋数量、防具强化等级、装饰品箱，以及装备箱中也可添加的护石。加密的存档用你的 Steam 账户打开，2023 年更新之前的存档可直接打开
 
-Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save
-= 游戏界面：每位猎人的金钱（Zenny）、公会点数和猎人等级点数，以及每位猎人带物品名的物品箱。用你的 Steam 账户解密，保存时重新加密。已在一个公开的模板存档上核对
+Game screen: each hunter's zenny, Guild Points and Hunter Rank points, the item box by name with items you can add, pouch counts, and the decorations each hunter owns, which you can also add. Encrypted saves open with your Steam account
+= 游戏界面：每位猎人的金钱（Zenny）、公会点数和猎人等级点数，按名称列出并可添加物品的物品箱、随身物品袋数量，以及每位猎人也可添加的装饰品。加密的存档用你的 Steam 账户打开
 
 Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save
 = 游戏界面：比塞塔、尖晶石以及手提箱中所有物品的数量，按名称显示（武器、弹药、草药、宝物、关键道具和挂饰）。用你的 Steam 账户解密，保存时重新加密（已用公开测试文件逐字节检查）。已用公开存档检查
@@ -40000,6 +40039,78 @@ Choose Remove to heal a condition completely (an injury, a disease, an addiction
 
 # src/game_ui/mhrise.rs
 
+Fill the pouch of hunter {0}
+= 补满猎人 {0} 的物品袋
+
+Item pouch of hunter {0} ({1})
+= 猎人 {0} 的随身物品袋 ({1})
+
+Decorations of hunter {0} ({1})
+= 猎人 {0} 的装饰品 ({1})
+
+Decorations ({0})
+= 装饰品 ({0})
+
+Set how many of each decoration the hunter owns, or add one that isn't there yet.
+= 设置猎人拥有的每种装饰品数量，或添加还没有的装饰品。
+
+The item box has no free slot left.
+= 物品箱没有空位了。
+
+Item to add
+= 要添加的物品
+
+Puts one of this item in the box. Set the count in the list afterwards.
+= 在箱中放入一个该物品，之后可在列表中设置数量。
+
+Sunbreak items can be added once the save has a Master Rank.
+= 存档拥有大师等级后才能添加“曙光”的物品。
+
+Item pouch ({0})
+= 随身物品袋 ({0})
+
+Fills every stack in the pouch to the most a hunter can carry of that item.
+= 将袋中每种物品补满到猎人可携带的上限。
+
+Fill the pouch
+= 补满物品袋
+
+Every stack is already full.
+= 所有物品都已补满。
+
+Carry limit
+= 携带上限
+
+The normal pouch and the ammo and coating pouch. Change what is in them in the game.
+= 普通物品袋以及弹药和瓶的袋子。袋中放什么请在游戏内更换。
+
+Armour ({0})
+= 防具 ({0})
+
+Raises every armour piece in the equipment box to its highest level. No zenny or armour spheres are spent.
+= 将装备箱中的每件防具升至最高等级，不消耗金钱和铠玉。
+
+Upgrade all armour
+= 强化全部防具
+
+e.g. helm
+= 例如 helm
+
+Highest level
+= 最高等级
+
+In the game the highest levels open up with your rank.
+= 游戏中，较高的等级会随猎人等级解锁。
+
+Add a charm
+= 添加护石
+
+Puts a rarity 7 charm with one skill in a free slot. Set its skills, levels and slots in the list.
+= 在空位放入一个带一个技能的稀有度7护石，之后可在列表中设置技能、等级和孔位。
+
+The equipment box has no free slot left.
+= 装备箱没有空位了。
+
 A skill's level goes from 1 to that skill's highest level. Slots read largest first (3-2-1 is one level 3, one level 2 and one level 1 slot) and can be changed only while no decoration is set in the charm.
 = 技能等级从 1 到该技能的最高等级。镶嵌槽按从大到小显示（3-2-1 表示 3 级、2 级、1 级槽各一个），只有护石上没有镶嵌装饰品时才能更改。
 
@@ -40767,6 +40878,27 @@ Learn
 
 Learn ability
 = 学习技能
+
+Pokémon fan game
+= 宝可梦同人游戏
+
+The save only keeps the number of each item. The names are in the game's own files.
+= 存档只保存每种物品的编号，名称在游戏自己的文件里。
+
+Pokémon number {0}
+= 宝可梦编号 {0}
+
+This Pokémon isn't one of the main games', or this game changed it, so its level isn't shown and its stats change when it next levels up.
+= 这只宝可梦不属于正作，或被这款游戏改动过，因此不显示等级，能力值会在下次升级时变化。
+
+This save is a database, which the browser version can't open. The downloaded app can.
+= 此存档是一个数据库，浏览器版无法打开。下载版可以打开。
+
+This is a Flash save (.sol), which the browser version can't open. The downloaded app can.
+= 这是 Flash 存档（.sol），浏览器版无法打开。下载版可以打开。
+
+This save is packed with a compression library that the browser version can't use. The downloaded app can open it when a game that has the library is installed (for example Sekiro or a Telltale game).
+= 此存档使用了浏览器版无法使用的压缩库。安装了带有该库的游戏（例如《只狼》或 Telltale 的游戏）时，下载版可以打开它。
 
 # src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
 
