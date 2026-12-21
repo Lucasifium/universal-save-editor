@@ -117,6 +117,11 @@ pub fn location() -> Option<&'static Path> {
 }
 
 /// Why Oodle data can't be opened here (shown to the player).
+#[cfg(target_arch = "wasm32")]
+pub const MISSING: &str = crate::i18n::tx("This save is packed with a compression library that the browser version can't use. The downloaded app can open it when a game that has the library is installed (for example Sekiro or a Telltale game).");
+
+/// Why Oodle data can't be opened here (shown to the player).
+#[cfg(not(target_arch = "wasm32"))]
 pub const MISSING: &str = crate::i18n::tx("This save is packed with a compression library that this program doesn't include, and none was found on this computer. It is found automatically when a game that uses it is installed (for example Sekiro or Telltale games); or open the save on a computer that has one.");
 
 /// The most a save may say it unpacks to. The size comes from the file, and a damaged one must

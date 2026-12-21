@@ -40668,8 +40668,14 @@ Pokémon number {0}
 This Pokémon isn't one of the main games', or this game changed it, so its level isn't shown and its stats change when it next levels up.
 = Este Pokémon não é dos jogos principais ou foi alterado por este jogo, então o nível não aparece e os atributos mudam quando ele subir de nível.
 
-Move {0}
-= Golpe {0}
+This save is a database, which the browser version can't open. The downloaded app can.
+= Este save é um banco de dados, que a versão do navegador não consegue abrir. O aplicativo baixado consegue.
+
+This is a Flash save (.sol), which the browser version can't open. The downloaded app can.
+= Este é um save do Flash (.sol), que a versão do navegador não consegue abrir. O aplicativo baixado consegue.
+
+This save is packed with a compression library that the browser version can't use. The downloaded app can open it when a game that has the library is installed (for example Sekiro or a Telltale game).
+= Este save está compactado com uma biblioteca de compressão que a versão do navegador não pode usar. O aplicativo baixado consegue abri-lo quando há um jogo instalado que tenha a biblioteca (por exemplo, Sekiro ou um jogo da Telltale).
 
 # src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
 

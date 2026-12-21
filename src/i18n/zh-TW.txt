@@ -40749,8 +40749,14 @@ Pokémon number {0}
 This Pokémon isn't one of the main games', or this game changed it, so its level isn't shown and its stats change when it next levels up.
 = 這隻寶可夢不屬於正作，或被這款遊戲改動過，因此不顯示等級，能力值會在下次升級時變化。
 
-Move {0}
-= 招式 {0}
+This save is a database, which the browser version can't open. The downloaded app can.
+= 此存檔是一個資料庫，瀏覽器版無法開啟。下載版可以開啟。
+
+This is a Flash save (.sol), which the browser version can't open. The downloaded app can.
+= 這是 Flash 存檔（.sol），瀏覽器版無法開啟。下載版可以開啟。
+
+This save is packed with a compression library that the browser version can't use. The downloaded app can open it when a game that has the library is installed (for example Sekiro or a Telltale game).
+= 此存檔使用了瀏覽器版無法使用的壓縮程式庫。安裝了帶有該程式庫的遊戲（例如《隻狼》或 Telltale 的遊戲）時，下載版可以開啟它。
 
 # src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
 
