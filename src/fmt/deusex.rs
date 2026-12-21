@@ -437,10 +437,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         ("Overall", "Health"),
         ("Head", "HealthHead"),
         ("Torso", "HealthTorso"),
-        ("Left arm", "HealthArmLeft"),
-        ("Right arm", "HealthArmRight"),
-        ("Left leg", "HealthLegLeft"),
-        ("Right leg", "HealthLegRight"),
+        (crate::i18n::tx("Left arm"), "HealthArmLeft"),
+        (crate::i18n::tx("Right arm"), "HealthArmRight"),
+        (crate::i18n::tx("Left leg"), "HealthLegLeft"),
+        (crate::i18n::tx("Right leg"), "HealthLegRight"),
     ] {
         if ranged(&mut b, &["Health", label], get(&player, prop), 0, 1000).is_none() {
             // Left out of the save: at full health (100).

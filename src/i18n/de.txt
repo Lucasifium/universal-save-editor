@@ -3160,7 +3160,6 @@ Progress to next level
 A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction ranks, carried items and spells. Items and spells can be added.
 = Ein Morrowind-.ess-Spielstand: Stufe, Gold, die acht Attribute, alle 27 Fertigkeiten, Gesundheit, Ausdauer und Magicka, Fraktionsränge, getragene Gegenstände und Zauber. Gegenstände und Zauber können hinzugefügt werden.
 
-
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = Eine .pcsave aus AppData\LocalLow\niceplay games\Potion Craft\SavesSteam (in zwei Teilen angezeigt: Name und Tag des Spielstands, dann der Spielzustand). Spiel vor dem Bearbeiten schließen.
 
@@ -4313,9 +4312,6 @@ save-<name>-<number>.json. Meat is the money; muscle, mysticality, moxie and eve
 Play time, Adol's and Laxia's equipment and every item you hold, by item id (up to 999 each). Both checksums are updated when you save.
 = Spielzeit, die Ausrüstung von Adol und Laxia und jeder Gegenstand, den du besitzt, nach Gegenstands-ID (je bis 999). Beide Prüfsummen werden beim Speichern aktualisiert.
 
-Each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to the item's own maximum). The CRC is updated when you save.
-= Stufe, LP, MP, Werte und Erfahrung jedes Gruppenmitglieds sowie die Anzahl jedes Gegenstands in jeder Tasche (bis zum Höchstwert des Gegenstands). Die CRC wird beim Speichern aktualisiert.
-
 Gold, gems, facility and weapon materials, each officer's attack, defence and health, and the weapon-compatibility stars. The checksums are updated when you save.
 = Gold, Edelsteine, Anlagen- und Waffenmaterial, Angriff, Verteidigung und Gesundheit jedes Offiziers sowie die Waffenkompatibilitäts-Sterne. Die Prüfsummen werden beim Speichern aktualisiert.
 
@@ -4585,7 +4581,6 @@ A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\
 # src/game_ui/simple/specs.rs (console screens)
 An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added.
 = Ein Oblivion-.ess-Spielstand: Stufe, Gold, die acht Attribute, alle 21 Fertigkeiten, Grundgesundheit, getragene Gegenstände und Zauber. Gegenstände und Zauber können hinzugefügt werden.
-
 
 100 coins
 = 100 Münzen
@@ -28537,9 +28532,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 Game screen: each party member's experience, vitality, gold and item stack sizes, on the same screen as Original Sin 2; the save package is unpacked and packed again. Checked on a public save
 = Spielansicht: Erfahrung, Vitalität, Gold und Gegenstandsstapelgrößen jedes Gruppenmitglieds, auf demselben Bildschirm wie Original Sin 2; das Spielstandpaket wird entpackt und wieder gepackt. An einem öffentlichen Spielstand geprüft
 
-Game screen: each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to each item's maximum). The encrypted save is opened and its CRC kept right. Checked on a public save
-= Spielansicht: Level, HP, MP, Werte und Erfahrung jedes Gruppenmitglieds sowie die Gegenstandsanzahlen in jeder Tasche (bis zum Maximum des jeweiligen Gegenstands). Der verschlüsselte Spielstand wird geöffnet und seine CRC bleibt korrekt. An einem öffentlichen Spielstand geprüft
-
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save.
 = Spielansicht: Erfahrung, Vitalität, Attribute, Fertigkeiten, Talente, gelernte Fertigkeiten, nicht vergebene Punkte und Gold jedes Spielercharakters sowie die Stapelgröße jedes getragenen Gegenstands, und das Hinzufügen von Gegenständen zur Tasche eines Charakters (jede Art, die in einem Inventar des Spielstands vorkommt); wird beim Speichern mit der Paketprüfsumme wieder gepackt.
 
@@ -30294,7 +30286,6 @@ YoRHa
 # src/fmt/*.rs file notes, Bonus stat, Broken
 Level, gold, attributes, skills, base health, carried items and spells of an Oblivion .ess save. Items and spells can be added.
 = Stufe, Gold, Attribute, Fertigkeiten, Grundgesundheit, getragene Gegenstände und Zauber eines Oblivion-.ess-Spielstands. Gegenstände und Zauber können hinzugefügt werden.
-
 
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = Eine Charakterdatei. In einem Spielstand-Ordner lädt das Spiel den Spieler stattdessen aus der .sav: diese öffnen (player.bic wird mit aktualisiert).
@@ -37501,7 +37492,6 @@ Tick a spell to learn it, as if the character had read its spell tome. Known spe
 The character's own values, before gear and perks. Health, magicka and stamina start at 100, and one of them grows by 10 at each level. The game adds 5 to the carry weight for every level put into stamina.
 = Die eigenen Werte des Charakters, ohne Ausrüstung und Talente. Gesundheit, Magicka und Ausdauer beginnen bei 100, und mit jeder Stufe steigt einer der drei um 10. Für jede Stufe, die in Ausdauer fließt, erhöht das Spiel die Traglast um 5.
 
-
 Text encoding
 = Textkodierung
 
@@ -39698,7 +39688,6 @@ Carry weight
 Dragon souls
 = Drachenseelen
 
-
 Arrows and bolts
 = Pfeile und Bolzen
 
@@ -40536,6 +40525,30 @@ Magic and abilities
 
 Learn all magic
 = Alle Zauber lernen
+
+A PC save (data000.sav and the other slots).
+= Ein PC-Spielstand (data000.sav und die anderen Plätze).
+
+Deftness
+= Geschick
+
+Magical might
+= Angriffsmagie
+
+Magical mending
+= Heilmagie
+
+Mini medals
+= Mini-Medaillen
+
+Perfectionist pearls
+= Perfektionistenperlen
+
+Sets everything used in forging to 99, the most the bag holds. Key items are left alone.
+= Setzt alles, was beim Schmieden verbraucht wird, auf 99, das Maximum in der Tasche. Wichtige Gegenstände bleiben unverändert.
+
+Game screen: gold, mini medals, Perfectionist's Pearls and casino tokens, every party member's level and stats, and items and equipment by name with ones you don't have yet. Max crafting materials fills up everything used in forging
+= Spielbildschirm: Gold, Mini-Medaillen, Perfektionistenperlen und Casino-Chips, Stufe und Werte jedes Gruppenmitglieds sowie Gegenstände und Ausrüstung mit Namen, auch solche, die du noch nicht hast. „Max. Herstellungsmaterialien“ füllt alles auf, was beim Schmieden verbraucht wird
 
 bf2savefile.sav (title id 0100E95004038000)
 = bf2savefile.sav (Titel-ID 0100E95004038000)
@@ -42929,6 +42942,24 @@ this file has a checksum or signature the editor can't work out, so the game wou
 
 The start of this file holds a number the editor doesn't know. If the game refuses the changed save, that number is probably a checksum: restore the backup.
 = Am Anfang dieser Datei steht eine Zahl, die der Editor nicht kennt. Lehnt das Spiel den geänderten Spielstand ab, ist sie wahrscheinlich eine Prüfsumme: Stellen Sie dann die Sicherung wieder her.
+
+Minor
+= Kleine
+
+Left arm
+= Linker Arm
+
+Right arm
+= Rechter Arm
+
+Left leg
+= Linkes Bein
+
+Right leg
+= Rechtes Bein
+
+This map file only holds the copy of JC Denton from when he last left this map; the game loads him from the map you were on when saving (its name is in SaveInfo.dxs in the same folder). Open that map's .dxs file to edit him; this copy is shown read-only.
+= Diese Kartendatei enthält nur die Kopie von JC Denton von dem Zeitpunkt, als er diese Karte zuletzt verlassen hat; das Spiel lädt ihn von der Karte, auf der du beim Speichern warst (ihr Name steht in SaveInfo.dxs im selben Ordner). Öffne die .dxs-Datei dieser Karte, um ihn zu bearbeiten; diese Kopie wird nur lesbar angezeigt.
 
 # RPG Maker and Ren'Py
 
