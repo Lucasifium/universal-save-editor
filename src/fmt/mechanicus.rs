@@ -5,7 +5,7 @@
 //! The game keeps the CRC-32 of `Meta.sav` in the `SaveState.sav` beside it; that file is
 //! written again after a save (see `companions`).
 
-use crate::tree::{child, text_to_value, value_to_text, Backend, Patches, TreeDoc};
+use crate::tree::{child, plain_decimal, text_to_value, value_to_text, Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
 use std::path::{Path, PathBuf};
@@ -26,6 +26,10 @@ struct MechBackend {
 }
 
 impl Backend for MechBackend {
+    fn normalize(&self, _leaf: usize, v: Value) -> Value {
+        plain_decimal(v)
+    }
+
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         let mut p = Patches::default();
         for (id, v) in changes {

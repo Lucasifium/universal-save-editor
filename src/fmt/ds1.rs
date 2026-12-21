@@ -152,7 +152,7 @@ fn split(d: &[u8]) -> Option<Parts> {
     let seed: [u8; 4] = data[4..8].try_into().ok()?;
     let body = xor(&data[8..], &key(seed));
     let n = u32::from_le_bytes(body.get(..4)?.try_into().ok()?) as usize;
-    if n > 255 || 4 + n > body.len() {
+    if n > 255 || 4usize.saturating_add(n) > body.len() {
         return None;
     }
     Some(Parts {
@@ -217,7 +217,7 @@ fn fix_md5(p: &mut [u8]) {
         return;
     }
     let n = u32::from_le_bytes(p[0x1FC..0x200].try_into().unwrap()) as usize;
-    if 0x200 + n > p.len() {
+    if 0x200usize.saturating_add(n) > p.len() {
         return;
     }
     use md5::Digest;

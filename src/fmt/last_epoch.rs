@@ -576,7 +576,7 @@ mod tests {
         for path in std::env::var("SAVE_EDITOR_LAST_EPOCH").unwrap().split('|') {
             let raw = std::fs::read(path).unwrap();
             let d = decode(&raw);
-            let Content::Json { value, pretty } = &d.content else { panic!("{path}: not JSON") };
+            let Content::Json { value, layout } = &d.content else { panic!("{path}: not JSON") };
             // The game writes compact JSON; indented files made by other tools are kept as data.
             if !raw[5..].starts_with(b"{\n") && !raw[5..].starts_with(b"{\r") {
                 assert_eq!(encode(&d.layers, &d.content).unwrap(), raw, "{path}");
@@ -606,7 +606,7 @@ mod tests {
                 let e = p.set(value, *id, p.pts(*id) + 1);
                 apply(&mut v, e);
             }
-            let out = encode(&d.layers, &Content::Json { value: v.clone(), pretty: *pretty }).unwrap();
+            let out = encode(&d.layers, &Content::Json { value: v.clone(), layout: layout.clone() }).unwrap();
             let again = decode(&out);
             let Content::Json { value: back, .. } = &again.content else { panic!() };
             assert_eq!(back, &v, "{path}");

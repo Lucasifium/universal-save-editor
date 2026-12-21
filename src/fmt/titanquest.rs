@@ -72,7 +72,7 @@ fn tokens(d: &[u8]) -> Result<Vec<Tok<'_>>, String> {
             }
             (q - p, Ty::Blob)
         };
-        if p + len > d.len() {
+        if p.saturating_add(len) > d.len() {
             return Err("the save ends early".into());
         }
         out.push(Tok { key, at: p, len, ty });

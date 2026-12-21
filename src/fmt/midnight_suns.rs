@@ -272,7 +272,7 @@ fn property(h: &[u8], mut p: usize, end: usize, name: &str) -> Result<Option<(Ve
         }
         let guid = *h.get(q).ok_or("the save ends early")?;
         q += 1 + if guid != 0 { 16 } else { 0 };
-        if q + size > end {
+        if q.saturating_add(size) > end {
             return Err("a property runs past its object".into());
         }
         if n == name {

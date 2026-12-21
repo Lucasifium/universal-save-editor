@@ -148,7 +148,7 @@ const BIOMES: usize = 3;
 impl R<'_, '_> {
     fn take(&mut self, n: usize) -> Result<usize, String> {
         let at = self.pos;
-        if at + n > self.end {
+        if at.saturating_add(n) > self.end {
             return Err("the character ends early".into());
         }
         self.pos += n;
@@ -266,9 +266,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if let Some(why) = note {
         return Ok(read_only(d, version, why));
     }
-    let ok = hash_ok(d);
     b.info(&["Character", "Profile version"], version);
-    b.info(&["Character", "Checksum"], if ok { "SHA-512 matches (written again on save)" } else { "SHA-512 didn't match (written again on save)" });
+    b.info(&["Character", "Checksum"], "SHA-512, written again on save");
     offer_unlocks(&mut b, &lists);
     Ok(b.finish_with("Valheim character", Checksum::Custom(rehash), Some(unlock)))
 }
@@ -410,7 +409,7 @@ fn read_profile(r: &mut R, version: i32) -> Result<Option<String>, String> {
         let at = r.take(stats * 4)?;
         for (k, idx) in [("Kills", 6usize), ("Deaths", 0), ("Crafts", 1), ("Builds", 2)] {
             if idx < stats {
-                r.b.ranged(&["Stats", k], at + idx * 4, Kind::F32Int, 0, i32::MAX as i64);
+                r.b.ranged(&["Stats", k], at + idx * 4, Kind::F32Int, 0, 2_000_000_000);
             }
         }
     } else {

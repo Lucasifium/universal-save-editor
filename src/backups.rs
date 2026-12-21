@@ -134,6 +134,8 @@ fn under_hashed(base: &Path, save: &Path, exact: bool) -> PathBuf {
         .file_name()
         .map(|n| n.to_string_lossy().chars().map(|c| if c.is_alphanumeric() || "._-".contains(c) { c } else { '_' }).collect())
         .unwrap_or_else(|| "save".into());
+    // Room for the hash below.
+    let name = if name_len(&name) + 9 > NAME_MAX { shortened(&name, NAME_MAX - 9) } else { name };
     let full = full.to_string_lossy();
     // The case-sensitive key ends in a character no path holds, so it never names a folder the
     // lower-cased one did.
@@ -249,9 +251,50 @@ fn dirs(save: &Path) -> Vec<PathBuf> {
     dirs
 }
 
+/// The longest file name the system takes: UTF-16 units on Windows, bytes elsewhere.
+const NAME_MAX: usize = 255;
+
+fn name_len(name: &str) -> usize {
+    if cfg!(windows) {
+        name.encode_utf16().count()
+    } else {
+        name.len()
+    }
+}
+
+/// `path` with `suffix` added to its file name. A name that would get too long for the system
+/// is cut short, with a hash of the whole name so two long names stay apart.
+pub fn with_suffix(path: &Path, suffix: &str) -> PathBuf {
+    let name = path.file_name().map(|n| n.to_string_lossy()).unwrap_or_default();
+    if name_len(&name) + suffix.len() <= NAME_MAX {
+        let mut p = path.as_os_str().to_owned();
+        p.push(suffix);
+        return PathBuf::from(p);
+    }
+    path.with_file_name(format!("{}{suffix}", shortened(&name, NAME_MAX - suffix.len())))
+}
+
+/// `name` cut to a length of at most `max`, ending in a hash of the whole name.
+fn shortened(name: &str, max: usize) -> String {
+    let mut end = name.len();
+    while name_len(&name[..end]) > max.saturating_sub(9) {
+        end = name[..end].char_indices().next_back().map_or(0, |(i, _)| i);
+    }
+    format!("{}-{:08x}", &name[..end], hash(name))
+}
+
+/// Refuses a file marked read-only: players lock a save that way to keep it as it is.
+fn writable(path: &Path) -> Result<(), String> {
+    if std::fs::metadata(path).is_ok_and(|m| m.permissions().readonly()) {
+        return Err(tr("the file is marked read-only. Turn that off in the file's properties, then try again").into());
+    }
+    Ok(())
+}
+
 /// Writes `bytes` to `dest` so that `dest` either holds all of them or doesn't exist: a
 /// temporary file is written, flushed to disk, read back and compared, then renamed.
-/// Fails rather than replace an existing `dest` unless `replace` is set.
+/// Fails rather than replace an existing `dest` unless `replace` is set, and never replaces
+/// one marked read-only.
 pub fn write_verified(dest: &Path, bytes: &[u8], replace: bool) -> Result<(), String> {
     use std::io::Write;
     // A save that is a link to a file elsewhere: replace that file, not the link.
@@ -260,9 +303,11 @@ pub fn write_verified(dest: &Path, bytes: &[u8], replace: bool) -> Result<(), St
         _ => None,
     };
     let dest = linked.as_deref().unwrap_or(dest);
-    let mut tmp = dest.as_os_str().to_owned();
-    tmp.push(".partial");
-    let tmp = PathBuf::from(tmp);
+    let old = std::fs::metadata(dest).ok().map(|m| m.permissions());
+    if replace {
+        writable(dest)?;
+    }
+    let tmp = with_suffix(dest, ".partial");
     let result = (|| -> std::io::Result<()> {
         let mut f = std::fs::File::create(&tmp)?;
         f.write_all(bytes)?;
@@ -274,6 +319,11 @@ pub fn write_verified(dest: &Path, bytes: &[u8], replace: bool) -> Result<(), St
         // Anything there counts, a link that leads nowhere too.
         if !replace && std::fs::symlink_metadata(dest).is_ok() {
             return Err(std::io::Error::new(std::io::ErrorKind::AlreadyExists, trf("{0} already exists", &[&dest.display()])));
+        }
+        // Who may read and write the file stays as it was.
+        #[cfg(unix)]
+        if let Some(p) = old {
+            let _ = std::fs::set_permissions(&tmp, p);
         }
         std::fs::rename(&tmp, dest)?;
         // The rename itself is only durable once the folder is flushed (not possible on Windows).
@@ -971,6 +1021,73 @@ pub(crate) mod tests {
         assert_eq!(v[0].name.as_deref(), Some("ボスの前"));
         remove(&v[0]).unwrap();
         assert!(!dir.join(BESIDE).exists());
+    }
+
+    #[test]
+    fn a_save_with_the_longest_file_name_can_be_written_and_backed_up() {
+        let _g = guard();
+        let s = Scratch::new("longest-name");
+        let _a = AppDirReset;
+        set_app_dir(Some(Some(s.0.join("app"))));
+        // Two names at the limit that differ only at the end.
+        let (a, b) = (s.0.join(format!("{}é1.sav", "x".repeat(248))), s.0.join(format!("{}é2.sav", "x".repeat(248))));
+        assert_eq!(a.file_name().unwrap().len(), 255);
+        if std::fs::write(&a, b"a one").is_err() {
+            return; // a disk with shorter names
+        }
+        std::fs::write(&b, b"b one").unwrap();
+        for root in [None, Some(s.0.join("chosen"))] {
+            set_root(root);
+            for (p, old, new) in [(&a, "a one", "a two"), (&b, "b one", "b two")] {
+                write_verified(p, old.as_bytes(), true).unwrap();
+                let kept = take_named(p, "start").unwrap();
+                write_verified(p, new.as_bytes(), true).unwrap();
+                restore(p, &kept).unwrap();
+                assert_eq!(std::fs::read(p).unwrap(), old.as_bytes());
+                assert!(contents(p).iter().all(|c| c[0] == old.as_bytes()[0]), "only its own backups");
+            }
+        }
+        set_root(None);
+        let (x, y) = (with_suffix(&a, ".bak"), with_suffix(&b, ".bak"));
+        assert!(x != y && x.file_name().unwrap().len() <= 255 && x.to_string_lossy().ends_with(".bak"));
+        assert_eq!(with_suffix(Path::new("dir/slot.sav"), ".bak"), Path::new("dir/slot.sav.bak"));
+    }
+
+    #[test]
+    fn a_read_only_save_is_never_replaced() {
+        let _g = guard();
+        let s = Scratch::new("locked");
+        let save = s.0.join("game.sav");
+        std::fs::write(&save, b"old").unwrap();
+        let kept = take_named(&save, "old").unwrap();
+        std::fs::write(&save, b"locked").unwrap();
+        let lock = |on: bool| {
+            let mut p = std::fs::metadata(&save).unwrap().permissions();
+            p.set_readonly(on);
+            std::fs::set_permissions(&save, p).unwrap();
+        };
+        lock(true);
+        let e = write_verified(&save, b"new", true).unwrap_err();
+        assert!(e.contains("read-only"), "{e}");
+        assert!(restore(&save, &kept).is_err());
+        assert_eq!(std::fs::read(&save).unwrap(), b"locked");
+        assert!(!s.0.join("game.sav.partial").exists());
+        lock(false);
+        write_verified(&save, b"new", true).unwrap();
+        assert_eq!(std::fs::read(&save).unwrap(), b"new");
+    }
+
+    #[cfg(unix)]
+    #[test]
+    fn writing_a_save_keeps_who_may_read_it() {
+        use std::os::unix::fs::PermissionsExt;
+        let _g = guard();
+        let s = Scratch::new("mode");
+        let save = s.0.join("game.sav");
+        std::fs::write(&save, b"old").unwrap();
+        std::fs::set_permissions(&save, std::fs::Permissions::from_mode(0o600)).unwrap();
+        write_verified(&save, b"new", true).unwrap();
+        assert_eq!(std::fs::metadata(&save).unwrap().permissions().mode() & 0o777, 0o600);
     }
 
     #[cfg(unix)]

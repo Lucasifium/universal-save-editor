@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- JSON saves keep the layout the game gave them. Only the values you change are rewritten.
+- A save marked read-only is left as it is, with a message saying how to turn that off.
+- If the game writes the save while the editor is still preparing its own copy, the game's file is kept.
+- Backups work for saves with very long file names.
+- Several kinds of damaged file that could close the program are now refused with an error.
+
 ## 0.9.15
 
 > S.T.A.L.K.E.R., Fallout 1 and 2, XCOM 2 and Gran Turismo edits

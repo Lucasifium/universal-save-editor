@@ -23,6 +23,8 @@ enum Prim {
     F32,
     F64,
     Str,
+    /// A string object: this place holds the text itself (`start`) or points to it.
+    StrObj { id: i32, own: bool },
 }
 
 #[derive(Clone, Debug)]
@@ -37,13 +39,15 @@ enum Val {
     /// A primitive: its display value and leaf (None = read-only).
     Prim(Value, Option<usize>),
     Ref(i32),
+    /// Like `Ref`, by a reference record at this offset.
+    Back(i32, usize),
     Null,
 }
 
 #[derive(Clone, Debug)]
 enum Obj {
     Class { name: String, members: Vec<(String, Val)> },
-    Str(Value, usize),
+    Str(Value),
     Array(Vec<Val>),
 }
 
@@ -62,7 +66,19 @@ struct P<'a> {
     objects: HashMap<i32, Obj>,
     metas: HashMap<i32, ClassMeta>,
     root: i32,
+    /// The highest object number seen, and how deep in nested records the reader is.
+    top_id: i32,
+    depth: usize,
+    /// List entries read so far, empty ones too (a few bytes can stand for millions of those).
+    entries: usize,
+    /// Every reference record: (offset, object number).
+    backs: Vec<(usize, i32)>,
+    /// The leaf where each string object is written out.
+    own: HashMap<i32, usize>,
 }
+
+/// Records nested deeper than this are a damaged file (the formatter writes most objects flat).
+const MAX_DEPTH: usize = 200;
 
 enum Rec {
     Val(Val),
@@ -84,12 +100,18 @@ impl P<'_> {
     fn i32(&mut self) -> Result<i32, String> {
         Ok(i32::from_le_bytes(self.take(4)?.try_into().unwrap()))
     }
+    fn id(&mut self) -> Result<i32, String> {
+        let id = self.i32()?;
+        self.top_id = self.top_id.max(id);
+        Ok(id)
+    }
     fn count(&mut self) -> Result<usize, String> {
         let n = self.i32()?;
-        if n < 0 || n as usize > self.d.len() * 8 + 64 {
-            return Err("bad count".into());
-        }
-        Ok(n as usize)
+        usize::try_from(n).ok().filter(|&n| n <= self.most()).ok_or_else(|| "bad count".into())
+    }
+    /// More entries than this can't come from a file of this size.
+    fn most(&self) -> usize {
+        self.d.len().saturating_mul(8).saturating_add(64)
     }
     fn lps_len(&mut self) -> Result<usize, String> {
         let mut n: usize = 0;
@@ -172,7 +194,7 @@ impl P<'_> {
         })
     }
     fn class_info(&mut self) -> Result<(i32, String, Vec<String>), String> {
-        let id = self.i32()?;
+        let id = self.id()?;
         let name = self.lps()?;
         let n = self.count()?;
         let names = (0..n).map(|_| self.lps()).collect::<Result<_, _>>()?;
@@ -220,12 +242,26 @@ impl P<'_> {
         self.metas.insert(id, meta);
         Ok(Rec::Val(Val::Ref(id)))
     }
+    /// Counts `n` more list entries that may take no bytes of their own.
+    fn room(&mut self, n: usize) -> Result<(), String> {
+        self.entries = self.entries.saturating_add(n);
+        if self.entries > self.most().saturating_mul(8).max(1 << 22) {
+            return Err("bad count".into());
+        }
+        Ok(())
+    }
     fn elements(&mut self, n: usize) -> Result<Vec<Val>, String> {
         let mut out = Vec::with_capacity(n.min(4096));
         while out.len() < n {
             match self.record()? {
                 Rec::Val(v) => out.push(v),
-                Rec::Nulls(k) => out.extend(std::iter::repeat_n(Val::Null, k)),
+                Rec::Nulls(k) => {
+                    if k > n - out.len() {
+                        return Err("array length mismatch".into());
+                    }
+                    self.room(k)?;
+                    out.extend(std::iter::repeat_n(Val::Null, k));
+                }
                 _ => return Err("unexpected record in array".into()),
             }
         }
@@ -235,6 +271,16 @@ impl P<'_> {
         Ok(out)
     }
     fn record(&mut self) -> Result<Rec, String> {
+        if self.depth >= MAX_DEPTH {
+            return Err("nested too deeply".into());
+        }
+        self.depth += 1;
+        let r = self.one_record();
+        self.depth -= 1;
+        r
+    }
+    fn one_record(&mut self) -> Result<Rec, String> {
+        let at = self.pos;
         let t = self.u8()?;
         Ok(match t {
             0 => {
@@ -243,12 +289,12 @@ impl P<'_> {
                 Rec::Skip
             }
             12 => {
-                self.i32()?;
+                self.id()?;
                 self.lps()?;
                 Rec::Skip
             }
             1 => {
-                let id = self.i32()?;
+                let id = self.id()?;
                 let meta_id = self.i32()?;
                 let meta = self.metas.get(&meta_id).cloned().ok_or("unknown class reference")?;
                 self.class_record(id, meta)?
@@ -269,15 +315,15 @@ impl P<'_> {
                 self.class_record(id, ClassMeta { name, names, types: Some(types) })?
             }
             6 => {
-                let id = self.i32()?;
-                let start = self.pos;
+                let id = self.id()?;
                 let s = self.lps()?;
-                let leaf = self.leaf(start, Prim::Str);
-                self.objects.insert(id, Obj::Str(Value::String(s), leaf));
+                self.objects.insert(id, Obj::Str(Value::String(s)));
+                let leaf = self.leaf(at, Prim::StrObj { id, own: true });
+                self.own.insert(id, leaf);
                 Rec::Val(Val::Ref(id))
             }
             7 => {
-                let id = self.i32()?;
+                let id = self.id()?;
                 let kind = self.u8()?;
                 let rank = self.count()?;
                 let lens: Vec<usize> = (0..rank).map(|_| self.count()).collect::<Result<_, _>>()?;
@@ -286,7 +332,10 @@ impl P<'_> {
                 }
                 let bt = self.u8()?;
                 let extra = self.member_types_one(bt)?;
-                let n: usize = lens.iter().product();
+                let n = lens.iter().try_fold(1usize, |a, &b| a.checked_mul(b)).filter(|&n| n <= self.most()).ok_or("bad count")?;
+                if bt == 0 {
+                    self.room(n)?;
+                }
                 let items = if bt == 0 { (0..n).map(|_| self.prim(extra)).collect::<Result<_, _>>()? } else { self.elements(n)? };
                 self.objects.insert(id, Obj::Array(items));
                 Rec::Val(Val::Ref(id))
@@ -295,21 +344,26 @@ impl P<'_> {
                 let pt = self.u8()?;
                 Rec::Val(self.prim(pt)?)
             }
-            9 => Rec::Val(Val::Ref(self.i32()?)),
+            9 => {
+                let id = self.id()?;
+                self.backs.push((at, id));
+                Rec::Val(Val::Back(id, at))
+            }
             10 => Rec::Val(Val::Null),
             11 => Rec::End,
             13 => Rec::Nulls(self.u8()? as usize),
             14 => Rec::Nulls(self.count()?),
             15 => {
-                let id = self.i32()?;
+                let id = self.id()?;
                 let n = self.count()?;
                 let pt = self.u8()?;
+                self.room(n)?;
                 let items = (0..n).map(|_| self.prim(pt)).collect::<Result<_, _>>()?;
                 self.objects.insert(id, Obj::Array(items));
                 Rec::Val(Val::Ref(id))
             }
             16 | 17 => {
-                let id = self.i32()?;
+                let id = self.id()?;
                 let n = self.count()?;
                 let items = self.elements(n)?;
                 self.objects.insert(id, Obj::Array(items));
@@ -347,6 +401,10 @@ fn member_name(n: &str) -> String {
 
 struct V<'a> {
     objects: &'a HashMap<i32, Obj>,
+    own: &'a HashMap<i32, usize>,
+    leaves: &'a mut Vec<Leaf>,
+    /// The leaves of references to strings, by offset.
+    sites: HashMap<usize, usize>,
     editable: HashMap<String, usize>,
     visiting: HashSet<i32>,
 }
@@ -361,6 +419,20 @@ impl V<'_> {
                 }
                 x.clone()
             }
+            Val::Back(id, at) => match self.objects.get(id) {
+                // Each place that uses a string is its own value, even where the file holds
+                // the text once.
+                Some(Obj::Str(s)) => {
+                    let leaves = &mut *self.leaves;
+                    let leaf = *self.sites.entry(*at).or_insert_with(|| {
+                        leaves.push(Leaf { start: *at, end: at + 5, prim: Prim::StrObj { id: *id, own: false } });
+                        leaves.len() - 1
+                    });
+                    self.editable.insert(ptr.to_string(), leaf);
+                    s.clone()
+                }
+                _ => self.obj(*id, ptr, depth),
+            },
             Val::Ref(id) => self.obj(*id, ptr, depth),
         }
     }
@@ -368,8 +440,8 @@ impl V<'_> {
     fn key_text(&self, v: &Val) -> String {
         match v {
             Val::Prim(x, _) => x.as_str().map(String::from).unwrap_or_else(|| x.to_string()),
-            Val::Ref(id) => match self.objects.get(id) {
-                Some(Obj::Str(s, _)) => s.as_str().unwrap_or("").to_string(),
+            Val::Ref(id) | Val::Back(id, _) => match self.objects.get(id) {
+                Some(Obj::Str(s)) => s.as_str().unwrap_or("").to_string(),
                 _ => format!("#{id}"),
             },
             Val::Null => "null".into(),
@@ -382,8 +454,10 @@ impl V<'_> {
         }
         let out = match self.objects.get(&id).cloned() {
             None => Value::String("<missing object>".into()),
-            Some(Obj::Str(s, leaf)) => {
-                self.editable.insert(ptr.to_string(), leaf);
+            Some(Obj::Str(s)) => {
+                if let Some(&leaf) = self.own.get(&id) {
+                    self.editable.insert(ptr.to_string(), leaf);
+                }
                 s
             }
             Some(Obj::Array(items)) => {
@@ -402,7 +476,7 @@ impl V<'_> {
     fn class(&mut self, name: &str, members: &[(String, Val)], ptr: &str, depth: usize) -> Value {
         // List<T>: show the first _size items of _items.
         if name.starts_with("System.Collections.Generic.List`1") {
-            if let (Some(Val::Ref(items)), Some(Val::Prim(size, _))) = (Self::member(members, "_items"), Self::member(members, "_size")) {
+            if let (Some(Val::Ref(items) | Val::Back(items, _)), Some(Val::Prim(size, _))) = (Self::member(members, "_items"), Self::member(members, "_size")) {
                 let size = size.as_u64().unwrap_or(0) as usize;
                 if let Some(Obj::Array(elems)) = self.objects.get(items).cloned() {
                     return Value::Array(
@@ -413,11 +487,11 @@ impl V<'_> {
         }
         // Dictionary<K,V>: KeyValuePairs → map.
         if name.starts_with("System.Collections.Generic.Dictionary`2") {
-            if let Some(Val::Ref(pairs)) = Self::member(members, "KeyValuePairs") {
+            if let Some(Val::Ref(pairs) | Val::Back(pairs, _)) = Self::member(members, "KeyValuePairs") {
                 if let Some(Obj::Array(elems)) = self.objects.get(pairs).cloned() {
                     let mut m = Map::new();
                     for e in &elems {
-                        let Val::Ref(pid) = e else { continue };
+                        let (Val::Ref(pid) | Val::Back(pid, _)) = e else { continue };
                         let Some(Obj::Class { members: kv, .. }) = self.objects.get(pid).cloned() else { continue };
                         let (Some(k), Some(v)) = (Self::member(&kv, "key"), Self::member(&kv, "value")) else { continue };
                         let key = unique_key(&m, &self.key_text(k));
@@ -442,6 +516,29 @@ impl V<'_> {
 struct NrbfBackend {
     raw: Vec<u8>,
     leaves: Vec<Leaf>,
+    top_id: i32,
+    /// Every reference to a string: (offset, object number), in file order.
+    backs: Vec<(usize, i32)>,
+    /// Where each message starts.
+    messages: Vec<usize>,
+}
+
+impl NrbfBackend {
+    /// The other references to the string written out by `own`, in file order. Object numbers
+    /// start again with each message, so only those in the same message count.
+    fn others(&self, own: &Leaf, id: i32) -> impl Iterator<Item = usize> + '_ {
+        let msg = |at: usize| self.messages.partition_point(|&m| m <= at);
+        let here = msg(own.start);
+        self.backs.iter().filter(move |&&(at, i)| i == id && msg(at) == here).map(|&(at, _)| at)
+    }
+}
+
+/// A string object record.
+fn string_record(id: i32, s: &str) -> Vec<u8> {
+    let mut out = vec![6];
+    out.extend(id.to_le_bytes());
+    out.extend(lps_bytes(s));
+    out
 }
 
 fn lps_bytes(s: &str) -> Vec<u8> {
@@ -478,16 +575,34 @@ fn encode(p: Prim, v: &Value) -> Result<Vec<u8>, String> {
         Prim::U64 => int!(u64),
         Prim::F32 => (v.as_f64().ok_or("must be a number")? as f32).to_le_bytes().to_vec(),
         Prim::F64 => v.as_f64().ok_or("must be a number")?.to_le_bytes().to_vec(),
-        Prim::Str => lps_bytes(v.as_str().ok_or("must be text")?),
+        Prim::Str | Prim::StrObj { .. } => lps_bytes(v.as_str().ok_or("must be text")?),
     })
 }
 
 impl Backend for NrbfBackend {
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         let mut p = Patches::default();
-        for (id, v) in changes {
-            let l = &self.leaves[*id];
-            p.add(l.start, l.end, encode(l.prim, v)?);
+        let changed: HashSet<usize> = changes.iter().map(|(id, _)| self.leaves[*id].start).collect();
+        let mut top = self.top_id;
+        for (leaf, v) in changes {
+            let l = &self.leaves[*leaf];
+            let Prim::StrObj { id, own } = l.prim else {
+                p.add(l.start, l.end, encode(l.prim, v)?);
+                continue;
+            };
+            let text = v.as_str().ok_or("must be text")?;
+            let heir = if own { self.others(l, id).find(|at| !changed.contains(at)) } else { None };
+            if own && heir.is_none() {
+                p.add(l.start, l.end, string_record(id, text));
+                continue;
+            }
+            // The changed place gets a string object of its own. If it held the text for
+            // others, the first of those now writes it out.
+            top = top.checked_add(1).ok_or("the file has no object numbers left")?;
+            p.add(l.start, l.end, string_record(top, text));
+            if let Some(at) = heir {
+                p.add(at, at + 5, self.raw[l.start..l.end].to_vec());
+            }
         }
         p.apply(&self.raw)
     }
@@ -515,13 +630,16 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let mut p = P { d, pos: 0, leaves: vec![], objects: HashMap::new(), metas: HashMap::new(), root: 0 };
+    let mut p = P { d, pos: 0, leaves: vec![], objects: HashMap::new(), metas: HashMap::new(), root: 0, top_id: 0, depth: 0, entries: 0, backs: vec![], own: HashMap::new() };
+    let (mut starts, mut backs) = (vec![], vec![]);
     // One message, or (Green Hell) several written one after another, then zero padding.
     let mut messages: Vec<(String, Value)> = vec![];
     let mut editable = HashMap::new();
     loop {
         p.objects.clear();
         p.metas.clear();
+        p.own.clear();
+        starts.push(p.pos);
         loop {
             if let Rec::End = p.record()? {
                 break;
@@ -532,7 +650,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             _ => String::new(),
         };
         let n = messages.len();
-        let mut v = V { objects: &p.objects, editable: HashMap::new(), visiting: HashSet::new() };
+        backs.extend(p.backs.drain(..).filter(|(_, id)| matches!(p.objects.get(id), Some(Obj::Str(_)))));
+        let mut v = V { objects: &p.objects, own: &p.own, leaves: &mut p.leaves, sites: HashMap::new(), editable: HashMap::new(), visiting: HashSet::new() };
         let view = v.obj(p.root, &format!("/{n}"), 0);
         editable.extend(v.editable);
         messages.push((class, view));
@@ -544,7 +663,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             return Err(format!("extra data after the message at {}", p.pos));
         }
     }
-    let backend = NrbfBackend { raw: d.to_vec(), leaves: p.leaves };
+    let backend = NrbfBackend { raw: d.to_vec(), leaves: p.leaves, top_id: p.top_id, backs, messages: starts };
     if messages.len() == 1 {
         let (class, view) = messages.pop().unwrap();
         let editable = editable.into_iter().map(|(k, l)| (k["/0".len()..].to_string(), l)).collect();
@@ -553,4 +672,76 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let view = Value::Array(messages.into_iter().map(|(_, v)| v).collect());
     Ok(TreeDoc::new(view, editable, ".NET BinaryFormatter stream", Box::new(backend)))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    /// Header, then a class "Save" with untyped members, whose values are `body`.
+    fn save(members: &[&str], body: &[u8]) -> Vec<u8> {
+        let mut d = vec![0];
+        for n in [1i32, -1, 1, 0] {
+            d.extend(n.to_le_bytes());
+        }
+        d.push(2);
+        d.extend(1i32.to_le_bytes());
+        d.extend(lps_bytes("Save"));
+        d.extend((members.len() as i32).to_le_bytes());
+        members.iter().for_each(|m| d.extend(lps_bytes(m)));
+        d.extend(body);
+        d.push(11);
+        d
+    }
+
+    fn back(id: i32) -> Vec<u8> {
+        [&[9][..], &id.to_le_bytes()].concat()
+    }
+
+    #[test]
+    fn a_text_used_in_several_places_changes_where_it_was_edited() {
+        let d = save(&["a", "b", "c"], &[string_record(2, "Fire"), back(2), back(2)].concat());
+        let read = |doc: &TreeDoc| ["/a", "/b", "/c"].map(|p| doc.view.pointer(p).and_then(Value::as_str).unwrap_or("?").to_string());
+        for changed in 1..8u8 {
+            let mut doc = parse(&d).unwrap();
+            assert_eq!(doc.to_bytes().unwrap(), d);
+            let want: Vec<String> = (0..3).map(|i| if changed >> i & 1 == 1 { format!("Ice {i}") } else { "Fire".into() }).collect();
+            for (i, p) in ["/a", "/b", "/c"].iter().enumerate().filter(|(i, _)| changed >> i & 1 == 1) {
+                doc.set(p, want[i].as_str().into()).unwrap();
+            }
+            assert_eq!(read(&doc)[..], want[..]);
+            assert_eq!(read(&parse(&doc.to_bytes().unwrap()).unwrap())[..], want[..], "edits {changed:03b}");
+        }
+    }
+
+    #[test]
+    fn a_damaged_file_is_refused_quickly() {
+        // Lists inside lists, 200,000 deep.
+        let mut deep = vec![];
+        for id in 2..200_000i32 {
+            deep.push(16);
+            deep.extend(id.to_le_bytes());
+            deep.extend(1i32.to_le_bytes());
+        }
+        assert!(parse(&save(&["a"], &deep)).is_err());
+        // Many lists of millions of empty values each.
+        let mut empty = vec![];
+        for id in 2..50_000i32 {
+            empty.push(16);
+            empty.extend(id.to_le_bytes());
+            empty.extend(5_000_000i32.to_le_bytes());
+            empty.push(14);
+            empty.extend(5_000_000i32.to_le_bytes());
+        }
+        let names: Vec<String> = (2..50_000).map(|i| i.to_string()).collect();
+        assert!(parse(&save(&names.iter().map(String::as_str).collect::<Vec<_>>(), &empty)).is_err());
+        // A list of 2^60 empty values.
+        let mut wide = vec![7];
+        wide.extend(2i32.to_le_bytes());
+        wide.push(2);
+        wide.extend(4i32.to_le_bytes());
+        (0..4).for_each(|_| wide.extend(1000i32.to_le_bytes()));
+        wide.extend([0, 17]);
+        assert!(parse(&save(&["a"], &wide)).is_err());
+    }
 }

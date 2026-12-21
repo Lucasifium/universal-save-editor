@@ -29163,6 +29163,9 @@ the first bytes ({0})
 the original save
 = orijinal kayıt
 
+the file is marked read-only. Turn that off in the file's properties, then try again
+= dosya salt okunur olarak işaretli. Dosyanın özelliklerinden bunu kapatıp yeniden deneyin
+
 the written file read back differently from what was written
 = yazılan dosya geri okunduğunda yazılandan farklı çıktı
 

@@ -730,6 +730,50 @@ fn a_full_disk_never_leaves_a_cut_off_original_backup() {
     assert_eq!(std::fs::read(&bak).unwrap(), original, "the original is kept whole");
 }
 
+/// A big save takes a while to build. When the game writes the file meanwhile, the game's
+/// version stays, and the next save asks.
+#[test]
+fn a_file_written_while_the_new_one_was_built_is_kept() {
+    let _l = locks();
+    let s = Scratch::new("written-meanwhile");
+    let path = s.0.join("save.json");
+    std::fs::write(&path, br#"{"gold": 1}"#).unwrap();
+    let ctx = window();
+    let mut app = opened(&ctx, &path);
+    app.apply_edit("/gold".into(), json!(2), 0.0);
+    let d = app.doc.as_ref().unwrap();
+    let was = d.stamp.clone();
+    std::fs::write(&path, br#"{"gold": 50, "autosave": true}"#).unwrap();
+    assert!(write_save(&path, &d.layers, &d.content, &d.opts, was.as_ref()).is_err());
+    assert_eq!(gold_on_disk(&path), json!(50));
+    app.save_to(&path);
+    assert!(app.stale_save.is_some() && app.dirty, "asks before writing over it");
+    assert_eq!(gold_on_disk(&path), json!(50));
+    // Save anyway writes it, with the game's version among the backups.
+    app.stale_save = None;
+    app.stale_ok = true;
+    app.save_to(&path);
+    assert_eq!(gold_on_disk(&path), json!(2));
+    assert!(backed_up(&path).iter().any(|b| b == br#"{"gold": 50, "autosave": true}"#));
+}
+
+#[test]
+fn a_read_only_save_stays_and_the_changes_too() {
+    let _l = locks();
+    let s = Scratch::new("read-only");
+    let path = s.0.join("save.json");
+    std::fs::write(&path, br#"{"gold": 1}"#).unwrap();
+    let mut p = std::fs::metadata(&path).unwrap().permissions();
+    p.set_readonly(true);
+    std::fs::set_permissions(&path, p).unwrap();
+    let ctx = window();
+    let mut app = opened(&ctx, &path);
+    app.apply_edit("/gold".into(), json!(2), 0.0);
+    app.save_to(&path);
+    assert!(app.dirty && app.status.contains("read-only"), "{}", app.status);
+    assert_eq!(gold_on_disk(&path), json!(1));
+}
+
 #[test]
 fn saving_again_and_undoing_after_a_save_keep_every_version() {
     let _l = locks();
@@ -805,16 +849,16 @@ fn a_companion_file_that_cant_be_written_puts_the_save_back() {
     std::fs::write(&slot_path, &slot).unwrap();
     let opts = formats::Options::for_path(&path);
     let d = formats::decode_with(&original, &opts);
-    let edited = Content::Json { value: json!({"gold": 2}), pretty: false };
+    let edited = Content::Json { value: json!({"gold": 2}), layout: crate::formats::Layout::Compact };
     // The .binslot can't be replaced.
     std::fs::create_dir_all(s.0.join("data0001.binslot.partial").join("x")).unwrap();
-    let r = write_save(&path, &d.layers, &edited, &opts);
+    let r = write_save(&path, &d.layers, &edited, &opts, None);
     assert!(r.is_err(), "reported as not saved");
     assert_eq!(std::fs::read(&path).unwrap(), original, "the save still matches its .binslot");
     assert_eq!(std::fs::read(&slot_path).unwrap(), slot);
     // Once it can be, both are written.
     std::fs::remove_dir_all(s.0.join("data0001.binslot.partial")).unwrap();
-    let w = write_save(&path, &d.layers, &edited, &opts).unwrap();
+    let w = write_save(&path, &d.layers, &edited, &opts, None).unwrap();
     assert_eq!(w.stamp, safety::stamp(&path));
     use md5::Digest;
     assert_eq!(std::fs::read(&slot_path).unwrap()[0x18..0x28], md5::Md5::digest(std::fs::read(&path).unwrap())[..]);
@@ -1288,7 +1332,7 @@ fn a_preset_that_cant_be_deleted_stays_in_the_list() {
 
 #[test]
 fn values_list_shape() {
-    let j = |v: Value| Content::Json { value: v, pretty: true };
+    let j = |v: Value| Content::Json { value: v, layout: crate::formats::Layout::Pretty };
     let same = |a: Value, b: Value| same_values_list(&j(a), &j(b));
     assert!(same(json!({"a": 1, "b": [true, "x"]}), json!({"a": 2.5, "b": [false, "y"]})));
     assert!(same(json!({"o": {"name": "A", "hp": 1}}), json!({"o": {"name": "A", "hp": 9}})));
@@ -1463,7 +1507,7 @@ fn a_step_failing_after_the_file_is_written_still_counts_as_saved() {
     app.apply_edit("/gold".into(), json!(2), 0.0);
     // What a failed registry import after writing a PlayerPrefs export comes back as.
     let d = app.doc.as_ref().unwrap();
-    let mut w = write_save(&path, &d.layers, &d.content, &d.opts).unwrap();
+    let mut w = write_save(&path, &d.layers, &d.content, &d.opts, None).unwrap();
     w.warning = Some("Saved the file, but reg import failed".into());
     app.close_after_save = true;
     assert!(!app.finish_save(&path, Ok(w), false), "what follows the save waits");

@@ -193,7 +193,7 @@ fn packed(d: &[u8], l: &Layout) -> Vec<u8> {
     let mut p = l.chunks_at;
     while p + 4 <= l.footer_at {
         let n = u32::from_le_bytes([d[p], d[p + 1], d[p + 2], d[p + 3]]) as usize;
-        if n == 0 || p + 4 + n > l.footer_at {
+        if n == 0 || (p + 4).saturating_add(n) > l.footer_at {
             break;
         }
         out.extend_from_slice(&d[p + 4..p + 4 + n]);

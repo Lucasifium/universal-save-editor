@@ -259,7 +259,7 @@ fn set_picks(d: &mut Vec<u8>, id: i32, picks: &[(i32, i32)]) -> Result<(), Strin
         return Err(bad());
     }
     let len = i32_at(d, at - 8).ok_or_else(bad)?;
-    if len < 4 || at - 4 + len as usize > d.len() || at - 4 + (len as usize) < end {
+    if len < 4 || (at - 4).saturating_add(len as usize) > d.len() || at - 4 + (len as usize) < end {
         return Err(bad());
     }
     let new = picks_tag(picks);

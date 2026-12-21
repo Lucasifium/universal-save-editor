@@ -398,7 +398,7 @@ impl P<'_> {
                 let vt = if ty == "MapProperty" { self.fstring()? } else { String::new() };
                 self.guid()?;
                 let start = self.pos;
-                if self.pos + size > self.d.len() {
+                if self.pos.saturating_add(size) > self.d.len() {
                     return Err("property runs past the file".into());
                 }
                 let value = self.value_or_skip(start, size, |p| p.legacy_container(&kt, &vt, ptr, &chain));

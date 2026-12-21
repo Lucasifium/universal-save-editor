@@ -57,6 +57,17 @@ pub(super) fn companion_failed(e: &crate::backups::CompanionError) -> String {
     trf("Couldn't write {0}, a file the game checks against the save ({1}). These files couldn't be put back as they were and may not match each other now: {2}. Their earlier versions are in the backups folder.", &[&e.file.display(), &e.error, &stuck.join(", ")])
 }
 
+/// Said when a save ended in a panic, on the window's thread or a worker's.
+fn stopped() -> &'static str {
+    tr("Saving stopped unexpectedly. Your changes are still here but not saved. Save again.")
+}
+
+/// Runs `f`; `None` when it panicked. A file no reader or writer was made for then ends in a
+/// message, not in the program closing with every unsaved change in it.
+pub(super) fn guarded<T>(f: impl FnOnce() -> T) -> Option<T> {
+    std::panic::catch_unwind(std::panic::AssertUnwindSafe(f)).ok()
+}
+
 /// Builds the file for `content` and checks that it reads back as exactly that; nothing is
 /// written yet. Returns the file and what it reads back as.
 pub(super) fn build_save(layers: &[Layer], content: &Content, opts: &formats::Options) -> Result<(Vec<u8>, formats::Decoded), String> {
@@ -72,7 +83,9 @@ pub(super) fn build_save(layers: &[Layer], content: &Content, opts: &formats::Op
 /// Builds the file for `content`, checks that it reads back as exactly that, keeps a backup of
 /// the file on disk and writes the new one. Touches nothing but files, so it runs on the UI
 /// thread or a worker thread alike. Every failure says what happened, in the player's language.
-pub(super) fn write_save(path: &Path, layers: &[Layer], content: &Content, opts: &formats::Options) -> Result<Written, String> {
+/// `was`: the file as it should still be on disk. When something else wrote it while the new
+/// one was built (a big save takes seconds), nothing is written, and the next save asks.
+pub(super) fn write_save(path: &Path, layers: &[Layer], content: &Content, opts: &formats::Options, was: Option<&Stamp>) -> Result<Written, String> {
     let (bytes, check) = build_save(layers, content, opts)?;
 
     let mut note: Option<String> = None;
@@ -85,9 +98,7 @@ pub(super) fn write_save(path: &Path, layers: &[Layer], content: &Content, opts:
         note = Some(tr("Your browser downloaded the edited file. Keep a copy of the old save, then put this one in its place.").into());
     } else {
         if path.exists() {
-            let mut bak = path.as_os_str().to_owned();
-            bak.push(".bak");
-            let bak = PathBuf::from(bak);
+            let bak = crate::backups::with_suffix(path, ".bak");
             if !bak.exists() {
                 // Written whole or not at all: a copy cut off half way (a full disk) would
                 // otherwise stay as the "original" for good, as it is never made again.
@@ -99,6 +110,9 @@ pub(super) fn write_save(path: &Path, layers: &[Layer], content: &Content, opts:
             }
             // Every earlier version stays restorable from Backups \u{203A} Quick restore.
             crate::backups::take(path).map_err(|e| trf("Couldn't save: the current save couldn't be backed up first ({0}). The save on disk wasn't changed.", &[&e]))?;
+        }
+        if safety::changed(path, was) {
+            return Err(trf("{0} changed on disk after you opened it. Most likely the game saved, or a cloud sync brought in another copy.", &[&file_name(path)]));
         }
         // Files the game checks against this save (Persona 4 Golden's .binslot).
         let companions = formats::companion_files(path, &bytes);
@@ -205,10 +219,13 @@ impl App {
         }
         let Some(doc) = &self.doc else { return };
         // Something else wrote the file since it was read: don't silently put older data over it.
-        if !std::mem::take(&mut self.stale_ok) && doc.path == path && safety::changed(&doc.path, doc.stamp.as_ref()) {
+        let anyway = std::mem::take(&mut self.stale_ok);
+        if !anyway && doc.path == path && safety::changed(&doc.path, doc.stamp.as_ref()) {
             self.stale_save = Some((path.to_path_buf(), then));
             return;
         }
+        // Checked again just before the file is written.
+        let was = if !anyway && doc.path == path { doc.stamp.clone() } else { safety::stamp(path) };
         // Only this document's own handle, and only for its own file.
         #[cfg(target_arch = "wasm32")]
         if let Some(id) = doc.handle.as_ref().map(|h| h.0).filter(|_| !download && doc.path == path) {
@@ -217,9 +234,9 @@ impl App {
         if background && !WEB {
             // The worker gets its own copy: what is on screen can't change under it.
             let (p, layers, content, opts) = (path.to_path_buf(), doc.layers.clone(), doc.content.clone(), doc.opts.clone());
-            return self.spawn_save(path, then, move || write_save(&p, &layers, &content, &opts));
+            return self.spawn_save(path, then, move || write_save(&p, &layers, &content, &opts, was.as_ref()));
         }
-        let r = write_save(path, &doc.layers, &doc.content, &doc.opts);
+        let r = guarded(|| write_save(path, &doc.layers, &doc.content, &doc.opts, was.as_ref())).unwrap_or_else(|| Err(stopped().into()));
         if self.finish_save(path, r, false) {
             self.after_save(then);
         }
@@ -290,7 +307,7 @@ impl App {
                 // as writing, the changes stay unsaved, and the next save asks first if the file
                 // on disk is no longer the one opened.
                 self.saving = None;
-                self.fail(tr("Saving stopped unexpectedly. Your changes are still here but not saved. Save again."));
+                self.fail(stopped());
                 self.closing_after_save();
             }
         }

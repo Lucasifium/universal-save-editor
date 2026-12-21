@@ -77,7 +77,7 @@ impl R<'_, '_> {
         Ok(v)
     }
     fn skip(&mut self, n: usize) -> Result<(), String> {
-        if self.pos + n > self.b.d.len() {
+        if self.pos.saturating_add(n) > self.b.d.len() {
             return Err("the save ends early".into());
         }
         self.pos += n;

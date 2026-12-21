@@ -74,7 +74,7 @@ impl<'a> Pkg<'a> {
             let cid = u32_at(d, e)? as i32;
             let class = if cid < 0 { classes.get((-cid - 1) as usize).cloned().unwrap_or_default() } else { String::new() };
             let (size, off) = (u32_at(d, e + 32)? as usize, u32_at(d, e + 36)? as usize);
-            if off + size > d.len() {
+            if off.saturating_add(size) > d.len() {
                 return None;
             }
             exports.push((class, off, size));

@@ -5,6 +5,7 @@
 //! Decoding peels layers off one at a time; encoding re-applies them in reverse so
 //! the saved file has the same shape the game expects.
 
+pub use crate::json_text::Layout;
 use crate::fmt;
 use crate::pickle;
 use crate::tree::TreeDoc;
@@ -625,7 +626,7 @@ impl Layer {
 
 #[derive(Clone, Debug)]
 pub enum Content {
-    Json { value: Value, pretty: bool },
+    Json { value: Value, layout: Layout },
     Text(String),
     Binary(Vec<u8>),
     /// Any structured format with an editable tree (Ren'Py, XML, NBT, …).
@@ -644,14 +645,7 @@ impl Content {
 
     pub fn to_bytes(&self) -> Result<Vec<u8>, String> {
         Ok(match self {
-            Content::Json { value, pretty } => {
-                let s = if *pretty {
-                    serde_json::to_string_pretty(value)
-                } else {
-                    serde_json::to_string(value)
-                };
-                s.map_err(|e| e.to_string())?.into_bytes()
-            }
+            Content::Json { value, layout } => layout.write(value)?,
             Content::Text(t) => t.clone().into_bytes(),
             Content::Binary(b) => b.clone(),
             Content::Tree(t) => t.to_bytes()?,
@@ -2720,7 +2714,7 @@ fn peel_xcom(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
             return None;
         }
         let (bs, cs, us) = (u(at + 4)?, u(at + 8)?, u(at + 12)?);
-        if us > bs || u(at + 16)? != cs || u(at + 20)? != us {
+        if us > bs || us > fmt::plain_limit(cs) || u(at + 16)? != cs || u(at + 20)? != us {
             return None;
         }
         block = bs as u32;
@@ -2773,7 +2767,7 @@ fn peel_cdpr(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
         }
     }
     let mut plain = Vec::new();
-    for c in crate::par::map(&parts, |&(body, un)| lz4_flex::block::decompress(body, un).ok()) {
+    for c in crate::par::map(&parts, |&(body, un)| fmt::lz4_block(body, un)) {
         plain.extend(c?);
     }
     ctx.hint = Some(tx("The game data is unpacked here so Value search can find a number you know (money, a stat); it's packed again when you save. Check the save in the game afterwards \u{2014} the previous version is kept as a backup.").into());
@@ -2793,7 +2787,7 @@ fn civ5_chunks(data: &[u8], at: usize) -> Option<(Vec<u8>, usize)> {
     let mut p = at;
     loop {
         let len = u32::from_le_bytes(data.get(p..p + 4)?.try_into().ok()?) as usize;
-        if len == 0 || len > CIV5_CHUNK || p + 4 + len > data.len() {
+        if len == 0 || len > CIV5_CHUNK || (p + 4).saturating_add(len) > data.len() {
             return None;
         }
         z.extend_from_slice(&data[p + 4..p + 4 + len]);
@@ -3397,8 +3391,7 @@ fn classify(data: Vec<u8>, opts: &Options, json: Option<Option<Value>>) -> Conte
         Ok(text) => {
             let t = text.trim();
             if let Some(value) = json.unwrap_or_else(|| parse_json(t)) {
-                let pretty = t.contains('\n');
-                Content::Json { value, pretty }
+                Content::Json { value, layout: Layout::Like(text.into()) }
             } else if let Some(doc) = fmt::parse_text(&text, &opts.ext) {
                 Content::Tree(Box::new(doc))
             } else if is_printable(&text) {
@@ -3606,7 +3599,7 @@ mod tests {
     }
 
     fn roundtrip(layers: &[Layer]) {
-        let content = Content::Json { value: serde_json::json!({"gold": 1500, "name": "Hero", "items": [1, 2.5, null]}), pretty: false };
+        let content = Content::Json { value: serde_json::json!({"gold": 1500, "name": "Hero", "items": [1, 2.5, null]}), layout: Layout::Compact };
         let bytes = encode(layers, &content).unwrap();
         let decoded = decode(&bytes);
         assert_eq!(decoded.layers, layers, "layers for {layers:?}");
@@ -3647,7 +3640,7 @@ mod tests {
             ("save.sav", vec![Layer::Es2Wrap { version: 2 }]),
         ];
         for pretty in [false, true] {
-            let content = Content::Json { value: serde_json::json!({"gold": 1500, "name": "Héro ✓", "items": [1, 2.5, null, {"a": []}]}), pretty };
+            let content = Content::Json { value: serde_json::json!({"gold": 1500, "name": "Héro ✓", "items": [1, 2.5, null, {"a": []}]}), layout: if pretty { Layout::Pretty } else { Layout::Compact } };
             for (name, layers) in &stacks {
                 let bytes = encode(layers, &content).unwrap();
                 let opts = Options::for_path(std::path::Path::new(name));
@@ -3708,7 +3701,7 @@ mod tests {
     fn antimatter_layer() { roundtrip(&[Layer::Antimatter { kind: 0, version: "AAB".into() }]); }
     #[test]
     fn nested_json_layer() {
-        let content = Content::Json { value: serde_json::json!({"Version": 2, "State": "{\"Hp\":12,\"Gold\":5}"}), pretty: false };
+        let content = Content::Json { value: serde_json::json!({"Version": 2, "State": "{\"Hp\":12,\"Gold\":5}"}), layout: Layout::Compact };
         let bytes = encode(&[], &content).unwrap();
         let d = decode(&bytes);
         assert!(matches!(d.layers.as_slice(), [Layer::NestedJson { .. }]), "{:?}", d.layers);
@@ -4099,7 +4092,7 @@ mod tests {
             assert!(!decode(&file).layers.iter().any(|l| matches!(l, Layer::Es3 { .. })), "{head:?}");
         }
         // A real compressed Easy Save 3 file still opens.
-        let gz = encode(&[Layer::Gzip], &Content::Json { value: serde_json::json!({"gold": 5}), pretty: false }).unwrap();
+        let gz = encode(&[Layer::Gzip], &Content::Json { value: serde_json::json!({"gold": 5}), layout: Layout::Compact }).unwrap();
         assert!(es3_plain(&gz));
     }
 
@@ -4120,7 +4113,7 @@ mod tests {
             vec![Layer::Es3 { password: "password".into(), iv: vec![3; 16] }],
             vec![Layer::Es3 { password: "password".into(), iv: vec![3; 16] }, Layer::Gzip],
         ] {
-            let content = Content::Json { value: serde_json::from_slice(&json).unwrap(), pretty: false };
+            let content = Content::Json { value: serde_json::from_slice(&json).unwrap(), layout: Layout::Compact };
             let bytes = encode(&layers, &content).unwrap();
             let d = decode(&bytes);
             assert!(same_layers(&d.layers, &layers), "{layers:?} detected as {:?}", d.layers);
@@ -4189,7 +4182,7 @@ mod tests {
     #[test]
     fn godot_encrypted_needs_password() {
         let info = crate::fmt::crypto::GodotEnc { password: "hunter2".into(), iv: Some(vec![1; 16]), mode: 1 };
-        let bytes = encode(&[Layer::GodotEnc(info)], &Content::Json { value: serde_json::json!({"hp": 5}), pretty: false }).unwrap();
+        let bytes = encode(&[Layer::GodotEnc(info)], &Content::Json { value: serde_json::json!({"hp": 5}), layout: Layout::Compact }).unwrap();
         let locked = decode(&bytes);
         assert!(matches!(locked.content, Content::Binary(_)));
         assert!(locked.hint.unwrap().contains("password"));

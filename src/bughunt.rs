@@ -1410,7 +1410,7 @@ fn decode_digest() {
             let d = decode_with(&raw, &Options::for_path(path));
             let data = match &d.content {
                 Content::Tree(t) => format!("tree {} {:08x} {}", t.kind_name, crc(t.view.to_string().as_bytes()), t.editable.len()),
-                Content::Json { value, pretty } => format!("json {:08x} {pretty}", crc(value.to_string().as_bytes())),
+                Content::Json { value, .. } => format!("json {:08x}", crc(value.to_string().as_bytes())),
                 Content::Text(t) => format!("text {:08x}", crc(t.as_bytes())),
                 Content::Binary(b) => format!("binary {:08x}", crc(b)),
             };

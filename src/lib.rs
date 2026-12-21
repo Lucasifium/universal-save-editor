@@ -39,6 +39,7 @@ mod game_ui;
 mod tree;
 mod hex_view;
 mod icon;
+mod json_text;
 mod json_view;
 mod memory;
 mod names;

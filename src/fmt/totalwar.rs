@@ -396,7 +396,7 @@ fn unwrap(d: &[u8]) -> Result<Wrapped, String> {
     let mut stream = props.to_vec();
     stream.extend((size as u64).to_le_bytes());
     stream.extend(data);
-    let mut inner = Vec::with_capacity(size);
+    let mut inner = Vec::with_capacity(size.min(64 << 20));
     {
         use std::io::Read;
         let mut r = lzma_rust2::LzmaReader::new_mem_limit(&stream[..], u32::MAX, None).map_err(|e| format!("the campaign couldn't be decompressed: {e}"))?;

@@ -370,7 +370,7 @@ fn saroo(d: &[u8]) -> Option<Vec<Save>> {
             }
             let bp = base + block * bs;
             let dsize = be32(d, bp + 0x0c)?;
-            let mut at = Vec::with_capacity(dsize);
+            let mut at = Vec::with_capacity(dsize.min(d.len()));
             let mut blk = 1;
             while at.len() < dsize {
                 while blk < 512 && !bit(d, bp + 0x40, blk) {
@@ -404,7 +404,7 @@ fn mems(d: &[u8]) -> Option<Vec<Save>> {
         let at: Vec<usize> = if dsize <= BS - 64 {
             (bp + 0x40..bp + 0x40 + dsize).collect()
         } else {
-            let mut at = Vec::with_capacity(dsize);
+            let mut at = Vec::with_capacity(dsize.min(d.len()));
             let mut list = bp + 0x40;
             while at.len() < dsize {
                 let b = be16(d, list)?;
@@ -489,6 +489,23 @@ mod tests {
         let out = write(&il, &saves[0], &e).unwrap();
         assert_eq!(read(&out, &saves[0]), e);
         assert_eq!(out.iter().zip(&il).filter(|(a, b)| a != b).count(), 1);
+    }
+
+    #[test]
+    fn an_impossible_save_size_is_refused() {
+        let mut d = vec![0u8; 0x20000];
+        d[16..20].copy_from_slice(b"GAME");
+        let base = 0x10000;
+        d[base..base + 8].copy_from_slice(b"SaroSave");
+        d[base + 0x0c..base + 0x0e].copy_from_slice(&128u16.to_be_bytes());
+        d[base + 0x3e..base + 0x40].copy_from_slice(&1u16.to_be_bytes());
+        d[base + 128 + 0x0c..base + 128 + 0x10].copy_from_slice(&u32::MAX.to_be_bytes());
+        assert!(saroo(&d).is_none());
+        let mut d = vec![0u8; 0x4000];
+        d[1024] = b'G';
+        d[1024 + 0x0e..1024 + 0x10].copy_from_slice(&8u16.to_be_bytes());
+        d[8192 + 0x0c..8192 + 0x10].copy_from_slice(&u32::MAX.to_be_bytes());
+        assert!(mems(&d).is_none());
     }
 
     #[test]

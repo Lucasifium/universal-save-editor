@@ -99,7 +99,12 @@ struct Reader<'a> {
     base: usize,
     /// Whether 16-byte values may be Capcom's hidden numbers (the newer games only).
     hidden: bool,
+    /// How many objects and lists the one being read is inside.
+    depth: usize,
 }
+
+/// A damaged file could nest without end, and each level takes stack space.
+const MAX_DEPTH: usize = 200;
 
 impl Reader<'_> {
     fn align(&mut self, n: usize) {
@@ -202,6 +207,13 @@ impl Reader<'_> {
     }
 
     fn array(&mut self, ptr: &str) -> Result<Value, String> {
+        self.depth += 1;
+        let v = if self.depth > MAX_DEPTH { Err("nested too deeply".into()) } else { self.one_array(ptr) };
+        self.depth -= 1;
+        v
+    }
+
+    fn one_array(&mut self, ptr: &str) -> Result<Value, String> {
         self.align(4);
         let member = self.i32()?;
         let size = self.u32()? as usize;
@@ -236,6 +248,13 @@ impl Reader<'_> {
     }
 
     fn class(&mut self, ptr: &str) -> Result<Value, String> {
+        self.depth += 1;
+        let v = if self.depth > MAX_DEPTH { Err("nested too deeply".into()) } else { self.one_class(ptr) };
+        self.depth -= 1;
+        v
+    }
+
+    fn one_class(&mut self, ptr: &str) -> Result<Value, String> {
         let n = self.u32()? as usize;
         let _type_hash = self.u32()?;
         if n > 100_000 {
@@ -269,7 +288,7 @@ fn read(d: &[u8]) -> Result<Parsed, String> {
 
 /// Reads the objects from `start` to the end of `d`; `base` is where `d` starts in the file.
 fn read_from(d: &[u8], start: usize, base: usize, hidden: bool) -> Result<Parsed, String> {
-    let mut r = Reader { d, pos: start, leaves: vec![], editable: HashMap::new(), seen: HashMap::new(), base, hidden };
+    let mut r = Reader { d, pos: start, leaves: vec![], editable: HashMap::new(), seen: HashMap::new(), base, hidden, depth: 0 };
     let mut root = Map::new();
     while r.pos + 8 <= d.len() {
         let h = r.u32()?;

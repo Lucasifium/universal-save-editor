@@ -32,7 +32,12 @@ struct Template {
 struct R<'a> {
     d: &'a [u8],
     pos: usize,
+    /// How many types or values the one being read is inside.
+    depth: usize,
 }
+
+/// A damaged file could nest without end, and each level takes stack space.
+const MAX_DEPTH: usize = 200;
 
 impl R<'_> {
     fn take(&mut self, n: usize) -> Result<&[u8], String> {
@@ -62,6 +67,13 @@ impl R<'_> {
 }
 
 fn type_info(r: &mut R) -> Result<TypeInfo, String> {
+    r.depth += 1;
+    let t = if r.depth > MAX_DEPTH { Err("nested too deeply".into()) } else { one_type_info(r) };
+    r.depth -= 1;
+    t
+}
+
+fn one_type_info(r: &mut R) -> Result<TypeInfo, String> {
     let info = r.u8()?;
     let code = info & 63;
     let template = if code == 0 || code == 13 { Some(r.name()?) } else { None };
@@ -87,7 +99,7 @@ fn templates(r: &mut R) -> Result<HashMap<String, Template>, String> {
         let fields = r.i32()?;
         let props = r.i32()?;
         let mut members = vec![];
-        for _ in 0..fields.max(0) + props.max(0) {
+        for _ in 0..i64::from(fields.max(0)) + i64::from(props.max(0)) {
             let m = r.name()?;
             members.push((m, type_info(r)?));
         }
@@ -132,7 +144,7 @@ struct Reader<'a> {
 
 impl<'a> Reader<'a> {
     fn new(d: &'a [u8], pos: usize, t: &'a HashMap<String, Template>) -> Self {
-        Reader { r: R { d, pos }, t, leaves: vec![], editable: HashMap::new(), strs: vec![], blobs: vec![] }
+        Reader { r: R { d, pos, depth: 0 }, t, leaves: vec![], editable: HashMap::new(), strs: vec![], blobs: vec![] }
     }
 
     fn number(&mut self, code: u8, ptr: &str) -> Result<Value, String> {
@@ -160,6 +172,13 @@ impl<'a> Reader<'a> {
     }
 
     fn template(&mut self, name: &str, ptr: &str) -> Result<Value, String> {
+        self.r.depth += 1;
+        let v = if self.r.depth > MAX_DEPTH { Err("nested too deeply".into()) } else { self.members(name, ptr) };
+        self.r.depth -= 1;
+        v
+    }
+
+    fn members(&mut self, name: &str, ptr: &str) -> Result<Value, String> {
         let t = self.t.get(name).ok_or_else(|| format!("no template {name}"))?.clone();
         let mut m = Map::new();
         for (k, ty) in &t.members {
@@ -171,6 +190,22 @@ impl<'a> Reader<'a> {
     }
 
     fn value(&mut self, ty: &TypeInfo, ptr: &str) -> Result<Value, String> {
+        self.r.depth += 1;
+        let v = if self.r.depth > MAX_DEPTH { Err("nested too deeply".into()) } else { self.one_value(ty, ptr) };
+        self.r.depth -= 1;
+        v
+    }
+
+    /// A list's length; -1 is no list. Entries can be empty, so the count itself is held to
+    /// what a file of this size could have.
+    fn count(&mut self) -> Result<Option<usize>, String> {
+        match usize::try_from(self.r.i32()?) {
+            Ok(n) if n > self.r.d.len() => Err("a list longer than the file".into()),
+            n => Ok(n.ok()),
+        }
+    }
+
+    fn one_value(&mut self, ty: &TypeInfo, ptr: &str) -> Result<Value, String> {
         match ty.code {
             1..=11 | 13 => self.number(ty.code, ptr),
             12 => {
@@ -196,18 +231,15 @@ impl<'a> Reader<'a> {
             }
             17 | 20 | 21 | 22 => {
                 let _size = self.r.i32()?;
-                let n = self.r.i32()?;
-                if n < 0 {
-                    return Ok(Value::Null);
-                }
+                let Some(n) = self.count()? else { return Ok(Value::Null) };
                 let el = ty.sub.first().ok_or("array without element type")?;
                 if el.code == 2 {
-                    self.blobs.push((ptr.to_string(), self.r.pos, n as usize));
-                    self.r.take(n as usize)?;
+                    self.blobs.push((ptr.to_string(), self.r.pos, n));
+                    self.r.take(n)?;
                     return Ok(Value::from(format!("({n} bytes)")));
                 }
-                let mut out = Vec::with_capacity((n as usize).min(4096));
-                for i in 0..n as usize {
+                let mut out = Vec::with_capacity((n).min(4096));
+                for i in 0..n {
                     let p = format!("{ptr}/{i}");
                     out.push(if el.value_type && el.code == 0 { self.template(el.template.as_deref().unwrap_or(""), &p)? } else { self.value(el, &p)? });
                 }
@@ -225,18 +257,15 @@ impl<'a> Reader<'a> {
             }
             19 => {
                 let _size = self.r.i32()?;
-                let n = self.r.i32()?;
-                if n < 0 {
-                    return Ok(Value::Null);
-                }
+                let Some(n) = self.count()? else { return Ok(Value::Null) };
                 let (kt, vt) = (ty.sub.first().ok_or("dict")?.clone(), ty.sub.get(1).ok_or("dict")?.clone());
                 // Values come first, then the keys; numbered until the keys are known.
                 let mut vals = vec![];
-                for i in 0..n as usize {
+                for i in 0..n {
                     vals.push(self.value(&vt, &format!("{ptr}/\u{1}{i}"))?);
                 }
                 let mut keys = vec![];
-                for i in 0..n as usize {
+                for i in 0..n {
                     keys.push(self.value(&kt, &format!("{ptr}/\u{2}{i}"))?);
                 }
                 // Re-point the values' leaves at their keys.
@@ -419,7 +448,7 @@ fn world_title(world_name: &str) -> String {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let mut r = R { d, pos: 0 };
+    let mut r = R { d, pos: 0, depth: 0 };
     let _build = r.i32()?;
     let header_size = r.i32()? as usize;
     let header_version = r.i32()?;
@@ -435,7 +464,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         d[r.pos..].to_vec()
     };
 
-    let mut b = R { d: &body, pos: 0 };
+    let mut b = R { d: &body, pos: 0, depth: 0 };
     if b.name()? != "world" {
         return Err("no world in this save".into());
     }
@@ -698,7 +727,7 @@ mod research {
     fn dump_world() {
         let d = std::fs::read(std::env::var("ONI_SAVE").unwrap()).unwrap();
         let out = std::env::var("ONI_OUT").unwrap();
-        let mut r = R { d: &d, pos: 0 };
+        let mut r = R { d: &d, pos: 0, depth: 0 };
         r.i32().unwrap();
         let hs = r.i32().unwrap() as usize;
         let hv = r.i32().unwrap();
@@ -712,7 +741,7 @@ mod research {
             body = d[r.pos..].to_vec();
         }
         std::fs::write(format!("{out}.body"), &body).unwrap();
-        let mut b = R { d: &body, pos: 0 };
+        let mut b = R { d: &body, pos: 0, depth: 0 };
         assert_eq!(b.name().unwrap(), "world");
         let mut rd = Reader::new(&body, 0, &t);
         rd.r.pos = b.pos;

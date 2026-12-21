@@ -29163,6 +29163,9 @@ the first bytes ({0})
 the original save
 = il salvataggio originale
 
+the file is marked read-only. Turn that off in the file's properties, then try again
+= il file è impostato in sola lettura. Disattiva l'opzione nelle proprietà del file, poi riprova
+
 the written file read back differently from what was written
 = il file scritto, riletto, risulta diverso da quanto scritto
 

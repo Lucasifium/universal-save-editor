@@ -4,7 +4,7 @@
 //! its exact byte range, and saving only rewrites those ranges — declarations,
 //! comments, whitespace and attribute order stay byte-for-byte identical.
 
-use crate::tree::{child, text_to_value, value_to_text, Backend, Patches, TreeDoc};
+use crate::tree::{child, plain_decimal, text_to_value, value_to_text, Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
 
@@ -412,6 +412,10 @@ struct XmlBackend {
 }
 
 impl Backend for XmlBackend {
+    fn normalize(&self, _leaf: usize, v: Value) -> Value {
+        plain_decimal(v)
+    }
+
     fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {
         match self.mirrors.get(&leaf) {
             Some((own, twin)) => view.pointer(own).map(|v| vec![(twin.clone(), v.clone())]).unwrap_or_default(),

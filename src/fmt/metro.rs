@@ -46,7 +46,7 @@ pub fn unpack_player(d: &[u8]) -> Option<(Vec<u8>, Vec<u8>)> {
     // unpacked size and the LZ4 block; Exodus has a few more fields before it.
     let at = (h..h + 32).find(|&p| u32_at(d, p) == Some(d.len().wrapping_sub(p + 4)))?;
     let raw = u32_at(d, at + 4)?;
-    let data = lz4_flex::block::decompress(d.get(at + 8..d.len() - 4)?, raw).ok()?;
+    let data = super::lz4_block(d.get(at + 8..d.len() - 4)?, raw)?;
     (data.len() == raw).then(|| (d[..at].to_vec(), data))
 }
 
@@ -89,7 +89,10 @@ fn unpack_dezp_at(d: &[u8], table: usize) -> Option<(Dezp, Vec<u8>)> {
         let mut blocks = vec![];
         while p < end {
             let (n, r) = (u32_at(d, p)?, u32_at(d, p + 4)?);
-            if n < 8 || p + n > end {
+            if n < 8 || p.saturating_add(n) > end {
+                return None;
+            }
+            if r > super::plain_limit(n) {
                 return None;
             }
             let dict = &out[out.len().saturating_sub(65536)..];
