@@ -5,6 +5,7 @@
 //! Decoding peels layers off one at a time; encoding re-applies them in reverse so
 //! the saved file has the same shape the game expects.
 
+pub use crate::json_text::Layout;
 use crate::fmt;
 use crate::pickle;
 use crate::tree::TreeDoc;
@@ -200,10 +201,14 @@ pub enum Layer {
     Rdr1,
     /// Red Dead Redemption 2 (PC): AES `RSAV` data with a checksum per frame.
     Rdr2,
+    /// Grand Theft Auto V story save (AES, checksum).
+    Gta5,
     /// Final Fantasy IX (Steam): every section of SavedData_ww.dat encrypted on its own.
     Ff9,
     /// Persona 5 Royal (PC): encrypted, zlib-packed game data; `head` is the file up to the data, decrypted.
     P5r { head: Arc<Vec<u8>> },
+    /// Final Fantasy XII (PC): RC4 over zlib; `turn` picks the key.
+    Ff12 { turn: u32 },
     /// Final Fantasy XIII (PC): the plain header, then 8-byte blocks encrypted one by one.
     Ff13 { head: Arc<Vec<u8>> },
     /// Final Fantasy Resonance: an SVHD header, then AES-256-ECB encrypted Unreal data.
@@ -445,6 +450,8 @@ pub enum Layer {
     Larian { archive: Arc<Vec<u8>>, file: String },
     /// Wasteland 3 `.xml`: a `Key:=Value` text header, then the XML packed with LZF.
     Wasteland3 { original: Arc<Vec<u8>> },
+    /// Torment: Tides of Numenera `SaveGame.sav`: one LZF stream around blocks of JSON.
+    Numenera { original: Arc<Vec<u8>> },
     /// Godot-style JSON lines (Luck be a Landlord): one object per line, each with its own
     /// `path`. Opened as one object keyed by those paths; `ends_with_newline` is whether the
     /// last line ends in a line break.
@@ -519,9 +526,11 @@ impl Layer {
             Layer::OblivionRemastered(_) => "Oblivion Remastered save (compressed blocks)".into(),
             Layer::Pbz(_) => "Phantom Blade Zero save (encrypted slots)".into(),
             Layer::Rdr1 => "Red Dead Redemption save encryption (CRC-32)".into(),
+            Layer::Gta5 => "Grand Theft Auto V save encryption (checksum)".into(),
             Layer::Rdr2 => "Red Dead Redemption 2 save encryption (checksums)".into(),
             Layer::Ff9 => "Final Fantasy IX save encryption".into(),
             Layer::P5r { .. } => "Persona 5 Royal save (encrypted, zlib)".into(),
+            Layer::Ff12 { .. } => "Final Fantasy XII save encryption".into(),
             Layer::Ff13 { .. } => "Final Fantasy XIII save encryption".into(),
             Layer::Ffr { .. } => "Final Fantasy Resonance save encryption".into(),
             Layer::MetroPlayer { .. } => "Metro level save (LZ4)".into(),
@@ -628,6 +637,7 @@ impl Layer {
             Layer::Torchlight2 => "Torchlight II save (scrambled, checksum)".into(),
             Layer::Larian { file, .. } => format!("Larian save package ({file})"),
             Layer::Wasteland3 { .. } => "Wasteland 3 save (LZF)".to_string(),
+            Layer::Numenera { .. } => "Torment: Tides of Numenera save (LZF)".to_string(),
             Layer::Dbpf { .. } => "The Sims 2 package (DBPF)".to_string(),
             Layer::Dbpf4 { .. } => "The Sims 4 save (DBPF 2.1)".to_string(),
             Layer::Dbpf3 { .. } => "The Sims 3 save (DBPF 2.0)".to_string(),
@@ -638,7 +648,7 @@ impl Layer {
 
 #[derive(Clone, Debug)]
 pub enum Content {
-    Json { value: crate::tree::Shared, pretty: bool },
+    Json { value: crate::tree::Shared, layout: Layout },
     Text(String),
     Binary(Vec<u8>),
     /// Any structured format with an editable tree (Ren'Py, XML, NBT, …).
@@ -657,14 +667,7 @@ impl Content {
 
     pub fn to_bytes(&self) -> Result<Vec<u8>, String> {
         Ok(match self {
-            Content::Json { value, pretty } => {
-                let s = if *pretty {
-                    serde_json::to_string_pretty(value)
-                } else {
-                    serde_json::to_string(value)
-                };
-                s.map_err(|e| e.to_string())?.into_bytes()
-            }
+            Content::Json { value, layout } => layout.write(value)?,
             Content::Text(t) => t.clone().into_bytes(),
             Content::Binary(b) => b.clone(),
             Content::Tree(t) => t.to_bytes()?,
@@ -877,7 +880,23 @@ fn decode_here(raw: &[u8], opts: &Options) -> Decoded {
     if ctx.hint.is_none() {
         ctx.hint = empty_or_broken(&content, opts);
     }
+    if cfg!(target_arch = "wasm32") && ctx.hint.is_none() {
+        ctx.hint = download_only(&content).map(|t| crate::i18n::tr_any(t).into());
+    }
     Decoded { layers, content, zip_entries: ctx.zip_entries, hint: ctx.hint }
+}
+
+/// Why the browser version shows a save it has no reader for as bytes, when the downloaded app
+/// opens it.
+fn download_only(content: &Content) -> Option<&'static str> {
+    let Content::Binary(b) = content else { return None };
+    if b.starts_with(b"SQLite format 3\0") {
+        Some(tx("This save is a database, which the browser version can't open. The downloaded app can."))
+    } else if fmt::sol::looks(b) {
+        Some(tx("This is a Flash save (.sol), which the browser version can't open. The downloaded app can."))
+    } else {
+        None
+    }
 }
 
 /// A note for a file with nothing in it, or a .json file that isn't JSON (cut short or damaged),
@@ -954,7 +973,7 @@ fn generic_unzip(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
                 // Decoding a big entry just to rank it is slow (Stellaris' gamestate is tens
                 // of MB): text-looking big entries count as editable without it.
                 let editable = if len > 1 << 20 {
-                    !bytes[..len.min(4096)].contains(&0) || fmt::pdxbin::looks(&bytes) || fmt::pillars::looks(&bytes)
+                    !bytes[..len.min(4096)].contains(&0) || fmt::pdxbin::looks(&bytes) || fmt::pillars::looks(&bytes) || fmt::numenera::packed(&bytes)
                 } else {
                     !matches!(decode(&bytes).content, Content::Binary(_))
                 };
@@ -1220,7 +1239,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Scsc => {
             // The IV only has to differ between saves; derive it from the clock and the data.
             use sha2::Digest;
-            let now = std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).map_or(0, |d| d.as_nanos());
+            let now = crate::platform::unix_nanos();
             let h = sha2::Sha256::new().chain_update(now.to_le_bytes()).chain_update(&data).finalize();
             let mut iv = [0u8; 16];
             iv.copy_from_slice(&h[..16]);
@@ -1352,6 +1371,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Ds2(w) => fmt::ds2::pack(w, &data)?,
         Layer::Ds1(w) => fmt::ds1::pack(w, &data)?,
         Layer::P5r { head } => fmt::p5r::pack(head, &data),
+        Layer::Ff12 { turn } => fmt::ff12::pack(*turn, &data)?,
         Layer::Ff13 { head } => fmt::ff13::pack(head, &data),
         Layer::Ffr { head } => fmt::ffr::pack(head, &data),
         Layer::MetroPlayer { head } => fmt::metro::pack_player(head, &data),
@@ -1376,6 +1396,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Pbz(l) => fmt::pbz::pack(l, &data)?,
         Layer::Rdr1 => fmt::rdr::pack_1(&data)?,
         Layer::Rdr2 => fmt::rdr::pack_2(&data)?,
+        Layer::Gta5 => fmt::gta5::pack(&data)?,
         Layer::PalworldOodle => {
             let packed = crate::oodle::compress(&data).ok_or("Couldn't pack the save again (no compression library found)")?;
             let mut out = (data.len() as u32).to_le_bytes().to_vec();
@@ -1535,6 +1556,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Torchlight2 => fmt::torchlight2::pack(&data),
         Layer::Larian { archive, file } => fmt::larian::save(archive, file, &data)?,
         Layer::Wasteland3 { original } => fmt::wasteland3::pack(original, &data)?,
+        Layer::Numenera { original } => fmt::numenera::pack(original, &data)?,
         Layer::Es2Wrap { version } => {
             let packed = compress(ZlibEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?;
             let mut out = vec![0xDE, 0xC0, 0xDE, 0x00];
@@ -1841,6 +1863,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         if let Some(xml) = fmt::wasteland3::open(data) {
             return Some((Layer::Wasteland3 { original: Arc::new(data.to_vec()) }, xml));
         }
+    }
+    if let Some(blocks) = fmt::numenera::open(data) {
+        return Some((Layer::Numenera { original: Arc::new(data.to_vec()) }, blocks));
     }
     if data.starts_with(b"CIV7") {
         if let Some((info, un)) = fmt::civ7::open(data) {
@@ -2293,6 +2318,11 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
             return Some((Layer::MetroDezp { layout: Arc::new(layout) }, p));
         }
     }
+    if data.starts_with(b"SAFH") {
+        if let Some((turn, p)) = fmt::ff12::unpack(data) {
+            return Some((Layer::Ff12 { turn }, p));
+        }
+    }
     if data.starts_with(b"SVHD") {
         if let Some((head, p)) = fmt::ffr::unpack(data) {
             return Some((Layer::Ffr { head: Arc::new(head) }, p));
@@ -2366,6 +2396,12 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         if let Some(p) = fmt::rdr::unpack_1(data) {
             ctx.hint = Some(tx("Red Dead Redemption save: decrypted, and encrypted again with its CRC-32 when you save.").into());
             return Some((Layer::Rdr1, p));
+        }
+    }
+    if fmt::gta5::looks_packed(data) {
+        if let Some(p) = fmt::gta5::unpack(data) {
+            ctx.hint = Some(tx("Grand Theft Auto V save: decrypted, and its checksum written again and encrypted when you save.").into());
+            return Some((Layer::Gta5, p));
         }
     }
     if fmt::rdr::looks_2(data) {
@@ -2770,7 +2806,7 @@ fn peel_xcom(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
             return None;
         }
         let (bs, cs, us) = (u(at + 4)?, u(at + 8)?, u(at + 12)?);
-        if us > bs || u(at + 16)? != cs || u(at + 20)? != us {
+        if us > bs || us > fmt::plain_limit(cs) || u(at + 16)? != cs || u(at + 20)? != us {
             return None;
         }
         block = bs as u32;
@@ -2780,7 +2816,7 @@ fn peel_xcom(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
     let crc = fmt::crc32_bzip2(&data[start..]).to_le_bytes();
     let crc_at = data[..start].windows(4).position(|w| w == crc)?;
     let mut plain = Vec::new();
-    for b in crate::par::map(&blocks, |&(b, us)| std::panic::catch_unwind(|| lzokay_native::decompress_all(b, Some(us))).ok().and_then(|r| r.ok())) {
+    for b in crate::par::map(&blocks, |&(b, us)| fmt::lzo1x::decompress(b, us)) {
         plain.extend(b?);
     }
     let sizes = blocks.iter().map(|b| b.1 as u32).collect();
@@ -2823,7 +2859,7 @@ fn peel_cdpr(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
         }
     }
     let mut plain = Vec::new();
-    for c in crate::par::map(&parts, |&(body, un)| lz4_flex::block::decompress(body, un).ok()) {
+    for c in crate::par::map(&parts, |&(body, un)| fmt::lz4_block(body, un)) {
         plain.extend(c?);
     }
     ctx.hint = Some(tx("The game data is unpacked here so Value search can find a number you know (money, a stat); it's packed again when you save. Check the save in the game afterwards \u{2014} the previous version is kept as a backup.").into());
@@ -2843,7 +2879,7 @@ fn civ5_chunks(data: &[u8], at: usize) -> Option<(Vec<u8>, usize)> {
     let mut p = at;
     loop {
         let len = u32::from_le_bytes(data.get(p..p + 4)?.try_into().ok()?) as usize;
-        if len == 0 || len > CIV5_CHUNK || p + 4 + len > data.len() {
+        if len == 0 || len > CIV5_CHUNK || (p + 4).saturating_add(len) > data.len() {
             return None;
         }
         z.extend_from_slice(&data[p + 4..p + 4 + len]);
@@ -3447,8 +3483,7 @@ fn classify(data: Vec<u8>, opts: &Options, json: Option<Option<Value>>) -> Conte
         Ok(text) => {
             let t = text.trim();
             if let Some(value) = json.unwrap_or_else(|| parse_json(t)) {
-                let pretty = t.contains('\n');
-                Content::Json { value: value.into(), pretty }
+                Content::Json { value: value.into(), layout: Layout::Like(text.into()) }
             } else if crate::progress::was_too_big(text.len()) {
                 // JSON with too many values: the readers of nearly-JSON text would run out too.
                 Content::Binary(text.into_bytes())
@@ -3663,7 +3698,7 @@ mod tests {
     }
 
     fn roundtrip(layers: &[Layer]) {
-        let content = Content::Json { value: serde_json::json!({"gold": 1500, "name": "Hero", "items": [1, 2.5, null]}).into(), pretty: false };
+        let content = Content::Json { value: serde_json::json!({"gold": 1500, "name": "Hero", "items": [1, 2.5, null]}).into(), layout: Layout::Compact };
         let bytes = encode(layers, &content).unwrap();
         let decoded = decode(&bytes);
         assert_eq!(decoded.layers, layers, "layers for {layers:?}");
@@ -3704,7 +3739,7 @@ mod tests {
             ("save.sav", vec![Layer::Es2Wrap { version: 2 }]),
         ];
         for pretty in [false, true] {
-            let content = Content::Json { value: serde_json::json!({"gold": 1500, "name": "Héro ✓", "items": [1, 2.5, null, {"a": []}]}).into(), pretty };
+            let content = Content::Json { value: serde_json::json!({"gold": 1500, "name": "Héro ✓", "items": [1, 2.5, null, {"a": []}]}).into(), layout: if pretty { Layout::Pretty } else { Layout::Compact } };
             for (name, layers) in &stacks {
                 let bytes = encode(layers, &content).unwrap();
                 let opts = Options::for_path(std::path::Path::new(name));
@@ -3765,7 +3800,7 @@ mod tests {
     fn antimatter_layer() { roundtrip(&[Layer::Antimatter { kind: 0, version: "AAB".into() }]); }
     #[test]
     fn nested_json_layer() {
-        let content = Content::Json { value: serde_json::json!({"Version": 2, "State": "{\"Hp\":12,\"Gold\":5}"}).into(), pretty: false };
+        let content = Content::Json { value: serde_json::json!({"Version": 2, "State": "{\"Hp\":12,\"Gold\":5}"}).into(), layout: Layout::Compact };
         let bytes = encode(&[], &content).unwrap();
         let d = decode(&bytes);
         assert!(matches!(d.layers.as_slice(), [Layer::NestedJson { .. }]), "{:?}", d.layers);
@@ -4156,7 +4191,7 @@ mod tests {
             assert!(!decode(&file).layers.iter().any(|l| matches!(l, Layer::Es3 { .. })), "{head:?}");
         }
         // A real compressed Easy Save 3 file still opens.
-        let gz = encode(&[Layer::Gzip], &Content::Json { value: serde_json::json!({"gold": 5}).into(), pretty: false }).unwrap();
+        let gz = encode(&[Layer::Gzip], &Content::Json { value: serde_json::json!({"gold": 5}).into(), layout: Layout::Compact }).unwrap();
         assert!(es3_plain(&gz));
     }
 
@@ -4177,7 +4212,7 @@ mod tests {
             vec![Layer::Es3 { password: "password".into(), iv: vec![3; 16] }],
             vec![Layer::Es3 { password: "password".into(), iv: vec![3; 16] }, Layer::Gzip],
         ] {
-            let content = Content::Json { value: serde_json::from_slice::<Value>(&json).unwrap().into(), pretty: false };
+            let content = Content::Json { value: serde_json::from_slice::<Value>(&json).unwrap().into(), layout: Layout::Compact };
             let bytes = encode(&layers, &content).unwrap();
             let d = decode(&bytes);
             assert!(same_layers(&d.layers, &layers), "{layers:?} detected as {:?}", d.layers);
@@ -4246,7 +4281,7 @@ mod tests {
     #[test]
     fn godot_encrypted_needs_password() {
         let info = crate::fmt::crypto::GodotEnc { password: "hunter2".into(), iv: Some(vec![1; 16]), mode: 1 };
-        let bytes = encode(&[Layer::GodotEnc(info)], &Content::Json { value: serde_json::json!({"hp": 5}).into(), pretty: false }).unwrap();
+        let bytes = encode(&[Layer::GodotEnc(info)], &Content::Json { value: serde_json::json!({"hp": 5}).into(), layout: Layout::Compact }).unwrap();
         let locked = decode(&bytes);
         assert!(matches!(locked.content, Content::Binary(_)));
         assert!(locked.hint.unwrap().contains("password"));
@@ -4623,5 +4658,18 @@ mod speed_tests {
                 assert!(took.as_secs_f64() < 5.0, "{name} as {file}: {took:?} ({})", describe(&d.layers, &d.content));
             }
         }
+    }
+}
+
+#[cfg(test)]
+mod download_only_tests {
+    use super::*;
+
+    #[test]
+    fn says_which_saves_need_the_download() {
+        let note = |b: &[u8]| download_only(&Content::Binary(b.to_vec()));
+        assert!(note(b"SQLite format 3\0rest").is_some());
+        assert!(note(b"\0\xbf\0\0\0\x20TCSO\0\x04\0\0\0\0\0").is_some());
+        assert!(note(&[1, 2, 3, 4]).is_none());
     }
 }

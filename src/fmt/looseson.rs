@@ -84,7 +84,9 @@ pub fn open(data: &[u8], trimmed_is_json: impl FnOnce() -> bool) -> Option<Vec<u
     }
     out.push_str(&t[last..]);
     serde_json::from_str::<serde_json::Value>(&out).ok()?;
-    Some(out.into_bytes())
+    // Ordinary JSON with a damaged character can get this far too; only what goes back to the
+    // same text is this format.
+    (pack(out.as_bytes()) == data).then(|| out.into_bytes())
 }
 
 /// Whether `serde_json::from_str(t)` takes `t`, which starts with `{` after any white space:
@@ -164,5 +166,10 @@ mod tests {
         // White space serde_json doesn't take: not plain JSON to it, and no bare values either.
         assert!(open("\u{a0}{\"a\": 1}".as_bytes()).is_none());
     }
-}
 
+    #[test]
+    fn damaged_json_is_not_taken_for_this_format() {
+        assert!(open(br#"{"garage":$1788277872, "a": {}}"#).is_none());
+        assert!(open(br#"{"at":{0.5,"on":true}}"#).is_some());
+    }
+}

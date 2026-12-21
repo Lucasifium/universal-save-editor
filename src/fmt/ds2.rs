@@ -107,7 +107,7 @@ pub fn unpack(d: &[u8]) -> Option<(Wrap, Vec<u8>)> {
     let mut at = body + 16 + 4 * count;
     for i in 0..count {
         let n = u32::from_le_bytes(sizes[4 * i..4 * i + 4].try_into().unwrap()) as usize;
-        if at + n > d.len() {
+        if at.saturating_add(n) > d.len() {
             return None;
         }
         chunks.push((at, n));
@@ -140,7 +140,7 @@ fn fix_md5(p: &mut [u8]) {
         return;
     }
     let n = u32::from_le_bytes(p[0x1FC..0x200].try_into().unwrap()) as usize;
-    if 0x200 + n > p.len() {
+    if 0x200usize.saturating_add(n) > p.len() {
         return;
     }
     use md5::Digest;

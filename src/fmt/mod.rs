@@ -175,6 +175,7 @@ pub mod oni_map;
 pub mod owlcat;
 pub(crate) mod ree;
 pub mod mhrise_names;
+pub mod mhwilds_names;
 mod ree_names;
 mod ree_names_more;
 pub(crate) mod er_items;
@@ -201,7 +202,10 @@ pub mod moai;
 pub mod hades_data;
 pub mod luabins;
 pub mod essentials;
+pub mod essentials_classic;
+pub mod pif;
 pub mod marshal;
+mod marshal_graph;
 pub mod msgpack;
 pub mod nightreign;
 pub mod ninesols;
@@ -220,6 +224,7 @@ pub mod ttyd;
 pub mod smrpg;
 mod console_b_samples;
 pub mod warband;
+mod warband_fire_names;
 mod warband_names;
 pub mod ac8;
 pub mod morrowind;
@@ -248,6 +253,10 @@ pub mod sn2;
 pub mod ff16;
 pub mod atomic_heart;
 pub mod deathloop;
+pub mod gta5;
+mod gta5_names;
+pub mod jade;
+mod jade_names;
 pub mod rdr;
 mod rdr2_names;
 mod rdr2_compendium;
@@ -266,18 +275,27 @@ pub mod redpkg;
 mod cyberpunk_names;
 pub mod kenshi;
 pub mod p3r;
+mod p3r_forms;
+mod p3r_tables;
 pub mod p4g;
+mod p4g_forms;
 mod p4g_tables;
+mod p5s;
+mod p5s_tables;
 pub mod ao;
 pub mod p3p;
 mod p3p_tables;
 pub mod ffx2;
 pub mod ffx2_tables;
 pub mod dead_rising;
+pub mod ff12;
+mod ff12_tables;
 pub mod ff13;
 pub mod ff13_tables;
 pub mod ffr;
+mod persona;
 pub mod p5r;
+mod p5r_forms;
 mod p5r_items;
 mod p5r_tables;
 pub mod astlibra;
@@ -366,6 +384,8 @@ pub mod xenoverse2;
 pub mod neptunia;
 pub mod wo4;
 pub mod ninokuni;
+pub mod ninokuni2;
+pub mod ninokuni2_names;
 pub mod bayonetta;
 pub mod bloodborne;
 pub mod edf5;
@@ -396,6 +416,9 @@ pub mod sw2;
 pub mod dw4h;
 pub mod falcom;
 mod falcom_tables;
+pub mod mm7;
+pub mod numenera;
+pub mod vampyr;
 pub mod obsidian;
 pub mod pillars;
 pub mod roadhog;
@@ -422,6 +445,7 @@ pub mod nier;
 pub mod dbpf;
 pub mod pvz;
 pub mod gta3;
+pub mod gtade;
 pub mod gtasa;
 pub mod gta4;
 pub mod arkhamcity;
@@ -451,6 +475,7 @@ pub mod plistf;
 pub mod pokemon12;
 pub mod pkm;
 pub mod pkm_3ds;
+pub mod pkm_lgpe;
 pub mod pkm_nds;
 pub mod pkm_switch;
 pub mod pokemon3;
@@ -711,6 +736,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if gta5::looks(d) {
+        if let Some(t) = gta5::parse(d) {
+            return Some(t);
+        }
+    }
     if rdr::looks_2(d) {
         if let Some(t) = rdr::parse_2(d) {
             return Some(t);
@@ -840,6 +870,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if pkm_3ds::looks(d) {
         if let Ok(t) = pkm_3ds::parse(d) {
+            return Some(t);
+        }
+    }
+    if pkm_lgpe::looks(d) {
+        if let Ok(t) = pkm_lgpe::parse(d) {
             return Some(t);
         }
     }
@@ -1183,6 +1218,26 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if mm7::looks(d) {
+        if let Some(t) = mm7::parse(d) {
+            return Some(t);
+        }
+    }
+    if vampyr::looks(d) {
+        if let Ok(t) = vampyr::parse(d) {
+            return Some(t);
+        }
+    }
+    if jade::looks(d) {
+        if let Some(t) = jade::parse(d) {
+            return Some(t);
+        }
+    }
+    if ninokuni2::looks(d) {
+        if let Ok(t) = ninokuni2::parse(d) {
+            return Some(t);
+        }
+    }
     if ninokuni::looks(d) {
         if let Ok(t) = ninokuni::parse(d) {
             return Some(t);
@@ -1498,6 +1553,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if ff12::looks(d) {
+        if let Ok(t) = ff12::parse(d) {
+            return Some(t);
+        }
+    }
     if ff13::looks(d) {
         if let Ok(t) = ff13::parse(d) {
             return Some(t);
@@ -1671,6 +1731,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if arkhamcity::looks(d) {
         if let Ok(t) = arkhamcity::parse(d) {
+            return Some(t);
+        }
+    }
+    if gtade::looks(d) {
+        if let Some(t) = gtade::parse(d) {
             return Some(t);
         }
     }
@@ -1928,6 +1993,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if numenera::looks(d) {
+        if let Ok(t) = numenera::parse(d) {
+            return Some(t);
+        }
+    }
     if pillars::looks(d) {
         if let Ok(t) = pillars::parse(d) {
             return Some(t);
@@ -2124,6 +2194,21 @@ pub(crate) fn bethesda_cp1252_encode(c: char) -> Option<u8> {
     (0x80..=0x9Fu8).find(|&b| bethesda::cp1252(b) == c)
 }
 
+/// The most bytes `packed` packed bytes can hold, with room to spare: LZ4 and LZO give at most
+/// a few hundred bytes for one. A larger plain size in a header is damage, and making room for
+/// it could ask for gigabytes, which stops the program.
+pub(crate) fn plain_limit(packed: usize) -> usize {
+    packed.saturating_mul(1024).saturating_add(1 << 20)
+}
+
+/// Unpacks one LZ4 block that says it holds `size` bytes.
+pub(crate) fn lz4_block(packed: &[u8], size: usize) -> Option<Vec<u8>> {
+    if size > plain_limit(packed.len()) {
+        return None;
+    }
+    lz4_flex::block::decompress(packed, size).ok()
+}
+
 /// CRC-32/BZIP2 (MSB-first, polynomial 0x04C11DB7), as XCOM uses.
 pub(crate) fn crc32_bzip2(d: &[u8]) -> u32 {
     static T: std::sync::OnceLock<[u32; 256]> = std::sync::OnceLock::new();
@@ -2202,6 +2287,18 @@ pub(crate) fn find_bytes(hay: &[u8], needle: &[u8]) -> Option<usize> {
 
 #[cfg(test)]
 mod crc_tests {
+    /// A header naming a plain size the packed data can't hold is refused before room for it is
+    /// made (running out of memory there would stop the program).
+    #[test]
+    fn impossible_unpacked_sizes_are_refused() {
+        let plain = vec![7u8; 3_000_000];
+        let packed = lz4_flex::block::compress(&plain);
+        assert_eq!(super::lz4_block(&packed, plain.len()).as_deref(), Some(&plain[..]));
+        assert!(super::lz4_block(&packed[..100], u32::MAX as usize).is_none());
+        assert!(super::lz4_block(&packed, usize::MAX).is_none());
+        assert_eq!(super::plain_limit(usize::MAX), usize::MAX);
+    }
+
     #[test]
     fn find_bytes_matches_windows() {
         let hay: Vec<u8> = (0..3000u32).map(|i| b"abcab\0zabq"[(i.wrapping_mul(2_654_435_761) >> 20) as usize % 10]).collect();

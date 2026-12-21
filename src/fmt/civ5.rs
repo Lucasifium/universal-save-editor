@@ -127,7 +127,7 @@ fn turn_limit(h: &[u8], map: &str) -> Option<usize> {
         from += i + 1;
     }
     let at = last?;
-    (u32_at(h, at)? == 0 && u32_at(h, at + 4)? <= 100_000 && u32_at(h, at + 12)? == SLOTS as u32).then_some(at + 4)
+    (u32_at(h, at)? == 0 && u32_at(h, at + 12)? == SLOTS as u32).then_some(at + 4)
 }
 
 const VICTORIES: [&str; 5] = ["Time", "Science", "Domination", "Cultural", "Diplomatic"];
@@ -227,7 +227,12 @@ struct Treasury {
 /// Every treasury block in the game state, in order, with the number of turns it covers.
 fn treasuries(s: &[u8], turn: u32) -> Vec<Treasury> {
     let mut out = vec![];
+    // The slowest game speed ends after 1,500 turns.
+    if turn > 5_000 {
+        return out;
+    }
     let mut from = 0;
+    let mut wrong = 0;
     // Before the two histories stand the block's version and nine numbers, gold first.
     while from + 48 <= s.len() {
         let Some(i) = s[from..].windows(4).position(|w| (w[0] == 1 || w[0] == 2) && w[1..] == [0, 0, 0]) else { break };
@@ -243,6 +248,12 @@ fn treasuries(s: &[u8], turn: u32) -> Vec<Treasury> {
         if grows * 4 >= n as usize - 1 {
             out.push(Treasury { at: at + 4, turns: n });
             from = change + n as usize * 4;
+        } else {
+            // Real saves have a handful of look-alikes; many more mean a damaged or made-up file.
+            wrong += 1;
+            if wrong > 10_000 {
+                return vec![];
+            }
         }
     }
     out
@@ -253,12 +264,10 @@ fn golds(state: &[u8], turn: u32, slots: &[u32], civs: Option<&[String]>) -> Vec
     let blocks = treasuries(state, turn);
     let named = |i: usize| civs.is_none_or(|c| !c[i].is_empty());
     let living = (0..SLOTS - 1).filter(|&i| matches!(slots[i], 1 | 3)).count();
-    let out = |r: std::ops::Range<usize>| r.filter(|&i| slots[i] == 2 && civs.is_some() && named(i)).count();
-    let (fallen, fallen_majors) = (out(0..SLOTS - 1), out(0..MAJORS));
-    // One each, and one for the barbarians. A civilization that is out of the game may have
-    // stopped keeping its history, so with one of those the count has to leave no doubt.
-    let sure = blocks.len() == living + fallen + 1 || blocks.len() == living + 1 || (fallen_majors == 0 && blocks.len() > living && blocks.len() <= living + fallen + 1);
-    if !sure {
+    let fallen = (0..SLOTS - 1).filter(|&i| slots[i] == 2 && civs.is_some() && named(i)).count();
+    // One each, and one for the barbarians. Players out of the game either all keep a history
+    // of full length or none does; any other count leaves doubt about whose gold is whose.
+    if blocks.len() != living + fallen + 1 && blocks.len() != living + 1 {
         return vec![];
     }
     let with_fallen = blocks.len() == living + fallen + 1;
@@ -284,7 +293,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.info(&["Game", "Mode"], *m);
     }
     if let Some(at) = turn_limit(h, &words[6]) {
-        b.field(&["Game", "Last turn"], 8 + at, Kind::U32);
+        b.ranged(&["Game", "Last turn"], 8 + at, Kind::U32, 0, i64::from(i32::MAX));
     }
     if let Some(at) = victories(h) {
         for (i, v) in VICTORIES.iter().enumerate() {

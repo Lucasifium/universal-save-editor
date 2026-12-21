@@ -309,7 +309,7 @@ fn splice(d: &mut Vec<u8>, at: usize, end: usize, from: usize, to: usize, new: V
         return Err(bad());
     }
     let len = i32_at(d, at - 8).ok_or_else(bad)?;
-    if len < 4 || at - 4 + len as usize > d.len() || at - 4 + (len as usize) < end {
+    if len < 4 || (at - 4).saturating_add(len as usize) > d.len() || at - 4 + (len as usize) < end {
         return Err(bad());
     }
     let len = (i64::from(len) + new.len() as i64 - (to - from) as i64) as i32;

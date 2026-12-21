@@ -103,7 +103,7 @@ struct Reader<'a> {
 impl Reader<'_> {
     fn take(&mut self, n: usize) -> Result<usize, String> {
         let at = self.pos;
-        if at + n > self.d.len() {
+        if at.saturating_add(n) > self.d.len() {
             return Err("unexpected end of player file".into());
         }
         self.pos += n;

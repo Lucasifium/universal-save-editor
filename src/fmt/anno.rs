@@ -110,7 +110,7 @@ fn rda_write(d: &[u8], entries: &[Entry], replace: &HashMap<String, Vec<u8>>) ->
 /// An inner file: zlib streams, then the unpacked size.
 fn unpack(b: &[u8]) -> Option<Vec<u8>> {
     let size = u32at(b, b.len().checked_sub(4)?)? as usize;
-    let mut out = Vec::with_capacity(size);
+    let mut out = Vec::with_capacity(size.min(super::plain_limit(b.len())));
     let mut rest = &b[..b.len() - 4];
     while !rest.is_empty() {
         let mut z = flate2::read::ZlibDecoder::new(rest);
@@ -166,7 +166,7 @@ fn walk(d: &[u8], mut f: impl FnMut(&[&str], &str, usize, usize)) -> Option<()> 
         let id = u32at(d, p + 4)? as i32;
         p += 8;
         if id >= 0x8000 {
-            if p + size > end {
+            if p.saturating_add(size) > end {
                 return None;
             }
             f(&stack, attrs.get(&id).map_or("", String::as_str), p, size);

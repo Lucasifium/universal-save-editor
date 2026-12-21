@@ -1,945 +1,945 @@
-# Monster Hunter: World item names by id (base game, ids 1-999), from mhw-save-editor by Emanem (GPL-3.0)
-1	Potion
-2	Mega Potion
-3	Max Potion
-4	Ancient Potion
-5	Antidote
-6	Herbal Medicine
-7	Nulberry
-8	Energy Drink
-9	Ration
-10	Rare Steak
-11	Well-done Steak
-12	Burnt Meat
-13	Cool Drink
-14	Nutrients
-15	Mega Nutrients
-16	Immunizer
-17	Astera Jerky
-18	Dash Juice
-19	Mega Dash Juice
-20	Might Seed
-21	Demondrug
-22	Mega Demondrug
-23	Might Pill
-24	Adamant Seed
-25	Armorskin
-26	Mega Armorskin
-27	Adamant Pill
-28	Lifepowder
-29	Herbal Powder
-30	Demon Powder
-31	Hardshell Powder
-32	Honey
-33	Herb
-34	Antidote Herb
-35	Fire Herb
-36	Flowfern
-37	Snow Herb
-38	Sleep Herb
-39	Ivy
-40	Smokenut
-41	Dragonfell Berry
-42	Blue Mushroom
-43	Mandragora
-44	Nitroshroom
-45	Devil's Blight
-46	Parashroom
-47	Toadstool
-48	Exciteshroom
-49	Bitterbug
-50	Flashbug
-51	Godbug
-52	Thunderbug
-53	Baitbug
-54	Kelbi Horn
-55	Dash Extract
-56	Nourishing Extract
-57	Screamer Sac
-58	Catalyst
-59	Tranq Bomb
-60	Flash Pod
-61	Screamer Pod
-62	Smoke Bomb
-63	Poison Smoke Bomb
-64	Farcaster
-65	Raw Meat
-66	Poisoned Meat
-67	Tinged Meat
-68	Drugged Meat
-69	Gunpowder
-70	Small Barrel
-71	Barrel Bomb
-72	Bounce Bomb
-73	Mega Bounce Bomb
-74	Large Barrel
-75	Large Barrel Bomb
-76	Mega Barrel Bomb
-77	Spider Web
-78	Net
-79	Trap Tool
-80	Pitfall Trap
-81	Shock Trap
-82	Rolled-up Dung
-83	Dung
-84	Dung Pod
-85	Arowana Bait
-86	Gunpowderfish Bait
-87	Goldenfish Bait
-88	Boomerang
-89	Binoculars
-90	Powercharm
-91	Powertalon
-92	Armorcharm
-93	Armortalon
-94	Needleberry
-95	Blastnut
-96	Dragonstrike Nut
-97	Slashberry
-98	Latchberry
-99	Bomberry
-100	Flamenut
-101	Blazenut
-102	Gunpowder Level 2
-103	Gunpowder Level 3
-104	Whetfish Fin
-105	Whetfish Fin+
-106	Sushifish Scale
-107	Great Sushifish Scale
-108	Gunpowderfish Scale
-109	Great Gunpowderfish Scale
-110	Burst Arowana Scale
-111	Great Burst Arowana Scale
-112	Bomb Arowana Scale
-113	Great Bomb Arowana Scale
-114	Whetstone
-115	Capture Net
-116	Fishing Rod
-117	BBQ Spit
-118	Ghillie Mantle
-119	Temporal Mantle
-120	Health Booster
-121	Rocksteady Mantle
-122	Challenger Mantle
-123	Vitality Mantle
-124	Fireproof Mantle
-125	Waterproof Mantle
-126	Iceproof Mantle
-127	Thunderproof Mantle
-128	Dragonproof Mantle
-129	Cleanser Booster
-130	Glider Mantle
-131	Evasion Mantle
-132	Impact Mantle
-133	Apothecary Mantle
-134	Immunity Mantle
-135	Affinity Booster
-136	Bandit Mantle
-137	Normal Ammo 1
-138	Normal Ammo 2
-139	Normal Ammo 3
-140	Pierce Ammo 1
-141	Pierce Ammo 2
-142	Pierce Ammo 3
-143	Spread Ammo 1
-144	Spread Ammo 2
-145	Spread Ammo 3
-146	Sticky Ammo 1
-147	Sticky Ammo 2
-148	Sticky Ammo 3
-149	Cluster Bomb 1
-150	Cluster Bomb 2
-151	Cluster Bomb 3
-152	Flaming Ammo
-153	Water Ammo
-154	Thunder Ammo
-155	Freeze Ammo
-156	Dragon Ammo
-157	Poison Ammo 1
-158	Poison Ammo 2
-159	Paralysis Ammo 1
-160	Paralysis Ammo 2
-161	Sleep Ammo 1
-162	Sleep Ammo 2
-163	Exhaust Ammo 1
-164	Exhaust Ammo 2
-165	Recover Ammo 1
-166	Recover Ammo 2
-167	Wyvern Ammo
-168	Slicing Ammo
-169	Tranq Ammo
-170	Demon Ammo
-171	Armor Ammo
-172	(None)
-173	Close-range Coating
-174	Empty Phial
-175	Power Coating
-176	Poison Coating
-177	Paralysis Coating
-178	Sleep Coating
-179	Exhaust Coating
-180	Blast Coating
-181	First-aid Med
-182	First-aid Med+
-183	EZ Ration
-184	EZ Lifepowder
-185	EZ Max Potion
-186	EZ Large Barrel Bomb
-187	EZ Shock Trap
-188	EZ Pitfall Trap
-189	EZ Herbal Powder
-190	EZ Demon Powder
-191	EZ Hardshell Powder
-192	EZ Dung Pod
-193	EZ Flash Pod
-194	EZ Screamer Pod
-195	Throwing Knife
-196	Poison Knife
-197	Sleep Knife
-198	Paralysis Knife
-199	Tranq Knife
-200	EZ Farcaster
-201	EZ Tranq Bomb
-202	Ballista Ammo
-203	One-shot Binder
-204	Cannon Ammo
-205	Iron Ore
-206	Machalite Ore
-207	Dragonite Ore
-208	Carbalite Ore
-209	Fucium Ore
-210	Earth Crystal
-211	Coral Crystal
-212	Dragonvein Crystal
-213	Lightcrystal
-214	Novacrystal
-215	Firecell Stone
-216	Aquacore Ore
-217	Spiritcore Ore
-218	Dreamcore Ore
-219	Dragoncore Ore
-220	Armor Sphere
-221	Armor Sphere+
-222	Advanced Armor Sphere
-223	Hard Armor Sphere
-224	Heavy Armor Sphere
-225	Sturdy Bone
-226	Quality Bone
-227	Ancient Bone
-228	Boulder Bone
-229	Coral Bone
-230	Warped Bone
-231	Brutal Bone
-232	Dragonbone Relic
-233	Unknown Skull
-234	Great Hornfly
-235	Sinister Cloth
-236	Monster Bone S
-237	Monster Bone M
-238	Monster Bone L
-239	Monster Bone+
-240	Monster Keenbone
-241	Monster Hardbone
-242	Elder Dragon Bone
-243	Sharp Claw
-244	Piercing Claw
-245	Monster Fluid
-246	Monster Broth
-247	Poison Sac
-248	Toxin Sac
-249	Paralysis Sac
-250	Omniplegia Sac
-251	Sleep Sac
-252	Coma Sac
-253	Flame Sac
-254	Inferno Sac
-255	Aqua Sac
-256	Torrent Sac
-257	Frost Sac
-258	Freezer Sac
-259	Electro Sac
-260	Thunder Sac
-261	Bird Wyvern Gem
-262	Wyvern Gem
-263	Elder Dragon Blood
-264	Mosswine Hide
-265	Warm Pelt
-266	High-quality Pelt
-267	Vespoid Shell
-268	Vespoid Carapace
-269	Vespoid Wing
-270	Vespoid Innerwing
-271	Hornetaur Shell
-272	Hornetaur Wing
-273	Hornetaur Head
-274	Hornetaur Carapace
-275	Hornetaur Innerwing
-276	Gajau Skin
-277	Gajau Whisker
-278	Gajau Scale
-279	Grand Gajau Whisker
-280	Wingdrake Hide
-281	Wingdrake Hide+
-282	Barnos Hide+
-283	Barnos Talon
-284	Kestodon Shell
-285	Kestodon Scalp
-286	Kestodon Carapace
-287	Gastodon Carapace
-288	Gastodon Horn
-289	Jagras Scale
-290	Jagras Hide
-291	Jagras Scale+
-292	Jagras Hide+
-293	Shamos Scale
-294	Shamos Hide
-295	Shamos Scale+
-296	Shamos Hide+
-297	Girros Scale
-298	Girros Hide
-299	Girros Fang
-300	Girros Scale+
-301	Girros Hide+
-302	Great Jagras Scale
-303	Great Jagras Hide
-304	Great Jagras Mane
-305	Great Jagras Claw
-306	Great Jagras Scale+
-307	Great Jagras Hide+
-308	Great Jagras Claw+
-309	Kulu-Ya-Ku Scale
-310	Kulu-Ya-Ku Hide
-311	Kulu-Ya-Ku Plume
-312	Kulu-Ya-Ku Beak
-313	Kulu-Ya-Ku Scale+
-314	Kulu-Ya-Ku Hide+
-315	Kulu-Ya-Ku Plume+
-316	Kulu-Ya-Ku Beak+
-317	Pukei-Pukei Scale
-318	Pukei-Pukei Shell
-319	Pukei-Pukei Quill
-320	Pukei-Pukei Sac
-321	Pukei-Pukei Tail
-322	Pukei-Pukei Scale+
-323	Pukei-Pukei Carapace
-324	Pukei-Pukei Wing
-325	Pukei-Pukei Sac+
-326	Barroth Shell
-327	Barroth Ridge
-328	Barroth Claw
-329	Barroth Scalp
-330	Barroth Tail
-331	Fertile Mud
-332	Barroth Carapace
-333	Barroth Ridge+
-334	Barroth Claw+
-335	Jyuratodus Scale
-336	Jyuratodus Shell
-337	Jyuratodus Fang
-338	Jyuratodus Fin
-339	Jyuratodus Scale+
-340	Jyuratodus Carapace
-341	Jyuratodus Fang+
-342	Jyuratodus Fin+
-343	Tobi-Kadachi Scale
-344	Tobi-Kadachi Pelt
-345	Tobi-Kadachi Membrane
-346	Tobi-Kadachi Claw
-347	Tobi-Kadachi Electrode
-348	Tobi-Kadachi Scale+
-349	Tobi-Kadachi Pelt+
-350	Tobi-Kadachi Claw+
-351	Tobi-Kadachi Electrode+
-352	Anjanath Scale
-353	Anjanath Pelt
-354	Anjanath Fang
-355	Anjanath Nosebone
-356	Anjanath Tail
-357	Anjanath Plate
-358	Anjanath Scale+
-359	Anjanath Pelt+
-360	Anjanath Fang+
-361	Anjanath Nosebone+
-362	Anjanath Gem
-363	Rathian Scale
-364	Rathian Shell
-365	Rathian Webbing
-366	Rathian Spike
-367	Rathian Plate
-368	Rathian Scale+
-369	Rathian Carapace
-370	Rathian Spike+
-371	Rathian Ruby
-372	Pink Rathian Scale+
-373	Pink Rathian Carapace
-374	Tzitzi-Ya-Ku Scale
-375	Tzitzi-Ya-Ku Hide
-376	Tzitzi-Ya-Ku Claw
-377	Tzitzi-Ya-Ku Photophore
-378	Tzitzi-Ya-Ku Scale+
-379	Tzitzi-Ya-Ku Hide+
-380	Tzitzi-Ya-Ku Claw+
-381	Tzitzi-Ya-Ku Photophore+
-382	Paolumu Pelt
-383	Paolumu Scale
-384	Paolumu Shell
-385	Paolumu Webbing
-386	Paolumu Pelt+
-387	Paolumu Scale+
-388	Paolumu Carapace+
-389	Paolumu Wing
-390	Great Girros Scale
-391	Great Girros Hide
-392	Great Girros Hood
-393	Great Girros Fang
-394	Great Girros Tail
-395	Great Girros Scale+
-396	Great Girros Hide+
-397	Great Girros Hood+
-398	Great Girros Fang+
-399	Radobaan Scale
-400	Radobaan Shell
-401	Radobaan Oilshell
-402	Wyvern Bonemass
-403	Radobaan Jaw
-404	Radobaan Marrow
-405	Radobaan Scale+
-406	Radobaan Carapace
-407	Radobaan Medulla
-408	Legiana Scale
-409	Legiana Hide
-410	Legiana Claw
-411	Legiana Webbing
-412	Legiana Tail Webbing
-413	Legiana Plate
-414	Legiana Scale+
-415	Legiana Hide+
-416	Legiana Claw+
-417	Legiana Wing
-418	Legiana Gem
-419	Odogaron Scale
-420	Odogaron Sinew
-421	Odogaron Claw
-422	Odogaron Fang
-423	Odogaron Tail
-424	Odogaron Plate
-425	Odogaron Scale+
-426	Odogaron Sinew+
-427	Odogaron Claw+
-428	Odogaron Fang+
-429	Odogaron Gem
-430	Rathalos Scale
-431	Rathalos Shell
-432	Rathalos Webbing
-433	Rathalos Tail
-434	Rath Wingtalon
-435	Rathalos Marrow
-436	Rathalos Plate
-437	Rathalos Scale+
-438	Rathalos Carapace
-439	Rathalos Wing
-440	Rathalos Medulla
-441	Rathalos Ruby
-442	Azure Rathalos Scale+
-443	Azure Rathalos Carapace
-444	Azure Rathalos Tail
-445	Azure Rathalos Wing
-446	Diablos Shell
-447	Diablos Ridge
-448	Diablos Tailcase
-449	Diablos Fang
-450	Twisted Horn
-451	Diablos Marrow
-452	Diablos Carapace
-453	Diablos Ridge+
-454	Majestic Horn
-455	Blos Medulla
-456	Black Diablos Carapace
-457	Black Diablos Ridge+
-458	Black Spiral Horn+
-459	Kirin Hide
-460	Kirin Tail
-461	Kirin Mane
-462	Kirin Thunderhorn
-463	Kirin Hide+
-464	Kirin Thundertail
-465	Kirin Azure Horn
-466	Zorah Magdaros Inner Scale
-467	Zorah Magdaros Heat Scale
-468	Zorah Magdaros Carapace
-469	Zorah Magdaros Ridge
-470	Zorah Magdaros Pleura
-471	Zorah Magdaros Brace
-472	Zorah Magdaros Magma
-473	Zorah Magdaros Gem
-474	Dodogama Scale+
-475	Dodogama Hide+
-476	Dodogama Jaw
-477	Dodogama Talon
-478	Dodogama Tail
-479	Lavasioth Scale+
-480	Lavasioth Carapace
-481	Lavasioth Fang+
-482	Lavasioth Fin+
-483	Uragaan Scale+
-484	Uragaan Carapace
-485	Uragaan Jaw
-486	Uragaan Scute
-487	Uragaan Marrow
-488	Uragaan Ruby
-489	Lava Nugget
-490	Bazelgeuse Scale+
-491	Bazelgeuse Carapace
-492	Bazelgeuse Tail
-493	Bazelgeuse Fuse
-494	Bazelgeuse Talon
-495	Bazelgeuse Wing
-496	Bazelgeuse Gem
-497	Immortal Dragonscale
-498	Nergigante Carapace
-499	Nergigante Barbs
-500	Nergigante Tail
-501	Nergigante Horn+
-502	Nergigante Talon
-503	Nergigante Regrowth Plate
-504	Nergigante Gem
-505	Deceased Scale
-506	Vaal Hazak Carapace
-507	Vaal Hazak Membrane
-508	Vaal Hazak Tail
-509	Vaal Hazak Fang+
-510	Vaal Hazak Talon
-511	Vaal Hazak Wing
-512	Vaal Hazak Miasmacryst
-513	Vaal Hazak Gem
-514	Teostra Carapace
-515	Teostra Mane
-516	Teostra Tail
-517	Teostra Horn+
-518	Fire Dragon Scale+
-519	Teostra Claw+
-520	Teostra Webbing
-521	Teostra Powder
-522	Teostra Gem
-523	Daora Carapace
-524	Daora Dragon Scale+
-525	Daora Webbing
-526	Daora Horn+
-527	Daora Tail
-528	Daora Claw+
-529	Daora Gem
-530	Xeno'jiiva Soulscale
-531	Xeno'jiiva Shell
-532	Xeno'jiiva Veil
-533	Xeno'jiiva Tail
-534	Xeno'jiiva Horn
-535	Xeno'jiiva Claw
-536	Xeno'jiiva Wing
-537	Xeno'jiiva Crystal
-538	Xeno'jiiva Gem
-539	??? Scale
-540	??? Shell
-541	??? Membrane
-542	??? Tail
-543	??? Horn
-544	??? Claw
-545	??? Wing
-546	??? Crystal
-547	??? Gem
-548	Mysterious Feystone
-549	Glowing Feystone
-550	Worn Feystone
-551	Warped Feystone
-552	Sullied Streamstone
-553	Shining Streamstone
-554	Streamstone Shard
-555	Streamstone
-556	Gleaming Streamstone
-557	Warrior's Streamstone: Sword
-558	Warrior's Streamstone: Blade
-559	Warrior's Streamstone: Hammer
-560	Warrior's Streamstone: Lance
-561	Warrior's Streamstone: Axe
-562	Warrior's Streamstone: Shaft
-563	Warrior's Streamstone: Ranged
-564	Hero's Streamstone: Sword
-565	Hero's Streamstone: Blade
-566	Hero's Streamstone: Hammer
-567	Hero's Streamstone: Lance
-568	Hero's Streamstone: Axe
-569	Hero's Streamstone: Shaft
-570	Hero's Streamstone: Ranged
-571	Voucher
-572	First Wyverian Print
-573	Deluxe First Wyverian Print
-574	Steel Wyverian Print
-575	Silver Wyverian Print
-576	Gold Wyverian Print
-577	Commendation
-578	High Commendation
-579	Research Commission Ticket
-580	Pukei Coin
-581	Kulu Coin
-582	Rathian Coin
-583	Tzitzi Coin
-584	Barroth Coin
-585	Gama Coin
-586	Rathalos Coin
-587	Brute Coin
-588	Flying Coin
-589	Pinnacle Coin
-590	Hunter King Coin
-591	Ace Hunter Coin
-592	Steel Egg
-593	Silver Egg
-594	Golden Egg
-595	Chipped Scale
-596	Large Scale
-597	Beautiful Scale
-598	Lustrous Scale
-599	Glimmering Scale
-600	Bhernastone
-601	Dundormarin
-602	Loc Lac Ore
-603	Val Habar Quartz
-604	Minegardenite
-605	Golden Scale
-606	Golden Scale+
-607	Platinum Scale
-608	Platinum Scale+
-609	Gilded Scale
-610	Gilded Scale+
-611	White Liver
-612	Wyvern Tear
-613	Large Wyvern Tear
-614	Dragon Treasure
-615	Old Dragon Treasure
-616	Sunbloom
-617	Shinebloom
-618	Goldbloom
-619	Gourmet Shroomcap
-620	Exquisite Shroomcap
-621	Spirit Shroomcap
-622	Bauble Cactus
-623	Jewel Cactus
-624	Kingly Cactus
-625	Hardfruit
-626	Rockfruit
-627	Wildfruit
-628	Super Abalone
-629	Choice Abalone
-630	Precious Abalone
-631	Light Pearl
-632	Deep Pearl
-633	Innocent Pearl
-634	Forgotten Fossil
-635	Legendary Fossil
-636	Mystical Fossil
-637	Underground Fruit
-638	Tainted Fruit
-639	Elysian Fruit
-640	Gaia Amber
-641	Dragonvein Amber
-642	Ancient Amber
-643	Blue Beryl
-644	True Beryl
-645	Abyssal Beryl
-646	Sunkissed Grass
-647	Moonlit Mushroom
-648	Dragonbloom
-649	Divineapple
-650	Violet Abalone
-651	Platinum Pearl
-652	Wicked Fossil
-653	Heavenberry
-654	Twilight Stone
-655	Noahstone
-656	Wyvern Egg
-657	Herbivore Egg
-658	Lump of Meat
-659	Shepherd Hare
-660	Pilot Hare
-661	Woodland Pteryx
-662	Forest Pteryx
-663	Cobalt Flutterfly
-664	Phantom Flutterfly
-665	Climbing Joyperch
-666	Forest Gekko
-667	Wildspire Gekko
-668	Gloom Gekko
-669	Moonlight Gekko
-670	Vaporonid
-671	Scavantula
-672	Revolture
-673	Blissbill
-674	Omenfly
-675	Augurfly
-676	Scalebat
-677	Dung Beetle
-678	Bomb Beetle
-679	Pink Parexus
-680	Great Pink Parexus
-681	Burst Arowana
-682	Bomb Arowana
-683	Great Burst Arowana
-684	Great Bomb Arowana
-685	Elegant Coralbird
-686	Dapper Coralbird
-687	Andangler
-688	Downy Crake
-689	Bristly Crake
-690	Hopguppy
-691	Petricanths
-692	Paratoad
-693	Sleeptoad
-694	Nitrotoad
-695	Wiggler
-696	Wiggler Queen
-697	Vigorwasp
-698	Giant Vigorwasp
-699	Flying Meduso
-700	Carrier Ant
-701	Hercudrome
-702	Gold Hercudrome
-703	Prism Hercudrome
-704	Emperor Hopper
-705	Tyrant Hopper
-706	Flashfly
-707	Grandfather Mantagrell
-708	Iron Helmcrab
-709	Soldier Helmcrab
-710	Emerald Helmcrab
-711	Whetfish
-712	Great Whetfish
-713	Gastronome Tuna
-714	Great Gastronome Tuna
-715	King Marlin
-716	Great King Marlin
-717	Goldenfish
-718	Platinumfish
-719	Great Goldenfish
-720	Great Platinumfish
-721	Goldenfry
-722	Great Goldenfry
-723	Sushifish
-724	Great Sushifish
-725	Gunpowderfish
-726	Great Gunpowderfish
-727	Antidote Jewel 1
-728	Antipara Jewel 1
-729	Pep Jewel 1
-730	Steadfast Jewel 1
-731	Antiblast Jewel 1
-732	Suture Jewel 1
-733	Def Lock Jewel 1
-734	Earplug Jewel 3
-735	Wind Resist Jewel 2
-736	Footing Jewel 2
-737	Fertilizer Jewel 1
-738	Heat Resist Jewel 2
-739	Attack Jewel 1
-740	Defense Jewel 1
-741	Vitality Jewel 1
-742	Recovery Jewel 1
-743	Fire Res Jewel 1
-744	Water Res Jewel 1
-745	Ice Res Jewel 1
-746	Thunder Res Jewel 1
-747	Dragon Res Jewel 1
-748	Resistor Jewel 1
-749	Blaze Jewel 1
-750	Stream Jewel 1
-751	Frost Jewel 1
-752	Bolt Jewel 1
-753	Dragon Jewel 1
-754	Venom Jewel 1
-755	Paralyzer Jewel 1
-756	Sleep Jewel 1
-757	Blast Jewel 1
-758	Poisoncoat Jewel 3
-759	Paracoat Jewel 3
-760	Sleepcoat Jewel 3
-761	Blastcoat Jewel 3
-762	Powercoat Jewel 3
-763	Release Jewel 3
-764	Expert Jewel 1
-765	Critical Jewel 2
-766	Tenderizer Jewel 2
-767	Charger Jewel 2
-768	Handicraft Jewel 3
-769	Draw Jewel 2
-770	Destroyer Jewel 2
-771	KO Jewel 2
-772	Drain Jewel 1
-773	Rodeo Jewel 2
-774	Flight Jewel 2
-775	Throttle Jewel 2
-776	Challenger Jewel 2
-777	Flawless Jewel 2
-778	Potential Jewel 2
-779	Fortitude Jewel 1
-780	Furor Jewel 2
-781	Sonorous Jewel 1
-782	Magazine Jewel 2
-783	Trueshot Jewel 1
-784	Artillery Jewel 1
-785	Heavy Artillery Jewel 1
-786	Sprinter Jewel 2
-787	Physique Jewel 2
-788	Flying Leap Jewel 1
-789	Refresh Jewel 2
-790	Hungerless Jewel 1
-791	Evasion Jewel 2
-792	Jumping Jewel 2
-793	Ironwall Jewel 1
-794	Sheath Jewel 1
-795	Friendship Jewel 1
-796	Enduring Jewel 1
-797	Satiated Jewel 1
-798	Gobbler Jewel 1
-799	Grinder Jewel 1
-800	Bomber Jewel 1
-801	Fungiform Jewel 1
-802	Angler Jewel 1
-803	Chef Jewel 1
-804	Transporter Jewel 1
-805	Gathering Jewel 1
-806	Honeybee Jewel 1
-807	Carver Jewel 1
-808	Protection Jewel 1
-809	Meowster Jewel 1
-810	Botany Jewel 1
-811	Geology Jewel 1
-812	Mighty Jewel 2
-813	Stonethrower Jewel 1
-814	Tip Toe Jewel 1
-815	Brace Jewel 3
-816	Scoutfly Jewel 1
-817	Crouching Jewel 1
-818	Longjump Jewel 1
-819	Smoke Jewel 1
-820	Mirewalker Jewel 1
-821	Climber Jewel 1
-822	Radiosity Jewel 1
-823	Research Jewel 1
-824	Specimen Jewel 1
-825	Miasma Jewel 1
-826	Scent Jewel 1
-827	Slider Jewel 1
-828	Intimidator Jewel 1
-829	Hazmat Jewel 1
-830	Mudshield Jewel 1
-831	Element Resist Jewel 1
-832	Slider Jewel 2
-833	Medicine Jewel 1
-834	Forceshot Jewel 3
-835	Pierce Jewel 3
-836	Spread Jewel 3
-837	Enhancer Jewel 2
-838	Crisis Jewel 1
-839	Dragonseal Jewel 3
-840	Discovery Jewel 2
-841	Detector Jewel 1
-842	Maintenance Jewel 1
-843	Vigorwasp Delivery
-844	Vigorwasp Station
-845	Flashfly Cage
-846	Thunderbug Cage
-847	Shieldspire Taunt
-848	Shieldspire Bash
-849	Coral Cheerhorn
-850	Coral Cheerbongo
-851	Plunderblade
-852	Palarang
-853	Meowlotov Assault
-854	Rath-of-Meow
-855	Invalid Message
-856	Invalid Message
-857	Invalid Message
-858	Invalid Message
-859	Stone
-860	Redpit
-861	Brightmoss
-862	Scatternut
-863	Torch Pod
-864	Bomb Pod
-865	Thorn Pod
-866	Piercing Pod
-867	Dragon Pod
-868	Crystalburst
-869	Puddle Pod
-870	Chillshroom
-871	Tailraider Voucher
-872	Emerald Shell
-873	Gajalaka Sketch
-874	Mighty Bow Jewel 2
-875	Mind's Eye Jewel 2
-876	Shield Jewel 2
-877	Sharp Jewel 2
-878	Elementless Jewel 2
-879	Deviljho Scale
-880	Deviljho Hide
-881	Deviljho Tallfang
-882	Deviljho Talon
-883	Deviljho Scalp
-884	Deviljho Tail
-885	Deviljho Saliva
-886	Deviljho Gem
-887	Kulve Taroth Golden Scale
-888	Kulve Taroth Golden Shell
-889	Kulve Taroth Golden Nugget
-890	Kulve Taroth Golden Spiralhorn
-891	Kulve Taroth Golden Tailshell
-892	Kulve Taroth Golden Glimstone
-893	Golden Fragment
-894	Golden Chunk
-895	Lunastra Scale+
-896	Lunastra Wing
-897	Lunastra Gem
-898	Lunastra Carapace
-899	Lunastra Mane
-900	Lunastra Tail
-901	Lunastra Horn
-908	Spring Blossom Ticket
-909	Summer Twilight Ticket
-910	Autumn Harvest Ticket
-911	Winter Star Ticket
-913	Spring Insect Field Guide
-914	Summer Insect Field Guide
-915	Vaal Hazak Ticket
-916	Kirin Ticket
-917	Teostra Ticket
-918	Kushala Daora Ticket
-920	Zorah Magdaros Ticket
-921	Xeno'jiiva Ticket
-922	Black Bandage
-923	Black Crystal Ticket
-924	Kulu-Ya-Ku Ticket
-925	Wiggler Ticket
-928	Mega Man Ticket
-932	Azure Star Shard
-933	Azure Stargem
-934	Red Orb
-935	Master Craftsman's Blueprint
-936	Dissolved Weapon
-937	Melded Weapon
-938	Sublimated Weapon
-939	Bushi Ticket
-940	Blossom Fireworks
-941	Twilight Fireworks
-942	Harvest Fireworks
-943	Star Fireworks
-945	Gold Scalebat
-946	Gold Helmcrab
-947	Shiny Gold Helmcrab
-948	Copper Calappa
-949	Gold Calappa
-950	Tsuchinoko
-952	Gold Chip Fragment
-953	Gold Nugget Fragment
-961	Downy Crake Ticket
-962	Bristly Crake Ticket
-963	First Fleet Ticket
-965	Lunastra Ticket
-969	Faux Ticket
-970	Faux Ticket II
+# Monster Hunter: World items (base game, ids 1-999): id, how many a pouch carries, name. Names from mhw-save-editor by Emanem (GPL-3.0), carry limits from MHW-Save-Editor by AsteriskAmpersand (GPL-3.0)
+1	10	Potion
+2	10	Mega Potion
+3	2	Max Potion
+4	1	Ancient Potion
+5	10	Antidote
+6	5	Herbal Medicine
+7	10	Nulberry
+8	10	Energy Drink
+9	10	Ration
+10	10	Rare Steak
+11	10	Well-done Steak
+12	10	Burnt Meat
+13	5	Cool Drink
+14	5	Nutrients
+15	5	Mega Nutrients
+16	10	Immunizer
+17	5	Astera Jerky
+18	5	Dash Juice
+19	5	Mega Dash Juice
+20	10	Might Seed
+21	5	Demondrug
+22	5	Mega Demondrug
+23	5	Might Pill
+24	10	Adamant Seed
+25	5	Armorskin
+26	5	Mega Armorskin
+27	5	Adamant Pill
+28	3	Lifepowder
+29	3	Herbal Powder
+30	3	Demon Powder
+31	3	Hardshell Powder
+32	10	Honey
+33	10	Herb
+34	10	Antidote Herb
+35	20	Fire Herb
+36	20	Flowfern
+37	20	Snow Herb
+38	10	Sleep Herb
+39	10	Ivy
+40	10	Smokenut
+41	10	Dragonfell Berry
+42	10	Blue Mushroom
+43	10	Mandragora
+44	20	Nitroshroom
+45	10	Devil's Blight
+46	10	Parashroom
+47	10	Toadstool
+48	10	Exciteshroom
+49	10	Bitterbug
+50	10	Flashbug
+51	10	Godbug
+52	10	Thunderbug
+53	10	Baitbug
+54	99	Kelbi Horn
+55	20	Dash Extract
+56	20	Nourishing Extract
+57	10	Screamer Sac
+58	5	Catalyst
+59	8	Tranq Bomb
+60	3	Flash Pod
+61	3	Screamer Pod
+62	3	Smoke Bomb
+63	5	Poison Smoke Bomb
+64	1	Farcaster
+65	10	Raw Meat
+66	10	Poisoned Meat
+67	10	Tinged Meat
+68	10	Drugged Meat
+69	20	Gunpowder
+70	10	Small Barrel
+71	10	Barrel Bomb
+72	5	Bounce Bomb
+73	5	Mega Bounce Bomb
+74	5	Large Barrel
+75	2	Large Barrel Bomb
+76	2	Mega Barrel Bomb
+77	10	Spider Web
+78	10	Net
+79	2	Trap Tool
+80	1	Pitfall Trap
+81	1	Shock Trap
+82	20	Rolled-up Dung
+83	10	Dung
+84	10	Dung Pod
+85	10	Arowana Bait
+86	10	Gunpowderfish Bait
+87	10	Goldenfish Bait
+88	5	Boomerang
+89	1	Binoculars
+90	1	Powercharm
+91	1	Powertalon
+92	1	Armorcharm
+93	1	Armortalon
+94	99	Needleberry
+95	30	Blastnut
+96	5	Dragonstrike Nut
+97	30	Slashberry
+98	99	Latchberry
+99	10	Bomberry
+100	80	Flamenut
+101	60	Blazenut
+102	80	Gunpowder Level 2
+103	80	Gunpowder Level 3
+104	10	Whetfish Fin
+105	5	Whetfish Fin+
+106	10	Sushifish Scale
+107	5	Great Sushifish Scale
+108	5	Gunpowderfish Scale
+109	5	Great Gunpowderfish Scale
+110	5	Burst Arowana Scale
+111	5	Great Burst Arowana Scale
+112	5	Bomb Arowana Scale
+113	5	Great Bomb Arowana Scale
+114	1	Whetstone
+115	1	Capture Net
+116	1	Fishing Rod
+117	1	BBQ Spit
+118	1	Ghillie Mantle
+119	1	Temporal Mantle
+120	1	Health Booster
+121	1	Rocksteady Mantle
+122	1	Challenger Mantle
+123	1	Vitality Mantle
+124	1	Fireproof Mantle
+125	1	Waterproof Mantle
+126	1	Iceproof Mantle
+127	1	Thunderproof Mantle
+128	1	Dragonproof Mantle
+129	1	Cleanser Booster
+130	1	Glider Mantle
+131	1	Evasion Mantle
+132	1	Impact Mantle
+133	1	Apothecary Mantle
+134	1	Immunity Mantle
+135	1	Affinity Booster
+136	1	Bandit Mantle
+137	1	Normal Ammo 1
+138	99	Normal Ammo 2
+139	99	Normal Ammo 3
+140	60	Pierce Ammo 1
+141	60	Pierce Ammo 2
+142	60	Pierce Ammo 3
+143	80	Spread Ammo 1
+144	70	Spread Ammo 2
+145	60	Spread Ammo 3
+146	9	Sticky Ammo 1
+147	9	Sticky Ammo 2
+148	9	Sticky Ammo 3
+149	3	Cluster Bomb 1
+150	3	Cluster Bomb 2
+151	3	Cluster Bomb 3
+152	60	Flaming Ammo
+153	60	Water Ammo
+154	60	Thunder Ammo
+155	60	Freeze Ammo
+156	3	Dragon Ammo
+157	12	Poison Ammo 1
+158	12	Poison Ammo 2
+159	12	Paralysis Ammo 1
+160	8	Paralysis Ammo 2
+161	12	Sleep Ammo 1
+162	8	Sleep Ammo 2
+163	12	Exhaust Ammo 1
+164	8	Exhaust Ammo 2
+165	12	Recover Ammo 1
+166	12	Recover Ammo 2
+167	5	Wyvern Ammo
+168	30	Slicing Ammo
+169	8	Tranq Ammo
+170	5	Demon Ammo
+171	5	Armor Ammo
+172	1	(None)
+173	1	Close-range Coating
+174	99	Empty Phial
+175	50	Power Coating
+176	20	Poison Coating
+177	20	Paralysis Coating
+178	20	Sleep Coating
+179	20	Exhaust Coating
+180	20	Blast Coating
+181	10	First-aid Med
+182	10	First-aid Med+
+183	10	EZ Ration
+184	3	EZ Lifepowder
+185	2	EZ Max Potion
+186	2	EZ Large Barrel Bomb
+187	1	EZ Shock Trap
+188	1	EZ Pitfall Trap
+189	3	EZ Herbal Powder
+190	3	EZ Demon Powder
+191	3	EZ Hardshell Powder
+192	10	EZ Dung Pod
+193	3	EZ Flash Pod
+194	3	EZ Screamer Pod
+195	10	Throwing Knife
+196	5	Poison Knife
+197	5	Sleep Knife
+198	5	Paralysis Knife
+199	8	Tranq Knife
+200	1	EZ Farcaster
+201	8	EZ Tranq Bomb
+202	10	Ballista Ammo
+203	1	One-shot Binder
+204	1	Cannon Ammo
+205	99	Iron Ore
+206	99	Machalite Ore
+207	99	Dragonite Ore
+208	99	Carbalite Ore
+209	99	Fucium Ore
+210	99	Earth Crystal
+211	99	Coral Crystal
+212	99	Dragonvein Crystal
+213	99	Lightcrystal
+214	99	Novacrystal
+215	99	Firecell Stone
+216	99	Aquacore Ore
+217	99	Spiritcore Ore
+218	99	Dreamcore Ore
+219	99	Dragoncore Ore
+220	99	Armor Sphere
+221	99	Armor Sphere+
+222	99	Advanced Armor Sphere
+223	99	Hard Armor Sphere
+224	99	Heavy Armor Sphere
+225	99	Sturdy Bone
+226	99	Quality Bone
+227	99	Ancient Bone
+228	99	Boulder Bone
+229	99	Coral Bone
+230	99	Warped Bone
+231	99	Brutal Bone
+232	99	Dragonbone Relic
+233	99	Unknown Skull
+234	99	Great Hornfly
+235	99	Sinister Cloth
+236	99	Monster Bone S
+237	99	Monster Bone M
+238	99	Monster Bone L
+239	99	Monster Bone+
+240	99	Monster Keenbone
+241	99	Monster Hardbone
+242	99	Elder Dragon Bone
+243	99	Sharp Claw
+244	99	Piercing Claw
+245	99	Monster Fluid
+246	99	Monster Broth
+247	99	Poison Sac
+248	99	Toxin Sac
+249	99	Paralysis Sac
+250	99	Omniplegia Sac
+251	99	Sleep Sac
+252	99	Coma Sac
+253	99	Flame Sac
+254	99	Inferno Sac
+255	99	Aqua Sac
+256	99	Torrent Sac
+257	99	Frost Sac
+258	99	Freezer Sac
+259	99	Electro Sac
+260	99	Thunder Sac
+261	99	Bird Wyvern Gem
+262	99	Wyvern Gem
+263	99	Elder Dragon Blood
+264	99	Mosswine Hide
+265	99	Warm Pelt
+266	99	High-quality Pelt
+267	99	Vespoid Shell
+268	99	Vespoid Carapace
+269	99	Vespoid Wing
+270	99	Vespoid Innerwing
+271	99	Hornetaur Shell
+272	99	Hornetaur Wing
+273	99	Hornetaur Head
+274	99	Hornetaur Carapace
+275	99	Hornetaur Innerwing
+276	99	Gajau Skin
+277	99	Gajau Whisker
+278	99	Gajau Scale
+279	99	Grand Gajau Whisker
+280	99	Wingdrake Hide
+281	99	Wingdrake Hide+
+282	99	Barnos Hide+
+283	99	Barnos Talon
+284	99	Kestodon Shell
+285	99	Kestodon Scalp
+286	99	Kestodon Carapace
+287	99	Gastodon Carapace
+288	99	Gastodon Horn
+289	99	Jagras Scale
+290	99	Jagras Hide
+291	99	Jagras Scale+
+292	99	Jagras Hide+
+293	99	Shamos Scale
+294	99	Shamos Hide
+295	99	Shamos Scale+
+296	99	Shamos Hide+
+297	99	Girros Scale
+298	99	Girros Hide
+299	99	Girros Fang
+300	99	Girros Scale+
+301	99	Girros Hide+
+302	99	Great Jagras Scale
+303	99	Great Jagras Hide
+304	99	Great Jagras Mane
+305	99	Great Jagras Claw
+306	99	Great Jagras Scale+
+307	99	Great Jagras Hide+
+308	99	Great Jagras Claw+
+309	99	Kulu-Ya-Ku Scale
+310	99	Kulu-Ya-Ku Hide
+311	99	Kulu-Ya-Ku Plume
+312	99	Kulu-Ya-Ku Beak
+313	99	Kulu-Ya-Ku Scale+
+314	99	Kulu-Ya-Ku Hide+
+315	99	Kulu-Ya-Ku Plume+
+316	99	Kulu-Ya-Ku Beak+
+317	99	Pukei-Pukei Scale
+318	99	Pukei-Pukei Shell
+319	99	Pukei-Pukei Quill
+320	99	Pukei-Pukei Sac
+321	99	Pukei-Pukei Tail
+322	99	Pukei-Pukei Scale+
+323	99	Pukei-Pukei Carapace
+324	99	Pukei-Pukei Wing
+325	99	Pukei-Pukei Sac+
+326	99	Barroth Shell
+327	99	Barroth Ridge
+328	99	Barroth Claw
+329	99	Barroth Scalp
+330	99	Barroth Tail
+331	99	Fertile Mud
+332	99	Barroth Carapace
+333	99	Barroth Ridge+
+334	99	Barroth Claw+
+335	99	Jyuratodus Scale
+336	99	Jyuratodus Shell
+337	99	Jyuratodus Fang
+338	99	Jyuratodus Fin
+339	99	Jyuratodus Scale+
+340	99	Jyuratodus Carapace
+341	99	Jyuratodus Fang+
+342	99	Jyuratodus Fin+
+343	99	Tobi-Kadachi Scale
+344	99	Tobi-Kadachi Pelt
+345	99	Tobi-Kadachi Membrane
+346	99	Tobi-Kadachi Claw
+347	99	Tobi-Kadachi Electrode
+348	99	Tobi-Kadachi Scale+
+349	99	Tobi-Kadachi Pelt+
+350	99	Tobi-Kadachi Claw+
+351	99	Tobi-Kadachi Electrode+
+352	99	Anjanath Scale
+353	99	Anjanath Pelt
+354	99	Anjanath Fang
+355	99	Anjanath Nosebone
+356	99	Anjanath Tail
+357	99	Anjanath Plate
+358	99	Anjanath Scale+
+359	99	Anjanath Pelt+
+360	99	Anjanath Fang+
+361	99	Anjanath Nosebone+
+362	99	Anjanath Gem
+363	99	Rathian Scale
+364	99	Rathian Shell
+365	99	Rathian Webbing
+366	99	Rathian Spike
+367	99	Rathian Plate
+368	99	Rathian Scale+
+369	99	Rathian Carapace
+370	99	Rathian Spike+
+371	99	Rathian Ruby
+372	99	Pink Rathian Scale+
+373	99	Pink Rathian Carapace
+374	99	Tzitzi-Ya-Ku Scale
+375	99	Tzitzi-Ya-Ku Hide
+376	99	Tzitzi-Ya-Ku Claw
+377	99	Tzitzi-Ya-Ku Photophore
+378	99	Tzitzi-Ya-Ku Scale+
+379	99	Tzitzi-Ya-Ku Hide+
+380	99	Tzitzi-Ya-Ku Claw+
+381	99	Tzitzi-Ya-Ku Photophore+
+382	99	Paolumu Pelt
+383	99	Paolumu Scale
+384	99	Paolumu Shell
+385	99	Paolumu Webbing
+386	99	Paolumu Pelt+
+387	99	Paolumu Scale+
+388	99	Paolumu Carapace+
+389	99	Paolumu Wing
+390	99	Great Girros Scale
+391	99	Great Girros Hide
+392	99	Great Girros Hood
+393	99	Great Girros Fang
+394	99	Great Girros Tail
+395	99	Great Girros Scale+
+396	99	Great Girros Hide+
+397	99	Great Girros Hood+
+398	99	Great Girros Fang+
+399	99	Radobaan Scale
+400	99	Radobaan Shell
+401	99	Radobaan Oilshell
+402	99	Wyvern Bonemass
+403	99	Radobaan Jaw
+404	99	Radobaan Marrow
+405	99	Radobaan Scale+
+406	99	Radobaan Carapace
+407	99	Radobaan Medulla
+408	99	Legiana Scale
+409	99	Legiana Hide
+410	99	Legiana Claw
+411	99	Legiana Webbing
+412	99	Legiana Tail Webbing
+413	99	Legiana Plate
+414	99	Legiana Scale+
+415	99	Legiana Hide+
+416	99	Legiana Claw+
+417	99	Legiana Wing
+418	99	Legiana Gem
+419	99	Odogaron Scale
+420	99	Odogaron Sinew
+421	99	Odogaron Claw
+422	99	Odogaron Fang
+423	99	Odogaron Tail
+424	99	Odogaron Plate
+425	99	Odogaron Scale+
+426	99	Odogaron Sinew+
+427	99	Odogaron Claw+
+428	99	Odogaron Fang+
+429	99	Odogaron Gem
+430	99	Rathalos Scale
+431	99	Rathalos Shell
+432	99	Rathalos Webbing
+433	99	Rathalos Tail
+434	99	Rath Wingtalon
+435	99	Rathalos Marrow
+436	99	Rathalos Plate
+437	99	Rathalos Scale+
+438	99	Rathalos Carapace
+439	99	Rathalos Wing
+440	99	Rathalos Medulla
+441	99	Rathalos Ruby
+442	99	Azure Rathalos Scale+
+443	99	Azure Rathalos Carapace
+444	99	Azure Rathalos Tail
+445	99	Azure Rathalos Wing
+446	99	Diablos Shell
+447	99	Diablos Ridge
+448	99	Diablos Tailcase
+449	99	Diablos Fang
+450	99	Twisted Horn
+451	99	Diablos Marrow
+452	99	Diablos Carapace
+453	99	Diablos Ridge+
+454	99	Majestic Horn
+455	99	Blos Medulla
+456	99	Black Diablos Carapace
+457	99	Black Diablos Ridge+
+458	99	Black Spiral Horn+
+459	99	Kirin Hide
+460	99	Kirin Tail
+461	99	Kirin Mane
+462	99	Kirin Thunderhorn
+463	99	Kirin Hide+
+464	99	Kirin Thundertail
+465	99	Kirin Azure Horn
+466	99	Zorah Magdaros Inner Scale
+467	99	Zorah Magdaros Heat Scale
+468	99	Zorah Magdaros Carapace
+469	99	Zorah Magdaros Ridge
+470	99	Zorah Magdaros Pleura
+471	99	Zorah Magdaros Brace
+472	99	Zorah Magdaros Magma
+473	99	Zorah Magdaros Gem
+474	99	Dodogama Scale+
+475	99	Dodogama Hide+
+476	99	Dodogama Jaw
+477	99	Dodogama Talon
+478	99	Dodogama Tail
+479	99	Lavasioth Scale+
+480	99	Lavasioth Carapace
+481	99	Lavasioth Fang+
+482	99	Lavasioth Fin+
+483	99	Uragaan Scale+
+484	99	Uragaan Carapace
+485	99	Uragaan Jaw
+486	99	Uragaan Scute
+487	99	Uragaan Marrow
+488	99	Uragaan Ruby
+489	99	Lava Nugget
+490	99	Bazelgeuse Scale+
+491	99	Bazelgeuse Carapace
+492	99	Bazelgeuse Tail
+493	99	Bazelgeuse Fuse
+494	99	Bazelgeuse Talon
+495	99	Bazelgeuse Wing
+496	99	Bazelgeuse Gem
+497	99	Immortal Dragonscale
+498	99	Nergigante Carapace
+499	99	Nergigante Barbs
+500	99	Nergigante Tail
+501	99	Nergigante Horn+
+502	99	Nergigante Talon
+503	99	Nergigante Regrowth Plate
+504	99	Nergigante Gem
+505	99	Deceased Scale
+506	99	Vaal Hazak Carapace
+507	99	Vaal Hazak Membrane
+508	99	Vaal Hazak Tail
+509	99	Vaal Hazak Fang+
+510	99	Vaal Hazak Talon
+511	99	Vaal Hazak Wing
+512	99	Vaal Hazak Miasmacryst
+513	99	Vaal Hazak Gem
+514	99	Teostra Carapace
+515	99	Teostra Mane
+516	99	Teostra Tail
+517	99	Teostra Horn+
+518	99	Fire Dragon Scale+
+519	99	Teostra Claw+
+520	99	Teostra Webbing
+521	99	Teostra Powder
+522	99	Teostra Gem
+523	99	Daora Carapace
+524	99	Daora Dragon Scale+
+525	99	Daora Webbing
+526	99	Daora Horn+
+527	99	Daora Tail
+528	99	Daora Claw+
+529	99	Daora Gem
+530	99	Xeno'jiiva Soulscale
+531	99	Xeno'jiiva Shell
+532	99	Xeno'jiiva Veil
+533	99	Xeno'jiiva Tail
+534	99	Xeno'jiiva Horn
+535	99	Xeno'jiiva Claw
+536	99	Xeno'jiiva Wing
+537	99	Xeno'jiiva Crystal
+538	99	Xeno'jiiva Gem
+539	99	??? Scale
+540	99	??? Shell
+541	99	??? Membrane
+542	99	??? Tail
+543	99	??? Horn
+544	99	??? Claw
+545	99	??? Wing
+546	99	??? Crystal
+547	99	??? Gem
+548	30	Mysterious Feystone
+549	30	Glowing Feystone
+550	30	Worn Feystone
+551	30	Warped Feystone
+552	10	Sullied Streamstone
+553	10	Shining Streamstone
+554	99	Streamstone Shard
+555	99	Streamstone
+556	99	Gleaming Streamstone
+557	10	Warrior's Streamstone: Sword
+558	10	Warrior's Streamstone: Blade
+559	10	Warrior's Streamstone: Hammer
+560	10	Warrior's Streamstone: Lance
+561	10	Warrior's Streamstone: Axe
+562	10	Warrior's Streamstone: Shaft
+563	10	Warrior's Streamstone: Ranged
+564	10	Hero's Streamstone: Sword
+565	10	Hero's Streamstone: Blade
+566	10	Hero's Streamstone: Hammer
+567	10	Hero's Streamstone: Lance
+568	10	Hero's Streamstone: Axe
+569	10	Hero's Streamstone: Shaft
+570	10	Hero's Streamstone: Ranged
+571	99	Voucher
+572	99	First Wyverian Print
+573	99	Deluxe First Wyverian Print
+574	99	Steel Wyverian Print
+575	99	Silver Wyverian Print
+576	99	Gold Wyverian Print
+577	99	Commendation
+578	99	High Commendation
+579	99	Research Commission Ticket
+580	99	Pukei Coin
+581	99	Kulu Coin
+582	99	Rathian Coin
+583	99	Tzitzi Coin
+584	99	Barroth Coin
+585	99	Gama Coin
+586	99	Rathalos Coin
+587	99	Brute Coin
+588	99	Flying Coin
+589	99	Pinnacle Coin
+590	99	Hunter King Coin
+591	99	Ace Hunter Coin
+592	99	Steel Egg
+593	99	Silver Egg
+594	99	Golden Egg
+595	99	Chipped Scale
+596	99	Large Scale
+597	99	Beautiful Scale
+598	99	Lustrous Scale
+599	99	Glimmering Scale
+600	99	Bhernastone
+601	99	Dundormarin
+602	99	Loc Lac Ore
+603	99	Val Habar Quartz
+604	99	Minegardenite
+605	99	Golden Scale
+606	99	Golden Scale+
+607	99	Platinum Scale
+608	99	Platinum Scale+
+609	99	Gilded Scale
+610	99	Gilded Scale+
+611	10	White Liver
+612	10	Wyvern Tear
+613	10	Large Wyvern Tear
+614	10	Dragon Treasure
+615	10	Old Dragon Treasure
+616	20	Sunbloom
+617	10	Shinebloom
+618	10	Goldbloom
+619	20	Gourmet Shroomcap
+620	10	Exquisite Shroomcap
+621	10	Spirit Shroomcap
+622	20	Bauble Cactus
+623	10	Jewel Cactus
+624	10	Kingly Cactus
+625	20	Hardfruit
+626	10	Rockfruit
+627	10	Wildfruit
+628	20	Super Abalone
+629	10	Choice Abalone
+630	10	Precious Abalone
+631	20	Light Pearl
+632	10	Deep Pearl
+633	10	Innocent Pearl
+634	20	Forgotten Fossil
+635	10	Legendary Fossil
+636	10	Mystical Fossil
+637	20	Underground Fruit
+638	10	Tainted Fruit
+639	10	Elysian Fruit
+640	20	Gaia Amber
+641	10	Dragonvein Amber
+642	10	Ancient Amber
+643	20	Blue Beryl
+644	10	True Beryl
+645	10	Abyssal Beryl
+646	10	Sunkissed Grass
+647	20	Moonlit Mushroom
+648	10	Dragonbloom
+649	10	Divineapple
+650	20	Violet Abalone
+651	10	Platinum Pearl
+652	10	Wicked Fossil
+653	10	Heavenberry
+654	10	Twilight Stone
+655	10	Noahstone
+656	1	Wyvern Egg
+657	1	Herbivore Egg
+658	1	Lump of Meat
+659	10	Shepherd Hare
+660	10	Pilot Hare
+661	10	Woodland Pteryx
+662	10	Forest Pteryx
+663	10	Cobalt Flutterfly
+664	10	Phantom Flutterfly
+665	10	Climbing Joyperch
+666	10	Forest Gekko
+667	10	Wildspire Gekko
+668	10	Gloom Gekko
+669	10	Moonlight Gekko
+670	10	Vaporonid
+671	10	Scavantula
+672	10	Revolture
+673	10	Blissbill
+674	10	Omenfly
+675	10	Augurfly
+676	10	Scalebat
+677	10	Dung Beetle
+678	10	Bomb Beetle
+679	10	Pink Parexus
+680	10	Great Pink Parexus
+681	10	Burst Arowana
+682	10	Bomb Arowana
+683	10	Great Burst Arowana
+684	10	Great Bomb Arowana
+685	10	Elegant Coralbird
+686	10	Dapper Coralbird
+687	10	Andangler
+688	10	Downy Crake
+689	10	Bristly Crake
+690	10	Hopguppy
+691	10	Petricanths
+692	10	Paratoad
+693	10	Sleeptoad
+694	10	Nitrotoad
+695	10	Wiggler
+696	10	Wiggler Queen
+697	10	Vigorwasp
+698	10	Giant Vigorwasp
+699	10	Flying Meduso
+700	10	Carrier Ant
+701	10	Hercudrome
+702	10	Gold Hercudrome
+703	10	Prism Hercudrome
+704	10	Emperor Hopper
+705	10	Tyrant Hopper
+706	10	Flashfly
+707	10	Grandfather Mantagrell
+708	10	Iron Helmcrab
+709	10	Soldier Helmcrab
+710	10	Emerald Helmcrab
+711	10	Whetfish
+712	10	Great Whetfish
+713	10	Gastronome Tuna
+714	10	Great Gastronome Tuna
+715	10	King Marlin
+716	10	Great King Marlin
+717	10	Goldenfish
+718	10	Platinumfish
+719	10	Great Goldenfish
+720	10	Great Platinumfish
+721	99	Goldenfry
+722	99	Great Goldenfry
+723	10	Sushifish
+724	10	Great Sushifish
+725	10	Gunpowderfish
+726	10	Great Gunpowderfish
+727	99	Antidote Jewel 1
+728	99	Antipara Jewel 1
+729	99	Pep Jewel 1
+730	99	Steadfast Jewel 1
+731	99	Antiblast Jewel 1
+732	99	Suture Jewel 1
+733	99	Def Lock Jewel 1
+734	99	Earplug Jewel 3
+735	99	Wind Resist Jewel 2
+736	99	Footing Jewel 2
+737	99	Fertilizer Jewel 1
+738	99	Heat Resist Jewel 2
+739	99	Attack Jewel 1
+740	99	Defense Jewel 1
+741	99	Vitality Jewel 1
+742	99	Recovery Jewel 1
+743	99	Fire Res Jewel 1
+744	99	Water Res Jewel 1
+745	99	Ice Res Jewel 1
+746	99	Thunder Res Jewel 1
+747	99	Dragon Res Jewel 1
+748	99	Resistor Jewel 1
+749	99	Blaze Jewel 1
+750	99	Stream Jewel 1
+751	99	Frost Jewel 1
+752	99	Bolt Jewel 1
+753	99	Dragon Jewel 1
+754	99	Venom Jewel 1
+755	99	Paralyzer Jewel 1
+756	99	Sleep Jewel 1
+757	99	Blast Jewel 1
+758	99	Poisoncoat Jewel 3
+759	99	Paracoat Jewel 3
+760	99	Sleepcoat Jewel 3
+761	99	Blastcoat Jewel 3
+762	99	Powercoat Jewel 3
+763	99	Release Jewel 3
+764	99	Expert Jewel 1
+765	99	Critical Jewel 2
+766	99	Tenderizer Jewel 2
+767	99	Charger Jewel 2
+768	99	Handicraft Jewel 3
+769	99	Draw Jewel 2
+770	99	Destroyer Jewel 2
+771	99	KO Jewel 2
+772	99	Drain Jewel 1
+773	99	Rodeo Jewel 2
+774	99	Flight Jewel 2
+775	99	Throttle Jewel 2
+776	99	Challenger Jewel 2
+777	99	Flawless Jewel 2
+778	99	Potential Jewel 2
+779	99	Fortitude Jewel 1
+780	99	Furor Jewel 2
+781	99	Sonorous Jewel 1
+782	99	Magazine Jewel 2
+783	99	Trueshot Jewel 1
+784	99	Artillery Jewel 1
+785	99	Heavy Artillery Jewel 1
+786	99	Sprinter Jewel 2
+787	99	Physique Jewel 2
+788	99	Flying Leap Jewel 1
+789	99	Refresh Jewel 2
+790	99	Hungerless Jewel 1
+791	99	Evasion Jewel 2
+792	99	Jumping Jewel 2
+793	99	Ironwall Jewel 1
+794	99	Sheath Jewel 1
+795	99	Friendship Jewel 1
+796	99	Enduring Jewel 1
+797	99	Satiated Jewel 1
+798	99	Gobbler Jewel 1
+799	99	Grinder Jewel 1
+800	99	Bomber Jewel 1
+801	99	Fungiform Jewel 1
+802	99	Angler Jewel 1
+803	99	Chef Jewel 1
+804	99	Transporter Jewel 1
+805	99	Gathering Jewel 1
+806	99	Honeybee Jewel 1
+807	99	Carver Jewel 1
+808	99	Protection Jewel 1
+809	99	Meowster Jewel 1
+810	99	Botany Jewel 1
+811	99	Geology Jewel 1
+812	99	Mighty Jewel 2
+813	99	Stonethrower Jewel 1
+814	99	Tip Toe Jewel 1
+815	99	Brace Jewel 3
+816	99	Scoutfly Jewel 1
+817	99	Crouching Jewel 1
+818	99	Longjump Jewel 1
+819	99	Smoke Jewel 1
+820	99	Mirewalker Jewel 1
+821	99	Climber Jewel 1
+822	99	Radiosity Jewel 1
+823	99	Research Jewel 1
+824	99	Specimen Jewel 1
+825	99	Miasma Jewel 1
+826	99	Scent Jewel 1
+827	99	Slider Jewel 1
+828	99	Intimidator Jewel 1
+829	99	Hazmat Jewel 1
+830	99	Mudshield Jewel 1
+831	99	Element Resist Jewel 1
+832	99	Slider Jewel 2
+833	99	Medicine Jewel 1
+834	99	Forceshot Jewel 3
+835	99	Pierce Jewel 3
+836	99	Spread Jewel 3
+837	99	Enhancer Jewel 2
+838	99	Crisis Jewel 1
+839	99	Dragonseal Jewel 3
+840	99	Discovery Jewel 2
+841	99	Detector Jewel 1
+842	99	Maintenance Jewel 1
+843	1	Vigorwasp Delivery
+844	1	Vigorwasp Station
+845	1	Flashfly Cage
+846	1	Thunderbug Cage
+847	1	Shieldspire Taunt
+848	1	Shieldspire Bash
+849	1	Coral Cheerhorn
+850	1	Coral Cheerbongo
+851	1	Plunderblade
+852	1	Palarang
+853	1	Meowlotov Assault
+854	1	Rath-of-Meow
+855	1	Invalid Message
+856	1	Invalid Message
+857	1	Invalid Message
+858	1	Invalid Message
+859	10	Stone
+860	10	Redpit
+861	10	Brightmoss
+862	10	Scatternut
+863	10	Torch Pod
+864	10	Bomb Pod
+865	10	Thorn Pod
+866	10	Piercing Pod
+867	10	Dragon Pod
+868	10	Crystalburst
+869	10	Puddle Pod
+870	10	Chillshroom
+871	99	Tailraider Voucher
+872	99	Emerald Shell
+873	99	Gajalaka Sketch
+874	99	Mighty Bow Jewel 2
+875	99	Mind's Eye Jewel 2
+876	99	Shield Jewel 2
+877	99	Sharp Jewel 2
+878	99	Elementless Jewel 2
+879	99	Deviljho Scale
+880	99	Deviljho Hide
+881	99	Deviljho Tallfang
+882	99	Deviljho Talon
+883	99	Deviljho Scalp
+884	99	Deviljho Tail
+885	99	Deviljho Saliva
+886	99	Deviljho Gem
+887	99	Kulve Taroth Golden Scale
+888	99	Kulve Taroth Golden Shell
+889	99	Kulve Taroth Golden Nugget
+890	99	Kulve Taroth Golden Spiralhorn
+891	99	Kulve Taroth Golden Tailshell
+892	99	Kulve Taroth Golden Glimstone
+893	99	Golden Fragment
+894	99	Golden Chunk
+895	99	Lunastra Scale+
+896	99	Lunastra Wing
+897	99	Lunastra Gem
+898	99	Lunastra Carapace
+899	99	Lunastra Mane
+900	99	Lunastra Tail
+901	99	Lunastra Horn
+908	99	Spring Blossom Ticket
+909	99	Summer Twilight Ticket
+910	99	Autumn Harvest Ticket
+911	99	Winter Star Ticket
+913	99	Spring Insect Field Guide
+914	99	Summer Insect Field Guide
+915	99	Vaal Hazak Ticket
+916	99	Kirin Ticket
+917	99	Teostra Ticket
+918	99	Kushala Daora Ticket
+920	99	Zorah Magdaros Ticket
+921	99	Xeno'jiiva Ticket
+922	99	Black Bandage
+923	99	Black Crystal Ticket
+924	99	Kulu-Ya-Ku Ticket
+925	99	Wiggler Ticket
+928	99	Mega Man Ticket
+932	99	Azure Star Shard
+933	99	Azure Stargem
+934	99	Red Orb
+935	99	Master Craftsman's Blueprint
+936	99	Dissolved Weapon
+937	99	Melded Weapon
+938	99	Sublimated Weapon
+939	99	Bushi Ticket
+940	10	Blossom Fireworks
+941	10	Twilight Fireworks
+942	10	Harvest Fireworks
+943	10	Star Fireworks
+945	99	Gold Scalebat
+946	99	Gold Helmcrab
+947	99	Shiny Gold Helmcrab
+948	99	Copper Calappa
+949	99	Gold Calappa
+950	99	Tsuchinoko
+952	99	Gold Chip Fragment
+953	99	Gold Nugget Fragment
+961	99	Downy Crake Ticket
+962	99	Bristly Crake Ticket
+963	99	First Fleet Ticket
+965	99	Lunastra Ticket
+969	99	Faux Ticket
+970	99	Faux Ticket II

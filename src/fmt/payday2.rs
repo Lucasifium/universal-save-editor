@@ -8,6 +8,7 @@
 //! file is rebuilt from the bytes it was opened from, so every value keeps the type the game wrote.
 
 use md5::{Digest, Md5};
+use crate::tree::int_in;
 use serde_json::{Map, Value};
 
 const XOR_KEY: [u8; 34] = [
@@ -187,15 +188,15 @@ fn infer(v: &Value) -> Node {
     }
 }
 
-fn rebuild(skel: &Node, v: &Value) -> Node {
-    match (skel, v) {
+fn rebuild(skel: &Node, v: &Value) -> Result<Node, String> {
+    Ok(match (skel, v) {
         (Node::Dict(old), Value::Object(m)) => Node::Dict(
             m.iter()
                 .map(|(k, x)| match old.iter().find(|(ok, _)| key_text(ok) == *k) {
-                    Some((ok, ov)) => (ok.clone(), rebuild(ov, x)),
-                    None => (Node::Str { s: k.clone(), enc: false }, infer(x)),
+                    Some((ok, ov)) => Ok((ok.clone(), rebuild(ov, x)?)),
+                    None => Ok((Node::Str { s: k.clone(), enc: false }, infer(x))),
                 })
-                .collect(),
+                .collect::<Result<_, String>>()?,
         ),
         // An untouched number keeps the text the game wrote (it may be rounded, such as "1.16413e+008").
         (Node::Str { s: old, enc: true }, Value::Number(n)) => {
@@ -205,12 +206,12 @@ fn rebuild(skel: &Node, v: &Value) -> Node {
         }
         (Node::Str { enc, .. }, Value::String(s)) => Node::Str { s: s.clone(), enc: *enc },
         (Node::Float(_), Value::Number(n)) => Node::Float(n.as_f64().unwrap_or(0.0) as f32),
-        (Node::Byte(_), Value::Number(n)) => Node::Byte(n.as_f64().unwrap_or(0.0).clamp(0.0, 255.0) as u8),
-        (Node::Short(_), Value::Number(n)) => Node::Short(n.as_f64().unwrap_or(0.0).clamp(-32768.0, 32767.0) as i16),
+        (Node::Byte(_), Value::Number(_)) => Node::Byte(int_in(v, 0, 255, "This number")? as u8),
+        (Node::Short(_), Value::Number(_)) => Node::Short(int_in(v, -32768, 32767, "This number")? as i16),
         (Node::Bool(_), Value::Bool(b)) => Node::Bool(*b),
         (Node::Null, Value::Null) => Node::Null,
         _ => infer(v),
-    }
+    })
 }
 
 /// The three blocks' data and the offset after them, if `p` is a PAYDAY 2 file in the clear.
@@ -274,10 +275,14 @@ fn keep_perk_total(was: &Value, v: &mut Value) -> Result<(), String> {
     if new < 0 {
         return Err("Perk points can't be below 0".into());
     }
-    let new_total = old_total + (new - old);
-    if let Some(max) = int(was, "max_points").filter(|&m| new_total > m) {
-        return Err(format!("Perk points: at most {} (the perk decks take {max} in all)", new - (new_total - max)));
-    }
+    let spent = old_total.saturating_sub(old);
+    let most = int(was, "max_points");
+    let new_total = match (spent.checked_add(new), most) {
+        (Some(t), None) => t,
+        (Some(t), Some(max)) if t <= max => t,
+        (_, Some(max)) => return Err(format!("Perk points: at most {} (the perk decks take {max} in all)", max.saturating_sub(spent))),
+        (None, None) => return Err("Perk points: too large".into()),
+    };
     v.pointer_mut(&format!("{P}/total_points")).map(|t| *t = Value::from(new_total));
     Ok(())
 }
@@ -290,7 +295,7 @@ pub fn pack(original: &[u8], json: &[u8]) -> Result<Vec<u8>, String> {
         keep_perk_total(&was, &mut v)?;
     }
     let mut game = Vec::new();
-    put(&rebuild(&skel, &v), &mut game);
+    put(&rebuild(&skel, &v)?, &mut game);
     let mut out = VERSION.to_le_bytes().to_vec();
     for d in [&b[0], &game, &b[2]] {
         out.extend(((d.len() + 20) as u32).to_le_bytes());
@@ -374,10 +379,28 @@ mod tests {
         v["SkillTreeManager"]["specializations"]["points"] = 500.into();
         v["SkillTreeManager"]["specializations"]["total_points"] = 918.into();
         assert!(keep_perk_total(&was, &mut v).is_err(), "above the most the decks take");
+        // Numbers no save holds are refused too, with or without a limit in the save.
+        for (max, old) in [(serde_json::json!(1000), 406), (Value::Null, 406), (serde_json::json!(1000), -5)] {
+            let was = serde_json::json!({"SkillTreeManager": {"specializations": {"points": old, "total_points": 918, "max_points": max}}});
+            let mut v = was.clone();
+            v["SkillTreeManager"]["specializations"]["points"] = i64::MAX.into();
+            assert!(keep_perk_total(&was, &mut v).is_err());
+        }
         // A total changed by hand is left as it is.
         v["SkillTreeManager"]["specializations"]["points"] = 410.into();
         v["SkillTreeManager"]["specializations"]["total_points"] = 920.into();
         keep_perk_total(&was, &mut v).unwrap();
         assert_eq!(v["SkillTreeManager"]["specializations"]["total_points"], 920);
+    }
+
+    #[test]
+    fn a_number_too_big_for_its_place_is_refused() {
+        let save = sample();
+        let (plain, json) = open(&save).unwrap();
+        let mut v: Value = serde_json::from_slice(&json).unwrap();
+        for (n, ok) in [(255, true), (256, false), (-1, false)] {
+            v["version"] = n.into();
+            assert_eq!(pack(&plain, v.to_string().as_bytes()).is_ok(), ok, "{n}");
+        }
     }
 }

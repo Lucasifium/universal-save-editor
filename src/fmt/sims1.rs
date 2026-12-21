@@ -46,7 +46,7 @@ fn chunks(d: &[u8]) -> Vec<Chunk> {
     let mut at = 64;
     while at + HEAD <= d.len() {
         let size = u32::from_be_bytes(d[at + 4..at + 8].try_into().unwrap()) as usize;
-        if size < HEAD || at + size > d.len() {
+        if size < HEAD || at.saturating_add(size) > d.len() {
             break;
         }
         out.push(Chunk { kind: d[at..at + 4].try_into().unwrap(), id: u16::from_be_bytes([d[at + 8], d[at + 9]]), body: at + HEAD, end: at + size });

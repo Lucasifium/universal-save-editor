@@ -9,7 +9,7 @@
 /// Unpacks `src` into exactly `size` bytes, or `None` when the stream is damaged, too short, too
 /// long, or does not end with the end marker right after the last byte.
 pub fn decompress(src: &[u8], size: usize) -> Option<Vec<u8>> {
-    let mut out: Vec<u8> = Vec::with_capacity(size.min(1 << 28));
+    let mut out: Vec<u8> = Vec::with_capacity(size.min(super::plain_limit(src.len())));
     let mut ip = 0usize;
     // How many literals the previous instruction copied: 0, 1-3, or 4 for "four or more".
     let mut state: usize;

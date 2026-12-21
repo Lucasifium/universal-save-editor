@@ -36,7 +36,7 @@ fn table(d: &[u8], count: usize) -> Option<Blocks> {
         for _ in 0..n {
             let tag: [u8; 4] = d.get(o..o + 4)?.try_into().ok()?;
             let size = be32(d, o + 8)?;
-            if size < 12 || o + size > d.len() {
+            if size < 12 || o.saturating_add(size) > d.len() {
                 return None;
             }
             secs.push((tag, o));

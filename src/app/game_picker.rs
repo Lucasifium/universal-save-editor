@@ -43,6 +43,10 @@ pub(super) fn search_saves() -> SaveSearch {
 
 /// Starts a search that fills `found` in (a new full one when `full`).
 pub(super) fn spawn_search(found: &SaveSearch, full: bool) {
+    // The browser version has no threads and no folders to search.
+    if super::WEB {
+        return;
+    }
     let out = found.clone();
     std::thread::spawn(move || {
         crate::drives::forget_lookups();

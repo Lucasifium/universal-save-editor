@@ -193,7 +193,7 @@ fn packed(d: &[u8], l: &Layout) -> Vec<u8> {
     let mut p = l.chunks_at;
     while p + 4 <= l.footer_at {
         let n = u32::from_le_bytes([d[p], d[p + 1], d[p + 2], d[p + 3]]) as usize;
-        if n == 0 || p + 4 + n > l.footer_at {
+        if n == 0 || (p + 4).saturating_add(n) > l.footer_at {
             break;
         }
         out.extend_from_slice(&d[p + 4..p + 4 + n]);
@@ -269,7 +269,7 @@ fn deflate(raw: &[u8]) -> Option<Vec<u8>> {
 fn fl_array(r: &mut Rd, item: &mut dyn FnMut(&mut Rd) -> Option<()>) -> Option<()> {
     let slots = r.count()?;
     r.skip(16)?;
-    r.skip(slots * 4)?;
+    r.skip(slots.saturating_mul(4))?;
     for _ in 0..r.count()? {
         item(r)?;
     }
@@ -326,7 +326,7 @@ fn game(r: &mut Rd) -> Option<()> {
     r.skip(4)?; // sessions
     for size in [8 + 4 * YIELD, 12, 8, 4] {
         let n = r.count()?;
-        r.skip(n * size)?;
+        r.skip(n.saturating_mul(size))?;
     }
     r.skip(4 + 8 * BUILDING + 8)
 }
@@ -339,7 +339,7 @@ fn plot(r: &mut Rd, x: usize, y: usize) -> Option<()> {
     r.skip(4 + 12 + 4 + 6 + 6 + 1 + 12 + 2 + 24 + 2 * YIELD)?;
     for w in [4, 2, 1, 4, 2, 2, 2, 1, 1, 1, 2, 2] {
         let n = r.count8()?;
-        r.skip(w * n)?;
+        r.skip(n.saturating_mul(w))?;
     }
     r.string()?;
     let n = r.count()?;

@@ -127,6 +127,11 @@ fn mon_empty(cx: &GameCtx, p: &str) -> bool {
     cx.text(&format!("{p}/Species")).is_none_or(|s| s.is_empty() || s == NONE)
 }
 
+/// Can this Pokémon take another form?
+fn has_forms(cx: &GameCtx, p: &str) -> bool {
+    cx.tree.and_then(|t| t.choices(p)).is_some_and(|c| c.len() > 1) || cx.text(p).is_some_and(|f| f != "Normal")
+}
+
 /// One Pokémon: species, level and nickname up top, then moves and stats.
 fn mon_card(ui: &mut Ui, cx: &mut GameCtx, p: &str, id: &str) {
     let sub = |k: &str| format!("{p}/{}", pointer_escape(k));
@@ -163,6 +168,9 @@ fn mon_card(ui: &mut Ui, cx: &mut GameCtx, p: &str, id: &str) {
         super::row_grid(ui, (id, "main"), [10.0, 4.0], 150.0).show(ui, |ui| {
             cx.grid_row(ui, "Nickname", &sub("Nickname"), 150.0);
             cx.grid_row(ui, "Held item", &sub("Held item"), 150.0);
+            if has_forms(cx, &sub("Form")) {
+                cx.grid_row(ui, "Form", &sub("Form"), 150.0);
+            }
             for k in ["Gender", "Nature", "Ability"] {
                 if cx.can_edit(&sub(k)) {
                     cx.grid_row(ui, k, &sub(k), 150.0);
@@ -204,7 +212,7 @@ fn mon_card(ui: &mut Ui, cx: &mut GameCtx, p: &str, id: &str) {
                     }
                 });
             }
-            let skip = ["Species", "Level", "Nickname", "Held item", "Shiny", "Egg", "Gender", "Type", "Nature", "Ability"];
+            let skip = ["Species", "Form", "Level", "Nickname", "Held item", "Shiny", "Egg", "Gender", "Type", "Nature", "Ability"];
             let other: Vec<String> = keys(cx, p).into_iter().filter(|k| !skip.contains(&k.as_str()) && !matches!(cx.get(&sub(k)), Some(Value::Object(_)))).collect();
             if !other.is_empty() {
                 ui.label(RichText::new(tr("Other")).strong());
