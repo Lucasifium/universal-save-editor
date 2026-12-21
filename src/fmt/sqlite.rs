@@ -210,5 +210,5 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     drop(conn);
     let doc = TreeDoc::new(Value::Object(root), editable, "SQLite database", Box::new(SqliteBackend { raw: d.to_vec(), cells, columns }));
-    Ok(if truncated { doc.with_note(format!("Large tables: only the first {MAX_ROWS} rows of each table are shown.")) } else { doc })
+    Ok(if truncated { doc.with_note(crate::i18n::trf("Large tables: only the first {0} rows of each table are shown.", &[&MAX_ROWS])) } else { doc })
 }
