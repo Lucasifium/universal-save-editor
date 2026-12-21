@@ -747,6 +747,70 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# src/fmt/valheim.rs
+
+Blocking
+= 防御
+
+Blood Magic
+= 血魔法
+
+Clubs
+= 棍棒
+
+Elemental Magic
+= 元素魔法
+
+Jump
+= ジャンプ
+
+Knives
+= ナイフ
+
+Pickaxes
+= ツルハシ
+
+Ride
+= 騎乗
+
+Spears
+= 槍
+
+Wood Cutting
+= 伐採
+
+# src/game_ui/survival.rs
+
+Row {0}, column {1}
+= {0}行{1}列
+
+up to {0}
+= 最大 {0}
+
+Undo this slot
+= この枠を元に戻す
+
+Upgrade all gear
+= 装備をすべて強化
+
+Raises every tool, weapon, shield and armour piece in the inventory to its highest quality and repairs it.
+= インベントリの道具、武器、盾、防具をすべて最高品質にして修理します。
+
+All gear is at its highest quality.
+= 装備はすべて最高品質です。
+
+Sets every tool, weapon, shield and armour piece in the inventory to the full durability of its quality.
+= インベントリの道具、武器、盾、防具の耐久度を、その品質の最大値に戻します。
+
+Forsaken power
+= 見捨てられし者の力
+
+Hair
+= 髪型
+
+Beard
+= ひげ
+
 # src/game_ui/ffpr.rs, src/formats.rs
 
 The Sims 4 save: the file grows when you save. Close the game first.
@@ -7616,9 +7680,6 @@ Item names come from the game's data; an item the editor doesn't know yet shows 
 Items are listed by their ID because the game's item names aren't in the save. Everything else is in the Values tab.
 = ゲームのアイテム名はセーブに含まれないため、アイテムはIDで表示されます。その他はすべて「値」タブにあります。
 
-Items are shown by their prefab name. Each item has its own top stack size and quality in the game; going past them may be undone when it loads.
-= アイテムはプレハブ名で表示されます。ゲームでは各アイテムに固有のスタック上限と品質があり、超えるとロード時に元に戻る場合があります。
-
 Items are shown by their template name. Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
 = アイテムはテンプレート名で表示されます。所持金、レベル、XPを変更してもセーブのみ更新され、セーブ一覧の概要は次回ゲームがセーブするときに更新されます。
 
@@ -11456,9 +11517,6 @@ The game's own story counters: quest stages, who has joined or died, what was sa
 
 The gameslot file in the game's save folder. Enchantment levels run 0 to 3. Gold is Will's gold; the banker's invested money is separate.
 = ゲームのセーブフォルダにあるgameslotファイルです。エンチャントレベルは0~3です。ゴールドはWillの所持金で、銀行家への投資額は別です。
-
-The inventory is empty.
-= インベントリは空です。
 
 The item list has no unused entries left.
 = アイテムリストに空きがありません。

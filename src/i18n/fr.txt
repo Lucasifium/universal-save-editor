@@ -747,6 +747,70 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Relancer la recherche sur les lecteurs
 
+# src/fmt/valheim.rs
+
+Blocking
+= Blocage
+
+Blood Magic
+= Magie de sang
+
+Clubs
+= Massues
+
+Elemental Magic
+= Magie élémentaire
+
+Jump
+= Saut
+
+Knives
+= Couteaux
+
+Pickaxes
+= Pioches
+
+Ride
+= Monte
+
+Spears
+= Lances
+
+Wood Cutting
+= Bûcheronnage
+
+# src/game_ui/survival.rs
+
+Row {0}, column {1}
+= Ligne {0}, colonne {1}
+
+up to {0}
+= jusqu’à {0}
+
+Undo this slot
+= Annuler cette case
+
+Upgrade all gear
+= Améliorer tout l’équipement
+
+Raises every tool, weapon, shield and armour piece in the inventory to its highest quality and repairs it.
+= Porte chaque outil, arme, bouclier et pièce d’armure de l’inventaire à sa qualité maximale et le répare.
+
+All gear is at its highest quality.
+= Tout l’équipement est à sa qualité maximale.
+
+Sets every tool, weapon, shield and armour piece in the inventory to the full durability of its quality.
+= Rend à chaque outil, arme, bouclier et pièce d’armure de l’inventaire toute la durabilité de sa qualité.
+
+Forsaken power
+= Pouvoir des Abandonnés
+
+Hair
+= Cheveux
+
+Beard
+= Barbe
+
 # src/game_ui/ffpr.rs, src/formats.rs
 
 The Sims 4 save: the file grows when you save. Close the game first.
@@ -7594,9 +7658,6 @@ Item names come from the game's data; an item the editor doesn't know yet shows 
 Items are listed by their ID because the game's item names aren't in the save. Everything else is in the Values tab.
 = Les objets sont listés par ID car les noms d'objets du jeu ne figurent pas dans la sauvegarde. Tout le reste est dans l'onglet Valeurs.
 
-Items are shown by their prefab name. Each item has its own top stack size and quality in the game; going past them may be undone when it loads.
-= Les objets sont affichés par nom de prefab. Dans le jeu, chaque objet a sa propre taille de pile maximale et sa qualité ; les dépasser peut être annulé au chargement.
-
 Items are shown by their template name. Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
 = Les objets sont affichés par nom de modèle. Modifier l'argent, les niveaux ou l'XP ne met à jour que la sauvegarde ; le résumé de la liste se met à jour à la prochaine sauvegarde du jeu.
 
@@ -11382,9 +11443,6 @@ The game's own story counters: quest stages, who has joined or died, what was sa
 
 The gameslot file in the game's save folder. Enchantment levels run 0 to 3. Gold is Will's gold; the banker's invested money is separate.
 = Le fichier gameslot du dossier de sauvegarde du jeu. Les niveaux d'enchantement vont de 0 à 3. L'or est celui de Will ; l'argent investi chez le banquier est séparé.
-
-The inventory is empty.
-= L'inventaire est vide.
 
 The item list has no unused entries left.
 = La liste d'objets n'a plus d'entrée libre.

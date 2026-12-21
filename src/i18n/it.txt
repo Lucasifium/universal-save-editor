@@ -747,6 +747,70 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Cerca di nuovo nei dischi
 
+# src/fmt/valheim.rs
+
+Blocking
+= Parata
+
+Blood Magic
+= Magia del sangue
+
+Clubs
+= Mazze
+
+Elemental Magic
+= Magia elementale
+
+Jump
+= Salto
+
+Knives
+= Coltelli
+
+Pickaxes
+= Picconi
+
+Ride
+= Cavalcata
+
+Spears
+= Lance
+
+Wood Cutting
+= Taglio del legno
+
+# src/game_ui/survival.rs
+
+Row {0}, column {1}
+= Riga {0}, colonna {1}
+
+up to {0}
+= fino a {0}
+
+Undo this slot
+= Annulla questa casella
+
+Upgrade all gear
+= Migliora tutto l’equipaggiamento
+
+Raises every tool, weapon, shield and armour piece in the inventory to its highest quality and repairs it.
+= Porta ogni attrezzo, arma, scudo e pezzo di armatura nell’inventario alla qualità massima e lo ripara.
+
+All gear is at its highest quality.
+= Tutto l’equipaggiamento è alla qualità massima.
+
+Sets every tool, weapon, shield and armour piece in the inventory to the full durability of its quality.
+= Riporta ogni attrezzo, arma, scudo e pezzo di armatura nell’inventario alla durabilità piena della sua qualità.
+
+Forsaken power
+= Potere dei Reietti
+
+Hair
+= Capelli
+
+Beard
+= Barba
+
 # src/game_ui/ffpr.rs, src/formats.rs
 
 The Sims 4 save: the file grows when you save. Close the game first.
@@ -7600,9 +7664,6 @@ Item names come from the game's data; an item the editor doesn't know yet shows 
 Items are listed by their ID because the game's item names aren't in the save. Everything else is in the Values tab.
 = Gli oggetti sono elencati per ID perché i nomi degli oggetti del gioco non sono nel salvataggio. Tutto il resto è nella scheda Valori.
 
-Items are shown by their prefab name. Each item has its own top stack size and quality in the game; going past them may be undone when it loads.
-= Gli oggetti sono mostrati con il nome del prefab. Nel gioco ogni oggetto ha la propria dimensione massima di pila e qualità; superarle può essere annullato al caricamento.
-
 Items are shown by their template name. Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
 = Gli oggetti sono mostrati con il nome del modello. Cambiare denaro, livelli o XP aggiorna solo il salvataggio; il riepilogo nell'elenco dei salvataggi si aggiorna al prossimo salvataggio del gioco.
 
@@ -11362,9 +11423,6 @@ The game's own story counters: quest stages, who has joined or died, what was sa
 
 The gameslot file in the game's save folder. Enchantment levels run 0 to 3. Gold is Will's gold; the banker's invested money is separate.
 = Il file gameslot nella cartella dei salvataggi del gioco. I livelli di incantamento vanno da 0 a 3. L'oro è quello di Will; il denaro investito dal banchiere è separato.
-
-The inventory is empty.
-= L'inventario è vuoto.
 
 The item list has no unused entries left.
 = L'elenco degli oggetti non ha più voci inutilizzate.

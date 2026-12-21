@@ -747,6 +747,70 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# src/fmt/valheim.rs
+
+Blocking
+= 막기
+
+Blood Magic
+= 피의 마법
+
+Clubs
+= 둔기
+
+Elemental Magic
+= 원소 마법
+
+Jump
+= 점프
+
+Knives
+= 단검
+
+Pickaxes
+= 곡괭이
+
+Ride
+= 타기
+
+Spears
+= 창
+
+Wood Cutting
+= 벌목
+
+# src/game_ui/survival.rs
+
+Row {0}, column {1}
+= {0}행 {1}열
+
+up to {0}
+= 최대 {0}
+
+Undo this slot
+= 이 칸 되돌리기
+
+Upgrade all gear
+= 모든 장비 강화
+
+Raises every tool, weapon, shield and armour piece in the inventory to its highest quality and repairs it.
+= 인벤토리의 모든 도구, 무기, 방패, 방어구를 최고 품질로 올리고 수리합니다.
+
+All gear is at its highest quality.
+= 모든 장비가 최고 품질입니다.
+
+Sets every tool, weapon, shield and armour piece in the inventory to the full durability of its quality.
+= 인벤토리의 모든 도구, 무기, 방패, 방어구의 내구도를 해당 품질의 최대치로 채웁니다.
+
+Forsaken power
+= 버림받은 자의 힘
+
+Hair
+= 머리
+
+Beard
+= 수염
+
 # src/game_ui/ffpr.rs, src/formats.rs
 
 The Sims 4 save: the file grows when you save. Close the game first.
@@ -7600,9 +7664,6 @@ Item names come from the game's data; an item the editor doesn't know yet shows 
 Items are listed by their ID because the game's item names aren't in the save. Everything else is in the Values tab.
 = 게임의 아이템 이름이 세이브에 없으므로 아이템은 ID로 표시됩니다. 나머지는 모두 값 탭에 있습니다.
 
-Items are shown by their prefab name. Each item has its own top stack size and quality in the game; going past them may be undone when it loads.
-= 아이템은 프리팹 이름으로 표시됩니다. 게임에서 각 아이템에는 고유한 최대 스택 크기와 품질이 있으며, 이를 넘기면 불러올 때 되돌려질 수 있습니다.
-
 Items are shown by their template name. Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
 = 아이템은 템플릿 이름으로 표시됩니다. 돈, 레벨, XP를 변경하면 세이브만 갱신되며, 세이브 목록의 요약은 게임이 다음에 저장할 때 갱신됩니다.
 
@@ -11362,9 +11423,6 @@ The game's own story counters: quest stages, who has joined or died, what was sa
 
 The gameslot file in the game's save folder. Enchantment levels run 0 to 3. Gold is Will's gold; the banker's invested money is separate.
 = 게임 세이브 폴더의 gameslot 파일입니다. 인챈트 레벨은 0에서 3까지입니다. 골드는 Will의 골드이며, 은행가가 투자한 돈은 별도입니다.
-
-The inventory is empty.
-= 인벤토리가 비어 있습니다.
 
 The item list has no unused entries left.
 = 아이템 목록에 사용하지 않은 항목이 남아 있지 않습니다.

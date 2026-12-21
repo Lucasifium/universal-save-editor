@@ -747,6 +747,70 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜尋驅動器
 
+# src/fmt/valheim.rs
+
+Blocking
+= 格擋
+
+Blood Magic
+= 血魔法
+
+Clubs
+= 棍棒
+
+Elemental Magic
+= 元素魔法
+
+Jump
+= 跳躍
+
+Knives
+= 刀具
+
+Pickaxes
+= 鎬
+
+Ride
+= 騎乘
+
+Spears
+= 長矛
+
+Wood Cutting
+= 伐木
+
+# src/game_ui/survival.rs
+
+Row {0}, column {1}
+= 第 {0} 列第 {1} 欄
+
+up to {0}
+= 最多 {0}
+
+Undo this slot
+= 復原此格
+
+Upgrade all gear
+= 升級全部裝備
+
+Raises every tool, weapon, shield and armour piece in the inventory to its highest quality and repairs it.
+= 將物品欄中的每件工具、武器、盾牌和護甲提升到最高品質並修好。
+
+All gear is at its highest quality.
+= 所有裝備都已是最高品質。
+
+Sets every tool, weapon, shield and armour piece in the inventory to the full durability of its quality.
+= 將物品欄中每件工具、武器、盾牌和護甲的耐久恢復到其品質的上限。
+
+Forsaken power
+= 遺棄者之力
+
+Hair
+= 髮型
+
+Beard
+= 鬍鬚
+
 # src/game_ui/ffpr.rs, src/formats.rs
 
 The Sims 4 save: the file grows when you save. Close the game first.
@@ -7609,9 +7673,6 @@ Item names come from the game's data; an item the editor doesn't know yet shows 
 Items are listed by their ID because the game's item names aren't in the save. Everything else is in the Values tab.
 = 由於遊戲的物品名稱不在存檔中，物品按 ID 列出。其餘內容都在「數值」標籤頁。
 
-Items are shown by their prefab name. Each item has its own top stack size and quality in the game; going past them may be undone when it loads.
-= 物品按預製件名稱顯示。遊戲中每種物品有自己的堆疊上限和品質；超出後載入時可能被還原。
-
 Items are shown by their template name. Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
 = 物品按模板名稱顯示。修改金錢、等級或經驗只會更新存檔；存檔清單中的摘要會在遊戲下次存檔時更新。
 
@@ -11432,9 +11493,6 @@ The game's own story counters: quest stages, who has joined or died, what was sa
 
 The gameslot file in the game's save folder. Enchantment levels run 0 to 3. Gold is Will's gold; the banker's invested money is separate.
 = 遊戲存檔資料夾中的 gameslot 檔案。附魔等級為 0 至 3。金幣為 Will 的金幣；銀行家處的投資資金另計。
-
-The inventory is empty.
-= 背包為空。
 
 The item list has no unused entries left.
 = 物品清單已沒有空閒條目。

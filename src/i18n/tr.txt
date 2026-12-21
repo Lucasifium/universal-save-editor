@@ -747,6 +747,70 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# src/fmt/valheim.rs
+
+Blocking
+= Bloklama
+
+Blood Magic
+= Kan büyüsü
+
+Clubs
+= Sopalar
+
+Elemental Magic
+= Element büyüsü
+
+Jump
+= Zıplama
+
+Knives
+= Bıçaklar
+
+Pickaxes
+= Kazmalar
+
+Ride
+= Binicilik
+
+Spears
+= Mızraklar
+
+Wood Cutting
+= Odun kesme
+
+# src/game_ui/survival.rs
+
+Row {0}, column {1}
+= {0}. satır, {1}. sütun
+
+up to {0}
+= en çok {0}
+
+Undo this slot
+= Bu yuvayı geri al
+
+Upgrade all gear
+= Tüm ekipmanı yükselt
+
+Raises every tool, weapon, shield and armour piece in the inventory to its highest quality and repairs it.
+= Envanterdeki her aleti, silahı, kalkanı ve zırh parçasını en yüksek kalitesine çıkarır ve onarır.
+
+All gear is at its highest quality.
+= Tüm ekipman en yüksek kalitesinde.
+
+Sets every tool, weapon, shield and armour piece in the inventory to the full durability of its quality.
+= Envanterdeki her alete, silaha, kalkana ve zırh parçasına kalitesinin tam dayanıklılığını verir.
+
+Forsaken power
+= Terk Edilmişlerin gücü
+
+Hair
+= Saç
+
+Beard
+= Sakal
+
 # src/game_ui/ffpr.rs, src/formats.rs
 
 The Sims 4 save: the file grows when you save. Close the game first.
@@ -7600,9 +7664,6 @@ Item names come from the game's data; an item the editor doesn't know yet shows 
 Items are listed by their ID because the game's item names aren't in the save. Everything else is in the Values tab.
 = Oyunun eşya adları kayıtta olmadığı için eşyalar kimliklerine göre listelenir. Geri kalan her şey Değerler sekmesindedir.
 
-Items are shown by their prefab name. Each item has its own top stack size and quality in the game; going past them may be undone when it loads.
-= Eşyalar prefab adlarıyla gösterilir. Oyunda her eşyanın kendi azami yığın boyutu ve kalitesi vardır; bunları aşmak yükleme sırasında geri alınabilir.
-
 Items are shown by their template name. Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
 = Eşyalar şablon adlarıyla gösterilir. Parayı, seviyeleri veya XP'yi değiştirmek yalnızca kaydı günceller; kayıt listesindeki özet oyun bir sonraki kaydedişinde güncellenir.
 
@@ -11362,9 +11423,6 @@ The game's own story counters: quest stages, who has joined or died, what was sa
 
 The gameslot file in the game's save folder. Enchantment levels run 0 to 3. Gold is Will's gold; the banker's invested money is separate.
 = Oyunun kayıt klasöründeki gameslot dosyası. Büyü seviyeleri 0 ile 3 arasındadır. Altın, Will'in altınıdır; bankacının yatırdığı para ayrıdır.
-
-The inventory is empty.
-= Envanter boş.
 
 The item list has no unused entries left.
 = Eşya listesinde kullanılmamış giriş kalmadı.
