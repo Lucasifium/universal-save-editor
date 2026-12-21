@@ -747,6 +747,209 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# src/game_ui/ffpr.rs, src/formats.rs
+
+The Sims 4 save: the file grows when you save. Close the game first.
+= The Sims 4 kaydı: dosya kaydedilince büyür. Önce oyunu kapatın.
+
+The only spell of its kind this character knows. Learn another one first.
+= Karakterin bildiği bu türdeki tek büyü. Önce başka birini öğren.
+
+# src/game_ui: spells, armour and weapon tiers, job levels
+
+Game screen: HQ resources and soldiers (rank, kills, missions, ability points, stats including armour and shield) and, in War of the Chosen, the abilities each soldier has learned (tick to teach, untick to forget). Weapons and armour can move to another tier. The save may change size
+= Oyun ekranı: HQ kaynakları ve askerler (rütbe, öldürmeler, görevler, yetenek puanları, zırh ve kalkan dahil istatistikler) ve War of the Chosen'da her askerin öğrendiği yetenekler (öğretmek için işaretle, unutturmak için kaldır). Silahlar ve zırhlar başka bir kademeye geçirilebilir. Kaydın boyutu değişebilir
+
+Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time, and owned items by name (rosary beads, prayers, relics and sword hearts can be added or taken out)
+= Oyun ekranı: Tears of Atonement, sağlık ve coşku, safra şişeleri, her kalıcı istatistik yükseltmesi, tamamlanma ve oynama süresi ile sahip olunan eşyalar adlarıyla (tespih taneleri, dualar, kalıntılar ve kılıç kalpleri eklenip çıkarılabilir)
+
+Game screen: level, experience, money, unspent points, the five attributes, skill levels, kills and deaths (stash files aren't read).
+= Oyun ekranı: seviye, deneyim, para, harcanmamış puanlar, beş nitelik, yetenek seviyeleri, öldürmeler ve ölümler (depo dosyaları okunmaz).
+
+Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), satisfaction points, friendship and romance with other Sims, traits and job levels. The file grows when saved. Game versions 1.112 to 1.124
+= Oyun ekranı: her hane için bir sekme; bütçesi ve her Sim için ihtiyaçlar ve beceri seviyeleri (Tüm becerileri en üste çıkar, Tüm ihtiyaçları doldur), memnuniyet puanları, diğer Sim'lerle arkadaşlık ve romantizm, özellikler ve meslek seviyeleri. Dosya kaydedilince büyür. Oyun sürümleri 1.112-1.124
+
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields, and the dye colour and upgrade of armour. Decrypted Switch saves of any game version. Food and key items are left alone
+= Oyun ekranı: rupi, maksimum kalp, dayanıklılık ve pil, midilli puanı, malzeme (oyunun sınırlarına kadar «Maks. üretim malzemesi» düğmesiyle) ve ok miktarları adlarıyla, ayrıca silah, yay ve kalkanların dayanıklılığı ve bonusu ile zırhların boya rengi ve yükseltmesi. Her oyun sürümünden şifresi çözülmüş Switch kayıtları. Yemek ve anahtar eşyalara dokunulmaz.
+
+Game screen: the passive tree and specialised skill trees point by point (kept within the trees' own rules), the implicit, affix and unique rolls and forging potential of every item with Max rolls buttons, and level, experience, deaths, respecs and the hardcore and masochist flags of an offline character.
+= Oyun ekranı: pasif ağaç ve uzmanlaşılmış beceri ağaçları puan puan (ağaçların kuralları içinde), her eşyanın örtük, ek ve benzersiz zarları ile dövme potansiyeli ve zarları en üste çıkarma düğmeleri, ayrıca çevrimdışı bir karakterin seviyesi, deneyimi, ölümleri, sıfırlamaları ve hardcore ve masochist işaretleri.
+
+Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have). Satisfaction points and each pair's friendship and romance are saved back too.
+= Hane bütçesi, ihtiyaçlar ve beceri seviyeleri oyun verisine geri kaydedilir; veri pakette sıkıştırılmadan tutulur (dosya büyür). Önce oyunu kapatın. Bir genç veya yetişkinin kişilik özellikleri başkalarıyla değiştirilebilir (yalnızca sahip olduğunuz paketlerin özelliklerini seçin). Memnuniyet puanları ile her çiftin arkadaşlığı ve romantizmi de kaydedilir.
+
+Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. A job's level stays on the career's current track or branch, and gives no promotion rewards. Skills and jobs from packs whose highest level isn't known are listed but not changed. A teen's or grown-up's personality traits can be swapped for others, one for one; pick only traits from packs you have. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first.
+= İhtiyaçlar -100 ile 100 arasındadır. Beceriler seviyeyle ayarlanır: Sim o seviyenin başladığı puanları alır, oyunun yol boyunca verdiği ödüller verilmez. Bir mesleğin seviyesi kariyerin mevcut yolunda veya dalında kalır ve terfi ödülü vermez. En yüksek seviyesi bilinmeyen paketlerin becerileri ve meslekleri listelenir ama değiştirilmez. Bir genç veya yetişkinin kişilik özellikleri birebir başkalarıyla değiştirilebilir; yalnızca sahip olduğunuz paketlerin özelliklerini seçin. Bütçe 99.999.999'a kadar çıkar. Kaydederken oyun verisi sıkıştırılmadan saklanır, bu yüzden dosya büyür. Önce oyunu kapatın.
+
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour can be dyed and upgraded (0 to 4); food and key items are not edited. Durability can be set up to the largest number the save holds, so keep it near the item's own maximum. Online play with an edited save can get the console banned.
+= Şifresi çözülmüş bir Switch dökümünden veya bir emülatörün kayıt klasöründen (slot_00 – slot_05) progress.sav. Rupi, kalpler, dayanıklılık, pil, midilli puanı ile malzeme ve ok miktarları. Silah, yay ve kalkanların dayanıklılığı ve bonusu düzenlenir, zırhlar boyanabilir ve yükseltilebilir (0-4); yemek ve anahtar eşyalar düzenlenmez. Dayanıklılık, kaydın tutabildiği en büyük sayıya kadar ayarlanabilir; öğenin kendi maksimumuna yakın tutun. Düzenlenmiş kayıtla çevrim içi oynamak konsolun yasaklanmasına yol açabilir.
+
+Tears of Atonement, current health and fervour, the upgrade levels of each stat and the flask count. Rosary beads, prayers, relics and sword hearts can be added or taken out. Bones and quest items are shown only, because owning them early can break the story.
+= Tears of Atonement, mevcut sağlık ve coşku, her istatistiğin yükseltme seviyeleri ve şişe sayısı. Tespih taneleri, dualar, kalıntılar ve kılıç kalpleri eklenip çıkarılabilir. Kemikler ve görev eşyaları yalnızca gösterilir, çünkü bunlara erken sahip olmak hikâyeyi bozabilir.
+
+Learned magic and abilities, shown only.
+= Öğrenilen büyüler ve yetenekler, yalnızca gösterilir.
+
+This character already knows three spells of this level.
+= Bu karakter bu seviyeden zaten üç büyü biliyor.
+
+Tick a spell to learn it. A character can know three spells of each level, so untick one first when a level is full.
+= Öğrenmek için bir büyüyü işaretle. Bir karakter her seviyeden üç büyü bilebilir; seviye doluysa önce birinin işaretini kaldır.
+
+Tick a spell to learn it. Only the kinds of magic this character already uses are listed.
+= Öğrenmek için bir büyüyü işaretle. Yalnızca bu karakterin zaten kullandığı büyü türleri listelenir.
+
+Weapons and armour with a drop-down can move to another tier. Change them in a save made at base, not during a mission. The soldier's class is shown only.
+= Açılır listesi olan silahlar ve zırhlar başka bir kademeye geçirilebilir. Bunları görev sırasında değil, üste alınmış bir kayıtta değiştir. Askerin sınıfı yalnızca gösterilir.
+
+Conventional
+= Konvansiyonel
+
+Magnetic
+= Manyetik
+
+Beam
+= Işın
+
+Basic
+= Temel
+
+Plated
+= Plakalı
+
+Powered
+= Güçlendirilmiş
+# src/game_ui/simple/specs/part_02.rs
+
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.
+= %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher içindeki bir .sav (ilk oyun). Yükleme ekranındaki newbucks da sizinkiyle değişir. En yüksek değerinizin üstündeki enerjiyi oyun düşürür. Bir yuvanın eşyasını adıyla seçin, sonra sayısını girin. Bir yuvayı boşaltmak için "Empty slot" seçin. Tankınızdan büyük sayıları oyun düşürebilir. Plort pazarında 0 tam fiyat öder.
+
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\MonomiPark\\SlimeRancher2; the one ending in _0 is the newest of its slot. The load screen's newbucks are changed with yours. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Extra tanks and the water tank can be added but not taken away.
+= %USERPROFILE%\AppData\LocalLow\MonomiPark\SlimeRancher2 içindeki bir .sav; _0 ile biten, yuvasının en yenisidir. Yükleme ekranındaki newbucks da sizinkiyle değişir. Bir yuvanın eşyasını adıyla seçin, sonra sayısını girin. Bir yuvayı boşaltmak için "Empty slot" seçin. Ek tanklar ve su tankı eklenebilir ama çıkarılamaz.
+
+Refinery
+= Rafineri
+
+Plort market
+= Plort pazarı
+
+Upgrade parts
+= Yükseltme parçaları
+
+Silos and feeders
+= Silolar ve yemlikler
+
+Corral upgrades
+= Ağıl yükseltmeleri
+
+Coop upgrades
+= Kümes yükseltmeleri
+
+Garden upgrades
+= Bahçe yükseltmeleri
+
+Silo upgrades
+= Silo yükseltmeleri
+
+Raises every plort and Slime Science resource in the refinery to 999, the most it holds of each.
+= Rafinerideki her plortu ve Slime Bilimi kaynağını, alabildiği en yüksek sayı olan 999'a çıkarır.
+
+Rainbow Coins
+= Gökkuşağı Paraları
+
+Sprinkles
+= Renkli Şekerler
+
+Heart Module
+= Kalp Modülü
+
+Regenerator
+= Yenileyici
+
+Power Injector
+= Güç Enjektörü
+
+Tank Booster
+= Tank Güçlendirici
+
+Extra Tank
+= Ek Tank
+
+Water Tank
+= Su Tankı
+
+Tank Guard
+= Tank Koruyucu
+
+Dash Boots
+= Koşu Botları
+
+Pulse Wave
+= Darbe Dalgası
+
+Resource Harvester
+= Kaynak Toplayıcı
+
+Golden Sureshot
+= Altın Keskin Atış
+
+Shadow Sureshot
+= Gölge Keskin Atış
+
+Drone Archive Key
+= Drone Arşivi Anahtarı
+
+High Walls
+= Yüksek Duvarlar
+
+Air Net
+= Hava Ağı
+
+Solar Shield
+= Güneş Kalkanı
+
+Music Box
+= Müzik Kutusu
+
+Vitamizer
+= Vitamin Verici
+
+Sprinkler
+= Fıskiye
+
+Scareslime
+= Slime Korkuluğu
+
+Storage 2
+= Depo 2
+
+Storage 3
+= Depo 3
+
+Storage 4
+= Depo 4
+
+Improved Storage Capacity
+= Artırılmış Depo Kapasitesi
+
+Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, the refinery, the plort market, and the items in the vacpack and ranch storage slots
+= Oyun ekranı: newbucks (yükleme ekranındaki kopya da değişir), sağlık, enerji, radyasyon ve slime anahtarları, vacpack yükseltmeleri, rafineri, plort pazarı ve vacpack ile çiftlik deposundaki eşyalar
+
+Game screen: newbucks and the other currencies, health and energy, the vacpack upgrades with their levels, upgrade parts, the refinery, the items in the vacpack and silos, and the upgrades of each corral, coop, garden and silo
+= Oyun ekranı: newbucks ve diğer para birimleri, sağlık ve enerji, seviyeleriyle vacpack yükseltmeleri, yükseltme parçaları, rafineri, vacpack ve silolardaki eşyalar ve her ağılın, kümesin, bahçenin ve silonun yükseltmeleri
+
+<date>_<slot>_<n>.sav (0 is the newest)
+= <date>_<slot>_<n>.sav (0 en yenisi)
+
+Sets how flooded the market is with each plort to 0. Prices drop again as you sell.
+= Pazarın her plorta doygunluğunu 0 yapar. Sattıkça fiyatlar yine düşer.
+
+Full price for all plorts
+= Tüm plortlar tam fiyat
+
+Every plort is at full price already.
+= Tüm plortlar zaten tam fiyatta.
+
 # src/game_ui/cult.rs
 
 Unknown ({0})
@@ -950,12 +1153,6 @@ Discovered potions
 
 Discovered events
 = Keşfedilen olaylar
-
-savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt, and what you own by name: rosary beads and sword hearts can be added or taken out; prayers, relics, bones and quest items are shown only, as owning them early can break the story.
-= savegame_N.save (base64 ile sarılmış JSON, sizin için açılır ve kapatılır). Tears of Atonement, mevcut sağlık ve coşku, her istatistiğin yükseltme seviyeleri, şişe sayısı ve suçluluk ile sahip olduklarınız adlarıyla: tespih taneleri ve kılıç kalpleri eklenip çıkarılabilir; dualar, kalıntılar, kemikler ve görev eşyaları yalnızca gösterilir, çünkü bunlara erken sahip olmak hikâyeyi bozabilir.
-
-Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time, and owned items by name (rosary beads and sword hearts can be added or taken out). The save's base64 wrapping is opened and closed for you. Checked on public saves
-= Oyun ekranı: Tears of Atonement, sağlık ve coşku, safra şişeleri, her kalıcı istatistik yükseltmesi, tamamlanma ve oynama süresi ile sahip olunan eşyalar adlarıyla (tespih taneleri ve kılıç kalpleri eklenip çıkarılabilir). Kaydın base64 sarmalı sizin için açılır ve kapatılır. Herkese açık kayıtlarda denetlendi
 
 Rosary beads
 = Tespih taneleri
@@ -11230,9 +11427,6 @@ The weapons Alyx has. Their upgrades and loaded rounds aren't edited here.
 These are the current amounts; the most a character can have comes from its armour and food, and the game keeps the current amount within it.
 = Bunlar mevcut miktarlardır; bir karakterin sahip olabileceği azami miktar zırhından ve yiyeceğinden gelir ve oyun mevcut miktarı bunun içinde tutar.
 
-These are the game's own variable names; values inside characters or other objects are shown as name.value. Each save keeps its own copy; the Values tab also shows lists.
-= Bunlar oyunun kendi değişken adlarıdır; karakterlerin veya diğer nesnelerin içindeki değerler ad.değer olarak gösterilir. Her kayıt kendi kopyasını tutar; Değerler sekmesi listeleri de gösterir.
-
 These are the points behind each stat's rank. The level follows the experience when the game loads it, so change both together.
 = Bunlar her istatistiğin rütbesinin arkasındaki puanlardır. Seviye, oyun yüklerken deneyimi izler, bu yüzden ikisini birlikte değiştirin.
 
@@ -12163,9 +12357,6 @@ career/playerAttributes.json inside a career save slot's newest autosave folder 
 carried
 = taşınan
 
-chest name or item
-= sandık adı veya eşya
-
 count
 = adet
 
@@ -12192,12 +12383,6 @@ generalprogress.bepis in the save slot folder. Each weapon variant is 1 when own
 
 in hand
 = elde
-
-item
-= eşya
-
-item name
-= eşya adı
 
 level {0} at {1}
 = seviye {0}, {1} noktasında
@@ -12306,9 +12491,6 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game an
 
 A .a7s save (Documents\\Anno 1800\\accounts\\<id>\\<profile>\\savegame). Coins are your company's money; the load screen's figure is changed with them. Other amounts of your company's storage are in the Tree, by GUID.
 = Bir .a7s kaydı (Documents\Anno 1800\accounts\<id>\<profile>\savegame). Jetonlar şirketinizin parasıdır; yükleme ekranındaki rakam bunlarla değişir. Şirketinizin deposundaki diğer miktarlar Ağaç'ta GUID'ye göre bulunur.
-
-A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game; Slime Rancher 2 isn't read yet). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Vacpack slots take a game item id (the list shows the name); a slot with no item or no count is emptied, and counts above your tank's size may be cut back by the game.
-= %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher içindeki bir .sav (ilk oyun; Slime Rancher 2 henüz okunmuyor). Yükleme ekranındaki newbuck değeri sizinkilerle değişir. Maksimumunuzun üzerindeki enerji oyun tarafından kısılır. Sırt çantası yuvaları oyunun eşya kimliğini alır (liste adı gösterir); eşyası veya miktarı olmayan yuva boşaltılır ve tank boyutunu aşan miktarları oyun kısaltabilir.
 
 A .savegame from Saved Games\\Tyranny (a zip; its MobileObjects.save is edited, the rest is kept). Money, camping supplies, and each character's experience, attributes, skill points and skills.
 = Saved Games\Tyranny içindeki bir .savegame (bir zip; MobileObjects.save dosyası düzenlenir, geri kalanı korunur). Para, kamp malzemeleri ve her karakterin deneyimi, özellikleri, yetenek puanları ve yetenekleri.
@@ -12696,7 +12878,7 @@ Steps
 = Adımlar
 
 Vigor
-= Güç
+= Canlılık
 
 Slot 1: party
 = Slot 1: grup
@@ -27454,9 +27636,6 @@ Game screen: Gold, the five strategy tomes and every officer's Health, Attack, D
 Game screen: Growth Points, Gems, each officer's health, Musou, attack, defense and speed, and the weapon attribute orbs and crafting materials you own. Checked on a public save
 = Oyun ekranı: Gelişim Puanları, Mücevherler, her subayın sağlığı, Musou'su, saldırısı, savunması ve hızı ile sahip olduğunuz silah nitelik küreleri ve üretim malzemeleri. Herkese açık bir kayıtta denetlendi
 
-Game screen: HQ resources and soldiers (rank, kills, missions, ability points, stats including armour and shield) and, in War of the Chosen, the abilities each soldier has learned (tick to teach, untick to forget); the save may change size, and is unpacked and packed again on save.
-= Oyun ekranı: HQ kaynakları ve askerler (rütbe, öldürmeler, görevler, yetenek puanları, zırh ve kalkan dahil istatistikler) ve War of the Chosen'da her askerin öğrendiği yetenekler (öğretmek için işaretle, unutturmak için kaldır); kayıt boyut değiştirebilir, kaydederken açılır ve yeniden paketlenir.
-
 Game screen: HoloCoins and the levels of every Holo House upgrade (ATK, HP, SPD, crit, pickup range, haste, damage resistance, regen, EXP, money gain, rerolls and the rest). The save_n.dat is base64 JSON, unpacked and packed again. Checked on a public save
 = Oyun ekranı: HoloCoins ve her Holo House yükseltmesinin seviyeleri (ATK, HP, SPD, kritik, toplama menzili, hızlanma, hasar direnci, yenilenme, EXP, para kazancı, yeniden çevirmeler ve gerisi). save_n.dat base64 JSON'dur, açılır ve yeniden paketlenir. Herkese açık bir kayıtta denetlendi
 
@@ -27952,17 +28131,11 @@ Game screen: level and experience (to 40), skill points, gold (to 2 billion), mo
 Game screen: level, experience, ability points, life and energy cells, keystones, mapstones, deaths, and every skill and ability-tree upgrade to tick on or off; the load menu's copy of life and energy is kept in step. Definitive Edition and the original. Checked on a public save
 = Oyun ekranı: seviye, deneyim, yetenek puanları, can ve enerji hücreleri, keystone'lar, mapstone'lar, ölümler ve açılıp kapatılacak her yetenek ve yetenek ağacı yükseltmesi; yükleme menüsündeki can ve enerji kopyası uyumlu tutulur. Definitive Edition ve orijinal. Herkese açık bir kayıtta denetlendi
 
-Game screen: the passive tree and specialised skill trees point by point (kept within the trees' own rules), the implicit, affix and unique rolls and forging potential of every item with Max rolls buttons, and level, experience, deaths, respecs and the hardcore and masochist flags of an offline character. The save's EPOCH header is kept. Items saved by the newest game versions are only shown until their layout is checked on a real save. Checked on public saves
-= Oyun ekranı: pasif ağaç ve uzmanlaşılmış beceri ağaçları puan puan (ağaçların kuralları içinde), her eşyanın örtük, ek ve benzersiz zarları ile dövme potansiyeli ve zarları en üste çıkarma düğmeleri, ayrıca çevrimdışı bir karakterin seviyesi, deneyimi, ölümleri, sıfırlamaları ve hardcore ve masochist işaretleri. Kaydın EPOCH başlığı korunur. En yeni oyun sürümlerinin kaydettiği eşyalar, düzenleri gerçek bir kayıtta denetlenene kadar yalnızca gösterilir. Herkese açık kayıtlarda denetlendi
-
 Game screen: level, experience, fame, gold, unspent points, the four stats, health, mana and item stacks; scrambled again with its checksum. Saves in the older 0x40 format aren't supported.
 = Oyun ekranı: seviye, deneyim, şöhret, altın, harcanmamış puanlar, dört istatistik, sağlık, mana ve eşya yığınları; sağlama toplamıyla yeniden karıştırılır. Eski 0x40 biçimindeki kayıtlar desteklenmez.
 
 Game screen: level, experience, money, crystal points, perk points, health, mana, rage and every kind of ammunition; weapons and upgrades are in the Tree. Each .bin is a zip whose text is opened and packed again for you. Checked on a public save
 = Oyun ekranı: seviye, deneyim, para, kristal puanları, avantaj puanları, sağlık, mana, öfke ve her tür cephane; silahlar ve yükseltmeler Ağaç'ta. Her .bin, metni sizin için açılan ve yeniden paketlenen bir zip'tir. Herkese açık bir kayıtta denetlendi
-
-Game screen: level, experience, money, unspent points, the five attributes and skill levels (stash files aren't read).
-= Oyun ekranı: seviye, deneyim, para, harcanmamış puanlar, beş nitelik ve yetenek seviyeleri (depo dosyaları okunmaz).
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Items and weapons are left as they are. Checked on public saves
 = Oyun ekranı: her karakter kaydının seviyesi, deneyimi, yetenek puanları, parası, yetenek seviyeleri ve cephanesi. Eşyalar ve silahlar olduğu gibi bırakılır. Herkese açık kayıtlarda denetlendi
@@ -28126,14 +28299,8 @@ Game screen: munny, difficulty, magic levels, the ten party members' level, expe
 Game screen: name, gold, experience, play time, party members and the item, weapon and armor ids; the save's .NET BinaryFormatter data is opened and written back. Checked on public saves
 = Oyun ekranı: ad, altın, deneyim, oynama süresi, ekip üyeleri ile eşya, silah ve zırh kimlikleri; kaydın .NET BinaryFormatter verisi açılır ve geri yazılır. Herkese açık kayıtlarda denetlendi
 
-Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, and the items in the vacpack's slots and the ranch's storage slots, changed in place. Checked on public saves of version 1.4; Slime Rancher 2 isn't read yet
-= Oyun ekranı: newbucks (yükleme ekranındaki kopya onu izler), can, enerji, radyasyon ve balçık anahtarları, yerinde değiştirilir. Sürüm 1.4 genel kayıtlarla kontrol edildi; Slime Rancher 2 henüz okunmuyor (süpürge yükseltmeleri ile süpürgenin ve çiftlik deposunun yuvalarındaki eşyalar, yerinde değiştirilir)
-
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file
 = Oyun ekranı: külçeler, galibiyetler, ölümler ve oynanan oyunlar ile her ajan, eşya, özellik ve kat için kilidinin açık olup olmadığı ve maliyeti. Herkese açık bir kilit açma dosyasında denetlendi
-
-Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), satisfaction points, friendship and romance with other Sims, traits and jobs. Edits are written back into the game data, which is stored uncompressed, so the file grows. Checked on public saves from game versions 1.112 to 1.124
-= Oyun ekranı: her hane için bir sekme; bütçesi ve her Sim için ihtiyaçlar ve beceri seviyeleri (Tüm becerileri en üste çıkar, Tüm ihtiyaçları doldur), memnuniyet puanları, diğer Sim'lerle arkadaşlık ve romantizm, özellikler ve meslekler. Düzenlemeler oyun verisine geri yazılır; veri sıkıştırılmadan saklandığı için dosya büyür. Oyunun 1.112-1.124 sürümlerinden herkese açık kayıtlarla denetlendi
 
 Game screen: overall score, masks, levels and weapons unlocked, the hidden puzzle's letters, and each level's rank and high score; the save's file bundle is kept as it was apart from the values you change. Checked on a public save
 = Oyun ekranı: genel skor, maskeler, açılan seviyeler ve silahlar, gizli bulmacanın harfleri ile her seviyenin derecesi ve en yüksek skoru; kaydın dosya paketi, değiştirdiğiniz değerler dışında olduğu gibi korunur. Herkese açık bir kayıtta denetlendi
@@ -28842,9 +29009,6 @@ Games:
 
 Game engines:
 = Oyun motorları:
-
-Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
-= Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, şifreli) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
 
 Data formats:
 = Veri biçimleri:
@@ -33374,9 +33538,6 @@ ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's
 = Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames içindeki ManualSave_<n>__<ad>.sav ve otomatik kayıtlar (UserProfile.sav ve NGPDataSaveSlot.sav ayrıdır). Parlaklık, kredi, üç öz, istihbarat ve sahip olduğunuz her reaktifin sayısı. Kaydederken iki sıkıştırma katmanı ve kaydın iki sağlama toplamı yeniden oluşturulur. Kahraman seviyeleri, dostluk ve kartlar düzenlenmez. Önce oyunu kapatın.
 
 # Tears of the Kingdom
-progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour can be dyed; food and key items are not edited. Durability can be set up to the largest number the save holds, so keep it near the item's own maximum. Online play with an edited save can get the console banned.
-= Şifresi çözülmüş bir Switch dökümünden veya bir emülatörün kayıt klasöründen (slot_00 – slot_05) progress.sav. Rupi, kalpler, dayanıklılık, pil, midilli puanı ile malzeme ve ok miktarları. Silah, yay ve kalkanların dayanıklılığı ve bonusu düzenlenir, zırhlar boyanabilir; yemek ve anahtar eşyalar düzenlenmez. Dayanıklılık, kaydın tutabildiği en büyük sayıya kadar ayarlanabilir; öğenin kendi maksimumuna yakın tutun. Düzenlenmiş kayıtla çevrim içi oynamak konsolun yasaklanmasına yol açabilir.
-
 Battery size
 = Pil boyutu
 
@@ -33391,9 +33552,6 @@ Close the game or emulator first. Food, key items and the map are not edited. It
 
 progress.sav (one per slot folder, with caption.sav and the screenshot)
 = progress.sav (yuva klasörü başına bir tane, caption.sav ve ekran görüntüsüyle)
-
-Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields, and the dye colour of armour. Decrypted Switch saves of any game version. Food and key items are left alone. Checked on a public save
-= Oyun ekranı: rupi, maksimum kalp, dayanıklılık ve pil, midilli puanı, malzeme (oyunun sınırlarına kadar «Maks. üretim malzemesi» düğmesiyle) ve ok miktarları adlarıyla, ayrıca silah, yay ve kalkanların dayanıklılığı ve bonusu ile zırhların boya rengi. Her oyun sürümünden şifresi çözülmüş Switch kayıtları. Yemek ve anahtar eşyalara dokunulmaz. Herkese açık bir kayıtta denendi
 
 # The Minish Cap
 An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
@@ -36587,9 +36745,6 @@ Hatchet
 Onmyo magic
 = Onmyo büyüsü
 
-Proficiency experience
-= Ustalık deneyimi
-
 Samurai
 = Samuray
 
@@ -37751,12 +37906,6 @@ Young adult
 {0} (level {1})
 = {0} (seviye {1})
 
-Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have); jobs are shown but not changed. Satisfaction points and each pair's friendship and romance are saved back too.
-= Hane bütçesi, ihtiyaçlar ve beceri seviyeleri oyun verisine geri kaydedilir; veri pakette sıkıştırılmadan tutulur (dosya büyür). Önce oyunu kapatın. Bir genç veya yetişkinin kişilik özellikleri başkalarıyla değiştirilebilir (yalnızca sahip olduğunuz paketlerin özelliklerini seçin); meslekler gösterilir ama değiştirilmez. Memnuniyet puanları ile her çiftin arkadaşlığı ve romantizmi de kaydedilir.
-
-Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and jobs are shown only. A teen's or grown-up's personality traits can be swapped for others, one for one; pick only traits from packs you have. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first.
-= İhtiyaçlar -100 ile 100 arasındadır. Beceriler seviyeyle ayarlanır: Sim o seviyenin başladığı puanları alır, oyunun yol boyunca verdiği ödüller verilmez. En yüksek seviyesi bilinmeyen paket becerileri listelenir ama değiştirilmez; meslekler yalnızca gösterilir. Bir genç veya yetişkinin kişilik özellikleri birebir başkalarıyla değiştirilebilir; yalnızca sahip olduğunuz paketlerin özelliklerini seçin. Bütçe 99.999.999'a kadar çıkar. Kaydederken oyun verisi sıkıştırılmadan saklanır, bu yüzden dosya büyür. Önce oyunu kapatın.
-
 Persona
 = Persona
 
@@ -38123,9 +38272,6 @@ Vacpack slots
 
 Ranch storage slots
 = Çiftlik depo yuvaları
-
-Item id
-= Eşya kimliği
 
 Skill cards
 = Beceri kartları
@@ -38737,9 +38883,6 @@ Nothing found. Try fewer letters, or a short name such as bg3 or ff7.
 {0} ({1}) save: decrypted with the codes from its Apollo patch file, and packed again the same way when you save.
 = {0} ({1}) kaydı: Apollo yama dosyasındaki kodlarla şifresi çözüldü ve kaydederken aynı şekilde yeniden paketlenir.
 
-The Sims 4 save: households, their funds and each Sim's needs, skills, traits and jobs are shown; funds, needs and skill levels are written back into the game data, which is stored uncompressed (the file grows). Close the game first.
-= The Sims 4 kaydı: haneler, paraları ve her Sim'in ihtiyaçları, becerileri, özellikleri ve işleri gösterilir; para, ihtiyaçlar ve beceri seviyeleri sıkıştırılmadan saklanan oyun verisine geri yazılır (dosya büyür). Önce oyunu kapatın.
-
 The Sims 3 save: households, funds, Sims, lifetime reward points and skills are shown; the game data is stored uncompressed when you save (the file grows). Close the game first.
 = The Sims 3 kaydı: haneler, para, Sim'ler, ömür boyu ödül puanları ve beceriler gösterilir; oyun verisi kaydederken sıkıştırılmadan saklanır (dosya büyür). Önce oyunu kapatın.
 
@@ -39274,9 +39417,6 @@ World's game mode
 = Dünyanın oyun modu
 
 # data/games/nioh-2.toml (items)
-Smithing materials
-= Demircilik malzemeleri
-
 Soul cores
 = Ruh çekirdekleri
 
@@ -39560,9 +39700,6 @@ Agent details
 Agent:
 = Ajan:
 
-Class and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save.
-= Sınıf ve donanım yalnızca gösterilir, değiştirilmez: oyun bunları, bu düzenleyicinin kaydı riske atmadan büyütemeyeceği listeler olarak saklar.
-
 Learned
 = Öğrenildi
 
@@ -39684,9 +39821,6 @@ No needs found.
 Need
 = İhtiyaç
 
-From 0 (empty) to 1 (full).
-= 0 (boş) ile 1 (dolu) arası.
-
 Health conditions
 = Sağlık durumları
 
@@ -39776,9 +39910,6 @@ A spell at 100 % is learned. Learn all magic sets every spell this character has
 Skill level is each spell's experience as the game keeps it.
 = Beceri seviyesi, oyunun sakladığı haliyle her büyünün deneyimidir.
 
-Learned magic and abilities, read from the save. Adding new ones isn't offered yet.
-= Kayıttan okunan öğrenilmiş büyüler ve yetenekler. Yenilerini eklemek henüz sunulmuyor.
-
 # src/game_ui/nioh2.rs
 
 Familiarity
@@ -39786,9 +39917,6 @@ Familiarity
 
 Gear ({0})
 = Ekipman ({0})
-
-a name or an effect
-= bir ad ya da etki
 
 # src/fmt/totk.rs
 Shields
@@ -39905,12 +40033,6 @@ Max rolls
 
 Node
 = Düğüm
-
-Items saved by newer game versions are only shown: their layout hasn't been checked against a real save yet.
-= Daha yeni oyun sürümlerinin kaydettiği eşyalar yalnızca gösterilir: düzenleri henüz gerçek bir kayıtta denetlenmedi.
-
-This item was saved by a newer game version whose item layout hasn't been checked against a real save, so it is only shown.
-= Bu eşya, eşya düzeni henüz gerçek bir kayıtta denetlenmemiş daha yeni bir oyun sürümüyle kaydedildi, bu yüzden yalnızca gösterilir.
 
 Nothing to change on this item.
 = Bu eşyada değiştirilecek bir şey yok.
@@ -40485,6 +40607,15 @@ Learn
 Learn ability
 = Yetenek öğren
 
+This save is a database, which the browser version can't open. The downloaded app can.
+= Bu kayıt bir veritabanı ve tarayıcı sürümü onu açamıyor. İndirilen uygulama açabilir.
+
+This is a Flash save (.sol), which the browser version can't open. The downloaded app can.
+= Bu bir Flash kaydı (.sol) ve tarayıcı sürümü onu açamıyor. İndirilen uygulama açabilir.
+
+This save is packed with a compression library that the browser version can't use. The downloaded app can open it when a game that has the library is installed (for example Sekiro or a Telltale game).
+= Bu kayıt, tarayıcı sürümünün kullanamadığı bir sıkıştırma kitaplığıyla paketlenmiş. Kitaplığı içeren bir oyun (örneğin Sekiro veya bir Telltale oyunu) kuruluysa indirilen uygulama kaydı açabilir.
+
 # src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
 
 Flask of Crimson Tears charges
@@ -40854,6 +40985,51 @@ This save ({0} MB) is too big to open as a tree in the browser version, so it is
 it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
 = tarayıcı sürümü için çok büyük ({0} MB, en fazla {1} MB olabilir). Bunun için masaüstü uygulamasını kullanın.
 
+From 0% (empty) to 100% (full).
+= %0 (boş) ile %100 (dolu) arası.
+
+Grade (0-4)
+= Seviye (0-4)
+
+Move {0}
+= Hareket {0}
+
+Under construction
+= Yapım aşamasında
+
+Level comes from experience ({0} for level 99).
+= Seviye deneyime göre belirlenir (99. seviye için {0}).
+
+Drinking
+= İçki
+
+Reading
+= Okuma
+
+Horsemanship
+= Binicilik
+
+Pickpocketing
+= Yankesicilik
+
+Mace
+= Gürz
+
+{0} by enemies
+= düşmanlardan {0}
+
+{0} by players
+= oyunculardan {0}
+
+Backpack slots
+= Sırt çantası yuvaları
+
+House upgrades
+= Ev yükseltmeleri
+
+Deepest mine level
+= En derin maden katı
+
 # src/game_ui/rpgmaker.rs
 
 (no name)
@@ -40940,7 +41116,7 @@ name, number or value
 {0}, event {1}, switch {2}
 = {0}, olay {1}, anahtar {2}
 
-# src/rpgmaker.rs
+# src/game_ui/rpgmaker.rs
 
 Battles fought
 = Yapılan savaşlar
@@ -40953,3 +41129,34 @@ Battles lost
 
 Inside each game's folder, beside RPG_RT.exe
 = Her oyunun klasöründe, RPG_RT.exe'nin yanında
+
+# src/game_ui/rpgmaker.rs
+
+{0} lines and scenes seen
+= Görülen satır ve sahne: {0}
+
+Turns on every flag here that is named after an ending, a gallery picture or an achievement.
+= Adı bir sona, galeri resmine veya başarıma ait olan buradaki her bayrağı açar.
+
+Unlock gallery and endings
+= Galeriyi ve sonları aç
+
+They are all on already.
+= Hepsi zaten açık.
+
+Lists
+= Listeler
+
+This file is shared by every save of the game.
+= Bu dosyayı oyunun tüm kayıtları ortak kullanır.
+
+These are the game's own variable names; values inside characters or other objects are shown as name.value. Each save keeps its own copy.
+= Bunlar oyunun kendi değişken adlarıdır. Karakterlerin veya diğer nesnelerin içindeki değerler ad.değer olarak gösterilir. Her kayıt kendi kopyasını tutar.
+
+# src/app/welcome.rs
+
+Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+= Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, şifreli) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+
+Ren'Py persistent data
+= Ortak Ren'Py verileri

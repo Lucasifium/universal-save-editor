@@ -78,7 +78,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         for p in paths.iter().skip(1) {
             ui.horizontal(|ui| {
                 ui.label(p.trim_start_matches("/savegame/"));
-                cx.editor(ui, p, 120.0);
+                cx.editor_named(ui, p, 120.0, p.trim_start_matches("/savegame/"));
             });
         }
         ui.weak(tr("Everything else (ships, stations, wares) is in the Tree."));

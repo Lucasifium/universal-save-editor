@@ -84,7 +84,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
                 .collect();
             let t = super::tabs(ui, "fo_items", &shown);
             let base = format!("/Items/{}", parts[t]);
-            let q = super::screens2::filter_box(ui, "fo_items_q", tr("item name"));
+            let q = super::screens2::filter_box(ui, "fo_items_q", tr("Type to filter…"));
             let names: Vec<String> = match cx.get(&base) {
                 Some(serde_json::Value::Object(m)) => m.keys().cloned().collect(),
                 _ => vec![],

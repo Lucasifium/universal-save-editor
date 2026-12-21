@@ -45,6 +45,8 @@ mod names;
 mod game_match;
 mod number_input;
 mod oodle;
+#[cfg(feature = "parity")]
+mod parity;
 mod pickle;
 mod pins;
 mod par;
@@ -76,6 +78,9 @@ mod web;
 mod widgets;
 
 pub use platform::APP_NAME;
+
+#[cfg(feature = "parity")]
+pub use parity::report as parity_report;
 
 /// Command-line use (`UniversalSaveEditor info <save>`, `set`, `decode`, …; see `cli.rs`).
 /// Returns the exit code, or `None` when the arguments mean "open the window".

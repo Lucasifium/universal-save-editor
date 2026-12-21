@@ -877,7 +877,23 @@ fn decode_here(raw: &[u8], opts: &Options) -> Decoded {
     if ctx.hint.is_none() {
         ctx.hint = empty_or_broken(&content, opts);
     }
+    if cfg!(target_arch = "wasm32") && ctx.hint.is_none() {
+        ctx.hint = download_only(&content).map(|t| crate::i18n::tr_any(t).into());
+    }
     Decoded { layers, content, zip_entries: ctx.zip_entries, hint: ctx.hint }
+}
+
+/// Why the browser version shows a save it has no reader for as bytes, when the downloaded app
+/// opens it.
+fn download_only(content: &Content) -> Option<&'static str> {
+    let Content::Binary(b) = content else { return None };
+    if b.starts_with(b"SQLite format 3\0") {
+        Some(tx("This save is a database, which the browser version can't open. The downloaded app can."))
+    } else if fmt::sol::looks(b) {
+        Some(tx("This is a Flash save (.sol), which the browser version can't open. The downloaded app can."))
+    } else {
+        None
+    }
 }
 
 /// A note for a file with nothing in it, or a .json file that isn't JSON (cut short or damaged),
@@ -1213,7 +1229,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Scsc => {
             // The IV only has to differ between saves; derive it from the clock and the data.
             use sha2::Digest;
-            let now = std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).map_or(0, |d| d.as_nanos());
+            let now = crate::platform::unix_nanos();
             let h = sha2::Sha256::new().chain_update(now.to_le_bytes()).chain_update(&data).finalize();
             let mut iv = [0u8; 16];
             iv.copy_from_slice(&h[..16]);
@@ -1792,7 +1808,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if data.starts_with(b"DBPF") {
         if fmt::sims4::looks_package(data) {
             if let Some(flat) = fmt::sims4::flatten(data) {
-                ctx.hint = Some(tx("The Sims 4 save: households, their funds and each Sim's needs, skills, traits and jobs are shown; funds, needs and skill levels are written back into the game data, which is stored uncompressed (the file grows). Close the game first.").into());
+                ctx.hint = Some(tx("The Sims 4 save: the file grows when you save. Close the game first.").into());
                 return Some((Layer::Dbpf4 { original: Arc::new(data.to_vec()) }, flat));
             }
         }
@@ -2771,7 +2787,7 @@ fn peel_xcom(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
     let crc = fmt::crc32_bzip2(&data[start..]).to_le_bytes();
     let crc_at = data[..start].windows(4).position(|w| w == crc)?;
     let mut plain = Vec::new();
-    for b in crate::par::map(&blocks, |&(b, us)| std::panic::catch_unwind(|| lzokay_native::decompress_all(b, Some(us))).ok().and_then(|r| r.ok())) {
+    for b in crate::par::map(&blocks, |&(b, us)| fmt::lzo1x::decompress(b, us)) {
         plain.extend(b?);
     }
     let sizes = blocks.iter().map(|b| b.1 as u32).collect();
@@ -4626,5 +4642,18 @@ mod speed_tests {
                 assert!(took.as_secs_f64() < 5.0, "{name} as {file}: {took:?} ({})", describe(&d.layers, &d.content));
             }
         }
+    }
+}
+
+#[cfg(test)]
+mod download_only_tests {
+    use super::*;
+
+    #[test]
+    fn says_which_saves_need_the_download() {
+        let note = |b: &[u8]| download_only(&Content::Binary(b.to_vec()));
+        assert!(note(b"SQLite format 3\0rest").is_some());
+        assert!(note(b"\0\xbf\0\0\0\x20TCSO\0\x04\0\0\0\0\0").is_some());
+        assert!(note(&[1, 2, 3, 4]).is_none());
     }
 }

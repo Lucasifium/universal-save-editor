@@ -304,6 +304,11 @@ fn feats(ui: &mut Ui, cx: &mut GameCtx, unit: &str, desc: &str, member: usize) {
     });
 }
 
+/// A spell's name without the " Cast" or " Base" some of the game's internal names end in.
+fn spell_name(n: &str) -> &str {
+    n.strip_suffix(" Cast").or_else(|| n.strip_suffix(" Base")).unwrap_or(n)
+}
+
 fn spells(ui: &mut Ui, cx: &mut GameCtx, desc: &str, member: usize) {
     let at = format!("{desc}/m_Spellbooks");
     let books: Vec<(String, String)> = cx
@@ -329,7 +334,7 @@ fn spells(ui: &mut Ui, cx: &mut GameCtx, desc: &str, member: usize) {
                 let mut list: Vec<&str> = vec![];
                 for p in entries(cx.root, &format!("{book}/m_KnownSpells/{l}")) {
                     match cx.root.pointer(&format!("{p}/Blueprint")).and_then(Value::as_str).and_then(bp_name) {
-                        Some(n) => list.push(n),
+                        Some(n) => list.push(spell_name(n)),
                         None => unnamed += 1,
                     }
                 }
@@ -338,6 +343,7 @@ fn spells(ui: &mut Ui, cx: &mut GameCtx, desc: &str, member: usize) {
                 }
                 any = true;
                 list.sort_by(|a, b| super::simple::natural_cmp(a, b));
+                list.dedup();
                 ui.strong(crate::i18n::trf("Level {0} ({1})", &[&l, &list.len()]));
                 ui.add(egui::Label::new(list.join("  \u{00B7}  ")).wrap()); // i18n-ok: the game's own spell names
                 ui.add_space(4.0);

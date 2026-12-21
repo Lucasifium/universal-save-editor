@@ -167,11 +167,11 @@ fn inventory(ui: &mut Ui, cx: &mut GameCtx, p: &str, color: Color32) {
             let equipped = cx.flag(&format!("{sp}/Equipped"));
             let mark = if equipped { "E" } else if cx.flag(&format!("{sp}/Broken")) { "B" } else { "" };
             ui.label(RichText::new(mark).strong().color(crate::theme::fg(ui, color))).on_hover_text(if equipped { tr("Equipped") } else if mark == "B" { tr("Broken") } else { "" });
-            cx.editor(ui, &item, item_w);
+            cx.editor_named(ui, &item, item_w, &trf("Item slot {0}", &[s]));
             if cx.get(&format!("{sp}/Quantity")).is_some() && cx.text(&item).as_deref() != Some(crate::fmt::goldensun::EMPTY) {
                 ui.horizontal(|ui| {
                     ui.label("\u{00D7}");
-                    cx.editor(ui, &format!("{sp}/Quantity"), 48.0);
+                    cx.editor_named(ui, &format!("{sp}/Quantity"), 48.0, &format!("{}, {}", trf("Item slot {0}", &[s]), tr("Quantity")));
                 });
             } else {
                 ui.label("");

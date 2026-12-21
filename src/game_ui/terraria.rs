@@ -33,10 +33,8 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
                 meter(ui, "Mana", l, m.max(l), Color32::from_rgb(70, 110, 220));
             }
             ui.weak(tr("Max life goes up to 500 with Life Crystals and Life Fruit (more with buffs); max mana to 200."));
-            let deaths: Vec<String> = [("Deaths (enemies)", "by enemies"), ("Deaths (players)", "by players")]
-                .iter()
-                .filter_map(|(k, what)| cx.int(&format!("/Character/{k}")).map(|n| format!("{n} {what}")))
-                .collect();
+            let by = |k: &str| cx.int(&format!("/Character/{k}"));
+            let deaths: Vec<String> = [by("Deaths (enemies)").map(|n| trf("{0} by enemies", &[&n])), by("Deaths (players)").map(|n| trf("{0} by players", &[&n]))].into_iter().flatten().collect();
             if !deaths.is_empty() {
                 ui.weak(trf("Deaths: {0}", &[&(deaths.join(", "))]));
             }

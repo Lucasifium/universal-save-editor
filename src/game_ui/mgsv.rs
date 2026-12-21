@@ -25,7 +25,7 @@ fn grid(ui: &mut Ui, cx: &mut GameCtx, group: &str, id: &str) {
     Grid::new(id).num_columns(2).spacing([14.0, 4.0]).show(ui, |ui| {
         for n in names(cx, group) {
             ui.label(&n); // i18n-ok: a name or value from the save, or already translated
-            cx.editor(ui, &format!("/{group}/{}", esc(&n)), 110.0);
+            cx.editor_named(ui, &format!("/{group}/{}", esc(&n)), 110.0, &n);
             ui.end_row();
         }
     });
@@ -121,9 +121,9 @@ fn resources(ui: &mut Ui, cx: &mut GameCtx) {
                     let p = |f: &str| format!("/Resources/{}/{f}", esc(n));
                     let total = cx.int(&p("Usable (online)")).unwrap_or(0) + cx.int(&p("Usable (local)")).unwrap_or(0);
                     ui.label(total.to_string());
-                    cx.editor(ui, &p("Usable (online)"), 90.0);
-                    cx.editor(ui, &p("Usable (local)"), 90.0);
-                    cx.editor(ui, &p("Processed (online)"), 90.0);
+                    cx.editor_named(ui, &p("Usable (online)"), 90.0, &format!("{n}, {}", tr("Online")));
+                    cx.editor_named(ui, &p("Usable (local)"), 90.0, &format!("{n}, {}", tr("Local")));
+                    cx.editor_named(ui, &p("Processed (online)"), 90.0, &format!("{n}, {}", tr("Processed (online)")));
                     ui.end_row();
                 }
             });
@@ -243,14 +243,15 @@ fn research(ui: &mut Ui, cx: &mut GameCtx) {
                         });
                         cell(ui, widths[2], &mut |ui| {
                             let n = cx.edits.len();
-                            cx.editor(ui, &format!("{p}/Developed"), 40.0);
+                            let item = format!("{} {}", kind_label(row.kind), row.id);
+                            cx.editor_named(ui, &format!("{p}/Developed"), 40.0, &format!("{item}, {}", tr("Developed")));
                             // A developed item is also marked available, as the game does.
                             let dev_path = format!("{p}/Developed");
                             if cx.edits.len() > n && cx.edits[n..].iter().any(|(q, v)| *q == dev_path && v.as_bool() == Some(true)) {
                                 cx.set(&format!("{p}/Available"), json!(true));
                             }
                         });
-                        cell(ui, widths[3], &mut |ui| cx.editor(ui, &format!("{p}/Available"), 40.0));
+                        cell(ui, widths[3], &mut |ui| cx.editor_named(ui, &format!("{p}/Available"), 40.0, &format!("{} {}, {}", kind_label(row.kind), row.id, tr("Available"))));
                     });
                 }
             });
@@ -367,10 +368,10 @@ fn staff(ui: &mut Ui, cx: &mut GameCtx) {
                             ui.label(n.as_str());
                         });
                         for (k, f) in ["Section", "Rank", "Skill"].into_iter().enumerate() {
-                            cell(ui, widths[1 + k], &mut |ui| cx.editor(ui, &format!("/Staff/{}/{}", esc(n), f), 150.0));
+                            cell(ui, widths[1 + k], &mut |ui| cx.editor_named(ui, &format!("/Staff/{}/{}", esc(n), f), 150.0, &format!("{n}, {}", crate::i18n::tr_any(f))));
                         }
                         for (k, f) in ["Morale", "Proficiency", "Stat bonus"].into_iter().enumerate() {
-                            cell(ui, widths[4 + k], &mut |ui| cx.compact(ui, &format!("/Staff/{}/{}", esc(n), f), 56.0));
+                            cell(ui, widths[4 + k], &mut |ui| crate::widgets::compact(|| cx.editor_named(ui, &format!("/Staff/{}/{}", esc(n), f), 56.0, &format!("{n}, {}", crate::i18n::tr_any(f)))));
                         }
                     });
                 }
@@ -401,8 +402,8 @@ fn bases(ui: &mut Ui, cx: &mut GameCtx) {
                     for pl in names(cx, &format!("Bases/{}", esc(b))) {
                         ui.label(&pl); // i18n-ok: a name or value from the save, or already translated
                         let p = format!("/Bases/{}/{}", esc(b), esc(&pl));
-                        cx.editor(ui, &format!("{p}/Grade (0-4)"), 50.0);
-                        cx.editor(ui, &format!("{p}/Under construction"), 50.0);
+                        cx.editor_named(ui, &format!("{p}/Grade (0-4)"), 50.0, &format!("{pl}, {}", tr("Grade (0-4)")));
+                        cx.editor_named(ui, &format!("{p}/Under construction"), 50.0, &format!("{pl}, {}", tr("Under construction")));
                         ui.end_row();
                     }
                 });

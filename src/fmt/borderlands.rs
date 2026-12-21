@@ -209,8 +209,8 @@ pub fn unpack(d: &[u8]) -> Option<Vec<u8>> {
         return None;
     }
     let body = &d[24..];
-    let inner = std::panic::catch_unwind(|| lzokay_native::decompress_all(body, Some(size))).ok()?.ok()?;
-    (inner.len() == size && looks(&inner)).then_some(inner)
+    let inner = super::lzo1x::decompress(body, size)?;
+    looks(&inner).then_some(inner)
 }
 
 /// The file for a WSG blob: LZO1X, size, SHA-1.

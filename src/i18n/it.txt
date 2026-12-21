@@ -747,6 +747,209 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Cerca di nuovo nei dischi
 
+# src/game_ui/ffpr.rs, src/formats.rs
+
+The Sims 4 save: the file grows when you save. Close the game first.
+= Salvataggio di The Sims 4: il file cresce al salvataggio. Chiudi prima il gioco.
+
+The only spell of its kind this character knows. Learn another one first.
+= L'unica magia di questo tipo che il personaggio conosce. Imparane prima un'altra.
+
+# src/game_ui: spells, armour and weapon tiers, job levels
+
+Game screen: HQ resources and soldiers (rank, kills, missions, ability points, stats including armour and shield) and, in War of the Chosen, the abilities each soldier has learned (tick to teach, untick to forget). Weapons and armour can move to another tier. The save may change size
+= Schermata del gioco: risorse del quartier generale e soldati (grado, uccisioni, missioni, punti abilità, statistiche inclusi armatura e scudo) e, in War of the Chosen, le abilità apprese da ogni soldato (spunta per insegnare, togli la spunta per dimenticare). Armi e armature possono passare a un altro livello. Il salvataggio può cambiare dimensione
+
+Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time, and owned items by name (rosary beads, prayers, relics and sword hearts can be added or taken out)
+= Schermata del gioco: Tears of Atonement, salute e fervore, fiaschette di bile, ogni potenziamento permanente delle statistiche, completamento e tempo di gioco, e gli oggetti posseduti per nome (grani del rosario, preghiere, reliquie e cuori di spada si possono aggiungere o togliere)
+
+Game screen: level, experience, money, unspent points, the five attributes, skill levels, kills and deaths (stash files aren't read).
+= Schermata del gioco: livello, esperienza, denaro, punti non spesi, i cinque attributi, i livelli delle abilità, uccisioni e morti (i file del deposito non vengono letti).
+
+Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), satisfaction points, friendship and romance with other Sims, traits and job levels. The file grows when saved. Game versions 1.112 to 1.124
+= Schermata di gioco: una scheda per famiglia con i suoi fondi e, per ogni Sim, bisogni e livelli delle abilità (Massimizza ogni abilità, Riempi ogni bisogno), punti soddisfazione, amicizia e romanticismo con gli altri Sim, tratti e livelli di lavoro. Il file cresce al salvataggio. Versioni 1.112-1.124 del gioco
+
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields, and the dye colour and upgrade of armour. Decrypted Switch saves of any game version. Food and key items are left alone
+= Schermata di gioco: rupie, cuori massimi, resistenza e batteria, punti pony, e le quantità di materiali (con un pulsante «Max materiali di creazione» ai limiti del gioco) e frecce per nome, più durata e bonus di armi, archi e scudi e la tintura e il potenziamento delle armature. Salvataggi Switch decrittati di qualsiasi versione del gioco. Cibo e oggetti chiave restano intatti.
+
+Game screen: the passive tree and specialised skill trees point by point (kept within the trees' own rules), the implicit, affix and unique rolls and forging potential of every item with Max rolls buttons, and level, experience, deaths, respecs and the hardcore and masochist flags of an offline character.
+= Schermata del gioco: l'albero passivo e gli alberi delle abilità specializzate punto per punto (entro le regole degli alberi), i tiri impliciti, di affisso e unici e il potenziale di forgiatura di ogni oggetto con pulsanti per massimizzare i tiri, oltre a livello, esperienza, morti, respec e i segnalini hardcore e masochista di un personaggio offline.
+
+Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have). Satisfaction points and each pair's friendship and romance are saved back too.
+= I fondi della famiglia, i bisogni e i livelli delle abilità vengono salvati nei dati di gioco, conservati non compressi nel pacchetto (diventa più grande). Chiudi prima il gioco. I tratti caratteriali di un adolescente o di un adulto si possono scambiare con altri (scegli solo tratti di pacchetti che possiedi). Anche i punti soddisfazione e l'amicizia e il romanticismo di ogni coppia vengono salvati.
+
+Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. A job's level stays on the career's current track or branch, and gives no promotion rewards. Skills and jobs from packs whose highest level isn't known are listed but not changed. A teen's or grown-up's personality traits can be swapped for others, one for one; pick only traits from packs you have. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first.
+= I bisogni vanno da -100 a 100. Le abilità si impostano per livello: il Sim riceve i punti da cui parte quel livello, senza le ricompense che il gioco dà lungo la strada. Il livello di un lavoro resta nel percorso o ramo attuale della carriera e non dà ricompense di promozione. Le abilità e i lavori dei pacchetti di cui non si conosce il livello massimo sono elencati ma non modificati. I tratti caratteriali di un adolescente o di un adulto si possono scambiare con altri, uno per uno; scegli solo tratti di pacchetti che possiedi. I fondi arrivano a 99.999.999. Al salvataggio i dati di gioco vengono memorizzati non compressi, quindi il file cresce. Chiudi prima il gioco.
+
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour can be dyed and upgraded (0 to 4); food and key items are not edited. Durability can be set up to the largest number the save holds, so keep it near the item's own maximum. Online play with an edited save can get the console banned.
+= progress.sav da un dump Switch decrittato o dalla cartella dei salvataggi di un emulatore (slot_00 – slot_05). Rupie, cuori, resistenza, batteria, punti pony e quantità di materiali e frecce. Durata e bonus di armi, archi e scudi si possono modificare e le armature si possono tingere e potenziare (da 0 a 4); cibo e oggetti chiave non vengono modificati. La durata può arrivare al numero più grande che il salvataggio contiene; tienila vicina al massimo dell'oggetto. Giocare online con un salvataggio modificato può portare al ban della console.
+
+Tears of Atonement, current health and fervour, the upgrade levels of each stat and the flask count. Rosary beads, prayers, relics and sword hearts can be added or taken out. Bones and quest items are shown only, because owning them early can break the story.
+= Tears of Atonement, salute e fervore attuali, i livelli di potenziamento di ogni statistica e il numero di fiasche. Grani del rosario, preghiere, reliquie e cuori di spada si possono aggiungere o togliere. Ossa e oggetti delle missioni sono solo mostrati, perché averli troppo presto può rompere la storia.
+
+Learned magic and abilities, shown only.
+= Magie e abilità apprese, solo mostrate.
+
+This character already knows three spells of this level.
+= Questo personaggio conosce già tre magie di questo livello.
+
+Tick a spell to learn it. A character can know three spells of each level, so untick one first when a level is full.
+= Spunta una magia per impararla. Un personaggio può conoscere tre magie per livello, quindi togli prima una spunta se un livello è pieno.
+
+Tick a spell to learn it. Only the kinds of magic this character already uses are listed.
+= Spunta una magia per impararla. Sono elencati solo i tipi di magia che questo personaggio usa già.
+
+Weapons and armour with a drop-down can move to another tier. Change them in a save made at base, not during a mission. The soldier's class is shown only.
+= Le armi e armature con un menu a tendina possono passare a un altro livello. Cambiale in un salvataggio fatto alla base, non durante una missione. La classe del soldato è solo mostrata.
+
+Conventional
+= Convenzionale
+
+Magnetic
+= Magnetico
+
+Beam
+= Raggi
+
+Basic
+= Base
+
+Plated
+= Corazzata
+
+Powered
+= Potenziata
+# src/game_ui/simple/specs/part_02.rs
+
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.
+= Un .sav in %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher (il primo gioco). I newbucks della schermata di caricamento cambiano con i tuoi. Il gioco riporta l'energia al tuo massimo. Scegli l'oggetto di uno spazio per nome, poi imposta la quantità. Scegli "Empty slot" per svuotarne uno. Il gioco può ridurre le quantità superiori al tuo serbatoio. Nel mercato dei plort, 0 paga il prezzo pieno.
+
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\MonomiPark\\SlimeRancher2; the one ending in _0 is the newest of its slot. The load screen's newbucks are changed with yours. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Extra tanks and the water tank can be added but not taken away.
+= Un .sav in %USERPROFILE%\AppData\LocalLow\MonomiPark\SlimeRancher2; quello che finisce in _0 è il più recente del suo slot. I newbucks della schermata di caricamento cambiano con i tuoi. Scegli l'oggetto di uno spazio per nome, poi imposta la quantità. Scegli "Empty slot" per svuotarne uno. I serbatoi extra e il serbatoio d'acqua si possono aggiungere ma non togliere.
+
+Refinery
+= Raffineria
+
+Plort market
+= Mercato dei plort
+
+Upgrade parts
+= Parti di potenziamento
+
+Silos and feeders
+= Silo e mangiatoie
+
+Corral upgrades
+= Potenziamenti dei recinti
+
+Coop upgrades
+= Potenziamenti dei pollai
+
+Garden upgrades
+= Potenziamenti degli orti
+
+Silo upgrades
+= Potenziamenti dei silo
+
+Raises every plort and Slime Science resource in the refinery to 999, the most it holds of each.
+= Porta ogni plort e ogni risorsa di Scienza slime nella raffineria a 999, il massimo che contiene.
+
+Rainbow Coins
+= Monete arcobaleno
+
+Sprinkles
+= Zuccherini
+
+Heart Module
+= Modulo cuore
+
+Regenerator
+= Rigeneratore
+
+Power Injector
+= Iniettore di energia
+
+Tank Booster
+= Potenziatore serbatoio
+
+Extra Tank
+= Serbatoio extra
+
+Water Tank
+= Serbatoio d'acqua
+
+Tank Guard
+= Protezione serbatoio
+
+Dash Boots
+= Stivali da scatto
+
+Pulse Wave
+= Onda d'impulso
+
+Resource Harvester
+= Raccoglitore di risorse
+
+Golden Sureshot
+= Tiro infallibile dorato
+
+Shadow Sureshot
+= Tiro infallibile d'ombra
+
+Drone Archive Key
+= Chiave dell'archivio droni
+
+High Walls
+= Mura alte
+
+Air Net
+= Rete aerea
+
+Solar Shield
+= Scudo solare
+
+Music Box
+= Carillon
+
+Vitamizer
+= Vitaminizzatore
+
+Sprinkler
+= Irrigatore
+
+Scareslime
+= Spaventaslime
+
+Storage 2
+= Deposito 2
+
+Storage 3
+= Deposito 3
+
+Storage 4
+= Deposito 4
+
+Improved Storage Capacity
+= Capacità di deposito maggiore
+
+Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, the refinery, the plort market, and the items in the vacpack and ranch storage slots
+= Schermata di gioco: newbucks (la copia della schermata di caricamento segue), salute, energia, radiazioni e chiavi slime, i potenziamenti dello zaino aspiratore, la raffineria, il mercato dei plort e gli oggetti nello zaino aspiratore e negli spazi di deposito del ranch
+
+Game screen: newbucks and the other currencies, health and energy, the vacpack upgrades with their levels, upgrade parts, the refinery, the items in the vacpack and silos, and the upgrades of each corral, coop, garden and silo
+= Schermata di gioco: newbucks e le altre valute, salute ed energia, i potenziamenti dello zaino aspiratore con i loro livelli, parti di potenziamento, la raffineria, gli oggetti nello zaino aspiratore e nei silo, e i potenziamenti di ogni recinto, pollaio, orto e silo
+
+<date>_<slot>_<n>.sav (0 is the newest)
+= <date>_<slot>_<n>.sav (0 è il più recente)
+
+Sets how flooded the market is with each plort to 0. Prices drop again as you sell.
+= Porta a 0 la saturazione del mercato per ogni plort. I prezzi scendono di nuovo quando vendi.
+
+Full price for all plorts
+= Prezzo pieno per tutti i plort
+
+Every plort is at full price already.
+= Tutti i plort sono già a prezzo pieno.
+
 # src/game_ui/cult.rs
 
 Unknown ({0})
@@ -950,12 +1153,6 @@ Discovered potions
 
 Discovered events
 = Eventi scoperti
-
-savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt, and what you own by name: rosary beads and sword hearts can be added or taken out; prayers, relics, bones and quest items are shown only, as owning them early can break the story.
-= savegame_N.save (JSON racchiuso in base64, aperto e chiuso automaticamente). Tears of Atonement, salute e fervore attuali, i livelli di potenziamento di ogni statistica, numero di fiasche e colpa, e ciò che possiedi per nome: grani del rosario e cuori di spada si possono aggiungere o togliere; preghiere, reliquie, ossa e oggetti delle missioni sono solo mostrati, perché averli troppo presto può rompere la storia.
-
-Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time, and owned items by name (rosary beads and sword hearts can be added or taken out). The save's base64 wrapping is opened and closed for you. Checked on public saves
-= Schermata del gioco: Tears of Atonement, salute e fervore, fiaschette di bile, ogni potenziamento permanente delle statistiche, completamento e tempo di gioco, e gli oggetti posseduti per nome (grani del rosario e cuori di spada si possono aggiungere o togliere). L'involucro base64 del salvataggio viene aperto e chiuso per te. Verificato su salvataggi pubblici
 
 Rosary beads
 = Grani del rosario
@@ -11230,9 +11427,6 @@ The weapons Alyx has. Their upgrades and loaded rounds aren't edited here.
 These are the current amounts; the most a character can have comes from its armour and food, and the game keeps the current amount within it.
 = Queste sono le quantità attuali; il massimo che un personaggio può avere dipende da armatura e cibo, e il gioco mantiene la quantità attuale entro tale limite.
 
-These are the game's own variable names; values inside characters or other objects are shown as name.value. Each save keeps its own copy; the Values tab also shows lists.
-= Questi sono i nomi delle variabili del gioco; i valori dentro personaggi o altri oggetti sono mostrati come nome.valore. Ogni salvataggio ha la propria copia; la scheda Valori mostra anche le liste.
-
 These are the points behind each stat's rank. The level follows the experience when the game loads it, so change both together.
 = Questi sono i punti dietro il grado di ogni statistica. Il livello deriva dall'esperienza quando il gioco lo carica, quindi modifica entrambi insieme.
 
@@ -12163,9 +12357,6 @@ career/playerAttributes.json inside a career save slot's newest autosave folder 
 carried
 = trasportato
 
-chest name or item
-= nome del baule o oggetto
-
 count
 = quantità
 
@@ -12192,12 +12383,6 @@ generalprogress.bepis in the save slot folder. Each weapon variant is 1 when own
 
 in hand
 = in mano
-
-item
-= oggetto
-
-item name
-= nome oggetto
 
 level {0} at {1}
 = livello {0} a {1}
@@ -12306,9 +12491,6 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game an
 
 A .a7s save (Documents\\Anno 1800\\accounts\\<id>\\<profile>\\savegame). Coins are your company's money; the load screen's figure is changed with them. Other amounts of your company's storage are in the Tree, by GUID.
 = Un salvataggio .a7s (Documents\Anno 1800\accounts\<id>\<profile>\savegame). Le monete sono il denaro della tua compagnia; la cifra della schermata di caricamento cambia con esse. Le altre quantità del magazzino della compagnia sono nell'Albero, per GUID.
-
-A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game; Slime Rancher 2 isn't read yet). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Vacpack slots take a game item id (the list shows the name); a slot with no item or no count is emptied, and counts above your tank's size may be cut back by the game.
-= Un .sav in %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher (il primo gioco; Slime Rancher 2 non è ancora supportato). I newbuck della schermata di caricamento cambiano con i tuoi. L'energia oltre il tuo massimo viene ridotta dal gioco. Gli slot dello zaino accettano un ID oggetto del gioco (l'elenco mostra il nome); uno slot senza oggetto o senza quantità viene svuotato, e il gioco può ridurre le quantità oltre la capacità del serbatoio.
 
 A .savegame from Saved Games\\Tyranny (a zip; its MobileObjects.save is edited, the rest is kept). Money, camping supplies, and each character's experience, attributes, skill points and skills.
 = Un .savegame da Saved Games\Tyranny (uno zip; il suo MobileObjects.save viene modificato, il resto viene conservato). Denaro, provviste da campo, ed esperienza, attributi, punti abilità e abilità di ogni personaggio.
@@ -27454,9 +27636,6 @@ Game screen: Gold, the five strategy tomes and every officer's Health, Attack, D
 Game screen: Growth Points, Gems, each officer's health, Musou, attack, defense and speed, and the weapon attribute orbs and crafting materials you own. Checked on a public save
 = Schermata del gioco: Punti Crescita, Gemme, salute, Musou, attacco, difesa e velocità di ogni ufficiale, e le sfere di attributo delle armi e i materiali di creazione che possiedi. Verificato su un salvataggio pubblico
 
-Game screen: HQ resources and soldiers (rank, kills, missions, ability points, stats including armour and shield) and, in War of the Chosen, the abilities each soldier has learned (tick to teach, untick to forget); the save may change size, and is unpacked and packed again on save.
-= Schermata del gioco: risorse del quartier generale e soldati (grado, uccisioni, missioni, punti abilità, statistiche inclusi armatura e scudo) e, in War of the Chosen, le abilità apprese da ogni soldato (spunta per insegnare, togli la spunta per dimenticare); il salvataggio può cambiare dimensione ed è decompresso e compresso di nuovo al salvataggio.
-
 Game screen: HoloCoins and the levels of every Holo House upgrade (ATK, HP, SPD, crit, pickup range, haste, damage resistance, regen, EXP, money gain, rerolls and the rest). The save_n.dat is base64 JSON, unpacked and packed again. Checked on a public save
 = Schermata del gioco: HoloCoin e i livelli di ogni potenziamento della Holo House (ATK, HP, SPD, critico, raggio di raccolta, rapidità, resistenza ai danni, rigenerazione, EXP, guadagno di denaro, rilanci e il resto). Il save_n.dat è JSON in base64, decompresso e compresso di nuovo. Verificato su un salvataggio pubblico
 
@@ -27952,17 +28131,11 @@ Game screen: level and experience (to 40), skill points, gold (to 2 billion), mo
 Game screen: level, experience, ability points, life and energy cells, keystones, mapstones, deaths, and every skill and ability-tree upgrade to tick on or off; the load menu's copy of life and energy is kept in step. Definitive Edition and the original. Checked on a public save
 = Schermata del gioco: livello, esperienza, punti abilità, celle di vita ed energia, keystone, mapstone, morti e ogni potenziamento di abilità e dell'albero delle abilità da attivare o disattivare; la copia di vita ed energia nel menu di caricamento viene mantenuta allineata. Definitive Edition e originale. Verificato su un salvataggio pubblico
 
-Game screen: the passive tree and specialised skill trees point by point (kept within the trees' own rules), the implicit, affix and unique rolls and forging potential of every item with Max rolls buttons, and level, experience, deaths, respecs and the hardcore and masochist flags of an offline character. The save's EPOCH header is kept. Items saved by the newest game versions are only shown until their layout is checked on a real save. Checked on public saves
-= Schermata del gioco: l'albero passivo e gli alberi delle abilità specializzate punto per punto (entro le regole degli alberi), i tiri impliciti, di affisso e unici e il potenziale di forgiatura di ogni oggetto con pulsanti per massimizzare i tiri, oltre a livello, esperienza, morti, respec e i segnalini hardcore e masochista di un personaggio offline. L'intestazione EPOCH del salvataggio è mantenuta. Gli oggetti salvati dalle versioni più recenti del gioco vengono solo mostrati finché la loro struttura non è verificata su un salvataggio reale. Controllato su salvataggi pubblici
-
 Game screen: level, experience, fame, gold, unspent points, the four stats, health, mana and item stacks; scrambled again with its checksum. Saves in the older 0x40 format aren't supported.
 = Schermata del gioco: livello, esperienza, fama, oro, punti non spesi, le quattro statistiche, salute, mana e pile di oggetti; rimescolato di nuovo con il suo checksum. I salvataggi nel vecchio formato 0x40 non sono supportati.
 
 Game screen: level, experience, money, crystal points, perk points, health, mana, rage and every kind of ammunition; weapons and upgrades are in the Tree. Each .bin is a zip whose text is opened and packed again for you. Checked on a public save
 = Schermata del gioco: livello, esperienza, denaro, punti cristallo, punti vantaggio, salute, mana, rabbia e ogni tipo di munizione; armi e potenziamenti sono nell'Albero. Ogni .bin è uno zip il cui testo viene aperto e compresso di nuovo per te. Verificato su un salvataggio pubblico
-
-Game screen: level, experience, money, unspent points, the five attributes and skill levels (stash files aren't read).
-= Schermata del gioco: livello, esperienza, denaro, punti non spesi, i cinque attributi e i livelli delle abilità (i file del deposito non vengono letti).
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Items and weapons are left as they are. Checked on public saves
 = Schermata del gioco: livello, esperienza, punti abilità, denaro, livelli delle abilità e munizioni di ogni salvataggio di personaggio. Oggetti e armi restano invariati. Verificato su salvataggi pubblici
@@ -28126,14 +28299,8 @@ Game screen: munny, difficulty, magic levels, the ten party members' level, expe
 Game screen: name, gold, experience, play time, party members and the item, weapon and armor ids; the save's .NET BinaryFormatter data is opened and written back. Checked on public saves
 = Schermata del gioco: nome, oro, esperienza, tempo di gioco, membri del gruppo e ID di oggetti, armi e armature; i dati .NET BinaryFormatter del salvataggio vengono aperti e riscritti. Verificato su salvataggi pubblici
 
-Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, and the items in the vacpack's slots and the ranch's storage slots, changed in place. Checked on public saves of version 1.4; Slime Rancher 2 isn't read yet
-= Schermata del gioco: newbucks (la copia della schermata di caricamento segue), salute, energia, radiazioni e chiavi slime, modificati sul posto. Verificato su salvataggi pubblici della versione 1.4; Slime Rancher 2 non è ancora letto (i potenziamenti dello zaino aspiratore e gli oggetti nei suoi slot e negli slot di deposito del ranch, modificati sul posto)
-
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file
 = Schermata del gioco: pepite, vittorie, morti e partite giocate, e ogni agente, oggetto, tratto e piano con indicazione se è sbloccato e il suo costo. Verificato su un file di sblocchi pubblico
-
-Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), satisfaction points, friendship and romance with other Sims, traits and jobs. Edits are written back into the game data, which is stored uncompressed, so the file grows. Checked on public saves from game versions 1.112 to 1.124
-= Schermata di gioco: una scheda per famiglia con i suoi fondi e, per ogni Sim, bisogni e livelli delle abilità (Massimizza ogni abilità, Riempi ogni bisogno), punti soddisfazione, amicizia e romanticismo con gli altri Sim, tratti e lavori. Le modifiche vengono riscritte nei dati di gioco, salvati non compressi, quindi il file cresce. Verificato su salvataggi pubblici delle versioni 1.112-1.124 del gioco
 
 Game screen: overall score, masks, levels and weapons unlocked, the hidden puzzle's letters, and each level's rank and high score; the save's file bundle is kept as it was apart from the values you change. Checked on a public save
 = Schermata del gioco: punteggio complessivo, maschere, livelli e armi sbloccati, le lettere dell'enigma nascosto e grado e punteggio massimo di ogni livello; il pacchetto di file del salvataggio viene conservato com'era, tranne i valori che modifichi. Verificato su un salvataggio pubblico
@@ -28842,9 +29009,6 @@ Games:
 
 Game engines:
 = Motori di gioco:
-
-Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
-= Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, cifrato) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
 
 Data formats:
 = Formati di dati:
@@ -33376,9 +33540,6 @@ ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's
 = ManualSave_<n>__<nome>.sav e i salvataggi automatici da Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames (UserProfile.sav e NGPDataSaveSlot.sav sono a parte). Lustro, crediti, le tre essenze, informazioni e la quantità di ogni reagente che possiedi. I due strati compressi e i due checksum del salvataggio vengono rifatti al salvataggio. Livelli degli eroi, amicizia e carte non vengono modificati. Chiudi prima il gioco.
 
 # Tears of the Kingdom
-progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour can be dyed; food and key items are not edited. Durability can be set up to the largest number the save holds, so keep it near the item's own maximum. Online play with an edited save can get the console banned.
-= progress.sav da un dump Switch decrittato o dalla cartella dei salvataggi di un emulatore (slot_00 – slot_05). Rupie, cuori, resistenza, batteria, punti pony e quantità di materiali e frecce. Durata e bonus di armi, archi e scudi si possono modificare e le armature si possono tingere; cibo e oggetti chiave non vengono modificati. La durata può arrivare al numero più grande che il salvataggio contiene; tienila vicina al massimo dell'oggetto. Giocare online con un salvataggio modificato può portare al ban della console.
-
 Battery size
 = Dimensione della batteria
 
@@ -33393,9 +33554,6 @@ Close the game or emulator first. Food, key items and the map are not edited. It
 
 progress.sav (one per slot folder, with caption.sav and the screenshot)
 = progress.sav (uno per cartella di slot, con caption.sav e lo screenshot)
-
-Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields, and the dye colour of armour. Decrypted Switch saves of any game version. Food and key items are left alone. Checked on a public save
-= Schermata di gioco: rupie, cuori massimi, resistenza e batteria, punti pony, e le quantità di materiali (con un pulsante «Max materiali di creazione» ai limiti del gioco) e frecce per nome, più durata e bonus di armi, archi e scudi e la tintura delle armature. Salvataggi Switch decrittati di qualsiasi versione del gioco. Cibo e oggetti chiave restano intatti. Verificato su un salvataggio pubblico
 
 # The Minish Cap
 An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
@@ -36589,9 +36747,6 @@ Hatchet
 Onmyo magic
 = Magia onmyo
 
-Proficiency experience
-= Esperienza di competenza
-
 Samurai
 = Samurai
 
@@ -37753,12 +37908,6 @@ Young adult
 {0} (level {1})
 = {0} (livello {1})
 
-Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have); jobs are shown but not changed. Satisfaction points and each pair's friendship and romance are saved back too.
-= I fondi della famiglia, i bisogni e i livelli delle abilità vengono salvati nei dati di gioco, conservati non compressi nel pacchetto (diventa più grande). Chiudi prima il gioco. I tratti caratteriali di un adolescente o di un adulto si possono scambiare con altri (scegli solo tratti di pacchetti che possiedi); i lavori sono mostrati ma non modificati. Anche i punti soddisfazione e l'amicizia e il romanticismo di ogni coppia vengono salvati.
-
-Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and jobs are shown only. A teen's or grown-up's personality traits can be swapped for others, one for one; pick only traits from packs you have. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first.
-= I bisogni vanno da -100 a 100. Le abilità si impostano per livello: il Sim riceve i punti da cui parte quel livello, senza le ricompense che il gioco dà lungo la strada. Le abilità dei pacchetti di cui non si conosce il livello massimo sono elencate ma non modificate, e i lavori sono solo mostrati. I tratti caratteriali di un adolescente o di un adulto si possono scambiare con altri, uno per uno; scegli solo tratti di pacchetti che possiedi. I fondi arrivano a 99.999.999. Al salvataggio i dati di gioco vengono memorizzati non compressi, quindi il file cresce. Chiudi prima il gioco.
-
 Persona
 = Persona
 
@@ -38125,9 +38274,6 @@ Vacpack slots
 
 Ranch storage slots
 = Slot di deposito del ranch
-
-Item id
-= ID oggetto
 
 Skill cards
 = Carte abilità
@@ -38739,9 +38885,6 @@ Nothing found. Try fewer letters, or a short name such as bg3 or ff7.
 {0} ({1}) save: decrypted with the codes from its Apollo patch file, and packed again the same way when you save.
 = Salvataggio di {0} ({1}): decifrato con i codici del suo file di patch Apollo e ricompresso allo stesso modo quando salvi.
 
-The Sims 4 save: households, their funds and each Sim's needs, skills, traits and jobs are shown; funds, needs and skill levels are written back into the game data, which is stored uncompressed (the file grows). Close the game first.
-= Salvataggio di The Sims 4: sono mostrati le famiglie, i loro soldi e i bisogni, le abilità, i tratti e i lavori di ogni Sim; soldi, bisogni e livelli di abilità vengono riscritti nei dati di gioco, salvati non compressi (il file cresce). Chiudi prima il gioco.
-
 The Sims 3 save: households, funds, Sims, lifetime reward points and skills are shown; the game data is stored uncompressed when you save (the file grows). Close the game first.
 = Salvataggio di The Sims 3: sono mostrati famiglie, soldi, Sim, punti ricompensa a vita e abilità; i dati di gioco vengono salvati non compressi (il file cresce). Chiudi prima il gioco.
 
@@ -39276,9 +39419,6 @@ World's game mode
 = Modalità di gioco del mondo
 
 # data/games/nioh-2.toml (items)
-Smithing materials
-= Materiali di forgiatura
-
 Soul cores
 = Nuclei dell'anima
 
@@ -39565,9 +39705,6 @@ Agent details
 Agent:
 = Agente:
 
-Class and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save.
-= Classe ed equipaggiamento sono solo mostrati, non modificati: il gioco li salva come elenchi che questo editor non può ampliare senza rischiare il salvataggio.
-
 Learned
 = Appresa
 
@@ -39689,9 +39826,6 @@ No needs found.
 Need
 = Bisogno
 
-From 0 (empty) to 1 (full).
-= Da 0 (vuoto) a 1 (pieno).
-
 Health conditions
 = Condizioni di salute
 
@@ -39781,9 +39915,6 @@ A spell at 100 % is learned. Learn all magic sets every spell this character has
 Skill level is each spell's experience as the game keeps it.
 = Il livello abilità è l'esperienza di ogni magia come la salva il gioco.
 
-Learned magic and abilities, read from the save. Adding new ones isn't offered yet.
-= Magie e abilità apprese, lette dal salvataggio. Aggiungerne di nuove non è ancora possibile.
-
 # src/game_ui/nioh2.rs
 
 Familiarity
@@ -39791,9 +39922,6 @@ Familiarity
 
 Gear ({0})
 = Equipaggiamento ({0})
-
-a name or an effect
-= un nome o un effetto
 
 # src/fmt/totk.rs
 Shields
@@ -39910,12 +40038,6 @@ Max rolls
 
 Node
 = Nodo
-
-Items saved by newer game versions are only shown: their layout hasn't been checked against a real save yet.
-= Gli oggetti salvati da versioni più recenti del gioco vengono solo mostrati: la loro struttura non è ancora stata verificata su un salvataggio reale.
-
-This item was saved by a newer game version whose item layout hasn't been checked against a real save, so it is only shown.
-= Questo oggetto è stato salvato da una versione più recente del gioco la cui struttura degli oggetti non è ancora stata verificata su un salvataggio reale, quindi viene solo mostrato.
 
 Nothing to change on this item.
 = Niente da cambiare in questo oggetto.
@@ -40490,6 +40612,15 @@ Learn
 Learn ability
 = Impara abilità
 
+This save is a database, which the browser version can't open. The downloaded app can.
+= Questo salvataggio è un database che la versione nel browser non può aprire. L'app scaricata sì.
+
+This is a Flash save (.sol), which the browser version can't open. The downloaded app can.
+= Questo è un salvataggio Flash (.sol), che la versione nel browser non può aprire. L'app scaricata sì.
+
+This save is packed with a compression library that the browser version can't use. The downloaded app can open it when a game that has the library is installed (for example Sekiro or a Telltale game).
+= Questo salvataggio è compresso con una libreria che la versione nel browser non può usare. L'app scaricata può aprirlo se è installato un gioco che ha la libreria (per esempio Sekiro o un gioco Telltale).
+
 # src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
 
 Flask of Crimson Tears charges
@@ -40859,6 +40990,51 @@ This save ({0} MB) is too big to open as a tree in the browser version, so it is
 it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
 = è troppo grande per la versione browser ({0} MB, il massimo è {1} MB). Per questo usa l'app desktop.
 
+From 0% (empty) to 100% (full).
+= Da 0% (vuoto) a 100% (pieno).
+
+Grade (0-4)
+= Grado (0-4)
+
+Move {0}
+= Mossa {0}
+
+Under construction
+= In costruzione
+
+Level comes from experience ({0} for level 99).
+= Il livello dipende dall'esperienza ({0} per il livello 99).
+
+Drinking
+= Bere
+
+Reading
+= Lettura
+
+Horsemanship
+= Equitazione
+
+Pickpocketing
+= Borseggio
+
+Mace
+= Mazza
+
+{0} by enemies
+= {0} per i nemici
+
+{0} by players
+= {0} per i giocatori
+
+Backpack slots
+= Spazi dello zaino
+
+House upgrades
+= Migliorie della casa
+
+Deepest mine level
+= Livello più profondo della miniera
+
 # src/game_ui/rpgmaker.rs
 
 (no name)
@@ -40945,7 +41121,7 @@ name, number or value
 {0}, event {1}, switch {2}
 = {0}, evento {1}, interruttore {2}
 
-# src/rpgmaker.rs
+# src/game_ui/rpgmaker.rs
 
 Battles fought
 = Battaglie combattute
@@ -40958,3 +41134,34 @@ Battles lost
 
 Inside each game's folder, beside RPG_RT.exe
 = Nella cartella di ogni gioco, accanto a RPG_RT.exe
+
+# src/game_ui/rpgmaker.rs
+
+{0} lines and scenes seen
+= {0} battute e scene viste
+
+Turns on every flag here that is named after an ending, a gallery picture or an achievement.
+= Attiva ogni opzione qui che prende il nome da un finale, un'immagine della galleria o un obiettivo.
+
+Unlock gallery and endings
+= Sblocca galleria e finali
+
+They are all on already.
+= Sono già tutte attive.
+
+Lists
+= Liste
+
+This file is shared by every save of the game.
+= Questo file è condiviso da tutti i salvataggi del gioco.
+
+These are the game's own variable names; values inside characters or other objects are shown as name.value. Each save keeps its own copy.
+= Sono i nomi delle variabili del gioco. I valori dentro personaggi o altri oggetti appaiono come nome.valore. Ogni salvataggio ha la propria copia.
+
+# src/app/welcome.rs
+
+Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+= Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, cifrato) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+
+Ren'Py persistent data
+= Dati condivisi di Ren'Py
