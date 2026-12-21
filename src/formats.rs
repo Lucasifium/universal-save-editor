@@ -720,10 +720,11 @@ pub fn same_layers(a: &[Layer], b: &[Layer]) -> bool {
 }
 
 /// Does the file read back (`check`) hold what was edited (`edited`)? Usually the same data;
-/// after an edit that changes the layout (adding items), the same values wherever both have them.
+/// after an edit that changes the layout (adding items), the same values wherever both have them;
+/// and after a count is set to 0, everything but the entry that is now empty.
 pub fn verified(check: &Content, edited: &Content) -> bool {
     same_data(check, edited)
-        || matches!((check, edited), (Content::Tree(c), Content::Tree(e)) if e.reshaped() && e.agrees_with(c))
+        || matches!((check, edited), (Content::Tree(c), Content::Tree(e)) if e.reshaped() && e.agrees_with(c) || e.emptied_in(c))
 }
 
 /// Do two decoded contents carry the same data? Used to verify a save before writing it.

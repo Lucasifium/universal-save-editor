@@ -53,6 +53,11 @@ pub trait Backend: std::fmt::Debug + Send + Sync {
     fn reshapes(&self, _leaf: usize) -> bool {
         false
     }
+    /// Of the leaves that `reshapes`: does this one only change which choices the screen offers?
+    /// Then it and every other value must still be there in the file read back.
+    fn offers(&self, _leaf: usize) -> bool {
+        false
+    }
     /// After a layout-changing save: is `other` (the file read back) what `changes` should have
     /// made of it? `None` when the format leaves that to the comparison in `TreeDoc`.
     fn agrees(&self, _view: &Value, _changes: &[(usize, Value)], _other: &Value) -> Option<bool> {
@@ -121,6 +126,9 @@ impl Backend for Limited {
     fn reshapes(&self, leaf: usize) -> bool {
         self.inner.reshapes(leaf)
     }
+    fn offers(&self, leaf: usize) -> bool {
+        self.inner.offers(leaf)
+    }
     fn agrees(&self, view: &Value, changes: &[(usize, Value)], other: &Value) -> Option<bool> {
         self.inner.agrees(view, changes, other)
     }
@@ -178,6 +186,9 @@ impl Backend for Follows {
     }
     fn reshapes(&self, leaf: usize) -> bool {
         self.inner.reshapes(leaf)
+    }
+    fn offers(&self, leaf: usize) -> bool {
+        self.inner.offers(leaf)
     }
     fn agrees(&self, view: &Value, changes: &[(usize, Value)], other: &Value) -> Option<bool> {
         self.inner.agrees(view, changes, other)
@@ -241,6 +252,12 @@ impl Backend for Ruled {
     }
     fn reshapes(&self, leaf: usize) -> bool {
         self.inner.reshapes(leaf)
+    }
+    fn offers(&self, leaf: usize) -> bool {
+        self.inner.offers(leaf)
+    }
+    fn agrees(&self, view: &Value, changes: &[(usize, Value)], other: &Value) -> Option<bool> {
+        self.inner.agrees(view, changes, other)
     }
     fn attachment(&self) -> Option<Arc<dyn std::any::Any + Send + Sync>> {
         self.inner.attachment()
@@ -605,11 +622,57 @@ impl TreeDoc {
         if self.kind_name != other.kind_name {
             return false;
         }
-        self.backend.agrees(&self.view, &self.changes(), &other.view).unwrap_or_else(|| {
+        let changes = self.changes();
+        self.backend.agrees(&self.view, &changes, &other.view).unwrap_or_else(|| {
+            let all_there = changes.iter().all(|&(l, _)| !self.backend.reshapes(l) || self.backend.offers(l));
             self.editable.nodes().all(|(n, leaf)| {
-                self.backend.reshapes(leaf) || self.editable.look_up(&other.view, n).is_none_or(|v| Some(v) == self.editable.look_up(&self.view, n))
+                self.backend.reshapes(leaf) && !self.backend.offers(leaf)
+                    || self.editable.look_up(&other.view, n).map_or(!all_there, |v| Some(v) == self.editable.look_up(&self.view, n))
             })
         })
+    }
+
+    /// Many screens list only what the save has some of, so a count set to 0 (or a text left
+    /// empty) is off the list when the file is read back. Is that the only way `other` (the file read back) differs from here?
+    pub fn emptied_in(&self, other: &TreeDoc) -> bool {
+        fn is_zero(v: &Value) -> bool {
+            v.as_f64() == Some(0.0)
+        }
+        // A count that was edited to 0, a list of only those, or the row of one such item, where
+        // the rest is what the screen says about it. Anything else that is gone was lost.
+        fn emptied(t: &TreeDoc, ptr: &str, cur: &Value, orig: Option<&Value>) -> bool {
+            match (cur, orig) {
+                (Value::Object(c), Some(Value::Object(o))) => {
+                    let mut gone = 0;
+                    let all = c.iter().all(|(k, v)| {
+                        let (p, was) = (format!("{ptr}/{}", esc(k)), o.get(k));
+                        let empty = emptied(t, &p, v, was);
+                        gone += usize::from(empty);
+                        empty || !v.is_object() && !v.is_array() && was == Some(v) && !t.editable.contains_key(&p)
+                    });
+                    all && gone > 0
+                }
+                (Value::String(c), Some(Value::String(o))) => c.is_empty() && !o.is_empty(),
+                (c, Some(o)) => is_zero(c) && o.is_number() && !is_zero(o),
+                _ => false,
+            }
+        }
+        fn same(t: &TreeDoc, ptr: &str, cur: &Value, orig: Option<&Value>, read: &Value) -> bool {
+            match (cur, read) {
+                _ if cur == read => true,
+                (Value::Object(c), Value::Object(r)) => {
+                    let o = orig.and_then(Value::as_object);
+                    r.keys().all(|k| c.contains_key(k))
+                        && c.iter().all(|(k, v)| {
+                            let was = o.and_then(|o| o.get(k));
+                            let p = format!("{ptr}/{}", esc(k));
+                            r.get(k).map_or_else(|| emptied(t, &p, v, was), |r| same(t, &p, v, was, r))
+                        })
+                }
+                _ => false,
+            }
+        }
+        self.kind_name == other.kind_name && same(self, "", &self.view, Some(&self.original), &other.view)
     }
 
     pub fn to_bytes(&self) -> Result<Vec<u8>, String> {
@@ -883,6 +946,30 @@ mod tests {
     use super::*;
 
     /// Every number a text format stores reads back as the same number.
+    /// Only what was set to 0 may be missing from the file read back.
+    #[test]
+    fn an_emptied_entry_may_go_but_nothing_else() {
+        use crate::fmt::fields::{Builder, Checksum, Kind};
+        let doc = |d: &[u8], shown: &[usize]| {
+            let mut b = Builder::new(d);
+            b.field(&["Turn"], 0, Kind::U8);
+            for &i in shown {
+                let row = format!("Item {i}");
+                b.info(&["Items", &row, "Name"], "Gem");
+                b.field(&["Items", &row, "Count"], i, Kind::U8);
+            }
+            b.finish("test", Checksum::None)
+        };
+        let mut edited = doc(&[7, 5, 9], &[1, 2]);
+        edited.set("/Items/Item 1/Count", 0.into()).unwrap();
+        assert!(edited.emptied_in(&doc(&[7, 0, 9], &[2])));
+        assert!(!edited.emptied_in(&doc(&[7, 0, 8], &[2])), "another count differs");
+        assert!(!edited.emptied_in(&doc(&[7, 0, 9], &[1])), "another item is gone");
+        assert!(!edited.emptied_in(&doc(&[7, 0, 9], &[])), "every item is gone");
+        edited.set("/Items/Item 2/Count", 0.into()).unwrap();
+        assert!(edited.emptied_in(&doc(&[7, 0, 0], &[])));
+    }
+
     #[test]
     fn plain_decimals_read_back_from_text() {
         for f in [3e38, -3.5e38, 1e300, 1.5e-7, 5e-324, f64::MAX, 0.1, 1e16, 2.0, -0.0] {
