@@ -876,7 +876,18 @@ Pick a Persona in the empty place to add it, or None to let the last one go. The
 Nothing was saved: an unticked change can't be put back while another one stays. Untick both, or use Undo.
 = Es wurde nichts gespeichert: Eine abgewählte Änderung lässt sich nicht zurücknehmen, solange eine andere bleibt. Wähle beide ab oder nutze Rückgängig.
 
+# src/game_ui/terraria.rs
+
+Angler quests completed
+= Erledigte Anglerquests
+
+Golf score
+= Golfpunktzahl
+
 # src/games.rs
+
+Game screen: gold, Qi Gems, health, energy, skills, professions, friendships and farm details. Put items in the backpack by name (version 1.6), fill crafting materials to 999, and change recipes, collections, Community Center bundles and mail flags. The load menu's summary file (SaveGameInfo) follows your edits.
+= Spielansicht: Gold, Qi-Edelsteine, Gesundheit, Energie, Fertigkeiten, Berufe, Freundschaften und Farmdetails. Lege Gegenstände nach Namen in den Rucksack (Version 1.6), fülle Herstellungsmaterialien auf 999 auf und ändere Rezepte, Sammlungen, Bündel des Gemeinschaftszentrums und Post-Flags. Die Übersichtsdatei des Lademenüs (SaveGameInfo) folgt deinen Änderungen.
 
 Game screen for characters saved with profile versions 33 to 47: health, stamina, skills, looks and the Forsaken power. Add, swap or remove items by name and set their stack, quality and durability up to what the game allows (gold is Coins). Buttons repair or upgrade all your gear, fill the crafting materials you carry, and unlock every recipe, material, trophy and biome. A character whose layout isn't recognised opens read-only.
 = Spielansicht für Charaktere der Profilversionen 33 bis 47: Gesundheit, Ausdauer, Fertigkeiten, Aussehen und die Kraft der Verstoßenen. Füge Gegenstände nach Namen hinzu, tausche oder entferne sie und setze Stapel, Qualität und Haltbarkeit bis zur Grenze des Spiels (Gold sind Münzen). Schaltflächen reparieren oder verbessern die ganze Ausrüstung, füllen die mitgeführten Herstellungsmaterialien auf und schalten alle Rezepte, Materialien, Trophäen und Biome frei. Ein Charakter mit unbekanntem Aufbau wird schreibgeschützt geöffnet.
@@ -28189,9 +28200,6 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock. The save's XOR encryption is removed and put back on save. Checked on public saves
 = Spielansicht: Gold, Bei, Chef-Flammen, Forschungs- und Vertrauenspunkte sowie der Vorrat jeder Sushi-Zutat. Die XOR-Verschlüsselung des Spielstands wird entfernt und beim Speichern wieder angebracht. An öffentlichen Spielständen geprüft
 
-Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves) The Load menu's summary file (SaveGameInfo) is kept in step with the save. Fish, mineral and artifact collections can be edited too.
-= Spielansicht: Gold, Qi Gems, Golden Walnuts, Gesundheit, Energie, Fertigkeiten und Hofdetails, mit einer Schaltfläche Max. Herstellungsmaterialien, die Holz, Stein, Fasern, Ton, Erze, Barren und Monsterbeute im Rucksack auf 999 füllt und Questgegenstände, Mineralien und Artefakte unberührt lässt; Berufe, bekannte Rezepte, Gemeinschaftszentrum-Bündel und Post-Flags lassen sich ebenfalls ändern Die Zusammenfassung im Lade-Menü (SaveGameInfo) wird mit dem Spielstand abgeglichen. Sammlungen von Fischen, Mineralien und Artefakten lassen sich ebenfalls bearbeiten.
-
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic).
 = Spielansicht: Gold, Erfahrung, Attributwerte, Trefferpunkte, Gesinnung, Fertigkeiten und Gegenstandsstapelgrößen des Spielers (die .sav des Moduls, wobei player.bic synchron gehalten wird) oder eines Vault-Charakters (.bic).
 
@@ -37261,6 +37269,12 @@ Game screen: the money kept in each of the four save slots of a profile (a plain
 = Spielansicht: das Geld in jedem der vier Speicherplätze eines Profils (eine einfache Binärdatei, direkt geändert). An einem öffentlichen Profil geprüft
 
 # src/game_ui/stardew.rs
+
+Tool level
+= Werkzeugstufe
+
+Iridium
+= Iridium
 
 Collections
 = Sammlungen

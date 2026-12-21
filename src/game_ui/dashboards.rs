@@ -574,7 +574,7 @@ pub fn stardew(ui: &mut Ui, cx: &mut GameCtx) {
         Some(Value::Array(a)) => a.len(),
         _ => 0,
     };
-    if slots > 0 {
+    if !super::stardew::backpack(ui, cx, accent) && slots > 0 {
         panel(ui, "Backpack", |ui| {
             egui::Grid::new("sdv_pack").num_columns(4).striped(true).spacing([12.0, 3.0]).show(ui, |ui| {
                 for n in 0..slots {

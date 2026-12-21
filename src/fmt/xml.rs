@@ -10,6 +10,7 @@ use serde_json::{Map, Value};
 use std::borrow::Cow;
 use std::collections::HashMap;
 
+pub mod backpack;
 mod sets;
 pub mod info;
 
@@ -25,6 +26,8 @@ enum Leaf {
     Empty { start: u32, end: u32 },
     /// An entry of a list that is present or not (see `sets`).
     Member(Box<Member>),
+    /// A field of a backpack slot's row (see `backpack`).
+    Slot(backpack::Field),
 }
 
 #[derive(Clone, Debug)]
@@ -40,7 +43,7 @@ impl Leaf {
     fn start(&self) -> Option<usize> {
         match self {
             Leaf::Text { start, .. } | Leaf::Attr { start, .. } | Leaf::Empty { start, .. } => Some(*start as usize),
-            Leaf::Member(_) => None,
+            Leaf::Member(_) | Leaf::Slot(_) => None,
         }
     }
 }
@@ -563,6 +566,8 @@ struct XmlBackend {
     pointers: PtrMap,
     /// The lists whose entries can be added and removed.
     containers: Vec<sets::Container>,
+    /// The slots items can be put in.
+    backpack: Option<backpack::Backpack>,
     /// Whole numbers that must stay within their type's range (see `Builder::ranges`).
     ranges: Vec<u8>,
 }
@@ -614,13 +619,20 @@ impl Backend for XmlBackend {
                 p.add(s, e, b);
             }
         }
+        if let Some(bp) = &self.backpack {
+            let picked: Vec<(backpack::Field, &Value)> = changes.iter().filter_map(|(id, v)| if let Leaf::Slot(f) = &self.leaves[*id] { Some((*f, v)) } else { None }).collect();
+            for (s, e, b) in bp.patch(&picked) {
+                cut.push((s, e));
+                p.add(s, e, b);
+            }
+        }
         for (id, v) in changes.iter().map(|(i, v)| (i, v)).chain(twinned.iter().map(|(i, v)| (i, *v))) {
             // An edit inside an entry that is being removed goes with it.
             if self.leaves[*id].start().is_some_and(|s| cut.iter().any(|&(a, b)| s >= a && s < b)) {
                 continue;
             }
             match &self.leaves[*id] {
-                Leaf::Member(_) => {}
+                Leaf::Member(_) | Leaf::Slot(_) => {}
                 &Leaf::Text { start, end, cdata } => {
                     let (s, e) = (start as usize, end as usize);
                     let orig = String::from_utf8_lossy(&self.raw[s..e]);
@@ -649,12 +661,23 @@ impl Backend for XmlBackend {
     /// The lists' entries, and the ordinary values inside a list element, change what the file
     /// reads back as when entries are added or removed.
     fn reshapes(&self, leaf: usize) -> bool {
-        matches!(self.leaves[leaf], Leaf::Member(_)) || self.leaves[leaf].start().is_some_and(|s| self.containers.iter().any(|c| s >= c.tag.0 && s < c.tag.1))
+        let lists = || self.containers.iter().map(|c| c.tag).chain(self.backpack.iter().map(|b| b.tag));
+        matches!(self.leaves[leaf], Leaf::Member(_) | Leaf::Slot(_)) || self.leaves[leaf].start().is_some_and(|s| lists().any(|(a, b)| s >= a && s < b))
+    }
+
+    fn choices(&self, leaf: usize, _view: &Value) -> Option<std::sync::Arc<Vec<String>>> {
+        match &self.leaves[leaf] {
+            Leaf::Slot(f) => self.backpack.as_ref()?.choices(*f),
+            _ => None,
+        }
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         if matches!(self.leaves[leaf], Leaf::Member(_)) && !v.is_boolean() {
             return Err("this is on or off".into());
+        }
+        if let (Leaf::Slot(f), Some(b)) = (&self.leaves[leaf], &self.backpack) {
+            return b.check(*f, v);
         }
         if let Some((lo, hi)) = self.ranges.get(leaf).and_then(|&r| RANGES[r as usize]) {
             // Only a whole number as such: 5.0 would be written as "5.0".
@@ -694,12 +717,19 @@ pub fn parse_with(text: &str, raw: &[u8], lists: &'static [&'static str]) -> Res
     // Stardew Valley's lists of professions, recipes and mail flags.
     let stardew = lists.is_empty() && root.name() == "SaveGame" && root.child("player").is_some() && raw == text.as_bytes();
     let containers = if stardew { sets::add(&mut b, root, raw, &crate::game_ui::stardew::offered, &mut map) } else { vec![] };
-    let has_sets = !containers.is_empty();
+    let backpack = if stardew { backpack::add(&mut b, root, raw, &mut map) } else { None };
+    let mut own: Vec<String> = vec![];
+    if !containers.is_empty() {
+        own.push("Unlocks".into());
+    }
+    if backpack.is_some() {
+        own.push("New items".into());
+    }
     drop(elems);
     b.leaves.shrink_to_fit();
-    let backend = XmlBackend { raw: raw.to_vec(), leaves: b.leaves, twins: HashMap::new(), pointers: PtrMap::new(), containers, ranges: vec![] };
+    let backend = XmlBackend { raw: raw.to_vec(), leaves: b.leaves, twins: HashMap::new(), pointers: PtrMap::new(), containers, backpack, ranges: vec![] };
     let doc = TreeDoc::new(Value::Object(map), b.editable, "XML", Box::new(backend));
-    Ok(if has_sets { doc.with_advanced(vec!["Unlocks".into()]) } else { doc })
+    Ok(if own.is_empty() { doc } else { doc.with_advanced(own) })
 }
 
 /// The values a whole-number element of the named dialect may take, by the number `range_of`
@@ -756,7 +786,7 @@ pub fn parse_named(text: &str, kind: &str) -> Result<TreeDoc, String> {
         (Some(a), Some(z)) => ptrs.same_below(a, z).filter_map(|(own, twin)| Some((*ptrs.value(own)?, Twin { leaf: *ptrs.value(twin)?, own, twin }))).filter(|(_, t)| same_item(t.own, t.twin)).collect(),
         _ => HashMap::new(),
     };
-    let backend = XmlBackend { raw: text.as_bytes().to_vec(), leaves: b.leaves, twins, pointers: b.editable.clone(), containers: vec![], ranges: b.ranges };
+    let backend = XmlBackend { raw: text.as_bytes().to_vec(), leaves: b.leaves, twins, pointers: b.editable.clone(), containers: vec![], backpack: None, ranges: b.ranges };
     Ok(TreeDoc::new(view, b.editable, kind, Box::new(backend)))
 }
 

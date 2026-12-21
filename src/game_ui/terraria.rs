@@ -1,7 +1,7 @@
 //! Terraria player: life and mana, permanent upgrades, and the inventory, equipment
 //! and storage as item grids.
 
-use crate::i18n::{tr, trf};
+use crate::i18n::{tr, trf, tx};
 use super::{cell_grid, hero, meter, panel, select, selection, tabs, Cell, GameCtx};
 use crate::json_view::pointer_escape;
 use eframe::egui::{self, Color32, RichText, Ui};
@@ -38,6 +38,11 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             if !deaths.is_empty() {
                 ui.weak(trf("Deaths: {0}", &[&(deaths.join(", "))]));
             }
+            egui::Grid::new("terraria_counts").num_columns(2).spacing([12.0, 6.0]).show(ui, |ui| {
+                for k in [tx("Angler quests completed"), tx("Golf score")] {
+                    cx.grid_row(ui, k, &format!("/Character/{k}"), 120.0);
+                }
+            });
         });
         if let Some(serde_json::Value::Object(m)) = cx.get("/Permanent upgrades").cloned() {
             panel(ui, "Permanent upgrades", |ui| {

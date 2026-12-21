@@ -876,7 +876,18 @@ Pick a Persona in the empty place to add it, or None to let the last one go. The
 Nothing was saved: an unticked change can't be put back while another one stays. Untick both, or use Undo.
 = 未儲存任何內容：有其他變更保留時，取消勾選的變更無法還原。請兩項都取消勾選，或使用復原。
 
+# src/game_ui/terraria.rs
+
+Angler quests completed
+= 已完成的漁夫任務
+
+Golf score
+= 高爾夫得分
+
 # src/games.rs
+
+Game screen: gold, Qi Gems, health, energy, skills, professions, friendships and farm details. Put items in the backpack by name (version 1.6), fill crafting materials to 999, and change recipes, collections, Community Center bundles and mail flags. The load menu's summary file (SaveGameInfo) follows your edits.
+= 遊戲畫面:金幣、齊鑽、生命值、能量、技能、職業、好感度和農場資訊。可依名稱把物品放進背包(1.6 版),把製作材料補到 999,並更改配方、收藏、社區中心收集包和郵件標記。讀取選單的摘要檔(SaveGameInfo)會隨編輯同步更新。
 
 Game screen for characters saved with profile versions 33 to 47: health, stamina, skills, looks and the Forsaken power. Add, swap or remove items by name and set their stack, quality and durability up to what the game allows (gold is Coins). Buttons repair or upgrade all your gear, fill the crafting materials you carry, and unlock every recipe, material, trophy and biome. A character whose layout isn't recognised opens read-only.
 = 適用於檔案版本 33 至 47 的角色畫面:生命值、耐力、技能、外觀和遺棄者之力。可依名稱新增、更換或移除物品,並將堆疊、品質和耐久設到遊戲允許的上限(金幣即錢幣)。按鈕可修理或升級全部裝備、補滿攜帶的製作材料,並解鎖所有配方、材料、戰利品和生物群系。結構無法辨識的角色會以唯讀方式開啟。
@@ -28241,9 +28252,6 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock. The save's XOR encryption is removed and put back on save. Checked on public saves
 = 遊戲畫面：金幣、Bei、廚師火焰、研究點數和信任點數，以及每種壽司食材的庫存。存檔的 XOR 加密會被去除，並在儲存時重新加上。已在公開存檔上檢查
 
-Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves) The Load menu's summary file (SaveGameInfo) is kept in step with the save. Fish, mineral and artifact collections can be edited too.
-= 遊戲畫面：金幣、Qi Gems、Golden Walnuts、生命值、體力、技能和農場詳情，並帶有「製作材料拉滿」按鈕，可將背包中的木材、石頭、纖維、黏土、礦石、金屬錠和怪物戰利品補滿至 999，任務物品、礦物和古物不受影響；還可以修改職業、已學會的食譜、社區中心包裹和郵件標記 載入選單的摘要檔案（SaveGameInfo）會與存檔保持同步。 魚、礦物和文物收藏也可以編輯。
-
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic).
 = 遊戲畫面：玩家（模組 .sav，player.bic 會同步更新）或 vault 角色（.bic）的金幣、經驗、屬性值、生命值、陣營、技能和物品堆疊數量。
 
@@ -37311,6 +37319,12 @@ Game screen: the money kept in each of the four save slots of a profile (a plain
 = 遊戲介面：設定檔四個存檔欄位各自保存的金錢（一般二進位檔，原位修改）。已在公開設定檔上檢查
 
 # src/game_ui/stardew.rs
+
+Tool level
+= 工具等級
+
+Iridium
+= 銥星
 
 Collections
 = 收藏

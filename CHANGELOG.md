@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Stardew Valley: click a backpack slot to add, swap or remove an item by name (version 1.6).
+- Terraria characters: set the finished angler quests and the golf score.
 - Valheim: click a slot to add, swap or remove an item by name. Repair or upgrade all your gear at once, choose the Forsaken power, hair, beard and body, and set skills you haven't used yet.
 - Persona 5 Royal: add Personas to Joker's empty slots and register any Persona in the compendium. Skill, weapon, gun and accessory names now match the game.
 - Persona 4 Golden: edit the party's levels, stats and skills, Social Link ranks and the compendium, and add new Personas. Setting a level sets its experience too.

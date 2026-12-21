@@ -251,6 +251,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [wasteland-3-save-editor (Wasteland 3 skill numbers)](https://github.com/consolelogreece/wasteland-3-save-editor) | R | MIT |
 | [CO-E33 Save Editor (Clair Obscur: Expedition 33 attribute order)](https://github.com/Infarctus/CO-E33_Save_editor) | Infarctus | GPL-3.0 |
 | [LibLZF (the LZF stream format; the editor has its own implementation)](http://software.schmorp.de/pkg/liblzf.html) | Marc Alexander Lehmann | facts only (format), credited |
+| [stardew-save-editor (Stardew Valley 1.6 item ids, names, prices and weapon values; facts, no code or texts)](https://github.com/colecrouter/stardew-save-editor) | Cole Crouter and contributors | MIT |
 | [valheim-fch-editor (Valheim character layout, skill ids)](https://github.com/cquaid/valheim-fch-editor) | cQuaid | MIT |
 | [Terraria Wiki (which items are crafting materials, and their stack sizes)](https://terraria.wiki.gg/) | Terraria Wiki contributors | facts only (item ids, types and stack sizes), credited |
 | [Valheim Wiki (material prefab names and stack sizes)](https://valheim.fandom.com/) | Valheim Wiki contributors | facts only (ids and stack sizes), credited |

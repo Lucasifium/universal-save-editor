@@ -2,7 +2,8 @@
 //!
 //! The format is a packed sequence of fields that depends on the file version. We
 //! walk it up to the end of the containers (inventory, piggy bank, safe, forge, void
-//! vault) and edit those fields in place; everything after stays untouched.
+//! vault) and edit those fields in place, then on to the angler quest count and the golf score
+//! when what follows reads as it should. Everything after stays untouched.
 
 use crate::tree::{esc, int_in, Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
@@ -351,6 +352,53 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     parse_layout(d, false)
 }
 
+/// What follows the containers, up to the golf score: where the number of finished angler quests
+/// and that score are. None when anything on the way isn't what the game writes there.
+fn tail(r: &mut Reader, v: i32) -> Option<(usize, usize)> {
+    let flags = |r: &mut Reader, n: usize| (0..n).all(|_| r.u8().is_ok_and(|b| b <= 1));
+    r.u8().ok()?; // void bag open
+    for _ in 0..if v >= 252 { 44 } else { 22 } {
+        let (buff, time) = (r.i32().ok()?, r.i32().ok()?);
+        if !(0..1000).contains(&buff) || time < 0 {
+            return None;
+        }
+    }
+    // Spawn points by world, at most 200, ended by -1.
+    for n in 0.. {
+        match r.i32().ok()? {
+            -1 => break,
+            x if n < 200 && (0..20_000).contains(&x) => {}
+            _ => return None,
+        }
+        if !(0..20_000).contains(&r.i32().ok()?) {
+            return None;
+        }
+        r.i32().ok()?;
+        r.string().ok()?;
+    }
+    // Hotbar locked, and which of the 13 info displays are hidden.
+    if !flags(r, 1 + 13) {
+        return None;
+    }
+    let angler = r.take(4).ok()?;
+    // Four hotbar slots of the D-pad and the switches of the building accessories.
+    let in_range = |r: &mut Reader, n: usize, lo: i32, hi: i32| (0..n).all(|_| r.i32().is_ok_and(|x| (lo..=hi).contains(&x)));
+    if !in_range(r, 4, -1, 58) || !in_range(r, 12, 0, 10) {
+        return None;
+    }
+    r.i32().ok()?; // the Tavernkeep's quests
+    if r.u8().ok()? == 1 {
+        r.i32().ok()?; // time to respawn
+    }
+    // When the character was saved: a .NET time, whose two highest bits say which kind.
+    let ticks = (r.i64().ok()? as u64) & !(3 << 62);
+    if !(630_000_000_000_000_000..700_000_000_000_000_000).contains(&ticks) {
+        return None;
+    }
+    let golf = r.take(4).ok()?;
+    [angler, golf].iter().all(|&at| i32::from_le_bytes(r.d[at..at + 4].try_into().unwrap()) >= 0).then_some((angler, golf))
+}
+
 fn parse_layout(d: &[u8], new: bool) -> Result<TreeDoc, String> {
     let mut r = Reader { d, pos: 0 };
     let v = r.i32()?;
@@ -448,6 +496,12 @@ fn parse_layout(d: &[u8], new: bool) -> Result<TreeDoc, String> {
     b.container(&mut r, &mut root, "Safe", 40, true, false)?;
     b.container(&mut r, &mut root, "Defender's Forge", 40, true, false)?;
     b.container(&mut r, &mut root, "Void Vault", 40, true, v >= 255)?;
+    if let (Some((angler, golf)), Some(Value::Object(ch))) = (tail(&mut r, v), root.get_mut("Character")) {
+        for (key, at) in [("Angler quests completed", angler), ("Golf score", golf)] {
+            let n = i32::from_le_bytes(d[at..at + 4].try_into().unwrap());
+            b.add(ch, cp, key, Value::from(n), Field::Int { at, min: 0, max: i32::MAX });
+        }
+    }
 
     let mut slot_ptrs = HashMap::new();
     for (ptr, &leaf) in &b.editable {
@@ -509,6 +563,19 @@ pub(crate) fn synthetic(version: i32, items: &[(usize, i32, i32)], bank: &[(usiz
     for _ in 0..40 {
         slot(&mut d, &[], 0, true);
     }
+    d.push(0); // void bag
+    d.extend(vec![0u8; 44 * 8]); // buffs
+    for n in [2100, 300, 77] {
+        d.extend(i32::to_le_bytes(n)); // a spawn point
+    }
+    d.extend(net_string("World"));
+    d.extend((-1i32).to_le_bytes());
+    d.extend([0u8; 14]);
+    d.extend(12i32.to_le_bytes()); // angler quests
+    d.extend([0xFFu8; 16]);
+    d.extend([0u8; 12 * 4 + 4 + 1]);
+    d.extend(5_250_799_279_590_029_061i64.to_le_bytes());
+    d.extend(345i32.to_le_bytes()); // golf score
     d.extend([0u8; 64]); // the rest of the file
     d
 }
@@ -525,6 +592,16 @@ mod tests {
         assert_eq!(doc.view.pointer("/Inventory/Slot 1/Item").unwrap(), "Iron Bar");
         assert_eq!(doc.view.pointer("/Piggy bank/Slot 4/Stack").unwrap(), 50);
         assert_eq!(doc.to_bytes().unwrap(), d);
+        // The counts behind the containers, and none when what's there doesn't read as it should.
+        assert_eq!(doc.view.pointer("/Character/Golf score").unwrap(), 345);
+        let mut edited = parse(&d).unwrap();
+        edited.set("/Character/Angler quests completed", Value::from(30)).unwrap();
+        let out = edited.to_bytes().unwrap();
+        assert_eq!(out.iter().zip(&d).filter(|(a, b)| a != b).count(), 1);
+        assert_eq!(parse(&out).unwrap().view.pointer("/Character/Angler quests completed").unwrap(), 30);
+        let mut cut = d.clone();
+        cut.truncate(d.len() - 90);
+        assert!(parse(&cut).unwrap().view.pointer("/Character/Golf score").is_none());
     }
 
     #[test]
