@@ -137,7 +137,7 @@ pub fn show4(ui: &mut Ui, cx: &mut GameCtx) {
                     ui.strong(tr("Traits"));
                     ui.horizontal_wrapped(|ui| {
                         for k in &slots {
-                            cx.editor(ui, &format!("{s}/Traits/{}", pointer_escape(k)), 150.0);
+                            cx.editor_named(ui, &format!("{s}/Traits/{}", pointer_escape(k)), 150.0, &format!("{}, {k}", tr("Traits")));
                         }
                     });
                 }

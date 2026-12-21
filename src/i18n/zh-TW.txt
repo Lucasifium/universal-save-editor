@@ -12100,9 +12100,6 @@ career/playerAttributes.json inside a career save slot's newest autosave folder 
 carried
 = 攜帶中
 
-chest name or item
-= 箱子名稱或物品
-
 count
 = 數量
 
@@ -12132,12 +12129,6 @@ generalprogress.bepis in the save slot folder. Each weapon variant is 1 when own
 
 in hand
 = 持有
-
-item
-= 物品
-
-item name
-= 物品名稱
 
 level {0} at {1}
 = {1} 時等級 {0}
@@ -39666,9 +39657,6 @@ No needs found.
 Need
 = 需求
 
-From 0 (empty) to 1 (full).
-= 從 0（空）到 1（滿）。
-
 Health conditions
 = 健康狀況
 
@@ -39768,9 +39756,6 @@ Familiarity
 
 Gear ({0})
 = 裝備（{0}）
-
-a name or an effect
-= 名稱或效果
 
 Gear is shown, not changed: how much familiarity a piece can reach depends on its rarity, and each effect has its own range. An effect's number is the value the save keeps, which isn't always the number the game shows.
 = 裝備僅顯示，不修改：裝備能達到的熟練度取決於稀有度，每種效果也有各自的範圍。效果的數值是存檔保存的值，不一定與遊戲顯示的數字相同。
@@ -40469,3 +40454,16 @@ Learn
 
 Learn ability
 = 學習技能
+
+From 0% (empty) to 100% (full).
+= 從 0%（空）到 100%（滿）。
+
+Grade (0-4)
+= 等級（0-4）
+
+Move {0}
+= 招式 {0}
+
+Under construction
+= 建造中
+

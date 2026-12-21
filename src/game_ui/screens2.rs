@@ -530,7 +530,7 @@ pub fn mass_effect(ui: &mut Ui, cx: &mut GameCtx) {
         panel(ui, "Inventory", |ui| {
             let t = tabs(ui, "me_items", &parts);
             let base = join("/Items", &parts[t]);
-            let q = filter_box(ui, "me_items_q", tr("item name"));
+            let q = filter_box(ui, "me_items_q", tr("Type to filter…"));
             let rows: Vec<(String, String)> = match cx.get(&base) {
                 Some(Value::Object(m)) => m.keys().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).map(|k| (k.clone(), join(&base, k))).collect(),
                 _ => vec![],
@@ -1195,7 +1195,7 @@ fn d2_items(ui: &mut Ui, cx: &mut GameCtx, id: &str, base: &str, items: &[Value]
     }
     let shown_places: Vec<String> = places.iter().map(|p| d2_label(p).to_string()).collect();
     let place = if places.len() > 2 { places[tabs(ui, &format!("{id}_place"), &shown_places)].clone() } else { "All".to_string() };
-    let q = filter_box(ui, id, &tr("item name"));
+    let q = filter_box(ui, id, &tr("Type to filter…"));
     let shown: Vec<usize> = (0..items.len())
         .filter(|&i| place == "All" || text(&items[i], "Where") == place)
         .filter(|&i| q.is_empty() || text(&items[i], "Name").to_lowercase().contains(&q) || text(&items[i], "Base").to_lowercase().contains(&q))
@@ -1930,7 +1930,7 @@ pub fn cyberpunk(ui: &mut Ui, cx: &mut GameCtx) {
         }
         let t = tabs(ui, &format!("cp_group{o}"), &present);
         let list = join(&base, &present[t]);
-        let q = filter_box(ui, "cp_items_q", tr("item name"));
+        let q = filter_box(ui, "cp_items_q", tr("Type to filter…"));
         let mut rows: Vec<(String, String)> = match cx.get(&list) {
             Some(Value::Object(m)) => m.keys().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).map(|k| (k.clone(), join(&list, k))).collect(),
             _ => vec![],
@@ -2322,7 +2322,7 @@ fn p5r_items(ui: &mut Ui, cx: &mut GameCtx) {
         let names: Vec<String> = parts.iter().map(|p| crate::i18n::tr_any(p).to_string()).collect();
         let t = tabs(ui, "p5r_items", &names);
         let base = join("/Items", &parts[t]);
-        let q = filter_box(ui, "p5r_items_q", tr("item name"));
+        let q = filter_box(ui, "p5r_items_q", tr("Type to filter…"));
         let held_only = ui.data(|d| d.get_temp::<bool>(egui::Id::new("p5r_held"))).unwrap_or(false);
         let mut h = held_only;
         ui.checkbox(&mut h, tr("Only items you have"));

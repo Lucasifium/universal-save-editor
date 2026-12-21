@@ -12132,9 +12132,6 @@ career/playerAttributes.json inside a career save slot's newest autosave folder 
 carried
 = 所持
 
-chest name or item
-= チェスト名またはアイテム
-
 count
 = 個数
 
@@ -12164,12 +12161,6 @@ generalprogress.bepis in the save slot folder. Each weapon variant is 1 when own
 
 in hand
 = 所持中
-
-item
-= アイテム
-
-item name
-= アイテム名
 
 level {0} at {1}
 = {1} でレベル {0}
@@ -39698,9 +39689,6 @@ No needs found.
 Need
 = 欲求
 
-From 0 (empty) to 1 (full).
-= 0（空）から1（満タン）まで。
-
 Health conditions
 = 健康状態
 
@@ -39800,9 +39788,6 @@ Familiarity
 
 Gear ({0})
 = 装備（{0}）
-
-a name or an effect
-= 名前または効果
 
 Gear is shown, not changed: how much familiarity a piece can reach depends on its rarity, and each effect has its own range. An effect's number is the value the save keeps, which isn't always the number the game shows.
 = 装備は表示のみで変更しません。到達できる熟練はレア度によって異なり、効果ごとに範囲があります。効果の数値はセーブに保存された値で、ゲーム内の表示と同じとは限りません。
@@ -40501,3 +40486,16 @@ Learn
 
 Learn ability
 = アビリティを習得
+
+From 0% (empty) to 100% (full).
+= 0%（空）から100%（満タン）まで。
+
+Grade (0-4)
+= グレード（0～4）
+
+Move {0}
+= わざ{0}
+
+Under construction
+= 建設中
+

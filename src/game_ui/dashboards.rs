@@ -178,7 +178,7 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
                 .collect();
             let t = tabs(ui, "beth_items", &shown);
             let base = join("/Items", &parts[t]);
-            let q = super::screens2::filter_box(ui, "beth_items_q", tr("item name"));
+            let q = super::screens2::filter_box(ui, "beth_items_q", tr("Type to filter…"));
             let mut rows: Vec<(String, String)> = keys(cx, &base).into_iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).map(|k| (k.clone(), join(&base, &k))).collect();
             super::sort_by_name(&mut rows);
             egui::ScrollArea::vertical().show_list(ui, ("beth_items_s", t), 380.0, |ui| super::fit_rows(ui, cx, ("beth_it", t), &rows, 90.0, 84.0));
@@ -196,7 +196,7 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
             let shown: Vec<String> = adds.iter().map(|p| crate::i18n::tr_any(p).to_string()).collect();
             let t = tabs(ui, "beth_add", &shown);
             let base = join("/Add items", &adds[t]);
-            let q = super::screens2::filter_box(ui, "beth_add_q", tr("item name"));
+            let q = super::screens2::filter_box(ui, "beth_add_q", tr("Type to filter…"));
             let mut rows: Vec<(String, String)> = keys(cx, &base).into_iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).map(|k| (k.clone(), join(&base, &k))).collect();
             super::sort_by_name(&mut rows);
             egui::ScrollArea::vertical().show_list(ui, ("beth_add_s", t), 380.0, |ui| super::fit_rows(ui, cx, ("beth_ad", t), &rows, 90.0, 84.0));
@@ -372,7 +372,7 @@ fn hades_more(ui: &mut Ui, cx: &mut GameCtx, two: bool) {
                     cx.label(ui, name, level);
                     cx.compact(ui, level, 70.0);
                     if cx.get(unlocked).is_some() {
-                        cx.editor(ui, unlocked, 40.0);
+                        cx.editor_named(ui, unlocked, 40.0, &format!("{}, {}", crate::i18n::tr_any(name), tr("Unlocked")));
                     } else {
                         ui.weak("\u{2013}");
                     }
@@ -404,7 +404,7 @@ fn hades_more(ui: &mut Ui, cx: &mut GameCtx, two: bool) {
                     cx.editor(ui, &count, 80.0);
                     if !narrow {
                         if cx.get(&got).is_some() {
-                            cx.editor(ui, &got, 40.0);
+                            cx.editor_named(ui, &got, 40.0, &format!("{}, {}", hades_keepsake(k, two), tr("Received")));
                         } else {
                             ui.weak("\u{2013}");
                         }
@@ -671,15 +671,16 @@ pub fn balatro(ui: &mut Ui, cx: &mut GameCtx) {
             egui::Grid::new(("bal_cards", title)).num_columns(3).striped(true).spacing([12.0, 4.0]).show(ui, |ui| {
                 for c in &cards {
                     let cp = join(area, c);
-                    ui.label(RichText::new(cx.text(&format!("{cp}/label")).unwrap_or_else(|| c.clone())).strong());
+                    let card = cx.text(&format!("{cp}/label")).unwrap_or_else(|| c.clone());
+                    ui.label(RichText::new(&card).strong());
                     ui.horizontal(|ui| {
                         ui.weak(tr("sells for"));
-                        cx.editor(ui, &format!("{cp}/sell_cost"), 50.0);
+                        cx.editor_named(ui, &format!("{cp}/sell_cost"), 50.0, &format!("{card}, {}", tr("sells for")));
                     });
                     ui.horizontal(|ui| {
                         if cx.get(&format!("{cp}/edition")).is_some() {
                             ui.weak(tr("edition"));
-                            cx.editor(ui, &format!("{cp}/edition/type"), 90.0);
+                            cx.editor_named(ui, &format!("{cp}/edition/type"), 90.0, &format!("{card}, {}", tr("edition")));
                         }
                     });
                     ui.end_row();
@@ -700,7 +701,12 @@ pub fn balatro(ui: &mut Ui, cx: &mut GameCtx) {
                     let hp = join("/GAME/hands", h);
                     ui.label(h.as_str());
                     for f in ["level", "chips", "mult"] {
-                        ui.horizontal(|ui| cx.editor(ui, &format!("{hp}/{f}"), 60.0));
+                        let column = match f {
+                            "level" => tr("Level"),
+                            "chips" => tr("Chips"),
+                            _ => tr("Mult"),
+                        };
+                        ui.horizontal(|ui| cx.editor_named(ui, &format!("{hp}/{f}"), 60.0, &format!("{h}, {column}")));
                     }
                     ui.end_row();
                 }
@@ -941,13 +947,13 @@ pub fn slay_the_spire(ui: &mut Ui, cx: &mut GameCtx) {
                 for (n, it) in items.iter().enumerate() {
                     let ip = format!("{p}/{n}");
                     if it.is_object() {
-                        cx.editor(ui, &format!("{ip}/id"), 150.0);
+                        cx.editor_named(ui, &format!("{ip}/id"), 150.0, &tr("Card"));
                         ui.horizontal(|ui| {
                             ui.weak("+").on_hover_text(tr("Upgrade count"));
-                            cx.editor(ui, &format!("{ip}/upgrades"), 34.0);
+                            cx.editor_named(ui, &format!("{ip}/upgrades"), 34.0, &tr("Upgrades"));
                         });
                     } else {
-                        cx.editor(ui, &ip, 150.0);
+                        cx.editor_named(ui, &ip, 150.0, &tr("Card"));
                         ui.label("");
                     }
                     if crate::widgets::small_button(ui, "\u{00D7}").on_hover_text(tr("Remove")).clicked() {
@@ -1103,7 +1109,7 @@ pub fn rpg_maker(ui: &mut Ui, cx: &mut GameCtx) {
             egui::Grid::new(("rm_inv", key)).num_columns(3).striped(true).spacing([10.0, 3.0]).show(ui, |ui| {
                 for id in ids {
                     ui.label(format!("#{id}"));
-                    cx.editor(ui, &format!("{base}/{id}"), 70.0);
+                    cx.editor_named(ui, &format!("{base}/{id}"), 70.0, &format!("#{id}"));
                     if crate::widgets::small_button(ui, "\u{00D7}").on_hover_text(tr("Remove from the party")).clicked() {
                         let mut left = held.clone();
                         left.remove(id);
@@ -1223,6 +1229,23 @@ const ONIMUSHA_LOOKS: [(&str, &[i64]); 3] = [
     ("Outfits", &[413, 5932, 14381, 18152, 14134, 24143, 28924, 32509]),
     ("Haori coats", &[28716, 8133, 30419, 28160, 31281, 30505, 16477, 9549, 18329, 13169, 13810, 26655, 24318]),
 ];
+
+/// A value kept as 0 to 1, shown and typed as a percentage.
+fn percent_box(ui: &mut Ui, cx: &mut GameCtx, p: &str, name: &str) {
+    let Some(v) = cx.num(p) else { return };
+    let editable = cx.can_edit(p);
+    let mut pct = v * 100.0;
+    let color = if cx.modified(p) { crate::theme::fg(ui, crate::theme::MODIFIED) } else { ui.visuals().text_color() };
+    ui.scope(|ui| {
+        ui.visuals_mut().override_text_color = Some(color);
+        let drag = egui::DragValue::new(&mut pct).range(0.0..=100.0).clamp_existing_to_range(false).max_decimals(1).suffix("%");
+        let r = ui.add_enabled(editable, drag);
+        r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, editable, name));
+        if r.changed() {
+            cx.set(p, Value::from(pct.clamp(0.0, 100.0) / 100.0));
+        }
+    });
+}
 
 /// The "Appearances" panel: which looks the game offers, and buttons to unlock the rest.
 fn onimusha_appearances(ui: &mut Ui, cx: &mut GameCtx) {
@@ -1600,11 +1623,11 @@ pub fn rimworld(ui: &mut Ui, cx: &mut GameCtx) {
                 ui.end_row();
                 for k in &needs {
                     ui.label(words(k));
-                    cx.cell(ui, &join(&format!("{base}/Needs"), k), 100.0);
+                    percent_box(ui, cx, &join(&format!("{base}/Needs"), k), &words(k));
                     ui.end_row();
                 }
             });
-            ui.weak(tr("From 0 (empty) to 1 (full)."));
+            ui.weak(tr("From 0% (empty) to 100% (full)."));
         });
         let health = keys(cx, &format!("{base}/Health"));
         egui::CollapsingHeader::new(tr("Health conditions")).id_salt(("rw_health", t)).show(ui, |ui| {
@@ -1664,7 +1687,7 @@ pub fn rimworld(ui: &mut Ui, cx: &mut GameCtx) {
             egui::Grid::new("rw_silver_g").num_columns(2).striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
                 for s in &stacks {
                     ui.label(s); // i18n-ok: a name or value from the save, or already translated
-                    cx.editor(ui, &join("/Silver", s), 100.0);
+                    cx.editor_named(ui, &join("/Silver", s), 100.0, s);
                     ui.end_row();
                 }
             });

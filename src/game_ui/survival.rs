@@ -143,7 +143,7 @@ pub fn wasteland3(ui: &mut Ui, cx: &mut GameCtx) {
             continue;
         }
         panel(ui, title, |ui| {
-            let q = filter(ui, base, "item name");
+            let q = filter(ui, base, tr("Type to filter…"));
             amount_rows(ui, cx, base, base, &q);
         });
     }
@@ -234,7 +234,7 @@ pub fn valheim(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("The inventory is empty."));
             return;
         }
-        let q = filter(ui, "vh_inv", "item name");
+        let q = filter(ui, "vh_inv", tr("Type to filter…"));
         let narrow = ui.available_width() < 560.0;
         egui::Grid::new("vh_inv_grid").num_columns(if narrow { 3 } else { 5 }).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
             ui.strong(tr("Item"));
@@ -285,7 +285,7 @@ fn valheim_unlocks(ui: &mut Ui, cx: &mut GameCtx) {
                 ui.label(&**title); // i18n-ok: already translated
                 ui.label(trf("{0} known, {1} not yet", &[&cx.int(&join("/Progress", known)).unwrap_or(0), &missing]));
                 if missing > 0 {
-                    cx.editor(ui, &join(&base, "All"), 120.0);
+                    cx.editor_named(ui, &join(&base, "All"), 120.0, title);
                 }
                 ui.end_row();
             }
@@ -297,7 +297,7 @@ fn valheim_unlocks(ui: &mut Ui, cx: &mut GameCtx) {
                     egui::Grid::new("vh_trophy_grid").num_columns(2).spacing([14.0, 4.0]).show(ui, |ui| {
                         for t in &trophies {
                             ui.label(t.trim_start_matches("Trophy")); // i18n-ok: a name from the game
-                            cx.editor(ui, &join("/Add trophies", t), 90.0);
+                            cx.editor_named(ui, &join("/Add trophies", t), 90.0, t.trim_start_matches("Trophy"));
                             ui.end_row();
                         }
                     });

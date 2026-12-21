@@ -12033,9 +12033,6 @@ career/playerAttributes.json inside a career save slot's newest autosave folder 
 carried
 = taşınan
 
-chest name or item
-= sandık adı veya eşya
-
 count
 = adet
 
@@ -12065,12 +12062,6 @@ generalprogress.bepis in the save slot folder. Each weapon variant is 1 when own
 
 in hand
 = elde
-
-item
-= eşya
-
-item name
-= eşya adı
 
 level {0} at {1}
 = seviye {0}, {1} noktasında
@@ -39614,9 +39605,6 @@ No needs found.
 Need
 = İhtiyaç
 
-From 0 (empty) to 1 (full).
-= 0 (boş) ile 1 (dolu) arası.
-
 Health conditions
 = Sağlık durumları
 
@@ -39716,9 +39704,6 @@ Familiarity
 
 Gear ({0})
 = Ekipman ({0})
-
-a name or an effect
-= bir ad ya da etki
 
 Gear is shown, not changed: how much familiarity a piece can reach depends on its rarity, and each effect has its own range. An effect's number is the value the save keeps, which isn't always the number the game shows.
 = Ekipman gösterilir, değiştirilmez: bir parçanın ulaşabileceği aşinalık nadirliğine bağlıdır ve her etkinin kendi aralığı vardır. Bir etkinin sayısı kayıtta tutulan değerdir, oyunun gösterdiği sayıyla her zaman aynı değildir.
@@ -40417,3 +40402,16 @@ Learn
 
 Learn ability
 = Yetenek öğren
+
+From 0% (empty) to 100% (full).
+= %0 (boş) ile %100 (dolu) arası.
+
+Grade (0-4)
+= Seviye (0-4)
+
+Move {0}
+= Hareket {0}
+
+Under construction
+= Yapım aşamasında
+

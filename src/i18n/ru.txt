@@ -12033,9 +12033,6 @@ career/playerAttributes.json inside a career save slot's newest autosave folder 
 carried
 = в руках
 
-chest name or item
-= название сундука или предмета
-
 count
 = количество
 
@@ -12065,12 +12062,6 @@ generalprogress.bepis in the save slot folder. Each weapon variant is 1 when own
 
 in hand
 = в руке
-
-item
-= предмет
-
-item name
-= название предмета
 
 level {0} at {1}
 = уровень {0} на {1}
@@ -39614,9 +39605,6 @@ No needs found.
 Need
 = Потребность
 
-From 0 (empty) to 1 (full).
-= От 0 (пусто) до 1 (полно).
-
 Health conditions
 = Состояния здоровья
 
@@ -39716,9 +39704,6 @@ Familiarity
 
 Gear ({0})
 = Снаряжение ({0})
-
-a name or an effect
-= название или эффект
 
 Gear is shown, not changed: how much familiarity a piece can reach depends on its rarity, and each effect has its own range. An effect's number is the value the save keeps, which isn't always the number the game shows.
 = Снаряжение только показывается, не меняется: до какой освоенности дойдёт предмет, зависит от его редкости, а у каждого эффекта свой диапазон. Число эффекта — значение из сохранения, оно не всегда совпадает с тем, что показывает игра.
@@ -40417,3 +40402,16 @@ Learn
 
 Learn ability
 = Изучить умение
+
+From 0% (empty) to 100% (full).
+= От 0 % (пусто) до 100 % (полно).
+
+Grade (0-4)
+= Уровень (0–4)
+
+Move {0}
+= Приём {0}
+
+Under construction
+= Строится
+

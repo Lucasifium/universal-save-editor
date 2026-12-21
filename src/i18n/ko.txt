@@ -12033,9 +12033,6 @@ career/playerAttributes.json inside a career save slot's newest autosave folder 
 carried
 = 소지 중
 
-chest name or item
-= 상자 이름 또는 아이템
-
 count
 = 개수
 
@@ -12065,12 +12062,6 @@ generalprogress.bepis in the save slot folder. Each weapon variant is 1 when own
 
 in hand
 = 손에 든 것
-
-item
-= 아이템
-
-item name
-= 아이템 이름
 
 level {0} at {1}
 = 레벨 {0} / {1}
@@ -39618,9 +39609,6 @@ No needs found.
 Need
 = 욕구
 
-From 0 (empty) to 1 (full).
-= 0(비어 있음)에서 1(가득)까지.
-
 Health conditions
 = 건강 상태
 
@@ -39720,9 +39708,6 @@ Familiarity
 
 Gear ({0})
 = 장비 ({0})
-
-a name or an effect
-= 이름 또는 효과
 
 Gear is shown, not changed: how much familiarity a piece can reach depends on its rarity, and each effect has its own range. An effect's number is the value the save keeps, which isn't always the number the game shows.
 = 장비는 보여 주기만 하고 바꾸지 않습니다. 장비가 도달할 수 있는 숙련도는 희귀도에 따라 다르고, 효과마다 범위가 따로 있습니다. 효과의 숫자는 세이브에 저장된 값이며 게임에 표시되는 숫자와 항상 같지는 않습니다.
@@ -40421,3 +40406,16 @@ Learn
 
 Learn ability
 = 능력 습득
+
+From 0% (empty) to 100% (full).
+= 0%(비어 있음)부터 100%(가득 참)까지.
+
+Grade (0-4)
+= 등급 (0-4)
+
+Move {0}
+= 기술 {0}
+
+Under construction
+= 건설 중
+

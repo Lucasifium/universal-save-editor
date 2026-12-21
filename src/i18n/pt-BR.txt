@@ -12059,9 +12059,6 @@ career/playerAttributes.json inside a career save slot's newest autosave folder 
 carried
 = Carregado
 
-chest name or item
-= nome do baú ou item
-
 count
 = quantidade
 
@@ -12091,12 +12088,6 @@ generalprogress.bepis in the save slot folder. Each weapon variant is 1 when own
 
 in hand
 = em mãos
-
-item
-= item
-
-item name
-= nome do item
 
 level {0} at {1}
 = nível {0} em {1}
@@ -39585,9 +39576,6 @@ No needs found.
 Need
 = Necessidade
 
-From 0 (empty) to 1 (full).
-= De 0 (vazio) a 1 (cheio).
-
 Health conditions
 = Condições de saúde
 
@@ -39687,9 +39675,6 @@ Familiarity
 
 Gear ({0})
 = Equipamento ({0})
-
-a name or an effect
-= um nome ou um efeito
 
 Gear is shown, not changed: how much familiarity a piece can reach depends on its rarity, and each effect has its own range. An effect's number is the value the save keeps, which isn't always the number the game shows.
 = O equipamento é mostrado, não alterado: a familiaridade que uma peça pode alcançar depende da raridade, e cada efeito tem sua própria faixa. O número de um efeito é o valor guardado no save, que nem sempre é o que o jogo mostra.
@@ -40388,3 +40373,16 @@ Learn
 
 Learn ability
 = Aprender habilidade
+
+From 0% (empty) to 100% (full).
+= De 0% (vazio) a 100% (cheio).
+
+Grade (0-4)
+= Grau (0-4)
+
+Move {0}
+= Movimento {0}
+
+Under construction
+= Em construção
+

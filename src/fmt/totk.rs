@@ -278,7 +278,7 @@ mod tests {
             d[at..at + 4].copy_from_slice(&2u32.to_le_bytes());
         }
         d[0x60004..0x60004 + 16].copy_from_slice(b"Weapon_Sword_070");
-        d[0x64004..0x64004 + 14].copy_from_slice(b"Item_Enemy_226");
+        d[0x64004..0x64004 + 14].copy_from_slice(b"Item_Enemy_999");
         d[0x61004..0x61008].copy_from_slice(&40u32.to_le_bytes());
         d[0x62004..0x62008].copy_from_slice(&GEAR[0].bonuses[0].1.to_le_bytes());
         d[0x63004..0x63008].copy_from_slice(&u32::MAX.to_le_bytes());
@@ -292,7 +292,7 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         let v = &doc.view;
         assert_eq!(v.pointer("/Weapons/01/Item").unwrap(), "Master Sword");
-        assert_eq!(v.pointer("/Weapons/01/Fused with").unwrap(), "Item_Enemy_226");
+        assert_eq!(v.pointer("/Weapons/01/Fused with").unwrap(), "Item_Enemy_999");
         assert_eq!(v.pointer("/Weapons/01/Bonus").unwrap(), tx("No bonus"));
         assert!(v.pointer("/Weapons/02").is_none(), "an empty slot has no row");
         doc.set("/Weapons/01/Durability", 99.into()).unwrap();
