@@ -706,7 +706,7 @@ const REPLICANT_MATERIALS: Max = Max {
     caps: &[],
     estimate: false,
     label: "",
-    about: "Raises every material this slot already holds (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries.",
+    about: "Raises every material (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries. Ones this slot doesn't have yet are added too.",
 };
 
 pub(super) const NIER_REPLICANT: Spec = Spec {

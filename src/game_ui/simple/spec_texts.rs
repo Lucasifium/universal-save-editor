@@ -119,7 +119,7 @@ pub fn all() -> Vec<&'static str> {
         tr("Quantity"),
         tr("Enchantment level"),
         tr("RQProfile.sav from %LOCALAPPDATA%\\RoboQuest\\Saved\\SaveGames. Wrenches, difficulty, class and statistics."),
-        tr("Raises every material this slot already holds (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries."),
+        tr("Raises every material (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries. Ones this slot doesn't have yet are added too."),
         tr("Red orbs"),
         tr("Refund"),
         tr("Regen"),

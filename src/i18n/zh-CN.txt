@@ -4307,9 +4307,6 @@ Each custom character's level, experience, attribute points and the six attribut
 RQProfile.sav from %LOCALAPPDATA%\\RoboQuest\\Saved\\SaveGames. Wrenches, difficulty, class and statistics.
 = 来自 %LOCALAPPDATA%\RoboQuest\Saved\SaveGames 的 RQProfile.sav。扳手、难度、职业和统计。
 
-Raises every material this slot already holds (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries.
-= 将此存档位已有的所有素材（植物、矿石、动物部位、机械零件、废料）提高到 99，即游戏的携带上限。
-
 Red orbs
 = 红色宝珠
 
@@ -40498,6 +40495,9 @@ Magic and abilities
 
 Learn all magic
 = 学会全部魔法
+
+Raises every material (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries. Ones this slot doesn't have yet are added too.
+= 将所有素材（植物、矿石、动物部位、机械零件、废料）提高到 99，即游戏的上限。此存档位尚未拥有的素材也会添加。
 
 Seeds and crops
 = 种子和作物

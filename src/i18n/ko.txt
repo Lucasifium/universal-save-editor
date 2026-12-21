@@ -4307,9 +4307,6 @@ Each custom character's level, experience, attribute points and the six attribut
 RQProfile.sav from %LOCALAPPDATA%\\RoboQuest\\Saved\\SaveGames. Wrenches, difficulty, class and statistics.
 = %LOCALAPPDATA%\RoboQuest\Saved\SaveGames의 RQProfile.sav. 렌치, 난이도, 클래스, 통계를 편집합니다.
 
-Raises every material this slot already holds (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries.
-= 이 슬롯이 이미 보유한 모든 재료(식물, 광석, 동물 부위, 기계 부품, 폐품)를 게임이 소지할 수 있는 최대치인 99로 올립니다.
-
 Red orbs
 = 붉은 오브
 
@@ -40509,6 +40506,9 @@ Magic and abilities
 
 Learn all magic
 = 모든 마법 습득
+
+Raises every material (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries. Ones this slot doesn't have yet are added too.
+= 모든 재료(식물, 광석, 동물 부위, 기계 부품, 폐품)를 게임의 최대치인 99로 올립니다. 이 슬롯에 아직 없는 재료도 추가됩니다.
 
 Seeds and crops
 = 씨앗과 작물

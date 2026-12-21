@@ -4307,9 +4307,6 @@ Each custom character's level, experience, attribute points and the six attribut
 RQProfile.sav from %LOCALAPPDATA%\\RoboQuest\\Saved\\SaveGames. Wrenches, difficulty, class and statistics.
 = RQProfile.sav de %LOCALAPPDATA%\RoboQuest\Saved\SaveGames. Chaves inglesas, dificuldade, classe e estatísticas.
 
-Raises every material this slot already holds (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries.
-= Aumenta para 99, o máximo do jogo, todos os materiais que este slot já tem (plantas, minérios, partes de animais, peças de máquinas, sucata).
-
 Red orbs
 = Orbes vermelhos
 
@@ -40506,6 +40503,9 @@ Magic and abilities
 
 Learn all magic
 = Aprender todas as magias
+
+Raises every material (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries. Ones this slot doesn't have yet are added too.
+= Aumenta para 99, o máximo do jogo, todos os materiais (plantas, minérios, partes de animais, peças de máquinas, sucata). Os que este slot ainda não tem também são adicionados.
 
 Seeds and crops
 = Sementes e colheitas

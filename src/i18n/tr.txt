@@ -4307,9 +4307,6 @@ Each custom character's level, experience, attribute points and the six attribut
 RQProfile.sav from %LOCALAPPDATA%\\RoboQuest\\Saved\\SaveGames. Wrenches, difficulty, class and statistics.
 = %LOCALAPPDATA%\RoboQuest\Saved\SaveGames içindeki RQProfile.sav. Anahtarlar, zorluk, sınıf ve istatistikler.
 
-Raises every material this slot already holds (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries.
-= Bu slotun zaten sahip olduğu her malzemeyi (bitkiler, madenler, hayvan parçaları, makine parçaları, hurda) oyunun taşıdığı en yüksek değer olan 99'a yükseltir.
-
 Red orbs
 = Kırmızı küreler
 
@@ -40504,6 +40501,9 @@ Magic and abilities
 
 Learn all magic
 = Tüm büyüleri öğren
+
+Raises every material (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries. Ones this slot doesn't have yet are added too.
+= Her malzemeyi (bitkiler, madenler, hayvan parçaları, makine parçaları, hurda) oyundaki en yüksek değer olan 99'a yükseltir. Bu slotta henüz olmayanlar da eklenir.
 
 Seeds and crops
 = Tohumlar ve ürünler
