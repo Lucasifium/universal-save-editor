@@ -243,7 +243,7 @@ fn layout(d: &[u8]) -> Option<Layout<'_>> {
 
 pub fn looks(d: &[u8]) -> bool {
     let mut at = 0;
-    d.len() > 200 && varint(d, &mut at).is_some_and(|n| at as u64 + n == d.len() as u64) && layout(d).is_some_and(|l| l.part(d, "Survival").is_some())
+    d.len() > 200 && varint(d, &mut at).is_some_and(|n| n == (d.len() - at) as u64) && layout(d).is_some_and(|l| l.part(d, "Survival").is_some())
 }
 
 /// The items lying in the bag: those directly under its storage object.
@@ -270,6 +270,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     // Only the first game's items and blueprints are listed: Below Zero has its own.
     let first_game = l.parts.iter().any(|p| p.name == "InfectedMixin");
+    b.info(&["Game"], if first_game { "Subnautica" } else { "Subnautica: Below Zero" });
     let bag = l.bag(d).and_then(|(_, list)| objects(d, &list.body));
     if let Some((_, list)) = &bag {
         let owner: HashMap<&str, &Object> = list.iter().map(|o| (o.id, o)).collect();

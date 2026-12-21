@@ -443,9 +443,8 @@ fn valheim_unlocks(ui: &mut Ui, cx: &mut GameCtx) {
 pub fn subnautica(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(40, 160, 190);
     let bag = keys(cx, "/Inventory");
-    // Only the first game's blueprints are listed.
-    let title = if cx.get("/Blueprints").is_some() { "Subnautica" } else { "Subnautica: Below Zero" };
-    hero(ui, accent, title, &trf("{0} items carried", &[&bag.len()]), |ui| {
+    let title = cx.text("/Game").unwrap_or_default();
+    hero(ui, accent, &title, &trf("{0} items carried", &[&bag.len()]), |ui| {
         for k in [tx("Health"), tx("Food"), tx("Water"), tx("Oxygen")] {
             cx.tile(ui, k, &join("/Player", k), accent);
         }
@@ -473,11 +472,15 @@ pub fn subnautica(ui: &mut Ui, cx: &mut GameCtx) {
 /// What the player carries: a material can be turned into another, and free cells take new ones.
 fn subnautica_bag(ui: &mut Ui, cx: &mut GameCtx, bag: &[String]) {
     use crate::fmt::subnautica::{CELLS, EMPTY};
+    let first_game = cx.text("/Game").is_some_and(|g| g == "Subnautica");
     let cells: Vec<String> = keys(cx, "/New items").iter().map(|k| join("/New items", k)).collect();
     let (used, open): (Vec<String>, Vec<String>) = cells.iter().cloned().partition(|p| cx.text(p).is_some_and(|t| t != EMPTY));
     panel(ui, "Inventory", |ui| {
-        if let Some(first) = cells.first() {
+        let sized = cx.get("/Free cells").is_some();
+        if sized {
             ui.label(trf("{0} of {1} cells free", &[&open.len(), &CELLS]));
+        }
+        if let Some(first) = cells.first() {
             let names = cx.tree.and_then(|t| t.choices(first)).unwrap_or_default();
             let id = ui.id().with("sn_add");
             let picked = ui.data(|d| d.get_temp::<String>(id)).unwrap_or_else(|| "Titanium".into());
@@ -494,7 +497,7 @@ fn subnautica_bag(ui: &mut Ui, cx: &mut GameCtx, bag: &[String]) {
                     }
                 });
             });
-        } else if !bag.is_empty() {
+        } else if first_game && !sized {
             ui.weak(tr("Items can't be added here: the size of something you carry isn't known."));
         }
         ui.add_space(4.0);
@@ -508,7 +511,9 @@ fn subnautica_bag(ui: &mut Ui, cx: &mut GameCtx, bag: &[String]) {
                 }
             });
         });
-        ui.weak(tr("Materials and supplies can be changed into each other. Tools, equipment and anything tied to the story stay as they are."));
+        if first_game {
+            ui.weak(tr("Materials and supplies can be changed into each other. Tools, equipment and anything tied to the story stay as they are."));
+        }
     });
 }
 

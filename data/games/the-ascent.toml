@@ -1,0 +1,39 @@
+name = "The Ascent"
+tab = "Characters"
+accent = [200, 70, 120]
+kind = "The Ascent save"
+markers = ["/Characters"]
+subtitle = '''SaveProfiles.sav from %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Credits, skill points, upgrade components and skills of every character. Each skill goes up to 20. Close the game first.'''
+tiles = [
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [
+    ["Credits", "/Credits"],
+    ["Free points", "/Skill points"],
+    ["Basic components", "/Basic components"],
+    ["Advanced components", "/Advanced components"],
+    ["Superior components", "/Superior components"],
+]
+
+[[tables]]
+title = "Skills"
+path = "/Characters"
+cols = [
+    ["Critical hits", "/Critical hits"],
+    ["Weapon swap", "/Weapon swap"],
+    ["Less spread", "/Less spread"],
+    ["Nimbleness", "/Nimbleness"],
+]
+
+[[tables]]
+title = "More skills"
+path = "/Characters"
+cols = [
+    ["Evasion", "/Evasion"],
+    ["Max health", "/Max health"],
+    ["Energy", "/Energy"],
+    ["Tactical recharge", "/Tactical recharge"],
+]
