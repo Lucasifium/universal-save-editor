@@ -58,7 +58,7 @@ const MAX_COUNT: i64 = 9_999;
 fn group(kind: &str) -> (&'static str, bool) {
     match kind {
         "Usable Items" => ("Consumables", true),
-        "Smithing Materials" => ("Smithing materials", true),
+        "Smithing Materials" => ("Materials", true),
         "Projectiles" => ("Ammunition", true),
         "Tea Set" => ("Tea sets", false),
         "Key Items" => ("Key items", false),
@@ -66,7 +66,7 @@ fn group(kind: &str) -> (&'static str, bool) {
         "Soul Core" => ("Soul cores", false),
         "Accessory" => ("Accessories", false),
         k if k.starts_with("Armor") => ("Armour", false),
-        _ => ("Other items", false),
+        _ => ("Other", false),
     }
 }
 
@@ -187,7 +187,7 @@ fn slots(b: &mut Builder, d: &[u8], seen: &mut Seen, at: usize, size: usize, cou
         let n = u16::from_le_bytes([rec[4], rec[5]]);
         let (name, (grp, edit)) = match item(id) {
             Some((name, kind)) => (name.to_string(), group(kind)),
-            None => (format!("Item {:02X}{:02X}", rec[0], rec[1]), ("Other items", false)),
+            None => (format!("Item {:02X}{:02X}", rec[0], rec[1]), ("Other", false)),
         };
         let k = seen.entry((grp, name.clone())).or_default();
         *k += 1;
@@ -221,7 +221,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Attributes", n], a - HEADER, Kind::U32, 1, 9999);
     }
     for (n, a) in PROFS {
-        b.ranged(&["Proficiency experience", n], a - HEADER, Kind::U32, 0, 99_999_999);
+        b.ranged(&["Proficiency", n], a - HEADER, Kind::U32, 0, 99_999_999);
     }
     let mut seen = Seen::new();
     slots(&mut b, d, &mut seen, ITEMS_AT, ITEM_SIZE, ITEM_SLOTS);
@@ -292,7 +292,7 @@ mod tests {
         d[set..set + 4].copy_from_slice(&0xE401u32.to_le_bytes());
         d[set + 4..set + 8].copy_from_slice(&0u32.to_le_bytes());
         let mut doc = parse(&d).unwrap();
-        let p = "/Items/Smithing materials/Highest Quality Wood";
+        let p = "/Items/Materials/Highest Quality Wood";
         assert_eq!(doc.view.pointer(p).unwrap(), 12);
         assert!(!doc.editable.contains_key("/Items/Key items/Righteous Jasper"));
         let sword = doc.view.pointer("/Gear/Weapons/Wooden Sword").unwrap();

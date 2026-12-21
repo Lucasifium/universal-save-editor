@@ -530,7 +530,7 @@ pub fn mass_effect(ui: &mut Ui, cx: &mut GameCtx) {
         panel(ui, "Inventory", |ui| {
             let t = tabs(ui, "me_items", &parts);
             let base = join("/Items", &parts[t]);
-            let q = filter_box(ui, "me_items_q", tr("item name"));
+            let q = filter_box(ui, "me_items_q", tr("Type to filter…"));
             let rows: Vec<(String, String)> = match cx.get(&base) {
                 Some(Value::Object(m)) => m.keys().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).map(|k| (k.clone(), join(&base, k))).collect(),
                 _ => vec![],
@@ -671,7 +671,7 @@ pub fn xcom(ui: &mut Ui, cx: &mut GameCtx) {
             let stat = |base: &str, c: &str, i: usize| format!("{base}/{c}/aStats[{i}]");
             let area = egui::ScrollArea::both().show_list(ui, "xcom_s", 420.0, |ui| {
                 egui::Grid::new("xcom_grid").num_columns(9).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
-                    crate::widgets::header_row(ui, "xcom_s", ["Soldier", "Class", "Rank", "XP", "Kills", "HP", "Aim", "Mobility", "Will"]);
+                    crate::widgets::header_row(ui, "xcom_s", ["Soldier", "Class", "Rank", "XP", "Kills", "HP", "Aim", "Mobility", "Will"].map(crate::i18n::tr_any));
                     // The living first, then the fallen.
                     let mut order: Vec<(bool, &(String, &str, &str))> =
                         soldiers.iter().map(|x| (cx.text(&format!("{}/m_strKIAReport", x.0)).is_some_and(|r| !r.is_empty()), x)).collect();
@@ -752,7 +752,7 @@ pub fn xcom2(ui: &mut Ui, cx: &mut GameCtx) {
             let q = filter_box(ui, "xcom2_sold", tr("name or class"));
             let area = egui::ScrollArea::both().show_list(ui, "xcom2_s", 460.0, |ui| {
                 egui::Grid::new("xcom2_grid").num_columns(6 + shown.len()).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
-                    crate::widgets::header_row(ui, "xcom2_s", [if chimera { "Agent" } else { "Soldier" }, "Class", "Rank", "Kills", "Missions", "Ability points"].into_iter().chain(shown.iter().map(|s| s.as_ref())));
+                    crate::widgets::header_row(ui, "xcom2_s", [if chimera { "Agent" } else { "Soldier" }, "Class", "Rank", "Kills", "Missions", "Ability points"].into_iter().chain(shown.iter().map(|s| s.as_ref())).map(crate::i18n::tr_any));
                     for b in &soldiers {
                         let first = cx.text(&format!("{b}/First name")).unwrap_or_default();
                         let last = cx.text(&format!("{b}/Last name")).unwrap_or_default();
@@ -920,11 +920,19 @@ fn xcom2_details(ui: &mut Ui, cx: &mut GameCtx, soldiers: &[String], chimera: bo
                 for g in &gear {
                     ui.label(xcom2_slot(g["Slot"].as_str().unwrap_or_default()));
                     ui.label(template_words(g["Item"].as_str().unwrap_or_default())); // i18n-ok: a name from the save
+                    match g["tier"].as_str() {
+                        Some(label) => cx.cell(ui, &format!("{b}/Item tier/{}", crate::tree::esc(label)), 130.0),
+                        None => {
+                            ui.label("");
+                        }
+                    }
                     ui.end_row();
                 }
             }));
         }
-        ui.weak(tr("Class and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save."));
+        if !chimera {
+            ui.weak(tr("Weapons and armour with a drop-down can move to another tier. Change them in a save made at base, not during a mission. The soldier's class is shown only."));
+        }
     });
     ui.data_mut(|d| d.insert_temp(sid, pick));
 }
@@ -1195,7 +1203,7 @@ fn d2_items(ui: &mut Ui, cx: &mut GameCtx, id: &str, base: &str, items: &[Value]
     }
     let shown_places: Vec<String> = places.iter().map(|p| d2_label(p).to_string()).collect();
     let place = if places.len() > 2 { places[tabs(ui, &format!("{id}_place"), &shown_places)].clone() } else { "All".to_string() };
-    let q = filter_box(ui, id, &tr("item name"));
+    let q = filter_box(ui, id, &tr("Type to filter…"));
     let shown: Vec<usize> = (0..items.len())
         .filter(|&i| place == "All" || text(&items[i], "Where") == place)
         .filter(|&i| q.is_empty() || text(&items[i], "Name").to_lowercase().contains(&q) || text(&items[i], "Base").to_lowercase().contains(&q))
@@ -1494,7 +1502,7 @@ fn ff7r_materia(ui: &mut Ui, cx: &mut GameCtx) {
         let shown: Vec<&String> = all.iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).collect();
         let area = egui::ScrollArea::vertical().show_list(ui, "ff7r_materia_scroll", 360.0, |ui| {
             egui::Grid::new("ff7r_materia_grid").num_columns(5).striped(true).spacing([12.0, 4.0]).show(ui, |ui| {
-                crate::widgets::header_row(ui, "ff7r_materia", ["", "Level", "AP", "Equipped", ""]);
+                crate::widgets::header_row(ui, "ff7r_materia", ["", "Level", "AP", "Equipped", ""].map(crate::i18n::tr_any));
                 for m in shown {
                     let p = join("/Materia", m);
                     ui.label(m.as_str());
@@ -1930,7 +1938,7 @@ pub fn cyberpunk(ui: &mut Ui, cx: &mut GameCtx) {
         }
         let t = tabs(ui, &format!("cp_group{o}"), &present);
         let list = join(&base, &present[t]);
-        let q = filter_box(ui, "cp_items_q", tr("item name"));
+        let q = filter_box(ui, "cp_items_q", tr("Type to filter…"));
         let mut rows: Vec<(String, String)> = match cx.get(&list) {
             Some(Value::Object(m)) => m.keys().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).map(|k| (k.clone(), join(&list, k))).collect(),
             _ => vec![],
@@ -2527,7 +2535,7 @@ fn persona_items(ui: &mut Ui, cx: &mut GameCtx, base: &str, id: &str, order: &[&
             .collect();
         let t = tabs(ui, id, &names);
         let base = join(&bag, &parts[t]);
-        let q = filter_box(ui, &format!("{id}_q"), tr("item name"));
+        let q = filter_box(ui, &format!("{id}_q"), tr("Type to filter…"));
         let held = egui::Id::new((id, "held"));
         let mut only = ui.data(|d| d.get_temp::<bool>(held)).unwrap_or(false);
         if ui.checkbox(&mut only, tr("Only items you have")).changed() {

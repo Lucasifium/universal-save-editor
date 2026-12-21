@@ -387,7 +387,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 b.info(&path(&base, label), i32_at(d, st + off));
             }
         }
-        for (label, member, hi) in [("Experience", "exp", 99_999_999i64), ("Total experience", "exp_total", -1), ("Kills", "kill_count", -1)] {
+        for (label, member, hi) in [("Experience", "exp", 99_999_999i64), ("Total experience", "exp_total", -1), ("Kills", "kill_count", 999_999)] {
             if let Some((_, off, kind)) = psl.iter().find(|x| x.0 == member) {
                 if hi > 0 {
                     b.ranged(&path(&base, label), ps + off, *kind, 0, hi);

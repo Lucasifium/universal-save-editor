@@ -876,6 +876,209 @@ Pick a Persona in the empty place to add it, or None to let the last one go. The
 Nothing was saved: an unticked change can't be put back while another one stays. Untick both, or use Undo.
 = Rien n'a été enregistré : une modification décochée ne peut pas être annulée tant qu'une autre reste. Décochez les deux ou utilisez Annuler.
 
+# src/game_ui/ffpr.rs, src/formats.rs
+
+The Sims 4 save: the file grows when you save. Close the game first.
+= Sauvegarde des Sims 4 : le fichier grossit à l'enregistrement. Ferme d'abord le jeu.
+
+The only spell of its kind this character knows. Learn another one first.
+= Le seul sort de ce type que connaît ce personnage. Apprenez-en d'abord un autre.
+
+# src/game_ui: spells, armour and weapon tiers, job levels
+
+Game screen: HQ resources and soldiers (rank, kills, missions, ability points, stats including armour and shield) and, in War of the Chosen, the abilities each soldier has learned (tick to teach, untick to forget). Weapons and armour can move to another tier. The save may change size
+= Écran de jeu : ressources et soldats du QG (rang, victimes, missions, points de capacité, stats dont armure et bouclier) et, dans War of the Chosen, les capacités apprises par chaque soldat (coche pour apprendre, décoche pour oublier). Les armes et armures peuvent changer de palier. La sauvegarde peut changer de taille
+
+Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time, and owned items by name (rosary beads, prayers, relics and sword hearts can be added or taken out)
+= Écran de jeu : Tears of Atonement, santé et ferveur, fioles de bile, chaque amélioration permanente de stat, taux de complétion et temps de jeu, et les objets possédés par nom (les perles de chapelet, les prières, les reliques et les cœurs d'épée peuvent être ajoutés ou retirés)
+
+Game screen: level, experience, money, unspent points, the five attributes, skill levels, kills and deaths (stash files aren't read).
+= Écran de jeu : niveau, expérience, argent, points non dépensés, les cinq attributs, niveaux de compétences, victimes et morts (les fichiers de coffre ne sont pas lus).
+
+Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), satisfaction points, friendship and romance with other Sims, traits and job levels. The file grows when saved. Game versions 1.112 to 1.124
+= Écran du jeu : un onglet par foyer avec ses fonds et, pour chaque Sim, les besoins et niveaux de compétence (Maximiser chaque compétence, Remplir chaque besoin), les points de satisfaction, l'amitié et la romance avec les autres Sims, les traits et les niveaux d'emploi. Le fichier grossit à l'enregistrement. Versions 1.112 à 1.124 du jeu
+
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields, and the dye colour and upgrade of armour. Decrypted Switch saves of any game version. Food and key items are left alone
+= Écran de jeu : rubis, cœurs max, endurance et batterie, points de poney, quantités de matériaux (avec un bouton « Max matériaux d'artisanat » aux limites du jeu) et de flèches par nom, ainsi que la durabilité et le bonus des armes, arcs et boucliers et la teinte et l'amélioration des armures. Sauvegardes Switch déchiffrées de toute version du jeu. La nourriture et les objets clés restent intacts.
+
+Game screen: the passive tree and specialised skill trees point by point (kept within the trees' own rules), the implicit, affix and unique rolls and forging potential of every item with Max rolls buttons, and level, experience, deaths, respecs and the hardcore and masochist flags of an offline character.
+= Écran du jeu : l'arbre passif et les arbres des compétences spécialisées point par point (dans le respect des règles des arbres), les jets implicites, d'affixe et d'unique et le potentiel de forge de chaque objet avec des boutons pour maximiser les jets, ainsi que le niveau, l'expérience, les morts, les réinitialisations et les marqueurs hardcore et masochiste d'un personnage hors ligne.
+
+Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have). Satisfaction points and each pair's friendship and romance are saved back too.
+= Les fonds du foyer, les besoins et les niveaux de compétence sont réenregistrés dans les données du jeu, stockées non compressées dans le paquet (il grossit). Fermez d'abord le jeu. Les traits de personnalité d'un ado ou d'un adulte peuvent être échangés contre d'autres (ne choisissez que des traits de packs que vous possédez). Les points de satisfaction ainsi que l'amitié et la romance de chaque paire sont aussi réenregistrés.
+
+Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. A job's level stays on the career's current track or branch, and gives no promotion rewards. Skills and jobs from packs whose highest level isn't known are listed but not changed. A teen's or grown-up's personality traits can be swapped for others, one for one; pick only traits from packs you have. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first.
+= Les besoins vont de -100 à 100. Les compétences se règlent par niveau : le Sim reçoit les points auxquels ce niveau commence, sans les récompenses que le jeu donne en chemin. Le niveau d'un emploi reste dans la filière ou la branche actuelle de la carrière et ne donne pas de récompense de promotion. Les compétences et emplois des packs dont le niveau maximal n'est pas connu sont listés mais pas modifiés. Les traits de personnalité d'un ado ou d'un adulte peuvent être échangés contre d'autres, un pour un ; ne choisissez que des traits de packs que vous possédez. Les fonds vont jusqu'à 99 999 999. Les données du jeu sont stockées non compressées à l'enregistrement, le fichier grossit donc. Fermez d'abord le jeu.
+
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour can be dyed and upgraded (0 to 4); food and key items are not edited. Durability can be set up to the largest number the save holds, so keep it near the item's own maximum. Online play with an edited save can get the console banned.
+= progress.sav d'un dump Switch déchiffré ou du dossier de sauvegarde d'un émulateur (slot_00 à slot_05). Rubis, cœurs, endurance, batterie, points de poney et quantités de matériaux et de flèches. La durabilité et le bonus des armes, arcs et boucliers sont modifiables, et les armures peuvent être teintes et améliorées (de 0 à 4) ; la nourriture et les objets clés ne sont pas modifiés. La durabilité peut être réglée jusqu'au plus grand nombre que la sauvegarde peut contenir ; gardez-la proche du maximum de l'objet. Jouer en ligne avec une sauvegarde modifiée peut faire bannir la console.
+
+Tears of Atonement, current health and fervour, the upgrade levels of each stat and the flask count. Rosary beads, prayers, relics and sword hearts can be added or taken out. Bones and quest items are shown only, because owning them early can break the story.
+= Larmes d'Expiation, santé et ferveur actuelles, niveaux d'amélioration de chaque stat et nombre de fioles. Les perles de chapelet, les prières, les reliques et les cœurs d'épée peuvent être ajoutés ou retirés. Les os et les objets de quête sont seulement affichés, car les posséder trop tôt peut casser l'histoire.
+
+Learned magic and abilities, shown only.
+= Magies et capacités apprises, affichées seulement.
+
+This character already knows three spells of this level.
+= Ce personnage connaît déjà trois sorts de ce niveau.
+
+Tick a spell to learn it. A character can know three spells of each level, so untick one first when a level is full.
+= Cochez un sort pour l'apprendre. Un personnage peut connaître trois sorts par niveau : si un niveau est plein, décochez-en d'abord un.
+
+Tick a spell to learn it. Only the kinds of magic this character already uses are listed.
+= Cochez un sort pour l'apprendre. Seuls les types de magie que ce personnage utilise déjà sont listés.
+
+Weapons and armour with a drop-down can move to another tier. Change them in a save made at base, not during a mission. The soldier's class is shown only.
+= Les armes et armures dotées d'une liste déroulante peuvent changer de palier. Modifiez-les dans une sauvegarde faite à la base, pas pendant une mission. La classe du soldat est seulement affichée.
+
+Conventional
+= Conventionnel
+
+Magnetic
+= Magnétique
+
+Beam
+= Rayon
+
+Basic
+= De base
+
+Plated
+= Plaquée
+
+Powered
+= Assistée
+# src/game_ui/simple/specs/part_02.rs
+
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.
+= Un .sav dans %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher (le premier jeu). Les newbucks de l'écran de chargement changent avec les vôtres. Le jeu ramène l'énergie à votre maximum. Choisissez l'objet d'un emplacement par son nom, puis réglez la quantité. Choisissez « Empty slot » pour en vider un. Le jeu peut réduire les quantités supérieures à votre réservoir. Sur le marché des plorts, 0 correspond au plein tarif.
+
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\MonomiPark\\SlimeRancher2; the one ending in _0 is the newest of its slot. The load screen's newbucks are changed with yours. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Extra tanks and the water tank can be added but not taken away.
+= Un .sav dans %USERPROFILE%\AppData\LocalLow\MonomiPark\SlimeRancher2 ; celui qui se termine par _0 est le plus récent de son emplacement. Les newbucks de l'écran de chargement changent avec les vôtres. Choisissez l'objet d'un emplacement par son nom, puis réglez la quantité. Choisissez « Empty slot » pour en vider un. Les réservoirs supplémentaires et le réservoir d'eau peuvent être ajoutés, mais pas retirés.
+
+Refinery
+= Raffinerie
+
+Plort market
+= Marché des plorts
+
+Upgrade parts
+= Pièces d'amélioration
+
+Silos and feeders
+= Silos et distributeurs
+
+Corral upgrades
+= Améliorations des enclos
+
+Coop upgrades
+= Améliorations des poulaillers
+
+Garden upgrades
+= Améliorations des jardins
+
+Silo upgrades
+= Améliorations des silos
+
+Raises every plort and Slime Science resource in the refinery to 999, the most it holds of each.
+= Porte chaque plort et chaque ressource de science slime de la raffinerie à 999, le maximum qu'elle contient.
+
+Rainbow Coins
+= Pièces arc-en-ciel
+
+Sprinkles
+= Vermicelles
+
+Heart Module
+= Module cardiaque
+
+Regenerator
+= Régénérateur
+
+Power Injector
+= Injecteur d'énergie
+
+Tank Booster
+= Extension de réservoir
+
+Extra Tank
+= Réservoir supplémentaire
+
+Water Tank
+= Réservoir d'eau
+
+Tank Guard
+= Protection de réservoir
+
+Dash Boots
+= Bottes de course
+
+Pulse Wave
+= Onde d'impulsion
+
+Resource Harvester
+= Récolteur de ressources
+
+Golden Sureshot
+= Tir précis doré
+
+Shadow Sureshot
+= Tir précis de l'ombre
+
+Drone Archive Key
+= Clé des archives de drones
+
+High Walls
+= Hauts murs
+
+Air Net
+= Filet aérien
+
+Solar Shield
+= Écran solaire
+
+Music Box
+= Boîte à musique
+
+Vitamizer
+= Vitaminiseur
+
+Sprinkler
+= Arroseur
+
+Scareslime
+= Épouvantail à slimes
+
+Storage 2
+= Stockage 2
+
+Storage 3
+= Stockage 3
+
+Storage 4
+= Stockage 4
+
+Improved Storage Capacity
+= Capacité de stockage accrue
+
+Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, the refinery, the plort market, and the items in the vacpack and ranch storage slots
+= Écran du jeu : newbucks (la copie de l'écran de chargement suit), santé, énergie, radiation et clés slime, les améliorations du sac aspirateur, la raffinerie, le marché des plorts et les objets du sac aspirateur et des emplacements de stockage du ranch
+
+Game screen: newbucks and the other currencies, health and energy, the vacpack upgrades with their levels, upgrade parts, the refinery, the items in the vacpack and silos, and the upgrades of each corral, coop, garden and silo
+= Écran du jeu : newbucks et les autres monnaies, santé et énergie, les améliorations du sac aspirateur avec leurs niveaux, pièces d'amélioration, la raffinerie, les objets du sac aspirateur et des silos, et les améliorations de chaque enclos, poulailler, jardin et silo
+
+<date>_<slot>_<n>.sav (0 is the newest)
+= <date>_<slot>_<n>.sav (0 est la plus récente)
+
+Sets how flooded the market is with each plort to 0. Prices drop again as you sell.
+= Remet à 0 la saturation du marché pour chaque plort. Les prix baissent de nouveau quand vous vendez.
+
+Full price for all plorts
+= Plein tarif pour tous les plorts
+
+Every plort is at full price already.
+= Tous les plorts sont déjà au plein tarif.
+
 # src/game_ui/cult.rs
 
 Unknown ({0})
@@ -1079,12 +1282,6 @@ Discovered potions
 
 Discovered events
 = Événements découverts
-
-savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt, and what you own by name: rosary beads and sword hearts can be added or taken out; prayers, relics, bones and quest items are shown only, as owning them early can break the story.
-= savegame_N.save (JSON encapsulé en base64, ouvert et refermé pour vous). Larmes d'Expiation, santé et ferveur actuelles, niveaux d'amélioration de chaque stat, nombre de fioles et culpabilité, et ce que vous possédez par nom : les perles de chapelet et les cœurs d'épée peuvent être ajoutés ou retirés ; les prières, reliques, os et objets de quête sont seulement affichés, car les posséder trop tôt peut casser l'histoire.
-
-Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time, and owned items by name (rosary beads and sword hearts can be added or taken out). The save's base64 wrapping is opened and closed for you. Checked on public saves
-= Écran de jeu : Tears of Atonement, santé et ferveur, fioles de bile, chaque amélioration permanente de stat, taux de complétion et temps de jeu, et les objets possédés par nom (les perles de chapelet et les cœurs d'épée peuvent être ajoutés ou retirés). L'enveloppe base64 de la sauvegarde est ouverte et refermée pour vous. Vérifié sur des sauvegardes publiques
 
 Rosary beads
 = Perles de chapelet
@@ -7225,7 +7422,7 @@ Human players
 = Joueurs humains
 
 Humanity
-= Humanity
+= Humanité
 
 Humanity gained
 = Humanity gagnée
@@ -12337,9 +12534,6 @@ career/playerAttributes.json inside a career save slot's newest autosave folder 
 carried
 = Porté
 
-chest name or item
-= nom du coffre ou objet
-
 count
 = nombre
 
@@ -12366,12 +12560,6 @@ generalprogress.bepis in the save slot folder. Each weapon variant is 1 when own
 
 in hand
 = en main
-
-item
-= objet
-
-item name
-= nom de l'objet
 
 level {0} at {1}
 = niveau {0} à {1}
@@ -12480,9 +12668,6 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game an
 
 A .a7s save (Documents\\Anno 1800\\accounts\\<id>\\<profile>\\savegame). Coins are your company's money; the load screen's figure is changed with them. Other amounts of your company's storage are in the Tree, by GUID.
 = Une sauvegarde .a7s (Documents\Anno 1800\accounts\<id>\<profile>\savegame). Les pièces sont l'argent de votre société ; le chiffre de l'écran de chargement change avec elles. Les autres quantités du stockage de votre société sont dans l'Arbre, par GUID.
-
-A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game; Slime Rancher 2 isn't read yet). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Vacpack slots take a game item id (the list shows the name); a slot with no item or no count is emptied, and counts above your tank's size may be cut back by the game.
-= Un .sav dans %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher (le premier jeu ; Slime Rancher 2 n'est pas encore pris en charge). Les newbucks de l'écran de chargement changent avec les vôtres. L'énergie au-delà de votre maximum est ramenée par le jeu. Les emplacements du sac prennent un ID d'objet du jeu (la liste affiche le nom) ; un emplacement sans objet ou sans quantité est vidé, et le jeu peut réduire les quantités supérieures à la taille de votre réservoir.
 
 A .savegame from Saved Games\\Tyranny (a zip; its MobileObjects.save is edited, the rest is kept). Money, camping supplies, and each character's experience, attributes, skill points and skills.
 = Un .savegame de Saved Games\Tyranny (un zip ; son MobileObjects.save est modifié, le reste est conservé). L'argent, les provisions de camp et, pour chaque personnage, l'expérience, les attributs, les points de compétence et les compétences.
@@ -27611,9 +27796,6 @@ Game screen: Gold, the five strategy tomes and every officer's Health, Attack, D
 Game screen: Growth Points, Gems, each officer's health, Musou, attack, defense and speed, and the weapon attribute orbs and crafting materials you own. Checked on a public save
 = Écran de jeu : Growth Points, Gems, santé, Musou, attaque, défense et vitesse de chaque officier, ainsi que les orbes d'attribut d'arme et les matériaux d'artisanat que vous possédez. Vérifié sur une sauvegarde publique
 
-Game screen: HQ resources and soldiers (rank, kills, missions, ability points, stats including armour and shield) and, in War of the Chosen, the abilities each soldier has learned (tick to teach, untick to forget); the save may change size, and is unpacked and packed again on save.
-= Écran de jeu : ressources et soldats du QG (rang, victimes, missions, points de capacité, stats dont armure et bouclier) et, dans War of the Chosen, les capacités apprises par chaque soldat (coche pour apprendre, décoche pour oublier) ; la sauvegarde peut changer de taille et est décompressée puis recompressée à l'enregistrement.
-
 Game screen: HoloCoins and the levels of every Holo House upgrade (ATK, HP, SPD, crit, pickup range, haste, damage resistance, regen, EXP, money gain, rerolls and the rest). The save_n.dat is base64 JSON, unpacked and packed again. Checked on a public save
 = Écran de jeu : HoloCoins et niveaux de chaque amélioration de la Holo House (ATK, PV, VIT, critique, portée de ramassage, hâte, résistance aux dégâts, régénération, EXP, gain d'argent, relances et le reste). Le fichier save_n.dat est du JSON en base64, décompressé et recompressé. Vérifié sur une sauvegarde publique
 
@@ -28109,17 +28291,11 @@ Game screen: level and experience (to 40), skill points, gold (to 2 billion), mo
 Game screen: level, experience, ability points, life and energy cells, keystones, mapstones, deaths, and every skill and ability-tree upgrade to tick on or off; the load menu's copy of life and energy is kept in step. Definitive Edition and the original. Checked on a public save
 = Écran de jeu : niveau, expérience, points de capacité, cellules de vie et d'énergie, keystones, mapstones, morts, et chaque amélioration de compétence et d'arbre de capacités à cocher ou décocher ; la copie de la vie et de l'énergie du menu de chargement est tenue à jour. Definitive Edition et l'original. Vérifié sur une sauvegarde publique
 
-Game screen: the passive tree and specialised skill trees point by point (kept within the trees' own rules), the implicit, affix and unique rolls and forging potential of every item with Max rolls buttons, and level, experience, deaths, respecs and the hardcore and masochist flags of an offline character. The save's EPOCH header is kept. Items saved by the newest game versions are only shown until their layout is checked on a real save. Checked on public saves
-= Écran du jeu : l'arbre passif et les arbres des compétences spécialisées point par point (dans le respect des règles des arbres), les jets implicites, d'affixe et d'unique et le potentiel de forge de chaque objet avec des boutons pour maximiser les jets, ainsi que le niveau, l'expérience, les morts, les réinitialisations et les marqueurs hardcore et masochiste d'un personnage hors ligne. L'en-tête EPOCH de la sauvegarde est conservé. Les objets enregistrés par les versions les plus récentes du jeu sont seulement affichés tant que leur structure n'a pas été vérifiée sur une vraie sauvegarde. Vérifié sur des sauvegardes publiques
-
 Game screen: level, experience, fame, gold, unspent points, the four stats, health, mana and item stacks; scrambled again with its checksum. Saves in the older 0x40 format aren't supported.
 = Écran de jeu : niveau, expérience, renommée, or, points non dépensés, les quatre stats, santé, mana et piles d'objets ; rebrouillée avec sa somme de contrôle. Les sauvegardes de l'ancien format 0x40 ne sont pas prises en charge.
 
 Game screen: level, experience, money, crystal points, perk points, health, mana, rage and every kind of ammunition; weapons and upgrades are in the Tree. Each .bin is a zip whose text is opened and packed again for you. Checked on a public save
 = Écran de jeu : niveau, expérience, argent, points de cristal, points d'avantage, santé, mana, rage et chaque type de munitions ; les armes et améliorations sont dans l'Arbre. Chaque .bin est un zip dont le texte est ouvert et recompressé pour vous. Vérifié sur une sauvegarde publique
-
-Game screen: level, experience, money, unspent points, the five attributes and skill levels (stash files aren't read).
-= Écran de jeu : niveau, expérience, argent, points non dépensés, les cinq attributs et niveaux de compétences (les fichiers de coffre ne sont pas lus).
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Items and weapons are left as they are. Checked on public saves
 = Écran de jeu : niveau, expérience, points de compétence, argent, niveaux de compétences et munitions de chaque sauvegarde de personnage. Les objets et les armes restent tels quels. Vérifié sur des sauvegardes publiques
@@ -28283,14 +28459,8 @@ Game screen: munny, difficulty, magic levels, the ten party members' level, expe
 Game screen: name, gold, experience, play time, party members and the item, weapon and armor ids; the save's .NET BinaryFormatter data is opened and written back. Checked on public saves
 = Écran de jeu : nom, or, expérience, temps de jeu, membres du groupe et identifiants d'objets, d'armes et d'armures ; les données BinaryFormatter .NET de la sauvegarde sont ouvertes et réécrites. Vérifié sur des sauvegardes publiques
 
-Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, and the items in the vacpack's slots and the ranch's storage slots, changed in place. Checked on public saves of version 1.4; Slime Rancher 2 isn't read yet
-= Écran de jeu : newbucks (la copie de l'écran de chargement suit), santé, énergie, radiations et clés de slime, modifiés sur place. Vérifié sur des sauvegardes publiques de la version 1.4 ; Slime Rancher 2 n'est pas encore lu (les améliorations du sac aspirateur et les objets de ses emplacements et de ceux du stockage du ranch, modifiés sur place)
-
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file
 = Écran de jeu : pépites, victoires, morts et parties jouées, et chaque agent, objet, trait et étage avec son état de déblocage et son coût. Vérifié sur un fichier de déblocages public
-
-Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), satisfaction points, friendship and romance with other Sims, traits and jobs. Edits are written back into the game data, which is stored uncompressed, so the file grows. Checked on public saves from game versions 1.112 to 1.124
-= Écran du jeu : un onglet par foyer avec ses fonds et, pour chaque Sim, les besoins et niveaux de compétence (Maximiser chaque compétence, Remplir chaque besoin), les points de satisfaction, l'amitié et la romance avec les autres Sims, les traits et les emplois. Les modifications sont réécrites dans les données du jeu, stockées non compressées, le fichier grossit donc. Vérifié sur des sauvegardes publiques des versions 1.112 à 1.124 du jeu
 
 Game screen: overall score, masks, levels and weapons unlocked, the hidden puzzle's letters, and each level's rank and high score; the save's file bundle is kept as it was apart from the values you change. Checked on a public save
 = Écran de jeu : score global, masques, niveaux et armes débloqués, lettres du casse-tête caché, et rang et meilleur score de chaque niveau ; le lot de fichiers de la sauvegarde est conservé tel quel, hormis les valeurs que vous modifiez. Vérifié sur une sauvegarde publique
@@ -33519,9 +33689,6 @@ ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's
 = ManualSave_<n>__<nom>.sav et les sauvegardes automatiques de Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames (UserProfile.sav et NGPDataSaveSlot.sav sont à part). Le lustre, les crédits, les trois essences, les renseignements et la quantité de chaque réactif que vous avez. Les deux couches compressées et les deux sommes de contrôle de la sauvegarde sont refaites à l'enregistrement. Les niveaux des héros, l'amitié et les cartes ne sont pas modifiés. Fermez le jeu avant.
 
 # Tears of the Kingdom
-progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour can be dyed; food and key items are not edited. Durability can be set up to the largest number the save holds, so keep it near the item's own maximum. Online play with an edited save can get the console banned.
-= progress.sav d'un dump Switch déchiffré ou du dossier de sauvegarde d'un émulateur (slot_00 à slot_05). Rubis, cœurs, endurance, batterie, points de poney et quantités de matériaux et de flèches. La durabilité et le bonus des armes, arcs et boucliers sont modifiables, et les armures peuvent être teintes ; la nourriture et les objets clés ne sont pas modifiés. La durabilité peut être réglée jusqu'au plus grand nombre que la sauvegarde peut contenir ; gardez-la proche du maximum de l'objet. Jouer en ligne avec une sauvegarde modifiée peut faire bannir la console.
-
 Battery size
 = Taille de la batterie
 
@@ -33536,9 +33703,6 @@ Close the game or emulator first. Food, key items and the map are not edited. It
 
 progress.sav (one per slot folder, with caption.sav and the screenshot)
 = progress.sav (un par dossier d'emplacement, avec caption.sav et la capture d'écran)
-
-Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields, and the dye colour of armour. Decrypted Switch saves of any game version. Food and key items are left alone. Checked on a public save
-= Écran de jeu : rubis, cœurs max, endurance et batterie, points de poney, quantités de matériaux (avec un bouton « Max matériaux d'artisanat » aux limites du jeu) et de flèches par nom, ainsi que la durabilité et le bonus des armes, arcs et boucliers et la teinte des armures. Sauvegardes Switch déchiffrées de toute version du jeu. La nourriture et les objets clés restent intacts. Vérifié sur une sauvegarde publique
 
 # The Minish Cap
 An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
@@ -36732,9 +36896,6 @@ Hatchet
 Onmyo magic
 = Magie onmyo
 
-Proficiency experience
-= Expérience de maîtrise
-
 Samurai
 = Samouraï
 
@@ -37896,12 +38057,6 @@ Young adult
 {0} (level {1})
 = {0} (niveau {1})
 
-Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have); jobs are shown but not changed. Satisfaction points and each pair's friendship and romance are saved back too.
-= Les fonds du foyer, les besoins et les niveaux de compétence sont réenregistrés dans les données du jeu, stockées non compressées dans le paquet (il grossit). Fermez d'abord le jeu. Les traits de personnalité d'un ado ou d'un adulte peuvent être échangés contre d'autres (ne choisissez que des traits de packs que vous possédez) ; les emplois sont affichés mais pas modifiés. Les points de satisfaction ainsi que l'amitié et la romance de chaque paire sont aussi réenregistrés.
-
-Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and jobs are shown only. A teen's or grown-up's personality traits can be swapped for others, one for one; pick only traits from packs you have. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first.
-= Les besoins vont de -100 à 100. Les compétences se règlent par niveau : le Sim reçoit les points auxquels ce niveau commence, sans les récompenses que le jeu donne en chemin. Les compétences des packs dont le niveau maximal n'est pas connu sont listées mais pas modifiées, et les emplois sont seulement affichés. Les traits de personnalité d'un ado ou d'un adulte peuvent être échangés contre d'autres, un pour un ; ne choisissez que des traits de packs que vous possédez. Les fonds vont jusqu'à 99 999 999. Les données du jeu sont stockées non compressées à l'enregistrement, le fichier grossit donc. Fermez d'abord le jeu.
-
 Persona
 = Persona
 
@@ -38261,9 +38416,6 @@ Vacpack slots
 
 Ranch storage slots
 = Emplacements de stockage du ranch
-
-Item id
-= ID d'objet
 
 Skill cards
 = Cartes de compétence
@@ -38861,9 +39013,6 @@ Nothing found. Try fewer letters, or a short name such as bg3 or ff7.
 {0} ({1}) save: decrypted with the codes from its Apollo patch file, and packed again the same way when you save.
 = Sauvegarde {0} ({1}) : déchiffrée avec les codes de son fichier de patchs Apollo, et recompressée de la même façon à l'enregistrement.
 
-The Sims 4 save: households, their funds and each Sim's needs, skills, traits and jobs are shown; funds, needs and skill levels are written back into the game data, which is stored uncompressed (the file grows). Close the game first.
-= Sauvegarde des Sims 4 : les foyers, leur argent et les besoins, compétences, traits et emplois de chaque Sim sont affichés ; l'argent, les besoins et les niveaux de compétence sont réécrits dans les données du jeu, stockées sans compression (le fichier grossit). Ferme d'abord le jeu.
-
 The Sims 3 save: households, funds, Sims, lifetime reward points and skills are shown; the game data is stored uncompressed when you save (the file grows). Close the game first.
 = Sauvegarde des Sims 3 : foyers, argent, Sims, points de récompense à vie et compétences sont affichés ; les données du jeu sont stockées sans compression à l'enregistrement (le fichier grossit). Ferme d'abord le jeu.
 
@@ -39394,9 +39543,6 @@ World's game mode
 = Mode de jeu du monde
 
 # data/games/nioh-2.toml (items)
-Smithing materials
-= Matériaux de forge
-
 Soul cores
 = Noyaux d'âme
 
@@ -39676,9 +39822,6 @@ Agent details
 Agent:
 = Agent :
 
-Class and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save.
-= La classe et l'équipement sont seulement affichés, pas modifiés : le jeu les stocke sous forme de listes que cet éditeur ne peut pas agrandir sans risquer la sauvegarde.
-
 Learned
 = Apprise
 
@@ -39799,9 +39942,6 @@ No needs found.
 Need
 = Besoin
 
-From 0 (empty) to 1 (full).
-= De 0 (vide) à 1 (plein).
-
 Health conditions
 = États de santé
 
@@ -39890,9 +40030,6 @@ A spell at 100 % is learned. Learn all magic sets every spell this character has
 Skill level is each spell's experience as the game keeps it.
 = Le niveau de compétence est l'expérience de chaque sort telle que le jeu la garde.
 
-Learned magic and abilities, read from the save. Adding new ones isn't offered yet.
-= Magie et capacités apprises, lues dans la sauvegarde. Ajouter de nouvelles n'est pas encore proposé.
-
 # src/game_ui/nioh2.rs
 
 Familiarity
@@ -39900,9 +40037,6 @@ Familiarity
 
 Gear ({0})
 = Équipement ({0})
-
-a name or an effect
-= un nom ou un effet
 
 # src/fmt/totk.rs
 Shields
@@ -40019,12 +40153,6 @@ Max rolls
 
 Node
 = Nœud
-
-Items saved by newer game versions are only shown: their layout hasn't been checked against a real save yet.
-= Les objets enregistrés par des versions plus récentes du jeu sont seulement affichés : leur structure n'a pas encore été vérifiée sur une vraie sauvegarde.
-
-This item was saved by a newer game version whose item layout hasn't been checked against a real save, so it is only shown.
-= Cet objet a été enregistré par une version plus récente du jeu dont la structure des objets n'a pas encore été vérifiée sur une vraie sauvegarde ; il est donc seulement affiché.
 
 Nothing to change on this item.
 = Rien à modifier sur cet objet.
@@ -40964,3 +41092,48 @@ This save ({0} MB) is too big to open as a tree in the browser version, so it is
 
 it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
 = il est trop gros pour la version navigateur ({0} Mo, pour un maximum de {1} Mo). Utilisez l'application de bureau pour celui-ci.
+
+From 0% (empty) to 100% (full).
+= De 0 % (vide) à 100 % (plein).
+
+Grade (0-4)
+= Grade (0-4)
+
+Move {0}
+= Capacité {0}
+
+Under construction
+= En construction
+
+Level comes from experience ({0} for level 99).
+= Le niveau découle de l'expérience ({0} pour le niveau 99).
+
+Drinking
+= Boisson
+
+Reading
+= Lecture
+
+Horsemanship
+= Équitation
+
+Pickpocketing
+= Vol à la tire
+
+Mace
+= Masse
+
+{0} by enemies
+= {0} par des ennemis
+
+{0} by players
+= {0} par des joueurs
+
+Backpack slots
+= Emplacements du sac
+
+House upgrades
+= Améliorations de la maison
+
+Deepest mine level
+= Niveau le plus profond de la mine

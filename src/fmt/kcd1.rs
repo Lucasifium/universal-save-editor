@@ -11,6 +11,7 @@
 //! follow the game's skill table. Stats top out at 6,650 instead, which that table doesn't
 //! explain, so stats are only shown.
 
+use crate::i18n::tx;
 use super::fields::{Builder, Checksum, Kind};
 use super::kcd2::{only, records, u16_at, u32_at};
 use crate::tree::TreeDoc;
@@ -25,25 +26,25 @@ const SCALE_SHIFT: u32 = 7;
 
 /// Skill ids of the game's skill table and the names the game shows for them.
 const SKILLS: [(u32, &str); 17] = [
-    (0, "Stealth"),
-    (1, "Horsemanship"),
-    (2, "Warfare"),
-    (4, "Lockpicking"),
-    (5, "Pickpocketing"),
-    (6, "Alchemy"),
-    (8, "Maintenance"),
-    (13, "Drinking"),
-    (14, "Hunter"),
-    (15, "Defence"),
-    (16, "Sword"),
-    (17, "Axe"),
-    (18, "Bow"),
-    (21, "Mace"),
-    (24, "Unarmed"),
-    (25, "Herbalism"),
-    (26, "Reading"),
+    (0, tx("Stealth")),
+    (1, tx("Horsemanship")),
+    (2, tx("Warfare")),
+    (4, tx("Lockpicking")),
+    (5, tx("Pickpocketing")),
+    (6, tx("Alchemy")),
+    (8, tx("Maintenance")),
+    (13, tx("Drinking")),
+    (14, tx("Hunter")),
+    (15, tx("Defence")),
+    (16, tx("Sword")),
+    (17, tx("Axe")),
+    (18, tx("Bow")),
+    (21, tx("Mace")),
+    (24, tx("Unarmed")),
+    (25, tx("Herbalism")),
+    (26, tx("Reading")),
 ];
-const STATS: [(u32, &str); 4] = [(0, "Strength"), (1, "Agility"), (2, "Vitality"), (3, "Speech")];
+const STATS: [(u32, &str); 4] = [(0, tx("Strength")), (1, tx("Agility")), (2, tx("Vitality")), (3, tx("Speech"))];
 
 fn needed(level: u32) -> u32 {
     BASE * level + DIFF * level * (level + 1) / 2
