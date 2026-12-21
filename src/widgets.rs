@@ -568,7 +568,7 @@ fn hover_extra(opts: &EditOpts, ptr: &str, v: &Value) -> Option<String> {
         lines.push(trf("Original value: {0}", &[&display(orig)]));
     }
     if let Some(note) = opts.kind.and_then(|k| crate::risks::note(k, ptr)) {
-        lines.push(trf("Note: {0}", &[&note]));
+        lines.push(trf("Note: {0}", &[&crate::i18n::tr_any(note)]));
     }
     (!lines.is_empty()).then(|| lines.join("\n"))
 }

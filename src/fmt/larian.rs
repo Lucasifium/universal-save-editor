@@ -448,15 +448,15 @@ fn bg3(plain: &[u8], archive: &[u8], pkg: &lspk::Package) -> Option<TreeDoc> {
         _ => 0,
     };
     let note = if flags > 0 {
-        "Baldur's Gate 3: gold and stack sizes of what each companion carries, and the story's flags by name. \
-         A flag changed here is also changed in the story script's own list when the save is written."
+        crate::i18n::tx("Baldur's Gate 3: gold and stack sizes of what each companion carries, and the story's flags by name. \
+         A flag changed here is also changed in the story script's own list when the save is written.")
     } else if carried && sheet {
-        "Baldur's Gate 3: ability scores, hit points, gold and stack sizes of what each companion carries, from the save's entity store."
+        crate::i18n::tx("Baldur's Gate 3: ability scores, hit points, gold and stack sizes of what each companion carries, from the save's entity store.")
     } else if carried {
         "Baldur's Gate 3: gold and stack sizes of what each companion carries, from the save's entity store. \
          Ability scores and hit points aren't readable in this save."
     } else {
-        "Baldur's Gate 3: the party summary is shown read-only."
+        crate::i18n::tx("Baldur's Gate 3: the party summary is shown read-only.")
     };
     Some(b.finish_with(BG3, Checksum::None, Some(bg3_add_post)).with_note(note))
 }

@@ -10,6 +10,7 @@
 //! (Dark Souls III / Elden Ring souls next to the name), alfizari's Dark Souls II and
 //! Sekiro editors (stat offsets). Items are in `sekiro_inv` and `er_inv`.
 
+use crate::i18n::{tr_any, tx};
 use super::{ds1_inv, ds2_inv, ds3_inv, er_inv, sekiro_inv};
 
 /// A game's item lists (their leaves come after the numeric fields).
@@ -542,7 +543,6 @@ fn parse_er(d: &[u8]) -> Result<TreeDoc, String> {
     let attrs: Vec<usize> = ER_ATTRS.iter().enumerate().map(|(i, a)| b.num("Attributes", a, &[base + i * 4], 4, ATTR, "Attributes")).collect();
     pools(&mut b, &[("HP", base - 0x2C), ("FP", base - 0x20), ("Stamina", base - 0x10)]);
     b.inv = er_inv::build(d, base, b.fields.len(), &mut b.root, &mut b.editable).map(Inventory::EldenRing);
-    use crate::i18n::{tr_any, tx};
     // Shown as one note, each sentence group in the player's language.
     let mut note = vec![];
     if b.inv.is_some() {
@@ -568,17 +568,15 @@ fn parse_ds3(d: &[u8]) -> Result<TreeDoc, String> {
     let attrs: Vec<usize> = DS3_ATTRS.iter().map(|(a, o)| b.num("Attributes", a, &[base + o], 4, ATTR, "Attributes")).collect();
     pools(&mut b, &[("HP", base - 0x2C), ("FP", base - 0x20), ("Stamina", base - 0x10)]);
     b.inv = ds3_inv::build(d, base, b.fields.len(), &mut b.root, &mut b.editable).map(Inventory::DarkSouls3);
-    let items = if b.inv.is_some() {
-        "Items, Storage, Weapons, Armor and Rings list what you have: change an item or its quantity (99 carried, 600 stored), \
-         a weapon's level and infusion, or pick something for one of the empty slots at the end to add it. "
-    } else {
-        ""
-    };
-    let note = format!(
-        "{items}Soul level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. \
+    let mut note = vec![];
+    if b.inv.is_some() {
+        note.push(tx("Items, Storage, Weapons, Armor and Rings list what you have: change an item or its quantity (99 carried, 600 stored), \
+         a weapon's level and infusion, or pick something for one of the empty slots at the end to add it."));
+    }
+    note.push(tx("Soul level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. \
          The load screen keeps showing the old level until you save in-game. Close the game before saving. \
-         Use Tools \u{203A} Open another file in this archive to pick another character slot."
-    );
+         Use Tools \u{203A} Open another file in this archive to pick another character slot."));
+    let note = note.into_iter().map(tr_any).collect::<Vec<_>>().join(" ");
     Ok(b.finish(Game::DarkSouls3, Some(("Character", "Soul level", 89)), attrs, &note))
 }
 
@@ -657,17 +655,15 @@ fn parse_sekiro(d: &[u8]) -> Result<TreeDoc, String> {
     b.show("Skills", "Skill points earned", b.read(o + 0x13C, 4));
     b.show("Skills", "Total experience", b.read(o + 0x140, 4));
     b.inv = sekiro_inv::build(d, b.fields.len(), &mut b.root, &mut b.editable).map(Inventory::Sekiro);
-    let items = if b.inv.is_some() {
-        "Items, Key items and Storage list what you have: change an item or its quantity, or pick an item for an empty slot to add it. \
+    let mut note = vec![];
+    if b.inv.is_some() {
+        note.push(tx("Items, Key items and Storage list what you have: change an item or its quantity, or pick an item for an empty slot to add it. \
          The game caps what you carry at each item's limit and keeps the rest in Storage. \
-         Key items belong in Key items. "
-    } else {
-        ""
-    };
-    let note = format!(
-        "{items}Vitality and Posture are the bars' sizes (Prayer Beads and Gourd Seeds raise them in the game). \
-         Close the game before saving. Use Tools \u{203A} Open another file in this archive to pick another save slot."
-    );
+         Key items belong in Key items."));
+    }
+    note.push(tx("Vitality and Posture are the bars' sizes (Prayer Beads and Gourd Seeds raise them in the game). \
+         Close the game before saving. Use Tools \u{203A} Open another file in this archive to pick another save slot."));
+    let note = note.into_iter().map(tr_any).collect::<Vec<_>>().join(" ");
     Ok(b.finish(Game::Sekiro, None, vec![], &note))
 }
 
