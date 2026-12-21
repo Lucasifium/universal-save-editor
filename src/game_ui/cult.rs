@@ -204,27 +204,27 @@ fn amount_of(root: &Value, id: i64) -> Option<i64> {
 
 const FOLLOWERS: &str = "/Followers";
 
-/// A follower's values: label, the two names the field goes by (packed save, JSON save), and
+/// A follower's values: label, where the field is (packed save, JSON save), and
 /// its lowest and highest value.
 fn fields() -> [(&'static str, [&'static str; 2], f64, f64); 11] {
     [
-        (tr("Level"), ["XPLevel", "XPLevel"], 1.0, 999.0),
-        (tr("Loyalty"), ["Adoration", "Adoration"], 0.0, 100.0),
-        (tr("Age"), ["Age", "Age"], 0.0, 9999.0),
-        (tr("Life expectancy"), ["LifeExpectancy", "LifeExpectancy"], 1.0, 9999.0),
-        (tr("Happiness"), ["_happiness", "Happiness"], 0.0, 100.0),
-        (tr("Food"), ["_satiation", "Satiation"], 0.0, 100.0),
-        (tr("Rest"), ["_rest", "Rest"], 0.0, 100.0),
-        (tr("Illness"), ["_illness", "Illness"], 0.0, 100.0),
-        (tr("Exhaustion"), ["_exhaustion", "Exhaustion"], 0.0, 100.0),
-        (tr("Starvation"), ["_starvation", "Starvation"], 0.0, 100.0),
-        (tr("Dissent"), ["_dissent", "Dissent"], 0.0, 100.0),
+        (tr("Level"), ["/XPLevel", "/XPLevel"], 1.0, 999.0),
+        (tr("Loyalty"), ["/Adoration", "/Adoration"], 0.0, 100.0),
+        (tr("Age"), ["/Age", "/Age"], 0.0, 9999.0),
+        (tr("Life expectancy"), ["/LifeExpectancy", "/LifeExpectancy"], 1.0, 9999.0),
+        (tr("Happiness"), ["/_happiness", "/Happiness"], 0.0, 100.0),
+        (tr("Food"), ["/_satiation", "/Satiation"], 0.0, 100.0),
+        (tr("Rest"), ["/_rest", "/Rest"], 0.0, 100.0),
+        (tr("Illness"), ["/_illness", "/Illness"], 0.0, 100.0),
+        (tr("Exhaustion"), ["/_exhaustion", "/Exhaustion"], 0.0, 100.0),
+        (tr("Starvation"), ["/_starvation", "/Starvation"], 0.0, 100.0),
+        (tr("Dissent"), ["/_dissent", "/Dissent"], 0.0, 100.0),
     ]
 }
 
 /// The field's pointer under whichever name this save has it.
 fn field(cx: &GameCtx, who: &str, names: [&str; 2]) -> Option<String> {
-    names.iter().map(|n| format!("{who}/{n}")).find(|p| cx.get(p).is_some_and(|v| !v.is_null()))
+    names.iter().map(|n| format!("{who}{n}")).find(|p| cx.get(p).is_some_and(|v| !v.is_null()))
 }
 
 /// Raises or empties one value of every follower; true when there was something to change.
@@ -247,8 +247,8 @@ fn set_all(cx: &mut GameCtx, values: &[([&str; 2], f64)], act: bool) -> bool {
 }
 
 const CARED_FOR: [([&str; 2], f64); 5] =
-    [(["_satiation", "Satiation"], 100.0), (["_rest", "Rest"], 100.0), (["_illness", "Illness"], 0.0), (["_exhaustion", "Exhaustion"], 0.0), (["_starvation", "Starvation"], 0.0)];
-const LOYAL: [([&str; 2], f64); 1] = [(["Adoration", "Adoration"], 100.0)];
+    [(["/_satiation", "/Satiation"], 100.0), (["/_rest", "/Rest"], 100.0), (["/_illness", "/Illness"], 0.0), (["/_exhaustion", "/Exhaustion"], 0.0), (["/_starvation", "/Starvation"], 0.0)];
+const LOYAL: [([&str; 2], f64); 1] = [(["/Adoration", "/Adoration"], 100.0)];
 
 fn followers(ui: &mut Ui, cx: &mut GameCtx) {
     let n = cx.get(FOLLOWERS).and_then(Value::as_array).map_or(0, Vec::len);
@@ -257,7 +257,7 @@ fn followers(ui: &mut Ui, cx: &mut GameCtx) {
     }
     let names: Vec<String> = (0..n)
         .map(|i| {
-            let p = field(cx, &format!("{FOLLOWERS}/{i}"), ["_name", "Name"]);
+            let p = field(cx, &format!("{FOLLOWERS}/{i}"), ["/_name", "/Name"]);
             p.and_then(|p| cx.text(&p)).filter(|t| !t.trim().is_empty()).unwrap_or_else(|| format!("#{}", i + 1))
         })
         .collect();
@@ -273,7 +273,7 @@ fn followers(ui: &mut Ui, cx: &mut GameCtx) {
         if cx.modified(&who) {
             note_edited(ui);
         }
-        let name = field(cx, &who, ["_name", "Name"]);
+        let name = field(cx, &who, ["/_name", "/Name"]);
         let rows: Vec<(&str, String, f64, f64)> = fields().into_iter().filter_map(|(l, names, lo, hi)| Some((l, field(cx, &who, names)?, lo, hi))).collect();
         row_columns(ui, 340.0, rows.len() + usize::from(name.is_some()), |ui, range, col| {
             egui::Grid::new(("cult_follower_grid", col)).num_columns(2).spacing([14.0, 5.0]).show(ui, |ui| {
@@ -362,15 +362,17 @@ fn declare(cx: &mut GameCtx, on: &[&Thing], off: &[&Thing]) {
     }
 }
 
+static STEPS: [&str; 4] = ["I", "II", "III", "IV"];
+
 fn doctrines(ui: &mut Ui, cx: &mut GameCtx) {
     let (Some(have), Some(_), Some(_)) = (ids(cx.get(DECLARED)), ids(cx.get(UPGRADES)), ids(cx.get(CULT_TRAITS))) else { return };
     let groups = [
-        ("WorkAndWorship", tr("Work and Worship")),
-        ("Possession", tr("Possessions")),
-        ("Food", tr("Sustenance")),
-        ("Afterlife", tr("Afterlife")),
-        ("LawAndOrder", tr("Law and Order")),
-        ("Pleasure", tr("Sins")),
+        ("/WorkAndWorship", tr("Work and Worship")),
+        ("/Possession", tr("Possessions")),
+        ("/Food", tr("Sustenance")),
+        ("/Afterlife", tr("Afterlife")),
+        ("/LawAndOrder", tr("Law and Order")),
+        ("/Pleasure", tr("Sins")),
     ];
     let both = tr("Both");
     panel(ui, tr("Declared doctrines"), |ui| {
@@ -383,11 +385,11 @@ fn doctrines(ui: &mut Ui, cx: &mut GameCtx) {
                 for (key, title) in &groups[range] {
                     ui.label(RichText::new(*title).strong()); // i18n-ok: already translated
                     ui.end_row();
-                    for (step, label) in [("1", "I"), ("2", "II"), ("3", "III"), ("4", "IV")] {
-                        let pair: Vec<&Thing> = things("doctrine").filter(|t| t.more[0] == *key && t.more[1] == step).collect();
+                    for (label, step) in STEPS.iter().zip(["1", "2", "3", "4"]) {
+                        let pair: Vec<&Thing> = things("doctrine").filter(|t| t.more[0] == &key[1..] && t.more[1] == step).collect();
                         let [a, b] = pair[..] else { continue };
                         let on = |t: &Thing| have.iter().any(|h| h == t.id);
-                        ui.label(label); // i18n-ok: a Roman numeral, as the game numbers them
+                        ui.label(*label); // i18n-ok: a Roman numeral, as the game numbers them
                         let current = match (on(a), on(b)) {
                             (true, true) => both,
                             (true, false) => a.name,
@@ -433,7 +435,7 @@ fn in_use(cx: &GameCtx, kind: &str) -> Vec<String> {
         "outfit" => {
             out.extend(ids(cx.get("/ClothingAssigned")).unwrap_or_default());
             for f in cx.get(FOLLOWERS).and_then(Value::as_array).into_iter().flatten() {
-                out.extend(f.get("Clothing").and_then(Value::as_i64).map(|n| n.to_string()));
+                out.extend(f.pointer("/Clothing").and_then(Value::as_i64).map(|n| n.to_string()));
             }
         }
         _ => {}
