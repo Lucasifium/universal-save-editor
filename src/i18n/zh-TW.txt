@@ -8371,7 +8371,7 @@ In a cage on the ship
 = 船上的籠子裡
 
 In a pipe near Clanker
-= Clanker 附近的管道里
+= Clanker 附近的管道裡
 
 In storage
 = 倉庫中
@@ -11217,7 +11217,7 @@ Skills: points added
 = 技能：已加點數
 
 Slab revolvers
-= Slab revolvers
+= Slab左輪手槍
 
 Sleaze
 = Sleaze
@@ -13440,7 +13440,7 @@ A-Class License
 = A-Class License
 
 A-Class License final test
-= A-Class License final test
+= A級執照最終考試
 
 Advanced Techniques
 = Advanced Techniques
@@ -13455,7 +13455,7 @@ All-night II
 = All-night II
 
 Autumn Ring time trial
-= Autumn Ring time trial
+= Autumn Ring：計時賽
 
 Autumn Ring-Mini
 = Autumn Ring-Mini
@@ -13464,43 +13464,43 @@ B-Class License
 = B-Class License
 
 B-Class License final test
-= B-Class License final test
+= B級執照最終考試
 
 Basics of cornering 1
-= Basics of cornering 1
+= 過彎基礎1
 
 Basics of cornering 2
-= Basics of cornering 2
+= 過彎基礎2
 
 Basics of cornering 3
-= Basics of cornering 3
+= 過彎基礎3
 
 Basics of multiple cornering 1
-= Basics of multiple cornering 1
+= 連續過彎基礎1
 
 Basics of multiple cornering 2
-= Basics of multiple cornering 2
+= 連續過彎基礎2
 
 Boulder Dash gem
-= Boulder Dash gem
+= Boulder Dash：寶石
 
 Boulders gem
-= Boulders gem
+= Boulders：寶石
 
 Castle Machinery gem
-= Castle Machinery gem
+= Castle Machinery：寶石
 
 Clubman Cup
 = Clubman Cup
 
 Cortex Power gem
-= Cortex Power gem
+= Cortex Power：寶石
 
 Deep Forest
 = Deep Forest
 
 Deep Forest time trial
-= Deep Forest time trial
+= Deep Forest：計時賽
 
 FF Cars
 = FF Cars
@@ -13509,10 +13509,10 @@ FR Cars
 = FR Cars
 
 Fumbling in the Dark gem
-= Fumbling in the Dark gem
+= Fumbling in the Dark：寶石
 
 Fumbling in the Dark key
-= Fumbling in the Dark key
+= Fumbling in the Dark：鑰匙
 
 GT Cup
 = GT Cup
@@ -13524,7 +13524,7 @@ GT World Cup
 = GT World Cup
 
 Generator Room gem
-= Generator Room gem
+= Generator Room：寶石
 
 Grand Valley
 = Grand Valley
@@ -13533,7 +13533,7 @@ Grand Valley East
 = Grand Valley East
 
 Grand Valley time trial
-= Grand Valley time trial
+= Grand Valley：計時賽
 
 Gravity
 = Gravity
@@ -13548,31 +13548,31 @@ Handling Multiple Corners 3
 = Handling Multiple Corners 3
 
 Heavy Machinery gem
-= Heavy Machinery gem
+= Heavy Machinery：寶石
 
 High Speed Ring
 = High Speed Ring
 
 High Speed Ring time trial
-= High Speed Ring time trial
+= High Speed Ring：計時賽
 
 Hog Wild gem
-= Hog Wild gem
+= Hog Wild：寶石
 
 IA-Class License
 = IA-Class License
 
 IA-Class License final test
-= IA-Class License final test
+= IA級執照最終考試
 
 Jaws of Darkness gem
-= Jaws of Darkness gem
+= Jaws of Darkness：寶石
 
 Jungle Rollers gem
-= Jungle Rollers gem
+= Jungle Rollers：寶石
 
 Lights Out gem
-= Lights Out gem
+= Lights Out：寶石
 
 Lightweight Cars
 = Lightweight Cars
@@ -13581,10 +13581,10 @@ Megaspeed
 = Megaspeed
 
 N. Sanity Beach gem
-= N. Sanity Beach gem
+= N. Sanity Beach：寶石
 
 Native Fortress gem
-= Native Fortress gem
+= Native Fortress：寶石
 
 Normal Cars
 = Normal Cars
@@ -13599,19 +13599,19 @@ Practical Cornering 3
 = Practical Cornering 3
 
 Road to Nowhere gem
-= Road to Nowhere gem
+= Road to Nowhere：寶石
 
 Rolling Stones gem
-= Rolling Stones gem
+= Rolling Stones：寶石
 
 SS Route 11 time trial
-= SS Route 11 time trial
+= SS Route 11：計時賽
 
 SS Route 5 time trial
-= SS Route 5 time trial
+= SS Route 5：計時賽
 
 Slippery Climb gem
-= Slippery Climb gem
+= Slippery Climb：寶石
 
 Special Event
 = Special Event
@@ -13620,10 +13620,10 @@ Spot Race
 = Spot Race
 
 Starting and stopping 1
-= Starting and stopping 1
+= 起步與停車1
 
 Starting and stopping 2
-= Starting and stopping 2
+= 起步與停車2
 
 Stop
 = Stop
@@ -13632,31 +13632,31 @@ Sunday Cup
 = Sunday Cup
 
 Sunset Vista gem
-= Sunset Vista gem
+= Sunset Vista：寶石
 
 Temple Ruins gem
-= Temple Ruins gem
+= Temple Ruins：寶石
 
 The Great Gate gem
-= The Great Gate gem
+= The Great Gate：寶石
 
 The High Road gem
-= The High Road gem
+= The High Road：寶石
 
 The Lab gem
-= The Lab gem
+= The Lab：寶石
 
 The Lost City gem
-= The Lost City gem
+= The Lost City：寶石
 
 Toxic Waste gem
-= Toxic Waste gem
+= Toxic Waste：寶石
 
 Trial Mountain
 = Trial Mountain
 
 Trial Mountain time trial
-= Trial Mountain time trial
+= Trial Mountain：計時賽
 
 Tuned Cars
 = Tuned Cars
@@ -13671,16 +13671,16 @@ US v Japan
 = US v Japan
 
 Up the Creek gem
-= Up the Creek gem
+= Up the Creek：寶石
 
 Upstream gem
-= Upstream gem
+= Upstream：寶石
 
 Whole Dog gem
-= Whole Dog gem
+= Whole Dog：寶石
 
 Whole Dog key
-= Whole Dog key
+= Whole Dog：鑰匙
 
 <id>-<n>-CharacterData.sav in %LOCALAPPDATA%\\Frontiers\\Saved\\SaveGames. The save is an Unreal file holding the whole character as JSON text; it is opened and written back as that string. Close the game first.
 = %LOCALAPPDATA%\Frontiers\Saved\SaveGames 中的 <id>-<n>-CharacterData.sav。該存檔是以JSON文字儲存整個角色的Unreal檔案，會作為該字串開啟並寫回。請先關閉遊戲。
@@ -15266,7 +15266,7 @@ Lumafly Lantern
 = Lumafly Lantern
 
 Lumina from Colours of Lumina
-= Lumina from Colours of Lumina
+= 來自光明之色的光明
 
 Lump of Fat Wax
 = Lump of Fat Wax
@@ -15464,7 +15464,7 @@ NPCs
 = NPC
 
 Nail arts
-= Nail arts
+= 骨釘技藝
 
 Nailmaster's Glory
 = Nailmaster's Glory
@@ -16001,7 +16001,7 @@ Silk hearts
 = Silk hearts
 
 Silk spool
-= Silk spool
+= 絲軸
 
 Silver
 = 銀
@@ -16145,7 +16145,7 @@ Spirit Emblem capacity
 = Spirit Emblem 容量
 
 Spool fragments
-= Spool fragments
+= 絲軸碎片
 
 Spore Shroom
 = Spore Shroom
@@ -18776,13 +18776,13 @@ solid
 = 09 Sue Pea
 
 10 Blue Coins exchanged
-= 10 Blue Coins exchanged
+= 已兌換10枚藍金幣
 
 10 The Floating Whirlindas
 = 10 The Floating Whirlindas
 
 100 Blue Coins exchanged
-= 100 Blue Coins exchanged
+= 已兌換100枚藍金幣
 
 100 Coins
 = 100 Coins
@@ -18791,142 +18791,142 @@ solid
 = 11 Mr. Luggs
 
 110 Blue Coins exchanged
-= 110 Blue Coins exchanged
+= 已兌換110枚藍金幣
 
 12 Jarvis
 = 12 Jarvis
 
 120 Blue Coins exchanged
-= 120 Blue Coins exchanged
+= 已兌換120枚藍金幣
 
 13 Spooky
 = 13 Spooky
 
 130 Blue Coins exchanged
-= 130 Blue Coins exchanged
+= 已兌換130枚藍金幣
 
 14 Henry and Orville
 = 14 Henry and Orville
 
 140 Blue Coins exchanged
-= 140 Blue Coins exchanged
+= 已兌換140枚藍金幣
 
 15 Clockwork Soldiers
 = 15 Clockwork Soldiers
 
 150 Blue Coins exchanged
-= 150 Blue Coins exchanged
+= 已兌換150枚藍金幣
 
 16 Biff Atlas
 = 16 Biff Atlas
 
 160 Blue Coins exchanged
-= 160 Blue Coins exchanged
+= 已兌換160枚藍金幣
 
 17 Slim Bankshot
 = 17 Slim Bankshot
 
 170 Blue Coins exchanged
-= 170 Blue Coins exchanged
+= 已兌換170枚藍金幣
 
 18 Sir Weston
 = 18 Sir Weston
 
 180 Blue Coins exchanged
-= 180 Blue Coins exchanged
+= 已兌換180枚藍金幣
 
 19 Bogmire
 = 19 Bogmire
 
 190 Blue Coins exchanged
-= 190 Blue Coins exchanged
+= 已兌換190枚藍金幣
 
 20 Blue Coins exchanged
-= 20 Blue Coins exchanged
+= 已兌換20枚藍金幣
 
 20 Uncle Grimmly
 = 20 Uncle Grimmly
 
 200 Blue Coins exchanged
-= 200 Blue Coins exchanged
+= 已兌換200枚藍金幣
 
 21 Vincent Van Gore
 = 21 Vincent Van Gore
 
 210 Blue Coins exchanged
-= 210 Blue Coins exchanged
+= 已兌換210枚藍金幣
 
 22 Boolossus
 = 22 Boolossus
 
 220 Blue Coins exchanged
-= 220 Blue Coins exchanged
+= 已兌換220枚藍金幣
 
 23 King Boo
 = 23 King Boo
 
 230 Blue Coins exchanged
-= 230 Blue Coins exchanged
+= 已兌換230枚藍金幣
 
 240 Blue Coins exchanged
-= 240 Blue Coins exchanged
+= 已兌換240枚藍金幣
 
 2F Observatory accessible
-= 2F Observatory accessible
+= 天文臺（2F）可進入
 
 30 Blue Coins exchanged
-= 30 Blue Coins exchanged
+= 已兌換30枚藍金幣
 
 40 Blue Coins exchanged
-= 40 Blue Coins exchanged
+= 已兌換40枚藍金幣
 
 50 Blue Coins exchanged
-= 50 Blue Coins exchanged
+= 已兌換50枚藍金幣
 
 60 Blue Coins exchanged
-= 60 Blue Coins exchanged
+= 已兌換60枚藍金幣
 
 70 Blue Coins exchanged
-= 70 Blue Coins exchanged
+= 已兌換70枚藍金幣
 
 80 Blue Coins exchanged
-= 80 Blue Coins exchanged
+= 已兌換80枚藍金幣
 
 90 Blue Coins exchanged
-= 90 Blue Coins exchanged
+= 已兌換90枚藍金幣
 
 Abe
 = Abe
 
 Above a cloud in the Sand Bird level
-= Above a cloud in the Sand Bird level
+= 沙鳥關卡的雲朵上方
 
 Above a fountain
-= Above a fountain
+= 噴泉上方
 
 Above a platform with an umbrella on the left side of the beach
-= Above a platform with an umbrella on the left side of the beach
+= 海灘左側帶遮陽傘的平臺上方
 
 Above a rotating crane below a blue scaffolding
-= Above a rotating crane below a blue scaffolding
+= 藍色腳手架下方旋轉起重機的上方
 
 Above one of the highest platform near the windmill
-= Above one of the highest platform near the windmill
+= 風車附近最高的平臺之一上方
 
 Above the Ricco Tower
-= Above the Ricco Tower
+= Ricco Tower上方
 
 Above the angry Pianta and her two children
-= Above the angry Pianta and her two children
+= 生氣的Pianta和兩個孩子上方
 
 Above the lighthouse
-= Above the lighthouse
+= 燈塔上方
 
 Above the water near a flag
-= Above the water near a flag
+= 旗幟附近的水面上方
 
 Above the water near the tunnel to the race
-= Above the water near the tunnel to the race
+= 通往競速的隧道附近的水面上方
 
 Aldo
 = Aldo
@@ -18953,55 +18953,55 @@ Armos Knight
 = Armos Knight
 
 Around the last platform
-= Around the last platform
+= 最後一個平臺周圍
 
 Aryll
 = Aryll
 
 Astral path appeared
-= Astral path appeared
+= 星光之路已出現
 
 At one end of the river
-= At one end of the river
+= 河流的一端
 
 At the base of the stage
-= At the base of the stage
+= 舞臺底部
 
 At the end of the Turbo Nozzle mini-game
-= At the end of the Turbo Nozzle mini-game
+= 渦輪噴嘴小遊戲的終點
 
 At the end of the amphitheater path, between two walls
-= At the end of the amphitheater path, between two walls
+= 圓形劇場小路盡頭的兩面牆之間
 
 At the end of the slide mini-game
-= At the end of the slide mini-game
+= 滑道小遊戲的終點
 
 At the top of a pillar in the underwater city
-= At the top of a pillar in the underwater city
+= 水下城市的柱子頂端
 
 At the top of a platform near the two clouds
-= At the top of a platform near the two clouds
+= 兩朵雲附近的平臺頂端
 
 At the top of a pole near the amphitheater
-= At the top of a pole near the amphitheater
+= 圓形劇場附近的桿子頂端
 
 At the top of the gate
-= At the top of the gate
+= 大門頂端
 
 At the top of the highest platform of the swinging ships
-= At the top of the highest platform of the swinging ships
+= 海盜船最高平臺的頂端
 
 At the top of the palm tree near the hot spring
-= At the top of the palm tree near the hot spring
+= 溫泉附近的棕櫚樹頂端
 
 At the top of the palm tree with the swing
-= At the top of the palm tree with the swing
+= 帶鞦韆的棕櫚樹頂端
 
 At the top right side of the level, above the Rocket Nozzle box
-= At the top right side of the level, above the Rocket Nozzle box
+= 關卡右上方，火箭噴嘴箱子上方
 
 At the top right side of the level, using the Rocket Nozzle
-= At the top right side of the level, using the Rocket Nozzle
+= 關卡右上方，使用火箭噴嘴
 
 Bait Bag
 = Bait Bag
@@ -19022,34 +19022,34 @@ Beedle
 = Beedle
 
 Beedle's Chart obtained
-= Beedle's Chart obtained
+= 已獲得Beedle的海圖
 
 Behind a yellow jelly above the police station
-= Behind a yellow jelly above the police station
+= 警察局上方黃色果凍後面
 
 Behind a yellow jelly near the Pinna Park cannon
-= Behind a yellow jelly near the Pinna Park cannon
+= Pinna Park大炮附近黃色果凍後面
 
 Behind breakable doors above the water near the lighthouse
-= Behind breakable doors above the water near the lighthouse
+= 燈塔附近水面上方可打破的門後
 
 Behind breakable doors below the antenna
-= Behind breakable doors below the antenna
+= 天線下方可打破的門後
 
 Below a bridge above the river
-= Below a bridge above the river
+= 河上一座橋的下方
 
 Below a yellow jelly
-= Below a yellow jelly
+= 黃色果凍下方
 
 Below the Surf Cabana
-= Below the Surf Cabana
+= Surf Cabana下方
 
 Below the bridge to the windmill
-= Below the bridge to the windmill
+= 通往風車的橋下
 
 Below the stairs of the swinging ships
-= Below the stairs of the swinging ships
+= 海盜船樓梯下方
 
 Big Catch Flag
 = Big Catch Flag
@@ -19076,7 +19076,7 @@ Blue Chu Jelly
 = Blue Chu Jelly
 
 Blue Clockwork Soldier captured
-= Blue Clockwork Soldier captured
+= 已捕獲藍色發條士兵
 
 Blue Jewels
 = Blue Jewels
@@ -19094,7 +19094,7 @@ Bomb Bags
 = Bomb Bags
 
 Bomb Island: Inside a chest in a submarine
-= Bomb Island: Inside a chest in a submarine
+= Bomb Island：潛水艇內的寶箱裡
 
 Bomb-Master Cannon
 = Bomb-Master Cannon
@@ -19271,199 +19271,199 @@ Bottles
 = 瓶子
 
 Burning door to 1F Boneyard extinguished
-= Burning door to 1F Boneyard extinguished
+= 燃燒的門已撲滅：墓地（1F）
 
 Burning door to 2F Tea Room extinguished
-= Burning door to 2F Tea Room extinguished
+= 燃燒的門已撲滅：茶室（2F）
 
 Button moving wall pressed
-= Button moving wall pressed
+= 移動牆壁的按鈕已按下
 
 Button releasing Boos pressed
-= Button releasing Boos pressed
+= 釋放Boo的按鈕已按下
 
 By cleaning a Pianta after the bridge
-= By cleaning a Pianta after the bridge
+= 清洗橋後面的一個Pianta
 
 By cleaning a Pianta near the couple
-= By cleaning a Pianta near the couple
+= 清洗情侶附近的一個Pianta
 
 By cleaning a Pianta near the fruit tree
-= By cleaning a Pianta near the fruit tree
+= 清洗果樹附近的一個Pianta
 
 By cleaning a Pianta near the giant tree
-= By cleaning a Pianta near the giant tree
+= 清洗巨樹附近的一個Pianta
 
 By cleaning a Pianta near the hot spring
-= By cleaning a Pianta near the hot spring
+= 清洗溫泉附近的一個Pianta
 
 By cleaning a Pianta on the right side of the level
-= By cleaning a Pianta on the right side of the level
+= 清洗關卡右側的一個Pianta
 
 By cleaning the Shine Gate
-= By cleaning the Shine Gate
+= 清洗太陽之門
 
 By cleaning the dirty bell above the jail
-= By cleaning the dirty bell above the jail
+= 清洗監獄上方的髒鐘
 
 By cleaning the dirty bell below the antenna
-= By cleaning the dirty bell below the antenna
+= 清洗天線下方的髒鐘
 
 By collecting 8 coins on the lilypad mini-game
-= By collecting 8 coins on the lilypad mini-game
+= 在睡蓮葉小遊戲中收集8枚金幣
 
 By collecting 8 coins on the pachinko mini-game
-= By collecting 8 coins on the pachinko mini-game
+= 在彈珠檯小遊戲中收集8枚金幣
 
 By collecting 8 coins on the tall grass mini-game
-= By collecting 8 coins on the tall grass mini-game
+= 在高草叢小遊戲中收集8枚金幣
 
 By defeating Bowser
-= By defeating Bowser
+= 打敗庫巴
 
 By defeating a Blooper inside the yellow cage
-= By defeating a Blooper inside the yellow cage
+= 打敗黃色籠子裡的Blooper
 
 By defeating a Klamber on a ship
-= By defeating a Klamber on a ship
+= 打敗船上的Klamber
 
 By defeating a Pokey at the top of the windmill
-= By defeating a Pokey at the top of the windmill
+= 打敗風車頂上的Pokey
 
 By defeating a Pokey on a brick platform
-= By defeating a Pokey on a brick platform
+= 打敗磚臺上的Pokey
 
 By defeating a blue Cataquack at the top of a palm tree
-= By defeating a blue Cataquack at the top of a palm tree
+= 打敗棕櫚樹頂上的藍色Cataquack
 
 By defeating a red Cataquack on the beach
-= By defeating a red Cataquack on the beach
+= 打敗海灘上的紅色Cataquack
 
 By defeating a tower of Strollin' Stu
-= By defeating a tower of Strollin' Stu
+= 打敗疊成塔的Strollin' Stu
 
 By defeating the boo in the air duct
-= By defeating the boo in the air duct
+= 打敗通風管道裡的Boo
 
 By eating a Klamber with Yoshi
-= By eating a Klamber with Yoshi
+= 讓耀西吃掉Klamber
 
 By eating a blue butterfly with Yoshi
-= By eating a blue butterfly with Yoshi
+= 讓耀西吃掉一隻藍蝴蝶
 
 By eating a blue butterfly with Yoshi near the pond
-= By eating a blue butterfly with Yoshi near the pond
+= 讓耀西吃掉池塘附近的藍蝴蝶
 
 By eating a blue butterfly with Yoshi near the sunflowers
-= By eating a blue butterfly with Yoshi near the sunflowers
+= 讓耀西吃掉向日葵附近的藍蝴蝶
 
 By eating bees with Yoshi
-= By eating bees with Yoshi
+= 讓耀西吃掉蜜蜂
 
 By eating bees with Yoshi after the main bridge
-= By eating bees with Yoshi after the main bridge
+= 讓耀西在主橋後吃掉蜜蜂
 
 By eating bees with Yoshi near the hot spring
-= By eating bees with Yoshi near the hot spring
+= 讓耀西吃掉溫泉附近的蜜蜂
 
 By eating blue butterflies with Yoshi near the fruit tree
-= By eating blue butterflies with Yoshi near the fruit tree
+= 讓耀西吃掉果樹附近的藍蝴蝶
 
 By ground pounding a slot machine in the casino
-= By ground pounding a slot machine in the casino
+= 在賭場用屁股撞擊老虎機
 
 By ground pounding the nose of the Pianta statue at the hot spring
-= By ground pounding the nose of the Pianta statue at the hot spring
+= 在溫泉處用屁股撞擊Pianta雕像的鼻子
 
 By putting a fruit into the watermelon shredder
-= By putting a fruit into the watermelon shredder
+= 把水果放進西瓜粉碎機
 
 By spraying a cupboard in the storage room
-= By spraying a cupboard in the storage room
+= 向儲藏室的櫥櫃噴水
 
 By spraying a flowerbed to the right of the hotel
-= By spraying a flowerbed to the right of the hotel
+= 向酒店右側的花壇噴水
 
 By spraying a golden bird
-= By spraying a golden bird
+= 向金色的鳥噴水
 
 By spraying a lamp in the third floor of the hotel
-= By spraying a lamp in the third floor of the hotel
+= 向酒店三樓的燈噴水
 
 By spraying a mirror in the room with the glass table
-= By spraying a mirror in the room with the glass table
+= 向玻璃桌房間裡的鏡子噴水
 
 By spraying a pillar near the windmill
-= By spraying a pillar near the windmill
+= 向風車附近的柱子噴水
 
 By spraying a tablet near the lawn chairs
-= By spraying a tablet near the lawn chairs
+= 向躺椅附近的石板噴水
 
 By spraying a torch in front of the hotel
-= By spraying a torch in front of the hotel
+= 向酒店前的火炬噴水
 
 By spraying a torch in the casino
-= By spraying a torch in the casino
+= 向賭場裡的火炬噴水
 
 By spraying a vase in the ancient Noki king's tomb
-= By spraying a vase in the ancient Noki king's tomb
+= 向古代Noki國王陵墓裡的花瓶噴水
 
 By spraying a windmill near the 3 bells
-= By spraying a windmill near the 3 bells
+= 向3座鐘附近的風車噴水
 
 By spraying the blue bird above the amphitheater
-= By spraying the blue bird above the amphitheater
+= 向圓形劇場上方的藍鳥噴水
 
 By spraying the blue bird at the entrance
-= By spraying the blue bird at the entrance
+= 向入口處的藍鳥噴水
 
 By spraying the blue bird in the village
-= By spraying the blue bird in the village
+= 向村莊裡的藍鳥噴水
 
 By spraying the blue bird near the Sirena Beach pipe
-= By spraying the blue bird near the Sirena Beach pipe
+= 向Sirena Beach水管附近的藍鳥噴水
 
 By spraying the blue bird near the wooden bridge
-= By spraying the blue bird near the wooden bridge
+= 向木橋附近的藍鳥噴水
 
 By spraying the blue bird on the giant tree
-= By spraying the blue bird on the giant tree
+= 向巨樹上的藍鳥噴水
 
 By spraying the blue bird to the left of the Shine Gate
-= By spraying the blue bird to the left of the Shine Gate
+= 向太陽之門左側的藍鳥噴水
 
 By spraying the ceiling lamp of the hotel
-= By spraying the ceiling lamp of the hotel
+= 向酒店的吊燈噴水
 
 By spraying the moon at the top of the golden mushroom
-= By spraying the moon at the top of the golden mushroom
+= 向金色蘑菇頂上的月亮噴水
 
 By spraying the signpost after the main bridge
-= By spraying the signpost after the main bridge
+= 向主橋後的路牌噴水
 
 By spraying the top of a palm tree near the wooden wheel
-= By spraying the top of a palm tree near the wooden wheel
+= 向木輪附近的棕櫚樹頂噴水
 
 By spraying water on a basket of fish
-= By spraying water on a basket of fish
+= 向一籃魚噴水
 
 By spraying water on the propeller that raises the submarine
-= By spraying water on the propeller that raises the submarine
+= 向抬升潛水艇的螺旋槳噴水
 
 By spraying water on wooden bars on the giant tree
-= By spraying water on wooden bars on the giant tree
+= 向巨樹上的木桿噴水
 
 By using a swing on a palm tree at the starting point
-= By using a swing on a palm tree at the starting point
+= 使用起點處棕櫚樹上的鞦韆
 
 By watering a plant
-= By watering a plant
+= 給植物澆水
 
 By winning the crate mini-game 1
-= By winning the crate mini-game 1
+= 贏得箱子小遊戲1
 
 By winning the crate mini-game 2
-= By winning the crate mini-game 2
+= 贏得箱子小遊戲2
 
 Cabana Puzzle Level
 = Cabana Puzzle Level
@@ -19478,7 +19478,7 @@ Carlov the Sculptor
 = Carlov the Sculptor
 
 Chest opened
-= Chest opened
+= 寶箱已開啟
 
 ChuChu
 = ChuChu
@@ -19496,16 +19496,16 @@ Close the emulator first. The count of shine sprites is kept in step with the on
 = 請先關閉模擬器。閃耀星星總數會與你勾選的數量保持一致。每個已編輯區段的總和檢查碼會重新計算。
 
 Club Key to 1F Courtyard obtained
-= Club Key to 1F Courtyard obtained
+= 已獲得梅花鑰匙（庭院（1F））
 
 Club door to 1F Hallway unlocked
-= Club door to 1F Hallway unlocked
+= 梅花門已解鎖：走廊（1F）
 
 Command Melody
 = Command Melody
 
 Complimentary ID obtained
-= Complimentary ID obtained
+= 已獲得優惠會員證
 
 Controls
 = Controls
@@ -19532,85 +19532,85 @@ Delivery Bag
 = Delivery Bag
 
 Diamond Key to 3F Balcony obtained
-= Diamond Key to 3F Balcony obtained
+= 已獲得方塊鑰匙（陽臺（3F））
 
 Diamond Steppe Island
 = Diamond Steppe Island
 
 Diamond door to 3F West Hallway unlocked
-= Diamond door to 3F West Hallway unlocked
+= 方塊門已解鎖：西走廊（3F）
 
 Diamond door to 3F West Hallway unsealed
-= Diamond door to 3F West Hallway unsealed
+= 方塊門封印已解除：西走廊（3F）
 
 Din's Pearl
 = Din's Pearl
 
 Door from BF Stairs to 1F unlocked
-= Door from BF Stairs to 1F unlocked
+= BF樓梯通往1F的門已解鎖
 
 Door to 1F Ball Room unlocked
-= Door to 1F Ball Room unlocked
+= 門已解鎖：舞廳（1F）
 
 Door to 1F Hallway unlocked
-= Door to 1F Hallway unlocked
+= 門已解鎖：走廊（1F）
 
 Door to 1F Storage Room unlocked
-= Door to 1F Storage Room unlocked
+= 門已解鎖：儲藏室（1F）
 
 Door to 2F Anteroom unlocked
-= Door to 2F Anteroom unlocked
+= 門已解鎖：前廳（2F）
 
 Door to 2F Foyer unlocked
-= Door to 2F Foyer unlocked
+= 門已解鎖：門廳（2F）
 
 Door to 2F Hallway unlocked
-= Door to 2F Hallway unlocked
+= 門已解鎖：走廊（2F）
 
 Door to 2F Master Bedroom unlocked
-= Door to 2F Master Bedroom unlocked
+= 門已解鎖：主臥室（2F）
 
 Door to 2F Nursery unlocked
-= Door to 2F Nursery unlocked
+= 門已解鎖：嬰兒房（2F）
 
 Door to 2F Parlor unlocked
-= Door to 2F Parlor unlocked
+= 門已解鎖：會客室（2F）
 
 Door to 2F The Twins' Room unlocked
-= Door to 2F The Twins' Room unlocked
+= 門已解鎖：雙胞胎房間（2F）
 
 Door to 2F West Hallway unlocked
-= Door to 2F West Hallway unlocked
+= 門已解鎖：西走廊（2F）
 
 Door to 3F Clockwork Room unlocked
-= Door to 3F Clockwork Room unlocked
+= 門已解鎖：發條房間（3F）
 
 Door to 3F East Hallway unlocked
-= Door to 3F East Hallway unlocked
+= 門已解鎖：東走廊（3F）
 
 Door to 3F Stairs to 2F unlocked
-= Door to 3F Stairs to 2F unlocked
+= 門已解鎖：通往2F的樓梯（3F）
 
 Door to 3F Telephone Room unlocked
-= Door to 3F Telephone Room unlocked
+= 門已解鎖：電話室（3F）
 
 Door to 3F The Artist's Studio unlocked
-= Door to 3F The Artist's Studio unlocked
+= 門已解鎖：畫家工作室（3F）
 
 Door to 3F West Hallway unlocked
-= Door to 3F West Hallway unlocked
+= 門已解鎖：西走廊（3F）
 
 Door to BF Breaker Room unlocked
-= Door to BF Breaker Room unlocked
+= 門已解鎖：電閘室（BF）
 
 Door to BF Cellar unlocked
-= Door to BF Cellar unlocked
+= 門已解鎖：地窖（BF）
 
 Door to BF Stairs to 1F unlocked
-= Door to BF Stairs to 1F unlocked
+= 門已解鎖：通往1F的樓梯（BF）
 
 Dragon Roost Island: Received from Medli
-= Dragon Roost Island: Received from Medli
+= Dragon Roost Island：由Medli贈送
 
 Drona
 = Drona
@@ -19619,10 +19619,10 @@ Dungeon Map
 = Dungeon Map
 
 Dungeon accessible
-= Dungeon accessible
+= 迷宮可進入
 
 Dungeon cleared
-= Dungeon cleared
+= 迷宮已通關
 
 Dungeons
 = 迷宮
@@ -19646,19 +19646,19 @@ Episode 1: Mecha-Bowser Appears!
 = Episode 1: Mecha-Bowser Appears!
 
 Episode 1: Road to the Big Windmill
-= Episode 1: Road to the Big Windmill
+= 第1章：通往大風車之路
 
 Episode 1: The Manta Storm
 = Episode 1: The Manta Storm
 
 Episode 1: Uncork the Waterfall
-= Episode 1: Uncork the Waterfall
+= 第1章：打通瀑布
 
 Episode 2: Blooper Surfing Safari
 = Episode 2: Blooper Surfing Safari
 
 Episode 2: Down with Petey Piranha!
-= Episode 2: Down with Petey Piranha!
+= 第2章：打倒吞食花王！
 
 Episode 2: Il Piantissimo's Crazy Climb
 = Episode 2: Il Piantissimo's Crazy Climb
@@ -19682,7 +19682,7 @@ Episode 3: Red Coins in a Bottle
 = Episode 3: Red Coins in a Bottle
 
 Episode 3: Red Coins of the Pirate Ships
-= Episode 3: Red Coins of the Pirate Ships
+= 第3章：海盜船的紅金幣
 
 Episode 3: The Caged Shine Sprite
 = Episode 3: The Caged Shine Sprite
@@ -19733,7 +19733,7 @@ Episode 5: Petey Piranha Strikes Back
 = Episode 5: Petey Piranha Strikes Back
 
 Episode 5: Secret of the Village Underside
-= Episode 5: Secret of the Village Underside
+= 第5章：村莊底部的秘密
 
 Episode 5: The Runaway Ferris Wheel
 = Episode 5: The Runaway Ferris Wheel
@@ -19742,16 +19742,16 @@ Episode 6: Piantas in Need
 = Episode 6: Piantas in Need
 
 Episode 6: Red Coins in the Coral Reef
-= Episode 6: Red Coins in the Coral Reef
+= 第6章：珊瑚礁的紅金幣
 
 Episode 6: Red Coins on the Water
-= Episode 6: Red Coins on the Water
+= 第6章：水上的紅金幣
 
 Episode 6: Scrubbing Sirena Beach
 = Episode 6: Scrubbing Sirena Beach
 
 Episode 6: The Secret of the Dirty Lake
-= Episode 6: The Secret of the Dirty Lake
+= 第6章：髒湖的秘密
 
 Episode 6: The Shell's Secret
 = Episode 6: The Shell's Secret
@@ -19775,16 +19775,16 @@ Episode 7: Shadow Mario Runs Wild
 = Episode 7: Shadow Mario Runs Wild
 
 Episode 7: Shadow Mario in the Park
-= Episode 7: Shadow Mario in the Park
+= 第7章：公園裡的假馬力歐
 
 Episode 7: Shadow Mario on the Loose
-= Episode 7: Shadow Mario on the Loose
+= 第7章：假馬力歐出沒
 
 Episode 8: Fluff Festival Coin Hunt
 = Episode 8: Fluff Festival Coin Hunt
 
 Episode 8: Red Coins in the Hotel
-= Episode 8: Red Coins in the Hotel
+= 第8章：酒店裡的紅金幣
 
 Episode 8: Roller Coaster Balloons
 = Episode 8: Roller Coaster Balloons
@@ -19793,7 +19793,7 @@ Episode 8: The Red Coin Fish
 = Episode 8: The Red Coin Fish
 
 Episode 8: The Red Coins of the Lake
-= Episode 8: The Red Coins of the Lake
+= 第8章：湖中的紅金幣
 
 Episode 8: The Watermelon Festival
 = Episode 8: The Watermelon Festival
@@ -19817,13 +19817,13 @@ Figurines
 = 人偶
 
 Fill-Up Coupon obtained
-= Fill-Up Coupon obtained
+= 已獲得加滿券
 
 Fire Element Medal
 = Fire Element Medal
 
 Fire Element Medal obtained
-= Fire Element Medal obtained
+= 已獲得火元素獎章
 
 Fire Mountain
 = Fire Mountain
@@ -19835,22 +19835,22 @@ Flight Control Platform
 = Flight Control Platform
 
 Floating above the swinging ships
-= Floating above the swinging ships
+= 漂浮在海盜船上方
 
 Floating above the water near the shore
-= Floating above the water near the shore
+= 漂浮在岸邊水面上方
 
 Floating above the water near the starting point
-= Floating above the water near the starting point
+= 漂浮在起點附近水面上方
 
 Floating in a vertical tunnel at the end of a climbing ledge
-= Floating in a vertical tunnel at the end of a climbing ledge
+= 漂浮在可攀爬邊緣盡頭的豎直通道中
 
 Floating near a spinning platform
-= Floating near a spinning platform
+= 漂浮在旋轉平臺附近
 
 Floating on the side of a metal support
-= Floating on the side of a metal support
+= 漂浮在金屬支架側面
 
 Floor Master
 = Floor Master
@@ -19904,34 +19904,34 @@ Gillian
 = Gillian
 
 Given by a dirty Noki near the lawn chairs
-= Given by a dirty Noki near the lawn chairs
+= 由躺椅附近髒兮兮的Noki贈送
 
 Given by a dirty Noki near the left pool
-= Given by a dirty Noki near the left pool
+= 由左側水池附近髒兮兮的Noki贈送
 
 Given by a dirty Pianta
-= Given by a dirty Pianta
+= 由髒兮兮的Pianta贈送
 
 Given by extinguishing the Pianta on fire
-= Given by extinguishing the Pianta on fire
+= 撲滅著火的Pianta後獲得
 
 Given by the 3 bananas Pianta
-= Given by the 3 bananas Pianta
+= 由3根香蕉的Pianta贈送
 
 Given by the 3 coconuts Pianta
-= Given by the 3 coconuts Pianta
+= 由3個椰子的Pianta贈送
 
 Given by the 3 durians Pianta
-= Given by the 3 durians Pianta
+= 由3個榴蓮的Pianta贈送
 
 Given by the 3 pineapples Pianta
-= Given by the 3 pineapples Pianta
+= 由3個菠蘿的Pianta贈送
 
 Given by the dirty Pianta at the top of the wall
-= Given by the dirty Pianta at the top of the wall
+= 由牆頂上髒兮兮的Pianta贈送
 
 Goddess Tingle Statue obtained
-= Goddess Tingle Statue obtained
+= 已獲得女神Tingle像
 
 Gohdan, The Great Arbiter
 = Gohdan, The Great Arbiter
@@ -19946,7 +19946,7 @@ Gold Diamonds
 = Gold Diamonds
 
 Gold Mouse captured
-= Gold Mouse captured
+= 已捕獲金老鼠
 
 Golden Feather
 = Golden Feather
@@ -19970,13 +19970,13 @@ Green Chu Jelly
 = Green Chu Jelly
 
 Green Clockwork Soldier captured
-= Green Clockwork Soldier captured
+= 已捕獲綠色發條士兵
 
 Green Jewels
 = Green Jewels
 
 Green Rupee obtained
-= Green Rupee obtained
+= 已獲得綠色盧比
 
 GumBoo
 = GumBoo
@@ -19988,25 +19988,25 @@ Gyorg
 = Gyorg
 
 Health (quarter hearts)
-= Health (quarter hearts)
+= 生命值（四分之一心）
 
 Heart Container
 = Heart Container
 
 Heart Key to 1F Hallway obtained
-= Heart Key to 1F Hallway obtained
+= 已獲得紅心鑰匙（走廊（1F））
 
 Heart Piece Location
 = Heart Piece Location
 
 Heart Piece obtained
-= Heart Piece obtained
+= 已獲得心之碎片
 
 Heart door to 1F Hallway unlocked
-= Heart door to 1F Hallway unlocked
+= 紅心門已解鎖：走廊（1F）
 
 Heart door to 1F Hallway unsealed
-= Heart door to 1F Hallway unsealed
+= 紅心門封印已解除：走廊（1F）
 
 Hero's Bow
 = Hero's Bow
@@ -20018,34 +20018,34 @@ Hero's Flag
 = Hero's Flag
 
 Hidden in a wall near a climbable ledge above the second vase
-= Hidden in a wall near a climbable ledge above the second vase
+= 藏在第二個花瓶上方可攀爬邊緣附近的牆裡
 
 Hidden in a wall near a climbable ledge near the second vase
-= Hidden in a wall near a climbable ledge near the second vase
+= 藏在第二個花瓶旁可攀爬邊緣附近的牆裡
 
 Hidden in one of the set of seven brown tiles on the left side
-= Hidden in one of the set of seven brown tiles on the left side
+= 藏在左側七塊棕色方磚之一中
 
 Hidden in one of the set of two alcoves on the very left side
-= Hidden in one of the set of two alcoves on the very left side
+= 藏在最左側兩個壁龕之一中
 
 Hidden in one of the set of two brown tiles on the left side
-= Hidden in one of the set of two brown tiles on the left side
+= 藏在左側兩塊棕色方磚之一中
 
 Hidden in one of the set of two brown tiles on the very left side
-= Hidden in one of the set of two brown tiles on the very left side
+= 藏在最左側兩塊棕色方磚之一中
 
 Hidden in one of the three alcoves on the left side
-= Hidden in one of the three alcoves on the left side
+= 藏在左側三個壁龕之一中
 
 Hidden in one of the two vertival alcoves on the left side
-= Hidden in one of the two vertival alcoves on the left side
+= 藏在左側兩個豎直壁龕之一中
 
 Hidden in the center of a tall wall
-= Hidden in the center of a tall wall
+= 藏在高牆中央
 
 Hidden inside a small alcove above the tall wall
-= Hidden inside a small alcove above the tall wall
+= 藏在高牆上方的小壁龕裡
 
 Hollo
 = Hollo
@@ -20057,328 +20057,328 @@ Hurricane Spin
 = Hurricane Spin
 
 IN-credible Chart obtained
-= IN-credible Chart obtained
+= 已獲得IN-credible海圖
 
 Ice Element Medal
 = Ice Element Medal
 
 Ice Element Medal obtained
-= Ice Element Medal obtained
+= 已獲得冰元素獎章
 
 Ilari
 = Ilari
 
 In a doorway of the house with the balcony
-= In a doorway of the house with the balcony
+= 帶陽臺房子的門口
 
 In a tall grass area
-= In a tall grass area
+= 高草叢中
 
 In an alcove above the 1-Up on the left side
-= In an alcove above the 1-Up on the left side
+= 左側1UP上方的壁龕
 
 In an alcove at the same height as the purple shell
-= In an alcove at the same height as the purple shell
+= 與紫色龜殼同高的壁龕
 
 In an alcove below the platform next to the top of the waterfall
-= In an alcove below the platform next to the top of the waterfall
+= 瀑布頂端旁平臺下方的壁龕
 
 In an alcove to the left of the 1-Up
-= In an alcove to the left of the 1-Up
+= 1UP左側的壁龕
 
 In one of the tower of the building
-= In one of the tower of the building
+= 建築物的一座塔裡
 
 In the air duct
-= In the air duct
+= 通風管道裡
 
 In the room below the breakable glass table
-= In the room below the breakable glass table
+= 可打破玻璃桌下方的房間
 
 In the room next to the crates room
-= In the room next to the crates room
+= 箱子房間旁邊的房間
 
 In the room next to the storage room behind a poster
-= In the room next to the storage room behind a poster
+= 儲藏室旁邊房間的海報後面
 
 In the sewer near an island with the 3 coconuts Pianta
-= In the sewer near an island with the 3 coconuts Pianta
+= 下水道中有3個椰子Pianta的小島附近
 
 In the sewer near the Corona Mountain entrance
-= In the sewer near the Corona Mountain entrance
+= 下水道中Corona Mountain入口附近
 
 In the sewer near the Noki Bay entrance
-= In the sewer near the Noki Bay entrance
+= 下水道中Noki Bay入口附近
 
-Inside a <span style='color: #768457;'>X</span> on a building near the fruit dispenser
-= Inside a <span style='color: #768457;'>X</span> on a building near the fruit dispenser
+Inside a X on a building near the fruit dispenser
+= 水果分發機附近建築上的X裡
 
-Inside a <span style='color: #768457;'>X</span> on the Ricco Tower
-= Inside a <span style='color: #768457;'>X</span> on the Ricco Tower
+Inside a X on the Ricco Tower
+= Ricco Tower上的X裡
 
-Inside a <span style='color: red;'>M</span> above the entrance of the casino
-= Inside a <span style='color: red;'>M</span> above the entrance of the casino
+Inside a M above the entrance of the casino
+= 賭場入口上方的M裡
 
-Inside a <span style='color: red;'>M</span> above the warehouse at the entrance
-= Inside a <span style='color: red;'>M</span> above the warehouse at the entrance
+Inside a M above the warehouse at the entrance
+= 入口處倉庫上方的M裡
 
-Inside a <span style='color: red;'>M</span> behind a crate near the Shine Gate
-= Inside a <span style='color: red;'>M</span> behind a crate near the Shine Gate
+Inside a M behind a crate near the Shine Gate
+= 太陽之門附近箱子後面的M裡
 
-Inside a <span style='color: red;'>M</span> behind a crate on a roof
-= Inside a <span style='color: red;'>M</span> behind a crate on a roof
+Inside a M behind a crate on a roof
+= 屋頂箱子後面的M裡
 
-Inside a <span style='color: red;'>M</span> behind the starting point
-= Inside a <span style='color: red;'>M</span> behind the starting point
+Inside a M behind the starting point
+= 起點後面的M裡
 
-Inside a <span style='color: red;'>M</span> in the air duct
-= Inside a <span style='color: red;'>M</span> in the air duct
+Inside a M in the air duct
+= 通風管道裡的M裡
 
-Inside a <span style='color: red;'>M</span> near a movable wall
-= Inside a <span style='color: red;'>M</span> near a movable wall
+Inside a M near a movable wall
+= 活動牆附近的M裡
 
-Inside a <span style='color: red;'>M</span> near the water wall
-= Inside a <span style='color: red;'>M</span> near the water wall
+Inside a M near the water wall
+= 水牆附近的M裡
 
-Inside a <span style='color: red;'>M</span> on a blue platform
-= Inside a <span style='color: red;'>M</span> on a blue platform
+Inside a M on a blue platform
+= 藍色平臺上的M裡
 
-Inside a <span style='color: red;'>M</span> on a building near the Pinna Park cannon
-= Inside a <span style='color: red;'>M</span> on a building near the Pinna Park cannon
+Inside a M on a building near the Pinna Park cannon
+= Pinna Park大炮附近建築上的M裡
 
-Inside a <span style='color: red;'>M</span> on a ledge near the Sand Cabana
-= Inside a <span style='color: red;'>M</span> on a ledge near the Sand Cabana
+Inside a M on a ledge near the Sand Cabana
+= Sand Cabana附近臺子上的M裡
 
-Inside a <span style='color: red;'>M</span> on a ledge with palm trees
-= Inside a <span style='color: red;'>M</span> on a ledge with palm trees
+Inside a M on a ledge with palm trees
+= 有棕櫚樹的臺子上的M裡
 
-Inside a <span style='color: red;'>M</span> on a roof near the fruit dispenser
-= Inside a <span style='color: red;'>M</span> on a roof near the fruit dispenser
+Inside a M on a roof near the fruit dispenser
+= 水果分發機附近屋頂上的M裡
 
-Inside a <span style='color: red;'>M</span> on a wall below the village
-= Inside a <span style='color: red;'>M</span> on a wall below the village
+Inside a M on a wall below the village
+= 村莊下方牆上的M裡
 
-Inside a <span style='color: red;'>M</span> on a wall near the giant tree
-= Inside a <span style='color: red;'>M</span> on a wall near the giant tree
+Inside a M on a wall near the giant tree
+= 巨樹附近牆上的M裡
 
-Inside a <span style='color: red;'>M</span> on the beach near the pool
-= Inside a <span style='color: red;'>M</span> on the beach near the pool
+Inside a M on the beach near the pool
+= 水池附近海灘上的M裡
 
-Inside a <span style='color: red;'>M</span> on the ceiling below the village
-= Inside a <span style='color: red;'>M</span> on the ceiling below the village
+Inside a M on the ceiling below the village
+= 村莊下方頂部的M裡
 
-Inside a <span style='color: red;'>M</span> on the floor near the Ricco Tower
-= Inside a <span style='color: red;'>M</span> on the floor near the Ricco Tower
+Inside a M on the floor near the Ricco Tower
+= Ricco Tower附近地面上的M裡
 
-Inside a <span style='color: red;'>M</span> on the floor near the golden mushroom
-= Inside a <span style='color: red;'>M</span> on the floor near the golden mushroom
+Inside a M on the floor near the golden mushroom
+= 金色蘑菇附近地面上的M裡
 
-Inside a <span style='color: red;'>M</span> on the floor of a ship
-= Inside a <span style='color: red;'>M</span> on the floor of a ship
+Inside a M on the floor of a ship
+= 船甲板上的M裡
 
-Inside a <span style='color: red;'>M</span> on the floor of the wall near the wooden wheel
-= Inside a <span style='color: red;'>M</span> on the floor of the wall near the wooden wheel
+Inside a M on the floor of the wall near the wooden wheel
+= 木輪附近牆根地面上的M裡
 
-Inside a <span style='color: red;'>M</span> on the side of a ship
-= Inside a <span style='color: red;'>M</span> on the side of a ship
+Inside a M on the side of a ship
+= 船側面的M裡
 
-Inside a <span style='color: red;'>M</span> on the third floor
-= Inside a <span style='color: red;'>M</span> on the third floor
+Inside a M on the third floor
+= 三樓的M裡
 
-Inside a <span style='color: red;'>M</span> on the towers building
-= Inside a <span style='color: red;'>M</span> on the towers building
+Inside a M on the towers building
+= 塔樓上的M裡
 
-Inside a <span style='color: red;'>M</span> on the wall near the wooden wheel
-= Inside a <span style='color: red;'>M</span> on the wall near the wooden wheel
+Inside a M on the wall near the wooden wheel
+= 木輪附近牆上的M裡
 
-Inside a <span style='color: red;'>M</span> on the wall of a building near the fruit dispenser
-= Inside a <span style='color: red;'>M</span> on the wall of a building near the fruit dispenser
+Inside a M on the wall of a building near the fruit dispenser
+= 水果分發機附近建築牆上的M裡
 
-Inside a <span style='color: red;'>M</span> on the wall with the orange arch
-= Inside a <span style='color: red;'>M</span> on the wall with the orange arch
+Inside a M on the wall with the orange arch
+= 帶橙色拱門牆上的M裡
 
-Inside a <span style='color: red;'>M</span> on the warehouse at the entrance
-= Inside a <span style='color: red;'>M</span> on the warehouse at the entrance
+Inside a M on the warehouse at the entrance
+= 入口處倉庫上的M裡
 
-Inside a <span style='color: red;'>M</span> on the windmill
-= Inside a <span style='color: red;'>M</span> on the windmill
+Inside a M on the windmill
+= 風車上的M裡
 
-Inside a <span style='color: red;'>M</span> to the right of the hotel
-= Inside a <span style='color: red;'>M</span> to the right of the hotel
+Inside a M to the right of the hotel
+= 酒店右側的M裡
 
-Inside a <span style='color: red;'>X</span> on a wall near the boathouse
-= Inside a <span style='color: red;'>X</span> on a wall near the boathouse
+Inside a X on a wall near the boathouse
+= 船屋附近牆上的X裡
 
-Inside a <span style='color: red;'>X</span> on the Bianco Hills statue
-= Inside a <span style='color: red;'>X</span> on the Bianco Hills statue
+Inside a X on the Bianco Hills statue
+= Bianco Hills雕像上的X裡
 
-Inside a <span style='color: red;'>X</span> on the mouth of the Pianta tree
-= Inside a <span style='color: red;'>X</span> on the mouth of the Pianta tree
+Inside a X on the mouth of the Pianta tree
+= Pianta樹嘴上的X裡
 
-Inside a <span style='color: red;'>X</span> on the second floor
-= Inside a <span style='color: red;'>X</span> on the second floor
+Inside a X on the second floor
+= 二樓的X裡
 
-Inside a <span style='color: red;'>X</span> on the third floor
-= Inside a <span style='color: red;'>X</span> on the third floor
+Inside a X on the third floor
+= 三樓的X裡
 
-Inside a <span style='color: red;'>X</span> on the wall in the small alcove
-= Inside a <span style='color: red;'>X</span> on the wall in the small alcove
+Inside a X on the wall in the small alcove
+= 小壁龕牆上的X裡
 
-Inside a <span style='color: red;'>X</span> on the wall near the pool
-= Inside a <span style='color: red;'>X</span> on the wall near the pool
+Inside a X on the wall near the pool
+= 水池附近牆上的X裡
 
-Inside a <span style='color: red;'>X</span> on the wall other side of the small alcove
-= Inside a <span style='color: red;'>X</span> on the wall other side of the small alcove
+Inside a X on the wall other side of the small alcove
+= 小壁龕另一側牆上的X裡
 
-Inside a <span style='color: red;'>△</span> at the Ferris wheel
-= Inside a <span style='color: red;'>△</span> at the Ferris wheel
+Inside a △ at the Ferris wheel
+= 摩天輪處的△裡
 
-Inside a <span style='color: red;'>△</span> on a wall near a swing
-= Inside a <span style='color: red;'>△</span> on a wall near a swing
+Inside a △ on a wall near a swing
+= 鞦韆附近牆上的△裡
 
-Inside a <span style='color: red;'>△</span> on a wall near the hot spring
-= Inside a <span style='color: red;'>△</span> on a wall near the hot spring
+Inside a △ on a wall near the hot spring
+= 溫泉附近牆上的△裡
 
-Inside a <span style='color: red;'>△</span> on the first floor
-= Inside a <span style='color: red;'>△</span> on the first floor
+Inside a △ on the first floor
+= 一樓的△裡
 
-Inside a <span style='color: red;'>△</span> on the ledge with a banana
-= Inside a <span style='color: red;'>△</span> on the ledge with a banana
+Inside a △ on the ledge with a banana
+= 放著香蕉的臺子上的△裡
 
-Inside a <span style='color: red;'>△</span> on the left side of the beach
-= Inside a <span style='color: red;'>△</span> on the left side of the beach
+Inside a △ on the left side of the beach
+= 海灘左側的△裡
 
-Inside a <span style='color: red;'>△</span> on the right side of the beach
-= Inside a <span style='color: red;'>△</span> on the right side of the beach
+Inside a △ on the right side of the beach
+= 海灘右側的△裡
 
-Inside a <span style='color: red;'>△</span> on the second floor
-= Inside a <span style='color: red;'>△</span> on the second floor
+Inside a △ on the second floor
+= 二樓的△裡
 
-Inside a <span style='color: red;'>◯</span> near the mudboat rental
-= Inside a <span style='color: red;'>◯</span> near the mudboat rental
+Inside a ◯ near the mudboat rental
+= 泥船租借處附近的◯裡
 
-Inside a <span style='color: red;'>◯</span> near the starting point
-= Inside a <span style='color: red;'>◯</span> near the starting point
+Inside a ◯ near the starting point
+= 起點附近的◯裡
 
-Inside a <span style='color: red;'>◯</span> on the floor of the Ferris wheel axe
-= Inside a <span style='color: red;'>◯</span> on the floor of the Ferris wheel axe
+Inside a ◯ on the floor of the Ferris wheel axe
+= 摩天輪軸地面上的◯裡
 
-Inside a <span style='color: red;'>◯</span> on the house with the balcony
-= Inside a <span style='color: red;'>◯</span> on the house with the balcony
+Inside a ◯ on the house with the balcony
+= 帶陽臺房子上的◯裡
 
-Inside a <span style='color: red;'>◯</span> on the side of the Ferris wheel axe
-= Inside a <span style='color: red;'>◯</span> on the side of the Ferris wheel axe
+Inside a ◯ on the side of the Ferris wheel axe
+= 摩天輪軸側面的◯裡
 
-Inside a <span style='color: red;'>◯</span> on the towers building
-= Inside a <span style='color: red;'>◯</span> on the towers building
+Inside a ◯ on the towers building
+= 塔樓上的◯裡
 
 Inside a basket near the entrance
-= Inside a basket near the entrance
+= 入口附近的籃子裡
 
 Inside a basket on the beach
-= Inside a basket on the beach
+= 海灘上的籃子裡
 
 Inside a blue shine outline near the cannon
-= Inside a blue shine outline near the cannon
+= 大炮附近藍色太陽輪廓裡
 
 Inside a blue shine outline near the sunflowers
-= Inside a blue shine outline near the sunflowers
+= 向日葵附近藍色太陽輪廓裡
 
 Inside a blue shine outline on the wall near the Ricco Tower
-= Inside a blue shine outline on the wall near the Ricco Tower
+= Ricco Tower附近牆上的藍色太陽輪廓裡
 
 Inside a book
-= Inside a book
+= 書裡
 
 Inside a bookshelf
-= Inside a bookshelf
+= 書架裡
 
 Inside a bucket
-= Inside a bucket
+= 水桶裡
 
 Inside a building with the breakable window
-= Inside a building with the breakable window
+= 帶可打破窗戶的建築裡
 
 Inside a ceiling fan
-= Inside a ceiling fan
+= 吊扇裡
 
 Inside a ceiling light
-= Inside a ceiling light
+= 吸頂燈裡
 
 Inside a chandelier
-= Inside a chandelier
+= 枝形吊燈裡
 
 Inside a chest
-= Inside a chest
+= 寶箱裡
 
 Inside a crate in the room below the storage room
-= Inside a crate in the room below the storage room
+= 儲藏室下方房間的箱子裡
 
 Inside a crate near the Ricco Tower
-= Inside a crate near the Ricco Tower
+= Ricco Tower附近的箱子裡
 
 Inside a cubboard
-= Inside a cubboard
+= 櫥櫃裡
 
 Inside a cup
-= Inside a cup
+= 杯子裡
 
 Inside a cupboard
-= Inside a cupboard
+= 櫥櫃裡
 
 Inside a drawer
-= Inside a drawer
+= 抽屜裡
 
 Inside a green cage near the swinging ships
-= Inside a green cage near the swinging ships
+= 海盜船附近的綠色籠子裡
 
 Inside a gutter
-= Inside a gutter
+= 排水槽裡
 
 Inside a jar
-= Inside a jar
+= 罐子裡
 
 Inside a oven
-= Inside a oven
+= 烤箱裡
 
 Inside a sand shine outline in the sand near surfboards
-= Inside a sand shine outline in the sand near surfboards
+= 衝浪板附近沙地上的太陽輪廓裡
 
 Inside a sand shine outline near the Sand Cabana
-= Inside a sand shine outline near the Sand Cabana
+= Sand Cabana附近沙地上的太陽輪廓裡
 
 Inside a sand shine outline near the Surf Cabana
-= Inside a sand shine outline near the Surf Cabana
+= Surf Cabana附近沙地上的太陽輪廓裡
 
 Inside a sand shine outline on the peninsula
-= Inside a sand shine outline on the peninsula
+= 半島沙地上的太陽輪廓裡
 
 Inside a shine drawing in the sand near the lighthouse
-= Inside a shine drawing in the sand near the lighthouse
+= 燈塔附近沙地上的太陽圖案裡
 
 Inside a statue
-= Inside a statue
+= 雕像裡
 
 Inside a torch
-= Inside a torch
+= 火炬裡
 
 Inside a trophy
-= Inside a trophy
+= 獎盃裡
 
 Inside a vase
-= Inside a vase
+= 花瓶裡
 
 Inside a wardrobe
-= Inside a wardrobe
+= 衣櫃裡
 
 Inside an ice cube on the Delfino Airstrip
-= Inside an ice cube on the Delfino Airstrip
+= Delfino Airstrip上的冰塊裡
 
 Inside the green shell on the Clam Cups ride
-= Inside the green shell on the Clam Cups ride
+= 貝殼杯遊樂設施的綠色龜殼裡
 
 Inside the jail
-= Inside the jail
+= 監獄裡
 
 Introduction
 = Introduction
@@ -20417,76 +20417,76 @@ Keese & Fire Keese
 = Keese & Fire Keese
 
 Key to 1F Ball Room obtained
-= Key to 1F Ball Room obtained
+= 已獲得鑰匙：舞廳（1F）
 
 Key to 1F Billiards Room obtained
-= Key to 1F Billiards Room obtained
+= 已獲得鑰匙：檯球室（1F）
 
 Key to 1F Conservatory obtained
-= Key to 1F Conservatory obtained
+= 已獲得鑰匙：溫室（1F）
 
 Key to 1F Courtyard obtained
-= Key to 1F Courtyard obtained
+= 已獲得鑰匙：庭院（1F）
 
 Key to 1F Dining Room obtained
-= Key to 1F Dining Room obtained
+= 已獲得鑰匙：餐廳（1F）
 
 Key to 1F Fortune-teller's Room obtained
-= Key to 1F Fortune-teller's Room obtained
+= 已獲得鑰匙：占卜室（1F）
 
 Key to 1F Laundry Room obtained
-= Key to 1F Laundry Room obtained
+= 已獲得鑰匙：洗衣房（1F）
 
 Key to 1F Stairs to 2F obtained
-= Key to 1F Stairs to 2F obtained
+= 已獲得鑰匙：通往2F的樓梯（1F）
 
 Key to 1F Storage Room obtained
-= Key to 1F Storage Room obtained
+= 已獲得鑰匙：儲藏室（1F）
 
 Key to 2F Anteroom obtained
-= Key to 2F Anteroom obtained
+= 已獲得鑰匙：前廳（2F）
 
 Key to 2F Master Bedroom obtained
-= Key to 2F Master Bedroom obtained
+= 已獲得鑰匙：主臥室（2F）
 
 Key to 2F Parlor obtained
-= Key to 2F Parlor obtained
+= 已獲得鑰匙：會客室（2F）
 
 Key to 2F Sitting Room obtained
-= Key to 2F Sitting Room obtained
+= 已獲得鑰匙：起居室（2F）
 
 Key to 2F The Twins' Room obtained
-= Key to 2F The Twins' Room obtained
+= 已獲得鑰匙：雙胞胎房間（2F）
 
 Key to 2F West Hallway obtained
-= Key to 2F West Hallway obtained
+= 已獲得鑰匙：西走廊（2F）
 
 Key to 3F Armory obtained
-= Key to 3F Armory obtained
+= 已獲得鑰匙：兵器室（3F）
 
 Key to 3F Balcony obtained
-= Key to 3F Balcony obtained
+= 已獲得鑰匙：陽臺（3F）
 
 Key to 3F Clockwork Room obtained
-= Key to 3F Clockwork Room obtained
+= 已獲得鑰匙：發條房間（3F）
 
 Key to 3F Safari Room obtained
-= Key to 3F Safari Room obtained
+= 已獲得鑰匙：狩獵室（3F）
 
 Key to 3F The Artist's Studio obtained
-= Key to 3F The Artist's Studio obtained
+= 已獲得鑰匙：畫家工作室（3F）
 
 Key to BF Breaker Room obtained
-= Key to BF Breaker Room obtained
+= 已獲得鑰匙：電閘室（BF）
 
 Key to BF Cellar obtained
-= Key to BF Cellar obtained
+= 已獲得鑰匙：地窖（BF）
 
 Key to BF Cold Storage obtained
-= Key to BF Cold Storage obtained
+= 已獲得鑰匙：冷藏室（BF）
 
 Key to BF Pipe Room obtained
-= Key to BF Pipe Room obtained
+= 已獲得鑰匙：管道室（BF）
 
 King of Hyrule
 = King of Hyrule
@@ -20531,10 +20531,10 @@ Little Boo Peep
 = Little Boo Peep
 
 Location unlocked
-= Location unlocked
+= 地點已解鎖
 
 Location visited
-= Location visited
+= 地點已到訪
 
 Loot the Sailor
 = Loot the Sailor
@@ -20918,34 +20918,34 @@ Mario's Glove
 = Mario's Glove
 
 Mario's Glove obtained
-= Mario's Glove obtained
+= 已獲得馬力歐的手套
 
 Mario's Hat
 = Mario's Hat
 
 Mario's Hat obtained
-= Mario's Hat obtained
+= 已獲得馬力歐的帽子
 
 Mario's Letter
 = Mario's Letter
 
 Mario's Letter obtained
-= Mario's Letter obtained
+= 已獲得馬力歐的信
 
 Mario's Shoe
 = Mario's Shoe
 
 Mario's Shoe obtained
-= Mario's Shoe obtained
+= 已獲得馬力歐的鞋
 
 Mario's Star
 = Mario's Star
 
 Mario's Star obtained
-= Mario's Star obtained
+= 已獲得馬力歐的星星
 
 Max health (quarter hearts; the lowest two bits count heart pieces)
-= Max health (quarter hearts; the lowest two bits count heart pieces)
+= 最大生命值（四分之一心；最低兩位記錄心之碎片數）
 
 Medium Pearl
 = Medium Pearl
@@ -21005,28 +21005,28 @@ Near Chu Jelly Juice Shop
 = Near Chu Jelly Juice Shop
 
 Near the Hall of Wealth
-= Near the Hall of Wealth
+= 財富大廳附近
 
 New Game +
 = New Game +
 
 Next to Sam's bench
-= Next to Sam's bench
+= Sam的長椅旁
 
 Next to a bookshelf
-= Next to a bookshelf
+= 書架旁
 
 Next to a fireplace
-= Next to a fireplace
+= 壁爐旁
 
 Next to the counter
-= Next to the counter
+= 櫃檯旁
 
 Next to the door
-= Next to the door
+= 門旁
 
 Next to the stairs
-= Next to the stairs
+= 樓梯旁
 
 Niko
 = Niko
@@ -21050,52 +21050,52 @@ Olivio
 = Olivio
 
 On a blue scaffolding above a rotating crane
-= On a blue scaffolding above a rotating crane
+= 旋轉起重機上方的藍色腳手架上
 
 On a blue scaffolding above a ship
-= On a blue scaffolding above a ship
+= 船上方的藍色腳手架上
 
 On a ledge at the back of the second floor of the hotel
-= On a ledge at the back of the second floor of the hotel
+= 酒店二樓後方的臺子上
 
 On a ledge near the towers building
-= On a ledge near the towers building
+= 塔樓附近的臺子上
 
 On a platform at the top of a palm tree
-= On a platform at the top of a palm tree
+= 棕櫚樹頂端的平臺上
 
 On a shelf
-= On a shelf
+= 架子上
 
 On a table
-= On a table
+= 桌子上
 
 On the ceiling of a hut
-= On the ceiling of a hut
+= 小屋的天花板上
 
 On the ceiling of the Sand Cabana
-= On the ceiling of the Sand Cabana
+= Sand Cabana的天花板上
 
 On the first platform
-= On the first platform
+= 第一個平臺上
 
 On the ground
-= On the ground
+= 地面上
 
 On the highest platform near the Ricco Tower
-= On the highest platform near the Ricco Tower
+= Ricco Tower附近最高的平臺上
 
 On the highest rope at the end of the amphitheater path
-= On the highest rope at the end of the amphitheater path
+= 圓形劇場小路盡頭最高的繩索上
 
 On the ledge of a pillar near the pool
-= On the ledge of a pillar near the pool
+= 水池附近柱子的臺沿上
 
 On the pillar near the two clouds
-= On the pillar near the two clouds
+= 兩朵雲附近的柱子上
 
 On the swinging ships support
-= On the swinging ships support
+= 海盜船支架上
 
 Orca
 = Orca
@@ -21116,7 +21116,7 @@ Picto Box
 = Picto Box
 
 Pink Clockwork Soldier captured
-= Pink Clockwork Soldier captured
+= 已捕獲粉色發條士兵
 
 Pinwheel
 = Pinwheel
@@ -21125,16 +21125,16 @@ Pirate's Charm
 = Pirate's Charm
 
 Plant opened
-= Plant opened
+= 植物已開啟
 
 Plant watered on Area 2
-= Plant watered on Area 2
+= 已給區域2的植物澆水
 
 Plant watered on Area 3
-= Plant watered on Area 3
+= 已給區域3的植物澆水
 
 Plant watered on Area 4
-= Plant watered on Area 4
+= 已給區域4的植物澆水
 
 Poe
 = Poe
@@ -21146,7 +21146,7 @@ Postbox
 = 郵筒
 
 Postbox is wriggling
-= Postbox is wriggling
+= 郵筒在扭動
 
 Postman Statue
 = Postman Statue
@@ -21200,19 +21200,19 @@ Red Jewels
 = Red Jewels
 
 Red Rupee obtained
-= Red Rupee obtained
+= 已獲得紅色盧比
 
 River freezed
-= River freezed
+= 河流已結冰
 
 Rock Spire Isle: Purchased from Beedle
-= Rock Spire Isle: Purchased from Beedle
+= Rock Spire Isle：從Beedle處購買
 
 Rocket Nozzle unlocked
-= Rocket Nozzle unlocked
+= 火箭噴嘴已解鎖
 
 Room upside down
-= Room upside down
+= 房間上下顛倒
 
 Rose
 = Rose
@@ -21266,13 +21266,13 @@ Secret: Episode 6 Red Coins Challenge
 = Secret: Episode 6 Red Coins Challenge
 
 Secret: Episode 8 Spray the Sun
-= Secret: Episode 8 Spray the Sun
+= 秘密：第8章，向太陽噴水
 
 Secret: On the wall of Hidden Stairs
-= Secret: On the wall of Hidden Stairs
+= 秘密：隱藏樓梯的牆上
 
 Secret: Spray the Golden Bird
-= Secret: Spray the Golden Bird
+= 秘密：向金色的鳥噴水
 
 Seen
 = 已遇見
@@ -22991,19 +22991,19 @@ Songs
 = 曲目
 
 Spade Key to BF Secret Altar obtained
-= Spade Key to BF Secret Altar obtained
+= 已獲得黑桃鑰匙（秘密祭壇（BF））
 
 Spade door to BF North Hallway unlocked
-= Spade door to BF North Hallway unlocked
+= 黑桃門已解鎖：北走廊（BF）
 
 Spade door to BF Secret Altar unlocked
-= Spade door to BF Secret Altar unlocked
+= 黑桃門已解鎖：秘密祭壇（BF）
 
 Spade door to BF Secret Altar unsealed
-= Spade door to BF Secret Altar unsealed
+= 黑桃門封印已解除：秘密祭壇（BF）
 
 Speedy Spirit captured / escaped
-= Speedy Spirit captured / escaped
+= 敏捷幽靈已捕獲／已逃脫
 
 Spoils Bag
 = Spoils Bag
@@ -23057,7 +23057,7 @@ Tingle
 = Tingle
 
 Tingle Chest appeared
-= Tingle Chest appeared
+= Tingle寶箱已出現
 
 Tingle Island
 = Tingle Island
@@ -23066,34 +23066,34 @@ Tingle Tuner
 = Tingle Tuner
 
 To the left of Zunari's Shop
-= To the left of Zunari's Shop
+= Zunari商店左側
 
 To the left of the blackboard
-= To the left of the blackboard
+= 黑板左側
 
 To the left of the door
-= To the left of the door
+= 門左側
 
 To the left of the stage
-= To the left of the stage
+= 舞臺左側
 
 To the right of Zunari's Shop
-= To the right of Zunari's Shop
+= Zunari商店右側
 
 To the right of the blackboard
-= To the right of the blackboard
+= 黑板右側
 
 To the right of the door
-= To the right of the door
+= 門右側
 
 To the right of the stage
-= To the right of the stage
+= 舞臺右側
 
 Toad reassured
-= Toad reassured
+= 已安撫奇諾比奧
 
 Tombstone is glowing
-= Tombstone is glowing
+= 墓碑在發光
 
 Tott
 = Tott
@@ -23108,7 +23108,7 @@ Treasures
 = 寶物
 
 Turbo Nozzle unlocked
-= Turbo Nozzle unlocked
+= 渦輪噴嘴已解鎖
 
 Turboo
 = Turboo
@@ -23120,31 +23120,31 @@ UnderBoo
 = UnderBoo
 
 Underwater below a red platform with an arrow
-= Underwater below a red platform with an arrow
+= 水下，帶箭頭的紅色平臺下方
 
 Underwater below the waterfall
-= Underwater below the waterfall
+= 水下，瀑布下方
 
 Underwater following a school of blue fish
-= Underwater following a school of blue fish
+= 水下，跟隨藍色魚群
 
 Underwater following a school of red fish
-= Underwater following a school of red fish
+= 水下，跟隨紅色魚群
 
 Underwater near the island with palm trees
-= Underwater near the island with palm trees
+= 水下，棕櫚樹小島附近
 
 Underwater near the wooden planks in the river
-= Underwater near the wooden planks in the river
+= 水下，河中木板附近
 
 Underwater on the left side of the windmill
-= Underwater on the left side of the windmill
+= 水下，風車左側
 
 Underwater on the right side of the beach
-= Underwater on the right side of the beach
+= 水下，海灘右側
 
 Underwater on the right side of the windmill
-= Underwater on the right side of the windmill
+= 水下，風車右側
 
 Valoo
 = Valoo
@@ -23153,16 +23153,16 @@ Visited
 = Visited
 
 Walls fade away
-= Walls fade away
+= 牆壁消失
 
 Water Element Medal
 = Water Element Medal
 
 Water Element Medal obtained
-= Water Element Medal obtained
+= 已獲得水元素獎章
 
 Waterfall stopped
-= Waterfall stopped
+= 瀑布已停止
 
 Wild Pig
 = Wild Pig
@@ -23180,7 +23180,7 @@ Wind's Requiem
 = Wind's Requiem
 
 Windfall Island: Received from Mila
-= Windfall Island: Received from Mila
+= Windfall Island：由Mila贈送
 
 Windfall's Gang of Boys, The Killer Bees
 = Windfall's Gang of Boys, The Killer Bees
@@ -23189,7 +23189,7 @@ Wizzrobe
 = Wizzrobe
 
 Yoshi unlocked
-= Yoshi unlocked
+= 耀西已解鎖
 
 Zephos & Cyclos
 = Zephos & Cyclos
@@ -23359,10 +23359,10 @@ Kazuya
 = Kazuya
 
 Kick 13 level 1
-= Kick 13 level 1
+= Kick 13 等級1
 
 Kick 13 level 2
-= Kick 13 level 2
+= Kick 13 等級2
 
 King
 = King
@@ -23392,10 +23392,10 @@ Maximum health (units of 100)
 = 最大生命值(以100為單位)
 
 Meteor level 1
-= Meteor level 1
+= Meteor 等級1
 
 Meteor level 2
-= Meteor level 2
+= Meteor 等級2
 
 Michelle
 = Michelle
@@ -23566,10 +23566,10 @@ Sound output
 = 聲音輸出
 
 Stringer level 1
-= Stringer level 1
+= Stringer 等級1
 
 Stringer level 2
-= Stringer level 2
+= Stringer 等級2
 
 Stylish
 = 時尚
@@ -23611,10 +23611,10 @@ Versus wins
 = 對戰勝利
 
 Vortex level 1
-= Vortex level 1
+= Vortex 等級1
 
 Vortex level 2
-= Vortex level 2
+= Vortex 等級2
 
 Wang
 = Wang
