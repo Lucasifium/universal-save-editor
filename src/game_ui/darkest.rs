@@ -469,7 +469,7 @@ mod tests {
             let mut again: Value = serde_json::from_slice(&bytes).unwrap();
             assert_eq!(again.pointer(&p).and_then(Value::as_f64), Some(n + 1.0));
             *again.pointer_mut(&p).unwrap() = value.pointer(&p).unwrap().clone();
-            assert_eq!(&again, value);
+            assert_eq!(*value, again);
             println!("{}: {kind:?}, {p} {n} -> {}", path.display(), n + 1.0);
         }
         println!("profiles {}, runs {}, heroes {}", seen[0], seen[1], seen[2]);

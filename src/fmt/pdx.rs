@@ -7,6 +7,7 @@
 //! section shows at most `SECTION_BUDGET` values; the player's own country is always shown
 //! in full. Binary (ironman) saves are read by `pdxbin`.
 
+use crate::pointers::{PtrMap, ROOT};
 use crate::tree::{esc, unique_key, Backend, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
@@ -119,12 +120,12 @@ struct Builder<'a> {
     pos: usize,
     utf8: bool,
     leaves: Vec<Leaf>,
-    editable: HashMap<String, usize>,
+    editable: PtrMap,
     /// Paths always shown in full (the player's country).
     focus: Vec<String>,
     budget: usize,
     /// Pointer of each leaf (same order as `leaves`).
-    leaf_ptrs: Vec<String>,
+    leaf_ptrs: Vec<u32>,
     /// Fields always shown, as path patterns (`*` stands for any one key): the parts of big
     /// sections a game screen reads, such as every Stellaris planet's class and size.
     fields: &'static [&'static str],
@@ -155,6 +156,13 @@ fn decode(b: &[u8], utf8: bool) -> String {
     } else {
         b.iter().map(|&c| super::bethesda_cp1252(c)).collect()
     }
+}
+
+/// Gives `ptr` to the leaf that is added next, number `leaf`.
+pub(super) fn add_leaf(editable: &mut PtrMap, leaf_ptrs: &mut Vec<u32>, ptr: &str, leaf: usize) {
+    let node = editable.node_or_add(ptr).unwrap_or(ROOT);
+    editable.set(node, leaf);
+    leaf_ptrs.push(node);
 }
 
 impl Builder<'_> {
@@ -188,8 +196,7 @@ impl Builder<'_> {
                 }
             }
         };
-        self.editable.insert(ptr.to_string(), self.leaves.len());
-        self.leaf_ptrs.push(ptr.to_string());
+        add_leaf(&mut self.editable, &mut self.leaf_ptrs, ptr, self.leaves.len());
         self.leaves.push(Leaf { start: t.start, end: t.end, kind });
         v
     }
@@ -384,12 +391,12 @@ impl Builder<'_> {
                 let (from, to) = (format!("{ptr}/{i}"), format!("{ptr}/{}", esc(&key)));
                 let last = item_leaves.get(i + 1).copied().unwrap_or(end);
                 for leaf in item_leaves[i]..last {
-                    let old = &self.leaf_ptrs[leaf];
-                    if old == &from || old.starts_with(&format!("{from}/")) {
+                    let old = self.editable.ptr(self.leaf_ptrs[leaf]);
+                    if old == from || old.starts_with(&format!("{from}/")) {
                         let new = format!("{to}{}", &old[from.len()..]);
-                        self.editable.remove(old);
-                        self.editable.insert(new.clone(), leaf);
-                        self.leaf_ptrs[leaf] = new;
+                        self.editable.remove(&old);
+                        self.editable.insert_str(&new, leaf);
+                        self.leaf_ptrs[leaf] = self.editable.node_or_add(&new).unwrap_or(ROOT);
                     }
                 }
                 kv.insert(key, v);
@@ -549,19 +556,19 @@ fn lane_leaves(b: &mut Builder, view: &mut Value) -> Lanes {
         };
         let text = block.entries.iter().map(|e| e.0.to_string()).collect::<Vec<_>>().join(" ");
         let ptr = format!("/galactic_object/{sid}/hyperlane_targets");
-        b.editable.insert(ptr.clone(), b.leaves.len());
-        b.leaf_ptrs.push(ptr);
+        add_leaf(&mut b.editable, &mut b.leaf_ptrs, &ptr, b.leaves.len());
         b.leaves.push(Leaf { start: block.span.0, end: block.span.1, kind: Kind::Lanes(out.systems.len()) });
         obj.insert("hyperlane_targets".into(), Value::from(text));
         out.by_id.insert(id, out.systems.len());
         out.systems.push(block);
     }
     // The lanes' own values are written through `hyperlane_targets`: one pass over the leaves.
-    for p in &b.leaf_ptrs {
+    for &n in &b.leaf_ptrs {
+        let p = b.editable.ptr(n);
         let Some(rest) = p.strip_prefix("/galactic_object/") else { continue };
         let Some((sid, tail)) = rest.split_once('/') else { continue };
         if tail.starts_with("hyperlane/") && sid.parse::<u32>().is_ok_and(|id| out.by_id.contains_key(&id)) {
-            b.editable.remove(p);
+            b.editable.remove(&p);
         }
     }
     out
@@ -855,7 +862,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let utf8 = std::str::from_utf8(d).is_ok();
     let toks = tokenize(&d[skip..]).into_iter().map(|t| Token { start: t.start + skip, end: t.end + skip, ..t }).collect();
     let fields = if magic(d).is_none() && !is_eu3(d) { STELLARIS_FIELDS } else { &[] };
-    let mut b = Builder { d, toks, pos: 0, utf8, leaves: vec![], editable: HashMap::new(), focus: focus_paths(d, utf8), budget: SECTION_BUDGET, leaf_ptrs: vec![], fields, lane_blocks: HashMap::new(), star_classes: HashMap::new(), marks: HashMap::new(), odd: HashMap::new() };
+    let mut b = Builder { d, toks, pos: 0, utf8, leaves: vec![], editable: PtrMap::new(), focus: focus_paths(d, utf8), budget: SECTION_BUDGET, leaf_ptrs: vec![], fields, lane_blocks: HashMap::new(), star_classes: HashMap::new(), marks: HashMap::new(), odd: HashMap::new() };
     let mut view = b.block("", true);
     let lanes = lane_leaves(&mut b, &mut view);
     let bodies = bodies::body_leaves(&mut b, &mut view);
@@ -878,7 +885,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     );
     if kind == "Stellaris save" {
         // Leaders go from level 1 to 10.
-        let levels: Vec<String> = doc.editable.keys().filter(|p| p.starts_with("/leaders/") && p.ends_with("/level") && p.matches('/').count() == 3).cloned().collect();
+        let levels: Vec<String> = doc.editable.iter().map(|(p, _)| p).filter(|p| p.starts_with("/leaders/") && p.ends_with("/level") && p.matches('/').count() == 3).collect();
         doc.limit(&levels, 1, 10);
     }
     Ok(doc)

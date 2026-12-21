@@ -238,8 +238,8 @@ Metro	sample	public saves from savegameworld.com (Metro 2033 Redux, Last Light R
 Mewgenics	none	no public save found
 Middle-earth: Shadow of War	sample	public save pack from a save-sharing site (two Steam saves)
 Mgsv	sample	public practice/speedrun save pack
-Minecraft	sample	public fixture from the hematite_nbt repository; player files of Java 1.21.1 (data version 3955) from a public world repository; the item component layouts of 1.20.5 to 1.21.5+ and enchantments are synthetic
-MinecraftBedrock	sample	public example worlds of Bedrock 1.16 to 1.20 (an R package's example data and a world converter's test fixtures); level.dat only
+Minecraft	sample	public worlds, player files and game_rules.dat files from public repositories (data versions 1976 to 5023) and a fixture from the hematite_nbt repository
+MinecraftBedrock	sample	public example worlds of Bedrock 1.16 to 1.21.123 (an R package's example data, a world converter's test fixtures and public repositories), level.dat and the player in the world's database
 Minecraft Dungeons	sample	public saves from savegame.pro and a public backup repository
 MISERY	sample	public world save from a save-sharing site
 Mon Bazou	sample	public saves from savegame.pro (pc-mon-bazou-savegame)
