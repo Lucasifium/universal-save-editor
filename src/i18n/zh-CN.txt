@@ -747,6 +747,209 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜索驱动器
 
+# src/game_ui/ffpr.rs, src/formats.rs
+
+The Sims 4 save: the file grows when you save. Close the game first.
+= 模拟人生 4 存档：保存后文件会变大。请先关闭游戏。
+
+The only spell of its kind this character knows. Learn another one first.
+= 该角色会的唯一一个此类魔法。请先学会另一个。
+
+# src/game_ui: spells, armour and weapon tiers, job levels
+
+Game screen: HQ resources and soldiers (rank, kills, missions, ability points, stats including armour and shield) and, in War of the Chosen, the abilities each soldier has learned (tick to teach, untick to forget). Weapons and armour can move to another tier. The save may change size
+= 游戏界面：HQ 资源和士兵（等级、击杀数、任务数、能力点、包括护甲和护盾在内的属性），以及《战争的选民》中每名士兵已学会的技能（勾选即学会，取消勾选即遗忘）。武器和护甲可以换成其他等级。存档大小可能改变
+
+Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time, and owned items by name (rosary beads, prayers, relics and sword hearts can be added or taken out)
+= 游戏界面：Tears of Atonement、生命值和 fervour、bile flasks、每项永久属性升级、完成度和游戏时间，以及按名称列出的所持物品（念珠、祈祷、遗物和剑之心可以添加或移除）
+
+Game screen: level, experience, money, unspent points, the five attributes, skill levels, kills and deaths (stash files aren't read).
+= 游戏界面：等级、经验、金钱、未分配点数、五项属性、技能等级、击杀数和死亡次数（不读取仓库文件）。
+
+Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), satisfaction points, friendship and romance with other Sims, traits and job levels. The file grows when saved. Game versions 1.112 to 1.124
+= 游戏界面：每个家庭一个标签页，显示资金，以及每个模拟市民的需求和技能等级（所有技能最大化、填满所有需求）、满意度点数、与其他模拟市民的友谊和浪漫、特征和工作等级。保存后文件会变大。游戏版本 1.112 至 1.124
+
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields, and the dye colour and upgrade of armour. Decrypted Switch saves of any game version. Food and key items are left alone
+= 游戏界面:卢比、最大心数、体力和电池、小马点数,以及材料数量(带有按游戏上限设置的“最大制作材料”按钮)和按名称显示的箭的数量,另有武器、弓和盾的耐久度与加成,以及防具的染色与强化。支持任何游戏版本的已解密 Switch 存档。食物和关键道具保持不变。
+
+Game screen: the passive tree and specialised skill trees point by point (kept within the trees' own rules), the implicit, affix and unique rolls and forging potential of every item with Max rolls buttons, and level, experience, deaths, respecs and the hardcore and masochist flags of an offline character.
+= 游戏界面：按点数编辑被动天赋树和专精技能树（遵守天赋树规则），每件物品的固有、词缀和传奇数值及锻造潜能（带数值调到最高按钮），以及离线角色的等级、经验、死亡次数、洗点次数和硬核、受虐标记。
+
+Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have). Satisfaction points and each pair's friendship and romance are saved back too.
+= 家庭资金、需求和技能等级会写回游戏数据，数据以未压缩形式存放在包中（文件会变大）。请先关闭游戏。青少年及以上模拟市民的性格特征可以换成其他特征（只选你拥有的资料片中的特征）。满意度点数以及每对模拟市民的友谊和浪漫也会写回。
+
+Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. A job's level stays on the career's current track or branch, and gives no promotion rewards. Skills and jobs from packs whose highest level isn't known are listed but not changed. A teen's or grown-up's personality traits can be swapped for others, one for one; pick only traits from packs you have. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first.
+= 需求范围为 -100 到 100。技能按等级设置：模拟市民会得到该等级起始的点数，但不会获得游戏途中发放的奖励。工作等级保持在当前职业的路线或分支内，不会发放晋升奖励。最高等级未知的资料片技能和工作只列出、不更改。青少年及以上模拟市民的性格特征可以逐个换成其他特征；只选你拥有的资料片中的特征。资金最多 99,999,999。保存时游戏数据以未压缩形式存储，因此文件会变大。请先关闭游戏。
+
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour can be dyed and upgraded (0 to 4); food and key items are not edited. Durability can be set up to the largest number the save holds, so keep it near the item's own maximum. Online play with an edited save can get the console banned.
+= 来自已解密的 Switch 转储或模拟器存档文件夹(slot_00 至 slot_05)的 progress.sav。卢比、心、体力、电池、小马点数,以及材料和箭的数量。可编辑武器、弓和盾的耐久度与加成,防具可以染色和强化(0 至 4);食物和关键道具不可编辑。耐久度最高可设为存档能容纳的最大数值,请保持在物品自身最大值附近。使用已编辑的存档进行在线游戏可能导致主机被封禁。
+
+Tears of Atonement, current health and fervour, the upgrade levels of each stat and the flask count. Rosary beads, prayers, relics and sword hearts can be added or taken out. Bones and quest items are shown only, because owning them early can break the story.
+= 赎罪之泪、当前生命值和狂热值、各属性的升级等级和药瓶数量。念珠、祈祷、遗物和剑之心可以添加或移除。骸骨和任务物品仅作显示，因为过早拥有它们可能破坏剧情。
+
+Learned magic and abilities, shown only.
+= 已学会的魔法和能力，仅供查看。
+
+This character already knows three spells of this level.
+= 该角色已学会此等级的三个魔法。
+
+Tick a spell to learn it. A character can know three spells of each level, so untick one first when a level is full.
+= 勾选魔法即可学会。每个角色每个等级最多会三个魔法，等级已满时请先取消勾选一个。
+
+Tick a spell to learn it. Only the kinds of magic this character already uses are listed.
+= 勾选魔法即可学会。仅列出该角色已经会用的魔法类型。
+
+Weapons and armour with a drop-down can move to another tier. Change them in a save made at base, not during a mission. The soldier's class is shown only.
+= 带下拉列表的武器和护甲可以换成其他等级。请在基地中保存的存档里更改，不要在任务途中更改。士兵职业仅供查看。
+
+Conventional
+= 常规
+
+Magnetic
+= 磁力
+
+Beam
+= 光束
+
+Basic
+= 基础
+
+Plated
+= 板甲
+
+Powered
+= 动力
+# src/game_ui/simple/specs/part_02.rs
+
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.
+= %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher 中的 .sav（第一部游戏）。读取界面上的 Newbucks 会一起更改。超过上限的能量会被游戏削减。先按名称为格子选择物品，再设置数量。选择“Empty slot”可清空格子。超过吸尘背包容量的数量可能会被游戏削减。在珀罗市场中，0 表示全价。
+
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\MonomiPark\\SlimeRancher2; the one ending in _0 is the newest of its slot. The load screen's newbucks are changed with yours. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Extra tanks and the water tank can be added but not taken away.
+= %USERPROFILE%\AppData\LocalLow\MonomiPark\SlimeRancher2 中的 .sav，以 _0 结尾的是该存档位最新的一个。读取界面上的 Newbucks 会一起更改。先按名称为格子选择物品，再设置数量。选择“Empty slot”可清空格子。额外储罐和水箱只能添加，不能移除。
+
+Refinery
+= 精炼厂
+
+Plort market
+= 珀罗市场
+
+Upgrade parts
+= 升级零件
+
+Silos and feeders
+= 筒仓和喂食器
+
+Corral upgrades
+= 畜栏升级
+
+Coop upgrades
+= 鸡舍升级
+
+Garden upgrades
+= 菜园升级
+
+Silo upgrades
+= 筒仓升级
+
+Raises every plort and Slime Science resource in the refinery to 999, the most it holds of each.
+= 将精炼厂中的每种珀罗和史莱姆科学资源提升到 999，即每种的存放上限。
+
+Rainbow Coins
+= 彩虹币
+
+Sprinkles
+= 彩糖
+
+Heart Module
+= 心脏模块
+
+Regenerator
+= 再生器
+
+Power Injector
+= 能量注入器
+
+Tank Booster
+= 储罐增幅器
+
+Extra Tank
+= 额外储罐
+
+Water Tank
+= 水箱
+
+Tank Guard
+= 储罐防护
+
+Dash Boots
+= 冲刺靴
+
+Pulse Wave
+= 脉冲波
+
+Resource Harvester
+= 资源采集器
+
+Golden Sureshot
+= 黄金神射
+
+Shadow Sureshot
+= 暗影神射
+
+Drone Archive Key
+= 无人机档案钥匙
+
+High Walls
+= 高墙
+
+Air Net
+= 空中网
+
+Solar Shield
+= 遮阳罩
+
+Music Box
+= 音乐盒
+
+Vitamizer
+= 维生素机
+
+Sprinkler
+= 洒水器
+
+Scareslime
+= 史莱姆稻草人
+
+Storage 2
+= 存储 2
+
+Storage 3
+= 存储 3
+
+Storage 4
+= 存储 4
+
+Improved Storage Capacity
+= 更大存储容量
+
+Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, the refinery, the plort market, and the items in the vacpack and ranch storage slots
+= 游戏界面：Newbucks（读取界面的副本会同步）、生命、能量、辐射和史莱姆钥匙、吸尘背包升级、精炼厂、珀罗市场，以及吸尘背包和牧场存储格子中的物品
+
+Game screen: newbucks and the other currencies, health and energy, the vacpack upgrades with their levels, upgrade parts, the refinery, the items in the vacpack and silos, and the upgrades of each corral, coop, garden and silo
+= 游戏界面：Newbucks 和其他货币、生命和能量、吸尘背包升级及其等级、升级零件、精炼厂、吸尘背包和筒仓中的物品，以及每个畜栏、鸡舍、菜园和筒仓的升级
+
+<date>_<slot>_<n>.sav (0 is the newest)
+= <date>_<slot>_<n>.sav（0 为最新）
+
+Sets how flooded the market is with each plort to 0. Prices drop again as you sell.
+= 将每种珀罗的市场饱和度设为 0。出售后价格会再次下降。
+
+Full price for all plorts
+= 所有珀罗恢复全价
+
+Every plort is at full price already.
+= 所有珀罗已经是全价。
+
 # src/game_ui/cult.rs
 
 Unknown ({0})
@@ -950,12 +1153,6 @@ Discovered potions
 
 Discovered events
 = 已发现的事件
-
-savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt, and what you own by name: rosary beads and sword hearts can be added or taken out; prayers, relics, bones and quest items are shown only, as owning them early can break the story.
-= savegame_N.save（base64 封装的 JSON，会自动打开和关闭）。赎罪之泪、当前生命值和狂热值、各属性的升级等级、药瓶数量和罪孽，以及按名称列出的所持物品：念珠和剑之心可以添加或移除；祈祷、遗物、骸骨和任务物品仅作显示，因为过早拥有它们可能破坏剧情。
-
-Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time, and owned items by name (rosary beads and sword hearts can be added or taken out). The save's base64 wrapping is opened and closed for you. Checked on public saves
-= 游戏界面：Tears of Atonement、生命值和 fervour、bile flasks、每项永久属性升级、完成度和游戏时间，以及按名称列出的所持物品（念珠和剑之心可以添加或移除）。存档的 base64 外层会为你解开并重新封装。已在公开存档上检查
 
 Rosary beads
 = 念珠
@@ -12415,9 +12612,6 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game an
 
 A .a7s save (Documents\\Anno 1800\\accounts\\<id>\\<profile>\\savegame). Coins are your company's money; the load screen's figure is changed with them. Other amounts of your company's storage are in the Tree, by GUID.
 = .a7s存档（Documents\Anno 1800\accounts\<id>\<profile>\savegame）。金币是贵公司的资金；载入界面显示的金额随之改变。公司仓库中的其他数量在树中按GUID列出。
-
-A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game; Slime Rancher 2 isn't read yet). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Vacpack slots take a game item id (the list shows the name); a slot with no item or no count is emptied, and counts above your tank's size may be cut back by the game.
-= %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher 中的.sav（第一部游戏；暂不支持读取Slime Rancher 2）。载入界面的newbucks随您的一同更改。超过最大值的能量会被游戏削减。吸尘背包栏位填入游戏的物品ID（列表会显示名称）；没有物品或数量的栏位会被清空，超过储罐容量的数量可能被游戏削减。
 
 A .savegame from Saved Games\\Tyranny (a zip; its MobileObjects.save is edited, the rest is kept). Money, camping supplies, and each character's experience, attributes, skill points and skills.
 = Saved Games\Tyranny中的.savegame（zip；编辑其中的MobileObjects.save，其余保持不变）。金钱、露营补给，以及每个角色的经验、属性、技能点和技能。
@@ -27566,9 +27760,6 @@ Game screen: Gold, the five strategy tomes and every officer's Health, Attack, D
 Game screen: Growth Points, Gems, each officer's health, Musou, attack, defense and speed, and the weapon attribute orbs and crafting materials you own. Checked on a public save
 = 游戏界面：Growth Points、Gems、每位武将的生命、无双、攻击、防御和速度，以及你拥有的武器属性宝珠和制作材料。已在公开存档上检查
 
-Game screen: HQ resources and soldiers (rank, kills, missions, ability points, stats including armour and shield) and, in War of the Chosen, the abilities each soldier has learned (tick to teach, untick to forget); the save may change size, and is unpacked and packed again on save.
-= 游戏界面：HQ 资源和士兵（等级、击杀数、任务数、能力点、包括护甲和护盾在内的属性），以及《战争的选民》中每名士兵已学会的技能（勾选即学会，取消勾选即遗忘）；存档大小可能改变，保存时会解包并重新打包。
-
 Game screen: HoloCoins and the levels of every Holo House upgrade (ATK, HP, SPD, crit, pickup range, haste, damage resistance, regen, EXP, money gain, rerolls and the rest). The save_n.dat is base64 JSON, unpacked and packed again. Checked on a public save
 = 游戏界面：HoloCoins 以及每项 Holo House 升级的等级（ATK、HP、SPD、暴击、拾取范围、急速、伤害抗性、回复、EXP、金钱获取、重掷次数等）。save_n.dat 是 base64 JSON，会解包并重新打包。已在公开存档上检查
 
@@ -28067,17 +28258,11 @@ Game screen: level and experience (to 40), skill points, gold (to 2 billion), mo
 Game screen: level, experience, ability points, life and energy cells, keystones, mapstones, deaths, and every skill and ability-tree upgrade to tick on or off; the load menu's copy of life and energy is kept in step. Definitive Edition and the original. Checked on a public save
 = 游戏界面：等级、经验、能力点、生命和能量单元、keystone、mapstone、死亡次数，以及每项可勾选开关的技能和能力树升级；读取菜单中的生命和能量副本会同步更新。适用于 Definitive Edition 和原版。已在公开存档上检查
 
-Game screen: the passive tree and specialised skill trees point by point (kept within the trees' own rules), the implicit, affix and unique rolls and forging potential of every item with Max rolls buttons, and level, experience, deaths, respecs and the hardcore and masochist flags of an offline character. The save's EPOCH header is kept. Items saved by the newest game versions are only shown until their layout is checked on a real save. Checked on public saves
-= 游戏界面：按点数编辑被动天赋树和专精技能树（遵守天赋树规则），每件物品的固有、词缀和传奇数值及锻造潜能（带数值调到最高按钮），以及离线角色的等级、经验、死亡次数、洗点次数和硬核、受虐标记。存档的 EPOCH 头会保留。最新游戏版本保存的物品在其格式经真实存档验证之前仅供查看。已用公开存档检查
-
 Game screen: level, experience, fame, gold, unspent points, the four stats, health, mana and item stacks; scrambled again with its checksum. Saves in the older 0x40 format aren't supported.
 = 游戏界面：等级、经验、名望、金币、未分配点数、四项属性、生命值、法力值和物品堆叠；会连同校验和重新混淆。不支持较旧的 0x40 格式存档。
 
 Game screen: level, experience, money, crystal points, perk points, health, mana, rage and every kind of ammunition; weapons and upgrades are in the Tree. Each .bin is a zip whose text is opened and packed again for you. Checked on a public save
 = 游戏界面：等级、经验、金钱、水晶点数、特技点、生命值、法力值、怒气以及每种弹药；武器和升级在树状视图中。每个 .bin 都是一个 zip，其中的文本会为你打开并重新打包。已在公开存档上检查
-
-Game screen: level, experience, money, unspent points, the five attributes and skill levels (stash files aren't read).
-= 游戏界面：等级、经验、金钱、未分配点数、五项属性和技能等级（不读取仓库文件）。
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Items and weapons are left as they are. Checked on public saves
 = 游戏界面：每个角色存档的等级、经验、技能点、金钱、技能等级和弹药。物品和武器保持原样。已在公开存档上检查
@@ -28241,14 +28426,8 @@ Game screen: munny, difficulty, magic levels, the ten party members' level, expe
 Game screen: name, gold, experience, play time, party members and the item, weapon and armor ids; the save's .NET BinaryFormatter data is opened and written back. Checked on public saves
 = 游戏界面：名称、金币、经验、游戏时间、队伍成员以及物品、武器和护甲的 ID；存档的 .NET BinaryFormatter 数据会被打开并写回。已在公开存档上检查
 
-Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, and the items in the vacpack's slots and the ranch's storage slots, changed in place. Checked on public saves of version 1.4; Slime Rancher 2 isn't read yet
-= 游戏界面：newbucks（读取画面中的副本会随之更新）、生命值、能量、辐射和史莱姆钥匙，就地修改。已在 1.4 版的公开存档上检查；暂不读取 Slime Rancher 2（吸尘背包升级，以及背包栏位和牧场储存栏位中的物品，就地修改）
-
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file
 = 游戏界面：nuggets、胜场、死亡次数和游戏局数，以及每个 agent、物品、特质和楼层的解锁状态及其花费。已在公开的解锁文件上检查
-
-Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), satisfaction points, friendship and romance with other Sims, traits and jobs. Edits are written back into the game data, which is stored uncompressed, so the file grows. Checked on public saves from game versions 1.112 to 1.124
-= 游戏界面：每个家庭一个标签页，显示资金，以及每个模拟市民的需求和技能等级（所有技能最大化、填满所有需求）、满意度点数、与其他模拟市民的友谊和浪漫、特征和工作。修改会写回游戏数据，数据以未压缩形式保存，因此文件会变大。已用游戏版本 1.112 至 1.124 的公开存档检查
 
 Game screen: overall score, masks, levels and weapons unlocked, the hidden puzzle's letters, and each level's rank and high score; the save's file bundle is kept as it was apart from the values you change. Checked on a public save
 = 游戏界面：总分、已解锁的面具、关卡和武器、隐藏谜题的字母，以及每个关卡的评级和最高分；除你修改的数值外，存档的文件包保持原样。已在公开存档上检查
@@ -33482,9 +33661,6 @@ ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's
 = Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames 中的 ManualSave_<n>__<名称>.sav 和自动存档（UserProfile.sav 和 NGPDataSaveSlot.sav 是单独的文件）。光彩、信用点、三种精华、情报，以及你拥有的每种试剂的数量。保存时会重新生成两层压缩和存档的两个校验和。英雄等级、友谊和卡牌不会被编辑。请先关闭游戏。
 
 # Tears of the Kingdom
-progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour can be dyed; food and key items are not edited. Durability can be set up to the largest number the save holds, so keep it near the item's own maximum. Online play with an edited save can get the console banned.
-= 来自已解密的 Switch 转储或模拟器存档文件夹(slot_00 至 slot_05)的 progress.sav。卢比、心、体力、电池、小马点数,以及材料和箭的数量。可编辑武器、弓和盾的耐久度与加成,防具可以染色;食物和关键道具不可编辑。耐久度最高可设为存档能容纳的最大数值,请保持在物品自身最大值附近。使用已编辑的存档进行在线游戏可能导致主机被封禁。
-
 Battery size
 = 电池容量
 
@@ -33499,9 +33675,6 @@ Close the game or emulator first. Food, key items and the map are not edited. It
 
 progress.sav (one per slot folder, with caption.sav and the screenshot)
 = progress.sav（每个存档位文件夹一个，附带 caption.sav 和截图）
-
-Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields, and the dye colour of armour. Decrypted Switch saves of any game version. Food and key items are left alone. Checked on a public save
-= 游戏界面:卢比、最大心数、体力和电池、小马点数,以及材料数量(带有按游戏上限设置的“最大制作材料”按钮)和按名称显示的箭的数量,另有武器、弓和盾的耐久度与加成,以及防具的染色。支持任何游戏版本的已解密 Switch 存档。食物和关键道具保持不变。已在公开存档上检查
 
 # The Minish Cap
 An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
@@ -37859,12 +38032,6 @@ Young adult
 {0} (level {1})
 = {0}（等级 {1}）
 
-Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have); jobs are shown but not changed. Satisfaction points and each pair's friendship and romance are saved back too.
-= 家庭资金、需求和技能等级会写回游戏数据，数据以未压缩形式存放在包中（文件会变大）。请先关闭游戏。青少年及以上模拟市民的性格特征可以换成其他特征（只选你拥有的资料片中的特征）；工作只显示，不会更改。满意度点数以及每对模拟市民的友谊和浪漫也会写回。
-
-Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and jobs are shown only. A teen's or grown-up's personality traits can be swapped for others, one for one; pick only traits from packs you have. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first.
-= 需求范围为 -100 到 100。技能按等级设置：模拟市民会得到该等级起始的点数，但不会获得游戏途中发放的奖励。最高等级未知的资料片技能只列出、不更改，工作仅显示。青少年及以上模拟市民的性格特征可以逐个换成其他特征；只选你拥有的资料片中的特征。资金最多 99,999,999。保存时游戏数据以未压缩形式存储，因此文件会变大。请先关闭游戏。
-
 Persona
 = 人格面具
 
@@ -38231,9 +38398,6 @@ Vacpack slots
 
 Ranch storage slots
 = 牧场储存栏位
-
-Item id
-= 物品ID
 
 Skill cards
 = 技能卡
@@ -38844,9 +39008,6 @@ Nothing found. Try fewer letters, or a short name such as bg3 or ff7.
 
 {0} ({1}) save: decrypted with the codes from its Apollo patch file, and packed again the same way when you save.
 = {0}（{1}）存档：已用其 Apollo 补丁文件中的代码解密，保存时以同样方式重新打包。
-
-The Sims 4 save: households, their funds and each Sim's needs, skills, traits and jobs are shown; funds, needs and skill levels are written back into the game data, which is stored uncompressed (the file grows). Close the game first.
-= 模拟人生 4 存档：显示家庭、资金以及每个模拟市民的需求、技能、特征和工作；资金、需求和技能等级会写回游戏数据，并以未压缩方式保存（文件会变大）。请先关闭游戏。
 
 The Sims 3 save: households, funds, Sims, lifetime reward points and skills are shown; the game data is stored uncompressed when you save (the file grows). Close the game first.
 = 模拟人生 3 存档：显示家庭、资金、模拟市民、终身奖励点数和技能；保存时游戏数据以未压缩方式保存（文件会变大）。请先关闭游戏。
@@ -39668,9 +39829,6 @@ Agent details
 Agent:
 = 特工：
 
-Class and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save.
-= 职业和装备只显示，不修改：游戏把它们存成列表，本编辑器无法在不危及存档的情况下扩充。
-
 Learned
 = 已习得
 
@@ -39884,9 +40042,6 @@ A spell at 100 % is learned. Learn all magic sets every spell this character has
 Skill level is each spell's experience as the game keeps it.
 = 技能等级是游戏保存的每个魔法的经验值。
 
-Learned magic and abilities, read from the save. Adding new ones isn't offered yet.
-= 从存档读取的已学会魔法与能力。暂不提供添加新的功能。
-
 # src/game_ui/nioh2.rs
 
 Familiarity
@@ -40013,12 +40168,6 @@ Max rolls
 
 Node
 = 节点
-
-Items saved by newer game versions are only shown: their layout hasn't been checked against a real save yet.
-= 较新游戏版本保存的物品仅供查看：其格式尚未在真实存档上验证。
-
-This item was saved by a newer game version whose item layout hasn't been checked against a real save, so it is only shown.
-= 此物品由较新的游戏版本保存，其物品格式尚未在真实存档上验证，因此仅供查看。
 
 Nothing to change on this item.
 = 这件物品没有可更改的内容。

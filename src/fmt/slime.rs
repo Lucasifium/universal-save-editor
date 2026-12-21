@@ -13,10 +13,20 @@
 //! n and n pairs of i32 and float: how the slime feels), the same record the ranch's storage
 //! (silos) keeps. Worked out from public speedrun saves; the record framing matches SavePrism's
 //! notes on Slime Rancher 2 (MIT), and upgrade ids follow the game's upgrade list.
+//!
+//! The rest of the player record is dictionaries and lists: the slots by vacpack mode, mail,
+//! the upgrades on sale and their locks, progress (two), blueprints, those on sale and their
+//! locks, gadgets, refinery counts, the region, the maps found and two flags. The order of the
+//! last few is the one SRML keeps them in. Refinery counts are only offered when the save has
+//! some, all of things a refinery takes. The world record (`SRW` version 22) starts with the
+//! plort market: how flooded it is with each plort, 0 for the full price.
 
-use crate::tree::{Backend, Patches, TreeDoc};
+use super::slime2::{count_fits, Cursor, Dict, PAIR};
+use super::slime_items::ITEMS;
+use crate::tree::{int_in, num, round_f32, Backend, Patches, TreeDoc};
 use serde_json::{json, Map, Value};
 use std::collections::HashMap;
+use std::sync::{Arc, OnceLock};
 
 pub const KIND: &str = "Slime Rancher save";
 const ROOT: &[u8] = b"\x06SRGAME";
@@ -28,6 +38,15 @@ const EMOTIONS: &[u8] = b"\x05SRSED\x02\x00\x00\x00\x00\x30";
 const RANCH: &[u8] = b"\x07SRRANCH";
 /// The record after the ranch's plots (the world's actors); the ranch ends where it starts.
 const ACTOR: &[u8] = b"\x04SRAD\x09\x00\x00\x00\x00\x30";
+
+const WORLD: &[u8] = b"\x03SRW\x16\x00\x00\x00\x00\x30";
+/// The record after the player's lists.
+const DECORATIONS: &[u8] = b"\x05SRDZR\x01\x00\x00\x00\x00\x30";
+
+/// What the refinery holds of each thing at most.
+pub const MAX_REFINERY: i64 = 999;
+/// Far above what a day of selling puts on the market (the rare gold plort starts at 25,000).
+const MAX_MARKET: f64 = 100_000.0;
 
 const FIELDS: [(&str, usize, i64); 5] = [
     ("Newbucks", 12, 999_999_999),
@@ -113,10 +132,94 @@ struct Save {
     upgrades: Option<(usize, usize, Vec<i32>)>,
     pack: Vec<Slot>,
     storage: Vec<Slot>,
+    refinery: Option<Dict>,
+    /// `(plort, how much, where that is)`.
+    market: Vec<(i32, f32, usize)>,
+}
+
+fn name_of(id: i32) -> Option<&'static str> {
+    ITEMS.iter().find(|(i, _)| i.parse() == Ok(id)).map(|(_, n)| *n)
+}
+
+fn is_plort(id: i32) -> bool {
+    name_of(id).is_some_and(|n| n.ends_with(" Plort"))
+}
+
+/// Plorts and science resources; the echoes are for placing, and quicksilver isn't taken.
+fn refined(id: i32) -> bool {
+    (is_plort(id) && id != 167) || (matches!(id, 11000..=11019) && !matches!(id, 11012..=11015))
+}
+
+/// The refinery's counts, at the end of the player's lists. `at` is where the slots start.
+fn refinery(d: &[u8], at: usize) -> Option<Dict> {
+    let mut c = Cursor { d, at };
+    for _ in 0..c.count(10)? {
+        c.i32()?;
+        for _ in 0..c.count(30)? {
+            c.at = slot_at(d, c.at)?.1;
+        }
+        c.is(PAIR)?;
+    }
+    for _ in 0..c.count(17)? {
+        c.open("SRMAIL")?;
+        c.i32()?;
+        c.text()?;
+        c.flag()?;
+        c.close()?;
+    }
+    let locks = |c: &mut Cursor| {
+        (0..c.count(15)?).try_for_each(|_| {
+            c.i32()?;
+            c.flag()?;
+            c.take(8)?;
+            c.is(PAIR)
+        })
+    };
+    c.ints()?;
+    locks(&mut c)?;
+    c.dict()?;
+    for _ in 0..c.count(14)? {
+        c.take(12)?;
+        c.is(PAIR)?;
+    }
+    c.ints()?;
+    c.ints()?;
+    locks(&mut c)?;
+    c.dict()?;
+    let counts = c.dict()?;
+    c.i32()?;
+    c.ints()?;
+    if c.flag()? {
+        c.take(8)?;
+    }
+    c.flag()?;
+    c.is(DECORATIONS)?;
+    Some(counts)
+}
+
+/// The plort market, near the start of the world record.
+fn market(d: &[u8]) -> Option<Vec<(i32, f32, usize)>> {
+    let from = find_once(d, WORLD)? + WORLD.len();
+    let read = |at: usize| -> Option<Vec<(i32, f32, usize)>> {
+        let mut c = Cursor { d, at };
+        let n = c.count(10).filter(|n| (10..=40).contains(n))?;
+        (0..n)
+            .map(|_| {
+                let id = c.i32().filter(|id| is_plort(*id))?;
+                let v = f32::from_le_bytes(c.take(4)?.try_into().ok()?);
+                let at = c.at - 4;
+                c.is(PAIR)?;
+                (0.0..=MAX_MARKET as f32).contains(&v).then_some((id, v, at))
+            })
+            .collect()
+    };
+    (from..from + 256).find_map(read)
 }
 
 /// The upgrade list and the vacpack slots behind the player's fixed fields.
-fn player_lists(d: &[u8], player: usize) -> Option<((usize, usize, Vec<i32>), Vec<Slot>)> {
+type Lists = ((usize, usize, Vec<i32>), Vec<Slot>, Option<Dict>);
+
+fn player_lists(d: &[u8], player: usize) -> Option<Lists> {
     // Fixed fields (24 bytes), the game version text, two i32, two positions.
     let text = player + 24;
     let mut at = text + 1 + usize::from(*d.get(text)?) + 8;
@@ -129,6 +232,7 @@ fn player_lists(d: &[u8], player: usize) -> Option<((usize, usize, Vec<i32>), Ve
     let n = usize::try_from(i32at(d, at)?).ok().filter(|n| *n <= 64)?;
     let ids: Vec<i32> = (0..n).map(|i| i32at(d, at + 4 + 4 * i)).collect::<Option<_>>()?;
     let end = at + 4 + 4 * n;
+    let refinery = refinery(d, end).filter(|r| !r.pairs.is_empty() && r.pairs.iter().all(|(id, n, _)| refined(*id) && *n >= 0));
     let slots = usize::try_from(i32at(d, end + 8)?).ok().filter(|n| (1..=16).contains(n))?;
     let mut at = end + 12;
     let mut pack = vec![];
@@ -137,7 +241,7 @@ fn player_lists(d: &[u8], player: usize) -> Option<((usize, usize, Vec<i32>), Ve
         pack.push(slot);
         at = next;
     }
-    Some(((at_count(end, n), end, ids), pack))
+    Some(((at_count(end, n), end, ids), pack, refinery))
 }
 
 fn at_count(end: usize, n: usize) -> usize {
@@ -175,12 +279,12 @@ fn open(d: &[u8]) -> Option<Save> {
     });
     // The summary's copy only counts when it agrees with the player's.
     let summary_money = summary_money.filter(|&at| i32at(d, at) == i32at(d, player + 12));
-    let (upgrades, pack) = match player_lists(d, player) {
-        Some((u, p)) => (Some(u), p),
-        None => (None, vec![]),
+    let (upgrades, pack, refinery) = match player_lists(d, player) {
+        Some((u, p, r)) => (Some(u), p, r),
+        None => (None, vec![], None),
     };
     let storage = ranch_slots(d).into_iter().filter(|s| pack.iter().all(|p| p.id != s.id)).collect();
-    Some(Save { raw: d.to_vec(), player, summary_money, upgrades, pack, storage })
+    Some(Save { raw: d.to_vec(), player, summary_money, upgrades, pack, storage, refinery, market: market(d).unwrap_or_default() })
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -194,10 +298,34 @@ enum Leaf {
     Upgrade(i32),
     Item(bool, usize),
     Count(bool, usize),
+    Refinery(i32),
+    Market(usize),
 }
 
 #[derive(Clone, Debug)]
 struct B(Save, Vec<Leaf>);
+
+/// An item's name; one that isn't listed goes by its number.
+fn shown(id: i32) -> String {
+    name_of(id).map_or_else(|| id.to_string(), str::to_string)
+}
+
+fn id_of(name: &str) -> Option<i32> {
+    ITEMS.iter().find(|(_, n)| *n == name).map_or(name, |(i, _)| *i).parse().ok()
+}
+
+/// The items a slot can hold, A to Z after the empty slot.
+fn names() -> Arc<Vec<String>> {
+    static NAMES: OnceLock<Arc<Vec<String>>> = OnceLock::new();
+    NAMES
+        .get_or_init(|| {
+            let mut v: Vec<String> = ITEMS.iter().map(|(_, n)| n.to_string()).collect();
+            v[1..].sort();
+            v.dedup();
+            Arc::new(v)
+        })
+        .clone()
+}
 
 fn int(v: &Value) -> Option<i32> {
     v.as_i64().and_then(|n| i32::try_from(n).ok())
@@ -215,6 +343,7 @@ impl Backend for B {
         let mut upgrades = self.0.upgrades.as_ref().map(|u| u.2.clone());
         let mut upgrades_changed = false;
         let mut slots: Vec<(bool, usize)> = vec![];
+        let mut refinery = vec![];
         for (id, v) in changes {
             match self.1[*id] {
                 Leaf::Field(f) => {
@@ -236,6 +365,11 @@ impl Backend for B {
                     }
                     upgrades_changed = true;
                 }
+                Leaf::Refinery(item) => refinery.push((item, int(v).ok_or("Must be a whole number")?)),
+                Leaf::Market(i) => {
+                    let at = self.0.market[i].2;
+                    p.add(at, at + 4, (v.as_f64().ok_or("Must be a number")? as f32).to_le_bytes().to_vec());
+                }
                 Leaf::Item(st, i) | Leaf::Count(st, i) => {
                     if !slots.contains(&(st, i)) {
                         slots.push((st, i));
@@ -248,11 +382,15 @@ impl Backend for B {
             list.iter().for_each(|u| b.extend(u.to_le_bytes()));
             p.add(*from, *end, b);
         }
+        if let (Some(dict), false) = (&self.0.refinery, refinery.is_empty()) {
+            dict.patch(&mut p, &refinery);
+        }
         for (st, i) in slots {
             let s = self.slot(st, i);
             let key = if st { "Storage" } else { "Pack" };
-            let at = |k: &str| view.pointer(&format!("/{key}/{i}/{k}")).and_then(int);
-            let (mut id, mut count) = (at("Item").ok_or("Missing item")?, at("Count").ok_or("Missing count")?);
+            let at = |k: &str| view.pointer(&format!("/{key}/{i}/{k}"));
+            let mut id = at("Item").and_then(Value::as_str).and_then(id_of).ok_or("Missing item")?;
+            let mut count = at("Count").and_then(int).ok_or("Missing count")?;
             // An empty slot has neither an item nor a count.
             if id == 0 || count == 0 {
                 (id, count) = (0, 0);
@@ -277,10 +415,17 @@ impl Backend for B {
                 }
             }
             Leaf::Upgrade(_) => v.as_bool().map(|_| ()).ok_or_else(|| "Must be on or off".to_string()),
-            Leaf::Item(..) => match v.as_i64() {
-                Some(0) => Ok(()),
-                Some(n) if super::slime_items::ITEMS.iter().any(|(i, _)| i.parse() == Ok(n)) => Ok(()),
-                _ => Err("Not an item the vacpack can hold (0 is an empty slot)".to_string()),
+            Leaf::Item(st, i) => {
+                let own = i32at(&self.0.raw, self.slot(st, i).id).map(shown);
+                match v.as_str() {
+                    Some(n) if own.as_deref() == Some(n) || ITEMS.iter().any(|(_, name)| *name == n) => Ok(()),
+                    _ => Err("Not an item the vacpack can hold".to_string()),
+                }
+            }
+            Leaf::Refinery(_) => int_in(v, 0, MAX_REFINERY.into(), "this number").map(|_| ()),
+            Leaf::Market(_) => match v.as_f64() {
+                Some(f) if (0.0..=MAX_MARKET).contains(&f) => Ok(()),
+                _ => Err(format!("Must be a number from 0 to {MAX_MARKET}")),
             },
             Leaf::Count(..) => match v.as_i64() {
                 Some(n) if (0..=MAX_COUNT).contains(&n) => Ok(()),
@@ -288,8 +433,34 @@ impl Backend for B {
             },
         }
     }
+    fn normalize(&self, leaf: usize, v: Value) -> Value {
+        if matches!(self.1[leaf], Leaf::Market(_)) { round_f32(v) } else { v }
+    }
+    /// A slot has both an item and a count or neither.
+    fn check_with(&self, leaf: usize, v: &Value, view: &Value) -> Result<(), String> {
+        self.check(leaf, v)?;
+        let Leaf::Count(st, i) = self.1[leaf] else { return Ok(()) };
+        let item = view.pointer(&format!("/{}/{i}/Item", if st { "Storage" } else { "Pack" })).and_then(Value::as_str);
+        let own = i32at(&self.0.raw, self.slot(st, i).count).unwrap_or(0);
+        count_fits(item.and_then(id_of) == Some(0), v, own.into())
+    }
+    fn choices(&self, leaf: usize, _view: &Value) -> Option<Arc<Vec<String>>> {
+        matches!(self.1[leaf], Leaf::Item(..)).then(names)
+    }
+    /// An item put in an empty slot starts at one; an emptied slot holds none.
+    fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {
+        let Leaf::Item(st, i) = self.1[leaf] else { return vec![] };
+        let at = format!("/{}/{i}", if st { "Storage" } else { "Pack" });
+        let get = |k: &str| view.pointer(&format!("{at}/{k}"));
+        let empty = get("Item").and_then(Value::as_str).and_then(id_of) == Some(0);
+        match get("Count").and_then(Value::as_i64) {
+            Some(0) if !empty => vec![(format!("{at}/Count"), 1.into())],
+            Some(n) if n != 0 && empty => vec![(format!("{at}/Count"), 0.into())],
+            _ => vec![],
+        }
+    }
     fn reshapes(&self, leaf: usize) -> bool {
-        matches!(self.1[leaf], Leaf::Upgrade(_) | Leaf::Item(..) | Leaf::Count(..))
+        matches!(self.1[leaf], Leaf::Upgrade(_) | Leaf::Item(..) | Leaf::Count(..) | Leaf::Refinery(_))
     }
     fn clone_box(&self) -> Box<dyn Backend> {
         Box::new(self.clone())
@@ -323,13 +494,31 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         }
         let mut rows = vec![];
         for (i, slot) in slots.iter().enumerate() {
-            rows.push(json!({ "Item": i32at(d, slot.id)?, "Count": i32at(d, slot.count)? }));
+            rows.push(json!({ "Item": shown(i32at(d, slot.id)?), "Count": i32at(d, slot.count)? }));
             edit.insert(format!("/{key}/{i}/Item"), leaves.len());
             leaves.push(Leaf::Item(storage, i));
             edit.insert(format!("/{key}/{i}/Count"), leaves.len());
             leaves.push(Leaf::Count(storage, i));
         }
         root.insert(key.into(), Value::Array(rows));
+    }
+    if let Some(r) = &s.refinery {
+        let mut m = Map::new();
+        for (id, name) in ITEMS.iter().filter_map(|(i, n)| Some((i.parse().ok()?, n))).filter(|(id, _)| refined(*id)) {
+            m.insert(name.to_string(), r.pairs.iter().find(|p| p.0 == id).map_or(0, |p| p.1).into());
+            edit.insert(format!("/Refinery/{name}"), leaves.len());
+            leaves.push(Leaf::Refinery(id));
+        }
+        root.insert("Refinery".into(), Value::Object(m));
+    }
+    if !s.market.is_empty() {
+        let mut m = Map::new();
+        for (i, (id, v, _)) in s.market.iter().enumerate() {
+            m.insert(shown(*id), round_f32(num((*v).into())));
+            edit.insert(format!("/Market/{}", shown(*id)), leaves.len());
+            leaves.push(Leaf::Market(i));
+        }
+        root.insert("Market".into(), Value::Object(m));
     }
     Some(TreeDoc::new(Value::Object(root), edit, KIND, Box::new(B(s, leaves))))
 }
@@ -352,6 +541,30 @@ mod tests {
         d
     }
 
+    /// The player's lists after the slots, with these refinery counts.
+    fn rest(refinery: &[(i32, i32)]) -> Vec<u8> {
+        let mut d = 1i32.to_le_bytes().to_vec();
+        d.extend(b"\x06SRMAIL\x02\x00\x00\x00\x00\x30\x00\x00\x00\x00\x07welcome\x01\x00\x40");
+        d.extend([1, 0, 0, 0, 3, 0, 0, 0]); // on sale
+        d.extend([1, 0, 0, 0, 12, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0x20]); // locks
+        d.extend([1, 0, 0, 0, 1, 0, 0, 0, 2, 0, 0, 0, 0, 0x20]); // progress
+        d.extend([0; 4]);
+        d.extend([1, 0, 0, 0, 100, 0, 0, 0]); // blueprints
+        d.extend([0; 8]);
+        d.extend([1, 0, 0, 0, 100, 0, 0, 0, 2, 0, 0, 0, 0, 0x20]); // gadgets
+        d.extend((refinery.len() as i32).to_le_bytes());
+        for (id, n) in refinery {
+            d.extend(id.to_le_bytes());
+            d.extend(n.to_le_bytes());
+            d.extend(PAIR);
+        }
+        d.extend([0; 4]);
+        d.extend([1, 0, 0, 0, 0, 0, 0, 0, 0, 1]); // maps found, flags
+        d.extend(DECORATIONS);
+        d.extend(b"\x00\x40");
+        d
+    }
+
     fn sample() -> Vec<u8> {
         let mut d = ROOT.to_vec();
         d.extend(b"\x0b\x00\x00\x00\x00\x30\x05slot1");
@@ -360,6 +573,14 @@ mod tests {
         d.extend([0, 0, 0, 0, 3, 0, 0, 0]);
         d.extend(2760i32.to_le_bytes());
         d.extend(b"\x00\x40 world ");
+        d.extend(WORLD);
+        d.extend([9u8; 40]);
+        d.extend(12i32.to_le_bytes());
+        for (i, id) in [6i32, 36, 5, 25, 4, 38, 60, 73, 109, 52, 78, 7].iter().enumerate() {
+            d.extend(id.to_le_bytes());
+            d.extend((i as f32 + 0.5).to_le_bytes());
+            d.extend(PAIR);
+        }
         d.extend(PLAYER);
         for n in [100i32, 150, 0, 2760, 1, 3760] {
             d.extend(n.to_le_bytes());
@@ -374,10 +595,12 @@ mod tests {
         d.extend(2i32.to_le_bytes());
         d.extend(9i32.to_le_bytes());
         d.extend(6i32.to_le_bytes());
-        d.extend([2, 0, 0, 0, 0, 0, 0, 0]);
+        d.extend([1, 0, 0, 0, 0, 0, 0, 0]);
         d.extend(2i32.to_le_bytes());
         d.extend(slot(9, 34, &[]));
         d.extend(slot(21, 1, &[(1, 0.0), (2, 0.5)]));
+        d.extend(PAIR);
+        d.extend(rest(&[(4, 12), (11008, 3)]));
         d.extend(b"\x00\x40\x00\x40");
         d.extend(RANCH);
         d.extend(slot(0, 0, &[]));
@@ -406,9 +629,9 @@ mod tests {
         assert_eq!(doc.view.pointer("/Upgrades/Jetpack"), Some(&json!(true)));
         assert_eq!(doc.view.pointer("/Upgrades/Tank 1"), Some(&json!(true)));
         assert_eq!(doc.view.pointer("/Upgrades/Air burst"), Some(&json!(false)));
-        assert_eq!(doc.view.pointer("/Pack/0"), Some(&json!({"Item": 9, "Count": 34})));
-        assert_eq!(doc.view.pointer("/Pack/1"), Some(&json!({"Item": 21, "Count": 1})));
-        assert_eq!(doc.view.pointer("/Storage/0"), Some(&json!({"Item": 0, "Count": 0})));
+        assert_eq!(doc.view.pointer("/Pack/0"), Some(&json!({"Item": "Mint Mango", "Count": 34})));
+        assert_eq!(doc.view.pointer("/Pack/1"), Some(&json!({"Item": "Boom Slime", "Count": 1})));
+        assert_eq!(doc.view.pointer("/Storage/0"), Some(&json!({"Item": "Empty slot", "Count": 0})));
     }
 
     #[test]
@@ -420,40 +643,155 @@ mod tests {
         assert_eq!(back.view.pointer("/Upgrades/Air burst"), Some(&json!(true)));
         assert_eq!(back.view.pointer("/Upgrades/Jetpack"), Some(&json!(false)));
         assert_eq!(back.view.pointer("/Upgrades/Tank 1"), Some(&json!(true)));
-        assert_eq!(back.view.pointer("/Pack/1"), Some(&json!({"Item": 21, "Count": 1})));
+        assert_eq!(back.view.pointer("/Pack/1"), Some(&json!({"Item": "Boom Slime", "Count": 1})));
     }
 
     #[test]
     fn slots_change_item_and_count() {
         let mut doc = parse(&sample()).unwrap();
         doc.set("/Pack/0/Count", json!(40)).unwrap();
-        doc.set("/Pack/1/Item", json!(6)).unwrap();
-        doc.set("/Storage/0/Item", json!(7)).unwrap();
+        doc.set("/Pack/1/Item", json!("Pink Plort")).unwrap();
+        doc.set("/Storage/0/Item", json!("Gold Plort")).unwrap();
         doc.set("/Storage/0/Count", json!(25)).unwrap();
         let out = doc.to_bytes().unwrap();
         let back = parse(&out).unwrap();
-        assert_eq!(back.view.pointer("/Pack/0"), Some(&json!({"Item": 9, "Count": 40})));
-        assert_eq!(back.view.pointer("/Pack/1"), Some(&json!({"Item": 6, "Count": 1})));
-        assert_eq!(back.view.pointer("/Storage/0"), Some(&json!({"Item": 7, "Count": 25})));
+        assert_eq!(back.view.pointer("/Pack/0"), Some(&json!({"Item": "Mint Mango", "Count": 40})));
+        assert_eq!(back.view.pointer("/Pack/1"), Some(&json!({"Item": "Pink Plort", "Count": 1})));
+        assert_eq!(back.view.pointer("/Storage/0"), Some(&json!({"Item": "Gold Plort", "Count": 25})));
         // The slime's feelings went with the slime.
         assert!(out.len() < sample().len() + 8 * 3);
     }
 
     #[test]
-    fn an_empty_count_empties_the_slot_and_odd_items_are_refused() {
+    fn picking_empty_slot_empties_it_and_odd_items_are_refused() {
         let mut doc = parse(&sample()).unwrap();
-        doc.set("/Pack/0/Count", json!(0)).unwrap();
+        assert!(doc.set("/Pack/0/Count", json!(0)).is_err());
+        doc.set("/Pack/0/Item", json!("Empty slot")).unwrap();
         let back = parse(&doc.to_bytes().unwrap()).unwrap();
-        assert_eq!(back.view.pointer("/Pack/0"), Some(&json!({"Item": 0, "Count": 0})));
-        assert!(doc.set("/Pack/1/Item", json!(5000)).is_err());
+        assert_eq!(back.view.pointer("/Pack/0"), Some(&json!({"Item": "Empty slot", "Count": 0})));
+        assert!(doc.set("/Pack/1/Item", json!("5000")).is_err());
         assert!(doc.set("/Pack/1/Count", json!(101)).is_err());
     }
 
     #[test]
     fn filling_an_empty_slot_step_by_step_keeps_the_item() {
         let mut doc = parse(&sample()).unwrap();
-        doc.set("/Storage/0/Item", json!(7)).unwrap();
+        doc.set("/Storage/0/Item", json!("Gold Plort")).unwrap();
         doc.set("/Storage/0/Count", json!(25)).unwrap();
-        assert_eq!(doc.view.pointer("/Storage/0"), Some(&json!({"Item": 7, "Count": 25})));
+        assert_eq!(doc.view.pointer("/Storage/0"), Some(&json!({"Item": "Gold Plort", "Count": 25})));
+    }
+
+    #[test]
+    fn refinery_counts_change_and_new_things_are_added() {
+        let raw = sample();
+        let mut doc = parse(&raw).unwrap();
+        assert_eq!(doc.view["Refinery"]["Rad Plort"], 12);
+        assert_eq!(doc.view["Refinery"]["Slime Fossil"], 0);
+        assert!(doc.view["Refinery"].get("Red Echo").is_none());
+        doc.set("/Refinery/Jellystone", json!(999)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out.len(), raw.len());
+        doc.set("/Refinery/Slime Fossil", json!(40)).unwrap();
+        assert!(doc.set("/Refinery/Slime Fossil", json!(1000)).is_err());
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out.len(), raw.len() + 10);
+        let back = parse(&out).unwrap();
+        assert_eq!(back.view["Refinery"], doc.view["Refinery"]);
+        assert_eq!(back.view["Pack"], doc.view["Pack"]);
+    }
+
+    #[test]
+    fn a_refinery_that_does_not_read_as_one_is_left_out() {
+        let good = rest(&[(4, 12)]);
+        // An echo is not something a refinery takes; an empty one is not told from the gadgets.
+        for odd in [rest(&[(11012, 1)]), rest(&[])] {
+            let raw = sample();
+            let from = raw.windows(8).position(|w| w == &good[..8]).unwrap();
+            let end = raw.windows(DECORATIONS.len()).position(|w| w == DECORATIONS).unwrap() + DECORATIONS.len() + 2;
+            let d = [&raw[..from], &odd, &raw[end..]].concat();
+            let doc = parse(&d).unwrap();
+            assert!(doc.view.get("Refinery").is_none());
+            assert_eq!(doc.view["Pack"][0]["Count"], 34);
+        }
+    }
+
+    #[test]
+    fn plort_prices_reset() {
+        let raw = sample();
+        let mut doc = parse(&raw).unwrap();
+        assert_eq!(doc.view["Market"]["Pink Plort"], 0.5);
+        assert_eq!(doc.view["Market"]["Gold Plort"], 11.5);
+        doc.set("/Market/Gold Plort", json!(0)).unwrap();
+        assert!(doc.set("/Market/Pink Plort", json!(-1)).is_err());
+        let out = doc.to_bytes().unwrap();
+        assert!(out.iter().zip(&raw).filter(|(a, b)| a != b).count() <= 4);
+        assert_eq!(parse(&out).unwrap().view["Market"]["Gold Plort"], 0.0);
+    }
+
+    #[test]
+    fn picking_an_item_sets_a_count() {
+        let mut doc = parse(&sample()).unwrap();
+        doc.set("/Storage/0/Item", json!("Pink Plort")).unwrap();
+        assert_eq!(doc.view["Storage"][0]["Count"], 1);
+        doc.set("/Pack/0/Item", json!("Empty slot")).unwrap();
+        assert_eq!(doc.view["Pack"][0]["Count"], 0);
+        assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view["Pack"], doc.view["Pack"]);
+    }
+
+    #[test]
+    fn the_refinery_list_is_what_a_refinery_takes() {
+        let mut want: Vec<&str> = ITEMS.iter().filter(|(i, _)| refined(i.parse().unwrap())).map(|(_, n)| *n).collect();
+        let mut have = super::super::slime_items::REFINERY.to_vec();
+        want.sort();
+        have.sort();
+        assert_eq!(have, want);
+    }
+
+    /// Real saves, from the folder in SLIME_SAVES (read with subfolders).
+    #[test]
+    #[ignore]
+    fn real_saves() {
+        let mut stack = vec![std::path::PathBuf::from(std::env::var("SLIME_SAVES").unwrap())];
+        while let Some(dir) = stack.pop() {
+            for p in std::fs::read_dir(dir).unwrap().map(|f| f.unwrap().path()) {
+                if p.is_dir() {
+                    stack.push(p);
+                    continue;
+                }
+                let raw = std::fs::read(&p).unwrap();
+                let Some(mut doc) = parse(&raw).or_else(|| super::super::slime2::parse(&raw)) else { continue };
+                assert_eq!(doc.to_bytes().unwrap(), raw);
+                println!("{p:?} {} {} values", doc.kind_name, doc.editable.len());
+                for (k, v) in doc.view.as_object().unwrap() {
+                    println!("  {k}: {}", v.to_string().chars().take(300).collect::<String>());
+                }
+                if std::env::var("SLIME_DEEP").is_err() {
+                    continue;
+                }
+                // Every value goes to its lowest and highest and reads back.
+                let mut all: Vec<String> = doc.editable.keys().cloned().collect();
+                all.sort();
+                for at in all {
+                    let was = doc.view.pointer(&at).unwrap().clone();
+                    for v in [json!(1), json!(0), json!(false), json!(true), json!("Pink Plort")] {
+                        // A count of none empties the slot, which then reads back without its item.
+                        if at.ends_with("/Count") && v == 0 {
+                            continue;
+                        }
+                        if (v.is_string(), v.is_boolean()) == (was.is_string(), was.is_boolean()) && doc.set(&at, v).is_ok() {
+                            let back = parse(&doc.to_bytes().unwrap()).or_else(|| super::super::slime2::parse(&doc.to_bytes().unwrap())).unwrap();
+                            assert_eq!(back.view["Player"], doc.view["Player"], "{at}");
+                            for k in ["Refinery", "Upgrades", "Storage", "Plots"] {
+                                assert_eq!(back.view.get(k), doc.view.get(k), "{at}");
+                            }
+                        }
+                    }
+                    let _ = doc.set(&at, was);
+                }
+                if let Ok(out) = std::env::var("SLIME_OUT") {
+                    std::fs::write(out, doc.to_bytes().unwrap()).unwrap();
+                }
+            }
+        }
     }
 }

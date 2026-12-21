@@ -466,7 +466,12 @@ impl<'a> Builder<'a> {
     /// starting at `names[0]`; when it's changed, `tag` and the chosen name go to the `Post`
     /// step given to `finish_with`.
     pub fn option(&mut self, path: &[&str], names: Vec<String>, tag: String) {
-        let Some(first) = names.first().cloned() else { return };
+        self.option_at(path, names, 0, tag);
+    }
+
+    /// The same, with the choice in use now at `now` in `names`.
+    pub fn option_at(&mut self, path: &[&str], names: Vec<String>, now: usize, tag: String) {
+        let Some(first) = names.get(now).cloned() else { return };
         let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
         let id = self.leaves.len();
         self.leaves.push(Leaf { at: 0, kind: Kind::U8, big_endian: false, range: None, names: Some(Arc::new(names)), also: vec![], also_as: vec![], also_less: vec![], values: None, tag: Some(tag.into()), bits: None });

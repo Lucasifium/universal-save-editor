@@ -4,7 +4,7 @@
 
 use super::screens2::filter_box;
 use super::{panel, tabs, GameCtx};
-use crate::fmt::ffpr_names as names;
+use crate::fmt::{ffpr_magic as magic, ffpr_names as names};
 use crate::i18n::{tr, trf};
 use crate::widgets::{choice_editor_named, ListBox};
 use eframe::egui::{self, RichText, Ui};
@@ -111,18 +111,18 @@ fn equipment(ui: &mut Ui, cx: &mut GameCtx, game: u8, who: &str) {
 
 /// The character's learned magic and abilities by name. FF VI keeps every spell with how much
 /// of it is learned (100 = learned); FF II keeps each spell's level. The other games only list
-/// what is learned, so their list is shown as it is.
+/// what is learned: in FF I, III and IV spells can be ticked on and off there.
 fn abilities(ui: &mut Ui, cx: &mut GameCtx, game: u8, who: &str) {
     let base = format!("{who}/abilityList/target");
     let n = match cx.get(&base) {
         Some(Value::Array(a)) => a.len(),
         _ => 0,
     };
-    let rows: Vec<(String, String)> = (0..n)
+    let rows: Vec<(i64, String, String)> = (0..n)
         .filter_map(|i| {
             let id = cx.int(&format!("{base}/{i}/abilityId"))?;
             let name = names::ability_name(game, id).unwrap_or_else(|| trf("Ability {0}", &[&id.to_string()]));
-            Some((name, format!("{base}/{i}/skillLevel")))
+            Some((id, name, format!("{base}/{i}/skillLevel")))
         })
         .collect();
     if rows.is_empty() {
@@ -130,6 +130,8 @@ fn abilities(ui: &mut Ui, cx: &mut GameCtx, game: u8, who: &str) {
         return;
     }
     let levels = matches!(game, 2 | 6);
+    // Spells this character can learn and forget here.
+    let spells = if cx.tree.is_none() { cx.get(who).map(|c| magic::spells(c, game)).unwrap_or_default() } else { vec![] };
     if game == 6 {
         let magic: Vec<String> = (0..n)
             .filter(|i| cx.int(&format!("{base}/{i}/abilityId")).is_some_and(names::is_ff6_magic))
@@ -143,29 +145,96 @@ fn abilities(ui: &mut Ui, cx: &mut GameCtx, game: u8, who: &str) {
         }
     }
     let q = filter_box(ui, &format!("ffpr_magic_q{who}"), &tr("e.g. cure"));
-    let mut shown: Vec<&(String, String)> = rows.iter().filter(|(nm, _)| q.is_empty() || nm.to_lowercase().contains(&q)).collect();
-    shown.sort_by(|a, b| a.0.cmp(&b.0));
-    egui::ScrollArea::vertical().show_list(ui, ("ffpr_magic", who), 320.0, |ui| {
-        egui::Grid::new(("ffpr_magic_grid", who)).num_columns(2).spacing([14.0, 4.0]).striped(true).show(ui, |ui| {
-            if levels {
-                ui.label("");
-                ui.label(RichText::new(if game == 6 { tr("Learned (%)") } else { tr("Skill level") }).strong());
-                ui.end_row();
-            }
-            for (name, p) in shown {
-                ui.label(name); // i18n-ok: an ability name from the game
+    if !spells.is_empty() {
+        spell_ticks(ui, cx, game, who, &spells, &q);
+    }
+    let mut shown: Vec<&(i64, String, String)> = rows.iter().filter(|(id, nm, _)| !spells.contains(id) && (q.is_empty() || nm.to_lowercase().contains(&q))).collect();
+    shown.sort_by(|a, b| a.1.cmp(&b.1));
+    if !shown.is_empty() {
+        egui::ScrollArea::vertical().show_list(ui, ("ffpr_magic", who), 320.0, |ui| {
+            egui::Grid::new(("ffpr_magic_grid", who)).num_columns(2).spacing([14.0, 4.0]).striped(true).show(ui, |ui| {
                 if levels {
-                    cx.compact(ui, p, 90.0);
-                } else {
                     ui.label("");
+                    ui.label(RichText::new(if game == 6 { tr("Learned (%)") } else { tr("Skill level") }).strong());
+                    ui.end_row();
                 }
-                ui.end_row();
-            }
+                for (_, name, p) in shown {
+                    ui.label(name); // i18n-ok: an ability name from the game
+                    if levels {
+                        cx.compact(ui, p, 90.0);
+                    } else {
+                        ui.label("");
+                    }
+                    ui.end_row();
+                }
+            });
         });
-    });
+    }
     ui.weak(match game {
         6 => tr("A spell at 100 % is learned. Learn all magic sets every spell this character has to 100 %."),
         2 => tr("Skill level is each spell's experience as the game keeps it."),
-        _ => tr("Learned magic and abilities, read from the save. Adding new ones isn't offered yet."),
+        1 | 3 if !spells.is_empty() => tr("Tick a spell to learn it. A character can know three spells of each level, so untick one first when a level is full."),
+        4 if !spells.is_empty() => tr("Tick a spell to learn it. Only the kinds of magic this character already uses are listed."),
+        _ => tr("Learned magic and abilities, shown only."),
     });
+}
+
+/// One tick per spell, by level where the game has spell levels, then A to Z.
+fn spell_ticks(ui: &mut Ui, cx: &mut GameCtx, game: u8, who: &str, spells: &[i64], q: &str) {
+    let Some(now) = cx.get(who).cloned() else { return };
+    let before = cx.baseline.pointer(who).cloned();
+    let mut rows: Vec<(i64, i64, String)> = spells
+        .iter()
+        .map(|id| (magic::level(game, *id), *id, names::ability_name(game, *id).unwrap_or_else(|| trf("Ability {0}", &[&id.to_string()]))))
+        .filter(|r| q.is_empty() || r.2.to_lowercase().contains(q))
+        .collect();
+    rows.sort_by(|a, b| (a.0, &a.2).cmp(&(b.0, &b.2)));
+    let mut change = None;
+    egui::ScrollArea::vertical().show_list(ui, ("ffpr_spells", who), 320.0, |ui| {
+        crate::game_ui::row_columns(ui, 260.0, rows.len(), |ui, range, _| {
+            for (level, id, name) in &rows[range] {
+                let known = magic::knows(&now, *id);
+                let mut on = known;
+                let label = if *level > 0 { trf("{0} (level {1})", &[name, &level.to_string()]) } else { name.clone() };
+                let moved = before.as_ref().is_some_and(|b| magic::knows(b, *id) != known);
+                let text = if moved { RichText::new(label).color(crate::theme::fg(ui, crate::theme::MODIFIED)) } else { RichText::new(label) };
+                let locked = if magic::is_last(&now, game, *id) {
+                    Some(tr("The only spell of its kind this character knows. Learn another one first."))
+                } else if !known && !magic::has_room(&now, game, *id) {
+                    Some(tr("This character already knows three spells of this level."))
+                } else {
+                    None
+                };
+                let mut r = ui.add_enabled_ui(locked.is_none(), |ui| crate::widgets::checkbox(ui, &mut on, text)).inner;
+                if let Some(why) = locked {
+                    r = r.on_disabled_hover_text(why);
+                }
+                if r.changed() {
+                    change = Some((*id, on));
+                }
+            }
+        });
+    });
+    let Some(edits) = change.and_then(|(id, on)| magic::set_spell(&now, game, id, on)) else { return };
+    let mut next = now.clone();
+    for (p, v) in &edits {
+        if let Some(slot) = next.pointer_mut(p) {
+            *slot = v.clone();
+        }
+    }
+    // Back to what the save held: its own order too, so the save reads unchanged.
+    match before.filter(|b| magic::same_spells(b, &next)) {
+        Some(b) => {
+            for p in magic::PARTS {
+                if let Some(v) = b.pointer(p) {
+                    cx.set(&format!("{who}{p}"), v.clone());
+                }
+            }
+        }
+        None => {
+            for (p, v) in edits {
+                cx.set(&format!("{who}{p}"), v);
+            }
+        }
+    }
 }

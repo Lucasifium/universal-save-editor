@@ -151,9 +151,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Skills", &label], w[1].at, Kind::U32, 0, 255);
         }
     }
-    for (key, label) in [("playTimeInSeconds", "Play time (seconds)"), ("numberOfKills", "Kills"), ("numberOfDeaths", "Deaths")] {
-        if let Some(v) = word(key).and_then(|t| u32_at(d, t.at)) {
-            b.info(&["Statistics", label], v);
+    if let Some(v) = word("playTimeInSeconds").and_then(|t| u32_at(d, t.at)) {
+        b.info(&["Statistics", "Play time (seconds)"], v);
+    }
+    for (key, label) in [("numberOfKills", "Kills"), ("numberOfDeaths", "Deaths")] {
+        if let Some(t) = word(key) {
+            b.ranged(&["Statistics", label], t.at, Kind::U32, 0, 999_999_999);
         }
     }
     Ok(b.finish("Titan Quest character", Checksum::None).with_note(

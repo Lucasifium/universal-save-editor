@@ -389,8 +389,8 @@ fn read_profile(r: &mut R, version: i32) -> Result<Option<String>, String> {
             if slot == 0 {
                 for (k, idx) in [("Kills", 6usize), ("Deaths", 0), ("Crafts", 1), ("Builds", 2)] {
                     if idx < stats {
-                        let v = f32::from_bits(i32_at(r.b.d, at + idx * 4).unwrap() as u32);
-                        r.b.info(&["Stats", k], crate::tree::f32_value(v));
+                        // Counters kept as whole floats; past 16 million a float skips numbers.
+                        r.b.ranged(&["Stats", k], at + idx * 4, Kind::F32Int, 0, 16_000_000);
                     }
                 }
             }
@@ -950,7 +950,7 @@ pub mod tests {
         assert!(!doc.editable.is_empty(), "{:?}", doc.note);
         let v = &doc.view;
         assert_eq!(v.pointer("/Character/Profile version"), Some(&Value::from(47)));
-        assert_eq!(v.pointer("/Stats/Deaths"), Some(&Value::from(7.0)));
+        assert_eq!(v.pointer("/Stats/Deaths"), Some(&Value::from(7)));
         assert_eq!(v.pointer("/Inventory/Coins/Stack"), Some(&Value::from(120)));
         assert_eq!(v.pointer("/Inventory/Coins/Durability"), Some(&Value::from(50.0)));
         assert_eq!(v.pointer("/Inventory/Wood/Stack"), Some(&Value::from(1)));
