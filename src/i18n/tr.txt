@@ -4629,9 +4629,6 @@ Chapter
 Chapters
 = Bölümler
 
-Chapters 2–4: the inventory's place in the file isn't mapped yet; every line is under Other lines (Advanced).
-= Bölüm 2–4: envanterin dosyadaki yeri henüz haritalanmadı; tüm satırlar Diğer satırlar (Gelişmiş) altında.
-
 Chapters unlocked
 = Açılan bölümler
 
@@ -6361,9 +6358,6 @@ Gambling
 
 Game clock
 = Oyun saati
-
-Game item numbers; 0 is an empty slot.
-= Oyun eşya numaraları; 0 boş bir yuvadır.
 
 Game mode
 = Oyun modu
@@ -13031,9 +13025,6 @@ Chain
 
 Chapter 1
 = Bölüm 1
-
-Chapter 2, 3 or 4
-= Bölüm 2, 3 veya 4
 
 Character & ship
 = Karakter ve gemi
@@ -27288,9 +27279,6 @@ Game screen: CP (money) and its limit, PP, garage size and the race records. Che
 Game screen: Candles of Hope (profile), Relics, torch and inventory (run.json), heroes' HP and stress (actors.json). Checked on saves made before the Kingdoms update; Kingdoms' own files aren't covered
 = Oyun ekranı: Candles of Hope (profil), Kalıntılar, meşale ve envanter (run.json), kahramanların HP'si ve stresi (actors.json). Kingdoms güncellemesinden önce yapılmış kayıtlarda denetlendi; Kingdoms'un kendi dosyaları kapsanmaz
 
-Game screen: Chapter 1 fully (party, inventory as item numbers, Light World); Chapters 2–4: dark dollars and the party's stats and equipment. Every line of the file can be edited.
-= Oyun ekranı: 1. Bölüm tamamen (parti, eşya numaraları olarak envanter, Light World); 2–4. Bölümler: dark dollar'lar ile partinin istatistikleri ve ekipmanı. Dosyanın her satırı düzenlenebilir.
-
 Game screen: Chris or Jill, health, poison, ink ribbons used, the eight inventory slots and all 48 item box slots with item and quantity (Director's Cut saves too). Checked on public saves
 = Oyun ekranı: Chris veya Jill, sağlık, zehir, kullanılan mürekkep şeritleri, sekiz envanter slotu ve eşya ile miktarıyla tüm 48 eşya kutusu slotu (Director's Cut kayıtları da). Herkese açık kayıtlarda denetlendi
 
@@ -28578,8 +28566,8 @@ data000.sav (and the other slots)
 file0 (file9 is a copy; undertale.ini is the load menu)
 = file0 (file9 bir kopyadır; undertale.ini yükleme menüsüdür)
 
-filech1_0 … filech4_2 (chapter and slot; dr.ini is the load menu)
-= filech1_0 … filech4_2 (bölüm ve yuva; dr.ini yükleme menüsüdür)
+filech1_0 … filech5_2 (chapter and slot; dr.ini is the load menu)
+= filech1_0 … filech5_2 (bölüm ve yuva; dr.ini yükleme menüsüdür)
 
 game (no extension)
 = game (uzantısız)
@@ -40417,6 +40405,27 @@ Learn
 
 Learn ability
 = Yetenek öğren
+
+Chapter 2 or later
+= 2. Bölüm veya sonrası
+
+Changing key items can stop the story from moving on.
+= Önemli eşyaları değiştirmek hikâyeyi tıkayabilir.
+
+Changing a Weapon or Armor box keeps the old gear bonus. Equip from the inventory in the game to get the new one.
+= Silah veya Zırh kutusunu değiştirmek eski ekipman bonusunu korur. Yenisini almak için oyunda envanterden kuşanın.
+
+Pick things that exist in the chapter you are playing.
+= Oynadığınız bölümde bulunan şeyleri seçin.
+
+Storage holds 24 items in Chapters 2 and 3, 36 in Chapter 4 and 48 in Chapter 5.
+= Depo 2. ve 3. bölümlerde 24, 4. bölümde 36, 5. bölümde 48 eşya alır.
+
+Phone numbers
+= Telefon numaraları
+
+Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
+= Oyun ekranı: 1-5. bölümlerde grup istatistikleri, ekipman ve büyüler, Karanlık Dünya eşyaları, önemli eşyalar, silahlar, zırhlar ve depo adlarıyla, kara dolarlar ve Aydınlık Dünya. Dosyanın her satırı düzenlenebilir.
 
 This save ({0} MB) is too big to open as a tree in the browser version, so it is shown as hex. Use the desktop app for this one, or use Value search.
 = Bu kayıt ({0} MB) tarayıcı sürümünde ağaç olarak açılamayacak kadar büyük, bu yüzden onaltılık gösteriliyor. Bunun için masaüstü uygulamasını veya Değer aramasını kullanın.

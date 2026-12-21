@@ -4629,9 +4629,6 @@ Chapter
 Chapters
 = Главы
 
-Chapters 2–4: the inventory's place in the file isn't mapped yet; every line is under Other lines (Advanced).
-= Главы 2–4: место инвентаря в файле пока не определено; все строки находятся в разделе «Другие строки» (Дополнительно).
-
 Chapters unlocked
 = Открыто глав
 
@@ -6361,9 +6358,6 @@ Gambling
 
 Game clock
 = Игровые часы
-
-Game item numbers; 0 is an empty slot.
-= Номера предметов игры; 0 — пустой слот.
 
 Game mode
 = Режим игры
@@ -13031,9 +13025,6 @@ Chain
 
 Chapter 1
 = Глава 1
-
-Chapter 2, 3 or 4
-= Глава 2, 3 или 4
 
 Character & ship
 = Персонаж и корабль
@@ -27288,9 +27279,6 @@ Game screen: CP (money) and its limit, PP, garage size and the race records. Che
 Game screen: Candles of Hope (profile), Relics, torch and inventory (run.json), heroes' HP and stress (actors.json). Checked on saves made before the Kingdoms update; Kingdoms' own files aren't covered
 = Экран игры: Candles of Hope (профиль), Relics, факел и инвентарь (run.json), HP и стресс героев (actors.json). Проверено на сохранениях, сделанных до обновления Kingdoms; собственные файлы Kingdoms не охвачены
 
-Game screen: Chapter 1 fully (party, inventory as item numbers, Light World); Chapters 2–4: dark dollars and the party's stats and equipment. Every line of the file can be edited.
-= Экран игры: глава 1 полностью (отряд, инвентарь в виде номеров предметов, Светлый мир); главы 2–4: тёмные доллары, характеристики и снаряжение отряда. Можно править каждую строку файла.
-
 Game screen: Chris or Jill, health, poison, ink ribbons used, the eight inventory slots and all 48 item box slots with item and quantity (Director's Cut saves too). Checked on public saves
 = Экран игры: Крис или Джилл, здоровье, яд, использованные чернильные ленты, восемь слотов инвентаря и все 48 слотов сундука с предметом и количеством (сохранения Director's Cut тоже). Проверено на публичных сохранениях
 
@@ -28578,8 +28566,8 @@ data000.sav (and the other slots)
 file0 (file9 is a copy; undertale.ini is the load menu)
 = file0 (file9 — копия; undertale.ini — меню загрузки)
 
-filech1_0 … filech4_2 (chapter and slot; dr.ini is the load menu)
-= filech1_0 … filech4_2 (глава и слот; dr.ini — меню загрузки)
+filech1_0 … filech5_2 (chapter and slot; dr.ini is the load menu)
+= filech1_0 … filech5_2 (глава и слот; dr.ini — меню загрузки)
 
 game (no extension)
 = game (без расширения)
@@ -40417,6 +40405,27 @@ Learn
 
 Learn ability
 = Изучить умение
+
+Chapter 2 or later
+= Глава 2 или позже
+
+Changing key items can stop the story from moving on.
+= Изменение ключевых предметов может застопорить сюжет.
+
+Changing a Weapon or Armor box keeps the old gear bonus. Equip from the inventory in the game to get the new one.
+= При замене оружия или брони в этих полях остаётся старый бонус. Наденьте вещь из инвентаря в самой игре, чтобы получить новый.
+
+Pick things that exist in the chapter you are playing.
+= Выбирайте то, что есть в главе, которую вы проходите.
+
+Storage holds 24 items in Chapters 2 and 3, 36 in Chapter 4 and 48 in Chapter 5.
+= Хранилище вмещает 24 предмета в главах 2 и 3, 36 в главе 4 и 48 в главе 5.
+
+Phone numbers
+= Телефонные номера
+
+Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
+= Экран игры: характеристики, снаряжение и заклинания отряда, предметы Тёмного мира, ключевые предметы, оружие, броня и хранилище по названиям, тёмные доллары и Светлый мир в главах 1–5. Любую строку файла можно изменить.
 
 This save ({0} MB) is too big to open as a tree in the browser version, so it is shown as hex. Use the desktop app for this one, or use Value search.
 = Это сохранение ({0} МБ) слишком велико, чтобы открыть его деревом в браузерной версии, поэтому оно показано в шестнадцатеричном виде. Используйте для него настольное приложение или поиск значения.

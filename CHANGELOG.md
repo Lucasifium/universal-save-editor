@@ -2,7 +2,8 @@
 
 ## Unreleased
 
-- Big saves open in about half the time and use far less memory, so late-game X4: Foundations saves open in full on most PCs. The browser version says when a file is too big for it.
+- Deltarune: items, gear, storage and spells are listed by name, including in Chapter 2 and later.
+- Big saves open in about half the time and use far less memory, so more late-game X4: Foundations saves open in full. The browser version says when a file is too big for it.
 
 ## 0.9.15
 
