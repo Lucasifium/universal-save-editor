@@ -747,6 +747,71 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# src/game_ui: Nioh 2, S.T.A.L.K.E.R., Salt and Sanctuary
+
+Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Items are listed by name. You can change how many consumables, smithing materials and ammunition you have, and the level, familiarity and effects of your gear. Edit offline only
+= ゲーム画面: アムリタ、ゴールド、レベル、8 つの能力値、各武器・忍術・陰陽術の熟練度経験値。アイテムは名前で表示されます。消費アイテム、鍛冶素材、弾薬の数と、装備のレベル・熟練・効果を変更できます。編集はオフラインでのみ行ってください
+
+Game screen: level, salt, gold, kills, deaths, sanctuary rests, corruption, the playthrough number, your creed, and your standing and devotion with each creed
+= ゲーム画面: レベル、塩、ゴールド、撃破数、死亡回数、聖域での休息回数、腐敗、周回番号、信条、各信条との関係と信仰度
+
+Game screen: money, rank and reputation, how many supplies and ammo boxes you carry, the rounds in each box, and the condition of weapons and suits. The save may change size
+= ゲーム画面：所持金・ランク・評判、持っている物資と弾薬箱の数、各箱の弾数、武器とスーツの状態。セーブのサイズが変わることがあります
+
+Close the game first. Salt and gold are what you carry.
+= 先にゲームを閉じてください。塩とゴールドは所持分です。
+
+datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Devotion runs from 0 to 7, and -1 means you left that creed.
+= ゲームの savedata フォルダー内の datN.slv（キャラクターごとに 1 ファイル）。塩とゴールドはキャラクターの所持分です。信仰度は 0～7 で、-1 はその信条を捨てたことを表します。
+
+<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
+= ゲームの savedgames フォルダーの <name>.sav（Shadow of Chernobyl、Clear Sky）または <name>.scop（Call of Pripyat）。所持金・ランク・評判、物資と弾薬箱の数、武器とスーツの傷み具合。先にゲームを終了してください。
+
+Close the game first. New supplies and ammo boxes go into the backpack, and what you wear or have in a slot stays.
+= 先にゲームを終了してください。追加した物資と弾薬箱はバックパックに入り、装備中やスロット内の物はそのままです。
+
+How much familiarity a piece can reach depends on its rarity. An effect's number is the value the save keeps, which isn't always the number the game shows. Effects without a number box can't be changed.
+= 到達できる熟練は装備のレア度によって異なります。効果の数値はセーブに保存された値で、ゲーム内の表示と同じとは限りません。数値欄のない効果は変更できません。
+
+Ammo boxes
+= 弾薬箱
+
+Condition (%)
+= 状態 (%)
+
+Rounds
+= 弾数
+
+Creed
+= 信条
+
+Creed standing
+= 信条との関係
+
+Creed devotion
+= 信仰度
+
+The Iron Ones
+= The Iron Ones
+
+Devara's Light
+= Devara's Light
+
+The Three
+= The Three
+
+The Stone Roots
+= The Stone Roots
+
+Order of the Betrayer
+= Order of the Betrayer
+
+The House of Splendor
+= The House of Splendor
+
+Keepers of Fire and Sky
+= Keepers of Fire and Sky
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
@@ -12125,9 +12190,6 @@ chest name or item
 
 count
 = 個数
-
-datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Items and the skill tree are not edited yet.
-= ゲームのsavedataフォルダー内のdatN.slv（キャラクターごとに1ファイル）。塩とゴールドはキャラクターの所持分です。アイテムとスキルツリーはまだ編集できません。
 
 defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
 = defaultES2File.txt（items.txt にショップのアイテムがあります）。お金の単位はマルクです。欲求は 0（良好）から 100（失神）までで、空腹や喉の渇きなどは低めに設定するのがおすすめです。
@@ -27943,9 +28005,6 @@ Game screen: level, hit points, skill points and difficulty, and the level and q
 Game screen: level, money, lives, the charging station and total haul; each player's health and upgrades; the items in the truck and bought in total. Decrypted and encrypted again on save. Checked on a public save
 = ゲーム画面: レベル、所持金、ライフ、充電ステーションと総収益、各プレイヤーの体力とアップグレード、トラック内のアイテムと累計の購入品。復号して開き、保存時に再び暗号化します。公開セーブで確認済みですが
 
-Game screen: level, salt, gold, kills, deaths, sanctuary rests, corruption and the playthrough number. Items and the skill tree are not edited yet. Checked on public saves
-= ゲーム画面: レベル、塩、ゴールド、撃破数、死亡回数、聖域での休息回数、腐敗、周回番号。アイテムとスキルツリーはまだ編集できません。公開セーブで確認済みですが
-
 Game screen: life and mana, permanent upgrades, inventory, equipment and storage as item grids, with a Max crafting materials button (characters from 1.4.4 on) that fills the ores, bars, gems, woods, monster drops and other materials you already have to 9999, leaving critters, fish and boss summons alone.
 = ゲーム画面: ライフとマナ、恒久アップグレード、インベントリ、装備、ストレージ (アイテムのグリッド表示)。すでに持っている鉱石、インゴット、宝石、木材、モンスターのドロップ品、その他の素材を 9999 まで増やす「クラフト素材を最大に」ボタン付き (1.4.4 以降のキャラクター) で、小動物、魚、ボス召喚アイテムは変更しません。
 
@@ -29540,9 +29599,6 @@ Close the game first. Life counts quarters: 4 is one cell (the game's most is 15
 
 Close the game first. Money is stored divided by 10; the game's cap is 99,990. Achievements aren't shown.
 = 先にゲームを閉じてください。お金は10で割って保存されます。ゲームの上限は99,990です。実績は表示されません。
-
-Close the game first. Salt and gold are what you carry; items and the skill tree are not edited yet.
-= 先にゲームを閉じてください。塩と金は所持分です。アイテムとスキルツリーはまだ編集できません。
 
 Close the game first. Skill points are what the skill tree spends. Unlocked abilities are kept as text that changes length, so they are left alone.
 = 先にゲームを閉じてください。スキルポイントはスキルツリーで消費されます。解放済みのアビリティは長さが変わるテキストとして保存されているため、そのままです。
@@ -36570,9 +36626,6 @@ Lucre
 Close the game first. Edit offline only: Nioh 2 has online play, and edited values may be flagged. The save is decrypted and encrypted again for you.
 = 先にゲームを閉じてください。編集はオフラインでのみ行ってください。Nioh 2 にはオンラインプレイがあり、編集した値が検出される場合があります。セーブデータは自動で復号・再暗号化されます。
 
-Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Every item is listed by name, and the counts of consumables, smithing materials and ammunition can be changed; gear is shown with its level, familiarity and effects. The save is decrypted and encrypted again. Edit offline only. Checked on a public save
-= ゲーム画面: アムリタ、ゴールド、レベル、8 つの能力値、各武器・忍術・陰陽術の熟練度経験値。すべてのアイテムを名前で一覧表示し、消費アイテム、鍛冶素材、弾薬の数を変更できます。装備はレベル・熟練・効果とともに表示されます。セーブデータは復号・再暗号化されます。編集はオフラインでのみ行ってください。公開されているセーブデータで確認済み
-
 SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and accessories are listed with their level, familiarity and effects, other items by name. Edit offline only, and close the game first.
 = Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00 の SAVEDATA.BIN。アムリタ、ゴールド、レベル、8 つの能力値、各武器・忍術・陰陽術の熟練度経験値。さらに全アイテムを名前で表示：消耗品、鍛冶素材、弾薬の数を変更できます（1〜9,999）。武器、防具、魂代、装飾品はレベル・熟練・効果とともに、その他のアイテムは名前で一覧表示のみです。編集はオフラインでのみ行い、先にゲームを閉じてください。
 
@@ -36908,15 +36961,6 @@ Vault
 = Vault
 
 # S.T.A.L.K.E.R.
-
-<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Your money; the carried items are listed by their game names. The save is unpacked and packed again for you. Close the game first.
-= ゲームの savedgames フォルダーの <name>.sav（Shadow of Chernobyl、Clear Sky）または <name>.scop（Call of Pripyat）。所持金。持ち物はゲーム内の名前で一覧表示されます。セーブは展開され、再圧縮されます。先にゲームを終了してください。
-
-Close the game first. The save is packed again for you; only the money, rank, reputation and ammo (rounds, boxes added or taken out) are changed.
-= 先にゲームを終了してください。セーブは自動的に再圧縮されます。変更されるのは所持金、ランク、評判、弾薬（弾数、箱の追加・削除）のみです。
-
-Game screen: the money, rank and reputation of the player's character, with name, health and the carried items; the rounds in each ammo box can be changed and boxes added or taken out (other items read only). The save is unpacked and packed again (LZO) and may change size. Checked on public saves of all three games
-= ゲーム画面：主人公の所持金・ランク・評判と、名前、体力、持ち物。各弾薬箱の弾数は変更でき、箱の追加・削除もできます（他の持ち物は読み取りのみ）。セーブは展開して再圧縮され（LZO）、サイズが変わることがあります。3 作すべての公開セーブで確認済み
 
 Health (%)
 = 体力 (%)
@@ -39770,9 +39814,6 @@ Gear ({0})
 
 a name or an effect
 = 名前または効果
-
-Gear is shown, not changed: how much familiarity a piece can reach depends on its rarity, and each effect has its own range. An effect's number is the value the save keeps, which isn't always the number the game shows.
-= 装備は表示のみで変更しません。到達できる熟練はレア度によって異なり、効果ごとに範囲があります。効果の数値はセーブに保存された値で、ゲーム内の表示と同じとは限りません。
 
 # src/fmt/totk.rs
 Shields

@@ -112,6 +112,8 @@ struct Object {
     spawn_id_at: usize,
     /// The packet's second string (the object's own name), with its zero byte.
     name2: std::ops::Range<usize>,
+    /// The data the running game keeps with the object (where it is carried, its condition).
+    client: std::ops::Range<usize>,
     /// The UPDATE packet's bytes.
     update: std::ops::Range<usize>,
 }
@@ -145,6 +147,7 @@ fn spawn(p: &[u8], base: usize) -> Option<Object> {
     }
     r.skip(2)?;
     let client = if version > 93 { r.u16()? as usize } else { r.u8()? as usize };
+    let client_at = base + r.p;
     r.skip(client)?;
     r.skip(2)?;
     let state_size = r.u16()? as usize;
@@ -152,7 +155,7 @@ fn spawn(p: &[u8], base: usize) -> Option<Object> {
     if p.len() - r.p != state_len {
         return None;
     }
-    Some(Object { name, id, parent, version, state: base + r.p, state_len, rec: base - 2, rec_end: 0, id_at, spawn_id_at, name2, update: 0..0 })
+    Some(Object { name, id, parent, version, state: base + r.p, state_len, rec: base - 2, rec_end: 0, id_at, spawn_id_at, name2, client: client_at..client_at + client, update: 0..0 })
 }
 
 fn objects(raw: &[u8], at: usize, n: usize) -> Option<Vec<Object>> {
@@ -271,9 +274,40 @@ fn layout(raw: &[u8]) -> Option<(Vec<Object>, usize, usize)> {
     Some((objects(raw, oat, on)?, oat, on))
 }
 
-/// A copy of ammo box `o` as a new object of the actor: a new id, no spawn id, and the object's own
-/// name left empty (the game names it again). A box with a story id isn't copied.
-fn clone_record(raw: &[u8], o: &Object, new_id: u16) -> Option<Vec<u8>> {
+/// Things that are used up and that every trader sells: any number can be carried.
+const SUPPLIES: &[&str] = &[
+    "antirad", "bandage", "bread", "conserva", "drug_antidot", "drug_booster", "drug_coagulant", "drug_psy_blockade", "drug_radioprotector", "energy_drink", "grenade_f1", "grenade_rgd5", "kolbasa", "medkit",
+    "medkit_army", "medkit_scientic", "vodka",
+];
+/// The most of one supply or ammo box this editor carries out.
+const MOST: usize = 200;
+
+fn is_supply(name: &str) -> bool {
+    SUPPLIES.binary_search(&name).is_ok()
+}
+
+/// Where a thing is carried (1 a slot, 2 the belt, 3 the backpack) and where the save keeps it:
+/// the second byte of the client data. Call of Pripyat packs slot numbers above the low four bits.
+fn place(raw: &[u8], o: &Object) -> Option<(u8, usize)> {
+    let at = o.client.start + 1;
+    let b = *raw.get(at).filter(|_| o.client.len() >= 3)?;
+    let kind = if packed_place(o) { b & 0xF } else { b };
+    (1..=3).contains(&kind).then_some((kind, at))
+}
+
+/// Call of Pripyat keeps the place in two bytes, the older games in one.
+fn packed_place(o: &Object) -> bool {
+    o.version >= 128
+}
+
+fn in_a_slot(raw: &[u8], o: &Object) -> bool {
+    place(raw, o).is_some_and(|p| p.0 == 1)
+}
+
+/// A copy of `o` as a new object carried by `actor`, in the backpack: a new id, no spawn id, and
+/// the object's own name left empty (the game names it again). An object with a story id isn't
+/// copied.
+fn clone_record(raw: &[u8], o: &Object, new_id: u16, actor: u16) -> Option<Vec<u8>> {
     let base = o.rec;
     let mut rec = raw.get(o.rec..o.rec_end)?.to_vec();
     let rel = |a: usize| a - base;
@@ -285,7 +319,12 @@ fn clone_record(raw: &[u8], o: &Object, new_id: u16) -> Option<Vec<u8>> {
         return None;
     }
     put_u16(&mut rec, rel(o.id_at), new_id);
+    put_u16(&mut rec, rel(o.id_at) + 2, actor);
     put_u16(&mut rec, rel(o.spawn_id_at), u16::MAX);
+    if let Some((_, at)) = place(raw, o) {
+        let b = &mut rec[rel(at)];
+        *b = if packed_place(o) { *b & 0xF0 | 3 } else { 3 };
+    }
     let d2 = 1isize - (o.name2.end - o.name2.start) as isize;
     if d2 != 0 {
         rec.splice(rel(o.name2.start)..rel(o.name2.end), [0u8]);
@@ -295,50 +334,97 @@ fn clone_record(raw: &[u8], o: &Object, new_id: u16) -> Option<Vec<u8>> {
     Some(rec)
 }
 
-/// Adds a box like ammo object `id` (carried by the actor) at the end of the object list.
-fn add_ammo(raw: &mut Vec<u8>, id: u16) -> Result<(), String> {
-    let bad = || "this save's objects could not be read again".to_string();
-    let (objs, oat, on) = layout(raw).ok_or_else(bad)?;
-    let actor = objs.iter().find(|o| o.name.eq_ignore_ascii_case("actor")).ok_or_else(bad)?;
-    let t = objs.iter().find(|o| o.id == id && o.parent == actor.id && is_ammo(o)).ok_or_else(bad)?;
-    let new_id = objs.iter().map(|o| o.id).max().and_then(|m| m.checked_add(1)).filter(|n| *n != u16::MAX).ok_or("the save has no free object number left")?;
-    let rec = clone_record(raw, t, new_id).ok_or_else(bad)?;
-    let (cnt, size) = (u32::from_le_bytes(raw[oat..oat + 4].try_into().unwrap()), u32::from_le_bytes(raw[oat - 4..oat].try_into().unwrap()));
-    raw[oat..oat + 4].copy_from_slice(&(cnt + 1).to_le_bytes());
-    raw[oat - 4..oat].copy_from_slice(&(size + rec.len() as u32).to_le_bytes());
-    raw.splice(oat + on..oat + on, rec);
-    Ok(())
+/// The object a new `name` is copied from: one the actor carries, else any other in the world.
+fn template<'a>(raw: &[u8], objs: &'a [Object], name: &str, actor: u16) -> Option<&'a Object> {
+    let fits = |o: &&Object| o.name == name && clone_record(raw, o, 0, actor).is_some();
+    objs.iter().filter(|o| o.parent == actor).find(fits).or_else(|| objs.iter().find(fits))
 }
 
-/// Removes ammo object `id` (carried by the actor, with nothing hanging on it).
-fn remove_ammo(raw: &mut Vec<u8>, id: u16) -> Result<(), String> {
+/// Makes the actor carry `want` objects named `name`: copies are added at the end of the object
+/// list, and the newest ones outside the actor's slots are taken out.
+fn set_count(raw: &mut Vec<u8>, name: &str, want: usize) -> Result<(), String> {
     let bad = || "this save's objects could not be read again".to_string();
-    let (objs, oat, _) = layout(raw).ok_or_else(bad)?;
-    let actor = objs.iter().find(|o| o.name.eq_ignore_ascii_case("actor")).ok_or_else(bad)?;
-    let t = objs.iter().find(|o| o.id == id && o.parent == actor.id && is_ammo(o)).ok_or_else(bad)?;
-    if objs.iter().any(|o| o.parent == id) {
+    if !(is_supply(name) || name.starts_with("ammo_")) {
         return Err(bad());
     }
-    let (cnt, size) = (u32::from_le_bytes(raw[oat..oat + 4].try_into().unwrap()), u32::from_le_bytes(raw[oat - 4..oat].try_into().unwrap()));
-    let len = (t.rec_end - t.rec) as u32;
-    let (from, to) = (t.rec, t.rec_end);
-    raw[oat..oat + 4].copy_from_slice(&cnt.checked_sub(1).ok_or_else(bad)?.to_le_bytes());
-    raw[oat - 4..oat].copy_from_slice(&size.checked_sub(len).ok_or_else(bad)?.to_le_bytes());
-    raw.drain(from..to);
+    let (objs, oat, on) = layout(raw).ok_or_else(bad)?;
+    let actor = objs.iter().find(|o| o.name.eq_ignore_ascii_case("actor")).ok_or_else(bad)?.id;
+    let have = objs.iter().filter(|o| o.parent == actor && o.name == name).count();
+    let (mut count, mut size) = (u32::from_le_bytes(raw[oat..oat + 4].try_into().unwrap()), u32::from_le_bytes(raw[oat - 4..oat].try_into().unwrap()));
+    if want > have {
+        let t = template(raw, &objs, name, actor).ok_or_else(bad)?;
+        let used: std::collections::HashSet<u16> = objs.iter().map(|o| o.id).collect();
+        // Numbers past the highest one in use first, then gaps.
+        let top = used.iter().copied().max().unwrap_or(0);
+        let free = (top..u16::MAX).chain(1..top).filter(|n| !used.contains(n));
+        let mut new = vec![];
+        let ids: Vec<u16> = free.take(want - have).collect();
+        if ids.len() < want - have {
+            return Err("the save has no free object number left".into());
+        }
+        for id in ids {
+            let rec = clone_record(raw, t, id, actor).ok_or_else(bad)?;
+            count += 1;
+            size += rec.len() as u32;
+            new.extend(rec);
+        }
+        raw.splice(oat + on..oat + on, new);
+    } else {
+        let mut out: Vec<&Object> = objs.iter().filter(|o| o.parent == actor && o.name == name && !in_a_slot(raw, o) && !objs.iter().any(|x| x.parent == o.id)).collect();
+        out.sort_by_key(|o| std::cmp::Reverse(o.rec));
+        if out.len() < have - want {
+            return Err("some of these are in use and can't be taken out".into());
+        }
+        for o in &out[..have - want] {
+            count = count.checked_sub(1).ok_or_else(bad)?;
+            size = size.checked_sub((o.rec_end - o.rec) as u32).ok_or_else(bad)?;
+            raw.drain(o.rec..o.rec_end);
+        }
+    }
+    raw[oat..oat + 4].copy_from_slice(&count.to_le_bytes());
+    raw[oat - 4..oat].copy_from_slice(&size.to_le_bytes());
     Ok(())
 }
 
-/// Add and remove requests: tags `A<id>` (a box like that one) and `R<id>`.
+/// The new counts: the tag is the object's name.
 fn post(raw: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Result<(), String> {
-    for (tag, choice) in chosen {
-        let Ok(id) = tag[1..].parse::<u16>() else { return Err("bad request".into()) };
-        match (&tag[..1], choice.as_str()) {
-            ("A", "Add a box") => add_ammo(raw, id)?,
-            ("R", "Remove") => remove_ammo(raw, id)?,
-            _ => {}
-        }
+    for (name, n) in chosen {
+        set_count(raw, name, n.parse().map_err(|_| "bad request")?)?;
     }
     Ok(())
+}
+
+/// Weapons, suits and helmets, which wear.
+fn wears(name: &str) -> bool {
+    let n = name.to_ascii_lowercase();
+    ["wpn_", "weapon_", "outfit_", "scientific_", "helm_", "armor_"].iter().any(|p| n.starts_with(p)) && !n.starts_with("wpn_addon_") || ["_outfit", "_helmet", "_helm", "_armor"].iter().any(|p| n.ends_with(p)) && !n.starts_with("flesh_up_")
+}
+
+/// The condition of an object after the visual part of its state (a 0 to 1 float), and its
+/// copies: a byte in the UPDATE packet and a float in the client data right after the place, which
+/// is the exact one (the others are rounded to 255ths).
+struct Condition {
+    at: usize,
+    update: Option<usize>,
+    client: Option<usize>,
+}
+
+/// `None` when the object keeps no condition, or its client data doesn't agree with it.
+fn condition(raw: &[u8], o: &Object) -> Option<Condition> {
+    let mut r = Rd { d: raw.get(o.state..o.state + o.state_len)?, p: 0 };
+    visual(&mut r, o.version)?;
+    let at = o.state + r.p;
+    let c = r.f32().filter(|c| (0.0..=1.0).contains(c))?;
+    let close = |x: f32| (x - c).abs() <= 1.0 / 255.0 + 1e-6;
+    let update: Vec<usize> = [3, 4].iter().filter(|i| **i < o.update.len()).map(|i| o.update.start + i).filter(|p| close(f32::from(raw[*p]) / 255.0)).collect();
+    let client = if o.client.len() >= 3 {
+        let p = place(raw, o)?.1 + if packed_place(o) { 2 } else { 1 };
+        let b = raw.get(p..p + 4).filter(|_| p + 4 <= o.client.end)?;
+        Some(p).filter(|_| close(f32::from_le_bytes([b[0], b[1], b[2], b[3]])))?.into()
+    } else {
+        None
+    };
+    Some(Condition { at, update: update.first().copied().filter(|_| update.len() == 1), client })
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -382,39 +468,48 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if let Some((at, _)) = st.reputation {
         b.ranged(&["Actor", "Reputation"], at, Kind::I32, -100_000, 100_000);
     }
-    let mut items: Vec<(String, u32)> = vec![];
-    for o in objs.iter().filter(|o| o.parent == a.id && o.id != a.id) {
-        match items.iter_mut().find(|i| i.0 == o.name) {
-            Some(i) => i.1 += 1,
-            None => items.push((o.name.clone(), 1)),
+    let carried: Vec<&Object> = objs.iter().filter(|o| o.parent == a.id && o.id != a.id).collect();
+    let mut items: std::collections::BTreeMap<&str, usize> = Default::default();
+    for o in &carried {
+        *items.entry(o.name.as_str()).or_default() += 1;
+    }
+    // Supplies and ammo boxes: more are copied from one in the save, so a supply nobody in the
+    // world has can't be added.
+    for name in SUPPLIES.iter().copied().chain(items.keys().copied().filter(|n| n.starts_with("ammo_"))) {
+        let have = items.get(name).copied().unwrap_or(0);
+        let group = if is_supply(name) { "Supplies" } else { "Ammo boxes" };
+        if template(&raw, &objs, name, a.id).is_some() {
+            let stays = carried.iter().filter(|o| o.name == name && in_a_slot(&raw, o)).count();
+            b.count(&[group, name], have as i64, stays as i64, MOST.max(have) as i64, name.to_string());
+        } else if have > 0 {
+            b.info(&[group, name], have);
         }
     }
-    items.sort();
-    for (name, n) in items {
-        b.info(&["Inventory", name.as_str()], n);
-    }
-    // Ammo boxes the actor carries: the rounds in each can be changed, boxes added or taken out.
-    let mut seen: Vec<String> = vec![];
-    for o in objs.iter().filter(|o| o.parent == a.id && o.id != a.id && is_ammo(o)) {
-        let Some(at) = ammo_count_at(&raw, o) else { continue };
-        let Some(n) = u16_at(&raw, at) else { continue };
+    // The rounds in each ammo box; the UPDATE packet repeats them in its last two bytes.
+    for o in carried.iter().filter(|o| is_ammo(o)) {
+        let Some((at, n)) = ammo_count_at(&raw, o).and_then(|at| Some((at, u16_at(&raw, at)?))) else { continue };
         let label = format!("{} (box {})", o.name, o.id);
-        let upd_end = o.update.end;
-        b.ranged(&["Ammo", &label, "Rounds"], at, Kind::U16, 1, 9999.max(i64::from(n)));
-        // The UPDATE packet repeats the count in its last two bytes.
-        if o.update.len() >= 5 && u16_at(&raw, upd_end - 2) == Some(n) {
-            b.mirror(&["Ammo", &label, "Rounds"], upd_end - 2);
+        let path = ["Rounds", label.as_str()];
+        b.ranged(&path, at, Kind::U16, 1, 9999.max(i64::from(n)));
+        if o.update.len() >= 5 && u16_at(&raw, o.update.end - 2) == Some(n) {
+            b.mirror(&path, o.update.end - 2);
         }
-        if !objs.iter().any(|x| x.parent == o.id) {
-            b.option(&["Remove ammo", &label], vec!["Keep".to_string(), "Remove".to_string()], format!("R{}", o.id));
+    }
+    for o in carried.iter().filter(|o| wears(&o.name)) {
+        let Some(c) = condition(&raw, o) else { continue };
+        let label = if items[o.name.as_str()] > 1 { format!("{} ({})", o.name, o.id) } else { o.name.clone() };
+        let path = ["Condition (%)", label.as_str()];
+        b.ranged(&path, c.client.unwrap_or(c.at), Kind::PercentF32, 0, 100);
+        b.mirror(&path, c.at);
+        if let Some(at) = c.update {
+            b.mirror_as(&path, at, Kind::PercentU8);
         }
-        if !seen.contains(&o.name) {
-            seen.push(o.name.clone());
-            b.option(&["Add ammo", &o.name], vec!["Don't add".to_string(), "Add a box".to_string()], format!("A{}", o.id));
-        }
+    }
+    for (name, n) in items.iter().filter(|(n, _)| !is_supply(n) && !n.starts_with("ammo_")) {
+        b.info(&["Inventory", name], *n);
     }
     b.inside(d, put);
-    Ok(b.finish_with(KIND, Checksum::None, Some(post)).with_note(crate::i18n::tx("Close the game first. The save is packed again for you; only the money, rank, reputation and ammo (rounds, boxes added or taken out) are changed.")))
+    Ok(b.finish_with(KIND, Checksum::None, Some(post)).with_note(crate::i18n::tx("Close the game first. New supplies and ammo boxes go into the backpack, and what you wear or have in a slot stays.")))
 }
 
 #[cfg(test)]
@@ -494,25 +589,66 @@ mod tests {
     fn ammo_rounds_boxes_added_and_removed() {
         let d = made_with_ammo(30);
         let mut doc = parse(&d).unwrap();
-        let key = "ammo_9x18_fmj (box 2)";
-        assert_eq!(doc.view.pointer(&format!("/Ammo/{}/Rounds", crate::tree::esc(key))).unwrap(), 30);
+        let rounds = "/Rounds/ammo_9x18_fmj (box 2)";
+        assert_eq!(doc.view.pointer(rounds).unwrap(), 30);
         assert_eq!(doc.to_bytes().unwrap(), d);
         // Rounds change in the object and in its UPDATE packet.
-        doc.set(&format!("/Ammo/{}/Rounds", crate::tree::esc(key)), serde_json::Value::from(150)).unwrap();
+        doc.set(rounds, 150.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         let raw = unpack(&out).unwrap();
         assert_eq!(&raw[raw.len() - 2..], &150u16.to_le_bytes());
-        assert_eq!(parse(&out).unwrap().view.pointer(&format!("/Ammo/{}/Rounds", crate::tree::esc(key))).unwrap(), 150);
-        // A box is added as a copy with the next free number, then taken out again.
+        assert_eq!(parse(&out).unwrap().view.pointer(rounds).unwrap(), 150);
+        // Boxes are added as copies with the next free numbers, then taken out again.
         let mut doc = parse(&d).unwrap();
-        doc.set("/Add ammo/ammo_9x18_fmj", serde_json::Value::from("Add a box")).unwrap();
-        let grown = doc.to_bytes().unwrap();
-        let back = parse(&grown).unwrap();
-        assert_eq!(back.view.pointer("/Inventory/ammo_9x18_fmj").unwrap(), 2);
-        assert!(back.view.pointer(&format!("/Ammo/{}/Rounds", crate::tree::esc("ammo_9x18_fmj (box 3)"))).is_some());
-        let mut back = back;
-        back.set(&format!("/Remove ammo/{}", crate::tree::esc("ammo_9x18_fmj (box 3)")), serde_json::Value::from("Remove")).unwrap();
+        doc.set("/Ammo boxes/ammo_9x18_fmj", 3.into()).unwrap();
+        let mut back = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!(back.view.pointer("/Ammo boxes/ammo_9x18_fmj").unwrap(), 3);
+        assert_eq!(back.view.pointer("/Rounds/ammo_9x18_fmj (box 4)").unwrap(), 30);
+        back.set("/Ammo boxes/ammo_9x18_fmj", 1.into()).unwrap();
         assert_eq!(unpack(&back.to_bytes().unwrap()).unwrap(), unpack(&d).unwrap());
+        assert!(back.set("/Ammo boxes/ammo_9x18_fmj", 201.into()).is_err());
+    }
+
+    /// SAVE_EDITOR_STALKER = saves, separated by `|`.
+    #[test]
+    #[ignore]
+    fn real_saves() {
+        for f in std::env::var("SAVE_EDITOR_STALKER").unwrap().split('|') {
+            let d = std::fs::read(f).unwrap();
+            let mut doc = parse(&d).unwrap();
+            assert_eq!(doc.to_bytes().unwrap(), d);
+            println!("{f}\n{}", serde_json::to_string(&doc.view).unwrap());
+            let raw = unpack(&d).unwrap();
+            let (objs, ..) = layout(&raw).unwrap();
+            let actor = objs.iter().find(|o| o.name == "actor").unwrap().id;
+            for o in objs.iter().filter(|o| o.parent == actor && wears(&o.name)) {
+                let Some(c) = condition(&raw, o) else {
+                    println!("  {} not read: {:02x?}", o.name, &raw[o.client.clone()]);
+                    continue;
+                };
+                println!("  {} state {} update {:?} client {:?}", o.name, c.at, c.update, c.client);
+                if c.client.is_none() {
+                    println!("    {:02x?}", &raw[o.client.clone()]);
+                }
+            }
+            for o in objs.iter().filter(|o| o.parent == actor && is_ammo(o)).take(5) {
+                println!("  {} {:?} {:02x?}", o.name, ammo_count_at(&raw, o).and_then(|a| u16_at(&raw, a)), &raw[o.client.clone()]);
+            }
+            let keys: Vec<String> = doc.editable.keys().cloned().collect();
+            for k in &keys {
+                let v = match k.split('/').nth(1).unwrap() {
+                    "Supplies" => 60.into(),
+                    "Ammo boxes" => 1.into(),
+                    "Condition (%)" => 87.5.into(),
+                    _ => continue,
+                };
+                doc.set(k, v).unwrap();
+            }
+            let back = parse(&doc.to_bytes().unwrap()).unwrap();
+            for g in ["Supplies", "Ammo boxes", "Condition (%)", "Inventory", "Actor"] {
+                assert_eq!(back.view.get(g), doc.view.get(g), "{g}");
+            }
+        }
     }
 
     fn actor_state(money: u32) -> Vec<u8> {
