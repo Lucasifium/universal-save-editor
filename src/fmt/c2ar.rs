@@ -2,7 +2,7 @@
 //! that are a 4-byte length and a text file (`Name.cfg`, a brace-nested `key=value` list).
 //! Only value spans are rewritten and the entry lengths are worked out again.
 
-use crate::tree::{child, insert_unique, text_to_value, unique_key, value_to_text, Backend, Patches, TreeDoc};
+use crate::tree::{child, insert_unique, plain_decimal, text_to_value, unique_key, value_to_text, Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
 
@@ -24,6 +24,10 @@ struct C2arBackend {
 }
 
 impl Backend for C2arBackend {
+    fn normalize(&self, _leaf: usize, v: Value) -> Value {
+        plain_decimal(v)
+    }
+
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         let mut out = self.head.clone();
         for (i, e) in self.entries.iter().enumerate() {

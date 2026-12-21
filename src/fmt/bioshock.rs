@@ -24,7 +24,7 @@ fn chunk(d: &[u8], i: usize) -> Option<(Vec<u8>, usize, usize)> {
         return None;
     }
     let n = raw.div_ceil(bs).max(1);
-    if len != 16 + 8 * n + packed || i + len > d.len() {
+    if len != 16 + 8 * n + packed || i.saturating_add(len) > d.len() {
         return None;
     }
     let mut q = i + 16 + 8 * n;

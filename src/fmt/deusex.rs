@@ -124,7 +124,7 @@ impl<'a> Pkg<'a> {
                 q = r;
             }
             let size = usize::try_from(size).ok()?;
-            if off + size > d.len() {
+            if off.saturating_add(size) > d.len() {
                 return None;
             }
             exports.push(Export { class, name: name(on)?, flags, off, size });
@@ -211,7 +211,7 @@ impl<'a> Pkg<'a> {
                 p = q;
                 continue;
             }
-            if q + size > end {
+            if q.saturating_add(size) > end {
                 return None;
             }
             out.push(Prop { name, index, ty, at: q, size, flag: false });

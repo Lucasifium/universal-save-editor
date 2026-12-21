@@ -389,7 +389,7 @@ fn walk(d: &[u8], ver: i32) -> Option<Walk> {
         }
     }
     let n = r.i16().filter(|n| *n >= 0)? as usize;
-    r.skip(n * 2)?;
+    r.skip(n.saturating_mul(2))?;
     for _ in 0..r.i16().filter(|n| *n >= 0)? {
         r.text()?;
     }

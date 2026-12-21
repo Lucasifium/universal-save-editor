@@ -29591,6 +29591,9 @@ the first bytes ({0})
 the original save
 = orijinal kayıt
 
+the file is marked read-only. Turn that off in the file's properties, then try again
+= dosya salt okunur olarak işaretli. Dosyanın özelliklerinden bunu kapatıp yeniden deneyin
+
 the written file read back differently from what was written
 = yazılan dosya geri okunduğunda yazılandan farklı çıktı
 
@@ -41552,3 +41555,18 @@ House upgrades
 
 Deepest mine level
 = En derin maden katı
+
+Changing a Pokémon's level, IVs, AVs, nature or friendship also sets its stats and CP. Your partner Pokémon can't be changed into another one. This works on saves you extract from your console (JKSV, Checkpoint) or from a Switch emulator.
+= Bir Pokémon'un seviyesini, IV'lerini, AV'lerini, doğasını veya dostluğunu değiştirmek istatistiklerini ve CP'sini de ayarlar. Partner Pokémon'un başka bir Pokémon'a dönüştürülemez. Konsoldan (JKSV, Checkpoint) veya bir Switch emülatöründen aldığın kayıtlarla çalışır.
+
+Rival's name
+= Rakibin adı
+
+TMs
+= TM'ler
+
+Genderless
+= Cinsiyetsiz
+
+Alolan
+= Alola

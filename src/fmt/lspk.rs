@@ -99,7 +99,7 @@ pub fn read(d: &[u8]) -> Option<Package> {
     if n == 0 || n > 100_000 {
         return None;
     }
-    let table = lz4_flex::block::decompress(table, n * esz).ok()?;
+    let table = super::lz4_block(table, n * esz)?;
     if table.len() != n * esz {
         return None;
     }
@@ -126,16 +126,16 @@ pub fn decompress(data: &[u8], flags: u8, size: usize, frame: bool) -> Option<Ve
     let out = match flags & 0x0F {
         0 => data.to_vec(),
         1 => {
-            let mut out = Vec::with_capacity(size);
+            let mut out = Vec::with_capacity(size.min(super::plain_limit(data.len())));
             flate2::read::ZlibDecoder::new(data).read_to_end(&mut out).ok()?;
             out
         }
         2 if frame => {
-            let mut out = Vec::with_capacity(size);
+            let mut out = Vec::with_capacity(size.min(super::plain_limit(data.len())));
             lz4_flex::frame::FrameDecoder::new(data).read_to_end(&mut out).ok()?;
             out
         }
-        2 => lz4_flex::block::decompress(data, size).ok()?,
+        2 => super::lz4_block(data, size)?,
         3 => zstd::decode_all(data).ok()?,
         _ => return None,
     };

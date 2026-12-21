@@ -104,7 +104,7 @@ fn records_1(d: &[u8]) -> Option<Vec<Rec>> {
         }
         let size = le32(d, o + 5 + n)? as usize;
         let at = o + 9 + n;
-        if at + size > d.len() {
+        if at.saturating_add(size) > d.len() {
             return None;
         }
         out.push(Rec { name: String::from_utf8_lossy(name).into_owned(), at, size });

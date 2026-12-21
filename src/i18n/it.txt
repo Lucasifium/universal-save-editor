@@ -29591,6 +29591,9 @@ the first bytes ({0})
 the original save
 = il salvataggio originale
 
+the file is marked read-only. Turn that off in the file's properties, then try again
+= il file è impostato in sola lettura. Disattiva l'opzione nelle proprietà del file, poi riprova
+
 the written file read back differently from what was written
 = il file scritto, riletto, risulta diverso da quanto scritto
 
@@ -41558,3 +41561,18 @@ House upgrades
 
 Deepest mine level
 = Livello più profondo della miniera
+
+Changing a Pokémon's level, IVs, AVs, nature or friendship also sets its stats and CP. Your partner Pokémon can't be changed into another one. This works on saves you extract from your console (JKSV, Checkpoint) or from a Switch emulator.
+= Cambiando livello, IV, AV, natura o amicizia di un Pokémon si aggiornano anche le sue statistiche e i PL. Il tuo Pokémon compagno non può essere cambiato in un altro. Funziona con i salvataggi estratti dalla console (JKSV, Checkpoint) o da un emulatore Switch.
+
+Rival's name
+= Nome del rivale
+
+TMs
+= MT
+
+Genderless
+= Asessuato
+
+Alolan
+= Alola

@@ -145,7 +145,7 @@ fn unpack(file: &[u8]) -> Result<(Vec<u8>, HashMap<u32, Block>), String> {
             t => (type_size(t).ok_or_else(bad)?, 0),
         };
         let _ = sub;
-        if p + len > data.len() {
+        if p.saturating_add(len) > data.len() {
             return Err(bad());
         }
         let off = out.len();

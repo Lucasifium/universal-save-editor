@@ -720,6 +720,21 @@ pub fn text_to_value(s: &str) -> Value {
     Value::String(t.to_string())
 }
 
+/// A number written out in full ("300000.0", not "3e5"), the way it reads back from a text
+/// format: `text_to_value` keeps anything with an exponent as text. Other values pass through.
+pub fn plain_decimal(v: Value) -> Value {
+    let Value::Number(n) = &v else { return v };
+    if !n.to_string().contains(['e', 'E']) {
+        return v;
+    }
+    let Some(f) = n.as_f64().filter(|f| f.is_finite()) else { return v };
+    let mut t = format!("{f}");
+    if !t.contains('.') {
+        t.push_str(".0");
+    }
+    serde_json::from_str::<Number>(&t).map_or(v, Value::Number)
+}
+
 /// Format an edited value back as text, matching the original's true/false style.
 pub fn value_to_text(orig: &str, v: &Value) -> String {
     match v {
@@ -866,6 +881,18 @@ impl Patches {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    /// Every number a text format stores reads back as the same number.
+    #[test]
+    fn plain_decimals_read_back_from_text() {
+        for f in [3e38, -3.5e38, 1e300, 1.5e-7, 5e-324, f64::MAX, 0.1, 1e16, 2.0, -0.0] {
+            let v = plain_decimal(num(f));
+            assert_eq!(v.as_f64(), Some(f));
+            assert_eq!(text_to_value(&value_to_text("0.5", &v)), v, "{f}");
+        }
+        assert_eq!(plain_decimal(Value::from(12)), Value::from(12));
+        assert_eq!(plain_decimal("1e5".into()), Value::from("1e5"));
+    }
 
     #[test]
     fn changed_pointers_are_what_a_lookup_of_every_pointer_finds() {

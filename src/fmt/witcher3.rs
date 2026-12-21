@@ -42,7 +42,7 @@ fn names(d: &[u8]) -> Option<Names> {
         if d.get(nm..nm + 6) == Some(b"NMMANU") {
             let count = u32_at(d, nm + 6)?;
             let mut p = nm + 14;
-            let mut list = Vec::with_capacity(count);
+            let mut list = Vec::with_capacity(count.min(d.len() - p.min(d.len())));
             for _ in 0..count {
                 let n = *d.get(p)? as usize;
                 list.push(d.get(p + 1..p + 1 + n)?.iter().map(|&c| c as char).collect());
@@ -236,6 +236,19 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
 #[cfg(test)]
 mod tests {
+    #[test]
+    fn an_impossible_name_count_is_refused() {
+        let mut d = b"NMMANU".to_vec();
+        d.extend(u32::MAX.to_le_bytes());
+        d.extend([0; 8]);
+        let footer = d.len() as u32;
+        d.extend(0u32.to_le_bytes()); // where the names start
+        d.extend([0; 6]);
+        d.extend((footer + 10).to_le_bytes());
+        d.extend([0; 2]);
+        assert!(super::names(&d).is_none());
+    }
+
     #[test]
     fn story_fact_table_reads() {
         let mut d = b"xxSBDF".to_vec();

@@ -16,7 +16,7 @@
 //! `/GAME/SCENARIO: Funding/funds`). Only the text of a changed value is rewritten; everything
 //! else, including spacing and line endings, stays byte for byte.
 
-use crate::tree::{child, insert_unique, text_to_value, value_to_text, Backend, Patches, TreeDoc};
+use crate::tree::{child, insert_unique, plain_decimal, text_to_value, value_to_text, Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
 
@@ -48,6 +48,10 @@ struct KspBackend {
 }
 
 impl Backend for KspBackend {
+    fn normalize(&self, _leaf: usize, v: Value) -> Value {
+        plain_decimal(v)
+    }
+
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         let mut p = Patches::default();
         for (id, v) in changes {
@@ -101,6 +105,9 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
         }
         if t == "{" {
             let head = pending.take().ok_or("a { with no node name")?;
+            if stack.len() >= 200 {
+                return Err("nested too deeply".into());
+            }
             stack.push(Node { head, items: vec![] });
             continue;
         }
