@@ -5,6 +5,7 @@
 //! (kwsch) and contributors (GPL-3.0). The per-save wrappers (`pkm_nds`, `pkm_3ds`, `pkm_switch`)
 //! find where things sit in each kind of save file and hand the rest to this module.
 
+use super::pkm_lgpe as lgpe;
 use crate::tree::{esc, int_in, Backend, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
@@ -23,13 +24,15 @@ pub enum Gen {
     G7,
     G8,
     G9,
+    /// Let's Go, Pikachu! and Eevee!, with Generation 7 records but their own data and stats.
+    G7b,
 }
 
 impl Gen {
     pub fn stored(self) -> usize {
         match self {
             Gen::G4 | Gen::G5 => 136,
-            Gen::G6 | Gen::G7 => 232,
+            Gen::G6 | Gen::G7 | Gen::G7b => 232,
             Gen::G8 | Gen::G9 => 328,
         }
     }
@@ -37,14 +40,14 @@ impl Gen {
         match self {
             Gen::G4 => 236,
             Gen::G5 => 220,
-            Gen::G6 | Gen::G7 => 260,
+            Gen::G6 | Gen::G7 | Gen::G7b => 260,
             Gen::G8 | Gen::G9 => 344,
         }
     }
     fn block(self) -> usize {
         match self {
             Gen::G4 | Gen::G5 => 32,
-            Gen::G6 | Gen::G7 => 56,
+            Gen::G6 | Gen::G7 | Gen::G7b => 56,
             Gen::G8 | Gen::G9 => 80,
         }
     }
@@ -52,19 +55,19 @@ impl Gen {
         self as usize
     }
     pub fn max_species(self) -> usize {
-        [493, 649, 721, 807, 898, 1025][self.index()]
+        [493, 649, 721, 807, 898, 1025, 809][self.index()]
     }
     #[allow(dead_code)] // per-generation limit, documents the format
     pub fn max_move(self) -> usize {
-        [467, 559, 621, 728, 826, 919][self.index()]
+        [467, 559, 621, 728, 826, 919, 742][self.index()]
     }
     #[allow(dead_code)] // per-generation limit, documents the format
     pub fn max_item(self) -> usize {
-        [536, 638, 775, 959, 1607, 2600][self.index()]
+        [536, 638, 775, 959, 1607, 2600, 1057][self.index()]
     }
     #[allow(dead_code)] // per-generation limit, documents the format
     pub fn max_ability(self) -> usize {
-        [123, 164, 191, 233, 267, 310][self.index()]
+        [123, 164, 191, 233, 267, 310, 233][self.index()]
     }
 }
 
@@ -110,16 +113,16 @@ fn pick_list(v: &[String], max: usize, none: bool) -> Arc<Vec<String>> {
 }
 
 pub fn species_list(g: Gen) -> Arc<Vec<String>> {
-    static L: OnceLock<[Arc<Vec<String>>; 6]> = OnceLock::new();
-    L.get_or_init(|| std::array::from_fn(|i| pick_list(&names().species, [493, 649, 721, 807, 898, 1025][i], false)))[g.index()].clone()
+    static L: OnceLock<[Arc<Vec<String>>; 7]> = OnceLock::new();
+    L.get_or_init(|| std::array::from_fn(|i| pick_list(&names().species, [493, 649, 721, 807, 898, 1025, 809][i], false)))[g.index()].clone()
 }
 pub fn move_list(g: Gen) -> Arc<Vec<String>> {
-    static L: OnceLock<[Arc<Vec<String>>; 6]> = OnceLock::new();
-    L.get_or_init(|| std::array::from_fn(|i| pick_list(&names().moves, [467, 559, 621, 728, 826, 919][i], true)))[g.index()].clone()
+    static L: OnceLock<[Arc<Vec<String>>; 7]> = OnceLock::new();
+    L.get_or_init(|| std::array::from_fn(|i| pick_list(&names().moves, [467, 559, 621, 728, 826, 919, 742][i], true)))[g.index()].clone()
 }
 pub fn item_list(g: Gen) -> Arc<Vec<String>> {
-    static L: OnceLock<[Arc<Vec<String>>; 6]> = OnceLock::new();
-    L.get_or_init(|| std::array::from_fn(|i| pick_list(&names().items, [536, 638, 775, 959, 1607, 2600][i], true)))[g.index()].clone()
+    static L: OnceLock<[Arc<Vec<String>>; 7]> = OnceLock::new();
+    L.get_or_init(|| std::array::from_fn(|i| pick_list(&names().items, [536, 638, 775, 959, 1607, 2600, 1057][i], true)))[g.index()].clone()
 }
 
 pub fn name_of(table: &[String], i: usize) -> String {
@@ -147,7 +150,6 @@ pub struct Base {
     /// HP, Attack, Defense, Speed, Sp. Atk, Sp. Def
     pub stats: [u16; 6],
     pub growth: u8,
-    #[allow(dead_code)] // part of the species data, not read yet
     pub gender: u8,
     pub abil: [u16; 3],
     pub fidx: u16,
@@ -155,15 +157,16 @@ pub struct Base {
 }
 
 fn personal(g: Gen) -> &'static Vec<Base> {
-    static T: OnceLock<[Vec<Base>; 6]> = OnceLock::new();
+    static T: OnceLock<[Vec<Base>; 7]> = OnceLock::new();
     &T.get_or_init(|| {
-        let raw: [&[u8]; 6] = [
+        let raw: [&[u8]; 7] = [
             include_bytes!("data/pkm_pers4.bin"),
             include_bytes!("data/pkm_pers5.bin"),
             include_bytes!("data/pkm_pers6.bin"),
             include_bytes!("data/pkm_pers7.bin"),
             include_bytes!("data/pkm_pers8.bin"),
             include_bytes!("data/pkm_pers9.bin"),
+            include_bytes!("data/pkm_pers7b.bin"),
         ];
         std::array::from_fn(|i| {
             raw[i]
@@ -424,11 +427,14 @@ pub fn lay(g: Gen) -> &'static Lay {
     const L4: Lay = Lay { species: 8, item: 0xA, tid: 0xC, sid: 0xE, exp: 0x10, friend: 0x14, ability: 0x15, ability_u16: false, pid: 0, evs: 0x18, moves: 0x28, pp: 0x30, ppups: 0x34, iv: 0x38, nick: 0x48, nature: None, form: 0x40, gender: 0x40, level: 0x8C, hp_cur: 0x8E, hp_max: 0x90 };
     const L5: Lay = Lay { nature: Some(0x41), ..L4 };
     const L6: Lay = Lay { species: 8, item: 0xA, tid: 0xC, sid: 0xE, exp: 0x10, friend: 0xCA, ability: 0x14, ability_u16: false, pid: 0x18, evs: 0x1E, moves: 0x5A, pp: 0x62, ppups: 0x66, iv: 0x74, nick: 0x40, nature: Some(0x1C), form: 0x1D, gender: 0x1D, level: 0xEC, hp_cur: 0xF0, hp_max: 0xF2 };
+    // Awakening Values sit where the later games' EVs would, after the unused EVs.
+    const L7B: Lay = Lay { evs: 0x24, ..L6 };
     const L8: Lay = Lay { species: 8, item: 0xA, tid: 0xC, sid: 0xE, exp: 0x10, friend: 0x112, ability: 0x14, ability_u16: true, pid: 0x1C, evs: 0x26, moves: 0x72, pp: 0x7A, ppups: 0x7E, iv: 0x8C, nick: 0x58, nature: Some(0x21), form: 0x24, gender: 0x22, level: 0x148, hp_cur: 0x8A, hp_max: 0x14A };
     match g {
         Gen::G4 => &L4,
         Gen::G5 => &L5,
         Gen::G6 | Gen::G7 => &L6,
+        Gen::G7b => &L7B,
         Gen::G8 | Gen::G9 => &L8,
     }
 }
@@ -489,7 +495,7 @@ impl Pk {
     pub fn form(&self) -> usize {
         let l = lay(self.g);
         match self.g {
-            Gen::G4 | Gen::G5 | Gen::G6 | Gen::G7 => (self.u8(l.form) >> 3) as usize,
+            Gen::G4 | Gen::G5 | Gen::G6 | Gen::G7 | Gen::G7b => (self.u8(l.form) >> 3) as usize,
             _ => self.u16(l.form) as usize,
         }
     }
@@ -529,7 +535,7 @@ impl Pk {
                 (if h != 0 { h } else { self.u8(0x83) }) as usize
             }
             Gen::G5 => self.u8(0x83) as usize,
-            Gen::G6 | Gen::G7 => self.u8(0xDC) as usize,
+            Gen::G6 | Gen::G7 | Gen::G7b => self.u8(0xDC) as usize,
             _ => self.u8(0x124) as usize,
         }
     }
@@ -545,13 +551,22 @@ impl Pk {
                 }
             }
             Gen::G5 => self.put(0x83, 1, v),
-            Gen::G6 | Gen::G7 => self.put(0xDC, 1, v),
+            Gen::G6 | Gen::G7 | Gen::G7b => self.put(0xDC, 1, v),
             _ => self.put(0x124, 1, v),
         }
     }
     /// Gender as the game stores it: 0 male, 1 female, 2 genderless.
     pub fn gender(&self) -> u32 {
-        (self.u8(lay(self.g).gender) >> 1) & 3
+        (self.u8(lay(self.g).gender) >> self.gender_bit()) & 3
+    }
+    /// Sword and Shield have one more flag in front of the gender.
+    fn gender_bit(&self) -> u32 {
+        if self.g == Gen::G8 { 2 } else { 1 }
+    }
+    pub fn set_gender(&mut self, v: u32) {
+        let (o, bit) = (lay(self.g).gender, self.gender_bit());
+        let cur = self.u8(o) & !(3 << bit);
+        self.put(o, 1, cur | v << bit);
     }
     /// Index of the ability among the species' abilities (0, 1, 2 hidden), if it matches one.
     pub fn ability_id(&self) -> usize {
@@ -571,6 +586,21 @@ impl Pk {
     }
 }
 
+/// The gender a Pokémon that was `was` has as another species: the same where there is a choice.
+pub fn gender_as(g: Gen, species: usize, was: u32) -> u32 {
+    match base_for(g, species, 0).map(|b| b.gender) {
+        Some(255) => 2,
+        Some(254) => 1,
+        Some(0) => 0,
+        _ if was == 2 => 0,
+        _ => was,
+    }
+}
+
+fn gender_name(v: u32) -> &'static str {
+    ["Male", "Female"].get(v as usize).copied().unwrap_or(crate::i18n::tx("Genderless"))
+}
+
 pub fn txt_kind(g: Gen) -> Txt {
     match g {
         Gen::G4 => Txt::G4,
@@ -584,7 +614,7 @@ pub fn nick_len(g: Gen) -> (usize, usize) {
     // (bytes, characters)
     match g {
         Gen::G4 | Gen::G5 => (22, 10),
-        Gen::G6 | Gen::G7 => (26, 12),
+        Gen::G6 | Gen::G7 | Gen::G7b => (26, 12),
         Gen::G8 | Gen::G9 => (26, 12),
     }
 }
@@ -594,6 +624,8 @@ pub fn nick_len(g: Gen) -> (usize, usize) {
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Part {
     Species,
+    /// Normal or Alolan (Let's Go)
+    Form,
     Nickname,
     HeldItem,
     Experience,
@@ -610,6 +642,8 @@ pub enum Part {
     Level,
     CurrentHp,
     Stat(usize),
+    /// Combat Points (Let's Go)
+    Cp,
 }
 
 /// How an item slot is stored.
@@ -731,14 +765,42 @@ fn slot_put(raw: &mut [u8], off: usize, slot: Slot, id: Option<usize>, count: Op
     }
 }
 
+/// Do this generation's records have the gender in a place of its own?
+fn keeps_gender(g: Gen) -> bool {
+    !matches!(g, Gen::G4 | Gen::G5)
+}
+
 impl PkBackend {
     fn p(&self, mon: usize, key: &str) -> String {
         format!("{}/{}", self.mons[mon].ptr, key)
     }
+    /// Stats and CP after a change to a Let's Go Pokémon that is now at `level`.
+    fn lgpe_stats(&self, mon: usize, view: &Value, species: usize, form: usize, level: u32) -> Vec<(String, Value)> {
+        let p = |k: &str| self.p(mon, k);
+        let six = |group: &str| std::array::from_fn(|i| num_at(view, &p(&format!("{group}/{}", STATS[i]))));
+        let nature = view.pointer(&p("Nature")).and_then(Value::as_str).and_then(|n| NATURES.iter().position(|x| *x == n)).unwrap_or(0);
+        let now = lgpe::Mon { species, form, ivs: six("IVs"), avs: six("AVs"), level, nature, friendship: num_at(view, &p("Friendship")) };
+        let Some((stats, cp)) = self.stored(mon).and_then(|pk| lgpe::stats(&pk, &now)) else { return vec![] };
+        let (most, hp) = (num_at(view, &p("Stats/Max HP")), num_at(view, &p("Stats/Current HP")));
+        // Damage stays, but a Pokémon that could still fight doesn't faint over an edit.
+        let hp = if hp == 0 { 0 } else { stats[0].saturating_sub(most.saturating_sub(hp)).max(1) };
+        let mut out = vec![(p("Stats/Max HP"), Value::from(stats[0])), (p("Stats/Current HP"), Value::from(hp)), (p("Stats/CP"), Value::from(cp))];
+        out.extend((1..6).map(|i| (p(&format!("Stats/{}", STATS[i])), Value::from(stats[i]))));
+        out
+    }
     fn species_in(&self, mon: usize, view: &Value) -> usize {
         view.pointer(&self.p(mon, "Species")).and_then(Value::as_str).and_then(|s| index_of(&names().species, s)).unwrap_or(0)
     }
+    /// The Pokémon as it is in the file.
+    fn stored(&self, mon: usize) -> Option<Pk> {
+        let m = self.mons.get(mon)?;
+        Pk::read(self.gen, &self.raw, m.off, m.party)
+    }
     fn form_in(&self, mon: usize, view: &Value) -> usize {
+        if self.gen == Gen::G7b {
+            let name = view.pointer(&self.p(mon, "Form")).and_then(Value::as_str).unwrap_or_default();
+            return lgpe::form_number(self.species_in(mon, view), name);
+        }
         num_at(view, &self.p(mon, "Form")) as usize
     }
 }
@@ -846,7 +908,25 @@ impl Backend for PkBackend {
                         Part::Species => {
                             let sp = index_of(&n.species, as_str(v)?).ok_or("unknown Pokémon")?;
                             pk.set_species(sp);
+                            if keeps_gender(g) {
+                                let was = pk.gender();
+                                pk.set_gender(gender_as(g, sp, was));
+                            }
+                            if g == Gen::G7b {
+                                lgpe::refit(pk);
+                            }
                         }
+                        Part::Form => {
+                            let form = lgpe::form_number(pk.species(), as_str(v)?) as u32;
+                            let cur = pk.u8(l.form) & 7;
+                            pk.put(l.form, 1, cur | form << 3);
+                            lgpe::refit(pk);
+                        }
+                        Part::Friendship if g == Gen::G7b => {
+                            let at = lgpe::friendship_at(pk);
+                            pk.put(at, 1, int(255)?);
+                        }
+                        Part::Cp => pk.put(0xFE, 2, int(lgpe::MAX_CP as i128)?),
                         Part::Nickname => {
                             let (bytes, chars) = nick_len(g);
                             let e = encode_text(txt_kind(g), as_str(v)?, chars, bytes)?;
@@ -888,7 +968,7 @@ impl Backend for PkBackend {
                                         let cur = pk.u8(0x42) & !1;
                                         pk.put(0x42, 1, cur | u32::from(slot == 2));
                                     }
-                                    Gen::G4 => {}
+                                    Gen::G4 | Gen::G7b => {}
                                 }
                             }
                         }
@@ -926,6 +1006,9 @@ impl Backend for PkBackend {
             let off = self.mons[mon].off;
             out[off..off + enc.len()].copy_from_slice(&enc);
         }
+        if g == Gen::G7b {
+            lgpe::check_gaps(&self.raw, &out)?;
+        }
         match &self.finish {
             Finish::None => Ok(out),
             Finish::Custom(f, p) => f(&mut out, p),
@@ -939,6 +1022,17 @@ impl Backend for PkBackend {
             let s = as_str(v)?;
             index_of(table, s).map(|_| ()).ok_or_else(|| format!("there's no {what} called \u{201C}{s}\u{201D}"))
         };
+        if g == Gen::G7b {
+            match &self.fields[leaf] {
+                Field::ItemId { off, .. } => return lgpe::check_item(*off, as_str(v)?),
+                Field::Mon { part: Part::Species, .. } if !index_of(&n.species, as_str(v)?).is_some_and(lgpe::has_species) => return Err("this game doesn't have that Pokémon".into()),
+                Field::Mon { part: Part::Move(_), .. } if !index_of(&n.moves, as_str(v)?).is_some_and(lgpe::has_move) => return Err("this game doesn't have that move".into()),
+                Field::Mon { part: Part::Ball, .. } if !lgpe::BALLS.iter().any(|&b| BALLS[b] == v) => return Err("this game doesn't have that ball".into()),
+                Field::Mon { part: Part::Ev(_), .. } => return int_in(v, 0, lgpe::MAX_AV as i128, "AVs").map(|_| ()),
+                Field::Mon { part: Part::Pp(_), .. } => return int_in(v, 0, lgpe::MAX_PP as i128, "PP").map(|_| ()),
+                _ => {}
+            }
+        }
         match &self.fields[leaf] {
             Field::Int { max, .. } | Field::ItemQty { max, .. } => int_in(v, 0, *max as i128, "This value").map(|_| ()),
             Field::Text { chars, kind, bytes, .. } => encode_text(*kind, as_str(v)?, *chars, *bytes).map(|_| ()),
@@ -963,6 +1057,8 @@ impl Backend for PkBackend {
                     NATURES.iter().any(|x| x.eq_ignore_ascii_case(s)).then_some(()).ok_or_else(|| "unknown nature".into())
                 }
                 Part::Shiny => v.as_bool().map(|_| ()).ok_or_else(|| "expected true or false".into()),
+                Part::Form => lgpe::FORMS.iter().any(|f| *f == v).then_some(()).ok_or_else(|| "unknown form".into()),
+                Part::Cp => int_in(v, 0, lgpe::MAX_CP as i128, "CP").map(|_| ()),
                 Part::Ball => Ok(()),
                 Part::Iv(_) => int_in(v, 0, 31, "IVs").map(|_| ()),
                 Part::Level => int_in(v, 1, 100, "Level").map(|_| ()),
@@ -974,8 +1070,46 @@ impl Backend for PkBackend {
         }
     }
 
+    fn check_with(&self, leaf: usize, v: &Value, view: &Value) -> Result<(), String> {
+        self.check(leaf, v)?;
+        if self.gen != Gen::G7b {
+            return Ok(());
+        }
+        match &self.fields[leaf] {
+            Field::ItemId { off, .. } => lgpe::check_item_with(*off, as_str(v)?, view),
+            Field::ItemQty { off, .. } => lgpe::check_quantity(*off, v.as_i64().unwrap_or(-1), view),
+            Field::Mon { mon, part: Part::Form } => {
+                let species = self.species_in(*mon, view);
+                let form = as_str(v)?;
+                (form == "Normal" || form == "Alolan" && lgpe::has_alolan(species)).then_some(()).ok_or_else(|| "this Pokémon doesn't have that form".into())
+            }
+            Field::Mon { mon, part: Part::Move(i) } => {
+                let known = |k: usize| view.pointer(&self.p(*mon, &format!("Moves/Move {}", k + 1)));
+                if v != NONE && (0..4).any(|k| k != *i && known(k) == Some(v)) {
+                    return Err("this Pokémon already knows that move".into());
+                }
+                let free = |k: usize| known(k).is_none_or(|m| m == NONE);
+                if v == NONE && (*i == 0 || !(i + 1..4).all(free)) || v != NONE && (0..*i).any(free) {
+                    return Err("a Pokémon's moves have no gaps between them".into());
+                }
+                Ok(())
+            }
+            Field::Mon { mon, part: Part::Pp(i) } => {
+                let id = view.pointer(&self.p(*mon, &format!("Moves/Move {}", i + 1))).and_then(Value::as_str).and_then(|s| index_of(&names().moves, s)).unwrap_or(0);
+                let most = lgpe::full_pp(id, num_at(view, &self.p(*mon, &format!("Moves/PP Ups {}", i + 1))));
+                int_in(v, 0, most as i128, "PP").map(|_| ())
+            }
+            _ => Ok(()),
+        }
+    }
+
     fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {
-        let Field::Mon { mon, part } = &self.fields[leaf] else { return vec![] };
+        let Field::Mon { mon, part } = &self.fields[leaf] else {
+            return match &self.fields[leaf] {
+                Field::ItemId { off, .. } if self.gen == Gen::G7b => lgpe::quantity_after(*off, view).into_iter().collect(),
+                _ => vec![],
+            };
+        };
         let (mon, part) = (*mon, *part);
         let g = self.gen;
         let p = |k: &str| self.p(mon, k);
@@ -984,6 +1118,11 @@ impl Backend for PkBackend {
         let Some(b) = base_for(g, species, form) else { return vec![] };
         let growth = b.growth as u16;
         let mut out = Vec::new();
+        if let (Gen::G7b, Part::Move(i) | Part::PpUp(i)) = (g, part) {
+            let id = view.pointer(&p(&format!("Moves/Move {}", i + 1))).and_then(Value::as_str).and_then(|s| index_of(&names().moves, s)).unwrap_or(0);
+            let ups = num_at(view, &p(&format!("Moves/PP Ups {}", i + 1)));
+            return vec![(p(&format!("Moves/PP {}", i + 1)), Value::from(lgpe::full_pp(id, ups)))];
+        }
         let mut level = num_at(view, &p("Level"));
         match part {
             Part::Level => out.push((p("Experience"), Value::from(exp_for(growth, level)))),
@@ -992,7 +1131,19 @@ impl Backend for PkBackend {
                 out.push((p("Level"), Value::from(level)));
             }
             Part::Iv(_) | Part::Ev(_) | Part::Nature => {}
+            Part::Form | Part::Friendship if g == Gen::G7b => {}
             _ => return vec![],
+        }
+        if let (Part::Species, true, Some(pk)) = (part, keeps_gender(g), self.stored(mon)) {
+            let gender = if pk.species() == species { pk.gender() } else { gender_as(g, species, pk.gender()) };
+            out.push((p("Gender"), Value::from(gender_name(gender))));
+        }
+        if g == Gen::G7b {
+            if part == Part::Species {
+                out.push((p("Form"), Value::from(lgpe::form_name(species, form))));
+            }
+            out.extend(self.lgpe_stats(mon, view, species, form, level));
+            return out;
         }
         if part == Part::Species {
             let cur = view.pointer(&p("Ability")).and_then(Value::as_str).unwrap_or("");
@@ -1021,6 +1172,19 @@ impl Backend for PkBackend {
 
     fn choices(&self, leaf: usize, view: &Value) -> Option<Arc<Vec<String>>> {
         let g = self.gen;
+        if g == Gen::G7b {
+            match &self.fields[leaf] {
+                Field::ItemId { off, .. } => return Some(lgpe::item_choices(*off, view)),
+                Field::Mon { part: Part::Species, .. } => return Some(lgpe::species_list()),
+                Field::Mon { part: Part::Move(_), .. } => return Some(lgpe::move_list()),
+                Field::Mon { part: Part::Ball, .. } => return Some(Arc::new(lgpe::BALLS.map(|b| BALLS[b].to_string()).to_vec())),
+                Field::Mon { mon, part: Part::Form } => {
+                    let forms = if lgpe::has_alolan(self.species_in(*mon, view)) { 2 } else { 1 };
+                    return Some(Arc::new(lgpe::FORMS[..forms].iter().map(|s| s.to_string()).collect()));
+                }
+                _ => {}
+            }
+        }
         match &self.fields[leaf] {
             Field::Gender { .. } => Some(Arc::new(vec!["Boy".into(), "Girl".into()])),
             Field::ItemId { .. } => Some(item_list(g)),
@@ -1119,8 +1283,12 @@ impl Builder {
         if !ok {
             m.insert("Note".into(), Value::from("This Pokémon's data is damaged (a \u{201C}Bad Egg\u{201D}); it's shown read-only."));
         }
-        self.add(&mut m, ptr, "Species", Value::from(name_of(&t.species, species)), mf(Part::Species));
-        if form != 0 {
+        let lets_go = g == Gen::G7b;
+        let partner = lets_go && lgpe::form_name(species, form) == "Partner";
+        self.add(&mut m, ptr, "Species", Value::from(name_of(&t.species, species)), mf(Part::Species).filter(|_| !partner));
+        if lets_go {
+            self.add(&mut m, ptr, "Form", Value::from(lgpe::form_name(species, form)), mf(Part::Form).filter(|_| !partner));
+        } else if form != 0 {
             m.insert("Form".into(), Value::from(form));
         }
         let (nb, nc) = nick_len(g);
@@ -1137,16 +1305,18 @@ impl Builder {
         if egg {
             m.insert("Egg".into(), Value::Bool(true));
         }
-        match pk.gender() {
-            0 => m.insert("Gender".into(), Value::from("Male")),
-            1 => m.insert("Gender".into(), Value::from("Female")),
-            _ => None,
-        };
+        if pk.gender() < 2 || keeps_gender(g) {
+            m.insert("Gender".into(), Value::from(gender_name(pk.gender())));
+        }
         let abil = name_of(&t.abilities, pk.ability_id());
         let has_opts = !abilities_of(g, species, form).is_empty();
-        self.add(&mut m, ptr, "Ability", Value::from(abil), mf(Part::Ability).filter(|_| has_opts));
-        self.add(&mut m, ptr, "Held item", Value::from(name_of(&t.items, pk.u16(l.item) as usize)), mf(Part::HeldItem));
-        self.add(&mut m, ptr, "Friendship", Value::from(pk.u8(l.friend)), mf(Part::Friendship));
+        // Let's Go has neither Abilities nor held items.
+        if !lets_go {
+            self.add(&mut m, ptr, "Ability", Value::from(abil), mf(Part::Ability).filter(|_| has_opts));
+            self.add(&mut m, ptr, "Held item", Value::from(name_of(&t.items, pk.u16(l.item) as usize)), mf(Part::HeldItem));
+        }
+        let friendship = if lets_go { lgpe::friendship_at(&pk) } else { l.friend };
+        self.add(&mut m, ptr, "Friendship", Value::from(pk.u8(friendship)), mf(Part::Friendship));
         let ball = pk.ball();
         if (1..BALLS.len()).contains(&ball) {
             self.add(&mut m, ptr, "Poké Ball", Value::from(BALLS[ball]), mf(Part::Ball));
@@ -1159,7 +1329,7 @@ impl Builder {
             self.add(&mut moves, &mptr, &format!("PP Ups {}", i + 1), Value::from(pk.u8(l.ppups + i)), mf(Part::PpUp(i)));
         }
         m.insert("Moves".into(), Value::Object(moves));
-        for (title, vals, part) in [("IVs", pk.ivs(), Part::Iv as fn(usize) -> Part), ("EVs", pk.evs(), Part::Ev as fn(usize) -> Part)] {
+        for (title, vals, part) in [("IVs", pk.ivs(), Part::Iv as fn(usize) -> Part), (if lets_go { "AVs" } else { "EVs" }, pk.evs(), Part::Ev as fn(usize) -> Part)] {
             let mut s = Map::new();
             let sp = format!("{ptr}/{title}");
             for i in 0..6 {
@@ -1174,6 +1344,9 @@ impl Builder {
             self.add(&mut s, &sp, "Max HP", Value::from(pk.u16(l.hp_max)), mf(Part::Stat(0)));
             for i in 1..6 {
                 self.add(&mut s, &sp, STATS[i], Value::from(pk.u16(l.hp_max + i * 2)), mf(Part::Stat(i)));
+            }
+            if lets_go {
+                self.add(&mut s, &sp, "CP", Value::from(pk.u16(0xFE)), mf(Part::Cp));
             }
             m.insert("Stats".into(), Value::Object(s));
         }
@@ -1235,7 +1408,7 @@ mod tests {
 
     #[test]
     fn crypto_round_trip() {
-        for g in [Gen::G4, Gen::G5, Gen::G6, Gen::G7, Gen::G8, Gen::G9] {
+        for g in [Gen::G4, Gen::G5, Gen::G6, Gen::G7, Gen::G8, Gen::G9, Gen::G7b] {
             let mut d = vec![0u8; g.party()];
             for (i, b) in d.iter_mut().enumerate() {
                 *b = (i * 31 + 7) as u8;

@@ -41265,3 +41265,18 @@ House upgrades
 
 Deepest mine level
 = Самый глубокий уровень шахты
+
+Changing a Pokémon's level, IVs, AVs, nature or friendship also sets its stats and CP. Your partner Pokémon can't be changed into another one. This works on saves you extract from your console (JKSV, Checkpoint) or from a Switch emulator.
+= При изменении уровня, IV, AV, характера или дружбы покемона меняются и его характеристики и CP. Вашего покемона-партнёра нельзя превратить в другого. Работает с сохранениями, извлечёнными с консоли (JKSV, Checkpoint) или из эмулятора Switch.
+
+Rival's name
+= Имя соперника
+
+TMs
+= TM
+
+Genderless
+= Бесполый
+
+Alolan
+= Алола

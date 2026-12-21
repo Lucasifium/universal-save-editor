@@ -41270,3 +41270,18 @@ House upgrades
 
 Deepest mine level
 = 광산 최하층
+
+Changing a Pokémon's level, IVs, AVs, nature or friendship also sets its stats and CP. Your partner Pokémon can't be changed into another one. This works on saves you extract from your console (JKSV, Checkpoint) or from a Switch emulator.
+= 포켓몬의 레벨, 개체값, AV, 성격, 친밀도를 바꾸면 능력치와 CP도 함께 바뀝니다. 파트너 포켓몬은 다른 포켓몬으로 바꿀 수 없습니다. 본체에서 추출한 세이브(JKSV, Checkpoint)나 Switch 에뮬레이터의 세이브에서 사용할 수 있습니다.
+
+Rival's name
+= 라이벌 이름
+
+TMs
+= 기술머신
+
+Genderless
+= 성별 불명
+
+Alolan
+= 알로라

@@ -41317,3 +41317,18 @@ House upgrades
 
 Deepest mine level
 = 礦井最深層數
+
+Changing a Pokémon's level, IVs, AVs, nature or friendship also sets its stats and CP. Your partner Pokémon can't be changed into another one. This works on saves you extract from your console (JKSV, Checkpoint) or from a Switch emulator.
+= 變更寶可夢的等級、個體值、AV、性格或親密度時，能力值和CP也會隨之更新。搭檔寶可夢不能換成其他寶可夢。適用於從主機（JKSV、Checkpoint）或Switch模擬器中取出的存檔。
+
+Rival's name
+= 勁敵的名字
+
+TMs
+= 招式學習器
+
+Genderless
+= 無性別
+
+Alolan
+= 阿羅拉
