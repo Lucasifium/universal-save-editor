@@ -2404,7 +2404,7 @@ pub const POUCH_ITEMS: [Item; 392] = [
     (307, "Rizzente Mantle", 0),
     (308, "Felt Cushioning", 0),
     (309, "Brut Silk", 0),
-    (310, "Shelton Broadcloth", 0),
+    (310, "Shelt. Broadcloth", 0),
     (311, "Crinkly Wool", 0),
     (312, "Pyra's Baked Redfish", 0),
     (313, "Fabulously Fierce Hat", 0),
