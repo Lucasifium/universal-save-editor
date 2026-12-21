@@ -3849,6 +3849,19 @@ mod tests {
     #[test]
     fn renpy_protocol5_signed() { renpy_edit("renpy_p5-1-LT1.save"); }
 
+    /// Ren'Py 7 keeps the variables in a dictionary class of its own.
+    #[test]
+    fn renpy_own_dictionary_as_roots() {
+        let raw = b"\x80\x02crenpy.python\nRevertableDict\nq\x00)\x81q\x01(X\n\x00\x00\x00store.goldq\x02K\x05X\t\x00\x00\x00store.bagq\x03crenpy.python\nRevertableList\nq\x04)\x81q\x05(X\x04\x00\x00\x00ropeq\x06K\x03euN\x86q\x07.";
+        let mut doc = crate::pickle::parse(raw).unwrap();
+        assert_eq!(doc.kind_name, "Ren'Py save");
+        assert_eq!(doc.view.pointer("/Variables/bag/1").unwrap(), 3);
+        doc.set("/Variables/gold", Value::from(900)).unwrap();
+        doc.set("/Variables/bag/0", Value::from("lamp")).unwrap();
+        let again = crate::pickle::parse(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!(again.view, doc.view);
+    }
+
     #[test]
     fn renpy_persistent() {
         let raw = std::fs::read("tests/fixtures/persistent").unwrap();

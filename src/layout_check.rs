@@ -400,7 +400,7 @@ fn seed(g: Game) -> Value {
         Game::TotalWar => json!({"Factions": {"rome": {}, "carthage": {}, "egypt": {}}}),
         Game::RpgMaker => json!({"actors": {"_data": {"@a": [null, {"_name": "Hero", "_level": 5, "_hp": 100, "_mp": 20}]}}, "party": {"_actors": {"@a": [1]}, "_gold": 100}}),
         Game::Onimusha => json!({"Slots": {"Data": [{"_Data": {"_ResourceData": {"PlayTime": 100}}, "Subtitle": "Chapter 1\tCastle"}]}}),
-        Game::RenPy => json!({"Variables": {"money": 10, "name": "Player", "love": 3}}),
+        Game::RenPy => json!({"Variables": {"money": 10, "name": "Player", "love": 3, "met_captain": true, "bag": ["Rope", "Lamp"], "scores": [3, 5]}}),
         Game::HogwartsDb => json!({
             "MiscDataDynamic": [{"DataOwner": "ExperienceManager", "DataName": "ExperiencePoints", "DataValue": "100"}, {"DataOwner": "Player0", "DataName": "PerkPoints", "DataValue": "2"}],
             "InventoryDynamic": [{"CharacterID": "Player0", "HolderID": "ResourceInventory", "ItemID": "Knuts", "Count": 500}]

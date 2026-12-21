@@ -4,7 +4,7 @@
 
 use crate::i18n::{tr, trf};
 use crate::widgets::{ListBox, ScrollLock};
-use super::{columns, crafting, fact, hero, panel, tabs, words, Game, GameCtx};
+use super::{columns, crafting, fact, fmt_num, hero, panel, quick_action, tabs, words, Game, GameCtx};
 use crate::json_view::pointer_escape;
 use eframe::egui::{self, Color32, RichText, Ui};
 use serde_json::Value;
@@ -308,83 +308,160 @@ pub fn hogwarts(ui: &mut Ui, cx: &mut GameCtx) {
 
 // ------------------------------------------------------------------ Ren'Py
 
+const RENPY_PERSISTENT: &str = "Ren'Py persistent data";
+
 pub fn is_renpy(kind: &str, root: &Value) -> bool {
-    kind == "Ren'Py save" && root.get("Variables").is_some_and(Value::is_object)
+    (kind == "Ren'Py save" || kind == RENPY_PERSISTENT) && root.get("Variables").is_some_and(Value::is_object)
+}
+
+/// The plain values of a Ren'Py game's variables, as (label, pointer).
+#[derive(Default)]
+struct RenpyVars {
+    numbers: Vec<(String, String)>,
+    flags: Vec<(String, String)>,
+    texts: Vec<(String, String)>,
+    /// Lists that hold plain values, each with its own rows.
+    lists: Vec<(String, Vec<(String, String)>)>,
+    seen: usize,
+}
+
+impl RenpyVars {
+    /// Values inside objects (`mc.money`) count as variables; lists keep their entries together.
+    fn collect(&mut self, label: String, ptr: String, v: &Value, depth: usize) {
+        if self.seen > 5000 {
+            return;
+        }
+        self.seen += 1;
+        match v {
+            Value::Object(m) if depth < 3 => {
+                for (k, c) in m.iter().filter(|(k, _)| !k.starts_with("__")) {
+                    self.collect(format!("{label}.{k}"), join(&ptr, k), c, depth + 1);
+                }
+            }
+            Value::Array(a) if depth < 3 => {
+                let mut inner = RenpyVars { seen: self.seen, ..RenpyVars::default() };
+                for (i, c) in a.iter().enumerate() {
+                    inner.collect(format!("{}", i + 1), format!("{ptr}/{i}"), c, depth + 1);
+                }
+                self.seen = inner.seen;
+                let mut rows: Vec<(String, String)> = [inner.numbers, inner.flags, inner.texts].concat();
+                rows.sort_by(|a, b| super::simple::natural_cmp(&a.1, &b.1));
+                if !rows.is_empty() {
+                    self.lists.push((label.clone(), rows));
+                }
+                self.lists.extend(inner.lists.into_iter().map(|(l, r)| (format!("{label}[{l}]"), r)));
+            }
+            Value::Number(_) => self.numbers.push((label, ptr)),
+            Value::Bool(_) => self.flags.push((label, ptr)),
+            Value::String(s) if !s.starts_with('<') => self.texts.push((label, ptr)),
+            _ => {}
+        }
+    }
+}
+
+/// Whether a flag's name says it opens something in the game's extras.
+fn is_unlock(name: &str) -> bool {
+    let n = name.to_lowercase();
+    // "gallery_locked" and the like mean the opposite.
+    if n.contains("lock") && !n.contains("unlock") {
+        return false;
+    }
+    // Whole words: "pending" and "friend" aren't endings.
+    n.contains("unlock") || n.split(['_', '.', ' ']).any(|w| matches!(w, "cg" | "end") || ["gallery", "ending", "achiev", "trophy"].iter().any(|s| w.starts_with(s)))
 }
 
 pub fn renpy(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(200, 90, 140);
+    let shared = cx.tree.is_some_and(|t| t.kind_name == RENPY_PERSISTENT);
     let version = cx.text("/Ren'Py internals/_version").unwrap_or_default();
-    // Every plain value in the story variables, including those inside objects (`mc.money`), as (label, pointer, value).
-    fn collect(label: String, ptr: String, v: &Value, depth: usize, out: &mut Vec<(String, String, Value)>) {
-        if out.len() > 5000 {
-            return;
-        }
-        match v {
-            Value::Object(m) if depth < 3 => {
-                for (k, c) in m {
-                    if !k.starts_with("__") {
-                        collect(format!("{label}.{k}"), join(&ptr, k), c, depth + 1, out);
-                    }
-                }
-            }
-            Value::Number(_) | Value::Bool(_) | Value::String(_) => out.push((label, ptr, v.clone())),
-            _ => {}
-        }
-    }
-    let mut entries: Vec<(String, String, Value)> = vec![];
+    let mut all = RenpyVars::default();
     if let Some(Value::Object(m)) = cx.get("/Variables") {
         for (k, v) in m {
-            collect(k.clone(), join("/Variables", k), v, 0, &mut entries);
+            all.collect(k.clone(), join("/Variables", k), v, 0);
         }
     }
-    let vars: Vec<(String, Value)> = entries.iter().map(|(l, _, v)| (l.clone(), v.clone())).collect();
-    let ptr_of: std::collections::HashMap<String, String> = entries.iter().map(|(l, p, _)| (l.clone(), p.clone())).collect();
-    let numbers: Vec<&String> = vars.iter().filter(|(_, v)| v.is_number()).map(|(k, _)| k).collect();
-    let flags: Vec<&String> = vars.iter().filter(|(_, v)| v.is_boolean()).map(|(k, _)| k).collect();
-    let texts: Vec<&String> = vars.iter().filter(|(_, v)| v.as_str().is_some_and(|s| !s.starts_with('<'))).map(|(k, _)| k).collect();
-    let sub = format!("{}  \u{00B7}  {}{}", trf("{0} numbers", &[&numbers.len()]), trf("{0} flags", &[&flags.len()]), if version.is_empty() { String::new() } else { format!("  \u{00B7}  {}", trf("saved with game version {0}", &[&version])) });
-    hero(ui, accent, tr("Story variables"), &sub, |ui| {
+    let mut sub = vec![trf("{0} numbers", &[&all.numbers.len()]), trf("{0} flags", &[&all.flags.len()])];
+    if shared {
+        let seen = |k: &str| cx.get(&format!("/Ren'Py internals/{k}")).map_or(0, |v| v.as_object().map_or_else(|| v.as_array().map_or(0, Vec::len), |m| m.len()));
+        let lines = seen("_seen_ever");
+        if lines > 0 {
+            sub.push(trf("{0} lines and scenes seen", &[&fmt_num(lines as f64)]));
+        }
+    } else if !version.is_empty() {
+        sub.push(trf("saved with game version {0}", &[&version]));
+    }
+    hero(ui, accent, if shared { tr("Unlocks and settings") } else { tr("Story variables") }, &sub.join("  \u{00B7}  "), |ui| {
         // Money and the like, if the game calls them something common.
-        for (k, _) in &vars {
+        for (k, p) in &all.numbers {
             let l = k.to_lowercase();
             if ["money", "gold", "cash", "coins", "credits", "affection", "love", "points"].iter().any(|w| l == *w || l.ends_with(&format!("_{w}")) || l.ends_with(&format!(".{w}"))) {
-                cx.tile(ui, &words(k), &ptr_of[k], accent);
+                cx.tile(ui, &words(k), p, accent);
             }
         }
     });
-    story_guard(ui, |ui| {
+    if shared {
+        let off: Vec<&String> = all.flags.iter().filter(|(k, p)| is_unlock(k) && !cx.flag(p) && cx.can_edit(p)).map(|(_, p)| p).collect();
+        let tip = tr("Turns on every flag here that is named after an ending, a gallery picture or an achievement.");
+        if all.flags.iter().any(|(k, _)| is_unlock(k)) && quick_action(ui, tr("Unlock gallery and endings"), tip, !off.is_empty(), tr("They are all on already.")) {
+            for p in off {
+                cx.set(p, Value::Bool(true));
+            }
+        }
+    }
+    let mut body = |ui: &mut Ui| {
         let q = filter_box(ui, "renpy", tr("e.g. money, love, day"));
         let keep = |k: &str| q.is_empty() || k.to_lowercase().contains(&q);
         panel(ui, "Numbers", |ui| {
-            let rows: Vec<(String, String)> = numbers.iter().filter(|k| keep(k)).map(|k| ((*k).clone(), ptr_of[*k].clone())).collect();
+            let rows: Vec<(String, String)> = all.numbers.iter().filter(|r| keep(&r.0)).cloned().collect();
             if rows.is_empty() {
                 ui.weak(tr("None match."));
             }
             egui::ScrollArea::vertical().show_list(ui, "renpy_num", 360.0, |ui| value_rows(ui, cx, "renpy_n", &rows));
         });
         panel(ui, "Flags", |ui| {
-            let shown: Vec<&&String> = flags.iter().filter(|k| keep(k)).collect();
+            let shown: Vec<&(String, String)> = all.flags.iter().filter(|r| keep(&r.0)).collect();
             if shown.is_empty() {
                 ui.weak(tr("None match."));
             }
             egui::ScrollArea::vertical().show_list(ui, "renpy_flags", 260.0, |ui| {
                 ui.horizontal_wrapped(|ui| {
-                    for k in shown {
-                        cx.chip(ui, k, &ptr_of[*k], accent);
+                    for (k, p) in shown {
+                        cx.chip(ui, k, p, accent);
                     }
                 });
             });
         });
         panel(ui, "Text", |ui| {
-            let rows: Vec<(String, String)> = texts.iter().filter(|k| keep(k)).map(|k| ((*k).clone(), ptr_of[*k].clone())).collect();
+            let rows: Vec<(String, String)> = all.texts.iter().filter(|r| keep(&r.0)).cloned().collect();
             if rows.is_empty() {
                 ui.weak(tr("None match."));
             }
             egui::ScrollArea::vertical().show_list(ui, "renpy_txt", 220.0, |ui| value_rows(ui, cx, "renpy_t", &rows));
         });
-    });
-    ui.weak(tr("These are the game's own variable names; values inside characters or other objects are shown as name.value. Each save keeps its own copy; the Values tab also shows lists."));
+        if all.lists.is_empty() {
+            return;
+        }
+        panel(ui, "Lists", |ui| {
+            let shown: Vec<_> = all.lists.iter().filter(|l| keep(&l.0)).collect();
+            if shown.is_empty() {
+                ui.weak(tr("None match."));
+            }
+            egui::ScrollArea::vertical().show_list(ui, "renpy_lists", 420.0, |ui| {
+                for (name, rows) in shown {
+                    egui::CollapsingHeader::new(format!("{name} ({})", rows.len())).id_salt(("renpy_list", name)).show(ui, |ui| {
+                        value_rows(ui, cx, name, rows);
+                    });
+                }
+            });
+        });
+    };
+    if shared {
+        body(ui);
+        ui.weak(tr("This file is shared by every save of the game."));
+    } else {
+        story_guard(ui, body);
+        ui.weak(tr("These are the game's own variable names; values inside characters or other objects are shown as name.value. Each save keeps its own copy."));
+    }
 }
 
 // ------------------------------------------------------------------ EU4 / CK2
@@ -3126,6 +3203,22 @@ pub fn gow_ragnarok(ui: &mut Ui, cx: &mut GameCtx) {
 #[cfg(test)]
 mod tests {
     use serde_json::json;
+
+    /// Lists keep their own rows, values inside objects are named after them, and only whole
+    /// words mark a flag as an unlock.
+    #[test]
+    fn renpy_variables_are_sorted_by_kind() {
+        let mut all = super::RenpyVars::default();
+        all.collect("mc".into(), "/Variables/mc".into(), &json!({"money": 5, "__class__": "Hero", "bag": ["rope", 3, [true]], "met": false, "none": null, "empty": []}), 0);
+        let row = |a: &str, b: &str| (a.to_string(), format!("/Variables/mc/{b}"));
+        assert_eq!(all.numbers, [row("mc.money", "money")]);
+        assert_eq!(all.flags, [row("mc.met", "met")]);
+        assert!(all.texts.is_empty());
+        assert_eq!(all.lists, [("mc.bag".to_string(), vec![row("1", "bag/0"), row("2", "bag/1")]), ("mc.bag[3]".to_string(), vec![row("1", "bag/2/0")])]);
+        for (name, yes) in [("ending_good", true), ("cg_01", true), ("unlocked_beach", true), ("Gallery.beach", true), ("friend", false), ("spending", false), ("gallery_locked", false)] {
+            assert_eq!(super::is_unlock(name), yes, "{name}");
+        }
+    }
 
     /// A made-up Hogwarts Legacy database with the tables and rows the screen reads (no public
     /// save's database can be unpacked without the game's own Oodle library). The name and house
