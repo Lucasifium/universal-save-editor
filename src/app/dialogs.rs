@@ -159,6 +159,7 @@ impl App {
         let has_doc = self.doc.is_some();
         let dirty = self.dirty;
         let newest_dir = versions.first().and_then(|v| v.path.parent()).map(Path::to_path_buf);
+        let opened = crate::widgets::just_opened(ctx, "save_manager");
         egui::Window::new(tr("Save manager")).open(&mut open).collapsible(false).default_pos(super::modal::start_pos(ctx, fit(ctx, 760.0))).default_width(fit(ctx, 760.0)).max_width(fit(ctx, 900.0)).show(ctx, |ui| {
             ui.label(RichText::new(file_name(&path)).strong());
             if !path.exists() {
@@ -183,7 +184,11 @@ impl App {
             }
             ui.add_space(6.0);
             ui.horizontal_wrapped(|ui| {
-                ui.add(TextEdit::singleline(&mut name).hint_text(tr("backup name, e.g. first run")).desired_width(260.0));
+                let typed = ui.add(TextEdit::singleline(&mut name).hint_text(tr("backup name, e.g. first run")).desired_width(260.0));
+                if opened {
+                    typed.request_focus();
+                }
+                crate::widgets::named(typed, egui::WidgetType::TextEdit, tr("backup name, e.g. first run"));
                 let ready = !name.trim().is_empty() && path.is_file();
                 if ui.add_enabled(ready, egui::Button::new(tr("Back up this save"))).on_disabled_hover_text(tr("Type a name for the backup first")).on_hover_text(tr("Keeps a named backup of the save file as it is on disk now, until you delete it. The save itself is not changed.")).clicked() {
                     keep = true;
@@ -211,7 +216,9 @@ impl App {
                                 Some(n) => format!("\u{201C}{n}\u{201D} \u{00B7} {when} ({})", human_size(v.size as usize)),
                                 None => format!("{when} ({})", human_size(v.size as usize)),
                             };
-                            ui.label(label);
+                            ui.label(&label);
+                            // The same buttons sit on every row, so a screen reader is told which backup.
+                            let of_row = |r: egui::Response, what: &str| crate::widgets::named(r, egui::WidgetType::Button, &format!("{what}: {label}"));
                             self.backup_tools.mark(ui, &v.path);
                             if confirm.as_ref().is_some_and(|(p, _)| *p == v.path) {
                                 let is_restore = confirm.as_ref().is_some_and(|(_, r)| *r);
@@ -228,16 +235,16 @@ impl App {
                                     confirm = None;
                                 }
                             } else {
-                                if crate::widgets::small_button(ui, tr("Restore this backup")).on_hover_text(tr("Replaces the current save with this backup. The current save is backed up first, so you can undo it.")).clicked() {
+                                if of_row(crate::widgets::small_button(ui, tr("Restore this backup")).on_hover_text(tr("Replaces the current save with this backup. The current save is backed up first, so you can undo it.")), tr("Restore this backup")).clicked() {
                                     confirm = Some((v.path.clone(), true));
                                 }
-                                if has_doc && path.is_file() && crate::widgets::small_button(ui, tr("Compare")).on_hover_text(tr("Shows what differs between this backup and the open save")).clicked() {
+                                if has_doc && path.is_file() && of_row(crate::widgets::small_button(ui, tr("Compare")).on_hover_text(tr("Shows what differs between this backup and the open save")), tr("Compare")).clicked() {
                                     compare = Some(v.path.clone());
                                 }
-                                if v.name.is_some() && crate::widgets::small_button(ui, tr("Make automatic")).on_hover_text(tr("Stops keeping this backup for good; it is cleared out in time like the automatic ones")).clicked() {
+                                if v.name.is_some() && of_row(crate::widgets::small_button(ui, tr("Make automatic")).on_hover_text(tr("Stops keeping this backup for good; it is cleared out in time like the automatic ones")), tr("Make automatic")).clicked() {
                                     unname = Some(v.path.clone());
                                 }
-                                if crate::widgets::small_button(ui, tr("Delete backup")).on_hover_text(tr("Permanently removes this backup")).clicked() {
+                                if of_row(crate::widgets::small_button(ui, tr("Delete backup")).on_hover_text(tr("Permanently removes this backup")), tr("Delete backup")).clicked() {
                                     confirm = Some((v.path.clone(), false));
                                 }
                             }

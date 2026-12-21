@@ -58,7 +58,7 @@ fn stacks(ui: &mut Ui, cx: &mut GameCtx, id: &str, groups: &[String], note: &str
     panel(ui, "Item stacks", |ui| {
         let labels: Vec<String> = groups.iter().map(|g| format!("{g} ({})", keys(cx, &join("", g)).len())).collect();
         let t = tabs(ui, id, &labels);
-        list(ui, cx, &format!("{id}{t}"), &join("", &groups[t]), "item name");
+        list(ui, cx, &format!("{id}{t}"), &join("", &groups[t]), tr("Type to filter…"));
         ui.weak(note); // i18n-ok: a name or value from the save, or already translated
     });
 }
@@ -177,17 +177,13 @@ pub fn titan_quest(ui: &mut Ui, cx: &mut GameCtx) {
         } else {
             panel(ui, "Unspent points", |ui| {
                 cx.open_attributes(ui, &[("Attribute points", "/Points/Attribute points"), ("Skill points", "/Points/Skill points")]);
-                ui.add_space(4.0);
-                ui.horizontal_wrapped(|ui| {
-                    if let Some(n) = cx.int("/Statistics/Play time (seconds)") {
-                        fact(ui, "Played", &crate::i18n::trf("{0} hours", &[&format!("{:.1}", n as f64 / 3600.0)]), accent);
-                    }
-                    for k in ["Kills", "Deaths"] {
-                        if let Some(n) = cx.int(&join("/Statistics", k)) {
-                            fact(ui, k, &fmt_num(n as f64), accent);
-                        }
-                    }
-                });
+            });
+            panel(ui, "Record", |ui| {
+                cx.open_attributes(ui, &[("Kills", "/Statistics/Kills"), ("Deaths", "/Statistics/Deaths")]);
+                if let Some(n) = cx.int("/Statistics/Play time (seconds)") {
+                    ui.add_space(4.0);
+                    fact(ui, "Played", &crate::i18n::trf("{0} hours", &[&format!("{:.1}", n as f64 / 3600.0)]), accent);
+                }
             });
         }
     });

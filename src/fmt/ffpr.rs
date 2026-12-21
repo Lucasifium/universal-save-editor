@@ -236,10 +236,37 @@ pub fn open(d: &[u8]) -> Option<(Wrapped, Vec<u8>)> {
     Some((Wrapped(ptrs), serde_json::to_vec_pretty(&root).ok()?))
 }
 
+/// The values that go back into strings: the ones that were strings, and each spell entry added
+/// since. A slot emptied since is plain text already.
+fn strings(root: &Value, was: &[(String, bool)]) -> Vec<(String, bool)> {
+    let mut out: Vec<(String, bool)> = was.iter().filter(|(p, _)| !root.pointer(p).is_some_and(Value::is_string)).cloned().collect();
+    let known: std::collections::HashSet<&str> = was.iter().map(|(p, _)| p.as_str()).collect();
+    let mut add = |p: &str| {
+        for (i, _) in root.pointer(p).and_then(Value::as_array).into_iter().flatten().enumerate().filter(|(_, v)| v.is_object()) {
+            let p = format!("{p}/{i}");
+            if !known.contains(p.as_str()) {
+                out.push((p, false));
+            }
+        }
+    };
+    let chars = "/userData/ownedCharacterList/target";
+    let len = |p: &str| root.pointer(p).and_then(Value::as_array).map_or(0, Vec::len);
+    for c in 0..len(chars) {
+        let c = format!("{chars}/{c}");
+        add(&format!("{c}/abilityList/target"));
+        let commands = format!("{c}/abilityDictionary/values");
+        (0..len(&commands)).for_each(|i| add(&format!("{commands}/{i}/target")));
+        let levels = format!("{c}/abilitySlotDataList/target");
+        (0..len(&levels)).for_each(|i| add(&format!("{levels}/{i}/slotInfo/values")));
+    }
+    out
+}
+
 /// Makes the strings again, packs, encrypts and encodes.
 pub fn pack(w: &Wrapped, bom: bool, data: &[u8]) -> Result<Vec<u8>, String> {
     let mut root: Value = serde_json::from_slice(data).map_err(|e| format!("The save is no longer valid JSON: {e}"))?;
-    restring(&mut root, &w.0)?;
+    let list = strings(&root, &w.0);
+    restring(&mut root, &list)?;
     let text = serde_json::to_vec(&root).map_err(|e| e.to_string())?;
     let mut z = flate2::write::DeflateEncoder::new(Vec::new(), flate2::Compression::default());
     z.write_all(&text).map_err(|e| e.to_string())?;
