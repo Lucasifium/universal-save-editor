@@ -2605,6 +2605,12 @@ Equipped
 = 装備中
 
 # src/game_ui/simple/spec_texts.rs
+Progress to next level
+= 次のレベルまでの進み
+
+A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction ranks, carried items and spells. Items and spells can be added.
+= Morrowind の .ess セーブ。レベル、ゴールド、8つの能力値、27種すべてのスキル、体力・疲労・マジカ、派閥の階級、所持品、呪文を扱います。アイテムと呪文は追加できます。
+
 
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = AppData\LocalLow\niceplay games\Potion Craft\SavesSteam の .pcsave（セーブ名と日数、ゲーム状態の2つに分けて表示）。編集前にゲームを終了してください。
@@ -3891,6 +3897,9 @@ A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\
 = キャラクターのセーブ（1.sav、2.sav …）。場所は Documents\My Games\Borderlands 4\Saved\SaveGames\<Steam ID または Epic アカウント ID>。復号に使うアカウントを見つけるため、そのフォルダから開いてください。所持金、エリジウム、レベル、弾薬、スキルポイント、そしてすべての装備（種類とレベル）を編集できます。その他はツリーにあります。
 
 # game screens (translation audit)
+An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added.
+= Oblivion の .ess セーブ。レベル、ゴールド、8つの能力値、21種すべてのスキル、基本体力、所持品、呪文を扱います。アイテムと呪文は追加できます。
+
 
 (empty slot)
 = （空きスロット）
@@ -4089,9 +4098,6 @@ A .prison save. The bank balance, the top-level settings and the bureaucracy res
 
 A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save
 = 2005のプロファイル（PCまたはPlayStation 2）。保存時にファイルのMD5が作り直されます
-
-A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, and the inventory counts by item id. Checked on public saves.
-= Morrowindの.essセーブ：レベル、ゴールド、8つの能力値、27個すべてのスキル、体力、疲労度、マジカ、アイテムIDごとの所持数。公開セーブで検証済みですが.
 
 A Quicksave or Autosave file. Money is the Coin item in the bag; skill levels and the four technology point pools are below.
 = QuicksaveまたはAutosaveのファイル。お金はバッグ内のCoinアイテムです。スキルレベルと4つのテクノロジーポイントのプールは下にあります。
@@ -4626,9 +4632,6 @@ Ammo and SDUs
 
 Amount
 = 数量
-
-An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health and the carried items by name. Checked on public saves.
-= Oblivionの.essセーブ：レベル、ゴールド、8つの能力値、全21スキル、基本体力、所持品（名前付き）。公開セーブで確認済みですが.
 
 An adventure save (.run) in the game's save folder. Each hero keeps their own gold. Health above the hero's maximum is cut back by the game; the life pool is how many times the party can still be revived.
 = ゲームのセーブフォルダにある冒険のセーブ(.run)。ゴールドは英雄ごとに持ちます。英雄の最大値を超える体力はゲームが切り詰めます。ライフプールはパーティをあと何回蘇生できるかを表します。
@@ -7869,9 +7872,6 @@ Inventory (character 5)
 
 Inventory (character 6)
 = インベントリ(キャラ6)
-
-Inventory (item id: count)
-= インベントリ(アイテムID: 個数)
 
 Inventory and storage
 = インベントリと保管庫
@@ -27002,6 +27002,15 @@ testing switch
 = 名前付きフラグ {0} 個、うち {1} 個がオン。
 
 # src/game_ui/simple/specs.rs and src/fmt/ghost_tsushima.rs (Ghost of Tsushima)
+Game screen: bottle caps, experience, karma, S.P.E.C.I.A.L., the points added to each skill, carried items and perks. Ammo, aid items, crafting parts and regular perks can be added
+= ゲーム画面: ボトルキャップ、経験値、カルマ、S.P.E.C.I.A.L.、各スキルに加えたポイント、所持品、Perk。弾薬、医薬品、クラフト部品、通常の Perk は追加できます
+
+Game screen: level (the load screen follows), gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added
+= ゲーム画面: レベル(ロード画面の表示も合わせます)、ゴールド、8つの能力値、21種すべてのスキル、基本体力、所持品、呪文。アイテムと呪文は追加できます
+
+Game screen: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction rank and reputation, carried items and spells. Items and spells can be added
+= ゲーム画面: レベル、ゴールド、8つの能力値、27種すべてのスキル、体力・疲労・マジカ、派閥の階級と評判、所持品、呪文。アイテムと呪文は追加できます
+
 Jin Sakai
 = 境井仁
 
@@ -27770,9 +27779,6 @@ Game screen: berries, rank, experience, TP, MP, inventory and storage sizes, pla
 Game screen: both heroes' levels, experience, health, energy and core stats, plus playtime, deaths and kills. Checked on a public save
 = ゲーム画面: 両ヒーローのレベル、経験値、体力、エネルギー、基本ステータス、さらにプレイ時間、死亡回数、撃破数。公開セーブで確認済みですが
 
-Game screen: bottle caps, experience, karma, S.P.E.C.I.A.L. and the points added to each skill; the level, place and play time are shown from the save. Checked on real saves
-= ゲーム画面: ボトルキャップ、経験値、カルマ、S.P.E.C.I.A.L.、各スキルに追加されたポイント。レベル、場所、プレイ時間はセーブから表示されます。実際のセーブで確認済みですが
-
 Game screen: campaign tokens and race counts (each is stored in three places, all shown). Checked on a public save from the Epic Games Store build
 = ゲーム画面: キャンペーントークンとレース回数 (それぞれ 3 か所に保存されており、すべて表示されます)。Epic Games Store 版の公開セーブで確認済みですが
 
@@ -28198,12 +28204,6 @@ Game screen: level, experience, money, crystal points, perk points, health, mana
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Items and weapons are left as they are. Checked on public saves
 = ゲーム画面: 各キャラクターセーブのレベル、経験値、スキルポイント、所持金、スキルレベル、弾薬。アイテムと武器はそのままです。公開セーブで確認済みですが
-
-Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The save is edited in place, no checksum to keep. Checked on public saves
-= ゲーム画面: レベル、ゴールド、8 つの能力値、全 21 スキル、基本体力。ロード画面のレベルは同じ値に保たれます。セーブはその場で編集し、保つべきチェックサムはありません。公開セーブで確認済みですが
-
-Game screen: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka (now and full), and the inventory counts by item id; spells are listed. The save is edited in place, no checksum to keep. Checked on public saves
-= ゲーム画面: レベル、ゴールド、8 つの能力値、全 27 スキル、体力、疲労度、マジカ (現在値と最大値)、アイテム ID 別のインベントリ数。呪文は一覧表示されます。セーブはその場で編集し、保つべきチェックサムはありません。公開セーブで確認済みですが
 
 Game screen: level, hit points, skill points and difficulty, and the level and quantity of every carried item, consumable and pet item. The Unreal save holds the character as JSON text, which is opened and written back as that string. Checked on a public save
 = ゲーム画面: レベル、ヒットポイント、スキルポイント、難易度、所持しているすべてのアイテム、消耗品、ペットアイテムのレベルと数量。Unreal のセーブはキャラクターを JSON テキストとして保持しており、その文字列を開いて書き戻します。公開セーブで確認済みですが
@@ -29696,6 +29696,9 @@ YoRHa
 = YoRHa
 
 # src/fmt/*.rs file notes, Bonus stat, Broken
+Level, gold, attributes, skills, base health, carried items and spells of an Oblivion .ess save. Items and spells can be added.
+= Oblivion の .ess セーブのレベル、ゴールド、能力値、スキル、基本体力、所持品、呪文です。アイテムと呪文は追加できます。
+
 
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = キャラクターファイルです。セーブフォルダーではゲームは .sav からプレイヤーを読み込むため、そちらを開いてください（player.bic も一緒に更新されます）。
@@ -29924,12 +29927,6 @@ Kiryu's money, the hostess club's money and his experience. The save has no chec
 
 Level, experience, gold, attributes, unspent points and skill points; the file's size and checksum are fixed when you save. Gold can be at most 10,000 × level on the character.
 = レベル、経験値、ゴールド、属性、未使用ポイント、スキルポイント。保存時にファイルのサイズとチェックサムが修正されます。ゴールドはキャラクターの 10,000 × レベルまでです。
-
-Level, gold, attributes, skills, base health and carried items of an Oblivion .ess save. Checked on public saves. Back up the save first.
-= Oblivion .ess セーブのレベル、ゴールド、属性、スキル、基本体力、所持品。先にセーブのバックアップを取ってください。
-
-Level, gold, attributes, skills, health, fatigue, magicka and the inventory counts of a Morrowind .ess save. Checked on public saves. Back up the save first.
-= Morrowind .ess セーブのレベル、ゴールド、属性、スキル、体力、疲労、マジカ、インベントリ数。先にセーブのバックアップを取ってください。
 
 Mira, DP, medals, Sepith, play time, difficulty, every character's stats and the bonding values. Both checksums are updated when you save.
 = Mira、DP、メダル、セピス、プレイ時間、難易度、全キャラクターのステータス、絆の値。両方のチェックサムは保存時に更新されます。
@@ -36656,6 +36653,33 @@ Vows
 = 誓い
 
 # src/game_ui/dashboards.rs (Skyrim / Fallout 4 text encoding)
+How many of each item the character carries. Keys, quest items and items from mods or made in the game are shown but can't be changed.
+= キャラクターが持っている各アイテムの数です。鍵、クエストアイテム、MOD のアイテム、ゲーム内で作ったアイテムは表示のみで変更できません。
+
+Ammo, food, chems and crafting parts the character doesn't carry. Set a count and save; the items join the inventory.
+= キャラクターが持っていない弾薬、食べ物、薬、クラフト部品です。数を入れて保存すると所持品に加わります。
+
+Rank 0 is the lowest and 9 the highest; a dash marks a faction the character hasn't joined.
+= 階級は 0 が最低、9 が最高です。横線はまだ加入していない派閥を表します。
+
+Tick a spell to learn it, as if the character had bought it. Known spells stay ticked and can't be forgotten here.
+= 呪文にチェックを入れると、購入したのと同じように覚えます。覚えている呪文はチェックされたままで、ここでは忘れさせられません。
+
+How many of each item the character carries. Items without a name in the base game or its two expansions are shown by their id.
+= キャラクターが持っている各アイテムの数です。本編と2つの拡張に名前がないアイテムは ID で表示されます。
+
+Keys and quest items
+= 鍵とクエストアイテム
+
+Books and scrolls
+= 本と巻物
+
+Tick a spell to learn it, as if the character had read its spell tome. Known spells stay ticked and can't be forgotten here.
+= チェックを入れると、呪文の書を読んだのと同じように呪文を習得します。習得済みの呪文はチェックされたままで、ここでは忘れさせられません。
+
+The character's own values, before gear and perks. Health, magicka and stamina start at 100, and one of them grows by 10 at each level. The game adds 5 to the carry weight for every level put into stamina.
+= 装備やPerkを含まないキャラクター自身の値です。体力、マジカ、スタミナは100から始まり、レベルアップごとにどれか1つが10増えます。スタミナを選ぶたびに、ゲームが所持重量の上限を5増やします。
+
 
 Text encoding
 = 文字コード
@@ -39048,6 +39072,18 @@ Dragon Age II
 = Dragon Age II
 
 # src/fmt/bethesda.rs
+Level, gold, attributes, skills, health, fatigue, magicka, factions, inventory and spells of a Morrowind .ess save. Items and spells can be added.
+= Morrowind の .ess セーブのレベル、ゴールド、能力値、スキル、体力、疲労、マジカ、派閥、所持品、呪文です。アイテムと呪文は追加できます。
+
+Health, magicka, stamina, carry weight and dragon souls can be changed, and spells can be learned.
+= 体力、マジカ、スタミナ、所持重量の上限、ドラゴンソウルを変更でき、呪文を習得できます。
+
+Carry weight
+= 所持重量の上限
+
+Dragon souls
+= ドラゴンソウル
+
 
 Arrows and bolts
 = 矢とボルト
@@ -39571,14 +39607,8 @@ Pick a spell you carry for each memory slot you have; each Memory Stone adds a s
 Armor and clothing
 = 防具と衣服
 
-Unlisted items (shown only)
-= 一覧にないアイテム（表示のみ）
-
 Potions and ingredients
 = ポーションと材料
-
-Keys and quest items (shown only)
-= 鍵とクエストアイテム（表示のみ）
 
 # src/game_ui/larian.rs (Baldur's Gate 3 character)
 The scores the character sheet shows. A change moves the score bought at character creation by the same amount (8 to 20 there), so what race, level-ups and items add stays on top. Companions not yet recruited show theirs read-only.

@@ -1,0 +1,330 @@
+000136	Heal Minor Wounds	Restoration	
+014720	Enemies Explode	Destruction	a
+01C12C	Stark Reality	Alteration	
+01C4AD	Captivate	Illusion	
+01CEED	Minor Latch Crack	Alteration	
+01EF7F	Weak Fireball	Destruction	
+01FBB4	Buoyancy	Alteration	
+027441	Hush	Illusion	a
+027442	Heal Minor Wounds	Restoration	
+027443	Minor Respite	Restoration	a
+03C3D6	Hail Storm	Destruction	a
+03C3D7	Ice Storm	Destruction	a
+03C3D8	Blizzard	Destruction	a
+03C3D9	Shocking Burst	Destruction	a
+03C3DA	Lightning Ball	Destruction	a
+03C3DB	Lightning Storm	Destruction	a
+03C3DC	Sever Magicka	Destruction	a
+03C3DF	Drain Agility	Destruction	
+03C3E0	Drain Endurance	Destruction	
+03C3E1	Drain Luck	Destruction	
+03C3E2	Drain Speed	Destruction	
+03C3E3	Drain Willpower	Destruction	
+03C3E4	Drain Intelligence	Destruction	
+03C3E6	Drain Skill: Marksman	Destruction	a
+03C3E7	Drain Skill: Illusion	Destruction	a
+03C3E8	Drain Skill: Destruction	Destruction	a
+03C3E9	Drain Skill: Alteration	Destruction	a
+03C3EA	Drain Skill: Hand to Hand	Destruction	a
+03C3EB	Drain Skill: Heavy Armor	Destruction	a
+03C3EC	Drain Skill: Blade	Destruction	a
+03C3ED	Drain Skill: Conjuration	Destruction	a
+03C3EE	Drain Skill: Restoration	Destruction	a
+03C3EF	Minor Enervation	Destruction	a
+03C3F0	Major Enervation	Destruction	a
+03C3F1	Dire Enervation	Destruction	a
+03C3F2	Greater Magicka Drain	Destruction	a
+03C3F3	Superior Magicka Drain	Destruction	a
+03C3F4	Legendary Magicka Drain	Destruction	a
+03C3F5	Dispel Other	Mysticism	a
+03C3F8	Command Humanoid	Illusion	a
+03C3F9	Dominate Humanoid	Illusion	a
+03C3FA	Cure Disease	Restoration	a
+03C3FB	Cure Paralysis	Restoration	a
+03C3FC	Cure Poison	Restoration	a
+03C3FD	Damage Agility	Destruction	
+03C3FE	Damage Endurance	Destruction	
+03C3FF	Damage Intelligence	Destruction	
+03C400	Damage Luck	Destruction	
+03C401	Damage Speed	Destruction	
+03C402	Damage Strength	Destruction	
+03C403	Damage Willpower	Destruction	
+03C405	Fortify Fatigue	Restoration	a
+03C406	Greater Fortify Fatigue	Restoration	a
+03C407	Fortify Magicka	Restoration	a
+03C409	Greater Fortify Magicka	Restoration	a
+03C40D	Weakness to Fire	Destruction	a
+03C40E	Weakness to Frost	Destruction	a
+03C40F	Weakness to Magicka	Destruction	a
+03C411	Weakness to Poison	Destruction	a
+03C412	Weakness to Shock	Destruction	a
+03C413	Summon Dremora Lord	Conjuration	a
+03C414	Summon Headless Zombie	Conjuration	a
+03C415	Summon Skeleton Guardian	Conjuration	a
+03C416	Summon Skeleton Hero	Conjuration	a
+03C417	Summon Skeleton Champion	Conjuration	a
+03C418	Summon Spider Daedra	Conjuration	a
+03C419	Summon Gloom Wraith	Conjuration	a
+04A98B	Reanimate	Conjuration	
+04C90F	Magicka Drain	Destruction	a
+04C912	Minor Wound	Destruction	a
+04C913	Major Wound	Destruction	a
+04C914	Dire Wound	Destruction	a
+04C915	Superior Wound	Destruction	a
+04C91E	Burning Touch	Destruction	a
+05DCC0	Chameleon	Illusion	
+05DCC1	Minor Invisibility	Illusion	
+05DCC6	Corrode Armor	Destruction	
+05E155	Respite	Restoration	
+06D678	Shroudwalk	Illusion	a
+06D679	Will of Sithis	Illusion	a
+06D67A	Night Mother's Caress	Restoration	a
+06D67B	Void Gazer	Illusion	a
+06D67C	Baronoff's Bloody Icicle	Destruction	a
+06D67D	Black Winter	Illusion	a
+06D67E	The Unwelcome Guest	Alteration	a
+06D67F	Detect Pulse	Mysticism	a
+06D680	Bloodhunt	Mysticism	a
+06D681	Deathly Visage	Illusion	a
+06D7AF	Convalescence	Restoration	a
+06EF34	Minor Frost Shield	Alteration	
+07108A	Weight of the World	Alteration	a
+071090	Protect Other	Alteration	a
+083714	Heal Legendary Wounds	Restoration	a
+084B14	Drain Skill: Light Armor	Destruction	
+08D1E9	Minor Dispel	Mysticism	a
+08D1EA	Minor Magic Resistance	Restoration	a
+0A319D	Illuminate	Illusion	a
+0A9367	Absorb Health	Restoration	a
+0A9368	Leech Health	Restoration	a
+0A9369	Consume Health	Restoration	a
+0A936A	Devour Health	Restoration	a
+0A936B	Absorb Fatigue	Restoration	a
+0A936C	Absorb Magicka	Restoration	a
+0A936D	Absorb Attribute: Agility	Restoration	a
+0A936E	Absorb Attribute: Endurance	Restoration	a
+0A9788	Absorb Attribute: Intelligence	Restoration	a
+0A9789	Absorb Attribute: Luck	Restoration	a
+0A978B	Absorb Attribute: Speed	Restoration	a
+0A978C	Absorb Attribute: Strength	Restoration	a
+0A978D	Absorb Attribute: Willpower	Restoration	a
+0A978E	Absorb Skill: Acrobatics	Restoration	a
+0A9790	Absorb Skill: Alteration	Restoration	a
+0A9792	Absorb Skill: Athletics	Restoration	a
+0A9793	Absorb Skill: Blade	Restoration	a
+0A9794	Absorb Skill: Block	Restoration	a
+0A9795	Absorb Skill: Blunt	Restoration	a
+0A9796	Absorb Skill: Conjuration	Restoration	a
+0A9797	Absorb Skill: Destruction	Restoration	a
+0A9798	Absorb Skill: Hand to Hand	Restoration	a
+0A9799	Absorb Skill: Heavy Armor	Restoration	a
+0A979A	Absorb Skill: Illusion	Restoration	a
+0A979B	Absorb Skill: Light Armor	Restoration	a
+0A979C	Absorb Skill: Marksman	Restoration	a
+0A979D	Absorb Skill: Mercantile	Restoration	a
+0A979E	Absorb Skill: Mysticism	Restoration	a
+0A979F	Absorb Skill: Restoration	Restoration	a
+0A97A0	Absorb Skill: Security	Restoration	a
+0A97A1	Absorb Skill: Sneak	Restoration	a
+0A97A3	Corrode Armor	Destruction	a
+0A97A4	Disintegrate Armor	Destruction	a
+0A97A5	Corrode Weapon	Destruction	a
+0A97A6	Disintegrate Weapon	Destruction	a
+0A97A7	Protect	Alteration	a
+0A97A8	Defend	Alteration	a
+0A97A9	Guard	Alteration	a
+0A97AA	Shield	Alteration	a
+0A97AB	Aegis	Alteration	a
+0A97AC	Alluring Gaze	Illusion	a
+0A97AD	Seductive Charm	Illusion	a
+0A97AE	Beguiling Touch	Illusion	a
+0A97AF	Mesmerizing Grasp	Illusion	a
+0A97B0	Voice of Rapture	Illusion	a
+0A97B1	Entropic Bolt	Destruction	a
+0A97B2	Withering Bolt	Destruction	a
+0A97B3	Bound War Axe	Conjuration	a
+0A97B4	Bound Boots	Conjuration	a
+0A97B5	Bound Bow	Conjuration	a
+0A97B6	Bound Cuirass	Conjuration	a
+0A97B7	Bound Dagger	Conjuration	a
+0A97B8	Bound Gauntlets	Conjuration	a
+0A97B9	Bound Greaves	Conjuration	a
+0A97BA	Bound Helmet	Conjuration	a
+0A97BB	Bound Mace	Conjuration	a
+0A97BC	Bound Shield	Conjuration	a
+0A97BD	Bound Sword	Conjuration	a
+0A97BE	Shadow Shape	Illusion	a
+0A97BF	Ghostwalk	Illusion	a
+0A97C0	Spectral Form	Illusion	a
+0A97C1	Burdening Touch	Alteration	a
+0A97C2	Hindering Touch	Alteration	a
+0A97C3	Encumbering Touch	Alteration	a
+0A97C4	Oppressing Grasp	Alteration	a
+0A97C6	Serenity	Illusion	a
+0A97C7	Pacification	Illusion	a
+0A97C9	Soothing Touch	Illusion	a
+0A97CA	Calming Touch	Illusion	a
+0A97CB	Chameleon	Illusion	a
+0A97CC	Shadow	Illusion	a
+0A97CD	Cloak	Illusion	a
+0A97CE	Command Creature	Illusion	a
+0A97CF	Dominate Creature	Illusion	a
+0A97D0	Commanding Touch	Illusion	a
+0A97D1	Dominating Touch	Illusion	a
+0A97D2	Curse of Weakness	Destruction	a
+0A97D3	Entropic Touch	Destruction	a
+0A97D4	Withering Touch	Destruction	a
+0A97D5	Voice of Dread	Illusion	a
+0A97D6	Fearful Gaze	Illusion	a
+0A97D7	Touch of Fear	Illusion	a
+0A97D8	Grasp of Terror	Illusion	a
+0A97D9	Terrifying Presence	Illusion	a
+0A97DA	Greater Life Detection	Mysticism	a
+0A97DB	Major Life Detection	Mysticism	a
+0A97DC	Minor Life Detection	Mysticism	a
+0A97DD	Superior Life Detection	Mysticism	a
+0A97DE	Legendary Life Detection	Mysticism	a
+0A97DF	Flare	Destruction	a
+0A97E0	Flash Bolt	Destruction	a
+0A97E1	Blazing Spear	Destruction	a
+0A97E2	Heat Blast	Destruction	a
+0A97E3	Immolating Blast	Destruction	a
+0A97E4	Flame Touch	Destruction	a
+0A97E5	Searing Grasp	Destruction	a
+0A97E6	Scorching Blow	Destruction	a
+0A97E7	Fire Ball	Destruction	a
+0A97E8	Fire Storm	Destruction	a
+0A97E9	Flame Tempest	Destruction	a
+0A97EA	Snowball	Destruction	a
+0A97EB	Hailstone	Destruction	a
+0A97EC	Frost Bolt	Destruction	a
+0A97ED	Ice Bolt	Destruction	a
+0A97EE	Ice Blast	Destruction	a
+0A97EF	Cold Touch	Destruction	a
+0A97F0	Frost Touch	Destruction	a
+0A97F1	Winter's Grasp	Destruction	a
+0A97F2	Arctic Blow	Destruction	a
+0A97F3	Spark	Destruction	a
+0A97F4	Shock	Destruction	a
+0A97F6	Lightning Surge	Destruction	a
+0A97F8	Lightning Bolt	Destruction	a
+0A97F9	Electrocution	Destruction	a
+0A97FA	Shocking Touch	Destruction	a
+0A97FB	Electric Touch	Destruction	a
+0A97FC	Lightning Grasp	Destruction	a
+0A97FD	Lightning Blast	Destruction	a
+0A97FE	Open Very Easy Lock	Alteration	a
+0A97FF	Enthralling Presence	Illusion	a
+0A9800	Ease Burden	Alteration	a
+0A9801	Lighten Load	Alteration	a
+0A9802	Pack Mule	Alteration	a
+0A9803	Beast of Burden	Alteration	a
+0A9805	Easy Lock	Alteration	
+0A9806	Heat Shell	Alteration	a
+0A9807	Flame Shield	Alteration	a
+0A9808	Fire Shield	Alteration	a
+0A9809	Greater Fortify Agility	Restoration	a
+0A980A	Greater Fortify Endurance	Restoration	a
+0A980B	Greater Fortify Intelligence	Restoration	a
+0A980C	Greater Fortify Luck	Restoration	a
+0A980D	Greater Fortify Personality	Restoration	a
+0A980E	Greater Fortify Speed	Restoration	a
+0A980F	Greater Fortify Strength	Restoration	a
+0A9810	Greater Fortify Willpower	Restoration	a
+0A9811	Fortify Agility	Restoration	a
+0A9812	Fortify Endurance	Restoration	a
+0A9813	Fortify Intelligence	Restoration	a
+0A9814	Fortify Luck	Restoration	a
+0A9815	Fortify Personality	Restoration	a
+0A9816	Fortify Speed	Restoration	a
+0A9817	Fortify Strength	Restoration	a
+0A9818	Fortify Willpower	Restoration	a
+0A9819	Frenzy	Illusion	a
+0A981A	Rage	Illusion	a
+0A981B	Touch of Frenzy	Illusion	a
+0A981C	Touch of Rage	Illusion	a
+0A981D	Frost Shell	Alteration	a
+0A981E	Ice Shield	Alteration	a
+0A981F	Glacial Wall	Alteration	a
+0A9820	Fortify Health	Restoration	a
+0A9821	Greater Fortify Health	Restoration	a
+0A9822	Heal Major Wounds	Restoration	a
+0A9823	Major Respite	Restoration	a
+0A9824	Open Easy Lock	Alteration	a
+0A9825	Starlight	Illusion	a
+0A9826	Moonlight	Illusion	a
+0A9827	Candlelight	Illusion	a
+0A9828	Torchlight	Illusion	a
+0A9829	Daylight	Illusion	a
+0A982A	Electric Shell	Alteration	a
+0A982B	Lightning Shield	Alteration	a
+0A982C	Lightning Wall	Alteration	a
+0A982D	Average Lock	Alteration	
+0A982F	Eyes of Eventide	Illusion	a
+0A9830	Eyes of Midnight	Illusion	a
+0A9831	Major Dispel	Mysticism	a
+0A9832	Greater Dispel	Mysticism	a
+0A9833	Superior Dispel	Mysticism	a
+0A9834	Legendary Dispel	Mysticism	a
+0A9835	Greater Dispel Other	Mysticism	a
+0A9836	Open Average Lock	Alteration	a
+0A9837	Open Hard Lock	Alteration	a
+0A9838	Debilitate	Illusion	a
+0A9839	Immobilize	Illusion	a
+0A983A	Paralyze	Illusion	a
+0AA032	Inspiration	Illusion	a
+0AA033	Inspiring Touch	Illusion	a
+0AA034	Heroism	Illusion	a
+0AA035	Heroic Touch	Illusion	a
+0AA039	Superior Spell Reflection	Mysticism	a
+0AA03A	Heal Greater Wounds	Restoration	a
+0AA03B	Heal Superior Wounds	Restoration	a
+0AA03C	Restore Agility	Restoration	a
+0AA03F	Restore Endurance	Restoration	a
+0AA040	Restore Luck	Restoration	a
+0AA042	Restore Intelligence	Restoration	a
+0AA044	Restore Personality	Restoration	a
+0AA047	Restore Strength	Restoration	a
+0AA049	Restore Speed	Restoration	a
+0AA04A	Restore Willpower	Restoration	a
+0AA04C	Mute	Illusion	a
+0AA04D	Silence	Illusion	a
+0AA04F	Soul Trap	Mysticism	a
+0AA050	Greater Soul Trap	Mysticism	a
+0AA051	Superior Soul Trap	Mysticism	a
+0AA052	Legendary Soul Trap	Mysticism	a
+0AA053	Legendary Spell Reflection	Mysticism	a
+0AA055	Superior Spell Absorption	Mysticism	a
+0AA056	Legendary Spell Absorption	Mysticism	a
+0AA057	Summon Clannfear	Conjuration	a
+0AA058	Summon Daedroth	Conjuration	a
+0AA059	Summon Dremora	Conjuration	a
+0AA05A	Summon Flame Atronach	Conjuration	a
+0AA05B	Summon Frost Atronach	Conjuration	a
+0AA05C	Summon Ghost	Conjuration	a
+0AA05D	Summon Lich	Conjuration	a
+0AA05E	Summon Scamp	Conjuration	a
+0AA05F	Summon Skeleton	Conjuration	a
+0AA060	Summon Storm Atronach	Conjuration	a
+0AA061	Summon Xivilai	Conjuration	a
+0AA062	Summon Faded Wraith	Conjuration	a
+0AA063	Summon Zombie	Conjuration	a
+0AA064	Remote Manipulation	Mysticism	a
+0AA065	Psychic Motion	Mysticism	a
+0AA066	Telekinesis	Mysticism	a
+0AA067	Movement Mastery	Mysticism	a
+0AA068	Turn Undead	Conjuration	a
+0AA069	Repulse Undead	Conjuration	a
+0AA06A	Rebuke Undead	Conjuration	a
+0AA06B	Dismiss Undead	Conjuration	a
+0AA06C	Water Breathing	Alteration	a
+0AA071	Sea Stride	Alteration	a
+0C7625	Minor Bound Armor	Conjuration	
+0C7626	Major Bound Armor	Conjuration	
+0C7627	Greater Bound Armor	Conjuration	
+0C7628	Superior Bound Armor	Conjuration	
+0C7661	Greater Convalescence	Restoration	a
+0C7662	Superior Convalescence	Restoration	a
+0CA0CA	Absorb Fatigue	Restoration	
+0CA0CB	Absorb Fatigue	Restoration	
+0CA0CC	Absorb Fatigue	Restoration	

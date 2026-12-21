@@ -172,10 +172,17 @@ struct Stack {
     plain: bool,
 }
 
-/// The player's carried items. They follow the three actor value arrays: two floats and a
+/// The player's carried items, and where the list's count and end are.
+struct Inventory {
+    count_at: usize,
+    end: usize,
+    stacks: Vec<Stack>,
+}
+
+/// Reads the player's carried items. They follow the three actor value arrays: two floats and a
 /// byte, the reference's own extra data, then a counted list of stacks, each a reference,
 /// a count and a counted run of extra-data lists. `None` unless every stack reads cleanly.
-fn inventory(d: &[u8], from: usize, end: usize, fids: &[u32]) -> Option<Vec<Stack>> {
+fn inventory(d: &[u8], from: usize, end: usize, fids: &[u32]) -> Option<Inventory> {
     let mut c = Cur { d: d.get(..end)?, o: from };
     c.take(4)?;
     c.take(1)?;
@@ -183,6 +190,7 @@ fn inventory(d: &[u8], from: usize, end: usize, fids: &[u32]) -> Option<Vec<Stac
     for _ in 0..c.count()? {
         extra(&mut c)?;
     }
+    let count_at = c.o;
     let n = c.count()?;
     if n > 20_000 {
         return None;
@@ -204,7 +212,7 @@ fn inventory(d: &[u8], from: usize, end: usize, fids: &[u32]) -> Option<Vec<Stac
         }
         out.push(Stack { form, count_at, count, plain: lists == 0 });
     }
-    Some(out)
+    Some(Inventory { count_at, end: c.o, stacks: out })
 }
 
 /// Item names by plugin file and the low six digits of the form id: name, then the tab it
@@ -293,35 +301,99 @@ fn max_perks(width: usize) -> usize {
     if width == 1 { 63 } else { 16_383 }
 }
 
-/// Adds the perks chosen under "Add perks" to the end of the player's perk list: six bytes
-/// each, with the list's count, the record's length and the section offsets after it moved
-/// along.
-fn add_perks(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Result<(), String> {
-    let adds: Vec<u32> = chosen.iter().filter(|(_, c)| c == "Add").filter_map(|(t, _)| u32::from_str_radix(t.strip_prefix('P')?, 16).ok()).collect();
-    if adds.is_empty() {
+/// Items a repair or a recipe uses, by the low six digits of their form id in the main file:
+/// the few "Misc" items offered under "Add items" (the others are clutter, notes and quest items).
+const PARTS: [u32; 30] = [
+    0x00000A, 0x01B01F, 0x0220FB, 0x0220FC, 0x0220FE, 0x0220FF, 0x022100, 0x022101, 0x022102, 0x022104, 0x022105, 0x022106, 0x022107, 0x022108, 0x022109, 0x02210A,
+    0x02210B, 0x02210C, 0x02210D, 0x02210E, 0x02210F, 0x022110, 0x022111, 0x022112, 0x022113, 0x025E03, 0x031944, 0x033BC6, 0x034067, 0x074EE1,
+];
+/// The same for what only New Vegas has: hides, glands, drained cells and hand-loading parts.
+const PARTS_FNV: [u32; 43] = [
+    0x025421, 0x05516B, 0x0E810E, 0x12115E, 0x13B2AF, 0x13B2B0, 0x13B2B1, 0x13B2B2, 0x13B2B5, 0x13B2B6, 0x13B2B7, 0x13D52D, 0x13D52E, 0x13D52F, 0x140AA2, 0x140AA3,
+    0x140AA4, 0x140AA5, 0x140AA6, 0x140AA7, 0x140AA9, 0x140AAA, 0x140AAB, 0x140AAC, 0x140AB2, 0x140AB3, 0x140ADD, 0x140ADE, 0x140ADF, 0x140AE0, 0x140AEA, 0x140AEB,
+    0x140AEC, 0x140C2F, 0x1429D3, 0x15C629, 0x15C62A, 0x15C631, 0x15D9B0, 0x15D9B1, 0x15E5BD, 0x15E5BE, 0x15E5BF,
+];
+
+/// Whether an item of the name table can be added: ammunition, aid, weapon mods and the parts
+/// above, without the boxes and packs the game opens for the player and a few quest items.
+fn addable(fnv: bool, plugin: &str, id: u32, name: &str, kind: &str) -> bool {
+    const NOT: [&str; 8] = ["Ammo box", "crate", "ARCHIMEDES", "Vigilant Recycler", "emergency radio", "binding ritual", "Holy water", "Medical supplies"];
+    match kind {
+        "Aid" | "Ammo" | "Weapon mods" => !NOT.iter().any(|n| name.contains(n)),
+        "Misc" => matches!(plugin, "falloutnv.esm" | "fallout3.esm") && (PARTS.contains(&id) || (fnv && PARTS_FNV.contains(&id))),
+        _ => false,
+    }
+}
+
+/// A list's count, low two bits giving its width, kept as wide as `width` where it fits.
+fn put_count(n: usize, width: usize) -> Option<Vec<u8>> {
+    let v = u32::try_from(n).ok()?;
+    match width {
+        1 if v < 1 << 6 => Some(vec![(v << 2) as u8]),
+        1 | 2 if v < 1 << 14 => Some(((v << 2) as u16 | 1).to_le_bytes().to_vec()),
+        _ if v < 1 << 30 => Some((v << 2 | 2).to_le_bytes().to_vec()),
+        _ => None,
+    }
+}
+
+/// Adds the perks chosen under "Add perks" and the items given a count under "Add items" to the
+/// ends of the player's lists, with each list's count, the record's length and the section
+/// offsets after it moved along.
+fn add(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Result<(), String> {
+    let id = |t: &str, mark: char| u32::from_str_radix(t.strip_prefix(mark)?, 16).ok();
+    let perks: Vec<u32> = chosen.iter().filter(|(_, c)| c == "Add").filter_map(|(t, _)| id(t, 'P')).collect();
+    let items: Vec<(u32, i32)> = chosen.iter().filter_map(|(t, c)| Some((id(t, 'I')?, c.parse().ok()?))).filter(|i| i.1 > 0).collect();
+    if perks.is_empty() && items.is_empty() {
         return Ok(());
     }
     let f = frame(out).ok_or("the save no longer reads")?;
-    let (count_at, width, n) = perk_list(out, &f).ok_or("the perk list wasn't found")?;
-    if n + adds.len() > max_perks(width) {
-        return Err("the perk list is full".into());
-    }
-    // A perk is written as its place in the save's form id array; one the save hasn't
+    // A form is written as its place in the save's form id array; one the save hasn't
     // met yet goes on the end of that array.
     let mut fids = f.fids.clone();
-    let mut new = vec![];
-    for id in &adds {
-        let i = fids.iter().position(|x| x == id).unwrap_or_else(|| {
-            fids.push(*id);
+    let mut place = |form: u32| -> Result<[u8; 3], String> {
+        let i = fids.iter().position(|x| *x == form).unwrap_or_else(|| {
+            fids.push(form);
             fids.len() - 1
         });
         let r = i as u32 + 1;
         if r >> 22 != 0 {
             return Err("the save's form list is full".into());
         }
-        new.extend([(r >> 16) as u8, (r >> 8) as u8, r as u8, 0x7C, 1, 0x7C]);
+        Ok([(r >> 16) as u8, (r >> 8) as u8, r as u8])
+    };
+    // What each list gets: where, how many bytes there are replaced, and the new ones.
+    let mut edits: Vec<(usize, usize, Vec<u8>)> = vec![];
+    let perks_before = if perks.is_empty() { None } else { Some(perk_list(out, &f).ok_or("the perk list wasn't found")?) };
+    if let Some((count_at, width, n)) = perks_before {
+        if n + perks.len() > max_perks(width) {
+            return Err("the perk list is full".into());
+        }
+        let mut new = vec![];
+        for form in &perks {
+            new.extend(place(*form)?);
+            new.extend([0x7C, 1, 0x7C]);
+        }
+        edits.push((count_at, width, put_count(n + perks.len(), width).ok_or("the perk list is full")?));
+        edits.push((count_at + width + 1 + 6 * n, 0, new));
     }
-    let (head, grow) = (f.player.head, new.len());
+    let mut stacks = 0;
+    if !items.is_empty() {
+        let list = inventory(out, items_from(&f), f.player.at + f.player.len, &f.fids).ok_or("the item list wasn't found")?;
+        let mut new = vec![];
+        for (form, count) in &items {
+            new.extend(place(*form)?);
+            new.push(0x7C);
+            new.extend(count.to_le_bytes());
+            new.extend([0x7C, 0, 0x7C]);
+        }
+        stacks = list.stacks.len() + items.len();
+        let width = [1, 2, 4, 4][(out[list.count_at] & 3) as usize];
+        edits.push((list.count_at, width, put_count(stacks, width).ok_or("the item list is full")?));
+        edits.push((list.end, 0, new));
+    }
+    let head = f.player.head;
+    // No list shrinks, so the record only grows.
+    let grow: usize = edits.iter().map(|(_, old, new)| new.len().saturating_sub(*old)).sum();
     let len = f.player.len + grow;
     let fits = match out[head + 7] >> 6 {
         0 => len <= u8::MAX as usize,
@@ -331,13 +403,10 @@ fn add_perks(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Res
     if !fits {
         return Err("the player's record has no room".into());
     }
-    let at = count_at + width + 1 + 6 * n;
-    out.splice(at..at, new);
-    let count = (n + adds.len()) << 2;
-    if width == 1 {
-        out[count_at] = count as u8;
-    } else {
-        out[count_at..count_at + 2].copy_from_slice(&(count as u16 | 1).to_le_bytes());
+    // The last place first, so the earlier ones stay where they were found.
+    edits.sort_by_key(|e| std::cmp::Reverse(e.0));
+    for (at, old, new) in edits {
+        out.splice(at..at + old, new);
     }
     match out[head + 7] >> 6 {
         0 => out[head + 9] = len as u8,
@@ -370,11 +439,23 @@ fn add_perks(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Res
         }
         out.splice(end..end, extra);
     }
-    let again = frame(out).ok_or("the save doesn't read after adding the perks")?;
-    match perk_list(out, &again) {
-        Some((c, w, m)) if c == count_at && w == width && m == n + adds.len() => Ok(()),
-        _ => Err("the perk list doesn't read after adding the perks".into()),
+    // Both lists have to read back with what was added.
+    let again = frame(out).ok_or("the save doesn't read after adding to it")?;
+    if let Some((_, w, n)) = perks_before {
+        if !perk_list(out, &again).is_some_and(|(_, w2, m)| w2 == w && m == n + perks.len()) {
+            return Err("the perk list doesn't read after adding the perks".into());
+        }
     }
+    if !items.is_empty() && !inventory(out, items_from(&again), again.player.at + again.player.len, &again.fids).is_some_and(|l| l.stacks.len() == stacks) {
+        return Err("the item list doesn't read after adding the items".into());
+    }
+    Ok(())
+}
+
+/// Where the reference's own data before the item list starts: after its place and the three
+/// arrays of actor values.
+fn items_from(f: &Frame) -> usize {
+    f.player.at + 28 + 3 * if f.fnv { 77 } else { 73 } * 5
 }
 
 struct Record {
@@ -545,16 +626,26 @@ fn parse_inner(d: &[u8]) -> Option<TreeDoc> {
             _ => false,
         }
     };
-    if let Some(stacks) = inventory(d, player.at + from, player.at + player.len, &fids).filter(agrees) {
+    if let Some(stacks) = inventory(d, player.at + from, player.at + player.len, &fids).map(|l| l.stacks).filter(agrees) {
         let names = item_names(fnv);
+        let can_add = |form: u32| -> Option<(&'static str, &'static str)> {
+            let plugin = plugins.get((form >> 24) as usize)?.to_ascii_lowercase();
+            let id = form & 0xFF_FFFF;
+            let (name, kind) = *names.get(&(plugin.clone(), id))?;
+            addable(fnv, &plugin, id, name, kind).then_some((name, kind))
+        };
         let mut used = std::collections::HashSet::new();
-        for s in stacks.iter().filter(|s| s.count > 0 && s.form != CAPS) {
+        for s in stacks.iter().filter(|s| s.count >= 0 && s.form != CAPS) {
             let plugin = plugins.get((s.form >> 24) as usize).map(|p| p.to_ascii_lowercase()).unwrap_or_default();
             let known = names.get(&(plugin, s.form & 0xFF_FFFF)).copied();
             let (mut name, tab) = match known {
                 Some((n, t)) => (n.to_string(), t),
                 None => (format!("Item {:08X}", s.form), "Other"),
             };
+            // A stack the game emptied is a 0 that can be raised, where its item could be added.
+            if s.count == 0 && !(s.plain && known.is_some() && can_add(s.form).is_some()) {
+                continue;
+            }
             // Each row needs its own name: a second stack of an item adds the item number,
             // any further one a running number.
             let plain_name = name.clone();
@@ -565,9 +656,25 @@ fn parse_inner(d: &[u8]) -> Option<TreeDoc> {
             }
             let path = ["Items", tab, &name];
             if s.plain && tab != "Keys" {
-                b.ranged(&path, s.count_at, Kind::I32, 1, 999_999);
+                b.ranged(&path, s.count_at, Kind::I32, i64::from(s.count > 0), 999_999);
             } else {
                 b.info(&path, s.count);
+            }
+        }
+        // Items of the loaded files the character doesn't carry, one of each name.
+        let carried: std::collections::HashSet<u32> = stacks.iter().map(|s| s.form).collect();
+        let mut list: Vec<(&str, &str, u32)> = names
+            .keys()
+            .filter_map(|(plugin, id)| {
+                let form = (plugins.iter().position(|p| p.eq_ignore_ascii_case(plugin))? as u32) << 24 | id;
+                let (name, kind) = can_add(form).filter(|_| !carried.contains(&form))?;
+                Some((kind, name, form))
+            })
+            .collect();
+        list.sort_unstable();
+        for (kind, name, form) in list {
+            if used.insert((kind, name.to_string())) {
+                b.count(&["Add items", kind, name], 0, 0, 99_999, format!("I{form:08X}"));
             }
         }
     }
@@ -649,7 +756,7 @@ fn parse_inner(d: &[u8]) -> Option<TreeDoc> {
         b.ranged(&["Story numbers", "Reputation", &format!("{name} fame")], at, Kind::F32Int, 0, 10_000);
         b.ranged(&["Story numbers", "Reputation", &format!("{name} infamy")], at + 5, Kind::F32Int, 0, 10_000);
     }
-    let mut doc = b.finish_with(KIND, Checksum::None, Some(add_perks));
+    let mut doc = b.finish_with(KIND, Checksum::None, Some(add));
     doc.attach(std::sync::Arc::new(texts));
     Some(doc)
 }
@@ -869,6 +976,42 @@ pub(crate) mod tests {
     }
 
     #[test]
+    fn items_are_added_with_perks() {
+        let d = synthetic();
+        let mut doc = parse(&d).unwrap();
+        assert!(doc.view.pointer("/Add items/Aid/Stimpak").is_none(), "carried already");
+        assert!(doc.view.pointer("/Add items/Keys").is_none() && doc.view.pointer("/Add items/Weapons").is_none());
+        doc.set("/Add items/Ammo/9mm round", Value::from(500)).unwrap();
+        doc.set("/Add items/Misc/Duct tape", Value::from(4)).unwrap();
+        doc.set("/Add perks/Strong Back", Value::from("Add")).unwrap();
+        doc.set("/Items/Aid/Stimpak", Value::from(9)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        // Eleven bytes per item and six per perk, and four per form id the save hadn't met.
+        assert_eq!(out.len(), d.len() + 2 * 11 + 6 + 3 * 4);
+        let again = parse(&out).unwrap();
+        assert!(doc.agrees_with(&again));
+        assert_eq!(again.view.pointer("/Items/Ammo/9mm round"), Some(&Value::from(500)));
+        assert_eq!(again.view.pointer("/Items/Misc/Duct tape"), Some(&Value::from(4)));
+        assert_eq!(again.view.pointer("/Items/Aid/Stimpak"), Some(&Value::from(9)));
+        assert_eq!(again.view.pointer("/Perks/Strong Back"), Some(&Value::from(1)));
+        assert_eq!(again.view.pointer("/Character/Bottle caps"), Some(&Value::from(1234)));
+        assert_eq!(again.view.pointer("/S.P.E.C.I.A.L./Intelligence"), Some(&Value::from(7)));
+        // A list whose one-byte count is full gets a two-byte one.
+        let mut doc = parse(&d).unwrap();
+        let all: Vec<String> = doc.editable.keys().filter(|k| k.starts_with("/Add items/")).take(70).cloned().collect();
+        for k in &all {
+            doc.set(k, Value::from(3)).unwrap();
+        }
+        let again = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert!(doc.agrees_with(&again));
+        for k in &all {
+            assert_eq!(again.view.pointer(&k.replacen("/Add items", "/Items", 1)), Some(&Value::from(3)), "{k}");
+        }
+        assert_eq!(put_count(63, 1), Some(vec![63 << 2]));
+        assert_eq!(put_count(64, 1), Some(vec![1, 1]));
+    }
+
+    #[test]
     fn perks_are_listed_ranked_and_added() {
         let d = synthetic();
         let mut doc = parse(&d).unwrap();
@@ -972,6 +1115,25 @@ pub(crate) mod tests {
                 }
                 assert_eq!(a, b, "something besides the perks changed");
                 println!("  added {picks:?}: file grew by {} bytes", out.len() - d.len());
+            }
+            {
+                let mut doc = parse(&d).unwrap();
+                let adds: Vec<String> = doc.editable.keys().filter(|k| k.starts_with("/Add items/")).cloned().collect();
+                for k in adds.iter().step_by(9) {
+                    doc.set(k, Value::from(8)).unwrap();
+                }
+                let out = doc.to_bytes().unwrap();
+                let again = parse(&out).unwrap();
+                assert!(doc.agrees_with(&again));
+                for k in adds.iter().step_by(9) {
+                    assert_eq!(again.view.pointer(&k.replacen("/Add items", "/Items", 1)), Some(&Value::from(8)), "{k}");
+                }
+                println!("  items: {} offered, {} added", adds.len(), adds.len().div_ceil(9));
+                if let Ok(dir) = std::env::var("OUT") {
+                    let p = std::path::Path::new(path);
+                    let game = p.parent().unwrap().file_name().unwrap().to_string_lossy();
+                    std::fs::write(format!("{dir}/{game}-{}", p.file_name().unwrap().to_string_lossy()), out).unwrap();
+                }
             }
             let reps = doc.view.pointer("/Story numbers/Reputation").cloned();
             println!("  reputation: {}", reps.as_ref().map(|r| r.to_string()).unwrap_or_default());

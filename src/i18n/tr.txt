@@ -2500,6 +2500,12 @@ Equipped
 = Kuşanıldı
 
 # src/game_ui/simple/spec_texts.rs
+Progress to next level
+= Sonraki seviyeye ilerleme
+
+A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction ranks, carried items and spells. Items and spells can be added.
+= Bir Morrowind .ess kaydı: seviye, altın, sekiz özellik, 27 becerinin tümü, sağlık, yorgunluk ve magicka, grup rütbeleri, taşınan eşyalar ve büyüler. Eşya ve büyü eklenebilir.
+
 
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = AppData\LocalLow\niceplay games\Potion Craft\SavesSteam içinden bir .pcsave dosyası (iki parça olarak gösterilir: kaydın adı ve günü, ardından oyun durumu). Düzenlemeden önce oyunu kapatın.
@@ -3923,6 +3929,9 @@ A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\
 = 10 saniyelik yarış
 
 # src/game_ui/simple/specs.rs (console screens)
+An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added.
+= Bir Oblivion .ess kaydı: seviye, altın, sekiz özellik, 21 becerinin tümü, temel sağlık, taşınan eşyalar ve büyüler. Eşya ve büyü eklenebilir.
+
 
 100 coins
 = 100 madeni para
@@ -4091,9 +4100,6 @@ A .prison save. The bank balance, the top-level settings and the bureaucracy res
 
 A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save
 = 2005 tarihli bir profil (PC veya PlayStation 2); dosyanın MD5'i kaydederken yeniden hesaplanır
-
-A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, and the inventory counts by item id. Checked on public saves.
-= Bir Morrowind .ess kaydı: seviye, altın, sekiz nitelik, 27 yeteneğin tümü, sağlık, yorgunluk ve büyü gücü ile eşya kimliğine göre envanter sayıları. Herkese açık kayıtlarda denendi.
 
 A Quicksave or Autosave file. Money is the Coin item in the bag; skill levels and the four technology point pools are below.
 = Bir Quicksave veya Autosave dosyası. Para, çantadaki Coin eşyasıdır; yetenek seviyeleri ve dört teknoloji puanı havuzu aşağıdadır.
@@ -4628,9 +4634,6 @@ Ammo and SDUs
 
 Amount
 = Miktar
-
-An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health and the carried items by name. Checked on public saves.
-= Bir Oblivion .ess kaydı: seviye, altın, sekiz özellik, 21 yeteneğin tamamı, temel sağlık ve adlarıyla taşınan eşyalar. Herkese açık kayıtlarla denetlendi.
 
 An adventure save (.run) in the game's save folder. Each hero keeps their own gold. Health above the hero's maximum is cut back by the game; the life pool is how many times the party can still be revived.
 = Oyunun kayıt klasöründeki bir macera kaydı (.run). Her kahramanın kendi altını vardır. Kahramanın azami değerini aşan sağlık oyun tarafından kırpılır; can havuzu, grubun kaç kez daha diriltilebileceğidir.
@@ -7889,9 +7892,6 @@ Inventory (character 5)
 
 Inventory (character 6)
 = Envanter (karakter 6)
-
-Inventory (item id: count)
-= Envanter (eşya kimliği: sayı)
 
 Inventory and storage
 = Envanter ve depo
@@ -27004,6 +27004,15 @@ testing switch
 = {0} adlı bayrak, bunların {1} tanesi açık.
 
 # src/game_ui/simple/specs.rs and src/fmt/ghost_tsushima.rs (Ghost of Tsushima)
+Game screen: bottle caps, experience, karma, S.P.E.C.I.A.L., the points added to each skill, carried items and perks. Ammo, aid items, crafting parts and regular perks can be added
+= Oyun ekranı: şişe kapakları, deneyim, karma, S.P.E.C.I.A.L., her beceriye eklenen puanlar, taşınan eşyalar ve avantajlar. Cephane, yardım eşyaları, üretim parçaları ve normal avantajlar eklenebilir
+
+Game screen: level (the load screen follows), gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added
+= Oyun ekranı: seviye (yükleme ekranı da değişir), altın, sekiz özellik, 21 becerinin tümü, temel sağlık, taşınan eşyalar ve büyüler. Eşya ve büyü eklenebilir
+
+Game screen: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction rank and reputation, carried items and spells. Items and spells can be added
+= Oyun ekranı: seviye, altın, sekiz özellik, 27 becerinin tümü, sağlık, yorgunluk ve magicka, gruplardaki rütbe ve itibar, taşınan eşyalar ve büyüler. Eşya ve büyü eklenebilir
+
 Jin Sakai
 = Jin Sakai
 
@@ -27772,9 +27781,6 @@ Game screen: berries, rank, experience, TP, MP, inventory and storage sizes, pla
 Game screen: both heroes' levels, experience, health, energy and core stats, plus playtime, deaths and kills. Checked on a public save
 = Oyun ekranı: her iki kahramanın seviyeleri, deneyimi, sağlığı, enerjisi ve temel istatistikleri, ayrıca oynama süresi, ölümler ve öldürmeler. Herkese açık bir kayıtta denetlendi
 
-Game screen: bottle caps, experience, karma, S.P.E.C.I.A.L. and the points added to each skill; the level, place and play time are shown from the save. Checked on real saves
-= Oyun ekranı: şişe kapakları, deneyim, karma, S.P.E.C.I.A.L. ve her yeteneğe eklenen puanlar; seviye, yer ve oynama süresi kayıttan gösterilir. Gerçek kayıtlarda denetlendi
-
 Game screen: campaign tokens and race counts (each is stored in three places, all shown). Checked on a public save from the Epic Games Store build
 = Oyun ekranı: kampanya jetonları ve yarış sayıları (her biri üç yerde saklanır, hepsi gösterilir). Epic Games Store sürümünden herkese açık bir kayıtta denetlendi
 
@@ -28200,12 +28206,6 @@ Game screen: level, experience, money, crystal points, perk points, health, mana
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Items and weapons are left as they are. Checked on public saves
 = Oyun ekranı: her karakter kaydının seviyesi, deneyimi, yetenek puanları, parası, yetenek seviyeleri ve cephanesi. Eşyalar ve silahlar olduğu gibi bırakılır. Herkese açık kayıtlarda denetlendi
-
-Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The save is edited in place, no checksum to keep. Checked on public saves
-= Oyun ekranı: seviye, altın, sekiz nitelik, tüm 21 yetenek ve temel sağlık; seviye yükleme ekranında eşit tutulur. Kayıt yerinde düzenlenir, korunacak sağlama toplamı yoktur. Herkese açık kayıtlarda denetlendi
-
-Game screen: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka (now and full), and the inventory counts by item id; spells are listed. The save is edited in place, no checksum to keep. Checked on public saves
-= Oyun ekranı: seviye, altın, sekiz nitelik, tüm 27 yetenek, sağlık, yorgunluk ve magicka (mevcut ve tam), ve eşya kimliğine göre envanter sayıları; büyüler listelenir. Kayıt yerinde düzenlenir, korunacak sağlama toplamı yoktur. Herkese açık kayıtlarda denetlendi
 
 Game screen: level, hit points, skill points and difficulty, and the level and quantity of every carried item, consumable and pet item. The Unreal save holds the character as JSON text, which is opened and written back as that string. Checked on a public save
 = Oyun ekranı: seviye, can puanları, yetenek puanları ve zorluk ile taşınan her eşya, tüketilebilir ve evcil hayvan eşyasının seviyesi ve miktarı. Unreal kaydı karakteri JSON metni olarak tutar; bu açılır ve o dize olarak geri yazılır. Herkese açık bir kayıtta denetlendi
@@ -29701,6 +29701,9 @@ YoRHa
 = YoRHa
 
 # src/fmt/*.rs file notes, Bonus stat, Broken
+Level, gold, attributes, skills, base health, carried items and spells of an Oblivion .ess save. Items and spells can be added.
+= Bir Oblivion .ess kaydının seviyesi, altını, özellikleri, becerileri, temel sağlığı, taşınan eşyaları ve büyüleri. Eşya ve büyü eklenebilir.
+
 
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = Bir karakter dosyası. Bir kayıt klasöründe oyun oyuncuyu .sav dosyasından yükler: onu açın (player.bic onunla birlikte güncellenir).
@@ -29929,12 +29932,6 @@ Kiryu's money, the hostess club's money and his experience. The save has no chec
 
 Level, experience, gold, attributes, unspent points and skill points; the file's size and checksum are fixed when you save. Gold can be at most 10,000 × level on the character.
 = Seviye, deneyim, altın, nitelikler, harcanmamış puanlar ve yetenek puanları; dosyanın boyutu ve sağlama toplamı kaydettiğinizde düzeltilir. Altın en fazla karakterdeki 10.000 × seviye olabilir.
-
-Level, gold, attributes, skills, base health and carried items of an Oblivion .ess save. Checked on public saves. Back up the save first.
-= Bir Oblivion .ess kaydının seviyesi, altını, nitelikleri, yetenekleri, temel sağlığı ve taşınan eşyaları. Önce kaydı yedekleyin.
-
-Level, gold, attributes, skills, health, fatigue, magicka and the inventory counts of a Morrowind .ess save. Checked on public saves. Back up the save first.
-= Bir Morrowind .ess kaydının seviyesi, altını, nitelikleri, yetenekleri, sağlığı, yorgunluğu, magicka'sı ve envanter sayıları. Önce kaydı yedekleyin.
 
 Mira, DP, medals, Sepith, play time, difficulty, every character's stats and the bonding values. Both checksums are updated when you save.
 = Mira, DP, madalyalar, Sepith, oynama süresi, zorluk, her karakterin istatistikleri ve bağ değerleri. Her iki sağlama toplamı kaydettiğinizde güncellenir.
@@ -36893,6 +36890,33 @@ Game screen (read only): the game version, scenario and mods from the save's lev
 = Oyun ekranı (salt okunur): kaydın level-init.dat dosyasındaki oyun sürümü, senaryo ve modlar (Factorio 2.x). Hiçbir şey düzenlenmez. Herkese açık bir kayıtta denetlendi
 
 # src/game_ui/dashboards.rs (Skyrim / Fallout 4 text encoding)
+How many of each item the character carries. Keys, quest items and items from mods or made in the game are shown but can't be changed.
+= Karakterin her eşyadan kaç tane taşıdığı. Anahtarlar, görev eşyaları ve modlardan gelen ya da oyunda yapılan eşyalar gösterilir ama değiştirilemez.
+
+Ammo, food, chems and crafting parts the character doesn't carry. Set a count and save; the items join the inventory.
+= Karakterin taşımadığı cephane, yiyecek, ilaç ve üretim parçaları. Bir sayı gir ve kaydet; eşyalar envantere eklenir.
+
+Rank 0 is the lowest and 9 the highest; a dash marks a faction the character hasn't joined.
+= En düşük rütbe 0, en yüksek 9'dur; çizgi, karakterin katılmadığı bir grubu gösterir.
+
+Tick a spell to learn it, as if the character had bought it. Known spells stay ticked and can't be forgotten here.
+= Bir büyüyü öğrenmek için işaretle; karakter onu satın almış gibi olur. Bilinen büyüler işaretli kalır ve burada unutturulamaz.
+
+How many of each item the character carries. Items without a name in the base game or its two expansions are shown by their id.
+= Karakterin her eşyadan kaç tane taşıdığı. Ana oyunda ya da iki genişleme paketinde adı olmayan eşyalar kimlikleriyle gösterilir.
+
+Keys and quest items
+= Anahtarlar ve görev eşyaları
+
+Books and scrolls
+= Kitaplar ve parşömenler
+
+Tick a spell to learn it, as if the character had read its spell tome. Known spells stay ticked and can't be forgotten here.
+= Bir büyüyü öğrenmek için işaretleyin; karakter büyü kitabını okumuş gibi olur. Bilinen büyüler işaretli kalır ve burada unutturulamaz.
+
+The character's own values, before gear and perks. Health, magicka and stamina start at 100, and one of them grows by 10 at each level. The game adds 5 to the carry weight for every level put into stamina.
+= Karakterin ekipman ve yetenekler hariç kendi değerleri. Sağlık, magicka ve dayanıklılık 100'den başlar ve her seviyede biri 10 artar. Oyun, dayanıklılığa verilen her seviye için taşıma ağırlığına 5 ekler.
+
 
 Text encoding
 = Metin kodlaması
@@ -39060,6 +39084,18 @@ Dragon Age II
 = Dragon Age II
 
 # src/fmt/bethesda.rs
+Level, gold, attributes, skills, health, fatigue, magicka, factions, inventory and spells of a Morrowind .ess save. Items and spells can be added.
+= Bir Morrowind .ess kaydının seviyesi, altını, özellikleri, becerileri, sağlığı, yorgunluğu, magicka'sı, grupları, envanteri ve büyüleri. Eşya ve büyü eklenebilir.
+
+Health, magicka, stamina, carry weight and dragon souls can be changed, and spells can be learned.
+= Sağlık, magicka, dayanıklılık, taşıma ağırlığı ve ejderha ruhları değiştirilebilir, büyüler öğrenilebilir.
+
+Carry weight
+= Taşıma ağırlığı
+
+Dragon souls
+= Ejderha ruhları
+
 
 Arrows and bolts
 = Oklar ve cıvatalar
@@ -39583,14 +39619,8 @@ Pick a spell you carry for each memory slot you have; each Memory Stone adds a s
 Armor and clothing
 = Zırh ve giysiler
 
-Unlisted items (shown only)
-= Listede olmayan eşyalar (yalnızca gösterilir)
-
 Potions and ingredients
 = İksirler ve malzemeler
-
-Keys and quest items (shown only)
-= Anahtarlar ve görev eşyaları (yalnızca gösterilir)
 
 # src/game_ui/larian.rs (Baldur's Gate 3 character)
 The scores the character sheet shows. A change moves the score bought at character creation by the same amount (8 to 20 there), so what race, level-ups and items add stays on top. Companions not yet recruited show theirs read-only.

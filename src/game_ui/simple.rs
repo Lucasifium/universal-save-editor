@@ -973,6 +973,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     if s.name == COTL {
         super::cult::show(ui, cx);
     }
+    if s.kind.is_some_and(|k| [crate::fmt::morrowind::KIND, crate::fmt::oblivion::KIND, crate::fmt::oblivion::KIND_REMASTERED].contains(&k)) {
+        super::dashboards::elder_scrolls(ui, cx, s.kind == Some(crate::fmt::morrowind::KIND));
+    }
     if s.name == "Slime Rancher" {
         full_plort_prices(ui, cx);
     }
