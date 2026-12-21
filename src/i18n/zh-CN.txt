@@ -3163,7 +3163,6 @@ Progress to next level
 A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction ranks, carried items and spells. Items and spells can be added.
 = Morrowind 的 .ess 存档：等级、金币、八项属性、全部 27 项技能、生命、疲劳和魔法、派系等级、携带的物品和法术。可以添加物品和法术。
 
-
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = 来自 AppData\LocalLow\niceplay games\Potion Craft\SavesSteam 的 .pcsave（分为两部分显示：存档名称与天数，以及游戏状态）。编辑前请关闭游戏。
 
@@ -4553,7 +4552,6 @@ A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\
 # game screens (translation audit)
 An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added.
 = Oblivion 的 .ess 存档：等级、金币、八项属性、全部 21 项技能、基础生命、携带的物品和法术。可以添加物品和法术。
-
 
 (empty slot)
 = （空槽位）
@@ -30290,7 +30288,6 @@ YoRHa
 Level, gold, attributes, skills, base health, carried items and spells of an Oblivion .ess save. Items and spells can be added.
 = Oblivion .ess 存档的等级、金币、属性、技能、基础生命、携带的物品和法术。可以添加物品和法术。
 
-
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = 这是角色文件。在存档文件夹中，游戏会改为从 .sav 加载玩家：请打开那个文件（player.bic 会随之更新）。
 
@@ -37493,7 +37490,6 @@ Tick a spell to learn it, as if the character had read its spell tome. Known spe
 The character's own values, before gear and perks. Health, magicka and stamina start at 100, and one of them grows by 10 at each level. The game adds 5 to the carry weight for every level put into stamina.
 = 角色自身的数值，不含装备和技能加成。生命值、法力和耐力从 100 开始，每升一级其中一项增加 10。每次选择耐力，游戏会把负重增加 5。
 
-
 Text encoding
 = 文本编码
 
@@ -39689,7 +39685,6 @@ Carry weight
 
 Dragon souls
 = 龙魂
-
 
 Arrows and bolts
 = 箭矢和弩箭
@@ -42696,6 +42691,24 @@ These are the game's own variable names; values inside characters or other objec
 Ren'Py persistent data
 = Ren'Py 共享数据
 
+Minor
+= 小
+
+Left arm
+= 左臂
+
+Right arm
+= 右臂
+
+Left leg
+= 左腿
+
+Right leg
+= 右腿
+
+This map file only holds the copy of JC Denton from when he last left this map; the game loads him from the map you were on when saving (its name is in SaveInfo.dxs in the same folder). Open that map's .dxs file to edit him; this copy is shown read-only.
+= 此地图文件只保存着 JC Denton 上次离开该地图时的副本；游戏会从你存档时所在的地图载入他（地图名称在同一文件夹的 SaveInfo.dxs 中）。要编辑他，请打开那张地图的 .dxs 文件；此副本为只读。
+
 # RPG Maker and Ren'Py
 
 Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · GameMaker · KiriKiri · WOLF RPG Editor · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
@@ -42731,3 +42744,4 @@ Naninovel
 
 Twine
 = Twine
+
