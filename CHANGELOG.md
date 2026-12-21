@@ -8,6 +8,10 @@
 - 9 Kings: new screen for each king's experience and the unlocked kings and challenges.
 - Winter Burrow: new screen for skill points, money, friendships and items.
 - SULFUR: new screen for SulfCoins and ammo.
+- Nioh 2: change the level, familiarity and effect values of weapons, armour, soul cores and accessories.
+- S.T.A.L.K.E.R.: set how many medkits, food, grenades and ammo boxes you carry, and repair weapons and suits.
+- Salt and Sanctuary: change your creed, and your standing and devotion with each one.
+- Deltarune: items, gear, storage and spells are listed by name, including in Chapter 2 and later.
 
 ## 0.9.15
 

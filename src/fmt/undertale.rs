@@ -8,8 +8,9 @@
 //!
 //! Line maps: Undertale from FloweysTimeMachine's notes (no licence, facts only) checked
 //! on sample saves; Deltarune Chapter 1 from the game's own save routine order (facts only),
-//! Chapters 2–4 only for the values checked on sample saves (gold, party, stats, equipment).
+//! Chapters 2 and later from tenna-editor's parser (zlib), checked on sample saves.
 
+use crate::fmt::deltarune_items as items;
 use crate::tree::{num, Backend, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
@@ -260,7 +261,7 @@ fn line_count(text: &str) -> usize {
 
 pub const UNDERTALE: &str = "Undertale save";
 pub const DELTARUNE_CH1: &str = "Deltarune save (Chapter 1)";
-pub const DELTARUNE_LATER: &str = "Deltarune save (Chapters 2\u{2013}4)";
+pub const DELTARUNE_LATER: &str = "Deltarune save (Chapter 2 or later)";
 
 /// Undertale `file0` / `file9` / `file8`: 549 lines.
 pub fn parse_undertale(text: &str) -> Result<TreeDoc, String> {
@@ -329,7 +330,7 @@ pub fn parse_undertale(text: &str) -> Result<TreeDoc, String> {
     Ok(doc)
 }
 
-/// Deltarune `filechN_S`: 10318 lines (Chapter 1) or 3055 lines (Chapters 2–4).
+/// Deltarune `filechN_S`: 10318 lines (Chapter 1) or 3055 lines (Chapters 2 and later).
 pub fn parse_deltarune(text: &str) -> Result<TreeDoc, String> {
     let n = line_count(text);
     let ch1 = match n {
@@ -344,6 +345,9 @@ pub fn parse_deltarune(text: &str) -> Result<TreeDoc, String> {
     // A character's block: 54 lines in Chapter 1, 62 later; 1 Kris, 2 Susie, 3 Ralsei, 4 Noelle.
     let (block, members) = if ch1 { (54, 3) } else { (62, 4) };
     let party = named(&DR_MEMBERS[..=members]);
+    // One shared list per kind: the file has hundreds of item slots.
+    let [item_names, key_names, weapon_names, armor_names, spell_names, light_names, phone_names] =
+        [items::ITEMS, items::KEY_ITEMS, items::WEAPONS, items::ARMORS, items::SPELLS, items::LIGHT_ITEMS, items::PHONE].map(named);
     let p = "Player";
     d.add(p, "Name", 1, Kind::Text);
     d.add(p, "Dark Dollars", 11, Kind::Num);
@@ -353,32 +357,55 @@ pub fn parse_deltarune(text: &str) -> Result<TreeDoc, String> {
     for (i, (_, who)) in DR_MEMBERS.iter().enumerate().take(members + 1).skip(1) {
         let b = 17 + block * i;
         let sec = format!("Party/{who}");
-        for (k, o) in [("HP", 0), ("Max HP", 1), ("Attack", 2), ("Defense", 3), ("Magic", 4), ("Guts", 5), ("Weapon", 6), ("Armor 1", 7), ("Armor 2", 8)] {
+        for (k, o) in [("HP", 0), ("Max HP", 1), ("Attack", 2), ("Defense", 3), ("Magic", 4), ("Guts", 5)] {
             d.add(&sec, k, b + o, Kind::Num);
         }
+        d.add(&sec, "Weapon", b + 6, weapon_names.clone());
+        d.add(&sec, "Armor 1", b + 7, armor_names.clone());
+        d.add(&sec, "Armor 2", b + 8, armor_names.clone());
+        // The weapon style and four sets of gear bonuses come before the twelve spells.
+        let spells = b + if ch1 { 42 } else { 50 };
+        for j in 0..12 {
+            d.add(&format!("Spells/{who}"), &format!("Slot {}", j + 1), spells + j, spell_names.clone());
+        }
     }
-    if ch1 {
-        // Dark World inventory: 13 rows of (item, key item, weapon, armor).
-        for (k, o) in [("Items", 0), ("Key items", 1), ("Weapons", 2), ("Armor", 3)] {
-            for j in 0..13 {
-                d.add(&format!("Inventory/{k}"), &format!("Slot {}", j + 1), 236 + 4 * j + o, Kind::Num);
-            }
+    // Dark World pockets. Chapter 1 keeps rows of four; later chapters keep items and key
+    // items in pairs, then 48 weapon and armor pairs, then storage.
+    let (weapons, armor, step, rows) = if ch1 { (238, 239, 4, 13) } else { (356, 357, 2, 48) };
+    let (item, key, pairs) = if ch1 { (236, 237, 4) } else { (330, 331, 2) };
+    for j in 0..13 {
+        d.add("Inventory/Items", &format!("Slot {}", j + 1), item + pairs * j, item_names.clone());
+        d.add("Inventory/Key items", &format!("Slot {}", j + 1), key + pairs * j, key_names.clone());
+    }
+    for j in 0..rows {
+        d.add("Inventory/Weapons", &format!("Slot {}", j + 1), weapons + step * j, weapon_names.clone());
+        d.add("Inventory/Armor", &format!("Slot {}", j + 1), armor + step * j, armor_names.clone());
+    }
+    if !ch1 {
+        for j in 0..72 {
+            d.add("Inventory/Storage", &format!("Slot {}", j + 1), 452 + j, item_names.clone());
         }
-        d.add("Tension", "TP", 288, Kind::Num);
-        d.add("Tension", "Max TP", 289, Kind::Num);
-        let lw = "Light World";
-        for (k, l) in [("Weapon", 290), ("Armor", 291), ("EXP", 292), ("LV", 293), ("Money", 294), ("HP", 295), ("Max HP", 296), ("AT", 297), ("DF", 298)] {
-            d.add(lw, k, l, Kind::Num);
-        }
-        for i in 0..8 {
-            d.add("Light World items", &format!("Slot {}", i + 1), 301 + 2 * i, Kind::Num);
-        }
+    }
+    // Tension, the Light World stats and its eight item and phone slots follow the inventory.
+    let at = if ch1 { 288 } else { 524 };
+    d.add("Tension", "TP", at, Kind::Num);
+    d.add("Tension", "Max TP", at + 1, Kind::Num);
+    let lw = "Light World";
+    d.add(lw, "Weapon", at + 2, light_names.clone());
+    d.add(lw, "Armor", at + 3, light_names.clone());
+    for (j, k) in ["EXP", "LV", "Money", "HP", "Max HP", "AT", "DF"].into_iter().enumerate() {
+        d.add(lw, k, at + 4 + j, Kind::Num);
+    }
+    let first = if ch1 { 301 } else { 537 };
+    for i in 0..8 {
+        d.add("Light World items", &format!("Slot {}", i + 1), first + 2 * i, light_names.clone());
+        d.add("Phone numbers", &format!("Slot {}", i + 1), first + 1 + 2 * i, phone_names.clone());
     }
     d.add("Progress", "Plot", n - 2, Kind::Num);
     d.add("Progress", "Room", n - 1, Kind::Num);
     d.add("Progress", "Play time (frames)", n, Kind::Num);
     let note = "Deltarune save: each value is one line of the file. The load menu shows what dr.ini (in the same folder) says; \
-                the game reads this file when you continue. Weapons, armor and items are the game's item numbers.";
+                the game reads this file when you continue.";
     Ok(d.finish(if ch1 { DELTARUNE_CH1 } else { DELTARUNE_LATER }, note))
 }
 
@@ -482,9 +509,9 @@ mod tests {
             assert_eq!(doc.view.pointer("/Party/Kris/HP").unwrap(), 90);
             assert_eq!(doc.view.pointer("/Party/Susie/Max HP").unwrap(), 110);
             assert_eq!(doc.view.pointer("/Party/Noelle").is_some(), !ch1);
-            assert_eq!(doc.view.pointer("/Inventory/Items/Slot 1").is_some(), ch1);
+            assert_eq!(doc.view.pointer("/Inventory/Storage").is_some(), !ch1);
             if ch1 {
-                assert_eq!(doc.view.pointer("/Inventory/Items/Slot 1").unwrap(), 3);
+                assert_eq!(doc.view.pointer("/Inventory/Items/Slot 1").unwrap(), "Glowshard");
                 assert_eq!(doc.view.pointer("/Tension/TP").unwrap().as_f64(), Some(145.75));
             }
             doc.set("/Player/Dark Dollars", Value::from(501)).unwrap();
@@ -496,6 +523,53 @@ mod tests {
             let diff: Vec<usize> = (0..a.len()).filter(|&i| a[i] != b[i]).collect();
             assert_eq!(diff, vec![9, 10]);
             assert_eq!((a[9], a[10]), ("3 ", "501 "));
+        }
+    }
+
+    #[test]
+    fn deltarune_items_go_to_their_lines() {
+        for ch1 in [true, false] {
+            let text = deltarune(ch1);
+            let mut doc = parse(&text).unwrap();
+            // 1-based line numbers from the game's save order.
+            let cases: &[(&str, &str, usize, &str)] = if ch1 {
+                &[
+                    ("/Inventory/Items/Slot 2", "Dark Candy", 240, "1 "),
+                    ("/Inventory/Armor/Slot 13", "Amber Card", 287, "1 "),
+                    ("/Spells/Susie/Slot 1", "Rude Buster", 167, "4 "),
+                    ("/Light World/Weapon", "Pencil", 290, "2 "),
+                    ("/Light World items/Slot 8", "Bandage", 315, "3 "),
+                    ("/Phone numbers/Slot 1", "Call Home", 302, "201 "),
+                ]
+            } else {
+                &[
+                    ("/Inventory/Items/Slot 2", "Dark Candy", 332, "1 "),
+                    ("/Inventory/Key items/Slot 1", "Cell Phone", 331, "1 "),
+                    ("/Inventory/Weapons/Slot 48", "Mane Ax", 450, "2 "),
+                    ("/Inventory/Armor/Slot 1", "Amber Card", 357, "1 "),
+                    ("/Inventory/Storage/Slot 72", "Revive Dust", 523, "30 "),
+                    ("/Spells/Susie/Slot 1", "Rude Buster", 191, "4 "),
+                    ("/Light World/Weapon", "Pencil", 526, "2 "),
+                    ("/Light World items/Slot 8", "Bandage", 551, "3 "),
+                    ("/Phone numbers/Slot 1", "Call Home", 538, "201 "),
+                ]
+            };
+            for &(path, name, _, _) in cases {
+                let name = if name == "Revive Dust" { "ReviveDust" } else { name };
+                doc.set(path, Value::from(name)).unwrap_or_else(|e| panic!("{path}: {e}"));
+            }
+            assert!(doc.set("/Inventory/Items/Slot 3", Value::from("Not an item")).is_err());
+            let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
+            let a: Vec<&str> = out.split("\r\n").collect();
+            let b: Vec<&str> = text.split("\r\n").collect();
+            let mut changed: Vec<usize> = (0..a.len()).filter(|&i| a[i] != b[i]).map(|i| i + 1).collect();
+            let mut want: Vec<usize> = cases.iter().map(|c| c.2).collect();
+            changed.sort_unstable();
+            want.sort_unstable();
+            assert_eq!(changed, want);
+            for &(path, _, line, written) in cases {
+                assert_eq!(a[line - 1], written, "{path}");
+            }
         }
     }
 
@@ -547,6 +621,16 @@ mod tests {
                 let mut b = back.view.clone();
                 *b.pointer_mut(gold).unwrap() = Value::from(g);
                 assert_eq!(b, before, "{path}: nothing else changes");
+                for section in ["Inventory", "Spells", "Light World items", "Phone numbers"] {
+                    let mut stack = vec![before.get(section)];
+                    while let Some(v) = stack.pop() {
+                        match v {
+                            Some(Value::Object(m)) => stack.extend(m.values().map(Some)),
+                            Some(Value::Number(n)) => assert_eq!(n.as_i64(), Some(999), "{path}: unnamed number in {section}"),
+                            _ => {}
+                        }
+                    }
+                }
                 eprintln!("{path}: {} gold {g}", doc.kind_name);
             }
         }
