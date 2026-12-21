@@ -314,10 +314,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut float = Vec::new();
     register(&view, &mut String::new(), &mut editable, &mut float);
     let backend = VsBackend { raw: Arc::new(d.to_vec()), at, dotnet, float };
-    let note = format!(
-        "Vampire Survivors save ({} build): the checksum is worked out again when you save. The game reads the copy in \
+    let note = crate::i18n::trf(
+        "Vampire Survivors save ({0} build): the checksum is worked out again when you save. The game reads the copy in \
          Steam\\userdata\\<account>\\1794680\\remote; close the game (and let Steam Cloud finish) before editing.",
-        if dotnet { "Unity" } else { "JavaScript" }
+        &[&if dotnet { "Unity" } else { "JavaScript" }],
     );
     Ok(TreeDoc::new(view, editable, KIND, Box::new(backend)).with_note(note))
 }

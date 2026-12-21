@@ -747,6 +747,192 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# src/game_ui/isaac.rs, src/games.rs
+
+Game screen: Eden tokens, win streaks, deaths and the other counters, every achievement, seen collectible and challenge by name, and each character's completion marks, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again
+= ゲーム画面: エデントークン、連勝、死亡回数などのカウンター、すべての実績・発見済みアイテム・チャレンジの名前付き一覧、各キャラクターの達成マーク。Rebirth、Afterbirth、Afterbirth+、Repentance に対応。チェックサムは書き直されます
+
+# src/game_ui/isaac.rs
+
+Basement
+= 地下室
+
+Complete every challenge
+= すべてのチャレンジをクリア済みにする
+
+Completion marks
+= 達成マーク
+
+Fills the Collection page of the stats menu.
+= 統計メニューのコレクションページを埋めます。
+
+Get every completion mark
+= すべての達成マークを付ける
+
+Gives every character every mark on hard, and Greedier for Greed mode. What the marks unlock is on the Achievements tab.
+= 全キャラクターにハードの達成マークをすべて付け、Greed モードは Greedier にします。マークで解除されるものは実績タブにあります。
+
+Greedier
+= Greedier
+
+Mark every collectible as seen
+= すべてのアイテムを発見済みにする
+
+Not done
+= 未達成
+
+The Binding of Isaac
+= The Binding of Isaac
+
+The Binding of Isaac: Rebirth
+= The Binding of Isaac: Rebirth
+
+Ticks every achievement in the save, so every character, item and floor they unlock is available.
+= セーブ内の実績をすべてオンにし、それで解除されるキャラクター、アイテム、フロアを使えるようにします。
+
+Ticks every challenge as done.
+= すべてのチャレンジをクリア済みにします。
+
+Unlock every achievement
+= すべての実績を解除
+
+Mom's Heart kills
+= Mom's Heart 撃破数
+
+Pills eaten
+= 飲んだ薬の数
+
+Arcades entered
+= 入ったアーケードの数
+
+Blood donations
+= 献血した回数
+
+Angel deals taken
+= 天使部屋で取ったアイテム
+
+Devil deals taken
+= 悪魔との取引回数
+
+# src/game_ui/balatro.rs, src/game_ui/spire.rs
+
+Add a card
+= カードを追加
+
+Add a card…
+= カードを追加…
+
+Add a relic
+= レリックを追加
+
+Add a relic…
+= レリックを追加…
+
+All suits
+= すべてのスート
+
+Card suit
+= スート
+
+Cards drawn each turn
+= 毎ターンのドロー枚数
+
+Cards: {0}
+= カード: {0}
+
+Choose…
+= 選択…
+
+Counter
+= カウンター
+
+Discard pile
+= 捨て札
+
+Draw pile
+= 山札
+
+In play
+= プレイ中
+
+Edition
+= エディション
+
+Enhancement
+= 強化
+
+Seal
+= シール
+
+No edition
+= エディションなし
+
+No seal
+= シールなし
+
+Set all {0} cards shown to
+= 表示中の{0}枚をまとめて変更
+
+Sells for
+= 売値
+
+Stickers
+= ステッカー
+
+Eternal
+= エターナル
+
+Perishable
+= 期限付き
+
+Rental
+= レンタル
+
+Empty slot
+= 空きスロット
+
+Energy each turn
+= 毎ターンのエナジー
+
+Orb slots
+= オーブスロット
+
+Relics: {0}
+= レリック: {0}
+
+Upgrade the whole deck
+= デッキ全体をアップグレード
+
+Upgrades every card that isn't upgraded yet. Curses and statuses stay as they are.
+= まだアップグレードしていないカードをすべてアップグレードします。呪いと状態異常はそのままです。
+
+Every card is already upgraded.
+= すべてのカードがアップグレード済みです。
+
+Most cards take one upgrade. Searing Blow can be upgraded any number of times.
+= ほとんどのカードは1回だけアップグレードできます。Searing Blow は何度でもできます。
+
+What a relic gives when you pick it up (max HP, gold, extra energy) isn't added with it. Set those yourself on the other tabs.
+= レリック入手時の効果（最大HP、ゴールド、追加エナジー）は一緒に加算されません。ほかのタブで設定してください。
+
+The three keys unlock the Heart; Final act lets the run go on to Act 4.
+= 3つの鍵で心臓への道が開きます。「最終章」をオンにするとACT 4まで進めます。
+
+Emerald key
+= エメラルドの鍵
+
+Ruby key
+= ルビーの鍵
+
+Sapphire key
+= サファイアの鍵
+
+Ascension mode
+= アセンションモード
+
+Final act
+= 最終章
+
 # data/games (2025 and 2026 games)
 
 Game screen: credits, skill points, upgrade components and skills of every character
@@ -4108,9 +4294,6 @@ A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for yo
 A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.
 = SaveGamesフォルダ内のSlotまたはAutosaveファイル。スクラップと武器パーツは方舟の共有ストックで、各分隊員には個別のレベル、体力、ミューテーションポイントがあります。
 
-A Switch save from an emulator or a dump (bf3game*.sav). Gold, play time, each character's level and experience, and the cylinder, gem and collectible amounts.
-= エミュレーターまたはダンプからのSwitchのセーブ（bf3game*.sav）。ゴールド、プレイ時間、各キャラクターのレベルと経験値、シリンダー・ジェム・コレクタブルの数。
-
 A Switch system_data.bin (decrypted). Gold, tickets, hammers, snacks, SP and the spirit board item counts.
 = Switchのsystem_data.bin（復号済み）。ゴールド、チケット、ハンマー、おやつ、SP、スピリットボードのアイテム数。
 
@@ -4950,9 +5133,6 @@ Basement key
 Basement key door open
 = 地下室のドアが開いた
 
-Basements cleared
-= クリア済み地下室
-
 Bash
 = バッシュ
 
@@ -5399,9 +5579,6 @@ Cave
 
 Cavern of the Metal Cap
 = Cavern of the Metal Cap
-
-Caves cleared
-= クリア済みの洞窟
 
 Centaurian
 = Centaurian
@@ -6116,9 +6293,6 @@ Demon level
 
 Demon points
 = 悪魔ポイント
-
-Depths cleared
-= クリア済みの深度
 
 Derived values (max hit points, action points, carry weight…) are stored as their own numbers: changing S.P.E.C.I.A.L. doesn't change them.
 = 派生値（最大HP、APとアクションポイント、積載量など）は個別の数値として保存されます。S.P.E.C.I.A.L.を変更しても変わりません。
@@ -7158,9 +7332,6 @@ Gear is shown with its slot, marks and serial check; its parts need the game's i
 Gearbox damage
 = ギアボックスの損傷
 
-Gem crystals
-= 宝石の結晶
-
 Geralt of Rivia
 = リヴィアのゲラルト
 
@@ -7639,9 +7810,6 @@ How many of each item is in the stack, by the item's tag. The game may cut a sta
 
 How many of each item you own. The shop sells them one at a time; the save itself takes any number.
 = 所持している各アイテムの数。店では1個ずつ販売しますが、セーブ自体は任意の数を受け付けます。
-
-How many times the card was upgraded (0 = not upgraded; most cards take 1)
-= カードの強化回数(0=未強化。ほとんどのカードは1回まで)
 
 Hub score
 = ハブスコア
@@ -8667,9 +8835,6 @@ Modifier
 
 Mods and DLC
 = MODとDLC
-
-Mom kills
-= ママの撃破数
 
 Monarch power
 = 君主の力
@@ -11678,9 +11843,6 @@ The save's summary lists no party.
 The size of each bar. Prayer Beads and Gourd Seeds raise them in the game.
 = 各ゲージの大きさです。ゲーム内では数珠とヒョウタンの種で増えます。
 
-The three keys unlock the Heart; Final act lets the run go on to Act 4. Ids must be the game's own (a wrong one can stop the run loading); removing a relic also drops its counter.
-= 3つの鍵でハートが開きます。最終幕を有効にすると第4幕へ進めます。IDはゲーム固有のものを使ってください(誤ったIDはランの読み込み不能の原因になります)。レリックを削除するとそのカウンターも消えます。
-
 The tier of each item in your loadout: 0, 1 or 2 for tiers I, II and III. A tier also has to be unlocked (next tab).
 = 装備中の各アイテムのティア:0、1、2がティアI、II、IIIに対応します。ティアは解放済みである必要もあります(次のタブ)。
 
@@ -12127,9 +12289,6 @@ Item to add
 
 Up to 999 of each item.
 = 各アイテム最大999個。
-
-Upgrade count
-= アップグレード数
 
 Ups
 = アップ
@@ -12598,9 +12757,6 @@ drgs.dat. Plain JSON; close the game before editing.
 e.g. Smithing
 = 例: Smithing
 
-edition
-= エディション
-
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat。セーブは編集のために復号され、保存時に再び暗号化されます。ギルは 9,999,999 まで、アイテムと素材は 99 まで。HP・物理・魔力は武器やアクセサリを除いたキャラクター自身の値です。
 
@@ -12621,9 +12777,6 @@ max
 
 not met yet
 = 未達成
-
-persistentgamedata1.dat (Rebirth), ab_ / abp_ (Afterbirth, Afterbirth+) or rep_ / rep+ (Repentance), in the Steam remote folder. Counters, achievements, collectibles seen and challenges; each unlock is 0 (locked) or 1 (unlocked), numbered as in the game's own lists. The checksum is written again on save.
-= persistentgamedata1.dat（Rebirth）、ab_ / abp_（Afterbirth、Afterbirth+）、または rep_ / rep+（Repentance）。Steam の remote フォルダ内。カウンター、実績、確認済みコレクション、チャレンジ。各アンロックは 0（未解放）か 1（解放済み）で、ゲーム内リストと同じ番号です。チェックサムは保存時に書き直されます。
 
 pg
 = pg
@@ -12658,9 +12811,6 @@ savegameN.sav in the Steam remote folder. Each of the four playable characters k
 savegameN.sav in the Steam remote folder. The save has no checksum; close the game first.
 = Steam の remote フォルダにある savegameN.sav。セーブにチェックサムはありません。先にゲームを終了してください。
 
-sells for
-= 売値
-
 sr3save_NN.sr3s_pc. Cash is kept in cents; the save's checksum is rewritten.
 = sr3save_NN.sr3s_pc。現金はセント単位で保存され、セーブのチェックサムは書き直されます。
 
@@ -12687,9 +12837,6 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game an
 
 {0} blueprints known
 = 既知の設計図 {0} 件
-
-{0} cards in the deck (edit them in the Tree tab).
-= デッキ内のカード {0} 枚（ツリータブで編集できます）。
 
 {0} codex entries
 = コデックス {0} 件
@@ -16042,9 +16189,6 @@ Close the emulator first. The save is the decrypted system0.dat.
 Close the emulator first. The save is the decrypted system_data.bin.
 = 先にエミュレーターを閉じてください。セーブは復号済みのsystem_data.binです。
 
-Close the game first. Item names are not stored in the save, so items show by id; amounts above 99 are not allowed because the game caps stacks there.
-= 先にゲームを閉じてください。アイテム名はセーブに保存されていないため、IDで表示されます。ゲームはスタックを99までに制限しているので、99を超える数量は設定できません。
-
 Close the game or emulator first. Weapons, armour and key items are not edited. Item names show in English.
 = 先にゲームまたはエミュレーターを閉じてください。武器、防具、キーアイテムは編集しません。アイテム名は英語で表示されます。
 
@@ -17354,9 +17498,6 @@ Change perk ranks
 Charm {0}
 = お守り {0}
 
-Consumables, key items and cosmetics you carry; 99 at most of each.
-= 所持している消耗品、キーアイテム、コスメ。各99個まで。
-
 Cycle {0}  ·  {1} duplicants  ·  Oxygen Not Included
 = サイクル {0}  ·  デュプリカント {1} 人  ·  Oxygen Not Included
 
@@ -17413,9 +17554,6 @@ Upgrade and selling materials; 99 is the most of one the game holds.
 
 Vehicles ({0})
 = 車両（{0}）
-
-Weapons you own and their level (1–4); upgrading needs no materials once set here.
-= 所持している武器とそのレベル（1～4）。ここで設定すれば、強化に素材は不要です。
 
 age {0}
 = 年齢 {0}
@@ -27674,9 +27812,6 @@ Game screen: Clams, each friend's level, heart and juice in Headspace and Farawa
 Game screen: DNA fragments, the pilot's records and every perk with its level and lock, from CurrentPlayerSave.sav (the unlocked perks and blueprints stay in the Tree). Checked on a public save
 = ゲーム画面: CurrentPlayerSave.sav の DNA フラグメント、パイロットの記録、すべてのパークのレベルとロット (アンロック済みのパークとブループリントはツリーに残ります)。公開セーブで確認済みですが
 
-Game screen: Eden tokens, win streaks, deaths and the other counters, and every achievement, seen collectible and challenge as an unlock flag, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again. Checked on public saves of all four versions
-= ゲーム画面: Rebirth、Afterbirth、Afterbirth+、Repentance 向けに、Eden トークン、連勝数、死亡回数などのカウンター、およびすべての実績、確認済みのコレクタブル、チャレンジをアンロックフラグとして表示。セーブのチェックサムは書き直されます。4 つのバージョンすべての公開セーブで確認済みですが
-
 Game screen: Ergo, level, humanity, the six stats, and every item's count. Checked on a public save
 = ゲーム画面: Ergo、レベル、人間性、6 つのステータス、すべてのアイテムの所持数。公開セーブで確認済みですが
 
@@ -28118,9 +28253,6 @@ Game screen: gold, level, experience, HP, MP, knife and clock upgrades, the seve
 Game screen: gold, level, experience, the four attributes and the attribute and passive skill points to spend, difficulty and league, from a character file. Checked on a public save
 = ゲーム画面: キャラクターファイルのゴールド、レベル、経験値、4 つの能力値、使用可能な能力ポイントとパッシブスキルポイント、難易度とリーグ。公開セーブで確認済みですが
 
-Game screen: gold, play time, every character's level, experience and bonus experience, and the amounts of ether cylinders, gem crystals and collectibles (by id, up to the game's stack size). Checked on a public save
-= ゲーム画面: ゴールド、プレイ時間、全キャラクターのレベル、経験値、ボーナス経験値、エーテルシリンダー、ジェムクリスタル、収集品の数量 (ID 別、ゲームのスタック上限まで)。公開セーブで確認済みですが
-
 Game screen: gold, popularity, karma, experience and the whole inventory (ingredients, crafted potions). The .pcsave is decoded to JSON and encoded again on save. Checked on a public save
 = ゲーム画面: ゴールド、人気、カルマ、経験値、インベントリ全体 (材料、調合したポーション)。.pcsave は JSON にデコードし、保存時に再びエンコードします。公開セーブで確認済みですが
 
@@ -28276,9 +28408,6 @@ Game screen: money, coins, Battle Points, badges and the difficulty; every Poké
 
 Game screen: money, each ranger's level, XP, hit points, attributes, skills by name and unspent points, item quantities, fame and faction reputation; unpacked (LZF) and packed again on save.
 = ゲーム画面: 所持金、各レンジャーのレベル、XP、ヒットポイント、能力値、名前付きのスキルと未使用ポイント、アイテム数量、名声、勢力の評判。展開 (LZF) し、保存時に再び圧縮します。
-
-Game screen: money, experience (with the level it gives), item and material counts, weapon levels, and Max crafting materials. Checked on a real save
-= ゲーム画面: 所持金、経験値 (それに対応するレベル付き)、アイテムと素材の数、武器のレベル、クラフト素材を最大に。実際のセーブで確認済みですが
 
 Game screen: money, experience and skill orbs for each of the five playable characters. The save has no checksum. Checked on a public save
 = ゲーム画面: 操作できる 5 人のキャラクターそれぞれの所持金、経験値、スキルオーブ。このセーブにはチェックサムがありません。公開セーブで確認済みですが
@@ -29759,9 +29888,6 @@ Close the game first (and turn off Steam cloud saves).
 
 Close the game first.
 = 先にゲームを閉じてください。
-
-Close the game first. Achievements, items seen and challenges are 0 (locked) or 1 (unlocked), numbered as in the game's own lists; the checksum is written again on save.
-= 先にゲームを閉じてください。実績、確認済みアイテム、チャレンジは0（未解除）か1（解除済み）で、ゲーム自身の一覧と同じ番号です。チェックサムは保存時に書き直されます。
 
 Close the game first. Cash is in cents (500000 is $5,000). The level is stored counting from 0, so 49 is the top level. Changing the level alone doesn't change the respect the game thinks you have earned, so set total respect with it. The save's checksum is rewritten.
 = 先にゲームを閉じてください。現金はセント単位です（500000 は $5,000）。レベルは0から数えて保存されるため、49が最高レベルです。レベルだけを変えても、ゲームが認識している獲得リスペクトは変わらないので、合計リスペクトも一緒に設定してください。セーブのチェックサムは書き直されます。
@@ -39925,6 +40051,78 @@ Magic and abilities
 Learn all magic
 = 魔法をすべて習得
 
+Learn all abilities
+= アビリティをすべて習得
+
+Close the game first. Weapons, gear and abilities added here still have to be equipped in the game's menu.
+= 先にゲームを終了してください。ここで追加した武器、装備、アビリティは、ゲームのメニューで装備する必要があります。
+
+Game screen: gold, Nopon Coins, ether cylinders, every character's level and experience, class ranks and unlocks, gem levels, collectibles and accessories by name, and Max crafting materials (99 each)
+= ゲーム画面:ゴールド、ノポンコイン、エーテルシリンダー、各キャラクターのレベルと経験値、クラスランクと解放、ジェムのレベル、コレクションアイテムとアクセサリー(名前付き)、クラフト素材の最大化(各99)
+
+Game screen: money, experience (with the level it gives), every item and material by name, weapons and their levels, plug-in chips, and Max crafting materials
+= ゲーム画面:所持金、経験値(対応するレベル付き)、すべてのアイテムと素材(名前付き)、武器とそのレベル、プラグイン・チップ、クラフト素材の最大化
+
+Class ranks
+= クラスランク
+
+Nopon Coins (Silver)
+= ノポンコイン(銀)
+
+Nopon Coins (Gold)
+= ノポンコイン(金)
+
+A Switch save from an emulator or a dump (bf3game*.sav).
+= エミュレーターまたは吸い出したSwitchのセーブ(bf3game*.sav)。
+
+Sets everything gem recipes use to 99, the most the game holds. Quest items are left alone.
+= ジェムの作成に使う素材をすべて、ゲームの上限の99にします。クエスト用のアイテムは変わりません。
+
+Set a class at 0 to 1 to unlock it. Ranks stop at 10 until the class is ascended in the game, then at 20. Classes nobody has yet come with their hero.
+= 0のクラスは1にすると解放されます。ランクは、ゲーム内でクラスの上限を解放するまでは10、その後は20までです。まだ誰も持っていないクラスは、ヒーローの加入で手に入ります。
+
+Set A
+= セットA
+
+Set B
+= セットB
+
+Set C
+= セットC
+
+Set a weapon you don't have to 1 to get it. The highest level is 4. Weapons the story hands out are listed once you have them.
+= 持っていない武器は1にすると入手できます。最高レベルは4です。ストーリーで手に入る武器は、入手後に表示されます。
+
+Recovery items and boosts go from 0 to 99. Key items and cosmetics show once you have them.
+= 回復アイテムと強化アイテムは0から99までです。重要アイテムと見た目アイテムは、入手後に表示されます。
+
+Lowest storage cost for all chips
+= 全チップのコストを最小にする
+
+Gives every chip the smallest storage cost its level can have, so more of them fit.
+= 各チップをそのレベルでの最小コストにして、より多く装備できるようにします。
+
+{0} of {1} chips
+= チップ {0}/{1}
+
+Add a chip
+= チップを追加
+
+Chip
+= チップ
+
+Storage cost
+= コスト
+
+Installed in
+= 装備中
+
+Plug-in chips
+= プラグイン・チップ
+
+Levels go from 0 to 8. An installed chip can only grow into room the set already uses, so take it out in the game first.
+= レベルは0から8までです。装備中のチップは、そのセットで使用中の容量の範囲でしか大きくできません。先にゲーム内で外してください。
+
 Action
 = 行動
 
@@ -40471,9 +40669,6 @@ Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ 
 
 Game screen: gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and the count of each usable item, food and synthesis material by name. Checked on public saves
 = ゲーム画面：ガルド（セーブ一覧にも表示）、9人全員のレベル、経験値、HP、TP、基本能力値、そして各使用アイテム・食材・合成素材の数（名前表示）。公開セーブで確認済み
-
-Munny, level and experience, each character's HP, MP and boosts, synthesis materials, the items already in the inventory and the consumables (which can be added). Munny earned is moved with munny so the two totals still agree.
-= マニー、レベルと経験値、各キャラクターのHP・MP・ブースト、合成素材、すでにインベントリにあるアイテム、そして消費アイテム（追加もできます）。2つの合計が合うよう、獲得マニーはマニーと一緒に動かします。
 
 TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and how many of each usable item, food and synthesis material the party carries (0 to 99; an item set from 0 is added). Without the Grade Shop's Max 99 Items bonus the game holds only 15 of a usable item or food.
 = Steamのremoteフォルダー内の TLSaveData0_NN。ガルド（セーブ一覧にも表示）、9人全員のレベル、経験値、HP、TP、基本能力値、そしてパーティーが持っている使用アイテム・食材・合成素材の数（0〜99。0から設定したアイテムは追加されます）。 グレードショップの「アイテム最大99個」特典がないと、使用アイテムや食材は15個までしか持てません。
@@ -41645,6 +41840,338 @@ Genderless
 Alolan
 = アローラ
 
+# file notes, value warnings, read-only reasons
+A level above what the game expects can crash it or lock content. The allowed range shown is what the save file can hold, not what the game accepts.
+= ゲームの想定より高いレベルは、クラッシュやコンテンツのロックを招くことがあります。表示される範囲はファイルが保持できる値で、ゲームが受け付ける値ではありません。
+
+A play-time counter the game uses for display and some achievements. Odd values can confuse its save list or achievement checks.
+= 表示や一部の実績に使われるプレイ時間のカウンターです。おかしな値はセーブ一覧や実績判定を混乱させることがあります。
+
+An account id. If it doesn't match the account that opens the save, the game may refuse to load it or ignore it (the Steam account switch tool moves a save between accounts).
+= アカウントIDです。セーブを開くアカウントと一致しないと、ゲームが読み込みを拒否したり無視したりすることがあります（Steamアカウント切り替えツールでセーブをアカウント間で移せます）。
+
+Baldur's Gate 3: ability scores, hit points, gold and stack sizes of what each companion carries, from the save's entity store.
+= Baldur's Gate 3：各仲間の能力値、ヒットポイント、所持品のゴールドと個数を、セーブのエンティティストアから読み取ります。
+
+Baldur's Gate 3: gold and stack sizes of what each companion carries, and the story's flags by name. A flag changed here is also changed in the story script's own list when the save is written.
+= Baldur's Gate 3：各仲間の所持品のゴールドと個数、そしてストーリーのフラグを名前で表示します。ここで変更したフラグは、保存時にストーリースクリプト側の一覧も変更されます。
+
+Baldur's Gate 3: the party summary is shown read-only.
+= Baldur's Gate 3：パーティの概要は読み取り専用です。
+
+Big sections show their first few thousand values; your own country is shown in full.
+= 大きなセクションは最初の数千個の値のみ表示されます。自国は全件表示されます。
+
+Binary (ironman) save: values are changed in place and the file stays a binary save. The game is likely to notice the edit and stop awarding achievements for this campaign.
+= バイナリ（アイアンマン）セーブ：値はその場で変更され、ファイルはバイナリセーブのままです。ゲームが編集に気づき、このキャンペーンの実績を付与しなくなる可能性があります。
+
+Block checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. This works on saves you extract from your console (Checkpoint, JKSM) or from Citra-family emulators; Sun/Moon and Ultra Sun/Moon saves written back to a real 3DS may also need the game's signature block redone, which is only needed on hardware.
+= ブロックのチェックサムは自動的に修正されます。ポケモンのレベルを変えると経験値と能力値も設定されます。本体から取り出したセーブ（Checkpoint、JKSM）やCitra系エミュレーターのセーブに対応します。サン・ムーンやウルトラサン・ウルトラムーンのセーブを実機の3DSに書き戻す場合は、署名ブロックの再作成が必要になることがあります（実機でのみ必要です）。
+
+Characters above the game's level cap, or with impossible XP, can fail to load or be rejected in online co-op.
+= ゲームのレベル上限を超えたキャラクターや、あり得ないXPを持つキャラクターは、読み込めなかったりオンライン協力プレイで拒否されたりすることがあります。
+
+Deltarune save: each value is one line of the file. The load menu shows what dr.ini (in the same folder) says; the game reads this file when you continue.
+= Deltaruneのセーブ：各値はファイルの1行です。ロードメニューには同じフォルダーのdr.iniの内容が表示され、続きから始めるとゲームはこのファイルを読み込みます。
+
+Edited stats or items can get an account banned if you play online. Edit offline saves only, and play offline (without Easy Anti-Cheat) afterwards.
+= ステータスやアイテムを編集した状態でオンラインプレイすると、アカウントがBANされることがあります。オフラインのセーブだけを編集し、その後もオフラインで（Easy Anti-Cheatなしで）遊んでください。
+
+Edited stats or items can get an account banned if you play online. Edit offline saves only.
+= ステータスやアイテムを編集した状態でオンラインプレイすると、アカウントがBANされることがあります。オフラインのセーブだけを編集してください。
+
+Experience and level are linked in most games. If you change one, change the other to match, or the game may recalculate it or show a mismatch.
+= 多くのゲームでは経験値とレベルは連動しています。片方を変えたらもう片方も合わせないと、ゲームが再計算したり食い違いが出たりすることがあります。
+
+Fable save: unpacked for you, with its checksum made again when you save.
+= Fableのセーブ：展開して表示しています。チェックサムは保存時に作り直されます。
+
+Field names come from your token file ({0} names).
+= 項目名はトークンファイルから取得しています（{0}件）。
+
+Geralt's crowns, level, and unspent skill points and experience, and the story's facts by quest (the choices made, who lived, who was helped). The game works out the level from the experience, so raise both together. Turning a fact off sets it to 0: scenes that only check whether a fact was ever recorded still see it.
+= ゲラルトのクラウン、レベル、未使用のスキルポイントと経験値、そしてクエストごとのストーリーの事実（下した選択、誰が生き残ったか、誰を助けたか）。ゲームは経験値からレベルを算出するので、両方を一緒に上げてください。事実をオフにすると0になりますが、記録されたことがあるかだけを確認する場面では引き続き認識されます。
+
+Geralt's crowns, level, and unspent skill points and experience. The game works out the level from the experience, so raise both together.
+= ゲラルトのクラウン、レベル、未使用のスキルポイントと経験値。ゲームは経験値からレベルを算出するので、両方を一緒に上げてください。
+
+Its checksum ({0}) is written again on save.
+= チェックサム（{0}）は保存時に書き直されます。
+
+Its inventory has version {0}; only 101 to 110 are known, so it's shown read-only.
+= インベントリのバージョンは{0}です。確認されているのは101〜110だけのため、読み取り専用で表示します。
+
+Its player data has version {0}; only 24 to 34 are known, so it's shown read-only.
+= プレイヤーデータのバージョンは{0}です。確認されているのは24〜34だけのため、読み取り専用で表示します。
+
+JC Denton from the map he was on when the game was saved. Values the game left out (full health, untrained skills, level-1 augmentations) aren't in the file, so they can't be changed here.
+= セーブ時にいたマップのJC Dentonです。ゲームが省略した値（体力満タン、未習得のスキル、レベル1のオーグメンテーション）はファイルにないため、ここでは変更できません。
+
+Large tables: only the first {0} rows of each table are shown.
+= 大きなテーブル：各テーブルの最初の{0}行のみ表示します。
+
+Only the start of this save could be read ({0}); what's shown can still be edited.
+= このセーブは先頭部分しか読み取れませんでした（{0}）。表示されている内容は編集できます。
+
+Opened with your template {0}: the values it names, changed in place.
+= テンプレート{0}で開いています。テンプレートに名前がある値をその場で変更します。
+
+PlayerPrefs written back to the registry.
+= PlayerPrefsをレジストリに書き戻しました。
+
+Read-only: this looks like a checksum or signature. The editor recalculates it when you save, so it can't be typed in
+= 読み取り専用：チェックサムか署名のようです。保存時にエディターが再計算するため、手入力はできません
+
+Read-only: this looks like a size, count or position the file uses to find its other data. It follows from the rest of the save and is kept in step automatically
+= 読み取り専用：ファイルが他のデータを探すためのサイズ、個数、位置のようです。セーブの他の内容から決まり、自動的に整合されます
+
+Read-only: this looks like a timestamp or play-time counter the game manages itself
+= 読み取り専用：ゲームが管理するタイムスタンプかプレイ時間のカウンターのようです
+
+Read-only: this looks like part of the file's header. Changing it could make the game refuse the save
+= 読み取り専用：ファイルのヘッダーの一部のようです。変更するとゲームがセーブを拒否することがあります
+
+Read-only: this {0} value isn't stored in a form the editor can safely rewrite
+= 読み取り専用：この{0}の値は、エディターが安全に書き換えられる形式で保存されていません
+
+Resident Evil 5 save: decrypted for you, with its checksum made again when you save.
+= Resident Evil 5のセーブ：復号して表示しています。チェックサムは保存時に作り直されます。
+
+Saved the .reg file; import it on Windows (double-click it) to put the values in the registry.
+= .regファイルを保存しました。Windowsでインポート（ダブルクリック）すると、値がレジストリに反映されます。
+
+Shepard, resources and the squad are shown; the save's checksum is updated when you save.
+= シェパード、資源、分隊を表示します。セーブのチェックサムは保存時に更新されます。
+
+Shepard, resources, inventory and the squad are shown; the save is packed again and its checksum updated when you save.
+= シェパード、資源、インベントリ、分隊を表示します。保存時にセーブは再び圧縮され、チェックサムも更新されます。
+
+Stellaris leaders go from level 1 to 10, so the editor keeps a leader's level in that range.
+= Stellarisのリーダーはレベル1〜10のため、エディターはこの範囲に制限します。
+
+Story progress. Setting it out of order can skip, repeat or break quests; keep a backup of the save you started from (the editor makes one automatically).
+= ストーリーの進行状況です。順番を無視して設定すると、クエストが飛ばされたり繰り返されたり壊れたりすることがあります。開始前のセーブのバックアップを残してください（エディターが自動で作成します）。
+
+The game doesn't publish its field names, so most fields show as numbers (0x…); the Values tab lists them all, with your own country in full. If you have a token file for this game, put it in a "tokens" folder next to the program as {0}.txt and every name it lists is shown.
+= このゲームは項目名を公開していないため、ほとんどの項目は数値（0x…）で表示されます。「値」タブにすべて表示され、自国は全件表示されます。このゲームのトークンファイルがある場合は、プログラムと同じ場所の「tokens」フォルダーに{0}.txtとして置くと、記載された名前がすべて表示されます。
+
+The game reads this to decide how to load the save. A wrong value can make it refuse the save or convert it.
+= ゲームはこの値を見てセーブの読み込み方を決めます。誤った値にすると、読み込みを拒否されたり変換されたりすることがあります。
+
+The inventory could be read in more than one way, so its counts are shown but can't be changed.
+= インベントリは複数の読み方ができるため、個数は表示のみで変更できません。
+
+The save's seal is rebuilt automatically. Changing a Pokémon's level also sets its experience and stats. Use the `main` file from your console (JKSV, Checkpoint) or from an emulator. Only items you already own are listed in the Scarlet / Violet bag.
+= セーブの封印は自動的に作り直されます。ポケモンのレベルを変えると経験値と能力値も設定されます。本体（JKSV、Checkpoint）かエミュレーターの`main`ファイルを使ってください。スカーレット・バイオレットのバッグには、すでに持っている道具だけが表示されます。
+
+The world seed only matters for terrain the game hasn't made yet. Changing it won't redo explored areas, so new areas may not line up with them.
+= ワールドのシードは、まだ生成されていない地形にのみ影響します。変更しても探索済みの場所は作り直されないため、新しい場所とつながらないことがあります。
+
+This character has no player data yet (never entered a world), so there's nothing to edit.
+= このキャラクターにはまだプレイヤーデータがありません（一度もワールドに入っていません）。編集できるものはありません。
+
+This character is from an old Valheim (profile version {0}); only versions 33 to 47 are supported, so it's shown read-only.
+= このキャラクターは古いValheimのものです（プロフィールバージョン{0}）。対応しているのは33〜47のみのため、読み取り専用で表示します。
+
+This character was saved by a newer Valheim (profile version {0}). Only versions 33 to 47 are known, so it's shown read-only rather than risk a guessed layout.
+= このキャラクターは新しいValheimで保存されています（プロフィールバージョン{0}）。確認されているのは33〜47のみのため、推測した構造を使わず読み取り専用で表示します。
+
+This character's layout wasn't recognised ({0}), so it's shown read-only.
+= このキャラクターの構造を認識できなかったため（{0}）、読み取り専用で表示します。
+
+This is the save's SaveInfo.dxs (description, date and current map). JC Denton is in {0} in the same folder: open that file to edit him.
+= これはセーブのSaveInfo.dxs（説明、日付、現在のマップ）です。JC Dentonは同じフォルダーの{0}にあります。編集するにはそのファイルを開いてください。
+
+This map file only holds the copy of JC Denton from when he last left this map; the game loads him from the map named in the folder's SaveInfo.dxs. Open that map's .dxs file to edit him.
+= このマップファイルには、JC Dentonが最後にこのマップを離れたときのコピーしかありません。ゲームはフォルダーのSaveInfo.dxsに書かれたマップから彼を読み込みます。そのマップの.dxsファイルを開いて編集してください。
+
+Undertale save: each value is one line of the file. The load menu shows what undertale.ini (in the same folder) says; the game reads this file when you continue. Current HP isn't saved (the game refills it on load).
+= Undertaleのセーブ：各値はファイルの1行です。ロードメニューには同じフォルダーのundertale.iniの内容が表示され、続きから始めるとゲームはこのファイルを読み込みます。現在のHPは保存されません（読み込み時に全回復します）。
+
+Unlocking everything at once can skip content you later find missing, and some games tie platform achievements to these flags.
+= 一度にすべて解除すると、後で欲しくなるコンテンツを飛ばすことがあります。これらのフラグにプラットフォームの実績が紐づくゲームもあります。
+
+Vampire Survivors save ({0} build): the checksum is worked out again when you save. The game reads the copy in Steam\\userdata\\<account>\\1794680\\remote; close the game (and let Steam Cloud finish) before editing.
+= Vampire Survivorsのセーブ（{0}版）：チェックサムは保存時に再計算されます。ゲームはSteam\\userdata\\<account>\\1794680\\remoteのコピーを読みます。編集する前にゲームを終了し、Steamクラウドの同期完了を待ってください。
+
+Very large amounts can overflow the game's own limit and wrap around to a negative number. Stay under the game's in-game cap (often 999,999,999) to be safe.
+= 非常に大きな数値はゲームの上限を超えて、負の値になることがあります。安全のため、ゲーム内の上限（多くは999,999,999）未満にしてください。
+
+{0} character from SAVE.DAT. Hit points, level, experience, skill points, S.P.E.C.I.A.L., skills, kills and inventory counts are changed in place.
+= SAVE.DATの{0}キャラクター。ヒットポイント、レベル、経験値、スキルポイント、S.P.E.C.I.A.L.、スキル、撃破数、持ち物の個数をその場で変更します。
+
+# file notes, value warnings, read-only reasons
+A level above what the game expects can crash it or lock content. The allowed range shown is what the save file can hold, not what the game accepts.
+= ゲームの想定より高いレベルは、クラッシュやコンテンツのロックを招くことがあります。表示される範囲はファイルが保持できる値で、ゲームが受け付ける値ではありません。
+
+A play-time counter the game uses for display and some achievements. Odd values can confuse its save list or achievement checks.
+= 表示や一部の実績に使われるプレイ時間のカウンターです。おかしな値はセーブ一覧や実績判定を混乱させることがあります。
+
+An account id. If it doesn't match the account that opens the save, the game may refuse to load it or ignore it (the Steam account switch tool moves a save between accounts).
+= アカウントIDです。セーブを開くアカウントと一致しないと、ゲームが読み込みを拒否したり無視したりすることがあります（Steamアカウント切り替えツールでセーブをアカウント間で移せます）。
+
+Baldur's Gate 3: ability scores, hit points, gold and stack sizes of what each companion carries, from the save's entity store.
+= Baldur's Gate 3：各仲間の能力値、ヒットポイント、所持品のゴールドと個数を、セーブのエンティティストアから読み取ります。
+
+Baldur's Gate 3: gold and stack sizes of what each companion carries, and the story's flags by name. A flag changed here is also changed in the story script's own list when the save is written.
+= Baldur's Gate 3：各仲間の所持品のゴールドと個数、そしてストーリーのフラグを名前で表示します。ここで変更したフラグは、保存時にストーリースクリプト側の一覧も変更されます。
+
+Baldur's Gate 3: the party summary is shown read-only.
+= Baldur's Gate 3：パーティの概要は読み取り専用です。
+
+Big sections show their first few thousand values; your own country is shown in full.
+= 大きなセクションは最初の数千個の値のみ表示されます。自国は全件表示されます。
+
+Binary (ironman) save: values are changed in place and the file stays a binary save. The game is likely to notice the edit and stop awarding achievements for this campaign.
+= バイナリ（アイアンマン）セーブ：値はその場で変更され、ファイルはバイナリセーブのままです。ゲームが編集に気づき、このキャンペーンの実績を付与しなくなる可能性があります。
+
+Block checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. This works on saves you extract from your console (Checkpoint, JKSM) or from Citra-family emulators; Sun/Moon and Ultra Sun/Moon saves written back to a real 3DS may also need the game's signature block redone, which is only needed on hardware.
+= ブロックのチェックサムは自動的に修正されます。ポケモンのレベルを変えると経験値と能力値も設定されます。本体から取り出したセーブ（Checkpoint、JKSM）やCitra系エミュレーターのセーブに対応します。サン・ムーンやウルトラサン・ウルトラムーンのセーブを実機の3DSに書き戻す場合は、署名ブロックの再作成が必要になることがあります（実機でのみ必要です）。
+
+Characters above the game's level cap, or with impossible XP, can fail to load or be rejected in online co-op.
+= ゲームのレベル上限を超えたキャラクターや、あり得ないXPを持つキャラクターは、読み込めなかったりオンライン協力プレイで拒否されたりすることがあります。
+
+Deltarune save: each value is one line of the file. The load menu shows what dr.ini (in the same folder) says; the game reads this file when you continue.
+= Deltaruneのセーブ：各値はファイルの1行です。ロードメニューには同じフォルダーのdr.iniの内容が表示され、続きから始めるとゲームはこのファイルを読み込みます。
+
+Edited stats or items can get an account banned if you play online. Edit offline saves only, and play offline (without Easy Anti-Cheat) afterwards.
+= ステータスやアイテムを編集した状態でオンラインプレイすると、アカウントがBANされることがあります。オフラインのセーブだけを編集し、その後もオフラインで（Easy Anti-Cheatなしで）遊んでください。
+
+Edited stats or items can get an account banned if you play online. Edit offline saves only.
+= ステータスやアイテムを編集した状態でオンラインプレイすると、アカウントがBANされることがあります。オフラインのセーブだけを編集してください。
+
+Experience and level are linked in most games. If you change one, change the other to match, or the game may recalculate it or show a mismatch.
+= 多くのゲームでは経験値とレベルは連動しています。片方を変えたらもう片方も合わせないと、ゲームが再計算したり食い違いが出たりすることがあります。
+
+Fable save: unpacked for you, with its checksum made again when you save.
+= Fableのセーブ：展開して表示しています。チェックサムは保存時に作り直されます。
+
+Field names come from your token file ({0} names).
+= 項目名はトークンファイルから取得しています（{0}件）。
+
+Geralt's crowns, level, and unspent skill points and experience, and the story's facts by quest (the choices made, who lived, who was helped). The game works out the level from the experience, so raise both together. Turning a fact off sets it to 0: scenes that only check whether a fact was ever recorded still see it.
+= ゲラルトのクラウン、レベル、未使用のスキルポイントと経験値、そしてクエストごとのストーリーの事実（下した選択、誰が生き残ったか、誰を助けたか）。ゲームは経験値からレベルを算出するので、両方を一緒に上げてください。事実をオフにすると0になりますが、記録されたことがあるかだけを確認する場面では引き続き認識されます。
+
+Geralt's crowns, level, and unspent skill points and experience. The game works out the level from the experience, so raise both together.
+= ゲラルトのクラウン、レベル、未使用のスキルポイントと経験値。ゲームは経験値からレベルを算出するので、両方を一緒に上げてください。
+
+Its checksum ({0}) is written again on save.
+= チェックサム（{0}）は保存時に書き直されます。
+
+Its inventory has version {0}; only 101 to 110 are known, so it's shown read-only.
+= インベントリのバージョンは{0}です。確認されているのは101〜110だけのため、読み取り専用で表示します。
+
+Its player data has version {0}; only 24 to 34 are known, so it's shown read-only.
+= プレイヤーデータのバージョンは{0}です。確認されているのは24〜34だけのため、読み取り専用で表示します。
+
+JC Denton from the map he was on when the game was saved. Values the game left out (full health, untrained skills, level-1 augmentations) aren't in the file, so they can't be changed here.
+= セーブ時にいたマップのJC Dentonです。ゲームが省略した値（体力満タン、未習得のスキル、レベル1のオーグメンテーション）はファイルにないため、ここでは変更できません。
+
+Large tables: only the first {0} rows of each table are shown.
+= 大きなテーブル：各テーブルの最初の{0}行のみ表示します。
+
+Only the start of this save could be read ({0}); what's shown can still be edited.
+= このセーブは先頭部分しか読み取れませんでした（{0}）。表示されている内容は編集できます。
+
+Opened with your template {0}: the values it names, changed in place.
+= テンプレート{0}で開いています。テンプレートに名前がある値をその場で変更します。
+
+PlayerPrefs written back to the registry.
+= PlayerPrefsをレジストリに書き戻しました。
+
+Read-only: this looks like a checksum or signature. The editor recalculates it when you save, so it can't be typed in
+= 読み取り専用：チェックサムか署名のようです。保存時にエディターが再計算するため、手入力はできません
+
+Read-only: this looks like a size, count or position the file uses to find its other data. It follows from the rest of the save and is kept in step automatically
+= 読み取り専用：ファイルが他のデータを探すためのサイズ、個数、位置のようです。セーブの他の内容から決まり、自動的に整合されます
+
+Read-only: this looks like a timestamp or play-time counter the game manages itself
+= 読み取り専用：ゲームが管理するタイムスタンプかプレイ時間のカウンターのようです
+
+Read-only: this looks like part of the file's header. Changing it could make the game refuse the save
+= 読み取り専用：ファイルのヘッダーの一部のようです。変更するとゲームがセーブを拒否することがあります
+
+Read-only: this {0} value isn't stored in a form the editor can safely rewrite
+= 読み取り専用：この{0}の値は、エディターが安全に書き換えられる形式で保存されていません
+
+Resident Evil 5 save: decrypted for you, with its checksum made again when you save.
+= Resident Evil 5のセーブ：復号して表示しています。チェックサムは保存時に作り直されます。
+
+Saved the .reg file; import it on Windows (double-click it) to put the values in the registry.
+= .regファイルを保存しました。Windowsでインポート（ダブルクリック）すると、値がレジストリに反映されます。
+
+Shepard, resources and the squad are shown; the save's checksum is updated when you save.
+= シェパード、資源、分隊を表示します。セーブのチェックサムは保存時に更新されます。
+
+Shepard, resources, inventory and the squad are shown; the save is packed again and its checksum updated when you save.
+= シェパード、資源、インベントリ、分隊を表示します。保存時にセーブは再び圧縮され、チェックサムも更新されます。
+
+Stellaris leaders go from level 1 to 10, so the editor keeps a leader's level in that range.
+= Stellarisのリーダーはレベル1〜10のため、エディターはこの範囲に制限します。
+
+Story progress. Setting it out of order can skip, repeat or break quests; keep a backup of the save you started from (the editor makes one automatically).
+= ストーリーの進行状況です。順番を無視して設定すると、クエストが飛ばされたり繰り返されたり壊れたりすることがあります。開始前のセーブのバックアップを残してください（エディターが自動で作成します）。
+
+The game doesn't publish its field names, so most fields show as numbers (0x…); the Values tab lists them all, with your own country in full. If you have a token file for this game, put it in a "tokens" folder next to the program as {0}.txt and every name it lists is shown.
+= このゲームは項目名を公開していないため、ほとんどの項目は数値（0x…）で表示されます。「値」タブにすべて表示され、自国は全件表示されます。このゲームのトークンファイルがある場合は、プログラムと同じ場所の「tokens」フォルダーに{0}.txtとして置くと、記載された名前がすべて表示されます。
+
+The game reads this to decide how to load the save. A wrong value can make it refuse the save or convert it.
+= ゲームはこの値を見てセーブの読み込み方を決めます。誤った値にすると、読み込みを拒否されたり変換されたりすることがあります。
+
+The inventory could be read in more than one way, so its counts are shown but can't be changed.
+= インベントリは複数の読み方ができるため、個数は表示のみで変更できません。
+
+The save's seal is rebuilt automatically. Changing a Pokémon's level also sets its experience and stats. Use the `main` file from your console (JKSV, Checkpoint) or from an emulator. Only items you already own are listed in the Scarlet / Violet bag.
+= セーブの封印は自動的に作り直されます。ポケモンのレベルを変えると経験値と能力値も設定されます。本体（JKSV、Checkpoint）かエミュレーターの`main`ファイルを使ってください。スカーレット・バイオレットのバッグには、すでに持っている道具だけが表示されます。
+
+The world seed only matters for terrain the game hasn't made yet. Changing it won't redo explored areas, so new areas may not line up with them.
+= ワールドのシードは、まだ生成されていない地形にのみ影響します。変更しても探索済みの場所は作り直されないため、新しい場所とつながらないことがあります。
+
+This character has no player data yet (never entered a world), so there's nothing to edit.
+= このキャラクターにはまだプレイヤーデータがありません（一度もワールドに入っていません）。編集できるものはありません。
+
+This character is from an old Valheim (profile version {0}); only versions 33 to 47 are supported, so it's shown read-only.
+= このキャラクターは古いValheimのものです（プロフィールバージョン{0}）。対応しているのは33〜47のみのため、読み取り専用で表示します。
+
+This character was saved by a newer Valheim (profile version {0}). Only versions 33 to 47 are known, so it's shown read-only rather than risk a guessed layout.
+= このキャラクターは新しいValheimで保存されています（プロフィールバージョン{0}）。確認されているのは33〜47のみのため、推測した構造を使わず読み取り専用で表示します。
+
+This character's layout wasn't recognised ({0}), so it's shown read-only.
+= このキャラクターの構造を認識できなかったため（{0}）、読み取り専用で表示します。
+
+This is the save's SaveInfo.dxs (description, date and current map). JC Denton is in {0} in the same folder: open that file to edit him.
+= これはセーブのSaveInfo.dxs（説明、日付、現在のマップ）です。JC Dentonは同じフォルダーの{0}にあります。編集するにはそのファイルを開いてください。
+
+This map file only holds the copy of JC Denton from when he last left this map; the game loads him from the map named in the folder's SaveInfo.dxs. Open that map's .dxs file to edit him.
+= このマップファイルには、JC Dentonが最後にこのマップを離れたときのコピーしかありません。ゲームはフォルダーのSaveInfo.dxsに書かれたマップから彼を読み込みます。そのマップの.dxsファイルを開いて編集してください。
+
+Undertale save: each value is one line of the file. The load menu shows what undertale.ini (in the same folder) says; the game reads this file when you continue. Current HP isn't saved (the game refills it on load).
+= Undertaleのセーブ：各値はファイルの1行です。ロードメニューには同じフォルダーのundertale.iniの内容が表示され、続きから始めるとゲームはこのファイルを読み込みます。現在のHPは保存されません（読み込み時に全回復します）。
+
+Unlocking everything at once can skip content you later find missing, and some games tie platform achievements to these flags.
+= 一度にすべて解除すると、後で欲しくなるコンテンツを飛ばすことがあります。これらのフラグにプラットフォームの実績が紐づくゲームもあります。
+
+Vampire Survivors save ({0} build): the checksum is worked out again when you save. The game reads the copy in Steam\\userdata\\<account>\\1794680\\remote; close the game (and let Steam Cloud finish) before editing.
+= Vampire Survivorsのセーブ（{0}版）：チェックサムは保存時に再計算されます。ゲームはSteam\\userdata\\<account>\\1794680\\remoteのコピーを読みます。編集する前にゲームを終了し、Steamクラウドの同期完了を待ってください。
+
+Very large amounts can overflow the game's own limit and wrap around to a negative number. Stay under the game's in-game cap (often 999,999,999) to be safe.
+= 非常に大きな数値はゲームの上限を超えて、負の値になることがあります。安全のため、ゲーム内の上限（多くは999,999,999）未満にしてください。
+
+{0} character from SAVE.DAT. Hit points, level, experience, skill points, S.P.E.C.I.A.L., skills, kills and inventory counts are changed in place.
+= SAVE.DATの{0}キャラクター。ヒットポイント、レベル、経験値、スキルポイント、S.P.E.C.I.A.L.、スキル、撃破数、持ち物の個数をその場で変更します。
+
+Anno 1800 save: the game data is unpacked to read your coins and packed again when you save, which takes a few seconds on a large save.
+= Anno 1800のセーブ：コインを読み取るためにゲームデータを展開し、保存時に再圧縮します。大きなセーブでは数秒かかります。
+
+Only the inventory amounts are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
+= 所持品の個数のみ表示します。セーブの他の部分はそのまま保持されます。最大数が-1の場合、ゲームに上限はありません。
+
+Only the Ark's resources and the Techpriests' levels are shown; the rest of Meta.sav is kept exactly as it was. SaveState.sav (the game's checksum of this file) is updated when you save.
+= アークの資源とテックプリーストのレベルのみ表示します。Meta.savの他の部分はそのまま保持されます。SaveState.sav（このファイルのチェックサム）は保存時に更新されます。
+
+This looks like a DOOM Eternal save, but no Steam account on this computer opens it. Keep the file's own name and open it from its folder (Steam\\userdata\\<account>\\782330\\remote), or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= DOOM Eternalのセーブのようですが、このパソコンのSteamアカウントでは開けません。ファイル名を変えずに元のフォルダー（Steam\\userdata\\<account>\\782330\\remote）から開くか、「ツール › パスワードで復号」にSteam ID（17桁）を入力してください。
+
 # RPG Maker and Ren'Py
 
 (no name)
@@ -41775,3 +42302,4 @@ Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unit
 
 Ren'Py persistent data
 = Ren'Pyの共有データ
+

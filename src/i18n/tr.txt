@@ -747,6 +747,192 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# src/game_ui/isaac.rs, src/games.rs
+
+Game screen: Eden tokens, win streaks, deaths and the other counters, every achievement, seen collectible and challenge by name, and each character's completion marks, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again
+= Oyun ekranı: Eden jetonları, galibiyet serileri, ölümler ve diğer sayaçlar, tüm başarımlar, görülen eşyalar ve meydan okumalar adlarıyla, her karakterin tamamlama işaretleri; Rebirth, Afterbirth, Afterbirth+ ve Repentance için. Kaydın sağlama toplamı yeniden yazılır
+
+# src/game_ui/isaac.rs
+
+Basement
+= Bodrum
+
+Complete every challenge
+= Tüm meydan okumaları tamamla
+
+Completion marks
+= Tamamlama işaretleri
+
+Fills the Collection page of the stats menu.
+= İstatistik menüsündeki koleksiyon sayfasını doldurur.
+
+Get every completion mark
+= Tüm işaretleri al
+
+Gives every character every mark on hard, and Greedier for Greed mode. What the marks unlock is on the Achievements tab.
+= Her karaktere zor seviyedeki tüm işaretleri, Greed modu için de Greedier verir. İşaretlerin açtıkları başarımlar sekmesindedir.
+
+Greedier
+= Greedier
+
+Mark every collectible as seen
+= Tüm eşyaları görüldü olarak işaretle
+
+Not done
+= Yapılmadı
+
+The Binding of Isaac
+= The Binding of Isaac
+
+The Binding of Isaac: Rebirth
+= The Binding of Isaac: Rebirth
+
+Ticks every achievement in the save, so every character, item and floor they unlock is available.
+= Kayıttaki tüm başarımları işaretler; açtıkları karakterler, eşyalar ve katlar kullanılabilir olur.
+
+Ticks every challenge as done.
+= Tüm meydan okumaları yapıldı olarak işaretler.
+
+Unlock every achievement
+= Tüm başarımların kilidini aç
+
+Mom's Heart kills
+= Mom's Heart öldürme
+
+Pills eaten
+= Yutulan haplar
+
+Arcades entered
+= Girilen atari salonları
+
+Blood donations
+= Kan bağışları
+
+Angel deals taken
+= Kabul edilen melek anlaşmaları
+
+Devil deals taken
+= Kabul edilen şeytan anlaşmaları
+
+# src/game_ui/balatro.rs, src/game_ui/spire.rs
+
+Add a card
+= Kart ekle
+
+Add a card…
+= Kart ekle…
+
+Add a relic
+= Yadigâr ekle
+
+Add a relic…
+= Yadigâr ekle…
+
+All suits
+= Tüm seriler
+
+Card suit
+= Seri
+
+Cards drawn each turn
+= Her tur çekilen kart
+
+Cards: {0}
+= Kartlar: {0}
+
+Choose…
+= Seç…
+
+Counter
+= Sayaç
+
+Discard pile
+= Iskarta destesi
+
+Draw pile
+= Çekme destesi
+
+In play
+= Oyunda
+
+Edition
+= Baskı
+
+Enhancement
+= Geliştirme
+
+Seal
+= Mühür
+
+No edition
+= Baskı yok
+
+No seal
+= Mühür yok
+
+Set all {0} cards shown to
+= Gösterilen {0} kartın hepsini ayarla
+
+Sells for
+= Satış fiyatı
+
+Stickers
+= Çıkartmalar
+
+Eternal
+= Ebedî
+
+Perishable
+= Dayanıksız
+
+Rental
+= Kiralık
+
+Empty slot
+= Boş yuva
+
+Energy each turn
+= Her tur enerji
+
+Orb slots
+= Küre yuvaları
+
+Relics: {0}
+= Yadigârlar: {0}
+
+Upgrade the whole deck
+= Tüm desteyi yükselt
+
+Upgrades every card that isn't upgraded yet. Curses and statuses stay as they are.
+= Henüz yükseltilmemiş her kartı yükseltir. Lanetler ve durumlar olduğu gibi kalır.
+
+Every card is already upgraded.
+= Tüm kartlar zaten yükseltilmiş.
+
+Most cards take one upgrade. Searing Blow can be upgraded any number of times.
+= Çoğu kart bir kez yükseltilir. Searing Blow istediğiniz kadar yükseltilebilir.
+
+What a relic gives when you pick it up (max HP, gold, extra energy) isn't added with it. Set those yourself on the other tabs.
+= Bir yadigârın alındığında verdikleri (azami can, altın, ek enerji) onunla birlikte eklenmez. Bunları diğer sekmelerde kendiniz ayarlayın.
+
+The three keys unlock the Heart; Final act lets the run go on to Act 4.
+= Üç anahtar Kalbe giden yolu açar; “Son perde” oyunun 4. perdeye geçmesini sağlar.
+
+Emerald key
+= Zümrüt anahtar
+
+Ruby key
+= Yakut anahtar
+
+Sapphire key
+= Safir anahtar
+
+Ascension mode
+= Yükseliş modu
+
+Final act
+= Son perde
+
 # data/games (2025 and 2026 games)
 
 Game screen: credits, skill points, upgrade components and skills of every character
@@ -4110,9 +4296,6 @@ A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for yo
 A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.
 = SaveGames klasöründeki bir Slot veya Autosave dosyası. Hurda ve silah parçaları Ark'ın ortak stokudur; her ekip üyesinin kendi seviyesi, sağlığı ve mutasyon puanları vardır.
 
-A Switch save from an emulator or a dump (bf3game*.sav). Gold, play time, each character's level and experience, and the cylinder, gem and collectible amounts.
-= Bir emülatörden veya dökümden Switch kaydı (bf3game*.sav). Altın, oynama süresi, her karakterin seviyesi ve deneyimi ile silindir, mücevher ve koleksiyon eşyası miktarları.
-
 A Switch system_data.bin (decrypted). Gold, tickets, hammers, snacks, SP and the spirit board item counts.
 = Bir Switch system_data.bin (şifresi çözülmüş). Altın, biletler, çekiçler, atıştırmalıklar, SP ve ruh tahtası eşya sayıları.
 
@@ -4950,9 +5133,6 @@ Basement key
 Basement key door open
 = Bodrum anahtarı kapısı açık
 
-Basements cleared
-= Temizlenen bodrumlar
-
 Bash
 = Bash
 
@@ -5401,9 +5581,6 @@ Cave
 
 Cavern of the Metal Cap
 = Metal Kep Mağarası
-
-Caves cleared
-= Tamamlanan mağaralar
 
 Centaurian
 = Centauri
@@ -6150,9 +6327,6 @@ Demon level
 
 Demon points
 = Şeytan puanları
-
-Depths cleared
-= Tamamlanan derinlikler
 
 Derived values (max hit points, action points, carry weight…) are stored as their own numbers: changing S.P.E.C.I.A.L. doesn't change them.
 = Türetilmiş değerler (azami can puanı, aksiyon puanı, taşıma ağırlığı…) kendi sayıları olarak saklanır: S.P.E.C.I.A.L. değerlerini değiştirmek onları değiştirmez.
@@ -7198,9 +7372,6 @@ Gear is shown with its slot, marks and serial check; its parts need the game's i
 Gearbox damage
 = Şanzıman hasarı
 
-Gem crystals
-= Mücevher kristalleri
-
 Geralt of Rivia
 = Rivialı Geralt
 
@@ -7679,9 +7850,6 @@ How many of each item is in the stack, by the item's tag. The game may cut a sta
 
 How many of each item you own. The shop sells them one at a time; the save itself takes any number.
 = Her eşyadan kaç tane sahip olduğunuz. Mağaza bunları teker teker satar; kayıt ise herhangi bir sayıyı kabul eder.
-
-How many times the card was upgraded (0 = not upgraded; most cards take 1)
-= Kartın kaç kez geliştirildiği (0 = geliştirilmemiş; çoğu kart 1 kabul eder)
 
 Hub score
 = Merkez puanı
@@ -8689,9 +8857,6 @@ Modifier
 
 Mods and DLC
 = Modlar ve DLC
-
-Mom kills
-= Mom öldürmeleri
 
 Monarch power
 = Hükümdar gücü
@@ -11683,9 +11848,6 @@ The save's summary lists no party.
 The size of each bar. Prayer Beads and Gourd Seeds raise them in the game.
 = Her çubuğun boyutu. Prayer Beads ve Gourd Seeds bunları oyunda artırır.
 
-The three keys unlock the Heart; Final act lets the run go on to Act 4. Ids must be the game's own (a wrong one can stop the run loading); removing a relic also drops its counter.
-= Üç anahtar Kalp'in kilidini açar; Son perde, turun 4. Perde'ye devam etmesini sağlar. Kimlikler oyunun kendisine ait olmalıdır (yanlış biri turun yüklenmesini engelleyebilir); bir kalıntıyı kaldırmak sayacını da siler.
-
 The tier of each item in your loadout: 0, 1 or 2 for tiers I, II and III. A tier also has to be unlocked (next tab).
 = Teçhizatınızdaki her eşyanın kademesi: I, II ve III kademeleri için 0, 1 veya 2. Bir kademenin ayrıca açılmış olması gerekir (sonraki sekme).
 
@@ -12132,9 +12294,6 @@ Item to add
 
 Up to 999 of each item.
 = Her eşyadan en fazla 999.
-
-Upgrade count
-= Yükseltme sayısı
 
 Ups
 = Artışlar
@@ -12601,9 +12760,6 @@ drgs.dat. Plain JSON; close the game before editing.
 e.g. Smithing
 = örn. Smithing
 
-edition
-= sürüm
-
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat. Kayıt düzenlemek için çözülür ve kaydederken yeniden şifrelenir. Gil 9.999.999'a, eşya ve bileşenler 99'a kadar çıkar. HP, güç ve büyü, silah ve aksesuarlar hariç karakterin kendi değerleridir.
 
@@ -12624,9 +12780,6 @@ max
 
 not met yet
 = henüz karşılanmadı
-
-persistentgamedata1.dat (Rebirth), ab_ / abp_ (Afterbirth, Afterbirth+) or rep_ / rep+ (Repentance), in the Steam remote folder. Counters, achievements, collectibles seen and challenges; each unlock is 0 (locked) or 1 (unlocked), numbered as in the game's own lists. The checksum is written again on save.
-= Steam remote klasöründeki persistentgamedata1.dat (Rebirth), ab_ / abp_ (Afterbirth, Afterbirth+) veya rep_ / rep+ (Repentance). Sayaçlar, başarımlar, görülen koleksiyon eşyaları ve meydan okumalar; her kilit açma 0 (kilitli) veya 1 (açık) olup oyunun kendi listelerindeki gibi numaralandırılır. Sağlama toplamı kaydederken yeniden yazılır.
 
 pg
 = pg
@@ -12661,9 +12814,6 @@ savegameN.sav in the Steam remote folder. Each of the four playable characters k
 savegameN.sav in the Steam remote folder. The save has no checksum; close the game first.
 = Steam remote klasöründeki savegameN.sav. Kayıtta sağlama toplamı yoktur; önce oyunu kapatın.
 
-sells for
-= satış fiyatı
-
 sr3save_NN.sr3s_pc. Cash is kept in cents; the save's checksum is rewritten.
 = sr3save_NN.sr3s_pc. Nakit kuruş cinsinden tutulur; kaydın sağlama toplamı yeniden yazılır.
 
@@ -12690,9 +12840,6 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game an
 
 {0} blueprints known
 = {0} bilinen şema
-
-{0} cards in the deck (edit them in the Tree tab).
-= Destede {0} kart var (Ağaç sekmesinde düzenleyin).
 
 {0} codex entries
 = {0} kodeks girdisi
@@ -16041,9 +16188,6 @@ Close the emulator first. The save is the decrypted system0.dat.
 Close the emulator first. The save is the decrypted system_data.bin.
 = Önce emülatörü kapatın. Kayıt, şifresi çözülmüş system_data.bin dosyasıdır.
 
-Close the game first. Item names are not stored in the save, so items show by id; amounts above 99 are not allowed because the game caps stacks there.
-= Önce oyunu kapatın. Eşya adları kayıtta saklanmaz, bu yüzden eşyalar kimliğiyle gösterilir; oyun yığınları orada sınırladığı için 99'un üzerindeki miktarlara izin verilmez.
-
 Close the game or emulator first. Weapons, armour and key items are not edited. Item names show in English.
 = Önce oyunu veya emülatörü kapatın. Silahlar, zırhlar ve anahtar eşyalar düzenlenmez. Eşya adları İngilizce gösterilir.
 
@@ -17356,9 +17500,6 @@ Change perk ranks
 Charm {0}
 = Tılsım {0}
 
-Consumables, key items and cosmetics you carry; 99 at most of each.
-= Taşınan sarf malzemeleri, anahtar eşyalar ve kozmetikler; her birinden en fazla 99.
-
 Cycle {0}  ·  {1} duplicants  ·  Oxygen Not Included
 = Döngü {0}  ·  {1} duplicant  ·  Oxygen Not Included
 
@@ -17415,9 +17556,6 @@ Upgrade and selling materials; 99 is the most of one the game holds.
 
 Vehicles ({0})
 = Araçlar ({0})
-
-Weapons you own and their level (1–4); upgrading needs no materials once set here.
-= Sahip olunan silahlar ve seviyeleri (1–4); burada ayarlandıktan sonra yükseltme malzeme gerektirmez.
 
 age {0}
 = yaş {0}
@@ -27676,9 +27814,6 @@ Game screen: Clams, each friend's level, heart and juice in Headspace and Farawa
 Game screen: DNA fragments, the pilot's records and every perk with its level and lock, from CurrentPlayerSave.sav (the unlocked perks and blueprints stay in the Tree). Checked on a public save
 = Oyun ekranı: DNA parçaları, pilotun rekorları ve her avantaj, seviyesi ve kilidiyle, CurrentPlayerSave.sav'dan (açılan avantajlar ve planlar Ağaç'ta kalır). Herkese açık bir kayıtta denetlendi
 
-Game screen: Eden tokens, win streaks, deaths and the other counters, and every achievement, seen collectible and challenge as an unlock flag, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again. Checked on public saves of all four versions
-= Oyun ekranı: Eden jetonları, galibiyet serileri, ölümler ve diğer sayaçlar ile her başarım, görülen koleksiyon eşyası ve meydan okuma, kilit açma bayrağı olarak; Rebirth, Afterbirth, Afterbirth+ ve Repentance için. Kaydın sağlama toplamı yeniden yazılır. Dört sürümün de herkese açık kayıtlarında denetlendi
-
 Game screen: Ergo, level, humanity, the six stats, and every item's count. Checked on a public save
 = Oyun ekranı: Ergo, seviye, insanlık, altı istatistik ve her eşyanın sayısı. Herkese açık bir kayıtta denetlendi
 
@@ -28120,9 +28255,6 @@ Game screen: gold, level, experience, HP, MP, knife and clock upgrades, the seve
 Game screen: gold, level, experience, the four attributes and the attribute and passive skill points to spend, difficulty and league, from a character file. Checked on a public save
 = Oyun ekranı: bir karakter dosyasından altın, seviye, deneyim, dört nitelik ile harcanacak nitelik ve pasif yetenek puanları, zorluk ve lig. Herkese açık bir kayıtta denetlendi
 
-Game screen: gold, play time, every character's level, experience and bonus experience, and the amounts of ether cylinders, gem crystals and collectibles (by id, up to the game's stack size). Checked on a public save
-= Oyun ekranı: altın, oynama süresi, her karakterin seviyesi, deneyimi ve bonus deneyimi ile eter silindirleri, mücevher kristalleri ve koleksiyon eşyalarının miktarları (kimliğe göre, oyunun yığın boyutuna kadar). Herkese açık bir kayıtta denetlendi
-
 Game screen: gold, popularity, karma, experience and the whole inventory (ingredients, crafted potions). The .pcsave is decoded to JSON and encoded again on save. Checked on a public save
 = Oyun ekranı: altın, popülerlik, karma, deneyim ve tüm envanter (malzemeler, üretilen iksirler). .pcsave JSON'a çözülür ve kaydederken yeniden kodlanır. Herkese açık bir kayıtta denetlendi
 
@@ -28278,9 +28410,6 @@ Game screen: money, coins, Battle Points, badges and the difficulty; every Poké
 
 Game screen: money, each ranger's level, XP, hit points, attributes, skills by name and unspent points, item quantities, fame and faction reputation; unpacked (LZF) and packed again on save.
 = Oyun ekranı: para, her korucunun seviyesi, XP'si, can puanları, nitelikleri, adlarıyla yetenekleri ve harcanmamış puanları, eşya miktarları, şöhret ve hizip itibarı; kaydederken açılır (LZF) ve yeniden paketlenir.
-
-Game screen: money, experience (with the level it gives), item and material counts, weapon levels, and Max crafting materials. Checked on a real save
-= Oyun ekranı: para, deneyim (verdiği seviyeyle), eşya ve malzeme sayıları, silah seviyeleri ve Üretim malzemelerini en üste çıkar. Gerçek bir kayıtta denetlendi
 
 Game screen: money, experience and skill orbs for each of the five playable characters. The save has no checksum. Checked on a public save
 = Oyun ekranı: beş oynanabilir karakterin her biri için para, deneyim ve yetenek küreleri. Kaydın sağlama toplamı yoktur. Herkese açık bir kayıtta denetlendi
@@ -29764,9 +29893,6 @@ Close the game first (and turn off Steam cloud saves).
 
 Close the game first.
 = Önce oyunu kapatın.
-
-Close the game first. Achievements, items seen and challenges are 0 (locked) or 1 (unlocked), numbered as in the game's own lists; the checksum is written again on save.
-= Önce oyunu kapatın. Başarımlar, görülen eşyalar ve meydan okumalar 0 (kilitli) veya 1 (açık) değerindedir, oyunun kendi listelerindeki gibi numaralandırılmıştır; sağlama toplamı kaydederken yeniden yazılır.
 
 Close the game first. Cash is in cents (500000 is $5,000). The level is stored counting from 0, so 49 is the top level. Changing the level alone doesn't change the respect the game thinks you have earned, so set total respect with it. The save's checksum is rewritten.
 = Önce oyunu kapatın. Nakit sent cinsindendir (500000 = 5.000 $). Seviye 0'dan başlayarak saklanır, yani 49 en yüksek seviyedir. Yalnızca seviyeyi değiştirmek oyunun kazandığınızı düşündüğü saygıyı değiştirmez, bu yüzden toplam saygıyı da onunla birlikte ayarlayın. Kaydın sağlama toplamı yeniden yazılır.
@@ -39935,6 +40061,78 @@ Magic and abilities
 Learn all magic
 = Tüm büyüleri öğren
 
+Learn all abilities
+= Tüm yetenekleri öğren
+
+Close the game first. Weapons, gear and abilities added here still have to be equipped in the game's menu.
+= Önce oyunu kapatın. Burada eklenen silah, ekipman ve yetenekleri oyunun menüsünden kuşanmanız gerekir.
+
+Game screen: gold, Nopon Coins, ether cylinders, every character's level and experience, class ranks and unlocks, gem levels, collectibles and accessories by name, and Max crafting materials (99 each)
+= Oyun ekranı: altın, Nopon Paraları, eter silindirleri, her karakterin seviyesi ve deneyimi, sınıf rütbeleri ve kilitleri, mücevher seviyeleri, adlarıyla koleksiyon eşyaları ve aksesuarlar, üretim malzemelerini en üst düzeye çıkarma (her biri 99)
+
+Game screen: money, experience (with the level it gives), every item and material by name, weapons and their levels, plug-in chips, and Max crafting materials
+= Oyun ekranı: para, deneyim (verdiği seviyeyle), adlarıyla tüm eşyalar ve malzemeler, silahlar ve seviyeleri, eklenti çipleri ve üretim malzemelerini en üst düzeye çıkarma
+
+Class ranks
+= Sınıf rütbeleri
+
+Nopon Coins (Silver)
+= Nopon Paraları (gümüş)
+
+Nopon Coins (Gold)
+= Nopon Paraları (altın)
+
+A Switch save from an emulator or a dump (bf3game*.sav).
+= Bir emülatörden veya dökümden alınmış Switch kaydı (bf3game*.sav).
+
+Sets everything gem recipes use to 99, the most the game holds. Quest items are left alone.
+= Mücevher tariflerinin kullandığı her şeyi oyundaki üst sınır olan 99 yapar. Görev eşyalarına dokunulmaz.
+
+Set a class at 0 to 1 to unlock it. Ranks stop at 10 until the class is ascended in the game, then at 20. Classes nobody has yet come with their hero.
+= Bir sınıfı açmak için 0'dan 1'e getir. Sınıf oyunda yükseltilene kadar rütbe 10'da, sonra 20'de durur. Henüz kimsede olmayan sınıflar kahramanlarıyla gelir.
+
+Set A
+= Set A
+
+Set B
+= Set B
+
+Set C
+= Set C
+
+Set a weapon you don't have to 1 to get it. The highest level is 4. Weapons the story hands out are listed once you have them.
+= Sahip olmadığın bir silahı almak için 1 yap. En yüksek seviye 4'tür. Hikâyenin verdiği silahlar, sende olduğunda listelenir.
+
+Recovery items and boosts go from 0 to 99. Key items and cosmetics show once you have them.
+= İyileştirme ve güçlendirme eşyaları 0 ile 99 arasındadır. Önemli eşyalar ve kozmetikler, sende olduğunda görünür.
+
+Lowest storage cost for all chips
+= Tüm çipler için en düşük depolama maliyeti
+
+Gives every chip the smallest storage cost its level can have, so more of them fit.
+= Her çipe seviyesinin izin verdiği en düşük maliyeti verir, böylece daha fazlası sığar.
+
+{0} of {1} chips
+= {0}/{1} çip
+
+Add a chip
+= Çip ekle
+
+Chip
+= Çip
+
+Storage cost
+= Depolama maliyeti
+
+Installed in
+= Takılı olduğu yer
+
+Plug-in chips
+= Eklenti çipleri
+
+Levels go from 0 to 8. An installed chip can only grow into room the set already uses, so take it out in the game first.
+= Seviyeler 0 ile 8 arasındadır. Takılı bir çip yalnızca setin zaten kullandığı alan içinde büyüyebilir, bu yüzden önce oyunda çıkar.
+
 Action
 = Eylem
 
@@ -40481,9 +40679,6 @@ Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ 
 
 Game screen: gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and the count of each usable item, food and synthesis material by name. Checked on public saves
 = Oyun ekranı: gald (kayıt listesinde de), dokuz karakterin seviyesi, deneyimi, HP, TP ve temel değerleri ile her kullanılabilir eşya, yiyecek ve sentez malzemesinin sayısı (adıyla). Herkese açık kayıtlarda denetlendi
-
-Munny, level and experience, each character's HP, MP and boosts, synthesis materials, the items already in the inventory and the consumables (which can be added). Munny earned is moved with munny so the two totals still agree.
-= Munny, seviye ve deneyim, her karakterin HP, MP ve güçlendirmeleri, sentez malzemeleri, envanterde zaten olan eşyalar ve tüketilebilir eşyalar (eklenebilir). İki toplam tutsun diye kazanılan munny, munny ile birlikte kaydırılır.
 
 TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and how many of each usable item, food and synthesis material the party carries (0 to 99; an item set from 0 is added). Without the Grade Shop's Max 99 Items bonus the game holds only 15 of a usable item or food.
 = Steam remote klasöründeki TLSaveData0_NN. Gald (kayıt listesinde de), dokuz karakterin seviyesi, deneyimi, HP, TP ve temel değerleri ile partinin taşıdığı her kullanılabilir eşya, yiyecek ve sentez malzemesinin sayısı (0-99; 0'dan ayarlanan eşya eklenir). Grade Shop'taki Max 99 Items bonusu olmadan oyun bir kullanılabilir eşya ya da yiyecekten yalnızca 15 tane tutar.
@@ -41655,6 +41850,178 @@ Genderless
 Alolan
 = Alola
 
+# file notes, value warnings, read-only reasons
+A level above what the game expects can crash it or lock content. The allowed range shown is what the save file can hold, not what the game accepts.
+= Oyunun beklediğinden yüksek bir seviye oyunu çökertebilir veya içeriği kilitleyebilir. Gösterilen aralık dosyanın tutabildiği değerdir, oyunun kabul ettiği değil.
+
+A play-time counter the game uses for display and some achievements. Odd values can confuse its save list or achievement checks.
+= Oyunun gösterim ve bazı başarımlar için kullandığı bir oynama süresi sayacı. Tuhaf değerler kayıt listesini veya başarım denetimlerini karıştırabilir.
+
+An account id. If it doesn't match the account that opens the save, the game may refuse to load it or ignore it (the Steam account switch tool moves a save between accounts).
+= Bir hesap kimliği. Kaydı açan hesapla eşleşmezse oyun yüklemeyi reddedebilir veya yok sayabilir (Steam hesap değiştirme aracı kaydı hesaplar arasında taşır).
+
+Baldur's Gate 3: ability scores, hit points, gold and stack sizes of what each companion carries, from the save's entity store.
+= Baldur's Gate 3: her yoldaşın özellik puanları, can puanları, altını ve taşıdıklarının adetleri, kaydın varlık deposundan.
+
+Baldur's Gate 3: gold and stack sizes of what each companion carries, and the story's flags by name. A flag changed here is also changed in the story script's own list when the save is written.
+= Baldur's Gate 3: her yoldaşın taşıdığı altın ve adetler ile hikâye bayrakları adlarıyla. Burada değiştirilen bir bayrak, kaydederken hikâye betiğinin kendi listesinde de değiştirilir.
+
+Baldur's Gate 3: the party summary is shown read-only.
+= Baldur's Gate 3: ekip özeti salt okunurdur.
+
+Big sections show their first few thousand values; your own country is shown in full.
+= Büyük bölümler ilk birkaç bin değeri gösterir; kendi ülkeniz tam olarak gösterilir.
+
+Binary (ironman) save: values are changed in place and the file stays a binary save. The game is likely to notice the edit and stop awarding achievements for this campaign.
+= İkili (ironman) kayıt: değerler yerinde değiştirilir ve dosya ikili kayıt olarak kalır. Oyun büyük olasılıkla değişikliği fark edip bu kampanya için başarım vermeyi bırakır.
+
+Block checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. This works on saves you extract from your console (Checkpoint, JKSM) or from Citra-family emulators; Sun/Moon and Ultra Sun/Moon saves written back to a real 3DS may also need the game's signature block redone, which is only needed on hardware.
+= Blok sağlama toplamları otomatik olarak düzeltilir. Bir Pokémon’un seviyesini değiştirmek deneyimini ve istatistiklerini de ayarlar. Konsolunuzdan çıkardığınız (Checkpoint, JKSM) veya Citra ailesi emülatörlerden gelen kayıtlarda çalışır; gerçek bir 3DS’e geri yazılan Sun/Moon ve Ultra Sun/Moon kayıtlarının imza bloğunun da yeniden yapılması gerekebilir, bu yalnızca donanımda gerekir.
+
+Characters above the game's level cap, or with impossible XP, can fail to load or be rejected in online co-op.
+= Oyunun seviye sınırını aşan veya imkânsız XP’li karakterler yüklenmeyebilir ya da çevrimiçi eşli oyunda reddedilebilir.
+
+Deltarune save: each value is one line of the file. The load menu shows what dr.ini (in the same folder) says; the game reads this file when you continue.
+= Deltarune kaydı: her değer dosyanın bir satırıdır. Yükleme menüsü aynı klasördeki dr.ini’nin söylediğini gösterir; devam ettiğinizde oyun bu dosyayı okur.
+
+Edited stats or items can get an account banned if you play online. Edit offline saves only, and play offline (without Easy Anti-Cheat) afterwards.
+= Düzenlenmiş istatistik veya eşyalar, çevrimiçi oynarsanız bir hesabın yasaklanmasına yol açabilir. Yalnızca çevrimdışı kayıtları düzenleyin ve sonrasında çevrimdışı oynayın (Easy Anti-Cheat olmadan).
+
+Edited stats or items can get an account banned if you play online. Edit offline saves only.
+= Düzenlenmiş istatistik veya eşyalar, çevrimiçi oynarsanız bir hesabın yasaklanmasına yol açabilir. Yalnızca çevrimdışı kayıtları düzenleyin.
+
+Experience and level are linked in most games. If you change one, change the other to match, or the game may recalculate it or show a mismatch.
+= Çoğu oyunda deneyim ve seviye birbirine bağlıdır. Birini değiştirirseniz diğerini de uyumlu yapın, yoksa oyun yeniden hesaplayabilir veya tutarsızlık gösterebilir.
+
+Fable save: unpacked for you, with its checksum made again when you save.
+= Fable kaydı: sizin için açıldı; sağlama toplamı kaydederken yeniden oluşturulur.
+
+Field names come from your token file ({0} names).
+= Alan adları belirteç dosyanızdan geliyor ({0} ad).
+
+Geralt's crowns, level, and unspent skill points and experience, and the story's facts by quest (the choices made, who lived, who was helped). The game works out the level from the experience, so raise both together. Turning a fact off sets it to 0: scenes that only check whether a fact was ever recorded still see it.
+= Geralt’ın kronları, seviyesi, harcanmamış yetenek puanları ve deneyimi ile görev görev hikâye bilgileri (yapılan seçimler, kimin yaşadığı, kime yardım edildiği). Oyun seviyeyi deneyimden hesaplar, ikisini birlikte yükseltin. Bir bilgiyi kapatmak onu 0 yapar: yalnızca hiç kaydedilip edilmediğine bakan sahneler onu yine görür.
+
+Geralt's crowns, level, and unspent skill points and experience. The game works out the level from the experience, so raise both together.
+= Geralt’ın kronları, seviyesi, harcanmamış yetenek puanları ve deneyimi. Oyun seviyeyi deneyimden hesaplar, ikisini birlikte yükseltin.
+
+Its checksum ({0}) is written again on save.
+= Sağlama toplamı ({0}) kaydederken yeniden yazılır.
+
+Its inventory has version {0}; only 101 to 110 are known, so it's shown read-only.
+= Envanterin sürümü {0}; yalnızca 101 ile 110 arası biliniyor, bu yüzden salt okunur.
+
+Its player data has version {0}; only 24 to 34 are known, so it's shown read-only.
+= Oyuncu verisinin sürümü {0}; yalnızca 24 ile 34 arası biliniyor, bu yüzden salt okunur.
+
+JC Denton from the map he was on when the game was saved. Values the game left out (full health, untrained skills, level-1 augmentations) aren't in the file, so they can't be changed here.
+= Kayıt alındığında bulunduğu haritadaki JC Denton. Oyunun yazmadığı değerler (tam sağlık, eğitilmemiş beceriler, 1. seviye geliştirmeler) dosyada yoktur, bu yüzden burada değiştirilemez.
+
+Large tables: only the first {0} rows of each table are shown.
+= Büyük tablolar: her tablonun yalnızca ilk {0} satırı gösterilir.
+
+Only the start of this save could be read ({0}); what's shown can still be edited.
+= Bu kaydın yalnızca başı okunabildi ({0}); gösterilenler yine de düzenlenebilir.
+
+Opened with your template {0}: the values it names, changed in place.
+= {0} şablonunuzla açıldı: adlandırdığı değerler yerinde değiştirilir.
+
+PlayerPrefs written back to the registry.
+= PlayerPrefs kayıt defterine geri yazıldı.
+
+Read-only: this looks like a checksum or signature. The editor recalculates it when you save, so it can't be typed in
+= Salt okunur: bu bir sağlama toplamı veya imzaya benziyor. Düzenleyici kaydederken yeniden hesaplar, bu yüzden elle yazılamaz
+
+Read-only: this looks like a size, count or position the file uses to find its other data. It follows from the rest of the save and is kept in step automatically
+= Salt okunur: bu, dosyanın diğer verilerini bulmak için kullandığı bir boyut, sayı veya konuma benziyor. Kaydın geri kalanından belirlenir ve otomatik olarak güncel tutulur
+
+Read-only: this looks like a timestamp or play-time counter the game manages itself
+= Salt okunur: bu, oyunun kendisinin yönettiği bir zaman damgasına veya oynama süresi sayacına benziyor
+
+Read-only: this looks like part of the file's header. Changing it could make the game refuse the save
+= Salt okunur: bu, dosya başlığının bir parçasına benziyor. Değiştirmek oyunun kaydı reddetmesine yol açabilir
+
+Read-only: this {0} value isn't stored in a form the editor can safely rewrite
+= Salt okunur: bu {0} değeri, düzenleyicinin güvenle yeniden yazabileceği bir biçimde saklanmıyor
+
+Resident Evil 5 save: decrypted for you, with its checksum made again when you save.
+= Resident Evil 5 kaydı: sizin için şifresi çözüldü; sağlama toplamı kaydederken yeniden oluşturulur.
+
+Saved the .reg file; import it on Windows (double-click it) to put the values in the registry.
+= .reg dosyası kaydedildi; değerleri kayıt defterine aktarmak için Windows’ta içe aktarın (çift tıklayın).
+
+Shepard, resources and the squad are shown; the save's checksum is updated when you save.
+= Shepard, kaynaklar ve takım gösterilir; kaydın sağlama toplamı kaydederken güncellenir.
+
+Shepard, resources, inventory and the squad are shown; the save is packed again and its checksum updated when you save.
+= Shepard, kaynaklar, envanter ve takım gösterilir; kaydederken dosya yeniden paketlenir ve sağlama toplamı güncellenir.
+
+Stellaris leaders go from level 1 to 10, so the editor keeps a leader's level in that range.
+= Stellaris liderleri 1 ile 10 seviye arasındadır, bu yüzden düzenleyici seviyeyi bu aralıkta tutar.
+
+Story progress. Setting it out of order can skip, repeat or break quests; keep a backup of the save you started from (the editor makes one automatically).
+= Hikâye ilerlemesi. Sırasız ayarlamak görevleri atlatabilir, tekrarlatabilir veya bozabilir; başladığınız kaydın yedeğini saklayın (düzenleyici otomatik olarak bir tane alır).
+
+The game doesn't publish its field names, so most fields show as numbers (0x…); the Values tab lists them all, with your own country in full. If you have a token file for this game, put it in a "tokens" folder next to the program as {0}.txt and every name it lists is shown.
+= Oyun alan adlarını yayımlamadığı için çoğu alan sayı olarak görünür (0x…); Değerler sekmesi hepsini listeler, kendi ülkeniz tam olarak gösterilir. Bu oyun için bir belirteç dosyanız varsa programın yanındaki "tokens" klasörüne {0}.txt adıyla koyun; içindeki tüm adlar gösterilir.
+
+The game reads this to decide how to load the save. A wrong value can make it refuse the save or convert it.
+= Oyun kaydı nasıl yükleyeceğine karar vermek için bunu okur. Yanlış bir değer reddetmesine veya dönüştürmesine yol açabilir.
+
+The inventory could be read in more than one way, so its counts are shown but can't be changed.
+= Envanter birden fazla şekilde okunabildiği için adetler gösterilir ama değiştirilemez.
+
+The save's seal is rebuilt automatically. Changing a Pokémon's level also sets its experience and stats. Use the `main` file from your console (JKSV, Checkpoint) or from an emulator. Only items you already own are listed in the Scarlet / Violet bag.
+= Kaydın mührü otomatik olarak yeniden oluşturulur. Bir Pokémon’un seviyesini değiştirmek deneyimini ve istatistiklerini de ayarlar. Konsolunuzdaki (JKSV, Checkpoint) veya bir emülatördeki `main` dosyasını kullanın. Scarlet / Violet çantasında yalnızca zaten sahip olduğunuz eşyalar listelenir.
+
+The world seed only matters for terrain the game hasn't made yet. Changing it won't redo explored areas, so new areas may not line up with them.
+= Dünya tohumu yalnızca oyunun henüz oluşturmadığı araziyi etkiler. Değiştirmek keşfedilmiş alanları yeniden yapmaz, bu yüzden yeni alanlar onlarla uyuşmayabilir.
+
+This character has no player data yet (never entered a world), so there's nothing to edit.
+= Bu karakterin henüz oyuncu verisi yok (hiç bir dünyaya girmedi), bu yüzden düzenlenecek bir şey yok.
+
+This character is from an old Valheim (profile version {0}); only versions 33 to 47 are supported, so it's shown read-only.
+= Bu karakter eski bir Valheim’dan (profil sürümü {0}); yalnızca 33 ile 47 arası sürümler desteklenir, bu yüzden salt okunur.
+
+This character was saved by a newer Valheim (profile version {0}). Only versions 33 to 47 are known, so it's shown read-only rather than risk a guessed layout.
+= Bu karakter daha yeni bir Valheim ile kaydedilmiş (profil sürümü {0}). Yalnızca 33 ile 47 arası biliniyor, bu yüzden tahmini bir düzene güvenmek yerine salt okunur.
+
+This character's layout wasn't recognised ({0}), so it's shown read-only.
+= Bu karakterin düzeni tanınamadı ({0}), bu yüzden salt okunur.
+
+This is the save's SaveInfo.dxs (description, date and current map). JC Denton is in {0} in the same folder: open that file to edit him.
+= Bu, kaydın SaveInfo.dxs dosyasıdır (açıklama, tarih ve güncel harita). JC Denton aynı klasördeki {0} içindedir: onu düzenlemek için o dosyayı açın.
+
+This map file only holds the copy of JC Denton from when he last left this map; the game loads him from the map named in the folder's SaveInfo.dxs. Open that map's .dxs file to edit him.
+= Bu harita dosyasında JC Denton’ın haritadan son ayrıldığı andaki kopyası vardır; oyun onu klasörün SaveInfo.dxs dosyasında adı geçen haritadan yükler. Düzenlemek için o haritanın .dxs dosyasını açın.
+
+Undertale save: each value is one line of the file. The load menu shows what undertale.ini (in the same folder) says; the game reads this file when you continue. Current HP isn't saved (the game refills it on load).
+= Undertale kaydı: her değer dosyanın bir satırıdır. Yükleme menüsü aynı klasördeki undertale.ini’nin söylediğini gösterir; devam ettiğinizde oyun bu dosyayı okur. Güncel HP kaydedilmez (oyun yüklerken doldurur).
+
+Unlocking everything at once can skip content you later find missing, and some games tie platform achievements to these flags.
+= Her şeyi bir anda açmak, sonradan eksikliğini duyacağınız içeriği atlayabilir; bazı oyunlar platform başarımlarını bu bayraklara bağlar.
+
+Vampire Survivors save ({0} build): the checksum is worked out again when you save. The game reads the copy in Steam\\userdata\\<account>\\1794680\\remote; close the game (and let Steam Cloud finish) before editing.
+= Vampire Survivors kaydı ({0} sürümü): sağlama toplamı kaydederken yeniden hesaplanır. Oyun Steam\\userdata\\<account>\\1794680\\remote içindeki kopyayı okur; düzenlemeden önce oyunu kapatın (ve Steam Cloud’un bitmesini bekleyin).
+
+Very large amounts can overflow the game's own limit and wrap around to a negative number. Stay under the game's in-game cap (often 999,999,999) to be safe.
+= Çok büyük miktarlar oyunun sınırını aşıp eksiye dönebilir. Güvende olmak için oyunun üst sınırının (çoğunlukla 999.999.999) altında kalın.
+
+{0} character from SAVE.DAT. Hit points, level, experience, skill points, S.P.E.C.I.A.L., skills, kills and inventory counts are changed in place.
+= SAVE.DAT dosyasından {0} karakteri. Can puanları, seviye, deneyim, beceri puanları, S.P.E.C.I.A.L., beceriler, öldürmeler ve envanter adetleri yerinde değiştirilir.
+
+Anno 1800 save: the game data is unpacked to read your coins and packed again when you save, which takes a few seconds on a large save.
+= Anno 1800 kaydı: paralarınızı okumak için oyun verisi açılır ve kaydederken yeniden paketlenir; büyük kayıtlarda birkaç saniye sürer.
+
+Only the inventory amounts are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
+= Yalnızca envanter adetleri gösterilir; kaydın geri kalanı olduğu gibi korunur. Azami adet -1, oyunun sınır koymadığı anlamına gelir.
+
+Only the Ark's resources and the Techpriests' levels are shown; the rest of Meta.sav is kept exactly as it was. SaveState.sav (the game's checksum of this file) is updated when you save.
+= Yalnızca Ark kaynakları ve Teknik Rahiplerin seviyeleri gösterilir; Meta.sav dosyasının geri kalanı olduğu gibi korunur. SaveState.sav (oyunun bu dosya için sağlama toplamı) kaydederken güncellenir.
+
+This looks like a DOOM Eternal save, but no Steam account on this computer opens it. Keep the file's own name and open it from its folder (Steam\\userdata\\<account>\\782330\\remote), or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= Bu bir DOOM Eternal kaydına benziyor ama bu bilgisayardaki hiçbir Steam hesabı onu açmıyor. Dosyanın adını değiştirmeden kendi klasöründen (Steam\\userdata\\<account>\\782330\\remote) açın veya Araçlar › Parolayla şifreyi çöz’e Steam ID’nizi (17 hane) girin.
+
 # RPG Maker and Ren'Py
 
 (no name)
@@ -41785,3 +42152,4 @@ Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unit
 
 Ren'Py persistent data
 = Ortak Ren'Py verileri
+

@@ -747,6 +747,192 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# src/game_ui/isaac.rs, src/games.rs
+
+Game screen: Eden tokens, win streaks, deaths and the other counters, every achievement, seen collectible and challenge by name, and each character's completion marks, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again
+= 게임 화면: 에덴 토큰, 연승, 죽은 횟수와 그 밖의 카운터, 모든 업적·본 수집품·도전 과제의 이름별 목록, 각 캐릭터의 완료 표식. Rebirth, Afterbirth, Afterbirth+, Repentance 지원. 세이브의 체크섬을 다시 기록합니다
+
+# src/game_ui/isaac.rs
+
+Basement
+= 지하실
+
+Complete every challenge
+= 모든 도전 과제 완료
+
+Completion marks
+= 완료 표식
+
+Fills the Collection page of the stats menu.
+= 통계 메뉴의 수집품 페이지를 채웁니다.
+
+Get every completion mark
+= 모든 완료 표식 얻기
+
+Gives every character every mark on hard, and Greedier for Greed mode. What the marks unlock is on the Achievements tab.
+= 모든 캐릭터에게 어려움 난이도의 표식을 전부 주고, Greed 모드는 Greedier로 설정합니다. 표식으로 해금되는 것은 업적 탭에 있습니다.
+
+Greedier
+= Greedier
+
+Mark every collectible as seen
+= 모든 수집품을 본 것으로 표시
+
+Not done
+= 미완료
+
+The Binding of Isaac
+= The Binding of Isaac
+
+The Binding of Isaac: Rebirth
+= The Binding of Isaac: Rebirth
+
+Ticks every achievement in the save, so every character, item and floor they unlock is available.
+= 세이브의 모든 업적을 체크해, 업적으로 해금되는 캐릭터, 아이템, 층을 모두 사용할 수 있게 합니다.
+
+Ticks every challenge as done.
+= 모든 도전 과제를 완료로 체크합니다.
+
+Unlock every achievement
+= 모든 업적 해금
+
+Mom's Heart kills
+= Mom's Heart 처치
+
+Pills eaten
+= 먹은 알약
+
+Arcades entered
+= 들어간 오락실
+
+Blood donations
+= 헌혈 횟수
+
+Angel deals taken
+= 천사 거래 횟수
+
+Devil deals taken
+= 악마 거래 횟수
+
+# src/game_ui/balatro.rs, src/game_ui/spire.rs
+
+Add a card
+= 카드 추가
+
+Add a card…
+= 카드 추가…
+
+Add a relic
+= 유물 추가
+
+Add a relic…
+= 유물 추가…
+
+All suits
+= 모든 무늬
+
+Card suit
+= 무늬
+
+Cards drawn each turn
+= 턴마다 뽑는 카드
+
+Cards: {0}
+= 카드: {0}
+
+Choose…
+= 선택…
+
+Counter
+= 카운터
+
+Discard pile
+= 버린 카드
+
+Draw pile
+= 뽑을 카드
+
+In play
+= 플레이 중
+
+Edition
+= 에디션
+
+Enhancement
+= 강화
+
+Seal
+= 인장
+
+No edition
+= 에디션 없음
+
+No seal
+= 인장 없음
+
+Set all {0} cards shown to
+= 표시된 카드 {0}장을 한꺼번에 변경
+
+Sells for
+= 판매가
+
+Stickers
+= 스티커
+
+Eternal
+= 영원
+
+Perishable
+= 소멸성
+
+Rental
+= 대여
+
+Empty slot
+= 빈 슬롯
+
+Energy each turn
+= 턴마다 에너지
+
+Orb slots
+= 구체 슬롯
+
+Relics: {0}
+= 유물: {0}
+
+Upgrade the whole deck
+= 덱 전체 강화
+
+Upgrades every card that isn't upgraded yet. Curses and statuses stay as they are.
+= 아직 강화하지 않은 카드를 모두 강화합니다. 저주와 상태이상은 그대로 둡니다.
+
+Every card is already upgraded.
+= 모든 카드가 이미 강화되었습니다.
+
+Most cards take one upgrade. Searing Blow can be upgraded any number of times.
+= 대부분의 카드는 한 번만 강화할 수 있습니다. Searing Blow는 몇 번이든 강화할 수 있습니다.
+
+What a relic gives when you pick it up (max HP, gold, extra energy) isn't added with it. Set those yourself on the other tabs.
+= 유물을 얻을 때 받는 것(최대 체력, 골드, 추가 에너지)은 함께 더해지지 않습니다. 다른 탭에서 직접 설정하세요.
+
+The three keys unlock the Heart; Final act lets the run go on to Act 4.
+= 세 열쇠를 모으면 심장으로 가는 길이 열립니다. ‘최종 막’을 켜면 4막까지 이어집니다.
+
+Emerald key
+= 에메랄드 열쇠
+
+Ruby key
+= 루비 열쇠
+
+Sapphire key
+= 사파이어 열쇠
+
+Ascension mode
+= 승천 모드
+
+Final act
+= 최종 막
+
 # data/games (2025 and 2026 games)
 
 Game screen: credits, skill points, upgrade components and skills of every character
@@ -4110,9 +4296,6 @@ A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for yo
 A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.
 = SaveGames 폴더의 Slot 또는 Autosave 파일입니다. 고철과 무기 부품은 방주의 공용 재고이며, 각 분대원은 자신의 레벨, 체력, 돌연변이 포인트를 가집니다.
 
-A Switch save from an emulator or a dump (bf3game*.sav). Gold, play time, each character's level and experience, and the cylinder, gem and collectible amounts.
-= 에뮬레이터 또는 덤프의 Switch 세이브(bf3game*.sav). 골드, 플레이 시간, 각 캐릭터의 레벨과 경험치, 실린더, 보석, 수집품 수량을 편집합니다.
-
 A Switch system_data.bin (decrypted). Gold, tickets, hammers, snacks, SP and the spirit board item counts.
 = Switch system_data.bin(복호화됨). 골드, 티켓, 해머, 간식, SP, 정령 보드 아이템 개수를 편집합니다.
 
@@ -4950,9 +5133,6 @@ Basement key
 Basement key door open
 = 지하실 열쇠 문 열림
 
-Basements cleared
-= 클리어한 지하실
-
 Bash
 = 강타
 
@@ -5401,9 +5581,6 @@ Cave
 
 Cavern of the Metal Cap
 = Cavern of the Metal Cap
-
-Caves cleared
-= 클리어한 동굴
 
 Centaurian
 = 센타우리인
@@ -6150,9 +6327,6 @@ Demon level
 
 Demon points
 = 악마 포인트
-
-Depths cleared
-= 클리어한 심층
 
 Derived values (max hit points, action points, carry weight…) are stored as their own numbers: changing S.P.E.C.I.A.L. doesn't change them.
 = 파생 값(최대 체력, 행동 포인트, 소지 무게 등)은 각각 별도의 숫자로 저장되므로 S.P.E.C.I.A.L.을 바꿔도 변하지 않습니다.
@@ -7198,9 +7372,6 @@ Gear is shown with its slot, marks and serial check; its parts need the game's i
 Gearbox damage
 = 변속기 손상
 
-Gem crystals
-= 보석 결정
-
 Geralt of Rivia
 = Geralt of Rivia
 
@@ -7679,9 +7850,6 @@ How many of each item is in the stack, by the item's tag. The game may cut a sta
 
 How many of each item you own. The shop sells them one at a time; the save itself takes any number.
 = 보유한 각 아이템의 수량입니다. 상점은 한 번에 하나씩 판매하지만, 세이브 자체에는 어떤 수량이든 저장할 수 있습니다.
-
-How many times the card was upgraded (0 = not upgraded; most cards take 1)
-= 카드를 업그레이드한 횟수 (0 = 업그레이드 안 함, 대부분의 카드는 1회까지)
 
 Hub score
 = 허브 점수
@@ -8689,9 +8857,6 @@ Modifier
 
 Mods and DLC
 = 모드 및 DLC
-
-Mom kills
-= 엄마 처치 수
 
 Monarch power
 = 군주의 권력
@@ -11683,9 +11848,6 @@ The save's summary lists no party.
 The size of each bar. Prayer Beads and Gourd Seeds raise them in the game.
 = 각 바의 크기입니다. 게임에서는 Prayer Beads와 Gourd Seeds로 늘릴 수 있습니다.
 
-The three keys unlock the Heart; Final act lets the run go on to Act 4. Ids must be the game's own (a wrong one can stop the run loading); removing a relic also drops its counter.
-= 세 개의 열쇠가 Heart를 엽니다. Final act는 플레이가 Act 4로 이어지게 합니다. id는 게임 자체의 것이어야 하며 (잘못된 값은 플레이 불러오기를 막을 수 있음), 유물을 제거하면 그 카운터도 함께 삭제됩니다.
-
 The tier of each item in your loadout: 0, 1 or 2 for tiers I, II and III. A tier also has to be unlocked (next tab).
 = 장비에 있는 각 아이템의 티어입니다. 티어 I, II, III에 대해 0, 1, 2입니다. 티어도 해금되어 있어야 합니다 (다음 탭).
 
@@ -12132,9 +12294,6 @@ Item to add
 
 Up to 999 of each item.
 = 아이템마다 최대 999개.
-
-Upgrade count
-= 업그레이드 횟수
 
 Ups
 = Ups
@@ -12601,9 +12760,6 @@ drgs.dat. Plain JSON; close the game before editing.
 e.g. Smithing
 = 예: Smithing
 
-edition
-= 에디션
-
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat입니다. 세이브는 편집을 위해 복호화되고 저장할 때 다시 암호화됩니다. 길은 최대 9,999,999, 아이템과 소재는 최대 99까지 올릴 수 있습니다. HP, 힘, 마력은 무기와 액세서리를 뺀 캐릭터 자체 수치입니다.
 
@@ -12624,9 +12780,6 @@ max
 
 not met yet
 = 아직 달성하지 못함
-
-persistentgamedata1.dat (Rebirth), ab_ / abp_ (Afterbirth, Afterbirth+) or rep_ / rep+ (Repentance), in the Steam remote folder. Counters, achievements, collectibles seen and challenges; each unlock is 0 (locked) or 1 (unlocked), numbered as in the game's own lists. The checksum is written again on save.
-= Steam 원격 폴더의 persistentgamedata1.dat(Rebirth), ab_ / abp_(Afterbirth, Afterbirth+) 또는 rep_ / rep+(Repentance)입니다. 카운터, 업적, 확인한 수집품과 챌린지가 들어 있으며, 각 해금은 게임 자체 목록의 번호에 따라 0(잠김) 또는 1(해금)입니다. 체크섬은 저장할 때 다시 기록됩니다.
 
 pg
 = pg
@@ -12661,9 +12814,6 @@ savegameN.sav in the Steam remote folder. Each of the four playable characters k
 savegameN.sav in the Steam remote folder. The save has no checksum; close the game first.
 = Steam 원격 폴더의 savegameN.sav입니다. 이 세이브에는 체크섬이 없으므로 먼저 게임을 종료하세요.
 
-sells for
-= 판매가
-
 sr3save_NN.sr3s_pc. Cash is kept in cents; the save's checksum is rewritten.
 = sr3save_NN.sr3s_pc입니다. 현금은 센트 단위로 보관되며 세이브의 체크섬은 다시 기록됩니다.
 
@@ -12690,9 +12840,6 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game an
 
 {0} blueprints known
 = 알고 있는 설계도 {0}개
-
-{0} cards in the deck (edit them in the Tree tab).
-= 덱의 카드 {0}장(트리 탭에서 편집하세요).
 
 {0} codex entries
 = 코덱스 항목 {0}개
@@ -16041,9 +16188,6 @@ Close the emulator first. The save is the decrypted system0.dat.
 Close the emulator first. The save is the decrypted system_data.bin.
 = 먼저 에뮬레이터를 종료하세요. 세이브는 복호화된 system_data.bin입니다.
 
-Close the game first. Item names are not stored in the save, so items show by id; amounts above 99 are not allowed because the game caps stacks there.
-= 먼저 게임을 종료하세요. 아이템 이름은 세이브에 저장되지 않으므로 아이템은 id로 표시됩니다. 게임이 한 묶음을 99개로 제한하므로 99개를 넘는 수량은 허용되지 않습니다.
-
 Close the game or emulator first. Weapons, armour and key items are not edited. Item names show in English.
 = 먼저 게임 또는 에뮬레이터를 종료하세요. 무기, 방어구, 핵심 아이템은 편집하지 않습니다. 아이템 이름은 영어로 표시됩니다.
 
@@ -17356,9 +17500,6 @@ Change perk ranks
 Charm {0}
 = 참 {0}
 
-Consumables, key items and cosmetics you carry; 99 at most of each.
-= 소지한 소모품, 핵심 아이템, 치장 아이템입니다. 각각 최대 99개입니다.
-
 Cycle {0}  ·  {1} duplicants  ·  Oxygen Not Included
 = {0}주기  ·  듀플리컨트 {1}명  ·  Oxygen Not Included
 
@@ -17415,9 +17556,6 @@ Upgrade and selling materials; 99 is the most of one the game holds.
 
 Vehicles ({0})
 = 탈것({0})
-
-Weapons you own and their level (1–4); upgrading needs no materials once set here.
-= 보유한 무기와 그 레벨(1–4)입니다. 여기서 설정하면 강화에 재료가 필요하지 않습니다.
 
 age {0}
 = 나이 {0}
@@ -27676,9 +27814,6 @@ Game screen: Clams, each friend's level, heart and juice in Headspace and Farawa
 Game screen: DNA fragments, the pilot's records and every perk with its level and lock, from CurrentPlayerSave.sav (the unlocked perks and blueprints stay in the Tree). Checked on a public save
 = 게임 화면: DNA 조각, 파일럿의 기록, 그리고 CurrentPlayerSave.sav의 모든 퍽과 그 레벨 및 잠금(해금된 퍽과 설계도는 트리에 남음). 공개 세이브로 확인했습니다
 
-Game screen: Eden tokens, win streaks, deaths and the other counters, and every achievement, seen collectible and challenge as an unlock flag, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again. Checked on public saves of all four versions
-= 게임 화면: Eden 토큰, 연승 기록, 사망 횟수 및 기타 카운터, 그리고 Rebirth, Afterbirth, Afterbirth+, Repentance의 모든 업적, 확인한 수집품, 도전 과제(해금 플래그로 표시). 세이브의 체크섬은 다시 기록됩니다. 네 버전의 공개 세이브로 확인했습니다
-
 Game screen: Ergo, level, humanity, the six stats, and every item's count. Checked on a public save
 = 게임 화면: Ergo, 레벨, 인간성, 능력치 6종, 모든 아이템의 개수. 공개 세이브로 확인했습니다
 
@@ -28120,9 +28255,6 @@ Game screen: gold, level, experience, HP, MP, knife and clock upgrades, the seve
 Game screen: gold, level, experience, the four attributes and the attribute and passive skill points to spend, difficulty and league, from a character file. Checked on a public save
 = 게임 화면: 캐릭터 파일의 골드, 레벨, 경험치, 네 가지 속성, 사용할 속성 및 패시브 스킬 포인트, 난이도, 리그. 공개 세이브로 확인했습니다
 
-Game screen: gold, play time, every character's level, experience and bonus experience, and the amounts of ether cylinders, gem crystals and collectibles (by id, up to the game's stack size). Checked on a public save
-= 게임 화면: 골드, 플레이 시간, 모든 캐릭터의 레벨, 경험치, 보너스 경험치, 에테르 실린더, 보석 결정, 수집품의 수량(id별, 게임의 스택 크기까지). 공개 세이브로 확인했습니다
-
 Game screen: gold, popularity, karma, experience and the whole inventory (ingredients, crafted potions). The .pcsave is decoded to JSON and encoded again on save. Checked on a public save
 = 게임 화면: 골드, 인기도, 카르마, 경험치와 전체 인벤토리(재료, 제작한 포션), 식물, 버섯. .pcsave는 JSON으로 디코딩하고 저장할 때 다시 인코딩합니다. 공개 세이브로 확인했습니다
 
@@ -28278,9 +28410,6 @@ Game screen: money, coins, Battle Points, badges and the difficulty; every Poké
 
 Game screen: money, each ranger's level, XP, hit points, attributes, skills by name and unspent points, item quantities, fame and faction reputation; unpacked (LZF) and packed again on save.
 = 게임 화면: 돈, 각 레인저의 레벨, XP, 체력, 속성, 이름별 스킬과 미사용 포인트, 아이템 수량, 명성, 진영 평판. 압축 해제(LZF) 후 저장할 때 다시 압축합니다.
-
-Game screen: money, experience (with the level it gives), item and material counts, weapon levels, and Max crafting materials. Checked on a real save
-= 게임 화면: 돈, 경험치(그에 따른 레벨 포함), 아이템 및 재료 개수, 무기 레벨, 그리고 제작 재료 최대로. 실제 세이브로 확인했습니다
 
 Game screen: money, experience and skill orbs for each of the five playable characters. The save has no checksum. Checked on a public save
 = 게임 화면: 플레이 가능한 다섯 캐릭터 각각의 돈, 경험치, 스킬 오브. 세이브에 체크섬이 없습니다. 공개 세이브로 확인했습니다
@@ -29767,9 +29896,6 @@ Close the game first (and turn off Steam cloud saves).
 
 Close the game first.
 = 먼저 게임을 종료하세요.
-
-Close the game first. Achievements, items seen and challenges are 0 (locked) or 1 (unlocked), numbered as in the game's own lists; the checksum is written again on save.
-= 먼저 게임을 종료하세요. 업적, 확인한 아이템, 도전 과제는 0(잠김) 또는 1(해제)이며 게임 자체 목록의 번호를 따릅니다. 체크섬은 저장할 때 다시 기록됩니다.
 
 Close the game first. Cash is in cents (500000 is $5,000). The level is stored counting from 0, so 49 is the top level. Changing the level alone doesn't change the respect the game thinks you have earned, so set total respect with it. The save's checksum is rewritten.
 = 먼저 게임을 종료하세요. 현금은 센트 단위입니다 (500000은 $5,000). 레벨은 0부터 세어 저장되므로 49가 최고 레벨입니다. 레벨만 바꾸면 게임이 얻었다고 보는 리스펙트는 바뀌지 않으므로 총 리스펙트도 함께 설정하세요. 세이브의 체크섬은 다시 기록됩니다.
@@ -39940,6 +40066,78 @@ Magic and abilities
 Learn all magic
 = 모든 마법 습득
 
+Learn all abilities
+= 모든 어빌리티 습득
+
+Close the game first. Weapons, gear and abilities added here still have to be equipped in the game's menu.
+= 먼저 게임을 종료하세요. 여기서 추가한 무기, 장비, 어빌리티는 게임 메뉴에서 장착해야 합니다.
+
+Game screen: gold, Nopon Coins, ether cylinders, every character's level and experience, class ranks and unlocks, gem levels, collectibles and accessories by name, and Max crafting materials (99 each)
+= 게임 화면: 골드, 노폰 코인, 에테르 실린더, 각 캐릭터의 레벨과 경험치, 클래스 랭크와 해금, 젬 레벨, 이름으로 표시되는 수집품과 액세서리, 제작 재료 최대(각 99)
+
+Game screen: money, experience (with the level it gives), every item and material by name, weapons and their levels, plug-in chips, and Max crafting materials
+= 게임 화면: 돈, 경험치(해당 레벨 표시), 이름으로 표시되는 모든 아이템과 재료, 무기와 레벨, 플러그인 칩, 제작 재료 최대
+
+Class ranks
+= 클래스 랭크
+
+Nopon Coins (Silver)
+= 노폰 코인(은)
+
+Nopon Coins (Gold)
+= 노폰 코인(금)
+
+A Switch save from an emulator or a dump (bf3game*.sav).
+= 에뮬레이터 또는 덤프한 Switch 세이브(bf3game*.sav)입니다.
+
+Sets everything gem recipes use to 99, the most the game holds. Quest items are left alone.
+= 젬 제작에 쓰는 모든 재료를 게임 최대치인 99로 설정합니다. 퀘스트 아이템은 그대로 둡니다.
+
+Set a class at 0 to 1 to unlock it. Ranks stop at 10 until the class is ascended in the game, then at 20. Classes nobody has yet come with their hero.
+= 0인 클래스를 1로 바꾸면 해금됩니다. 랭크는 게임에서 클래스 상한을 해제하기 전에는 10, 이후에는 20까지입니다. 아직 아무도 없는 클래스는 해당 히어로와 함께 얻습니다.
+
+Set A
+= 세트 A
+
+Set B
+= 세트 B
+
+Set C
+= 세트 C
+
+Set a weapon you don't have to 1 to get it. The highest level is 4. Weapons the story hands out are listed once you have them.
+= 없는 무기는 1로 설정하면 얻습니다. 최고 레벨은 4입니다. 스토리에서 받는 무기는 얻은 뒤에 표시됩니다.
+
+Recovery items and boosts go from 0 to 99. Key items and cosmetics show once you have them.
+= 회복 아이템과 강화 아이템은 0에서 99까지입니다. 중요 아이템과 외형 아이템은 얻은 뒤에 표시됩니다.
+
+Lowest storage cost for all chips
+= 모든 칩의 용량을 최소로
+
+Gives every chip the smallest storage cost its level can have, so more of them fit.
+= 각 칩을 해당 레벨의 최소 용량으로 바꿔 더 많이 장착할 수 있게 합니다.
+
+{0} of {1} chips
+= 칩 {0}/{1}개
+
+Add a chip
+= 칩 추가
+
+Chip
+= 칩
+
+Storage cost
+= 용량
+
+Installed in
+= 장착 위치
+
+Plug-in chips
+= 플러그인 칩
+
+Levels go from 0 to 8. An installed chip can only grow into room the set already uses, so take it out in the game first.
+= 레벨은 0에서 8까지입니다. 장착한 칩은 세트가 이미 쓰는 용량 안에서만 커질 수 있으니 먼저 게임에서 빼 주세요.
+
 Action
 = 행동
 
@@ -40486,9 +40684,6 @@ Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ 
 
 Game screen: gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and the count of each usable item, food and synthesis material by name. Checked on public saves
 = 게임 화면: 갈드(세이브 목록에도 표시), 9명 모두의 레벨, 경험치, HP, TP, 기본 능력치, 그리고 각 사용 아이템, 식재료, 합성 소재의 개수(이름으로 표시). 공개 세이브로 확인
-
-Munny, level and experience, each character's HP, MP and boosts, synthesis materials, the items already in the inventory and the consumables (which can be added). Munny earned is moved with munny so the two totals still agree.
-= 먼니, 레벨과 경험치, 각 캐릭터의 HP, MP, 부스트, 합성 소재, 이미 인벤토리에 있는 아이템, 그리고 소모품(추가 가능). 두 합계가 맞도록 획득 먼니는 먼니와 함께 옮겨집니다.
 
 TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and how many of each usable item, food and synthesis material the party carries (0 to 99; an item set from 0 is added). Without the Grade Shop's Max 99 Items bonus the game holds only 15 of a usable item or food.
 = Steam remote 폴더의 TLSaveData0_NN. 갈드(세이브 목록에도 표시), 9명 모두의 레벨, 경험치, HP, TP, 기본 능력치, 그리고 파티가 가진 사용 아이템, 식재료, 합성 소재의 개수(0~99. 0에서 설정한 아이템은 추가됩니다). 그레이드 숍의 '아이템 최대 99개' 보너스가 없으면 게임은 사용 아이템이나 식재료를 15개까지만 가집니다.
@@ -41660,6 +41855,338 @@ Genderless
 Alolan
 = 알로라
 
+# file notes, value warnings, read-only reasons
+A level above what the game expects can crash it or lock content. The allowed range shown is what the save file can hold, not what the game accepts.
+= 게임이 예상하는 것보다 높은 레벨은 게임이 멈추거나 콘텐츠가 잠길 수 있습니다. 표시된 범위는 파일이 담을 수 있는 값이지 게임이 받아들이는 값이 아닙니다.
+
+A play-time counter the game uses for display and some achievements. Odd values can confuse its save list or achievement checks.
+= 화면 표시와 일부 업적에 쓰이는 플레이 시간 카운터입니다. 이상한 값은 세이브 목록이나 업적 판정을 혼란스럽게 할 수 있습니다.
+
+An account id. If it doesn't match the account that opens the save, the game may refuse to load it or ignore it (the Steam account switch tool moves a save between accounts).
+= 계정 ID입니다. 세이브를 여는 계정과 다르면 게임이 불러오기를 거부하거나 무시할 수 있습니다(Steam 계정 전환 도구로 세이브를 계정 간에 옮길 수 있습니다).
+
+Baldur's Gate 3: ability scores, hit points, gold and stack sizes of what each companion carries, from the save's entity store.
+= Baldur's Gate 3: 각 동료의 능력치, 생명점, 소지품의 골드와 수량을 세이브의 엔티티 저장소에서 읽습니다.
+
+Baldur's Gate 3: gold and stack sizes of what each companion carries, and the story's flags by name. A flag changed here is also changed in the story script's own list when the save is written.
+= Baldur's Gate 3: 각 동료가 가진 골드와 수량, 그리고 스토리 플래그를 이름으로 보여줍니다. 여기서 바꾼 플래그는 저장할 때 스토리 스크립트의 목록에도 반영됩니다.
+
+Baldur's Gate 3: the party summary is shown read-only.
+= Baldur's Gate 3: 파티 요약은 읽기 전용입니다.
+
+Big sections show their first few thousand values; your own country is shown in full.
+= 큰 섹션은 처음 몇천 개의 값만 표시하며, 자신의 국가는 전체가 표시됩니다.
+
+Binary (ironman) save: values are changed in place and the file stays a binary save. The game is likely to notice the edit and stop awarding achievements for this campaign.
+= 바이너리(아이언맨) 세이브: 값은 제자리에서 바뀌며 파일은 바이너리 세이브로 유지됩니다. 게임이 편집을 알아채고 이 캠페인의 업적 부여를 중단할 가능성이 큽니다.
+
+Block checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. This works on saves you extract from your console (Checkpoint, JKSM) or from Citra-family emulators; Sun/Moon and Ultra Sun/Moon saves written back to a real 3DS may also need the game's signature block redone, which is only needed on hardware.
+= 블록 체크섬은 자동으로 수정됩니다. 포켓몬의 레벨을 바꾸면 경험치와 능력치도 함께 설정됩니다. 콘솔에서 추출한 세이브(Checkpoint, JKSM)나 Citra 계열 에뮬레이터 세이브에서 동작합니다. 썬·문, 울트라썬·울트라문 세이브를 실제 3DS에 되돌려 쓰려면 서명 블록도 다시 만들어야 할 수 있으며, 이는 실기에서만 필요합니다.
+
+Characters above the game's level cap, or with impossible XP, can fail to load or be rejected in online co-op.
+= 게임의 레벨 상한을 넘거나 불가능한 XP를 가진 캐릭터는 불러오지 못하거나 온라인 협동에서 거부될 수 있습니다.
+
+Deltarune save: each value is one line of the file. The load menu shows what dr.ini (in the same folder) says; the game reads this file when you continue.
+= Deltarune 세이브: 각 값은 파일의 한 줄입니다. 불러오기 메뉴는 같은 폴더의 dr.ini 내용을 보여주며, 이어하기를 하면 게임이 이 파일을 읽습니다.
+
+Edited stats or items can get an account banned if you play online. Edit offline saves only, and play offline (without Easy Anti-Cheat) afterwards.
+= 능력치나 아이템을 편집한 상태로 온라인 플레이를 하면 계정이 정지될 수 있습니다. 오프라인 세이브만 편집하고, 이후에도 오프라인으로(Easy Anti-Cheat 없이) 플레이하세요.
+
+Edited stats or items can get an account banned if you play online. Edit offline saves only.
+= 능력치나 아이템을 편집한 상태로 온라인 플레이를 하면 계정이 정지될 수 있습니다. 오프라인 세이브만 편집하세요.
+
+Experience and level are linked in most games. If you change one, change the other to match, or the game may recalculate it or show a mismatch.
+= 대부분의 게임에서 경험치와 레벨은 연동됩니다. 하나를 바꾸면 다른 하나도 맞추세요. 그러지 않으면 게임이 다시 계산하거나 어긋나게 표시할 수 있습니다.
+
+Fable save: unpacked for you, with its checksum made again when you save.
+= Fable 세이브: 압축을 풀어 열었으며, 체크섬은 저장할 때 다시 만듭니다.
+
+Field names come from your token file ({0} names).
+= 필드 이름은 토큰 파일에서 가져왔습니다(이름 {0}개).
+
+Geralt's crowns, level, and unspent skill points and experience, and the story's facts by quest (the choices made, who lived, who was helped). The game works out the level from the experience, so raise both together. Turning a fact off sets it to 0: scenes that only check whether a fact was ever recorded still see it.
+= 게롤트의 크라운, 레벨, 남은 기술 포인트와 경험치, 그리고 퀘스트별 스토리 사실(내린 선택, 살아남은 사람, 도와준 사람)입니다. 게임은 경험치로 레벨을 계산하므로 둘을 함께 올리세요. 사실을 끄면 0이 되지만, 기록된 적이 있는지만 확인하는 장면은 여전히 인식합니다.
+
+Geralt's crowns, level, and unspent skill points and experience. The game works out the level from the experience, so raise both together.
+= 게롤트의 크라운, 레벨, 남은 기술 포인트와 경험치입니다. 게임은 경험치로 레벨을 계산하므로 둘을 함께 올리세요.
+
+Its checksum ({0}) is written again on save.
+= 체크섬({0})은 저장할 때 다시 기록됩니다.
+
+Its inventory has version {0}; only 101 to 110 are known, so it's shown read-only.
+= 인벤토리 버전이 {0}입니다. 101~110만 알려져 있어 읽기 전용으로 표시합니다.
+
+Its player data has version {0}; only 24 to 34 are known, so it's shown read-only.
+= 플레이어 데이터 버전이 {0}입니다. 24~34만 알려져 있어 읽기 전용으로 표시합니다.
+
+JC Denton from the map he was on when the game was saved. Values the game left out (full health, untrained skills, level-1 augmentations) aren't in the file, so they can't be changed here.
+= 저장 당시 있던 맵의 JC Denton입니다. 게임이 생략한 값(가득 찬 체력, 배우지 않은 기술, 레벨 1 강화)은 파일에 없어 여기서 바꿀 수 없습니다.
+
+Large tables: only the first {0} rows of each table are shown.
+= 큰 테이블: 각 테이블의 처음 {0}행만 표시합니다.
+
+Only the start of this save could be read ({0}); what's shown can still be edited.
+= 이 세이브는 앞부분만 읽을 수 있었습니다({0}). 표시된 내용은 편집할 수 있습니다.
+
+Opened with your template {0}: the values it names, changed in place.
+= 템플릿 {0}(으)로 열었습니다. 템플릿에 이름이 있는 값을 제자리에서 바꿉니다.
+
+PlayerPrefs written back to the registry.
+= PlayerPrefs를 레지스트리에 다시 썼습니다.
+
+Read-only: this looks like a checksum or signature. The editor recalculates it when you save, so it can't be typed in
+= 읽기 전용: 체크섬이나 서명으로 보입니다. 저장할 때 편집기가 다시 계산하므로 직접 입력할 수 없습니다
+
+Read-only: this looks like a size, count or position the file uses to find its other data. It follows from the rest of the save and is kept in step automatically
+= 읽기 전용: 파일이 다른 데이터를 찾는 데 쓰는 크기, 개수 또는 위치로 보입니다. 세이브의 나머지 내용에 따라 결정되며 자동으로 맞춰집니다
+
+Read-only: this looks like a timestamp or play-time counter the game manages itself
+= 읽기 전용: 게임이 직접 관리하는 타임스탬프나 플레이 시간 카운터로 보입니다
+
+Read-only: this looks like part of the file's header. Changing it could make the game refuse the save
+= 읽기 전용: 파일 헤더의 일부로 보입니다. 바꾸면 게임이 세이브를 거부할 수 있습니다
+
+Read-only: this {0} value isn't stored in a form the editor can safely rewrite
+= 읽기 전용: 이 {0} 값은 편집기가 안전하게 다시 쓸 수 있는 형태로 저장되어 있지 않습니다
+
+Resident Evil 5 save: decrypted for you, with its checksum made again when you save.
+= Resident Evil 5 세이브: 복호화해 열었으며, 체크섬은 저장할 때 다시 만듭니다.
+
+Saved the .reg file; import it on Windows (double-click it) to put the values in the registry.
+= .reg 파일을 저장했습니다. Windows에서 가져오면(두 번 클릭) 값이 레지스트리에 들어갑니다.
+
+Shepard, resources and the squad are shown; the save's checksum is updated when you save.
+= 셰퍼드, 자원, 분대를 표시합니다. 세이브의 체크섬은 저장할 때 갱신됩니다.
+
+Shepard, resources, inventory and the squad are shown; the save is packed again and its checksum updated when you save.
+= 셰퍼드, 자원, 인벤토리, 분대를 표시합니다. 저장할 때 세이브를 다시 압축하고 체크섬을 갱신합니다.
+
+Stellaris leaders go from level 1 to 10, so the editor keeps a leader's level in that range.
+= Stellaris 지도자는 레벨 1~10이므로 편집기는 레벨을 이 범위로 유지합니다.
+
+Story progress. Setting it out of order can skip, repeat or break quests; keep a backup of the save you started from (the editor makes one automatically).
+= 스토리 진행도입니다. 순서를 어기고 설정하면 퀘스트가 건너뛰어지거나 반복되거나 망가질 수 있습니다. 처음 세이브의 백업을 보관하세요(편집기가 자동으로 만듭니다).
+
+The game doesn't publish its field names, so most fields show as numbers (0x…); the Values tab lists them all, with your own country in full. If you have a token file for this game, put it in a "tokens" folder next to the program as {0}.txt and every name it lists is shown.
+= 이 게임은 필드 이름을 공개하지 않아 대부분의 필드가 숫자(0x…)로 표시됩니다. 값 탭에 모두 나열되며 자신의 국가는 전체가 표시됩니다. 이 게임의 토큰 파일이 있다면 프로그램 옆 "tokens" 폴더에 {0}.txt로 넣으면 그 안의 이름이 모두 표시됩니다.
+
+The game reads this to decide how to load the save. A wrong value can make it refuse the save or convert it.
+= 게임은 이 값을 보고 세이브를 어떻게 불러올지 정합니다. 잘못된 값이면 거부하거나 변환할 수 있습니다.
+
+The inventory could be read in more than one way, so its counts are shown but can't be changed.
+= 인벤토리를 여러 방식으로 읽을 수 있어 수량은 표시만 되고 바꿀 수 없습니다.
+
+The save's seal is rebuilt automatically. Changing a Pokémon's level also sets its experience and stats. Use the `main` file from your console (JKSV, Checkpoint) or from an emulator. Only items you already own are listed in the Scarlet / Violet bag.
+= 세이브의 봉인은 자동으로 다시 만듭니다. 포켓몬의 레벨을 바꾸면 경험치와 능력치도 함께 설정됩니다. 콘솔(JKSV, Checkpoint)이나 에뮬레이터의 `main` 파일을 사용하세요. 스칼렛/바이올렛 가방에는 이미 가진 도구만 표시됩니다.
+
+The world seed only matters for terrain the game hasn't made yet. Changing it won't redo explored areas, so new areas may not line up with them.
+= 월드 시드는 아직 생성되지 않은 지형에만 영향을 줍니다. 바꿔도 탐험한 지역은 다시 만들어지지 않으므로 새 지역이 어긋날 수 있습니다.
+
+This character has no player data yet (never entered a world), so there's nothing to edit.
+= 이 캐릭터에는 아직 플레이어 데이터가 없어(월드에 들어간 적 없음) 편집할 것이 없습니다.
+
+This character is from an old Valheim (profile version {0}); only versions 33 to 47 are supported, so it's shown read-only.
+= 이 캐릭터는 오래된 Valheim의 것입니다(프로필 버전 {0}). 33~47만 지원하므로 읽기 전용으로 표시합니다.
+
+This character was saved by a newer Valheim (profile version {0}). Only versions 33 to 47 are known, so it's shown read-only rather than risk a guessed layout.
+= 이 캐릭터는 더 새로운 Valheim에서 저장되었습니다(프로필 버전 {0}). 33~47만 알려져 있어, 구조를 추측하지 않고 읽기 전용으로 표시합니다.
+
+This character's layout wasn't recognised ({0}), so it's shown read-only.
+= 이 캐릭터의 구조를 인식하지 못해({0}) 읽기 전용으로 표시합니다.
+
+This is the save's SaveInfo.dxs (description, date and current map). JC Denton is in {0} in the same folder: open that file to edit him.
+= 이 파일은 세이브의 SaveInfo.dxs(설명, 날짜, 현재 맵)입니다. JC Denton은 같은 폴더의 {0}에 있으니, 편집하려면 그 파일을 여세요.
+
+This map file only holds the copy of JC Denton from when he last left this map; the game loads him from the map named in the folder's SaveInfo.dxs. Open that map's .dxs file to edit him.
+= 이 맵 파일에는 JC Denton이 이 맵을 마지막으로 떠났을 때의 사본만 있습니다. 게임은 폴더의 SaveInfo.dxs에 적힌 맵에서 그를 불러옵니다. 편집하려면 그 맵의 .dxs 파일을 여세요.
+
+Undertale save: each value is one line of the file. The load menu shows what undertale.ini (in the same folder) says; the game reads this file when you continue. Current HP isn't saved (the game refills it on load).
+= Undertale 세이브: 각 값은 파일의 한 줄입니다. 불러오기 메뉴는 같은 폴더의 undertale.ini 내용을 보여주며, 이어하기를 하면 게임이 이 파일을 읽습니다. 현재 HP는 저장되지 않습니다(불러올 때 게임이 채웁니다).
+
+Unlocking everything at once can skip content you later find missing, and some games tie platform achievements to these flags.
+= 한꺼번에 모두 잠금 해제하면 나중에 아쉬울 콘텐츠를 건너뛸 수 있고, 일부 게임은 이 플래그에 플랫폼 업적을 연결합니다.
+
+Vampire Survivors save ({0} build): the checksum is worked out again when you save. The game reads the copy in Steam\\userdata\\<account>\\1794680\\remote; close the game (and let Steam Cloud finish) before editing.
+= Vampire Survivors 세이브({0} 빌드): 체크섬은 저장할 때 다시 계산됩니다. 게임은 Steam\\userdata\\<account>\\1794680\\remote의 사본을 읽습니다. 편집하기 전에 게임을 종료하고 Steam Cloud가 끝나길 기다리세요.
+
+Very large amounts can overflow the game's own limit and wrap around to a negative number. Stay under the game's in-game cap (often 999,999,999) to be safe.
+= 너무 큰 수량은 게임의 한도를 넘어 음수가 될 수 있습니다. 안전하게 게임의 상한(보통 999,999,999)보다 낮게 유지하세요.
+
+{0} character from SAVE.DAT. Hit points, level, experience, skill points, S.P.E.C.I.A.L., skills, kills and inventory counts are changed in place.
+= SAVE.DAT의 {0} 캐릭터입니다. 생명점, 레벨, 경험치, 기술 포인트, S.P.E.C.I.A.L., 기술, 처치 수, 인벤토리 수량을 제자리에서 바꿉니다.
+
+# file notes, value warnings, read-only reasons
+A level above what the game expects can crash it or lock content. The allowed range shown is what the save file can hold, not what the game accepts.
+= 게임이 예상하는 것보다 높은 레벨은 게임이 멈추거나 콘텐츠가 잠길 수 있습니다. 표시된 범위는 파일이 담을 수 있는 값이지 게임이 받아들이는 값이 아닙니다.
+
+A play-time counter the game uses for display and some achievements. Odd values can confuse its save list or achievement checks.
+= 화면 표시와 일부 업적에 쓰이는 플레이 시간 카운터입니다. 이상한 값은 세이브 목록이나 업적 판정을 혼란스럽게 할 수 있습니다.
+
+An account id. If it doesn't match the account that opens the save, the game may refuse to load it or ignore it (the Steam account switch tool moves a save between accounts).
+= 계정 ID입니다. 세이브를 여는 계정과 다르면 게임이 불러오기를 거부하거나 무시할 수 있습니다(Steam 계정 전환 도구로 세이브를 계정 간에 옮길 수 있습니다).
+
+Baldur's Gate 3: ability scores, hit points, gold and stack sizes of what each companion carries, from the save's entity store.
+= Baldur's Gate 3: 각 동료의 능력치, 생명점, 소지품의 골드와 수량을 세이브의 엔티티 저장소에서 읽습니다.
+
+Baldur's Gate 3: gold and stack sizes of what each companion carries, and the story's flags by name. A flag changed here is also changed in the story script's own list when the save is written.
+= Baldur's Gate 3: 각 동료가 가진 골드와 수량, 그리고 스토리 플래그를 이름으로 보여줍니다. 여기서 바꾼 플래그는 저장할 때 스토리 스크립트의 목록에도 반영됩니다.
+
+Baldur's Gate 3: the party summary is shown read-only.
+= Baldur's Gate 3: 파티 요약은 읽기 전용입니다.
+
+Big sections show their first few thousand values; your own country is shown in full.
+= 큰 섹션은 처음 몇천 개의 값만 표시하며, 자신의 국가는 전체가 표시됩니다.
+
+Binary (ironman) save: values are changed in place and the file stays a binary save. The game is likely to notice the edit and stop awarding achievements for this campaign.
+= 바이너리(아이언맨) 세이브: 값은 제자리에서 바뀌며 파일은 바이너리 세이브로 유지됩니다. 게임이 편집을 알아채고 이 캠페인의 업적 부여를 중단할 가능성이 큽니다.
+
+Block checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. This works on saves you extract from your console (Checkpoint, JKSM) or from Citra-family emulators; Sun/Moon and Ultra Sun/Moon saves written back to a real 3DS may also need the game's signature block redone, which is only needed on hardware.
+= 블록 체크섬은 자동으로 수정됩니다. 포켓몬의 레벨을 바꾸면 경험치와 능력치도 함께 설정됩니다. 콘솔에서 추출한 세이브(Checkpoint, JKSM)나 Citra 계열 에뮬레이터 세이브에서 동작합니다. 썬·문, 울트라썬·울트라문 세이브를 실제 3DS에 되돌려 쓰려면 서명 블록도 다시 만들어야 할 수 있으며, 이는 실기에서만 필요합니다.
+
+Characters above the game's level cap, or with impossible XP, can fail to load or be rejected in online co-op.
+= 게임의 레벨 상한을 넘거나 불가능한 XP를 가진 캐릭터는 불러오지 못하거나 온라인 협동에서 거부될 수 있습니다.
+
+Deltarune save: each value is one line of the file. The load menu shows what dr.ini (in the same folder) says; the game reads this file when you continue.
+= Deltarune 세이브: 각 값은 파일의 한 줄입니다. 불러오기 메뉴는 같은 폴더의 dr.ini 내용을 보여주며, 이어하기를 하면 게임이 이 파일을 읽습니다.
+
+Edited stats or items can get an account banned if you play online. Edit offline saves only, and play offline (without Easy Anti-Cheat) afterwards.
+= 능력치나 아이템을 편집한 상태로 온라인 플레이를 하면 계정이 정지될 수 있습니다. 오프라인 세이브만 편집하고, 이후에도 오프라인으로(Easy Anti-Cheat 없이) 플레이하세요.
+
+Edited stats or items can get an account banned if you play online. Edit offline saves only.
+= 능력치나 아이템을 편집한 상태로 온라인 플레이를 하면 계정이 정지될 수 있습니다. 오프라인 세이브만 편집하세요.
+
+Experience and level are linked in most games. If you change one, change the other to match, or the game may recalculate it or show a mismatch.
+= 대부분의 게임에서 경험치와 레벨은 연동됩니다. 하나를 바꾸면 다른 하나도 맞추세요. 그러지 않으면 게임이 다시 계산하거나 어긋나게 표시할 수 있습니다.
+
+Fable save: unpacked for you, with its checksum made again when you save.
+= Fable 세이브: 압축을 풀어 열었으며, 체크섬은 저장할 때 다시 만듭니다.
+
+Field names come from your token file ({0} names).
+= 필드 이름은 토큰 파일에서 가져왔습니다(이름 {0}개).
+
+Geralt's crowns, level, and unspent skill points and experience, and the story's facts by quest (the choices made, who lived, who was helped). The game works out the level from the experience, so raise both together. Turning a fact off sets it to 0: scenes that only check whether a fact was ever recorded still see it.
+= 게롤트의 크라운, 레벨, 남은 기술 포인트와 경험치, 그리고 퀘스트별 스토리 사실(내린 선택, 살아남은 사람, 도와준 사람)입니다. 게임은 경험치로 레벨을 계산하므로 둘을 함께 올리세요. 사실을 끄면 0이 되지만, 기록된 적이 있는지만 확인하는 장면은 여전히 인식합니다.
+
+Geralt's crowns, level, and unspent skill points and experience. The game works out the level from the experience, so raise both together.
+= 게롤트의 크라운, 레벨, 남은 기술 포인트와 경험치입니다. 게임은 경험치로 레벨을 계산하므로 둘을 함께 올리세요.
+
+Its checksum ({0}) is written again on save.
+= 체크섬({0})은 저장할 때 다시 기록됩니다.
+
+Its inventory has version {0}; only 101 to 110 are known, so it's shown read-only.
+= 인벤토리 버전이 {0}입니다. 101~110만 알려져 있어 읽기 전용으로 표시합니다.
+
+Its player data has version {0}; only 24 to 34 are known, so it's shown read-only.
+= 플레이어 데이터 버전이 {0}입니다. 24~34만 알려져 있어 읽기 전용으로 표시합니다.
+
+JC Denton from the map he was on when the game was saved. Values the game left out (full health, untrained skills, level-1 augmentations) aren't in the file, so they can't be changed here.
+= 저장 당시 있던 맵의 JC Denton입니다. 게임이 생략한 값(가득 찬 체력, 배우지 않은 기술, 레벨 1 강화)은 파일에 없어 여기서 바꿀 수 없습니다.
+
+Large tables: only the first {0} rows of each table are shown.
+= 큰 테이블: 각 테이블의 처음 {0}행만 표시합니다.
+
+Only the start of this save could be read ({0}); what's shown can still be edited.
+= 이 세이브는 앞부분만 읽을 수 있었습니다({0}). 표시된 내용은 편집할 수 있습니다.
+
+Opened with your template {0}: the values it names, changed in place.
+= 템플릿 {0}(으)로 열었습니다. 템플릿에 이름이 있는 값을 제자리에서 바꿉니다.
+
+PlayerPrefs written back to the registry.
+= PlayerPrefs를 레지스트리에 다시 썼습니다.
+
+Read-only: this looks like a checksum or signature. The editor recalculates it when you save, so it can't be typed in
+= 읽기 전용: 체크섬이나 서명으로 보입니다. 저장할 때 편집기가 다시 계산하므로 직접 입력할 수 없습니다
+
+Read-only: this looks like a size, count or position the file uses to find its other data. It follows from the rest of the save and is kept in step automatically
+= 읽기 전용: 파일이 다른 데이터를 찾는 데 쓰는 크기, 개수 또는 위치로 보입니다. 세이브의 나머지 내용에 따라 결정되며 자동으로 맞춰집니다
+
+Read-only: this looks like a timestamp or play-time counter the game manages itself
+= 읽기 전용: 게임이 직접 관리하는 타임스탬프나 플레이 시간 카운터로 보입니다
+
+Read-only: this looks like part of the file's header. Changing it could make the game refuse the save
+= 읽기 전용: 파일 헤더의 일부로 보입니다. 바꾸면 게임이 세이브를 거부할 수 있습니다
+
+Read-only: this {0} value isn't stored in a form the editor can safely rewrite
+= 읽기 전용: 이 {0} 값은 편집기가 안전하게 다시 쓸 수 있는 형태로 저장되어 있지 않습니다
+
+Resident Evil 5 save: decrypted for you, with its checksum made again when you save.
+= Resident Evil 5 세이브: 복호화해 열었으며, 체크섬은 저장할 때 다시 만듭니다.
+
+Saved the .reg file; import it on Windows (double-click it) to put the values in the registry.
+= .reg 파일을 저장했습니다. Windows에서 가져오면(두 번 클릭) 값이 레지스트리에 들어갑니다.
+
+Shepard, resources and the squad are shown; the save's checksum is updated when you save.
+= 셰퍼드, 자원, 분대를 표시합니다. 세이브의 체크섬은 저장할 때 갱신됩니다.
+
+Shepard, resources, inventory and the squad are shown; the save is packed again and its checksum updated when you save.
+= 셰퍼드, 자원, 인벤토리, 분대를 표시합니다. 저장할 때 세이브를 다시 압축하고 체크섬을 갱신합니다.
+
+Stellaris leaders go from level 1 to 10, so the editor keeps a leader's level in that range.
+= Stellaris 지도자는 레벨 1~10이므로 편집기는 레벨을 이 범위로 유지합니다.
+
+Story progress. Setting it out of order can skip, repeat or break quests; keep a backup of the save you started from (the editor makes one automatically).
+= 스토리 진행도입니다. 순서를 어기고 설정하면 퀘스트가 건너뛰어지거나 반복되거나 망가질 수 있습니다. 처음 세이브의 백업을 보관하세요(편집기가 자동으로 만듭니다).
+
+The game doesn't publish its field names, so most fields show as numbers (0x…); the Values tab lists them all, with your own country in full. If you have a token file for this game, put it in a "tokens" folder next to the program as {0}.txt and every name it lists is shown.
+= 이 게임은 필드 이름을 공개하지 않아 대부분의 필드가 숫자(0x…)로 표시됩니다. 값 탭에 모두 나열되며 자신의 국가는 전체가 표시됩니다. 이 게임의 토큰 파일이 있다면 프로그램 옆 "tokens" 폴더에 {0}.txt로 넣으면 그 안의 이름이 모두 표시됩니다.
+
+The game reads this to decide how to load the save. A wrong value can make it refuse the save or convert it.
+= 게임은 이 값을 보고 세이브를 어떻게 불러올지 정합니다. 잘못된 값이면 거부하거나 변환할 수 있습니다.
+
+The inventory could be read in more than one way, so its counts are shown but can't be changed.
+= 인벤토리를 여러 방식으로 읽을 수 있어 수량은 표시만 되고 바꿀 수 없습니다.
+
+The save's seal is rebuilt automatically. Changing a Pokémon's level also sets its experience and stats. Use the `main` file from your console (JKSV, Checkpoint) or from an emulator. Only items you already own are listed in the Scarlet / Violet bag.
+= 세이브의 봉인은 자동으로 다시 만듭니다. 포켓몬의 레벨을 바꾸면 경험치와 능력치도 함께 설정됩니다. 콘솔(JKSV, Checkpoint)이나 에뮬레이터의 `main` 파일을 사용하세요. 스칼렛/바이올렛 가방에는 이미 가진 도구만 표시됩니다.
+
+The world seed only matters for terrain the game hasn't made yet. Changing it won't redo explored areas, so new areas may not line up with them.
+= 월드 시드는 아직 생성되지 않은 지형에만 영향을 줍니다. 바꿔도 탐험한 지역은 다시 만들어지지 않으므로 새 지역이 어긋날 수 있습니다.
+
+This character has no player data yet (never entered a world), so there's nothing to edit.
+= 이 캐릭터에는 아직 플레이어 데이터가 없어(월드에 들어간 적 없음) 편집할 것이 없습니다.
+
+This character is from an old Valheim (profile version {0}); only versions 33 to 47 are supported, so it's shown read-only.
+= 이 캐릭터는 오래된 Valheim의 것입니다(프로필 버전 {0}). 33~47만 지원하므로 읽기 전용으로 표시합니다.
+
+This character was saved by a newer Valheim (profile version {0}). Only versions 33 to 47 are known, so it's shown read-only rather than risk a guessed layout.
+= 이 캐릭터는 더 새로운 Valheim에서 저장되었습니다(프로필 버전 {0}). 33~47만 알려져 있어, 구조를 추측하지 않고 읽기 전용으로 표시합니다.
+
+This character's layout wasn't recognised ({0}), so it's shown read-only.
+= 이 캐릭터의 구조를 인식하지 못해({0}) 읽기 전용으로 표시합니다.
+
+This is the save's SaveInfo.dxs (description, date and current map). JC Denton is in {0} in the same folder: open that file to edit him.
+= 이 파일은 세이브의 SaveInfo.dxs(설명, 날짜, 현재 맵)입니다. JC Denton은 같은 폴더의 {0}에 있으니, 편집하려면 그 파일을 여세요.
+
+This map file only holds the copy of JC Denton from when he last left this map; the game loads him from the map named in the folder's SaveInfo.dxs. Open that map's .dxs file to edit him.
+= 이 맵 파일에는 JC Denton이 이 맵을 마지막으로 떠났을 때의 사본만 있습니다. 게임은 폴더의 SaveInfo.dxs에 적힌 맵에서 그를 불러옵니다. 편집하려면 그 맵의 .dxs 파일을 여세요.
+
+Undertale save: each value is one line of the file. The load menu shows what undertale.ini (in the same folder) says; the game reads this file when you continue. Current HP isn't saved (the game refills it on load).
+= Undertale 세이브: 각 값은 파일의 한 줄입니다. 불러오기 메뉴는 같은 폴더의 undertale.ini 내용을 보여주며, 이어하기를 하면 게임이 이 파일을 읽습니다. 현재 HP는 저장되지 않습니다(불러올 때 게임이 채웁니다).
+
+Unlocking everything at once can skip content you later find missing, and some games tie platform achievements to these flags.
+= 한꺼번에 모두 잠금 해제하면 나중에 아쉬울 콘텐츠를 건너뛸 수 있고, 일부 게임은 이 플래그에 플랫폼 업적을 연결합니다.
+
+Vampire Survivors save ({0} build): the checksum is worked out again when you save. The game reads the copy in Steam\\userdata\\<account>\\1794680\\remote; close the game (and let Steam Cloud finish) before editing.
+= Vampire Survivors 세이브({0} 빌드): 체크섬은 저장할 때 다시 계산됩니다. 게임은 Steam\\userdata\\<account>\\1794680\\remote의 사본을 읽습니다. 편집하기 전에 게임을 종료하고 Steam Cloud가 끝나길 기다리세요.
+
+Very large amounts can overflow the game's own limit and wrap around to a negative number. Stay under the game's in-game cap (often 999,999,999) to be safe.
+= 너무 큰 수량은 게임의 한도를 넘어 음수가 될 수 있습니다. 안전하게 게임의 상한(보통 999,999,999)보다 낮게 유지하세요.
+
+{0} character from SAVE.DAT. Hit points, level, experience, skill points, S.P.E.C.I.A.L., skills, kills and inventory counts are changed in place.
+= SAVE.DAT의 {0} 캐릭터입니다. 생명점, 레벨, 경험치, 기술 포인트, S.P.E.C.I.A.L., 기술, 처치 수, 인벤토리 수량을 제자리에서 바꿉니다.
+
+Anno 1800 save: the game data is unpacked to read your coins and packed again when you save, which takes a few seconds on a large save.
+= Anno 1800 세이브: 코인을 읽기 위해 게임 데이터의 압축을 풀고 저장할 때 다시 압축합니다. 큰 세이브는 몇 초 걸립니다.
+
+Only the inventory amounts are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
+= 인벤토리 수량만 표시하며 세이브의 나머지는 그대로 유지합니다. 최대 수량 -1은 게임에 제한이 없다는 뜻입니다.
+
+Only the Ark's resources and the Techpriests' levels are shown; the rest of Meta.sav is kept exactly as it was. SaveState.sav (the game's checksum of this file) is updated when you save.
+= 아크의 자원과 테크프리스트의 레벨만 표시하며 Meta.sav의 나머지는 그대로 유지합니다. SaveState.sav(이 파일에 대한 게임의 체크섬)는 저장할 때 갱신됩니다.
+
+This looks like a DOOM Eternal save, but no Steam account on this computer opens it. Keep the file's own name and open it from its folder (Steam\\userdata\\<account>\\782330\\remote), or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= DOOM Eternal 세이브로 보이지만 이 컴퓨터의 어떤 Steam 계정으로도 열리지 않습니다. 파일 이름을 그대로 두고 원래 폴더(Steam\\userdata\\<account>\\782330\\remote)에서 열거나, 도구 › 암호로 복호화에 Steam ID(17자리)를 입력하세요.
+
 # RPG Maker and Ren'Py
 
 (no name)
@@ -41790,3 +42317,4 @@ Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unit
 
 Ren'Py persistent data
 = Ren'Py 공유 데이터
+

@@ -747,6 +747,192 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Przeszukaj dyski ponownie
 
+# src/game_ui/isaac.rs, src/games.rs
+
+Game screen: Eden tokens, win streaks, deaths and the other counters, every achievement, seen collectible and challenge by name, and each character's completion marks, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again
+= Ekran gry: żetony Edena, serie zwycięstw, śmierci i pozostałe liczniki, wszystkie osiągnięcia, widziane przedmioty i wyzwania z nazwami oraz znaczniki ukończenia każdej postaci, dla Rebirth, Afterbirth, Afterbirth+ i Repentance. Suma kontrolna zapisu jest zapisywana ponownie
+
+# src/game_ui/isaac.rs
+
+Basement
+= Piwnica
+
+Complete every challenge
+= Ukończ wszystkie wyzwania
+
+Completion marks
+= Znaczniki ukończenia
+
+Fills the Collection page of the stats menu.
+= Wypełnia stronę kolekcji w menu statystyk.
+
+Get every completion mark
+= Zdobądź wszystkie znaczniki
+
+Gives every character every mark on hard, and Greedier for Greed mode. What the marks unlock is on the Achievements tab.
+= Daje każdej postaci wszystkie znaczniki na trudnym poziomie, a w trybie Greed – Greedier. To, co odblokowują, jest na karcie osiągnięć.
+
+Greedier
+= Greedier
+
+Mark every collectible as seen
+= Oznacz wszystkie przedmioty jako widziane
+
+Not done
+= Nieukończone
+
+The Binding of Isaac
+= The Binding of Isaac
+
+The Binding of Isaac: Rebirth
+= The Binding of Isaac: Rebirth
+
+Ticks every achievement in the save, so every character, item and floor they unlock is available.
+= Zaznacza wszystkie osiągnięcia w zapisie, więc odblokowywane przez nie postacie, przedmioty i piętra są dostępne.
+
+Ticks every challenge as done.
+= Zaznacza wszystkie wyzwania jako ukończone.
+
+Unlock every achievement
+= Odblokuj wszystkie osiągnięcia
+
+Mom's Heart kills
+= Pokonania Mom's Heart
+
+Pills eaten
+= Połknięte pigułki
+
+Arcades entered
+= Odwiedzone salony gier
+
+Blood donations
+= Oddania krwi
+
+Angel deals taken
+= Przyjęte dary anioła
+
+Devil deals taken
+= Przyjęte pakty z diabłem
+
+# src/game_ui/balatro.rs, src/game_ui/spire.rs
+
+Add a card
+= Dodaj kartę
+
+Add a card…
+= Dodaj kartę…
+
+Add a relic
+= Dodaj relikt
+
+Add a relic…
+= Dodaj relikt…
+
+All suits
+= Wszystkie kolory
+
+Card suit
+= Kolor karty
+
+Cards drawn each turn
+= Karty dobierane co turę
+
+Cards: {0}
+= Karty: {0}
+
+Choose…
+= Wybierz…
+
+Counter
+= Licznik
+
+Discard pile
+= Stos odrzuconych
+
+Draw pile
+= Stos dobierania
+
+In play
+= W grze
+
+Edition
+= Edycja
+
+Enhancement
+= Ulepszenie
+
+Seal
+= Pieczęć
+
+No edition
+= Bez edycji
+
+No seal
+= Bez pieczęci
+
+Set all {0} cards shown to
+= Ustaw wszystkie pokazane karty ({0}) na
+
+Sells for
+= Cena sprzedaży
+
+Stickers
+= Naklejki
+
+Eternal
+= Wieczny
+
+Perishable
+= Nietrwały
+
+Rental
+= Wynajęty
+
+Empty slot
+= Puste miejsce
+
+Energy each turn
+= Energia co turę
+
+Orb slots
+= Miejsca na kule
+
+Relics: {0}
+= Relikty: {0}
+
+Upgrade the whole deck
+= Ulepsz całą talię
+
+Upgrades every card that isn't upgraded yet. Curses and statuses stay as they are.
+= Ulepsza każdą nieulepszoną kartę. Klątwy i statusy zostają bez zmian.
+
+Every card is already upgraded.
+= Wszystkie karty są już ulepszone.
+
+Most cards take one upgrade. Searing Blow can be upgraded any number of times.
+= Większość kart można ulepszyć raz. Searing Blow można ulepszać dowolnie wiele razy.
+
+What a relic gives when you pick it up (max HP, gold, extra energy) isn't added with it. Set those yourself on the other tabs.
+= To, co relikt daje przy podniesieniu (maks. PŻ, złoto, dodatkowa energia), nie jest dodawane. Ustaw to na pozostałych kartach.
+
+The three keys unlock the Heart; Final act lets the run go on to Act 4.
+= Trzy klucze otwierają drogę do Serca; „Akt końcowy” pozwala przejść do aktu 4.
+
+Emerald key
+= Szmaragdowy klucz
+
+Ruby key
+= Rubinowy klucz
+
+Sapphire key
+= Szafirowy klucz
+
+Ascension mode
+= Tryb wzniesienia
+
+Final act
+= Akt końcowy
+
 # data/games (2025 and 2026 games)
 
 Game screen: credits, skill points, upgrade components and skills of every character
@@ -4110,9 +4296,6 @@ A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for yo
 A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.
 = Plik Slot lub Autosave w folderze SaveGames. Złom i części broni to wspólny zapas Arki; każdy członek oddziału ma własny poziom, zdrowie i punkty mutacji.
 
-A Switch save from an emulator or a dump (bf3game*.sav). Gold, play time, each character's level and experience, and the cylinder, gem and collectible amounts.
-= Zapis Switch z emulatora lub zrzutu (bf3game*.sav). Złoto, czas gry, poziom i doświadczenie każdej postaci oraz ilości cylindrów, klejnotów i przedmiotów kolekcjonerskich.
-
 A Switch system_data.bin (decrypted). Gold, tickets, hammers, snacks, SP and the spirit board item counts.
 = Plik system_data.bin ze Switcha (odszyfrowany). Złoto, bilety, młotki, przekąski, SP i liczby przedmiotów tablicy duchów.
 
@@ -4950,9 +5133,6 @@ Basement key
 Basement key door open
 = Drzwi piwnicy otwarte
 
-Basements cleared
-= Oczyszczone piwnice
-
 Bash
 = Bash
 
@@ -5401,9 +5581,6 @@ Cave
 
 Cavern of the Metal Cap
 = Jaskinia Metalowej Czapki
-
-Caves cleared
-= Ukończone jaskinie
 
 Centaurian
 = Centauriański
@@ -6150,9 +6327,6 @@ Demon level
 
 Demon points
 = Punkty demona
-
-Depths cleared
-= Ukończone głębiny
 
 Derived values (max hit points, action points, carry weight…) are stored as their own numbers: changing S.P.E.C.I.A.L. doesn't change them.
 = Wartości pochodne (maks. punkty życia, punkty akcji, udźwig…) są przechowywane jako osobne liczby: zmiana S.P.E.C.I.A.L. ich nie zmienia.
@@ -7198,9 +7372,6 @@ Gear is shown with its slot, marks and serial check; its parts need the game's i
 Gearbox damage
 = Uszkodzenie skrzyni biegów
 
-Gem crystals
-= Kryształy klejnotów
-
 Geralt of Rivia
 = Geralt z Rivii
 
@@ -7679,9 +7850,6 @@ How many of each item is in the stack, by the item's tag. The game may cut a sta
 
 How many of each item you own. The shop sells them one at a time; the save itself takes any number.
 = Ile każdego przedmiotu posiadasz. Sklep sprzedaje je pojedynczo; sam zapis przyjmuje dowolną liczbę.
-
-How many times the card was upgraded (0 = not upgraded; most cards take 1)
-= Ile razy karta została ulepszona (0 = nieulepszona; większość kart przyjmuje 1)
 
 Hub score
 = Wynik huba
@@ -8689,9 +8857,6 @@ Modifier
 
 Mods and DLC
 = Mody i DLC
-
-Mom kills
-= Zabójstwa Mom
 
 Monarch power
 = Moc monarchy
@@ -11683,9 +11848,6 @@ The save's summary lists no party.
 The size of each bar. Prayer Beads and Gourd Seeds raise them in the game.
 = Rozmiar każdego paska. Prayer Beads i Gourd Seeds zwiększają je w grze.
 
-The three keys unlock the Heart; Final act lets the run go on to Act 4. Ids must be the game's own (a wrong one can stop the run loading); removing a relic also drops its counter.
-= Trzy klucze odblokowują Serce; Ostatni akt pozwala kontynuować rozgrywkę do Aktu 4. Identyfikatory muszą pochodzić z gry (błędny może uniemożliwić wczytanie rozgrywki); usunięcie reliktu usuwa także jego licznik.
-
 The tier of each item in your loadout: 0, 1 or 2 for tiers I, II and III. A tier also has to be unlocked (next tab).
 = Poziom każdego przedmiotu w twoim wyposażeniu: 0, 1 lub 2 dla poziomów I, II i III. Poziom musi też być odblokowany (następna karta).
 
@@ -12132,9 +12294,6 @@ Item to add
 
 Up to 999 of each item.
 = Do 999 sztuk każdego przedmiotu.
-
-Upgrade count
-= Liczba ulepszeń
 
 Ups
 = Wzrosty
@@ -12601,9 +12760,6 @@ drgs.dat. Plain JSON; close the game before editing.
 e.g. Smithing
 = np. Smithing
 
-edition
-= edycja
-
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat. Zapis jest odszyfrowywany na czas edycji i szyfrowany ponownie przy zapisie. Gil sięga do 9 999 999, przedmioty i komponenty do 99. PŻ, siła i magia to własne wartości postaci, bez broni i akcesoriów.
 
@@ -12624,9 +12780,6 @@ max
 
 not met yet
 = jeszcze nie spełniono
-
-persistentgamedata1.dat (Rebirth), ab_ / abp_ (Afterbirth, Afterbirth+) or rep_ / rep+ (Repentance), in the Steam remote folder. Counters, achievements, collectibles seen and challenges; each unlock is 0 (locked) or 1 (unlocked), numbered as in the game's own lists. The checksum is written again on save.
-= persistentgamedata1.dat (Rebirth), ab_ / abp_ (Afterbirth, Afterbirth+) lub rep_ / rep+ (Repentance), w folderze remote Steam. Liczniki, osiągnięcia, zobaczone przedmioty kolekcjonerskie i wyzwania; każde odblokowanie ma wartość 0 (zablokowane) lub 1 (odblokowane), numerowane tak jak na listach samej gry. Suma kontrolna jest zapisywana ponownie przy zapisie.
 
 pg
 = pg
@@ -12661,9 +12814,6 @@ savegameN.sav in the Steam remote folder. Each of the four playable characters k
 savegameN.sav in the Steam remote folder. The save has no checksum; close the game first.
 = savegameN.sav w folderze remote Steam. Zapis nie ma sumy kontrolnej; najpierw zamknij grę.
 
-sells for
-= sprzedaje się za
-
 sr3save_NN.sr3s_pc. Cash is kept in cents; the save's checksum is rewritten.
 = sr3save_NN.sr3s_pc. Gotówka jest przechowywana w centach; suma kontrolna zapisu jest zapisywana ponownie.
 
@@ -12690,9 +12840,6 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game an
 
 {0} blueprints known
 = Znane schematy: {0}
-
-{0} cards in the deck (edit them in the Tree tab).
-= Karty w talii: {0} (edytuj je na karcie Drzewo).
 
 {0} codex entries
 = Wpisy kodeksu: {0}
@@ -16041,9 +16188,6 @@ Close the emulator first. The save is the decrypted system0.dat.
 Close the emulator first. The save is the decrypted system_data.bin.
 = Najpierw zamknij emulator. Zapisem jest odszyfrowany plik system_data.bin.
 
-Close the game first. Item names are not stored in the save, so items show by id; amounts above 99 are not allowed because the game caps stacks there.
-= Najpierw zamknij grę. Nazwy przedmiotów nie są zapisane w zapisie, więc przedmioty są wyświetlane według ID; ilości powyżej 99 są niedozwolone, ponieważ gra ogranicza tam stosy.
-
 Close the game or emulator first. Weapons, armour and key items are not edited. Item names show in English.
 = Najpierw zamknij grę lub emulator. Bronie, pancerze i przedmioty kluczowe nie są edytowane. Nazwy przedmiotów są wyświetlane po angielsku.
 
@@ -17356,9 +17500,6 @@ Change perk ranks
 Charm {0}
 = Amulet {0}
 
-Consumables, key items and cosmetics you carry; 99 at most of each.
-= Przedmioty zużywalne, przedmioty kluczowe i kosmetyki w ekwipunku; maksymalnie 99 sztuk każdego.
-
 Cycle {0}  ·  {1} duplicants  ·  Oxygen Not Included
 = Cykl {0}  ·  {1} duplikantów  ·  Oxygen Not Included
 
@@ -17415,9 +17556,6 @@ Upgrade and selling materials; 99 is the most of one the game holds.
 
 Vehicles ({0})
 = Pojazdy ({0})
-
-Weapons you own and their level (1–4); upgrading needs no materials once set here.
-= Posiadana broń i jej poziom (1–4); po ustawieniu tutaj ulepszanie nie wymaga materiałów.
 
 age {0}
 = wiek {0}
@@ -27676,9 +27814,6 @@ Game screen: Clams, each friend's level, heart and juice in Headspace and Farawa
 Game screen: DNA fragments, the pilot's records and every perk with its level and lock, from CurrentPlayerSave.sav (the unlocked perks and blueprints stay in the Tree). Checked on a public save
 = Ekran gry: fragmenty DNA, rekordy pilota i każdy perk z poziomem i blokadą, z CurrentPlayerSave.sav (odblokowane perki i plany pozostają w Drzewie). Sprawdzono na publicznym zapisie
 
-Game screen: Eden tokens, win streaks, deaths and the other counters, and every achievement, seen collectible and challenge as an unlock flag, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again. Checked on public saves of all four versions
-= Ekran gry: żetony Eden, serie zwycięstw, zgony i inne liczniki oraz każde osiągnięcie, zobaczony przedmiot kolekcjonerski i wyzwanie jako flaga odblokowania, dla Rebirth, Afterbirth, Afterbirth+ i Repentance. Suma kontrolna zapisu jest zapisywana ponownie. Sprawdzono na publicznych zapisach wszystkich czterech wersji
-
 Game screen: Ergo, level, humanity, the six stats, and every item's count. Checked on a public save
 = Ekran gry: Ergo, poziom, człowieczeństwo, sześć statystyk i liczba każdego przedmiotu. Sprawdzono na publicznym zapisie
 
@@ -28120,9 +28255,6 @@ Game screen: gold, level, experience, HP, MP, knife and clock upgrades, the seve
 Game screen: gold, level, experience, the four attributes and the attribute and passive skill points to spend, difficulty and league, from a character file. Checked on a public save
 = Ekran gry: złoto, poziom, doświadczenie, cztery atrybuty oraz punkty umiejętności atrybutów i pasywnych do wydania, poziom trudności i liga, z pliku postaci. Sprawdzono na publicznym zapisie
 
-Game screen: gold, play time, every character's level, experience and bonus experience, and the amounts of ether cylinders, gem crystals and collectibles (by id, up to the game's stack size). Checked on a public save
-= Ekran gry: złoto, czas gry, poziom, doświadczenie i doświadczenie bonusowe każdej postaci oraz ilości cylindrów eteru, kryształów klejnotów i przedmiotów kolekcjonerskich (według id, do rozmiaru stosu gry). Sprawdzono na publicznym zapisie
-
 Game screen: gold, popularity, karma, experience and the whole inventory (ingredients, crafted potions). The .pcsave is decoded to JSON and encoded again on save. Checked on a public save
 = Ekran gry: złoto, popularność, karma, doświadczenie i cały ekwipunek (składniki, wytworzone mikstury). Plik .pcsave jest dekodowany do JSON i kodowany ponownie przy zapisie. Sprawdzono na publicznym zapisie
 
@@ -28278,9 +28410,6 @@ Game screen: money, coins, Battle Points, badges and the difficulty; every Poké
 
 Game screen: money, each ranger's level, XP, hit points, attributes, skills by name and unspent points, item quantities, fame and faction reputation; unpacked (LZF) and packed again on save.
 = Ekran gry: pieniądze, poziom, XP, punkty życia, atrybuty, umiejętności według nazw i niewydane punkty każdego strażnika, ilości przedmiotów, sława i reputacja frakcji; rozpakowywane (LZF) i pakowane ponownie przy zapisie.
-
-Game screen: money, experience (with the level it gives), item and material counts, weapon levels, and Max crafting materials. Checked on a real save
-= Ekran gry: pieniądze, doświadczenie (z poziomem, który daje), liczby przedmiotów i materiałów, poziomy broni oraz Maksymalna liczba materiałów do wytwarzania. Sprawdzono na prawdziwym zapisie
 
 Game screen: money, experience and skill orbs for each of the five playable characters. The save has no checksum. Checked on a public save
 = Ekran gry: pieniądze, doświadczenie i kule umiejętności każdej z pięciu grywalnych postaci. Zapis nie ma sumy kontrolnej. Sprawdzono na publicznym zapisie
@@ -29767,9 +29896,6 @@ Close the game first (and turn off Steam cloud saves).
 
 Close the game first.
 = Najpierw zamknij grę.
-
-Close the game first. Achievements, items seen and challenges are 0 (locked) or 1 (unlocked), numbered as in the game's own lists; the checksum is written again on save.
-= Najpierw zamknij grę. Osiągnięcia, zobaczone przedmioty i wyzwania mają wartość 0 (zablokowane) lub 1 (odblokowane), numerowane jak na listach gry; suma kontrolna jest zapisywana ponownie przy zapisie.
 
 Close the game first. Cash is in cents (500000 is $5,000). The level is stored counting from 0, so 49 is the top level. Changing the level alone doesn't change the respect the game thinks you have earned, so set total respect with it. The save's checksum is rewritten.
 = Najpierw zamknij grę. Gotówka jest w centach (500000 to 5 000 $). Poziom jest przechowywany od 0, więc 49 to najwyższy poziom. Sama zmiana poziomu nie zmienia szacunku, który według gry zdobyłeś, więc ustaw razem z nim łączny szacunek. Suma kontrolna zapisu jest przepisywana.
@@ -39938,6 +40064,78 @@ Magic and abilities
 Learn all magic
 = Naucz całej magii
 
+Learn all abilities
+= Naucz wszystkich zdolności
+
+Close the game first. Weapons, gear and abilities added here still have to be equipped in the game's menu.
+= Najpierw zamknij grę. Dodaną tu broń, wyposażenie i zdolności trzeba jeszcze założyć w menu gry.
+
+Game screen: gold, Nopon Coins, ether cylinders, every character's level and experience, class ranks and unlocks, gem levels, collectibles and accessories by name, and Max crafting materials (99 each)
+= Ekran gry: złoto, monety nopon, cylindry eteru, poziom i doświadczenie każdej postaci, rangi i odblokowanie klas, poziomy klejnotów, znajdźki i akcesoria z nazwami oraz maksimum materiałów (po 99)
+
+Game screen: money, experience (with the level it gives), every item and material by name, weapons and their levels, plug-in chips, and Max crafting materials
+= Ekran gry: pieniądze, doświadczenie (z poziomem, który daje), wszystkie przedmioty i materiały z nazwami, broń i jej poziomy, chipy rozszerzeń oraz maksimum materiałów
+
+Class ranks
+= Rangi klas
+
+Nopon Coins (Silver)
+= Monety nopon (srebrne)
+
+Nopon Coins (Gold)
+= Monety nopon (złote)
+
+A Switch save from an emulator or a dump (bf3game*.sav).
+= Zapis ze Switcha z emulatora lub zrzutu (bf3game*.sav).
+
+Sets everything gem recipes use to 99, the most the game holds. Quest items are left alone.
+= Ustawia wszystko, czego używają przepisy na klejnoty, na 99, czyli maksimum w grze. Przedmioty z zadań pozostają bez zmian.
+
+Set a class at 0 to 1 to unlock it. Ranks stop at 10 until the class is ascended in the game, then at 20. Classes nobody has yet come with their hero.
+= Zmień klasę z 0 na 1, aby ją odblokować. Ranga kończy się na 10, dopóki klasa nie awansuje w grze, potem na 20. Klasy, których nikt jeszcze nie ma, przychodzą ze swoim bohaterem.
+
+Set A
+= Zestaw A
+
+Set B
+= Zestaw B
+
+Set C
+= Zestaw C
+
+Set a weapon you don't have to 1 to get it. The highest level is 4. Weapons the story hands out are listed once you have them.
+= Ustaw 1 przy broni, której nie masz, aby ją dostać. Najwyższy poziom to 4. Broń z fabuły pojawia się na liście, gdy już ją masz.
+
+Recovery items and boosts go from 0 to 99. Key items and cosmetics show once you have them.
+= Przedmioty leczące i wzmacniające mają zakres od 0 do 99. Przedmioty kluczowe i ozdobne pojawiają się, gdy już je masz.
+
+Lowest storage cost for all chips
+= Najniższy koszt pamięci wszystkich chipów
+
+Gives every chip the smallest storage cost its level can have, so more of them fit.
+= Nadaje każdemu chipowi najmniejszy koszt możliwy na jego poziomie, dzięki czemu zmieści się ich więcej.
+
+{0} of {1} chips
+= {0} z {1} chipów
+
+Add a chip
+= Dodaj chip
+
+Chip
+= Chip
+
+Storage cost
+= Koszt pamięci
+
+Installed in
+= Zainstalowany w
+
+Plug-in chips
+= Chipy rozszerzeń
+
+Levels go from 0 to 8. An installed chip can only grow into room the set already uses, so take it out in the game first.
+= Poziomy są od 0 do 8. Zainstalowany chip może urosnąć tylko w miejscu, które zestaw już zajmuje, więc najpierw wyjmij go w grze.
+
 Action
 = Akcja
 
@@ -40484,9 +40682,6 @@ Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ 
 
 Game screen: gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and the count of each usable item, food and synthesis material by name. Checked on public saves
 = Ekran gry: gald (także na liście zapisów), poziom, doświadczenie, PŻ, PT i statystyki bazowe wszystkich dziewięciu postaci oraz liczba każdego przedmiotu użytkowego, jedzenia i materiału do syntezy według nazwy. Sprawdzono na publicznych zapisach
-
-Munny, level and experience, each character's HP, MP and boosts, synthesis materials, the items already in the inventory and the consumables (which can be added). Munny earned is moved with munny so the two totals still agree.
-= Munny, poziom i doświadczenie, PŻ, PM i wzmocnienia każdej postaci, materiały do syntezy, przedmioty już w ekwipunku i przedmioty zużywalne (które można dodać). Zdobyte munny przesuwa się razem z munny, aby obie sumy się zgadzały.
 
 TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and how many of each usable item, food and synthesis material the party carries (0 to 99; an item set from 0 is added). Without the Grade Shop's Max 99 Items bonus the game holds only 15 of a usable item or food.
 = TLSaveData0_NN w folderze remote Steama. Gald (także na liście zapisów), poziom, doświadczenie, PŻ, PT i statystyki bazowe wszystkich dziewięciu postaci oraz ile każdego przedmiotu użytkowego, jedzenia i materiału do syntezy niesie drużyna (0–99; przedmiot ustawiony od 0 zostaje dodany). Bez premii „Maks. 99 przedmiotów” ze sklepu Grade gra trzyma tylko 15 sztuk przedmiotu użytkowego lub jedzenia.
@@ -41658,6 +41853,178 @@ Genderless
 Alolan
 = Alola
 
+# file notes, value warnings, read-only reasons
+A level above what the game expects can crash it or lock content. The allowed range shown is what the save file can hold, not what the game accepts.
+= Poziom wyższy, niż przewiduje gra, może ją zawiesić albo zablokować zawartość. Pokazany zakres to to, co mieści plik, a nie to, co przyjmuje gra.
+
+A play-time counter the game uses for display and some achievements. Odd values can confuse its save list or achievement checks.
+= Licznik czasu gry używany do wyświetlania i niektórych osiągnięć. Dziwne wartości mogą pomieszać listę zapisów lub sprawdzanie osiągnięć.
+
+An account id. If it doesn't match the account that opens the save, the game may refuse to load it or ignore it (the Steam account switch tool moves a save between accounts).
+= Identyfikator konta. Jeśli nie pasuje do konta otwierającego zapis, gra może odmówić jego wczytania lub go zignorować (narzędzie zmiany konta Steam przenosi zapis między kontami).
+
+Baldur's Gate 3: ability scores, hit points, gold and stack sizes of what each companion carries, from the save's entity store.
+= Baldur's Gate 3: wartości cech, punkty życia, złoto i wielkości stosów tego, co niesie każdy towarzysz, z magazynu encji zapisu.
+
+Baldur's Gate 3: gold and stack sizes of what each companion carries, and the story's flags by name. A flag changed here is also changed in the story script's own list when the save is written.
+= Baldur's Gate 3: złoto i wielkości stosów tego, co niesie każdy towarzysz, oraz flagi fabuły według nazw. Flaga zmieniona tutaj jest przy zapisie zmieniana także na liście skryptu fabuły.
+
+Baldur's Gate 3: the party summary is shown read-only.
+= Baldur's Gate 3: podsumowanie drużyny jest tylko do odczytu.
+
+Big sections show their first few thousand values; your own country is shown in full.
+= Duże sekcje pokazują pierwsze kilka tysięcy wartości; Twój własny kraj jest pokazany w całości.
+
+Binary (ironman) save: values are changed in place and the file stays a binary save. The game is likely to notice the edit and stop awarding achievements for this campaign.
+= Binarny zapis (ironman): wartości są zmieniane w miejscu, a plik pozostaje binarny. Gra prawdopodobnie zauważy zmianę i przestanie przyznawać osiągnięcia w tej kampanii.
+
+Block checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. This works on saves you extract from your console (Checkpoint, JKSM) or from Citra-family emulators; Sun/Moon and Ultra Sun/Moon saves written back to a real 3DS may also need the game's signature block redone, which is only needed on hardware.
+= Sumy kontrolne bloków są poprawiane automatycznie. Zmiana poziomu Pokémona ustawia też jego doświadczenie i statystyki. Działa z zapisami wyciągniętymi z konsoli (Checkpoint, JKSM) lub z emulatorów rodziny Citra; zapisy Sun/Moon i Ultra Sun/Moon wgrane z powrotem na prawdziwego 3DS-a mogą też wymagać odtworzenia bloku podpisu, co jest potrzebne tylko na konsoli.
+
+Characters above the game's level cap, or with impossible XP, can fail to load or be rejected in online co-op.
+= Postacie powyżej limitu poziomu gry lub z niemożliwym PD mogą się nie wczytać albo zostać odrzucone w kooperacji online.
+
+Deltarune save: each value is one line of the file. The load menu shows what dr.ini (in the same folder) says; the game reads this file when you continue.
+= Zapis Deltarune: każda wartość to linia pliku. Menu wczytywania pokazuje to, co mówi dr.ini (w tym samym folderze); gra czyta ten plik, gdy kontynuujesz.
+
+Edited stats or items can get an account banned if you play online. Edit offline saves only, and play offline (without Easy Anti-Cheat) afterwards.
+= Zmienione statystyki lub przedmioty mogą skończyć się banem konta, jeśli grasz online. Edytuj tylko zapisy offline i graj potem offline (bez Easy Anti-Cheat).
+
+Edited stats or items can get an account banned if you play online. Edit offline saves only.
+= Zmienione statystyki lub przedmioty mogą skończyć się banem konta, jeśli grasz online. Edytuj tylko zapisy offline.
+
+Experience and level are linked in most games. If you change one, change the other to match, or the game may recalculate it or show a mismatch.
+= W większości gier doświadczenie i poziom są powiązane. Zmieniając jedno, dopasuj drugie, inaczej gra może je przeliczyć lub pokazać niezgodność.
+
+Fable save: unpacked for you, with its checksum made again when you save.
+= Zapis Fable: rozpakowany dla ciebie, suma kontrolna jest tworzona od nowa przy zapisie.
+
+Field names come from your token file ({0} names).
+= Nazwy pól pochodzą z twojego pliku tokenów (nazw: {0}).
+
+Geralt's crowns, level, and unspent skill points and experience, and the story's facts by quest (the choices made, who lived, who was helped). The game works out the level from the experience, so raise both together. Turning a fact off sets it to 0: scenes that only check whether a fact was ever recorded still see it.
+= Korony, poziom, niewydane punkty umiejętności i doświadczenie Geralta oraz fakty fabularne według zadań (dokonane wybory, kto przeżył, komu pomożono). Gra wylicza poziom z doświadczenia, więc podnoś je razem. Wyłączenie faktu ustawia 0: sceny sprawdzające tylko, czy kiedykolwiek go zapisano, nadal go widzą.
+
+Geralt's crowns, level, and unspent skill points and experience. The game works out the level from the experience, so raise both together.
+= Korony, poziom, niewydane punkty umiejętności i doświadczenie Geralta. Gra wylicza poziom z doświadczenia, więc podnoś je razem.
+
+Its checksum ({0}) is written again on save.
+= Jego suma kontrolna ({0}) jest zapisywana od nowa przy zapisie.
+
+Its inventory has version {0}; only 101 to 110 are known, so it's shown read-only.
+= Ekwipunek ma wersję {0}; znane są tylko wersje od 101 do 110, więc jest tylko do odczytu.
+
+Its player data has version {0}; only 24 to 34 are known, so it's shown read-only.
+= Dane gracza mają wersję {0}; znane są tylko wersje od 24 do 34, więc są tylko do odczytu.
+
+JC Denton from the map he was on when the game was saved. Values the game left out (full health, untrained skills, level-1 augmentations) aren't in the file, so they can't be changed here.
+= JC Denton z mapy, na której był w chwili zapisu. Wartości pominięte przez grę (pełne zdrowie, niewyszkolone umiejętności, augmentacje poziomu 1) nie są w pliku, więc nie można ich tu zmienić.
+
+Large tables: only the first {0} rows of each table are shown.
+= Duże tabele: z każdej pokazane jest tylko pierwsze {0} wierszy.
+
+Only the start of this save could be read ({0}); what's shown can still be edited.
+= Udało się odczytać tylko początek tego zapisu ({0}); to, co widać, nadal można edytować.
+
+Opened with your template {0}: the values it names, changed in place.
+= Otwarto z twoim szablonem {0}: wartości w nim nazwane są zmieniane w miejscu.
+
+PlayerPrefs written back to the registry.
+= PlayerPrefs zapisane z powrotem do rejestru.
+
+Read-only: this looks like a checksum or signature. The editor recalculates it when you save, so it can't be typed in
+= Tylko do odczytu: to wygląda na sumę kontrolną lub podpis. Edytor przelicza ją przy zapisie, więc nie można jej wpisać
+
+Read-only: this looks like a size, count or position the file uses to find its other data. It follows from the rest of the save and is kept in step automatically
+= Tylko do odczytu: to wygląda na rozmiar, liczbę lub pozycję, dzięki którym plik znajduje pozostałe dane. Wynika z reszty zapisu i jest aktualizowane automatycznie
+
+Read-only: this looks like a timestamp or play-time counter the game manages itself
+= Tylko do odczytu: to wygląda na znacznik czasu lub licznik czasu gry, którym zarządza sama gra
+
+Read-only: this looks like part of the file's header. Changing it could make the game refuse the save
+= Tylko do odczytu: to wygląda na część nagłówka pliku. Zmiana mogłaby sprawić, że gra odrzuci zapis
+
+Read-only: this {0} value isn't stored in a form the editor can safely rewrite
+= Tylko do odczytu: ta wartość {0} nie jest zapisana w formie, którą edytor mógłby bezpiecznie nadpisać
+
+Resident Evil 5 save: decrypted for you, with its checksum made again when you save.
+= Zapis Resident Evil 5: odszyfrowany dla ciebie, suma kontrolna jest tworzona od nowa przy zapisie.
+
+Saved the .reg file; import it on Windows (double-click it) to put the values in the registry.
+= Zapisano plik .reg; zaimportuj go w Windows (dwukliknij), aby wpisać wartości do rejestru.
+
+Shepard, resources and the squad are shown; the save's checksum is updated when you save.
+= Pokazani są Shepard, zasoby i oddział; suma kontrolna zapisu jest aktualizowana przy zapisie.
+
+Shepard, resources, inventory and the squad are shown; the save is packed again and its checksum updated when you save.
+= Pokazani są Shepard, zasoby, ekwipunek i oddział; przy zapisie plik jest ponownie pakowany, a suma kontrolna aktualizowana.
+
+Stellaris leaders go from level 1 to 10, so the editor keeps a leader's level in that range.
+= Przywódcy w Stellaris mają poziomy od 1 do 10, więc edytor trzyma poziom w tym zakresie.
+
+Story progress. Setting it out of order can skip, repeat or break quests; keep a backup of the save you started from (the editor makes one automatically).
+= Postęp fabuły. Ustawienie go poza kolejnością może pominąć, powtórzyć lub zepsuć zadania; zachowaj kopię początkowego zapisu (edytor tworzy ją automatycznie).
+
+The game doesn't publish its field names, so most fields show as numbers (0x…); the Values tab lists them all, with your own country in full. If you have a token file for this game, put it in a "tokens" folder next to the program as {0}.txt and every name it lists is shown.
+= Gra nie publikuje nazw pól, więc większość pól jest pokazana jako liczby (0x…); karta Wartości wymienia je wszystkie, a twój kraj w całości. Jeśli masz plik tokenów do tej gry, umieść go w folderze "tokens" obok programu jako {0}.txt, a wszystkie nazwy z niego zostaną pokazane.
+
+The game reads this to decide how to load the save. A wrong value can make it refuse the save or convert it.
+= Gra czyta to, aby zdecydować, jak wczytać zapis. Błędna wartość może sprawić, że go odrzuci lub przekonwertuje.
+
+The inventory could be read in more than one way, so its counts are shown but can't be changed.
+= Ekwipunek dało się odczytać na więcej niż jeden sposób, więc liczby są pokazane, ale nie można ich zmienić.
+
+The save's seal is rebuilt automatically. Changing a Pokémon's level also sets its experience and stats. Use the `main` file from your console (JKSV, Checkpoint) or from an emulator. Only items you already own are listed in the Scarlet / Violet bag.
+= Pieczęć zapisu jest odtwarzana automatycznie. Zmiana poziomu Pokémona ustawia też jego doświadczenie i statystyki. Użyj pliku `main` z konsoli (JKSV, Checkpoint) lub z emulatora. W torbie Scarlet / Violet widać tylko przedmioty, które już masz.
+
+The world seed only matters for terrain the game hasn't made yet. Changing it won't redo explored areas, so new areas may not line up with them.
+= Ziarno świata ma znaczenie tylko dla terenu, którego gra jeszcze nie stworzyła. Jego zmiana nie przebuduje zbadanych obszarów, więc nowe mogą do nich nie pasować.
+
+This character has no player data yet (never entered a world), so there's nothing to edit.
+= Ta postać nie ma jeszcze danych gracza (nigdy nie weszła do świata), więc nie ma czego edytować.
+
+This character is from an old Valheim (profile version {0}); only versions 33 to 47 are supported, so it's shown read-only.
+= Ta postać pochodzi ze starego Valheima (wersja profilu {0}); obsługiwane są tylko wersje od 33 do 47, więc jest tylko do odczytu.
+
+This character was saved by a newer Valheim (profile version {0}). Only versions 33 to 47 are known, so it's shown read-only rather than risk a guessed layout.
+= Ta postać została zapisana przez nowszego Valheima (wersja profilu {0}). Znane są tylko wersje od 33 do 47, więc jest tylko do odczytu, żeby nie zgadywać układu.
+
+This character's layout wasn't recognised ({0}), so it's shown read-only.
+= Nie rozpoznano układu tej postaci ({0}), więc jest tylko do odczytu.
+
+This is the save's SaveInfo.dxs (description, date and current map). JC Denton is in {0} in the same folder: open that file to edit him.
+= To SaveInfo.dxs tego zapisu (opis, data i bieżąca mapa). JC Denton jest w {0} w tym samym folderze: otwórz tamten plik, aby go edytować.
+
+This map file only holds the copy of JC Denton from when he last left this map; the game loads him from the map named in the folder's SaveInfo.dxs. Open that map's .dxs file to edit him.
+= Ten plik mapy zawiera tylko kopię JC Dentona z chwili, gdy ostatnio opuścił tę mapę; gra wczytuje go z mapy wskazanej w SaveInfo.dxs folderu. Otwórz plik .dxs tamtej mapy, aby go edytować.
+
+Undertale save: each value is one line of the file. The load menu shows what undertale.ini (in the same folder) says; the game reads this file when you continue. Current HP isn't saved (the game refills it on load).
+= Zapis Undertale: każda wartość to linia pliku. Menu wczytywania pokazuje to, co mówi undertale.ini (w tym samym folderze); gra czyta ten plik, gdy kontynuujesz. Bieżące PŻ nie są zapisywane (gra uzupełnia je przy wczytaniu).
+
+Unlocking everything at once can skip content you later find missing, and some games tie platform achievements to these flags.
+= Odblokowanie wszystkiego naraz może pominąć zawartość, której potem zabraknie, a niektóre gry wiążą osiągnięcia platformy z tymi flagami.
+
+Vampire Survivors save ({0} build): the checksum is worked out again when you save. The game reads the copy in Steam\\userdata\\<account>\\1794680\\remote; close the game (and let Steam Cloud finish) before editing.
+= Zapis Vampire Survivors (wersja {0}): suma kontrolna jest przeliczana przy zapisie. Gra czyta kopię w Steam\\userdata\\<account>\\1794680\\remote; przed edycją zamknij grę (i poczekaj, aż Steam Cloud skończy).
+
+Very large amounts can overflow the game's own limit and wrap around to a negative number. Stay under the game's in-game cap (often 999,999,999) to be safe.
+= Bardzo duże wartości mogą przekroczyć limit gry i zmienić się w liczbę ujemną. Dla bezpieczeństwa trzymaj się poniżej pułapu gry (często 999 999 999).
+
+{0} character from SAVE.DAT. Hit points, level, experience, skill points, S.P.E.C.I.A.L., skills, kills and inventory counts are changed in place.
+= Postać {0} z SAVE.DAT. Punkty życia, poziom, doświadczenie, punkty umiejętności, S.P.E.C.I.A.L., umiejętności, zabójstwa i liczby w ekwipunku są zmieniane w miejscu.
+
+Anno 1800 save: the game data is unpacked to read your coins and packed again when you save, which takes a few seconds on a large save.
+= Zapis Anno 1800: dane gry są rozpakowywane, aby odczytać monety, i pakowane ponownie przy zapisie, co przy dużym zapisie trwa kilka sekund.
+
+Only the inventory amounts are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
+= Pokazane są tylko liczby w ekwipunku; reszta zapisu pozostaje bez zmian. Maksimum -1 oznacza, że gra nie ustawia limitu.
+
+Only the Ark's resources and the Techpriests' levels are shown; the rest of Meta.sav is kept exactly as it was. SaveState.sav (the game's checksum of this file) is updated when you save.
+= Pokazane są tylko zasoby Arki i poziomy technokapłanów; reszta Meta.sav pozostaje bez zmian. SaveState.sav (suma kontrolna tego pliku) jest aktualizowany przy zapisie.
+
+This looks like a DOOM Eternal save, but no Steam account on this computer opens it. Keep the file's own name and open it from its folder (Steam\\userdata\\<account>\\782330\\remote), or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= To wygląda na zapis DOOM Eternal, ale żadne konto Steam na tym komputerze go nie otwiera. Zachowaj nazwę pliku i otwórz go z jego folderu (Steam\\userdata\\<account>\\782330\\remote) albo wpisz swój Steam ID (17 cyfr) w Narzędzia › Odszyfruj za pomocą hasła.
+
 # RPG Maker and Ren'Py
 
 (no name)
@@ -41788,3 +42155,4 @@ Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unit
 
 Ren'Py persistent data
 = Wspólne dane Ren'Py
+
