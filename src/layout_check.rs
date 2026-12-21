@@ -361,6 +361,8 @@ pub(crate) fn samples() -> Vec<(Vec<u8>, &'static str)> {
         (nwn::tests::save(), "savegame.sav"),
         (darkest::tests::estate(), "persist.estate.json"),
         (marshal::tests::essentials_sample(), "Game.rxdata"),
+        (marshal::tests::xp_sample(), "Save1.rxdata"),
+        (lcf::tests::sample(), "Save01.lsd"),
         (me1::tests::sample(), "save.MassEffectSave"),
         (pdxbin::tests::eu4(), "save.eu4"),
         (ds2::tests::data(), "checkpoint.dat"),

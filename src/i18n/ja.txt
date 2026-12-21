@@ -3507,9 +3507,6 @@ ADF
 ADR classes (bitmask 0–63)
 = ADRクラス（ビットマスク 0–63）
 
-AGI +
-= AGI +
-
 AGL
 = AGL
 
@@ -4055,9 +4052,6 @@ Armies
 
 Armorer
 = 防具職人
-
-Armour (by database number)
-= 防具(データベース番号別)
 
 Army
 = 軍隊
@@ -5351,9 +5345,6 @@ DEF
 DEX
 = DEX
 
-DEX +
-= DEX +
-
 DF (accessory)
 = DF (accessory)
 
@@ -5944,9 +5935,6 @@ Evasion
 
 Eve
 = イヴ
-
-Every actor (copied in when someone joins the party)
-= すべてのアクター（誰かがパーティーに加わるとコピーされます）
 
 Every ammo SDU to the highest black market level.
 = すべての弾薬SDUを闇市場の最高レベルに。
@@ -7164,9 +7152,6 @@ I
 I understand, let me edit
 = 了解しました。編集します
 
-INT +
-= INT +
-
 Ice Arrow
 = 氷の矢
 
@@ -7397,9 +7382,6 @@ Item Switch
 
 Item stacks
 = アイテムスタック
-
-Items (by database number)
-= アイテム(データベース番号別)
 
 Items (ids)
 = アイテム(ID)
@@ -7923,9 +7905,6 @@ Max EP
 Max GMP
 = 最大GMP
 
-Max HP +
-= 最大HP +
-
 Max HP includes bonuses; base HP is before them.
 = 最大HPにはボーナスが含まれます。基本HPはボーナス適用前の値です。
 
@@ -7946,9 +7925,6 @@ Max RP
 
 Max SP
 = 最大SP
-
-Max SP +
-= 最大SP +
 
 Max Syrup Jar
 = 最大シロップ瓶
@@ -8246,9 +8222,6 @@ Money earned in total
 
 Money invested with the banker
 = 銀行家に投資した金額
-
-Money is counted in silver (100 = 1 gold, with copper as the decimals); technology points (red, green and blue) are in the Tree under _res_v
-= 所持金は銀貨単位で数えます(100=金貨1枚、銅貨は小数部)。技術ポイント(赤・緑・青)はツリーの_res_v内にあります。
 
 Money shown on screen
 = 画面に表示される金額
@@ -8804,9 +8777,6 @@ Parry
 
 Party (read-only)
 = パーティ（読み取り専用）
-
-Party (what the menu and battles use)
-= パーティ（メニューと戦闘で使用）
 
 Party and records
 = パーティと記録
@@ -9644,9 +9614,6 @@ SP
 STR
 = STR
 
-STR +
-= STR +
-
 Sacrifices
 = 生贄
 
@@ -9733,9 +9700,6 @@ SaveGame00.sav / SaveGameNN.sav. The zlib-packed actor records are opened and pa
 
 SaveGameData0.sav (the SAVE header and zlib packing are handled). pg, difficulty, each party member's level, experience, HP, MP and special ability points, and the item counts.
 = SaveGameData0.sav(SAVEヘッダーとzlib圧縮に対応)。pg、難易度、各パーティメンバーのレベル、経験値、HP、MP、特殊能力ポイント、アイテム所持数。
-
-SaveN.rxdata. Items, weapons and armour are listed by their number in the game's database (Data/Items.rxdata), with how many you carry. HP and SP above the maximum are cut back by the game. The save keeps the party and every actor as separate copies, so change a party member in both tables.
-= SaveN.rxdata。アイテム、武器、防具は、ゲームのデータベース(Data/Items.rxdata)内の番号と所持数で一覧表示されます。最大値を超えるHPとSPはゲーム側で切り詰められます。セーブにはパーティと各アクターが別々のコピーとして保存されているため、パーティメンバーは両方の表で変更してください。
 
 Save_N_v10.as in the game's save folder (the game's own packing is opened and closed for you; the character file player.dat is shown). The party and the money are here; other entries are the levels. Rubles are the Money item in the player's inventory.
 = ゲームのセーブフォルダ内のSave_N_v10.as(ゲーム独自の圧縮は自動で展開・再圧縮され、キャラクターファイルplayer.datが表示されます)。パーティとお金はここにあり、その他の項目はレベルです。ルーブルはプレイヤーのインベントリにあるMoneyアイテムです。
@@ -10108,9 +10072,6 @@ Skill levels
 
 Skill levels go from 0 to 100.
 = スキルレベルは0～100です。
-
-Skill names are in the game's data files; the numbers are their ids.
-= スキル名はゲームのデータファイルにあり、数字はそのIDです。
 
 Skill of Wolf
 = Skill of Wolf
@@ -12013,9 +11974,6 @@ Weapon: Parasite Gun
 
 Weapon: Trebuchaxe
 = 武器：Trebuchaxe
-
-Weapons (by database number)
-= 武器（データベース番号順）
 
 Weapons and armor (ids per party member)
 = 武器と防具（パーティメンバーごとのID）
@@ -17231,9 +17189,6 @@ Change perk ranks
 Charm {0}
 = お守り {0}
 
-Class {0}. The game works the level out from EXP the next time EXP changes, so raise both: the EXP a level needs depends on the class's curve in the game's data.
-= クラス {0}。レベルは次に EXP が変化したときにゲームが EXP から算出するため、両方を上げてください。レベルに必要な EXP はゲームデータ内のクラスのカーブによって決まります。
-
 Consumables, key items and cosmetics you carry; 99 at most of each.
 = 所持している消耗品、キーアイテム、コスメ。各99個まで。
 
@@ -17344,9 +17299,6 @@ saved {0}
 
 {0} blind next
 = 次のブラインド：{0}
-
-{0} carried ({1})
-= 所持{0}（{1}）
 
 {0} cinematics seen
 = 視聴済みシネマティック {0} 件
@@ -17734,6 +17686,9 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = (empty) を選ぶと、ここで追加したものを削除できます。装備中のものやクイック枠のものは入れ替えられず、武器のレベルは上限の範囲内に収まります。
+
+Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
+= (empty) を選ぶとアイテムを削除できます。装備中のものやクイック枠のものはそのまま残り、大事なものは削除できず、武器のレベルは上限の範囲内に収まります。
 
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = 各Djinniを誰が持つか（セット中、待機中、または誰も持たない）を選びます。クラスとPsynergyは、次にDjinnメニューでDjinnを変更したときに、セット中のDjinnから決まります。ロード後はDjinnメニューを開いて、どれか一つを設定し直してください。ストーリーで手に入るDjinnは世界上では入手済みにならず、ゲームが再び入手の機会を出すことがあります。
@@ -27191,9 +27146,6 @@ none found
 {0} found
 = {0} 件
 
-{0} has no System.json — pick the game's data folder.
-= {0} に System.json がありません — ゲームのデータフォルダーを選んでください。
-
 {0} has no names to import: {1}.
 = {0} にはインポートできる名前がありません：{1}。
 
@@ -28027,9 +27979,6 @@ Game screen: gold, rubies, hero souls, ancient souls, zones reached, multipliers
 
 Game screen: gold, runs, wins, streaks and play time. The JSON held inside the save's strings is opened and written back as strings. Checked on a public sample save
 = ゲーム画面: ゴールド、ラン回数、勝利数、連勝数、プレイ時間。セーブの文字列に含まれる JSON は開き、文字列として書き戻します。公開サンプルのセーブで確認済みですが
-
-Game screen: gold, steps, the party and every actor (level, EXP, HP, SP and stat bonuses) and the items, weapons and armour you carry, by database number. Checked on public To the Moon saves
-= ゲーム画面: ゴールド、歩数、パーティとすべてのアクター (レベル、EXP、HP、SP、ステータスボーナス)、所持しているアイテム、武器、防具 (データベース番号別)。公開されている To the Moon のセーブで確認済み
 
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save. Checked on a public save
 = ゲーム画面: ゴールド、道場のストック EXP、共有スキルポイント、ストックされた武器熟練度、城の木材、鉱物、布。Steam アカウント番号で復号して開き、保存時に再び暗号化します。公開セーブで確認済みですが
@@ -28985,8 +28934,8 @@ Games:
 Game engines:
 = ゲームエンジン：
 
-Ren'Py · RPG Maker MV/MZ/XP/VX/VX Ace · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
-= Ren'Py · RPG Maker MV/MZ/XP/VX/VX Ace · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot（store_var、暗号化） · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+= Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot（store_var、暗号化） · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
 
 Data formats:
 = データ形式：
@@ -29293,9 +29242,6 @@ Saving stopped unexpectedly. Your changes are still here but not saved. Save aga
 
 Search
 = 検索
-
-Select the game's data folder (it contains System.json)
-= ゲームのデータフォルダーを選択（System.json が入っています）
 
 Set {0} to {1}
 = {0} を {1} に設定しました
@@ -39453,8 +39399,8 @@ Storehouse
 Other gear
 = その他の装備
 
-Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited.
-= アイテム、大事なもの、保管庫に所持品（アイテム、素材、鍵）が並びます。アイテムやその個数（999まで）を変更するか、末尾の空きスロットにアイテムを選んで追加できます。武器、防具、タリスマン、戦灰は数えるだけで、編集はできません。
+Items, Key items and Storage list your goods; weapons, armor, talismans and Ashes of War have lists of their own. Change an item or its quantity, or pick an item for one of the empty slots at the end to add it. A quantity stops at the most the game lets you carry or store.
+= アイテム、大事なもの、保管庫に所持品が並びます。武器、防具、タリスマン、戦灰にはそれぞれの一覧があります。アイテムやその個数を変更するか、末尾の空きスロットにアイテムを選んで追加できます。個数は、ゲームで所持または保管できる上限までです。
 
 Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
 = レベルは能力値から、HP・FP・スタミナはゲームの読み込み時にそれらから計算されます。ゲーム内でセーブするまで、ロード画面には古いレベルが表示されます。保存する前にゲームを閉じてください。別のキャラクタースロットを選ぶには ツール › このアーカイブ内の別のファイルを開く を使います。
@@ -40623,6 +40569,175 @@ Learn
 Learn ability
 = アビリティを習得
 
+# src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
+
+Flask of Crimson Tears charges
+= 緋雫の聖杯瓶の回数
+
+Flask of Cerulean Tears charges
+= 青雫の聖杯瓶の回数
+
+Flask upgrade level
+= 聖杯瓶の強化値
+
+Wondrous Physick, first tear
+= 霊薬の聖杯瓶、1つ目の雫
+
+Wondrous Physick, second tear
+= 霊薬の聖杯瓶、2つ目の雫
+
+Great Rune
+= 大ルーン
+
+Talisman Pouches
+= タリスマンポーチ
+
+Flasks and Great Rune
+= 聖杯瓶と大ルーン
+
+The two flasks share up to 14 charges and go up to +12.
+= 2つの聖杯瓶は合わせて14回まで、強化値は+12までです。
+
+Crystal Tears and Great Runes are picked from the ones you carry. A Great Rune shows here once it's restored at its Divine Tower, and its effect starts when you use a Rune Arc in the game.
+= 結晶雫と大ルーンは、持っているものから選びます。大ルーンは神授塔で力を取り戻すとここに表示され、ゲーム内でルーンの弧を使うと効果が始まります。
+
+Each Talisman Pouch opens one more talisman slot, up to three.
+= タリスマンポーチ1つにつきタリスマンの枠が1つ増え、最大3つまでです。
+
+Bell bearings
+= 鈴玉
+
+Hand in every bell bearing
+= すべての鈴玉を渡す
+
+A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
+= チェックした鈴玉は、円卓の双子の老婆に渡したことになり、その品物が売られます。まだ持っている鈴玉はアイテムに残ります。
+
+Ash of War
+= 戦灰
+
+# src/game_ui/crafting.rs (Elden Ring: Shadow of the Erdtree materials)
+
+Beast Horn
+= Beast Horn
+
+Black Pyrefly
+= Black Pyrefly
+
+Blessed Bone Shard
+= Blessed Bone Shard
+
+Congealed Putrescence
+= Congealed Putrescence
+
+Deep-Purple Lily
+= Deep-Purple Lily
+
+Dewgem
+= Dewgem
+
+Dragon's Calorbloom
+= Dragon's Calorbloom
+
+Ember of Messmer
+= Ember of Messmer
+
+Empyrean-Blood Burgeon
+= Empyrean-Blood Burgeon
+
+Finger Mimic
+= Finger Mimic
+
+Fly Mold
+= Fly Mold
+
+Frozen Maggot
+= Frozen Maggot
+
+Furnace Visage
+= Furnace Visage
+
+Gas Stone
+= Gas Stone
+
+Ghostflame Bloom
+= Ghostflame Bloom
+
+Glintslab Firefly
+= Glintslab Firefly
+
+Grave Cricket
+= Grave Cricket
+
+Grave Keeper's Brainpan
+= Grave Keeper's Brainpan
+
+Horn-Strewn Excrement
+= Horn-Strewn Excrement
+
+Knot Resin
+= Knot Resin
+
+Nailstone
+= Nailstone
+
+Nectarblood Burgeon
+= Nectarblood Burgeon
+
+Pearlescent Scale
+= Pearlescent Scale
+
+Rada Fruit
+= Rada Fruit
+
+Rauh Burrow
+= Rauh Burrow
+
+Red Fulgurbloom
+= Red Fulgurbloom
+
+Redflesh Mushroom
+= Redflesh Mushroom
+
+Roundrock
+= Roundrock
+
+Sanguine Amaryllis
+= Sanguine Amaryllis
+
+Scarlet Bud
+= Scarlet Bud
+
+Scorpion Liver
+= Scorpion Liver
+
+Shadow Sunflower
+= Shadow Sunflower
+
+Sharp Gravel Stone
+= Sharp Gravel Stone
+
+Spirit Calculus
+= Spirit Calculus
+
+Spiritgrave Stone
+= Spiritgrave Stone
+
+Swollen Grape
+= Swollen Grape
+
+Toxic Mossling
+= Toxic Mossling
+
+Whiteflesh Mushroom
+= Whiteflesh Mushroom
+
+Winter-Lantern Fly
+= Winter-Lantern Fly
+
+Yellow Fulgurbloom
+= Yellow Fulgurbloom
+
 Add an enchantment
 = エンチャントを追加
 
@@ -40800,6 +40915,29 @@ Phone numbers
 Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
 = ゲーム画面：チャプター1〜5のパーティーの能力値・装備・呪文、ダークワールドのアイテム・大事なもの・武器・防具・倉庫を名前で表示し、ダークドルとライトワールドも編集できます。ファイルの全行を編集できます。
 
+Money is counted in silver (100 = 1 gold, with copper as the decimals). Items are listed by the game's own ids.
+= 所持金は銀貨で数えます（100で金貨1枚、小数部分が銅貨）。アイテムはゲーム内部のIDで表示します。
+
+Red points
+= 赤ポイント
+
+Green points
+= 緑ポイント
+
+Blue points
+= 青ポイント
+
+Tools and gear
+= 道具と装備
+
+Keeper
+= 墓守
+This save ({0} MB) is too big to open as a tree in the browser version, so it is shown as hex. Use the desktop app for this one, or use Value search.
+= このセーブ（{0} MB）は大きすぎてブラウザー版ではツリーとして開けないため、16進数で表示しています。デスクトップ版のアプリで開くか、値の検索を使ってください。
+
+it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
+= ブラウザー版で開くには大きすぎます（{0} MB、上限は {1} MB）。デスクトップ版のアプリで開いてください。
+
 # src/game_ui/rpgmaker.rs
 
 (no name)
@@ -40885,3 +41023,17 @@ name, number or value
 
 {0}, event {1}, switch {2}
 = {0}、イベント{1}、スイッチ{2}
+
+# src/rpgmaker.rs
+
+Battles fought
+= 戦闘回数
+
+Battles escaped
+= 逃走回数
+
+Battles lost
+= 敗北回数
+
+Inside each game's folder, beside RPG_RT.exe
+= 各ゲームのフォルダー内、RPG_RT.exe と同じ場所

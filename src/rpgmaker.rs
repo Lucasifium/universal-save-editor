@@ -7,6 +7,7 @@
 //! * 2000 and 2003: `RPG_RT.ldb` and `RPG_RT.lmt`
 
 use crate::fmt::lcf;
+use crate::i18n::tx;
 use serde_json::Value;
 use std::collections::BTreeMap;
 use std::path::{Path, PathBuf};
@@ -84,7 +85,7 @@ pub enum Field {
 }
 
 /// The eight stats an actor's bonuses go to, in the engine's order.
-const PARAMS: [&str; 8] = ["Max HP", "Max MP", "Attack", "Defense", "M. Attack", "M. Defense", "Agility", "Luck"];
+const PARAMS: [&str; 8] = ["Max HP", "Max MP", "Attack", "Defense", tx("M. Attack"), tx("M. Defense"), "Agility", "Luck"];
 
 impl Layout {
     pub fn field(&self, root: &Value, base: &str, f: Field) -> String {
@@ -271,7 +272,7 @@ fn mv(root: &Value) -> Option<Layout> {
         variables: list(root, "/variables/_data"),
         switches: list(root, "/switches/_data"),
         self_switches: some("/selfSwitches/_data"),
-        counters: counters(root, &[("Times saved", "/system/_saveCount"), ("Battles fought", "/system/_battleCount"), ("Battles won", "/system/_winCount"), ("Battles escaped", "/system/_escapeCount")]),
+        counters: counters(root, &[("Times saved", "/system/_saveCount"), (tx("Battles fought"), "/system/_battleCount"), ("Battles won", "/system/_winCount"), (tx("Battles escaped"), "/system/_escapeCount")]),
     })
 }
 
@@ -308,7 +309,7 @@ fn lcf_layout(root: &Value) -> Option<Layout> {
         variables: Some(format!("/{}", lcf::VARIABLES)),
         switches: Some(format!("/{}", lcf::SWITCHES)),
         self_switches: None,
-        counters: counters(root, &[("Battles fought", "/Party/Battles"), ("Battles won", "/Party/Victories"), ("Battles lost", "/Party/Defeats"), ("Battles escaped", "/Party/Escapes")]),
+        counters: counters(root, &[(tx("Battles fought"), "/Party/Battles"), ("Battles won", "/Party/Victories"), (tx("Battles lost"), "/Party/Defeats"), (tx("Battles escaped"), "/Party/Escapes")]),
     })
 }
 
@@ -379,7 +380,7 @@ fn ruby(root: &Value) -> Option<Layout> {
         self_switches: data_of("Game_SelfSwitches"),
         counters: at
             .get("Game_System")
-            .map(|s| [("Times saved", format!("{s}/@save_count")), ("Battles fought", format!("{s}/@battle_count"))].into_iter().filter(|(_, p)| root.pointer(p).is_some_and(Value::is_number)).collect())
+            .map(|s| [("Times saved", format!("{s}/@save_count")), (tx("Battles fought"), format!("{s}/@battle_count"))].into_iter().filter(|(_, p)| root.pointer(p).is_some_and(Value::is_number)).collect())
             .unwrap_or_default(),
     })
 }

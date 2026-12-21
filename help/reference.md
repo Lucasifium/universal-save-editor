@@ -227,7 +227,8 @@ The games with a screen of their own are listed under *Game screens* above.
 |---|---|---|
 | Ren'Py saves + persistent | `1-1-LT1.save`, `persistent` | Ren'Py 8.5's own Python + signature code |
 | RPG Maker MV / MZ | `.rpgsave`, `.rmmzsave` | round-trip tests |
-| RPG Maker XP / VX / VX Ace | `.rxdata`, `.rvdata`, `.rvdata2` (Ruby Marshal) | spec-based tests |
+| RPG Maker XP / VX / VX Ace | `.rxdata`, `.rvdata`, `.rvdata2` (Ruby Marshal) | Ruby's own `Marshal.load` |
+| RPG Maker 2000 / 2003 | `.lsd` | a separate reader of the format + a sample save |
 | Unreal Engine 4/5 | `.sav` (GVAS) | spec tests + a sample save |
 | Unity — .NET BinaryFormatter | `.dat`, `.sav`, … | .NET's own BinaryFormatter; ~20 sample saves |
 | Unity — Easy Save 3 | `.es3` (JSON, optionally AES + gzip) | .NET's AES/PBKDF2; default password tried automatically |
@@ -386,8 +387,8 @@ compression, encryption and checksums.
 
 - Keys are shown as readable labels (`store.max_hp` → **Max HP**). Turn on **Raw keys** to see
   the original key beside them.
-- **RPG Maker**: the game's `data/` folder is found automatically and used to name variables,
-  switches, items, weapons, armors and actors. If it isn't found, click the yellow chip or use
+- **RPG Maker**: the game's data files (`data/`, `Data/` or `RPG_RT.ldb`) are found automatically
+  and used to name variables, switches, items, weapons, armors, skills and actors. If it isn't found, click the yellow chip or use
   *Tools › Locate game data folder*.
 - **Value search** (hex view) works on any file. Search for an exact value or a range, or start with
   *Unknown starting value* when you can't see the number (a health bar, a hidden counter). Then

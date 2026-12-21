@@ -748,6 +748,102 @@ pub(crate) mod tests {
         assert_eq!(again.view.pointer("/Part 2/vars/2").unwrap(), 1);
     }
 
+    /// `v` as Ruby writes it: `["class", {..}]` is an object, `{..}` a hash of whole-number keys.
+    fn dump(out: &mut Vec<u8>, syms: &mut Vec<String>, v: &Value) {
+        let sym = |out: &mut Vec<u8>, syms: &mut Vec<String>, s: &str| match syms.iter().position(|x| x == s) {
+            Some(i) => {
+                out.push(b';');
+                out.extend(w_long(i as i64));
+            }
+            None => {
+                out.push(b':');
+                out.extend(w_long(s.len() as i64));
+                out.extend(s.as_bytes());
+                syms.push(s.into());
+            }
+        };
+        match v {
+            Value::Null => out.push(b'0'),
+            Value::Bool(b) => out.push(if *b { b'T' } else { b'F' }),
+            Value::Number(n) => {
+                out.push(b'i');
+                out.extend(w_long(n.as_i64().unwrap()));
+            }
+            Value::String(s) => {
+                out.push(b'"');
+                out.extend(w_long(s.len() as i64));
+                out.extend(s.as_bytes());
+            }
+            Value::Array(a) => match &a[..] {
+                [Value::String(class), Value::Object(m)] => {
+                    out.push(b'o');
+                    sym(out, syms, class);
+                    out.extend(w_long(m.len() as i64));
+                    for (k, v) in m {
+                        sym(out, syms, k);
+                        dump(out, syms, v);
+                    }
+                }
+                _ => {
+                    out.push(b'[');
+                    out.extend(w_long(a.len() as i64));
+                    a.iter().for_each(|v| dump(out, syms, v));
+                }
+            },
+            Value::Object(m) => {
+                out.push(b'{');
+                out.extend(w_long(m.len() as i64));
+                for (k, v) in m {
+                    out.push(b'i');
+                    out.extend(w_long(k.parse().unwrap()));
+                    dump(out, syms, v);
+                }
+            }
+        }
+    }
+
+    /// A made-up RPG Maker XP save: the frame counter, variables, switches, characters and party.
+    pub(crate) fn xp_sample() -> Vec<u8> {
+        use serde_json::json;
+        let actor = |id: i64, name: &str| json!(["Game_Actor", {"@actor_id": id, "@name": name, "@level": 2, "@exp": 30, "@exp_list": [0, 0, 25, 60, 0], "@hp": 50, "@sp": 20, "@class_id": 1, "@maxhp_plus": 0, "@skills": [1, 3], "@weapon_id": 1, "@armor1_id": 0, "@armor2_id": 0, "@armor3_id": 2, "@armor4_id": 0}]);
+        let parts = [
+            json!(72_000),
+            json!(["Game_System", {"@save_count": 4}]),
+            json!(["Game_Switches", {"@data": [null, true, null, false]}]),
+            json!(["Game_Variables", {"@data": [null, 5, null, -7]}]),
+            json!(["Game_Actors", {"@data": [null, actor(1, "Hero"), actor(2, "Friend")]}]),
+            json!(["Game_Party", {"@gold": 100, "@steps": 12, "@actors": [actor(1, "Hero")], "@items": {"1": 3, "4": 1}, "@weapons": {}, "@armors": {"2": 1}}]),
+        ];
+        let mut out = vec![];
+        for p in &parts {
+            out.extend([4, 8]);
+            dump(&mut out, &mut vec![], p);
+        }
+        out
+    }
+
+    /// Lists change size, a variable the game never wrote takes a number, and only entry 0 stays closed.
+    #[test]
+    fn lists_and_empty_slots_can_be_written() {
+        use serde_json::json;
+        let raw = xp_sample();
+        let mut doc = parse(&raw).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), raw);
+        assert!(!doc.editable.contains_key("/Part 4/@data/0"));
+        doc.set("/Part 4/@data/2", Value::from(9)).unwrap();
+        doc.set("/Part 3/@data/2", Value::Bool(true)).unwrap();
+        // One entry changed on its own, then the whole list: the list wins.
+        doc.set("/Part 6/@items/1", Value::from(8)).unwrap();
+        doc.set("/Part 6/@items", json!({"1": 9, "12": 2})).unwrap();
+        doc.set("/Part 5/@data/2/@skills", json!([1, 2, 3])).unwrap();
+        assert!(doc.set("/Part 6/@items", json!({"1": 1_i64 << 30})).is_err());
+        assert!(doc.set("/Part 6/@items", json!({"x": 1})).is_err());
+        let again = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!(again.view, doc.view);
+        assert!(doc.agrees_with(&again));
+        assert_eq!(again.view.pointer("/Part 6/@items").unwrap(), &json!({"1": 9, "12": 2}));
+    }
+
     /// Minimal Essentials v19 save: two party Pokémon sharing a nature symbol, a bag, a PC.
     pub(crate) fn essentials_sample() -> Vec<u8> {
         fn sym(v: &mut Vec<u8>, s: &str) {

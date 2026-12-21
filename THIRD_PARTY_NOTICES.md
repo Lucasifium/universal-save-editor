@@ -16,6 +16,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Elden Ring Nightreign save editor (save layout; relic, effect and effect pool tables)](https://github.com/alfizari/Elden-Ring-Nightreign-Save-Editor) | alfizari | MIT |
 | [Dark Souls Remastered and Sekiro save editors (item tables)](https://github.com/alfizari/Sekiro-Save-Editor) | alfizari | Apache-2.0 |
 | [Nioh 2 save editor (save offsets, item and gear slot layout, item and effect names)](https://github.com/alfizari/Nioh-2-Save-Editor) | alfizari | Apache-2.0 |
+| [EldenRing-SaveForge (Elden Ring carry and storage limits, upgrade levels and affinities of the Shadow of the Erdtree weapon types, which weapons take which Ashes of War, and bell bearing flags)](https://github.com/oisis/EldenRing-SaveForge) | oisis | GPL-3.0 |
 | [ER-Save-Editor (Elden Ring item names)](https://github.com/ClayAmore/ER-Save-Editor) | ClayAmore | Apache-2.0 |
 | [elden-ring-weapon-calculator (weapon upgrade levels and affinities)](https://github.com/ThomasJClark/elden-ring-weapon-calculator) | Tom Clark | MIT |
 | [MandarinJuice (encrypted save layer, ported)](https://github.com/mi5hmash/MandarinJuice) | Michał Gębicki | MIT |
@@ -24,6 +25,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [LimebrellaSharp (Resident Evil 4 "Lime" save layer, ported)](https://github.com/mi5hmash/LimebrellaSharp) | Michał Gębicki | MIT |
 | [AutostrongSharp ("Autostrong" save layer; the Devil May Cry 5 key from its game profile, ported; public Devil May Cry 5 sample save from savegame.pro used for checks only, not included)](https://github.com/mi5hmash/AutostrongSharp) | Michał Gębicki | MIT |
 | [oni-save-parser (Oxygen Not Included save layout)](https://github.com/RoboPhred/oni-save-parser) | RoboPhred | MIT |
+| [liblcf (RPG Maker 2000 and 2003 save and database chunk numbers)](https://github.com/EasyRPG/liblcf) | liblcf authors | MIT |
 | [Gibbed.MassEffect2 / Gibbed.MassEffect3 (Mass Effect save layout)](https://github.com/gibbed/Gibbed.MassEffect3) | Rick (gibbed) | Zlib |
 | [rgg_save_tool_py (Yakuza / Like a Dragon keys and checksums)](https://github.com/plyrthn/rgg_save_tool_py) | James and contributors | MIT |
 | [W3SavegameEditor (The Witcher 3 save layout)](https://github.com/Atvaark/W3SavegameEditor) | Atvaark | MIT |
@@ -295,12 +297,14 @@ Copyright notices of the projects above whose code or tables were used:
 - Elden Ring Nightreign save editor (relic, effect and effect pool tables): Copyright (c) 2024 Ahmed. Licensed under MIT.
 - Dark Souls Remastered and Sekiro save editors (item tables): alfizari. Licensed under Apache-2.0.
 - Nioh 2 save editor (item and effect names): alfizari. Licensed under Apache-2.0.
+- EldenRing-SaveForge (Elden Ring carry and storage limits, weapon and Ash of War data, bell bearing flags): oisis. Licensed under GPL-3.0.
 - ER-Save-Editor (Elden Ring item names): ClayAmore. Licensed under Apache-2.0.
 - elden-ring-weapon-calculator (weapon upgrade levels and affinities): Copyright (c) 2022 Tom Clark <tom@tclark.io>. Licensed under MIT.
 - MandarinJuice (encrypted save layer, ported): Copyright (c) 2026 Michał Gębicki. Licensed under MIT.
 - AutostrongSharp ("Autostrong" save layer and the Devil May Cry 5 key, ported): Copyright (c) 2026 Michał Gębicki. Licensed under MIT.
 - ree-save-editor (RE Engine "Autostrong" keys and layout, ported): kvasszn. Licensed under GPL-3.0.
 - oni-save-parser (Oxygen Not Included save layout): Copyright (c) 2018 RoboPhred. Licensed under MIT.
+- liblcf (RPG Maker 2000 and 2003 save and database chunk numbers): Copyright (c) 2014-2025 liblcf authors. Licensed under MIT.
 - Gibbed.MassEffect2 / Gibbed.MassEffect3 (Mass Effect save layout): Copyright (c) 2012, 2021 Rick (rick 'at' gibbed 'dot' us). Licensed under Zlib.
 - rgg_save_tool_py (Yakuza / Like a Dragon keys and checksums): Copyright (c) 2023 James. Licensed under MIT.
 - civ6-save-parser (Civilization VI save layout, ported): Copyright (c) 2017 Mike Rosack and playyourdamnturn.com. Licensed under MIT.

@@ -3509,9 +3509,6 @@ ADF
 ADR classes (bitmask 0–63)
 = ADR sınıfları (bit maskesi 0–63)
 
-AGI +
-= ÇEV +
-
 AGL
 = ÇEV
 
@@ -4057,9 +4054,6 @@ Armies
 
 Armorer
 = Zırhçı
-
-Armour (by database number)
-= Zırh (veri tabanı numarasına göre)
 
 Army
 = Ordu
@@ -5326,9 +5320,6 @@ DEF
 DEX
 = ÇEV
 
-DEX +
-= ÇEV +
-
 DF (accessory)
 = DF (aksesuar)
 
@@ -5954,9 +5945,6 @@ Evasion
 
 Eve
 = Eve
-
-Every actor (copied in when someone joins the party)
-= Her aktör (biri partiye katıldığında kopyalanır)
 
 Every ammo SDU to the highest black market level.
 = Her cephane SDU'sunu en yüksek karaborsa seviyesine çıkarır.
@@ -7148,9 +7136,6 @@ I
 I understand, let me edit
 = Anladım, düzenlememe izin ver
 
-INT +
-= INT +
-
 Ice Arrow
 = Buz Oku
 
@@ -7381,9 +7366,6 @@ Item Switch
 
 Item stacks
 = Eşya yığınları
-
-Items (by database number)
-= Eşyalar (veritabanı numarasına göre)
 
 Items (ids)
 = Eşyalar (kimlikler)
@@ -7892,9 +7874,6 @@ Max EP
 Max GMP
 = Azami GMP
 
-Max HP +
-= Azami HP +
-
 Max HP includes bonuses; base HP is before them.
 = Azami HP bonusları içerir; temel HP bonuslardan öncesidir.
 
@@ -7915,9 +7894,6 @@ Max RP
 
 Max SP
 = Azami SP
-
-Max SP +
-= Azami SP +
 
 Max Syrup Jar
 = Azami şurup kavanozu
@@ -8214,9 +8190,6 @@ Money earned in total
 
 Money invested with the banker
 = Bankere yatırılan para
-
-Money is counted in silver (100 = 1 gold, with copper as the decimals); technology points (red, green and blue) are in the Tree under _res_v
-= Para gümüş olarak sayılır (100 = 1 altın, bakır ondalık olarak); teknoloji puanları (kırmızı, yeşil ve mavi) ağaçta _res_v altındadır
 
 Money shown on screen
 = Ekranda gösterilen para
@@ -8769,9 +8742,6 @@ Parry
 
 Party (read-only)
 = Takım (salt okunur)
-
-Party (what the menu and battles use)
-= Takım (menü ve savaşların kullandığı)
 
 Party and records
 = Takım ve rekorlar
@@ -9607,9 +9577,6 @@ SP
 STR
 = GÜÇ
 
-STR +
-= GÜÇ +
-
 Sacrifices
 = Kurbanlar
 
@@ -9699,9 +9666,6 @@ SaveGame00.sav / SaveGameNN.sav. The zlib-packed actor records are opened and pa
 
 SaveGameData0.sav (the SAVE header and zlib packing are handled). pg, difficulty, each party member's level, experience, HP, MP and special ability points, and the item counts.
 = SaveGameData0.sav (SAVE başlığı ve zlib paketleme işlenir). pg, zorluk, her grup üyesinin seviyesi, deneyimi, HP, MP ve özel yetenek puanları ile eşya sayıları.
-
-SaveN.rxdata. Items, weapons and armour are listed by their number in the game's database (Data/Items.rxdata), with how many you carry. HP and SP above the maximum are cut back by the game. The save keeps the party and every actor as separate copies, so change a party member in both tables.
-= SaveN.rxdata. Eşyalar, silahlar ve zırhlar oyunun veritabanındaki numarasıyla (Data/Items.rxdata) ve taşıdığınız miktarla listelenir. En yüksek değerin üstündeki HP ve SP oyun tarafından geri kırpılır. Kayıt grubu ve her aktörü ayrı kopyalar olarak tutar, bu yüzden bir grup üyesini iki tabloda da değiştirin.
 
 Save_N_v10.as in the game's save folder (the game's own packing is opened and closed for you; the character file player.dat is shown). The party and the money are here; other entries are the levels. Rubles are the Money item in the player's inventory.
 = Oyunun kayıt klasöründeki Save_N_v10.as (oyunun kendi paketlemesi sizin için açılıp kapatılır; karakter dosyası player.dat gösterilir). Grup ve para burada; diğer girdiler seviyelerdir. Ruble, oyuncunun envanterindeki Money eşyasıdır.
@@ -10083,9 +10047,6 @@ Skill levels
 
 Skill levels go from 0 to 100.
 = Yetenek seviyeleri 0 ile 100 arasındadır.
-
-Skill names are in the game's data files; the numbers are their ids.
-= Yetenek adları oyunun veri dosyalarındadır; sayılar bunların kimlikleridir.
 
 Skill of Wolf
 = Skill of Wolf
@@ -11913,9 +11874,6 @@ Weapon: Parasite Gun
 
 Weapon: Trebuchaxe
 = Silah: Trebuchaxe
-
-Weapons (by database number)
-= Silahlar (veri tabanı numarasına göre)
 
 Weapons and armor (ids per party member)
 = Silahlar ve zırhlar (parti üyesi başına kimlikler)
@@ -17140,9 +17098,6 @@ Change perk ranks
 Charm {0}
 = Tılsım {0}
 
-Class {0}. The game works the level out from EXP the next time EXP changes, so raise both: the EXP a level needs depends on the class's curve in the game's data.
-= Sınıf {0}. Oyun, XP bir sonraki değiştiğinde seviyeyi XP'den hesaplar; bu yüzden ikisini de artırın: bir seviye için gereken XP, oyun verilerindeki sınıf eğrisine bağlıdır.
-
 Consumables, key items and cosmetics you carry; 99 at most of each.
 = Taşınan sarf malzemeleri, anahtar eşyalar ve kozmetikler; her birinden en fazla 99.
 
@@ -17253,9 +17208,6 @@ saved {0}
 
 {0} blind next
 = sıradaki: {0} blind
-
-{0} carried ({1})
-= {0} taşınan ({1})
 
 {0} cinematics seen
 = {0} ara sahne izlendi
@@ -17646,6 +17598,9 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = Burada eklediğiniz bir şeyi çıkarmak için (boş) seçin. Kuşanılanlar veya hızlı slottakiler değiştirilemez ve bir silahın seviyesi sahip olabileceği sınırlar içinde kalır.
+
+Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
+= Bir eşyayı çıkarmak için (boş) seçin. Kuşanılanlar veya hızlı slottakiler yerinde kalır, anahtar eşyalar çıkarılamaz ve bir silahın seviyesi sahip olabileceği sınırlar içinde kalır.
 
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = Her Djinni'yi kimin tuttuğunu seçin: ayarlı, beklemede veya kimse. Oyun sınıfı ve Psynergy'yi, kendi menüsünde Djinn'i bir sonraki değiştirişinizde ayarlı Djinn'den hesaplar; bu yüzden yükledikten sonra Djinn menüsünü açın ve birini yeniden ayarlayın. Hikâyenin verdiği Djinn dünyada toplanmış olarak işaretlenmez: oyun onları yeniden sunabilir.
@@ -27100,9 +27055,6 @@ none found
 {0} found
 = {0} bulundu
 
-{0} has no System.json — pick the game's data folder.
-= {0} içinde System.json yok — oyunun veri klasörünü seçin.
-
 {0} has no names to import: {1}.
 = {0} içinde içe aktarılacak ad yok: {1}.
 
@@ -27936,9 +27888,6 @@ Game screen: gold, rubies, hero souls, ancient souls, zones reached, multipliers
 
 Game screen: gold, runs, wins, streaks and play time. The JSON held inside the save's strings is opened and written back as strings. Checked on a public sample save
 = Oyun ekranı: altın, turlar, galibiyetler, seriler ve oynama süresi. Kaydın dizelerinin içindeki JSON açılır ve dize olarak geri yazılır. Herkese açık bir örnek kayıtta denetlendi
-
-Game screen: gold, steps, the party and every actor (level, EXP, HP, SP and stat bonuses) and the items, weapons and armour you carry, by database number. Checked on public To the Moon saves
-= Oyun ekranı: altın, adımlar, parti ve her aktör (seviye, EXP, HP, SP ve istatistik bonusları) ile taşıdığınız eşyalar, silahlar ve zırhlar, veri tabanı numarasına göre. Herkese açık To the Moon kayıtlarında denetlendi
 
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save. Checked on a public save
 = Oyun ekranı: altın, Dojo'nun stok EXP'si, ortak yetenek puanları ve stok silah ustalığı ile kalenin keresteleri, mineralleri ve kumaşları; Steam hesap numaranızla şifresi çözülür ve kaydederken yeniden şifrelenir. Herkese açık bir kayıtta denetlendi
@@ -28894,8 +28843,8 @@ Games:
 Game engines:
 = Oyun motorları:
 
-Ren'Py · RPG Maker MV/MZ/XP/VX/VX Ace · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
-= Ren'Py · RPG Maker MV/MZ/XP/VX/VX Ace · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, şifreli) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+= Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, şifreli) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
 
 Data formats:
 = Veri biçimleri:
@@ -29202,9 +29151,6 @@ Saving stopped unexpectedly. Your changes are still here but not saved. Save aga
 
 Search
 = Ara
-
-Select the game's data folder (it contains System.json)
-= Oyunun veri klasörünü seçin (System.json içerir)
 
 Set {0} to {1}
 = {0} değerini {1} yap
@@ -39371,8 +39317,8 @@ Storehouse
 Other gear
 = Diğer ekipman
 
-Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited.
-= Eşyalar, Anahtar eşyalar ve Depo eşyalarını (eşyalar, malzemeler, anahtarlar) listeler: bir eşyayı ya da miktarını (999'a kadar) değiştirin veya eklemek için sondaki boş yuvalardan birine bir eşya seçin. Silahlar, zırhlar, tılsımlar ve Savaş Külleri sayılır, düzenlenmez.
+Items, Key items and Storage list your goods; weapons, armor, talismans and Ashes of War have lists of their own. Change an item or its quantity, or pick an item for one of the empty slots at the end to add it. A quantity stops at the most the game lets you carry or store.
+= Eşyalar, Anahtar eşyalar ve Depo eşyalarını listeler; silahların, zırhların, tılsımların ve Savaş Küllerinin kendi listeleri vardır. Bir eşyayı ya da miktarını değiştirin veya eklemek için sondaki boş yuvalardan birine bir eşya seçin. Miktar, oyunun taşımanıza veya depolamanıza izin verdiği en yüksek sayıda durur.
 
 Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
 = Seviye niteliklerinizden, HP, FP ve dayanıklılık da oyun yüklenirken bunlardan hesaplanır. Yükleme ekranı, oyun içinde kaydedene kadar eski seviyeyi göstermeye devam eder. Kaydetmeden önce oyunu kapatın. Başka bir karakter yuvası seçmek için Araçlar › Bu arşivdeki başka bir dosyayı aç komutunu kullanın.
@@ -40539,6 +40485,175 @@ Learn
 Learn ability
 = Yetenek öğren
 
+# src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
+
+Flask of Crimson Tears charges
+= Kızıl Gözyaşı Şişesi dolumu
+
+Flask of Cerulean Tears charges
+= Gök Mavisi Gözyaşı Şişesi dolumu
+
+Flask upgrade level
+= Şişe geliştirme seviyesi
+
+Wondrous Physick, first tear
+= Mucizevi İksir, birinci gözyaşı
+
+Wondrous Physick, second tear
+= Mucizevi İksir, ikinci gözyaşı
+
+Great Rune
+= Büyük Rün
+
+Talisman Pouches
+= Tılsım Keseleri
+
+Flasks and Great Rune
+= Şişeler ve Büyük Rün
+
+The two flasks share up to 14 charges and go up to +12.
+= İki şişe en fazla 14 dolumu paylaşır ve +12'ye kadar çıkar.
+
+Crystal Tears and Great Runes are picked from the ones you carry. A Great Rune shows here once it's restored at its Divine Tower, and its effect starts when you use a Rune Arc in the game.
+= Kristal Gözyaşları ve Büyük Rünler taşıdıklarınız arasından seçilir. Bir Büyük Rün, İlahi Kulesi'nde gücü geri getirildiğinde burada görünür ve etkisi oyunda Rün Yayı kullandığınızda başlar.
+
+Each Talisman Pouch opens one more talisman slot, up to three.
+= Her Tılsım Kesesi bir tılsım yuvası daha açar, en fazla üç.
+
+Bell bearings
+= Çan bilyeleri
+
+Hand in every bell bearing
+= Tüm çan bilyelerini teslim et
+
+A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
+= İşaretli bir çan bilyesi, Yuvarlak Masa Kalesi'ndeki İkiz Bakirelere verilmiş sayılır, böylece onun mallarını satarlar. Hâlâ taşıdığınız bir bilye eşyalarınızda kalır.
+
+Ash of War
+= Savaş Külü
+
+# src/game_ui/crafting.rs (Elden Ring: Shadow of the Erdtree materials)
+
+Beast Horn
+= Beast Horn
+
+Black Pyrefly
+= Black Pyrefly
+
+Blessed Bone Shard
+= Blessed Bone Shard
+
+Congealed Putrescence
+= Congealed Putrescence
+
+Deep-Purple Lily
+= Deep-Purple Lily
+
+Dewgem
+= Dewgem
+
+Dragon's Calorbloom
+= Dragon's Calorbloom
+
+Ember of Messmer
+= Ember of Messmer
+
+Empyrean-Blood Burgeon
+= Empyrean-Blood Burgeon
+
+Finger Mimic
+= Finger Mimic
+
+Fly Mold
+= Fly Mold
+
+Frozen Maggot
+= Frozen Maggot
+
+Furnace Visage
+= Furnace Visage
+
+Gas Stone
+= Gas Stone
+
+Ghostflame Bloom
+= Ghostflame Bloom
+
+Glintslab Firefly
+= Glintslab Firefly
+
+Grave Cricket
+= Grave Cricket
+
+Grave Keeper's Brainpan
+= Grave Keeper's Brainpan
+
+Horn-Strewn Excrement
+= Horn-Strewn Excrement
+
+Knot Resin
+= Knot Resin
+
+Nailstone
+= Nailstone
+
+Nectarblood Burgeon
+= Nectarblood Burgeon
+
+Pearlescent Scale
+= Pearlescent Scale
+
+Rada Fruit
+= Rada Fruit
+
+Rauh Burrow
+= Rauh Burrow
+
+Red Fulgurbloom
+= Red Fulgurbloom
+
+Redflesh Mushroom
+= Redflesh Mushroom
+
+Roundrock
+= Roundrock
+
+Sanguine Amaryllis
+= Sanguine Amaryllis
+
+Scarlet Bud
+= Scarlet Bud
+
+Scorpion Liver
+= Scorpion Liver
+
+Shadow Sunflower
+= Shadow Sunflower
+
+Sharp Gravel Stone
+= Sharp Gravel Stone
+
+Spirit Calculus
+= Spirit Calculus
+
+Spiritgrave Stone
+= Spiritgrave Stone
+
+Swollen Grape
+= Swollen Grape
+
+Toxic Mossling
+= Toxic Mossling
+
+Whiteflesh Mushroom
+= Whiteflesh Mushroom
+
+Winter-Lantern Fly
+= Winter-Lantern Fly
+
+Yellow Fulgurbloom
+= Yellow Fulgurbloom
+
 Add an enchantment
 = Büyü ekle
 
@@ -40716,6 +40831,29 @@ Phone numbers
 Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
 = Oyun ekranı: 1-5. bölümlerde grup istatistikleri, ekipman ve büyüler, Karanlık Dünya eşyaları, önemli eşyalar, silahlar, zırhlar ve depo adlarıyla, kara dolarlar ve Aydınlık Dünya. Dosyanın her satırı düzenlenebilir.
 
+Money is counted in silver (100 = 1 gold, with copper as the decimals). Items are listed by the game's own ids.
+= Para gümüş olarak sayılır (100 = 1 altın, bakır ondalık kısımdır). Eşyalar oyunun kendi kimlikleriyle listelenir.
+
+Red points
+= Kırmızı puan
+
+Green points
+= Yeşil puan
+
+Blue points
+= Mavi puan
+
+Tools and gear
+= Aletler ve ekipman
+
+Keeper
+= Bekçi
+This save ({0} MB) is too big to open as a tree in the browser version, so it is shown as hex. Use the desktop app for this one, or use Value search.
+= Bu kayıt ({0} MB) tarayıcı sürümünde ağaç olarak açılamayacak kadar büyük, bu yüzden onaltılık gösteriliyor. Bunun için masaüstü uygulamasını veya Değer aramasını kullanın.
+
+it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
+= tarayıcı sürümü için çok büyük ({0} MB, en fazla {1} MB olabilir). Bunun için masaüstü uygulamasını kullanın.
+
 # src/game_ui/rpgmaker.rs
 
 (no name)
@@ -40801,3 +40939,17 @@ name, number or value
 
 {0}, event {1}, switch {2}
 = {0}, olay {1}, anahtar {2}
+
+# src/rpgmaker.rs
+
+Battles fought
+= Yapılan savaşlar
+
+Battles escaped
+= Kaçılan savaşlar
+
+Battles lost
+= Kaybedilen savaşlar
+
+Inside each game's folder, beside RPG_RT.exe
+= Her oyunun klasöründe, RPG_RT.exe'nin yanında

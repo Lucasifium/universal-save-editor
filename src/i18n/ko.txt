@@ -3509,9 +3509,6 @@ ADF
 ADR classes (bitmask 0–63)
 = ADR 클래스(비트마스크 0–63)
 
-AGI +
-= AGI +
-
 AGL
 = AGL
 
@@ -4057,9 +4054,6 @@ Armies
 
 Armorer
 = 무기 제작자
-
-Armour (by database number)
-= 방어구(데이터베이스 번호 기준)
 
 Army
 = 군대
@@ -5326,9 +5320,6 @@ DEF
 DEX
 = DEX
 
-DEX +
-= DEX +
-
 DF (accessory)
 = DF (보조)
 
@@ -5954,9 +5945,6 @@ Evasion
 
 Eve
 = Eve
-
-Every actor (copied in when someone joins the party)
-= 모든 배우 (누군가 파티에 합류할 때 복사됨)
 
 Every ammo SDU to the highest black market level.
 = 모든 탄약 SDU를 최고 암시장 레벨로.
@@ -7148,9 +7136,6 @@ I
 I understand, let me edit
 = 이해했습니다, 편집하겠습니다
 
-INT +
-= INT +
-
 Ice Arrow
 = Ice Arrow
 
@@ -7381,9 +7366,6 @@ Item Switch
 
 Item stacks
 = 아이템 스택
-
-Items (by database number)
-= 아이템 (데이터베이스 번호 기준)
 
 Items (ids)
 = 아이템 (ID)
@@ -7892,9 +7874,6 @@ Max EP
 Max GMP
 = 최대 GMP
 
-Max HP +
-= 최대 HP +
-
 Max HP includes bonuses; base HP is before them.
 = 최대 HP는 보너스를 포함하며, 기본 HP는 보너스 적용 전의 값입니다.
 
@@ -7915,9 +7894,6 @@ Max RP
 
 Max SP
 = 최대 SP
-
-Max SP +
-= 최대 SP +
 
 Max Syrup Jar
 = 최대 시럽 병
@@ -8214,9 +8190,6 @@ Money earned in total
 
 Money invested with the banker
 = 은행가에게 투자한 돈
-
-Money is counted in silver (100 = 1 gold, with copper as the decimals); technology points (red, green and blue) are in the Tree under _res_v
-= 돈은 은화 단위로 계산됩니다 (100 = 금화 1개, 동화는 소수 부분). 기술 포인트(빨강, 초록, 파랑)는 Tree의 _res_v 아래에 있습니다
 
 Money shown on screen
 = 화면에 표시되는 돈
@@ -8769,9 +8742,6 @@ Parry
 
 Party (read-only)
 = 파티 (읽기 전용)
-
-Party (what the menu and battles use)
-= 파티 (메뉴와 전투에서 사용)
 
 Party and records
 = 파티와 기록
@@ -9607,9 +9577,6 @@ SP
 STR
 = STR
 
-STR +
-= STR +
-
 Sacrifices
 = 희생
 
@@ -9699,9 +9666,6 @@ SaveGame00.sav / SaveGameNN.sav. The zlib-packed actor records are opened and pa
 
 SaveGameData0.sav (the SAVE header and zlib packing are handled). pg, difficulty, each party member's level, experience, HP, MP and special ability points, and the item counts.
 = SaveGameData0.sav(SAVE 헤더와 zlib 압축은 처리됩니다). pg, 난이도, 각 파티원의 레벨, 경험치, HP, MP, 특수 능력 포인트, 아이템 수량입니다.
-
-SaveN.rxdata. Items, weapons and armour are listed by their number in the game's database (Data/Items.rxdata), with how many you carry. HP and SP above the maximum are cut back by the game. The save keeps the party and every actor as separate copies, so change a party member in both tables.
-= SaveN.rxdata. 아이템, 무기, 방어구는 게임 데이터베이스(Data/Items.rxdata)의 번호와 소지 수량으로 나열됩니다. 최대치를 넘는 HP와 SP는 게임이 되돌립니다. 세이브에는 파티와 모든 액터가 별도 사본으로 들어 있으므로 파티원은 두 표 모두에서 변경하세요.
 
 Save_N_v10.as in the game's save folder (the game's own packing is opened and closed for you; the character file player.dat is shown). The party and the money are here; other entries are the levels. Rubles are the Money item in the player's inventory.
 = 게임 세이브 폴더의 Save_N_v10.as(게임 자체의 압축은 자동으로 열고 닫으며, 캐릭터 파일 player.dat가 표시됩니다). 파티와 돈은 여기에 있고 다른 항목은 레벨입니다. 루블은 플레이어 인벤토리의 Money 아이템입니다.
@@ -10083,9 +10047,6 @@ Skill levels
 
 Skill levels go from 0 to 100.
 = 스킬 레벨은 0에서 100까지입니다.
-
-Skill names are in the game's data files; the numbers are their ids.
-= 스킬 이름은 게임 데이터 파일에 있으며, 숫자는 해당 ID입니다.
 
 Skill of Wolf
 = Skill of Wolf
@@ -11913,9 +11874,6 @@ Weapon: Parasite Gun
 
 Weapon: Trebuchaxe
 = 무기: Trebuchaxe
-
-Weapons (by database number)
-= 무기 (데이터베이스 번호별)
 
 Weapons and armor (ids per party member)
 = 무기와 방어구 (파티원별 id)
@@ -17140,9 +17098,6 @@ Change perk ranks
 Charm {0}
 = 참 {0}
 
-Class {0}. The game works the level out from EXP the next time EXP changes, so raise both: the EXP a level needs depends on the class's curve in the game's data.
-= 클래스 {0}. 게임은 EXP가 다음에 바뀔 때 EXP로부터 레벨을 계산하므로 둘 다 올리십시오. 레벨에 필요한 EXP는 게임 데이터에 있는 클래스의 곡선에 따라 달라집니다.
-
 Consumables, key items and cosmetics you carry; 99 at most of each.
 = 소지한 소모품, 핵심 아이템, 치장 아이템입니다. 각각 최대 99개입니다.
 
@@ -17253,9 +17208,6 @@ saved {0}
 
 {0} blind next
 = 다음 블라인드 {0}
-
-{0} carried ({1})
-= {0} 휴대 중({1})
 
 {0} cinematics seen
 = 시청한 시네마틱 {0}개
@@ -17646,6 +17598,9 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = (비어 있음)을 선택하면 여기서 추가한 것이 제거됩니다. 장착 중이거나 퀵 슬롯에 있는 것은 교체할 수 없으며, 무기 레벨은 가능한 범위 안으로 유지됩니다.
+
+Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
+= (비어 있음)을 선택하면 아이템이 제거됩니다. 장착 중이거나 퀵 슬롯에 있는 것은 그대로 남고, 핵심 아이템은 제거할 수 없으며, 무기 레벨은 가능한 범위 안으로 유지됩니다.
 
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = 각 Djinni를 누가 가지고 있는지(세트, 대기) 또는 아무도 갖지 않는지 선택하세요. 게임은 게임 내 메뉴에서 Djinn을 다음에 변경할 때 세트된 Djinn으로 클래스와 Psynergy를 계산하므로, 로드한 후 Djinn 메뉴를 열어 하나를 다시 세트하세요. 스토리에서 주는 Djinn은 월드에서 수집한 것으로 표시되지 않으므로 게임이 다시 제공할 수 있습니다.
@@ -27100,9 +27055,6 @@ none found
 {0} found
 = {0} 발견됨
 
-{0} has no System.json — pick the game's data folder.
-= {0}에 System.json이 없습니다. 게임의 데이터 폴더를 선택하세요.
-
 {0} has no names to import: {1}.
 = {0}에 가져올 이름이 없습니다: {1}.
 
@@ -27936,9 +27888,6 @@ Game screen: gold, rubies, hero souls, ancient souls, zones reached, multipliers
 
 Game screen: gold, runs, wins, streaks and play time. The JSON held inside the save's strings is opened and written back as strings. Checked on a public sample save
 = 게임 화면: 골드, 런, 승리, 연승, 플레이 시간. 세이브의 문자열 안에 들어 있는 JSON은 열었다가 다시 문자열로 기록합니다. 공개 샘플 세이브로 확인했습니다
-
-Game screen: gold, steps, the party and every actor (level, EXP, HP, SP and stat bonuses) and the items, weapons and armour you carry, by database number. Checked on public To the Moon saves
-= 게임 화면: 골드, 걸음 수, 파티와 모든 액터(레벨, EXP, HP, SP, 능력치 보너스), 소지한 아이템, 무기, 방어구(데이터베이스 번호별). 공개 To the Moon 세이브로 확인했습니다
 
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save. Checked on a public save
 = 게임 화면: 골드, Dojo의 보관 EXP, 공유 스킬 포인트, 보관 무기 숙련도, 성의 목재, 광물, 직물. Steam 계정 번호로 복호화하고 저장할 때 다시 암호화합니다. 공개 세이브로 확인했습니다
@@ -28894,8 +28843,8 @@ Games:
 Game engines:
 = 게임 엔진:
 
-Ren'Py · RPG Maker MV/MZ/XP/VX/VX Ace · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
-= Ren'Py · RPG Maker MV/MZ/XP/VX/VX Ace · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, 암호화) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+= Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, 암호화) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
 
 Data formats:
 = 데이터 형식:
@@ -29202,9 +29151,6 @@ Saving stopped unexpectedly. Your changes are still here but not saved. Save aga
 
 Search
 = 검색
-
-Select the game's data folder (it contains System.json)
-= 게임의 데이터 폴더를 선택하세요 (System.json이 들어 있는 폴더)
 
 Set {0} to {1}
 = {0}을(를) {1}(으)로 설정
@@ -39373,8 +39319,8 @@ Storehouse
 Other gear
 = 기타 장비
 
-Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited.
-= 아이템, 핵심 아이템, 보관함에 소지품(아이템, 재료, 열쇠)이 나옵니다. 아이템이나 그 수량(최대 999)을 바꾸거나, 끝의 빈 칸에 아이템을 골라 추가할 수 있습니다. 무기, 방어구, 탈리스만, 전회는 개수만 세며 편집하지 않습니다.
+Items, Key items and Storage list your goods; weapons, armor, talismans and Ashes of War have lists of their own. Change an item or its quantity, or pick an item for one of the empty slots at the end to add it. A quantity stops at the most the game lets you carry or store.
+= 아이템, 핵심 아이템, 보관함에 소지품이 나오고, 무기, 방어구, 탈리스만, 전회는 각각의 목록이 따로 있습니다. 아이템이나 그 수량을 바꾸거나, 끝의 빈 칸에 아이템을 골라 추가할 수 있습니다. 수량은 게임에서 소지하거나 보관할 수 있는 최대치까지입니다.
 
 Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
 = 레벨은 능력치에서, HP·FP·스태미나는 게임을 불러올 때 그 능력치에서 계산됩니다. 게임 안에서 저장하기 전까지 로딩 화면에는 이전 레벨이 표시됩니다. 저장하기 전에 게임을 닫으세요. 다른 캐릭터 슬롯을 고르려면 도구 › 이 아카이브의 다른 파일 열기를 사용하세요.
@@ -40543,6 +40489,175 @@ Learn
 Learn ability
 = 능력 습득
 
+# src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
+
+Flask of Crimson Tears charges
+= 붉은 물방울 성배병 횟수
+
+Flask of Cerulean Tears charges
+= 푸른 물방울 성배병 횟수
+
+Flask upgrade level
+= 성배병 강화 단계
+
+Wondrous Physick, first tear
+= 영약의 성배병, 첫 번째 물방울
+
+Wondrous Physick, second tear
+= 영약의 성배병, 두 번째 물방울
+
+Great Rune
+= 거대한 룬
+
+Talisman Pouches
+= 탈리스만 주머니
+
+Flasks and Great Rune
+= 성배병과 거대한 룬
+
+The two flasks share up to 14 charges and go up to +12.
+= 두 성배병은 합쳐서 14회까지이고, 강화는 +12까지입니다.
+
+Crystal Tears and Great Runes are picked from the ones you carry. A Great Rune shows here once it's restored at its Divine Tower, and its effect starts when you use a Rune Arc in the game.
+= 결정 물방울과 거대한 룬은 가지고 있는 것 중에서 고릅니다. 거대한 룬은 신수탑에서 힘을 되찾으면 여기에 나오고, 게임에서 룬의 호를 쓰면 효과가 시작됩니다.
+
+Each Talisman Pouch opens one more talisman slot, up to three.
+= 탈리스만 주머니 하나마다 탈리스만 칸이 하나씩, 최대 세 개까지 늘어납니다.
+
+Bell bearings
+= 방울 구슬
+
+Hand in every bell bearing
+= 모든 방울 구슬 넘기기
+
+A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
+= 체크한 방울 구슬은 원탁의 쌍둥이 노파에게 넘긴 것으로 처리되어 그 물건이 판매됩니다. 아직 가지고 있는 것은 아이템에 남습니다.
+
+Ash of War
+= 전회
+
+# src/game_ui/crafting.rs (Elden Ring: Shadow of the Erdtree materials)
+
+Beast Horn
+= Beast Horn
+
+Black Pyrefly
+= Black Pyrefly
+
+Blessed Bone Shard
+= Blessed Bone Shard
+
+Congealed Putrescence
+= Congealed Putrescence
+
+Deep-Purple Lily
+= Deep-Purple Lily
+
+Dewgem
+= Dewgem
+
+Dragon's Calorbloom
+= Dragon's Calorbloom
+
+Ember of Messmer
+= Ember of Messmer
+
+Empyrean-Blood Burgeon
+= Empyrean-Blood Burgeon
+
+Finger Mimic
+= Finger Mimic
+
+Fly Mold
+= Fly Mold
+
+Frozen Maggot
+= Frozen Maggot
+
+Furnace Visage
+= Furnace Visage
+
+Gas Stone
+= Gas Stone
+
+Ghostflame Bloom
+= Ghostflame Bloom
+
+Glintslab Firefly
+= Glintslab Firefly
+
+Grave Cricket
+= Grave Cricket
+
+Grave Keeper's Brainpan
+= Grave Keeper's Brainpan
+
+Horn-Strewn Excrement
+= Horn-Strewn Excrement
+
+Knot Resin
+= Knot Resin
+
+Nailstone
+= Nailstone
+
+Nectarblood Burgeon
+= Nectarblood Burgeon
+
+Pearlescent Scale
+= Pearlescent Scale
+
+Rada Fruit
+= Rada Fruit
+
+Rauh Burrow
+= Rauh Burrow
+
+Red Fulgurbloom
+= Red Fulgurbloom
+
+Redflesh Mushroom
+= Redflesh Mushroom
+
+Roundrock
+= Roundrock
+
+Sanguine Amaryllis
+= Sanguine Amaryllis
+
+Scarlet Bud
+= Scarlet Bud
+
+Scorpion Liver
+= Scorpion Liver
+
+Shadow Sunflower
+= Shadow Sunflower
+
+Sharp Gravel Stone
+= Sharp Gravel Stone
+
+Spirit Calculus
+= Spirit Calculus
+
+Spiritgrave Stone
+= Spiritgrave Stone
+
+Swollen Grape
+= Swollen Grape
+
+Toxic Mossling
+= Toxic Mossling
+
+Whiteflesh Mushroom
+= Whiteflesh Mushroom
+
+Winter-Lantern Fly
+= Winter-Lantern Fly
+
+Yellow Fulgurbloom
+= Yellow Fulgurbloom
+
 Add an enchantment
 = 마법 부여 추가
 
@@ -40720,6 +40835,29 @@ Phone numbers
 Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
 = 게임 화면: 챕터 1~5의 파티 능력치, 장비, 주문과 다크 월드의 아이템, 중요한 물건, 무기, 방어구, 창고를 이름으로 보여 주고 다크 달러와 라이트 월드도 편집합니다. 파일의 모든 줄을 편집할 수 있습니다.
 
+Money is counted in silver (100 = 1 gold, with copper as the decimals). Items are listed by the game's own ids.
+= 돈은 은화 단위입니다(100 = 금화 1개, 소수점 아래는 동화). 아이템은 게임 내부 ID로 표시됩니다.
+
+Red points
+= 빨간 포인트
+
+Green points
+= 초록 포인트
+
+Blue points
+= 파란 포인트
+
+Tools and gear
+= 도구와 장비
+
+Keeper
+= 묘지기
+This save ({0} MB) is too big to open as a tree in the browser version, so it is shown as hex. Use the desktop app for this one, or use Value search.
+= 이 세이브({0} MB)는 너무 커서 브라우저 버전에서 트리로 열 수 없어 16진수로 표시합니다. 데스크톱 앱에서 열거나 값 검색을 사용하세요.
+
+it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
+= 브라우저 버전에서 열기에는 너무 큽니다({0} MB, 최대 {1} MB). 데스크톱 앱에서 여세요.
+
 # src/game_ui/rpgmaker.rs
 
 (no name)
@@ -40805,3 +40943,17 @@ name, number or value
 
 {0}, event {1}, switch {2}
 = {0}, 이벤트 {1}, 스위치 {2}
+
+# src/rpgmaker.rs
+
+Battles fought
+= 치른 전투
+
+Battles escaped
+= 도망친 전투
+
+Battles lost
+= 패배한 전투
+
+Inside each game's folder, beside RPG_RT.exe
+= 각 게임 폴더 안, RPG_RT.exe 옆

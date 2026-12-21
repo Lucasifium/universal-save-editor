@@ -3509,9 +3509,6 @@ ADF
 ADR classes (bitmask 0–63)
 = Классы ADR (битовая маска 0–63)
 
-AGI +
-= AGI +
-
 AGL
 = AGL
 
@@ -4057,9 +4054,6 @@ Armies
 
 Armorer
 = Оружейник
-
-Armour (by database number)
-= Броня (по номеру в базе данных)
 
 Army
 = Армия
@@ -5326,9 +5320,6 @@ DEF
 DEX
 = DEX
 
-DEX +
-= DEX +
-
 DF (accessory)
 = DF (дополнительное)
 
@@ -5954,9 +5945,6 @@ Evasion
 
 Eve
 = Eve
-
-Every actor (copied in when someone joins the party)
-= Все актёры (копируются при вступлении кого-либо в отряд)
 
 Every ammo SDU to the highest black market level.
 = Все боеприпасы SDU до наивысшего уровня чёрного рынка.
@@ -7148,9 +7136,6 @@ I
 I understand, let me edit
 = Я понимаю, дайте редактировать
 
-INT +
-= INT +
-
 Ice Arrow
 = Ice Arrow
 
@@ -7381,9 +7366,6 @@ Item Switch
 
 Item stacks
 = Стопки предметов
-
-Items (by database number)
-= Предметы (по номеру в базе данных)
 
 Items (ids)
 = Предметы (id)
@@ -7892,9 +7874,6 @@ Max EP
 Max GMP
 = Макс. GMP
 
-Max HP +
-= Макс. HP +
-
 Max HP includes bonuses; base HP is before them.
 = Максимальное HP включает бонусы; базовое HP указано без них.
 
@@ -7915,9 +7894,6 @@ Max RP
 
 Max SP
 = Макс. SP
-
-Max SP +
-= Макс. SP +
 
 Max Syrup Jar
 = Макс. банок сиропа
@@ -8214,9 +8190,6 @@ Money earned in total
 
 Money invested with the banker
 = Деньги, вложенные у банкира
-
-Money is counted in silver (100 = 1 gold, with copper as the decimals); technology points (red, green and blue) are in the Tree under _res_v
-= Деньги считаются в серебре (100 = 1 золото, медь в десятичных долях); очки технологий (красные, зелёные и синие) находятся в Tree под _res_v
 
 Money shown on screen
 = Деньги, показанные на экране
@@ -8769,9 +8742,6 @@ Parry
 
 Party (read-only)
 = Отряд (только чтение)
-
-Party (what the menu and battles use)
-= Отряд (используется в меню и боях)
 
 Party and records
 = Отряд и рекорды
@@ -9607,9 +9577,6 @@ SP
 STR
 = STR
 
-STR +
-= STR +
-
 Sacrifices
 = Жертвы
 
@@ -9699,9 +9666,6 @@ SaveGame00.sav / SaveGameNN.sav. The zlib-packed actor records are opened and pa
 
 SaveGameData0.sav (the SAVE header and zlib packing are handled). pg, difficulty, each party member's level, experience, HP, MP and special ability points, and the item counts.
 = SaveGameData0.sav (заголовок SAVE и упаковка zlib обрабатываются). pg, сложность, уровень, опыт, HP, MP и очки особых способностей каждого члена группы, а также количество предметов.
-
-SaveN.rxdata. Items, weapons and armour are listed by their number in the game's database (Data/Items.rxdata), with how many you carry. HP and SP above the maximum are cut back by the game. The save keeps the party and every actor as separate copies, so change a party member in both tables.
-= SaveN.rxdata. Предметы, оружие и броня перечислены по их номеру в базе данных игры (Data/Items.rxdata) с указанием количества. HP и SP выше максимума игра обрезает. Сохранение хранит группу и каждого актора отдельными копиями, поэтому изменяйте члена группы в обеих таблицах.
 
 Save_N_v10.as in the game's save folder (the game's own packing is opened and closed for you; the character file player.dat is shown). The party and the money are here; other entries are the levels. Rubles are the Money item in the player's inventory.
 = Save_N_v10.as в папке сохранений игры (собственная упаковка игры распаковывается и закрывается за вас; показан файл персонажа player.dat). Здесь находятся группа и деньги; остальные записи — уровни. Рубли — это предмет Money в инвентаре игрока.
@@ -10083,9 +10047,6 @@ Skill levels
 
 Skill levels go from 0 to 100.
 = Уровни навыков — от 0 до 100.
-
-Skill names are in the game's data files; the numbers are their ids.
-= Названия навыков находятся в файлах данных игры; числа — их идентификаторы.
 
 Skill of Wolf
 = Skill of Wolf
@@ -11913,9 +11874,6 @@ Weapon: Parasite Gun
 
 Weapon: Trebuchaxe
 = Оружие: Trebuchaxe
-
-Weapons (by database number)
-= Оружие (по номеру в базе данных)
 
 Weapons and armor (ids per party member)
 = Оружие и броня (id для каждого члена отряда)
@@ -17140,9 +17098,6 @@ Change perk ranks
 Charm {0}
 = Амулет {0}
 
-Class {0}. The game works the level out from EXP the next time EXP changes, so raise both: the EXP a level needs depends on the class's curve in the game's data.
-= Класс {0}. Игра вычисляет уровень по опыту при следующем изменении опыта, поэтому повышайте оба значения: опыт, необходимый для уровня, зависит от кривой класса в данных игры.
-
 Consumables, key items and cosmetics you carry; 99 at most of each.
 = Расходуемые предметы, ключевые предметы и косметика, которые у вас есть; не более 99 каждого.
 
@@ -17253,9 +17208,6 @@ saved {0}
 
 {0} blind next
 = Следующая слепая ставка: {0}
-
-{0} carried ({1})
-= {0} переносится ({1})
 
 {0} cinematics seen
 = Просмотрено роликов: {0}
@@ -17646,6 +17598,9 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = Выберите (пусто), чтобы убрать добавленное здесь. Надетое и находящееся в быстром слоте заменить нельзя, а уровень оружия остаётся в допустимых пределах.
+
+Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
+= Выберите (пусто), чтобы убрать предмет. Надетое и находящееся в быстром слоте остаётся на месте, ключевые предметы убрать нельзя, а уровень оружия остаётся в допустимых пределах.
 
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = Выберите, у кого находится каждый Djinni — в наборе, в запасе или ни у кого. Игра вычисляет класс и Psynergy по Djinn в наборе при следующей смене Djinn в её собственном меню, поэтому после загрузки откройте меню Djinn и снова назначьте одного. Djinn, которых выдаёт сюжет, не помечены в мире как собранные: игра может предложить их снова.
@@ -27100,9 +27055,6 @@ none found
 {0} found
 = Найдено: {0}
 
-{0} has no System.json — pick the game's data folder.
-= В {0} нет System.json — выберите папку данных игры.
-
 {0} has no names to import: {1}.
 = В {0} нет имён для импорта: {1}.
 
@@ -27936,9 +27888,6 @@ Game screen: gold, rubies, hero souls, ancient souls, zones reached, multipliers
 
 Game screen: gold, runs, wins, streaks and play time. The JSON held inside the save's strings is opened and written back as strings. Checked on a public sample save
 = Экран игры: золото, забеги, победы, серии и время игры. JSON внутри строк сохранения открывается и записывается обратно как строки. Проверено на публичном образце сохранения
-
-Game screen: gold, steps, the party and every actor (level, EXP, HP, SP and stat bonuses) and the items, weapons and armour you carry, by database number. Checked on public To the Moon saves
-= Экран игры: золото, шаги, отряд и каждый актёр (уровень, EXP, HP, SP и бонусы к характеристикам), а также носимые предметы, оружие и броня по номерам базы данных. Проверено на публичных сохранениях To the Moon
 
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save. Checked on a public save
 = Экран игры: золото, запас EXP Додзё, общие очки навыков и запас мастерства оружия, а также древесина, минералы и ткань замка; расшифровывается номером вашей учётной записи Steam и снова шифруется при сохранении. Проверено на публичном сохранении
@@ -28894,8 +28843,8 @@ Games:
 Game engines:
 = Игровые движки:
 
-Ren'Py · RPG Maker MV/MZ/XP/VX/VX Ace · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
-= Ren'Py · RPG Maker MV/MZ/XP/VX/VX Ace · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, с шифрованием) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+= Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, с шифрованием) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
 
 Data formats:
 = Форматы данных:
@@ -29202,9 +29151,6 @@ Saving stopped unexpectedly. Your changes are still here but not saved. Save aga
 
 Search
 = Поиск
-
-Select the game's data folder (it contains System.json)
-= Выберите папку с данными игры (в ней лежит System.json)
 
 Set {0} to {1}
 = Задать {0}: {1}
@@ -39371,8 +39317,8 @@ Storehouse
 Other gear
 = Другое снаряжение
 
-Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited.
-= Предметы, Ключевые предметы и Хранилище показывают ваше имущество (предметы, материалы, ключи): измените предмет или его количество (до 999) или выберите предмет для одного из пустых мест в конце, чтобы добавить его. Оружие, броня, талисманы и Пепел войны считаются, но не редактируются.
+Items, Key items and Storage list your goods; weapons, armor, talismans and Ashes of War have lists of their own. Change an item or its quantity, or pick an item for one of the empty slots at the end to add it. A quantity stops at the most the game lets you carry or store.
+= Предметы, Ключевые предметы и Хранилище показывают ваше имущество, а у оружия, брони, талисманов и Пепла войны свои списки. Измените предмет или его количество или выберите предмет для одного из пустых мест в конце, чтобы добавить его. Количество ограничено тем, сколько игра позволяет носить или хранить.
 
 Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
 = Уровень вычисляется из ваших характеристик, а ОЗ, ОК и выносливость — из них при загрузке игры. Экран загрузки показывает старый уровень, пока вы не сохранитесь в игре. Закройте игру перед сохранением. Чтобы выбрать другой слот персонажа, используйте Инструменты › Открыть другой файл в этом архиве.
@@ -40539,6 +40485,175 @@ Learn
 Learn ability
 = Изучить умение
 
+# src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
+
+Flask of Crimson Tears charges
+= Заряды фляги багровых слёз
+
+Flask of Cerulean Tears charges
+= Заряды фляги лазурных слёз
+
+Flask upgrade level
+= Уровень фляг
+
+Wondrous Physick, first tear
+= Чудесный эликсир, первая слеза
+
+Wondrous Physick, second tear
+= Чудесный эликсир, вторая слеза
+
+Great Rune
+= Великая руна
+
+Talisman Pouches
+= Сумки для талисманов
+
+Flasks and Great Rune
+= Фляги и великая руна
+
+The two flasks share up to 14 charges and go up to +12.
+= Две фляги делят до 14 зарядов и улучшаются до +12.
+
+Crystal Tears and Great Runes are picked from the ones you carry. A Great Rune shows here once it's restored at its Divine Tower, and its effect starts when you use a Rune Arc in the game.
+= Хрустальные слёзы и великие руны выбираются из тех, что у вас с собой. Великая руна появляется здесь, когда её сила восстановлена в Божественной башне, а действует она после использования рунической дуги в игре.
+
+Each Talisman Pouch opens one more talisman slot, up to three.
+= Каждая сумка для талисманов открывает ещё одно место для талисмана, всего до трёх.
+
+Bell bearings
+= Шары-колокольчики
+
+Hand in every bell bearing
+= Сдать все шары-колокольчики
+
+A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
+= Отмеченный шар-колокольчик считается отданным двум девам-близнецам в Крепости Круглого стола, и они продают его товары. Если он ещё у вас, он останется среди предметов.
+
+Ash of War
+= Пепел войны
+
+# src/game_ui/crafting.rs (Elden Ring: Shadow of the Erdtree materials)
+
+Beast Horn
+= Beast Horn
+
+Black Pyrefly
+= Black Pyrefly
+
+Blessed Bone Shard
+= Blessed Bone Shard
+
+Congealed Putrescence
+= Congealed Putrescence
+
+Deep-Purple Lily
+= Deep-Purple Lily
+
+Dewgem
+= Dewgem
+
+Dragon's Calorbloom
+= Dragon's Calorbloom
+
+Ember of Messmer
+= Ember of Messmer
+
+Empyrean-Blood Burgeon
+= Empyrean-Blood Burgeon
+
+Finger Mimic
+= Finger Mimic
+
+Fly Mold
+= Fly Mold
+
+Frozen Maggot
+= Frozen Maggot
+
+Furnace Visage
+= Furnace Visage
+
+Gas Stone
+= Gas Stone
+
+Ghostflame Bloom
+= Ghostflame Bloom
+
+Glintslab Firefly
+= Glintslab Firefly
+
+Grave Cricket
+= Grave Cricket
+
+Grave Keeper's Brainpan
+= Grave Keeper's Brainpan
+
+Horn-Strewn Excrement
+= Horn-Strewn Excrement
+
+Knot Resin
+= Knot Resin
+
+Nailstone
+= Nailstone
+
+Nectarblood Burgeon
+= Nectarblood Burgeon
+
+Pearlescent Scale
+= Pearlescent Scale
+
+Rada Fruit
+= Rada Fruit
+
+Rauh Burrow
+= Rauh Burrow
+
+Red Fulgurbloom
+= Red Fulgurbloom
+
+Redflesh Mushroom
+= Redflesh Mushroom
+
+Roundrock
+= Roundrock
+
+Sanguine Amaryllis
+= Sanguine Amaryllis
+
+Scarlet Bud
+= Scarlet Bud
+
+Scorpion Liver
+= Scorpion Liver
+
+Shadow Sunflower
+= Shadow Sunflower
+
+Sharp Gravel Stone
+= Sharp Gravel Stone
+
+Spirit Calculus
+= Spirit Calculus
+
+Spiritgrave Stone
+= Spiritgrave Stone
+
+Swollen Grape
+= Swollen Grape
+
+Toxic Mossling
+= Toxic Mossling
+
+Whiteflesh Mushroom
+= Whiteflesh Mushroom
+
+Winter-Lantern Fly
+= Winter-Lantern Fly
+
+Yellow Fulgurbloom
+= Yellow Fulgurbloom
+
 Add an enchantment
 = Добавить чары
 
@@ -40716,6 +40831,29 @@ Phone numbers
 Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
 = Экран игры: характеристики, снаряжение и заклинания отряда, предметы Тёмного мира, ключевые предметы, оружие, броня и хранилище по названиям, тёмные доллары и Светлый мир в главах 1–5. Любую строку файла можно изменить.
 
+Money is counted in silver (100 = 1 gold, with copper as the decimals). Items are listed by the game's own ids.
+= Деньги считаются в серебре (100 = 1 золотой, медь идёт после запятой). Предметы показаны под внутренними именами игры.
+
+Red points
+= Красные очки
+
+Green points
+= Зелёные очки
+
+Blue points
+= Синие очки
+
+Tools and gear
+= Инструменты и снаряжение
+
+Keeper
+= Смотритель
+This save ({0} MB) is too big to open as a tree in the browser version, so it is shown as hex. Use the desktop app for this one, or use Value search.
+= Это сохранение ({0} МБ) слишком велико, чтобы открыть его деревом в браузерной версии, поэтому оно показано в шестнадцатеричном виде. Используйте для него настольное приложение или поиск значения.
+
+it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
+= он слишком велик для браузерной версии ({0} МБ, а предел {1} МБ). Используйте для него настольное приложение.
+
 # src/game_ui/rpgmaker.rs
 
 (no name)
@@ -40801,3 +40939,17 @@ name, number or value
 
 {0}, event {1}, switch {2}
 = {0}, событие {1}, переключатель {2}
+
+# src/rpgmaker.rs
+
+Battles fought
+= Проведено боёв
+
+Battles escaped
+= Побегов из боя
+
+Battles lost
+= Проиграно боёв
+
+Inside each game's folder, beside RPG_RT.exe
+= В папке самой игры, рядом с RPG_RT.exe

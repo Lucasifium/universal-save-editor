@@ -3509,9 +3509,6 @@ ADF
 ADR classes (bitmask 0–63)
 = Classi ADR (bitmask 0–63)
 
-AGI +
-= AGI +
-
 AGL
 = AGL
 
@@ -4057,9 +4054,6 @@ Armies
 
 Armorer
 = Armaiolo
-
-Armour (by database number)
-= Armatura (per numero di database)
 
 Army
 = Esercito
@@ -5326,9 +5320,6 @@ DEF
 DEX
 = DES
 
-DEX +
-= DES +
-
 DF (accessory)
 = DF (accessorio)
 
@@ -5954,9 +5945,6 @@ Evasion
 
 Eve
 = Eva
-
-Every actor (copied in when someone joins the party)
-= Ogni attore (copiato quando qualcuno si unisce al gruppo)
 
 Every ammo SDU to the highest black market level.
 = Ogni SDU di munizioni al massimo livello del mercato nero.
@@ -7148,9 +7136,6 @@ I
 I understand, let me edit
 = Ho capito, lasciami modificare
 
-INT +
-= INT +
-
 Ice Arrow
 = Freccia di ghiaccio
 
@@ -7381,9 +7366,6 @@ Item Switch
 
 Item stacks
 = Pile di oggetti
-
-Items (by database number)
-= Oggetti (per numero di database)
 
 Items (ids)
 = Oggetti (ID)
@@ -7892,9 +7874,6 @@ Max EP
 Max GMP
 = PMG max
 
-Max HP +
-= PV max +
-
 Max HP includes bonuses; base HP is before them.
 = I PV max includono i bonus; i PV base sono quelli senza bonus.
 
@@ -7915,9 +7894,6 @@ Max RP
 
 Max SP
 = PS max
-
-Max SP +
-= PS max +
 
 Max Syrup Jar
 = Barattolo di sciroppo max
@@ -8214,9 +8190,6 @@ Money earned in total
 
 Money invested with the banker
 = Denaro investito presso il banchiere
-
-Money is counted in silver (100 = 1 gold, with copper as the decimals); technology points (red, green and blue) are in the Tree under _res_v
-= Il denaro è conteggiato in argento (100 = 1 oro, con il rame come decimali); i punti tecnologia (rossi, verdi e blu) si trovano nell'albero sotto _res_v
 
 Money shown on screen
 = Denaro mostrato sullo schermo
@@ -8769,9 +8742,6 @@ Parry
 
 Party (read-only)
 = Squadra (sola lettura)
-
-Party (what the menu and battles use)
-= Squadra (usata da menu e battaglie)
 
 Party and records
 = Squadra e record
@@ -9607,9 +9577,6 @@ SP
 STR
 = FOR
 
-STR +
-= FOR +
-
 Sacrifices
 = Sacrifici
 
@@ -9699,9 +9666,6 @@ SaveGame00.sav / SaveGameNN.sav. The zlib-packed actor records are opened and pa
 
 SaveGameData0.sav (the SAVE header and zlib packing are handled). pg, difficulty, each party member's level, experience, HP, MP and special ability points, and the item counts.
 = SaveGameData0.sav (l'intestazione SAVE e la compressione zlib sono gestite). pg, difficoltà, livello, esperienza, PV, PM e punti abilità speciale di ogni membro del gruppo, e quantità degli oggetti.
-
-SaveN.rxdata. Items, weapons and armour are listed by their number in the game's database (Data/Items.rxdata), with how many you carry. HP and SP above the maximum are cut back by the game. The save keeps the party and every actor as separate copies, so change a party member in both tables.
-= SaveN.rxdata. Oggetti, armi e armature sono elencati con il numero nel database del gioco (Data/Items.rxdata), con la quantità trasportata. PV e PS oltre il massimo vengono riportati indietro dal gioco. Il salvataggio tiene il gruppo e ogni attore come copie separate, quindi modifica un membro del gruppo in entrambe le tabelle.
 
 Save_N_v10.as in the game's save folder (the game's own packing is opened and closed for you; the character file player.dat is shown). The party and the money are here; other entries are the levels. Rubles are the Money item in the player's inventory.
 = Save_N_v10.as nella cartella dei salvataggi del gioco (la compressione del gioco viene aperta e richiusa per te; è mostrato il file del personaggio player.dat). Il gruppo e il denaro sono qui; le altre voci sono i livelli. I rubli sono l'oggetto Money nell'inventario del giocatore.
@@ -10083,9 +10047,6 @@ Skill levels
 
 Skill levels go from 0 to 100.
 = I livelli delle abilità vanno da 0 a 100.
-
-Skill names are in the game's data files; the numbers are their ids.
-= I nomi delle abilità si trovano nei file di dati del gioco; i numeri sono i loro id.
 
 Skill of Wolf
 = Skill of Wolf
@@ -11913,9 +11874,6 @@ Weapon: Parasite Gun
 
 Weapon: Trebuchaxe
 = Arma: Trebuchaxe
-
-Weapons (by database number)
-= Armi (per numero del database)
 
 Weapons and armor (ids per party member)
 = Armi e armature (id per membro del gruppo)
@@ -17140,9 +17098,6 @@ Change perk ranks
 Charm {0}
 = Amuleto {0}
 
-Class {0}. The game works the level out from EXP the next time EXP changes, so raise both: the EXP a level needs depends on the class's curve in the game's data.
-= Classe {0}. Il gioco calcola il livello dai PE la prossima volta che i PE cambiano, quindi aumentare entrambi: i PE necessari per un livello dipendono dalla curva della classe nei dati del gioco.
-
 Consumables, key items and cosmetics you carry; 99 at most of each.
 = Consumabili, oggetti chiave e cosmetici trasportati; massimo 99 per ciascuno.
 
@@ -17253,9 +17208,6 @@ saved {0}
 
 {0} blind next
 = {0} blind successivo
-
-{0} carried ({1})
-= {0} trasportati ({1})
 
 {0} cinematics seen
 = {0} filmati visti
@@ -17646,6 +17598,9 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = Scegli (vuoto) per rimuovere ciò che hai aggiunto qui. Ciò che è equipaggiato o in uno slot rapido non può essere scambiato, e il livello di un'arma resta entro i limiti consentiti.
+
+Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
+= Scegli (vuoto) per rimuovere un oggetto. Ciò che è equipaggiato o in uno slot rapido resta al suo posto, gli oggetti chiave non si possono rimuovere e il livello di un'arma resta entro i limiti consentiti.
 
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = Scegli chi tiene ogni Djinni, in squadra o in attesa, oppure nessuno. Il gioco calcola classe e Psynergy dai Djinn in squadra alla prossima modifica dei Djinn nel suo menu, quindi dopo il caricamento apri il menu Djinn e impostane di nuovo uno. I Djinn che la storia consegna non sono segnati come raccolti nel mondo: il gioco potrebbe offrirli di nuovo.
@@ -27100,9 +27055,6 @@ none found
 {0} found
 = {0} trovati
 
-{0} has no System.json — pick the game's data folder.
-= {0} non contiene System.json: scegli la cartella dei dati del gioco.
-
 {0} has no names to import: {1}.
 = {0} non contiene nomi da importare: {1}.
 
@@ -27936,9 +27888,6 @@ Game screen: gold, rubies, hero souls, ancient souls, zones reached, multipliers
 
 Game screen: gold, runs, wins, streaks and play time. The JSON held inside the save's strings is opened and written back as strings. Checked on a public sample save
 = Schermata del gioco: oro, partite, vittorie, serie e tempo di gioco. Il JSON contenuto nelle stringhe del salvataggio viene aperto e riscritto come stringhe. Verificato su un salvataggio di esempio pubblico
-
-Game screen: gold, steps, the party and every actor (level, EXP, HP, SP and stat bonuses) and the items, weapons and armour you carry, by database number. Checked on public To the Moon saves
-= Schermata del gioco: oro, passi, il gruppo e ogni attore (livello, EXP, PV, PS e bonus alle statistiche) e gli oggetti, le armi e le armature che trasporti, per numero del database. Verificato su salvataggi pubblici di To the Moon
 
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save. Checked on a public save
 = Schermata del gioco: oro, l'EXP in scorta del Dojo, i punti abilità condivisi e la maestria delle armi in scorta, e il legname, i minerali e i tessuti del castello; decifrato con il numero del tuo account Steam e cifrato di nuovo al salvataggio. Verificato su un salvataggio pubblico
@@ -28894,8 +28843,8 @@ Games:
 Game engines:
 = Motori di gioco:
 
-Ren'Py · RPG Maker MV/MZ/XP/VX/VX Ace · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
-= Ren'Py · RPG Maker MV/MZ/XP/VX/VX Ace · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, cifrato) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+= Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, cifrato) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
 
 Data formats:
 = Formati di dati:
@@ -29202,9 +29151,6 @@ Saving stopped unexpectedly. Your changes are still here but not saved. Save aga
 
 Search
 = Cerca
-
-Select the game's data folder (it contains System.json)
-= Seleziona la cartella dei dati del gioco (contiene System.json)
 
 Set {0} to {1}
 = Imposta {0} su {1}
@@ -39373,8 +39319,8 @@ Storehouse
 Other gear
 = Altro equipaggiamento
 
-Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited.
-= Oggetti, Oggetti chiave e Deposito elencano i tuoi beni (oggetti, materiali, chiavi): cambia un oggetto o la sua quantità (fino a 999), oppure scegli un oggetto per uno degli slot vuoti alla fine per aggiungerlo. Armi, armature, talismani e Ceneri di guerra sono contati, non modificati.
+Items, Key items and Storage list your goods; weapons, armor, talismans and Ashes of War have lists of their own. Change an item or its quantity, or pick an item for one of the empty slots at the end to add it. A quantity stops at the most the game lets you carry or store.
+= Oggetti, Oggetti chiave e Deposito elencano i tuoi beni; armi, armature, talismani e Ceneri di guerra hanno elenchi propri. Cambia un oggetto o la sua quantità, oppure scegli un oggetto per uno degli slot vuoti alla fine per aggiungerlo. La quantità si ferma al massimo che il gioco permette di portare o depositare.
 
 Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
 = Il livello viene ricavato dagli attributi, e PS, PM e vigore da questi quando il gioco si carica. La schermata di caricamento mostra il livello precedente finché non salvi nel gioco. Chiudi il gioco prima di salvare. Usa Strumenti › Apri un altro file in questo archivio per scegliere un altro slot personaggio.
@@ -40544,6 +40490,175 @@ Learn
 Learn ability
 = Impara abilità
 
+# src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
+
+Flask of Crimson Tears charges
+= Cariche dell'ampolla di lacrime cremisi
+
+Flask of Cerulean Tears charges
+= Cariche dell'ampolla di lacrime cerulee
+
+Flask upgrade level
+= Livello delle ampolle
+
+Wondrous Physick, first tear
+= Ampolla del balsamo, prima lacrima
+
+Wondrous Physick, second tear
+= Ampolla del balsamo, seconda lacrima
+
+Great Rune
+= Runa maggiore
+
+Talisman Pouches
+= Sacche per talismani
+
+Flasks and Great Rune
+= Ampolle e runa maggiore
+
+The two flasks share up to 14 charges and go up to +12.
+= Le due ampolle condividono fino a 14 cariche e arrivano a +12.
+
+Crystal Tears and Great Runes are picked from the ones you carry. A Great Rune shows here once it's restored at its Divine Tower, and its effect starts when you use a Rune Arc in the game.
+= Le lacrime di cristallo e le rune maggiori si scelgono tra quelle che porti. Una runa maggiore compare qui dopo essere stata ripristinata nella sua Torre divina, e il suo effetto parte quando usi un arco runico nel gioco.
+
+Each Talisman Pouch opens one more talisman slot, up to three.
+= Ogni sacca per talismani apre uno slot talismano in più, fino a tre.
+
+Bell bearings
+= Sfere campana
+
+Hand in every bell bearing
+= Consegna tutte le sfere campana
+
+A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
+= Una sfera campana spuntata conta come consegnata alle Vergini gemelle della Rocca della Tavola rotonda, che ne vendono gli articoli. Se la porti ancora, resta tra i tuoi oggetti.
+
+Ash of War
+= Cenere di guerra
+
+# src/game_ui/crafting.rs (Elden Ring: Shadow of the Erdtree materials)
+
+Beast Horn
+= Beast Horn
+
+Black Pyrefly
+= Black Pyrefly
+
+Blessed Bone Shard
+= Blessed Bone Shard
+
+Congealed Putrescence
+= Congealed Putrescence
+
+Deep-Purple Lily
+= Deep-Purple Lily
+
+Dewgem
+= Dewgem
+
+Dragon's Calorbloom
+= Dragon's Calorbloom
+
+Ember of Messmer
+= Ember of Messmer
+
+Empyrean-Blood Burgeon
+= Empyrean-Blood Burgeon
+
+Finger Mimic
+= Finger Mimic
+
+Fly Mold
+= Fly Mold
+
+Frozen Maggot
+= Frozen Maggot
+
+Furnace Visage
+= Furnace Visage
+
+Gas Stone
+= Gas Stone
+
+Ghostflame Bloom
+= Ghostflame Bloom
+
+Glintslab Firefly
+= Glintslab Firefly
+
+Grave Cricket
+= Grave Cricket
+
+Grave Keeper's Brainpan
+= Grave Keeper's Brainpan
+
+Horn-Strewn Excrement
+= Horn-Strewn Excrement
+
+Knot Resin
+= Knot Resin
+
+Nailstone
+= Nailstone
+
+Nectarblood Burgeon
+= Nectarblood Burgeon
+
+Pearlescent Scale
+= Pearlescent Scale
+
+Rada Fruit
+= Rada Fruit
+
+Rauh Burrow
+= Rauh Burrow
+
+Red Fulgurbloom
+= Red Fulgurbloom
+
+Redflesh Mushroom
+= Redflesh Mushroom
+
+Roundrock
+= Roundrock
+
+Sanguine Amaryllis
+= Sanguine Amaryllis
+
+Scarlet Bud
+= Scarlet Bud
+
+Scorpion Liver
+= Scorpion Liver
+
+Shadow Sunflower
+= Shadow Sunflower
+
+Sharp Gravel Stone
+= Sharp Gravel Stone
+
+Spirit Calculus
+= Spirit Calculus
+
+Spiritgrave Stone
+= Spiritgrave Stone
+
+Swollen Grape
+= Swollen Grape
+
+Toxic Mossling
+= Toxic Mossling
+
+Whiteflesh Mushroom
+= Whiteflesh Mushroom
+
+Winter-Lantern Fly
+= Winter-Lantern Fly
+
+Yellow Fulgurbloom
+= Yellow Fulgurbloom
+
 Add an enchantment
 = Aggiungi un incantesimo
 
@@ -40721,6 +40836,29 @@ Phone numbers
 Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
 = Schermata di gioco: statistiche, equipaggiamento e magie del gruppo, oggetti del Mondo Oscuro, oggetti chiave, armi, armature e deposito per nome, dollari oscuri e il Mondo della Luce, nei capitoli da 1 a 5. Ogni riga del file si può modificare.
 
+Money is counted in silver (100 = 1 gold, with copper as the decimals). Items are listed by the game's own ids.
+= Il denaro è contato in argento (100 = 1 oro, con il rame come decimali). Gli oggetti sono elencati con gli ID del gioco.
+
+Red points
+= Punti rossi
+
+Green points
+= Punti verdi
+
+Blue points
+= Punti blu
+
+Tools and gear
+= Attrezzi ed equipaggiamento
+
+Keeper
+= Custode
+This save ({0} MB) is too big to open as a tree in the browser version, so it is shown as hex. Use the desktop app for this one, or use Value search.
+= Questo salvataggio ({0} MB) è troppo grande per aprirsi come albero nella versione browser, quindi è mostrato in esadecimale. Per questo usa l'app desktop, oppure la ricerca valori.
+
+it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
+= è troppo grande per la versione browser ({0} MB, il massimo è {1} MB). Per questo usa l'app desktop.
+
 # src/game_ui/rpgmaker.rs
 
 (no name)
@@ -40806,3 +40944,17 @@ name, number or value
 
 {0}, event {1}, switch {2}
 = {0}, evento {1}, interruttore {2}
+
+# src/rpgmaker.rs
+
+Battles fought
+= Battaglie combattute
+
+Battles escaped
+= Battaglie evitate
+
+Battles lost
+= Battaglie perse
+
+Inside each game's folder, beside RPG_RT.exe
+= Nella cartella di ogni gioco, accanto a RPG_RT.exe

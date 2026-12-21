@@ -661,8 +661,8 @@ impl App {
                     if !(r.editable || advanced) {
                         continue;
                     }
-                    let shown = top.pointer(&r.ptr).map(widgets::display).unwrap_or_default();
-                    let text = format!("{}\n{}\n{}\n{}\n{shown}", r.name(), r.context(), r.raw_key(), self.model.sections[r.section].title);
+                    let shown = self.model.value(top, i).map(widgets::display).unwrap_or_default();
+                    let text = format!("{}\n{}\n{}\n{}\n{shown}", r.name(), self.model.context(i), r.raw_key(), self.model.sections[r.section()].title);
                     if let Some(s) = score(w, &text) {
                         // A name that matches beats a value or a place that does.
                         let s = if score(w, r.name()).is_some() { s } else { s + 3 };
@@ -682,9 +682,9 @@ impl App {
             .filter(|&i| i < self.model.rows.len())
             .map(|i| {
                 let r = &self.model.rows[i];
-                let shown = top.pointer(&r.ptr).map(widgets::display_shown).unwrap_or_default();
+                let shown = self.model.value(top, i).map(widgets::display_shown).unwrap_or_default();
                 let shown: String = shown.lines().next().unwrap_or("").chars().take(60).collect();
-                Hit { group: Group::Values, act: Act::Value(i), label: super::review::value_name(on_game, r.name()), sub: r.context().to_string(), right: shown, enabled: true, tip: None }
+                Hit { group: Group::Values, act: Act::Value(i), label: super::review::value_name(on_game, r.name()), sub: self.model.context(i), right: shown, enabled: true, tip: None }
             })
             .collect()
     }
@@ -878,7 +878,7 @@ impl App {
     /// Shows row `i` of the Values list: switches to it, opens its section (and the rarely
     /// needed values, when it is one) and scrolls to it.
     pub(super) fn jump_to_row(&mut self, i: usize) {
-        let Some(sec) = self.model.rows.get(i).map(|r| r.section) else { return };
+        let Some(sec) = self.model.rows.get(i).map(|r| r.section()) else { return };
         // Text typed on the Raw JSON tab is applied first, as leaving that tab does; when it
         // isn't valid the tab stays, with the error shown.
         if self.tab == Tab::Raw && !self.commit_raw() {

@@ -3507,9 +3507,6 @@ ADF
 ADR classes (bitmask 0–63)
 = ADR 類別（位掩碼 0–63）
 
-AGI +
-= AGI +
-
 AGL
 = AGL
 
@@ -4055,9 +4052,6 @@ Armies
 
 Armorer
 = 護甲匠
-
-Armour (by database number)
-= 護甲(按資料庫編號)
 
 Army
 = 軍隊
@@ -5338,9 +5332,6 @@ DEF
 DEX
 = DEX
 
-DEX +
-= DEX +
-
 DF (accessory)
 = DF (accessory)
 
@@ -5934,9 +5925,6 @@ Evasion
 
 Eve
 = Eve
-
-Every actor (copied in when someone joins the party)
-= 所有角色(有人加入隊伍時複製)
 
 Every ammo SDU to the highest black market level.
 = 所有彈藥 SDU 提升至黑市最高等級。
@@ -7151,9 +7139,6 @@ I
 I understand, let me edit
 = 我明白，繼續編輯
 
-INT +
-= INT +
-
 Ice Arrow
 = 冰之箭
 
@@ -7390,9 +7375,6 @@ Item Switch
 
 Item stacks
 = 物品堆疊
-
-Items (by database number)
-= 物品(按資料庫編號)
 
 Items (ids)
 = 物品(ID)
@@ -7907,9 +7889,6 @@ Max EP
 Max GMP
 = 最大 GMP
 
-Max HP +
-= 最大 HP +
-
 Max HP includes bonuses; base HP is before them.
 = 最大 HP 包含加成；基礎 HP 為加成前的數值。
 
@@ -7930,9 +7909,6 @@ Max RP
 
 Max SP
 = 最大 SP
-
-Max SP +
-= 最大 SP +
 
 Max Syrup Jar
 = 最大糖漿罐
@@ -8232,9 +8208,6 @@ Money earned in total
 
 Money invested with the banker
 = 投資給銀行家的金錢
-
-Money is counted in silver (100 = 1 gold, with copper as the decimals); technology points (red, green and blue) are in the Tree under _res_v
-= 金錢以銀幣計數(100 = 1 金幣，銅幣為小數部分);科技點數(紅、綠、藍)位於樹中的 _res_v 下
 
 Money shown on screen
 = 螢幕顯示的金錢
@@ -8787,9 +8760,6 @@ Parry
 
 Party (read-only)
 = 隊伍（只讀）
-
-Party (what the menu and battles use)
-= 隊伍（選單和戰鬥使用）
 
 Party and records
 = 隊伍與記錄
@@ -9622,9 +9592,6 @@ SP
 STR
 = STR
 
-STR +
-= STR +
-
 Sacrifices
 = 祭品
 
@@ -9711,9 +9678,6 @@ SaveGame00.sav / SaveGameNN.sav. The zlib-packed actor records are opened and pa
 
 SaveGameData0.sav (the SAVE header and zlib packing are handled). pg, difficulty, each party member's level, experience, HP, MP and special ability points, and the item counts.
 = SaveGameData0.sav(已處理 SAVE 頭和 zlib 壓縮)。pg、難度，以及每位隊員的等級、經驗、HP、MP 和特殊能力點數，還有物品數量。
-
-SaveN.rxdata. Items, weapons and armour are listed by their number in the game's database (Data/Items.rxdata), with how many you carry. HP and SP above the maximum are cut back by the game. The save keeps the party and every actor as separate copies, so change a party member in both tables.
-= SaveN.rxdata。物品、武器和護甲按其在遊戲資料庫(Data/Items.rxdata)中的編號列出，並顯示持有數量。超過上限的 HP 和 SP 會被遊戲削減。存檔將隊伍和每個角色分別儲存為獨立副本，因此請在兩個表中同時修改隊員。
 
 Save_N_v10.as in the game's save folder (the game's own packing is opened and closed for you; the character file player.dat is shown). The party and the money are here; other entries are the levels. Rubles are the Money item in the player's inventory.
 = 遊戲存檔資料夾中的 Save_N_v10.as(遊戲自帶的壓縮會自動解開並重新壓縮；顯示角色檔案 player.dat)。隊伍和金錢在這裡；其他條目為等級。盧布是玩家物品欄中的 Money 物品。
@@ -10143,9 +10107,6 @@ Skill levels
 
 Skill levels go from 0 to 100.
 = 技能等級範圍為0–100。
-
-Skill names are in the game's data files; the numbers are their ids.
-= 技能名稱在遊戲資料檔案中，數字是其ID。
 
 Skill of Wolf
 = Skill of Wolf
@@ -11977,9 +11938,6 @@ Weapon: Parasite Gun
 
 Weapon: Trebuchaxe
 = 武器：Trebuchaxe
-
-Weapons (by database number)
-= 武器（按資料庫編號）
 
 Weapons and armor (ids per party member)
 = 武器與護甲（每名隊員的ID）
@@ -17198,9 +17156,6 @@ Change perk ranks
 Charm {0}
 = 護符 {0}
 
-Class {0}. The game works the level out from EXP the next time EXP changes, so raise both: the EXP a level needs depends on the class's curve in the game's data.
-= 職業 {0}。遊戲會在下次 EXP 變化時根據 EXP 重新計算等級，因此請同時提高兩者：升級所需的 EXP 取決於遊戲資料中該職業的曲線。
-
 Consumables, key items and cosmetics you carry; 99 at most of each.
 = 攜帶的消耗品、關鍵物品和外觀物品；每種最多 99 個。
 
@@ -17311,9 +17266,6 @@ saved {0}
 
 {0} blind next
 = 下一個盲注：{0}
-
-{0} carried ({1})
-= 攜帶的{0}（{1}）
 
 {0} cinematics seen
 = 已觀看過場動畫 {0} 個
@@ -17701,6 +17653,9 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = 選擇 (empty) 可移除你在此新增的物品。已裝備或在快捷欄中的物品無法更換，武器等級也會保持在其允許的範圍內。
+
+Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
+= 選擇 (empty) 可移除物品。已裝備或在快捷欄中的物品會保持不動，關鍵物品無法移除，武器等級也會保持在其允許的範圍內。
 
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = 選擇每隻 Djinni 由誰持有：裝備中、待命或無人持有。下次在 Djinn 選單中更換 Djinn 時，遊戲會根據裝備中的 Djinn 計算職業和 Psynergy，所以讀取存檔後請開啟 Djinn 選單並重新設定一隻。劇情贈送的 Djinn 不會在世界中標記為已收集：遊戲可能會再次提供。
@@ -27158,9 +27113,6 @@ none found
 {0} found
 = 找到 {0} 個
 
-{0} has no System.json — pick the game's data folder.
-= {0} 中沒有 System.json — 請選擇遊戲的資料資料夾。
-
 {0} has no names to import: {1}.
 = {0} 中沒有可匯入的名稱：{1}。
 
@@ -27994,9 +27946,6 @@ Game screen: gold, rubies, hero souls, ancient souls, zones reached, multipliers
 
 Game screen: gold, runs, wins, streaks and play time. The JSON held inside the save's strings is opened and written back as strings. Checked on a public sample save
 = 遊戲畫面：金幣、遊玩次數、勝場、連勝和遊戲時間。存檔字串中包含的 JSON 會被開啟，並以字串形式寫回。已在公開的樣本存檔上檢查
-
-Game screen: gold, steps, the party and every actor (level, EXP, HP, SP and stat bonuses) and the items, weapons and armour you carry, by database number. Checked on public To the Moon saves
-= 遊戲畫面：金幣、步數、隊伍和每位角色（等級、EXP、HP、SP 和屬性加成），以及你攜帶的物品、武器和護甲（按資料庫編號）。已在公開的 To the Moon 存檔上檢查
 
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save. Checked on a public save
 = 遊戲畫面：金幣、Dojo 的庫存 EXP、共享技能點和庫存武器熟練度，以及城堡的木材、礦物和布料；使用你的 Steam 帳號解密，並在儲存時重新加密。已在公開存檔上檢查
@@ -28952,8 +28901,8 @@ Games:
 Game engines:
 = 遊戲引擎：
 
-Ren'Py · RPG Maker MV/MZ/XP/VX/VX Ace · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
-= Ren'Py · RPG Maker MV/MZ/XP/VX/VX Ace · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot（store_var、加密） · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+= Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot（store_var、加密） · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
 
 Data formats:
 = 資料格式：
@@ -29260,9 +29209,6 @@ Saving stopped unexpectedly. Your changes are still here but not saved. Save aga
 
 Search
 = 搜尋
-
-Select the game's data folder (it contains System.json)
-= 選擇遊戲的資料資料夾（其中包含 System.json）
 
 Set {0} to {1}
 = 已將 {0} 設為 {1}
@@ -39423,8 +39369,8 @@ Storehouse
 Other gear
 = 其他裝備
 
-Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited.
-= 物品、關鍵物品和儲存列出你的物品（物品、材料、鑰匙）：可更改物品或其數量（最多 999），或在末尾的空格中選一個物品來加入。武器、防具、護符和戰灰只計數，不可編輯。
+Items, Key items and Storage list your goods; weapons, armor, talismans and Ashes of War have lists of their own. Change an item or its quantity, or pick an item for one of the empty slots at the end to add it. A quantity stops at the most the game lets you carry or store.
+= 物品、關鍵物品和儲存列出你的物品；武器、防具、護符和戰灰各有自己的列表。可更改物品或其數量，或在末尾的空格中選一個物品來加入。數量以遊戲允許攜帶或存放的上限為止。
 
 Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
 = 等級由屬性得出，HP、FP 和耐力在遊戲載入時由屬性計算。在遊戲內存檔之前，載入畫面仍顯示舊等級。儲存前請關閉遊戲。要選擇其他角色欄位，請使用 工具 › 開啟此壓縮包中的其他檔案。
@@ -40591,6 +40537,175 @@ Learn
 Learn ability
 = 學習技能
 
+# src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
+
+Flask of Crimson Tears charges
+= 紅露滴聖杯瓶次數
+
+Flask of Cerulean Tears charges
+= 藍露滴聖杯瓶次數
+
+Flask upgrade level
+= 聖杯瓶強化等級
+
+Wondrous Physick, first tear
+= 靈藥聖杯瓶，第一種露滴
+
+Wondrous Physick, second tear
+= 靈藥聖杯瓶，第二種露滴
+
+Great Rune
+= 大盧恩
+
+Talisman Pouches
+= 護符皮袋
+
+Flasks and Great Rune
+= 聖杯瓶和大盧恩
+
+The two flasks share up to 14 charges and go up to +12.
+= 兩種聖杯瓶合計最多 14 次，最高強化到 +12。
+
+Crystal Tears and Great Runes are picked from the ones you carry. A Great Rune shows here once it's restored at its Divine Tower, and its effect starts when you use a Rune Arc in the game.
+= 結晶露滴和大盧恩從你攜帶的當中選擇。大盧恩在對應的神授塔恢復力量後會出現在這裡，在遊戲中使用盧恩彎弧後開始生效。
+
+Each Talisman Pouch opens one more talisman slot, up to three.
+= 每個護符皮袋多開一個護符欄位，最多三個。
+
+Bell bearings
+= 鈴珠
+
+Hand in every bell bearing
+= 交出所有鈴珠
+
+A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
+= 勾選的鈴珠視為已交給圓桌廳堂的雙胞胎老嫗，她們會販售對應的商品。你仍攜帶的鈴珠會留在物品中。
+
+Ash of War
+= 戰灰
+
+# src/game_ui/crafting.rs (Elden Ring: Shadow of the Erdtree materials)
+
+Beast Horn
+= Beast Horn
+
+Black Pyrefly
+= Black Pyrefly
+
+Blessed Bone Shard
+= Blessed Bone Shard
+
+Congealed Putrescence
+= Congealed Putrescence
+
+Deep-Purple Lily
+= Deep-Purple Lily
+
+Dewgem
+= Dewgem
+
+Dragon's Calorbloom
+= Dragon's Calorbloom
+
+Ember of Messmer
+= Ember of Messmer
+
+Empyrean-Blood Burgeon
+= Empyrean-Blood Burgeon
+
+Finger Mimic
+= Finger Mimic
+
+Fly Mold
+= Fly Mold
+
+Frozen Maggot
+= Frozen Maggot
+
+Furnace Visage
+= Furnace Visage
+
+Gas Stone
+= Gas Stone
+
+Ghostflame Bloom
+= Ghostflame Bloom
+
+Glintslab Firefly
+= Glintslab Firefly
+
+Grave Cricket
+= Grave Cricket
+
+Grave Keeper's Brainpan
+= Grave Keeper's Brainpan
+
+Horn-Strewn Excrement
+= Horn-Strewn Excrement
+
+Knot Resin
+= Knot Resin
+
+Nailstone
+= Nailstone
+
+Nectarblood Burgeon
+= Nectarblood Burgeon
+
+Pearlescent Scale
+= Pearlescent Scale
+
+Rada Fruit
+= Rada Fruit
+
+Rauh Burrow
+= Rauh Burrow
+
+Red Fulgurbloom
+= Red Fulgurbloom
+
+Redflesh Mushroom
+= Redflesh Mushroom
+
+Roundrock
+= Roundrock
+
+Sanguine Amaryllis
+= Sanguine Amaryllis
+
+Scarlet Bud
+= Scarlet Bud
+
+Scorpion Liver
+= Scorpion Liver
+
+Shadow Sunflower
+= Shadow Sunflower
+
+Sharp Gravel Stone
+= Sharp Gravel Stone
+
+Spirit Calculus
+= Spirit Calculus
+
+Spiritgrave Stone
+= Spiritgrave Stone
+
+Swollen Grape
+= Swollen Grape
+
+Toxic Mossling
+= Toxic Mossling
+
+Whiteflesh Mushroom
+= Whiteflesh Mushroom
+
+Winter-Lantern Fly
+= Winter-Lantern Fly
+
+Yellow Fulgurbloom
+= Yellow Fulgurbloom
+
 Add an enchantment
 = 新增附魔
 
@@ -40768,6 +40883,29 @@ Phone numbers
 Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
 = 遊戲畫面：第1至5章的隊伍能力值、裝備與法術，暗世界道具、重要物品、武器、防具與倉庫均依名稱顯示，另有暗元與光世界。檔案的每一行都可以編輯。
 
+Money is counted in silver (100 = 1 gold, with copper as the decimals). Items are listed by the game's own ids.
+= 金錢以銀幣計算（100 = 1 金幣，小數部分為銅幣）。物品依遊戲內部 ID 列出。
+
+Red points
+= 紅色點數
+
+Green points
+= 綠色點數
+
+Blue points
+= 藍色點數
+
+Tools and gear
+= 工具與裝備
+
+Keeper
+= 守墓人
+This save ({0} MB) is too big to open as a tree in the browser version, so it is shown as hex. Use the desktop app for this one, or use Value search.
+= 此存檔（{0} MB）太大，無法在瀏覽器版本中以樹狀開啟，因此以十六進位顯示。請使用桌面版應用開啟它，或使用數值搜尋。
+
+it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
+= 檔案對瀏覽器版本來說太大（{0} MB，上限為 {1} MB）。請使用桌面版應用開啟它。
+
 # src/game_ui/rpgmaker.rs
 
 (no name)
@@ -40853,3 +40991,17 @@ name, number or value
 
 {0}, event {1}, switch {2}
 = {0}，事件 {1}，開關 {2}
+
+# src/rpgmaker.rs
+
+Battles fought
+= 戰鬥次數
+
+Battles escaped
+= 逃跑次數
+
+Battles lost
+= 戰敗次數
+
+Inside each game's folder, beside RPG_RT.exe
+= 在各遊戲的資料夾中，與 RPG_RT.exe 同一位置
