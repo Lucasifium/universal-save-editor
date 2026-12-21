@@ -747,6 +747,135 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
+= Para, sosyal nitelikler, sırdaş rütbeleri, eşyalar, Joker'in Persona'ları ve rehber ile her Phantom Thief'in seviyesi, istatistikleri ve yetenekleri.
+
+Compendium
+= Rehber
+
+Compendium ({0} of {1})
+= Rehber ({0}/{1})
+
+e.g. Jack Frost
+= örn. Jack Frost
+
+Register every Persona
+= Tüm Persona'ları kaydet
+
+Every Persona is already registered.
+= Tüm Persona'lar zaten kayıtlı.
+
+Fills the compendium. Personas you already have there keep their level and skills.
+= Rehberi doldurur. Zaten kayıtlı olan Persona'lar seviyelerini ve yeteneklerini korur.
+
+Click a Persona to register it as it starts out, ready to summon from the compendium. The ones already registered stay as they are.
+= Bir Persona'yı başlangıç hâliyle kaydetmek ve rehberden çağırabilmek için tıklayın. Zaten kayıtlı olanlar olduğu gibi kalır.
+
+Pick a Persona for one of Joker's slots, empty ones included, and it arrives as it starts out: level, stats, trait and skills. For the others only the name changes.
+= Joker'in boş olanlar dahil bir yuvasına Persona seçin; seviyesi, istatistikleri, özelliği ve yetenekleriyle başlangıç hâlinde gelir. Diğerlerinde yalnızca isim değişir.
+
+Setting a level also sets the experience it starts at. Stats stay as they are.
+= Seviyeyi değiştirmek, deneyimi de o seviyenin başlangıç değerine getirir. İstatistikler aynı kalır.
+
+Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium
+= Oyun ekranı: para, sosyal nitelikler, sırdaş rütbeleri ve adıyla her eşyanın sayısı ile Joker'in ve her ekip üyesinin Persona'larının HP, SP, seviye, deneyim, istatistik, özellik ve yetenekleri. Joker'in boş yuvalarına Persona ekleyin ve dilediğinizi rehbere kaydedin
+
+Game screen: yen, difficulty, every item by name, the Personas you carry and the compendium, each party member's level, stats and skills, the three social stats and every Social Link rank. Also opens Episode Aigis saves
+= Oyun ekranı: yen, zorluk, adıyla her eşya, taşıdığınız Persona'lar ve rehber, her ekip üyesinin seviyesi, istatistikleri ve yetenekleri, üç sosyal istatistik ve her sosyal bağın derecesi. Episode Aigis kayıtlarını da açar
+
+Yen, difficulty, items, Personas and the compendium, party levels, stats and skills, social stats and Social Link ranks.
+= Yen, zorluk, eşyalar, Persona'lar ve rehber, ekibin seviyeleri, istatistikleri ve yetenekleri, sosyal istatistikler ve sosyal bağ dereceleri.
+
+Level and stats
+= Seviye ve istatistikler
+
+Personas and skills
+= Persona'lar ve yetenekler
+
+Social Links and stats
+= Sosyal bağlar ve istatistikler
+
+Event items
+= Olay eşyaları
+
+Merciless
+= Acımasız
+
+Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills. DLC Personas are listed once the save has them.
+= Boş olanlar dahil herhangi bir yuvaya Persona seçin; kendi seviyesi, istatistikleri ve yetenekleriyle başlangıç hâlinde gelir. DLC Persona'ları, kayıtta varsa listelenir.
+
+Points in each stat. The top rank needs 230 in Academics, 100 in Charm and 80 in Courage.
+= Her istatistiğin puanı. En yüksek derece için Akademik bilgi 230, Çekicilik 100 ve Yiğitlik 80 gerekir.
+
+Only the links you have started are listed. Raising a rank skips its scenes.
+= Yalnızca başlattığınız bağlar listelenir. Dereceyi yükseltmek sahnelerini atlar.
+
+How many of each item you carry, up to 99. Costumes are 0 or 1. Event items are shown, not changed.
+= Her eşyadan kaç tane taşıdığınız, en fazla 99. Kostümler 0 veya 1'dir. Olay eşyaları yalnızca gösterilir.
+
+Yen, level, social stats, Social Link ranks, items, Personas and the compendium, and the party's levels, stats and skills. Keep the .binslot file beside it, as saving updates both.
+= Yen, seviye, sosyal istatistikler, sosyal bağ dereceleri, eşyalar, Persona'lar ve rehber ile ekibin seviyeleri, istatistikleri ve yetenekleri. .binslot dosyasını yanında tutun; kaydederken ikisi de güncellenir.
+
+Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills.
+= Boş olanlar dahil herhangi bir yuvaya Persona seçin; kendi seviyesi, istatistikleri ve yetenekleriyle başlangıç hâlinde gelir.
+
+Friends who haven't joined yet are listed too. The game may set them again when they join.
+= Henüz katılmamış arkadaşlar da listelenir. Oyun, katıldıklarında değerlerini yeniden belirleyebilir.
+
+Only the links you have started are listed. The ranks the story raises are shown, not changed. Raising a rank skips its scenes.
+= Yalnızca başlattığınız bağlar listelenir. Hikâyenin yükselttiği dereceler gösterilir, değiştirilmez. Dereceyi yükseltmek sahnelerini atlar.
+
+Game screen: yen, social stats, Social Link ranks, every item by name, the Personas you carry and the compendium, and each party member's level, stats and skills
+= Oyun ekranı: yen, sosyal istatistikler, sosyal bağ dereceleri, adıyla her eşya, taşıdığınız Persona'lar ve rehber ile her ekip üyesinin seviyesi, istatistikleri ve yetenekleri
+
+Ailment remedies
+= Durum tedavileri
+
+Cooking ingredients
+= Yemek malzemeleri
+
+Game screen: money, Persona points and BOND points, every item by name, the party's levels and skills, and the Personas you carry with the compendium, for each save slot
+= Oyun ekranı: her kayıt slotu için para, Persona puanları ve BOND puanları, adlarıyla tüm eşyalar, grubun seviyeleri ve yetenekleri, taşıdığın Persona'lar ve rehber
+
+How many of each item you carry, up to 99. Equipped gear isn't counted.
+= Her eşyadan kaç tane taşıdığın, en fazla 99. Kuşanılan ekipman sayılmaz.
+
+Level and skills
+= Seviye ve yetenekler
+
+Money, items, the party's levels and skills, and the Personas you carry, for each save slot.
+= Her kayıt slotu için para, eşyalar, grubun seviyeleri ve yetenekleri ve taşıdığın Persona'lar.
+
+Persona 5 Strikers
+= Persona 5 Strikers
+
+Persona 5 Strikers save
+= Persona 5 Strikers kaydı
+
+Persona points
+= Persona puanları
+
+Personas you carry
+= Taşıdığın Persona'lar
+
+Save slot {0}
+= Kayıt slotu {0}
+
+Setting a level also sets the experience it starts at. Futaba always has the protagonist's level.
+= Seviyeyi değiştirmek, o seviyenin başladığı deneyimi de ayarlar. Futaba'nın seviyesi her zaman başkarakterle aynıdır.
+
+Setting a level also sets the experience it starts at. Skills fill up from the first slot, and only the last one can be removed.
+= Seviyeyi değiştirmek, o seviyenin başladığı deneyimi de ayarlar. Yetenekler ilk yerden başlayarak dolar ve yalnızca sonuncusu kaldırılabilir.
+
+Unspent BOND points
+= Harcanmamış BOND puanları
+
+Pick a Persona in the empty place to add it, or None to let the last one go. The one in use has to stay.
+= Eklemek için boş yerde bir Persona seç, sonuncuyu bırakmak için Yok'u seç. Kullanılan Persona kalmak zorunda.
+
+Nothing was saved: an unticked change can't be put back while another one stays. Untick both, or use Undo.
+= Hiçbir şey kaydedilmedi: işareti kaldırılan bir değişiklik, başka biri kaldıkça geri alınamaz. İkisinin de işaretini kaldır ya da Geri Al'ı kullan.
+
 # src/game_ui/ffpr.rs, src/formats.rs
 
 The Sims 4 save: the file grows when you save. Close the game first.
@@ -996,6 +1125,21 @@ Loyalty fills from 0 to 100, then the follower is ready to level up. A follower 
 
 Remove {0}
 = Kaldır: {0}
+
+Poké Ball
+= Poké Topu
+
+Turning this off leaves the Pokémon that is the head.
+= Kapatırsanız baş olan Pokémon kalır.
+
+Move
+= Hamle
+
+PP Ups
+= PP Up
+
+Add a move
+= Hamle ekle
 
 Add a trait…
 = Özellik ekle…
@@ -3188,9 +3332,6 @@ Each character's health, attack, defence, special bars and skill slots (a level-
 
 Beli and the quantity of every coin you already own (by coin id). The object checksums are updated when you save.
 = Beli ve zaten sahip olduğunuz her madeni paranın miktarı (para kimliğine göre). Nesne sağlama toplamları kaydederken güncellenir.
-
-For each save slot: money, Persona points, BOND points and the stacks you already hold of consumables, cooking ingredients, incenses, remedies and skill cards. The checksum is updated when you save.
-= Her kayıt slotu için: para, Persona puanları, BOND puanları ve zaten elinizde bulunan sarf malzemesi, yemek malzemesi, tütsü, ilaç ve yetenek kartı yığınları. Sağlama toplamı kaydederken güncellenir.
 
 Each custom character's level, experience, attribute points and the six attributes (up to 100). The save has no checksum we know of.
 = Her özel karakterin seviyesi, deneyimi, nitelik puanları ve altı niteliği (en fazla 100). Kayıtta bildiğimiz bir sağlama toplamı yoktur.
@@ -8466,9 +8607,6 @@ Moves
 Moves, dream nail and travel
 = Hamleler, rüya çivisi ve seyahat
 
-Moves: {0}
-= Hamleler: {0}
-
 Moxie XP
 = Moxie XP
 
@@ -11366,7 +11504,6 @@ The maximum before items and bonuses; the game adds those on top
 The names are the game's own variables; hover over a section's flag to guess what it does, or leave the rest alone.
 = İsimler oyunun kendi değişkenleridir; ne işe yaradığını tahmin etmek için bir bölümün bayrağının üzerine gelin ya da gerisine dokunmayın.
 
-
 The number is the entry's id in the game's database (the order of the list in the editor, starting at 1). Most games cap a stack at 99.
 = Sayı, girdinin oyunun veri tabanındaki kimliğidir (düzenleyicideki listenin sırası, 1'den başlar). Çoğu oyun bir yığını 99 ile sınırlar.
 
@@ -11426,9 +11563,6 @@ The weapons Alyx has. Their upgrades and loaded rounds aren't edited here.
 
 These are the current amounts; the most a character can have comes from its armour and food, and the game keeps the current amount within it.
 = Bunlar mevcut miktarlardır; bir karakterin sahip olabileceği azami miktar zırhından ve yiyeceğinden gelir ve oyun mevcut miktarı bunun içinde tutar.
-
-These are the points behind each stat's rank. The level follows the experience when the game loads it, so change both together.
-= Bunlar her istatistiğin rütbesinin arkasındaki puanlardır. Seviye, oyun yüklerken deneyimi izler, bu yüzden ikisini birlikte değiştirin.
 
 Thirst
 = Susuzluk
@@ -11873,6 +12007,12 @@ Untrained skills aren't written in the save, so they can't be raised here (spend
 
 Up to 999 of each item. Items you don't have yet can't be added here.
 = Her eşyadan en fazla 999. Henüz sahip olmadığınız eşyalar buraya eklenemez.
+
+Item to add
+= Eklenecek eşya
+
+Up to 999 of each item.
+= Her eşyadan en fazla 999.
 
 Upgrade count
 = Yükseltme sayısı
@@ -12960,9 +13100,6 @@ Aeonian Butterfly
 Aeons
 = Çağlar
 
-Aigis
-= Aigis
-
 Aim
 = Nişan
 
@@ -12971,9 +13108,6 @@ Air experience
 
 Akechi
 = Akechi
-
-Akihiko
-= Akihiko
 
 Albinauric Bloodclot
 = Albinauric Bloodclot
@@ -13953,9 +14087,6 @@ Fusion
 Futaba
 = Futaba
 
-Fuuka
-= Fuuka
-
 GREED
 = AÇGÖZLÜLÜK
 
@@ -14318,17 +14449,11 @@ Joni's Blessing
 Junk
 = Hurda
 
-Junpei
-= Junpei
-
 KILLS
 = ÖLDÜRMELER
 
 Kasumi
 = Kasumi
-
-Ken
-= Ken
 
 Kenshi save
 = Kenshi kaydı
@@ -14371,9 +14496,6 @@ Known recipes
 
 Knuts
 = Knuts
-
-Koromaru
-= Koromaru
 
 Kratos
 = Kratos
@@ -14614,9 +14736,6 @@ Miquella's Lily
 
 Miranda Powder
 = Miranda Powder
-
-Mitsuru
-= Mitsuru
 
 Mobility
 = Hareketlilik
@@ -15178,9 +15297,6 @@ Shell Shards
 
 Shepard
 = Shepard
-
-Shinjiro
-= Shinjiro
 
 Ship speed
 = Gemi hızı
@@ -15862,9 +15978,6 @@ Yggdrasil's Dew
 
 Your squad
 = Ekibiniz
-
-Yukari
-= Yukari
 
 Yuna
 = Yuna
@@ -17499,9 +17612,6 @@ EVs in all: {0} of 510
 Factions ({0})
 = Gruplar ({0})
 
-Holds {0}
-= Taşıdığı: {0}
-
 How many are in each stack (items that don't stack are 1). Names are the item's record (folder: file name).
 = Her yığında kaç tane olduğu (yığınlanmayan eşyalar 1'dir). Adlar eşyanın kaydıdır (klasör: dosya adı).
 
@@ -17624,9 +17734,6 @@ east
 
 game version {0}
 = oyun sürümü {0}
-
-head #{0}, body #{1}
-= kafa no. {0}, gövde no. {1}
 
 holding the {0}
 = {0} tutuyor
@@ -27966,9 +28073,6 @@ Game screen: for each of the three slots the treasures you hold, the medals and 
 Game screen: for each player slot the best time of all twenty missions on every difficulty, all cheats and the control options. The slot's Rare sum is made again on save. Checked on public saves
 = Oyun ekranı: her oyuncu slotu için her zorlukta yirmi görevin tümünün en iyi süresi, tüm hileler ve kontrol seçenekleri. Slotun Rare toplamı kaydederken yeniden üretilir. Herkese açık kayıtlarda denetlendi
 
-Game screen: for each save slot, money, Persona points, BOND points and the consumable, cooking, incense, remedy and skill-card stacks you hold. The encrypted save is opened and its checksum kept right. Checked on a public save
-= Oyun ekranı: her kayıt slotu için para, Persona puanları, BOND puanları ve elinizdeki tüketilebilir, yemek, tütsü, ilaç ve yetenek kartı yığınları. Şifreli kayıt açılır ve sağlama toplamı doğru tutulur. Herkese açık bir kayıtta denetlendi
-
 Game screen: for each slot health (in quarter hearts), magic, rupees, the equipment and wallet, every item, bag and quantity, the figurines, the dungeons' maps, compasses and keys, the songs and quest items and the events (Big Octos, mini-games, postbox and more). Opens the .gci of the NTSC, PAL, Japanese and Korean discs; the sum is made again and the sword, shield and bracelet flags follow the equipment you pick. The heart piece flags, day time and map location are left out. Checked on public saves
 = Oyun ekranı: her slot için sağlık (çeyrek kalp olarak), büyü, rupiler, ekipman ve cüzdan, her eşya, çanta ve miktar, heykelcikler, zindanların haritaları, pusulaları ve anahtarları, şarkılar ve görev eşyaları ile olaylar (Big Octo'lar, mini oyunlar, posta kutusu ve daha fazlası). NTSC, PAL, Japon ve Kore disklerinin .gci dosyasını açar; toplam yeniden üretilir ve kılıç, kalkan ve bilezik bayrakları seçtiğiniz ekipmanı izler. Kalp parçası bayrakları, günün saati ve harita konumu dışarıda bırakılır. Herkese açık kayıtlarda denetlendi
 
@@ -28206,8 +28310,14 @@ Game screen: money, HP and Kiryu's five experience pools; decrypted, with its ch
 Game screen: money, camping supplies and each character's experience, attribute and talent points, attributes and skills. The save's zip is repacked; the rest of its data is kept. Checked on a public save
 = Oyun ekranı: para, kamp erzakı ve her karakterin deneyimi, nitelik ve yetenek puanları, nitelikleri ve becerileri. Kaydın zip'i yeniden paketlenir; verilerinin geri kalanı korunur. Herkese açık bir kayıtta denetlendi
 
-Game screen: money, coins, Battle Points, badges and the difficulty; every Pokémon in the party and PC boxes (fusions shown with their head and body) with level and Exp. kept in step, nature, shiny, happiness, IVs and EVs, and stats worked out again with the game's own formula; and how many of each item is in the bag. Checked on real saves (game versions 5 and 6)
-= Oyun ekranı: para, jetonlar, Battle Points, rozetler ve zorluk; partideki ve PC kutularındaki her Pokémon (füzyonlar başı ve gövdesiyle gösterilir) seviyesi ve Exp'i uyumlu tutularak, doğası, shiny, mutluluk, IV'ler ve EV'ler ile oyunun kendi formülüyle yeniden hesaplanan istatistikler; ve çantada her eşyadan kaç tane olduğu. Gerçek kayıtlarda denetlendi (oyun sürümleri 5 ve 6)
+%USERPROFILE%\Saved Games\<game> (newer ones %APPDATA%\<game>)
+= %USERPROFILE%\Saved Games\<game> (yeniler %APPDATA%\<game>)
+
+Game screen: money, coins and badges; every Pokémon in the party and PC boxes with its nickname, level, Exp. Points, happiness, IVs, EVs and PP; and how many of each item is in the bag. Works with fan games made with Pokémon Essentials that save to Game.rxdata, older versions included
+= Oyun ekranı: para, jetonlar ve rozetler; partideki ve PC kutularındaki her Pokémon'un takma adı, seviyesi, deneyim puanı, mutluluğu, IV'leri, EV'leri ve PP'si; ve çantadaki her eşyanın sayısı. Pokémon Essentials ile yapılmış ve Game.rxdata dosyasına kaydeden hayran oyunlarında çalışır, eski sürümler dahil
+
+Game screen: money, coins, Battle Points, badges and the difficulty; every Pokémon in the party and PC boxes, with its species or the head and body of its fusion, nickname, level, nature, Ability, shiny, held item, moves, IVs and EVs, with the stats kept in step; and the bag, where you can change counts and add or remove items
+= Oyun ekranı: para, jetonlar, Battle Points, rozetler ve zorluk; partideki ve PC kutularındaki her Pokémon'un türü ya da füzyonunun başı ve gövdesi, takma adı, seviyesi, doğası, yeteneği, shiny durumu, tuttuğu eşya, hamleleri, IV ve EV'leri (istatistikler de uyar); ve miktarları değiştirebileceğiniz, eşya ekleyip çıkarabileceğiniz çanta
 
 Game screen: money, each ranger's level, XP, hit points, attributes, skills by name and unspent points, item quantities, fame and faction reputation; unpacked (LZF) and packed again on save.
 = Oyun ekranı: para, her korucunun seviyesi, XP'si, can puanları, nitelikleri, adlarıyla yetenekleri ve harcanmamış puanları, eşya miktarları, şöhret ve hizip itibarı; kaydederken açılır (LZF) ve yeniden paketlenir.
@@ -28550,9 +28660,6 @@ Game screen: which campaign missions are marked complete. Checked on a public sa
 
 Game screen: wrenches, wrenches spent, difficulty, class, player level and the run statistics. Plain Unreal GVAS; checked on a public save
 = Oyun ekranı: İngiliz anahtarları, harcanan İngiliz anahtarları, zorluk, sınıf, oyuncu seviyesi ve koşu istatistikleri. Düz Unreal GVAS; herkese açık bir kayıtta denetlendi
-
-Game screen: yen, each party member's level, experience, HP and SP, the three social stats and every Social Link rank. Opens Steam saves (decrypted and re-encrypted for you). Checked on public sample saves
-= Oyun ekranı: yen, her ekip üyesinin seviyesi, deneyimi, HP'si ve SP'si, üç sosyal istatistik ve her Social Link derecesi. Steam kayıtlarını açar (sizin için şifresi çözülür ve yeniden şifrelenir). Herkese açık örnek kayıtlarda denetlendi
 
 Game screen: your PMC's level, experience, skills, trader standing, health and the roubles, dollars and euros stacks in the stash. The profile is a plain JSON file. Checked on a public profile
 = Oyun ekranı: PMC'nizin seviyesi, deneyimi, yetenekleri, tüccar itibarı, canı ve depodaki ruble, dolar ve euro yığınları. Profil düz bir JSON dosyasıdır. Herkese açık bir profilde denetlendi
@@ -29641,7 +29748,6 @@ YoRHa
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = Bir karakter dosyası. Bir kayıt klasöründe oyun oyuncuyu .sav dosyasından yükler: onu açın (player.bic onunla birlikte güncellenir).
 
-
 Alyx as saved in the current map. The save's description in the game's Load menu (its health, resin and ammo) is written when the game saves, so it shows the old numbers until you save again.
 = Alyx, geçerli haritada kaydedildiği haliyle. Kaydın oyunun Yükle menüsündeki açıklaması (sağlığı, reçinesi ve mühimmatı) oyun kaydettiğinde yazılır, bu yüzden yeniden kaydedene kadar eski sayıları gösterir.
 
@@ -29996,12 +30102,8 @@ XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources,
 YAML: saving rewrites the file, so comments and custom formatting are not kept.
 = YAML: kaydetme dosyayı yeniden yazar, bu yüzden yorumlar ve özel biçimlendirme korunmaz.
 
-
 Yen, level, experience, social stats, the Persona slots in use and every item count. The matching .BINslot file's checksum is updated when you save. Key items are left out (the game needs a flag as well).
 = Yen, seviye, deneyim, sosyal istatistikler, kullanılan Persona slotları ve her eşya sayısı. Eşleşen .BINslot dosyasının sağlama toplamı kaydettiğinizde güncellenir. Anahtar eşyalar dışarıda bırakılır (oyunun ayrıca bir bayrağa ihtiyacı var).
-
-Yen, party HP, SP, level and experience, social stats and Social Link ranks. A value the game left at zero has no record in the file and is not listed.
-= Yen, grubun HP'si ve SP'si, seviye ve deneyim, sosyal istatistikler ve Social Link rütbeleri. Oyunun sıfırda bıraktığı bir değerin dosyada kaydı yoktur ve listelenmez.
 
 pifo.ifo: the player as this auto-save keeps it (the game loads the player from here).
 = pifo.ifo: bu otomatik kaydın tuttuğu haliyle oyuncu (oyun oyuncuyu buradan yükler).
@@ -33262,6 +33364,24 @@ Game screen: red and gold orbs. The save is decrypted with the game's key and it
 = Oyun ekranı: kırmızı ve altın küreler. Kayıt oyunun anahtarıyla çözülür ve sağlama toplamı kayıtta yeniden oluşturulur; çevrim dışı düzenleyin (oyunun çevrim içi özellikleri var). Herkese açık bir kayıtta denetlendi
 
 # Monster Hunter: World
+Item pouch (hunter 1)
+= Eşya kesesi (avcı 1)
+
+Ammo pouch (hunter 1)
+= Cephane kesesi (avcı 1)
+
+Item pouch (hunter 2)
+= Eşya kesesi (avcı 2)
+
+Ammo pouch (hunter 2)
+= Cephane kesesi (avcı 2)
+
+Item pouch (hunter 3)
+= Eşya kesesi (avcı 3)
+
+Ammo pouch (hunter 3)
+= Cephane kesesi (avcı 3)
+
 Ammo box (hunter 1)
 = Cephane kutusu (avcı 1)
 
@@ -33307,8 +33427,8 @@ Hunter 2
 Hunter 3
 = Avcı 3
 
-Game screen: each hunter's zenny and research points and the stacks in the item, ammo, material and decoration boxes, from SAVEDATA1000 (the encryption is undone and redone with the signature). Saves from before Iceborne only: saves written since Iceborne are not supported yet. Checked on a public save
-= Oyun ekranı: SAVEDATA1000 dosyasından her avcının zenny ve araştırma puanları ile eşya, cephane, malzeme ve süs kutularındaki yığınlar (şifreleme imzasıyla birlikte çözülüp yeniden uygulanır). Yalnızca Iceborne öncesi kayıtlar: Iceborne'dan beri yazılan kayıtlar henüz desteklenmiyor. Herkese açık bir kayıtta denetlendi
+Game screen: each hunter's zenny and research points, the stacks in the item, ammo, material and decoration boxes, and the item and ammo pouches, from SAVEDATA1000. Only saves from before Iceborne open; saves written since Iceborne are not supported yet
+= Oyun ekranı: SAVEDATA1000 dosyasından her avcının zenny ve araştırma puanları, eşya, cephane, malzeme ve süs kutularındaki yığınlar ile eşya ve cephane keseleri. Yalnızca Iceborne öncesi kayıtlar açılır; Iceborne'dan beri yazılan kayıtlar henüz desteklenmiyor
 
 HR points
 = AR puanı
@@ -33319,8 +33439,8 @@ Hunter rank
 Zenny
 = Zenny
 
-SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Iceborne (decrypted, then encrypted and signed again on save); saves written since Iceborne are not supported yet. The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999). Ranks, pouches, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
-= Steam\userdata\<account>\582010\remote içindeki SAVEDATA1000, Iceborne öncesi (şifresi çözülür, kaydederken yeniden şifrelenip imzalanır); Iceborne'dan beri yazılan kayıtlar henüz desteklenmiyor. Her avcının zenny ve araştırma puanları ile eşya, cephane, malzeme ve süs kutularındaki yığınlar (1 ile 9.999 arası). Rütbeler, keseler, ekipman ve geri kalanı Ağaç'ta. Önce oyunu kapatın ve Steam Cloud'un eşitlemeyi bitirmesini bekleyin, yoksa kendi kopyasını geri koyabilir. Diğer oyuncular avcınızı çevrimiçi görür, bu yüzden oyunun verebileceği değerler kullanın.
+SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Iceborne (decrypted, then encrypted and signed again on save); saves written since Iceborne are not supported yet. The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999) and in the item and ammo pouches (up to the carry limit). Ranks, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
+= Steam\userdata\<account>\582010\remote içindeki SAVEDATA1000, Iceborne öncesi (şifresi çözülür, kaydederken yeniden şifrelenip imzalanır); Iceborne'dan beri yazılan kayıtlar henüz desteklenmiyor. Her avcının zenny ve araştırma puanları ile eşya, cephane, malzeme ve süs kutularındaki yığınlar (1 ile 9.999 arası) ve eşya ile cephane keselerindeki yığınlar (taşıma sınırına kadar). Rütbeler, ekipman ve geri kalanı Ağaç'ta. Önce oyunu kapatın ve Steam Cloud'un eşitlemeyi bitirmesini bekleyin, yoksa kendi kopyasını geri koyabilir. Diğer oyuncular avcınızı çevrimiçi görür, bu yüzden oyunun verebileceği değerler kullanın.
 
 # 7 Days to Die
 <id>.ttp from %APPDATA%\\7DaysToDie\\Saves\\<world>\\<save>\\Player (on a server, in its Saves folder). The player level, unspent skill points and the five attributes (1 to 10), read from the progression block; checked on player files of versions 1.0 to 2.x (file versions 55 and 57). Perks, books, inventory and the rest stay in the Tree. Close the game or stop the server first; on servers that use EasyAntiCheat, change only your own worlds.
@@ -33330,8 +33450,11 @@ Game screen: the player level, unspent skill points and the five attributes from
 = Oyun ekranı: bir oyuncu .ttp dosyasından oyuncu seviyesi, harcanmamış yetenek puanları ve beş özellik (yalnızca ilerleme bloğu okunup yerinde değiştirilir, dosyanın geri kalanı olduğu gibi kalır). 1.0 ile 2.x sürümlerinin herkese açık oyuncu dosyalarında denetlendi
 
 # Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
-data001Slot.bin from Steam\\userdata\\<account>\\2246340\\remote\\win64_save (opened with your Steam account and encrypted again on save). Each hunter's zenny, Guild Points and Hunter Rank points, and the items in each hunter's item box. Hunter Rank follows from the points when the game loads. Close the game and turn Steam Cloud off for the game first.
-= data001Slot.bin, konum: Steam\userdata\<account>\2246340\remote\win64_save (Steam hesabınla açılır ve kaydederken yeniden şifrelenir). Her avcının zennysi, lonca puanı ve avcı rütbesi puanı ile her avcının eşya sandığındaki eşyalar. Avcı rütbesi oyun yüklenirken puanlardan belirlenir. Önce oyunu kapat ve oyun için Steam Cloud'u kapat.
+Raises every crafting material in the item box to 9,999, the most the box holds of one item. Only materials already in the box are raised. Consumables, ammo, trade-in goods and collaboration items stay as they are.
+= Sandıktaki her üretim malzemesini, bir eşya için en yüksek sayı olan 9.999'a çıkarır. Yalnızca sandıkta zaten bulunan malzemeler artar. Tüketilenler, mühimmat, satılık mallar ve iş birliği eşyaları olduğu gibi kalır.
+
+data001Slot.bin from Steam\\userdata\\<account>\\2246340\\remote\\win64_save (opened with your Steam account and encrypted again on save). Each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box, item pouch and decorations. Hunter Rank follows from the points when the game loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin, konum: Steam\userdata\<account>\2246340\remote\win64_save (Steam hesabınla açılır ve kaydederken yeniden şifrelenir). Her avcının zennysi, lonca puanı ve avcı rütbesi puanı ile her avcının eşya sandığı, eşya kesesi ve süsleri. Avcı rütbesi oyun yüklenirken puanlardan belirlenir. Önce oyunu kapat ve oyun için Steam Cloud'u kapat.
 
 Item box: hunter 1
 = Eşya sandığı: avcı 1
@@ -33351,8 +33474,8 @@ Guild Points
 Hunter Rank points
 = Avcı rütbesi puanı
 
-data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box, the decoration box and the charms in the equipment box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
-= data001Slot.bin to data003Slot.bin (her biri bir avcı), konum: Steam\userdata\<account>\1446780\remote\win64_save (Steam hesabınla açılır ve kaydederken yeniden şifrelenir). Zenny, Kamura puanı, avcı rütbesi, usta rütbesi ve anomali araştırma seviyesi ile puanları eşya sandığı, süs kutusu ve ekipman kutusundaki tılsımlar. Görev ilerlemenin açtığından yüksek bir rütbeyi oyun yüklerken yeniden düşürür. Önce oyunu kapat ve oyun için Steam Cloud'u kapat.
+data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box and pouch, armour upgrade levels, decorations and charms. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin to data003Slot.bin (her biri bir avcı), konum: Steam\userdata\<account>\1446780\remote\win64_save (Steam hesabınla açılır ve kaydederken yeniden şifrelenir). Zenny, Kamura puanı, avcı rütbesi, usta rütbesi ve anomali araştırma seviyesi ile puanları, eşya sandığı ve kesesi, zırh seviyeleri, süsler ve tılsımlar. Görev ilerlemenin açtığından yüksek bir rütbeyi oyun yüklerken yeniden düşürür. Önce oyunu kapat ve oyun için Steam Cloud'u kapat.
 
 Kamura Points
 = Kamura puanı
@@ -33393,11 +33516,11 @@ data000.bin (the last save) or data001Slot.bin (the inn save) from Steam\\userda
 Game screen: gold and Rift Crystals. Decrypted with your Steam account (plain and compressed saves) and encrypted again on save. Built from the game's field names; no public save to check it on yet
 = Oyun ekranı: altın ve yarık kristalleri. Steam hesabınla çözülür (normal ve sıkıştırılmış kayıtlar) ve kaydederken yeniden şifrelenir. Oyunun alan adlarından yapıldı; denetlemek için henüz herkese açık kayıt yok
 
-Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box with item names, the decoration box (counts by name, add new decorations) and the charms in the equipment box (both skills and their levels, slots). Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save
-= Oyun ekranı: zenny, Kamura puanı, avcı rütbesi, usta rütbesi ve anomali araştırma seviyesi ile puanları adlarıyla eşya sandığı, süs kutusu (ada göre sayılar, yeni süs ekleme) ve ekipman kutusundaki tılsımlar (iki yetenek ve seviyeleri, yuvalar). Steam hesabınla çözülür ve kaydederken yeniden şifrelenir; 2023 güncellemesinden önceki şifresiz kayıtlar da açılır. Herkese açık bir kayıtta denetlendi
+Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box by name with items you can add and a Max crafting materials button, pouch counts, armour upgrade levels, the decoration box and the charms in the equipment box, which you can also add. Encrypted saves open with your Steam account; saves from before the 2023 update open without it
+= Oyun ekranı: zenny, Kamura puanları, avcı rütbesi, usta rütbesi ve anomali araştırma seviyesi ile puanları, eşya ekleyebildiğin ve üretim malzemelerini en üste çıkaran düğmesi olan adlarıyla eşya sandığı, kese miktarları, zırh yükseltme seviyeleri, süs kutusu ve ekipman sandığındaki, ekleme de yapabildiğin tılsımlar. Şifreli kayıtlar Steam hesabınla açılır, 2023 güncellemesinden öncekiler hesapsız açılır
 
-Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save
-= Oyun ekranı: her avcının zennysi, lonca puanı ve avcı rütbesi puanı ile adlarıyla her avcının eşya sandığı. Steam hesabınla çözülür ve kaydederken yeniden şifrelenir. Herkese açık bir şablon kayıtta denetlendi
+Game screen: each hunter's zenny, Guild Points and Hunter Rank points, the item box by name with items you can add, pouch counts, and the decorations each hunter owns, which you can also add. Encrypted saves open with your Steam account
+= Oyun ekranı: her avcının zennysi, lonca puanı ve avcı rütbesi puanı, eşya ekleyebildiğin adlarıyla eşya sandığı, kese miktarları ve her avcının, ekleme de yapabildiğin süsleri. Şifreli kayıtlar Steam hesabınla açılır
 
 Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save
 = Oyun ekranı: pezetalar, spineller ve çantadaki her şeyin sayısı, adına göre (silahlar, cephane, şifalı otlar, hazineler, önemli eşyalar ve tılsımlar). Steam hesabınla çözülür ve kaydederken yeniden şifrelenir (herkese açık bir test dosyasında bayt bayt denetlendi). Herkese açık bir kayıtla denendi
@@ -37918,12 +38041,6 @@ Skill {0}
 Personas, traits and skills
 = Persona'lar, özellikler ve yetenekler
 
-Changing a Persona's name leaves its level, stats, skills and trait as they are: set those as well. Names, skills and traits come from the game's own tables.
-= Bir Persona'yı değiştirmek seviyesini, istatistiklerini, yeteneklerini ve özelliğini değiştirmez: onları da ayarlayın. İsimler, yetenekler ve özellikler oyunun kendi tablolarından gelir.
-
-Game screen: money, social stats, Confidant ranks and the count of every item by name, and for Joker and each party member the HP, SP, levels, experience and stats of their Personas, with each Persona, its trait and its eight skills chosen by name from lists (Joker's own Personas included). The encrypted, compressed save is opened and packed again with its checksums kept right. Checked on public saves
-= Oyun ekranı: para, sosyal nitelikler, sırdaş rütbeleri, her eşyanın adıyla sayısı ve Joker ile her ekip üyesi için Persona'larının HP, SP, seviye, deneyim ve istatistikleri; her Persona, özelliği ve sekiz yeteneği listelerden adıyla seçilir (Joker'in kendi Persona'ları dahil). Şifreli, sıkıştırılmış kayıt açılır ve doğru sağlama toplamlarıyla yeniden paketlenir. Herkese açık kayıtlarda denendi
-
 # src/game_ui/screens2.rs (Diablo II items)
 Where
 = Yer
@@ -38107,7 +38224,6 @@ Training manuals
 
 Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up.
 = Oyun ekranı: para, ün ve envanter sekmelerinde her eşyanın adıyla sayısı (her sekme için bir «Hepsini en yükseğe» düğmesiyle, anahtar eşyalar için asla) ve Cesaret, Bilgi ve Liderlik motivasyon puanları. Kayıt şifrelemesi çözülür ve geri konur. Ün yalnızca rütbeyi ve beceri kapasitesini değiştirir, gerçek bir rütbe atlamasının ödüllerini değil.
-
 
 # src/game_ui/stellaris.rs
 
@@ -38294,14 +38410,8 @@ Personas
 {0} weapons
 = {0} silahları
 
-Level and experience aren't worked out from each other, so change both. A Persona's skills are the eight it has learned now; the game still teaches it the rest as it levels.
-= Seviye ve tecrübe birbirinden hesaplanmaz, bu yüzden ikisini de değiştir. Bir Persona'nın becerileri şu an öğrendiği sekiz beceridir; oyun kalanını seviye atladıkça öğretir.
-
 The count of each item you can carry, from 0 to 99. Key items are left out.
 = Taşıyabileceğin her eşyanın sayısı, 0 ile 99 arası. Anahtar eşyalar dahil değildir.
-
-Yen, level, experience, social stats, the Persona slots in use (level, experience, stats, skills) and the item counts. The matching .binslot file's checksum is updated when you save. Key items are left out.
-= Yen, seviye, tecrübe, sosyal istatistikler, kullanımdaki Persona yuvaları (seviye, tecrübe, istatistikler, beceriler) ve eşya sayıları. İlgili .binslot dosyasının sağlama toplamı kaydederken güncellenir. Anahtar eşyalar dahil değildir.
 
 # src/game_ui/stellaris.rs
 
@@ -38377,7 +38487,6 @@ Add this body to the system
 {0} deposits
 = {0} yatak
 
-
 # src/game_ui/stellaris.rs
 
 Add a deposit
@@ -38401,12 +38510,10 @@ New: {0}
 Type a new name; it is kept when you leave the field.
 = Yeni bir ad yazın; alandan çıkınca kaydedilir.
 
-
 # src/game_ui/stellaris.rs
 
 Body:
 = Gök cismi:
-
 
 # src/game_ui/stellaris.rs
 
@@ -38427,7 +38534,6 @@ Cut when you save
 
 Keep this hyperlane
 = Bu hiper şeridi koru
-
 
 # src/game_ui/stellaris.rs
 
@@ -38460,7 +38566,6 @@ A colony is offered planet features only: resource deposits are mined from orbit
 
 Resource deposits are mined from orbit; planet features work once the body is colonised.
 = Kaynak yatakları yörüngeden çıkarılır; gezegen özellikleri cisim kolonileştirilince işe yarar.
-
 
 # src/game_ui/stellaris.rs
 
@@ -38496,7 +38601,6 @@ A new system is written with its star when you save; open the save again to add 
 
 New systems
 = Yeni sistemler
-
 
 # src/game_ui/stellaris.rs
 
@@ -38596,7 +38700,6 @@ Weapon skins
 
 Weapon trinkets
 = Silah süs eşyaları
-
 
 # src/game_ui/stellaris.rs
 
@@ -38865,7 +38968,6 @@ This file should hold JSON but couldn't be read as JSON (line {0}, column {1}), 
 Missing a game?
 = Bir oyun mu eksik?
 
-
 # src/formats.rs (notes about games' saves), src/app/home.rs, src/app/palette.rs
 
 No saves were found in the usual places on this computer. If your game keeps them somewhere else, use Open a file… above.
@@ -39053,7 +39155,6 @@ This is an encrypted Capcom (RE Engine) save, but none of the Steam accounts on 
 
 This save is packed with a compression library that this program doesn't include, and none was found on this computer. It is found automatically when a game that uses it is installed (for example Sekiro or Telltale games); or open the save on a computer that has one.
 = Bu kayıt, bu programın içermediği bir sıkıştırma kitaplığıyla paketlenmiş ve bu bilgisayarda hiçbiri bulunamadı. Onu kullanan bir oyun yüklüyse kendiliğinden bulunur (örneğin Sekiro veya Telltale oyunları); ya da kaydı bu kitaplığın olduğu bir bilgisayarda açın.
-
 
 Game screen: gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The save's gzip blocks are unpacked and packed again with the header and preview kept. Checked on public late-game saves
 = Oyun ekranı: kahramanın ve her yoldaşın altını, deneyimi, nitelik seviyeleri ve beceri puanları ile grup ve kahraman envanterlerindeki yığın boyutları. Kayıttaki gzip blokları açılıp yeniden paketlenir, başlık ve önizleme korunur. Oyunun geç aşamasından herkese açık kayıtlarla denendi
@@ -39261,9 +39362,6 @@ How many of each item you carry (up to 99; outfits 0 or 1). Key items are shown,
 Only Confidants already met are listed. Ranks go to 10; ranks the story raises (Igor, Morgana, Caroline and Justine, Mishima, Yoshida and Sae) are shown, not changed. Raising a rank skips its scenes and the abilities they give may not unlock.
 = Yalnızca tanışılmış sırdaşlar listelenir. Rütbeler 10'a kadar çıkar; hikâyenin yükselttiği rütbeler (Igor, Morgana, Caroline ve Justine, Mishima, Yoshida ve Sae) gösterilir, değiştirilmez. Bir rütbeyi yükseltmek sahnelerini atlar ve verdikleri yetenekler açılmayabilir.
 
-Money, social stats, Confidant ranks, item counts, and HP, SP, levels, experience and Persona stats for the Phantom Thieves (a party member's level is their Persona's).
-= Para, sosyal nitelikler, sırdaş rütbeleri, eşya sayıları ve Phantom Thieves'in HP, SP, seviye, deneyim ve Persona değerleri (bir ekip üyesinin seviyesi Persona'sınınkidir).
-
 # src/game_ui/fallout3nv.rs
 
 Apparel
@@ -39441,7 +39539,6 @@ The game's settings and its civilisations. Each civilisation can be handed to a 
 Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
 = Bir uygarlığı bir insana ya da yapay zekâya verin, sıranın kimde olduğunu değiştirin (biri ayrıldığında hotseat ya da bulut oyunları için) veya altınını ayarlayın. İnanç, şehirler ve birlikler kaydın sıkıştırılmış kısmında, henüz çözülmedi.
 
-
 Game screen: amrita, gold, the seven attributes, and every item by name: the counts of consumables and materials can be changed, gear is listed with its level. The save is decrypted, its checksum made again and encrypted again. Edit offline only. Checked on a public save
 = Oyun ekranı: amrita, altın, yedi özellik ve her eşya adıyla: tüketilebilir eşyaların ve malzemelerin sayısı değiştirilebilir, ekipman seviyesiyle listelenir. Kayıt çözülür, sağlama toplamı yeniden hesaplanır ve tekrar şifrelenir. Yalnızca çevrimdışı düzenleyin. Herkese açık bir kayıtta denetlendi
 
@@ -39500,7 +39597,6 @@ Gold, skills and the number of each carried item can be changed. Perks can't be 
 
 Skills can be changed. Items, gold and perks can't be read in this save.
 = Beceriler değiştirilebilir. Bu kayıtta eşyalar, altın ve avantajlar okunamıyor.
-
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves
 = Oyun ekranı: gil, hikâye ilerlemesi ve Triple Triad kaydı, grubun deneyimi, HP'si ve istatistik bonusları, depolanmış tüm büyüler, Guardian Force'lar, çanta ve Triple Triad kartları (2000 PC sürümünün kayıtları da). Kayıt açılıp yeniden paketlenir ve CRC değeri yeniden yazılır. Herkese açık kayıtlarda denendi
@@ -39589,7 +39685,6 @@ Each character can hold only their own weapons.
 The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
 = Taşıdığınız materyalar ve AP değerleri; 16.777.215 ustalaşılmış demektir. Materya eklemek için boş bir yerde tür seçin (ustalaşılmış başlar; isterseniz AP'yi düşürün).
 
-
 # src/game_ui/survival.rs (Valheim unlocks)
 Biomes
 = Biyomlar
@@ -39663,7 +39758,6 @@ A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam 
 Company
 = Şirket
 
-
 # src/game_ui/octopath.rs
 
 Job skills
@@ -39729,7 +39823,6 @@ Supers owned
 
 The game's own markers for bosses beaten, shop items unlocked and helpers met. A ticked flag is in the save. Unticking one makes the game treat it as not yet reached, and ticking one the game would only set itself later can skip a scene, so change them only when you know what a flag does.
 = Oyunun yenilen patronlar, açılan mağaza eşyaları ve tanışılan yardımcılar için kullandığı kendi işaretleri. İşaretli bir bayrak kayıtta bulunur. İşaretini kaldırmak oyunun onu henüz ulaşılmamış saymasına yol açar; oyunun ancak sonra kendisinin koyacağı bir bayrağı işaretlemek bir sahneyi atlatabilir, bu yüzden bayrakları yalnızca ne yaptığını biliyorsanız değiştirin.
-
 
 Weapons owned
 = Sahip olunan silahlar
@@ -39835,6 +39928,78 @@ Choose Remove to heal a condition completely (an injury, a disease, an addiction
 
 # src/game_ui/mhrise.rs
 
+Fill the pouch of hunter {0}
+= Avcı {0} kesesini doldur
+
+Item pouch of hunter {0} ({1})
+= Avcı {0} eşya kesesi ({1})
+
+Decorations of hunter {0} ({1})
+= Avcı {0} süsleri ({1})
+
+Decorations ({0})
+= Süsler ({0})
+
+Set how many of each decoration the hunter owns, or add one that isn't there yet.
+= Avcının her süsten kaç tane olduğunu ayarla ya da henüz olmayan bir süs ekle.
+
+The item box has no free slot left.
+= Eşya sandığında boş yer kalmadı.
+
+Item to add
+= Eklenecek eşya
+
+Puts one of this item in the box. Set the count in the list afterwards.
+= Bu eşyadan bir tane sandığa koyar. Sayıyı sonra listeden ayarla.
+
+Sunbreak items can be added once the save has a Master Rank.
+= Sunbreak eşyaları, kayıtta usta rütbesi olduğunda eklenebilir.
+
+Item pouch ({0})
+= Eşya kesesi ({0})
+
+Fills every stack in the pouch to the most a hunter can carry of that item.
+= Kesedeki her yığını, avcının o eşyadan taşıyabileceği en yüksek sayıya tamamlar.
+
+Fill the pouch
+= Keseyi doldur
+
+Every stack is already full.
+= Her yığın zaten dolu.
+
+Carry limit
+= Taşıma sınırı
+
+The normal pouch and the ammo and coating pouch. Change what is in them in the game.
+= Normal kese ile mühimmat ve kaplama kesesi. İçindekileri oyunda değiştir.
+
+Armour ({0})
+= Zırh ({0})
+
+Raises every armour piece in the equipment box to its highest level. No zenny or armour spheres are spent.
+= Ekipman kutusundaki her zırh parçasını en yüksek seviyesine çıkarır. Zenny veya zırh küresi harcanmaz.
+
+Upgrade all armour
+= Tüm zırhı yükselt
+
+e.g. helm
+= örn. helm
+
+Highest level
+= En yüksek seviye
+
+In the game the highest levels open up with your rank.
+= Oyunda en yüksek seviyeler rütbenle birlikte açılır.
+
+Add a charm
+= Tılsım ekle
+
+Puts a rarity 7 charm with one skill in a free slot. Set its skills, levels and slots in the list.
+= Boş bir yere tek yetenekli, nadirliği 7 olan bir tılsım koyar. Yeteneklerini, seviyelerini ve yuvalarını listeden ayarla.
+
+The equipment box has no free slot left.
+= Ekipman kutusunda boş yer kalmadı.
+
 A skill's level goes from 1 to that skill's highest level. Slots read largest first (3-2-1 is one level 3, one level 2 and one level 1 slot) and can be changed only while no decoration is set in the charm.
 = Bir yeteneğin seviyesi 1'den o yeteneğin en yüksek seviyesine kadar gider. Yuvalar büyükten küçüğe okunur (3-2-1, birer tane 3., 2. ve 1. seviye yuva demektir) ve yalnızca tılsımda hiç süs takılı değilken değiştirilebilir.
 
@@ -39870,7 +40035,6 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = Yetenek {0} seviyesi
-
 
 # src/game_ui/ffpr.rs
 
@@ -40441,10 +40605,8 @@ Line {0}, column {1}: {2}
 Dye colour
 = Boya rengi
 
-
 Enchantment level
 = Büyü seviyesi
-
 
 Default colour
 = Varsayılan renk
@@ -40505,7 +40667,6 @@ Block up
 
 Block up plus
 = Blok ++
-
 
 Fragments
 = Parçalar
@@ -40606,6 +40767,18 @@ Learn
 
 Learn ability
 = Yetenek öğren
+
+Pokémon fan game
+= Pokémon hayran oyunu
+
+The save only keeps the number of each item. The names are in the game's own files.
+= Kayıtta her eşyanın yalnızca numarası var. Adları oyunun kendi dosyalarında.
+
+Pokémon number {0}
+= {0} numaralı Pokémon
+
+This Pokémon isn't one of the main games', or this game changed it, so its level isn't shown and its stats change when it next levels up.
+= Bu Pokémon ana oyunlarda yok ya da bu oyun onu değiştirmiş. Bu yüzden seviyesi gösterilmez ve istatistikleri bir sonraki seviye atlayışında değişir.
 
 This save is a database, which the browser version can't open. The downloaded app can.
 = Bu kayıt bir veritabanı ve tarayıcı sürümü onu açamıyor. İndirilen uygulama açabilir.
@@ -41030,7 +41203,22 @@ House upgrades
 Deepest mine level
 = En derin maden katı
 
-# src/game_ui/rpgmaker.rs
+Changing a Pokémon's level, IVs, AVs, nature or friendship also sets its stats and CP. Your partner Pokémon can't be changed into another one. This works on saves you extract from your console (JKSV, Checkpoint) or from a Switch emulator.
+= Bir Pokémon'un seviyesini, IV'lerini, AV'lerini, doğasını veya dostluğunu değiştirmek istatistiklerini ve CP'sini de ayarlar. Partner Pokémon'un başka bir Pokémon'a dönüştürülemez. Konsoldan (JKSV, Checkpoint) veya bir Switch emülatöründen aldığın kayıtlarla çalışır.
+
+Rival's name
+= Rakibin adı
+
+TMs
+= TM'ler
+
+Genderless
+= Cinsiyetsiz
+
+Alolan
+= Alola
+
+# RPG Maker and Ren'Py
 
 (no name)
 = (adsız)
@@ -41116,7 +41304,7 @@ name, number or value
 {0}, event {1}, switch {2}
 = {0}, olay {1}, anahtar {2}
 
-# src/game_ui/rpgmaker.rs
+# RPG Maker and Ren'Py
 
 Battles fought
 = Yapılan savaşlar
@@ -41130,7 +41318,7 @@ Battles lost
 Inside each game's folder, beside RPG_RT.exe
 = Her oyunun klasöründe, RPG_RT.exe'nin yanında
 
-# src/game_ui/rpgmaker.rs
+# RPG Maker and Ren'Py
 
 {0} lines and scenes seen
 = Görülen satır ve sahne: {0}
@@ -41153,7 +41341,7 @@ This file is shared by every save of the game.
 These are the game's own variable names; values inside characters or other objects are shown as name.value. Each save keeps its own copy.
 = Bunlar oyunun kendi değişken adlarıdır. Karakterlerin veya diğer nesnelerin içindeki değerler ad.değer olarak gösterilir. Her kayıt kendi kopyasını tutar.
 
-# src/app/welcome.rs
+# RPG Maker and Ren'Py
 
 Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
 = Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, şifreli) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)

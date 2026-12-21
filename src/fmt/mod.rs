@@ -173,6 +173,7 @@ pub mod oni_map;
 pub mod owlcat;
 pub(crate) mod ree;
 pub mod mhrise_names;
+pub mod mhwilds_names;
 mod ree_names;
 mod ree_names_more;
 pub(crate) mod er_items;
@@ -199,7 +200,10 @@ pub mod moai;
 pub mod hades_data;
 pub mod luabins;
 pub mod essentials;
+pub mod essentials_classic;
+pub mod pif;
 pub mod marshal;
+mod marshal_graph;
 pub mod msgpack;
 pub mod nightreign;
 pub mod ninesols;
@@ -264,8 +268,13 @@ pub mod redpkg;
 mod cyberpunk_names;
 pub mod kenshi;
 pub mod p3r;
+mod p3r_forms;
+mod p3r_tables;
 pub mod p4g;
+mod p4g_forms;
 mod p4g_tables;
+mod p5s;
+mod p5s_tables;
 pub mod ao;
 pub mod p3p;
 mod p3p_tables;
@@ -275,7 +284,9 @@ pub mod dead_rising;
 pub mod ff13;
 pub mod ff13_tables;
 pub mod ffr;
+mod persona;
 pub mod p5r;
+mod p5r_forms;
 mod p5r_items;
 mod p5r_tables;
 pub mod astlibra;
@@ -449,6 +460,7 @@ pub mod plistf;
 pub mod pokemon12;
 pub mod pkm;
 pub mod pkm_3ds;
+pub mod pkm_lgpe;
 pub mod pkm_nds;
 pub mod pkm_switch;
 pub mod pokemon3;
@@ -838,6 +850,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if pkm_3ds::looks(d) {
         if let Ok(t) = pkm_3ds::parse(d) {
+            return Some(t);
+        }
+    }
+    if pkm_lgpe::looks(d) {
+        if let Ok(t) = pkm_lgpe::parse(d) {
             return Some(t);
         }
     }

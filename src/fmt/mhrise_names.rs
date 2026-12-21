@@ -2,7 +2,115 @@
 //!
 //! Skill ids: `snow.data.DataDef.PlEquipSkillId` (1 to 111 for the base game, 112 on for Sunbreak),
 //! with each skill's highest level. Decoration ids: `snow.equip.DecorationsId` (1 to 108 base, 109 on
-//! Sunbreak). Facts from the game's own text, checked against two public data dumps.
+//! Sunbreak). Item carry limits and armour upgrade steps are in here too. Facts from the game's
+//! own tables as mhrice.info lists them, checked against a second public data dump.
+
+use std::collections::HashMap;
+use std::sync::OnceLock;
+
+/// An item the save can hold.
+#[derive(Clone, Copy, Debug)]
+pub struct Item {
+    pub id: u32,
+    /// How many a hunter can carry in the pouch.
+    pub carry: u8,
+    /// Whether the screen offers it as a new item: consumables, ammo, coatings and crafting
+    /// materials, not quest supplies, room decorations or trade-in goods.
+    pub addable: bool,
+}
+
+pub fn items() -> &'static [Item] {
+    static ITEMS: OnceLock<Vec<Item>> = OnceLock::new();
+    ITEMS.get_or_init(|| read_items(include_str!("data/mhrise_items.tsv")))
+}
+
+/// Rows of `id, carry limit, 1 when it is offered as a new item`.
+pub(super) fn read_items(tsv: &str) -> Vec<Item> {
+    tsv.lines()
+        .filter_map(|l| {
+            let mut f = l.split('\t');
+            Some(Item { id: f.next()?.parse().ok()?, carry: f.next()?.parse().ok()?, addable: f.next()? == "1" })
+        })
+        .collect()
+}
+
+pub fn item(id: i64) -> Option<&'static Item> {
+    let id = u32::try_from(id).ok()?;
+    items().binary_search_by_key(&id, |i| i.id).ok().map(|i| &items()[i])
+}
+
+/// An armour piece: its name and which row of `ARMOR_LEVELS` its upgrades follow.
+#[derive(Clone, Copy, Debug)]
+pub struct Armor {
+    pub table: u8,
+    pub name: &'static str,
+}
+
+pub fn armor(id: i64) -> Option<Armor> {
+    static ARMOR: OnceLock<HashMap<i64, Armor>> = OnceLock::new();
+    ARMOR
+        .get_or_init(|| {
+            include_str!("data/mhrise_armor.tsv")
+                .lines()
+                .filter_map(|l| {
+                    let mut f = l.split('\t');
+                    Some((f.next()?.parse().ok()?, Armor { table: f.next()?.parse().ok()?, name: f.next()? }))
+                })
+                .collect()
+        })
+        .get(&id)
+        .copied()
+}
+
+/// The upgrade points (`_BuildupPoint`) a piece of this table has at each level, level 1 first.
+pub fn level_points(table: u8) -> Option<&'static [i64]> {
+    static POINTS: OnceLock<HashMap<u8, Vec<i64>>> = OnceLock::new();
+    let all = POINTS.get_or_init(|| {
+        ARMOR_LEVELS
+            .iter()
+            .map(|(table, stages)| {
+                let mut points = vec![0];
+                for &(up_to, step) in *stages {
+                    while points.len() < up_to {
+                        points.push(points[points.len() - 1] + step);
+                    }
+                }
+                (*table, points)
+            })
+            .collect()
+    });
+    all.get(&table).map(Vec::as_slice)
+}
+
+/// Per upgrade table: `(up to this level, points each level takes)`.
+const ARMOR_LEVELS: &[(u8, &[(usize, i64)])] = &[
+    (0, &[(3, 1), (6, 2), (11, 5), (16, 10), (28, 20), (34, 40)]),
+    (1, &[(2, 2), (7, 5), (12, 10), (28, 20), (30, 40)]),
+    (2, &[(4, 5), (9, 10), (22, 20), (27, 40)]),
+    (3, &[(2, 5), (7, 10), (19, 20), (26, 40)]),
+    (4, &[(4, 10), (12, 20), (23, 40)]),
+    (5, &[(2, 10), (12, 20), (21, 40), (22, 80)]),
+    (6, &[(1, 10)]),
+    (7, &[(1, 10), (4, 20)]),
+    (8, &[(11, 20), (18, 40), (20, 80)]),
+    (9, &[(4, 20), (11, 40), (15, 80), (16, 200)]),
+    (10, &[(4, 20), (11, 40), (15, 80), (16, 200)]),
+    (11, &[(6, 40), (10, 80), (11, 200)]),
+    (12, &[(6, 40), (10, 80), (11, 200)]),
+    (13, &[(8, 80), (11, 200)]),
+    (14, &[(6, 40), (8, 80), (9, 0), (10, 80), (11, 200)]),
+    (15, &[(8, 80), (11, 200)]),
+    (16, &[(8, 80), (9, 0), (10, 80), (11, 200)]),
+    (17, &[(3, 80), (11, 200)]),
+    (18, &[(3, 80), (11, 200)]),
+    (19, &[(10, 200), (16, 400), (22, 800), (37, 1200)]),
+    (20, &[(4, 200), (10, 400), (16, 800), (33, 1200)]),
+    (21, &[(6, 400), (12, 800), (31, 1200)]),
+    (25, &[(4, 400), (9, 800), (31, 1200)]),
+    (26, &[(2, 400), (9, 800), (30, 1200)]),
+    (29, &[(6, 800), (29, 1200)]),
+    (32, &[(3, 10), (4, 20)]),
+];
 
 /// `(skill id, name, highest level)`.
 pub const SKILLS: &[(u32, &str, u8)] = &[

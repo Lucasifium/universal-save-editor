@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+- Persona 5 Royal: add Personas to Joker's empty slots and register any Persona in the compendium. Skill, weapon, gun and accessory names now match the game.
+- Persona 4 Golden: edit the party's levels, stats and skills, Social Link ranks and the compendium, and add new Personas. Setting a level sets its experience too.
+- Persona 3 Reload: edit items, difficulty, Personas and their skills, party stats and the compendium. Episode Aigis saves open too. Ken and Koromaru are no longer swapped.
+- Persona 5 Strikers: add any item, change the party's levels and skills, carry new Personas and fill the compendium.
+- Monster Hunter Rise: add items and charms, fill the pouch, upgrade armour and max crafting materials. Sunbreak items now show by name.
+- Monster Hunter Wilds: add items and decorations, and edit the item pouch.
+- Monster Hunter: World (saves from before Iceborne): edit the item and ammo pouches.
+- Pokémon Infinite Fusion: change a Pokémon's species or fusion, moves, Ability, held item, Poké Ball and nickname, and add or remove bag items.
+- Pokémon: Let's Go, Pikachu! and Let's Go, Eevee! saves open: change species, Alolan forms, levels, IVs, AVs, moves and the bag. Stats and CP follow.
+- Pokémon fan games made with Pokémon Essentials have a screen of their own: money, badges, party, PC boxes and bag.
 - Browser version: Minecraft Bedrock worlds now open. Before, they stopped the page.
 - Browser version: the XCOM 2 profile file no longer stops the page.
 - Browser version: saves it can't open now say so and point to the download.
