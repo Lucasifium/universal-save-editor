@@ -797,10 +797,10 @@ pub fn decode_with(raw: &[u8], opts: &Options) -> Decoded {
         // Larian saves: the screen also reads the package's other files (summary, metadata).
         Some(Layer::Larian { archive, file }) => fmt::larian::parse(&data, archive, file),
         Some(Layer::PdxSav { original, .. }) => pdx_sav_doc(&data, original, opts),
+        Some(Layer::CotlBlocks(_)) => fmt::cotl::parse(&data),
         // Dragon Quest Builders 2's data has no marker of its own: it is only what came out of
         // the game's `aerC` file. (Read from any data of a fitting size, it took other games'
         // saves for it.)
-        Some(Layer::CotlBlocks(_)) => fmt::cotl::parse(&data),
         Some(Layer::Dqb2 { .. }) => fmt::dqb2::parse(&data).ok(),
         // Europa Universalis IV and Crusader Kings II keep the date and the player beside
         // the game state, in the archive's `meta` entry.

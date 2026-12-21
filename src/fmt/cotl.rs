@@ -556,7 +556,11 @@ impl Slot {
                     }
                 }
                 for (i, v) in list.iter().enumerate() {
-                    self.put(out, of, v, before.get(i).copied())?;
+                    // The entry read at this place, unless removing one before it moved a
+                    // record with unknown fields: those are copied from where they were read.
+                    let same = |o: &&(&Value, usize)| unknown(o.0).eq(unknown(v));
+                    let old = before.get(i).filter(same).or_else(|| before.iter().find(same));
+                    self.put(out, of, v, old.copied())?;
                 }
             }
             Ty::Record(r) => {
@@ -575,6 +579,7 @@ impl Slot {
                             at = next;
                         }
                     }
+                    _ if unknown(new).next().is_some() => return Err(CHANGED.into()),
                     _ => {
                         put_len(out, record.fields.len(), Some((0x90, 16)), [0, 0xdc, 0xdd]);
                         for f in &record.fields {
@@ -592,6 +597,11 @@ impl Slot {
     }
 }
 
+/// The fields of a record the table has no name for.
+fn unknown(v: &Value) -> impl Iterator<Item = (&String, &Value)> {
+    v.as_object().into_iter().flatten().filter(|(k, _)| k.starts_with("Field "))
+}
+
 /// Can the format store `v` as a new value of this kind?
 fn fits(ty: &Ty, v: &Value) -> Result<(), String> {
     match ty {
@@ -602,7 +612,7 @@ fn fits(ty: &Ty, v: &Value) -> Result<(), String> {
             for f in fields.iter().flatten() {
                 fits(&f.ty, m.get(&f.name).ok_or(CHANGED)?)?;
             }
-            if m.len() == fields.iter().flatten().count() { Ok(()) } else { Err(CHANGED.into()) }
+            if m.len() == fields.iter().flatten().count() + unknown(v).count() { Ok(()) } else { Err(CHANGED.into()) }
         }
         _ => Err(CHANGED.into()),
     }
@@ -715,6 +725,24 @@ pub(crate) mod tests {
     }
 
     #[test]
+    fn items_with_a_field_the_table_lacks_keep_it() {
+        // Two items of a later version, each with a fourth value.
+        let mut plain = slot(&json!({"CultName": "Flock", "items": [{"type": 77, "quantity": 5, "QuantityReserved": 0}, {"type": 78, "quantity": 9, "QuantityReserved": 0}]}));
+        for (kind, extra) in [(77u8, 41u8), (78, 42)] {
+            let at = plain.windows(2).position(|w| w == [0x93, kind]).unwrap();
+            plain[at] = 0x94;
+            plain.insert(at + 4, extra);
+        }
+        let mut t = parse(&plain).unwrap();
+        assert_eq!(t.view["items"][1]["Field 3"], 42);
+        t.set("/items", json!([{"type": 78, "quantity": 10, "QuantityReserved": 0, "Field 3": 42}, {"type": 7, "quantity": 1, "QuantityReserved": 0}])).unwrap();
+        let back = parse(&t.to_bytes().unwrap()).unwrap();
+        assert_eq!(back.view, t.view);
+        t.set("/items", json!([{"type": 78, "quantity": 10, "QuantityReserved": 0, "Field 3": 43}])).unwrap();
+        assert!(t.to_bytes().is_err());
+    }
+
+    #[test]
     fn one_number_changes_only_its_own_bytes() {
         let plain = slot(&json!({"CultName": "Flock", "BlackSouls": 12, "items": [{"type": 1, "quantity": 5, "QuantityReserved": 0}]}));
         let mut t = parse(&plain).unwrap();
@@ -801,6 +829,19 @@ pub(crate) mod tests {
                 blank.put(&mut items, &Ty::List(Box::new(Ty::Record(schema().iter().position(|r| r.name == "InventoryItem").unwrap()))), &t.view["items"], None).unwrap();
                 let plain = t.to_bytes().unwrap();
                 assert!(plain.windows(items.len()).any(|w| w == items), "items written afresh match the game's own bytes");
+                // An edited copy, for reading with another program.
+                if let Ok(out) = std::env::var("COTL_OUT") {
+                    let mut e = (**t).clone();
+                    let mut items = e.view["items"].as_array().unwrap().clone();
+                    items[0]["quantity"] = json!(123_456);
+                    items.remove(1);
+                    items.push(json!({"type": 7, "quantity": 77, "QuantityReserved": 0}));
+                    e.set("/items", Value::Array(items)).unwrap();
+                    e.set("/PlayerFoundTrinkets", json!([1, 2, 3])).unwrap();
+                    e.set("/Followers/0/XPLevel", json!(42)).unwrap();
+                    e.set("/Followers/0/Traits", json!([4, 9])).unwrap();
+                    std::fs::write(out, encode(&d.layers, &Content::Tree(Box::new(e))).unwrap()).unwrap();
+                }
             } else {
                 println!("{p:?} {:?}", d.layers);
             }

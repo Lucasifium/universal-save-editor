@@ -285,7 +285,8 @@ fn followers(ui: &mut Ui, cx: &mut GameCtx) {
                             let (label, p, lo, hi) = &rows[at];
                             let edits = cx.edits.len();
                             cx.grid_row(ui, label, p, 110.0);
-                            for (_, v) in &mut cx.edits[edits..] {
+                            let read = cx.baseline.pointer(p);
+                            for (_, v) in cx.edits[edits..].iter_mut().filter(|(_, v)| Some(v) != read) {
                                 *v = widgets::clamp_to(Some((Value::from(*lo as i64), Value::from(*hi as i64))), v.take());
                             }
                         }
