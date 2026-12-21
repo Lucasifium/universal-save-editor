@@ -353,6 +353,8 @@ pub mod totk_names;
 pub mod minishcap;
 pub mod mldt;
 pub mod nintendo;
+pub mod xc2;
+pub mod xc2_tables;
 pub mod xc3;
 pub mod xc3_tables;
 pub mod mk64;
@@ -1119,6 +1121,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if mldt::looks(d) {
         if let Ok(t) = mldt::parse(d) {
+            return Some(t);
+        }
+    }
+    if xc2::looks(d) {
+        if let Ok(t) = xc2::parse(d) {
             return Some(t);
         }
     }

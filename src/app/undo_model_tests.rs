@@ -180,7 +180,8 @@ fn run_model(ctx: &egui::Context, path: &Path, seed: u64, steps: usize) -> Optio
     if let Ok(out) = encode(&d.layers, &d.content) {
         let again = decode_with(&out, &d.opts);
         if !crate::formats::verified(&again.content, &d.content) {
-            return Some(fail(&log, "the edited document doesn't read back as itself once written".into()));
+            let diff = crate::bughunt::first_diff(&now_root(&app), crate::corpus_sweep::root(&again.content).unwrap_or(&Value::Null), String::new());
+            return Some(fail(&log, format!("the edited document doesn't read back as itself once written: {}", diff.unwrap_or_default())));
         }
     }
     while !app.undo.is_empty() {
