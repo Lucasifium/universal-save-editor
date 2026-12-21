@@ -17741,6 +17741,9 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = Elige (empty) para quitar lo que añadiste aquí. Lo equipado o en una ranura rápida no se puede cambiar, y el nivel de un arma se mantiene dentro de lo que puede tener.
 
+Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
+= Elige (empty) para quitar un objeto. Lo equipado o en una ranura rápida se queda donde está, los objetos clave no se pueden quitar y el nivel de un arma se mantiene dentro de lo que puede tener.
+
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = Elige quién tiene cada Djinni, en activo o en espera, o nadie. El juego calcula la clase y la Psynergy a partir de los Djinn activos la próxima vez que cambies de Djinn en su propio menú, así que abre el menú de Djinn y activa uno de nuevo tras cargar. Los Djinn que da la historia no se marcan como recogidos en el mundo: el juego puede ofrecerlos otra vez.
 
@@ -39418,8 +39421,8 @@ Storehouse
 Other gear
 = Otro equipo
 
-Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited.
-= Objetos, Objetos clave y Almacenamiento muestran tus bienes (objetos, materiales, llaves): cambia un objeto o su cantidad (hasta 999), o elige un objeto para uno de los huecos vacíos del final para añadirlo. Las armas, armaduras, talismanes y cenizas de guerra se cuentan, no se editan.
+Items, Key items and Storage list your goods; weapons, armor, talismans and Ashes of War have lists of their own. Change an item or its quantity, or pick an item for one of the empty slots at the end to add it. A quantity stops at the most the game lets you carry or store.
+= Objetos, Objetos clave y Almacenamiento muestran tus bienes; las armas, armaduras, talismanes y cenizas de guerra tienen sus propias listas. Cambia un objeto o su cantidad, o elige un objeto para uno de los huecos vacíos del final para añadirlo. La cantidad llega hasta lo máximo que el juego te deja llevar o guardar.
 
 Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
 = El nivel se calcula a partir de tus atributos, y los PV, PF y el aguante a partir de estos al cargar el juego. La pantalla de carga sigue mostrando el nivel anterior hasta que guardes en el juego. Cierra el juego antes de guardar. Usa Herramientas › Abrir otro archivo de este paquete para elegir otra ranura de personaje.
@@ -40577,6 +40580,175 @@ Learn
 
 Learn ability
 = Aprender habilidad
+
+# src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
+
+Flask of Crimson Tears charges
+= Cargas del frasco de lágrimas carmesíes
+
+Flask of Cerulean Tears charges
+= Cargas del frasco de lágrimas cerúleas
+
+Flask upgrade level
+= Nivel de los frascos
+
+Wondrous Physick, first tear
+= Physick milagroso, primera lágrima
+
+Wondrous Physick, second tear
+= Physick milagroso, segunda lágrima
+
+Great Rune
+= Gran runa
+
+Talisman Pouches
+= Bolsas de talismanes
+
+Flasks and Great Rune
+= Frascos y gran runa
+
+The two flasks share up to 14 charges and go up to +12.
+= Los dos frascos comparten hasta 14 cargas y llegan a +12.
+
+Crystal Tears and Great Runes are picked from the ones you carry. A Great Rune shows here once it's restored at its Divine Tower, and its effect starts when you use a Rune Arc in the game.
+= Las lágrimas de cristal y las grandes runas se eligen entre las que llevas. Una gran runa aparece aquí cuando se ha restaurado en su Torre Divina, y su efecto empieza al usar un arco rúnico en el juego.
+
+Each Talisman Pouch opens one more talisman slot, up to three.
+= Cada bolsa de talismanes abre un hueco de talismán más, hasta tres.
+
+Bell bearings
+= Orbes de campana
+
+Hand in every bell bearing
+= Entregar todos los orbes de campana
+
+A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
+= Un orbe de campana marcado cuenta como entregado a las doncellas gemelas de la Mesa Redonda, así que venden sus artículos. Si aún llevas uno, se queda entre tus objetos.
+
+Ash of War
+= Ceniza de guerra
+
+# src/game_ui/crafting.rs (Elden Ring: Shadow of the Erdtree materials)
+
+Beast Horn
+= Beast Horn
+
+Black Pyrefly
+= Black Pyrefly
+
+Blessed Bone Shard
+= Blessed Bone Shard
+
+Congealed Putrescence
+= Congealed Putrescence
+
+Deep-Purple Lily
+= Deep-Purple Lily
+
+Dewgem
+= Dewgem
+
+Dragon's Calorbloom
+= Dragon's Calorbloom
+
+Ember of Messmer
+= Ember of Messmer
+
+Empyrean-Blood Burgeon
+= Empyrean-Blood Burgeon
+
+Finger Mimic
+= Finger Mimic
+
+Fly Mold
+= Fly Mold
+
+Frozen Maggot
+= Frozen Maggot
+
+Furnace Visage
+= Furnace Visage
+
+Gas Stone
+= Gas Stone
+
+Ghostflame Bloom
+= Ghostflame Bloom
+
+Glintslab Firefly
+= Glintslab Firefly
+
+Grave Cricket
+= Grave Cricket
+
+Grave Keeper's Brainpan
+= Grave Keeper's Brainpan
+
+Horn-Strewn Excrement
+= Horn-Strewn Excrement
+
+Knot Resin
+= Knot Resin
+
+Nailstone
+= Nailstone
+
+Nectarblood Burgeon
+= Nectarblood Burgeon
+
+Pearlescent Scale
+= Pearlescent Scale
+
+Rada Fruit
+= Rada Fruit
+
+Rauh Burrow
+= Rauh Burrow
+
+Red Fulgurbloom
+= Red Fulgurbloom
+
+Redflesh Mushroom
+= Redflesh Mushroom
+
+Roundrock
+= Roundrock
+
+Sanguine Amaryllis
+= Sanguine Amaryllis
+
+Scarlet Bud
+= Scarlet Bud
+
+Scorpion Liver
+= Scorpion Liver
+
+Shadow Sunflower
+= Shadow Sunflower
+
+Sharp Gravel Stone
+= Sharp Gravel Stone
+
+Spirit Calculus
+= Spirit Calculus
+
+Spiritgrave Stone
+= Spiritgrave Stone
+
+Swollen Grape
+= Swollen Grape
+
+Toxic Mossling
+= Toxic Mossling
+
+Whiteflesh Mushroom
+= Whiteflesh Mushroom
+
+Winter-Lantern Fly
+= Winter-Lantern Fly
+
+Yellow Fulgurbloom
+= Yellow Fulgurbloom
 
 Add an enchantment
 = Añadir un encantamiento

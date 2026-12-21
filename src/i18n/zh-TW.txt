@@ -17794,6 +17794,9 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = 選擇 (empty) 可移除你在此新增的物品。已裝備或在快捷欄中的物品無法更換，武器等級也會保持在其允許的範圍內。
 
+Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
+= 選擇 (empty) 可移除物品。已裝備或在快捷欄中的物品會保持不動，關鍵物品無法移除，武器等級也會保持在其允許的範圍內。
+
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = 選擇每隻 Djinni 由誰持有：裝備中、待命或無人持有。下次在 Djinn 選單中更換 Djinn 時，遊戲會根據裝備中的 Djinn 計算職業和 Psynergy，所以讀取存檔後請開啟 Djinn 選單並重新設定一隻。劇情贈送的 Djinn 不會在世界中標記為已收集：遊戲可能會再次提供。
 
@@ -39478,8 +39481,8 @@ Storehouse
 Other gear
 = 其他裝備
 
-Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited.
-= 物品、關鍵物品和儲存列出你的物品（物品、材料、鑰匙）：可更改物品或其數量（最多 999），或在末尾的空格中選一個物品來加入。武器、防具、護符和戰灰只計數，不可編輯。
+Items, Key items and Storage list your goods; weapons, armor, talismans and Ashes of War have lists of their own. Change an item or its quantity, or pick an item for one of the empty slots at the end to add it. A quantity stops at the most the game lets you carry or store.
+= 物品、關鍵物品和儲存列出你的物品；武器、防具、護符和戰灰各有自己的列表。可更改物品或其數量，或在末尾的空格中選一個物品來加入。數量以遊戲允許攜帶或存放的上限為止。
 
 Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
 = 等級由屬性得出，HP、FP 和耐力在遊戲載入時由屬性計算。在遊戲內存檔之前，載入畫面仍顯示舊等級。儲存前請關閉遊戲。要選擇其他角色欄位，請使用 工具 › 開啟此壓縮包中的其他檔案。
@@ -40637,6 +40640,175 @@ Learn
 
 Learn ability
 = 學習技能
+
+# src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
+
+Flask of Crimson Tears charges
+= 紅露滴聖杯瓶次數
+
+Flask of Cerulean Tears charges
+= 藍露滴聖杯瓶次數
+
+Flask upgrade level
+= 聖杯瓶強化等級
+
+Wondrous Physick, first tear
+= 靈藥聖杯瓶，第一種露滴
+
+Wondrous Physick, second tear
+= 靈藥聖杯瓶，第二種露滴
+
+Great Rune
+= 大盧恩
+
+Talisman Pouches
+= 護符皮袋
+
+Flasks and Great Rune
+= 聖杯瓶和大盧恩
+
+The two flasks share up to 14 charges and go up to +12.
+= 兩種聖杯瓶合計最多 14 次，最高強化到 +12。
+
+Crystal Tears and Great Runes are picked from the ones you carry. A Great Rune shows here once it's restored at its Divine Tower, and its effect starts when you use a Rune Arc in the game.
+= 結晶露滴和大盧恩從你攜帶的當中選擇。大盧恩在對應的神授塔恢復力量後會出現在這裡，在遊戲中使用盧恩彎弧後開始生效。
+
+Each Talisman Pouch opens one more talisman slot, up to three.
+= 每個護符皮袋多開一個護符欄位，最多三個。
+
+Bell bearings
+= 鈴珠
+
+Hand in every bell bearing
+= 交出所有鈴珠
+
+A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
+= 勾選的鈴珠視為已交給圓桌廳堂的雙胞胎老嫗，她們會販售對應的商品。你仍攜帶的鈴珠會留在物品中。
+
+Ash of War
+= 戰灰
+
+# src/game_ui/crafting.rs (Elden Ring: Shadow of the Erdtree materials)
+
+Beast Horn
+= Beast Horn
+
+Black Pyrefly
+= Black Pyrefly
+
+Blessed Bone Shard
+= Blessed Bone Shard
+
+Congealed Putrescence
+= Congealed Putrescence
+
+Deep-Purple Lily
+= Deep-Purple Lily
+
+Dewgem
+= Dewgem
+
+Dragon's Calorbloom
+= Dragon's Calorbloom
+
+Ember of Messmer
+= Ember of Messmer
+
+Empyrean-Blood Burgeon
+= Empyrean-Blood Burgeon
+
+Finger Mimic
+= Finger Mimic
+
+Fly Mold
+= Fly Mold
+
+Frozen Maggot
+= Frozen Maggot
+
+Furnace Visage
+= Furnace Visage
+
+Gas Stone
+= Gas Stone
+
+Ghostflame Bloom
+= Ghostflame Bloom
+
+Glintslab Firefly
+= Glintslab Firefly
+
+Grave Cricket
+= Grave Cricket
+
+Grave Keeper's Brainpan
+= Grave Keeper's Brainpan
+
+Horn-Strewn Excrement
+= Horn-Strewn Excrement
+
+Knot Resin
+= Knot Resin
+
+Nailstone
+= Nailstone
+
+Nectarblood Burgeon
+= Nectarblood Burgeon
+
+Pearlescent Scale
+= Pearlescent Scale
+
+Rada Fruit
+= Rada Fruit
+
+Rauh Burrow
+= Rauh Burrow
+
+Red Fulgurbloom
+= Red Fulgurbloom
+
+Redflesh Mushroom
+= Redflesh Mushroom
+
+Roundrock
+= Roundrock
+
+Sanguine Amaryllis
+= Sanguine Amaryllis
+
+Scarlet Bud
+= Scarlet Bud
+
+Scorpion Liver
+= Scorpion Liver
+
+Shadow Sunflower
+= Shadow Sunflower
+
+Sharp Gravel Stone
+= Sharp Gravel Stone
+
+Spirit Calculus
+= Spirit Calculus
+
+Spiritgrave Stone
+= Spiritgrave Stone
+
+Swollen Grape
+= Swollen Grape
+
+Toxic Mossling
+= Toxic Mossling
+
+Whiteflesh Mushroom
+= Whiteflesh Mushroom
+
+Winter-Lantern Fly
+= Winter-Lantern Fly
+
+Yellow Fulgurbloom
+= Yellow Fulgurbloom
 
 Add an enchantment
 = 新增附魔
