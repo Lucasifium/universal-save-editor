@@ -747,6 +747,368 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜索驱动器
 
+# data/games (2025 and 2026 games)
+
+Game screen: credits, skill points, upgrade components and skills of every character
+= 游戏界面：每个角色的信用点、技能点、升级组件和技能
+
+Game screen: every player's health, hunger, thirst and carried items, and the world's hunger, thirst and stamina rates
+= 游戏界面：每名玩家的生命、饥饿、口渴和携带物品，以及世界的饥饿、口渴和体力消耗速度
+
+Game screen: money, level, bait, rod upgrades, the camp loan, quests and the fishing journal
+= 游戏界面：金钱、等级、鱼饵、钓竿升级、营地贷款、任务和钓鱼图鉴
+
+Game screen: research points, ammo and the items in the backpack
+= 游戏界面：研究点数、弹药和背包中的物品
+
+Game screen: the crew's money, the day and the views counted towards the quota
+= 游戏界面：团队的金钱、天数和计入指标的观看次数
+
+SaveProfiles.sav from %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Credits, skill points, upgrade components and skills of every character. Each skill goes up to 20. Close the game first.
+= %LOCALAPPDATA%\TheAscent\Saved\SaveGames 中的 SaveProfiles.sav。可编辑每个角色的信用点、技能点、升级组件和技能。每项技能最高 20。请先关闭游戏。
+
+Basic components
+= 基础组件
+
+Advanced components
+= 高级组件
+
+Superior components
+= 卓越组件
+
+Critical hits
+= 暴击
+
+Weapon swap
+= 武器切换
+
+Less spread
+= 降低散布
+
+Nimbleness
+= 灵巧
+
+More skills
+= 更多技能
+
+Tactical recharge
+= 战术充能
+
+webfishing_save_slot_0.sav from %APPDATA%\Godot\app_userdata\webfishing_2_newver. Money, level, bait, rod upgrades, the camp loan, the quests and the fishing journal. Close the game first.
+= %APPDATA%\Godot\app_userdata\webfishing_2_newver 中的 webfishing_save_slot_0.sav。可编辑金钱、等级、鱼饵、钓竿升级、营地贷款、任务和钓鱼图鉴。请先关闭游戏。
+
+Loan level
+= 贷款阶段
+
+Loan left to pay
+= 未还贷款
+
+Rod upgrades
+= 钓竿升级
+
+Chance
+= 几率
+
+Fishing buddy
+= 钓鱼伙伴
+
+Bait capacity
+= 鱼饵上限
+
+Worms
+= 蚯蚓
+
+Crickets
+= 蟋蟀
+
+Leeches
+= 水蛭
+
+Minnows
+= 小鱼
+
+Squid
+= 鱿鱼
+
+Nautiluses
+= 鹦鹉螺
+
+Gilded worms
+= 镀金蚯蚓
+
+Goal
+= 目标
+
+Fishing journal
+= 钓鱼图鉴
+
+Caught
+= 捕获数
+
+Record size (cm)
+= 最大尺寸（厘米）
+
+Save0.bin, Save1.bin or Save2.bin from AppData\LocalLow\Landfall Games\Content Warning\Saves. The crew's money, the day and the views counted towards the quota. Close the game first.
+= AppData\LocalLow\Landfall Games\Content Warning\Saves 中的 Save0.bin、Save1.bin 或 Save2.bin。可编辑团队的金钱、天数和计入指标的观看次数。请先关闭游戏。
+
+Day of the current quota
+= 当前指标的第几天
+
+Views towards the quota
+= 计入指标的观看次数
+
+<world name>.sav from %LOCALAPPDATA%\MISERY\Saved\SaveGames. Every player's health, hunger and thirst, how many of each item they carry (roubles too), and the world's hunger, thirst and stamina rates. A rate of 1 is normal. Players are numbered in the order they joined. Large worlds take a few seconds to open. Close the game first.
+= %LOCALAPPDATA%\MISERY\Saved\SaveGames 中的 <世界名称>.sav。可编辑每名玩家的生命、饥饿和口渴、携带的各种物品数量（包括卢布），以及世界的饥饿、口渴和体力消耗速度。速度 1 为正常。玩家按加入顺序编号。大型世界需要几秒钟才能打开。请先关闭游戏。
+
+Hunger rate
+= 饥饿速度
+
+Thirst rate
+= 口渴速度
+
+World rates
+= 世界速度
+
+Stamina drain rate
+= 体力消耗速度
+
+Carried items
+= 携带物品
+
+world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Research points, ammo and the items in your backpack. Close the game first.
+= %LOCALAPPDATA%\VoidTrain\Saved\SaveGames 下 SaveSlot 或 Autosave 文件夹中的 world.sav。可编辑研究点数、弹药和背包中的物品。请先关闭游戏。
+
+Maps completed
+= 已完成地图
+
+Rifle ammo
+= 步枪弹药
+
+Spread ammo
+= 散射弹药
+
+Hunter ammo
+= 猎用弹药
+
+Special ammo
+= 特殊弹药
+
+HUB_Root_<date>.sav or an Autosave_….sav from %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames. Credits, Intel, the Den's limits, each operator's unspent focus points, bonds, spare gear and influence in every zone. In the gear lists, 1 means you own the item and 0 that it was used or sold. Close the game first.
+= %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames 中的 HUB_Root_<日期>.sav 或 Autosave_….sav。可编辑信用点、情报、基地上限、每名队员未使用的专注点、羁绊、闲置装备以及各区域的影响力。在装备列表中，1 表示拥有该物品，0 表示已使用或已出售。请先关闭游戏。
+
+Facility upgrade resource
+= 设施升级资源
+
+Roster capacity
+= 队员名额
+
+Field tasks per cycle
+= 每周期外勤任务数
+
+Field tasks left this cycle
+= 本周期剩余外勤任务
+
+Black Market refresh cost
+= 黑市刷新费用
+
+Zone influence
+= 区域影响力
+
+Operators
+= 队员
+
+Unspent focus points
+= 未使用专注点
+
+Focus points spent
+= 已用专注点
+
+Bonds
+= 羁绊
+
+Level (-4 to 4)
+= 等级（-4 至 4）
+
+Cross-trainings available
+= 可用联合训练
+
+Utility items
+= 辅助物品
+
+Weapon modifications
+= 武器改装件
+
+SaveGame.sav (or SaveGame_Checkpoint_StartOfDay.sav) from %LOCALAPPDATA%\Samson\Saved\SaveGames. Money, debt, skill points, painkillers, health and adrenaline. The skill branches and collectibles are shown only. Close the game first.
+= %LOCALAPPDATA%\Samson\Saved\SaveGames 中的 SaveGame.sav（或 SaveGame_Checkpoint_StartOfDay.sav）。可编辑金钱、债务、技能点、止痛药、生命值和肾上腺素。技能分支和收集品仅供查看。请先关闭游戏。
+
+Samson
+= 萨姆森
+
+Debt
+= 债务
+
+Painkillers
+= 止痛药
+
+Adrenaline
+= 肾上腺素
+
+Instinct
+= 本能
+
+Aggression
+= 侵略性
+
+Collectibles found
+= 已找到的收集品
+
+Combat magazines
+= 格斗杂志
+
+Car magazines
+= 汽车杂志
+
+Sandwich boards
+= 广告夹板
+
+quicksave.saveskirmish (or another .saveskirmish) from a folder in AppData\LocalLow\Unfrozen\HeroesOldenEra\users\<Steam id>\saves\singleplayer. Every side's resources, and the movement, mana, experience and army of side 1's heroes. Side 1 is the first row of Resources. Large maps take a few seconds to open. Close the game first.
+= AppData\LocalLow\Unfrozen\HeroesOldenEra\users\<Steam ID>\saves\singleplayer 下某个文件夹中的 quicksave.saveskirmish（或其他 .saveskirmish）。可编辑每一方的资源，以及第 1 方英雄的移动力、法力、经验值和军队。第 1 方是资源表的第一行。大地图需要几秒钟才能打开。请先关闭游戏。
+
+Alchemical dust
+= 炼金粉尘
+
+Side 1's heroes
+= 第 1 方的英雄
+
+Side 1's armies
+= 第 1 方的军队
+
+9KingsSettings.json from AppData\LocalLow\SadSocket\9Kings. The experience of every king, which kings and challenges are unlocked, and the extra game modes. Level 99 takes 727,850 experience. Close the game first.
+= AppData\LocalLow\SadSocket\9Kings 中的 9KingsSettings.json。可编辑每位国王的经验值、已解锁的国王和挑战，以及额外的游戏模式。99 级需要 727,850 点经验值。请先关闭游戏。
+
+Kings
+= 国王
+
+Runs won
+= 获胜局数
+
+Game modes
+= 游戏模式
+
+Quest mode unlocked
+= 已解锁任务模式
+
+Multiplayer unlocked
+= 已解锁多人模式
+
+Perfect wins
+= 完美胜利
+
+Profile_1.survival from AppData\LocalLow\Pine Creek Games\Winter Burrow. Skill points, money, friendships, and how many of each item you carry or keep in chests. Close the game first.
+= AppData\LocalLow\Pine Creek Games\Winter Burrow 中的 Profile_1.survival。可编辑技能点、金钱、友谊，以及随身携带和箱子里每种物品的数量。请先关闭游戏。
+
+Your mouse
+= 你的老鼠
+
+Challenge mode
+= 挑战模式
+
+Friendship level
+= 友谊等级
+
+Chests and storage
+= 箱子和储物处
+
+Sulfur_SaveSlot_1.sss from AppData\LocalLow\Perfect Random\Sulfur. SulfCoins and every kind of ammo you carry, plus the hardcore and cheat flags. Close the game first.
+= AppData\LocalLow\Perfect Random\Sulfur 中的 Sulfur_SaveSlot_1.sss。可编辑 SulfCoins 和随身携带的各种弹药，以及硬核和作弊标记。请先关闭游戏。
+
+Hardcore run is over
+= 硬核局已结束
+
+Cheats were used
+= 使用过作弊
+
+Close the game first. The load menu keeps showing the old amounts until the game saves again.
+= 请先关闭游戏。在游戏再次保存之前，读取菜单会显示旧数值。
+
+Close the game first. Gear an operator is wearing is left out of the lists.
+= 请先关闭游戏。队员已装备的物品不在列表中。
+
+Game screen: credits, Intel, roster and field task limits, operators' focus points, bonds, spare gear and the influence in every zone
+= 游戏界面：信用点、情报、队员和外勤任务上限、队员的专注点、羁绊、闲置装备以及各区域的影响力
+
+Game screen: money, debt, skill points, painkillers, health and adrenaline
+= 游戏界面：金钱、债务、技能点、止痛药、生命值和肾上腺素
+
+Game screen: every side's resources, and the movement, mana, experience and armies of side 1's heroes
+= 游戏界面：每一方的资源，以及第 1 方英雄的移动力、法力、经验值和军队
+
+Game screen: each king's experience, the unlocked kings and challenges, and the extra game modes
+= 游戏界面：每位国王的经验值、已解锁的国王和挑战，以及额外的游戏模式
+
+Game screen: skill points, money, friendships and the items in the backpack and chests
+= 游戏界面：技能点、金钱、友谊，以及背包和箱子里的物品
+
+Game screen: SulfCoins, every kind of ammo carried, and the hardcore and cheat flags
+= 游戏界面：SulfCoins、随身携带的各种弹药，以及硬核和作弊标记
+
+9mm ammo
+= 9 毫米弹药
+
+12 gauge shells
+= 12 号霰弹
+
+.50 BMG ammo
+= .50 BMG 弹药
+
+5.56 ammo
+= 5.56 弹药
+
+7.62 ammo
+= 7.62 弹药
+
+Energy cells
+= 能量电池
+
+SulfCoins
+= SulfCoins
+
+Zone Aurek
+= Aurek 区
+
+Zone Besh
+= Besh 区
+
+Zone Cresh
+= Cresh 区
+
+Zone Dorn
+= Dorn 区
+
+Zone Esk
+= Esk 区
+
+Zone Forn
+= Forn 区
+
+Zone Grek
+= Grek 区
+
+Zone Herf
+= Herf 区
+
+Zone Isk
+= Isk 区
+
+Zone Jenth
+= Jenth 区
+
+Zone Krill
+= Krill 区
+
+Zone Leth
+= Leth 区
+
 # src/fmt/bethesda.rs, src/game_ui/dashboards.rs
 
 Gold, skills and the number of each carried item can be changed.
@@ -760,6 +1122,7 @@ Gold and the number of each carried item can be changed. Skills can't be changed
 
 A perk can be raised to its top rank. This uses no perk points, and ranks can't be taken away. Skill and perk requirements aren't checked. Vampire Lord and werewolf perks aren't listed.
 = 特长可以提升到最高等级。不消耗特技点，等级也无法降低。不检查技能和前置特长的要求。吸血鬼领主和狼人的特长不会列出。
+
 Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
 = 金钱、社会能力、协力者等级、物品、Joker 的人格面具和人格面具全书，以及每位怪盗团成员的等级、属性和技能。
 
@@ -961,6 +1324,7 @@ Plated
 
 Powered
 = 动力
+
 # src/game_ui/simple/specs/part_02.rs
 
 A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.
