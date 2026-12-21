@@ -45,11 +45,22 @@ fn stats_with(have: Option<&Value>, set: &[(&str, f64)], drop: &[&str]) -> Value
     Value::Object(o)
 }
 
+/// Puts back a companion's stats; the save may have none yet, so then the whole companion is set.
+fn set_stats(cx: &mut GameCtx, at: &str, stats: Value) {
+    let p = format!("{at}/Stats");
+    if cx.get(&p).is_some() {
+        cx.set(&p, stats);
+    } else if let Some(mut whole) = cx.get(at).cloned() {
+        whole["Stats"] = stats;
+        cx.set(at, whole);
+    }
+}
+
 /// Alive again with full health, as if never killed.
 fn bring_back(cx: &mut GameCtx, kind: i64, at: &str) {
     let stats = stats_with(cx.get(&format!("{at}/Stats")), &[("Health", 100.0), ("Energy", 100.0), ("Hydration", 100.0)], &["Fear", "Anger"]);
+    set_stats(cx, at, stats);
     cx.set(&format!("{at}/State"), Value::from(ALIVE));
-    cx.set(&format!("{at}/Stats"), stats);
     let killed = cx.get(KILLS).and_then(Value::as_array).and_then(|l| l.iter().position(|k| k["TypeId"].as_i64() == Some(kind)));
     if let Some(i) = killed {
         cx.set(&format!("{KILLS}/{i}"), json!({ "TypeId": kind }));
@@ -67,7 +78,7 @@ fn feelings(cx: &GameCtx, at: &str) -> Option<String> {
 /// Full affection, and no anger or fear toward the player.
 fn befriend(cx: &mut GameCtx, at: &str) {
     let stats = stats_with(cx.get(&format!("{at}/Stats")), &[("Affection", 100.0)], &["Fear", "Anger"]);
-    cx.set(&format!("{at}/Stats"), stats);
+    set_stats(cx, at, stats);
     if let Some(p) = feelings(cx, at) {
         let v = stats_with(cx.get(&p), &[("Sentiment", 100.0)], &["Fear", "Anger"]);
         cx.set(&p, v);
@@ -99,7 +110,7 @@ pub fn companions(ui: &mut Ui, cx: &mut GameCtx) {
             ui.horizontal_wrapped(|ui| {
                 if quick_action(ui, &trf("Heal {0}", &[&tr(name)]), tr("Health, energy and hydration to 100."), !fit, tr("Already full.")) {
                     let v = stats_with(cx.get(&stats), &[("Health", 100.0), ("Energy", 100.0), ("Hydration", 100.0)], &[]);
-                    cx.set(&stats, v);
+                    set_stats(cx, at, v);
                 }
                 if quick_action(ui, &trf("Befriend {0}", &[&tr(name)]), tr("Affection to 100, with no fear or anger left."), !friend, tr("Already full.")) {
                     befriend(cx, at);
@@ -172,6 +183,15 @@ mod tests {
         sim["Actors"][1]["Stats"] = json!({"Energy": 100.0, "Health": 100.0, "Hydration": 100.0});
         sim["KillStatsList"][0] = json!({"TypeId": 9});
         assert_eq!(after(&w, |cx| bring_back(cx, 9, &format!("{ACTORS}/1"))), want);
+    }
+
+    #[test]
+    fn a_companion_without_stats_gets_them() {
+        let mut w = world();
+        w["Data"]["VailWorldSim"]["Actors"][1].as_object_mut().unwrap().remove("Stats");
+        let back = after(&w, |cx| bring_back(cx, 9, &format!("{ACTORS}/1")));
+        assert_eq!(back.pointer(&format!("{ACTORS}/1/Stats/Health")), Some(&json!(100.0)));
+        assert_eq!(back.pointer(&format!("{ACTORS}/1/State")), Some(&json!(2)));
     }
 
     #[test]
