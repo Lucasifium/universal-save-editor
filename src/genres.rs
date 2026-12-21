@@ -620,4 +620,6 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("King's Bounty II", "rpg"),
     ("Psychonauts 2", "action"),
     ("South Park: The Stick of Truth", "rpg"),
+    ("Kingdoms of Amalur: Reckoning", "rpg"),
+    ("Kingdoms of Amalur: Re-Reckoning", "rpg"),
 ];

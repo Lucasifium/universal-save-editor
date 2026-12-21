@@ -42789,3 +42789,28 @@ Costume pieces
 = Peças de fantasia
 Patches and strap-ons
 = Emblemas e acessórios
+
+# Kingdoms of Amalur
+
+<number>saveN.sav files from Steam\\userdata\\<id>\\102500\\remote. Potions, reagents and components go by what they do, so a few read differently in the game. Durability can't pass an item's highest durability. Close the game first.
+= Arquivos <number>saveN.sav de Steam\userdata\<id>\102500\remote. Poções, reagentes e componentes têm o nome do seu efeito, então alguns são diferentes no jogo. A durabilidade não passa da durabilidade máxima do item. Feche o jogo antes.
+svd_fmt_5_N.sav files from Steam\\userdata\\<id>\\1041720\\remote\\autocloud\\save, or from %USERPROFILE%\\AppData\\LocalLow\\THQNOnline for GOG. Potions, reagents and components go by what they do, so a few read differently in the game. Durability can't pass an item's highest durability. Close the game first.
+= Arquivos svd_fmt_5_N.sav de Steam\userdata\<id>\1041720\remote\autocloud\save, ou de %USERPROFILE%\AppData\LocalLow\THQNOnline no GOG. Poções, reagentes e componentes têm o nome do seu efeito, então alguns são diferentes no jogo. A durabilidade não passa da durabilidade máxima do item. Feche o jogo antes.
+Game screen: backpack slots, the nine skills, the level and durability of your gear, and the count of potions, repair kits, lockpicks, reagents, shards and components, with a Max crafting materials button
+= Tela do jogo: espaços da mochila, as nove habilidades, o nível e a durabilidade do equipamento e a quantidade de poções, kits de reparo, gazuas, reagentes, fragmentos e componentes, com um botão para maximizar os materiais de criação
+Raises every reagent you carry to a full stack of 99.
+= Leva cada reagente que você tem a uma pilha cheia de 99.
+Blacksmithing
+= Forja
+Detect Hidden
+= Detectar oculto
+Dispelling
+= Dissipação
+Sagecraft
+= Sabedoria
+Highest durability
+= Durabilidade máxima
+Stolen
+= Roubado
+Quest
+= Missão

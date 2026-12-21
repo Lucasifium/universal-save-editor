@@ -15,7 +15,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 |---|---|
 | 7 Days to Die | *Player*: level, unspent skill points and the five attributes, from a player `.ttp` file. |
 | 9 Kings | *Kings*: every king's experience and whether it is unlocked, which challenges are open, and the quest and multiplayer modes, from `9KingsSettings.json`. |
-| South Park: The Stick of Truth | *Backpack*: how many of each consumable you carry, up to 10, with level, place and the number of weapons, costume pieces and patches shown. From `Save Slot NNN.sav` and `Checkpoint N.sav`. |
+| Kingdoms of Amalur: Re-Reckoning | *Hero*: backpack slots, with name, level shown. *Skills*: all nine, from 0 to 10. *Gear*: level, durability and highest durability, and whether it counts as stolen. *Potions* and *Supplies* up to 10 a stack, *Reagents*, *Shards* and *Components* up to 99, with a Max crafting materials button for reagents. From `svd_fmt_5_N.sav`. |
+| Kingdoms of Amalur: Reckoning | *Hero*: backpack slots, with name, level, place and quest shown. *Skills*: all nine, from 0 to 10. *Gear*: level, durability and highest durability, and whether it counts as stolen. *Potions* and *Supplies* up to 10 a stack, *Reagents*, *Shards* and *Components* up to 99, with a Max crafting materials button for reagents. From `<number>saveN.sav`. |
 
 </details>
 
@@ -560,7 +561,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (55)</summary>
+<summary><strong>S</strong> (56)</summary>
 
 | Game | Screen |
 |---|---|
@@ -595,6 +596,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Sonic Adventure 2 | *Chao* (the garden file `SONIC2B__ALF`): the level and the points of the seven stats of every Chao. The main save with rings and emblems isn't editable yet. |
 | Sonic Mania | *Slots*: all eight Mania Mode and three Encore Mode slots (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage). |
 | Sons of the Forest | *Game* (`GameStateSaveData.json`): the day and time. *Weather* (`WeatherSystemSaveData.json`): the season. *Player* (`PlayerStateSaveData.json`): health, stamina, hydration, rest, strength and its level. *Inventory* (`PlayerInventorySaveData.json`): the items carried, by name. Its **Max crafting materials** button fills logs, sticks, rocks, bones, cloth, circuit boards, wire, duct tape, rope, feathers, leaves, small rocks, tech mesh, Solafite ore and printer resin to the game's own carrying limit for each, and leaves weapons, ammo, food, blueprints and story items alone. |
+| South Park: The Stick of Truth | *Backpack*: how many of each consumable you carry, up to 10, with level, place and the number of weapons, costume pieces and patches shown. From `Save Slot NNN.sav` and `Checkpoint N.sav`. |
 | Space Engineers | *World*: the world's rules from `Sandbox.sbc` (inventory, assembler, refinery, welder, grinder and hacking multipliers, environment damage, player limit) and a table of the credits of every identity. Ships, blocks and inventories are in the Tree and in `SANDBOX_0_0_0_.sbs`. |
 | Space Haven | *Fleet*: credits, the day and time, the difficulty options, and a table of each ship's crew with health, food, rest, comfort, mood, the four attributes and every skill level. Resources in storage aren't covered. |
 | Spiritfarer | *Boat*: Glims, the name, play time, quests completed and distance travelled, from `SF_SAVE_GAME<n>.sav`. Items stay in the Tree. |

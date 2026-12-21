@@ -42952,3 +42952,28 @@ Costume pieces
 = 의상 조각
 Patches and strap-ons
 = 패치와 부착물
+
+# Kingdoms of Amalur
+
+<number>saveN.sav files from Steam\\userdata\\<id>\\102500\\remote. Potions, reagents and components go by what they do, so a few read differently in the game. Durability can't pass an item's highest durability. Close the game first.
+= Steam\userdata\<id>\102500\remote의 <number>saveN.sav 파일. 물약, 시약, 부품은 효과로 이름을 붙여 게임과 다를 수 있습니다. 내구도는 아이템의 최대 내구도를 넘을 수 없습니다. 먼저 게임을 종료하세요.
+svd_fmt_5_N.sav files from Steam\\userdata\\<id>\\1041720\\remote\\autocloud\\save, or from %USERPROFILE%\\AppData\\LocalLow\\THQNOnline for GOG. Potions, reagents and components go by what they do, so a few read differently in the game. Durability can't pass an item's highest durability. Close the game first.
+= Steam\userdata\<id>\1041720\remote\autocloud\save(GOG은 %USERPROFILE%\AppData\LocalLow\THQNOnline)의 svd_fmt_5_N.sav 파일. 물약, 시약, 부품은 효과로 이름을 붙여 게임과 다를 수 있습니다. 내구도는 아이템의 최대 내구도를 넘을 수 없습니다. 먼저 게임을 종료하세요.
+Game screen: backpack slots, the nine skills, the level and durability of your gear, and the count of potions, repair kits, lockpicks, reagents, shards and components, with a Max crafting materials button
+= 게임 화면: 배낭 칸, 아홉 가지 기술, 장비의 레벨과 내구도, 물약, 수리 키트, 자물쇠 따개, 시약, 파편, 부품의 수. 제작 재료 최대 버튼 포함
+Raises every reagent you carry to a full stack of 99.
+= 가지고 있는 모든 시약을 가득 찬 99개로 채웁니다.
+Blacksmithing
+= 대장 기술
+Detect Hidden
+= 은닉 탐지
+Dispelling
+= 해제
+Sagecraft
+= 현자술
+Highest durability
+= 최대 내구도
+Stolen
+= 훔친 물건
+Quest
+= 퀘스트

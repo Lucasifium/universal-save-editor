@@ -443,6 +443,7 @@ pub mod witcher1;
 pub mod freelancer;
 pub mod deadspace1;
 pub mod southpark;
+pub mod amalur;
 pub mod shadowrun;
 pub mod numenera;
 pub mod vampyr;
@@ -1272,6 +1273,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if freelancer::looks(d) {
         if let Some(t) = freelancer::parse(d) {
+            return Some(t);
+        }
+    }
+    if amalur::looks(d) {
+        if let Ok(t) = amalur::parse(d) {
             return Some(t);
         }
     }

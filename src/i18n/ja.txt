@@ -42932,3 +42932,28 @@ Costume pieces
 = 衣装パーツ
 Patches and strap-ons
 = ワッペンと付属品
+
+# Kingdoms of Amalur
+
+<number>saveN.sav files from Steam\\userdata\\<id>\\102500\\remote. Potions, reagents and components go by what they do, so a few read differently in the game. Durability can't pass an item's highest durability. Close the game first.
+= Steam\userdata\<id>\102500\remote の <number>saveN.sav ファイル。ポーション、試薬、部品は効果で名付けているため、ゲーム内と違うことがあります。耐久度はアイテムの最大耐久度を超えられません。先にゲームを終了してください。
+svd_fmt_5_N.sav files from Steam\\userdata\\<id>\\1041720\\remote\\autocloud\\save, or from %USERPROFILE%\\AppData\\LocalLow\\THQNOnline for GOG. Potions, reagents and components go by what they do, so a few read differently in the game. Durability can't pass an item's highest durability. Close the game first.
+= Steam\userdata\<id>\1041720\remote\autocloud\save(GOG版は %USERPROFILE%\AppData\LocalLow\THQNOnline)の svd_fmt_5_N.sav ファイル。ポーション、試薬、部品は効果で名付けているため、ゲーム内と違うことがあります。耐久度はアイテムの最大耐久度を超えられません。先にゲームを終了してください。
+Game screen: backpack slots, the nine skills, the level and durability of your gear, and the count of potions, repair kits, lockpicks, reagents, shards and components, with a Max crafting materials button
+= ゲーム画面: バックパックの枠、9つのスキル、装備のレベルと耐久度、ポーション・修理キット・ロックピック・試薬・破片・部品の数。クラフト素材を最大にするボタンつき
+Raises every reagent you carry to a full stack of 99.
+= 持っている試薬をすべて満タンの99個にします。
+Blacksmithing
+= 鍛冶
+Detect Hidden
+= 発見
+Dispelling
+= 解呪
+Sagecraft
+= 宝石細工
+Highest durability
+= 最大耐久度
+Stolen
+= 盗品
+Quest
+= クエスト

@@ -57,11 +57,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 /// every record has to be one.
 fn backpack(d: &[u8]) -> Option<(usize, usize)> {
     let fits = |at: usize| (d.get(at..at + 4)? == b"item" && text(d, at + ICON, 32)?.starts_with("ic")).then_some(());
-    (12..d.len().saturating_sub(RECORD)).find_map(|at| {
+    // No backpack comes near this many; the cap keeps a damaged file from being walked for minutes.
+    let start = |at: usize| {
         fits(at)?;
         let n = u32_at(d, at - 12)?;
-        (n > 0 && n.checked_mul(RECORD)?.checked_add(at)? <= d.len() && (0..n).all(|i| fits(at + i * RECORD).is_some())).then_some((at, n))
-    })
+        ((1..=4096).contains(&n) && at + n * RECORD <= d.len()).then_some((at, n))
+    };
+    (12..d.len().saturating_sub(RECORD)).filter_map(start).take(64).find(|&(at, n)| (0..n).all(|i| fits(at + i * RECORD).is_some()))
 }
 
 fn title(icon: &str) -> String {

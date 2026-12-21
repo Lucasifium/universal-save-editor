@@ -42790,3 +42790,28 @@ Costume pieces
 = Części kostiumów
 Patches and strap-ons
 = Naszywki i dodatki
+
+# Kingdoms of Amalur
+
+<number>saveN.sav files from Steam\\userdata\\<id>\\102500\\remote. Potions, reagents and components go by what they do, so a few read differently in the game. Durability can't pass an item's highest durability. Close the game first.
+= Pliki <number>saveN.sav z Steam\userdata\<id>\102500\remote. Mikstury, odczynniki i komponenty są nazwane według działania, więc niektóre brzmią w grze inaczej. Wytrzymałość nie może przekroczyć najwyższej wytrzymałości przedmiotu. Najpierw zamknij grę.
+svd_fmt_5_N.sav files from Steam\\userdata\\<id>\\1041720\\remote\\autocloud\\save, or from %USERPROFILE%\\AppData\\LocalLow\\THQNOnline for GOG. Potions, reagents and components go by what they do, so a few read differently in the game. Durability can't pass an item's highest durability. Close the game first.
+= Pliki svd_fmt_5_N.sav z Steam\userdata\<id>\1041720\remote\autocloud\save, a w GOG z %USERPROFILE%\AppData\LocalLow\THQNOnline. Mikstury, odczynniki i komponenty są nazwane według działania, więc niektóre brzmią w grze inaczej. Wytrzymałość nie może przekroczyć najwyższej wytrzymałości przedmiotu. Najpierw zamknij grę.
+Game screen: backpack slots, the nine skills, the level and durability of your gear, and the count of potions, repair kits, lockpicks, reagents, shards and components, with a Max crafting materials button
+= Ekran gry: miejsca w plecaku, dziewięć umiejętności, poziom i wytrzymałość ekwipunku oraz liczba mikstur, zestawów naprawczych, wytrychów, odczynników, odłamków i komponentów, z przyciskiem maksymalnych materiałów rzemieślniczych
+Raises every reagent you carry to a full stack of 99.
+= Uzupełnia każdy posiadany odczynnik do pełnego stosu 99 sztuk.
+Blacksmithing
+= Kowalstwo
+Detect Hidden
+= Wykrywanie
+Dispelling
+= Rozpraszanie
+Sagecraft
+= Mądrość
+Highest durability
+= Najwyższa wytrzymałość
+Stolen
+= Skradzione
+Quest
+= Zadanie
