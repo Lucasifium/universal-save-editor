@@ -747,6 +747,135 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
+= 돈, 소셜 스탯, 협력자 랭크, 아이템, 조커의 페르소나와 페르소나 전서, 그리고 괴도단 각자의 레벨, 능력치, 스킬.
+
+Compendium
+= 페르소나 전서
+
+Compendium ({0} of {1})
+= 페르소나 전서 ({0}/{1})
+
+e.g. Jack Frost
+= 예: Jack Frost
+
+Register every Persona
+= 모든 페르소나 등록
+
+Every Persona is already registered.
+= 모든 페르소나가 이미 등록되어 있습니다.
+
+Fills the compendium. Personas you already have there keep their level and skills.
+= 페르소나 전서를 채웁니다. 이미 등록된 페르소나의 레벨과 스킬은 그대로입니다.
+
+Click a Persona to register it as it starts out, ready to summon from the compendium. The ones already registered stay as they are.
+= 페르소나를 클릭하면 처음 상태로 등록되어 전서에서 불러낼 수 있습니다. 이미 등록된 것은 그대로입니다.
+
+Pick a Persona for one of Joker's slots, empty ones included, and it arrives as it starts out: level, stats, trait and skills. For the others only the name changes.
+= 조커의 슬롯(빈 슬롯 포함)에 페르소나를 고르면 레벨, 능력치, 특성, 스킬이 처음 상태로 들어갑니다. 다른 동료는 이름만 바뀝니다.
+
+Setting a level also sets the experience it starts at. Stats stay as they are.
+= 레벨을 바꾸면 경험치도 그 레벨의 시작 값으로 바뀝니다. 능력치는 그대로입니다.
+
+Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium
+= 게임 화면: 돈, 소셜 스탯, 협력자 랭크, 모든 아이템의 개수, 그리고 조커와 각 동료의 페르소나 HP, SP, 레벨, 경험치, 능력치, 특성, 스킬. 조커의 빈 슬롯에 페르소나를 추가하고 어떤 페르소나든 전서에 등록할 수 있습니다
+
+Game screen: yen, difficulty, every item by name, the Personas you carry and the compendium, each party member's level, stats and skills, the three social stats and every Social Link rank. Also opens Episode Aigis saves
+= 게임 화면: 엔, 난이도, 모든 아이템, 지닌 페르소나와 페르소나 전서, 각 파티원의 레벨, 능력치, 스킬, 세 가지 사회 능력치, 모든 Social Link 랭크. Episode Aigis 세이브도 열 수 있습니다
+
+Yen, difficulty, items, Personas and the compendium, party levels, stats and skills, social stats and Social Link ranks.
+= 엔, 난이도, 아이템, 페르소나와 페르소나 전서, 파티의 레벨, 능력치, 스킬, 사회 능력치, Social Link 랭크.
+
+Level and stats
+= 레벨과 능력치
+
+Personas and skills
+= 페르소나와 스킬
+
+Social Links and stats
+= Social Link와 능력치
+
+Event items
+= 이벤트 아이템
+
+Merciless
+= 무자비
+
+Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills. DLC Personas are listed once the save has them.
+= 어느 슬롯(빈 슬롯 포함)이든 페르소나를 고르면 고유의 레벨, 능력치, 스킬을 가진 처음 상태로 들어갑니다. DLC 페르소나는 세이브에 있을 때만 목록에 나옵니다.
+
+Points in each stat. The top rank needs 230 in Academics, 100 in Charm and 80 in Courage.
+= 각 능력치의 포인트입니다. 최고 랭크에는 학력 230, 매력 100, 용기 80이 필요합니다.
+
+Only the links you have started are listed. Raising a rank skips its scenes.
+= 시작한 링크만 표시됩니다. 랭크를 올리면 해당 장면은 건너뜁니다.
+
+How many of each item you carry, up to 99. Costumes are 0 or 1. Event items are shown, not changed.
+= 각 아이템의 소지 개수입니다(최대 99). 코스튬은 0 또는 1입니다. 이벤트 아이템은 표시만 됩니다.
+
+Yen, level, social stats, Social Link ranks, items, Personas and the compendium, and the party's levels, stats and skills. Keep the .binslot file beside it, as saving updates both.
+= 엔, 레벨, 사회 능력치, Social Link 랭크, 아이템, 페르소나와 페르소나 전서, 파티의 레벨, 능력치, 스킬. .binslot 파일을 같은 곳에 두세요. 저장하면 둘 다 갱신됩니다.
+
+Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills.
+= 어느 슬롯(빈 슬롯 포함)이든 페르소나를 고르면 고유의 레벨, 능력치, 스킬을 가진 처음 상태로 들어갑니다.
+
+Friends who haven't joined yet are listed too. The game may set them again when they join.
+= 아직 합류하지 않은 친구도 표시됩니다. 합류할 때 게임이 값을 다시 정할 수 있습니다.
+
+Only the links you have started are listed. The ranks the story raises are shown, not changed. Raising a rank skips its scenes.
+= 시작한 링크만 표시됩니다. 이야기로 오르는 랭크는 보여 주기만 합니다. 랭크를 올리면 해당 장면은 건너뜁니다.
+
+Game screen: yen, social stats, Social Link ranks, every item by name, the Personas you carry and the compendium, and each party member's level, stats and skills
+= 게임 화면: 엔, 사회 능력치, Social Link 랭크, 이름으로 표시되는 모든 아이템, 가지고 있는 페르소나와 페르소나 전서, 파티원 각각의 레벨, 능력치, 스킬
+
+Ailment remedies
+= 상태 이상 치료제
+
+Cooking ingredients
+= 요리 재료
+
+Game screen: money, Persona points and BOND points, every item by name, the party's levels and skills, and the Personas you carry with the compendium, for each save slot
+= 게임 화면: 세이브 슬롯마다 돈, 페르소나 포인트, BOND 포인트, 이름으로 표시되는 모든 아이템, 파티의 레벨과 스킬, 소지한 페르소나와 페르소나 전서
+
+How many of each item you carry, up to 99. Equipped gear isn't counted.
+= 아이템별 소지 수이며 최대 99개입니다. 장착 중인 장비는 세지 않습니다.
+
+Level and skills
+= 레벨과 스킬
+
+Money, items, the party's levels and skills, and the Personas you carry, for each save slot.
+= 세이브 슬롯별 돈, 아이템, 파티의 레벨과 스킬, 소지한 페르소나입니다.
+
+Persona 5 Strikers
+= Persona 5 Strikers
+
+Persona 5 Strikers save
+= Persona 5 Strikers 세이브
+
+Persona points
+= 페르소나 포인트
+
+Personas you carry
+= 소지한 페르소나
+
+Save slot {0}
+= 세이브 슬롯 {0}
+
+Setting a level also sets the experience it starts at. Futaba always has the protagonist's level.
+= 레벨을 바꾸면 경험치도 그 레벨의 시작 값이 됩니다. 후타바의 레벨은 항상 주인공과 같습니다.
+
+Setting a level also sets the experience it starts at. Skills fill up from the first slot, and only the last one can be removed.
+= 레벨을 바꾸면 경험치도 그 레벨의 시작 값이 됩니다. 스킬은 첫 칸부터 채워지며 마지막 스킬만 뺄 수 있습니다.
+
+Unspent BOND points
+= 쓰지 않은 BOND 포인트
+
+Pick a Persona in the empty place to add it, or None to let the last one go. The one in use has to stay.
+= 빈 자리에서 페르소나를 고르면 추가되고, 마지막 자리에서 없음을 고르면 내보냅니다. 사용 중인 페르소나는 남아 있어야 합니다.
+
+Nothing was saved: an unticked change can't be put back while another one stays. Untick both, or use Undo.
+= 저장하지 않았습니다. 선택 해제한 변경은 다른 변경이 남아 있으면 되돌릴 수 없습니다. 둘 다 선택 해제하거나 실행 취소를 사용하세요.
+
 # src/game_ui/ffpr.rs, src/formats.rs
 
 The Sims 4 save: the file grows when you save. Close the game first.
@@ -3203,9 +3332,6 @@ Each character's health, attack, defence, special bars and skill slots (a level-
 
 Beli and the quantity of every coin you already own (by coin id). The object checksums are updated when you save.
 = 벨리와 이미 보유한 모든 코인의 수량(코인 ID별). 저장할 때 객체 체크섬이 갱신됩니다.
-
-For each save slot: money, Persona points, BOND points and the stacks you already hold of consumables, cooking ingredients, incenses, remedies and skill cards. The checksum is updated when you save.
-= 각 세이브 슬롯의 돈, 페르소나 포인트, BOND 포인트와 이미 보유한 소모품, 요리 재료, 향, 치료제, 스킬 카드의 묶음. 저장할 때 체크섬이 갱신됩니다.
 
 Each custom character's level, experience, attribute points and the six attributes (up to 100). The save has no checksum we know of.
 = 각 커스텀 캐릭터의 레벨, 경험치, 능력치 포인트와 여섯 가지 능력치(최대 100). 이 세이브에는 알려진 체크섬이 없습니다.
@@ -11414,7 +11540,6 @@ The maximum before items and bonuses; the game adds those on top
 The names are the game's own variables; hover over a section's flag to guess what it does, or leave the rest alone.
 = 이름은 게임 자체의 변수입니다. 섹션의 플래그에 마우스를 올려 기능을 추측하거나, 나머지는 건드리지 마세요.
 
-
 The number is the entry's id in the game's database (the order of the list in the editor, starting at 1). Most games cap a stack at 99.
 = 이 숫자는 게임 데이터베이스에 있는 항목의 id입니다 (편집기의 목록 순서이며 1부터 시작). 대부분의 게임은 스택을 99로 제한합니다.
 
@@ -11477,9 +11602,6 @@ These are the current amounts; the most a character can have comes from its armo
 
 These are the game's own variable names; values inside characters or other objects are shown as name.value. Each save keeps its own copy; the Values tab also shows lists.
 = 게임 자체의 변수 이름입니다. 캐릭터나 다른 오브젝트 안의 값은 name.value로 표시됩니다. 각 세이브는 자신의 사본을 보관하며, 값 탭에는 목록도 표시됩니다.
-
-These are the points behind each stat's rank. The level follows the experience when the game loads it, so change both together.
-= 각 능력치의 랭크 뒤에 있는 포인트입니다. 레벨은 게임이 불러올 때 경험치를 따르므로 둘을 함께 변경하세요.
 
 Thirst
 = 갈증
@@ -13020,9 +13142,6 @@ Aeonian Butterfly
 Aeons
 = Aeons
 
-Aigis
-= Aigis
-
 Aim
 = 조준
 
@@ -13031,9 +13150,6 @@ Air experience
 
 Akechi
 = Akechi
-
-Akihiko
-= Akihiko
 
 Albinauric Bloodclot
 = Albinauric Bloodclot
@@ -14013,9 +14129,6 @@ Fusion
 Futaba
 = Futaba
 
-Fuuka
-= Fuuka
-
 GREED
 = 탐욕
 
@@ -14378,17 +14491,11 @@ Joni's Blessing
 Junk
 = 잡동사니
 
-Junpei
-= Junpei
-
 KILLS
 = 처치 수
 
 Kasumi
 = Kasumi
-
-Ken
-= Ken
 
 Kenshi save
 = Kenshi 세이브
@@ -14431,9 +14538,6 @@ Known recipes
 
 Knuts
 = 넛
-
-Koromaru
-= Koromaru
 
 Kratos
 = Kratos
@@ -14674,9 +14778,6 @@ Miquella's Lily
 
 Miranda Powder
 = Miranda Powder
-
-Mitsuru
-= Mitsuru
 
 Mobility
 = 기동성
@@ -15238,9 +15339,6 @@ Shell Shards
 
 Shepard
 = Shepard
-
-Shinjiro
-= Shinjiro
 
 Ship speed
 = 선박 속도
@@ -15922,9 +16020,6 @@ Yggdrasil's Dew
 
 Your squad
 = 우리 분대
-
-Yukari
-= Yukari
 
 Yuna
 = Yuna
@@ -28029,9 +28124,6 @@ Game screen: for each of the three slots the treasures you hold, the medals and 
 Game screen: for each player slot the best time of all twenty missions on every difficulty, all cheats and the control options. The slot's Rare sum is made again on save. Checked on public saves
 = 게임 화면: 각 플레이어 슬롯의 모든 난이도에서 스무 개 미션 전체의 최고 기록, 모든 치트, 조작 옵션. 슬롯의 Rare 합계는 저장할 때 다시 계산됩니다. 공개 세이브로 확인했습니다
 
-Game screen: for each save slot, money, Persona points, BOND points and the consumable, cooking, incense, remedy and skill-card stacks you hold. The encrypted save is opened and its checksum kept right. Checked on a public save
-= 게임 화면: 각 세이브 슬롯의 돈, Persona 포인트, BOND 포인트, 보유한 소모품, 요리, 향, 치료제, 스킬 카드 스택. 암호화된 세이브를 열고 체크섬은 올바르게 유지합니다. 공개 세이브로 확인했습니다
-
 Game screen: for each slot health (in quarter hearts), magic, rupees, the equipment and wallet, every item, bag and quantity, the figurines, the dungeons' maps, compasses and keys, the songs and quest items and the events (Big Octos, mini-games, postbox and more). Opens the .gci of the NTSC, PAL, Japanese and Korean discs; the sum is made again and the sword, shield and bracelet flags follow the equipment you pick. The heart piece flags, day time and map location are left out. Checked on public saves
 = 게임 화면: 각 슬롯의 체력(하트 4분의 1 단위), 마법, 루피, 장비와 지갑, 모든 아이템, 가방과 수량, 피규어, 던전의 지도, 나침반, 열쇠, 노래와 퀘스트 아이템, 이벤트(Big Octos, 미니게임, 우체통 등). NTSC, PAL, 일본판, 한국판 디스크의 .gci를 열며 합계는 다시 계산되고 검, 방패, 팔찌 플래그는 선택한 장비를 따릅니다. 하트 조각 플래그, 시각, 지도 위치는 제외했습니다. 공개 세이브로 확인했습니다
 
@@ -28622,9 +28714,6 @@ Game screen: which campaign missions are marked complete. Checked on a public sa
 
 Game screen: wrenches, wrenches spent, difficulty, class, player level and the run statistics. Plain Unreal GVAS; checked on a public save
 = 게임 화면: 렌치, 사용한 렌치, 난이도, 클래스, 플레이어 레벨, 플레이 통계. 일반 Unreal GVAS이며, 공개 세이브로 확인했습니다
-
-Game screen: yen, each party member's level, experience, HP and SP, the three social stats and every Social Link rank. Opens Steam saves (decrypted and re-encrypted for you). Checked on public sample saves
-= 게임 화면: 엔, 각 파티원의 레벨, 경험치, HP, SP, 세 가지 사회 능력치, 모든 Social Link 랭크. Steam 세이브를 엽니다(자동으로 복호화하고 다시 암호화). 공개 샘플 세이브로 확인했으며
 
 Game screen: your PMC's level, experience, skills, trader standing, health and the roubles, dollars and euros stacks in the stash. The profile is a plain JSON file. Checked on a public profile
 = 게임 화면: PMC의 레벨, 경험치, 스킬, 상인 신뢰도, 체력, 보관함에 있는 루블, 달러, 유로 스택. 프로필은 일반 JSON 파일입니다. 공개 프로필로 확인했으며
@@ -30079,12 +30168,8 @@ XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources,
 YAML: saving rewrites the file, so comments and custom formatting are not kept.
 = YAML: 저장하면 파일이 다시 쓰이므로 주석과 사용자 지정 서식은 유지되지 않습니다.
 
-
 Yen, level, experience, social stats, the Persona slots in use and every item count. The matching .BINslot file's checksum is updated when you save. Key items are left out (the game needs a flag as well).
 = 엔, 레벨, 경험치, 사회 능력치, 사용 중인 페르소나 슬롯, 모든 아이템 수량입니다. 짝이 되는 .BINslot 파일의 체크섬은 저장할 때 갱신됩니다. 핵심 아이템은 제외됩니다 (게임에는 플래그도 필요합니다).
-
-Yen, party HP, SP, level and experience, social stats and Social Link ranks. A value the game left at zero has no record in the file and is not listed.
-= 엔, 파티의 HP와 SP, 레벨과 경험치, 사회 능력치, 코옵 랭크입니다. 게임이 0으로 둔 값은 파일에 기록이 없으며 목록에 나타나지 않습니다.
 
 pifo.ifo: the player as this auto-save keeps it (the game loads the player from here).
 = pifo.ifo: 이 자동 저장이 보관하는 플레이어입니다 (게임은 여기서 플레이어를 불러옵니다).
@@ -38022,12 +38107,6 @@ Skill {0}
 Personas, traits and skills
 = 페르소나, 특성, 스킬
 
-Changing a Persona's name leaves its level, stats, skills and trait as they are: set those as well. Names, skills and traits come from the game's own tables.
-= 페르소나를 바꿔도 레벨, 능력치, 스킬, 특성은 그대로입니다. 필요하면 따로 설정하세요. 이름, 스킬, 특성은 게임 자체의 표에서 가져왔습니다.
-
-Game screen: money, social stats, Confidant ranks and the count of every item by name, and for Joker and each party member the HP, SP, levels, experience and stats of their Personas, with each Persona, its trait and its eight skills chosen by name from lists (Joker's own Personas included). The encrypted, compressed save is opened and packed again with its checksums kept right. Checked on public saves
-= 게임 화면: 돈, 소셜 스탯, 협력자 랭크, 이름별 모든 아이템 개수, 그리고 조커와 각 파티원의 페르소나 HP, SP, 레벨, 경험치, 능력치. 페르소나, 특성, 스킬 8개를 목록에서 이름으로 고를 수 있습니다(조커 본인의 페르소나 포함). 암호화·압축된 세이브를 열고 체크섬을 올바르게 유지한 채 다시 묶습니다. 공개 세이브로 확인했습니다
-
 # src/game_ui/screens2.rs (Diablo II items)
 Where
 = 위치
@@ -38211,7 +38290,6 @@ Training manuals
 
 Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up.
 = 게임 화면: 돈, 명성, 인벤토리 탭별 모든 아이템의 보유 수를 이름으로 표시(탭마다 «모두 최대로» 버튼이 있으며 핵심 아이템에는 쓰지 않음), 그리고 용기·지식·통솔 동기 포인트. 저장 파일의 암호화는 풀렸다가 다시 적용됩니다. 명성은 계급과 스킬 용량만 바꾸며 진짜 계급 상승의 보상은 주어지지 않습니다.
-
 
 # src/game_ui/stellaris.rs
 
@@ -38398,14 +38476,8 @@ Personas
 {0} weapons
 = {0}의 무기
 
-Level and experience aren't worked out from each other, so change both. A Persona's skills are the eight it has learned now; the game still teaches it the rest as it levels.
-= 레벨과 경험치는 서로에게서 계산되지 않으므로 둘 다 바꾸세요. 페르소나의 스킬은 현재 배운 여덟 개이며, 레벨이 오르면 게임이 나머지를 가르쳐 줍니다.
-
 The count of each item you can carry, from 0 to 99. Key items are left out.
 = 소지할 수 있는 각 아이템의 수(0~99). 키 아이템은 제외됩니다.
-
-Yen, level, experience, social stats, the Persona slots in use (level, experience, stats, skills) and the item counts. The matching .binslot file's checksum is updated when you save. Key items are left out.
-= 엔, 레벨, 경험치, 사회 능력치, 사용 중인 페르소나 슬롯(레벨, 경험치, 능력치, 스킬), 아이템 수. 저장할 때 해당 .binslot 파일의 체크섬이 갱신됩니다. 키 아이템은 제외됩니다.
 
 # src/game_ui/stellaris.rs
 
@@ -38481,7 +38553,6 @@ Add this body to the system
 {0} deposits
 = 매장지 {0}개
 
-
 # src/game_ui/stellaris.rs
 
 Add a deposit
@@ -38505,12 +38576,10 @@ New: {0}
 Type a new name; it is kept when you leave the field.
 = 새 이름을 입력하세요. 입력란을 벗어나면 적용됩니다.
 
-
 # src/game_ui/stellaris.rs
 
 Body:
 = 천체:
-
 
 # src/game_ui/stellaris.rs
 
@@ -38531,7 +38600,6 @@ Cut when you save
 
 Keep this hyperlane
 = 이 하이퍼레인 유지
-
 
 # src/game_ui/stellaris.rs
 
@@ -38564,7 +38632,6 @@ A colony is offered planet features only: resource deposits are mined from orbit
 
 Resource deposits are mined from orbit; planet features work once the body is colonised.
 = 자원 매장지는 궤도에서 채굴되고, 행성 특성은 천체를 식민화하면 효과가 납니다.
-
 
 # src/game_ui/stellaris.rs
 
@@ -38600,7 +38667,6 @@ A new system is written with its star when you save; open the save again to add 
 
 New systems
 = 새 성계
-
 
 # src/game_ui/stellaris.rs
 
@@ -38700,7 +38766,6 @@ Weapon skins
 
 Weapon trinkets
 = 무기 장신구
-
 
 # src/game_ui/stellaris.rs
 
@@ -38969,7 +39034,6 @@ This file should hold JSON but couldn't be read as JSON (line {0}, column {1}), 
 Missing a game?
 = 찾는 게임이 없나요?
 
-
 # src/formats.rs (notes about games' saves), src/app/home.rs, src/app/palette.rs
 
 No saves were found in the usual places on this computer. If your game keeps them somewhere else, use Open a file… above.
@@ -39157,7 +39221,6 @@ This is an encrypted Capcom (RE Engine) save, but none of the Steam accounts on 
 
 This save is packed with a compression library that this program doesn't include, and none was found on this computer. It is found automatically when a game that uses it is installed (for example Sekiro or Telltale games); or open the save on a computer that has one.
 = 이 세이브는 이 프로그램에 없는 압축 라이브러리로 압축되어 있으며, 이 컴퓨터에서도 찾지 못했습니다. 이 라이브러리를 쓰는 게임(예: SEKIRO나 Telltale 게임)이 설치되어 있으면 자동으로 찾습니다. 또는 라이브러리가 있는 컴퓨터에서 세이브를 여세요.
-
 
 Game screen: gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The save's gzip blocks are unpacked and packed again with the header and preview kept. Checked on public late-game saves
 = 게임 화면: 주인공과 각 동료의 골드, 경험치, 능력치 레벨, 스킬 포인트, 파티와 주인공 인벤토리의 스택 크기. 저장 파일의 gzip 블록은 풀었다가 다시 압축하며 헤더와 미리보기는 그대로 유지합니다. 공개된 후반부 저장 파일로 확인했습니다
@@ -39365,9 +39428,6 @@ How many of each item you carry (up to 99; outfits 0 or 1). Key items are shown,
 Only Confidants already met are listed. Ranks go to 10; ranks the story raises (Igor, Morgana, Caroline and Justine, Mishima, Yoshida and Sae) are shown, not changed. Raising a rank skips its scenes and the abilities they give may not unlock.
 = 이미 만난 협력자만 나옵니다. 랭크는 10까지이며, 이야기로 오르는 랭크(이고르, 모르가나, 카롤린과 쥐스틴, 미시마, 요시다, 사에)는 보여 주기만 하고 바꾸지 않습니다. 랭크를 올리면 그 이벤트를 건너뛰어 얻는 능력이 열리지 않을 수 있습니다.
 
-Money, social stats, Confidant ranks, item counts, and HP, SP, levels, experience and Persona stats for the Phantom Thieves (a party member's level is their Persona's).
-= 돈, 소셜 스탯, 협력자 랭크, 아이템 개수, 그리고 괴도단의 HP, SP, 레벨, 경험치, 페르소나 스탯(동료의 레벨은 그 페르소나의 레벨입니다).
-
 # src/game_ui/fallout3nv.rs
 
 Apparel
@@ -39545,7 +39605,6 @@ The game's settings and its civilisations. Each civilisation can be handed to a 
 Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
 = 문명을 사람이나 AI에게 맡기거나, 누구 차례인지 바꾸거나(핫시트나 클라우드 게임에서 누가 빠졌을 때), 금을 정할 수 있습니다. 신앙, 도시, 유닛은 세이브의 압축된 부분에 있으며 아직 해석되지 않았습니다.
 
-
 Game screen: amrita, gold, the seven attributes, and every item by name: the counts of consumables and materials can be changed, gear is listed with its level. The save is decrypted, its checksum made again and encrypted again. Edit offline only. Checked on a public save
 = 게임 화면: 아므리타, 골드, 일곱 가지 능력치, 모든 아이템을 이름으로 표시합니다. 소모품과 재료의 개수를 바꿀 수 있고 장비는 레벨과 함께 표시됩니다. 세이브를 복호화하고 체크섬을 다시 만든 뒤 다시 암호화합니다. 오프라인에서만 편집하세요. 공개 세이브로 확인했습니다
 
@@ -39604,7 +39663,6 @@ Gold, skills and the number of each carried item can be changed. Perks can't be 
 
 Skills can be changed. Items, gold and perks can't be read in this save.
 = 기술을 바꿀 수 있습니다. 이 세이브에서는 아이템, 골드, 퍽을 읽을 수 없습니다.
-
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves
 = 게임 화면: 길, 스토리 진행도와 트리플 트라이어드 전적, 파티의 경험치·HP·능력치 보너스, 보유한 모든 마법, 가디언 포스, 가방, 트리플 트라이어드 카드(2000년 PC 버전의 저장 파일 포함). 저장 파일은 압축을 풀었다가 다시 압축하며 CRC도 다시 기록됩니다. 공개 저장 파일로 확인했습니다
@@ -39693,7 +39751,6 @@ Each character can hold only their own weapons.
 The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
 = 보유한 마테리아와 AP입니다. 16,777,215는 마스터를 뜻합니다. 빈 칸에서 종류를 고르면 마테리아가 추가됩니다(마스터 상태로 시작하며, 원하면 AP를 낮추세요).
 
-
 # src/game_ui/survival.rs (Valheim unlocks)
 Biomes
 = 바이옴
@@ -39767,7 +39824,6 @@ A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam 
 Company
 = 회사
 
-
 # src/game_ui/octopath.rs
 
 Job skills
@@ -39833,7 +39889,6 @@ Supers owned
 
 The game's own markers for bosses beaten, shop items unlocked and helpers met. A ticked flag is in the save. Unticking one makes the game treat it as not yet reached, and ticking one the game would only set itself later can skip a scene, so change them only when you know what a flag does.
 = 쓰러뜨린 보스, 해금한 상점 아이템, 만난 조력자에 대해 게임이 직접 쓰는 표시입니다. 체크된 플래그는 세이브에 들어 있습니다. 해제하면 게임은 아직 도달하지 않은 것으로 취급하고, 게임이 나중에 직접 설정할 플래그를 체크하면 장면을 건너뛸 수 있으니 플래그의 역할을 알 때만 바꾸세요.
-
 
 Weapons owned
 = 보유한 무기
@@ -40048,7 +40103,6 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = 스킬 {0} 레벨
-
 
 # src/game_ui/ffpr.rs
 
@@ -40619,10 +40673,8 @@ Line {0}, column {1}: {2}
 Dye colour
 = 염색 색상
 
-
 Enchantment level
 = 마법 부여 레벨
-
 
 Default colour
 = 기본 색상
@@ -40683,7 +40735,6 @@ Block up
 
 Block up plus
 = 방어 증가 +
-
 
 Fragments
 = 파편

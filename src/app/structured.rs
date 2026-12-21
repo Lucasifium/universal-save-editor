@@ -201,11 +201,14 @@ impl App {
         }
         // Testing aid, with SAVE_EDITOR_SHOT: SAVE_EDITOR_SHOT_TAB=n opens the nth tab (counting from 0; one past the last is Advanced).
         #[cfg(not(target_os = "android"))]
-        if pick.is_none() && !list.is_empty() {
+        if pick.is_none() && (!list.is_empty() || crate::game_ui::page_tabs(ui.ctx()).is_some()) {
             static DONE: std::sync::atomic::AtomicBool = std::sync::atomic::AtomicBool::new(false);
             if let Some(n) = std::env::var("SAVE_EDITOR_SHOT_TAB").ok().and_then(|s| s.parse::<usize>().ok()) {
                 if !DONE.swap(true, std::sync::atomic::Ordering::SeqCst) {
-                    pick = Some(list.get(n).map(|s| s.title.clone()));
+                    match crate::game_ui::page_tabs(ui.ctx()) {
+                        Some((id, names)) if n < names.len() => crate::game_ui::open_page(ui.ctx(), &id, n),
+                        _ => pick = Some(list.get(n).map(|s| s.title.clone())),
+                    }
                 }
             }
         }
