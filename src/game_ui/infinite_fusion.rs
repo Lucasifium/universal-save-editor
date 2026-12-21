@@ -377,8 +377,8 @@ pub(super) fn stats_table(ui: &mut Ui, cx: &mut GameCtx, m: &str, id: &str, rows
         ui.end_row();
         for (k, label, stat) in &rows {
             ui.label(crate::i18n::tr_any(label));
-            cx.editor(ui, &f(&format!("@iv/{k}")), 44.0);
-            cx.editor(ui, &f(&format!("@ev/{k}")), 52.0);
+            cx.editor_named(ui, &f(&format!("@iv/{k}")), 44.0, &format!("{}, {}", crate::i18n::tr_any(label), tr("IV (0–31)")));
+            cx.editor_named(ui, &f(&format!("@ev/{k}")), 52.0, &format!("{}, {}", crate::i18n::tr_any(label), tr("EV (0–252)")));
             let c = if cx.modified(&f(stat)) { crate::theme::fg(ui, crate::theme::MODIFIED) } else { ui.visuals().strong_text_color() };
             ui.label(RichText::new(cx.int(&f(stat)).map_or_else(String::new, |v| v.to_string())).color(c));
             ui.end_row();
@@ -551,7 +551,7 @@ fn moves(ui: &mut Ui, cx: &mut GameCtx, known: bool, list: &str, id: &str) {
         ui.end_row();
         for (i, n) in taken.iter().enumerate() {
             if known {
-                if let Some(Value::String(v)) = choice_editor_named(ui, &format!("{list}{i}"), n, move_names(), name_w, &tr("Move")) {
+                if let Some(Value::String(v)) = choice_editor_named(ui, &format!("{list}{i}"), n, move_names(), name_w, &trf("Move {0}", &[&(i + 1)])) {
                     if let Some(m) = learn(&v).filter(|_| !taken.contains(&v)) {
                         let mut l = all.clone();
                         l[i] = m;
@@ -562,8 +562,8 @@ fn moves(ui: &mut Ui, cx: &mut GameCtx, known: bool, list: &str, id: &str) {
                 ui.label(n); // i18n-ok: a name or value from the save, or already translated
             }
             let full = pif::move_of(all[i]["@id"].as_str().unwrap_or_default()).map_or(99, |m| essentials::full_pp(m.pp, all[i]["@ppup"].as_i64().unwrap_or(0)));
-            widgets::compact(|| count(ui, cx, list, &format!("/{i}/@pp"), (0, full), 40.0, &tr("PP")));
-            widgets::compact(|| count(ui, cx, list, &format!("/{i}/@ppup"), (0, 3), 32.0, &tr("PP Ups")));
+            widgets::compact(|| count(ui, cx, list, &format!("/{i}/@pp"), (0, full), 40.0, &format!("{n}, {}", tr("PP"))));
+            widgets::compact(|| count(ui, cx, list, &format!("/{i}/@ppup"), (0, 3), 32.0, &format!("{n}, {}", tr("PP Ups"))));
             if known && all.len() > 1 && remove_button(ui, n) {
                 let mut l = all.clone();
                 l.remove(i);

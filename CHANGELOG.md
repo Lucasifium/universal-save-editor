@@ -13,9 +13,18 @@
 - Nioh 2: change the level, familiarity and effect values of weapons, armour, soul cores and accessories.
 - S.T.A.L.K.E.R.: set how many medkits, food, grenades and ammo boxes you carry, and repair weapons and suits.
 - Salt and Sanctuary: change your creed, and your standing and devotion with each one.
+- XCOM 2: move a soldier's weapon or armour to another tier.
+- Tears of the Kingdom: upgrade armour, from 0 to 4.
+- Last Epoch: items from current game versions can be edited.
+- The Sims 4: set a Sim's job level.
+- Blasphemous: add or take out prayers and relics.
+- Final Fantasy I, III and IV Pixel Remaster: characters can learn and forget spells.
+- Titan Quest: change the kill and death counters.
 - Deltarune: items, gear, storage and spells are listed by name, including in Chapter 2 and later.
 - Minecraft Java and Bedrock: fill empty slots, swap or remove items, and add or remove enchantments in the inventory, armour slots and ender chest. The player's position, the game rules and a Repair all items button are new too.
 - Big saves open in about half the time and use far less memory, so more late-game X4: Foundations saves open in full. The browser version says when a file is too big for it.
+- Screen readers now read the name of more fields, and Preferences and the Save manager start with the keyboard on their first control.
+- More names are translated, RimWorld needs show as percentages, and Tears of the Kingdom lists more materials by name.
 
 ## 0.9.15
 

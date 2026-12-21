@@ -75,7 +75,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             for i in 0..n {
                 let item = cx.int(&format!("{p}/{i}/0")).unwrap_or(0);
                 cx.label(ui, &trf("Item {0}", &[&item]), &format!("{p}/{i}/1"));
-                cx.editor(ui, &format!("{p}/{i}/1"), 60.0);
+                cx.editor_named(ui, &format!("{p}/{i}/1"), 60.0, &trf("Item {0}", &[&item]));
                 ui.end_row();
             }
         });

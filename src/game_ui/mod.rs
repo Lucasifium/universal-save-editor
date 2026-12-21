@@ -62,9 +62,19 @@ pub const FIND_SEEN: &str = "game_find_seen";
 pub const FIND_COUNT: &str = "game_find_count";
 
 /// Starts a frame of the screen find box.
-/// What a screen reader says for a value that has no label beside it: its field name, from the
-/// last part of its path that isn't a number ("/hero/max_hp" is "max hp").
-fn spoken_name(p: &str) -> String {
+/// Where [`GameCtx::label`] leaves a row's name for the editor of the same value.
+fn label_id(p: &str) -> egui::Id {
+    egui::Id::new(("game_row_label", p))
+}
+
+/// What a screen reader says for a value: the label drawn for it this frame, or else its field
+/// name, from the last part of its path that isn't a number ("/hero/max_hp" is "max hp").
+fn spoken_name(ui: &Ui, p: &str) -> String {
+    if let Some((frame, label)) = ui.ctx().data(|d| d.get_temp::<(u64, String)>(label_id(p))) {
+        if frame == ui.ctx().cumulative_pass_nr() {
+            return label;
+        }
+    }
     let seg = p.rsplit('/').find(|s| !s.is_empty() && !s.bytes().all(|b| b.is_ascii_digit())).unwrap_or("value");
     seg.replace(['_', '-'], " ")
 }
@@ -1024,7 +1034,8 @@ impl GameCtx<'_> {
     /// Editor for one value (drop-down when the field has a fixed list). Nothing is shown
     /// when the value isn't in this save.
     pub fn editor(&mut self, ui: &mut Ui, p: &str, width: f32) {
-        self.editor_as(ui, p, width, &spoken_name(p), false);
+        let name = spoken_name(ui, p);
+        self.editor_as(ui, p, width, &name, false);
     }
 
     /// The width that fits the widest current choice among the drop-downs at `paths`, so a
@@ -1152,10 +1163,21 @@ impl GameCtx<'_> {
 
     /// A field's label, orange when it was changed.
     pub fn label(&self, ui: &mut Ui, label: &str, p: &str) {
-        let label = tr_any(label);
+        self.label_as_is(ui, tr_any(label), p);
+    }
+
+    /// `label` for a name that is never translated (an item's name from the game).
+    pub fn label_as_is(&self, ui: &mut Ui, label: &str, p: &str) {
         let c = if self.modified(p) { theme::fg(ui, theme::MODIFIED) } else { ui.visuals().text_color() };
         let r = ui.label(RichText::new(label).color(c));
         find_mark(ui, r.rect, label);
+        self.name_value(ui, p, label);
+    }
+
+    /// What a screen reader calls the editor of `p` drawn later this frame.
+    pub fn name_value(&self, ui: &Ui, p: &str, name: &str) {
+        let frame = ui.ctx().cumulative_pass_nr();
+        ui.ctx().data_mut(|d| d.insert_temp(label_id(p), (frame, name.to_string())));
     }
 
     /// A compact tile: small caption, big value with its editor.
@@ -1185,7 +1207,7 @@ impl GameCtx<'_> {
                 } else {
                     (ui.available_width() - 8.0).clamp(60.0, 160.0f32.max(need))
                 };
-                widgets::with_steppers(|| self.editor(ui, p, w));
+                widgets::with_steppers(|| self.editor_as(ui, p, w, caption, false));
             });
         });
     }
@@ -1247,7 +1269,7 @@ impl GameCtx<'_> {
                 find_mark(ui, r.rect, name);
             });
             // Decimals need a wider box than whole numbers. The line has room for −/+ on a phone.
-            widgets::with_steppers(|| self.editor(ui, p, box_w));
+            widgets::with_steppers(|| self.editor_as(ui, p, box_w, name, false));
             if let Some((max, color)) = cap {
                 let w = (ui.available_width() - 8.0).max(30.0);
                 bar(ui, w, (n / max) as f32, color, None);

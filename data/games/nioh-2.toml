@@ -32,17 +32,17 @@ rows = [
 ]
 
 [[sections]]
-title = "Proficiency experience"
+title = "Proficiency"
 rows = [
-    ["Sword", "/Proficiency experience/Sword"],
-    ["Dual swords", "/Proficiency experience/Dual swords"],
-    ["Axe", "/Proficiency experience/Axe"],
-    ["Kusarigama", "/Proficiency experience/Kusarigama"],
-    ["Odachi", "/Proficiency experience/Odachi"],
-    ["Tonfa", "/Proficiency experience/Tonfa"],
-    ["Hatchet", "/Proficiency experience/Hatchet"],
-    ["Ninjutsu", "/Proficiency experience/Ninjutsu"],
-    ["Onmyo magic", "/Proficiency experience/Onmyo magic"],
+    ["Sword", "/Proficiency/Sword"],
+    ["Dual swords", "/Proficiency/Dual swords"],
+    ["Axe", "/Proficiency/Axe"],
+    ["Kusarigama", "/Proficiency/Kusarigama"],
+    ["Odachi", "/Proficiency/Odachi"],
+    ["Tonfa", "/Proficiency/Tonfa"],
+    ["Hatchet", "/Proficiency/Hatchet"],
+    ["Ninjutsu", "/Proficiency/Ninjutsu"],
+    ["Onmyo magic", "/Proficiency/Onmyo magic"],
 ]
 
 [[lists]]
@@ -51,8 +51,8 @@ path = "/Items/Consumables"
 shape = "map"
 
 [[lists]]
-title = "Smithing materials"
-path = "/Items/Smithing materials"
+title = "Materials"
+path = "/Items/Materials"
 shape = "map"
 
 [[lists]]
@@ -91,6 +91,6 @@ path = "/Items/Key items"
 shape = "map"
 
 [[lists]]
-title = "Other items"
-path = "/Items/Other items"
+title = "Other"
+path = "/Items/Other"
 shape = "map"

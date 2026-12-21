@@ -226,7 +226,7 @@ pub fn bg3(ui: &mut Ui, cx: &mut GameCtx) {
         egui::ScrollArea::horizontal().auto_shrink([false, true]).show_locked(ui, |ui| {
             egui::Grid::new("bg3_party").num_columns(5).striped(true).spacing([18.0, 6.0]).show(ui, |ui| {
                 for h in ["Origin", "Race", "Class", "Level", "Experience"] {
-                    ui.label(RichText::new(h).strong().color(theme_fg(ui, gold)));
+                    ui.label(RichText::new(crate::i18n::tr_any(h)).strong().color(theme_fg(ui, gold)));
                 }
                 ui.end_row();
                 for c in &party {
