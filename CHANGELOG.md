@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Nioh 2: change the level, familiarity and effect values of weapons, armour, soul cores and accessories.
+- S.T.A.L.K.E.R.: set how many medkits, food, grenades and ammo boxes you carry, and repair weapons and suits.
+- Salt and Sanctuary: change your creed, and your standing and devotion with each one.
+
 ## 0.9.15
 
 > S.T.A.L.K.E.R., Fallout 1 and 2, XCOM 2 and Gran Turismo edits
