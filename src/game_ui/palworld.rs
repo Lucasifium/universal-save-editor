@@ -111,7 +111,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         ui.weak(tr("Raising the level doesn't give the stat points the game hands out on level-up: add them to Unused stat points."));
     });
     if cx.get(ITEMS).and_then(Value::as_object).is_some_and(|m| !m.is_empty()) {
-        super::crafting::button(super::Game::PalworldWorld, ui, cx);
+        super::crafting::button_later(super::Game::PalworldWorld, low_stacks(cx), ui, cx);
         panel(ui, "Items", |ui| items(ui, cx));
     }
     panel(ui, "Pals", |ui| {
@@ -123,36 +123,44 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     });
 }
 
-/// Every stack as (count's pointer, item, count), storage by storage.
-fn storages(cx: &GameCtx) -> Vec<Vec<(String, &'static pal::Item, i64)>> {
-    let Some(Value::Object(m)) = cx.get(ITEMS) else { return vec![] };
-    m.iter()
-        .map(|(id, slots)| {
-            let base = join(ITEMS, id);
-            let slots = slots.as_object().into_iter().flatten();
-            slots.filter_map(|(k, s)| Some((format!("{}/Count", join(&base, k)), pal::item(s.get("Item")?.as_str()?)?, s.get("Count")?.as_i64()?))).collect()
-        })
-        .collect()
+/// One stack: its slot, item and count.
+type Stack<'a> = (&'a str, &'static pal::Item, i64);
+
+/// Every storage's id and stacks. Called each frame, so nothing is copied.
+fn storages<'a>(cx: &GameCtx<'a>) -> impl Iterator<Item = (&'a str, impl Iterator<Item = Stack<'a>>)> {
+    cx.root.pointer(ITEMS).and_then(Value::as_object).into_iter().flatten().map(|(id, slots)| {
+        let slots = slots.as_object().into_iter().flatten();
+        (id.as_str(), slots.filter_map(|(k, s)| Some((k.as_str(), pal::item(s.get("Item")?.as_str()?)?, s.get("Count")?.as_i64()?))))
+    })
+}
+
+fn count_ptr(id: &str, slot: &str) -> String {
+    format!("{}/Count", join(&join(ITEMS, id), slot))
 }
 
 /// The material stacks "Max crafting materials" raises.
 pub fn material_stacks(cx: &GameCtx) -> Vec<super::crafting::Stack> {
-    let all = storages(cx).into_iter().flatten();
+    let all = storages(cx).flat_map(|(id, s)| s.map(move |s| (count_ptr(id, s.0), s.1, s.2)));
     all.filter(|(p, item, _)| item.material && cx.can_edit(p))
         .map(|(p, item, have)| super::crafting::Stack { paths: vec![p], name: item.name.to_string(), have, cap: item.cap as i64, create: vec![] })
         .collect()
 }
 
+/// How many material stacks aren't full; `None` with no materials at all.
+fn low_stacks(cx: &GameCtx) -> Option<usize> {
+    let materials = storages(cx).flat_map(|(_, s)| s).filter(|s| s.1.material);
+    materials.map(|s| usize::from(s.2 < s.1.cap as i64)).reduce(|a, b| a + b)
+}
+
 fn items(ui: &mut Ui, cx: &mut GameCtx) {
     let q = filter_box(ui, "pal_world_items", &tr("item name"));
-    let mut list: Vec<(usize, Vec<_>)> = storages(cx)
-        .into_iter()
+    let mut list: Vec<(usize, &str, Vec<Stack>)> = storages(cx)
         .enumerate()
-        .map(|(i, s)| (i, s.into_iter().filter(|r| q.is_empty() || r.1.name.to_lowercase().contains(&q)).collect::<Vec<_>>()))
-        .filter(|(_, s)| !s.is_empty())
+        .map(|(i, (id, s))| (i, id, s.filter(|r| q.is_empty() || r.1.name.to_lowercase().contains(&q)).collect::<Vec<_>>()))
+        .filter(|(_, _, s)| !s.is_empty())
         .collect();
     // The fullest first: a player's own inventory and the big chests.
-    list.sort_by_key(|(_, s)| std::cmp::Reverse(s.len()));
+    list.sort_by_key(|(_, _, s)| std::cmp::Reverse(s.len()));
     if list.is_empty() {
         ui.weak(tr("No stacks match the filter."));
         return;
@@ -162,14 +170,14 @@ fn items(ui: &mut Ui, cx: &mut GameCtx) {
     }
     egui::ScrollArea::vertical().show_list(ui, "pal_world_storages", 420.0, |ui| {
         ui.set_width(ui.available_width());
-        for (n, (i, stacks)) in list.iter().take(STORAGE_MAX).enumerate() {
+        for (n, (i, id, stacks)) in list.iter().take(STORAGE_MAX).enumerate() {
             let mut names: Vec<&str> = stacks.iter().map(|r| r.1.name).collect();
             names.dedup();
             let more = if names.len() > 3 { ", \u{2026}" } else { "" };
             names.truncate(3);
             let title = format!("{}  \u{00B7}  {}{more}", trf("Storage {0}", &[&(i + 1)]), names.join(", "));
             egui::CollapsingHeader::new(title).id_salt(("pal_world_storage", i)).default_open(n == 0 || !q.is_empty()).show(ui, |ui| {
-                let rows: Vec<(&str, &str, f32)> = stacks.iter().map(|(p, item, _)| (item.name, p.as_str(), 90.0)).collect();
+                let rows: Vec<(&str, String, f32)> = stacks.iter().map(|(slot, item, _)| (item.name, count_ptr(id, slot), 90.0)).collect();
                 cx.value_grid(ui, ("pal_world_stacks", i), &rows);
             });
         }

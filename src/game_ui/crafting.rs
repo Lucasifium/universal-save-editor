@@ -161,6 +161,33 @@ pub fn button(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
     button_for(game, list, crate::i18n::tr("this save"), ui, cx);
 }
 
+/// The button for a save with so many stacks that they are only listed once it is clicked.
+/// `low` of the save's materials aren't full stacks; `None` when it has none.
+pub fn button_later(game: Game, low: Option<usize>, ui: &mut Ui, cx: &mut GameCtx) {
+    let why_off = why_off(low.is_none(), crate::i18n::tr("this save"));
+    if super::quick_action(ui, &label(low.unwrap_or(0)), about(game), low.is_some_and(|n| n > 0), &why_off) {
+        if let Ok(list) = stacks(game, cx) {
+            raise(&list, cx);
+        }
+    }
+}
+
+fn label(low: usize) -> String {
+    match low {
+        0 => crate::i18n::tr("Max crafting materials").to_string(),
+        1 => crate::i18n::tr("Max crafting materials (1 stack)").to_string(),
+        n => crate::i18n::trf("Max crafting materials ({0} stacks)", &[&n]),
+    }
+}
+
+/// Why the button is greyed out, for a save with no materials (`none`) or only full stacks.
+fn why_off(none: bool, scope: &str) -> String {
+    if none {
+        return crate::i18n::trf("No crafting materials in {0}.", &[&scope]);
+    }
+    crate::i18n::tr("Every crafting material is already a full stack.").to_string()
+}
+
 /// The button for the stacks in `list` (`scope` names where they are, for the hover text).
 fn button_for(game: Game, list: Result<Vec<Stack>, &'static str>, scope: &str, ui: &mut Ui, cx: &mut GameCtx) {
     match list {
@@ -169,13 +196,7 @@ fn button_for(game: Game, list: Result<Vec<Stack>, &'static str>, scope: &str, u
         }
         Ok(list) => {
             let low = list.iter().filter(|s| s.have < s.cap).count();
-            let label = match low {
-                0 => crate::i18n::tr("Max crafting materials").to_string(),
-                1 => crate::i18n::tr("Max crafting materials (1 stack)").to_string(),
-                n => crate::i18n::trf("Max crafting materials ({0} stacks)", &[&n]),
-            };
-            let why_off = if list.is_empty() { crate::i18n::trf("No crafting materials in {0}.", &[&scope]) } else { crate::i18n::tr("Every crafting material is already a full stack.").to_string() };
-            if super::quick_action(ui, &label, about(game), low > 0, &why_off) {
+            if super::quick_action(ui, &label(low), about(game), low > 0, &why_off(list.is_empty(), scope)) {
                 raise(&list, cx);
             }
         }

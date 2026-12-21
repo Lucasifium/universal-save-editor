@@ -172,6 +172,7 @@ mod tests {
 }
 
 /// An item that stacks.
+#[derive(Clone, Copy)]
 pub struct Item {
     pub name: &'static str,
     /// Most the game keeps in one stack.
@@ -183,18 +184,19 @@ pub struct Item {
 /// schematics and gear are left out.
 pub fn item(id: &str) -> Option<&'static Item> {
     static LIST: std::sync::OnceLock<std::collections::HashMap<String, Item>> = std::sync::OnceLock::new();
-    LIST.get_or_init(|| {
+    let list = LIST.get_or_init(|| {
         include_str!("data/palworld_items.tsv")
             .lines()
             .filter(|l| !l.starts_with('#'))
             .filter_map(|l| {
                 let mut c = l.split('\t');
-                let id = c.next()?.to_ascii_lowercase();
+                let id = c.next()?;
                 Some((id, Item { name: c.next()?, cap: c.next()?.parse().ok()?, material: c.next() == Some("m") }))
             })
+            .flat_map(|(id, item)| [(id.to_ascii_lowercase(), item), (id.to_string(), item)])
             .collect()
-    })
-    .get(&id.to_ascii_lowercase())
+    });
+    list.get(id).or_else(|| list.get(&id.to_ascii_lowercase()))
 }
 
 /// One stack in a world's item storage: the item's id and where its count is in the file.
@@ -206,7 +208,7 @@ pub struct Stack {
 }
 
 /// More stacks than this are left unread: listing them would slow a huge world down.
-const MOST_STACKS: usize = 300_000;
+const MOST_STACKS: usize = 100_000;
 
 /// A cursor over the property lists of a world's item storage.
 struct Walk<'a> {
@@ -295,7 +297,7 @@ pub fn storages(d: &[u8], at: usize) -> Option<Vec<(String, Vec<Stack>)>> {
     for _ in 0..n {
         let mut id = String::new();
         while let Some(p) = w.prop()? {
-            if p.name == b"ID" && p.of == b"Guid" {
+            if p.name == b"ID" && p.of == b"Guid" && p.end - p.start == 16 {
                 id = d[p.start..p.end].iter().map(|b| format!("{b:02x}")).collect();
             }
         }
