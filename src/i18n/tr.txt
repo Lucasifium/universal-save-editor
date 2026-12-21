@@ -17347,9 +17347,6 @@ Change perk ranks
 Charm {0}
 = Tılsım {0}
 
-Consumables, key items and cosmetics you carry; 99 at most of each.
-= Taşınan sarf malzemeleri, anahtar eşyalar ve kozmetikler; her birinden en fazla 99.
-
 Cycle {0}  ·  {1} duplicants  ·  Oxygen Not Included
 = Döngü {0}  ·  {1} duplicant  ·  Oxygen Not Included
 
@@ -17406,9 +17403,6 @@ Upgrade and selling materials; 99 is the most of one the game holds.
 
 Vehicles ({0})
 = Araçlar ({0})
-
-Weapons you own and their level (1–4); upgrading needs no materials once set here.
-= Sahip olunan silahlar ve seviyeleri (1–4); burada ayarlandıktan sonra yükseltme malzeme gerektirmez.
 
 age {0}
 = yaş {0}
@@ -39890,6 +39884,12 @@ Magic and abilities
 Learn all magic
 = Tüm büyüleri öğren
 
+Learn all abilities
+= Tüm yetenekleri öğren
+
+Close the game first. Weapons, gear and abilities added here still have to be equipped in the game's menu.
+= Önce oyunu kapatın. Burada eklenen silah, ekipman ve yetenekleri oyunun menüsünden kuşanmanız gerekir.
+
 Game screen: gold, Nopon Coins, ether cylinders, every character's level and experience, class ranks and unlocks, gem levels, collectibles and accessories by name, and Max crafting materials (99 each)
 = Oyun ekranı: altın, Nopon Paraları, eter silindirleri, her karakterin seviyesi ve deneyimi, sınıf rütbeleri ve kilitleri, mücevher seviyeleri, adlarıyla koleksiyon eşyaları ve aksesuarlar, üretim malzemelerini en üst düzeye çıkarma (her biri 99)
 
@@ -40502,9 +40502,6 @@ Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ 
 
 Game screen: gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and the count of each usable item, food and synthesis material by name. Checked on public saves
 = Oyun ekranı: gald (kayıt listesinde de), dokuz karakterin seviyesi, deneyimi, HP, TP ve temel değerleri ile her kullanılabilir eşya, yiyecek ve sentez malzemesinin sayısı (adıyla). Herkese açık kayıtlarda denetlendi
-
-Munny, level and experience, each character's HP, MP and boosts, synthesis materials, the items already in the inventory and the consumables (which can be added). Munny earned is moved with munny so the two totals still agree.
-= Munny, seviye ve deneyim, her karakterin HP, MP ve güçlendirmeleri, sentez malzemeleri, envanterde zaten olan eşyalar ve tüketilebilir eşyalar (eklenebilir). İki toplam tutsun diye kazanılan munny, munny ile birlikte kaydırılır.
 
 TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and how many of each usable item, food and synthesis material the party carries (0 to 99; an item set from 0 is added). Without the Grade Shop's Max 99 Items bonus the game holds only 15 of a usable item or food.
 = Steam remote klasöründeki TLSaveData0_NN. Gald (kayıt listesinde de), dokuz karakterin seviyesi, deneyimi, HP, TP ve temel değerleri ile partinin taşıdığı her kullanılabilir eşya, yiyecek ve sentez malzemesinin sayısı (0-99; 0'dan ayarlanan eşya eklenir). Grade Shop'taki Max 99 Items bonusu olmadan oyun bir kullanılabilir eşya ya da yiyecekten yalnızca 15 tane tutar.

@@ -147,14 +147,44 @@ const CHARS: [&str; 15] = ["Sora", "Donald", "Goofy", "Hercules", "Woody", "Buzz
 const CHAR_BASE: usize = 0x1880;
 const CHAR_SIZE: usize = 0x9C0;
 const INVENTORY: usize = 0x8F4;
-/// Consumable inventory ids that may be added from nothing (kh3-save-editor's Items table).
-const ADDABLE: [u16; 16] = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 17, 18, 19, 20, 21];
+/// Runs of inventory ids that may be added from nothing: consumables, the boosts and the
+/// ingredients Little Chef cooks with, then Keyblades, staves and shields (without the ones that
+/// came with a preorder and without the upgraded forms), then armor and accessories.
+const CONSUMABLES: [(u16, u16); 3] = [(1, 11), (17, 21), (589, 647)];
+const WEAPONS: [(u16, u16); 1] = [(25, 39)];
+const PARTY_WEAPONS: [u16; 14] = [45, 47, 49, 51, 53, 55, 57, 65, 67, 69, 71, 73, 75, 77];
+const EQUIPMENT: [(u16, u16); 3] = [(125, 173), (175, 177), (225, 274)];
+/// The ability words of one character, and what one looks like when it isn't there and when it is
+/// learned but not turned on.
+const ABILITIES: usize = 0x160;
+const ABSENT: u32 = 0x444;
+const LEARNED: u32 = 0x449;
+const DIFFICULTY: usize = 0x14;
+const CRITICAL: u8 = 3;
+/// The three abilities only Critical Mode gives.
+const CRITICAL_ABILITIES: [usize; 3] = [0x68, 0x69, 0x6A];
 /// An item's flags when the game has just given it (obtained + new), and the obtained bit.
 const ITEM_FRESH: u8 = 0x03;
 const ITEM_OBTAINED: u8 = 0x01;
 const MATERIAL: usize = 0x165E;
 /// The game's own cap is unstated; 99 is what its menus show for a full stack.
 pub const MATERIAL_CAP: i64 = 99;
+
+fn within(runs: &[(u16, u16)], id: u16) -> bool {
+    runs.iter().any(|&(a, b)| (a..=b).contains(&id))
+}
+
+fn weapon(id: u16) -> bool {
+    within(&WEAPONS, id) || PARTY_WEAPONS.contains(&id)
+}
+
+fn addable(id: u16) -> bool {
+    within(&CONSUMABLES, id) || weapon(id) || within(&EQUIPMENT, id)
+}
+
+fn word(d: &[u8], at: usize) -> u32 {
+    u32::from_le_bytes(d[at..at + 4].try_into().unwrap())
+}
 
 /// A plain (decrypted) save, which the game screen reads.
 pub fn looks(d: &[u8]) -> bool {
@@ -178,7 +208,11 @@ pub fn parse(d: &[u8]) -> Result<crate::tree::TreeDoc, String> {
         b.field(&["Sora", k], at, Kind::I32);
     }
     let diff = ["Beginner", "Standard", "Proud", "Critical"];
-    b.info(&["Save", "Difficulty"], diff.get(d[0x14] as usize).copied().unwrap_or("?"));
+    match d[DIFFICULTY] {
+        // Critical Mode also halves the HP and MP of the whole party, so it can only be left.
+        0..=2 => b.named(&["Save", "Difficulty"], DIFFICULTY, Kind::U8, &diff[..3]),
+        _ => b.named(&["Save", "Difficulty"], DIFFICULTY, Kind::U8, &diff),
+    };
     for (i, name) in CHARS.iter().enumerate() {
         let base = CHAR_BASE + i * CHAR_SIZE;
         b.field(&["Characters", name, "HP"], base + 0x984, Kind::I32);
@@ -192,20 +226,36 @@ pub fn parse(d: &[u8]) -> Result<crate::tree::TreeDoc, String> {
     for (i, name) in super::kh3_tables::MATERIALS.iter().enumerate() {
         b.ranged(&["Synthesis materials", name], MATERIAL + i * 2, Kind::U16, 0, 999);
     }
-    // Items the save already holds (their "obtained" flag is set), by name, and the consumables
-    // (potions, ethers, elixirs, refocusers, Panacea, Tent, the four boosts) even when none are
-    // held: setting one above 0 marks it obtained, as kh3-save-editor does.
+    for (n, name) in super::kh3_tables::SORA_ABILITIES {
+        let at = CHAR_BASE + ABILITIES + n * 4;
+        if word(d, at) == ABSENT {
+            b.tick(&["Abilities", name], at, Kind::U8, 0);
+        } else {
+            b.info(&["Abilities", name], word(d, at) & 1 == 1);
+        }
+    }
+    // What the save already holds (its "obtained" flag is set) by name, and at 0 what can be
+    // added: setting one above 0 marks it obtained, as kh3-save-editor does.
     let mut seen = std::collections::HashSet::new();
     for &(id, name) in super::kh3_tables::ITEMS {
         let at = INVENTORY + id as usize * 2;
-        if d[at + 1] & 1 == 0 && !ADDABLE.contains(&id) {
+        if d[at + 1] & ITEM_OBTAINED == 0 && !addable(id) {
             continue;
         }
         let key = if seen.insert(name) { name.to_string() } else { format!("{name} ({id})") };
-        b.ranged(&["Items", &key], at, Kind::U8, 0, 99);
+        let have = i64::from(d[at]);
+        // A piece of gear counts as held while someone wears it, so it can't be taken away here.
+        let (group, lo, hi) = if weapon(id) {
+            ("Weapons", have.min(1), 1)
+        } else if within(&EQUIPMENT, id) {
+            ("Armor and accessories", have.min(1), 99)
+        } else {
+            ("Items", 0, 99)
+        };
+        b.ranged(&[group, &key], at, Kind::U8, lo, hi.max(have));
     }
     Ok(b.finish(KIND, Checksum::Touched(keep_ledger)).with_note(
-        crate::i18n::tx("Munny, level and experience, each character's HP, MP and boosts, synthesis materials, the items already in the inventory and the consumables (which can be added). Munny earned is moved with munny so the two totals still agree."),
+        crate::i18n::tx("Close the game first. Weapons, gear and abilities added here still have to be equipped in the game's menu."),
     ))
 }
 
@@ -215,15 +265,31 @@ fn keep_ledger(d: &mut Vec<u8>, touched: &[usize]) {
     if touched.contains(&MUNNY) {
         ledger(d);
     }
-    // An added consumable gets the flags of a newly found item; one set to 0 loses them, so the
-    // menu doesn't list it at x0.
-    for &id in &ADDABLE {
+    // An added item gets the flags of a newly found one; one set to 0 loses them, so the menu
+    // doesn't list it at x0.
+    for &(id, _) in super::kh3_tables::ITEMS.iter().filter(|(id, _)| addable(*id)) {
         let at = INVENTORY + id as usize * 2;
         if touched.contains(&at) {
             if d[at] == 0 {
                 d[at + 1] = 0;
             } else if d[at + 1] & ITEM_OBTAINED == 0 {
                 d[at + 1] = ITEM_FRESH;
+            }
+        }
+    }
+    for (n, _) in super::kh3_tables::SORA_ABILITIES {
+        let at = CHAR_BASE + ABILITIES + n * 4;
+        if touched.contains(&at) && word(d, at) == ABSENT | 1 {
+            d[at..at + 4].copy_from_slice(&LEARNED.to_le_bytes());
+        }
+    }
+    // Leaving Critical Mode takes back the abilities it gave (not those a Keyblade gives).
+    if touched.contains(&DIFFICULTY) && d[DIFFICULTY] != CRITICAL {
+        for n in CRITICAL_ABILITIES {
+            let at = CHAR_BASE + ABILITIES + n * 4;
+            let w = word(d, at);
+            if w & 9 == 9 && w >> 12 == 0 {
+                d[at..at + 4].copy_from_slice(&ABSENT.to_le_bytes());
             }
         }
     }
@@ -367,6 +433,28 @@ mod tests {
         assert_eq!(crate::formats::encode(&d.layers, &d.content).unwrap(), blob);
     }
 
+    #[test]
+    fn adds_gear_and_abilities_and_leaves_critical() {
+        use crate::formats::{verified, Content};
+        let p = fixture(3, 7);
+        let mut doc = parse(&p).unwrap();
+        doc.set("/Save/Difficulty", "Proud".into()).unwrap();
+        doc.set("/Weapons/Ultima Weapon", 1.into()).unwrap();
+        assert!(doc.set("/Weapons/Oblivion", 2.into()).is_err());
+        doc.set("/Armor and accessories/Ribbon", 3.into()).unwrap();
+        assert!(doc.set("/Armor and accessories/Ability Ring", 0.into()).is_err(), "it may be worn");
+        assert!(doc.view.pointer("/Weapons/Midnight Blue").is_none());
+        doc.set("/Items/Black Truffle", 9.into()).unwrap();
+        doc.set("/Abilities/Glide", true.into()).unwrap();
+        assert!(!doc.editable.contains_key("/Abilities/Block"), "already learned");
+        let out = doc.to_bytes().unwrap();
+        assert!(verified(&Content::Tree(Box::new(parse(&out).unwrap())), &Content::Tree(Box::new(doc.clone()))));
+        let ability = |n: usize| word(&out, CHAR_BASE + ABILITIES + n * 4);
+        assert_eq!((ability(20), ability(0x68), ability(0x6A)), (LEARNED, ABSENT, ABSENT));
+        assert_eq!((out[DIFFICULTY], out[INVENTORY + 78], out[INVENTORY + 79]), (2, 1, ITEM_FRESH));
+        assert!(parse(&out).unwrap().set("/Save/Difficulty", "Critical".into()).is_err());
+    }
+
     /// KH3_SAMPLE: a real Steam save (in its Steam/<id>/SaveGames folder) shows its consumables;
     /// one emptied and given again reads as newly found, and the save closes and opens again.
     #[test]
@@ -375,7 +463,7 @@ mod tests {
         let Ok(path) = std::env::var("KH3_SAMPLE") else { return };
         let blob = std::fs::read(&path).unwrap();
         let (acc, plain) = open(&blob, &candidates(&path, &[])).unwrap();
-        for &id in &ADDABLE {
+        for id in (0..700).filter(|&i| within(&CONSUMABLES, i)) {
             let at = INVENTORY + id as usize * 2;
             println!("{id}: x{} flags {:#04x}", plain[at], plain[at + 1]);
         }
@@ -393,5 +481,32 @@ mod tests {
         assert!(looks(&out));
         let back = close(&acc, &out).unwrap();
         assert_eq!(open(&back, &candidates(&path, &[])).unwrap().1, out);
+        // Everything the screen can add or lower at once: only those bytes and the CRC move.
+        let mut doc = parse(&plain).unwrap();
+        let mut allowed = vec![DIFFICULTY..DIFFICULTY + 1, 0x0C..0x10];
+        allowed.extend(CRITICAL_ABILITIES.map(|n| CHAR_BASE + ABILITIES + n * 4).map(|at| at..at + 4));
+        if plain[DIFFICULTY] == CRITICAL {
+            doc.set("/Save/Difficulty", "Standard".into()).unwrap();
+        }
+        for &(id, name) in super::super::kh3_tables::ITEMS {
+            let at = INVENTORY + id as usize * 2;
+            for group in ["Weapons", "Armor and accessories"] {
+                let ptr = format!("/{group}/{}", crate::json_view::pointer_escape(name));
+                if addable(id) && plain[at] == 0 && doc.set(&ptr, 1.into()).is_ok() {
+                    allowed.push(at..at + 2);
+                }
+            }
+        }
+        for (n, name) in super::super::kh3_tables::SORA_ABILITIES {
+            let at = CHAR_BASE + ABILITIES + n * 4;
+            if word(&plain, at) == ABSENT && doc.set(&format!("/Abilities/{}", crate::json_view::pointer_escape(name)), true.into()).is_ok() {
+                allowed.push(at..at + 4);
+            }
+        }
+        let out = doc.to_bytes().unwrap();
+        let moved: Vec<usize> = (0..plain.len()).filter(|&i| plain[i] != out[i]).collect();
+        println!("{} bytes moved", moved.len());
+        assert!(moved.iter().all(|i| allowed.iter().any(|r| r.contains(i))));
+        assert!(crate::formats::verified(&crate::formats::Content::Tree(Box::new(parse(&out).unwrap())), &crate::formats::Content::Tree(Box::new(doc))));
     }
 }

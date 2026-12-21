@@ -17351,9 +17351,6 @@ Change perk ranks
 Charm {0}
 = 护符 {0}
 
-Consumables, key items and cosmetics you carry; 99 at most of each.
-= 携带的消耗品、关键物品和外观物品；每种最多 99 个。
-
 Cycle {0}  ·  {1} duplicants  ·  Oxygen Not Included
 = 第 {0} 周期  ·  {1} 名复制人  ·  Oxygen Not Included
 
@@ -17410,9 +17407,6 @@ Upgrade and selling materials; 99 is the most of one the game holds.
 
 Vehicles ({0})
 = 车辆（{0}）
-
-Weapons you own and their level (1–4); upgrading needs no materials once set here.
-= 你拥有的武器及其等级（1–4）；在此设置后升级无需材料。
 
 age {0}
 = 年龄 {0}
@@ -39884,6 +39878,12 @@ Magic and abilities
 Learn all magic
 = 学会全部魔法
 
+Learn all abilities
+= 学会全部能力
+
+Close the game first. Weapons, gear and abilities added here still have to be equipped in the game's menu.
+= 请先关闭游戏。在这里添加的武器、装备和能力还需要在游戏菜单中装备。
+
 Game screen: gold, Nopon Coins, ether cylinders, every character's level and experience, class ranks and unlocks, gem levels, collectibles and accessories by name, and Max crafting materials (99 each)
 = 游戏界面：金币、诺彭硬币、以太气瓶、每个角色的等级和经验值、职业等级与解锁、宝石等级、按名称列出的收集品和饰品，以及制作材料全满（各99）
 
@@ -40496,9 +40496,6 @@ Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ 
 
 Game screen: gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and the count of each usable item, food and synthesis material by name. Checked on public saves
 = 游戏界面：加尔德（也显示在存档列表中）、九名角色的等级、经验值、HP、TP 和基础属性，以及每种可用物品、食材和合成素材的数量（按名称）。已在公开存档上检查
-
-Munny, level and experience, each character's HP, MP and boosts, synthesis materials, the items already in the inventory and the consumables (which can be added). Munny earned is moved with munny so the two totals still agree.
-= Munny、等级和经验值、每个角色的 HP、MP 和强化、合成素材、已在物品栏中的物品，以及消耗品（可以添加）。获得的 Munny 会随 Munny 一起调整，使两个总数仍然一致。
 
 TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and how many of each usable item, food and synthesis material the party carries (0 to 99; an item set from 0 is added). Without the Grade Shop's Max 99 Items bonus the game holds only 15 of a usable item or food.
 = Steam remote 文件夹中的 TLSaveData0_NN。加尔德（也显示在存档列表中）、九名角色的等级、经验值、HP、TP 和基础属性，以及队伍携带的每种可用物品、食材和合成素材的数量（0 到 99；从 0 设置的物品会被添加）。 没有等级商店的“物品上限 99”特典时，游戏中每种可用物品或食材最多只能持有 15 个。

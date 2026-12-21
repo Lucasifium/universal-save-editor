@@ -17347,9 +17347,6 @@ Change perk ranks
 Charm {0}
 = Amulet {0}
 
-Consumables, key items and cosmetics you carry; 99 at most of each.
-= Przedmioty zużywalne, przedmioty kluczowe i kosmetyki w ekwipunku; maksymalnie 99 sztuk każdego.
-
 Cycle {0}  ·  {1} duplicants  ·  Oxygen Not Included
 = Cykl {0}  ·  {1} duplikantów  ·  Oxygen Not Included
 
@@ -17406,9 +17403,6 @@ Upgrade and selling materials; 99 is the most of one the game holds.
 
 Vehicles ({0})
 = Pojazdy ({0})
-
-Weapons you own and their level (1–4); upgrading needs no materials once set here.
-= Posiadana broń i jej poziom (1–4); po ustawieniu tutaj ulepszanie nie wymaga materiałów.
 
 age {0}
 = wiek {0}
@@ -39893,6 +39887,12 @@ Magic and abilities
 Learn all magic
 = Naucz całej magii
 
+Learn all abilities
+= Naucz wszystkich zdolności
+
+Close the game first. Weapons, gear and abilities added here still have to be equipped in the game's menu.
+= Najpierw zamknij grę. Dodaną tu broń, wyposażenie i zdolności trzeba jeszcze założyć w menu gry.
+
 Game screen: gold, Nopon Coins, ether cylinders, every character's level and experience, class ranks and unlocks, gem levels, collectibles and accessories by name, and Max crafting materials (99 each)
 = Ekran gry: złoto, monety nopon, cylindry eteru, poziom i doświadczenie każdej postaci, rangi i odblokowanie klas, poziomy klejnotów, znajdźki i akcesoria z nazwami oraz maksimum materiałów (po 99)
 
@@ -40505,9 +40505,6 @@ Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ 
 
 Game screen: gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and the count of each usable item, food and synthesis material by name. Checked on public saves
 = Ekran gry: gald (także na liście zapisów), poziom, doświadczenie, PŻ, PT i statystyki bazowe wszystkich dziewięciu postaci oraz liczba każdego przedmiotu użytkowego, jedzenia i materiału do syntezy według nazwy. Sprawdzono na publicznych zapisach
-
-Munny, level and experience, each character's HP, MP and boosts, synthesis materials, the items already in the inventory and the consumables (which can be added). Munny earned is moved with munny so the two totals still agree.
-= Munny, poziom i doświadczenie, PŻ, PM i wzmocnienia każdej postaci, materiały do syntezy, przedmioty już w ekwipunku i przedmioty zużywalne (które można dodać). Zdobyte munny przesuwa się razem z munny, aby obie sumy się zgadzały.
 
 TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and how many of each usable item, food and synthesis material the party carries (0 to 99; an item set from 0 is added). Without the Grade Shop's Max 99 Items bonus the game holds only 15 of a usable item or food.
 = TLSaveData0_NN w folderze remote Steama. Gald (także na liście zapisów), poziom, doświadczenie, PŻ, PT i statystyki bazowe wszystkich dziewięciu postaci oraz ile każdego przedmiotu użytkowego, jedzenia i materiału do syntezy niesie drużyna (0–99; przedmiot ustawiony od 0 zostaje dodany). Bez premii „Maks. 99 przedmiotów” ze sklepu Grade gra trzyma tylko 15 sztuk przedmiotu użytkowego lub jedzenia.

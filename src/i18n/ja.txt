@@ -17345,9 +17345,6 @@ Change perk ranks
 Charm {0}
 = お守り {0}
 
-Consumables, key items and cosmetics you carry; 99 at most of each.
-= 所持している消耗品、キーアイテム、コスメ。各99個まで。
-
 Cycle {0}  ·  {1} duplicants  ·  Oxygen Not Included
 = サイクル {0}  ·  デュプリカント {1} 人  ·  Oxygen Not Included
 
@@ -17404,9 +17401,6 @@ Upgrade and selling materials; 99 is the most of one the game holds.
 
 Vehicles ({0})
 = 車両（{0}）
-
-Weapons you own and their level (1–4); upgrading needs no materials once set here.
-= 所持している武器とそのレベル（1～4）。ここで設定すれば、強化に素材は不要です。
 
 age {0}
 = 年齢 {0}
@@ -39880,6 +39874,12 @@ Magic and abilities
 Learn all magic
 = 魔法をすべて習得
 
+Learn all abilities
+= アビリティをすべて習得
+
+Close the game first. Weapons, gear and abilities added here still have to be equipped in the game's menu.
+= 先にゲームを終了してください。ここで追加した武器、装備、アビリティは、ゲームのメニューで装備する必要があります。
+
 Game screen: gold, Nopon Coins, ether cylinders, every character's level and experience, class ranks and unlocks, gem levels, collectibles and accessories by name, and Max crafting materials (99 each)
 = ゲーム画面:ゴールド、ノポンコイン、エーテルシリンダー、各キャラクターのレベルと経験値、クラスランクと解放、ジェムのレベル、コレクションアイテムとアクセサリー(名前付き)、クラフト素材の最大化(各99)
 
@@ -40492,9 +40492,6 @@ Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ 
 
 Game screen: gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and the count of each usable item, food and synthesis material by name. Checked on public saves
 = ゲーム画面：ガルド（セーブ一覧にも表示）、9人全員のレベル、経験値、HP、TP、基本能力値、そして各使用アイテム・食材・合成素材の数（名前表示）。公開セーブで確認済み
-
-Munny, level and experience, each character's HP, MP and boosts, synthesis materials, the items already in the inventory and the consumables (which can be added). Munny earned is moved with munny so the two totals still agree.
-= マニー、レベルと経験値、各キャラクターのHP・MP・ブースト、合成素材、すでにインベントリにあるアイテム、そして消費アイテム（追加もできます）。2つの合計が合うよう、獲得マニーはマニーと一緒に動かします。
 
 TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and how many of each usable item, food and synthesis material the party carries (0 to 99; an item set from 0 is added). Without the Grade Shop's Max 99 Items bonus the game holds only 15 of a usable item or food.
 = Steamのremoteフォルダー内の TLSaveData0_NN。ガルド（セーブ一覧にも表示）、9人全員のレベル、経験値、HP、TP、基本能力値、そしてパーティーが持っている使用アイテム・食材・合成素材の数（0〜99。0から設定したアイテムは追加されます）。 グレードショップの「アイテム最大99個」特典がないと、使用アイテムや食材は15個までしか持てません。

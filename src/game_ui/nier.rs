@@ -101,7 +101,8 @@ fn chips(ui: &mut Ui, cx: &mut GameCtx) {
         }
     });
     let q = filter_box(ui, "nier_chips_q", tr("Type to filter…"));
-    let installed = |cx: &GameCtx, n: usize| SETS.iter().filter(|s| cx.flag(&at(n, s))).map(|s| tr(s)).collect::<Vec<_>>().join(", ");
+    let sets = [tr("Set A"), tr("Set B"), tr("Set C")];
+    let installed = |cx: &GameCtx, n: usize| SETS.iter().zip(sets).filter(|(s, _)| cx.flag(&at(n, s))).map(|(_, shown)| shown).collect::<Vec<_>>().join(", ");
     // New chips stay on top, where the button that adds them is.
     used.retain(|(_, name)| q.is_empty() || name.to_lowercase().contains(&q));
     let is_new = |cx: &GameCtx, n: usize| cx.baseline.pointer(&at(n, "Chip")).and_then(Value::as_str) == Some(NO_CHIP);

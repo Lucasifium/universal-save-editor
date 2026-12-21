@@ -17347,9 +17347,6 @@ Change perk ranks
 Charm {0}
 = Амулет {0}
 
-Consumables, key items and cosmetics you carry; 99 at most of each.
-= Расходуемые предметы, ключевые предметы и косметика, которые у вас есть; не более 99 каждого.
-
 Cycle {0}  ·  {1} duplicants  ·  Oxygen Not Included
 = Цикл {0}  ·  дубликантов: {1}  ·  Oxygen Not Included
 
@@ -17406,9 +17403,6 @@ Upgrade and selling materials; 99 is the most of one the game holds.
 
 Vehicles ({0})
 = Транспорт ({0})
-
-Weapons you own and their level (1–4); upgrading needs no materials once set here.
-= Ваше оружие и его уровень (1–4); после установки здесь для улучшения материалы не нужны.
 
 age {0}
 = возраст {0}
@@ -39890,6 +39884,12 @@ Magic and abilities
 Learn all magic
 = Выучить всю магию
 
+Learn all abilities
+= Выучить все способности
+
+Close the game first. Weapons, gear and abilities added here still have to be equipped in the game's menu.
+= Сначала закройте игру. Добавленное здесь оружие, снаряжение и способности нужно ещё надеть в меню игры.
+
 Game screen: gold, Nopon Coins, ether cylinders, every character's level and experience, class ranks and unlocks, gem levels, collectibles and accessories by name, and Max crafting materials (99 each)
 = Экран игры: золото, монеты нопонов, эфирные цилиндры, уровень и опыт каждого персонажа, ранги и открытие классов, уровни самоцветов, коллекционные предметы и аксессуары по названиям и максимум материалов для крафта (по 99)
 
@@ -40502,9 +40502,6 @@ Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ 
 
 Game screen: gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and the count of each usable item, food and synthesis material by name. Checked on public saves
 = Экран игры: гальды (также в списке сохранений), уровень, опыт, HP, TP и базовые характеристики всех девяти персонажей, а также количество каждого используемого предмета, еды и материала для синтеза по названию. Проверено на публичных сохранениях
-
-Munny, level and experience, each character's HP, MP and boosts, synthesis materials, the items already in the inventory and the consumables (which can be added). Munny earned is moved with munny so the two totals still agree.
-= Манни, уровень и опыт, HP, MP и бонусы каждого персонажа, материалы для синтеза, предметы, уже лежащие в инвентаре, и расходники (их можно добавить). Заработанные манни сдвигаются вместе с манни, чтобы обе суммы сходились.
 
 TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and how many of each usable item, food and synthesis material the party carries (0 to 99; an item set from 0 is added). Without the Grade Shop's Max 99 Items bonus the game holds only 15 of a usable item or food.
 = TLSaveData0_NN в папке remote Steam. Гальды (также в списке сохранений), уровень, опыт, HP, TP и базовые характеристики всех девяти персонажей, а также сколько у отряда каждого используемого предмета, еды и материала для синтеза (от 0 до 99; предмет, заданный с 0, добавляется). Без бонуса «Макс. 99 предметов» из магазина Grade игра хранит только 15 штук используемого предмета или еды.
