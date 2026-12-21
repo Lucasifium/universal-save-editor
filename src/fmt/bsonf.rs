@@ -31,6 +31,16 @@ fn get_mut<'a>(doc: &'a mut Document, path: &[Seg]) -> Option<&'a mut Bson> {
     Some(cur)
 }
 
+/// The value at `path`, without copying the document (asked for every edited value).
+fn get<'a>(doc: &'a Document, path: &[Seg]) -> Option<&'a Bson> {
+    let (Seg::Key(first), rest) = path.split_first()? else { return None };
+    rest.iter().try_fold(doc.get(first)?, |cur, s| match (cur, s) {
+        (Bson::Document(d), Seg::Key(k)) => d.get(k),
+        (Bson::Array(a), Seg::Idx(i)) => a.get(*i),
+        _ => None,
+    })
+}
+
 fn convert(orig: &Bson, v: &Value) -> Result<Bson, String> {
     Ok(match orig {
         Bson::Boolean(_) => Bson::Boolean(v.as_bool().ok_or("must be on/off")?),
@@ -58,8 +68,7 @@ impl Backend for BsonBackend {
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
-        let mut d = self.doc.clone();
-        convert(get_mut(&mut d, &self.paths[leaf]).ok_or("missing value")?, v).map(|_| ())
+        convert(get(&self.doc, &self.paths[leaf]).ok_or("missing value")?, v).map(|_| ())
     }
 
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -117,7 +126,22 @@ pub fn looks(d: &[u8]) -> bool {
     d.len() >= 5 && i32::from_le_bytes([d[0], d[1], d[2], d[3]]) as usize == d.len() && d.last() == Some(&0)
 }
 
+/// The library reads documents inside documents with no limit, and a damaged file can nest
+/// deep enough to run out of stack space.
+fn too_deep(d: &bson::RawDocument, depth: usize) -> bool {
+    use bson::RawBsonRef::{Array, Document};
+    depth > 200
+        || d.iter().map_while(Result::ok).any(|(_, v)| match v {
+            Document(d) => too_deep(d, depth + 1),
+            Array(a) => bson::RawDocument::from_bytes(a.as_bytes()).is_ok_and(|d| too_deep(d, depth + 1)),
+            _ => false,
+        })
+}
+
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
+    if bson::RawDocument::from_bytes(d).is_ok_and(|r| too_deep(r, 0)) {
+        return Err("nested too deeply".into());
+    }
     let doc = Document::from_reader(&mut std::io::Cursor::new(d)).map_err(|e| e.to_string())?;
     if doc.is_empty() {
         return Err("empty BSON document".into());

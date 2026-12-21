@@ -5,7 +5,7 @@
 //! comments, whitespace and attribute order stay byte-for-byte identical.
 
 use crate::pointers::{PtrMap, ROOT};
-use crate::tree::{esc, text_to_value, value_to_text, Backend, Patches, TreeDoc};
+use crate::tree::{esc, plain_decimal, text_to_value, value_to_text, Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
 use std::borrow::Cow;
 use std::collections::HashMap;
@@ -577,6 +577,10 @@ struct Twin {
 }
 
 impl Backend for XmlBackend {
+    fn normalize(&self, _leaf: usize, v: Value) -> Value {
+        plain_decimal(v)
+    }
+
     fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {
         let Some(t) = self.twins.get(&leaf) else { return vec![] };
         self.pointers.look_up(view, t.own).map(|v| vec![(self.pointers.ptr(t.twin), v.clone())]).unwrap_or_default()

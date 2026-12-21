@@ -109,7 +109,7 @@ fn blocks(d: &[u8], count: usize) -> Option<Vec<usize>> {
     let mut v = Vec::new();
     while at + 4 <= end {
         let n = u32_at(d, at);
-        if n == 0 || at + 4 + n > end {
+        if n == 0 || n > end - at - 4 {
             return None;
         }
         v.push(at);

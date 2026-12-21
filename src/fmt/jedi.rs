@@ -107,7 +107,7 @@ fn fstr(d: &[u8], p: usize) -> Option<(String, usize)> {
     } else if n == 0 {
         Some((String::new(), p + 4))
     } else {
-        let len = (-n) as usize * 2;
+        let len = (n.unsigned_abs() as usize).saturating_mul(2);
         d.get(p + 4..p + 4 + len)?;
         Some((String::new(), p + 4 + len))
     }
@@ -118,7 +118,15 @@ fn plain_struct(name: &str) -> bool {
     matches!(name, "Vector" | "Quat" | "Transform" | "Rotator" | "Vector2D" | "Guid" | "LinearColor" | "DateTime" | "Timespan" | "IntPoint")
 }
 
-fn walk(d: &[u8], mut p: usize, end: usize, out: &mut Vec<Prop>) {
+fn walk(d: &[u8], p: usize, end: usize, out: &mut Vec<Prop>) {
+    walk_at(d, p, end, out, 0);
+}
+
+fn walk_at(d: &[u8], mut p: usize, end: usize, out: &mut Vec<Prop>, depth: usize) {
+    // A damaged file could nest without end, and each level takes stack space.
+    if depth > 200 {
+        return;
+    }
     while p < end {
         let Some((name, q)) = fstr(d, p) else { return };
         if name == "None" || name.is_empty() {
@@ -154,12 +162,12 @@ fn walk(d: &[u8], mut p: usize, end: usize, out: &mut Vec<Prop>) {
         }
         q += 1;
         let size = size as usize;
-        if q + size > end {
+        if q.saturating_add(size) > end {
             return;
         }
         out.push(Prop { name, typ: typ.clone(), at: q, size });
         if typ == "StructProperty" && !plain_struct(&extra) {
-            walk(d, q, q + size, out);
+            walk_at(d, q, q + size, out, depth + 1);
         }
         p = q + size;
     }

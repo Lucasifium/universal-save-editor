@@ -171,7 +171,13 @@ pub fn parse_ki(d: &[u8]) -> Result<TreeDoc, String> {
         if float {
             b.ranged(&["Statistics", name], at, Kind::F32, 0, 9);
         } else {
-            b.ranged(&["Statistics", name], at, Kind::U32, 0, 4_294_967_295);
+            // The solo time is part of the total, so neither can pass the other.
+            let (lo, hi) = match i {
+                1 => (ki_u32(d, at + 4), u32::MAX),
+                2 => (0, ki_u32(d, at - 4)),
+                _ => (0, u32::MAX),
+            };
+            b.ranged(&["Statistics", name], at, Kind::U32, lo.into(), hi.into());
         }
     }
     Ok(b.finish(KI_KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first. The save is the decrypted 0x.sav. Weapons are not edited yet.")))
@@ -254,6 +260,11 @@ mod tests {
         let doc = parse_ki(&d).unwrap();
         assert_eq!(doc.view.pointer("/Hearts/Hearts"), Some(&serde_json::Value::from(9_852_023)));
         assert_eq!(doc.to_bytes().unwrap(), d);
+        let mut doc = parse_ki(&d).unwrap();
+        let solo = "/Statistics/Total Solo play time (in seconds)";
+        assert!(doc.set(solo, u32::MAX.into()).is_err(), "past the total play time");
+        doc.set("/Statistics/Total play time (in seconds)", u32::MAX.into()).unwrap();
+        assert!(ki_looks(&doc.to_bytes().unwrap()));
         // Over the hearts cap, solo time above the total, or a weapon class the game lacks.
         let mut bad = d.clone();
         bad[0x1f0..0x1f4].copy_from_slice(&10_000_000u32.to_le_bytes());

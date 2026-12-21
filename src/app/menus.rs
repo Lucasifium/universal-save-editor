@@ -121,11 +121,7 @@ impl App {
                 #[cfg(target_arch = "wasm32")]
                 self.originals_item(ui);
                 ui.separator();
-                let bak = self.doc.as_ref().map(|d| {
-                    let mut b = d.path.as_os_str().to_owned();
-                    b.push(".bak");
-                    PathBuf::from(b)
-                });
+                let bak = self.doc.as_ref().map(|d| crate::backups::with_suffix(&d.path, ".bak"));
                 let versions = self.doc.as_ref().map(|d| crate::backups::list(&d.path)).unwrap_or_default();
                 let has_bak = bak.as_ref().is_some_and(|b| b.exists());
                 let on_disk = !WEB && self.doc.as_ref().is_some_and(|d| d.path.is_file());

@@ -440,7 +440,7 @@ mod tests {
         for path in files {
             let raw = std::fs::read(&path).unwrap();
             let d = decode_with(&raw, &Options::for_path(&path));
-            let Content::Json { value, pretty } = &d.content else { continue };
+            let Content::Json { value, layout } = &d.content else { continue };
             let Some(kind) = dd2_file(value) else { continue };
             assert_eq!(crate::game_ui::detect("JSON", value), Some(crate::game_ui::Game::DarkestDungeon2));
             let plain: Vec<u8> = raw.iter().copied().filter(|&b| b != b'\r').collect();
@@ -465,7 +465,7 @@ mod tests {
             let n = value.pointer(&p).and_then(Value::as_f64).unwrap();
             let mut edited = value.clone();
             *edited.pointer_mut(&p).unwrap() = serde_json::json!(n + 1.0);
-            let bytes = Content::Json { value: edited, pretty: *pretty }.to_bytes().unwrap();
+            let bytes = Content::Json { value: edited, layout: layout.clone() }.to_bytes().unwrap();
             let mut again: Value = serde_json::from_slice(&bytes).unwrap();
             assert_eq!(again.pointer(&p).and_then(Value::as_f64), Some(n + 1.0));
             *again.pointer_mut(&p).unwrap() = value.pointer(&p).unwrap().clone();

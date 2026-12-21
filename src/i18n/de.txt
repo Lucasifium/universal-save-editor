@@ -29960,6 +29960,9 @@ the first bytes ({0})
 the original save
 = den ursprünglichen Spielstand
 
+the file is marked read-only. Turn that off in the file's properties, then try again
+= die Datei ist schreibgeschützt. Schalte das in den Eigenschaften der Datei aus und versuche es dann erneut
+
 the written file read back differently from what was written
 = die geschriebene Datei ließ sich nicht unverändert zurücklesen
 
@@ -41627,3 +41630,18 @@ House upgrades
 
 Deepest mine level
 = Tiefste Minenebene
+
+Changing a Pokémon's level, IVs, AVs, nature or friendship also sets its stats and CP. Your partner Pokémon can't be changed into another one. This works on saves you extract from your console (JKSV, Checkpoint) or from a Switch emulator.
+= Wenn du Level, DVs, AVs, Wesen oder Freundschaft eines Pokémon änderst, werden auch seine Statuswerte und WP gesetzt. Dein Partner-Pokémon lässt sich nicht in ein anderes verwandeln. Das funktioniert mit Spielständen, die du von der Konsole (JKSV, Checkpoint) oder aus einem Switch-Emulator holst.
+
+Rival's name
+= Name des Rivalen
+
+TMs
+= TMs
+
+Genderless
+= Geschlechtslos
+
+Alolan
+= Alola
