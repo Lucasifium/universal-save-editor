@@ -190,10 +190,17 @@ impl App {
     pub(super) fn replay(&mut self, change: &Change, undo: bool) -> Vec<String> {
         match change {
             Change::Value { ptr, before, after, extra } => {
-                // Undo/redo only restores values that were valid before, so this can't fail.
-                let _ = self.set_value(ptr, if undo { before.clone() } else { after.clone() });
+                let target = if undo { before } else { after };
+                let set = self.set_value(ptr, target.clone());
                 if let Some(Doc { content: Content::Tree(t), .. }) = &mut self.doc {
-                    // What followed from the change is put back as it was, not worked out again.
+                    // The value was there before, so it goes back even if a new edit to it would
+                    // be refused now.
+                    if set.is_err() {
+                        t.take_derived();
+                        t.set_plain(ptr, target.clone());
+                    }
+                    // Only what the step itself changed moves back: not what the format's rules
+                    // work out again from the restored value.
                     for (p, was, _) in t.take_derived() {
                         t.set_plain(&p, was);
                     }

@@ -272,9 +272,10 @@ Ori and the Blind Forest	sample	public fixture from the Game-Saves repository
 Outer Wilds	sample	public fixture from the Game-Saves repository
 Outward	sample	public saves from savegame.pro (pc-outward-savegame)
 OxygenNotIncluded	sample	public fixture from the oni-save-parser repository
-P3r	none	no public save found
+P3r	sample	public Steam saves shared on GameBanana
 P4g	sample	public 2020 PC save pack from savegame.pro
 P5r	sample	public fixture from the persona-5-royal-save repository
+P5s	sample	two public PC saves from a save-sharing site, seven save slots in all
 PAYDAY 2	sample	public save from savegameworld.com (pc-payday-2-savegame)
 PC Building Simulator	sample	public saves from savegameworld.com (pc-pc-building-simulator-savegame)
 Palworld	sample	public fixture from the pygvas repository
