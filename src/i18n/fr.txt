@@ -40114,6 +40114,75 @@ Magic and abilities
 Learn all magic
 = Apprendre toute la magie
 
+Action
+= Action
+
+Clan points
+= Points de clan
+
+Each FFXII_0NN file is one save slot. FFXII_000 is the autosave, which is shown only. The bag holds up to 99 of each thing.
+= Chaque fichier FFXII_0NN est un emplacement de sauvegarde. FFXII_000 est la sauvegarde automatique, affichée seulement. Le sac contient jusqu'à 99 exemplaires de chaque objet.
+
+FFXII_001 … (one file per slot)
+= FFXII_001 … (un fichier par emplacement)
+
+First job
+= Premier job
+
+Second job
+= Second job
+
+Gambit setup
+= Réglage des gambits
+
+Gambits
+= Gambits
+
+Game screen: gil and clan points, each character's level, experience, license points, stats, jobs, gear, licenses and gambits, every item, weapon, armor, accessory and piece of loot by name with a Max crafting materials button, and the magicks, technicks and gambits you own. The save is unpacked and packed again with its checksum rewritten; the autosave (slot 000) is shown only
+= Écran du jeu : gils et points de clan, niveau, expérience, points de permis, stats, jobs, équipement, permis et gambits de chaque personnage, tous les objets, armes, armures, accessoires et butins par nom avec un bouton pour maximiser les matériaux d'artisanat, et vos magies, techniques et gambits. La sauvegarde est décompressée puis recompressée avec sa somme de contrôle réécrite ; la sauvegarde automatique (emplacement 000) est affichée seulement
+
+Get all gambits
+= Obtenir tous les gambits
+
+Jobs and gear
+= Jobs et équipement
+
+Learn all licenses
+= Apprendre tous les permis
+
+Learn all magicks
+= Apprendre toutes les magies
+
+Learn all technicks
+= Apprendre toutes les techniques
+
+License points
+= Points de permis
+
+Licenses
+= Permis
+
+Magick power
+= Puissance magique
+
+Magicks
+= Magies
+
+Technicks
+= Techniques
+
+Quickenings, Espers and the second license board are shown only. Pick a second job under Jobs and gear to open the second board.
+= Les transcendances, les Éons et le second échiquier de permis sont affichés seulement. Choisissez un second job dans « Jobs et équipement » pour ouvrir le second échiquier.
+
+Sets all loot the bazaar makes goods from to 99, the most the bag holds. Teleport Stones and loot for quests are left alone.
+= Met à 99, le maximum du sac, tous les butins dont le bazar tire des articles. Les pierres de téléportation et les butins de quête ne changent pas.
+
+The party gets any gambit, magick or technick you pick here. The character still needs the license to use it.
+= L'équipe reçoit tout gambit, magie ou technique choisi ici. Le personnage a toujours besoin du permis pour l'utiliser.
+
+This is the game's autosave, which is shown only. Save in the game and open that save to change it.
+= Ceci est la sauvegarde automatique du jeu, affichée seulement. Sauvegardez dans le jeu et ouvrez cette sauvegarde pour la modifier.
+
 Ability {0}
 = Capacité {0}
 

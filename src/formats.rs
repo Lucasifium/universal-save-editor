@@ -207,6 +207,8 @@ pub enum Layer {
     Ff9,
     /// Persona 5 Royal (PC): encrypted, zlib-packed game data; `head` is the file up to the data, decrypted.
     P5r { head: Arc<Vec<u8>> },
+    /// Final Fantasy XII (PC): RC4 over zlib; `turn` picks the key.
+    Ff12 { turn: u32 },
     /// Final Fantasy XIII (PC): the plain header, then 8-byte blocks encrypted one by one.
     Ff13 { head: Arc<Vec<u8>> },
     /// Final Fantasy Resonance: an SVHD header, then AES-256-ECB encrypted Unreal data.
@@ -528,6 +530,7 @@ impl Layer {
             Layer::Rdr2 => "Red Dead Redemption 2 save encryption (checksums)".into(),
             Layer::Ff9 => "Final Fantasy IX save encryption".into(),
             Layer::P5r { .. } => "Persona 5 Royal save (encrypted, zlib)".into(),
+            Layer::Ff12 { .. } => "Final Fantasy XII save encryption".into(),
             Layer::Ff13 { .. } => "Final Fantasy XIII save encryption".into(),
             Layer::Ffr { .. } => "Final Fantasy Resonance save encryption".into(),
             Layer::MetroPlayer { .. } => "Metro level save (LZ4)".into(),
@@ -1361,6 +1364,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Ds2(w) => fmt::ds2::pack(w, &data)?,
         Layer::Ds1(w) => fmt::ds1::pack(w, &data)?,
         Layer::P5r { head } => fmt::p5r::pack(head, &data),
+        Layer::Ff12 { turn } => fmt::ff12::pack(*turn, &data)?,
         Layer::Ff13 { head } => fmt::ff13::pack(head, &data),
         Layer::Ffr { head } => fmt::ffr::pack(head, &data),
         Layer::MetroPlayer { head } => fmt::metro::pack_player(head, &data),
@@ -2303,6 +2307,11 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if data.starts_with(b"DEZP") {
         if let Some((layout, p)) = fmt::metro::unpack_dezp(data) {
             return Some((Layer::MetroDezp { layout: Arc::new(layout) }, p));
+        }
+    }
+    if data.starts_with(b"SAFH") {
+        if let Some((turn, p)) = fmt::ff12::unpack(data) {
+            return Some((Layer::Ff12 { turn }, p));
         }
     }
     if data.starts_with(b"SVHD") {

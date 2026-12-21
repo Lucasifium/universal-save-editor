@@ -47,6 +47,7 @@ mod pokemon;
 mod expedition33;
 mod ffr;
 mod fallout3nv;
+mod ff12;
 mod ff16;
 mod nier;
 mod nioh2;

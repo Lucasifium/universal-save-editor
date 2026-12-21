@@ -40109,6 +40109,75 @@ Magic and abilities
 Learn all magic
 = Alle Zauber lernen
 
+Action
+= Aktion
+
+Clan points
+= Clanpunkte
+
+Each FFXII_0NN file is one save slot. FFXII_000 is the autosave, which is shown only. The bag holds up to 99 of each thing.
+= Jede Datei FFXII_0NN ist ein Speicherplatz. FFXII_000 ist der automatische Spielstand und wird nur angezeigt. Die Tasche fasst bis zu 99 Stück von jedem Gegenstand.
+
+FFXII_001 … (one file per slot)
+= FFXII_001 … (eine Datei pro Speicherplatz)
+
+First job
+= Erster Job
+
+Second job
+= Zweiter Job
+
+Gambit setup
+= Gambits einrichten
+
+Gambits
+= Gambits
+
+Game screen: gil and clan points, each character's level, experience, license points, stats, jobs, gear, licenses and gambits, every item, weapon, armor, accessory and piece of loot by name with a Max crafting materials button, and the magicks, technicks and gambits you own. The save is unpacked and packed again with its checksum rewritten; the autosave (slot 000) is shown only
+= Spielansicht: Gil und Clanpunkte, Stufe, Erfahrung, Lizenzpunkte, Werte, Jobs, Ausrüstung, Lizenzen und Gambits jeder Figur, alle Gegenstände, Waffen, Rüstungen, Accessoires und Beutestücke mit Namen und einer Schaltfläche „Handwerksmaterialien auf Maximum“ sowie Ihre Zauber, Techniken und Gambits. Der Spielstand wird entpackt und mit neuer Prüfsumme wieder gepackt; der automatische Spielstand (Platz 000) wird nur angezeigt
+
+Get all gambits
+= Alle Gambits holen
+
+Jobs and gear
+= Jobs und Ausrüstung
+
+Learn all licenses
+= Alle Lizenzen lernen
+
+Learn all magicks
+= Alle Zauber lernen
+
+Learn all technicks
+= Alle Techniken lernen
+
+License points
+= Lizenzpunkte
+
+Licenses
+= Lizenzen
+
+Magick power
+= Zauberkraft
+
+Magicks
+= Zauber
+
+Technicks
+= Techniken
+
+Quickenings, Espers and the second license board are shown only. Pick a second job under Jobs and gear to open the second board.
+= Mysth-Teks, Esper und das zweite Lizenzbrett werden nur angezeigt. Wählen Sie unter „Jobs und Ausrüstung“ einen zweiten Job, um das zweite Brett zu öffnen.
+
+Sets all loot the bazaar makes goods from to 99, the most the bag holds. Teleport Stones and loot for quests are left alone.
+= Setzt alle Beutestücke, aus denen der Basar Waren macht, auf 99, mehr fasst die Tasche nicht. Teleportsteine und Beute für Aufträge bleiben unverändert.
+
+The party gets any gambit, magick or technick you pick here. The character still needs the license to use it.
+= Die Gruppe erhält jeden Gambit, Zauber und jede Technik, die Sie hier wählen. Die Figur braucht trotzdem die passende Lizenz.
+
+This is the game's autosave, which is shown only. Save in the game and open that save to change it.
+= Dies ist der automatische Spielstand des Spiels und wird nur angezeigt. Speichern Sie im Spiel und öffnen Sie diesen Spielstand, um ihn zu ändern.
+
 Ability {0}
 = Fähigkeit {0}
 
