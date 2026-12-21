@@ -40760,6 +40760,15 @@ Learn
 Learn ability
 = Изучить умение
 
+This save is a database, which the browser version can't open. The downloaded app can.
+= Это сохранение — база данных, и браузерная версия не может её открыть. Скачанное приложение может.
+
+This is a Flash save (.sol), which the browser version can't open. The downloaded app can.
+= Это сохранение Flash (.sol), и браузерная версия не может его открыть. Скачанное приложение может.
+
+This save is packed with a compression library that the browser version can't use. The downloaded app can open it when a game that has the library is installed (for example Sekiro or a Telltale game).
+= Это сохранение упаковано библиотекой сжатия, которую браузерная версия не может использовать. Скачанное приложение откроет его, если установлена игра с этой библиотекой (например, Sekiro или игра Telltale).
+
 # src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
 
 Flask of Crimson Tears charges

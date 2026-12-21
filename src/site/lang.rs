@@ -363,7 +363,7 @@ fn game_body(l: &SiteLang, skip: &[String], g: &GameInfo, rows: &[(String, Strin
         r#"<section class="hero game"><div><h1>{h1}</h1>
 <p class="lead">{lead}</p>
 <div class="badges"><span class="badge free">{free}</span><span class="badge">{offline}</span><span class="badge">{screen}</span>{confirmed_badge}</div>
-{DOWNLOAD_BUTTON_OPEN}{download}</a><a class="btn alt" href="../../app/">{browser}</a></div></section>
+{DOWNLOAD_BUTTON_OPEN}{download}</a>{web_button}</div></section>
 <h2>{what_h}</h2>
 <div class="card what">{what}<p>{what_note}</p></div>
 {shot}<h2>{where_h}</h2>
@@ -389,16 +389,24 @@ fn game_body(l: &SiteLang, skip: &[String], g: &GameInfo, rows: &[(String, Strin
         screen = t("Game screen"),
         confirmed_badge = if confirmed { format!(r#"<span class="badge ok">{}</span>"#, t("Confirmed in game")) } else { String::new() },
         download = t("Download for free"),
-        browser = t("Use it in your browser"),
+        web_button = if needs_app(g) { String::new() } else { format!(r#"<a class="btn alt" href="../../app/">{}</a>"#, t("Use it in your browser")) },
         what_h = t("What you can edit"),
         what = what.as_deref().map(what_html).unwrap_or_default(),
         what_note = t("The editor shows these value names in English."),
         where_h = tf("Where {0} keeps its saves", &[&n]),
         folder_l = t("Folder:"),
         files_l = t("Files:"),
-        find = t("In the downloaded editor, <em>Find my game's saves</em> lists them for you. In the browser version, open the file from this folder yourself."),
+        find = if needs_app(g) {
+            t("In the downloaded editor, <em>Find my game's saves</em> lists them for you.")
+        } else {
+            t("In the downloaded editor, <em>Find my game's saves</em> lists them for you. In the browser version, open the file from this folder yourself.")
+        },
         how_h = tf("How to edit your {0} save", &[&n]),
-        how1 = tf("<a href=\"{0}\">Download the editor</a> and run it, or <a href=\"{1}\">open it in your browser</a>.", &["#download", "../../app/"]),
+        how1 = if needs_app(g) {
+            tf("<a href=\"{0}\">Download the editor</a> and run it.", &["#download"])
+        } else {
+            tf("<a href=\"{0}\">Download the editor</a> and run it, or <a href=\"{1}\">open it in your browser</a>.", &["#download", "../../app/"])
+        },
         how2 = t("Close the game, so it doesn't write over your changes."),
         how3 = tf("Choose <em>Find my game's saves</em>, pick <strong>{0}</strong> and open your save (or drag the save file onto the window).", &[&n]),
         how4 = t("Change what you want, then <em>Save</em>. The editor checks the new file and backs up the old one first."),

@@ -5,6 +5,9 @@
 - Monster Hunter Rise: add items and charms, fill the pouch, upgrade armour and max crafting materials. Sunbreak items now show by name.
 - Monster Hunter Wilds: add items and decorations, and edit the item pouch.
 - Monster Hunter: World (saves from before Iceborne): edit the item and ammo pouches.
+- Browser version: Minecraft Bedrock worlds now open. Before, they stopped the page.
+- Browser version: the XCOM 2 profile file no longer stops the page.
+- Browser version: saves it can't open now say so and point to the download.
 - Elden Ring: weapons, armor and Ashes of War you add are registered in the save the way the game does it. You can now remove any item that isn't equipped, quantities stop at the most the game lets you carry or store, Shadow of the Erdtree weapon types can be upgraded, and the item lists open on more characters.
 - Elden Ring: set flask charges and level, the Wondrous Physick's tears, the equipped Great Rune and Talisman Pouches. Fit Ashes of War on weapons, and tick the bell bearings the Twin Maiden Husks have.
 - Graveyard Keeper: edit technology points, energy and the counts of the items you carry.

@@ -40764,6 +40764,15 @@ Learn
 Learn ability
 = 능력 습득
 
+This save is a database, which the browser version can't open. The downloaded app can.
+= 이 세이브는 데이터베이스 형식이라 브라우저 버전에서는 열 수 없습니다. 다운로드한 앱에서는 열 수 있습니다.
+
+This is a Flash save (.sol), which the browser version can't open. The downloaded app can.
+= 이것은 Flash 세이브(.sol)라서 브라우저 버전에서는 열 수 없습니다. 다운로드한 앱에서는 열 수 있습니다.
+
+This save is packed with a compression library that the browser version can't use. The downloaded app can open it when a game that has the library is installed (for example Sekiro or a Telltale game).
+= 이 세이브는 브라우저 버전에서 사용할 수 없는 압축 라이브러리로 압축되어 있습니다. 해당 라이브러리가 있는 게임(예: Sekiro 또는 Telltale 게임)이 설치되어 있으면 다운로드한 앱에서 열 수 있습니다.
+
 # src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
 
 Flask of Crimson Tears charges

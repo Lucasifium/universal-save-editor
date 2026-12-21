@@ -40811,6 +40811,15 @@ Learn
 Learn ability
 = 学习技能
 
+This save is a database, which the browser version can't open. The downloaded app can.
+= 此存档是一个数据库，浏览器版无法打开。下载版可以打开。
+
+This is a Flash save (.sol), which the browser version can't open. The downloaded app can.
+= 这是 Flash 存档（.sol），浏览器版无法打开。下载版可以打开。
+
+This save is packed with a compression library that the browser version can't use. The downloaded app can open it when a game that has the library is installed (for example Sekiro or a Telltale game).
+= 此存档使用了浏览器版无法使用的压缩库。安装了带有该库的游戏（例如《只狼》或 Telltale 的游戏）时，下载版可以打开它。
+
 # src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
 
 Flask of Crimson Tears charges

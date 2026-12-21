@@ -40760,6 +40760,15 @@ Learn
 Learn ability
 = Yetenek öğren
 
+This save is a database, which the browser version can't open. The downloaded app can.
+= Bu kayıt bir veritabanı ve tarayıcı sürümü onu açamıyor. İndirilen uygulama açabilir.
+
+This is a Flash save (.sol), which the browser version can't open. The downloaded app can.
+= Bu bir Flash kaydı (.sol) ve tarayıcı sürümü onu açamıyor. İndirilen uygulama açabilir.
+
+This save is packed with a compression library that the browser version can't use. The downloaded app can open it when a game that has the library is installed (for example Sekiro or a Telltale game).
+= Bu kayıt, tarayıcı sürümünün kullanamadığı bir sıkıştırma kitaplığıyla paketlenmiş. Kitaplığı içeren bir oyun (örneğin Sekiro veya bir Telltale oyunu) kuruluysa indirilen uygulama kaydı açabilir.
+
 # src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
 
 Flask of Crimson Tears charges
