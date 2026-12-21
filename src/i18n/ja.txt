@@ -757,8 +757,8 @@ The only spell of its kind this character knows. Learn another one first.
 
 # src/game_ui: spells, armour and weapon tiers, job levels
 
-Game screen: HQ resources and soldiers (rank, kills, missions, ability points, stats including armour and shield) and, in War of the Chosen, the abilities each soldier has learned (tick to teach, untick to forget). Weapons and armour can move to another tier. The save may change size.
-= ゲーム画面: HQ の資源と兵士 (ランク、撃破数、ミッション数、アビリティポイント、アーマーとシールドを含むステータス)と、War of the Chosen では各兵士が習得したアビリティ (チェックで習得、外すと忘却)。武器と防具は別の段階に変更できます。セーブのサイズが変わることがあります。
+Game screen: HQ resources and soldiers (rank, kills, missions, ability points, stats including armour and shield) and, in War of the Chosen, the abilities each soldier has learned (tick to teach, untick to forget). Weapons and armour can move to another tier. The save may change size
+= ゲーム画面: HQ の資源と兵士 (ランク、撃破数、ミッション数、アビリティポイント、アーマーとシールドを含むステータス)と、War of the Chosen では各兵士が習得したアビリティ (チェックで習得、外すと忘却)。武器と防具は別の段階に変更できます。セーブのサイズが変わることがあります
 
 Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time, and owned items by name (rosary beads, prayers, relics and sword hearts can be added or taken out)
 = ゲーム画面: Tears of Atonement、体力と熱情、胆汁のフラスコ、すべての恒久ステータス強化、達成度、プレイ時間、所持アイテムの名前表示（ロザリオのビーズ、祈り、聖遺物、剣の心臓は追加・削除可能）

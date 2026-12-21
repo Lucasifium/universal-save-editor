@@ -757,8 +757,8 @@ The only spell of its kind this character knows. Learn another one first.
 
 # src/game_ui: spells, armour and weapon tiers, job levels
 
-Game screen: HQ resources and soldiers (rank, kills, missions, ability points, stats including armour and shield) and, in War of the Chosen, the abilities each soldier has learned (tick to teach, untick to forget). Weapons and armour can move to another tier. The save may change size.
-= Pantalla del juego: recursos y soldados del cuartel general (rango, bajas, misiones, puntos de habilidad, estadísticas incluidas armadura y escudo) y, en War of the Chosen, las habilidades que ha aprendido cada soldado (marca para enseñar, desmarca para olvidar). Las armas y armaduras pueden cambiar de nivel. La partida puede cambiar de tamaño.
+Game screen: HQ resources and soldiers (rank, kills, missions, ability points, stats including armour and shield) and, in War of the Chosen, the abilities each soldier has learned (tick to teach, untick to forget). Weapons and armour can move to another tier. The save may change size
+= Pantalla del juego: recursos y soldados del cuartel general (rango, bajas, misiones, puntos de habilidad, estadísticas incluidas armadura y escudo) y, en War of the Chosen, las habilidades que ha aprendido cada soldado (marca para enseñar, desmarca para olvidar). Las armas y armaduras pueden cambiar de nivel. La partida puede cambiar de tamaño
 
 Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time, and owned items by name (rosary beads, prayers, relics and sword hearts can be added or taken out)
 = Pantalla del juego: Tears of Atonement, salud y fervor, frascos de bilis, cada mejora permanente de estadísticas, porcentaje de completado y tiempo de juego, y los objetos que posee por nombre (las cuentas de rosario, las oraciones, las reliquias y los corazones de espada se pueden añadir o quitar)

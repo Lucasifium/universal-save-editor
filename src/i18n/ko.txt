@@ -757,8 +757,8 @@ The only spell of its kind this character knows. Learn another one first.
 
 # src/game_ui: spells, armour and weapon tiers, job levels
 
-Game screen: HQ resources and soldiers (rank, kills, missions, ability points, stats including armour and shield) and, in War of the Chosen, the abilities each soldier has learned (tick to teach, untick to forget). Weapons and armour can move to another tier. The save may change size.
-= 게임 화면: HQ 자원과 병사(계급, 처치 수, 임무, 능력 포인트, 방어구와 실드를 포함한 능력치)와 War of the Chosen에서는 각 병사가 습득한 능력(체크하면 습득, 해제하면 잊음). 무기와 방어구를 다른 단계로 바꿀 수 있습니다. 세이브 크기가 달라질 수 있습니다.
+Game screen: HQ resources and soldiers (rank, kills, missions, ability points, stats including armour and shield) and, in War of the Chosen, the abilities each soldier has learned (tick to teach, untick to forget). Weapons and armour can move to another tier. The save may change size
+= 게임 화면: HQ 자원과 병사(계급, 처치 수, 임무, 능력 포인트, 방어구와 실드를 포함한 능력치)와 War of the Chosen에서는 각 병사가 습득한 능력(체크하면 습득, 해제하면 잊음). 무기와 방어구를 다른 단계로 바꿀 수 있습니다. 세이브 크기가 달라질 수 있습니다
 
 Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time, and owned items by name (rosary beads, prayers, relics and sword hearts can be added or taken out)
 = 게임 화면: Tears of Atonement, 체력과 열정, 담즙 플라스크, 모든 영구 능력치 강화, 완료율, 플레이 시간, 보유 아이템 이름 표시(묵주 구슬, 기도, 유물, 검의 심장은 추가하거나 뺄 수 있음)

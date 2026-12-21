@@ -757,8 +757,8 @@ The only spell of its kind this character knows. Learn another one first.
 
 # src/game_ui: spells, armour and weapon tiers, job levels
 
-Game screen: HQ resources and soldiers (rank, kills, missions, ability points, stats including armour and shield) and, in War of the Chosen, the abilities each soldier has learned (tick to teach, untick to forget). Weapons and armour can move to another tier. The save may change size.
-= 游戏界面：HQ 资源和士兵（等级、击杀数、任务数、能力点、包括护甲和护盾在内的属性），以及《战争的选民》中每名士兵已学会的技能（勾选即学会，取消勾选即遗忘）。武器和护甲可以换成其他等级。存档大小可能改变。
+Game screen: HQ resources and soldiers (rank, kills, missions, ability points, stats including armour and shield) and, in War of the Chosen, the abilities each soldier has learned (tick to teach, untick to forget). Weapons and armour can move to another tier. The save may change size
+= 游戏界面：HQ 资源和士兵（等级、击杀数、任务数、能力点、包括护甲和护盾在内的属性），以及《战争的选民》中每名士兵已学会的技能（勾选即学会，取消勾选即遗忘）。武器和护甲可以换成其他等级。存档大小可能改变
 
 Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time, and owned items by name (rosary beads, prayers, relics and sword hearts can be added or taken out)
 = 游戏界面：Tears of Atonement、生命值和 fervour、bile flasks、每项永久属性升级、完成度和游戏时间，以及按名称列出的所持物品（念珠、祈祷、遗物和剑之心可以添加或移除）

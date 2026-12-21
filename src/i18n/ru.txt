@@ -757,8 +757,8 @@ The only spell of its kind this character knows. Learn another one first.
 
 # src/game_ui: spells, armour and weapon tiers, job levels
 
-Game screen: HQ resources and soldiers (rank, kills, missions, ability points, stats including armour and shield) and, in War of the Chosen, the abilities each soldier has learned (tick to teach, untick to forget). Weapons and armour can move to another tier. The save may change size.
-= Экран игры: ресурсы и солдаты штаба (ранг, убийства, задания, очки способностей, характеристики, включая броню и щит) и, в War of the Chosen, умения, изученные каждым солдатом (отметьте, чтобы выучить, снимите отметку, чтобы забыть). Оружие и броню можно перевести на другой уровень. Сохранение может изменить размер.
+Game screen: HQ resources and soldiers (rank, kills, missions, ability points, stats including armour and shield) and, in War of the Chosen, the abilities each soldier has learned (tick to teach, untick to forget). Weapons and armour can move to another tier. The save may change size
+= Экран игры: ресурсы и солдаты штаба (ранг, убийства, задания, очки способностей, характеристики, включая броню и щит) и, в War of the Chosen, умения, изученные каждым солдатом (отметьте, чтобы выучить, снимите отметку, чтобы забыть). Оружие и броню можно перевести на другой уровень. Сохранение может изменить размер
 
 Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time, and owned items by name (rosary beads, prayers, relics and sword hearts can be added or taken out)
 = Экран игры: Tears of Atonement, здоровье и пыл, фляги желчи, все постоянные улучшения характеристик, прохождение и время игры, а также имеющиеся предметы по названиям (чётки, молитвы, реликвии и сердца мечей можно добавлять и убирать)
