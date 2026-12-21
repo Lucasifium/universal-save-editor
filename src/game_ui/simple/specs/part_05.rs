@@ -274,7 +274,7 @@ pub(super) const BOTW: Spec = Spec {
     accent: (214, 178, 70),
     kind: Some(crate::fmt::botw::KIND),
     markers: &["/Player/Rupees"],
-    subtitle: tx("game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, Korok seeds, boss counters and the amounts of materials, food and arrows."),
+    subtitle: tx("game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, weapons, bows, shields, armour, horses, and the amounts of materials, food and arrows."),
     tiles: &[(tx("Rupees"), "/Player/Rupees"), (tx("Korok seeds found"), "/Player/Korok seeds found")],
     sections: &[Section {
         title: tx("Player"),
@@ -716,7 +716,35 @@ pub(super) const BOTW: Spec = Spec {
             max: None,
         },
     ],
-    tables: &[],
+    tables: &[
+        Table {
+            title: tx("Weapons"),
+            path: "/Weapons",
+            name: &["/Item"],
+            cols: &[(tx("Durability"), "/Durability"), (tx("Bonus"), "/Bonus"), (tx("Bonus value"), "/Bonus value")],
+            only: &[],
+            names: &[],
+        },
+        Table {
+            title: tx("Bows"),
+            path: "/Bows",
+            name: &["/Item"],
+            cols: &[(tx("Durability"), "/Durability"), (tx("Bonus"), "/Bonus"), (tx("Bonus value"), "/Bonus value")],
+            only: &[],
+            names: &[],
+        },
+        Table {
+            title: tx("Shields"),
+            path: "/Shields",
+            name: &["/Item"],
+            cols: &[(tx("Durability"), "/Durability"), (tx("Bonus"), "/Bonus"), (tx("Bonus value"), "/Bonus value")],
+            only: &[],
+            names: &[],
+        },
+        Table { title: tx("Armour"), path: "/Armour", name: &["/Item"], cols: &[(tx("Upgrade"), "/Upgrade"), (tx("Dye colour"), "/Dye colour")], only: &[], names: &[] },
+        Table { title: tx("Horses"), path: "/Horses", name: &["/Name"], cols: &[(tx("Bond (%)"), "/Bond (%)")], only: &[], names: &[] },
+        Table { title: tx("Relics"), path: "/Relics", name: &[], cols: &[(tx("Handed in"), "/Handed in")], only: &[], names: &[] },
+    ],
 };
 
 // ------------------------------------------------------------------ PAYDAY 2

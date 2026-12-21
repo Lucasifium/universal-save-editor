@@ -16044,9 +16044,6 @@ Close the emulator first. The save is the decrypted system_data.bin.
 Close the game first. Item names are not stored in the save, so items show by id; amounts above 99 are not allowed because the game caps stacks there.
 = Önce oyunu kapatın. Eşya adları kayıtta saklanmaz, bu yüzden eşyalar kimliğiyle gösterilir; oyun yığınları orada sınırladığı için 99'un üzerindeki miktarlara izin verilmez.
 
-Close the game or emulator first. Weapons, armour and key items are not edited. Item names show in English.
-= Önce oyunu veya emülatörü kapatın. Silahlar, zırhlar ve anahtar eşyalar düzenlenmez. Eşya adları İngilizce gösterilir.
-
 Hinox defeated
 = Yenilen Hinox sayısı
 
@@ -16070,9 +16067,6 @@ Raises every material you already have (fruit, mushrooms, plants, fish, insects,
 
 Talus defeated
 = Yenilen Talus sayısı
-
-game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, Korok seeds, boss counters and the amounts of materials, food and arrows.
-= Wii U veya Switch oyunundan game_data.sav (herhangi bir sürüm). Rupi, kalp, dayanıklılık, Korok tohumları, boss sayaçları ve malzeme, yiyecek ve ok miktarları.
 
 Capacity
 = Kapasite
@@ -42022,3 +42016,135 @@ To add an item you don't have, type its name in the filter and set how many you 
 
 Pokédex
 = Pokédex
+
+Afternoon
+= Öğleden sonra
+
+Morning
+= Sabah
+
+Airport colour
+= Havaalanı rengi
+
+Animal Crossing: New Horizons save: decrypted with the header file beside it and encrypted again on save. Keep the two files together.
+= Animal Crossing: New Horizons kaydı: yanındaki başlık dosyasıyla çözüldü, kaydedilirken yeniden şifrelenir. İki dosyayı bir arada tutun.
+
+This Animal Crossing: New Horizons save is from a newer version of the game than the editor knows, so it isn't opened.
+= Bu Animal Crossing: New Horizons kaydı, düzenleyicinin bildiğinden daha yeni bir oyun sürümünden, bu yüzden açılmıyor.
+
+This looks like an Animal Crossing: New Horizons save, but the header file that opens it is missing or belongs to another save. Open main.dat with mainHeader.dat beside it, or personal.dat with personalHeader.dat beside it.
+= Bu bir Animal Crossing: New Horizons kaydına benziyor ama onu açan başlık dosyası eksik ya da başka bir kayda ait. main.dat dosyasını yanında mainHeader.dat ile, personal.dat dosyasını yanında personalHeader.dat ile açın.
+
+Bells carried
+= Taşınan Bells
+
+Bells in the bank
+= Bankadaki Bells
+
+Nook Miles
+= Nook Mili
+
+Hotel tickets
+= Otel biletleri
+
+Bond (%)
+= Bağ (%)
+
+Catchphrase
+= Slogan
+
+Choose an item for this slot before its count
+= Sayıdan önce bu yuva için bir eşya seçin
+
+Close the game first. Keep the header file (mainHeader.dat) beside this one: the save can't be read without it. Money, pockets, storage and recipes are in each resident's personal.dat, in the Villager0 to Villager7 folders.
+= Önce oyunu kapatın. Başlık dosyasını (mainHeader.dat) bunun yanında tutun: onsuz kayıt okunamaz. Para, cepler, depo ve tarifler, Villager0 ile Villager7 arasındaki klasörlerde her sakinin personal.dat dosyasındadır.
+
+Close the game first. Keep the header file (personalHeader.dat) beside this one: the save can't be read without it. Wrapped items are shown but not changed, and a changed item starts in its standard colour.
+= Önce oyunu kapatın. Başlık dosyasını (personalHeader.dat) bunun yanında tutun: onsuz kayıt okunamaz. Paketli eşyalar gösterilir ama değiştirilmez, değiştirilen bir eşya da standart rengiyle başlar.
+
+Close the game or emulator first. Key items and the map are not edited. Item names show in English.
+= Önce oyunu veya emülatörü kapatın. Anahtar eşyalar ve harita düzenlenmez. Eşya adları İngilizce görünür.
+
+Critical hit up plus
+= Kritik vuruş + (güçlü)
+
+Daisy Mae's price
+= Daisy Mae'in fiyatı
+
+Extra pockets
+= Ek cepler
+
+Pockets
+= Cepler
+
+Fills the first stack you have of each crafting material to 30, the most one slot holds. Materials you have none of are left alone.
+= Sahip olduğunuz her üretim malzemesinin ilk yığınını bir yuvanın üst sınırı olan 30'a tamamlar. Sizde olmayan malzemelere dokunulmaz.
+
+Five-shot burst
+= Beşli atış
+
+Five-shot burst plus
+= Beşli atış (güçlü)
+
+Handed in
+= Teslim edilen
+
+Hemisphere
+= Yarım küre
+
+Houses
+= Evler
+
+Known
+= Biliniyor
+
+Long throw
+= Uzun atış
+
+Long throw plus
+= Uzun atış (güçlü)
+
+Moving out
+= Taşınıyor
+
+Native flower
+= Yerli çiçek
+
+Native fruit
+= Yerli meyve
+
+Quick shot plus
+= Hızlı atış (güçlü)
+
+Resident
+= Sakin
+
+Shield guard up
+= Kalkan savunması +
+
+Shield guard up plus
+= Kalkan savunması + (güçlü)
+
+Shield surf up
+= Kalkan sörfü +
+
+Shield surf up plus
+= Kalkan sörfü + (güçlü)
+
+Turnip prices
+= Şalgam fiyatları
+
+Villagers
+= Köylüler
+
+game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, weapons, bows, shields, armour, horses, and the amounts of materials, food and arrows.
+= Wii U veya Switch oyunundan game_data.sav (her sürüm). Rupiler, kalpler, dayanıklılık, silahlar, yaylar, kalkanlar, zırhlar, atlar ve malzeme, yemek ve ok miktarları.
+
+main.dat: the island, turnip prices, villagers and house loans. Each resident's money and items are in personal.dat in their Villager folder.
+= main.dat: ada, şalgam fiyatları, köylüler ve ev kredileri. Her sakinin parası ve eşyaları kendi Villager klasöründeki personal.dat dosyasındadır.
+
+personal.dat in a Villager folder: one resident's Bells, Nook Miles, pockets, storage, recipes and reactions. The island itself is in main.dat.
+= Bir Villager klasöründeki personal.dat: bir sakinin Bells'i, Nook Mili, cepleri, deposu, tarifleri ve tepkileri. Adanın kendisi main.dat dosyasındadır.
+
+{0}: one slot holds {1} at most
+= {0}: bir yuva en fazla {1} alır

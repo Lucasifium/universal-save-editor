@@ -355,3 +355,71 @@ pub(super) const FF12: Spec = Spec {
         },
     ],
 };
+
+// ------------------------------------------------------------------ Animal Crossing: New Horizons
+pub(super) const ACNH_RESIDENT: Spec = Spec {
+    name: "Animal Crossing: New Horizons",
+    tab: "Resident",
+    accent: (90, 170, 120),
+    kind: Some(crate::fmt::acnh::RESIDENT),
+    markers: &["/Resident/Name"],
+    subtitle: "personal.dat in a Villager folder: one resident's Bells, Nook Miles, pockets, storage, recipes and reactions. The island itself is in main.dat.",
+    tiles: &[("Bells carried", "/Money/Bells carried"), ("Bells in the bank", "/Money/Bells in the bank"), ("Nook Miles", "/Money/Nook Miles")],
+    sections: &[Section { title: "Resident", rows: &[("Name", "/Resident/Name"), ("Island", "/Resident/Island"), ("Hotel tickets", "/Money/Hotel tickets")] }],
+    lists: &[
+        List {
+            title: "Crafting materials",
+            path: "/Crafting materials",
+            shape: Shape::Map,
+            names: &[],
+            max: Some(Max {
+                ids: &crate::fmt::acnh::MATERIALS,
+                cap: 30,
+                caps: &[],
+                estimate: false,
+                label: "",
+                about: "Fills the first stack you have of each crafting material to 30, the most one slot holds. Materials you have none of are left alone.",
+            }),
+        },
+    ],
+    tables: &[
+        Table { title: "Pockets", path: "/Pockets", name: &[], only: &[], cols: &[("Item", "/Item"), ("Count", "/Count")], names: &[] },
+        Table { title: "Extra pockets", path: "/Extra pockets", name: &[], only: &[], cols: &[("Item", "/Item"), ("Count", "/Count")], names: &[] },
+        Table { title: "Recipes", path: "/Recipes", name: &[], only: &[], cols: &[("Known", "/Known")], names: &[] },
+        Table { title: "Reactions", path: "/Reactions", name: &[], only: &[], cols: &[("Known", "/Known")], names: &[] },
+        Table { title: "Storage", path: "/Storage", name: &[], only: &[], cols: &[("Item", "/Item"), ("Count", "/Count")], names: &[] },
+    ],
+};
+
+pub(super) const ACNH_ISLAND: Spec = Spec {
+    name: "Animal Crossing: New Horizons",
+    tab: "Island",
+    accent: (90, 170, 120),
+    kind: Some(crate::fmt::acnh::ISLAND),
+    markers: &["/Island/Hemisphere"],
+    subtitle: "main.dat: the island, turnip prices, villagers and house loans. Each resident's money and items are in personal.dat in their Villager folder.",
+    tiles: &[("Daisy Mae's price", "/Turnips/Daisy Mae's price")],
+    sections: &[
+        Section {
+            title: "Island",
+            rows: &[
+                ("Hemisphere", "/Island/Hemisphere"), ("Airport colour", "/Island/Airport colour"), ("Native fruit", "/Island/Native fruit"),
+                ("Native flower", "/Island/Native flower"),
+            ],
+        },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: "Turnip prices", path: "/Turnip prices", name: &[], only: &[], cols: &[("Morning", "/Morning"), ("Afternoon", "/Afternoon")], names: &[] },
+        Table {
+            title: "Villagers",
+            path: "/Villagers",
+            name: &["/Name"],
+            only: &[],
+            cols: &[("Personality", "/Personality"), ("Catchphrase", "/Catchphrase"), ("Moving out", "/Moving out")],
+            names: &[],
+        },
+        Table { title: "Friendship", path: "/Friendship", name: &["/Villager"], only: &[], cols: &[("Resident", "/Resident"), ("Friendship", "/Friendship")], names: &[] },
+        Table { title: "Houses", path: "/Houses", name: &[], only: &[], cols: &[("Level", "/Level"), ("Loan left to pay", "/Loan left to pay")], names: &[] },
+    ],
+};

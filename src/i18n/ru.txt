@@ -16044,9 +16044,6 @@ Close the emulator first. The save is the decrypted system_data.bin.
 Close the game first. Item names are not stored in the save, so items show by id; amounts above 99 are not allowed because the game caps stacks there.
 = Сначала закройте игру. Названия предметов не хранятся в сохранении, поэтому предметы показаны по id; количество больше 99 недопустимо, так как игра ограничивает стопки этим значением.
 
-Close the game or emulator first. Weapons, armour and key items are not edited. Item names show in English.
-= Сначала закройте игру или эмулятор. Оружие, броня и ключевые предметы не редактируются. Названия предметов показаны на английском.
-
 Hinox defeated
 = Побеждено хайноксов
 
@@ -16070,9 +16067,6 @@ Raises every material you already have (fruit, mushrooms, plants, fish, insects,
 
 Talus defeated
 = Побеждено талусов
-
-game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, Korok seeds, boss counters and the amounts of materials, food and arrows.
-= game_data.sav из игры для Wii U или Switch (любая версия). Рупии, сердца, выносливость, семена короков, счётчики боссов и количество материалов, еды и стрел.
 
 Capacity
 = Вместимость
@@ -42022,3 +42016,135 @@ To add an item you don't have, type its name in the filter and set how many you 
 
 Pokédex
 = Покедекс
+
+Afternoon
+= Вторая половина дня
+
+Morning
+= Утро
+
+Airport colour
+= Цвет аэропорта
+
+Animal Crossing: New Horizons save: decrypted with the header file beside it and encrypted again on save. Keep the two files together.
+= Сохранение Animal Crossing: New Horizons: расшифровано файлом заголовка рядом и снова шифруется при сохранении. Держите оба файла вместе.
+
+This Animal Crossing: New Horizons save is from a newer version of the game than the editor knows, so it isn't opened.
+= Это сохранение Animal Crossing: New Horizons из более новой версии игры, чем знает редактор, поэтому оно не открывается.
+
+This looks like an Animal Crossing: New Horizons save, but the header file that opens it is missing or belongs to another save. Open main.dat with mainHeader.dat beside it, or personal.dat with personalHeader.dat beside it.
+= Похоже на сохранение Animal Crossing: New Horizons, но файла заголовка, который его открывает, нет или он от другого сохранения. Откройте main.dat, рядом с которым лежит mainHeader.dat, или personal.dat, рядом с которым лежит personalHeader.dat.
+
+Bells carried
+= Колокольчики в кошельке
+
+Bells in the bank
+= Колокольчики в банке
+
+Nook Miles
+= Мили Нука
+
+Hotel tickets
+= Билеты отеля
+
+Bond (%)
+= Привязанность (%)
+
+Catchphrase
+= Любимая фраза
+
+Choose an item for this slot before its count
+= Сначала выберите предмет для этой ячейки, потом количество
+
+Close the game first. Keep the header file (mainHeader.dat) beside this one: the save can't be read without it. Money, pockets, storage and recipes are in each resident's personal.dat, in the Villager0 to Villager7 folders.
+= Сначала закройте игру. Держите файл заголовка (mainHeader.dat) рядом с этим: без него сохранение не прочитать. Деньги, карманы, хранилище и рецепты лежат в personal.dat каждого жителя, в папках от Villager0 до Villager7.
+
+Close the game first. Keep the header file (personalHeader.dat) beside this one: the save can't be read without it. Wrapped items are shown but not changed, and a changed item starts in its standard colour.
+= Сначала закройте игру. Держите файл заголовка (personalHeader.dat) рядом с этим: без него сохранение не прочитать. Упакованные предметы видны, но не меняются, а изменённый предмет получает обычный цвет.
+
+Close the game or emulator first. Key items and the map are not edited. Item names show in English.
+= Сначала закройте игру или эмулятор. Ключевые предметы и карта не редактируются. Названия предметов показаны на английском.
+
+Critical hit up plus
+= Критический удар + (усиленный)
+
+Daisy Mae's price
+= Цена у Дейзи Мэй
+
+Extra pockets
+= Дополнительные карманы
+
+Pockets
+= Карманы
+
+Fills the first stack you have of each crafting material to 30, the most one slot holds. Materials you have none of are left alone.
+= Доводит до 30, предела одной ячейки, первую стопку каждого имеющегося материала. Материалы, которых у вас нет, не меняются.
+
+Five-shot burst
+= Залп из пяти стрел
+
+Five-shot burst plus
+= Залп из пяти стрел (усиленный)
+
+Handed in
+= Сдано
+
+Hemisphere
+= Полушарие
+
+Houses
+= Дома
+
+Known
+= Изучено
+
+Long throw
+= Дальний бросок
+
+Long throw plus
+= Дальний бросок (усиленный)
+
+Moving out
+= Переезжает
+
+Native flower
+= Местный цветок
+
+Native fruit
+= Местный фрукт
+
+Quick shot plus
+= Быстрый выстрел (усиленный)
+
+Resident
+= Житель
+
+Shield guard up
+= Защита щита +
+
+Shield guard up plus
+= Защита щита + (усиленная)
+
+Shield surf up
+= Катание на щите +
+
+Shield surf up plus
+= Катание на щите + (усиленное)
+
+Turnip prices
+= Цены на репу
+
+Villagers
+= Соседи
+
+game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, weapons, bows, shields, armour, horses, and the amounts of materials, food and arrows.
+= game_data.sav из игры для Wii U или Switch (любая версия). Рупии, сердца, выносливость, оружие, луки, щиты, броня, лошади и количество материалов, еды и стрел.
+
+main.dat: the island, turnip prices, villagers and house loans. Each resident's money and items are in personal.dat in their Villager folder.
+= main.dat: остров, цены на репу, соседи и кредиты за дома. Деньги и предметы каждого жителя лежат в personal.dat в его папке Villager.
+
+personal.dat in a Villager folder: one resident's Bells, Nook Miles, pockets, storage, recipes and reactions. The island itself is in main.dat.
+= personal.dat в папке Villager: колокольчики, мили Нука, карманы, хранилище, рецепты и реакции одного жителя. Сам остров в main.dat.
+
+{0}: one slot holds {1} at most
+= {0}: в одной ячейке помещается не больше {1}

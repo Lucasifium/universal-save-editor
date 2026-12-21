@@ -76,6 +76,8 @@
 - Notes on many game screens, warnings about risky values and the reasons a value is read-only now follow your language.
 - More names are translated, RimWorld needs show as percentages, and Tears of the Kingdom lists more materials by name.
 - Final Fantasy XII The Zodiac Age: new game screen. Edit gil, levels, stats, jobs, licenses, gambits and gear, and set how many of every item and piece of loot you own.
+- Animal Crossing: New Horizons: new screens for Bells, Nook Miles, items, recipes, turnip prices, villagers and house loans.
+- The Legend of Zelda: Breath of the Wild: change the durability and bonuses of weapons, bows and shields, upgrade and dye armour, and raise the bond with your horses.
 
 ## 0.9.15
 

@@ -16051,9 +16051,6 @@ Close the emulator first. The save is the decrypted system_data.bin.
 Close the game first. Item names are not stored in the save, so items show by id; amounts above 99 are not allowed because the game caps stacks there.
 = 请先关闭游戏。存档中不保存道具名称，因此道具按 ID 显示；游戏将堆叠上限设为 99,所以不允许超过 99 的数量。
 
-Close the game or emulator first. Weapons, armour and key items are not edited. Item names show in English.
-= 请先关闭游戏或模拟器。不会编辑武器、护甲和关键道具。道具名称以英文显示。
-
 Hinox defeated
 = 击败的巨人
 
@@ -16077,9 +16074,6 @@ Raises every material you already have (fruit, mushrooms, plants, fish, insects,
 
 Talus defeated
 = 击败的石巨人
-
-game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, Korok seeds, boss counters and the amounts of materials, food and arrows.
-= 来自 Wii U 或 Switch 版的 game_data.sav(任何版本)。卢比、心数、耐力、呼呼种子、首领计数以及材料、食物和箭的数量。
 
 Capacity
 = 容量
@@ -42016,3 +42010,135 @@ To add an item you don't have, type its name in the filter and set how many you 
 
 Pokédex
 = 宝可梦图鉴
+
+Afternoon
+= 下午
+
+Morning
+= 上午
+
+Airport colour
+= 机场颜色
+
+Animal Crossing: New Horizons save: decrypted with the header file beside it and encrypted again on save. Keep the two files together.
+= Animal Crossing: New Horizons 存档：用旁边的头文件解密，保存时重新加密。请把两个文件放在一起。
+
+This Animal Crossing: New Horizons save is from a newer version of the game than the editor knows, so it isn't opened.
+= 这个 Animal Crossing: New Horizons 存档来自比编辑器所知更新的游戏版本，因此无法打开。
+
+This looks like an Animal Crossing: New Horizons save, but the header file that opens it is missing or belongs to another save. Open main.dat with mainHeader.dat beside it, or personal.dat with personalHeader.dat beside it.
+= 这看起来是 Animal Crossing: New Horizons 存档，但用来打开它的头文件缺失或属于另一个存档。打开 main.dat 时旁边要有 mainHeader.dat，打开 personal.dat 时旁边要有 personalHeader.dat。
+
+Bells carried
+= 随身铃钱
+
+Bells in the bank
+= 存款铃钱
+
+Nook Miles
+= 狸克里数
+
+Hotel tickets
+= 酒店票券
+
+Bond (%)
+= 亲密度 (%)
+
+Catchphrase
+= 口头禅
+
+Choose an item for this slot before its count
+= 请先为此格选择物品，再设数量
+
+Close the game first. Keep the header file (mainHeader.dat) beside this one: the save can't be read without it. Money, pockets, storage and recipes are in each resident's personal.dat, in the Villager0 to Villager7 folders.
+= 请先关闭游戏。头文件 (mainHeader.dat) 要一直放在本文件旁边，没有它就无法读取存档。钱、口袋、收纳和配方在每位居民的 personal.dat 里，位于 Villager0 到 Villager7 文件夹。
+
+Close the game first. Keep the header file (personalHeader.dat) beside this one: the save can't be read without it. Wrapped items are shown but not changed, and a changed item starts in its standard colour.
+= 请先关闭游戏。头文件 (personalHeader.dat) 要一直放在本文件旁边，没有它就无法读取存档。包装好的物品只显示不修改，改过的物品一开始是标准颜色。
+
+Close the game or emulator first. Key items and the map are not edited. Item names show in English.
+= 请先关闭游戏或模拟器。重要物品和地图不能编辑。物品名称以英文显示。
+
+Critical hit up plus
+= 暴击提升（强）
+
+Daisy Mae's price
+= 曹卖的售价
+
+Extra pockets
+= 额外口袋
+
+Pockets
+= 口袋
+
+Fills the first stack you have of each crafting material to 30, the most one slot holds. Materials you have none of are left alone.
+= 把你拥有的每种材料的第一组补到 30，即一格的上限。你没有的材料保持不变。
+
+Five-shot burst
+= 五连射
+
+Five-shot burst plus
+= 五连射（强）
+
+Handed in
+= 已交出
+
+Hemisphere
+= 半球
+
+Houses
+= 房屋
+
+Known
+= 已学会
+
+Long throw
+= 远投
+
+Long throw plus
+= 远投（强）
+
+Moving out
+= 正在搬走
+
+Native flower
+= 本地花卉
+
+Native fruit
+= 本地水果
+
+Quick shot plus
+= 速射（强）
+
+Resident
+= 居民
+
+Shield guard up
+= 盾防御提升
+
+Shield guard up plus
+= 盾防御提升（强）
+
+Shield surf up
+= 盾滑提升
+
+Shield surf up plus
+= 盾滑提升（强）
+
+Turnip prices
+= 大头菜价格
+
+Villagers
+= 动物居民
+
+game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, weapons, bows, shields, armour, horses, and the amounts of materials, food and arrows.
+= Wii U 或 Switch 版的 game_data.sav（任意版本）。卢比、心、精力、武器、弓、盾、防具、马，以及材料、食物和箭的数量。
+
+main.dat: the island, turnip prices, villagers and house loans. Each resident's money and items are in personal.dat in their Villager folder.
+= main.dat：岛屿、大头菜价格、动物居民和房贷。每位居民的钱和物品在其 Villager 文件夹的 personal.dat 里。
+
+personal.dat in a Villager folder: one resident's Bells, Nook Miles, pockets, storage, recipes and reactions. The island itself is in main.dat.
+= Villager 文件夹中的 personal.dat：一位居民的铃钱、狸克里数、口袋、收纳、配方和表情。岛屿本身在 main.dat 里。
+
+{0}: one slot holds {1} at most
+= {0}：一格最多放 {1} 个

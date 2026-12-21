@@ -16045,9 +16045,6 @@ Close the emulator first. The save is the decrypted system_data.bin.
 Close the game first. Item names are not stored in the save, so items show by id; amounts above 99 are not allowed because the game caps stacks there.
 = 先にゲームを閉じてください。アイテム名はセーブに保存されていないため、IDで表示されます。ゲームはスタックを99までに制限しているので、99を超える数量は設定できません。
 
-Close the game or emulator first. Weapons, armour and key items are not edited. Item names show in English.
-= 先にゲームまたはエミュレーターを閉じてください。武器、防具、キーアイテムは編集しません。アイテム名は英語で表示されます。
-
 Hinox defeated
 = 倒したヒノックス
 
@@ -16071,9 +16068,6 @@ Raises every material you already have (fruit, mushrooms, plants, fish, insects,
 
 Talus defeated
 = 倒したイシロック
-
-game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, Korok seeds, boss counters and the amounts of materials, food and arrows.
-= Wii UまたはSwitch版のgame_data.sav(どのバージョンでも可)。ルピー、ハート、スタミナ、コログのみ、ボスの討伐数、素材・料理・矢の数量。
 
 Capacity
 = 容量
@@ -42168,3 +42162,135 @@ To add an item you don't have, type its name in the filter and set how many you 
 
 Pokédex
 = ポケモン図鑑
+
+Afternoon
+= 午後
+
+Morning
+= 午前
+
+Airport colour
+= 飛行場の色
+
+Animal Crossing: New Horizons save: decrypted with the header file beside it and encrypted again on save. Keep the two files together.
+= Animal Crossing: New Horizons のセーブ: 隣のヘッダーファイルで復号し、保存時に再び暗号化します。2つのファイルは一緒に置いてください。
+
+This Animal Crossing: New Horizons save is from a newer version of the game than the editor knows, so it isn't opened.
+= この Animal Crossing: New Horizons のセーブは、エディターが対応するものより新しいバージョンのゲームのものなので開きません。
+
+This looks like an Animal Crossing: New Horizons save, but the header file that opens it is missing or belongs to another save. Open main.dat with mainHeader.dat beside it, or personal.dat with personalHeader.dat beside it.
+= Animal Crossing: New Horizons のセーブのようですが、開くためのヘッダーファイルがないか、別のセーブのものです。main.dat は mainHeader.dat と、personal.dat は personalHeader.dat と同じ場所に置いて開いてください。
+
+Bells carried
+= 所持金（ベル）
+
+Bells in the bank
+= 預金（ベル）
+
+Nook Miles
+= たぬきマイル
+
+Hotel tickets
+= ホテルチケット
+
+Bond (%)
+= なつき度 (%)
+
+Catchphrase
+= 口ぐせ
+
+Choose an item for this slot before its count
+= 個数より先に、この枠のアイテムを選んでください
+
+Close the game first. Keep the header file (mainHeader.dat) beside this one: the save can't be read without it. Money, pockets, storage and recipes are in each resident's personal.dat, in the Villager0 to Villager7 folders.
+= 先にゲームを終了してください。ヘッダーファイル (mainHeader.dat) はこのファイルの隣に置いたままにしてください。ないとセーブを読めません。お金、ポケット、収納、レシピは、Villager0 から Villager7 のフォルダーにある各住民の personal.dat に入っています。
+
+Close the game first. Keep the header file (personalHeader.dat) beside this one: the save can't be read without it. Wrapped items are shown but not changed, and a changed item starts in its standard colour.
+= 先にゲームを終了してください。ヘッダーファイル (personalHeader.dat) はこのファイルの隣に置いたままにしてください。ないとセーブを読めません。ラッピングされたアイテムは表示だけで変更できません。変更したアイテムは標準の色になります。
+
+Close the game or emulator first. Key items and the map are not edited. Item names show in English.
+= 先にゲームかエミュレーターを終了してください。だいじなものとマップは編集しません。アイテム名は英語で表示されます。
+
+Critical hit up plus
+= 会心率アップ（強）
+
+Daisy Mae's price
+= ウリの販売価格
+
+Extra pockets
+= 追加のポケット
+
+Pockets
+= ポケット
+
+Fills the first stack you have of each crafting material to 30, the most one slot holds. Materials you have none of are left alone.
+= 持っている各素材の最初のスタックを、1枠の上限である30にします。持っていない素材はそのままです。
+
+Five-shot burst
+= 5連射
+
+Five-shot burst plus
+= 5連射（強）
+
+Handed in
+= 渡した数
+
+Hemisphere
+= 半球
+
+Houses
+= 家
+
+Known
+= 習得済み
+
+Long throw
+= 遠投
+
+Long throw plus
+= 遠投（強）
+
+Moving out
+= 引っ越し
+
+Native flower
+= 島の花
+
+Native fruit
+= 島の特産フルーツ
+
+Quick shot plus
+= 速射（強）
+
+Resident
+= 住民
+
+Shield guard up
+= ガード性能アップ
+
+Shield guard up plus
+= ガード性能アップ（強）
+
+Shield surf up
+= 盾サーフィン性能アップ
+
+Shield surf up plus
+= 盾サーフィン性能アップ（強）
+
+Turnip prices
+= カブ価
+
+Villagers
+= どうぶつの住民
+
+game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, weapons, bows, shields, armour, horses, and the amounts of materials, food and arrows.
+= Wii U 版または Switch 版の game_data.sav（全バージョン）。ルピー、ハート、がんばり、武器、弓、盾、防具、馬、素材・料理・矢の数。
+
+main.dat: the island, turnip prices, villagers and house loans. Each resident's money and items are in personal.dat in their Villager folder.
+= main.dat: 島、カブ価、どうぶつの住民、家のローン。各住民のお金とアイテムは、それぞれの Villager フォルダーの personal.dat にあります。
+
+personal.dat in a Villager folder: one resident's Bells, Nook Miles, pockets, storage, recipes and reactions. The island itself is in main.dat.
+= Villager フォルダーの personal.dat: 住民1人分のベル、たぬきマイル、ポケット、収納、レシピ、リアクション。島そのものは main.dat にあります。
+
+{0}: one slot holds {1} at most
+= {0}: 1枠に入るのは{1}個までです

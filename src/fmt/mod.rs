@@ -22,6 +22,7 @@ pub mod dreamcast;
 pub mod saturn;
 pub mod keyed;
 pub mod ksp;
+pub mod acnh;
 pub mod adf;
 pub mod forest;
 pub mod forest_items;
@@ -894,6 +895,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if pkm_switch::looks(d) {
         if let Ok(t) = pkm_switch::parse(d) {
+            return Some(t);
+        }
+    }
+    if acnh::looks(d) {
+        if let Ok(t) = acnh::parse(d) {
             return Some(t);
         }
     }

@@ -507,6 +507,14 @@ impl<'a> Builder<'a> {
         }
     }
 
+    /// The same, with a list that many fields share.
+    pub fn option_from(&mut self, path: &[&str], options: &Choices, now: &str, tag: String) {
+        self.option_at(path, vec![now.to_string()], 0, tag);
+        if let Some(l) = self.leaves.last_mut() {
+            l.names = Some(options.names.clone());
+        }
+    }
+
     /// A count with no number of its own in the file (how many records of one kind there are),
     /// now `n`: when it's changed, `tag` and the new number go to the `Post` step.
     pub fn count(&mut self, path: &[&str], n: i64, lo: i64, hi: i64, tag: String) {

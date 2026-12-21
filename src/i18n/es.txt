@@ -16103,9 +16103,6 @@ Close the emulator first. The save is the decrypted system_data.bin.
 Close the game first. Item names are not stored in the save, so items show by id; amounts above 99 are not allowed because the game caps stacks there.
 = Cierra primero el juego. Los nombres de los objetos no se guardan en la partida, así que se muestran por id; no se permiten cantidades superiores a 99 porque el juego limita ahí las pilas.
 
-Close the game or emulator first. Weapons, armour and key items are not edited. Item names show in English.
-= Cierra primero el juego o el emulador. Las armas, armaduras y objetos clave no se editan. Los nombres de los objetos aparecen en inglés.
-
 Hinox defeated
 = Hinox derrotados
 
@@ -16129,9 +16126,6 @@ Raises every material you already have (fruit, mushrooms, plants, fish, insects,
 
 Talus defeated
 = Talus derrotados
-
-game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, Korok seeds, boss counters and the amounts of materials, food and arrows.
-= game_data.sav del juego de Wii U o Switch (cualquier versión). Rupias, corazones, aguante, semillas kolog, contadores de jefes y las cantidades de materiales, comida y flechas.
 
 Tokens (profile copy, keep equal)
 = Fichas (copia del perfil, mantener igual)
@@ -42179,3 +42173,135 @@ To add an item you don't have, type its name in the filter and set how many you 
 
 Pokédex
 = Pokédex
+
+Afternoon
+= Tarde
+
+Morning
+= Mañana
+
+Airport colour
+= Color del aeropuerto
+
+Animal Crossing: New Horizons save: decrypted with the header file beside it and encrypted again on save. Keep the two files together.
+= Partida de Animal Crossing: New Horizons: descifrada con el archivo de cabecera que está a su lado y cifrada de nuevo al guardar. Mantén los dos archivos juntos.
+
+This Animal Crossing: New Horizons save is from a newer version of the game than the editor knows, so it isn't opened.
+= Esta partida de Animal Crossing: New Horizons es de una versión del juego más nueva de las que conoce el editor, así que no se abre.
+
+This looks like an Animal Crossing: New Horizons save, but the header file that opens it is missing or belongs to another save. Open main.dat with mainHeader.dat beside it, or personal.dat with personalHeader.dat beside it.
+= Parece una partida de Animal Crossing: New Horizons, pero falta el archivo de cabecera que la abre o es de otra partida. Abre main.dat con mainHeader.dat al lado, o personal.dat con personalHeader.dat al lado.
+
+Bells carried
+= Bayas en el monedero
+
+Bells in the bank
+= Bayas en el banco
+
+Nook Miles
+= Millas Nook
+
+Hotel tickets
+= Vales del hotel
+
+Bond (%)
+= Vínculo (%)
+
+Catchphrase
+= Muletilla
+
+Choose an item for this slot before its count
+= Elige un objeto para esta casilla antes que su cantidad
+
+Close the game first. Keep the header file (mainHeader.dat) beside this one: the save can't be read without it. Money, pockets, storage and recipes are in each resident's personal.dat, in the Villager0 to Villager7 folders.
+= Cierra antes el juego. Deja el archivo de cabecera (mainHeader.dat) junto a este: sin él la partida no se puede leer. El dinero, los bolsillos, el almacén y las recetas están en el personal.dat de cada residente, en las carpetas Villager0 a Villager7.
+
+Close the game first. Keep the header file (personalHeader.dat) beside this one: the save can't be read without it. Wrapped items are shown but not changed, and a changed item starts in its standard colour.
+= Cierra antes el juego. Deja el archivo de cabecera (personalHeader.dat) junto a este: sin él la partida no se puede leer. Los objetos envueltos se muestran pero no se cambian, y un objeto cambiado empieza con su color normal.
+
+Close the game or emulator first. Key items and the map are not edited. Item names show in English.
+= Cierra antes el juego o el emulador. Los objetos clave y el mapa no se editan. Los nombres de los objetos aparecen en inglés.
+
+Critical hit up plus
+= Golpe crítico + (mejorado)
+
+Daisy Mae's price
+= Precio de Juliana
+
+Extra pockets
+= Bolsillos adicionales
+
+Pockets
+= Bolsillos
+
+Fills the first stack you have of each crafting material to 30, the most one slot holds. Materials you have none of are left alone.
+= Llena hasta 30, el máximo de una casilla, el primer montón que tengas de cada material. Los materiales que no tienes no cambian.
+
+Five-shot burst
+= Ráfaga de cinco flechas
+
+Five-shot burst plus
+= Ráfaga de cinco flechas (mejorada)
+
+Handed in
+= Entregadas
+
+Hemisphere
+= Hemisferio
+
+Houses
+= Casas
+
+Known
+= Aprendido
+
+Long throw
+= Lanzamiento largo
+
+Long throw plus
+= Lanzamiento largo (mejorado)
+
+Moving out
+= Se muda
+
+Native flower
+= Flor autóctona
+
+Native fruit
+= Fruta autóctona
+
+Quick shot plus
+= Disparo rápido (mejorado)
+
+Resident
+= Residente
+
+Shield guard up
+= Guardia de escudo +
+
+Shield guard up plus
+= Guardia de escudo + (mejorada)
+
+Shield surf up
+= Surf con escudo +
+
+Shield surf up plus
+= Surf con escudo + (mejorado)
+
+Turnip prices
+= Precios de los nabos
+
+Villagers
+= Vecinos
+
+game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, weapons, bows, shields, armour, horses, and the amounts of materials, food and arrows.
+= game_data.sav del juego de Wii U o Switch (cualquier versión). Rupias, corazones, resistencia, armas, arcos, escudos, armaduras, caballos y las cantidades de materiales, comida y flechas.
+
+main.dat: the island, turnip prices, villagers and house loans. Each resident's money and items are in personal.dat in their Villager folder.
+= main.dat: la isla, los precios de los nabos, los vecinos y los préstamos de las casas. El dinero y los objetos de cada residente están en personal.dat, en su carpeta Villager.
+
+personal.dat in a Villager folder: one resident's Bells, Nook Miles, pockets, storage, recipes and reactions. The island itself is in main.dat.
+= personal.dat en una carpeta Villager: las bayas, millas Nook, bolsillos, almacén, recetas y reacciones de un residente. La isla en sí está en main.dat.
+
+{0}: one slot holds {1} at most
+= {0}: una casilla admite {1} como máximo

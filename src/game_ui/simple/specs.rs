@@ -149,6 +149,8 @@ pub static SPECS: &[Spec] = &[
     LONGDRIVE,
     LONGDRIVE_PROP,
     XC3,
+    ACNH_ISLAND,
+    ACNH_RESIDENT,
     MLDT,
     SMASH,
     MK7,

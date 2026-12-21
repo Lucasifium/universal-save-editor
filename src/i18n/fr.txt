@@ -16055,9 +16055,6 @@ Close the emulator first. The save is the decrypted system_data.bin.
 Close the game first. Item names are not stored in the save, so items show by id; amounts above 99 are not allowed because the game caps stacks there.
 = Fermez d'abord le jeu. Les noms d'objets ne sont pas stockés dans la sauvegarde, ils sont donc affichés par identifiant ; les quantités supérieures à 99 sont refusées car le jeu plafonne les piles à cette valeur.
 
-Close the game or emulator first. Weapons, armour and key items are not edited. Item names show in English.
-= Fermez d'abord le jeu ou l'émulateur. Les armes, armures et objets clés ne sont pas modifiés. Les noms d'objets s'affichent en anglais.
-
 Hinox defeated
 = Hinox vaincus
 
@@ -16081,9 +16078,6 @@ Raises every material you already have (fruit, mushrooms, plants, fish, insects,
 
 Talus defeated
 = Talus vaincus
-
-game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, Korok seeds, boss counters and the amounts of materials, food and arrows.
-= game_data.sav du jeu Wii U ou Switch (toute version). Rubis, cœurs, endurance, graines korogus, compteurs de boss et quantités de matériaux, nourriture et flèches.
 
 Capacity
 = Capacité
@@ -42179,3 +42173,135 @@ To add an item you don't have, type its name in the filter and set how many you 
 
 Pokédex
 = Pokédex
+
+Afternoon
+= Après-midi
+
+Morning
+= Matin
+
+Airport colour
+= Couleur de l'aéroport
+
+Animal Crossing: New Horizons save: decrypted with the header file beside it and encrypted again on save. Keep the two files together.
+= Sauvegarde d'Animal Crossing: New Horizons : déchiffrée avec le fichier d'en-tête à côté et rechiffrée à l'enregistrement. Gardez les deux fichiers ensemble.
+
+This Animal Crossing: New Horizons save is from a newer version of the game than the editor knows, so it isn't opened.
+= Cette sauvegarde d'Animal Crossing: New Horizons vient d'une version du jeu plus récente que celles que l'éditeur connaît, elle n'est donc pas ouverte.
+
+This looks like an Animal Crossing: New Horizons save, but the header file that opens it is missing or belongs to another save. Open main.dat with mainHeader.dat beside it, or personal.dat with personalHeader.dat beside it.
+= On dirait une sauvegarde d'Animal Crossing: New Horizons, mais le fichier d'en-tête qui l'ouvre manque ou vient d'une autre sauvegarde. Ouvrez main.dat avec mainHeader.dat à côté, ou personal.dat avec personalHeader.dat à côté.
+
+Bells carried
+= Clochettes en poche
+
+Bells in the bank
+= Clochettes à la banque
+
+Nook Miles
+= Miles Nook
+
+Hotel tickets
+= Tickets d'hôtel
+
+Bond (%)
+= Lien (%)
+
+Catchphrase
+= Expression fétiche
+
+Choose an item for this slot before its count
+= Choisissez un objet pour cet emplacement avant sa quantité
+
+Close the game first. Keep the header file (mainHeader.dat) beside this one: the save can't be read without it. Money, pockets, storage and recipes are in each resident's personal.dat, in the Villager0 to Villager7 folders.
+= Fermez d'abord le jeu. Gardez le fichier d'en-tête (mainHeader.dat) à côté de celui-ci : sans lui, la sauvegarde est illisible. L'argent, les poches, le stockage et les plans sont dans le personal.dat de chaque habitant, dans les dossiers Villager0 à Villager7.
+
+Close the game first. Keep the header file (personalHeader.dat) beside this one: the save can't be read without it. Wrapped items are shown but not changed, and a changed item starts in its standard colour.
+= Fermez d'abord le jeu. Gardez le fichier d'en-tête (personalHeader.dat) à côté de celui-ci : sans lui, la sauvegarde est illisible. Les objets emballés sont affichés mais pas modifiés, et un objet changé prend d'abord sa couleur de base.
+
+Close the game or emulator first. Key items and the map are not edited. Item names show in English.
+= Fermez d'abord le jeu ou l'émulateur. Les objets clés et la carte ne sont pas modifiés. Les noms d'objets s'affichent en anglais.
+
+Critical hit up plus
+= Coup critique + (renforcé)
+
+Daisy Mae's price
+= Prix de Porcella
+
+Extra pockets
+= Poches supplémentaires
+
+Pockets
+= Poches
+
+Fills the first stack you have of each crafting material to 30, the most one slot holds. Materials you have none of are left alone.
+= Remplit à 30, le maximum d'un emplacement, la première pile de chaque matériau que vous avez. Les matériaux que vous n'avez pas ne changent pas.
+
+Five-shot burst
+= Salve de cinq flèches
+
+Five-shot burst plus
+= Salve de cinq flèches (renforcée)
+
+Handed in
+= Remis
+
+Hemisphere
+= Hémisphère
+
+Houses
+= Maisons
+
+Known
+= Connu
+
+Long throw
+= Lancer long
+
+Long throw plus
+= Lancer long (renforcé)
+
+Moving out
+= Déménage
+
+Native flower
+= Fleur locale
+
+Native fruit
+= Fruit local
+
+Quick shot plus
+= Tir rapide (renforcé)
+
+Resident
+= Habitant
+
+Shield guard up
+= Garde du bouclier +
+
+Shield guard up plus
+= Garde du bouclier + (renforcée)
+
+Shield surf up
+= Surf sur bouclier +
+
+Shield surf up plus
+= Surf sur bouclier + (renforcé)
+
+Turnip prices
+= Prix des navets
+
+Villagers
+= Villageois
+
+game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, weapons, bows, shields, armour, horses, and the amounts of materials, food and arrows.
+= game_data.sav du jeu Wii U ou Switch (toutes versions). Rubis, cœurs, endurance, armes, arcs, boucliers, armures, chevaux et quantités de matériaux, de nourriture et de flèches.
+
+main.dat: the island, turnip prices, villagers and house loans. Each resident's money and items are in personal.dat in their Villager folder.
+= main.dat : l'île, les prix des navets, les villageois et les prêts des maisons. L'argent et les objets de chaque habitant sont dans personal.dat, dans son dossier Villager.
+
+personal.dat in a Villager folder: one resident's Bells, Nook Miles, pockets, storage, recipes and reactions. The island itself is in main.dat.
+= personal.dat dans un dossier Villager : clochettes, miles Nook, poches, stockage, plans et réactions d'un habitant. L'île elle-même est dans main.dat.
+
+{0}: one slot holds {1} at most
+= {0} : un emplacement contient {1} au maximum

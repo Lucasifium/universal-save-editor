@@ -16050,9 +16050,6 @@ Close the emulator first. The save is the decrypted system_data.bin.
 Close the game first. Item names are not stored in the save, so items show by id; amounts above 99 are not allowed because the game caps stacks there.
 = Schließe zuerst das Spiel. Itemnamen sind nicht im Spielstand gespeichert, daher werden Items nach ID angezeigt; Mengen über 99 sind nicht erlaubt, weil das Spiel Stapel dort begrenzt.
 
-Close the game or emulator first. Weapons, armour and key items are not edited. Item names show in English.
-= Schließe zuerst das Spiel oder den Emulator. Waffen, Rüstungen und Schlüsselitems werden nicht bearbeitet. Itemnamen erscheinen auf Englisch.
-
 Hinox defeated
 = Besiegte Hinox
 
@@ -16076,9 +16073,6 @@ Raises every material you already have (fruit, mushrooms, plants, fish, insects,
 
 Talus defeated
 = Besiegte Talus
-
-game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, Korok seeds, boss counters and the amounts of materials, food and arrows.
-= game_data.sav aus dem Wii-U- oder Switch-Spiel (jede Version). Rubine, Herzen, Ausdauer, Kolog-Samen, Bosszähler und die Mengen an Materialien, Essen und Pfeilen.
 
 Capacity
 = Kapazität
@@ -42180,3 +42174,135 @@ To add an item you don't have, type its name in the filter and set how many you 
 
 Pokédex
 = Pokédex
+
+Afternoon
+= Nachmittag
+
+Morning
+= Vormittag
+
+Airport colour
+= Farbe des Flughafens
+
+Animal Crossing: New Horizons save: decrypted with the header file beside it and encrypted again on save. Keep the two files together.
+= Animal Crossing: New Horizons: mit der Header-Datei daneben entschlüsselt und beim Speichern wieder verschlüsselt. Lass die beiden Dateien zusammen.
+
+This Animal Crossing: New Horizons save is from a newer version of the game than the editor knows, so it isn't opened.
+= Dieser Spielstand von Animal Crossing: New Horizons stammt aus einer neueren Spielversion, als der Editor kennt, und wird deshalb nicht geöffnet.
+
+This looks like an Animal Crossing: New Horizons save, but the header file that opens it is missing or belongs to another save. Open main.dat with mainHeader.dat beside it, or personal.dat with personalHeader.dat beside it.
+= Das sieht nach einem Spielstand von Animal Crossing: New Horizons aus, aber die Header-Datei dazu fehlt oder gehört zu einem anderen Spielstand. Öffne main.dat mit mainHeader.dat daneben oder personal.dat mit personalHeader.dat daneben.
+
+Bells carried
+= Sternis im Geldbeutel
+
+Bells in the bank
+= Sternis auf der Bank
+
+Nook Miles
+= Nook-Meilen
+
+Hotel tickets
+= Hoteltickets
+
+Bond (%)
+= Bindung (%)
+
+Catchphrase
+= Floskel
+
+Choose an item for this slot before its count
+= Wähle erst ein Item für diesen Platz, dann die Anzahl
+
+Close the game first. Keep the header file (mainHeader.dat) beside this one: the save can't be read without it. Money, pockets, storage and recipes are in each resident's personal.dat, in the Villager0 to Villager7 folders.
+= Beende zuerst das Spiel. Lass die Header-Datei (mainHeader.dat) neben dieser liegen: Ohne sie lässt sich der Spielstand nicht lesen. Geld, Taschen, Lager und Bauanleitungen stehen in der personal.dat jedes Bewohners, in den Ordnern Villager0 bis Villager7.
+
+Close the game first. Keep the header file (personalHeader.dat) beside this one: the save can't be read without it. Wrapped items are shown but not changed, and a changed item starts in its standard colour.
+= Beende zuerst das Spiel. Lass die Header-Datei (personalHeader.dat) neben dieser liegen: Ohne sie lässt sich der Spielstand nicht lesen. Verpackte Items werden angezeigt, aber nicht geändert, und ein geändertes Item hat zuerst seine Standardfarbe.
+
+Close the game or emulator first. Key items and the map are not edited. Item names show in English.
+= Beende zuerst das Spiel oder den Emulator. Schlüsselitems und die Karte werden nicht bearbeitet. Itemnamen erscheinen auf Englisch.
+
+Critical hit up plus
+= Kritische Treffer + (stark)
+
+Daisy Mae's price
+= Preis bei Jorna
+
+Extra pockets
+= Zusätzliche Taschen
+
+Pockets
+= Taschen
+
+Fills the first stack you have of each crafting material to 30, the most one slot holds. Materials you have none of are left alone.
+= Füllt den ersten Stapel jedes Bastelmaterials, das du hast, auf 30 auf, das Maximum pro Platz. Materialien, die du nicht hast, bleiben unverändert.
+
+Five-shot burst
+= Fünffachschuss
+
+Five-shot burst plus
+= Fünffachschuss (stark)
+
+Handed in
+= Abgegeben
+
+Hemisphere
+= Hemisphäre
+
+Houses
+= Häuser
+
+Known
+= Bekannt
+
+Long throw
+= Weitwurf
+
+Long throw plus
+= Weitwurf (stark)
+
+Moving out
+= Zieht aus
+
+Native flower
+= Heimische Blume
+
+Native fruit
+= Heimische Frucht
+
+Quick shot plus
+= Schnellschuss (stark)
+
+Resident
+= Bewohner
+
+Shield guard up
+= Schildschutz +
+
+Shield guard up plus
+= Schildschutz + (stark)
+
+Shield surf up
+= Schildsurfen +
+
+Shield surf up plus
+= Schildsurfen + (stark)
+
+Turnip prices
+= Rübenpreise
+
+Villagers
+= Tierische Bewohner
+
+game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, weapons, bows, shields, armour, horses, and the amounts of materials, food and arrows.
+= game_data.sav aus der Wii-U- oder Switch-Version (jede Version). Rubine, Herzen, Ausdauer, Waffen, Bögen, Schilde, Rüstung, Pferde und die Mengen an Materialien, Essen und Pfeilen.
+
+main.dat: the island, turnip prices, villagers and house loans. Each resident's money and items are in personal.dat in their Villager folder.
+= main.dat: die Insel, Rübenpreise, tierische Bewohner und Hauskredite. Geld und Items jedes Bewohners stehen in personal.dat in seinem Villager-Ordner.
+
+personal.dat in a Villager folder: one resident's Bells, Nook Miles, pockets, storage, recipes and reactions. The island itself is in main.dat.
+= personal.dat in einem Villager-Ordner: Sternis, Nook-Meilen, Taschen, Lager, Bauanleitungen und Reaktionen eines Bewohners. Die Insel selbst steht in main.dat.
+
+{0}: one slot holds {1} at most
+= {0}: Ein Platz fasst höchstens {1}
