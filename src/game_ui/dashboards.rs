@@ -1276,10 +1276,11 @@ pub fn paradox(ui: &mut Ui, cx: &mut GameCtx, kind: &str) {
                 }
             }
         });
-        let names: Vec<String> = ["Empire", "Systems", "Leaders"].iter().map(|s| s.to_string()).collect();
+        let names: Vec<String> = ["Empire", "Systems", "Leaders", "Research"].iter().map(|s| s.to_string()).collect();
         match super::pages(ui, "st_tab", &names) {
             1 => return super::stellaris::systems(ui, cx, id, accent),
             2 => return super::stellaris::leaders(ui, cx, id),
+            3 => return super::stellaris::research(ui, cx, id),
             _ => {}
         }
         if cx.get(&format!("{c}/new_name")).is_some() {
@@ -1304,35 +1305,7 @@ pub fn paradox(ui: &mut Ui, cx: &mut GameCtx, kind: &str) {
         return;
     }
     if kind.starts_with("Hearts of Iron") {
-        let tag = cx.text("/player").unwrap_or_default();
-        let c = format!("/countries/{tag}");
-        let mut sub = vec![date.clone()];
-        if let Some(i) = cx.text("/ideology") {
-            sub.push(words(&i));
-        }
-        if let Some(d) = cx.text("/difficulty") {
-            sub.push(trf("{0} difficulty", &[&d]));
-        }
-        if cx.text("/ironman").is_some_and(|s| !s.is_empty()) {
-            sub.push(tr("ironman").into());
-        }
-        hero(ui, accent, &tag, &sub.join("  \u{00B7}  "), |ui| {
-            cx.tile(ui, "Political power", &format!("{c}/politics/political_power"), accent);
-            cx.tile(ui, "Stability", &format!("{c}/stability"), accent);
-            cx.tile(ui, "War support", &format!("{c}/war_support"), accent);
-            cx.tile(ui, "Command power", &format!("{c}/command_power"), accent);
-        });
-        panel(ui, "Country", |ui| {
-            grid(ui, cx, "hoi_c", &[
-                ("Army experience", format!("{c}/army_experience")),
-                ("Navy experience", format!("{c}/navy_experience")),
-                ("Air experience", format!("{c}/air_experience")),
-                ("Research slots", format!("{c}/research_slot")),
-                ("Capital state", format!("{c}/capital")),
-            ]);
-            ui.weak(tr("Stability and war support run from 0 to 1 (0.5 is 50%)."));
-        });
-        return;
+        return super::paradox::hoi4(ui, cx);
     }
     if kind.starts_with("Europa Universalis IV") {
         return super::screens2::eu4(ui, cx);
@@ -1365,6 +1338,18 @@ pub fn paradox(ui: &mut Ui, cx: &mut GameCtx, kind: &str) {
     }
     if kind.starts_with("Crusader Kings II ") {
         return super::screens2::ck2(ui, cx);
+    }
+    if kind.starts_with("Crusader Kings III ") {
+        return super::paradox::ck3(ui, cx);
+    }
+    if kind.starts_with("Europa Universalis V ") {
+        return super::paradox::eu5(ui, cx);
+    }
+    if kind.starts_with("Victoria 3 ") {
+        return super::paradox::vic3(ui, cx);
+    }
+    if kind.starts_with("Imperator") {
+        return super::paradox::imperator(ui, cx);
     }
     hero(ui, accent, kind, &date, |_| {});
     panel(ui, "Save", |ui| {

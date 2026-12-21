@@ -61,7 +61,9 @@ Chef: A Restaurant Tycoon Game	sample	public saves from a save-sharing site
 Chrono Cross	sample	public fixture from the game-tools-collection repository
 Chrono Trigger (SNES)	sample	public fixture from the Game-Saves repository
 Civilization IV: Beyond the Sword	sample	public fixtures from the c4lib and civ4save repositories (12 unmodded saves)
+Civ5	sample	public fixtures from the js-civ5save, civ5-saveparser, Civ5Mapper and civ5-pbem-server repositories
 Civ6	sample	public fixture from the civ6-save-parser repository
+Civ7	sample	public fixtures from the civ7-save-parser and Civ7Saves repositories
 Clicker Heroes	sample	public fixture from the clicker-heroes-save-decoder repository
 Content Warning	sample	public save from a save-sharing site
 Cookie Clicker	sample	public exported save text from a web-page repository
@@ -288,7 +290,7 @@ PC Building Simulator	sample	public saves from savegameworld.com (pc-pc-building
 Palworld	sample	public fixture from the pygvas repository
 PalworldWorld	sample	public fixtures from the palworld-save-tools repository
 Paper Mario	sample	public fixture from the game-tools-collection repository
-Paradox	sample	public Stellaris 4.4, 4.5 and 4.6 saves from the test data of an open-source galaxy editor
+Paradox	sample	public Stellaris 4.4, 4.5 and 4.6 saves from the test data of an open-source galaxy editor; public CK3, EU5, Victoria 3 and Imperator saves from the test fixtures of the jomini parser
 Pathfinder	sample	public saves from savegameworld.com (Kingmaker and Wrath of the Righteous)
 Pathway	sample	public save from savegame.pro (pc-pathway-savegame)
 Phasmophobia	sample	public save from savegameworld.com (pc-phasmaphobia-savegame-180lvl; older file layout)

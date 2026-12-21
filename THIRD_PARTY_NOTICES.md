@@ -171,7 +171,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [FFXVSaveCrypt (Final Fantasy XV save encryption)](https://github.com/Surihix/FFXVSaveCrypt) | Surihix | facts only (key, footer and block shuffle), credited |
 | [FFXVTemplates (Final Fantasy XV gameplay save layout)](https://github.com/Kizari/FFXVTemplates) | Kizari, Rinual | MIT; file layout facts only, no code copied, credited |
 | Final Fantasy XV item numbers and English item names (a community Cheat Engine table's item list) | table authors | facts only (number and name pairs), re-typed and corrected |
-| [js-civ5save (Civilization V save layout)](https://github.com/bmaupin/js-civ5save) | bmaupin | MIT; file layout facts only, no code copied, credited |
+| [js-civ5save (Civilization V save layout, turn limit, victory conditions and game options)](https://github.com/bmaupin/js-civ5save) | bmaupin | MIT; file layout facts only, no code copied, credited |
 | [ds2-peko-check (Death Stranding 2 save sections, facility names)](https://github.com/binsento-netizen/ds2-peko-check) | binsento-netizen | MIT; file layout facts and the facility list only, no code copied, credited |
 | [DeathStrandingSaveDataResigner (Death Stranding key derivation and `checkpoint.dat` header)](https://github.com/mi5hmash/DeathStrandingSaveDataResigner) | mi5hmash | MIT; key derivation and file layout facts only, no code copied, credited |
 | [Gibbed.MassEffectAndromeda (Mass Effect: Andromeda save layout)](https://github.com/gibbed/Gibbed.MassEffectAndromeda) | Rick (gibbed) | zlib; save layout ported, party member names, credited |
@@ -254,7 +254,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [astroneer-save (Astroneer container: magic, sizes and the 4 KiB zlib window; facts, no code)](https://github.com/NotFabii/astroneer-save-editor) | NotFabii | MIT |
 | [satisfactory-file-parser (Satisfactory save chunk layout, levels, object headers and property tags; facts, no code)](https://github.com/etothepii4/satisfactory-file-parser) | etothepii4 | MIT |
 | [SatisfactoryTools (Satisfactory item names, stack sizes, fluid and radioactive flags; facts from its game data, no code or images)](https://github.com/greeny/SatisfactoryTools) | greeny | MIT |
-| [civ7-save-editor (Civilization VII container, markers and 24-bit values; facts, no code)](https://github.com/iqqmuT/civ7-save-editor) and [civ7-save-parser (sample saves used for checking, not included)](https://github.com/pydt/civ7-save-parser) | Tuomas Jaakola; Mike Rosack and playyourdamnturn.com | MIT |
+| [civ7-save-editor (Civilization VII container; facts, no code)](https://github.com/iqqmuT/civ7-save-editor) and [civ7-save-parser (Civilization VII header chunks, markers and player slots; sample saves used for checking, not included)](https://github.com/pydt/civ7-save-parser) | Tuomas Jaakola; Mike Rosack and playyourdamnturn.com | MIT |
 | [CraftopiaSavefileEditor (.ocs is gzip over JSON; facts only)](https://github.com/rinjugatla/CraftopiaSavefileEditor) | rinjugatla | MIT |
 | [The Long Dark Save Editor (save layering: LZF, base64 and JSON in strings; facts, no code)](https://github.com/FINDarkside/TLD-Save-Editor) | FINDarkside | MIT |
 | [wasteland-3-savegame-decoder (Wasteland 3 save header and LZF body; facts, no code)](https://github.com/nharrer/wasteland-3-savegame-decoder) | nharrer | MIT |

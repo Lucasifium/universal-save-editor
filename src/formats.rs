@@ -422,7 +422,7 @@ pub enum Layer {
     /// Civilization V `.Civ5Save`: an uncompressed header, then the game as one zlib stream
     /// cut into chunks of up to 64 KiB, each after its u32 length (`chunked`; very old saves
     /// may hold one plain stream), then (older builds) a trailer kept as it is.
-    Civ5 { header: Arc<Vec<u8>>, chunked: bool, trailer: Arc<Vec<u8>> },
+    Civ5 { chunked: bool, trailer: Arc<Vec<u8>> },
     /// CD Projekt RED's chunked saves (Cyberpunk 2077 `sav.dat`, The Witcher 3 `.sav`): a
     /// header with an `FZLC` table of LZ4 chunks, then a footer.
     /// `tagged`: each chunk starts "4ZLX" and its unpacked size (Cyberpunk).
@@ -717,10 +717,11 @@ pub fn same_layers(a: &[Layer], b: &[Layer]) -> bool {
 }
 
 /// Does the file read back (`check`) hold what was edited (`edited`)? Usually the same data;
-/// after an edit that changes the layout (adding items), the same values wherever both have them.
+/// after an edit that changes the layout (adding items), the same values wherever both have them;
+/// and after a count is set to 0, everything but the entry that is now empty.
 pub fn verified(check: &Content, edited: &Content) -> bool {
     same_data(check, edited)
-        || matches!((check, edited), (Content::Tree(c), Content::Tree(e)) if e.reshaped() && e.agrees_with(c))
+        || matches!((check, edited), (Content::Tree(c), Content::Tree(e)) if e.reshaped() && e.agrees_with(c) || e.emptied_in(c))
 }
 
 /// Do two decoded contents carry the same data? Used to verify a save before writing it.
@@ -838,14 +839,14 @@ fn decode_here(raw: &[u8], opts: &Options) -> Decoded {
         Some(Layer::Dqb2 { .. }) => fmt::dqb2::parse(&data).ok(),
         // Europa Universalis IV and Crusader Kings II keep the date and the player beside
         // the game state, in the archive's `meta` entry.
-        Some(Layer::ZipEntry { archive, name }) if name == "gamestate" && fmt::pdxbin::looks(&data) => {
+        Some(Layer::ZipEntry { archive, name }) if name == "gamestate" && (data.starts_with(b"EU4txt") || fmt::pdxbin::looks(&data)) => {
             let mut meta = Vec::new();
             if let Ok(mut zip) = zip::ZipArchive::new(Cursor::new(archive.as_slice())) {
                 if let Ok(mut f) = zip.by_name("meta") {
                     let _ = f.read_to_end(&mut meta);
                 }
             }
-            fmt::pdxbin::parse_with_meta(&data, &meta).ok()
+            if data.starts_with(b"EU4txt") { fmt::pdx::parse_with_meta(&data, &meta).ok() } else { fmt::pdxbin::parse_with_meta(&data, &meta).ok() }
         }
         _ => None,
     } };
@@ -1041,11 +1042,7 @@ fn pdx_sav_doc(data: &[u8], original: &[u8], opts: &Options) -> Option<TreeDoc> 
     let h = fmt::pdxbin::SavHeader::read(original)?;
     let game = Game::from_ext(&opts.ext);
     if !h.binary() {
-        let mut doc = fmt::pdx::parse(data).ok()?;
-        if game == Game::Ck3 {
-            doc.kind_name = "Crusader Kings III save".into();
-        }
-        return Some(doc);
+        return fmt::pdx::parse(data).ok();
     }
     let mut lookup = vec![];
     if let Ok(mut zip) = zip::ZipArchive::new(Cursor::new(original)) {
@@ -1125,6 +1122,17 @@ fn pdx_sav_wrap(original: &[u8], zip_at: usize, data: &[u8]) -> Result<Vec<u8>, 
             prefix.truncate(h.len);
             prefix[15..23].copy_from_slice(format!("{n:08x}").as_bytes());
             prefix.extend_from_slice(&data[..n]);
+        }
+    }
+    if !h.binary() && !inline.is_empty() && !data.starts_with(inline) {
+        // Text: the copy is the `meta_data={ … }` block the game state starts with.
+        if let (Some(old), Some(new)) = (fmt::pdx::first_block(inline), fmt::pdx::first_block(data)) {
+            if inline[old..].iter().all(u8::is_ascii_whitespace) && data[..new].starts_with(b"meta_data") {
+                let text = [&data[..new], &inline[old..]].concat();
+                prefix.truncate(h.len);
+                prefix[15..23].copy_from_slice(format!("{:08x}", text.len()).as_bytes());
+                prefix.extend(text);
+            }
         }
     }
     let mut meta_entry = None;
@@ -1692,12 +1700,14 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
             out.extend(body);
             out
         }
-        Layer::Civ5 { header, chunked, trailer } => {
+        Layer::Civ5 { chunked, trailer } => {
             // Written the way the game does: everything, then a sync flush and no final block,
             // cut into 64 KiB chunks.
-            let mut out = header.as_ref().clone();
+            // The header is edited with the game data and may have changed.
+            let (start, data) = fmt::civ5::split(&data).ok_or("the start of the unpacked data was changed, so it can't be packed again")?;
+            let mut out = start.to_vec();
             let mut e = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::new(6));
-            e.write_all(&data).map_err(|e| e.to_string())?;
+            e.write_all(data).map_err(|e| e.to_string())?;
             e.flush().map_err(|e| e.to_string())?;
             if *chunked {
                 for c in e.get_ref().chunks(CIV5_CHUNK) {
@@ -1916,7 +1926,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if data.starts_with(b"CIV7") {
         if let Some((info, un)) = fmt::civ7::open(data) {
-            ctx.hint = Some(tx("Civilization VII save: unpacked for you and packed again on save. Where the save keeps its players' gold and influence in a known place they are on the Tree; any other number can be found with Value search.").into());
+            ctx.hint = Some(tx("Civilization VII save: unpacked for you and packed again on save. Each civilization's gold and influence are on the game screen; any other number can be found with Value search.").into());
             return Some((Layer::Civ7 { info }, un));
         }
     }
@@ -2984,8 +2994,8 @@ fn peel_civ5(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
     });
     if let Some((at, plain, end)) = chunked {
         civ5_hint(data, at, ctx);
-        let layer = Layer::Civ5 { header: Arc::new(data[..at].to_vec()), chunked: true, trailer: Arc::new(data[end..].to_vec()) };
-        return Some((layer, plain));
+        let layer = Layer::Civ5 { chunked: true, trailer: Arc::new(data[end..].to_vec()) };
+        return Some((layer, fmt::civ5::join(&data[..at], &plain)));
     }
     // Otherwise the first zlib stream that unpacks completely and runs to the end of the file.
     let (at, plain) = (0..data.len().min(1 << 20).saturating_sub(2)).find_map(|i| {
@@ -3004,7 +3014,7 @@ fn peel_civ5(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
         (plain.len() > 1024 && i + d.total_in() as usize == data.len()).then_some((i, plain))
     })?;
     civ5_hint(data, at, ctx);
-    Some((Layer::Civ5 { header: Arc::new(data[..at].to_vec()), chunked: false, trailer: Arc::new(vec![]) }, plain))
+    Some((Layer::Civ5 { chunked: false, trailer: Arc::new(vec![]) }, fmt::civ5::join(&data[..at], &plain)))
 }
 
 /// What the save's header says about the game, as the hint above the data.
@@ -4488,14 +4498,14 @@ mod tests {
         assert_eq!(doc.view["0x7000"], 2.5);
         assert_eq!(encode(&d.layers, &Content::Tree(doc.clone())).map(|b| decode(&b).content.to_bytes().unwrap()).unwrap(), state);
         doc.set("/0x7000", serde_json::json!(7.25)).unwrap();
-        doc.set("/0x3155/0x001c", serde_json::json!("Adelaide")).unwrap();
+        doc.set("/meta_data/0x001c", serde_json::json!("Adelaide")).unwrap();
         let out = encode(&d.layers, &Content::Tree(doc)).unwrap();
         let h = fmt::pdxbin::SavHeader::read(&out).unwrap();
         assert_eq!(h.meta_len, meta.len() + 5);
         let back = decode_with(&out, &Options { ext: "ck3".into(), ..Options::default() });
         let Content::Tree(doc) = back.content else { panic!("not a tree") };
         assert_eq!(doc.view["0x7000"], 7.25);
-        assert_eq!(doc.view["0x3155"]["0x001c"], "Adelaide");
+        assert_eq!(doc.view["meta_data"]["0x001c"], "Adelaide");
         // The copy after the header line is the start of the new game state.
         let state = doc.to_bytes().unwrap();
         assert_eq!(&out[h.len..h.len + h.meta_len], &state[..h.meta_len]);
@@ -4718,15 +4728,16 @@ mod civ5_tests {
         }
         let mut header = b"CIV5\x08\x00\x00\x00".to_vec();
         header.extend(b"\x0B\x00\x00\x00HANDICAP_KING".iter());
-        let layer = Layer::Civ5 { header: Arc::new(header.clone()), chunked: true, trailer: Arc::new(b"\x01\x00\x00\x00tail".to_vec()) };
-        let file = wrap(&layer, plain.clone()).unwrap();
+        let layer = Layer::Civ5 { chunked: true, trailer: Arc::new(b"\x01\x00\x00\x00tail".to_vec()) };
+        let both = fmt::civ5::join(&header, &plain);
+        let file = wrap(&layer, both.clone()).unwrap();
+        assert!(file.starts_with(&header));
         assert!(file.len() > header.len() + 2 * CIV5_CHUNK, "needs several chunks");
         let opts = Options::default();
         let mut ctx = Ctx { opts: &opts, zip_entries: vec![], hint: None };
         let (back, data) = peel_civ5(&file, &mut ctx).unwrap();
-        assert_eq!(data, plain);
-        let Layer::Civ5 { header: h, chunked, trailer } = &back else { panic!() };
-        assert_eq!(h.as_slice(), header.as_slice());
+        assert_eq!(data, both);
+        let Layer::Civ5 { chunked, trailer } = &back else { panic!() };
         assert!(*chunked);
         assert_eq!(trailer.as_slice(), b"\x01\x00\x00\x00tail");
         assert_eq!(wrap(&back, data).unwrap(), file);

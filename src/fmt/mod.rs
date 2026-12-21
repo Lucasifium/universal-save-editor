@@ -14,6 +14,7 @@ pub mod sii;
 pub mod totalwar;
 pub mod mgsv;
 pub mod bsonf;
+pub mod civ5;
 pub mod civ6;
 pub mod containers;
 pub mod d2s;
@@ -177,8 +178,10 @@ pub mod sumfind;
 pub mod template;
 pub mod katana;
 pub mod ttgames;
+pub mod ck3_traits;
 pub mod pdx;
 pub mod pdxbin;
+pub mod pdx_player;
 mod rimworld;
 mod oni;
 pub mod oni_map;
@@ -1848,6 +1851,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if greedfall::looks(d) {
         if let Ok(t) = greedfall::parse(d) {
+            return Some(t);
+        }
+    }
+    if civ5::looks(d) {
+        if let Ok(t) = civ5::parse(d) {
             return Some(t);
         }
     }
