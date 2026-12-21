@@ -2122,31 +2122,86 @@ pub fn palworld(ui: &mut Ui, cx: &mut GameCtx) {
 
 pub fn p3r(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(40, 150, 230);
-    hero(ui, accent, "Persona 3 Reload", "Protagonist", |ui| {
-        cx.tile(ui, "Yen", "/Protagonist/Yen", accent);
-        cx.tile(ui, "Level", "/Party/Protagonist/Level", accent);
-        cx.tile(ui, "Experience", "/Party/Protagonist/Experience", accent);
+    // Episode Aigis is hers from the start; The Journey is the protagonist's.
+    let leader = if cx.get("/Aigis/Yen").is_some() { "Aigis" } else { "Protagonist" };
+    let own = join("/Party", leader);
+    hero(ui, accent, "Persona 3 Reload", leader, |ui| {
+        cx.tile(ui, "Yen", &format!("/{leader}/Yen"), accent);
+        cx.tile(ui, "Level", &join(&own, "Level"), accent);
+        cx.tile(ui, "Experience", &join(&own, "Experience"), accent);
+        cx.tile(ui, "HP", &join(&own, "HP"), accent);
+        cx.tile(ui, "SP", &join(&own, "SP"), accent);
     });
+    let bonds = cx.get("/Social stats").is_some();
+    let mut pages = vec!["Party".to_string(), "Personas".into(), "Compendium".into()];
+    if bonds {
+        pages.push("Social Links and stats".into());
+    }
+    pages.push("Items".into());
+    match super::pages(ui, "p3r_tab", &pages) {
+        0 => p3r_party(ui, cx, leader),
+        1 => persona_stock(ui, cx, "p3r", tr("Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills. DLC Personas are listed once the save has them.")),
+        2 => persona_compendium(ui, cx, "", accent),
+        3 if bonds => p3r_bonds(ui, cx),
+        _ => p3r_items(ui, cx),
+    }
+}
+
+fn p3r_party(ui: &mut Ui, cx: &mut GameCtx, leader: &str) {
+    if cx.get("/Difficulty").is_some() {
+        panel(ui, "Difficulty", |ui| {
+            let levels = ["Peaceful", "Easy", "Normal", "Hard", "Merciless"].map(|n| (n, Value::from(n)));
+            cx.difficulty(ui, "Difficulty", "/Difficulty", &levels);
+        });
+    }
+    let party: Vec<(String, String)> = keys_of(cx, "/Party").into_iter().filter(|k| k != leader).map(|k| (k.clone(), join("/Party", &k))).collect();
+    if party.is_empty() {
+        return;
+    }
+    panel(ui, "Party", |ui| {
+        persona_numbers(ui, cx, "p3r_party", &party, true);
+        ui.weak(tr("Setting a level also sets the experience it starts at. Stats stay as they are."));
+    });
+    panel(ui, "Skills", |ui| persona_names(ui, cx, "p3r_party_skills", &party, false));
+}
+
+/// The carried Personas under `/Personas`: level and stats, then who they are and their skills.
+fn persona_stock(ui: &mut Ui, cx: &mut GameCtx, id: &str, note: &str) {
+    let (slots, filled) = persona_slots(cx, "/Personas");
+    if !filled.is_empty() {
+        panel(ui, "Level and stats", |ui| {
+            persona_numbers(ui, cx, &format!("{id}_personas"), &filled, false);
+            ui.weak(tr("Setting a level also sets the experience it starts at. Stats stay as they are."));
+        });
+    }
+    panel(ui, "Personas and skills", |ui| {
+        persona_names(ui, cx, &format!("{id}_names"), &slots, false);
+        ui.weak(note); // i18n-ok: translated by the caller
+    });
+}
+
+fn social_links(ui: &mut Ui, cx: &mut GameCtx, id: &str, note: &str) {
+    let rows: Vec<(String, String)> = keys_of(cx, "/Social links").into_iter().map(|k| (k.clone(), join("/Social links", &k))).collect();
+    if !rows.is_empty() {
+        panel(ui, "Social Links", |ui| {
+            value_rows(ui, cx, id, &rows);
+            ui.weak(note); // i18n-ok: translated by the caller
+        });
+    }
+}
+
+fn p3r_bonds(ui: &mut Ui, cx: &mut GameCtx) {
     panel(ui, "Social stats", |ui| {
         let rows: Vec<(String, String)> = ["Academics", "Charm", "Courage"].iter().map(|s| (s.to_string(), join("/Social stats", s))).collect();
         value_rows(ui, cx, "p3r_soc", &rows);
+        ui.weak(tr("Points in each stat. The top rank needs 230 in Academics, 100 in Charm and 80 in Courage."));
     });
-    let members = ["Protagonist", "Yukari", "Junpei", "Akihiko", "Mitsuru", "Fuuka", "Aigis", "Koromaru", "Ken", "Shinjiro"];
-    for name in members {
-        let base = join("/Party", name);
-        if cx.get(&join(&base, "Level")).is_none() {
-            continue;
-        }
-        panel(ui, name, |ui| {
-            let rows: Vec<(String, String)> = ["Level", "Experience", "HP", "SP"].iter().map(|k| (k.to_string(), join(&base, k))).collect();
-            value_rows(ui, cx, &format!("p3r_{name}"), &rows);
-        });
-    }
-    panel(ui, "Social Links", |ui| {
-        let keys: Vec<String> = cx.get("/Social links").and_then(|v| v.as_object()).map(|m| m.keys().cloned().collect()).unwrap_or_default();
-        let rows: Vec<(String, String)> = keys.iter().map(|k| (k.clone(), join("/Social links", k))).collect();
-        value_rows(ui, cx, "p3r_links", &rows);
-    });
+    social_links(ui, cx, "p3r_links", tr("Only the links you have started are listed. Raising a rank skips its scenes."));
+}
+
+fn p3r_items(ui: &mut Ui, cx: &mut GameCtx) {
+    const ORDER: [&str; 9] = ["Consumables", "Materials", "Skill cards", "Weapons", "Armour", "Footwear", "Accessories", "Costumes", "Event items"];
+    persona_items(ui, cx, "", "p3r_items", &ORDER, tr("How many of each item you carry, up to 99. Costumes are 0 or 1. Event items are shown, not changed."));
 }
 
 // ------------------------------------------------------------------ Persona 4 Golden
@@ -2160,43 +2215,151 @@ pub fn p4g(ui: &mut Ui, cx: &mut GameCtx) {
     hero(ui, accent, "Persona 4 Golden", "Protagonist", |ui| {
         cx.tile(ui, "Yen", "/Protagonist/Yen", accent);
         cx.tile(ui, "Level", "/Protagonist/Level", accent);
-        cx.tile(ui, "Total experience", "/Protagonist/Total experience", accent);
+        cx.tile(ui, "Experience", "/Protagonist/Experience", accent);
     });
+    let pages = ["Party".to_string(), "Personas".into(), "Compendium".into(), "Social Links and stats".into(), "Items".into()];
+    match super::pages(ui, "p4g_tab", &pages) {
+        0 => p4g_party(ui, cx),
+        1 => persona_stock(ui, cx, "p4g", tr("Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills.")),
+        2 => persona_compendium(ui, cx, "", accent),
+        3 => p4g_bonds(ui, cx),
+        _ => {
+            const ORDER: [&str; 11] = ["Consumables", "Materials", "Skill cards", "Books", "Vegetables", "Fish", "Bugs", "Minerals", "Armor", "Accessories", "Costumes"];
+            persona_items(ui, cx, "", "p4g_items", &ORDER, tr("The count of each item you can carry, from 0 to 99. Key items are left out."));
+        }
+    }
+}
+
+fn p4g_party(ui: &mut Ui, cx: &mut GameCtx) {
+    let party: Vec<(String, String)> = keys_of(cx, "/Party").into_iter().map(|k| (k.clone(), join("/Party", &k))).collect();
+    if party.is_empty() {
+        return;
+    }
+    panel(ui, "Party", |ui| {
+        persona_numbers(ui, cx, "p4g_party", &party, false);
+        ui.weak(tr("Setting a level also sets the experience it starts at. Stats stay as they are."));
+        ui.weak(tr("Friends who haven't joined yet are listed too. The game may set them again when they join."));
+    });
+    panel(ui, "Skills", |ui| persona_names(ui, cx, "p4g_party_skills", &party, false));
+}
+
+fn p4g_bonds(ui: &mut Ui, cx: &mut GameCtx) {
     panel(ui, "Social stats", |ui| {
         let rows: Vec<(String, String)> = ["Knowledge", "Courage", "Diligence", "Understanding", "Expression"].iter().map(|s| (s.to_string(), join("/Social stats", s))).collect();
         value_rows(ui, cx, "p4g_soc", &rows);
-        ui.weak(tr("These are the points behind each stat's rank. The level follows the experience when the game loads it, so change both together."));
+        ui.weak(tr("Points in each social stat; the game works out the rank from them (0 to 999)."));
     });
-    let slots = keys_of(cx, "/Personas");
+    social_links(ui, cx, "p4g_links", tr("Only the links you have started are listed. The ranks the story raises are shown, not changed. Raising a rank skips its scenes."));
+}
+
+// ------------------------------------------------------------------ Persona 5 Strikers
+
+pub fn p5s(ui: &mut Ui, cx: &mut GameCtx) {
+    let accent = Color32::from_rgb(220, 30, 40);
+    let slots: Vec<String> = keys_of(cx, "").into_iter().filter(|k| cx.get(&join(&join("", k), "Money")).is_some()).collect();
+    if slots.is_empty() {
+        return;
+    }
+    let names: Vec<String> = slots.iter().map(|s| trf("Save slot {0}", &[&s.trim_start_matches(|c: char| !c.is_ascii_digit())])).collect();
+    let t = tabs(ui, "p5s_slot", &names);
+    let base = join("", &slots[t]);
+    hero(ui, accent, "Persona 5 Strikers", &names[t], |ui| {
+        cx.tile(ui, "Money", &join(&base, "Money"), accent);
+        cx.tile(ui, "Persona points", &join(&base, "Persona points"), accent);
+        cx.tile(ui, "Unspent BOND points", &join(&base, "Unspent BOND points"), accent);
+    });
+    // Without its party and Personas a slot still has its items.
+    let mut pages = vec!["Items".to_string()];
+    if cx.get(&join(&base, "Personas")).is_some() {
+        pages.splice(0..0, ["Party".to_string(), "Personas".into(), "Compendium".into()]);
+    }
+    match pages[super::pages(ui, "p5s_tab", &pages)].as_str() {
+        "Party" => p5s_party(ui, cx, &base),
+        "Personas" => p5s_personas(ui, cx, &base),
+        "Compendium" => persona_compendium(ui, cx, &base, accent),
+        _ => {
+            const ORDER: [&str; 9] = ["Consumables", "Ailment remedies", "Incenses", "Cooking ingredients", "Skill cards", "Weapons", "Armour", "Accessories", "Treasures"];
+            persona_items(ui, cx, &base, "p5s_items", &ORDER, tr("How many of each item you carry, up to 99. Equipped gear isn't counted."));
+        }
+    }
+}
+
+/// The item categories of the Persona 5 Strikers save, listed so their names are translated.
+#[allow(dead_code)] // read by the translation test
+const P5S_CATEGORIES: [&str; 2] = [crate::i18n::tx("Cooking ingredients"), crate::i18n::tx("Ailment remedies")];
+
+fn p5s_party(ui: &mut Ui, cx: &mut GameCtx, base: &str) {
+    let list = join(base, "Party");
+    let party: Vec<(String, String)> = keys_of(cx, &list).into_iter().map(|k| (crate::i18n::tr_any(&k).to_string(), join(&list, &k))).collect();
+    panel(ui, "Party", |ui| {
+        p5s_levels(ui, cx, "p5s_party", &party);
+        ui.weak(tr("Setting a level also sets the experience it starts at. Futaba always has the protagonist's level."));
+    });
+    let others: Vec<(String, String)> = party.into_iter().filter(|(_, p)| cx.get(&join(p, "Skill 1")).is_some()).collect();
+    panel(ui, "Skills", |ui| persona_names(ui, cx, "p5s_party_skills", &others, false));
+}
+
+fn p5s_personas(ui: &mut Ui, cx: &mut GameCtx, base: &str) {
+    let list = join(base, "Carried");
+    let slots: Vec<(String, String)> = keys_of(cx, &list).into_iter().map(|k| (cx.text(&join(&list, &k)).unwrap_or_default(), join(&list, &k))).collect();
+    let all = join(base, "Personas");
+    let mut held: Vec<(String, String)> = slots.iter().filter(|(n, _)| n != "None").map(|(n, _)| (n.clone(), join(&all, n))).collect();
+    if slots.is_empty() {
+        // The list couldn't be read: every Persona's level and skills instead.
+        held = keys_of(cx, &all).into_iter().map(|n| (n.clone(), join(&all, &n))).collect();
+    }
+    let carried = |ui: &mut Ui, cx: &mut GameCtx| {
+        ui.horizontal_wrapped(|ui| {
+            // The filled places and the next empty one.
+            for (_, p) in slots.iter().take(held.len() + 1) {
+                cx.compact(ui, p, 150.0);
+            }
+        });
+        ui.weak(tr("Pick a Persona in the empty place to add it, or None to let the last one go. The one in use has to stay."));
+    };
     if !slots.is_empty() {
-        panel(ui, "Personas", |ui| {
-            let i = tabs(ui, "p4g_persona", &slots);
-            let base = join("/Personas", &slots[i]);
-            let stats: Vec<(String, String)> = ["Level", "Total experience", "Strength", "Magic", "Endurance", "Agility", "Luck"].iter().map(|k| (k.to_string(), join(&base, k))).collect();
-            value_rows(ui, cx, "p4g_persona_stats", &stats);
-            let skills: Vec<(String, String)> = (1..=8).map(|n| (format!("Skill {n}"), join(&base, &format!("Skill {n}")))).collect();
-            value_rows(ui, cx, "p4g_persona_skills", &skills);
-            ui.weak(tr("Level and experience aren't worked out from each other, so change both. A Persona's skills are the eight it has learned now; the game still teaches it the rest as it levels."));
-        });
+        panel(ui, "Personas you carry", |ui| carried(ui, cx));
     }
-    let cats = keys_of(cx, "/Items");
-    if !cats.is_empty() {
-        panel(ui, "Items", |ui| {
-            let labels: Vec<String> = cats
-                .iter()
-                .map(|c| match c.strip_suffix(" weapons") {
-                    Some(who) => trf("{0} weapons", &[&who]),
-                    None => c.clone(),
-                })
-                .collect();
-            let i = tabs(ui, "p4g_item_cat", &labels);
-            let q = filter_box(ui, "p4g_items_q", tr("e.g. potion"));
-            let base = join("/Items", &cats[i]);
-            let rows: Vec<(String, String)> = keys_of(cx, &base).into_iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).map(|k| (k.clone(), join(&base, &k))).collect();
-            egui::ScrollArea::vertical().show_list(ui, ("p4g_items", i), 320.0, |ui| value_rows(ui, cx, "p4g_items_grid", &rows));
-            ui.weak(tr("The count of each item you can carry, from 0 to 99. Key items are left out."));
+    panel(ui, "Level and skills", |ui| {
+        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("p5s_personas_s").show_locked(ui, |ui| {
+            egui::Grid::new("p5s_personas").striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
+                ui.strong(tr("Persona"));
+                ui.strong(tr("Level"));
+                ui.strong(tr("Experience"));
+                for i in 1..=8 {
+                    ui.strong(trf("Skill {0}", &[&i]));
+                }
+                ui.end_row();
+                for (name, p) in &held {
+                    ui.label(name); // i18n-ok: a name from the game
+                    cx.compact(ui, &join(p, "Level"), 44.0);
+                    cx.compact(ui, &join(p, "Experience"), 90.0);
+                    for i in 1..=8 {
+                        cx.compact(ui, &join(p, &format!("Skill {i}")), 130.0);
+                    }
+                    ui.end_row();
+                }
+            });
         });
-    }
+        ui.weak(tr("Setting a level also sets the experience it starts at. Skills fill up from the first slot, and only the last one can be removed."));
+    });
+}
+
+fn p5s_levels(ui: &mut Ui, cx: &mut GameCtx, id: &str, rows: &[(String, String)]) {
+    egui::Grid::new(id).striped(true).spacing([16.0, 4.0]).show(ui, |ui| {
+        ui.label("");
+        ui.strong(tr("Persona"));
+        ui.strong(tr("Level"));
+        ui.strong(tr("Experience"));
+        ui.end_row();
+        for (label, p) in rows {
+            ui.label(label); // i18n-ok: a name from the save, or already translated
+            ui.label(cx.text(&join(p, "Persona")).unwrap_or_default()); // i18n-ok: a name from the game
+            cx.compact(ui, &join(p, "Level"), 44.0);
+            cx.compact(ui, &join(p, "Experience"), 90.0);
+            ui.end_row();
+        }
+    });
 }
 
 // ------------------------------------------------------------------ Final Fantasy X-2
@@ -2271,12 +2434,45 @@ pub fn p5r(ui: &mut Ui, cx: &mut GameCtx) {
         cx.tile(ui, "HP", "/Joker/HP", accent);
         cx.tile(ui, "SP", "/Joker/SP", accent);
     });
-    let pages = ["Phantom Thieves".to_string(), "Confidants and social stats".into(), "Items".into()];
+    let pages = ["Phantom Thieves".to_string(), "Compendium".into(), "Confidants and social stats".into(), "Items".into()];
     match super::pages(ui, "p5r_tab", &pages) {
         0 => p5r_party(ui, cx),
-        1 => p5r_bonds(ui, cx),
+        1 => persona_compendium(ui, cx, "", accent),
+        2 => p5r_bonds(ui, cx),
         _ => p5r_items(ui, cx),
     }
+}
+
+/// A Persona game's compendium (in `base`): a chip per Persona, on when it's registered.
+fn persona_compendium(ui: &mut Ui, cx: &mut GameCtx, base: &str, accent: Color32) {
+    let list = join(base, "Compendium");
+    let mut all = keys_of(cx, &list);
+    all.sort_by_key(|k| k.to_lowercase());
+    if all.is_empty() {
+        return;
+    }
+    let left: Vec<String> = all.iter().map(|k| join(&list, k)).filter(|p| !cx.flag(p) && cx.can_edit(p)).collect();
+    if super::quick_action(ui, tr("Register every Persona"), tr("Fills the compendium. Personas you already have there keep their level and skills."), !left.is_empty(), tr("Every Persona is already registered.")) {
+        for p in &left {
+            cx.set(p, Value::Bool(true));
+        }
+    }
+    let on = all.iter().filter(|k| cx.flag(&join(&list, k))).count();
+    panel(ui, &trf("Compendium ({0} of {1})", &[&on, &all.len()]), |ui| {
+        let q = filter_box(ui, "persona_compendium_q", tr("e.g. Jack Frost"));
+        let shown: Vec<&String> = all.iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).collect();
+        if shown.is_empty() {
+            ui.weak(tr("None match."));
+        }
+        egui::ScrollArea::vertical().show_list(ui, "persona_compendium", 420.0, |ui| {
+            ui.horizontal_wrapped(|ui| {
+                for k in shown {
+                    cx.chip(ui, k, &join(&list, k), accent);
+                }
+            });
+        });
+        ui.weak(tr("Click a Persona to register it as it starts out, ready to summon from the compendium. The ones already registered stay as they are."));
+    });
 }
 
 fn p5r_bonds(ui: &mut Ui, cx: &mut GameCtx) {
@@ -2315,115 +2511,153 @@ fn p5r_bonds(ui: &mut Ui, cx: &mut GameCtx) {
 }
 
 fn p5r_items(ui: &mut Ui, cx: &mut GameCtx) {
-    let parts: Vec<String> = keys_of(cx, "/Items")
-        .into_iter()
-        .filter(|k| cx.get(&join("/Items", k)).and_then(|v| v.as_object().map(|o| !o.is_empty())).unwrap_or(false))
-        .collect();
+    const ORDER: [&str; 9] = ["Consumables", "Materials and treasures", "Skill cards", "Melee weapons", "Guns", "Armour", "Accessories", "Outfits", "Key items"];
+    persona_items(ui, cx, "", "p5r_items", &ORDER, tr("How many of each item you carry (up to 99; outfits 0 or 1). Key items are shown, not changed. Items the name list doesn't know show by their item number."));
+}
+
+/// The bag in `base`: a tab per kind of item in `order`, a filter and a count for each item.
+fn persona_items(ui: &mut Ui, cx: &mut GameCtx, base: &str, id: &str, order: &[&str], note: &str) {
+    let bag = join(base, "Items");
+    let mut parts: Vec<String> = keys_of(cx, &bag).into_iter().filter(|k| !keys_of(cx, &join(&bag, k)).is_empty()).collect();
     if parts.is_empty() {
         return;
     }
     // Keep the game's order of the lists rather than A-Z.
-    const ORDER: [&str; 9] = ["Consumables", "Materials and treasures", "Skill cards", "Melee weapons", "Guns", "Armour", "Accessories", "Outfits", "Key items"];
-    let mut parts = parts;
-    parts.sort_by_key(|p| ORDER.iter().position(|o| o == p).unwrap_or(ORDER.len()));
+    parts.sort_by_key(|p| order.iter().position(|o| o == p).unwrap_or(order.len()));
     panel(ui, "Items", |ui| {
-        let names: Vec<String> = parts.iter().map(|p| crate::i18n::tr_any(p).to_string()).collect();
-        let t = tabs(ui, "p5r_items", &names);
-        let base = join("/Items", &parts[t]);
-        let q = filter_box(ui, "p5r_items_q", tr("Type to filter…"));
-        let held_only = ui.data(|d| d.get_temp::<bool>(egui::Id::new("p5r_held"))).unwrap_or(false);
-        let mut h = held_only;
-        ui.checkbox(&mut h, tr("Only items you have"));
-        if h != held_only {
-            ui.data_mut(|d| d.insert_temp(egui::Id::new("p5r_held"), h));
+        let names: Vec<String> = parts
+            .iter()
+            .map(|p| match p.strip_suffix(" weapons") {
+                Some("Protagonist") => trf("{0} weapons", &[&tr("Protagonist")]),
+                Some(who) if cx.get(&join("/Party", who)).is_some() => trf("{0} weapons", &[&who]),
+                _ => crate::i18n::tr_any(p).to_string(),
+            })
+            .collect();
+        let t = tabs(ui, id, &names);
+        let base = join(&bag, &parts[t]);
+        let q = filter_box(ui, &format!("{id}_q"), tr("Type to filter…"));
+        let held = egui::Id::new((id, "held"));
+        let mut only = ui.data(|d| d.get_temp::<bool>(held)).unwrap_or(false);
+        if ui.checkbox(&mut only, tr("Only items you have")).changed() {
+            ui.data_mut(|d| d.insert_temp(held, only));
         }
         let rows: Vec<(String, String)> = match cx.get(&base) {
             Some(Value::Object(m)) => m
                 .iter()
-                .filter(|(k, v)| (q.is_empty() || k.to_lowercase().contains(&q)) && (!h || v.as_u64() != Some(0)))
+                .filter(|(k, v)| (q.is_empty() || k.to_lowercase().contains(&q)) && (!only || v.as_u64() != Some(0)))
                 .map(|(k, _)| (k.clone(), join(&base, k)))
                 .collect(),
             _ => vec![],
         };
-        egui::ScrollArea::vertical().show_list(ui, "p5r_items_s", 380.0, |ui| value_rows(ui, cx, &format!("p5r_it{t}"), &rows));
-        ui.weak(tr("How many of each item you carry (up to 99; outfits 0 or 1). Key items are shown, not changed. Items the name list doesn't know show by their item number."));
+        egui::ScrollArea::vertical().show_list(ui, (id, "s", t), 380.0, |ui| value_rows(ui, cx, &format!("{id}_{t}"), &rows));
+        ui.weak(note); // i18n-ok: translated by the caller
     });
 }
 
-fn p5r_party(ui: &mut Ui, cx: &mut GameCtx) {
+/// Whether a Persona slot holds nothing.
+fn persona_empty(cx: &GameCtx, base: &str) -> bool {
+    cx.text(&join(base, "Persona")).is_some_and(|t| t == "None")
+}
+
+/// Level, experience and stats of Personas, one per row; with `hp` those of the member the
+/// record at `base` belongs to as well (`base` itself, or what holds its `/Persona`).
+fn persona_numbers(ui: &mut Ui, cx: &mut GameCtx, id: &str, rows: &[(String, String)], hp: bool) {
     const STATS: [&str; 7] = ["Level", "Experience", "Strength", "Magic", "Endurance", "Agility", "Luck"];
-    let grid = |ui: &mut Ui, cx: &mut GameCtx, id: &str, rows: &[(String, String)], hp: bool| {
-        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt((id, "s")).show_locked(ui, |ui| {
-            egui::Grid::new(id).striped(true).spacing([16.0, 4.0]).show(ui, |ui| {
-                ui.label("");
+    egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt((id, "s")).show_locked(ui, |ui| {
+        egui::Grid::new(id).striped(true).spacing([16.0, 4.0]).show(ui, |ui| {
+            ui.label("");
+            if hp {
+                ui.strong(tr("HP"));
+                ui.strong(tr("SP"));
+            }
+            for h in STATS {
+                ui.strong(crate::i18n::tr_any(h));
+            }
+            ui.end_row();
+            for (label, base) in rows {
+                ui.label(label); // i18n-ok: a name or value from the save, or already translated
                 if hp {
-                    ui.strong("HP");
-                    ui.strong("SP");
+                    let who = base.trim_end_matches("/Persona");
+                    cx.compact(ui, &join(who, "HP"), 52.0);
+                    cx.compact(ui, &join(who, "SP"), 52.0);
                 }
-                for h in STATS {
-                    ui.strong(crate::i18n::tr_any(h));
+                for k in STATS {
+                    if cx.get(&join(base, k)).is_some() {
+                        cx.compact(ui, &join(base, k), if k == "Experience" { 90.0 } else { 44.0 });
+                    } else {
+                        ui.label("");
+                    }
                 }
                 ui.end_row();
-                for (label, base) in rows {
-                    ui.label(label); // i18n-ok: a name or value from the save, or already translated
-                    if hp {
-                        let who = base.trim_end_matches("/Persona");
-                        cx.compact(ui, &join(who, "HP"), 52.0);
-                        cx.compact(ui, &join(who, "SP"), 52.0);
-                    }
-                    for k in STATS {
-                        cx.compact(ui, &join(base, k), if k == "Experience" { 90.0 } else { 44.0 });
-                    }
-                    ui.end_row();
-                }
-            });
+            }
         });
-    };
+    });
+}
+
+/// Who each Persona is, its trait (Persona 5 Royal) and its eight skills.
+fn persona_names(ui: &mut Ui, cx: &mut GameCtx, id: &str, rows: &[(String, String)], traits: bool) {
+    egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt((id, "s")).show_locked(ui, |ui| {
+        egui::Grid::new(id).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
+            ui.label("");
+            ui.strong(tr("Persona"));
+            if traits {
+                ui.strong(tr("Trait"));
+            }
+            for i in 1..=8 {
+                ui.strong(trf("Skill {0}", &[&i]));
+            }
+            ui.end_row();
+            for (label, base) in rows {
+                ui.label(label); // i18n-ok: a name or value from the save, or already translated
+                cx.compact(ui, &join(base, "Persona"), 150.0);
+                if !persona_empty(cx, base) {
+                    if traits {
+                        cx.compact(ui, &join(base, "Trait"), 150.0);
+                    }
+                    for i in 1..=8 {
+                        cx.compact(ui, &join(base, &format!("Skill {i}")), 130.0);
+                    }
+                }
+                ui.end_row();
+            }
+        });
+    });
+}
+
+/// The carried Personas under `base` as rows: every slot, and the filled ones labelled with
+/// the Persona in them ("01 Arsene").
+fn persona_slots(cx: &GameCtx, base: &str) -> (Vec<(String, String)>, Vec<(String, String)>) {
+    let slots: Vec<(String, String)> = keys_of(cx, base).into_iter().filter(|k| k.starts_with("Persona ")).map(|k| (k.clone(), join(base, &k))).collect();
+    let filled = slots
+        .iter()
+        .filter(|(_, p)| !persona_empty(cx, p))
+        .map(|(k, p)| (format!("{} {}", k.trim_start_matches("Persona "), cx.text(&join(p, "Persona")).unwrap_or_default()), p.clone()))
+        .collect();
+    (slots, filled)
+}
+
+fn p5r_party(ui: &mut Ui, cx: &mut GameCtx) {
     let party: Vec<(String, String)> = ["Ryuji", "Morgana", "Ann", "Yusuke", "Makoto", "Haru", "Futaba", "Akechi", "Kasumi"]
         .iter()
         .filter(|w| cx.get(&format!("/{w}/Persona")).is_some())
         .map(|w| (w.to_string(), format!("/{w}/Persona")))
         .collect();
     panel(ui, "Party", |ui| {
-        grid(ui, cx, "p5r_party", &party, true);
+        persona_numbers(ui, cx, "p5r_party", &party, true);
         ui.weak(tr("A party member's level and stats are their Persona's."));
     });
-    let personas: Vec<(String, String)> = match cx.get("/Joker") {
-        Some(Value::Object(m)) => m.keys().filter(|k| k.starts_with("Persona ")).map(|k| (k.clone(), join("/Joker", k))).collect(),
-        _ => vec![],
-    };
-    if !personas.is_empty() {
+    let (slots, filled) = persona_slots(cx, "/Joker");
+    if !filled.is_empty() {
         panel(ui, "Joker's Personas", |ui| {
-            grid(ui, cx, "p5r_personas", &personas, false);
+            persona_numbers(ui, cx, "p5r_personas", &filled, false);
+            ui.weak(tr("Setting a level also sets the experience it starts at. Stats stay as they are."));
         });
     }
-    // Who each Persona is, its trait and its skills (names from the game's tables).
-    let mut named: Vec<(String, String)> = party.clone();
-    named.extend(personas);
-    named.retain(|(_, base)| cx.get(&join(base, "Persona")).is_some());
+    let named = [party, slots].concat();
     if !named.is_empty() {
         panel(ui, "Personas, traits and skills", |ui| {
-            egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("p5r_names_s").show_locked(ui, |ui| {
-                egui::Grid::new("p5r_names").striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
-                    ui.label("");
-                    ui.strong(tr("Persona"));
-                    ui.strong(tr("Trait"));
-                    for i in 1..=8 {
-                        ui.strong(trf("Skill {0}", &[&i]));
-                    }
-                    ui.end_row();
-                    for (label, base) in &named {
-                        ui.label(label); // i18n-ok: a name or value from the save, or already translated
-                        cx.compact(ui, &join(base, "Persona"), 150.0);
-                        cx.compact(ui, &join(base, "Trait"), 150.0);
-                        for i in 1..=8 {
-                            cx.compact(ui, &join(base, &format!("Skill {i}")), 130.0);
-                        }
-                        ui.end_row();
-                    }
-                });
-            });
-            ui.weak(tr("Changing a Persona's name leaves its level, stats, skills and trait as they are: set those as well. Names, skills and traits come from the game's own tables."));
+            persona_names(ui, cx, "p5r_names", &named, true);
+            ui.weak(tr("Pick a Persona for one of Joker's slots, empty ones included, and it arrives as it starts out: level, stats, trait and skills. For the others only the name changes."));
         });
     }
 }
