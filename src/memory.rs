@@ -129,25 +129,18 @@ fn tree_budget() -> u64 {
 /// that checks a save after it is written.
 const BYTES_PER_VALUE: u64 = 750;
 
-/// How many values a tree may hold: what the free memory lets it. The tests set it lower.
+/// However little memory is free, a tree of this many values is worth trying.
+const ALWAYS: u64 = 1 << 18;
+
+/// How many values a tree may hold: what the free memory lets it, or what `with_most_values`
+/// says.
 pub fn most_values() -> u64 {
-    #[cfg(test)]
-    if let Some(n) = TEST_LIMIT.with(|c| c.get()) {
-        return n;
-    }
-    tree_budget() / BYTES_PER_VALUE
+    MOST.with(|c| c.get()).unwrap_or_else(|| (tree_budget() / BYTES_PER_VALUE).max(ALWAYS))
 }
 
 /// Does a text of `len` bytes that holds `values` values fit as a tree? When it doesn't, the
 /// reader gives up on it and the window says why.
 pub fn text_fits(len: usize, values: impl FnOnce() -> u64) -> bool {
-    #[cfg(test)]
-    let small = TEST_LIMIT.with(|c| c.get()).is_none() && len < 1 << 20;
-    #[cfg(not(test))]
-    let small = len < 1 << 20;
-    if small {
-        return true;
-    }
     let most = most_values();
     // Every value takes at least a byte.
     if len as u64 <= most || values() <= most {
@@ -157,18 +150,21 @@ pub fn text_fits(len: usize, values: impl FnOnce() -> u64) -> bool {
     false
 }
 
-#[cfg(test)]
 thread_local! {
-    static TEST_LIMIT: std::cell::Cell<Option<u64>> = const { std::cell::Cell::new(None) };
+    static MOST: std::cell::Cell<Option<u64>> = const { std::cell::Cell::new(None) };
 }
 
-/// Runs `f` as if the free memory held a tree of `most` values.
-#[cfg(test)]
+/// Runs `f` with room for trees of `most` values, whatever memory is free.
 pub fn with_most_values<T>(most: u64, f: impl FnOnce() -> T) -> T {
-    TEST_LIMIT.with(|c| c.set(Some(most)));
-    let r = f();
-    TEST_LIMIT.with(|c| c.set(None));
-    r
+    /// Puts the earlier number back, also when `f` panics on a damaged file.
+    struct Back(Option<u64>);
+    impl Drop for Back {
+        fn drop(&mut self) {
+            MOST.with(|c| c.set(self.0));
+        }
+    }
+    let _back = Back(MOST.with(|c| c.replace(Some(most))));
+    f()
 }
 
 #[cfg(test)]
@@ -228,6 +224,23 @@ mod tests {
         assert!(matches!(d.content, Content::Binary(_)));
         assert!(d.hint.is_some_and(|h| h.contains("too big")));
         assert!(matches!(decode_with(json, &Options::default()).content, Content::Json { .. }));
+    }
+
+    /// An Easy Save 3 file reads as nearly-JSON text too; that reader must not take over.
+    #[test]
+    fn a_json_save_too_big_is_not_tried_as_nearly_json() {
+        let json = br#"{"Gold": {"__type": "int", "value": 5}, "List": {"__type": "list", "value": [1, 2, 3, 4]}}"#;
+        let d = super::with_most_values(3, || decode_with(json, &Options::default()));
+        assert!(matches!(d.content, Content::Binary(_)));
+    }
+
+    /// The limit of when a file was opened holds each time it is read again.
+    #[test]
+    fn a_file_reads_again_as_it_did_when_opened() {
+        let json = br#"{"a": [1, 2, 3, 4, 5], "b": {"c": 1}}"#;
+        let opened = |most| Options { most_values: Some(most), ..Default::default() };
+        super::with_most_values(3, || assert!(matches!(decode_with(json, &opened(100)).content, Content::Json { .. })));
+        super::with_most_values(100, || assert!(matches!(decode_with(json, &opened(3)).content, Content::Binary(_))));
     }
 
     #[test]

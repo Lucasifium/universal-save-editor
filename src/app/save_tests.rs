@@ -1506,3 +1506,14 @@ fn a_save_is_not_written_when_no_folder_can_take_its_backup() {
     assert!(app.dirty, "the changes are still here");
     assert_eq!(app.status_kind, StatusKind::Err);
 }
+
+/// Little free memory must not turn the check of a save into comparing the file with itself.
+#[test]
+fn the_check_before_writing_reads_the_values_even_past_the_limit() {
+    let json = br#"{"a": [1, 2, 3, 4, 5], "b": {"c": 1}}"#;
+    let d = formats::decode_with(json, &formats::Options::default());
+    let opts = formats::Options { most_values: Some(3), ..Default::default() };
+    let (bytes, check) = super::saving::build_save(&d.layers, &d.content, &opts).expect("saves");
+    assert_eq!(bytes, formats::encode(&d.layers, &d.content).unwrap());
+    assert!(matches!(check.content, Content::Json { .. }));
+}

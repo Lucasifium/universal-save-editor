@@ -433,6 +433,8 @@ pub fn filter_with(model: &Model, root: &Value, needle: &str, advanced: bool, co
         }
     }
     let search = Search { needle: &needle, contexts: if needle.is_empty() { Vec::new() } else { model.contexts.matching(&needle) } };
+    // (The browser has one thread and can't start another.)
+    let threads = std::thread::available_parallelism().map_or(1, |n| n.get());
     let mut start = 0;
     while start < model.rows.len() {
         let sec = model.rows[start].section();
@@ -443,11 +445,10 @@ pub fn filter_with(model: &Model, root: &Value, needle: &str, advanced: bool, co
                 let r = &model.rows[i];
                 (advanced || r.editable) && (needle.is_empty() || search.text_matches(model, i) || model.value(root, i).is_some_and(|v| value_contains(v, &needle)))
             };
-            let hits: Vec<usize> = if needle.is_empty() || end - start < PARALLEL_ROWS {
+            let hits: Vec<usize> = if needle.is_empty() || end - start < PARALLEL_ROWS || threads == 1 {
                 (start..end).filter(|&i| wanted(i)).collect()
             } else {
                 // Searching the values of millions of rows: split the rows over the cores.
-                let threads = std::thread::available_parallelism().map_or(1, |n| n.get()).max(1);
                 let per = (end - start).div_ceil(threads);
                 std::thread::scope(|sc| {
                     let handles: Vec<_> = (start..end).step_by(per).map(|a| sc.spawn(move || (a..(a + per).min(end)).filter(|&i| wanted(i)).collect::<Vec<usize>>())).collect();

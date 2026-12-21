@@ -32,6 +32,10 @@ pub struct Options {
     pub sum: Option<fmt::sumfind::Sum>,
     /// How the player chose to open the file (File › Open as), when not as detected.
     pub read_as: ReadAs,
+    /// How many values a tree may hold, from the memory that was free when the file was first
+    /// opened. Reading it again (to check a save) must not give up on it, or read it another
+    /// way, because less is free now.
+    pub most_values: Option<u64>,
 }
 
 /// File › Open as: another way to read a file than the one the editor picked.
@@ -65,7 +69,7 @@ impl Options {
         let sum = fmt::sumfind::remembered(path);
         #[cfg(target_arch = "wasm32")]
         let sum = None;
-        Self { ext, path: Some(path.to_path_buf()), sum, ..Default::default() }
+        Self { ext, path: Some(path.to_path_buf()), sum, most_values: Some(crate::memory::most_values()), ..Default::default() }
     }
 
     /// These options with the zip entry that was opened named, so the file reads back from
@@ -705,6 +709,13 @@ pub fn decode(raw: &[u8]) -> Decoded {
 }
 
 pub fn decode_with(raw: &[u8], opts: &Options) -> Decoded {
+    match opts.most_values {
+        Some(most) => crate::memory::with_most_values(most, || decode_here(raw, opts)),
+        None => decode_here(raw, opts),
+    }
+}
+
+fn decode_here(raw: &[u8], opts: &Options) -> Decoded {
     let plain = |content| Decoded { layers: vec![], content, zip_entries: vec![], hint: None };
     match opts.read_as {
         ReadAs::Bytes => return plain(Content::Binary(raw.to_vec())),
@@ -3404,6 +3415,9 @@ fn classify(data: Vec<u8>, opts: &Options, json: Option<Option<Value>>) -> Conte
             if let Some(value) = json.unwrap_or_else(|| parse_json(t)) {
                 let pretty = t.contains('\n');
                 Content::Json { value: value.into(), pretty }
+            } else if crate::progress::was_too_big(text.len()) {
+                // JSON with too many values: the readers of nearly-JSON text would run out too.
+                Content::Binary(text.into_bytes())
             } else if let Some(doc) = fmt::parse_text(&text, &opts.ext) {
                 Content::Tree(Box::new(doc))
             } else if is_printable(&text) && !crate::progress::was_too_big(text.len()) {

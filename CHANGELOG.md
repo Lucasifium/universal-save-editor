@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Big saves open in about half the time and use far less memory, so late-game X4: Foundations saves open in full on most PCs. The browser version says when a file is too big for it.
+
 ## 0.9.15
 
 > S.T.A.L.K.E.R., Fallout 1 and 2, XCOM 2 and Gran Turismo edits
