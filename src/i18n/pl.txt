@@ -747,6 +747,192 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Przeszukaj dyski ponownie
 
+# src/game_ui/isaac.rs, src/games.rs
+
+Game screen: Eden tokens, win streaks, deaths and the other counters, every achievement, seen collectible and challenge by name, and each character's completion marks, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again
+= Ekran gry: żetony Edena, serie zwycięstw, śmierci i pozostałe liczniki, wszystkie osiągnięcia, widziane przedmioty i wyzwania z nazwami oraz znaczniki ukończenia każdej postaci, dla Rebirth, Afterbirth, Afterbirth+ i Repentance. Suma kontrolna zapisu jest zapisywana ponownie
+
+# src/game_ui/isaac.rs
+
+Basement
+= Piwnica
+
+Complete every challenge
+= Ukończ wszystkie wyzwania
+
+Completion marks
+= Znaczniki ukończenia
+
+Fills the Collection page of the stats menu.
+= Wypełnia stronę kolekcji w menu statystyk.
+
+Get every completion mark
+= Zdobądź wszystkie znaczniki
+
+Gives every character every mark on hard, and Greedier for Greed mode. What the marks unlock is on the Achievements tab.
+= Daje każdej postaci wszystkie znaczniki na trudnym poziomie, a w trybie Greed – Greedier. To, co odblokowują, jest na karcie osiągnięć.
+
+Greedier
+= Greedier
+
+Mark every collectible as seen
+= Oznacz wszystkie przedmioty jako widziane
+
+Not done
+= Nieukończone
+
+The Binding of Isaac
+= The Binding of Isaac
+
+The Binding of Isaac: Rebirth
+= The Binding of Isaac: Rebirth
+
+Ticks every achievement in the save, so every character, item and floor they unlock is available.
+= Zaznacza wszystkie osiągnięcia w zapisie, więc odblokowywane przez nie postacie, przedmioty i piętra są dostępne.
+
+Ticks every challenge as done.
+= Zaznacza wszystkie wyzwania jako ukończone.
+
+Unlock every achievement
+= Odblokuj wszystkie osiągnięcia
+
+Mom's Heart kills
+= Pokonania Mom's Heart
+
+Pills eaten
+= Połknięte pigułki
+
+Arcades entered
+= Odwiedzone salony gier
+
+Blood donations
+= Oddania krwi
+
+Angel deals taken
+= Przyjęte dary anioła
+
+Devil deals taken
+= Przyjęte pakty z diabłem
+
+# src/game_ui/balatro.rs, src/game_ui/spire.rs
+
+Add a card
+= Dodaj kartę
+
+Add a card…
+= Dodaj kartę…
+
+Add a relic
+= Dodaj relikt
+
+Add a relic…
+= Dodaj relikt…
+
+All suits
+= Wszystkie kolory
+
+Card suit
+= Kolor karty
+
+Cards drawn each turn
+= Karty dobierane co turę
+
+Cards: {0}
+= Karty: {0}
+
+Choose…
+= Wybierz…
+
+Counter
+= Licznik
+
+Discard pile
+= Stos odrzuconych
+
+Draw pile
+= Stos dobierania
+
+In play
+= W grze
+
+Edition
+= Edycja
+
+Enhancement
+= Ulepszenie
+
+Seal
+= Pieczęć
+
+No edition
+= Bez edycji
+
+No seal
+= Bez pieczęci
+
+Set all {0} cards shown to
+= Ustaw wszystkie pokazane karty ({0}) na
+
+Sells for
+= Cena sprzedaży
+
+Stickers
+= Naklejki
+
+Eternal
+= Wieczny
+
+Perishable
+= Nietrwały
+
+Rental
+= Wynajęty
+
+Empty slot
+= Puste miejsce
+
+Energy each turn
+= Energia co turę
+
+Orb slots
+= Miejsca na kule
+
+Relics: {0}
+= Relikty: {0}
+
+Upgrade the whole deck
+= Ulepsz całą talię
+
+Upgrades every card that isn't upgraded yet. Curses and statuses stay as they are.
+= Ulepsza każdą nieulepszoną kartę. Klątwy i statusy zostają bez zmian.
+
+Every card is already upgraded.
+= Wszystkie karty są już ulepszone.
+
+Most cards take one upgrade. Searing Blow can be upgraded any number of times.
+= Większość kart można ulepszyć raz. Searing Blow można ulepszać dowolnie wiele razy.
+
+What a relic gives when you pick it up (max HP, gold, extra energy) isn't added with it. Set those yourself on the other tabs.
+= To, co relikt daje przy podniesieniu (maks. PŻ, złoto, dodatkowa energia), nie jest dodawane. Ustaw to na pozostałych kartach.
+
+The three keys unlock the Heart; Final act lets the run go on to Act 4.
+= Trzy klucze otwierają drogę do Serca; „Akt końcowy” pozwala przejść do aktu 4.
+
+Emerald key
+= Szmaragdowy klucz
+
+Ruby key
+= Rubinowy klucz
+
+Sapphire key
+= Szafirowy klucz
+
+Ascension mode
+= Tryb wzniesienia
+
+Final act
+= Akt końcowy
+
 # data/games (2025 and 2026 games)
 
 Game screen: credits, skill points, upgrade components and skills of every character
@@ -4947,9 +5133,6 @@ Basement key
 Basement key door open
 = Drzwi piwnicy otwarte
 
-Basements cleared
-= Oczyszczone piwnice
-
 Bash
 = Bash
 
@@ -5398,9 +5581,6 @@ Cave
 
 Cavern of the Metal Cap
 = Jaskinia Metalowej Czapki
-
-Caves cleared
-= Ukończone jaskinie
 
 Centaurian
 = Centauriański
@@ -6147,9 +6327,6 @@ Demon level
 
 Demon points
 = Punkty demona
-
-Depths cleared
-= Ukończone głębiny
 
 Derived values (max hit points, action points, carry weight…) are stored as their own numbers: changing S.P.E.C.I.A.L. doesn't change them.
 = Wartości pochodne (maks. punkty życia, punkty akcji, udźwig…) są przechowywane jako osobne liczby: zmiana S.P.E.C.I.A.L. ich nie zmienia.
@@ -7674,9 +7851,6 @@ How many of each item is in the stack, by the item's tag. The game may cut a sta
 How many of each item you own. The shop sells them one at a time; the save itself takes any number.
 = Ile każdego przedmiotu posiadasz. Sklep sprzedaje je pojedynczo; sam zapis przyjmuje dowolną liczbę.
 
-How many times the card was upgraded (0 = not upgraded; most cards take 1)
-= Ile razy karta została ulepszona (0 = nieulepszona; większość kart przyjmuje 1)
-
 Hub score
 = Wynik huba
 
@@ -8683,9 +8857,6 @@ Modifier
 
 Mods and DLC
 = Mody i DLC
-
-Mom kills
-= Zabójstwa Mom
 
 Monarch power
 = Moc monarchy
@@ -11677,9 +11848,6 @@ The save's summary lists no party.
 The size of each bar. Prayer Beads and Gourd Seeds raise them in the game.
 = Rozmiar każdego paska. Prayer Beads i Gourd Seeds zwiększają je w grze.
 
-The three keys unlock the Heart; Final act lets the run go on to Act 4. Ids must be the game's own (a wrong one can stop the run loading); removing a relic also drops its counter.
-= Trzy klucze odblokowują Serce; Ostatni akt pozwala kontynuować rozgrywkę do Aktu 4. Identyfikatory muszą pochodzić z gry (błędny może uniemożliwić wczytanie rozgrywki); usunięcie reliktu usuwa także jego licznik.
-
 The tier of each item in your loadout: 0, 1 or 2 for tiers I, II and III. A tier also has to be unlocked (next tab).
 = Poziom każdego przedmiotu w twoim wyposażeniu: 0, 1 lub 2 dla poziomów I, II i III. Poziom musi też być odblokowany (następna karta).
 
@@ -12126,9 +12294,6 @@ Item to add
 
 Up to 999 of each item.
 = Do 999 sztuk każdego przedmiotu.
-
-Upgrade count
-= Liczba ulepszeń
 
 Ups
 = Wzrosty
@@ -12595,9 +12760,6 @@ drgs.dat. Plain JSON; close the game before editing.
 e.g. Smithing
 = np. Smithing
 
-edition
-= edycja
-
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat. Zapis jest odszyfrowywany na czas edycji i szyfrowany ponownie przy zapisie. Gil sięga do 9 999 999, przedmioty i komponenty do 99. PŻ, siła i magia to własne wartości postaci, bez broni i akcesoriów.
 
@@ -12618,9 +12780,6 @@ max
 
 not met yet
 = jeszcze nie spełniono
-
-persistentgamedata1.dat (Rebirth), ab_ / abp_ (Afterbirth, Afterbirth+) or rep_ / rep+ (Repentance), in the Steam remote folder. Counters, achievements, collectibles seen and challenges; each unlock is 0 (locked) or 1 (unlocked), numbered as in the game's own lists. The checksum is written again on save.
-= persistentgamedata1.dat (Rebirth), ab_ / abp_ (Afterbirth, Afterbirth+) lub rep_ / rep+ (Repentance), w folderze remote Steam. Liczniki, osiągnięcia, zobaczone przedmioty kolekcjonerskie i wyzwania; każde odblokowanie ma wartość 0 (zablokowane) lub 1 (odblokowane), numerowane tak jak na listach samej gry. Suma kontrolna jest zapisywana ponownie przy zapisie.
 
 pg
 = pg
@@ -12655,9 +12814,6 @@ savegameN.sav in the Steam remote folder. Each of the four playable characters k
 savegameN.sav in the Steam remote folder. The save has no checksum; close the game first.
 = savegameN.sav w folderze remote Steam. Zapis nie ma sumy kontrolnej; najpierw zamknij grę.
 
-sells for
-= sprzedaje się za
-
 sr3save_NN.sr3s_pc. Cash is kept in cents; the save's checksum is rewritten.
 = sr3save_NN.sr3s_pc. Gotówka jest przechowywana w centach; suma kontrolna zapisu jest zapisywana ponownie.
 
@@ -12684,9 +12840,6 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game an
 
 {0} blueprints known
 = Znane schematy: {0}
-
-{0} cards in the deck (edit them in the Tree tab).
-= Karty w talii: {0} (edytuj je na karcie Drzewo).
 
 {0} codex entries
 = Wpisy kodeksu: {0}
@@ -27661,9 +27814,6 @@ Game screen: Clams, each friend's level, heart and juice in Headspace and Farawa
 Game screen: DNA fragments, the pilot's records and every perk with its level and lock, from CurrentPlayerSave.sav (the unlocked perks and blueprints stay in the Tree). Checked on a public save
 = Ekran gry: fragmenty DNA, rekordy pilota i każdy perk z poziomem i blokadą, z CurrentPlayerSave.sav (odblokowane perki i plany pozostają w Drzewie). Sprawdzono na publicznym zapisie
 
-Game screen: Eden tokens, win streaks, deaths and the other counters, and every achievement, seen collectible and challenge as an unlock flag, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again. Checked on public saves of all four versions
-= Ekran gry: żetony Eden, serie zwycięstw, zgony i inne liczniki oraz każde osiągnięcie, zobaczony przedmiot kolekcjonerski i wyzwanie jako flaga odblokowania, dla Rebirth, Afterbirth, Afterbirth+ i Repentance. Suma kontrolna zapisu jest zapisywana ponownie. Sprawdzono na publicznych zapisach wszystkich czterech wersji
-
 Game screen: Ergo, level, humanity, the six stats, and every item's count. Checked on a public save
 = Ekran gry: Ergo, poziom, człowieczeństwo, sześć statystyk i liczba każdego przedmiotu. Sprawdzono na publicznym zapisie
 
@@ -29746,9 +29896,6 @@ Close the game first (and turn off Steam cloud saves).
 
 Close the game first.
 = Najpierw zamknij grę.
-
-Close the game first. Achievements, items seen and challenges are 0 (locked) or 1 (unlocked), numbered as in the game's own lists; the checksum is written again on save.
-= Najpierw zamknij grę. Osiągnięcia, zobaczone przedmioty i wyzwania mają wartość 0 (zablokowane) lub 1 (odblokowane), numerowane jak na listach gry; suma kontrolna jest zapisywana ponownie przy zapisie.
 
 Close the game first. Cash is in cents (500000 is $5,000). The level is stored counting from 0, so 49 is the top level. Changing the level alone doesn't change the respect the game thinks you have earned, so set total respect with it. The save's checksum is rewritten.
 = Najpierw zamknij grę. Gotówka jest w centach (500000 to 5 000 $). Poziom jest przechowywany od 0, więc 49 to najwyższy poziom. Sama zmiana poziomu nie zmienia szacunku, który według gry zdobyłeś, więc ustaw razem z nim łączny szacunek. Suma kontrolna zapisu jest przepisywana.

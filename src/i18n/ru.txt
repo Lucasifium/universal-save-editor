@@ -747,6 +747,192 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# src/game_ui/isaac.rs, src/games.rs
+
+Game screen: Eden tokens, win streaks, deaths and the other counters, every achievement, seen collectible and challenge by name, and each character's completion marks, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again
+= Экран игры: жетоны Эдема, серии побед, смерти и другие счётчики, все достижения, найденные предметы и испытания по названиям, а также отметки прохождения каждого персонажа; для Rebirth, Afterbirth, Afterbirth+ и Repentance. Контрольная сумма записывается заново
+
+# src/game_ui/isaac.rs
+
+Basement
+= Подвал
+
+Complete every challenge
+= Завершить все испытания
+
+Completion marks
+= Отметки прохождения
+
+Fills the Collection page of the stats menu.
+= Заполняет страницу коллекции в меню статистики.
+
+Get every completion mark
+= Получить все отметки
+
+Gives every character every mark on hard, and Greedier for Greed mode. What the marks unlock is on the Achievements tab.
+= Даёт каждому персонажу все отметки на высокой сложности, а для режима Greed — Greedier. То, что они открывают, находится на вкладке достижений.
+
+Greedier
+= Greedier
+
+Mark every collectible as seen
+= Отметить все предметы как найденные
+
+Not done
+= Не пройдено
+
+The Binding of Isaac
+= The Binding of Isaac
+
+The Binding of Isaac: Rebirth
+= The Binding of Isaac: Rebirth
+
+Ticks every achievement in the save, so every character, item and floor they unlock is available.
+= Отмечает все достижения в сохранении: открываемые ими персонажи, предметы и этажи станут доступны.
+
+Ticks every challenge as done.
+= Отмечает все испытания как пройденные.
+
+Unlock every achievement
+= Открыть все достижения
+
+Mom's Heart kills
+= Побед над Mom's Heart
+
+Pills eaten
+= Съедено таблеток
+
+Arcades entered
+= Посещено аркад
+
+Blood donations
+= Сдачи крови
+
+Angel deals taken
+= Принято сделок с ангелом
+
+Devil deals taken
+= Принято сделок с дьяволом
+
+# src/game_ui/balatro.rs, src/game_ui/spire.rs
+
+Add a card
+= Добавить карту
+
+Add a card…
+= Добавить карту…
+
+Add a relic
+= Добавить реликвию
+
+Add a relic…
+= Добавить реликвию…
+
+All suits
+= Все масти
+
+Card suit
+= Масть
+
+Cards drawn each turn
+= Карт берётся за ход
+
+Cards: {0}
+= Карты: {0}
+
+Choose…
+= Выбрать…
+
+Counter
+= Счётчик
+
+Discard pile
+= Сброс
+
+Draw pile
+= Колода добора
+
+In play
+= В игре
+
+Edition
+= Издание
+
+Enhancement
+= Улучшение
+
+Seal
+= Печать
+
+No edition
+= Без издания
+
+No seal
+= Без печати
+
+Set all {0} cards shown to
+= Задать всем показанным картам ({0})
+
+Sells for
+= Цена продажи
+
+Stickers
+= Наклейки
+
+Eternal
+= Вечный
+
+Perishable
+= Скоропортящийся
+
+Rental
+= Арендованный
+
+Empty slot
+= Пустая ячейка
+
+Energy each turn
+= Энергии за ход
+
+Orb slots
+= Ячейки сфер
+
+Relics: {0}
+= Реликвии: {0}
+
+Upgrade the whole deck
+= Улучшить всю колоду
+
+Upgrades every card that isn't upgraded yet. Curses and statuses stay as they are.
+= Улучшает все ещё не улучшенные карты. Проклятия и состояния остаются как есть.
+
+Every card is already upgraded.
+= Все карты уже улучшены.
+
+Most cards take one upgrade. Searing Blow can be upgraded any number of times.
+= Большинство карт улучшается один раз. Searing Blow можно улучшать сколько угодно.
+
+What a relic gives when you pick it up (max HP, gold, extra energy) isn't added with it. Set those yourself on the other tabs.
+= То, что реликвия даёт при получении (макс. ОЗ, золото, доп. энергия), вместе с ней не добавляется. Задайте это сами на других вкладках.
+
+The three keys unlock the Heart; Final act lets the run go on to Act 4.
+= Три ключа открывают путь к Сердцу; «Последний акт» позволяет перейти в акт 4.
+
+Emerald key
+= Изумрудный ключ
+
+Ruby key
+= Рубиновый ключ
+
+Sapphire key
+= Сапфировый ключ
+
+Ascension mode
+= Режим восхождения
+
+Final act
+= Последний акт
+
 # data/games (2025 and 2026 games)
 
 Game screen: credits, skill points, upgrade components and skills of every character
@@ -4947,9 +5133,6 @@ Basement key
 Basement key door open
 = Дверь подвала открыта ключом
 
-Basements cleared
-= Подвалов зачищено
-
 Bash
 = Удар щитом
 
@@ -5398,9 +5581,6 @@ Cave
 
 Cavern of the Metal Cap
 = Cavern of the Metal Cap
-
-Caves cleared
-= Пещер пройдено
 
 Centaurian
 = Центаврианин
@@ -6147,9 +6327,6 @@ Demon level
 
 Demon points
 = Очки демонов
-
-Depths cleared
-= Глубин пройдено
 
 Derived values (max hit points, action points, carry weight…) are stored as their own numbers: changing S.P.E.C.I.A.L. doesn't change them.
 = Производные значения (максимум очков здоровья, очки действий, грузоподъёмность…) хранятся как отдельные числа: изменение S.P.E.C.I.A.L. их не меняет.
@@ -7674,9 +7851,6 @@ How many of each item is in the stack, by the item's tag. The game may cut a sta
 How many of each item you own. The shop sells them one at a time; the save itself takes any number.
 = Сколько каждого предмета у вас есть. Магазин продаёт их по одному; в сам файл сохранения можно записать любое число.
 
-How many times the card was upgraded (0 = not upgraded; most cards take 1)
-= Сколько раз карта была улучшена (0 = не улучшена; большинство карт улучшаются 1 раз)
-
 Hub score
 = Счёт хаба
 
@@ -8683,9 +8857,6 @@ Modifier
 
 Mods and DLC
 = Моды и DLC
-
-Mom kills
-= Убийства мамы
 
 Monarch power
 = Власть монарха
@@ -11677,9 +11848,6 @@ The save's summary lists no party.
 The size of each bar. Prayer Beads and Gourd Seeds raise them in the game.
 = Размер каждой полосы. Prayer Beads и Gourd Seeds увеличивают их в игре.
 
-The three keys unlock the Heart; Final act lets the run go on to Act 4. Ids must be the game's own (a wrong one can stop the run loading); removing a relic also drops its counter.
-= Три ключа открывают Heart; Final act позволяет забегу продолжиться до Акта 4. Id должны быть собственными id игры (неверный может помешать загрузке забега); удаление реликвии также убирает её счётчик.
-
 The tier of each item in your loadout: 0, 1 or 2 for tiers I, II and III. A tier also has to be unlocked (next tab).
 = Ранг каждого предмета в вашем снаряжении: 0, 1 или 2 для рангов I, II и III. Ранг также должен быть открыт (следующая вкладка).
 
@@ -12126,9 +12294,6 @@ Item to add
 
 Up to 999 of each item.
 = До 999 каждого предмета.
-
-Upgrade count
-= Количество улучшений
 
 Ups
 = Ups
@@ -12595,9 +12760,6 @@ drgs.dat. Plain JSON; close the game before editing.
 e.g. Smithing
 = напр., Smithing
 
-edition
-= издание
-
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat. Для редактирования сохранение расшифровывается, а при сохранении шифруется снова. Гил достигает 9 999 999, предметы и компоненты — 99. ОЗ, сила и магия — собственные значения персонажа без оружия и аксессуаров.
 
@@ -12618,9 +12780,6 @@ max
 
 not met yet
 = ещё не выполнено
-
-persistentgamedata1.dat (Rebirth), ab_ / abp_ (Afterbirth, Afterbirth+) or rep_ / rep+ (Repentance), in the Steam remote folder. Counters, achievements, collectibles seen and challenges; each unlock is 0 (locked) or 1 (unlocked), numbered as in the game's own lists. The checksum is written again on save.
-= persistentgamedata1.dat (Rebirth), ab_ / abp_ (Afterbirth, Afterbirth+) или rep_ / rep+ (Repentance) в удалённой папке Steam. Счётчики, достижения, виденные предметы и испытания; каждая разблокировка равна 0 (закрыта) или 1 (открыта) и пронумерована так же, как в списках самой игры. Контрольная сумма записывается заново при сохранении.
 
 pg
 = pg
@@ -12655,9 +12814,6 @@ savegameN.sav in the Steam remote folder. Each of the four playable characters k
 savegameN.sav in the Steam remote folder. The save has no checksum; close the game first.
 = savegameN.sav в удалённой папке Steam. В сохранении нет контрольной суммы; сначала закройте игру.
 
-sells for
-= продаётся за
-
 sr3save_NN.sr3s_pc. Cash is kept in cents; the save's checksum is rewritten.
 = sr3save_NN.sr3s_pc. Наличные хранятся в центах; контрольная сумма сохранения записывается заново.
 
@@ -12684,9 +12840,6 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game an
 
 {0} blueprints known
 = Известно чертежей: {0}
-
-{0} cards in the deck (edit them in the Tree tab).
-= Карт в колоде: {0} (редактируйте их на вкладке «Дерево»).
 
 {0} codex entries
 = Записей кодекса: {0}
@@ -27661,9 +27814,6 @@ Game screen: Clams, each friend's level, heart and juice in Headspace and Farawa
 Game screen: DNA fragments, the pilot's records and every perk with its level and lock, from CurrentPlayerSave.sav (the unlocked perks and blueprints stay in the Tree). Checked on a public save
 = Экран игры: фрагменты ДНК, рекорды пилота и каждая способность с её уровнем и блокировкой из CurrentPlayerSave.sav (открытые способности и чертежи остаются в дереве). Проверено на публичном сохранении
 
-Game screen: Eden tokens, win streaks, deaths and the other counters, and every achievement, seen collectible and challenge as an unlock flag, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again. Checked on public saves of all four versions
-= Экран игры: жетоны Эдема, серии побед, смерти и другие счётчики, а также каждое достижение, виденный предмет коллекции и испытание в виде флага открытия для Rebirth, Afterbirth, Afterbirth+ и Repentance. Контрольная сумма сохранения переписывается. Проверено на публичных сохранениях всех четырёх версий
-
 Game screen: Ergo, level, humanity, the six stats, and every item's count. Checked on a public save
 = Экран игры: Ergo, уровень, человечность, шесть характеристик и количество каждого предмета. Проверено на публичном сохранении
 
@@ -29743,9 +29893,6 @@ Close the game first (and turn off Steam cloud saves).
 
 Close the game first.
 = Сначала закройте игру.
-
-Close the game first. Achievements, items seen and challenges are 0 (locked) or 1 (unlocked), numbered as in the game's own lists; the checksum is written again on save.
-= Сначала закройте игру. Достижения, увиденные предметы и испытания принимают значения 0 (закрыто) или 1 (открыто) и пронумерованы как в собственных списках игры; контрольная сумма записывается заново при сохранении.
 
 Close the game first. Cash is in cents (500000 is $5,000). The level is stored counting from 0, so 49 is the top level. Changing the level alone doesn't change the respect the game thinks you have earned, so set total respect with it. The save's checksum is rewritten.
 = Сначала закройте игру. Наличные указаны в центах (500000 — это $5 000). Уровень хранится со счётом от 0, поэтому 49 — максимальный уровень. Изменение одного только уровня не меняет уважение, которое, по мнению игры, вы заработали, поэтому задайте вместе с ним общее уважение. Контрольная сумма сохранения переписывается.

@@ -1,6 +1,8 @@
 //! Structured save formats. Each module turns bytes into an editable `TreeDoc`.
 
 pub mod bedrock_db;
+pub mod balatro_cards;
+pub mod spire_ids;
 pub mod bethesda;
 pub mod borderlands;
 pub mod bl_serial;
@@ -383,6 +385,7 @@ pub mod oracle;
 pub mod zelda_lttp;
 pub mod alphaprotocol;
 pub mod isaac;
+pub mod isaac_names;
 pub mod wukong;
 pub mod zero_company;
 pub mod uprops;

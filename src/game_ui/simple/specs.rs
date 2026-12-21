@@ -179,7 +179,6 @@ pub static SPECS: &[Spec] = &[
     GUNGEON,
     DISCO,
     CLICKER_HEROES,
-    ISAAC,
     ROR2,
     STS2,
     HEROES3,

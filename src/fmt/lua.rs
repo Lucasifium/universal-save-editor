@@ -11,6 +11,10 @@ enum Kind {
     Str,
     Num,
     Bool,
+    /// The amount inside a `to_big({[1] = 25, },1)`, as Balatro's big-number mods write one.
+    Big,
+    /// A whole table that may gain or lose entries (a Balatro card).
+    Table,
 }
 
 #[derive(Clone, Debug)]
@@ -20,12 +24,30 @@ struct Span {
     kind: Kind,
 }
 
+/// Where one entry of a table lies in the text.
+struct Entry {
+    /// From its key to just past its separator.
+    start: usize,
+    end: usize,
+    value: (usize, usize),
+}
+
+/// Where a table's entries go: just past its opening brace, and every entry by its key.
+struct Place {
+    open: usize,
+    entries: HashMap<String, Entry>,
+}
+
 struct P<'a> {
     s: &'a [u8],
     i: usize,
     spans: Vec<Span>,
     editable: HashMap<String, usize>,
     depth: usize,
+    /// Filled only while a table that gained or lost entries is being written.
+    places: Option<HashMap<String, Place>>,
+    /// Where the amount of the `to_big(...)` just read lies.
+    amount: Option<(usize, usize)>,
 }
 
 impl P<'_> {
@@ -133,6 +155,7 @@ impl P<'_> {
                 Some("true") => (Value::Bool(true), Some(Kind::Bool)),
                 Some("false") => (Value::Bool(false), Some(Kind::Bool)),
                 Some("nil") => (Value::Null, None),
+                Some("to_big") => return self.big(ptr),
                 _ => return Err("unsupported value".into()),
             },
         };
@@ -143,6 +166,49 @@ impl P<'_> {
         Ok(v)
     }
 
+    /// `to_big({[1] = 4000, [2] = 0, },1)`: a number when only its first part counts, else the
+    /// parts of a number too large for that, to look at.
+    fn big(&mut self, ptr: &str) -> Result<Value, String> {
+        if !self.eat(b'(') {
+            return Err("unsupported value".into());
+        }
+        self.ws();
+        if self.s.get(self.i) != Some(&b'{') {
+            return Err("unsupported value".into());
+        }
+        let parts = self.table(ptr)?;
+        if !self.eat(b',') {
+            return Err("unsupported value".into());
+        }
+        self.ws();
+        let sign = self.number()?;
+        if !self.eat(b')') {
+            return Err("unsupported value".into());
+        }
+        let mut amount = None;
+        let mut plain = true;
+        for (k, v) in parts.as_object().into_iter().flatten() {
+            if v.is_object() {
+                return Err("unsupported value".into());
+            }
+            let leaf = self.editable.remove(&child(ptr, k));
+            if k == "1" {
+                amount = leaf;
+            } else {
+                plain &= v.as_f64() == Some(0.0);
+            }
+        }
+        match (amount, parts.get("1")) {
+            (Some(leaf), Some(v)) if plain && sign == 1 && v.is_number() => {
+                self.spans[leaf].kind = Kind::Big;
+                self.amount = Some((self.spans[leaf].start, self.spans[leaf].end));
+                self.editable.insert(ptr.to_string(), leaf);
+                Ok(v.clone())
+            }
+            _ => Ok(parts),
+        }
+    }
+
     fn table(&mut self, ptr: &str) -> Result<Value, String> {
         self.depth += 1;
         if self.depth > 200 {
@@ -150,6 +216,9 @@ impl P<'_> {
         }
         self.i += 1; // {
         let mut map = Map::new();
+        if let Some(places) = &mut self.places {
+            places.insert(ptr.to_string(), Place { open: self.i, entries: HashMap::new() });
+        }
         let mut pos = 1;
         loop {
             self.ws();
@@ -184,10 +253,19 @@ impl P<'_> {
                 (pos - 1).to_string()
             });
             let k = crate::tree::unique_key(&map, &key);
+            self.ws();
+            let from = self.i;
             let v = self.value(&child(ptr, &k))?;
+            let to = self.i;
+            let value = self.amount.take().unwrap_or((from, to));
             insert_unique(&mut map, &key, v);
             self.ws();
-            if !self.eat(b',') && !self.eat(b';') {
+            let more = self.eat(b',') || self.eat(b';');
+            let end = if more { self.i } else { to };
+            if let Some(place) = self.places.as_mut().and_then(|p| p.get_mut(ptr)) {
+                place.entries.insert(k, Entry { start: save, end, value });
+            }
+            if !more {
                 self.ws();
                 if !self.eat(b'}') {
                     return Err("expected , or }".into());
@@ -215,20 +293,92 @@ fn lua_string(s: &str) -> String {
     out
 }
 
+/// A value written as Lua text, the way the game packs it (no spaces, a comma after each entry).
+fn lua_text(v: &Value) -> Result<String, String> {
+    Ok(match v {
+        Value::String(t) => lua_string(t),
+        Value::Number(n) => n.to_string(),
+        Value::Bool(b) => b.to_string(),
+        Value::Object(m) => {
+            let mut out = String::from("{");
+            for (k, v) in m {
+                out.push_str(&lua_key(k));
+                out.push('=');
+                out.push_str(&lua_text(v)?);
+                out.push(',');
+            }
+            out.push('}');
+            out
+        }
+        _ => return Err("a Lua table can't hold this value".into()),
+    })
+}
+
+fn lua_key(k: &str) -> String {
+    if k.parse::<u32>().is_ok_and(|n| n.to_string() == k) {
+        format!("[{k}]")
+    } else {
+        format!("[{}]", lua_string(k))
+    }
+}
+
+/// Patches that turn the table at `ptr` from `old` into `new`, touching only what differs.
+fn table_patches(places: &HashMap<String, Place>, ptr: &str, old: &Map<String, Value>, new: &Map<String, Value>, p: &mut Patches) -> Result<(), String> {
+    let place = places.get(ptr).ok_or("a table moved")?;
+    let mut added = String::new();
+    for (k, v) in new {
+        match old.get(k) {
+            Some(o) if o == v => {}
+            Some(o) => {
+                if let (Value::Object(o), Value::Object(v)) = (o, v) {
+                    table_patches(places, &child(ptr, k), o, v, p)?;
+                } else {
+                    let (from, to) = place.entries.get(k).ok_or("a value moved")?.value;
+                    p.add(from, to, lua_text(v)?.into_bytes());
+                }
+            }
+            None => added.push_str(&format!("{}={},", lua_key(k), lua_text(v)?)),
+        }
+    }
+    // First, so it stays ahead of a removal that starts at the same place.
+    if !added.is_empty() {
+        p.add(place.open, place.open, added.into_bytes());
+    }
+    for k in old.keys().filter(|k| !new.contains_key(*k)) {
+        let e = place.entries.get(k).ok_or("a value moved")?;
+        p.add(e.start, e.end, vec![]);
+    }
+    Ok(())
+}
+
 #[derive(Clone, Debug)]
 struct LuaBackend {
     raw: String,
     spans: Vec<Span>,
 }
 
+impl LuaBackend {
+    fn table_changed(&self, changes: &[(usize, Value)]) -> bool {
+        changes.iter().any(|(leaf, _)| matches!(self.spans[*leaf].kind, Kind::Table))
+    }
+}
+
 impl Backend for LuaBackend {
-    fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
+    fn write(&self, view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         let mut p = Patches::default();
+        if self.table_changed(changes) {
+            let (start, _) = head(&self.raw).ok_or("not a Lua table")?;
+            let mut r = P { s: self.raw.as_bytes(), i: start, spans: vec![], editable: HashMap::new(), depth: 0, places: Some(HashMap::new()), amount: None };
+            r.ws();
+            let (Value::Object(old), Value::Object(new)) = (r.table("")?, view) else { return Err("not a Lua table".into()) };
+            table_patches(&r.places.unwrap_or_default(), "", &old, new, &mut p)?;
+            return p.apply(self.raw.as_bytes());
+        }
         for (leaf, v) in changes {
             let s = &self.spans[*leaf];
             let text = match (s.kind, v) {
                 (Kind::Str, Value::String(t)) => lua_string(t),
-                (Kind::Num, Value::Number(n)) => n.to_string(),
+                (Kind::Num | Kind::Big, Value::Number(n)) => n.to_string(),
                 (Kind::Bool, Value::Bool(b)) => b.to_string(),
                 _ => return Err("this value has to keep its type".into()),
             };
@@ -240,8 +390,20 @@ impl Backend for LuaBackend {
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         match (self.spans[leaf].kind, v) {
             (Kind::Str, Value::String(_)) | (Kind::Num, Value::Number(_)) | (Kind::Bool, Value::Bool(_)) => Ok(()),
+            // The sign is kept outside the amount.
+            (Kind::Big, Value::Number(n)) if n.as_f64() >= Some(0.0) => Ok(()),
+            (Kind::Big, Value::Number(_)) => Err("This value can't be negative".into()),
+            (Kind::Table, Value::Object(_)) => lua_text(v).map(|_| ()),
             _ => Err("this value has to keep its type".into()),
         }
+    }
+
+    fn reshapes(&self, leaf: usize) -> bool {
+        matches!(self.spans[leaf].kind, Kind::Table)
+    }
+
+    fn agrees(&self, view: &Value, changes: &[(usize, Value)], other: &Value) -> Option<bool> {
+        self.table_changed(changes).then(|| view == other)
     }
 
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -249,10 +411,30 @@ impl Backend for LuaBackend {
     }
 }
 
+/// Lets the cards of a Balatro run be changed as a whole: a seal, an edition or an enhancement
+/// adds entries to the card's table or takes some out.
+fn balatro_cards(root: &Value, spans: &mut Vec<Span>, editable: &mut HashMap<String, usize>) {
+    if root.pointer("/GAME/dollars").is_none() {
+        return;
+    }
+    for (area, v) in root.get("cardAreas").and_then(Value::as_object).into_iter().flatten() {
+        for (n, card) in v.get("cards").and_then(Value::as_object).into_iter().flatten() {
+            if card.pointer("/save_fields/center").is_some() && card.get("ability").is_some_and(Value::is_object) {
+                editable.insert(format!("/cardAreas/{}/cards/{}", crate::tree::esc(area), crate::tree::esc(n)), spans.len());
+                spans.push(Span { start: 0, end: 0, kind: Kind::Table });
+            }
+        }
+    }
+}
+
 /// Where the table starts and the name a trailing `return <name>` must repeat, for the two
 /// forms: `return { ... }` and `local <name> = { ... }` followed by `return <name>` (Kingdom Rush).
 fn head(text: &str) -> Option<(usize, Option<&str>)> {
-    let t = text.trim_start();
+    let mut t = text.trim_start();
+    // A Balatro run saved with a big-number mod opens with a line for when the mod is gone.
+    if let Some((_, rest)) = t.strip_prefix("if not OmegaMeta then").and_then(|r| r.split_once(" end ")) {
+        t = rest.trim_start();
+    }
     let lead = text.len() - t.len();
     if let Some(r) = t.strip_prefix("return") {
         return r.trim_start().starts_with('{').then_some((lead + 6, None));
@@ -290,7 +472,7 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
         return Err("not a Lua table".into());
     };
     let s = text.as_bytes();
-    let mut p = P { s, i: start, spans: vec![], editable: HashMap::new(), depth: 0 };
+    let mut p = P { s, i: start, spans: vec![], editable: HashMap::new(), depth: 0, places: None, amount: None };
     p.ws();
     let root = p.table("")?;
     p.ws();
@@ -306,6 +488,7 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
     if p.i != s.len() {
         return Err("unexpected text after the table".into());
     }
+    balatro_cards(&root, &mut p.spans, &mut p.editable);
     let backend = LuaBackend { raw: text.to_string(), spans: p.spans };
     Ok(TreeDoc::new(root, p.editable, "Lua table", Box::new(backend)))
 }
@@ -357,7 +540,7 @@ pub fn parse_dst_session(text: &str) -> Result<TreeDoc, String> {
         return Err("not a Don't Starve Together session".into());
     }
     let s = text.as_bytes();
-    let mut p = P { s, i: 0, spans: vec![], editable: HashMap::new(), depth: 0 };
+    let mut p = P { s, i: 0, spans: vec![], editable: HashMap::new(), depth: 0, places: None, amount: None };
     let mut root = Map::new();
     let mut pending: HashMap<String, (Value, HashMap<String, usize>)> = HashMap::new();
     loop {
@@ -521,7 +704,7 @@ pub fn parse_dst_player(d: &[u8]) -> Result<TreeDoc, String> {
     let (text, tail) = dst_player_text(d).ok_or("not a Don't Starve Together player file")?;
     let mut doc_parts = {
         let s = text.as_bytes();
-        let mut p = P { s, i: 6, spans: vec![], editable: HashMap::new(), depth: 0 };
+        let mut p = P { s, i: 6, spans: vec![], editable: HashMap::new(), depth: 0, places: None, amount: None };
         p.ws();
         let root = p.table("")?;
         p.ws();
@@ -655,6 +838,29 @@ mod tests {
         let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
         assert!(out.contains(r#"["dollars"]=9999"#) && out.contains(r#""Blue\nDeck""#));
         assert_eq!(parse(&out).unwrap().view, doc.view);
+    }
+
+    #[test]
+    fn balatro_with_a_big_number_mod() {
+        let t = r#"if not OmegaMeta then return {["GAME"]={["won"]=true,},} end return {["GAME"]={["dollars"]=to_big({[1] = 25, },1),["chips"]=to_big({[1] = 4000, [2] = 0, },1),["best"]=to_big({[1] = 12.5, [2] = 3, },1),["debt"]=to_big({[1] = 7, },-1),},["cardAreas"]={["deck"]={["cards"]={[1]={["save_fields"]={["center"]="c_base",},["ability"]={["mult"]=to_big({[1] = 2, },1),},},},},},}"#;
+        let mut doc = parse(t).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), t.as_bytes());
+        assert_eq!(doc.view.pointer("/GAME/dollars").unwrap(), 25);
+        for p in ["/GAME/best", "/GAME/best/1", "/GAME/debt"] {
+            assert!(doc.view.pointer(p).is_some() && !doc.editable.contains_key(p));
+        }
+        doc.set("/GAME/dollars", Value::from(99)).unwrap();
+        assert!(doc.set("/GAME/chips", Value::from(-1)).is_err());
+        assert_eq!(String::from_utf8(doc.to_bytes().unwrap()).unwrap(), t.replace("25", "99"));
+        // The amount stays inside `to_big` when a card gains an entry too.
+        let mut card = doc.view.pointer("/cardAreas/deck/cards/1").unwrap().clone();
+        card["seal"] = "Red".into();
+        card["ability"]["mult"] = 3.into();
+        doc.set("/cardAreas/deck/cards/1", card).unwrap();
+        let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
+        assert!(out.contains("to_big({[1] = 99, },1)") && out.contains(r#"["mult"]=to_big({[1] = 3, },1)"#) && out.contains(r#"["seal"]="Red""#));
+        assert!(doc.agrees_with(&parse(&out).unwrap()));
+        assert!(parse(r#"return {a=to_big({[1]={}},1)}"#).is_err());
     }
 
     #[test]
