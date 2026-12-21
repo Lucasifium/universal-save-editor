@@ -4641,9 +4641,6 @@ Chapter
 Chapters
 = 章节
 
-Chapters 2–4: the inventory's place in the file isn't mapped yet; every line is under Other lines (Advanced).
-= 第2–4章：物品栏在文件中的位置尚未确定；所有行都在“其他行（高级）”中。
-
 Chapters unlocked
 = 已解锁章节
 
@@ -6359,9 +6356,6 @@ Gambling
 
 Game clock
 = 游戏时钟
-
-Game item numbers; 0 is an empty slot.
-= 游戏道具编号;0 表示空槽位。
 
 Game mode
 = 游戏模式
@@ -13104,9 +13098,6 @@ Chain
 
 Chapter 1
 = 第1章
-
-Chapter 2, 3 or 4
-= 第2、3或4章
 
 Character & ship
 = 角色与船
@@ -27355,9 +27346,6 @@ Game screen: CP (money) and its limit, PP, garage size and the race records. Che
 Game screen: Candles of Hope (profile), Relics, torch and inventory (run.json), heroes' HP and stress (actors.json). Checked on saves made before the Kingdoms update; Kingdoms' own files aren't covered
 = 游戏界面：Candles of Hope（个人资料）、Relics、火把和物品栏（run.json）、英雄的 HP 和压力（actors.json）。已在 Kingdoms 更新之前生成的存档上检查；不涵盖 Kingdoms 自身的文件
 
-Game screen: Chapter 1 fully (party, inventory as item numbers, Light World); Chapters 2–4: dark dollars and the party's stats and equipment. Every line of the file can be edited.
-= 游戏界面：第 1 章完整支持（队伍、以物品编号显示的物品栏、Light World）；第 2 至 4 章：dark dollars 以及队伍的属性和装备。文件的每一行都可以编辑。
-
 Game screen: Chris or Jill, health, poison, ink ribbons used, the eight inventory slots and all 48 item box slots with item and quantity (Director's Cut saves too). Checked on public saves
 = 游戏界面：Chris 或 Jill、生命值、中毒状态、已使用的墨带数、八个物品栏位以及全部 48 个物品箱栏位的物品和数量（Director's Cut 存档同样支持）。已在公开存档上检查
 
@@ -28645,8 +28633,8 @@ data000.sav (and the other slots)
 file0 (file9 is a copy; undertale.ini is the load menu)
 = file0（file9 是副本；undertale.ini 是读取菜单）
 
-filech1_0 … filech4_2 (chapter and slot; dr.ini is the load menu)
-= filech1_0 … filech4_2（章节和存档位；dr.ini 是读取菜单）
+filech1_0 … filech5_2 (chapter and slot; dr.ini is the load menu)
+= filech1_0 … filech5_2（章节和存档位；dr.ini 是读取菜单）
 
 game (no extension)
 = game（无扩展名）
@@ -40640,3 +40628,24 @@ Winter-Lantern Fly
 
 Yellow Fulgurbloom
 = Yellow Fulgurbloom
+
+Chapter 2 or later
+= 第2章及以后
+
+Changing key items can stop the story from moving on.
+= 更改关键道具可能导致剧情无法推进。
+
+Changing a Weapon or Armor box keeps the old gear bonus. Equip from the inventory in the game to get the new one.
+= 修改武器或防具栏后，装备加成仍是旧的。请在游戏里从物品栏装备，才能获得新的加成。
+
+Pick things that exist in the chapter you are playing.
+= 请选择当前章节里存在的东西。
+
+Storage holds 24 items in Chapters 2 and 3, 36 in Chapter 4 and 48 in Chapter 5.
+= 仓库在第2、3章可放24件，第4章36件，第5章48件。
+
+Phone numbers
+= 电话号码
+
+Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
+= 游戏界面：第1至5章的队伍属性、装备和法术，暗世界道具、关键道具、武器、防具和仓库均按名称显示，另有暗元与光世界。文件的每一行都可以编辑。
