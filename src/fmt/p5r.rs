@@ -171,7 +171,7 @@ use super::fields::{Builder, Checksum, Kind};
 use super::p5r_forms::FORMS;
 use super::p5r_items::ITEMS;
 use super::p5r_tables::{OTHER_SKILLS, PERSONAS, SKILLS, TRAITS};
-use super::persona::{self, by_id, NONE, STATS};
+use super::persona::{self, by_id, Kinds, MAX_EXP};
 use crate::tree::TreeDoc;
 
 pub const DATA_LEN: usize = 0x30720;
@@ -183,8 +183,6 @@ const MONEY: usize = 0x35C0;
 const COMPENDIUM: usize = 0x4270;
 const PERSONA: usize = 0x30;
 const STOCK: usize = 12;
-/// The most experience a value can be set to (level 99 starts below 1.8 million).
-const MAX_EXP: i64 = 9_999_999;
 /// The load screen's data and where its text starts.
 const SCREEN_LEN: usize = 0x190;
 const SCREEN_TEXT: usize = 0x90;
@@ -255,22 +253,6 @@ fn item_name(id: u16) -> Option<&'static str> {
 
 const NAMES: [&str; 10] = ["Joker", "Ryuji", "Morgana", "Ann", "Yusuke", "Makoto", "Haru", "Futaba", "Akechi", "Kasumi"];
 
-/// The choices for a Persona, trait or skill field, sorted by name; the current value is
-/// always one of them (a skill only some characters use by its name, any other id missing from
-/// the table as "#id"), and "None" is id 0.
-fn options(table: &[(u16, &str)], more: &[(u16, &str)], none: bool, cur: u16) -> Vec<(String, u64)> {
-    let mut v: Vec<(String, u64)> = table.iter().map(|&(i, n)| (n.to_string(), u64::from(i))).collect();
-    v.sort_by_key(|a| a.0.to_lowercase());
-    if none {
-        v.insert(0, (NONE.to_string(), 0));
-    }
-    if !v.iter().any(|(_, i)| *i == u64::from(cur)) {
-        let name = more.iter().find(|e| e.0 == cur).map_or_else(|| format!("#{cur}"), |e| e.1.to_string());
-        v.insert(0, (name, u64::from(cur)));
-    }
-    v
-}
-
 fn id(d: &[u8], c: usize) -> usize {
     u32_at(d, TABLE + REC * c + 0x10)
 }
@@ -294,18 +276,21 @@ fn party_exp(level: i64) -> i64 {
     if level < 2 { 0 } else { level * level * level * 7 / 5 + 10 }
 }
 
-/// Flags for the Personas that were added: a slot in use, and a compendium entry's data.
-fn settle(d: &mut Vec<u8>) {
+/// Completes the Personas that were added (`touched`: where values were written): a slot is
+/// marked as in use, and a new compendium entry gets its data.
+fn settle(d: &mut Vec<u8>, touched: &[usize]) {
+    let touched: std::collections::HashSet<usize> = touched.iter().copied().collect();
     for base in [0, ITEM_COPY] {
         for slot in 0..STOCK {
             let at = base + TABLE + 0x4C + PERSONA * slot;
-            if d.get(at + 2..at + 4).is_some_and(|id| id != [0, 0]) {
+            if touched.contains(&(at + 2)) && d[at + 2..at + 4] != [0, 0] {
                 d[at] |= 1;
             }
         }
         for f in FORMS {
             let at = base + COMPENDIUM + PERSONA * (usize::from(f.id) - 1);
-            if let Some(rec) = d.get_mut(at..at + PERSONA).filter(|r| r[0] & 1 == 1 && r[2..4] == [0, 0]) {
+            let rec = &mut d[at..at + PERSONA];
+            if touched.contains(&at) && rec[0] & 1 == 1 && rec[2..4] == [0, 0] {
                 persona::write_form(rec, f, persona_exp);
             }
         }
@@ -342,39 +327,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             // The second copy can hold another Persona here: written only when it's the same.
             let same = d.get(twin + p..twin + p + PERSONA) == d.get(r + p..r + p + PERSONA);
             let label = if c == 0 { format!("Persona {:02}", slot + 1) } else { "Persona".to_string() };
-            let mut g = |k: &str, o: usize, kind: Kind, lo: i64, hi: i64| {
-                b.ranged(&[who, &label, k], r + p + o, kind, lo, hi);
-                if same {
-                    b.mirror(&[who, &label, k], twin + p + o);
-                }
-            };
-            g("Level", 4, Kind::U8, 1, 99);
-            g("Experience", 8, Kind::I32, 0, MAX_EXP);
-            for (i, s) in STATS.into_iter().enumerate() {
-                g(s, 0x1C + i, Kind::U8, 1, 99);
-            }
-            // Names: the Persona (id +2), its trait (+6) and eight skills (+0x0C).
-            let mut pk = |k: &str, o: usize, table: &[(u16, &str)], none: bool| {
-                let cur = u16::from_le_bytes([d[r + p + o], d[r + p + o + 1]]);
-                let list = options(table, if k.starts_with("Skill") { OTHER_SKILLS } else { &[] }, none, cur);
-                if b.pick(&[who, &label, k], r + p + o, Kind::U16, &list).is_some() && same {
-                    b.mirror(&[who, &label, k], twin + p + o);
-                }
-            };
+            let mut list: Vec<(u16, &str)> = vec![];
             if c == 0 {
                 // Any Persona of the compendium, or the one that's there.
-                let mut list: Vec<(u16, &str)> = FORMS.iter().map(|f| (f.id, f.name)).collect();
-                if let (None, Some(&own)) = (by_id(FORMS, pid), PERSONAS.iter().find(|e| e.0 == pid)) {
-                    list.push(own);
-                }
-                pk("Persona", 2, &list, pid == 0);
-            } else {
-                pk("Persona", 2, PERSONAS, false);
+                list.extend(FORMS.iter().map(|f| (f.id, f.name)));
+                list.extend(PERSONAS.iter().filter(|e| e.0 == pid && by_id(FORMS, pid).is_none()));
             }
-            pk("Trait", 6, TRAITS, true);
-            for i in 0..8 {
-                pk(&format!("Skill {}", i + 1), 0x0C + 2 * i, SKILLS, true);
-            }
+            let kinds = Kinds { personas: if c == 0 { &list } else { PERSONAS }, traits: TRAITS, skills: SKILLS, more_skills: OTHER_SKILLS };
+            persona::record(&mut b, &[who, &label], r + p, same.then_some(twin + p), &kinds);
         }
     }
     for f in FORMS {
@@ -453,7 +413,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
-    let mut doc = b.finish("Persona 5 Royal save", Checksum::Custom(settle)).with_note(crate::i18n::tx("Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief."));
+    let mut doc = b.finish("Persona 5 Royal save", Checksum::Touched(settle)).with_note(crate::i18n::tx("Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief."));
     let mut levels: Vec<(String, persona::Curve)> = vec![("/Joker".into(), party_exp)];
     levels.extend(NAMES[1..].iter().map(|n| (format!("/{n}/Persona"), party_exp as persona::Curve)));
     persona::link(
@@ -466,14 +426,16 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             levels,
             skills: persona::names(SKILLS),
             traits: persona::names(TRAITS),
+            original: Default::default(),
         },
     );
     Ok(doc)
 }
 
 #[cfg(test)]
-mod tests {
+pub mod tests {
     use super::*;
+    use crate::fmt::persona::NONE;
 
     #[test]
     fn crc_check_value() {
@@ -524,7 +486,9 @@ mod tests {
         assert_eq!(get(&doc, "Skill 3"), Some("None".into()));
         assert_eq!(get(&doc, "Skill 8"), Some("Analysis (#442)".into()), "a navigator's skill has a name but isn't offered");
         assert!(doc.choices("/Joker/Persona 01/Skill 1").is_some_and(|c| !c.contains(&"Analysis (#442)".to_string())));
-        assert!(doc.set("/Joker/Persona 01/Skill 3", "Pulinpa".into()).is_err(), "one of each skill");
+        doc.set("/Joker/Persona 01/Skill 3", "Pulinpa".into()).unwrap();
+        assert_eq!(get(&doc, "Skill 1"), Some("None".into()), "a skill is known once");
+        doc.set("/Joker/Persona 01/Skill 1", "Pulinpa".into()).unwrap();
         doc.set("/Joker/Persona 01/Skill 3", "Agi".into()).unwrap();
         let out = doc.to_bytes().unwrap();
         for base in [slot, slot - TABLE + COPY] {
@@ -542,7 +506,7 @@ mod tests {
         }
     }
 
-    fn blank() -> Vec<u8> {
+    pub fn blank() -> Vec<u8> {
         let mut d = vec![0u8; DATA_LEN];
         for c in 0..10 {
             for base in [TABLE, COPY] {
@@ -586,6 +550,33 @@ mod tests {
             doc.set(k, v).unwrap();
         }
         assert_eq!(doc.to_bytes().unwrap(), d);
+    }
+
+    /// Reverting puts back the file's own Persona, in whatever order the values come.
+    #[test]
+    fn a_carried_persona_comes_back_as_it_was() {
+        let mut d = blank();
+        let at = TABLE + 0x4C;
+        persona::write_form(&mut d[at..at + PERSONA], by_id(FORMS, 5).unwrap(), persona_exp);
+        d[at] = 1;
+        (d[at + 4], d[at + 8], d[at + 0x20]) = (20, 77, 50);
+        let mut doc = parse(&d).unwrap();
+        let (was, values) = (doc.view.clone(), doc.view["Joker"]["Persona 01"].clone());
+        doc.set("/Joker/Persona 01/Persona", "Metatron".into()).unwrap();
+        assert_eq!(doc.view["Joker"]["Persona 01"]["Luck"], 42);
+        doc.set("/Compendium/Metatron", false.into()).unwrap();
+        for back in [false, true] {
+            let mut keys: Vec<_> = values.as_object().unwrap().iter().collect();
+            if back {
+                keys.reverse();
+            }
+            let mut doc = doc.clone();
+            for (k, v) in keys {
+                doc.set(&format!("/Joker/Persona 01/{k}"), v.clone()).unwrap();
+            }
+            assert_eq!(doc.view, was);
+            assert_eq!(doc.to_bytes().unwrap(), d);
+        }
     }
 
     #[test]

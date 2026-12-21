@@ -2,6 +2,7 @@
 //! (Persona 5 Royal), eight skills and five stats, and a new one starts from the game's own
 //! starting form. These rules keep the values that belong together in step while editing.
 
+use super::fields::{Builder, Kind};
 use crate::tree::{esc, Rules, TreeDoc};
 use serde_json::Value;
 use std::collections::HashMap;
@@ -46,11 +47,18 @@ pub struct Links {
     pub levels: Vec<(String, Curve)>,
     pub skills: HashMap<u16, String>,
     pub traits: HashMap<u16, String>,
+    /// The values the file holds for each of `slots` and `levels`, by pointer (`link` fills it).
+    pub original: HashMap<String, Value>,
 }
 
 impl Links {
     fn text<'v>(view: &'v Value, ptr: &str) -> Option<&'v str> {
         view.pointer(ptr).and_then(Value::as_str)
+    }
+
+    /// Is the value at `ptr` the one the file holds?
+    fn as_read(&self, ptr: &str, view: &Value) -> bool {
+        self.original.get(ptr).is_some() && self.original.get(ptr) == view.pointer(ptr)
     }
 
     /// The values of `slot` when it holds `name` as it starts out (`None`: an empty slot).
@@ -84,7 +92,16 @@ impl Rules for Links {
         let Some((base, key)) = ptr.rsplit_once('/') else { return vec![] };
         let slot = self.slots.iter().any(|s| s == base);
         match key {
+            // Putting the file's own Persona back brings back the one in the file, not a new one.
+            "Persona" if slot && self.as_read(ptr, view) => {
+                let of_slot = format!("{base}/");
+                self.original.iter().filter(|(p, _)| p.starts_with(&of_slot) && *p != ptr).map(|(p, v)| (p.clone(), v.clone())).collect()
+            }
             "Persona" if slot => Self::text(view, ptr).map_or(vec![], |name| self.start(base, name)),
+            "Level" if self.as_read(ptr, view) && (!slot || self.as_read(&format!("{base}/Persona"), view)) => {
+                let exp = format!("{base}/{}", self.exp_key);
+                self.original.get(&exp).map_or(vec![], |v| vec![(exp.clone(), v.clone())])
+            }
             "Level" => {
                 let curve = if slot { Some(self.curve) } else { self.levels.iter().find(|l| l.0 == base).map(|l| l.1) };
                 match (curve, view.pointer(ptr).and_then(Value::as_i64)) {
@@ -92,6 +109,15 @@ impl Rules for Links {
                     _ => vec![],
                 }
             }
+            // A skill is known once: picking it here moves it.
+            k if k.starts_with("Skill ") => match Self::text(view, ptr) {
+                Some(name) if name != NONE => (1..=8)
+                    .map(|i| format!("{base}/Skill {i}"))
+                    .filter(|p| p != ptr && Self::text(view, p) == Some(name))
+                    .map(|p| (p, NONE.into()))
+                    .collect(),
+                _ => vec![],
+            },
             _ => vec![],
         }
     }
@@ -101,7 +127,7 @@ impl Rules for Links {
         let slot = self.slots.iter().any(|s| s == base);
         let name = v.as_str().filter(|n| *n != NONE);
         if slot && key == "Persona" {
-            if name.is_some() && self.slots.iter().any(|s| s != base && Self::text(view, &format!("{s}/Persona")) == name) {
+            if name.is_some() && self.original.get(ptr) != Some(v) && self.slots.iter().any(|s| s != base && Self::text(view, &format!("{s}/Persona")) == name) {
                 return Err("This Persona is already in another slot".into());
             }
             return Ok(());
@@ -109,10 +135,74 @@ impl Rules for Links {
         if slot && Self::text(view, &format!("{base}/Persona")) == Some(NONE) {
             return Err("Pick a Persona for this slot first".into());
         }
-        if key.starts_with("Skill ") && name.is_some() && (1..=8).any(|i| format!("Skill {i}") != key && Self::text(view, &format!("{base}/Skill {i}")) == name) {
-            return Err("This Persona already knows that skill".into());
-        }
         Ok(())
+    }
+}
+
+/// The most experience a value can be set to (level 99 starts below 1.8 million).
+pub const MAX_EXP: i64 = 9_999_999;
+
+/// What can go in a Persona record, as (id, name) tables.
+pub struct Kinds<'a> {
+    /// The Personas to choose from; empty: the Persona isn't shown here.
+    pub personas: &'a [(u16, &'a str)],
+    /// Empty in the games without traits.
+    pub traits: &'a [(u16, &'a str)],
+    pub skills: &'a [(u16, &'a str)],
+    /// Skills that aren't offered but have a name.
+    pub more_skills: &'a [(u16, &'a str)],
+}
+
+/// The choices for a Persona, trait or skill field, sorted by name; the current value is
+/// always one of them (a skill only some characters use by its name, any other id missing from
+/// the table as "#id"), and "None" is id 0.
+fn options(table: &[(u16, &str)], more: &[(u16, &str)], none: bool, cur: u16) -> Vec<(String, u64)> {
+    let mut v: Vec<(String, u64)> = table.iter().map(|&(i, n)| (n.to_string(), u64::from(i))).collect();
+    v.sort_by_key(|a| a.0.to_lowercase());
+    if none {
+        v.insert(0, (NONE.to_string(), 0));
+    }
+    if !v.iter().any(|(_, i)| *i == u64::from(cur)) {
+        let name = more.iter().find(|e| e.0 == cur).map_or_else(|| format!("#{cur}"), |e| e.1.to_string());
+        v.insert(0, (name, u64::from(cur)));
+    }
+    v
+}
+
+/// Shows the 48-byte Persona record at `at` under `path`, writing to the copy at `twin` too:
+/// flags +0, Persona +2, level +4, trait +6, experience +8, eight skills from +0x0C and five
+/// stats from +0x1C. The Persona comes first, as setting it sets the rest.
+pub fn record(b: &mut Builder, path: &[&str], at: usize, twin: Option<usize>, kinds: &Kinds) {
+    let d = b.d;
+    let id = |o: usize| u16::from_le_bytes([d[at + o], d[at + o + 1]]);
+    let mut pick = |k: &str, o: usize, table: &[(u16, &str)], more: &[(u16, &str)], none: bool| {
+        let path = [path, &[k]].concat();
+        if b.pick(&path, at + o, Kind::U16, &options(table, more, none, id(o))).is_some() {
+            if let Some(t) = twin {
+                b.mirror(&path, t + o);
+            }
+        }
+    };
+    if !kinds.personas.is_empty() {
+        pick("Persona", 2, kinds.personas, &[], id(2) == 0);
+    }
+    if !kinds.traits.is_empty() {
+        pick("Trait", 6, kinds.traits, &[], true);
+    }
+    for i in 0..8 {
+        pick(&format!("Skill {}", i + 1), 0x0C + 2 * i, kinds.skills, kinds.more_skills, true);
+    }
+    let mut number = |k: &str, o: usize, kind: Kind, lo: i64, hi: i64| {
+        let path = [path, &[k]].concat();
+        b.ranged(&path, at + o, kind, lo, hi);
+        if let Some(t) = twin {
+            b.mirror(&path, t + o);
+        }
+    };
+    number("Level", 4, Kind::U8, 1, 99);
+    number("Experience", 8, Kind::I32, 0, MAX_EXP);
+    for (i, s) in STATS.into_iter().enumerate() {
+        number(s, 0x1C + i, Kind::U8, 1, 99);
     }
 }
 
@@ -121,7 +211,12 @@ pub fn names(table: &[(u16, &str)]) -> HashMap<u16, String> {
     table.iter().map(|&(i, n)| (i, n.to_string())).collect()
 }
 
-pub fn link(doc: &mut TreeDoc, links: Links) {
+pub fn link(doc: &mut TreeDoc, mut links: Links) {
+    for base in links.slots.iter().chain(links.levels.iter().map(|l| &l.0)) {
+        if let Some(Value::Object(m)) = doc.view.pointer(base) {
+            links.original.extend(m.iter().filter(|(_, v)| !v.is_object()).map(|(k, v)| (format!("{base}/{}", esc(k)), v.clone())));
+        }
+    }
     doc.rule(Arc::new(links));
 }
 

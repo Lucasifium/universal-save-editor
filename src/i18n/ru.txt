@@ -780,6 +780,39 @@ Setting a level also sets the experience it starts at. Stats stay as they are.
 Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium
 = Экран игры: деньги, социальные качества, ранги конфидантов и количество каждого предмета по названию, а также HP, SP, уровень, опыт, характеристики, черта и навыки Персон Джокера и каждого члена команды. Добавляйте Персон в пустые ячейки Джокера и записывайте любую в компендиум
 
+Game screen: yen, difficulty, every item by name, the Personas you carry and the compendium, each party member's level, stats and skills, the three social stats and every Social Link rank. Also opens Episode Aigis saves
+= Экран игры: иены, сложность, каждый предмет по названию, ваши Персоны и компендиум, уровень, характеристики и навыки каждого члена отряда, три социальных параметра и ранг каждой Social Link. Открывает и сохранения Episode Aigis
+
+Yen, difficulty, items, Personas and the compendium, party levels, stats and skills, social stats and Social Link ranks.
+= Иены, сложность, предметы, Персоны и компендиум, уровни, характеристики и навыки отряда, социальные параметры и ранги Social Link.
+
+Level and stats
+= Уровень и характеристики
+
+Personas and skills
+= Персоны и навыки
+
+Social Links and stats
+= Social Links и параметры
+
+Event items
+= Предметы событий
+
+Merciless
+= Беспощадно
+
+Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills. DLC Personas are listed once the save has them.
+= Выберите Персону для любой ячейки, даже пустой, и она появится в начальном виде со своим уровнем, характеристиками и навыками. Персоны из DLC есть в списке, если они уже есть в сохранении.
+
+Points in each stat. The top rank needs 230 in Academics, 100 in Charm and 80 in Courage.
+= Очки каждого параметра. Для высшего ранга нужно 230 учёбы, 100 обаяния и 80 смелости.
+
+Only the links you have started are listed. Raising a rank skips its scenes.
+= Показаны только начатые связи. При повышении ранга его сцены пропускаются.
+
+How many of each item you carry, up to 99. Costumes are 0 or 1. Event items are shown, not changed.
+= Сколько у вас каждого предмета, до 99. Костюмы — 0 или 1. Предметы событий только показаны.
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
@@ -12684,9 +12717,6 @@ Aeonian Butterfly
 Aeons
 = Эоны
 
-Aigis
-= Aigis
-
 Aim
 = Меткость
 
@@ -12695,9 +12725,6 @@ Air experience
 
 Akechi
 = Akechi
-
-Akihiko
-= Akihiko
 
 Albinauric Bloodclot
 = Albinauric Bloodclot
@@ -13680,9 +13707,6 @@ Fusion
 Futaba
 = Futaba
 
-Fuuka
-= Fuuka
-
 GREED
 = ЖАДНОСТЬ
 
@@ -14045,17 +14069,11 @@ Joni's Blessing
 Junk
 = Хлам
 
-Junpei
-= Junpei
-
 KILLS
 = УБИЙСТВА
 
 Kasumi
 = Kasumi
-
-Ken
-= Ken
 
 Kenshi save
 = Сохранение Kenshi
@@ -14098,9 +14116,6 @@ Known recipes
 
 Knuts
 = Кнуты
-
-Koromaru
-= Koromaru
 
 Kratos
 = Kratos
@@ -14341,9 +14356,6 @@ Miquella's Lily
 
 Miranda Powder
 = Miranda Powder
-
-Mitsuru
-= Mitsuru
 
 Mobility
 = Мобильность
@@ -14905,9 +14917,6 @@ Shell Shards
 
 Shepard
 = Shepard
-
-Shinjiro
-= Shinjiro
 
 Ship speed
 = Скорость корабля
@@ -15589,9 +15598,6 @@ Yggdrasil's Dew
 
 Your squad
 = Ваш отряд
-
-Yukari
-= Yukari
 
 Yuna
 = Yuna
@@ -28314,9 +28320,6 @@ Game screen: which campaign missions are marked complete. Checked on a public sa
 Game screen: wrenches, wrenches spent, difficulty, class, player level and the run statistics. Plain Unreal GVAS; checked on a public save
 = Экран игры: гаечные ключи, потраченные гаечные ключи, сложность, класс, уровень игрока и статистика забегов. Обычный Unreal GVAS; проверено на публичном сохранении
 
-Game screen: yen, each party member's level, experience, HP and SP, the three social stats and every Social Link rank. Opens Steam saves (decrypted and re-encrypted for you). Checked on public sample saves
-= Экран игры: иены, уровень, опыт, HP и SP каждого члена отряда, три социальных параметра и ранг каждой Social Link. Открывает сохранения Steam (расшифровываются и шифруются снова за вас). Проверено на публичных образцах сохранений
-
 Game screen: your PMC's level, experience, skills, trader standing, health and the roubles, dollars and euros stacks in the stash. The profile is a plain JSON file. Checked on a public profile
 = Экран игры: уровень, опыт, навыки, репутация у торговцев и здоровье вашей ЧВК, а также стопки рублей, долларов и евро в тайнике. Профиль — обычный файл JSON. Проверено на публичном профиле
 
@@ -29774,9 +29777,6 @@ YAML: saving rewrites the file, so comments and custom formatting are not kept.
 
 Yen, level, experience, social stats, the Persona slots in use and every item count. The matching .BINslot file's checksum is updated when you save. Key items are left out (the game needs a flag as well).
 = Иены, уровень, опыт, социальные характеристики, используемые слоты Персон и количество каждого предмета. Контрольная сумма соответствующего файла .BINslot обновляется при сохранении. Ключевые предметы не включены (игре нужен ещё и флаг).
-
-Yen, party HP, SP, level and experience, social stats and Social Link ranks. A value the game left at zero has no record in the file and is not listed.
-= Иены, HP и SP отряда, уровень и опыт, социальные характеристики и ранги Social Link. Значение, которое игра оставила нулевым, не имеет записи в файле и не перечисляется.
 
 pifo.ifo: the player as this auto-save keeps it (the game loads the player from here).
 = pifo.ifo: игрок в том виде, в каком его хранит это автосохранение (игра загружает игрока отсюда).

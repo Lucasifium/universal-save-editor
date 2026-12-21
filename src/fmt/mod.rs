@@ -257,6 +257,8 @@ pub mod redpkg;
 mod cyberpunk_names;
 pub mod kenshi;
 pub mod p3r;
+mod p3r_forms;
+mod p3r_tables;
 pub mod p4g;
 mod p4g_tables;
 pub mod ao;

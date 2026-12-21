@@ -780,6 +780,39 @@ Setting a level also sets the experience it starts at. Stats stay as they are.
 Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium
 = Ekran gry: pieniądze, cechy społeczne, rangi powierników i liczba każdego przedmiotu według nazwy oraz PŻ, PU, poziom, doświadczenie, statystyki, cecha i umiejętności Person Jokera i każdego członka drużyny. Dodawaj Persony do pustych miejsc Jokera i rejestruj dowolne w kompendium
 
+Game screen: yen, difficulty, every item by name, the Personas you carry and the compendium, each party member's level, stats and skills, the three social stats and every Social Link rank. Also opens Episode Aigis saves
+= Ekran gry: jeny, poziom trudności, każdy przedmiot według nazwy, noszone Persony i kompendium, poziom, statystyki i umiejętności każdego członka drużyny, trzy statystyki społeczne i ranga każdej więzi społecznej. Otwiera też zapisy Episode Aigis
+
+Yen, difficulty, items, Personas and the compendium, party levels, stats and skills, social stats and Social Link ranks.
+= Jeny, poziom trudności, przedmioty, Persony i kompendium, poziomy, statystyki i umiejętności drużyny, statystyki społeczne i rangi więzi społecznych.
+
+Level and stats
+= Poziom i statystyki
+
+Personas and skills
+= Persony i umiejętności
+
+Social Links and stats
+= Więzi i statystyki społeczne
+
+Event items
+= Przedmioty wydarzeń
+
+Merciless
+= Bezlitosny
+
+Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills. DLC Personas are listed once the save has them.
+= Wybierz Personę do dowolnego miejsca, także pustego, a pojawi się w początkowej postaci, z własnym poziomem, statystykami i umiejętnościami. Persony z DLC są na liście, gdy zapis już je ma.
+
+Points in each stat. The top rank needs 230 in Academics, 100 in Charm and 80 in Courage.
+= Punkty każdej statystyki. Najwyższa ranga wymaga 230 w wiedzy akademickiej, 100 w uroku i 80 w męstwie.
+
+Only the links you have started are listed. Raising a rank skips its scenes.
+= Na liście są tylko rozpoczęte więzi. Podniesienie rangi pomija jej sceny.
+
+How many of each item you carry, up to 99. Costumes are 0 or 1. Event items are shown, not changed.
+= Ile masz każdego przedmiotu, do 99. Stroje mają 0 lub 1. Przedmioty wydarzeń są tylko pokazywane.
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
@@ -12684,9 +12717,6 @@ Aeonian Butterfly
 Aeons
 = Eony
 
-Aigis
-= Aigis
-
 Aim
 = Celność
 
@@ -12695,9 +12725,6 @@ Air experience
 
 Akechi
 = Akechi
-
-Akihiko
-= Akihiko
 
 Albinauric Bloodclot
 = Albinauric Bloodclot
@@ -13680,9 +13707,6 @@ Fusion
 Futaba
 = Futaba
 
-Fuuka
-= Fuuka
-
 GREED
 = CHCIWOŚĆ
 
@@ -14045,17 +14069,11 @@ Joni's Blessing
 Junk
 = Śmieci
 
-Junpei
-= Junpei
-
 KILLS
 = ZABÓJSTWA
 
 Kasumi
 = Kasumi
-
-Ken
-= Ken
 
 Kenshi save
 = Zapis Kenshi
@@ -14098,9 +14116,6 @@ Known recipes
 
 Knuts
 = Knuts
-
-Koromaru
-= Koromaru
 
 Kratos
 = Kratos
@@ -14341,9 +14356,6 @@ Miquella's Lily
 
 Miranda Powder
 = Miranda Powder
-
-Mitsuru
-= Mitsuru
 
 Mobility
 = Mobilność
@@ -14905,9 +14917,6 @@ Shell Shards
 
 Shepard
 = Shepard
-
-Shinjiro
-= Shinjiro
 
 Ship speed
 = Prędkość statku
@@ -15589,9 +15598,6 @@ Yggdrasil's Dew
 
 Your squad
 = Twój oddział
-
-Yukari
-= Yukari
 
 Yuna
 = Yuna
@@ -28314,9 +28320,6 @@ Game screen: which campaign missions are marked complete. Checked on a public sa
 Game screen: wrenches, wrenches spent, difficulty, class, player level and the run statistics. Plain Unreal GVAS; checked on a public save
 = Ekran gry: klucze, wydane klucze, poziom trudności, klasa, poziom gracza i statystyki przejścia. Zwykły Unreal GVAS; sprawdzono na publicznym zapisie
 
-Game screen: yen, each party member's level, experience, HP and SP, the three social stats and every Social Link rank. Opens Steam saves (decrypted and re-encrypted for you). Checked on public sample saves
-= Ekran gry: jeny, poziom, doświadczenie, HP i SP każdego członka drużyny, trzy statystyki społeczne i ranga każdego Social Linka. Otwiera zapisy Steam (odszyfrowane i ponownie zaszyfrowane za Ciebie). Sprawdzono na publicznych przykładowych zapisach
-
 Game screen: your PMC's level, experience, skills, trader standing, health and the roubles, dollars and euros stacks in the stash. The profile is a plain JSON file. Checked on a public profile
 = Ekran gry: poziom, doświadczenie, umiejętności, pozycja u handlarzy i zdrowie Twojej PMC oraz stosy rubli, dolarów i euro w skrytce. Profil to zwykły plik JSON. Sprawdzono na publicznym profilu
 
@@ -29776,9 +29779,6 @@ YAML: saving rewrites the file, so comments and custom formatting are not kept.
 
 Yen, level, experience, social stats, the Persona slots in use and every item count. The matching .BINslot file's checksum is updated when you save. Key items are left out (the game needs a flag as well).
 = Jeny, poziom, doświadczenie, statystyki społeczne, używane sloty Person i ilość każdego przedmiotu. Suma kontrolna odpowiadającego pliku .BINslot jest aktualizowana przy zapisie. Przedmioty kluczowe są pominięte (gra potrzebuje też flagi).
-
-Yen, party HP, SP, level and experience, social stats and Social Link ranks. A value the game left at zero has no record in the file and is not listed.
-= Jeny, HP i SP drużyny, poziom i doświadczenie, statystyki społeczne i rangi Social Link. Wartość, którą gra pozostawiła na zero, nie ma rekordu w pliku i nie jest wymieniona.
 
 pifo.ifo: the player as this auto-save keeps it (the game loads the player from here).
 = pifo.ifo: gracz w takiej postaci, w jakiej trzyma go ten zapis automatyczny (gra wczytuje gracza stąd).

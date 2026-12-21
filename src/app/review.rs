@@ -424,6 +424,33 @@ pub(super) mod tests {
         assert!(app.dirty);
     }
 
+    /// Undo puts back exactly what a step changed, even when the format would work other values
+    /// out again from the restored one.
+    #[test]
+    fn undo_restores_linked_values_as_they_were() {
+        let mut head = vec![0u8; 0x40];
+        head[..4].copy_from_slice(b"DATA");
+        head[0x20] = 0x40;
+        let f = Fixture::new("undo-linked", &crate::fmt::p5r::pack(&head, &crate::fmt::p5r::tests::blank()));
+        let mut app = f.app();
+        let slot = "/Joker/Persona 01";
+        let mut states = vec![val(&app, "")];
+        for (k, v) in [("Persona", json!("Jack Frost")), ("Luck", json!(8)), ("Skill 1", json!("Agi")), ("Persona", json!("Pixie")), ("Level", json!(50))] {
+            app.apply_edit(format!("{slot}/{k}"), v, 0.0);
+            app.last_edit = None;
+            states.push(val(&app, ""));
+        }
+        assert!(states.windows(2).all(|w| w[0] != w[1]), "{}", app.status);
+        for want in states.iter().rev().skip(1) {
+            app.undo_redo(true);
+            assert_eq!(val(&app, ""), *want);
+        }
+        for want in &states[1..] {
+            app.undo_redo(false);
+            assert_eq!(val(&app, ""), *want);
+        }
+    }
+
     #[test]
     fn with_nothing_ticked_nothing_is_written() {
         let f = Fixture::new("review-none", br#"{"gold": 100, "level": 3}"#);

@@ -780,6 +780,39 @@ Setting a level also sets the experience it starts at. Stats stay as they are.
 Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium
 = ゲーム画面：所持金、パラメータ、コープのランク、すべてのアイテムの所持数、そしてジョーカーと仲間のペルソナの HP・SP・レベル・経験値・能力値・特性・スキル。ジョーカーの空き枠にペルソナを追加したり、好きなペルソナを全書に登録したりできます
 
+Game screen: yen, difficulty, every item by name, the Personas you carry and the compendium, each party member's level, stats and skills, the three social stats and every Social Link rank. Also opens Episode Aigis saves
+= ゲーム画面: 円、難易度、すべてのアイテム、所持ペルソナとペルソナ全書、パーティメンバーそれぞれのレベル・能力値・スキル、3 つの人間パラメータ、すべてのコミュのランク。Episode Aigis のセーブも開けます
+
+Yen, difficulty, items, Personas and the compendium, party levels, stats and skills, social stats and Social Link ranks.
+= 円、難易度、アイテム、ペルソナとペルソナ全書、仲間のレベル・能力値・スキル、人間パラメータ、コミュのランク。
+
+Level and stats
+= レベルと能力値
+
+Personas and skills
+= ペルソナとスキル
+
+Social Links and stats
+= コミュと人間パラメータ
+
+Event items
+= イベントアイテム
+
+Merciless
+= MANIAC
+
+Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills. DLC Personas are listed once the save has them.
+= どの枠（空きも可）でもペルソナを選ぶと、そのペルソナ本来のレベル・能力値・スキルで入ります。DLC のペルソナは、セーブが持っている場合だけ一覧に出ます。
+
+Points in each stat. The top rank needs 230 in Academics, 100 in Charm and 80 in Courage.
+= 各パラメータのポイント。最高ランクには学識 230、魅力 100、勇気 80 が必要です。
+
+Only the links you have started are listed. Raising a rank skips its scenes.
+= 始まっているコミュだけが表示されます。ランクを上げると、そのイベントは見られません。
+
+How many of each item you carry, up to 99. Costumes are 0 or 1. Event items are shown, not changed.
+= 各アイテムの所持数（最大 99）。コスチュームは 0 か 1 です。イベントアイテムは表示のみです。
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
@@ -12781,9 +12814,6 @@ Aeonian Butterfly
 Aeons
 = Aeons
 
-Aigis
-= アイギス
-
 Aim
 = エイム
 
@@ -12792,9 +12822,6 @@ Air experience
 
 Akechi
 = 明智
-
-Akihiko
-= 明彦
 
 Albinauric Bloodclot
 = Albinauric Bloodclot
@@ -13777,9 +13804,6 @@ Fusion
 Futaba
 = Futaba
 
-Fuuka
-= Fuuka
-
 GREED
 = 強欲
 
@@ -14134,17 +14158,11 @@ Joni's Blessing
 Junk
 = ガラクタ
 
-Junpei
-= Junpei
-
 KILLS
 = KILLS
 
 Kasumi
 = Kasumi
-
-Ken
-= Ken
 
 Kenshi save
 = Kenshi のセーブ
@@ -14187,9 +14205,6 @@ Known recipes
 
 Knuts
 = Knuts
-
-Koromaru
-= Koromaru
 
 Kratos
 = Kratos
@@ -14444,9 +14459,6 @@ Miquella's Lily
 
 Miranda Powder
 = Miranda Powder
-
-Mitsuru
-= Mitsuru
 
 Mobility
 = 機動力
@@ -15008,9 +15020,6 @@ Shell Shards
 
 Shepard
 = Shepard
-
-Shinjiro
-= Shinjiro
 
 Ship speed
 = 船の速度
@@ -15692,9 +15701,6 @@ Yggdrasil's Dew
 
 Your squad
 = あなたの分隊
-
-Yukari
-= Yukari
 
 Yuna
 = Yuna
@@ -28405,9 +28411,6 @@ Game screen: which campaign missions are marked complete. Checked on a public sa
 Game screen: wrenches, wrenches spent, difficulty, class, player level and the run statistics. Plain Unreal GVAS; checked on a public save
 = ゲーム画面: レンチ、使用済みのレンチ、難易度、クラス、プレイヤーレベル、ランの統計。プレーンな Unreal GVAS です。公開セーブで確認済みですが
 
-Game screen: yen, each party member's level, experience, HP and SP, the three social stats and every Social Link rank. Opens Steam saves (decrypted and re-encrypted for you). Checked on public sample saves
-= ゲーム画面: 円、各パーティメンバーのレベル、経験値、HP、SP、3 つの社会ステータス、すべてのソーシャルリンクのランク。Steam のセーブを開きます (自動で復号し、再び暗号化します)。公開サンプルのセーブで確認済みですが
-
 Game screen: your PMC's level, experience, skills, trader standing, health and the roubles, dollars and euros stacks in the stash. The profile is a plain JSON file. Checked on a public profile
 = ゲーム画面: PMC のレベル、経験値、スキル、トレーダーとの評価、体力、保管庫内のルーブル、ドル、ユーロのスタック。プロフィールはプレーンな JSON ファイルです。公開プロフィールで確認済みですが
 
@@ -29859,9 +29862,6 @@ YAML: saving rewrites the file, so comments and custom formatting are not kept.
 
 Yen, level, experience, social stats, the Persona slots in use and every item count. The matching .BINslot file's checksum is updated when you save. Key items are left out (the game needs a flag as well).
 = 円、レベル、経験値、社会ステータス、使用中のペルソナスロット、すべてのアイテム数。対応する .BINslot ファイルのチェックサムは保存時に更新されます。キーアイテムは除外されています（ゲームにはフラグも必要です）。
-
-Yen, party HP, SP, level and experience, social stats and Social Link ranks. A value the game left at zero has no record in the file and is not listed.
-= 円、パーティの HP、SP、レベル、経験値、社会ステータス、コープランク。ゲームがゼロのままにしている値はファイルにレコードがなく、一覧に表示されません。
 
 pifo.ifo: the player as this auto-save keeps it (the game loads the player from here).
 = pifo.ifo：このオートセーブが保持するプレイヤー（ゲームはここからプレイヤーを読み込みます）。

@@ -780,6 +780,39 @@ Setting a level also sets the experience it starts at. Stats stay as they are.
 Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium
 = 遊戲介面：金錢、社會能力、協力者等級、依名稱列出的每種物品數量，以及 Joker 和每位隊員的人格面具的 HP、SP、等級、經驗、屬性、特性與技能。可為 Joker 的空位新增人格面具，並將任意人格面具登錄到全書
 
+Game screen: yen, difficulty, every item by name, the Personas you carry and the compendium, each party member's level, stats and skills, the three social stats and every Social Link rank. Also opens Episode Aigis saves
+= 遊戲畫面：日圓、難度、依名稱列出的每種物品、攜帶的人格面具和人格面具全書、每位隊員的等級、屬性與技能、三項社交屬性以及每個 Social Link 等級。也能開啟 Episode Aigis 存檔
+
+Yen, difficulty, items, Personas and the compendium, party levels, stats and skills, social stats and Social Link ranks.
+= 日圓、難度、物品、人格面具和人格面具全書、隊伍的等級、屬性與技能、社交屬性以及 Social Link 等級。
+
+Level and stats
+= 等級與屬性
+
+Personas and skills
+= 人格面具與技能
+
+Social Links and stats
+= Social Link 與屬性
+
+Event items
+= 事件物品
+
+Merciless
+= 無情
+
+Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills. DLC Personas are listed once the save has them.
+= 為任一欄位（包括空位）選擇人格面具，它會以自身初始的等級、屬性與技能加入。DLC 人格面具只在存檔已擁有時列出。
+
+Points in each stat. The top rank needs 230 in Academics, 100 in Charm and 80 in Courage.
+= 各項屬性的點數。最高等級需要學力 230、魅力 100、勇氣 80。
+
+Only the links you have started are listed. Raising a rank skips its scenes.
+= 只列出已開始的 Social Link。提升等級會跳過相應劇情。
+
+How many of each item you carry, up to 99. Costumes are 0 or 1. Event items are shown, not changed.
+= 每種物品的攜帶數量，最多 99。服裝為 0 或 1。事件物品僅供檢視。
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
@@ -12751,9 +12784,6 @@ Aeonian Butterfly
 Aeons
 = Aeons
 
-Aigis
-= 埃癸斯
-
 Aim
 = 瞄準
 
@@ -12762,9 +12792,6 @@ Air experience
 
 Akechi
 = 明智
-
-Akihiko
-= 明彥
 
 Albinauric Bloodclot
 = Albinauric Bloodclot
@@ -13747,9 +13774,6 @@ Fusion
 Futaba
 = Futaba
 
-Fuuka
-= Fuuka
-
 GREED
 = 貪婪
 
@@ -14112,17 +14136,11 @@ Joni's Blessing
 Junk
 = 雜物
 
-Junpei
-= Junpei
-
 KILLS
 = KILLS
 
 Kasumi
 = Kasumi
-
-Ken
-= Ken
 
 Kenshi save
 = Kenshi 存檔
@@ -14165,9 +14183,6 @@ Known recipes
 
 Knuts
 = Knuts
-
-Koromaru
-= Koromaru
 
 Kratos
 = Kratos
@@ -14411,9 +14426,6 @@ Miquella's Lily
 
 Miranda Powder
 = Miranda Powder
-
-Mitsuru
-= Mitsuru
 
 Mobility
 = 機動性
@@ -14975,9 +14987,6 @@ Shell Shards
 
 Shepard
 = Shepard
-
-Shinjiro
-= Shinjiro
 
 Ship speed
 = 飛船速度
@@ -15659,9 +15668,6 @@ Yggdrasil's Dew
 
 Your squad
 = 你的小隊
-
-Yukari
-= Yukari
 
 Yuna
 = Yuna
@@ -28372,9 +28378,6 @@ Game screen: which campaign missions are marked complete. Checked on a public sa
 Game screen: wrenches, wrenches spent, difficulty, class, player level and the run statistics. Plain Unreal GVAS; checked on a public save
 = 遊戲畫面：wrenches、已花費的 wrenches、難度、職業、玩家等級和遊玩統計資料。純 Unreal GVAS；已在公開存檔上檢查
 
-Game screen: yen, each party member's level, experience, HP and SP, the three social stats and every Social Link rank. Opens Steam saves (decrypted and re-encrypted for you). Checked on public sample saves
-= 遊戲畫面：yen、每位隊伍成員的等級、經驗、HP 和 SP、三項社交屬性以及每個 Social Link 等級。可開啟 Steam 存檔（會為你解密並重新加密）。已在公開的樣本存檔上檢查
-
 Game screen: your PMC's level, experience, skills, trader standing, health and the roubles, dollars and euros stacks in the stash. The profile is a plain JSON file. Checked on a public profile
 = 遊戲畫面：你的 PMC 的等級、經驗、技能、商人聲望、生命值，以及藏匿處中盧布、美元和歐元的堆疊。個人資料是純 JSON 檔案。已在公開的個人資料上檢查
 
@@ -29826,9 +29829,6 @@ YAML: saving rewrites the file, so comments and custom formatting are not kept.
 
 Yen, level, experience, social stats, the Persona slots in use and every item count. The matching .BINslot file's checksum is updated when you save. Key items are left out (the game needs a flag as well).
 = 日元、等級、經驗、社交屬性、使用中的 Persona 欄位和每個物品的數量。儲存時會更新對應 .BINslot 檔案的總和檢查碼。關鍵物品不包含在內（遊戲還需要一個標記）。
-
-Yen, party HP, SP, level and experience, social stats and Social Link ranks. A value the game left at zero has no record in the file and is not listed.
-= 日元、隊伍 HP、SP、等級和經驗、社交屬性以及 Social Link 等級。遊戲保持為零的數值在檔案中沒有記錄，也不會列出。
 
 pifo.ifo: the player as this auto-save keeps it (the game loads the player from here).
 = pifo.ifo：此自動存檔儲存的玩家（遊戲從這裡載入玩家）。

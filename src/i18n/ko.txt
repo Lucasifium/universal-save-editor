@@ -780,6 +780,39 @@ Setting a level also sets the experience it starts at. Stats stay as they are.
 Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium
 = 게임 화면: 돈, 소셜 스탯, 협력자 랭크, 모든 아이템의 개수, 그리고 조커와 각 동료의 페르소나 HP, SP, 레벨, 경험치, 능력치, 특성, 스킬. 조커의 빈 슬롯에 페르소나를 추가하고 어떤 페르소나든 전서에 등록할 수 있습니다
 
+Game screen: yen, difficulty, every item by name, the Personas you carry and the compendium, each party member's level, stats and skills, the three social stats and every Social Link rank. Also opens Episode Aigis saves
+= 게임 화면: 엔, 난이도, 모든 아이템, 지닌 페르소나와 페르소나 전서, 각 파티원의 레벨, 능력치, 스킬, 세 가지 사회 능력치, 모든 Social Link 랭크. Episode Aigis 세이브도 열 수 있습니다
+
+Yen, difficulty, items, Personas and the compendium, party levels, stats and skills, social stats and Social Link ranks.
+= 엔, 난이도, 아이템, 페르소나와 페르소나 전서, 파티의 레벨, 능력치, 스킬, 사회 능력치, Social Link 랭크.
+
+Level and stats
+= 레벨과 능력치
+
+Personas and skills
+= 페르소나와 스킬
+
+Social Links and stats
+= Social Link와 능력치
+
+Event items
+= 이벤트 아이템
+
+Merciless
+= 무자비
+
+Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills. DLC Personas are listed once the save has them.
+= 어느 슬롯(빈 슬롯 포함)이든 페르소나를 고르면 고유의 레벨, 능력치, 스킬을 가진 처음 상태로 들어갑니다. DLC 페르소나는 세이브에 있을 때만 목록에 나옵니다.
+
+Points in each stat. The top rank needs 230 in Academics, 100 in Charm and 80 in Courage.
+= 각 능력치의 포인트입니다. 최고 랭크에는 학력 230, 매력 100, 용기 80이 필요합니다.
+
+Only the links you have started are listed. Raising a rank skips its scenes.
+= 시작한 링크만 표시됩니다. 랭크를 올리면 해당 장면은 건너뜁니다.
+
+How many of each item you carry, up to 99. Costumes are 0 or 1. Event items are shown, not changed.
+= 각 아이템의 소지 개수입니다(최대 99). 코스튬은 0 또는 1입니다. 이벤트 아이템은 표시만 됩니다.
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
@@ -12684,9 +12717,6 @@ Aeonian Butterfly
 Aeons
 = Aeons
 
-Aigis
-= Aigis
-
 Aim
 = 조준
 
@@ -12695,9 +12725,6 @@ Air experience
 
 Akechi
 = Akechi
-
-Akihiko
-= Akihiko
 
 Albinauric Bloodclot
 = Albinauric Bloodclot
@@ -13680,9 +13707,6 @@ Fusion
 Futaba
 = Futaba
 
-Fuuka
-= Fuuka
-
 GREED
 = 탐욕
 
@@ -14045,17 +14069,11 @@ Joni's Blessing
 Junk
 = 잡동사니
 
-Junpei
-= Junpei
-
 KILLS
 = 처치 수
 
 Kasumi
 = Kasumi
-
-Ken
-= Ken
 
 Kenshi save
 = Kenshi 세이브
@@ -14098,9 +14116,6 @@ Known recipes
 
 Knuts
 = 넛
-
-Koromaru
-= Koromaru
 
 Kratos
 = Kratos
@@ -14341,9 +14356,6 @@ Miquella's Lily
 
 Miranda Powder
 = Miranda Powder
-
-Mitsuru
-= Mitsuru
 
 Mobility
 = 기동성
@@ -14905,9 +14917,6 @@ Shell Shards
 
 Shepard
 = Shepard
-
-Shinjiro
-= Shinjiro
 
 Ship speed
 = 선박 속도
@@ -15589,9 +15598,6 @@ Yggdrasil's Dew
 
 Your squad
 = 우리 분대
-
-Yukari
-= Yukari
 
 Yuna
 = Yuna
@@ -28314,9 +28320,6 @@ Game screen: which campaign missions are marked complete. Checked on a public sa
 Game screen: wrenches, wrenches spent, difficulty, class, player level and the run statistics. Plain Unreal GVAS; checked on a public save
 = 게임 화면: 렌치, 사용한 렌치, 난이도, 클래스, 플레이어 레벨, 플레이 통계. 일반 Unreal GVAS이며, 공개 세이브로 확인했습니다
 
-Game screen: yen, each party member's level, experience, HP and SP, the three social stats and every Social Link rank. Opens Steam saves (decrypted and re-encrypted for you). Checked on public sample saves
-= 게임 화면: 엔, 각 파티원의 레벨, 경험치, HP, SP, 세 가지 사회 능력치, 모든 Social Link 랭크. Steam 세이브를 엽니다(자동으로 복호화하고 다시 암호화). 공개 샘플 세이브로 확인했으며
-
 Game screen: your PMC's level, experience, skills, trader standing, health and the roubles, dollars and euros stacks in the stash. The profile is a plain JSON file. Checked on a public profile
 = 게임 화면: PMC의 레벨, 경험치, 스킬, 상인 신뢰도, 체력, 보관함에 있는 루블, 달러, 유로 스택. 프로필은 일반 JSON 파일입니다. 공개 프로필로 확인했으며
 
@@ -29776,9 +29779,6 @@ YAML: saving rewrites the file, so comments and custom formatting are not kept.
 
 Yen, level, experience, social stats, the Persona slots in use and every item count. The matching .BINslot file's checksum is updated when you save. Key items are left out (the game needs a flag as well).
 = 엔, 레벨, 경험치, 사회 능력치, 사용 중인 페르소나 슬롯, 모든 아이템 수량입니다. 짝이 되는 .BINslot 파일의 체크섬은 저장할 때 갱신됩니다. 핵심 아이템은 제외됩니다 (게임에는 플래그도 필요합니다).
-
-Yen, party HP, SP, level and experience, social stats and Social Link ranks. A value the game left at zero has no record in the file and is not listed.
-= 엔, 파티의 HP와 SP, 레벨과 경험치, 사회 능력치, 코옵 랭크입니다. 게임이 0으로 둔 값은 파일에 기록이 없으며 목록에 나타나지 않습니다.
 
 pifo.ifo: the player as this auto-save keeps it (the game loads the player from here).
 = pifo.ifo: 이 자동 저장이 보관하는 플레이어입니다 (게임은 여기서 플레이어를 불러옵니다).

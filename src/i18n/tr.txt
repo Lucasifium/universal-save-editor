@@ -780,6 +780,39 @@ Setting a level also sets the experience it starts at. Stats stay as they are.
 Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium
 = Oyun ekranı: para, sosyal nitelikler, sırdaş rütbeleri ve adıyla her eşyanın sayısı ile Joker'in ve her ekip üyesinin Persona'larının HP, SP, seviye, deneyim, istatistik, özellik ve yetenekleri. Joker'in boş yuvalarına Persona ekleyin ve dilediğinizi rehbere kaydedin
 
+Game screen: yen, difficulty, every item by name, the Personas you carry and the compendium, each party member's level, stats and skills, the three social stats and every Social Link rank. Also opens Episode Aigis saves
+= Oyun ekranı: yen, zorluk, adıyla her eşya, taşıdığınız Persona'lar ve rehber, her ekip üyesinin seviyesi, istatistikleri ve yetenekleri, üç sosyal istatistik ve her sosyal bağın derecesi. Episode Aigis kayıtlarını da açar
+
+Yen, difficulty, items, Personas and the compendium, party levels, stats and skills, social stats and Social Link ranks.
+= Yen, zorluk, eşyalar, Persona'lar ve rehber, ekibin seviyeleri, istatistikleri ve yetenekleri, sosyal istatistikler ve sosyal bağ dereceleri.
+
+Level and stats
+= Seviye ve istatistikler
+
+Personas and skills
+= Persona'lar ve yetenekler
+
+Social Links and stats
+= Sosyal bağlar ve istatistikler
+
+Event items
+= Olay eşyaları
+
+Merciless
+= Acımasız
+
+Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills. DLC Personas are listed once the save has them.
+= Boş olanlar dahil herhangi bir yuvaya Persona seçin; kendi seviyesi, istatistikleri ve yetenekleriyle başlangıç hâlinde gelir. DLC Persona'ları, kayıtta varsa listelenir.
+
+Points in each stat. The top rank needs 230 in Academics, 100 in Charm and 80 in Courage.
+= Her istatistiğin puanı. En yüksek derece için Akademik bilgi 230, Çekicilik 100 ve Yiğitlik 80 gerekir.
+
+Only the links you have started are listed. Raising a rank skips its scenes.
+= Yalnızca başlattığınız bağlar listelenir. Dereceyi yükseltmek sahnelerini atlar.
+
+How many of each item you carry, up to 99. Costumes are 0 or 1. Event items are shown, not changed.
+= Her eşyadan kaç tane taşıdığınız, en fazla 99. Kostümler 0 veya 1'dir. Olay eşyaları yalnızca gösterilir.
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
@@ -12684,9 +12717,6 @@ Aeonian Butterfly
 Aeons
 = Çağlar
 
-Aigis
-= Aigis
-
 Aim
 = Nişan
 
@@ -12695,9 +12725,6 @@ Air experience
 
 Akechi
 = Akechi
-
-Akihiko
-= Akihiko
 
 Albinauric Bloodclot
 = Albinauric Bloodclot
@@ -13680,9 +13707,6 @@ Fusion
 Futaba
 = Futaba
 
-Fuuka
-= Fuuka
-
 GREED
 = AÇGÖZLÜLÜK
 
@@ -14045,17 +14069,11 @@ Joni's Blessing
 Junk
 = Hurda
 
-Junpei
-= Junpei
-
 KILLS
 = ÖLDÜRMELER
 
 Kasumi
 = Kasumi
-
-Ken
-= Ken
 
 Kenshi save
 = Kenshi kaydı
@@ -14098,9 +14116,6 @@ Known recipes
 
 Knuts
 = Knuts
-
-Koromaru
-= Koromaru
 
 Kratos
 = Kratos
@@ -14341,9 +14356,6 @@ Miquella's Lily
 
 Miranda Powder
 = Miranda Powder
-
-Mitsuru
-= Mitsuru
 
 Mobility
 = Hareketlilik
@@ -14905,9 +14917,6 @@ Shell Shards
 
 Shepard
 = Shepard
-
-Shinjiro
-= Shinjiro
 
 Ship speed
 = Gemi hızı
@@ -15589,9 +15598,6 @@ Yggdrasil's Dew
 
 Your squad
 = Ekibiniz
-
-Yukari
-= Yukari
 
 Yuna
 = Yuna
@@ -28314,9 +28320,6 @@ Game screen: which campaign missions are marked complete. Checked on a public sa
 Game screen: wrenches, wrenches spent, difficulty, class, player level and the run statistics. Plain Unreal GVAS; checked on a public save
 = Oyun ekranı: İngiliz anahtarları, harcanan İngiliz anahtarları, zorluk, sınıf, oyuncu seviyesi ve koşu istatistikleri. Düz Unreal GVAS; herkese açık bir kayıtta denetlendi
 
-Game screen: yen, each party member's level, experience, HP and SP, the three social stats and every Social Link rank. Opens Steam saves (decrypted and re-encrypted for you). Checked on public sample saves
-= Oyun ekranı: yen, her ekip üyesinin seviyesi, deneyimi, HP'si ve SP'si, üç sosyal istatistik ve her Social Link derecesi. Steam kayıtlarını açar (sizin için şifresi çözülür ve yeniden şifrelenir). Herkese açık örnek kayıtlarda denetlendi
-
 Game screen: your PMC's level, experience, skills, trader standing, health and the roubles, dollars and euros stacks in the stash. The profile is a plain JSON file. Checked on a public profile
 = Oyun ekranı: PMC'nizin seviyesi, deneyimi, yetenekleri, tüccar itibarı, canı ve depodaki ruble, dolar ve euro yığınları. Profil düz bir JSON dosyasıdır. Herkese açık bir profilde denetlendi
 
@@ -29774,9 +29777,6 @@ YAML: saving rewrites the file, so comments and custom formatting are not kept.
 
 Yen, level, experience, social stats, the Persona slots in use and every item count. The matching .BINslot file's checksum is updated when you save. Key items are left out (the game needs a flag as well).
 = Yen, seviye, deneyim, sosyal istatistikler, kullanılan Persona slotları ve her eşya sayısı. Eşleşen .BINslot dosyasının sağlama toplamı kaydettiğinizde güncellenir. Anahtar eşyalar dışarıda bırakılır (oyunun ayrıca bir bayrağa ihtiyacı var).
-
-Yen, party HP, SP, level and experience, social stats and Social Link ranks. A value the game left at zero has no record in the file and is not listed.
-= Yen, grubun HP'si ve SP'si, seviye ve deneyim, sosyal istatistikler ve Social Link rütbeleri. Oyunun sıfırda bıraktığı bir değerin dosyada kaydı yoktur ve listelenmez.
 
 pifo.ifo: the player as this auto-save keeps it (the game loads the player from here).
 = pifo.ifo: bu otomatik kaydın tuttuğu haliyle oyuncu (oyun oyuncuyu buradan yükler).

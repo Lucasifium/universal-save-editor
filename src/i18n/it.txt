@@ -780,6 +780,39 @@ Setting a level also sets the experience it starts at. Stats stay as they are.
 Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium
 = Schermata di gioco: denaro, statistiche sociali, gradi dei confidenti e quantità di ogni oggetto per nome, e PS, PM, livello, esperienza, statistiche, tratto e abilità delle Persona di Joker e di ogni membro del gruppo. Aggiungi Persona agli slot vuoti di Joker e registrane una qualsiasi nel compendio
 
+Game screen: yen, difficulty, every item by name, the Personas you carry and the compendium, each party member's level, stats and skills, the three social stats and every Social Link rank. Also opens Episode Aigis saves
+= Schermata del gioco: yen, difficoltà, ogni oggetto per nome, le Persona che porti e il compendio, livello, statistiche e abilità di ogni membro del gruppo, le tre statistiche sociali e il grado di ogni legame sociale. Apre anche i salvataggi di Episode Aigis
+
+Yen, difficulty, items, Personas and the compendium, party levels, stats and skills, social stats and Social Link ranks.
+= Yen, difficoltà, oggetti, Persona e compendio, livelli, statistiche e abilità del gruppo, statistiche sociali e gradi dei legami sociali.
+
+Level and stats
+= Livello e statistiche
+
+Personas and skills
+= Persona e abilità
+
+Social Links and stats
+= Legami e statistiche sociali
+
+Event items
+= Oggetti evento
+
+Merciless
+= Spietato
+
+Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills. DLC Personas are listed once the save has them.
+= Scegli una Persona per qualsiasi slot, anche vuoto: arriva nella sua forma iniziale, con livello, statistiche e abilità propri. Le Persona dei DLC compaiono quando il salvataggio le possiede.
+
+Points in each stat. The top rank needs 230 in Academics, 100 in Charm and 80 in Courage.
+= Punti in ogni statistica. Il grado massimo richiede 230 in studio, 100 in fascino e 80 in coraggio.
+
+Only the links you have started are listed. Raising a rank skips its scenes.
+= Sono elencati solo i legami già iniziati. Alzare un grado salta le sue scene.
+
+How many of each item you carry, up to 99. Costumes are 0 or 1. Event items are shown, not changed.
+= Quanti ne porti di ogni oggetto, fino a 99. I costumi sono 0 o 1. Gli oggetti evento sono solo mostrati.
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
@@ -12684,9 +12717,6 @@ Aeonian Butterfly
 Aeons
 = Eoni
 
-Aigis
-= Aigis
-
 Aim
 = Mira
 
@@ -12695,9 +12725,6 @@ Air experience
 
 Akechi
 = Akechi
-
-Akihiko
-= Akihiko
 
 Albinauric Bloodclot
 = Albinauric Bloodclot
@@ -13680,9 +13707,6 @@ Fusion
 Futaba
 = Futaba
 
-Fuuka
-= Fuuka
-
 GREED
 = AVIDITÀ
 
@@ -14045,17 +14069,11 @@ Joni's Blessing
 Junk
 = Cianfrusaglie
 
-Junpei
-= Junpei
-
 KILLS
 = UCCISIONI
 
 Kasumi
 = Kasumi
-
-Ken
-= Ken
 
 Kenshi save
 = Salvataggio di Kenshi
@@ -14098,9 +14116,6 @@ Known recipes
 
 Knuts
 = Knuts
-
-Koromaru
-= Koromaru
 
 Kratos
 = Kratos
@@ -14341,9 +14356,6 @@ Miquella's Lily
 
 Miranda Powder
 = Miranda Powder
-
-Mitsuru
-= Mitsuru
 
 Mobility
 = Mobilità
@@ -14905,9 +14917,6 @@ Shell Shards
 
 Shepard
 = Shepard
-
-Shinjiro
-= Shinjiro
 
 Ship speed
 = Velocità della nave
@@ -15589,9 +15598,6 @@ Yggdrasil's Dew
 
 Your squad
 = La tua squadra
-
-Yukari
-= Yukari
 
 Yuna
 = Yuna
@@ -28314,9 +28320,6 @@ Game screen: which campaign missions are marked complete. Checked on a public sa
 Game screen: wrenches, wrenches spent, difficulty, class, player level and the run statistics. Plain Unreal GVAS; checked on a public save
 = Schermata del gioco: chiavi inglesi, chiavi inglesi spese, difficoltà, classe, livello del giocatore e statistiche della partita. Unreal GVAS semplice; verificato su un salvataggio pubblico
 
-Game screen: yen, each party member's level, experience, HP and SP, the three social stats and every Social Link rank. Opens Steam saves (decrypted and re-encrypted for you). Checked on public sample saves
-= Schermata del gioco: yen, livello, esperienza, PV e PS di ogni membro del gruppo, le tre statistiche sociali e il grado di ogni Social Link. Apre i salvataggi Steam (decifrati e cifrati di nuovo per te). Verificato su salvataggi di esempio pubblici
-
 Game screen: your PMC's level, experience, skills, trader standing, health and the roubles, dollars and euros stacks in the stash. The profile is a plain JSON file. Checked on a public profile
 = Schermata del gioco: livello, esperienza, abilità, reputazione presso i commercianti, salute della tua PMC e le pile di rubli, dollari ed euro nel deposito. Il profilo è un semplice file JSON. Verificato su un profilo pubblico
 
@@ -29776,9 +29779,6 @@ YAML: saving rewrites the file, so comments and custom formatting are not kept.
 
 Yen, level, experience, social stats, the Persona slots in use and every item count. The matching .BINslot file's checksum is updated when you save. Key items are left out (the game needs a flag as well).
 = Yen, livello, esperienza, statistiche sociali, gli slot Persona in uso e ogni quantità di oggetti. Il checksum del file .BINslot corrispondente viene aggiornato quando salvi. Gli oggetti chiave sono esclusi (il gioco richiede anche un flag).
-
-Yen, party HP, SP, level and experience, social stats and Social Link ranks. A value the game left at zero has no record in the file and is not listed.
-= Yen, HP e SP del gruppo, livello ed esperienza, statistiche sociali e gradi dei Social Link. Un valore che il gioco ha lasciato a zero non ha record nel file e non è elencato.
 
 pifo.ifo: the player as this auto-save keeps it (the game loads the player from here).
 = pifo.ifo: il giocatore come lo conserva questo salvataggio automatico (il gioco carica il giocatore da qui).
