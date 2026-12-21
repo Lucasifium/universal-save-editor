@@ -8,6 +8,7 @@
 //! Only numbers that are already written can be changed (UE3 leaves default values
 //! out), and they're changed in place, so nothing moves.
 
+use crate::i18n::tx;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use serde_json::{json, Value};
@@ -249,12 +250,61 @@ fn picks_of(d: &[u8], p: &[Prop]) -> Vec<(i32, i32)> {
         .unwrap_or_default()
 }
 
-/// Puts `picks` in as the learned abilities of state object `id` (its newest copy). The tag is
-/// replaced, or added in front of the closing "None" when the soldier has none yet; the object
-/// keeps its length in front (the only length that covers it), so it is written again.
-fn set_picks(d: &mut Vec<u8>, id: i32, picks: &[(i32, i32)]) -> Result<(), String> {
+/// The words the game uses for the tiers of weapons, and for the armour a soldier starts with
+/// and what research makes of it.
+const WEAPON_TIERS: [&str; 3] = [tx("Conventional"), tx("Magnetic"), tx("Beam")];
+const ARMOUR_TIERS: [&str; 3] = [tx("Basic"), tx("Plated"), tx("Powered")];
+
+/// Weapons that come in tiers; `true` when there is a third (beam) one.
+const WEAPONS: [(&str, bool); 16] = [
+    ("AssaultRifle", true),
+    ("Shotgun", true),
+    ("Cannon", true),
+    ("SniperRifle", true),
+    ("Pistol", true),
+    ("Sword", true),
+    ("Gremlin", true),
+    ("PsiAmp", true),
+    ("GrenadeLauncher", false),
+    ("VektorRifle", true),
+    ("Bullpup", true),
+    ("Sidearm", true),
+    ("WristBlade", true),
+    ("ShardGauntlet", true),
+    // The left hand of the two above: it follows the right one.
+    ("WristBladeLeft", true),
+    ("ShardGauntletLeft", true),
+];
+
+/// Armour by tier. An empty name is a tier that armour doesn't have.
+const ARMOUR: [[&str; 3]; 6] = [
+    ["KevlarArmor", "MediumPlatedArmor", "MediumPoweredArmor"],
+    ["", "LightPlatedArmor", "LightPoweredArmor"],
+    ["", "HeavyPlatedArmor", "HeavyPoweredArmor"],
+    ["ReaperArmor", "PlatedReaperArmor", "PoweredReaperArmor"],
+    ["SkirmisherArmor", "PlatedSkirmisherArmor", "PoweredSkirmisherArmor"],
+    ["TemplarArmor", "PlatedTemplarArmor", "PoweredTemplarArmor"],
+];
+
+/// The tiers an item comes in as (word, template), and which of them it is. A soldier's class
+/// can use every tier of a weapon it has, and tiers of one item differ only in the template.
+fn tiers(template: &str) -> Option<(Vec<(&'static str, String)>, usize)> {
+    let all: Vec<(&'static str, String)> = if let Some((name, tier)) = template.rsplit_once('_') {
+        let (_, beam) = WEAPONS.iter().find(|(n, _)| *n == name)?;
+        let marks = &["CV", "MG", "BM"][..if *beam { 3 } else { 2 }];
+        marks.contains(&tier).then(|| marks.iter().zip(WEAPON_TIERS).map(|(m, word)| (word, format!("{name}_{m}"))).collect())?
+    } else {
+        let row = ARMOUR.iter().find(|row| row.contains(&template) && !template.is_empty())?;
+        row.iter().zip(ARMOUR_TIERS).filter(|(t, _)| !t.is_empty()).map(|(t, word)| (word, t.to_string())).collect()
+    };
+    let now = all.iter().position(|(_, t)| t == template)?;
+    Some((all, now))
+}
+
+/// Puts `new` over the bytes `from..to` of the state object whose tags run from `at` to `end`,
+/// and writes the object's length in front (the only length that covers it) again.
+fn splice(d: &mut Vec<u8>, at: usize, end: usize, from: usize, to: usize, new: Vec<u8>) -> Result<(), String> {
     let bad = || "this soldier could not be found in the save again".to_string();
-    let (_, at, end, props) = scan(d).into_iter().find(|o| o.0 == id).ok_or_else(bad)?;
     if at < 8 || i32_at(d, at - 4) != Some(-1) {
         return Err(bad());
     }
@@ -262,52 +312,85 @@ fn set_picks(d: &mut Vec<u8>, id: i32, picks: &[(i32, i32)]) -> Result<(), Strin
     if len < 4 || at - 4 + len as usize > d.len() || at - 4 + (len as usize) < end {
         return Err(bad());
     }
-    let new = picks_tag(picks);
-    let (from, to) = match get(&props, PICKS) {
-        Some(a) => (a.start, a.end),
-        None => (end - 13, end - 13),
-    };
-    if d.get(end - 13..end).is_none_or(|n| n != b"\x05\0\0\0None\0\0\0\0\0") {
-        return Err(bad());
-    }
-    let delta = new.len() as i64 - (to - from) as i64;
+    let len = (i64::from(len) + new.len() as i64 - (to - from) as i64) as i32;
     d.splice(from..to, new);
-    let len = (i64::from(len) + delta) as i32;
     d[at - 8..at - 4].copy_from_slice(&len.to_le_bytes());
     Ok(())
 }
 
-/// Learn and forget requests: tags `L<id>:<rank>:<branch>` and `F<id>:<rank>:<branch>`.
+/// One change to a state object: where its tags start and end, the bytes to replace, the new ones.
+type Edit = (usize, usize, usize, usize, Vec<u8>);
+
+/// Gives an item (its newest copy) another template.
+fn set_template((_, at, end, props): &(i32, usize, usize, Vec<Prop>), template: &str) -> Option<Edit> {
+    let t = get(props, "m_TemplateName").filter(|t| t.ty == "NameProperty")?;
+    let mut value = vec![];
+    put_name(&mut value, template);
+    let mut new = vec![];
+    put_name(&mut new, "m_TemplateName");
+    put_name(&mut new, "NameProperty");
+    new.extend((value.len() as i32).to_le_bytes());
+    new.extend(0i32.to_le_bytes());
+    new.extend(value);
+    Some((*at, *end, t.start, t.end, new))
+}
+
+/// Puts `picks` in as the learned abilities of a soldier (its newest copy). The tag is
+/// replaced, or added in front of the closing "None" when the soldier has none yet.
+fn set_picks(d: &[u8], (_, at, end, props): &(i32, usize, usize, Vec<Prop>), picks: &[(i32, i32)]) -> Option<Edit> {
+    let (from, to) = match get(props, PICKS) {
+        Some(a) => (a.start, a.end),
+        None => (end - 13, end - 13),
+    };
+    (d.get(end - 13..*end)? == b"\x05\0\0\0None\0\0\0\0\0").then(|| (*at, *end, from, to, picks_tag(picks)))
+}
+
+/// Learn and forget requests: tags `L<id>:<rank>:<branch>` and `F<id>:<rank>:<branch>`. New
+/// item tiers: tags `T<id>[:<id of the left hand>]` with the tier's word.
 fn post(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Result<(), String> {
-    let mut by_id: Vec<(i32, Vec<(bool, i32, i32)>)> = vec![];
+    let lost = || "this soldier or item could not be found in the save again".to_string();
+    let number = |x: &str| x.parse::<i32>().map_err(|_| "bad request".to_string());
+    let objs: HashMap<i32, _> = scan(out).into_iter().map(|o| (o.0, o)).collect();
+    let mut edits: Vec<Edit> = vec![];
+    let mut soldiers: Vec<(i32, Vec<(i32, i32)>)> = vec![];
     for (tag, choice) in chosen {
-        let learn = tag.starts_with('L');
+        if let Some(ids) = tag.strip_prefix('T') {
+            for id in ids.split(':') {
+                let item = objs.get(&number(id)?).ok_or_else(lost)?;
+                let now = get(&item.3, "m_TemplateName").and_then(|t| t.name_value(out)).ok_or_else(lost)?;
+                let (all, at) = tiers(&now).ok_or_else(lost)?;
+                let to = all.iter().position(|(word, _)| word == choice).ok_or_else(lost)?;
+                if to != at {
+                    edits.push(set_template(item, &all[to].1).ok_or_else(lost)?);
+                }
+            }
+            continue;
+        }
         if choice != "Learn" && choice != "Forget" {
             continue;
         }
-        let mut it = tag[1..].split(':').map(|x| x.parse::<i32>().map_err(|_| "bad request".to_string()));
-        let (id, r, b) = (it.next().ok_or("bad request")??, it.next().ok_or("bad request")??, it.next().ok_or("bad request")??);
-        match by_id.iter_mut().find(|x| x.0 == id) {
-            Some(x) => x.1.push((learn, r, b)),
-            None => by_id.push((id, vec![(learn, r, b)])),
+        let ids = tag[1..].split(':').map(number).collect::<Result<Vec<i32>, _>>()?;
+        let &[id, rank, branch] = ids.as_slice() else { return Err("bad request".into()) };
+        let i = match soldiers.iter().position(|x| x.0 == id) {
+            Some(i) => i,
+            None => {
+                soldiers.push((id, picks_of(out, &objs.get(&id).ok_or_else(lost)?.3)));
+                soldiers.len() - 1
+            }
+        };
+        let picks = &mut soldiers[i].1;
+        picks.retain(|x| tag.starts_with('L') || *x != (rank, branch));
+        if tag.starts_with('L') && !picks.contains(&(rank, branch)) {
+            picks.push((rank, branch));
         }
     }
-    for (id, edits) in by_id {
-        let mut picks = {
-            let objs = scan(out);
-            let (_, _, _, props) = objs.iter().find(|o| o.0 == id).ok_or("this soldier could not be found in the save again")?;
-            picks_of(out, props)
-        };
-        for (learn, r, b) in edits {
-            if learn {
-                if !picks.contains(&(r, b)) {
-                    picks.push((r, b));
-                }
-            } else {
-                picks.retain(|x| *x != (r, b));
-            }
-        }
-        set_picks(out, id, &picks)?;
+    for (id, picks) in soldiers {
+        edits.push(set_picks(out, objs.get(&id).ok_or_else(lost)?, &picks).ok_or_else(lost)?);
+    }
+    // From the back, so the places of the ones still to do stay right.
+    edits.sort_by_key(|e| std::cmp::Reverse(e.0));
+    for (at, end, from, to, new) in edits {
+        splice(out, at, end, from, to, new)?;
     }
     Ok(())
 }
@@ -470,21 +553,37 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         // What the soldier carries: InventoryItems point at item objects with a slot and template.
         if let Some(inv) = get(p, "InventoryItems") {
-            let mut gear: Vec<(usize, String, String)> = inv
+            let mut gear: Vec<(usize, String, String, i32)> = inv
                 .sub
                 .iter()
                 .filter_map(|e| {
-                    let item = by_id.get(&get(e, "ObjectID")?.int(d)?)?;
+                    let id = get(e, "ObjectID")?.int(d)?;
+                    let item = by_id.get(&id)?;
                     let t = template(item)?;
                     let slot = get(item, "InventorySlot").and_then(|s| s.name_value(d)).unwrap_or_default();
                     let slot = slot.strip_prefix("eInvSlot_").unwrap_or(&slot).to_string();
-                    Some((SLOT_ORDER.iter().position(|s| *s == slot).unwrap_or(SLOT_ORDER.len()), slot, t))
+                    Some((SLOT_ORDER.iter().position(|s| *s == slot).unwrap_or(SLOT_ORDER.len()), slot, t, id))
                 })
                 .collect();
             gear.sort_by(|a, b| (a.0, &a.1).cmp(&(b.0, &b.1)));
+            let mut rows = vec![];
+            for (_, slot, item, id) in &gear {
+                let mut row = json!({ "Slot": slot, "Item": item });
+                if let Some((all, now)) = tiers(item).filter(|_| !chimera && !item.contains("Left_")) {
+                    // The left hand's item, when there is one, moves with this one.
+                    let left = item.rsplit_once('_').map(|(n, t)| format!("{n}Left_{t}"));
+                    let left = left.and_then(|l| gear.iter().find(|g| g.2 == l)).map(|g| format!(":{}", g.3)).unwrap_or_default();
+                    let label = format!("{slot}: {}", all[0].1.rsplit_once('_').map_or(all[0].1.as_str(), |x| x.0));
+                    let pp = [path("Item tier"), vec![label.clone()]].concat();
+                    let r: Vec<&str> = pp.iter().map(String::as_str).collect();
+                    b.option_at(&r, all.iter().map(|(word, _)| word.to_string()).collect(), now, format!("T{id}{left}"));
+                    row["tier"] = json!(label);
+                }
+                rows.push(row);
+            }
             let pp = path("Equipment");
             let r: Vec<&str> = pp.iter().map(String::as_str).collect();
-            b.info(&r, Value::Array(gear.into_iter().map(|(_, s, t)| json!({ "Slot": s, "Item": t })).collect()));
+            b.info(&r, Value::Array(rows));
         }
         // CharacterStats[i]: { Type, CurrentValue, MaxValue, BaseMaxValue }. The editor shows
         // MaxValue; Current and BaseMax follow it.
@@ -680,6 +779,35 @@ pub(crate) mod tests {
     }
 
     #[test]
+    fn a_weapon_moves_up_a_tier_and_back() {
+        let d = sample();
+        let mut doc = parse(&d).unwrap();
+        let p = "/Soldiers/0020 Ana Test/Item tier/PrimaryWeapon: SniperRifle";
+        assert_eq!(doc.view.pointer(p).unwrap(), "Conventional");
+        doc.set(p, json!("Beam")).unwrap();
+        doc.set("/Soldiers/0020 Ana Test/Learn ability/Rank 1.2: PistolStandardShot", json!("Learn")).unwrap();
+        let mut back = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!(back.view.pointer(p).unwrap(), "Beam");
+        let s = back.view.pointer("/Soldiers/0020 Ana Test").unwrap();
+        assert_eq!(s["Equipment"][0]["Item"], "SniperRifle_BM");
+        assert_eq!(s["Abilities"][0][1]["Learned"], true);
+        back.set(p, json!("Conventional")).unwrap();
+        back.set("/Soldiers/0020 Ana Test/Forget ability/Rank 1.2: PistolStandardShot", json!("Forget")).unwrap();
+        assert_eq!(back.to_bytes().unwrap(), d);
+    }
+
+    #[test]
+    fn items_know_their_tiers() {
+        let words = |t: &str| tiers(t).map(|(all, now)| (all.iter().map(|x| x.1.clone()).collect::<Vec<_>>().join(" "), now));
+        assert_eq!(words("GrenadeLauncher_CV"), Some(("GrenadeLauncher_CV GrenadeLauncher_MG".into(), 0)));
+        assert_eq!(words("LightPoweredArmor"), Some(("LightPlatedArmor LightPoweredArmor".into(), 1)));
+        assert_eq!(words("PlatedTemplarArmor").unwrap().1, 1);
+        for t in ["GrenadeLauncher_BM", "ChosenRifle_XCOM", "AlienHunterRifle_BM", "XPad", "HeavyAlienArmor", ""] {
+            assert!(tiers(t).is_none(), "{t}");
+        }
+    }
+
+    #[test]
     fn a_soldier_with_no_picks_gets_the_tag() {
         let d = sample();
         let mut doc = parse(&d).unwrap();
@@ -726,7 +854,7 @@ pub(crate) mod tests {
         assert_eq!(s["Rank"], 2);
         assert_eq!(s["Missions"], 4);
         assert_eq!(s["Stats"]["Aim"], 70.0);
-        assert_eq!(s["Equipment"], serde_json::json!([{ "Slot": "PrimaryWeapon", "Item": "SniperRifle_CV" }]));
+        assert_eq!(s["Equipment"], serde_json::json!([{ "Slot": "PrimaryWeapon", "Item": "SniperRifle_CV", "tier": "PrimaryWeapon: SniperRifle" }]));
         assert_eq!(s["Abilities"], serde_json::json!([[{ "Ability": "Squadsight", "Learned": true, "option": "Rank 1.1: Squadsight" }, { "Ability": "PistolStandardShot", "Learned": false, "option": "Rank 1.2: PistolStandardShot" }]]));
         doc.set("/Resources/Supplies", 999.into()).unwrap();
         doc.set("/Soldiers/0020 Ana Test/Stats/HP", 10.0.into()).unwrap();
@@ -852,5 +980,38 @@ mod learn_tests {
             }
         }
         assert!(done > 0, "a soldier with a tree was found");
+    }
+
+    /// `XCOM2_SAVE=<save> cargo test --lib tiers_on_a_real_save -- --ignored --nocapture`: every
+    /// item with tiers goes to its top one and back to where it was.
+    #[test]
+    #[ignore]
+    fn tiers_on_a_real_save() {
+        let Ok(p) = std::env::var("XCOM2_SAVE") else { return };
+        let raw = std::fs::read(p).unwrap();
+        let opts = Options::default();
+        let d = decode_with(&raw, &opts);
+        let Content::Tree(doc) = &d.content else { panic!("not a tree") };
+        let (original, mut up) = (doc.to_bytes().unwrap(), doc.clone());
+        let mut old = vec![];
+        for (name, s) in doc.view["Soldiers"].as_object().unwrap() {
+            for (label, now) in s.get("Item tier").and_then(|v| v.as_object()).into_iter().flatten() {
+                let p = format!("/Soldiers/{}/Item tier/{}", crate::tree::esc(name), crate::tree::esc(label));
+                let top = if up.choices(&p).unwrap().last().unwrap() == now { up.choices(&p).unwrap()[0].clone() } else { up.choices(&p).unwrap().last().unwrap().clone() };
+                up.set(&p, serde_json::json!(top)).unwrap();
+                old.push((p, now.clone(), top));
+            }
+        }
+        println!("{} items with tiers", old.len());
+        let content = Content::Tree(up);
+        let bytes = encode(&d.layers, &content).unwrap();
+        let back = decode_with(&bytes, &opts);
+        assert!(verified(&back.content, &content));
+        let Content::Tree(mut t) = back.content else { panic!() };
+        for (p, now, top) in old {
+            assert_eq!(t.view.pointer(&p).unwrap(), &serde_json::json!(top));
+            t.set(&p, now).unwrap();
+        }
+        assert_eq!(t.to_bytes().unwrap(), original);
     }
 }

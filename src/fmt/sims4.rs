@@ -13,7 +13,8 @@
 //! - field 6 (repeated) is a Sim: household id (4), first name (5), last name (6), gender (7:
 //!   4096 male, 8192 female), age (8: bit flags) and the attributes (30). In the attributes,
 //!   the commodity tracker (2) holds the needs, the trait tracker (10) the trait ids (field 1,
-//!   packed), the careers (12) one entry per job (career id 1, the level the game shows 4) and
+//!   packed), the careers (12) one entry per job (career id 1, the level on its track from 0 as
+//!   3, the level the game shows as 4) and
 //!   the skill tracker (13) one entry per skill. A need or skill entry is a tuning id (1) and its
 //!   value as a 32-bit float (2).
 //!
@@ -26,7 +27,7 @@
 //! Skill values are skill points; levels 2 to 10 start at 1,540, 3,700, 7,300, 12,580, 19,780,
 //! 29,920, 43,360, 60,460 and 81,580 points (every premade Sim's skill sits on one of them).
 //!
-//! The editor shows a flat form (`S4F3`) of households, their Sims and each Sim's needs, skills,
+//! The editor shows a flat form (`S4F4`) of households, their Sims and each Sim's needs, skills,
 //! traits, jobs and satisfaction points, and the relationships. On save, needs, skills and
 //! relationship values are written over their 4-byte floats in place (the
 //! message keeps its length and every other byte), and changed funds are put back into the
@@ -42,7 +43,7 @@ use std::collections::{HashMap, HashSet};
 pub const KIND: &str = "The Sims 4 save";
 const HEAD: usize = 96;
 const SAVE: u32 = 0x0D;
-const FLAT: &[u8; 4] = b"S4F3";
+const FLAT: &[u8; 4] = b"S4F4";
 /// The relationship tracks the editor offers: friendship and romance (both -100 to 100).
 const FRIENDSHIP: u64 = 16650;
 const ROMANCE: u64 = 16651;
@@ -215,6 +216,43 @@ pub const CAREERS: &[(u64, &str)] = &[
     (27932, tx("Tech Guru")),
     (27933, tx("Writer")),
 ];
+
+/// The highest job level before the career splits into two branches (10 when it has none). A
+/// branch goes on from there to level 10. A career that isn't listed is shown only.
+const TOP_LEVELS: &[(u64, u8)] = &[
+    (189135, 10),
+    (12893, 7),
+    (106458, 4),
+    (106460, 6),
+    (204960, 6),
+    (27927, 5),
+    (9231, 5),
+    (106132, 10),
+    (107230, 10),
+    (219591, 5),
+    (27929, 4),
+    (27930, 6),
+    (248315, 4),
+    (107255, 10),
+    (27931, 7),
+    (135363, 3),
+    (193202, 5),
+    (27932, 6),
+    (27933, 5),
+];
+
+/// The levels a job can have on the track it is on, from what the save says: the level on the
+/// track (from 0) and the level the game shows.
+fn job_range(career: u64, on_track: u64, shown: u64) -> Option<(u8, u8)> {
+    let first = shown.checked_sub(on_track)?;
+    let top = match first {
+        1 => TOP_LEVELS.iter().find(|t| t.0 == career)?.1,
+        // A branch.
+        2..=10 => 10,
+        _ => return None,
+    };
+    (shown <= u64::from(top)).then_some((first as u8, top))
+}
 
 fn name_of<T: Copy>(list: &[(u64, &'static str, T)], id: u64) -> Option<(&'static str, T)> {
     list.iter().find(|x| x.0 == id).map(|x| (x.1, x.2))
@@ -483,6 +521,14 @@ struct Spot {
     value: f32,
 }
 
+/// A job in the save message.
+struct JobAt {
+    id: u64,
+    level: u32,
+    /// The levels it can be set to and the offsets of the two level bytes (on the track, shown).
+    range: Option<((u8, u8), [usize; 2])>,
+}
+
 #[derive(Default)]
 struct SimAt {
     id: u64,
@@ -494,7 +540,7 @@ struct SimAt {
     needs: Vec<Spot>,
     skills: Vec<Spot>,
     traits: Vec<u64>,
-    careers: Vec<(u64, u32)>,
+    careers: Vec<JobAt>,
     /// Satisfaction points (gameplay data, field 7), when the save has them.
     points: Option<u32>,
 }
@@ -561,10 +607,18 @@ fn sim_at(b: &[u8], base: usize) -> Option<SimAt> {
                 }
             }
             12 => {
+                let base = abase + t.at;
                 for c in fields(t.bytes).unwrap_or_default().iter().filter(|f| f.num == 1 && f.wire == 2) {
                     let cf = fields(c.bytes).unwrap_or_default();
                     if let Some(id) = get(&cf, 1) {
-                        s.careers.push((id.varint, get(&cf, 4).map_or(0, |f| f.varint as u32)));
+                        let level = get(&cf, 4).map_or(0, |f| f.varint as u32);
+                        let range = match (get(&cf, 3), get(&cf, 4)) {
+                            (Some(t), Some(l)) if t.wire == 0 && l.wire == 0 && t.varint < 0x80 && l.varint < 0x80 => {
+                                job_range(id.varint, t.varint, l.varint).map(|r| (r, [t.at, l.at].map(|p| base + c.at + p)))
+                            }
+                            _ => None,
+                        };
+                        s.careers.push(JobAt { id: id.varint, level, range });
                     }
                 }
             }
@@ -692,9 +746,11 @@ fn flat_of(body: &[u8]) -> Option<Vec<u8>> {
             out.extend(t.to_le_bytes());
         }
         out.extend((s.careers.len() as u16).to_le_bytes());
-        for (c, l) in &s.careers {
-            out.extend(c.to_le_bytes());
-            out.extend(l.to_le_bytes());
+        for c in &s.careers {
+            out.extend(c.id.to_le_bytes());
+            out.extend(c.level.to_le_bytes());
+            let (lo, hi) = c.range.map_or((0, 0), |r| r.0);
+            out.extend([lo, hi]);
         }
         out.extend(s.id.to_le_bytes());
         out.push(s.points.is_some() as u8);
@@ -736,10 +792,19 @@ struct FlatSim {
     skills: Vec<(u64, usize, usize)>,
     /// (id, offset of the u64 id)
     traits: Vec<(u64, usize)>,
-    careers: Vec<(u64, u32)>,
+    careers: Vec<FlatJob>,
     id: u64,
     /// Offset of the u32 satisfaction points, when the save has them.
     points: Option<usize>,
+}
+
+struct FlatJob {
+    id: u64,
+    /// Offset of the u32 level.
+    level_at: usize,
+    level: u32,
+    /// The levels it can be set to (0 to 0: shown only).
+    range: (u8, u8),
 }
 
 struct FlatRel {
@@ -813,8 +878,10 @@ fn read_flat(d: &[u8]) -> Option<(Vec<FlatHouse>, Vec<FlatSim>, Vec<FlatRel>)> {
             s.traits.push((r.u64()?, at));
         }
         for _ in 0..r.u16()? {
-            let c = r.u64()?;
-            s.careers.push((c, r.u32()?));
+            let (id, level_at) = (r.u64()?, r.p);
+            let level = r.u32()?;
+            let ends = r.take(2)?;
+            s.careers.push(FlatJob { id, level_at, level, range: (ends[0], ends[1]) });
         }
         s.id = r.u64()?;
         let has = r.take(1)?[0] != 0;
@@ -920,7 +987,16 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                     b.info(&at(&base, "Traits"), traits.join(", "));
                 }
             }
-            let jobs: Vec<String> = s.careers.iter().filter_map(|&(c, l)| name2(CAREERS, c).map(|n| format!("{n}|{l}"))).collect();
+            let mut jobs = vec![];
+            for c in &s.careers {
+                match (name2(CAREERS, c.id), c.range) {
+                    (Some(n), (0, 0)) => jobs.push(format!("{n}|{}", c.level)),
+                    (Some(n), (lo, hi)) => {
+                        b.ranged(&[&base[..], &["Job level", n]].concat(), c.level_at, Kind::U32, lo.into(), hi.into());
+                    }
+                    (None, _) => {}
+                }
+            }
             if !jobs.is_empty() {
                 b.info(&at(&base, "Careers"), jobs.join(", "));
             }
@@ -972,7 +1048,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             first.get_or_insert(here);
         }
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(tx("Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have); jobs are shown but not changed. Satisfaction points and each pair's friendship and romance are saved back too.")))
+    Ok(b.finish(KIND, Checksum::None).with_note(tx("Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have). Satisfaction points and each pair's friendship and romance are saved back too.")))
 }
 
 /// Skill level of `max` for the skill `name` (an English name from `SKILLS`).
@@ -1016,6 +1092,21 @@ pub fn rebuild(original: &[u8], flat: &[u8]) -> Result<Vec<u8>, String> {
             if was != now && (1..=10).contains(&now) {
                 body[spot.at..spot.at + 4].copy_from_slice(&LEVELS[now as usize - 1].to_le_bytes());
             }
+        }
+    }
+    // Jobs: the level on the track and the level shown, a byte each, move together.
+    for ((a, b), at) in os.iter().zip(&ns).zip(&sims) {
+        if a.careers.len() != b.careers.len() || a.careers.len() != at.careers.len() {
+            return Err(damaged());
+        }
+        for ((x, y), job) in a.careers.iter().zip(&b.careers).zip(&at.careers) {
+            if x.level == y.level {
+                continue;
+            }
+            let ((lo, hi), [track, shown]) = job.range.ok_or_else(damaged)?;
+            let now = u8::try_from(y.level).ok().filter(|l| (lo..=hi).contains(l)).ok_or_else(damaged)?;
+            body[track] = now - lo;
+            body[shown] = now;
         }
     }
     // Relationships: the four bytes of each changed friendship or romance value, in place.
@@ -1133,6 +1224,7 @@ pub fn rebuild(original: &[u8], flat: &[u8]) -> Result<Vec<u8>, String> {
             let want = if now == was { was } else { f32::from_bits(now).clamp(-100.0, 100.0).to_bits() };
             u32_of(&back, x.1) == want
         }) && a.skills.iter().zip(&b.skills).all(|(x, y)| back[x.2] == flat[y.2])
+            && a.careers.iter().map(|c| (c.id, c.level)).eq(b.careers.iter().map(|c| (c.id, c.level)))
             && ids(&a.traits) == ids(&b.traits)
             && match (a.points, b.points, o.points) {
                 (Some(x), Some(y), Some(z)) => {
@@ -1208,6 +1300,8 @@ pub(crate) mod tests {
             put_varint(&mut traits, t);
         }
         let mut job = fld(1, 0, 9231, &[]);
+        job.extend(fld(2, 0, 9233, &[]));
+        job.extend(fld(3, 0, 2, &[]));
         job.extend(fld(4, 0, 3, &[]));
         let mut attrs = fld(2, 2, 0, &needs);
         attrs.extend(fld(10, 2, 0, &fld(1, 2, 0, &traits)));
@@ -1304,7 +1398,7 @@ pub(crate) mod tests {
             assert_eq!(v(&doc, &format!("{BELLA}/Other skills")), Some(Value::from("Knitting|5")));
             assert_eq!(v(&doc, &format!("{BELLA}/Traits/Trait 1")), Some(Value::from("Cheerful")));
             assert_eq!(v(&doc, &format!("{BELLA}/Traits/Trait 2")), Some(Value::from("Genius")));
-            assert_eq!(v(&doc, &format!("{BELLA}/Careers")), Some(Value::from("Culinary|3")));
+            assert_eq!(v(&doc, &format!("{BELLA}/Job level/Culinary")), Some(Value::from(3)));
             assert_eq!(rebuild(&d, &doc.to_bytes().unwrap()).unwrap(), d);
 
             doc.set(&format!("{BELLA}/Needs/Energy"), Value::from(100)).unwrap();
@@ -1334,6 +1428,30 @@ pub(crate) mod tests {
     }
 
     #[test]
+    fn a_job_level_moves_on_its_track() {
+        let d = package();
+        let mut doc = parse(&flatten(&d).unwrap()).unwrap();
+        let p = format!("{BELLA}/Job level/Culinary");
+        // Culinary splits after level 5.
+        assert!(doc.set(&p, Value::from(6)).is_err());
+        assert!(doc.set(&p, Value::from(0)).is_err());
+        doc.set(&p, Value::from(5)).unwrap();
+        doc.set(&format!("{BELLA}/Traits/Trait 1"), Value::from("Bookworm")).unwrap();
+        let out = rebuild(&d, &doc.to_bytes().unwrap()).unwrap();
+        assert_eq!(parse(&flatten(&out).unwrap()).unwrap().view.pointer(&p), Some(&Value::from(5)));
+        let body = body_of(&out).unwrap();
+        let sims = sims_at(&body).unwrap();
+        let (_, [track, shown]) = sims[0].careers[0].range.unwrap();
+        assert_eq!((body[track], body[shown]), (4, 5));
+        // A branch starts where the first track ends and goes to 10.
+        assert_eq!(job_range(9231, 4, 10), Some((6, 10)));
+        assert_eq!(job_range(107230, 7, 8), Some((1, 10)));
+        assert_eq!(job_range(9231, 5, 6), None, "above the first track's end");
+        assert_eq!(job_range(186513, 0, 1), None, "a career without known levels");
+        assert_eq!(job_range(135363, 0, 0), None);
+    }
+
+    #[test]
     fn a_trait_is_swapped_for_another() {
         let d = package();
         let mut doc = parse(&flatten(&d).unwrap()).unwrap();
@@ -1348,7 +1466,7 @@ pub(crate) mod tests {
         assert_eq!(v(&again, &format!("{BELLA}/Traits/Trait 2")), Some(Value::from("Genius")));
         assert_eq!(v(&again, "/Households/Goth/Funds"), Some(Value::from(30_000)));
         assert_eq!(v(&again, &format!("{BELLA}/Skills/Painting")), Some(Value::from(6)));
-        assert_eq!(v(&again, &format!("{BELLA}/Careers")), Some(Value::from("Culinary|3")));
+        assert_eq!(v(&again, &format!("{BELLA}/Job level/Culinary")), Some(Value::from(3)));
         assert_eq!(v(&again, &format!("{BELLA}/Needs/Hunger")), Some(Value::from(54)));
         // The hidden trait (id 1) stays where it was.
         let sims = sims_at(&body_of(&out).unwrap()).unwrap();
@@ -1400,7 +1518,7 @@ pub(crate) mod tests {
         assert_eq!(v(&again, "/Households/Goth/Funds"), Some(Value::from(30_000)));
         assert_eq!(v(&again, &format!("{MORT}/Relationships/Bella Goth/Friendship")), Some(Value::from(-35)));
         assert_eq!(again.view, doc.view);
-        assert_eq!(body_of(&out).unwrap().len(), body_of(&d).unwrap().len() + 3);
+        assert_eq!(body_of(&out).unwrap().len(), body_of(&d).unwrap().len() + 4);
         assert_eq!(rebuild(&out, &flatten(&out).unwrap()).unwrap(), out);
         // Out-of-range values are refused when typed.
         assert!(doc.set(&format!("{BELLA}/Relationships/Mortimer Goth/Romance"), Value::from(101)).is_err());
@@ -1447,6 +1565,21 @@ pub(crate) mod tests {
                     needs += s.get("Needs").and_then(|k| k.as_object()).map_or(0, |m| m.len());
                 }
             }
+            // Every job that can change goes to its top level and reads back.
+            let mut jobs = doc.clone();
+            let mut n = 0;
+            for (h, hv) in &houses {
+                for (who, sv) in hv.get("Sims").and_then(|s| s.as_object()).into_iter().flatten() {
+                    for name in sv.get("Job level").and_then(|j| j.as_object()).into_iter().flat_map(|m| m.keys()) {
+                        let p = ["Households", h, "Sims", who, "Job level", name].iter().map(|k| format!("/{}", crate::json_view::pointer_escape(k))).collect::<String>();
+                        let top = (1..=10).rev().find(|l| jobs.set(&p, Value::from(*l)).is_ok()).unwrap();
+                        assert!(top > 2, "{p}");
+                        n += 1;
+                    }
+                }
+            }
+            rebuild(&d, &jobs.to_bytes().unwrap()).unwrap();
+            println!("{n} jobs");
             println!("{path}: {} households, {sims} Sims, {skills} editable skills, {needs} needs", houses.len());
             assert_eq!(rebuild(&d, &doc.to_bytes().unwrap()).unwrap(), d);
             // A household with a Sim who has a skill and needs.

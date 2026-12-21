@@ -1751,7 +1751,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if data.starts_with(b"DBPF") {
         if fmt::sims4::looks_package(data) {
             if let Some(flat) = fmt::sims4::flatten(data) {
-                ctx.hint = Some(tx("The Sims 4 save: households, their funds and each Sim's needs, skills, traits and jobs are shown; funds, needs and skill levels are written back into the game data, which is stored uncompressed (the file grows). Close the game first.").into());
+                ctx.hint = Some(tx("The Sims 4 save: the file grows when you save. Close the game first.").into());
                 return Some((Layer::Dbpf4 { original: Arc::new(data.to_vec()) }, flat));
             }
         }

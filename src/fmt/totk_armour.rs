@@ -627,6 +627,14 @@ pub fn level(id: &str) -> Option<usize> {
     UPGRADES.iter().find_map(|g| g.iter().position(|x| *x == n))
 }
 
+/// The id of the same piece at upgrade level `to`, if the game has it.
+pub fn at_level(id: &str, to: usize) -> Option<&'static str> {
+    let n = number(id);
+    let group = UPGRADES.iter().find(|g| g.contains(&n.as_str()))?;
+    let wanted = id.replacen(&n, group.get(to)?, 1);
+    NAMES.binary_search_by(|(k, _)| (*k).cmp(&wanted)).ok().map(|i| NAMES[i].0)
+}
+
 /// Whether the piece (or the piece it upgrades from) can be dyed.
 pub fn dyeable(id: &str) -> bool {
     let n = number(id);
