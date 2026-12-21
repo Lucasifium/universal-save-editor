@@ -463,6 +463,24 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
 
+    // The Avatar Project's bar is the sum of the points kept on the alien fortress and on each
+    // facility still standing. A facility without points leaves the value out.
+    for (_, p) in &objs {
+        let source = get(p, "Source").and_then(|x| x.name_value(d)).unwrap_or_default();
+        let place = match source.as_str() {
+            "MissionSource_Final" => "Fortress".to_string(),
+            "MissionSource_AlienNetwork" => {
+                let region = get(p, "Region").and_then(|r| get(r.sub.first()?, "ObjectID")?.int(d)).and_then(|id| template(by_id.get(&id)?));
+                format!("Facility {}", region.unwrap_or_default().trim_start_matches("WorldRegion_"))
+            }
+            _ => continue,
+        };
+        let live = get(p, "Available").is_some_and(|a| a.ty == "BoolProperty" && d.get(a.at) == Some(&1));
+        if let Some(x) = get(p, "Doom").filter(|x| live && x.int(d).is_some()) {
+            b.ranged(&["Avatar Project", place.trim()], x.at, Kind::I32, 0, 12);
+        }
+    }
+
     // Soldiers.
     let mut n = 0;
     for (id, p) in &objs {
@@ -496,6 +514,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                     let r: Vec<&str> = pp.iter().map(String::as_str).collect();
                     if kind == Kind::I32 {
                         b.ranged(&r, x.at, kind, 0, i32::MAX as i64);
+                        // The rank decides which abilities can be learned.
+                        if label == "Rank" {
+                            b.moves(&r);
+                        }
                     } else {
                         b.field(&r, x.at, kind);
                     }
@@ -776,6 +798,20 @@ pub(crate) mod tests {
         let mut back = back;
         back.set(&format!("/Soldiers/{}/Forget ability/Rank 1.2: PistolStandardShot", crate::tree::esc(&key)), json!("Forget")).unwrap();
         assert_eq!(back.to_bytes().unwrap(), d);
+    }
+
+    #[test]
+    fn a_changed_rank_reads_back() {
+        for rank in [0, 1, 7] {
+            let mut doc = parse(&sample()).unwrap();
+            doc.set("/Soldiers/0020 Ana Test/Rank", rank.into()).unwrap();
+            let back = parse(&doc.to_bytes().unwrap()).unwrap();
+            assert_eq!(back.view.pointer("/Soldiers/0020 Ana Test/Rank"), Some(&rank.into()));
+            assert!(doc.reshaped() && doc.agrees_with(&back), "{rank}");
+            let mut other = back;
+            other.set("/Soldiers/0020 Ana Test/Rank", 5.into()).unwrap();
+            assert!(!doc.agrees_with(&other), "{rank}");
+        }
     }
 
     #[test]

@@ -238,7 +238,7 @@ impl Actor {
     }
 }
 
-fn pretty(id: &str, prefix: &str) -> String {
+pub(super) fn pretty(id: &str, prefix: &str) -> String {
     let s = id.strip_prefix(prefix).unwrap_or(id);
     s.split('_')
         .filter(|w| !w.is_empty())
