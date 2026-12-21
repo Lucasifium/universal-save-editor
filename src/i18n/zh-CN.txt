@@ -7305,7 +7305,7 @@ Human players
 = 人类玩家
 
 Humanity
-= Humanity
+= 人性
 
 Humanity gained
 = 获得的 Humanity
@@ -12469,9 +12469,6 @@ career/playerAttributes.json inside a career save slot's newest autosave folder 
 carried
 = 携带中
 
-chest name or item
-= 箱子名称或物品
-
 count
 = 数量
 
@@ -12498,12 +12495,6 @@ generalprogress.bepis in the save slot folder. Each weapon variant is 1 when own
 
 in hand
 = 持有
-
-item
-= 物品
-
-item name
-= 物品名称
 
 level {0} at {1}
 = {1} 时等级 {0}
@@ -13002,7 +12993,7 @@ Steps
 = 步数
 
 Vigor
-= 力量
+= 生命力
 
 Slot 1: party
 = 存档位 1:队伍
@@ -36865,9 +36856,6 @@ Hatchet
 Onmyo magic
 = 阴阳术
 
-Proficiency experience
-= 熟练度经验
-
 Samurai
 = 武士
 
@@ -39540,9 +39528,6 @@ World's game mode
 = 世界的游戏模式
 
 # data/games/nioh-2.toml (items)
-Smithing materials
-= 锻造材料
-
 Soul cores
 = 魂代
 
@@ -39947,9 +39932,6 @@ No needs found.
 Need
 = 需求
 
-From 0 (empty) to 1 (full).
-= 从 0（空）到 1（满）。
-
 Health conditions
 = 健康状况
 
@@ -40046,9 +40028,6 @@ Familiarity
 
 Gear ({0})
 = 装备（{0}）
-
-a name or an effect
-= 名称或效果
 
 # src/fmt/totk.rs
 Shields
@@ -41116,3 +41095,48 @@ This save ({0} MB) is too big to open as a tree in the browser version, so it is
 
 it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
 = 文件对浏览器版本来说太大（{0} MB，上限为 {1} MB）。请使用桌面版应用打开它。
+
+From 0% (empty) to 100% (full).
+= 从 0%（空）到 100%（满）。
+
+Grade (0-4)
+= 等级（0-4）
+
+Move {0}
+= 招式 {0}
+
+Under construction
+= 建造中
+
+Level comes from experience ({0} for level 99).
+= 等级由经验值决定（99级需要{0}）。
+
+Drinking
+= 酒量
+
+Reading
+= 阅读
+
+Horsemanship
+= 马术
+
+Pickpocketing
+= 扒窃
+
+Mace
+= 钉锤
+
+{0} by enemies
+= 被敌人击杀{0}次
+
+{0} by players
+= 被玩家击杀{0}次
+
+Backpack slots
+= 背包格数
+
+House upgrades
+= 房屋升级
+
+Deepest mine level
+= 矿井最深层数

@@ -658,8 +658,8 @@ pub(super) const MOONLIGHTER: Spec = Spec {
     }],
     lists: &[],
     tables: &[
-        Table { title: "Backpack", path: "/gameSlot/willInventory", name: &["/name"], only: &[], cols: &[("Quantity", "/quantity"), ("Enchantment level", "/enchantmentLevel")], names: &[] },
-        Table { title: "Equipped", path: "/gameSlot/willEquippedItems", name: &["/name"], only: &[], cols: &[("Quantity", "/quantity"), ("Enchantment level", "/enchantmentLevel")], names: &[] },
+        Table { title: "Backpack", path: "/gameSlot/willInventory", name: &["/name"], only: &["!"], cols: &[("Quantity", "/quantity"), ("Enchantment level", "/enchantmentLevel")], names: &[] },
+        Table { title: "Equipped", path: "/gameSlot/willEquippedItems", name: &["/name"], only: &["!"], cols: &[("Quantity", "/quantity"), ("Enchantment level", "/enchantmentLevel")], names: &[] },
     ],
 };
 

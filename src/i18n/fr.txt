@@ -7296,7 +7296,7 @@ Human players
 = Joueurs humains
 
 Humanity
-= Humanity
+= Humanité
 
 Humanity gained
 = Humanity gagnée
@@ -12412,9 +12412,6 @@ career/playerAttributes.json inside a career save slot's newest autosave folder 
 carried
 = Porté
 
-chest name or item
-= nom du coffre ou objet
-
 count
 = nombre
 
@@ -12441,12 +12438,6 @@ generalprogress.bepis in the save slot folder. Each weapon variant is 1 when own
 
 in hand
 = en main
-
-item
-= objet
-
-item name
-= nom de l'objet
 
 level {0} at {1}
 = niveau {0} à {1}
@@ -36821,9 +36812,6 @@ Hatchet
 Onmyo magic
 = Magie onmyo
 
-Proficiency experience
-= Expérience de maîtrise
-
 Samurai
 = Samouraï
 
@@ -39496,9 +39484,6 @@ World's game mode
 = Mode de jeu du monde
 
 # data/games/nioh-2.toml (items)
-Smithing materials
-= Matériaux de forge
-
 Soul cores
 = Noyaux d'âme
 
@@ -39903,9 +39888,6 @@ No needs found.
 Need
 = Besoin
 
-From 0 (empty) to 1 (full).
-= De 0 (vide) à 1 (plein).
-
 Health conditions
 = États de santé
 
@@ -40002,9 +39984,6 @@ Familiarity
 
 Gear ({0})
 = Équipement ({0})
-
-a name or an effect
-= un nom ou un effet
 
 # src/fmt/totk.rs
 Shields
@@ -41072,3 +41051,48 @@ This save ({0} MB) is too big to open as a tree in the browser version, so it is
 
 it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
 = il est trop gros pour la version navigateur ({0} Mo, pour un maximum de {1} Mo). Utilisez l'application de bureau pour celui-ci.
+
+From 0% (empty) to 100% (full).
+= De 0 % (vide) à 100 % (plein).
+
+Grade (0-4)
+= Grade (0-4)
+
+Move {0}
+= Capacité {0}
+
+Under construction
+= En construction
+
+Level comes from experience ({0} for level 99).
+= Le niveau découle de l'expérience ({0} pour le niveau 99).
+
+Drinking
+= Boisson
+
+Reading
+= Lecture
+
+Horsemanship
+= Équitation
+
+Pickpocketing
+= Vol à la tire
+
+Mace
+= Masse
+
+{0} by enemies
+= {0} par des ennemis
+
+{0} by players
+= {0} par des joueurs
+
+Backpack slots
+= Emplacements du sac
+
+House upgrades
+= Améliorations de la maison
+
+Deepest mine level
+= Niveau le plus profond de la mine

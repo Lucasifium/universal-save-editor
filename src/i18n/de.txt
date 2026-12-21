@@ -7322,7 +7322,7 @@ Human players
 = Menschliche Spieler
 
 Humanity
-= Humanity
+= Menschlichkeit
 
 Humanity gained
 = Erhaltene Humanity
@@ -12402,9 +12402,6 @@ career/playerAttributes.json inside a career save slot's newest autosave folder 
 carried
 = Getragen
 
-chest name or item
-= Truhenname oder Gegenstand
-
 count
 = Anzahl
 
@@ -12431,12 +12428,6 @@ generalprogress.bepis in the save slot folder. Each weapon variant is 1 when own
 
 in hand
 = in der Hand
-
-item
-= Gegenstand
-
-item name
-= Gegenstandsname
 
 level {0} at {1}
 = Level {0} bei {1}
@@ -36815,9 +36806,6 @@ Hatchet
 Onmyo magic
 = Onmyo-Magie
 
-Proficiency experience
-= Fertigkeitserfahrung
-
 Samurai
 = Samurai
 
@@ -39490,9 +39478,6 @@ World's game mode
 = Spielmodus der Welt
 
 # data/games/nioh-2.toml (items)
-Smithing materials
-= Schmiedematerialien
-
 Soul cores
 = Seelenkerne
 
@@ -39897,9 +39882,6 @@ No needs found.
 Need
 = Bedürfnis
 
-From 0 (empty) to 1 (full).
-= Von 0 (leer) bis 1 (voll).
-
 Health conditions
 = Gesundheitszustände
 
@@ -39996,9 +39978,6 @@ Familiarity
 
 Gear ({0})
 = Ausrüstung ({0})
-
-a name or an effect
-= ein Name oder Effekt
 
 # src/fmt/totk.rs
 Shields
@@ -41066,3 +41045,48 @@ This save ({0} MB) is too big to open as a tree in the browser version, so it is
 
 it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
 = sie ist zu groß für die Browser-Version ({0} MB, höchstens {1} MB). Verwenden Sie dafür die Desktop-App.
+
+From 0% (empty) to 100% (full).
+= Von 0 % (leer) bis 100 % (voll).
+
+Grade (0-4)
+= Stufe (0-4)
+
+Move {0}
+= Attacke {0}
+
+Under construction
+= Im Bau
+
+Level comes from experience ({0} for level 99).
+= Die Stufe ergibt sich aus der Erfahrung ({0} für Stufe 99).
+
+Drinking
+= Trinken
+
+Reading
+= Lesen
+
+Horsemanship
+= Reiten
+
+Pickpocketing
+= Taschendiebstahl
+
+Mace
+= Streitkolben
+
+{0} by enemies
+= {0} durch Gegner
+
+{0} by players
+= {0} durch Spieler
+
+Backpack slots
+= Rucksackplätze
+
+House upgrades
+= Hausausbauten
+
+Deepest mine level
+= Tiefste Minenebene

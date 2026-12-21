@@ -12399,9 +12399,6 @@ career/playerAttributes.json inside a career save slot's newest autosave folder 
 carried
 = trasportato
 
-chest name or item
-= nome del baule o oggetto
-
 count
 = quantità
 
@@ -12428,12 +12425,6 @@ generalprogress.bepis in the save slot folder. Each weapon variant is 1 when own
 
 in hand
 = in mano
-
-item
-= oggetto
-
-item name
-= nome oggetto
 
 level {0} at {1}
 = livello {0} a {1}
@@ -36816,9 +36807,6 @@ Hatchet
 Onmyo magic
 = Magia onmyo
 
-Proficiency experience
-= Esperienza di competenza
-
 Samurai
 = Samurai
 
@@ -39491,9 +39479,6 @@ World's game mode
 = Modalità di gioco del mondo
 
 # data/games/nioh-2.toml (items)
-Smithing materials
-= Materiali di forgiatura
-
 Soul cores
 = Nuclei dell'anima
 
@@ -39901,9 +39886,6 @@ No needs found.
 Need
 = Bisogno
 
-From 0 (empty) to 1 (full).
-= Da 0 (vuoto) a 1 (pieno).
-
 Health conditions
 = Condizioni di salute
 
@@ -40000,9 +39982,6 @@ Familiarity
 
 Gear ({0})
 = Equipaggiamento ({0})
-
-a name or an effect
-= un nome o un effetto
 
 # src/fmt/totk.rs
 Shields
@@ -41070,3 +41049,48 @@ This save ({0} MB) is too big to open as a tree in the browser version, so it is
 
 it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
 = è troppo grande per la versione browser ({0} MB, il massimo è {1} MB). Per questo usa l'app desktop.
+
+From 0% (empty) to 100% (full).
+= Da 0% (vuoto) a 100% (pieno).
+
+Grade (0-4)
+= Grado (0-4)
+
+Move {0}
+= Mossa {0}
+
+Under construction
+= In costruzione
+
+Level comes from experience ({0} for level 99).
+= Il livello dipende dall'esperienza ({0} per il livello 99).
+
+Drinking
+= Bere
+
+Reading
+= Lettura
+
+Horsemanship
+= Equitazione
+
+Pickpocketing
+= Borseggio
+
+Mace
+= Mazza
+
+{0} by enemies
+= {0} per i nemici
+
+{0} by players
+= {0} per i giocatori
+
+Backpack slots
+= Spazi dello zaino
+
+House upgrades
+= Migliorie della casa
+
+Deepest mine level
+= Livello più profondo della miniera

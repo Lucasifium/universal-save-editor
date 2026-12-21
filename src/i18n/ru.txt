@@ -12399,9 +12399,6 @@ career/playerAttributes.json inside a career save slot's newest autosave folder 
 carried
 = в руках
 
-chest name or item
-= название сундука или предмета
-
 count
 = количество
 
@@ -12428,12 +12425,6 @@ generalprogress.bepis in the save slot folder. Each weapon variant is 1 when own
 
 in hand
 = в руке
-
-item
-= предмет
-
-item name
-= название предмета
 
 level {0} at {1}
 = уровень {0} на {1}
@@ -12929,7 +12920,7 @@ Steps
 = Шаги
 
 Vigor
-= Сила
+= Жизненная сила
 
 Slot 1: party
 = Слот 1: группа
@@ -36814,9 +36805,6 @@ Hatchet
 Onmyo magic
 = Магия онмё
 
-Proficiency experience
-= Опыт мастерства
-
 Samurai
 = Самурай
 
@@ -39489,9 +39477,6 @@ World's game mode
 = Режим игры мира
 
 # data/games/nioh-2.toml (items)
-Smithing materials
-= Кузнечные материалы
-
 Soul cores
 = Ядра душ
 
@@ -39896,9 +39881,6 @@ No needs found.
 Need
 = Потребность
 
-From 0 (empty) to 1 (full).
-= От 0 (пусто) до 1 (полно).
-
 Health conditions
 = Состояния здоровья
 
@@ -39995,9 +39977,6 @@ Familiarity
 
 Gear ({0})
 = Снаряжение ({0})
-
-a name or an effect
-= название или эффект
 
 # src/fmt/totk.rs
 Shields
@@ -41065,3 +41044,48 @@ This save ({0} MB) is too big to open as a tree in the browser version, so it is
 
 it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
 = он слишком велик для браузерной версии ({0} МБ, а предел {1} МБ). Используйте для него настольное приложение.
+
+From 0% (empty) to 100% (full).
+= От 0 % (пусто) до 100 % (полно).
+
+Grade (0-4)
+= Уровень (0–4)
+
+Move {0}
+= Приём {0}
+
+Under construction
+= Строится
+
+Level comes from experience ({0} for level 99).
+= Уровень определяется опытом ({0} для 99-го уровня).
+
+Drinking
+= Выпивка
+
+Reading
+= Чтение
+
+Horsemanship
+= Верховая езда
+
+Pickpocketing
+= Карманные кражи
+
+Mace
+= Булава
+
+{0} by enemies
+= от врагов: {0}
+
+{0} by players
+= от игроков: {0}
+
+Backpack slots
+= Ячейки рюкзака
+
+House upgrades
+= Улучшения дома
+
+Deepest mine level
+= Самый глубокий уровень шахты

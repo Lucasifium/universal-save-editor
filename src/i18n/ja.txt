@@ -7318,7 +7318,7 @@ Human players
 = 人間のプレイヤー
 
 Humanity
-= Humanity
+= 人間性
 
 Humanity gained
 = 獲得したHumanity
@@ -12498,9 +12498,6 @@ career/playerAttributes.json inside a career save slot's newest autosave folder 
 carried
 = 所持
 
-chest name or item
-= チェスト名またはアイテム
-
 count
 = 個数
 
@@ -12527,12 +12524,6 @@ generalprogress.bepis in the save slot folder. Each weapon variant is 1 when own
 
 in hand
 = 所持中
-
-item
-= アイテム
-
-item name
-= アイテム名
 
 level {0} at {1}
 = {1} でレベル {0}
@@ -13020,13 +13011,13 @@ Speed
 = 素早さ
 
 Stamina
-= 体力
+= スタミナ
 
 Steps
 = 歩数
 
 Vigor
-= 力
+= 生命力
 
 Slot 1: party
 = スロット 1: パーティ
@@ -36939,9 +36930,6 @@ Hatchet
 Onmyo magic
 = 陰陽術
 
-Proficiency experience
-= 熟練度経験値
-
 Samurai
 = 侍
 
@@ -39571,9 +39559,6 @@ World's game mode
 = ワールドのゲームモード
 
 # data/games/nioh-2.toml (items)
-Smithing materials
-= 鍛冶素材
-
 Soul cores
 = 魂代
 
@@ -39980,9 +39965,6 @@ No needs found.
 Need
 = 欲求
 
-From 0 (empty) to 1 (full).
-= 0（空）から1（満タン）まで。
-
 Health conditions
 = 健康状態
 
@@ -40079,9 +40061,6 @@ Familiarity
 
 Gear ({0})
 = 装備（{0}）
-
-a name or an effect
-= 名前または効果
 
 # src/fmt/totk.rs
 Shields
@@ -41149,3 +41128,48 @@ This save ({0} MB) is too big to open as a tree in the browser version, so it is
 
 it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
 = ブラウザー版で開くには大きすぎます（{0} MB、上限は {1} MB）。デスクトップ版のアプリで開いてください。
+
+From 0% (empty) to 100% (full).
+= 0%（空）から100%（満タン）まで。
+
+Grade (0-4)
+= グレード（0～4）
+
+Move {0}
+= わざ{0}
+
+Under construction
+= 建設中
+
+Level comes from experience ({0} for level 99).
+= レベルは経験値で決まります（レベル99は{0}）。
+
+Drinking
+= 飲酒
+
+Reading
+= 読書
+
+Horsemanship
+= 馬術
+
+Pickpocketing
+= スリ
+
+Mace
+= メイス
+
+{0} by enemies
+= 敵により{0}回
+
+{0} by players
+= プレイヤーにより{0}回
+
+Backpack slots
+= バックパックの枠数
+
+House upgrades
+= 家の改築
+
+Deepest mine level
+= 鉱山の最深階
