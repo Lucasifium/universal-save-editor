@@ -105,7 +105,7 @@ impl App {
                         let (name, context, group) = match self.model.by_ptr.get(p.as_str()) {
                             Some(&i) => {
                                 let r = &self.model.rows[i];
-                                (value_name(self.tab == Tab::Game, r.name()), r.context().to_string(), self.model.sections[r.section].title.clone())
+                                (value_name(self.tab == Tab::Game, r.name()), self.model.context(i), self.model.sections[r.section()].title.clone())
                             }
                             None => (p.clone(), String::new(), String::new()),
                         };

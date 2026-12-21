@@ -6,6 +6,7 @@
 //! backend only the leaves that changed, so anything the editor doesn't understand is
 //! written back untouched.
 
+use crate::pointers::PtrMap;
 use serde_json::{Map, Number, Value};
 use std::collections::{HashMap, HashSet};
 use std::sync::Arc;
@@ -47,6 +48,11 @@ pub trait Backend: std::fmt::Debug + Send + Sync {
     fn reshapes(&self, _leaf: usize) -> bool {
         false
     }
+    /// After a layout-changing save: is `other` (the file read back) what `changes` should have
+    /// made of it? `None` when the format leaves that to the comparison in `TreeDoc`.
+    fn agrees(&self, _view: &Value, _changes: &[(usize, Value)], _other: &Value) -> Option<bool> {
+        None
+    }
     /// Extra decoded data a game screen draws from (e.g. a Terraria world's tile grid),
     /// too big for the value tree.
     fn attachment(&self) -> Option<Arc<dyn std::any::Any + Send + Sync>> {
@@ -69,7 +75,7 @@ impl Clone for Box<dyn Backend> {
 /// data handed to its screen (`TreeDoc::attach`).
 #[derive(Debug)]
 struct Limited {
-    inner: Box<dyn Backend>,
+    inner: Arc<dyn Backend>,
     leaves: std::collections::HashSet<usize>,
     lo: i64,
     hi: i64,
@@ -107,6 +113,9 @@ impl Backend for Limited {
     fn reshapes(&self, leaf: usize) -> bool {
         self.inner.reshapes(leaf)
     }
+    fn agrees(&self, view: &Value, changes: &[(usize, Value)], other: &Value) -> Option<bool> {
+        self.inner.agrees(view, changes, other)
+    }
     fn attachment(&self) -> Option<Arc<dyn std::any::Any + Send + Sync>> {
         self.extra.clone().or_else(|| self.inner.attachment())
     }
@@ -121,7 +130,7 @@ impl Backend for Limited {
 /// A format's own backend, plus one shown value that is worked out from an edited one.
 #[derive(Debug)]
 struct Follows {
-    inner: Box<dyn Backend>,
+    inner: Arc<dyn Backend>,
     leaf: usize,
     source: String,
     target: String,
@@ -159,6 +168,9 @@ impl Backend for Follows {
     fn reshapes(&self, leaf: usize) -> bool {
         self.inner.reshapes(leaf)
     }
+    fn agrees(&self, view: &Value, changes: &[(usize, Value)], other: &Value) -> Option<bool> {
+        self.inner.agrees(view, changes, other)
+    }
     fn attachment(&self) -> Option<Arc<dyn std::any::Any + Send + Sync>> {
         self.inner.attachment()
     }
@@ -170,20 +182,69 @@ impl Backend for Follows {
     }
 }
 
+/// A value tree that copies share until one of them is changed: the first change copies the
+/// tree. A document is kept three times over (as shown, as read, and as saved last), and the
+/// tree of a big save is hundreds of megabytes.
+#[derive(Clone, Debug, Default)]
+pub struct Shared(Arc<Value>);
+
+impl std::ops::Deref for Shared {
+    type Target = Value;
+    fn deref(&self) -> &Value {
+        &self.0
+    }
+}
+
+impl std::ops::DerefMut for Shared {
+    fn deref_mut(&mut self) -> &mut Value {
+        Arc::make_mut(&mut self.0)
+    }
+}
+
+impl From<Value> for Shared {
+    fn from(v: Value) -> Self {
+        Self(Arc::new(v))
+    }
+}
+
+impl std::fmt::Display for Shared {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        self.0.fmt(f)
+    }
+}
+
+impl serde::Serialize for Shared {
+    fn serialize<S: serde::Serializer>(&self, s: S) -> Result<S::Ok, S::Error> {
+        self.0.serialize(s)
+    }
+}
+
+impl PartialEq for Shared {
+    fn eq(&self, other: &Self) -> bool {
+        Arc::ptr_eq(&self.0, &other.0) || self.0 == other.0
+    }
+}
+
+impl PartialEq<Value> for Shared {
+    fn eq(&self, other: &Value) -> bool {
+        *self.0 == *other
+    }
+}
+
 #[derive(Clone, Debug)]
 pub struct TreeDoc {
     /// Friendly display tree shown/edited in the UI.
-    pub view: Value,
-    original: Value,
+    pub view: Shared,
+    original: Shared,
     /// JSON pointer in `view` → leaf id. Pointers not listed here are read-only.
-    pub editable: HashMap<String, usize>,
+    pub editable: PtrMap,
     /// Short format name for the UI ("Ren'Py save", "Minecraft NBT", …).
     pub kind_name: String,
     /// Top-level sections hidden unless "Advanced" is on.
     pub advanced: Vec<String>,
     /// Something the player should know about this format (shown once on open).
     pub note: Option<String>,
-    backend: Box<dyn Backend>,
+    backend: Arc<dyn Backend>,
     /// Values changed as a consequence of the last `set` (pointer, before, after).
     derived_log: Vec<(String, Value, Value)>,
     /// Ranges already worked out by `range` (asking some formats is slow).
@@ -194,7 +255,7 @@ pub struct TreeDoc {
 }
 
 #[derive(Debug, Default)]
-struct AliasCache(std::sync::OnceLock<HashMap<usize, Vec<String>>>);
+struct AliasCache(std::sync::OnceLock<HashMap<usize, Vec<u32>>>);
 
 impl Clone for AliasCache {
     fn clone(&self) -> Self {
@@ -212,8 +273,9 @@ impl Clone for RangeCache {
 }
 
 impl TreeDoc {
-    pub fn new(view: Value, editable: HashMap<String, usize>, kind_name: impl Into<String>, backend: Box<dyn Backend>) -> Self {
-        Self { original: view.clone(), view, editable, kind_name: kind_name.into(), advanced: vec![], note: None, backend, derived_log: vec![], ranges: RangeCache::default(), aliases: AliasCache::default() }
+    pub fn new(view: Value, editable: impl Into<PtrMap>, kind_name: impl Into<String>, backend: Box<dyn Backend>) -> Self {
+        let (view, backend) = (Shared::from(view), Arc::from(backend));
+        Self { original: view.clone(), view, editable: editable.into(), kind_name: kind_name.into(), advanced: vec![], note: None, backend, derived_log: vec![], ranges: RangeCache::default(), aliases: AliasCache::default() }
     }
 
     /// See `Backend::attachment`.
@@ -231,7 +293,7 @@ impl TreeDoc {
         self
     }
 
-    pub fn view_and_editable(&mut self) -> (&mut Value, &HashMap<String, usize>) {
+    pub fn view_and_editable(&mut self) -> (&mut Value, &PtrMap) {
         (&mut self.view, &self.editable)
     }
 
@@ -268,16 +330,27 @@ impl TreeDoc {
         if let Some(leaf) = leaf {
             let editable = &self.editable;
             let shared = self.aliases.0.get_or_init(|| {
-                let mut by_leaf: HashMap<usize, Vec<String>> = HashMap::new();
-                for (p, &l) in editable {
-                    by_leaf.entry(l).or_default().push(p.clone());
+                // Most leaves are shown once: find the repeated ones before listing any.
+                let (mut seen, mut twice) = (HashSet::new(), HashMap::new());
+                for (_, l) in editable.nodes() {
+                    if !seen.insert(l) {
+                        twice.insert(l, vec![]);
+                    }
                 }
-                by_leaf.retain(|_, ps| ps.len() > 1);
-                by_leaf
+                drop(seen);
+                if !twice.is_empty() {
+                    for (n, l) in editable.nodes() {
+                        if let Some(ns) = twice.get_mut(&l) {
+                            ns.push(n);
+                        }
+                    }
+                }
+                twice
             });
-            for p in shared.get(&leaf).into_iter().flatten() {
+            for &n in shared.get(&leaf).into_iter().flatten() {
+                let p = self.editable.ptr(n);
                 if p != ptr {
-                    if let Some(t) = self.view.pointer_mut(p) {
+                    if let Some(t) = self.view.pointer_mut(&p) {
                         *t = v.clone();
                         aliases += 1;
                     }
@@ -316,7 +389,7 @@ impl TreeDoc {
     /// Holds the whole numbers at `pointers` to `lo..=hi`, on top of what the format allows.
     pub fn limit(&mut self, pointers: &[String], lo: i64, hi: i64) {
         let leaves = pointers.iter().filter_map(|p| self.editable.get(p).copied()).collect();
-        self.backend = Box::new(Limited { inner: self.backend.clone(), leaves, lo, hi, extra: None });
+        self.backend = Arc::new(Limited { inner: self.backend.clone(), leaves, lo, hi, extra: None });
         self.ranges = Default::default();
     }
 
@@ -324,13 +397,13 @@ impl TreeDoc {
     /// through `rule`, so the screen matches what the saved file will read back as.
     pub fn follow(&mut self, source: &str, target: &str, rule: fn(i64) -> i64) {
         let Some(&leaf) = self.editable.get(source) else { return };
-        self.backend = Box::new(Follows { inner: self.backend.clone(), leaf, source: source.into(), target: target.into(), rule });
+        self.backend = Arc::new(Follows { inner: self.backend.clone(), leaf, source: source.into(), target: target.into(), rule });
     }
 
     /// Hands `extra` to the game screen as `attachment()` (data it draws from that isn't in
     /// the value tree, such as a header's text bytes). Writing is unchanged.
     pub fn attach(&mut self, extra: Arc<dyn std::any::Any + Send + Sync>) {
-        self.backend = Box::new(Limited { inner: self.backend.clone(), leaves: Default::default(), lo: 0, hi: 0, extra: Some(extra) });
+        self.backend = Arc::new(Limited { inner: self.backend.clone(), leaves: Default::default(), lo: 0, hi: 0, extra: Some(extra) });
     }
 
     /// The values that changed along with the last `set`, as (pointer, before, after).
@@ -390,7 +463,7 @@ impl TreeDoc {
     pub fn reshaped(&self) -> bool {
         match self.changed_pointers() {
             Some(changed) => changed.iter().any(|ptr| self.editable.get(ptr).is_some_and(|&leaf| self.backend.reshapes(leaf))),
-            None => self.editable.iter().any(|(ptr, &leaf)| self.backend.reshapes(leaf) && self.view.pointer(ptr) != self.original.pointer(ptr)),
+            None => self.editable.nodes().any(|(n, leaf)| self.backend.reshapes(leaf) && self.editable.look_up(&self.view, n) != self.editable.look_up(&self.original, n)),
         }
     }
 
@@ -436,6 +509,9 @@ impl TreeDoc {
                 _ => true,
             }
         }
+        if Arc::ptr_eq(&self.view.0, &self.original.0) {
+            return Some(vec![]);
+        }
         let mut out = Vec::new();
         walk(&self.view, &self.original, &mut String::new(), &mut out).then_some(out)
     }
@@ -443,13 +519,22 @@ impl TreeDoc {
     /// After a layout-changing save: every ordinary value that `other` (the file read back)
     /// still has must be what was edited here.
     pub fn agrees_with(&self, other: &TreeDoc) -> bool {
-        self.kind_name == other.kind_name
-            && self.editable.iter().all(|(ptr, &leaf)| {
-                self.backend.reshapes(leaf) || other.view.pointer(ptr).is_none_or(|v| Some(v) == self.view.pointer(ptr))
+        if self.kind_name != other.kind_name {
+            return false;
+        }
+        self.backend.agrees(&self.view, &self.changes(), &other.view).unwrap_or_else(|| {
+            self.editable.nodes().all(|(n, leaf)| {
+                self.backend.reshapes(leaf) || self.editable.look_up(&other.view, n).is_none_or(|v| Some(v) == self.editable.look_up(&self.view, n))
             })
+        })
     }
 
     pub fn to_bytes(&self) -> Result<Vec<u8>, String> {
+        self.backend.write(&self.view, &self.changes())
+    }
+
+    /// The leaves that differ from the file, with their new values.
+    fn changes(&self) -> Vec<(usize, Value)> {
         let mut seen = HashSet::new();
         let mut changes: Vec<(usize, Value)> = Vec::new();
         match self.changed_pointers() {
@@ -464,8 +549,8 @@ impl TreeDoc {
                 }
             }
             None => {
-                for (ptr, &leaf) in &self.editable {
-                    let (Some(cur), Some(orig)) = (self.view.pointer(ptr), self.original.pointer(ptr)) else { continue };
+                for (n, leaf) in self.editable.nodes() {
+                    let (Some(cur), Some(orig)) = (self.editable.look_up(&self.view, n), self.editable.look_up(&self.original, n)) else { continue };
                     if cur != orig && seen.insert(leaf) {
                         changes.push((leaf, cur.clone()));
                     }
@@ -473,7 +558,7 @@ impl TreeDoc {
             }
         }
         changes.sort_by_key(|(l, _)| *l);
-        self.backend.write(&self.view, &changes)
+        changes
     }
 }
 
@@ -708,8 +793,8 @@ mod tests {
         b["B"][1] = json!(21);
         b["C"] = json!("k");
         let mut doc = crate::fmt::xml::parse("<a><b>1</b></a>").unwrap();
-        doc.view = b.clone();
-        doc.original = a.clone();
+        doc.view = b.clone().into();
+        doc.original = a.clone().into();
         let mut got = doc.changed_pointers().expect("same shapes");
         got.sort();
         let mut want = vec!["", "/A", "/A/y~1z", "/A/y~1z/2", "/A/y~1z/2/q", "/B", "/B/1"];
@@ -719,8 +804,8 @@ mod tests {
             assert_ne!(doc.view.pointer(p), doc.original.pointer(p), "{p}");
         }
         // A list where the original had a group: the caller falls back to looking each pointer up.
-        doc.view = json!({"A": [1]});
-        doc.original = json!({"A": {"0": 1}});
+        doc.view = json!({"A": [1]}).into();
+        doc.original = json!({"A": {"0": 1}}).into();
         assert!(doc.changed_pointers().is_none());
     }
 

@@ -195,13 +195,16 @@ fn stress_sizes() {
     println!("\nCOPIES: {case_no}  PROBLEMS: {problems}");
 }
 
-/// Time and peak memory of opening and saving each file as it is (the list in
-/// SAVE_EDITOR_SCAN), one line per file; unpacked size is the size of the unpacked data.
+/// Time and memory of what the window does with each file as it is (the list in
+/// SAVE_EDITOR_SCAN), one line per file: opening it (decoding, the copy "modified" compares
+/// with, the Values list), the first edit, and saving. `held` is what stays allocated while the
+/// file is open.
 #[test]
 #[ignore]
 fn measure_samples() {
     let list = std::fs::read_to_string(std::env::var("SAVE_EDITOR_SCAN").expect("SAVE_EDITOR_SCAN")).unwrap();
     let min = env_num("MEASURE_MIN_KB", 256) as usize * 1024;
+    let names = crate::names::Names::default();
     for path in list.lines().map(|l| l.trim()).filter(|l| !l.is_empty()) {
         let Ok(raw) = std::fs::read(path) else { continue };
         if raw.len() < min {
@@ -209,23 +212,54 @@ fn measure_samples() {
         }
         let opts = Options::for_path(std::path::Path::new(path));
         let base = crate::alloc_count::global_reset(0);
-        let t = Instant::now();
+        let since = |t: Instant| t.elapsed().as_secs_f32();
+        let mb = |n: usize| n >> 20;
         let r = catch_unwind(AssertUnwindSafe(|| {
-            let d = decode_with(&raw, &opts);
-            let open = t.elapsed().as_secs_f32();
+            let t = Instant::now();
+            let mut d = decode_with(&raw, &opts);
+            let decode_s = since(t);
+            let decode_peak = crate::alloc_count::global_peak(base);
+            let t = Instant::now();
+            let baseline = d.content.clone();
+            let model = match &d.content {
+                Content::Json { value, .. } => crate::values_view::build(value, &names, None),
+                Content::Tree(t) => crate::values_view::build(&t.view, &names, Some(&t.editable)),
+                _ => Default::default(),
+            };
+            let list_s = since(t);
             let open_peak = crate::alloc_count::global_peak(base);
-            let unpacked = d.content.to_bytes().map(|b| b.len()).unwrap_or(0);
-            let t2 = Instant::now();
-            let _ = encode(&d.layers, &d.content);
-            (crate::formats::describe(&d.layers, &d.content), open, open_peak, unpacked, t2.elapsed().as_secs_f32())
+            let held = crate::alloc_count::global_held(base);
+            let t = Instant::now();
+            let mut edited = None;
+            for i in (0..model.rows.len()).filter(|&i| model.rows[i].editable) {
+                let ptr = model.ptr(i);
+                let Content::Tree(doc) = &mut d.content else { break };
+                let Some(new) = doc.view.pointer(&ptr).and_then(serde_json::Value::as_i64).map(|n| if n > 1 { n - 1 } else { n + 1 }) else { continue };
+                if doc.set(&ptr, new.into()).is_ok() {
+                    edited = Some(ptr);
+                    break;
+                }
+            }
+            let edit_s = since(t);
+            let t = Instant::now();
+            let out = encode(&d.layers, &d.content).map(|b| b.len()).unwrap_or(0);
+            let save_s = since(t);
+            let peak = crate::alloc_count::global_peak(base);
+            println!(
+                "size {:>6.1} MB  decode {decode_s:.2}s {} MB  list {list_s:.2}s ({} rows)  open peak {} MB  held {} MB  first edit {edit_s:.2}s  save {save_s:.2}s ({:.1} MB)  peak {} MB  {}  {path}",
+                raw.len() as f64 / 1048576.0,
+                mb(decode_peak),
+                model.rows.len(),
+                mb(open_peak),
+                mb(held),
+                out as f64 / 1048576.0,
+                mb(peak),
+                crate::formats::describe(&d.layers, &d.content),
+            );
+            drop((baseline, edited));
         }));
-        let peak = crate::alloc_count::global_peak(base);
-        match r {
-            Ok((kind, open, open_peak, unpacked, save)) => println!(
-                "{:>7.2}s open {:>7.2}s save  peak open {:>6} MB, total {:>6} MB  size {:>6.1} MB unpacked {:>6.1} MB  {kind}  {path}",
-                open, save, open_peak >> 20, peak >> 20, raw.len() as f64 / 1048576.0, unpacked as f64 / 1048576.0
-            ),
-            Err(_) => println!("PANIC {path}"),
+        if r.is_err() {
+            println!("PANIC {path}");
         }
     }
 }

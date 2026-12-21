@@ -177,7 +177,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 |---|---|
 | Earth Defense Force 5 | *Armor*: the four armor totals (Ranger, Wing Diver, Air Raider, Fencer) of `MAIN.GST`. |
 | Elden Ring Nightreign | *Characters*: Murks and Sigs of every character in `NR0000.sl2`. A *Relics* panel lists each character's relics with their effects and curses, and changes them only to combinations the game itself makes: every effect rolls in its slot's pool, deep effects keep their curse, and clashing effects are refused. A random relic can also take another colour of the same relic. A *Relic vessels* panel puts relics in and takes them out of each hero's vessels, only into slots they fit. Edited saves can get an account banned online (Easy Anti-Cheat), so edit only for offline play. |
-| Elden Ring, Dark Souls III / II / I | Name, class and level, currency, attribute bars (level follows), HP / FP / Stamina meters, and runes or souls to the next level (Elden Ring, Dark Souls III and I). Inventory grids, with a search box across every list, for items, key items, storage, weapons (level and affinity / infusion), armor and talismans / rings. A *Max upgrade materials* button sets every Smithing Stone, Somber Smithing Stone and Glovewort to 999 in Elden Ring, and every titanite to 99 in Dark Souls. Elden Ring also has a **Max crafting materials** button that fills the cookbook materials you carry or store (meat, bones, flowers, mushrooms, butterflies, stones…) to 999 and leaves key items alone. Elden Ring also edits the character name, New Game+ cycle and the Scadutree and Revered Spirit Ash blessing levels. You can tick Sites of Grace, bosses, cookbooks, whetblades, map fragments, summoning pools and colosseums (base game and Shadow of the Erdtree), tick gestures as unlocked, and pick the memorised spell for each memory slot from the spells the character carries. Summoning pools are named by area because the game gives them no names. Pre-order and unused gestures are left alone. Dark Souls III edits the character name and New Game+ cycle, and ticks bonfire areas and bosses (base game and DLC). Dark Souls III saves from early 2017 patches open for Value search only. On an Elden Ring slot whose storage box count doesn't add up, which shows up in some late-patch saves, the graces, bosses and other ticks still work, but the storage grid is hidden and gear can't be added. |
+| Elden Ring, Dark Souls III / II / I | Name, class and level, currency, attribute bars (level follows), HP / FP / Stamina meters, and runes or souls to the next level (Elden Ring, Dark Souls III and I). Inventory grids, with a search box across every list, for items, key items, storage, weapons (level and affinity / infusion), armor and talismans / rings. In Elden Ring you can add, swap and remove goods, weapons, armor, talismans and Ashes of War, and each quantity stops at the most the game lets you carry or store. A *Max upgrade materials* button sets every Smithing Stone, Somber Smithing Stone and Glovewort to 999 in Elden Ring, and every titanite to 99 in Dark Souls. Elden Ring also has a **Max crafting materials** button that fills the cookbook materials you carry or store (meat, bones, flowers, mushrooms, butterflies, stones…) to 999 and leaves key items alone. Elden Ring also edits the character name, New Game+ cycle and the Scadutree and Revered Spirit Ash blessing levels. You can tick Sites of Grace, bosses, cookbooks, whetblades, map fragments, summoning pools and colosseums (base game and Shadow of the Erdtree), tick gestures as unlocked, and pick the memorised spell for each memory slot from the spells the character carries. Tick the bell bearings handed to the Twin Maiden Husks (base game). Fit an Ash of War you own on any weapon that takes it. A *Flasks and Great Rune* panel sets how the flask charges are shared, the flask level, the two Crystal Tears in the Wondrous Physick, the equipped Great Rune and the number of Talisman Pouches. Summoning pools are named by area because the game gives them no names. Pre-order and unused gestures are left alone. Dark Souls III edits the character name and New Game+ cycle, and ticks bonfire areas and bosses (base game and DLC). Dark Souls III saves from early 2017 patches open for Value search only. |
 | ENDER LILIES: Quietus of the Knights | *Lily*: level, blight (experience), prayer level and prayers left, Stagnant Blight, Furious Blight and Ancient Souls, and every spirit's level. |
 | Enter the Gungeon | *Gungeoneers*: each Gungeoneer's Hegemony credits, runs, deaths, enemies killed, money collected, play time, keys, blanks and floors cleared, with the unlock flags (bosses defeated, shop unlocks, helper and quest progress) as ticks. |
 | Epic Battle Fantasy 5 | *Party*: gold, skill points and summon power, and each hero's level, experience, AP and limit, from the `.meow` save. |
@@ -224,7 +224,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>G</strong> (21)</summary>
+<summary><strong>G</strong> (25)</summary>
 
 | Game | Screen |
 |---|---|
@@ -249,7 +249,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Grand Theft Auto: Vice City | *Player*: money (both copies the game keeps), health, armor, the weapons held with their ammunition, hidden packages, and the statistics (progress, stunt jumps, days, times arrested and died, kills). |
 | Grand Theft Auto: Vice City - The Definitive Edition | *Player*: money, health, armor and their maximums, hidden packages and mission rewards such as infinite sprint and fireproofing. *Weapons*: the weapon and ammunition in each slot. *Side jobs*, *Statistics*, the clock and weather. |
 | Grandia HD Remaster | *Party*: gold pieces, each character's level, experience, HP, SP and attributes, magic and weapon levels, equipment, the items in each pack and every learned skill. |
-| Graveyard Keeper | *Keeper*: money (in silver, 100 = 1 gold) and health. Every other value of the save (technology points, inventory, world objects) is in the Tree under the names the game uses. |
+| Graveyard Keeper | *Keeper*: money (in silver, 100 = 1 gold), red, green and blue technology points, health and energy. The counts of the items carried, tools and gear included, by the game's own ids. |
 | GreedFall | Gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. |
 | Green Hell | *Survivor*: health, energy, hydration, the three nutrients, dirtiness, sanity, every skill and the statistics. |
 | Grim Dawn | *Character*: difficulty and highest difficulty unlocked, money, level, experience, unspent attribute, skill and devotion points, attributes, skill ranks and item stack sizes. *Factions*: each faction's reputation (up to the 25000 cap) and whether it is unlocked. |
@@ -299,7 +299,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>J</strong> (5)</summary>
+<summary><strong>J</strong> (6)</summary>
 
 | Game | Screen |
 |---|---|
@@ -376,7 +376,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>M</strong> (30)</summary>
+<summary><strong>M</strong> (32)</summary>
 
 | Game | Screen |
 |---|---|
@@ -396,7 +396,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Mewgenics | *House*: house gold and food, adventure coins and food, the current day and the completion percentage. The cats themselves aren't editable. |
 | Middle-earth: Shadow of War | *Statistics*: kill and progress counters by their game names. The Steam save needs the account id from its file name, or typed as the password. |
 | Might and Magic VII: For Blood and Honor | *Party*: gold (carried and in the bank), food, alignment, fine, prison terms, bounties, Arcomage results and deaths. *Party members*: class, level, experience, skill points, health, spell points, the seven attributes and six resistances. *Skills*: the level (up to 60) and rank of every skill. *Spells*: a tick for each spell a character has learned. From `<save name>.mm7`. |
-| Minecraft (`level.dat`, `playerdata/<uuid>.dat`) | Health, food and XP, game mode, difficulty (Peaceful to Hard), world settings, inventory and ender chest grids with armour and off hand, and the damage and enchantment levels of the selected item. Works with Java before and after 1.20.5 (1.21.1 to 26.2 and the 26.x world layout), with player files in `playerdata`, or `players/data` in the newest versions. A **Max crafting materials** button fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition `level.dat` (in `com.mojang\minecraftWorlds\<world>`): game mode, difficulty, cheats, time, spawn point and the game rules stored there (keep inventory, daylight and weather cycle, mob griefing, fire spread and more), for Bedrock 1.16 to 1.20. An exported Bedrock world (`.mcworld`) opens on the player, where the count of each stack in the inventory and ender chest can be changed. |
+| Minecraft (`level.dat`, `playerdata/<uuid>.dat`, `game_rules.dat`) | *Player*: health, food, XP, game mode, position, dimension and respawn point. *Inventory* and *Ender chest*: every slot, with armour and the off hand. Fill an empty slot, swap or remove an item, and set its count, damage and enchantments (levels up to 255). The stacks inside shulker boxes and bundles have their counts too. *World* and *Game rules*: difficulty, hardcore, cheats, weather, time, spawn point and the game rules. **Repair all items** and **Max enchantment levels** work on everything carried, and **Max crafting materials** fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Works with Java 1.13 to 26.4. Older worlds open too, but new items can't be added to them. Player files are in `playerdata`, or `players/data` since 26.1, where the game rules also have a file of their own (`data/minecraft/game_rules.dat`). Bedrock Edition `level.dat` (in `com.mojang\minecraftWorlds\<world>`): game mode, difficulty, cheats, time, spawn point and game rules. An exported Bedrock world (`.mcworld`) opens on the player, with the same item slots, health, food, XP, game mode and position. Building blocks can't be added on Bedrock. |
 | Minecraft Dungeons | *Hero*: experience, total gear power and the emerald, gold and Eye of Ender counts. Items and enchantments are in the Tree. |
 | Mon Bazou | *Driver*: cash, the player's meters and the hard mode and permadeath flags, from `marguerite.txt`. The vehicle, parts and garden files open in the Tree. |
 | Monster Hunter Rise | *Hunter*: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box by name, the decoration box (counts by name, and you can add new decorations), and the charms in the equipment box (both skills and their levels, slots), from `data001Slot.bin` to `data003Slot.bin`. Needs the Steam account the save belongs to. Saves from before the 2023 update open too. |
@@ -416,7 +416,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>N</strong> (14)</summary>
+<summary><strong>N</strong> (15)</summary>
 
 | Game | Screen |
 |---|---|
@@ -583,7 +583,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (56)</summary>
+<summary><strong>T</strong> (57)</summary>
 
 | Game | Screen |
 |---|---|
@@ -660,7 +660,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>V</strong> (6)</summary>
+<summary><strong>V</strong> (7)</summary>
 
 | Game | Screen |
 |---|---|

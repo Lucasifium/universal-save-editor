@@ -4966,9 +4966,6 @@ Click a square to change it.
 Click an artifact to switch it on or off.
 = Щёлкните артефакт, чтобы включить или выключить его.
 
-Click an item to change it. Empty slots can't be filled from here (use the Tree tab).
-= Щёлкните предмет, чтобы изменить его. Пустые слоты отсюда заполнить нельзя (используйте вкладку «Дерево»).
-
 Click damage
 = Урон от клика
 
@@ -6545,9 +6542,6 @@ Game clock
 
 Game mode
 = Режим игры
-
-Game mode: 0 Survival, 1 Creative, 2 Adventure, 3 Spectator. Health and food go up to 20.
-= Режим игры: 0 Выживание, 1 Творчество, 2 Приключение, 3 Наблюдатель. Здоровье и еда доходят до 20.
 
 Game settings
 = Настройки игры
@@ -8220,9 +8214,6 @@ Money earned in total
 
 Money invested with the banker
 = Деньги, вложенные у банкира
-
-Money is counted in silver (100 = 1 gold, with copper as the decimals); technology points (red, green and blue) are in the Tree under _res_v
-= Деньги считаются в серебре (100 = 1 золото, медь в десятичных долях); очки технологий (красные, зелёные и синие) находятся в Tree под _res_v
 
 Money shown on screen
 = Деньги, показанные на экране
@@ -17652,6 +17643,9 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = Выберите (пусто), чтобы убрать добавленное здесь. Надетое и находящееся в быстром слоте заменить нельзя, а уровень оружия остаётся в допустимых пределах.
+
+Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
+= Выберите (пусто), чтобы убрать предмет. Надетое и находящееся в быстром слоте остаётся на месте, ключевые предметы убрать нельзя, а уровень оружия остаётся в допустимых пределах.
 
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = Выберите, у кого находится каждый Djinni — в наборе, в запасе или ни у кого. Игра вычисляет класс и Psynergy по Djinn в наборе при следующей смене Djinn в её собственном меню, поэтому после загрузки откройте меню Djinn и снова назначьте одного. Djinn, которых выдаёт сюжет, не помечены в мире как собранные: игра может предложить их снова.
@@ -27973,9 +27967,6 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set. The 20th-anniversary build hasn't been checked
 = Экран игры: здоровье, броня, энергия костюма, боеприпасы по типам и магазины каждого оружия, правится на месте. Значения, которые игра пропустила из-за нуля (нет брони, пустой магазин), задать нельзя.
 
-Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the count of each stack the player carries)
-= Экран игры: здоровье, еда, XP, игровой режим, настройки мира, инвентарь и сундук Предела с зачарованиями и повреждениями каждого предмета, из level.dat или файлов игроков мира, с кнопкой «Максимум материалов для крафта», которая доводит до 64 слитки, необработанные руды, самоцветы, нити, кожу и прочие уже имеющиеся материалы, не затрагивая жемчуг Предела, очи Предела и другие предметы прогресса. Открывается и Bedrock Edition: level.dat мира (режим игры, сложность, читы, правила игры) и экспортированный . mcworld (число предметов в каждой стопке игрока)
-
 Game screen: health, food, water, sleep, the five skills and the day count. Checked on a public save
 = Экран игры: здоровье, еда, вода, сон, пять навыков и счётчик дней. Проверено на публичном сохранении
 
@@ -37419,17 +37410,11 @@ Minecraft player
 Enchantments
 = Зачарования
 
-Stored enchantments
-= Сохранённые зачарования
-
 Enchantment {0}
 = Зачарование {0}
 
 This world keeps its players in separate files. Open one from the world's playerdata folder (players/data in the newest versions) to edit a player.
 = Этот мир хранит игроков в отдельных файлах. Откройте один из папки playerdata мира (в новейших версиях players/data), чтобы изменить игрока.
-
-Enchantment levels from 1 to 255 are accepted, and levels above the game's usual limit work. Adding or removing an enchantment isn't possible here (use the Tree tab).
-= Допускаются уровни зачарований от 1 до 255, и уровни выше обычного предела работают в игре. Добавлять и удалять зачарования здесь нельзя (используйте вкладку «Дерево»).
 
 Ender chest
 = Сундук Предела
@@ -39342,12 +39327,6 @@ Minecraft (Bedrock)
 World's game mode
 = Режим игры мира
 
-{0} (slot {1})
-= {0} (ячейка {1})
-
-Only the number in each stack can be changed; empty slots stay empty. Most stacks hold up to 64, some (eggs, snowballs, ender pearls, signs) 16, and tools and armour 1. The world's database is written again inside the .mcworld when you save; import the edited .mcworld into the game.
-= Меняется только число предметов в стопке; пустые ячейки остаются пустыми. Большинство стопок вмещают до 64, некоторые (яйца, снежки, жемчуг Края, таблички) 16, инструменты и броня 1. При сохранении база данных мира перезаписывается внутри .mcworld; импортируйте изменённый .mcworld в игру.
-
 # data/games/nioh-2.toml (items)
 Smithing materials
 = Кузнечные материалы
@@ -39392,8 +39371,8 @@ Storehouse
 Other gear
 = Другое снаряжение
 
-Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited.
-= Предметы, Ключевые предметы и Хранилище показывают ваше имущество (предметы, материалы, ключи): измените предмет или его количество (до 999) или выберите предмет для одного из пустых мест в конце, чтобы добавить его. Оружие, броня, талисманы и Пепел войны считаются, но не редактируются.
+Items, Key items and Storage list your goods; weapons, armor, talismans and Ashes of War have lists of their own. Change an item or its quantity, or pick an item for one of the empty slots at the end to add it. A quantity stops at the most the game lets you carry or store.
+= Предметы, Ключевые предметы и Хранилище показывают ваше имущество, а у оружия, брони, талисманов и Пепла войны свои списки. Измените предмет или его количество или выберите предмет для одного из пустых мест в конце, чтобы добавить его. Количество ограничено тем, сколько игра позволяет носить или хранить.
 
 Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
 = Уровень вычисляется из ваших характеристик, а ОЗ, ОК и выносливость — из них при загрузке игры. Экран загрузки показывает старый уровень, пока вы не сохранитесь в игре. Закройте игру перед сохранением. Чтобы выбрать другой слот персонажа, используйте Инструменты › Открыть другой файл в этом архиве.
@@ -40773,6 +40752,331 @@ data.bin in the USERDATA00 … USERDATA31 and AUTOSAVE folders of Steam\\userdat
 save.sac in the save\\<save name> folders where the game is installed. Alignment runs from 0 (Closed Fist) to 255 (Open Palm), with 128 in the middle. Raising the level here gives no attribute points by itself: set those under Unspent attribute points.
 = save.sac в папках save\<save name> там, где установлена игра. Мировоззрение идёт от 0 (Закрытый кулак) до 255 (Открытая ладонь), середина 128. Повышение уровня здесь само по себе не даёт очков характеристик: задайте их в нераспределённых очках.
 
+# src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
+
+Flask of Crimson Tears charges
+= Заряды фляги багровых слёз
+
+Flask of Cerulean Tears charges
+= Заряды фляги лазурных слёз
+
+Flask upgrade level
+= Уровень фляг
+
+Wondrous Physick, first tear
+= Чудесный эликсир, первая слеза
+
+Wondrous Physick, second tear
+= Чудесный эликсир, вторая слеза
+
+Great Rune
+= Великая руна
+
+Talisman Pouches
+= Сумки для талисманов
+
+Flasks and Great Rune
+= Фляги и великая руна
+
+The two flasks share up to 14 charges and go up to +12.
+= Две фляги делят до 14 зарядов и улучшаются до +12.
+
+Crystal Tears and Great Runes are picked from the ones you carry. A Great Rune shows here once it's restored at its Divine Tower, and its effect starts when you use a Rune Arc in the game.
+= Хрустальные слёзы и великие руны выбираются из тех, что у вас с собой. Великая руна появляется здесь, когда её сила восстановлена в Божественной башне, а действует она после использования рунической дуги в игре.
+
+Each Talisman Pouch opens one more talisman slot, up to three.
+= Каждая сумка для талисманов открывает ещё одно место для талисмана, всего до трёх.
+
+Bell bearings
+= Шары-колокольчики
+
+Hand in every bell bearing
+= Сдать все шары-колокольчики
+
+A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
+= Отмеченный шар-колокольчик считается отданным двум девам-близнецам в Крепости Круглого стола, и они продают его товары. Если он ещё у вас, он останется среди предметов.
+
+Ash of War
+= Пепел войны
+
+# src/game_ui/crafting.rs (Elden Ring: Shadow of the Erdtree materials)
+
+Beast Horn
+= Beast Horn
+
+Black Pyrefly
+= Black Pyrefly
+
+Blessed Bone Shard
+= Blessed Bone Shard
+
+Congealed Putrescence
+= Congealed Putrescence
+
+Deep-Purple Lily
+= Deep-Purple Lily
+
+Dewgem
+= Dewgem
+
+Dragon's Calorbloom
+= Dragon's Calorbloom
+
+Ember of Messmer
+= Ember of Messmer
+
+Empyrean-Blood Burgeon
+= Empyrean-Blood Burgeon
+
+Finger Mimic
+= Finger Mimic
+
+Fly Mold
+= Fly Mold
+
+Frozen Maggot
+= Frozen Maggot
+
+Furnace Visage
+= Furnace Visage
+
+Gas Stone
+= Gas Stone
+
+Ghostflame Bloom
+= Ghostflame Bloom
+
+Glintslab Firefly
+= Glintslab Firefly
+
+Grave Cricket
+= Grave Cricket
+
+Grave Keeper's Brainpan
+= Grave Keeper's Brainpan
+
+Horn-Strewn Excrement
+= Horn-Strewn Excrement
+
+Knot Resin
+= Knot Resin
+
+Nailstone
+= Nailstone
+
+Nectarblood Burgeon
+= Nectarblood Burgeon
+
+Pearlescent Scale
+= Pearlescent Scale
+
+Rada Fruit
+= Rada Fruit
+
+Rauh Burrow
+= Rauh Burrow
+
+Red Fulgurbloom
+= Red Fulgurbloom
+
+Redflesh Mushroom
+= Redflesh Mushroom
+
+Roundrock
+= Roundrock
+
+Sanguine Amaryllis
+= Sanguine Amaryllis
+
+Scarlet Bud
+= Scarlet Bud
+
+Scorpion Liver
+= Scorpion Liver
+
+Shadow Sunflower
+= Shadow Sunflower
+
+Sharp Gravel Stone
+= Sharp Gravel Stone
+
+Spirit Calculus
+= Spirit Calculus
+
+Spiritgrave Stone
+= Spiritgrave Stone
+
+Swollen Grape
+= Swollen Grape
+
+Toxic Mossling
+= Toxic Mossling
+
+Whiteflesh Mushroom
+= Whiteflesh Mushroom
+
+Winter-Lantern Fly
+= Winter-Lantern Fly
+
+Yellow Fulgurbloom
+= Yellow Fulgurbloom
+
+Add an enchantment
+= Добавить чары
+
+Advancement messages
+= Сообщения о достижениях
+
+Angry mobs calm down when you die
+= Разозлённые мобы успокаиваются после вашей смерти
+
+Armour and off hand
+= Броня и вторая рука
+
+Torso
+= Торс
+
+Click a slot to change it. An empty slot can be given an item.
+= Нажмите на ячейку, чтобы изменить её. В пустую ячейку можно положить предмет.
+
+Day time
+= Время суток
+
+Dimension
+= Измерение
+
+Ender pearls vanish on death
+= Жемчуг Края исчезает при смерти
+
+Feet
+= Ступни
+
+Fire spread distance
+= Дальность распространения огня
+
+Food goes up to 20. XP progress runs from 0 to 1, the next level.
+= Еда — до 20. Прогресс опыта идёт от 0 до 1, то есть до следующего уровня.
+
+Game mode for new players
+= Режим игры для новых игроков
+
+Hotbar {0}
+= Панель быстрого доступа {0}
+
+Import the edited .mcworld into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
+= После сохранения импортируйте изменённый .mcworld в игру. Строительные блоки в Bedrock добавить нельзя, а инструменты, броню, еду, материалы и другие предметы можно.
+
+Inside it
+= Содержимое
+
+Items can only be added to saves from Java 1.13 or later.
+= Предметы можно добавлять только в сохранения Java 1.13 и новее.
+
+Lava sources form
+= Образуются источники лавы
+
+Legs
+= Ноги
+
+Levels go up to 255. The game keeps levels above its usual limit.
+= Уровни доходят до 255. Игра сохраняет уровни выше обычного предела.
+
+Locator bar
+= Полоса обнаружения
+
+Max enchantment levels
+= Максимальные уровни чар
+
+Mob crowding limit
+= Предел скученности мобов
+
+Monster spawning
+= Появление монстров
+
+Nether
+= Нижний мир
+
+Nether portals work
+= Порталы в Нижний мир работают
+
+No enchantment is below its highest level.
+= Все чары уже на высшем уровне.
+
+Nothing is damaged.
+= Ничего не повреждено.
+
+Off hand
+= Вторая рука
+
+Overworld
+= Верхний мир
+
+Patrols
+= Патрули
+
+Pick a spot with room to stand. A player inside a block takes damage.
+= Выберите место, где можно стоять. Игрок внутри блока получает урон.
+
+Raids
+= Набеги
+
+Raids turned off
+= Набеги отключены
+
+Raining
+= Дождь
+
+Raises every enchantment already on an item to the highest level the game gives it, such as Sharpness 5. Higher levels stay as they are.
+= Поднимает все чары, которые уже есть на предметах, до высшего уровня, который даёт игра, например «Острота 5». Более высокие уровни не меняются.
+
+Remove item
+= Убрать предмет
+
+Repair all items
+= Починить все предметы
+
+Respawn point
+= Точка возрождения
+
+Sets the damage of every tool, weapon and armour piece in the inventory, armour slots and ender chest to 0.
+= Обнуляет урон всех инструментов, оружия и брони в инвентаре, ячейках брони и сундуке Предела.
+
+Snow layers
+= Слои снега
+
+Spawner blocks work
+= Рассадники работают
+
+The End
+= Край
+
+The bed or respawn anchor the player used last. Without one there, they return to the world's spawn point.
+= Кровать или якорь возрождения, которыми игрок пользовался последними. Если их там больше нет, игрок вернётся в точку появления мира.
+
+The game rules are in data/minecraft/game_rules.dat in the world's folder. Open that file to change them.
+= Правила игры находятся в data/minecraft/game_rules.dat в папке мира. Откройте этот файл, чтобы изменить их.
+
+Thundering
+= Гроза
+
+Vines spread
+= Лианы разрастаются
+
+Wandering traders
+= Странствующие торговцы
+
+Wardens
+= Хранители
+
+Water sources form
+= Образуются источники воды
+
+XP progress
+= Прогресс опыта
+
+Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the player's items, health, XP and position)
+= Игровой экран: здоровье, еда, опыт, режим игры, позиция, настройки мира и правила игры, а также каждая ячейка инвентаря, брони и сундука Предела. Заполняйте пустые ячейки, меняйте и убирайте предметы, задавайте количество, чините инструменты, добавляйте и снимайте чары. Открывает level.dat, файлы игроков мира и game_rules.dat, с кнопкой «Максимум материалов для крафта», которая доводит до 64 слитки, необработанную руду, самоцветы, нити, кожу и другие имеющиеся материалы, не трогая жемчуг Края, око Края и другие предметы прогресса. Bedrock Edition тоже открывается: level.dat мира (режим игры, сложность, читы, правила игры) и экспортированный .mcworld (предметы, здоровье, опыт и позиция игрока)
+
 Chapter 2 or later
 = Глава 2 или позже
 
@@ -40870,3 +41174,26 @@ Speed (base)
 = Скорость (базовая)
 XP to spend
 = Доступный опыт
+
+Money is counted in silver (100 = 1 gold, with copper as the decimals). Items are listed by the game's own ids.
+= Деньги считаются в серебре (100 = 1 золотой, медь идёт после запятой). Предметы показаны под внутренними именами игры.
+
+Red points
+= Красные очки
+
+Green points
+= Зелёные очки
+
+Blue points
+= Синие очки
+
+Tools and gear
+= Инструменты и снаряжение
+
+Keeper
+= Смотритель
+This save ({0} MB) is too big to open as a tree in the browser version, so it is shown as hex. Use the desktop app for this one, or use Value search.
+= Это сохранение ({0} МБ) слишком велико, чтобы открыть его деревом в браузерной версии, поэтому оно показано в шестнадцатеричном виде. Используйте для него настольное приложение или поиск значения.
+
+it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
+= он слишком велик для браузерной версии ({0} МБ, а предел {1} МБ). Используйте для него настольное приложение.

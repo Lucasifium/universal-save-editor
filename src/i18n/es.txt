@@ -4974,9 +4974,6 @@ Click a square to change it.
 Click an artifact to switch it on or off.
 = Haga clic en un artefacto para activarlo o desactivarlo.
 
-Click an item to change it. Empty slots can't be filled from here (use the Tree tab).
-= Haga clic en un objeto para cambiarlo. Las ranuras vacías no se pueden llenar desde aquí (use la pestaña Árbol).
-
 Click damage
 = Daño por clic
 
@@ -6523,9 +6520,6 @@ Game clock
 
 Game mode
 = Modo de juego
-
-Game mode: 0 Survival, 1 Creative, 2 Adventure, 3 Spectator. Health and food go up to 20.
-= Modo de juego: 0 Supervivencia, 1 Creativo, 2 Aventura, 3 Espectador. La salud y la comida llegan hasta 20.
 
 Game settings
 = Ajustes del juego
@@ -8207,9 +8201,6 @@ Money earned in total
 
 Money invested with the banker
 = Dinero invertido con el banquero
-
-Money is counted in silver (100 = 1 gold, with copper as the decimals); technology points (red, green and blue) are in the Tree under _res_v
-= El dinero se cuenta en plata (100 = 1 de oro, con el cobre como decimales); los puntos de tecnología (rojos, verdes y azules) están en el árbol, en _res_v
 
 Money shown on screen
 = Dinero mostrado en pantalla
@@ -17654,6 +17645,9 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = Elige (empty) para quitar lo que añadiste aquí. Lo equipado o en una ranura rápida no se puede cambiar, y el nivel de un arma se mantiene dentro de lo que puede tener.
+
+Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
+= Elige (empty) para quitar un objeto. Lo equipado o en una ranura rápida se queda donde está, los objetos clave no se pueden quitar y el nivel de un arma se mantiene dentro de lo que puede tener.
 
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = Elige quién tiene cada Djinni, en activo o en espera, o nadie. El juego calcula la clase y la Psynergy a partir de los Djinn activos la próxima vez que cambies de Djinn en su propio menú, así que abre el menú de Djinn y activa uno de nuevo tras cargar. Los Djinn que da la historia no se marcan como recogidos en el mundo: el juego puede ofrecerlos otra vez.
@@ -27978,9 +27972,6 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set. The 20th-anniversary build hasn't been checked
 = Pantalla del juego: salud, armadura, energía del traje, munición por tipo y los cargadores de cada arma, modificados en el sitio. Los valores que el juego omitió por ser cero (sin armadura, un cargador vacío) no se pueden establecer. º aniversario
 
-Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the count of each stack the player carries)
-= Pantalla del juego: salud, comida, XP, modo de juego, ajustes del mundo, inventario y cofre de Ender con los encantamientos y el daño de cada objeto, desde level.dat o los archivos de jugador de un mundo, con un botón «Materiales de fabricación al máximo» que llena hasta 64 los lingotes, minerales en bruto, gemas, hilo, cuero y otros materiales que ya lleva, sin tocar las perlas de Ender, los ojos de Ender y otros objetos de progresión. También abre la Bedrock Edition: el level.dat de un mundo (modo de juego, dificultad, trucos, reglas del juego) y un . mcworld exportado (la cantidad de cada pila que lleva el jugador)
-
 Game screen: health, food, water, sleep, the five skills and the day count. Checked on a public save
 = Pantalla del juego: salud, comida, agua, sueño, las cinco habilidades y el recuento de días. Comprobado con una partida pública
 
@@ -37411,17 +37402,11 @@ Minecraft player
 Enchantments
 = Encantamientos
 
-Stored enchantments
-= Encantamientos almacenados
-
 Enchantment {0}
 = Encantamiento {0}
 
 This world keeps its players in separate files. Open one from the world's playerdata folder (players/data in the newest versions) to edit a player.
 = Este mundo guarda a sus jugadores en archivos aparte. Abre uno de la carpeta playerdata del mundo (players/data en las versiones más recientes) para editar a un jugador.
-
-Enchantment levels from 1 to 255 are accepted, and levels above the game's usual limit work. Adding or removing an enchantment isn't possible here (use the Tree tab).
-= Se aceptan niveles de encantamiento de 1 a 255, y los niveles por encima del límite habitual funcionan en el juego. Aquí no se pueden añadir ni quitar encantamientos (usa la pestaña Árbol).
 
 Ender chest
 = Cofre de Ender
@@ -39334,12 +39319,6 @@ Minecraft (Bedrock)
 World's game mode
 = Modo de juego del mundo
 
-{0} (slot {1})
-= {0} (espacio {1})
-
-Only the number in each stack can be changed; empty slots stay empty. Most stacks hold up to 64, some (eggs, snowballs, ender pearls, signs) 16, and tools and armour 1. The world's database is written again inside the .mcworld when you save; import the edited .mcworld into the game.
-= Solo se puede cambiar la cantidad de cada pila; los espacios vacíos siguen vacíos. La mayoría de las pilas llegan a 64, algunas (huevos, bolas de nieve, perlas de ender, carteles) a 16, y las herramientas y armaduras a 1. La base de datos del mundo se vuelve a escribir dentro del . mcworld al guardar; importa el .
-
 # data/games/nioh-2.toml (items)
 Smithing materials
 = Materiales de herrería
@@ -39384,8 +39363,8 @@ Storehouse
 Other gear
 = Otro equipo
 
-Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited.
-= Objetos, Objetos clave y Almacenamiento muestran tus bienes (objetos, materiales, llaves): cambia un objeto o su cantidad (hasta 999), o elige un objeto para uno de los huecos vacíos del final para añadirlo. Las armas, armaduras, talismanes y cenizas de guerra se cuentan, no se editan.
+Items, Key items and Storage list your goods; weapons, armor, talismans and Ashes of War have lists of their own. Change an item or its quantity, or pick an item for one of the empty slots at the end to add it. A quantity stops at the most the game lets you carry or store.
+= Objetos, Objetos clave y Almacenamiento muestran tus bienes; las armas, armaduras, talismanes y cenizas de guerra tienen sus propias listas. Cambia un objeto o su cantidad, o elige un objeto para uno de los huecos vacíos del final para añadirlo. La cantidad llega hasta lo máximo que el juego te deja llevar o guardar.
 
 Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
 = El nivel se calcula a partir de tus atributos, y los PV, PF y el aguante a partir de estos al cargar el juego. La pantalla de carga sigue mostrando el nivel anterior hasta que guardes en el juego. Cierra el juego antes de guardar. Usa Herramientas › Abrir otro archivo de este paquete para elegir otra ranura de personaje.
@@ -40765,6 +40744,331 @@ data.bin in the USERDATA00 … USERDATA31 and AUTOSAVE folders of Steam\\userdat
 save.sac in the save\\<save name> folders where the game is installed. Alignment runs from 0 (Closed Fist) to 255 (Open Palm), with 128 in the middle. Raising the level here gives no attribute points by itself: set those under Unspent attribute points.
 = save.sac en las carpetas save\<save name> donde está instalado el juego. El alineamiento va de 0 (Puño Cerrado) a 255 (Palma Abierta), con 128 en el centro. Subir el nivel aquí no da puntos de atributo por sí solo: ponlos en los puntos de atributo sin gastar.
 
+# src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
+
+Flask of Crimson Tears charges
+= Cargas del frasco de lágrimas carmesíes
+
+Flask of Cerulean Tears charges
+= Cargas del frasco de lágrimas cerúleas
+
+Flask upgrade level
+= Nivel de los frascos
+
+Wondrous Physick, first tear
+= Physick milagroso, primera lágrima
+
+Wondrous Physick, second tear
+= Physick milagroso, segunda lágrima
+
+Great Rune
+= Gran runa
+
+Talisman Pouches
+= Bolsas de talismanes
+
+Flasks and Great Rune
+= Frascos y gran runa
+
+The two flasks share up to 14 charges and go up to +12.
+= Los dos frascos comparten hasta 14 cargas y llegan a +12.
+
+Crystal Tears and Great Runes are picked from the ones you carry. A Great Rune shows here once it's restored at its Divine Tower, and its effect starts when you use a Rune Arc in the game.
+= Las lágrimas de cristal y las grandes runas se eligen entre las que llevas. Una gran runa aparece aquí cuando se ha restaurado en su Torre Divina, y su efecto empieza al usar un arco rúnico en el juego.
+
+Each Talisman Pouch opens one more talisman slot, up to three.
+= Cada bolsa de talismanes abre un hueco de talismán más, hasta tres.
+
+Bell bearings
+= Orbes de campana
+
+Hand in every bell bearing
+= Entregar todos los orbes de campana
+
+A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
+= Un orbe de campana marcado cuenta como entregado a las doncellas gemelas de la Mesa Redonda, así que venden sus artículos. Si aún llevas uno, se queda entre tus objetos.
+
+Ash of War
+= Ceniza de guerra
+
+# src/game_ui/crafting.rs (Elden Ring: Shadow of the Erdtree materials)
+
+Beast Horn
+= Beast Horn
+
+Black Pyrefly
+= Black Pyrefly
+
+Blessed Bone Shard
+= Blessed Bone Shard
+
+Congealed Putrescence
+= Congealed Putrescence
+
+Deep-Purple Lily
+= Deep-Purple Lily
+
+Dewgem
+= Dewgem
+
+Dragon's Calorbloom
+= Dragon's Calorbloom
+
+Ember of Messmer
+= Ember of Messmer
+
+Empyrean-Blood Burgeon
+= Empyrean-Blood Burgeon
+
+Finger Mimic
+= Finger Mimic
+
+Fly Mold
+= Fly Mold
+
+Frozen Maggot
+= Frozen Maggot
+
+Furnace Visage
+= Furnace Visage
+
+Gas Stone
+= Gas Stone
+
+Ghostflame Bloom
+= Ghostflame Bloom
+
+Glintslab Firefly
+= Glintslab Firefly
+
+Grave Cricket
+= Grave Cricket
+
+Grave Keeper's Brainpan
+= Grave Keeper's Brainpan
+
+Horn-Strewn Excrement
+= Horn-Strewn Excrement
+
+Knot Resin
+= Knot Resin
+
+Nailstone
+= Nailstone
+
+Nectarblood Burgeon
+= Nectarblood Burgeon
+
+Pearlescent Scale
+= Pearlescent Scale
+
+Rada Fruit
+= Rada Fruit
+
+Rauh Burrow
+= Rauh Burrow
+
+Red Fulgurbloom
+= Red Fulgurbloom
+
+Redflesh Mushroom
+= Redflesh Mushroom
+
+Roundrock
+= Roundrock
+
+Sanguine Amaryllis
+= Sanguine Amaryllis
+
+Scarlet Bud
+= Scarlet Bud
+
+Scorpion Liver
+= Scorpion Liver
+
+Shadow Sunflower
+= Shadow Sunflower
+
+Sharp Gravel Stone
+= Sharp Gravel Stone
+
+Spirit Calculus
+= Spirit Calculus
+
+Spiritgrave Stone
+= Spiritgrave Stone
+
+Swollen Grape
+= Swollen Grape
+
+Toxic Mossling
+= Toxic Mossling
+
+Whiteflesh Mushroom
+= Whiteflesh Mushroom
+
+Winter-Lantern Fly
+= Winter-Lantern Fly
+
+Yellow Fulgurbloom
+= Yellow Fulgurbloom
+
+Add an enchantment
+= Añadir un encantamiento
+
+Advancement messages
+= Mensajes de progresos
+
+Angry mobs calm down when you die
+= Las criaturas enfadadas se calman cuando mueres
+
+Armour and off hand
+= Armadura y mano secundaria
+
+Torso
+= Torso
+
+Click a slot to change it. An empty slot can be given an item.
+= Haz clic en un hueco para cambiarlo. A un hueco vacío se le puede dar un objeto.
+
+Day time
+= Hora del día
+
+Dimension
+= Dimensión
+
+Ender pearls vanish on death
+= Las perlas de ender desaparecen al morir
+
+Feet
+= Pies
+
+Fire spread distance
+= Distancia de propagación del fuego
+
+Food goes up to 20. XP progress runs from 0 to 1, the next level.
+= La comida llega a 20. El progreso de XP va de 0 a 1, el siguiente nivel.
+
+Game mode for new players
+= Modo de juego para jugadores nuevos
+
+Hotbar {0}
+= Barra rápida {0}
+
+Import the edited .mcworld into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
+= Importa el .mcworld editado en el juego después de guardar. En Bedrock no se pueden añadir bloques de construcción, pero sí herramientas, armaduras, comida, materiales y otros objetos.
+
+Inside it
+= Contenido
+
+Items can only be added to saves from Java 1.13 or later.
+= Solo se pueden añadir objetos a partidas de Java 1.13 o posterior.
+
+Lava sources form
+= Se forman fuentes de lava
+
+Legs
+= Piernas
+
+Levels go up to 255. The game keeps levels above its usual limit.
+= Los niveles llegan a 255. El juego conserva los niveles por encima de su límite habitual.
+
+Locator bar
+= Barra localizadora
+
+Max enchantment levels
+= Encantamientos al nivel máximo
+
+Mob crowding limit
+= Límite de criaturas amontonadas
+
+Monster spawning
+= Aparición de monstruos
+
+Nether
+= Nether
+
+Nether portals work
+= Los portales del Nether funcionan
+
+No enchantment is below its highest level.
+= Ningún encantamiento está por debajo de su nivel más alto.
+
+Nothing is damaged.
+= No hay nada dañado.
+
+Off hand
+= Mano secundaria
+
+Overworld
+= Superficie
+
+Patrols
+= Patrullas
+
+Pick a spot with room to stand. A player inside a block takes damage.
+= Elige un sitio con espacio para estar de pie. Un jugador dentro de un bloque recibe daño.
+
+Raids
+= Invasiones
+
+Raids turned off
+= Invasiones desactivadas
+
+Raining
+= Lluvia
+
+Raises every enchantment already on an item to the highest level the game gives it, such as Sharpness 5. Higher levels stay as they are.
+= Sube cada encantamiento que ya tenga un objeto al nivel más alto que da el juego, como Filo 5. Los niveles superiores se quedan como están.
+
+Remove item
+= Quitar objeto
+
+Repair all items
+= Reparar todos los objetos
+
+Respawn point
+= Punto de reaparición
+
+Sets the damage of every tool, weapon and armour piece in the inventory, armour slots and ender chest to 0.
+= Pone a 0 el daño de todas las herramientas, armas y piezas de armadura del inventario, los huecos de armadura y el cofre de Ender.
+
+Snow layers
+= Capas de nieve
+
+Spawner blocks work
+= Los generadores funcionan
+
+The End
+= El End
+
+The bed or respawn anchor the player used last. Without one there, they return to the world's spawn point.
+= La cama o el nexo de reaparición que el jugador usó por última vez. Si ya no está ahí, vuelve al punto de aparición del mundo.
+
+The game rules are in data/minecraft/game_rules.dat in the world's folder. Open that file to change them.
+= Las reglas del juego están en data/minecraft/game_rules.dat, en la carpeta del mundo. Abre ese archivo para cambiarlas.
+
+Thundering
+= Tormenta
+
+Vines spread
+= Las enredaderas se extienden
+
+Wandering traders
+= Vendedores ambulantes
+
+Wardens
+= Wardens
+
+Water sources form
+= Se forman fuentes de agua
+
+XP progress
+= Progreso de XP
+
+Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the player's items, health, XP and position)
+= Pantalla de juego: salud, comida, XP, modo de juego, posición, ajustes del mundo y reglas del juego, además de cada hueco del inventario, la armadura y el cofre de Ender. Llena huecos vacíos, cambia o quita objetos, ajusta cantidades, repara herramientas y añade o quita encantamientos. Abre level.dat, los archivos de jugador de un mundo y game_rules.dat, con un botón Materiales de fabricación al máximo que llena hasta 64 los lingotes, minerales en bruto, gemas, hilo, cuero y otros materiales que ya llevas, sin tocar las perlas de ender, los ojos de ender ni otros objetos de progreso. También abre Bedrock Edition: el level.dat de un mundo (modo de juego, dificultad, trucos, reglas del juego) y un .mcworld exportado (los objetos, la salud, la XP y la posición del jugador)
+
 Chapter 2 or later
 = Capítulo 2 o posterior
 
@@ -40862,3 +41166,26 @@ Speed (base)
 = Velocidad (base)
 XP to spend
 = PE por gastar
+
+Money is counted in silver (100 = 1 gold, with copper as the decimals). Items are listed by the game's own ids.
+= El dinero se cuenta en plata (100 = 1 de oro, con el cobre como decimales). Los objetos aparecen con los identificadores del juego.
+
+Red points
+= Puntos rojos
+
+Green points
+= Puntos verdes
+
+Blue points
+= Puntos azules
+
+Tools and gear
+= Herramientas y equipo
+
+Keeper
+= Guardián
+This save ({0} MB) is too big to open as a tree in the browser version, so it is shown as hex. Use the desktop app for this one, or use Value search.
+= Esta partida ({0} MB) es demasiado grande para abrirla como árbol en la versión del navegador, así que se muestra en hexadecimal. Usa la aplicación de escritorio para esta, o usa la búsqueda de valores.
+
+it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
+= es demasiado grande para la versión del navegador ({0} MB, y el máximo es {1} MB). Usa la aplicación de escritorio para este.

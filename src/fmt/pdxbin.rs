@@ -15,6 +15,7 @@
 //! The lexeme ids and number encodings follow the jomini parser (MIT, see
 //! THIRD_PARTY_NOTICES.md); the built-in names come from CEParser (MIT).
 
+use crate::pointers::{PtrMap, ROOT};
 use crate::tree::{esc, unique_key, Backend, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
@@ -443,8 +444,8 @@ struct Builder<'a> {
     names: &'a Names,
     lookup: &'a [String],
     leaves: Vec<Leaf>,
-    leaf_ptrs: Vec<String>,
-    editable: HashMap<String, usize>,
+    leaf_ptrs: Vec<u32>,
+    editable: PtrMap,
     focus: Vec<String>,
     budget: usize,
     depth: usize,
@@ -507,8 +508,7 @@ impl Builder<'_> {
     }
 
     fn leaf(&mut self, ptr: &str, start: usize, end: usize, kind: Kind) {
-        self.editable.insert(ptr.to_string(), self.leaves.len());
-        self.leaf_ptrs.push(ptr.to_string());
+        super::pdx::add_leaf(&mut self.editable, &mut self.leaf_ptrs, ptr, self.leaves.len());
         self.leaves.push(Leaf { start, end, kind });
     }
 
@@ -752,12 +752,12 @@ impl Builder<'_> {
                 let (from, to) = (format!("{ptr}/{}", list_index[i]), format!("{ptr}/{}", esc(&key)));
                 let last = item_leaves.get(i + 1).copied().unwrap_or(end);
                 for leaf in item_leaves[i]..last {
-                    let old = &self.leaf_ptrs[leaf];
-                    if old == &from || old.starts_with(&format!("{from}/")) {
+                    let old = self.editable.ptr(self.leaf_ptrs[leaf]);
+                    if old == from || old.starts_with(&format!("{from}/")) {
                         let new = format!("{to}{}", &old[from.len()..]);
-                        self.editable.remove(old);
-                        self.editable.insert(new.clone(), leaf);
-                        self.leaf_ptrs[leaf] = new;
+                        self.editable.remove(&old);
+                        self.editable.insert_str(&new, leaf);
+                        self.leaf_ptrs[leaf] = self.editable.node_or_add(&new).unwrap_or(ROOT);
                     }
                 }
                 kv.insert(key, v);
@@ -1047,7 +1047,7 @@ fn parse_full(d: &[u8], game: Game, lookup: &[String], side: &[u8]) -> Result<Tr
     let mut focus = focus_paths(d, start, &fl, &names);
     let mut beside = Map::new();
     if side.len() > start && side[..start] == d[..start] {
-        let mut m = Builder { d: side, pos: start, fl, names: &names, lookup, leaves: vec![], leaf_ptrs: vec![], editable: HashMap::new(), focus: vec![], budget: SECTION_BUDGET, depth: 0, unnamed: 0, named: 0, bad: false };
+        let mut m = Builder { d: side, pos: start, fl, names: &names, lookup, leaves: vec![], leaf_ptrs: vec![], editable: PtrMap::new(), focus: vec![], budget: SECTION_BUDGET, depth: 0, unnamed: 0, named: 0, bad: false };
         if let Value::Object(top) = m.block("", true) {
             beside = top;
         }
@@ -1055,7 +1055,7 @@ fn parse_full(d: &[u8], game: Game, lookup: &[String], side: &[u8]) -> Result<Tr
             focus = focus_paths(side, start, &fl, &names);
         }
     }
-    let mut b = Builder { d, pos: start, fl, names: &names, lookup, leaves: vec![], leaf_ptrs: vec![], editable: HashMap::new(), focus, budget: SECTION_BUDGET, depth: 0, unnamed: 0, named: 0, bad: false };
+    let mut b = Builder { d, pos: start, fl, names: &names, lookup, leaves: vec![], leaf_ptrs: vec![], editable: PtrMap::new(), focus, budget: SECTION_BUDGET, depth: 0, unnamed: 0, named: 0, bad: false };
     let mut view = b.block("", true);
     if b.bad || view.as_object().is_none_or(|m| m.len() < 2) {
         return Err("not a Paradox binary save".into());

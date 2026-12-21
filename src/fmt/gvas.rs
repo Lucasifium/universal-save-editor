@@ -159,7 +159,7 @@ impl P<'_> {
         crate::progress::report(self.pos as u64, self.d.len() as u64);
         if crate::progress::cancelled() {
             self.stopped.set(Some(Stop::Cancelled));
-        } else if self.leaves.len() as u64 > leaf_limit() {
+        } else if self.leaves.len() as u64 > crate::memory::most_values() {
             self.stopped.set(Some(Stop::TooBig));
         }
     }
@@ -994,25 +994,6 @@ impl Backend for GvasBackend {
 /// Values between checks of the budget and the Cancel button.
 const CHECK_EVERY: usize = 4096;
 
-/// What one value (with its path, its place in the file, the copies the editor keeps to show
-/// what changed, and its row in the Values list) costs in memory, measured on real saves.
-const BYTES_PER_LEAF: u64 = 1300;
-
-/// How many values the tree may hold: what the free memory lets it (the whole of a big
-/// Palworld world used to be refused, whatever the machine had). The tests set it lower.
-fn leaf_limit() -> u64 {
-    #[cfg(test)]
-    if let Some(n) = TEST_LIMIT.with(|c| c.get()) {
-        return n;
-    }
-    crate::memory::tree_budget() / BYTES_PER_LEAF
-}
-
-#[cfg(test)]
-thread_local! {
-    pub(crate) static TEST_LIMIT: std::cell::Cell<Option<u64>> = const { std::cell::Cell::new(None) };
-}
-
 /// A save whose tree wouldn't fit in the free memory is left to the hex view and Value search.
 const TOO_BIG: &str = "too big for the tree view";
 
@@ -1460,9 +1441,7 @@ pub(crate) mod tests {
     #[test]
     fn a_world_too_big_for_memory_keeps_its_characters_as_bytes() {
         let raw = big_world(1, 3_000, 16, 1 << 20);
-        TEST_LIMIT.with(|c| c.set(Some(2_000)));
-        let t = parse(&raw);
-        TEST_LIMIT.with(|c| c.set(None));
+        let t = crate::memory::with_most_values(2_000, || parse(&raw));
         let t = t.expect("opens with the characters as bytes");
         assert!(t.view.pointer("/worldSaveData/CharacterSaveParameterMap").is_some_and(Value::is_string));
         assert!(matches!(crate::game_ui::detect(&t.kind_name, &t.view), Some(crate::game_ui::Game::PalworldWorld)), "the world screen says why");
@@ -1644,24 +1623,18 @@ pub(crate) mod tests {
         let raw = big(20_000);
         assert!(parse(&raw).is_ok());
         crate::progress::take_too_big();
-        TEST_LIMIT.with(|c| c.set(Some(5_000)));
-        let r = parse(&raw);
-        TEST_LIMIT.with(|c| c.set(None));
+        let r = crate::memory::with_most_values(5_000, || parse(&raw));
         assert_eq!(r.err().as_deref(), Some(TOO_BIG));
         assert_eq!(crate::progress::take_too_big(), Some(raw.len()));
         // Under the limit it opens, and the result is unchanged by the check.
-        TEST_LIMIT.with(|c| c.set(Some(50_000)));
-        let ok = parse(&raw);
-        TEST_LIMIT.with(|c| c.set(None));
+        let ok = crate::memory::with_most_values(50_000, || parse(&raw));
         assert!(ok.is_ok());
     }
 
     #[test]
     fn too_big_goes_to_the_hex_view_with_a_note() {
         let raw = big(20_000);
-        TEST_LIMIT.with(|c| c.set(Some(5_000)));
-        let d = crate::formats::decode(&raw);
-        TEST_LIMIT.with(|c| c.set(None));
+        let d = crate::memory::with_most_values(5_000, || crate::formats::decode(&raw));
         assert!(matches!(d.content, crate::formats::Content::Binary(_)));
         assert!(d.hint.unwrap().contains("too big"));
         assert_eq!(crate::formats::encode(&d.layers, &d.content).unwrap(), raw);
