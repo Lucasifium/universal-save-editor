@@ -285,6 +285,8 @@ mod p3p_tables;
 pub mod ffx2;
 pub mod ffx2_tables;
 pub mod dead_rising;
+pub mod ff12;
+mod ff12_tables;
 pub mod ff13;
 pub mod ff13_tables;
 pub mod ffr;
@@ -1545,6 +1547,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if sonic_mania::looks(d) {
         if let Ok(t) = sonic_mania::parse(d) {
+            return Some(t);
+        }
+    }
+    if ff12::looks(d) {
+        if let Ok(t) = ff12::parse(d) {
             return Some(t);
         }
     }
