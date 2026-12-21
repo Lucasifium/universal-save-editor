@@ -1782,6 +1782,12 @@ Equipped
 = Equipado
 
 # src/game_ui/simple/spec_texts.rs
+Progress to next level
+= Progresso para o próximo nível
+
+A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction ranks, carried items and spells. Items and spells can be added.
+= Um save .ess de Morrowind: nível, ouro, os oito atributos, todas as 27 habilidades, vida, fadiga e magicka, postos nas facções, itens carregados e feitiços. É possível adicionar itens e feitiços.
+
 
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = Um .pcsave de AppData\LocalLow\niceplay games\Potion Craft\SavesSteam (mostrado em duas partes: o nome e o dia do save, depois o estado do jogo). Feche o jogo antes de editar.
@@ -3431,9 +3437,6 @@ A .prison save. The bank balance, the top-level settings and the bureaucracy res
 A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save
 = Um perfil de 2005 (PC ou PlayStation 2); o MD5 do arquivo é gerado novamente ao salvar
 
-A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, and the inventory counts by item id. Checked on public saves.
-= Um save .ess de Morrowind: nível, ouro, os oito atributos, todas as 27 habilidades, vida, fadiga e magia, e as quantidades do inventário por id de item. Verificado em saves públicos.
-
 A Quicksave or Autosave file. Money is the Coin item in the bag; skill levels and the four technology point pools are below.
 = Um arquivo de Quicksave ou Autosave. O dinheiro é o item Coin da bolsa; os níveis de habilidade e os quatro grupos de pontos de tecnologia estão abaixo.
 
@@ -3974,8 +3977,8 @@ Ammo and SDUs
 Amount
 = Quantidade
 
-An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health and the carried items by name. Checked on public saves.
-= Um save .ess de Oblivion: nível, ouro, os oito atributos, todas as 21 habilidades, a vida base e os itens carregados, por nome. Verificado em saves públicos.
+An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added.
+= Um save .ess de Oblivion: nível, ouro, os oito atributos, todas as 21 habilidades, vida base, itens carregados e feitiços. É possível adicionar itens e feitiços.
 
 An adventure save (.run) in the game's save folder. Each hero keeps their own gold. Health above the hero's maximum is cut back by the game; the life pool is how many times the party can still be revived.
 = Um save de aventura (.run) na pasta de saves do jogo. Cada herói tem seu próprio ouro. A vida acima do máximo do herói é reduzida pelo jogo; o pool de vida é quantas vezes o grupo ainda pode ser revivido.
@@ -7311,9 +7314,6 @@ Inventory (character 5)
 
 Inventory (character 6)
 = Inventário (personagem 6)
-
-Inventory (item id: count)
-= Inventário (id do item: quantidade)
 
 Inventory and storage
 = Inventário e armazenamento
@@ -27553,8 +27553,8 @@ Game screen: berries, rank, experience, TP, MP, inventory and storage sizes, pla
 Game screen: both heroes' levels, experience, health, energy and core stats, plus playtime, deaths and kills. Checked on a public save
 = Tela do jogo: níveis, experiência, saúde, energia e atributos básicos dos dois heróis, além de tempo de jogo, mortes e abates. Verificado em um save público
 
-Game screen: bottle caps, experience, karma, S.P.E.C.I.A.L. and the points added to each skill; the level, place and play time are shown from the save. Checked on real saves
-= Tela do jogo: tampinhas, experiência, karma, S.P.E.C.I.A.L. e os pontos adicionados a cada habilidade; o nível, o local e o tempo de jogo são mostrados a partir do save. Verificado em saves reais
+Game screen: bottle caps, experience, karma, S.P.E.C.I.A.L., the points added to each skill, carried items and perks. Ammo, aid items, crafting parts and regular perks can be added
+= Tela do jogo: tampinhas, experiência, carma, S.P.E.C.I.A.L., os pontos somados a cada habilidade, itens carregados e vantagens. É possível adicionar munição, itens de ajuda, peças de criação e vantagens comuns
 
 Game screen: campaign tokens and race counts (each is stored in three places, all shown). Checked on a public save from the Epic Games Store build
 = Tela do jogo: campaign tokens e contagens de corridas (cada um é guardado em três lugares, todos mostrados). Verificado em um save público da versão da Epic Games Store
@@ -27997,11 +27997,11 @@ Game screen: level, experience, money, unspent points, the five attributes and s
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Items and weapons are left as they are. Checked on public saves
 = Tela do jogo: nível, experiência, pontos de habilidade, dinheiro, níveis de habilidade e munição de cada save de personagem. Itens e armas ficam como estão. Verificado em saves públicos
 
-Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The save is edited in place, no checksum to keep. Checked on public saves
-= Tela do jogo: nível, ouro, os oito atributos, todas as 21 habilidades e saúde base; o nível é mantido igual na tela de carregamento. O save é editado no próprio arquivo, sem checksum a manter. Verificado em saves públicos
+Game screen: level (the load screen follows), gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added
+= Tela do jogo: nível (a tela de carregamento acompanha), ouro, os oito atributos, todas as 21 habilidades, vida base, itens carregados e feitiços. É possível adicionar itens e feitiços
 
-Game screen: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka (now and full), and the inventory counts by item id; spells are listed. The save is edited in place, no checksum to keep. Checked on public saves
-= Tela do jogo: nível, ouro, os oito atributos, todas as 27 habilidades, saúde, fadiga e magicka (atual e total), e as quantidades do inventário por id de item; as magias são listadas. O save é editado no próprio arquivo, sem checksum a manter. Verificado em saves públicos
+Game screen: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction rank and reputation, carried items and spells. Items and spells can be added
+= Tela do jogo: nível, ouro, os oito atributos, todas as 27 habilidades, vida, fadiga e magicka, posto e reputação nas facções, itens carregados e feitiços. É possível adicionar itens e feitiços
 
 Game screen: level, hit points, skill points and difficulty, and the level and quantity of every carried item, consumable and pet item. The Unreal save holds the character as JSON text, which is opened and written back as that string. Checked on a public save
 = Tela do jogo: nível, pontos de vida, pontos de habilidade e dificuldade, e o nível e a quantidade de cada item carregado, consumível e item de pet. O save Unreal guarda o personagem como texto JSON, que é aberto e gravado de volta como essa string. Verificado em um save público
@@ -29780,11 +29780,8 @@ Level, experience, gold, attributes, unspent points and skill points; the file's
 Level, experience, money, unspent points, the five attributes and skill levels (skills show the game's \n         internal record names). This file has no checksum; values are changed in place.
 = Nível, experiência, dinheiro, pontos não gastos, os cinco atributos e níveis de habilidade (as habilidades mostram os \n         nomes de registro internos do jogo). Este arquivo não tem checksum; os valores são alterados no lugar.
 
-Level, gold, attributes, skills, base health and carried items of an Oblivion .ess save. Checked on public saves. Back up the save first.
-= Nível, ouro, atributos, habilidades, saúde base e itens carregados de um save .ess do Oblivion. Faça um backup do save antes.
-
-Level, gold, attributes, skills, health, fatigue, magicka and the inventory counts of a Morrowind .ess save. Checked on public saves. Back up the save first.
-= Nível, ouro, atributos, habilidades, saúde, fadiga, magicka e as contagens do inventário de um save .ess do Morrowind. Faça um backup do save antes.
+Level, gold, attributes, skills, base health, carried items and spells of an Oblivion .ess save. Items and spells can be added.
+= Nível, ouro, atributos, habilidades, vida base, itens carregados e feitiços de um save .ess de Oblivion. É possível adicionar itens e feitiços.
 
 Military-grade rounds (the metro's money) and the ammunition Artyom carries at the start of this level. \n         The level's own save (the auto save) keeps the current state.
 = Balas de uso militar (o dinheiro do metrô) e a munição que Artyom carrega no início deste nível. \n         O save do próprio nível (o auto save) mantém o estado atual.
@@ -36767,6 +36764,27 @@ Game screen (read only): the game version, scenario and mods from the save's lev
 = Tela do jogo (só leitura): a versão do jogo, o cenário e os mods do level-init.dat do save (Factorio 2.x). Nada é editado. Verificado em um save público
 
 # src/game_ui/dashboards.rs (Skyrim / Fallout 4 text encoding)
+How many of each item the character carries. Keys, quest items and items from mods or made in the game are shown but can't be changed.
+= Quantas unidades de cada item o personagem carrega. Chaves, itens de missão e itens de mods ou criados no jogo aparecem, mas não podem ser alterados.
+
+Ammo, food, chems and crafting parts the character doesn't carry. Set a count and save; the items join the inventory.
+= Munição, comida, drogas e peças de criação que o personagem não carrega. Defina uma quantidade e salve; os itens entram no inventário.
+
+Rank 0 is the lowest and 9 the highest; a dash marks a faction the character hasn't joined.
+= O posto 0 é o mais baixo e 9 o mais alto; um traço marca uma facção à qual o personagem não se juntou.
+
+Tick a spell to learn it, as if the character had bought it. Known spells stay ticked and can't be forgotten here.
+= Marque um feitiço para aprendê-lo, como se o personagem o tivesse comprado. Feitiços conhecidos ficam marcados e não podem ser esquecidos aqui.
+
+How many of each item the character carries. Items without a name in the base game or its two expansions are shown by their id.
+= Quantas unidades de cada item o personagem carrega. Itens sem nome no jogo base ou nas duas expansões aparecem pelo id.
+
+Keys and quest items
+= Chaves e itens de missão
+
+Books and scrolls
+= Livros e pergaminhos
+
 Tick a spell to learn it, as if the character had read its spell tome. Known spells stay ticked and can't be forgotten here.
 = Marque um feitiço para aprendê-lo, como se o personagem tivesse lido o tomo. Os feitiços conhecidos continuam marcados e não podem ser esquecidos aqui.
 
@@ -38980,6 +38998,9 @@ Dragon Age II
 = Dragon Age II
 
 # src/fmt/bethesda.rs
+Level, gold, attributes, skills, health, fatigue, magicka, factions, inventory and spells of a Morrowind .ess save. Items and spells can be added.
+= Nível, ouro, atributos, habilidades, vida, fadiga, magicka, facções, inventário e feitiços de um save .ess de Morrowind. É possível adicionar itens e feitiços.
+
 Health, magicka, stamina, carry weight and dragon souls can be changed, and spells can be learned.
 = É possível alterar a saúde, a magicka, o vigor, a capacidade de carga e as almas de dragão, além de aprender feitiços.
 
@@ -39530,14 +39551,8 @@ Pick a spell you carry for each memory slot you have; each Memory Stone adds a s
 Armor and clothing
 = Armaduras e roupas
 
-Unlisted items (shown only)
-= Itens não catalogados (só exibidos)
-
 Potions and ingredients
 = Poções e ingredientes
-
-Keys and quest items (shown only)
-= Chaves e itens de missão (só exibidos)
 
 # src/game_ui/larian.rs (Baldur's Gate 3 character)
 The scores the character sheet shows. A change moves the score bought at character creation by the same amount (8 to 20 there), so what race, level-ups and items add stays on top. Companions not yet recruited show theirs read-only.

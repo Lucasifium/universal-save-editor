@@ -1782,6 +1782,12 @@ Equipped
 = 已裝備
 
 # src/game_ui/simple/spec_texts.rs
+Progress to next level
+= 下一級進度
+
+A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction ranks, carried items and spells. Items and spells can be added.
+= Morrowind 的 .ess 存檔：等級、金幣、八項屬性、全部 27 項技能、生命、疲勞和魔法、派系階級、攜帶的物品和法術。可以新增物品和法術。
+
 
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = 來自 AppData\LocalLow\niceplay games\Potion Craft\SavesSteam 的 .pcsave（分為兩部分顯示：存檔名稱與天數，以及遊戲狀態）。編輯前請關閉遊戲。
@@ -3429,9 +3435,6 @@ A .prison save. The bank balance, the top-level settings and the bureaucracy res
 A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save
 = 2005年的配置檔案（PC或PlayStation 2）；儲存時會重新生成檔案的MD5
 
-A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, and the inventory counts by item id. Checked on public saves.
-= Morrowind的.ess存檔：等級、金幣、八項屬性、全部27項技能、生命、疲勞和魔法值，以及按物品ID統計的物品欄數量。已在公開存檔上檢查.
-
 A Quicksave or Autosave file. Money is the Coin item in the bag; skill levels and the four technology point pools are below.
 = Quicksave 或 Autosave 檔案。金錢是背包中的 Coin 道具；技能等級和四個科技點池在下方。
 
@@ -3972,8 +3975,8 @@ Ammo and SDUs
 Amount
 = 數量
 
-An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health and the carried items by name. Checked on public saves.
-= Oblivion 的 .ess 存檔：等級、金幣、八項屬性、全部 21 項技能、基礎生命值以及按名稱列出的隨身物品。已在公開存檔上檢查.
+An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added.
+= Oblivion 的 .ess 存檔：等級、金幣、八項屬性、全部 21 項技能、基礎生命、攜帶的物品和法術。可以新增物品和法術。
 
 An adventure save (.run) in the game's save folder. Each hero keeps their own gold. Health above the hero's maximum is cut back by the game; the life pool is how many times the party can still be revived.
 = 遊戲存檔資料夾中的冒險存檔(.run)。每位英雄各自持有金幣。超過英雄上限的生命值會被遊戲截回；生命池表示隊伍還能復活的次數。
@@ -7342,9 +7345,6 @@ Inventory (character 5)
 
 Inventory (character 6)
 = 物品欄(角色 6)
-
-Inventory (item id: count)
-= 物品欄(物品 ID: 數量)
 
 Inventory and storage
 = 物品欄和倉庫
@@ -27629,8 +27629,8 @@ Game screen: berries, rank, experience, TP, MP, inventory and storage sizes, pla
 Game screen: both heroes' levels, experience, health, energy and core stats, plus playtime, deaths and kills. Checked on a public save
 = 遊戲畫面：兩位英雄的等級、經驗、生命值、能量和核心屬性，以及遊戲時間、死亡次數和擊殺數。已在公開存檔上檢查
 
-Game screen: bottle caps, experience, karma, S.P.E.C.I.A.L. and the points added to each skill; the level, place and play time are shown from the save. Checked on real saves
-= 遊戲畫面：瓶蓋、經驗、業力、S.P.E.C.I.A.L. 以及每項技能已加的點數；等級、地點和遊戲時間取自存檔並顯示。已在真實存檔上檢查
+Game screen: bottle caps, experience, karma, S.P.E.C.I.A.L., the points added to each skill, carried items and perks. Ammo, aid items, crafting parts and regular perks can be added
+= 遊戲畫面：瓶蓋、經驗、業力、S.P.E.C.I.A.L.、各技能增加的點數、攜帶的物品和特技。可以新增彈藥、醫療用品、製作零件和普通特技
 
 Game screen: campaign tokens and race counts (each is stored in three places, all shown). Checked on a public save from the Epic Games Store build
 = 遊戲畫面：戰役代幣和比賽次數（每項儲存在三個位置，全部顯示）。已在 Epic Games Store 版本的公開存檔上檢查
@@ -28073,11 +28073,11 @@ Game screen: level, experience, money, unspent points, the five attributes and s
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Items and weapons are left as they are. Checked on public saves
 = 遊戲畫面：每個角色存檔的等級、經驗、技能點、金錢、技能等級和彈藥。物品和武器保持原樣。已在公開存檔上檢查
 
-Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The save is edited in place, no checksum to keep. Checked on public saves
-= 遊戲畫面：等級、金幣、八項屬性、全部 21 項技能和基礎生命值；讀取畫面中的等級會保持一致。存檔就地編輯，無需維護總和檢查碼。已在公開存檔上檢查
+Game screen: level (the load screen follows), gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added
+= 遊戲畫面：等級（讀取畫面同步更新）、金幣、八項屬性、全部 21 項技能、基礎生命、攜帶的物品和法術。可以新增物品和法術
 
-Game screen: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka (now and full), and the inventory counts by item id; spells are listed. The save is edited in place, no checksum to keep. Checked on public saves
-= 遊戲畫面：等級、金幣、八項屬性、全部 27 項技能、生命、疲勞和魔法值（目前值和滿值），以及按物品 ID 統計的物品欄數量；會列出法術。存檔就地編輯，無需維護總和檢查碼。已在公開存檔上檢查
+Game screen: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction rank and reputation, carried items and spells. Items and spells can be added
+= 遊戲畫面：等級、金幣、八項屬性、全部 27 項技能、生命、疲勞和魔法、派系階級和聲望、攜帶的物品和法術。可以新增物品和法術
 
 Game screen: level, hit points, skill points and difficulty, and the level and quantity of every carried item, consumable and pet item. The Unreal save holds the character as JSON text, which is opened and written back as that string. Checked on a public save
 = 遊戲畫面：等級、生命值、技能點和難度，以及每件攜帶物品、消耗品和寵物物品的等級和數量。Unreal 存檔將角色儲存為 JSON 文字，該文字會被開啟並以字串形式寫回。已在公開存檔上檢查
@@ -29854,11 +29854,8 @@ Level, experience, gold, attributes, unspent points and skill points; the file's
 Level, experience, money, unspent points, the five attributes and skill levels (skills show the game's \n         internal record names). This file has no checksum; values are changed in place.
 = 等級、經驗、金錢、未分配點數、五項屬性和技能等級（技能顯示遊戲的\n         內部記錄名）。此檔案沒有總和檢查碼；數值就地更改。
 
-Level, gold, attributes, skills, base health and carried items of an Oblivion .ess save. Checked on public saves. Back up the save first.
-= Oblivion .ess 存檔的等級、金幣、屬性、技能、基礎生命和隨身物品。請先備份存檔。
-
-Level, gold, attributes, skills, health, fatigue, magicka and the inventory counts of a Morrowind .ess save. Checked on public saves. Back up the save first.
-= Morrowind .ess 存檔的等級、金幣、屬性、技能、生命、疲勞、魔法值和物品欄數量。請先備份存檔。
+Level, gold, attributes, skills, base health, carried items and spells of an Oblivion .ess save. Items and spells can be added.
+= Oblivion .ess 存檔的等級、金幣、屬性、技能、基礎生命、攜帶的物品和法術。可以新增物品和法術。
 
 Military-grade rounds (the metro's money) and the ammunition Artyom carries at the start of this level. \n         The level's own save (the auto save) keeps the current state.
 = 軍用級子彈（地鐵的貨幣）以及 Artyom 在本關開始時攜帶的彈藥。\n         本關自己的存檔（自動存檔）儲存目前狀態。
@@ -36848,6 +36845,27 @@ Game screen (read only): the game version, scenario and mods from the save's lev
 = 遊戲畫面（唯讀）：存檔 level-init.dat 中的遊戲版本、劇本和模組（Factorio 2.x）。不做任何編輯。已用公開存檔檢查
 
 # src/game_ui/dashboards.rs (Skyrim / Fallout 4 text encoding)
+How many of each item the character carries. Keys, quest items and items from mods or made in the game are shown but can't be changed.
+= 角色攜帶的每種物品的數量。鑰匙、任務物品以及來自模組或在遊戲中製作的物品只顯示，不能變更。
+
+Ammo, food, chems and crafting parts the character doesn't carry. Set a count and save; the items join the inventory.
+= 角色未攜帶的彈藥、食物、藥物和製作零件。設定數量並儲存，物品就會加入物品欄。
+
+Rank 0 is the lowest and 9 the highest; a dash marks a faction the character hasn't joined.
+= 階級 0 最低，9 最高；短橫線表示角色尚未加入的派系。
+
+Tick a spell to learn it, as if the character had bought it. Known spells stay ticked and can't be forgotten here.
+= 勾選法術即可學會，如同角色購買了它。已會的法術保持勾選，無法在此遺忘。
+
+How many of each item the character carries. Items without a name in the base game or its two expansions are shown by their id.
+= 角色攜帶的每種物品的數量。在本體和兩個資料片中沒有名稱的物品按其 ID 顯示。
+
+Keys and quest items
+= 鑰匙和任務物品
+
+Books and scrolls
+= 書籍和卷軸
+
 Tick a spell to learn it, as if the character had read its spell tome. Known spells stay ticked and can't be forgotten here.
 = 勾選咒語即可學會，如同角色讀過對應的咒語書。已學會的咒語保持勾選，不能在這裡遺忘。
 
@@ -39061,6 +39079,9 @@ Dragon Age II
 = Dragon Age II
 
 # src/fmt/bethesda.rs
+Level, gold, attributes, skills, health, fatigue, magicka, factions, inventory and spells of a Morrowind .ess save. Items and spells can be added.
+= Morrowind .ess 存檔的等級、金幣、屬性、技能、生命、疲勞、魔法、派系、物品欄和法術。可以新增物品和法術。
+
 Health, magicka, stamina, carry weight and dragon souls can be changed, and spells can be learned.
 = 可以更改生命值、法力、耐力、負重和龍魂，也可以學習咒語。
 
@@ -39611,14 +39632,8 @@ Pick a spell you carry for each memory slot you have; each Memory Stone adds a s
 Armor and clothing
 = 護甲和服裝
 
-Unlisted items (shown only)
-= 未收錄的物品（僅顯示）
-
 Potions and ingredients
 = 藥水和材料
-
-Keys and quest items (shown only)
-= 鑰匙和任務物品（僅顯示）
 
 # src/game_ui/larian.rs (Baldur's Gate 3 character)
 The scores the character sheet shows. A change moves the score bought at character creation by the same amount (8 to 20 there), so what race, level-ups and items add stays on top. Companions not yet recruited show theirs read-only.

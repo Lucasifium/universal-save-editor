@@ -11,6 +11,9 @@
 - Minecraft Java and Bedrock: fill empty slots, swap or remove items, and add or remove enchantments in the inventory, armour slots and ender chest. The player's position, the game rules and a Repair all items button are new too.
 - Skyrim: set health, magicka, stamina, carry weight and dragon souls, and learn spells from a list sorted by school.
 - Fallout 4: change the amount of each crafting component and junk item, and add junk, ammo and aid items by name.
+- Fallout 3 and New Vegas: add ammo, food, chems and crafting parts the character doesn't carry.
+- Morrowind: items and spells are listed by name and new ones can be added. Faction rank and reputation can be edited.
+- Oblivion: add base-game items and learn spells. Names in saves from a Russian Windows show in the right letters.
 - Big saves open in about half the time and use far less memory, so more late-game X4: Foundations saves open in full. The browser version says when a file is too big for it.
 
 ## 0.9.15

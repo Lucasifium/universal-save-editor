@@ -5,16 +5,26 @@
 //! so every value is patched in place. The player is two records:
 //!
 //! * the `NPC_` record named `player`: level (`NPDT`, u16), the inventory (`NPCO`: a 4-byte count
-//!   and a 32-byte item id; the gold is the item `Gold_001`) and the spell list (`NPCS`);
+//!   and a 32-byte item id; the gold is the item `Gold_001`) and the spell list (`NPCS`, a
+//!   32-byte spell id). New items and spells are added as further entries; nothing else in the
+//!   file refers to a place in it, so only the record's own size grows;
 //! * the `REFR` record named `PlayerSaveGame`: `ACDT` holds the live health, fatigue, magicka
 //!   and the eight attributes, each as a current and a base float; `CHRD` holds the 27 skills as
 //!   current and base integers.
+//!
+//! * `PCDT` holds the progress towards the next level (`PNAM`) and, per faction (`FNAM`), the
+//!   rank, the reputation and whether the player is a member.
+//!
+//! Items and spells the player made have an id of digits; their names are in the save's own
+//! records. Every other name comes from the tables in `data/`.
 //!
 //! The `GAME` record's `GMDT` repeats the health for the load screen, so it is kept equal.
 //! Layouts worked out on public saves (a level-53 Breton and a cheated Dark Elf), with the
 //! record framing as described by the long-standing community documentation of the format.
 
 use super::fields::{Builder, Checksum, Kind};
+use std::collections::{HashMap, HashSet};
+use std::sync::{Arc, OnceLock};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Morrowind save";
@@ -33,6 +43,79 @@ const ACDT_FATIGUE: usize = 48;
 const ACDT_MAGICKA: usize = 56;
 const ACDT_ATTRS: usize = 80;
 const ACDT_LEN: usize = 264;
+
+/// The most of one item "Add items" puts in.
+const ADD_MAX: i64 = 9999;
+
+struct Item {
+    id: &'static str,
+    name: &'static str,
+    section: &'static str,
+    /// Offered under "Add items": found or sold around the game, not a key or a quest's item.
+    add: bool,
+    /// The expansion it comes with: `t`ribunal, `b`loodmoon or none.
+    from: &'static str,
+}
+
+/// Item ids are compared without case, as the game does.
+fn items() -> &'static HashMap<String, Item> {
+    static T: OnceLock<HashMap<String, Item>> = OnceLock::new();
+    T.get_or_init(|| {
+        include_str!("data/morrowind_items.tsv")
+            .lines()
+            .filter_map(|l| {
+                let mut c = l.split('\t');
+                let (id, name, section) = (c.next()?, c.next()?, c.next()?);
+                Some((id.to_lowercase(), Item { id, name, section, add: c.next() == Some("a"), from: c.next().unwrap_or("") }))
+            })
+            .collect()
+    })
+}
+
+/// `(id, name, school, sold)`: a sold spell is one some merchant teaches.
+fn spells() -> &'static [(&'static str, &'static str, &'static str, bool)] {
+    static T: OnceLock<Vec<(&str, &str, &str, bool)>> = OnceLock::new();
+    T.get_or_init(|| {
+        include_str!("data/morrowind_spells.tsv")
+            .lines()
+            .filter_map(|l| {
+                let mut c = l.split('\t');
+                Some((c.next()?, c.next()?, c.next()?, c.next() == Some("a")))
+            })
+            .collect()
+    })
+}
+
+/// A name and a section for an id the table doesn't have: its words, without the leading
+/// type mark and the closing number.
+fn plain_name(id: &str) -> (String, &'static str) {
+    let low = id.to_lowercase();
+    let marks: [(&str, &str); 9] = [
+        ("bk_", "Books and scrolls"),
+        ("bookskill_", "Books and scrolls"),
+        ("sc_", "Books and scrolls"),
+        ("key_", "Keys"),
+        ("p_", "Potions"),
+        ("potion_", "Potions"),
+        ("ingred_", "Ingredients"),
+        ("misc_", "Misc"),
+        ("light_", "Tools"),
+    ];
+    let (rest, section) = match marks.iter().find(|(m, _)| low.starts_with(m)) {
+        Some((m, s)) => (id.get(m.len()..).unwrap_or(id), *s),
+        None if ["common_", "expensive_", "extravagant_", "exquisite_"].iter().any(|m| low.starts_with(m)) => (id, "Armor and clothing"),
+        None => (id, "Other"),
+    };
+    // "misc_com_bottle_08" is a bottle: the style mark and the numbers say nothing.
+    let words: Vec<String> = rest
+        .split(['_', ' '])
+        .filter(|w| !w.is_empty() && !w.bytes().all(|b| b.is_ascii_digit()))
+        .filter(|w| !(matches!(section, "Misc" | "Tools") && ["com", "de", "imp", "dwrv"].contains(&w.to_lowercase().as_str())))
+        .map(|w| w.chars().next().into_iter().flat_map(char::to_uppercase).chain(w.chars().skip(1)).collect())
+        .collect();
+    let name = words.join(" ");
+    (if name.is_empty() { id.to_string() } else { name }, section)
+}
 
 pub fn looks(d: &[u8]) -> bool {
     d.len() > 400 && d.starts_with(b"TES3") && find_game(d)
@@ -69,7 +152,7 @@ fn subs(d: &[u8], start: usize, len: usize) -> Vec<([u8; 4], usize, usize)> {
     while at + 8 <= end {
         let Ok(tag) = <[u8; 4]>::try_from(&d[at..at + 4]) else { break };
         let Some(size) = u32at(d, at + 4) else { break };
-        if at + 8 + size > end {
+        if size > end - at - 8 {
             break;
         }
         out.push((tag, at + 8, size));
@@ -81,28 +164,95 @@ fn subs(d: &[u8], start: usize, len: usize) -> Vec<([u8; 4], usize, usize)> {
 fn text(d: &[u8], at: usize, len: usize) -> String {
     let b = &d[at..at + len];
     let b = &b[..b.iter().position(|&c| c == 0).unwrap_or(b.len())];
-    b.iter().map(|&c| super::bethesda_cp1252(c)).collect()
+    super::bethesda_legacy_text(b)
 }
 
 fn sub_text(d: &[u8], s: &[([u8; 4], usize, usize)], tag: &[u8; 4]) -> Option<String> {
     s.iter().find(|x| &x.0 == tag).map(|&(_, at, len)| text(d, at, len))
 }
 
+/// The player's `NPC_` record: its body's start and its sub-records.
+fn player(d: &[u8]) -> Option<(usize, Vec<([u8; 4], usize, usize)>)> {
+    records(d).filter(|(t, _, _)| t == b"NPC_").find_map(|(_, start, len)| {
+        let s = subs(d, start, len);
+        sub_text(d, &s, b"NAME").is_some_and(|n| n.eq_ignore_ascii_case("player")).then_some((start, s))
+    })
+}
+
+/// Puts the chosen items ("I" and the id, the count) and spells ("S" and the id) at the end of
+/// the player's lists of each.
+fn add(out: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
+    let (mut items, mut spells) = (vec![], vec![]);
+    for (tag, v) in chosen {
+        let id = tag.get(1..).filter(|i| i.is_ascii() && i.len() < 32).ok_or("an id is too long")?;
+        let mut name = [0u8; 32];
+        name[..id.len()].copy_from_slice(id.as_bytes());
+        if tag.starts_with('I') {
+            let n: i32 = v.parse().map_err(|_| "expected a whole number")?;
+            if n > 0 {
+                items.extend(*b"NPCO\x24\0\0\0");
+                items.extend(n.to_le_bytes());
+                items.extend(name);
+            }
+        } else if v == "true" {
+            spells.extend(*b"NPCS\x20\0\0\0");
+            spells.extend(name);
+        }
+    }
+    let (start, s) = player(out).ok_or("the save no longer reads")?;
+    let after = |tags: &[&[u8; 4]]| s.iter().rev().find(|x| tags.contains(&&x.0)).map(|x| x.1 + x.2);
+    let items_at = after(&[b"NPCO"]).or_else(|| after(&[b"FLAG"])).ok_or("the inventory wasn't found")?;
+    let spells_at = after(&[b"NPCS"]).unwrap_or(items_at);
+    let size = u32at(out, start - 12).and_then(|n| u32::try_from(n + items.len() + spells.len()).ok()).ok_or("the save is too big")?;
+    out[start - 12..start - 8].copy_from_slice(&size.to_le_bytes());
+    // The later place first, so the earlier one stays where it was found.
+    let mut parts = [(items_at, items), (spells_at, spells)];
+    if items_at <= spells_at {
+        parts.reverse();
+    }
+    for (at, bytes) in parts {
+        out.splice(at..at, bytes);
+    }
+    Ok(())
+}
+
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !d.starts_with(b"TES3") {
         return Err("not a Morrowind save".into());
     }
-    let mut npc = None;
+    let npc = player(d).ok_or("not a Morrowind save (no player record)")?.1;
     let mut refr = None;
     let mut gmdt = None;
+    let mut pcdt = vec![];
+    // The names of items and spells the player made, by id.
+    let mut made: HashMap<String, (String, &'static str)> = HashMap::new();
+    let mut expansions = String::new();
     for (tag, start, len) in records(d) {
         match &tag {
-            b"NPC_" if npc.is_none() => {
-                let s = subs(d, start, len);
-                if sub_text(d, &s, b"NAME").is_some_and(|n| n.eq_ignore_ascii_case("player")) {
-                    npc = Some(s);
+            b"TES3" => {
+                for (_, at, n) in subs(d, start, len).into_iter().filter(|x| &x.0 == b"MAST") {
+                    match text(d, at, n).to_lowercase().as_str() {
+                        "tribunal.esm" => expansions.push('t'),
+                        "bloodmoon.esm" => expansions.push('b'),
+                        _ => {}
+                    }
                 }
             }
+            b"ARMO" | b"WEAP" | b"CLOT" | b"ALCH" | b"BOOK" | b"SPEL" => {
+                let s = subs(d, start, len);
+                if let (Some(id), Some(name)) = (sub_text(d, &s, b"NAME"), sub_text(d, &s, b"FNAM")) {
+                    if !name.trim().is_empty() && id.bytes().all(|b| b.is_ascii_digit()) {
+                        let section = match &tag {
+                            b"WEAP" => "Weapons",
+                            b"ALCH" => "Potions",
+                            b"BOOK" => "Books and scrolls",
+                            _ => "Armor and clothing",
+                        };
+                        made.insert(id, (name.trim().to_string(), section));
+                    }
+                }
+            }
+            b"PCDT" if pcdt.is_empty() => pcdt = subs(d, start, len),
             b"REFR" if refr.is_none() => {
                 let s = subs(d, start, len);
                 if sub_text(d, &s, b"NAME").is_some_and(|n| n == "PlayerSaveGame") {
@@ -115,7 +265,6 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             _ => {}
         }
     }
-    let npc = npc.ok_or("not a Morrowind save (no player record)")?;
     let refr = refr.ok_or("not a Morrowind save (no player data)")?;
     let acdt = refr.iter().find(|x| &x.0 == b"ACDT" && x.2 >= ACDT_LEN).map(|x| x.1).ok_or("no actor data")?;
     let chrd = refr.iter().find(|x| &x.0 == b"CHRD" && x.2 >= 27 * 8).map(|x| x.1).ok_or("no skills")?;
@@ -135,8 +284,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Character", "Level"], at, Kind::U16, 1, 9999);
         }
     }
+    if let Some(&(_, at, _)) = pcdt.iter().find(|x| &x.0 == b"PNAM" && x.2 >= 8) {
+        b.ranged(&["Character", "Progress to next level"], at + 4, Kind::I32, 0, 100);
+    }
     // The inventory: 36 bytes each, a signed count then a 32-byte id.
-    let mut seen: std::collections::HashMap<String, usize> = Default::default();
+    let mut carried: HashSet<String> = HashSet::new();
+    let mut names: HashSet<String> = HashSet::new();
     let mut gold = false;
     for &(_, at, len) in npc.iter().filter(|x| &x.0 == b"NPCO") {
         if len != 36 {
@@ -146,19 +299,66 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         if id.is_empty() {
             continue;
         }
-        if id == "Gold_001" && !gold {
+        if id.eq_ignore_ascii_case("Gold_001") && !gold {
             gold = true;
             b.ranged(&["Character", "Gold"], at, Kind::I32, 0, i32::MAX as i64);
             continue;
         }
-        let n = seen.entry(id.clone()).or_insert(0);
-        *n += 1;
-        let key = if *n == 1 { id } else { format!("{id} ({n})") };
-        b.field(&["Inventory", &key], at, Kind::I32);
+        let (name, section) = match (items().get(&id.to_lowercase()), made.get(&id)) {
+            (Some(i), _) => (i.name.to_string(), i.section),
+            (_, Some((name, section))) => (name.clone(), *section),
+            _ => plain_name(&id),
+        };
+        carried.insert(id.to_lowercase());
+        let mut key = name.clone();
+        let mut n = 1;
+        while !names.insert(format!("{section}/{key}")) {
+            n += 1;
+            key = format!("{name} ({n})");
+        }
+        b.field(&["Inventory", section, &key], at, Kind::I32);
     }
-    let spells: Vec<String> = npc.iter().filter(|x| &x.0 == b"NPCS" && x.2 == 32).map(|&(_, at, len)| text(d, at, len)).collect();
-    if !spells.is_empty() {
-        b.info(&["Spells"], serde_json::Value::from(spells));
+    // One of each name: a dozen ids are all a "Common Shirt".
+    let mut add_list: Vec<&Item> = items().values().filter(|i| i.add && (i.from.is_empty() || expansions.contains(i.from)) && !carried.contains(&i.id.to_lowercase())).collect();
+    add_list.sort_by_key(|i| (i.section, i.name, i.id));
+    for i in add_list {
+        if names.insert(format!("{}/{}", i.section, i.name)) {
+            b.count(&["Add items", i.section, i.name], 0, 0, ADD_MAX, format!("I{}", i.id));
+        }
+    }
+    // The spells: the ones the character knows, and those a merchant sells to learn.
+    let known: Vec<String> = npc.iter().filter(|x| &x.0 == b"NPCS" && x.2 == 32).map(|&(_, at, len)| text(d, at, len)).collect();
+    let has: HashSet<String> = known.iter().map(|s| s.to_lowercase()).collect();
+    let mut shown: HashSet<(&str, &str)> = HashSet::new();
+    for pass in [true, false] {
+        for &(id, name, school, sold) in spells() {
+            let knows = has.contains(&id.to_lowercase());
+            if knows != pass || !(knows || sold) || !shown.insert((school, name)) {
+                continue;
+            }
+            if knows {
+                b.info(&["Spells", school, name], true);
+            } else {
+                b.tick(&["Spells", school, name], format!("S{id}"));
+            }
+        }
+    }
+    let table: HashSet<String> = spells().iter().map(|s| s.0.to_lowercase()).collect();
+    for id in known.iter().filter(|s| !table.contains(&s.to_lowercase())) {
+        let name = made.get(id).map_or_else(|| plain_name(id).0, |m| m.0.clone());
+        b.info(&["Spells", "Other", &name], true);
+    }
+    // Factions: rank, reputation, a member mark, then the name.
+    for &(_, at, len) in pcdt.iter().filter(|x| &x.0 == b"FNAM") {
+        let name = if len == 44 { text(d, at + 12, 32) } else { continue };
+        let member = u32at(d, at + 8).is_some_and(|f| f & 1 == 1);
+        if name.is_empty() {
+            continue;
+        }
+        if member {
+            b.ranged(&["Factions", &name, "Rank"], at, Kind::I32, 0, 9);
+        }
+        b.ranged(&["Factions", &name, "Reputation"], at + 4, Kind::I32, 0, 1000);
     }
 
     for (i, name) in ATTRIBUTES.iter().enumerate() {
@@ -183,8 +383,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     vital(&mut b, "Health", "Full health", ACDT_HEALTH, g);
     vital(&mut b, "Fatigue", "Full fatigue", ACDT_FATIGUE, None);
     vital(&mut b, "Magicka", "Full magicka", ACDT_MAGICKA, None);
-    Ok(b.finish(KIND, Checksum::None).with_note(
-        crate::i18n::tx("Level, gold, attributes, skills, health, fatigue, magicka and the inventory counts of a Morrowind .ess save. Checked on public saves. Back up the save first."),
+    Ok(b.finish_with(KIND, Checksum::None, Some(add)).with_note(
+        crate::i18n::tx("Level, gold, attributes, skills, health, fatigue, magicka, factions, inventory and spells of a Morrowind .ess save. Items and spells can be added."),
     ))
 }
 
@@ -250,7 +450,7 @@ mod tests {
                 sub(b"NPCO", &item("Gold_001", 500)),
                 sub(b"NPCO", &item("misc_soulgem_petty", 3)),
                 sub(b"NPCS", &{
-                    let mut s = b"flare".to_vec();
+                    let mut s = b"spark".to_vec();
                     s.resize(32, 0);
                     s
                 }),
@@ -271,7 +471,7 @@ mod tests {
         assert_eq!(doc.view.pointer("/Attributes/Speed"), Some(&serde_json::json!(44)));
         assert_eq!(doc.view.pointer("/Skills/Block"), Some(&serde_json::json!(10)));
         assert_eq!(doc.view.pointer("/Skills/Hand-to-hand"), Some(&serde_json::json!(36)));
-        assert_eq!(doc.view.pointer("/Inventory/misc_soulgem_petty"), Some(&serde_json::json!(3)));
+        assert_eq!(doc.view.pointer("/Inventory/Tools/Petty Soul Gem"), Some(&serde_json::json!(3)));
         doc.set("/Character/Gold", serde_json::json!(999_999)).unwrap();
         doc.set("/Skills/Sneak", serde_json::json!(100)).unwrap();
         doc.set("/Attributes/Luck", serde_json::json!(100)).unwrap();
@@ -289,6 +489,48 @@ mod tests {
         assert_eq!(&out[g..g + 4], &300.0f32.to_le_bytes());
         // Only the edited bytes differ.
         assert!(out.iter().zip(&d).filter(|(a, b)| a != b).count() < 24);
+    }
+
+    #[test]
+    fn items_and_spells_are_added() {
+        let d = synthetic();
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view.pointer("/Spells/Destruction/Spark"), Some(&serde_json::json!(true)));
+        assert!(!doc.editable.contains_key("/Spells/Destruction/Spark"));
+        // Carried already, and from an expansion this save doesn't use.
+        assert!(doc.view.pointer("/Add items/Tools/Petty Soul Gem").is_none());
+        assert!(doc.view.pointer("/Add items/Ingredients/Adamantium Ore").is_none());
+        doc.set("/Add items/Ingredients/Ash Yam", serde_json::json!(12)).unwrap();
+        doc.set("/Add items/Tools/Grand Soul Gem", serde_json::json!(3)).unwrap();
+        doc.set("/Spells/Destruction/Fireball", serde_json::json!(true)).unwrap();
+        doc.set("/Character/Gold", serde_json::json!(9)).unwrap();
+        assert!(doc.set("/Add items/Ingredients/Ash Yam", serde_json::json!(-1)).is_err());
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out.len(), d.len() + 2 * 44 + 40);
+        let back = parse(&out).unwrap();
+        assert!(doc.agrees_with(&back));
+        assert_eq!(back.view.pointer("/Inventory/Ingredients/Ash Yam"), Some(&serde_json::json!(12)));
+        assert_eq!(back.view.pointer("/Inventory/Tools/Grand Soul Gem"), Some(&serde_json::json!(3)));
+        assert_eq!(back.view.pointer("/Inventory/Tools/Petty Soul Gem"), Some(&serde_json::json!(3)));
+        assert_eq!(back.view.pointer("/Spells/Destruction/Fireball"), Some(&serde_json::json!(true)));
+        assert_eq!(back.view.pointer("/Character/Gold"), Some(&serde_json::json!(9)));
+        // The records after the player's are still found.
+        assert_eq!(records(&out).count(), records(&d).count());
+    }
+
+    #[test]
+    fn ids_without_a_name_read_as_words() {
+        assert_eq!(plain_name("bk_guide_to_vivec"), ("Guide To Vivec".into(), "Books and scrolls"));
+        assert_eq!(plain_name("sc_"), ("sc_".into(), "Books and scrolls"));
+        assert_eq!(plain_name("misc_com_bottle_08"), ("Bottle".into(), "Misc"));
+        assert_eq!(plain_name("\u{44f}bc"), ("\u{42f}bc".into(), "Other"));
+    }
+
+    #[test]
+    fn the_tables_are_well_formed() {
+        const SECTIONS: [&str; 8] = ["Weapons", "Armor and clothing", "Potions", "Ingredients", "Books and scrolls", "Tools", "Misc", "Keys"];
+        assert!(items().values().all(|i| i.id.len() < 32 && i.id.is_ascii() && SECTIONS.contains(&i.section) && matches!(i.from, "" | "t" | "b")));
+        assert!(spells().iter().all(|s| s.0.len() < 32 && s.0.is_ascii()));
     }
 
     #[test]
@@ -311,5 +553,24 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.len(), d.len());
         assert_eq!(parse(&out).unwrap().view.pointer("/Character/Gold"), Some(&serde_json::json!(777_777)));
+        for k in ["Inventory", "Spells", "Factions"] {
+            println!("{k}: {}", serde_json::to_string(&doc.view[k]).unwrap());
+        }
+        let adds: Vec<String> = doc.editable.keys().filter(|k| k.starts_with("/Add items/")).step_by(29).cloned().collect();
+        for k in &adds {
+            doc.set(k, serde_json::json!(7)).unwrap();
+        }
+        let learn: Vec<String> = doc.editable.keys().filter(|k| k.starts_with("/Spells/")).step_by(9).cloned().collect();
+        for k in &learn {
+            doc.set(k, serde_json::json!(true)).unwrap();
+        }
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out.len(), d.len() + adds.len() * 44 + learn.len() * 40);
+        let back = parse(&out).unwrap();
+        assert!(doc.agrees_with(&back));
+        println!("{} items and {} spells added", adds.len(), learn.len());
+        if let Ok(p) = std::env::var("SAVE_EDITOR_MW_OUT") {
+            std::fs::write(p, out).unwrap();
+        }
     }
 }

@@ -1056,10 +1056,11 @@ fn base_ref(id: u32) -> [u8; 3] {
     [0x40 | (id >> 16) as u8, (id >> 8) as u8, id as u8]
 }
 
-/// Fallout 4 items a quest hands out or looks for, left out of "Add items".
-const FALLOUT4_QUEST_ITEMS: [u32; 22] = [
+/// Fallout 4 items a quest hands out or looks for, and the Junk Jet's own ammo record, left
+/// out of "Add items".
+const FALLOUT4_QUEST_ITEMS: [u32; 23] = [
     0x101048, 0x0D10AB, 0x0BDCDD, 0x0E7E71, 0x1EE1FF, 0x0EC4F7, 0x055F10, 0x07238F, 0x0BA073, 0x140C3B, 0x13A3E0, 0x147D5E, 0x147D5D, 0x0E69AF, 0x004F12,
-    0x0A4944, 0x1AB88D, 0x134C68, 0x14F6AC, 0x031AAF, 0x091FDE, 0x06B165,
+    0x0A4944, 0x1AB88D, 0x134C68, 0x14F6AC, 0x031AAF, 0x091FDE, 0x06B165, 0x0E942C,
 ];
 
 /// Fallout 4 items the character doesn't carry and can be given, by section and name, each
@@ -1295,8 +1296,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                     gold = Some(count);
                     continue;
                 }
-                // Nothing carried (a starting item that's gone, or a stack the game emptied).
-                if count <= 0 {
+                // Nothing carried (a starting item that's gone, or a stack the game emptied): a 0
+                // that can be raised, as the item isn't offered under "Add items".
+                if count < 0 || (count == 0 && (!can_edit || name.starts_with("Item "))) {
                     continue;
                 }
                 let Value::Object(map) = items.entry(section).or_insert_with(|| Value::Object(Map::new())) else { continue };
@@ -1341,8 +1343,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 let carried: std::collections::HashSet<u32> = list.iter().filter_map(|s| item_form(s.item, &ids)).collect();
                 inv_span = Some((span.start, span.end));
                 add_items = fallout4_addable(&carried, &mut editable, &mut fields);
-                for s in list.into_iter().filter(|s| s.count > 0 && !is_caps(s.item)) {
+                for s in list.into_iter().filter(|s| s.count >= 0 && !is_caps(s.item)) {
                     let (section, name, can_edit, _) = item_label(c.game, s.item, &ids, &plugins);
+                    if s.count == 0 && (!(can_edit && s.plain) || name.starts_with("Item ")) {
+                        continue;
+                    }
                     let Value::Object(map) = items.entry(section).or_insert_with(|| Value::Object(Map::new())) else { continue };
                     let key = crate::tree::unique_key(map, &name);
                     if can_edit && s.plain {
@@ -2046,7 +2051,7 @@ mod tests {
                 println!("   gold {} | most carried {} | {}", doc.view["Gold"], doc.view["Misc stats"]["Most Gold Carried"], sections.join(", "));
                 for (sec, m) in doc.view["Items"].as_object().into_iter().flatten() {
                     for (k, v) in m.as_object().unwrap() {
-                        assert!(v.as_i64().unwrap() > 0, "{sec}/{k} = {v}");
+                        assert!(v.as_i64().unwrap() >= 0, "{sec}/{k} = {v}");
                     }
                 }
                 if let Some(Ok(Some(s))) = &inv {
