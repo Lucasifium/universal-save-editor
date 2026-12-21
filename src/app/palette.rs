@@ -6,7 +6,7 @@
 //! offered only where the menu offers it; one the menu greys out is greyed out here and does
 //! nothing when picked.
 
-use super::{fit, friendly_kind, help, modal_shown, recent_label, reveal_text, root, Ask, App, Content, Doc, Settings, Tab, WEB};
+use super::{fit, friendly_kind, help, modal_shown, recent_label, reveal_text, root, Ask, App, Content, Settings, Tab, WEB};
 use crate::i18n::{tr, tr_any, trf, tx};
 use crate::widgets::ListBox;
 use crate::{names, platform, theme, values_view, widgets};
@@ -285,7 +285,7 @@ impl Cmd {
             Cmd::Redo => !app.redo.is_empty(),
             Cmd::ShowNote => has && !app.doc_note.is_empty() && app.note_hidden(),
             Cmd::DecodedAsHex => doc.is_some_and(|d| !matches!(d.content, Content::Binary(_))),
-            Cmd::LocateData => return desktop.then(|| matches!(&app.doc, Some(Doc { content: Content::Json { value, .. }, .. }) if names::is_rpgmaker(value))),
+            Cmd::LocateData => return desktop.then(|| app.doc.as_ref().is_some_and(|d| names::rpgmaker_root(&d.content).is_some())),
             Cmd::CheatPatches | Cmd::FindChecksum => binary,
             Cmd::TemplatesFolder => return cfg!(not(any(target_arch = "wasm32", target_os = "android"))).then_some(true),
             Cmd::CopySlot => return app.file_slots(ctx).is_some().then_some(true),

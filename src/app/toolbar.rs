@@ -250,7 +250,7 @@ impl App {
         self.running.is_some()
             || crate::cloud::service_for(&doc.path).is_some()
             || doc.layers.iter().any(|l| matches!(l, Layer::RenpyZip { signed: true, .. } | Layer::RenpyPersistent { signed: true }))
-            || matches!(&doc.content, Content::Json { value, .. } if names::is_rpgmaker(value))
+            || names::rpgmaker_root(&doc.content).is_some()
     }
 
     /// The chips after the file name: its format (when `with_format`) and any warnings.
@@ -308,7 +308,7 @@ impl App {
             let hover = trf("This save is in a folder that {0} syncs. Quit the game before saving, and if {0} asks which copy to keep afterwards, choose the local one.", &[&c]);
             Self::chip(ui, &trf("Cloud sync: {0}", &[&c]), theme::ACCENT).on_hover_text(hover);
         }
-        let rpg = matches!(&doc.content, Content::Json { value, .. } if names::is_rpgmaker(value));
+        let rpg = names::rpgmaker_root(&doc.content).is_some();
         let mut locate = false;
         if rpg {
             match &doc.names.source {

@@ -163,7 +163,7 @@ impl App {
                             };
                             for (title, list) in [
                                 (tr("Games:"), games.as_str()),
-                                (tr("Game engines:"), tr("Ren'Py \u{00B7} RPG Maker MV/MZ/XP/VX/VX Ace \u{00B7} Unreal Engine (GVAS) \u{00B7} Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) \u{00B7} Godot (store_var, encrypted) \u{00B7} Minecraft NBT \u{00B7} TyranoScript \u{00B7} Twine/SugarCube \u{00B7} Barotrauma \u{00B7} Palworld (PlZ)")),
+                                (tr("Game engines:"), tr("Ren'Py \u{00B7} RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ \u{00B7} Unreal Engine (GVAS) \u{00B7} Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) \u{00B7} Godot (store_var, encrypted) \u{00B7} Minecraft NBT \u{00B7} TyranoScript \u{00B7} Twine/SugarCube \u{00B7} Barotrauma \u{00B7} Palworld (PlZ)")),
                                 (tr("Data formats:"), data_formats),
                                 (tr("Wrappers:"), tr("gzip \u{00B7} zlib \u{00B7} zstd \u{00B7} LZ4 \u{00B7} xz \u{00B7} bzip2 \u{00B7} zip \u{00B7} Base64 \u{00B7} UTF-16 \u{00B7} XOR \u{00B7} AES (with password)")),
                                 (tr("Anything else:"), tr("Any file opens in the hex editor with value search")),

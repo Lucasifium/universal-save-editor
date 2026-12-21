@@ -77,7 +77,6 @@ pub static SPECS: &[Spec] = &[
     DAVE,
     MSC,
     ULTRAKILL,
-    RPGXP,
     RE5,
     ANNO1800,
     FTK,
