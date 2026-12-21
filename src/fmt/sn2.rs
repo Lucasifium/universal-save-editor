@@ -131,7 +131,7 @@ fn next_tag(d: &[u8], at: usize, end: usize) -> Option<Next> {
         q += 16;
     }
     let size = usize::try_from(size).ok()?;
-    if q + size > end {
+    if q.saturating_add(size) > end {
         return None;
     }
     Some(Next::Tag(Tag { name, tree, size, flags, payload: q }))
@@ -607,7 +607,11 @@ mod tests {
             d.extend((body.len() as u64).to_le_bytes());
             d.extend(plain.to_le_bytes());
             d.extend(&body);
-            assert_eq!(decode(&d, 0, d.len()).as_deref(), Ok(&body[..]));
+            // A 32-bit build (the browser) can refuse a size it can't even hold.
+            match decode(&d, 0, d.len()) {
+                Ok(b) => assert_eq!(b, body),
+                Err(e) => assert!(cfg!(target_pointer_width = "32"), "{e}"),
+            }
         }
         // Negative sizes (any value over i64::MAX) are a damaged header.
         let mut d = TAG.to_vec();
