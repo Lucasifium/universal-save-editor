@@ -749,6 +749,141 @@ Search the drives again
 
 # data/games (2025 and 2026 games)
 
+SaveProfiles.sav from %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Credits, skill points, upgrade components and skills of every character. Each skill goes up to 20. Close the game first.
+= %LOCALAPPDATA%\TheAscent\Saved\SaveGames의 SaveProfiles.sav. 각 캐릭터의 크레딧, 스킬 포인트, 강화 부품, 스킬을 편집합니다. 스킬은 20까지 올라갑니다. 게임을 종료하세요.
+
+Basic components
+= 기본 부품
+
+Advanced components
+= 고급 부품
+
+Superior components
+= 최상급 부품
+
+Critical hits
+= 치명타
+
+Weapon swap
+= 무기 교체
+
+Less spread
+= 탄 퍼짐 감소
+
+Nimbleness
+= 민첩함
+
+More skills
+= 기타 스킬
+
+Tactical recharge
+= 전술 장비 충전
+
+webfishing_save_slot_0.sav from %APPDATA%\Godot\app_userdata\webfishing_2_newver. Money, level, bait, rod upgrades, the camp loan, the quests and the fishing journal. Close the game first.
+= %APPDATA%\Godot\app_userdata\webfishing_2_newver의 webfishing_save_slot_0.sav. 돈, 레벨, 미끼, 낚싯대 강화, 캠프 대출, 퀘스트, 낚시 일지를 편집합니다. 게임을 종료하세요.
+
+Loan level
+= 대출 단계
+
+Loan left to pay
+= 남은 대출금
+
+Rod upgrades
+= 낚싯대 강화
+
+Chance
+= 확률
+
+Fishing buddy
+= 낚시 친구
+
+Bait capacity
+= 미끼 한도
+
+Worms
+= 지렁이
+
+Crickets
+= 귀뚜라미
+
+Leeches
+= 거머리
+
+Minnows
+= 피라미
+
+Squid
+= 오징어
+
+Nautiluses
+= 앵무조개
+
+Gilded worms
+= 황금 지렁이
+
+Goal
+= 목표
+
+Fishing journal
+= 낚시 일지
+
+Caught
+= 잡은 수
+
+Record size (cm)
+= 최대 크기 (cm)
+
+Save0.bin, Save1.bin or Save2.bin from AppData\LocalLow\Landfall Games\Content Warning\Saves. The crew's money, the day and the views counted towards the quota. Close the game first.
+= AppData\LocalLow\Landfall Games\Content Warning\Saves의 Save0.bin, Save1.bin 또는 Save2.bin. 팀의 돈, 날짜, 할당량에 반영된 조회수를 편집합니다. 게임을 종료하세요.
+
+Day of the current quota
+= 현재 할당량의 날짜
+
+Views towards the quota
+= 할당량 조회수
+
+<world name>.sav from %LOCALAPPDATA%\MISERY\Saved\SaveGames. Every player's health, hunger and thirst, how many of each item they carry (roubles too), and the world's hunger, thirst and stamina rates. A rate of 1 is normal. Players are numbered in the order they joined. Large worlds take a few seconds to open. Close the game first.
+= %LOCALAPPDATA%\MISERY\Saved\SaveGames의 <월드 이름>.sav. 각 플레이어의 체력, 허기, 갈증, 소지품 개수(루블 포함), 월드의 허기, 갈증, 스태미나 속도를 편집합니다. 속도 1이 보통입니다. 플레이어 번호는 참가한 순서입니다. 큰 월드는 여는 데 몇 초 걸립니다. 게임을 종료하세요.
+
+Bunker
+= 벙커
+
+Hunger rate
+= 허기 속도
+
+Thirst rate
+= 갈증 속도
+
+World rates
+= 월드 속도
+
+Stamina drain rate
+= 스태미나 소모 속도
+
+Carried items
+= 소지품
+
+world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Research points, ammo and the items in your backpack. Close the game first.
+= %LOCALAPPDATA%\VoidTrain\Saved\SaveGames 아래 SaveSlot 또는 Autosave 폴더의 world.sav. 연구 포인트, 탄약, 배낭 속 아이템을 편집합니다. 게임을 종료하세요.
+
+Train
+= 열차
+
+Maps completed
+= 완료한 맵
+
+Rifle ammo
+= 소총 탄약
+
+Spread ammo
+= 산탄
+
+Hunter ammo
+= 사냥용 탄약
+
+Special ammo
+= 특수 탄약
+
 HUB_Root_<date>.sav or an Autosave_….sav from %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames. Credits, Intel, the Den's limits, each operator's unspent focus points, bonds, spare gear and influence in every zone. In the gear lists, 1 means you own the item and 0 that it was used or sold. Close the game first.
 = %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames의 HUB_Root_<날짜>.sav 또는 Autosave_….sav. 크레딧, 정보, 기지 한도, 각 대원의 남은 집중 포인트, 유대, 남는 장비, 구역별 영향력을 편집합니다. 장비 목록에서 1은 보유, 0은 사용했거나 판매했음을 뜻합니다. 게임을 종료하세요.
 

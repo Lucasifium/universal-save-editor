@@ -749,6 +749,141 @@ Search the drives again
 
 # data/games (2025 and 2026 games)
 
+SaveProfiles.sav from %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Credits, skill points, upgrade components and skills of every character. Each skill goes up to 20. Close the game first.
+= %LOCALAPPDATA%\TheAscent\Saved\SaveGames 中的 SaveProfiles.sav。可编辑每个角色的信用点、技能点、升级组件和技能。每项技能最高 20。请先关闭游戏。
+
+Basic components
+= 基础组件
+
+Advanced components
+= 高级组件
+
+Superior components
+= 卓越组件
+
+Critical hits
+= 暴击
+
+Weapon swap
+= 武器切换
+
+Less spread
+= 降低散布
+
+Nimbleness
+= 灵巧
+
+More skills
+= 更多技能
+
+Tactical recharge
+= 战术充能
+
+webfishing_save_slot_0.sav from %APPDATA%\Godot\app_userdata\webfishing_2_newver. Money, level, bait, rod upgrades, the camp loan, the quests and the fishing journal. Close the game first.
+= %APPDATA%\Godot\app_userdata\webfishing_2_newver 中的 webfishing_save_slot_0.sav。可编辑金钱、等级、鱼饵、钓竿升级、营地贷款、任务和钓鱼图鉴。请先关闭游戏。
+
+Loan level
+= 贷款阶段
+
+Loan left to pay
+= 未还贷款
+
+Rod upgrades
+= 钓竿升级
+
+Chance
+= 几率
+
+Fishing buddy
+= 钓鱼伙伴
+
+Bait capacity
+= 鱼饵上限
+
+Worms
+= 蚯蚓
+
+Crickets
+= 蟋蟀
+
+Leeches
+= 水蛭
+
+Minnows
+= 小鱼
+
+Squid
+= 鱿鱼
+
+Nautiluses
+= 鹦鹉螺
+
+Gilded worms
+= 镀金蚯蚓
+
+Goal
+= 目标
+
+Fishing journal
+= 钓鱼图鉴
+
+Caught
+= 捕获数
+
+Record size (cm)
+= 最大尺寸（厘米）
+
+Save0.bin, Save1.bin or Save2.bin from AppData\LocalLow\Landfall Games\Content Warning\Saves. The crew's money, the day and the views counted towards the quota. Close the game first.
+= AppData\LocalLow\Landfall Games\Content Warning\Saves 中的 Save0.bin、Save1.bin 或 Save2.bin。可编辑团队的金钱、天数和计入指标的观看次数。请先关闭游戏。
+
+Day of the current quota
+= 当前指标的第几天
+
+Views towards the quota
+= 计入指标的观看次数
+
+<world name>.sav from %LOCALAPPDATA%\MISERY\Saved\SaveGames. Every player's health, hunger and thirst, how many of each item they carry (roubles too), and the world's hunger, thirst and stamina rates. A rate of 1 is normal. Players are numbered in the order they joined. Large worlds take a few seconds to open. Close the game first.
+= %LOCALAPPDATA%\MISERY\Saved\SaveGames 中的 <世界名称>.sav。可编辑每名玩家的生命、饥饿和口渴、携带的各种物品数量（包括卢布），以及世界的饥饿、口渴和体力消耗速度。速度 1 为正常。玩家按加入顺序编号。大型世界需要几秒钟才能打开。请先关闭游戏。
+
+Bunker
+= 掩体
+
+Hunger rate
+= 饥饿速度
+
+Thirst rate
+= 口渴速度
+
+World rates
+= 世界速度
+
+Stamina drain rate
+= 体力消耗速度
+
+Carried items
+= 携带物品
+
+world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Research points, ammo and the items in your backpack. Close the game first.
+= %LOCALAPPDATA%\VoidTrain\Saved\SaveGames 下 SaveSlot 或 Autosave 文件夹中的 world.sav。可编辑研究点数、弹药和背包中的物品。请先关闭游戏。
+
+Train
+= 列车
+
+Maps completed
+= 已完成地图
+
+Rifle ammo
+= 步枪弹药
+
+Spread ammo
+= 散射弹药
+
+Hunter ammo
+= 猎用弹药
+
+Special ammo
+= 特殊弹药
+
 HUB_Root_<date>.sav or an Autosave_….sav from %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames. Credits, Intel, the Den's limits, each operator's unspent focus points, bonds, spare gear and influence in every zone. In the gear lists, 1 means you own the item and 0 that it was used or sold. Close the game first.
 = %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames 中的 HUB_Root_<日期>.sav 或 Autosave_….sav。可编辑信用点、情报、基地上限、每名队员未使用的专注点、羁绊、闲置装备以及各区域的影响力。在装备列表中，1 表示拥有该物品，0 表示已使用或已出售。请先关闭游戏。
 

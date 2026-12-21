@@ -8,6 +8,11 @@
 - 9 Kings: new screen for each king's experience and the unlocked kings and challenges.
 - Winter Burrow: new screen for skill points, money, friendships and items.
 - SULFUR: new screen for SulfCoins and ammo.
+- WEBFISHING: new screen for money, level, bait, rod upgrades, quests and the fishing journal.
+- MISERY: new screen for every player's health, hunger, thirst and items.
+- Voidtrain: new screen for research points, ammo and the backpack.
+- Content Warning: new screen for money, the day and the quota.
+- The Ascent: new screen for credits, skill points, components and skills.
 - Nioh 2: change the level, familiarity and effect values of weapons, armour, soul cores and accessories.
 - S.T.A.L.K.E.R.: set how many medkits, food, grenades and ammo boxes you carry, and repair weapons and suits.
 - Salt and Sanctuary: change your creed, and your standing and devotion with each one.

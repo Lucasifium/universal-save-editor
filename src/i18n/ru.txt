@@ -749,6 +749,141 @@ Search the drives again
 
 # data/games (2025 and 2026 games)
 
+SaveProfiles.sav from %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Credits, skill points, upgrade components and skills of every character. Each skill goes up to 20. Close the game first.
+= SaveProfiles.sav из %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Кредиты, очки навыков, детали для улучшений и навыки каждого персонажа. Каждый навык растёт до 20. Сначала закройте игру.
+
+Basic components
+= Простые детали
+
+Advanced components
+= Улучшенные детали
+
+Superior components
+= Превосходные детали
+
+Critical hits
+= Критические удары
+
+Weapon swap
+= Смена оружия
+
+Less spread
+= Меньше разброс
+
+Nimbleness
+= Проворство
+
+More skills
+= Другие навыки
+
+Tactical recharge
+= Перезарядка тактики
+
+webfishing_save_slot_0.sav from %APPDATA%\Godot\app_userdata\webfishing_2_newver. Money, level, bait, rod upgrades, the camp loan, the quests and the fishing journal. Close the game first.
+= webfishing_save_slot_0.sav из %APPDATA%\Godot\app_userdata\webfishing_2_newver. Деньги, уровень, наживка, улучшения удочки, кредит за лагерь, задания и журнал рыбака. Сначала закройте игру.
+
+Loan level
+= Уровень кредита
+
+Loan left to pay
+= Осталось выплатить
+
+Rod upgrades
+= Улучшения удочки
+
+Chance
+= Шанс
+
+Fishing buddy
+= Напарник-рыбак
+
+Bait capacity
+= Запас наживки
+
+Worms
+= Черви
+
+Crickets
+= Сверчки
+
+Leeches
+= Пиявки
+
+Minnows
+= Мальки
+
+Squid
+= Кальмары
+
+Nautiluses
+= Наутилусы
+
+Gilded worms
+= Золотые черви
+
+Goal
+= Цель
+
+Fishing journal
+= Журнал рыбака
+
+Caught
+= Поймано
+
+Record size (cm)
+= Рекордный размер (см)
+
+Save0.bin, Save1.bin or Save2.bin from AppData\LocalLow\Landfall Games\Content Warning\Saves. The crew's money, the day and the views counted towards the quota. Close the game first.
+= Save0.bin, Save1.bin или Save2.bin из AppData\LocalLow\Landfall Games\Content Warning\Saves. Деньги команды, день и просмотры, засчитанные в квоту. Сначала закройте игру.
+
+Day of the current quota
+= День текущей квоты
+
+Views towards the quota
+= Просмотры для квоты
+
+<world name>.sav from %LOCALAPPDATA%\MISERY\Saved\SaveGames. Every player's health, hunger and thirst, how many of each item they carry (roubles too), and the world's hunger, thirst and stamina rates. A rate of 1 is normal. Players are numbered in the order they joined. Large worlds take a few seconds to open. Close the game first.
+= <имя мира>.sav из %LOCALAPPDATA%\MISERY\Saved\SaveGames. Здоровье, голод и жажда каждого игрока, количество переносимых предметов (и рублей), а также скорость голода, жажды и расхода выносливости в мире. Скорость 1 обычная. Игроки пронумерованы в порядке входа. Большие миры открываются несколько секунд. Сначала закройте игру.
+
+Bunker
+= Бункер
+
+Hunger rate
+= Скорость голода
+
+Thirst rate
+= Скорость жажды
+
+World rates
+= Скорости мира
+
+Stamina drain rate
+= Расход выносливости
+
+Carried items
+= Предметы при себе
+
+world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Research points, ammo and the items in your backpack. Close the game first.
+= world.sav в папке SaveSlot или Autosave внутри %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Очки исследований, патроны и предметы в рюкзаке. Сначала закройте игру.
+
+Train
+= Поезд
+
+Maps completed
+= Пройдено карт
+
+Rifle ammo
+= Винтовочные патроны
+
+Spread ammo
+= Дробь
+
+Hunter ammo
+= Охотничьи патроны
+
+Special ammo
+= Особые патроны
+
 HUB_Root_<date>.sav or an Autosave_….sav from %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames. Credits, Intel, the Den's limits, each operator's unspent focus points, bonds, spare gear and influence in every zone. In the gear lists, 1 means you own the item and 0 that it was used or sold. Close the game first.
 = HUB_Root_<дата>.sav или Autosave_….sav из %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames. Кредиты, разведданные, лимиты базы, свободные очки концентрации каждого бойца, узы, свободное снаряжение и влияние в каждой зоне. В списках снаряжения 1 означает, что предмет есть, а 0 — что он использован или продан. Сначала закройте игру.
 

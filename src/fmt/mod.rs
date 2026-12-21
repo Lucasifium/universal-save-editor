@@ -76,6 +76,7 @@ pub mod wreckfest;
 pub mod deadisland;
 pub mod dontstarve;
 pub mod geometrydash;
+pub mod content_warning;
 pub mod crosscode;
 pub mod rainworld;
 pub mod madden;
@@ -353,6 +354,7 @@ pub mod wukong;
 pub mod zero_company;
 pub mod uprops;
 pub mod samson;
+pub mod the_ascent;
 pub mod olden_era;
 pub mod nine_kings;
 pub mod ysf;
@@ -1888,6 +1890,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if zero_company::looks(d) {
         if let Ok(t) = zero_company::parse(d) {
+            return Some(t);
+        }
+    }
+    if the_ascent::looks(d) {
+        if let Ok(t) = the_ascent::parse(d) {
             return Some(t);
         }
     }

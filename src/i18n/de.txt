@@ -749,6 +749,141 @@ Search the drives again
 
 # data/games (2025 and 2026 games)
 
+SaveProfiles.sav from %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Credits, skill points, upgrade components and skills of every character. Each skill goes up to 20. Close the game first.
+= SaveProfiles.sav aus %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Credits, Fertigkeitspunkte, Upgrade-Komponenten und Fertigkeiten jedes Charakters. Jede Fertigkeit geht bis 20. Spiel vorher schließen.
+
+Basic components
+= Einfache Komponenten
+
+Advanced components
+= Bessere Komponenten
+
+Superior components
+= Überlegene Komponenten
+
+Critical hits
+= Kritische Treffer
+
+Weapon swap
+= Waffenwechsel
+
+Less spread
+= Weniger Streuung
+
+Nimbleness
+= Wendigkeit
+
+More skills
+= Weitere Fertigkeiten
+
+Tactical recharge
+= Taktische Aufladung
+
+webfishing_save_slot_0.sav from %APPDATA%\Godot\app_userdata\webfishing_2_newver. Money, level, bait, rod upgrades, the camp loan, the quests and the fishing journal. Close the game first.
+= webfishing_save_slot_0.sav aus %APPDATA%\Godot\app_userdata\webfishing_2_newver. Geld, Stufe, Köder, Angelverbesserungen, das Darlehen, die Aufträge und das Angeltagebuch. Spiel vorher schließen.
+
+Loan level
+= Darlehensstufe
+
+Loan left to pay
+= Offenes Darlehen
+
+Rod upgrades
+= Angelverbesserungen
+
+Chance
+= Chance
+
+Fishing buddy
+= Angelkumpel
+
+Bait capacity
+= Köderkapazität
+
+Worms
+= Würmer
+
+Crickets
+= Grillen
+
+Leeches
+= Blutegel
+
+Minnows
+= Elritzen
+
+Squid
+= Tintenfische
+
+Nautiluses
+= Nautilusse
+
+Gilded worms
+= Vergoldete Würmer
+
+Goal
+= Ziel
+
+Fishing journal
+= Angeltagebuch
+
+Caught
+= Gefangen
+
+Record size (cm)
+= Rekordgröße (cm)
+
+Save0.bin, Save1.bin or Save2.bin from AppData\LocalLow\Landfall Games\Content Warning\Saves. The crew's money, the day and the views counted towards the quota. Close the game first.
+= Save0.bin, Save1.bin oder Save2.bin aus AppData\LocalLow\Landfall Games\Content Warning\Saves. Das Geld der Crew, der Tag und die für die Quote gezählten Aufrufe. Spiel vorher schließen.
+
+Day of the current quota
+= Tag der aktuellen Quote
+
+Views towards the quota
+= Aufrufe für die Quote
+
+<world name>.sav from %LOCALAPPDATA%\MISERY\Saved\SaveGames. Every player's health, hunger and thirst, how many of each item they carry (roubles too), and the world's hunger, thirst and stamina rates. A rate of 1 is normal. Players are numbered in the order they joined. Large worlds take a few seconds to open. Close the game first.
+= <Weltname>.sav aus %LOCALAPPDATA%\MISERY\Saved\SaveGames. Gesundheit, Hunger und Durst jedes Spielers, die Anzahl der getragenen Gegenstände (auch Rubel) und die Raten der Welt für Hunger, Durst und Ausdauer. Der Wert 1 ist normal. Die Spieler sind in der Reihenfolge ihres Beitritts nummeriert. Große Welten brauchen ein paar Sekunden zum Öffnen. Spiel vorher schließen.
+
+Bunker
+= Bunker
+
+Hunger rate
+= Hungerrate
+
+Thirst rate
+= Durstrate
+
+World rates
+= Raten der Welt
+
+Stamina drain rate
+= Ausdauerverbrauch
+
+Carried items
+= Getragene Gegenstände
+
+world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Research points, ammo and the items in your backpack. Close the game first.
+= world.sav in einem SaveSlot- oder Autosave-Ordner unter %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Forschungspunkte, Munition und die Gegenstände in deinem Rucksack. Spiel vorher schließen.
+
+Train
+= Zug
+
+Maps completed
+= Abgeschlossene Karten
+
+Rifle ammo
+= Gewehrmunition
+
+Spread ammo
+= Schrotmunition
+
+Hunter ammo
+= Jagdmunition
+
+Special ammo
+= Spezialmunition
+
 HUB_Root_<date>.sav or an Autosave_….sav from %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames. Credits, Intel, the Den's limits, each operator's unspent focus points, bonds, spare gear and influence in every zone. In the gear lists, 1 means you own the item and 0 that it was used or sold. Close the game first.
 = HUB_Root_<Datum>.sav oder eine Autosave_….sav aus %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames. Credits, Informationen, die Grenzen des Den, die freien Fokuspunkte jedes Agenten, Bindungen, unbenutzte Ausrüstung und der Einfluss in jeder Zone. In den Ausrüstungslisten bedeutet 1, dass du den Gegenstand hast, und 0, dass er benutzt oder verkauft wurde. Spiel vorher schließen.
 

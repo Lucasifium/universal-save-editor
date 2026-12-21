@@ -749,6 +749,141 @@ Search the drives again
 
 # data/games (2025 and 2026 games)
 
+SaveProfiles.sav from %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Credits, skill points, upgrade components and skills of every character. Each skill goes up to 20. Close the game first.
+= SaveProfiles.sav z %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Kredyty, punkty umiejętności, komponenty ulepszeń i umiejętności każdej postaci. Każda umiejętność rośnie do 20. Najpierw zamknij grę.
+
+Basic components
+= Podstawowe komponenty
+
+Advanced components
+= Zaawansowane komponenty
+
+Superior components
+= Doskonałe komponenty
+
+Critical hits
+= Trafienia krytyczne
+
+Weapon swap
+= Zmiana broni
+
+Less spread
+= Mniejszy rozrzut
+
+Nimbleness
+= Zwinność
+
+More skills
+= Więcej umiejętności
+
+Tactical recharge
+= Ładowanie taktyczne
+
+webfishing_save_slot_0.sav from %APPDATA%\Godot\app_userdata\webfishing_2_newver. Money, level, bait, rod upgrades, the camp loan, the quests and the fishing journal. Close the game first.
+= webfishing_save_slot_0.sav z %APPDATA%\Godot\app_userdata\webfishing_2_newver. Pieniądze, poziom, przynęty, ulepszenia wędki, pożyczka na obóz, zadania i dziennik wędkarski. Najpierw zamknij grę.
+
+Loan level
+= Poziom pożyczki
+
+Loan left to pay
+= Pożyczka do spłaty
+
+Rod upgrades
+= Ulepszenia wędki
+
+Chance
+= Szansa
+
+Fishing buddy
+= Kompan do wędkowania
+
+Bait capacity
+= Pojemność na przynęty
+
+Worms
+= Robaki
+
+Crickets
+= Świerszcze
+
+Leeches
+= Pijawki
+
+Minnows
+= Strzeble
+
+Squid
+= Kałamarnice
+
+Nautiluses
+= Łodziki
+
+Gilded worms
+= Złote robaki
+
+Goal
+= Cel
+
+Fishing journal
+= Dziennik wędkarski
+
+Caught
+= Złowione
+
+Record size (cm)
+= Rekordowy rozmiar (cm)
+
+Save0.bin, Save1.bin or Save2.bin from AppData\LocalLow\Landfall Games\Content Warning\Saves. The crew's money, the day and the views counted towards the quota. Close the game first.
+= Save0.bin, Save1.bin lub Save2.bin z AppData\LocalLow\Landfall Games\Content Warning\Saves. Pieniądze ekipy, dzień i wyświetlenia zaliczone do limitu. Najpierw zamknij grę.
+
+Day of the current quota
+= Dzień bieżącego limitu
+
+Views towards the quota
+= Wyświetlenia do limitu
+
+<world name>.sav from %LOCALAPPDATA%\MISERY\Saved\SaveGames. Every player's health, hunger and thirst, how many of each item they carry (roubles too), and the world's hunger, thirst and stamina rates. A rate of 1 is normal. Players are numbered in the order they joined. Large worlds take a few seconds to open. Close the game first.
+= <nazwa świata>.sav z %LOCALAPPDATA%\MISERY\Saved\SaveGames. Zdrowie, głód i pragnienie każdego gracza, liczba noszonych przedmiotów (także rubli) oraz tempo głodu, pragnienia i zużycia kondycji w świecie. Tempo 1 jest normalne. Gracze są ponumerowani w kolejności dołączenia. Duże światy otwierają się kilka sekund. Najpierw zamknij grę.
+
+Bunker
+= Bunkier
+
+Hunger rate
+= Tempo głodu
+
+Thirst rate
+= Tempo pragnienia
+
+World rates
+= Tempo świata
+
+Stamina drain rate
+= Zużycie kondycji
+
+Carried items
+= Noszone przedmioty
+
+world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Research points, ammo and the items in your backpack. Close the game first.
+= world.sav w folderze SaveSlot lub Autosave w %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Punkty badań, amunicja i przedmioty w plecaku. Najpierw zamknij grę.
+
+Train
+= Pociąg
+
+Maps completed
+= Ukończone mapy
+
+Rifle ammo
+= Amunicja karabinowa
+
+Spread ammo
+= Amunicja rozpryskowa
+
+Hunter ammo
+= Amunicja myśliwska
+
+Special ammo
+= Amunicja specjalna
+
 HUB_Root_<date>.sav or an Autosave_….sav from %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames. Credits, Intel, the Den's limits, each operator's unspent focus points, bonds, spare gear and influence in every zone. In the gear lists, 1 means you own the item and 0 that it was used or sold. Close the game first.
 = HUB_Root_<data>.sav lub Autosave_….sav z %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames. Kredyty, informacje, limity bazy, niewydane punkty skupienia każdego agenta, więzi, wolny ekwipunek i wpływy w każdej strefie. Na listach ekwipunku 1 oznacza, że masz przedmiot, a 0, że został zużyty lub sprzedany. Najpierw zamknij grę.
 

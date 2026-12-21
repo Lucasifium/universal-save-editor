@@ -749,6 +749,141 @@ Search the drives again
 
 # data/games (2025 and 2026 games)
 
+SaveProfiles.sav from %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Credits, skill points, upgrade components and skills of every character. Each skill goes up to 20. Close the game first.
+= %LOCALAPPDATA%\TheAscent\Saved\SaveGames の SaveProfiles.sav。各キャラクターのクレジット、スキルポイント、強化用部品、スキルを編集できます。スキルは 20 まで上がります。先にゲームを終了してください。
+
+Basic components
+= 基本部品
+
+Advanced components
+= 高度な部品
+
+Superior components
+= 最上級の部品
+
+Critical hits
+= クリティカル
+
+Weapon swap
+= 武器の切り替え
+
+Less spread
+= 集弾性
+
+Nimbleness
+= 身軽さ
+
+More skills
+= その他のスキル
+
+Tactical recharge
+= 戦術装備の回復
+
+webfishing_save_slot_0.sav from %APPDATA%\Godot\app_userdata\webfishing_2_newver. Money, level, bait, rod upgrades, the camp loan, the quests and the fishing journal. Close the game first.
+= %APPDATA%\Godot\app_userdata\webfishing_2_newver の webfishing_save_slot_0.sav。お金、レベル、エサ、釣り竿の強化、キャンプのローン、クエスト、釣り図鑑を編集できます。先にゲームを終了してください。
+
+Loan level
+= ローンの段階
+
+Loan left to pay
+= ローンの残り
+
+Rod upgrades
+= 釣り竿の強化
+
+Chance
+= 確率
+
+Fishing buddy
+= 釣り仲間
+
+Bait capacity
+= エサの上限
+
+Worms
+= ミミズ
+
+Crickets
+= コオロギ
+
+Leeches
+= ヒル
+
+Minnows
+= 小魚
+
+Squid
+= イカ
+
+Nautiluses
+= オウムガイ
+
+Gilded worms
+= 金のミミズ
+
+Goal
+= 目標
+
+Fishing journal
+= 釣り図鑑
+
+Caught
+= 釣った数
+
+Record size (cm)
+= 最大サイズ (cm)
+
+Save0.bin, Save1.bin or Save2.bin from AppData\LocalLow\Landfall Games\Content Warning\Saves. The crew's money, the day and the views counted towards the quota. Close the game first.
+= AppData\LocalLow\Landfall Games\Content Warning\Saves の Save0.bin、Save1.bin、Save2.bin。チームのお金、日数、ノルマに数えられた再生数を編集できます。先にゲームを終了してください。
+
+Day of the current quota
+= 今のノルマの日数
+
+Views towards the quota
+= ノルマの再生数
+
+<world name>.sav from %LOCALAPPDATA%\MISERY\Saved\SaveGames. Every player's health, hunger and thirst, how many of each item they carry (roubles too), and the world's hunger, thirst and stamina rates. A rate of 1 is normal. Players are numbered in the order they joined. Large worlds take a few seconds to open. Close the game first.
+= %LOCALAPPDATA%\MISERY\Saved\SaveGames の <ワールド名>.sav。各プレイヤーの体力、空腹、のどの渇き、持ち物の数（ルーブルも）、ワールドの空腹・渇き・スタミナの速さを編集できます。速さは 1 が標準です。プレイヤーは参加した順に番号が付きます。大きなワールドは開くのに数秒かかります。先にゲームを終了してください。
+
+Bunker
+= バンカー
+
+Hunger rate
+= 空腹の速さ
+
+Thirst rate
+= 渇きの速さ
+
+World rates
+= ワールドの速さ
+
+Stamina drain rate
+= スタミナ消費の速さ
+
+Carried items
+= 持ち物
+
+world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Research points, ammo and the items in your backpack. Close the game first.
+= %LOCALAPPDATA%\VoidTrain\Saved\SaveGames の SaveSlot または Autosave フォルダーにある world.sav。研究ポイント、弾薬、バックパックのアイテムを編集できます。先にゲームを終了してください。
+
+Train
+= 列車
+
+Maps completed
+= クリアしたマップ
+
+Rifle ammo
+= ライフル弾
+
+Spread ammo
+= 散弾
+
+Hunter ammo
+= 狩猟用弾薬
+
+Special ammo
+= 特殊弾薬
+
 HUB_Root_<date>.sav or an Autosave_….sav from %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames. Credits, Intel, the Den's limits, each operator's unspent focus points, bonds, spare gear and influence in every zone. In the gear lists, 1 means you own the item and 0 that it was used or sold. Close the game first.
 = %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames の HUB_Root_<日付>.sav または Autosave_….sav。クレジット、情報、拠点の上限、各隊員の未使用フォーカスポイント、絆、予備の装備、各ゾーンの影響力を編集できます。装備の一覧では、1 は所持、0 は使用済みまたは売却済みを表します。先にゲームを終了してください。
 
