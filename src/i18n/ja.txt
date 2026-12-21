@@ -747,6 +747,748 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# data/games, indies 3
+
+<name>.gd (one file per slot) from AppData\\LocalLow\\Algorock\\Startup Panic. Cash, trait points, contract points and the skills of every employee. Close the game first.
+= AppData\LocalLow\Algorock\Startup Panic の <name>.gd（スロットごとに1ファイル）。所持金、特性ポイント、契約ポイント、全従業員のスキル。先にゲームを終了してください。
+
+<name>.profile (one file per profile) from Documents\\Gamepires\\GasGuzzlersExtreme\\Profiles. Money, sponsor level, and the upgrades and damage of every car. Close the game first.
+= Documents\Gamepires\GasGuzzlersExtreme\Profiles の <name>.profile（プロフィールごとに1ファイル）。お金、スポンサーレベル、全車両の強化と損傷。先にゲームを終了してください。
+
+Aesthetics
+= デザイン
+
+AllManagers.dat.bson from AppData\\LocalLow\\Fallen Tree Games Ltd\\American Fugitive\\SaveGame\\SceneMap_default. Cash, upgrade points, health, ammunition and upgrade levels. Close the game first.
+= AppData\LocalLow\Fallen Tree Games Ltd\American Fugitive\SaveGame\SceneMap_default の AllManagers.dat.bson。所持金、強化ポイント、体力、弾薬、強化レベル。先にゲームを終了してください。
+
+Ammo carried
+= 予備弾薬
+
+Aragami2.lin from AppData\\LocalLow\\Lince Works\\Aragami 2. Money and experience of every save slot. Close the game first.
+= AppData\LocalLow\Lince Works\Aragami 2 の Aragami2.lin。全セーブスロットのお金と経験値。先にゲームを終了してください。
+
+Armor durability
+= アーマー耐久度
+
+Bad reputation
+= 悪い評判
+
+Blacksmithing
+= 鍛冶
+
+Blue coins
+= ブルーコイン
+
+Brakes
+= ブレーキ
+
+Cars
+= 車
+
+CoffinDodgersUpgradesData.dat from <install folder>\\CoffinDodgers_Data\\SaveData. Coins, experience and kart upgrades. Close the game first.
+= <install folder>\CoffinDodgers_Data\SaveData の CoffinDodgersUpgradesData.dat。コイン、経験値、カートの強化。先にゲームを終了してください。
+
+Combo shield
+= コンボシールド
+
+Combo time
+= コンボ時間
+
+Contract points
+= 契約ポイント
+
+Convoy
+= 車列
+
+Critical chance
+= クリティカル率
+
+Critical damage
+= クリティカルダメージ
+
+Desmond
+= デズモンド
+
+Electronics
+= 電子部品
+
+Employees
+= 従業員
+
+Engine
+= エンジン
+
+Fans spent
+= 使ったファン数
+
+Fury unlocked
+= フューリー解放済み
+
+Game screen: cash, trait points, contract points and the skills of every employee
+= ゲーム画面：所持金、特性ポイント、契約ポイント、全従業員のスキル
+
+Game screen: cash, upgrade points, health, ammunition and upgrade levels
+= ゲーム画面：所持金、強化ポイント、体力、弾薬、強化レベル
+
+Game screen: coins, experience and kart upgrades
+= ゲーム画面：コイン、経験値、カートの強化
+
+Game screen: credits, blue coins, and the level, skill points and experience of every car
+= ゲーム画面：クレジット、ブルーコイン、全車両のレベル、スキルポイント、経験値
+
+Game screen: fans and Mini-Qwasas
+= ゲーム画面：ファンとミニクワサ
+
+Game screen: flower points and the star keys in the bag and found so far
+= ゲーム画面：フラワーポイント、所持中と発見済みのスターキー
+
+Game screen: health and the ammunition of every weapon
+= ゲーム画面：体力と全武器の弾薬
+
+Game screen: health, hunger, oxygen and the points to spend
+= ゲーム画面：体力、空腹度、酸素、使えるポイント
+
+Game screen: health, level, experience and every item in the inventory and vault
+= ゲーム画面：体力、レベル、経験値、所持品と保管庫の全アイテム
+
+Game screen: health, stamina, the day, and everything in the backpack and quick slots
+= ゲーム画面：体力、スタミナ、日数、バックパックとクイックスロットの中身すべて
+
+Game screen: hero level, skill points, skill levels and totals
+= ゲーム画面：ヒーローレベル、スキルポイント、スキルレベル、累計
+
+Game screen: money and experience of every save slot
+= ゲーム画面：全セーブスロットのお金と経験値
+
+Game screen: money, and the money earned and spent
+= ゲーム画面：お金、稼いだ金額、使った金額
+
+Game screen: money, sponsor level, and the upgrades and damage of every car
+= ゲーム画面：お金、スポンサーレベル、全車両の強化と損傷
+
+Game screen: money, supplies, oil, building materials, reputation and every hero
+= ゲーム画面：お金、物資、石油、建材、評判、全ヒーロー
+
+Game screen: money, the day and every ingredient
+= ゲーム画面：お金、日数、全食材
+
+Game screen: ore, health, stamina and spirit slots
+= ゲーム画面：鉱石、体力、スタミナ、スピリット枠
+
+Game screen: souls and fury
+= ゲーム画面：ソウルとフューリー
+
+Game screen: upgrade points, level and progress to the next level
+= ゲーム画面：強化ポイント、レベル、次のレベルまでの進行度
+
+Good reputation
+= 良い評判
+
+Grenade capacity
+= グレネード所持数
+
+Health drop chance
+= 回復ドロップ率
+
+Hero level
+= ヒーローレベル
+
+Ink collected
+= 集めたインク
+
+Ink pickup range
+= インク回収範囲
+
+MST.sav from AppData\\Local\\Mist21\\Saved\\SaveGames. Health, stamina, the day, and everything in the backpack and quick slots. Close the game first.
+= AppData\Local\Mist21\Saved\SaveGames の MST.sav。体力、スタミナ、日数、バックパックとクイックスロットの中身すべて。先にゲームを終了してください。
+
+Management
+= 管理
+
+Marketing
+= マーケティング
+
+Maximum stamina
+= 最大スタミナ
+
+Mini-Qwasas
+= ミニクワサ
+
+Moon star keys
+= 月のスターキー
+
+Most members
+= 最大人数
+
+Nitro
+= ニトロ
+
+Oil
+= 石油
+
+Orb star keys
+= オーブのスターキー
+
+Ore collected in total
+= 集めた鉱石の合計
+
+PlayerSaveData_0.sav from AppData\\Local\\HorizonChase2\\Saved\\SaveGames. Credits, blue coins, and the level, skill points and experience of every car. Close the game first.
+= AppData\Local\HorizonChase2\Saved\SaveGames の PlayerSaveData_0.sav。クレジット、ブルーコイン、全車両のレベル、スキルポイント、経験値。先にゲームを終了してください。
+
+PlayerSave_<id>.sav from AppData\\Local\\Rune\\Saved\\SaveGames. Health, level, experience and every item in the inventory and vault. Close the game first.
+= AppData\Local\Rune\Saved\SaveGames の PlayerSave_<id>.sav。体力、レベル、経験値、所持品と保管庫の全アイテム。先にゲームを終了してください。
+
+Profile 1.sav (one file per profile) from AppData\\Local\\Hellsplit_Arena\\Saved\\SaveGames. Money, and the money earned and spent. Close the game first.
+= AppData\Local\Hellsplit_Arena\Saved\SaveGames の Profile 1.sav（プロフィールごとに1ファイル）。お金、稼いだ金額、使った金額。先にゲームを終了してください。
+
+Progress to the next level (%)
+= 次のレベルまでの進行度（%）
+
+Quick slots
+= クイックスロット
+
+ReSave.dat from <install folder>\\HomeBehind2_Data\\Save. Money, supplies, oil, building materials, reputation and every hero. Close the game first.
+= <install folder>\HomeBehind2_Data\Save の ReSave.dat。お金、物資、石油、建材、評判、全ヒーロー。先にゲームを終了してください。
+
+Reload speed
+= リロード速度
+
+Rounds loaded
+= 装填数
+
+SaveGame.sav from AppData\\LocalLow\\Awesome Games Studio\\Fury Unleashed. Hero level, skill points, skill levels and totals. Close the game first.
+= AppData\LocalLow\Awesome Games Studio\Fury Unleashed の SaveGame.sav。ヒーローレベル、スキルポイント、スキルレベル、累計。先にゲームを終了してください。
+
+SaveGame1.sav (one file per slot) from AppData\\Local\\Blue Fire\\Saved\\SaveGames. Ore, health, stamina and spirit slots. Close the game first.
+= AppData\Local\Blue Fire\Saved\SaveGames の SaveGame1.sav（スロットごとに1ファイル）。鉱石、体力、スタミナ、スピリット枠。先にゲームを終了してください。
+
+SaveGame1_EE.sav (one file per slot) from AppData\\Local\\NoStraightRoads\\Saved\\SaveGames. Fans and Mini-Qwasas. Close the game first.
+= AppData\Local\NoStraightRoads\Saved\SaveGames の SaveGame1_EE.sav（スロットごとに1ファイル）。ファンとミニクワサ。先にゲームを終了してください。
+
+SaveSlotIndex1.sav (one file per slot) from AppData\\Local\\SW3\\Saved\\SaveGames. Health and the ammunition of every weapon. Close the game first.
+= AppData\Local\SW3\Saved\SaveGames の SaveSlotIndex1.sav（スロットごとに1ファイル）。体力と全武器の弾薬。先にゲームを終了してください。
+
+Save_01.sav (one file per slot) from AppData\\Local\\Ravenous_Devils\\Saved\\SaveGames. Money, the day and every ingredient. Close the game first.
+= AppData\Local\Ravenous_Devils\Saved\SaveGames の Save_01.sav（スロットごとに1ファイル）。お金、日数、全食材。先にゲームを終了してください。
+
+Spiky star keys
+= トゲのスターキー
+
+Spirit slots
+= スピリット枠
+
+Sponsor level
+= スポンサーレベル
+
+Star keys found
+= 見つけたスターキー
+
+Star keys in the bag
+= 所持中のスターキー
+
+Tech
+= 技術
+
+Times fed
+= エサをあげた回数
+
+Tires
+= タイヤ
+
+Umbra
+= Umbra
+
+Upgrade points
+= 強化ポイント
+
+Usability
+= 使いやすさ
+
+autosave.sav from AppData\\LocalLow\\Antab Studio\\Foreclosed. Upgrade points, level and progress to the next level. Close the game first.
+= AppData\LocalLow\Antab Studio\Foreclosed の autosave.sav。強化ポイント、レベル、次のレベルまでの進行度。先にゲームを終了してください。
+
+profile_1.sav (one file per profile) from AppData\\Local\\DevilsHuntUnreal\\Saved\\SaveGames. Souls and fury. Close the game first.
+= AppData\Local\DevilsHuntUnreal\Saved\SaveGames の profile_1.sav（プロフィールごとに1ファイル）。ソウルとフューリー。先にゲームを終了してください。
+
+save1.json (one file per slot) from AppData\\LocalLow\\SpiffyBit\\Scrapnaut\\Saves. Health, hunger, oxygen and the points to spend. Close the game first.
+= AppData\LocalLow\SpiffyBit\Scrapnaut\Saves の save1.json（スロットごとに1ファイル）。体力、空腹度、酸素、使えるポイント。先にゲームを終了してください。
+
+saveA.sav (one file per slot) from <install folder>\\CastleOnTheCoast\\Saved\\SaveGames. Flower points and the star keys in the bag and found so far. Close the game first.
+= <install folder>\CastleOnTheCoast\Saved\SaveGames の saveA.sav（スロットごとに1ファイル）。フラワーポイント、所持中と発見済みのスターキー。先にゲームを終了してください。
+
+# data/games, indies 2
+
+1.dat (one file per slot) from AppData\\LocalLow\\Lazy Bear Games\\Punch Club 2_ Fast Forward. Money, Good Person Points, stats, condition, reputation and the items you carry. The .info file beside it is only for the load menu. Close the game first.
+= AppData\LocalLow\Lazy Bear Games\Punch Club 2_ Fast Forward の 1.dat（スロットごとに1ファイル）。お金、Good Person Points、能力値、体調、評判、持ち物。隣にある.infoファイルはロード画面専用です。先にゲームを終了してください。
+
+<name>.sav from Documents\\My Games\\TerraTech\\Saves\\<profile>\\Campaign. Money and the license level and experience with every corporation. The load menu shows the old money until the game saves again. Close the game first.
+= Documents\My Games\TerraTech\Saves\<profile>\Campaign の <name>.sav。お金、各企業のライセンスレベルと経験値。ゲームが次にセーブするまで、ロード画面には前の金額が表示されます。先にゲームを終了してください。
+
+<steam id>_farm_0 (one file per farm) from Steam\\userdata\\<account>\\673950\\remote or AppData\\LocalLow\\Milkstone Studios\\FarmTogether. Coins, diamonds, medals, the farm's level and the level of everything you grow. Close the game first.
+= Steam\userdata\<account>\673950\remoteまたはAppData\LocalLow\Milkstone Studios\FarmTogether の <steam id>_farm_0（農場ごとに1ファイル）。コイン、ダイヤ、メダル、農場のレベル、育てているもの全部のレベル。先にゲームを終了してください。
+
+Absorbent padding
+= Absorbent padding
+
+Action points
+= 行動ポイント
+
+Agility experience
+= 敏捷の経験値
+
+Agility points added
+= 振ったすばやさポイント
+
+Air compressor
+= Air compressor
+
+Aircraft
+= 機体
+
+Alert level
+= 警戒レベル
+
+Alert progress
+= 警戒レベルの進行度
+
+Arrows caught
+= つかんだ矢
+
+Arrows collected
+= 拾った矢
+
+Arrows shot
+= 放った矢
+
+Atomic clock
+= Atomic clock
+
+Attack points added
+= 振ったこうげきポイント
+
+Best score
+= ベストスコア
+
+Biomass
+= Biomass
+
+Bosses beaten
+= 倒したボス
+
+Bought
+= 購入済み
+
+Bucks spent
+= 使った金額
+
+CNT stamp
+= CNT stamp
+
+CO2 insufflator
+= CO2 insufflator
+
+CPU
+= CPU
+
+Combustion chamber
+= Combustion chamber
+
+Commanding
+= 指揮
+
+Conquest
+= Conquest
+
+Conquest.sav from AppData\\Local\\ProjectWingman\\Saved\\SaveGames. Credits, alert level and unlocked aircraft of a Conquest run. Close the game first.
+= AppData\Local\ProjectWingman\Saved\SaveGames の Conquest.sav。Conquestモードのクレジット、警戒レベル、解放済みの機体。先にゲームを終了してください。
+
+Cool pops
+= Cool pops
+
+CoopSlot_SaveFile_0.save from AppData\\LocalLow\\Ghost Town Games\\Overcooked. The score, stars and state of every level. The DLC1 and DLC2 files hold the expansions. Close the game first.
+= AppData\LocalLow\Ghost Town Games\Overcooked の CoopSlot_SaveFile_0.save。全ステージのスコア、スター、状態。DLC1とDLC2のファイルは追加コンテンツ用です。先にゲームを終了してください。
+
+Corporation
+= 企業
+
+Corporation licenses
+= 企業ライセンス
+
+Cosmic coins
+= コズミックコイン
+
+Crops, trees and animals
+= 作物、木、動物
+
+Cryo fluid
+= Cryo fluid
+
+Current level
+= 現在のステージ
+
+Dark World towers
+= Dark Worldの塔
+
+Decoy
+= Decoy
+
+Dodges
+= 回避
+
+Dot matrix printer
+= Dot matrix printer
+
+Drone controller
+= Drone controller
+
+Duct tape
+= Duct tape
+
+Duranium
+= Duranium
+
+Energy cell
+= Energy cell
+
+First aid
+= 応急手当
+
+Foilium
+= Foilium
+
+Form T82B
+= Form T82B
+
+Fridge
+= 冷蔵庫
+
+Fruits
+= フルーツ
+
+Game screen: coins, diamonds, medals, the farm's level and the level of everything you grow
+= ゲーム画面：コイン、ダイヤ、メダル、農場のレベル、育てているもの全部のレベル
+
+Game screen: coins, every other currency and the day
+= ゲーム画面：コイン、その他すべての通貨、日数
+
+Game screen: credits, alert level and unlocked aircraft of a Conquest run
+= ゲーム画面：Conquestモードのクレジット、警戒レベル、解放済みの機体
+
+Game screen: credits, renown, level, attributes, skills, weapon points and every soldier
+= ゲーム画面：クレジット、名声、レベル、能力値、スキル、武器ポイント、全兵士
+
+Game screen: health, ammunition, fuel, food, materials and every part on board
+= ゲーム画面：体力、弾薬、燃料、食料、素材、船内の全部品
+
+Game screen: level, experience, skills to pick and every material in storage
+= ゲーム画面：レベル、経験値、選べるスキル数、保管中の全素材
+
+Game screen: money and the license level and experience with every corporation
+= ゲーム画面：お金、各企業のライセンスレベルと経験値
+
+Game screen: money, Good Person Points, stats, condition, reputation and the items you carry
+= ゲーム画面：お金、Good Person Points、能力値、体調、評判、持ち物
+
+Game screen: money, level, experience and stat points of Misako, Kyoko, Kunio and Riki for each save slot
+= ゲーム画面：セーブスロットごとのみさこ、きょうこ、くにお、りきの所持金、レベル、経験値、能力ポイント
+
+Game screen: money, the week and day, and the startup's servers, views and action points
+= ゲーム画面：お金、週と日、スタートアップのサーバー、閲覧数、行動ポイント
+
+Game screen: plastic, what each trader can pay, and the level, stat points and hit points of the squad
+= ゲーム画面：プラスチック、各商人の所持金、隊員のレベル、能力ポイント、HP
+
+Game screen: the score, stars and state of every level
+= ゲーム画面：全ステージのスコア、スター、状態
+
+Game screen: the score, time and completion of every level, and which characters are open
+= ゲーム画面：全ステージのスコア、タイム、クリア状況、解放済みのキャラクター
+
+Game screen: the towers and archers you unlocked, the Quest and Dark World records and your totals
+= ゲーム画面：解放済みの塔とアーチャー、QuestとDark Worldの記録、累計
+
+Good Person Points
+= Good Person Points
+
+Grenade
+= Grenade
+
+GunnStyle
+= GunnStyle
+
+Handset
+= Handset
+
+ID card
+= ID card
+
+Infrared sensor
+= Infrared sensor
+
+Ink
+= インク
+
+Inventory management
+= 所持品管理
+
+Ironman
+= Ironman
+
+Kept credits
+= 持ち越しクレジット
+
+Known
+= 発見済み
+
+Kunio
+= くにお
+
+Kunio, save slot 2
+= くにお、セーブスロット2
+
+Kunio, save slot 3
+= くにお、セーブスロット3
+
+Kyoko
+= きょうこ
+
+Kyoko, save slot 2
+= きょうこ、セーブスロット2
+
+Kyoko, save slot 3
+= きょうこ、セーブスロット3
+
+Laminator
+= Laminator
+
+Laser charge
+= Laser charge
+
+Last level entered
+= 最後に入ったステージ
+
+Launcher
+= ランチャー
+
+Levels played
+= プレイしたステージ数
+
+Luck points added
+= 振ったうんポイント
+
+Mafia
+= マフィア
+
+Magnifying glass
+= Magnifying glass
+
+MapAgent.json from AppData\\LocalLow\\KK Game Studio\\Freeman Guerrilla Warfare\\OrdinaryCache\\<save>. Credits, renown, level, attributes, skills, weapon points and every soldier. Close the game first.
+= AppData\LocalLow\KK Game Studio\Freeman Guerrilla Warfare\OrdinaryCache\<save> の MapAgent.json。クレジット、名声、レベル、能力値、スキル、武器ポイント、全兵士。先にゲームを終了してください。
+
+Marksmanship
+= 射撃
+
+Materials in storage
+= 保管中の素材
+
+Metal tube
+= Metal tube
+
+Misako
+= みさこ
+
+Misako, save slot 2
+= みさこ、セーブスロット2
+
+Misako, save slot 3
+= みさこ、セーブスロット3
+
+Mouse ball
+= Mouse ball
+
+Nail
+= Nail
+
+Nanobot
+= Nanobot
+
+No deaths
+= ノーデス
+
+Obedience collar
+= Obedience collar
+
+Overload
+= 過負荷
+
+Pistol bullet
+= Pistol bullet
+
+Plasma tube
+= Plasma tube
+
+Plastic
+= プラスチック
+
+Pleasure stimulator
+= Pleasure stimulator
+
+Poison dart
+= Poison dart
+
+Power pack
+= Power pack
+
+Prisoner management
+= 捕虜管理
+
+Prisoners used
+= 使った囚人の数
+
+Quest towers
+= Questの塔
+
+Rad dart
+= Rad dart
+
+Resurrect
+= Resurrect
+
+Rift keys
+= リフトキー
+
+Riki
+= りき
+
+Riki, save slot 2
+= りき、セーブスロット2
+
+Riki, save slot 3
+= りき、セーブスロット3
+
+Roulette wheel
+= Roulette wheel
+
+Rubber seal
+= Rubber seal
+
+Runs since the last prestige
+= 前回のプレステージ以降の挑戦数
+
+Scrambler charge
+= Scrambler charge
+
+Servers
+= サーバー
+
+Shield charge
+= Shield charge
+
+Shotgun shell
+= Shotgun shell
+
+Shown
+= 表示
+
+Skills to pick
+= 選べるスキル数
+
+Skulls
+= ドクロ
+
+Slot1.sav (one file per slot) from AppData\\Local\\Miasma\\Saved\\SaveGames\\Session1. Plastic, what each trader can pay, and the level, stat points and hit points of the squad. Close the game first.
+= AppData\Local\Miasma\Saved\SaveGames\Session1 の Slot1.sav（スロットごとに1ファイル）。プラスチック、各商人の所持金、隊員のレベル、能力ポイント、HP。先にゲームを終了してください。
+
+Special points added
+= 振ったひっさつポイント
+
+Stamina experience
+= スタミナの経験値
+
+Stamina points added
+= 振ったたいりょくポイント
+
+Startup
+= スタートアップ
+
+Stealing
+= 盗み
+
+Strength experience
+= 筋力の経験値
+
+Sunken City
+= Sunken City
+
+Supplies and materials
+= 物資と素材
+
+Tactical computer
+= Tactical computer
+
+Teleporter charge
+= Teleporter charge
+
+Thermal engines
+= サーマルエンジン
+
+Torpedo
+= Torpedo
+
+TowerForge
+= TowerForge
+
+Traders
+= 商人
+
+Trading
+= 取引
+
+Transit regulations
+= Transit regulations
+
+VB.xml from AppData\\LocalLow\\BlueManchu\\VoidBastards\\Standalone. Health, ammunition, fuel, food, materials and every part on board. Close the game first.
+= AppData\LocalLow\BlueManchu\VoidBastards\Standalone の VB.xml。体力、弾薬、燃料、食料、素材、船内の全部品。先にゲームを終了してください。
+
+Vac charge
+= Vac charge
+
+WTL_saves_game_idPLAYER0 (1, 2) from Steam\\userdata\\<account>\\619150\\remote. Money, the week and day, and the startup's servers, views and action points. Close the game first.
+= Steam\userdata\<account>\619150\remote の WTL_saves_game_idPLAYER0（1、2）。お金、週と日、スタートアップのサーバー、閲覧数、行動ポイント。先にゲームを終了してください。
+
+Warp
+= Warp
+
+Water based lubricant
+= Water based lubricant
+
+Weapon points added
+= 振ったぶきポイント
+
+Wiring diagram
+= Wiring diagram
+
+Yakuza
+= ヤクザ
+
+Zenith
+= ゼニス
+
+blackbox_save_v1.json from AppData\\LocalLow\\zup games\\Booster Pack Heroes. Coins, every other currency and the day. Close the game first.
+= AppData\LocalLow\zup games\Booster Pack Heroes の blackbox_save_v1.json。コイン、その他すべての通貨、日数。先にゲームを終了してください。
+
+profile.save from AppData\\Roaming\\10tons\\DYSMANTLE\\save\\0. Level, experience, skills to pick and every material in storage. There is one folder per slot. Close the game first.
+= AppData\Roaming\10tons\DYSMANTLE\save\0 の profile.save。レベル、経験値、選べるスキル数、保管中の全素材。スロットごとにフォルダがあります。先にゲームを終了してください。
+
+savedGames.gd from AppData\\LocalLow\\PinoklGames\\PartyHardGame. The score, time and completion of every level, and which characters are open. Close the game first.
+= AppData\LocalLow\PinoklGames\PartyHardGame の savedGames.gd。全ステージのスコア、タイム、クリア状況、解放済みのキャラクター。先にゲームを終了してください。
+
+savefile.sav from AppData\\LocalLow\\WayForward Technologies\\River City Girls\\_savedata. Money, level, experience and stat points of Misako, Kyoko, Kunio and Riki for each save slot. Close the game first.
+= AppData\LocalLow\WayForward Technologies\River City Girls\_savedata の savefile.sav。セーブスロットごとのみさこ、きょうこ、くにお、りきの所持金、レベル、経験値、能力ポイント。先にゲームを終了してください。
+
+tf_saveData from the game's install folder. The towers and archers you unlocked, the Quest and Dark World records and your totals. Close the game first.
+= <ゲームのインストールフォルダー> の tf_saveData。解放済みの塔とアーチャー、QuestとDark Worldの記録、累計。先にゲームを終了してください。
+
 # data/games, indies
 
 %USERPROFILE%\\AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and the Impossible Lair

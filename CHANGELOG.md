@@ -51,6 +51,39 @@
 - Mr. Prepper: new screen for the count of every item you carry or store, money included.
 - Yoku's Island Express: new screen for fruit and the collected totals.
 - Volcanoids: new screen for the difficulty settings, health and inventory.
+- Party Hard: new screen for level scores and times and the unlocked characters.
+- River City Girls: new screen for money, level, experience and stat points of every fighter.
+- Overcooked: new screen for the score, stars and state of every level.
+- Miasma Chronicles: new screen for plastic, trader money and the squad.
+- Project Wingman: new screen for Conquest credits, alert level and aircraft.
+- TowerFall Ascension: new screen for unlocked towers and the Quest and Dark World records.
+- Freeman: Guerrilla Warfare: new screen for credits, renown, attributes, skills and soldiers.
+- Booster Pack Heroes: new screen for coins and every other currency.
+- Punch Club 2: Fast Forward: new screen for money, stats, condition, reputation and items.
+- DYSMANTLE: new screen for level, experience, skill picks and stored materials.
+- Void Bastards: new screen for health, ammunition, supplies, materials and parts.
+- while True: learn(): new screen for money, days and startup figures.
+- Farm Together: new screen for coins, diamonds, medals and crop levels.
+- TerraTech: new screen for money and corporation licenses.
+- American Fugitive: new screen for cash, upgrade points, health, ammunition and upgrades.
+- Aragami 2: new screen for money and experience of every slot.
+- Blue Fire: new screen for ore, health, stamina and spirit slots.
+- Castle on the Coast: new screen for flower points and star keys.
+- Coffin Dodgers: new screen for coins, experience and kart upgrades.
+- Devil's Hunt: new screen for souls and fury.
+- Foreclosed: new screen for upgrade points and level.
+- Fury Unleashed: new screen for hero level, skill points and skill levels.
+- Gas Guzzlers Extreme: new screen for money, sponsor level and car upgrades.
+- Hellsplit: Arena: new screen for money.
+- Home Behind 2: new screen for money, supplies, oil, materials and heroes.
+- Horizon Chase 2: new screen for credits, blue coins and car levels.
+- Mist Survival: new screen for health, stamina, the day and carried items.
+- No Straight Roads: new screen for fans and Mini-Qwasas.
+- Ravenous Devils: new screen for money, the day and ingredients.
+- Rune II: new screen for health, level, experience and items.
+- Scrapnaut: new screen for health, hunger, oxygen and points to spend.
+- Shadow Warrior 3: new screen for health and ammunition.
+- Startup Panic: new screen for cash, trait and contract points and employee skills.
 - Persona 5 Royal: add Personas to Joker's empty slots and register any Persona in the compendium. Skill, weapon, gun and accessory names now match the game.
 - Persona 4 Golden: edit the party's levels, stats and skills, Social Link ranks and the compendium, and add new Personas. Setting a level sets its experience too.
 - Persona 3 Reload: edit items, difficulty, Personas and their skills, party stats and the compendium. Episode Aigis saves open too. Ken and Koromaru are no longer swapped.

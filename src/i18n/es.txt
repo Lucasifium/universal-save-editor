@@ -747,6 +747,748 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Buscar de nuevo en las unidades
 
+# data/games, indies 3
+
+<name>.gd (one file per slot) from AppData\\LocalLow\\Algorock\\Startup Panic. Cash, trait points, contract points and the skills of every employee. Close the game first.
+= <name>.gd (un archivo por ranura) de AppData\LocalLow\Algorock\Startup Panic. Efectivo, puntos de rasgos, puntos de contrato y las habilidades de cada empleado. Cierra primero el juego.
+
+<name>.profile (one file per profile) from Documents\\Gamepires\\GasGuzzlersExtreme\\Profiles. Money, sponsor level, and the upgrades and damage of every car. Close the game first.
+= <name>.profile (un archivo por perfil) de Documents\Gamepires\GasGuzzlersExtreme\Profiles. Dinero, nivel de patrocinador, y las mejoras y los daños de cada coche. Cierra primero el juego.
+
+Aesthetics
+= Estética
+
+AllManagers.dat.bson from AppData\\LocalLow\\Fallen Tree Games Ltd\\American Fugitive\\SaveGame\\SceneMap_default. Cash, upgrade points, health, ammunition and upgrade levels. Close the game first.
+= AllManagers.dat.bson de AppData\LocalLow\Fallen Tree Games Ltd\American Fugitive\SaveGame\SceneMap_default. Efectivo, puntos de mejora, salud, munición y niveles de mejora. Cierra primero el juego.
+
+Ammo carried
+= Munición de reserva
+
+Aragami2.lin from AppData\\LocalLow\\Lince Works\\Aragami 2. Money and experience of every save slot. Close the game first.
+= Aragami2.lin de AppData\LocalLow\Lince Works\Aragami 2. Dinero y experiencia de cada partida. Cierra primero el juego.
+
+Armor durability
+= Durabilidad de la armadura
+
+Bad reputation
+= Mala reputación
+
+Blacksmithing
+= Herrería
+
+Blue coins
+= Monedas azules
+
+Brakes
+= Frenos
+
+Cars
+= Coches
+
+CoffinDodgersUpgradesData.dat from <install folder>\\CoffinDodgers_Data\\SaveData. Coins, experience and kart upgrades. Close the game first.
+= CoffinDodgersUpgradesData.dat de <install folder>\CoffinDodgers_Data\SaveData. Monedas, experiencia y mejoras del kart. Cierra primero el juego.
+
+Combo shield
+= Escudo de combo
+
+Combo time
+= Tiempo de combo
+
+Contract points
+= Puntos de contrato
+
+Convoy
+= Convoy
+
+Critical chance
+= Probabilidad de crítico
+
+Critical damage
+= Daño crítico
+
+Desmond
+= Desmond
+
+Electronics
+= Electrónica
+
+Employees
+= Empleados
+
+Engine
+= Motor
+
+Fans spent
+= Fans gastados
+
+Fury unlocked
+= Furia desbloqueada
+
+Game screen: cash, trait points, contract points and the skills of every employee
+= Pantalla del juego: efectivo, puntos de rasgos, puntos de contrato y las habilidades de cada empleado
+
+Game screen: cash, upgrade points, health, ammunition and upgrade levels
+= Pantalla del juego: efectivo, puntos de mejora, salud, munición y niveles de mejora
+
+Game screen: coins, experience and kart upgrades
+= Pantalla del juego: monedas, experiencia y mejoras del kart
+
+Game screen: credits, blue coins, and the level, skill points and experience of every car
+= Pantalla del juego: créditos, monedas azules, y el nivel, los puntos de habilidad y la experiencia de cada coche
+
+Game screen: fans and Mini-Qwasas
+= Pantalla del juego: fans y Mini-Qwasas
+
+Game screen: flower points and the star keys in the bag and found so far
+= Pantalla del juego: puntos de flores y las llaves estelares de la bolsa y las encontradas hasta ahora
+
+Game screen: health and the ammunition of every weapon
+= Pantalla del juego: salud y la munición de cada arma
+
+Game screen: health, hunger, oxygen and the points to spend
+= Pantalla del juego: salud, hambre, oxígeno y los puntos por gastar
+
+Game screen: health, level, experience and every item in the inventory and vault
+= Pantalla del juego: salud, nivel, experiencia y todos los objetos del inventario y del almacén
+
+Game screen: health, stamina, the day, and everything in the backpack and quick slots
+= Pantalla del juego: salud, resistencia, el día, y todo lo de la mochila y los accesos rápidos
+
+Game screen: hero level, skill points, skill levels and totals
+= Pantalla del juego: nivel del héroe, puntos de habilidad, niveles de habilidades y totales
+
+Game screen: money and experience of every save slot
+= Pantalla del juego: dinero y experiencia de cada partida
+
+Game screen: money, and the money earned and spent
+= Pantalla del juego: dinero, y el dinero ganado y gastado
+
+Game screen: money, sponsor level, and the upgrades and damage of every car
+= Pantalla del juego: dinero, nivel de patrocinador, y las mejoras y los daños de cada coche
+
+Game screen: money, supplies, oil, building materials, reputation and every hero
+= Pantalla del juego: dinero, suministros, petróleo, materiales de construcción, reputación y todos los héroes
+
+Game screen: money, the day and every ingredient
+= Pantalla del juego: dinero, el día y todos los ingredientes
+
+Game screen: ore, health, stamina and spirit slots
+= Pantalla del juego: mineral, salud, resistencia y ranuras de espíritus
+
+Game screen: souls and fury
+= Pantalla del juego: almas y furia
+
+Game screen: upgrade points, level and progress to the next level
+= Pantalla del juego: puntos de mejora, nivel y progreso al siguiente nivel
+
+Good reputation
+= Buena reputación
+
+Grenade capacity
+= Capacidad de granadas
+
+Health drop chance
+= Probabilidad de soltar salud
+
+Hero level
+= Nivel del héroe
+
+Ink collected
+= Tinta recogida
+
+Ink pickup range
+= Alcance de recogida de tinta
+
+MST.sav from AppData\\Local\\Mist21\\Saved\\SaveGames. Health, stamina, the day, and everything in the backpack and quick slots. Close the game first.
+= MST.sav de AppData\Local\Mist21\Saved\SaveGames. Salud, resistencia, el día, y todo lo de la mochila y los accesos rápidos. Cierra primero el juego.
+
+Management
+= Gestión
+
+Marketing
+= Marketing
+
+Maximum stamina
+= Resistencia máxima
+
+Mini-Qwasas
+= Mini-Qwasas
+
+Moon star keys
+= Llaves estelares de luna
+
+Most members
+= Máximo de miembros
+
+Nitro
+= Nitro
+
+Oil
+= Petróleo
+
+Orb star keys
+= Llaves estelares de orbe
+
+Ore collected in total
+= Mineral recogido en total
+
+PlayerSaveData_0.sav from AppData\\Local\\HorizonChase2\\Saved\\SaveGames. Credits, blue coins, and the level, skill points and experience of every car. Close the game first.
+= PlayerSaveData_0.sav de AppData\Local\HorizonChase2\Saved\SaveGames. Créditos, monedas azules, y el nivel, los puntos de habilidad y la experiencia de cada coche. Cierra primero el juego.
+
+PlayerSave_<id>.sav from AppData\\Local\\Rune\\Saved\\SaveGames. Health, level, experience and every item in the inventory and vault. Close the game first.
+= PlayerSave_<id>.sav de AppData\Local\Rune\Saved\SaveGames. Salud, nivel, experiencia y todos los objetos del inventario y del almacén. Cierra primero el juego.
+
+Profile 1.sav (one file per profile) from AppData\\Local\\Hellsplit_Arena\\Saved\\SaveGames. Money, and the money earned and spent. Close the game first.
+= Profile 1.sav (un archivo por perfil) de AppData\Local\Hellsplit_Arena\Saved\SaveGames. Dinero, y el dinero ganado y gastado. Cierra primero el juego.
+
+Progress to the next level (%)
+= Progreso al siguiente nivel (%)
+
+Quick slots
+= Accesos rápidos
+
+ReSave.dat from <install folder>\\HomeBehind2_Data\\Save. Money, supplies, oil, building materials, reputation and every hero. Close the game first.
+= ReSave.dat de <install folder>\HomeBehind2_Data\Save. Dinero, suministros, petróleo, materiales de construcción, reputación y todos los héroes. Cierra primero el juego.
+
+Reload speed
+= Velocidad de recarga
+
+Rounds loaded
+= Balas cargadas
+
+SaveGame.sav from AppData\\LocalLow\\Awesome Games Studio\\Fury Unleashed. Hero level, skill points, skill levels and totals. Close the game first.
+= SaveGame.sav de AppData\LocalLow\Awesome Games Studio\Fury Unleashed. Nivel del héroe, puntos de habilidad, niveles de habilidades y totales. Cierra primero el juego.
+
+SaveGame1.sav (one file per slot) from AppData\\Local\\Blue Fire\\Saved\\SaveGames. Ore, health, stamina and spirit slots. Close the game first.
+= SaveGame1.sav (un archivo por ranura) de AppData\Local\Blue Fire\Saved\SaveGames. Mineral, salud, resistencia y ranuras de espíritus. Cierra primero el juego.
+
+SaveGame1_EE.sav (one file per slot) from AppData\\Local\\NoStraightRoads\\Saved\\SaveGames. Fans and Mini-Qwasas. Close the game first.
+= SaveGame1_EE.sav (un archivo por ranura) de AppData\Local\NoStraightRoads\Saved\SaveGames. Fans y Mini-Qwasas. Cierra primero el juego.
+
+SaveSlotIndex1.sav (one file per slot) from AppData\\Local\\SW3\\Saved\\SaveGames. Health and the ammunition of every weapon. Close the game first.
+= SaveSlotIndex1.sav (un archivo por ranura) de AppData\Local\SW3\Saved\SaveGames. Salud y la munición de cada arma. Cierra primero el juego.
+
+Save_01.sav (one file per slot) from AppData\\Local\\Ravenous_Devils\\Saved\\SaveGames. Money, the day and every ingredient. Close the game first.
+= Save_01.sav (un archivo por ranura) de AppData\Local\Ravenous_Devils\Saved\SaveGames. Dinero, el día y todos los ingredientes. Cierra primero el juego.
+
+Spiky star keys
+= Llaves estelares de púas
+
+Spirit slots
+= Ranuras de espíritus
+
+Sponsor level
+= Nivel de patrocinador
+
+Star keys found
+= Llaves estelares encontradas
+
+Star keys in the bag
+= Llaves estelares en la bolsa
+
+Tech
+= Tecnología
+
+Times fed
+= Veces alimentado
+
+Tires
+= Neumáticos
+
+Umbra
+= Umbra
+
+Upgrade points
+= Puntos de mejora
+
+Usability
+= Usabilidad
+
+autosave.sav from AppData\\LocalLow\\Antab Studio\\Foreclosed. Upgrade points, level and progress to the next level. Close the game first.
+= autosave.sav de AppData\LocalLow\Antab Studio\Foreclosed. Puntos de mejora, nivel y progreso al siguiente nivel. Cierra primero el juego.
+
+profile_1.sav (one file per profile) from AppData\\Local\\DevilsHuntUnreal\\Saved\\SaveGames. Souls and fury. Close the game first.
+= profile_1.sav (un archivo por perfil) de AppData\Local\DevilsHuntUnreal\Saved\SaveGames. Almas y furia. Cierra primero el juego.
+
+save1.json (one file per slot) from AppData\\LocalLow\\SpiffyBit\\Scrapnaut\\Saves. Health, hunger, oxygen and the points to spend. Close the game first.
+= save1.json (un archivo por ranura) de AppData\LocalLow\SpiffyBit\Scrapnaut\Saves. Salud, hambre, oxígeno y los puntos por gastar. Cierra primero el juego.
+
+saveA.sav (one file per slot) from <install folder>\\CastleOnTheCoast\\Saved\\SaveGames. Flower points and the star keys in the bag and found so far. Close the game first.
+= saveA.sav (un archivo por ranura) de <install folder>\CastleOnTheCoast\Saved\SaveGames. Puntos de flores y las llaves estelares de la bolsa y las encontradas hasta ahora. Cierra primero el juego.
+
+# data/games, indies 2
+
+1.dat (one file per slot) from AppData\\LocalLow\\Lazy Bear Games\\Punch Club 2_ Fast Forward. Money, Good Person Points, stats, condition, reputation and the items you carry. The .info file beside it is only for the load menu. Close the game first.
+= 1.dat (un archivo por ranura) de AppData\LocalLow\Lazy Bear Games\Punch Club 2_ Fast Forward. Dinero, Good Person Points, atributos, estado, reputación y los objetos que llevas. El archivo .info de al lado solo sirve para el menú de carga. Cierra primero el juego.
+
+<name>.sav from Documents\\My Games\\TerraTech\\Saves\\<profile>\\Campaign. Money and the license level and experience with every corporation. The load menu shows the old money until the game saves again. Close the game first.
+= <name>.sav de Documents\My Games\TerraTech\Saves\<profile>\Campaign. Dinero, y el nivel de licencia y la experiencia con cada corporación. El menú de carga muestra el dinero anterior hasta que el juego vuelva a guardar. Cierra primero el juego.
+
+<steam id>_farm_0 (one file per farm) from Steam\\userdata\\<account>\\673950\\remote or AppData\\LocalLow\\Milkstone Studios\\FarmTogether. Coins, diamonds, medals, the farm's level and the level of everything you grow. Close the game first.
+= <steam id>_farm_0 (un archivo por granja) de Steam\userdata\<account>\673950\remote o AppData\LocalLow\Milkstone Studios\FarmTogether. Monedas, diamantes, medallas, el nivel de la granja y el nivel de todo lo que cultivas. Cierra primero el juego.
+
+Absorbent padding
+= Absorbent padding
+
+Action points
+= Puntos de acción
+
+Agility experience
+= Experiencia de agilidad
+
+Agility points added
+= Puntos de agilidad añadidos
+
+Air compressor
+= Air compressor
+
+Aircraft
+= Aviones
+
+Alert level
+= Nivel de alerta
+
+Alert progress
+= Progreso de la alerta
+
+Arrows caught
+= Flechas atrapadas
+
+Arrows collected
+= Flechas recogidas
+
+Arrows shot
+= Flechas disparadas
+
+Atomic clock
+= Atomic clock
+
+Attack points added
+= Puntos de ataque añadidos
+
+Best score
+= Mejor puntuación
+
+Biomass
+= Biomass
+
+Bosses beaten
+= Jefes derrotados
+
+Bought
+= Comprado
+
+Bucks spent
+= Dinero gastado
+
+CNT stamp
+= CNT stamp
+
+CO2 insufflator
+= CO2 insufflator
+
+CPU
+= CPU
+
+Combustion chamber
+= Combustion chamber
+
+Commanding
+= Mando
+
+Conquest
+= Conquest
+
+Conquest.sav from AppData\\Local\\ProjectWingman\\Saved\\SaveGames. Credits, alert level and unlocked aircraft of a Conquest run. Close the game first.
+= Conquest.sav de AppData\Local\ProjectWingman\Saved\SaveGames. Créditos, nivel de alerta y aviones desbloqueados de una partida de Conquest. Cierra primero el juego.
+
+Cool pops
+= Cool pops
+
+CoopSlot_SaveFile_0.save from AppData\\LocalLow\\Ghost Town Games\\Overcooked. The score, stars and state of every level. The DLC1 and DLC2 files hold the expansions. Close the game first.
+= CoopSlot_SaveFile_0.save de AppData\LocalLow\Ghost Town Games\Overcooked. La puntuación, las estrellas y el estado de cada nivel. Los archivos DLC1 y DLC2 contienen las expansiones. Cierra primero el juego.
+
+Corporation
+= Corporación
+
+Corporation licenses
+= Licencias de corporaciones
+
+Cosmic coins
+= Monedas cósmicas
+
+Crops, trees and animals
+= Cultivos, árboles y animales
+
+Cryo fluid
+= Cryo fluid
+
+Current level
+= Nivel actual
+
+Dark World towers
+= Torres de Dark World
+
+Decoy
+= Decoy
+
+Dodges
+= Esquivas
+
+Dot matrix printer
+= Dot matrix printer
+
+Drone controller
+= Drone controller
+
+Duct tape
+= Duct tape
+
+Duranium
+= Duranium
+
+Energy cell
+= Energy cell
+
+First aid
+= Primeros auxilios
+
+Foilium
+= Foilium
+
+Form T82B
+= Form T82B
+
+Fridge
+= Nevera
+
+Fruits
+= Frutas
+
+Game screen: coins, diamonds, medals, the farm's level and the level of everything you grow
+= Pantalla del juego: monedas, diamantes, medallas, el nivel de la granja y el nivel de todo lo que cultivas
+
+Game screen: coins, every other currency and the day
+= Pantalla del juego: monedas, todas las demás divisas y el día
+
+Game screen: credits, alert level and unlocked aircraft of a Conquest run
+= Pantalla del juego: créditos, nivel de alerta y aviones desbloqueados de una partida de Conquest
+
+Game screen: credits, renown, level, attributes, skills, weapon points and every soldier
+= Pantalla del juego: créditos, renombre, nivel, atributos, habilidades, puntos de armas y todos los soldados
+
+Game screen: health, ammunition, fuel, food, materials and every part on board
+= Pantalla del juego: salud, munición, combustible, comida, materiales y todas las piezas a bordo
+
+Game screen: level, experience, skills to pick and every material in storage
+= Pantalla del juego: nivel, experiencia, habilidades por elegir y todos los materiales del almacén
+
+Game screen: money and the license level and experience with every corporation
+= Pantalla del juego: dinero, y el nivel de licencia y la experiencia con cada corporación
+
+Game screen: money, Good Person Points, stats, condition, reputation and the items you carry
+= Pantalla del juego: dinero, Good Person Points, atributos, estado, reputación y los objetos que llevas
+
+Game screen: money, level, experience and stat points of Misako, Kyoko, Kunio and Riki for each save slot
+= Pantalla del juego: dinero, nivel, experiencia y puntos de atributos de Misako, Kyoko, Kunio y Riki en cada partida
+
+Game screen: money, the week and day, and the startup's servers, views and action points
+= Pantalla del juego: dinero, la semana y el día, y los servidores, las visitas y los puntos de acción de la startup
+
+Game screen: plastic, what each trader can pay, and the level, stat points and hit points of the squad
+= Pantalla del juego: plástico, lo que puede pagar cada comerciante, y el nivel, los puntos de atributos y los puntos de vida del grupo
+
+Game screen: the score, stars and state of every level
+= Pantalla del juego: la puntuación, las estrellas y el estado de cada nivel
+
+Game screen: the score, time and completion of every level, and which characters are open
+= Pantalla del juego: la puntuación, el tiempo y el estado de cada nivel, y qué personajes están desbloqueados
+
+Game screen: the towers and archers you unlocked, the Quest and Dark World records and your totals
+= Pantalla del juego: las torres y los arqueros desbloqueados, los récords de Quest y Dark World y tus totales
+
+Good Person Points
+= Good Person Points
+
+Grenade
+= Grenade
+
+GunnStyle
+= GunnStyle
+
+Handset
+= Handset
+
+ID card
+= ID card
+
+Infrared sensor
+= Infrared sensor
+
+Ink
+= Tinta
+
+Inventory management
+= Gestión del inventario
+
+Ironman
+= Ironman
+
+Kept credits
+= Créditos conservados
+
+Known
+= Conocida
+
+Kunio
+= Kunio
+
+Kunio, save slot 2
+= Kunio, partida 2
+
+Kunio, save slot 3
+= Kunio, partida 3
+
+Kyoko
+= Kyoko
+
+Kyoko, save slot 2
+= Kyoko, partida 2
+
+Kyoko, save slot 3
+= Kyoko, partida 3
+
+Laminator
+= Laminator
+
+Laser charge
+= Laser charge
+
+Last level entered
+= Último nivel visitado
+
+Launcher
+= Lanzacohetes
+
+Levels played
+= Niveles jugados
+
+Luck points added
+= Puntos de suerte añadidos
+
+Mafia
+= Mafia
+
+Magnifying glass
+= Magnifying glass
+
+MapAgent.json from AppData\\LocalLow\\KK Game Studio\\Freeman Guerrilla Warfare\\OrdinaryCache\\<save>. Credits, renown, level, attributes, skills, weapon points and every soldier. Close the game first.
+= MapAgent.json de AppData\LocalLow\KK Game Studio\Freeman Guerrilla Warfare\OrdinaryCache\<save>. Créditos, renombre, nivel, atributos, habilidades, puntos de armas y todos los soldados. Cierra primero el juego.
+
+Marksmanship
+= Puntería
+
+Materials in storage
+= Materiales almacenados
+
+Metal tube
+= Metal tube
+
+Misako
+= Misako
+
+Misako, save slot 2
+= Misako, partida 2
+
+Misako, save slot 3
+= Misako, partida 3
+
+Mouse ball
+= Mouse ball
+
+Nail
+= Nail
+
+Nanobot
+= Nanobot
+
+No deaths
+= Sin muertes
+
+Obedience collar
+= Obedience collar
+
+Overload
+= Sobrecarga
+
+Pistol bullet
+= Pistol bullet
+
+Plasma tube
+= Plasma tube
+
+Plastic
+= Plástico
+
+Pleasure stimulator
+= Pleasure stimulator
+
+Poison dart
+= Poison dart
+
+Power pack
+= Power pack
+
+Prisoner management
+= Gestión de prisioneros
+
+Prisoners used
+= Presos usados
+
+Quest towers
+= Torres de Quest
+
+Rad dart
+= Rad dart
+
+Resurrect
+= Resurrect
+
+Rift keys
+= Llaves de grieta
+
+Riki
+= Riki
+
+Riki, save slot 2
+= Riki, partida 2
+
+Riki, save slot 3
+= Riki, partida 3
+
+Roulette wheel
+= Roulette wheel
+
+Rubber seal
+= Rubber seal
+
+Runs since the last prestige
+= Partidas desde el último prestigio
+
+Scrambler charge
+= Scrambler charge
+
+Servers
+= Servidores
+
+Shield charge
+= Shield charge
+
+Shotgun shell
+= Shotgun shell
+
+Shown
+= Visible
+
+Skills to pick
+= Habilidades por elegir
+
+Skulls
+= Calaveras
+
+Slot1.sav (one file per slot) from AppData\\Local\\Miasma\\Saved\\SaveGames\\Session1. Plastic, what each trader can pay, and the level, stat points and hit points of the squad. Close the game first.
+= Slot1.sav (un archivo por ranura) de AppData\Local\Miasma\Saved\SaveGames\Session1. Plástico, lo que puede pagar cada comerciante, y el nivel, los puntos de atributos y los puntos de vida del grupo. Cierra primero el juego.
+
+Special points added
+= Puntos especiales añadidos
+
+Stamina experience
+= Experiencia de resistencia
+
+Stamina points added
+= Puntos de resistencia añadidos
+
+Startup
+= Startup
+
+Stealing
+= Robo
+
+Strength experience
+= Experiencia de fuerza
+
+Sunken City
+= Sunken City
+
+Supplies and materials
+= Suministros y materiales
+
+Tactical computer
+= Tactical computer
+
+Teleporter charge
+= Teleporter charge
+
+Thermal engines
+= Motores térmicos
+
+Torpedo
+= Torpedo
+
+TowerForge
+= TowerForge
+
+Traders
+= Comerciantes
+
+Trading
+= Comercio
+
+Transit regulations
+= Transit regulations
+
+VB.xml from AppData\\LocalLow\\BlueManchu\\VoidBastards\\Standalone. Health, ammunition, fuel, food, materials and every part on board. Close the game first.
+= VB.xml de AppData\LocalLow\BlueManchu\VoidBastards\Standalone. Salud, munición, combustible, comida, materiales y todas las piezas a bordo. Cierra primero el juego.
+
+Vac charge
+= Vac charge
+
+WTL_saves_game_idPLAYER0 (1, 2) from Steam\\userdata\\<account>\\619150\\remote. Money, the week and day, and the startup's servers, views and action points. Close the game first.
+= WTL_saves_game_idPLAYER0 (1, 2) de Steam\userdata\<account>\619150\remote. Dinero, la semana y el día, y los servidores, las visitas y los puntos de acción de la startup. Cierra primero el juego.
+
+Warp
+= Warp
+
+Water based lubricant
+= Water based lubricant
+
+Weapon points added
+= Puntos de armas añadidos
+
+Wiring diagram
+= Wiring diagram
+
+Yakuza
+= Yakuza
+
+Zenith
+= Cénit
+
+blackbox_save_v1.json from AppData\\LocalLow\\zup games\\Booster Pack Heroes. Coins, every other currency and the day. Close the game first.
+= blackbox_save_v1.json de AppData\LocalLow\zup games\Booster Pack Heroes. Monedas, todas las demás divisas y el día. Cierra primero el juego.
+
+profile.save from AppData\\Roaming\\10tons\\DYSMANTLE\\save\\0. Level, experience, skills to pick and every material in storage. There is one folder per slot. Close the game first.
+= profile.save de AppData\Roaming\10tons\DYSMANTLE\save\0. Nivel, experiencia, habilidades por elegir y todos los materiales del almacén. Hay una carpeta por partida. Cierra primero el juego.
+
+savedGames.gd from AppData\\LocalLow\\PinoklGames\\PartyHardGame. The score, time and completion of every level, and which characters are open. Close the game first.
+= savedGames.gd de AppData\LocalLow\PinoklGames\PartyHardGame. La puntuación, el tiempo y el estado de cada nivel, y qué personajes están desbloqueados. Cierra primero el juego.
+
+savefile.sav from AppData\\LocalLow\\WayForward Technologies\\River City Girls\\_savedata. Money, level, experience and stat points of Misako, Kyoko, Kunio and Riki for each save slot. Close the game first.
+= savefile.sav de AppData\LocalLow\WayForward Technologies\River City Girls\_savedata. Dinero, nivel, experiencia y puntos de atributos de Misako, Kyoko, Kunio y Riki en cada partida. Cierra primero el juego.
+
+tf_saveData from the game's install folder. The towers and archers you unlocked, the Quest and Dark World records and your totals. Close the game first.
+= tf_saveData de <carpeta del juego>. Las torres y los arqueros desbloqueados, los récords de Quest y Dark World y tus totales. Cierra primero el juego.
+
 # data/games, indies
 
 %USERPROFILE%\\AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and the Impossible Lair
