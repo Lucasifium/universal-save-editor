@@ -51,6 +51,7 @@ mod pickle;
 mod pins;
 mod par;
 mod platform;
+mod pointers;
 mod openwith;
 mod presets;
 mod preview;

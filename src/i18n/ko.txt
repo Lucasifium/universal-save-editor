@@ -8215,9 +8215,6 @@ Money earned in total
 Money invested with the banker
 = 은행가에게 투자한 돈
 
-Money is counted in silver (100 = 1 gold, with copper as the decimals); technology points (red, green and blue) are in the Tree under _res_v
-= 돈은 은화 단위로 계산됩니다 (100 = 금화 1개, 동화는 소수 부분). 기술 포인트(빨강, 초록, 파랑)는 Tree의 _res_v 아래에 있습니다
-
 Money shown on screen
 = 화면에 표시되는 돈
 
@@ -17646,6 +17643,9 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = (비어 있음)을 선택하면 여기서 추가한 것이 제거됩니다. 장착 중이거나 퀵 슬롯에 있는 것은 교체할 수 없으며, 무기 레벨은 가능한 범위 안으로 유지됩니다.
+
+Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
+= (비어 있음)을 선택하면 아이템이 제거됩니다. 장착 중이거나 퀵 슬롯에 있는 것은 그대로 남고, 핵심 아이템은 제거할 수 없으며, 무기 레벨은 가능한 범위 안으로 유지됩니다.
 
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = 각 Djinni를 누가 가지고 있는지(세트, 대기) 또는 아무도 갖지 않는지 선택하세요. 게임은 게임 내 메뉴에서 Djinn을 다음에 변경할 때 세트된 Djinn으로 클래스와 Psynergy를 계산하므로, 로드한 후 Djinn 메뉴를 열어 하나를 다시 세트하세요. 스토리에서 주는 Djinn은 월드에서 수집한 것으로 표시되지 않으므로 게임이 다시 제공할 수 있습니다.
@@ -39373,8 +39373,8 @@ Storehouse
 Other gear
 = 기타 장비
 
-Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited.
-= 아이템, 핵심 아이템, 보관함에 소지품(아이템, 재료, 열쇠)이 나옵니다. 아이템이나 그 수량(최대 999)을 바꾸거나, 끝의 빈 칸에 아이템을 골라 추가할 수 있습니다. 무기, 방어구, 탈리스만, 전회는 개수만 세며 편집하지 않습니다.
+Items, Key items and Storage list your goods; weapons, armor, talismans and Ashes of War have lists of their own. Change an item or its quantity, or pick an item for one of the empty slots at the end to add it. A quantity stops at the most the game lets you carry or store.
+= 아이템, 핵심 아이템, 보관함에 소지품이 나오고, 무기, 방어구, 탈리스만, 전회는 각각의 목록이 따로 있습니다. 아이템이나 그 수량을 바꾸거나, 끝의 빈 칸에 아이템을 골라 추가할 수 있습니다. 수량은 게임에서 소지하거나 보관할 수 있는 최대치까지입니다.
 
 Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
 = 레벨은 능력치에서, HP·FP·스태미나는 게임을 불러올 때 그 능력치에서 계산됩니다. 게임 안에서 저장하기 전까지 로딩 화면에는 이전 레벨이 표시됩니다. 저장하기 전에 게임을 닫으세요. 다른 캐릭터 슬롯을 고르려면 도구 › 이 아카이브의 다른 파일 열기를 사용하세요.
@@ -40552,6 +40552,175 @@ This is a Flash save (.sol), which the browser version can't open. The downloade
 This save is packed with a compression library that the browser version can't use. The downloaded app can open it when a game that has the library is installed (for example Sekiro or a Telltale game).
 = 이 세이브는 브라우저 버전에서 사용할 수 없는 압축 라이브러리로 압축되어 있습니다. 해당 라이브러리가 있는 게임(예: Sekiro 또는 Telltale 게임)이 설치되어 있으면 다운로드한 앱에서 열 수 있습니다.
 
+# src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
+
+Flask of Crimson Tears charges
+= 붉은 물방울 성배병 횟수
+
+Flask of Cerulean Tears charges
+= 푸른 물방울 성배병 횟수
+
+Flask upgrade level
+= 성배병 강화 단계
+
+Wondrous Physick, first tear
+= 영약의 성배병, 첫 번째 물방울
+
+Wondrous Physick, second tear
+= 영약의 성배병, 두 번째 물방울
+
+Great Rune
+= 거대한 룬
+
+Talisman Pouches
+= 탈리스만 주머니
+
+Flasks and Great Rune
+= 성배병과 거대한 룬
+
+The two flasks share up to 14 charges and go up to +12.
+= 두 성배병은 합쳐서 14회까지이고, 강화는 +12까지입니다.
+
+Crystal Tears and Great Runes are picked from the ones you carry. A Great Rune shows here once it's restored at its Divine Tower, and its effect starts when you use a Rune Arc in the game.
+= 결정 물방울과 거대한 룬은 가지고 있는 것 중에서 고릅니다. 거대한 룬은 신수탑에서 힘을 되찾으면 여기에 나오고, 게임에서 룬의 호를 쓰면 효과가 시작됩니다.
+
+Each Talisman Pouch opens one more talisman slot, up to three.
+= 탈리스만 주머니 하나마다 탈리스만 칸이 하나씩, 최대 세 개까지 늘어납니다.
+
+Bell bearings
+= 방울 구슬
+
+Hand in every bell bearing
+= 모든 방울 구슬 넘기기
+
+A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
+= 체크한 방울 구슬은 원탁의 쌍둥이 노파에게 넘긴 것으로 처리되어 그 물건이 판매됩니다. 아직 가지고 있는 것은 아이템에 남습니다.
+
+Ash of War
+= 전회
+
+# src/game_ui/crafting.rs (Elden Ring: Shadow of the Erdtree materials)
+
+Beast Horn
+= Beast Horn
+
+Black Pyrefly
+= Black Pyrefly
+
+Blessed Bone Shard
+= Blessed Bone Shard
+
+Congealed Putrescence
+= Congealed Putrescence
+
+Deep-Purple Lily
+= Deep-Purple Lily
+
+Dewgem
+= Dewgem
+
+Dragon's Calorbloom
+= Dragon's Calorbloom
+
+Ember of Messmer
+= Ember of Messmer
+
+Empyrean-Blood Burgeon
+= Empyrean-Blood Burgeon
+
+Finger Mimic
+= Finger Mimic
+
+Fly Mold
+= Fly Mold
+
+Frozen Maggot
+= Frozen Maggot
+
+Furnace Visage
+= Furnace Visage
+
+Gas Stone
+= Gas Stone
+
+Ghostflame Bloom
+= Ghostflame Bloom
+
+Glintslab Firefly
+= Glintslab Firefly
+
+Grave Cricket
+= Grave Cricket
+
+Grave Keeper's Brainpan
+= Grave Keeper's Brainpan
+
+Horn-Strewn Excrement
+= Horn-Strewn Excrement
+
+Knot Resin
+= Knot Resin
+
+Nailstone
+= Nailstone
+
+Nectarblood Burgeon
+= Nectarblood Burgeon
+
+Pearlescent Scale
+= Pearlescent Scale
+
+Rada Fruit
+= Rada Fruit
+
+Rauh Burrow
+= Rauh Burrow
+
+Red Fulgurbloom
+= Red Fulgurbloom
+
+Redflesh Mushroom
+= Redflesh Mushroom
+
+Roundrock
+= Roundrock
+
+Sanguine Amaryllis
+= Sanguine Amaryllis
+
+Scarlet Bud
+= Scarlet Bud
+
+Scorpion Liver
+= Scorpion Liver
+
+Shadow Sunflower
+= Shadow Sunflower
+
+Sharp Gravel Stone
+= Sharp Gravel Stone
+
+Spirit Calculus
+= Spirit Calculus
+
+Spiritgrave Stone
+= Spiritgrave Stone
+
+Swollen Grape
+= Swollen Grape
+
+Toxic Mossling
+= Toxic Mossling
+
+Whiteflesh Mushroom
+= Whiteflesh Mushroom
+
+Winter-Lantern Fly
+= Winter-Lantern Fly
+
+Yellow Fulgurbloom
+= Yellow Fulgurbloom
+
 Add an enchantment
 = 마법 부여 추가
 
@@ -40728,3 +40897,26 @@ Phone numbers
 
 Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
 = 게임 화면: 챕터 1~5의 파티 능력치, 장비, 주문과 다크 월드의 아이템, 중요한 물건, 무기, 방어구, 창고를 이름으로 보여 주고 다크 달러와 라이트 월드도 편집합니다. 파일의 모든 줄을 편집할 수 있습니다.
+
+Money is counted in silver (100 = 1 gold, with copper as the decimals). Items are listed by the game's own ids.
+= 돈은 은화 단위입니다(100 = 금화 1개, 소수점 아래는 동화). 아이템은 게임 내부 ID로 표시됩니다.
+
+Red points
+= 빨간 포인트
+
+Green points
+= 초록 포인트
+
+Blue points
+= 파란 포인트
+
+Tools and gear
+= 도구와 장비
+
+Keeper
+= 묘지기
+This save ({0} MB) is too big to open as a tree in the browser version, so it is shown as hex. Use the desktop app for this one, or use Value search.
+= 이 세이브({0} MB)는 너무 커서 브라우저 버전에서 트리로 열 수 없어 16진수로 표시합니다. 데스크톱 앱에서 열거나 값 검색을 사용하세요.
+
+it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
+= 브라우저 버전에서 열기에는 너무 큽니다({0} MB, 최대 {1} MB). 데스크톱 앱에서 여세요.

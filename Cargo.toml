@@ -37,6 +37,8 @@ rusty-leveldb = { version = "4", default-features = false }
 # Re-signing Ren'Py 8.1+ saves with the player's own local key (ECDSA P-256 / SHA-1).
 p256 = "0.13"
 sha1 = "0.10"
+# The table behind the compact map of a document's values (src/pointers.rs).
+hashbrown = { version = "0.15", default-features = false }
 # Structured formats.
 toml_edit = { version = "0.22", features = ["serde"] }
 serde = { version = "1", features = ["derive"] }
