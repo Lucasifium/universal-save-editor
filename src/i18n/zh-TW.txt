@@ -41880,3 +41880,15 @@ Vitality and Posture are the bars' sizes (Prayer Beads and Gourd Seeds raise the
 {0} character from SAVE.DAT. Hit points, level, experience, skill points, S.P.E.C.I.A.L., skills, kills and inventory counts are changed in place.
 = SAVE.DAT 中的 {0} 角色。生命值、等級、經驗值、技能點、S.P.E.C.I.A.L.、技能、擊殺數和物品數量在原位置修改。
 
+Anno 1800 save: the game data is unpacked to read your coins and packed again when you save, which takes a few seconds on a large save.
+= Anno 1800 存檔：讀取金幣時會解包遊戲資料，儲存時重新打包，大型存檔需要幾秒鐘。
+
+Only the inventory amounts are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
+= 只顯示物品欄數量；存檔其餘部分保持原樣。最大數量 -1 表示遊戲不設上限。
+
+Only the Ark's resources and the Techpriests' levels are shown; the rest of Meta.sav is kept exactly as it was. SaveState.sav (the game's checksum of this file) is updated when you save.
+= 只顯示方舟資源和機械神甫的等級；Meta.sav 其餘部分保持原樣。儲存時會更新 SaveState.sav（遊戲對此檔案的總和檢查碼）。
+
+This looks like a DOOM Eternal save, but no Steam account on this computer opens it. Keep the file's own name and open it from its folder (Steam\\userdata\\<account>\\782330\\remote), or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= 這看起來是 DOOM Eternal 存檔，但本機的任何 Steam 帳號都打不開。請保留原檔名並從其資料夾（Steam\\userdata\\<account>\\782330\\remote）開啟，或在「工具 › 使用密碼解密」中輸入你的 Steam ID（17 位數字）。
+

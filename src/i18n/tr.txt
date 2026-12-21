@@ -41828,3 +41828,15 @@ Vitality and Posture are the bars' sizes (Prayer Beads and Gourd Seeds raise the
 {0} character from SAVE.DAT. Hit points, level, experience, skill points, S.P.E.C.I.A.L., skills, kills and inventory counts are changed in place.
 = SAVE.DAT dosyasından {0} karakteri. Can puanları, seviye, deneyim, beceri puanları, S.P.E.C.I.A.L., beceriler, öldürmeler ve envanter adetleri yerinde değiştirilir.
 
+Anno 1800 save: the game data is unpacked to read your coins and packed again when you save, which takes a few seconds on a large save.
+= Anno 1800 kaydı: paralarınızı okumak için oyun verisi açılır ve kaydederken yeniden paketlenir; büyük kayıtlarda birkaç saniye sürer.
+
+Only the inventory amounts are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
+= Yalnızca envanter adetleri gösterilir; kaydın geri kalanı olduğu gibi korunur. Azami adet -1, oyunun sınır koymadığı anlamına gelir.
+
+Only the Ark's resources and the Techpriests' levels are shown; the rest of Meta.sav is kept exactly as it was. SaveState.sav (the game's checksum of this file) is updated when you save.
+= Yalnızca Ark kaynakları ve Teknik Rahiplerin seviyeleri gösterilir; Meta.sav dosyasının geri kalanı olduğu gibi korunur. SaveState.sav (oyunun bu dosya için sağlama toplamı) kaydederken güncellenir.
+
+This looks like a DOOM Eternal save, but no Steam account on this computer opens it. Keep the file's own name and open it from its folder (Steam\\userdata\\<account>\\782330\\remote), or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= Bu bir DOOM Eternal kaydına benziyor ama bu bilgisayardaki hiçbir Steam hesabı onu açmıyor. Dosyanın adını değiştirmeden kendi klasöründen (Steam\\userdata\\<account>\\782330\\remote) açın veya Araçlar › Parolayla şifreyi çöz’e Steam ID’nizi (17 hane) girin.
+

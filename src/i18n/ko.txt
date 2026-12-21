@@ -42005,3 +42005,15 @@ Vitality and Posture are the bars' sizes (Prayer Beads and Gourd Seeds raise the
 {0} character from SAVE.DAT. Hit points, level, experience, skill points, S.P.E.C.I.A.L., skills, kills and inventory counts are changed in place.
 = SAVE.DAT의 {0} 캐릭터입니다. 생명점, 레벨, 경험치, 기술 포인트, S.P.E.C.I.A.L., 기술, 처치 수, 인벤토리 수량을 제자리에서 바꿉니다.
 
+Anno 1800 save: the game data is unpacked to read your coins and packed again when you save, which takes a few seconds on a large save.
+= Anno 1800 세이브: 코인을 읽기 위해 게임 데이터의 압축을 풀고 저장할 때 다시 압축합니다. 큰 세이브는 몇 초 걸립니다.
+
+Only the inventory amounts are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
+= 인벤토리 수량만 표시하며 세이브의 나머지는 그대로 유지합니다. 최대 수량 -1은 게임에 제한이 없다는 뜻입니다.
+
+Only the Ark's resources and the Techpriests' levels are shown; the rest of Meta.sav is kept exactly as it was. SaveState.sav (the game's checksum of this file) is updated when you save.
+= 아크의 자원과 테크프리스트의 레벨만 표시하며 Meta.sav의 나머지는 그대로 유지합니다. SaveState.sav(이 파일에 대한 게임의 체크섬)는 저장할 때 갱신됩니다.
+
+This looks like a DOOM Eternal save, but no Steam account on this computer opens it. Keep the file's own name and open it from its folder (Steam\\userdata\\<account>\\782330\\remote), or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= DOOM Eternal 세이브로 보이지만 이 컴퓨터의 어떤 Steam 계정으로도 열리지 않습니다. 파일 이름을 그대로 두고 원래 폴더(Steam\\userdata\\<account>\\782330\\remote)에서 열거나, 도구 › 암호로 복호화에 Steam ID(17자리)를 입력하세요.
+

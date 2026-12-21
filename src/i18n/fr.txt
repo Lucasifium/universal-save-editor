@@ -42007,3 +42007,15 @@ Vitality and Posture are the bars' sizes (Prayer Beads and Gourd Seeds raise the
 {0} character from SAVE.DAT. Hit points, level, experience, skill points, S.P.E.C.I.A.L., skills, kills and inventory counts are changed in place.
 = Personnage {0} de SAVE.DAT. Points de vie, niveau, expérience, points de compétence, S.P.E.C.I.A.L., compétences, victimes et quantités de l'inventaire sont modifiés sur place.
 
+Anno 1800 save: the game data is unpacked to read your coins and packed again when you save, which takes a few seconds on a large save.
+= Sauvegarde Anno 1800 : les données du jeu sont décompressées pour lire vos pièces puis recompressées à l'enregistrement, ce qui prend quelques secondes sur une grosse sauvegarde.
+
+Only the inventory amounts are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
+= Seules les quantités de l'inventaire sont affichées ; le reste de la sauvegarde est conservé tel quel. Une quantité maximale de -1 signifie que le jeu ne fixe pas de limite.
+
+Only the Ark's resources and the Techpriests' levels are shown; the rest of Meta.sav is kept exactly as it was. SaveState.sav (the game's checksum of this file) is updated when you save.
+= Seules les ressources de l'Arche et les niveaux des Techno-prêtres sont affichés ; le reste de Meta.sav est conservé tel quel. SaveState.sav (la somme de contrôle de ce fichier) est mis à jour à l'enregistrement.
+
+This looks like a DOOM Eternal save, but no Steam account on this computer opens it. Keep the file's own name and open it from its folder (Steam\\userdata\\<account>\\782330\\remote), or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= Cela ressemble à une sauvegarde DOOM Eternal, mais aucun compte Steam de cet ordinateur ne l'ouvre. Gardez le nom du fichier et ouvrez-le depuis son dossier (Steam\\userdata\\<account>\\782330\\remote), ou saisissez votre identifiant Steam (17 chiffres) dans Outils › Déchiffrer avec un mot de passe.
+

@@ -42006,3 +42006,15 @@ Vitality and Posture are the bars' sizes (Prayer Beads and Gourd Seeds raise the
 {0} character from SAVE.DAT. Hit points, level, experience, skill points, S.P.E.C.I.A.L., skills, kills and inventory counts are changed in place.
 = Personaggio di {0} da SAVE.DAT. Punti ferita, livello, esperienza, punti abilità, S.P.E.C.I.A.L., abilità, uccisioni e quantità dell'inventario vengono cambiati sul posto.
 
+Anno 1800 save: the game data is unpacked to read your coins and packed again when you save, which takes a few seconds on a large save.
+= Salvataggio di Anno 1800: i dati del gioco vengono decompressi per leggere le monete e ricompressi al salvataggio, il che richiede qualche secondo con un salvataggio grande.
+
+Only the inventory amounts are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
+= Sono mostrate solo le quantità dell'inventario; il resto del salvataggio resta com'era. Una quantità massima di -1 significa che il gioco non pone limiti.
+
+Only the Ark's resources and the Techpriests' levels are shown; the rest of Meta.sav is kept exactly as it was. SaveState.sav (the game's checksum of this file) is updated when you save.
+= Sono mostrate solo le risorse dell'Arca e i livelli dei Tecnopreti; il resto di Meta.sav resta com'era. SaveState.sav (il checksum del gioco per questo file) viene aggiornato al salvataggio.
+
+This looks like a DOOM Eternal save, but no Steam account on this computer opens it. Keep the file's own name and open it from its folder (Steam\\userdata\\<account>\\782330\\remote), or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= Sembra un salvataggio di DOOM Eternal, ma nessun account Steam su questo computer lo apre. Mantieni il nome del file e aprilo dalla sua cartella (Steam\\userdata\\<account>\\782330\\remote), oppure inserisci il tuo ID Steam (17 cifre) in Strumenti › Decifra con password.
+
