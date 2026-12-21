@@ -40535,6 +40535,60 @@ Magic and abilities
 Learn all magic
 = 学会全部魔法
 
+bf2savefile.sav (title id 0100E95004038000)
+= bf2savefile.sav（标题 ID 0100E95004038000）
+
+Game screen: gold, every driver's bonus experience, SP, ideas and weapon points, and items by name (collectibles, core crystals, core chips, accessories, aux cores, pouch items, boosters, treasure), with Max crafting materials (99 each)
+= 游戏界面：金币、每位驱动者的奖励经验、SP、理念和武器点数，以及全部带名称的物品（收集品、核心水晶、核心芯片、饰品、辅助核心、腰包道具、助推器、宝物），并可将制作材料设为最大（各 99）
+
+A Switch save from an emulator or a dump (bf2savefile.sav).
+= 来自模拟器或转储的 Switch 存档（bf2savefile.sav）。
+
+Aux cores
+= 辅助核心
+
+Unrefined aux cores
+= 未精制的辅助核心
+
+Boosters
+= 助推器
+
+Truth
+= 真理
+
+Compassion
+= 慈悲
+
+Justice
+= 正义
+
+Core chips
+= 核心芯片
+
+Core crystals
+= 核心水晶
+
+Drivers
+= 驱动者
+
+Ether crystals
+= 以太结晶
+
+Pouch items
+= 腰包道具
+
+Salvage cylinders
+= 打捞用气瓶
+
+Treasure
+= 宝物
+
+The points left to spend on arts. Only the weapons a driver has used are listed.
+= 还可用于技能的点数。只列出驱动者用过的武器。
+
+Sets everything used to refine aux cores to 99, the most the game holds. Quest items are left alone.
+= 将精制辅助核心所用的一切设为 99，即游戏上限。任务物品不变。
+
 Learn all abilities
 = 学会全部能力
 
