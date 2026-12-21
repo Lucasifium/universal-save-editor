@@ -9,6 +9,9 @@ mod arpg;
 mod borderlands;
 mod cult;
 mod cuphead;
+mod balatro;
+mod isaac;
+mod spire;
 mod gungeon;
 mod cairn;
 mod coop;
@@ -177,6 +180,7 @@ pub enum Game {
     BalatroMeta,
     HollowKnight,
     SlayTheSpire,
+    Isaac,
     RpgMaker,
     Onimusha,
     Paradox,
@@ -296,6 +300,7 @@ impl Game {
             Game::Silksong => "Hollow Knight: Silksong",
             Game::HollowKnight => "Hollow Knight",
             Game::SlayTheSpire => "Slay the Spire",
+            Game::Isaac => "The Binding of Isaac: Rebirth",
             Game::Pathfinder => "Pathfinder",
             Game::RenPy => "Ren'Py",
             Game::Phasmophobia => "Phasmophobia",
@@ -318,6 +323,7 @@ impl Game {
             Game::Pokemon | Game::InfiniteFusion | Game::Essentials => crate::i18n::tx("Trainer"),
             Game::TerrariaWorld => crate::i18n::tx("World"),
             Game::Terraria | Game::Minecraft | Game::Stardew => crate::i18n::tx("Player"),
+            Game::Isaac => crate::i18n::tx("Basement"),
             Game::Balatro | Game::SlayTheSpire => crate::i18n::tx("Run"),
             Game::BalatroMeta => crate::i18n::tx("Collection"),
             Game::Hades => crate::i18n::tx("House"),
@@ -450,6 +456,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         crate::fmt::civ7::KIND => Game::Civ7,
         "Diablo II character" => Game::Diablo2,
         "Diablo II shared stash" => Game::Diablo2Stash,
+        k if k == crate::fmt::isaac::KIND => Game::Isaac,
         "Undertale save" => Game::Undertale,
         k if k.starts_with("Deltarune save") => Game::Deltarune,
         "Vampire Survivors save" => Game::VampireSurvivors,
@@ -877,7 +884,8 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::Balatro => dashboards::balatro(ui, cx),
         Game::BalatroMeta => dashboards::balatro_meta(ui, cx),
         Game::HollowKnight => dashboards::hollow_knight(ui, cx),
-        Game::SlayTheSpire => dashboards::slay_the_spire(ui, cx),
+        Game::SlayTheSpire => spire::show(ui, cx),
+        Game::Isaac => isaac::show(ui, cx),
         Game::RpgMaker => rpgmaker::show(ui, cx),
         Game::Onimusha => dashboards::onimusha(ui, cx),
         Game::RimWorld => dashboards::rimworld(ui, cx),

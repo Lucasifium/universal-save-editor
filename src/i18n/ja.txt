@@ -1218,6 +1218,192 @@ Researched technologies: {0}
 
 Manpower counts thousands. Stability runs from 0 to 100.
 = 人的資源は千人単位です。安定度は0から100までです。
+# src/game_ui/isaac.rs, src/games.rs
+
+Game screen: Eden tokens, win streaks, deaths and the other counters, every achievement, seen collectible and challenge by name, and each character's completion marks, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again
+= ゲーム画面: エデントークン、連勝、死亡回数などのカウンター、すべての実績・発見済みアイテム・チャレンジの名前付き一覧、各キャラクターの達成マーク。Rebirth、Afterbirth、Afterbirth+、Repentance に対応。チェックサムは書き直されます
+
+# src/game_ui/isaac.rs
+
+Basement
+= 地下室
+
+Complete every challenge
+= すべてのチャレンジをクリア済みにする
+
+Completion marks
+= 達成マーク
+
+Fills the Collection page of the stats menu.
+= 統計メニューのコレクションページを埋めます。
+
+Get every completion mark
+= すべての達成マークを付ける
+
+Gives every character every mark on hard, and Greedier for Greed mode. What the marks unlock is on the Achievements tab.
+= 全キャラクターにハードの達成マークをすべて付け、Greed モードは Greedier にします。マークで解除されるものは実績タブにあります。
+
+Greedier
+= Greedier
+
+Mark every collectible as seen
+= すべてのアイテムを発見済みにする
+
+Not done
+= 未達成
+
+The Binding of Isaac
+= The Binding of Isaac
+
+The Binding of Isaac: Rebirth
+= The Binding of Isaac: Rebirth
+
+Ticks every achievement in the save, so every character, item and floor they unlock is available.
+= セーブ内の実績をすべてオンにし、それで解除されるキャラクター、アイテム、フロアを使えるようにします。
+
+Ticks every challenge as done.
+= すべてのチャレンジをクリア済みにします。
+
+Unlock every achievement
+= すべての実績を解除
+
+Mom's Heart kills
+= Mom's Heart 撃破数
+
+Pills eaten
+= 飲んだ薬の数
+
+Arcades entered
+= 入ったアーケードの数
+
+Blood donations
+= 献血した回数
+
+Angel deals taken
+= 天使部屋で取ったアイテム
+
+Devil deals taken
+= 悪魔との取引回数
+
+# src/game_ui/balatro.rs, src/game_ui/spire.rs
+
+Add a card
+= カードを追加
+
+Add a card…
+= カードを追加…
+
+Add a relic
+= レリックを追加
+
+Add a relic…
+= レリックを追加…
+
+All suits
+= すべてのスート
+
+Card suit
+= スート
+
+Cards drawn each turn
+= 毎ターンのドロー枚数
+
+Cards: {0}
+= カード: {0}
+
+Choose…
+= 選択…
+
+Counter
+= カウンター
+
+Discard pile
+= 捨て札
+
+Draw pile
+= 山札
+
+In play
+= プレイ中
+
+Edition
+= エディション
+
+Enhancement
+= 強化
+
+Seal
+= シール
+
+No edition
+= エディションなし
+
+No seal
+= シールなし
+
+Set all {0} cards shown to
+= 表示中の{0}枚をまとめて変更
+
+Sells for
+= 売値
+
+Stickers
+= ステッカー
+
+Eternal
+= エターナル
+
+Perishable
+= 期限付き
+
+Rental
+= レンタル
+
+Empty slot
+= 空きスロット
+
+Energy each turn
+= 毎ターンのエナジー
+
+Orb slots
+= オーブスロット
+
+Relics: {0}
+= レリック: {0}
+
+Upgrade the whole deck
+= デッキ全体をアップグレード
+
+Upgrades every card that isn't upgraded yet. Curses and statuses stay as they are.
+= まだアップグレードしていないカードをすべてアップグレードします。呪いと状態異常はそのままです。
+
+Every card is already upgraded.
+= すべてのカードがアップグレード済みです。
+
+Most cards take one upgrade. Searing Blow can be upgraded any number of times.
+= ほとんどのカードは1回だけアップグレードできます。Searing Blow は何度でもできます。
+
+What a relic gives when you pick it up (max HP, gold, extra energy) isn't added with it. Set those yourself on the other tabs.
+= レリック入手時の効果（最大HP、ゴールド、追加エナジー）は一緒に加算されません。ほかのタブで設定してください。
+
+The three keys unlock the Heart; Final act lets the run go on to Act 4.
+= 3つの鍵で心臓への道が開きます。「最終章」をオンにするとACT 4まで進めます。
+
+Emerald key
+= エメラルドの鍵
+
+Ruby key
+= ルビーの鍵
+
+Sapphire key
+= サファイアの鍵
+
+Ascension mode
+= アセンションモード
+
+Final act
+= 最終章
+
 # data/games (2025 and 2026 games)
 
 Game screen: credits, skill points, upgrade components and skills of every character
@@ -5418,9 +5604,6 @@ Basement key
 Basement key door open
 = 地下室のドアが開いた
 
-Basements cleared
-= クリア済み地下室
-
 Bash
 = バッシュ
 
@@ -5867,9 +6050,6 @@ Cave
 
 Cavern of the Metal Cap
 = Cavern of the Metal Cap
-
-Caves cleared
-= クリア済みの洞窟
 
 Centaurian
 = Centaurian
@@ -6584,9 +6764,6 @@ Demon level
 
 Demon points
 = 悪魔ポイント
-
-Depths cleared
-= クリア済みの深度
 
 Derived values (max hit points, action points, carry weight…) are stored as their own numbers: changing S.P.E.C.I.A.L. doesn't change them.
 = 派生値（最大HP、APとアクションポイント、積載量など）は個別の数値として保存されます。S.P.E.C.I.A.L.を変更しても変わりません。
@@ -8105,9 +8282,6 @@ How many of each item is in the stack, by the item's tag. The game may cut a sta
 How many of each item you own. The shop sells them one at a time; the save itself takes any number.
 = 所持している各アイテムの数。店では1個ずつ販売しますが、セーブ自体は任意の数を受け付けます。
 
-How many times the card was upgraded (0 = not upgraded; most cards take 1)
-= カードの強化回数(0=未強化。ほとんどのカードは1回まで)
-
 Hub score
 = ハブスコア
 
@@ -9132,9 +9306,6 @@ Modifier
 
 Mods and DLC
 = MODとDLC
-
-Mom kills
-= ママの撃破数
 
 Monarch power
 = 君主の力
@@ -12143,9 +12314,6 @@ The save's summary lists no party.
 The size of each bar. Prayer Beads and Gourd Seeds raise them in the game.
 = 各ゲージの大きさです。ゲーム内では数珠とヒョウタンの種で増えます。
 
-The three keys unlock the Heart; Final act lets the run go on to Act 4. Ids must be the game's own (a wrong one can stop the run loading); removing a relic also drops its counter.
-= 3つの鍵でハートが開きます。最終幕を有効にすると第4幕へ進めます。IDはゲーム固有のものを使ってください(誤ったIDはランの読み込み不能の原因になります)。レリックを削除するとそのカウンターも消えます。
-
 The tier of each item in your loadout: 0, 1 or 2 for tiers I, II and III. A tier also has to be unlocked (next tab).
 = 装備中の各アイテムのティア:0、1、2がティアI、II、IIIに対応します。ティアは解放済みである必要もあります(次のタブ)。
 
@@ -12592,9 +12760,6 @@ Item to add
 
 Up to 999 of each item.
 = 各アイテム最大999個。
-
-Upgrade count
-= アップグレード数
 
 Ups
 = アップ
@@ -13063,9 +13228,6 @@ drgs.dat. Plain JSON; close the game before editing.
 e.g. Smithing
 = 例: Smithing
 
-edition
-= エディション
-
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat。セーブは編集のために復号され、保存時に再び暗号化されます。ギルは 9,999,999 まで、アイテムと素材は 99 まで。HP・物理・魔力は武器やアクセサリを除いたキャラクター自身の値です。
 
@@ -13086,9 +13248,6 @@ max
 
 not met yet
 = 未達成
-
-persistentgamedata1.dat (Rebirth), ab_ / abp_ (Afterbirth, Afterbirth+) or rep_ / rep+ (Repentance), in the Steam remote folder. Counters, achievements, collectibles seen and challenges; each unlock is 0 (locked) or 1 (unlocked), numbered as in the game's own lists. The checksum is written again on save.
-= persistentgamedata1.dat（Rebirth）、ab_ / abp_（Afterbirth、Afterbirth+）、または rep_ / rep+（Repentance）。Steam の remote フォルダ内。カウンター、実績、確認済みコレクション、チャレンジ。各アンロックは 0（未解放）か 1（解放済み）で、ゲーム内リストと同じ番号です。チェックサムは保存時に書き直されます。
 
 pg
 = pg
@@ -13123,9 +13282,6 @@ savegameN.sav in the Steam remote folder. Each of the four playable characters k
 savegameN.sav in the Steam remote folder. The save has no checksum; close the game first.
 = Steam の remote フォルダにある savegameN.sav。セーブにチェックサムはありません。先にゲームを終了してください。
 
-sells for
-= 売値
-
 sr3save_NN.sr3s_pc. Cash is kept in cents; the save's checksum is rewritten.
 = sr3save_NN.sr3s_pc。現金はセント単位で保存され、セーブのチェックサムは書き直されます。
 
@@ -13152,9 +13308,6 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game an
 
 {0} blueprints known
 = 既知の設計図 {0} 件
-
-{0} cards in the deck (edit them in the Tree tab).
-= デッキ内のカード {0} 枚（ツリータブで編集できます）。
 
 {0} codex entries
 = コデックス {0} 件
@@ -28124,9 +28277,6 @@ Game screen: Clams, each friend's level, heart and juice in Headspace and Farawa
 Game screen: DNA fragments, the pilot's records and every perk with its level and lock, from CurrentPlayerSave.sav (the unlocked perks and blueprints stay in the Tree). Checked on a public save
 = ゲーム画面: CurrentPlayerSave.sav の DNA フラグメント、パイロットの記録、すべてのパークのレベルとロット (アンロック済みのパークとブループリントはツリーに残ります)。公開セーブで確認済みですが
 
-Game screen: Eden tokens, win streaks, deaths and the other counters, and every achievement, seen collectible and challenge as an unlock flag, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again. Checked on public saves of all four versions
-= ゲーム画面: Rebirth、Afterbirth、Afterbirth+、Repentance 向けに、Eden トークン、連勝数、死亡回数などのカウンター、およびすべての実績、確認済みのコレクタブル、チャレンジをアンロックフラグとして表示。セーブのチェックサムは書き直されます。4 つのバージョンすべての公開セーブで確認済みですが
-
 Game screen: Ergo, level, humanity, the six stats, and every item's count. Checked on a public save
 = ゲーム画面: Ergo、レベル、人間性、6 つのステータス、すべてのアイテムの所持数。公開セーブで確認済みですが
 
@@ -30200,9 +30350,6 @@ Close the game first (and turn off Steam cloud saves).
 
 Close the game first.
 = 先にゲームを閉じてください。
-
-Close the game first. Achievements, items seen and challenges are 0 (locked) or 1 (unlocked), numbered as in the game's own lists; the checksum is written again on save.
-= 先にゲームを閉じてください。実績、確認済みアイテム、チャレンジは0（未解除）か1（解除済み）で、ゲーム自身の一覧と同じ番号です。チェックサムは保存時に書き直されます。
 
 Close the game first. Cash is in cents (500000 is $5,000). The level is stored counting from 0, so 49 is the top level. Changing the level alone doesn't change the respect the game thinks you have earned, so set total respect with it. The save's checksum is rewritten.
 = 先にゲームを閉じてください。現金はセント単位です（500000 は $5,000）。レベルは0から数えて保存されるため、49が最高レベルです。レベルだけを変えても、ゲームが認識している獲得リスペクトは変わらないので、合計リスペクトも一緒に設定してください。セーブのチェックサムは書き直されます。

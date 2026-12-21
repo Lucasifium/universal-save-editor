@@ -1218,6 +1218,192 @@ Researched technologies: {0}
 
 Manpower counts thousands. Stability runs from 0 to 100.
 = 人力以千计。稳定度范围为 0 到 100。
+# src/game_ui/isaac.rs, src/games.rs
+
+Game screen: Eden tokens, win streaks, deaths and the other counters, every achievement, seen collectible and challenge by name, and each character's completion marks, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again
+= 游戏界面：伊甸代币、连胜、死亡次数等计数，按名称列出的所有成就、已见收藏品和挑战，以及每个角色的完成标记，适用于 Rebirth、Afterbirth、Afterbirth+ 和 Repentance。存档校验和会重新写入
+
+# src/game_ui/isaac.rs
+
+Basement
+= 地下室
+
+Complete every challenge
+= 完成所有挑战
+
+Completion marks
+= 完成标记
+
+Fills the Collection page of the stats menu.
+= 填满统计菜单中的收藏页面。
+
+Get every completion mark
+= 获得所有完成标记
+
+Gives every character every mark on hard, and Greedier for Greed mode. What the marks unlock is on the Achievements tab.
+= 为每个角色加上困难难度的所有标记，Greed 模式设为 Greedier。标记解锁的内容在成就标签页中。
+
+Greedier
+= Greedier
+
+Mark every collectible as seen
+= 将所有收藏品标记为已见
+
+Not done
+= 未完成
+
+The Binding of Isaac
+= The Binding of Isaac
+
+The Binding of Isaac: Rebirth
+= The Binding of Isaac: Rebirth
+
+Ticks every achievement in the save, so every character, item and floor they unlock is available.
+= 勾选存档中的所有成就，由它们解锁的角色、道具和楼层都可使用。
+
+Ticks every challenge as done.
+= 将所有挑战勾选为已完成。
+
+Unlock every achievement
+= 解锁所有成就
+
+Mom's Heart kills
+= 击败 Mom's Heart 次数
+
+Pills eaten
+= 服用药丸数
+
+Arcades entered
+= 进入街机厅次数
+
+Blood donations
+= 献血次数
+
+Angel deals taken
+= 天使交易次数
+
+Devil deals taken
+= 恶魔交易次数
+
+# src/game_ui/balatro.rs, src/game_ui/spire.rs
+
+Add a card
+= 添加卡牌
+
+Add a card…
+= 添加卡牌…
+
+Add a relic
+= 添加遗物
+
+Add a relic…
+= 添加遗物…
+
+All suits
+= 所有花色
+
+Card suit
+= 花色
+
+Cards drawn each turn
+= 每回合抽牌数
+
+Cards: {0}
+= 卡牌：{0}
+
+Choose…
+= 选择…
+
+Counter
+= 计数
+
+Discard pile
+= 弃牌堆
+
+Draw pile
+= 抽牌堆
+
+In play
+= 已打出
+
+Edition
+= 版本
+
+Enhancement
+= 增强
+
+Seal
+= 蜡封
+
+No edition
+= 无版本
+
+No seal
+= 无蜡封
+
+Set all {0} cards shown to
+= 将显示的 {0} 张牌全部设为
+
+Sells for
+= 售价
+
+Stickers
+= 贴纸
+
+Eternal
+= 永恒
+
+Perishable
+= 易腐
+
+Rental
+= 租用
+
+Empty slot
+= 空栏位
+
+Energy each turn
+= 每回合能量
+
+Orb slots
+= 充能球栏位
+
+Relics: {0}
+= 遗物：{0}
+
+Upgrade the whole deck
+= 升级整副牌组
+
+Upgrades every card that isn't upgraded yet. Curses and statuses stay as they are.
+= 升级所有尚未升级的卡牌。诅咒和状态牌保持不变。
+
+Every card is already upgraded.
+= 所有卡牌都已升级。
+
+Most cards take one upgrade. Searing Blow can be upgraded any number of times.
+= 大多数卡牌只能升级一次。Searing Blow 可以无限次升级。
+
+What a relic gives when you pick it up (max HP, gold, extra energy) isn't added with it. Set those yourself on the other tabs.
+= 获得遗物时的效果（最大生命、金币、额外能量）不会随之添加，请在其他标签页中自行设置。
+
+The three keys unlock the Heart; Final act lets the run go on to Act 4.
+= 三把钥匙开启通往心脏的路；“最终阶段”让本局继续到第 4 阶段。
+
+Emerald key
+= 翡翠钥匙
+
+Ruby key
+= 红宝石钥匙
+
+Sapphire key
+= 蓝宝石钥匙
+
+Ascension mode
+= 进阶模式
+
+Final act
+= 最终阶段
+
 # data/games (2025 and 2026 games)
 
 Game screen: credits, skill points, upgrade components and skills of every character
@@ -5418,9 +5604,6 @@ Basement key
 Basement key door open
 = 地下室门已开
 
-Basements cleared
-= 已清理地下室
-
 Bash
 = 猛击
 
@@ -5869,9 +6052,6 @@ Cave
 
 Cavern of the Metal Cap
 = Cavern of the Metal Cap
-
-Caves cleared
-= 已通关洞穴
 
 Centaurian
 = Centaurian
@@ -6586,9 +6766,6 @@ Demon level
 
 Demon points
 = 恶魔点数
-
-Depths cleared
-= 已通关深度
 
 Derived values (max hit points, action points, carry weight…) are stored as their own numbers: changing S.P.E.C.I.A.L. doesn't change them.
 = 衍生数值(最大生命值、行动点数、负重等)作为独立数字保存:修改 S.P.E.C.I.A.L. 不会改变它们。
@@ -8107,9 +8284,6 @@ How many of each item is in the stack, by the item's tag. The game may cut a sta
 How many of each item you own. The shop sells them one at a time; the save itself takes any number.
 = 您拥有的每种物品的数量。商店一次只卖一个，但存档本身可接受任意数量。
 
-How many times the card was upgraded (0 = not upgraded; most cards take 1)
-= 卡牌升级次数(0 = 未升级；大多数卡牌可升级 1 次)
-
 Hub score
 = 枢纽得分
 
@@ -9136,9 +9310,6 @@ Modifier
 
 Mods and DLC
 = MOD 与 DLC
-
-Mom kills
-= 妈妈击杀数
 
 Monarch power
 = 君主力量
@@ -12149,9 +12320,6 @@ The save's summary lists no party.
 The size of each bar. Prayer Beads and Gourd Seeds raise them in the game.
 = 各条的大小。游戏中祈祷珠和葫芦种子可提升它们。
 
-The three keys unlock the Heart; Final act lets the run go on to Act 4. Ids must be the game's own (a wrong one can stop the run loading); removing a relic also drops its counter.
-= 三把钥匙可开启心脏；“最终幕”可让本轮继续进入第 4 幕。ID 必须是游戏自身的（错误的 ID 可能导致无法加载）；移除遗物时其计数器也会一并删除。
-
 The tier of each item in your loadout: 0, 1 or 2 for tiers I, II and III. A tier also has to be unlocked (next tab).
 = 装备中各物品的阶级：0、1 或 2 对应 I、II、III 阶。该阶级还需已解锁（见下一标签页）。
 
@@ -12598,9 +12766,6 @@ Item to add
 
 Up to 999 of each item.
 = 每种物品最多999个。
-
-Upgrade count
-= 升级数量
 
 Ups
 = 提升
@@ -13067,9 +13232,6 @@ drgs.dat. Plain JSON; close the game before editing.
 e.g. Smithing
 = 例如 Smithing
 
-edition
-= 版本
-
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat。编辑时会解密存档，保存时重新加密。Gil 上限为 9,999,999，道具和素材上限为 99。HP、力量和魔力是角色自身的数值，不含武器和饰品。
 
@@ -13090,9 +13252,6 @@ max
 
 not met yet
 = 尚未满足
-
-persistentgamedata1.dat (Rebirth), ab_ / abp_ (Afterbirth, Afterbirth+) or rep_ / rep+ (Repentance), in the Steam remote folder. Counters, achievements, collectibles seen and challenges; each unlock is 0 (locked) or 1 (unlocked), numbered as in the game's own lists. The checksum is written again on save.
-= persistentgamedata1.dat（Rebirth）、ab_ / abp_（Afterbirth、Afterbirth+）或 rep_ / rep+（Repentance），位于 Steam 的 remote 文件夹。包含计数器、成就、已见收藏品和挑战；每个解锁项为 0（未解锁）或 1（已解锁），编号与游戏内列表一致。保存时会重新写入校验和。
 
 pg
 = pg
@@ -13127,9 +13286,6 @@ savegameN.sav in the Steam remote folder. Each of the four playable characters k
 savegameN.sav in the Steam remote folder. The save has no checksum; close the game first.
 = Steam remote 文件夹中的 savegameN.sav。存档没有校验和；请先关闭游戏。
 
-sells for
-= 售价
-
 sr3save_NN.sr3s_pc. Cash is kept in cents; the save's checksum is rewritten.
 = sr3save_NN.sr3s_pc。现金以美分存储；存档的校验和会被重写。
 
@@ -13156,9 +13312,6 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game an
 
 {0} blueprints known
 = 已知蓝图 {0} 个
-
-{0} cards in the deck (edit them in the Tree tab).
-= 牌组中有 {0} 张卡牌（请在“树”选项卡中编辑）。
 
 {0} codex entries
 = {0} 条典籍条目
@@ -28130,9 +28283,6 @@ Game screen: Clams, each friend's level, heart and juice in Headspace and Farawa
 Game screen: DNA fragments, the pilot's records and every perk with its level and lock, from CurrentPlayerSave.sav (the unlocked perks and blueprints stay in the Tree). Checked on a public save
 = 游戏界面：来自 CurrentPlayerSave.sav 的 DNA 碎片、飞行员记录以及每个天赋的等级和锁定状态（已解锁的天赋和蓝图保留在树状视图中）。已在公开存档上检查
 
-Game screen: Eden tokens, win streaks, deaths and the other counters, and every achievement, seen collectible and challenge as an unlock flag, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again. Checked on public saves of all four versions
-= 游戏界面：适用于 Rebirth、Afterbirth、Afterbirth+ 和 Repentance：Eden 代币、连胜次数、死亡次数及其他计数器，以及每项成就、已见收藏品和挑战的解锁标志。存档的校验和会重新写入。已在全部四个版本的公开存档上检查
-
 Game screen: Ergo, level, humanity, the six stats, and every item's count. Checked on a public save
 = 游戏界面：Ergo、等级、humanity、六项属性以及每件物品的数量。已在公开存档上检查
 
@@ -30206,9 +30356,6 @@ Close the game first (and turn off Steam cloud saves).
 
 Close the game first.
 = 请先关闭游戏。
-
-Close the game first. Achievements, items seen and challenges are 0 (locked) or 1 (unlocked), numbered as in the game's own lists; the checksum is written again on save.
-= 请先关闭游戏。成就、已见物品和挑战为 0（未解锁）或 1（已解锁），编号与游戏自己的列表一致；保存时会重新写入校验和。
 
 Close the game first. Cash is in cents (500000 is $5,000). The level is stored counting from 0, so 49 is the top level. Changing the level alone doesn't change the respect the game thinks you have earned, so set total respect with it. The save's checksum is rewritten.
 = 请先关闭游戏。现金以美分计（500000 即 $5,000）。等级从 0 开始计数，因此 49 是最高等级。仅更改等级不会改变游戏认为你已获得的尊敬值，因此请同时设置总尊敬值。存档校验和会被重写。
