@@ -649,7 +649,7 @@ pub fn apply_max(cx: &mut GameCtx, l: &List) -> usize {
 /// Lists this short are read at a glance; a filter box above them is clutter.
 const FILTER_FROM: usize = 9;
 
-fn filter(ui: &mut Ui, id: &str, rows: usize) -> String {
+pub(super) fn filter(ui: &mut Ui, id: &str, rows: usize) -> String {
     let sid = egui::Id::new(("simple_filter", id));
     let mut q = ui.data(|d| d.get_temp::<String>(sid)).unwrap_or_default();
     if rows < FILTER_FROM && q.is_empty() {

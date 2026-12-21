@@ -14422,9 +14422,6 @@ Hyper modes
 INT
 = INT
 
-Ichiban
-= Ichiban
-
 In the party
 = 在队伍中
 
@@ -39901,6 +39898,12 @@ Magic and abilities
 
 Learn all magic
 = 学会全部魔法
+
+What the party carries, up to the most the bag holds of each. Items in the item box, gear and key items aren't in this list.
+= 队伍随身携带的物品，每种可设到背包上限。道具箱里的物品、装备和关键物品不在此列表中。
+
+Raises the lumber, cloth, metals, glass, plastics, hides, stones, nails and wire in the bag to 500, the most it holds of each. Gems, ingots, insects and key items are left alone.
+= 将背包中的木材、布料、金属、玻璃、塑料、皮革、石头、钉子和铁丝提升到 500，即每种的上限。宝石、金属锭、昆虫和关键物品不变。
 
 A PC save (data000.sav and the other slots).
 = PC 存档（data000.sav 及其他栏位）。

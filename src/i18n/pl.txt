@@ -14418,9 +14418,6 @@ Hyper modes
 INT
 = INT
 
-Ichiban
-= Ichiban
-
 In the party
 = W drużynie
 
@@ -39910,6 +39907,12 @@ Magic and abilities
 
 Learn all magic
 = Naucz całej magii
+
+What the party carries, up to the most the bag holds of each. Items in the item box, gear and key items aren't in this list.
+= To, co niesie drużyna, do limitu torby dla każdego przedmiotu. Przedmiotów ze skrzyni, ekwipunku i przedmiotów kluczowych nie ma na tej liście.
+
+Raises the lumber, cloth, metals, glass, plastics, hides, stones, nails and wire in the bag to 500, the most it holds of each. Gems, ingots, insects and key items are left alone.
+= Uzupełnia drewno, tkaniny, metale, szkło, plastik, skóry, kamienie, gwoździe i drut w torbie do 500, czyli maksimum dla każdego z nich. Klejnoty, sztabki, owady i przedmioty kluczowe pozostają bez zmian.
 
 A PC save (data000.sav and the other slots).
 = Zapis z PC (data000.sav i pozostałe sloty).

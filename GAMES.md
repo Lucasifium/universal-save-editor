@@ -757,8 +757,9 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Yakuza 5 Remastered | *Kiryu, Saejima, Akiyama, Shinada & Haruka*: each one's money, experience and skill orbs. |
 | Yakuza 6: The Song of Life | Money, HP and Kiryu's five experience pools. Every other value is in the Tree. |
 | Yakuza Kiwami | *Kiryu*: money and the experience he hasn't spent yet (save and autosave files). |
-| Yakuza Kiwami 2, Like a Dragon (Dragon Engine) | *Player*: money, HP, Kiwami 2's experience pools and Like a Dragon's whole party (level, experience, HP, MP). Every other value is in the Tree. |
+| Yakuza Kiwami 2 (Dragon Engine) | *Player*: money, HP and the experience pools. Every other value is in the Tree. |
 | Yakuza Kiwami 3 & Dark Ties | *Kiryu*: money, plus each character's HP and heat. Every other value is in the Tree. |
+| Yakuza: Like a Dragon | *Party*: money, and every member's level, experience, HP and MP. *Bag*: 270 items by name, up to the most the bag holds of each, including ones you don't have yet. **Max crafting materials** sets the lumber, cloth, metals and other parts you carry to 500. Every other value is in the Tree. |
 | Youtubers Life | *Youtuber*: money, house, work hours, your channel (subscribers, views, status) and every youtuber's needs, skills, levels and experience. |
 | Ys VIII: Lacrimosa of DANA | *Party*: play time, Adol's and Laxia's weapon, armour and accessories (by item id) and every item you hold with its count, up to 999. |
 | Ys: The Oath in Felghana | *Adol*: level, maximum HP, experience, gold and the difficulty (all six levels). |

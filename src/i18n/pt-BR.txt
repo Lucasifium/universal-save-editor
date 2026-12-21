@@ -14490,9 +14490,6 @@ Hyper modes
 INT
 = INT
 
-Ichiban
-= Ichiban
-
 In the party
 = No grupo
 
@@ -39909,6 +39906,12 @@ Magic and abilities
 
 Learn all magic
 = Aprender todas as magias
+
+What the party carries, up to the most the bag holds of each. Items in the item box, gear and key items aren't in this list.
+= O que o grupo carrega, até o máximo de cada item na bolsa. Itens do baú, equipamentos e itens-chave não estão nesta lista.
+
+Raises the lumber, cloth, metals, glass, plastics, hides, stones, nails and wire in the bag to 500, the most it holds of each. Gems, ingots, insects and key items are left alone.
+= Aumenta para 500, o máximo da bolsa, a madeira, o tecido, os metais, o vidro, os plásticos, os couros, as pedras, os pregos e o arame. Gemas, lingotes, insetos e itens-chave não são alterados.
 
 A PC save (data000.sav and the other slots).
 = Um save de PC (data000.sav e os outros espaços).
