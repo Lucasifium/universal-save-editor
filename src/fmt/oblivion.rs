@@ -132,11 +132,12 @@ fn layout(d: &[u8]) -> Result<Layout, String> {
         c.skip(4)?;
         let size = c.u32()? as usize;
         let form = d.get(c.i + 4..c.i + 8).map(|b| u32::from_le_bytes([b[0], b[1], b[2], b[3]])).ok_or("truncated save")?;
-        let body = d.get(c.i + 12..c.i + 12 + size).ok_or("truncated save")?;
+        let start = c.i + 12;
+        let body = start.checked_add(size).and_then(|end| d.get(start..end)).ok_or("truncated save")?;
         if let Some(name) = full_name(body) {
             made.insert(form, name);
         }
-        c.skip(12 + size)?;
+        c.i = start + size;
     }
     for _ in 0..4 {
         let n = c.u16()? as usize;
@@ -331,7 +332,8 @@ fn full_name(body: &[u8]) -> Option<String> {
         let data = body.get(i + 6..i + 6 + n)?;
         if &body[i..i + 4] == b"FULL" {
             let t = &data[..data.iter().position(|&c| c == 0).unwrap_or(data.len())];
-            let name = super::bethesda_legacy_text(t);
+            // The game's own box for a name is far shorter than this.
+            let name = super::bethesda_legacy_text(&t[..t.len().min(128)]);
             return (!name.trim().is_empty()).then(|| name.trim().to_string());
         }
         i += 6 + n;
@@ -490,6 +492,7 @@ const START_KIT: [u32; 4] = [0x027318, 0x027319, 0x02731A, 0x0BE335];
 /// made in the game and items without a name are shown only.
 fn add_items(b: &mut Builder, stacks: &[Stack], ids: &[u32], base_game: bool, made: &HashMap<u32, String>) {
     let mut taken: HashSet<(&str, String)> = HashSet::new();
+    let mut copies: HashMap<(&str, String), usize> = HashMap::new();
     for s in stacks {
         if s.count < 1 {
             continue;
@@ -511,10 +514,10 @@ fn add_items(b: &mut Builder, stacks: &[Stack], ids: &[u32], base_game: bool, ma
             (None, None) => ("Other", format!("Item {form:08X}"), false),
         };
         let mut key = name.clone();
-        let mut k = 2;
         while !taken.insert((section, key.clone())) {
+            let k = copies.entry((section, name.clone())).or_insert(1);
+            *k += 1;
             key = format!("{name} ({k})");
-            k += 1;
         }
         if editable {
             b.ranged(&["Inventory", section, &key], s.at, Kind::U32, s.covered.max(1), i32::MAX as i64);
