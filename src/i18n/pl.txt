@@ -747,6 +747,663 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Przeszukaj dyski ponownie
 
+# src/formats.rs
+
+Civilization VII save: unpacked for you and packed again on save. Each civilization's gold and influence are on the game screen; any other number can be found with Value search.
+= Zapis Civilization VII: rozpakowany i przy zapisie pakowany ponownie. Złoto i wpływy każdej cywilizacji są na ekranie gry; każdą inną liczbę znajdzie wyszukiwanie wartości.
+
+# src/games.rs
+
+Game screen: every civilization's gold and influence, with its leader, who plays it, the turn, age, speed and map size. The packed game data is packed again on save
+= Ekran gry: złoto i wpływy każdej cywilizacji, jej przywódca, kto nią gra, tura, epoka, tempo i rozmiar mapy. Spakowane dane gry są przy zapisie pakowane ponownie
+
+# src/fmt/civ5.rs
+
+Last turn
+= Ostatnia tura
+
+Era
+= Epoka
+
+Single player
+= Gra jednoosobowa
+
+Multiplayer
+= Gra wieloosobowa
+
+Hotseat
+= Gorące krzesła
+
+Domination
+= Dominacja
+
+Cultural
+= Kulturowe
+
+Victory conditions
+= Warunki zwycięstwa
+
+Game options
+= Opcje gry
+
+Quick combat
+= Szybka walka
+
+Quick movement
+= Szybki ruch
+
+No barbarians
+= Bez barbarzyńców
+
+Raging barbarians
+= Rozwścieczeni barbarzyńcy
+
+No ancient ruins
+= Bez starożytnych ruin
+
+No city razing
+= Bez burzenia miast
+
+One-city challenge
+= Wyzwanie jednego miasta
+
+Allow policy saving
+= Pozwól odkładać ustroje
+
+Allow promotion saving
+= Pozwól odkładać awanse
+
+Complete kills
+= Całkowite zniszczenie
+
+Always war
+= Zawsze wojna
+
+Always peace
+= Zawsze pokój
+
+No changing war or peace
+= Bez zmian wojny i pokoju
+
+New random seed
+= Nowe ziarno losowości
+
+Random personalities
+= Losowe osobowości
+
+No science
+= Bez nauki
+
+No policies
+= Bez ustrojów
+
+No happiness
+= Bez zadowolenia
+
+No religion
+= Bez religii
+
+No espionage
+= Bez szpiegostwa
+
+No World Congress
+= Bez Światowego Kongresu
+
+Simultaneous turns
+= Tury jednoczesne
+
+Dynamic turns
+= Tury dynamiczne
+
+Pitboss server
+= Serwer Pitboss
+
+No start bias
+= Bez preferencji startu
+
+Turn timer
+= Limit czasu tury
+
+No tutorial
+= Bez samouczka
+
+Culture overview hidden
+= Przegląd kultury ukryty
+
+Lock mods
+= Zablokuj mody
+
+Gold shows from the fourth turn on, for games where every civilization's treasury can be told apart.
+= Złoto pojawia się od czwartej tury, w grach, w których da się rozróżnić skarbce wszystkich cywilizacji.
+
+The game ends on its last turn only while the time victory is on. A last turn of 0 means there is no limit.
+= Gra kończy się w ostatniej turze tylko przy włączonym zwycięstwie czasowym. Ostatnia tura równa 0 oznacza brak limitu.
+
+What already happened in the game stays when an option changes.
+= To, co już się wydarzyło w grze, zostaje po zmianie opcji.
+
+Game screen: every civilization's gold, the last turn, the victory conditions and the game options (barbarians, city razing, policy saving and the rest). The packed game data is packed again on save
+= Ekran gry: złoto każdej cywilizacji, ostatnia tura, warunki zwycięstwa i opcje gry (barbarzyńcy, burzenie miast, odkładanie ustrojów i inne). Spakowane dane gry są przy zapisie pakowane ponownie
+
+Game screen: your ruler's gold, prestige, piety, influence, renown, skills, health, stress, dread and lifestyle experience. Personality, education and inherited traits can be swapped or removed by name, for you, your spouses and your children. Ironman saves can be edited and stay ironman
+= Ekran gry: złoto, prestiż, pobożność, wpływy, renoma, umiejętności, zdrowie, stres, groza i doświadczenie stylu życia twojego władcy. Cechy osobowości, wykształcenia i dziedziczne można zamieniać lub usuwać po nazwie, u ciebie, małżonków i dzieci. Zapisy Ironman można edytować i pozostają Ironman
+
+Game screen: the treasury, investment pool, infamy and the progress of each technology. Ironman saves can be edited and stay ironman. Fields outside this screen show as numbers
+= Ekran gry: skarbiec, pula inwestycyjna, niesława i postęp każdej technologii. Zapisy Ironman można edytować i pozostają Ironman. Pola spoza tego ekranu są pokazane jako numery
+
+Game screen: gold, manpower, political influence, stability and the country's other values, technology levels, and the ruler's attributes. Ironman saves can be edited and stay ironman
+= Ekran gry: złoto, siła ludzka, wpływy polityczne, stabilność i inne wartości kraju, poziomy technologii i atrybuty władcy. Zapisy Ironman można edytować i pozostają Ironman
+
+Game screen: gold, manpower, stability, prestige, estate satisfaction, societal values, and the abilities of your ruler, heir and consort. Ironman saves can be edited and stay ironman. Debug-mode text saves open too
+= Ekran gry: złoto, siła ludzka, stabilność, prestiż, zadowolenie stanów, wartości społeczne oraz zdolności władcy, następcy i małżonka. Zapisy Ironman można edytować i pozostają Ironman. Otwierają się też tekstowe zapisy z trybu debug
+
+# src/game_ui/screens2.rs
+
+Civilization VII
+= Civilization VII
+
+AI
+= SI
+
+Gold and influence are whole numbers up to 8,000,000. Civilizations you haven't met yet are listed too.
+= Złoto i wpływy to liczby całkowite do 8 000 000. Na liście są też cywilizacje, których jeszcze nie spotkano.
+
+Calm every country
+= Uspokój wszystkie kraje
+
+0 is calm. A country that has left the council shows −1 and stays out.
+= 0 oznacza spokój. Kraj, który opuścił radę, pokazuje −1 i nie wraca.
+
+Avatar Project
+= Projekt Awatar
+
+Fortress
+= Forteca
+
+Facility: {0}
+= Placówka: {0}
+
+The progress bar is the sum of these. Set them to 0 to push the project back.
+= Pasek postępu to suma tych wartości. Ustaw 0, aby cofnąć projekt.
+
+# src/game_ui/paradox.rs
+
+Abilities run from 0 to 6.
+= Zdolności mają wartości od 0 do 6.
+
+Generals and admirals
+= Generałowie i admirałowie
+
+Maneuver
+= Manewry
+
+Siege
+= Oblężenie
+
+From 0 to 6. A skill that is 0 isn't in the save, so it is left blank.
+= Od 0 do 6. Wartości 0 nie ma w zapisie, dlatego pole jest puste.
+
+Technology levels run from 0 to 32.
+= Poziomy technologii: od 0 do 32.
+
+Estate loyalty
+= Lojalność stanów
+
+In percent, from 0 to 100.
+= W procentach, od 0 do 100.
+
+Crusader Kings III
+= Crusader Kings III
+
+Europa Universalis V save
+= Zapis gry Europa Universalis V
+
+Europa Universalis V
+= Europa Universalis V
+
+Victoria 3 save
+= Zapis gry Victoria 3
+
+Victoria 3
+= Victoria 3
+
+Imperator: Rome save
+= Zapis gry Imperator: Rome
+
+Imperator: Rome
+= Imperator: Rome
+
+Field marshal
+= Feldmarszałek
+
+Corps commander
+= Dowódca korpusu
+
+Admiral
+= Admirał
+
+Commanders
+= Dowódcy
+
+Nuclear bombs
+= Bomby atomowe
+
+Convoys
+= Konwoje
+
+Party popularity
+= Poparcie partii
+
+Planning or maneuvering
+= Planowanie lub manewry
+
+Logistics or coordination
+= Logistyka lub koordynacja
+
+Fuel storage holds {0}.
+= Magazyn paliwa mieści {0}.
+
+In percent. Together they should make 100; now they make {0}.
+= W procentach. Razem powinny dawać 100, teraz dają {0}.
+
+The four skills are saved on their own, so raising the level doesn't raise them. Traits are shown, not edited.
+= Cztery umiejętności są zapisane osobno, więc podniesienie poziomu ich nie podnosi. Cechy są tylko wyświetlane.
+
+These are the character's own points. Traits, perks, artifacts and the spouse add to them in the game.
+= To własne punkty postaci. W grze dochodzą do nich cechy, atuty, artefakty i małżonek.
+
+Every 100 stress is one stress level, up to level 3 at 300. A value that is 0 isn't in the save and isn't listed. Health and fertility go on changing with age and traits.
+= Każde 100 stresu to jeden poziom stresu, aż do poziomu 3 przy 300. Wartości równej 0 nie ma w zapisie i nie jest wyświetlana. Zdrowie i płodność nadal zmieniają się z wiekiem i cechami.
+
+Nothing here yet in this save.
+= W tym zapisie nic tu jeszcze nie ma.
+
+The totals decide your levels of fame, devotion and dynasty splendor. Dread and court grandeur go up to 100.
+= Sumy decydują o poziomach sławy, oddania i splendoru dynastii. Groza i świetność dworu sięgają 100.
+
+Every 1,000 points give one perk point in that lifestyle.
+= Każde 1000 punktów daje jeden punkt atutu w danym stylu życia.
+
+Perks taken: {0}
+= Wybrane atuty: {0}
+
+This save doesn't name its traits, so they can't be edited.
+= Ten zapis nie podaje nazw cech, więc nie można ich edytować.
+
+A character has three as a rule. Ticking one takes out its opposite.
+= Postać ma ich zwykle trzy. Zaznaczenie jednej usuwa przeciwną.
+
+These earn experience or belong to the story, so they are shown and not edited.
+= Te cechy zdobywają doświadczenie lub należą do fabuły, więc są tylko pokazane.
+
+Family
+= Rodzina
+
+Spouse
+= Małżonek
+
+Concubine
+= Konkubina
+
+Betrothed
+= Narzeczony
+
+Prowess
+= Waleczność
+
+Health and stress
+= Zdrowie i stres
+
+Fertility
+= Płodność
+
+Realm and dynasty
+= Państwo i dynastia
+
+Dread
+= Groza
+
+Herd
+= Stado
+
+Merit
+= Zasługi
+
+Court grandeur
+= Świetność dworu
+
+Prestige earned in total
+= Prestiż zdobyty łącznie
+
+Piety earned in total
+= Pobożność zdobyta łącznie
+
+Influence earned in total
+= Wpływy zdobyte łącznie
+
+Renown earned in total
+= Renoma zdobyta łącznie
+
+Lifestyle experience
+= Doświadczenie stylu życia
+
+Inborn traits
+= Cechy wrodzone
+
+Lifestyle traits
+= Cechy stylu życia
+
+Coping with stress
+= Radzenie sobie ze stresem
+
+Illnesses and wounds
+= Choroby i rany
+
+Combat training
+= Szkolenie bojowe
+
+Looks
+= Wygląd
+
+Other traits
+= Inne cechy
+
+Government power
+= Władza rządu
+
+War exhaustion
+= Wyczerpanie wojną
+
+Religious influence
+= Wpływy religijne
+
+Purity
+= Czystość
+
+Righteousness
+= Prawość
+
+Estate satisfaction
+= Zadowolenie stanów
+
+Consort
+= Współmałżonek
+
+Ruler and family
+= Władca i rodzina
+
+Societal values
+= Wartości społeczne
+
+Investment pool
+= Pula inwestycyjna
+
+Infamy
+= Niesława
+
+Economy
+= Gospodarka
+
+Political influence
+= Wpływy polityczne
+
+Military experience
+= Doświadczenie wojskowe
+
+Tyranny
+= Tyrania
+
+Aggressive expansion
+= Agresywna ekspansja
+
+Centralization
+= Centralizacja
+
+Martial level
+= Poziom wojskowości
+
+Martial progress
+= Postęp wojskowości
+
+Civic level
+= Poziom obywatelski
+
+Civic progress
+= Postęp obywatelski
+
+Oratory level
+= Poziom oratorstwa
+
+Oratory progress
+= Postęp oratorstwa
+
+Religious level
+= Poziom religijny
+
+Religious progress
+= Postęp religijny
+
+Zeal
+= Żarliwość
+
+Prominence
+= Prominencja
+
+Manpower and sailors count thousands: 0.3 is 300 men. Values the country doesn't have yet aren't in the save.
+= Siła ludzka i marynarze są liczeni w tysiącach: 0,3 to 300 ludzi. Wartości, których kraj jeszcze nie ma, nie ma też w zapisie.
+
+From 0 to 1: 0.5 is 50%.
+= Od 0 do 1: 0,5 to 50%.
+
+Abilities run from 0 to 100.
+= Zdolności mieszczą się w zakresie od 0 do 100.
+
+From −100 (fully the first of the two) to 100 (fully the second).
+= Od −100 (całkowicie pierwsza z dwóch) do 100 (całkowicie druga).
+
+Credit limit: {0}. A treasury below 0 is debt.
+= Limit kredytu: {0}. Skarbiec poniżej 0 oznacza dług.
+
+Researching: {0}
+= Badane: {0}
+
+No technology has progress in this save yet.
+= W tym zapisie żadna technologia nie ma jeszcze postępu.
+
+Innovation already put into each technology.
+= Innowacje już włożone w każdą technologię.
+
+Researched technologies: {0}
+= Zbadane technologie: {0}
+
+Manpower counts thousands. Stability runs from 0 to 100.
+= Siła ludzka jest liczona w tysiącach. Stabilność mieści się w zakresie od 0 do 100.
+# src/game_ui/isaac.rs, src/games.rs
+
+Game screen: Eden tokens, win streaks, deaths and the other counters, every achievement, seen collectible and challenge by name, and each character's completion marks, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again
+= Ekran gry: żetony Edena, serie zwycięstw, śmierci i pozostałe liczniki, wszystkie osiągnięcia, widziane przedmioty i wyzwania z nazwami oraz znaczniki ukończenia każdej postaci, dla Rebirth, Afterbirth, Afterbirth+ i Repentance. Suma kontrolna zapisu jest zapisywana ponownie
+
+# src/game_ui/isaac.rs
+
+Basement
+= Piwnica
+
+Complete every challenge
+= Ukończ wszystkie wyzwania
+
+Completion marks
+= Znaczniki ukończenia
+
+Fills the Collection page of the stats menu.
+= Wypełnia stronę kolekcji w menu statystyk.
+
+Get every completion mark
+= Zdobądź wszystkie znaczniki
+
+Gives every character every mark on hard, and Greedier for Greed mode. What the marks unlock is on the Achievements tab.
+= Daje każdej postaci wszystkie znaczniki na trudnym poziomie, a w trybie Greed – Greedier. To, co odblokowują, jest na karcie osiągnięć.
+
+Greedier
+= Greedier
+
+Mark every collectible as seen
+= Oznacz wszystkie przedmioty jako widziane
+
+Not done
+= Nieukończone
+
+The Binding of Isaac
+= The Binding of Isaac
+
+The Binding of Isaac: Rebirth
+= The Binding of Isaac: Rebirth
+
+Ticks every achievement in the save, so every character, item and floor they unlock is available.
+= Zaznacza wszystkie osiągnięcia w zapisie, więc odblokowywane przez nie postacie, przedmioty i piętra są dostępne.
+
+Ticks every challenge as done.
+= Zaznacza wszystkie wyzwania jako ukończone.
+
+Unlock every achievement
+= Odblokuj wszystkie osiągnięcia
+
+Mom's Heart kills
+= Pokonania Mom's Heart
+
+Pills eaten
+= Połknięte pigułki
+
+Arcades entered
+= Odwiedzone salony gier
+
+Blood donations
+= Oddania krwi
+
+Angel deals taken
+= Przyjęte dary anioła
+
+Devil deals taken
+= Przyjęte pakty z diabłem
+
+# src/game_ui/balatro.rs, src/game_ui/spire.rs
+
+Add a card
+= Dodaj kartę
+
+Add a card…
+= Dodaj kartę…
+
+Add a relic
+= Dodaj relikt
+
+Add a relic…
+= Dodaj relikt…
+
+All suits
+= Wszystkie kolory
+
+Card suit
+= Kolor karty
+
+Cards drawn each turn
+= Karty dobierane co turę
+
+Cards: {0}
+= Karty: {0}
+
+Choose…
+= Wybierz…
+
+Counter
+= Licznik
+
+Discard pile
+= Stos odrzuconych
+
+Draw pile
+= Stos dobierania
+
+In play
+= W grze
+
+Edition
+= Edycja
+
+Enhancement
+= Ulepszenie
+
+Seal
+= Pieczęć
+
+No edition
+= Bez edycji
+
+No seal
+= Bez pieczęci
+
+Set all {0} cards shown to
+= Ustaw wszystkie pokazane karty ({0}) na
+
+Sells for
+= Cena sprzedaży
+
+Stickers
+= Naklejki
+
+Eternal
+= Wieczny
+
+Perishable
+= Nietrwały
+
+Rental
+= Wynajęty
+
+Empty slot
+= Puste miejsce
+
+Energy each turn
+= Energia co turę
+
+Orb slots
+= Miejsca na kule
+
+Relics: {0}
+= Relikty: {0}
+
+Upgrade the whole deck
+= Ulepsz całą talię
+
+Upgrades every card that isn't upgraded yet. Curses and statuses stay as they are.
+= Ulepsza każdą nieulepszoną kartę. Klątwy i statusy zostają bez zmian.
+
+Every card is already upgraded.
+= Wszystkie karty są już ulepszone.
+
+Most cards take one upgrade. Searing Blow can be upgraded any number of times.
+= Większość kart można ulepszyć raz. Searing Blow można ulepszać dowolnie wiele razy.
+
+What a relic gives when you pick it up (max HP, gold, extra energy) isn't added with it. Set those yourself on the other tabs.
+= To, co relikt daje przy podniesieniu (maks. PŻ, złoto, dodatkowa energia), nie jest dodawane. Ustaw to na pozostałych kartach.
+
+The three keys unlock the Heart; Final act lets the run go on to Act 4.
+= Trzy klucze otwierają drogę do Serca; „Akt końcowy” pozwala przejść do aktu 4.
+
+Emerald key
+= Szmaragdowy klucz
+
+Ruby key
+= Rubinowy klucz
+
+Sapphire key
+= Szafirowy klucz
+
+Ascension mode
+= Tryb wzniesienia
+
+Final act
+= Akt końcowy
+
 # data/games (2025 and 2026 games)
 
 Game screen: credits, skill points, upgrade components and skills of every character
@@ -4920,9 +5577,6 @@ Basement key
 Basement key door open
 = Drzwi piwnicy otwarte
 
-Basements cleared
-= Oczyszczone piwnice
-
 Bash
 = Bash
 
@@ -5371,9 +6025,6 @@ Cave
 
 Cavern of the Metal Cap
 = Jaskinia Metalowej Czapki
-
-Caves cleared
-= Ukończone jaskinie
 
 Centaurian
 = Centauriański
@@ -6120,9 +6771,6 @@ Demon level
 
 Demon points
 = Punkty demona
-
-Depths cleared
-= Ukończone głębiny
 
 Derived values (max hit points, action points, carry weight…) are stored as their own numbers: changing S.P.E.C.I.A.L. doesn't change them.
 = Wartości pochodne (maks. punkty życia, punkty akcji, udźwig…) są przechowywane jako osobne liczby: zmiana S.P.E.C.I.A.L. ich nie zmienia.
@@ -7647,9 +8295,6 @@ How many of each item is in the stack, by the item's tag. The game may cut a sta
 How many of each item you own. The shop sells them one at a time; the save itself takes any number.
 = Ile każdego przedmiotu posiadasz. Sklep sprzedaje je pojedynczo; sam zapis przyjmuje dowolną liczbę.
 
-How many times the card was upgraded (0 = not upgraded; most cards take 1)
-= Ile razy karta została ulepszona (0 = nieulepszona; większość kart przyjmuje 1)
-
 Hub score
 = Wynik huba
 
@@ -8656,9 +9301,6 @@ Modifier
 
 Mods and DLC
 = Mody i DLC
-
-Mom kills
-= Zabójstwa Mom
 
 Monarch power
 = Moc monarchy
@@ -11650,9 +12292,6 @@ The save's summary lists no party.
 The size of each bar. Prayer Beads and Gourd Seeds raise them in the game.
 = Rozmiar każdego paska. Prayer Beads i Gourd Seeds zwiększają je w grze.
 
-The three keys unlock the Heart; Final act lets the run go on to Act 4. Ids must be the game's own (a wrong one can stop the run loading); removing a relic also drops its counter.
-= Trzy klucze odblokowują Serce; Ostatni akt pozwala kontynuować rozgrywkę do Aktu 4. Identyfikatory muszą pochodzić z gry (błędny może uniemożliwić wczytanie rozgrywki); usunięcie reliktu usuwa także jego licznik.
-
 The tier of each item in your loadout: 0, 1 or 2 for tiers I, II and III. A tier also has to be unlocked (next tab).
 = Poziom każdego przedmiotu w twoim wyposażeniu: 0, 1 lub 2 dla poziomów I, II i III. Poziom musi też być odblokowany (następna karta).
 
@@ -12099,9 +12738,6 @@ Item to add
 
 Up to 999 of each item.
 = Do 999 sztuk każdego przedmiotu.
-
-Upgrade count
-= Liczba ulepszeń
 
 Ups
 = Wzrosty
@@ -12568,9 +13204,6 @@ drgs.dat. Plain JSON; close the game before editing.
 e.g. Smithing
 = np. Smithing
 
-edition
-= edycja
-
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat. Zapis jest odszyfrowywany na czas edycji i szyfrowany ponownie przy zapisie. Gil sięga do 9 999 999, przedmioty i komponenty do 99. PŻ, siła i magia to własne wartości postaci, bez broni i akcesoriów.
 
@@ -12591,9 +13224,6 @@ max
 
 not met yet
 = jeszcze nie spełniono
-
-persistentgamedata1.dat (Rebirth), ab_ / abp_ (Afterbirth, Afterbirth+) or rep_ / rep+ (Repentance), in the Steam remote folder. Counters, achievements, collectibles seen and challenges; each unlock is 0 (locked) or 1 (unlocked), numbered as in the game's own lists. The checksum is written again on save.
-= persistentgamedata1.dat (Rebirth), ab_ / abp_ (Afterbirth, Afterbirth+) lub rep_ / rep+ (Repentance), w folderze remote Steam. Liczniki, osiągnięcia, zobaczone przedmioty kolekcjonerskie i wyzwania; każde odblokowanie ma wartość 0 (zablokowane) lub 1 (odblokowane), numerowane tak jak na listach samej gry. Suma kontrolna jest zapisywana ponownie przy zapisie.
 
 pg
 = pg
@@ -12628,9 +13258,6 @@ savegameN.sav in the Steam remote folder. Each of the four playable characters k
 savegameN.sav in the Steam remote folder. The save has no checksum; close the game first.
 = savegameN.sav w folderze remote Steam. Zapis nie ma sumy kontrolnej; najpierw zamknij grę.
 
-sells for
-= sprzedaje się za
-
 sr3save_NN.sr3s_pc. Cash is kept in cents; the save's checksum is rewritten.
 = sr3save_NN.sr3s_pc. Gotówka jest przechowywana w centach; suma kontrolna zapisu jest zapisywana ponownie.
 
@@ -12657,9 +13284,6 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game an
 
 {0} blueprints known
 = Znane schematy: {0}
-
-{0} cards in the deck (edit them in the Tree tab).
-= Karty w talii: {0} (edytuj je na karcie Drzewo).
 
 {0} codex entries
 = Wpisy kodeksu: {0}
@@ -19461,167 +20085,167 @@ In the sewer near the Corona Mountain entrance
 In the sewer near the Noki Bay entrance
 = W kanałach przy wejściu do Noki Bay
 
-Inside a <span style='color: #768457;'>X</span> on a building near the fruit dispenser
-= W <span style='color: #768457;'>X</span> na budynku przy dystrybutorze owoców
+Inside a X on a building near the fruit dispenser
+= W X na budynku przy dystrybutorze owoców
 
-Inside a <span style='color: #768457;'>X</span> on the Ricco Tower
-= W <span style='color: #768457;'>X</span> na Wieży Ricco
+Inside a X on the Ricco Tower
+= W X na Wieży Ricco
 
-Inside a <span style='color: red;'>M</span> above the entrance of the casino
-= W <span style='color: red;'>M</span> nad wejściem do kasyna
+Inside a M above the entrance of the casino
+= W M nad wejściem do kasyna
 
-Inside a <span style='color: red;'>M</span> above the warehouse at the entrance
-= W <span style='color: red;'>M</span> nad magazynem przy wejściu
+Inside a M above the warehouse at the entrance
+= W M nad magazynem przy wejściu
 
-Inside a <span style='color: red;'>M</span> behind a crate near the Shine Gate
-= W <span style='color: red;'>M</span> za skrzynią przy Bramie Słońca
+Inside a M behind a crate near the Shine Gate
+= W M za skrzynią przy Bramie Słońca
 
-Inside a <span style='color: red;'>M</span> behind a crate on a roof
-= W <span style='color: red;'>M</span> za skrzynią na dachu
+Inside a M behind a crate on a roof
+= W M za skrzynią na dachu
 
-Inside a <span style='color: red;'>M</span> behind the starting point
-= W <span style='color: red;'>M</span> za punktem startowym
+Inside a M behind the starting point
+= W M za punktem startowym
 
-Inside a <span style='color: red;'>M</span> in the air duct
-= W <span style='color: red;'>M</span> w szybie wentylacyjnym
+Inside a M in the air duct
+= W M w szybie wentylacyjnym
 
-Inside a <span style='color: red;'>M</span> near a movable wall
-= W <span style='color: red;'>M</span> przy ruchomej ścianie
+Inside a M near a movable wall
+= W M przy ruchomej ścianie
 
-Inside a <span style='color: red;'>M</span> near the water wall
-= W <span style='color: red;'>M</span> przy ścianie wody
+Inside a M near the water wall
+= W M przy ścianie wody
 
-Inside a <span style='color: red;'>M</span> on a blue platform
-= W <span style='color: red;'>M</span> na niebieskiej platformie
+Inside a M on a blue platform
+= W M na niebieskiej platformie
 
-Inside a <span style='color: red;'>M</span> on a building near the Pinna Park cannon
-= W <span style='color: red;'>M</span> na budynku przy armacie w Pinna Park
+Inside a M on a building near the Pinna Park cannon
+= W M na budynku przy armacie w Pinna Park
 
-Inside a <span style='color: red;'>M</span> on a ledge near the Sand Cabana
-= W <span style='color: red;'>M</span> na półce przy Sand Cabana
+Inside a M on a ledge near the Sand Cabana
+= W M na półce przy Sand Cabana
 
-Inside a <span style='color: red;'>M</span> on a ledge with palm trees
-= W <span style='color: red;'>M</span> na półce z palmami
+Inside a M on a ledge with palm trees
+= W M na półce z palmami
 
-Inside a <span style='color: red;'>M</span> on a roof near the fruit dispenser
-= W <span style='color: red;'>M</span> na dachu przy dystrybutorze owoców
+Inside a M on a roof near the fruit dispenser
+= W M na dachu przy dystrybutorze owoców
 
-Inside a <span style='color: red;'>M</span> on a wall below the village
-= W <span style='color: red;'>M</span> na ścianie pod wsią
+Inside a M on a wall below the village
+= W M na ścianie pod wsią
 
-Inside a <span style='color: red;'>M</span> on a wall near the giant tree
-= W <span style='color: red;'>M</span> na ścianie przy wielkim drzewie
+Inside a M on a wall near the giant tree
+= W M na ścianie przy wielkim drzewie
 
-Inside a <span style='color: red;'>M</span> on the beach near the pool
-= W <span style='color: red;'>M</span> na plaży przy basenie
+Inside a M on the beach near the pool
+= W M na plaży przy basenie
 
-Inside a <span style='color: red;'>M</span> on the ceiling below the village
-= W <span style='color: red;'>M</span> na suficie pod wsią
+Inside a M on the ceiling below the village
+= W M na suficie pod wsią
 
-Inside a <span style='color: red;'>M</span> on the floor near the Ricco Tower
-= W <span style='color: red;'>M</span> na ziemi przy Wieży Ricco
+Inside a M on the floor near the Ricco Tower
+= W M na ziemi przy Wieży Ricco
 
-Inside a <span style='color: red;'>M</span> on the floor near the golden mushroom
-= W <span style='color: red;'>M</span> na ziemi przy złotym grzybie
+Inside a M on the floor near the golden mushroom
+= W M na ziemi przy złotym grzybie
 
-Inside a <span style='color: red;'>M</span> on the floor of a ship
-= W <span style='color: red;'>M</span> na pokładzie statku
+Inside a M on the floor of a ship
+= W M na pokładzie statku
 
-Inside a <span style='color: red;'>M</span> on the floor of the wall near the wooden wheel
-= W <span style='color: red;'>M</span> na podłodze muru przy drewnianym kole
+Inside a M on the floor of the wall near the wooden wheel
+= W M na podłodze muru przy drewnianym kole
 
-Inside a <span style='color: red;'>M</span> on the side of a ship
-= W <span style='color: red;'>M</span> na burcie statku
+Inside a M on the side of a ship
+= W M na burcie statku
 
-Inside a <span style='color: red;'>M</span> on the third floor
-= W <span style='color: red;'>M</span> na trzecim piętrze
+Inside a M on the third floor
+= W M na trzecim piętrze
 
-Inside a <span style='color: red;'>M</span> on the towers building
-= W <span style='color: red;'>M</span> na budynku z wieżami
+Inside a M on the towers building
+= W M na budynku z wieżami
 
-Inside a <span style='color: red;'>M</span> on the wall near the wooden wheel
-= W <span style='color: red;'>M</span> na ścianie przy drewnianym kole
+Inside a M on the wall near the wooden wheel
+= W M na ścianie przy drewnianym kole
 
-Inside a <span style='color: red;'>M</span> on the wall of a building near the fruit dispenser
-= W <span style='color: red;'>M</span> na ścianie budynku przy dystrybutorze owoców
+Inside a M on the wall of a building near the fruit dispenser
+= W M na ścianie budynku przy dystrybutorze owoców
 
-Inside a <span style='color: red;'>M</span> on the wall with the orange arch
-= W <span style='color: red;'>M</span> na ścianie z pomarańczowym łukiem
+Inside a M on the wall with the orange arch
+= W M na ścianie z pomarańczowym łukiem
 
-Inside a <span style='color: red;'>M</span> on the warehouse at the entrance
-= W <span style='color: red;'>M</span> na magazynie przy wejściu
+Inside a M on the warehouse at the entrance
+= W M na magazynie przy wejściu
 
-Inside a <span style='color: red;'>M</span> on the windmill
-= W <span style='color: red;'>M</span> na wiatraku
+Inside a M on the windmill
+= W M na wiatraku
 
-Inside a <span style='color: red;'>M</span> to the right of the hotel
-= W <span style='color: red;'>M</span> na prawo od hotelu
+Inside a M to the right of the hotel
+= W M na prawo od hotelu
 
-Inside a <span style='color: red;'>X</span> on a wall near the boathouse
-= W <span style='color: red;'>X</span> na ścianie przy przystani
+Inside a X on a wall near the boathouse
+= W X na ścianie przy przystani
 
-Inside a <span style='color: red;'>X</span> on the Bianco Hills statue
-= W <span style='color: red;'>X</span> na posągu Bianco Hills
+Inside a X on the Bianco Hills statue
+= W X na posągu Bianco Hills
 
-Inside a <span style='color: red;'>X</span> on the mouth of the Pianta tree
-= W <span style='color: red;'>X</span> w pysku drzewa Pianta
+Inside a X on the mouth of the Pianta tree
+= W X w pysku drzewa Pianta
 
-Inside a <span style='color: red;'>X</span> on the second floor
-= W <span style='color: red;'>X</span> na drugim piętrze
+Inside a X on the second floor
+= W X na drugim piętrze
 
-Inside a <span style='color: red;'>X</span> on the third floor
-= W <span style='color: red;'>X</span> na trzecim piętrze
+Inside a X on the third floor
+= W X na trzecim piętrze
 
-Inside a <span style='color: red;'>X</span> on the wall in the small alcove
-= W <span style='color: red;'>X</span> na ścianie w małej wnęce
+Inside a X on the wall in the small alcove
+= W X na ścianie w małej wnęce
 
-Inside a <span style='color: red;'>X</span> on the wall near the pool
-= W <span style='color: red;'>X</span> na ścianie przy basenie
+Inside a X on the wall near the pool
+= W X na ścianie przy basenie
 
-Inside a <span style='color: red;'>X</span> on the wall other side of the small alcove
-= W <span style='color: red;'>X</span> na ścianie po drugiej stronie małej wnęki
+Inside a X on the wall other side of the small alcove
+= W X na ścianie po drugiej stronie małej wnęki
 
-Inside a <span style='color: red;'>△</span> at the Ferris wheel
-= W <span style='color: red;'>△</span> przy diabelskim kole
+Inside a △ at the Ferris wheel
+= W △ przy diabelskim kole
 
-Inside a <span style='color: red;'>△</span> on a wall near a swing
-= W <span style='color: red;'>△</span> na ścianie przy huśtawce
+Inside a △ on a wall near a swing
+= W △ na ścianie przy huśtawce
 
-Inside a <span style='color: red;'>△</span> on a wall near the hot spring
-= W <span style='color: red;'>△</span> na ścianie przy gorącym źródle
+Inside a △ on a wall near the hot spring
+= W △ na ścianie przy gorącym źródle
 
-Inside a <span style='color: red;'>△</span> on the first floor
-= W <span style='color: red;'>△</span> na pierwszym piętrze
+Inside a △ on the first floor
+= W △ na pierwszym piętrze
 
-Inside a <span style='color: red;'>△</span> on the ledge with a banana
-= W <span style='color: red;'>△</span> na półce z bananem
+Inside a △ on the ledge with a banana
+= W △ na półce z bananem
 
-Inside a <span style='color: red;'>△</span> on the left side of the beach
-= W <span style='color: red;'>△</span> po lewej stronie plaży
+Inside a △ on the left side of the beach
+= W △ po lewej stronie plaży
 
-Inside a <span style='color: red;'>△</span> on the right side of the beach
-= W <span style='color: red;'>△</span> po prawej stronie plaży
+Inside a △ on the right side of the beach
+= W △ po prawej stronie plaży
 
-Inside a <span style='color: red;'>△</span> on the second floor
-= W <span style='color: red;'>△</span> na drugim piętrze
+Inside a △ on the second floor
+= W △ na drugim piętrze
 
-Inside a <span style='color: red;'>◯</span> near the mudboat rental
-= W <span style='color: red;'>◯</span> przy wypożyczalni łodzi błotnych
+Inside a ◯ near the mudboat rental
+= W ◯ przy wypożyczalni łodzi błotnych
 
-Inside a <span style='color: red;'>◯</span> near the starting point
-= W <span style='color: red;'>◯</span> przy punkcie startowym
+Inside a ◯ near the starting point
+= W ◯ przy punkcie startowym
 
-Inside a <span style='color: red;'>◯</span> on the floor of the Ferris wheel axe
-= W <span style='color: red;'>◯</span> na podłodze osi diabelskiego koła
+Inside a ◯ on the floor of the Ferris wheel axe
+= W ◯ na podłodze osi diabelskiego koła
 
-Inside a <span style='color: red;'>◯</span> on the house with the balcony
-= W <span style='color: red;'>◯</span> na domu z balkonem
+Inside a ◯ on the house with the balcony
+= W ◯ na domu z balkonem
 
-Inside a <span style='color: red;'>◯</span> on the side of the Ferris wheel axe
-= W <span style='color: red;'>◯</span> z boku osi diabelskiego młyna
+Inside a ◯ on the side of the Ferris wheel axe
+= W ◯ z boku osi diabelskiego młyna
 
-Inside a <span style='color: red;'>◯</span> on the towers building
-= W <span style='color: red;'>◯</span> na budynku z wieżami
+Inside a ◯ on the towers building
+= W ◯ na budynku z wieżami
 
 Inside a basket near the entrance
 = W koszu przy wejściu
@@ -27472,12 +28096,6 @@ BALDUR.gam (BALDUR.SAV holds the areas)
 BISLPSP02124GRA-S00 (one file per save, in a numbered folder)
 = BISLPSP02124GRA-S00 (jeden plik na zapis, w ponumerowanym folderze)
 
-Binary saves (the game's default, and ironman) are edited in place and stay binary, with names read from the save's own string table. Debug-mode text saves open too
-= Zapisy binarne (domyślne w grze oraz ironman) są edytowane w miejscu i pozostają binarne, a nazwy są odczytywane z tablicy napisów samego zapisu. Zapisy tekstowe z trybu debugowania również się otwierają
-
-Binary saves (the game's default, and ironman) are edited in place and stay binary; the game doesn't publish its field names, so most fields show as numbers unless you add a token file. Debug-mode text saves open with every name
-= Zapisy binarne (domyślne w grze, oraz ironman) są edytowane w miejscu i pozostają binarne; gra nie publikuje nazw swoich pól, więc większość pól pokazuje się jako liczby, chyba że dodasz plik tokenów. Zapisy tekstowe z trybu debugowania otwierają się ze wszystkimi nazwami
-
 Campaign<n>\\<slot>\\save.CSF (the player), <level>.level (each area)
 = Campaign<n>\<slot>\save.CSF (gracz), <level>.level (każdy obszar)
 
@@ -27630,9 +28248,6 @@ Game screen: Clams, each friend's level, heart and juice in Headspace and Farawa
 
 Game screen: DNA fragments, the pilot's records and every perk with its level and lock, from CurrentPlayerSave.sav (the unlocked perks and blueprints stay in the Tree). Checked on a public save
 = Ekran gry: fragmenty DNA, rekordy pilota i każdy perk z poziomem i blokadą, z CurrentPlayerSave.sav (odblokowane perki i plany pozostają w Drzewie). Sprawdzono na publicznym zapisie
-
-Game screen: Eden tokens, win streaks, deaths and the other counters, and every achievement, seen collectible and challenge as an unlock flag, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again. Checked on public saves of all four versions
-= Ekran gry: żetony Eden, serie zwycięstw, zgony i inne liczniki oraz każde osiągnięcie, zobaczony przedmiot kolekcjonerski i wyzwanie jako flaga odblokowania, dla Rebirth, Afterbirth, Afterbirth+ i Repentance. Suma kontrolna zapisu jest zapisywana ponownie. Sprawdzono na publicznych zapisach wszystkich czterech wersji
 
 Game screen: Ergo, level, humanity, the six stats, and every item's count. Checked on a public save
 = Ekran gry: Ergo, poziom, człowieczeństwo, sześć statystyk i liczba każdego przedmiotu. Sprawdzono na publicznym zapisie
@@ -28798,9 +29413,6 @@ The save's SHA-1 checksum and zlib packing are handled, so the unpacked data can
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = Rozpakowane do Wyszukiwania wartości (znajdź znaną liczbę, a potem ją zmień); pakowane ponownie przy zapisie
 
-Unpacked for Value search and packed again on save (the header, chunk layout and footer are kept). Players' gold and influence are on the Tree for the game versions that keep them in the known place. Checked on public sample saves for unpack and repack
-= Rozpakowane do Wyszukiwania wartości i pakowane ponownie przy zapisie (nagłówek, układ fragmentów i stopka są zachowywane). Złoto i wpływy graczy są w Drzewie dla wersji gry, które przechowują je w znanym miejscu. Rozpakowywanie i pakowanie sprawdzono na publicznych przykładowych zapisach
-
 Unpacked for Value search: the RC4 encryption and zlib chunks are removed and put back, with the save's MD5 written again
 = Rozpakowane do wyszukiwania wartości: szyfrowanie RC4 i fragmenty zlib są usuwane i przywracane, a MD5 zapisu jest obliczane ponownie
 
@@ -29710,9 +30322,6 @@ Close the game first (and turn off Steam cloud saves).
 
 Close the game first.
 = Najpierw zamknij grę.
-
-Close the game first. Achievements, items seen and challenges are 0 (locked) or 1 (unlocked), numbered as in the game's own lists; the checksum is written again on save.
-= Najpierw zamknij grę. Osiągnięcia, zobaczone przedmioty i wyzwania mają wartość 0 (zablokowane) lub 1 (odblokowane), numerowane jak na listach gry; suma kontrolna jest zapisywana ponownie przy zapisie.
 
 Close the game first. Cash is in cents (500000 is $5,000). The level is stored counting from 0, so 49 is the top level. Changing the level alone doesn't change the respect the game thinks you have earned, so set total respect with it. The save's checksum is rewritten.
 = Najpierw zamknij grę. Gotówka jest w centach (500000 to 5 000 $). Poziom jest przechowywany od 0, więc 49 to najwyższy poziom. Sama zmiana poziomu nie zmienia szacunku, który według gry zdobyłeś, więc ustaw razem z nim łączny szacunek. Suma kontrolna zapisu jest przepisywana.
@@ -38064,6 +38673,27 @@ Game screen: money, renown and the count of every item by name in the inventory'
 
 # src/game_ui/stellaris.rs
 
+This empire has no research in the save.
+= To imperium nie ma badań w zapisie.
+
+Physics
+= Fizyka
+
+Society
+= Społeczeństwo
+
+Engineering
+= Inżynieria
+
+Nothing being researched
+= Brak trwających badań
+
+Stored points
+= Zgromadzone punkty
+
+A technology is finished when its progress reaches its cost. Stored points speed up research until they run out.
+= Technologia jest gotowa, gdy postęp osiągnie jej koszt. Zgromadzone punkty przyspieszają badania, dopóki się nie skończą.
+
 A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems.
 = Kolonia może zmieniać klasę tylko między klasami nadającymi się do zamieszkania; gwiazdy, habitaty, pierścieniowe światy i inne zbudowane lub specjalne ciała zachowują swoją. Gra sama przelicza zdatność do zamieszkania, dystrykty i miejsca pracy. Zmiana złoża zamienia je na inny rodzaj, który już jest w galaktyce. Hipertrasa jest dodawana lub przecinana na obu końcach; nowa ma długość równą odległości między układami.
 
@@ -38836,9 +39466,6 @@ Baldur's Gate 3 save: the party summary is shown read-only.
 
 Larian save package: its game data is unpacked here and packed again, with the package checksum, when you save.
 = Pakiet zapisu Larian: jego dane gry są tu rozpakowane i pakowane z powrotem, z sumą kontrolną pakietu, przy zapisie.
-
-Civilization VII save: unpacked for you and packed again on save. Where the save keeps its players' gold and influence in a known place they are on the Tree; any other number can be found with Value search.
-= Zapis Civilization VII: rozpakowany za ciebie i pakowany z powrotem przy zapisie. Gdzie zapis trzyma złoto i wpływy graczy w znanym miejscu, są one w Drzewie; każdą inną liczbę znajdziesz wyszukiwaniem wartości.
 
 Unreal save with a length in front: unpacked for you and packed again on save.
 = Zapis Unreal z długością na początku: rozpakowany za ciebie i pakowany z powrotem przy zapisie.
@@ -42066,9 +42693,41 @@ These are the game's own variable names; values inside characters or other objec
 
 # RPG Maker and Ren'Py
 
-Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
-= Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, zaszyfrowane) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
-
 Ren'Py persistent data
 = Wspólne dane Ren'Py
 
+# RPG Maker and Ren'Py
+
+Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · GameMaker · KiriKiri · WOLF RPG Editor · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+= Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, zaszyfrowane) · GameMaker · KiriKiri · WOLF RPG Editor · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+
+# src/game_ui/story.rs
+
+at the passage {0}
+= fragment: {0}
+
+in the script {0}
+= skrypt: {0}
+
+# src/games.rs
+
+<game>-<date>.save, exported from the game's Saves menu
+= <game>-<date>.save, wyeksportowany z menu zapisów w grze
+
+Game screen: the story's variables (numbers, on/off flags and texts) and what the game's own parts keep, with a filter; the file every save shares also unlocks the gallery and the endings
+= Ekran gry: zmienne opowieści (liczby, przełączniki i teksty) oraz dane własnych części gry, z filtrem; plik wspólny dla wszystkich zapisów odblokowuje też galerię i zakończenia
+
+Game screen: the story's variables as they are at the moment you saved (numbers, on/off flags, texts and lists), with money and the like up front and a filter. Works on saves exported to disk from the game's own menu
+= Ekran gry: zmienne opowieści z chwili zapisu (liczby, przełączniki, teksty i listy), z pieniędzmi i podobnymi na wierzchu oraz filtrem. Dla zapisów wyeksportowanych na dysk z menu gry
+
+Game screen: the story's variables in every save slot (numbers, on/off flags, texts and lists), and the variables all slots share, with a button for the gallery and the endings
+= Ekran gry: zmienne opowieści w każdym slocie zapisu (liczby, przełączniki, teksty i listy) oraz zmienne wspólne dla wszystkich slotów, z przyciskiem galerii i zakończeń
+
+the game's own folder
+= folder samej gry
+
+Naninovel
+= Naninovel
+
+Twine
+= Twine

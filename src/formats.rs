@@ -111,6 +111,8 @@ pub enum Layer {
     NulPadded(usize),
     /// UTF-16 text (converted to UTF-8 for editing), with or without a byte-order mark.
     Utf16 { big_endian: bool, bom: bool },
+    /// Text in an older code page (its name, such as `Shift_JIS`).
+    CodePage(&'static str),
     /// gzip stream (magic 1F 8B).
     Gzip,
     /// Raw zlib stream.
@@ -164,6 +166,8 @@ pub enum Layer {
     RpgMzZlib,
     /// JavaScript `escape()` encoding (TyranoScript / TyranoBuilder `.sav`).
     JsEscape,
+    /// JavaScript `encodeURIComponent()` encoding (newer TyranoScript `.sav`).
+    UriEscape,
     /// Every byte XORed with a single key (simple obfuscation).
     Xor(u8),
     /// XOR with a repeating text key some games are known to use (Slay the Spire: "key").
@@ -270,6 +274,10 @@ pub enum Layer {
     HogwartsDb { head: Arc<Vec<u8>>, size_at: usize, count_at: usize, tail: Arc<Vec<u8>>, block: u64 },
     /// Easy Save 3 (Unity) AES-128-CBC encryption.
     Es3 { password: String, iv: Vec<u8> },
+    /// KiriKiri's scrambled or packed text, and a picture in front of it.
+    KiriKiri { wrap: fmt::kirikiri::Wrap, original: Arc<Vec<u8>> },
+    /// Godot `FileAccess.open_compressed`, and packed resources.
+    GodotPack { info: fmt::godot_pack::Info, original: Arc<Vec<u8>> },
     /// Godot `FileAccess.open_encrypted_with_pass`.
     GodotEnc(fmt::crypto::GodotEnc),
     /// Terraria player (`.plr`) encryption.
@@ -414,7 +422,7 @@ pub enum Layer {
     /// Civilization V `.Civ5Save`: an uncompressed header, then the game as one zlib stream
     /// cut into chunks of up to 64 KiB, each after its u32 length (`chunked`; very old saves
     /// may hold one plain stream), then (older builds) a trailer kept as it is.
-    Civ5 { header: Arc<Vec<u8>>, chunked: bool, trailer: Arc<Vec<u8>> },
+    Civ5 { chunked: bool, trailer: Arc<Vec<u8>> },
     /// CD Projekt RED's chunked saves (Cyberpunk 2077 `sav.dat`, The Witcher 3 `.sav`): a
     /// header with an `FZLC` table of LZ4 chunks, then a footer.
     /// `tagged`: each chunk starts "4ZLX" and its unpacked size (Cyberpunk).
@@ -482,6 +490,7 @@ impl Layer {
             Layer::JsonByPath { .. } => "JSON lines (one object per node path)".into(),
             Layer::Base64Values { .. } => "One base64 value per line".into(),
             Layer::NulPadded(_) => "JSON followed by a NUL byte".into(),
+            Layer::CodePage(name) => format!("{name} text"),
             Layer::Utf16 { big_endian, bom } => {
                 format!("UTF-16 {}{}", if *big_endian { "BE" } else { "LE" }, if *bom { "" } else { " (no BOM)" })
             }
@@ -516,7 +525,7 @@ impl Layer {
             Layer::Base64Lines { .. } => "Base64 (wrapped lines)".into(),
             Layer::LzString => "LZString".into(),
             Layer::RpgMzZlib => "zlib-as-text (RPG Maker MZ)".into(),
-            Layer::JsEscape => "URL-escaped (TyranoScript)".into(),
+            Layer::JsEscape | Layer::UriEscape => "URL-escaped (TyranoScript)".into(),
             Layer::Xor(k) => format!("XOR 0x{k:02X}"),
             Layer::XorKey(k) => match KNOWN_XOR_KEYS.iter().find(|(_, key)| key.as_bytes() == k.as_bytes()) {
                 Some((game, _)) if !game.is_empty() => format!("XOR with {game}'s key"),
@@ -567,6 +576,8 @@ impl Layer {
             Layer::HogwartsDb { block: 0, .. } => "Hogwarts Legacy save (database)".into(),
             Layer::HogwartsDb { .. } => "Hogwarts Legacy save (database, compressed)".into(),
             Layer::Es3 { .. } => "Easy Save 3 encryption".into(),
+            Layer::KiriKiri { .. } => "KiriKiri text".into(),
+            Layer::GodotPack { .. } => "Godot compression".into(),
             Layer::GodotEnc(_) => "Godot encryption".into(),
             Layer::Terraria => "Terraria player encryption".into(),
             Layer::Supergiant { .. } => "Supergiant save (checksum + LZ4)".into(),
@@ -706,10 +717,11 @@ pub fn same_layers(a: &[Layer], b: &[Layer]) -> bool {
 }
 
 /// Does the file read back (`check`) hold what was edited (`edited`)? Usually the same data;
-/// after an edit that changes the layout (adding items), the same values wherever both have them.
+/// after an edit that changes the layout (adding items), the same values wherever both have them;
+/// and after a count is set to 0, everything but the entry that is now empty.
 pub fn verified(check: &Content, edited: &Content) -> bool {
     same_data(check, edited)
-        || matches!((check, edited), (Content::Tree(c), Content::Tree(e)) if e.reshaped() && e.agrees_with(c))
+        || matches!((check, edited), (Content::Tree(c), Content::Tree(e)) if e.reshaped() && e.agrees_with(c) || e.emptied_in(c))
 }
 
 /// Do two decoded contents carry the same data? Used to verify a save before writing it.
@@ -827,14 +839,14 @@ fn decode_here(raw: &[u8], opts: &Options) -> Decoded {
         Some(Layer::Dqb2 { .. }) => fmt::dqb2::parse(&data).ok(),
         // Europa Universalis IV and Crusader Kings II keep the date and the player beside
         // the game state, in the archive's `meta` entry.
-        Some(Layer::ZipEntry { archive, name }) if name == "gamestate" && fmt::pdxbin::looks(&data) => {
+        Some(Layer::ZipEntry { archive, name }) if name == "gamestate" && (data.starts_with(b"EU4txt") || fmt::pdxbin::looks(&data)) => {
             let mut meta = Vec::new();
             if let Ok(mut zip) = zip::ZipArchive::new(Cursor::new(archive.as_slice())) {
                 if let Ok(mut f) = zip.by_name("meta") {
                     let _ = f.read_to_end(&mut meta);
                 }
             }
-            fmt::pdxbin::parse_with_meta(&data, &meta).ok()
+            if data.starts_with(b"EU4txt") { fmt::pdx::parse_with_meta(&data, &meta).ok() } else { fmt::pdxbin::parse_with_meta(&data, &meta).ok() }
         }
         _ => None,
     } };
@@ -849,7 +861,16 @@ fn decode_here(raw: &[u8], opts: &Options) -> Decoded {
     crate::progress::stage(crate::progress::Stage::Values);
     let content = match cyberpunk {
         Some(doc) => Content::Tree(Box::new(doc)),
-        None => classify(data, opts, json_seen),
+        None => match classify(data, opts, json_seen) {
+            Content::Binary(b) => match code_page_text(&b, &opts.ext) {
+                Some((layer, c)) => {
+                    layers.push(layer);
+                    c
+                }
+                None => Content::Binary(b),
+            },
+            c => c,
+        },
     };
     // A checksum kept fixed shows as zeros: it is filled in when the file is saved.
     let content = match (opts.sum, content) {
@@ -1021,11 +1042,7 @@ fn pdx_sav_doc(data: &[u8], original: &[u8], opts: &Options) -> Option<TreeDoc> 
     let h = fmt::pdxbin::SavHeader::read(original)?;
     let game = Game::from_ext(&opts.ext);
     if !h.binary() {
-        let mut doc = fmt::pdx::parse(data).ok()?;
-        if game == Game::Ck3 {
-            doc.kind_name = "Crusader Kings III save".into();
-        }
-        return Some(doc);
+        return fmt::pdx::parse(data).ok();
     }
     let mut lookup = vec![];
     if let Ok(mut zip) = zip::ZipArchive::new(Cursor::new(original)) {
@@ -1105,6 +1122,17 @@ fn pdx_sav_wrap(original: &[u8], zip_at: usize, data: &[u8]) -> Result<Vec<u8>, 
             prefix.truncate(h.len);
             prefix[15..23].copy_from_slice(format!("{n:08x}").as_bytes());
             prefix.extend_from_slice(&data[..n]);
+        }
+    }
+    if !h.binary() && !inline.is_empty() && !data.starts_with(inline) {
+        // Text: the copy is the `meta_data={ … }` block the game state starts with.
+        if let (Some(old), Some(new)) = (fmt::pdx::first_block(inline), fmt::pdx::first_block(data)) {
+            if inline[old..].iter().all(u8::is_ascii_whitespace) && data[..new].starts_with(b"meta_data") {
+                let text = [&data[..new], &inline[old..]].concat();
+                prefix.truncate(h.len);
+                prefix[15..23].copy_from_slice(format!("{:08x}", text.len()).as_bytes());
+                prefix.extend(text);
+            }
         }
     }
     let mut meta_entry = None;
@@ -1190,6 +1218,15 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::JsonByPath { ends_with_newline } => json_by_path_close(&data, *ends_with_newline)?,
         Layer::Base64Values { crlf } => base64_values_close(&data, *crlf)?,
         Layer::NulPadded(n) => [data, vec![0u8; *n]].concat(),
+        Layer::CodePage(name) => {
+            let text = std::str::from_utf8(&data).map_err(|e| e.to_string())?;
+            let page = encoding_rs::Encoding::for_label(name.as_bytes()).ok_or("unknown code page")?;
+            let (out, _, bad) = page.encode(text);
+            if bad {
+                return Err(format!("This game keeps its text in {name}, which doesn't have all of these letters"));
+            }
+            out.into_owned()
+        }
         Layer::Utf16 { big_endian, bom } => {
             let s = String::from_utf8(data).map_err(|_| "UTF-16 layer needs text".to_string())?;
             let mut out = match (bom, big_endian) {
@@ -1274,6 +1311,10 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
             // RPG Maker MZ uses pako.deflate(level 1, to:"string") and writes that string as UTF-8.
             let zipped = compress(ZlibEncoder::new(Vec::new(), Compression::new(1)), &data)?.finish().map_err(io)?;
             zipped.iter().map(|&b| b as char).collect::<String>().into_bytes()
+        }
+        Layer::UriEscape => {
+            let s = String::from_utf8(data).map_err(|_| "escaped layer needs text".to_string())?;
+            uri_escape(&s).into_bytes()
         }
         Layer::JsEscape => {
             let s = String::from_utf8(data).map_err(|_| "escaped layer needs text".to_string())?;
@@ -1413,6 +1454,15 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
             out
         }
         Layer::Es3 { password, iv } => fmt::crypto::es3_encrypt(&data, password, iv)?,
+        // Packed again only when something changed: another packer gives other bytes.
+        Layer::KiriKiri { wrap, original } => match fmt::kirikiri::unwrap(original) {
+            Some((_, same)) if same == data => original.to_vec(),
+            _ => fmt::kirikiri::wrap(&data, wrap)?,
+        },
+        Layer::GodotPack { info, original } => match fmt::godot_pack::unpack(original) {
+            Some((_, same)) if same == data => original.to_vec(),
+            _ => fmt::godot_pack::pack(&data, info)?,
+        },
         Layer::GodotEnc(info) => fmt::crypto::godot_encrypt(&data, info)?,
         Layer::Terraria => fmt::crypto::terraria_encrypt(&data),
         Layer::Supergiant { header } => fmt::luabins::close(header, &data),
@@ -1650,12 +1700,14 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
             out.extend(body);
             out
         }
-        Layer::Civ5 { header, chunked, trailer } => {
+        Layer::Civ5 { chunked, trailer } => {
             // Written the way the game does: everything, then a sync flush and no final block,
             // cut into 64 KiB chunks.
-            let mut out = header.as_ref().clone();
+            // The header is edited with the game data and may have changed.
+            let (start, data) = fmt::civ5::split(&data).ok_or("the start of the unpacked data was changed, so it can't be packed again")?;
+            let mut out = start.to_vec();
             let mut e = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::new(6));
-            e.write_all(&data).map_err(|e| e.to_string())?;
+            e.write_all(data).map_err(|e| e.to_string())?;
             e.flush().map_err(|e| e.to_string())?;
             if *chunked {
                 for c in e.get_ref().chunks(CIV5_CHUNK) {
@@ -1874,7 +1926,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if data.starts_with(b"CIV7") {
         if let Some((info, un)) = fmt::civ7::open(data) {
-            ctx.hint = Some(tx("Civilization VII save: unpacked for you and packed again on save. Where the save keeps its players' gold and influence in a known place they are on the Tree; any other number can be found with Value search.").into());
+            ctx.hint = Some(tx("Civilization VII save: unpacked for you and packed again on save. Each civilization's gold and influence are on the game screen; any other number can be found with Value search.").into());
             return Some((Layer::Civ7 { info }, un));
         }
     }
@@ -2258,6 +2310,12 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         if let Ok(v) = zstd::decode_all(data) {
             return Some((Layer::Zstd, v));
         }
+    }
+    if let Some((wrap, v)) = fmt::kirikiri::unwrap(data) {
+        return Some((Layer::KiriKiri { wrap, original: Arc::new(data.to_vec()) }, v));
+    }
+    if let Some((info, v)) = fmt::godot_pack::unpack(data) {
+        return Some((Layer::GodotPack { info, original: Arc::new(data.to_vec()) }, v));
     }
     if data.starts_with(b"\xff\x06\x00\x00sNaPpY") {
         let mut v = Vec::new();
@@ -2656,6 +2714,13 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         return Some(r);
     }
     if trimmed.contains('%') && !trimmed.contains(char::is_whitespace) {
+        // Letters outside ASCII written as UTF-8 also read as `escape()`'s own, but wrongly.
+        if let Some(plain) = uri_unescape(trimmed) {
+            let other = !plain.is_ascii() || js_escape(&plain) != trimmed;
+            if other && parse_json(plain.trim()).is_some() && uri_escape(&plain) == trimmed {
+                return Some((Layer::UriEscape, plain.into_bytes()));
+            }
+        }
         if let Some(plain) = js_unescape(trimmed) {
             if parse_json(plain.trim()).is_some() && js_escape(&plain) == trimmed {
                 return Some((Layer::JsEscape, plain.into_bytes()));
@@ -2929,8 +2994,8 @@ fn peel_civ5(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
     });
     if let Some((at, plain, end)) = chunked {
         civ5_hint(data, at, ctx);
-        let layer = Layer::Civ5 { header: Arc::new(data[..at].to_vec()), chunked: true, trailer: Arc::new(data[end..].to_vec()) };
-        return Some((layer, plain));
+        let layer = Layer::Civ5 { chunked: true, trailer: Arc::new(data[end..].to_vec()) };
+        return Some((layer, fmt::civ5::join(&data[..at], &plain)));
     }
     // Otherwise the first zlib stream that unpacks completely and runs to the end of the file.
     let (at, plain) = (0..data.len().min(1 << 20).saturating_sub(2)).find_map(|i| {
@@ -2949,7 +3014,7 @@ fn peel_civ5(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
         (plain.len() > 1024 && i + d.total_in() as usize == data.len()).then_some((i, plain))
     })?;
     civ5_hint(data, at, ctx);
-    Some((Layer::Civ5 { header: Arc::new(data[..at].to_vec()), chunked: false, trailer: Arc::new(vec![]) }, plain))
+    Some((Layer::Civ5 { chunked: false, trailer: Arc::new(vec![]) }, fmt::civ5::join(&data[..at], &plain)))
 }
 
 /// What the save's header says about the game, as the hint above the data.
@@ -3452,6 +3517,26 @@ fn js_escape(s: &str) -> String {
     out
 }
 
+/// JavaScript `encodeURIComponent()`.
+fn uri_escape(s: &str) -> String {
+    s.bytes().map(|b| if b.is_ascii_alphanumeric() || b"-_.!~*'()".contains(&b) { char::from(b).to_string() } else { format!("%{b:02X}") }).collect()
+}
+
+/// JavaScript `decodeURIComponent()`.
+fn uri_unescape(s: &str) -> Option<String> {
+    let b = s.as_bytes();
+    let (mut out, mut i) = (Vec::with_capacity(b.len()), 0);
+    while i < b.len() {
+        let code = (b[i] == b'%').then(|| u8::from_str_radix(s.get(i + 1..i + 3)?, 16).ok());
+        out.push(match code {
+            Some(c) => c?,
+            None => b[i],
+        });
+        i += if code.is_some() { 3 } else { 1 };
+    }
+    String::from_utf8(out).ok()
+}
+
 /// JavaScript `unescape()`.
 fn js_unescape(s: &str) -> Option<String> {
     let b = s.as_bytes();
@@ -3475,6 +3560,26 @@ fn js_unescape(s: &str) -> Option<String> {
 }
 
 /// `json`: what the data reads as when taken as JSON, when that is already known.
+/// Structured text in the code page of the PC it was made on: JSON, INI, XML and the like that
+/// open once they are read as what they are.
+fn code_page_text(data: &[u8], ext: &str) -> Option<(Layer, Content)> {
+    let text_only = |b: &u8| *b >= 0x20 && *b != 0x7F || matches!(b, b'\t' | b'\n' | b'\r' | 0x0C);
+    if data.len() > 32 << 20 || !data.iter().all(text_only) || std::str::from_utf8(data).is_ok() {
+        return None;
+    }
+    let page = fmt::lcf::code_page(data);
+    let text = page.decode_without_bom_handling_and_without_replacement(data)?;
+    // A file with letters written in a way the page itself wouldn't write can't be given back.
+    if page.encode(&text).0 != data {
+        return None;
+    }
+    let content = match parse_json(text.trim()) {
+        Some(value) => Content::Json { value: value.into(), layout: Layout::Like((*text).into()) },
+        None => Content::Tree(Box::new(fmt::parse_text(&text, ext)?)),
+    };
+    Some((Layer::CodePage(page.name()), content))
+}
+
 fn classify(data: Vec<u8>, opts: &Options, json: Option<Option<Value>>) -> Content {
     if pickle::looks_like_pickle(&data) {
         if let Ok(doc) = pickle::parse(&data) {
@@ -3505,6 +3610,9 @@ fn classify(data: Vec<u8>, opts: &Options, json: Option<Option<Value>>) -> Conte
                 Content::Tree(Box::new(doc))
             } else if is_printable(&text) && !crate::progress::was_too_big(text.len()) {
                 Content::Text(text)
+            } else if let Some(doc) = fmt::parse_binary_late(text.as_bytes()) {
+                // Small numbers and plain letters are valid text even in a binary file.
+                Content::Tree(Box::new(doc))
             } else {
                 Content::Binary(text.into_bytes())
             }
@@ -3767,6 +3875,28 @@ mod tests {
         let opts = Options::for_path(std::path::Path::new("tests/fixtures/ffr_GameSaveData0.sav"));
         let d = decode_with(&raw, &opts);
         assert_eq!(encode(&d.layers, &d.content).unwrap(), raw, "{:?}", d.layers);
+    }
+
+    #[test]
+    fn text_in_an_older_code_page_opens_by_name() {
+        let ini = "[Player]\r\nName=NAME\r\nGold=120\r\nLevel=3\r\nMap=2\r\n";
+        for (page, name) in [("Shift_JIS", "\u{52C7}\u{8005}\u{30E6}\u{30A6}"), ("GBK", "\u{5C0F}\u{660E}\u{5F20}"), ("EUC-KR", "\u{AE40}\u{CCA0}\u{C218}"), ("windows-1251", "\u{0418}\u{0432}\u{0430}\u{043D}"), ("windows-1252", "Jos\u{E9}")] {
+            let enc = encoding_rs::Encoding::for_label(page.as_bytes()).unwrap();
+            for text in [ini.replace("NAME", name), format!("{{\"name\": \"{name}\", \"gold\": 120}}")] {
+                let raw = enc.encode(&text).0.into_owned();
+                let d = decode(&raw);
+                assert_eq!(d.layers, vec![Layer::CodePage(enc.name())], "{text}");
+                assert_eq!(encode(&d.layers, &d.content).unwrap(), raw);
+                let (shown, ptr) = match &d.content {
+                    Content::Json { value, .. } => ((**value).clone(), "/name"),
+                    Content::Tree(t) => ((*t.view).clone(), "/Player/Name"),
+                    other => panic!("{}", other.kind()),
+                };
+                assert_eq!(shown.pointer(ptr).unwrap(), name, "{page}");
+            }
+        }
+        assert!(encode(&[Layer::CodePage("Shift_JIS")], &Content::Text("\u{0E01}".into())).is_err());
+        assert!(decode(b"Jos\xE9 says hello.\nNothing here has a name.\n").layers.is_empty());
     }
 
     #[test]
@@ -4151,6 +4281,16 @@ mod tests {
         }
     }
 
+    /// A small Godot 3 save has only low bytes and plain letters, which makes it valid text.
+    #[test]
+    fn a_binary_save_that_is_valid_text_opens() {
+        let raw = [&[18, 0, 0, 0, 1, 0, 0, 0, 4, 0, 0, 0, 4, 0, 0, 0][..], b"gold", &[2, 0, 0, 0, 90, 0, 0, 0]].concat();
+        let d = decode(&raw);
+        let Content::Tree(t) = &d.content else { panic!() };
+        assert_eq!(*t.view, serde_json::json!({"gold": 90}));
+        assert_eq!(encode(&d.layers, &d.content).unwrap(), raw);
+    }
+
     #[test]
     fn js_escape_matches_javascript() {
         // Expected values from JavaScript's escape().
@@ -4164,6 +4304,13 @@ mod tests {
         let d = decode(raw.as_bytes());
         assert_eq!(d.layers, vec![Layer::JsEscape]);
         assert_eq!(encode(&d.layers, &d.content).unwrap(), raw.as_bytes());
+        // And from encodeURIComponent().
+        assert_eq!(uri_escape("A-z_0.9*'()~!/ \u{00E9}\u{65E5}"), "A-z_0.9*'()~!%2F%20%C3%A9%E6%97%A5");
+        let raw = uri_escape("{\"name\":\"\u{65E5}\u{672C}\",\"gold\":10}");
+        let d = decode(raw.as_bytes());
+        assert_eq!((d.layers.as_slice(), get_json(&d.content, "/name")), (&[Layer::UriEscape][..], "\u{65E5}\u{672C}".into()));
+        assert_eq!(encode(&d.layers, &d.content).unwrap(), raw.as_bytes());
+        assert!(uri_unescape("%E6%97").is_none() && uri_unescape("%u65E5").is_none() && uri_unescape("%4").is_none());
     }
 
     #[test]
@@ -4351,14 +4498,14 @@ mod tests {
         assert_eq!(doc.view["0x7000"], 2.5);
         assert_eq!(encode(&d.layers, &Content::Tree(doc.clone())).map(|b| decode(&b).content.to_bytes().unwrap()).unwrap(), state);
         doc.set("/0x7000", serde_json::json!(7.25)).unwrap();
-        doc.set("/0x3155/0x001c", serde_json::json!("Adelaide")).unwrap();
+        doc.set("/meta_data/0x001c", serde_json::json!("Adelaide")).unwrap();
         let out = encode(&d.layers, &Content::Tree(doc)).unwrap();
         let h = fmt::pdxbin::SavHeader::read(&out).unwrap();
         assert_eq!(h.meta_len, meta.len() + 5);
         let back = decode_with(&out, &Options { ext: "ck3".into(), ..Options::default() });
         let Content::Tree(doc) = back.content else { panic!("not a tree") };
         assert_eq!(doc.view["0x7000"], 7.25);
-        assert_eq!(doc.view["0x3155"]["0x001c"], "Adelaide");
+        assert_eq!(doc.view["meta_data"]["0x001c"], "Adelaide");
         // The copy after the header line is the start of the new game state.
         let state = doc.to_bytes().unwrap();
         assert_eq!(&out[h.len..h.len + h.meta_len], &state[..h.meta_len]);
@@ -4581,15 +4728,16 @@ mod civ5_tests {
         }
         let mut header = b"CIV5\x08\x00\x00\x00".to_vec();
         header.extend(b"\x0B\x00\x00\x00HANDICAP_KING".iter());
-        let layer = Layer::Civ5 { header: Arc::new(header.clone()), chunked: true, trailer: Arc::new(b"\x01\x00\x00\x00tail".to_vec()) };
-        let file = wrap(&layer, plain.clone()).unwrap();
+        let layer = Layer::Civ5 { chunked: true, trailer: Arc::new(b"\x01\x00\x00\x00tail".to_vec()) };
+        let both = fmt::civ5::join(&header, &plain);
+        let file = wrap(&layer, both.clone()).unwrap();
+        assert!(file.starts_with(&header));
         assert!(file.len() > header.len() + 2 * CIV5_CHUNK, "needs several chunks");
         let opts = Options::default();
         let mut ctx = Ctx { opts: &opts, zip_entries: vec![], hint: None };
         let (back, data) = peel_civ5(&file, &mut ctx).unwrap();
-        assert_eq!(data, plain);
-        let Layer::Civ5 { header: h, chunked, trailer } = &back else { panic!() };
-        assert_eq!(h.as_slice(), header.as_slice());
+        assert_eq!(data, both);
+        let Layer::Civ5 { chunked, trailer } = &back else { panic!() };
         assert!(*chunked);
         assert_eq!(trailer.as_slice(), b"\x01\x00\x00\x00tail");
         assert_eq!(wrap(&back, data).unwrap(), file);

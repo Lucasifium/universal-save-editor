@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Crusader Kings III: a full screen for your ruler. Edit gold, prestige, piety, skills, health and stress, swap personality, education and inherited traits by name, and do the same for your spouses and children.
+- Hearts of Iron IV: edit your generals', field marshals' and admirals' skills, party popularity, fuel, convoys and nuclear bombs.
+- Europa Universalis IV: edit the abilities of your ruler, heir, consort, generals and admirals, technology levels and estate loyalty. Compressed saves now open on your own country.
+- XCOM: Enemy Unknown and Enemy Within: edit scientists, engineers and each country's panic, or calm every country at once.
+- XCOM 2: set back the Avatar Project.
+- Civilization V: a new screen with every civilization's gold, the last turn, the victory conditions and the game options.
+- Civilization VII: a new screen with every civilization's gold and influence. Saves from current versions of the game work too.
+- Stellaris: edit the progress of what you are researching and your stored research points.
+- Europa Universalis V, Victoria 3 and Imperator: Rome: screens for the country you play, with its money, manpower, technology and rulers. Ironman saves work too.
 - Star Wars: Zero Company: new screen for credits, Intel, focus points, bonds, spare gear and zone influence.
 - Samson: A Tyndalston Story: new screen for money, debt, skill points, painkillers, health and adrenaline.
 - Heroes of Might and Magic: Olden Era: new screen for every side's resources and the heroes' movement, mana, experience and armies.
@@ -52,6 +61,9 @@
 - Slime Rancher: pick items by name, set the refinery's counts, and bring plort prices back to full.
 - Nioh 2: change the level, familiarity and effect values of weapons, armour, soul cores and accessories.
 - S.T.A.L.K.E.R.: set how many medkits, food, grenades and ammo boxes you carry, and repair weapons and suits.
+- Balatro: change the rank, suit, enhancement, edition and seal of any card in your deck, and the edition of your jokers. Runs played with Steamodded and big-number mods open too.
+- Slay the Spire: pick cards, relics and potions by name, upgrade the whole deck at once, and set energy, cards drawn and orb slots.
+- The Binding of Isaac: Rebirth: achievements, collectibles and challenges are listed by name, and completion marks can be set for each character. Several counters were showing the wrong number, and the first Rebirth's saves did not open. Both are fixed.
 - Salt and Sanctuary: change your creed, and your standing and devotion with each one.
 - Skyrim: raise the perks of all 18 skill trees, without perk points.
 - XCOM 2: move a soldier's weapon or armour to another tier.
@@ -71,6 +83,11 @@
 - Big saves open in about half the time and use far less memory, so more late-game X4: Foundations saves open in full. The browser version says when a file is too big for it.
 - RPG Maker: MZ, VX, VX Ace, 2000 and 2003 games get a full screen like MV and XP. Equipment, skills, items, variables and switches show by name when the game's folder is found, and skills, gear and party members can be added or removed.
 - Ren'Py: the shared `persistent` file has its own screen, with a button that unlocks the gallery and endings. Lists such as inventories show on the main screen, and saves from Ren'Py 7 open there too.
+- More engines open as named values: Godot 3 saves, resource files and compressed files, GameMaker's saved maps and lists, and KiriKiri and WOLF RPG Editor saves.
+- Unreal Engine: inventories and other lists that only showed as bytes now open by name. Text the player typed, item names and choices can be edited in games without a screen of their own.
+- Twine, TyranoScript and Naninovel games: a Story screen for the game's variables, with money and the like up front and a filter. In TyranoScript and Naninovel, the file all saves share has a button that unlocks the gallery and endings.
+- Adventure Creator games open with each variable on its own line, and more Unity saves made with Odin open.
+- Text saves written in Japanese, Chinese, Korean, Russian and Western European code pages open as named values.
 - JSON saves keep the layout the game gave them. Only the values you change are rewritten.
 - A save marked read-only is left as it is, with a message saying how to turn that off.
 - If the game writes the save while the editor is still preparing its own copy, the game's file is kept.
@@ -78,6 +95,8 @@
 - Several kinds of damaged file that could close the program are now refused with an error.
 - Screen readers now read the name of more fields, and Preferences and the Save manager start with the keyboard on their first control.
 - Notes on many game screens, warnings about risky values and the reasons a value is read-only now follow your language.
+- Fixed text that showed in the wrong language: folder hints and game screen descriptions in Japanese, and many location and event names in German, Spanish, French, Portuguese, Japanese and Chinese.
+- Super Mario Sunshine location names no longer show stray formatting codes.
 - More names are translated, RimWorld needs show as percentages, and Tears of the Kingdom lists more materials by name.
 - Final Fantasy XII The Zodiac Age: new game screen. Edit gil, levels, stats, jobs, licenses, gambits and gear, and set how many of every item and piece of loot you own.
 
