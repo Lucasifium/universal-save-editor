@@ -597,6 +597,8 @@ struct Bl2Backend {
     proto: Arc<Vec<u8>>,
     targets: Vec<Target>,
     max_level: i64,
+    /// The backpack's and the bank's upgrade level and room in the file.
+    rooms: [Option<(i64, i64)>; 2],
 }
 
 fn whole(v: &Value) -> Result<i64, String> {
@@ -788,7 +790,19 @@ impl Backend for Bl2Backend {
 
     /// An item's code follows its level.
     fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {
-        let Target::GearLevel { list, idx, serial } = &self.targets[leaf] else { return vec![] };
+        let (list, idx, serial) = match &self.targets[leaf] {
+            Target::GearLevel { list, idx, serial } => (list, idx, serial),
+            // The writer changes the room with the upgrade, so the screen shows it too.
+            Target::BlackMarket(i @ (BACKPACK_SDU | BANK_SDU)) => {
+                let bank = *i == BANK_SDU;
+                let name = if bank { "Bank" } else { "Backpack" };
+                let Some((was, room)) = self.rooms[usize::from(bank)] else { return vec![] };
+                let Some(n) = view.pointer(&format!("/SDU upgrades/{name}")).and_then(Value::as_i64) else { return vec![] };
+                let room = if n == was { room } else if bank { bank_slots(n) } else { backpack_slots(n) };
+                return vec![(format!("/Character/{name} room"), room.into())];
+            }
+            _ => return vec![],
+        };
         let key = GEAR_LISTS.iter().find(|g| g.0 == *list).map_or("", |g| g.1);
         let base = format!("/{}/{idx}", crate::tree::esc(key));
         let Some(lv) = view.pointer(&format!("{base}/Level")).and_then(Value::as_i64) else { return vec![] };
@@ -947,7 +961,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         targets.push(Target::AddCodes);
     }
 
-    let backend = Bl2Backend { blob: Arc::new(d.to_vec()), proto: Arc::new(proto), targets, max_level: if tps { 70 } else { 80 } };
+    let rooms = ["Backpack", "Bank"].map(|name| {
+        let n = |group: &str, key: &str| view.get(group)?.get(key)?.as_i64();
+        Some((n("SDU upgrades", name)?, n("Character", &format!("{name} room"))?))
+    });
+    let backend = Bl2Backend { rooms, blob: Arc::new(d.to_vec()), proto: Arc::new(proto), targets, max_level: if tps { 70 } else { 80 } };
     let kind = if tps { KIND_TPS } else { KIND_BL2 };
     let note = if tps {
         crate::i18n::tx("Level, experience, skill points, money, moonstone, ammo and ammo SDU levels can be changed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Weapons and items are shown, not edited. Turn off Steam Cloud for the game first, or it may put the old save back.")
@@ -1069,8 +1087,16 @@ pub(crate) mod tests {
         doc.set("/Character/Playthroughs completed", 2.into()).unwrap();
         assert!(doc.set("/Character/Weapon slots", 5.into()).is_err());
         assert!(doc.set("/SDU upgrades/Backpack", 10.into()).is_err());
+        // Put back to what it was, the room is what the file says, which here isn't the usual one.
+        let mut same = parse(&blob).unwrap();
+        let was = same.view.pointer("/SDU upgrades/Backpack").cloned().unwrap();
+        same.set("/SDU upgrades/Backpack", 1.into()).unwrap();
+        assert_eq!(same.view.pointer("/Character/Backpack room"), Some(&15.into()));
+        same.set("/SDU upgrades/Backpack", was).unwrap();
+        assert_eq!(same.view.pointer("/Character/Backpack room"), parse(&blob).unwrap().view.pointer("/Character/Backpack room"));
         let out = doc.to_bytes().unwrap();
         let again = parse(&out).unwrap();
+        assert_eq!(doc.view.pointer("/Character/Backpack room"), Some(&39.into()));
         assert_eq!(again.view.pointer("/SDU upgrades/Backpack"), Some(&9.into()));
         assert_eq!(again.view.pointer("/Character/Backpack room"), Some(&39.into()));
         assert_eq!(again.view.pointer("/Character/Bank room"), Some(&12.into()));
