@@ -2,19 +2,6 @@ use super::super::{List, Max, Section, Shape, Spec, Table};
 
 // ------------------------------------------------------------------ Cult of the Lamb
 
-pub(super) const COTL_ITEMS: &[(&str, &str)] = &[
-    ("1", "Lumber"), ("2", "Stone"), ("6", "Meat"), ("8", "Berry Bush Seed"), ("9", "Bone"), ("20", "Coin"),
-    ("21", "Berry"), ("22", "Heart of a Heretic"), ("28", "Salmon"), ("29", "Menticide Mushroom"), ("33", "Minnow"),
-    ("34", "Tuna"), ("35", "Grass"), ("39", "Fertilizer"), ("43", "Small Gift"), ("44", "Big Gift"),
-    ("45", "Flower Necklace"), ("46", "Feather Necklace"), ("47", "Skull Necklace"), ("48", "Nature's Necklace"),
-    ("49", "Moon Necklace"), ("50", "Pumpkin"), ("51", "Pumpkin Seed"), ("55", "Camellia"), ("62", "Follower Meat"),
-    ("70", "Menticide Mushroom Spore"), ("72", "Camellia Seed"), ("81", "Wooden Planks"), ("82", "Stone Blocks"),
-    ("83", "Gold Nugget"), ("86", "Gold Bars"), ("89", "Crystal Shards"), ("90", "Spider Silk"), ("91", "Crab"),
-    ("92", "Lobster"), ("93", "Octopus"), ("94", "Squid"), ("95", "Swordfish"), ("96", "Blowfish"), ("97", "Beetroot"),
-    ("98", "Beetroot Seed"), ("101", "Eye of the Witness"), ("102", "Cauliflower"), ("103", "Cauliflower Seed"),
-    ("105", "Morsel"), ("114", "Holy Talisman"), ("117", "Shell"),
-];
-
 pub(super) const COTL: Spec = Spec {
     name: "Cult of the Lamb",
     tab: "Cult",
@@ -36,7 +23,7 @@ pub(super) const COTL: Spec = Spec {
         Section {
             title: "The cult",
             rows: &[
-                ("Faith", "/CultFaith"), ("Static faith", "/StaticFaith"), ("Cult level", "/CurrentCultLevel"),
+                ("Cult name", "/CultName"), ("Faith", "/CultFaith"), ("Static faith", "/StaticFaith"), ("Cult level", "/CurrentCultLevel"),
                 ("Shrine level", "/ShrineLevel"), ("Doctrine stones", "/DoctrineStoneTotalCount"),
                 ("Doctrine stones now", "/DoctrineCurrentCount"), ("Hunger", "/HungerBarCount"),
                 ("Illness", "/IllnessBarCount"), ("Murders", "/STATS_Murders"), ("Sacrifices", "/STATS_Sacrifices"),
@@ -47,17 +34,11 @@ pub(super) const COTL: Spec = Spec {
             rows: &[
                 ("Work & Worship level", "/Doctrine_WorkWorship_Level"), ("Possessions level", "/Doctrine_Possessions_Level"),
                 ("Food level", "/Doctrine_Food_Level"), ("Afterlife level", "/Doctrine_Afterlife_Level"),
-                ("Law & Order level", "/Doctrine_LawAndOrder_Level"),
+                ("Law & Order level", "/Doctrine_LawAndOrder_Level"), ("Sins level", "/Doctrine_Pleasure_Level"),
             ],
         },
     ],
-    lists: &[List {
-        title: "Inventory and storage",
-        path: "/items",
-        shape: Shape::Array { id_key: "type", qty_keys: &["quantity", "UnreservedQuantity"], empty: &[] },
-        names: COTL_ITEMS,
-        max: None,
-    }],
+    lists: &[],
     tables: &[],
 };
 

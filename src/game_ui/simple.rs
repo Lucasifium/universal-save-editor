@@ -123,11 +123,14 @@ pub struct Spec {
     pub tables: &'static [Table],
 }
 
+/// Its packed saves (1.5 and later) read as the same tree as its JSON ones, so one spec has both.
+const COTL: &str = "Cult of the Lamb";
+
 impl Spec {
     pub(crate) fn matches(&self, kind: &str, root: &Value) -> bool {
         let kind_ok = match self.kind {
             Some(k) => kind == k,
-            None => kind == "JSON",
+            None => kind == "JSON" || (kind == crate::fmt::cotl::KIND && self.name == COTL),
         };
         kind_ok && self.markers.iter().all(|m| root.pointer(&resolve(root, m)).is_some())
     }
@@ -879,6 +882,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                 });
             }
         }
+    }
+    if s.name == COTL {
+        super::cult::show(ui, cx);
     }
     if s.name == "Cuphead" {
         super::cuphead::show(ui, cx);
