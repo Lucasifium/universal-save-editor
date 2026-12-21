@@ -1006,6 +1006,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     if s.kind == Some(crate::fmt::xc2::KIND) {
         super::xc3::weapon_points(ui, cx);
     }
+    if s.kind == Some(crate::fmt::nier_replicant::KIND) {
+        super::xc3::replicant(ui, cx);
+    }
 }
 
 /// The button that takes every plort off Slime Rancher's market, so that all sell at full price.

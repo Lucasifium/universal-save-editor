@@ -2912,9 +2912,6 @@ First village: stored resources
 Food
 = Nourriture
 
-GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>: health, level, experience, money, recovery items and materials of each used slot. Slot checksums are written again on save.
-= GAMEDATA de Documents\My Games\NieR Replicant ver.1.22474487139...\Steam\<account> : santé, niveau, expérience, argent, objets de soin et matériaux de chaque emplacement utilisé. Les sommes de contrôle des emplacements sont réécrites à l'enregistrement.
-
 Gadgets unlocked
 = Gadgets débloqués
 
@@ -3344,20 +3341,11 @@ Item limit
 Kaine 1: materials
 = Kaine 1: Matériaux
 
-Kaine 1: recovery items
-= Kaine 1: Objets de soin
-
 Kaine 2: materials
 = Kaine 2: Matériaux
 
-Kaine 2: recovery items
-= Kaine 2: Objets de soin
-
 Kaine 3: materials
 = Kaine 3: Matériaux
-
-Kaine 3: recovery items
-= Kaine 3: Objets de soin
 
 Karma
 = Karma
@@ -3431,26 +3419,14 @@ Money gain
 NieR (after ending D): materials
 = NieR (après la fin D): Matériaux
 
-NieR (after ending D): recovery items
-= NieR (après la fin D): Objets de soin
-
 NieR 1: materials
 = NieR 1: Matériaux
-
-NieR 1: recovery items
-= NieR 1: Objets de soin
 
 NieR 2: materials
 = NieR 2: Matériaux
 
-NieR 2: recovery items
-= NieR 2: Objets de soin
-
 NieR 3: materials
 = NieR 3: Matériaux
-
-NieR 3: recovery items
-= NieR 3: Objets de soin
 
 Pickup range
 = Portée de ramassage
@@ -28149,9 +28125,6 @@ Game screen: health, food, water, sleep, the five skills and the day count. Chec
 Game screen: health, hunger, sanity, temperature, time alive and the day count. The base64 and zlib wrapper is removed and put back, and the Lua text inside is edited by name (the whole world opens for Tree editing; profile opens as JSON). Checked on a public save
 = Écran de jeu : santé, faim, santé mentale, température, temps de survie et nombre de jours. L'enveloppe base64 et zlib est retirée puis remise, et le texte Lua qu'elle contient est modifié par nom (tout le monde s'ouvre pour modification dans l'Arbre ; le profil s'ouvre en JSON). Vérifié sur une sauvegarde publique
 
-Game screen: health, level, experience and money of each used slot, plus recovery items and materials with a Max crafting materials button (99 each). Slot checksums are written again on save. Checked on a public save
-= Écran de jeu : santé, niveau, expérience et argent de chaque emplacement utilisé, plus objets de soin et matériaux avec un bouton Matériaux d'artisanat au maximum (99 chacun). Les sommes de contrôle des emplacements sont réécrites à l'enregistrement. Vérifié sur une sauvegarde publique
-
 Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (checked on a real early-access save; needs the compression library of any installed game, the same way the game reads it)
 = Écran de jeu : santé, oxygène, nourriture et eau avec leurs maximums, l'inventaire du joueur et chaque casier, véhicule et conteneur de stockage, modifiés sur place dans la sauvegarde (vérifié sur une vraie sauvegarde en accès anticipé ; nécessite la bibliothèque de compression de n'importe quel jeu installé, comme le fait le jeu pour la lire)
 
@@ -39905,6 +39878,21 @@ Magic and abilities
 
 Learn all magic
 = Apprendre toute la magie
+
+Seeds and crops
+= Graines et récoltes
+
+Bait and fish
+= Appâts et poissons
+
+Pick a level for a weapon you don't have to add it. Weapons you own can't be taken away.
+= Choisissez un niveau pour une arme que vous n'avez pas afin de l'ajouter. Les armes que vous possédez ne peuvent pas être retirées.
+
+Game screen: health, level, experience and money of each used slot, every weapon and its level, recovery items, seeds, crops, bait, fish and materials, with a Max crafting materials button (99 each)
+= Écran du jeu : santé, niveau, expérience et argent de chaque emplacement utilisé, toutes les armes et leur niveau, objets de soin, graines, récoltes, appâts, poissons et matériaux, avec un bouton pour mettre les matériaux au maximum (99 chacun)
+
+GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>: health, level, experience, money, weapons, items, seeds, crops, bait and fish of each used slot.
+= GAMEDATA de Documents\My Games\NieR Replicant ver.1.22474487139...\Steam\<account> : santé, niveau, expérience, argent, armes, objets, graines, récoltes, appâts et poissons de chaque emplacement utilisé.
 
 Raises the lumber, cloth, metals, glass, plastics, hides, stones, nails and wire in the bag to 500, the most it holds of each. High-density Metal, gems, ingots, insects and key items are left alone.
 = Porte à 500, le maximum du sac, le bois, le tissu, les métaux, le verre, les plastiques, les peaux, les pierres, les clous et le fil de fer. Le High-density Metal, les gemmes, les lingots, les insectes et les objets clés restent tels quels.

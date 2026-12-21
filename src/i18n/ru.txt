@@ -2912,9 +2912,6 @@ First village: stored resources
 Food
 = Еда
 
-GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>: health, level, experience, money, recovery items and materials of each used slot. Slot checksums are written again on save.
-= GAMEDATA из Documents\My Games\NieR Replicant ver.1.22474487139...\Steam\<account>: здоровье, уровень, опыт, деньги, восстанавливающие предметы и материалы каждого использованного слота. Контрольные суммы слотов при сохранении записываются заново.
-
 Gadgets unlocked
 = Открытые гаджеты
 
@@ -3344,20 +3341,11 @@ Item limit
 Kaine 1: materials
 = Кайн 1: материалы
 
-Kaine 1: recovery items
-= Кайн 1: восстанавливающие предметы
-
 Kaine 2: materials
 = Кайн 2: материалы
 
-Kaine 2: recovery items
-= Кайн 2: восстанавливающие предметы
-
 Kaine 3: materials
 = Кайн 3: материалы
-
-Kaine 3: recovery items
-= Кайн 3: восстанавливающие предметы
 
 Karma
 = Карма
@@ -3431,26 +3419,14 @@ Money gain
 NieR (after ending D): materials
 = NieR (после концовки D): материалы
 
-NieR (after ending D): recovery items
-= NieR (после концовки D): восстанавливающие предметы
-
 NieR 1: materials
 = NieR 1: материалы
-
-NieR 1: recovery items
-= NieR 1: восстанавливающие предметы
 
 NieR 2: materials
 = NieR 2: материалы
 
-NieR 2: recovery items
-= NieR 2: восстанавливающие предметы
-
 NieR 3: materials
 = NieR 3: материалы
-
-NieR 3: recovery items
-= NieR 3: восстанавливающие предметы
 
 Pickup range
 = Радиус подбора
@@ -28141,9 +28117,6 @@ Game screen: health, food, water, sleep, the five skills and the day count. Chec
 Game screen: health, hunger, sanity, temperature, time alive and the day count. The base64 and zlib wrapper is removed and put back, and the Lua text inside is edited by name (the whole world opens for Tree editing; profile opens as JSON). Checked on a public save
 = Экран игры: здоровье, голод, рассудок, температура, время жизни и счётчик дней. Обёртка base64 и zlib снимается и возвращается, а текст Lua внутри правится по именам (весь мир открывается для редактирования в дереве; профиль открывается как JSON). Проверено на публичном сохранении
 
-Game screen: health, level, experience and money of each used slot, plus recovery items and materials with a Max crafting materials button (99 each). Slot checksums are written again on save. Checked on a public save
-= Экран игры: здоровье, уровень, опыт и деньги каждого занятого слота, а также восстанавливающие предметы и материалы с кнопкой «Максимум материалов для крафта» (по 99). Контрольные суммы слотов переписываются при сохранении. Проверено на публичном сохранении
-
 Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (checked on a real early-access save; needs the compression library of any installed game, the same way the game reads it)
 = Экран игры: здоровье, кислород, еда и вода с их максимумами, инвентарь игрока и каждый шкафчик, транспортное средство и контейнер хранения, правится на месте в сохранении (проверено на настоящем сохранении раннего доступа; нужна библиотека сжатия любой установленной игры, так же, как её читает игра)
 
@@ -39904,6 +39877,21 @@ Magic and abilities
 
 Learn all magic
 = Выучить всю магию
+
+Seeds and crops
+= Семена и урожай
+
+Bait and fish
+= Наживка и рыба
+
+Pick a level for a weapon you don't have to add it. Weapons you own can't be taken away.
+= Чтобы добавить оружие, которого у вас нет, выберите ему уровень. Имеющееся оружие убрать нельзя.
+
+Game screen: health, level, experience and money of each used slot, every weapon and its level, recovery items, seeds, crops, bait, fish and materials, with a Max crafting materials button (99 each)
+= Экран игры: здоровье, уровень, опыт и деньги каждого использованного слота, всё оружие и его уровень, восстанавливающие предметы, семена, урожай, наживка, рыба и материалы, с кнопкой, поднимающей материалы до максимума (по 99)
+
+GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>: health, level, experience, money, weapons, items, seeds, crops, bait and fish of each used slot.
+= GAMEDATA из Documents\My Games\NieR Replicant ver.1.22474487139...\Steam\<account>: здоровье, уровень, опыт, деньги, оружие, предметы, семена, урожай, наживка и рыба каждого использованного слота.
 
 Raises the lumber, cloth, metals, glass, plastics, hides, stones, nails and wire in the bag to 500, the most it holds of each. High-density Metal, gems, ingots, insects and key items are left alone.
 = Поднимает древесину, ткань, металлы, стекло, пластик, кожу, камни, гвозди и проволоку в сумке до 500, предела для каждого материала. High-density Metal, самоцветы, слитки, насекомые и ключевые предметы не меняются.

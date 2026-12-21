@@ -2912,9 +2912,6 @@ First village: stored resources
 Food
 = Yemek
 
-GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>: health, level, experience, money, recovery items and materials of each used slot. Slot checksums are written again on save.
-= Documents\My Games\NieR Replicant ver.1.22474487139...\Steam\<hesap> içinden GAMEDATA: kullanılan her slotun sağlığı, seviyesi, deneyimi, parası, iyileştirici eşyaları ve malzemeleri. Slot sağlama toplamları kaydederken yeniden yazılır.
-
 Gadgets unlocked
 = Açılan aletler
 
@@ -3344,20 +3341,11 @@ Item limit
 Kaine 1: materials
 = Kaine 1: malzemeler
 
-Kaine 1: recovery items
-= Kaine 1: iyileştirme eşyaları
-
 Kaine 2: materials
 = Kaine 2: malzemeler
 
-Kaine 2: recovery items
-= Kaine 2: iyileştirme eşyaları
-
 Kaine 3: materials
 = Kaine 3: malzemeler
-
-Kaine 3: recovery items
-= Kaine 3: iyileştirme eşyaları
 
 Karma
 = Karma
@@ -3431,26 +3419,14 @@ Money gain
 NieR (after ending D): materials
 = NieR (D sonundan sonra): malzemeler
 
-NieR (after ending D): recovery items
-= NieR (D sonundan sonra): iyileştirme eşyaları
-
 NieR 1: materials
 = NieR 1: malzemeler
-
-NieR 1: recovery items
-= NieR 1: iyileştirme eşyaları
 
 NieR 2: materials
 = NieR 2: malzemeler
 
-NieR 2: recovery items
-= NieR 2: iyileştirme eşyaları
-
 NieR 3: materials
 = NieR 3: malzemeler
-
-NieR 3: recovery items
-= NieR 3: iyileştirme eşyaları
 
 Pickup range
 = Toplama menzili
@@ -28141,9 +28117,6 @@ Game screen: health, food, water, sleep, the five skills and the day count. Chec
 Game screen: health, hunger, sanity, temperature, time alive and the day count. The base64 and zlib wrapper is removed and put back, and the Lua text inside is edited by name (the whole world opens for Tree editing; profile opens as JSON). Checked on a public save
 = Oyun ekranı: sağlık, açlık, akıl sağlığı, sıcaklık, hayatta kalma süresi ve gün sayısı. base64 ve zlib sarmalı kaldırılır ve geri konur, içindeki Lua metni adlarıyla düzenlenir (tüm dünya Ağaç düzenlemesi için açılır; profil JSON olarak açılır). Herkese açık bir kayıtta denetlendi
 
-Game screen: health, level, experience and money of each used slot, plus recovery items and materials with a Max crafting materials button (99 each). Slot checksums are written again on save. Checked on a public save
-= Oyun ekranı: kullanılan her slotun sağlığı, seviyesi, deneyimi ve parası, ayrıca iyileştirme eşyaları ve malzemeler, Üretim malzemelerini en üste çıkar düğmesiyle (her biri 99). Slot sağlama toplamları kaydederken yeniden yazılır. Herkese açık bir kayıtta denetlendi
-
 Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (checked on a real early-access save; needs the compression library of any installed game, the same way the game reads it)
 = Oyun ekranı: sağlık, oksijen, yiyecek ve su azami değerleriyle, oyuncu envanteri ve her dolap, araç ve depolama kabı, kayıtta yerinde değiştirilir (gerçek bir erken erişim kaydında denetlendi; oyunun okuduğu gibi, kurulu herhangi bir oyunun sıkıştırma kitaplığını gerektirir)
 
@@ -39904,6 +39877,21 @@ Magic and abilities
 
 Learn all magic
 = Tüm büyüleri öğren
+
+Seeds and crops
+= Tohumlar ve ürünler
+
+Bait and fish
+= Yemler ve balıklar
+
+Pick a level for a weapon you don't have to add it. Weapons you own can't be taken away.
+= Sahip olmadığın bir silahı eklemek için ona bir seviye seç. Sahip olduğun silahlar kaldırılamaz.
+
+Game screen: health, level, experience and money of each used slot, every weapon and its level, recovery items, seeds, crops, bait, fish and materials, with a Max crafting materials button (99 each)
+= Oyun ekranı: kullanılan her slotun sağlığı, seviyesi, deneyimi ve parası, bütün silahlar ve seviyeleri, iyileştirici eşyalar, tohumlar, ürünler, yemler, balıklar ve malzemeler; malzemeleri en üst sınıra (99'ar) çıkaran düğmeyle
+
+GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>: health, level, experience, money, weapons, items, seeds, crops, bait and fish of each used slot.
+= Documents\My Games\NieR Replicant ver.1.22474487139...\Steam\<hesap> içinden GAMEDATA: kullanılan her slotun sağlığı, seviyesi, deneyimi, parası, silahları, eşyaları, tohumları, ürünleri, yemleri ve balıkları.
 
 Raises the lumber, cloth, metals, glass, plastics, hides, stones, nails and wire in the bag to 500, the most it holds of each. High-density Metal, gems, ingots, insects and key items are left alone.
 = Çantadaki kereste, kumaş, metal, cam, plastik, deri, taş, çivi ve teli her biri için üst sınır olan 500'e çıkarır. High-density Metal'a, değerli taşlara, külçelere, böceklere ve anahtar eşyalara dokunulmaz.
