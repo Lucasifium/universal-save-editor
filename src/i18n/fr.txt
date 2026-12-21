@@ -747,6 +747,368 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Relancer la recherche sur les lecteurs
 
+# data/games (2025 and 2026 games)
+
+Game screen: credits, skill points, upgrade components and skills of every character
+= Écran de jeu : crédits, points de compétence, composants d'amélioration et compétences de chaque personnage
+
+Game screen: every player's health, hunger, thirst and carried items, and the world's hunger, thirst and stamina rates
+= Écran de jeu : la santé, la faim, la soif et les objets de chaque joueur, et les taux de faim, de soif et d'endurance du monde
+
+Game screen: money, level, bait, rod upgrades, the camp loan, quests and the fishing journal
+= Écran de jeu : argent, niveau, appâts, améliorations de la canne, prêt du camp, quêtes et journal de pêche
+
+Game screen: research points, ammo and the items in the backpack
+= Écran de jeu : points de recherche, munitions et objets du sac à dos
+
+Game screen: the crew's money, the day and the views counted towards the quota
+= Écran de jeu : l'argent de l'équipe, le jour et les vues comptées pour le quota
+
+SaveProfiles.sav from %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Credits, skill points, upgrade components and skills of every character. Each skill goes up to 20. Close the game first.
+= SaveProfiles.sav de %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Crédits, points de compétence, composants d'amélioration et compétences de chaque personnage. Chaque compétence va jusqu'à 20. Fermez d'abord le jeu.
+
+Basic components
+= Composants de base
+
+Advanced components
+= Composants avancés
+
+Superior components
+= Composants supérieurs
+
+Critical hits
+= Coups critiques
+
+Weapon swap
+= Changement d'arme
+
+Less spread
+= Moins de dispersion
+
+Nimbleness
+= Agilité
+
+More skills
+= Autres compétences
+
+Tactical recharge
+= Recharge tactique
+
+webfishing_save_slot_0.sav from %APPDATA%\Godot\app_userdata\webfishing_2_newver. Money, level, bait, rod upgrades, the camp loan, the quests and the fishing journal. Close the game first.
+= webfishing_save_slot_0.sav de %APPDATA%\Godot\app_userdata\webfishing_2_newver. Argent, niveau, appâts, améliorations de la canne, prêt du camp, quêtes et journal de pêche. Fermez d'abord le jeu.
+
+Loan level
+= Niveau du prêt
+
+Loan left to pay
+= Prêt restant à payer
+
+Rod upgrades
+= Améliorations de la canne
+
+Chance
+= Chance
+
+Fishing buddy
+= Compagnon de pêche
+
+Bait capacity
+= Capacité d'appâts
+
+Worms
+= Vers
+
+Crickets
+= Grillons
+
+Leeches
+= Sangsues
+
+Minnows
+= Vairons
+
+Squid
+= Calamars
+
+Nautiluses
+= Nautiles
+
+Gilded worms
+= Vers dorés
+
+Goal
+= Objectif
+
+Fishing journal
+= Journal de pêche
+
+Caught
+= Attrapés
+
+Record size (cm)
+= Taille record (cm)
+
+Save0.bin, Save1.bin or Save2.bin from AppData\LocalLow\Landfall Games\Content Warning\Saves. The crew's money, the day and the views counted towards the quota. Close the game first.
+= Save0.bin, Save1.bin ou Save2.bin de AppData\LocalLow\Landfall Games\Content Warning\Saves. L'argent de l'équipe, le jour et les vues comptées pour le quota. Fermez d'abord le jeu.
+
+Day of the current quota
+= Jour du quota actuel
+
+Views towards the quota
+= Vues pour le quota
+
+<world name>.sav from %LOCALAPPDATA%\MISERY\Saved\SaveGames. Every player's health, hunger and thirst, how many of each item they carry (roubles too), and the world's hunger, thirst and stamina rates. A rate of 1 is normal. Players are numbered in the order they joined. Large worlds take a few seconds to open. Close the game first.
+= <nom du monde>.sav de %LOCALAPPDATA%\MISERY\Saved\SaveGames. La santé, la faim et la soif de chaque joueur, la quantité de chaque objet transporté (roubles compris) et les taux de faim, de soif et d'endurance du monde. Un taux de 1 est normal. Les joueurs sont numérotés par ordre d'arrivée. Les grands mondes mettent quelques secondes à s'ouvrir. Fermez d'abord le jeu.
+
+Hunger rate
+= Taux de faim
+
+Thirst rate
+= Taux de soif
+
+World rates
+= Taux du monde
+
+Stamina drain rate
+= Dépense d'endurance
+
+Carried items
+= Objets transportés
+
+world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Research points, ammo and the items in your backpack. Close the game first.
+= world.sav dans un dossier SaveSlot ou Autosave sous %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Points de recherche, munitions et objets de votre sac à dos. Fermez d'abord le jeu.
+
+Maps completed
+= Cartes terminées
+
+Rifle ammo
+= Munitions de fusil
+
+Spread ammo
+= Munitions à dispersion
+
+Hunter ammo
+= Munitions de chasse
+
+Special ammo
+= Munitions spéciales
+
+HUB_Root_<date>.sav or an Autosave_….sav from %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames. Credits, Intel, the Den's limits, each operator's unspent focus points, bonds, spare gear and influence in every zone. In the gear lists, 1 means you own the item and 0 that it was used or sold. Close the game first.
+= HUB_Root_<date>.sav ou un Autosave_….sav de %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames. Crédits, renseignements, limites du Den, points de concentration non dépensés de chaque agent, liens, équipement libre et influence dans chaque zone. Dans les listes d'équipement, 1 signifie que vous possédez l'objet et 0 qu'il a été utilisé ou vendu. Fermez d'abord le jeu.
+
+Facility upgrade resource
+= Ressource d'amélioration des installations
+
+Roster capacity
+= Capacité de l'effectif
+
+Field tasks per cycle
+= Missions de terrain par cycle
+
+Field tasks left this cycle
+= Missions de terrain restantes ce cycle
+
+Black Market refresh cost
+= Coût de renouvellement du marché noir
+
+Zone influence
+= Influence par zone
+
+Operators
+= Agents
+
+Unspent focus points
+= Points de concentration non dépensés
+
+Focus points spent
+= Points de concentration dépensés
+
+Bonds
+= Liens
+
+Level (-4 to 4)
+= Niveau (-4 à 4)
+
+Cross-trainings available
+= Entraînements croisés disponibles
+
+Utility items
+= Objets utilitaires
+
+Weapon modifications
+= Modifications d'arme
+
+SaveGame.sav (or SaveGame_Checkpoint_StartOfDay.sav) from %LOCALAPPDATA%\Samson\Saved\SaveGames. Money, debt, skill points, painkillers, health and adrenaline. The skill branches and collectibles are shown only. Close the game first.
+= SaveGame.sav (ou SaveGame_Checkpoint_StartOfDay.sav) de %LOCALAPPDATA%\Samson\Saved\SaveGames. Argent, dette, points de compétence, antidouleurs, santé et adrénaline. Les branches de compétences et les objets à collectionner sont affichés sans modification possible. Fermez d'abord le jeu.
+
+Samson
+= Samson
+
+Debt
+= Dette
+
+Painkillers
+= Antidouleurs
+
+Adrenaline
+= Adrénaline
+
+Instinct
+= Instinct
+
+Aggression
+= Agressivité
+
+Collectibles found
+= Objets à collectionner trouvés
+
+Combat magazines
+= Magazines de combat
+
+Car magazines
+= Magazines automobiles
+
+Sandwich boards
+= Panneaux publicitaires
+
+quicksave.saveskirmish (or another .saveskirmish) from a folder in AppData\LocalLow\Unfrozen\HeroesOldenEra\users\<Steam id>\saves\singleplayer. Every side's resources, and the movement, mana, experience and army of side 1's heroes. Side 1 is the first row of Resources. Large maps take a few seconds to open. Close the game first.
+= quicksave.saveskirmish (ou un autre .saveskirmish) d'un dossier de AppData\LocalLow\Unfrozen\HeroesOldenEra\users\<ID Steam>\saves\singleplayer. Les ressources de chaque camp, ainsi que le mouvement, le mana, l'expérience et l'armée des héros du camp 1. Le camp 1 est la première ligne des ressources. Les grandes cartes prennent quelques secondes à s'ouvrir. Fermez d'abord le jeu.
+
+Alchemical dust
+= Poussière alchimique
+
+Side 1's heroes
+= Héros du camp 1
+
+Side 1's armies
+= Armées du camp 1
+
+9KingsSettings.json from AppData\LocalLow\SadSocket\9Kings. The experience of every king, which kings and challenges are unlocked, and the extra game modes. Level 99 takes 727,850 experience. Close the game first.
+= 9KingsSettings.json de AppData\LocalLow\SadSocket\9Kings. L'expérience de chaque roi, les rois et défis débloqués et les modes de jeu supplémentaires. Le niveau 99 demande 727 850 points d'expérience. Fermez d'abord le jeu.
+
+Kings
+= Rois
+
+Runs won
+= Parties gagnées
+
+Game modes
+= Modes de jeu
+
+Quest mode unlocked
+= Mode quêtes débloqué
+
+Multiplayer unlocked
+= Multijoueur débloqué
+
+Perfect wins
+= Victoires parfaites
+
+Profile_1.survival from AppData\LocalLow\Pine Creek Games\Winter Burrow. Skill points, money, friendships, and how many of each item you carry or keep in chests. Close the game first.
+= Profile_1.survival de AppData\LocalLow\Pine Creek Games\Winter Burrow. Points de compétence, argent, amitiés et quantité de chaque objet que vous portez ou gardez dans des coffres. Fermez d'abord le jeu.
+
+Your mouse
+= Votre souris
+
+Challenge mode
+= Mode défi
+
+Friendship level
+= Niveau d'amitié
+
+Chests and storage
+= Coffres et rangements
+
+Sulfur_SaveSlot_1.sss from AppData\LocalLow\Perfect Random\Sulfur. SulfCoins and every kind of ammo you carry, plus the hardcore and cheat flags. Close the game first.
+= Sulfur_SaveSlot_1.sss de AppData\LocalLow\Perfect Random\Sulfur. Les SulfCoins et chaque type de munitions que vous portez, ainsi que les marqueurs du mode hardcore et des triches. Fermez d'abord le jeu.
+
+Hardcore run is over
+= La partie hardcore est terminée
+
+Cheats were used
+= Des triches ont été utilisées
+
+Close the game first. The load menu keeps showing the old amounts until the game saves again.
+= Fermez d'abord le jeu. Le menu de chargement affiche les anciennes valeurs jusqu'à la prochaine sauvegarde du jeu.
+
+Close the game first. Gear an operator is wearing is left out of the lists.
+= Fermez d'abord le jeu. L'équipement porté par un agent ne figure pas dans les listes.
+
+Game screen: credits, Intel, roster and field task limits, operators' focus points, bonds, spare gear and the influence in every zone
+= Écran de jeu : crédits, renseignements, limites de l'effectif et des missions de terrain, points de concentration des agents, liens, équipement libre et influence dans chaque zone
+
+Game screen: money, debt, skill points, painkillers, health and adrenaline
+= Écran de jeu : argent, dette, points de compétence, antidouleurs, santé et adrénaline
+
+Game screen: every side's resources, and the movement, mana, experience and armies of side 1's heroes
+= Écran de jeu : les ressources de chaque camp, ainsi que le mouvement, le mana, l'expérience et les armées des héros du camp 1
+
+Game screen: each king's experience, the unlocked kings and challenges, and the extra game modes
+= Écran de jeu : l'expérience de chaque roi, les rois et défis débloqués et les modes de jeu supplémentaires
+
+Game screen: skill points, money, friendships and the items in the backpack and chests
+= Écran de jeu : points de compétence, argent, amitiés et objets du sac à dos et des coffres
+
+Game screen: SulfCoins, every kind of ammo carried, and the hardcore and cheat flags
+= Écran de jeu : SulfCoins, chaque type de munitions et les marqueurs du mode hardcore et des triches
+
+9mm ammo
+= Munitions 9 mm
+
+12 gauge shells
+= Cartouches de calibre 12
+
+.50 BMG ammo
+= Munitions .50 BMG
+
+5.56 ammo
+= Munitions 5.56
+
+7.62 ammo
+= Munitions 7.62
+
+Energy cells
+= Cellules d'énergie
+
+SulfCoins
+= SulfCoins
+
+Zone Aurek
+= Zone Aurek
+
+Zone Besh
+= Zone Besh
+
+Zone Cresh
+= Zone Cresh
+
+Zone Dorn
+= Zone Dorn
+
+Zone Esk
+= Zone Esk
+
+Zone Forn
+= Zone Forn
+
+Zone Grek
+= Zone Grek
+
+Zone Herf
+= Zone Herf
+
+Zone Isk
+= Zone Isk
+
+Zone Jenth
+= Zone Jenth
+
+Zone Krill
+= Zone Krill
+
+Zone Leth
+= Zone Leth
+
 # src/fmt/bethesda.rs, src/game_ui/dashboards.rs
 
 Gold, skills and the number of each carried item can be changed.
@@ -760,6 +1122,7 @@ Gold and the number of each carried item can be changed. Skills can't be changed
 
 A perk can be raised to its top rank. This uses no perk points, and ranks can't be taken away. Skill and perk requirements aren't checked. Vampire Lord and werewolf perks aren't listed.
 = Un avantage peut être monté jusqu'à son rang maximal. Cela ne coûte pas de points d'avantage et les rangs ne peuvent pas être retirés. Les conditions de compétence et d'avantage ne sont pas vérifiées. Les avantages de seigneur vampire et de loup-garou ne sont pas listés.
+
 Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
 = Argent, aptitudes sociales, rangs des confidents, objets, Personas de Joker et compendium, ainsi que le niveau, les stats et les compétences de chaque Phantom Thief.
 
@@ -961,6 +1324,7 @@ Plated
 
 Powered
 = Assistée
+
 # src/game_ui/simple/specs/part_02.rs
 
 A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.

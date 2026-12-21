@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+- Star Wars: Zero Company: new screen for credits, Intel, focus points, bonds, spare gear and zone influence.
+- Samson: A Tyndalston Story: new screen for money, debt, skill points, painkillers, health and adrenaline.
+- Heroes of Might and Magic: Olden Era: new screen for every side's resources and the heroes' movement, mana, experience and armies.
+- 9 Kings: new screen for each king's experience and the unlocked kings and challenges.
+- Winter Burrow: new screen for skill points, money, friendships and items.
+- SULFUR: new screen for SulfCoins and ammo.
+- WEBFISHING: new screen for money, level, bait, rod upgrades, quests and the fishing journal.
+- MISERY: new screen for every player's health, hunger, thirst and items.
+- Voidtrain: new screen for research points, ammo and the backpack.
+- Content Warning: new screen for money, the day and the quota.
+- The Ascent: new screen for credits, skill points, components and skills.
 - Dark Souls Remastered and Prepare to Die Edition: change your name, New Game+ cycle, covenant, bosses, bonfire kindling and Estus Flask level, and pick a weapon's infusion or an armor's level. Items can now be edited in the Prepare to Die Edition too.
 - Dark Souls II: Scholar of the First Sin: change your name and New Game+ cycle, infuse weapons, level armor, and add gestures and items in the item box. Every item now stops at the game's own limits. Adding the Dagger, Longsword, Knight set and some others now gives you the real item.
 - Dark Souls III: add key items, attune spells, split and level the Estus Flasks, and tick single bonfires and gestures. Item counts stop at the game's own limits, and added weapons and armor are now stored the way the game stores its own.

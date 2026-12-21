@@ -157,7 +157,7 @@ static HASH_KEYS: [&str; 2] = ["_Hash", "Hash"];
 /// - `@<hash>`: inside an array of managers that each carry a `_Hash` or `Hash` (RE Engine
 ///   saves, whose lists change order between saves), the entry whose hash is that number.
 /// - `=name`: the entry whose `key` (or XML `key` / `identifier` attribute, or RE Engine
-///   `SaveGuid`) is that name or number.
+///   `SaveGuid`) is that name or number; `=?name=value` looks at the field `name` instead.
 /// - `**`: the first object at any depth below (depth first, in file order) that holds the
 ///   next step; `**/?name` stops at that object, so `/**/?_RankPoint/_Rank` is the `_Rank`
 ///   next to a `_RankPoint`. RE Engine saves keep their managers in lists whose order and
@@ -215,6 +215,14 @@ fn resolve_steps(root: &Value, p: &str) -> String {
                 Some(i) => i.to_string(),
                 None => return "/\u{0}no such entry".to_string(),
             },
+            // `=?name=value`: the entry whose `name` holds that text or number.
+            (None, Some(Value::Array(a))) if seg.starts_with("=?") => {
+                let (k, want) = seg[2..].split_once('=').unwrap_or((&seg[2..], ""));
+                match a.iter().position(|e| holds(e, k, want)) {
+                    Some(i) => i.to_string(),
+                    None => return "/\u{0}no such entry".to_string(),
+                }
+            }
             // `=name`: the entry whose `key` (or XML `key` / `identifier` attribute, or RE Engine
             // `SaveGuid`) is that name or number (database tables of key/data rows).
             (None, Some(Value::Array(a))) if seg.starts_with('=') => match a.iter().position(|e| {
@@ -332,6 +340,48 @@ mod deep {
             c.insert(key, out.clone());
         });
         out
+    }
+}
+
+/// Whether the field `key` of `v` is the text or number `want`.
+fn holds(v: &Value, key: &str, want: &str) -> bool {
+    v.get(key).is_some_and(|x| x.as_str().map_or_else(|| x.to_string() == want, |s| s == want))
+}
+
+/// The rows of a table whose path has a `*` step: `/chests/*/items` is every item of every chest.
+/// `*!name` leaves out the entries whose key starts with `name`, and `*?key=value` keeps only
+/// those holding that value. A `/` at the end lists what each entry holds itself (`/journal/*/`).
+/// Returns the path before the `*` and each row's pointer from there.
+fn nested_rows(root: &Value, path: &str) -> Option<(String, Vec<String>)> {
+    let (base, step) = path.split_once("/*").filter(|(_, step)| !step.starts_with('*'))?;
+    let (step, rest) = step.split_at(step.find('/').unwrap_or(step.len()));
+    let own = rest == "/";
+    let rest = rest.trim_end_matches('/');
+    let keep = |key: &str, v: &Value| match (step.strip_prefix('!'), step.strip_prefix('?').and_then(|s| s.split_once('='))) {
+        (Some(prefix), _) => !key.starts_with(prefix),
+        (_, Some((k, want))) => holds(v, k, want),
+        _ => true,
+    };
+    let mut rows = vec![];
+    for (key, v) in children(root.pointer(base)?) {
+        if !keep(&key, v) {
+            continue;
+        }
+        if rest.is_empty() && !own {
+            rows.push(key);
+        } else if let Some(inner) = v.pointer(rest) {
+            rows.extend(children(inner).into_iter().map(|(k, _)| format!("{key}{rest}/{k}")));
+        }
+    }
+    Some((base.to_string(), rows))
+}
+
+/// The objects in an array or an object, each with its pointer step.
+fn children(v: &Value) -> Vec<(String, &Value)> {
+    match v {
+        Value::Array(a) => a.iter().enumerate().filter(|(_, x)| x.is_object()).map(|(i, x)| (i.to_string(), x)).collect(),
+        Value::Object(o) => o.iter().filter(|(_, x)| x.is_object()).map(|(k, x)| (crate::json_view::pointer_escape(k), x)).collect(),
+        _ => vec![],
     }
 }
 
@@ -707,9 +757,19 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
             for (ti, t) in s.tables.iter().enumerate() {
                 // Rows of an array are numbered; rows of an object (the nodes of a text save, or the
                 // named records of a binary one) are its keys, which name the row when `name` is empty.
-                let t_path = resolve(cx.root, t.path);
+                let nested = nested_rows(cx.root, t.path);
+                let t_path = nested.as_ref().map_or_else(|| resolve(cx.root, t.path), |(base, _)| base.clone());
                 let t_path = t_path.as_str();
                 let rows: Vec<(String, String)> = match cx.get(t_path) {
+                    Some(_) if nested.is_some() => {
+                        // A record is named by its own key; array entries are only numbered.
+                        let named = |key: String| {
+                            let own = key.rsplit('/').next().filter(|k| k.parse::<usize>().is_err()).unwrap_or_default();
+                            let own = own.replace("~1", "/").replace("~0", "~");
+                            (key, own)
+                        };
+                        nested.map(|(_, rows)| rows).unwrap_or_default().into_iter().map(named).collect()
+                    }
                     Some(Value::Array(a)) => (0..a.len()).map(|i| (i.to_string(), String::new())).collect(),
                     Some(Value::Object(o)) if !o.is_empty() && o.iter().all(|(k, v)| v.is_object() && !k.starts_with('@')) => {
                         o.keys().map(|k| (k.replace('~', "~0").replace('/', "~1"), k.clone())).collect()
@@ -1130,6 +1190,22 @@ pub(crate) mod tests {
         assert!(only_keeps(&["a", "!b"], &["a"]) && !only_keeps(&["a", "!b"], &["b"]) && !only_keeps(&["a", "!b"], &["c"]));
         // A row listed by the name it is shown with (an id with a name table).
         assert!(only_keeps(&["Roubles"], &["5449016a4bdc2d6f028b456f", "Roubles"]));
+    }
+
+    #[test]
+    fn a_star_step_makes_rows_of_nested_entries() {
+        let root = json!({"bags": {"player_0": {"items": {"0": {"id": "axe"}}}, "a/b": {"items": {"3": {"id": "log"}, "4": 1}}, "c": {"items": []}},
+            "heroes": [{"side": 0, "army": [{"n": 1}, {"n": 2}]}, {"side": -1, "army": [{"n": 3}]}]});
+        let rows = |p: &str| nested_rows(&root, p).map(|(_, r)| r);
+        assert_eq!(rows("/bags/*!player_/items").unwrap(), ["a~1b/items/3"]);
+        assert_eq!(rows("/heroes/*?side=0/army").unwrap(), ["0/army/0", "0/army/1"]);
+        assert_eq!(rows("/heroes/*?side=-1").unwrap(), ["1"]);
+        assert_eq!(rows("/heroes/*").unwrap().len(), 2);
+        assert_eq!(rows("/bags/player_0/*/").unwrap(), ["items/0"]);
+        assert!(rows("/heroes").is_none());
+        assert!(rows("/a/**/b").is_none());
+        assert_eq!(resolve(&root, "/heroes/=?side=-1/army/0/n"), "/heroes/1/army/0/n");
+        assert!(root.pointer(&resolve(&root, "/heroes/=?side=5/army")).is_none());
     }
 
     /// Resident Evil 2 names its items ("id -1") and weapons ("0 id"); an id without a name

@@ -747,6 +747,368 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# data/games (2025 and 2026 games)
+
+Game screen: credits, skill points, upgrade components and skills of every character
+= Экран игры: кредиты, очки навыков, детали для улучшений и навыки каждого персонажа
+
+Game screen: every player's health, hunger, thirst and carried items, and the world's hunger, thirst and stamina rates
+= Экран игры: здоровье, голод, жажда и предметы каждого игрока, а также скорость голода, жажды и расхода выносливости в мире
+
+Game screen: money, level, bait, rod upgrades, the camp loan, quests and the fishing journal
+= Экран игры: деньги, уровень, наживка, улучшения удочки, кредит за лагерь, задания и журнал рыбака
+
+Game screen: research points, ammo and the items in the backpack
+= Экран игры: очки исследований, патроны и предметы в рюкзаке
+
+Game screen: the crew's money, the day and the views counted towards the quota
+= Экран игры: деньги команды, день и просмотры, засчитанные в квоту
+
+SaveProfiles.sav from %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Credits, skill points, upgrade components and skills of every character. Each skill goes up to 20. Close the game first.
+= SaveProfiles.sav из %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Кредиты, очки навыков, детали для улучшений и навыки каждого персонажа. Каждый навык растёт до 20. Сначала закройте игру.
+
+Basic components
+= Простые детали
+
+Advanced components
+= Улучшенные детали
+
+Superior components
+= Превосходные детали
+
+Critical hits
+= Критические удары
+
+Weapon swap
+= Смена оружия
+
+Less spread
+= Меньше разброс
+
+Nimbleness
+= Проворство
+
+More skills
+= Другие навыки
+
+Tactical recharge
+= Перезарядка тактики
+
+webfishing_save_slot_0.sav from %APPDATA%\Godot\app_userdata\webfishing_2_newver. Money, level, bait, rod upgrades, the camp loan, the quests and the fishing journal. Close the game first.
+= webfishing_save_slot_0.sav из %APPDATA%\Godot\app_userdata\webfishing_2_newver. Деньги, уровень, наживка, улучшения удочки, кредит за лагерь, задания и журнал рыбака. Сначала закройте игру.
+
+Loan level
+= Уровень кредита
+
+Loan left to pay
+= Осталось выплатить
+
+Rod upgrades
+= Улучшения удочки
+
+Chance
+= Шанс
+
+Fishing buddy
+= Напарник-рыбак
+
+Bait capacity
+= Запас наживки
+
+Worms
+= Черви
+
+Crickets
+= Сверчки
+
+Leeches
+= Пиявки
+
+Minnows
+= Мальки
+
+Squid
+= Кальмары
+
+Nautiluses
+= Наутилусы
+
+Gilded worms
+= Золотые черви
+
+Goal
+= Цель
+
+Fishing journal
+= Журнал рыбака
+
+Caught
+= Поймано
+
+Record size (cm)
+= Рекордный размер (см)
+
+Save0.bin, Save1.bin or Save2.bin from AppData\LocalLow\Landfall Games\Content Warning\Saves. The crew's money, the day and the views counted towards the quota. Close the game first.
+= Save0.bin, Save1.bin или Save2.bin из AppData\LocalLow\Landfall Games\Content Warning\Saves. Деньги команды, день и просмотры, засчитанные в квоту. Сначала закройте игру.
+
+Day of the current quota
+= День текущей квоты
+
+Views towards the quota
+= Просмотры для квоты
+
+<world name>.sav from %LOCALAPPDATA%\MISERY\Saved\SaveGames. Every player's health, hunger and thirst, how many of each item they carry (roubles too), and the world's hunger, thirst and stamina rates. A rate of 1 is normal. Players are numbered in the order they joined. Large worlds take a few seconds to open. Close the game first.
+= <имя мира>.sav из %LOCALAPPDATA%\MISERY\Saved\SaveGames. Здоровье, голод и жажда каждого игрока, количество переносимых предметов (и рублей), а также скорость голода, жажды и расхода выносливости в мире. Скорость 1 обычная. Игроки пронумерованы в порядке входа. Большие миры открываются несколько секунд. Сначала закройте игру.
+
+Hunger rate
+= Скорость голода
+
+Thirst rate
+= Скорость жажды
+
+World rates
+= Скорости мира
+
+Stamina drain rate
+= Расход выносливости
+
+Carried items
+= Предметы при себе
+
+world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Research points, ammo and the items in your backpack. Close the game first.
+= world.sav в папке SaveSlot или Autosave внутри %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Очки исследований, патроны и предметы в рюкзаке. Сначала закройте игру.
+
+Maps completed
+= Пройдено карт
+
+Rifle ammo
+= Винтовочные патроны
+
+Spread ammo
+= Дробь
+
+Hunter ammo
+= Охотничьи патроны
+
+Special ammo
+= Особые патроны
+
+HUB_Root_<date>.sav or an Autosave_….sav from %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames. Credits, Intel, the Den's limits, each operator's unspent focus points, bonds, spare gear and influence in every zone. In the gear lists, 1 means you own the item and 0 that it was used or sold. Close the game first.
+= HUB_Root_<дата>.sav или Autosave_….sav из %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames. Кредиты, разведданные, лимиты базы, свободные очки концентрации каждого бойца, узы, свободное снаряжение и влияние в каждой зоне. В списках снаряжения 1 означает, что предмет есть, а 0 — что он использован или продан. Сначала закройте игру.
+
+Facility upgrade resource
+= Ресурс для улучшения построек
+
+Roster capacity
+= Вместимость отряда
+
+Field tasks per cycle
+= Полевых заданий за цикл
+
+Field tasks left this cycle
+= Осталось полевых заданий в цикле
+
+Black Market refresh cost
+= Цена обновления чёрного рынка
+
+Zone influence
+= Влияние в зонах
+
+Operators
+= Бойцы
+
+Unspent focus points
+= Свободные очки концентрации
+
+Focus points spent
+= Потраченные очки концентрации
+
+Bonds
+= Узы
+
+Level (-4 to 4)
+= Уровень (от -4 до 4)
+
+Cross-trainings available
+= Доступные совместные тренировки
+
+Utility items
+= Вспомогательные предметы
+
+Weapon modifications
+= Модификации оружия
+
+SaveGame.sav (or SaveGame_Checkpoint_StartOfDay.sav) from %LOCALAPPDATA%\Samson\Saved\SaveGames. Money, debt, skill points, painkillers, health and adrenaline. The skill branches and collectibles are shown only. Close the game first.
+= SaveGame.sav (или SaveGame_Checkpoint_StartOfDay.sav) из %LOCALAPPDATA%\Samson\Saved\SaveGames. Деньги, долг, очки навыков, обезболивающие, здоровье и адреналин. Ветки навыков и предметы коллекции только показываются. Сначала закройте игру.
+
+Samson
+= Самсон
+
+Debt
+= Долг
+
+Painkillers
+= Обезболивающие
+
+Adrenaline
+= Адреналин
+
+Instinct
+= Инстинкт
+
+Aggression
+= Агрессия
+
+Collectibles found
+= Найденные предметы коллекции
+
+Combat magazines
+= Журналы о боях
+
+Car magazines
+= Журналы об автомобилях
+
+Sandwich boards
+= Рекламные щиты
+
+quicksave.saveskirmish (or another .saveskirmish) from a folder in AppData\LocalLow\Unfrozen\HeroesOldenEra\users\<Steam id>\saves\singleplayer. Every side's resources, and the movement, mana, experience and army of side 1's heroes. Side 1 is the first row of Resources. Large maps take a few seconds to open. Close the game first.
+= quicksave.saveskirmish (или другой .saveskirmish) из папки в AppData\LocalLow\Unfrozen\HeroesOldenEra\users\<Steam ID>\saves\singleplayer. Ресурсы каждой стороны, а также запас хода, мана, опыт и армия героев стороны 1. Сторона 1 — первая строка ресурсов. Большие карты открываются несколько секунд. Сначала закройте игру.
+
+Alchemical dust
+= Алхимическая пыль
+
+Side 1's heroes
+= Герои стороны 1
+
+Side 1's armies
+= Армии стороны 1
+
+9KingsSettings.json from AppData\LocalLow\SadSocket\9Kings. The experience of every king, which kings and challenges are unlocked, and the extra game modes. Level 99 takes 727,850 experience. Close the game first.
+= 9KingsSettings.json из AppData\LocalLow\SadSocket\9Kings. Опыт каждого короля, открытые короли и испытания и дополнительные режимы игры. Для уровня 99 нужно 727 850 опыта. Сначала закройте игру.
+
+Kings
+= Короли
+
+Runs won
+= Выигранные забеги
+
+Game modes
+= Режимы игры
+
+Quest mode unlocked
+= Режим заданий открыт
+
+Multiplayer unlocked
+= Мультиплеер открыт
+
+Perfect wins
+= Идеальные победы
+
+Profile_1.survival from AppData\LocalLow\Pine Creek Games\Winter Burrow. Skill points, money, friendships, and how many of each item you carry or keep in chests. Close the game first.
+= Profile_1.survival из AppData\LocalLow\Pine Creek Games\Winter Burrow. Очки навыков, деньги, дружба и количество каждого предмета с собой и в сундуках. Сначала закройте игру.
+
+Your mouse
+= Ваша мышь
+
+Challenge mode
+= Режим испытания
+
+Friendship level
+= Уровень дружбы
+
+Chests and storage
+= Сундуки и хранилища
+
+Sulfur_SaveSlot_1.sss from AppData\LocalLow\Perfect Random\Sulfur. SulfCoins and every kind of ammo you carry, plus the hardcore and cheat flags. Close the game first.
+= Sulfur_SaveSlot_1.sss из AppData\LocalLow\Perfect Random\Sulfur. SulfCoins и все виды патронов с собой, а также отметки хардкора и читов. Сначала закройте игру.
+
+Hardcore run is over
+= Хардкорный забег окончен
+
+Cheats were used
+= Использовались читы
+
+Close the game first. The load menu keeps showing the old amounts until the game saves again.
+= Сначала закройте игру. Меню загрузки показывает старые значения, пока игра не сохранится снова.
+
+Close the game first. Gear an operator is wearing is left out of the lists.
+= Сначала закройте игру. Снаряжение, надетое на бойцов, в списки не входит.
+
+Game screen: credits, Intel, roster and field task limits, operators' focus points, bonds, spare gear and the influence in every zone
+= Экран игры: кредиты, разведданные, лимиты отряда и полевых заданий, очки концентрации бойцов, узы, свободное снаряжение и влияние в каждой зоне
+
+Game screen: money, debt, skill points, painkillers, health and adrenaline
+= Экран игры: деньги, долг, очки навыков, обезболивающие, здоровье и адреналин
+
+Game screen: every side's resources, and the movement, mana, experience and armies of side 1's heroes
+= Экран игры: ресурсы каждой стороны, а также запас хода, мана, опыт и армии героев стороны 1
+
+Game screen: each king's experience, the unlocked kings and challenges, and the extra game modes
+= Экран игры: опыт каждого короля, открытые короли и испытания и дополнительные режимы игры
+
+Game screen: skill points, money, friendships and the items in the backpack and chests
+= Экран игры: очки навыков, деньги, дружба и предметы в рюкзаке и сундуках
+
+Game screen: SulfCoins, every kind of ammo carried, and the hardcore and cheat flags
+= Экран игры: SulfCoins, все виды патронов с собой и отметки хардкора и читов
+
+9mm ammo
+= Патроны 9 мм
+
+12 gauge shells
+= Патроны 12 калибра
+
+.50 BMG ammo
+= Патроны .50 BMG
+
+5.56 ammo
+= Патроны 5.56
+
+7.62 ammo
+= Патроны 7.62
+
+Energy cells
+= Энергоячейки
+
+SulfCoins
+= SulfCoins
+
+Zone Aurek
+= Зона Aurek
+
+Zone Besh
+= Зона Besh
+
+Zone Cresh
+= Зона Cresh
+
+Zone Dorn
+= Зона Dorn
+
+Zone Esk
+= Зона Esk
+
+Zone Forn
+= Зона Forn
+
+Zone Grek
+= Зона Grek
+
+Zone Herf
+= Зона Herf
+
+Zone Isk
+= Зона Isk
+
+Zone Jenth
+= Зона Jenth
+
+Zone Krill
+= Зона Krill
+
+Zone Leth
+= Зона Leth
+
 # src/fmt/bethesda.rs, src/game_ui/dashboards.rs
 
 Gold, skills and the number of each carried item can be changed.
@@ -760,6 +1122,7 @@ Gold and the number of each carried item can be changed. Skills can't be changed
 
 A perk can be raised to its top rank. This uses no perk points, and ranks can't be taken away. Skill and perk requirements aren't checked. Vampire Lord and werewolf perks aren't listed.
 = Перк можно поднять до высшего ранга. Очки перков не тратятся, а ранги нельзя убрать. Требования к навыкам и другим перкам не проверяются. Перки вампира-лорда и оборотня не показаны.
+
 Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
 = Деньги, социальные качества, ранги конфидантов, предметы, Персоны Джокера и компендиум, а также уровень, характеристики и навыки каждого из Phantom Thieves.
 
@@ -961,6 +1324,7 @@ Plated
 
 Powered
 = Силовая
+
 # src/game_ui/simple/specs/part_02.rs
 
 A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.
