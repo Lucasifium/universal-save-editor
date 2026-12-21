@@ -15,6 +15,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [IdolRecomp-Saints-Row-The-Third save format notes (Saints Row: The Third save offsets and checksum)](https://github.com/PurrsianMilkman/IdolRecomp-Saints-Row-The-Third) | Purrsian | MIT |
 | [Elden Ring, Dark Souls III, Dark Souls II save editors (item, weapon and flag tables)](https://github.com/alfizari/Elden-Ring-Save-Editor) | alfizari | MIT |
 | [Elden Ring Nightreign save editor (save layout; relic, effect and effect pool tables)](https://github.com/alfizari/Elden-Ring-Nightreign-Save-Editor) | alfizari | MIT |
+| [er-save-manager 1.7.0 (Dark Souls and Dark Souls III carry limits, durabilities and event flags)](https://github.com/Hapfel1/er-save-manager) | Hapfel | MIT |
+| [SoulSplitter (Dark Souls bonfire ids and names, boss and event flags)](https://github.com/FrankvdStam/SoulSplitter) | FrankvdStam and contributors | GPL-3.0 |
 | [Dark Souls Remastered and Sekiro save editors (item tables)](https://github.com/alfizari/Sekiro-Save-Editor) | alfizari | Apache-2.0 |
 | [Nioh 2 save editor (save offsets, item and gear slot layout, item and effect names)](https://github.com/alfizari/Nioh-2-Save-Editor) | alfizari | Apache-2.0 |
 | [EldenRing-SaveForge (Elden Ring carry and storage limits, upgrade levels and affinities of the Shadow of the Erdtree weapon types, which weapons take which Ashes of War, and bell bearing flags)](https://github.com/oisis/EldenRing-SaveForge) | oisis | GPL-3.0 |
@@ -309,6 +311,7 @@ Copyright notices of the projects above whose code or tables were used:
 
 - Elden Ring, Dark Souls III, Dark Souls II save editors (item, weapon and flag tables): Copyright (c) 2024 Ahmed. Licensed under MIT.
 - Elden Ring Nightreign save editor (relic, effect and effect pool tables): Copyright (c) 2024 Ahmed. Licensed under MIT.
+- er-save-manager 1.7.0 (Dark Souls and Dark Souls III carry limits, durabilities and event flags): Copyright (c) 2026 Hapfel. Licensed under MIT.
 - Dark Souls Remastered and Sekiro save editors (item tables): alfizari. Licensed under Apache-2.0.
 - Nioh 2 save editor (item and effect names): alfizari. Licensed under Apache-2.0.
 - EldenRing-SaveForge (Elden Ring carry and storage limits, weapon and Ash of War data, bell bearing flags): oisis. Licensed under GPL-3.0.

@@ -1200,6 +1200,19 @@ Researched technologies: {0}
 Manpower counts thousands. Stability runs from 0 to 100.
 = Siła ludzka jest liczona w tysiącach. Stabilność mieści się w zakresie od 0 do 100.
 
+# src/fmt/bethesda.rs, src/game_ui/dashboards.rs
+
+Gold, skills and the number of each carried item can be changed.
+= Można zmienić złoto, umiejętności i liczbę każdego noszonego przedmiotu.
+
+Skills can be changed. Items and gold can't be read in this save.
+= Można zmienić umiejętności. Przedmiotów i złota nie da się odczytać w tym zapisie.
+
+Gold and the number of each carried item can be changed. Skills can't be changed here.
+= Można zmienić złoto i liczbę każdego noszonego przedmiotu. Umiejętności nie można tu zmienić.
+
+A perk can be raised to its top rank. This uses no perk points, and ranks can't be taken away. Skill and perk requirements aren't checked. Vampire Lord and werewolf perks aren't listed.
+= Atut można podnieść do najwyższej rangi. Nie zużywa to punktów atutów, a rang nie można usunąć. Wymagania umiejętności i innych atutów nie są sprawdzane. Atuty Władcy Wampirów i wilkołaka nie są wymienione.
 Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
 = Pieniądze, cechy społeczne, rangi powierników, przedmioty, Persony Jokera i kompendium oraz poziom, statystyki i umiejętności każdego z Phantom Thieves.
 
@@ -28439,9 +28452,6 @@ Game screen: drachmae, XP, ability points and hard leather. The save is unscramb
 Game screen: each character's health, attack, defence, special bars and skill slots. The encrypted save is opened and its checksum kept right. Checked on a public save
 = Ekran gry: zdrowie, atak, obrona, paski specjalne i sloty umiejętności każdej postaci. Zaszyfrowany zapis jest otwierany, a jego suma kontrolna pozostaje poprawna. Sprawdzono na publicznym zapisie
 
-Game screen: each character's name, soul level, souls, humanity and the eight attributes, with HP and stamina shown (the item list of this edition is not read yet). The save's MD5 checksums are rewritten. Checked on a public save (the character stats read as plausible values and a changed save keeps its checksums)
-= Ekran gry: imię, poziom duszy, dusze, człowieczeństwo i osiem atrybutów każdej postaci, z pokazanymi HP i wytrzymałością (lista przedmiotów tej edycji nie jest jeszcze odczytywana). Sumy kontrolne MD5 zapisu są zapisywane ponownie. Sprawdzono na publicznym zapisie (statystyki postaci odczytują się jako wiarygodne wartości, a zmieniony zapis zachowuje swoje sumy kontrolne)
-
 Game screen: each custom character's level, experience, attribute points and the six attributes. Checked on a public save
 = Ekran gry: poziom, doświadczenie, punkty atrybutów i sześć atrybutów każdej własnej postaci. Sprawdzono na publicznym zapisie
 
@@ -37515,9 +37525,6 @@ Unlock base game bonfires
 Unlock DLC bonfires
 = Odblokuj ogniska z DLC
 
-A ticked area has all its bonfires lit, so you can warp to them. Areas marked (DLC) need the DLC. An area with only some bonfires lit shows unticked.
-= Zaznaczony obszar ma zapalone wszystkie ogniska, więc możesz się do nich przenieść. Obszary oznaczone (DLC) wymagają DLC. Obszar z zapalonymi tylko niektórymi ogniskami jest pokazany jako niezaznaczony.
-
 A ticked boss is marked defeated: the fight is gone and its rewards and story steps don't happen, so quests that wait for a boss can get stuck. Unticking brings the boss back to fight again.
 = Zaznaczony boss jest oznaczony jako pokonany: walka znika, nie otrzymasz nagród ani kroków fabuły, więc zadania czekające na bossa mogą utknąć. Odznaczenie przywraca bossa do ponownej walki.
 
@@ -39635,9 +39642,6 @@ Arrows and bolts
 Potions and food
 = Mikstury i jedzenie
 
-Gold and the number of each carried item can be changed. Skills and perks can't be changed here.
-= Można zmienić złoto i liczbę każdego noszonego przedmiotu. Umiejętności i atutów nie można tu zmienić.
-
 How many of each item the character carries. Items without a name (weapons, armour, books, items from mods) are shown by the game's item number. Quest items are shown but can't be changed.
 = Ile sztuk każdego przedmiotu nosi postać. Przedmioty bez nazwy (broń, pancerze, książki, przedmioty z modów) są pokazywane pod numerem przedmiotu z gry. Przedmioty fabularne są pokazywane, ale nie można ich zmienić.
 
@@ -40013,7 +40017,7 @@ Bobbleheads
 = Figurki
 
 The rank of each base-game perk; for a magazine, the issues read. A perk of the S.P.E.C.I.A.L. chart can be raised to its top rank (it uses no perk points, and ranks can't be taken away), and so can the issues read of a magazine whose issues all raise one perk. Level and S.P.E.C.I.A.L. requirements aren't checked. Perks from add-ons aren't listed.
-= Ranga każdego atutu z podstawowej gry; w przypadku czasopisma – przeczytane numery. Atut z tablicy S.P.E.C.I.A.L. można podnieść do najwyższej rangi (nie zużywa punktów atutów, a rang nie można usunąć), podobnie jak przeczytane numery czasopisma, którego wszystkie numery podnoszą ten sam atut. Wymagania poziomu i S.P.E.C.I.A.L. Atuty z dodatków nie są wymienione.
+= Ranga każdego atutu z podstawowej gry; w przypadku czasopisma – przeczytane numery. Atut z tablicy S.P.E.C.I.A.L. można podnieść do najwyższej rangi (nie zużywa punktów atutów, a rang nie można usunąć), podobnie jak przeczytane numery czasopisma, którego wszystkie numery podnoszą ten sam atut. Wymagania poziomu i S.P.E.C.I.A.L. nie są sprawdzane. Atuty z dodatków nie są wymienione.
 
 Base-game items the character doesn't carry. Set a count and save; the items join the inventory.
 = Przedmioty z podstawowej gry, których postać nie nosi. Ustaw liczbę i zapisz; przedmioty trafią do ekwipunku.
@@ -40026,12 +40030,6 @@ Enchanting
 
 Each skill's level, 15 to 100. The Skill Increases statistic moves with it; the character's level and perk points don't change.
 = Poziom każdej umiejętności, od 15 do 100. Statystyka „Skill Increases” zmienia się razem z nim; poziom postaci i punkty atutów się nie zmieniają.
-
-Gold, skills and the number of each carried item can be changed. Perks can't be changed here.
-= Można zmienić złoto, umiejętności i liczbę każdego noszonego przedmiotu. Atutów nie można tu zmienić.
-
-Skills can be changed. Items, gold and perks can't be read in this save.
-= Można zmienić umiejętności. Przedmiotów, złota i atutów nie da się odczytać w tym zapisie.
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves
 = Ekran gry: gil, postęp fabuły i bilans Triple Triad, doświadczenie, HP i premie do statystyk drużyny, cała zgromadzona magia, Guardian Forces, torba i karty Triple Triad (także zapisy wersji PC z 2000 roku). Zapis jest rozpakowywany i pakowany ponownie, a jego CRC jest zapisywane od nowa. Sprawdzono na publicznych zapisach
@@ -41271,6 +41269,102 @@ Learn
 
 Learn ability
 = Naucz umiejętności
+
+Estus Flasks
+= Butelki Estusa
+
+Estus Flask uses
+= Użycia butelki Estusa
+
+Ashen Estus Flask uses
+= Użycia popielnej butelki Estusa
+
+Flask level
+= Poziom butelek
+
+The two flasks share up to 15 uses. A new number counts from your next rest at a bonfire. Both flasks have the same level, up to +10.
+= Obie butelki dzielą się maksymalnie 15 użyciami. Nowa liczba działa od następnego odpoczynku przy ognisku. Obie butelki mają ten sam poziom, najwyżej +10.
+
+Attuned spells
+= Dostrojone zaklęcia
+
+Attunement slot {0}
+= Miejsce na zaklęcie {0}
+
+Your Attunement is too low to attune a spell. Raise it to get the first slot.
+= Twój Attunement jest za niski, by dostroić zaklęcie. Podnieś go, aby dostać pierwsze miejsce.
+
+Pick from the spells you carry. Your Attunement decides how many slots you have. A spell stays in your items while it is attuned.
+= Wybierz spośród zaklęć, które masz przy sobie. Attunement decyduje o liczbie miejsc. Dostrojone zaklęcie pozostaje w przedmiotach.
+
+A ticked bonfire is lit, so you can warp to it. Areas marked (DLC) need the DLC.
+= Zaznaczone ognisko jest zapalone, więc możesz się do niego przenieść. Obszary oznaczone (DLC) wymagają DLC.
+
+A ticked gesture is unlocked, so you can pick it in the gesture menu.
+= Zaznaczony gest jest odblokowany, więc możesz go wybrać w menu gestów.
+
+Unlock every gesture
+= Odblokuj wszystkie gesty
+
+Items, Key items, Storage, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's level and infusion, or pick something for one of the empty slots at the end to add it.
+= Przedmioty, Przedmioty fabularne, Magazyn, Broń, Pancerze i Pierścienie pokazują, co masz: zmień przedmiot lub jego ilość, poziom i infuzję broni albo wybierz coś dla jednego z pustych miejsc na końcu, aby to dodać.
+
+Soul level, HP, FP and Stamina are worked out from your attributes.
+= Poziom duszy, PZ, PS i wytrzymałość wynikają z atrybutów.
+
+The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
+= Ekran wczytywania pokazuje stary poziom, dopóki nie zapiszesz w grze. Zamknij grę przed zapisaniem. Użyj Narzędzia › Otwórz inny plik z tego archiwum, aby wybrać inne miejsce postaci.
+
+Rings
+= Pierścienie
+
+Talismans
+= Talizmany
+
+Ashes of War
+= Popioły wojny
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 13 characters.
+= Nowe imię pojawi się w grze po wczytaniu i zapisaniu postaci; do tego czasu lista postaci może pokazywać stare. Do 13 znaków.
+
+Covenant
+= Przymierze
+
+Covenants
+= Przymierza
+
+Each one gives 20 Estus.
+= Każde daje 20 Estusa.
+
+Kindle every lit bonfire
+= Rozpal wszystkie zapalone ogniska
+
+The Estus Flask goes up to +7. A higher level restores more HP.
+= Butelka Estusa ma najwyżej poziom +7. Wyższy poziom przywraca więcej PZ.
+
+The bonfires you have lit in the maps you have been to. 0 is lit (5 Estus) and 3 is kindled as far as it goes (20 Estus).
+= Ogniska, które rozpalono na odwiedzonych mapach. 0 to ognisko zapalone (5 Estusa), a 3 rozpalone do końca (20 Estusa).
+
+What you have offered to each covenant decides your rank in it. Rewards for a rank are still given by the covenant in the game.
+= To, co ofiarowano przymierzu, decyduje o randze. Nagrody za rangę nadal daje przymierze w grze.
+
+Worked out from your attributes.
+= Wynika z atrybutów.
+
+Soul level, HP and Stamina are worked out from your attributes.
+= Poziom duszy, PZ i wytrzymałość wynikają z atrybutów.
+
+Items, Key items, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
+= Przedmioty, Przedmioty fabularne, Broń, Pancerze i Pierścienie pokazują, co masz: zmień przedmiot lub jego ilość, poziom broni lub pancerza, infuzję broni albo wybierz coś dla jednego z pustych miejsc na końcu, aby to dodać.
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 14 characters.
+= Nowe imię pojawi się w grze po wczytaniu i zapisaniu postaci; do tego czasu lista postaci może pokazywać stare. Do 14 znaków.
+
+Soul level is worked out from your attributes.
+= Poziom duszy wynika z atrybutów.
+
+Items, Item box, Weapons, Armor, Rings and Key items list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
+= Przedmioty, Skrzynia na przedmioty, Broń, Pancerze, Pierścienie i Przedmioty fabularne pokazują, co masz: zmień przedmiot lub jego ilość, poziom broni lub pancerza, infuzję broni albo wybierz coś dla jednego z pustych miejsc na końcu, aby to dodać.
 
 # src/game_ui/simple/classic_specs.rs
 

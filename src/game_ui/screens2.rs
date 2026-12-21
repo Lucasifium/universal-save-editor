@@ -408,7 +408,8 @@ pub fn eu4(ui: &mut Ui, cx: &mut GameCtx) {
     let c = join("/countries", &tag);
     let date = cx.text("/date").unwrap_or_default();
     let name = cx.text(&format!("{c}/name")).or_else(|| cx.text("/displayed_country_name")).filter(|n| !n.is_empty()).unwrap_or_else(|| tag.clone());
-    hero(ui, accent, &name, &format!("{date}  \u{00B7}  {tag}  \u{00B7}  Europa Universalis IV"), |ui| {
+    let tag = if name == tag { String::new() } else { format!("{tag}  \u{00B7}  ") };
+    hero(ui, accent, &name, &format!("{date}  \u{00B7}  {tag}Europa Universalis IV"), |ui| {
         for (label, k) in EU4_TILES {
             cx.tile(ui, label, &join(&c, k), accent);
         }
@@ -431,7 +432,8 @@ pub fn eu4(ui: &mut Ui, cx: &mut GameCtx) {
             return;
         }
         let q = filter_box(ui, "eu4", tr("e.g. mercantilism"));
-        let rows = scalar_rows(cx, &c, |k, v| v.is_number() && (q.is_empty() || k.contains(&q)));
+        // Codes without a known name (compressed ironman saves) stay in Advanced.
+        let rows = scalar_rows(cx, &c, |k, v| v.is_number() && !k.starts_with("0x") && (q.is_empty() || k.contains(&q)));
         egui::ScrollArea::vertical().show_list(ui, "eu4_c", 360.0, |ui| value_rows(ui, cx, "eu4_rows", &rows));
     });
     ui.weak(tr("Stability runs \u{2212}3 to 3; prestige and legitimacy up to 100. Ironman saves are edited in place and stay ironman; the game may stop awarding achievements for an edited campaign."));

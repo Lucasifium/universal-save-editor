@@ -1200,6 +1200,19 @@ Researched technologies: {0}
 Manpower counts thousands. Stability runs from 0 to 100.
 = 인력은 천 단위입니다. 안정도는 0에서 100까지입니다.
 
+# src/fmt/bethesda.rs, src/game_ui/dashboards.rs
+
+Gold, skills and the number of each carried item can be changed.
+= 골드, 기술, 지닌 각 아이템의 수를 바꿀 수 있습니다.
+
+Skills can be changed. Items and gold can't be read in this save.
+= 기술을 바꿀 수 있습니다. 이 세이브에서는 아이템과 골드를 읽을 수 없습니다.
+
+Gold and the number of each carried item can be changed. Skills can't be changed here.
+= 골드와 소지한 각 아이템의 개수를 변경할 수 있습니다. 스킬은 여기서 변경할 수 없습니다.
+
+A perk can be raised to its top rank. This uses no perk points, and ranks can't be taken away. Skill and perk requirements aren't checked. Vampire Lord and werewolf perks aren't listed.
+= 퍽은 최고 랭크까지 올릴 수 있습니다. 퍽 포인트를 쓰지 않으며 랭크를 내릴 수는 없습니다. 기술과 선행 퍽 조건은 확인하지 않습니다. 흡혈귀 군주와 늑대인간 퍽은 표시되지 않습니다.
 Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
 = 돈, 소셜 스탯, 협력자 랭크, 아이템, 조커의 페르소나와 페르소나 전서, 그리고 괴도단 각자의 레벨, 능력치, 스킬.
 
@@ -28439,9 +28452,6 @@ Game screen: drachmae, XP, ability points and hard leather. The save is unscramb
 Game screen: each character's health, attack, defence, special bars and skill slots. The encrypted save is opened and its checksum kept right. Checked on a public save
 = 게임 화면: 각 캐릭터의 체력, 공격, 방어, 특수 게이지, 스킬 슬롯. 암호화된 세이브를 열고 체크섬은 올바르게 유지합니다. 공개 세이브로 확인했습니다
 
-Game screen: each character's name, soul level, souls, humanity and the eight attributes, with HP and stamina shown (the item list of this edition is not read yet). The save's MD5 checksums are rewritten. Checked on a public save (the character stats read as plausible values and a changed save keeps its checksums)
-= 게임 화면: 각 캐릭터의 이름, 소울 레벨, 소울, 인간성, 여덟 가지 속성과 표시되는 HP 및 스태미나(이 에디션의 아이템 목록은 아직 읽지 않음). 세이브의 MD5 체크섬은 다시 기록됩니다. 공개 세이브로 확인했습니다
-
 Game screen: each custom character's level, experience, attribute points and the six attributes. Checked on a public save
 = 게임 화면: 각 커스텀 캐릭터의 레벨, 경험치, 속성 포인트, 여섯 가지 속성. 공개 세이브로 확인했습니다
 
@@ -37515,9 +37525,6 @@ Unlock base game bonfires
 Unlock DLC bonfires
 = DLC 화톳불 해금
 
-A ticked area has all its bonfires lit, so you can warp to them. Areas marked (DLC) need the DLC. An area with only some bonfires lit shows unticked.
-= 체크한 지역은 모든 화톳불이 켜진 상태가 되어 그곳으로 이동할 수 있습니다. (DLC)로 표시된 지역은 DLC가 필요합니다. 일부 화톳불만 켜진 지역은 체크 해제로 표시됩니다.
-
 A ticked boss is marked defeated: the fight is gone and its rewards and story steps don't happen, so quests that wait for a boss can get stuck. Unticking brings the boss back to fight again.
 = 체크한 보스는 처치한 것으로 표시됩니다. 전투가 사라지고 보상과 스토리 진행도 일어나지 않으므로, 보스를 기다리는 퀘스트가 막힐 수 있습니다. 체크를 해제하면 보스가 돌아와 다시 싸울 수 있습니다.
 
@@ -39635,9 +39642,6 @@ Arrows and bolts
 Potions and food
 = 물약과 음식
 
-Gold and the number of each carried item can be changed. Skills and perks can't be changed here.
-= 골드와 소지한 각 아이템의 개수를 변경할 수 있습니다. 스킬과 특전은 여기서 변경할 수 없습니다.
-
 How many of each item the character carries. Items without a name (weapons, armour, books, items from mods) are shown by the game's item number. Quest items are shown but can't be changed.
 = 캐릭터가 소지한 각 아이템의 개수입니다. 이름이 없는 아이템(무기, 방어구, 책, 모드 아이템)은 게임의 아이템 번호로 표시됩니다. 퀘스트 아이템은 표시되지만 변경할 수 없습니다.
 
@@ -40013,7 +40017,7 @@ Bobbleheads
 = 버블헤드
 
 The rank of each base-game perk; for a magazine, the issues read. A perk of the S.P.E.C.I.A.L. chart can be raised to its top rank (it uses no perk points, and ranks can't be taken away), and so can the issues read of a magazine whose issues all raise one perk. Level and S.P.E.C.I.A.L. requirements aren't checked. Perks from add-ons aren't listed.
-= 본편 퍽의 랭크입니다. 잡지는 읽은 호수입니다. S.P.E.C.I.A.L. 차트의 퍽은 최고 랭크까지 올릴 수 있으며(퍽 포인트를 쓰지 않고, 랭크를 내릴 수는 없음), 모든 호가 같은 퍽을 올리는 잡지의 읽은 호수도 마찬가지입니다. 레벨과 S.P.E.C.I.A.L. 애드온 퍽은 표시되지 않습니다.
+= 본편 퍽의 랭크입니다. 잡지는 읽은 호수입니다. S.P.E.C.I.A.L. 차트의 퍽은 최고 랭크까지 올릴 수 있으며(퍽 포인트를 쓰지 않고, 랭크를 내릴 수는 없음), 모든 호가 같은 퍽을 올리는 잡지의 읽은 호수도 마찬가지입니다. 레벨과 S.P.E.C.I.A.L. 조건은 확인하지 않습니다. 애드온 퍽은 표시되지 않습니다.
 
 Base-game items the character doesn't carry. Set a count and save; the items join the inventory.
 = 캐릭터가 갖고 있지 않은 본편 아이템입니다. 개수를 정하고 저장하면 인벤토리에 들어갑니다.
@@ -40026,12 +40030,6 @@ Enchanting
 
 Each skill's level, 15 to 100. The Skill Increases statistic moves with it; the character's level and perk points don't change.
 = 각 기술의 레벨(15~100)입니다. 통계 "Skill Increases"도 함께 바뀝니다. 캐릭터 레벨과 퍽 포인트는 바뀌지 않습니다.
-
-Gold, skills and the number of each carried item can be changed. Perks can't be changed here.
-= 골드, 기술, 지닌 각 아이템의 수를 바꿀 수 있습니다. 퍽은 여기서 바꿀 수 없습니다.
-
-Skills can be changed. Items, gold and perks can't be read in this save.
-= 기술을 바꿀 수 있습니다. 이 세이브에서는 아이템, 골드, 퍽을 읽을 수 없습니다.
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves
 = 게임 화면: 길, 스토리 진행도와 트리플 트라이어드 전적, 파티의 경험치·HP·능력치 보너스, 보유한 모든 마법, 가디언 포스, 가방, 트리플 트라이어드 카드(2000년 PC 버전의 저장 파일 포함). 저장 파일은 압축을 풀었다가 다시 압축하며 CRC도 다시 기록됩니다. 공개 저장 파일로 확인했습니다
@@ -41273,6 +41271,102 @@ Learn
 
 Learn ability
 = 능력 습득
+
+Estus Flasks
+= 에스트 병
+
+Estus Flask uses
+= 에스트 병 사용 횟수
+
+Ashen Estus Flask uses
+= 재의 에스트 병 사용 횟수
+
+Flask level
+= 병 강화 단계
+
+The two flasks share up to 15 uses. A new number counts from your next rest at a bonfire. Both flasks have the same level, up to +10.
+= 두 병의 사용 횟수는 합쳐서 최대 15회입니다. 바꾼 횟수는 다음에 화톳불에서 쉴 때부터 적용됩니다. 두 병의 강화 단계는 같으며 최대 +10입니다.
+
+Attuned spells
+= 기억한 마법
+
+Attunement slot {0}
+= 기억 슬롯 {0}
+
+Your Attunement is too low to attune a spell. Raise it to get the first slot.
+= Attunement가 낮아 마법을 기억할 수 없습니다. 올리면 첫 번째 슬롯이 열립니다.
+
+Pick from the spells you carry. Your Attunement decides how many slots you have. A spell stays in your items while it is attuned.
+= 소지한 마법 중에서 고르세요. 슬롯 수는 Attunement에 따라 정해집니다. 기억한 마법은 아이템에 남아 있습니다.
+
+A ticked bonfire is lit, so you can warp to it. Areas marked (DLC) need the DLC.
+= 체크한 화톳불은 켜진 상태가 되어 그곳으로 이동할 수 있습니다. (DLC)로 표시된 지역은 DLC가 필요합니다.
+
+A ticked gesture is unlocked, so you can pick it in the gesture menu.
+= 체크한 제스처는 해금되어 제스처 메뉴에서 고를 수 있습니다.
+
+Unlock every gesture
+= 모든 제스처 해금
+
+Items, Key items, Storage, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's level and infusion, or pick something for one of the empty slots at the end to add it.
+= 아이템, 핵심 아이템, 보관함, 무기, 방어구, 반지에 가진 것이 나옵니다. 아이템이나 수량, 무기의 강화 단계와 주입을 바꾸거나, 끝에 있는 빈 슬롯에서 골라 추가하세요.
+
+Soul level, HP, FP and Stamina are worked out from your attributes.
+= 영혼 레벨, HP, FP, 스태미나는 능력치에서 계산됩니다.
+
+The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
+= 게임 안에서 저장하기 전까지 로딩 화면에는 이전 레벨이 표시됩니다. 저장하기 전에 게임을 닫으세요. 다른 캐릭터 슬롯을 고르려면 도구 › 이 아카이브의 다른 파일 열기를 사용하세요.
+
+Rings
+= 반지
+
+Talismans
+= 탈리스만
+
+Ashes of War
+= 전회의 재
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 13 characters.
+= 새 이름은 캐릭터를 불러와 저장하면 게임에 표시됩니다. 그전에는 캐릭터 목록에 이전 이름이 남아 있을 수 있습니다. 최대 13자.
+
+Covenant
+= 서약
+
+Covenants
+= 서약 목록
+
+Each one gives 20 Estus.
+= 각각 에스트 20개를 줍니다.
+
+Kindle every lit bonfire
+= 켜진 화톳불 모두 키우기
+
+The Estus Flask goes up to +7. A higher level restores more HP.
+= 에스트 병은 +7까지 강화됩니다. 단계가 높을수록 HP를 더 많이 회복합니다.
+
+The bonfires you have lit in the maps you have been to. 0 is lit (5 Estus) and 3 is kindled as far as it goes (20 Estus).
+= 방문한 지역에서 켠 화톳불입니다. 0은 켜기만 한 상태(에스트 5개), 3은 끝까지 키운 상태(에스트 20개)입니다.
+
+What you have offered to each covenant decides your rank in it. Rewards for a rank are still given by the covenant in the game.
+= 각 서약에 바친 수로 등급이 정해집니다. 등급 보상은 게임 안에서 서약을 통해 받습니다.
+
+Worked out from your attributes.
+= 능력치에서 계산됩니다.
+
+Soul level, HP and Stamina are worked out from your attributes.
+= 영혼 레벨, HP, 스태미나는 능력치에서 계산됩니다.
+
+Items, Key items, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
+= 아이템, 핵심 아이템, 무기, 방어구, 반지에 가진 것이 나옵니다. 아이템이나 수량, 무기와 방어구의 강화 단계, 무기의 주입을 바꾸거나, 끝에 있는 빈 슬롯에서 골라 추가하세요.
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 14 characters.
+= 새 이름은 캐릭터를 불러와 저장하면 게임에 표시됩니다. 그전에는 캐릭터 목록에 이전 이름이 남아 있을 수 있습니다. 최대 14자.
+
+Soul level is worked out from your attributes.
+= 영혼 레벨은 능력치에서 계산됩니다.
+
+Items, Item box, Weapons, Armor, Rings and Key items list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
+= 아이템, 아이템 상자, 무기, 방어구, 반지, 핵심 아이템에 가진 것이 나옵니다. 아이템이나 수량, 무기와 방어구의 강화 단계, 무기의 주입을 바꾸거나, 끝에 있는 빈 슬롯에서 골라 추가하세요.
 
 # src/game_ui/simple/classic_specs.rs
 
