@@ -1218,6 +1218,367 @@ Researched technologies: {0}
 
 Manpower counts thousands. Stability runs from 0 to 100.
 = 인력은 천 단위입니다. 안정도는 0에서 100까지입니다.
+# data/games (2025 and 2026 games)
+
+Game screen: credits, skill points, upgrade components and skills of every character
+= 게임 화면: 각 캐릭터의 크레딧, 스킬 포인트, 강화 부품, 스킬
+
+Game screen: every player's health, hunger, thirst and carried items, and the world's hunger, thirst and stamina rates
+= 게임 화면: 각 플레이어의 체력, 허기, 갈증, 소지품과 월드의 허기, 갈증, 스태미나 속도
+
+Game screen: money, level, bait, rod upgrades, the camp loan, quests and the fishing journal
+= 게임 화면: 돈, 레벨, 미끼, 낚싯대 강화, 캠프 대출, 퀘스트, 낚시 일지
+
+Game screen: research points, ammo and the items in the backpack
+= 게임 화면: 연구 포인트, 탄약, 배낭 속 아이템
+
+Game screen: the crew's money, the day and the views counted towards the quota
+= 게임 화면: 팀의 돈, 날짜, 할당량에 반영된 조회수
+
+SaveProfiles.sav from %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Credits, skill points, upgrade components and skills of every character. Each skill goes up to 20. Close the game first.
+= %LOCALAPPDATA%\TheAscent\Saved\SaveGames의 SaveProfiles.sav. 각 캐릭터의 크레딧, 스킬 포인트, 강화 부품, 스킬을 편집합니다. 스킬은 20까지 올라갑니다. 게임을 종료하세요.
+
+Basic components
+= 기본 부품
+
+Advanced components
+= 고급 부품
+
+Superior components
+= 최상급 부품
+
+Critical hits
+= 치명타
+
+Weapon swap
+= 무기 교체
+
+Less spread
+= 탄 퍼짐 감소
+
+Nimbleness
+= 민첩함
+
+More skills
+= 기타 스킬
+
+Tactical recharge
+= 전술 장비 충전
+
+webfishing_save_slot_0.sav from %APPDATA%\Godot\app_userdata\webfishing_2_newver. Money, level, bait, rod upgrades, the camp loan, the quests and the fishing journal. Close the game first.
+= %APPDATA%\Godot\app_userdata\webfishing_2_newver의 webfishing_save_slot_0.sav. 돈, 레벨, 미끼, 낚싯대 강화, 캠프 대출, 퀘스트, 낚시 일지를 편집합니다. 게임을 종료하세요.
+
+Loan level
+= 대출 단계
+
+Loan left to pay
+= 남은 대출금
+
+Rod upgrades
+= 낚싯대 강화
+
+Chance
+= 확률
+
+Fishing buddy
+= 낚시 친구
+
+Bait capacity
+= 미끼 한도
+
+Worms
+= 지렁이
+
+Crickets
+= 귀뚜라미
+
+Leeches
+= 거머리
+
+Minnows
+= 피라미
+
+Squid
+= 오징어
+
+Nautiluses
+= 앵무조개
+
+Gilded worms
+= 황금 지렁이
+
+Goal
+= 목표
+
+Fishing journal
+= 낚시 일지
+
+Caught
+= 잡은 수
+
+Record size (cm)
+= 최대 크기 (cm)
+
+Save0.bin, Save1.bin or Save2.bin from AppData\LocalLow\Landfall Games\Content Warning\Saves. The crew's money, the day and the views counted towards the quota. Close the game first.
+= AppData\LocalLow\Landfall Games\Content Warning\Saves의 Save0.bin, Save1.bin 또는 Save2.bin. 팀의 돈, 날짜, 할당량에 반영된 조회수를 편집합니다. 게임을 종료하세요.
+
+Day of the current quota
+= 현재 할당량의 날짜
+
+Views towards the quota
+= 할당량 조회수
+
+<world name>.sav from %LOCALAPPDATA%\MISERY\Saved\SaveGames. Every player's health, hunger and thirst, how many of each item they carry (roubles too), and the world's hunger, thirst and stamina rates. A rate of 1 is normal. Players are numbered in the order they joined. Large worlds take a few seconds to open. Close the game first.
+= %LOCALAPPDATA%\MISERY\Saved\SaveGames의 <월드 이름>.sav. 각 플레이어의 체력, 허기, 갈증, 소지품 개수(루블 포함), 월드의 허기, 갈증, 스태미나 속도를 편집합니다. 속도 1이 보통입니다. 플레이어 번호는 참가한 순서입니다. 큰 월드는 여는 데 몇 초 걸립니다. 게임을 종료하세요.
+
+Hunger rate
+= 허기 속도
+
+Thirst rate
+= 갈증 속도
+
+World rates
+= 월드 속도
+
+Stamina drain rate
+= 스태미나 소모 속도
+
+Carried items
+= 소지품
+
+world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Research points, ammo and the items in your backpack. Close the game first.
+= %LOCALAPPDATA%\VoidTrain\Saved\SaveGames 아래 SaveSlot 또는 Autosave 폴더의 world.sav. 연구 포인트, 탄약, 배낭 속 아이템을 편집합니다. 게임을 종료하세요.
+
+Maps completed
+= 완료한 맵
+
+Rifle ammo
+= 소총 탄약
+
+Spread ammo
+= 산탄
+
+Hunter ammo
+= 사냥용 탄약
+
+Special ammo
+= 특수 탄약
+
+HUB_Root_<date>.sav or an Autosave_….sav from %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames. Credits, Intel, the Den's limits, each operator's unspent focus points, bonds, spare gear and influence in every zone. In the gear lists, 1 means you own the item and 0 that it was used or sold. Close the game first.
+= %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames의 HUB_Root_<날짜>.sav 또는 Autosave_….sav. 크레딧, 정보, 기지 한도, 각 대원의 남은 집중 포인트, 유대, 남는 장비, 구역별 영향력을 편집합니다. 장비 목록에서 1은 보유, 0은 사용했거나 판매했음을 뜻합니다. 게임을 종료하세요.
+
+Facility upgrade resource
+= 시설 강화 자원
+
+Roster capacity
+= 대원 수용 한도
+
+Field tasks per cycle
+= 주기당 현장 임무
+
+Field tasks left this cycle
+= 이번 주기에 남은 현장 임무
+
+Black Market refresh cost
+= 암시장 새로고침 비용
+
+Zone influence
+= 구역 영향력
+
+Operators
+= 대원
+
+Unspent focus points
+= 남은 집중 포인트
+
+Focus points spent
+= 사용한 집중 포인트
+
+Bonds
+= 유대
+
+Level (-4 to 4)
+= 레벨 (-4~4)
+
+Cross-trainings available
+= 가능한 합동 훈련
+
+Utility items
+= 보조 아이템
+
+Weapon modifications
+= 무기 개조 부품
+
+SaveGame.sav (or SaveGame_Checkpoint_StartOfDay.sav) from %LOCALAPPDATA%\Samson\Saved\SaveGames. Money, debt, skill points, painkillers, health and adrenaline. The skill branches and collectibles are shown only. Close the game first.
+= %LOCALAPPDATA%\Samson\Saved\SaveGames의 SaveGame.sav(또는 SaveGame_Checkpoint_StartOfDay.sav). 돈, 빚, 스킬 포인트, 진통제, 체력, 아드레날린을 편집합니다. 스킬 분야와 수집품은 표시만 됩니다. 게임을 종료하세요.
+
+Samson
+= 샘슨
+
+Debt
+= 빚
+
+Painkillers
+= 진통제
+
+Adrenaline
+= 아드레날린
+
+Instinct
+= 본능
+
+Aggression
+= 공격성
+
+Collectibles found
+= 찾은 수집품
+
+Combat magazines
+= 격투 잡지
+
+Car magazines
+= 자동차 잡지
+
+Sandwich boards
+= 샌드위치 광고판
+
+quicksave.saveskirmish (or another .saveskirmish) from a folder in AppData\LocalLow\Unfrozen\HeroesOldenEra\users\<Steam id>\saves\singleplayer. Every side's resources, and the movement, mana, experience and army of side 1's heroes. Side 1 is the first row of Resources. Large maps take a few seconds to open. Close the game first.
+= AppData\LocalLow\Unfrozen\HeroesOldenEra\users\<Steam ID>\saves\singleplayer 안 폴더의 quicksave.saveskirmish(또는 다른 .saveskirmish). 모든 진영의 자원과 진영 1 영웅의 이동력, 마나, 경험치, 군대를 편집합니다. 진영 1은 자원의 첫 번째 줄입니다. 큰 지도는 여는 데 몇 초 걸립니다. 게임을 종료하세요.
+
+Alchemical dust
+= 연금술 가루
+
+Side 1's heroes
+= 진영 1의 영웅
+
+Side 1's armies
+= 진영 1의 군대
+
+9KingsSettings.json from AppData\LocalLow\SadSocket\9Kings. The experience of every king, which kings and challenges are unlocked, and the extra game modes. Level 99 takes 727,850 experience. Close the game first.
+= AppData\LocalLow\SadSocket\9Kings의 9KingsSettings.json. 각 왕의 경험치, 잠금 해제된 왕과 도전 과제, 추가 게임 모드를 편집합니다. 레벨 99에는 경험치 727,850이 필요합니다. 게임을 종료하세요.
+
+Kings
+= 왕
+
+Runs won
+= 승리한 판
+
+Game modes
+= 게임 모드
+
+Quest mode unlocked
+= 퀘스트 모드 잠금 해제
+
+Multiplayer unlocked
+= 멀티플레이 잠금 해제
+
+Perfect wins
+= 완벽한 승리
+
+Profile_1.survival from AppData\LocalLow\Pine Creek Games\Winter Burrow. Skill points, money, friendships, and how many of each item you carry or keep in chests. Close the game first.
+= AppData\LocalLow\Pine Creek Games\Winter Burrow의 Profile_1.survival. 스킬 포인트, 돈, 우정, 들고 있거나 상자에 넣어 둔 각 아이템의 개수를 편집합니다. 게임을 종료하세요.
+
+Your mouse
+= 내 생쥐
+
+Challenge mode
+= 도전 모드
+
+Friendship level
+= 우정 레벨
+
+Chests and storage
+= 상자와 보관함
+
+Sulfur_SaveSlot_1.sss from AppData\LocalLow\Perfect Random\Sulfur. SulfCoins and every kind of ammo you carry, plus the hardcore and cheat flags. Close the game first.
+= AppData\LocalLow\Perfect Random\Sulfur의 Sulfur_SaveSlot_1.sss. SulfCoins와 가지고 있는 모든 탄약, 하드코어 및 치트 표시를 편집합니다. 게임을 종료하세요.
+
+Hardcore run is over
+= 하드코어 플레이 종료됨
+
+Cheats were used
+= 치트 사용됨
+
+Close the game first. The load menu keeps showing the old amounts until the game saves again.
+= 게임을 종료하세요. 불러오기 메뉴에는 게임이 다시 저장할 때까지 이전 값이 표시됩니다.
+
+Close the game first. Gear an operator is wearing is left out of the lists.
+= 게임을 종료하세요. 대원이 착용한 장비는 목록에 나오지 않습니다.
+
+Game screen: credits, Intel, roster and field task limits, operators' focus points, bonds, spare gear and the influence in every zone
+= 게임 화면: 크레딧, 정보, 대원과 현장 임무 한도, 대원의 집중 포인트, 유대, 남는 장비, 구역별 영향력
+
+Game screen: money, debt, skill points, painkillers, health and adrenaline
+= 게임 화면: 돈, 빚, 스킬 포인트, 진통제, 체력, 아드레날린
+
+Game screen: every side's resources, and the movement, mana, experience and armies of side 1's heroes
+= 게임 화면: 모든 진영의 자원과 진영 1 영웅의 이동력, 마나, 경험치, 군대
+
+Game screen: each king's experience, the unlocked kings and challenges, and the extra game modes
+= 게임 화면: 각 왕의 경험치, 잠금 해제된 왕과 도전 과제, 추가 게임 모드
+
+Game screen: skill points, money, friendships and the items in the backpack and chests
+= 게임 화면: 스킬 포인트, 돈, 우정, 배낭과 상자의 아이템
+
+Game screen: SulfCoins, every kind of ammo carried, and the hardcore and cheat flags
+= 게임 화면: SulfCoins, 가지고 있는 모든 탄약, 하드코어 및 치트 표시
+
+9mm ammo
+= 9mm 탄약
+
+12 gauge shells
+= 12게이지 산탄
+
+.50 BMG ammo
+= .50 BMG 탄약
+
+5.56 ammo
+= 5.56 탄약
+
+7.62 ammo
+= 7.62 탄약
+
+Energy cells
+= 에너지 셀
+
+SulfCoins
+= SulfCoins
+
+Zone Aurek
+= Aurek 구역
+
+Zone Besh
+= Besh 구역
+
+Zone Cresh
+= Cresh 구역
+
+Zone Dorn
+= Dorn 구역
+
+Zone Esk
+= Esk 구역
+
+Zone Forn
+= Forn 구역
+
+Zone Grek
+= Grek 구역
+
+Zone Herf
+= Herf 구역
+
+Zone Isk
+= Isk 구역
+
+Zone Jenth
+= Jenth 구역
+
+Zone Krill
+= Krill 구역
+
+Zone Leth
+= Leth 구역
 
 # src/fmt/bethesda.rs, src/game_ui/dashboards.rs
 
@@ -1232,6 +1593,7 @@ Gold and the number of each carried item can be changed. Skills can't be changed
 
 A perk can be raised to its top rank. This uses no perk points, and ranks can't be taken away. Skill and perk requirements aren't checked. Vampire Lord and werewolf perks aren't listed.
 = 퍽은 최고 랭크까지 올릴 수 있습니다. 퍽 포인트를 쓰지 않으며 랭크를 내릴 수는 없습니다. 기술과 선행 퍽 조건은 확인하지 않습니다. 흡혈귀 군주와 늑대인간 퍽은 표시되지 않습니다.
+
 Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
 = 돈, 소셜 스탯, 협력자 랭크, 아이템, 조커의 페르소나와 페르소나 전서, 그리고 괴도단 각자의 레벨, 능력치, 스킬.
 
@@ -1433,6 +1795,7 @@ Plated
 
 Powered
 = 동력
+
 # src/game_ui/simple/specs/part_02.rs
 
 A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.
@@ -2608,6 +2971,12 @@ Equipped
 = 장착 중
 
 # src/game_ui/simple/spec_texts.rs
+Progress to next level
+= 다음 레벨까지의 진행도
+
+A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction ranks, carried items and spells. Items and spells can be added.
+= Morrowind .ess 세이브: 레벨, 골드, 여덟 가지 능력치, 27개 기술 전부, 체력, 피로, 매지카, 세력 계급, 소지품과 주문. 아이템과 주문을 추가할 수 있습니다.
+
 
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = AppData\LocalLow\niceplay games\Potion Craft\SavesSteam의 .pcsave 파일입니다 (세이브 이름과 날짜, 게임 상태의 두 부분으로 표시됩니다). 편집하기 전에 게임을 종료하세요.
@@ -4031,6 +4400,9 @@ A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\
 = 10초 레이스
 
 # src/game_ui/simple/specs.rs (console screens)
+An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added.
+= Oblivion .ess 세이브: 레벨, 골드, 여덟 가지 능력치, 21개 기술 전부, 기본 체력, 소지품과 주문. 아이템과 주문을 추가할 수 있습니다.
+
 
 100 coins
 = 100 코인
@@ -4199,9 +4571,6 @@ A .prison save. The bank balance, the top-level settings and the bureaucracy res
 
 A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save
 = 2005년 프로필(PC 또는 PlayStation 2). 저장할 때 파일의 MD5가 다시 만들어집니다
-
-A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, and the inventory counts by item id. Checked on public saves.
-= Morrowind .ess 세이브: 레벨, 골드, 여덟 가지 능력치, 27개 스킬 전체, 체력, 피로도, 마법력, 아이템 ID별 인벤토리 수량. 공개된 세이브로 확인했습니다
 
 A Quicksave or Autosave file. Money is the Coin item in the bag; skill levels and the four technology point pools are below.
 = Quicksave 또는 Autosave 파일입니다. 돈은 가방에 있는 Coin 아이템이며, 스킬 레벨과 네 가지 기술 포인트 풀은 아래에 있습니다.
@@ -4736,9 +5105,6 @@ Ammo and SDUs
 
 Amount
 = 수량
-
-An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health and the carried items by name. Checked on public saves.
-= Oblivion .ess 세이브: 레벨, 골드, 여덟 가지 능력치, 21개 스킬 전부, 기본 체력, 이름으로 표시한 소지품. 공개 세이브로 확인했습니다
 
 An adventure save (.run) in the game's save folder. Each hero keeps their own gold. Health above the hero's maximum is cut back by the game; the life pool is how many times the party can still be revived.
 = 모험 세이브(.run)로, 게임의 세이브 폴더에 있습니다. 영웅마다 자신의 골드를 가집니다. 영웅의 최대치를 넘는 체력은 게임이 깎아 냅니다. 생명 풀은 파티가 앞으로 부활할 수 있는 횟수입니다.
@@ -7997,9 +8363,6 @@ Inventory (character 5)
 
 Inventory (character 6)
 = 인벤토리 (캐릭터 6)
-
-Inventory (item id: count)
-= 인벤토리 (아이템 ID: 개수)
 
 Inventory and storage
 = 인벤토리와 보관함
@@ -27112,6 +27475,15 @@ testing switch
 = 이름이 있는 플래그 {0}개, 그중 {1}개가 켜져 있습니다.
 
 # src/game_ui/simple/specs.rs and src/fmt/ghost_tsushima.rs (Ghost of Tsushima)
+Game screen: bottle caps, experience, karma, S.P.E.C.I.A.L., the points added to each skill, carried items and perks. Ammo, aid items, crafting parts and regular perks can be added
+= 게임 화면: 병뚜껑, 경험치, 카르마, S.P.E.C.I.A.L., 각 기술에 추가한 포인트, 소지품과 퍽. 탄약, 치료 아이템, 제작 부품, 일반 퍽을 추가할 수 있습니다
+
+Game screen: level (the load screen follows), gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added
+= 게임 화면: 레벨(불러오기 화면도 함께 바뀜), 골드, 여덟 가지 능력치, 21개 기술 전부, 기본 체력, 소지품과 주문. 아이템과 주문을 추가할 수 있습니다
+
+Game screen: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction rank and reputation, carried items and spells. Items and spells can be added
+= 게임 화면: 레벨, 골드, 여덟 가지 능력치, 27개 기술 전부, 체력, 피로, 매지카, 세력 계급과 평판, 소지품과 주문. 아이템과 주문을 추가할 수 있습니다
+
 Jin Sakai
 = Jin Sakai
 
@@ -27877,9 +28249,6 @@ Game screen: berries, rank, experience, TP, MP, inventory and storage sizes, pla
 Game screen: both heroes' levels, experience, health, energy and core stats, plus playtime, deaths and kills. Checked on a public save
 = 게임 화면: 두 영웅의 레벨, 경험치, 체력, 에너지, 핵심 능력치, 그리고 플레이 시간, 사망 횟수, 처치 수. 공개 세이브로 확인했습니다
 
-Game screen: bottle caps, experience, karma, S.P.E.C.I.A.L. and the points added to each skill; the level, place and play time are shown from the save. Checked on real saves
-= 게임 화면: 병뚜껑, 경험치, 카르마, S.P.E.C.I.A.L., 각 스킬에 추가한 포인트. 레벨, 장소, 플레이 시간은 세이브에서 표시됩니다. 실제 세이브로 확인했습니다
-
 Game screen: campaign tokens and race counts (each is stored in three places, all shown). Checked on a public save from the Epic Games Store build
 = 게임 화면: 캠페인 토큰과 레이스 횟수(각각 세 곳에 저장되며 모두 표시). Epic Games Store 빌드의 공개 세이브로 확인했습니다
 
@@ -28305,12 +28674,6 @@ Game screen: level, experience, money, crystal points, perk points, health, mana
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Items and weapons are left as they are. Checked on public saves
 = 게임 화면: 각 캐릭터 세이브의 레벨, 경험치, 스킬 포인트, 돈, 스킬 레벨, 탄약. 아이템과 무기는 그대로 둡니다. 공개 세이브로 확인했습니다
-
-Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The save is edited in place, no checksum to keep. Checked on public saves
-= 게임 화면: 레벨, 골드, 여덟 가지 속성, 21개 스킬 전체, 기본 체력. 레벨은 불러오기 화면에서도 같게 유지됩니다. 세이브는 그 자리에서 편집하며 유지할 체크섬은 없습니다. 공개 세이브로 확인했습니다
-
-Game screen: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka (now and full), and the inventory counts by item id; spells are listed. The save is edited in place, no checksum to keep. Checked on public saves
-= 게임 화면: 레벨, 골드, 여덟 가지 속성, 27개 스킬 전체, 체력, 피로도, 마법력(현재 및 최대), 아이템 id별 인벤토리 개수. 주문은 나열됩니다. 세이브는 그 자리에서 편집하며 유지할 체크섬은 없습니다. 공개 세이브로 확인했습니다
 
 Game screen: level, hit points, skill points and difficulty, and the level and quantity of every carried item, consumable and pet item. The Unreal save holds the character as JSON text, which is opened and written back as that string. Checked on a public save
 = 게임 화면: 레벨, 체력, 스킬 포인트, 난이도, 그리고 소지한 모든 아이템, 소모품, 펫 아이템의 레벨과 수량. Unreal 세이브는 캐릭터를 JSON 텍스트로 보관하며, 이를 열어 같은 문자열로 다시 기록합니다. 공개 세이브로 확인했습니다
@@ -29803,6 +30166,9 @@ YoRHa
 = YoRHa
 
 # src/fmt/*.rs file notes, Bonus stat, Broken
+Level, gold, attributes, skills, base health, carried items and spells of an Oblivion .ess save. Items and spells can be added.
+= Oblivion .ess 세이브의 레벨, 골드, 능력치, 기술, 기본 체력, 소지품과 주문입니다. 아이템과 주문을 추가할 수 있습니다.
+
 
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = 캐릭터 파일입니다. 세이브 폴더에서는 게임이 .sav에서 플레이어를 불러오므로 그 파일을 여세요 (player.bic도 함께 갱신됩니다).
@@ -30034,12 +30400,6 @@ Kiryu's money, the hostess club's money and his experience. The save has no chec
 
 Level, experience, gold, attributes, unspent points and skill points; the file's size and checksum are fixed when you save. Gold can be at most 10,000 × level on the character.
 = 레벨, 경험치, 골드, 속성, 미사용 포인트, 스킬 포인트입니다. 파일의 크기와 체크섬은 저장할 때 수정됩니다. 골드는 캐릭터에서 최대 10,000 × 레벨까지 가능합니다.
-
-Level, gold, attributes, skills, base health and carried items of an Oblivion .ess save. Checked on public saves. Back up the save first.
-= Oblivion .ess 세이브의 레벨, 골드, 속성, 스킬, 기본 체력, 소지품입니다. 먼저 세이브를 백업하세요.
-
-Level, gold, attributes, skills, health, fatigue, magicka and the inventory counts of a Morrowind .ess save. Checked on public saves. Back up the save first.
-= Morrowind .ess 세이브의 레벨, 골드, 속성, 스킬, 체력, 피로도, 마법력, 인벤토리 수량입니다. 먼저 세이브를 백업하세요.
 
 Mira, DP, medals, Sepith, play time, difficulty, every character's stats and the bonding values. Both checksums are updated when you save.
 = Mira, DP, 메달, Sepith, 플레이 시간, 난이도, 모든 캐릭터의 능력치, 유대 값입니다. 두 체크섬 모두 저장할 때 갱신됩니다.
@@ -36998,6 +37358,33 @@ Game screen (read only): the game version, scenario and mods from the save's lev
 = 게임 화면(읽기 전용): 세이브의 level-init.dat에 있는 게임 버전, 시나리오, 모드(Factorio 2.x). 아무것도 편집하지 않습니다. 공개 세이브로 확인했습니다
 
 # src/game_ui/dashboards.rs (Skyrim / Fallout 4 text encoding)
+How many of each item the character carries. Keys, quest items and items from mods or made in the game are shown but can't be changed.
+= 캐릭터가 가진 각 아이템의 개수입니다. 열쇠, 퀘스트 아이템, 모드 아이템과 게임 안에서 만든 아이템은 표시만 되고 바꿀 수 없습니다.
+
+Ammo, food, chems and crafting parts the character doesn't carry. Set a count and save; the items join the inventory.
+= 캐릭터가 가지고 있지 않은 탄약, 음식, 약물, 제작 부품입니다. 개수를 정하고 저장하면 소지품에 추가됩니다.
+
+Rank 0 is the lowest and 9 the highest; a dash marks a faction the character hasn't joined.
+= 계급은 0이 가장 낮고 9가 가장 높습니다. 줄표는 캐릭터가 가입하지 않은 세력입니다.
+
+Tick a spell to learn it, as if the character had bought it. Known spells stay ticked and can't be forgotten here.
+= 주문에 체크하면 캐릭터가 구입한 것처럼 배웁니다. 이미 아는 주문은 체크된 채로 남으며 여기서 잊게 할 수 없습니다.
+
+How many of each item the character carries. Items without a name in the base game or its two expansions are shown by their id.
+= 캐릭터가 가진 각 아이템의 개수입니다. 본편이나 두 확장팩에 이름이 없는 아이템은 ID로 표시됩니다.
+
+Keys and quest items
+= 열쇠와 퀘스트 아이템
+
+Books and scrolls
+= 책과 두루마리
+
+Tick a spell to learn it, as if the character had read its spell tome. Known spells stay ticked and can't be forgotten here.
+= 주문을 선택하면 캐릭터가 주문서를 읽은 것처럼 배웁니다. 이미 아는 주문은 선택된 채로 유지되며 여기서 잊게 할 수 없습니다.
+
+The character's own values, before gear and perks. Health, magicka and stamina start at 100, and one of them grows by 10 at each level. The game adds 5 to the carry weight for every level put into stamina.
+= 장비와 퍽을 제외한 캐릭터 자체의 값입니다. 체력, 매지카, 스태미나는 100에서 시작하고 레벨이 오를 때마다 그중 하나가 10 늘어납니다. 스태미나를 고를 때마다 게임이 최대 소지 무게를 5 늘립니다.
+
 
 Text encoding
 = 텍스트 인코딩
@@ -39183,6 +39570,18 @@ Dragon Age II
 = Dragon Age II
 
 # src/fmt/bethesda.rs
+Level, gold, attributes, skills, health, fatigue, magicka, factions, inventory and spells of a Morrowind .ess save. Items and spells can be added.
+= Morrowind .ess 세이브의 레벨, 골드, 능력치, 기술, 체력, 피로, 매지카, 세력, 소지품과 주문입니다. 아이템과 주문을 추가할 수 있습니다.
+
+Health, magicka, stamina, carry weight and dragon souls can be changed, and spells can be learned.
+= 체력, 매지카, 스태미나, 최대 소지 무게, 드래곤 영혼을 바꿀 수 있고 주문을 배울 수 있습니다.
+
+Carry weight
+= 최대 소지 무게
+
+Dragon souls
+= 드래곤 영혼
+
 
 Arrows and bolts
 = 화살과 볼트
@@ -39706,14 +40105,8 @@ Pick a spell you carry for each memory slot you have; each Memory Stone adds a s
 Armor and clothing
 = 방어구와 의복
 
-Unlisted items (shown only)
-= 목록에 없는 아이템 (표시만)
-
 Potions and ingredients
 = 물약과 재료
-
-Keys and quest items (shown only)
-= 열쇠와 퀘스트 아이템 (표시만)
 
 # src/game_ui/larian.rs (Baldur's Gate 3 character)
 The scores the character sheet shows. A change moves the score bought at character creation by the same amount (8 to 20 there), so what race, level-ups and items add stays on top. Companions not yet recruited show theirs read-only.

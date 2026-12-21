@@ -11,6 +11,17 @@
 - Civilization VII: a new screen with every civilization's gold and influence. Saves from current versions of the game work too.
 - Stellaris: edit the progress of what you are researching and your stored research points.
 - Europa Universalis V, Victoria 3 and Imperator: Rome: screens for the country you play, with its money, manpower, technology and rulers. Ironman saves work too.
+- Star Wars: Zero Company: new screen for credits, Intel, focus points, bonds, spare gear and zone influence.
+- Samson: A Tyndalston Story: new screen for money, debt, skill points, painkillers, health and adrenaline.
+- Heroes of Might and Magic: Olden Era: new screen for every side's resources and the heroes' movement, mana, experience and armies.
+- 9 Kings: new screen for each king's experience and the unlocked kings and challenges.
+- Winter Burrow: new screen for skill points, money, friendships and items.
+- SULFUR: new screen for SulfCoins and ammo.
+- WEBFISHING: new screen for money, level, bait, rod upgrades, quests and the fishing journal.
+- MISERY: new screen for every player's health, hunger, thirst and items.
+- Voidtrain: new screen for research points, ammo and the backpack.
+- Content Warning: new screen for money, the day and the quota.
+- The Ascent: new screen for credits, skill points, components and skills.
 - Dark Souls Remastered and Prepare to Die Edition: change your name, New Game+ cycle, covenant, bosses, bonfire kindling and Estus Flask level, and pick a weapon's infusion or an armor's level. Items can now be edited in the Prepare to Die Edition too.
 - Dark Souls II: Scholar of the First Sin: change your name and New Game+ cycle, infuse weapons, level armor, and add gestures and items in the item box. Every item now stops at the game's own limits. Adding the Dagger, Longsword, Knight set and some others now gives you the real item.
 - Dark Souls III: add key items, attune spells, split and level the Estus Flasks, and tick single bonfires and gestures. Item counts stop at the game's own limits, and added weapons and armor are now stored the way the game stores its own.
@@ -54,6 +65,11 @@
 - Titan Quest: change the kill and death counters.
 - Deltarune: items, gear, storage and spells are listed by name, including in Chapter 2 and later.
 - Minecraft Java and Bedrock: fill empty slots, swap or remove items, and add or remove enchantments in the inventory, armour slots and ender chest. The player's position, the game rules and a Repair all items button are new too.
+- Skyrim: set health, magicka, stamina, carry weight and dragon souls, and learn spells from a list sorted by school.
+- Fallout 4: change the amount of each crafting component and junk item, and add junk, ammo and aid items by name.
+- Fallout 3 and New Vegas: add ammo, food, chems and crafting parts the character doesn't carry.
+- Morrowind: items and spells are listed by name and new ones can be added. Faction rank and reputation can be edited.
+- Oblivion: add base-game items and learn spells. Names in saves from a Russian Windows show in the right letters.
 - Big saves open in about half the time and use far less memory, so more late-game X4: Foundations saves open in full. The browser version says when a file is too big for it.
 - RPG Maker: MZ, VX, VX Ace, 2000 and 2003 games get a full screen like MV and XP. Equipment, skills, items, variables and switches show by name when the game's folder is found, and skills, gear and party members can be added or removed.
 - Ren'Py: the shared `persistent` file has its own screen, with a button that unlocks the gallery and endings. Lists such as inventories show on the main screen, and saves from Ren'Py 7 open there too.

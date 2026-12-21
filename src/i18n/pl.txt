@@ -1218,6 +1218,367 @@ Researched technologies: {0}
 
 Manpower counts thousands. Stability runs from 0 to 100.
 = Siła ludzka jest liczona w tysiącach. Stabilność mieści się w zakresie od 0 do 100.
+# data/games (2025 and 2026 games)
+
+Game screen: credits, skill points, upgrade components and skills of every character
+= Ekran gry: kredyty, punkty umiejętności, komponenty ulepszeń i umiejętności każdej postaci
+
+Game screen: every player's health, hunger, thirst and carried items, and the world's hunger, thirst and stamina rates
+= Ekran gry: zdrowie, głód, pragnienie i przedmioty każdego gracza oraz tempo głodu, pragnienia i zużycia kondycji w świecie
+
+Game screen: money, level, bait, rod upgrades, the camp loan, quests and the fishing journal
+= Ekran gry: pieniądze, poziom, przynęty, ulepszenia wędki, pożyczka na obóz, zadania i dziennik wędkarski
+
+Game screen: research points, ammo and the items in the backpack
+= Ekran gry: punkty badań, amunicja i przedmioty w plecaku
+
+Game screen: the crew's money, the day and the views counted towards the quota
+= Ekran gry: pieniądze ekipy, dzień i wyświetlenia zaliczone do limitu
+
+SaveProfiles.sav from %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Credits, skill points, upgrade components and skills of every character. Each skill goes up to 20. Close the game first.
+= SaveProfiles.sav z %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Kredyty, punkty umiejętności, komponenty ulepszeń i umiejętności każdej postaci. Każda umiejętność rośnie do 20. Najpierw zamknij grę.
+
+Basic components
+= Podstawowe komponenty
+
+Advanced components
+= Zaawansowane komponenty
+
+Superior components
+= Doskonałe komponenty
+
+Critical hits
+= Trafienia krytyczne
+
+Weapon swap
+= Zmiana broni
+
+Less spread
+= Mniejszy rozrzut
+
+Nimbleness
+= Zwinność
+
+More skills
+= Więcej umiejętności
+
+Tactical recharge
+= Ładowanie taktyczne
+
+webfishing_save_slot_0.sav from %APPDATA%\Godot\app_userdata\webfishing_2_newver. Money, level, bait, rod upgrades, the camp loan, the quests and the fishing journal. Close the game first.
+= webfishing_save_slot_0.sav z %APPDATA%\Godot\app_userdata\webfishing_2_newver. Pieniądze, poziom, przynęty, ulepszenia wędki, pożyczka na obóz, zadania i dziennik wędkarski. Najpierw zamknij grę.
+
+Loan level
+= Poziom pożyczki
+
+Loan left to pay
+= Pożyczka do spłaty
+
+Rod upgrades
+= Ulepszenia wędki
+
+Chance
+= Szansa
+
+Fishing buddy
+= Kompan do wędkowania
+
+Bait capacity
+= Pojemność na przynęty
+
+Worms
+= Robaki
+
+Crickets
+= Świerszcze
+
+Leeches
+= Pijawki
+
+Minnows
+= Strzeble
+
+Squid
+= Kałamarnice
+
+Nautiluses
+= Łodziki
+
+Gilded worms
+= Złote robaki
+
+Goal
+= Cel
+
+Fishing journal
+= Dziennik wędkarski
+
+Caught
+= Złowione
+
+Record size (cm)
+= Rekordowy rozmiar (cm)
+
+Save0.bin, Save1.bin or Save2.bin from AppData\LocalLow\Landfall Games\Content Warning\Saves. The crew's money, the day and the views counted towards the quota. Close the game first.
+= Save0.bin, Save1.bin lub Save2.bin z AppData\LocalLow\Landfall Games\Content Warning\Saves. Pieniądze ekipy, dzień i wyświetlenia zaliczone do limitu. Najpierw zamknij grę.
+
+Day of the current quota
+= Dzień bieżącego limitu
+
+Views towards the quota
+= Wyświetlenia do limitu
+
+<world name>.sav from %LOCALAPPDATA%\MISERY\Saved\SaveGames. Every player's health, hunger and thirst, how many of each item they carry (roubles too), and the world's hunger, thirst and stamina rates. A rate of 1 is normal. Players are numbered in the order they joined. Large worlds take a few seconds to open. Close the game first.
+= <nazwa świata>.sav z %LOCALAPPDATA%\MISERY\Saved\SaveGames. Zdrowie, głód i pragnienie każdego gracza, liczba noszonych przedmiotów (także rubli) oraz tempo głodu, pragnienia i zużycia kondycji w świecie. Tempo 1 jest normalne. Gracze są ponumerowani w kolejności dołączenia. Duże światy otwierają się kilka sekund. Najpierw zamknij grę.
+
+Hunger rate
+= Tempo głodu
+
+Thirst rate
+= Tempo pragnienia
+
+World rates
+= Tempo świata
+
+Stamina drain rate
+= Zużycie kondycji
+
+Carried items
+= Noszone przedmioty
+
+world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Research points, ammo and the items in your backpack. Close the game first.
+= world.sav w folderze SaveSlot lub Autosave w %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Punkty badań, amunicja i przedmioty w plecaku. Najpierw zamknij grę.
+
+Maps completed
+= Ukończone mapy
+
+Rifle ammo
+= Amunicja karabinowa
+
+Spread ammo
+= Amunicja rozpryskowa
+
+Hunter ammo
+= Amunicja myśliwska
+
+Special ammo
+= Amunicja specjalna
+
+HUB_Root_<date>.sav or an Autosave_….sav from %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames. Credits, Intel, the Den's limits, each operator's unspent focus points, bonds, spare gear and influence in every zone. In the gear lists, 1 means you own the item and 0 that it was used or sold. Close the game first.
+= HUB_Root_<data>.sav lub Autosave_….sav z %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames. Kredyty, informacje, limity bazy, niewydane punkty skupienia każdego agenta, więzi, wolny ekwipunek i wpływy w każdej strefie. Na listach ekwipunku 1 oznacza, że masz przedmiot, a 0, że został zużyty lub sprzedany. Najpierw zamknij grę.
+
+Facility upgrade resource
+= Zasób na ulepszenia placówek
+
+Roster capacity
+= Pojemność składu
+
+Field tasks per cycle
+= Zadania terenowe na cykl
+
+Field tasks left this cycle
+= Pozostałe zadania terenowe w tym cyklu
+
+Black Market refresh cost
+= Koszt odświeżenia czarnego rynku
+
+Zone influence
+= Wpływy w strefach
+
+Operators
+= Agenci
+
+Unspent focus points
+= Niewydane punkty skupienia
+
+Focus points spent
+= Wydane punkty skupienia
+
+Bonds
+= Więzi
+
+Level (-4 to 4)
+= Poziom (od -4 do 4)
+
+Cross-trainings available
+= Dostępne wspólne treningi
+
+Utility items
+= Przedmioty użytkowe
+
+Weapon modifications
+= Modyfikacje broni
+
+SaveGame.sav (or SaveGame_Checkpoint_StartOfDay.sav) from %LOCALAPPDATA%\Samson\Saved\SaveGames. Money, debt, skill points, painkillers, health and adrenaline. The skill branches and collectibles are shown only. Close the game first.
+= SaveGame.sav (lub SaveGame_Checkpoint_StartOfDay.sav) z %LOCALAPPDATA%\Samson\Saved\SaveGames. Pieniądze, dług, punkty umiejętności, środki przeciwbólowe, zdrowie i adrenalina. Gałęzie umiejętności i znajdźki są tylko pokazywane. Najpierw zamknij grę.
+
+Samson
+= Samson
+
+Debt
+= Dług
+
+Painkillers
+= Środki przeciwbólowe
+
+Adrenaline
+= Adrenalina
+
+Instinct
+= Instynkt
+
+Aggression
+= Agresja
+
+Collectibles found
+= Znalezione znajdźki
+
+Combat magazines
+= Magazyny o walce
+
+Car magazines
+= Magazyny o samochodach
+
+Sandwich boards
+= Tablice reklamowe
+
+quicksave.saveskirmish (or another .saveskirmish) from a folder in AppData\LocalLow\Unfrozen\HeroesOldenEra\users\<Steam id>\saves\singleplayer. Every side's resources, and the movement, mana, experience and army of side 1's heroes. Side 1 is the first row of Resources. Large maps take a few seconds to open. Close the game first.
+= quicksave.saveskirmish (lub inny .saveskirmish) z folderu w AppData\LocalLow\Unfrozen\HeroesOldenEra\users\<Steam ID>\saves\singleplayer. Zasoby każdej strony oraz ruch, mana, doświadczenie i armia bohaterów strony 1. Strona 1 to pierwszy wiersz zasobów. Duże mapy otwierają się kilka sekund. Najpierw zamknij grę.
+
+Alchemical dust
+= Pył alchemiczny
+
+Side 1's heroes
+= Bohaterowie strony 1
+
+Side 1's armies
+= Armie strony 1
+
+9KingsSettings.json from AppData\LocalLow\SadSocket\9Kings. The experience of every king, which kings and challenges are unlocked, and the extra game modes. Level 99 takes 727,850 experience. Close the game first.
+= 9KingsSettings.json z AppData\LocalLow\SadSocket\9Kings. Doświadczenie każdego króla, odblokowani królowie i wyzwania oraz dodatkowe tryby gry. Poziom 99 wymaga 727 850 doświadczenia. Najpierw zamknij grę.
+
+Kings
+= Królowie
+
+Runs won
+= Wygrane podejścia
+
+Game modes
+= Tryby gry
+
+Quest mode unlocked
+= Tryb zadań odblokowany
+
+Multiplayer unlocked
+= Tryb wieloosobowy odblokowany
+
+Perfect wins
+= Perfekcyjne zwycięstwa
+
+Profile_1.survival from AppData\LocalLow\Pine Creek Games\Winter Burrow. Skill points, money, friendships, and how many of each item you carry or keep in chests. Close the game first.
+= Profile_1.survival z AppData\LocalLow\Pine Creek Games\Winter Burrow. Punkty umiejętności, pieniądze, przyjaźnie oraz liczba przedmiotów w plecaku i skrzyniach. Najpierw zamknij grę.
+
+Your mouse
+= Twoja mysz
+
+Challenge mode
+= Tryb wyzwania
+
+Friendship level
+= Poziom przyjaźni
+
+Chests and storage
+= Skrzynie i schowki
+
+Sulfur_SaveSlot_1.sss from AppData\LocalLow\Perfect Random\Sulfur. SulfCoins and every kind of ammo you carry, plus the hardcore and cheat flags. Close the game first.
+= Sulfur_SaveSlot_1.sss z AppData\LocalLow\Perfect Random\Sulfur. SulfCoins i każdy rodzaj noszonej amunicji oraz znaczniki trybu hardcore i kodów. Najpierw zamknij grę.
+
+Hardcore run is over
+= Rozgrywka hardcore zakończona
+
+Cheats were used
+= Użyto kodów
+
+Close the game first. The load menu keeps showing the old amounts until the game saves again.
+= Najpierw zamknij grę. Menu wczytywania pokazuje stare wartości, dopóki gra ponownie nie zapisze.
+
+Close the game first. Gear an operator is wearing is left out of the lists.
+= Najpierw zamknij grę. Ekwipunku noszonego przez agenta nie ma na listach.
+
+Game screen: credits, Intel, roster and field task limits, operators' focus points, bonds, spare gear and the influence in every zone
+= Ekran gry: kredyty, informacje, limity składu i zadań terenowych, punkty skupienia agentów, więzi, wolny ekwipunek i wpływy w każdej strefie
+
+Game screen: money, debt, skill points, painkillers, health and adrenaline
+= Ekran gry: pieniądze, dług, punkty umiejętności, środki przeciwbólowe, zdrowie i adrenalina
+
+Game screen: every side's resources, and the movement, mana, experience and armies of side 1's heroes
+= Ekran gry: zasoby każdej strony oraz ruch, mana, doświadczenie i armie bohaterów strony 1
+
+Game screen: each king's experience, the unlocked kings and challenges, and the extra game modes
+= Ekran gry: doświadczenie każdego króla, odblokowani królowie i wyzwania oraz dodatkowe tryby gry
+
+Game screen: skill points, money, friendships and the items in the backpack and chests
+= Ekran gry: punkty umiejętności, pieniądze, przyjaźnie oraz przedmioty w plecaku i skrzyniach
+
+Game screen: SulfCoins, every kind of ammo carried, and the hardcore and cheat flags
+= Ekran gry: SulfCoins, każdy rodzaj noszonej amunicji oraz znaczniki trybu hardcore i kodów
+
+9mm ammo
+= Amunicja 9 mm
+
+12 gauge shells
+= Naboje kalibru 12
+
+.50 BMG ammo
+= Amunicja .50 BMG
+
+5.56 ammo
+= Amunicja 5.56
+
+7.62 ammo
+= Amunicja 7.62
+
+Energy cells
+= Ogniwa energii
+
+SulfCoins
+= SulfCoins
+
+Zone Aurek
+= Strefa Aurek
+
+Zone Besh
+= Strefa Besh
+
+Zone Cresh
+= Strefa Cresh
+
+Zone Dorn
+= Strefa Dorn
+
+Zone Esk
+= Strefa Esk
+
+Zone Forn
+= Strefa Forn
+
+Zone Grek
+= Strefa Grek
+
+Zone Herf
+= Strefa Herf
+
+Zone Isk
+= Strefa Isk
+
+Zone Jenth
+= Strefa Jenth
+
+Zone Krill
+= Strefa Krill
+
+Zone Leth
+= Strefa Leth
 
 # src/fmt/bethesda.rs, src/game_ui/dashboards.rs
 
@@ -1232,6 +1593,7 @@ Gold and the number of each carried item can be changed. Skills can't be changed
 
 A perk can be raised to its top rank. This uses no perk points, and ranks can't be taken away. Skill and perk requirements aren't checked. Vampire Lord and werewolf perks aren't listed.
 = Atut można podnieść do najwyższej rangi. Nie zużywa to punktów atutów, a rang nie można usunąć. Wymagania umiejętności i innych atutów nie są sprawdzane. Atuty Władcy Wampirów i wilkołaka nie są wymienione.
+
 Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
 = Pieniądze, cechy społeczne, rangi powierników, przedmioty, Persony Jokera i kompendium oraz poziom, statystyki i umiejętności każdego z Phantom Thieves.
 
@@ -1433,6 +1795,7 @@ Plated
 
 Powered
 = Wspomagany
+
 # src/game_ui/simple/specs/part_02.rs
 
 A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.
@@ -2608,6 +2971,12 @@ Equipped
 = Wyposażone
 
 # src/game_ui/simple/spec_texts.rs
+Progress to next level
+= Postęp do następnego poziomu
+
+A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction ranks, carried items and spells. Items and spells can be added.
+= Zapis .ess z Morrowinda: poziom, złoto, osiem atrybutów, wszystkie 27 umiejętności, zdrowie, zmęczenie i magicka, rangi we frakcjach, noszone przedmioty i zaklęcia. Przedmioty i zaklęcia można dodawać.
+
 
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = Plik .pcsave z AppData\LocalLow\niceplay games\Potion Craft\SavesSteam (pokazany w dwóch częściach: nazwa i dzień zapisu, potem stan gry). Zamknij grę przed edycją.
@@ -4031,6 +4400,9 @@ A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\
 = Wyścig 10 sekund
 
 # src/game_ui/simple/specs.rs (console screens)
+An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added.
+= Zapis .ess z Obliviona: poziom, złoto, osiem atrybutów, wszystkie 21 umiejętności, podstawowe zdrowie, noszone przedmioty i zaklęcia. Przedmioty i zaklęcia można dodawać.
+
 
 100 coins
 = 100 monet
@@ -4199,9 +4571,6 @@ A .prison save. The bank balance, the top-level settings and the bureaucracy res
 
 A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save
 = Profil z 2005 roku (PC lub PlayStation 2); MD5 pliku jest obliczane ponownie przy zapisie
-
-A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, and the inventory counts by item id. Checked on public saves.
-= Zapis .ess z Morrowind: poziom, złoto, osiem atrybutów, wszystkie 27 umiejętności, zdrowie, zmęczenie i magicka oraz liczby przedmiotów według identyfikatora. Sprawdzono na publicznych zapisach.
 
 A Quicksave or Autosave file. Money is the Coin item in the bag; skill levels and the four technology point pools are below.
 = Plik Quicksave lub Autosave. Pieniądze to przedmiot Coin w torbie; poziomy umiejętności i cztery pule punktów technologii są poniżej.
@@ -4736,9 +5105,6 @@ Ammo and SDUs
 
 Amount
 = Ilość
-
-An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health and the carried items by name. Checked on public saves.
-= Zapis .ess z Oblivion: poziom, złoto, osiem atrybutów, wszystkie 21 umiejętności, podstawowe zdrowie i noszone przedmioty z nazwami. Sprawdzone na publicznych zapisach.
 
 An adventure save (.run) in the game's save folder. Each hero keeps their own gold. Health above the hero's maximum is cut back by the game; the life pool is how many times the party can still be revived.
 = Zapis przygody (.run) w folderze zapisów gry. Każdy bohater ma własne złoto. Zdrowie ponad maksimum bohatera jest przez grę obcinane; pula żyć to liczba razy, ile drużynę można jeszcze wskrzesić.
@@ -7997,9 +8363,6 @@ Inventory (character 5)
 
 Inventory (character 6)
 = Ekwipunek (postać 6)
-
-Inventory (item id: count)
-= Ekwipunek (ID przedmiotu: liczba)
 
 Inventory and storage
 = Ekwipunek i schowek
@@ -27112,6 +27475,15 @@ testing switch
 = Nazwane flagi: {0}, włączonych: {1}.
 
 # src/game_ui/simple/specs.rs and src/fmt/ghost_tsushima.rs (Ghost of Tsushima)
+Game screen: bottle caps, experience, karma, S.P.E.C.I.A.L., the points added to each skill, carried items and perks. Ammo, aid items, crafting parts and regular perks can be added
+= Ekran gry: kapsle, doświadczenie, karma, S.P.E.C.I.A.L., punkty dodane do każdej umiejętności, noszone przedmioty i profity. Można dodawać amunicję, środki pomocnicze, części do wytwarzania i zwykłe profity
+
+Game screen: level (the load screen follows), gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added
+= Ekran gry: poziom (ekran wczytywania też się zmienia), złoto, osiem atrybutów, wszystkie 21 umiejętności, podstawowe zdrowie, noszone przedmioty i zaklęcia. Przedmioty i zaklęcia można dodawać
+
+Game screen: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction rank and reputation, carried items and spells. Items and spells can be added
+= Ekran gry: poziom, złoto, osiem atrybutów, wszystkie 27 umiejętności, zdrowie, zmęczenie i magicka, ranga i reputacja we frakcjach, noszone przedmioty i zaklęcia. Przedmioty i zaklęcia można dodawać
+
 Jin Sakai
 = Jin Sakai
 
@@ -27877,9 +28249,6 @@ Game screen: berries, rank, experience, TP, MP, inventory and storage sizes, pla
 Game screen: both heroes' levels, experience, health, energy and core stats, plus playtime, deaths and kills. Checked on a public save
 = Ekran gry: poziomy, doświadczenie, zdrowie, energia i podstawowe statystyki obu bohaterów oraz czas gry, zgony i zabójstwa. Sprawdzono na publicznym zapisie
 
-Game screen: bottle caps, experience, karma, S.P.E.C.I.A.L. and the points added to each skill; the level, place and play time are shown from the save. Checked on real saves
-= Ekran gry: kapsle, doświadczenie, karma, S.P.E.C.I.A.L. i punkty dodane do każdej umiejętności; poziom, miejsce i czas gry są pokazywane z zapisu. Sprawdzono na prawdziwych zapisach
-
 Game screen: campaign tokens and race counts (each is stored in three places, all shown). Checked on a public save from the Epic Games Store build
 = Ekran gry: żetony kampanii i liczby wyścigów (każda jest przechowywana w trzech miejscach, wszystkie pokazane). Sprawdzono na publicznym zapisie z wersji Epic Games Store
 
@@ -28305,12 +28674,6 @@ Game screen: level, experience, money, crystal points, perk points, health, mana
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Items and weapons are left as they are. Checked on public saves
 = Ekran gry: poziom, doświadczenie, punkty umiejętności, pieniądze, poziomy umiejętności i amunicja każdego zapisu postaci. Przedmioty i bronie pozostają bez zmian. Sprawdzono na publicznych zapisach
-
-Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The save is edited in place, no checksum to keep. Checked on public saves
-= Ekran gry: poziom, złoto, osiem atrybutów, wszystkie 21 umiejętności i podstawowe zdrowie; poziom jest utrzymywany jednakowy na ekranie wczytywania. Zapis jest edytowany w miejscu, bez sumy kontrolnej do zachowania. Sprawdzono na publicznych zapisach
-
-Game screen: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka (now and full), and the inventory counts by item id; spells are listed. The save is edited in place, no checksum to keep. Checked on public saves
-= Ekran gry: poziom, złoto, osiem atrybutów, wszystkie 27 umiejętności, zdrowie, zmęczenie i magicka (obecne i pełne) oraz liczby w ekwipunku według id przedmiotu; zaklęcia są wymieniane. Zapis jest edytowany w miejscu, bez sumy kontrolnej do zachowania. Sprawdzono na publicznych zapisach
 
 Game screen: level, hit points, skill points and difficulty, and the level and quantity of every carried item, consumable and pet item. The Unreal save holds the character as JSON text, which is opened and written back as that string. Checked on a public save
 = Ekran gry: poziom, punkty życia, punkty umiejętności i poziom trudności oraz poziom i ilość każdego noszonego przedmiotu, materiału zużywalnego i przedmiotu dla zwierząt. Zapis Unreal przechowuje postać jako tekst JSON, który jest otwierany i zapisywany z powrotem jako ten ciąg. Sprawdzono na publicznym zapisie
@@ -29803,6 +30166,9 @@ YoRHa
 = YoRHa
 
 # src/fmt/*.rs file notes, Bonus stat, Broken
+Level, gold, attributes, skills, base health, carried items and spells of an Oblivion .ess save. Items and spells can be added.
+= Poziom, złoto, atrybuty, umiejętności, podstawowe zdrowie, noszone przedmioty i zaklęcia z zapisu .ess Obliviona. Przedmioty i zaklęcia można dodawać.
+
 
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = Plik postaci. W folderze zapisów gra wczytuje gracza z pliku .sav: otwórz go (player.bic jest aktualizowany razem z nim).
@@ -30034,12 +30400,6 @@ Kiryu's money, the hostess club's money and his experience. The save has no chec
 
 Level, experience, gold, attributes, unspent points and skill points; the file's size and checksum are fixed when you save. Gold can be at most 10,000 × level on the character.
 = Poziom, doświadczenie, złoto, atrybuty, niewydane punkty i punkty umiejętności; rozmiar i suma kontrolna pliku są poprawiane przy zapisie. Złota może być co najwyżej 10 000 × poziom postaci.
-
-Level, gold, attributes, skills, base health and carried items of an Oblivion .ess save. Checked on public saves. Back up the save first.
-= Poziom, złoto, atrybuty, umiejętności, bazowe zdrowie i noszone przedmioty z zapisu .ess Oblivion. Najpierw wykonaj kopię zapasową zapisu.
-
-Level, gold, attributes, skills, health, fatigue, magicka and the inventory counts of a Morrowind .ess save. Checked on public saves. Back up the save first.
-= Poziom, złoto, atrybuty, umiejętności, zdrowie, zmęczenie, magicka i ilości w ekwipunku z zapisu .ess Morrowind. Najpierw wykonaj kopię zapasową zapisu.
 
 Mira, DP, medals, Sepith, play time, difficulty, every character's stats and the bonding values. Both checksums are updated when you save.
 = Mira, DP, medale, Sepith, czas gry, poziom trudności, statystyki każdej postaci i wartości więzi. Oba sumy kontrolne są aktualizowane przy zapisie.
@@ -36998,6 +37358,33 @@ Game screen (read only): the game version, scenario and mods from the save's lev
 = Ekran gry (tylko do odczytu): wersja gry, scenariusz i mody z pliku level-init.dat zapisu (Factorio 2.x). Nic nie jest edytowane. Sprawdzone na publicznym zapisie
 
 # src/game_ui/dashboards.rs (Skyrim / Fallout 4 text encoding)
+How many of each item the character carries. Keys, quest items and items from mods or made in the game are shown but can't be changed.
+= Ile sztuk każdego przedmiotu nosi postać. Klucze, przedmioty zadań oraz przedmioty z modów lub wytworzone w grze są tylko pokazane i nie można ich zmienić.
+
+Ammo, food, chems and crafting parts the character doesn't carry. Set a count and save; the items join the inventory.
+= Amunicja, żywność, chemikalia i części do wytwarzania, których postać nie nosi. Ustaw liczbę i zapisz; przedmioty trafią do ekwipunku.
+
+Rank 0 is the lowest and 9 the highest; a dash marks a faction the character hasn't joined.
+= Ranga 0 jest najniższa, a 9 najwyższa; kreska oznacza frakcję, do której postać nie należy.
+
+Tick a spell to learn it, as if the character had bought it. Known spells stay ticked and can't be forgotten here.
+= Zaznacz zaklęcie, aby postać je poznała, tak jakby je kupiła. Znane zaklęcia pozostają zaznaczone i nie można ich tu zapomnieć.
+
+How many of each item the character carries. Items without a name in the base game or its two expansions are shown by their id.
+= Ile sztuk każdego przedmiotu nosi postać. Przedmioty bez nazwy w podstawowej grze i jej dwóch dodatkach są pokazane pod swoim identyfikatorem.
+
+Keys and quest items
+= Klucze i przedmioty zadań
+
+Books and scrolls
+= Księgi i zwoje
+
+Tick a spell to learn it, as if the character had read its spell tome. Known spells stay ticked and can't be forgotten here.
+= Zaznacz zaklęcie, aby postać je poznała, tak jakby przeczytała księgę zaklęcia. Znane zaklęcia pozostają zaznaczone i nie można ich tu zapomnieć.
+
+The character's own values, before gear and perks. Health, magicka and stamina start at 100, and one of them grows by 10 at each level. The game adds 5 to the carry weight for every level put into stamina.
+= Własne wartości postaci, bez wyposażenia i atutów. Zdrowie, magicka i wytrzymałość zaczynają od 100, a na każdym poziomie jedna z nich rośnie o 10. Za każdy poziom przeznaczony na wytrzymałość gra dodaje 5 do udźwigu.
+
 
 Text encoding
 = Kodowanie tekstu
@@ -39183,6 +39570,18 @@ Dragon Age II
 = Dragon Age II
 
 # src/fmt/bethesda.rs
+Level, gold, attributes, skills, health, fatigue, magicka, factions, inventory and spells of a Morrowind .ess save. Items and spells can be added.
+= Poziom, złoto, atrybuty, umiejętności, zdrowie, zmęczenie, magicka, frakcje, ekwipunek i zaklęcia z zapisu .ess Morrowinda. Przedmioty i zaklęcia można dodawać.
+
+Health, magicka, stamina, carry weight and dragon souls can be changed, and spells can be learned.
+= Można zmieniać zdrowie, magickę, wytrzymałość, udźwig i smocze dusze oraz uczyć się zaklęć.
+
+Carry weight
+= Udźwig
+
+Dragon souls
+= Smocze dusze
+
 
 Arrows and bolts
 = Strzały i bełty
@@ -39706,14 +40105,8 @@ Pick a spell you carry for each memory slot you have; each Memory Stone adds a s
 Armor and clothing
 = Pancerz i ubrania
 
-Unlisted items (shown only)
-= Przedmioty spoza listy (tylko podgląd)
-
 Potions and ingredients
 = Mikstury i składniki
-
-Keys and quest items (shown only)
-= Klucze i przedmioty zadań (tylko podgląd)
 
 # src/game_ui/larian.rs (Baldur's Gate 3 character)
 The scores the character sheet shows. A change moves the score bought at character creation by the same amount (8 to 20 there), so what race, level-ups and items add stays on top. Companions not yet recruited show theirs read-only.

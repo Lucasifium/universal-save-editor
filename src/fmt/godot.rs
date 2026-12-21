@@ -1,4 +1,4 @@
-//! Godot 4 binary Variant saves (`FileAccess.store_var` / `var_to_bytes`).
+//! Godot 4 and Godot 3 binary Variant saves (`FileAccess.store_var` / `var_to_bytes`).
 //!
 //! A file is either one Variant, or a sequence of `store_var` records (u32 length +
 //! Variant). Values are parsed into a typed tree and re-encoded the way Godot does
@@ -39,10 +39,16 @@ enum V {
 const FLOAT_TYPES: &[(u32, usize)] = &[(5, 2), (7, 4), (9, 3), (11, 6), (12, 4), (14, 4), (15, 4), (16, 6), (17, 9), (18, 12), (19, 16)];
 const INT_TYPES: &[(u32, usize)] = &[(6, 2), (8, 4), (10, 3), (13, 4)];
 const COLOR: u32 = 20;
+/// Godot 3 numbers its types differently: (Godot 3 id, Godot 4 id). Ids missing here are the same
+/// in both (up to text) or not read.
+const OLD_TYPES: &[(u32, u32)] =
+    &[(6, 7), (7, 9), (8, 11), (9, 14), (10, 15), (11, 16), (12, 17), (13, 18), (14, COLOR), (18, 27), (19, 28), (20, 29), (21, 30), (22, 32), (23, 34), (24, 35), (25, 36), (26, 37)];
 
 struct R<'a> {
     d: &'a [u8],
     pos: usize,
+    /// The file uses Godot 3's type numbers.
+    old: bool,
 }
 
 impl R<'_> {
@@ -76,7 +82,10 @@ impl R<'_> {
             return Err("nested too deep".into());
         }
         let header = self.u32()?;
-        let ty = header & 0xFFFF;
+        let mut ty = header & 0xFFFF;
+        if self.old && ty > 5 {
+            ty = OLD_TYPES.iter().find(|(old, _)| *old == ty).ok_or("unsupported Variant type")?.1;
+        }
         let flags = header & !0xFFFF;
         let wide = flags & FLAG_64 != 0;
         if flags & !FLAG_64 != 0 {
@@ -161,8 +170,11 @@ fn put_string(out: &mut Vec<u8>, s: &str) {
     out.extend(std::iter::repeat_n(0, (4 - s.len() % 4) % 4));
 }
 
-fn encode(v: &V, out: &mut Vec<u8>) {
-    let hdr = |out: &mut Vec<u8>, t: u32| out.extend(t.to_le_bytes());
+fn encode(v: &V, old: bool, out: &mut Vec<u8>) {
+    let hdr = |out: &mut Vec<u8>, t: u32| {
+        let id = OLD_TYPES.iter().find(|(_, new)| old && *new == t & 0xFFFF).map_or(t, |(id, _)| id | t & FLAG_64);
+        out.extend(id.to_le_bytes());
+    };
     match v {
         V::Nil => hdr(out, 0),
         V::Bool(b) => {
@@ -213,14 +225,14 @@ fn encode(v: &V, out: &mut Vec<u8>) {
             hdr(out, 27);
             out.extend((pairs.len() as u32).to_le_bytes());
             for (k, v) in pairs {
-                encode(k, out);
-                encode(v, out);
+                encode(k, old, out);
+                encode(v, old, out);
             }
         }
         V::Array(items) => {
             hdr(out, 28);
             out.extend((items.len() as u32).to_le_bytes());
-            items.iter().for_each(|i| encode(i, out));
+            items.iter().for_each(|i| encode(i, old, out));
         }
         V::PackedBytes(b) => {
             hdr(out, 29);
@@ -265,6 +277,8 @@ fn encode(v: &V, out: &mut Vec<u8>) {
 struct GodotDoc {
     /// true: sequence of store_var records; false: a single bare Variant.
     records: bool,
+    /// Written with Godot 3's type numbers.
+    old: bool,
     values: Vec<V>,
 }
 
@@ -272,7 +286,7 @@ fn serialize(doc: &GodotDoc) -> Vec<u8> {
     let mut out = Vec::new();
     for v in &doc.values {
         let mut body = Vec::new();
-        encode(v, &mut body);
+        encode(v, doc.old, &mut body);
         if doc.records {
             out.extend((body.len() as u32).to_le_bytes());
         }
@@ -412,9 +426,9 @@ impl B {
     }
 }
 
-fn read_doc(d: &[u8]) -> Result<GodotDoc, String> {
+fn read_doc(d: &[u8], old: bool) -> Result<GodotDoc, String> {
     // A sequence of store_var records…
-    let mut r = R { d, pos: 0 };
+    let mut r = R { d, pos: 0, old };
     let mut values = Vec::new();
     let as_records = (|| -> Result<Vec<V>, String> {
         while r.pos < d.len() {
@@ -430,27 +444,24 @@ fn read_doc(d: &[u8]) -> Result<GodotDoc, String> {
     })();
     if let Ok(vals) = as_records {
         if !vals.is_empty() {
-            return Ok(GodotDoc { records: true, values: vals });
+            return Ok(GodotDoc { records: true, old, values: vals });
         }
     }
     // …or one bare Variant.
-    let mut r = R { d, pos: 0 };
+    let mut r = R { d, pos: 0, old };
     let v = r.value(0)?;
     if r.pos != d.len() {
         return Err("extra data".into());
     }
-    Ok(GodotDoc { records: false, values: vec![v] })
+    Ok(GodotDoc { records: false, old, values: vec![v] })
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if d.len() < 8 {
         return Err("too short".into());
     }
-    let doc = read_doc(d)?;
-    let structured = doc.values.iter().any(|v| matches!(v, V::Dict(_) | V::Array(_)));
-    if !structured || serialize(&doc) != d {
-        return Err("not a Godot Variant file".into());
-    }
+    let good = |doc: &GodotDoc| doc.values.iter().any(|v| matches!(v, V::Dict(_) | V::Array(_))) && serialize(doc) == d;
+    let doc = [false, true].into_iter().find_map(|old| read_doc(d, old).ok().filter(good)).ok_or("not a Godot Variant file")?;
     let mut b = B { paths: vec![], editable: HashMap::new() };
     let view = if doc.values.len() == 1 {
         b.view(&doc.values[0], "", &mut vec![0])
@@ -474,6 +485,7 @@ mod tests {
     fn records_round_trip_and_edit() {
         let doc = GodotDoc {
             records: true,
+            old: false,
             values: vec![
                 V::Dict(vec![
                     (V::Str("gold".into()), V::Int(1500)),
@@ -499,5 +511,27 @@ mod tests {
         assert_eq!(again.view.pointer("/Value 1/name").unwrap(), "Misty");
         assert_eq!(again.view.pointer("/Value 1/pos/1").unwrap().as_f64(), Some(8.25));
         assert_eq!(again.view.pointer("/Value 1/inv/0").unwrap(), 9);
+    }
+    #[test]
+    fn a_godot_3_save_keeps_its_own_type_numbers() {
+        let doc = GodotDoc {
+            records: true,
+            old: true,
+            values: vec![V::Dict(vec![
+                (V::Str("money".into()), V::Float(250.0)),
+                (V::Str("spot".into()), V::Floats(9, false, vec![1.0, 2.0, 3.0])),
+                (V::Str("bait".into()), V::Dict(vec![(V::Str("worms".into()), V::Int(5))])),
+                (V::Str("tags".into()), V::Array(vec![V::Str("new".into()), V::Nil])),
+            ])],
+        };
+        let raw = serialize(&doc);
+        assert_eq!(raw[4..8], [18, 0, 0, 0], "a dictionary is type 18 in Godot 3");
+        let mut t = parse(&raw).unwrap();
+        assert_eq!(t.to_bytes().unwrap(), raw);
+        t.set("/bait/worms", Value::from(9)).unwrap();
+        t.set("/spot/2", Value::from(4.5)).unwrap();
+        let again = parse(&t.to_bytes().unwrap()).unwrap();
+        assert_eq!(again.view["bait"]["worms"], 9);
+        assert_eq!(again.view["spot"][2].as_f64(), Some(4.5));
     }
 }

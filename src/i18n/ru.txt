@@ -1218,6 +1218,367 @@ Researched technologies: {0}
 
 Manpower counts thousands. Stability runs from 0 to 100.
 = Людские ресурсы считаются тысячами. Стабильность — от 0 до 100.
+# data/games (2025 and 2026 games)
+
+Game screen: credits, skill points, upgrade components and skills of every character
+= Экран игры: кредиты, очки навыков, детали для улучшений и навыки каждого персонажа
+
+Game screen: every player's health, hunger, thirst and carried items, and the world's hunger, thirst and stamina rates
+= Экран игры: здоровье, голод, жажда и предметы каждого игрока, а также скорость голода, жажды и расхода выносливости в мире
+
+Game screen: money, level, bait, rod upgrades, the camp loan, quests and the fishing journal
+= Экран игры: деньги, уровень, наживка, улучшения удочки, кредит за лагерь, задания и журнал рыбака
+
+Game screen: research points, ammo and the items in the backpack
+= Экран игры: очки исследований, патроны и предметы в рюкзаке
+
+Game screen: the crew's money, the day and the views counted towards the quota
+= Экран игры: деньги команды, день и просмотры, засчитанные в квоту
+
+SaveProfiles.sav from %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Credits, skill points, upgrade components and skills of every character. Each skill goes up to 20. Close the game first.
+= SaveProfiles.sav из %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Кредиты, очки навыков, детали для улучшений и навыки каждого персонажа. Каждый навык растёт до 20. Сначала закройте игру.
+
+Basic components
+= Простые детали
+
+Advanced components
+= Улучшенные детали
+
+Superior components
+= Превосходные детали
+
+Critical hits
+= Критические удары
+
+Weapon swap
+= Смена оружия
+
+Less spread
+= Меньше разброс
+
+Nimbleness
+= Проворство
+
+More skills
+= Другие навыки
+
+Tactical recharge
+= Перезарядка тактики
+
+webfishing_save_slot_0.sav from %APPDATA%\Godot\app_userdata\webfishing_2_newver. Money, level, bait, rod upgrades, the camp loan, the quests and the fishing journal. Close the game first.
+= webfishing_save_slot_0.sav из %APPDATA%\Godot\app_userdata\webfishing_2_newver. Деньги, уровень, наживка, улучшения удочки, кредит за лагерь, задания и журнал рыбака. Сначала закройте игру.
+
+Loan level
+= Уровень кредита
+
+Loan left to pay
+= Осталось выплатить
+
+Rod upgrades
+= Улучшения удочки
+
+Chance
+= Шанс
+
+Fishing buddy
+= Напарник-рыбак
+
+Bait capacity
+= Запас наживки
+
+Worms
+= Черви
+
+Crickets
+= Сверчки
+
+Leeches
+= Пиявки
+
+Minnows
+= Мальки
+
+Squid
+= Кальмары
+
+Nautiluses
+= Наутилусы
+
+Gilded worms
+= Золотые черви
+
+Goal
+= Цель
+
+Fishing journal
+= Журнал рыбака
+
+Caught
+= Поймано
+
+Record size (cm)
+= Рекордный размер (см)
+
+Save0.bin, Save1.bin or Save2.bin from AppData\LocalLow\Landfall Games\Content Warning\Saves. The crew's money, the day and the views counted towards the quota. Close the game first.
+= Save0.bin, Save1.bin или Save2.bin из AppData\LocalLow\Landfall Games\Content Warning\Saves. Деньги команды, день и просмотры, засчитанные в квоту. Сначала закройте игру.
+
+Day of the current quota
+= День текущей квоты
+
+Views towards the quota
+= Просмотры для квоты
+
+<world name>.sav from %LOCALAPPDATA%\MISERY\Saved\SaveGames. Every player's health, hunger and thirst, how many of each item they carry (roubles too), and the world's hunger, thirst and stamina rates. A rate of 1 is normal. Players are numbered in the order they joined. Large worlds take a few seconds to open. Close the game first.
+= <имя мира>.sav из %LOCALAPPDATA%\MISERY\Saved\SaveGames. Здоровье, голод и жажда каждого игрока, количество переносимых предметов (и рублей), а также скорость голода, жажды и расхода выносливости в мире. Скорость 1 обычная. Игроки пронумерованы в порядке входа. Большие миры открываются несколько секунд. Сначала закройте игру.
+
+Hunger rate
+= Скорость голода
+
+Thirst rate
+= Скорость жажды
+
+World rates
+= Скорости мира
+
+Stamina drain rate
+= Расход выносливости
+
+Carried items
+= Предметы при себе
+
+world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Research points, ammo and the items in your backpack. Close the game first.
+= world.sav в папке SaveSlot или Autosave внутри %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Очки исследований, патроны и предметы в рюкзаке. Сначала закройте игру.
+
+Maps completed
+= Пройдено карт
+
+Rifle ammo
+= Винтовочные патроны
+
+Spread ammo
+= Дробь
+
+Hunter ammo
+= Охотничьи патроны
+
+Special ammo
+= Особые патроны
+
+HUB_Root_<date>.sav or an Autosave_….sav from %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames. Credits, Intel, the Den's limits, each operator's unspent focus points, bonds, spare gear and influence in every zone. In the gear lists, 1 means you own the item and 0 that it was used or sold. Close the game first.
+= HUB_Root_<дата>.sav или Autosave_….sav из %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames. Кредиты, разведданные, лимиты базы, свободные очки концентрации каждого бойца, узы, свободное снаряжение и влияние в каждой зоне. В списках снаряжения 1 означает, что предмет есть, а 0 — что он использован или продан. Сначала закройте игру.
+
+Facility upgrade resource
+= Ресурс для улучшения построек
+
+Roster capacity
+= Вместимость отряда
+
+Field tasks per cycle
+= Полевых заданий за цикл
+
+Field tasks left this cycle
+= Осталось полевых заданий в цикле
+
+Black Market refresh cost
+= Цена обновления чёрного рынка
+
+Zone influence
+= Влияние в зонах
+
+Operators
+= Бойцы
+
+Unspent focus points
+= Свободные очки концентрации
+
+Focus points spent
+= Потраченные очки концентрации
+
+Bonds
+= Узы
+
+Level (-4 to 4)
+= Уровень (от -4 до 4)
+
+Cross-trainings available
+= Доступные совместные тренировки
+
+Utility items
+= Вспомогательные предметы
+
+Weapon modifications
+= Модификации оружия
+
+SaveGame.sav (or SaveGame_Checkpoint_StartOfDay.sav) from %LOCALAPPDATA%\Samson\Saved\SaveGames. Money, debt, skill points, painkillers, health and adrenaline. The skill branches and collectibles are shown only. Close the game first.
+= SaveGame.sav (или SaveGame_Checkpoint_StartOfDay.sav) из %LOCALAPPDATA%\Samson\Saved\SaveGames. Деньги, долг, очки навыков, обезболивающие, здоровье и адреналин. Ветки навыков и предметы коллекции только показываются. Сначала закройте игру.
+
+Samson
+= Самсон
+
+Debt
+= Долг
+
+Painkillers
+= Обезболивающие
+
+Adrenaline
+= Адреналин
+
+Instinct
+= Инстинкт
+
+Aggression
+= Агрессия
+
+Collectibles found
+= Найденные предметы коллекции
+
+Combat magazines
+= Журналы о боях
+
+Car magazines
+= Журналы об автомобилях
+
+Sandwich boards
+= Рекламные щиты
+
+quicksave.saveskirmish (or another .saveskirmish) from a folder in AppData\LocalLow\Unfrozen\HeroesOldenEra\users\<Steam id>\saves\singleplayer. Every side's resources, and the movement, mana, experience and army of side 1's heroes. Side 1 is the first row of Resources. Large maps take a few seconds to open. Close the game first.
+= quicksave.saveskirmish (или другой .saveskirmish) из папки в AppData\LocalLow\Unfrozen\HeroesOldenEra\users\<Steam ID>\saves\singleplayer. Ресурсы каждой стороны, а также запас хода, мана, опыт и армия героев стороны 1. Сторона 1 — первая строка ресурсов. Большие карты открываются несколько секунд. Сначала закройте игру.
+
+Alchemical dust
+= Алхимическая пыль
+
+Side 1's heroes
+= Герои стороны 1
+
+Side 1's armies
+= Армии стороны 1
+
+9KingsSettings.json from AppData\LocalLow\SadSocket\9Kings. The experience of every king, which kings and challenges are unlocked, and the extra game modes. Level 99 takes 727,850 experience. Close the game first.
+= 9KingsSettings.json из AppData\LocalLow\SadSocket\9Kings. Опыт каждого короля, открытые короли и испытания и дополнительные режимы игры. Для уровня 99 нужно 727 850 опыта. Сначала закройте игру.
+
+Kings
+= Короли
+
+Runs won
+= Выигранные забеги
+
+Game modes
+= Режимы игры
+
+Quest mode unlocked
+= Режим заданий открыт
+
+Multiplayer unlocked
+= Мультиплеер открыт
+
+Perfect wins
+= Идеальные победы
+
+Profile_1.survival from AppData\LocalLow\Pine Creek Games\Winter Burrow. Skill points, money, friendships, and how many of each item you carry or keep in chests. Close the game first.
+= Profile_1.survival из AppData\LocalLow\Pine Creek Games\Winter Burrow. Очки навыков, деньги, дружба и количество каждого предмета с собой и в сундуках. Сначала закройте игру.
+
+Your mouse
+= Ваша мышь
+
+Challenge mode
+= Режим испытания
+
+Friendship level
+= Уровень дружбы
+
+Chests and storage
+= Сундуки и хранилища
+
+Sulfur_SaveSlot_1.sss from AppData\LocalLow\Perfect Random\Sulfur. SulfCoins and every kind of ammo you carry, plus the hardcore and cheat flags. Close the game first.
+= Sulfur_SaveSlot_1.sss из AppData\LocalLow\Perfect Random\Sulfur. SulfCoins и все виды патронов с собой, а также отметки хардкора и читов. Сначала закройте игру.
+
+Hardcore run is over
+= Хардкорный забег окончен
+
+Cheats were used
+= Использовались читы
+
+Close the game first. The load menu keeps showing the old amounts until the game saves again.
+= Сначала закройте игру. Меню загрузки показывает старые значения, пока игра не сохранится снова.
+
+Close the game first. Gear an operator is wearing is left out of the lists.
+= Сначала закройте игру. Снаряжение, надетое на бойцов, в списки не входит.
+
+Game screen: credits, Intel, roster and field task limits, operators' focus points, bonds, spare gear and the influence in every zone
+= Экран игры: кредиты, разведданные, лимиты отряда и полевых заданий, очки концентрации бойцов, узы, свободное снаряжение и влияние в каждой зоне
+
+Game screen: money, debt, skill points, painkillers, health and adrenaline
+= Экран игры: деньги, долг, очки навыков, обезболивающие, здоровье и адреналин
+
+Game screen: every side's resources, and the movement, mana, experience and armies of side 1's heroes
+= Экран игры: ресурсы каждой стороны, а также запас хода, мана, опыт и армии героев стороны 1
+
+Game screen: each king's experience, the unlocked kings and challenges, and the extra game modes
+= Экран игры: опыт каждого короля, открытые короли и испытания и дополнительные режимы игры
+
+Game screen: skill points, money, friendships and the items in the backpack and chests
+= Экран игры: очки навыков, деньги, дружба и предметы в рюкзаке и сундуках
+
+Game screen: SulfCoins, every kind of ammo carried, and the hardcore and cheat flags
+= Экран игры: SulfCoins, все виды патронов с собой и отметки хардкора и читов
+
+9mm ammo
+= Патроны 9 мм
+
+12 gauge shells
+= Патроны 12 калибра
+
+.50 BMG ammo
+= Патроны .50 BMG
+
+5.56 ammo
+= Патроны 5.56
+
+7.62 ammo
+= Патроны 7.62
+
+Energy cells
+= Энергоячейки
+
+SulfCoins
+= SulfCoins
+
+Zone Aurek
+= Зона Aurek
+
+Zone Besh
+= Зона Besh
+
+Zone Cresh
+= Зона Cresh
+
+Zone Dorn
+= Зона Dorn
+
+Zone Esk
+= Зона Esk
+
+Zone Forn
+= Зона Forn
+
+Zone Grek
+= Зона Grek
+
+Zone Herf
+= Зона Herf
+
+Zone Isk
+= Зона Isk
+
+Zone Jenth
+= Зона Jenth
+
+Zone Krill
+= Зона Krill
+
+Zone Leth
+= Зона Leth
 
 # src/fmt/bethesda.rs, src/game_ui/dashboards.rs
 
@@ -1232,6 +1593,7 @@ Gold and the number of each carried item can be changed. Skills can't be changed
 
 A perk can be raised to its top rank. This uses no perk points, and ranks can't be taken away. Skill and perk requirements aren't checked. Vampire Lord and werewolf perks aren't listed.
 = Перк можно поднять до высшего ранга. Очки перков не тратятся, а ранги нельзя убрать. Требования к навыкам и другим перкам не проверяются. Перки вампира-лорда и оборотня не показаны.
+
 Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
 = Деньги, социальные качества, ранги конфидантов, предметы, Персоны Джокера и компендиум, а также уровень, характеристики и навыки каждого из Phantom Thieves.
 
@@ -1433,6 +1795,7 @@ Plated
 
 Powered
 = Силовая
+
 # src/game_ui/simple/specs/part_02.rs
 
 A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.
@@ -2608,6 +2971,12 @@ Equipped
 = Надето
 
 # src/game_ui/simple/spec_texts.rs
+Progress to next level
+= Прогресс до следующего уровня
+
+A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction ranks, carried items and spells. Items and spells can be added.
+= Сохранение Morrowind (.ess): уровень, золото, восемь характеристик, все 27 навыков, здоровье, усталость и магия, ранги во фракциях, предметы в инвентаре и заклинания. Предметы и заклинания можно добавлять.
+
 
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = Файл .pcsave из AppData\LocalLow\niceplay games\Potion Craft\SavesSteam (отображается из двух частей: имя и день сохранения, затем состояние игры). Закройте игру перед редактированием.
@@ -4031,6 +4400,9 @@ A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\
 = Гонка на 10 секунд
 
 # src/game_ui/simple/specs.rs (console screens)
+An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added.
+= Сохранение Oblivion (.ess): уровень, золото, восемь характеристик, все 21 навык, базовое здоровье, предметы в инвентаре и заклинания. Предметы и заклинания можно добавлять.
+
 
 100 coins
 = 100 монет
@@ -4199,9 +4571,6 @@ A .prison save. The bank balance, the top-level settings and the bureaucracy res
 
 A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save
 = Профиль 2005 года (PC или PlayStation 2); MD5 файла пересчитывается при сохранении
-
-A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, and the inventory counts by item id. Checked on public saves.
-= Сохранение Morrowind .ess: уровень, золото, восемь атрибутов, все 27 навыков, здоровье, усталость и магия, а также количества предметов в инвентаре по идентификатору предмета. Проверено на публичных сохранениях.
 
 A Quicksave or Autosave file. Money is the Coin item in the bag; skill levels and the four technology point pools are below.
 = Файл Quicksave или Autosave. Деньги — это предмет Coin в сумке; уровни навыков и четыре пула очков технологий находятся ниже.
@@ -4736,9 +5105,6 @@ Ammo and SDUs
 
 Amount
 = Количество
-
-An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health and the carried items by name. Checked on public saves.
-= Сохранение Oblivion .ess: уровень, золото, восемь атрибутов, все 21 навык, базовое здоровье и носимые предметы по названиям. Проверено на общедоступных сохранениях.
 
 An adventure save (.run) in the game's save folder. Each hero keeps their own gold. Health above the hero's maximum is cut back by the game; the life pool is how many times the party can still be revived.
 = Сохранение приключения (.run) в папке сохранений игры. У каждого героя своё золото. Здоровье выше максимума героя игра обрезает; запас жизней — это сколько раз отряд ещё может быть воскрешён.
@@ -7997,9 +8363,6 @@ Inventory (character 5)
 
 Inventory (character 6)
 = Инвентарь (персонаж 6)
-
-Inventory (item id: count)
-= Инвентарь (id предмета: количество)
 
 Inventory and storage
 = Инвентарь и хранилище
@@ -27112,6 +27475,15 @@ testing switch
 = Именованных флагов: {0}, из них включено: {1}.
 
 # src/game_ui/simple/specs.rs and src/fmt/ghost_tsushima.rs (Ghost of Tsushima)
+Game screen: bottle caps, experience, karma, S.P.E.C.I.A.L., the points added to each skill, carried items and perks. Ammo, aid items, crafting parts and regular perks can be added
+= Экран игры: крышки, опыт, карма, S.P.E.C.I.A.L., очки, добавленные к каждому навыку, предметы и способности. Можно добавлять патроны, медикаменты, детали для создания и обычные способности
+
+Game screen: level (the load screen follows), gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added
+= Экран игры: уровень (меняется и на экране загрузки), золото, восемь характеристик, все 21 навык, базовое здоровье, предметы и заклинания. Предметы и заклинания можно добавлять
+
+Game screen: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction rank and reputation, carried items and spells. Items and spells can be added
+= Экран игры: уровень, золото, восемь характеристик, все 27 навыков, здоровье, усталость и магия, ранг и репутация во фракциях, предметы и заклинания. Предметы и заклинания можно добавлять
+
 Jin Sakai
 = Jin Sakai
 
@@ -27877,9 +28249,6 @@ Game screen: berries, rank, experience, TP, MP, inventory and storage sizes, pla
 Game screen: both heroes' levels, experience, health, energy and core stats, plus playtime, deaths and kills. Checked on a public save
 = Экран игры: уровни, опыт, здоровье, энергия и основные характеристики обоих героев, а также время игры, смерти и убийства. Проверено на публичном сохранении
 
-Game screen: bottle caps, experience, karma, S.P.E.C.I.A.L. and the points added to each skill; the level, place and play time are shown from the save. Checked on real saves
-= Экран игры: крышечки, опыт, карма, S.P.E.C.I.A.L. и очки, добавленные к каждому навыку; уровень, место и время игры показываются из сохранения. Проверено на настоящих сохранениях
-
 Game screen: campaign tokens and race counts (each is stored in three places, all shown). Checked on a public save from the Epic Games Store build
 = Экран игры: жетоны кампании и количество гонок (каждое хранится в трёх местах, все показываются). Проверено на публичном сохранении из сборки Epic Games Store
 
@@ -28305,12 +28674,6 @@ Game screen: level, experience, money, crystal points, perk points, health, mana
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Items and weapons are left as they are. Checked on public saves
 = Экран игры: уровень, опыт, очки навыков, деньги, уровни навыков и боеприпасы в сохранении каждого персонажа. Предметы и оружие остаются как есть. Проверено на публичных сохранениях
-
-Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The save is edited in place, no checksum to keep. Checked on public saves
-= Экран игры: уровень, золото, восемь атрибутов, все 21 навык и базовое здоровье; уровень на экране загрузки остаётся равным. Сохранение правится на месте, контрольной суммы нет. Проверено на публичных сохранениях
-
-Game screen: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka (now and full), and the inventory counts by item id; spells are listed. The save is edited in place, no checksum to keep. Checked on public saves
-= Экран игры: уровень, золото, восемь атрибутов, все 27 навыков, здоровье, усталость и магика (текущие и полные), а также количество предметов в инвентаре по id предмета; заклинания перечисляются. Сохранение правится на месте, контрольной суммы нет. Проверено на публичных сохранениях
 
 Game screen: level, hit points, skill points and difficulty, and the level and quantity of every carried item, consumable and pet item. The Unreal save holds the character as JSON text, which is opened and written back as that string. Checked on a public save
 = Экран игры: уровень, очки здоровья, очки навыков и сложность, а также уровень и количество каждого носимого предмета, расходника и предмета питомца. Сохранение Unreal хранит персонажа как текст JSON, который открывается и записывается обратно как эта строка. Проверено на публичном сохранении
@@ -29803,6 +30166,9 @@ YoRHa
 = YoRHa
 
 # src/fmt/*.rs file notes, Bonus stat, Broken
+Level, gold, attributes, skills, base health, carried items and spells of an Oblivion .ess save. Items and spells can be added.
+= Уровень, золото, характеристики, навыки, базовое здоровье, предметы и заклинания сохранения Oblivion (.ess). Предметы и заклинания можно добавлять.
+
 
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = Файл персонажа. В папке сохранений игра загружает игрока из .sav: откройте его (player.bic обновится вместе с ним).
@@ -30031,12 +30397,6 @@ Kiryu's money, the hostess club's money and his experience. The save has no chec
 
 Level, experience, gold, attributes, unspent points and skill points; the file's size and checksum are fixed when you save. Gold can be at most 10,000 × level on the character.
 = Уровень, опыт, золото, атрибуты, неизрасходованные очки и очки навыков; размер и контрольная сумма файла исправляются при сохранении. Золота у персонажа может быть не больше 10 000 × уровень.
-
-Level, gold, attributes, skills, base health and carried items of an Oblivion .ess save. Checked on public saves. Back up the save first.
-= Уровень, золото, атрибуты, навыки, базовое здоровье и носимые предметы в сохранении Oblivion .ess. Сначала сделайте резервную копию сохранения.
-
-Level, gold, attributes, skills, health, fatigue, magicka and the inventory counts of a Morrowind .ess save. Checked on public saves. Back up the save first.
-= Уровень, золото, атрибуты, навыки, здоровье, усталость, магика и количество предметов в инвентаре в сохранении Morrowind .ess. Сначала сделайте резервную копию сохранения.
 
 Mira, DP, medals, Sepith, play time, difficulty, every character's stats and the bonding values. Both checksums are updated when you save.
 = Mira, DP, медали, Sepith, время игры, сложность, характеристики каждого персонажа и значения связей. Обе контрольные суммы обновляются при сохранении.
@@ -36995,6 +37355,33 @@ Game screen (read only): the game version, scenario and mods from the save's lev
 = Экран игры (только чтение): версия игры, сценарий и моды из level-init.dat сохранения (Factorio 2.x). Ничего не редактируется. Проверено на публичном сохранении
 
 # src/game_ui/dashboards.rs (Skyrim / Fallout 4 text encoding)
+How many of each item the character carries. Keys, quest items and items from mods or made in the game are shown but can't be changed.
+= Сколько штук каждого предмета несёт персонаж. Ключи, предметы заданий, а также предметы из модов или созданные в игре показаны, но изменить их нельзя.
+
+Ammo, food, chems and crafting parts the character doesn't carry. Set a count and save; the items join the inventory.
+= Патроны, еда, препараты и детали для создания, которых нет у персонажа. Укажите количество и сохраните; предметы появятся в инвентаре.
+
+Rank 0 is the lowest and 9 the highest; a dash marks a faction the character hasn't joined.
+= Ранг 0 самый низкий, 9 самый высокий; черта означает фракцию, в которую персонаж не вступил.
+
+Tick a spell to learn it, as if the character had bought it. Known spells stay ticked and can't be forgotten here.
+= Отметьте заклинание, чтобы выучить его, как если бы персонаж его купил. Известные заклинания остаются отмеченными, забыть их здесь нельзя.
+
+How many of each item the character carries. Items without a name in the base game or its two expansions are shown by their id.
+= Сколько штук каждого предмета несёт персонаж. Предметы, у которых нет названия в основной игре и двух дополнениях, показаны по их id.
+
+Keys and quest items
+= Ключи и предметы заданий
+
+Books and scrolls
+= Книги и свитки
+
+Tick a spell to learn it, as if the character had read its spell tome. Known spells stay ticked and can't be forgotten here.
+= Отметьте заклинание, чтобы выучить его, как будто персонаж прочитал его том. Известные заклинания остаются отмеченными, забыть их здесь нельзя.
+
+The character's own values, before gear and perks. Health, magicka and stamina start at 100, and one of them grows by 10 at each level. The game adds 5 to the carry weight for every level put into stamina.
+= Собственные значения персонажа без снаряжения и способностей. Здоровье, магия и запас сил начинаются со 100, и с каждым уровнем одно из них растёт на 10. За каждый уровень, вложенный в запас сил, игра добавляет 5 к переносимому весу.
+
 
 Text encoding
 = Кодировка текста
@@ -39180,6 +39567,18 @@ Dragon Age II
 = Dragon Age II
 
 # src/fmt/bethesda.rs
+Level, gold, attributes, skills, health, fatigue, magicka, factions, inventory and spells of a Morrowind .ess save. Items and spells can be added.
+= Уровень, золото, характеристики, навыки, здоровье, усталость, магия, фракции, инвентарь и заклинания сохранения Morrowind (.ess). Предметы и заклинания можно добавлять.
+
+Health, magicka, stamina, carry weight and dragon souls can be changed, and spells can be learned.
+= Можно изменить здоровье, магию, запас сил, переносимый вес и души драконов, а также выучить заклинания.
+
+Carry weight
+= Переносимый вес
+
+Dragon souls
+= Души драконов
+
 
 Arrows and bolts
 = Стрелы и болты
@@ -39703,14 +40102,8 @@ Pick a spell you carry for each memory slot you have; each Memory Stone adds a s
 Armor and clothing
 = Доспехи и одежда
 
-Unlisted items (shown only)
-= Предметы не из списка (только просмотр)
-
 Potions and ingredients
 = Зелья и ингредиенты
-
-Keys and quest items (shown only)
-= Ключи и квестовые предметы (только просмотр)
 
 # src/game_ui/larian.rs (Baldur's Gate 3 character)
 The scores the character sheet shows. A change moves the score bought at character creation by the same amount (8 to 20 there), so what race, level-ups and items add stays on top. Companions not yet recruited show theirs read-only.

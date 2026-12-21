@@ -1218,6 +1218,367 @@ Researched technologies: {0}
 
 Manpower counts thousands. Stability runs from 0 to 100.
 = 人力以千计。稳定度范围为 0 到 100。
+# data/games (2025 and 2026 games)
+
+Game screen: credits, skill points, upgrade components and skills of every character
+= 游戏界面：每个角色的信用点、技能点、升级组件和技能
+
+Game screen: every player's health, hunger, thirst and carried items, and the world's hunger, thirst and stamina rates
+= 游戏界面：每名玩家的生命、饥饿、口渴和携带物品，以及世界的饥饿、口渴和体力消耗速度
+
+Game screen: money, level, bait, rod upgrades, the camp loan, quests and the fishing journal
+= 游戏界面：金钱、等级、鱼饵、钓竿升级、营地贷款、任务和钓鱼图鉴
+
+Game screen: research points, ammo and the items in the backpack
+= 游戏界面：研究点数、弹药和背包中的物品
+
+Game screen: the crew's money, the day and the views counted towards the quota
+= 游戏界面：团队的金钱、天数和计入指标的观看次数
+
+SaveProfiles.sav from %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Credits, skill points, upgrade components and skills of every character. Each skill goes up to 20. Close the game first.
+= %LOCALAPPDATA%\TheAscent\Saved\SaveGames 中的 SaveProfiles.sav。可编辑每个角色的信用点、技能点、升级组件和技能。每项技能最高 20。请先关闭游戏。
+
+Basic components
+= 基础组件
+
+Advanced components
+= 高级组件
+
+Superior components
+= 卓越组件
+
+Critical hits
+= 暴击
+
+Weapon swap
+= 武器切换
+
+Less spread
+= 降低散布
+
+Nimbleness
+= 灵巧
+
+More skills
+= 更多技能
+
+Tactical recharge
+= 战术充能
+
+webfishing_save_slot_0.sav from %APPDATA%\Godot\app_userdata\webfishing_2_newver. Money, level, bait, rod upgrades, the camp loan, the quests and the fishing journal. Close the game first.
+= %APPDATA%\Godot\app_userdata\webfishing_2_newver 中的 webfishing_save_slot_0.sav。可编辑金钱、等级、鱼饵、钓竿升级、营地贷款、任务和钓鱼图鉴。请先关闭游戏。
+
+Loan level
+= 贷款阶段
+
+Loan left to pay
+= 未还贷款
+
+Rod upgrades
+= 钓竿升级
+
+Chance
+= 几率
+
+Fishing buddy
+= 钓鱼伙伴
+
+Bait capacity
+= 鱼饵上限
+
+Worms
+= 蚯蚓
+
+Crickets
+= 蟋蟀
+
+Leeches
+= 水蛭
+
+Minnows
+= 小鱼
+
+Squid
+= 鱿鱼
+
+Nautiluses
+= 鹦鹉螺
+
+Gilded worms
+= 镀金蚯蚓
+
+Goal
+= 目标
+
+Fishing journal
+= 钓鱼图鉴
+
+Caught
+= 捕获数
+
+Record size (cm)
+= 最大尺寸（厘米）
+
+Save0.bin, Save1.bin or Save2.bin from AppData\LocalLow\Landfall Games\Content Warning\Saves. The crew's money, the day and the views counted towards the quota. Close the game first.
+= AppData\LocalLow\Landfall Games\Content Warning\Saves 中的 Save0.bin、Save1.bin 或 Save2.bin。可编辑团队的金钱、天数和计入指标的观看次数。请先关闭游戏。
+
+Day of the current quota
+= 当前指标的第几天
+
+Views towards the quota
+= 计入指标的观看次数
+
+<world name>.sav from %LOCALAPPDATA%\MISERY\Saved\SaveGames. Every player's health, hunger and thirst, how many of each item they carry (roubles too), and the world's hunger, thirst and stamina rates. A rate of 1 is normal. Players are numbered in the order they joined. Large worlds take a few seconds to open. Close the game first.
+= %LOCALAPPDATA%\MISERY\Saved\SaveGames 中的 <世界名称>.sav。可编辑每名玩家的生命、饥饿和口渴、携带的各种物品数量（包括卢布），以及世界的饥饿、口渴和体力消耗速度。速度 1 为正常。玩家按加入顺序编号。大型世界需要几秒钟才能打开。请先关闭游戏。
+
+Hunger rate
+= 饥饿速度
+
+Thirst rate
+= 口渴速度
+
+World rates
+= 世界速度
+
+Stamina drain rate
+= 体力消耗速度
+
+Carried items
+= 携带物品
+
+world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Research points, ammo and the items in your backpack. Close the game first.
+= %LOCALAPPDATA%\VoidTrain\Saved\SaveGames 下 SaveSlot 或 Autosave 文件夹中的 world.sav。可编辑研究点数、弹药和背包中的物品。请先关闭游戏。
+
+Maps completed
+= 已完成地图
+
+Rifle ammo
+= 步枪弹药
+
+Spread ammo
+= 散射弹药
+
+Hunter ammo
+= 猎用弹药
+
+Special ammo
+= 特殊弹药
+
+HUB_Root_<date>.sav or an Autosave_….sav from %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames. Credits, Intel, the Den's limits, each operator's unspent focus points, bonds, spare gear and influence in every zone. In the gear lists, 1 means you own the item and 0 that it was used or sold. Close the game first.
+= %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames 中的 HUB_Root_<日期>.sav 或 Autosave_….sav。可编辑信用点、情报、基地上限、每名队员未使用的专注点、羁绊、闲置装备以及各区域的影响力。在装备列表中，1 表示拥有该物品，0 表示已使用或已出售。请先关闭游戏。
+
+Facility upgrade resource
+= 设施升级资源
+
+Roster capacity
+= 队员名额
+
+Field tasks per cycle
+= 每周期外勤任务数
+
+Field tasks left this cycle
+= 本周期剩余外勤任务
+
+Black Market refresh cost
+= 黑市刷新费用
+
+Zone influence
+= 区域影响力
+
+Operators
+= 队员
+
+Unspent focus points
+= 未使用专注点
+
+Focus points spent
+= 已用专注点
+
+Bonds
+= 羁绊
+
+Level (-4 to 4)
+= 等级（-4 至 4）
+
+Cross-trainings available
+= 可用联合训练
+
+Utility items
+= 辅助物品
+
+Weapon modifications
+= 武器改装件
+
+SaveGame.sav (or SaveGame_Checkpoint_StartOfDay.sav) from %LOCALAPPDATA%\Samson\Saved\SaveGames. Money, debt, skill points, painkillers, health and adrenaline. The skill branches and collectibles are shown only. Close the game first.
+= %LOCALAPPDATA%\Samson\Saved\SaveGames 中的 SaveGame.sav（或 SaveGame_Checkpoint_StartOfDay.sav）。可编辑金钱、债务、技能点、止痛药、生命值和肾上腺素。技能分支和收集品仅供查看。请先关闭游戏。
+
+Samson
+= 萨姆森
+
+Debt
+= 债务
+
+Painkillers
+= 止痛药
+
+Adrenaline
+= 肾上腺素
+
+Instinct
+= 本能
+
+Aggression
+= 侵略性
+
+Collectibles found
+= 已找到的收集品
+
+Combat magazines
+= 格斗杂志
+
+Car magazines
+= 汽车杂志
+
+Sandwich boards
+= 广告夹板
+
+quicksave.saveskirmish (or another .saveskirmish) from a folder in AppData\LocalLow\Unfrozen\HeroesOldenEra\users\<Steam id>\saves\singleplayer. Every side's resources, and the movement, mana, experience and army of side 1's heroes. Side 1 is the first row of Resources. Large maps take a few seconds to open. Close the game first.
+= AppData\LocalLow\Unfrozen\HeroesOldenEra\users\<Steam ID>\saves\singleplayer 下某个文件夹中的 quicksave.saveskirmish（或其他 .saveskirmish）。可编辑每一方的资源，以及第 1 方英雄的移动力、法力、经验值和军队。第 1 方是资源表的第一行。大地图需要几秒钟才能打开。请先关闭游戏。
+
+Alchemical dust
+= 炼金粉尘
+
+Side 1's heroes
+= 第 1 方的英雄
+
+Side 1's armies
+= 第 1 方的军队
+
+9KingsSettings.json from AppData\LocalLow\SadSocket\9Kings. The experience of every king, which kings and challenges are unlocked, and the extra game modes. Level 99 takes 727,850 experience. Close the game first.
+= AppData\LocalLow\SadSocket\9Kings 中的 9KingsSettings.json。可编辑每位国王的经验值、已解锁的国王和挑战，以及额外的游戏模式。99 级需要 727,850 点经验值。请先关闭游戏。
+
+Kings
+= 国王
+
+Runs won
+= 获胜局数
+
+Game modes
+= 游戏模式
+
+Quest mode unlocked
+= 已解锁任务模式
+
+Multiplayer unlocked
+= 已解锁多人模式
+
+Perfect wins
+= 完美胜利
+
+Profile_1.survival from AppData\LocalLow\Pine Creek Games\Winter Burrow. Skill points, money, friendships, and how many of each item you carry or keep in chests. Close the game first.
+= AppData\LocalLow\Pine Creek Games\Winter Burrow 中的 Profile_1.survival。可编辑技能点、金钱、友谊，以及随身携带和箱子里每种物品的数量。请先关闭游戏。
+
+Your mouse
+= 你的老鼠
+
+Challenge mode
+= 挑战模式
+
+Friendship level
+= 友谊等级
+
+Chests and storage
+= 箱子和储物处
+
+Sulfur_SaveSlot_1.sss from AppData\LocalLow\Perfect Random\Sulfur. SulfCoins and every kind of ammo you carry, plus the hardcore and cheat flags. Close the game first.
+= AppData\LocalLow\Perfect Random\Sulfur 中的 Sulfur_SaveSlot_1.sss。可编辑 SulfCoins 和随身携带的各种弹药，以及硬核和作弊标记。请先关闭游戏。
+
+Hardcore run is over
+= 硬核局已结束
+
+Cheats were used
+= 使用过作弊
+
+Close the game first. The load menu keeps showing the old amounts until the game saves again.
+= 请先关闭游戏。在游戏再次保存之前，读取菜单会显示旧数值。
+
+Close the game first. Gear an operator is wearing is left out of the lists.
+= 请先关闭游戏。队员已装备的物品不在列表中。
+
+Game screen: credits, Intel, roster and field task limits, operators' focus points, bonds, spare gear and the influence in every zone
+= 游戏界面：信用点、情报、队员和外勤任务上限、队员的专注点、羁绊、闲置装备以及各区域的影响力
+
+Game screen: money, debt, skill points, painkillers, health and adrenaline
+= 游戏界面：金钱、债务、技能点、止痛药、生命值和肾上腺素
+
+Game screen: every side's resources, and the movement, mana, experience and armies of side 1's heroes
+= 游戏界面：每一方的资源，以及第 1 方英雄的移动力、法力、经验值和军队
+
+Game screen: each king's experience, the unlocked kings and challenges, and the extra game modes
+= 游戏界面：每位国王的经验值、已解锁的国王和挑战，以及额外的游戏模式
+
+Game screen: skill points, money, friendships and the items in the backpack and chests
+= 游戏界面：技能点、金钱、友谊，以及背包和箱子里的物品
+
+Game screen: SulfCoins, every kind of ammo carried, and the hardcore and cheat flags
+= 游戏界面：SulfCoins、随身携带的各种弹药，以及硬核和作弊标记
+
+9mm ammo
+= 9 毫米弹药
+
+12 gauge shells
+= 12 号霰弹
+
+.50 BMG ammo
+= .50 BMG 弹药
+
+5.56 ammo
+= 5.56 弹药
+
+7.62 ammo
+= 7.62 弹药
+
+Energy cells
+= 能量电池
+
+SulfCoins
+= SulfCoins
+
+Zone Aurek
+= Aurek 区
+
+Zone Besh
+= Besh 区
+
+Zone Cresh
+= Cresh 区
+
+Zone Dorn
+= Dorn 区
+
+Zone Esk
+= Esk 区
+
+Zone Forn
+= Forn 区
+
+Zone Grek
+= Grek 区
+
+Zone Herf
+= Herf 区
+
+Zone Isk
+= Isk 区
+
+Zone Jenth
+= Jenth 区
+
+Zone Krill
+= Krill 区
+
+Zone Leth
+= Leth 区
 
 # src/fmt/bethesda.rs, src/game_ui/dashboards.rs
 
@@ -1232,6 +1593,7 @@ Gold and the number of each carried item can be changed. Skills can't be changed
 
 A perk can be raised to its top rank. This uses no perk points, and ranks can't be taken away. Skill and perk requirements aren't checked. Vampire Lord and werewolf perks aren't listed.
 = 特长可以提升到最高等级。不消耗特技点，等级也无法降低。不检查技能和前置特长的要求。吸血鬼领主和狼人的特长不会列出。
+
 Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
 = 金钱、社会能力、协力者等级、物品、Joker 的人格面具和人格面具全书，以及每位怪盗团成员的等级、属性和技能。
 
@@ -1433,6 +1795,7 @@ Plated
 
 Powered
 = 动力
+
 # src/game_ui/simple/specs/part_02.rs
 
 A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.
@@ -2608,6 +2971,12 @@ Equipped
 = 已装备
 
 # src/game_ui/simple/spec_texts.rs
+Progress to next level
+= 下一级进度
+
+A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction ranks, carried items and spells. Items and spells can be added.
+= Morrowind 的 .ess 存档：等级、金币、八项属性、全部 27 项技能、生命、疲劳和魔法、派系等级、携带的物品和法术。可以添加物品和法术。
+
 
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = 来自 AppData\LocalLow\niceplay games\Potion Craft\SavesSteam 的 .pcsave（分为两部分显示：存档名称与天数，以及游戏状态）。编辑前请关闭游戏。
@@ -3999,6 +4368,9 @@ A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\
 = 角色存档（1.sav、2.sav …），位于 Documents\My Games\Borderlands 4\Saved\SaveGames\<Steam ID 或 Epic 账号 ID>。请从其所在文件夹打开，以便找到能解锁它的账号。可编辑现金、艾瑞迪姆、等级、弹药、技能点，以及每件装备的种类和等级；其余内容在树视图中。
 
 # game screens (translation audit)
+An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added.
+= Oblivion 的 .ess 存档：等级、金币、八项属性、全部 21 项技能、基础生命、携带的物品和法术。可以添加物品和法术。
+
 
 (empty slot)
 = （空槽位）
@@ -4197,9 +4569,6 @@ A .prison save. The bank balance, the top-level settings and the bureaucracy res
 
 A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save
 = 2005年的配置文件（PC或PlayStation 2）；保存时会重新生成文件的MD5
-
-A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, and the inventory counts by item id. Checked on public saves.
-= Morrowind的.ess存档：等级、金币、八项属性、全部27项技能、生命、疲劳和魔法值，以及按物品ID统计的物品栏数量。已在公开存档上检查.
 
 A Quicksave or Autosave file. Money is the Coin item in the bag; skill levels and the four technology point pools are below.
 = Quicksave 或 Autosave 文件。金钱是背包中的 Coin 道具；技能等级和四个科技点池在下方。
@@ -4734,9 +5103,6 @@ Ammo and SDUs
 
 Amount
 = 数量
-
-An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health and the carried items by name. Checked on public saves.
-= Oblivion 的 .ess 存档：等级、金币、八项属性、全部 21 项技能、基础生命值以及按名称列出的随身物品。已在公开存档上检查.
 
 An adventure save (.run) in the game's save folder. Each hero keeps their own gold. Health above the hero's maximum is cut back by the game; the life pool is how many times the party can still be revived.
 = 游戏存档文件夹中的冒险存档(.run)。每位英雄各自持有金币。超过英雄上限的生命值会被游戏截回；生命池表示队伍还能复活的次数。
@@ -7979,9 +8345,6 @@ Inventory (character 5)
 
 Inventory (character 6)
 = 物品栏(角色 6)
-
-Inventory (item id: count)
-= 物品栏(物品 ID: 数量)
 
 Inventory and storage
 = 物品栏和仓库
@@ -27116,6 +27479,15 @@ testing switch
 = {0} 个有名称的标记，其中 {1} 个已开启。
 
 # src/game_ui/simple/specs.rs and src/fmt/ghost_tsushima.rs (Ghost of Tsushima)
+Game screen: bottle caps, experience, karma, S.P.E.C.I.A.L., the points added to each skill, carried items and perks. Ammo, aid items, crafting parts and regular perks can be added
+= 游戏界面：瓶盖、经验、业力、S.P.E.C.I.A.L.、各技能增加的点数、携带的物品和特技。可以添加弹药、医疗用品、制作零件和普通特技
+
+Game screen: level (the load screen follows), gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added
+= 游戏界面：等级（读取界面同步更新）、金币、八项属性、全部 21 项技能、基础生命、携带的物品和法术。可以添加物品和法术
+
+Game screen: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction rank and reputation, carried items and spells. Items and spells can be added
+= 游戏界面：等级、金币、八项属性、全部 27 项技能、生命、疲劳和魔法、派系等级和声望、携带的物品和法术。可以添加物品和法术
+
 Jin Sakai
 = 境井仁
 
@@ -27881,9 +28253,6 @@ Game screen: berries, rank, experience, TP, MP, inventory and storage sizes, pla
 Game screen: both heroes' levels, experience, health, energy and core stats, plus playtime, deaths and kills. Checked on a public save
 = 游戏界面：两位英雄的等级、经验、生命值、能量和核心属性，以及游戏时间、死亡次数和击杀数。已在公开存档上检查
 
-Game screen: bottle caps, experience, karma, S.P.E.C.I.A.L. and the points added to each skill; the level, place and play time are shown from the save. Checked on real saves
-= 游戏界面：瓶盖、经验、业力、S.P.E.C.I.A.L. 以及每项技能已加的点数；等级、地点和游戏时间取自存档并显示。已在真实存档上检查
-
 Game screen: campaign tokens and race counts (each is stored in three places, all shown). Checked on a public save from the Epic Games Store build
 = 游戏界面：战役代币和比赛次数（每项存储在三个位置，全部显示）。已在 Epic Games Store 版本的公开存档上检查
 
@@ -28309,12 +28678,6 @@ Game screen: level, experience, money, crystal points, perk points, health, mana
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Items and weapons are left as they are. Checked on public saves
 = 游戏界面：每个角色存档的等级、经验、技能点、金钱、技能等级和弹药。物品和武器保持原样。已在公开存档上检查
-
-Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The save is edited in place, no checksum to keep. Checked on public saves
-= 游戏界面：等级、金币、八项属性、全部 21 项技能和基础生命值；读取画面中的等级会保持一致。存档就地编辑，无需维护校验和。已在公开存档上检查
-
-Game screen: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka (now and full), and the inventory counts by item id; spells are listed. The save is edited in place, no checksum to keep. Checked on public saves
-= 游戏界面：等级、金币、八项属性、全部 27 项技能、生命、疲劳和魔法值（当前值和满值），以及按物品 ID 统计的物品栏数量；会列出法术。存档就地编辑，无需维护校验和。已在公开存档上检查
 
 Game screen: level, hit points, skill points and difficulty, and the level and quantity of every carried item, consumable and pet item. The Unreal save holds the character as JSON text, which is opened and written back as that string. Checked on a public save
 = 游戏界面：等级、生命值、技能点和难度，以及每件携带物品、消耗品和宠物物品的等级和数量。Unreal 存档将角色保存为 JSON 文本，该文本会被打开并以字符串形式写回。已在公开存档上检查
@@ -29804,6 +30167,9 @@ YoRHa
 = YoRHa
 
 # src/fmt/*.rs file notes, Bonus stat, Broken
+Level, gold, attributes, skills, base health, carried items and spells of an Oblivion .ess save. Items and spells can be added.
+= Oblivion .ess 存档的等级、金币、属性、技能、基础生命、携带的物品和法术。可以添加物品和法术。
+
 
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = 这是角色文件。在存档文件夹中，游戏会改为从 .sav 加载玩家：请打开那个文件（player.bic 会随之更新）。
@@ -30032,12 +30398,6 @@ Kiryu's money, the hostess club's money and his experience. The save has no chec
 
 Level, experience, gold, attributes, unspent points and skill points; the file's size and checksum are fixed when you save. Gold can be at most 10,000 × level on the character.
 = 等级、经验、金币、属性、未分配点数和技能点；保存时会修正文件大小和校验和。金币最多为角色上的 10,000 × 等级。
-
-Level, gold, attributes, skills, base health and carried items of an Oblivion .ess save. Checked on public saves. Back up the save first.
-= Oblivion .ess 存档的等级、金币、属性、技能、基础生命和随身物品。请先备份存档。
-
-Level, gold, attributes, skills, health, fatigue, magicka and the inventory counts of a Morrowind .ess save. Checked on public saves. Back up the save first.
-= Morrowind .ess 存档的等级、金币、属性、技能、生命、疲劳、魔法值和物品栏数量。请先备份存档。
 
 Mira, DP, medals, Sepith, play time, difficulty, every character's stats and the bonding values. Both checksums are updated when you save.
 = Mira、DP、奖牌、Sepith、游戏时间、难度、每个角色的属性和羁绊值。保存时会更新两个校验和。
@@ -36989,6 +37349,33 @@ Game screen (read only): the game version, scenario and mods from the save's lev
 = 游戏界面（只读）：存档 level-init.dat 中的游戏版本、剧本和模组（Factorio 2.x）。不做任何编辑。已用公开存档检查
 
 # src/game_ui/dashboards.rs (Skyrim / Fallout 4 text encoding)
+How many of each item the character carries. Keys, quest items and items from mods or made in the game are shown but can't be changed.
+= 角色携带的每种物品的数量。钥匙、任务物品以及来自模组或在游戏中制作的物品只显示，不能更改。
+
+Ammo, food, chems and crafting parts the character doesn't carry. Set a count and save; the items join the inventory.
+= 角色未携带的弹药、食物、药物和制作零件。设置数量并保存，物品就会加入物品栏。
+
+Rank 0 is the lowest and 9 the highest; a dash marks a faction the character hasn't joined.
+= 等级 0 最低，9 最高；短横线表示角色尚未加入的派系。
+
+Tick a spell to learn it, as if the character had bought it. Known spells stay ticked and can't be forgotten here.
+= 勾选法术即可学会，如同角色购买了它。已会的法术保持勾选，无法在此遗忘。
+
+How many of each item the character carries. Items without a name in the base game or its two expansions are shown by their id.
+= 角色携带的每种物品的数量。在本体和两个资料片中没有名称的物品按其 ID 显示。
+
+Keys and quest items
+= 钥匙和任务物品
+
+Books and scrolls
+= 书籍和卷轴
+
+Tick a spell to learn it, as if the character had read its spell tome. Known spells stay ticked and can't be forgotten here.
+= 勾选咒语即可学会，如同角色读过对应的咒语书。已学会的咒语保持勾选，不能在这里遗忘。
+
+The character's own values, before gear and perks. Health, magicka and stamina start at 100, and one of them grows by 10 at each level. The game adds 5 to the carry weight for every level put into stamina.
+= 角色自身的数值，不含装备和技能加成。生命值、法力和耐力从 100 开始，每升一级其中一项增加 10。每次选择耐力，游戏会把负重增加 5。
+
 
 Text encoding
 = 文本编码
@@ -39174,6 +39561,18 @@ Dragon Age II
 = Dragon Age II
 
 # src/fmt/bethesda.rs
+Level, gold, attributes, skills, health, fatigue, magicka, factions, inventory and spells of a Morrowind .ess save. Items and spells can be added.
+= Morrowind .ess 存档的等级、金币、属性、技能、生命、疲劳、魔法、派系、物品栏和法术。可以添加物品和法术。
+
+Health, magicka, stamina, carry weight and dragon souls can be changed, and spells can be learned.
+= 可以更改生命值、法力、耐力、负重和龙魂，也可以学习咒语。
+
+Carry weight
+= 负重
+
+Dragon souls
+= 龙魂
+
 
 Arrows and bolts
 = 箭矢和弩箭
@@ -39697,14 +40096,8 @@ Pick a spell you carry for each memory slot you have; each Memory Stone adds a s
 Armor and clothing
 = 护甲和服装
 
-Unlisted items (shown only)
-= 未收录的物品（仅显示）
-
 Potions and ingredients
 = 药水和材料
-
-Keys and quest items (shown only)
-= 钥匙和任务物品（仅显示）
 
 # src/game_ui/larian.rs (Baldur's Gate 3 character)
 The scores the character sheet shows. A change moves the score bought at character creation by the same amount (8 to 20 there), so what race, level-ups and items add stays on top. Companions not yet recruited show theirs read-only.
