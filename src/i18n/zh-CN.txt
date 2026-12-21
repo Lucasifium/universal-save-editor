@@ -28066,9 +28066,6 @@ Game screen: drachmae, XP, ability points and hard leather. The save is unscramb
 Game screen: each character's health, attack, defence, special bars and skill slots. The encrypted save is opened and its checksum kept right. Checked on a public save
 = 游戏界面：每位角色的生命值、攻击、防御、特殊条和技能槽。加密的存档会被打开，并保持其校验和正确。已在公开存档上检查
 
-Game screen: each character's name, soul level, souls, humanity and the eight attributes, with HP and stamina shown (the item list of this edition is not read yet). The save's MD5 checksums are rewritten. Checked on a public save (the character stats read as plausible values and a changed save keeps its checksums)
-= 游戏界面：每位角色的名称、灵魂等级、souls、humanity 和八项属性，并显示 HP 和耐力（此版本的物品列表暂未读取）。存档的 MD5 校验和会重新写入。已在公开存档上检查（角色属性读取为合理数值，且修改后的存档保持校验和有效）
-
 Game screen: each custom character's level, experience, attribute points and the six attributes. Checked on a public save
 = 游戏界面：每个自定义角色的等级、经验、属性点和六项属性。已在公开存档上检查
 
@@ -29885,8 +29882,8 @@ A character file. In a save folder the game loads the player from the .sav inste
 Alyx as saved in the current map. The save's description in the game's Load menu (its health, resin and ammo) is written when the game saves, so it shows the old numbers until you save again.
 = Alyx 在当前地图中的存档状态。游戏“读取”菜单中显示的存档描述（生命、树脂和弹药）是在游戏保存时写入的，因此再次保存前仍显示旧数字。
 
-Big sections show their first few thousand values; your own country is shown in full. \n         The game may stop awarding achievements for an edited ironman campaign.
-= 较大的部分只显示前几千个数值；你自己的国家会完整显示。\n         编辑过的铁人战役可能不再获得游戏成就。
+Big sections show their first few thousand values; your own country is shown in full. The game may stop awarding achievements for an edited ironman campaign.
+= 较大的部分只显示前几千个数值；你自己的国家会完整显示。编辑过的铁人战役可能不再获得游戏成就。
 
 Bonus stat {0}
 = 额外属性 {0}
@@ -29894,17 +29891,11 @@ Bonus stat {0}
 Broken
 = 损坏
 
-Checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats; empty bag slots \n         move to the end like in the game. Close the game in your emulator before saving, and don't load a save state afterwards.
-= 校验和会自动修正。更改宝可梦的等级也会同步设置其经验和能力值；空的背包格会\n         像游戏中那样移到末尾。保存前请在模拟器中关闭游戏，之后不要读取即时存档。
-
 Chuck's level, PP, money and the five level-up stats. The checksum is updated when you save.
 = Chuck 的等级、PP、金钱和五项升级属性。保存时会更新校验和。
 
 Close Cairn (or go back to its title screen) before saving: the game keeps the slot file locked while a climb is loaded. Added items go at the bottom of the bag; “Shake up bag” in the game settles them.
 = 保存前请关闭 Cairn（或返回其标题画面）：攀登过程中加载着存档时，游戏会锁定存档位文件。添加的物品会放在背包底部；游戏设置中的“整理背包”可将它们归位。
-
-Close OpenXcom first. Saving rewrites the data part of the file, so its comments and spacing are not kept. \n         The money is Funds > Current; the soldiers of every base are in one list, each with the name of its base.
-= 请先关闭 OpenXcom。保存会重写文件的数据部分，因此其中的注释和间距不会保留。\n         资金是 Funds > Current；所有基地的士兵在同一个列表中，每人都标有所属基地的名称。
 
 Close Terraria (or at least go back to the title screen) before saving, or the game will overwrite your edit.
 = 保存前请关闭 Terraria（或至少返回标题画面），否则游戏会覆盖你的修改。
@@ -29933,9 +29924,6 @@ Close the emulator first. Star bits are kept per course; a course's six stars an
 Close the emulator first. Strength, defense and the other derived stats are worked out by the game from level and equipment, so they're not shown. Each slot's sum is rewritten on save.
 = 请先关闭模拟器。力量、防御等衍生属性由游戏根据等级和装备计算得出，因此不显示。每个存档位的校验和会在保存时重写。
 
-Close the game (and DOSBox) first. The game's money is a signed 32-bit number: keep it well under 2,000,000,000, \n         because monthly income is added to it and a total past the limit wraps around.
-= 请先关闭游戏（和 DOSBox）。游戏中的金钱是有符号 32 位数：请保持远低于 2,000,000,000，\n         因为每月收入会累加进去，超过上限的总额会回绕。
-
 Close the game and turn off Ubisoft Connect cloud saves first. Followers raise your level; each number is stored in only as many bytes as it needs, so a small value can be raised only up to 255 or 65,535 until the game itself saves a bigger one; research points are only saved while you have some unspent.
 = 请先关闭游戏并关闭 Ubisoft Connect 云存档。追随者会提升你的等级；每个数字只按所需字节数存储，因此较小的数值只能提高到 255 或 65,535，直到游戏自己保存更大的值；研究点数仅在你有未使用的点数时才会保存。
 
@@ -29956,9 +29944,6 @@ Close the game first. Cash is in cents (500000 is $5,000). The level is stored c
 
 Close the game first. Cash is in cents (500000 is $5,000). The save's checksum is rewritten. Changing the respect level alone doesn't change the respect the game thinks you have earned, so set total respect with it.
 = 请先关闭游戏。现金以美分计（500000 即 $5,000）。存档校验和会被重写。仅更改尊敬等级不会改变游戏认为你已获得的尊敬值，因此请同时设置总尊敬值。
-
-Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). \n         The park's chunk is unpacked and packed again on save, with the file's sum written right.
-= 请先关闭游戏。现金、贷款和费用以整数货币单位加一位小数表示（游戏保留十分位）。\n         保存时会解包并重新打包公园数据块，并正确写入文件校验和。
 
 Close the game first. Edit a copy of a SAVEn.GAM, then load it in the game. The treasury and research points are the values the game itself keeps.
 = 请先关闭游戏。请编辑 SAVEn.GAM 的副本，然后在游戏中加载。国库和研究点数是游戏自己保存的数值。
@@ -30038,38 +30023,17 @@ Each of the four playable characters' money (it is kept apart), experience, skil
 Each slot's checksum is updated when you save. Max HP/MP are recalculated by the game from level and equipment when needed.
 = 每个存档位的校验和会在保存时更新。需要时，游戏会根据等级和装备重新计算最大 HP/MP。
 
-Edits go into the newest of the two copies the game keeps, and checksums are fixed automatically. \n         Changing a Pokémon's level also sets its experience and stats. Close the game in your emulator before saving, \n         and don't load a save state afterwards (that would overwrite the edit).
-= 修改会写入游戏保留的两份副本中较新的一份，校验和会自动修正。\n         更改宝可梦的等级也会同步设置其经验和能力值。保存前请在模拟器中关闭游戏，\n         之后不要读取即时存档（那会覆盖修改）。
-
-Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `driver_player`. \n         Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.
-= Euro Truck Simulator 2 / American Truck Simulator 存档。金钱在 `bank` 中，经验和技能在 `driver_player` 中。\n         写作 `&3f000000` 的浮点数会显示为数字。如果存档原本是打包的，会按游戏自己的打包形式再次保存。请先关闭 Steam Cloud，否则旧存档可能会回来。
-
-Every saved game in game.sav (newest first): XP, hacksilver and resources, the equipment each one owns, and \n         equipment to add at its base level. Pick the save by its title and date; the slot number can differ from the \n         game's list.
-= game.sav 中的每个已保存游戏（最新的在前）：XP、hacksilver 和资源、各自拥有的装备，以及\n         以基础等级添加的装备。请按标题和日期选择存档；存档位编号可能与\n         游戏中的列表不同。
-
-Every saved object's numbers, by class (money is in Group › Main › Cash). Text and links between \n         objects are shown but not changed.
-= 每个已保存对象的数值，按类别分组（金钱在 Group › Main › Cash）。文本和对象之间的\n         链接会显示但不会更改。
-
-Fields whose names aren't known yet show as #hash. Numbers, ticks and choices can be edited; \n         use Tools › Compare with another save to find a value you know.
-= 名称尚未知的字段显示为 #hash。数字、刻度和选项可以编辑；\n         请用 工具 › 与另一个存档比较 来查找你已知的数值。
-
 Food, seafood and crafting materials (up to 999 each), the valuables (virtue, tokens, tickets), ammunition, style experience and training orbs. The wrapper's checksum is rewritten.
 = 食物、海鲜和制作材料（各最多 999）、贵重物品（美德、代币、票券）、弹药、风格经验和训练球。外层包装的校验和会被重写。
 
 Frank's level, PP, maximum health and skills. The block checksums are updated when you save.
 = Frank 的等级、PP、最大生命值和技能。保存时会更新各数据块的校验和。
 
-Frank's level, PP, money and the five level-up stats (the load screen's copy is kept in step). The \n         checksums are updated when you save.
-= Frank 的等级、PP、金钱和五项升级属性（读取画面的副本会同步更新）。保存时会更新\n         校验和。
-
 GAMEDATA slot files from Documents\\KoeiTecmo\\A18\\SAVEDATA (the original 2017 release). Cole; item qualities and recipes are left alone.
 = 来自 Documents\\KoeiTecmo\\A18\\SAVEDATA 的 GAMEDATA 存档位文件（2017 年原版）。Cole；物品品质和配方保持不变。
 
 GAMEDATA00 to GAMEDATA30 from Documents\\KoeiTecmo\\A17\\SAVEDATA (the original 2017 release). Cole and Tess exchange tickets; item qualities and recipes are left alone.
 = 来自 Documents\\KoeiTecmo\\A17\\SAVEDATA 的 GAMEDATA00 至 GAMEDATA30（2017 年原版）。Cole 和 Tess 交换票券；物品品质和配方保持不变。
-
-GLOBALVARS.res: the story's global flags and numbers (who you saved, light and dark side choices, quest steps), by the game's own names. \n         Changing one doesn't replay the scene behind it, and flags that contradict each other can confuse later dialogue.
-= GLOBALVARS.res：剧情的全局标记和数字（你救了谁、光明与黑暗面的选择、任务步骤），使用游戏自己的名称。\n         更改其中一项不会重播其背后的场景，互相矛盾的标记可能会让之后的对话出错。
 
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\\userdata\\<account>\\311340\\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = 游戏画面：GMP（以及 FOB 钱包）、英雄值和恶魔点数、每位 Mother Base 员工（等级、技能、部门、士气、熟练度、属性加成；有按钮可将所有人晋升为 S++ 并将士气拉满）、资源储备（带“最大制作材料”按钮）、一个开启所有 Mother Base 部门的按钮，以及 Mother Base 和生涯统计计数；存档中的其他所有变量都在“树状”中，使用游戏自己的变量名。写入时会重新完成存档的加密和校验和。Ground Zeroes 存档（Steam\\userdata\\<account>\\311340\\remote 中的 mgsv_gz_save_data_gl_en0/1）会为十六进制视图解密，写入时重做校验和。已在真实存档上试过
@@ -30128,15 +30092,6 @@ Some abilities grow stronger with these totals, such as Frog Drop with frogs cau
 Gil, ability points, medals, each character's experience waiting to be banked (spend it by resting) and item amounts. Levels, HP and stats are shown; the game works them out from experience.
 = Gil、技能点、奖牌、每个角色等待入账的经验（通过休息花掉）和物品数量。等级、HP 和属性会显示；游戏根据经验计算它们。
 
-Gil, items, key items, every character's and aeon's HP, MP, stats, abilities and overdrives, and the Monster Arena captures. \n         The checksum is updated when you save.
-= Gil、物品、关键物品、每个角色和召唤兽的 HP、MP、属性、能力和超限技，以及怪物竞技场捕获。\n         保存时会更新校验和。
-
-Gil, the inventory and materia (add, remove and change amounts), party levels, HP, MP and experience. The game \n         may recalculate max HP and MP from level and equipment when it loads. Weapons aren't listed.
-= Gil、物品栏和魔晶石（添加、移除和更改数量）、队伍等级、HP、MP 和经验。游戏\n         加载时可能会根据等级和装备重新计算最大 HP 和 MP。武器未列出。
-
-HQ resources and soldiers (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base \n         value together. Values the game left at their default aren't written in the save, so they can't be changed here.
-= 可以更改总部资源和士兵（等级、击杀、任务、属性）。一项属性会同时设置其当前值、最大值和基础\n         值。游戏保持默认的数值不会写入存档，因此无法在此更改。
-
 Kiryu's and Majima's money and CP, the takings waiting in the real estate and cabaret businesses, and the difficulty.
 = Kiryu 和 Majima 的金钱与 CP、不动产和夜总会生意中等待领取的收入，以及难度。
 
@@ -30146,23 +30101,14 @@ Kiryu's money and the experience he hasn't spent yet.
 Kiryu's money, the hostess club's money and his experience. The save has no checksum; close the game first.
 = Kiryu 的金钱、女公关俱乐部的金钱和他的经验。存档没有校验和；请先关闭游戏。
 
-Level, experience, fame, gold, unspent points, the four stats, health, mana and item stacks. The save is \n         scrambled again and its checksum updated when you save.
-= 等级、经验、名声、金币、未分配点数、四项属性、生命、法力和物品堆。保存时存档会再次\n         打乱并更新其校验和。
-
 Level, experience, gold, attributes, unspent points and skill points; the file's size and checksum are fixed when you save. Gold can be at most 10,000 × level on the character.
 = 等级、经验、金币、属性、未分配点数和技能点；保存时会修正文件大小和校验和。金币最多为角色上的 10,000 × 等级。
-
-Level, experience, money, unspent points, the five attributes and skill levels (skills show the game's \n         internal record names). This file has no checksum; values are changed in place.
-= 等级、经验、金钱、未分配点数、五项属性和技能等级（技能显示游戏的\n         内部记录名）。此文件没有校验和；数值就地更改。
 
 Level, gold, attributes, skills, base health and carried items of an Oblivion .ess save. Checked on public saves. Back up the save first.
 = Oblivion .ess 存档的等级、金币、属性、技能、基础生命和随身物品。请先备份存档。
 
 Level, gold, attributes, skills, health, fatigue, magicka and the inventory counts of a Morrowind .ess save. Checked on public saves. Back up the save first.
 = Morrowind .ess 存档的等级、金币、属性、技能、生命、疲劳、魔法值和物品栏数量。请先备份存档。
-
-Military-grade rounds (the metro's money) and the ammunition Artyom carries at the start of this level. \n         The level's own save (the auto save) keeps the current state.
-= 军用级子弹（地铁的货币）以及 Artyom 在本关开始时携带的弹药。\n         本关自己的存档（自动存档）保存当前状态。
 
 Mira, DP, medals, Sepith, play time, difficulty, every character's stats and the bonding values. Both checksums are updated when you save.
 = Mira、DP、奖牌、Sepith、游戏时间、难度、每个角色的属性和羁绊值。保存时会更新两个校验和。
@@ -30176,26 +30122,11 @@ Money, experience and skill orbs for each of the five playable characters. The s
 Money, health, rune points, the base attributes, order points, tourists, lumber, material stone and fertilizer. The save's CRC is written again on save.
 = 金钱、生命、符文点数、基础属性、订单点数、游客、木材、材料石和肥料。保存时会重新写入存档的 CRC。
 
-Money, level, experience, unspent points, attributes, skill ranks and item stacks. Skills and items show the \n         game's internal record names (the real names are in the game's own database). The save is encrypted again \n         and its checksums updated when you save.
-= 金钱、等级、经验、未分配点数、属性、技能等级和物品堆。技能和物品显示游戏的\n         内部记录名（真实名称在游戏自己的数据库中）。保存时存档会再次加密，\n         并更新其校验和。
-
 Numbers and ticks of every saved object can be edited (soldier stats, money…); names and other text are shown as they are.
 = 每个已保存对象的数字和刻度都可以编辑（士兵属性、金钱…）；名称和其他文本按原样显示。
 
 One squad of a Kenshi save (a file in the save's platoon folder). The player's squads are the files named after your faction, "Nameless" unless you renamed it.
 = Kenshi 存档的一支小队（存档 platoon 文件夹中的一个文件）。玩家的小队是以你的势力命名的文件，除非你改过名，否则是“Nameless”。
-
-PARTYTABLE.res: credits, party XP and (KOTOR II) influence, components and chemicals. The player and the party \n         members' stats are in SAVEGAME.sav in the same folder.
-= PARTYTABLE.res：信用点、队伍 XP 以及（KOTOR II）影响力、零件和化学品。玩家和队员的\n         属性在同一文件夹的 SAVEGAME.sav 中。
-
-Ryder's credits, crafting materials and research data, and each squad member's level and \n         skill points. A level change is copied to the member's progression data too.
-= Ryder 的信用点、制作材料和研究数据，以及每位小队成员的等级和\n         技能点。等级更改也会复制到该成员的成长数据中。
-
-SAVEGAME.sav: the player and the party members. Credits, party XP, influence, components and chemicals are in \n         PARTYTABLE.res in the same folder.
-= SAVEGAME.sav：玩家和队员。信用点、队伍 XP、影响力、零件和化学品在同一文件夹的\n         PARTYTABLE.res 中。
-
-Shepard, resources and the squad from player.sav. Paragon and Renegade live in state.sav \n         (pick it from the archive's entries).
-= 来自 player.sav 的 Shepard、资源和小队。Paragon 和 Renegade 在 state.sav 中\n         （请从压缩包的条目中选择）。
 
 Silver Eagles, salts and lockpicks, and the infusion levels you've picked (a kind you've never picked has no entry yet). The save's MD5 is written again on save.
 = Silver Eagles、盐和开锁器，以及你选择过的灌注等级（从未选择过的种类暂无条目）。保存时会重新写入存档的 MD5。
@@ -30205,15 +30136,6 @@ Sims are listed by their file name (user00012 is Characters\\User00012.iff, whic
 
 Sims are listed by their id; their names are in the character files. Edited parts are stored uncompressed when you save. Change the file while the game is closed.
 = Sim 以 id 列出；它们的名字在角色文件中。编辑过的部分保存时以未压缩形式存放。请在游戏关闭时更改文件。
-
-Skill tree levels (every copy the save keeps is changed together). The game may recalculate a level \n         from the points earned in that tree.
-= 技能树等级（存档保留的每份副本会一起更改）。游戏可能会根据该树中获得的点数\n         重新计算等级。
-
-Terra tokens, terraformation levels, your gauges, the game settings and the raw materials in your backpack. \n         Every item takes one backpack slot, so a material count can't go past the free slots. Close the game before saving.
-= Terra 代币、地球化等级、你的计量表、游戏设置以及背包中的原材料。\n         每个物品占用一个背包格，因此材料数量不能超过空闲格数。保存前请关闭游戏。
-
-The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, and whose turn it is \n         can be changed (as hotseat and Play Your Damn Turn games do). Gold, faith and the map are in the packed part of the save, which isn't mapped.
-= 游戏设置及其文明。每个文明可以交给人类玩家或 AI，轮到谁也可以\n         更改（如同热座和 Play Your Damn Turn 游戏那样）。金币、信仰和地图在存档的打包部分中，尚未映射。
 
 The player as saved in the current map. Values that are zero (no armour, an empty magazine) aren't stored by the game, so they can't be set here.
 = 当前地图中保存的玩家。值为零的数据（没有护甲、空弹匣）游戏不会存储，因此无法在此设置。
@@ -30226,12 +30148,6 @@ The player faction's cats. Each squad's characters (stats, health) are in the sa
 
 This character comes from an early-access version of Starbound (before 1.0); the game converts it when it loads, and the screen shows only what that older layout has.
 = 此角色来自 Starbound 的抢先体验版本（1.0 之前）；游戏加载时会转换它，画面只显示旧版结构所包含的内容。
-
-Variables are named by the hash of their Lua name; the few the Player screen uses are named. \n         The save's MD5 and encryption are redone on save. Turn off Steam Cloud first, and edit the file the game reads (in 311340\\remote for the PC version), not only the backup copy.
-= 变量以其 Lua 名称的哈希命名；玩家画面用到的少数变量有名称。\n         保存时会重做存档的 MD5 和加密。请先关闭 Steam Cloud，并编辑游戏读取的文件（PC 版在 311340\\remote 中），而不只是备份副本。
-
-XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources, Yggdrasil's dew, health and rage, \n         the level of each piece of equipment, and new pieces to add (campaign saves).
-= Kratos、Atreus 和 Freya 的 XP、hacksilver 和其他货币、资源、Yggdrasil 的露水、生命和怒气、\n         每件装备的等级，以及要添加的新装备（战役存档）。
 
 YAML: saving rewrites the file, so comments and custom formatting are not kept.
 = YAML：保存会重写文件，因此注释和自定义格式不会保留。
@@ -37207,9 +37123,6 @@ Unlock base game bonfires
 Unlock DLC bonfires
 = 解锁 DLC 篝火
 
-A ticked area has all its bonfires lit, so you can warp to them. Areas marked (DLC) need the DLC. An area with only some bonfires lit shows unticked.
-= 勾选的区域所有篝火都会被点燃，你可以传送过去。标有 (DLC) 的区域需要 DLC。只点燃了部分篝火的区域显示为未勾选。
-
 A ticked boss is marked defeated: the fight is gone and its rewards and story steps don't happen, so quests that wait for a boss can get stuck. Unticking brings the boss back to fight again.
 = 勾选的首领会被标记为已击败：战斗不再出现，奖励和剧情步骤也不会发生，因此等待该首领的任务可能卡住。取消勾选会让首领回来，可以再次挑战。
 
@@ -40168,6 +40081,75 @@ Magic and abilities
 Learn all magic
 = 学会全部魔法
 
+Action
+= 行动
+
+Clan points
+= 猎人公会点数
+
+Each FFXII_0NN file is one save slot. FFXII_000 is the autosave, which is shown only. The bag holds up to 99 of each thing.
+= 每个 FFXII_0NN 文件是一个存档位。FFXII_000 是自动存档，仅供查看。背包中每种物品最多 99 个。
+
+FFXII_001 … (one file per slot)
+= FFXII_001 …（每个存档位一个文件）
+
+First job
+= 第一职业
+
+Second job
+= 第二职业
+
+Gambit setup
+= 战术配置
+
+Gambits
+= 战术
+
+Game screen: gil and clan points, each character's level, experience, license points, stats, jobs, gear, licenses and gambits, every item, weapon, armor, accessory and piece of loot by name with a Max crafting materials button, and the magicks, technicks and gambits you own. The save is unpacked and packed again with its checksum rewritten; the autosave (slot 000) is shown only
+= 游戏界面：吉尔和猎人公会点数，每名角色的等级、经验、执照点数、属性、职业、装备、执照和战术，按名称列出的全部道具、武器、防具、饰品和战利品（带制作材料全满按钮），以及已有的魔法、技能和战术。存档解包后编辑，再重写校验和并打包；自动存档（000 号）仅供查看
+
+Get all gambits
+= 获得全部战术
+
+Jobs and gear
+= 职业与装备
+
+Learn all licenses
+= 学会全部执照
+
+Learn all magicks
+= 学会全部魔法
+
+Learn all technicks
+= 学会全部技能
+
+License points
+= 执照点数
+
+Licenses
+= 执照
+
+Magick power
+= 魔力
+
+Magicks
+= 魔法
+
+Technicks
+= 技能
+
+Quickenings, Espers and the second license board are shown only. Pick a second job under Jobs and gear to open the second board.
+= 灵力绝技、召唤兽和第二执照盘仅供查看。要开启第二执照盘，请在“职业与装备”中选择第二职业。
+
+Sets all loot the bazaar makes goods from to 99, the most the bag holds. Teleport Stones and loot for quests are left alone.
+= 将集市用来制作商品的所有战利品设为背包上限 99 个。传送石和任务用战利品保持不变。
+
+The party gets any gambit, magick or technick you pick here. The character still needs the license to use it.
+= 队伍会获得在此选择的战术、魔法或技能。角色仍需拥有对应执照才能使用。
+
+This is the game's autosave, which is shown only. Save in the game and open that save to change it.
+= 这是游戏的自动存档，仅供查看。请在游戏中存档后打开该存档进行修改。
+
 Ability {0}
 = 能力 {0}
 
@@ -40885,6 +40867,102 @@ Learn
 
 Learn ability
 = 学习技能
+
+Estus Flasks
+= 原素瓶
+
+Estus Flask uses
+= 原素瓶使用次数
+
+Ashen Estus Flask uses
+= 原素灰瓶使用次数
+
+Flask level
+= 原素瓶强化等级
+
+The two flasks share up to 15 uses. A new number counts from your next rest at a bonfire. Both flasks have the same level, up to +10.
+= 两个瓶子共用最多 15 次使用次数。新的次数从下次在篝火休息时生效。两个瓶子的强化等级相同，最高 +10。
+
+Attuned spells
+= 已记忆的法术
+
+Attunement slot {0}
+= 记忆空格 {0}
+
+Your Attunement is too low to attune a spell. Raise it to get the first slot.
+= 调和太低，无法记忆法术。提高它即可获得第一个空格。
+
+Pick from the spells you carry. Your Attunement decides how many slots you have. A spell stays in your items while it is attuned.
+= 从携带的法术中选择。空格数量由调和决定。已记忆的法术会留在物品中。
+
+A ticked bonfire is lit, so you can warp to it. Areas marked (DLC) need the DLC.
+= 勾选的篝火会被点燃，你可以传送过去。标有 (DLC) 的区域需要 DLC。
+
+A ticked gesture is unlocked, so you can pick it in the gesture menu.
+= 勾选的手势已解锁，可以在手势菜单中选择。
+
+Unlock every gesture
+= 解锁全部手势
+
+Items, Key items, Storage, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's level and infusion, or pick something for one of the empty slots at the end to add it.
+= 物品、关键物品、存储、武器、防具和戒指列出你拥有的东西：可以更改物品或数量、武器的强化等级和灌注，也可以在末尾的空栏位中选择物品来添加。
+
+Soul level, HP, FP and Stamina are worked out from your attributes.
+= 灵魂等级、HP、FP 和耐力由属性得出。
+
+The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
+= 在游戏内存档之前，加载画面仍显示旧等级。保存前请关闭游戏。要选择其他角色栏位，请使用 工具 › 打开此压缩包中的其他文件。
+
+Rings
+= 戒指
+
+Talismans
+= 护符
+
+Ashes of War
+= 战灰
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 13 characters.
+= 新名字在你载入并保存角色后显示在游戏中；在此之前角色列表可能仍显示旧名字。最多 13 个字符。
+
+Covenant
+= 誓约
+
+Covenants
+= 所有誓约
+
+Each one gives 20 Estus.
+= 每个篝火补充 20 次原素瓶。
+
+Kindle every lit bonfire
+= 将所有已点燃的篝火传火
+
+The Estus Flask goes up to +7. A higher level restores more HP.
+= 原素瓶最高 +7。等级越高，恢复的 HP 越多。
+
+The bonfires you have lit in the maps you have been to. 0 is lit (5 Estus) and 3 is kindled as far as it goes (20 Estus).
+= 你在去过的地图中点燃的篝火。0 表示已点燃（原素瓶 5 次），3 表示传火到最高（原素瓶 20 次）。
+
+What you have offered to each covenant decides your rank in it. Rewards for a rank are still given by the covenant in the game.
+= 向各誓约献上的数量决定你在其中的等级。等级奖励仍由游戏中的誓约发放。
+
+Worked out from your attributes.
+= 由属性得出。
+
+Soul level, HP and Stamina are worked out from your attributes.
+= 灵魂等级、HP 和耐力由属性得出。
+
+Items, Key items, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
+= 物品、关键物品、武器、防具和戒指列出你拥有的东西：可以更改物品或数量、武器和防具的强化等级、武器的灌注，也可以在末尾的空栏位中选择物品来添加。
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 14 characters.
+= 新名字在你载入并保存角色后显示在游戏中；在此之前角色列表可能仍显示旧名字。最多 14 个字符。
+
+Soul level is worked out from your attributes.
+= 灵魂等级由属性得出。
+
+Items, Item box, Weapons, Armor, Rings and Key items list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
+= 物品、物品箱、武器、防具、戒指和关键物品列出你拥有的东西：可以更改物品或数量、武器和防具的强化等级、武器的灌注，也可以在末尾的空栏位中选择物品来添加。
 
 # src/game_ui/simple/classic_specs.rs
 
@@ -41611,6 +41689,103 @@ House upgrades
 Deepest mine level
 = 矿井最深层数
 
+# multi-line game notes
+Checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats; empty bag slots move to the end like in the game. Close the game in your emulator before saving, and don't load a save state afterwards.
+= 校验和会自动修正。更改宝可梦的等级时，经验值和能力值也会一并设置；背包里的空格会像游戏中一样移到末尾。保存前请在模拟器中关闭游戏，之后不要读取即时存档。
+
+Close OpenXcom first. Saving rewrites the data part of the file, so its comments and spacing are not kept. The money is Funds > Current; the soldiers of every base are in one list, each with the name of its base.
+= 请先关闭 OpenXcom。保存时会重写文件的数据部分，因此注释和空格排版不会保留。资金在 Funds > Current；所有基地的士兵列在同一个列表中，并注明所在基地。
+
+Close the game (and DOSBox) first. The game's money is a signed 32-bit number: keep it well under 2,000,000,000, because monthly income is added to it and a total past the limit wraps around.
+= 请先关闭游戏（以及 DOSBox）。游戏中的资金是有符号 32 位数字：请保持远低于 2,000,000,000，因为每月收入会累加进去，超过上限后数值会回绕。
+
+Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). The park's chunk is unpacked and packed again on save, with the file's sum written right.
+= 请先关闭游戏。现金、贷款和费用以货币整数单位显示，带一位小数（游戏按十分之一保存）。保存时会解包并重新打包公园数据块，并正确写入文件的总和值。
+
+Close the game first. The save's signature is written again when you save. Cards, decks and unlocks are not edited.
+= 请先关闭游戏。保存时会重新写入存档签名。不会编辑卡牌、卡组和解锁内容。
+
+Close the game first. The save's two checksums are written again when you save. Level only changes the number the game shows; the stat points a level gives are not added.
+= 请先关闭游戏。保存时会重新写入存档的两个校验和。等级只改变游戏显示的数字，升级应得的属性点不会添加。
+
+Edits go into the newest of the two copies the game keeps, and checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. Close the game in your emulator before saving, and don't load a save state afterwards (that would overwrite the edit).
+= 修改写入游戏保留的两份副本中较新的一份，校验和会自动修正。更改宝可梦的等级时，经验值和能力值也会一并设置。保存前请在模拟器中关闭游戏，之后不要读取即时存档（那会覆盖修改）。
+
+Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `driver_player`. Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.
+= Euro Truck Simulator 2 / American Truck Simulator 存档。金钱在 `bank` 中，经验和技能在 `driver_player` 中。写成 `&3f000000` 的小数会以数字显示。原本压缩的存档会以游戏自己的压缩格式重新保存。请先关闭 Steam 云，否则旧存档可能会恢复。
+
+Every saved game in game.sav (newest first): XP, hacksilver and resources, the equipment each one owns, and equipment to add at its base level. Pick the save by its title and date; the slot number can differ from the game's list.
+= game.sav 中的每个存档（最新的在前）：经验值、碎银和资源，各自拥有的装备，以及可按基础等级添加的装备。请按标题和日期选择存档；槽位编号可能与游戏中的列表不同。
+
+Every saved object's numbers, by class (money is in Group › Main › Cash). Text and links between objects are shown but not changed.
+= 按类别列出所有已保存对象的数值（金钱在 Group › Main › Cash）。文本和对象之间的链接只显示，不会修改。
+
+Fields whose names aren't known yet show as #hash. Numbers, ticks and choices can be edited; use Tools › Compare with another save to find a value you know.
+= 名称尚不明确的字段显示为 #hash。数字、勾选项和选项可以编辑；使用“工具 › 与另一个存档比较…”可以找到你知道的数值。
+
+Frank's level, PP, money and the five level-up stats (the load screen's copy is kept in step). The checksums are updated when you save.
+= 弗兰克的等级、PP、金钱和五项升级属性（载入画面的副本会同步更新）。保存时会更新校验和。
+
+GLOBALVARS.res: the story's global flags and numbers (who you saved, light and dark side choices, quest steps), by the game's own names. Changing one doesn't replay the scene behind it, and flags that contradict each other can confuse later dialogue.
+= GLOBALVARS.res：剧情的全局标记和数值（你救了谁、光明面与黑暗面的选择、任务进度），使用游戏自己的名称。修改某一项不会重演相应场景，互相矛盾的标记可能让之后的对话混乱。
+
+Gear is read from each item's serial; names and parts need the game's own tables, so they aren't shown or changed. Level goes from 1 to {0} and changes the item's stats with it. Equipped gear can't be removed; Copy puts the item's BL2(…) code on the clipboard.
+= 装备从每件物品的序列号读取；名称和部件需要游戏自身的数据表，因此不显示也不修改。等级范围为 1 到 {0}，物品属性随之变化。已装备的物品无法移除；复制会把该物品的 BL2(…) 代码放入剪贴板。
+
+Gil, items, key items, every character's and aeon's HP, MP, stats, abilities and overdrives, and the Monster Arena captures. The checksum is updated when you save.
+= 金钱（Gil）、道具、重要道具，每个角色和召唤兽的 HP、MP、能力值、技能和超限技，以及怪物斗技场的捕获数。保存时会更新校验和。
+
+Gil, the inventory and materia (add, remove and change amounts), party levels, HP, MP and experience. The game may recalculate max HP and MP from level and equipment when it loads. Weapons aren't listed.
+= 金钱（Gil）、物品栏和魔晶石（添加、删除和更改数量），队伍的等级、HP、MP 和经验值。读档时游戏可能根据等级和装备重新计算最大 HP 和 MP。不列出武器。
+
+HQ resources and soldiers (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base value together. Values the game left at their default aren't written in the save, so they can't be changed here.
+= 可以修改总部资源和士兵（军衔、击杀数、任务数、属性）。一项属性会同时设置其当前值、最大值和基础值。游戏保持默认的数值不会写入存档，因此无法在此修改。
+
+Level goes from 1 to {0}; parts, anointments and Mayhem level are kept as they are. Rarity shows when the item's own data names it. Equipped gear can't be removed; Copy puts the item's BL3(…) code on the clipboard. The character's level follows experience: changing one sets the other.
+= 等级范围为 1 到 {0}；部件、涂膏和混乱等级保持不变。物品数据中有稀有度时会显示。已装备的物品无法移除；复制会把该物品的 BL3(…) 代码放入剪贴板。角色等级随经验值变化：修改其中一项会同时设置另一项。
+
+Level, experience, fame, gold, unspent points, the four stats, health, mana and item stacks. The save is scrambled again and its checksum updated when you save.
+= 等级、经验值、名声、金币、未分配点数、四项属性、生命值、法力值和物品堆叠数量。保存时会重新打乱存档并更新校验和。
+
+Level, experience, money, unspent points, the five attributes and skill levels (skills show the game's internal record names). This file has no checksum; values are changed in place.
+= 等级、经验值、金钱、未分配点数、五项属性和技能等级（技能显示游戏内部记录名）。此文件没有校验和，数值直接在原位置修改。
+
+Military-grade rounds (the metro's money) and the ammunition Artyom carries at the start of this level. The level's own save (the auto save) keeps the current state.
+= 军用子弹（地铁里的货币）以及阿尔乔姆在本关开始时携带的弹药。关卡自己的存档（自动存档）保留当前状态。
+
+Money, level, experience, unspent points, attributes, skill ranks and item stacks. Skills and items show the game's internal record names (the real names are in the game's own database). The save is encrypted again and its checksums updated when you save.
+= 金钱、等级、经验值、未分配点数、属性、技能级别和物品堆叠数量。技能和物品显示游戏内部记录名（真实名称在游戏自带的数据库中）。保存时会重新加密存档并更新校验和。
+
+PARTYTABLE.res: credits, party XP and (KOTOR II) influence, components and chemicals. The player and the party members' stats are in SAVEGAME.sav in the same folder.
+= PARTYTABLE.res：信用点、队伍经验值，以及（KOTOR II 中的）影响力、零件和化学品。玩家和队员的属性在同一文件夹的 SAVEGAME.sav 中。
+
+Ryder's credits, crafting materials and research data, and each squad member's level and skill points. A level change is copied to the member's progression data too.
+= 莱德的信用点、制作材料和研究数据，以及每名小队成员的等级和技能点。等级修改也会复制到该成员的成长数据中。
+
+SAVEGAME.sav: the player and the party members. Credits, party XP, influence, components and chemicals are in PARTYTABLE.res in the same folder.
+= SAVEGAME.sav：玩家和队员。信用点、队伍经验值、影响力、零件和化学品在同一文件夹的 PARTYTABLE.res 中。
+
+Shepard, resources and the squad from player.sav. Paragon and Renegade live in state.sav (pick it from the archive's entries).
+= player.sav 中的薛帕德、资源和小队。楷模值和叛徒值位于 state.sav（请从存档包的条目中选择）。
+
+Skill tree levels (every copy the save keeps is changed together). The game may recalculate a level from the points earned in that tree.
+= 技能树等级（存档中保留的每一份副本会一起修改）。游戏可能根据在该技能树中获得的点数重新计算等级。
+
+Terra tokens, terraformation levels, your gauges, the game settings and the raw materials in your backpack. Every item takes one backpack slot, so a material count can't go past the free slots. Close the game before saving.
+= 泰拉代币、地球化改造等级、你的各项指标、游戏设置和背包中的原材料。每件物品占一个背包格，因此材料数量不能超过空格数。保存前请关闭游戏。
+
+The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, and whose turn it is can be changed (as hotseat and Play Your Damn Turn games do). Gold, faith and the map are in the packed part of the save, which isn't mapped.
+= 游戏设置和各个文明。每个文明都可以交给人类玩家或 AI，还可以更改当前轮到谁（与热座和 Play Your Damn Turn 对局相同）。金币、信仰值和地图位于存档的压缩部分，尚未解析。
+
+Variables are named by the hash of their Lua name; the few the Player screen uses are named. The save's MD5 and encryption are redone on save. Turn off Steam Cloud first, and edit the file the game reads (in 311340\\remote for the PC version), not only the backup copy.
+= 变量以其 Lua 名称的哈希值命名；玩家界面用到的少数几个有名称。保存时会重新计算存档的 MD5 并重新加密。请先关闭 Steam 云，并编辑游戏实际读取的文件（PC 版位于 311340\\remote），而不只是备份副本。
+
+XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources, Yggdrasil's dew, health and rage, the level of each piece of equipment, and new pieces to add (campaign saves).
+= 奎托斯、阿特柔斯和芙蕾雅的经验值、碎银和其他货币、资源、世界树之露、生命值和怒气、每件装备的等级，以及可添加的新装备（战役存档）。
+
+{0} slots, {1} carried, {2} free. Raising a count adds items to the backpack; lowering it removes some.
+= 共 {0} 格，已用 {1} 格，空余 {2} 格。增加数量会向背包添加物品，减少则会移除一些。
+
 Changing a Pokémon's level, IVs, AVs, nature or friendship also sets its stats and CP. Your partner Pokémon can't be changed into another one. This works on saves you extract from your console (JKSV, Checkpoint) or from a Switch emulator.
 = 更改宝可梦的等级、个体值、AV、性格或亲密度时，能力值和CP也会随之更新。搭档宝可梦不能换成其他宝可梦。适用于从主机（JKSV、Checkpoint）或Switch模拟器中提取的存档。
 
@@ -41625,3 +41800,4 @@ Genderless
 
 Alolan
 = 阿罗拉
+

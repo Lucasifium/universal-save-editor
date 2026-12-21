@@ -141,11 +141,17 @@ pub fn known_goods(game: &str) -> std::collections::HashSet<&'static str> {
     t.iter().map(|g| g.1).collect()
 }
 pub mod ds2_inv;
-pub mod ds1_inv;
+mod ds1_data;
+mod ds1_inv;
+mod ds2_data;
 mod ds2_items;
 mod ds1_items;
+pub mod ds1_more;
+mod ds3_data;
 mod ds3_flags;
 mod ds3_items;
+pub mod ds3_more;
+pub mod souls_stats;
 mod er_ashes;
 mod er_equip;
 mod er_flags;
@@ -285,6 +291,8 @@ mod p3p_tables;
 pub mod ffx2;
 pub mod ffx2_tables;
 pub mod dead_rising;
+pub mod ff12;
+mod ff12_tables;
 pub mod ff13;
 pub mod ff13_tables;
 pub mod ffr;
@@ -1545,6 +1553,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if sonic_mania::looks(d) {
         if let Ok(t) = sonic_mania::parse(d) {
+            return Some(t);
+        }
+    }
+    if ff12::looks(d) {
+        if let Ok(t) = ff12::parse(d) {
             return Some(t);
         }
     }
