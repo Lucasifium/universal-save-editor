@@ -828,6 +828,71 @@ Only the links you have started are listed. The ranks the story raises are shown
 Game screen: yen, social stats, Social Link ranks, every item by name, the Personas you carry and the compendium, and each party member's level, stats and skills
 = ゲーム画面: 円、人間パラメータ、コミュのランク、名前つきの全アイテム、所持ペルソナとペルソナ全書、仲間それぞれのレベル・能力値・スキル
 
+# src/game_ui: Nioh 2, S.T.A.L.K.E.R., Salt and Sanctuary
+
+Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Items are listed by name. You can change how many consumables, smithing materials and ammunition you have, and the level, familiarity and effects of your gear. Edit offline only
+= ゲーム画面: アムリタ、ゴールド、レベル、8 つの能力値、各武器・忍術・陰陽術の熟練度経験値。アイテムは名前で表示されます。消費アイテム、鍛冶素材、弾薬の数と、装備のレベル・熟練・効果を変更できます。編集はオフラインでのみ行ってください
+
+Game screen: level, salt, gold, kills, deaths, sanctuary rests, corruption, the playthrough number, your creed, and your standing and devotion with each creed
+= ゲーム画面: レベル、塩、ゴールド、撃破数、死亡回数、聖域での休息回数、腐敗、周回番号、信条、各信条との関係と信仰度
+
+Game screen: money, rank and reputation, how many supplies and ammo boxes you carry, the rounds in each box, and the condition of weapons and suits. The save may change size
+= ゲーム画面：所持金・ランク・評判、持っている物資と弾薬箱の数、各箱の弾数、武器とスーツの状態。セーブのサイズが変わることがあります
+
+Close the game first. Salt and gold are what you carry.
+= 先にゲームを閉じてください。塩とゴールドは所持分です。
+
+datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Devotion runs from 0 to 7, and -1 means you left that creed.
+= ゲームの savedata フォルダー内の datN.slv（キャラクターごとに 1 ファイル）。塩とゴールドはキャラクターの所持分です。信仰度は 0～7 で、-1 はその信条を捨てたことを表します。
+
+<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
+= ゲームの savedgames フォルダーの <name>.sav（Shadow of Chernobyl、Clear Sky）または <name>.scop（Call of Pripyat）。所持金・ランク・評判、物資と弾薬箱の数、武器とスーツの傷み具合。先にゲームを終了してください。
+
+Close the game first. New supplies and ammo boxes go into the backpack, and what you wear or have in a slot stays.
+= 先にゲームを終了してください。追加した物資と弾薬箱はバックパックに入り、装備中やスロット内の物はそのままです。
+
+How much familiarity a piece can reach depends on its rarity. An effect's number is the value the save keeps, which isn't always the number the game shows. Effects without a number box can't be changed.
+= 到達できる熟練は装備のレア度によって異なります。効果の数値はセーブに保存された値で、ゲーム内の表示と同じとは限りません。数値欄のない効果は変更できません。
+
+Ammo boxes
+= 弾薬箱
+
+Condition (%)
+= 状態 (%)
+
+Rounds
+= 弾数
+
+Creed
+= 信条
+
+Creed standing
+= 信条との関係
+
+Creed devotion
+= 信仰度
+
+The Iron Ones
+= The Iron Ones
+
+Devara's Light
+= Devara's Light
+
+The Three
+= The Three
+
+The Stone Roots
+= The Stone Roots
+
+Order of the Betrayer
+= Order of the Betrayer
+
+The House of Splendor
+= The House of Splendor
+
+Keepers of Fire and Sky
+= Keepers of Fire and Sky
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
@@ -11205,7 +11270,6 @@ The maximum before items and bonuses; the game adds those on top
 The names are the game's own variables; hover over a section's flag to guess what it does, or leave the rest alone.
 = 名前はゲーム独自の変数です。各セクションのフラグにカーソルを合わせて役割を推測するか、それ以外は触らないでください。
 
-
 The number is the entry's id in the game's database (the order of the list in the editor, starting at 1). Most games cap a stack at 99.
 = この数字はゲームのデータベースにおけるエントリのIDです(エディタ内のリスト順で、1から始まります)。ほとんどのゲームでスタックの上限は99です。
 
@@ -12209,9 +12273,6 @@ chest name or item
 
 count
 = 個数
-
-datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Items and the skill tree are not edited yet.
-= ゲームのsavedataフォルダー内のdatN.slv（キャラクターごとに1ファイル）。塩とゴールドはキャラクターの所持分です。アイテムとスキルツリーはまだ編集できません。
 
 defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
 = defaultES2File.txt（items.txt にショップのアイテムがあります）。お金の単位はマルクです。欲求は 0（良好）から 100（失神）までで、空腹や喉の渇きなどは低めに設定するのがおすすめです。
@@ -28003,9 +28064,6 @@ Game screen: level, hit points, skill points and difficulty, and the level and q
 Game screen: level, money, lives, the charging station and total haul; each player's health and upgrades; the items in the truck and bought in total. Decrypted and encrypted again on save. Checked on a public save
 = ゲーム画面: レベル、所持金、ライフ、充電ステーションと総収益、各プレイヤーの体力とアップグレード、トラック内のアイテムと累計の購入品。復号して開き、保存時に再び暗号化します。公開セーブで確認済みですが
 
-Game screen: level, salt, gold, kills, deaths, sanctuary rests, corruption and the playthrough number. Items and the skill tree are not edited yet. Checked on public saves
-= ゲーム画面: レベル、塩、ゴールド、撃破数、死亡回数、聖域での休息回数、腐敗、周回番号。アイテムとスキルツリーはまだ編集できません。公開セーブで確認済みですが
-
 Game screen: life and mana, permanent upgrades, inventory, equipment and storage as item grids, with a Max crafting materials button (characters from 1.4.4 on) that fills the ores, bars, gems, woods, monster drops and other materials you already have to 9999, leaving critters, fish and boss summons alone.
 = ゲーム画面: ライフとマナ、恒久アップグレード、インベントリ、装備、ストレージ (アイテムのグリッド表示)。すでに持っている鉱石、インゴット、宝石、木材、モンスターのドロップ品、その他の素材を 9999 まで増やす「クラフト素材を最大に」ボタン付き (1.4.4 以降のキャラクター) で、小動物、魚、ボス召喚アイテムは変更しません。
 
@@ -29501,7 +29559,6 @@ YoRHa
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = キャラクターファイルです。セーブフォルダーではゲームは .sav からプレイヤーを読み込むため、そちらを開いてください（player.bic も一緒に更新されます）。
 
-
 Alyx as saved in the current map. The save's description in the game's Load menu (its health, resin and ammo) is written when the game saves, so it shows the old numbers until you save again.
 = 現在のマップに保存されている Alyx。ゲームのロードメニューに出るセーブの説明（体力、レジン、弾薬）はゲームが保存するときに書き込まれるため、再度保存するまで古い数値のままです。
 
@@ -29597,9 +29654,6 @@ Close the game first. Life counts quarters: 4 is one cell (the game's most is 15
 
 Close the game first. Money is stored divided by 10; the game's cap is 99,990. Achievements aren't shown.
 = 先にゲームを閉じてください。お金は10で割って保存されます。ゲームの上限は99,990です。実績は表示されません。
-
-Close the game first. Salt and gold are what you carry; items and the skill tree are not edited yet.
-= 先にゲームを閉じてください。塩と金は所持分です。アイテムとスキルツリーはまだ編集できません。
 
 Close the game first. Skill points are what the skill tree spends. Unlocked abilities are kept as text that changes length, so they are left alone.
 = 先にゲームを閉じてください。スキルポイントはスキルツリーで消費されます。解放済みのアビリティは長さが変わるテキストとして保存されているため、そのままです。
@@ -29858,7 +29912,6 @@ XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources,
 
 YAML: saving rewrites the file, so comments and custom formatting are not kept.
 = YAML：保存するとファイルが書き直されるため、コメントや独自の書式は保持されません。
-
 
 Yen, level, experience, social stats, the Persona slots in use and every item count. The matching .BINslot file's checksum is updated when you save. Key items are left out (the game needs a flag as well).
 = 円、レベル、経験値、社会ステータス、使用中のペルソナスロット、すべてのアイテム数。対応する .BINslot ファイルのチェックサムは保存時に更新されます。キーアイテムは除外されています（ゲームにはフラグも必要です）。
@@ -36624,9 +36677,6 @@ Lucre
 Close the game first. Edit offline only: Nioh 2 has online play, and edited values may be flagged. The save is decrypted and encrypted again for you.
 = 先にゲームを閉じてください。編集はオフラインでのみ行ってください。Nioh 2 にはオンラインプレイがあり、編集した値が検出される場合があります。セーブデータは自動で復号・再暗号化されます。
 
-Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Every item is listed by name, and the counts of consumables, smithing materials and ammunition can be changed; gear is shown with its level, familiarity and effects. The save is decrypted and encrypted again. Edit offline only. Checked on a public save
-= ゲーム画面: アムリタ、ゴールド、レベル、8 つの能力値、各武器・忍術・陰陽術の熟練度経験値。すべてのアイテムを名前で一覧表示し、消費アイテム、鍛冶素材、弾薬の数を変更できます。装備はレベル・熟練・効果とともに表示されます。セーブデータは復号・再暗号化されます。編集はオフラインでのみ行ってください。公開されているセーブデータで確認済み
-
 SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and accessories are listed with their level, familiarity and effects, other items by name. Edit offline only, and close the game first.
 = Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00 の SAVEDATA.BIN。アムリタ、ゴールド、レベル、8 つの能力値、各武器・忍術・陰陽術の熟練度経験値。さらに全アイテムを名前で表示：消耗品、鍛冶素材、弾薬の数を変更できます（1〜9,999）。武器、防具、魂代、装飾品はレベル・熟練・効果とともに、その他のアイテムは名前で一覧表示のみです。編集はオフラインでのみ行い、先にゲームを閉じてください。
 
@@ -36963,15 +37013,6 @@ Vault
 
 # S.T.A.L.K.E.R.
 
-<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Your money; the carried items are listed by their game names. The save is unpacked and packed again for you. Close the game first.
-= ゲームの savedgames フォルダーの <name>.sav（Shadow of Chernobyl、Clear Sky）または <name>.scop（Call of Pripyat）。所持金。持ち物はゲーム内の名前で一覧表示されます。セーブは展開され、再圧縮されます。先にゲームを終了してください。
-
-Close the game first. The save is packed again for you; only the money, rank, reputation and ammo (rounds, boxes added or taken out) are changed.
-= 先にゲームを終了してください。セーブは自動的に再圧縮されます。変更されるのは所持金、ランク、評判、弾薬（弾数、箱の追加・削除）のみです。
-
-Game screen: the money, rank and reputation of the player's character, with name, health and the carried items; the rounds in each ammo box can be changed and boxes added or taken out (other items read only). The save is unpacked and packed again (LZO) and may change size. Checked on public saves of all three games
-= ゲーム画面：主人公の所持金・ランク・評判と、名前、体力、持ち物。各弾薬箱の弾数は変更でき、箱の追加・削除もできます（他の持ち物は読み取りのみ）。セーブは展開して再圧縮され（LZO）、サイズが変わることがあります。3 作すべての公開セーブで確認済み
-
 Health (%)
 = 体力 (%)
 
@@ -37131,7 +37172,6 @@ Profile.pro in the profile's folder in the game's install folder (Profiles\<name
 
 Game screen: the money kept in each of the four save slots of a profile (a plain binary file, changed in place). Checked on a public profile
 = ゲーム画面：プロフィールの4つのセーブスロットそれぞれの所持金（単純なバイナリファイル、その場で変更）。公開プロフィールで確認済み
-
 
 This farm took the Joja route (it has a JojaMart membership), so the Community Center bundles are not in play. Completing them here would mix the two routes, so it is turned off.
 = この牧場はJojaルートを選んでいます(JojaMartの会員です)。そのため公民館のバンドルは使われません。ここで完成させると2つのルートが混ざるため、無効になっています。
@@ -37992,7 +38032,6 @@ Training manuals
 Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up.
 = ゲーム画面：お金、名声、インベントリの各タブのアイテム所持数を名前で表示（タブごとの「すべて最大に」ボタン付き、重要アイテムには使いません）、および勇気・知識・統率の動機づけポイント。セーブの暗号化は解除され、元に戻されます。名声は階級とスキル容量だけを変え、本当の階級アップの報酬は付与されません。
 
-
 # src/game_ui/stellaris.rs
 
 A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems.
@@ -38258,7 +38297,6 @@ Add this body to the system
 {0} deposits
 = 資源 {0} 件
 
-
 # src/game_ui/stellaris.rs
 
 Add a deposit
@@ -38282,12 +38320,10 @@ New: {0}
 Type a new name; it is kept when you leave the field.
 = 新しい名前を入力してください。欄を離れると反映されます。
 
-
 # src/game_ui/stellaris.rs
 
 Body:
 = 天体:
-
 
 # src/game_ui/stellaris.rs
 
@@ -38308,7 +38344,6 @@ Cut when you save
 
 Keep this hyperlane
 = このハイパーレーンを残す
-
 
 # src/game_ui/stellaris.rs
 
@@ -38341,7 +38376,6 @@ A colony is offered planet features only: resource deposits are mined from orbit
 
 Resource deposits are mined from orbit; planet features work once the body is colonised.
 = 資源は軌道上から採掘されます。惑星の特徴は天体に植民すると効果を発揮します。
-
 
 # src/game_ui/stellaris.rs
 
@@ -38377,7 +38411,6 @@ A new system is written with its star when you save; open the save again to add 
 
 New systems
 = 新しい星系
-
 
 # src/game_ui/stellaris.rs
 
@@ -38477,7 +38510,6 @@ Weapon skins
 
 Weapon trinkets
 = 武器トリンケット
-
 
 # src/game_ui/stellaris.rs
 
@@ -38746,7 +38778,6 @@ This file should hold JSON but couldn't be read as JSON (line {0}, column {1}), 
 Missing a game?
 = ゲームが見つかりませんか？
 
-
 # src/formats.rs (notes about games' saves), src/app/home.rs, src/app/palette.rs
 
 No saves were found in the usual places on this computer. If your game keeps them somewhere else, use Open a file… above.
@@ -38937,7 +38968,6 @@ This is an encrypted Capcom (RE Engine) save, but none of the Steam accounts on 
 
 This save is packed with a compression library that this program doesn't include, and none was found on this computer. It is found automatically when a game that uses it is installed (for example Sekiro or Telltale games); or open the save on a computer that has one.
 = このセーブは、このプログラムに含まれていない圧縮ライブラリでパックされており、このコンピューターにも見つかりませんでした。それを使うゲーム（例：SEKIRO や Telltale のゲーム）がインストールされていれば自動で見つかります。または、ライブラリのあるコンピューターでセーブを開いてください。
-
 
 Game screen: gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The save's gzip blocks are unpacked and packed again with the header and preview kept. Checked on public late-game saves
 = ゲーム画面：主人公と各仲間のゴールド、経験値、属性レベル、スキルポイント、パーティと主人公の所持品のスタック数。セーブのgzipブロックは展開して再び圧縮され、ヘッダーとプレビューはそのまま残ります。公開されている終盤のセーブで確認済み
@@ -39331,7 +39361,6 @@ The game's settings and its civilisations. Each civilisation can be handed to a 
 Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
 = 文明を人間か AI に任せる、手番を変える(ホットシートやクラウド対戦で誰かが抜けたとき)、またはゴールドを設定できます。信仰・都市・ユニットはセーブの圧縮部分にあり、まだ解析されていません。
 
-
 Game screen: amrita, gold, the seven attributes, and every item by name: the counts of consumables and materials can be changed, gear is listed with its level. The save is decrypted, its checksum made again and encrypted again. Edit offline only. Checked on a public save
 = ゲーム画面: アムリタ、金、7つの能力値、すべてのアイテムを名前で表示。消費アイテムと素材の数を変更でき、装備はレベル付きで一覧表示されます。セーブは復号され、チェックサムを作り直して再び暗号化されます。オフラインでのみ編集してください。公開セーブで確認済み
 
@@ -39390,7 +39419,6 @@ Gold, skills and the number of each carried item can be changed. Perks can't be 
 
 Skills can be changed. Items, gold and perks can't be read in this save.
 = スキルを変更できます。このセーブではアイテム、ゴールド、パークを読み取れません。
-
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves
 = ゲーム画面：ギル、ストーリーの進行とトリプルトライアドの戦績、パーティの経験値・HP・能力ボーナス、所持している全ての魔法、ガーディアンフォース、バッグ、トリプルトライアドのカード（2000年のPC版のセーブにも対応）。セーブは展開して再びパックされ、CRCも書き直されます。公開セーブで確認済みで
@@ -39479,7 +39507,6 @@ Each character can hold only their own weapons.
 The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
 = 所持しているマテリアとそのAP。16,777,215はマスター済みを示します。空きの欄で種類を選ぶとマテリアを追加できます(マスター済みで始まります。必要ならAPを下げてください)。
 
-
 # src/game_ui/survival.rs (Valheim unlocks)
 Biomes
 = バイオーム
@@ -39553,7 +39580,6 @@ A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam 
 Company
 = 会社
 
-
 # src/game_ui/octopath.rs
 
 Job skills
@@ -39622,7 +39648,6 @@ Supers owned
 
 The game's own markers for bosses beaten, shop items unlocked and helpers met. A ticked flag is in the save. Unticking one makes the game treat it as not yet reached, and ticking one the game would only set itself later can skip a scene, so change them only when you know what a flag does.
 = 倒したボス、アンロックしたショップのアイテム、出会った協力者についてゲーム自身が使う目印です。チェックの入ったフラグはセーブに入っています。外すとゲームは未到達として扱い、本来はあとでゲームが立てるフラグを入れると場面が飛ぶことがあるので、フラグの働きが分かる場合だけ変更してください。
-
 
 Weapons owned
 = 所持ウェポン
@@ -39769,7 +39794,6 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 Skill {0} level
 = スキル{0}のレベル
 
-
 # src/game_ui/ffpr.rs
 
 Arms
@@ -39821,9 +39845,6 @@ Gear ({0})
 
 a name or an effect
 = 名前または効果
-
-Gear is shown, not changed: how much familiarity a piece can reach depends on its rarity, and each effect has its own range. An effect's number is the value the save keeps, which isn't always the number the game shows.
-= 装備は表示のみで変更しません。到達できる熟練はレア度によって異なり、効果ごとに範囲があります。効果の数値はセーブに保存された値で、ゲーム内の表示と同じとは限りません。
 
 # src/fmt/totk.rs
 Shields
@@ -40354,10 +40375,8 @@ Line {0}, column {1}: {2}
 Dye colour
 = 染色
 
-
 Enchantment level
 = エンチャントレベル
-
 
 Default colour
 = 元の色
@@ -40418,7 +40437,6 @@ Block up
 
 Block up plus
 = ガード性能アップ+
-
 
 Fragments
 = フラグメント

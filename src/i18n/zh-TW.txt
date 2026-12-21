@@ -828,6 +828,71 @@ Only the links you have started are listed. The ranks the story raises are shown
 Game screen: yen, social stats, Social Link ranks, every item by name, the Personas you carry and the compendium, and each party member's level, stats and skills
 = 遊戲畫面：日圓、社交屬性、Social Link 等級、按名稱列出的所有物品、攜帶的人格面具和人格面具全書，以及每位隊員的等級、屬性與技能
 
+# src/game_ui: Nioh 2, S.T.A.L.K.E.R., Salt and Sanctuary
+
+Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Items are listed by name. You can change how many consumables, smithing materials and ammunition you have, and the level, familiarity and effects of your gear. Edit offline only
+= 遊戲畫面：阿彌陀（Amrita）、金幣、等級、八項屬性，以及每種武器、忍術和陰陽術熟練度的經驗。物品依名稱列出。可以修改消耗品、鍛造材料和彈藥的數量，以及裝備的等級、熟練度和效果。請僅在離線時編輯
+
+Game screen: level, salt, gold, kills, deaths, sanctuary rests, corruption, the playthrough number, your creed, and your standing and devotion with each creed
+= 遊戲畫面：等級、鹽、金幣、擊殺數、死亡次數、聖所休息次數、腐化度、周目數、你的信條，以及與每個信條的關係和虔誠度
+
+Game screen: money, rank and reputation, how many supplies and ammo boxes you carry, the rounds in each box, and the condition of weapons and suits. The save may change size
+= 遊戲畫面：金錢、等級和聲望，攜帶的補給品和彈藥盒數量，每盒的子彈數，以及武器和防護服的狀況。存檔大小可能改變
+
+Close the game first. Salt and gold are what you carry.
+= 請先關閉遊戲。鹽和金幣是你隨身攜帶的數量。
+
+datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Devotion runs from 0 to 7, and -1 means you left that creed.
+= 遊戲 savedata 資料夾中的 datN.slv（每個角色一個檔案）。鹽和金幣為角色隨身攜帶的數量。虔誠度為 0 到 7，-1 表示你已背離該信條。
+
+<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
+= 遊戲 savedgames 資料夾中的 <name>.sav（Shadow of Chernobyl、Clear Sky）或 <name>.scop（Call of Pripyat）。金錢、等級和聲望，攜帶的補給品和彈藥盒數量，以及武器和防護服的磨損程度。請先關閉遊戲。
+
+Close the game first. New supplies and ammo boxes go into the backpack, and what you wear or have in a slot stays.
+= 請先關閉遊戲。新增的補給品和彈藥盒會放進背包，穿戴中或裝在欄位裡的物品保持不變。
+
+How much familiarity a piece can reach depends on its rarity. An effect's number is the value the save keeps, which isn't always the number the game shows. Effects without a number box can't be changed.
+= 裝備能達到的熟練度取決於稀有度。效果的數值是存檔保存的值，不一定與遊戲顯示的數字相同。沒有數字框的效果無法修改。
+
+Ammo boxes
+= 彈藥盒
+
+Condition (%)
+= 狀況 (%)
+
+Rounds
+= 子彈數
+
+Creed
+= 信條
+
+Creed standing
+= 信條關係
+
+Creed devotion
+= 信條虔誠度
+
+The Iron Ones
+= The Iron Ones
+
+Devara's Light
+= Devara's Light
+
+The Three
+= The Three
+
+The Stone Roots
+= The Stone Roots
+
+Order of the Betrayer
+= Order of the Betrayer
+
+The House of Splendor
+= The House of Splendor
+
+Keepers of Fire and Sky
+= Keepers of Fire and Sky
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
@@ -11181,7 +11246,6 @@ The maximum before items and bonuses; the game adds those on top
 The names are the game's own variables; hover over a section's flag to guess what it does, or leave the rest alone.
 = 名稱是遊戲自身的變數；將滑鼠懸停在某一部分的標誌上可推測其作用，其餘請勿改動。
 
-
 The number is the entry's id in the game's database (the order of the list in the editor, starting at 1). Most games cap a stack at 99.
 = 該數字是條目在遊戲資料庫中的 ID（即編輯器中清單的順序，從 1 開始）。大多數遊戲將堆疊上限設為 99。
 
@@ -12177,9 +12241,6 @@ chest name or item
 
 count
 = 數量
-
-datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Items and the skill tree are not edited yet.
-= 遊戲savedata資料夾中的datN.slv（每個角色一個檔案）。鹽和金幣為角色隨身攜帶的數量。物品和技能樹暫不可編輯。
 
 defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
 = defaultES2File.txt（items.txt 儲存商店物品）。金錢單位為馬克。需求值範圍 0（良好）到 100（昏厥）；飢餓、口渴等建議設得低一些。
@@ -27970,9 +28031,6 @@ Game screen: level, hit points, skill points and difficulty, and the level and q
 Game screen: level, money, lives, the charging station and total haul; each player's health and upgrades; the items in the truck and bought in total. Decrypted and encrypted again on save. Checked on a public save
 = 遊戲畫面：等級、金錢、生命數、充電站和總收益；每位玩家的生命值和升級；卡車中的物品以及累計購買的物品。會解密，並在儲存時重新加密。已在公開存檔上檢查
 
-Game screen: level, salt, gold, kills, deaths, sanctuary rests, corruption and the playthrough number. Items and the skill tree are not edited yet. Checked on public saves
-= 遊戲畫面：等級、salt、金幣、擊殺數、死亡次數、聖所休息次數、腐化度和周目數。物品和技能樹暫不支援編輯。已在公開存檔上檢查
-
 Game screen: life and mana, permanent upgrades, inventory, equipment and storage as item grids, with a Max crafting materials button (characters from 1.4.4 on) that fills the ores, bars, gems, woods, monster drops and other materials you already have to 9999, leaving critters, fish and boss summons alone.
 = 遊戲畫面：生命和法力、永久升級、以物品網格顯示的物品欄、裝備和儲物，並帶有「製作材料拉滿」按鈕（1.4.4 及以後的角色），可將你已有的礦石、金屬錠、寶石、木材、怪物掉落物及其他材料補滿至 9999，小動物、魚和 Boss 召喚物不受影響。
 
@@ -29468,7 +29526,6 @@ YoRHa
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = 這是角色檔案。在存檔資料夾中，遊戲會改為從 .sav 載入玩家：請開啟那個檔案（player.bic 會隨之更新）。
 
-
 Alyx as saved in the current map. The save's description in the game's Load menu (its health, resin and ammo) is written when the game saves, so it shows the old numbers until you save again.
 = Alyx 在目前地圖中的存檔狀態。遊戲「讀取」選單中顯示的存檔描述（生命、樹脂和彈藥）是在遊戲儲存時寫入的，因此再次儲存前仍顯示舊數字。
 
@@ -29564,9 +29621,6 @@ Close the game first. Life counts quarters: 4 is one cell (the game's most is 15
 
 Close the game first. Money is stored divided by 10; the game's cap is 99,990. Achievements aren't shown.
 = 請先關閉遊戲。金錢按除以 10 儲存；遊戲上限為 99,990。成就不顯示。
-
-Close the game first. Salt and gold are what you carry; items and the skill tree are not edited yet.
-= 請先關閉遊戲。鹽和金幣是你隨身攜帶的；物品和技能樹尚不可編輯。
 
 Close the game first. Skill points are what the skill tree spends. Unlocked abilities are kept as text that changes length, so they are left alone.
 = 請先關閉遊戲。技能點用於技能樹消耗。已解鎖的能力以長度會變化的文字儲存，因此保持不動。
@@ -29825,7 +29879,6 @@ XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources,
 
 YAML: saving rewrites the file, so comments and custom formatting are not kept.
 = YAML：儲存會重寫檔案，因此註釋和自定義格式不會保留。
-
 
 Yen, level, experience, social stats, the Persona slots in use and every item count. The matching .BINslot file's checksum is updated when you save. Key items are left out (the game needs a flag as well).
 = 日元、等級、經驗、社交屬性、使用中的 Persona 欄位和每個物品的數量。儲存時會更新對應 .BINslot 檔案的總和檢查碼。關鍵物品不包含在內（遊戲還需要一個標記）。
@@ -36551,9 +36604,6 @@ Vows
 Close the game first. Edit offline only: Nioh 2 has online play, and edited values may be flagged. The save is decrypted and encrypted again for you.
 = 請先關閉遊戲。請僅在離線時編輯：Nioh 2 有連線模式，被編輯的數值可能會被標記。存檔會自動解密並重新加密。
 
-Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Every item is listed by name, and the counts of consumables, smithing materials and ammunition can be changed; gear is shown with its level, familiarity and effects. The save is decrypted and encrypted again. Edit offline only. Checked on a public save
-= 遊戲畫面：阿彌陀（Amrita）、金幣、等級、八項屬性，以及每種武器、忍術和陰陽術熟練度的經驗。每件物品都依名稱列出，消耗品、鍛造材料和彈藥的數量可以修改；裝備連同等級、熟練度和效果一起顯示。存檔會解密並重新加密。請僅在離線時編輯。已在公開存檔上檢查
-
 SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and accessories are listed with their level, familiarity and effects, other items by name. Edit offline only, and close the game first.
 = 位於 Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00 的 SAVEDATA.BIN。阿彌陀（Amrita）、金幣、等級、八項屬性，以及每種武器、忍術和陰陽術熟練度的經驗。以及依名稱列出的每件物品：消耗品、鍛造材料和彈藥的數量可修改（1 到 9,999）；武器、防具、魂代和飾品連同等級、熟練度和效果僅列出，其他物品依名稱列出。請僅在離線時編輯，並先關閉遊戲。
 
@@ -36691,15 +36741,6 @@ Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay'
 = Ubisoft Connect 存檔資料夾（420、856 或 969）中帶編號的 .save 檔案。阿傑的金錢，就地修改；完成度依存檔列表中的樣子顯示。
 
 # S.T.A.L.K.E.R.
-
-<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Your money; the carried items are listed by their game names. The save is unpacked and packed again for you. Close the game first.
-= 遊戲 savedgames 資料夾中的 <name>.sav（Shadow of Chernobyl、Clear Sky）或 <name>.scop（Call of Pripyat）。你的金錢；隨身物品按遊戲內名稱列出。存檔會為你解包並重新打包。請先關閉遊戲。
-
-Close the game first. The save is packed again for you; only the money, rank, reputation and ammo (rounds, boxes added or taken out) are changed.
-= 請先關閉遊戲。存檔會自動重新打包；只修改金錢、等級、聲望和彈藥（子彈數、新增或移除彈藥盒）。
-
-Game screen: the money, rank and reputation of the player's character, with name, health and the carried items; the rounds in each ammo box can be changed and boxes added or taken out (other items read only). The save is unpacked and packed again (LZO) and may change size. Checked on public saves of all three games
-= 遊戲畫面：主角的金錢、等級和聲望，以及名字、生命值和隨身物品；每個彈藥盒裡的子彈數可以修改，也可以新增或移除彈藥盒（其他物品唯讀）。存檔會解包並重新打包（LZO），大小可能改變。已用三部遊戲的公開存檔檢查
 
 Health (%)
 = 生命值 (%)
@@ -37962,7 +38003,6 @@ Training manuals
 Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up.
 = 遊戲畫面：金錢、聲望，以及背包各分頁中每件物品依名稱顯示的數量（每個分頁有「全部最大化」按鈕，絕不用於關鍵物品），還有勇氣、知識和統率的動機點數。存檔的加密會解除並重新加上。聲望只改變軍階和技能容量，不發放真正晉升的獎勵。
 
-
 # src/game_ui/stellaris.rs
 
 A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems.
@@ -38228,7 +38268,6 @@ Add this body to the system
 {0} deposits
 = {0} 個礦藏
 
-
 # src/game_ui/stellaris.rs
 
 Add a deposit
@@ -38252,12 +38291,10 @@ New: {0}
 Type a new name; it is kept when you leave the field.
 = 輸入新名稱；離開輸入框時生效。
 
-
 # src/game_ui/stellaris.rs
 
 Body:
 = 天體：
-
 
 # src/game_ui/stellaris.rs
 
@@ -38278,7 +38315,6 @@ Cut when you save
 
 Keep this hyperlane
 = 保留這條超空間航道
-
 
 # src/game_ui/stellaris.rs
 
@@ -38311,7 +38347,6 @@ A colony is offered planet features only: resource deposits are mined from orbit
 
 Resource deposits are mined from orbit; planet features work once the body is colonised.
 = 礦藏從軌道上開採；行星特徵在天體被殖民後生效。
-
 
 # src/game_ui/stellaris.rs
 
@@ -38347,7 +38382,6 @@ A new system is written with its star when you save; open the save again to add 
 
 New systems
 = 新星系
-
 
 # src/game_ui/stellaris.rs
 
@@ -38447,7 +38481,6 @@ Weapon skins
 
 Weapon trinkets
 = 武器掛飾
-
 
 # src/game_ui/stellaris.rs
 
@@ -38716,7 +38749,6 @@ This file should hold JSON but couldn't be read as JSON (line {0}, column {1}), 
 Missing a game?
 = 找不到遊戲？
 
-
 # src/formats.rs (notes about games' saves), src/app/home.rs, src/app/palette.rs
 
 No saves were found in the usual places on this computer. If your game keeps them somewhere else, use Open a file… above.
@@ -38907,7 +38939,6 @@ This is an encrypted Capcom (RE Engine) save, but none of the Steam accounts on 
 
 This save is packed with a compression library that this program doesn't include, and none was found on this computer. It is found automatically when a game that uses it is installed (for example Sekiro or Telltale games); or open the save on a computer that has one.
 = 此存檔用本程式不包含的壓縮庫打包，這臺電腦上也沒有找到。安裝了使用它的遊戲（例如只狼或 Telltale 遊戲）時會自動找到；或者在有該庫的電腦上開啟存檔。
-
 
 Game screen: gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The save's gzip blocks are unpacked and packed again with the header and preview kept. Checked on public late-game saves
 = 遊戲畫面：主角與每位同伴的金幣、經驗、屬性等級與技能點，以及隊伍與主角背包的堆疊數量。存檔中的 gzip 區塊會先解壓縮再重新壓縮，檔頭與預覽圖維持不變。已在公開的後期存檔上檢查
@@ -39301,7 +39332,6 @@ The game's settings and its civilisations. Each civilisation can be handed to a 
 Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
 = 可以把文明交給人類或 AI、更改輪到誰(熱座或雲端遊戲中有人退出時),或設定其金幣。信仰、城市和單位位於存檔的壓縮部分，尚未解析。
 
-
 Game screen: amrita, gold, the seven attributes, and every item by name: the counts of consumables and materials can be changed, gear is listed with its level. The save is decrypted, its checksum made again and encrypted again. Edit offline only. Checked on a public save
 = 遊戲畫面：阿姆利塔、金錢、七項屬性，以及依名稱列出的每件物品：消耗品和材料的數量可以修改，裝備會連同等級列出。存檔會被解密、重新計算校驗和後再次加密。請只在離線時編輯。已在公開存檔上檢查
 
@@ -39360,7 +39390,6 @@ Gold, skills and the number of each carried item can be changed. Perks can't be 
 
 Skills can be changed. Items, gold and perks can't be read in this save.
 = 可以修改技能。無法讀取此存檔中的物品、金幣和特長。
-
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves
 = 遊戲畫面：金幣（Gil）、劇情進度與 Triple Triad 戰績、隊伍的經驗值、HP 與屬性加成、所有已儲備的魔法、守護神（GF）、背包與 Triple Triad 卡牌（也支援 2000 年 PC 版的存檔）。存檔會先解壓縮再重新壓縮，並重新寫入 CRC。已在公開存檔上檢查
@@ -39449,7 +39478,6 @@ Each character can hold only their own weapons.
 The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
 = 你攜帶的魔晶石及其AP;16,777,215表示已精通。在空位選擇類型即可新增魔晶石(初始為已精通，可視需要降低AP)。
 
-
 # src/game_ui/survival.rs (Valheim unlocks)
 Biomes
 = 生物群系
@@ -39523,7 +39551,6 @@ A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam 
 Company
 = 公司
 
-
 # src/game_ui/octopath.rs
 
 Job skills
@@ -39592,7 +39619,6 @@ Supers owned
 
 The game's own markers for bosses beaten, shop items unlocked and helpers met. A ticked flag is in the save. Unticking one makes the game treat it as not yet reached, and ticking one the game would only set itself later can skip a scene, so change them only when you know what a flag does.
 = 遊戲自己用來記錄已擊敗的 Boss、已解鎖的商店物品和已遇到的幫手的標記。勾選的標記已在存檔中。取消勾選會讓遊戲當作尚未達成，而勾選遊戲本應稍後才會自己設定的標記可能會跳過一段劇情，所以只有在清楚標記作用時才修改。
-
 
 Weapons owned
 = 擁有的武器
@@ -39737,7 +39763,6 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 Skill {0} level
 = 技能 {0} 等級
 
-
 # src/game_ui/ffpr.rs
 
 Arms
@@ -39789,9 +39814,6 @@ Gear ({0})
 
 a name or an effect
 = 名稱或效果
-
-Gear is shown, not changed: how much familiarity a piece can reach depends on its rarity, and each effect has its own range. An effect's number is the value the save keeps, which isn't always the number the game shows.
-= 裝備僅顯示，不修改：裝備能達到的熟練度取決於稀有度，每種效果也有各自的範圍。效果的數值是存檔保存的值，不一定與遊戲顯示的數字相同。
 
 # src/fmt/totk.rs
 Shields
@@ -40322,10 +40344,8 @@ Line {0}, column {1}: {2}
 Dye colour
 = 染色
 
-
 Enchantment level
 = 附魔等級
-
 
 Default colour
 = 預設顏色
@@ -40386,7 +40406,6 @@ Block up
 
 Block up plus
 = 防禦大幅提升
-
 
 Fragments
 = 碎片
