@@ -38,24 +38,34 @@ pub(super) struct Prepared {
     pub(super) cjk: bool,
 }
 
+/// The names in an RPG Maker game's data, keeping the sections a Ruby or 2000/2003 save hides.
+fn rpgmaker_names(root: &Value, dir: &Path, before: &Names) -> Names {
+    let mut names = names::rpgmaker_names(root, dir);
+    if names.advanced.is_empty() {
+        names.advanced = before.advanced.clone();
+    }
+    names
+}
+
 pub(super) fn prepare(path: &Path, decoded: formats::Decoded) -> Prepared {
     let mut note = String::new();
     let mut names = Names::default();
-    match &decoded.content {
-        Content::Json { value, .. } if names::is_rpgmaker(value) => match names::find_rpgmaker_data(path) {
-            Some(dir) => names = names::rpgmaker_names(value, &dir),
+    if let Content::Tree(t) = &decoded.content {
+        names.advanced = t.advanced.clone();
+        if let Some(n) = &t.note {
+            note = format!(" {}", crate::i18n::tr_any(n));
+        }
+    }
+    if let Some(root) = names::rpgmaker_root(&decoded.content) {
+        match names::find_rpgmaker_data(root, path) {
+            Some(dir) => names = rpgmaker_names(root, &dir, &names),
             None => {
-                names = names.rpgmaker_layout();
+                if matches!(decoded.content, Content::Json { .. }) {
+                    names = names.rpgmaker_layout();
+                }
                 note = format!(" {}", tr("Game data folder not found. Use Tools \u{203A} Locate game data folder to see variable and item names."));
             }
-        },
-        Content::Tree(t) => {
-            names.advanced = t.advanced.clone();
-            if let Some(n) = &t.note {
-                note = format!(" {}", crate::i18n::tr_any(n));
-            }
         }
-        _ => {}
     }
     if let Some(h) = &decoded.hint {
         note = format!(" {h}");
@@ -299,11 +309,11 @@ impl App {
 
     pub(super) fn use_data_dir(&mut self, dir: PathBuf) {
         let Some(doc) = &self.doc else { return };
-        let Content::Json { value, .. } = &doc.content else { return };
-        if !dir.join("System.json").is_file() {
-            return self.fail(trf("{0} has no System.json \u{2014} pick the game's data folder.", &[&dir.display()]));
-        }
-        let names = names::rpgmaker_names(value, &dir);
+        let Some(root) = names::rpgmaker_root(&doc.content) else { return };
+        let Some(dir) = names::rpgmaker_data_in(root, &dir) else {
+            return self.fail(trf("{0} has no RPG Maker data files. Pick the game's own folder.", &[&dir.display()]));
+        };
+        let names = rpgmaker_names(root, &dir, &doc.names);
         let n = names.by_ptr.len();
         self.doc.as_mut().unwrap().names = names;
         self.rebuild_model();

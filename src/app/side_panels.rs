@@ -191,7 +191,9 @@ impl App {
                                     ui.label(RichText::new(new).color(theme::fg(ui, theme::MODIFIED)));
                                 });
                             }
-                            if crate::widgets::small_button(ui, tr("Revert")).clicked() {
+                            // A value worked out from another one goes back with it, not alone.
+                            let follows = self.model.by_ptr.get(ptr.as_str()).is_some_and(|&i| !self.model.rows[i].editable);
+                            if !follows && crate::widgets::small_button(ui, tr("Revert")).clicked() {
                                 if let Some(orig) = bv.pointer(ptr) {
                                     revert.push((ptr.clone(), orig.clone()));
                                 }

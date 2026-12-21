@@ -1,0 +1,251 @@
+0BE127	Alchemist	1	Alchemy
+0C07CA	Alchemist	2	Alchemy
+0C07CB	Alchemist	3	Alchemy
+0C07CC	Alchemist	4	Alchemy
+0C07CD	Alchemist	5	Alchemy
+058215	Physician	1	Alchemy
+058216	Benefactor	1	Alchemy
+058218	Experimenter	1	Alchemy
+105F2A	Experimenter	2	Alchemy
+105F2B	Experimenter	3	Alchemy
+058217	Poisoner	1	Alchemy
+105F2F	Concentrated Poison	1	Alchemy
+105F2E	Green Thumb	1	Alchemy
+105F2C	Snakeblood	1	Alchemy
+05821D	Purity	1	Alchemy
+0F2CA6	Novice Alteration	1	Alteration
+0153CD	Alteration Dual Casting	1	Alteration
+0C44B7	Apprentice Alteration	1	Alteration
+053128	Magic Resistance	1	Alteration
+053129	Magic Resistance	2	Alteration
+05312A	Magic Resistance	3	Alteration
+0C44B8	Adept Alteration	1	Alteration
+0C44B9	Expert Alteration	1	Alteration
+0581F7	Atronach	1	Alteration
+0C44BA	Master Alteration	1	Alteration
+0581FC	Stability	1	Alteration
+0D7999	Mage Armor	1	Alteration
+0D799A	Mage Armor	2	Alteration
+0D799B	Mage Armor	3	Alteration
+0BABED	Overdraw	1	Archery
+07934A	Overdraw	2	Archery
+07934B	Overdraw	3	Archery
+07934D	Overdraw	4	Archery
+079354	Overdraw	5	Archery
+105F1C	Critical Shot	1	Archery
+105F1E	Critical Shot	2	Archery
+105F1F	Critical Shot	3	Archery
+051B12	Hunter's Discipline	1	Archery
+058F63	Ranger	1	Archery
+058F61	Eagle Eye	1	Archery
+058F62	Power Shot	1	Archery
+105F19	Quick Shot	1	Archery
+103ADA	Steady Hand	1	Archery
+103ADB	Steady Hand	2	Archery
+058F64	Bullseye	1	Archery
+0BCCAE	Shield Wall	1	Block
+079355	Shield Wall	2	Block
+079356	Shield Wall	3	Block
+079357	Shield Wall	4	Block
+079358	Shield Wall	5	Block
+058F68	Deflect Arrows	1	Block
+058F69	Elemental Protection	1	Block
+106253	Block Runner	1	Block
+058F67	Power Bash	1	Block
+05F594	Deadly Bash	1	Block
+058F66	Disarming Bash	1	Block
+058F6A	Shield Charge	1	Block
+0D8C33	Quick Reflexes	1	Block
+0F2CA7	Novice Conjuration	1	Conjuration
+0C44BB	Apprentice Conjuration	1	Conjuration
+0C44BC	Adept Conjuration	1	Conjuration
+0C44BD	Expert Conjuration	1	Conjuration
+0C44BE	Master Conjuration	1	Conjuration
+0153CE	Conjuration Dual Casting	1	Conjuration
+0640B3	Mystic Binding	1	Conjuration
+0D799E	Soul Stealer	1	Conjuration
+0D799C	Oblivion Binding	1	Conjuration
+0581DD	Necromancy	1	Conjuration
+0581DE	Dark Souls	1	Conjuration
+105F30	Summoner	1	Conjuration
+105F31	Summoner	2	Conjuration
+0CB419	Atromancy	1	Conjuration
+0CB41A	Elemental Potency	1	Conjuration
+0D5F1C	Twin Souls	1	Conjuration
+0F2CA8	Novice Destruction	1	Destruction
+0C44BF	Apprentice Destruction	1	Destruction
+0C44C0	Adept Destruction	1	Destruction
+0C44C1	Expert Destruction	1	Destruction
+0C44C2	Master Destruction	1	Destruction
+105F32	Rune Master	1	Destruction
+0581E7	Augmented Flames	1	Destruction
+10FCF8	Augmented Flames	2	Destruction
+0F392E	Intense Flames	1	Destruction
+0581EA	Augmented Frost	1	Destruction
+10FCF9	Augmented Frost	2	Destruction
+0F3933	Deep Freeze	1	Destruction
+058200	Augmented Shock	1	Destruction
+10FCFA	Augmented Shock	2	Destruction
+0F3F0E	Disintegrate	1	Destruction
+0153CF	Destruction Dual Casting	1	Destruction
+0153D2	Impact	1	Destruction
+0BEE97	Enchanter	1	Enchanting
+0C367C	Enchanter	2	Enchanting
+0C367D	Enchanter	3	Enchanting
+0C367E	Enchanter	4	Enchanting
+0C367F	Enchanter	5	Enchanting
+058F80	Fire Enchanter	1	Enchanting
+058F81	Frost Enchanter	1	Enchanting
+058F82	Storm Enchanter	1	Enchanting
+058F7E	Insightful Enchanter	1	Enchanting
+058F7D	Corpus Enchanter	1	Enchanting
+058F7F	Extra Effect	1	Enchanting
+058F7C	Soul Squeezer	1	Enchanting
+108A44	Soul Siphon	1	Enchanting
+0BCD2A	Juggernaut	1	Heavy Armor
+07935E	Juggernaut	2	Heavy Armor
+079361	Juggernaut	3	Heavy Armor
+079362	Juggernaut	4	Heavy Armor
+079374	Juggernaut	5	Heavy Armor
+058F6E	Fists of Steel	1	Heavy Armor
+0BCD2B	Cushioned	1	Heavy Armor
+058F6D	Conditioning	1	Heavy Armor
+058F6F	Well Fitted	1	Heavy Armor
+058F6C	Tower of Strength	1	Heavy Armor
+107832	Matching Set	1	Heavy Armor
+105F33	Reflect Blows	1	Heavy Armor
+0F2CA9	Novice Illusion	1	Illusion
+0581E1	Animage	1	Illusion
+0581E2	Kindred Mage	1	Illusion
+0581FD	Quiet Casting	1	Illusion
+0C44C3	Apprentice Illusion	1	Illusion
+0C44C4	Adept Illusion	1	Illusion
+0C44C5	Expert Illusion	1	Illusion
+0C44C6	Master Illusion	1	Illusion
+059B77	Hypnotic Gaze	1	Illusion
+059B78	Aspect of Terror	1	Illusion
+0C44B5	Rage	1	Illusion
+059B76	Master of the Mind	1	Illusion
+0153D0	Illusion Dual Casting	1	Illusion
+0BE123	Agile Defender	1	Light Armor
+079376	Agile Defender	2	Light Armor
+079389	Agile Defender	3	Light Armor
+079391	Agile Defender	4	Light Armor
+079392	Agile Defender	5	Light Armor
+051B1B	Custom Fit	1	Light Armor
+051B17	Matching Set	1	Light Armor
+051B1C	Unhindered	1	Light Armor
+105F22	Wind Walker	1	Light Armor
+107831	Deft Movement	1	Light Armor
+0F392A	Novice Locks	1	Lockpicking
+0BE125	Apprentice Locks	1	Lockpicking
+106259	Quick Hands	1	Lockpicking
+107830	Wax Key	1	Lockpicking
+0C3680	Adept Locks	1	Lockpicking
+0C3681	Expert Locks	1	Lockpicking
+05820A	Golden Touch	1	Lockpicking
+105F26	Treasure Hunter	1	Lockpicking
+058208	Locksmith	1	Lockpicking
+058209	Unbreakable	1	Lockpicking
+0C3682	Master Locks	1	Lockpicking
+0BABE4	Armsman	1	One-handed
+079343	Armsman	2	One-handed
+079342	Armsman	3	One-handed
+079344	Armsman	4	One-handed
+079345	Armsman	5	One-handed
+05F56F	Bladesman	1	One-handed
+0C1E90	Bladesman	2	One-handed
+0C1E91	Bladesman	3	One-handed
+05F592	Bone Breaker	1	One-handed
+0C1E92	Bone Breaker	2	One-handed
+0C1E93	Bone Breaker	3	One-handed
+106256	Dual Flurry	1	One-handed
+106257	Dual Flurry	2	One-handed
+106258	Dual Savagery	1	One-handed
+052D50	Fighting Stance	1	One-handed
+0CB406	Critical Charge	1	One-handed
+03AF81	Savage Strike	1	One-handed
+03AFA6	Paralyzing Strike	1	One-handed
+03FFFA	Hack and Slash	1	One-handed
+0C3678	Hack and Slash	2	One-handed
+0C3679	Hack and Slash	3	One-handed
+0BE124	Light Fingers	1	Pickpocket
+018E6A	Light Fingers	2	Pickpocket
+018E6B	Light Fingers	3	Pickpocket
+018E6C	Light Fingers	4	Pickpocket
+018E6D	Light Fingers	5	Pickpocket
+058202	Night Thief	1	Pickpocket
+058204	Cutpurse	1	Pickpocket
+0D79A0	Keymaster	1	Pickpocket
+058201	Misdirection	1	Pickpocket
+058205	Perfect Touch	1	Pickpocket
+096590	Extra Pockets	1	Pickpocket
+105F28	Poisoned	1	Pickpocket
+0F2CAA	Novice Restoration	1	Restoration
+0C44C7	Apprentice Restoration	1	Restoration
+0C44C8	Adept Restoration	1	Restoration
+0C44C9	Expert Restoration	1	Restoration
+0C44CA	Master Restoration	1	Restoration
+0581F4	Recovery	1	Restoration
+0581F5	Recovery	2	Restoration
+0A3F64	Avoid Death	1	Restoration
+0581F8	Regeneration	1	Restoration
+0581E4	Necromage	1	Restoration
+0581F9	Respite	1	Restoration
+0153D1	Restoration Dual Casting	1	Restoration
+068BCC	Ward Absorb	1	Restoration
+0CB40D	Steel Smithing	1	Smithing
+05218E	Arcane Blacksmith	1	Smithing
+0CB40E	Dwarven Smithing	1	Smithing
+0CB410	Orcish Smithing	1	Smithing
+0CB412	Ebony Smithing	1	Smithing
+0CB413	Daedric Smithing	1	Smithing
+0CB40F	Elven Smithing	1	Smithing
+0CB414	Advanced Armors	1	Smithing
+0CB411	Glass Smithing	1	Smithing
+052190	Dragon Armor	1	Smithing
+0BE126	Stealth	1	Sneak
+0C07C6	Stealth	2	Sneak
+0C07C7	Stealth	3	Sneak
+0C07C8	Stealth	4	Sneak
+0C07C9	Stealth	5	Sneak
+058210	Backstab	1	Sneak
+1036F0	Deadly Aim	1	Sneak
+058211	Assassin's Blade	1	Sneak
+058213	Muffled Movement	1	Sneak
+05820C	Light Foot	1	Sneak
+105F23	Silent Roll	1	Sneak
+105F24	Silence	1	Sneak
+058214	Shadow Warrior	1	Sneak
+0BE128	Haggling	1	Speech
+0C07CE	Haggling	2	Speech
+0C07CF	Haggling	3	Speech
+0C07D0	Haggling	4	Speech
+0C07D1	Haggling	5	Speech
+058F75	Allure	1	Speech
+058F7A	Merchant	1	Speech
+058F7B	Investor	1	Speech
+058F79	Fence	1	Speech
+1090A5	Master Trader	1	Speech
+058F72	Bribery	1	Speech
+1090A2	Persuasion	1	Speech
+105F29	Intimidation	1	Speech
+0BABE8	Barbarian	1	Two-handed
+079346	Barbarian	2	Two-handed
+079347	Barbarian	3	Two-handed
+079348	Barbarian	4	Two-handed
+079349	Barbarian	5	Two-handed
+052D51	Champion's Stance	1	Two-handed
+052D52	Devastating Blow	1	Two-handed
+0CB407	Great Critical Charge	1	Two-handed
+03AF9E	Sweep	1	Two-handed
+03AFA7	Warmaster	1	Two-handed
+03AF83	Deep Wounds	1	Two-handed
+0C1E94	Deep Wounds	2	Two-handed
+0C1E95	Deep Wounds	3	Two-handed
+0C5C05	Limbsplitter	1	Two-handed
+0C5C06	Limbsplitter	2	Two-handed
+0C5C07	Limbsplitter	3	Two-handed
+03AF84	Skullcrusher	1	Two-handed
+0C1E96	Skullcrusher	2	Two-handed
+0C1E97	Skullcrusher	3	Two-handed
