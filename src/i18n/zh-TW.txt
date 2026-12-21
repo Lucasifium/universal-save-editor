@@ -747,6 +747,71 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜尋驅動器
 
+# src/game_ui: Nioh 2, S.T.A.L.K.E.R., Salt and Sanctuary
+
+Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Items are listed by name. You can change how many consumables, smithing materials and ammunition you have, and the level, familiarity and effects of your gear. Edit offline only
+= 遊戲畫面：阿彌陀（Amrita）、金幣、等級、八項屬性，以及每種武器、忍術和陰陽術熟練度的經驗。物品依名稱列出。可以修改消耗品、鍛造材料和彈藥的數量，以及裝備的等級、熟練度和效果。請僅在離線時編輯
+
+Game screen: level, salt, gold, kills, deaths, sanctuary rests, corruption, the playthrough number, your creed, and your standing and devotion with each creed
+= 遊戲畫面：等級、鹽、金幣、擊殺數、死亡次數、聖所休息次數、腐化度、周目數、你的信條，以及與每個信條的關係和虔誠度
+
+Game screen: money, rank and reputation, how many supplies and ammo boxes you carry, the rounds in each box, and the condition of weapons and suits. The save may change size
+= 遊戲畫面：金錢、等級和聲望，攜帶的補給品和彈藥盒數量，每盒的子彈數，以及武器和防護服的狀況。存檔大小可能改變
+
+Close the game first. Salt and gold are what you carry.
+= 請先關閉遊戲。鹽和金幣是你隨身攜帶的數量。
+
+datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Devotion runs from 0 to 7, and -1 means you left that creed.
+= 遊戲 savedata 資料夾中的 datN.slv（每個角色一個檔案）。鹽和金幣為角色隨身攜帶的數量。虔誠度為 0 到 7，-1 表示你已背離該信條。
+
+<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
+= 遊戲 savedgames 資料夾中的 <name>.sav（Shadow of Chernobyl、Clear Sky）或 <name>.scop（Call of Pripyat）。金錢、等級和聲望，攜帶的補給品和彈藥盒數量，以及武器和防護服的磨損程度。請先關閉遊戲。
+
+Close the game first. New supplies and ammo boxes go into the backpack, and what you wear or have in a slot stays.
+= 請先關閉遊戲。新增的補給品和彈藥盒會放進背包，穿戴中或裝在欄位裡的物品保持不變。
+
+How much familiarity a piece can reach depends on its rarity. An effect's number is the value the save keeps, which isn't always the number the game shows. Effects without a number box can't be changed.
+= 裝備能達到的熟練度取決於稀有度。效果的數值是存檔保存的值，不一定與遊戲顯示的數字相同。沒有數字框的效果無法修改。
+
+Ammo boxes
+= 彈藥盒
+
+Condition (%)
+= 狀況 (%)
+
+Rounds
+= 子彈數
+
+Creed
+= 信條
+
+Creed standing
+= 信條關係
+
+Creed devotion
+= 信條虔誠度
+
+The Iron Ones
+= The Iron Ones
+
+Devara's Light
+= Devara's Light
+
+The Three
+= The Three
+
+The Stone Roots
+= The Stone Roots
+
+Order of the Betrayer
+= Order of the Betrayer
+
+The House of Splendor
+= The House of Splendor
+
+Keepers of Fire and Sky
+= Keepers of Fire and Sky
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
@@ -12099,9 +12164,6 @@ chest name or item
 
 count
 = 數量
-
-datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Items and the skill tree are not edited yet.
-= 遊戲savedata資料夾中的datN.slv（每個角色一個檔案）。鹽和金幣為角色隨身攜帶的數量。物品和技能樹暫不可編輯。
 
 defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
 = defaultES2File.txt（items.txt 儲存商店物品）。金錢單位為馬克。需求值範圍 0（良好）到 100（昏厥）；飢餓、口渴等建議設得低一些。
@@ -27922,9 +27984,6 @@ Game screen: level, hit points, skill points and difficulty, and the level and q
 Game screen: level, money, lives, the charging station and total haul; each player's health and upgrades; the items in the truck and bought in total. Decrypted and encrypted again on save. Checked on a public save
 = 遊戲畫面：等級、金錢、生命數、充電站和總收益；每位玩家的生命值和升級；卡車中的物品以及累計購買的物品。會解密，並在儲存時重新加密。已在公開存檔上檢查
 
-Game screen: level, salt, gold, kills, deaths, sanctuary rests, corruption and the playthrough number. Items and the skill tree are not edited yet. Checked on public saves
-= 遊戲畫面：等級、salt、金幣、擊殺數、死亡次數、聖所休息次數、腐化度和周目數。物品和技能樹暫不支援編輯。已在公開存檔上檢查
-
 Game screen: life and mana, permanent upgrades, inventory, equipment and storage as item grids, with a Max crafting materials button (characters from 1.4.4 on) that fills the ores, bars, gems, woods, monster drops and other materials you already have to 9999, leaving critters, fish and boss summons alone.
 = 遊戲畫面：生命和法力、永久升級、以物品網格顯示的物品欄、裝備和儲物，並帶有「製作材料拉滿」按鈕（1.4.4 及以後的角色），可將你已有的礦石、金屬錠、寶石、木材、怪物掉落物及其他材料補滿至 9999，小動物、魚和 Boss 召喚物不受影響。
 
@@ -29519,9 +29578,6 @@ Close the game first. Life counts quarters: 4 is one cell (the game's most is 15
 
 Close the game first. Money is stored divided by 10; the game's cap is 99,990. Achievements aren't shown.
 = 請先關閉遊戲。金錢按除以 10 儲存；遊戲上限為 99,990。成就不顯示。
-
-Close the game first. Salt and gold are what you carry; items and the skill tree are not edited yet.
-= 請先關閉遊戲。鹽和金幣是你隨身攜帶的；物品和技能樹尚不可編輯。
 
 Close the game first. Skill points are what the skill tree spends. Unlocked abilities are kept as text that changes length, so they are left alone.
 = 請先關閉遊戲。技能點用於技能樹消耗。已解鎖的能力以長度會變化的文字儲存，因此保持不動。
@@ -36509,9 +36565,6 @@ Vows
 Close the game first. Edit offline only: Nioh 2 has online play, and edited values may be flagged. The save is decrypted and encrypted again for you.
 = 請先關閉遊戲。請僅在離線時編輯：Nioh 2 有連線模式，被編輯的數值可能會被標記。存檔會自動解密並重新加密。
 
-Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Every item is listed by name, and the counts of consumables, smithing materials and ammunition can be changed; gear is shown with its level, familiarity and effects. The save is decrypted and encrypted again. Edit offline only. Checked on a public save
-= 遊戲畫面：阿彌陀（Amrita）、金幣、等級、八項屬性，以及每種武器、忍術和陰陽術熟練度的經驗。每件物品都依名稱列出，消耗品、鍛造材料和彈藥的數量可以修改；裝備連同等級、熟練度和效果一起顯示。存檔會解密並重新加密。請僅在離線時編輯。已在公開存檔上檢查
-
 SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and accessories are listed with their level, familiarity and effects, other items by name. Edit offline only, and close the game first.
 = 位於 Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00 的 SAVEDATA.BIN。阿彌陀（Amrita）、金幣、等級、八項屬性，以及每種武器、忍術和陰陽術熟練度的經驗。以及依名稱列出的每件物品：消耗品、鍛造材料和彈藥的數量可修改（1 到 9,999）；武器、防具、魂代和飾品連同等級、熟練度和效果僅列出，其他物品依名稱列出。請僅在離線時編輯，並先關閉遊戲。
 
@@ -36649,15 +36702,6 @@ Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay'
 = Ubisoft Connect 存檔資料夾（420、856 或 969）中帶編號的 .save 檔案。阿傑的金錢，就地修改；完成度依存檔列表中的樣子顯示。
 
 # S.T.A.L.K.E.R.
-
-<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Your money; the carried items are listed by their game names. The save is unpacked and packed again for you. Close the game first.
-= 遊戲 savedgames 資料夾中的 <name>.sav（Shadow of Chernobyl、Clear Sky）或 <name>.scop（Call of Pripyat）。你的金錢；隨身物品按遊戲內名稱列出。存檔會為你解包並重新打包。請先關閉遊戲。
-
-Close the game first. The save is packed again for you; only the money, rank, reputation and ammo (rounds, boxes added or taken out) are changed.
-= 請先關閉遊戲。存檔會自動重新打包；只修改金錢、等級、聲望和彈藥（子彈數、新增或移除彈藥盒）。
-
-Game screen: the money, rank and reputation of the player's character, with name, health and the carried items; the rounds in each ammo box can be changed and boxes added or taken out (other items read only). The save is unpacked and packed again (LZO) and may change size. Checked on public saves of all three games
-= 遊戲畫面：主角的金錢、等級和聲望，以及名字、生命值和隨身物品；每個彈藥盒裡的子彈數可以修改，也可以新增或移除彈藥盒（其他物品唯讀）。存檔會解包並重新打包（LZO），大小可能改變。已用三部遊戲的公開存檔檢查
 
 Health (%)
 = 生命值 (%)
@@ -39762,9 +39806,6 @@ Gear ({0})
 
 a name or an effect
 = 名稱或效果
-
-Gear is shown, not changed: how much familiarity a piece can reach depends on its rarity, and each effect has its own range. An effect's number is the value the save keeps, which isn't always the number the game shows.
-= 裝備僅顯示，不修改：裝備能達到的熟練度取決於稀有度，每種效果也有各自的範圍。效果的數值是存檔保存的值，不一定與遊戲顯示的數字相同。
 
 # src/fmt/totk.rs
 Shields

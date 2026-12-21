@@ -747,6 +747,71 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# src/game_ui: Nioh 2, S.T.A.L.K.E.R., Salt and Sanctuary
+
+Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Items are listed by name. You can change how many consumables, smithing materials and ammunition you have, and the level, familiarity and effects of your gear. Edit offline only
+= Oyun ekranı: amrita, altın, seviye, sekiz nitelik ve her silah, ninjutsu ve onmyo ustalığının deneyimi. Eşyalar adlarıyla listelenir. Tüketilebilir eşyaların, demirci malzemelerinin ve cephanenin sayısını, ekipmanının seviyesini, aşinalığını ve etkilerini değiştirebilirsin. Yalnızca çevrimdışı düzenle
+
+Game screen: level, salt, gold, kills, deaths, sanctuary rests, corruption, the playthrough number, your creed, and your standing and devotion with each creed
+= Oyun ekranı: seviye, tuz, altın, öldürmeler, ölümler, sığınak dinlenmeleri, yozlaşma, oyun turu numarası, inancın ve her inançtaki itibarın ile bağlılığın
+
+Game screen: money, rank and reputation, how many supplies and ammo boxes you carry, the rounds in each box, and the condition of weapons and suits. The save may change size
+= Oyun ekranı: para, rütbe ve itibar, taşıdığın malzeme ve cephane kutusu sayısı, her kutudaki mermiler, silahların ve giysilerin durumu. Kaydın boyutu değişebilir
+
+Close the game first. Salt and gold are what you carry.
+= Önce oyunu kapat. Tuz ve altın üzerinde taşıdıklarındır.
+
+datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Devotion runs from 0 to 7, and -1 means you left that creed.
+= Oyunun savedata klasöründeki datN.slv (karakter başına bir dosya). Tuz ve altın karakterin taşıdıklarıdır. Bağlılık 0 ile 7 arasındadır, -1 o inancı terk ettiğin anlamına gelir.
+
+<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
+= Oyunun savedgames klasöründeki <name>.sav (Shadow of Chernobyl, Clear Sky) ya da <name>.scop (Call of Pripyat). Para, rütbe ve itibar, taşıdığın malzeme ve cephane kutusu sayısı, silahların ve giysilerin yıpranması. Önce oyunu kapat.
+
+Close the game first. New supplies and ammo boxes go into the backpack, and what you wear or have in a slot stays.
+= Önce oyunu kapat. Yeni malzemeler ve cephane kutuları sırt çantasına gider, giydiklerin ve yuvadaki eşyalar yerinde kalır.
+
+How much familiarity a piece can reach depends on its rarity. An effect's number is the value the save keeps, which isn't always the number the game shows. Effects without a number box can't be changed.
+= Bir parçanın ulaşabileceği aşinalık nadirliğine bağlıdır. Bir etkinin sayısı kayıtta tutulan değerdir, oyunun gösterdiği sayıyla her zaman aynı değildir. Sayı kutusu olmayan etkiler değiştirilemez.
+
+Ammo boxes
+= Cephane kutuları
+
+Condition (%)
+= Durum (%)
+
+Rounds
+= Mermiler
+
+Creed
+= İnanç
+
+Creed standing
+= İnanç itibarı
+
+Creed devotion
+= İnanca bağlılık
+
+The Iron Ones
+= The Iron Ones
+
+Devara's Light
+= Devara's Light
+
+The Three
+= The Three
+
+The Stone Roots
+= The Stone Roots
+
+Order of the Betrayer
+= Order of the Betrayer
+
+The House of Splendor
+= The House of Splendor
+
+Keepers of Fire and Sky
+= Keepers of Fire and Sky
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
@@ -12032,9 +12097,6 @@ chest name or item
 
 count
 = adet
-
-datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Items and the skill tree are not edited yet.
-= Oyunun savedata klasöründeki datN.slv (karakter başına bir dosya). Tuz ve altın karakterin taşıdıklarıdır. Eşyalar ve yetenek ağacı henüz düzenlenmiyor.
 
 defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
 = defaultES2File.txt (items.txt mağaza eşyalarını içerir). Para mark cinsindendir. İhtiyaçlar 0 (iyi) ile 100 (bayılma) arasındadır; açlık, susuzluk ve diğerlerini düşük ayarlamak en iyisidir.
@@ -27864,9 +27926,6 @@ Game screen: level, hit points, skill points and difficulty, and the level and q
 Game screen: level, money, lives, the charging station and total haul; each player's health and upgrades; the items in the truck and bought in total. Decrypted and encrypted again on save. Checked on a public save
 = Oyun ekranı: seviye, para, canlar, şarj istasyonu ve toplam ganimet; her oyuncunun sağlığı ve yükseltmeleri; kamyondaki ve toplamda satın alınan eşyalar. Şifresi çözülür ve kaydederken yeniden şifrelenir. Herkese açık bir kayıtta denetlendi
 
-Game screen: level, salt, gold, kills, deaths, sanctuary rests, corruption and the playthrough number. Items and the skill tree are not edited yet. Checked on public saves
-= Oyun ekranı: seviye, tuz, altın, öldürmeler, ölümler, sığınak dinlenmeleri, yozlaşma ve oyun turu numarası. Eşyalar ve yetenek ağacı henüz düzenlenmiyor. Herkese açık kayıtlarda denetlendi
-
 Game screen: life and mana, permanent upgrades, inventory, equipment and storage as item grids, with a Max crafting materials button (characters from 1.4.4 on) that fills the ores, bars, gems, woods, monster drops and other materials you already have to 9999, leaving critters, fish and boss summons alone.
 = Oyun ekranı: can ve mana, kalıcı yükseltmeler, envanter, ekipman ve depo, eşya ızgaraları olarak; zaten sahip olduğunuz cevherleri, külçeleri, mücevherleri, odunları, canavar düşürmelerini ve diğer malzemeleri 9999'a dolduran, küçük yaratıklara, balıklara ve patron çağırmalarına dokunmayan bir Üretim malzemelerini en üste çıkar düğmesiyle (1.4.4 ve sonrası karakterler).
 
@@ -29467,9 +29526,6 @@ Close the game first. Life counts quarters: 4 is one cell (the game's most is 15
 
 Close the game first. Money is stored divided by 10; the game's cap is 99,990. Achievements aren't shown.
 = Önce oyunu kapatın. Para 10'a bölünmüş olarak saklanır; oyunun sınırı 99.990'dır. Başarımlar gösterilmez.
-
-Close the game first. Salt and gold are what you carry; items and the skill tree are not edited yet.
-= Önce oyunu kapatın. Tuz ve altın üzerinizde taşıdıklarınızdır; eşyalar ve yetenek ağacı henüz düzenlenmiyor.
 
 Close the game first. Skill points are what the skill tree spends. Unlocked abilities are kept as text that changes length, so they are left alone.
 = Önce oyunu kapatın. Yetenek puanları yetenek ağacının harcadığı puanlardır. Açılmış yetenekler uzunluğu değişen metin olarak saklanır, bu yüzden dokunulmaz.
@@ -36457,9 +36513,6 @@ Vows
 Close the game first. Edit offline only: Nioh 2 has online play, and edited values may be flagged. The save is decrypted and encrypted again for you.
 = Önce oyunu kapatın. Yalnızca çevrimdışı düzenleyin: Nioh 2'de çevrimiçi oyun vardır ve düzenlenen değerler işaretlenebilir. Kayıt sizin için çözülür ve yeniden şifrelenir.
 
-Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Every item is listed by name, and the counts of consumables, smithing materials and ammunition can be changed; gear is shown with its level, familiarity and effects. The save is decrypted and encrypted again. Edit offline only. Checked on a public save
-= Oyun ekranı: amrita, altın, seviye, sekiz nitelik ve her silah, ninjutsu ve onmyo ustalığının deneyimi. Her eşya adıyla listelenir; tüketilebilir eşyaların, demirci malzemelerinin ve cephanenin sayısı değiştirilebilir; ekipman seviyesi, aşinalığı ve etkileriyle gösterilir. Kayıt çözülür ve yeniden şifrelenir. Yalnızca çevrimdışı düzenleyin. Herkese açık bir kayıtta denendi
-
 SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and accessories are listed with their level, familiarity and effects, other items by name. Edit offline only, and close the game first.
 = Documents\KoeiTecmo\NIOH2\Savedata\<kimlik>\SAVEDATA00 içindeki SAVEDATA.BIN. Amrita, altın, seviye, sekiz nitelik ve her silah, ninjutsu ve onmyo ustalığının deneyimi. Ayrıca her eşya adıyla: sarf malzemeleri, demircilik malzemeleri ve cephanenin sayısı değiştirilebilir (1 ile 9.999 arası); silahlar, zırhlar, ruh çekirdekleri ve aksesuarlar seviyesi, aşinalığı ve etkileriyle, diğer eşyalar adıyla listelenir. Yalnızca çevrimdışı düzenleyin ve önce oyunu kapatın.
 
@@ -36597,15 +36650,6 @@ Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay'
 = Ubisoft Connect kayıt klasöründeki numaralı .save dosyaları (420, 856 veya 969). Ajay'in parası yerinde değiştirilir; tamamlanma oranı kayıt listesindeki gibi gösterilir.
 
 # S.T.A.L.K.E.R.
-
-<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Your money; the carried items are listed by their game names. The save is unpacked and packed again for you. Close the game first.
-= Oyunun savedgames klasöründeki <name>.sav (Shadow of Chernobyl, Clear Sky) ya da <name>.scop (Call of Pripyat). Paran; taşınan eşyalar oyundaki adlarıyla listelenir. Kayıt senin için açılıp yeniden sıkıştırılır. Önce oyunu kapat.
-
-Close the game first. The save is packed again for you; only the money, rank, reputation and ammo (rounds, boxes added or taken out) are changed.
-= Önce oyunu kapat. Kayıt senin için yeniden paketlenir; yalnızca para, rütbe, itibar ve cephane (mermi sayısı, eklenen veya çıkarılan kutular) değiştirilir.
-
-Game screen: the money, rank and reputation of the player's character, with name, health and the carried items; the rounds in each ammo box can be changed and boxes added or taken out (other items read only). The save is unpacked and packed again (LZO) and may change size. Checked on public saves of all three games
-= Oyun ekranı: karakterin parası, rütbesi ve itibarı; adı, sağlığı ve taşıdığı eşyalarla; her cephane kutusundaki mermi sayısı değiştirilebilir, kutular eklenip çıkarılabilir (diğer eşyalar salt okunur). Kayıt açılıp yeniden sıkıştırılır (LZO) ve boyutu değişebilir. Üç oyunun da herkese açık kayıtlarında denetlendi
 
 Health (%)
 = Sağlık (%)
@@ -39710,9 +39754,6 @@ Gear ({0})
 
 a name or an effect
 = bir ad ya da etki
-
-Gear is shown, not changed: how much familiarity a piece can reach depends on its rarity, and each effect has its own range. An effect's number is the value the save keeps, which isn't always the number the game shows.
-= Ekipman gösterilir, değiştirilmez: bir parçanın ulaşabileceği aşinalık nadirliğine bağlıdır ve her etkinin kendi aralığı vardır. Bir etkinin sayısı kayıtta tutulan değerdir, oyunun gösterdiği sayıyla her zaman aynı değildir.
 
 # src/fmt/totk.rs
 Shields
