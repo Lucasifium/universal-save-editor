@@ -5,6 +5,17 @@
 - Stardew Valley: click a backpack slot to add, swap or remove an item by name (version 1.6).
 - Terraria characters: set the finished angler quests and the golf score.
 - Valheim: click a slot to add, swap or remove an item by name. Repair or upgrade all your gear at once, choose the Forsaken power, hair, beard and body, and set skills you haven't used yet.
+- Dark Souls Remastered and Prepare to Die Edition: change your name, New Game+ cycle, covenant, bosses, bonfire kindling and Estus Flask level, and pick a weapon's infusion or an armor's level. Items can now be edited in the Prepare to Die Edition too.
+- Dark Souls II: Scholar of the First Sin: change your name and New Game+ cycle, infuse weapons, level armor, and add gestures and items in the item box. Every item now stops at the game's own limits. Adding the Dagger, Longsword, Knight set and some others now gives you the real item.
+- Dark Souls III: add key items, attune spells, split and level the Estus Flasks, and tick single bonfires and gestures. Item counts stop at the game's own limits, and added weapons and armor are now stored the way the game stores its own.
+- Grand Theft Auto V: new screen for story mode saves on PC, with cash, skills, weapons, businesses, collectibles and the 100% checklist.
+- Grand Theft Auto III, Vice City and San Andreas - The Definitive Edition: new screens for money, statistics and collectibles, plus weapons, side jobs, skills and story progress where the game saves them.
+- Ni no Kuni II: new screen for money, the party and every item by name, with a Max crafting materials button.
+- Jade Empire: new screen for silver, attributes, alignment, health, chi, focus and follower levels.
+- Mount & Blade: With Fire & Sword: new screen for gold, attributes, skills, companions, troops, prisoners and inventory.
+- Torment: Tides of Numenera: new screen for shins, XP, health and stat pools of the whole party, and supplies.
+- Vampyr: new screen for shillings, XP, health, blood, ammunition, serums and crafting materials.
+- Might and Magic VII: new screen for gold, food, classes, attributes, resistances, skills and spells.
 - Persona 5 Royal: add Personas to Joker's empty slots and register any Persona in the compendium. Skill, weapon, gun and accessory names now match the game.
 - Persona 4 Golden: edit the party's levels, stats and skills, Social Link ranks and the compendium, and add new Personas. Setting a level sets its experience too.
 - Persona 3 Reload: edit items, difficulty, Personas and their skills, party stats and the compendium. Episode Aigis saves open too. Ken and Koromaru are no longer swapped.
@@ -27,6 +38,7 @@
 - Nioh 2: change the level, familiarity and effect values of weapons, armour, soul cores and accessories.
 - S.T.A.L.K.E.R.: set how many medkits, food, grenades and ammo boxes you carry, and repair weapons and suits.
 - Salt and Sanctuary: change your creed, and your standing and devotion with each one.
+- Skyrim: raise the perks of all 18 skill trees, without perk points.
 - XCOM 2: move a soldier's weapon or armour to another tier.
 - Tears of the Kingdom: upgrade armour, from 0 to 4.
 - Last Epoch: items from current game versions can be edited.
@@ -43,7 +55,9 @@
 - Backups work for saves with very long file names.
 - Several kinds of damaged file that could close the program are now refused with an error.
 - Screen readers now read the name of more fields, and Preferences and the Save manager start with the keyboard on their first control.
+- Notes on many game screens that still showed in English now follow your language.
 - More names are translated, RimWorld needs show as percentages, and Tears of the Kingdom lists more materials by name.
+- Final Fantasy XII The Zodiac Age: new game screen. Edit gil, levels, stats, jobs, licenses, gambits and gear, and set how many of every item and piece of loot you own.
 
 ## 0.9.15
 
