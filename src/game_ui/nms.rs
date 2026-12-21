@@ -94,7 +94,7 @@ pub fn substance_cap(inv: &Value) -> i64 {
         .flatten()
         .filter(|s| kind(s) == SUBSTANCE)
         .filter_map(|s| s.get("MaxAmount")?.as_i64())
-        .filter(|&m| m > 0)
+        .filter(|m| (1..=i32::MAX as i64).contains(m))
         .max()
         .unwrap_or(SUBSTANCE_CAP)
 }
@@ -109,7 +109,7 @@ fn product_cap(inv: &Value, stack: i64) -> i64 {
         let max = s.get("MaxAmount")?.as_i64()?;
         (max > 0 && max % own == 0).then_some(max / own)
     });
-    stack * times.min().unwrap_or(1)
+    stack.saturating_mul(times.min().unwrap_or(1)).clamp(1, i32::MAX as i64)
 }
 
 /// What can be added to an inventory: `(name, id, whether it is a product, stack limit there)`, A to Z.
@@ -427,6 +427,7 @@ fn inventory(ui: &mut Ui, cx: &mut GameCtx, id: &str, p: &str, items: bool) {
     }
     stacks.sort_by(|a, b| a.0.to_lowercase().cmp(&b.0.to_lowercase()));
     tech.sort_by(|a, b| a.0.to_lowercase().cmp(&b.0.to_lowercase()));
+    let edits = cx.edits.len();
     if !stacks.is_empty() {
         ui.add_space(6.0);
         ui.strong(tr("Items"));
@@ -464,8 +465,24 @@ fn inventory(ui: &mut Ui, cx: &mut GameCtx, id: &str, p: &str, items: bool) {
         });
         ui.weak(tr("The number beside a technology is its charge; the ones without a number hold none."));
     }
+    keep_amounts(cx, edits, &slots, p);
     if stacks.is_empty() && tech.is_empty() {
         ui.weak(tr("This inventory is empty."));
+    }
+}
+
+/// Keeps the amounts typed since edit number `from` between 0 and the slot's own limit (or what
+/// the slot held, when that was more).
+fn keep_amounts(cx: &mut GameCtx, from: usize, slots: &[Value], p: &str) {
+    for i in from..cx.edits.len() {
+        let slot = cx.edits[i].0.strip_prefix(&format!("{p}/Slots/")).and_then(|t| t.strip_suffix("/Amount")?.parse::<usize>().ok());
+        let Some(slot) = slot.and_then(|n| slots.get(n)) else { continue };
+        let num = |k: &str| slot.get(k).and_then(Value::as_i64).unwrap_or(0);
+        let was = cx.baseline.pointer(&cx.edits[i].0).and_then(Value::as_i64).unwrap_or(0);
+        if let Some(n) = cx.edits[i].1.as_i64() {
+            let kept = if n == was { n } else { n.clamp(0, num("MaxAmount").max(num("Amount")).max(0)) };
+            cx.edits[i].1 = Value::from(kept);
+        }
     }
 }
 
@@ -537,6 +554,15 @@ mod tests {
             "ValidSlotIndices": [{"X": 0, "Y": 0}, {"X": 1, "Y": 0}, {"X": 2, "Y": 0}, {"X": 1, "Y": 1}, {"X": 0, "Y": 1}, {"X": 0, "Y": 2}],
             "Width": 3, "Height": 3
         })
+    }
+
+    #[test]
+    fn a_damaged_stack_limit_stays_in_range() {
+        for max in [i64::MAX - 7, i64::MAX, 0, -5] {
+            let slot = |of: &str, id: &str| json!({"Type": {"InventoryType": of}, "Id": id, "Amount": 1, "MaxAmount": max});
+            let inv = json!({"Slots": [slot(PRODUCT, "^CASING"), slot(SUBSTANCE, "^FUEL1")], "ValidSlotIndices": [{"X": 0, "Y": 0}]});
+            assert!(addable(&inv).iter().all(|a| (1..=i32::MAX as i64).contains(&a.3)), "{max}");
+        }
     }
 
     #[test]
