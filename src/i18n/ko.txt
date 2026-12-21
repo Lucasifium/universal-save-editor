@@ -15671,9 +15671,6 @@ Close the emulator first. The save is the decrypted system0.dat.
 Close the emulator first. The save is the decrypted system_data.bin.
 = 먼저 에뮬레이터를 종료하세요. 세이브는 복호화된 system_data.bin입니다.
 
-Close the game first. Item names are not stored in the save, so items show by id; amounts above 99 are not allowed because the game caps stacks there.
-= 먼저 게임을 종료하세요. 아이템 이름은 세이브에 저장되지 않으므로 아이템은 id로 표시됩니다. 게임이 한 묶음을 99개로 제한하므로 99개를 넘는 수량은 허용되지 않습니다.
-
 Close the game or emulator first. Weapons, armour and key items are not edited. Item names show in English.
 = 먼저 게임 또는 에뮬레이터를 종료하세요. 무기, 방어구, 핵심 아이템은 편집하지 않습니다. 아이템 이름은 영어로 표시됩니다.
 

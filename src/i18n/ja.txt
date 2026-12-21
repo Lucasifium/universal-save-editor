@@ -15672,9 +15672,6 @@ Close the emulator first. The save is the decrypted system0.dat.
 Close the emulator first. The save is the decrypted system_data.bin.
 = 先にエミュレーターを閉じてください。セーブは復号済みのsystem_data.binです。
 
-Close the game first. Item names are not stored in the save, so items show by id; amounts above 99 are not allowed because the game caps stacks there.
-= 先にゲームを閉じてください。アイテム名はセーブに保存されていないため、IDで表示されます。ゲームはスタックを99までに制限しているので、99を超える数量は設定できません。
-
 Close the game or emulator first. Weapons, armour and key items are not edited. Item names show in English.
 = 先にゲームまたはエミュレーターを閉じてください。武器、防具、キーアイテムは編集しません。アイテム名は英語で表示されます。
 

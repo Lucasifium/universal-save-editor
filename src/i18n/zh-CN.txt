@@ -15678,9 +15678,6 @@ Close the emulator first. The save is the decrypted system0.dat.
 Close the emulator first. The save is the decrypted system_data.bin.
 = 请先关闭模拟器。存档是已解密的 system_data.bin。
 
-Close the game first. Item names are not stored in the save, so items show by id; amounts above 99 are not allowed because the game caps stacks there.
-= 请先关闭游戏。存档中不保存道具名称，因此道具按 ID 显示；游戏将堆叠上限设为 99,所以不允许超过 99 的数量。
-
 Close the game or emulator first. Weapons, armour and key items are not edited. Item names show in English.
 = 请先关闭游戏或模拟器。不会编辑武器、护甲和关键道具。道具名称以英文显示。
 

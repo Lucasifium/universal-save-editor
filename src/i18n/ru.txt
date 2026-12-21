@@ -15671,9 +15671,6 @@ Close the emulator first. The save is the decrypted system0.dat.
 Close the emulator first. The save is the decrypted system_data.bin.
 = Сначала закройте эмулятор. Сохранение — это расшифрованный system_data.bin.
 
-Close the game first. Item names are not stored in the save, so items show by id; amounts above 99 are not allowed because the game caps stacks there.
-= Сначала закройте игру. Названия предметов не хранятся в сохранении, поэтому предметы показаны по id; количество больше 99 недопустимо, так как игра ограничивает стопки этим значением.
-
 Close the game or emulator first. Weapons, armour and key items are not edited. Item names show in English.
 = Сначала закройте игру или эмулятор. Оружие, броня и ключевые предметы не редактируются. Названия предметов показаны на английском.
 

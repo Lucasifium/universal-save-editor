@@ -15671,9 +15671,6 @@ Close the emulator first. The save is the decrypted system0.dat.
 Close the emulator first. The save is the decrypted system_data.bin.
 = Najpierw zamknij emulator. Zapisem jest odszyfrowany plik system_data.bin.
 
-Close the game first. Item names are not stored in the save, so items show by id; amounts above 99 are not allowed because the game caps stacks there.
-= Najpierw zamknij grę. Nazwy przedmiotów nie są zapisane w zapisie, więc przedmioty są wyświetlane według ID; ilości powyżej 99 są niedozwolone, ponieważ gra ogranicza tam stosy.
-
 Close the game or emulator first. Weapons, armour and key items are not edited. Item names show in English.
 = Najpierw zamknij grę lub emulator. Bronie, pancerze i przedmioty kluczowe nie są edytowane. Nazwy przedmiotów są wyświetlane po angielsku.
 

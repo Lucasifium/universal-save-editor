@@ -15671,9 +15671,6 @@ Close the emulator first. The save is the decrypted system0.dat.
 Close the emulator first. The save is the decrypted system_data.bin.
 = Önce emülatörü kapatın. Kayıt, şifresi çözülmüş system_data.bin dosyasıdır.
 
-Close the game first. Item names are not stored in the save, so items show by id; amounts above 99 are not allowed because the game caps stacks there.
-= Önce oyunu kapatın. Eşya adları kayıtta saklanmaz, bu yüzden eşyalar kimliğiyle gösterilir; oyun yığınları orada sınırladığı için 99'un üzerindeki miktarlara izin verilmez.
-
 Close the game or emulator first. Weapons, armour and key items are not edited. Item names show in English.
 = Önce oyunu veya emülatörü kapatın. Silahlar, zırhlar ve anahtar eşyalar düzenlenmez. Eşya adları İngilizce gösterilir.
 
