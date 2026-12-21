@@ -991,11 +991,7 @@ fn pdx_sav_doc(data: &[u8], original: &[u8], opts: &Options) -> Option<TreeDoc> 
     let h = fmt::pdxbin::SavHeader::read(original)?;
     let game = Game::from_ext(&opts.ext);
     if !h.binary() {
-        let mut doc = fmt::pdx::parse(data).ok()?;
-        if game == Game::Ck3 {
-            doc.kind_name = "Crusader Kings III save".into();
-        }
-        return Some(doc);
+        return fmt::pdx::parse(data).ok();
     }
     let mut lookup = vec![];
     if let Ok(mut zip) = zip::ZipArchive::new(Cursor::new(original)) {
@@ -4280,14 +4276,14 @@ mod tests {
         assert_eq!(doc.view["0x7000"], 2.5);
         assert_eq!(encode(&d.layers, &Content::Tree(doc.clone())).map(|b| decode(&b).content.to_bytes().unwrap()).unwrap(), state);
         doc.set("/0x7000", serde_json::json!(7.25)).unwrap();
-        doc.set("/0x3155/0x001c", serde_json::json!("Adelaide")).unwrap();
+        doc.set("/meta_data/0x001c", serde_json::json!("Adelaide")).unwrap();
         let out = encode(&d.layers, &Content::Tree(doc)).unwrap();
         let h = fmt::pdxbin::SavHeader::read(&out).unwrap();
         assert_eq!(h.meta_len, meta.len() + 5);
         let back = decode_with(&out, &Options { ext: "ck3".into(), ..Options::default() });
         let Content::Tree(doc) = back.content else { panic!("not a tree") };
         assert_eq!(doc.view["0x7000"], 7.25);
-        assert_eq!(doc.view["0x3155"]["0x001c"], "Adelaide");
+        assert_eq!(doc.view["meta_data"]["0x001c"], "Adelaide");
         // The copy after the header line is the start of the new game state.
         let state = doc.to_bytes().unwrap();
         assert_eq!(&out[h.len..h.len + h.meta_len], &state[..h.meta_len]);

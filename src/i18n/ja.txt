@@ -747,6 +747,218 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# src/game_ui/paradox.rs
+
+These are the character's own points. Traits, perks, artifacts and the spouse add to them in the game.
+= キャラクター自身のポイントです。ゲーム内では特性、パーク、アーティファクト、配偶者の分が加わります。
+
+Every 100 stress is one stress level, up to level 3 at 300. A value that is 0 isn't in the save and isn't listed. Health and fertility go on changing with age and traits.
+= ストレスは100ごとに1レベル上がり、300でレベル3になります。0の値はセーブに含まれないため表示されません。健康と生殖力は年齢や特性によって変わり続けます。
+
+Nothing here yet in this save.
+= このセーブにはまだ何もありません。
+
+The totals decide your levels of fame, devotion and dynasty splendor. Dread and court grandeur go up to 100.
+= 合計値で名声、信仰、王朝の威光のレベルが決まります。恐怖と宮廷の壮麗さは100までです。
+
+Every 1,000 points give one perk point in that lifestyle.
+= 1,000ポイントごとに、その生活様式のパークポイントが1つ得られます。
+
+Perks taken: {0}
+= 取得済みのパーク: {0}
+
+This save doesn't name its traits, so they can't be edited.
+= このセーブには特性の名前がないため、編集できません。
+
+A character has three as a rule. Ticking one takes out its opposite.
+= 通常は3つです。チェックを入れると、反対の特性は外れます。
+
+These earn experience or belong to the story, so they are shown and not edited.
+= 経験値を持つ特性や物語に関わる特性のため、表示のみです。
+
+Family
+= 家族
+
+Spouse
+= 配偶者
+
+Concubine
+= 側室
+
+Betrothed
+= 婚約者
+
+Prowess
+= 武勇
+
+Health and stress
+= 健康とストレス
+
+Fertility
+= 生殖力
+
+Realm and dynasty
+= 領国と王朝
+
+Dread
+= 恐怖
+
+Herd
+= 家畜
+
+Merit
+= 功績
+
+Court grandeur
+= 宮廷の壮麗さ
+
+Prestige earned in total
+= 威信の累計
+
+Piety earned in total
+= 敬虔の累計
+
+Influence earned in total
+= 影響力の累計
+
+Renown earned in total
+= 名望の累計
+
+Lifestyle experience
+= 生活様式の経験値
+
+Inborn traits
+= 先天的な特性
+
+Lifestyle traits
+= 生活様式の特性
+
+Coping with stress
+= ストレスへの対処
+
+Illnesses and wounds
+= 病気と負傷
+
+Combat training
+= 戦闘訓練
+
+Looks
+= 容姿
+
+Other traits
+= その他の特性
+
+Government power
+= 政府権力
+
+War exhaustion
+= 厭戦度
+
+Religious influence
+= 宗教的影響力
+
+Purity
+= 純粋さ
+
+Righteousness
+= 正義
+
+Estate satisfaction
+= 身分の満足度
+
+Consort
+= 配偶君主
+
+Ruler and family
+= 統治者と家族
+
+Societal values
+= 社会的価値観
+
+Investment pool
+= 投資プール
+
+Infamy
+= 悪名
+
+Economy
+= 経済
+
+Political influence
+= 政治的影響力
+
+Military experience
+= 軍事経験
+
+Tyranny
+= 暴政
+
+Aggressive expansion
+= 攻撃的拡大
+
+Centralization
+= 中央集権
+
+Martial level
+= 軍事レベル
+
+Martial progress
+= 軍事の進行度
+
+Civic level
+= 市民レベル
+
+Civic progress
+= 市民の進行度
+
+Oratory level
+= 弁論レベル
+
+Oratory progress
+= 弁論の進行度
+
+Religious level
+= 宗教レベル
+
+Religious progress
+= 宗教の進行度
+
+Zeal
+= 熱意
+
+Prominence
+= 著名度
+
+Manpower and sailors count thousands: 0.3 is 300 men. Values the country doesn't have yet aren't in the save.
+= 人的資源と水兵は千人単位です。0.3は300人です。国がまだ持っていない値はセーブに含まれません。
+
+From 0 to 1: 0.5 is 50%.
+= 0から1までで、0.5は50%です。
+
+Abilities run from 0 to 100.
+= 能力は0から100までです。
+
+From −100 (fully the first of the two) to 100 (fully the second).
+= −100（完全に前者）から100（完全に後者）までです。
+
+Credit limit: {0}. A treasury below 0 is debt.
+= 信用限度額: {0}。国庫が0を下回ると負債になります。
+
+Researching: {0}
+= 研究中: {0}
+
+No technology has progress in this save yet.
+= このセーブではまだ進行中の技術がありません。
+
+Innovation already put into each technology.
+= 各技術にすでに投入された革新力です。
+
+Researched technologies: {0}
+= 研究済みの技術: {0}
+
+Manpower counts thousands. Stability runs from 0 to 100.
+= 人的資源は千人単位です。安定度は0から100までです。
+
 # src/game_ui/cult.rs
 
 Unknown ({0})

@@ -747,6 +747,218 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Przeszukaj dyski ponownie
 
+# src/game_ui/paradox.rs
+
+These are the character's own points. Traits, perks, artifacts and the spouse add to them in the game.
+= To własne punkty postaci. W grze dochodzą do nich cechy, atuty, artefakty i małżonek.
+
+Every 100 stress is one stress level, up to level 3 at 300. A value that is 0 isn't in the save and isn't listed. Health and fertility go on changing with age and traits.
+= Każde 100 stresu to jeden poziom stresu, aż do poziomu 3 przy 300. Wartości równej 0 nie ma w zapisie i nie jest wyświetlana. Zdrowie i płodność nadal zmieniają się z wiekiem i cechami.
+
+Nothing here yet in this save.
+= W tym zapisie nic tu jeszcze nie ma.
+
+The totals decide your levels of fame, devotion and dynasty splendor. Dread and court grandeur go up to 100.
+= Sumy decydują o poziomach sławy, oddania i splendoru dynastii. Groza i świetność dworu sięgają 100.
+
+Every 1,000 points give one perk point in that lifestyle.
+= Każde 1000 punktów daje jeden punkt atutu w danym stylu życia.
+
+Perks taken: {0}
+= Wybrane atuty: {0}
+
+This save doesn't name its traits, so they can't be edited.
+= Ten zapis nie podaje nazw cech, więc nie można ich edytować.
+
+A character has three as a rule. Ticking one takes out its opposite.
+= Postać ma ich zwykle trzy. Zaznaczenie jednej usuwa przeciwną.
+
+These earn experience or belong to the story, so they are shown and not edited.
+= Te cechy zdobywają doświadczenie lub należą do fabuły, więc są tylko pokazane.
+
+Family
+= Rodzina
+
+Spouse
+= Małżonek
+
+Concubine
+= Konkubina
+
+Betrothed
+= Narzeczony
+
+Prowess
+= Waleczność
+
+Health and stress
+= Zdrowie i stres
+
+Fertility
+= Płodność
+
+Realm and dynasty
+= Państwo i dynastia
+
+Dread
+= Groza
+
+Herd
+= Stado
+
+Merit
+= Zasługi
+
+Court grandeur
+= Świetność dworu
+
+Prestige earned in total
+= Prestiż zdobyty łącznie
+
+Piety earned in total
+= Pobożność zdobyta łącznie
+
+Influence earned in total
+= Wpływy zdobyte łącznie
+
+Renown earned in total
+= Renoma zdobyta łącznie
+
+Lifestyle experience
+= Doświadczenie stylu życia
+
+Inborn traits
+= Cechy wrodzone
+
+Lifestyle traits
+= Cechy stylu życia
+
+Coping with stress
+= Radzenie sobie ze stresem
+
+Illnesses and wounds
+= Choroby i rany
+
+Combat training
+= Szkolenie bojowe
+
+Looks
+= Wygląd
+
+Other traits
+= Inne cechy
+
+Government power
+= Władza rządu
+
+War exhaustion
+= Wyczerpanie wojną
+
+Religious influence
+= Wpływy religijne
+
+Purity
+= Czystość
+
+Righteousness
+= Prawość
+
+Estate satisfaction
+= Zadowolenie stanów
+
+Consort
+= Współmałżonek
+
+Ruler and family
+= Władca i rodzina
+
+Societal values
+= Wartości społeczne
+
+Investment pool
+= Pula inwestycyjna
+
+Infamy
+= Niesława
+
+Economy
+= Gospodarka
+
+Political influence
+= Wpływy polityczne
+
+Military experience
+= Doświadczenie wojskowe
+
+Tyranny
+= Tyrania
+
+Aggressive expansion
+= Agresywna ekspansja
+
+Centralization
+= Centralizacja
+
+Martial level
+= Poziom wojskowości
+
+Martial progress
+= Postęp wojskowości
+
+Civic level
+= Poziom obywatelski
+
+Civic progress
+= Postęp obywatelski
+
+Oratory level
+= Poziom oratorstwa
+
+Oratory progress
+= Postęp oratorstwa
+
+Religious level
+= Poziom religijny
+
+Religious progress
+= Postęp religijny
+
+Zeal
+= Żarliwość
+
+Prominence
+= Prominencja
+
+Manpower and sailors count thousands: 0.3 is 300 men. Values the country doesn't have yet aren't in the save.
+= Siła ludzka i marynarze są liczeni w tysiącach: 0,3 to 300 ludzi. Wartości, których kraj jeszcze nie ma, nie ma też w zapisie.
+
+From 0 to 1: 0.5 is 50%.
+= Od 0 do 1: 0,5 to 50%.
+
+Abilities run from 0 to 100.
+= Zdolności mieszczą się w zakresie od 0 do 100.
+
+From −100 (fully the first of the two) to 100 (fully the second).
+= Od −100 (całkowicie pierwsza z dwóch) do 100 (całkowicie druga).
+
+Credit limit: {0}. A treasury below 0 is debt.
+= Limit kredytu: {0}. Skarbiec poniżej 0 oznacza dług.
+
+Researching: {0}
+= Badane: {0}
+
+No technology has progress in this save yet.
+= W tym zapisie żadna technologia nie ma jeszcze postępu.
+
+Innovation already put into each technology.
+= Innowacje już włożone w każdą technologię.
+
+Researched technologies: {0}
+= Zbadane technologie: {0}
+
+Manpower counts thousands. Stability runs from 0 to 100.
+= Siła ludzka jest liczona w tysiącach. Stabilność mieści się w zakresie od 0 do 100.
+
 # src/game_ui/cult.rs
 
 Unknown ({0})

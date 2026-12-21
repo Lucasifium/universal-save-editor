@@ -747,6 +747,218 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜尋驅動器
 
+# src/game_ui/paradox.rs
+
+These are the character's own points. Traits, perks, artifacts and the spouse add to them in the game.
+= 這是角色自身的點數。遊戲中還會加上特質、天賦、寶物和配偶的加成。
+
+Every 100 stress is one stress level, up to level 3 at 300. A value that is 0 isn't in the save and isn't listed. Health and fertility go on changing with age and traits.
+= 每 100 點壓力為一級，300 點時達到 3 級。為 0 的數值不在存檔中，因此不會列出。健康和生育力會繼續隨年齡和特質變化。
+
+Nothing here yet in this save.
+= 此存檔中這裡還沒有內容。
+
+The totals decide your levels of fame, devotion and dynasty splendor. Dread and court grandeur go up to 100.
+= 累計值決定你的名望、虔誠和宗族榮光等級。恐怖和宮廷威儀最高為 100。
+
+Every 1,000 points give one perk point in that lifestyle.
+= 每 1,000 點可在該生活方式中獲得一個天賦點。
+
+Perks taken: {0}
+= 已選天賦：{0}
+
+This save doesn't name its traits, so they can't be edited.
+= 此存檔沒有記錄特質名稱，因此無法編輯。
+
+A character has three as a rule. Ticking one takes out its opposite.
+= 角色通常有三個。勾選一個會移除與其相反的特質。
+
+These earn experience or belong to the story, so they are shown and not edited.
+= 這些特質會累積經驗或與劇情有關，因此僅顯示，不可編輯。
+
+Family
+= 家庭
+
+Spouse
+= 配偶
+
+Concubine
+= 妾室
+
+Betrothed
+= 訂婚對象
+
+Prowess
+= 勇武
+
+Health and stress
+= 健康與壓力
+
+Fertility
+= 生育力
+
+Realm and dynasty
+= 領地與宗族
+
+Dread
+= 恐怖
+
+Herd
+= 牧群
+
+Merit
+= 功績
+
+Court grandeur
+= 宮廷威儀
+
+Prestige earned in total
+= 累計威望
+
+Piety earned in total
+= 累計虔誠
+
+Influence earned in total
+= 累計影響力
+
+Renown earned in total
+= 累計聲望
+
+Lifestyle experience
+= 生活方式經驗
+
+Inborn traits
+= 先天特質
+
+Lifestyle traits
+= 生活方式特質
+
+Coping with stress
+= 應對壓力
+
+Illnesses and wounds
+= 疾病與傷勢
+
+Combat training
+= 戰鬥訓練
+
+Looks
+= 外貌
+
+Other traits
+= 其他特質
+
+Government power
+= 政府力量
+
+War exhaustion
+= 厭戰度
+
+Religious influence
+= 宗教影響力
+
+Purity
+= 純潔
+
+Righteousness
+= 正直
+
+Estate satisfaction
+= 階層滿意度
+
+Consort
+= 君主配偶
+
+Ruler and family
+= 統治者與家庭
+
+Societal values
+= 社會價值觀
+
+Investment pool
+= 投資池
+
+Infamy
+= 惡名
+
+Economy
+= 經濟
+
+Political influence
+= 政治影響力
+
+Military experience
+= 軍事經驗
+
+Tyranny
+= 暴政
+
+Aggressive expansion
+= 侵略擴張
+
+Centralization
+= 中央集權
+
+Martial level
+= 軍事等級
+
+Martial progress
+= 軍事進度
+
+Civic level
+= 公民等級
+
+Civic progress
+= 公民進度
+
+Oratory level
+= 演說等級
+
+Oratory progress
+= 演說進度
+
+Religious level
+= 宗教等級
+
+Religious progress
+= 宗教進度
+
+Zeal
+= 熱忱
+
+Prominence
+= 顯赫度
+
+Manpower and sailors count thousands: 0.3 is 300 men. Values the country doesn't have yet aren't in the save.
+= 人力和水手以千計：0.3 即 300 人。國家尚未擁有的數值不在存檔中。
+
+From 0 to 1: 0.5 is 50%.
+= 範圍為 0 到 1：0.5 即 50%。
+
+Abilities run from 0 to 100.
+= 能力範圍為 0 到 100。
+
+From −100 (fully the first of the two) to 100 (fully the second).
+= 從 −100（完全偏向前者）到 100（完全偏向後者）。
+
+Credit limit: {0}. A treasury below 0 is debt.
+= 信用額度：{0}。國庫低於 0 即為負債。
+
+Researching: {0}
+= 正在研究：{0}
+
+No technology has progress in this save yet.
+= 此存檔中還沒有任何科技取得進度。
+
+Innovation already put into each technology.
+= 已投入每項科技的創新力。
+
+Researched technologies: {0}
+= 已研究的科技：{0}
+
+Manpower counts thousands. Stability runs from 0 to 100.
+= 人力以千計。穩定度範圍為 0 到 100。
+
 # src/game_ui/cult.rs
 
 Unknown ({0})

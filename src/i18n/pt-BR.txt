@@ -747,6 +747,218 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Procurar de novo nos discos
 
+# src/game_ui/paradox.rs
+
+These are the character's own points. Traits, perks, artifacts and the spouse add to them in the game.
+= São os pontos próprios do personagem. No jogo, traços, vantagens, artefatos e o cônjuge somam a eles.
+
+Every 100 stress is one stress level, up to level 3 at 300. A value that is 0 isn't in the save and isn't listed. Health and fertility go on changing with age and traits.
+= Cada 100 de estresse é um nível de estresse, até o nível 3 em 300. Um valor 0 não fica no save e não aparece. Saúde e fertilidade continuam mudando com a idade e os traços.
+
+Nothing here yet in this save.
+= Ainda não há nada aqui neste save.
+
+The totals decide your levels of fame, devotion and dynasty splendor. Dread and court grandeur go up to 100.
+= Os totais definem seus níveis de fama, devoção e esplendor da dinastia. Temor e grandeza da corte vão até 100.
+
+Every 1,000 points give one perk point in that lifestyle.
+= Cada 1.000 pontos dão um ponto de vantagem nesse estilo de vida.
+
+Perks taken: {0}
+= Vantagens escolhidas: {0}
+
+This save doesn't name its traits, so they can't be edited.
+= Este save não traz os nomes dos traços, então não dá para editá-los.
+
+A character has three as a rule. Ticking one takes out its opposite.
+= Um personagem costuma ter três. Marcar um remove o oposto.
+
+These earn experience or belong to the story, so they are shown and not edited.
+= Estes ganham experiência ou fazem parte da história, então são mostrados e não editados.
+
+Family
+= Família
+
+Spouse
+= Cônjuge
+
+Concubine
+= Concubina
+
+Betrothed
+= Noivo
+
+Prowess
+= Proeza
+
+Health and stress
+= Saúde e estresse
+
+Fertility
+= Fertilidade
+
+Realm and dynasty
+= Reino e dinastia
+
+Dread
+= Temor
+
+Herd
+= Rebanho
+
+Merit
+= Mérito
+
+Court grandeur
+= Grandeza da corte
+
+Prestige earned in total
+= Prestígio total obtido
+
+Piety earned in total
+= Piedade total obtida
+
+Influence earned in total
+= Influência total obtida
+
+Renown earned in total
+= Renome total obtido
+
+Lifestyle experience
+= Experiência de estilo de vida
+
+Inborn traits
+= Traços congênitos
+
+Lifestyle traits
+= Traços de estilo de vida
+
+Coping with stress
+= Como lida com o estresse
+
+Illnesses and wounds
+= Doenças e ferimentos
+
+Combat training
+= Treinamento de combate
+
+Looks
+= Aparência
+
+Other traits
+= Outros traços
+
+Government power
+= Poder do governo
+
+War exhaustion
+= Exaustão de guerra
+
+Religious influence
+= Influência religiosa
+
+Purity
+= Pureza
+
+Righteousness
+= Retidão
+
+Estate satisfaction
+= Satisfação dos estados
+
+Consort
+= Consorte
+
+Ruler and family
+= Governante e família
+
+Societal values
+= Valores sociais
+
+Investment pool
+= Fundo de investimento
+
+Infamy
+= Infâmia
+
+Economy
+= Economia
+
+Political influence
+= Influência política
+
+Military experience
+= Experiência militar
+
+Tyranny
+= Tirania
+
+Aggressive expansion
+= Expansão agressiva
+
+Centralization
+= Centralização
+
+Martial level
+= Nível marcial
+
+Martial progress
+= Progresso marcial
+
+Civic level
+= Nível cívico
+
+Civic progress
+= Progresso cívico
+
+Oratory level
+= Nível de oratória
+
+Oratory progress
+= Progresso de oratória
+
+Religious level
+= Nível religioso
+
+Religious progress
+= Progresso religioso
+
+Zeal
+= Zelo
+
+Prominence
+= Proeminência
+
+Manpower and sailors count thousands: 0.3 is 300 men. Values the country doesn't have yet aren't in the save.
+= Mão de obra e marinheiros são contados em milhares: 0,3 são 300 homens. Valores que o país ainda não tem não ficam no save.
+
+From 0 to 1: 0.5 is 50%.
+= De 0 a 1: 0,5 é 50%.
+
+Abilities run from 0 to 100.
+= As habilidades vão de 0 a 100.
+
+From −100 (fully the first of the two) to 100 (fully the second).
+= De −100 (totalmente o primeiro dos dois) a 100 (totalmente o segundo).
+
+Credit limit: {0}. A treasury below 0 is debt.
+= Limite de crédito: {0}. Um tesouro abaixo de 0 é dívida.
+
+Researching: {0}
+= Pesquisando: {0}
+
+No technology has progress in this save yet.
+= Nenhuma tecnologia tem progresso neste save ainda.
+
+Innovation already put into each technology.
+= Inovação já investida em cada tecnologia.
+
+Researched technologies: {0}
+= Tecnologias pesquisadas: {0}
+
+Manpower counts thousands. Stability runs from 0 to 100.
+= A mão de obra é contada em milhares. A estabilidade vai de 0 a 100.
+
 # src/game_ui/cult.rs
 
 Unknown ({0})

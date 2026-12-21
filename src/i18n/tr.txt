@@ -747,6 +747,218 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# src/game_ui/paradox.rs
+
+These are the character's own points. Traits, perks, artifacts and the spouse add to them in the game.
+= Bunlar karakterin kendi puanlarıdır. Oyunda özellikler, yetenekler, eserler ve eş bunlara eklenir.
+
+Every 100 stress is one stress level, up to level 3 at 300. A value that is 0 isn't in the save and isn't listed. Health and fertility go on changing with age and traits.
+= Her 100 stres bir stres seviyesidir, 300'de 3. seviyeye kadar. 0 olan değer kayıtta bulunmaz ve listelenmez. Sağlık ve doğurganlık yaş ve özelliklerle değişmeye devam eder.
+
+Nothing here yet in this save.
+= Bu kayıtta burada henüz bir şey yok.
+
+The totals decide your levels of fame, devotion and dynasty splendor. Dread and court grandeur go up to 100.
+= Toplamlar şöhret, adanmışlık ve hanedan ihtişamı seviyelerinizi belirler. Dehşet ve saray ihtişamı 100'e kadar çıkar.
+
+Every 1,000 points give one perk point in that lifestyle.
+= Her 1.000 puan, o yaşam tarzında bir yetenek puanı verir.
+
+Perks taken: {0}
+= Alınan yetenekler: {0}
+
+This save doesn't name its traits, so they can't be edited.
+= Bu kayıtta özelliklerin adları yok, bu yüzden düzenlenemezler.
+
+A character has three as a rule. Ticking one takes out its opposite.
+= Bir karakterde genellikle üç tane olur. Birini işaretlemek zıddını kaldırır.
+
+These earn experience or belong to the story, so they are shown and not edited.
+= Bunlar deneyim kazanır ya da hikâyeye aittir, bu yüzden yalnızca gösterilir.
+
+Family
+= Aile
+
+Spouse
+= Eş
+
+Concubine
+= Cariye
+
+Betrothed
+= Nişanlı
+
+Prowess
+= Yiğitlik
+
+Health and stress
+= Sağlık ve stres
+
+Fertility
+= Doğurganlık
+
+Realm and dynasty
+= Ülke ve hanedan
+
+Dread
+= Dehşet
+
+Herd
+= Sürü
+
+Merit
+= Liyakat
+
+Court grandeur
+= Saray ihtişamı
+
+Prestige earned in total
+= Toplam kazanılan prestij
+
+Piety earned in total
+= Toplam kazanılan dindarlık
+
+Influence earned in total
+= Toplam kazanılan nüfuz
+
+Renown earned in total
+= Toplam kazanılan nam
+
+Lifestyle experience
+= Yaşam tarzı deneyimi
+
+Inborn traits
+= Doğuştan gelen özellikler
+
+Lifestyle traits
+= Yaşam tarzı özellikleri
+
+Coping with stress
+= Stresle baş etme
+
+Illnesses and wounds
+= Hastalıklar ve yaralar
+
+Combat training
+= Savaş eğitimi
+
+Looks
+= Görünüş
+
+Other traits
+= Diğer özellikler
+
+Government power
+= Hükümet gücü
+
+War exhaustion
+= Savaş yorgunluğu
+
+Religious influence
+= Dinî nüfuz
+
+Purity
+= Saflık
+
+Righteousness
+= Doğruluk
+
+Estate satisfaction
+= Zümre memnuniyeti
+
+Consort
+= Kraliyet eşi
+
+Ruler and family
+= Hükümdar ve aile
+
+Societal values
+= Toplumsal değerler
+
+Investment pool
+= Yatırım havuzu
+
+Infamy
+= Kötü şöhret
+
+Economy
+= Ekonomi
+
+Political influence
+= Siyasi nüfuz
+
+Military experience
+= Askerî deneyim
+
+Tyranny
+= Zorbalık
+
+Aggressive expansion
+= Saldırgan genişleme
+
+Centralization
+= Merkezileşme
+
+Martial level
+= Askerî seviye
+
+Martial progress
+= Askerî ilerleme
+
+Civic level
+= Sivil seviye
+
+Civic progress
+= Sivil ilerleme
+
+Oratory level
+= Hitabet seviyesi
+
+Oratory progress
+= Hitabet ilerlemesi
+
+Religious level
+= Dinî seviye
+
+Religious progress
+= Dinî ilerleme
+
+Zeal
+= Gayret
+
+Prominence
+= Tanınmışlık
+
+Manpower and sailors count thousands: 0.3 is 300 men. Values the country doesn't have yet aren't in the save.
+= İnsan gücü ve denizciler bin olarak sayılır: 0,3 300 kişidir. Ülkenin henüz sahip olmadığı değerler kayıtta bulunmaz.
+
+From 0 to 1: 0.5 is 50%.
+= 0 ile 1 arası: 0,5 %50 demektir.
+
+Abilities run from 0 to 100.
+= Yetenekler 0 ile 100 arasındadır.
+
+From −100 (fully the first of the two) to 100 (fully the second).
+= −100 (tamamen ilki) ile 100 (tamamen ikincisi) arası.
+
+Credit limit: {0}. A treasury below 0 is debt.
+= Kredi limiti: {0}. 0'ın altındaki hazine borçtur.
+
+Researching: {0}
+= Araştırılıyor: {0}
+
+No technology has progress in this save yet.
+= Bu kayıtta henüz ilerleme kaydedilmiş teknoloji yok.
+
+Innovation already put into each technology.
+= Her teknolojiye şimdiye kadar harcanan inovasyon.
+
+Researched technologies: {0}
+= Araştırılan teknolojiler: {0}
+
+Manpower counts thousands. Stability runs from 0 to 100.
+= İnsan gücü bin olarak sayılır. İstikrar 0 ile 100 arasındadır.
+
 # src/game_ui/cult.rs
 
 Unknown ({0})

@@ -747,6 +747,218 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# src/game_ui/paradox.rs
+
+These are the character's own points. Traits, perks, artifacts and the spouse add to them in the game.
+= Это собственные очки персонажа. В игре к ним прибавляются черты, навыки, артефакты и супруг.
+
+Every 100 stress is one stress level, up to level 3 at 300. A value that is 0 isn't in the save and isn't listed. Health and fertility go on changing with age and traits.
+= Каждые 100 стресса — один уровень, до 3-го уровня при 300. Значения, равного 0, в сохранении нет, и оно не показано. Здоровье и плодовитость продолжают меняться с возрастом и чертами.
+
+Nothing here yet in this save.
+= В этом сохранении здесь пока ничего нет.
+
+The totals decide your levels of fame, devotion and dynasty splendor. Dread and court grandeur go up to 100.
+= Итоговые значения определяют уровни славы, благочестия и великолепия династии. Страх и величие двора — до 100.
+
+Every 1,000 points give one perk point in that lifestyle.
+= Каждые 1000 очков дают одно очко навыка в этом образе жизни.
+
+Perks taken: {0}
+= Взято навыков: {0}
+
+This save doesn't name its traits, so they can't be edited.
+= В этом сохранении нет названий черт, поэтому изменить их нельзя.
+
+A character has three as a rule. Ticking one takes out its opposite.
+= Обычно у персонажа их три. Отметка одной убирает противоположную.
+
+These earn experience or belong to the story, so they are shown and not edited.
+= Они копят опыт или связаны с сюжетом, поэтому показаны без изменения.
+
+Family
+= Семья
+
+Spouse
+= Супруг(а)
+
+Concubine
+= Наложница
+
+Betrothed
+= Обручён
+
+Prowess
+= Доблесть
+
+Health and stress
+= Здоровье и стресс
+
+Fertility
+= Плодовитость
+
+Realm and dynasty
+= Держава и династия
+
+Dread
+= Страх
+
+Herd
+= Стадо
+
+Merit
+= Заслуги
+
+Court grandeur
+= Величие двора
+
+Prestige earned in total
+= Всего получено престижа
+
+Piety earned in total
+= Всего получено набожности
+
+Influence earned in total
+= Всего получено влияния
+
+Renown earned in total
+= Всего получено известности
+
+Lifestyle experience
+= Опыт образа жизни
+
+Inborn traits
+= Врождённые черты
+
+Lifestyle traits
+= Черты образа жизни
+
+Coping with stress
+= Борьба со стрессом
+
+Illnesses and wounds
+= Болезни и раны
+
+Combat training
+= Боевая подготовка
+
+Looks
+= Внешность
+
+Other traits
+= Другие черты
+
+Government power
+= Власть правительства
+
+War exhaustion
+= Военная усталость
+
+Religious influence
+= Религиозное влияние
+
+Purity
+= Чистота
+
+Righteousness
+= Праведность
+
+Estate satisfaction
+= Довольство сословий
+
+Consort
+= Консорт
+
+Ruler and family
+= Правитель и семья
+
+Societal values
+= Общественные ценности
+
+Investment pool
+= Инвестиционный фонд
+
+Infamy
+= Дурная слава
+
+Economy
+= Экономика
+
+Political influence
+= Политическое влияние
+
+Military experience
+= Военный опыт
+
+Tyranny
+= Тирания
+
+Aggressive expansion
+= Агрессивная экспансия
+
+Centralization
+= Централизация
+
+Martial level
+= Уровень военного дела
+
+Martial progress
+= Прогресс военного дела
+
+Civic level
+= Уровень гражданского дела
+
+Civic progress
+= Прогресс гражданского дела
+
+Oratory level
+= Уровень ораторского дела
+
+Oratory progress
+= Прогресс ораторского дела
+
+Religious level
+= Уровень религии
+
+Religious progress
+= Прогресс религии
+
+Zeal
+= Рвение
+
+Prominence
+= Известность
+
+Manpower and sailors count thousands: 0.3 is 300 men. Values the country doesn't have yet aren't in the save.
+= Людские ресурсы и моряки считаются тысячами: 0,3 — это 300 человек. Значений, которых у страны ещё нет, нет и в сохранении.
+
+From 0 to 1: 0.5 is 50%.
+= От 0 до 1: 0,5 — это 50 %.
+
+Abilities run from 0 to 100.
+= Способности — от 0 до 100.
+
+From −100 (fully the first of the two) to 100 (fully the second).
+= От −100 (полностью первое из двух) до 100 (полностью второе).
+
+Credit limit: {0}. A treasury below 0 is debt.
+= Кредитный лимит: {0}. Казна ниже 0 — это долг.
+
+Researching: {0}
+= Исследуется: {0}
+
+No technology has progress in this save yet.
+= В этом сохранении пока нет прогресса ни по одной технологии.
+
+Innovation already put into each technology.
+= Инновации, уже вложенные в каждую технологию.
+
+Researched technologies: {0}
+= Исследовано технологий: {0}
+
+Manpower counts thousands. Stability runs from 0 to 100.
+= Людские ресурсы считаются тысячами. Стабильность — от 0 до 100.
+
 # src/game_ui/cult.rs
 
 Unknown ({0})

@@ -1535,6 +1535,18 @@ pub fn paradox(ui: &mut Ui, cx: &mut GameCtx, kind: &str) {
     if kind.starts_with("Crusader Kings II ") {
         return super::screens2::ck2(ui, cx);
     }
+    if kind.starts_with("Crusader Kings III ") {
+        return super::paradox::ck3(ui, cx);
+    }
+    if kind.starts_with("Europa Universalis V ") {
+        return super::paradox::eu5(ui, cx);
+    }
+    if kind.starts_with("Victoria 3 ") {
+        return super::paradox::vic3(ui, cx);
+    }
+    if kind.starts_with("Imperator") {
+        return super::paradox::imperator(ui, cx);
+    }
     hero(ui, accent, kind, &date, |_| {});
     panel(ui, "Save", |ui| {
         object_columns(ui, cx, "pdx_top", "", words);

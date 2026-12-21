@@ -33,6 +33,7 @@ mod nwn;
 mod lego;
 mod octopath;
 mod palworld;
+mod paradox;
 mod oni_map;
 mod pathfinder;
 mod planet_crafter;
@@ -502,7 +503,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         "RimWorld save" => Game::RimWorld,
         "Oxygen Not Included save" => Game::OxygenNotIncluded,
         _ if has("/gameMode") && has("/changeSet") && has("/session") => Game::Subnautica,
-        "Stellaris save" | "Hearts of Iron IV save" | "Europa Universalis IV save" | "Europa Universalis III save" | "Crusader Kings II save" | "Crusader Kings III save" | "Paradox save" => Game::Paradox,
+        "Stellaris save" | "Hearts of Iron IV save" | "Europa Universalis IV save" | "Europa Universalis III save" | "Crusader Kings II save" | "Crusader Kings III save" | "Europa Universalis V save" | "Victoria 3 save" | "Imperator: Rome save" | "Paradox save" => Game::Paradox,
         k if k.ends_with(" save (binary)") && crate::fmt::pdxbin::is_kind(k) => Game::Paradox,
         "JSON" if crate::fmt::last_epoch::is_character(root) => Game::LastEpoch,
         _ => return simple::detect(kind, root).map(Game::Simple),

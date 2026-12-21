@@ -34,9 +34,9 @@ struct Token {
     end: usize,
 }
 
-fn tokenize(d: &[u8]) -> Vec<Token> {
-    let mut out = Vec::with_capacity(d.len() / 6);
-    let mut i = 0;
+/// The next token at or after `*i`, which moves past it.
+fn next_token(d: &[u8], at: &mut usize) -> Option<Token> {
+    let mut i = *at;
     while i < d.len() {
         let c = d[i];
         match c {
@@ -47,12 +47,12 @@ fn tokenize(d: &[u8]) -> Vec<Token> {
                 }
             }
             b'{' => {
-                out.push(Token { kind: Tok::Open, start: i, end: i + 1 });
-                i += 1;
+                *at = i + 1;
+                return Some(Token { kind: Tok::Open, start: i, end: i + 1 });
             }
             b'}' => {
-                out.push(Token { kind: Tok::Close, start: i, end: i + 1 });
-                i += 1;
+                *at = i + 1;
+                return Some(Token { kind: Tok::Close, start: i, end: i + 1 });
             }
             b'=' | b'<' | b'>' | b'!' | b'?' => {
                 let s = i;
@@ -60,7 +60,8 @@ fn tokenize(d: &[u8]) -> Vec<Token> {
                 if i < d.len() && d[i] == b'=' {
                     i += 1;
                 }
-                out.push(Token { kind: Tok::Op, start: s, end: i });
+                *at = i;
+                return Some(Token { kind: Tok::Op, start: s, end: i });
             }
             b'"' => {
                 let s = i;
@@ -72,18 +73,21 @@ fn tokenize(d: &[u8]) -> Vec<Token> {
                     i += 1;
                 }
                 i = (i + 1).min(d.len());
-                out.push(Token { kind: Tok::Quoted, start: s, end: i });
+                *at = i;
+                return Some(Token { kind: Tok::Quoted, start: s, end: i });
             }
             _ => {
                 let s = i;
                 while i < d.len() && !matches!(d[i], b' ' | b'\t' | b'\r' | b'\n' | b'{' | b'}' | b'=' | b'"' | b'<' | b'>' | b'#' | b';') {
                     i += 1;
                 }
-                out.push(Token { kind: Tok::Word, start: s, end: i });
+                *at = i;
+                return Some(Token { kind: Tok::Word, start: s, end: i });
             }
         }
     }
-    out
+    *at = i;
+    None
 }
 
 /// One editable scalar: where its text is and how to write it.
@@ -105,6 +109,9 @@ enum Kind {
     Deposits(u32),
     /// New Stellaris star systems, as `bodies::NewSystem`s.
     Systems,
+    /// A Crusader Kings III character's traits by name (index into `Traits::had`), written
+    /// over the numbers in its `traits` list.
+    Traits(usize),
 }
 
 #[derive(Clone, Copy, Debug)]
@@ -116,7 +123,12 @@ struct Leaf {
 
 struct Builder<'a> {
     d: &'a [u8],
+    /// The tokens read so far, from number `base` on. Files the Stellaris pages don't rewrite
+    /// keep only the last few: a Crusader Kings III save has a hundred million of them.
     toks: Vec<Token>,
+    base: usize,
+    lex_at: usize,
+    keep: bool,
     pos: usize,
     utf8: bool,
     leaves: Vec<Leaf>,
@@ -156,6 +168,12 @@ fn decode(b: &[u8], utf8: bool) -> String {
     } else {
         b.iter().map(|&c| super::bethesda_cp1252(c)).collect()
     }
+}
+
+/// Whether `ptr` is `focus`, inside it, or on the way to it.
+pub(super) fn on_path(focus: &str, ptr: &str) -> bool {
+    let (long, short) = if focus.len() > ptr.len() { (focus, ptr) } else { (ptr, focus) };
+    long.starts_with(short) && (long.len() == short.len() || long.as_bytes()[short.len()] == b'/')
 }
 
 /// Gives `ptr` to the leaf that is added next, number `leaf`.
@@ -201,8 +219,16 @@ impl Builder<'_> {
         v
     }
 
-    fn peek(&self, k: usize) -> Option<Token> {
-        self.toks.get(self.pos + k).copied()
+    fn peek(&mut self, k: usize) -> Option<Token> {
+        if !self.keep && self.pos - self.base > 4096 {
+            self.toks.drain(..self.pos - self.base);
+            self.base = self.pos;
+        }
+        while self.base + self.toks.len() <= self.pos + k {
+            let t = next_token(self.d, &mut self.lex_at)?;
+            self.toks.push(t);
+        }
+        Some(self.toks[self.pos + k - self.base])
     }
 
     /// Skips a block whose `{` was just taken; returns how many values it held.
@@ -285,7 +311,7 @@ impl Builder<'_> {
     }
 
     fn focused(&self, ptr: &str) -> bool {
-        self.focus.iter().any(|f| ptr == f || ptr.starts_with(&format!("{f}/")) || f.starts_with(&format!("{ptr}/")))
+        self.focus.iter().any(|f| on_path(f, ptr))
     }
 
     /// The items of a block (its `{` already taken), up to the closing `}` (or the end of
@@ -460,6 +486,56 @@ struct PdxBackend {
     meta: Option<(usize, usize)>,
     lanes: Arc<Lanes>,
     bodies: Arc<bodies::Bodies>,
+    traits: Arc<Traits>,
+}
+
+/// Crusader Kings III: trait names by number, and what each character shown holds.
+#[derive(Debug, Default)]
+pub(super) struct Traits {
+    names: Vec<String>,
+    tracked: std::collections::HashSet<String>,
+    had: Vec<Vec<String>>,
+}
+
+impl Traits {
+    /// Adds the `trait_names` value of each character to the tree, replacing its numbers as
+    /// what is edited. Calls `leaf` with the value's path, its place and its number here.
+    pub(super) fn add(found: super::pdx_player::Found, nav: &dyn super::pdx_player::Nav, view: &mut Value, editable: &mut PtrMap, mut leaf: impl FnMut(&mut PtrMap, &str, (usize, usize), usize)) -> Traits {
+        let mut out = Traits { names: found.trait_names, tracked: found.tracked, had: vec![] };
+        if out.names.is_empty() {
+            return out;
+        }
+        if let (false, Some(top)) = (out.tracked.is_empty(), view.as_object_mut()) {
+            top.insert("traits_locked".into(), Value::from(out.tracked.iter().map(String::as_str).collect::<Vec<_>>().join(" ")));
+        }
+        for (ptr, v) in found.traits {
+            let items = nav.list(v);
+            let had: Vec<String> = items.iter().filter_map(|i| nav.id(*i)).filter_map(|i| out.names.get(i as usize).cloned()).collect();
+            let (Some(first), Some(last), true) = (items.first(), items.last(), had.len() == items.len()) else { continue };
+            // One value for the whole list, so a name given twice couldn't be told apart.
+            if had.iter().collect::<std::collections::HashSet<_>>().len() != had.len() {
+                continue;
+            }
+            let Some(obj) = view.pointer_mut(&ptr).and_then(Value::as_object_mut) else { continue };
+            obj.insert("trait_names".into(), Value::from(had.join(" ")));
+            for i in 0..had.len() {
+                editable.remove(&format!("{ptr}/traits/{i}"));
+            }
+            leaf(editable, &format!("{ptr}/trait_names"), (first.start, last.end), out.had.len());
+            out.had.push(had);
+        }
+        out
+    }
+
+    /// The trait numbers to write for a new `trait_names` value.
+    pub(super) fn numbers(&self, i: usize, v: &Value) -> Result<Vec<usize>, String> {
+        let want: Vec<&str> = v.as_str().ok_or("expected trait names separated by spaces")?.split_whitespace().collect();
+        if want.is_empty() {
+            return Err("a character needs at least one trait".into());
+        }
+        let list = super::ck3_traits::change(&self.had[i], &want, &self.names, &self.tracked)?;
+        list.iter().map(|t| self.names.iter().position(|n| n == t).ok_or_else(|| format!("there is no trait {t}"))).collect()
+    }
 }
 
 /// Every Stellaris system's hyperlanes, for rewriting them.
@@ -694,6 +770,7 @@ impl PdxBackend {
                 self.bodies.new_systems(v, self.utf8)?;
                 return Ok(vec![]);
             }
+            Kind::Traits(i) => self.traits.numbers(i, v)?.iter().map(usize::to_string).collect::<Vec<_>>().join(" "),
             Kind::Name => bodies::literal_name(&self.data, self.utf8, leaf.start, v.as_str().ok_or("expected a name")?)?,
             Kind::Word => {
                 let s = match v {
@@ -788,7 +865,7 @@ impl Backend for PdxBackend {
     /// Hyperlanes rewrite whole blocks (at both ends of a lane), so the file reads back with
     /// more changed than the one value edited.
     fn reshapes(&self, leaf: usize) -> bool {
-        matches!(self.leaves[leaf].kind, Kind::Lanes(_) | Kind::Bodies(_) | Kind::Name | Kind::Deposits(_) | Kind::Systems) || self.bodies.models.contains_key(&leaf)
+        matches!(self.leaves[leaf].kind, Kind::Lanes(_) | Kind::Bodies(_) | Kind::Name | Kind::Deposits(_) | Kind::Systems | Kind::Traits(_)) || self.bodies.models.contains_key(&leaf)
     }
 
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -857,16 +934,32 @@ const STELLARIS_FIELDS: &[&str] = &[
     "/last_created_system",
 ];
 
+/// Crusader Kings III skills stay between 0 and 100.
+pub(super) fn limit_skills(doc: &mut TreeDoc) {
+    let skills: Vec<String> = doc.editable.iter().map(|(p, _)| p).filter(|p| p.starts_with("/living/") && p.contains("/skill/") && p.matches('/').count() == 4).collect();
+    doc.limit(&skills, 0, 100);
+}
+
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let (name, skip) = magic(d).unwrap_or((if is_eu3(d) { "Europa Universalis III save" } else { "Paradox save" }, 0));
     let utf8 = std::str::from_utf8(d).is_ok();
-    let toks = tokenize(&d[skip..]).into_iter().map(|t| Token { start: t.start + skip, end: t.end + skip, ..t }).collect();
-    let fields = if magic(d).is_none() && !is_eu3(d) { STELLARIS_FIELDS } else { &[] };
-    let mut b = Builder { d, toks, pos: 0, utf8, leaves: vec![], editable: PtrMap::new(), focus: focus_paths(d, utf8), budget: SECTION_BUDGET, leaf_ptrs: vec![], fields, lane_blocks: HashMap::new(), star_classes: HashMap::new(), marks: HashMap::new(), odd: HashMap::new() };
+    // Stellaris starts with its version; the newer games (and their unzipped text) with metadata.
+    let stellaris = magic(d).is_none() && d.starts_with(b"version=");
+    let fields = if stellaris { STELLARIS_FIELDS } else { &[] };
+    let mut focus = focus_paths(d, utf8);
+    let nav = super::pdx_player::TextNav { d, from: skip };
+    let found = if name == "Paradox save" && !stellaris { super::pdx_player::find(&nav) } else { Default::default() };
+    focus.extend(found.focus.iter().cloned());
+    let title = found.title;
+    let mut b = Builder { d, toks: vec![], base: 0, lex_at: skip, keep: stellaris, pos: 0, utf8, leaves: vec![], editable: PtrMap::new(), focus, budget: SECTION_BUDGET, leaf_ptrs: vec![], fields, lane_blocks: HashMap::new(), star_classes: HashMap::new(), marks: HashMap::new(), odd: HashMap::new() };
     let mut view = b.block("", true);
     let lanes = lane_leaves(&mut b, &mut view);
     let bodies = bodies::body_leaves(&mut b, &mut view);
     bodies::name_leaves(&mut b, &mut view);
+    let traits = Traits::add(found, &nav, &mut view, &mut b.editable, |editable, ptr, (start, end), i| {
+        add_leaf(editable, &mut b.leaf_ptrs, ptr, b.leaves.len());
+        b.leaves.push(Leaf { start, end, kind: Kind::Traits(i) });
+    });
     if view.as_object().is_none_or(|m| m.len() < 2) {
         return Err("not a Paradox save".into());
     }
@@ -875,14 +968,23 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     } else if view.pointer("/species_db").is_some() || view.pointer("/galaxy").is_some() || view.pointer("/required_dlcs").is_some() && view.pointer("/version").and_then(Value::as_str).is_some_and(|v| !v.contains('.')) {
         "Stellaris save"
     } else {
-        name
+        match title {
+            Some(super::pdx_player::Title::Ck3) => "Crusader Kings III save",
+            Some(super::pdx_player::Title::Eu5) => "Europa Universalis V save",
+            Some(super::pdx_player::Title::Vic3) => "Victoria 3 save",
+            Some(super::pdx_player::Title::Imperator) => "Imperator: Rome save",
+            None => name,
+        }
     };
     let meta = super::pdxbin::SavHeader::read(d).filter(|h| h.kind == 0 && h.meta_len > 0).map(|h| (15, h.len + h.meta_len));
-    let backend = PdxBackend { data: Arc::new(d.to_vec()), utf8, leaves: b.leaves, meta, lanes: Arc::new(lanes), bodies: Arc::new(bodies) };
+    let backend = PdxBackend { data: Arc::new(d.to_vec()), utf8, leaves: b.leaves, meta, lanes: Arc::new(lanes), bodies: Arc::new(bodies), traits: Arc::new(traits) };
     let mut doc = TreeDoc::new(view, b.editable, kind, Box::new(backend)).with_note(
         crate::i18n::tx("Big sections show their first few thousand values; your own country is shown in full. \
          The game may stop awarding achievements for an edited ironman campaign."),
     );
+    if kind == "Crusader Kings III save" {
+        limit_skills(&mut doc);
+    }
     if kind == "Stellaris save" {
         // Leaders go from level 1 to 10.
         let levels: Vec<String> = doc.editable.iter().map(|(p, _)| p).filter(|p| p.starts_with("/leaders/") && p.ends_with("/level") && p.matches('/').count() == 3).collect();

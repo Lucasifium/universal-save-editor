@@ -747,6 +747,218 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Buscar de nuevo en las unidades
 
+# src/game_ui/paradox.rs
+
+These are the character's own points. Traits, perks, artifacts and the spouse add to them in the game.
+= Son los puntos propios del personaje. En el juego se suman los de rasgos, ventajas, artefactos y cónyuge.
+
+Every 100 stress is one stress level, up to level 3 at 300. A value that is 0 isn't in the save and isn't listed. Health and fertility go on changing with age and traits.
+= Cada 100 de estrés es un nivel de estrés, hasta el nivel 3 con 300. Un valor de 0 no está en la partida y no aparece. La salud y la fertilidad siguen cambiando con la edad y los rasgos.
+
+Nothing here yet in this save.
+= Aún no hay nada aquí en esta partida.
+
+The totals decide your levels of fame, devotion and dynasty splendor. Dread and court grandeur go up to 100.
+= Los totales deciden tus niveles de fama, devoción y esplendor dinástico. El temor y la grandeza de la corte llegan a 100.
+
+Every 1,000 points give one perk point in that lifestyle.
+= Cada 1000 puntos dan un punto de ventaja en ese estilo de vida.
+
+Perks taken: {0}
+= Ventajas elegidas: {0}
+
+This save doesn't name its traits, so they can't be edited.
+= Esta partida no nombra sus rasgos, así que no se pueden editar.
+
+A character has three as a rule. Ticking one takes out its opposite.
+= Un personaje suele tener tres. Al marcar uno se quita su opuesto.
+
+These earn experience or belong to the story, so they are shown and not edited.
+= Estos ganan experiencia o pertenecen a la historia, así que se muestran pero no se editan.
+
+Family
+= Familia
+
+Spouse
+= Cónyuge
+
+Concubine
+= Concubina
+
+Betrothed
+= Prometido
+
+Prowess
+= Destreza
+
+Health and stress
+= Salud y estrés
+
+Fertility
+= Fertilidad
+
+Realm and dynasty
+= Reino y dinastía
+
+Dread
+= Temor
+
+Herd
+= Rebaño
+
+Merit
+= Mérito
+
+Court grandeur
+= Grandeza de la corte
+
+Prestige earned in total
+= Prestigio total obtenido
+
+Piety earned in total
+= Piedad total obtenida
+
+Influence earned in total
+= Influencia total obtenida
+
+Renown earned in total
+= Renombre total obtenido
+
+Lifestyle experience
+= Experiencia de estilo de vida
+
+Inborn traits
+= Rasgos congénitos
+
+Lifestyle traits
+= Rasgos de estilo de vida
+
+Coping with stress
+= Cómo afronta el estrés
+
+Illnesses and wounds
+= Enfermedades y heridas
+
+Combat training
+= Entrenamiento de combate
+
+Looks
+= Apariencia
+
+Other traits
+= Otros rasgos
+
+Government power
+= Poder del gobierno
+
+War exhaustion
+= Agotamiento bélico
+
+Religious influence
+= Influencia religiosa
+
+Purity
+= Pureza
+
+Righteousness
+= Rectitud
+
+Estate satisfaction
+= Satisfacción de los estamentos
+
+Consort
+= Consorte
+
+Ruler and family
+= Gobernante y familia
+
+Societal values
+= Valores sociales
+
+Investment pool
+= Fondo de inversión
+
+Infamy
+= Infamia
+
+Economy
+= Economía
+
+Political influence
+= Influencia política
+
+Military experience
+= Experiencia militar
+
+Tyranny
+= Tiranía
+
+Aggressive expansion
+= Expansión agresiva
+
+Centralization
+= Centralización
+
+Martial level
+= Nivel marcial
+
+Martial progress
+= Progreso marcial
+
+Civic level
+= Nivel cívico
+
+Civic progress
+= Progreso cívico
+
+Oratory level
+= Nivel de oratoria
+
+Oratory progress
+= Progreso de oratoria
+
+Religious level
+= Nivel religioso
+
+Religious progress
+= Progreso religioso
+
+Zeal
+= Celo
+
+Prominence
+= Prominencia
+
+Manpower and sailors count thousands: 0.3 is 300 men. Values the country doesn't have yet aren't in the save.
+= Los efectivos y marineros se cuentan en miles: 0,3 son 300 hombres. Los valores que el país aún no tiene no están en la partida.
+
+From 0 to 1: 0.5 is 50%.
+= De 0 a 1: 0,5 es el 50 %.
+
+Abilities run from 0 to 100.
+= Las habilidades van de 0 a 100.
+
+From −100 (fully the first of the two) to 100 (fully the second).
+= De −100 (del todo el primero de los dos) a 100 (del todo el segundo).
+
+Credit limit: {0}. A treasury below 0 is debt.
+= Límite de crédito: {0}. Un tesoro por debajo de 0 es deuda.
+
+Researching: {0}
+= Investigando: {0}
+
+No technology has progress in this save yet.
+= Ninguna tecnología tiene progreso aún en esta partida.
+
+Innovation already put into each technology.
+= Innovación ya invertida en cada tecnología.
+
+Researched technologies: {0}
+= Tecnologías investigadas: {0}
+
+Manpower counts thousands. Stability runs from 0 to 100.
+= Los efectivos se cuentan en miles. La estabilidad va de 0 a 100.
+
 # src/game_ui/cult.rs
 
 Unknown ({0})

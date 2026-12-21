@@ -747,6 +747,218 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# src/game_ui/paradox.rs
+
+These are the character's own points. Traits, perks, artifacts and the spouse add to them in the game.
+= 캐릭터 자신의 점수입니다. 게임에서는 특성, 특전, 유물, 배우자의 점수가 더해집니다.
+
+Every 100 stress is one stress level, up to level 3 at 300. A value that is 0 isn't in the save and isn't listed. Health and fertility go on changing with age and traits.
+= 스트레스는 100마다 한 단계이며 300에서 3단계입니다. 0인 값은 저장 파일에 없어 표시되지 않습니다. 건강과 생식력은 나이와 특성에 따라 계속 변합니다.
+
+Nothing here yet in this save.
+= 이 저장 파일에는 아직 아무것도 없습니다.
+
+The totals decide your levels of fame, devotion and dynasty splendor. Dread and court grandeur go up to 100.
+= 누적 값이 명성, 신앙심, 가문의 위광 단계를 정합니다. 공포와 궁정의 위엄은 100까지입니다.
+
+Every 1,000 points give one perk point in that lifestyle.
+= 1,000점마다 그 생활 방식의 특전 점수를 하나 얻습니다.
+
+Perks taken: {0}
+= 획득한 특전: {0}
+
+This save doesn't name its traits, so they can't be edited.
+= 이 저장 파일에는 특성 이름이 없어 편집할 수 없습니다.
+
+A character has three as a rule. Ticking one takes out its opposite.
+= 보통 세 개입니다. 하나를 선택하면 반대 특성이 빠집니다.
+
+These earn experience or belong to the story, so they are shown and not edited.
+= 경험치를 얻거나 이야기에 속한 특성이라 표시만 합니다.
+
+Family
+= 가족
+
+Spouse
+= 배우자
+
+Concubine
+= 첩
+
+Betrothed
+= 약혼자
+
+Prowess
+= 무용
+
+Health and stress
+= 건강과 스트레스
+
+Fertility
+= 생식력
+
+Realm and dynasty
+= 영토와 가문
+
+Dread
+= 공포
+
+Herd
+= 가축
+
+Merit
+= 공적
+
+Court grandeur
+= 궁정의 위엄
+
+Prestige earned in total
+= 누적 위신
+
+Piety earned in total
+= 누적 신앙
+
+Influence earned in total
+= 누적 영향력
+
+Renown earned in total
+= 누적 명망
+
+Lifestyle experience
+= 생활 방식 경험치
+
+Inborn traits
+= 타고난 특성
+
+Lifestyle traits
+= 생활 방식 특성
+
+Coping with stress
+= 스트레스 대처
+
+Illnesses and wounds
+= 질병과 부상
+
+Combat training
+= 전투 훈련
+
+Looks
+= 외모
+
+Other traits
+= 기타 특성
+
+Government power
+= 정부 권력
+
+War exhaustion
+= 전쟁 피로도
+
+Religious influence
+= 종교 영향력
+
+Purity
+= 순수
+
+Righteousness
+= 정의
+
+Estate satisfaction
+= 계층 만족도
+
+Consort
+= 국서
+
+Ruler and family
+= 통치자와 가족
+
+Societal values
+= 사회 가치관
+
+Investment pool
+= 투자 풀
+
+Infamy
+= 악명
+
+Economy
+= 경제
+
+Political influence
+= 정치적 영향력
+
+Military experience
+= 군사 경험
+
+Tyranny
+= 폭정
+
+Aggressive expansion
+= 공격적 확장
+
+Centralization
+= 중앙집권화
+
+Martial level
+= 군사 단계
+
+Martial progress
+= 군사 진행도
+
+Civic level
+= 시민 단계
+
+Civic progress
+= 시민 진행도
+
+Oratory level
+= 웅변 단계
+
+Oratory progress
+= 웅변 진행도
+
+Religious level
+= 종교 단계
+
+Religious progress
+= 종교 진행도
+
+Zeal
+= 열성
+
+Prominence
+= 저명도
+
+Manpower and sailors count thousands: 0.3 is 300 men. Values the country doesn't have yet aren't in the save.
+= 인력과 선원은 천 단위입니다. 0.3은 300명입니다. 국가에 아직 없는 값은 저장 파일에 없습니다.
+
+From 0 to 1: 0.5 is 50%.
+= 0에서 1까지이며 0.5는 50%입니다.
+
+Abilities run from 0 to 100.
+= 능력은 0에서 100까지입니다.
+
+From −100 (fully the first of the two) to 100 (fully the second).
+= −100(완전히 앞쪽)에서 100(완전히 뒤쪽)까지입니다.
+
+Credit limit: {0}. A treasury below 0 is debt.
+= 신용 한도: {0}. 국고가 0보다 작으면 빚입니다.
+
+Researching: {0}
+= 연구 중: {0}
+
+No technology has progress in this save yet.
+= 이 저장 파일에는 아직 진행된 기술이 없습니다.
+
+Innovation already put into each technology.
+= 각 기술에 이미 투입된 혁신입니다.
+
+Researched technologies: {0}
+= 연구한 기술: {0}
+
+Manpower counts thousands. Stability runs from 0 to 100.
+= 인력은 천 단위입니다. 안정도는 0에서 100까지입니다.
+
 # src/game_ui/cult.rs
 
 Unknown ({0})
