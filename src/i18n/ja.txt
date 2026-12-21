@@ -27519,9 +27519,6 @@ Game screen: drachmae, XP, ability points and hard leather. The save is unscramb
 Game screen: each character's health, attack, defence, special bars and skill slots. The encrypted save is opened and its checksum kept right. Checked on a public save
 = ゲーム画面: 各キャラクターの体力、攻撃、防御、スペシャルゲージ、スキルスロット。暗号化されたセーブを開き、チェックサムを正しく保ちます。公開セーブで確認済みですが
 
-Game screen: each character's name, soul level, souls, humanity and the eight attributes, with HP and stamina shown (the item list of this edition is not read yet). The save's MD5 checksums are rewritten. Checked on a public save (the character stats read as plausible values and a changed save keeps its checksums)
-= ゲーム画面: 各キャラクターの名前、ソウルレベル、ソウル、人間性、8 つの能力値 (HP とスタミナも表示。このエディションのアイテム一覧はまだ読み取れません)。セーブの MD5 チェックサムは書き直されます。公開セーブで確認済みです (キャラクターのステータスはもっともらしい値で読み取れ
-
 Game screen: each custom character's level, experience, attribute points and the six attributes. Checked on a public save
 = ゲーム画面: 各カスタムキャラクターのレベル、経験値、能力ポイント、6 つの能力値。公開セーブで確認済みですが
 
@@ -36512,9 +36509,6 @@ Unlock base game bonfires
 Unlock DLC bonfires
 = DLCの篝火を解放
 
-A ticked area has all its bonfires lit, so you can warp to them. Areas marked (DLC) need the DLC. An area with only some bonfires lit shows unticked.
-= チェックしたエリアはすべての篝火が灯った状態になり、そこへ移動できます。(DLC) と付いたエリアにはDLCが必要です。一部の篝火だけが灯っているエリアはチェックなしと表示されます。
-
 A ticked boss is marked defeated: the fight is gone and its rewards and story steps don't happen, so quests that wait for a boss can get stuck. Unticking brings the boss back to fight again.
 = チェックしたボスは撃破済みになります。戦闘は発生せず、報酬もストーリーの進行も起こらないため、そのボスを待つクエストが進行不能になることがあります。チェックを外すとボスが復活し、再び戦えます。
 
@@ -40319,6 +40313,102 @@ Learn
 
 Learn ability
 = アビリティを習得
+
+Estus Flasks
+= エスト瓶
+
+Estus Flask uses
+= エスト瓶の使用回数
+
+Ashen Estus Flask uses
+= エストの灰瓶の使用回数
+
+Flask level
+= 瓶の強化段階
+
+The two flasks share up to 15 uses. A new number counts from your next rest at a bonfire. Both flasks have the same level, up to +10.
+= 2つの瓶の使用回数は合わせて15回までです。変更した回数は、次に篝火で休んだときから有効になります。強化段階は2つとも同じで、+10までです。
+
+Attuned spells
+= 記憶した魔法
+
+Attunement slot {0}
+= 記憶スロット {0}
+
+Your Attunement is too low to attune a spell. Raise it to get the first slot.
+= 理力が低いため、魔法を記憶できません。上げると最初のスロットが使えます。
+
+Pick from the spells you carry. Your Attunement decides how many slots you have. A spell stays in your items while it is attuned.
+= 所持している魔法から選びます。スロットの数は理力で決まります。記憶している魔法はアイテムに残ります。
+
+A ticked bonfire is lit, so you can warp to it. Areas marked (DLC) need the DLC.
+= チェックした篝火は灯った状態になり、そこへ移動できます。(DLC) と付いたエリアにはDLCが必要です。
+
+A ticked gesture is unlocked, so you can pick it in the gesture menu.
+= チェックしたジェスチャーは解放され、ジェスチャーメニューで選べます。
+
+Unlock every gesture
+= すべてのジェスチャーを解放
+
+Items, Key items, Storage, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's level and infusion, or pick something for one of the empty slots at the end to add it.
+= アイテム、大事なもの、保管庫、武器、防具、指輪に持ち物が並びます。アイテムや個数、武器の強化段階とインフュージョンを変えられます。末尾の空きスロットで何かを選ぶと追加されます。
+
+Soul level, HP, FP and Stamina are worked out from your attributes.
+= ソウルレベル、HP、FP、スタミナは能力値から計算されます。
+
+The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
+= ゲーム内でセーブするまで、ロード画面には古いレベルが表示されます。保存する前にゲームを閉じてください。別のキャラクタースロットを選ぶには ツール › このアーカイブ内の別のファイルを開く を使います。
+
+Rings
+= 指輪
+
+Talismans
+= タリスマン
+
+Ashes of War
+= 戦灰
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 13 characters.
+= 新しい名前は、キャラクターを読み込んで保存するとゲーム内に反映されます。それまでキャラクター一覧には古い名前が残ることがあります。最大13文字。
+
+Covenant
+= 誓約
+
+Covenants
+= 誓約一覧
+
+Each one gives 20 Estus.
+= それぞれエストを20回分補充できます。
+
+Kindle every lit bonfire
+= 灯した篝火をすべて注ぎ火
+
+The Estus Flask goes up to +7. A higher level restores more HP.
+= エスト瓶は+7まで強化できます。段階が高いほどHPの回復量が増えます。
+
+The bonfires you have lit in the maps you have been to. 0 is lit (5 Estus) and 3 is kindled as far as it goes (20 Estus).
+= 訪れたマップで灯した篝火です。0は灯しただけの状態（エスト5回分）、3は注ぎ火を最大まで行った状態（エスト20回分）です。
+
+What you have offered to each covenant decides your rank in it. Rewards for a rank are still given by the covenant in the game.
+= 各誓約に捧げた数でランクが決まります。ランクの報酬は、これまでどおりゲーム内で誓約から受け取ります。
+
+Worked out from your attributes.
+= 能力値から計算されます。
+
+Soul level, HP and Stamina are worked out from your attributes.
+= ソウルレベル、HP、スタミナは能力値から計算されます。
+
+Items, Key items, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
+= アイテム、大事なもの、武器、防具、指輪に持ち物が並びます。アイテムや個数、武器と防具の強化段階、武器のインフュージョンを変えられます。末尾の空きスロットで何かを選ぶと追加されます。
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 14 characters.
+= 新しい名前は、キャラクターを読み込んで保存するとゲーム内に反映されます。それまでキャラクター一覧には古い名前が残ることがあります。最大14文字。
+
+Soul level is worked out from your attributes.
+= ソウルレベルは能力値から計算されます。
+
+Items, Item box, Weapons, Armor, Rings and Key items list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
+= アイテム、アイテムボックス、武器、防具、指輪、大事なものに持ち物が並びます。アイテムや個数、武器と防具の強化段階、武器のインフュージョンを変えられます。末尾の空きスロットで何かを選ぶと追加されます。
 
 # src/game_ui/simple/classic_specs.rs
 

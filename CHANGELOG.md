@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Dark Souls Remastered and Prepare to Die Edition: change your name, New Game+ cycle, covenant, bosses, bonfire kindling and Estus Flask level, and pick a weapon's infusion or an armor's level. Items can now be edited in the Prepare to Die Edition too.
+- Dark Souls II: Scholar of the First Sin: change your name and New Game+ cycle, infuse weapons, level armor, and add gestures and items in the item box. Every item now stops at the game's own limits. Adding the Dagger, Longsword, Knight set and some others now gives you the real item.
+- Dark Souls III: add key items, attune spells, split and level the Estus Flasks, and tick single bonfires and gestures. Item counts stop at the game's own limits, and added weapons and armor are now stored the way the game stores its own.
 - Grand Theft Auto V: new screen for story mode saves on PC, with cash, skills, weapons, businesses, collectibles and the 100% checklist.
 - Grand Theft Auto III, Vice City and San Andreas - The Definitive Edition: new screens for money, statistics and collectibles, plus weapons, side jobs, skills and story progress where the game saves them.
 - Ni no Kuni II: new screen for money, the party and every item by name, with a Max crafting materials button.

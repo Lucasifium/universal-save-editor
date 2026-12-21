@@ -27521,9 +27521,6 @@ Game screen: drachmae, XP, ability points and hard leather. The save is unscramb
 Game screen: each character's health, attack, defence, special bars and skill slots. The encrypted save is opened and its checksum kept right. Checked on a public save
 = Schermata del gioco: salute, attacco, difesa, barre speciali e slot abilità di ogni personaggio. Il salvataggio cifrato viene aperto e il suo checksum mantenuto corretto. Verificato su un salvataggio pubblico
 
-Game screen: each character's name, soul level, souls, humanity and the eight attributes, with HP and stamina shown (the item list of this edition is not read yet). The save's MD5 checksums are rewritten. Checked on a public save (the character stats read as plausible values and a changed save keeps its checksums)
-= Schermata del gioco: nome, livello dell'anima, anime, umanità e gli otto attributi di ogni personaggio, con PV e resistenza mostrati (l'elenco degli oggetti di questa edizione non è ancora letto). I checksum MD5 del salvataggio vengono riscritti. Verificato su un salvataggio pubblico (le statistiche dei personaggi risultano valori plausibili e un salvataggio modificato mantiene i suoi checksum)
-
 Game screen: each custom character's level, experience, attribute points and the six attributes. Checked on a public save
 = Schermata del gioco: livello, esperienza, punti attributo e i sei attributi di ogni personaggio personalizzato. Verificato su un salvataggio pubblico
 
@@ -36579,9 +36576,6 @@ Unlock base game bonfires
 Unlock DLC bonfires
 = Sblocca i falò del DLC
 
-A ticked area has all its bonfires lit, so you can warp to them. Areas marked (DLC) need the DLC. An area with only some bonfires lit shows unticked.
-= Un'area spuntata ha tutti i falò accesi, così puoi raggiungerli con il viaggio rapido. Le aree contrassegnate con (DLC) richiedono il DLC. Un'area con solo alcuni falò accesi appare senza spunta.
-
 A ticked boss is marked defeated: the fight is gone and its rewards and story steps don't happen, so quests that wait for a boss can get stuck. Unticking brings the boss back to fight again.
 = Un boss spuntato risulta sconfitto: lo scontro scompare, le sue ricompense e i passaggi della storia non avvengono, quindi le missioni che aspettano un boss possono bloccarsi. Togliendo la spunta il boss torna e si può combattere di nuovo.
 
@@ -40332,6 +40326,102 @@ Learn
 
 Learn ability
 = Impara abilità
+
+Estus Flasks
+= Fiaschette Estus
+
+Estus Flask uses
+= Usi della fiaschetta Estus
+
+Ashen Estus Flask uses
+= Usi della fiaschetta Estus cinerea
+
+Flask level
+= Livello delle fiaschette
+
+The two flasks share up to 15 uses. A new number counts from your next rest at a bonfire. Both flasks have the same level, up to +10.
+= Le due fiaschette condividono fino a 15 usi. Il nuovo numero vale dal prossimo riposo a un falò. Entrambe hanno lo stesso livello, fino a +10.
+
+Attuned spells
+= Incantesimi in sintonia
+
+Attunement slot {0}
+= Slot incantesimo {0}
+
+Your Attunement is too low to attune a spell. Raise it to get the first slot.
+= Il tuo Attunement è troppo basso per preparare un incantesimo. Aumentalo per avere il primo slot.
+
+Pick from the spells you carry. Your Attunement decides how many slots you have. A spell stays in your items while it is attuned.
+= Scegli tra gli incantesimi che porti con te. Il tuo Attunement decide quanti slot hai. Un incantesimo resta tra gli oggetti finché è preparato.
+
+A ticked bonfire is lit, so you can warp to it. Areas marked (DLC) need the DLC.
+= Un falò spuntato è acceso, così puoi raggiungerlo con il viaggio rapido. Le aree contrassegnate con (DLC) richiedono il DLC.
+
+A ticked gesture is unlocked, so you can pick it in the gesture menu.
+= Un gesto spuntato è sbloccato e puoi sceglierlo nel menu dei gesti.
+
+Unlock every gesture
+= Sblocca tutti i gesti
+
+Items, Key items, Storage, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's level and infusion, or pick something for one of the empty slots at the end to add it.
+= Oggetti, Oggetti chiave, Deposito, Armi, Armature e Anelli elencano ciò che hai: cambia un oggetto o la sua quantità, il livello e l'infusione di un'arma, o scegli qualcosa per uno degli slot vuoti in fondo per aggiungerlo.
+
+Soul level, HP, FP and Stamina are worked out from your attributes.
+= Livello anima, PS, PM e vigore vengono ricavati dagli attributi.
+
+The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
+= La schermata di caricamento mostra il livello precedente finché non salvi nel gioco. Chiudi il gioco prima di salvare. Usa Strumenti › Apri un altro file in questo archivio per scegliere un altro slot personaggio.
+
+Rings
+= Anelli
+
+Talismans
+= Talismani
+
+Ashes of War
+= Ceneri di guerra
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 13 characters.
+= Un nuovo nome compare nel gioco dopo aver caricato e salvato il personaggio; fino ad allora l'elenco dei personaggi può mostrare il vecchio. Fino a 13 caratteri.
+
+Covenant
+= Patto
+
+Covenants
+= Patti
+
+Each one gives 20 Estus.
+= Ognuno dà 20 Estus.
+
+Kindle every lit bonfire
+= Ravviva tutti i falò accesi
+
+The Estus Flask goes up to +7. A higher level restores more HP.
+= La fiaschetta Estus arriva a +7. Un livello più alto ripristina più PS.
+
+The bonfires you have lit in the maps you have been to. 0 is lit (5 Estus) and 3 is kindled as far as it goes (20 Estus).
+= I falò che hai acceso nelle mappe visitate. 0 è acceso (5 Estus) e 3 è ravvivato al massimo (20 Estus).
+
+What you have offered to each covenant decides your rank in it. Rewards for a rank are still given by the covenant in the game.
+= Ciò che hai offerto a ogni patto decide il tuo rango. Le ricompense di un rango le dà sempre il patto nel gioco.
+
+Worked out from your attributes.
+= Ricavato dagli attributi.
+
+Soul level, HP and Stamina are worked out from your attributes.
+= Livello anima, PS e vigore vengono ricavati dagli attributi.
+
+Items, Key items, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
+= Oggetti, Oggetti chiave, Armi, Armature e Anelli elencano ciò che hai: cambia un oggetto o la sua quantità, il livello di un'arma o di un'armatura, l'infusione di un'arma, o scegli qualcosa per uno degli slot vuoti in fondo per aggiungerlo.
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 14 characters.
+= Un nuovo nome compare nel gioco dopo aver caricato e salvato il personaggio; fino ad allora l'elenco dei personaggi può mostrare il vecchio. Fino a 14 caratteri.
+
+Soul level is worked out from your attributes.
+= Il livello anima viene ricavato dagli attributi.
+
+Items, Item box, Weapons, Armor, Rings and Key items list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
+= Oggetti, Baule oggetti, Armi, Armature, Anelli e Oggetti chiave elencano ciò che hai: cambia un oggetto o la sua quantità, il livello di un'arma o di un'armatura, l'infusione di un'arma, o scegli qualcosa per uno degli slot vuoti in fondo per aggiungerlo.
 
 # src/game_ui/simple/classic_specs.rs
 

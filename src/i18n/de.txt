@@ -27527,9 +27527,6 @@ Game screen: drachmae, XP, ability points and hard leather. The save is unscramb
 Game screen: each character's health, attack, defence, special bars and skill slots. The encrypted save is opened and its checksum kept right. Checked on a public save
 = Spielansicht: Gesundheit, Angriff, Verteidigung, Spezialleisten und Fertigkeitsplätze jedes Charakters. Der verschlüsselte Spielstand wird geöffnet und seine Prüfsumme bleibt korrekt. An einem öffentlichen Spielstand geprüft
 
-Game screen: each character's name, soul level, souls, humanity and the eight attributes, with HP and stamina shown (the item list of this edition is not read yet). The save's MD5 checksums are rewritten. Checked on a public save (the character stats read as plausible values and a changed save keeps its checksums)
-= Spielansicht: Name, Seelenlevel, Seelen, Humanity und die acht Attribute jedes Charakters, mit angezeigten HP und Ausdauer (die Gegenstandsliste dieser Edition wird noch nicht gelesen). Die MD5-Prüfsummen des Spielstands werden neu geschrieben. An einem öffentlichen Spielstand geprüft (die Charakterwerte ließen sich als plausible Werte lesen, und ein geänderter Spielstand behält seine Prüfsummen)
-
 Game screen: each custom character's level, experience, attribute points and the six attributes. Checked on a public save
 = Spielansicht: Level, Erfahrung, Attributpunkte und die sechs Attribute jedes eigenen Charakters. An einem öffentlichen Spielstand geprüft
 
@@ -36578,9 +36575,6 @@ Unlock base game bonfires
 Unlock DLC bonfires
 = DLC-Leuchtfeuer freischalten
 
-A ticked area has all its bonfires lit, so you can warp to them. Areas marked (DLC) need the DLC. An area with only some bonfires lit shows unticked.
-= Ein markiertes Gebiet hat alle Leuchtfeuer entzündet, sodass Sie dorthin reisen können. Mit (DLC) gekennzeichnete Gebiete erfordern den DLC. Ein Gebiet mit nur einigen entzündeten Leuchtfeuern ist nicht markiert.
-
 A ticked boss is marked defeated: the fight is gone and its rewards and story steps don't happen, so quests that wait for a boss can get stuck. Unticking brings the boss back to fight again.
 = Ein markierter Boss gilt als besiegt: Der Kampf entfällt, seine Belohnungen und Story-Schritte bleiben aus, daher können Quests, die auf einen Boss warten, hängen bleiben. Wenn Sie die Markierung entfernen, kehrt der Boss zurück und kann erneut bekämpft werden.
 
@@ -40331,6 +40325,102 @@ Learn
 
 Learn ability
 = Fähigkeit lernen
+
+Estus Flasks
+= Estus-Flakons
+
+Estus Flask uses
+= Anwendungen des Estus-Flakons
+
+Ashen Estus Flask uses
+= Anwendungen des Aschen-Estus-Flakons
+
+Flask level
+= Flakonstufe
+
+The two flasks share up to 15 uses. A new number counts from your next rest at a bonfire. Both flasks have the same level, up to +10.
+= Beide Flakons teilen sich bis zu 15 Anwendungen. Eine neue Zahl gilt ab der nächsten Rast an einem Leuchtfeuer. Beide Flakons haben dieselbe Stufe, höchstens +10.
+
+Attuned spells
+= Gebundene Zauber
+
+Attunement slot {0}
+= Zauberplatz {0}
+
+Your Attunement is too low to attune a spell. Raise it to get the first slot.
+= Deine Bindung reicht noch nicht für einen Zauber. Erhöhe sie, um den ersten Platz zu bekommen.
+
+Pick from the spells you carry. Your Attunement decides how many slots you have. A spell stays in your items while it is attuned.
+= Wähle aus den Zaubern, die du bei dir trägst. Deine Bindung bestimmt, wie viele Plätze du hast. Ein gebundener Zauber bleibt in deinen Gegenständen.
+
+A ticked bonfire is lit, so you can warp to it. Areas marked (DLC) need the DLC.
+= Ein markiertes Leuchtfeuer ist entzündet, sodass du dorthin reisen kannst. Mit (DLC) gekennzeichnete Gebiete erfordern den DLC.
+
+A ticked gesture is unlocked, so you can pick it in the gesture menu.
+= Eine markierte Geste ist freigeschaltet und lässt sich im Gestenmenü auswählen.
+
+Unlock every gesture
+= Alle Gesten freischalten
+
+Items, Key items, Storage, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's level and infusion, or pick something for one of the empty slots at the end to add it.
+= Gegenstände, Schlüsselgegenstände, Lager, Waffen, Rüstung und Ringe zeigen, was du hast: Ändere einen Gegenstand oder seine Menge, Stufe und Infusion einer Waffe, oder wähle etwas für einen der leeren Plätze am Ende, um es hinzuzufügen.
+
+Soul level, HP, FP and Stamina are worked out from your attributes.
+= Seelenlevel, TP, FP und Ausdauer ergeben sich aus deinen Attributen.
+
+The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
+= Der Ladebildschirm zeigt die alte Stufe, bis du im Spiel speicherst. Schließe das Spiel vor dem Speichern. Mit Werkzeuge › Weitere Datei in diesem Archiv öffnen wählst du einen anderen Charakterplatz.
+
+Rings
+= Ringe
+
+Talismans
+= Talismane
+
+Ashes of War
+= Kriegsaschen
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 13 characters.
+= Ein neuer Name erscheint im Spiel, sobald du den Charakter lädst und speicherst; die Charakterliste kann bis dahin den alten zeigen. Bis zu 13 Zeichen.
+
+Covenant
+= Eid
+
+Covenants
+= Eide
+
+Each one gives 20 Estus.
+= Jedes gibt 20 Estus.
+
+Kindle every lit bonfire
+= Alle entzündeten Leuchtfeuer verstärken
+
+The Estus Flask goes up to +7. A higher level restores more HP.
+= Der Estus-Flakon geht bis +7. Eine höhere Stufe stellt mehr TP wieder her.
+
+The bonfires you have lit in the maps you have been to. 0 is lit (5 Estus) and 3 is kindled as far as it goes (20 Estus).
+= Die Leuchtfeuer, die du in den besuchten Gebieten entzündet hast. 0 heißt entzündet (5 Estus), 3 heißt voll verstärkt (20 Estus).
+
+What you have offered to each covenant decides your rank in it. Rewards for a rank are still given by the covenant in the game.
+= Was du einem Eid dargebracht hast, bestimmt deinen Rang darin. Die Belohnungen für einen Rang gibt weiterhin der Eid im Spiel.
+
+Worked out from your attributes.
+= Ergibt sich aus deinen Attributen.
+
+Soul level, HP and Stamina are worked out from your attributes.
+= Seelenlevel, TP und Ausdauer ergeben sich aus deinen Attributen.
+
+Items, Key items, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
+= Gegenstände, Schlüsselgegenstände, Waffen, Rüstung und Ringe zeigen, was du hast: Ändere einen Gegenstand oder seine Menge, die Stufe einer Waffe oder Rüstung, die Infusion einer Waffe, oder wähle etwas für einen der leeren Plätze am Ende, um es hinzuzufügen.
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 14 characters.
+= Ein neuer Name erscheint im Spiel, sobald du den Charakter lädst und speicherst; die Charakterliste kann bis dahin den alten zeigen. Bis zu 14 Zeichen.
+
+Soul level is worked out from your attributes.
+= Dein Seelenlevel ergibt sich aus deinen Attributen.
+
+Items, Item box, Weapons, Armor, Rings and Key items list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
+= Gegenstände, Itemkiste, Waffen, Rüstung, Ringe und Schlüsselgegenstände zeigen, was du hast: Ändere einen Gegenstand oder seine Menge, die Stufe einer Waffe oder Rüstung, die Infusion einer Waffe, oder wähle etwas für einen der leeren Plätze am Ende, um es hinzuzufügen.
 
 # src/game_ui/simple/classic_specs.rs
 
