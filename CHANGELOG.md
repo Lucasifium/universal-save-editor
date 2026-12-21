@@ -5,6 +5,11 @@
 - Dark Souls Remastered and Prepare to Die Edition: change your name, New Game+ cycle, covenant, bosses, bonfire kindling and Estus Flask level, and pick a weapon's infusion or an armor's level. Items can now be edited in the Prepare to Die Edition too.
 - Dark Souls II: Scholar of the First Sin: change your name and New Game+ cycle, infuse weapons, level armor, and add gestures and items in the item box. Every item now stops at the game's own limits. Adding the Dagger, Longsword, Knight set and some others now gives you the real item.
 - Dark Souls III: add key items, attune spells, split and level the Estus Flasks, and tick single bonfires and gestures. Item counts stop at the game's own limits, and added weapons and armor are now stored the way the game stores its own.
+- Cult of the Lamb: opens the saves of version 1.5 and later. Add items, edit followers and their traits, swap doctrines, and unlock tarot cards, relics, weapons, fleeces and more.
+- Nioh 2: change the level, familiarity and effect values of weapons, armour, soul cores and accessories.
+- S.T.A.L.K.E.R.: set how many medkits, food, grenades and ammo boxes you carry, and repair weapons and suits.
+- Salt and Sanctuary: change your creed, and your standing and devotion with each one.
+- Deltarune: items, gear, storage and spells are listed by name, including in Chapter 2 and later.
 
 ## 0.9.15
 

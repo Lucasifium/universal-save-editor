@@ -747,6 +747,190 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Buscar de nuevo en las unidades
 
+# src/game_ui/cult.rs
+
+Unknown ({0})
+= Desconocido ({0})
+
+Add an item…
+= Añadir un objeto…
+
+e.g. bone
+= p. ej. hueso
+
+An added item starts at 1: type the amount you want. Story items, meals and the weapons of quests are only shown when the save already has them.
+= Un objeto añadido empieza en 1: escribe la cantidad que quieras. Los objetos de la historia, las comidas y las armas de misiones solo aparecen si la partida ya los tiene.
+
+Loyalty
+= Lealtad
+
+Life expectancy
+= Esperanza de vida
+
+Exhaustion
+= Agotamiento
+
+Starvation
+= Inanición
+
+Dissent
+= Disidencia
+
+Feed, rest and heal everyone
+= Alimentar, descansar y curar a todos
+
+Fills every follower's food and rest and clears illness, exhaustion and starvation.
+= Llena la comida y el descanso de todos los seguidores y quita la enfermedad, el agotamiento y la inanición.
+
+Fill everyone's loyalty
+= Llenar la lealtad de todos
+
+Fills every follower's loyalty bar, so each can level up at the next talk.
+= Llena la barra de lealtad de cada seguidor para que pueda subir de nivel la próxima vez que habléis.
+
+Loyalty fills from 0 to 100, then the follower is ready to level up. A follower past their life expectancy can die of old age.
+= La lealtad se llena de 0 a 100 y entonces el seguidor puede subir de nivel. Un seguidor que supera su esperanza de vida puede morir de viejo.
+
+Remove {0}
+= Quitar {0}
+
+Add a trait…
+= Añadir un rasgo…
+
+Work and Worship
+= Trabajo y adoración
+
+Possessions
+= Posesiones
+
+Sustenance
+= Sustento
+
+Afterlife
+= Más allá
+
+Law and Order
+= Ley y orden
+
+Sins
+= Pecados
+
+Both
+= Ambas
+
+Declared doctrines
+= Doctrinas declaradas
+
+Not declared yet
+= Aún sin declarar
+
+Swap a doctrine you have declared for the other one of its pair. The ritual, building or trait it brings is swapped with it.
+= Cambia una doctrina declarada por la otra de su pareja. El ritual, edificio o rasgo que otorga cambia con ella.
+
+Tarot cards
+= Cartas de tarot
+
+Curses
+= Maldiciones
+
+Fleeces
+= Vellones
+
+Follower forms
+= Formas de seguidor
+
+Comes from the story, a boss, an event or an expansion: shown only.
+= Viene de la historia, un jefe, un evento o una expansión: solo se muestra.
+
+Being worn: take it off in the game first.
+= Lo lleva alguien puesto: quítalo antes en el juego.
+
+The only one left: the game needs at least one.
+= Es el último: el juego necesita al menos uno.
+
+Adds the ones you don't have yet. What comes from the story, a boss, an event or an expansion you don't have is left out.
+= Añade los que aún no tienes. Se deja fuera lo que viene de la historia, un jefe, un evento o una expansión que no tienes.
+
+A ticked entry is unlocked. Unticking a weapon or a curse keeps it from turning up on a crusade.
+= Lo marcado está desbloqueado. Si desmarcas un arma o una maldición, deja de aparecer en las cruzadas.
+
+Cult name
+= Nombre del culto
+
+Sins level
+= Nivel de pecados
+
+Game screen: level, hearts and fervour, the cult's name, faith and levels, every item by name with new ones added, each follower's level, loyalty, needs and traits, a swap for each doctrine you declared, and tarot cards, relics, weapons, curses, fleeces, outfits and follower forms to unlock. Opens the encrypted slots of version 1.5 and later and the older JSON ones
+= Pantalla de juego: nivel, corazones y fervor, el nombre, la fe y los niveles del culto, todos los objetos por su nombre y otros nuevos, el nivel, la lealtad, las necesidades y los rasgos de cada seguidor, un cambio para cada doctrina declarada y cartas de tarot, reliquias, armas, maldiciones, vellones, atuendos y formas de seguidor para desbloquear. Abre las ranuras cifradas de la versión 1.5 y posteriores y las antiguas en JSON
+
+slot_0.mp, slot_1.mp … (slot_0.json before version 1.5)
+= slot_0.mp, slot_1.mp … (slot_0.json antes de la versión 1.5)
+
+# src/game_ui: Nioh 2, S.T.A.L.K.E.R., Salt and Sanctuary
+
+Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Items are listed by name. You can change how many consumables, smithing materials and ammunition you have, and the level, familiarity and effects of your gear. Edit offline only
+= Pantalla del juego: amrita, oro, nivel, los ocho atributos y la experiencia de cada competencia de arma, ninjutsu y onmyo. Los objetos aparecen por su nombre. Puedes cambiar la cantidad de consumibles, materiales de herrería y munición, y el nivel, la familiaridad y los efectos de tu equipo. Edita solo sin conexión
+
+Game screen: level, salt, gold, kills, deaths, sanctuary rests, corruption, the playthrough number, your creed, and your standing and devotion with each creed
+= Pantalla del juego: nivel, sal, oro, bajas, muertes, descansos en el santuario, corrupción, el número de partida, tu credo, y tu reputación y devoción con cada credo
+
+Game screen: money, rank and reputation, how many supplies and ammo boxes you carry, the rounds in each box, and the condition of weapons and suits. The save may change size
+= Pantalla del juego: dinero, rango y reputación, cuántos suministros y cajas de munición llevas, los cartuchos de cada caja y el estado de armas y trajes. La partida puede cambiar de tamaño
+
+Close the game first. Salt and gold are what you carry.
+= Cierra primero el juego. La sal y el oro son lo que llevas.
+
+datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Devotion runs from 0 to 7, and -1 means you left that creed.
+= datN.slv en la carpeta savedata del juego (un archivo por personaje). La sal y el oro son lo que lleva el personaje. La devoción va de 0 a 7, y -1 significa que abandonaste ese credo.
+
+<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
+= <name>.sav (Shadow of Chernobyl, Clear Sky) o <name>.scop (Call of Pripyat) de la carpeta savedgames del juego. Dinero, rango y reputación, cuántos suministros y cajas de munición llevas y el desgaste de tus armas y trajes. Cierra el juego primero.
+
+Close the game first. New supplies and ammo boxes go into the backpack, and what you wear or have in a slot stays.
+= Cierra primero el juego. Los suministros y cajas de munición nuevos van a la mochila, y lo que llevas puesto o en una ranura se queda.
+
+How much familiarity a piece can reach depends on its rarity. An effect's number is the value the save keeps, which isn't always the number the game shows. Effects without a number box can't be changed.
+= La familiaridad que puede alcanzar una pieza depende de su rareza. El número de un efecto es el valor que guarda la partida, que no siempre es el que muestra el juego. Los efectos sin casilla de número no se pueden cambiar.
+
+Ammo boxes
+= Cajas de munición
+
+Condition (%)
+= Estado (%)
+
+Rounds
+= Cartuchos
+
+Creed
+= Credo
+
+Creed standing
+= Reputación con el credo
+
+Creed devotion
+= Devoción al credo
+
+The Iron Ones
+= The Iron Ones
+
+Devara's Light
+= Devara's Light
+
+The Three
+= The Three
+
+The Stone Roots
+= The Stone Roots
+
+Order of the Betrayer
+= Order of the Betrayer
+
+The House of Splendor
+= The House of Splendor
+
+Keepers of Fire and Sky
+= Keepers of Fire and Sky
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
@@ -4637,9 +4821,6 @@ Chapter
 Chapters
 = Capítulos
 
-Chapters 2–4: the inventory's place in the file isn't mapped yet; every line is under Other lines (Advanced).
-= Capítulos 2–4: el lugar del inventario en el archivo aún no está mapeado; todas las líneas están en Otras líneas (Avanzado).
-
 Chapters unlocked
 = Capítulos desbloqueados
 
@@ -6339,9 +6520,6 @@ Gambling
 
 Game clock
 = Reloj del juego
-
-Game item numbers; 0 is an empty slot.
-= Números de objeto del juego; 0 es una ranura vacía.
 
 Game mode
 = Modo de juego
@@ -12073,9 +12251,6 @@ chest name or item
 count
 = cantidad
 
-datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Items and the skill tree are not edited yet.
-= datN.slv en la carpeta savedata del juego (un archivo por personaje). La sal y el oro son lo que lleva el personaje. Los objetos y el árbol de habilidades aún no se editan.
-
 defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
 = defaultES2File.txt (items.txt contiene los artículos de la tienda). El dinero está en marcos. Las necesidades van de 0 (bien) a 100 (desmayo); es mejor dejar el hambre, la sed y las demás bajas.
 
@@ -13120,9 +13295,6 @@ Chain
 
 Chapter 1
 = Capítulo 1
-
-Chapter 2, 3 or 4
-= Capítulo 2, 3 o 4
 
 Character & ship
 = Personaje y barco
@@ -27293,9 +27465,6 @@ Game screen: CP (money) and its limit, PP, garage size and the race records. Che
 Game screen: Candles of Hope (profile), Relics, torch and inventory (run.json), heroes' HP and stress (actors.json). Checked on saves made before the Kingdoms update; Kingdoms' own files aren't covered
 = Pantalla del juego: Candles of Hope (perfil), Relics, antorcha e inventario (run.json), HP y estrés de los héroes (actors.json). Comprobado con partidas creadas antes de la actualización Kingdoms; los archivos propios de Kingdoms no están cubiertos
 
-Game screen: Chapter 1 fully (party, inventory as item numbers, Light World); Chapters 2–4: dark dollars and the party's stats and equipment. Every line of the file can be edited.
-= Pantalla del juego: Capítulo 1 completo (grupo, inventario como números de objeto, Light World); Capítulos 2–4: dark dollars y las estadísticas y el equipo del grupo. Se puede editar cada línea del archivo.
-
 Game screen: Chris or Jill, health, poison, ink ribbons used, the eight inventory slots and all 48 item box slots with item and quantity (Director's Cut saves too). Checked on public saves
 = Pantalla del juego: Chris o Jill, salud, veneno, cintas de tinta usadas, las ocho ranuras del inventario y las 48 ranuras del baúl de objetos con objeto y cantidad (también partidas de Director's Cut). Comprobado con partidas públicas
 
@@ -27842,9 +28011,6 @@ Game screen: how many episodes of each of the three games are unlocked, the volu
 Game screen: level and experience (to 40), skill points, gold (to 2 billion), moon orbs (to 16,000), Lost Souls, the six hero stats (1 to 30), the chaos level up to the highest unlocked, and ammo; gear is listed (slot, favourite/junk), not edited. The profile (profile.sav): Skeleton Keys, Myth Rank, bank and lost loot SDUs, and unlocking every cosmetic. Encrypted again on save.
 = Pantalla del juego: nivel y experiencia (hasta 40), puntos de habilidad, oro (hasta 2000 millones), orbes lunares (hasta 16 000), Almas perdidas, los seis atributos de héroe (1 a 30), el nivel de caos hasta el máximo desbloqueado y munición; el equipo se lista (ranura, favorito/basura), no se edita. El perfil (profile.sav): llaves esqueleto, rango mítico, SDU del banco y de objetos perdidos, y desbloquear todos los cosméticos. Se cifra de nuevo al guardar.
 
-Game screen: level, XP, hearts and fervour, cult faith, level and doctrine levels, and the inventory by item name. Checked on a public sample save
-= Pantalla del juego: nivel, XP, corazones y fervor, fe del culto, nivel y niveles de doctrina, y el inventario por nombre de objeto. Comprobado con una partida de muestra pública
-
 Game screen: level, experience, ability points, life and energy cells, keystones, mapstones, deaths, and every skill and ability-tree upgrade to tick on or off; the load menu's copy of life and energy is kept in step. Definitive Edition and the original. Checked on a public save
 = Pantalla del juego: nivel, experiencia, puntos de habilidad, celdas de vida y de energía, piedras clave, piedras de mapa, muertes, y cada mejora de habilidad y del árbol de habilidades para activar o desactivar; la copia de vida y energía del menú de carga se mantiene sincronizada. Definitive Edition y el original. Comprobado con una partida pública
 
@@ -27874,9 +28040,6 @@ Game screen: level, hit points, skill points and difficulty, and the level and q
 
 Game screen: level, money, lives, the charging station and total haul; each player's health and upgrades; the items in the truck and bought in total. Decrypted and encrypted again on save. Checked on a public save
 = Pantalla del juego: nivel, dinero, vidas, la estación de carga y el botín total; la salud y las mejoras de cada jugador; los objetos del camión y los comprados en total. Descifrado y cifrado de nuevo al guardar. Comprobado con una partida pública
-
-Game screen: level, salt, gold, kills, deaths, sanctuary rests, corruption and the playthrough number. Items and the skill tree are not edited yet. Checked on public saves
-= Pantalla del juego: nivel, sal, oro, bajas, muertes, descansos en el santuario, corrupción y el número de partida. Los objetos y el árbol de habilidades aún no se editan. Comprobado con partidas públicas
 
 Game screen: life and mana, permanent upgrades, inventory, equipment and storage as item grids, with a Max crafting materials button (characters from 1.4.4 on) that fills the ores, bars, gems, woods, monster drops and other materials you already have to 9999, leaving critters, fish and boss summons alone.
 = Pantalla del juego: vida y maná, mejoras permanentes, inventario, equipo y almacenamiento como cuadrículas de objetos, con un botón «Materiales de fabricación al máximo» (personajes de la 1.4.4 en adelante) que llena hasta 9999 los minerales, barras, gemas, maderas, botines de monstruos y otros materiales que ya tiene, sin tocar los bichos, peces ni invocaciones de jefes.
@@ -28580,8 +28743,8 @@ data000.sav (and the other slots)
 file0 (file9 is a copy; undertale.ini is the load menu)
 = file0 (file9 es una copia; undertale.ini es el menú de carga)
 
-filech1_0 … filech4_2 (chapter and slot; dr.ini is the load menu)
-= filech1_0 … filech4_2 (capítulo y ranura; dr.ini es el menú de carga)
+filech1_0 … filech5_2 (chapter and slot; dr.ini is the load menu)
+= filech1_0 … filech5_2 (capítulo y ranura; dr.ini es el menú de carga)
 
 game (no extension)
 = game (sin extensión)
@@ -28681,9 +28844,6 @@ slot saves
 
 slot1_save01.ff8 (the auto save) … slot2_save30.ff8
 = slot1_save01.ff8 (el guardado automático) … slot2_save30.ff8
-
-slot_0.json … (the .json save; a .mp file is a different format)
-= slot_0.json … (la partida .json; un archivo .mp es de otro formato)
 
 system_data.bin (title id 01006A800016E000)
 = system_data.bin (id de título 01006A800016E000)
@@ -29472,9 +29632,6 @@ Close the game first. Life counts quarters: 4 is one cell (the game's most is 15
 
 Close the game first. Money is stored divided by 10; the game's cap is 99,990. Achievements aren't shown.
 = Cierra primero el juego. El dinero se guarda dividido entre 10; el tope del juego es 99.990. Los logros no se muestran.
-
-Close the game first. Salt and gold are what you carry; items and the skill tree are not edited yet.
-= Cierra primero el juego. La sal y el oro son lo que llevas; los objetos y el árbol de habilidades aún no se editan.
 
 Close the game first. Skill points are what the skill tree spends. Unlocked abilities are kept as text that changes length, so they are left alone.
 = Cierra primero el juego. Los puntos de habilidad son los que gasta el árbol de habilidades. Las habilidades desbloqueadas se guardan como texto que cambia de longitud, así que se dejan como están.
@@ -36455,9 +36612,6 @@ Vows
 Close the game first. Edit offline only: Nioh 2 has online play, and edited values may be flagged. The save is decrypted and encrypted again for you.
 = Cierra primero el juego. Edita solo sin conexión: Nioh 2 tiene juego en línea y los valores editados pueden ser marcados. La partida se descifra y se vuelve a cifrar por ti.
 
-Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Every item is listed by name, and the counts of consumables, smithing materials and ammunition can be changed; gear is shown with its level, familiarity and effects. The save is decrypted and encrypted again. Edit offline only. Checked on a public save
-= Pantalla del juego: amrita, oro, nivel, los ocho atributos y la experiencia de cada competencia de arma, ninjutsu y onmyo. Cada objeto aparece por su nombre, y se pueden cambiar las cantidades de consumibles, materiales de herrería y munición; el equipo se muestra con su nivel, familiaridad y efectos. La partida se descifra y se vuelve a cifrar. Edita solo sin conexión. Comprobado con una partida pública
-
 SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and accessories are listed with their level, familiarity and effects, other items by name. Edit offline only, and close the game first.
 = SAVEDATA.BIN de Documents\KoeiTecmo\NIOH2\Savedata\<id>\SAVEDATA00. Amrita, oro, nivel, los ocho atributos y la experiencia de cada competencia de arma, ninjutsu y onmyo. Además, cada objeto por su nombre: se puede cambiar la cantidad de consumibles, materiales de herrería y munición (1 a 9.999); se listan armas, armaduras, núcleos de alma y accesorios con su nivel, familiaridad y efectos, y los demás objetos por su nombre. Edita solo sin conexión y cierra el juego antes.
 
@@ -36595,15 +36749,6 @@ Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay'
 = Archivos .save numerados en la carpeta de partidas de Ubisoft Connect (420, 856 o 969). El dinero de Ajay, cambiado en el sitio; el progreso se muestra como en la lista de partidas.
 
 # S.T.A.L.K.E.R.
-
-<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Your money; the carried items are listed by their game names. The save is unpacked and packed again for you. Close the game first.
-= <name>.sav (Shadow of Chernobyl, Clear Sky) o <name>.scop (Call of Pripyat) de la carpeta savedgames del juego. Tu dinero; los objetos que llevas se listan con sus nombres del juego. La partida se descomprime y se vuelve a comprimir por ti. Cierra el juego primero.
-
-Close the game first. The save is packed again for you; only the money, rank, reputation and ammo (rounds, boxes added or taken out) are changed.
-= Cierra primero el juego. La partida se vuelve a empaquetar por ti; solo se cambian el dinero, el rango, la reputación y la munición (cartuchos, cajas añadidas o quitadas).
-
-Game screen: the money, rank and reputation of the player's character, with name, health and the carried items; the rounds in each ammo box can be changed and boxes added or taken out (other items read only). The save is unpacked and packed again (LZO) and may change size. Checked on public saves of all three games
-= Pantalla del juego: el dinero, el rango y la reputación del personaje, con nombre, salud y los objetos que lleva; se pueden cambiar los cartuchos de cada caja de munición y añadir o quitar cajas (otros objetos de solo lectura). La partida se descomprime y se vuelve a comprimir (LZO) y puede cambiar de tamaño. Comprobado con partidas públicas de los tres juegos
 
 Health (%)
 = Salud (%)
@@ -39706,9 +39851,6 @@ Gear ({0})
 a name or an effect
 = un nombre o un efecto
 
-Gear is shown, not changed: how much familiarity a piece can reach depends on its rarity, and each effect has its own range. An effect's number is the value the save keeps, which isn't always the number the game shows.
-= El equipo se muestra, no se cambia: la familiaridad que puede alcanzar una pieza depende de su rareza, y cada efecto tiene su propio rango. El número de un efecto es el valor que guarda la partida, que no siempre es el que muestra el juego.
-
 # src/fmt/totk.rs
 Shields
 = Escudos
@@ -40499,3 +40641,24 @@ Soul level is worked out from your attributes.
 
 Items, Item box, Weapons, Armor, Rings and Key items list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
 = Objetos, Baúl de objetos, Armas, Armadura, Anillos y Objetos clave muestran lo que tienes: cambia un objeto o su cantidad, el nivel de un arma o armadura, la infusión de un arma, o elige algo para una de las ranuras vacías del final para añadirlo.
+
+Chapter 2 or later
+= Capítulo 2 o posterior
+
+Changing key items can stop the story from moving on.
+= Cambiar objetos clave puede dejar la historia bloqueada.
+
+Changing a Weapon or Armor box keeps the old gear bonus. Equip from the inventory in the game to get the new one.
+= Cambiar la casilla de arma o armadura conserva la bonificación anterior. Equípalo desde el inventario en el juego para obtener la nueva.
+
+Pick things that exist in the chapter you are playing.
+= Elige cosas que existan en el capítulo que estás jugando.
+
+Storage holds 24 items in Chapters 2 and 3, 36 in Chapter 4 and 48 in Chapter 5.
+= El almacén guarda 24 objetos en los capítulos 2 y 3, 36 en el 4 y 48 en el 5.
+
+Phone numbers
+= Números de teléfono
+
+Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
+= Pantalla del juego: estadísticas, equipo y hechizos del grupo, objetos del Mundo Oscuro, objetos clave, armas, armaduras y almacén por nombre, dólares oscuros y el Mundo Luminoso, en los capítulos 1 a 5. Se puede editar cada línea del archivo.

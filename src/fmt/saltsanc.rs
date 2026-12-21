@@ -34,6 +34,17 @@ fn net_string(d: &[u8], at: usize) -> Option<(String, usize)> {
     (len <= 64 && !text.chars().any(char::is_control)).then(|| (text.to_string(), p + len))
 }
 
+/// The creeds a player can join, with their number in the save (7 and 9 were never used).
+const CREEDS: [(&str, u64); 7] = [
+    ("The Iron Ones", 1),
+    ("Devara's Light", 2),
+    ("The Three", 3),
+    ("The Stone Roots", 4),
+    ("Order of the Betrayer", 5),
+    ("The House of Splendor", 6),
+    ("Keepers of Fire and Sky", 8),
+];
+
 struct Layout {
     name: String,
     hardcore: usize,
@@ -80,7 +91,18 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Character", "Sanctuary rests"], at(2), Kind::I32, 0, 99_999_999);
     b.ranged(&["Character", "Corruption"], at(3), Kind::I32, 0, 99_999_999);
     b.ranged(&["Character", "Playthrough"], at(5) + 8, Kind::I32, 0, 99);
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first. Salt and gold are what you carry; items and the skill tree are not edited yet.")))
+    let mut creeds = vec![("None".to_string(), 0)];
+    creeds.extend(CREEDS.iter().map(|&(n, i)| (n.to_string(), i)));
+    b.pick(&["Character", "Creed"], at(5) + 16, Kind::U32, &creeds);
+    let standings = [("Shunned".to_string(), u64::from(u32::MAX)), ("Neutral".to_string(), 0), ("Allied".to_string(), 1)];
+    for (name, i) in CREEDS {
+        let i = i as usize;
+        // Ten standings, then four unlocks for each creed, then ten levels: -1 is an apostate and
+        // 7 the highest devotion.
+        b.pick(&["Creed standing", name], l.after_creeds - 4 * 60 + 4 * i, Kind::U32, &standings);
+        b.ranged(&["Creed devotion", name], l.after_creeds - 4 * 10 + 4 * i, Kind::I32, -1, 7);
+    }
+    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first. Salt and gold are what you carry.")))
 }
 
 #[cfg(test)]
@@ -119,6 +141,23 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.len(), d.len());
         assert_eq!(parse(&out).unwrap().view.pointer("/Character/Gold").unwrap(), 77);
+    }
+
+    #[test]
+    fn creeds_read_and_change_in_place() {
+        let d = sample();
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view.pointer("/Character/Creed").unwrap(), "None");
+        doc.set("/Character/Creed", "The Three".into()).unwrap();
+        doc.set("/Creed standing/Keepers of Fire and Sky", "Shunned".into()).unwrap();
+        doc.set("/Creed devotion/The Three", 7.into()).unwrap();
+        assert!(doc.set("/Creed devotion/The Three", 8.into()).is_err());
+        let out = doc.to_bytes().unwrap();
+        let after = layout(&d).unwrap().after_creeds;
+        assert_eq!(i32_at(&out, after - 4 * 60 + 4 * 8), Some(-1));
+        assert_eq!(i32_at(&out, after - 4 * 10 + 4 * 3), Some(7));
+        assert_eq!(out.iter().zip(&d).filter(|(a, b)| a != b).count(), 6);
+        assert_eq!(parse(&out).unwrap().view.pointer("/Character/Creed").unwrap(), "The Three");
     }
 
     #[test]
