@@ -4978,9 +4978,6 @@ Click a square to change it.
 Click an artifact to switch it on or off.
 = 点击神器可开启或关闭。
 
-Click an item to change it. Empty slots can't be filled from here (use the Tree tab).
-= 点击物品可进行更改。此处无法填充空栏位（请使用“树”标签页）。
-
 Click damage
 = 点击伤害
 
@@ -6543,9 +6540,6 @@ Game clock
 
 Game mode
 = 游戏模式
-
-Game mode: 0 Survival, 1 Creative, 2 Adventure, 3 Spectator. Health and food go up to 20.
-= 游戏模式:0 生存,1 创造,2 冒险,3 旁观。生命值和饥饿值最高 20。
 
 Game settings
 = 游戏设置
@@ -28037,9 +28031,6 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set. The 20th-anniversary build hasn't been checked
 = 游戏界面：生命值、护甲、防护服电量、各类弹药以及每件武器的弹匣，就地修改。游戏因数值为零而未记录的项目（无护甲、空弹匣）无法设置。
 
-Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the count of each stack the player carries)
-= 游戏界面：生命值、饥饿值、XP、游戏模式、世界设置、物品栏和末影箱(含每件物品的附魔和损耗，来自 level.dat 或世界的玩家文件)，并带有“制作材料拉满”按钮，可将已携带的金属锭、原矿、宝石、线、皮革及其他材料补满至 64，末影珍珠、末影之眼及其他进度物品不受影响。也能打开基岩版：世界的 level.dat（游戏模式、难度、作弊、游戏规则）和导出的 .mcworld（玩家携带的每一堆物品的数量）
-
 Game screen: health, food, water, sleep, the five skills and the day count. Checked on a public save
 = 游戏界面：生命值、食物、水、睡眠、五项技能和天数。已在公开存档上检查
 
@@ -37470,17 +37461,11 @@ Minecraft player
 Enchantments
 = 附魔
 
-Stored enchantments
-= 存储的附魔
-
 Enchantment {0}
 = 附魔 {0}
 
 This world keeps its players in separate files. Open one from the world's playerdata folder (players/data in the newest versions) to edit a player.
 = 此世界把玩家保存在单独的文件里。要编辑玩家，请打开世界 playerdata 文件夹(最新版本为 players/data)中的一个文件。
-
-Enchantment levels from 1 to 255 are accepted, and levels above the game's usual limit work. Adding or removing an enchantment isn't possible here (use the Tree tab).
-= 接受 1 到 255 的附魔等级，超过游戏常规上限的等级在游戏中也有效。这里不能添加或移除附魔(请使用“树”标签)。
 
 Ender chest
 = 末影箱
@@ -39393,12 +39378,6 @@ Minecraft (Bedrock)
 World's game mode
 = 世界的游戏模式
 
-{0} (slot {1})
-= {0}（第 {1} 格）
-
-Only the number in each stack can be changed; empty slots stay empty. Most stacks hold up to 64, some (eggs, snowballs, ender pearls, signs) 16, and tools and armour 1. The world's database is written again inside the .mcworld when you save; import the edited .mcworld into the game.
-= 只能修改每一堆的数量；空格子保持为空。大多数物品一堆最多 64 个，部分（鸡蛋、雪球、末影珍珠、告示牌）16 个，工具和盔甲 1 个。保存时会在 .mcworld 内重写世界数据库；请把编辑后的 .mcworld 导入游戏。
-
 # data/games/nioh-2.toml (items)
 Smithing materials
 = 锻造材料
@@ -40610,6 +40589,162 @@ Learn
 
 Learn ability
 = 学习技能
+
+Add an enchantment
+= 添加附魔
+
+Advancement messages
+= 进度消息
+
+Angry mobs calm down when you die
+= 死亡后愤怒的生物会平静下来
+
+Armour and off hand
+= 护甲和副手
+
+Torso
+= 躯干
+
+Click a slot to change it. An empty slot can be given an item.
+= 点击格子即可修改。空格子可以放入物品。
+
+Day time
+= 一天中的时间
+
+Dimension
+= 维度
+
+Ender pearls vanish on death
+= 死亡时末影珍珠消失
+
+Feet
+= 脚部
+
+Fire spread distance
+= 火焰蔓延距离
+
+Food goes up to 20. XP progress runs from 0 to 1, the next level.
+= 食物最高为 20。经验进度从 0 到 1，到 1 即升级。
+
+Game mode for new players
+= 新玩家的游戏模式
+
+Hotbar {0}
+= 快捷栏 {0}
+
+Import the edited .mcworld into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
+= 保存后，把修改过的 .mcworld 导入游戏。基岩版不能添加建筑方块，但可以添加工具、护甲、食物、材料和其他物品。
+
+Inside it
+= 内含物品
+
+Items can only be added to saves from Java 1.13 or later.
+= 只有 Java 1.13 或更高版本的存档才能添加物品。
+
+Lava sources form
+= 形成熔岩源
+
+Legs
+= 腿部
+
+Levels go up to 255. The game keeps levels above its usual limit.
+= 等级最高为 255。超出通常上限的等级在游戏中会保留。
+
+Locator bar
+= 定位栏
+
+Max enchantment levels
+= 附魔等级拉满
+
+Mob crowding limit
+= 生物拥挤上限
+
+Monster spawning
+= 怪物生成
+
+Nether
+= 下界
+
+Nether portals work
+= 下界传送门可用
+
+No enchantment is below its highest level.
+= 没有低于最高等级的附魔。
+
+Nothing is damaged.
+= 没有损坏的物品。
+
+Off hand
+= 副手
+
+Overworld
+= 主世界
+
+Patrols
+= 灾厄巡逻队
+
+Pick a spot with room to stand. A player inside a block takes damage.
+= 请选择有空间站立的位置。卡在方块里的玩家会受到伤害。
+
+Raids
+= 袭击
+
+Raids turned off
+= 关闭袭击
+
+Raining
+= 下雨
+
+Raises every enchantment already on an item to the highest level the game gives it, such as Sharpness 5. Higher levels stay as they are.
+= 把物品上已有的每个附魔提升到游戏给予的最高等级，例如锋利 5。更高的等级保持不变。
+
+Remove item
+= 移除物品
+
+Repair all items
+= 修复所有物品
+
+Respawn point
+= 重生点
+
+Sets the damage of every tool, weapon and armour piece in the inventory, armour slots and ender chest to 0.
+= 把物品栏、护甲格和末影箱中所有工具、武器和护甲的损坏值设为 0。
+
+Snow layers
+= 积雪层数
+
+Spawner blocks work
+= 刷怪笼可用
+
+The End
+= 末地
+
+The bed or respawn anchor the player used last. Without one there, they return to the world's spawn point.
+= 玩家最后使用的床或重生锚。如果那里已经没有，玩家会回到世界出生点。
+
+The game rules are in data/minecraft/game_rules.dat in the world's folder. Open that file to change them.
+= 游戏规则在世界文件夹的 data/minecraft/game_rules.dat 中。打开该文件即可修改。
+
+Thundering
+= 雷暴
+
+Vines spread
+= 藤蔓蔓延
+
+Wandering traders
+= 流浪商人
+
+Wardens
+= 监守者
+
+Water sources form
+= 形成水源
+
+XP progress
+= 经验进度
+
+Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the player's items, health, XP and position)
+= 游戏界面：生命、食物、经验、游戏模式、位置、世界设置和游戏规则，以及物品栏、护甲和末影箱的每个格子。可以填充空格子，更换或移除物品，设置数量，修复工具，添加或移除附魔。可打开 level.dat、世界的玩家文件和 game_rules.dat。“制作材料拉满”按钮会把已携带的锭、粗矿、宝石、线、皮革等材料补到 64，不会改动末影珍珠、末影之眼等进度物品。也能打开基岩版：世界的 level.dat（游戏模式、难度、作弊、游戏规则）和导出的 .mcworld（玩家的物品、生命、经验和位置）
 
 Chapter 2 or later
 = 第2章及以后
