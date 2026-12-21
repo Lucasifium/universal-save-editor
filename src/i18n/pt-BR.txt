@@ -40388,3 +40388,9 @@ Learn
 
 Learn ability
 = Aprender habilidade
+
+This save ({0} MB) is too big to open as a tree in the browser version, so it is shown as hex. Use the desktop app for this one, or use Value search.
+= Este save ({0} MB) é grande demais para abrir como árvore na versão do navegador, então é mostrado em hexadecimal. Use o aplicativo para computador para este, ou use a busca de valores.
+
+it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
+= ele é grande demais para a versão do navegador ({0} MB, e o máximo é {1} MB). Use o aplicativo para computador para este.

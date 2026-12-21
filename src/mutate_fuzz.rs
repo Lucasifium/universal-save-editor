@@ -97,7 +97,7 @@ fn draw(content: &Content) {
     let (game, tree, view) = match content {
         Content::Tree(t) => (crate::game_ui::detect(&t.kind_name, &t.view), Some(&**t), t.view.clone()),
         Content::Json { value, .. } => (crate::game_ui::detect("JSON", value), None, value.clone()),
-        _ => (None, None, Value::Null),
+        _ => (None, None, Value::Null.into()),
     };
     let Some(game) = game else { return };
     thread_local! {

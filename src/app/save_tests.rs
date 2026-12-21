@@ -100,7 +100,7 @@ fn value(app: &App, ptr: &str) -> Option<Value> {
 
 /// What the Values list shows: each value's section, name, place and whether it can be edited.
 fn rows(m: &Model) -> Vec<(String, String, String, String, bool)> {
-    m.rows.iter().map(|r| (r.ptr.to_string(), m.sections[r.section].title.clone(), r.name().to_string(), r.context().to_string(), r.editable)).collect()
+    m.rows.iter().enumerate().map(|(i, r)| (m.ptr(i), m.sections[r.section()].title.clone(), r.name().to_string(), m.context(i), r.editable)).collect()
 }
 
 #[test]
@@ -805,7 +805,7 @@ fn a_companion_file_that_cant_be_written_puts_the_save_back() {
     std::fs::write(&slot_path, &slot).unwrap();
     let opts = formats::Options::for_path(&path);
     let d = formats::decode_with(&original, &opts);
-    let edited = Content::Json { value: json!({"gold": 2}), pretty: false };
+    let edited = Content::Json { value: json!({"gold": 2}).into(), pretty: false };
     // The .binslot can't be replaced.
     std::fs::create_dir_all(s.0.join("data0001.binslot.partial").join("x")).unwrap();
     let r = write_save(&path, &d.layers, &edited, &opts);
@@ -1288,7 +1288,7 @@ fn a_preset_that_cant_be_deleted_stays_in_the_list() {
 
 #[test]
 fn values_list_shape() {
-    let j = |v: Value| Content::Json { value: v, pretty: true };
+    let j = |v: Value| Content::Json { value: v.into(), pretty: true };
     let same = |a: Value, b: Value| same_values_list(&j(a), &j(b));
     assert!(same(json!({"a": 1, "b": [true, "x"]}), json!({"a": 2.5, "b": [false, "y"]})));
     assert!(same(json!({"o": {"name": "A", "hp": 1}}), json!({"o": {"name": "A", "hp": 9}})));

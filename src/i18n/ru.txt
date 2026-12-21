@@ -40417,3 +40417,9 @@ Learn
 
 Learn ability
 = Изучить умение
+
+This save ({0} MB) is too big to open as a tree in the browser version, so it is shown as hex. Use the desktop app for this one, or use Value search.
+= Это сохранение ({0} МБ) слишком велико, чтобы открыть его деревом в браузерной версии, поэтому оно показано в шестнадцатеричном виде. Используйте для него настольное приложение или поиск значения.
+
+it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
+= он слишком велик для браузерной версии ({0} МБ, а предел {1} МБ). Используйте для него настольное приложение.

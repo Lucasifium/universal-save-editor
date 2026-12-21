@@ -413,8 +413,7 @@ pub(super) fn body_leaves(b: &mut Builder, view: &mut Value) -> Bodies {
     }
     if out.galaxy.is_some() {
         let at = out.galaxy.as_ref().unwrap().end;
-        b.editable.insert("/new_systems".into(), b.leaves.len());
-        b.leaf_ptrs.push("/new_systems".into());
+        super::add_leaf(&mut b.editable, &mut b.leaf_ptrs, "/new_systems", b.leaves.len());
         b.leaves.push(Leaf { start: at, end: at, kind: Kind::Systems });
         // Moved on with each new system.
         b.editable.remove("/last_created_system");
@@ -450,7 +449,7 @@ pub(super) fn body_leaves(b: &mut Builder, view: &mut Value) -> Bodies {
     }
     out.surveys.sort_by_key(|s| s.0);
     // Its entries are written by the game; the editor only adds to it.
-    let surveyed: Vec<String> = b.leaf_ptrs.iter().filter(|p| p.starts_with("/country/") && p.contains("/surveyed_deposit_holders/")).cloned().collect();
+    let surveyed: Vec<String> = b.leaf_ptrs.iter().map(|&n| b.editable.ptr(n)).filter(|p| p.starts_with("/country/") && p.contains("/surveyed_deposit_holders/")).collect();
     for p in surveyed {
         b.editable.remove(&p);
     }
@@ -566,8 +565,7 @@ pub(super) fn body_leaves(b: &mut Builder, view: &mut Value) -> Bodies {
                 new_deposits.push(pk.clone());
                 let ptr = format!("{base}/new_deposits");
                 let at = stmt(entry).0;
-                b.editable.insert(ptr.clone(), b.leaves.len());
-                b.leaf_ptrs.push(ptr);
+                super::add_leaf(&mut b.editable, &mut b.leaf_ptrs, &ptr, b.leaves.len());
                 b.leaves.push(Leaf { start: at, end: at, kind: Kind::Deposits(pid) });
                 drop_leaves.push(format!("{base}/deposits/"));
             }
@@ -597,8 +595,7 @@ pub(super) fn body_leaves(b: &mut Builder, view: &mut Value) -> Bodies {
         let text = sys_out.bodies.iter().map(u32::to_string).collect::<Vec<_>>().join(" ");
         let kept: Map<String, Value> = sys_out.bodies.iter().filter_map(|id| sys_out.kept.get(id).map(|w| (id.to_string(), Value::from(*w)))).collect();
         let ptr = format!("/galactic_object/{sid}/bodies");
-        b.editable.insert(ptr.clone(), b.leaves.len());
-        b.leaf_ptrs.push(ptr);
+        super::add_leaf(&mut b.editable, &mut b.leaf_ptrs, &ptr, b.leaves.len());
         b.leaves.push(Leaf { start: sys_out.after, end: sys_out.after, kind: Kind::Bodies(out.systems.len()) });
         obj.insert("bodies".into(), Value::from(text));
         obj.insert("kept_bodies".into(), Value::Object(kept));
@@ -630,7 +627,8 @@ pub(super) fn body_leaves(b: &mut Builder, view: &mut Value) -> Bodies {
     // The `planet=` lines and `moons` lists are written through `bodies`.
     if !drop_leaves.is_empty() {
         let drop: HashSet<&str> = drop_leaves.iter().map(String::as_str).collect();
-        for p in &b.leaf_ptrs {
+        for &n in &b.leaf_ptrs {
+            let p = b.editable.ptr(n);
             let hit = match p.rsplit_once('/') {
                 Some((head, last)) => {
                     // "/galactic_object/N/planet (2)" → "/galactic_object/N/planet"
@@ -640,7 +638,7 @@ pub(super) fn body_leaves(b: &mut Builder, view: &mut Value) -> Bodies {
                 None => false,
             };
             if hit {
-                b.editable.remove(p);
+                b.editable.remove(&p);
             }
         }
     }
@@ -1063,17 +1061,17 @@ pub(super) fn name_leaves(b: &mut Builder, view: &mut Value) {
         let Some(Value::Object(obj)) = view.pointer_mut(&base) else { continue };
         obj.insert("new_name".into(), Value::from(""));
         let ptr = format!("{base}/new_name");
-        b.editable.insert(ptr.clone(), b.leaves.len());
-        b.leaf_ptrs.push(ptr);
+        super::add_leaf(&mut b.editable, &mut b.leaf_ptrs, &ptr, b.leaves.len());
         b.leaves.push(Leaf { start: open, end: close, kind: Kind::Name });
         inner.push(format!("{base}/name/"));
     }
     // The old name's own values are written through `new_name`.
     let inner: HashSet<String> = inner.into_iter().collect();
-    for p in &b.leaf_ptrs {
+    for &n in &b.leaf_ptrs {
+        let p = b.editable.ptr(n);
         if let Some(i) = p.find("/name/") {
             if inner.contains(&p[..i + 6]) {
-                b.editable.remove(p);
+                b.editable.remove(&p);
             }
         }
     }

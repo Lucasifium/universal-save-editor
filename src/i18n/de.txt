@@ -40418,3 +40418,9 @@ Learn
 
 Learn ability
 = Fähigkeit lernen
+
+This save ({0} MB) is too big to open as a tree in the browser version, so it is shown as hex. Use the desktop app for this one, or use Value search.
+= Dieser Spielstand ({0} MB) ist zu groß, um ihn in der Browser-Version als Baum zu öffnen, und wird daher als Hex angezeigt. Verwenden Sie dafür die Desktop-App oder die Wertsuche.
+
+it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
+= sie ist zu groß für die Browser-Version ({0} MB, höchstens {1} MB). Verwenden Sie dafür die Desktop-App.

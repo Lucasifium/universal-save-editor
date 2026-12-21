@@ -54,7 +54,59 @@ mod imp {
     }
 }
 
-#[cfg(not(any(target_os = "linux", target_os = "android", windows, target_os = "macos")))]
+/// The browser gives a page at most 4 GB, and running out of it ends the program there and then.
+/// Nothing tells how much is left, so what the program holds is counted as it is handed out.
+#[cfg(target_arch = "wasm32")]
+mod imp {
+    use std::alloc::{GlobalAlloc, Layout, System};
+    use std::sync::atomic::{AtomicUsize, Ordering::Relaxed};
+
+    /// Less than the 4 GB: a list that grows needs room for its old and its new copy, and freed
+    /// memory comes back in pieces.
+    const USABLE: u64 = 3 << 30;
+
+    static HELD: AtomicUsize = AtomicUsize::new(0);
+
+    struct Counted;
+
+    #[global_allocator]
+    static ALLOC: Counted = Counted;
+
+    unsafe impl GlobalAlloc for Counted {
+        unsafe fn alloc(&self, l: Layout) -> *mut u8 {
+            let p = System.alloc(l);
+            if !p.is_null() {
+                HELD.fetch_add(l.size(), Relaxed);
+            }
+            p
+        }
+        unsafe fn alloc_zeroed(&self, l: Layout) -> *mut u8 {
+            let p = System.alloc_zeroed(l);
+            if !p.is_null() {
+                HELD.fetch_add(l.size(), Relaxed);
+            }
+            p
+        }
+        unsafe fn dealloc(&self, p: *mut u8, l: Layout) {
+            System.dealloc(p, l);
+            HELD.fetch_sub(l.size(), Relaxed);
+        }
+        unsafe fn realloc(&self, p: *mut u8, l: Layout, size: usize) -> *mut u8 {
+            let q = System.realloc(p, l, size);
+            if !q.is_null() {
+                HELD.fetch_add(size, Relaxed);
+                HELD.fetch_sub(l.size(), Relaxed);
+            }
+            q
+        }
+    }
+
+    pub fn available() -> Option<u64> {
+        Some(USABLE.saturating_sub(HELD.load(Relaxed) as u64))
+    }
+}
+
+#[cfg(not(any(target_os = "linux", target_os = "android", windows, target_os = "macos", target_arch = "wasm32")))]
 mod imp {
     pub fn available() -> Option<u64> {
         None
@@ -62,11 +114,127 @@ mod imp {
 }
 
 /// What a tree may cost: most of the free memory, leaving room for the window and the rest.
-/// Where the free memory can't be told (the browser) the old fixed ceiling stays.
-pub fn tree_budget() -> u64 {
+/// Where the free memory can't be told, a fixed ceiling.
+fn tree_budget() -> u64 {
     const FALLBACK: u64 = 5 << 30;
     match available() {
         Some(a) => a / 10 * 6,
         None => FALLBACK,
+    }
+}
+
+/// What one value costs with its path, its row in the Values list, its place in the file, and
+/// the second tree the first edit makes to show what changed: measured on real XML, SQLite and
+/// Unreal saves (`stress::measure_samples`). What the budget leaves free holds the third tree
+/// that checks a save after it is written.
+const BYTES_PER_VALUE: u64 = 750;
+
+/// How many values a tree may hold: what the free memory lets it. The tests set it lower.
+pub fn most_values() -> u64 {
+    #[cfg(test)]
+    if let Some(n) = TEST_LIMIT.with(|c| c.get()) {
+        return n;
+    }
+    tree_budget() / BYTES_PER_VALUE
+}
+
+/// Does a text of `len` bytes that holds `values` values fit as a tree? When it doesn't, the
+/// reader gives up on it and the window says why.
+pub fn text_fits(len: usize, values: impl FnOnce() -> u64) -> bool {
+    #[cfg(test)]
+    let small = TEST_LIMIT.with(|c| c.get()).is_none() && len < 1 << 20;
+    #[cfg(not(test))]
+    let small = len < 1 << 20;
+    if small {
+        return true;
+    }
+    let most = most_values();
+    // Every value takes at least a byte.
+    if len as u64 <= most || values() <= most {
+        return true;
+    }
+    crate::progress::note_too_big(len);
+    false
+}
+
+#[cfg(test)]
+thread_local! {
+    static TEST_LIMIT: std::cell::Cell<Option<u64>> = const { std::cell::Cell::new(None) };
+}
+
+/// Runs `f` as if the free memory held a tree of `most` values.
+#[cfg(test)]
+pub fn with_most_values<T>(most: u64, f: impl FnOnce() -> T) -> T {
+    TEST_LIMIT.with(|c| c.set(Some(most)));
+    let r = f();
+    TEST_LIMIT.with(|c| c.set(None));
+    r
+}
+
+#[cfg(test)]
+mod tests {
+    use crate::formats::{decode_with, encode, Content, Options};
+    use serde_json::Value;
+
+    /// Opens `raw`, builds its Values list and changes the last hull, and gives the most bytes held
+    /// at once for each of its values, not counting the copies of the text itself.
+    fn cost(raw: &[u8], ext: &str) -> usize {
+        let opts = Options { ext: ext.into(), ..Default::default() };
+        let (rows, peak) = crate::alloc_count::peak(|| {
+            let mut d = decode_with(raw, &opts);
+            let first = d.content.clone();
+            let model = match &d.content {
+                Content::Tree(t) => crate::values_view::build(&t.view, &Default::default(), Some(&t.editable)),
+                Content::Json { value, .. } => crate::values_view::build(value, &Default::default(), None),
+                _ => panic!("opens as a tree"),
+            };
+            let last = (0..model.rows.len()).rev().find(|&i| model.rows[i].raw_key().ends_with("hull")).expect("a hull");
+            let edit = &model.ptr(last);
+            match &mut d.content {
+                Content::Tree(t) => drop(t.set(edit, Value::from(7)).expect("can be changed")),
+                Content::Json { value, .. } => *value.pointer_mut(edit).expect("is there") = Value::from(7),
+                _ => {}
+            }
+            assert!(encode(&d.layers, &d.content).expect("saves") != raw, "the change is saved");
+            assert!(encode(&d.layers, &first).expect("saves") == raw, "the copy kept to compare with stays as it was");
+            model.rows.len()
+        });
+        peak.saturating_sub(3 * raw.len()) / rows
+    }
+
+    /// What the tree of a big save costs must stay within what `text_fits` reckons with.
+    #[test]
+    fn a_big_save_costs_no_more_than_the_budget_expects() {
+        let mut xml = String::from("<save version=\"1\">");
+        for i in 0..20_000 {
+            xml.push_str(&format!("<ship id=\"[0x{i:x}]\" class=\"ship_m\" hull=\"{}\"><cargo ware=\"energycells\" amount=\"{}\"/></ship>", i * 3, i % 900));
+        }
+        xml.push_str("</save>");
+        let each = cost(xml.as_bytes(), "xml");
+        assert!(each as u64 <= super::BYTES_PER_VALUE, "XML: {each} bytes for each value");
+        println!("XML {each}");
+
+        let ships: Vec<Value> = (0..20_000).map(|i| serde_json::json!({"id": i, "class": "ship_m", "hull": i * 3, "cargo": {"ware": "energycells", "amount": i % 900}})).collect();
+        let json = serde_json::json!({ "ships": ships }).to_string();
+        let each = cost(json.as_bytes(), "json");
+        assert!(each as u64 <= super::BYTES_PER_VALUE, "JSON: {each} bytes for each value");
+        println!("JSON {each}");
+    }
+
+    #[test]
+    fn a_json_save_too_big_for_the_free_memory_is_shown_as_hex_and_says_why() {
+        let json = br#"{"a": [1, 2, 3, 4, 5], "b": {"c": 1}}"#;
+        let d = super::with_most_values(3, || decode_with(json, &Options::default()));
+        assert!(matches!(d.content, Content::Binary(_)));
+        assert!(d.hint.is_some_and(|h| h.contains("too big")));
+        assert!(matches!(decode_with(json, &Options::default()).content, Content::Json { .. }));
+    }
+
+    #[test]
+    fn an_xml_save_too_big_for_the_free_memory_is_shown_as_hex_and_says_why() {
+        let xml = b"<save><a x=\"1\" y=\"2\" z=\"3\"/><b x=\"1\" y=\"2\" z=\"3\"/></save>\n";
+        let d = super::with_most_values(3, || decode_with(xml, &Options::default()));
+        assert!(matches!(d.content, Content::Binary(_)));
+        assert!(d.hint.is_some_and(|h| h.contains("too big")));
     }
 }

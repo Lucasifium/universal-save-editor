@@ -4,6 +4,7 @@
 use crate::i18n::{tr, trf};
 use crate::json_view::pointer_escape;
 use crate::names::{self, Names};
+use crate::pointers::{PtrMap, ROOT};
 use crate::theme;
 use crate::widgets;
 use eframe::egui::{self, text::LayoutJob, Align, FontId, Layout, RichText, Sense, TextFormat, Ui};
@@ -23,27 +24,87 @@ struct Label {
     name_lc_len: usize,
 }
 
-/// The "where" text of a row ("Party › Actor 1"), shared by all scalars of one container.
-struct Context {
+/// Between the names of a row's "where" text ("Party › Actor 1").
+const CONTEXT_SEP: &str = " \u{203A} ";
+
+/// The "where" text of every row, kept as a tree of the containers' names: written out in full
+/// for each container it can take more room than the save itself. A container always comes
+/// after the one it is in, and before any that are beside it.
+struct Contexts {
     text: String,
-    lc: String,
+    /// The container each one is in, and where its name ends in `text`. The first is the top.
+    nodes: Vec<(u32, usize)>,
+}
+
+impl Default for Contexts {
+    fn default() -> Self {
+        Contexts { text: String::new(), nodes: vec![(0, 0)] }
+    }
+}
+
+impl Contexts {
+    fn add(&mut self, parent: u32, name: &str) -> u32 {
+        self.text.push_str(name);
+        self.nodes.push((parent, self.text.len()));
+        (self.nodes.len() - 1) as u32
+    }
+
+    fn name(&self, i: usize) -> &str {
+        &self.text[self.nodes[i - 1].1..self.nodes[i].1]
+    }
+
+    fn full(&self, i: u32) -> String {
+        let mut names = Vec::new();
+        let mut at = i as usize;
+        while at != 0 {
+            names.push(self.name(at));
+            at = self.nodes[at].0 as usize;
+        }
+        names.reverse();
+        names.join(CONTEXT_SEP)
+    }
+
+    /// For each container, does its text contain `needle` (lower-cased)?
+    fn matching(&self, needle: &str) -> Vec<bool> {
+        let mut out = vec![needle.is_empty()];
+        // The lower-cased text of the container being looked at, and how long it was in each
+        // container around it.
+        let mut lc = String::new();
+        let mut around = vec![(0u32, 0usize)];
+        for i in 1..self.nodes.len() {
+            let parent = self.nodes[i].0;
+            while around.last().is_some_and(|a| a.0 != parent) {
+                around.pop();
+            }
+            lc.truncate(around.last().map_or(0, |a| a.1));
+            if parent != 0 {
+                lc.push_str(CONTEXT_SEP);
+            }
+            lc.push_str(&self.name(i).to_lowercase());
+            around.push((i as u32, lc.len()));
+            out.push(lc.contains(needle));
+        }
+        out
+    }
 }
 
 pub struct Row {
-    pub ptr: Arc<str>,
-    pub section: usize,
+    /// Its place in `Model::by_ptr`, which gives its pointer (`Model::ptr`).
+    node: u32,
+    section: u32,
     pub editable: bool,
     label: Arc<Label>,
-    context: Arc<Context>,
+    /// Its place in `Model::contexts`.
+    context: u32,
 }
 
 impl Row {
-    pub fn name(&self) -> &str {
-        &self.label.name
+    pub fn section(&self) -> usize {
+        self.section as usize
     }
 
-    pub fn context(&self) -> &str {
-        &self.context.text
+    pub fn name(&self) -> &str {
+        &self.label.name
     }
 
     pub fn raw_key(&self) -> &str {
@@ -61,9 +122,27 @@ pub struct Section {
 pub struct Model {
     pub sections: Vec<Section>,
     pub rows: Vec<Row>,
-    pub by_ptr: HashMap<Arc<str>, usize>,
+    pub by_ptr: PtrMap,
+    contexts: Contexts,
     /// Rows for the "Common edits" group (money, levels...), best first.
     pub common: Vec<usize>,
+}
+
+impl Model {
+    /// The pointer of row `i`.
+    pub fn ptr(&self, i: usize) -> String {
+        self.by_ptr.ptr(self.rows[i].node)
+    }
+
+    /// Where row `i` is, by the names of the containers it is in ("Party › Actor 1").
+    pub fn context(&self, i: usize) -> String {
+        self.contexts.full(self.rows[i].context)
+    }
+
+    /// The value of row `i` in `root`.
+    pub fn value<'a>(&self, root: &'a Value, i: usize) -> Option<&'a Value> {
+        self.by_ptr.look_up(root, self.rows[i].node)
+    }
 }
 
 #[derive(Clone, Copy)]
@@ -114,14 +193,12 @@ fn is_scalar(v: &Value) -> bool {
 
 struct Builder<'a> {
     names: &'a Names,
-    editable: Option<&'a HashMap<String, usize>>,
+    editable: Option<&'a PtrMap>,
     model: Model,
     /// The pointer of the node being visited; children append to it and truncate back.
     ptr: String,
-    /// Labels of the containers above the node being visited.
-    context: Vec<String>,
-    /// The shared context text for each depth of `context`, made when its first row needs it.
-    context_text: Vec<Option<Arc<Context>>>,
+    /// The container being visited, in `Model::contexts`.
+    context: u32,
     /// Labels by raw key, for rows whose label comes from the key alone.
     labels: HashMap<String, Arc<Label>>,
 }
@@ -135,24 +212,36 @@ fn new_label(name: String, raw_key: &str) -> Arc<Label> {
     Arc::new(Label { lc, name_lc_len, name, raw_key: raw_key.to_string() })
 }
 
+/// Where the node being visited is in the rows' pointers and in the editable ones.
+#[derive(Clone, Copy)]
+struct At {
+    row: u32,
+    editable: Option<u32>,
+}
+
+const TOP: At = At { row: ROOT, editable: Some(ROOT) };
+
 impl Builder<'_> {
     fn section(&mut self, title: String, advanced: bool) -> usize {
         self.model.sections.push(Section { lc: title.to_lowercase(), title, advanced });
         self.model.sections.len() - 1
     }
 
-    fn push_context(&mut self, label: String) {
-        self.context.push(label);
-        self.context_text.push(None);
+    /// Visit the entry `k` of the object at `at`, whose pointer is `self.ptr`.
+    fn member(&mut self, v: &Value, k: &str, section: usize, is_section_root: bool, at: At) {
+        let len = self.ptr.len();
+        self.ptr.push('/');
+        push_escaped(&mut self.ptr, k);
+        let below = At {
+            row: self.model.by_ptr.child_or_add(at.row, &self.ptr[len + 1..]),
+            editable: at.editable.and_then(|n| self.editable?.child(n, k)),
+        };
+        self.collect(v, k, section, is_section_root, below);
+        self.ptr.truncate(len);
     }
 
-    fn pop_context(&mut self) {
-        self.context.pop();
-        self.context_text.pop();
-    }
-
-    /// Visit `v`, whose key is `key` and whose pointer is `self.ptr`.
-    fn collect(&mut self, v: &Value, key: &str, section: usize, is_section_root: bool) {
+    /// Visit `v`, whose key is `key` and whose pointer is `self.ptr`, also given as `at`.
+    fn collect(&mut self, v: &Value, key: &str, section: usize, is_section_root: bool, at: At) {
         let hide = self.names.hide_meta;
         if hide && (key == "@c" || key == "@") {
             return;
@@ -160,32 +249,29 @@ impl Builder<'_> {
         // RPG Maker wraps lists in a "_data" field; it adds nothing for the reader.
         let is_section_root = is_section_root || (hide && key == "_data");
         let len = self.ptr.len();
+        let outer = self.context;
         match v {
             Value::Object(map) => {
                 if hide && map.contains_key("@a") && map.keys().all(|k| k == "@a" || k == "@c" || k == "@") {
                     self.ptr.push_str("/@a");
-                    self.collect(&map["@a"], key, section, is_section_root);
+                    let below = At { row: self.model.by_ptr.child_or_add(at.row, "@a"), editable: at.editable.and_then(|n| self.editable?.child(n, "@a")) };
+                    self.collect(&map["@a"], key, section, is_section_root, below);
                     self.ptr.truncate(len);
                     return;
                 }
                 if !is_section_root {
                     let label = names::node_label(self.names, key, &self.ptr, v);
-                    self.push_context(label);
+                    self.context = self.model.contexts.add(outer, &label);
                 }
                 for (k, c) in map {
-                    self.ptr.push('/');
-                    push_escaped(&mut self.ptr, k);
-                    self.collect(c, k, section, false);
-                    self.ptr.truncate(len);
+                    self.member(c, k, section, false, at);
                 }
-                if !is_section_root {
-                    self.pop_context();
-                }
+                self.context = outer;
             }
             Value::Array(arr) => {
                 if !is_section_root {
                     let label = names::node_label(self.names, key, &self.ptr, v);
-                    self.push_context(label);
+                    self.context = self.model.contexts.add(outer, &label);
                 }
                 let mut index = String::new();
                 for (i, c) in arr.iter().enumerate() {
@@ -193,12 +279,11 @@ impl Builder<'_> {
                     let _ = write!(index, "{i}");
                     self.ptr.push('/');
                     self.ptr.push_str(&index);
-                    self.collect(c, &index, section, false);
+                    let below = At { row: self.model.by_ptr.item_or_add(at.row, i), editable: at.editable.and_then(|n| self.editable?.item(n, i)) };
+                    self.collect(c, &index, section, false, below);
                     self.ptr.truncate(len);
                 }
-                if !is_section_root {
-                    self.pop_context();
-                }
+                self.context = outer;
             }
             Value::Null => {}
             _ => {
@@ -214,20 +299,9 @@ impl Builder<'_> {
                         }
                     },
                 };
-                let depth = self.context.len();
-                let context = match &self.context_text[depth] {
-                    Some(c) => c.clone(),
-                    None => {
-                        let text = self.context.join(" \u{203A} ");
-                        let c = Arc::new(Context { lc: text.to_lowercase(), text });
-                        self.context_text[depth] = Some(c.clone());
-                        c
-                    }
-                };
-                let editable = self.editable.is_none_or(|e| e.contains_key(self.ptr.as_str()));
-                let ptr: Arc<str> = Arc::from(self.ptr.as_str());
-                self.model.by_ptr.insert(ptr.clone(), self.model.rows.len());
-                self.model.rows.push(Row { ptr, section, editable, label, context });
+                let editable = self.editable.is_none_or(|e| at.editable.is_some_and(|n| e.value(n).is_some()));
+                self.model.by_ptr.set(at.row, self.model.rows.len());
+                self.model.rows.push(Row { node: at.row, section: section as u32, editable, label, context: self.context });
             }
         }
     }
@@ -242,17 +316,14 @@ fn push_escaped(ptr: &mut String, key: &str) {
     }
 }
 
-pub fn build(root: &Value, names: &Names, editable: Option<&HashMap<String, usize>>) -> Model {
-    let mut b = Builder { names, editable, model: Model::default(), ptr: String::new(), context: Vec::new(), context_text: vec![None], labels: HashMap::new() };
+pub fn build(root: &Value, names: &Names, editable: Option<&PtrMap>) -> Model {
+    let mut b = Builder { names, editable, model: Model::default(), ptr: String::new(), context: 0, labels: HashMap::new() };
     match root {
         Value::Object(map) => {
             if map.values().any(is_scalar) {
                 let general = b.section("General".into(), false);
                 for (k, v) in map.iter().filter(|(_, v)| is_scalar(v)) {
-                    b.ptr.clear();
-                    b.ptr.push('/');
-                    push_escaped(&mut b.ptr, k);
-                    b.collect(v, k, general, false);
+                    b.member(v, k, general, false, TOP);
                 }
             }
             let mut keys: Vec<&String> = map.iter().filter(|(_, v)| !is_scalar(v)).map(|(k, _)| k).collect();
@@ -264,14 +335,12 @@ pub fn build(root: &Value, names: &Names, editable: Option<&HashMap<String, usiz
                 let ptr = format!("/{}", pointer_escape(k));
                 let title = names::node_label(names, k, &ptr, &map[k]);
                 let s = b.section(title, names.advanced.iter().any(|a| a == k));
-                b.ptr = ptr;
-                b.collect(&map[k], k, s, true);
+                b.member(&map[k], k, s, true, TOP);
             }
         }
         other => {
             let s = b.section("Values".into(), false);
-            b.ptr.clear();
-            b.collect(other, "", s, true);
+            b.collect(other, "", s, true, TOP);
         }
     }
     let mut model = b.model;
@@ -286,9 +355,9 @@ fn common_rows(model: &Model, root: &Value) -> Vec<usize> {
         .rows
         .iter()
         .enumerate()
-        .filter(|(_, r)| r.editable && !model.sections[r.section].advanced)
+        .filter(|(_, r)| r.editable && !model.sections[r.section()].advanced)
         .filter_map(|(i, r)| Some((crate::pins::common_rank(r.raw_key())?, i)))
-        .filter(|&(_, i)| root.pointer(&model.rows[i].ptr).is_some_and(Value::is_number))
+        .filter(|&(_, i)| model.value(root, i).is_some_and(Value::is_number))
         .collect();
     hits.sort_unstable();
     // Item counts can run to thousands: a few of them, so the rest of the group shows too.
@@ -300,15 +369,23 @@ fn common_rows(model: &Model, root: &Value) -> Vec<usize> {
     hits.into_iter().take(crate::pins::MAX_COMMON).map(|(_, i)| i).collect()
 }
 
-impl Row {
-    /// Does the row's name, context, key or section title contain `needle` (lower-cased)?
-    fn text_matches(&self, section: &Section, needle: &str) -> bool {
+/// A search: the lower-cased text, and which containers' names it is found in.
+struct Search<'a> {
+    needle: &'a str,
+    contexts: Vec<bool>,
+}
+
+impl Search<'_> {
+    /// Is it in the name, context, key or section title of row `i`?
+    fn text_matches(&self, model: &Model, i: usize) -> bool {
+        let (row, needle) = (&model.rows[i], self.needle);
+        let section = &model.sections[row.section()];
         if needle.contains('\n') {
             // Matches may span the line breaks between the parts; keep the joined text's answer.
-            let (name, key) = self.label.lc.split_at(self.label.name_lc_len);
-            return format!("{name}\n{}{key}\n{}", self.context.lc, section.lc).contains(needle);
+            let (name, key) = row.label.lc.split_at(row.label.name_lc_len);
+            return format!("{name}\n{}{key}\n{}", model.context(i).to_lowercase(), section.lc).contains(needle);
         }
-        self.label.lc.contains(needle) || self.context.lc.contains(needle) || section.lc.contains(needle)
+        row.label.lc.contains(needle) || self.contexts[row.context as usize] || section.lc.contains(needle)
     }
 }
 
@@ -355,15 +432,16 @@ pub fn filter_with(model: &Model, root: &Value, needle: &str, advanced: bool, co
             group(Group::Pinned, pinned, &mut out);
         }
     }
+    let search = Search { needle: &needle, contexts: if needle.is_empty() { Vec::new() } else { model.contexts.matching(&needle) } };
     let mut start = 0;
     while start < model.rows.len() {
-        let sec = model.rows[start].section;
-        let end = model.rows[start..].iter().position(|r| r.section != sec).map_or(model.rows.len(), |p| start + p);
+        let sec = model.rows[start].section();
+        let end = model.rows[start..].iter().position(|r| r.section() != sec).map_or(model.rows.len(), |p| start + p);
         let section = &model.sections[sec];
         if advanced || !section.advanced {
             let wanted = |i: usize| {
                 let r = &model.rows[i];
-                (advanced || r.editable) && (needle.is_empty() || r.text_matches(section, &needle) || root.pointer(&r.ptr).is_some_and(|v| value_contains(v, &needle)))
+                (advanced || r.editable) && (needle.is_empty() || search.text_matches(model, i) || model.value(root, i).is_some_and(|v| value_contains(v, &needle)))
             };
             let hits: Vec<usize> = if needle.is_empty() || end - start < PARALLEL_ROWS {
                 (start..end).filter(|&i| wanted(i)).collect()
@@ -524,8 +602,9 @@ pub fn show(ui: &mut Ui, model: &Model, disp: &[Disp], collapsed: &HashSet<usize
                             let values: Vec<(String, Value)> = model
                                 .rows
                                 .iter()
-                                .filter(|r| r.section == sec && r.editable)
-                                .filter_map(|r| Some((r.ptr.to_string(), ctx.root.pointer(&r.ptr)?.clone())))
+                                .enumerate()
+                                .filter(|(_, r)| r.section() == sec && r.editable)
+                                .filter_map(|(i, _)| Some((model.ptr(i), model.value(ctx.root, i)?.clone())))
                                 .collect();
                             ctx.copy = Some((s.title.clone(), values));
                             ui.close_menu();
@@ -614,18 +693,20 @@ fn pin_button(ui: &mut Ui, pinned: bool, row_hovered: bool) -> egui::Response {
 fn value_row(ui: &mut Ui, model: &Model, i: usize, full_w: f32, name_w: f32, extra: bool, ctx: &mut ViewCtx) {
     let row_rect = egui::Rect::from_min_size(ui.cursor().min, egui::vec2(full_w, ROW_H));
     let r = &model.rows[i];
-    let section = &model.sections[r.section].title;
+    let ptr = model.ptr(i);
+    let section = &model.sections[r.section()].title;
     // ("General" holds the values at the top of the save: naming it adds nothing.)
-    let context = match (extra && section != "General", r.context().is_empty()) {
+    let where_ = model.context(i);
+    let context = match (extra && section != "General", where_.is_empty()) {
         (true, true) => section.clone(),
-        (true, false) => format!("{section} \u{203A} {}", r.context()),
-        (false, _) => r.context().to_string(),
+        (true, false) => format!("{section} \u{203A} {where_}"),
+        (false, _) => where_,
     };
-    let Some(v) = ctx.root.pointer(&r.ptr) else {
+    let Some(v) = ctx.root.pointer(&ptr) else {
         ui.allocate_exact_size(egui::vec2(full_w, ROW_H), Sense::hover());
         return;
     };
-    let modified = ctx.baseline.pointer(&r.ptr) != Some(v);
+    let modified = ctx.baseline.pointer(&ptr) != Some(v);
     let hovered = ui.rect_contains_pointer(row_rect);
     if hovered {
         ui.painter().rect_filled(row_rect, 6.0, ui.visuals().faint_bg_color);
@@ -666,11 +747,11 @@ fn value_row(ui: &mut Ui, model: &Model, i: usize, full_w: f32, name_w: f32, ext
             let label = ui.add(egui::Label::new(job).truncate().sense(Sense::click()));
             label.context_menu(|ui| {
                 if ui.button(tr("Copy for another save")).on_hover_text(tr("Then paste it into another open save (or another field)")).clicked() {
-                    ctx.copy = Some((r.name().to_string(), vec![(r.ptr.to_string(), v.clone())]));
+                    ctx.copy = Some((r.name().to_string(), vec![(ptr.clone(), v.clone())]));
                     ui.close_menu();
                 }
                 if ctx.can_paste_one && r.editable && ui.button(tr("Paste here")).clicked() {
-                    ctx.paste_at = Some(r.ptr.to_string());
+                    ctx.paste_at = Some(ptr.clone());
                     ui.close_menu();
                 }
                 if let Some(p) = pinned {
@@ -686,36 +767,36 @@ fn value_row(ui: &mut Ui, model: &Model, i: usize, full_w: f32, name_w: f32, ext
                     ui.label(trf("in {0}", &[&context]));
                 }
                 ui.weak(trf("key: {0}   ({1})", &[&r.raw_key(), &widgets::type_name(v)]));
-                ui.weak(trf("path: {0}", &[&r.ptr]));
-                if let Some(note) = ctx.tree.and_then(|t| crate::risks::note(&t.kind_name, &r.ptr)) {
+                ui.weak(trf("path: {0}", &[&ptr]));
+                if let Some(note) = ctx.tree.and_then(|t| crate::risks::note(&t.kind_name, &ptr)) {
                     ui.label(trf("Note: {0}", &[&note]));
                 }
             });
         });
         // Value column, leaving room for the revert and pin buttons.
         let w = (ui.available_width() - 120.0).clamp(120.0, 420.0);
-        let choices = if r.editable { ctx.tree.and_then(|t| t.choices(&r.ptr)) } else { None };
+        let choices = if r.editable { ctx.tree.and_then(|t| t.choices(&ptr)) } else { None };
         let opts = widgets::EditOpts { tree: ctx.tree, baseline: Some(ctx.baseline), name: Some(r.name()), spoken: None, kind: ctx.tree.map(|t| t.kind_name.as_str()), show_in_tree: true, reset_button: false };
         let edit = match (choices, v) {
-            (Some(list), Value::String(cur)) => widgets::choice_editor_named(ui, &r.ptr, cur, &list, w, r.name()),
+            (Some(list), Value::String(cur)) => widgets::choice_editor_named(ui, &ptr, cur, &list, w, r.name()),
             _ => {
-                let o = widgets::value_editor_ex(ui, &r.ptr, v, r.editable, w, &opts);
+                let o = widgets::value_editor_ex(ui, &ptr, v, r.editable, w, &opts);
                 if o.go_to_tree {
-                    ctx.show_in_tree = Some(r.ptr.to_string());
+                    ctx.show_in_tree = Some(ptr.clone());
                 }
                 o.edit
             }
         };
         if let Some(nv) = edit {
-            ctx.edits.push((r.ptr.to_string(), nv));
+            ctx.edits.push((ptr.clone(), nv));
         }
         if modified {
-            let old = ctx.baseline.pointer(&r.ptr).map(widgets::display).unwrap_or_default();
+            let old = ctx.baseline.pointer(&ptr).map(widgets::display).unwrap_or_default();
             let tip = trf("Revert to original: {0}", &[&old]);
             let btn = widgets::icon_button(ui, widgets::icon(ctx.has_icons, theme::icon::REVERT, tr("Revert")).size(12.0), &tip, &tip);
             if btn.clicked() {
-                if let Some(orig) = ctx.baseline.pointer(&r.ptr) {
-                    ctx.edits.push((r.ptr.to_string(), orig.clone()));
+                if let Some(orig) = ctx.baseline.pointer(&ptr) {
+                    ctx.edits.push((ptr.clone(), orig.clone()));
                 }
             }
         }
@@ -807,6 +888,17 @@ mod tests {
     }
 
     #[test]
+    fn a_search_finds_rows_by_the_places_they_are_in() {
+        let model = build(&big_doc(), &Names::default(), None);
+        for needle in ["hero 12", "equips", "0 \u{203a} eq", "#12 hero 12 \u{203a} equips \u{203a} #3", "events \u{203a} #1", " \u{203a} ", "none of them"] {
+            let found = model.contexts.matching(needle);
+            for (i, row) in model.rows.iter().enumerate() {
+                assert_eq!(found[row.context as usize], model.context(i).to_lowercase().contains(needle), "{needle:?} in {:?}", model.context(i));
+            }
+        }
+    }
+
+    #[test]
     fn model_rows_and_search() {
         let doc = big_doc();
         let model = build(&doc, &Names::default(), None);
@@ -814,7 +906,7 @@ mod tests {
         assert_eq!(model.sections.iter().map(|s| s.title.as_str()).collect::<Vec<_>>(), ["General", "Actors", "Switches", "Map"]);
         let show = |i: usize| {
             let r = &model.rows[i];
-            format!("{}|{}|{}|{}|{}|{}", r.ptr, r.section, r.context(), r.name(), r.raw_key(), r.editable)
+            format!("{}|{}|{}|{}|{}|{}", model.ptr(i), r.section(), model.context(i), r.name(), r.raw_key(), r.editable)
         };
         assert_eq!(show(0), "/gold|0||Gold|gold|true");
         assert_eq!(show(1), "/playTime|0||Play Time|playTime|true");
@@ -824,9 +916,10 @@ mod tests {
         assert_eq!(show(2 + 299 * 6 + 2), "/actors/299/maxHp|1|#299 Hero 299|Max HP|maxHp|true");
         assert_eq!(show(2 + 1800), "/switches/switch_0|2||Switch 0|switch_0|true");
         assert_eq!(show(2 + 1800 + 200 + 4), "/map/events/1/1|3|Events \u{203A} #1|#1|1|true");
-        for (i, r) in model.rows.iter().enumerate() {
-            assert_eq!(model.by_ptr[&r.ptr], i);
-            assert_eq!(doc.pointer(&r.ptr).is_some(), true, "{}", r.ptr);
+        for i in 0..model.rows.len() {
+            let ptr = model.ptr(i);
+            assert_eq!(model.by_ptr[&ptr], i);
+            assert!(doc.pointer(&ptr).is_some_and(|v| model.value(&doc, i) == Some(v)), "{ptr}");
         }
         // Rows with the same key share one label.
         assert!(Arc::ptr_eq(&model.rows[2 + 3].label, &model.rows[2 + 6 + 3].label));
@@ -836,9 +929,9 @@ mod tests {
                 .into_iter()
                 .map(|d| match d {
                     Disp::Header(s, n) => format!("[{} {n}]", model.sections[s].title),
-                    Disp::Item(i) => model.rows[i].ptr.to_string(),
+                    Disp::Item(i) => model.ptr(i),
                     Disp::Group(g, n) => format!("<{g:?} {n}>"),
-                    Disp::Extra(i) => format!("+{}", model.rows[i].ptr),
+                    Disp::Extra(i) => format!("+{}", model.ptr(i)),
                 })
                 .collect()
         };
@@ -861,7 +954,7 @@ mod tests {
         assert_eq!(items("switch_5\nswitches", true), ["[Switches 1]", "/switches/switch_5"]);
 
         // Read-only rows are left out unless advanced rows are shown.
-        let editable: HashMap<String, usize> = [("/gold".to_string(), 0)].into_iter().collect();
+        let editable: PtrMap = [("/gold", 0)].into_iter().collect();
         let ro = build(&doc, &Names::default(), Some(&editable));
         assert_eq!(ro.rows.iter().filter(|r| r.editable).count(), 1);
         assert_eq!(filter(&ro, &doc, "", false, &HashSet::new()).len(), 2);
@@ -876,14 +969,14 @@ mod tests {
             d.iter()
                 .map(|d| match *d {
                     Disp::Header(s, n) => format!("[{} {n}]", model.sections[s].title),
-                    Disp::Item(i) => model.rows[i].ptr.to_string(),
+                    Disp::Item(i) => model.ptr(i),
                     Disp::Group(g, n) => format!("<{g:?} {n}>"),
-                    Disp::Extra(i) => format!("+{}", model.rows[i].ptr),
+                    Disp::Extra(i) => format!("+{}", model.ptr(i)),
                 })
                 .collect()
         };
         // Money first, then levels, health and counts; settings and ids are left out.
-        assert_eq!(model.common.iter().map(|&i| model.rows[i].ptr.to_string()).collect::<Vec<_>>(), ["/Gold", "/Player/Level", "/Player/MaxHp", "/Bag/0/Count"]);
+        assert_eq!(model.common.iter().map(|&i| model.ptr(i)).collect::<Vec<_>>(), ["/Gold", "/Player/Level", "/Player/MaxHp", "/Bag/0/Count"]);
         let none = HashSet::new();
         let zoom = model.by_ptr["/MiniMapZoom"];
         let gold = model.by_ptr["/Gold"];

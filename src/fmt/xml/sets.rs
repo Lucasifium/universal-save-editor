@@ -5,7 +5,7 @@
 //! under `Unlocks`; setting it adds or removes that element, and everything else in the file
 //! stays byte for byte as it was.
 
-use super::{Builder, Elem, Leaf};
+use super::{Builder, Elem, Leaf, Member};
 use serde_json::{Map, Value};
 
 #[derive(Clone, Copy, Debug, PartialEq)]
@@ -112,27 +112,25 @@ impl Container {
     }
 }
 
-fn find<'a>(e: &'a Elem, path: &[&str]) -> Option<&'a Elem> {
-    match path.split_first() {
-        None => Some(e),
-        Some((n, rest)) => e.children.iter().find(|c| &c.name == n).and_then(|c| find(c, rest)),
-    }
+fn find<'a>(e: Elem<'a>, path: &[&str]) -> Option<Elem<'a>> {
+    path.iter().try_fold(e, |e, n| e.child(n))
 }
 
-fn text_of(e: &Elem) -> Option<String> {
-    match e.texts.as_slice() {
-        [(_, _, _, Some(t))] => Some(t.trim().to_string()),
+fn text_of(e: Elem) -> Option<String> {
+    let mut texts = e.texts();
+    match (texts.next(), texts.next()) {
+        (Some(t), None) => t.value.map(|t| t.trim().to_string()),
         _ => None,
     }
 }
 
 /// The key an existing entry stands for.
-fn key_of(kind: Kind, e: &Elem) -> Option<String> {
+fn key_of(kind: Kind, e: Elem) -> Option<String> {
     match kind {
-        Kind::Int if e.name == "int" => text_of(e),
-        Kind::Text if e.name == "string" => text_of(e),
-        Kind::Recipe if e.name == "item" => e.children.iter().find(|c| c.name == "key")?.children.iter().find(|c| c.name == "string").and_then(text_of),
-        Kind::Entry(_) if e.name == "item" => e.children.iter().find(|c| c.name == "key")?.children.iter().find(|c| c.name == "string" || c.name == "int").and_then(text_of),
+        Kind::Int if e.name() == "int" => text_of(e),
+        Kind::Text if e.name() == "string" => text_of(e),
+        Kind::Recipe if e.name() == "item" => e.child("key")?.child("string").and_then(text_of),
+        Kind::Entry(_) if e.name() == "item" => e.child("key")?.children().find(|c| c.name() == "string" || c.name() == "int").and_then(text_of),
         _ => None,
     }
 }
@@ -158,11 +156,11 @@ const SPECS: &[Spec] = &[
 
 /// Adds the `Unlocks` lists of a Stardew Valley save. `offered` gives, per list name, the entries
 /// to offer besides those in the file.
-pub(super) fn add(b: &mut Builder, root: &Elem, raw: &[u8], offered: &dyn Fn(&str) -> Vec<String>, map: &mut Map<String, Value>) -> Vec<Container> {
+pub(super) fn add(b: &mut Builder, root: Elem, raw: &[u8], offered: &dyn Fn(&str) -> Vec<String>, map: &mut Map<String, Value>) -> Vec<Container> {
     let nl = if raw.windows(2).any(|w| w == b"\r\n") { "\r\n" } else { "\n" };
     let mut unit = String::from("  ");
-    if let (Some(ind), Some(first)) = (line_indent(raw, root.tag_start), root.children.first()) {
-        if let Some(c) = line_indent(raw, first.tag_start) {
+    if let (Some(ind), Some(first)) = (line_indent(raw, root.tag_start()), root.children().next()) {
+        if let Some(c) = line_indent(raw, first.tag_start()) {
             if let Some(u) = c.strip_prefix(&ind).filter(|u| !u.is_empty()) {
                 unit = u.to_string();
             }
@@ -172,25 +170,25 @@ pub(super) fn add(b: &mut Builder, root: &Elem, raw: &[u8], offered: &dyn Fn(&st
     let mut containers = vec![];
     for spec in SPECS {
         let Some(e) = find(root, spec.path) else { continue };
-        if !e.attrs.is_empty() || !(e.self_closing || e.texts.iter().all(|t| t.3.as_deref().is_some_and(|s| s.trim().is_empty()))) {
+        if e.attrs().next().is_some() || !(e.self_closing() || e.texts().all(|t| t.value.as_deref().is_some_and(|s| s.trim().is_empty()))) {
             continue;
         }
-        let pretty = line_indent(raw, e.tag_start);
+        let pretty = line_indent(raw, e.tag_start());
         let ci = containers.len();
-        let insert_at = e.children.last().map_or(e.content_start, |c| c.tag_end);
+        let insert_at = e.children().last().map_or(e.content_start(), |c| c.tag_end());
         // Newer saves (1.6) key these lists by text, older ones by number; follow what the list already uses.
-        let key_tag = match e.children.iter().find_map(|i| i.children.iter().find(|c| c.name == "key")).and_then(|k| k.children.first()) {
-            Some(k) if k.name == "int" => "int",
+        let key_tag = match e.children().find_map(|i| i.child("key")).and_then(|k| k.children().next()) {
+            Some(k) if k.name() == "int" => "int",
             Some(_) => "string",
             None if find(root, &["gameVersion"]).and_then(text_of).is_some_and(|v| v.starts_with("1.6")) => "string",
             None if matches!(spec.kind, Kind::Recipe) => "string",
             None => "int",
         };
         let mut c = Container {
-            name: e.name.clone(),
+            name: e.name().to_string(),
             key_tag,
-            self_closing: e.self_closing,
-            tag: (e.tag_start, e.tag_end),
+            self_closing: e.self_closing(),
+            tag: (e.tag_start(), e.tag_end()),
             insert_at,
             kind: spec.kind,
             indent: pretty.clone().unwrap_or_default(),
@@ -200,11 +198,11 @@ pub(super) fn add(b: &mut Builder, root: &Elem, raw: &[u8], offered: &dyn Fn(&st
         };
         // Existing entries first, in file order, then the ones on offer that the file lacks.
         let mut keys: Vec<(String, Vec<(usize, usize)>)> = vec![];
-        for ch in &e.children {
+        for ch in e.children() {
             let Some(k) = key_of(spec.kind, ch) else { continue };
             match keys.iter_mut().find(|(n, _)| *n == k) {
-                Some((_, spans)) => spans.push((ch.tag_start, ch.tag_end)),
-                None => keys.push((k, vec![(ch.tag_start, ch.tag_end)])),
+                Some((_, spans)) => spans.push((ch.tag_start(), ch.tag_end())),
+                None => keys.push((k, vec![(ch.tag_start(), ch.tag_end())])),
             }
         }
         for k in offered(spec.view) {
@@ -218,7 +216,7 @@ pub(super) fn add(b: &mut Builder, root: &Elem, raw: &[u8], offered: &dyn Fn(&st
             let present = !spans.is_empty();
             let ptr = crate::tree::child(&crate::tree::child(&crate::tree::child("", "Unlocks"), spec.view), &k);
             let id = b.leaves.len();
-            b.leaves.push(Leaf::Member { container: ci, key: k.clone(), spans });
+            b.leaves.push(Leaf::Member(Box::new(Member { container: ci, key: k.clone(), spans })));
             b.editable.insert(ptr, id);
             c.members.push(id);
             list.insert(k, Value::Bool(present));
