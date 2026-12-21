@@ -42135,6 +42135,178 @@ Genderless
 Alolan
 = Alola
 
+# file notes, value warnings, read-only reasons
+A level above what the game expects can crash it or lock content. The allowed range shown is what the save file can hold, not what the game accepts.
+= Oyunun beklediğinden yüksek bir seviye oyunu çökertebilir veya içeriği kilitleyebilir. Gösterilen aralık dosyanın tutabildiği değerdir, oyunun kabul ettiği değil.
+
+A play-time counter the game uses for display and some achievements. Odd values can confuse its save list or achievement checks.
+= Oyunun gösterim ve bazı başarımlar için kullandığı bir oynama süresi sayacı. Tuhaf değerler kayıt listesini veya başarım denetimlerini karıştırabilir.
+
+An account id. If it doesn't match the account that opens the save, the game may refuse to load it or ignore it (the Steam account switch tool moves a save between accounts).
+= Bir hesap kimliği. Kaydı açan hesapla eşleşmezse oyun yüklemeyi reddedebilir veya yok sayabilir (Steam hesap değiştirme aracı kaydı hesaplar arasında taşır).
+
+Baldur's Gate 3: ability scores, hit points, gold and stack sizes of what each companion carries, from the save's entity store.
+= Baldur's Gate 3: her yoldaşın özellik puanları, can puanları, altını ve taşıdıklarının adetleri, kaydın varlık deposundan.
+
+Baldur's Gate 3: gold and stack sizes of what each companion carries, and the story's flags by name. A flag changed here is also changed in the story script's own list when the save is written.
+= Baldur's Gate 3: her yoldaşın taşıdığı altın ve adetler ile hikâye bayrakları adlarıyla. Burada değiştirilen bir bayrak, kaydederken hikâye betiğinin kendi listesinde de değiştirilir.
+
+Baldur's Gate 3: the party summary is shown read-only.
+= Baldur's Gate 3: ekip özeti salt okunurdur.
+
+Big sections show their first few thousand values; your own country is shown in full.
+= Büyük bölümler ilk birkaç bin değeri gösterir; kendi ülkeniz tam olarak gösterilir.
+
+Binary (ironman) save: values are changed in place and the file stays a binary save. The game is likely to notice the edit and stop awarding achievements for this campaign.
+= İkili (ironman) kayıt: değerler yerinde değiştirilir ve dosya ikili kayıt olarak kalır. Oyun büyük olasılıkla değişikliği fark edip bu kampanya için başarım vermeyi bırakır.
+
+Block checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. This works on saves you extract from your console (Checkpoint, JKSM) or from Citra-family emulators; Sun/Moon and Ultra Sun/Moon saves written back to a real 3DS may also need the game's signature block redone, which is only needed on hardware.
+= Blok sağlama toplamları otomatik olarak düzeltilir. Bir Pokémon’un seviyesini değiştirmek deneyimini ve istatistiklerini de ayarlar. Konsolunuzdan çıkardığınız (Checkpoint, JKSM) veya Citra ailesi emülatörlerden gelen kayıtlarda çalışır; gerçek bir 3DS’e geri yazılan Sun/Moon ve Ultra Sun/Moon kayıtlarının imza bloğunun da yeniden yapılması gerekebilir, bu yalnızca donanımda gerekir.
+
+Characters above the game's level cap, or with impossible XP, can fail to load or be rejected in online co-op.
+= Oyunun seviye sınırını aşan veya imkânsız XP’li karakterler yüklenmeyebilir ya da çevrimiçi eşli oyunda reddedilebilir.
+
+Deltarune save: each value is one line of the file. The load menu shows what dr.ini (in the same folder) says; the game reads this file when you continue.
+= Deltarune kaydı: her değer dosyanın bir satırıdır. Yükleme menüsü aynı klasördeki dr.ini’nin söylediğini gösterir; devam ettiğinizde oyun bu dosyayı okur.
+
+Edited stats or items can get an account banned if you play online. Edit offline saves only, and play offline (without Easy Anti-Cheat) afterwards.
+= Düzenlenmiş istatistik veya eşyalar, çevrimiçi oynarsanız bir hesabın yasaklanmasına yol açabilir. Yalnızca çevrimdışı kayıtları düzenleyin ve sonrasında çevrimdışı oynayın (Easy Anti-Cheat olmadan).
+
+Edited stats or items can get an account banned if you play online. Edit offline saves only.
+= Düzenlenmiş istatistik veya eşyalar, çevrimiçi oynarsanız bir hesabın yasaklanmasına yol açabilir. Yalnızca çevrimdışı kayıtları düzenleyin.
+
+Experience and level are linked in most games. If you change one, change the other to match, or the game may recalculate it or show a mismatch.
+= Çoğu oyunda deneyim ve seviye birbirine bağlıdır. Birini değiştirirseniz diğerini de uyumlu yapın, yoksa oyun yeniden hesaplayabilir veya tutarsızlık gösterebilir.
+
+Fable save: unpacked for you, with its checksum made again when you save.
+= Fable kaydı: sizin için açıldı; sağlama toplamı kaydederken yeniden oluşturulur.
+
+Field names come from your token file ({0} names).
+= Alan adları belirteç dosyanızdan geliyor ({0} ad).
+
+Geralt's crowns, level, and unspent skill points and experience, and the story's facts by quest (the choices made, who lived, who was helped). The game works out the level from the experience, so raise both together. Turning a fact off sets it to 0: scenes that only check whether a fact was ever recorded still see it.
+= Geralt’ın kronları, seviyesi, harcanmamış yetenek puanları ve deneyimi ile görev görev hikâye bilgileri (yapılan seçimler, kimin yaşadığı, kime yardım edildiği). Oyun seviyeyi deneyimden hesaplar, ikisini birlikte yükseltin. Bir bilgiyi kapatmak onu 0 yapar: yalnızca hiç kaydedilip edilmediğine bakan sahneler onu yine görür.
+
+Geralt's crowns, level, and unspent skill points and experience. The game works out the level from the experience, so raise both together.
+= Geralt’ın kronları, seviyesi, harcanmamış yetenek puanları ve deneyimi. Oyun seviyeyi deneyimden hesaplar, ikisini birlikte yükseltin.
+
+Its checksum ({0}) is written again on save.
+= Sağlama toplamı ({0}) kaydederken yeniden yazılır.
+
+Its inventory has version {0}; only 101 to 110 are known, so it's shown read-only.
+= Envanterin sürümü {0}; yalnızca 101 ile 110 arası biliniyor, bu yüzden salt okunur.
+
+Its player data has version {0}; only 24 to 34 are known, so it's shown read-only.
+= Oyuncu verisinin sürümü {0}; yalnızca 24 ile 34 arası biliniyor, bu yüzden salt okunur.
+
+JC Denton from the map he was on when the game was saved. Values the game left out (full health, untrained skills, level-1 augmentations) aren't in the file, so they can't be changed here.
+= Kayıt alındığında bulunduğu haritadaki JC Denton. Oyunun yazmadığı değerler (tam sağlık, eğitilmemiş beceriler, 1. seviye geliştirmeler) dosyada yoktur, bu yüzden burada değiştirilemez.
+
+Large tables: only the first {0} rows of each table are shown.
+= Büyük tablolar: her tablonun yalnızca ilk {0} satırı gösterilir.
+
+Only the start of this save could be read ({0}); what's shown can still be edited.
+= Bu kaydın yalnızca başı okunabildi ({0}); gösterilenler yine de düzenlenebilir.
+
+Opened with your template {0}: the values it names, changed in place.
+= {0} şablonunuzla açıldı: adlandırdığı değerler yerinde değiştirilir.
+
+PlayerPrefs written back to the registry.
+= PlayerPrefs kayıt defterine geri yazıldı.
+
+Read-only: this looks like a checksum or signature. The editor recalculates it when you save, so it can't be typed in
+= Salt okunur: bu bir sağlama toplamı veya imzaya benziyor. Düzenleyici kaydederken yeniden hesaplar, bu yüzden elle yazılamaz
+
+Read-only: this looks like a size, count or position the file uses to find its other data. It follows from the rest of the save and is kept in step automatically
+= Salt okunur: bu, dosyanın diğer verilerini bulmak için kullandığı bir boyut, sayı veya konuma benziyor. Kaydın geri kalanından belirlenir ve otomatik olarak güncel tutulur
+
+Read-only: this looks like a timestamp or play-time counter the game manages itself
+= Salt okunur: bu, oyunun kendisinin yönettiği bir zaman damgasına veya oynama süresi sayacına benziyor
+
+Read-only: this looks like part of the file's header. Changing it could make the game refuse the save
+= Salt okunur: bu, dosya başlığının bir parçasına benziyor. Değiştirmek oyunun kaydı reddetmesine yol açabilir
+
+Read-only: this {0} value isn't stored in a form the editor can safely rewrite
+= Salt okunur: bu {0} değeri, düzenleyicinin güvenle yeniden yazabileceği bir biçimde saklanmıyor
+
+Resident Evil 5 save: decrypted for you, with its checksum made again when you save.
+= Resident Evil 5 kaydı: sizin için şifresi çözüldü; sağlama toplamı kaydederken yeniden oluşturulur.
+
+Saved the .reg file; import it on Windows (double-click it) to put the values in the registry.
+= .reg dosyası kaydedildi; değerleri kayıt defterine aktarmak için Windows’ta içe aktarın (çift tıklayın).
+
+Shepard, resources and the squad are shown; the save's checksum is updated when you save.
+= Shepard, kaynaklar ve takım gösterilir; kaydın sağlama toplamı kaydederken güncellenir.
+
+Shepard, resources, inventory and the squad are shown; the save is packed again and its checksum updated when you save.
+= Shepard, kaynaklar, envanter ve takım gösterilir; kaydederken dosya yeniden paketlenir ve sağlama toplamı güncellenir.
+
+Stellaris leaders go from level 1 to 10, so the editor keeps a leader's level in that range.
+= Stellaris liderleri 1 ile 10 seviye arasındadır, bu yüzden düzenleyici seviyeyi bu aralıkta tutar.
+
+Story progress. Setting it out of order can skip, repeat or break quests; keep a backup of the save you started from (the editor makes one automatically).
+= Hikâye ilerlemesi. Sırasız ayarlamak görevleri atlatabilir, tekrarlatabilir veya bozabilir; başladığınız kaydın yedeğini saklayın (düzenleyici otomatik olarak bir tane alır).
+
+The game doesn't publish its field names, so most fields show as numbers (0x…); the Values tab lists them all, with your own country in full. If you have a token file for this game, put it in a "tokens" folder next to the program as {0}.txt and every name it lists is shown.
+= Oyun alan adlarını yayımlamadığı için çoğu alan sayı olarak görünür (0x…); Değerler sekmesi hepsini listeler, kendi ülkeniz tam olarak gösterilir. Bu oyun için bir belirteç dosyanız varsa programın yanındaki "tokens" klasörüne {0}.txt adıyla koyun; içindeki tüm adlar gösterilir.
+
+The game reads this to decide how to load the save. A wrong value can make it refuse the save or convert it.
+= Oyun kaydı nasıl yükleyeceğine karar vermek için bunu okur. Yanlış bir değer reddetmesine veya dönüştürmesine yol açabilir.
+
+The inventory could be read in more than one way, so its counts are shown but can't be changed.
+= Envanter birden fazla şekilde okunabildiği için adetler gösterilir ama değiştirilemez.
+
+The save's seal is rebuilt automatically. Changing a Pokémon's level also sets its experience and stats. Use the `main` file from your console (JKSV, Checkpoint) or from an emulator. Only items you already own are listed in the Scarlet / Violet bag.
+= Kaydın mührü otomatik olarak yeniden oluşturulur. Bir Pokémon’un seviyesini değiştirmek deneyimini ve istatistiklerini de ayarlar. Konsolunuzdaki (JKSV, Checkpoint) veya bir emülatördeki `main` dosyasını kullanın. Scarlet / Violet çantasında yalnızca zaten sahip olduğunuz eşyalar listelenir.
+
+The world seed only matters for terrain the game hasn't made yet. Changing it won't redo explored areas, so new areas may not line up with them.
+= Dünya tohumu yalnızca oyunun henüz oluşturmadığı araziyi etkiler. Değiştirmek keşfedilmiş alanları yeniden yapmaz, bu yüzden yeni alanlar onlarla uyuşmayabilir.
+
+This character has no player data yet (never entered a world), so there's nothing to edit.
+= Bu karakterin henüz oyuncu verisi yok (hiç bir dünyaya girmedi), bu yüzden düzenlenecek bir şey yok.
+
+This character is from an old Valheim (profile version {0}); only versions 33 to 47 are supported, so it's shown read-only.
+= Bu karakter eski bir Valheim’dan (profil sürümü {0}); yalnızca 33 ile 47 arası sürümler desteklenir, bu yüzden salt okunur.
+
+This character was saved by a newer Valheim (profile version {0}). Only versions 33 to 47 are known, so it's shown read-only rather than risk a guessed layout.
+= Bu karakter daha yeni bir Valheim ile kaydedilmiş (profil sürümü {0}). Yalnızca 33 ile 47 arası biliniyor, bu yüzden tahmini bir düzene güvenmek yerine salt okunur.
+
+This character's layout wasn't recognised ({0}), so it's shown read-only.
+= Bu karakterin düzeni tanınamadı ({0}), bu yüzden salt okunur.
+
+This is the save's SaveInfo.dxs (description, date and current map). JC Denton is in {0} in the same folder: open that file to edit him.
+= Bu, kaydın SaveInfo.dxs dosyasıdır (açıklama, tarih ve güncel harita). JC Denton aynı klasördeki {0} içindedir: onu düzenlemek için o dosyayı açın.
+
+This map file only holds the copy of JC Denton from when he last left this map; the game loads him from the map named in the folder's SaveInfo.dxs. Open that map's .dxs file to edit him.
+= Bu harita dosyasında JC Denton’ın haritadan son ayrıldığı andaki kopyası vardır; oyun onu klasörün SaveInfo.dxs dosyasında adı geçen haritadan yükler. Düzenlemek için o haritanın .dxs dosyasını açın.
+
+Undertale save: each value is one line of the file. The load menu shows what undertale.ini (in the same folder) says; the game reads this file when you continue. Current HP isn't saved (the game refills it on load).
+= Undertale kaydı: her değer dosyanın bir satırıdır. Yükleme menüsü aynı klasördeki undertale.ini’nin söylediğini gösterir; devam ettiğinizde oyun bu dosyayı okur. Güncel HP kaydedilmez (oyun yüklerken doldurur).
+
+Unlocking everything at once can skip content you later find missing, and some games tie platform achievements to these flags.
+= Her şeyi bir anda açmak, sonradan eksikliğini duyacağınız içeriği atlayabilir; bazı oyunlar platform başarımlarını bu bayraklara bağlar.
+
+Vampire Survivors save ({0} build): the checksum is worked out again when you save. The game reads the copy in Steam\\userdata\\<account>\\1794680\\remote; close the game (and let Steam Cloud finish) before editing.
+= Vampire Survivors kaydı ({0} sürümü): sağlama toplamı kaydederken yeniden hesaplanır. Oyun Steam\\userdata\\<account>\\1794680\\remote içindeki kopyayı okur; düzenlemeden önce oyunu kapatın (ve Steam Cloud’un bitmesini bekleyin).
+
+Very large amounts can overflow the game's own limit and wrap around to a negative number. Stay under the game's in-game cap (often 999,999,999) to be safe.
+= Çok büyük miktarlar oyunun sınırını aşıp eksiye dönebilir. Güvende olmak için oyunun üst sınırının (çoğunlukla 999.999.999) altında kalın.
+
+{0} character from SAVE.DAT. Hit points, level, experience, skill points, S.P.E.C.I.A.L., skills, kills and inventory counts are changed in place.
+= SAVE.DAT dosyasından {0} karakteri. Can puanları, seviye, deneyim, beceri puanları, S.P.E.C.I.A.L., beceriler, öldürmeler ve envanter adetleri yerinde değiştirilir.
+
+Anno 1800 save: the game data is unpacked to read your coins and packed again when you save, which takes a few seconds on a large save.
+= Anno 1800 kaydı: paralarınızı okumak için oyun verisi açılır ve kaydederken yeniden paketlenir; büyük kayıtlarda birkaç saniye sürer.
+
+Only the inventory amounts are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
+= Yalnızca envanter adetleri gösterilir; kaydın geri kalanı olduğu gibi korunur. Azami adet -1, oyunun sınır koymadığı anlamına gelir.
+
+Only the Ark's resources and the Techpriests' levels are shown; the rest of Meta.sav is kept exactly as it was. SaveState.sav (the game's checksum of this file) is updated when you save.
+= Yalnızca Ark kaynakları ve Teknik Rahiplerin seviyeleri gösterilir; Meta.sav dosyasının geri kalanı olduğu gibi korunur. SaveState.sav (oyunun bu dosya için sağlama toplamı) kaydederken güncellenir.
+
+This looks like a DOOM Eternal save, but no Steam account on this computer opens it. Keep the file's own name and open it from its folder (Steam\\userdata\\<account>\\782330\\remote), or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= Bu bir DOOM Eternal kaydına benziyor ama bu bilgisayardaki hiçbir Steam hesabı onu açmıyor. Dosyanın adını değiştirmeden kendi klasöründen (Steam\\userdata\\<account>\\782330\\remote) açın veya Araçlar › Parolayla şifreyi çöz’e Steam ID’nizi (17 hane) girin.
+
 # RPG Maker and Ren'Py
 
 (no name)
@@ -42265,3 +42437,4 @@ Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unit
 
 Ren'Py persistent data
 = Ortak Ren'Py verileri
+

@@ -2130,7 +2130,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
             return Some((Layer::DoomEternal { steam, nonce, name }, plain));
         }
         // (the decrypted data passes through here again under the same name; keep the first hint)
-        ctx.hint.get_or_insert_with(|| "This looks like a DOOM Eternal save, but no Steam account on this computer opens it. Keep the file's own name and open it from its folder (Steam\\userdata\\<account>\\782330\\remote), or enter your Steam ID (17 digits) in Tools \u{203A} Decrypt with password.".into());
+        ctx.hint.get_or_insert_with(|| crate::i18n::tx("This looks like a DOOM Eternal save, but no Steam account on this computer opens it. Keep the file's own name and open it from its folder (Steam\\userdata\\<account>\\782330\\remote), or enter your Steam ID (17 digits) in Tools \u{203A} Decrypt with password.").into());
     }
     if fmt::sow::maybe(data) {
         let users = fmt::sow::users(ctx.opts.path.as_deref(), ctx.opts.password.as_deref());

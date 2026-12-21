@@ -368,9 +368,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     root.insert("PC boxes".into(), Value::Object(bm));
 
-    let note = "The save's seal is rebuilt automatically. Changing a Pokémon's level also sets its experience and stats. \
+    let note = crate::i18n::tx("The save's seal is rebuilt automatically. Changing a Pokémon's level also sets its experience and stats. \
                 Use the `main` file from your console (JKSV, Checkpoint) or from an emulator. \
-                Only items you already own are listed in the Scarlet / Violet bag.";
+                Only items you already own are listed in the Scarlet / Violet bag.");
     Ok(b.finish(g, raw, root, kind, Finish::Custom(finish, vec![]), note))
 }
 

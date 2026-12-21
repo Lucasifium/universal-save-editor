@@ -187,10 +187,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         params.push(*o);
         params.push(*l);
     }
-    let note = "Block checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. \
+    let note = crate::i18n::tx("Block checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. \
                 This works on saves you extract from your console (Checkpoint, JKSM) or from Citra-family emulators; \
                 Sun/Moon and Ultra Sun/Moon saves written back to a real 3DS may also need the game's signature block redone, \
-                which is only needed on hardware.";
+                which is only needed on hardware.");
     Ok(b.finish(g, d.to_vec(), root, kind, Finish::Custom(finish, params), note))
 }
 

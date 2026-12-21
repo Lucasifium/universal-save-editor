@@ -253,7 +253,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     root.insert("Hero".into(), Value::Object(hero));
     let mut doc = TreeDoc::new(Value::Object(root), edit, KIND, Box::new(B(s)));
     doc.note =
-        Some("Fable save: unpacked for you, with its checksum made again when you save.".into());
+        Some(crate::i18n::tx("Fable save: unpacked for you, with its checksum made again when you save.").into());
     Some(doc)
 }
 

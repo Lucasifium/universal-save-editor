@@ -1262,19 +1262,22 @@ fn parse_full(d: &[u8], game: Game, lookup: &[String], side: &[u8]) -> Result<Tr
         }
     }
     let mut note = String::from(
-        "Binary (ironman) save: values are changed in place and the file stays a binary save. The game is likely to \
-         notice the edit and stop awarding achievements for this campaign. ",
+        crate::i18n::tr("Binary (ironman) save: values are changed in place and the file stays a binary save. The game is likely to \
+         notice the edit and stop awarding achievements for this campaign."),
     );
+    note.push(' ');
     if b.unnamed > 0 && names.supplied == 0 {
-        note.push_str(&format!(
+        note.push_str(&crate::i18n::trf(
             "The game doesn't publish its field names, so most fields show as numbers (0x\u{2026}); the Values tab lists them all, with your own country in full. \
-             If you have a token file for this game, put it in a \"tokens\" folder next to the program as {}.txt and every name it lists is shown. ",
-            game.slug()
+             If you have a token file for this game, put it in a \"tokens\" folder next to the program as {0}.txt and every name it lists is shown.",
+            &[&game.slug()],
         ));
+        note.push(' ');
     } else if names.supplied > 0 {
-        note.push_str(&format!("Field names come from your token file ({} names). ", names.supplied));
+        note.push_str(&crate::i18n::trf("Field names come from your token file ({0} names).", &[&names.supplied]));
+        note.push(' ');
     }
-    note.push_str("Big sections show their first few thousand values; your own country is shown in full.");
+    note.push_str(crate::i18n::tr("Big sections show their first few thousand values; your own country is shown in full."));
     let backend = BinBackend { data: Arc::new(d.to_vec()), leaves: b.leaves, utf8: fl.utf8, meta, traits: Arc::new(traits) };
     let mut doc = TreeDoc::new(view, b.editable, game.kind_name(), Box::new(backend)).with_note(note);
     if matches!(game, Game::Ck3 | Game::Eu4) {
