@@ -248,7 +248,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [cotl-api (Cult of the Lamb 1.5 save fields by position, and item, trait, card, relic, weapon, fleece, outfit, form and doctrine names)](https://github.com/CotL-tools/api) | Roman Chursanov | MIT |
 | [CultOfTheLamb-SaveEditor (Cult of the Lamb: what each doctrine unlocks)](https://github.com/Gu-BRA/CultOfTheLamb-SaveEditor) | Fabio Barcelona, Gu-BRA | MIT |
 | [lamb-mp-decoder (Cult of the Lamb `.mp` envelope: key, IV, AES and LZ4 blocks; facts, no code)](https://github.com/matthewmmorrow/lamb-mp-decoder) | Matthew Morrow | MIT |
-| [SavePrism (Slime Rancher record framing; facts, no code)](https://github.com/huseyincancalti/saveprism) | Hüseyin Can Çaltı | MIT |
+| [SavePrism (Slime Rancher record framing; GameMaker, KiriKiri, WOLF RPG Editor and Godot resource layouts; facts, no code)](https://github.com/huseyincancalti/saveprism) | Hüseyin Can Çaltı | MIT |
+| [WolfSave (WOLF RPG Editor save sections, scrambling and checksum; facts, no code)](https://github.com/Sinflower/WolfSave) | Sinflower | MIT |
+| [Godot Engine (Variant, resource and compressed file layouts; facts, no code)](https://github.com/godotengine/godot) | Godot Engine contributors | MIT |
 | [SRML (Slime Rancher: the order of the player record's last lists; facts, no code)](https://github.com/SlimeRancherModding/SRML) | SlimeRancherModding | GPL-3.0 |
 | [SR2SE (Slime Rancher 2 save layout, item names, upgrade and plot numbers; facts, no code)](https://github.com/Microb4ek/SlimeRancher2-save-editor-SR2SE) | Microb4ek and SR2SE contributors | MIT |
 | [FileDBReader (Anno FileDB / BBDom layout; facts, no code)](https://github.com/anno-mods/FileDBReader) | anno-mods | facts only (no licence file; no code used) |
