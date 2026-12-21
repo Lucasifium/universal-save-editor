@@ -29622,6 +29622,9 @@ the first bytes ({0})
 the original save
 = 元のセーブデータ
 
+the file is marked read-only. Turn that off in the file's properties, then try again
+= ファイルが読み取り専用になっています。ファイルのプロパティで解除してから、もう一度お試しください
+
 the written file read back differently from what was written
 = 書き込んだファイルを読み戻すと内容が異なっていました
 
@@ -40851,6 +40854,219 @@ Learn
 Learn ability
 = アビリティを習得
 
+# src/game_ui/simple/classic_specs.rs
+
+Add weapons
+= 武器を追加
+Amulet sockets
+= 護符のソケット
+Barbara
+= バーバラ
+Body armor (%)
+= ボディアーマー (%)
+Bullets that hit
+= 命中した弾
+Businesses
+= 事業
+Carried items
+= 所持アイテム
+Catalina's robberies
+= カタリナの強盗
+Chi
+= 気
+Chi (maximum)
+= 気(最大)
+Clip
+= マガジン
+Cloth, leather and thread
+= 布・革・糸
+Crane
+= クレーン
+Criminals killed
+= 倒した犯罪者
+Delivered
+= 納品済み
+Denise
+= デニス
+Dreamers' Mazes cleared
+= クリアした夢の迷宮
+Fighting styles
+= 戦闘スタイル
+Fires extinguished
+= 消した火災
+Focus (maximum)
+= 集中(最大)
+Franklin
+= フランクリン
+Franklin's weapons
+= フランクリンの武器
+GTA3sfN.sav in Documents\\Rockstar Games\\GTA III Definitive Edition\\Profiles\\<id>. The save has no health, armor or weapons in it: the game hands those out again when it loads. Ticking a stunt jump also adds its point to the progress. Close the game first.
+= Documents\Rockstar Games\GTA III Definitive Edition\Profiles\<id> の GTA3sfN.sav。体力、アーマー、武器はセーブに入っておらず、読み込み時にゲームが配り直します。スタントジャンプにチェックを入れると進行度も1ポイント増えます。先にゲームを終了してください。
+GTASAsfN.sav in Documents\\Rockstar Games\\GTA San Andreas Definitive Edition\\Profiles\\<id>. The story table says which mission each contact offers next. Skipping missions leaves out everything they would have changed, such as new areas and contacts, so keep a backup. Close the game first.
+= Documents\Rockstar Games\GTA San Andreas Definitive Edition\Profiles\<id> の GTASAsfN.sav。ストーリーの表は、各人物が次に出すミッションを示します。ミッションを飛ばすと、新しい地域や人物など、そのミッションで変わるはずのものが抜け落ちるので、バックアップを残してください。先にゲームを終了してください。
+GTAVCsfN.sav in Documents\\Rockstar Games\\GTA Vice City Definitive Edition\\Profiles\\<id>. A weapon picked for a slot comes with ammo. Close the game first.
+= Documents\Rockstar Games\GTA Vice City Definitive Edition\Profiles\<id> の GTAVCsfN.sav。スロットに選んだ武器には弾薬が付きます。先にゲームを終了してください。
+Game screen (story mode, PC): cash, health, armor, special ability, wanted level and skills of all three characters, their weapons with attachments, businesses, collectibles, the 100% checklist, statistics and the clock
+= ゲーム画面(ストーリーモード、PC): 3人の主人公の所持金、体力、アーマー、特殊能力、手配度、スキル、武器と装着品、事業、収集品、100%チェックリスト、統計、時刻
+Game screen: guilders, kingsguilders and tokens, difficulty, each party member's experience, HP and MP, and all 554 remedies, sweets, meals, ingredients and materials by name, with a Max crafting materials button
+= ゲーム画面: ギルダー、国費、トークン、難易度、仲間の経験値・HP・MP、薬・お菓子・料理・食材・素材554種の名前付き一覧。クラフト素材を最大にするボタン付き
+Game screen: money, health, armor and weapons by slot, body stats, skills, girlfriends, collectibles, territories and statistics, the next mission of 24 story contacts, the clock and weather
+= ゲーム画面: 所持金、体力、アーマー、スロットごとの武器、体型ステータス、スキル、恋人、収集品、縄張り、統計、ストーリーの24人の次のミッション、時刻と天気
+Game screen: money, health, armor and weapons by slot, hidden packages, mission rewards such as infinite sprint, the clock and weather, side jobs and statistics
+= ゲーム画面: 所持金、体力、アーマー、スロットごとの武器、隠しパッケージ、無限ダッシュなどのミッション報酬、時刻と天気、サイドジョブ、統計
+Game screen: money, hidden packages, the twenty unique stunt jumps, mission rewards such as infinite sprint, the clock and weather, and statistics
+= ゲーム画面: 所持金、隠しパッケージ、20か所のユニークスタントジャンプ、無限ダッシュなどのミッション報酬、時刻と天気、統計
+Game screen: silver, level, experience, attributes, conversation skills, alignment, health, chi and focus, appearance and follower levels; fighting styles, gems and carried items are shown by name
+= ゲーム画面: 銀、レベル、経験値、能力値、会話スキル、属性、体力・気・集中、外見、仲間のレベル。戦闘スタイル、宝石、所持アイテムは名前で表示
+Gang tags sprayed
+= 塗りつぶしたギャングのタグ
+Gem
+= 宝石
+Girlfriends
+= 恋人
+Grand Theft Auto V save: decrypted, and its checksum written again and encrypted when you save.
+= Grand Theft Auto V のセーブ: 復号済み。保存時にチェックサムを書き直して再び暗号化します。
+Grip
+= グリップ
+Guilders
+= ギルダー
+Headshots
+= ヘッドショット
+Health, chi and focus
+= 体力・気・集中
+Helena
+= ヘレナ
+Higgledy sweets
+= フニャのお菓子
+Highest Firefighter level
+= 消防士の最高レベル
+Highest Paramedic level
+= 救急隊員の最高レベル
+Highest Vigilante level
+= 自警団の最高レベル
+Highest damage in one hit
+= 一撃の最大ダメージ
+Hobbies and pastimes
+= 趣味と娯楽
+Ice cream sold
+= 売ったアイスクリーム
+Import and export cars
+= 輸出入の車
+Intimidation
+= 威圧
+Katie
+= ケイティ
+Kingsguilders
+= 国費
+Lives saved
+= 救った命
+Maximum armor
+= 最大アーマー
+Meals
+= 料理
+Meals cooked
+= 作った料理
+Michael
+= マイケル
+Michael's weapons
+= マイケルの武器
+Millie
+= ミリー
+Next mission
+= 次のミッション
+Ore, wood and other materials
+= 鉱石・木材・その他の素材
+Passed
+= クリア済み
+Photos taken
+= 撮影した写真
+Pizzas delivered
+= 配達したピザ
+Playing as
+= 操作中のキャラクター
+Property destroyed ($)
+= 壊した財産 ($)
+Property owned
+= 所有物件
+Rampages passed
+= 成功したランページ
+Random events
+= ランダムイベント
+Remedies
+= 薬
+Rifle
+= ライフル
+SGTA5nnnn in Documents\\Rockstar Games\\GTA V\\Profiles\\<id> (story mode on PC; GTA Online is kept on Rockstar's servers and can't be edited). Close the game and turn off cloud saves in the Rockstar Games Launcher first, or the old save may come back. Collectible counts, the checklist and the completion figure are kept in step with each other. Ticking the checklist changes the record only: it doesn't play the activity for you.
+= Documents\Rockstar Games\GTA V\Profiles\<id> の SGTA5nnnn(PC版ストーリーモード。GTAオンラインはRockstarのサーバーに保存されるため編集できません)。先にゲームを終了し、Rockstar Games Launcherのクラウドセーブを切ってください。切らないと古いセーブに戻ることがあります。収集品の数、チェックリスト、達成率は互いに合わせて更新されます。チェックリストは記録だけを変えるもので、実際に遊んだことにはなりません。
+Safehouse visits
+= 隠れ家を訪れた回数
+Save title
+= セーブの題名
+Saved on
+= 保存日時
+Scope
+= スコープ
+Sets every ingredient and crafting material in this list to 999, the most the game holds, including the ones you haven't found yet. Remedies, sweets and meals are left alone.
+= この一覧の食材とクラフト素材を、まだ見つけていないものも含めて、すべてゲームの上限である999にします。薬、お菓子、料理は変わりません。
+Side jobs
+= サイドジョブ
+Side quests finished
+= 完了したサブクエスト
+Skills used
+= 使ったスキル
+Skirmishes won
+= 勝利した進軍バトル
+Special ability (%)
+= 特殊能力 (%)
+Spell upgrades
+= 魔法の強化回数
+Spent on clothes ($)
+= 服に使った額 ($)
+Spent on weapons ($)
+= 武器に使った額 ($)
+Strangers and freaks
+= 変人と奇人
+Suppressor
+= サプレッサー
+Taxi fares
+= タクシーの乗客
+Territories held
+= 支配中の縄張り
+This Ni no Kuni II save is cut short or damaged.
+= この二ノ国IIのセーブは途切れているか破損しています。
+Time fought (seconds)
+= 戦った時間(秒)
+Time used (seconds)
+= 使用時間(秒)
+Tint
+= 塗装
+Total
+= 合計
+Total damage dealt
+= 与えた総ダメージ
+Trevor
+= トレバー
+Trevor's weapons
+= トレバーの武器
+Unique jumps done
+= 成功したユニークジャンプ
+Unique stunt jumps
+= ユニークスタントジャンプ
+Wanted level
+= 手配度
+Wanted stars attained
+= ついた手配度の星
+Wanted stars evaded
+= 振り切った手配度の星
+Weapon upgrades
+= 武器の強化回数
+Weapons made
+= 作った武器
+data.bin in the USERDATA00 … USERDATA31 and AUTOSAVE folders of Steam\\userdata\\<account>\\589360\\remote. Every item is listed, held or not: give one you don't have a count to add it, or set a count to 0 to take the item out. Close the game and turn Steam Cloud off for it first, or the old save may come back. Saves from before the expansions have room for fewer items, so some you don't have are missing from their lists.
+= Steam\userdata\<account>\589360\remote の USERDATA00 … USERDATA31 と AUTOSAVE フォルダーにある data.bin。持っていないものも含めて全アイテムを表示します。持っていないものに個数を入れると追加され、0にすると取り除かれます。先にゲームを終了し、このゲームのSteamクラウドを切ってください。切らないと古いセーブに戻ることがあります。拡張コンテンツより前のセーブは枠が少ないため、持っていないアイテムの一部は一覧に出ません。
+save.sac in the save\\<save name> folders where the game is installed. Alignment runs from 0 (Closed Fist) to 255 (Open Palm), with 128 in the middle. Raising the level here gives no attribute points by itself: set those under Unspent attribute points.
+= ゲームのインストール先にある save\<save name> フォルダーの save.sac。善悪の傾向は0(閉じた拳)から255(開いた掌)までで、中間は128です。ここでレベルを上げても能力値ポイントは増えないので、未使用の能力値ポイントで設定してください。
+
 Pokémon fan game
 = ポケモンのファンゲーム
 
@@ -41217,6 +41433,83 @@ Phone numbers
 
 Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
 = ゲーム画面：チャプター1〜5のパーティーの能力値・装備・呪文、ダークワールドのアイテム・大事なもの・武器・防具・倉庫を名前で表示し、ダークドルとライトワールドも編集できます。ファイルの全行を編集できます。
+
+# src/game_ui/simple/classic_specs.rs (labels)
+
+Body (health)
+= 身体（体力）
+Charm (persuasion)
+= 魅力（説得）
+Closed Fist to Open Palm
+= 閉じた拳から開いた掌まで
+Mind (focus)
+= 精神（集中）
+Saved game
+= セーブデータ
+Spirit (chi)
+= 霊魂（気）
+
+# Mount & Blade: With Fire & Sword
+
+Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, your party's troops, wounded and prisoners, and your inventory, with items and troops by name
+= ゲーム画面:プレイヤーとパーティーのヒーローのゴールド、経験値、未使用ポイント、能力値、武器熟練度、スキル、パーティーの兵士・負傷者・捕虜、インベントリ(アイテムと兵士は名前で表示)
+Grenade Throwing
+= 手榴弾投擲
+Shooting from Horseback
+= 騎乗射撃
+sg00.sav and the others from Documents\\Mount&Blade With Fire and Sword\\Savegames\\<module>. New items are plain and go into free inventory slots you can see. Singleplayer saves only. Close the game first.
+= Documents\Mount&Blade With Fire and Sword\Savegames\<module> の sg00.sav などのファイル。新しいアイテムは通常品質で、インベントリの見えている空き枠に入ります。シングルプレイのセーブのみ。先にゲームを閉じてください。
+
+# Torment: Tides of Numenera, Vampyr, Might and Magic VII
+
+<save name>.mm7 from the game's Saves folder. Attributes and resistances are the base values, before items and spells. A skill at level 0 hasn't been learned. Close the game first.
+= ゲームの Saves フォルダーの <名前>.mm7。能力値と耐性は、アイテムや呪文を除いた基本値です。レベル 0 のスキルは未習得です。先にゲームを閉じてください。
+<save name>.ttn from %USERPROFILE%\\AppData\\LocalLow\\InXile Entertainment\\Torment\\Saves. The base value of a pool is its full size before bonuses from gear and effects. Supplies you already carry can be changed. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\InXile Entertainment\Torment\Saves の <名前>.ttn。プールの基本値は、装備や効果のボーナスを除いた最大値です。すでに持っている消耗品の数を変更できます。先にゲームを閉じてください。
+Arcomage losses
+= Arcomage 敗北数
+Arcomage wins
+= Arcomage 勝利数
+Blood level
+= 血液量
+Bounties collected
+= 受け取った賞金
+Companions outside the party
+= パーティー外の仲間
+Fine
+= 罰金
+Game screen: gold, food, alignment and fines, each party member's class, level, experience, skill points, health, spell points, attributes and resistances, every skill's level and rank, and which spells are learned
+= ゲーム画面:ゴールド、食料、属性傾向、罰金、各メンバーのクラス、レベル、経験値、スキルポイント、体力、呪文ポイント、能力値、耐性、各スキルのレベルとランク、習得済みの呪文
+Game screen: shillings, XP to spend, health, blood, deaths, and the count of every serum, kind of ammunition and crafting material you have carried
+= ゲーム画面:シリング、使える経験値、体力、血液、死亡回数、持ったことのある血清・弾薬・クラフト素材の数
+Game screen: shins, and for you and every companion the tier, the XP left to spend and the health, might, speed and intellect pools, plus how many of each healing item and other supplies you carry
+= ゲーム画面:シン、自分と仲間それぞれのティア、使える経験値、体力・力・速度・知性のプール、持っている回復アイテムやその他の消耗品の数
+GameSave_Slot<n>.sav from %LOCALAPPDATA%\\AVGame\\Saved\\SaveGames. The level goes up when you spend XP in the game. Items are listed once you have carried them. Close the game first.
+= %LOCALAPPDATA%\AVGame\Saved\SaveGames の GameSave_Slot<n>.sav。レベルはゲーム内で経験値を使うと上がります。アイテムは一度持ったことのあるものが表示されます。先にゲームを閉じてください。
+Gold in the bank
+= 銀行のゴールド
+Health (base)
+= 体力(基本)
+Intellect (base)
+= 知性(基本)
+Might (base)
+= 威力(基本)
+Party money
+= パーティーの所持金
+Prison terms
+= 投獄回数
+Scrap and valuables
+= がらくたと貴重品
+Shillings
+= シリング
+Shins
+= シン
+Skill resets
+= スキルのリセット回数
+Speed (base)
+= 速度(基本)
+XP to spend
+= 使える経験値
 
 Money is counted in silver (100 = 1 gold, with copper as the decimals). Items are listed by the game's own ids.
 = 所持金は銀貨で数えます（100で金貨1枚、小数部分が銅貨）。アイテムはゲーム内部のIDで表示します。

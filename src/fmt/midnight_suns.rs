@@ -67,7 +67,7 @@ fn fstring(d: &[u8], p: usize) -> Result<(String, usize), String> {
         let s = d.get(p..p + n).ok_or("a text runs past the end of the save")?;
         Ok((String::from_utf8_lossy(&s[..n - 1]).into_owned(), p + n))
     } else {
-        let n = (n as i64).unsigned_abs() as usize * 2;
+        let n = (n as i64).unsigned_abs().saturating_mul(2).min(usize::MAX as u64) as usize;
         let s = d.get(p..p + n).ok_or("a text runs past the end of the save")?;
         let units: Vec<u16> = s.chunks_exact(2).map(|c| u16::from_le_bytes([c[0], c[1]])).collect();
         Ok((String::from_utf16_lossy(&units).trim_end_matches('\0').to_string(), p + n))
@@ -272,7 +272,7 @@ fn property(h: &[u8], mut p: usize, end: usize, name: &str) -> Result<Option<(Ve
         }
         let guid = *h.get(q).ok_or("the save ends early")?;
         q += 1 + if guid != 0 { 16 } else { 0 };
-        if q + size > end {
+        if q.saturating_add(size) > end {
             return Err("a property runs past its object".into());
         }
         if n == name {

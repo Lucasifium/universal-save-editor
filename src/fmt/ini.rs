@@ -1,7 +1,7 @@
 //! INI / CFG style saves (`[Section]` + `key=value`), including Godot ConfigFile.
 //! Only value spans are rewritten, so comments, ordering and line endings survive.
 
-use crate::tree::{child, insert_unique, text_to_value, unique_key, value_to_text, Backend, Patches, TreeDoc};
+use crate::tree::{child, insert_unique, plain_decimal, text_to_value, unique_key, value_to_text, Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
 
@@ -20,6 +20,10 @@ struct IniBackend {
 }
 
 impl Backend for IniBackend {
+    fn normalize(&self, _leaf: usize, v: Value) -> Value {
+        plain_decimal(v)
+    }
+
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         let mut p = Patches::default();
         for (id, v) in changes {

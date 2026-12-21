@@ -105,7 +105,7 @@ impl<'a> Gff<'a> {
             1 => out.extend(self.field(v)),
             n => {
                 let first = v as usize;
-                if (n as usize).checked_mul(4).is_none_or(|len| first + len > self.findex.1) {
+                if (n as usize).checked_mul(4).is_none_or(|len| first.saturating_add(len) > self.findex.1) {
                     return out;
                 }
                 for k in 0..n as usize {
@@ -125,8 +125,8 @@ impl<'a> Gff<'a> {
     }
 
     fn data_at(&self, f: &Field, len: usize) -> Option<usize> {
-        let at = self.data.0 + f.raw as usize;
-        (f.raw as usize + len <= self.data.1).then_some(at)
+        let end = (f.raw as usize).checked_add(len)?;
+        (end <= self.data.1).then_some(self.data.0 + f.raw as usize)
     }
 
     /// Where a number is stored and how wide it is (`None` for strings, lists, structs).
@@ -209,7 +209,7 @@ impl<'a> Gff<'a> {
         let Some(f) = self.get(s, label).filter(|f| f.ty == 15) else { return vec![] };
         let at = f.raw as usize;
         let Some(n) = u32_at(self.d, self.lindex.0 + at) else { return vec![] };
-        if at + 4 + 4 * n as usize > self.lindex.1 {
+        if (n as usize).saturating_mul(4).saturating_add(4).saturating_add(at) > self.lindex.1 {
             return vec![];
         }
         (0..n as usize).filter_map(|k| u32_at(self.d, self.lindex.0 + at + 4 + 4 * k)).filter(|&i| (i as usize) < self.structs.1).collect()

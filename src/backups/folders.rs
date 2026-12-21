@@ -192,9 +192,7 @@ fn read_full(r: &mut impl Read, buf: &mut [u8]) -> std::io::Result<usize> {
 /// where it came from, and only then is it renamed. Fails rather than replace an existing
 /// `dest` unless `replace` is set. Big files are streamed, never held in memory.
 pub(super) fn write_zip(dest: &Path, entries: &[(String, Source)], replace: bool) -> Result<(), String> {
-    let mut tmp = dest.as_os_str().to_owned();
-    tmp.push(".partial");
-    let tmp = PathBuf::from(tmp);
+    let tmp = super::with_suffix(dest, ".partial");
     let result = (|| -> Result<(), String> {
         let io = |e: std::io::Error| e.to_string();
         let file = std::fs::File::create(&tmp).map_err(io)?;
@@ -394,6 +392,7 @@ fn apply(dir: &Path, archive: &Path) -> Result<Restored, String> {
     let keep: std::collections::HashSet<&str> = names.iter().map(|(n, _)| n.as_str()).collect();
     let now = contents(dir)?;
     for f in now.files.iter().filter(|f| !keep.contains(f.rel.as_str())) {
+        super::writable(&f.path).map_err(|e| format!("{}: {e}", f.rel))?;
         std::fs::remove_file(&f.path).map_err(|e| format!("{}: {e}", f.rel))?;
         done.removed += 1;
         // Drop folders left empty, up to the save folder itself.
@@ -555,6 +554,88 @@ mod tests {
         std::fs::write(&kept, b"not a zip").unwrap();
         assert!(check(&kept).is_err());
         assert!(restore(&dir, &kept).unwrap_err().unchanged);
+    }
+
+    #[test]
+    fn a_folder_with_a_read_only_save_is_put_back_as_it_was() {
+        let _g = guard();
+        let s = Scratch::new("locked");
+        let dir = save_folder(&s);
+        let kept = take_named(&dir, "one").unwrap();
+        std::fs::write(dir.join("Farm_123"), b"farm two").unwrap();
+        std::fs::write(dir.join("SaveGameInfo"), b"info two").unwrap();
+        let locked = dir.join("SaveGameInfo");
+        let lock = |on: bool| {
+            let mut p = std::fs::metadata(&locked).unwrap().permissions();
+            p.set_readonly(on);
+            std::fs::set_permissions(&locked, p).unwrap();
+        };
+        lock(true);
+        let e = restore(&dir, &kept).unwrap_err();
+        assert!(e.unchanged && e.error.contains("read-only"), "{e:?}");
+        assert_eq!(std::fs::read(dir.join("Farm_123")).unwrap(), b"farm two");
+        assert_eq!(std::fs::read(&locked).unwrap(), b"info two");
+        lock(false);
+        restore(&dir, &kept).unwrap();
+        assert_eq!(std::fs::read(&locked).unwrap(), b"info one");
+        // A locked file the backup doesn't have isn't deleted either.
+        let extra = dir.join("Extra");
+        std::fs::write(&extra, b"mine").unwrap();
+        let mut p = std::fs::metadata(&extra).unwrap().permissions();
+        p.set_readonly(true);
+        std::fs::set_permissions(&extra, p.clone()).unwrap();
+        assert!(restore(&dir, &kept).unwrap_err().unchanged);
+        assert_eq!(std::fs::read(&extra).unwrap(), b"mine");
+    }
+
+    /// Runs only inside `a_full_disk_never_half_restores_a_folder`, under a file size limit.
+    #[cfg(unix)]
+    #[test]
+    #[ignore]
+    fn full_disk_child() {
+        let Some(base) = std::env::var_os("USE_FULL_DISK_DIR").map(PathBuf::from) else { return };
+        let _g = guard();
+        set_root(Some(base.join("backups")));
+        let dir = base.join("Saves");
+        // Too big to copy: no backup is left, not even half of one.
+        assert!(take_named(&dir, "too big").is_err());
+        assert!(list(&dir).is_empty());
+        // The folder fits, but a file of the backup being put back doesn't.
+        std::fs::remove_file(dir.join("big.sav")).unwrap();
+        let e = restore(&dir, &base.join("old.sebak")).unwrap_err();
+        assert!(e.unchanged, "{e:?}");
+    }
+
+    #[cfg(unix)]
+    #[test]
+    fn a_full_disk_never_half_restores_a_folder() {
+        let _g = guard();
+        let s = Scratch::new("full-disk");
+        let dir = s.0.join("Saves");
+        std::fs::create_dir_all(&dir).unwrap();
+        // Bytes that don't pack.
+        let mut x = 1u32;
+        let big: Vec<u8> = std::iter::repeat_with(|| { x = x.wrapping_mul(1_664_525).wrapping_add(1_013_904_223); (x >> 24) as u8 }).take(100_000).collect();
+        std::fs::write(dir.join("a.sav"), b"old").unwrap();
+        std::fs::write(dir.join("big.sav"), &big).unwrap();
+        let kept = take_named(&dir, "old").unwrap();
+        std::fs::rename(&kept, s.0.join("old.sebak")).unwrap();
+        std::fs::write(dir.join("a.sav"), b"new").unwrap();
+        let Ok(exe) = std::env::current_exe() else { return };
+        // As in the app's full disk test: writes past 16 blocks fail.
+        let status = std::process::Command::new("sh")
+            .arg("-c")
+            .arg("trap '' XFSZ; ulimit -f 16 && exec \"$0\" \"$@\"")
+            .arg(exe)
+            .args(["--ignored", "--exact", "backups::folders::tests::full_disk_child", "--test-threads=1", "-q"])
+            .env("USE_FULL_DISK_DIR", &s.0)
+            .stdout(std::process::Stdio::null())
+            .stderr(std::process::Stdio::null())
+            .status();
+        let Ok(status) = status else { return };
+        assert!(status.success(), "the child test failed: {status}");
+        assert_eq!(std::fs::read(dir.join("a.sav")).unwrap(), b"new", "put back as it was");
+        assert!(!dir.join("big.sav").exists() && !dir.join("big.sav.partial").exists());
     }
 
     #[test]

@@ -236,6 +236,7 @@ Metro	sample	public saves from savegameworld.com (Metro 2033 Redux, Last Light R
 Mewgenics	none	no public save found
 Middle-earth: Shadow of War	sample	public save pack from a save-sharing site (two Steam saves)
 Mgsv	sample	public practice/speedrun save pack
+Might and Magic VII: For Blood and Honor	sample	public test saves of an open-source engine (CC0)
 Minecraft	sample	public worlds, player files and game_rules.dat files from public repositories (data versions 1976 to 5023) and a fixture from the hematite_nbt repository
 MinecraftBedrock	sample	public example worlds of Bedrock 1.16 to 1.21.123 (an R package's example data, a world converter's test fixtures and public repositories), level.dat and the player in the world's database
 Minecraft Dungeons	sample	public saves from savegame.pro and a public backup repository
@@ -426,6 +427,7 @@ Tooth and Tail	sample	public save from a save-sharing site
 Torchlight III	sample	public save from a save-sharing site
 Torchlight2	sample	public saves from a save-sharing site
 Torment	sample	public save from a save-sharing site (Planescape: Torment Enhanced Edition)
+Torment: Tides of Numenera	sample	public saves from a save-sharing site
 TotalWar	sample	public practice/speedrun save pack
 Touhou Luna Nights	sample	public fixture from the js-civ5save repository
 Trails in the Sky 1st Chapter	none	no public save found
@@ -437,6 +439,7 @@ Undertale	sample	public save files from three open-source repositories
 Undertale Yellow	sample	public practice/speedrun save pack
 Valheim	sample	public fixture from the valheim-save-tools repository
 VampireSurvivors	none	no public save found
+Vampyr	sample	public saves from a save-sharing site
 Vikings: Wolves of Midgard	sample	public 100% save from a save-sharing site
 Wandering Sword	none	no public save found
 Warhammer 40,000: Mechanicus	sample	public 100% save from a save-sharing site
@@ -507,6 +510,7 @@ Monster Hunter Wilds	sample	the public empty-hunter template save in the ree-sav
 Resident Evil 4 (2023)	sample	LimebrellaSharp's public test save (QualityControl.xUnit/Resources)
 Xenonauts	sample	public saves from a save-sharing repository (Geoscape and ground-mission saves)
 Mount & Blade: Warband	sample	public saves from a save-sharing site (two Native campaigns)
+Mount & Blade: With Fire & Sword	sample	public saves from a save-sharing site
 Marvel's Midnight Suns	sample	public save from a save-sharing repository
 Dragon Age: The Veilguard	sample	public saves from an open-source editor's test data; they hold only the save-list level (level, experience, skill points and currencies not present)
 Elden Ring Nightreign	sample	public save from an open-source tool's test data
@@ -551,3 +555,9 @@ Balatro profile	none	no public profile.jkr found; synthetic only
 Nioh 3	sample	public decrypted PC save from alfizari/Nioh-3-Save-Editor (PC/decr_SAVEDATA.BIN, data part after the 0x158 header)
 Kingdom Come: Deliverance	sample	public saves from savegameworld.com (kingdom_come_deliverance_save_pack, 11 saves of one playthrough) and savegame.pro
 Trimps	sample	public exported saves from an open-source repository (MIT)
+Grand Theft Auto V	sample	public PC story saves from savegameworld.com (5 downloads, most at 100%)
+Grand Theft Auto III - The Definitive Edition	sample	public test files of the GTA DE Save Editor (MIT)
+Grand Theft Auto: Vice City - The Definitive Edition	sample	public test files of the GTA DE Save Editor (MIT)
+Grand Theft Auto: San Andreas - The Definitive Edition	sample	public test files of the GTA DE Save Editor (MIT)
+Ni no Kuni II: Revenant Kingdom	sample	public PC saves from savegame.pro and savegameworld.com
+Jade Empire: Special Edition	sample	public PC saves from savegame.pro (87 saves of one playthrough)

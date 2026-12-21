@@ -22,7 +22,7 @@ fn string(d: &[u8], at: usize) -> Option<(String, usize)> {
         return Some((String::new(), at));
     }
     if n < 0 {
-        let len = (-(n as i64)) as usize * 2;
+        let len = (n.unsigned_abs() as usize).saturating_mul(2);
         if len > 1 << 20 {
             return None;
         }

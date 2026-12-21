@@ -11,7 +11,7 @@
 //! Wrapper and key layout from SII_Decrypt (Mario Gruber's original, and its MIT C++
 //! port by liam-dong); unit and property names from public format notes (facts only).
 
-use crate::tree::{child, esc, text_to_value, value_to_text, Backend, Patches, TreeDoc};
+use crate::tree::{child, esc, plain_decimal, round_f32, text_to_value, value_to_text, Backend, Patches, TreeDoc};
 use aes::cipher::{block_padding::Pkcs7, BlockDecryptMut, BlockEncryptMut, KeyIvInit};
 use hmac::{Hmac, Mac};
 use serde_json::{Map, Value};
@@ -116,12 +116,19 @@ impl Backend for SiiBackend {
         p.apply(&self.raw)
     }
 
+    fn normalize(&self, leaf: usize, v: Value) -> Value {
+        match self.leaves[leaf].style {
+            Style::HexFloat => round_f32(v),
+            _ => plain_decimal(v),
+        }
+    }
+
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         let l = &self.leaves[leaf];
         if v.as_str().is_some_and(|s| s.contains(['\n', '\r'])) {
             return Err("values can't contain line breaks".into());
         }
-        if l.style == Style::HexFloat && v.as_f64().is_none() {
+        if l.style == Style::HexFloat && !v.as_f64().is_some_and(|f| (f as f32).is_finite()) {
             return Err("expected a number".into());
         }
         Ok(())
@@ -331,6 +338,16 @@ mod tests {
         assert!(out.contains("fuel_relative: &3f800000"));
         assert!(out.contains("license_plate: \"NEW-1\""));
         assert!(out.contains("companies: 2"), "array counts are untouched");
+    }
+
+    #[test]
+    fn a_fraction_is_held_to_what_the_file_can_store() {
+        let mut doc = parse(SAMPLE).unwrap();
+        let p = doc.editable.keys().find(|k| k.ends_with("/fuel_relative")).unwrap().clone();
+        assert!(doc.set(&p, crate::tree::num(1e300)).is_err());
+        doc.set(&p, crate::tree::num(0.123456789012)).unwrap();
+        let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
+        assert_eq!(parse(&out).unwrap().view, doc.view);
     }
 
     #[test]

@@ -297,6 +297,12 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Odin Serializer (binary entry layout used by Spiritfarer, Big Ambitions and BALL x PIT saves)](https://github.com/TeamSirenix/odin-serializer) | Sirenix | Apache-2.0; format facts only, no code copied |
 | [game-save-ball-pit (BALL x PIT save layout and resource order)](https://github.com/VdustR/game-save-ball-pit) | VdustR | MIT; format facts only, no code copied |
 | [big-copilot (Big Ambitions save layout)](https://github.com/PeterHartwieg/big-copilot) | Peter Hartwieg | MIT; format facts only, no code copied |
+| [GtaVEditor (Grand Theft Auto V save fields, weapon slots, 100% checklist rules and collectible flags, ported)](https://github.com/nikankad/GtaVEditor) | Nikan (nikankad) | Apache-2.0 |
+| [GTA DE Save Editor (Grand Theft Auto: The Trilogy - The Definitive Edition save layout, offsets and mission counters)](https://github.com/clokyyyy/GTA-Trilogy-Definitive-Edition-SE) | GTA DE Save Editor contributors | MIT |
+| [OpenEnroth (Might and Magic VII save layout and the order of its classes, skills and spells, read as facts; no code ported)](https://github.com/OpenEnroth/OpenEnroth) | OpenEnroth contributors | LGPL-3.0 |
+| [JadeForge (Jade Empire save layout, value limits, item and style names)](https://github.com/mztikk/jade_empire_save_editor) | Nils Feierabend | MIT |
+| [ninokuni2-editor (Ni no Kuni II save records; facts only, no code)](https://github.com/Coridyn/ninokuni2-editor) | Coridyn | facts only, credited |
+| [Ni no Kuni II item ids and names (a community id list on the FearLess Cheat Engine forum; facts only, checked against public saves)](https://fearlessrevolution.com/viewtopic.php?t=6294) | FearLess Cheat Engine community | facts only (ids and names), credited |
 
 Copyright notices of the projects above whose code or tables were used:
 
@@ -358,6 +364,9 @@ Copyright notices of the projects above whose code or tables were used:
 - SimObliterator Suite (The Sims neighbourhood layout): Copyright (c) 2026 Dnf_Jeff. Licensed under MIT.
 - jomini (Paradox binary save layout): Nick Babcock. Licensed under MIT.
 - CEParser (Paradox field ids): Copyright (c) 2015-2019 Witold Budziszewski. Licensed under MIT.
+- GtaVEditor (Grand Theft Auto V save fields, weapon slots, checklist rules and collectible flags, ported): Copyright 2026 Nikan (nikankad). Licensed under Apache-2.0. Altered: rewritten in Rust.
+- GTA DE Save Editor (GTA Trilogy save layout, offsets and mission counters): Copyright (c) 2025 GTA DE Save Editor contributors. Licensed under MIT.
+- JadeForge (Jade Empire save layout, limits and names): Copyright (c) 2026 Nils Feierabend. Licensed under MIT.
 
 The MIT, Apache-2.0 and zlib licence texts are included below with the crates that use them.
 

@@ -37,7 +37,7 @@ impl R<'_, '_> {
         Ok(i32::from_le_bytes(v.try_into().unwrap()))
     }
     fn skip(&mut self, n: usize) -> Result<(), String> {
-        if self.pos + n > self.b.d.len() {
+        if self.pos.saturating_add(n) > self.b.d.len() {
             return Err("the save ends early".into());
         }
         self.pos += n;
@@ -64,7 +64,7 @@ impl R<'_, '_> {
             self.pos += n as usize;
             Ok(s.iter().take_while(|&&c| c != 0).map(|&c| super::bethesda_cp1252(c)).collect())
         } else {
-            let len = 2 * n.unsigned_abs() as usize;
+            let len = (n.unsigned_abs() as usize).saturating_mul(2);
             let s = d.get(self.pos..self.pos + len).ok_or("the save ends early")?;
             self.pos += len;
             let units: Vec<u16> = s.chunks(2).map(|c| u16::from_le_bytes([c[0], c[1]])).take_while(|&u| u != 0).collect();
@@ -80,7 +80,7 @@ impl R<'_, '_> {
     /// A list of fixed-size records.
     fn fixed_list(&mut self, size: usize) -> Result<(), String> {
         let n = self.count()?;
-        self.skip(n * size)
+        self.skip(n.saturating_mul(size))
     }
     fn ranged(&mut self, path: &[&str], kind: Kind, lo: i64, hi: i64) -> Result<(), String> {
         self.b.ranged(path, self.pos, kind, lo, hi);
@@ -244,12 +244,12 @@ fn plot(r: &mut R) -> Result<(), String> {
     let me3 = r.me3();
     let words = r.count()?;
     let flags_at = r.pos;
-    r.skip(words * 4)?;
+    r.skip(words.saturating_mul(4))?;
     let n = r.count()?;
     let ints_at = r.pos;
     let mut at: std::collections::HashMap<usize, usize> = std::collections::HashMap::new();
     if me3 {
-        r.skip(n * 8)?;
+        r.skip(n.saturating_mul(8))?;
         for i in 0..n {
             let id = i32::from_le_bytes(r.b.d[ints_at + i * 8..ints_at + i * 8 + 4].try_into().unwrap());
             if id >= 0 {
@@ -257,7 +257,7 @@ fn plot(r: &mut R) -> Result<(), String> {
             }
         }
     } else {
-        r.skip(n * 4)?;
+        r.skip(n.saturating_mul(4))?;
     }
     let int_at = |id: usize| if me3 { at.get(&id).copied() } else { (id < n).then_some(ints_at + id * 4) };
     let top: &[(usize, &str, i64)] =

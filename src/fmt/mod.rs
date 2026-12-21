@@ -222,6 +222,7 @@ pub mod ttyd;
 pub mod smrpg;
 mod console_b_samples;
 pub mod warband;
+mod warband_fire_names;
 mod warband_names;
 pub mod ac8;
 pub mod morrowind;
@@ -250,6 +251,10 @@ pub mod sn2;
 pub mod ff16;
 pub mod atomic_heart;
 pub mod deathloop;
+pub mod gta5;
+mod gta5_names;
+pub mod jade;
+mod jade_names;
 pub mod rdr;
 mod rdr2_names;
 mod rdr2_compendium;
@@ -375,6 +380,8 @@ pub mod xenoverse2;
 pub mod neptunia;
 pub mod wo4;
 pub mod ninokuni;
+pub mod ninokuni2;
+pub mod ninokuni2_names;
 pub mod bayonetta;
 pub mod bloodborne;
 pub mod edf5;
@@ -405,6 +412,9 @@ pub mod sw2;
 pub mod dw4h;
 pub mod falcom;
 mod falcom_tables;
+pub mod mm7;
+pub mod numenera;
+pub mod vampyr;
 pub mod obsidian;
 pub mod pillars;
 pub mod roadhog;
@@ -431,6 +441,7 @@ pub mod nier;
 pub mod dbpf;
 pub mod pvz;
 pub mod gta3;
+pub mod gtade;
 pub mod gtasa;
 pub mod gta4;
 pub mod arkhamcity;
@@ -718,6 +729,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if rdr::looks_1(d) {
         if let Some(t) = rdr::parse_1(d) {
+            return Some(t);
+        }
+    }
+    if gta5::looks(d) {
+        if let Some(t) = gta5::parse(d) {
             return Some(t);
         }
     }
@@ -1195,6 +1211,26 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if bloodborne::looks(d) {
         if let Ok(t) = bloodborne::parse(d) {
+            return Some(t);
+        }
+    }
+    if mm7::looks(d) {
+        if let Some(t) = mm7::parse(d) {
+            return Some(t);
+        }
+    }
+    if vampyr::looks(d) {
+        if let Ok(t) = vampyr::parse(d) {
+            return Some(t);
+        }
+    }
+    if jade::looks(d) {
+        if let Some(t) = jade::parse(d) {
+            return Some(t);
+        }
+    }
+    if ninokuni2::looks(d) {
+        if let Ok(t) = ninokuni2::parse(d) {
             return Some(t);
         }
     }
@@ -1689,6 +1725,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if gtade::looks(d) {
+        if let Some(t) = gtade::parse(d) {
+            return Some(t);
+        }
+    }
     if gtasa::looks(d) {
         if let Ok(t) = gtasa::parse(d) {
             return Some(t);
@@ -1943,6 +1984,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if numenera::looks(d) {
+        if let Ok(t) = numenera::parse(d) {
+            return Some(t);
+        }
+    }
     if pillars::looks(d) {
         if let Ok(t) = pillars::parse(d) {
             return Some(t);
@@ -2139,6 +2185,21 @@ pub(crate) fn bethesda_cp1252_encode(c: char) -> Option<u8> {
     (0x80..=0x9Fu8).find(|&b| bethesda::cp1252(b) == c)
 }
 
+/// The most bytes `packed` packed bytes can hold, with room to spare: LZ4 and LZO give at most
+/// a few hundred bytes for one. A larger plain size in a header is damage, and making room for
+/// it could ask for gigabytes, which stops the program.
+pub(crate) fn plain_limit(packed: usize) -> usize {
+    packed.saturating_mul(1024).saturating_add(1 << 20)
+}
+
+/// Unpacks one LZ4 block that says it holds `size` bytes.
+pub(crate) fn lz4_block(packed: &[u8], size: usize) -> Option<Vec<u8>> {
+    if size > plain_limit(packed.len()) {
+        return None;
+    }
+    lz4_flex::block::decompress(packed, size).ok()
+}
+
 /// CRC-32/BZIP2 (MSB-first, polynomial 0x04C11DB7), as XCOM uses.
 pub(crate) fn crc32_bzip2(d: &[u8]) -> u32 {
     static T: std::sync::OnceLock<[u32; 256]> = std::sync::OnceLock::new();
@@ -2217,6 +2278,18 @@ pub(crate) fn find_bytes(hay: &[u8], needle: &[u8]) -> Option<usize> {
 
 #[cfg(test)]
 mod crc_tests {
+    /// A header naming a plain size the packed data can't hold is refused before room for it is
+    /// made (running out of memory there would stop the program).
+    #[test]
+    fn impossible_unpacked_sizes_are_refused() {
+        let plain = vec![7u8; 3_000_000];
+        let packed = lz4_flex::block::compress(&plain);
+        assert_eq!(super::lz4_block(&packed, plain.len()).as_deref(), Some(&plain[..]));
+        assert!(super::lz4_block(&packed[..100], u32::MAX as usize).is_none());
+        assert!(super::lz4_block(&packed, usize::MAX).is_none());
+        assert_eq!(super::plain_limit(usize::MAX), usize::MAX);
+    }
+
     #[test]
     fn find_bytes_matches_windows() {
         let hay: Vec<u8> = (0..3000u32).map(|i| b"abcab\0zabq"[(i.wrapping_mul(2_654_435_761) >> 20) as usize % 10]).collect();
