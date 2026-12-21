@@ -1,6 +1,8 @@
 //! Structured save formats. Each module turns bytes into an editable `TreeDoc`.
 
 pub mod bedrock_db;
+pub mod balatro_cards;
+pub mod spire_ids;
 pub mod bethesda;
 pub mod borderlands;
 pub mod bl_serial;
@@ -11,6 +13,7 @@ pub mod sii;
 pub mod totalwar;
 pub mod mgsv;
 pub mod bsonf;
+pub mod civ5;
 pub mod civ6;
 pub mod containers;
 pub mod d2s;
@@ -176,8 +179,10 @@ pub mod sumfind;
 pub mod template;
 pub mod katana;
 pub mod ttgames;
+pub mod ck3_traits;
 pub mod pdx;
 pub mod pdxbin;
+pub mod pdx_player;
 mod rimworld;
 mod oni;
 pub mod oni_map;
@@ -385,6 +390,7 @@ pub mod oracle;
 pub mod zelda_lttp;
 pub mod alphaprotocol;
 pub mod isaac;
+pub mod isaac_names;
 pub mod wukong;
 pub mod zero_company;
 pub mod uprops;
@@ -1842,6 +1848,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if greedfall::looks(d) {
         if let Ok(t) = greedfall::parse(d) {
+            return Some(t);
+        }
+    }
+    if civ5::looks(d) {
+        if let Ok(t) = civ5::parse(d) {
             return Some(t);
         }
     }

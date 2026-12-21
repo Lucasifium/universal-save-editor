@@ -23,7 +23,7 @@ use std::sync::Arc;
 
 const SECTION_BUDGET: usize = 6_000;
 /// Blocks nested deeper than this are not listed (real saves stay far below it).
-const MAX_DEPTH: usize = 256;
+pub(super) const MAX_DEPTH: usize = 256;
 const FOCUS_BUDGET: usize = 400_000;
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Hash)]
@@ -100,6 +100,9 @@ pub fn is_kind(kind: &str) -> bool {
 
 /// The fields the game screens show, by id. Everything else needs a token file.
 const EU4_NAMES: &[(u16, &str)] = &[
+    (0x000b, "id"), (0x00e1, "type"), (0x2838, "history"), (0x2840, "monarch"), (0x2862, "technology"), (0x28aa, "DIP"), (0x28ab, "MIL"),
+    (0x28ac, "ADM"), (0x28b6, "siege"), (0x28b7, "fire"), (0x28b8, "shock"), (0x28b9, "manuever"), (0x28ba, "leader"),
+    (0x2d41, "heir"), (0x32d6, "estate"), (0x32db, "loyalty"), (0x343f, "queen"),
     (0x001b, "name"), (0x0179, "checksum"), (0x2719, "war_exhaustion"), (0x2839, "base_tax"), (0x283b, "primary_culture"),
     (0x283e, "religion"), (0x283f, "manpower"), (0x284d, "date"), (0x284e, "capital"), (0x2876, "treasury"),
     (0x2886, "stability"), (0x2888, "inflation"), (0x290f, "war_exhaustion"), (0x2951, "army_tradition"),
@@ -115,6 +118,13 @@ const EU4_NAMES: &[(u16, &str)] = &[
 ];
 
 const HOI4_NAMES: &[(u16, &str)] = &[
+    (0x01a1, "amount"), (0x02b6, "ratio"), (0x285f, "technology"), (0x286c, "level"), (0x289a, "country"), (0x28d5, "skill"),
+    (0x2a15, "female"), (0x2e5c, "research_points"), (0x2e5d, "technologies"), (0x2e9a, "experience"), (0x2ee3, "fuel"),
+    (0x2f4e, "equipment"), (0x2fe8, "available"), (0x2ff6, "traits"), (0x2ff7, "popularity"), (0x2ff8, "parties"),
+    (0x3062, "convoys"), (0x30b7, "navy_leader"), (0x34c7, "corps_commander"), (0x34cd, "nukes"), (0x34e2, "field_marshal"),
+    (0x38c9, "attack_skill"), (0x38ca, "defense_skill"), (0x38cb, "planning_skill"), (0x38cc, "logistics_skill"),
+    (0x3b10, "fuel_status"), (0x3b18, "max_fuel"), (0x3b2e, "maneuvering_skill"), (0x3b2f, "coordination_skill"),
+    (0x4c16, "character"), (0x4c26, "character_manager"),
     (0x001b, "name"), (0x00ee, "version"), (0x283c, "manpower"), (0x284a, "date"), (0x284b, "capital"),
     (0x2883, "stability"), (0x299f, "difficulty"), (0x2a35, "player"), (0x2d13, "ironman"), (0x2d49, "countries"),
     (0x2e3e, "ideology"), (0x2f71, "research_slot"), (0x2ffa, "politics"), (0x3008, "ruling_party"),
@@ -131,6 +141,50 @@ const CK2_NAMES: &[(u16, &str)] = &[
     (0x31e6, "cul"), (0x3439, "dnt"), (0x343b, "fer"), (0x343c, "prs"), (0x344a, "fem"),
 ];
 
+const CK3_NAMES: &[(u16, &str)] = &[
+    (0x001b, "name"), (0x00dc, "key"), (0x00e1, "type"), (0x00ee, "version"), (0x02d2, "value"), (0x058f, "save_game_version"), (0x0625, "female"),
+    (0x0648, "traits"), (0x06ec, "character"), (0x274a, "player"), (0x274f, "family_data"), (0x2751, "alive_data"),
+    (0x2752, "court_data"), (0x2753, "landed_data"), (0x2754, "playable_data"), (0x2755, "first_name"), (0x27eb, "played_character"),
+    (0x280e, "dynasty"), (0x2810, "spouse"), (0x2811, "child"), (0x2846, "fertility"), (0x2875, "gold"), (0x28d1, "stress"), (0x2965, "perk"), (0x2a35, "dynasties"),
+    (0x29a5, "skill"), (0x29e6, "meta_player_name"), (0x29e7, "meta_title_name"), (0x29f5, "influence"), (0x2a5c, "health"),
+    (0x2b26, "prestige"), (0x2b27, "piety"), (0x2b65, "currency"), (0x2b66, "accumulated"), (0x2b73, "dread"), (0x2bd3, "concubine"),
+    (0x2c38, "focus"), (0x2ce6, "living"), (0x2e5e, "dynasty_house"), (0x2e80, "domain_limit"), (0x2ed3, "income"),
+    (0x2ef7, "government"), (0x3119, "lifestyle_xp"), (0x3155, "meta_data"), (0x3157, "meta_date"), (0x31cc, "currently_played_characters"),
+    (0x332f, "primary_spouse"), (0x3561, "traits_lookup"), (0x37e7, "trait_xp_amounts"), (0x3a55, "legitimacy"),
+    (0x3aba, "legitimacy_type"),
+];
+
+const EU5_NAMES: &[(u16, &str)] = &[
+    (0x0015, "idtype"), (0x001b, "name"), (0x00e1, "type"), (0x01cf, "tags"), (0x0384, "flag"), (0x05ab, "database"), (0x0648, "traits"),
+    (0x06b5, "date"), (0x0707, "previous_played"), (0x07dd, "definition"), (0x09de, "metadata"), (0x2755, "first_name"),
+    (0x2757, "character_db"), (0x2875, "gold"), (0x2914, "progress"), (0x2b26, "prestige"), (0x2cc6, "country_name"),
+    (0x2ccc, "countries"), (0x2cd7, "country"), (0x2ce3, "played_country"), (0x2d0d, "manpower"), (0x2d0e, "sailors"),
+    (0x2d0f, "stability"), (0x2d11, "war_exhaustion"), (0x2d47, "currency_data"), (0x2ded, "birth_date"), (0x2def, "adm"),
+    (0x2df0, "dip"), (0x2df1, "mil"), (0x2df3, "ruler"), (0x2df4, "consort"), (0x2df5, "heir"), (0x2df6, "government"),
+    (0x2e91, "estates"), (0x2e92, "economy"), (0x2ea0, "max_manpower"), (0x2ea1, "max_sailors"), (0x2ea5, "satisfaction"),
+    (0x2ed2, "inflation"), (0x2f2c, "army_tradition"), (0x2f2d, "navy_tradition"), (0x2fb0, "government_power"), (0x317a, "societal_values"),
+    (0x3187, "religious_influence"), (0x3188, "karma"), (0x3251, "maintenances"), (0x33bb, "purity"), (0x35ae, "estate_type"),
+    (0x36e0, "righteousness"),
+];
+
+const VIC3_NAMES: &[(u16, &str)] = &[
+    (0x0015, "idtype"), (0x001b, "name"), (0x00ee, "version"), (0x058f, "save_game_version"), (0x05ab, "database"), (0x06b5, "date"),
+    (0x0707, "previous_played"), (0x07dd, "definition"), (0x2840, "country"), (0x2a38, "money"), (0x2a4f, "progress"),
+    (0x3171, "budget"), (0x31a9, "technology"), (0x31bf, "country_manager"), (0x3245, "game_date"), (0x3f17, "credit"),
+    (0x53b1, "research_technology"), (0x556e, "infamy"), (0x55ad, "meta_data"), (0x5bad, "acquired_technologies"),
+];
+
+const IMPERATOR_NAMES: &[(u16, &str)] = &[
+    (0x001b, "name"), (0x00ee, "version"), (0x058f, "save_game_version"), (0x0648, "traits"), (0x06b5, "date"), (0x06ec, "character"),
+    (0x0753, "level"), (0x27d8, "tag"), (0x2875, "gold"), (0x2914, "progress"), (0x2a5c, "health"), (0x2ca9, "manpower"), (0x2caa, "monarch"),
+    (0x2cc4, "technology"), (0x2cdf, "stability"), (0x2d0f, "country"), (0x2d77, "war_exhaustion"), (0x2d87, "max_manpower"),
+    (0x2e3e, "finesse"), (0x2e60, "corruption"), (0x2eb4, "charisma"), (0x2eb5, "martial"), (0x2ecd, "loyalty"), (0x2ece, "popularity"),
+    (0x2ecf, "wealth"), (0x2ed3, "attributes"), (0x2ed4, "prominence"), (0x2f78, "tyranny"), (0x2fb9, "country_name"),
+    (0x2fc7, "character_database"), (0x2ff6, "country_database"), (0x303d, "zeal"), (0x3154, "centralization"), (0x315f, "legitimacy"),
+    (0x3252, "currency_data"), (0x3346, "played_country"), (0x33da, "aggressive_expansion"), (0x33f5, "political_influence"),
+    (0x3407, "military_experience"), (0x3617, "first_name_loc"),
+];
+
 /// Field names by id: the built-in short list, then whatever token file the player has.
 #[derive(Clone, Debug, Default)]
 pub struct Names {
@@ -145,6 +199,10 @@ impl Names {
             Game::Eu4 => EU4_NAMES,
             Game::Hoi4 => HOI4_NAMES,
             Game::Ck2 => CK2_NAMES,
+            Game::Ck3 => CK3_NAMES,
+            Game::Eu5 => EU5_NAMES,
+            Game::Vic3 => VIC3_NAMES,
+            Game::Imperator => IMPERATOR_NAMES,
             _ => &[],
         };
         Names { map: list.iter().map(|&(id, n)| (id, Arc::from(n))).collect(), supplied: 0 }
@@ -321,6 +379,107 @@ fn lex(d: &[u8], at: usize, fl: &Flavor) -> Option<Tok> {
     (end <= d.len()).then_some(Tok { t, at, end })
 }
 
+/// A binary save walked one level at a time.
+struct BinNav<'a> {
+    d: &'a [u8],
+    from: usize,
+    fl: Flavor,
+    names: &'a Names,
+    lookup: &'a [String],
+}
+
+impl BinNav<'_> {
+    /// Where the value that starts with `t` ends.
+    fn close(&self, t: Tok, end: usize) -> usize {
+        if t.t != T::Open {
+            return t.end;
+        }
+        let (mut depth, mut at) = (1usize, t.end);
+        while at < end {
+            let Some(t) = lex(self.d, at, &self.fl) else { return end };
+            at = t.end;
+            match t.t {
+                T::Open => depth += 1,
+                T::Close => {
+                    depth -= 1;
+                    if depth == 0 {
+                        break;
+                    }
+                }
+                _ => {}
+            }
+        }
+        at
+    }
+
+    fn val(&self, t: Tok, e: usize) -> super::pdx_player::Val {
+        match t.t {
+            T::Open => super::pdx_player::Val { start: t.end, end: e.saturating_sub(2).max(t.end), block: true },
+            _ => super::pdx_player::Val { start: t.at, end: e, block: false },
+        }
+    }
+
+    fn word(&self, t: Tok) -> std::borrow::Cow<'_, str> {
+        let p = &self.d[t.at + 2..t.end];
+        match t.t {
+            T::Id(id) => match self.names.get(id) {
+                Some(n) => (&**n).into(),
+                None => format!("0x{id:04x}").into(),
+            },
+            T::Str => text_of(&p[2..], self.fl.utf8).into(),
+            T::Lookup(_) => {
+                let mut b = [0u8; 4];
+                b[..p.len()].copy_from_slice(p);
+                self.lookup.get(u32::from_le_bytes(b) as usize).map_or("".into(), |s| s.as_str().into())
+            }
+            T::I32 => i32::from_le_bytes(p.try_into().unwrap()).to_string().into(),
+            T::U32 => u32::from_le_bytes(p.try_into().unwrap()).to_string().into(),
+            T::U64 => u64::from_le_bytes(p.try_into().unwrap()).to_string().into(),
+            _ => "?".into(),
+        }
+    }
+}
+
+impl super::pdx_player::Nav for BinNav<'_> {
+    fn root(&self) -> super::pdx_player::Val {
+        super::pdx_player::Val { start: self.from, end: self.d.len(), block: true }
+    }
+
+    fn each(&self, v: super::pdx_player::Val, f: &mut dyn FnMut(&str, super::pdx_player::Val) -> bool) {
+        let mut at = v.start;
+        while at < v.end {
+            let Some(t) = lex(self.d, at, &self.fl) else { return };
+            at = t.end;
+            if matches!(t.t, T::Close | T::Eq) {
+                continue;
+            }
+            let eq = lex(self.d, at, &self.fl).filter(|n| n.t == T::Eq && at < v.end && t.t != T::Open);
+            let go = match eq {
+                Some(eq) => {
+                    let Some(first) = lex(self.d, eq.end, &self.fl) else { return };
+                    if first.t == T::Close {
+                        at = eq.end;
+                        continue;
+                    }
+                    at = self.close(first, v.end);
+                    f(&self.word(t), self.val(first, at))
+                }
+                None => {
+                    at = self.close(t, v.end);
+                    f("", self.val(t, at))
+                }
+            };
+            if !go {
+                return;
+            }
+        }
+    }
+
+    fn text(&self, v: super::pdx_player::Val) -> String {
+        lex(self.d, v.start, &self.fl).map_or(String::new(), |t| self.word(t).into_owned())
+    }
+}
+
 // ------------------------------------------------------------------ values
 
 #[derive(Clone, Copy, Debug, PartialEq)]
@@ -340,6 +499,8 @@ enum Kind {
     Str,
     /// An i32 shown as a date (`hours`: the game also counts the hour).
     Date { hours: bool },
+    /// A Crusader Kings III character's traits by name (see `pdx::Traits`).
+    Traits(usize),
 }
 
 #[derive(Clone, Copy, Debug)]
@@ -447,6 +608,8 @@ struct Builder<'a> {
     leaf_ptrs: Vec<u32>,
     editable: PtrMap,
     focus: Vec<String>,
+    /// Those of `focus` in the section being read.
+    near: Vec<String>,
     budget: usize,
     depth: usize,
     /// Field ids seen without a name.
@@ -649,7 +812,28 @@ impl Builder<'_> {
     }
 
     fn focused(&self, ptr: &str) -> bool {
-        !self.focus.is_empty() && self.focus.iter().any(|f| ptr == f || ptr.starts_with(&format!("{f}/")) || f.starts_with(&format!("{ptr}/")))
+        self.near.iter().any(|f| super::pdx::on_path(f, ptr))
+    }
+
+    /// Gives plain list items that turned out to share their block with keys the numbered keys
+    /// they are shown under, before a key such as `0` can claim an item's old path.
+    fn number_items(&mut self, ptr: &str, kv: &mut Map<String, Value>, list: &mut Vec<Value>, items: &[(usize, usize)]) {
+        for (i, v) in list.drain(..).enumerate() {
+            let (index, first) = items[i];
+            let last = items.get(i + 1).map_or(self.leaves.len(), |n| n.1);
+            let key = unique_key(kv, &format!("#{}", index + 1));
+            let (from, to) = (format!("{ptr}/{index}"), format!("{ptr}/{}", esc(&key)));
+            for leaf in first..last {
+                let old = self.editable.ptr(self.leaf_ptrs[leaf]);
+                if old == from || old.starts_with(&format!("{from}/")) {
+                    let new = format!("{to}{}", &old[from.len()..]);
+                    self.editable.remove(&old);
+                    self.editable.insert_str(&new, leaf);
+                    self.leaf_ptrs[leaf] = self.editable.node_or_add(&new).unwrap_or(ROOT);
+                }
+            }
+            kv.insert(key, v);
+        }
     }
 
     /// The items of a block (its `{` already taken), up to its `}` (or the end of the data
@@ -659,8 +843,8 @@ impl Builder<'_> {
         let mut list: Vec<Value> = vec![];
         let mut hidden = 0usize;
         let mut repeats: HashMap<String, usize> = HashMap::new();
-        let mut item_leaves: Vec<usize> = vec![];
-        let mut list_index: Vec<usize> = vec![];
+        // The index and first leaf of each plain list item, for `number_items`.
+        let mut items: Vec<(usize, usize)> = vec![];
         let mut index = 0usize;
         loop {
             let Some(t) = self.peek() else { break };
@@ -681,11 +865,12 @@ impl Builder<'_> {
             }
             if keyed {
                 self.pos = t.end + 2;
-                if self.budget == 0 && self.focus.is_empty() {
+                if self.budget == 0 && self.near.is_empty() {
                     // Nothing more is listed here: count the value without naming it.
                     hidden += 1 + self.skip_value().saturating_sub(1);
                     continue;
                 }
+                self.number_items(ptr, &mut kv, &mut list, &items);
                 let name = self.key_text(t);
                 let key = match kv.contains_key(&name) {
                     false => name.clone(),
@@ -701,6 +886,9 @@ impl Builder<'_> {
                     }
                 };
                 let p = format!("{ptr}/{}", esc(&key));
+                if top {
+                    self.near = self.focus.iter().filter(|f| super::pdx::on_path(f, &p)).cloned().collect();
+                }
                 let focus = self.focused(&p);
                 if !focus && self.budget == 0 {
                     hidden += 1 + self.skip_value().saturating_sub(1);
@@ -718,23 +906,29 @@ impl Builder<'_> {
                 kv.insert(key, v);
             } else {
                 // Items past the budget are counted, not kept, so a huge list costs no memory.
-                if self.budget == 0 && self.focus.is_empty() {
+                if self.budget == 0 && self.near.is_empty() {
                     hidden += self.skip_value().max(1);
                     index += 1;
                     continue;
                 }
-                let p = format!("{ptr}/{index}");
+                let numbered = !kv.is_empty();
+                let key = if numbered { unique_key(&kv, &format!("#{}", index + 1)) } else { index.to_string() };
+                let p = format!("{ptr}/{}", esc(&key));
                 if self.budget == 0 && !self.focused(&p) {
                     hidden += self.skip_value().max(1);
                     index += 1;
                     continue;
                 }
-                item_leaves.push(self.leaves.len());
-                list_index.push(index);
-                index += 1;
                 self.budget = self.budget.saturating_sub(1);
+                let first = self.leaves.len();
                 let v = self.value(&p, "");
-                list.push(v);
+                if numbered {
+                    kv.insert(key, v);
+                } else {
+                    items.push((index, first));
+                    list.push(v);
+                }
+                index += 1;
             }
         }
         if hidden > 0 {
@@ -744,25 +938,7 @@ impl Builder<'_> {
         if kv.is_empty() {
             return Value::Array(list);
         }
-        if !list.is_empty() {
-            // Keys and plain values together: keep the plain ones under numbered keys.
-            let end = self.leaves.len();
-            for (i, v) in list.into_iter().enumerate() {
-                let key = unique_key(&kv, &format!("#{}", list_index[i] + 1));
-                let (from, to) = (format!("{ptr}/{}", list_index[i]), format!("{ptr}/{}", esc(&key)));
-                let last = item_leaves.get(i + 1).copied().unwrap_or(end);
-                for leaf in item_leaves[i]..last {
-                    let old = self.editable.ptr(self.leaf_ptrs[leaf]);
-                    if old == from || old.starts_with(&format!("{from}/")) {
-                        let new = format!("{to}{}", &old[from.len()..]);
-                        self.editable.remove(&old);
-                        self.editable.insert_str(&new, leaf);
-                        self.leaf_ptrs[leaf] = self.editable.node_or_add(&new).unwrap_or(ROOT);
-                    }
-                }
-                kv.insert(key, v);
-            }
-        }
+        self.number_items(ptr, &mut kv, &mut list, &items);
         Value::Object(kv)
     }
 }
@@ -777,6 +953,7 @@ struct BinBackend {
     /// An uncompressed `SAV…` file: where the header's metadata length is written (8 hex
     /// digits) and where the metadata ends.
     meta: Option<(usize, usize)>,
+    traits: Arc<super::pdx::Traits>,
 }
 
 impl BinBackend {
@@ -795,6 +972,7 @@ impl BinBackend {
             Kind::U32 => (int_in(v, 0, u32::MAX.into(), "This value")? as u32).to_le_bytes().to_vec(),
             Kind::I64 => (int_in(v, i64::MIN.into(), i64::MAX.into(), "This value")? as i64).to_le_bytes().to_vec(),
             Kind::U64 => (int_in(v, 0, u64::MAX.into(), "This value")? as u64).to_le_bytes().to_vec(),
+            Kind::Traits(i) => self.traits.numbers(i, v)?.into_iter().flat_map(|n| [0x0c, 0].into_iter().chain((n as i32).to_le_bytes())).collect(),
             Kind::Milli => (scaled(1000.0, i32::MIN.into(), i32::MAX.into())? as i32).to_le_bytes().to_vec(),
             Kind::Ieee => {
                 let f = float()? as f32;
@@ -848,7 +1026,8 @@ impl Backend for BinBackend {
         out.extend_from_slice(&self.data[at..]);
         if let (Some((field, _)), true) = (self.meta, meta_delta != 0) {
             let old = std::str::from_utf8(&out[field..field + 8]).ok().and_then(|h| i64::from_str_radix(h, 16).ok()).ok_or("the save's header can't be read")?;
-            out[field..field + 8].copy_from_slice(format!("{:08x}", old + meta_delta).as_bytes());
+            let len = u32::try_from(old + meta_delta).map_err(|_| "the save's header can't be read")?;
+            out[field..field + 8].copy_from_slice(format!("{len:08x}").as_bytes());
         }
         Ok(out)
     }
@@ -868,6 +1047,10 @@ impl Backend for BinBackend {
             Kind::Fixed5 => num(round_to(f, 5)),
             _ => v,
         }
+    }
+
+    fn reshapes(&self, leaf: usize) -> bool {
+        matches!(self.leaves[leaf].kind, Kind::Traits(_))
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
@@ -1047,7 +1230,7 @@ fn parse_full(d: &[u8], game: Game, lookup: &[String], side: &[u8]) -> Result<Tr
     let mut focus = focus_paths(d, start, &fl, &names);
     let mut beside = Map::new();
     if side.len() > start && side[..start] == d[..start] {
-        let mut m = Builder { d: side, pos: start, fl, names: &names, lookup, leaves: vec![], leaf_ptrs: vec![], editable: PtrMap::new(), focus: vec![], budget: SECTION_BUDGET, depth: 0, unnamed: 0, named: 0, bad: false };
+        let mut m = Builder { d: side, pos: start, fl, names: &names, lookup, leaves: vec![], leaf_ptrs: vec![], editable: PtrMap::new(), focus: vec![], near: vec![], budget: SECTION_BUDGET, depth: 0, unnamed: 0, named: 0, bad: false };
         if let Value::Object(top) = m.block("", true) {
             beside = top;
         }
@@ -1055,11 +1238,22 @@ fn parse_full(d: &[u8], game: Game, lookup: &[String], side: &[u8]) -> Result<Tr
             focus = focus_paths(side, start, &fl, &names);
         }
     }
-    let mut b = Builder { d, pos: start, fl, names: &names, lookup, leaves: vec![], leaf_ptrs: vec![], editable: PtrMap::new(), focus, budget: SECTION_BUDGET, depth: 0, unnamed: 0, named: 0, bad: false };
+    let nav = BinNav { d, from: start, fl, names: &names, lookup };
+    let found = if matches!(game, Game::Ck3 | Game::Eu5 | Game::Vic3 | Game::Imperator) { super::pdx_player::find(&nav) } else { Default::default() };
+    focus.extend(found.focus.iter().cloned());
+    if game == Game::Hoi4 {
+        let tag = focus.first().and_then(|p| p.strip_prefix("/countries/")).unwrap_or_default().to_string();
+        focus.extend(super::pdx_player::hoi4_leaders(&nav, &tag));
+    }
+    let mut b = Builder { d, pos: start, fl, names: &names, lookup, leaves: vec![], leaf_ptrs: vec![], editable: PtrMap::new(), focus, near: vec![], budget: SECTION_BUDGET, depth: 0, unnamed: 0, named: 0, bad: false };
     let mut view = b.block("", true);
     if b.bad || view.as_object().is_none_or(|m| m.len() < 2) {
         return Err("not a Paradox binary save".into());
     }
+    let traits = super::pdx::Traits::add(found, &nav, &mut view, &mut b.editable, |editable, ptr, (start, end), i| {
+        super::pdx::add_leaf(editable, &mut b.leaf_ptrs, ptr, b.leaves.len());
+        b.leaves.push(Leaf { start, end, kind: Kind::Traits(i) });
+    });
     if let Value::Object(top) = &mut view {
         for key in ["date", "player", "displayed_country_name"] {
             if let (Some(v), false) = (beside.get(key), top.contains_key(key)) {
@@ -1084,8 +1278,12 @@ fn parse_full(d: &[u8], game: Game, lookup: &[String], side: &[u8]) -> Result<Tr
         note.push(' ');
     }
     note.push_str(crate::i18n::tr("Big sections show their first few thousand values; your own country is shown in full."));
-    let backend = BinBackend { data: Arc::new(d.to_vec()), leaves: b.leaves, utf8: fl.utf8, meta };
-    Ok(TreeDoc::new(view, b.editable, game.kind_name(), Box::new(backend)).with_note(note))
+    let backend = BinBackend { data: Arc::new(d.to_vec()), leaves: b.leaves, utf8: fl.utf8, meta, traits: Arc::new(traits) };
+    let mut doc = TreeDoc::new(view, b.editable, game.kind_name(), Box::new(backend)).with_note(note);
+    if matches!(game, Game::Ck3 | Game::Eu4) {
+        super::pdx::limit_skills(&mut doc);
+    }
+    Ok(doc)
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -1194,8 +1392,8 @@ pub(crate) mod tests {
         assert!(h.binary() && !h.zipped());
         assert_eq!((h.len, h.meta_len), (24, meta.len()));
         let mut doc = parse_as(&d, Game::Ck3, &[]).unwrap();
-        assert_eq!(doc.view["0x3155"]["0x001c"], "Ada");
-        doc.set("/0x3155/0x001c", Value::from("Adelaide")).unwrap();
+        assert_eq!(doc.view["meta_data"]["0x001c"], "Ada");
+        doc.set("/meta_data/0x001c", Value::from("Adelaide")).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(SavHeader::read(&out).unwrap().meta_len, meta.len() + 5);
         assert_eq!(parse_as(&out, Game::Ck3, &[]).unwrap().view["0x7000"], 5);

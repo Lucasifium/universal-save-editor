@@ -747,6 +747,663 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Relancer la recherche sur les lecteurs
 
+# src/formats.rs
+
+Civilization VII save: unpacked for you and packed again on save. Each civilization's gold and influence are on the game screen; any other number can be found with Value search.
+= Sauvegarde de Civilization VII : décompressée pour vous et recompressée à l'enregistrement. L'or et l'influence de chaque civilisation sont sur l'écran du jeu ; tout autre nombre se trouve avec la recherche de valeurs.
+
+# src/games.rs
+
+Game screen: every civilization's gold and influence, with its leader, who plays it, the turn, age, speed and map size. The packed game data is packed again on save
+= Écran du jeu : l'or et l'influence de chaque civilisation, avec son dirigeant, qui la joue, le tour, l'âge, la vitesse et la taille de la carte. Les données compressées sont recompressées à l'enregistrement
+
+# src/fmt/civ5.rs
+
+Last turn
+= Dernier tour
+
+Era
+= Ère
+
+Single player
+= Solo
+
+Multiplayer
+= Multijoueur
+
+Hotseat
+= Tour par tour sur le même PC
+
+Domination
+= Domination
+
+Cultural
+= Culturelle
+
+Victory conditions
+= Conditions de victoire
+
+Game options
+= Options de partie
+
+Quick combat
+= Combat rapide
+
+Quick movement
+= Déplacement rapide
+
+No barbarians
+= Pas de barbares
+
+Raging barbarians
+= Barbares enragés
+
+No ancient ruins
+= Pas de ruines antiques
+
+No city razing
+= Pas de destruction de villes
+
+One-city challenge
+= Défi à une seule ville
+
+Allow policy saving
+= Autoriser la réserve de doctrines
+
+Allow promotion saving
+= Autoriser la réserve de promotions
+
+Complete kills
+= Élimination totale
+
+Always war
+= Guerre permanente
+
+Always peace
+= Paix permanente
+
+No changing war or peace
+= Guerre et paix figées
+
+New random seed
+= Nouvelle graine aléatoire
+
+Random personalities
+= Personnalités aléatoires
+
+No science
+= Pas de science
+
+No policies
+= Pas de doctrines
+
+No happiness
+= Pas de satisfaction
+
+No religion
+= Pas de religion
+
+No espionage
+= Pas d'espionnage
+
+No World Congress
+= Pas de Congrès mondial
+
+Simultaneous turns
+= Tours simultanés
+
+Dynamic turns
+= Tours dynamiques
+
+Pitboss server
+= Serveur Pitboss
+
+No start bias
+= Sans préférence de départ
+
+Turn timer
+= Minuteur de tour
+
+No tutorial
+= Pas de didacticiel
+
+Culture overview hidden
+= Aperçu culturel masqué
+
+Lock mods
+= Verrouiller les mods
+
+Gold shows from the fourth turn on, for games where every civilization's treasury can be told apart.
+= L'or s'affiche à partir du quatrième tour, dans les parties où le trésor de chaque civilisation peut être identifié.
+
+The game ends on its last turn only while the time victory is on. A last turn of 0 means there is no limit.
+= La partie ne s'arrête au dernier tour que si la victoire au temps est active. Un dernier tour à 0 signifie qu'il n'y a pas de limite.
+
+What already happened in the game stays when an option changes.
+= Ce qui s'est déjà passé dans la partie reste acquis quand une option change.
+
+Game screen: every civilization's gold, the last turn, the victory conditions and the game options (barbarians, city razing, policy saving and the rest). The packed game data is packed again on save
+= Écran du jeu : l'or de chaque civilisation, le dernier tour, les conditions de victoire et les options de partie (barbares, destruction de villes, réserve de doctrines, etc.). Les données compressées sont recompressées à l'enregistrement
+
+Game screen: your ruler's gold, prestige, piety, influence, renown, skills, health, stress, dread and lifestyle experience. Personality, education and inherited traits can be swapped or removed by name, for you, your spouses and your children. Ironman saves can be edited and stay ironman
+= Écran du jeu : or, prestige, piété, influence, renom, compétences, santé, stress, crainte et expérience de mode de vie de votre souverain. Les traits de personnalité, d'éducation et héréditaires se remplacent ou se retirent par leur nom, pour vous, vos conjoints et vos enfants. Les parties Ironman peuvent être modifiées et restent Ironman
+
+Game screen: the treasury, investment pool, infamy and the progress of each technology. Ironman saves can be edited and stay ironman. Fields outside this screen show as numbers
+= Écran du jeu : trésor, fonds d'investissement, infamie et progression de chaque technologie. Les parties Ironman peuvent être modifiées et restent Ironman. Les champs hors de cet écran s'affichent sous forme de numéros
+
+Game screen: gold, manpower, political influence, stability and the country's other values, technology levels, and the ruler's attributes. Ironman saves can be edited and stay ironman
+= Écran du jeu : or, main-d'œuvre, influence politique, stabilité et autres valeurs du pays, niveaux de technologie et attributs du souverain. Les parties Ironman peuvent être modifiées et restent Ironman
+
+Game screen: gold, manpower, stability, prestige, estate satisfaction, societal values, and the abilities of your ruler, heir and consort. Ironman saves can be edited and stay ironman. Debug-mode text saves open too
+= Écran du jeu : or, main-d'œuvre, stabilité, prestige, satisfaction des ordres, valeurs sociétales et capacités de votre souverain, de son héritier et de son conjoint. Les parties Ironman peuvent être modifiées et restent Ironman. Les sauvegardes texte du mode debug s'ouvrent aussi
+
+# src/game_ui/screens2.rs
+
+Civilization VII
+= Civilization VII
+
+AI
+= IA
+
+Gold and influence are whole numbers up to 8,000,000. Civilizations you haven't met yet are listed too.
+= L'or et l'influence sont des nombres entiers jusqu'à 8 000 000. Les civilisations que vous n'avez pas encore rencontrées figurent aussi dans la liste.
+
+Calm every country
+= Calmer tous les pays
+
+0 is calm. A country that has left the council shows −1 and stays out.
+= 0 est calme. Un pays qui a quitté le conseil affiche −1 et reste dehors.
+
+Avatar Project
+= Projet Avatar
+
+Fortress
+= Forteresse
+
+Facility: {0}
+= Installation : {0}
+
+The progress bar is the sum of these. Set them to 0 to push the project back.
+= La barre de progression est la somme de ces valeurs. Mettez-les à 0 pour faire reculer le projet.
+
+# src/game_ui/paradox.rs
+
+Abilities run from 0 to 6.
+= Les capacités vont de 0 à 6.
+
+Generals and admirals
+= Généraux et amiraux
+
+Maneuver
+= Manœuvre
+
+Siege
+= Siège
+
+From 0 to 6. A skill that is 0 isn't in the save, so it is left blank.
+= De 0 à 6. Une valeur de 0 n'est pas dans la sauvegarde, la case reste donc vide.
+
+Technology levels run from 0 to 32.
+= Les niveaux de technologie vont de 0 à 32.
+
+Estate loyalty
+= Loyauté des ordres
+
+In percent, from 0 to 100.
+= En pourcentage, de 0 à 100.
+
+Crusader Kings III
+= Crusader Kings III
+
+Europa Universalis V save
+= Sauvegarde de Europa Universalis V
+
+Europa Universalis V
+= Europa Universalis V
+
+Victoria 3 save
+= Sauvegarde de Victoria 3
+
+Victoria 3
+= Victoria 3
+
+Imperator: Rome save
+= Sauvegarde de Imperator: Rome
+
+Imperator: Rome
+= Imperator: Rome
+
+Field marshal
+= Maréchal
+
+Corps commander
+= Commandant de corps
+
+Admiral
+= Amiral
+
+Commanders
+= Commandants
+
+Nuclear bombs
+= Bombes nucléaires
+
+Convoys
+= Convois
+
+Party popularity
+= Popularité des partis
+
+Planning or maneuvering
+= Planification ou manœuvre
+
+Logistics or coordination
+= Logistique ou coordination
+
+Fuel storage holds {0}.
+= Le stock de carburant peut contenir {0}.
+
+In percent. Together they should make 100; now they make {0}.
+= En pourcentage. Le total devrait faire 100 ; il fait {0}.
+
+The four skills are saved on their own, so raising the level doesn't raise them. Traits are shown, not edited.
+= Les quatre compétences sont enregistrées à part : augmenter le niveau ne les augmente pas. Les traits sont affichés, pas modifiables.
+
+These are the character's own points. Traits, perks, artifacts and the spouse add to them in the game.
+= Ce sont les points propres au personnage. Dans le jeu, traits, atouts, artefacts et conjoint s'y ajoutent.
+
+Every 100 stress is one stress level, up to level 3 at 300. A value that is 0 isn't in the save and isn't listed. Health and fertility go on changing with age and traits.
+= Chaque tranche de 100 de stress donne un niveau, jusqu'au niveau 3 à 300. Une valeur à 0 n'est pas dans la sauvegarde et n'apparaît pas. Santé et fertilité continuent d'évoluer avec l'âge et les traits.
+
+Nothing here yet in this save.
+= Rien ici pour l'instant dans cette sauvegarde.
+
+The totals decide your levels of fame, devotion and dynasty splendor. Dread and court grandeur go up to 100.
+= Les totaux fixent vos niveaux de renommée, de dévotion et de splendeur dynastique. L'effroi et la grandeur de la cour vont jusqu'à 100.
+
+Every 1,000 points give one perk point in that lifestyle.
+= Tous les 1 000 points donnent un point d'atout dans ce mode de vie.
+
+Perks taken: {0}
+= Atouts choisis : {0}
+
+This save doesn't name its traits, so they can't be edited.
+= Cette sauvegarde ne nomme pas ses traits, ils ne sont donc pas modifiables.
+
+A character has three as a rule. Ticking one takes out its opposite.
+= Un personnage en a trois en général. En cocher un retire son contraire.
+
+These earn experience or belong to the story, so they are shown and not edited.
+= Ceux-ci gagnent de l'expérience ou relèvent de l'histoire : ils sont affichés, pas modifiables.
+
+Family
+= Famille
+
+Spouse
+= Conjoint
+
+Concubine
+= Concubine
+
+Betrothed
+= Fiancé
+
+Prowess
+= Prouesse
+
+Health and stress
+= Santé et stress
+
+Fertility
+= Fertilité
+
+Realm and dynasty
+= Royaume et dynastie
+
+Dread
+= Effroi
+
+Herd
+= Troupeau
+
+Merit
+= Mérite
+
+Court grandeur
+= Grandeur de la cour
+
+Prestige earned in total
+= Prestige total gagné
+
+Piety earned in total
+= Piété totale gagnée
+
+Influence earned in total
+= Influence totale gagnée
+
+Renown earned in total
+= Renom total gagné
+
+Lifestyle experience
+= Expérience de mode de vie
+
+Inborn traits
+= Traits innés
+
+Lifestyle traits
+= Traits de mode de vie
+
+Coping with stress
+= Façons de gérer le stress
+
+Illnesses and wounds
+= Maladies et blessures
+
+Combat training
+= Entraînement au combat
+
+Looks
+= Apparence
+
+Other traits
+= Autres traits
+
+Government power
+= Pouvoir gouvernemental
+
+War exhaustion
+= Lassitude de guerre
+
+Religious influence
+= Influence religieuse
+
+Purity
+= Pureté
+
+Righteousness
+= Droiture
+
+Estate satisfaction
+= Satisfaction des ordres
+
+Consort
+= Consort
+
+Ruler and family
+= Dirigeant et famille
+
+Societal values
+= Valeurs sociétales
+
+Investment pool
+= Fonds d'investissement
+
+Infamy
+= Infamie
+
+Economy
+= Économie
+
+Political influence
+= Influence politique
+
+Military experience
+= Expérience militaire
+
+Tyranny
+= Tyrannie
+
+Aggressive expansion
+= Expansion agressive
+
+Centralization
+= Centralisation
+
+Martial level
+= Niveau martial
+
+Martial progress
+= Progrès martial
+
+Civic level
+= Niveau civique
+
+Civic progress
+= Progrès civique
+
+Oratory level
+= Niveau d'éloquence
+
+Oratory progress
+= Progrès d'éloquence
+
+Religious level
+= Niveau religieux
+
+Religious progress
+= Progrès religieux
+
+Zeal
+= Zèle
+
+Prominence
+= Notoriété
+
+Manpower and sailors count thousands: 0.3 is 300 men. Values the country doesn't have yet aren't in the save.
+= Les effectifs et marins se comptent en milliers : 0,3 vaut 300 hommes. Les valeurs que le pays n'a pas encore ne sont pas dans la sauvegarde.
+
+From 0 to 1: 0.5 is 50%.
+= De 0 à 1 : 0,5 vaut 50 %.
+
+Abilities run from 0 to 100.
+= Les capacités vont de 0 à 100.
+
+From −100 (fully the first of the two) to 100 (fully the second).
+= De −100 (entièrement le premier des deux) à 100 (entièrement le second).
+
+Credit limit: {0}. A treasury below 0 is debt.
+= Limite de crédit : {0}. Une trésorerie inférieure à 0 est une dette.
+
+Researching: {0}
+= Recherche en cours : {0}
+
+No technology has progress in this save yet.
+= Aucune technologie n'a encore progressé dans cette sauvegarde.
+
+Innovation already put into each technology.
+= Innovation déjà investie dans chaque technologie.
+
+Researched technologies: {0}
+= Technologies recherchées : {0}
+
+Manpower counts thousands. Stability runs from 0 to 100.
+= Les effectifs se comptent en milliers. La stabilité va de 0 à 100.
+# src/game_ui/isaac.rs, src/games.rs
+
+Game screen: Eden tokens, win streaks, deaths and the other counters, every achievement, seen collectible and challenge by name, and each character's completion marks, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again
+= Écran de jeu : jetons Eden, séries de victoires, morts et autres compteurs, tous les succès, objets vus et défis par leur nom, et les marques de complétion de chaque personnage, pour Rebirth, Afterbirth, Afterbirth+ et Repentance. La somme de contrôle est réécrite
+
+# src/game_ui/isaac.rs
+
+Basement
+= Sous-sol
+
+Complete every challenge
+= Terminer tous les défis
+
+Completion marks
+= Marques de complétion
+
+Fills the Collection page of the stats menu.
+= Remplit la page Collection du menu des statistiques.
+
+Get every completion mark
+= Obtenir toutes les marques
+
+Gives every character every mark on hard, and Greedier for Greed mode. What the marks unlock is on the Achievements tab.
+= Donne à chaque personnage toutes les marques en difficile, et Greedier pour le mode Greed. Ce que les marques débloquent est dans l'onglet des succès.
+
+Greedier
+= Greedier
+
+Mark every collectible as seen
+= Marquer tous les objets comme vus
+
+Not done
+= Pas fait
+
+The Binding of Isaac
+= The Binding of Isaac
+
+The Binding of Isaac: Rebirth
+= The Binding of Isaac: Rebirth
+
+Ticks every achievement in the save, so every character, item and floor they unlock is available.
+= Coche tous les succès de la sauvegarde : les personnages, objets et étages qu'ils débloquent sont disponibles.
+
+Ticks every challenge as done.
+= Coche tous les défis comme terminés.
+
+Unlock every achievement
+= Débloquer tous les succès
+
+Mom's Heart kills
+= Mom's Heart vaincu
+
+Pills eaten
+= Pilules avalées
+
+Arcades entered
+= Salles d'arcade visitées
+
+Blood donations
+= Dons de sang
+
+Angel deals taken
+= Pactes avec l'ange acceptés
+
+Devil deals taken
+= Pactes avec le diable acceptés
+
+# src/game_ui/balatro.rs, src/game_ui/spire.rs
+
+Add a card
+= Ajouter une carte
+
+Add a card…
+= Ajouter une carte…
+
+Add a relic
+= Ajouter une relique
+
+Add a relic…
+= Ajouter une relique…
+
+All suits
+= Toutes les couleurs
+
+Card suit
+= Couleur
+
+Cards drawn each turn
+= Cartes piochées par tour
+
+Cards: {0}
+= Cartes : {0}
+
+Choose…
+= Choisir…
+
+Counter
+= Compteur
+
+Discard pile
+= Défausse
+
+Draw pile
+= Pioche
+
+In play
+= En jeu
+
+Edition
+= Édition
+
+Enhancement
+= Amélioration
+
+Seal
+= Sceau
+
+No edition
+= Aucune édition
+
+No seal
+= Aucun sceau
+
+Set all {0} cards shown to
+= Régler les {0} cartes affichées sur
+
+Sells for
+= Prix de vente
+
+Stickers
+= Autocollants
+
+Eternal
+= Éternel
+
+Perishable
+= Périssable
+
+Rental
+= En location
+
+Empty slot
+= Emplacement vide
+
+Energy each turn
+= Énergie par tour
+
+Orb slots
+= Emplacements d'orbe
+
+Relics: {0}
+= Reliques : {0}
+
+Upgrade the whole deck
+= Améliorer tout le deck
+
+Upgrades every card that isn't upgraded yet. Curses and statuses stay as they are.
+= Améliore chaque carte qui ne l'est pas encore. Les malédictions et les statuts ne changent pas.
+
+Every card is already upgraded.
+= Toutes les cartes sont déjà améliorées.
+
+Most cards take one upgrade. Searing Blow can be upgraded any number of times.
+= La plupart des cartes s'améliorent une fois. Searing Blow peut l'être autant de fois que vous voulez.
+
+What a relic gives when you pick it up (max HP, gold, extra energy) isn't added with it. Set those yourself on the other tabs.
+= Ce qu'une relique donne quand on la ramasse (PV max, or, énergie en plus) n'est pas ajouté avec elle. Réglez-le vous-même dans les autres onglets.
+
+The three keys unlock the Heart; Final act lets the run go on to Act 4.
+= Les trois clés ouvrent la voie vers le Cœur ; « Acte final » permet de continuer jusqu'à l'acte 4.
+
+Emerald key
+= Clé d'émeraude
+
+Ruby key
+= Clé de rubis
+
+Sapphire key
+= Clé de saphir
+
+Ascension mode
+= Mode ascension
+
+Final act
+= Acte final
+
 # data/games (2025 and 2026 games)
 
 Game screen: credits, skill points, upgrade components and skills of every character
@@ -4944,9 +5601,6 @@ Basement key
 Basement key door open
 = Porte de la cave ouverte
 
-Basements cleared
-= Caves nettoyées
-
 Bash
 = Coup violent
 
@@ -5393,9 +6047,6 @@ Cave
 
 Cavern of the Metal Cap
 = Cavern of the Metal Cap
-
-Caves cleared
-= Grottes nettoyées
 
 Centaurian
 = Centaurian
@@ -6110,9 +6761,6 @@ Demon level
 
 Demon points
 = Points de démon
-
-Depths cleared
-= Profondeurs terminées
 
 Derived values (max hit points, action points, carry weight…) are stored as their own numbers: changing S.P.E.C.I.A.L. doesn't change them.
 = Les valeurs dérivées (points de vie max., points d'action, capacité de charge…) sont enregistrées comme des nombres à part : modifier S.P.E.C.I.A.L. ne les change pas.
@@ -7639,9 +8287,6 @@ How many of each item is in the stack, by the item's tag. The game may cut a sta
 How many of each item you own. The shop sells them one at a time; the save itself takes any number.
 = Combien de chaque objet vous possédez. La boutique les vend un par un ; la sauvegarde accepte n'importe quel nombre.
 
-How many times the card was upgraded (0 = not upgraded; most cards take 1)
-= Combien de fois la carte a été améliorée (0 = non améliorée ; la plupart des cartes en acceptent 1)
-
 Hub score
 = Score du hub
 
@@ -8666,9 +9311,6 @@ Modifier
 
 Mods and DLC
 = Mods et DLC
-
-Mom kills
-= Éliminations de maman
 
 Monarch power
 = Pouvoir du monarque
@@ -11679,9 +12321,6 @@ The save's summary lists no party.
 The size of each bar. Prayer Beads and Gourd Seeds raise them in the game.
 = La taille de chaque barre. Les Perles de prière et les Graines de gourde les augmentent en jeu.
 
-The three keys unlock the Heart; Final act lets the run go on to Act 4. Ids must be the game's own (a wrong one can stop the run loading); removing a relic also drops its counter.
-= Les trois clés déverrouillent le Cœur ; Acte final permet à la partie de continuer vers l'Acte 4. Les ids doivent être ceux du jeu (un id erroné peut empêcher le chargement) ; retirer une relique supprime aussi son compteur.
-
 The tier of each item in your loadout: 0, 1 or 2 for tiers I, II and III. A tier also has to be unlocked (next tab).
 = Le palier de chaque objet de votre équipement : 0, 1 ou 2 pour les paliers I, II et III. Un palier doit aussi être déverrouillé (onglet suivant).
 
@@ -12128,9 +12767,6 @@ Item to add
 
 Up to 999 of each item.
 = Jusqu'à 999 de chaque objet.
-
-Upgrade count
-= Nombre d'améliorations
 
 Ups
 = Ups
@@ -12599,9 +13235,6 @@ drgs.dat. Plain JSON; close the game before editing.
 e.g. Smithing
 = p. ex. Smithing
 
-edition
-= édition
-
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat. La sauvegarde est déchiffrée pour l'édition et rechiffrée à l'enregistrement. Les gils vont jusqu'à 9 999 999 ; les objets et composants jusqu'à 99. Les PV, la force et la magie sont les valeurs propres du personnage, sans armes ni accessoires.
 
@@ -12622,9 +13255,6 @@ max
 
 not met yet
 = pas encore rempli
-
-persistentgamedata1.dat (Rebirth), ab_ / abp_ (Afterbirth, Afterbirth+) or rep_ / rep+ (Repentance), in the Steam remote folder. Counters, achievements, collectibles seen and challenges; each unlock is 0 (locked) or 1 (unlocked), numbered as in the game's own lists. The checksum is written again on save.
-= persistentgamedata1.dat (Rebirth), ab_ / abp_ (Afterbirth, Afterbirth+) ou rep_ / rep+ (Repentance), dans le dossier remote de Steam. Compteurs, succès, objets vus et défis ; chaque déverrouillage vaut 0 (verrouillé) ou 1 (déverrouillé), numéroté comme dans les listes du jeu. La somme de contrôle est réécrite à l'enregistrement.
 
 pg
 = pg
@@ -12659,9 +13289,6 @@ savegameN.sav in the Steam remote folder. Each of the four playable characters k
 savegameN.sav in the Steam remote folder. The save has no checksum; close the game first.
 = savegameN.sav dans le dossier remote de Steam. La sauvegarde n'a pas de somme de contrôle ; fermez d'abord le jeu.
 
-sells for
-= vend pour
-
 sr3save_NN.sr3s_pc. Cash is kept in cents; the save's checksum is rewritten.
 = sr3save_NN.sr3s_pc. L'argent liquide est stocké en centimes ; la somme de contrôle de la sauvegarde est réécrite.
 
@@ -12688,9 +13315,6 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game an
 
 {0} blueprints known
 = {0} plans connus
-
-{0} cards in the deck (edit them in the Tree tab).
-= {0} cartes dans le deck (modifiez-les dans l'onglet Arbre).
 
 {0} codex entries
 = {0} entrées du codex
@@ -27507,12 +28131,6 @@ BALDUR.gam (BALDUR.SAV holds the areas)
 BISLPSP02124GRA-S00 (one file per save, in a numbered folder)
 = BISLPSP02124GRA-S00 (un fichier par sauvegarde, dans un dossier numéroté)
 
-Binary saves (the game's default, and ironman) are edited in place and stay binary, with names read from the save's own string table. Debug-mode text saves open too
-= Les sauvegardes binaires (par défaut dans le jeu, et ironman) sont modifiées sur place et restent binaires, avec les noms lus dans la table de chaînes de la sauvegarde. Les sauvegardes texte du mode debug s'ouvrent aussi
-
-Binary saves (the game's default, and ironman) are edited in place and stay binary; the game doesn't publish its field names, so most fields show as numbers unless you add a token file. Debug-mode text saves open with every name
-= Les sauvegardes binaires (par défaut dans le jeu, et ironman) sont modifiées sur place et restent binaires ; le jeu ne publie pas les noms de ses champs, donc la plupart des champs s'affichent sous forme de nombres, sauf si vous ajoutez un fichier de jetons. Les sauvegardes texte du mode debug s'ouvrent avec tous leurs noms
-
 Campaign<n>\\<slot>\\save.CSF (the player), <level>.level (each area)
 = Campaign<n>\<slot>\save.CSF (le joueur), <level>.level (chaque zone)
 
@@ -27665,9 +28283,6 @@ Game screen: Clams, each friend's level, heart and juice in Headspace and Farawa
 
 Game screen: DNA fragments, the pilot's records and every perk with its level and lock, from CurrentPlayerSave.sav (the unlocked perks and blueprints stay in the Tree). Checked on a public save
 = Écran de jeu : fragments d'ADN, records du pilote et chaque avantage avec son niveau et son verrou, depuis CurrentPlayerSave.sav (les avantages et plans débloqués restent dans l'Arbre). Vérifié sur une sauvegarde publique
-
-Game screen: Eden tokens, win streaks, deaths and the other counters, and every achievement, seen collectible and challenge as an unlock flag, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again. Checked on public saves of all four versions
-= Écran de jeu : jetons d'Eden, séries de victoires, morts et autres compteurs, ainsi que chaque succès, objet de collection vu et défi sous forme d'indicateur de déblocage, pour Rebirth, Afterbirth, Afterbirth+ et Repentance. La somme de contrôle de la sauvegarde est réécrite. Vérifié sur des sauvegardes publiques des quatre versions
 
 Game screen: Ergo, level, humanity, the six stats, and every item's count. Checked on a public save
 = Écran de jeu : Ergo, niveau, humanité, les six stats et le nombre de chaque objet. Vérifié sur une sauvegarde publique
@@ -28839,9 +29454,6 @@ The save's SHA-1 checksum and zlib packing are handled, so the unpacked data can
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = Décompressée pour la Recherche de valeur (trouvez un nombre que vous connaissez, puis changez-le) ; recompressée à l'enregistrement
 
-Unpacked for Value search and packed again on save (the header, chunk layout and footer are kept). Players' gold and influence are on the Tree for the game versions that keep them in the known place. Checked on public sample saves for unpack and repack
-= Décompressée pour la Recherche de valeur et recompressée à l'enregistrement (l'en-tête, la structure des blocs et le pied de page sont conservés). L'or et l'influence des joueurs sont dans l'Arbre pour les versions du jeu qui les gardent à l'endroit connu. Vérifié sur des exemples de sauvegardes publics pour la décompression et la recompression
-
 Unpacked for Value search: the RC4 encryption and zlib chunks are removed and put back, with the save's MD5 written again
 = Décompressée pour la Recherche de valeur : le chiffrement RC4 et les blocs zlib sont retirés puis remis, avec le MD5 de la sauvegarde réécrit
 
@@ -29745,9 +30357,6 @@ Close the game first (and turn off Steam cloud saves).
 
 Close the game first.
 = Fermez d'abord le jeu.
-
-Close the game first. Achievements, items seen and challenges are 0 (locked) or 1 (unlocked), numbered as in the game's own lists; the checksum is written again on save.
-= Fermez d'abord le jeu. Les succès, objets vus et défis valent 0 (verrouillé) ou 1 (débloqué), numérotés comme dans les listes du jeu ; la somme de contrôle est réécrite à l'enregistrement.
 
 Close the game first. Cash is in cents (500000 is $5,000). The level is stored counting from 0, so 49 is the top level. Changing the level alone doesn't change the respect the game thinks you have earned, so set total respect with it. The save's checksum is rewritten.
 = Fermez d'abord le jeu. L'argent est en cents (500000 font 5 000 $). Le niveau est stocké en comptant depuis 0, donc 49 est le niveau maximal. Changer seul le niveau ne change pas le respect que le jeu croit gagné, donc réglez aussi le respect total. La somme de contrôle de la sauvegarde est réécrite.
@@ -38092,6 +38701,27 @@ Game screen: money, renown and the count of every item by name in the inventory'
 
 # src/game_ui/stellaris.rs
 
+This empire has no research in the save.
+= Cet empire n'a pas de recherche dans la sauvegarde.
+
+Physics
+= Physique
+
+Society
+= Société
+
+Engineering
+= Ingénierie
+
+Nothing being researched
+= Aucune recherche en cours
+
+Stored points
+= Points stockés
+
+A technology is finished when its progress reaches its cost. Stored points speed up research until they run out.
+= Une technologie est terminée quand sa progression atteint son coût. Les points stockés accélèrent la recherche jusqu'à épuisement.
+
 A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems.
 = Une colonie ne peut changer de classe qu'entre les classes habitables ; les étoiles, habitats, mondes-anneaux et autres corps construits ou spéciaux gardent la leur. Le jeu recalcule lui-même l'habitabilité, les districts et les emplois. Changer un gisement le remplace par un autre type que la galaxie possède déjà. Une hyperroute est ajoutée ou coupée aux deux bouts ; une nouvelle est aussi longue que la distance entre les deux systèmes.
 
@@ -38864,9 +39494,6 @@ Baldur's Gate 3 save: the party summary is shown read-only.
 
 Larian save package: its game data is unpacked here and packed again, with the package checksum, when you save.
 = Paquet de sauvegarde Larian : ses données de jeu sont décompressées ici et recompressées, avec la somme de contrôle du paquet, à l'enregistrement.
-
-Civilization VII save: unpacked for you and packed again on save. Where the save keeps its players' gold and influence in a known place they are on the Tree; any other number can be found with Value search.
-= Sauvegarde de Civilization VII : décompressée pour toi et recompressée à l'enregistrement. Là où la sauvegarde garde l'or et l'influence des joueurs à un endroit connu, ils sont dans l'Arbre ; tout autre nombre se trouve avec la recherche de valeur.
 
 Unreal save with a length in front: unpacked for you and packed again on save.
 = Sauvegarde Unreal précédée d'une longueur : décompressée pour toi et recompressée à l'enregistrement.

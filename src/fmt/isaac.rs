@@ -4,12 +4,17 @@
 //! of 1 or 4 bytes each). Achievements, seen items and challenges are one byte per entry
 //! (numbered from 1); the second section holds the counters and checklist as 32-bit
 //! numbers. The checksum is a CRC over everything between the 16-byte header and the last
-//! four bytes, stored in those four bytes, with a table of the game's own.
+//! four bytes, stored in those four bytes, with a table of the game's own. Rebirth (`06R`) sums
+//! the numbers instead.
 //!
-//! The section walk, the counter offsets and the checksum table follow the MIT-licensed
-//! isaac-save-edit-script by jamesthejellyfish (itself based on the Afterbirth Save Editor).
+//! Rebirth itself has nine sections and fewer entries in each; every later version added more.
+//!
+//! The section walk and the checksum table follow the MIT-licensed isaac-save-edit-script by
+//! jamesthejellyfish (itself based on the Afterbirth Save Editor). Which counter is which
+//! follows the EventCounter list in the REPENTOGON documentation.
 
 use super::fields::{Builder, Checksum, Kind};
+use super::isaac_names::{CHARACTERS, ITEMS};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "The Binding of Isaac save";
@@ -63,14 +68,24 @@ pub fn looks(d: &[u8]) -> bool {
     d.len() > 0x100 && d.starts_with(MAGIC)
 }
 
-/// Where each section's entries start (entry 0 is at that offset; the game numbers from 1).
-fn sections(d: &[u8]) -> Option<[usize; 10]> {
+/// Where a section's entries start (the game numbers most of them from 1), and how many there are.
+#[derive(Clone, Copy, Default)]
+struct Section {
+    at: usize,
+    count: usize,
+}
+
+fn sections(d: &[u8]) -> Option<[Section; 10]> {
     let mut ofs = 0x14usize;
-    let mut out = [0usize; 10];
+    let mut out = [Section::default(); 10];
     for (i, len) in ENTRY_LEN.iter().enumerate() {
+        // Rebirth ends after the ninth.
+        if i == 9 && ofs + 12 > d.len() {
+            break;
+        }
         let count = u16::from_le_bytes(d.get(ofs + 8..ofs + 10)?.try_into().ok()?) as usize;
         ofs += 12;
-        out[i] = ofs;
+        out[i] = Section { at: ofs, count };
         ofs += count * len;
         if ofs > d.len() {
             return None;
@@ -79,20 +94,95 @@ fn sections(d: &[u8]) -> Option<[usize; 10]> {
     Some(out)
 }
 
+/// Rebirth's own checksum: every number of the file added to a sum that turns by one bit each time.
+fn rebirth_sum(d: &[u8]) -> Option<u32> {
+    let word = |at: usize| Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?));
+    let mut sum = 0xFEDC_BA76u32;
+    let mut add = |n: u32| sum = n.wrapping_add(sum.rotate_right(1));
+    add(word(0x10)?);
+    for (i, s) in sections(d)?.iter().enumerate().take(9) {
+        for back in [12, 8, 4] {
+            add(word(s.at - back)?);
+        }
+        for n in 0..s.count {
+            add(if ENTRY_LEN[i] == 1 { (*d.get(s.at + n)?).into() } else { word(s.at + n * 4)? });
+        }
+    }
+    // The last eight bytes are how often the file was loaded, and the checksum.
+    add(word(d.len().checked_sub(8)?)?);
+    Some(sum ^ 0x9669_6996)
+}
+
 fn fix(d: &mut Vec<u8>) {
     if d.len() > 0x14 {
         let n = d.len() - 4;
-        let c = crc(&d[0x10..n]);
-        d[n..].copy_from_slice(&c.to_le_bytes());
+        let c = if d.starts_with(b"ISAACNGSAVE06R") { rebirth_sum(d) } else { Some(crc(&d[0x10..n])) };
+        if let Some(c) = c {
+            d[n..].copy_from_slice(&c.to_le_bytes());
+        }
     }
 }
 
+/// Counters by their number in Afterbirth+ and later.
 const COUNTERS: &[(&str, usize)] = &[
-    ("Mom kills", 0x4), ("Rocks broken", 0x8), ("Tinted rocks broken", 0xC), ("Poop destroyed", 0x10), ("Deaths", 0x24),
-    ("Shopkeepers destroyed", 0x2C), ("Shell game plays", 0x34), ("Slots destroyed", 0x44), ("Coins in the donation machine", 0x4C),
-    ("Eden tokens", 0x50), ("Win streak", 0x54), ("Best win streak", 0x58), ("Loss streak", 0x1A8), ("Coins in the greed donation machine", 0x1B0),
-    ("Caves cleared", 0x298), ("Basements cleared", 0x29C), ("Depths cleared", 0x2A4),
+    ("Mom's Heart kills", 1), ("Rocks broken", 2), ("Tinted rocks broken", 3), ("Poop destroyed", 5), ("Pills eaten", 6), ("Arcades entered", 9),
+    ("Deaths", 10), ("Shopkeepers destroyed", 12), ("Shell game plays", 14), ("Angel deals taken", 15), ("Devil deals taken", 16),
+    ("Blood donations", 17), ("Slots destroyed", 18), ("Coins in the donation machine", 20), ("Eden tokens", 21), ("Win streak", 22),
+    ("Best win streak", 23), ("Loss streak", 113), ("Coins in the greed donation machine", 115),
 ];
+
+/// The completion marks.
+pub const MARKS: [&str; 12] = ["Mom's Heart", "Isaac", "Satan", "Boss Rush", "???", "The Lamb", "Mega Satan", "Greed mode", "Hush", "Delirium", "Mother", "The Beast"];
+pub const GREED: usize = 7;
+
+/// How many counters a save of each version has at least.
+const AFTERBIRTH: usize = 162;
+const AFTERBIRTH_PLUS: usize = 214;
+const REPENTANCE: usize = 496;
+
+/// The place of a counter numbered as in Afterbirth+. Versions before it had no counter 4 (super
+/// special rocks) and fewer characters, so everything after either sits lower.
+fn counter(count: usize, n: usize) -> Option<usize> {
+    if count >= AFTERBIRTH_PLUS {
+        return Some(n);
+    }
+    match n {
+        0..=3 => Some(n),
+        5..=26 => Some(n - 1),
+        // Six marks for each of 13 characters in Afterbirth, 11 in Rebirth.
+        111.. if count >= AFTERBIRTH => Some(n - 7),
+        111..=113 => Some(n - 19),
+        _ => None,
+    }
+}
+
+/// How many characters and marks a save has, and where a character's mark is.
+fn marks(count: usize) -> (usize, usize) {
+    match count {
+        REPENTANCE.. => (34, 12),
+        AFTERBIRTH_PLUS.. => (15, 10),
+        AFTERBIRTH.. => (13, 9),
+        _ => (11, 6),
+    }
+}
+
+fn mark(count: usize, who: usize, m: usize) -> usize {
+    if count < AFTERBIRTH_PLUS {
+        let row = marks(count).0;
+        // Greed, Hush and Mega Satan came with Afterbirth and sit after five other counters.
+        return 26 + m * row + who + if m >= 6 { 5 } else { 0 };
+    }
+    match (m, who) {
+        (10 | 11, _) => 423 + (m - 10) * 34 + who,
+        (9, 14) => 213,
+        (_, 14) => 203 + m,
+        (9, 15..) => 404 + who - 15,
+        (_, 15..) => 214 + m * 19 + who - 15,
+        (9, _) => 173 + who,
+        (6.., _) => 116 + (m - 6) * 14 + who,
+        _ => 27 + m * 14 + who,
+    }
+}
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
@@ -101,22 +191,32 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let s = sections(d).ok_or("the save's sections don't add up")?;
     let mut b = Builder::new(d);
     // Counters live in the second section (a 4-byte entry list).
-    for (name, off) in COUNTERS {
-        b.ranged(&["Counters", name], s[1] + 4 + off, Kind::I32, 0, 2_000_000_000);
+    let c = s[1];
+    for (name, n) in COUNTERS {
+        if let Some(n) = counter(c.count, *n).filter(|&n| n < c.count) {
+            b.ranged(&["Counters", name], c.at + n * 4, Kind::I32, 0, i32::MAX.into());
+        }
     }
-    let one_byte = |b: &mut Builder, group: &str, sec: usize, last: usize, skip: &[usize]| {
-        for i in 1..=last {
-            let at = sec + i;
-            if skip.contains(&i) || at >= d.len() - 4 {
-                continue;
+    let (who, what) = marks(c.count);
+    for (i, name) in CHARACTERS.iter().enumerate().take(who) {
+        for (m, title) in MARKS.iter().enumerate().take(what) {
+            let n = mark(c.count, i, m);
+            if n < c.count {
+                // Bits: normal, hard, and from Repentance+ the same two for a win online.
+                b.ranged(&["Marks", name, title], c.at + n * 4, Kind::I32, 0, if c.count > REPENTANCE { 15 } else { 3 });
             }
-            b.ranged(&[group, &format!("{i:03}")], at, Kind::U8, 0, 1);
+        }
+    }
+    let one_byte = |b: &mut Builder, group: &str, sec: Section, has: &dyn Fn(usize) -> bool| {
+        for i in (1..sec.count).filter(|i| has(*i)) {
+            b.ranged(&[group, &format!("{i:03}")], sec.at + i, Kind::U8, 0, 1);
         }
     };
-    one_byte(&mut b, "Achievements", s[0], 637, &[]);
-    one_byte(&mut b, "Items seen", s[3], 732, &[43, 59, 61, 235, 587, 613, 620, 630, 648, 656, 662, 666, 718]);
-    one_byte(&mut b, "Challenges", s[6], 45, &[]);
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the game first. Achievements, items seen and challenges are 0 (locked) or 1 (unlocked), numbered as in the game's own lists; the checksum is written again on save.")))
+    one_byte(&mut b, "Achievements", s[0], &|_| true);
+    // Numbers no collectible has are left out.
+    one_byte(&mut b, "Items seen", s[3], &|i| ITEMS.binary_search_by_key(&i, |x| x.0 as usize).is_ok());
+    one_byte(&mut b, "Challenges", s[6], &|_| true);
+    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the game first.")))
 }
 
 #[cfg(test)]
@@ -149,5 +249,45 @@ mod tests {
         let n = out.len() - 4;
         assert_eq!(out[n..], crc(&out[0x10..n]).to_le_bytes());
         assert_eq!(parse(&out).unwrap().view.pointer("/Counters/Eden tokens").unwrap(), 99);
+    }
+
+    #[test]
+    fn rebirth_saves_get_their_own_checksum() {
+        let mut d = b"ISAACNGSAVE06R  ".to_vec();
+        d.extend([0u8; 4]);
+        for (i, (len, count)) in ENTRY_LEN.iter().zip([179u32, 95, 12, 347, 7, 57, 21, 20, 1]).enumerate() {
+            d.extend((i as u32 + 1).to_le_bytes());
+            d.extend((count * if i == 0 { 1 } else { 4 }).to_le_bytes());
+            d.extend(count.to_le_bytes());
+            d.extend(vec![0u8; count as usize * len]);
+        }
+        d.extend(8u32.to_le_bytes());
+        // What the game wrote for a save that has nothing but this in it.
+        d.extend(0x80EB_6F45u32.to_le_bytes());
+        assert_eq!(rebirth_sum(&d), Some(0x80EB_6F45));
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Counters/Eden tokens", 5.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_ne!(out[out.len() - 4..], d[d.len() - 4..]);
+        assert_eq!(rebirth_sum(&out).unwrap().to_le_bytes(), out[out.len() - 4..]);
+        assert!(doc.view.pointer("/Marks/The Lost/The Lamb").is_some() && doc.view.pointer("/Marks/Lilith").is_none());
+    }
+
+    #[test]
+    fn every_mark_has_a_counter_of_its_own() {
+        for count in [95, AFTERBIRTH, AFTERBIRTH_PLUS, REPENTANCE] {
+            let (who, what) = marks(count);
+            let mut seen: Vec<usize> = COUNTERS.iter().filter_map(|c| counter(count, c.1)).filter(|&n| n < count).collect();
+            for m in 0..what {
+                seen.extend((0..who).map(|c| mark(count, c, m)));
+            }
+            assert!(seen.iter().all(|&n| n < count), "{count}");
+            let n = seen.len();
+            seen.sort_unstable();
+            seen.dedup();
+            assert_eq!(seen.len(), n, "{count}: two values share a place");
+        }
+        assert_eq!((mark(REPENTANCE, 14, 9), mark(REPENTANCE, 16, 0), mark(REPENTANCE, 33, 9), mark(REPENTANCE, 33, 11)), (213, 215, 422, 490));
+        assert_eq!((mark(AFTERBIRTH, 12, 8), mark(95, 10, 5)), (147, 91));
     }
 }
