@@ -167,7 +167,7 @@ impl Reader<'_> {
     fn string(&mut self) -> Result<Value, String> {
         self.align(4);
         let n = self.u32()? as usize;
-        let units: Vec<u16> = self.take(n * 2)?.chunks_exact(2).map(|c| u16::from_le_bytes([c[0], c[1]])).collect();
+        let units: Vec<u16> = self.take(n.saturating_mul(2))?.chunks_exact(2).map(|c| u16::from_le_bytes([c[0], c[1]])).collect();
         Ok(Value::from(String::from_utf16_lossy(&units).trim_end_matches('\0').to_string()))
     }
 

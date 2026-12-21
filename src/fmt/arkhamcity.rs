@@ -82,7 +82,7 @@ impl Rd<'_> {
     /// An Unreal string: a signed length (negative for UTF-16) and the characters with their terminator.
     fn text(&mut self) -> Option<()> {
         let n = self.u()? as i32;
-        self.skip(if n < 0 { n.unsigned_abs() as usize * 2 } else { n as usize })
+        self.skip(if n < 0 { (n.unsigned_abs() as usize).saturating_mul(2) } else { n as usize })
     }
     fn texts(&mut self) -> Option<()> {
         for _ in 0..self.u()? {

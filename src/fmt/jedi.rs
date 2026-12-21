@@ -107,7 +107,7 @@ fn fstr(d: &[u8], p: usize) -> Option<(String, usize)> {
     } else if n == 0 {
         Some((String::new(), p + 4))
     } else {
-        let len = (-n) as usize * 2;
+        let len = (n.unsigned_abs() as usize).saturating_mul(2);
         d.get(p + 4..p + 4 + len)?;
         Some((String::new(), p + 4 + len))
     }

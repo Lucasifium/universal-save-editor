@@ -173,7 +173,7 @@ impl P<'_> {
             b'l' => {
                 let sign = self.byte()?;
                 let shorts = self.count()?;
-                let mag = self.take(shorts * 2)?.to_vec();
+                let mag = self.take(shorts.saturating_mul(2))?.to_vec();
                 let mut x: i128 = 0;
                 if mag.len() <= 15 {
                     for (i, b) in mag.iter().enumerate() {
@@ -487,7 +487,7 @@ fn relink(d: &[u8], scalars: &HashMap<usize, (usize, Vec<u8>)>, syms: &HashMap<u
                     let a = self.p.pos;
                     self.p.byte()?;
                     let shorts = self.p.count()?;
-                    self.p.take(shorts * 2)?;
+                    self.p.take(shorts.saturating_mul(2))?;
                     self.copy_from(a);
                 }
                 b'f' | b'"' | b'c' | b'm' | b'M' => self.bytes()?,

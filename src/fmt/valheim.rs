@@ -385,7 +385,7 @@ fn read_profile(r: &mut R, version: i32) -> Result<Option<String>, String> {
         let stats = r.count()?;
         let slots = r.count()?;
         for slot in 0..slots {
-            let at = r.take(stats * 4)?;
+            let at = r.take(stats.saturating_mul(4))?;
             if slot == 0 {
                 for (k, idx) in [("Kills", 6usize), ("Deaths", 0), ("Crafts", 1), ("Builds", 2)] {
                     if idx < stats {
@@ -406,7 +406,7 @@ fn read_profile(r: &mut R, version: i32) -> Result<Option<String>, String> {
         }
     } else if version >= 38 {
         let stats = r.count()?;
-        let at = r.take(stats * 4)?;
+        let at = r.take(stats.saturating_mul(4))?;
         for (k, idx) in [("Kills", 6usize), ("Deaths", 0), ("Crafts", 1), ("Builds", 2)] {
             if idx < stats {
                 r.b.ranged(&["Stats", k], at + idx * 4, Kind::F32Int, 0, 2_000_000_000);
@@ -523,7 +523,7 @@ fn read_player(r: &mut R) -> Result<Option<String>, String> {
         r.list(BIOMES)?
     } else {
         let n = r.count()?;
-        r.take(n * 4)?;
+        r.take(n.saturating_mul(4))?;
         n
     };
     r.pairs()?; // known texts
@@ -561,7 +561,7 @@ fn read_player(r: &mut R) -> Result<Option<String>, String> {
     if pv >= 34 {
         for _ in 0..2 {
             let n = r.count()?;
-            r.take(n * 8)?; // drop pity counters, upgrade seeds
+            r.take(n.saturating_mul(8))?; // drop pity counters, upgrade seeds
         }
     }
     Ok(None)

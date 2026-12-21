@@ -46,7 +46,7 @@ impl R<'_> {
         String::from_utf8(s.to_vec()).ok()
     }
     fn skip(&mut self, ints: usize) -> Option<()> {
-        self.at = self.at.checked_add(ints * 4).filter(|e| *e <= self.d.len())?;
+        self.at = self.at.checked_add(ints.checked_mul(4)?).filter(|e| *e <= self.d.len())?;
         Some(())
     }
 }

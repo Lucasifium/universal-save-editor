@@ -111,7 +111,7 @@ impl R<'_, '_> {
             self.pos += n as usize;
             Ok(s.iter().take_while(|&&c| c != 0).map(|&c| super::bethesda_cp1252(c)).collect())
         } else {
-            let len = 2 * n.unsigned_abs() as usize;
+            let len = (n.unsigned_abs() as usize).saturating_mul(2);
             let s = d.get(self.pos..self.pos + len).ok_or("the save ends early")?;
             self.pos += len;
             let units: Vec<u16> = s.chunks(2).map(|c| u16::from_le_bytes([c[0], c[1]])).take_while(|&u| u != 0).collect();
@@ -120,7 +120,7 @@ impl R<'_, '_> {
     }
     fn list_of(&mut self, size: usize) -> Result<usize, String> {
         let n = self.count()?;
-        self.skip(n * size)?;
+        self.skip(n.saturating_mul(size))?;
         Ok(n)
     }
     fn ranged(&mut self, path: &[&str], kind: Kind, lo: i64, hi: i64) -> Result<(), String> {

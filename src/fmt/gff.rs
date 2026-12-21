@@ -125,8 +125,8 @@ impl<'a> Gff<'a> {
     }
 
     fn data_at(&self, f: &Field, len: usize) -> Option<usize> {
-        let at = self.data.0 + f.raw as usize;
-        (f.raw as usize + len <= self.data.1).then_some(at)
+        let end = (f.raw as usize).checked_add(len)?;
+        (end <= self.data.1).then_some(self.data.0 + f.raw as usize)
     }
 
     /// Where a number is stored and how wide it is (`None` for strings, lists, structs).
