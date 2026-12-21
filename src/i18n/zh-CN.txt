@@ -30414,8 +30414,8 @@ Close the world in Terraria (go back to the title screen) before saving, or the 
 Coins. Tried in the game on a save from the end of a mission. Back up the save first: runes, rewire tools and elixirs aren't located yet.
 = 金币。已在游戏中用任务结束时的存档试过。请先备份存档：符文、重连工具和灵药尚未定位。
 
-Colonists' skills and passions and every silver stack can be changed. The rest of this (very large) save is kept as it is.
-= 可以更改殖民者的技能和热情以及每一堆白银。此（非常大的）存档的其余部分保持原样。
+Colonists' skills and passions, research and every silver stack can be changed. The rest of this (very large) save is kept as it is.
+= 可以更改殖民者的技能和热情、研究以及每一堆白银。此（非常大的）存档的其余部分保持原样。
 
 Decrypted for you; the save's MD5 is worked out again and it is encrypted again on save. Edit values with Value search.
 = 已为你解密；保存时会重新计算存档的 MD5 并再次加密。请用“数值搜索”编辑数值。
@@ -40390,6 +40390,15 @@ e.g. scroll, potion
 = 还有 {0} 个在编辑器的列表中没有名称。
 
 # src/game_ui/dashboards.rs (RimWorld traits, needs, health)
+
+Project
+= 项目
+
+Now researching: {0}
+= 正在研究：{0}
+
+A project is finished when its points reach its cost, shown in the game's Research tab.
+= 点数达到游戏研究页面中显示的所需点数时，项目即完成。
 No traits.
 = 没有特质。
 

@@ -1450,6 +1450,29 @@ pub fn rimworld(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("Choose Remove to heal a condition completely (an injury, a disease, an addiction or a missing part). A lower severity is a partial recovery."));
         });
     });
+    let mut projects: Vec<(String, String)> = keys(cx, "/Research/Progress").iter().map(|k| (words(k), join("/Research/Progress", k))).collect();
+    if !projects.is_empty() {
+        projects.sort_by_cached_key(|p| p.0.to_lowercase());
+        panel(ui, "Research", |ui| {
+            match cx.text("/Research/Current project").filter(|c| !c.is_empty()) {
+                Some(c) => ui.label(trf("Now researching: {0}", &[&words(&c)])),
+                None => ui.weak(tr("Nothing being researched")),
+            };
+            egui::ScrollArea::vertical().show_list(ui, "rw_research", 320.0, |ui| {
+                egui::Grid::new("rw_research_g").num_columns(2).striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
+                    ui.strong(tr("Project"));
+                    ui.strong(tr("Points"));
+                    ui.end_row();
+                    for (name, p) in &projects {
+                        ui.label(name); // i18n-ok: a project id from the save, made readable
+                        cx.editor_named(ui, p, 100.0, name);
+                        ui.end_row();
+                    }
+                });
+            });
+            ui.weak(tr("A project is finished when its points reach its cost, shown in the game's Research tab."));
+        });
+    }
     let kinds = keys(cx, "/Resources");
     if !kinds.is_empty() {
         panel(ui, "Other resources", |ui| {
