@@ -27595,9 +27595,6 @@ Game screen: drachmae, XP, ability points and hard leather. The save is unscramb
 Game screen: each character's health, attack, defence, special bars and skill slots. The encrypted save is opened and its checksum kept right. Checked on a public save
 = 遊戲畫面：每位角色的生命值、攻擊、防禦、特殊條和技能槽。加密的存檔會被開啟，並保持其總和檢查碼正確。已在公開存檔上檢查
 
-Game screen: each character's name, soul level, souls, humanity and the eight attributes, with HP and stamina shown (the item list of this edition is not read yet). The save's MD5 checksums are rewritten. Checked on a public save (the character stats read as plausible values and a changed save keeps its checksums)
-= 遊戲畫面：每位角色的名稱、靈魂等級、souls、humanity 和八項屬性，並顯示 HP 和耐力（此版本的物品清單暫未讀取）。存檔的 MD5 總和檢查碼會重新寫入。已在公開存檔上檢查（角色屬性讀取為合理數值，且修改後的存檔保持總和檢查碼有效）
-
 Game screen: each custom character's level, experience, attribute points and the six attributes. Checked on a public save
 = 遊戲畫面：每個自定義角色的等級、經驗、屬性點和六項屬性。已在公開存檔上檢查
 

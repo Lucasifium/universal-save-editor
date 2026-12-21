@@ -27537,9 +27537,6 @@ Game screen: drachmae, XP, ability points and hard leather. The save is unscramb
 Game screen: each character's health, attack, defence, special bars and skill slots. The encrypted save is opened and its checksum kept right. Checked on a public save
 = Schermata del gioco: salute, attacco, difesa, barre speciali e slot abilità di ogni personaggio. Il salvataggio cifrato viene aperto e il suo checksum mantenuto corretto. Verificato su un salvataggio pubblico
 
-Game screen: each character's name, soul level, souls, humanity and the eight attributes, with HP and stamina shown (the item list of this edition is not read yet). The save's MD5 checksums are rewritten. Checked on a public save (the character stats read as plausible values and a changed save keeps its checksums)
-= Schermata del gioco: nome, livello dell'anima, anime, umanità e gli otto attributi di ogni personaggio, con PV e resistenza mostrati (l'elenco degli oggetti di questa edizione non è ancora letto). I checksum MD5 del salvataggio vengono riscritti. Verificato su un salvataggio pubblico (le statistiche dei personaggi risultano valori plausibili e un salvataggio modificato mantiene i suoi checksum)
-
 Game screen: each custom character's level, experience, attribute points and the six attributes. Checked on a public save
 = Schermata del gioco: livello, esperienza, punti attributo e i sei attributi di ogni personaggio personalizzato. Verificato su un salvataggio pubblico
 

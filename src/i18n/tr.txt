@@ -27537,9 +27537,6 @@ Game screen: drachmae, XP, ability points and hard leather. The save is unscramb
 Game screen: each character's health, attack, defence, special bars and skill slots. The encrypted save is opened and its checksum kept right. Checked on a public save
 = Oyun ekranı: her karakterin sağlığı, saldırısı, savunması, özel çubukları ve yetenek slotları. Şifreli kayıt açılır ve sağlama toplamı doğru tutulur. Herkese açık bir kayıtta denetlendi
 
-Game screen: each character's name, soul level, souls, humanity and the eight attributes, with HP and stamina shown (the item list of this edition is not read yet). The save's MD5 checksums are rewritten. Checked on a public save (the character stats read as plausible values and a changed save keeps its checksums)
-= Oyun ekranı: her karakterin adı, ruh seviyesi, ruhları, insanlığı ve sekiz niteliği, HP ve dayanıklılık gösterilerek (bu sürümün eşya listesi henüz okunmuyor). Kaydın MD5 sağlama toplamları yeniden yazılır. Herkese açık bir kayıtta denetlendi (karakter istatistikleri makul değerler olarak okundu ve değiştirilmiş bir kayıt sağlama toplamlarını korur)
-
 Game screen: each custom character's level, experience, attribute points and the six attributes. Checked on a public save
 = Oyun ekranı: her özel karakterin seviyesi, deneyimi, nitelik puanları ve altı niteliği. Herkese açık bir kayıtta denetlendi
 

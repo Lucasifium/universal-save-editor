@@ -217,6 +217,8 @@ pub fn build(d: &[u8], first_leaf: usize, root: &mut Map<String, Value>, editabl
                 k => k as usize + 1,
             };
             let key = format!("Slot {}", i + 1);
+            // What an unused entry still holds besides its id means nothing.
+            let (level, infusion) = if id == 0 { (0, 0) } else { (extra & 0xFF, extra >> 8 & 0xFF) };
             let name = if id == 0 { EMPTY.to_string() } else { name_of(kind, id) };
             let base = format!("/{}/{key}", sections[sec].0);
             let mut slot = Map::new();
@@ -228,11 +230,11 @@ pub fn build(d: &[u8], first_leaf: usize, root: &mut Map<String, Value>, editabl
                 ptrs[1] = Some(format!("{base}/Quantity"));
             }
             if matches!(kind, Kind::Weapon | Kind::Armor) {
-                slot.insert("Level".into(), Value::from(extra & 0xFF));
+                slot.insert("Level".into(), Value::from(level));
                 ptrs[2] = Some(format!("{base}/Level"));
             }
             if kind == Kind::Weapon {
-                slot.insert("Infusion".into(), Value::from(infusion_name((id != 0).then_some(id), extra >> 8 & 0xFF)));
+                slot.insert("Infusion".into(), Value::from(infusion_name((id != 0).then_some(id), infusion)));
                 ptrs[3] = Some(format!("{base}/Infusion"));
             }
             if boxed && kind != Kind::Good {
@@ -252,8 +254,8 @@ pub fn build(d: &[u8], first_leaf: usize, root: &mut Map<String, Value>, editabl
                 id: (id != 0).then_some(id),
                 orig_name: name,
                 qty,
-                level: extra & 0xFF,
-                infusion: extra >> 8 & 0xFF,
+                level,
+                infusion,
                 boxed,
                 equipped: list == 0 && worn.contains(&i),
                 offered: offered.is_some_and(|o| o.0 == kind),
@@ -277,10 +279,10 @@ impl Inventory {
         self.row(leaf).is_some()
     }
 
-    /// An item in the box, emptied, is no longer listed there (an empty entry has no box flag),
-    /// except in the entries that are always offered for the box.
+    /// An empty entry has no box flag, so an item that is emptied can move to another list: out
+    /// of the box, or into it in the entries that are offered for the box.
     pub fn reshapes(&self, leaf: usize) -> bool {
-        self.row(leaf).is_some_and(|(r, f)| f == 0 && r.boxed && !(r.offered && Self::for_box(r)))
+        self.row(leaf).is_some_and(|(r, f)| f == 0 && if r.offered { r.boxed != Self::for_box(r) } else { r.boxed })
     }
 
     /// One of the entries offered for the item box.
@@ -448,7 +450,7 @@ impl Inventory {
                     if row.kind == Kind::Weapon {
                         if let Some(i) = INFUSIONS.iter().position(|n| *n == shown) {
                             out[o + 13] = i as u8;
-                        } else if new || !infusions(id).is_empty() && row.infusion as usize == 0 {
+                        } else if new || (row.infusion as usize) < INFUSIONS.len() {
                             out[o + 13] = 0;
                         }
                     }
@@ -473,6 +475,10 @@ mod tests {
     fn emptying_a_boxed_item_changes_the_lists() {
         let mut d = vec![0u8; EQUIP_INDEX + EQUIP_INDEX_COUNT * 2];
         d[EQUIP_INDEX..].fill(0xFF);
+        // Carried, in an entry that is offered for the box, and a level left in an unused one.
+        put(&mut d, MAIN.0 + 2050 * ENTRY, GOODS[2].0);
+        put(&mut d, MAIN.0 + 2050 * ENTRY + 8, 5);
+        put(&mut d, MAIN.0 + 1953 * ENTRY + 12, 0x105);
         for (k, flags) in [(0, IN_BOX), (1, 0)] {
             let o = MAIN.0 + k * ENTRY;
             put(&mut d, o, GOODS[k].0);
@@ -483,7 +489,9 @@ mod tests {
         let inv = build(&d, 0, &mut root, &mut editable).unwrap();
         let boxed = editable["/Item box/Slot 1/Item"];
         let carried = editable["/Items/Slot 2/Item"];
-        assert!(inv.reshapes(boxed));
+        assert!(inv.reshapes(boxed) && inv.reshapes(editable["/Items/Slot 2051/Item"]));
+        assert!(!inv.reshapes(editable["/Item box/Slot 2049/Item"]));
+        assert_eq!(root["Weapons"]["Slot 1954"], serde_json::json!({"Item": EMPTY, "Level": 0, "Infusion": NO_AFFINITY}));
         assert!(!inv.reshapes(carried) && !inv.reshapes(editable["/Item box/Slot 1/Quantity"]));
         // Emptied, the entry is all zero: it reads back outside the box.
         let mut view = Value::Object(root);
