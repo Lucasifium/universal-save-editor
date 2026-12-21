@@ -6,7 +6,8 @@
 //! (used by `@` back-references) is never disturbed because a token is only ever
 //! replaced by a token of the same kind (a Bignum stays a Bignum, etc.).
 
-use super::essentials;
+use super::{essentials, essentials_classic as classic};
+use super::marshal_graph::Graph;
 use crate::tree::{child, int_in, num, unique_key, Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
@@ -19,10 +20,9 @@ enum Kind {
     Bignum,
     Float,
     Str,
-    /// A nil offered as on/off (it can become true or false, or go back to nil).
-    NilBool,
-    /// A symbol. Changing one renumbers the symbol links after it, see `relink`.
-    Sym,
+    /// A nil, a symbol or a whole list that can become something else: written through
+    /// `marshal_graph`, because the numbers of the objects and symbols after it can move.
+    Tree,
 }
 
 #[derive(Clone, Debug)]
@@ -40,7 +40,7 @@ struct P<'a> {
     editable: HashMap<String, usize>,
 }
 
-fn w_long(x: i64) -> Vec<u8> {
+pub(super) fn w_long(x: i64) -> Vec<u8> {
     if x == 0 {
         return vec![0];
     }
@@ -67,6 +67,37 @@ fn w_long(x: i64) -> Vec<u8> {
     buf
 }
 
+/// Reads a Marshal integer: (its value, the bytes it takes).
+pub(super) fn r_long(d: &[u8]) -> Result<(i64, usize), String> {
+    let c = *d.first().ok_or("unexpected end of data")? as i8;
+    Ok(match c {
+        0 => (0, 1),
+        5..=127 => (c as i64 - 5, 1),
+        -128..=-5 => (c as i64 + 5, 1),
+        _ => {
+            let n = c.unsigned_abs() as usize;
+            let b = d.get(1..1 + n).ok_or("unexpected end of data")?;
+            let mut x: i64 = if c > 0 { 0 } else { -1 };
+            for (i, &b) in b.iter().enumerate() {
+                x &= !(0xff << (8 * i));
+                x |= (b as i64) << (8 * i);
+            }
+            (x, 1 + n)
+        }
+    })
+}
+
+/// A big number's sign and digits, as they follow the `l` tag and the length.
+pub(super) fn big_number(n: i64) -> Vec<u8> {
+    let mut mag = n.unsigned_abs().to_le_bytes().to_vec();
+    while mag.len() > 2 && mag[mag.len() - 1] == 0 && mag[mag.len() - 2] == 0 {
+        mag.truncate(mag.len() - 2);
+    }
+    let mut out = vec![if n < 0 { b'-' } else { b'+' }];
+    out.extend(mag);
+    out
+}
+
 impl P<'_> {
     fn byte(&mut self) -> Result<u8, String> {
         let b = *self.d.get(self.pos).ok_or("unexpected end of data")?;
@@ -80,28 +111,9 @@ impl P<'_> {
         Ok(s)
     }
     fn long(&mut self) -> Result<i64, String> {
-        let c = self.byte()? as i8;
-        Ok(match c {
-            0 => 0,
-            5..=127 => c as i64 - 5,
-            -128..=-5 => c as i64 + 5,
-            1..=4 => {
-                let mut x: i64 = 0;
-                for i in 0..c {
-                    x |= (self.byte()? as i64) << (8 * i);
-                }
-                x
-            }
-            _ => {
-                let n = -c;
-                let mut x: i64 = -1;
-                for i in 0..n {
-                    x &= !(0xff << (8 * i));
-                    x |= (self.byte()? as i64) << (8 * i);
-                }
-                x
-            }
-        })
+        let (n, used) = r_long(&self.d[self.pos.min(self.d.len())..])?;
+        self.pos += used;
+        Ok(n)
     }
     fn count(&mut self) -> Result<usize, String> {
         let n = self.long()?;
@@ -114,7 +126,10 @@ impl P<'_> {
         let n = self.count()?;
         Ok(self.take(n)?.to_vec())
     }
-    fn symbol(&mut self) -> Result<String, String> {
+    fn symbol(&mut self, depth: usize) -> Result<String, String> {
+        if depth > 400 {
+            return Err("nested too deep".into());
+        }
         match self.byte()? {
             b':' => {
                 let s = String::from_utf8_lossy(&self.bytes()?).into_owned();
@@ -127,11 +142,11 @@ impl P<'_> {
             }
             // Symbols with an encoding ivar: I : name, count, (sym, value)…
             b'I' => {
-                let s = self.symbol()?;
+                let s = self.symbol(depth + 1)?;
                 let n = self.count()?;
                 for _ in 0..n {
-                    self.symbol()?;
-                    self.value(None, 0)?;
+                    self.symbol(depth + 1)?;
+                    self.value(None, depth + 1)?;
                 }
                 Ok(s)
             }
@@ -154,16 +169,26 @@ impl P<'_> {
     }
     /// Parse one value. `ptr` = where it goes in the view (None: parse but don't expose).
     fn value(&mut self, ptr: Option<&str>, depth: usize) -> Result<Value, String> {
+        let start = self.pos;
+        let v = self.value_in(ptr, depth)?;
+        if let Some(p) = ptr.filter(|p| essentials::whole_value(p) || classic::is_name(p)) {
+            match self.editable.get(p) {
+                Some(&i) => self.leaves[i].kind = Kind::Tree,
+                None => {
+                    self.leaf(ptr, start, Kind::Tree, Value::Null);
+                }
+            }
+        }
+        Ok(v)
+    }
+    fn value_in(&mut self, ptr: Option<&str>, depth: usize) -> Result<Value, String> {
         if depth > 400 {
             return Err("nested too deep".into());
         }
         let start = self.pos;
         let sub = |key: &str| ptr.map(|p| child(p, key));
         Ok(match self.byte()? {
-            b'0' => match ptr {
-                Some(p) if essentials::nil_editable(p) => self.leaf(ptr, start, Kind::NilBool, Value::Null),
-                _ => Value::Null,
-            },
+            b'0' => Value::Null,
             b'T' => self.leaf(ptr, start, Kind::Bool, Value::Bool(true)),
             b'F' => self.leaf(ptr, start, Kind::Bool, Value::Bool(false)),
             b'i' => {
@@ -204,18 +229,14 @@ impl P<'_> {
             }
             b':' | b';' => {
                 self.pos -= 1;
-                let s = Value::String(format!(":{}", self.symbol()?));
-                match ptr {
-                    Some(p) if essentials::sym_editable(p) => self.leaf(ptr, start, Kind::Sym, s),
-                    _ => s,
-                }
+                Value::String(format!(":{}", self.symbol(depth)?))
             }
             b'I' => {
                 // Value with instance variables (usually a String + its encoding).
                 let v = self.value(ptr, depth + 1)?;
                 let n = self.count()?;
                 for _ in 0..n {
-                    self.symbol()?;
+                    self.symbol(depth)?;
                     self.value(None, depth + 1)?;
                 }
                 v
@@ -243,12 +264,12 @@ impl P<'_> {
                 Value::Object(m)
             }
             t @ (b'o' | b'S') => {
-                let class = self.symbol()?;
+                let class = self.symbol(depth)?;
                 let n = self.count()?;
                 let mut m = Map::new();
                 m.insert("__class__".into(), Value::String(class));
                 for _ in 0..n {
-                    let k = self.symbol()?;
+                    let k = self.symbol(depth)?;
                     let key = unique_key(&m, if t == b'o' { &k } else { k.as_str() });
                     let v = self.value(sub(&key).as_deref(), depth + 1)?;
                     m.insert(key, v);
@@ -256,12 +277,12 @@ impl P<'_> {
                 Value::Object(m)
             }
             b'u' => {
-                let class = self.symbol()?;
+                let class = self.symbol(depth)?;
                 let data = self.bytes()?;
                 Value::String(format!("<{class}: {} bytes>", data.len()))
             }
             b'U' => {
-                let class = self.symbol()?;
+                let class = self.symbol(depth)?;
                 let mut m = Map::new();
                 m.insert("__class__".into(), Value::String(class));
                 let v = self.value(sub("data").as_deref(), depth + 1)?;
@@ -269,7 +290,7 @@ impl P<'_> {
                 Value::Object(m)
             }
             b'e' | b'C' => {
-                self.symbol()?;
+                self.symbol(depth)?;
                 self.value(ptr, depth + 1)?
             }
             b'c' | b'm' | b'M' => Value::String(format!("<class {}>", String::from_utf8_lossy(&self.bytes()?))),
@@ -279,7 +300,7 @@ impl P<'_> {
                 Value::String(format!("/{}/", String::from_utf8_lossy(&src)))
             }
             b'd' => {
-                let class = self.symbol()?;
+                let class = self.symbol(depth)?;
                 self.value(None, depth + 1)?;
                 Value::String(format!("<{class} data>"))
             }
@@ -297,28 +318,20 @@ struct MarshalBackend {
     raw: Vec<u8>,
     leaves: Vec<Leaf>,
     ess: Option<Arc<essentials::Info>>,
+    classic: Option<Arc<classic::Info>>,
 }
 
 fn encode(kind: Kind, v: &Value) -> Result<Vec<u8>, String> {
     Ok(match kind {
         Kind::Bool => vec![if v.as_bool().ok_or("must be on/off")? { b'T' } else { b'F' }],
         Kind::Fixnum => {
-            let n = int_in(v, i32::MIN as i128, i32::MAX as i128, "This number")? as i64;
+            let n = int_in(v, -(1 << 30), (1 << 30) - 1, "This number")? as i64;
             [vec![b'i'], w_long(n)].concat()
         }
         Kind::Bignum => {
             let n = int_in(v, i64::MIN as i128, i64::MAX as i128, "This number")? as i64;
-            let mut mag = n.unsigned_abs().to_le_bytes().to_vec();
-            while mag.len() > 2 && mag[mag.len() - 1] == 0 && mag[mag.len() - 2] == 0 {
-                mag.truncate(mag.len() - 2);
-            }
-            if mag.len() % 2 == 1 {
-                mag.push(0);
-            }
-            let mut out = vec![b'l', if n < 0 { b'-' } else { b'+' }];
-            out.extend(w_long((mag.len() / 2) as i64));
-            out.extend(mag);
-            out
+            let b = big_number(n);
+            [vec![b'l', b[0]], w_long((b.len() as i64 - 1) / 2), b[1..].to_vec()].concat()
         }
         Kind::Float => {
             let f = v.as_f64().ok_or("must be a number")?;
@@ -332,57 +345,62 @@ fn encode(kind: Kind, v: &Value) -> Result<Vec<u8>, String> {
             let s = v.as_str().ok_or("must be text")?;
             [vec![b'"'], w_long(s.len() as i64), s.as_bytes().to_vec()].concat()
         }
-        Kind::NilBool => match v {
-            Value::Null => vec![b'0'],
-            _ => vec![if v.as_bool().ok_or("must be on/off")? { b'T' } else { b'F' }],
-        },
-        Kind::Sym => {
-            let s = v.as_str().and_then(|s| s.strip_prefix(':')).filter(|s| !s.is_empty()).ok_or("must be a :symbol")?;
-            [vec![b':'], w_long(s.len() as i64), s.as_bytes().to_vec()].concat()
-        }
+        Kind::Tree => return Err("can't be patched in place".into()),
     })
 }
 
 impl Backend for MarshalBackend {
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
-        let mut scalars = HashMap::new();
-        let mut syms = HashMap::new();
+        if changes.iter().any(|(id, _)| matches!(self.leaves[*id].kind, Kind::Tree)) {
+            return self.rebuild(changes);
+        }
+        let mut p = Patches::default();
         for (id, v) in changes {
             let l = &self.leaves[*id];
-            match l.kind {
-                Kind::Sym => {
-                    let name = v.as_str().and_then(|s| s.strip_prefix(':')).ok_or("must be a :symbol")?;
-                    syms.insert(l.start, name.to_string());
-                }
-                k => {
-                    scalars.insert(l.start, (l.end, encode(k, v)?));
-                }
-            }
+            p.add(l.start, l.end, encode(l.kind, v)?);
         }
-        if syms.is_empty() {
-            let mut p = Patches::default();
-            for (start, (end, bytes)) in scalars {
-                p.add(start, end, bytes);
-            }
-            return p.apply(&self.raw);
-        }
-        relink(&self.raw, &scalars, &syms)
+        p.apply(&self.raw)
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
-        encode(self.leaves[leaf].kind, v)?;
-        match &self.ess {
-            Some(e) => e.check(leaf, v),
-            None => Ok(()),
+        let kind = self.leaves[leaf].kind;
+        if !matches!(kind, Kind::Tree) {
+            encode(kind, v)?;
+        }
+        match (&self.ess, &self.classic) {
+            (Some(e), _) => e.check(leaf, v),
+            (_, Some(c)) => c.check(leaf, v),
+            _ => Ok(()),
+        }
+    }
+
+    fn check_with(&self, leaf: usize, v: &Value, view: &Value) -> Result<(), String> {
+        self.check(leaf, v)?;
+        self.ess.as_ref().map_or(Ok(()), |e| e.check_with(leaf, v, view))
+    }
+
+    fn reshapes(&self, leaf: usize) -> bool {
+        matches!(self.leaves[leaf].kind, Kind::Tree)
+    }
+
+    fn attachment(&self) -> Option<Arc<dyn std::any::Any + Send + Sync>> {
+        match (&self.ess, &self.classic) {
+            (Some(e), _) => Some(e.clone()),
+            (_, Some(c)) => Some(c.clone()),
+            _ => None,
         }
     }
 
     fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {
-        self.ess.as_ref().map_or_else(Vec::new, |e| e.derived(leaf, view))
+        match (&self.ess, &self.classic) {
+            (Some(e), _) => e.derived(leaf, view),
+            (_, Some(c)) => c.derived(leaf, view),
+            _ => vec![],
+        }
     }
 
-    fn choices(&self, leaf: usize, _view: &Value) -> Option<Arc<Vec<String>>> {
-        self.ess.as_ref()?.choices(leaf)
+    fn choices(&self, leaf: usize, view: &Value) -> Option<Arc<Vec<String>>> {
+        self.ess.as_ref()?.choices(leaf, view)
     }
 
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -390,171 +408,45 @@ impl Backend for MarshalBackend {
     }
 }
 
-/// Copies a Marshal stream token by token, replacing the scalars in `scalars` (start →
-/// (end, new bytes)) and renaming the symbols in `syms` (start → new name). Symbols are
-/// written once and then referred to by number, so a changed symbol shifts the numbers of
-/// the symbols after it: every symbol is written out again, as a definition the first time
-/// its name appears and as a link after that. Objects are untouched, so `@` links stay right.
-fn relink(d: &[u8], scalars: &HashMap<usize, (usize, Vec<u8>)>, syms: &HashMap<usize, String>) -> Result<Vec<u8>, String> {
-    struct W<'a> {
-        p: P<'a>,
-        out: Vec<u8>,
-        scalars: &'a HashMap<usize, (usize, Vec<u8>)>,
-        syms: &'a HashMap<usize, String>,
-        new_syms: HashMap<String, usize>,
+impl MarshalBackend {
+    /// Applies the changes to the save's objects and writes them all out again.
+    fn rebuild(&self, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
+        let was = read(&self.raw)?;
+        let at: HashMap<usize, &str> = was.editable.iter().map(|(p, &i)| (i, p.as_str())).collect();
+        let mut g = Graph::parse(&self.raw)?;
+        // Outer values first: a list that got shorter no longer has some of the inner ones, and
+        // what is left of them was already changed with the list.
+        let mut todo: Vec<(&str, &Value)> = changes.iter().filter_map(|(id, v)| Some((*at.get(id)?, v))).collect();
+        todo.sort_by_key(|(p, _)| p.len());
+        let mut done: Vec<&str> = vec![];
+        for &(p, v) in &todo {
+            if done.iter().any(|d| p.strip_prefix(d).is_some_and(|r| r.starts_with('/'))) {
+                continue;
+            }
+            let old = was.view.pointer(p).ok_or("a changed value is missing from the save")?;
+            g.set(p, old, v)?;
+            if essentials::whole_value(p) {
+                done.push(p);
+            }
+        }
+        let out = g.write()?;
+        let again = read(&out)?;
+        for (p, v) in todo {
+            if again.view.pointer(p) != Some(v) {
+                return Err(format!("{p} doesn't read back as it was set"));
+            }
+        }
+        Ok(out)
     }
-    impl W<'_> {
-        fn copy_from(&mut self, a: usize) {
-            self.out.extend_from_slice(&self.p.d[a..self.p.pos]);
-        }
-        fn long(&mut self) -> Result<i64, String> {
-            let a = self.p.pos;
-            let n = self.p.long()?;
-            self.copy_from(a);
-            Ok(n)
-        }
-        fn bytes(&mut self) -> Result<(), String> {
-            let a = self.p.pos;
-            self.p.bytes()?;
-            self.copy_from(a);
-            Ok(())
-        }
-        fn emit_sym(&mut self, name: &str) {
-            match self.new_syms.get(name) {
-                Some(&i) => {
-                    self.out.push(b';');
-                    self.out.extend(w_long(i as i64));
-                }
-                None => {
-                    self.new_syms.insert(name.to_string(), self.new_syms.len());
-                    self.out.push(b':');
-                    self.out.extend(w_long(name.len() as i64));
-                    self.out.extend_from_slice(name.as_bytes());
-                }
-            }
-        }
-        fn symbol(&mut self) -> Result<(), String> {
-            let at = self.p.pos;
-            match self.p.d.get(at) {
-                Some(b':') | Some(b';') => {
-                    let name = self.p.symbol()?;
-                    let name = self.syms.get(&at).cloned().unwrap_or(name);
-                    self.emit_sym(&name);
-                }
-                Some(b'I') => {
-                    // A symbol with an encoding: always a definition, and Ruby refuses a
-                    // link in its place, so its name must still be new at this point.
-                    self.p.pos += 1;
-                    self.out.push(b'I');
-                    let inner = self.p.pos;
-                    let name = self.p.symbol()?;
-                    if self.p.d[inner] != b':' || self.new_syms.contains_key(&name) {
-                        return Err("can't rewrite this save's symbols".into());
-                    }
-                    self.emit_sym(&name);
-                    let n = self.long()?;
-                    for _ in 0..n {
-                        self.symbol()?;
-                        self.value(0)?;
-                    }
-                }
-                _ => return Err("expected a symbol".into()),
-            }
-            Ok(())
-        }
-        fn value(&mut self, depth: usize) -> Result<(), String> {
-            if depth > 400 {
-                return Err("nested too deep".into());
-            }
-            let start = self.p.pos;
-            if let Some((end, bytes)) = self.scalars.get(&start) {
-                self.out.extend_from_slice(bytes);
-                self.p.pos = *end;
-                return Ok(());
-            }
-            let t = self.p.byte()?;
-            if matches!(t, b':' | b';') {
-                self.p.pos = start;
-                return self.symbol();
-            }
-            self.out.push(t);
-            match t {
-                b'0' | b'T' | b'F' => {}
-                b'i' | b'@' => {
-                    self.long()?;
-                }
-                b'l' => {
-                    let a = self.p.pos;
-                    self.p.byte()?;
-                    let shorts = self.p.count()?;
-                    self.p.take(shorts.saturating_mul(2))?;
-                    self.copy_from(a);
-                }
-                b'f' | b'"' | b'c' | b'm' | b'M' => self.bytes()?,
-                b'/' => {
-                    self.bytes()?;
-                    let a = self.p.pos;
-                    self.p.byte()?;
-                    self.copy_from(a);
-                }
-                b'I' => {
-                    self.value(depth + 1)?;
-                    let n = self.long()?;
-                    for _ in 0..n {
-                        self.symbol()?;
-                        self.value(depth + 1)?;
-                    }
-                }
-                b'[' => {
-                    let n = self.long()?;
-                    for _ in 0..n {
-                        self.value(depth + 1)?;
-                    }
-                }
-                b'{' | b'}' => {
-                    let n = self.long()?;
-                    for _ in 0..n * 2 {
-                        self.value(depth + 1)?;
-                    }
-                    if t == b'}' {
-                        self.value(depth + 1)?;
-                    }
-                }
-                b'o' | b'S' => {
-                    self.symbol()?;
-                    let n = self.long()?;
-                    for _ in 0..n {
-                        self.symbol()?;
-                        self.value(depth + 1)?;
-                    }
-                }
-                b'u' => {
-                    self.symbol()?;
-                    self.bytes()?;
-                }
-                b'U' | b'e' | b'C' | b'd' => {
-                    self.symbol()?;
-                    self.value(depth + 1)?;
-                }
-                t => return Err(format!("unknown Marshal type 0x{t:02X} at byte {start}")),
-            }
-            Ok(())
-        }
-    }
-    let mut w = W { p: P { d, pos: 0, syms: vec![], leaves: vec![], editable: HashMap::new() }, out: Vec::with_capacity(d.len() + 64), scalars, syms, new_syms: HashMap::new() };
-    while w.p.pos < d.len() {
-        if w.p.take(2)? != [4, 8] {
-            return Err("not Ruby Marshal 4.8".into());
-        }
-        w.out.extend([4, 8]);
-        w.p.syms.clear();
-        w.new_syms.clear();
-        w.value(0)?;
-    }
-    Ok(w.out)
 }
 
-pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
+struct Read {
+    view: Value,
+    editable: HashMap<String, usize>,
+    leaves: Vec<Leaf>,
+}
+
+fn read(d: &[u8]) -> Result<Read, String> {
     let mut p = P { d, pos: 0, syms: vec![], leaves: vec![], editable: HashMap::new() };
     let mut parts = Vec::new();
     while p.pos < d.len() {
@@ -572,19 +464,47 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (i, v) in parts.into_iter().enumerate() {
         root.insert(format!("Part {}", i + 1), v);
     }
-    let view = Value::Object(root);
-    let (ess, kind) = if essentials::looks(&view) {
-        (Some(Arc::new(essentials::Info::build(&view, &p.editable))), essentials::KIND)
-    } else {
-        (None, "RPG Maker XP/VX/Ace (Ruby Marshal)")
+    Ok(Read { view: Value::Object(root), editable: p.editable, leaves: p.leaves })
+}
+
+pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
+    let Read { mut view, mut editable, mut leaves } = read(d)?;
+    let fan_game = essentials::looks(&view);
+    let parts = classic::parts(&view).filter(|_| !fan_game);
+    // Whole values are only offered where the save, taken apart and put back, is the same file.
+    let graph = if fan_game || parts.is_some() { Graph::parse(d).ok().filter(|g| g.write().is_ok_and(|b| b == d)) } else { None };
+    if graph.is_none() {
+        editable.retain(|p, i| {
+            let l = &mut leaves[*i];
+            if matches!(l.kind, Kind::Tree) && classic::is_name(p) && d[l.start] == b'"' {
+                l.kind = Kind::Str;
+            }
+            !matches!(l.kind, Kind::Tree)
+        });
+    }
+    if let (Some(g), Some(_)) = (&graph, &parts) {
+        // Pokémon with the name of their species share one text in these saves.
+        for p in editable.keys().filter(|p| classic::is_name(p)) {
+            if let (Some(v), Some(name)) = (view.pointer_mut(p), g.text(p)) {
+                *v = Value::from(name);
+            }
+        }
+    }
+    let ess = fan_game.then(|| Arc::new(essentials::Info::build(&view, &mut editable)));
+    let classic = parts.map(|at| Arc::new(classic::Info::build(&view, &at, &editable)));
+    let kind = match (&ess, &classic) {
+        (Some(_), _) => essentials::KIND,
+        (_, Some(_)) => classic::KIND,
+        _ => "RPG Maker XP/VX/Ace (Ruby Marshal)",
     };
-    let backend = MarshalBackend { raw: d.to_vec(), leaves: p.leaves, ess };
-    Ok(TreeDoc::new(view, p.editable, kind, Box::new(backend)))
+    let backend = MarshalBackend { raw: d.to_vec(), leaves, ess, classic };
+    Ok(TreeDoc::new(view, editable, kind, Box::new(backend)))
 }
 
 #[cfg(test)]
 pub(crate) mod tests {
     use super::*;
+    use crate::fmt::pif;
 
     fn s(x: &str) -> Vec<u8> {
         // Ruby: I"..." with E: true (UTF-8 marker)
@@ -658,6 +578,170 @@ pub(crate) mod tests {
     }
 
     /// Minimal Essentials v19 save: two party Pokémon sharing a nature symbol, a bag, a PC.
+    /// A made-up Infinite Fusion save: a fusion and an unfused Pokémon in the party, one in a
+    /// box, and a bag.
+    /// A box of the PC with one Pokémon in it.
+    fn in_box(mon: Value) -> Vec<Value> {
+        let mut slots = vec![Value::Null; 30];
+        slots[0] = mon;
+        slots
+    }
+
+    pub(crate) fn infinite_fusion_sample() -> Vec<u8> {
+        use serde_json::json;
+        let mon = |species: &str, level: i64, item: Value| {
+            let k = pif::mon(species).unwrap();
+            let six = |n: i64| json!({"HP": n, "ATTACK": n, "DEFENSE": n, "SPECIAL_ATTACK": n, "SPECIAL_DEFENSE": n, "SPEED": n});
+            let fused = pif::fused_ids(species).is_some();
+            let half = if fused { json!(8) } else { Value::Null };
+            let mut m = json!({
+                "__class__": "Pokemon", "@species": species, "@form": 0, "@forced_form": null, "@exp": essentials::min_exp(k.rate, level), "@level": level,
+                "@gender": 0, "@shiny": null, "@ability_index": 0, "@ability": format!(":{}", k.abilities[0].1), "@nature": ":SERIOUS", "@nature_for_stats": null,
+                "@item": item, "@name": null, "@happiness": 70, "@poke_ball": ":POKEBALL", "@iv": six(10), "@ivMaxed": {}, "@ev": six(0),
+                "@moves": [essentials::new_move(pif::move_of("TACKLE").unwrap()), essentials::new_move(pif::move_of("GROWL").unwrap())],
+                "@personalID": 1234567, "@hp": 0, "@totalhp": 0, "@attack": 0, "@defense": 0, "@spatk": 0, "@spdef": 0, "@speed": 0, "@species_data": null,
+                "@exp_when_fused_head": half, "@exp_when_fused_body": half, "@body_shiny": false, "@head_shiny": false
+            });
+            for (f, v) in essentials::stats_of(&m, level) {
+                m[f] = json!(v);
+            }
+            m["@hp"] = m["@totalhp"].clone();
+            m
+        };
+        let mut switches = vec![Value::Bool(false); 800];
+        switches[0] = Value::Null;
+        let save = json!({
+            "player": {"__class__": "Player", "@name": "Player", "@id": 12345, "@party": [mon(":B25H6", 20, json!(":LEFTOVERS")), mon(":EEVEE", 12, Value::Null)],
+                "@badges": [true, true, false, false, false, false, false, false], "@money": 5000, "@coins": 10, "@battle_points": 0, "@soot": 0},
+            "switches": {"__class__": "Game_Switches", "@data": switches},
+            "bag": {"__class__": "PokemonBag", "@pockets": [[], [[":DNASPLICERS", 3], [":REPEL", 5]], [[":POTION", 10]], [[":POKEBALL", 12]], [[":TM28", 1]], [], [], [], [[":BICYCLE", 1]]]},
+            "storage_system": {"__class__": "PokemonStorage", "@boxes": [{"__class__": "PokemonBox", "@pokemon": in_box(mon(":MEWTWO", 70, Value::Null)), "@name": "Box 1", "@background": 0}]},
+            "game_version": "6.4.5"
+        });
+        Graph::made_of(&save).write().unwrap()
+    }
+
+    #[test]
+    fn an_infinite_fusion_save_takes_new_species_moves_and_items() {
+        let raw = infinite_fusion_sample();
+        let mut doc = parse(&raw).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), raw);
+        let a = "/Part 1/player/@party/0";
+        let get = |doc: &TreeDoc, f: &str| doc.view.pointer(&format!("{a}/{f}")).unwrap().clone();
+        doc.set(&format!("{a}/@shiny"), Value::Bool(true)).unwrap();
+        assert_eq!(get(&doc, "@head_shiny"), true, "a shiny fusion says which half is");
+        doc.set(&format!("{a}/@species"), Value::from(":MAGNEMITE")).unwrap();
+        assert_eq!(get(&doc, "@gender"), 2, "Magnemite has no gender");
+        assert_eq!(get(&doc, "@level"), 20);
+        assert_eq!(get(&doc, "@exp"), 8000);
+        assert_eq!(get(&doc, "@ability"), ":MAGNETPULL");
+        assert_eq!(get(&doc, "@head_shiny"), false);
+        // (2 * 25 + 10) * 20 / 100 + 20 + 10
+        assert_eq!(get(&doc, "@totalhp"), 42);
+        doc.set(&format!("{a}/@ability"), Value::from(":STURDY")).unwrap();
+        assert_eq!(get(&doc, "@ability_index"), 1);
+        for bad in [":NOTAMON", ":B1H502", ":B0H1", "MEW"] {
+            assert!(doc.set(&format!("{a}/@species"), Value::from(bad)).is_err(), "{bad}");
+        }
+        assert!(doc.set(&format!("{a}/@ability"), Value::from(":WONDERGUARD")).is_err());
+        assert!(doc.set(&format!("{a}/@item"), Value::from(":BICYCLE")).is_err());
+        doc.set(&format!("{a}/@item"), Value::Null).unwrap();
+        doc.set(&format!("{a}/@name"), Value::from("Coil")).unwrap();
+        assert!(doc.set(&format!("{a}/@name"), Value::from("seventeen letters")).is_err());
+
+        let known = essentials::new_move(pif::move_of("THUNDERBOLT").unwrap());
+        let mut moves = get(&doc, "@moves").as_array().unwrap().clone();
+        moves.push(moves[0].clone());
+        assert!(doc.set(&format!("{a}/@moves"), Value::Array(moves.clone())).is_err(), "each move once");
+        moves[2] = known;
+        moves.remove(0);
+        doc.set(&format!("{a}/@moves"), Value::Array(moves.clone())).unwrap();
+        assert!(doc.set(&format!("{a}/@moves"), Value::Array(vec![])).is_err());
+        doc.set(&format!("{a}/@moves/0/@ppup"), Value::from(3)).unwrap();
+        doc.set(&format!("{a}/@moves/0/@pp"), Value::from(64)).unwrap();
+        assert!(doc.set(&format!("{a}/@moves/0/@pp"), Value::from(65)).is_err());
+        doc.set(&format!("{a}/@moves/0/@ppup"), Value::from(0)).unwrap();
+        assert_eq!(get(&doc, "@moves/0/@pp"), 40, "no more PP than the move has left");
+
+        // A move added here has no place of its own in the save yet, so its list is set.
+        let mut l = get(&doc, "@moves").as_array().unwrap().clone();
+        l.push(serde_json::json!({"__class__": "Pokemon::Move", "@id": ":SURF", "@ppup": 1, "@pp": 40}));
+        doc.set(&format!("{a}/@moves"), Value::Array(l)).unwrap();
+        assert_eq!(get(&doc, "@moves/2/@pp"), 18, "15 PP and one PP Up");
+        doc.set(&format!("{a}/@hp"), Value::from(0)).unwrap();
+        doc.set(&format!("{a}/@level"), Value::from(50)).unwrap();
+        assert_eq!(get(&doc, "@hp"), 0, "a fainted Pokémon stays so");
+
+        let pocket = "/Part 1/bag/@pockets/2";
+        doc.set(pocket, serde_json::json!([[":POTION", 10], [":RARECANDY", 99]])).unwrap();
+        assert!(doc.set(pocket, serde_json::json!([[":BICYCLE", 1]])).is_err());
+        assert!(doc.set(pocket, serde_json::json!([[":POTION", 1000]])).is_err());
+        doc.set("/Part 1/storage_system/@boxes/0/@pokemon/0/@species", Value::from(":B150H25")).unwrap();
+
+        let again = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!(again.view, doc.view);
+    }
+
+    /// A made-up save of an older Essentials game: one Pokémon in the party that is what the
+    /// National Dex says, one that isn't, and one in a box.
+    pub(crate) fn classic_sample() -> Vec<u8> {
+        use serde_json::json;
+        let mon = |species: i64, exp: i64, stats: [i64; 6]| {
+            json!({
+                "__class__": "PokeBattle_Pokemon", "@species": species, "@personalID": 1012, "@exp": exp, "@happiness": 70, "@name": "Mon", "@item": 0, "@eggsteps": 0,
+                "@iv": [31, 31, 31, 31, 31, 31], "@ev": [6, 252, 0, 252, 0, 0],
+                "@moves": [{"__class__": "PBMove", "@id": 274, "@pp": 20, "@ppup": 0}, {"__class__": "PBMove", "@id": 0, "@pp": 0, "@ppup": 0}],
+                "@hp": stats[0], "@totalhp": stats[0], "@attack": stats[1], "@defense": stats[2], "@speed": stats[3], "@spatk": stats[4], "@spdef": stats[5]
+            })
+        };
+        // Garchomp at level 100, nature 12 (Serious, no change).
+        let real = mon(445, 1_250_000, [358, 359, 226, 303, 196, 206]);
+        Graph::made_of(&json!({"__class__": "PokeBattle_Trainer", "@name": "Player", "@id": 12345, "@money": 3000, "@badges": [true, false, false, false, false, false, false, false],
+            "@party": [real, mon(900, 5000, [40, 20, 20, 20, 20, 20])]}))
+        .and(&json!({"__class__": "PokemonGlobalMetadata", "@coins": 5}))
+        .and(&json!({"__class__": "PokemonBag", "@pockets": [[], [[217, 5]], [], [[4, 10]]]}))
+        .and(&json!({"__class__": "PokemonStorage", "@boxes": [{"__class__": "PokemonBox", "@name": "Box 1", "@pokemon": in_box(real)}]}))
+        .share("/Part 1/@party/0/@name", "/Part 1/@party/1/@name")
+        .write()
+        .unwrap()
+    }
+
+    #[test]
+    fn an_older_fan_game_save_keeps_level_and_stats_in_step() {
+        let raw = classic_sample();
+        let mut doc = parse(&raw).unwrap();
+        assert_eq!(doc.kind_name, classic::KIND);
+        assert_eq!(doc.to_bytes().unwrap(), raw);
+        let info = doc.attachment().unwrap().downcast::<classic::Info>().unwrap();
+        let a = "/Part 1/@party/0";
+        let s = info.species(a, doc.view.pointer(a).unwrap()).unwrap();
+        assert_eq!((s.name(), s.level(1_250_000)), ("Garchomp", 100));
+        assert!(info.species("/Part 1/@party/1", &doc.view["Part 1"]["@party"][1]).is_none(), "its stats aren't that species'");
+        let int = |doc: &TreeDoc, p: &str| doc.view.pointer(p).unwrap().as_i64().unwrap();
+        doc.set(&format!("{a}/@exp"), Value::from(s.exp(50))).unwrap();
+        // (2 * 108 + 31 + 6 / 4) * 50 / 100 + 50 + 10
+        assert_eq!(int(&doc, &format!("{a}/@totalhp")), 184);
+        assert_eq!(int(&doc, &format!("{a}/@hp")), 184);
+        assert_eq!(s.level(int(&doc, &format!("{a}/@exp"))), 50);
+        doc.set("/Part 1/@party/1/@iv/1", Value::from(3)).unwrap();
+        assert_eq!(int(&doc, "/Part 1/@party/1/@attack"), 20);
+        for (p, n) in [("/Part 1/@money", 1_000_000), ("/Part 3/@pockets/1/0/1", 100), ("/Part 1/@party/0/@iv/0", 32), ("/Part 1/@party/0/@ev/0", 253), ("/Part 1/@party/0/@moves/0/@ppup", 4)] {
+            assert!(doc.set(p, Value::from(n)).is_err(), "{p}");
+        }
+        doc.set("/Part 1/@party/0/@name", Value::from("Chomper")).unwrap();
+        assert!(doc.set("/Part 1/@party/0/@name", Value::from(5)).is_err());
+        assert_eq!(doc.view["Part 1"]["@party"][1]["@name"], "Mon", "both used one text");
+        // With another number it isn't that species any more, and nothing follows.
+        doc.set("/Part 1/@party/0/@species", Value::from(1)).unwrap();
+        assert!(info.species(a, doc.view.pointer(a).unwrap()).is_none());
+        doc.set(&format!("{a}/@iv/0"), Value::from(30)).unwrap();
+        assert_eq!(int(&doc, &format!("{a}/@totalhp")), 184);
+        doc.set(&format!("{a}/@iv/0"), Value::from(31)).unwrap();
+        doc.set("/Part 1/@party/0/@species", Value::from(445)).unwrap();
+        doc.set("/Part 3/@pockets/1/0/1", Value::from(99)).unwrap();
+        assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view, doc.view);
+    }
+
     pub(crate) fn essentials_sample() -> Vec<u8> {
         fn sym(v: &mut Vec<u8>, s: &str) {
             v.push(b':');
@@ -776,5 +860,91 @@ pub(crate) mod tests {
         assert_eq!(again.view.pointer(&format!("{b}/@iv/HP")).unwrap(), 20);
         assert_eq!(again.view.pointer("/Part 1/player/@money").unwrap(), 500);
         assert_eq!(again.view.pointer("/Part 1/storage_system/__class__").unwrap(), "PokemonStorage");
+    }
+
+    /// Runs over real saves: `SAVE_EDITOR_SCAN` names a file listing them.
+    #[test]
+    #[ignore]
+    fn fan_game_files() {
+        let list = std::fs::read_to_string(std::env::var("SAVE_EDITOR_SCAN").unwrap()).unwrap();
+        for path in list.lines().filter(|l| !l.is_empty()) {
+            let raw = std::fs::read(path).unwrap();
+            assert!(Graph::parse(&raw).unwrap().write().unwrap() == raw, "{path}: taken apart and put back");
+            let mut doc = parse(&raw).unwrap();
+            assert_eq!(doc.kind_name, essentials::KIND);
+            let info = doc.attachment().unwrap().downcast::<essentials::Info>().unwrap();
+            let mons: Vec<String> = doc.editable.keys().filter(|p| essentials::mon_field(p).is_some_and(|(_, f)| f == "@level")).map(|p| p.trim_end_matches("/@level").to_string()).collect();
+            println!("{path}: {} Pokémon, {:?}", mons.len(), info.fusion);
+            for m in &mons {
+                let v = doc.view.pointer(m).unwrap();
+                let Some(d) = v.get("@species_data").filter(|d| d.is_object()) else { continue };
+                let k = pif::mon(v["@species"].as_str().unwrap()).unwrap();
+                let base: Vec<i64> = ["HP", "ATTACK", "DEFENSE", "SPECIAL_ATTACK", "SPECIAL_DEFENSE", "SPEED"].iter().map(|s| d["@base_stats"][s].as_i64().unwrap()).collect();
+                let abil: Vec<String> = d["@abilities"].as_array().unwrap().iter().chain(d["@hidden_abilities"].as_array().unwrap()).map(|a| a.as_str().unwrap()[1..].to_string()).collect();
+                let ours: Vec<&str> = k.abilities.iter().map(|a| a.1).collect();
+                if base != k.base || abil != ours || d["@growth_rate"] != format!(":{}", k.rate) || d["@type1"] != format!(":{}", k.types[0]) || d["@type2"] != format!(":{}", k.types[1]) {
+                    println!("  {} differs: {base:?} {:?} {abil:?} {ours:?} {} {} {} {:?}", v["@species"], k.base, d["@growth_rate"], d["@type1"], d["@type2"], k.types);
+                }
+            }
+            if info.fusion.is_none() {
+                continue;
+            }
+            for (i, m) in mons.iter().enumerate() {
+                let sp = [":B25H6", ":MEWTWO", ":B150H1", ":SHEDINJA", ":CHANSEY", ":B420H420"][i % 6];
+                doc.set(&format!("{m}/@species"), Value::from(sp)).unwrap();
+                doc.set(&format!("{m}/@level"), Value::from(20 + i as i64 % 80)).unwrap();
+                doc.set(&format!("{m}/@item"), Value::from(":LEFTOVERS")).unwrap();
+                doc.set(&format!("{m}/@name"), Value::from("P\u{e9}pin")).unwrap();
+                let moves: Vec<Value> = ["SURF", "PSYCHIC", "THUNDERBOLT", "FLY"].iter().map(|x| essentials::new_move(pif::move_of(x).unwrap())).collect();
+                doc.set(&format!("{m}/@moves"), Value::Array(moves)).unwrap();
+                doc.set(&format!("{m}/@shiny"), Value::Bool(true)).unwrap();
+            }
+            for n in [1, 2, 3, 4, 5, 7] {
+                let p = format!("/Part 1/bag/@pockets/{n}");
+                let mut l = doc.view.pointer(&p).unwrap().as_array().unwrap().clone();
+                for it in info.fusion.unwrap().items(n) {
+                    let s = format!(":{}", it.sym);
+                    if !l.iter().any(|e| e[0] == s) {
+                        l.push(serde_json::json!([s, 7]));
+                    }
+                }
+                doc.set(&p, Value::Array(l)).unwrap();
+            }
+            let out = doc.to_bytes().unwrap();
+            if let Ok(dir) = std::env::var("SAVE_EDITOR_OUT") {
+                std::fs::write(format!("{dir}/{}", std::path::Path::new(path).file_name().unwrap().to_string_lossy()), &out).unwrap();
+            }
+            let again = parse(&out).unwrap();
+            fn plain(v: &Value) -> Value {
+                match v {
+                    Value::String(s) if s.starts_with("<same object") => Value::from("(same)"),
+                    Value::Array(a) => a.iter().map(plain).collect(),
+                    Value::Object(m) => m.iter().enumerate().map(|(i, (k, v))| (if k.contains("<same object") { format!("(same {i})") } else { k.clone() }, plain(v))).collect(),
+                    v => v.clone(),
+                }
+            }
+            fn diff(p: &str, a: &Value, b: &Value, n: &mut usize) {
+                match (a, b) {
+                    (Value::Object(x), Value::Object(y)) => {
+                        for k in x.keys().chain(y.keys().filter(|k| !x.contains_key(*k))) {
+                            diff(&format!("{p}/{k}"), x.get(k).unwrap_or(&Value::from("(missing)")), y.get(k).unwrap_or(&Value::from("(missing)")), n);
+                        }
+                    }
+                    (Value::Array(x), Value::Array(y)) if x.len() == y.len() => x.iter().zip(y).enumerate().for_each(|(i, (a, b))| diff(&format!("{p}/{i}"), a, b, n)),
+                    // What a link pointed at was replaced, so the save now has it in full here.
+                    _ if b == "(same)" => {}
+                    _ if a != b => {
+                        *n += 1;
+                        if *n < 30 {
+                            println!("  {p}: {:.80} / {:.80}", a.to_string(), b.to_string());
+                        }
+                    }
+                    _ => {}
+                }
+            }
+            let mut n = 0;
+            diff("", &plain(&again.view), &plain(&doc.view), &mut n);
+            assert_eq!(n, 0, "{path}: reads back as shown");
+        }
     }
 }

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Pokémon Infinite Fusion: change a Pokémon's species or fusion, moves, Ability, held item, Poké Ball and nickname, and add or remove bag items.
+- Pokémon fan games made with Pokémon Essentials have a screen of their own: money, badges, party, PC boxes and bag.
 - Browser version: Minecraft Bedrock worlds now open. Before, they stopped the page.
 - Browser version: the XCOM 2 profile file no longer stops the page.
 - Browser version: saves it can't open now say so and point to the download.

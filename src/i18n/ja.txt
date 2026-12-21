@@ -997,6 +997,21 @@ Loyalty fills from 0 to 100, then the follower is ready to level up. A follower 
 Remove {0}
 = {0}を外す
 
+Poké Ball
+= モンスターボール
+
+Turning this off leaves the Pokémon that is the head.
+= オフにすると、頭側のポケモンが残ります。
+
+Move
+= わざ
+
+PP Ups
+= ポイントアップ
+
+Add a move
+= わざを追加
+
 Add a trait…
 = 特性を追加…
 
@@ -8525,9 +8540,6 @@ Moves
 Moves, dream nail and travel
 = アクション、ドリームネイル、移動
 
-Moves: {0}
-= わざ:{0}
-
 Moxie XP
 = Moxie XP
 
@@ -12009,6 +12021,12 @@ Untrained skills aren't written in the save, so they can't be raised here (spend
 
 Up to 999 of each item. Items you don't have yet can't be added here.
 = 各アイテム最大999個。まだ持っていないアイテムはここでは追加できません。
+
+Item to add
+= 追加するアイテム
+
+Up to 999 of each item.
+= 各アイテム最大999個。
 
 Upgrade count
 = アップグレード数
@@ -17638,9 +17656,6 @@ EVs in all: {0} of 510
 Factions ({0})
 = 勢力 ({0})
 
-Holds {0}
-= {0}を持っている
-
 How many are in each stack (items that don't stack are 1). Names are the item's record (folder: file name).
 = 各スタックの個数です（スタックできないアイテムは1）。名前はアイテムのレコード名（フォルダ: ファイル名）です。
 
@@ -17763,9 +17778,6 @@ east
 
 game version {0}
 = ゲームバージョン {0}
-
-head #{0}, body #{1}
-= 頭 #{0}、体 #{1}
 
 holding the {0}
 = {0}を手に持っている
@@ -28351,8 +28363,14 @@ Game screen: money, HP and Kiryu's five experience pools; decrypted, with its ch
 Game screen: money, camping supplies and each character's experience, attribute and talent points, attributes and skills. The save's zip is repacked; the rest of its data is kept. Checked on a public save
 = ゲーム画面: 所持金、キャンプ用品、各キャラクターの経験値、能力ポイントとタレントポイント、能力値、スキル。セーブの zip は再圧縮され、残りのデータはそのまま保たれます。公開セーブで確認済みですが
 
-Game screen: money, coins, Battle Points, badges and the difficulty; every Pokémon in the party and PC boxes (fusions shown with their head and body) with level and Exp. kept in step, nature, shiny, happiness, IVs and EVs, and stats worked out again with the game's own formula; and how many of each item is in the bag. Checked on real saves (game versions 5 and 6)
-= ゲーム画面: 所持金、コイン、バトルポイント、バッジ、難易度。パーティと PC ボックスのすべてのポケモン (合体したものは頭と体で表示) のレベルと経験値 (連動して更新)、性格、色違い、なつき度、個体値、努力値、ゲーム自身の計算式で再計算されるステータス、バッグ内の各アイテムの数。実際のセーブ (ゲームバージョン 5 と 6) で確認済みですが
+%USERPROFILE%\Saved Games\<game> (newer ones %APPDATA%\<game>)
+= %USERPROFILE%\Saved Games\<game> (新しいもの %APPDATA%\<game>)
+
+Game screen: money, coins and badges; every Pokémon in the party and PC boxes with its nickname, level, Exp. Points, happiness, IVs, EVs and PP; and how many of each item is in the bag. Works with fan games made with Pokémon Essentials that save to Game.rxdata, older versions included
+= ゲーム画面: 所持金、コイン、バッジ。パーティと PC ボックスのすべてのポケモンのニックネーム、レベル、経験値、なつき度、個体値、努力値、PP。バッグ内の各アイテムの数。Game.rxdata に保存する Pokémon Essentials 製のファンゲームに対応し、古いバージョンも開けます
+
+Game screen: money, coins, Battle Points, badges and the difficulty; every Pokémon in the party and PC boxes, with its species or the head and body of its fusion, nickname, level, nature, Ability, shiny, held item, moves, IVs and EVs, with the stats kept in step; and the bag, where you can change counts and add or remove items
+= ゲーム画面: 所持金、コイン、バトルポイント、バッジ、難易度。パーティと PC ボックスのすべてのポケモンの種類 (合体したものは頭と体)、ニックネーム、レベル、性格、とくせい、色違い、持ち物、わざ、個体値、努力値 (ステータスも連動)。バッグでは個数の変更とアイテムの追加・削除ができます
 
 Game screen: money, each ranger's level, XP, hit points, attributes, skills by name and unspent points, item quantities, fame and faction reputation; unpacked (LZF) and packed again on save.
 = ゲーム画面: 所持金、各レンジャーのレベル、XP、ヒットポイント、能力値、名前付きのスキルと未使用ポイント、アイテム数量、名声、勢力の評判。展開 (LZF) し、保存時に再び圧縮します。
@@ -40753,6 +40771,18 @@ Learn
 
 Learn ability
 = アビリティを習得
+
+Pokémon fan game
+= ポケモンのファンゲーム
+
+The save only keeps the number of each item. The names are in the game's own files.
+= セーブにはアイテムの番号だけが入っています。名前はゲーム本体のファイルにあります。
+
+Pokémon number {0}
+= ポケモン番号 {0}
+
+This Pokémon isn't one of the main games', or this game changed it, so its level isn't shown and its stats change when it next levels up.
+= このポケモンは本編のものではないか、このゲームで変更されています。レベルは表示されず、能力値は次にレベルが上がったときに変わります。
 
 This save is a database, which the browser version can't open. The downloaded app can.
 = このセーブはデータベース形式のため、ブラウザー版では開けません。ダウンロード版なら開けます。
