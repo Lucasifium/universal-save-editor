@@ -274,7 +274,7 @@ const BIOMES: usize = 3;
 impl R<'_, '_> {
     fn take(&mut self, n: usize) -> Result<usize, String> {
         let at = self.pos;
-        if at + n > self.end {
+        if at.saturating_add(n) > self.end {
             return Err("the character ends early".into());
         }
         self.pos += n;
@@ -398,9 +398,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if let Some(why) = note {
         return Ok(read_only(d, version, why));
     }
-    let ok = hash_ok(d);
     b.info(&["Character", "Profile version"], version);
-    b.info(&["Character", "Checksum"], if ok { "SHA-512 matches (written again on save)" } else { "SHA-512 didn't match (written again on save)" });
+    b.info(&["Character", "Checksum"], "SHA-512, written again on save");
     offer_unlocks(&mut b, &at.lists);
     offer_slots(&mut b, &at);
     b.agree_by(agrees);
@@ -700,7 +699,7 @@ fn read_profile(r: &mut R, version: i32) -> Result<Option<String>, String> {
         let stats = r.count()?;
         let slots = r.count()?;
         for slot in 0..slots {
-            let at = r.take(stats * 4)?;
+            let at = r.take(stats.saturating_mul(4))?;
             if slot == 0 {
                 for (k, idx) in [("Kills", 6usize), ("Deaths", 0), ("Crafts", 1), ("Builds", 2)] {
                     if idx < stats {
@@ -721,10 +720,10 @@ fn read_profile(r: &mut R, version: i32) -> Result<Option<String>, String> {
         }
     } else if version >= 38 {
         let stats = r.count()?;
-        let at = r.take(stats * 4)?;
+        let at = r.take(stats.saturating_mul(4))?;
         for (k, idx) in [("Kills", 6usize), ("Deaths", 0), ("Crafts", 1), ("Builds", 2)] {
             if idx < stats {
-                r.b.ranged(&["Stats", k], at + idx * 4, Kind::F32Int, 0, i32::MAX as i64);
+                r.b.ranged(&["Stats", k], at + idx * 4, Kind::F32Int, 0, 2_000_000_000);
             }
         }
     } else {
@@ -842,7 +841,7 @@ fn read_player(r: &mut R) -> Result<Option<String>, String> {
         r.list(BIOMES)?
     } else {
         let n = r.count()?;
-        r.take(n * 4)?;
+        r.take(n.saturating_mul(4))?;
         n
     };
     r.pairs()?; // known texts
@@ -895,7 +894,7 @@ fn read_player(r: &mut R) -> Result<Option<String>, String> {
     if pv >= 34 {
         for _ in 0..2 {
             let n = r.count()?;
-            r.take(n * 8)?; // drop pity counters, upgrade seeds
+            r.take(n.saturating_mul(8))?; // drop pity counters, upgrade seeds
         }
     }
     Ok(None)

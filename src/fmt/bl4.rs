@@ -3,7 +3,7 @@
 //! The key construction and trailer follow the layout documented by the
 //! Borderlands4SaveDataResigner project (MIT).
 
-use crate::tree::{child, insert_unique, text_to_value, value_to_text, Backend, Patches, TreeDoc};
+use crate::tree::{child, insert_unique, plain_decimal, text_to_value, value_to_text, Backend, Patches, TreeDoc};
 use aes::cipher::generic_array::GenericArray;
 use aes::cipher::{BlockDecrypt, BlockEncrypt, KeyInit};
 use aes::Aes256;
@@ -215,7 +215,7 @@ impl Backend for YamlBackend {
     fn normalize(&self, leaf: usize, v: Value) -> Value {
         match v.as_str() {
             Some(s) if self.by_serial.contains_key(&leaf) => Value::String(s.trim().to_string()),
-            _ => v,
+            _ => plain_decimal(v),
         }
     }
     fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {

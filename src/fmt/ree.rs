@@ -99,7 +99,12 @@ struct Reader<'a> {
     base: usize,
     /// Whether 16-byte values may be Capcom's hidden numbers (the newer games only).
     hidden: bool,
+    /// How many objects and lists the one being read is inside.
+    depth: usize,
 }
+
+/// A damaged file could nest without end, and each level takes stack space.
+const MAX_DEPTH: usize = 200;
 
 impl Reader<'_> {
     fn align(&mut self, n: usize) {
@@ -162,7 +167,7 @@ impl Reader<'_> {
     fn string(&mut self) -> Result<Value, String> {
         self.align(4);
         let n = self.u32()? as usize;
-        let units: Vec<u16> = self.take(n * 2)?.chunks_exact(2).map(|c| u16::from_le_bytes([c[0], c[1]])).collect();
+        let units: Vec<u16> = self.take(n.saturating_mul(2))?.chunks_exact(2).map(|c| u16::from_le_bytes([c[0], c[1]])).collect();
         Ok(Value::from(String::from_utf16_lossy(&units).trim_end_matches('\0').to_string()))
     }
 
@@ -202,6 +207,13 @@ impl Reader<'_> {
     }
 
     fn array(&mut self, ptr: &str) -> Result<Value, String> {
+        self.depth += 1;
+        let v = if self.depth > MAX_DEPTH { Err("nested too deeply".into()) } else { self.one_array(ptr) };
+        self.depth -= 1;
+        v
+    }
+
+    fn one_array(&mut self, ptr: &str) -> Result<Value, String> {
         self.align(4);
         let member = self.i32()?;
         let size = self.u32()? as usize;
@@ -236,6 +248,13 @@ impl Reader<'_> {
     }
 
     fn class(&mut self, ptr: &str) -> Result<Value, String> {
+        self.depth += 1;
+        let v = if self.depth > MAX_DEPTH { Err("nested too deeply".into()) } else { self.one_class(ptr) };
+        self.depth -= 1;
+        v
+    }
+
+    fn one_class(&mut self, ptr: &str) -> Result<Value, String> {
         let n = self.u32()? as usize;
         let _type_hash = self.u32()?;
         if n > 100_000 {
@@ -269,7 +288,7 @@ fn read(d: &[u8]) -> Result<Parsed, String> {
 
 /// Reads the objects from `start` to the end of `d`; `base` is where `d` starts in the file.
 fn read_from(d: &[u8], start: usize, base: usize, hidden: bool) -> Result<Parsed, String> {
-    let mut r = Reader { d, pos: start, leaves: vec![], editable: HashMap::new(), seen: HashMap::new(), base, hidden };
+    let mut r = Reader { d, pos: start, leaves: vec![], editable: HashMap::new(), seen: HashMap::new(), base, hidden, depth: 0 };
     let mut root = Map::new();
     while r.pos + 8 <= d.len() {
         let h = r.u32()?;
@@ -415,10 +434,61 @@ pub fn parse_at(d: &[u8], start: usize) -> Result<TreeDoc, String> {
 
 fn doc(d: &[u8], (view, leaves, editable, _): Parsed) -> Result<TreeDoc, String> {
     let backend = ReeBackend { data: std::sync::Arc::new(d.to_vec()), leaves };
-    Ok(TreeDoc::new(view, editable, "RE Engine save", Box::new(backend)).with_note(
+    let mut doc = TreeDoc::new(view, editable, "RE Engine save", Box::new(backend)).with_note(
         crate::i18n::tx("Fields whose names aren't known yet show as #hash. Numbers, ticks and choices can be edited; \
          use Tools \u{203A} Compare with another save to find a value you know."),
-    ))
+    );
+    limit_mhrise(&mut doc);
+    limit_mhwilds(&mut doc);
+    Ok(doc)
+}
+
+/// The same for the hunters of a Monster Hunter Wilds save.
+fn limit_mhwilds(doc: &mut TreeDoc) {
+    let mut held: Vec<(Vec<String>, i64, i64)> = vec![];
+    for (key, v) in doc.view.as_object().into_iter().flatten() {
+        for (n, hunter) in v.get("_Data").and_then(Value::as_array).into_iter().flatten().enumerate() {
+            if hunter.pointer("/_BasicData/Money").is_none() || hunter.pointer("/_Item/_BoxItem").is_none() {
+                continue;
+            }
+            let at = format!("/{}/_Data/{n}", esc(key));
+            let counts = |list: &str| -> Vec<String> {
+                let n = hunter.pointer(list).and_then(Value::as_array).map_or(0, Vec::len);
+                (0..n).map(|i| format!("{at}{list}/{i}/Num")).collect()
+            };
+            held.push((vec![format!("{at}/_BasicData/Money"), format!("{at}/_BasicData/Point")], 0, 99_999_999));
+            held.push((counts("/_Item/_BoxItem"), 1, 9999));
+            held.push((counts("/_Equip/_AccessoryBox"), 1, 99));
+        }
+    }
+    for (pointers, lo, hi) in held {
+        doc.limit(&pointers, lo, hi);
+    }
+}
+
+/// Holds the numbers of a Monster Hunter Rise hunter to what the game keeps: money and points up
+/// to 99,999,999, ranks, 9,999 of an item and 99 of a decoration.
+fn limit_mhrise(doc: &mut TreeDoc) {
+    let mut held: Vec<(Vec<String>, i64, i64)> = vec![];
+    for (key, v) in doc.view.as_object().into_iter().flatten() {
+        let at = format!("/{}", esc(key));
+        let counts = |list: &str, num: &str| -> Vec<String> {
+            let n = v.pointer(list).and_then(Value::as_array).map_or(0, Vec::len);
+            (0..n).map(|i| format!("{at}{list}/{i}{num}")).collect()
+        };
+        if v.pointer("/_Data1/_HandMoney/_Value").is_some() && v.pointer("/_Data1/_ItemBox/_InventoryList").is_some() {
+            held.push((vec![format!("{at}/_Data1/_HandMoney/_Value"), format!("{at}/_Data1/_VillagePointData/_Point")], 0, 99_999_999));
+            held.push((counts("/_Data1/_ItemBox/_InventoryList", "/_ItemCount/_Num"), 1, 9999));
+            held.push((counts("/_Data1/_PlDecoBoxInventoryDataList", "/_Num"), 1, 99));
+        } else if v.get("_HunterRank").is_some() && v.get("_HunterRankPoint").is_some() {
+            held.push((vec![format!("{at}/_HunterRank")], 1, 999));
+            held.push((vec![format!("{at}/_MasterRank")], 0, 999));
+            held.push((vec![format!("{at}/_MysteryResearchLevel")], 0, 300));
+        }
+    }
+    for (pointers, lo, hi) in held {
+        doc.limit(&pointers, lo, hi);
+    }
 }
 
 #[cfg(test)]

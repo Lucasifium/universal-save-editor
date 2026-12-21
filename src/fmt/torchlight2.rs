@@ -134,14 +134,14 @@ fn header(r: &mut Rd) -> R<(String, i32, usize, u8, i32)> {
     let ng = r.i32()?;
     r.take(5)?;
     let n = r.count(10_000)?;
-    r.take(n * 12)?;
+    r.take(n.saturating_mul(12))?;
     for _ in 0..3 {
         let n = r.count(10_000)?;
-        r.take(n * 10)?;
+        r.take(n.saturating_mul(10))?;
     }
     let hero = r.pos;
     let len = r.count(i32::MAX)?;
-    if hero + len > r.d.len() {
+    if hero.saturating_add(len) > r.d.len() {
         return Err("hero block runs past the end".into());
     }
     r.take(11)?;

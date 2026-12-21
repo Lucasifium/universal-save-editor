@@ -79,7 +79,7 @@ fn node(r: &mut R, depth: usize, out: &mut Vec<(u32, usize, usize)>) -> Option<(
         let name = r.u32()?;
         let (size, is_ref) = r.count()?;
         if !is_ref {
-            if r.p + size > r.d.len() {
+            if r.p.saturating_add(size) > r.d.len() {
                 return None;
             }
             if hash == PLAYER_PROGRESSION {
