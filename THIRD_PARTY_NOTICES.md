@@ -28,6 +28,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [LimebrellaSharp (Resident Evil 4 "Lime" save layer, ported)](https://github.com/mi5hmash/LimebrellaSharp) | Michał Gębicki | MIT |
 | [AutostrongSharp ("Autostrong" save layer; the Devil May Cry 5 key from its game profile, ported; public Devil May Cry 5 sample save from savegame.pro used for checks only, not included)](https://github.com/mi5hmash/AutostrongSharp) | Michał Gębicki | MIT |
 | [oni-save-parser (Oxygen Not Included save layout)](https://github.com/RoboPhred/oni-save-parser) | RoboPhred | MIT |
+| [liblcf (RPG Maker 2000 and 2003 save and database chunk numbers)](https://github.com/EasyRPG/liblcf) | liblcf authors | MIT |
 | [Gibbed.MassEffect2 / Gibbed.MassEffect3 (Mass Effect save layout)](https://github.com/gibbed/Gibbed.MassEffect3) | Rick (gibbed) | Zlib |
 | [rgg_save_tool_py (Yakuza / Like a Dragon keys and checksums)](https://github.com/plyrthn/rgg_save_tool_py) | James and contributors | MIT |
 | [W3SavegameEditor (The Witcher 3 save layout)](https://github.com/Atvaark/W3SavegameEditor) | Atvaark | MIT |
@@ -321,6 +322,7 @@ Copyright notices of the projects above whose code or tables were used:
 - AutostrongSharp ("Autostrong" save layer and the Devil May Cry 5 key, ported): Copyright (c) 2026 Michał Gębicki. Licensed under MIT.
 - ree-save-editor (RE Engine "Autostrong" keys and layout, ported): kvasszn. Licensed under GPL-3.0.
 - oni-save-parser (Oxygen Not Included save layout): Copyright (c) 2018 RoboPhred. Licensed under MIT.
+- liblcf (RPG Maker 2000 and 2003 save and database chunk numbers): Copyright (c) 2014-2025 liblcf authors. Licensed under MIT.
 - Gibbed.MassEffect2 / Gibbed.MassEffect3 (Mass Effect save layout): Copyright (c) 2012, 2021 Rick (rick 'at' gibbed 'dot' us). Licensed under Zlib.
 - rgg_save_tool_py (Yakuza / Like a Dragon keys and checksums): Copyright (c) 2023 James. Licensed under MIT.
 - civ6-save-parser (Civilization VI save layout, ported): Copyright (c) 2017 Mike Rosack and playyourdamnturn.com. Licensed under MIT.

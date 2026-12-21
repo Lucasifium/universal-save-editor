@@ -144,6 +144,7 @@ mod mgsv;
 mod mhrise;
 mod mhwilds;
 mod ffpr;
+pub mod rpgmaker;
 mod woh;
 
 use crate::i18n::{tr, tr_any, trf};
@@ -431,7 +432,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         _ if has("/playerData/geo") => Game::HollowKnight,
         _ if has("/current_health") && has("/relics") && has("/cards") => Game::SlayTheSpire,
         _ if has("/party/_stressEnergyCount") && simple::detect(kind, root).is_some() => return simple::detect(kind, root).map(Game::Simple),
-        _ if has("/actors/_data/@a") && has("/party/_actors/@a") => Game::RpgMaker,
+        _ if crate::rpgmaker::locate(root).is_some_and(|l| l.engine == crate::rpgmaker::Engine::MvMz) => Game::RpgMaker,
         "RE Engine save" if dashboards::ree_slots(root).is_some() => Game::Onimusha,
         "RE Engine save" if screens2::is_re_slot(root) => Game::ReSlot,
         ".NET BinaryFormatter stream" if screens2::is_green_hell(root) => Game::GreenHell,
@@ -530,7 +531,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         "Stellaris save" | "Hearts of Iron IV save" | "Europa Universalis IV save" | "Europa Universalis III save" | "Crusader Kings II save" | "Crusader Kings III save" | "Europa Universalis V save" | "Victoria 3 save" | "Imperator: Rome save" | "Paradox save" => Game::Paradox,
         k if k.ends_with(" save (binary)") && crate::fmt::pdxbin::is_kind(k) => Game::Paradox,
         "JSON" if crate::fmt::last_epoch::is_character(root) => Game::LastEpoch,
-        _ => return simple::detect(kind, root).map(Game::Simple),
+        _ => return simple::detect(kind, root).map(Game::Simple).or_else(|| crate::rpgmaker::locate(root).map(|_| Game::RpgMaker)),
     })
 }
 
@@ -876,7 +877,7 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::BalatroMeta => dashboards::balatro_meta(ui, cx),
         Game::HollowKnight => dashboards::hollow_knight(ui, cx),
         Game::SlayTheSpire => dashboards::slay_the_spire(ui, cx),
-        Game::RpgMaker => dashboards::rpg_maker(ui, cx),
+        Game::RpgMaker => rpgmaker::show(ui, cx),
         Game::Onimusha => dashboards::onimusha(ui, cx),
         Game::RimWorld => dashboards::rimworld(ui, cx),
         Game::Subnautica => dashboards::subnautica(ui, cx),
