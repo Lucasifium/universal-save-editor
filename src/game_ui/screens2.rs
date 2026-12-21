@@ -424,6 +424,7 @@ pub fn eu4(ui: &mut Ui, cx: &mut GameCtx) {
             });
         });
     }
+    super::paradox::eu4_realm(ui, cx, &c);
     panel(ui, "Country", |ui| {
         if cx.get(&c).is_none() {
             ui.weak(tr("The player's country isn't in this save."));

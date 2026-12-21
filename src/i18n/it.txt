@@ -749,6 +749,87 @@ Search the drives again
 
 # src/game_ui/paradox.rs
 
+Abilities run from 0 to 6.
+= Le abilità vanno da 0 a 6.
+
+Generals and admirals
+= Generali e ammiragli
+
+Maneuver
+= Manovra
+
+Siege
+= Assedio
+
+From 0 to 6. A skill that is 0 isn't in the save, so it is left blank.
+= Da 0 a 6. Un valore pari a 0 non è nel salvataggio, quindi resta vuoto.
+
+Technology levels run from 0 to 32.
+= I livelli tecnologici vanno da 0 a 32.
+
+Estate loyalty
+= Lealtà dei ceti
+
+In percent, from 0 to 100.
+= In percentuale, da 0 a 100.
+
+Crusader Kings III
+= Crusader Kings III
+
+Europa Universalis V save
+= Salvataggio di Europa Universalis V
+
+Europa Universalis V
+= Europa Universalis V
+
+Victoria 3 save
+= Salvataggio di Victoria 3
+
+Victoria 3
+= Victoria 3
+
+Imperator: Rome save
+= Salvataggio di Imperator: Rome
+
+Imperator: Rome
+= Imperator: Rome
+
+Field marshal
+= Feldmaresciallo
+
+Corps commander
+= Comandante di corpo
+
+Admiral
+= Ammiraglio
+
+Commanders
+= Comandanti
+
+Nuclear bombs
+= Bombe nucleari
+
+Convoys
+= Convogli
+
+Party popularity
+= Popolarità dei partiti
+
+Planning or maneuvering
+= Pianificazione o manovra
+
+Logistics or coordination
+= Logistica o coordinazione
+
+Fuel storage holds {0}.
+= Il deposito di carburante contiene fino a {0}.
+
+In percent. Together they should make 100; now they make {0}.
+= In percentuale. Insieme dovrebbero fare 100; ora fanno {0}.
+
+The four skills are saved on their own, so raising the level doesn't raise them. Traits are shown, not edited.
+= Le quattro abilità sono salvate a parte, quindi alzare il livello non le alza. I tratti sono solo mostrati.
+
 These are the character's own points. Traits, perks, artifacts and the spouse add to them in the game.
 = Sono i punti propri del personaggio. Nel gioco si aggiungono quelli di tratti, vantaggi, artefatti e coniuge.
 

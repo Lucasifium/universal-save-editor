@@ -1,5 +1,5 @@
 //! The newer Paradox games: Crusader Kings III (the ruler you play, their family and their
-//! dynasty), Europa Universalis V, Victoria 3 and Imperator: Rome (the country you play).
+//! dynasty), Europa Universalis V, Victoria 3 and Imperator: Rome (the country you play). Hearts of Iron IV is here too.
 //! `fmt::pdx_player` picks out these parts when the save is opened, so the screens read them
 //! the same way from text and ironman saves.
 
@@ -7,7 +7,7 @@ use super::screens2::value_rows;
 use super::{hero, note_edited, pages, panel, row_columns, tabs, words, GameCtx};
 use crate::fmt::ck3_traits::{self, Group};
 use crate::i18n::{tr, tr_any, trf};
-use crate::widgets;
+use crate::widgets::{self, ListBox};
 use eframe::egui::{self, Color32, RichText, Ui};
 use serde_json::Value;
 
@@ -15,7 +15,8 @@ const ACCENT: Color32 = Color32::from_rgb(150, 50, 60);
 
 /// The character the player is.
 fn player(cx: &GameCtx) -> Option<i64> {
-    cx.int("/currently_played_characters/0").or_else(|| cx.int("/played_character/character"))
+    // A save made while only watching names no one here.
+    cx.int("/currently_played_characters/0").filter(|c| *c != u32::MAX as i64).or_else(|| cx.int("/played_character/character"))
 }
 
 /// Gold is a plain number in early versions and a small block later.
@@ -26,6 +27,21 @@ fn gold(cx: &GameCtx, ch: &str) -> String {
     } else {
         p
     }
+}
+
+/// A first name as the save spells it: an underscore marks a letter with an accent ("BjO_rn").
+fn first_name(raw: &str) -> String {
+    let mut out = String::new();
+    let mut it = raw.chars().peekable();
+    while let Some(c) = it.next() {
+        if it.peek() == Some(&'_') {
+            it.next();
+            out.extend(if out.is_empty() { vec![c] } else { c.to_lowercase().collect() });
+        } else {
+            out.push(c);
+        }
+    }
+    out
 }
 
 fn year(date: &str) -> Option<i64> {
@@ -49,7 +65,7 @@ pub fn ck3(ui: &mut Ui, cx: &mut GameCtx) {
     let id = player(cx);
     let me = format!("/living/{}", id.unwrap_or(-1));
     let date = cx.text("/date").or_else(|| cx.text("/meta_data/meta_date")).unwrap_or_default();
-    let name = cx.text("/meta_data/meta_player_name").or_else(|| cx.text(&format!("{me}/first_name"))).unwrap_or_else(|| "Crusader Kings III".into());
+    let name = cx.text("/meta_data/meta_player_name").or_else(|| cx.text(&format!("{me}/first_name")).map(|n| first_name(&n))).unwrap_or_else(|| "Crusader Kings III".into());
     let mut sub: Vec<String> = [Some(date.clone()), cx.text("/meta_data/meta_title_name")].into_iter().flatten().filter(|s| !s.is_empty()).collect();
     sub.push("Crusader Kings III".into()); // i18n-ok: the name of the game
     let dynasty = cx.int(&format!("{me}/dynasty_house")).and_then(|h| cx.int(&format!("/dynasties/dynasty_house/{h}/dynasty"))).map(|d| format!("/dynasties/dynasties/{d}")).unwrap_or_default();
@@ -120,7 +136,7 @@ fn family(cx: &GameCtx, me: &str) -> Vec<(i64, &'static str)> {
 }
 
 fn member_name(cx: &GameCtx, id: i64, rel: &str, date: &str) -> String {
-    let name = cx.text(&format!("/living/{id}/first_name")).filter(|n| !n.is_empty()).unwrap_or_else(|| trf("Character {0}", &[&id]));
+    let name = cx.text(&format!("/living/{id}/first_name")).filter(|n| !n.is_empty()).map(|n| first_name(&n)).unwrap_or_else(|| trf("Character {0}", &[&id]));
     let born = cx.text(&format!("/living/{id}/birth")).and_then(|b| year(&b));
     match (born, year(date)) {
         (Some(b), Some(now)) if (0..150).contains(&(now - b)) => format!("{name} ({}, {})", tr_any(rel), now - b),
@@ -244,11 +260,11 @@ fn traits(ui: &mut Ui, cx: &mut GameCtx, ch: &str) {
                 let before = of_set.iter().find(|(_, t)| was.iter().any(|h| h == t));
                 let changed = cur.map(|c| c.1) != before.map(|c| c.1);
                 let title = match of_set[0].1 {
-                    t if t.starts_with("education_martial_prowess") => "Combat training",
-                    t if t.starts_with("education") => "Education",
-                    t if t.starts_with("beauty") => "Looks",
-                    t if t.starts_with("intellect") => "Mind",
-                    _ => "Body",
+                    t if t.starts_with("education_martial_prowess") => tr("Combat training"),
+                    t if t.starts_with("education") => tr("Education"),
+                    t if t.starts_with("beauty") => tr("Looks"),
+                    t if t.starts_with("intellect") => tr("Mind"),
+                    _ => tr("Body"),
                 };
                 ui.horizontal(|ui| {
                     let c = if changed { crate::theme::fg(ui, crate::theme::MODIFIED) } else { ui.visuals().text_color() };
@@ -257,7 +273,7 @@ fn traits(ui: &mut Ui, cx: &mut GameCtx, ch: &str) {
                     }
                     ui.allocate_ui_with_layout(egui::vec2(150.0, 22.0), egui::Layout::left_to_right(egui::Align::Center), |ui| {
                         ui.set_width(150.0);
-                        ui.add(egui::Label::new(RichText::new(tr_any(title)).color(c)).truncate());
+                        ui.add(egui::Label::new(RichText::new(title).color(c)).truncate());
                     });
                     let shown = cur.map_or(tr("(none)").to_string(), |x| x.0.clone());
                     let width = 240.0f32.min(ui.available_width() - 8.0);
@@ -449,11 +465,7 @@ pub fn vic3(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("Innovation already put into each technology."));
         }
         if !known.is_empty() {
-            egui::CollapsingHeader::new(trf("Researched technologies: {0}", &[&known.len()])).id_salt("v3_known").show(ui, |ui| {
-                let mut known = known;
-                known.sort();
-                ui.label(known.join(", ")); // i18n-ok: technology ids from the save, made readable
-            });
+            known_list(ui, "v3_known", known);
         }
     });
 }
@@ -510,6 +522,244 @@ pub fn imperator(ui: &mut Ui, cx: &mut GameCtx) {
     }
 }
 
+/// Hearts of Iron IV: the generals of `tag`, as (name, role, path), from both layouts.
+fn commanders(cx: &GameCtx, tag: &str) -> Vec<(String, &'static str, String)> {
+    let roles = crate::fmt::pdx_player::LEADERS.into_iter().zip(["Field marshal", "Corps commander", "Admiral"]);
+    let mut out = vec![];
+    for (key, role) in roles {
+        if let Some(Value::Object(m)) = cx.get(&format!("/countries/{tag}")) {
+            for (k, v) in m.iter().filter(|(k, v)| k.split(" (").next() == Some(key) && v.get("skill").is_some()) {
+                out.push((person(v), role, format!("/countries/{tag}/{k}")));
+            }
+        }
+        let Some(Value::Object(groups)) = cx.get("/character_manager") else { continue };
+        for (g, list) in groups {
+            for (k, c) in list.as_object().into_iter().flatten() {
+                if let (Some(tag2), Some(l)) = (c.get("country").and_then(Value::as_str), c.get(key).filter(|l| l.get("skill").is_some())) {
+                    if tag2 == tag {
+                        let name = person(l);
+                        out.push((if name.is_empty() { person(c) } else { name }, role, format!("/character_manager/{g}/{k}/{key}")));
+                    }
+                }
+            }
+        }
+    }
+    out
+}
+
+/// A commander's name. Historical ones are saved by a key ("GER_erich_von_manstein").
+fn person(v: &Value) -> String {
+    let name = v.get("name").and_then(Value::as_str).unwrap_or_default();
+    let tagged = name.len() > 4 && name.is_ascii() && name.as_bytes()[3] == b'_' && name[..3].bytes().all(|b| b.is_ascii_uppercase() || b.is_ascii_digit());
+    if !tagged {
+        return name.into();
+    }
+    let small = ["von", "van", "de", "der", "di", "da", "du", "la", "le", "al", "el", "of"];
+    let word = |w: &str| if small.contains(&w) { w.to_string() } else { w[..1].to_uppercase() + &w[1..] };
+    name[4..].split('_').filter(|w| !w.is_empty()).map(word).collect::<Vec<_>>().join(" ")
+}
+
+pub fn hoi4(ui: &mut Ui, cx: &mut GameCtx) {
+    let accent = Color32::from_rgb(110, 125, 80);
+    let tag = cx.text("/player").unwrap_or_default();
+    let c = format!("/countries/{tag}");
+    let mut sub = vec![cx.text("/date").unwrap_or_default()];
+    if let Some(i) = cx.text("/ideology") {
+        sub.push(words(&i));
+    }
+    if let Some(d) = cx.text("/difficulty") {
+        sub.push(trf("{0} difficulty", &[&d]));
+    }
+    if cx.text("/ironman").is_some_and(|s| !s.is_empty()) {
+        sub.push(tr("ironman").into());
+    }
+    hero(ui, accent, &tag, &sub.join("  \u{00B7}  "), |ui| {
+        cx.tile(ui, "Political power", &format!("{c}/politics/political_power"), accent);
+        cx.tile(ui, "Stability", &format!("{c}/stability"), accent);
+        cx.tile(ui, "War support", &format!("{c}/war_support"), accent);
+        cx.tile(ui, "Command power", &format!("{c}/command_power"), accent);
+        cx.tile(ui, "Fuel", &format!("{c}/fuel_status/fuel"), accent);
+    });
+    let mut people = commanders(cx, &tag);
+    people.sort_by_cached_key(|p| p.0.to_lowercase());
+    let mut names = vec!["Country".to_string()];
+    if !people.is_empty() {
+        names.push("Commanders".into());
+    }
+    if pages(ui, "hoi_tab", &names) == 1 {
+        return hoi4_commanders(ui, cx, &people);
+    }
+    panel(ui, "Country", |ui| {
+        let mut rows = known_rows(cx, &c, &[
+            ("Political power", "politics/political_power"),
+            ("Stability", "stability"),
+            ("War support", "war_support"),
+            ("Command power", "command_power"),
+            ("Army experience", "army_experience"),
+            ("Navy experience", "navy_experience"),
+            ("Air experience", "air_experience"),
+            ("Research slots", "research_slot"),
+            ("Capital state", "capital"),
+            ("Fuel", "fuel_status/fuel"),
+            ("Nuclear bombs", "nukes/amount"),
+        ]);
+        // Older saves keep a second count of free convoys beside this one.
+        if cx.get(&format!("{c}/convoys/available")).is_none() {
+            rows.extend(known_rows(cx, &c, &[("Convoys", "convoys/equipment/equipment/amount")]));
+        }
+        value_rows(ui, cx, "hoi_c", &rows);
+        ui.weak(tr("Stability and war support run from 0 to 1 (0.5 is 50%)."));
+        if let Some(max) = cx.num(&format!("{c}/fuel_status/max_fuel")) {
+            ui.weak(trf("Fuel storage holds {0}.", &[&super::fmt_num(max.round())]));
+        }
+    });
+    let parties: Vec<(String, String)> = match cx.get(&format!("{c}/politics/parties")) {
+        Some(Value::Object(m)) => m.iter().filter(|(_, p)| p.get("popularity").is_some()).map(|(k, _)| (words(k), format!("{c}/politics/parties/{k}/popularity"))).collect(),
+        _ => vec![],
+    };
+    if !parties.is_empty() {
+        panel(ui, "Party popularity", |ui| {
+            value_rows(ui, cx, "hoi_parties", &parties);
+            let total: f64 = parties.iter().filter_map(|(_, p)| cx.num(p)).sum();
+            ui.weak(trf("In percent. Together they should make 100; now they make {0}.", &[&super::fmt_num((total * 10.0).round() / 10.0)]));
+        });
+    }
+    let known: Vec<String> = match cx.get(&format!("{c}/technology/technologies")) {
+        Some(Value::Object(m)) => m.iter().filter(|(_, t)| t.get("level").and_then(Value::as_i64).is_some_and(|l| l > 0)).map(|(k, _)| words(k.trim_start_matches("tech_"))).collect(),
+        _ => vec![],
+    };
+    if !known.is_empty() {
+        panel(ui, "Research", |ui| known_list(ui, "hoi_known", known));
+    }
+}
+
+fn hoi4_commanders(ui: &mut Ui, cx: &mut GameCtx, people: &[(String, &'static str, String)]) {
+    panel(ui, "Commanders", |ui| {
+        egui::ScrollArea::vertical().show_list(ui, "hoi_people", 460.0, |ui| {
+            egui::Grid::new("hoi_people_g").num_columns(8).striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
+                for h in ["Name", "Rank", "Level", "Attack", "Defense", "Planning or maneuvering", "Logistics or coordination", "Traits"] {
+                    ui.strong(tr_any(h));
+                }
+                ui.end_row();
+                for (name, role, p) in people {
+                    ui.label(name); // i18n-ok: a name from the save
+                    ui.label(tr_any(role));
+                    let naval = *role == "Admiral";
+                    let keys = ["skill", "attack_skill", "defense_skill", if naval { "maneuvering_skill" } else { "planning_skill" }, if naval { "coordination_skill" } else { "logistics_skill" }];
+                    for k in keys {
+                        ui.horizontal(|ui| cx.compact(ui, &format!("{p}/{k}"), 50.0));
+                    }
+                    let traits = trait_list(cx.get(&format!("{p}/traits")));
+                    ui.add(egui::Label::new(traits).truncate()); // i18n-ok: trait ids from the save, made readable
+                    ui.end_row();
+                }
+            });
+        });
+        ui.weak(tr("The four skills are saved on their own, so raising the level doesn't raise them. Traits are shown, not edited."));
+    });
+}
+
+/// Trait ids of a list, or of a single value, made readable.
+fn trait_list(v: Option<&Value>) -> String {
+    let one = |v: &Value| v.as_str().map(|t| words(t.trim_start_matches("trait_")));
+    match v {
+        Some(Value::Array(a)) => a.iter().filter_map(one).collect::<Vec<_>>().join(", "),
+        Some(v) => one(v).unwrap_or_default(),
+        None => String::new(),
+    }
+}
+
+/// Names of what has been researched, folded away.
+fn known_list(ui: &mut Ui, id: &str, mut known: Vec<String>) {
+    known.sort();
+    egui::CollapsingHeader::new(trf("Researched technologies: {0}", &[&known.len()])).id_salt(id).show(ui, |ui| {
+        ui.label(known.join(", ")); // i18n-ok: technology ids from the save, made readable
+    });
+}
+
+/// Europa Universalis IV: the history entry of the ruler, heir, consort or leader that the
+/// country's `key` block names by number. The skills are kept there, not beside the number.
+fn eu4_person(cx: &GameCtx, c: &str, id: i64) -> Option<String> {
+    let mut at = None;
+    for (date, day) in cx.get(&format!("{c}/history"))?.as_object()? {
+        for (k, who) in day.as_object().into_iter().flatten() {
+            if who.pointer("/id/id").and_then(Value::as_i64) == Some(id) && who.get("name").is_some() {
+                at = Some(format!("{c}/history/{date}/{k}"));
+            }
+        }
+    }
+    at
+}
+
+/// The numbers under every `key`, `key (2)`, … block of the country.
+fn eu4_ids(cx: &GameCtx, c: &str, key: &str) -> Vec<i64> {
+    let Some(Value::Object(m)) = cx.get(c) else { return vec![] };
+    m.iter().filter(|(k, _)| k.split(" (").next() == Some(key)).filter_map(|(_, v)| v.get("id")?.as_i64()).collect()
+}
+
+pub fn eu4_realm(ui: &mut Ui, cx: &mut GameCtx, c: &str) {
+    let mut people: Vec<(&str, String)> = vec![];
+    for (label, key) in [("Ruler", "monarch"), ("Heir", "heir"), ("Consort", "queen")] {
+        people.extend(eu4_ids(cx, c, key).into_iter().filter_map(|id| eu4_person(cx, c, id)).map(|p| (label, p)));
+    }
+    if !people.is_empty() {
+        panel(ui, "Ruler and family", |ui| {
+            row_columns(ui, 300.0, people.len(), |ui, range, _| {
+                for (label, p) in &people[range] {
+                    let name = cx.text(&format!("{p}/name")).unwrap_or_default();
+                    ui.label(RichText::new(format!("{}: {name}", tr_any(label))).strong()); // i18n-ok: a translated label and a name from the save
+                    cx.open_attributes(ui, &[("Administrative", format!("{p}/ADM")), ("Diplomatic", format!("{p}/DIP")), ("Military", format!("{p}/MIL"))]);
+                    ui.add_space(6.0);
+                }
+            });
+            ui.weak(tr("Abilities run from 0 to 6."));
+        });
+    }
+    let leaders: Vec<(String, String)> = eu4_ids(cx, c, "leader").into_iter().filter_map(|id| eu4_person(cx, c, id)).map(|p| (cx.text(&format!("{p}/name")).unwrap_or_default(), p)).collect();
+    if !leaders.is_empty() {
+        panel(ui, "Generals and admirals", |ui| {
+            egui::ScrollArea::vertical().show_list(ui, "eu4_leaders", 300.0, |ui| {
+                egui::Grid::new("eu4_leaders_g").num_columns(5).striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
+                    for h in ["Name", "Fire", "Shock", "Maneuver", "Siege"] {
+                        ui.strong(tr_any(h));
+                    }
+                    ui.end_row();
+                    for (name, p) in &leaders {
+                        ui.label(name); // i18n-ok: a name from the save
+                        for k in ["fire", "shock", "manuever", "siege"] {
+                            ui.horizontal(|ui| cx.compact(ui, &format!("{p}/{k}"), 50.0));
+                        }
+                        ui.end_row();
+                    }
+                });
+            });
+            ui.weak(tr("From 0 to 6. A skill that is 0 isn't in the save, so it is left blank."));
+        });
+    }
+    let tech = known_rows(cx, &format!("{c}/technology"), &[("Administrative", "adm_tech"), ("Diplomatic", "dip_tech"), ("Military", "mil_tech")]);
+    if !tech.is_empty() {
+        panel(ui, "Technology", |ui| {
+            value_rows(ui, cx, "eu4_tech", &tech);
+            ui.weak(tr("Technology levels run from 0 to 32."));
+        });
+    }
+    let estates: Vec<(String, String)> = match cx.get(c) {
+        Some(Value::Object(m)) => m
+            .iter()
+            .filter(|(k, _)| k.split(" (").next() == Some("estate"))
+            .filter_map(|(k, e)| Some((words(e.get("type")?.as_str()?.trim_start_matches("estate_")), format!("{c}/{k}/loyalty"))))
+            .filter(|(_, p)| cx.get(p).is_some())
+            .collect(),
+        _ => vec![],
+    };
+    if !estates.is_empty() {
+        panel(ui, "Estate loyalty", |ui| {
+            value_rows(ui, cx, "eu4_estates", &estates);
+            ui.weak(tr("In percent, from 0 to 100."));
+        });
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -537,7 +787,10 @@ mod tests {
             let took = t.elapsed();
             let Content::Tree(doc) = &mut d.content else { panic!("{path:?}: not a tree") };
             let view = (*doc.view).clone();
-            let me = view.pointer("/currently_played_characters/0").or_else(|| view.pointer("/played_character/character")).unwrap().as_i64().unwrap();
+            let Some(me) = ["/currently_played_characters/0", "/played_character/character"].iter().filter_map(|p| view.pointer(p)?.as_i64()).find(|c| *c != u32::MAX as i64) else {
+                println!("{path:?}: nobody is played");
+                continue;
+            };
             let p = |s: &str| format!("/living/{me}/{s}");
             let get = |s: &str| view.pointer(&p(s)).cloned().unwrap_or_default();
             println!("{path:?} {} {took:?}: {me} {} skill {} gold {} traits {} locked {:?} family {}", doc.kind_name, get("first_name"), get("skill"), get("alive_data/gold"), get("trait_names"), view.get("traits_locked"), get("family_data"));
@@ -575,7 +828,8 @@ mod tests {
         }
     }
 
-    /// The same for Europa Universalis V, Victoria 3 and Imperator: Rome, from PDX_SAVES: each
+    /// The same for Europa Universalis V, Victoria 3 and Imperator: Rome (and the
+    /// older games' countries by tag), from PDX_SAVES: each
     /// number under the player's country that a screen shows is changed, one save at a time.
     #[test]
     #[ignore]
@@ -590,7 +844,9 @@ mod tests {
             let Content::Tree(doc) = &mut d.content else { panic!("{path:?}: not a tree") };
             let view = (*doc.view).clone();
             let int = |p: &str| view.pointer(p).and_then(Value::as_i64);
+            let tag = view.get("player").and_then(Value::as_str).unwrap_or_default();
             let (base, extra) = match (int("/played_country/country"), int("/previous_played/0/idtype")) {
+                _ if !tag.is_empty() => (format!("/countries/{tag}"), "/character_manager/"),
                 (Some(c), _) if view.get("country").is_some() => (format!("/country/country_database/{c}"), "/character/character_database/"),
                 (c, p) if view.get("countries").is_some() => (format!("/countries/database/{}", c.or(p).unwrap()), "/character_db/database/"),
                 (_, p) => (format!("/country_manager/database/{}", p.unwrap()), "/technology/database/"),
@@ -598,9 +854,10 @@ mod tests {
             println!("{path:?} {} {took:?}: {base}", doc.kind_name);
             let mut done = vec![];
             for p in doc.editable.iter().map(|(p, _)| p).collect::<Vec<_>>() {
-                let shown = p.starts_with(&format!("{base}/currency_data/")) || p.starts_with(&format!("{base}/government/societal_values/")) || p == format!("{base}/budget/money") || p == format!("{base}/infamy") || p.starts_with("/estate_manager/database/") && p.ends_with("/satisfaction") || p.starts_with(extra) && (p.contains("/attributes/") || p.ends_with("/progress"));
+                let shown = p.starts_with(&format!("{base}/currency_data/")) || p.starts_with(&format!("{base}/government/societal_values/")) || p == format!("{base}/budget/money") || p == format!("{base}/infamy") || p.starts_with("/estate_manager/database/") && p.ends_with("/satisfaction") || p.starts_with(extra) && (p.contains("/attributes/") || p.ends_with("/progress"))
+                    || !tag.is_empty() && (p.contains("_skill") || p.ends_with("/popularity") || p.contains("/fuel") || p.contains("/nukes/") || p.contains("/convoys/") || p.contains("/technology/") && !p.contains("technologies") || p.ends_with("/loyalty") || p.contains("/history/") && ["ADM", "DIP", "MIL", "fire", "shock", "manuever", "siege"].iter().any(|k| p.ends_with(k)));
                 let Some(old) = view.pointer(&p).and_then(Value::as_f64).filter(|_| shown) else { continue };
-                if done.len() < 60 && doc.set(&p, Value::from(old + 2.0)).is_ok() || doc.set(&p, Value::from(old as i64 + 2)).is_ok() {
+                if done.len() < 60 && doc.set(&p, Value::from(old + 2.0)).is_ok() || doc.set(&p, Value::from(old as i64 + 2)).is_ok() || doc.set(&p, Value::from(1)).is_ok() {
                     done.push((p, old));
                 }
             }
@@ -612,6 +869,15 @@ mod tests {
             let Content::Tree(back) = &back.content else { panic!("not a tree") };
             assert!(*back.view == *want, "{path:?}: something else changed");
         }
+    }
+
+    #[test]
+    fn commander_names_read_like_the_game() {
+        let name = |n: &str| person(&serde_json::json!({ "name": n }));
+        assert_eq!(name("GER_erich_von_manstein"), "Erich von Manstein");
+        assert_eq!(name("Philippe Pétain"), "Philippe Pétain");
+        assert_eq!(name("GER_"), "GER_");
+        assert_eq!(name(""), "");
     }
 
     #[test]

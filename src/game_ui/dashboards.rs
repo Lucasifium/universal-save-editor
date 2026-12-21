@@ -1512,35 +1512,7 @@ pub fn paradox(ui: &mut Ui, cx: &mut GameCtx, kind: &str) {
         return;
     }
     if kind.starts_with("Hearts of Iron") {
-        let tag = cx.text("/player").unwrap_or_default();
-        let c = format!("/countries/{tag}");
-        let mut sub = vec![date.clone()];
-        if let Some(i) = cx.text("/ideology") {
-            sub.push(words(&i));
-        }
-        if let Some(d) = cx.text("/difficulty") {
-            sub.push(trf("{0} difficulty", &[&d]));
-        }
-        if cx.text("/ironman").is_some_and(|s| !s.is_empty()) {
-            sub.push(tr("ironman").into());
-        }
-        hero(ui, accent, &tag, &sub.join("  \u{00B7}  "), |ui| {
-            cx.tile(ui, "Political power", &format!("{c}/politics/political_power"), accent);
-            cx.tile(ui, "Stability", &format!("{c}/stability"), accent);
-            cx.tile(ui, "War support", &format!("{c}/war_support"), accent);
-            cx.tile(ui, "Command power", &format!("{c}/command_power"), accent);
-        });
-        panel(ui, "Country", |ui| {
-            grid(ui, cx, "hoi_c", &[
-                ("Army experience", format!("{c}/army_experience")),
-                ("Navy experience", format!("{c}/navy_experience")),
-                ("Air experience", format!("{c}/air_experience")),
-                ("Research slots", format!("{c}/research_slot")),
-                ("Capital state", format!("{c}/capital")),
-            ]);
-            ui.weak(tr("Stability and war support run from 0 to 1 (0.5 is 50%)."));
-        });
-        return;
+        return super::paradox::hoi4(ui, cx);
     }
     if kind.starts_with("Europa Universalis IV") {
         return super::screens2::eu4(ui, cx);

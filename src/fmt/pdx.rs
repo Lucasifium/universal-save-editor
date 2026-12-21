@@ -934,10 +934,22 @@ const STELLARIS_FIELDS: &[&str] = &[
     "/last_created_system",
 ];
 
-/// Crusader Kings III skills stay between 0 and 100.
+/// Numbers the games never let past a cap: Crusader Kings III skills (100), Europa
+/// Universalis IV rulers' and leaders' abilities (6) and its technology (32).
 pub(super) fn limit_skills(doc: &mut TreeDoc) {
-    let skills: Vec<String> = doc.editable.iter().map(|(p, _)| p).filter(|p| p.starts_with("/living/") && p.contains("/skill/") && p.matches('/').count() == 4).collect();
-    doc.limit(&skills, 0, 100);
+    let (mut hundred, mut six, mut tech) = (vec![], vec![], vec![]);
+    for (p, _) in doc.editable.iter() {
+        let part: Vec<&str> = p.split('/').collect();
+        match part[1..] {
+            ["living", _, "skill", _] => hundred.push(p),
+            ["countries", _, "history", .., "ADM" | "DIP" | "MIL" | "fire" | "shock" | "manuever" | "siege"] => six.push(p),
+            ["countries", _, "technology", _] => tech.push(p),
+            _ => {}
+        }
+    }
+    doc.limit(&hundred, 0, 100);
+    doc.limit(&six, 0, 6);
+    doc.limit(&tech, 0, 32);
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -950,6 +962,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let nav = super::pdx_player::TextNav { d, from: skip };
     let found = if name == "Paradox save" && !stellaris { super::pdx_player::find(&nav) } else { Default::default() };
     focus.extend(found.focus.iter().cloned());
+    if name.starts_with("Hearts") {
+        let tag = focus.first().and_then(|p| p.strip_prefix("/countries/")).unwrap_or_default().to_string();
+        focus.extend(super::pdx_player::hoi4_leaders(&nav, &tag));
+    }
     let title = found.title;
     let mut b = Builder { d, toks: vec![], base: 0, lex_at: skip, keep: stellaris, pos: 0, utf8, leaves: vec![], editable: PtrMap::new(), focus, budget: SECTION_BUDGET, leaf_ptrs: vec![], fields, lane_blocks: HashMap::new(), star_classes: HashMap::new(), marks: HashMap::new(), odd: HashMap::new() };
     let mut view = b.block("", true);
@@ -982,7 +998,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         crate::i18n::tx("Big sections show their first few thousand values; your own country is shown in full. \
          The game may stop awarding achievements for an edited ironman campaign."),
     );
-    if kind == "Crusader Kings III save" {
+    if matches!(kind, "Crusader Kings III save" | "Europa Universalis IV save") {
         limit_skills(&mut doc);
     }
     if kind == "Stellaris save" {

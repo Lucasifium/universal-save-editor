@@ -749,6 +749,87 @@ Search the drives again
 
 # src/game_ui/paradox.rs
 
+Abilities run from 0 to 6.
+= 能力は0から6までです。
+
+Generals and admirals
+= 将軍と提督
+
+Maneuver
+= 機動
+
+Siege
+= 攻城
+
+From 0 to 6. A skill that is 0 isn't in the save, so it is left blank.
+= 0から6までです。0の値はセーブに含まれないため空欄になります。
+
+Technology levels run from 0 to 32.
+= 技術レベルは0から32までです。
+
+Estate loyalty
+= 階級の忠誠度
+
+In percent, from 0 to 100.
+= パーセント表示で0から100までです。
+
+Crusader Kings III
+= Crusader Kings III
+
+Europa Universalis V save
+= Europa Universalis V のセーブ
+
+Europa Universalis V
+= Europa Universalis V
+
+Victoria 3 save
+= Victoria 3 のセーブ
+
+Victoria 3
+= Victoria 3
+
+Imperator: Rome save
+= Imperator: Rome のセーブ
+
+Imperator: Rome
+= Imperator: Rome
+
+Field marshal
+= 元帥
+
+Corps commander
+= 軍団長
+
+Admiral
+= 提督
+
+Commanders
+= 指揮官
+
+Nuclear bombs
+= 核爆弾
+
+Convoys
+= 輸送船団
+
+Party popularity
+= 政党支持率
+
+Planning or maneuvering
+= 計画または機動
+
+Logistics or coordination
+= 兵站または連携
+
+Fuel storage holds {0}.
+= 燃料の貯蔵上限は{0}です。
+
+In percent. Together they should make 100; now they make {0}.
+= パーセント表示です。合計は100になるはずで、現在は{0}です。
+
+The four skills are saved on their own, so raising the level doesn't raise them. Traits are shown, not edited.
+= 4つのスキルは別々に保存されるため、レベルを上げてもスキルは上がりません。特性は表示のみです。
+
 These are the character's own points. Traits, perks, artifacts and the spouse add to them in the game.
 = キャラクター自身のポイントです。ゲーム内では特性、パーク、アーティファクト、配偶者の分が加わります。
 

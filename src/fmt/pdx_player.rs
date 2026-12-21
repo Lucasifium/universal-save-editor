@@ -270,13 +270,48 @@ pub fn find(nav: &dyn Nav) -> Found {
     out
 }
 
+/// Hearts of Iron IV: the generals, field marshals and admirals `tag` has recruited. From
+/// version 1.11 on they are kept apart from the country, with everyone else in the world.
+pub fn hoi4_leaders(nav: &dyn Nav, tag: &str) -> Vec<String> {
+    let mut out = vec![];
+    if tag.is_empty() {
+        return out;
+    }
+    nav.each(nav.root(), &mut |k, all| {
+        if k != "character_manager" || !all.block {
+            return true;
+        }
+        nav.each(all, &mut |group, list| {
+            let mut seen: HashMap<String, usize> = HashMap::new();
+            if !group.is_empty() && list.block {
+                nav.each(list, &mut |key, v| {
+                    // A repeated key reads "character (2)", "character (3)", … in the tree.
+                    let n = seen.entry(key.to_string()).or_insert(0);
+                    *n += 1;
+                    let owner = if v.block && !key.is_empty() { nav.child(v, "country") } else { None };
+                    if owner.is_some_and(|o| nav.text(o) == tag) && LEADERS.iter().any(|r| nav.child(v, r).is_some()) {
+                        out.push(if *n == 1 { format!("/character_manager/{group}/{key}") } else { format!("/character_manager/{group}/{key} ({n})") });
+                    }
+                    true
+                });
+            }
+            true
+        });
+        false
+    });
+    out
+}
+
+/// How Hearts of Iron IV files its commanders.
+pub const LEADERS: [&str; 3] = ["field_marshal", "corps_commander", "navy_leader"];
+
 fn ck3(nav: &dyn Nav, top: &HashMap<String, Val>) -> Found {
     let mut out = Found { title: Some(Title::Ck3), ..Found::default() };
     if let Some(l) = top.get("traits_lookup") {
         out.trait_names = nav.list(*l).into_iter().map(|v| nav.text(v)).collect();
         out.focus.push("/traits_lookup".into());
     }
-    let player = top.get("currently_played_characters").and_then(|v| nav.first(*v)).and_then(|v| nav.id(v)).or_else(|| top.get("played_character").and_then(|p| nav.child(*p, "character")).and_then(|v| nav.id(v)));
+    let player = top.get("currently_played_characters").and_then(|v| nav.first(*v)).and_then(|v| nav.id(v)).filter(|id| *id != u32::MAX).or_else(|| top.get("played_character").and_then(|p| nav.child(*p, "character")).and_then(|v| nav.id(v)));
     let (Some(player), Some(living)) = (player, top.get("living")) else { return out };
     let mut people: HashMap<u32, Val> = HashMap::new();
     nav.each(*living, &mut |k, v| {

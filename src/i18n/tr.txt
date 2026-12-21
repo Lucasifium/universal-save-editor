@@ -749,6 +749,87 @@ Search the drives again
 
 # src/game_ui/paradox.rs
 
+Abilities run from 0 to 6.
+= Yetenekler 0 ile 6 arasındadır.
+
+Generals and admirals
+= Generaller ve amiraller
+
+Maneuver
+= Manevra
+
+Siege
+= Kuşatma
+
+From 0 to 6. A skill that is 0 isn't in the save, so it is left blank.
+= 0 ile 6 arası. 0 olan değer kayıtta bulunmaz, bu yüzden boş kalır.
+
+Technology levels run from 0 to 32.
+= Teknoloji seviyeleri 0 ile 32 arasındadır.
+
+Estate loyalty
+= Zümre sadakati
+
+In percent, from 0 to 100.
+= Yüzde olarak, 0 ile 100 arası.
+
+Crusader Kings III
+= Crusader Kings III
+
+Europa Universalis V save
+= Europa Universalis V kaydı
+
+Europa Universalis V
+= Europa Universalis V
+
+Victoria 3 save
+= Victoria 3 kaydı
+
+Victoria 3
+= Victoria 3
+
+Imperator: Rome save
+= Imperator: Rome kaydı
+
+Imperator: Rome
+= Imperator: Rome
+
+Field marshal
+= Mareşal
+
+Corps commander
+= Kolordu komutanı
+
+Admiral
+= Amiral
+
+Commanders
+= Komutanlar
+
+Nuclear bombs
+= Nükleer bombalar
+
+Convoys
+= Konvoylar
+
+Party popularity
+= Parti popülerliği
+
+Planning or maneuvering
+= Planlama veya manevra
+
+Logistics or coordination
+= Lojistik veya koordinasyon
+
+Fuel storage holds {0}.
+= Yakıt deposu {0} alır.
+
+In percent. Together they should make 100; now they make {0}.
+= Yüzde olarak. Toplamı 100 olmalı, şu anda {0}.
+
+The four skills are saved on their own, so raising the level doesn't raise them. Traits are shown, not edited.
+= Dört beceri ayrı kaydedilir; seviyeyi yükseltmek onları yükseltmez. Özellikler yalnızca gösterilir.
+
 These are the character's own points. Traits, perks, artifacts and the spouse add to them in the game.
 = Bunlar karakterin kendi puanlarıdır. Oyunda özellikler, yetenekler, eserler ve eş bunlara eklenir.
 

@@ -749,6 +749,87 @@ Search the drives again
 
 # src/game_ui/paradox.rs
 
+Abilities run from 0 to 6.
+= Способности — от 0 до 6.
+
+Generals and admirals
+= Генералы и адмиралы
+
+Maneuver
+= Маневр
+
+Siege
+= Осада
+
+From 0 to 6. A skill that is 0 isn't in the save, so it is left blank.
+= От 0 до 6. Нулевого значения в сохранении нет, поэтому поле пустое.
+
+Technology levels run from 0 to 32.
+= Уровни технологий — от 0 до 32.
+
+Estate loyalty
+= Лояльность сословий
+
+In percent, from 0 to 100.
+= В процентах, от 0 до 100.
+
+Crusader Kings III
+= Crusader Kings III
+
+Europa Universalis V save
+= Сохранение Europa Universalis V
+
+Europa Universalis V
+= Europa Universalis V
+
+Victoria 3 save
+= Сохранение Victoria 3
+
+Victoria 3
+= Victoria 3
+
+Imperator: Rome save
+= Сохранение Imperator: Rome
+
+Imperator: Rome
+= Imperator: Rome
+
+Field marshal
+= Фельдмаршал
+
+Corps commander
+= Командир корпуса
+
+Admiral
+= Адмирал
+
+Commanders
+= Командующие
+
+Nuclear bombs
+= Ядерные бомбы
+
+Convoys
+= Конвои
+
+Party popularity
+= Популярность партий
+
+Planning or maneuvering
+= Планирование или маневрирование
+
+Logistics or coordination
+= Логистика или координация
+
+Fuel storage holds {0}.
+= Хранилище топлива вмещает {0}.
+
+In percent. Together they should make 100; now they make {0}.
+= В процентах. В сумме должно быть 100, сейчас {0}.
+
+The four skills are saved on their own, so raising the level doesn't raise them. Traits are shown, not edited.
+= Четыре навыка хранятся отдельно, поэтому повышение уровня их не увеличивает. Черты только показаны.
+
 These are the character's own points. Traits, perks, artifacts and the spouse add to them in the game.
 = Это собственные очки персонажа. В игре к ним прибавляются черты, навыки, артефакты и супруг.
 

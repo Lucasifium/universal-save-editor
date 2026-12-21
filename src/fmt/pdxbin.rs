@@ -100,6 +100,9 @@ pub fn is_kind(kind: &str) -> bool {
 
 /// The fields the game screens show, by id. Everything else needs a token file.
 const EU4_NAMES: &[(u16, &str)] = &[
+    (0x000b, "id"), (0x00e1, "type"), (0x2838, "history"), (0x2840, "monarch"), (0x2862, "technology"), (0x28aa, "DIP"), (0x28ab, "MIL"),
+    (0x28ac, "ADM"), (0x28b6, "siege"), (0x28b7, "fire"), (0x28b8, "shock"), (0x28b9, "manuever"), (0x28ba, "leader"),
+    (0x2d41, "heir"), (0x32d6, "estate"), (0x32db, "loyalty"), (0x343f, "queen"),
     (0x001b, "name"), (0x0179, "checksum"), (0x2719, "war_exhaustion"), (0x2839, "base_tax"), (0x283b, "primary_culture"),
     (0x283e, "religion"), (0x283f, "manpower"), (0x284d, "date"), (0x284e, "capital"), (0x2876, "treasury"),
     (0x2886, "stability"), (0x2888, "inflation"), (0x290f, "war_exhaustion"), (0x2951, "army_tradition"),
@@ -115,6 +118,13 @@ const EU4_NAMES: &[(u16, &str)] = &[
 ];
 
 const HOI4_NAMES: &[(u16, &str)] = &[
+    (0x01a1, "amount"), (0x02b6, "ratio"), (0x285f, "technology"), (0x286c, "level"), (0x289a, "country"), (0x28d5, "skill"),
+    (0x2a15, "female"), (0x2e5c, "research_points"), (0x2e5d, "technologies"), (0x2e9a, "experience"), (0x2ee3, "fuel"),
+    (0x2f4e, "equipment"), (0x2fe8, "available"), (0x2ff6, "traits"), (0x2ff7, "popularity"), (0x2ff8, "parties"),
+    (0x3062, "convoys"), (0x30b7, "navy_leader"), (0x34c7, "corps_commander"), (0x34cd, "nukes"), (0x34e2, "field_marshal"),
+    (0x38c9, "attack_skill"), (0x38ca, "defense_skill"), (0x38cb, "planning_skill"), (0x38cc, "logistics_skill"),
+    (0x3b10, "fuel_status"), (0x3b18, "max_fuel"), (0x3b2e, "maneuvering_skill"), (0x3b2f, "coordination_skill"),
+    (0x4c16, "character"), (0x4c26, "character_manager"),
     (0x001b, "name"), (0x00ee, "version"), (0x283c, "manpower"), (0x284a, "date"), (0x284b, "capital"),
     (0x2883, "stability"), (0x299f, "difficulty"), (0x2a35, "player"), (0x2d13, "ironman"), (0x2d49, "countries"),
     (0x2e3e, "ideology"), (0x2f71, "research_slot"), (0x2ffa, "politics"), (0x3008, "ruling_party"),
@@ -1215,6 +1225,10 @@ fn parse_full(d: &[u8], game: Game, lookup: &[String], side: &[u8]) -> Result<Tr
     let nav = BinNav { d, from: start, fl, names: &names, lookup };
     let found = if matches!(game, Game::Ck3 | Game::Eu5 | Game::Vic3 | Game::Imperator) { super::pdx_player::find(&nav) } else { Default::default() };
     focus.extend(found.focus.iter().cloned());
+    if game == Game::Hoi4 {
+        let tag = focus.first().and_then(|p| p.strip_prefix("/countries/")).unwrap_or_default().to_string();
+        focus.extend(super::pdx_player::hoi4_leaders(&nav, &tag));
+    }
     let mut b = Builder { d, pos: start, fl, names: &names, lookup, leaves: vec![], leaf_ptrs: vec![], editable: PtrMap::new(), focus, budget: SECTION_BUDGET, depth: 0, unnamed: 0, named: 0, bad: false };
     let mut view = b.block("", true);
     if b.bad || view.as_object().is_none_or(|m| m.len() < 2) {
@@ -1247,7 +1261,7 @@ fn parse_full(d: &[u8], game: Game, lookup: &[String], side: &[u8]) -> Result<Tr
     note.push_str("Big sections show their first few thousand values; your own country is shown in full.");
     let backend = BinBackend { data: Arc::new(d.to_vec()), leaves: b.leaves, utf8: fl.utf8, meta, traits: Arc::new(traits) };
     let mut doc = TreeDoc::new(view, b.editable, game.kind_name(), Box::new(backend)).with_note(note);
-    if game == Game::Ck3 {
+    if matches!(game, Game::Ck3 | Game::Eu4) {
         super::pdx::limit_skills(&mut doc);
     }
     Ok(doc)

@@ -749,6 +749,87 @@ Search the drives again
 
 # src/game_ui/paradox.rs
 
+Abilities run from 0 to 6.
+= 能力範圍為 0 到 6。
+
+Generals and admirals
+= 將軍與海軍上將
+
+Maneuver
+= 機動
+
+Siege
+= 圍城
+
+From 0 to 6. A skill that is 0 isn't in the save, so it is left blank.
+= 範圍為 0 到 6。值為 0 時不在存檔中，因此留空。
+
+Technology levels run from 0 to 32.
+= 科技等級範圍為 0 到 32。
+
+Estate loyalty
+= 階層忠誠度
+
+In percent, from 0 to 100.
+= 以百分比計，範圍為 0 到 100。
+
+Crusader Kings III
+= Crusader Kings III
+
+Europa Universalis V save
+= 歐陸風雲 V 存檔
+
+Europa Universalis V
+= Europa Universalis V
+
+Victoria 3 save
+= 維多利亞 3 存檔
+
+Victoria 3
+= Victoria 3
+
+Imperator: Rome save
+= 大將軍：羅馬 存檔
+
+Imperator: Rome
+= Imperator: Rome
+
+Field marshal
+= 陸軍元帥
+
+Corps commander
+= 軍長
+
+Admiral
+= 海軍上將
+
+Commanders
+= 指揮官
+
+Nuclear bombs
+= 核彈
+
+Convoys
+= 運輸船
+
+Party popularity
+= 黨派支持率
+
+Planning or maneuvering
+= 計畫或機動
+
+Logistics or coordination
+= 後勤或協同
+
+Fuel storage holds {0}.
+= 燃料儲存上限為 {0}。
+
+In percent. Together they should make 100; now they make {0}.
+= 以百分比計。總和應為 100，現在是 {0}。
+
+The four skills are saved on their own, so raising the level doesn't raise them. Traits are shown, not edited.
+= 四項技能單獨儲存，提升等級不會提升它們。特質僅供檢視。
+
 These are the character's own points. Traits, perks, artifacts and the spouse add to them in the game.
 = 這是角色自身的點數。遊戲中還會加上特質、天賦、寶物和配偶的加成。
 

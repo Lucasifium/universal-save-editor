@@ -749,6 +749,87 @@ Search the drives again
 
 # src/game_ui/paradox.rs
 
+Abilities run from 0 to 6.
+= 능력은 0에서 6까지입니다.
+
+Generals and admirals
+= 장군과 제독
+
+Maneuver
+= 기동
+
+Siege
+= 공성
+
+From 0 to 6. A skill that is 0 isn't in the save, so it is left blank.
+= 0에서 6까지입니다. 0인 값은 저장 파일에 없어 비어 있습니다.
+
+Technology levels run from 0 to 32.
+= 기술 레벨은 0에서 32까지입니다.
+
+Estate loyalty
+= 계층 충성도
+
+In percent, from 0 to 100.
+= 백분율이며 0에서 100까지입니다.
+
+Crusader Kings III
+= Crusader Kings III
+
+Europa Universalis V save
+= Europa Universalis V 세이브
+
+Europa Universalis V
+= Europa Universalis V
+
+Victoria 3 save
+= Victoria 3 세이브
+
+Victoria 3
+= Victoria 3
+
+Imperator: Rome save
+= Imperator: Rome 세이브
+
+Imperator: Rome
+= Imperator: Rome
+
+Field marshal
+= 원수
+
+Corps commander
+= 군단장
+
+Admiral
+= 제독
+
+Commanders
+= 지휘관
+
+Nuclear bombs
+= 핵폭탄
+
+Convoys
+= 수송선단
+
+Party popularity
+= 정당 지지율
+
+Planning or maneuvering
+= 계획 또는 기동
+
+Logistics or coordination
+= 병참 또는 협동
+
+Fuel storage holds {0}.
+= 연료 저장 한도는 {0}입니다.
+
+In percent. Together they should make 100; now they make {0}.
+= 백분율입니다. 합계는 100이어야 하며 지금은 {0}입니다.
+
+The four skills are saved on their own, so raising the level doesn't raise them. Traits are shown, not edited.
+= 네 가지 능력은 따로 저장되므로 레벨을 올려도 오르지 않습니다. 특성은 표시만 됩니다.
+
 These are the character's own points. Traits, perks, artifacts and the spouse add to them in the game.
 = 캐릭터 자신의 점수입니다. 게임에서는 특성, 특전, 유물, 배우자의 점수가 더해집니다.
 
