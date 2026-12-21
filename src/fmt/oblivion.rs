@@ -20,6 +20,8 @@
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
+use std::collections::{HashMap, HashSet};
+use std::sync::Arc;
 
 pub const KIND: &str = "Oblivion save";
 /// The same `.ess` as Oblivion Remastered keeps it inside its `.sav` (format 0.127).
@@ -65,7 +67,7 @@ impl Cur<'_> {
         let b = self.d.get(self.i..self.i + n).ok_or("truncated save")?;
         self.i += n;
         let b = &b[..b.iter().position(|&c| c == 0).unwrap_or(b.len())];
-        Ok(b.iter().map(|&c| super::bethesda_cp1252(c)).collect())
+        Ok(super::bethesda_legacy_text(b))
     }
 }
 
@@ -76,12 +78,28 @@ struct Change {
     len: usize,
 }
 
-pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
+/// Where the parts of a save the editor uses are.
+struct Layout {
+    name: String,
+    level: u16,
+    level_at: usize,
+    place: String,
+    plugins: Vec<String>,
+    /// Items made in the game (potions, enchanted gear, spells): form id to the name they were given.
+    made: HashMap<u32, String>,
+    npc: Change,
+    player: Option<Change>,
+    /// Where the header keeps the file offset of the form id list.
+    ids_offset_at: usize,
+    /// The form id list: its count, then the ids.
+    ids_at: usize,
+    ids: Vec<u32>,
+}
+
+fn layout(d: &[u8]) -> Result<Layout, String> {
     if !looks(d) {
         return Err("not an Oblivion save".into());
     }
-    // 0.125 is the 2006 game; Oblivion Remastered writes 0.127.
-    let remastered = d.get(13).is_some_and(|&v| v >= 126);
     let mut c = Cur { d, i: 30 };
     let _header_version = c.u32()?;
     let header_size = c.u32()? as usize;
@@ -109,17 +127,17 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     c.skip(4)?;
     let created = c.u32()? as usize;
-    // Items made in the game (potions, enchanted gear, spells): form id to the name they were given.
-    let mut made = std::collections::HashMap::new();
+    let mut made = HashMap::new();
     for _ in 0..created {
         c.skip(4)?;
         let size = c.u32()? as usize;
         let form = d.get(c.i + 4..c.i + 8).map(|b| u32::from_le_bytes([b[0], b[1], b[2], b[3]])).ok_or("truncated save")?;
-        let body = d.get(c.i + 12..c.i + 12 + size).ok_or("truncated save")?;
+        let start = c.i + 12;
+        let body = start.checked_add(size).and_then(|end| d.get(start..end)).ok_or("truncated save")?;
         if let Some(name) = full_name(body) {
             made.insert(form, name);
         }
-        c.skip(12 + size)?;
+        c.i = start + size;
     }
     for _ in 0..4 {
         let n = c.u16()? as usize;
@@ -131,7 +149,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let n = h.u8()? as usize;
         h.skip(n)?;
     }
-    let _fid_table = h.u32()?;
+    let ids_offset_at = h.i;
+    h.u32()?;
     let records = h.u32()? as usize;
 
     let (mut npc, mut player) = (None, None);
@@ -150,22 +169,29 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     let npc = npc.ok_or("the save has no player record")?;
-    // Form ids: the item index of the gold.
     let tmp = c.u32()? as usize;
     c.skip(tmp)?;
+    let ids_at = c.i;
     let count = c.u32()? as usize;
-    let mut gold_index = None;
-    let mut ids = Vec::new();
-    for i in 0..count {
-        let id = c.u32()?;
-        if id == 0x0F && gold_index.is_none() {
-            gold_index = Some(i as u32);
-        }
-        ids.push(id);
-    }
+    let ids = (0..count).map(|_| c.u32()).collect::<Result<Vec<_>, _>>()?;
+    Ok(Layout { name, level, level_at, place, plugins: plugin_names, made, npc, player, ids_offset_at, ids_at, ids })
+}
 
-    // The NPC change record, in the order its flags are stored.
+/// The player's `NPC_` change record: where each part its flags give is.
+#[derive(Default)]
+struct Npc {
+    attrs: Option<usize>,
+    acbs: Option<usize>,
+    /// The spell list: a u16 count, then a form id index each.
+    spells: Option<usize>,
+    health: Option<usize>,
+    skills: Option<usize>,
+}
+
+fn npc_parts(d: &[u8], npc: &Change) -> Result<Npc, String> {
+    // In the order the flags are stored.
     let f = npc.flags;
+    let mut spells = None;
     let mut p = npc.at;
     if f & 1 != 0 {
         p += 4;
@@ -185,6 +211,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         p += 2 + 5 * n;
     }
     if f & 1 << 5 != 0 {
+        spells = Some(p);
         let n = d.get(p..p + 2).map(|b| u16::from_le_bytes([b[0], b[1]])).ok_or("truncated record")? as usize;
         p += 2 + 4 * n;
     }
@@ -214,14 +241,25 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if p != npc.at + npc.len {
         return Err("the player record has an unexpected layout".into());
     }
+    Ok(Npc { attrs, acbs, spells, health, skills })
+}
+
+pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
+    let l = layout(d)?;
+    // 0.125 is the 2006 game; Oblivion Remastered writes 0.127.
+    let remastered = d[13] >= 126;
+    let Npc { attrs, acbs, spells, health, skills } = npc_parts(d, &l.npc)?;
+    let Layout { name, level, level_at, place, plugins, made, player, ids, .. } = &l;
+    let (level, level_at) = (*level, *level_at);
+    let gold_index = ids.iter().position(|&id| id == 0x0F).map(|i| i as u32);
 
     let mut b = Builder::new(d);
     // Oblivion Remastered keeps text keys here; the real text is in the Unreal part of the save.
     if !name.is_empty() && !name.starts_with("UI_UserInputText_") {
-        b.info(&["Character", "Name"], name);
+        b.info(&["Character", "Name"], name.as_str());
     }
     if !place.is_empty() && !place.starts_with("LOC_") {
-        b.info(&["Character", "Location"], place);
+        b.info(&["Character", "Location"], place.as_str());
     }
     if let Some(a) = acbs {
         // The level is also in the file's header (the load screen).
@@ -230,12 +268,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.mirror(&["Character", "Level"], level_at);
         }
     }
-    let stacks = player.as_ref().and_then(|pl| inventory(d, pl));
+    let bag = player.as_ref().and_then(|pl| inventory(d, pl));
+    let stacks = bag.as_ref().map(|b| &b.stacks);
     // The gold stack, when the inventory reads to its end; else found by its pattern.
-    let gold_at = stacks.as_ref().and_then(|st| st.iter().find(|s| Some(s.item) == gold_index && s.count >= 0 && s.covered == 0).map(|s| s.at));
+    let gold_at = stacks.and_then(|st| st.iter().find(|s| Some(s.item) == gold_index && s.count >= 0 && s.covered == 0).map(|s| s.at));
     if let Some(at) = gold_at {
         b.ranged(&["Character", "Gold"], at, Kind::U32, 0, i32::MAX as i64);
-    } else if let (Some(g), Some(pl)) = (gold_index, &player) {
+    } else if let (Some(g), Some(pl)) = (gold_index, player) {
         if pl.flags & (1 << 27) != 0 {
             let data = &d[pl.at..pl.at + pl.len];
             let hit = (0..data.len().saturating_sub(11)).find(|&o| {
@@ -260,9 +299,18 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if let Some(h) = health {
         b.ranged(&["Character", "Base health"], h, Kind::U16, 1, 9999);
     }
-    if let Some(st) = &stacks {
-        let base_game = plugin_names.first().is_some_and(|p| p.eq_ignore_ascii_case("Oblivion.esm"));
-        add_items(&mut b, st, &ids, base_game, &made);
+    let base_game = plugins.first().is_some_and(|p| p.eq_ignore_ascii_case("Oblivion.esm"));
+    // Adding makes the save longer. The Unreal file around a Remastered save has to keep its
+    // size, so nothing is added there.
+    let add = base_game && !remastered && u32_at(d, l.ids_offset_at) == Some(l.ids_at as u32);
+    if let Some(st) = stacks {
+        add_items(&mut b, st, ids, base_game, made);
+        if add {
+            list_addable(&mut b, st, ids);
+        }
+    }
+    if let Some(at) = spells.filter(|_| base_game) {
+        list_spells(&mut b, &spell_forms(d, at, ids), made, add);
     }
     if b.is_empty() {
         return Err("nothing to edit in this save".into());
@@ -271,8 +319,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let note = crate::i18n::tx("Level, gold, attributes, skills, base health and carried items of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Back up the save first.");
         return Ok(b.finish(KIND_REMASTERED, Checksum::None).with_note(note));
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(
-        crate::i18n::tx("Level, gold, attributes, skills, base health and carried items of an Oblivion .ess save. Checked on public saves. Back up the save first."),
+    Ok(b.finish_with(KIND, Checksum::None, Some(add_chosen)).with_note(
+        crate::i18n::tx("Level, gold, attributes, skills, base health, carried items and spells of an Oblivion .ess save. Items and spells can be added."),
     ))
 }
 
@@ -284,7 +332,8 @@ fn full_name(body: &[u8]) -> Option<String> {
         let data = body.get(i + 6..i + 6 + n)?;
         if &body[i..i + 4] == b"FULL" {
             let t = &data[..data.iter().position(|&c| c == 0).unwrap_or(data.len())];
-            let name: String = t.iter().map(|&c| super::bethesda_cp1252(c)).collect();
+            // The game's own box for a name is far shorter than this.
+            let name = super::bethesda_legacy_text(&t[..t.len().min(128)]);
             return (!name.trim().is_empty()).then(|| name.trim().to_string());
         }
         i += 6 + n;
@@ -301,6 +350,21 @@ struct Stack {
     count: i32,
     at: usize,
     covered: i64,
+}
+
+/// The player's inventory: its entries, where their u16 count is and where they end.
+struct Bag {
+    stacks: Vec<Stack>,
+    count_at: usize,
+    end: usize,
+}
+
+fn u16_at(d: &[u8], i: usize) -> Option<u16> {
+    d.get(i..i + 2).map(|b| u16::from_le_bytes([b[0], b[1]]))
+}
+
+fn u32_at(d: &[u8], i: usize) -> Option<u32> {
+    d.get(i..i + 4).map(|b| u32::from_le_bytes([b[0], b[1], b[2], b[3]]))
 }
 
 /// Reads one properties list (a u16 count of flagged values). Returns how many items it
@@ -358,7 +422,7 @@ fn properties(d: &[u8], p: &mut usize, end: usize) -> Option<i64> {
 /// player), the form flags, then a u16 count of entries (item, count, then a u32 count of
 /// properties lists). The properties section that follows has to read too, the check that
 /// the layout was understood; otherwise `None`.
-fn inventory(d: &[u8], pl: &Change) -> Option<Vec<Stack>> {
+fn inventory(d: &[u8], pl: &Change) -> Option<Bag> {
     let (f, end) = (pl.flags, pl.at.checked_add(pl.len).filter(|&e| e <= d.len())?);
     if f & (1 << 27) == 0 {
         return None;
@@ -386,6 +450,7 @@ fn inventory(d: &[u8], pl: &Change) -> Option<Vec<Stack>> {
         p += 4;
     }
     let n = (p + 2 <= end).then(|| u16::from_le_bytes([d[p], d[p + 1]]))? as usize;
+    let count_at = p;
     p += 2;
     let mut out = Vec::with_capacity(n);
     for _ in 0..n {
@@ -398,13 +463,14 @@ fn inventory(d: &[u8], pl: &Change) -> Option<Vec<Stack>> {
         }
         out.push(Stack { item, count, at, covered });
     }
+    let items_end = p;
     properties(d, &mut p, end)?;
-    Some(out)
+    Some(Bag { stacks: out, count_at, end: items_end })
 }
 
 /// The base game's items, form id to (name, kind). Facts from the item tables on UESP.
-fn item_names() -> &'static std::collections::HashMap<u32, (&'static str, &'static str)> {
-    static T: std::sync::OnceLock<std::collections::HashMap<u32, (&'static str, &'static str)>> = std::sync::OnceLock::new();
+fn item_names() -> &'static HashMap<u32, (&'static str, &'static str)> {
+    static T: std::sync::OnceLock<HashMap<u32, (&'static str, &'static str)>> = std::sync::OnceLock::new();
     T.get_or_init(|| {
         include_str!("data/oblivion_items.tsv")
             .lines()
@@ -424,8 +490,9 @@ const START_KIT: [u32; 4] = [0x027318, 0x027319, 0x02731A, 0x0BE335];
 /// Lists the carried items under "Inventory", by section. Named items of the base game can
 /// be changed (not below the items with properties of their own); keys, quest items, items
 /// made in the game and items without a name are shown only.
-fn add_items(b: &mut Builder, stacks: &[Stack], ids: &[u32], base_game: bool, made: &std::collections::HashMap<u32, String>) {
-    let mut taken: std::collections::HashSet<(&str, String)> = std::collections::HashSet::new();
+fn add_items(b: &mut Builder, stacks: &[Stack], ids: &[u32], base_game: bool, made: &HashMap<u32, String>) {
+    let mut taken: HashSet<(&str, String)> = HashSet::new();
+    let mut copies: HashMap<(&str, String), usize> = HashMap::new();
     for s in stacks {
         if s.count < 1 {
             continue;
@@ -441,24 +508,16 @@ fn add_items(b: &mut Builder, stacks: &[Stack], ids: &[u32], base_game: bool, ma
         let known = (base_game && form >> 24 == 0).then(|| item_names().get(&form)).flatten();
         let (section, name, editable) = match (known, made_name) {
             (Some(&(name, kind)), _) => {
-                // The sections of the game's own inventory.
-                let section = match kind {
-                    "weapon" | "arrow" => "Weapons",
-                    "armor" | "clothing" => "Armor and clothing",
-                    "potion" | "ingredient" => "Potions and ingredients",
-                    "key" | "quest" => "Keys and quest items",
-                    _ => "Misc",
-                };
-                (section, name.to_string(), !matches!(kind, "key" | "quest"))
+                (section(kind), name.to_string(), !matches!(kind, "key" | "quest"))
             }
             (None, Some(n)) => ("Other", n.clone(), false),
             (None, None) => ("Other", format!("Item {form:08X}"), false),
         };
         let mut key = name.clone();
-        let mut k = 2;
         while !taken.insert((section, key.clone())) {
+            let k = copies.entry((section, name.clone())).or_insert(1);
+            *k += 1;
             key = format!("{name} ({k})");
-            k += 1;
         }
         if editable {
             b.ranged(&["Inventory", section, &key], s.at, Kind::U32, s.covered.max(1), i32::MAX as i64);
@@ -466,6 +525,141 @@ fn add_items(b: &mut Builder, stacks: &[Stack], ids: &[u32], base_game: bool, ma
             b.info(&["Inventory", section, &key], s.count);
         }
     }
+}
+
+/// The sections of the game's own inventory.
+fn section(kind: &str) -> &'static str {
+    match kind {
+        "weapon" | "arrow" => "Weapons",
+        "armor" | "clothing" => "Armor and clothing",
+        "potion" | "ingredient" => "Potions and ingredients",
+        "key" | "quest" => "Keys and quest items",
+        _ => "Misc",
+    }
+}
+
+/// The most of one item "Add items" puts in.
+const ADD_MAX: i64 = 9999;
+
+/// Lists the base game's items the character doesn't carry under "Add items", one per name.
+/// Left out: keys, quest items, diaries and journals (most belong to a quest), gold and the
+/// clothes a new character starts in.
+fn list_addable(b: &mut Builder, stacks: &[Stack], ids: &[u32]) {
+    let carried: HashSet<u32> = stacks.iter().filter_map(|s| ids.get(s.item as usize).copied()).collect();
+    let names = item_names();
+    let mut taken: HashSet<&str> = names.iter().filter(|(id, _)| carried.contains(id)).map(|(_, (name, _))| *name).collect();
+    let mut list: Vec<(u32, &str, &str)> = names.iter().map(|(&id, &(name, kind))| (id, name, kind)).collect();
+    list.sort_unstable();
+    for (id, name, kind) in list {
+        let left_out = matches!(kind, "key" | "quest") || matches!(id, 0x0F | 0x15..=0x17) || START_KIT.contains(&id) || (kind == "book" && (name.contains("Diary") || name.contains("Journal")));
+        if !left_out && taken.insert(name) {
+            b.count(&["Add items", section(kind), name], 0, 0, ADD_MAX, format!("I{id:X}"));
+        }
+    }
+}
+
+/// The base game's spells: form id, name, school and whether a merchant sells it. Facts from
+/// the spell tables on UESP.
+fn spells() -> impl Iterator<Item = (u32, &'static str, &'static str, bool)> {
+    include_str!("data/oblivion_spells.tsv").lines().filter_map(|l| {
+        let mut c = l.split('\t');
+        Some((u32::from_str_radix(c.next()?, 16).ok()?, c.next()?, c.next()?, c.next() == Some("a")))
+    })
+}
+
+/// The form ids of the spell list at `at`.
+fn spell_forms(d: &[u8], at: usize, ids: &[u32]) -> Vec<u32> {
+    let n = u16_at(d, at).unwrap_or(0) as usize;
+    (0..n).filter_map(|i| u32_at(d, at + 2 + 4 * i)).map(|i| ids.get(i as usize).copied().unwrap_or(i)).collect()
+}
+
+/// Lists the known spells and, with `add`, the ones a merchant sells, by school. Powers,
+/// abilities and diseases are kept in the same list; they aren't shown.
+fn list_spells(b: &mut Builder, known: &[u32], made: &HashMap<u32, String>, add: bool) {
+    let known: HashSet<u32> = known.iter().copied().collect();
+    let mut shown: HashSet<(&str, &str)> = HashSet::new();
+    // The known ones first: where two spells share a name, the one the character has is shown.
+    for pass in [true, false] {
+        for (id, name, school, sold) in spells() {
+            let knows = known.contains(&id);
+            if knows != pass || !(knows || (sold && add)) || !shown.insert((school, name)) {
+                continue;
+            }
+            if knows {
+                b.info(&["Spells", school, name], true);
+            } else {
+                b.choose(&["Spells", school, name], format!("S{id:X}"));
+            }
+        }
+    }
+    let mut own: Vec<&String> = known.iter().filter_map(|id| made.get(id)).collect();
+    own.sort_unstable();
+    for name in own {
+        b.info(&["Spells", "Other", name], true);
+    }
+}
+
+/// Puts the chosen items ("I" and the form id, the count) and spells ("S" and the form id) at
+/// the end of the player's lists of each. Both lists hold places in the save's form id list,
+/// which gets the ids it lacks.
+fn add_chosen(out: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
+    let l = layout(out)?;
+    if u32_at(out, l.ids_offset_at) != Some(l.ids_at as u32) {
+        return Err("the form id list isn't where the save says".into());
+    }
+    let (mut items, mut spells, mut new_ids) = (vec![], vec![], vec![]);
+    for (tag, v) in chosen {
+        let id = tag.get(1..).and_then(|t| u32::from_str_radix(t, 16).ok()).ok_or("not a form id")?;
+        let count = if tag.starts_with('I') { v.parse::<i32>().map_err(|_| "expected a whole number")? } else { i32::from(v == "true") };
+        if count <= 0 {
+            continue;
+        }
+        let at = l.ids.iter().chain(&new_ids).position(|&i| i == id).unwrap_or_else(|| {
+            new_ids.push(id);
+            l.ids.len() + new_ids.len() - 1
+        }) as u32;
+        if tag.starts_with('I') {
+            items.push([at, count as u32, 0]);
+        } else {
+            spells.push(at);
+        }
+    }
+    // (where, the bytes) of each insertion; the counts and sizes are written first, in place.
+    let mut parts: Vec<(usize, Vec<u8>)> = vec![];
+    let mut grow = |out: &mut Vec<u8>, record: &Change, count_at: usize, n: usize, end: usize, bytes: Vec<u8>| -> Result<(), String> {
+        let full = "the character has too many items or spells for the save to hold more";
+        let count = u16_at(out, count_at).and_then(|c| c.checked_add(n.try_into().ok()?)).ok_or(full)?;
+        let size = u16::try_from(record.len + bytes.len()).map_err(|_| full)?;
+        out[count_at..count_at + 2].copy_from_slice(&count.to_le_bytes());
+        out[record.at - 2..record.at].copy_from_slice(&size.to_le_bytes());
+        parts.push((end, bytes));
+        Ok(())
+    };
+    if !items.is_empty() {
+        let pl = l.player.as_ref().ok_or("the save has no player record")?;
+        let bag = inventory(out, pl).ok_or("the inventory no longer reads")?;
+        let bytes = items.iter().flatten().flat_map(|v| v.to_le_bytes()).collect();
+        grow(out, pl, bag.count_at, items.len(), bag.end, bytes)?;
+    }
+    if !spells.is_empty() {
+        let at = npc_parts(out, &l.npc)?.spells.ok_or("the save has no spell list")?;
+        let end = at + 2 + 4 * u16_at(out, at).ok_or("truncated record")? as usize;
+        grow(out, &l.npc, at, spells.len(), end, spells.iter().flat_map(|v| v.to_le_bytes()).collect())?;
+    }
+    let moved: usize = parts.iter().map(|p| p.1.len()).sum();
+    let ids_at = u32::try_from(l.ids_at + moved).map_err(|_| "the save is too big")?;
+    out[l.ids_offset_at..l.ids_offset_at + 4].copy_from_slice(&ids_at.to_le_bytes());
+    if !new_ids.is_empty() {
+        let count = (l.ids.len() + new_ids.len()) as u32;
+        out[l.ids_at..l.ids_at + 4].copy_from_slice(&count.to_le_bytes());
+        parts.push((l.ids_at + 4 + 4 * l.ids.len(), new_ids.iter().flat_map(|v| v.to_le_bytes()).collect()));
+    }
+    // From the end of the file, so the earlier places stay where they were found.
+    parts.sort_by_key(|p| std::cmp::Reverse(p.0));
+    for (at, bytes) in parts {
+        out.splice(at..at, bytes);
+    }
+    Ok(())
 }
 
 #[cfg(test)]
@@ -610,6 +804,57 @@ pub(crate) mod tests {
     }
 
     #[test]
+    fn items_and_spells_are_added() {
+        let ids = [0, 0x0F, 0x03365C, 0x0A97DF];
+        let pl = player_with(&[(1, 250, &[]), (2, 4, &[])]);
+        let mut d = with_player(12, pl, (1 << 27) | 4, &ids);
+        // Give the player's base record a spell list that knows Flare, and the header the
+        // place of the form id list.
+        let npc = d.windows(9).position(|w| w[..5] == [7, 0, 0, 0, 35]).unwrap();
+        let flags = u32_at(&d, npc + 5).unwrap() | 1 << 5;
+        d[npc + 5..npc + 9].copy_from_slice(&flags.to_le_bytes());
+        let size = u16_at(&d, npc + 10).unwrap() + 6;
+        d[npc + 10..npc + 12].copy_from_slice(&size.to_le_bytes());
+        d.splice(npc + 12 + 24..npc + 12 + 24, [1, 0, 3, 0, 0, 0]);
+        let l = layout(&d).unwrap();
+        d[l.ids_offset_at..l.ids_offset_at + 4].copy_from_slice(&(l.ids_at as u32).to_le_bytes());
+
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        assert_eq!(doc.view.pointer("/Spells/Destruction/Flare"), Some(&serde_json::json!(true)));
+        assert!(doc.view.pointer("/Add items/Potions and ingredients/Alkanet Flower").is_none(), "it is carried");
+        doc.set("/Add items/Weapons/Iron Arrow", serde_json::json!(50)).unwrap();
+        doc.set("/Add items/Misc/Lockpick", serde_json::json!(9)).unwrap();
+        doc.set("/Inventory/Potions and ingredients/Alkanet Flower", serde_json::json!(7)).unwrap();
+        doc.set("/Spells/Alteration/Protect", serde_json::json!(true)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        let l2 = layout(&out).unwrap();
+        assert_eq!(out.len(), d.len() + 2 * 12 + 4 + 3 * 4);
+        assert_eq!(l2.ids.len(), ids.len() + 3);
+        assert_eq!(u32_at(&out, l2.ids_offset_at), Some(l2.ids_at as u32));
+        let back = parse(&out).unwrap();
+        for (p, v) in [("Weapons/Iron Arrow", 50), ("Misc/Lockpick", 9), ("Potions and ingredients/Alkanet Flower", 7)] {
+            assert_eq!(back.view.pointer(&format!("/Inventory/{p}")), Some(&serde_json::json!(v)), "{p}");
+        }
+        assert_eq!(back.view.pointer("/Spells/Alteration/Protect"), Some(&serde_json::json!(true)));
+        assert_eq!(back.view.pointer("/Character/Base health"), Some(&serde_json::json!(370)));
+    }
+
+    #[test]
+    fn a_full_record_takes_no_more_items() {
+        let many: Vec<(u32, i32, &[&[u8]])> = (0..5300).map(|_| (2, 1, &[] as &[&[u8]])).collect();
+        let mut d = with_player(12, player_with(&many), (1 << 27) | 4, &[0, 0x0F, 0x03365C]);
+        let l = layout(&d).unwrap();
+        d[l.ids_offset_at..l.ids_offset_at + 4].copy_from_slice(&(l.ids_at as u32).to_le_bytes());
+        let mut doc = parse(&d).unwrap();
+        let adds: Vec<String> = doc.editable.keys().filter(|k| k.starts_with("/Add items/")).take(200).cloned().collect();
+        for k in &adds {
+            doc.set(k, serde_json::json!(1)).unwrap();
+        }
+        assert!(doc.to_bytes().is_err(), "the record's size is a u16");
+    }
+
+    #[test]
     fn leaves_out_an_inventory_it_cannot_read_to_the_end() {
         // An unknown property flag (0x99): no item list, the rest of the save still opens.
         let ids = [0, 0x0F, 0x03365C];
@@ -673,12 +918,27 @@ pub(crate) mod tests {
             println!("{section}: {}", items.as_object().unwrap().len());
         }
         let mut doc = parse(&d).unwrap();
-        let ing = doc.view["Inventory"]["Potions and ingredients"].as_object().unwrap();
-        let name = ing.keys().next().unwrap().clone();
-        let ptr = format!("/Inventory/Potions and ingredients/{}", crate::tree::esc(&name));
+        let ptr = doc.editable.keys().filter(|k| k.starts_with("/Inventory/")).min().unwrap().clone();
         doc.set(&ptr, serde_json::json!(55)).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.iter().zip(&d).filter(|(a, b)| a != b).count(), 1, "only the count changes");
         assert_eq!(parse(&out).unwrap().view.pointer(&ptr), Some(&serde_json::json!(55)));
+        // Every ninth item and spell on offer is added and reads back; nothing else changes.
+        let mut doc = parse(&d).unwrap();
+        let on: Vec<String> = doc.editable.keys().filter(|k| k.starts_with("/Add items/") || (k.starts_with("/Spells/") && doc.view.pointer(k) == Some(&serde_json::json!(false)))).cloned().collect();
+        println!("{} items and spells on offer", on.len());
+        for k in on.iter().step_by(9) {
+            doc.set(k, if k.starts_with("/S") { serde_json::json!(true) } else { serde_json::json!(3) }).unwrap();
+        }
+        let out = doc.to_bytes().unwrap();
+        let again = parse(&out).unwrap();
+        for k in on.iter().step_by(9) {
+            let want = if k.starts_with("/S") { serde_json::json!(true) } else { serde_json::json!(3) };
+            assert_eq!(again.view.pointer(&k.replacen("/Add items", "/Inventory", 1)), Some(&want), "{k}");
+        }
+        assert!(doc.agrees_with(&again));
+        if let Ok(p) = std::env::var("SAVE_EDITOR_OB_OUT") {
+            std::fs::write(p, out).unwrap();
+        }
     }
 }

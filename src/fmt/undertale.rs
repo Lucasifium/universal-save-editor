@@ -322,8 +322,8 @@ pub fn parse_undertale(text: &str) -> Result<TreeDoc, String> {
     d.add("Progress", "Play time (frames)", 549, Kind::Num);
     let mut doc = d.finish(
         UNDERTALE,
-        "Undertale save: each value is one line of the file. The load menu shows what undertale.ini (in the same folder) says; \
-         the game reads this file when you continue. Current HP isn't saved (the game refills it on load).",
+        crate::i18n::tx("Undertale save: each value is one line of the file. The load menu shows what undertale.ini (in the same folder) says; \
+         the game reads this file when you continue. Current HP isn't saved (the game refills it on load)."),
     );
     // The game's levels are 1 to 20; a file with any other LV is no longer read as a save.
     doc.limit(&["/Character/LV".to_string()], 1, 20);
@@ -404,8 +404,8 @@ pub fn parse_deltarune(text: &str) -> Result<TreeDoc, String> {
     d.add("Progress", "Plot", n - 2, Kind::Num);
     d.add("Progress", "Room", n - 1, Kind::Num);
     d.add("Progress", "Play time (frames)", n, Kind::Num);
-    let note = "Deltarune save: each value is one line of the file. The load menu shows what dr.ini (in the same folder) says; \
-                the game reads this file when you continue.";
+    let note = crate::i18n::tx("Deltarune save: each value is one line of the file. The load menu shows what dr.ini (in the same folder) says; \
+                the game reads this file when you continue.");
     Ok(d.finish(if ch1 { DELTARUNE_CH1 } else { DELTARUNE_LATER }, note))
 }
 

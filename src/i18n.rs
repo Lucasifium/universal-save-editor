@@ -404,7 +404,7 @@ mod tests {
     #[test]
     fn file_notes_are_marked_for_translation() {
         let src = program_source();
-        let bare: Vec<&str> = src.lines().filter(|l| l.contains("with_note(\"") || l.contains("with_note( \"")).collect();
+        let bare: Vec<&str> = src.lines().filter(|l| l.contains("with_note(\"") || l.contains("with_note( \"") || l.contains(".note = Some(\"")).collect();
         assert!(bare.is_empty(), "{} file note(s) are bare literals; wrap them in crate::i18n::tx(..): {:?}", bare.len(), &bare[..bare.len().min(3)]);
     }
 

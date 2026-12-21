@@ -61,6 +61,11 @@
 - Titan Quest: change the kill and death counters.
 - Deltarune: items, gear, storage and spells are listed by name, including in Chapter 2 and later.
 - Minecraft Java and Bedrock: fill empty slots, swap or remove items, and add or remove enchantments in the inventory, armour slots and ender chest. The player's position, the game rules and a Repair all items button are new too.
+- Skyrim: set health, magicka, stamina, carry weight and dragon souls, and learn spells from a list sorted by school.
+- Fallout 4: change the amount of each crafting component and junk item, and add junk, ammo and aid items by name.
+- Fallout 3 and New Vegas: add ammo, food, chems and crafting parts the character doesn't carry.
+- Morrowind: items and spells are listed by name and new ones can be added. Faction rank and reputation can be edited.
+- Oblivion: add base-game items and learn spells. Names in saves from a Russian Windows show in the right letters.
 - Big saves open in about half the time and use far less memory, so more late-game X4: Foundations saves open in full. The browser version says when a file is too big for it.
 - RPG Maker: MZ, VX, VX Ace, 2000 and 2003 games get a full screen like MV and XP. Equipment, skills, items, variables and switches show by name when the game's folder is found, and skills, gear and party members can be added or removed.
 - Ren'Py: the shared `persistent` file has its own screen, with a button that unlocks the gallery and endings. Lists such as inventories show on the main screen, and saves from Ren'Py 7 open there too.
@@ -70,7 +75,7 @@
 - Backups work for saves with very long file names.
 - Several kinds of damaged file that could close the program are now refused with an error.
 - Screen readers now read the name of more fields, and Preferences and the Save manager start with the keyboard on their first control.
-- Notes on many game screens that still showed in English now follow your language.
+- Notes on many game screens, warnings about risky values and the reasons a value is read-only now follow your language.
 - More names are translated, RimWorld needs show as percentages, and Tears of the Kingdom lists more materials by name.
 - Final Fantasy XII The Zodiac Age: new game screen. Edit gil, levels, stats, jobs, licenses, gambits and gear, and set how many of every item and piece of loot you own.
 

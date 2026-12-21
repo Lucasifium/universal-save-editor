@@ -63,45 +63,9 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             });
         }
     });
-    const TABS: [&str; 8] = ["Weapons", "Apparel", "Aid", "Ammo", "Weapon mods", "Keys", "Misc", "Other"];
-    let has = |t: &str| matches!(cx.get(&format!("/Items/{t}")), Some(serde_json::Value::Object(m)) if !m.is_empty());
-    let parts: Vec<&str> = TABS.into_iter().filter(|t| has(t)).collect();
-    if !parts.is_empty() {
-        panel(ui, "Inventory", |ui| {
-            let shown: Vec<String> = parts
-                .iter()
-                .map(|p| match *p {
-                    "Weapons" => tr("Weapons"),
-                    "Apparel" => tr("Apparel"),
-                    "Aid" => tr("Aid"),
-                    "Ammo" => tr("Ammo"),
-                    "Weapon mods" => tr("Weapon mods"),
-                    "Keys" => tr("Keys"),
-                    "Misc" => tr("Misc"),
-                    _ => tr("Other"),
-                })
-                .map(str::to_string)
-                .collect();
-            let t = super::tabs(ui, "fo_items", &shown);
-            let base = format!("/Items/{}", parts[t]);
-            let q = super::screens2::filter_box(ui, "fo_items_q", tr("Type to filter…"));
-            let names: Vec<String> = match cx.get(&base) {
-                Some(serde_json::Value::Object(m)) => m.keys().cloned().collect(),
-                _ => vec![],
-            };
-            let mut rows: Vec<(String, String)> = names
-                .into_iter()
-                .filter(|k| q.is_empty() || k.to_lowercase().contains(&q))
-                .map(|k| {
-                    let at = format!("{base}/{}", crate::json_view::pointer_escape(&k));
-                    (k, at)
-                })
-                .collect();
-            super::sort_by_name(&mut rows);
-            egui::ScrollArea::vertical().show_list(ui, ("fo_items_s", t), 380.0, |ui| super::fit_rows(ui, cx, ("fo_it", t), &rows, 90.0, 84.0));
-            ui.weak(tr("How many of each item the character carries. A stack with condition or other details on it (most weapons and armour) is shown but can't be changed, and neither can keys. Items without a name are shown by the game's item number."));
-        });
-    }
+    let help = tr("How many of each item the character carries. A stack with condition or other details on it (most weapons and armour) is shown but can't be changed, and neither can keys. Items without a name are shown by the game's item number.");
+    super::dashboards::grouped(ui, cx, tr("Inventory"), "/Items", help);
+    super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Ammo, food, chems and crafting parts the character doesn't carry. Set a count and save; the items join the inventory."));
     let names_at = |cx: &GameCtx, base: &str| -> Vec<(String, String)> {
         match cx.get(base) {
             Some(serde_json::Value::Object(m)) => m.keys().map(|k| (k.clone(), format!("{base}/{}", crate::json_view::pointer_escape(k)))).collect(),

@@ -2591,6 +2591,12 @@ Equipped
 = 已装备
 
 # src/game_ui/simple/spec_texts.rs
+Progress to next level
+= 下一级进度
+
+A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction ranks, carried items and spells. Items and spells can be added.
+= Morrowind 的 .ess 存档：等级、金币、八项属性、全部 27 项技能、生命、疲劳和魔法、派系等级、携带的物品和法术。可以添加物品和法术。
+
 
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = 来自 AppData\LocalLow\niceplay games\Potion Craft\SavesSteam 的 .pcsave（分为两部分显示：存档名称与天数，以及游戏状态）。编辑前请关闭游戏。
@@ -3982,6 +3988,9 @@ A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\
 = 角色存档（1.sav、2.sav …），位于 Documents\My Games\Borderlands 4\Saved\SaveGames\<Steam ID 或 Epic 账号 ID>。请从其所在文件夹打开，以便找到能解锁它的账号。可编辑现金、艾瑞迪姆、等级、弹药、技能点，以及每件装备的种类和等级；其余内容在树视图中。
 
 # game screens (translation audit)
+An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added.
+= Oblivion 的 .ess 存档：等级、金币、八项属性、全部 21 项技能、基础生命、携带的物品和法术。可以添加物品和法术。
+
 
 (empty slot)
 = （空槽位）
@@ -4180,9 +4189,6 @@ A .prison save. The bank balance, the top-level settings and the bureaucracy res
 
 A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save
 = 2005年的配置文件（PC或PlayStation 2）；保存时会重新生成文件的MD5
-
-A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, and the inventory counts by item id. Checked on public saves.
-= Morrowind的.ess存档：等级、金币、八项属性、全部27项技能、生命、疲劳和魔法值，以及按物品ID统计的物品栏数量。已在公开存档上检查.
 
 A Quicksave or Autosave file. Money is the Coin item in the bag; skill levels and the four technology point pools are below.
 = Quicksave 或 Autosave 文件。金钱是背包中的 Coin 道具；技能等级和四个科技点池在下方。
@@ -4717,9 +4723,6 @@ Ammo and SDUs
 
 Amount
 = 数量
-
-An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health and the carried items by name. Checked on public saves.
-= Oblivion 的 .ess 存档：等级、金币、八项属性、全部 21 项技能、基础生命值以及按名称列出的随身物品。已在公开存档上检查.
 
 An adventure save (.run) in the game's save folder. Each hero keeps their own gold. Health above the hero's maximum is cut back by the game; the life pool is how many times the party can still be revived.
 = 游戏存档文件夹中的冒险存档(.run)。每位英雄各自持有金币。超过英雄上限的生命值会被游戏截回；生命池表示队伍还能复活的次数。
@@ -7962,9 +7965,6 @@ Inventory (character 5)
 
 Inventory (character 6)
 = 物品栏(角色 6)
-
-Inventory (item id: count)
-= 物品栏(物品 ID: 数量)
 
 Inventory and storage
 = 物品栏和仓库
@@ -27087,6 +27087,15 @@ testing switch
 = {0} 个有名称的标记，其中 {1} 个已开启。
 
 # src/game_ui/simple/specs.rs and src/fmt/ghost_tsushima.rs (Ghost of Tsushima)
+Game screen: bottle caps, experience, karma, S.P.E.C.I.A.L., the points added to each skill, carried items and perks. Ammo, aid items, crafting parts and regular perks can be added
+= 游戏界面：瓶盖、经验、业力、S.P.E.C.I.A.L.、各技能增加的点数、携带的物品和特技。可以添加弹药、医疗用品、制作零件和普通特技
+
+Game screen: level (the load screen follows), gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added
+= 游戏界面：等级（读取界面同步更新）、金币、八项属性、全部 21 项技能、基础生命、携带的物品和法术。可以添加物品和法术
+
+Game screen: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction rank and reputation, carried items and spells. Items and spells can be added
+= 游戏界面：等级、金币、八项属性、全部 27 项技能、生命、疲劳和魔法、派系等级和声望、携带的物品和法术。可以添加物品和法术
+
 Jin Sakai
 = 境井仁
 
@@ -27852,9 +27861,6 @@ Game screen: berries, rank, experience, TP, MP, inventory and storage sizes, pla
 Game screen: both heroes' levels, experience, health, energy and core stats, plus playtime, deaths and kills. Checked on a public save
 = 游戏界面：两位英雄的等级、经验、生命值、能量和核心属性，以及游戏时间、死亡次数和击杀数。已在公开存档上检查
 
-Game screen: bottle caps, experience, karma, S.P.E.C.I.A.L. and the points added to each skill; the level, place and play time are shown from the save. Checked on real saves
-= 游戏界面：瓶盖、经验、业力、S.P.E.C.I.A.L. 以及每项技能已加的点数；等级、地点和游戏时间取自存档并显示。已在真实存档上检查
-
 Game screen: campaign tokens and race counts (each is stored in three places, all shown). Checked on a public save from the Epic Games Store build
 = 游戏界面：战役代币和比赛次数（每项存储在三个位置，全部显示）。已在 Epic Games Store 版本的公开存档上检查
 
@@ -28274,12 +28280,6 @@ Game screen: level, experience, money, crystal points, perk points, health, mana
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Items and weapons are left as they are. Checked on public saves
 = 游戏界面：每个角色存档的等级、经验、技能点、金钱、技能等级和弹药。物品和武器保持原样。已在公开存档上检查
-
-Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The save is edited in place, no checksum to keep. Checked on public saves
-= 游戏界面：等级、金币、八项属性、全部 21 项技能和基础生命值；读取画面中的等级会保持一致。存档就地编辑，无需维护校验和。已在公开存档上检查
-
-Game screen: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka (now and full), and the inventory counts by item id; spells are listed. The save is edited in place, no checksum to keep. Checked on public saves
-= 游戏界面：等级、金币、八项属性、全部 27 项技能、生命、疲劳和魔法值（当前值和满值），以及按物品 ID 统计的物品栏数量；会列出法术。存档就地编辑，无需维护校验和。已在公开存档上检查
 
 Game screen: level, hit points, skill points and difficulty, and the level and quantity of every carried item, consumable and pet item. The Unreal save holds the character as JSON text, which is opened and written back as that string. Checked on a public save
 = 游戏界面：等级、生命值、技能点和难度，以及每件携带物品、消耗品和宠物物品的等级和数量。Unreal 存档将角色保存为 JSON 文本，该文本会被打开并以字符串形式写回。已在公开存档上检查
@@ -29772,6 +29772,9 @@ YoRHa
 = YoRHa
 
 # src/fmt/*.rs file notes, Bonus stat, Broken
+Level, gold, attributes, skills, base health, carried items and spells of an Oblivion .ess save. Items and spells can be added.
+= Oblivion .ess 存档的等级、金币、属性、技能、基础生命、携带的物品和法术。可以添加物品和法术。
+
 
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = 这是角色文件。在存档文件夹中，游戏会改为从 .sav 加载玩家：请打开那个文件（player.bic 会随之更新）。
@@ -30000,12 +30003,6 @@ Kiryu's money, the hostess club's money and his experience. The save has no chec
 
 Level, experience, gold, attributes, unspent points and skill points; the file's size and checksum are fixed when you save. Gold can be at most 10,000 × level on the character.
 = 等级、经验、金币、属性、未分配点数和技能点；保存时会修正文件大小和校验和。金币最多为角色上的 10,000 × 等级。
-
-Level, gold, attributes, skills, base health and carried items of an Oblivion .ess save. Checked on public saves. Back up the save first.
-= Oblivion .ess 存档的等级、金币、属性、技能、基础生命和随身物品。请先备份存档。
-
-Level, gold, attributes, skills, health, fatigue, magicka and the inventory counts of a Morrowind .ess save. Checked on public saves. Back up the save first.
-= Morrowind .ess 存档的等级、金币、属性、技能、生命、疲劳、魔法值和物品栏数量。请先备份存档。
 
 Mira, DP, medals, Sepith, play time, difficulty, every character's stats and the bonding values. Both checksums are updated when you save.
 = Mira、DP、奖牌、Sepith、游戏时间、难度、每个角色的属性和羁绊值。保存时会更新两个校验和。
@@ -36957,6 +36954,33 @@ Game screen (read only): the game version, scenario and mods from the save's lev
 = 游戏界面（只读）：存档 level-init.dat 中的游戏版本、剧本和模组（Factorio 2.x）。不做任何编辑。已用公开存档检查
 
 # src/game_ui/dashboards.rs (Skyrim / Fallout 4 text encoding)
+How many of each item the character carries. Keys, quest items and items from mods or made in the game are shown but can't be changed.
+= 角色携带的每种物品的数量。钥匙、任务物品以及来自模组或在游戏中制作的物品只显示，不能更改。
+
+Ammo, food, chems and crafting parts the character doesn't carry. Set a count and save; the items join the inventory.
+= 角色未携带的弹药、食物、药物和制作零件。设置数量并保存，物品就会加入物品栏。
+
+Rank 0 is the lowest and 9 the highest; a dash marks a faction the character hasn't joined.
+= 等级 0 最低，9 最高；短横线表示角色尚未加入的派系。
+
+Tick a spell to learn it, as if the character had bought it. Known spells stay ticked and can't be forgotten here.
+= 勾选法术即可学会，如同角色购买了它。已会的法术保持勾选，无法在此遗忘。
+
+How many of each item the character carries. Items without a name in the base game or its two expansions are shown by their id.
+= 角色携带的每种物品的数量。在本体和两个资料片中没有名称的物品按其 ID 显示。
+
+Keys and quest items
+= 钥匙和任务物品
+
+Books and scrolls
+= 书籍和卷轴
+
+Tick a spell to learn it, as if the character had read its spell tome. Known spells stay ticked and can't be forgotten here.
+= 勾选咒语即可学会，如同角色读过对应的咒语书。已学会的咒语保持勾选，不能在这里遗忘。
+
+The character's own values, before gear and perks. Health, magicka and stamina start at 100, and one of them grows by 10 at each level. The game adds 5 to the carry weight for every level put into stamina.
+= 角色自身的数值，不含装备和技能加成。生命值、法力和耐力从 100 开始，每升一级其中一项增加 10。每次选择耐力，游戏会把负重增加 5。
+
 
 Text encoding
 = 文本编码
@@ -39130,6 +39154,18 @@ Dragon Age II
 = Dragon Age II
 
 # src/fmt/bethesda.rs
+Level, gold, attributes, skills, health, fatigue, magicka, factions, inventory and spells of a Morrowind .ess save. Items and spells can be added.
+= Morrowind .ess 存档的等级、金币、属性、技能、生命、疲劳、魔法、派系、物品栏和法术。可以添加物品和法术。
+
+Health, magicka, stamina, carry weight and dragon souls can be changed, and spells can be learned.
+= 可以更改生命值、法力、耐力、负重和龙魂，也可以学习咒语。
+
+Carry weight
+= 负重
+
+Dragon souls
+= 龙魂
+
 
 Arrows and bolts
 = 箭矢和弩箭
@@ -39653,14 +39689,8 @@ Pick a spell you carry for each memory slot you have; each Memory Stone adds a s
 Armor and clothing
 = 护甲和服装
 
-Unlisted items (shown only)
-= 未收录的物品（仅显示）
-
 Potions and ingredients
 = 药水和材料
-
-Keys and quest items (shown only)
-= 钥匙和任务物品（仅显示）
 
 # src/game_ui/larian.rs (Baldur's Gate 3 character)
 The scores the character sheet shows. A change moves the score bought at character creation by the same amount (8 to 20 there), so what race, level-ups and items add stays on top. Companions not yet recruited show theirs read-only.
@@ -41754,6 +41784,178 @@ Hair
 
 Beard
 = 胡须
+# file notes, value warnings, read-only reasons
+A level above what the game expects can crash it or lock content. The allowed range shown is what the save file can hold, not what the game accepts.
+= 超过游戏预期的等级可能导致游戏崩溃或锁定内容。显示的范围是文件能保存的数值，而不是游戏能接受的数值。
+
+A play-time counter the game uses for display and some achievements. Odd values can confuse its save list or achievement checks.
+= 用于显示和部分成就的游戏时长计数器。异常数值可能让存档列表或成就检查出错。
+
+An account id. If it doesn't match the account that opens the save, the game may refuse to load it or ignore it (the Steam account switch tool moves a save between accounts).
+= 账号 ID。如果与打开存档的账号不一致，游戏可能拒绝读取或忽略它（Steam 账号切换工具可在账号间转移存档）。
+
+Baldur's Gate 3: ability scores, hit points, gold and stack sizes of what each companion carries, from the save's entity store.
+= Baldur's Gate 3：从存档的实体存储中读取每个同伴的属性值、生命值、携带的金币和堆叠数量。
+
+Baldur's Gate 3: gold and stack sizes of what each companion carries, and the story's flags by name. A flag changed here is also changed in the story script's own list when the save is written.
+= Baldur's Gate 3：显示每个同伴携带的金币和堆叠数量，以及按名称列出的剧情标记。在此修改的标记，保存时也会改到剧情脚本自己的列表中。
+
+Baldur's Gate 3: the party summary is shown read-only.
+= Baldur's Gate 3：队伍概要仅供查看。
+
+Big sections show their first few thousand values; your own country is shown in full.
+= 较大的部分只显示前几千个数值；你自己的国家会完整显示。
+
+Binary (ironman) save: values are changed in place and the file stays a binary save. The game is likely to notice the edit and stop awarding achievements for this campaign.
+= 二进制（铁人）存档：数值在原位置修改，文件仍是二进制存档。游戏很可能察觉到修改，并停止为该战役解锁成就。
+
+Block checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. This works on saves you extract from your console (Checkpoint, JKSM) or from Citra-family emulators; Sun/Moon and Ultra Sun/Moon saves written back to a real 3DS may also need the game's signature block redone, which is only needed on hardware.
+= 数据块校验和会自动修正。更改宝可梦的等级时，经验值和能力值也会一并设置。支持从主机导出的存档（Checkpoint、JKSM）或 Citra 系模拟器的存档；把太阳/月亮和究极之日/月的存档写回真实 3DS 时，可能还需要重做签名块，只有实机才需要。
+
+Characters above the game's level cap, or with impossible XP, can fail to load or be rejected in online co-op.
+= 超过游戏等级上限或经验值不可能的角色，可能无法读取，或在联机合作中被拒绝。
+
+Deltarune save: each value is one line of the file. The load menu shows what dr.ini (in the same folder) says; the game reads this file when you continue.
+= Deltarune 存档：每个数值是文件中的一行。读档菜单显示同一文件夹中 dr.ini 的内容；继续游戏时游戏会读取此文件。
+
+Edited stats or items can get an account banned if you play online. Edit offline saves only, and play offline (without Easy Anti-Cheat) afterwards.
+= 联机游戏时，修改过的属性或物品可能导致账号被封禁。只修改离线存档，之后也请离线游玩（不启用 Easy Anti-Cheat）。
+
+Edited stats or items can get an account banned if you play online. Edit offline saves only.
+= 联机游戏时，修改过的属性或物品可能导致账号被封禁。只修改离线存档。
+
+Experience and level are linked in most games. If you change one, change the other to match, or the game may recalculate it or show a mismatch.
+= 多数游戏中经验值和等级是关联的。改了其中一个，也要把另一个对应改好，否则游戏可能重新计算或出现不一致。
+
+Fable save: unpacked for you, with its checksum made again when you save.
+= Fable 存档：已为你解包，保存时会重新生成校验和。
+
+Field names come from your token file ({0} names).
+= 字段名称来自你的 token 文件（共 {0} 个名称）。
+
+Geralt's crowns, level, and unspent skill points and experience, and the story's facts by quest (the choices made, who lived, who was helped). The game works out the level from the experience, so raise both together. Turning a fact off sets it to 0: scenes that only check whether a fact was ever recorded still see it.
+= 杰洛特的克朗、等级、未分配的技能点和经验值，以及按任务列出的剧情事实（做过的选择、谁活下来、帮过谁）。游戏根据经验值计算等级，请两者一起提高。关闭某个事实会将其设为 0：只检查该事实是否记录过的场景仍然能看到它。
+
+Geralt's crowns, level, and unspent skill points and experience. The game works out the level from the experience, so raise both together.
+= 杰洛特的克朗、等级、未分配的技能点和经验值。游戏根据经验值计算等级，请两者一起提高。
+
+Its checksum ({0}) is written again on save.
+= 保存时会重新写入其校验和（{0}）。
+
+Its inventory has version {0}; only 101 to 110 are known, so it's shown read-only.
+= 物品栏版本为 {0}；只认识 101 到 110，因此仅供查看。
+
+Its player data has version {0}; only 24 to 34 are known, so it's shown read-only.
+= 玩家数据版本为 {0}；只认识 24 到 34，因此仅供查看。
+
+JC Denton from the map he was on when the game was saved. Values the game left out (full health, untrained skills, level-1 augmentations) aren't in the file, so they can't be changed here.
+= 存档时所在地图中的 JC Denton。游戏省略的数值（满生命值、未训练的技能、1 级改造）不在文件里，因此无法在此修改。
+
+Large tables: only the first {0} rows of each table are shown.
+= 大型表格：每张表只显示前 {0} 行。
+
+Only the start of this save could be read ({0}); what's shown can still be edited.
+= 只能读取此存档的开头部分（{0}）；显示出来的内容仍可编辑。
+
+Opened with your template {0}: the values it names, changed in place.
+= 已用你的模板 {0} 打开：模板中命名的数值，在原位置修改。
+
+PlayerPrefs written back to the registry.
+= PlayerPrefs 已写回注册表。
+
+Read-only: this looks like a checksum or signature. The editor recalculates it when you save, so it can't be typed in
+= 只读：这看起来是校验和或签名。编辑器在保存时会重新计算，因此不能手动输入
+
+Read-only: this looks like a size, count or position the file uses to find its other data. It follows from the rest of the save and is kept in step automatically
+= 只读：这看起来是文件用来定位其他数据的大小、数量或位置。它由存档的其余内容决定，并会自动保持同步
+
+Read-only: this looks like a timestamp or play-time counter the game manages itself
+= 只读：这看起来是游戏自行管理的时间戳或游戏时长计数器
+
+Read-only: this looks like part of the file's header. Changing it could make the game refuse the save
+= 只读：这看起来是文件头的一部分。修改它可能导致游戏拒绝该存档
+
+Read-only: this {0} value isn't stored in a form the editor can safely rewrite
+= 只读：这个 {0} 数值的存储方式，编辑器无法安全改写
+
+Resident Evil 5 save: decrypted for you, with its checksum made again when you save.
+= Resident Evil 5 存档：已为你解密，保存时会重新生成校验和。
+
+Saved the .reg file; import it on Windows (double-click it) to put the values in the registry.
+= 已保存 .reg 文件；在 Windows 上导入（双击）即可把数值写入注册表。
+
+Shepard, resources and the squad are shown; the save's checksum is updated when you save.
+= 显示薛帕德、资源和小队；保存时会更新存档的校验和。
+
+Shepard, resources, inventory and the squad are shown; the save is packed again and its checksum updated when you save.
+= 显示薛帕德、资源、物品栏和小队；保存时会重新打包存档并更新校验和。
+
+Stellaris leaders go from level 1 to 10, so the editor keeps a leader's level in that range.
+= Stellaris 领袖的等级为 1 到 10，因此编辑器将等级限制在此范围。
+
+Story progress. Setting it out of order can skip, repeat or break quests; keep a backup of the save you started from (the editor makes one automatically).
+= 剧情进度。不按顺序设置可能跳过、重复或破坏任务；请保留最初存档的备份（编辑器会自动创建）。
+
+The game doesn't publish its field names, so most fields show as numbers (0x…); the Values tab lists them all, with your own country in full. If you have a token file for this game, put it in a "tokens" folder next to the program as {0}.txt and every name it lists is shown.
+= 游戏没有公开字段名称，因此大多数字段显示为数字（0x…）；“数值”标签页会全部列出，你自己的国家完整显示。如果你有本游戏的 token 文件，请以 {0}.txt 放入程序旁的“tokens”文件夹，其中列出的名称都会显示。
+
+The game reads this to decide how to load the save. A wrong value can make it refuse the save or convert it.
+= 游戏读取它来决定如何载入存档。错误的数值可能导致游戏拒绝或转换存档。
+
+The inventory could be read in more than one way, so its counts are shown but can't be changed.
+= 物品栏存在多种读法，因此数量只显示，不能修改。
+
+The save's seal is rebuilt automatically. Changing a Pokémon's level also sets its experience and stats. Use the `main` file from your console (JKSV, Checkpoint) or from an emulator. Only items you already own are listed in the Scarlet / Violet bag.
+= 存档的封印会自动重建。更改宝可梦的等级时，经验值和能力值也会一并设置。请使用主机（JKSV、Checkpoint）或模拟器中的 `main` 文件。朱/紫的背包只列出你已经拥有的道具。
+
+The world seed only matters for terrain the game hasn't made yet. Changing it won't redo explored areas, so new areas may not line up with them.
+= 世界种子只影响游戏尚未生成的地形。修改它不会重做已探索区域，因此新区域可能与之衔接不上。
+
+This character has no player data yet (never entered a world), so there's nothing to edit.
+= 该角色还没有玩家数据（从未进入过世界），因此没有可编辑的内容。
+
+This character is from an old Valheim (profile version {0}); only versions 33 to 47 are supported, so it's shown read-only.
+= 该角色来自旧版 Valheim（档案版本 {0}）；仅支持 33 到 47 版，因此仅供查看。
+
+This character was saved by a newer Valheim (profile version {0}). Only versions 33 to 47 are known, so it's shown read-only rather than risk a guessed layout.
+= 该角色由更新版本的 Valheim 保存（档案版本 {0}）。只认识 33 到 47 版，因此仅供查看，而不冒险猜测结构。
+
+This character's layout wasn't recognised ({0}), so it's shown read-only.
+= 无法识别该角色的结构（{0}），因此仅供查看。
+
+This is the save's SaveInfo.dxs (description, date and current map). JC Denton is in {0} in the same folder: open that file to edit him.
+= 这是存档的 SaveInfo.dxs（描述、日期和当前地图）。JC Denton 在同一文件夹的 {0} 中：打开那个文件即可编辑他。
+
+This map file only holds the copy of JC Denton from when he last left this map; the game loads him from the map named in the folder's SaveInfo.dxs. Open that map's .dxs file to edit him.
+= 此地图文件只保存着 JC Denton 上次离开该地图时的副本；游戏会从文件夹中 SaveInfo.dxs 指定的地图载入他。请打开那张地图的 .dxs 文件进行编辑。
+
+Undertale save: each value is one line of the file. The load menu shows what undertale.ini (in the same folder) says; the game reads this file when you continue. Current HP isn't saved (the game refills it on load).
+= Undertale 存档：每个数值是文件中的一行。读档菜单显示同一文件夹中 undertale.ini 的内容；继续游戏时游戏会读取此文件。当前 HP 不会保存（读档时游戏会回满）。
+
+Unlocking everything at once can skip content you later find missing, and some games tie platform achievements to these flags.
+= 一次性全部解锁可能会跳过你日后想要的内容，有些游戏还把平台成就与这些标记绑定。
+
+Vampire Survivors save ({0} build): the checksum is worked out again when you save. The game reads the copy in Steam\\userdata\\<account>\\1794680\\remote; close the game (and let Steam Cloud finish) before editing.
+= Vampire Survivors 存档（{0} 版本）：保存时会重新计算校验和。游戏读取 Steam\\userdata\\<account>\\1794680\\remote 中的副本；编辑前请关闭游戏（并等 Steam 云同步完成）。
+
+Very large amounts can overflow the game's own limit and wrap around to a negative number. Stay under the game's in-game cap (often 999,999,999) to be safe.
+= 数量过大可能超出游戏上限并变成负数。为安全起见，请低于游戏内上限（通常为 999,999,999）。
+
+{0} character from SAVE.DAT. Hit points, level, experience, skill points, S.P.E.C.I.A.L., skills, kills and inventory counts are changed in place.
+= SAVE.DAT 中的 {0} 角色。生命值、等级、经验值、技能点、S.P.E.C.I.A.L.、技能、击杀数和物品数量在原位置修改。
+
+Anno 1800 save: the game data is unpacked to read your coins and packed again when you save, which takes a few seconds on a large save.
+= Anno 1800 存档：读取金币时会解包游戏数据，保存时重新打包，大型存档需要几秒钟。
+
+Only the inventory amounts are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.
+= 只显示物品栏数量；存档其余部分保持原样。最大数量 -1 表示游戏不设上限。
+
+Only the Ark's resources and the Techpriests' levels are shown; the rest of Meta.sav is kept exactly as it was. SaveState.sav (the game's checksum of this file) is updated when you save.
+= 只显示方舟资源和机械神甫的等级；Meta.sav 其余部分保持原样。保存时会更新 SaveState.sav（游戏对此文件的校验和）。
+
+This looks like a DOOM Eternal save, but no Steam account on this computer opens it. Keep the file's own name and open it from its folder (Steam\\userdata\\<account>\\782330\\remote), or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= 这看起来是 DOOM Eternal 存档，但本机的任何 Steam 账号都打不开。请保留原文件名并从其文件夹（Steam\\userdata\\<account>\\782330\\remote）打开，或在“工具 › 使用密码解密”中输入你的 Steam ID（17 位数字）。
+
 # RPG Maker and Ren'Py
 
 (no name)
@@ -41884,3 +42086,4 @@ Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unit
 
 Ren'Py persistent data
 = Ren'Py 共享数据
+

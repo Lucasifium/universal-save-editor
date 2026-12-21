@@ -378,12 +378,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let version = i32_at(d, 4).unwrap();
     if !PROFILE_OK.contains(&version) {
         let why = if version > *PROFILE_OK.end() {
-            format!(
-                "This character was saved by a newer Valheim (profile version {version}). Only versions 33 to 47 are known, \
-                 so it's shown read-only rather than risk a guessed layout."
+            crate::i18n::trf(
+                "This character was saved by a newer Valheim (profile version {0}). Only versions 33 to 47 are known, \
+                 so it's shown read-only rather than risk a guessed layout.",
+                &[&version],
             )
         } else {
-            format!("This character is from an old Valheim (profile version {version}); only versions 33 to 47 are supported, so it's shown read-only.")
+            crate::i18n::trf("This character is from an old Valheim (profile version {0}); only versions 33 to 47 are supported, so it's shown read-only.", &[&version])
         };
         return Ok(read_only(d, version, why));
     }
@@ -392,7 +393,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let note = match read_profile(&mut r, version) {
         Ok(note) => note,
         // A layout that doesn't read to its exact end is never edited on a guess.
-        Err(e) => return Ok(read_only(d, version, format!("This character's layout wasn't recognised ({e}), so it's shown read-only."))),
+        Err(e) => return Ok(read_only(d, version, crate::i18n::trf("This character's layout wasn't recognised ({0}), so it's shown read-only.", &[&e]))),
     };
     let at = r.at;
     if let Some(why) = note {
@@ -773,7 +774,7 @@ fn read_profile(r: &mut R, version: i32) -> Result<Option<String>, String> {
         }
     }
     if r.u8()? == 0 {
-        return Ok(Some("This character has no player data yet (never entered a world), so there's nothing to edit.".into()));
+        return Ok(Some(crate::i18n::tx("This character has no player data yet (never entered a world), so there's nothing to edit.").into()));
     }
     let len = r.count()?;
     r.at.len_at = r.pos - 4;
@@ -794,7 +795,7 @@ fn read_profile(r: &mut R, version: i32) -> Result<Option<String>, String> {
 fn read_player(r: &mut R) -> Result<Option<String>, String> {
     let pv = r.i32()?;
     if !PLAYER_OK.contains(&pv) {
-        return Ok(Some(format!("Its player data has version {pv}; only 24 to 34 are known, so it's shown read-only.")));
+        return Ok(Some(crate::i18n::trf("Its player data has version {0}; only 24 to 34 are known, so it's shown read-only.", &[&pv])));
     }
     let max = r.f32()?;
     r.b.info(&["Vitals", "Max health"], crate::tree::f32_value(max));
@@ -816,7 +817,7 @@ fn read_player(r: &mut R) -> Result<Option<String>, String> {
 
     let iv = r.i32()?;
     if !INVENTORY_OK.contains(&iv) {
-        return Ok(Some(format!("Its inventory has version {iv}; only 101 to 110 are known, so it's shown read-only.")));
+        return Ok(Some(crate::i18n::trf("Its inventory has version {0}; only 101 to 110 are known, so it's shown read-only.", &[&iv])));
     }
     let mut keys = Map::new();
     let count_at = r.pos;

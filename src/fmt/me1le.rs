@@ -205,8 +205,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut r = R { b: &mut b, pos: 4 };
     let res = walk(&mut r);
     let note = match res {
-        Ok(()) => "Shepard, resources, inventory and the squad are shown; the save is packed again and its checksum updated when you save.".to_string(),
-        Err(e) => format!("Only the start of this save could be read ({e}); what's shown can still be edited."),
+        Ok(()) => crate::i18n::tx("Shepard, resources, inventory and the squad are shown; the save is packed again and its checksum updated when you save.").to_string(),
+        Err(e) => crate::i18n::trf("Only the start of this save could be read ({0}); what's shown can still be edited.", &[&e]),
     };
     Ok(b.finish("Mass Effect 1 Legendary Edition save", Checksum::None).with_note(note))
 }

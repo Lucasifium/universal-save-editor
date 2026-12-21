@@ -1,0 +1,115 @@
+0177AF	Ash Rune	Alteration	tome	dragonborn.esm
+017731	Ash Shell	Alteration	tome	dragonborn.esm
+043324	Candlelight	Alteration	tome	
+0211EF	Detect Dead	Alteration	tome	
+0211EE	Detect Life	Alteration	tome	
+0CDB70	Dragonhide	Alteration	tome	
+05AD5E	Ebonyflesh	Alteration	tome	
+0DA746	Equilibrium	Alteration	tome	
+051B16	Ironflesh	Alteration	tome	
+043323	Magelight	Alteration	tome	
+0B62E6	Mass Paralysis	Alteration	tome	
+05AD5C	Oakflesh	Alteration	tome	
+05AD5F	Paralyze	Alteration	tome	
+05AD5D	Stoneflesh	Alteration	tome	
+01A4CC	Telekinesis	Alteration	tome	
+109111	Transmute	Alteration	tome	
+05D175	Waterbreathing	Alteration	tome	
+06D22C	Banish Daedra	Conjuration	tome	
+0211EC	Bound Battleaxe	Conjuration	tome	
+0211ED	Bound Bow	Conjuration	tome	
+01CE06	Bound Dagger	Conjuration	tome	dragonborn.esm
+0211EB	Bound Sword	Conjuration	tome	
+06F953	Command Daedra	Conjuration	tome	
+017782	Conjure Ash Guardian	Conjuration	tome	dragonborn.esm
+01CDF6	Conjure Ash Spawn	Conjuration	tome	dragonborn.esm
+0045BA	Conjure Boneman	Conjuration	tome	dawnguard.esm
+10FC16	Conjure Dragon Priest	Conjuration	other	
+10DDEC	Conjure Dremora Lord	Conjuration	tome	
+0640B6	Conjure Familiar	Conjuration	tome	
+0204C3	Conjure Flame Atronach	Conjuration	tome	
+0204C4	Conjure Frost Atronach	Conjuration	tome	
+0045B8	Conjure Mistman	Conjuration	tome	dawnguard.esm
+033C66	Conjure Seeker	Conjuration	tome	dragonborn.esm
+0204C5	Conjure Storm Atronach	Conjuration	tome	
+0045B3	Conjure Wrathman	Conjuration	tome	dawnguard.esm
+07E8DF	Dead Thrall	Conjuration	tome	
+096D95	Dread Zombie	Conjuration	tome	
+06F952	Expel Daedra	Conjuration	tome	
+07E5D5	Flame Thrall	Conjuration	tome	
+09CE26	Flaming Familiar	Conjuration	tome	
+07E5D6	Frost Thrall	Conjuration	tome	
+07E8E1	Raise Zombie	Conjuration	tome	
+065BD7	Reanimate Corpse	Conjuration	tome	
+096D94	Revenant	Conjuration	tome	
+04DBA4	Soul Trap	Conjuration	tome	
+07E5D7	Storm Thrall	Conjuration	tome	
+06A153	Summon Arniel's Shade	Conjuration	other	
+00C600	Summon Arvak	Conjuration	other	dawnguard.esm
+099F39	Summon Unbound Dremora	Conjuration	other	
+06A104	Arniel's Convection	Destruction	other	
+07E8E4	Blizzard	Destruction	tome	
+045F9D	Chain Lightning	Destruction	tome	
+05DB90	Fire Rune	Destruction	tome	
+07A82B	Fire Storm	Destruction	tome	
+01C789	Fireball	Destruction	tome	
+012FD0	Firebolt	Destruction	tome	
+03AE9F	Flame Cloak	Destruction	tome	
+02732D	Freeze	Destruction	other	dragonborn.esm
+03AEA2	Frost Cloak	Destruction	tome	
+06796F	Frost Rune	Destruction	tome	
+02B96B	Frostbite	Destruction	tome	
+02B96C	Ice Spike	Destruction	tome	
+045F9C	Ice Storm	Destruction	tome	
+10F7EC	Icy Spear	Destruction	tome	
+02732B	Ignite	Destruction	other	dragonborn.esm
+10F7ED	Incinerate	Destruction	tome	
+02DD29	Lightning Bolt	Destruction	tome	
+03AEA3	Lightning Cloak	Destruction	tome	
+067970	Lightning Rune	Destruction	tome	
+07E8E5	Lightning Storm	Destruction	tome	
+02DD2A	Sparks	Destruction	tome	
+10F7EE	Thunderbolt	Destruction	tome	
+035D7F	Wall of Flames	Destruction	tome	
+035D80	Wall of Frost	Destruction	tome	
+035D81	Wall of Storms	Destruction	tome	
+01772D	Whirlwind Cloak	Destruction	tome	dragonborn.esm
+07E8DD	Call to Arms	Illusion	tome	
+04DEE9	Calm	Illusion	tome	
+021143	Clairvoyance	Illusion	tome	
+04DEE8	Courage	Illusion	tome	
+04DEEA	Fear	Illusion	tome	
+04DEEE	Frenzy	Illusion	tome	
+0177B7	Frenzy Rune	Illusion	tome	dragonborn.esm
+04DEEB	Fury	Illusion	tome	
+07E8DB	Harmony	Illusion	tome	
+07E8DE	Hysteria	Illusion	tome	
+027EB6	Invisibility	Illusion	tome	
+07E8DA	Mayhem	Illusion	tome	
+08F3EB	Muffle	Illusion	tome	
+04DEED	Pacify	Illusion	tome	
+04DEEC	Rally	Illusion	tome	
+04DEEF	Rout	Illusion	tome	
+0B323E	Vision of the Tenth Eye	Illusion	other	
+08C1AB	Bane of the Undead	Restoration	tome	
+05312D	Circle of Protection	Restoration	tome	
+0B62EF	Close Wounds	Restoration	tome	
+02F3B8	Fast Healing	Restoration	tome	
+0B62EE	Grand Healing	Restoration	tome	
+0211F0	Greater Ward	Restoration	tome	
+0E0CCF	Guardian Circle	Restoration	tome	
+012FD2	Heal Other	Restoration	tome	
+00E8D4	Heal Undead	Restoration	tome	dawnguard.esm
+04D3F2	Healing Hands	Restoration	tome	
+013018	Lesser Ward	Restoration	tome	
+00E8D2	Necromantic Healing	Restoration	tome	dawnguard.esm
+01D74B	Poison Rune	Restoration	tome	dragonborn.esm
+04D3F8	Repel Lesser Undead	Restoration	tome	
+05DD60	Repel Undead	Restoration	tome	
+0211F1	Steadfast Ward	Restoration	tome	
+0038B5	Stendarr's Aura	Restoration	tome	dawnguard.esm
+003F52	Sun Fire	Restoration	tome	dawnguard.esm
+05DD5E	Turn Greater Undead	Restoration	tome	
+04B146	Turn Lesser Undead	Restoration	tome	
+05DD5D	Turn Undead	Restoration	tome	
+0038B6	Vampire's Bane	Restoration	tome	dawnguard.esm

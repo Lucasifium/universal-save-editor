@@ -304,7 +304,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     root.insert("Player".into(), Value::Object(store));
     let guids = items.iter().map(|x| x.0).collect();
     let mut doc = TreeDoc::new(Value::Object(root), edit, KIND, Box::new(B { raw: std::sync::Arc::new(d.to_vec()), guids }));
-    doc.note = Some("Anno 1800 save: the game data is unpacked to read your coins and packed again when you save, which takes a few seconds on a large save.".into());
+    doc.note = Some(crate::i18n::tx("Anno 1800 save: the game data is unpacked to read your coins and packed again when you save, which takes a few seconds on a large save.").into());
     Some(doc)
 }
 
