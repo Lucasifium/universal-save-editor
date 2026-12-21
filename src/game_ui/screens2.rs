@@ -707,6 +707,7 @@ pub fn xcom(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("Rank 0 is Squaddie\u{2026} 7 is Colonel. Stats are the soldier's own, before armour and items."));
         });
     }
+    xcom_base(ui, cx);
     let store = objects_with(cx.root, "m_arrItems", 1).pop();
     if let Some(sp) = store {
         let base = format!("{sp}/m_arrItems");
@@ -719,6 +720,39 @@ pub fn xcom(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("Items HQ holds, by the game's item number (only ones you have are listed). Elerium, alloys and Meld are among them \u{2014} change one and check it in the game."));
         });
     }
+}
+
+/// Enemy Unknown's strategy side: the staff at HQ, the lab's current project and how much panic
+/// each council country is in.
+fn xcom_base(ui: &mut Ui, cx: &mut GameCtx) {
+    let mut staff: Vec<(String, String)> = vec![];
+    for (label, field) in [("Scientists", "m_iNumScientists"), ("Engineers", "m_iNumEngineers")] {
+        staff.extend(objects_with(cx.root, field, 1).pop().map(|p| (label.to_string(), format!("{p}/{field}"))));
+    }
+    if !staff.is_empty() {
+        panel(ui, "Staff", |ui| value_rows(ui, cx, "xcom_staff", &staff));
+    }
+    let mut countries: Vec<(String, String)> = objects_with(cx.root, "m_kTCountry", 200)
+        .into_iter()
+        .filter(|p| cx.get(&format!("{p}/m_kTCountry/bCouncilMember")) == Some(&Value::Bool(true)) && cx.int(&format!("{p}/m_iPanic")).is_some())
+        .map(|p| (cx.text(&format!("{p}/m_kTCountry/strName")).unwrap_or_default(), format!("{p}/m_iPanic")))
+        .collect();
+    if countries.is_empty() {
+        return;
+    }
+    super::sort_by_name(&mut countries);
+    panel(ui, "Panic", |ui| {
+        let worried = countries.iter().any(|(_, p)| cx.int(p).is_some_and(|n| n > 0));
+        if ui.add_enabled(worried, egui::Button::new(tr("Calm every country"))).clicked() {
+            for (_, p) in &countries {
+                if cx.int(p).is_some_and(|n| n > 0) {
+                    cx.set(p, Value::from(0));
+                }
+            }
+        }
+        value_rows(ui, cx, "xcom_panic", &countries);
+        ui.weak(tr("0 is calm. A country that has left the council shows \u{2212}1 and stays out."));
+    });
 }
 
 // ------------------------------------------------------------------ XCOM 2 / War of the Chosen
@@ -796,6 +830,16 @@ pub fn xcom2(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("Rank 0 is Rookie \u{2026} 7 is Colonel (8 Brigadier with some classes). A stat sets the soldier's current, maximum and base value together, so a wounded soldier is healed to it. A blank cell is a value the game left at its default."));
         });
         xcom2_details(ui, cx, &soldiers, chimera);
+    }
+    let doom: Vec<(String, String)> = match cx.get("/Avatar Project") {
+        Some(Value::Object(m)) => m.keys().map(|k| (if k == "Fortress" { tr("Fortress").to_string() } else { trf("Facility: {0}", &[&template_words(k.trim_start_matches("Facility "))]) }, join("/Avatar Project", k))).collect(),
+        _ => vec![],
+    };
+    if !doom.is_empty() {
+        panel(ui, "Avatar Project", |ui| {
+            value_rows(ui, cx, "xcom2_doom", &doom);
+            ui.weak(tr("The progress bar is the sum of these. Set them to 0 to push the project back."));
+        });
     }
     let rows: Vec<(String, String)> = match cx.get("/Storage") {
         Some(Value::Object(m)) => m.iter().filter(|(_, v)| v.as_i64().is_some_and(|n| n > 0)).map(|(k, _)| (words(k), join("/Storage", k))).collect(),

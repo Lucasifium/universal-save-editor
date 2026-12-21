@@ -747,6 +747,26 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# src/game_ui/screens2.rs
+
+Calm every country
+= Tüm ülkeleri sakinleştir
+
+0 is calm. A country that has left the council shows −1 and stays out.
+= 0 sakin demektir. Konseyden ayrılan ülke −1 gösterir ve geri dönmez.
+
+Avatar Project
+= Avatar Projesi
+
+Fortress
+= Kale
+
+Facility: {0}
+= Tesis: {0}
+
+The progress bar is the sum of these. Set them to 0 to push the project back.
+= İlerleme çubuğu bunların toplamıdır. Projeyi geriletmek için 0 yapın.
+
 # src/game_ui/paradox.rs
 
 Abilities run from 0 to 6.

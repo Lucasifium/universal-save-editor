@@ -747,6 +747,26 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Cerca di nuovo nei dischi
 
+# src/game_ui/screens2.rs
+
+Calm every country
+= Calma tutti i paesi
+
+0 is calm. A country that has left the council shows −1 and stays out.
+= 0 è calma. Un paese che ha lasciato il consiglio mostra −1 e resta fuori.
+
+Avatar Project
+= Progetto Avatar
+
+Fortress
+= Fortezza
+
+Facility: {0}
+= Struttura: {0}
+
+The progress bar is the sum of these. Set them to 0 to push the project back.
+= La barra di avanzamento è la somma di questi valori. Impostali a 0 per far arretrare il progetto.
+
 # src/game_ui/paradox.rs
 
 Abilities run from 0 to 6.

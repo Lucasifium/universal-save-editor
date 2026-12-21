@@ -747,6 +747,26 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# src/game_ui/screens2.rs
+
+Calm every country
+= すべての国を落ち着かせる
+
+0 is calm. A country that has left the council shows −1 and stays out.
+= 0は平穏です。評議会を脱退した国は−1と表示され、戻りません。
+
+Avatar Project
+= アバター・プロジェクト
+
+Fortress
+= 要塞
+
+Facility: {0}
+= 施設: {0}
+
+The progress bar is the sum of these. Set them to 0 to push the project back.
+= 進行バーはこれらの合計です。0にすると計画が後退します。
+
 # src/game_ui/paradox.rs
 
 Abilities run from 0 to 6.

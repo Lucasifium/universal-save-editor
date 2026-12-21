@@ -747,6 +747,26 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜尋驅動器
 
+# src/game_ui/screens2.rs
+
+Calm every country
+= 安撫所有國家
+
+0 is calm. A country that has left the council shows −1 and stays out.
+= 0 表示平靜。已退出議會的國家顯示 −1，且不會回歸。
+
+Avatar Project
+= 化身計畫
+
+Fortress
+= 要塞
+
+Facility: {0}
+= 設施：{0}
+
+The progress bar is the sum of these. Set them to 0 to push the project back.
+= 進度條是這些數值的總和。設為 0 可讓計畫倒退。
+
 # src/game_ui/paradox.rs
 
 Abilities run from 0 to 6.

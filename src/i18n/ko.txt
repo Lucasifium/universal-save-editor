@@ -747,6 +747,26 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# src/game_ui/screens2.rs
+
+Calm every country
+= 모든 국가 진정시키기
+
+0 is calm. A country that has left the council shows −1 and stays out.
+= 0은 평온한 상태입니다. 위원회를 떠난 국가는 −1로 표시되며 돌아오지 않습니다.
+
+Avatar Project
+= 아바타 프로젝트
+
+Fortress
+= 요새
+
+Facility: {0}
+= 시설: {0}
+
+The progress bar is the sum of these. Set them to 0 to push the project back.
+= 진행 막대는 이 값들의 합계입니다. 0으로 설정하면 프로젝트가 뒤로 밀립니다.
+
 # src/game_ui/paradox.rs
 
 Abilities run from 0 to 6.
