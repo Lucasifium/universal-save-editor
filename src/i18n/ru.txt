@@ -12399,9 +12399,6 @@ career/playerAttributes.json inside a career save slot's newest autosave folder 
 carried
 = в руках
 
-chest name or item
-= название сундука или предмета
-
 count
 = количество
 
@@ -12428,12 +12425,6 @@ generalprogress.bepis in the save slot folder. Each weapon variant is 1 when own
 
 in hand
 = в руке
-
-item
-= предмет
-
-item name
-= название предмета
 
 level {0} at {1}
 = уровень {0} на {1}
@@ -12929,7 +12920,7 @@ Steps
 = Шаги
 
 Vigor
-= Сила
+= Жизненная сила
 
 Slot 1: party
 = Слот 1: группа
@@ -36814,9 +36805,6 @@ Hatchet
 Onmyo magic
 = Магия онмё
 
-Proficiency experience
-= Опыт мастерства
-
 Samurai
 = Самурай
 
@@ -39489,9 +39477,6 @@ World's game mode
 = Режим игры мира
 
 # data/games/nioh-2.toml (items)
-Smithing materials
-= Кузнечные материалы
-
 Soul cores
 = Ядра душ
 
@@ -39896,9 +39881,6 @@ No needs found.
 Need
 = Потребность
 
-From 0 (empty) to 1 (full).
-= От 0 (пусто) до 1 (полно).
-
 Health conditions
 = Состояния здоровья
 
@@ -39995,9 +39977,6 @@ Familiarity
 
 Gear ({0})
 = Снаряжение ({0})
-
-a name or an effect
-= название или эффект
 
 # src/fmt/totk.rs
 Shields
@@ -40901,6 +40880,15 @@ data.bin in the USERDATA00 … USERDATA31 and AUTOSAVE folders of Steam\\userdat
 save.sac in the save\\<save name> folders where the game is installed. Alignment runs from 0 (Closed Fist) to 255 (Open Palm), with 128 in the middle. Raising the level here gives no attribute points by itself: set those under Unspent attribute points.
 = save.sac в папках save\<save name> там, где установлена игра. Мировоззрение идёт от 0 (Закрытый кулак) до 255 (Открытая ладонь), середина 128. Повышение уровня здесь само по себе не даёт очков характеристик: задайте их в нераспределённых очках.
 
+This save is a database, which the browser version can't open. The downloaded app can.
+= Это сохранение — база данных, и браузерная версия не может её открыть. Скачанное приложение может.
+
+This is a Flash save (.sol), which the browser version can't open. The downloaded app can.
+= Это сохранение Flash (.sol), и браузерная версия не может его открыть. Скачанное приложение может.
+
+This save is packed with a compression library that the browser version can't use. The downloaded app can open it when a game that has the library is installed (for example Sekiro or a Telltale game).
+= Это сохранение упаковано библиотекой сжатия, которую браузерная версия не может использовать. Скачанное приложение откроет его, если установлена игра с этой библиотекой (например, Sekiro или игра Telltale).
+
 # src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
 
 Flask of Crimson Tears charges
@@ -41346,3 +41334,48 @@ This save ({0} MB) is too big to open as a tree in the browser version, so it is
 
 it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
 = он слишком велик для браузерной версии ({0} МБ, а предел {1} МБ). Используйте для него настольное приложение.
+
+From 0% (empty) to 100% (full).
+= От 0 % (пусто) до 100 % (полно).
+
+Grade (0-4)
+= Уровень (0–4)
+
+Move {0}
+= Приём {0}
+
+Under construction
+= Строится
+
+Level comes from experience ({0} for level 99).
+= Уровень определяется опытом ({0} для 99-го уровня).
+
+Drinking
+= Выпивка
+
+Reading
+= Чтение
+
+Horsemanship
+= Верховая езда
+
+Pickpocketing
+= Карманные кражи
+
+Mace
+= Булава
+
+{0} by enemies
+= от врагов: {0}
+
+{0} by players
+= от игроков: {0}
+
+Backpack slots
+= Ячейки рюкзака
+
+House upgrades
+= Улучшения дома
+
+Deepest mine level
+= Самый глубокий уровень шахты

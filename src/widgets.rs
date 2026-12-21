@@ -39,6 +39,19 @@ pub fn named(resp: Response, typ: egui::WidgetType, name: &str) -> Response {
     resp
 }
 
+/// True on the first frame a window is drawn after being closed: where its first control takes
+/// the keyboard, so Tab starts inside the window instead of behind it.
+pub fn just_opened(ctx: &egui::Context, window: &str) -> bool {
+    let id = egui::Id::new(("just_opened", window));
+    let now = ctx.cumulative_pass_nr();
+    let last = ctx.data_mut(|d| {
+        let last = d.get_temp::<u64>(id);
+        d.insert_temp(id, now);
+        last
+    });
+    last.is_none_or(|l| l + 1 < now)
+}
+
 /// A drop-down that tells a screen reader what it is for (egui's names it nothing).
 pub trait ComboNamed {
     fn show_named<R>(self, ui: &mut Ui, name: impl AsRef<str>, add: impl FnOnce(&mut Ui) -> R) -> egui::InnerResponse<Option<R>>;

@@ -10,6 +10,9 @@
 - Torment: Tides of Numenera: new screen for shins, XP, health and stat pools of the whole party, and supplies.
 - Vampyr: new screen for shillings, XP, health, blood, ammunition, serums and crafting materials.
 - Might and Magic VII: new screen for gold, food, classes, attributes, resistances, skills and spells.
+- Browser version: Minecraft Bedrock worlds now open. Before, they stopped the page.
+- Browser version: the XCOM 2 profile file no longer stops the page.
+- Browser version: saves it can't open now say so and point to the download.
 - Elden Ring: weapons, armor and Ashes of War you add are registered in the save the way the game does it. You can now remove any item that isn't equipped, quantities stop at the most the game lets you carry or store, Shadow of the Erdtree weapon types can be upgraded, and the item lists open on more characters.
 - Elden Ring: set flask charges and level, the Wondrous Physick's tears, the equipped Great Rune and Talisman Pouches. Fit Ashes of War on weapons, and tick the bell bearings the Twin Maiden Husks have.
 - Graveyard Keeper: edit technology points, energy and the counts of the items you carry.
@@ -29,6 +32,8 @@
 - Deltarune: items, gear, storage and spells are listed by name, including in Chapter 2 and later.
 - Minecraft Java and Bedrock: fill empty slots, swap or remove items, and add or remove enchantments in the inventory, armour slots and ender chest. The player's position, the game rules and a Repair all items button are new too.
 - Big saves open in about half the time and use far less memory, so more late-game X4: Foundations saves open in full. The browser version says when a file is too big for it.
+- Screen readers now read the name of more fields, and Preferences and the Save manager start with the keyboard on their first control.
+- More names are translated, RimWorld needs show as percentages, and Tears of the Kingdom lists more materials by name.
 
 ## 0.9.15
 

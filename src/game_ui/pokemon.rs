@@ -139,9 +139,9 @@ fn mon_card(ui: &mut Ui, cx: &mut GameCtx, p: &str, id: &str) {
         }
         ui.horizontal_wrapped(|ui| {
             ui.style_mut().override_font_id = Some(crate::theme::font(crate::theme::size::PANEL));
-            cx.editor(ui, &sub("Species"), 170.0);
+            cx.editor_named(ui, &sub("Species"), 170.0, &tr("Species"));
             ui.label(crate::i18n::tr("Lv"));
-            cx.editor(ui, &sub("Level"), 44.0);
+            cx.editor_named(ui, &sub("Level"), 44.0, &tr("Level"));
         });
         ui.horizontal_wrapped(|ui| {
             for (k, c) in [("Shiny", Color32::from_rgb(200, 160, 40)), ("Egg", Color32::from_rgb(120, 160, 120))] {
@@ -179,15 +179,15 @@ fn mon_card(ui: &mut Ui, cx: &mut GameCtx, p: &str, id: &str) {
                     if cx.get(&mv).is_none() {
                         continue;
                     }
-                    cx.editor(ui, &mv, 140.0);
+                    cx.editor_named(ui, &mv, 140.0, &trf("Move {0}", &[&i]));
                     ui.horizontal(|ui| {
                         ui.weak(crate::i18n::tr("PP"));
-                        cx.editor(ui, &sub2("Moves", &format!("PP {i}")), 36.0);
+                        cx.editor_named(ui, &sub2("Moves", &format!("PP {i}")), 36.0, &format!("{}, {}", trf("Move {0}", &[&i]), tr("PP")));
                     });
                     ui.horizontal(|ui| {
                         if cx.get(&sub2("Moves", &format!("PP Ups {i}"))).is_some() {
                             ui.weak(tr("Ups"));
-                            cx.editor(ui, &sub2("Moves", &format!("PP Ups {i}")), 30.0);
+                            cx.editor_named(ui, &sub2("Moves", &format!("PP Ups {i}")), 30.0, &format!("{}, {}", trf("Move {0}", &[&i]), tr("Ups")));
                         }
                     });
                     ui.end_row();
@@ -246,11 +246,11 @@ fn bag_pocket(ui: &mut Ui, cx: &mut GameCtx, p: &str, t: usize) {
             for k in &shown[range] {
                 let sp = join(p, k);
                 ui.weak(k.as_str());
-                cx.editor(ui, &format!("{sp}/Item"), item_w);
+                cx.editor_named(ui, &format!("{sp}/Item"), item_w, k);
                 ui.horizontal(|ui| {
                     if cx.get(&format!("{sp}/Quantity")).is_some() {
                         ui.weak("\u{00D7}");
-                        cx.editor(ui, &format!("{sp}/Quantity"), 50.0);
+                        cx.editor_named(ui, &format!("{sp}/Quantity"), 50.0, k);
                     }
                 });
                 ui.end_row();

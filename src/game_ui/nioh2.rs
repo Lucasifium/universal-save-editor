@@ -22,7 +22,7 @@ pub fn gear(ui: &mut Ui, cx: &mut GameCtx) {
     panel(ui, &trf("Gear ({0})", &[&n]), |ui| {
         let names: Vec<String> = groups.iter().map(|(g, m)| format!("{} ({})", tr_any(g), m.len())).collect();
         let (group, pieces) = groups[tabs(ui, "nioh2_gear", &names).min(groups.len() - 1)];
-        let q = filter_box(ui, "nioh2_gear_q", tr("a name or an effect"));
+        let q = filter_box(ui, "nioh2_gear_q", tr("Type to filter…"));
         let mut rows: Vec<(&String, &Value)> = pieces
             .iter()
             .filter(|(name, p)| {

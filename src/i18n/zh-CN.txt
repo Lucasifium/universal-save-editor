@@ -7305,7 +7305,7 @@ Human players
 = 人类玩家
 
 Humanity
-= Humanity
+= 人性
 
 Humanity gained
 = 获得的 Humanity
@@ -12469,9 +12469,6 @@ career/playerAttributes.json inside a career save slot's newest autosave folder 
 carried
 = 携带中
 
-chest name or item
-= 箱子名称或物品
-
 count
 = 数量
 
@@ -12498,12 +12495,6 @@ generalprogress.bepis in the save slot folder. Each weapon variant is 1 when own
 
 in hand
 = 持有
-
-item
-= 物品
-
-item name
-= 物品名称
 
 level {0} at {1}
 = {1} 时等级 {0}
@@ -13002,7 +12993,7 @@ Steps
 = 步数
 
 Vigor
-= 力量
+= 生命力
 
 Slot 1: party
 = 存档位 1:队伍
@@ -36865,9 +36856,6 @@ Hatchet
 Onmyo magic
 = 阴阳术
 
-Proficiency experience
-= 熟练度经验
-
 Samurai
 = 武士
 
@@ -39540,9 +39528,6 @@ World's game mode
 = 世界的游戏模式
 
 # data/games/nioh-2.toml (items)
-Smithing materials
-= 锻造材料
-
 Soul cores
 = 魂代
 
@@ -39947,9 +39932,6 @@ No needs found.
 Need
 = 需求
 
-From 0 (empty) to 1 (full).
-= 从 0（空）到 1（满）。
-
 Health conditions
 = 健康状况
 
@@ -40046,9 +40028,6 @@ Familiarity
 
 Gear ({0})
 = 装备（{0}）
-
-a name or an effect
-= 名称或效果
 
 # src/fmt/totk.rs
 Shields
@@ -40952,6 +40931,15 @@ data.bin in the USERDATA00 … USERDATA31 and AUTOSAVE folders of Steam\\userdat
 save.sac in the save\\<save name> folders where the game is installed. Alignment runs from 0 (Closed Fist) to 255 (Open Palm), with 128 in the middle. Raising the level here gives no attribute points by itself: set those under Unspent attribute points.
 = 位于游戏安装目录 save\<save name> 文件夹中的 save.sac。阵营从 0（闭拳）到 255（开掌），128 为中间。在此提高等级不会附带属性点：请在未使用的属性点中设置。
 
+This save is a database, which the browser version can't open. The downloaded app can.
+= 此存档是一个数据库，浏览器版无法打开。下载版可以打开。
+
+This is a Flash save (.sol), which the browser version can't open. The downloaded app can.
+= 这是 Flash 存档（.sol），浏览器版无法打开。下载版可以打开。
+
+This save is packed with a compression library that the browser version can't use. The downloaded app can open it when a game that has the library is installed (for example Sekiro or a Telltale game).
+= 此存档使用了浏览器版无法使用的压缩库。安装了带有该库的游戏（例如《只狼》或 Telltale 的游戏）时，下载版可以打开它。
+
 # src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
 
 Flask of Crimson Tears charges
@@ -41397,3 +41385,48 @@ This save ({0} MB) is too big to open as a tree in the browser version, so it is
 
 it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
 = 文件对浏览器版本来说太大（{0} MB，上限为 {1} MB）。请使用桌面版应用打开它。
+
+From 0% (empty) to 100% (full).
+= 从 0%（空）到 100%（满）。
+
+Grade (0-4)
+= 等级（0-4）
+
+Move {0}
+= 招式 {0}
+
+Under construction
+= 建造中
+
+Level comes from experience ({0} for level 99).
+= 等级由经验值决定（99级需要{0}）。
+
+Drinking
+= 酒量
+
+Reading
+= 阅读
+
+Horsemanship
+= 马术
+
+Pickpocketing
+= 扒窃
+
+Mace
+= 钉锤
+
+{0} by enemies
+= 被敌人击杀{0}次
+
+{0} by players
+= 被玩家击杀{0}次
+
+Backpack slots
+= 背包格数
+
+House upgrades
+= 房屋升级
+
+Deepest mine level
+= 矿井最深层数

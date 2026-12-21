@@ -7288,7 +7288,7 @@ Human players
 = Jugadores humanos
 
 Humanity
-= Humanity
+= Humanidad
 
 Humanity gained
 = Humanity obtenida
@@ -12433,9 +12433,6 @@ career/playerAttributes.json inside a career save slot's newest autosave folder 
 carried
 = Llevado
 
-chest name or item
-= nombre del cofre u objeto
-
 count
 = cantidad
 
@@ -12462,12 +12459,6 @@ generalprogress.bepis in the save slot folder. Each weapon variant is 1 when own
 
 in hand
 = en mano
-
-item
-= objeto
-
-item name
-= nombre del objeto
 
 level {0} at {1}
 = nivel {0} en {1}
@@ -36806,9 +36797,6 @@ Hatchet
 Onmyo magic
 = Magia onmyo
 
-Proficiency experience
-= Experiencia de competencia
-
 Samurai
 = Samurái
 
@@ -39481,9 +39469,6 @@ World's game mode
 = Modo de juego del mundo
 
 # data/games/nioh-2.toml (items)
-Smithing materials
-= Materiales de herrería
-
 Soul cores
 = Núcleos de alma
 
@@ -39888,9 +39873,6 @@ No needs found.
 Need
 = Necesidad
 
-From 0 (empty) to 1 (full).
-= De 0 (vacío) a 1 (lleno).
-
 Health conditions
 = Estados de salud
 
@@ -39987,9 +39969,6 @@ Familiarity
 
 Gear ({0})
 = Equipo ({0})
-
-a name or an effect
-= un nombre o un efecto
 
 # src/fmt/totk.rs
 Shields
@@ -40893,6 +40872,15 @@ data.bin in the USERDATA00 … USERDATA31 and AUTOSAVE folders of Steam\\userdat
 save.sac in the save\\<save name> folders where the game is installed. Alignment runs from 0 (Closed Fist) to 255 (Open Palm), with 128 in the middle. Raising the level here gives no attribute points by itself: set those under Unspent attribute points.
 = save.sac en las carpetas save\<save name> donde está instalado el juego. El alineamiento va de 0 (Puño Cerrado) a 255 (Palma Abierta), con 128 en el centro. Subir el nivel aquí no da puntos de atributo por sí solo: ponlos en los puntos de atributo sin gastar.
 
+This save is a database, which the browser version can't open. The downloaded app can.
+= Esta partida es una base de datos que la versión del navegador no puede abrir. La aplicación descargada sí puede.
+
+This is a Flash save (.sol), which the browser version can't open. The downloaded app can.
+= Esta es una partida de Flash (.sol), que la versión del navegador no puede abrir. La aplicación descargada sí puede.
+
+This save is packed with a compression library that the browser version can't use. The downloaded app can open it when a game that has the library is installed (for example Sekiro or a Telltale game).
+= Esta partida está empaquetada con una biblioteca de compresión que la versión del navegador no puede usar. La aplicación descargada puede abrirla si hay instalado un juego que tenga la biblioteca (por ejemplo, Sekiro o un juego de Telltale).
+
 # src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
 
 Flask of Crimson Tears charges
@@ -41338,3 +41326,48 @@ This save ({0} MB) is too big to open as a tree in the browser version, so it is
 
 it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
 = es demasiado grande para la versión del navegador ({0} MB, y el máximo es {1} MB). Usa la aplicación de escritorio para este.
+
+From 0% (empty) to 100% (full).
+= De 0 % (vacío) a 100 % (lleno).
+
+Grade (0-4)
+= Grado (0-4)
+
+Move {0}
+= Movimiento {0}
+
+Under construction
+= En construcción
+
+Level comes from experience ({0} for level 99).
+= El nivel sale de la experiencia ({0} para el nivel 99).
+
+Drinking
+= Bebida
+
+Reading
+= Lectura
+
+Horsemanship
+= Equitación
+
+Pickpocketing
+= Carterismo
+
+Mace
+= Maza
+
+{0} by enemies
+= {0} por enemigos
+
+{0} by players
+= {0} por jugadores
+
+Backpack slots
+= Huecos de la mochila
+
+House upgrades
+= Mejoras de la casa
+
+Deepest mine level
+= Nivel más profundo de la mina
