@@ -3781,9 +3781,6 @@ A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for yo
 A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.
 = Un archivo de Slot o Autosave en la carpeta SaveGames. La chatarra y las piezas de arma son el almacén compartido del Arca; cada miembro del escuadrón tiene su propio nivel, salud y puntos de mutación.
 
-A Switch save from an emulator or a dump (bf3game*.sav). Gold, play time, each character's level and experience, and the cylinder, gem and collectible amounts.
-= Una partida de Switch de un emulador o volcado (bf3game*.sav). Oro, tiempo de juego, nivel y experiencia de cada personaje, y las cantidades de cilindros, gemas y coleccionables.
-
 A Switch system_data.bin (decrypted). Gold, tickets, hammers, snacks, SP and the spirit board item counts.
 = Un system_data.bin de Switch (descifrado). Oro, entradas, martillos, aperitivos, SP y las cantidades de objetos del tablero de espíritus.
 
@@ -6918,9 +6915,6 @@ Gear is shown with its slot, marks and serial check; its parts need the game's i
 
 Gearbox damage
 = Daño de la caja de cambios
-
-Gem crystals
-= Cristales de gema
 
 Geralt of Rivia
 = Geralt de Rivia
@@ -28213,9 +28207,6 @@ Game screen: gold, level, experience, HP, MP, knife and clock upgrades, the seve
 Game screen: gold, level, experience, the four attributes and the attribute and passive skill points to spend, difficulty and league, from a character file. Checked on a public save
 = Pantalla del juego: oro, nivel, experiencia, los cuatro atributos y los puntos de atributo y de habilidad pasiva por gastar, dificultad y liga, de un archivo de personaje. Comprobado con una partida pública
 
-Game screen: gold, play time, every character's level, experience and bonus experience, and the amounts of ether cylinders, gem crystals and collectibles (by id, up to the game's stack size). Checked on a public save
-= Pantalla del juego: oro, tiempo de juego, el nivel, experiencia y experiencia de bonificación de cada personaje, y las cantidades de cilindros de éter, cristales de gema y coleccionables (por id, hasta el tamaño de pila del juego). Comprobado con una partida pública
-
 Game screen: gold, popularity, karma, experience and the whole inventory (ingredients, crafted potions). The .pcsave is decoded to JSON and encoded again on save. Checked on a public save
 = Pantalla del juego: oro, popularidad, karma, experiencia y todo el inventario (ingredientes, pociones elaboradas). El .pcsave se decodifica a JSON y se vuelve a codificar al guardar. Comprobado con una partida pública
 
@@ -28380,9 +28371,6 @@ Game screen: money, coins, Battle Points, badges and the difficulty; every Poké
 
 Game screen: money, each ranger's level, XP, hit points, attributes, skills by name and unspent points, item quantities, fame and faction reputation; unpacked (LZF) and packed again on save.
 = Pantalla del juego: dinero, el nivel, XP, puntos de golpe, atributos, habilidades por nombre y puntos sin gastar de cada ranger, cantidades de objetos, fama y reputación de facción; se desempaqueta (LZF) y se vuelve a empaquetar al guardar.
-
-Game screen: money, experience (with the level it gives), item and material counts, weapon levels, and Max crafting materials. Checked on a real save
-= Pantalla del juego: dinero, experiencia (con el nivel que da), cantidades de objetos y materiales, niveles de armas, y «Materiales de fabricación al máximo». Comprobado con una partida real
 
 Game screen: money, experience and skill orbs for each of the five playable characters. The save has no checksum. Checked on a public save
 = Pantalla del juego: dinero, experiencia y orbes de habilidad de cada uno de los cinco personajes jugables. La partida no tiene suma de verificación. Comprobado con una partida pública
@@ -40104,6 +40092,30 @@ Magic and abilities
 
 Learn all magic
 = Aprender toda la magia
+
+Game screen: gold, Nopon Coins, ether cylinders, every character's level and experience, class ranks and unlocks, gem levels, collectibles and accessories by name, and Max crafting materials (99 each)
+= Pantalla del juego: oro, monedas nopon, cilindros de éter, nivel y experiencia de cada personaje, rangos y desbloqueo de clases, niveles de gemas, coleccionables y accesorios por nombre, y Materiales al máximo (99 de cada uno)
+
+Game screen: money, experience (with the level it gives), every item and material by name, weapons and their levels, plug-in chips, and Max crafting materials
+= Pantalla del juego: dinero, experiencia (con el nivel que da), todos los objetos y materiales por nombre, armas y sus niveles, chips de mejora y Materiales al máximo
+
+Class ranks
+= Rangos de clase
+
+Nopon Coins (Silver)
+= Monedas nopon (plata)
+
+Nopon Coins (Gold)
+= Monedas nopon (oro)
+
+A Switch save from an emulator or a dump (bf3game*.sav).
+= Una partida de Switch de un emulador o un volcado (bf3game*.sav).
+
+Sets everything gem recipes use to 99, the most the game holds. Quest items are left alone.
+= Pone a 99, el máximo del juego, todo lo que usan las recetas de gemas. Los objetos de misión no se tocan.
+
+Set a class at 0 to 1 to unlock it. Ranks stop at 10 until the class is ascended in the game, then at 20. Classes nobody has yet come with their hero.
+= Cambia una clase de 0 a 1 para desbloquearla. El rango llega a 10 hasta que la clase asciende en el juego, y luego a 20. Las clases que nadie tiene aún llegan con su héroe.
 
 Set A
 = Conjunto A

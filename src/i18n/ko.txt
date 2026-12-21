@@ -3781,9 +3781,6 @@ A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for yo
 A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.
 = SaveGames 폴더의 Slot 또는 Autosave 파일입니다. 고철과 무기 부품은 방주의 공용 재고이며, 각 분대원은 자신의 레벨, 체력, 돌연변이 포인트를 가집니다.
 
-A Switch save from an emulator or a dump (bf3game*.sav). Gold, play time, each character's level and experience, and the cylinder, gem and collectible amounts.
-= 에뮬레이터 또는 덤프의 Switch 세이브(bf3game*.sav). 골드, 플레이 시간, 각 캐릭터의 레벨과 경험치, 실린더, 보석, 수집품 수량을 편집합니다.
-
 A Switch system_data.bin (decrypted). Gold, tickets, hammers, snacks, SP and the spirit board item counts.
 = Switch system_data.bin(복호화됨). 골드, 티켓, 해머, 간식, SP, 정령 보드 아이템 개수를 편집합니다.
 
@@ -6940,9 +6937,6 @@ Gear is shown with its slot, marks and serial check; its parts need the game's i
 
 Gearbox damage
 = 변속기 손상
-
-Gem crystals
-= 보석 결정
 
 Geralt of Rivia
 = Geralt of Rivia
@@ -28208,9 +28202,6 @@ Game screen: gold, level, experience, HP, MP, knife and clock upgrades, the seve
 Game screen: gold, level, experience, the four attributes and the attribute and passive skill points to spend, difficulty and league, from a character file. Checked on a public save
 = 게임 화면: 캐릭터 파일의 골드, 레벨, 경험치, 네 가지 속성, 사용할 속성 및 패시브 스킬 포인트, 난이도, 리그. 공개 세이브로 확인했습니다
 
-Game screen: gold, play time, every character's level, experience and bonus experience, and the amounts of ether cylinders, gem crystals and collectibles (by id, up to the game's stack size). Checked on a public save
-= 게임 화면: 골드, 플레이 시간, 모든 캐릭터의 레벨, 경험치, 보너스 경험치, 에테르 실린더, 보석 결정, 수집품의 수량(id별, 게임의 스택 크기까지). 공개 세이브로 확인했습니다
-
 Game screen: gold, popularity, karma, experience and the whole inventory (ingredients, crafted potions). The .pcsave is decoded to JSON and encoded again on save. Checked on a public save
 = 게임 화면: 골드, 인기도, 카르마, 경험치와 전체 인벤토리(재료, 제작한 포션), 식물, 버섯. .pcsave는 JSON으로 디코딩하고 저장할 때 다시 인코딩합니다. 공개 세이브로 확인했습니다
 
@@ -28375,9 +28366,6 @@ Game screen: money, coins, Battle Points, badges and the difficulty; every Poké
 
 Game screen: money, each ranger's level, XP, hit points, attributes, skills by name and unspent points, item quantities, fame and faction reputation; unpacked (LZF) and packed again on save.
 = 게임 화면: 돈, 각 레인저의 레벨, XP, 체력, 속성, 이름별 스킬과 미사용 포인트, 아이템 수량, 명성, 진영 평판. 압축 해제(LZF) 후 저장할 때 다시 압축합니다.
-
-Game screen: money, experience (with the level it gives), item and material counts, weapon levels, and Max crafting materials. Checked on a real save
-= 게임 화면: 돈, 경험치(그에 따른 레벨 포함), 아이템 및 재료 개수, 무기 레벨, 그리고 제작 재료 최대로. 실제 세이브로 확인했습니다
 
 Game screen: money, experience and skill orbs for each of the five playable characters. The save has no checksum. Checked on a public save
 = 게임 화면: 플레이 가능한 다섯 캐릭터 각각의 돈, 경험치, 스킬 오브. 세이브에 체크섬이 없습니다. 공개 세이브로 확인했습니다
@@ -40117,6 +40105,30 @@ Magic and abilities
 
 Learn all magic
 = 모든 마법 습득
+
+Game screen: gold, Nopon Coins, ether cylinders, every character's level and experience, class ranks and unlocks, gem levels, collectibles and accessories by name, and Max crafting materials (99 each)
+= 게임 화면: 골드, 노폰 코인, 에테르 실린더, 각 캐릭터의 레벨과 경험치, 클래스 랭크와 해금, 젬 레벨, 이름으로 표시되는 수집품과 액세서리, 제작 재료 최대(각 99)
+
+Game screen: money, experience (with the level it gives), every item and material by name, weapons and their levels, plug-in chips, and Max crafting materials
+= 게임 화면: 돈, 경험치(해당 레벨 표시), 이름으로 표시되는 모든 아이템과 재료, 무기와 레벨, 플러그인 칩, 제작 재료 최대
+
+Class ranks
+= 클래스 랭크
+
+Nopon Coins (Silver)
+= 노폰 코인(은)
+
+Nopon Coins (Gold)
+= 노폰 코인(금)
+
+A Switch save from an emulator or a dump (bf3game*.sav).
+= 에뮬레이터 또는 덤프한 Switch 세이브(bf3game*.sav)입니다.
+
+Sets everything gem recipes use to 99, the most the game holds. Quest items are left alone.
+= 젬 제작에 쓰는 모든 재료를 게임 최대치인 99로 설정합니다. 퀘스트 아이템은 그대로 둡니다.
+
+Set a class at 0 to 1 to unlock it. Ranks stop at 10 until the class is ascended in the game, then at 20. Classes nobody has yet come with their hero.
+= 0인 클래스를 1로 바꾸면 해금됩니다. 랭크는 게임에서 클래스 상한을 해제하기 전에는 10, 이후에는 20까지입니다. 아직 아무도 없는 클래스는 해당 히어로와 함께 얻습니다.
 
 Set A
 = 세트 A

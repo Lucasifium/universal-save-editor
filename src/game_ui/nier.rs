@@ -106,7 +106,7 @@ fn chips(ui: &mut Ui, cx: &mut GameCtx) {
     used.retain(|(_, name)| q.is_empty() || name.to_lowercase().contains(&q));
     let is_new = |cx: &GameCtx, n: usize| cx.baseline.pointer(&at(n, "Chip")).and_then(Value::as_str) == Some(NO_CHIP);
     used.sort_by_key(|(n, _)| (!is_new(cx, *n), *n));
-    let area = egui::ScrollArea::vertical().show_list(ui, "nier_chips", 420.0, |ui| {
+    let area = egui::ScrollArea::both().show_list(ui, "nier_chips", 420.0, |ui| {
         egui::Grid::new("nier_chip_grid").num_columns(4).spacing([14.0, 4.0]).striped(true).show(ui, |ui| {
             header_row(ui, "nier_chips", [tr("Chip"), tr("Level"), tr("Storage cost"), tr("Installed in")]);
             for (n, _) in used {

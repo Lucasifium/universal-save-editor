@@ -3779,9 +3779,6 @@ A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for yo
 A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.
 = SaveGames 資料夾中的 Slot 或 Autosave 檔案。廢料和武器零件是方舟的共享庫存；每名小隊成員都有各自的等級、生命值和變異點數。
 
-A Switch save from an emulator or a dump (bf3game*.sav). Gold, play time, each character's level and experience, and the cylinder, gem and collectible amounts.
-= 來自模擬器或轉儲的 Switch 存檔（bf3game*.sav）。金幣、遊戲時間、各角色的等級和經驗，以及圓筒、寶石和收集品的數量。
-
 A Switch system_data.bin (decrypted). Gold, tickets, hammers, snacks, SP and the spirit board item counts.
 = Switch 的 system_data.bin（已解密）。金幣、門票、錘子、零食、SP 以及靈魂板道具的數量。
 
@@ -6938,9 +6935,6 @@ Gear is shown with its slot, marks and serial check; its parts need the game's i
 
 Gearbox damage
 = 變速箱損壞
-
-Gem crystals
-= 寶石水晶
 
 Geralt of Rivia
 = 利維亞的傑洛特
@@ -28266,9 +28260,6 @@ Game screen: gold, level, experience, HP, MP, knife and clock upgrades, the seve
 Game screen: gold, level, experience, the four attributes and the attribute and passive skill points to spend, difficulty and league, from a character file. Checked on a public save
 = 遊戲畫面：來自角色檔案的金幣、等級、經驗、四項屬性、可用的屬性點和被動技能點、難度和聯賽。已在公開存檔上檢查
 
-Game screen: gold, play time, every character's level, experience and bonus experience, and the amounts of ether cylinders, gem crystals and collectibles (by id, up to the game's stack size). Checked on a public save
-= 遊戲畫面：金幣、遊戲時間、每位角色的等級、經驗和額外經驗，以及 ether cylinder、gem crystal 和收藏品的數量（按 ID，最多到遊戲的堆疊上限）。已在公開存檔上檢查
-
 Game screen: gold, popularity, karma, experience and the whole inventory (ingredients, crafted potions). The .pcsave is decoded to JSON and encoded again on save. Checked on a public save
 = 遊戲畫面：金幣、人氣、業力、經驗和整個物品欄（原料、已製作的藥水）。.pcsave 會被解碼為 JSON，並在儲存時重新編碼。已在公開存檔上檢查
 
@@ -28433,9 +28424,6 @@ Game screen: money, coins, Battle Points, badges and the difficulty; every Poké
 
 Game screen: money, each ranger's level, XP, hit points, attributes, skills by name and unspent points, item quantities, fame and faction reputation; unpacked (LZF) and packed again on save.
 = 遊戲畫面：金錢、每位遊俠的等級、XP、生命值、屬性、按名稱列出的技能和未分配點數、物品數量、名望和派系聲望；會解包（LZF），並在儲存時重新打包。
-
-Game screen: money, experience (with the level it gives), item and material counts, weapon levels, and Max crafting materials. Checked on a real save
-= 遊戲畫面：金錢、經驗（及其對應的等級）、物品和材料數量、武器等級，以及「製作材料拉滿」。已在真實存檔上檢查
 
 Game screen: money, experience and skill orbs for each of the five playable characters. The save has no checksum. Checked on a public save
 = 遊戲畫面：五位可玩角色各自的金錢、經驗和技能寶珠。該存檔沒有總和檢查碼。已在公開存檔上檢查
@@ -40164,6 +40152,30 @@ Magic and abilities
 
 Learn all magic
 = 學會全部魔法
+
+Game screen: gold, Nopon Coins, ether cylinders, every character's level and experience, class ranks and unlocks, gem levels, collectibles and accessories by name, and Max crafting materials (99 each)
+= 遊戲畫面：金幣、諾彭硬幣、乙太氣瓶、每個角色的等級和經驗值、職業等級與解鎖、寶石等級、按名稱列出的收集品和飾品，以及製作材料全滿（各99）
+
+Game screen: money, experience (with the level it gives), every item and material by name, weapons and their levels, plug-in chips, and Max crafting materials
+= 遊戲畫面：金錢、經驗值（附對應等級）、按名稱列出的所有道具和素材、武器及其等級、插件晶片，以及製作材料全滿
+
+Class ranks
+= 職業等級
+
+Nopon Coins (Silver)
+= 諾彭硬幣（銀）
+
+Nopon Coins (Gold)
+= 諾彭硬幣（金）
+
+A Switch save from an emulator or a dump (bf3game*.sav).
+= 來自模擬器或匯出的 Switch 存檔（bf3game*.sav）。
+
+Sets everything gem recipes use to 99, the most the game holds. Quest items are left alone.
+= 將寶石配方用到的所有材料設為遊戲上限99。任務物品保持不變。
+
+Set a class at 0 to 1 to unlock it. Ranks stop at 10 until the class is ascended in the game, then at 20. Classes nobody has yet come with their hero.
+= 將為0的職業設為1即可解鎖。在遊戲中突破該職業之前等級上限為10，之後為20。尚無人擁有的職業會隨對應的英雄加入。
 
 Set A
 = A組

@@ -1012,6 +1012,7 @@ mod tests {
             let back = parse(&out).unwrap();
             let diff: Vec<_> = back.editable.keys().filter(|p| back.view.pointer(p) != doc.view.pointer(p)).map(|p| (p, back.view.pointer(p), doc.view.pointer(p))).collect();
             assert!(diff.is_empty(), "{}: {diff:?}", f.display());
+            assert!(back.view == doc.view, "{}: reads back as edited", f.display());
             if let Ok(dir) = std::env::var("FF12_OUT") {
                 std::fs::write(std::path::Path::new(&dir).join(f.file_name().unwrap()), pack(turn, &out).unwrap()).unwrap();
             }
