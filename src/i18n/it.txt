@@ -33161,7 +33161,7 @@ Survival and crafting
 = Sopravvivenza e creazione
 
 The badge beside each game says how far editing goes: Screen (a screen of its own), Values (every value by name) or Hex (find a number you know, then change it).
-= Il badge accanto a ogni gioco indica fin dove arriva la modifica: Screen (una schermata dedicata), Values (ogni valore per nome) o Hex (trova un numero che conosci, poi modificalo).
+= Il badge accanto a ogni gioco indica fin dove arriva la modifica: Schermo (una schermata dedicata), Valori (ogni valore per nome) o Hex (trova un numero che conosci, poi modificalo).
 
 The most this field takes. Click to set it to {0}.
 = Il massimo accettato da questo campo. Fai clic per impostarlo a {0}.
@@ -42796,3 +42796,20 @@ Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unit
 Ren'Py persistent data
 = Dati condivisi di Ren'Py
 
+Minor
+= Minore
+
+Left arm
+= Braccio sinistro
+
+Right arm
+= Braccio destro
+
+Left leg
+= Gamba sinistra
+
+Right leg
+= Gamba destra
+
+This map file only holds the copy of JC Denton from when he last left this map; the game loads him from the map you were on when saving (its name is in SaveInfo.dxs in the same folder). Open that map's .dxs file to edit him; this copy is shown read-only.
+= Questo file di mappa contiene solo la copia di JC Denton di quando ha lasciato questa mappa l'ultima volta; il gioco lo carica dalla mappa in cui eri al momento del salvataggio (il nome è in SaveInfo.dxs, nella stessa cartella). Apri il file .dxs di quella mappa per modificarlo; questa copia è di sola lettura.

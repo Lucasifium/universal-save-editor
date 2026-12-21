@@ -33161,7 +33161,7 @@ Survival and crafting
 = 생존 및 제작
 
 The badge beside each game says how far editing goes: Screen (a screen of its own), Values (every value by name) or Hex (find a number you know, then change it).
-= 각 게임 옆의 배지는 편집 범위를 나타냅니다: Screen(전용 화면), Values(모든 값을 이름으로), Hex(아는 숫자를 찾아 변경).
+= 각 게임 옆의 배지는 편집 범위를 나타냅니다: 화면(전용 화면), 값(모든 값을 이름으로), Hex(아는 숫자를 찾아 변경).
 
 The most this field takes. Click to set it to {0}.
 = 이 필드에 입력할 수 있는 최댓값입니다. 클릭하면 {0}(으)로 설정됩니다.
@@ -42798,3 +42798,20 @@ Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unit
 Ren'Py persistent data
 = Ren'Py 공유 데이터
 
+Minor
+= 마이너
+
+Left arm
+= 왼팔
+
+Right arm
+= 오른팔
+
+Left leg
+= 왼다리
+
+Right leg
+= 오른다리
+
+This map file only holds the copy of JC Denton from when he last left this map; the game loads him from the map you were on when saving (its name is in SaveInfo.dxs in the same folder). Open that map's .dxs file to edit him; this copy is shown read-only.
+= 이 맵 파일에는 JC Denton이 이 맵을 마지막으로 떠났을 때의 사본만 있습니다. 게임은 저장할 때 있던 맵에서 불러옵니다(이름은 같은 폴더의 SaveInfo.dxs에 있습니다). 편집하려면 그 맵의 .dxs 파일을 여세요. 이 사본은 읽기 전용입니다.

@@ -42778,3 +42778,20 @@ Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unit
 Ren'Py persistent data
 = Ren'Pyの共有データ
 
+Minor
+= 小
+
+Left arm
+= 左腕
+
+Right arm
+= 右腕
+
+Left leg
+= 左脚
+
+Right leg
+= 右脚
+
+This map file only holds the copy of JC Denton from when he last left this map; the game loads him from the map you were on when saving (its name is in SaveInfo.dxs in the same folder). Open that map's .dxs file to edit him; this copy is shown read-only.
+= このマップファイルには、JC Dentonが最後にこのマップを離れた時点のコピーしかありません。ゲームは、セーブした時にいたマップから読み込みます（マップ名は同じフォルダーのSaveInfo.dxsにあります）。編集するにはそのマップの.dxsファイルを開いてください。このコピーは読み取り専用です。

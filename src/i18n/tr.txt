@@ -33158,7 +33158,7 @@ Survival and crafting
 = Hayatta kalma ve üretim
 
 The badge beside each game says how far editing goes: Screen (a screen of its own), Values (every value by name) or Hex (find a number you know, then change it).
-= Her oyunun yanındaki rozet, düzenlemenin ne kadar ileri gittiğini gösterir: Screen (kendine ait bir ekran), Values (her değer adıyla) veya Hex (bildiğiniz bir sayıyı bulun, sonra değiştirin).
+= Her oyunun yanındaki rozet, düzenlemenin ne kadar ileri gittiğini gösterir: Ekran (kendine ait bir ekran), Değerler (her değer adıyla) veya Hex (bildiğiniz bir sayıyı bulun, sonra değiştirin).
 
 The most this field takes. Click to set it to {0}.
 = Bu alanın kabul ettiği en yüksek değer. {0} yapmak için tıklayın.
@@ -42633,3 +42633,20 @@ Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unit
 Ren'Py persistent data
 = Ortak Ren'Py verileri
 
+Minor
+= Küçük
+
+Left arm
+= Sol kol
+
+Right arm
+= Sağ kol
+
+Left leg
+= Sol bacak
+
+Right leg
+= Sağ bacak
+
+This map file only holds the copy of JC Denton from when he last left this map; the game loads him from the map you were on when saving (its name is in SaveInfo.dxs in the same folder). Open that map's .dxs file to edit him; this copy is shown read-only.
+= Bu harita dosyası yalnızca JC Denton'ın bu haritadan son ayrıldığı andaki kopyasını tutar; oyun onu kaydederken bulunduğunuz haritadan yükler (adı aynı klasördeki SaveInfo.dxs dosyasındadır). Düzenlemek için o haritanın .dxs dosyasını açın; bu kopya salt okunur gösterilir.

@@ -67,8 +67,8 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     if !live {
         notice(
             ui,
-            "This map file only holds the copy of JC Denton from when he last left this map; the game loads him from the map you were on when saving \
-             (its name is in SaveInfo.dxs in the same folder). Open that map's .dxs file to edit him; this copy is shown read-only.",
+            tr("This map file only holds the copy of JC Denton from when he last left this map; the game loads him from the map you were on when saving \
+             (its name is in SaveInfo.dxs in the same folder). Open that map's .dxs file to edit him; this copy is shown read-only."),
         );
     }
     hero(ui, GOLD, "JC Denton", &subtitle(cx), |ui| {
