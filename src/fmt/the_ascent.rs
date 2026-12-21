@@ -62,7 +62,7 @@ fn structs(d: &[u8], p: &Prop) -> Option<(usize, usize)> {
 fn packed(d: &[u8], player: &[Prop], part: &str) -> Option<Props> {
     let data = get(&props(d, get(player, part)?.at)?.0, "SerializedData")?.clone();
     let size = u32_at(d, data.at)?;
-    if data.ty != "ArrayProperty" || data.end - data.at != size + 4 {
+    if data.ty != "ArrayProperty" || size.checked_add(4) != Some(data.end - data.at) {
         return None;
     }
     let (list, end) = props(d, data.at + 4)?;
@@ -84,14 +84,16 @@ fn read(d: &[u8]) -> Option<TreeDoc> {
         let (slot, next) = props(d, at)?;
         at = next;
         let player = props(d, get(&slot, "PlayerSaveData")?.at)?.0;
-        // An unused slot has no credits.
-        let Some(money) = packed(d, &player, "PlayerCommerceBundle").and_then(|p| int_at(&p, "Credits")) else { continue };
+        // An unused slot has nothing packed into its parts.
+        let Some(wallet) = packed(d, &player, "PlayerCommerceBundle") else { continue };
         let name = format!("Slot {}", i + 1);
         let path = |key: &'static str| ["Characters", name.as_str(), key];
         if let Some(level) = int(d, &player, "PlayerLevel") {
             b.info(&path("Level"), level);
         }
-        b.ranged(&path("Credits"), money, Kind::I32, 0, 99_999_999);
+        if let Some(at) = int_at(&wallet, "Credits") {
+            b.ranged(&path("Credits"), at, Kind::I32, 0, 99_999_999);
+        }
         if let Some(growth) = packed(d, &player, "PlayerProgressionBundle") {
             if let Some(at) = int_at(&growth, "ProficiencyPoints") {
                 // Enough to bring all eight skills to 20.
@@ -126,7 +128,9 @@ fn skills(d: &[u8], growth: &[Prop]) -> Option<Vec<(String, usize)>> {
         let (key, next) = props(d, at)?;
         let (value, next) = props(d, next)?;
         at = next;
-        out.push((text(d, get(&key, "TagName")?.at)?.0, int_at(&value, "Tier")?));
+        if let Some(tier) = int_at(&value, "Tier") {
+            out.push((text(d, get(&key, "TagName")?.at)?.0, tier));
+        }
     }
     Some(out)
 }
