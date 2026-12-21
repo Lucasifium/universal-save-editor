@@ -6,7 +6,7 @@
 pub const PARTY: [&str; 7] = ["Ichiban", "Nanba", "Adachi", "Saeko", "Zhao", "Joon-gi Han", "Eri"];
 
 /// Number, name, most in the bag; sorted by number.
-pub const ITEMS: [(i64, &str, i64); 270] = [
+pub const ITEMS: [(i64, &str, i64); 269] = [
     (3669, "Staminan X", 10),
     (3670, "Staminan XX", 10),
     (3671, "Staminan Royale", 10),
@@ -239,7 +239,6 @@ pub const ITEMS: [(i64, &str, i64); 270] = [
     (5003, "Mysterious Stone", 500),
     (5004, "Impure Lead", 500),
     (5005, "High-purity Lead", 500),
-    (5006, "High-density Metal", 500),
     (5007, "Tungsten", 500),
     (5008, "Nail", 500),
     (5009, "Metal Wire", 500),

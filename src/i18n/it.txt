@@ -39908,11 +39908,11 @@ Magic and abilities
 Learn all magic
 = Impara tutte le magie
 
+Raises the lumber, cloth, metals, glass, plastics, hides, stones, nails and wire in the bag to 500, the most it holds of each. High-density Metal, gems, ingots, insects and key items are left alone.
+= Porta a 500, il massimo della borsa, legname, stoffa, metalli, vetro, plastica, pelli, pietre, chiodi e filo metallico. High-density Metal, gemme, lingotti, insetti e oggetti chiave non vengono toccati.
+
 What the party carries, up to the most the bag holds of each. Items in the item box, gear and key items aren't in this list.
 = Ciò che il gruppo porta con sé, fino al massimo della borsa per ogni oggetto. Gli oggetti nel baule, l'equipaggiamento e gli oggetti chiave non sono in questo elenco.
-
-Raises the lumber, cloth, metals, glass, plastics, hides, stones, nails and wire in the bag to 500, the most it holds of each. Gems, ingots, insects and key items are left alone.
-= Porta a 500, il massimo della borsa, legname, stoffa, metalli, vetro, plastica, pelli, pietre, chiodi e filo metallico. Gemme, lingotti, insetti e oggetti chiave non vengono toccati.
 
 A PC save (data000.sav and the other slots).
 = Un salvataggio PC (data000.sav e gli altri slot).

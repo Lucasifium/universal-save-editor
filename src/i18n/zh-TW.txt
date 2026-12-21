@@ -39900,11 +39900,11 @@ Magic and abilities
 Learn all magic
 = 學會全部魔法
 
+Raises the lumber, cloth, metals, glass, plastics, hides, stones, nails and wire in the bag to 500, the most it holds of each. High-density Metal, gems, ingots, insects and key items are left alone.
+= 將背包中的木材、布料、金屬、玻璃、塑膠、皮革、石頭、釘子和鐵絲提升到 500，即每種的上限。High-density Metal、寶石、金屬錠、昆蟲和關鍵物品不變。
+
 What the party carries, up to the most the bag holds of each. Items in the item box, gear and key items aren't in this list.
 = 隊伍隨身攜帶的物品，每種可設到背包上限。道具箱裡的物品、裝備和關鍵物品不在此清單中。
-
-Raises the lumber, cloth, metals, glass, plastics, hides, stones, nails and wire in the bag to 500, the most it holds of each. Gems, ingots, insects and key items are left alone.
-= 將背包中的木材、布料、金屬、玻璃、塑膠、皮革、石頭、釘子和鐵絲提升到 500，即每種的上限。寶石、金屬錠、昆蟲和關鍵物品不變。
 
 A PC save (data000.sav and the other slots).
 = PC 存檔（data000.sav 及其他欄位）。

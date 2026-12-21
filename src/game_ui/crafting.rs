@@ -82,7 +82,7 @@ pub fn about(game: Game) -> &'static str {
         }
         Game::YakuzaDe => crate::i18n::tr(
             "Raises the lumber, cloth, metals, glass, plastics, hides, stones, nails and wire in the bag to 500, the most \
-             it holds of each. Gems, ingots, insects and key items are left alone.",
+             it holds of each. High-density Metal, gems, ingots, insects and key items are left alone.",
         ),
         Game::Ffxv => {
             "Raises every treasure (the materials used for elemancy and weapon upgrades) to 99, the most one \

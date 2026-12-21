@@ -141,6 +141,18 @@ impl App {
                 l.keep = keep;
             }
         }
+        // Putting a whole list back puts back the values in it too, and keeping one of those
+        // values keeps the list it is in.
+        let within = |l: &Line, of: &Line| match (&l.undo, &of.undo) {
+            (Undo::Value(p), Undo::Value(q)) => p.len() > q.len() && p.starts_with(q.as_str()) && p.as_bytes()[q.len()] == b'/',
+            _ => false,
+        };
+        let moved: Vec<usize> = (0..lines.len()).filter(|&j| j == i || (together.is_some() && lines[j].together == together)).collect();
+        for j in 0..lines.len() {
+            if moved.iter().any(|&m| if keep { within(&lines[m], &lines[j]) } else { within(&lines[j], &lines[m]) }) {
+                lines[j].keep = keep;
+            }
+        }
     }
 
     /// Puts back the changes unticked in the dialog. Returns how many lines were dropped, or
@@ -366,6 +378,19 @@ pub(super) mod tests {
         assert_eq!(lines.iter().map(|l| l.keep).collect::<Vec<_>>(), [false, false, false, true]);
         App::tick_review_line(&mut lines, 2);
         assert_eq!(lines.iter().map(|l| l.keep).collect::<Vec<_>>(), [false, true, true, true]);
+    }
+
+    #[test]
+    fn a_list_and_the_values_in_it_are_ticked_together() {
+        let at = |p: &str| Line { undo: Undo::Value(p.into()), ..l(None) };
+        let keeps = |ls: &[Line]| ls.iter().map(|l| l.keep).collect::<Vec<_>>();
+        let mut lines = vec![at("/bag/0/count"), at("/bag"), at("/bags/0"), at("/bag/1/count")];
+        App::tick_review_line(&mut lines, 1);
+        assert_eq!(keeps(&lines), [false, false, true, false]);
+        App::tick_review_line(&mut lines, 3);
+        assert_eq!(keeps(&lines), [false, true, true, true]);
+        App::tick_review_line(&mut lines, 3);
+        assert_eq!(keeps(&lines), [false, true, true, false]);
     }
 
     /// A save in a fresh folder, with backups beside it and English messages, for one test.

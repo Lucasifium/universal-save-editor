@@ -39905,11 +39905,11 @@ Magic and abilities
 Learn all magic
 = Выучить всю магию
 
+Raises the lumber, cloth, metals, glass, plastics, hides, stones, nails and wire in the bag to 500, the most it holds of each. High-density Metal, gems, ingots, insects and key items are left alone.
+= Поднимает древесину, ткань, металлы, стекло, пластик, кожу, камни, гвозди и проволоку в сумке до 500, предела для каждого материала. High-density Metal, самоцветы, слитки, насекомые и ключевые предметы не меняются.
+
 What the party carries, up to the most the bag holds of each. Items in the item box, gear and key items aren't in this list.
 = То, что несёт отряд, до предела сумки для каждого предмета. Предметов из ящика, снаряжения и ключевых предметов в этом списке нет.
-
-Raises the lumber, cloth, metals, glass, plastics, hides, stones, nails and wire in the bag to 500, the most it holds of each. Gems, ingots, insects and key items are left alone.
-= Поднимает древесину, ткань, металлы, стекло, пластик, кожу, камни, гвозди и проволоку в сумке до 500, предела для каждого материала. Самоцветы, слитки, насекомые и ключевые предметы не меняются.
 
 A PC save (data000.sav and the other slots).
 = Сохранение с ПК (data000.sav и другие ячейки).
