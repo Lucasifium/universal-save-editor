@@ -40056,6 +40056,75 @@ Magic and abilities
 Learn all magic
 = Naucz całej magii
 
+Action
+= Akcja
+
+Clan points
+= Punkty klanu
+
+Each FFXII_0NN file is one save slot. FFXII_000 is the autosave, which is shown only. The bag holds up to 99 of each thing.
+= Każdy plik FFXII_0NN to jedno miejsce zapisu. FFXII_000 to autozapis, który jest tylko wyświetlany. Torba mieści do 99 sztuk każdej rzeczy.
+
+FFXII_001 … (one file per slot)
+= FFXII_001 … (jeden plik na miejsce zapisu)
+
+First job
+= Pierwsza profesja
+
+Second job
+= Druga profesja
+
+Gambit setup
+= Ustawienia gambitów
+
+Gambits
+= Gambity
+
+Game screen: gil and clan points, each character's level, experience, license points, stats, jobs, gear, licenses and gambits, every item, weapon, armor, accessory and piece of loot by name with a Max crafting materials button, and the magicks, technicks and gambits you own. The save is unpacked and packed again with its checksum rewritten; the autosave (slot 000) is shown only
+= Ekran gry: gile i punkty klanu, poziom, doświadczenie, punkty licencji, statystyki, profesje, wyposażenie, licencje i gambity każdej postaci, wszystkie przedmioty, bronie, pancerze, akcesoria i łupy z nazwy z przyciskiem maksymalizacji materiałów oraz posiadane magie, techniki i gambity. Zapis jest rozpakowywany i pakowany ponownie z nową sumą kontrolną; autozapis (miejsce 000) jest tylko wyświetlany
+
+Get all gambits
+= Zdobądź wszystkie gambity
+
+Jobs and gear
+= Profesje i wyposażenie
+
+Learn all licenses
+= Naucz wszystkich licencji
+
+Learn all magicks
+= Naucz wszystkich magii
+
+Learn all technicks
+= Naucz wszystkich technik
+
+License points
+= Punkty licencji
+
+Licenses
+= Licencje
+
+Magick power
+= Moc magii
+
+Magicks
+= Magie
+
+Technicks
+= Techniki
+
+Quickenings, Espers and the second license board are shown only. Pick a second job under Jobs and gear to open the second board.
+= Quickeningi, Espery i druga tablica licencji są tylko wyświetlane. Aby otworzyć drugą tablicę, wybierz drugą profesję w „Profesje i wyposażenie”.
+
+Sets all loot the bazaar makes goods from to 99, the most the bag holds. Teleport Stones and loot for quests are left alone.
+= Ustawia wszystkie łupy, z których bazar tworzy towary, na 99, czyli tyle, ile mieści torba. Kamienie teleportacji i łupy do zadań pozostają bez zmian.
+
+The party gets any gambit, magick or technick you pick here. The character still needs the license to use it.
+= Drużyna otrzymuje każdy wybrany tu gambit, magię lub technikę. Postać nadal potrzebuje licencji, by jej użyć.
+
+This is the game's autosave, which is shown only. Save in the game and open that save to change it.
+= To autozapis gry, który jest tylko wyświetlany. Zapisz w grze i otwórz tamten zapis, aby go zmienić.
+
 Ability {0}
 = Umiejętność {0}
 

@@ -192,7 +192,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>F</strong> (24)</summary>
+<summary><strong>F</strong> (25)</summary>
 
 | Game | Screen |
 |---|---|
@@ -214,6 +214,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Final Fantasy VIII Remastered | Gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards. Saves from the 2000 PC release open too. |
 | Final Fantasy X (HD Remaster, PC) | *Party*: gil, and every character's and aeon's HP, MP, maxima and stats (with and without equipment), AP, Sphere levels, overdrive gauge and mode. *Abilities*: every skill, special, white and black magic per character and aeon, with a learn-all button. *Overdrives*: each character's overdrives and overdrive modes. *Items*: all 112 item slots (item and count, with a set-all-to-99 button) and the key items. *Monster Arena*: how many of each fiend is captured. A save inside a PS2 memory-card image opens the same way. |
 | Final Fantasy X-2 (HD Remaster, PC) | *Gullwings*: gil, item and accessory counts by name, dressphere counts and garment grids, and Yuna, Rikku and Paine's level, experience, HP / MP and stats. |
+| Final Fantasy XII The Zodiac Age | *Party*: gil and clan points, and each character's level, experience, license points and stats. Pick jobs, gear and gambits from lists and tick licenses. Every item, weapon, armor, accessory and piece of loot is listed by name with how many you own, and a **Max crafting materials** button sets bazaar loot to 99. Magicks, technicks and gambits can be ticked too. The autosave (FFXII_000) is shown only. |
 | Final Fantasy XIII | *Party*: gil, each party member's CP, HP, strength and magic, and how many of each item and upgrade component you have, by name. A **Max crafting materials** button fills the components you have to 99. |
 | Final Fantasy XV (Windows Edition) | *Party*: gil, ability points and medals. Every character's level, HP / MP and stats, the experience waiting to be banked at the next rest, total experience and kills. Item amounts in every bag by name, with a **Max crafting materials** button that fills every treasure to 99. |
 | Final Fantasy XVI (PC) | *Clive*: gil and Ability Points, with level and max HP shown. Every consumable and material you have picked up, with a **Max crafting materials** button (99, 999 or 9999 per material, as the game's Items menu shows them). Needs your own installed copy of the game. |

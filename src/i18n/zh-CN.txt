@@ -40104,6 +40104,75 @@ Magic and abilities
 Learn all magic
 = 学会全部魔法
 
+Action
+= 行动
+
+Clan points
+= 猎人公会点数
+
+Each FFXII_0NN file is one save slot. FFXII_000 is the autosave, which is shown only. The bag holds up to 99 of each thing.
+= 每个 FFXII_0NN 文件是一个存档位。FFXII_000 是自动存档，仅供查看。背包中每种物品最多 99 个。
+
+FFXII_001 … (one file per slot)
+= FFXII_001 …（每个存档位一个文件）
+
+First job
+= 第一职业
+
+Second job
+= 第二职业
+
+Gambit setup
+= 战术配置
+
+Gambits
+= 战术
+
+Game screen: gil and clan points, each character's level, experience, license points, stats, jobs, gear, licenses and gambits, every item, weapon, armor, accessory and piece of loot by name with a Max crafting materials button, and the magicks, technicks and gambits you own. The save is unpacked and packed again with its checksum rewritten; the autosave (slot 000) is shown only
+= 游戏界面：吉尔和猎人公会点数，每名角色的等级、经验、执照点数、属性、职业、装备、执照和战术，按名称列出的全部道具、武器、防具、饰品和战利品（带制作材料全满按钮），以及已有的魔法、技能和战术。存档解包后编辑，再重写校验和并打包；自动存档（000 号）仅供查看
+
+Get all gambits
+= 获得全部战术
+
+Jobs and gear
+= 职业与装备
+
+Learn all licenses
+= 学会全部执照
+
+Learn all magicks
+= 学会全部魔法
+
+Learn all technicks
+= 学会全部技能
+
+License points
+= 执照点数
+
+Licenses
+= 执照
+
+Magick power
+= 魔力
+
+Magicks
+= 魔法
+
+Technicks
+= 技能
+
+Quickenings, Espers and the second license board are shown only. Pick a second job under Jobs and gear to open the second board.
+= 灵力绝技、召唤兽和第二执照盘仅供查看。要开启第二执照盘，请在“职业与装备”中选择第二职业。
+
+Sets all loot the bazaar makes goods from to 99, the most the bag holds. Teleport Stones and loot for quests are left alone.
+= 将集市用来制作商品的所有战利品设为背包上限 99 个。传送石和任务用战利品保持不变。
+
+The party gets any gambit, magick or technick you pick here. The character still needs the license to use it.
+= 队伍会获得在此选择的战术、魔法或技能。角色仍需拥有对应执照才能使用。
+
+This is the game's autosave, which is shown only. Save in the game and open that save to change it.
+= 这是游戏的自动存档，仅供查看。请在游戏中存档后打开该存档进行修改。
+
 Ability {0}
 = 能力 {0}
 

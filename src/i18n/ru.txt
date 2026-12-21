@@ -40053,6 +40053,75 @@ Magic and abilities
 Learn all magic
 = Выучить всю магию
 
+Action
+= Действие
+
+Clan points
+= Очки клана
+
+Each FFXII_0NN file is one save slot. FFXII_000 is the autosave, which is shown only. The bag holds up to 99 of each thing.
+= Каждый файл FFXII_0NN — одна ячейка сохранения. FFXII_000 — автосохранение, оно только показывается. В сумку помещается до 99 штук каждого предмета.
+
+FFXII_001 … (one file per slot)
+= FFXII_001 … (по файлу на ячейку)
+
+First job
+= Первая профессия
+
+Second job
+= Вторая профессия
+
+Gambit setup
+= Настройка гамбитов
+
+Gambits
+= Гамбиты
+
+Game screen: gil and clan points, each character's level, experience, license points, stats, jobs, gear, licenses and gambits, every item, weapon, armor, accessory and piece of loot by name with a Max crafting materials button, and the magicks, technicks and gambits you own. The save is unpacked and packed again with its checksum rewritten; the autosave (slot 000) is shown only
+= Экран игры: гил и очки клана, уровень, опыт, очки лицензий, характеристики, профессии, снаряжение, лицензии и гамбиты каждого персонажа, все предметы, оружие, броня, аксессуары и трофеи по названиям с кнопкой максимума материалов, а также изученные заклинания, приёмы и гамбиты. Сохранение распаковывается и упаковывается снова с новой контрольной суммой; автосохранение (ячейка 000) только показывается
+
+Get all gambits
+= Получить все гамбиты
+
+Jobs and gear
+= Профессии и снаряжение
+
+Learn all licenses
+= Изучить все лицензии
+
+Learn all magicks
+= Изучить все заклинания
+
+Learn all technicks
+= Изучить все приёмы
+
+License points
+= Очки лицензий
+
+Licenses
+= Лицензии
+
+Magick power
+= Сила магии
+
+Magicks
+= Заклинания
+
+Technicks
+= Приёмы
+
+Quickenings, Espers and the second license board are shown only. Pick a second job under Jobs and gear to open the second board.
+= Квикенинги, эсперы и вторая доска лицензий только показываются. Чтобы открыть вторую доску, выберите вторую профессию в разделе «Профессии и снаряжение».
+
+Sets all loot the bazaar makes goods from to 99, the most the bag holds. Teleport Stones and loot for quests are left alone.
+= Устанавливает все трофеи, из которых базар делает товары, на 99 — больше в сумку не помещается. Камни телепортации и трофеи для заданий не меняются.
+
+The party gets any gambit, magick or technick you pick here. The character still needs the license to use it.
+= Отряд получает любой выбранный здесь гамбит, заклинание или приём. Чтобы им пользоваться, персонажу всё равно нужна лицензия.
+
+This is the game's autosave, which is shown only. Save in the game and open that save to change it.
+= Это автосохранение игры, оно только показывается. Сохранитесь в игре и откройте то сохранение, чтобы изменить его.
+
 Ability {0}
 = Способность {0}
 

@@ -51,6 +51,7 @@
 - Several kinds of damaged file that could close the program are now refused with an error.
 - Screen readers now read the name of more fields, and Preferences and the Save manager start with the keyboard on their first control.
 - More names are translated, RimWorld needs show as percentages, and Tears of the Kingdom lists more materials by name.
+- Final Fantasy XII The Zodiac Age: new game screen. Edit gil, levels, stats, jobs, licenses, gambits and gear, and set how many of every item and piece of loot you own.
 
 ## 0.9.15
 

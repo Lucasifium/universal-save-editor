@@ -40058,6 +40058,75 @@ Magic and abilities
 Learn all magic
 = 모든 마법 습득
 
+Action
+= 행동
+
+Clan points
+= 클랜 포인트
+
+Each FFXII_0NN file is one save slot. FFXII_000 is the autosave, which is shown only. The bag holds up to 99 of each thing.
+= FFXII_0NN 파일 하나가 저장 슬롯 하나입니다. FFXII_000은 자동 저장이며 보기만 할 수 있습니다. 가방에는 각각 99개까지 들어갑니다.
+
+FFXII_001 … (one file per slot)
+= FFXII_001 … (슬롯마다 파일 하나)
+
+First job
+= 첫 번째 잡
+
+Second job
+= 두 번째 잡
+
+Gambit setup
+= 갬빗 설정
+
+Gambits
+= 갬빗
+
+Game screen: gil and clan points, each character's level, experience, license points, stats, jobs, gear, licenses and gambits, every item, weapon, armor, accessory and piece of loot by name with a Max crafting materials button, and the magicks, technicks and gambits you own. The save is unpacked and packed again with its checksum rewritten; the autosave (slot 000) is shown only
+= 게임 화면: 길과 클랜 포인트, 각 캐릭터의 레벨, 경험치, 라이선스 포인트, 능력치, 잡, 장비, 라이선스, 갬빗, 이름으로 표시되는 아이템·무기·방어구·액세서리·전리품(제작 재료 최대 버튼 포함), 보유한 마법·기술·갬빗. 저장 파일은 풀어서 편집하고 체크섬을 다시 써서 묶습니다. 자동 저장(슬롯 000)은 보기만 할 수 있습니다
+
+Get all gambits
+= 모든 갬빗 얻기
+
+Jobs and gear
+= 잡과 장비
+
+Learn all licenses
+= 모든 라이선스 습득
+
+Learn all magicks
+= 모든 마법 습득
+
+Learn all technicks
+= 모든 기술 습득
+
+License points
+= 라이선스 포인트
+
+Licenses
+= 라이선스
+
+Magick power
+= 마력
+
+Magicks
+= 마법
+
+Technicks
+= 기술
+
+Quickenings, Espers and the second license board are shown only. Pick a second job under Jobs and gear to open the second board.
+= 미스트 너크, 소환수, 두 번째 라이선스 보드는 보기만 할 수 있습니다. 두 번째 보드를 열려면 '잡과 장비'에서 두 번째 잡을 고르세요.
+
+Sets all loot the bazaar makes goods from to 99, the most the bag holds. Teleport Stones and loot for quests are left alone.
+= 교역품의 재료가 되는 전리품을 모두 가방의 최대치인 99개로 맞춥니다. 텔레포 스톤과 퀘스트용 전리품은 그대로 둡니다.
+
+The party gets any gambit, magick or technick you pick here. The character still needs the license to use it.
+= 여기서 고른 갬빗, 마법, 기술은 파티가 갖게 됩니다. 사용하려면 캐릭터에게 라이선스가 있어야 합니다.
+
+This is the game's autosave, which is shown only. Save in the game and open that save to change it.
+= 게임의 자동 저장이며 보기만 할 수 있습니다. 바꾸려면 게임에서 저장한 뒤 그 파일을 여세요.
+
 Ability {0}
 = 어빌리티 {0}
 
