@@ -77,6 +77,7 @@ pub mod wreckfest;
 pub mod deadisland;
 pub mod dontstarve;
 pub mod geometrydash;
+pub mod content_warning;
 pub mod crosscode;
 pub mod rainworld;
 pub mod madden;
@@ -123,6 +124,7 @@ pub mod gears_tactics;
 pub mod midnight_suns;
 pub mod splitfiction;
 pub mod es3;
+pub mod lcf;
 pub mod fromsoft;
 pub mod sekiro_inv;
 pub mod er_inv;
@@ -141,11 +143,17 @@ pub fn known_goods(game: &str) -> std::collections::HashSet<&'static str> {
     t.iter().map(|g| g.1).collect()
 }
 pub mod ds2_inv;
-pub mod ds1_inv;
+mod ds1_data;
+mod ds1_inv;
+mod ds2_data;
 mod ds2_items;
 mod ds1_items;
+pub mod ds1_more;
+mod ds3_data;
 mod ds3_flags;
 mod ds3_items;
+pub mod ds3_more;
+pub mod souls_stats;
 mod er_ashes;
 mod er_equip;
 mod er_flags;
@@ -221,6 +229,7 @@ pub mod ttyd;
 pub mod smrpg;
 mod console_b_samples;
 pub mod warband;
+mod warband_fire_names;
 mod warband_names;
 pub mod ac8;
 pub mod morrowind;
@@ -249,6 +258,10 @@ pub mod sn2;
 pub mod ff16;
 pub mod atomic_heart;
 pub mod deathloop;
+pub mod gta5;
+mod gta5_names;
+pub mod jade;
+mod jade_names;
 pub mod rdr;
 mod rdr2_names;
 mod rdr2_compendium;
@@ -280,6 +293,8 @@ mod p3p_tables;
 pub mod ffx2;
 pub mod ffx2_tables;
 pub mod dead_rising;
+pub mod ff12;
+mod ff12_tables;
 pub mod ff13;
 pub mod ff13_tables;
 pub mod ffr;
@@ -366,6 +381,12 @@ pub mod zelda_lttp;
 pub mod alphaprotocol;
 pub mod isaac;
 pub mod wukong;
+pub mod zero_company;
+pub mod uprops;
+pub mod samson;
+pub mod the_ascent;
+pub mod olden_era;
+pub mod nine_kings;
 pub mod ysf;
 pub mod gust;
 pub mod ryza;
@@ -374,6 +395,8 @@ pub mod xenoverse2;
 pub mod neptunia;
 pub mod wo4;
 pub mod ninokuni;
+pub mod ninokuni2;
+pub mod ninokuni2_names;
 pub mod bayonetta;
 pub mod bloodborne;
 pub mod edf5;
@@ -404,6 +427,9 @@ pub mod sw2;
 pub mod dw4h;
 pub mod falcom;
 mod falcom_tables;
+pub mod mm7;
+pub mod numenera;
+pub mod vampyr;
 pub mod obsidian;
 pub mod pillars;
 pub mod roadhog;
@@ -430,6 +456,7 @@ pub mod nier;
 pub mod dbpf;
 pub mod pvz;
 pub mod gta3;
+pub mod gtade;
 pub mod gtasa;
 pub mod gta4;
 pub mod arkhamcity;
@@ -717,6 +744,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if rdr::looks_1(d) {
         if let Some(t) = rdr::parse_1(d) {
+            return Some(t);
+        }
+    }
+    if gta5::looks(d) {
+        if let Some(t) = gta5::parse(d) {
             return Some(t);
         }
     }
@@ -1197,6 +1229,26 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if mm7::looks(d) {
+        if let Some(t) = mm7::parse(d) {
+            return Some(t);
+        }
+    }
+    if vampyr::looks(d) {
+        if let Ok(t) = vampyr::parse(d) {
+            return Some(t);
+        }
+    }
+    if jade::looks(d) {
+        if let Some(t) = jade::parse(d) {
+            return Some(t);
+        }
+    }
+    if ninokuni2::looks(d) {
+        if let Ok(t) = ninokuni2::parse(d) {
+            return Some(t);
+        }
+    }
     if ninokuni::looks(d) {
         if let Ok(t) = ninokuni::parse(d) {
             return Some(t);
@@ -1512,6 +1564,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if ff12::looks(d) {
+        if let Ok(t) = ff12::parse(d) {
+            return Some(t);
+        }
+    }
     if ff13::looks(d) {
         if let Ok(t) = ff13::parse(d) {
             return Some(t);
@@ -1685,6 +1742,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if arkhamcity::looks(d) {
         if let Ok(t) = arkhamcity::parse(d) {
+            return Some(t);
+        }
+    }
+    if gtade::looks(d) {
+        if let Some(t) = gtade::parse(d) {
             return Some(t);
         }
     }
@@ -1908,6 +1970,21 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if zero_company::looks(d) {
+        if let Ok(t) = zero_company::parse(d) {
+            return Some(t);
+        }
+    }
+    if the_ascent::looks(d) {
+        if let Ok(t) = the_ascent::parse(d) {
+            return Some(t);
+        }
+    }
+    if samson::looks(d) {
+        if let Ok(t) = samson::parse(d) {
+            return Some(t);
+        }
+    }
     if d.starts_with(b"GVAS") {
         let mut t = gvas::parse(d).ok()?;
         if ttgames::is_lego(&t.view) {
@@ -1932,8 +2009,18 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if lcf::looks(d) {
+        if let Ok(t) = lcf::parse(d) {
+            return Some(t);
+        }
+    }
     if d.starts_with(&[4, 8]) {
         if let Ok(t) = marshal::parse(d) {
+            return Some(t);
+        }
+    }
+    if numenera::looks(d) {
+        if let Ok(t) = numenera::parse(d) {
             return Some(t);
         }
     }

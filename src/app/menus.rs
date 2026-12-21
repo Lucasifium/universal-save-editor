@@ -248,7 +248,7 @@ impl App {
                 }
             });
             ui.menu_button(tr("Tools"), |ui| {
-                let is_rpg = matches!(&self.doc, Some(Doc { content: Content::Json { value, .. }, .. }) if names::is_rpgmaker(value));
+                let is_rpg = self.doc.as_ref().is_some_and(|d| names::rpgmaker_root(&d.content).is_some());
                 if !WEB && ui.add_enabled(is_rpg, egui::Button::new(tr("Locate game data folder (RPG Maker names)\u{2026}"))).on_disabled_hover_text(tr("Only for RPG Maker saves.")).clicked() {
                     ui.close_menu();
                     self.locate_data_dir();

@@ -21,17 +21,25 @@
 //! 6 per Inventory Management point (a public save at 10 points uses all 96). Item and troop
 //! names, and new items, need the Native module's lists (`warband_names`); in other modules
 //! the screen names them by number and only items already owned can be copied.
+//!
+//! With Fire & Sword (`sg00.sav`, game version 1143) writes the same record list with three
+//! differences, worked out on public saves: each party has one more number, only the player's
+//! own stack goes without extra data, and every troop has gold and an inventory, not just heroes.
 
 use crate::tree::{int_in, round_f32, Backend, Patches, TreeDoc};
 use serde_json::{json, Map, Value};
 use std::collections::HashMap;
 
+use super::warband_fire_names::{FIRE_ITEMS, FIRE_TROOPS};
 use super::warband_names::{ITEMS, TROOPS};
 
 pub const KIND: &str = "Mount & Blade: Warband save";
+pub const KIND_FIRE: &str = "Mount & Blade: With Fire & Sword save";
 
 const TF_HERO: u64 = 0x10;
 
+/// The proficiency slots With Fire & Sword uses (its guns are the crossbow slot).
+const FIRE_PROFS: [&str; 6] = ["One-handed weapons", "Two-handed weapons", "Polearms", "Archery", "Firearms", "Throwing"];
 const ATTRS: [&str; 4] = ["Strength", "Agility", "Intelligence", "Charisma"];
 const PROFS: [&str; 7] = ["One-handed weapons", "Two-handed weapons", "Polearms", "Archery", "Crossbows", "Throwing", "Firearms"];
 /// The Native module's 24 skills by their slot (the other slots are reserved and stay as they are).
@@ -67,6 +75,8 @@ const COMPANIONS: [&str; 16] = [
 ];
 const FIRST_COMPANION: usize = 194;
 const INV_SLOTS: usize = 96;
+/// Game versions of With Fire & Sword.
+const WFAS_VERSIONS: std::ops::Range<i32> = 1130..1150;
 /// Party stack flag: the stack is prisoners.
 const PMF_PRISONER: i32 = 1;
 /// Largest troop count the screen sets in one stack.
@@ -121,13 +131,19 @@ impl<'a> Cur<'a> {
     }
 }
 
+#[derive(Default)]
+struct Lists {
+    items: &'static [(&'static str, u16, bool)],
+    troops: &'static [&'static str],
+}
+
 struct Troop {
     flags: u64,
     /// Offset of the four attributes; the proficiencies and skills follow.
     attrs: usize,
     /// Offset of skill points, attribute points, proficiency points, level.
     points: usize,
-    /// Offset of gold, experience, health (heroes only).
+    /// Offset of gold, experience, health (heroes only, except in With Fire & Sword).
     gold: Option<usize>,
     name: Option<String>,
 }
@@ -150,6 +166,8 @@ struct Save {
     stacks: Vec<Stack>,
     troops: Vec<Troop>,
     items: usize,
+    /// A With Fire & Sword save.
+    fire: bool,
 }
 
 fn header(c: &mut Cur) -> Option<(i32, String, String)> {
@@ -171,8 +189,9 @@ pub fn looks(d: &[u8]) -> bool {
     d.len() > 4096 && header(&mut Cur { d, p: 0 }).is_some()
 }
 
-/// Walks the whole save, taking the first `heroes` stacks of the player party as heroes.
-fn walk(d: &[u8], heroes: usize) -> Option<Save> {
+/// Walks the whole save, taking the first `heroes` stacks of the player party as heroes, in the
+/// layout of With Fire & Sword (`fire`) or Warband.
+fn walk(d: &[u8], heroes: usize, fire: bool) -> Option<Save> {
     let mut c = Cur { d, p: 0 };
     let (version, name, player) = header(&mut c)?;
     c.skip(8 + 4 + 4)?;
@@ -257,7 +276,7 @@ fn walk(d: &[u8], heroes: usize) -> Option<Save> {
             c.skip(20)?;
         }
         c.skip(4)?;
-        if version > 1161 {
+        if version > 1161 || fire {
             c.skip(4)?;
         }
         c.skip(1)?;
@@ -301,7 +320,7 @@ fn walk(d: &[u8], heroes: usize) -> Option<Save> {
         let points = c.p;
         c.skip(16)?;
         let mut t = Troop { flags, attrs, points, gold: None, name: None };
-        if flags & TF_HERO != 0 {
+        if fire || flags & TF_HERO != 0 {
             t.gold = Some(c.p);
             c.skip(16 + 96 * 8 + 10 * 8 + 4 * 8)?;
             if c.u8()? != 0 {
@@ -318,13 +337,16 @@ fn walk(d: &[u8], heroes: usize) -> Option<Save> {
         c.slots()?; // item kinds
     }
     c.skip(16 + 16)?;
-    (c.p == d.len()).then_some(Save { version, name, player, party, stacks, troops, items })
+    (c.p == d.len()).then_some(Save { version, name, player, party, stacks, troops, items, fire })
 }
 
 fn read(d: &[u8]) -> Option<Save> {
     // The party has at most a few hundred stacks; a wrong guess fails to end at the file's end.
+    if let Some(s) = (WFAS_VERSIONS.contains(&i32_at(d, 4))).then(|| walk(d, 1, true)).flatten() {
+        return Some(s);
+    }
     (0..=512).find_map(|heroes| {
-        let s = walk(d, heroes)?;
+        let s = walk(d, heroes, false)?;
         let hero = |id: i32| usize::try_from(id).ok().and_then(|i| s.troops.get(i)).is_some_and(|t| t.flags & TF_HERO != 0);
         let agrees = s.party.iter().enumerate().all(|(i, &id)| hero(id) == (i < heroes));
         agrees.then_some(s)
@@ -346,12 +368,12 @@ enum Field {
 }
 
 /// The player's inventory: where its 96 slots start, how many of them the player can see,
-/// and whether the items are the Native module's (so new ones can be made).
+/// and the items new ones can be made of (empty in an unknown module).
 #[derive(Clone, Debug)]
 struct Inventory {
     at: usize,
     usable: usize,
-    native: bool,
+    items: &'static [(&'static str, u16, bool)],
 }
 
 #[derive(Clone, Debug)]
@@ -384,7 +406,7 @@ impl Inventory {
                     slots[k] = EMPTY_SLOT;
                 }
             } else if n > held.len() {
-                let new = usize::try_from(kind).ok().and_then(|i| ITEMS.get(i)).filter(|it| self.native && it.2);
+                let new = usize::try_from(kind).ok().and_then(|i| self.items.get(i)).filter(|it| it.2);
                 let template = if let Some(&(_, hp, _)) = new {
                     let mut t = [0u8; 8];
                     t[..4].copy_from_slice(&kind.to_le_bytes());
@@ -561,7 +583,7 @@ impl Builder<'_> {
         self.fields.push(f);
     }
 
-    fn troop(&mut self, t: &Troop, base: &str, name: &str) -> Value {
+    fn troop(&mut self, t: &Troop, base: &str, name: &str, fire: bool) -> Value {
         let d = self.d;
         let mut o = Map::new();
         o.insert("Name".into(), json!(name));
@@ -581,7 +603,8 @@ impl Builder<'_> {
             self.add(format!("{base}/{a}"), Field::Int { at: t.attrs + 4 * k, min: 0, max: 63 });
         }
         let mut prof = Map::new();
-        for (k, w) in PROFS.iter().enumerate() {
+        let profs: &[&str] = if fire { &FIRE_PROFS } else { &PROFS };
+        for (k, w) in profs.iter().enumerate() {
             let at = t.attrs + 16 + 4 * k;
             prof.insert((*w).into(), crate::tree::f32_value(f32_at(d, at)));
             self.add(format!("{base}/Weapon proficiencies/{w}"), Field::Float { at, max: 1000.0 });
@@ -589,6 +612,11 @@ impl Builder<'_> {
         o.insert("Weapon proficiencies".into(), Value::Object(prof));
         let mut skills = Map::new();
         for (slot, s) in SKILLS {
+            let s = match slot {
+                23 if fire => "Shooting from Horseback",
+                34 if fire => "Grenade Throwing",
+                _ => s,
+            };
             let at = t.attrs + 44 + slot / 2;
             let high = slot % 2 == 1;
             let b = d[at];
@@ -604,39 +632,49 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
         return Err("not a Mount & Blade: Warband save".into());
     }
-    let s = read(d).ok_or("this Warband save's layout isn't one the editor knows (a newer game version or a module that changes the save)")?;
+    let s = read(d).ok_or("this save's layout isn't one the editor knows (a newer game version or a module that changes the save)")?;
     let player_troop = s.troops.first().filter(|t| t.gold.is_some()).ok_or("the player's character is missing")?;
     let mut b = Builder { d, editable: HashMap::new(), fields: vec![] };
     let mut view = Map::new();
     view.insert("Save name".into(), json!(s.name));
     view.insert("Game version".into(), json!(s.version));
-    let player = b.troop(player_troop, "/Player", &s.player);
+    let player = b.troop(player_troop, "/Player", &s.player, s.fire);
     view.insert("Player".into(), player);
     // Native's lists: game versions up to 1.168 (603 items, 930 troops) and later ones.
-    let native = matches!((s.items, s.troops.len()), (603, 930) | (620, 1072));
-    let named = native_companions(&s.troops);
+    let lists = match (s.fire, s.items, s.troops.len()) {
+        (false, 603, 930) | (false, 620, 1072) => Lists { items: &ITEMS, troops: &TROOPS },
+        (true, 922, 1411) => Lists { items: &FIRE_ITEMS, troops: &FIRE_TROOPS },
+        _ => Lists::default(),
+    };
+    let known = !lists.items.is_empty();
+    let named = !s.fire && native_companions(&s.troops);
+    let troop_name = |id: i32| match usize::try_from(id).ok().and_then(|i| lists.troops.get(i)).filter(|n| !n.is_empty()) {
+        Some(n) => (*n).to_string(),
+        None => format!("Troop {id}"),
+    };
     let mut heroes = vec![];
     for &id in s.party.iter().skip(1) {
         let Some(t) = usize::try_from(id).ok().and_then(|i| s.troops.get(i)) else { continue };
-        if t.gold.is_none() {
+        if t.flags & TF_HERO == 0 || t.gold.is_none() {
             continue;
         }
         let i = id as usize;
         let name = t.name.clone().unwrap_or_else(|| match i.checked_sub(FIRST_COMPANION) {
             Some(k) if named && k < 16 => COMPANIONS[k].to_string(),
+            _ if s.fire => troop_name(id),
             _ => format!("Troop {i}"),
         });
-        let row = b.troop(t, &format!("/Companions/{}", heroes.len()), &name);
+        let row = b.troop(t, &format!("/Companions/{}", heroes.len()), &name, s.fire);
         heroes.push(row);
     }
     view.insert("Companions".into(), Value::Array(heroes));
-    let troop_name = |id: i32| match usize::try_from(id).ok().filter(|_| native).and_then(|i| TROOPS.get(i)) {
-        Some(n) => (*n).to_string(),
-        None => format!("Troop {id}"),
-    };
     let (mut troops, mut prisoners) = (vec![], vec![]);
     for st in &s.stacks {
         let Some(upgradeable) = st.upgradeable else { continue };
+        // With Fire & Sword keeps extra data for companions too; they are in their own list.
+        if s.fire && usize::try_from(st.id).ok().and_then(|i| s.troops.get(i)).is_some_and(|t| t.flags & TF_HERO != 0) {
+            continue;
+        }
         let prisoner = st.flags & PMF_PRISONER != 0;
         let (list, base) = if prisoner { (&mut prisoners, "Prisoners") } else { (&mut troops, "Troops") };
         let base = format!("/{base}/{}", list.len());
@@ -649,17 +687,17 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let inventory = player_troop.gold.map(|g| {
         // Inventory Management is skill slot 12, the low half of the skills' seventh byte.
         let im = usize::from(d[player_troop.attrs + 44 + 6] & 0x0f);
-        Inventory { at: g + 16, usable: (36 + 6 * im).min(INV_SLOTS), native }
+        Inventory { at: g + 16, usable: (36 + 6 * im).min(INV_SLOTS), items: lists.items }
     });
     if let Some(inv) = &inventory {
         let held: Vec<i32> = (0..INV_SLOTS).map(|k| slot_item(&slot(d, inv.at, k))).collect();
         let mut kinds: Vec<i32> = held.iter().copied().filter(|&k| k >= 0).collect();
-        if native {
-            kinds.extend((0..ITEMS.len()).filter(|&i| ITEMS[i].2).map(|i| i as i32));
+        if known {
+            kinds.extend((0..lists.items.len()).filter(|&i| lists.items[i].2).map(|i| i as i32));
         }
         kinds.sort_unstable();
         kinds.dedup();
-        let label = |k: i32| match usize::try_from(k).ok().filter(|_| native).and_then(|i| ITEMS.get(i)) {
+        let label = |k: i32| match usize::try_from(k).ok().and_then(|i| lists.items.get(i)).filter(|it| !it.0.is_empty()) {
             Some(it) => it.0.to_string(),
             None => format!("Item {k}"),
         };
@@ -679,7 +717,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         view.insert("Free inventory slots".into(), json!((0..inv.usable).filter(|&k| held[k] < 0).count()));
     }
     let backend = WbBackend { raw: d.to_vec(), fields: b.fields, inventory };
-    Ok(TreeDoc::new(Value::Object(view), b.editable, KIND, Box::new(backend)))
+    Ok(TreeDoc::new(Value::Object(view), b.editable, if s.fire { KIND_FIRE } else { KIND }, Box::new(backend)))
 }
 
 #[cfg(test)]
@@ -716,8 +754,12 @@ pub(crate) mod tests {
     /// two factions, a player party of the player, one companion and one regular stack, and
     /// 210 troops of which 0 and 194..=209 are heroes.
     pub fn sample() -> Vec<u8> {
+        made_up(false)
+    }
+
+    fn made_up(fire: bool) -> Vec<u8> {
         let mut w = W(b"WRDR".to_vec());
-        w.i(1172).i(1).s("Player save").s("Player").i(44).z(4);
+        w.i(if fire { 1143 } else { 1172 }).i(1).s("Player save").s("Player").i(44).z(4);
         w.z(8 + 4 + 4 + 20 + 8 + 24 + 16).s("").z(1 + 40).s("log").z(24 + 8 + 4 + 12);
         for _ in 0..9 {
             w.s("class");
@@ -742,7 +784,7 @@ pub(crate) mod tests {
         w.z(5).s("").z(32).z(4).z(12).z(20).z(4).z(4).z(1).i(0).i(0).notes().slots(1);
         w.i(0);
         // Extra data for the two regular stacks (index < 32: with 32 face codes).
-        w.z(4).i(5).z(128).z(8 + 128);
+        w.z(if fire { 8 + 128 } else { 0 }).z(4).i(5).z(128).z(8 + 128);
         w.i(1).i(1).i(1).i(0).s("battle").z(48);
         w.i(210);
         for t in 0..210usize {
@@ -763,7 +805,7 @@ pub(crate) mod tests {
             }
             w.0.extend_from_slice(&flags.to_le_bytes());
             w.z(4).i(2).i(3).i(4).i(if t == 0 { 12 } else { 5 });
-            if hero {
+            if hero || fire {
                 w.i(if t == 0 { 2500 } else { 0 }).i(9000).z(8);
                 // Inventory: the player has item 5 in slot 0 and item 9 in slot 3.
                 for k in 0..96 {
@@ -828,6 +870,29 @@ pub(crate) mod tests {
     }
 
     #[test]
+    fn with_fire_and_sword_keeps_an_inventory_for_every_troop() {
+        let raw = made_up(true);
+        assert!(walk(&raw, 1, false).is_none());
+        let mut doc = parse(&raw).unwrap();
+        assert_eq!(doc.kind_name, KIND_FIRE);
+        assert_eq!(doc.to_bytes().unwrap(), raw);
+        let v = &doc.view;
+        assert_eq!(v.pointer("/Player/Gold"), Some(&json!(2500)));
+        assert_eq!(v.pointer("/Player/Weapon proficiencies/Firearms"), Some(&json!(50.0)));
+        assert_eq!(v.pointer("/Player/Skills/Grenade Throwing"), Some(&json!(0)));
+        assert_eq!(v.pointer("/Companions").and_then(Value::as_array).map(Vec::len), Some(1));
+        assert_eq!(v.pointer("/Troops").and_then(Value::as_array).map(Vec::len), Some(1), "the companion isn't listed twice");
+        doc.set("/Troops/0/Troops", json!(4)).unwrap();
+        doc.set("/Inventory/Item 9", json!(2)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        let s = read(&out).unwrap();
+        assert_eq!(i32_at(&out, s.stacks[2].upgradeable.unwrap()), 4);
+        assert_eq!(parse(&out).unwrap().view.pointer("/Inventory/Item 9"), Some(&json!(2)));
+        assert_eq!((FIRE_ITEMS[126].0, FIRE_ITEMS[604].0, FIRE_TROOPS[339]), ("Bread", "Pistol", "Prince Yuri Boryatinsky"));
+        assert_eq!(FIRE_ITEMS[149], ("Saddle Horse", 110, true));
+    }
+
+    #[test]
     fn troops_and_items_are_counted_and_changed_in_place() {
         let raw = sample();
         let mut doc = parse(&raw).unwrap();
@@ -881,7 +946,7 @@ pub(crate) mod tests {
         assert!(!ITEMS[0].2 && !ITEMS[1].2 && !ITEMS[602].2 && !ITEMS[610].2);
         assert_eq!(TROOPS[0], "Player");
         assert_eq!(TROOPS[FIRST_COMPANION], COMPANIONS[0]);
-        let inv = Inventory { at: 0, usable: 40, native: true };
+        let inv = Inventory { at: 0, usable: 40, items: &ITEMS };
         let mut raw = vec![];
         for k in 0..96 {
             raw.extend_from_slice(if k == 0 { &[121, 0, 0, 0, 37, 0, 0, 0] } else { &EMPTY_SLOT });
@@ -938,7 +1003,8 @@ pub(crate) mod tests {
             edits.push(("/Troops/0/Wounded".into(), json!(0)));
         }
         if doc.view.pointer("/Free inventory slots").and_then(Value::as_i64) > Some(1) {
-            edits.push(("/Inventory/Charger".into(), json!(1 + doc.view.pointer("/Inventory/Charger").and_then(Value::as_i64).unwrap())));
+            let new = if doc.kind_name == KIND_FIRE { "/Inventory/Bread" } else { "/Inventory/Charger" };
+            edits.push((new.into(), json!(1 + doc.view.pointer(new).and_then(Value::as_i64).unwrap())));
         }
         for (p, v) in &edits {
             doc.set(p, v.clone()).unwrap();

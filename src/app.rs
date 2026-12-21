@@ -570,7 +570,7 @@ impl App {
         let dir = dir.or_else(|| self.doc.as_ref().and_then(|d| d.path.parent().map(Path::to_path_buf)));
         let (title, mode) = match what {
             Ask::Open => (tr("Open a save file"), file_browser::Mode::OpenFile),
-            Ask::DataDir => (tr("Select the game's data folder (it contains System.json)"), file_browser::Mode::Folder),
+            Ask::DataDir => (tr("Select the game's folder"), file_browser::Mode::Folder),
             Ask::SaveAs => (tr("Save a copy as"), file_browser::Mode::SaveFile),
             Ask::Export => (tr("Export decoded data as"), file_browser::Mode::SaveFile),
             Ask::Compare => (tr("Compare with which save?"), file_browser::Mode::OpenFile),

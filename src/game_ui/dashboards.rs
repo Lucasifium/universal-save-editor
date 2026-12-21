@@ -2,7 +2,7 @@
 //! the values players care about, laid out like the game shows them. Everything is
 //! looked up by name and simply left out when a save doesn't have it.
 
-use crate::i18n::{tr, tr_any, trf};
+use crate::i18n::{tr, tr_any, trf, tx};
 use crate::widgets::ListBox;
 use super::{columns, fact, fmt_num, hero, meter, panel, tabs, words, GameCtx};
 use crate::json_view::pointer_escape;
@@ -25,6 +25,93 @@ fn join(base: &str, key: &str) -> String {
 fn grid(ui: &mut Ui, cx: &mut GameCtx, id: &str, rows: &[(&str, String)]) {
     let rows: Vec<(&str, &str, f32)> = rows.iter().map(|(l, p)| (*l, p.as_str(), 160.0)).collect();
     cx.value_grid(ui, id, &rows);
+}
+
+/// A panel for an object of groups (`/Items/Weapons/Iron Dagger`): a tab per group, a box to
+/// filter by name and the group's rows A to Z. Nothing when the object is missing or empty.
+pub(super) fn grouped(ui: &mut Ui, cx: &mut GameCtx, title: &str, path: &str, help: &str) {
+    // Tabs in a fixed order, the catch-all last; any other name (a school of magic) A to Z before it.
+    const ORDER: [&str; 21] = [
+        tx("Weapons"),
+        tx("Armor and clothing"),
+        tx("Apparel"),
+        tx("Ammo"),
+        tx("Aid"),
+        tx("Junk"),
+        tx("Materials"),
+        tx("Potions"),
+        tx("Ingredients"),
+        tx("Potions and ingredients"),
+        tx("Potions and food"),
+        tx("Arrows and bolts"),
+        tx("Books and scrolls"),
+        tx("Tools"),
+        tx("Weapon mods"),
+        tx("Misc"),
+        tx("Holotapes"),
+        tx("Keys"),
+        tx("Quest items"),
+        tx("Keys and quest items"),
+        tx("Other"),
+    ];
+    let mut groups: Vec<String> = keys(cx, path).into_iter().filter(|g| !keys(cx, &join(path, g)).is_empty()).collect();
+    if groups.is_empty() {
+        return;
+    }
+    let last = ORDER.len() - 1;
+    groups.sort();
+    groups.sort_by_key(|g| ORDER.iter().position(|o| o == g).unwrap_or(last - 1) + usize::from(g == ORDER[last]));
+    panel(ui, title, |ui| {
+        let shown: Vec<String> = groups.iter().map(|g| crate::i18n::tr_any(g).to_string()).collect();
+        let t = tabs(ui, path, &shown);
+        let base = join(path, &groups[t]);
+        let q = super::screens2::filter_box(ui, path, tr("Type to filter…"));
+        let mut rows: Vec<(String, String)> = keys(cx, &base).into_iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).map(|k| (k.clone(), join(&base, &k))).collect();
+        super::sort_by_name(&mut rows);
+        egui::ScrollArea::vertical().show_list(ui, (path, "list", t), 380.0, |ui| super::fit_rows(ui, cx, (path, "rows", t), &rows, 90.0, 84.0));
+        ui.weak(help); // i18n-ok: translated by the caller
+    });
+}
+
+/// Morrowind and Oblivion: the carried items, the items and spells that can be added, and
+/// (Morrowind) the factions.
+pub(super) fn elder_scrolls(ui: &mut Ui, cx: &mut GameCtx, morrowind: bool) {
+    let help = if morrowind {
+        tr("How many of each item the character carries. Items without a name in the base game or its two expansions are shown by their id.")
+    } else {
+        tr("How many of each item the character carries. Keys, quest items and items from mods or made in the game are shown but can't be changed.")
+    };
+    grouped(ui, cx, tr("Inventory"), "/Inventory", help);
+    grouped(ui, cx, tr("Add items"), "/Add items", tr("Base-game items the character doesn't carry. Set a count and save; the items join the inventory."));
+    grouped(ui, cx, tr("Spells"), "/Spells", tr("Tick a spell to learn it, as if the character had bought it. Known spells stay ticked and can't be forgotten here."));
+    let factions = keys(cx, "/Factions");
+    if factions.is_empty() {
+        return;
+    }
+    panel(ui, "Factions", |ui| {
+        super::row_columns(ui, 420.0, factions.len(), |ui, range, col| {
+            // The two boxes with their −/+ and the gaps come first; a long name wraps.
+            let name_w = (ui.available_width() - 2.0 * 124.0 - 24.0).clamp(80.0, 200.0);
+            egui::Grid::new(("mw_factions", col)).num_columns(3).spacing([12.0, 6.0]).max_col_width(name_w).show(ui, |ui| {
+                ui.strong(tr("Faction"));
+                ui.strong(tr("Rank"));
+                ui.strong(tr("Reputation"));
+                ui.end_row();
+                for f in &factions[range] {
+                    let base = join("/Factions", f);
+                    ui.label(f); // i18n-ok: a faction's name from the game
+                    if cx.get(&format!("{base}/Rank")).is_some() {
+                        cx.cell(ui, &format!("{base}/Rank"), 60.0);
+                    } else {
+                        ui.weak("\u{2013}");
+                    }
+                    cx.cell(ui, &format!("{base}/Reputation"), 60.0);
+                    ui.end_row();
+                }
+            });
+        });
+        ui.weak(tr("Rank 0 is the lowest and 9 the highest; a dash marks a faction the character hasn't joined."));
+    });
 }
 
 /// Every scalar value of an object, as a grid spread over columns.
@@ -112,6 +199,9 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
         if cx.get("/Caps").is_some() {
             cx.tile(ui, "Caps", "/Caps", accent);
         }
+        if cx.get("/Dragon souls").is_some() {
+            cx.tile(ui, "Dragon souls", "/Dragon souls", accent);
+        }
     });
     ui.weak(tr("The character's name, level and location are shown as the game recorded them; the values below can be edited."));
     header.picker(ui);
@@ -122,6 +212,12 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("The character's own values (books and bobbleheads included), 1 to 100. Derived values such as health and carry weight follow in the game."));
         });
     }
+    if cx.get("/Attributes").is_some() {
+        panel(ui, "Attributes", |ui| {
+            object_columns(ui, cx, "beth_attributes", "/Attributes", |k| crate::i18n::tr_any(k).to_string());
+            ui.weak(tr("The character's own values, before gear and perks. Health, magicka and stamina start at 100, and one of them grows by 10 at each level. The game adds 5 to the carry weight for every level put into stamina."));
+        });
+    }
     if cx.get("/Skills").is_some() {
         panel(ui, "Skills", |ui| {
             object_columns(ui, cx, "beth_skills", "/Skills", |k| crate::i18n::tr_any(k).to_string());
@@ -130,7 +226,9 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
     }
     let mut groups = keys(cx, "/Perks");
     if !groups.is_empty() {
+        // Fallout 4's groups; Skyrim has one per skill, A to Z.
         const PERKS: [&str; 4] = ["Perks", "Magazines", "Bobbleheads", "Companions"];
+        let skyrim = cx.get("/Perks/Smithing").is_some();
         groups.sort_by_key(|g| PERKS.iter().position(|o| o == g).unwrap_or(PERKS.len()));
         panel(ui, "Perks", |ui| {
             let shown: Vec<String> = groups
@@ -139,7 +237,8 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
                     "Magazines" => tr("Magazines"),
                     "Bobbleheads" => tr("Bobbleheads"),
                     "Companions" => tr("Companions"),
-                    _ => tr("Perks"),
+                    "Perks" => tr("Perks"),
+                    skill => crate::i18n::tr_any(skill),
                 })
                 .map(str::to_string)
                 .collect();
@@ -148,61 +247,21 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
             let mut rows: Vec<(String, String)> = keys(cx, &base).into_iter().map(|k| (k.clone(), join(&base, &k))).collect();
             super::sort_by_name(&mut rows);
             egui::ScrollArea::vertical().show_list(ui, ("beth_perks_s", t), 300.0, |ui| super::fit_rows(ui, cx, ("beth_pk", t), &rows, 90.0, 84.0));
+            if skyrim {
+                ui.weak(tr("A perk can be raised to its top rank. This uses no perk points, and ranks can't be taken away. Skill and perk requirements aren't checked. Vampire Lord and werewolf perks aren't listed."));
+                return;
+            }
             ui.weak(tr("The rank of each base-game perk; for a magazine, the issues read. A perk of the S.P.E.C.I.A.L. chart can be raised to its top rank (it uses no perk points, and ranks can't be taken away), and so can the issues read of a magazine whose issues all raise one perk. Level and S.P.E.C.I.A.L. requirements aren't checked. Perks from add-ons aren't listed."));
         });
     }
-    let mut parts = keys(cx, "/Items");
-    // Tabs in a fixed order, the catch-all last.
-    const ORDER: [&str; 13] = ["Weapons", "Ammo", "Aid", "Junk", "Misc", "Holotapes", "Keys", "Materials", "Ingredients", "Potions and food", "Arrows and bolts", "Quest items", "Other"];
-    parts.sort_by_key(|p| ORDER.iter().position(|o| o == p).unwrap_or(ORDER.len()));
-    if !parts.is_empty() {
-        panel(ui, "Inventory", |ui| {
-            let shown: Vec<String> = parts
-                .iter()
-                .map(|p| match p.as_str() {
-                    "Materials" => tr("Materials"),
-                    "Ingredients" => tr("Ingredients"),
-                    "Potions and food" => tr("Potions and food"),
-                    "Arrows and bolts" => tr("Arrows and bolts"),
-                    "Quest items" => tr("Quest items"),
-                    "Junk" => tr("Junk"),
-                    "Ammo" => tr("Ammo"),
-                    "Weapons" => tr("Weapons"),
-                    "Aid" => tr("Aid"),
-                    "Misc" => tr("Misc"),
-                    "Holotapes" => tr("Holotapes"),
-                    "Keys" => tr("Keys"),
-                    _ => tr("Other"),
-                })
-                .map(str::to_string)
-                .collect();
-            let t = tabs(ui, "beth_items", &shown);
-            let base = join("/Items", &parts[t]);
-            let q = super::screens2::filter_box(ui, "beth_items_q", tr("Type to filter…"));
-            let mut rows: Vec<(String, String)> = keys(cx, &base).into_iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).map(|k| (k.clone(), join(&base, &k))).collect();
-            super::sort_by_name(&mut rows);
-            egui::ScrollArea::vertical().show_list(ui, ("beth_items_s", t), 380.0, |ui| super::fit_rows(ui, cx, ("beth_it", t), &rows, 90.0, 84.0));
-            ui.weak(if fallout {
-                tr("How many of each item the character carries. Items without a name (armour, clothing, weapon mods, items from mods) are shown by the game's item number. Items with mods, condition or a name of their own, keys and holotapes are shown but can't be changed.")
-            } else {
-                tr("How many of each item the character carries. Items without a name (weapons, armour, books, items from mods) are shown by the game's item number. Quest items are shown but can't be changed.")
-            });
-        });
-    }
-    let mut adds = keys(cx, "/Add items");
-    adds.sort_by_key(|p| ORDER.iter().position(|o| o == p).unwrap_or(ORDER.len()));
-    if !adds.is_empty() {
-        panel(ui, "Add items", |ui| {
-            let shown: Vec<String> = adds.iter().map(|p| crate::i18n::tr_any(p).to_string()).collect();
-            let t = tabs(ui, "beth_add", &shown);
-            let base = join("/Add items", &adds[t]);
-            let q = super::screens2::filter_box(ui, "beth_add_q", tr("Type to filter…"));
-            let mut rows: Vec<(String, String)> = keys(cx, &base).into_iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).map(|k| (k.clone(), join(&base, &k))).collect();
-            super::sort_by_name(&mut rows);
-            egui::ScrollArea::vertical().show_list(ui, ("beth_add_s", t), 380.0, |ui| super::fit_rows(ui, cx, ("beth_ad", t), &rows, 90.0, 84.0));
-            ui.weak(tr("Base-game items the character doesn't carry. Set a count and save; the items join the inventory."));
-        });
-    }
+    grouped(ui, cx, tr("Spells"), "/Spells", tr("Tick a spell to learn it, as if the character had read its spell tome. Known spells stay ticked and can't be forgotten here."));
+    let help = if fallout {
+        tr("How many of each item the character carries. Items without a name (armour, clothing, weapon mods, items from mods) are shown by the game's item number. Items with mods, condition or a name of their own, keys and holotapes are shown but can't be changed.")
+    } else {
+        tr("How many of each item the character carries. Items without a name (weapons, armour, books, items from mods) are shown by the game's item number. Quest items are shown but can't be changed.")
+    };
+    grouped(ui, cx, tr("Inventory"), "/Items", help);
+    grouped(ui, cx, tr("Add items"), "/Add items", tr("Base-game items the character doesn't carry. Set a count and save; the items join the inventory."));
     if cx.get("/Game time").is_some() {
         panel(ui, "Game time", |ui| object_columns(ui, cx, "beth_time", "/Game time", |k| k.to_string()));
     }
@@ -1020,128 +1079,6 @@ pub fn slay_the_spire(ui: &mut Ui, cx: &mut GameCtx) {
             });
             ui.weak(tr("The three keys unlock the Heart; Final act lets the run go on to Act 4. Ids must be the game's own (a wrong one can stop the run loading); removing a relic also drops its counter."));
         });
-    }
-}
-
-// ------------------------------------------------------------------ RPG Maker MV / MZ
-
-/// Names of the eight parameters `_paramPlus` adds to (the engine's order).
-const RM_PARAMS: [&str; 8] = ["Max HP", "Max MP", "Attack", "Defense", "M. Attack", "M. Defense", "Agility", "Luck"];
-
-/// RPG Maker MV / MZ: the party members' level, EXP, HP/MP, stat bonuses and skills.
-/// Item, class and skill names live in the game's own data files, not the save.
-pub fn rpg_maker(ui: &mut Ui, cx: &mut GameCtx) {
-    let accent = Color32::from_rgb(120, 140, 220);
-    let party: Vec<i64> = match cx.get("/party/_actors/@a") {
-        Some(Value::Array(a)) => a.iter().filter_map(Value::as_i64).collect(),
-        _ => vec![],
-    };
-    let mut sub = vec![trf("{0} in the party", &[&party.len()])];
-    if let Some(s) = cx.int("/party/_steps") {
-        sub.push(trf("{0} steps", &[&fmt_num(s as f64)]));
-    }
-    if let Some(f) = cx.num("/system/_framesOnSave") {
-        sub.push(trf("{0} hours played", &[&format!("{:.1}", f / 60.0 / 3600.0)]));
-    }
-    let leader = party.first().and_then(|id| cx.text(&format!("/actors/_data/@a/{id}/_name"))).unwrap_or_else(|| "The party".into());
-    hero(ui, accent, &leader, &sub.join("  \u{00B7}  "), |ui| {
-        cx.tile(ui, "Gold", "/party/_gold", accent);
-        for &id in &party {
-            let a = format!("/actors/_data/@a/{id}");
-            let name = cx.text(&format!("{a}/_name")).unwrap_or_else(|| trf("Actor {0}", &[&id]));
-            cx.tile(ui, &trf("{0}: level", &[&name]), &format!("{a}/_level"), accent);
-        }
-    });
-    // Everyone the game has made, party members first.
-    let mut ids = party.clone();
-    if let Some(Value::Array(all)) = cx.get("/actors/_data/@a") {
-        ids.extend((0..all.len() as i64).filter(|i| all[*i as usize].is_object() && !party.contains(i)));
-    }
-    let names: Vec<String> = ids
-        .iter()
-        .map(|id| {
-            let n = cx.text(&format!("/actors/_data/@a/{id}/_name")).filter(|n| !n.is_empty()).unwrap_or_else(|| trf("Actor {0}", &[&id]));
-            if party.contains(id) {
-                n
-            } else {
-                trf("{0} (not in party)", &[&n])
-            }
-        })
-        .collect();
-    if names.is_empty() {
-        return;
-    }
-    panel(ui, "Characters", |ui| {
-        let t = tabs(ui, "rm_actor", &names);
-        let a = format!("/actors/_data/@a/{}", ids[t]);
-        let class = cx.int(&format!("{a}/_classId")).unwrap_or(0);
-        let exp = format!("{a}/_exp/{class}");
-        columns(ui, 320.0, 2, |ui, col| {
-            if col == 0 {
-                ui.label(RichText::new(tr("Level and experience")).strong());
-                grid(ui, cx, "rm_lv", &[("Name", format!("{a}/_name")), ("Nickname", format!("{a}/_nickname")), ("Level", format!("{a}/_level")), ("EXP", exp.clone())]);
-                ui.weak(trf("Class {0}. The game works the level out from EXP the next time EXP changes, so raise both: the EXP a level needs depends on the class's curve in the game's data.", &[&class]));
-                ui.add_space(6.0);
-                grid(ui, cx, "rm_hp", &[("HP", format!("{a}/_hp")), ("MP", format!("{a}/_mp")), ("TP", format!("{a}/_tp"))]);
-            } else {
-                ui.label(RichText::new(tr("Stat bonuses")).strong());
-                ui.weak(tr("Added on top of the class's stats (what seeds and level-ups give)."));
-                let rows: Vec<(&str, String)> = RM_PARAMS.iter().enumerate().map(|(i, n)| (*n, format!("{a}/_paramPlus/@a/{i}"))).collect();
-                grid(ui, cx, "rm_params", &rows);
-                if let Some(Value::Array(s)) = cx.get(&format!("{a}/_skills/@a")) {
-                    let s: Vec<String> = s.iter().filter_map(Value::as_i64).map(|i| format!("#{i}")).collect();
-                    ui.add_space(6.0);
-                    ui.label(RichText::new(trf("Skills learned: {0}", &[&s.len()])).strong());
-                    ui.weak(if s.is_empty() { tr("None.").to_string() } else { s.join(", ") });
-                    ui.weak(tr("Skill names are in the game's data files; the numbers are their ids."));
-                }
-            }
-        });
-    });
-    // What the party carries: id -> count, one list for items, weapons and armor. Names are in the game's data files.
-    let mut change: Option<(String, Value)> = None;
-    for (title, key) in [("Items", "_items"), ("Weapons", "_weapons"), ("Armor", "_armors")] {
-        let base = format!("/party/{key}");
-        let Some(Value::Object(held)) = cx.get(&base).cloned() else { continue };
-        panel(ui, &trf("{0} carried ({1})", &[&crate::i18n::tr_any(title), &held.len()]), |ui| {
-            let mut ids: Vec<&String> = held.keys().collect();
-            ids.sort_by_key(|k| k.parse::<i64>().unwrap_or(i64::MAX));
-            egui::Grid::new(("rm_inv", key)).num_columns(3).striped(true).spacing([10.0, 3.0]).show(ui, |ui| {
-                for id in ids {
-                    ui.label(format!("#{id}"));
-                    cx.editor_named(ui, &format!("{base}/{id}"), 70.0, &format!("#{id}"));
-                    if crate::widgets::small_button(ui, "\u{00D7}").on_hover_text(tr("Remove from the party")).clicked() {
-                        let mut left = held.clone();
-                        left.remove(id);
-                        change = Some((base.clone(), Value::Object(left)));
-                    }
-                    ui.end_row();
-                }
-            });
-            let sid = egui::Id::new(("rm_add", key));
-            let (mut id, mut n) = ui.data(|d| d.get_temp::<(String, String)>(sid)).unwrap_or_else(|| (String::new(), "1".into()));
-            ui.horizontal(|ui| {
-                ui.label(tr("Add id"));
-                ui.add(egui::TextEdit::singleline(&mut id).desired_width(60.0));
-                ui.label(tr("count"));
-                ui.add(egui::TextEdit::singleline(&mut n).desired_width(40.0));
-                if ui.button(tr("Add")).clicked() {
-                    if let (Ok(i), Ok(c)) = (id.trim().parse::<u32>(), n.trim().parse::<u32>()) {
-                        if i > 0 && (1..=9999).contains(&c) {
-                            let mut more = held.clone();
-                            more.insert(i.to_string(), Value::from(c));
-                            change = Some((base.clone(), Value::Object(more)));
-                            id.clear();
-                        }
-                    }
-                }
-            });
-            ui.data_mut(|d| d.insert_temp(sid, (id, n)));
-            ui.weak(tr("The number is the entry's id in the game's database (the order of the list in the editor, starting at 1). Most games cap a stack at 99."));
-        });
-    }
-    if let Some((p, v)) = change {
-        cx.set(&p, v);
     }
 }
 

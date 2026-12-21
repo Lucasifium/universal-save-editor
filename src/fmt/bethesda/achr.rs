@@ -299,7 +299,8 @@ pub struct Stack4 {
     pub item: [u8; 3],
     pub count: i32,
     pub count_at: usize,
-    /// No extra data on the stack (no condition, mods, owner, name...).
+    /// Nothing on the stack ties it to one copy (condition, mods, owner, name...): it has no
+    /// extra data, or only the flags every stack of junk carries.
     pub plain: bool,
 }
 
@@ -308,7 +309,8 @@ pub struct Stack4 {
 /// run of extra data, the 32-bit count and two bytes. Right after the list comes the
 /// character's animation graph, so the list must end exactly where that block starts, and
 /// only one place in the form may read that way; otherwise nothing is offered.
-pub fn fallout4_items(d: &[u8]) -> Option<Vec<Stack4>> {
+/// Also returns where the list is: from its item count to the end of its last stack.
+pub fn fallout4_items(d: &[u8]) -> Option<(Vec<Stack4>, std::ops::Range<usize>)> {
     const GRAPH: &[u8] = b"\x13\x00BShkbAnimationGraph";
     let mark = d.windows(GRAPH.len()).position(|w| w == GRAPH)?;
     // Before the name: the block's reference id, a byte and a 32-bit number.
@@ -324,7 +326,7 @@ pub fn fallout4_items(d: &[u8]) -> Option<Vec<Stack4>> {
             if found.is_some() {
                 return None;
             }
-            found = Some(list);
+            found = Some((list, at..end));
         }
     }
     found
@@ -346,6 +348,7 @@ fn items4(r: &mut R, n: u32) -> Option<Vec<Stack4>> {
             if extras > 16 {
                 return None;
             }
+            let flags_only = extras == 1 && r.d.get(r.i) == Some(&ITEM_FLAGS);
             for _ in 0..extras {
                 extra4(r)?;
             }
@@ -354,10 +357,29 @@ fn items4(r: &mut R, n: u32) -> Option<Vec<Stack4>> {
             if r.bytes(2).ok()?[1] != 0 {
                 return None;
             }
-            out.push(Stack4 { item, count, count_at, plain: extras == 0 });
+            out.push(Stack4 { item, count, count_at, plain: extras == 0 || flags_only });
         }
     }
     Some(out)
+}
+
+/// The extra data entry holding a stack's flags (32 bits). Every junk stack in the saves
+/// looked at has it, always with the value 0x20.
+const ITEM_FLAGS: u8 = 0xA0;
+
+/// A new plain stack for Fallout 4's item list: the item's reference id, one stack, its
+/// extra data (the flags for junk, else none), the count and two zero bytes.
+pub fn new_stack4(item: [u8; 3], count: i32, junk: bool) -> Vec<u8> {
+    let mut out = item.to_vec();
+    out.extend_from_slice(&1u32.to_le_bytes());
+    if junk {
+        out.extend_from_slice(&[1 << 2, ITEM_FLAGS, 0x20, 0, 0, 0]);
+    } else {
+        out.push(0);
+    }
+    out.extend_from_slice(&count.to_le_bytes());
+    out.extend_from_slice(&[0, 0]);
+    out
 }
 
 /// One entry of a stack's extra data: a type byte and its payload. Only the kinds seen in
@@ -495,10 +517,43 @@ pub fn fallout4_perks(d: &[u8], known: impl Fn([u8; 3]) -> bool) -> Option<(Vec<
     found
 }
 
-/// Fallout 4's two perk runs (`span`, as [`fallout4_perks`] found them) with `added`
+/// Skyrim's perk list in the player's form, kept as Fallout 4 keeps it ([`fallout4_perks`]:
+/// each rank is a perk of its own with rank byte 1), then a third counted run of (reference
+/// id, 32-bit number) for the perks of the first run that the second leaves out (standing
+/// stones). The three must agree: the second and third together name the first exactly.
+/// Returns the perks held and where the first two runs are.
+pub fn skyrim_perks(d: &[u8], known: impl Fn([u8; 3]) -> bool) -> Option<(Vec<[u8; 3]>, std::ops::Range<usize>)> {
+    let id = |e: &[u8]| [e[0], e[1], e[2]];
+    let read = |at: usize| {
+        let mut r = R { d, i: at };
+        let n = r.vsval().ok().filter(|n| (1..=2048).contains(n))? as usize;
+        let first = d.get(r.i..r.i + n * 4)?;
+        r.i += n * 4;
+        if first.chunks(4).any(|e| e[0] >> 6 == 3 || e[3] != 1) || (n < 4 && !first.chunks(4).any(|e| known(id(e)))) {
+            return None;
+        }
+        let m = r.vsval().ok().filter(|&m| m as usize <= n)? as usize;
+        let second = d.get(r.i..r.i + m * 3)?;
+        r.i += m * 3;
+        let end = r.i;
+        let k = r.vsval().ok().filter(|&k| k as usize == n - m)? as usize;
+        let third = d.get(r.i..r.i + k * 7)?;
+        let mut held: Vec<[u8; 3]> = first.chunks(4).map(id).collect();
+        let mut rest: Vec<[u8; 3]> = second.chunks(3).chain(third.chunks(7)).map(id).collect();
+        let listed = held.clone();
+        held.sort_unstable();
+        rest.sort_unstable();
+        (held == rest).then_some((listed, at..end))
+    };
+    let mut found = (0..d.len()).filter_map(read);
+    let list = found.next()?;
+    found.next().is_none().then_some(list)
+}
+
+/// The two perk runs (`span`, as [`fallout4_perks`] or [`skyrim_perks`] found them) with `added`
 /// perks put at the end of both, each with rank byte 1, as the runs hold every rank of a
 /// chart perk.
-pub fn fallout4_perks_with(d: &[u8], span: std::ops::Range<usize>, added: &[[u8; 3]]) -> Option<Vec<u8>> {
+pub fn perks_with(d: &[u8], span: std::ops::Range<usize>, added: &[[u8; 3]]) -> Option<Vec<u8>> {
     let mut r = R { d, i: span.start };
     let n = r.vsval().ok()? as usize;
     let first = d.get(r.i..r.i + n * 4)?;
@@ -536,12 +591,39 @@ pub fn put_vsval(out: &mut Vec<u8>, v: u32) -> Option<()> {
     Some(())
 }
 
+/// Where Skyrim keeps the player's base values, the changes on top of them and the spells,
+/// all three one after the other in the player's form.
+#[derive(Clone, Debug, PartialEq)]
+pub struct Values {
+    /// Actor value index to the place of its base value (a 32-bit float).
+    pub base: std::collections::BTreeMap<u8, usize>,
+    /// The changes and spells after them, when both lists read cleanly.
+    pub more: Option<Changes>,
+}
+
+/// Skyrim's list of changes to actor values and the spells the character has learned.
+#[derive(Clone, Debug, PartialEq)]
+pub struct Changes {
+    /// Where the list of changes is, its count included.
+    pub span: std::ops::Range<usize>,
+    /// Actor value index to the place of its three floats: permanent, temporary, damage.
+    pub at: std::collections::BTreeMap<u8, usize>,
+    /// Where the spell count is (32 bits; the reference ids follow).
+    pub spells_at: usize,
+    pub spells: Vec<[u8; 3]>,
+}
+
+/// An actor value index as the lists store it: one byte, sign-extended to 32 bits.
+fn value_index(b: &[u8]) -> Option<u8> {
+    let pad = if b[0] < 0x80 { 0 } else { 0xFF };
+    b[1..4].iter().all(|&x| x == pad).then_some(b[0])
+}
+
 /// Skyrim's actor values list in the player's form, worked out from public saves: a
-/// counted run of (actor value index, 32-bit float), where the index is one byte stored as
-/// a sign-extended 32-bit number and the indices rise. It is the one such run holding the 18
-/// skills (indices 6 to 23); none or more than one means nothing is offered. Returns where
-/// each skill's float is, from One-handed to Enchanting.
-pub fn skyrim_skills(d: &[u8]) -> Option<[usize; 18]> {
+/// counted run of (actor value index, 32-bit float), where the indices rise. It is the one
+/// such run holding the 18 skills (indices 6 to 23); none or more than one means nothing is
+/// offered.
+pub fn skyrim_values(d: &[u8]) -> Option<Values> {
     let mut found = None;
     for at in 0..d.len() {
         let mut r = R { d, i: at };
@@ -551,34 +633,85 @@ pub fn skyrim_skills(d: &[u8]) -> Option<[usize; 18]> {
         }
         let start = r.i;
         let Some(list) = d.get(start..start + n as usize * 8) else { continue };
-        let mut skills = [usize::MAX; 18];
-        let mut last: Option<u8> = None;
-        let mut ok = true;
-        for (k, e) in list.chunks(8).enumerate() {
-            let pad = if e[0] < 0x80 { 0 } else { 0xFF };
-            let v = f32::from_le_bytes([e[4], e[5], e[6], e[7]]);
-            if e[1..4].iter().any(|&b| b != pad) || last.is_some_and(|l| e[0] <= l) || !v.is_finite() {
-                ok = false;
-                break;
-            }
-            last = Some(e[0]);
-            if (6..24).contains(&e[0]) {
-                skills[usize::from(e[0] - 6)] = start + k * 8 + 4;
-            }
-        }
-        if ok && skills.iter().all(|&a| a != usize::MAX) {
+        let mut base = std::collections::BTreeMap::new();
+        let ok = list.chunks(8).enumerate().all(|(k, e)| {
+            let rises = value_index(e).filter(|i| base.last_key_value().is_none_or(|(l, _)| l < i));
+            let Some(i) = rises.filter(|_| f32::from_le_bytes([e[4], e[5], e[6], e[7]]).is_finite()) else { return false };
+            base.insert(i, start + k * 8 + 4);
+            true
+        });
+        if ok && (6..24).all(|i| base.contains_key(&i)) {
             if found.is_some() {
                 return None;
             }
-            found = Some(skills);
+            let more = skyrim_changes(d, start + list.len());
+            found = Some(Values { base, more });
         }
     }
     found
 }
 
+/// The two lists after the base values: a counted run of (actor value index, three
+/// 32-bit floats) with rising indices, then a 32-bit count of spell reference ids.
+fn skyrim_changes(d: &[u8], from: usize) -> Option<Changes> {
+    let mut r = R { d, i: from };
+    let n = r.vsval().ok()?;
+    if n > 255 {
+        return None;
+    }
+    let mut at = std::collections::BTreeMap::new();
+    for _ in 0..n {
+        let i = value_index(r.bytes(4).ok()?)?;
+        if at.last_key_value().is_some_and(|(l, _)| *l >= i) {
+            return None;
+        }
+        at.insert(i, r.i);
+        for _ in 0..3 {
+            if !r.f32().ok()?.is_finite() {
+                return None;
+            }
+        }
+    }
+    let spells_at = r.i;
+    let count = r.u32().ok()?;
+    if count > 16_384 {
+        return None;
+    }
+    let mut spells = Vec::new();
+    for _ in 0..count {
+        let id: [u8; 3] = r.bytes(3).ok()?.try_into().ok()?;
+        if id[0] >> 6 == 3 || id == [0, 0, 0] {
+            return None;
+        }
+        spells.push(id);
+    }
+    Some(Changes { span: from..spells_at, at, spells_at, spells })
+}
+
+/// Skyrim's list of changes (`c.span`, its count included) with a permanent change of
+/// `value` to actor value `index`, which has no entry yet, in its place by index.
+pub fn skyrim_changes_with(d: &[u8], c: &Changes, index: u8, value: f32) -> Option<Vec<u8>> {
+    let mut r = R { d, i: c.span.start };
+    let n = r.vsval().ok()?;
+    let first = r.i;
+    let put = c.at.range(index..).next().map_or(c.span.end, |(_, at)| at - 4);
+    let mut out = d[..c.span.start].to_vec();
+    put_vsval(&mut out, n + 1)?;
+    out.extend_from_slice(d.get(first..put)?);
+    out.extend_from_slice(&i32::from(index as i8).to_le_bytes());
+    out.extend_from_slice(&value.to_le_bytes());
+    out.extend_from_slice(&[0; 8]);
+    out.extend_from_slice(&d[put..]);
+    Some(out)
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    fn skyrim_skills_test(d: &[u8]) -> Option<[usize; 18]> {
+        skyrim_values(d).map(|v| std::array::from_fn(|i| v.base[&(i as u8 + 6)]))
+    }
 
     #[test]
     fn fallout4_special_is_the_one_value_list_with_all_seven() {
@@ -639,7 +772,7 @@ mod tests {
         d.extend_from_slice(&[3 << 2, 0x41, 0, 1, 1, 0x41, 0, 2, 1, 0x41, 0, 4, 1]);
         d.extend_from_slice(&[1 << 2, 0x41, 0, 1, 0x77]);
         let (_, span) = fallout4_perks(&d, known).unwrap();
-        let out = fallout4_perks_with(&d, span, &[[0x41, 0, 3]]).unwrap();
+        let out = perks_with(&d, span, &[[0x41, 0, 3]]).unwrap();
         assert_eq!(out, [9, 9, 4 << 2, 0x41, 0, 1, 1, 0x41, 0, 2, 1, 0x41, 0, 4, 1, 0x41, 0, 3, 1, 2 << 2, 0x41, 0, 1, 0x41, 0, 3, 0x77]);
         let (list, _) = fallout4_perks(&out, known).unwrap();
         assert_eq!(list.len(), 4);
@@ -659,17 +792,29 @@ mod tests {
             d.extend_from_slice(&[i, pad, pad, pad]);
             d.extend_from_slice(&f32::from(i.max(15)).to_le_bytes());
         }
-        let places = skyrim_skills(&d).unwrap();
+        let places = skyrim_skills_test(&d).unwrap();
         assert_eq!(places[0], 3 + 8 + 4);
         assert_eq!(f32::from_le_bytes(d[places[17]..places[17] + 4].try_into().unwrap()), 23.0);
         // Indices out of order: not the list.
         let mut swapped = d.clone();
         swapped.swap(3 + 8, 3 + 16);
-        assert!(skyrim_skills(&swapped).is_none());
+        assert!(skyrim_skills_test(&swapped).is_none());
         // Two lists: nothing.
         let mut twice = d.clone();
         twice.extend_from_slice(&d);
-        assert!(skyrim_skills(&twice).is_none());
+        assert!(skyrim_skills_test(&twice).is_none());
+    }
+
+    #[test]
+    fn a_new_fallout4_junk_stack_counts_as_plain() {
+        let mut d = 1u32.to_le_bytes().to_vec();
+        d.extend(new_stack4([0x40, 0x01, 0x23], 5, true));
+        d.extend_from_slice(&[0; 8]);
+        d.extend_from_slice(b"\x13\x00BShkbAnimationGraph");
+        let (list, span) = fallout4_items(&d).unwrap();
+        assert_eq!(list.len(), 1);
+        assert!(list[0].plain && list[0].count == 5);
+        assert_eq!(span, 0..d.len() - 21 - 8);
     }
 
     #[test]
@@ -697,10 +842,10 @@ mod tests {
         d.extend_from_slice(b"BShkbAnimationGraph");
         d.extend_from_slice(&[0; 12]);
         let list = fallout4_items(&d).unwrap();
-        let brief: Vec<_> = list.iter().map(|s| (s.item, s.count, s.plain)).collect();
+        let brief: Vec<_> = list.0.iter().map(|s| (s.item, s.count, s.plain)).collect();
         assert_eq!(brief, [([0x40, 1, 0x23], 5, true), ([0x40, 0x45, 0x67], 1, false), ([0x40, 0x45, 0x67], 9, true), ([0x40, 0, 0xF], 250, true)]);
-        assert_eq!(list[0].count_at, 9 + 4 + 8);
-        assert_eq!(&d[list[3].count_at..list[3].count_at + 4], &250u32.to_le_bytes());
+        assert_eq!(list.0[0].count_at, 9 + 4 + 8);
+        assert_eq!(&d[list.0[3].count_at..list.0[3].count_at + 4], &250u32.to_le_bytes());
         // Extra data of an unknown kind, or a list that stops short of the graph: nothing.
         let mut odd = d.clone();
         odd[35] = 0x77;
@@ -709,6 +854,32 @@ mod tests {
         short.insert(end, 0);
         assert!(fallout4_items(&short).is_none());
         assert!(fallout4_items(&d[..end]).is_none());
+    }
+
+    #[test]
+    fn skyrim_perks_need_all_three_runs_to_agree() {
+        let known = |p: [u8; 3]| p[0] == 0x47;
+        let mut d = vec![0xFF; 9];
+        d.push(3 << 2);
+        d.extend_from_slice(&[0x47, 0, 1, 1, 0x47, 0, 2, 1, 0x4E, 0, 9, 1]);
+        d.push(2 << 2);
+        d.extend_from_slice(&[0x47, 0, 1, 0x47, 0, 2]);
+        d.push(1 << 2);
+        d.extend_from_slice(&[0x4E, 0, 9, 1, 0, 0, 0]);
+        d.extend_from_slice(&[0xFF; 9]);
+        let (list, span) = skyrim_perks(&d, known).unwrap();
+        assert_eq!(list, [[0x47, 0, 1], [0x47, 0, 2], [0x4E, 0, 9]]);
+        assert_eq!(span, 9..29);
+        // Added perks go in the first two runs, and the list still reads.
+        let out = perks_with(&d, span, &[[0x47, 0, 3]]).unwrap();
+        assert_eq!(out.len(), d.len() + 7);
+        assert_eq!(skyrim_perks(&out, known).unwrap().0, [[0x47, 0, 1], [0x47, 0, 2], [0x4E, 0, 9], [0x47, 0, 3]]);
+        // Another perk in the third run, or two such lists: nothing is offered.
+        let mut odd = d.clone();
+        odd[32] = 8;
+        assert!(skyrim_perks(&odd, known).is_none());
+        assert!(skyrim_perks(&[&d[..], &d[..]].concat(), known).is_none());
+        assert!(skyrim_perks(&d[..30], known).is_none());
     }
 
     #[test]

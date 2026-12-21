@@ -1,0 +1,148 @@
+name = "WEBFISHING"
+tab = "Fishing"
+accent = [110, 160, 120]
+kind = "Godot binary save (store_var)"
+markers = ["/bait_inv", "/rod_power", "/loan_level", "/money"]
+subtitle = '''webfishing_save_slot_0.sav from %APPDATA%\Godot\app_userdata\webfishing_2_newver. Money, level, bait, rod upgrades, the camp loan, the quests and the fishing journal. Close the game first.'''
+tiles = [
+    ["Money", "/money"],
+    ["Level", "/level"],
+    ["Fish caught", "/fish_caught"],
+]
+
+[[sections]]
+title = "Angler"
+rows = [
+    ["Money", "/money"],
+    ["Level", "/level"],
+    ["Experience", "/xp"],
+    ["Fish caught", "/fish_caught"],
+    ["Loan level", "/loan_level"],
+    ["Loan left to pay", "/loan_left"],
+]
+
+[[sections]]
+title = "Rod upgrades"
+rows = [
+    ["Power", "/rod_power"],
+    ["Speed", "/rod_speed"],
+    ["Chance", "/rod_chance"],
+    ["Luck", "/rod_luck"],
+]
+
+[[sections]]
+title = "Fishing buddy"
+rows = [
+    ["Level", "/buddy_level"],
+    ["Speed", "/buddy_speed"],
+]
+
+[[sections]]
+title = "Bait"
+rows = [
+    ["Bait capacity", "/max_bait"],
+    ["Worms", "/bait_inv/worms"],
+    ["Crickets", "/bait_inv/cricket"],
+    ["Leeches", "/bait_inv/leech"],
+    ["Minnows", "/bait_inv/minnow"],
+    ["Squid", "/bait_inv/squid"],
+    ["Nautiluses", "/bait_inv/nautilus"],
+    ["Gilded worms", "/bait_inv/gildedworm"],
+]
+
+[[tables]]
+title = "Quests"
+path = "/quests"
+name = ["/title"]
+cols = [
+    ["Progress", "/progress"],
+    ["Goal", "/goal_amt"],
+]
+
+[[tables]]
+title = "Fishing journal"
+path = "/journal/*/"
+cols = [
+    ["Caught", "/count"],
+    ["Record size (cm)", "/record"],
+]
+names = [
+    ["fish_alien_dog", "Unidentified Fish Object"],
+    ["fish_lake_alligator", "Alligator"],
+    ["fish_lake_axolotl", "Axolotl"],
+    ["fish_lake_bass", "Bass"],
+    ["fish_lake_bluegill", "Bluegill"],
+    ["fish_lake_bowfin", "Bowfin"],
+    ["fish_lake_bullshark", "Bull shark"],
+    ["fish_lake_carp", "Carp"],
+    ["fish_lake_catfish", "Catfish"],
+    ["fish_lake_crab", "Crab"],
+    ["fish_lake_crappie", "Crappie"],
+    ["fish_lake_crayfish", "Crayfish"],
+    ["fish_lake_drum", "Drum"],
+    ["fish_lake_frog", "Frog"],
+    ["fish_lake_gar", "Gar"],
+    ["fish_lake_golden_bass", "Golden bass"],
+    ["fish_lake_goldfish", "Goldfish"],
+    ["fish_lake_guppy", "Guppy"],
+    ["fish_lake_kingsalmon", "King salmon"],
+    ["fish_lake_koi", "Koi"],
+    ["fish_lake_leech", "Leech"],
+    ["fish_lake_mooneye", "Mooneye"],
+    ["fish_lake_muskellunge", "Muskellunge"],
+    ["fish_lake_perch", "Perch"],
+    ["fish_lake_pike", "Pike"],
+    ["fish_lake_pupfish", "Pupfish"],
+    ["fish_lake_rainbowtrout", "Rainbow trout"],
+    ["fish_lake_salmon", "Salmon"],
+    ["fish_lake_snail", "Snail"],
+    ["fish_lake_sturgeon", "Sturgeon"],
+    ["fish_lake_toad", "Toad"],
+    ["fish_lake_turtle", "Turtle"],
+    ["fish_lake_walleye", "Walleye"],
+    ["fish_ocean_angelfish", "Angelfish"],
+    ["fish_ocean_atlantic_salmon", "Atlantic salmon"],
+    ["fish_ocean_bluefish", "Bluefish"],
+    ["fish_ocean_clownfish", "Clownfish"],
+    ["fish_ocean_coalacanth", "Coalacanth"],
+    ["fish_ocean_dogfish", "Dogfish"],
+    ["fish_ocean_eel", "Eel"],
+    ["fish_ocean_flounder", "Flounder"],
+    ["fish_ocean_golden_manta_ray", "Golden ray"],
+    ["fish_ocean_greatwhiteshark", "Great white shark"],
+    ["fish_ocean_grouper", "Grouper"],
+    ["fish_ocean_hammerhead_shark", "Hammerhead shark"],
+    ["fish_ocean_herring", "Herring"],
+    ["fish_ocean_krill", "Krill"],
+    ["fish_ocean_lionfish", "Lionfish"],
+    ["fish_ocean_lobster", "Lobster"],
+    ["fish_ocean_manowar", "Man o' war"],
+    ["fish_ocean_manta_ray", "Manta ray"],
+    ["fish_ocean_marlin", "Marlin"],
+    ["fish_ocean_octopus", "Octopus"],
+    ["fish_ocean_oyster", "Oyster"],
+    ["fish_ocean_sawfish", "Sawfish"],
+    ["fish_ocean_sea_turtle", "Sea turtle"],
+    ["fish_ocean_seahorse", "Seahorse"],
+    ["fish_ocean_shrimp", "Shrimp"],
+    ["fish_ocean_squid", "Squid"],
+    ["fish_ocean_stingray", "Stingray"],
+    ["fish_ocean_sunfish", "Sunfish"],
+    ["fish_ocean_swordfish", "Swordfish"],
+    ["fish_ocean_tuna", "Tuna"],
+    ["fish_ocean_whale", "Whale"],
+    ["fish_ocean_wolffish", "Wolffish"],
+    ["fish_rain_anomalocaris", "Anomalocaris"],
+    ["fish_rain_heliocoprion", "Helicoprion"],
+    ["fish_rain_horseshoe_crab", "Horseshoe crab"],
+    ["fish_rain_leedsichthys", "Leedsichthys"],
+    ["fish_void_voidfish", "CREATURE"],
+    ["wtrash_bone", "Bone"],
+    ["wtrash_boot", "Boot"],
+    ["wtrash_branch", "Branch"],
+    ["wtrash_diamond", "Diamond"],
+    ["wtrash_drink_rings", "Drink rings"],
+    ["wtrash_plastic_bag", "Plastic bag"],
+    ["wtrash_sodacan", "Soda can"],
+    ["wtrash_weed", "Weed"],
+]

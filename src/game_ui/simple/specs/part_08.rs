@@ -1,4 +1,4 @@
-use super::super::{Section, Spec, Table};
+use super::super::{List, Max, Section, Shape, Spec, Table};
 use crate::i18n::tx;
 
 // ------------------------------------------------------------------ Don't Starve
@@ -291,4 +291,67 @@ pub(super) const COOKIE_CLICKER: Spec = Spec {
     ],
     lists: &[],
     tables: &[],
+};
+
+// ------------------------------------------------------------------ Final Fantasy XII
+
+pub(super) const FF12: Spec = Spec {
+    name: "Final Fantasy XII The Zodiac Age",
+    tab: "Party",
+    accent: (190, 150, 90),
+    kind: Some(crate::fmt::ff12::KIND),
+    markers: &["/Party/Gil"],
+    subtitle: "Each FFXII_0NN file is one save slot. FFXII_000 is the autosave, which is shown only. The bag holds up to 99 of each thing.",
+    tiles: &[("Gil", "/Party/Gil"), ("Clan points", "/Party/Clan points")],
+    sections: &[],
+    lists: &[
+        List { title: "Items", path: "/Items", shape: Shape::Map, names: &[], max: None },
+        List { title: "Weapons", path: "/Weapons", shape: Shape::Map, names: &[], max: None },
+        List { title: "Armor", path: "/Armor", shape: Shape::Map, names: &[], max: None },
+        List { title: "Accessories", path: "/Accessories", shape: Shape::Map, names: &[], max: None },
+        List { title: "Ammunition", path: "/Ammunition", shape: Shape::Map, names: &[], max: None },
+        List {
+            title: "Loot",
+            path: "/Loot",
+            shape: Shape::Map,
+            names: &[],
+            max: Some(Max {
+                ids: &crate::fmt::ff12::MATERIALS,
+                cap: crate::fmt::ff12::STACK,
+                caps: &[],
+                estimate: false,
+                label: "",
+                about: "Sets all loot the bazaar makes goods from to 99, the most the bag holds. Teleport Stones and loot for quests are left alone.",
+            }),
+        },
+    ],
+    tables: &[
+        Table {
+            title: "Characters",
+            path: "/Characters",
+            name: &[],
+            only: &[],
+            cols: &[("Level", "/Level"), ("Experience", "/Experience"), ("License points", "/License points"), ("HP", "/HP"), ("Max HP", "/Max HP")],
+            names: &[],
+        },
+        Table {
+            title: "Stats",
+            path: "/Characters",
+            name: &[],
+            only: &[],
+            cols: &[("MP", "/MP"), ("Max MP", "/Max MP"), ("Strength", "/Strength"), ("Magick power", "/Magick power"), ("Vitality", "/Vitality"), ("Speed", "/Speed")],
+            names: &[],
+        },
+        Table {
+            title: "Jobs and gear",
+            path: "/Characters",
+            name: &[],
+            only: &[],
+            cols: &[
+                ("First job", "/First job"), ("Second job", "/Second job"), ("Weapon", "/Weapon"), ("Off hand", "/Off hand"), ("Head", "/Head"),
+                ("Body", "/Body"), ("Accessory", "/Accessory"),
+            ],
+            names: &[],
+        },
+    ],
 };
