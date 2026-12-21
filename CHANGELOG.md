@@ -84,6 +84,8 @@
 - If the game writes the save while the editor is still preparing its own copy, the game's file is kept.
 - Backups work for saves with very long file names.
 - Several kinds of damaged file that could close the program are now refused with an error.
+- Setting an item count to 0 no longer stops the save from being written in some games.
+- Borderlands 2 and The Pre-Sequel: backpack and bank upgrades save on their own again.
 - Screen readers now read the name of more fields, and Preferences and the Save manager start with the keyboard on their first control.
 - Notes on many game screens, warnings about risky values and the reasons a value is read-only now follow your language.
 - More names are translated, RimWorld needs show as percentages, and Tears of the Kingdom lists more materials by name.
