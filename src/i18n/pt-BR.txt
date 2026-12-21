@@ -747,6 +747,187 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Procurar de novo nos discos
 
+# src/game_ui/isaac.rs
+
+Basement
+= Porão
+
+Complete every challenge
+= Concluir todos os desafios
+
+Completion marks
+= Marcas de conclusão
+
+Fills the Collection page of the stats menu.
+= Preenche a página de coleção do menu de estatísticas.
+
+Get every completion mark
+= Obter todas as marcas
+
+Gives every character every mark on hard, and Greedier for Greed mode. What the marks unlock is on the Achievements tab.
+= Dá a cada personagem todas as marcas no difícil, e Greedier no modo Greed. O que as marcas desbloqueiam está na aba de conquistas.
+
+Greedier
+= Greedier
+
+Mark every collectible as seen
+= Marcar todos os itens como vistos
+
+Not done
+= Não feito
+
+The Binding of Isaac
+= The Binding of Isaac
+
+The Binding of Isaac: Rebirth
+= The Binding of Isaac: Rebirth
+
+Ticks every achievement in the save, so every character, item and floor they unlock is available.
+= Marca todas as conquistas do save, deixando disponíveis os personagens, itens e andares que elas desbloqueiam.
+
+Ticks every challenge as done.
+= Marca todos os desafios como concluídos.
+
+Unlock every achievement
+= Desbloquear todas as conquistas
+
+Mom's Heart kills
+= Mom's Heart derrotado
+
+Pills eaten
+= Pílulas tomadas
+
+Arcades entered
+= Fliperamas visitados
+
+Blood donations
+= Doações de sangue
+
+Angel deals taken
+= Tratos com anjos aceitos
+
+Devil deals taken
+= Tratos com o diabo aceitos
+
+# src/game_ui/balatro.rs, src/game_ui/spire.rs
+
+Add a card
+= Adicionar uma carta
+
+Add a card…
+= Adicionar uma carta…
+
+Add a relic
+= Adicionar uma relíquia
+
+Add a relic…
+= Adicionar uma relíquia…
+
+All suits
+= Todos os naipes
+
+Card suit
+= Naipe
+
+Cards drawn each turn
+= Cartas compradas por turno
+
+Cards: {0}
+= Cartas: {0}
+
+Choose…
+= Escolher…
+
+Counter
+= Contador
+
+Discard pile
+= Descarte
+
+Draw pile
+= Monte de compra
+
+In play
+= Em jogo
+
+Edition
+= Edição
+
+Enhancement
+= Aprimoramento
+
+Seal
+= Selo
+
+No edition
+= Sem edição
+
+No seal
+= Sem selo
+
+Set all {0} cards shown to
+= Definir as {0} cartas mostradas como
+
+Sells for
+= Vende por
+
+Stickers
+= Adesivos
+
+Eternal
+= Eterno
+
+Perishable
+= Perecível
+
+Rental
+= De aluguel
+
+Empty slot
+= Espaço vazio
+
+Energy each turn
+= Energia por turno
+
+Orb slots
+= Espaços de orbe
+
+Relics: {0}
+= Relíquias: {0}
+
+Upgrade the whole deck
+= Melhorar o baralho inteiro
+
+Upgrades every card that isn't upgraded yet. Curses and statuses stay as they are.
+= Melhora todas as cartas que ainda não foram melhoradas. Maldições e estados ficam como estão.
+
+Every card is already upgraded.
+= Todas as cartas já estão melhoradas.
+
+Most cards take one upgrade. Searing Blow can be upgraded any number of times.
+= A maioria das cartas aceita uma melhoria. Searing Blow pode ser melhorada quantas vezes quiser.
+
+What a relic gives when you pick it up (max HP, gold, extra energy) isn't added with it. Set those yourself on the other tabs.
+= O que uma relíquia dá ao ser pega (PV máximo, ouro, energia extra) não é somado com ela. Ajuste isso nas outras abas.
+
+The three keys unlock the Heart; Final act lets the run go on to Act 4.
+= As três chaves abrem o caminho até o Coração; “Ato final” deixa a partida seguir até o ato 4.
+
+Emerald key
+= Chave de esmeralda
+
+Ruby key
+= Chave de rubi
+
+Sapphire key
+= Chave de safira
+
+Ascension mode
+= Modo ascensão
+
+Final act
+= Ato final
+
 # src/game_ui/ffpr.rs, src/formats.rs
 
 The Sims 4 save: the file grows when you save. Close the game first.
@@ -4504,9 +4685,6 @@ Basement key
 Basement key door open
 = Porta do porão aberta
 
-Basements cleared
-= Porões limpos
-
 Bash
 = Golpe
 
@@ -4976,9 +5154,6 @@ Cave
 
 Cavern of the Metal Cap
 = Cavern of the Metal Cap
-
-Caves cleared
-= Cavernas limpas
 
 Centaurian
 = Centaurian
@@ -5705,9 +5880,6 @@ Demon level
 
 Demon points
 = Pontos de demônio
-
-Depths cleared
-= Profundezas concluídas
 
 Derived values (max hit points, action points, carry weight…) are stored as their own numbers: changing S.P.E.C.I.A.L. doesn't change them.
 = Os valores derivados (pontos de vida máximos, pontos de ação, capacidade de carga…) são salvos como números próprios: alterar S.P.E.C.I.A.L. não os modifica.
@@ -7270,9 +7442,6 @@ How many of each item is in the stack, by the item's tag. The game may cut a sta
 How many of each item you own. The shop sells them one at a time; the save itself takes any number.
 = Quantos de cada item você possui. A loja vende um por vez; o save aceita qualquer quantidade.
 
-How many times the card was upgraded (0 = not upgraded; most cards take 1)
-= Quantas vezes a carta foi melhorada (0 = não melhorada; a maioria aceita 1)
-
 Hub score
 = Pontuação do hub
 
@@ -8386,9 +8555,6 @@ Modifier
 
 Mods and DLC
 = Mods e DLC
-
-Mom kills
-= Abates de mãe
 
 Monarch power
 = Poder do monarca
@@ -11514,9 +11680,6 @@ The save's summary lists no party.
 The size of each bar. Prayer Beads and Gourd Seeds raise them in the game.
 = O tamanho de cada barra. Contas de Oração e Sementes de Cabaça as aumentam no jogo.
 
-The three keys unlock the Heart; Final act lets the run go on to Act 4. Ids must be the game's own (a wrong one can stop the run loading); removing a relic also drops its counter.
-= As três chaves destravam o Coração; Ato final permite que a run continue para o Ato 4. Os ids devem ser os do jogo (um errado pode impedir o carregamento da run); remover uma relíquia também remove seu contador.
-
 The tier of each item in your loadout: 0, 1 or 2 for tiers I, II and III. A tier also has to be unlocked (next tab).
 = O nível de cada item do seu equipamento: 0, 1 ou 2 para os níveis I, II e III. Um nível também precisa estar desbloqueado (próxima aba).
 
@@ -11979,9 +12142,6 @@ Untrained skills aren't written in the save, so they can't be raised here (spend
 Up to 999 of each item. Items you don't have yet can't be added here.
 = Até 999 de cada item. Itens que você ainda não tem não podem ser adicionados aqui.
 
-Upgrade count
-= Quantidade de melhorias
-
 Ups
 = Ups
 
@@ -12437,9 +12597,6 @@ drgs.dat. Plain JSON; close the game before editing.
 e.g. Smithing
 = p. ex. Smithing
 
-edition
-= edição
-
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat. O save é descriptografado para editar e criptografado de novo ao salvar. Gil vai até 9.999.999; itens e componentes, até 99. HP, força e magia são os valores do próprio personagem, sem armas nem acessórios.
 
@@ -12460,9 +12617,6 @@ max
 
 not met yet
 = ainda não cumprido
-
-persistentgamedata1.dat (Rebirth), ab_ / abp_ (Afterbirth, Afterbirth+) or rep_ / rep+ (Repentance), in the Steam remote folder. Counters, achievements, collectibles seen and challenges; each unlock is 0 (locked) or 1 (unlocked), numbered as in the game's own lists. The checksum is written again on save.
-= persistentgamedata1.dat (Rebirth), ab_ / abp_ (Afterbirth, Afterbirth+) ou rep_ / rep+ (Repentance), na pasta remote da Steam. Contadores, conquistas, colecionáveis vistos e desafios; cada desbloqueio é 0 (bloqueado) ou 1 (desbloqueado), numerado como nas listas do próprio jogo. O checksum é gravado de novo ao salvar.
 
 pg
 = pg
@@ -12497,9 +12651,6 @@ savegameN.sav in the Steam remote folder. Each of the four playable characters k
 savegameN.sav in the Steam remote folder. The save has no checksum; close the game first.
 = savegameN.sav na pasta remote da Steam. O save não tem checksum; feche o jogo antes.
 
-sells for
-= vende por
-
 sr3save_NN.sr3s_pc. Cash is kept in cents; the save's checksum is rewritten.
 = sr3save_NN.sr3s_pc. O dinheiro é guardado em centavos; o checksum do save é regravado.
 
@@ -12526,9 +12677,6 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game an
 
 {0} blueprints known
 = {0} projetos conhecidos
-
-{0} cards in the deck (edit them in the Tree tab).
-= {0} cartas no baralho (edite-as na aba Árvore).
 
 {0} codex entries
 = {0} entradas do códice
@@ -29745,9 +29893,6 @@ Close the game first (and turn off Steam cloud saves).
 
 Close the game first.
 = Feche o jogo primeiro.
-
-Close the game first. Achievements, items seen and challenges are 0 (locked) or 1 (unlocked), numbered as in the game's own lists; the checksum is written again on save.
-= Feche o jogo primeiro. Conquistas, itens vistos e desafios são 0 (bloqueado) ou 1 (desbloqueado), numerados como nas listas do próprio jogo; o checksum é gravado de novo ao salvar.
 
 Close the game first. Cash is in cents (500000 is $5,000). The level is stored counting from 0, so 49 is the top level. Changing the level alone doesn't change the respect the game thinks you have earned, so set total respect with it. The save's checksum is rewritten.
 = Feche o jogo primeiro. O dinheiro está em centavos (500000 é $5.000). O nível é guardado contando a partir de 0, então 49 é o nível máximo. Mudar só o nível não muda o respeito que o jogo acha que você ganhou, então defina o respeito total junto. O checksum do save é reescrito.

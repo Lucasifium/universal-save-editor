@@ -747,6 +747,187 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# src/game_ui/isaac.rs
+
+Basement
+= Bodrum
+
+Complete every challenge
+= Tüm meydan okumaları tamamla
+
+Completion marks
+= Tamamlama işaretleri
+
+Fills the Collection page of the stats menu.
+= İstatistik menüsündeki koleksiyon sayfasını doldurur.
+
+Get every completion mark
+= Tüm işaretleri al
+
+Gives every character every mark on hard, and Greedier for Greed mode. What the marks unlock is on the Achievements tab.
+= Her karaktere zor seviyedeki tüm işaretleri, Greed modu için de Greedier verir. İşaretlerin açtıkları başarımlar sekmesindedir.
+
+Greedier
+= Greedier
+
+Mark every collectible as seen
+= Tüm eşyaları görüldü olarak işaretle
+
+Not done
+= Yapılmadı
+
+The Binding of Isaac
+= The Binding of Isaac
+
+The Binding of Isaac: Rebirth
+= The Binding of Isaac: Rebirth
+
+Ticks every achievement in the save, so every character, item and floor they unlock is available.
+= Kayıttaki tüm başarımları işaretler; açtıkları karakterler, eşyalar ve katlar kullanılabilir olur.
+
+Ticks every challenge as done.
+= Tüm meydan okumaları yapıldı olarak işaretler.
+
+Unlock every achievement
+= Tüm başarımların kilidini aç
+
+Mom's Heart kills
+= Mom's Heart öldürme
+
+Pills eaten
+= Yutulan haplar
+
+Arcades entered
+= Girilen atari salonları
+
+Blood donations
+= Kan bağışları
+
+Angel deals taken
+= Kabul edilen melek anlaşmaları
+
+Devil deals taken
+= Kabul edilen şeytan anlaşmaları
+
+# src/game_ui/balatro.rs, src/game_ui/spire.rs
+
+Add a card
+= Kart ekle
+
+Add a card…
+= Kart ekle…
+
+Add a relic
+= Yadigâr ekle
+
+Add a relic…
+= Yadigâr ekle…
+
+All suits
+= Tüm seriler
+
+Card suit
+= Seri
+
+Cards drawn each turn
+= Her tur çekilen kart
+
+Cards: {0}
+= Kartlar: {0}
+
+Choose…
+= Seç…
+
+Counter
+= Sayaç
+
+Discard pile
+= Iskarta destesi
+
+Draw pile
+= Çekme destesi
+
+In play
+= Oyunda
+
+Edition
+= Baskı
+
+Enhancement
+= Geliştirme
+
+Seal
+= Mühür
+
+No edition
+= Baskı yok
+
+No seal
+= Mühür yok
+
+Set all {0} cards shown to
+= Gösterilen {0} kartın hepsini ayarla
+
+Sells for
+= Satış fiyatı
+
+Stickers
+= Çıkartmalar
+
+Eternal
+= Ebedî
+
+Perishable
+= Dayanıksız
+
+Rental
+= Kiralık
+
+Empty slot
+= Boş yuva
+
+Energy each turn
+= Her tur enerji
+
+Orb slots
+= Küre yuvaları
+
+Relics: {0}
+= Yadigârlar: {0}
+
+Upgrade the whole deck
+= Tüm desteyi yükselt
+
+Upgrades every card that isn't upgraded yet. Curses and statuses stay as they are.
+= Henüz yükseltilmemiş her kartı yükseltir. Lanetler ve durumlar olduğu gibi kalır.
+
+Every card is already upgraded.
+= Tüm kartlar zaten yükseltilmiş.
+
+Most cards take one upgrade. Searing Blow can be upgraded any number of times.
+= Çoğu kart bir kez yükseltilir. Searing Blow istediğiniz kadar yükseltilebilir.
+
+What a relic gives when you pick it up (max HP, gold, extra energy) isn't added with it. Set those yourself on the other tabs.
+= Bir yadigârın alındığında verdikleri (azami can, altın, ek enerji) onunla birlikte eklenmez. Bunları diğer sekmelerde kendiniz ayarlayın.
+
+The three keys unlock the Heart; Final act lets the run go on to Act 4.
+= Üç anahtar Kalbe giden yolu açar; “Son perde” oyunun 4. perdeye geçmesini sağlar.
+
+Emerald key
+= Zümrüt anahtar
+
+Ruby key
+= Yakut anahtar
+
+Sapphire key
+= Safir anahtar
+
+Ascension mode
+= Yükseliş modu
+
+Final act
+= Son perde
+
 # src/game_ui/ffpr.rs, src/formats.rs
 
 The Sims 4 save: the file grows when you save. Close the game first.
@@ -4504,9 +4685,6 @@ Basement key
 Basement key door open
 = Bodrum anahtarı kapısı açık
 
-Basements cleared
-= Temizlenen bodrumlar
-
 Bash
 = Bash
 
@@ -4976,9 +5154,6 @@ Cave
 
 Cavern of the Metal Cap
 = Metal Kep Mağarası
-
-Caves cleared
-= Tamamlanan mağaralar
 
 Centaurian
 = Centauri
@@ -5737,9 +5912,6 @@ Demon level
 
 Demon points
 = Şeytan puanları
-
-Depths cleared
-= Tamamlanan derinlikler
 
 Derived values (max hit points, action points, carry weight…) are stored as their own numbers: changing S.P.E.C.I.A.L. doesn't change them.
 = Türetilmiş değerler (azami can puanı, aksiyon puanı, taşıma ağırlığı…) kendi sayıları olarak saklanır: S.P.E.C.I.A.L. değerlerini değiştirmek onları değiştirmez.
@@ -7312,9 +7484,6 @@ How many of each item is in the stack, by the item's tag. The game may cut a sta
 How many of each item you own. The shop sells them one at a time; the save itself takes any number.
 = Her eşyadan kaç tane sahip olduğunuz. Mağaza bunları teker teker satar; kayıt ise herhangi bir sayıyı kabul eder.
 
-How many times the card was upgraded (0 = not upgraded; most cards take 1)
-= Kartın kaç kez geliştirildiği (0 = geliştirilmemiş; çoğu kart 1 kabul eder)
-
 Hub score
 = Merkez puanı
 
@@ -8357,9 +8526,6 @@ Modifier
 
 Mods and DLC
 = Modlar ve DLC
-
-Mom kills
-= Mom öldürmeleri
 
 Monarch power
 = Hükümdar gücü
@@ -11451,9 +11617,6 @@ The save's summary lists no party.
 The size of each bar. Prayer Beads and Gourd Seeds raise them in the game.
 = Her çubuğun boyutu. Prayer Beads ve Gourd Seeds bunları oyunda artırır.
 
-The three keys unlock the Heart; Final act lets the run go on to Act 4. Ids must be the game's own (a wrong one can stop the run loading); removing a relic also drops its counter.
-= Üç anahtar Kalp'in kilidini açar; Son perde, turun 4. Perde'ye devam etmesini sağlar. Kimlikler oyunun kendisine ait olmalıdır (yanlış biri turun yüklenmesini engelleyebilir); bir kalıntıyı kaldırmak sayacını da siler.
-
 The tier of each item in your loadout: 0, 1 or 2 for tiers I, II and III. A tier also has to be unlocked (next tab).
 = Teçhizatınızdaki her eşyanın kademesi: I, II ve III kademeleri için 0, 1 veya 2. Bir kademenin ayrıca açılmış olması gerekir (sonraki sekme).
 
@@ -11912,9 +12075,6 @@ Untrained skills aren't written in the save, so they can't be raised here (spend
 
 Up to 999 of each item. Items you don't have yet can't be added here.
 = Her eşyadan en fazla 999. Henüz sahip olmadığınız eşyalar buraya eklenemez.
-
-Upgrade count
-= Yükseltme sayısı
 
 Ups
 = Artışlar
@@ -12411,9 +12571,6 @@ drgs.dat. Plain JSON; close the game before editing.
 e.g. Smithing
 = örn. Smithing
 
-edition
-= sürüm
-
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat. Kayıt düzenlemek için çözülür ve kaydederken yeniden şifrelenir. Gil 9.999.999'a, eşya ve bileşenler 99'a kadar çıkar. HP, güç ve büyü, silah ve aksesuarlar hariç karakterin kendi değerleridir.
 
@@ -12434,9 +12591,6 @@ max
 
 not met yet
 = henüz karşılanmadı
-
-persistentgamedata1.dat (Rebirth), ab_ / abp_ (Afterbirth, Afterbirth+) or rep_ / rep+ (Repentance), in the Steam remote folder. Counters, achievements, collectibles seen and challenges; each unlock is 0 (locked) or 1 (unlocked), numbered as in the game's own lists. The checksum is written again on save.
-= Steam remote klasöründeki persistentgamedata1.dat (Rebirth), ab_ / abp_ (Afterbirth, Afterbirth+) veya rep_ / rep+ (Repentance). Sayaçlar, başarımlar, görülen koleksiyon eşyaları ve meydan okumalar; her kilit açma 0 (kilitli) veya 1 (açık) olup oyunun kendi listelerindeki gibi numaralandırılır. Sağlama toplamı kaydederken yeniden yazılır.
 
 pg
 = pg
@@ -12471,9 +12625,6 @@ savegameN.sav in the Steam remote folder. Each of the four playable characters k
 savegameN.sav in the Steam remote folder. The save has no checksum; close the game first.
 = Steam remote klasöründeki savegameN.sav. Kayıtta sağlama toplamı yoktur; önce oyunu kapatın.
 
-sells for
-= satış fiyatı
-
 sr3save_NN.sr3s_pc. Cash is kept in cents; the save's checksum is rewritten.
 = sr3save_NN.sr3s_pc. Nakit kuruş cinsinden tutulur; kaydın sağlama toplamı yeniden yazılır.
 
@@ -12500,9 +12651,6 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game an
 
 {0} blueprints known
 = {0} bilinen şema
-
-{0} cards in the deck (edit them in the Tree tab).
-= Destede {0} kart var (Ağaç sekmesinde düzenleyin).
 
 {0} codex entries
 = {0} kodeks girdisi
@@ -29767,9 +29915,6 @@ Close the game first (and turn off Steam cloud saves).
 
 Close the game first.
 = Önce oyunu kapatın.
-
-Close the game first. Achievements, items seen and challenges are 0 (locked) or 1 (unlocked), numbered as in the game's own lists; the checksum is written again on save.
-= Önce oyunu kapatın. Başarımlar, görülen eşyalar ve meydan okumalar 0 (kilitli) veya 1 (açık) değerindedir, oyunun kendi listelerindeki gibi numaralandırılmıştır; sağlama toplamı kaydederken yeniden yazılır.
 
 Close the game first. Cash is in cents (500000 is $5,000). The level is stored counting from 0, so 49 is the top level. Changing the level alone doesn't change the respect the game thinks you have earned, so set total respect with it. The save's checksum is rewritten.
 = Önce oyunu kapatın. Nakit sent cinsindendir (500000 = 5.000 $). Seviye 0'dan başlayarak saklanır, yani 49 en yüksek seviyedir. Yalnızca seviyeyi değiştirmek oyunun kazandığınızı düşündüğü saygıyı değiştirmez, bu yüzden toplam saygıyı da onunla birlikte ayarlayın. Kaydın sağlama toplamı yeniden yazılır.
