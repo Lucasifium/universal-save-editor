@@ -749,11 +749,11 @@ Search the drives again
 
 # src/game_ui/simple/specs/part_02.rs
 
-A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. A slot with no item or no count is emptied, and counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.
-= %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher 中的 .sav（第一部遊戲）。讀取畫面上的 Newbucks 會一起變更。超過上限的能量會被遊戲削減。先依名稱為格子選擇物品，再設定數量。沒有物品或數量為 0 的格子會被清空，超過吸塵背包容量的數量可能會被遊戲削減。在珀羅市場中，0 表示全價。
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.
+= %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher 中的 .sav（第一部遊戲）。讀取畫面上的 Newbucks 會一起變更。超過上限的能量會被遊戲削減。先依名稱為格子選擇物品，再設定數量。選擇「Empty slot」可清空格子。超過吸塵背包容量的數量可能會被遊戲削減。在珀羅市場中，0 表示全價。
 
-A .sav in %USERPROFILE%\\AppData\\LocalLow\\MonomiPark\\SlimeRancher2; the one ending in _0 is the newest of its slot. The load screen's newbucks are changed with yours. Pick an item for a slot by name, then set its count. Extra tanks and the water tank can be added but not taken away.
-= %USERPROFILE%\AppData\LocalLow\MonomiPark\SlimeRancher2 中的 .sav，以 _0 結尾的是該存檔位最新的一個。讀取畫面上的 Newbucks 會一起變更。先依名稱為格子選擇物品，再設定數量。額外儲槽和水箱只能新增，不能移除。
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\MonomiPark\\SlimeRancher2; the one ending in _0 is the newest of its slot. The load screen's newbucks are changed with yours. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Extra tanks and the water tank can be added but not taken away.
+= %USERPROFILE%\AppData\LocalLow\MonomiPark\SlimeRancher2 中的 .sav，以 _0 結尾的是該存檔位最新的一個。讀取畫面上的 Newbucks 會一起變更。先依名稱為格子選擇物品，再設定數量。選擇「Empty slot」可清空格子。額外儲槽和水箱只能新增，不能移除。
 
 Refinery
 = 精煉廠

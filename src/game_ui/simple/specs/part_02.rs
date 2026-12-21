@@ -1590,7 +1590,7 @@ pub(super) const SLIME_RANCHER: Spec = Spec {
     accent: (230, 120, 170),
     kind: Some(crate::fmt::slime::KIND),
     markers: &["/Player/Newbucks"],
-    subtitle: "A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. A slot with no item or no count is emptied, and counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.",
+    subtitle: "A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.",
     tiles: &[("Newbucks", "/Player/Newbucks"), ("Slime keys", "/Player/Slime keys")],
     sections: &[
         Section {
@@ -1644,7 +1644,7 @@ pub(super) const SLIME_RANCHER: Spec = Spec {
         Table {
             title: "Vacpack slots",
             path: "/Pack",
-            name: &["/Item"],
+            name: &[],
             only: &[],
             cols: &[("Item", "/Item"), ("Count", "/Count")],
             names: &[],
@@ -1668,7 +1668,7 @@ pub(super) const SLIME_RANCHER_2: Spec = Spec {
     accent: (240, 130, 150),
     kind: Some(crate::fmt::slime2::KIND),
     markers: &["/Player/Newbucks"],
-    subtitle: "A .sav in %USERPROFILE%\\AppData\\LocalLow\\MonomiPark\\SlimeRancher2; the one ending in _0 is the newest of its slot. The load screen's newbucks are changed with yours. Pick an item for a slot by name, then set its count. Extra tanks and the water tank can be added but not taken away.",
+    subtitle: "A .sav in %USERPROFILE%\\AppData\\LocalLow\\MonomiPark\\SlimeRancher2; the one ending in _0 is the newest of its slot. The load screen's newbucks are changed with yours. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Extra tanks and the water tank can be added but not taken away.",
     tiles: &[("Newbucks", "/Player/Newbucks"), ("Rainbow Coins", "/Player/Rainbow Coins"), ("Sprinkles", "/Player/Sprinkles")],
     sections: &[
         Section {
@@ -1707,7 +1707,7 @@ pub(super) const SLIME_RANCHER_2: Spec = Spec {
         Table {
             title: "Vacpack slots",
             path: "/Pack",
-            name: &["/Item"],
+            name: &[],
             only: &[],
             cols: &[("Item", "/Item"), ("Count", "/Count")],
             names: &[],

@@ -21,7 +21,7 @@
 //! some, all of things a refinery takes. The world record (`SRW` version 22) starts with the
 //! plort market: how flooded it is with each plort, 0 for the full price.
 
-use super::slime2::{Cursor, Dict, PAIR};
+use super::slime2::{count_fits, Cursor, Dict, PAIR};
 use super::slime_items::ITEMS;
 use crate::tree::{int_in, num, round_f32, Backend, Patches, TreeDoc};
 use serde_json::{json, Map, Value};
@@ -425,7 +425,7 @@ impl Backend for B {
             Leaf::Refinery(_) => int_in(v, 0, MAX_REFINERY.into(), "this number").map(|_| ()),
             Leaf::Market(_) => match v.as_f64() {
                 Some(f) if (0.0..=MAX_MARKET).contains(&f) => Ok(()),
-                _ => Err(format!("this number must be between 0 and {MAX_MARKET}")),
+                _ => Err(format!("Must be a number from 0 to {MAX_MARKET}")),
             },
             Leaf::Count(..) => match v.as_i64() {
                 Some(n) if (0..=MAX_COUNT).contains(&n) => Ok(()),
@@ -436,12 +436,13 @@ impl Backend for B {
     fn normalize(&self, leaf: usize, v: Value) -> Value {
         if matches!(self.1[leaf], Leaf::Market(_)) { round_f32(v) } else { v }
     }
-    /// A count alone doesn't fill an empty slot.
+    /// A slot has both an item and a count or neither.
     fn check_with(&self, leaf: usize, v: &Value, view: &Value) -> Result<(), String> {
         self.check(leaf, v)?;
         let Leaf::Count(st, i) = self.1[leaf] else { return Ok(()) };
         let item = view.pointer(&format!("/{}/{i}/Item", if st { "Storage" } else { "Pack" })).and_then(Value::as_str);
-        if item.and_then(id_of) == Some(0) && v.as_i64() != Some(0) { Err("Pick an item for this slot first".into()) } else { Ok(()) }
+        let own = i32at(&self.0.raw, self.slot(st, i).count).unwrap_or(0);
+        count_fits(item.and_then(id_of) == Some(0), v, own.into())
     }
     fn choices(&self, leaf: usize, _view: &Value) -> Option<Arc<Vec<String>>> {
         matches!(self.1[leaf], Leaf::Item(..)).then(names)
@@ -662,9 +663,10 @@ mod tests {
     }
 
     #[test]
-    fn an_empty_count_empties_the_slot_and_odd_items_are_refused() {
+    fn picking_empty_slot_empties_it_and_odd_items_are_refused() {
         let mut doc = parse(&sample()).unwrap();
-        doc.set("/Pack/0/Count", json!(0)).unwrap();
+        assert!(doc.set("/Pack/0/Count", json!(0)).is_err());
+        doc.set("/Pack/0/Item", json!("Empty slot")).unwrap();
         let back = parse(&doc.to_bytes().unwrap()).unwrap();
         assert_eq!(back.view.pointer("/Pack/0"), Some(&json!({"Item": "Empty slot", "Count": 0})));
         assert!(doc.set("/Pack/1/Item", json!("5000")).is_err());

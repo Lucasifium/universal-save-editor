@@ -749,11 +749,11 @@ Search the drives again
 
 # src/game_ui/simple/specs/part_02.rs
 
-A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. A slot with no item or no count is emptied, and counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.
-= %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher içindeki bir .sav (ilk oyun). Yükleme ekranındaki newbucks da sizinkiyle değişir. En yüksek değerinizin üstündeki enerjiyi oyun düşürür. Bir yuvanın eşyasını adıyla seçin, sonra sayısını girin. Eşyası ya da sayısı olmayan yuva boşaltılır, tankınızdan büyük sayıları oyun düşürebilir. Plort pazarında 0 tam fiyat öder.
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.
+= %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher içindeki bir .sav (ilk oyun). Yükleme ekranındaki newbucks da sizinkiyle değişir. En yüksek değerinizin üstündeki enerjiyi oyun düşürür. Bir yuvanın eşyasını adıyla seçin, sonra sayısını girin. Bir yuvayı boşaltmak için "Empty slot" seçin. Tankınızdan büyük sayıları oyun düşürebilir. Plort pazarında 0 tam fiyat öder.
 
-A .sav in %USERPROFILE%\\AppData\\LocalLow\\MonomiPark\\SlimeRancher2; the one ending in _0 is the newest of its slot. The load screen's newbucks are changed with yours. Pick an item for a slot by name, then set its count. Extra tanks and the water tank can be added but not taken away.
-= %USERPROFILE%\AppData\LocalLow\MonomiPark\SlimeRancher2 içindeki bir .sav; _0 ile biten, yuvasının en yenisidir. Yükleme ekranındaki newbucks da sizinkiyle değişir. Bir yuvanın eşyasını adıyla seçin, sonra sayısını girin. Ek tanklar ve su tankı eklenebilir ama çıkarılamaz.
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\MonomiPark\\SlimeRancher2; the one ending in _0 is the newest of its slot. The load screen's newbucks are changed with yours. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Extra tanks and the water tank can be added but not taken away.
+= %USERPROFILE%\AppData\LocalLow\MonomiPark\SlimeRancher2 içindeki bir .sav; _0 ile biten, yuvasının en yenisidir. Yükleme ekranındaki newbucks da sizinkiyle değişir. Bir yuvanın eşyasını adıyla seçin, sonra sayısını girin. Bir yuvayı boşaltmak için "Empty slot" seçin. Ek tanklar ve su tankı eklenebilir ama çıkarılamaz.
 
 Refinery
 = Rafineri

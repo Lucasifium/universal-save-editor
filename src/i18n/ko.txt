@@ -749,11 +749,11 @@ Search the drives again
 
 # src/game_ui/simple/specs/part_02.rs
 
-A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. A slot with no item or no count is emptied, and counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.
-= %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher에 있는 .sav (첫 번째 게임). 불러오기 화면의 Newbucks도 함께 바뀝니다. 최대치를 넘는 에너지는 게임이 줄입니다. 칸의 아이템을 이름으로 고른 다음 수량을 입력하세요. 아이템이나 수량이 없는 칸은 비워지고, 탱크 용량을 넘는 수량은 게임이 줄일 수 있습니다. 플로트 시장에서는 0이 정가입니다.
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.
+= %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher에 있는 .sav (첫 번째 게임). 불러오기 화면의 Newbucks도 함께 바뀝니다. 최대치를 넘는 에너지는 게임이 줄입니다. 칸의 아이템을 이름으로 고른 다음 수량을 입력하세요. 칸을 비우려면 "Empty slot"을 고르세요. 탱크 용량을 넘는 수량은 게임이 줄일 수 있습니다. 플로트 시장에서는 0이 정가입니다.
 
-A .sav in %USERPROFILE%\\AppData\\LocalLow\\MonomiPark\\SlimeRancher2; the one ending in _0 is the newest of its slot. The load screen's newbucks are changed with yours. Pick an item for a slot by name, then set its count. Extra tanks and the water tank can be added but not taken away.
-= %USERPROFILE%\AppData\LocalLow\MonomiPark\SlimeRancher2에 있는 .sav. _0으로 끝나는 파일이 해당 슬롯의 최신 파일입니다. 불러오기 화면의 Newbucks도 함께 바뀝니다. 칸의 아이템을 이름으로 고른 다음 수량을 입력하세요. 추가 탱크와 물탱크는 추가할 수 있지만 뺄 수는 없습니다.
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\MonomiPark\\SlimeRancher2; the one ending in _0 is the newest of its slot. The load screen's newbucks are changed with yours. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Extra tanks and the water tank can be added but not taken away.
+= %USERPROFILE%\AppData\LocalLow\MonomiPark\SlimeRancher2에 있는 .sav. _0으로 끝나는 파일이 해당 슬롯의 최신 파일입니다. 불러오기 화면의 Newbucks도 함께 바뀝니다. 칸의 아이템을 이름으로 고른 다음 수량을 입력하세요. 칸을 비우려면 "Empty slot"을 고르세요. 추가 탱크와 물탱크는 추가할 수 있지만 뺄 수는 없습니다.
 
 Refinery
 = 정제소

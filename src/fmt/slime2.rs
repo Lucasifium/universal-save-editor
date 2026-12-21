@@ -110,6 +110,8 @@ impl<'a> Cursor<'a> {
             let b = self.take(1)?[0];
             n |= usize::from(b & 0x7f) << shift;
             if b < 0x80 {
+                // Writing assumes the shortest form of a length, the only one the game writes.
+                (b != 0 || shift == 0).then_some(())?;
                 return std::str::from_utf8(self.take(n)?).ok();
             }
         }
@@ -564,6 +566,30 @@ impl B {
     fn item_name(&self, id: i32) -> String {
         usize::try_from(id).ok().and_then(|i| self.s.items.get(i)).map_or(EMPTY.to_string(), |k| name_of(k))
     }
+    fn check_leaf(&self, leaf: Leaf, v: &Value) -> Result<(), String> {
+        let within = |lo: i64, hi: i64| int_in(v, lo.into(), hi.into(), NOT_WHOLE).map(|_| ());
+        match leaf {
+            // Limits of the editor, not of the game, so they aren't shown as a maximum.
+            Leaf::Money(_) | Leaf::Vital(_) => {
+                let max = if matches!(leaf, Leaf::Money(_)) { MAX_MONEY } else { 1000 };
+                if v.as_i64().is_some_and(|n| (0..=max).contains(&n)) { Ok(()) } else { Err(format!("Must be a whole number from 0 to {max}")) }
+            }
+            Leaf::Upgrade(i, before) => {
+                // Taking tanks away would take what is in them.
+                let lo = if matches!(UPGRADES[i].0, EXTRA_TANK | WATER_TANK) { before } else { 0 };
+                within(lo, UPGRADES[i].2.max(before))
+            }
+            Leaf::Part(_) => within(0, MAX_PARTS),
+            Leaf::Refinery(_) => within(0, MAX_REFINERY),
+            Leaf::PackCount(_) | Leaf::StoreCount(..) => within(0, self.slot(leaf).map_or(0, |(s, max)| max.max(s.count.into()))),
+            Leaf::PackItem(_) | Leaf::StoreItem(..) => {
+                let name = v.as_str().ok_or("must be an item's name")?;
+                let own = self.slot(leaf).is_some_and(|(s, _)| self.item_name(s.id) == name);
+                if own || self.ids.contains_key(name) { Ok(()) } else { Err("not an item a slot can hold".into()) }
+            }
+            Leaf::PlotUpgrade(..) => v.as_bool().map(|_| ()).ok_or("must be on or off".into()),
+        }
+    }
     fn slot(&self, leaf: Leaf) -> Option<(&Slot, i64)> {
         let s = &self.s;
         match leaf {
@@ -576,6 +602,22 @@ impl B {
 }
 
 const NOT_WHOLE: &str = "this number";
+
+/// What one slot of a silo holds, without and with its capacity upgrade.
+fn silo_room(big: bool) -> i64 {
+    if big { 200 } else { 100 }
+}
+
+/// Whether a slot can have this count: none without an item, and some with one. `own` is the
+/// count in the file, which can always stay.
+pub(super) fn count_fits(empty: bool, v: &Value, own: i64) -> Result<(), String> {
+    let n = v.as_i64().unwrap_or(0);
+    match (empty, n) {
+        (true, 1..) => Err("pick an item for this slot first".into()),
+        (false, 0) if own != 0 => Err("pick Empty slot as the item to empty this slot".into()),
+        _ => Ok(()),
+    }
+}
 
 impl Backend for B {
     fn write(&self, view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
@@ -672,40 +714,28 @@ impl Backend for B {
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
-        let leaf = self.leaves[leaf];
-        let within = |lo: i64, hi: i64| int_in(v, lo.into(), hi.into(), NOT_WHOLE).map(|_| ());
-        match leaf {
-            // Limits of the editor, not of the game, so they aren't shown as a maximum.
-            Leaf::Money(_) | Leaf::Vital(_) => {
-                let max = if matches!(leaf, Leaf::Money(_)) { MAX_MONEY } else { 1000 };
-                if v.as_i64().is_some_and(|n| (0..=max).contains(&n)) { Ok(()) } else { Err(format!("Must be a whole number from 0 to {max}")) }
-            }
-            Leaf::Upgrade(i, before) => {
-                // Taking tanks away would take what is in them.
-                let lo = if matches!(UPGRADES[i].0, EXTRA_TANK | WATER_TANK) { before } else { 0 };
-                within(lo, UPGRADES[i].2.max(before))
-            }
-            Leaf::Part(_) => within(0, MAX_PARTS),
-            Leaf::Refinery(_) => within(0, MAX_REFINERY),
-            Leaf::PackCount(_) | Leaf::StoreCount(..) => within(0, self.slot(leaf).map_or(0, |(s, max)| max.max(s.count.into()))),
-            Leaf::PackItem(_) | Leaf::StoreItem(..) => {
-                let name = v.as_str().ok_or("must be an item's name")?;
-                let own = self.slot(leaf).is_some_and(|(s, _)| self.item_name(s.id) == name);
-                if own || self.ids.contains_key(name) { Ok(()) } else { Err("not an item a slot can hold".into()) }
-            }
-            Leaf::PlotUpgrade(..) => v.as_bool().map(|_| ()).ok_or("must be on or off".into()),
-        }
+        self.check_leaf(self.leaves[leaf], v)
     }
-    /// A count alone doesn't fill an empty slot.
+    /// A slot has both an item and a count or neither, and a silo's room follows its upgrade.
     fn check_with(&self, leaf: usize, v: &Value, view: &Value) -> Result<(), String> {
-        self.check(leaf, v)?;
-        let at = match self.leaves[leaf] {
-            Leaf::PackCount(i) => format!("/Pack/{i}/Item"),
-            Leaf::StoreCount(p, i, _) => format!("/Storage/{}/Item", self.row(p, i)),
-            _ => return Ok(()),
+        let leaf = self.leaves[leaf];
+        let big = |p: usize| {
+            let nth = self.s.plots[..p].iter().filter(|p| p.kind == SILO).count();
+            view.pointer(&format!("/Plots/Silos/{nth}/Improved Storage Capacity")).and_then(Value::as_bool)
         };
-        let empty = view.pointer(&at).and_then(Value::as_str) == Some(EMPTY);
-        if empty && v.as_i64() != Some(0) { Err("pick an item for this slot first".into()) } else { Ok(()) }
+        let (at, max) = match leaf {
+            Leaf::PackCount(i) => (format!("/Pack/{i}"), 100),
+            Leaf::StoreCount(p, i, max) if self.s.plots[p].kind == SILO => (format!("/Storage/{}", self.row(p, i)), big(p).map_or(max, silo_room)),
+            Leaf::StoreCount(p, i, max) => (format!("/Storage/{}", self.row(p, i)), max),
+            Leaf::PlotUpgrade(p, BIG_SILO) if v == false && big(p) == Some(true) => {
+                let full = (0..self.s.plots[p].store.len()).any(|i| view["Storage"][self.row(p, i)]["Count"].as_i64() > Some(silo_room(false)));
+                return if full { Err("lower this silo's counts to 100 first".into()) } else { Ok(()) };
+            }
+            _ => return self.check_leaf(leaf, v),
+        };
+        let own = self.slot(leaf).map_or(0, |(s, _)| i64::from(s.count));
+        int_in(v, 0.into(), max.max(own).into(), NOT_WHOLE)?;
+        count_fits(view.pointer(&format!("{at}/Item")) == Some(&EMPTY.into()), v, own)
     }
     fn choices(&self, leaf: usize, _view: &Value) -> Option<Arc<Vec<String>>> {
         matches!(self.leaves[leaf], Leaf::PackItem(_) | Leaf::StoreItem(..)).then(|| self.names.clone())
@@ -848,7 +878,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     for (p, plot) in s.plots.iter().enumerate() {
         let nth = seen.entry(plot.kind).or_default();
         *nth += 1;
-        let max = if plot.kind == SILO && plot.upgrades.contains(&BIG_SILO) { 200 } else { 100 };
+        let max = silo_room(plot.kind == SILO && plot.upgrades.contains(&BIG_SILO));
         for (i, slot) in plot.store.iter().enumerate() {
             // Only silos take anything; feeders and collectors are filled by what they serve.
             if plot.kind == SILO {
@@ -1076,6 +1106,42 @@ pub(crate) mod tests {
     }
 
     #[test]
+    fn a_slot_has_an_item_and_a_count_or_neither() {
+        let mut doc = parse(&sample(11)).unwrap();
+        // The water and what a feeder serves can't be picked again, so they never run out.
+        for at in ["/Pack/3/Count", "/Storage/0/Count", "/Storage/1/Count"] {
+            assert!(doc.set(at, json!(0)).is_err(), "{at}");
+        }
+        doc.set("/Storage/1/Item", json!("Empty slot")).unwrap();
+        assert_eq!(doc.view["Storage"][1]["Count"], 0);
+        assert!(doc.set("/Storage/1/Count", json!(5)).is_err());
+        assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view, doc.view);
+    }
+
+    #[test]
+    fn a_silo_holds_what_its_upgrade_allows() {
+        let mut doc = parse(&sample(11)).unwrap();
+        let big = "/Plots/Silos/0/Improved Storage Capacity";
+        doc.set("/Storage/1/Count", json!(200)).unwrap();
+        assert!(doc.set(big, json!(false)).is_err());
+        doc.set("/Storage/1/Count", json!(100)).unwrap();
+        doc.set(big, json!(false)).unwrap();
+        assert!(doc.set("/Storage/1/Count", json!(101)).is_err());
+        assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view, doc.view);
+    }
+
+    #[test]
+    fn a_length_written_the_long_way_is_refused() {
+        let raw = sample(11);
+        let at = raw.windows(6).position(|w| w == b"\x05SRSED").unwrap();
+        let long = [&raw[..at], b"\x85\x00", &raw[at + 1..]].concat();
+        if let Some(mut doc) = parse(&long) {
+            let _ = doc.set("/Pack/0/Item", json!("Empty slot"));
+            let _ = doc.to_bytes();
+        }
+    }
+
+    #[test]
     fn damaged_saves_never_crash() {
         for version in [1, 10, 11] {
             let raw = sample(version);
@@ -1085,8 +1151,12 @@ pub(crate) mod tests {
             for at in 0..raw.len() {
                 let mut d = raw.clone();
                 d[at] ^= 0xff;
-                if let Some(t) = parse(&d) {
+                if let Some(mut t) = parse(&d) {
                     assert_eq!(t.to_bytes().unwrap(), d);
+                    for (at, v) in [("/Pack/0/Item", json!("Empty slot")), ("/Pack/3/Count", json!(3)), ("/Upgrades/Extra Tank", json!(2))] {
+                        let _ = t.editable.contains_key(at).then(|| t.set(at, v));
+                    }
+                    let _ = t.to_bytes();
                 }
             }
         }

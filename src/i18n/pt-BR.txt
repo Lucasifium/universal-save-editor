@@ -749,11 +749,11 @@ Search the drives again
 
 # src/game_ui/simple/specs/part_02.rs
 
-A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. A slot with no item or no count is emptied, and counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.
-= Um .sav em %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher (o primeiro jogo). Os newbucks da tela de carregamento mudam com os seus. O jogo corta a energia acima do seu máximo. Escolha o item de um espaço pelo nome e depois defina a quantidade. Um espaço sem item ou sem quantidade é esvaziado, e o jogo pode cortar quantidades maiores que o seu tanque. No mercado de plorts, 0 paga o preço cheio.
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.
+= Um .sav em %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher (o primeiro jogo). Os newbucks da tela de carregamento mudam com os seus. O jogo corta a energia acima do seu máximo. Escolha o item de um espaço pelo nome e depois defina a quantidade. Escolha "Empty slot" para esvaziar um. O jogo pode cortar quantidades maiores que o seu tanque. No mercado de plorts, 0 paga o preço cheio.
 
-A .sav in %USERPROFILE%\\AppData\\LocalLow\\MonomiPark\\SlimeRancher2; the one ending in _0 is the newest of its slot. The load screen's newbucks are changed with yours. Pick an item for a slot by name, then set its count. Extra tanks and the water tank can be added but not taken away.
-= Um .sav em %USERPROFILE%\AppData\LocalLow\MonomiPark\SlimeRancher2; o que termina em _0 é o mais recente do seu slot. Os newbucks da tela de carregamento mudam com os seus. Escolha o item de um espaço pelo nome e depois defina a quantidade. Tanques extras e o tanque de água podem ser adicionados, mas não removidos.
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\MonomiPark\\SlimeRancher2; the one ending in _0 is the newest of its slot. The load screen's newbucks are changed with yours. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Extra tanks and the water tank can be added but not taken away.
+= Um .sav em %USERPROFILE%\AppData\LocalLow\MonomiPark\SlimeRancher2; o que termina em _0 é o mais recente do seu slot. Os newbucks da tela de carregamento mudam com os seus. Escolha o item de um espaço pelo nome e depois defina a quantidade. Escolha "Empty slot" para esvaziar um. Tanques extras e o tanque de água podem ser adicionados, mas não removidos.
 
 Refinery
 = Refinaria
