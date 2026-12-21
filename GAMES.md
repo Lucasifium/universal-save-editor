@@ -182,7 +182,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Dragon Age: The Veilguard | *Rook*: level, experience and skill points, the companions' skill points (Bellara, Davrin, Emmrich, Harding, Lucanis, Neve, Taash) where the save holds them, the currencies and crafting materials, and the level shown in the save list, from `<save>.csav`. Text and ids stay read-only. |
 | Dragon Ball Xenoverse 2 | *Characters*: Zeni, TP medals, and each custom character's level, experience, attribute points and six attributes, from `DBXV2.sav`. Edit offline only. |
 | Dragon Quest Builders 2 | *Builder*: level, experience, hit points, attack and defence. *Mini medals*, *Equipment*, *Pockets* and *Bag*: item ids and quantities, from `CMNDAT.BIN`. Island files don't open. |
-| Dragon Quest XI S: Echoes of an Elusive Age | *Party*: each member's level, HP, MP, attack, defence, agility, deftness, charm, magical might and mending, max HP and MP and experience. *Item bags*: the count of every item in every bag, up to the item's own maximum. |
+| Dragon Quest XI S: Echoes of an Elusive Age | *Characters*: each member's level, HP, MP, attack, defence, agility, deftness, charm, magical might and mending, max HP and MP and experience. *Party*: gold, mini medals, Perfectionist's Pearls and casino tokens. *Items* and *Equipment*: every item by name, forged gear included, up to 99 each, and you can add ones you don't have yet. **Max crafting materials** fills up everything used in forging. |
 | Dragon's Dogma 2 | *Arisen*: gold and Rift Crystals, from `data000.bin` or the inn save `data001Slot.bin`. Needs the Steam account the save belongs to. |
 | Dragon's Dogma: Dark Arisen | *Arisen*: gold, Rift Crystals, level, experience, health, stamina and base stats, and every vocation's rank and experience. The main pawn's level, experience, health, stamina, base stats and vocations. Item counts by name in the Arisen's and the main pawn's inventories and in storage. An item count changes only where the save holds that item. |
 | Drakensang: River of Time | *Heroes*: each hero's level, adventure points (earned and to spend), life, endurance, astral energy, the eight attributes and every talent, with the party slot to tell your party from the cutscene copies, in `savegame.dsa`. |
@@ -468,10 +468,11 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>N</strong> (16)</summary>
+<summary><strong>N</strong> (17)</summary>
 
 | Game | Screen |
 |---|---|
+| Naninovel games | *Story*: the story's numbers, flags and text variables with a filter, and what the game's own parts keep. *Shared file (`GlobalSave`)*: unlocked pictures and endings one by one or all at once. |
 | Necesse | *Player*: a character's health and mana and the amount of every stack in the main inventory, from a world's player file. |
 | Necromunda: Hired Gun | *Hired Gun*: credits, level, experience and each faction's reputation experience. |
 | Need for Speed: Most Wanted (2005) | *Driver*: money and pursuit bounty of a profile file (63,596 bytes on PC, 62,689 on PlayStation 2). Opens by its layout, wherever the file is kept. |
@@ -656,7 +657,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (66)</summary>
+<summary><strong>T</strong> (68)</summary>
 
 | Game | Screen |
 |---|---|
@@ -725,7 +726,9 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Trials of Mana | *Party*: Lucre, the count of each item carried (by the game's item codes), and each party member's level and total experience. |
 | Trimps | *Resources*: the food, wood, metal, science, gem and fragment stockpiles, helium, radon, bones and nullifium, plus tables of how many trimps work each job and each perk's level. Paste in the text from Export in the game's settings. |
 | TUNIC | *Fox*: money, the health and magic lost and the play time, plus the flasks, berries, bombs, keys and offerings you carry, from a `.tunic` file. |
+| Twine games (SugarCube) | *Story*: the numbers, flags, texts and lists of the moment you saved, with a filter. Opens saves exported to disk from the game's own menu. |
 | Tyranny | *Party*: money, camping supplies, and each character's experience, attribute and talent points, attributes and skills, from the `.savegame` zip. |
+| TyranoScript and TyranoBuilder games | *Story*: the numbers, flags, texts and lists of every save slot, with a filter. *Shared file (`_sf.sav`)*: gallery and ending flags one by one or all at once. |
 
 </details>
 
@@ -948,11 +951,12 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Switch</strong> (2)</summary>
+<summary><strong>Switch</strong> (3)</summary>
 
 | Game | Screen |
 |---|---|
 | Super Smash Bros. Ultimate | *Main*: gold, tickets, hammers, snacks, SP and the spirit board item counts, from Switch `system_data.bin`. |
+| Xenoblade Chronicles 2 | Gold, every driver's bonus experience, SP, ideas and weapon points, and items by name: collectibles, core crystals, core chips, accessories, aux cores, pouch items, boosters and treasure, with Max crafting materials (99 each). Switch saves from an emulator or a dump. |
 | Xenoblade Chronicles 3 | Gold, Nopon Coins, ether cylinders, play time, every character's level and experience, class ranks and unlocks for the six main characters, gem levels, and all collectibles and accessories by name, with Max crafting materials (99 each). Switch saves from an emulator or a dump. |
 
 </details>

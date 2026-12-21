@@ -5729,9 +5729,6 @@ save-<name>-<number>.json. Meat is the money; muscle, mysticality, moxie and eve
 Play time, Adol's and Laxia's equipment and every item you hold, by item id (up to 999 each). Both checksums are updated when you save.
 = Temps de jeu, équipement d'Adol et de Laxia et chaque objet que vous possédez, par id d'objet (jusqu'à 999 chacun). Les deux sommes de contrôle sont mises à jour à l'enregistrement.
 
-Each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to the item's own maximum). The CRC is updated when you save.
-= Niveau, PV, PM, stats et expérience de chaque membre du groupe, et la quantité de chaque objet dans chaque sac (jusqu'au maximum de l'objet). Le CRC est mis à jour à l'enregistrement.
-
 Gold, gems, facility and weapon materials, each officer's attack, defence and health, and the weapon-compatibility stars. The checksums are updated when you save.
 = Or, gemmes, matériaux d'installations et d'armes, attaque, défense et santé de chaque officier, et étoiles de compatibilité des armes. Les sommes de contrôle sont mises à jour à l'enregistrement.
 
@@ -29955,9 +29952,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 Game screen: each party member's experience, vitality, gold and item stack sizes, on the same screen as Original Sin 2; the save package is unpacked and packed again. Checked on a public save
 = Écran de jeu : expérience, vitalité, or et tailles de piles d'objets de chaque membre du groupe, sur le même écran qu'Original Sin 2 ; le paquet de sauvegarde est décompressé et recompressé. Vérifié sur une sauvegarde publique
 
-Game screen: each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to each item's maximum). The encrypted save is opened and its CRC kept right. Checked on a public save
-= Écran de jeu : niveau, PV, PM, stats et expérience de chaque membre du groupe, et nombre d'objets dans chaque sac (jusqu'au maximum de chaque objet). La sauvegarde chiffrée est ouverte et son CRC maintenu correct. Vérifié sur une sauvegarde publique
-
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save.
 = Écran de jeu : expérience, vitalité, attributs, compétences, talents, sorts appris, points non dépensés et or de chaque personnage joueur, taille de pile de chaque objet porté, et ajout d'objets au sac d'un personnage (tout type présent dans un inventaire de la sauvegarde) ; recompressée avec la somme de contrôle du paquet à l'enregistrement.
 
@@ -41955,6 +41949,84 @@ Magic and abilities
 Learn all magic
 = Apprendre toute la magie
 
+A PC save (data000.sav and the other slots).
+= Une sauvegarde PC (data000.sav et les autres emplacements).
+
+Deftness
+= Dextérité
+
+Magical might
+= Magie offensive
+
+Magical mending
+= Magie curative
+
+Mini medals
+= Mini-médailles
+
+Perfectionist pearls
+= Perles de perfectionniste
+
+Sets everything used in forging to 99, the most the bag holds. Key items are left alone.
+= Met à 99, le maximum du sac, tout ce qui sert à la forge. Les objets clés restent tels quels.
+
+Game screen: gold, mini medals, Perfectionist's Pearls and casino tokens, every party member's level and stats, and items and equipment by name with ones you don't have yet. Max crafting materials fills up everything used in forging
+= Écran du jeu : or, mini-médailles, perles de perfectionniste et jetons de casino, niveau et caractéristiques de chaque membre du groupe, objets et équipement par leur nom, y compris ceux que vous n'avez pas encore. « Matériaux d'artisanat au maximum » remplit tout ce qui sert à la forge
+
+bf2savefile.sav (title id 0100E95004038000)
+= bf2savefile.sav (ID du titre 0100E95004038000)
+
+Game screen: gold, every driver's bonus experience, SP, ideas and weapon points, and items by name (collectibles, core crystals, core chips, accessories, aux cores, pouch items, boosters, treasure), with Max crafting materials (99 each)
+= Écran de jeu : or, expérience bonus, SP, idées et points d'arme de chaque pilote, et tous les objets par nom (objets à collectionner, cristaux-cœurs, puces de cœur, accessoires, cœurs auxiliaires, objets de sacoche, boosters, trésors), avec Matériaux d'artisanat au max. (99 chacun)
+
+A Switch save from an emulator or a dump (bf2savefile.sav).
+= Une sauvegarde Switch d'un émulateur ou d'un dump (bf2savefile.sav).
+
+Aux cores
+= Cœurs auxiliaires
+
+Unrefined aux cores
+= Cœurs auxiliaires bruts
+
+Boosters
+= Boosters
+
+Truth
+= Vérité
+
+Compassion
+= Compassion
+
+Justice
+= Justice
+
+Core chips
+= Puces de cœur
+
+Core crystals
+= Cristaux-cœurs
+
+Drivers
+= Pilotes
+
+Ether crystals
+= Cristaux d'éther
+
+Pouch items
+= Objets de sacoche
+
+Salvage cylinders
+= Cylindres de repêchage
+
+Treasure
+= Trésors
+
+The points left to spend on arts. Only the weapons a driver has used are listed.
+= Les points restant à dépenser en arts. Seules les armes déjà utilisées par le pilote sont listées.
+
+Sets everything used to refine aux cores to 99, the most the game holds. Quest items are left alone.
+= Met à 99, le maximum du jeu, tout ce qui sert à raffiner les cœurs auxiliaires. Les objets de quête restent tels quels.
+
 Learn all abilities
 = Apprendre toutes les capacités
 
@@ -44201,9 +44273,41 @@ These are the game's own variable names; values inside characters or other objec
 
 # RPG Maker and Ren'Py
 
-Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
-= Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, chiffré) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
-
 Ren'Py persistent data
 = Données communes de Ren'Py
 
+# RPG Maker and Ren'Py
+
+Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · GameMaker · KiriKiri · WOLF RPG Editor · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+= Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, chiffré) · GameMaker · KiriKiri · WOLF RPG Editor · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+
+# src/game_ui/story.rs
+
+at the passage {0}
+= au passage {0}
+
+in the script {0}
+= dans le script {0}
+
+# src/games.rs
+
+<game>-<date>.save, exported from the game's Saves menu
+= <game>-<date>.save, exporté depuis le menu des sauvegardes du jeu
+
+Game screen: the story's variables (numbers, on/off flags and texts) and what the game's own parts keep, with a filter; the file every save shares also unlocks the gallery and the endings
+= Écran de jeu : les variables de l'histoire (nombres, indicateurs et textes) et ce que gardent les éléments propres au jeu, avec un filtre ; le fichier commun à toutes les sauvegardes débloque aussi la galerie et les fins
+
+Game screen: the story's variables as they are at the moment you saved (numbers, on/off flags, texts and lists), with money and the like up front and a filter. Works on saves exported to disk from the game's own menu
+= Écran de jeu : les variables de l'histoire telles qu'au moment de la sauvegarde (nombres, indicateurs, textes et listes), l'argent et autres en tête, avec un filtre. Pour les sauvegardes exportées sur le disque depuis le menu du jeu
+
+Game screen: the story's variables in every save slot (numbers, on/off flags, texts and lists), and the variables all slots share, with a button for the gallery and the endings
+= Écran de jeu : les variables de l'histoire dans chaque emplacement (nombres, indicateurs, textes et listes) et celles que tous partagent, avec un bouton pour la galerie et les fins
+
+the game's own folder
+= le dossier du jeu
+
+Naninovel
+= Naninovel
+
+Twine
+= Twine

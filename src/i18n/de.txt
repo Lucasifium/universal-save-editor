@@ -5729,9 +5729,6 @@ save-<name>-<number>.json. Meat is the money; muscle, mysticality, moxie and eve
 Play time, Adol's and Laxia's equipment and every item you hold, by item id (up to 999 each). Both checksums are updated when you save.
 = Spielzeit, die Ausrüstung von Adol und Laxia und jeder Gegenstand, den du besitzt, nach Gegenstands-ID (je bis 999). Beide Prüfsummen werden beim Speichern aktualisiert.
 
-Each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to the item's own maximum). The CRC is updated when you save.
-= Stufe, LP, MP, Werte und Erfahrung jedes Gruppenmitglieds sowie die Anzahl jedes Gegenstands in jeder Tasche (bis zum Höchstwert des Gegenstands). Die CRC wird beim Speichern aktualisiert.
-
 Gold, gems, facility and weapon materials, each officer's attack, defence and health, and the weapon-compatibility stars. The checksums are updated when you save.
 = Gold, Edelsteine, Anlagen- und Waffenmaterial, Angriff, Verteidigung und Gesundheit jedes Offiziers sowie die Waffenkompatibilitäts-Sterne. Die Prüfsummen werden beim Speichern aktualisiert.
 
@@ -29953,9 +29950,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 Game screen: each party member's experience, vitality, gold and item stack sizes, on the same screen as Original Sin 2; the save package is unpacked and packed again. Checked on a public save
 = Spielansicht: Erfahrung, Vitalität, Gold und Gegenstandsstapelgrößen jedes Gruppenmitglieds, auf demselben Bildschirm wie Original Sin 2; das Spielstandpaket wird entpackt und wieder gepackt. An einem öffentlichen Spielstand geprüft
 
-Game screen: each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to each item's maximum). The encrypted save is opened and its CRC kept right. Checked on a public save
-= Spielansicht: Level, HP, MP, Werte und Erfahrung jedes Gruppenmitglieds sowie die Gegenstandsanzahlen in jeder Tasche (bis zum Maximum des jeweiligen Gegenstands). Der verschlüsselte Spielstand wird geöffnet und seine CRC bleibt korrekt. An einem öffentlichen Spielstand geprüft
-
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save.
 = Spielansicht: Erfahrung, Vitalität, Attribute, Fertigkeiten, Talente, gelernte Fertigkeiten, nicht vergebene Punkte und Gold jedes Spielercharakters sowie die Stapelgröße jedes getragenen Gegenstands, und das Hinzufügen von Gegenständen zur Tasche eines Charakters (jede Art, die in einem Inventar des Spielstands vorkommt); wird beim Speichern mit der Paketprüfsumme wieder gepackt.
 
@@ -41956,6 +41950,84 @@ Magic and abilities
 Learn all magic
 = Alle Zauber lernen
 
+A PC save (data000.sav and the other slots).
+= Ein PC-Spielstand (data000.sav und die anderen Plätze).
+
+Deftness
+= Geschick
+
+Magical might
+= Angriffsmagie
+
+Magical mending
+= Heilmagie
+
+Mini medals
+= Mini-Medaillen
+
+Perfectionist pearls
+= Perfektionistenperlen
+
+Sets everything used in forging to 99, the most the bag holds. Key items are left alone.
+= Setzt alles, was beim Schmieden verbraucht wird, auf 99, das Maximum in der Tasche. Wichtige Gegenstände bleiben unverändert.
+
+Game screen: gold, mini medals, Perfectionist's Pearls and casino tokens, every party member's level and stats, and items and equipment by name with ones you don't have yet. Max crafting materials fills up everything used in forging
+= Spielbildschirm: Gold, Mini-Medaillen, Perfektionistenperlen und Casino-Chips, Stufe und Werte jedes Gruppenmitglieds sowie Gegenstände und Ausrüstung mit Namen, auch solche, die du noch nicht hast. „Max. Herstellungsmaterialien“ füllt alles auf, was beim Schmieden verbraucht wird
+
+bf2savefile.sav (title id 0100E95004038000)
+= bf2savefile.sav (Titel-ID 0100E95004038000)
+
+Game screen: gold, every driver's bonus experience, SP, ideas and weapon points, and items by name (collectibles, core crystals, core chips, accessories, aux cores, pouch items, boosters, treasure), with Max crafting materials (99 each)
+= Spielansicht: Gold, Bonus-Erfahrung, SP, Ideen und Waffenpunkte jedes Meisters und alle Gegenstände mit Namen (Sammelobjekte, Kernkristalle, Kernchips, Accessoires, Zusatzkerne, Beutelgegenstände, Booster, Schätze), mit Max. Herstellungsmaterialien (je 99)
+
+A Switch save from an emulator or a dump (bf2savefile.sav).
+= Ein Switch-Spielstand aus einem Emulator oder einem Dump (bf2savefile.sav).
+
+Aux cores
+= Zusatzkerne
+
+Unrefined aux cores
+= Unveredelte Zusatzkerne
+
+Boosters
+= Booster
+
+Truth
+= Wahrheit
+
+Compassion
+= Mitgefühl
+
+Justice
+= Gerechtigkeit
+
+Core chips
+= Kernchips
+
+Core crystals
+= Kernkristalle
+
+Drivers
+= Meister
+
+Ether crystals
+= Ätherkristalle
+
+Pouch items
+= Beutelgegenstände
+
+Salvage cylinders
+= Bergungszylinder
+
+Treasure
+= Schätze
+
+The points left to spend on arts. Only the weapons a driver has used are listed.
+= Die Punkte, die noch für Techniken übrig sind. Nur Waffen, die ein Meister schon benutzt hat, sind aufgeführt.
+
+Sets everything used to refine aux cores to 99, the most the game holds. Quest items are left alone.
+= Setzt alles, womit Zusatzkerne veredelt werden, auf 99, das Maximum im Spiel. Questgegenstände bleiben unverändert.
+
 Learn all abilities
 = Alle Fähigkeiten lernen
 
@@ -44202,9 +44274,41 @@ These are the game's own variable names; values inside characters or other objec
 
 # RPG Maker and Ren'Py
 
-Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
-= Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, verschlüsselt) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
-
 Ren'Py persistent data
 = Gemeinsame Ren'Py-Daten
 
+# RPG Maker and Ren'Py
+
+Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · GameMaker · KiriKiri · WOLF RPG Editor · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+= Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, verschlüsselt) · GameMaker · KiriKiri · WOLF RPG Editor · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+
+# src/game_ui/story.rs
+
+at the passage {0}
+= bei der Passage {0}
+
+in the script {0}
+= im Skript {0}
+
+# src/games.rs
+
+<game>-<date>.save, exported from the game's Saves menu
+= <game>-<date>.save, aus dem Speichermenü des Spiels exportiert
+
+Game screen: the story's variables (numbers, on/off flags and texts) and what the game's own parts keep, with a filter; the file every save shares also unlocks the gallery and the endings
+= Spielansicht: die Variablen der Geschichte (Zahlen, Schalter und Texte) und was die eigenen Teile des Spiels speichern, mit Filter; die gemeinsame Datei aller Spielstände schaltet auch die Galerie und die Enden frei
+
+Game screen: the story's variables as they are at the moment you saved (numbers, on/off flags, texts and lists), with money and the like up front and a filter. Works on saves exported to disk from the game's own menu
+= Spielansicht: die Variablen der Geschichte im Moment des Speicherns (Zahlen, Schalter, Texte und Listen), Geld und Ähnliches ganz oben, mit Filter. Für Spielstände, die im Menü des Spiels als Datei gespeichert wurden
+
+Game screen: the story's variables in every save slot (numbers, on/off flags, texts and lists), and the variables all slots share, with a button for the gallery and the endings
+= Spielansicht: die Variablen der Geschichte in jedem Speicherplatz (Zahlen, Schalter, Texte und Listen) und die Variablen, die alle Plätze teilen, mit einer Schaltfläche für Galerie und Enden
+
+the game's own folder
+= der Ordner des Spiels
+
+Naninovel
+= Naninovel
+
+Twine
+= Twine
