@@ -54,9 +54,13 @@ fn item_name(asset: &str) -> String {
     let id = asset.rsplit(['/', '.']).next().unwrap_or(asset);
     // "Modification_Scope_LongRange_T1": the slot, then the part.
     if let Some((slot, part)) = id.strip_prefix("Modification_").and_then(|x| x.split_once('_')) {
-        return format!("{slot}: {}", item_name(part));
+        return format!("{slot}: {}", tiered(part));
     }
-    let id = id.strip_prefix("UtilityItem_").unwrap_or(id);
+    tiered(id.strip_prefix("UtilityItem_").unwrap_or(id))
+}
+
+/// "LongRange_T1" as "Long Range (tier 1)".
+fn tiered(id: &str) -> String {
     match id.rsplit_once("_T") {
         Some((name, tier)) if !tier.is_empty() && tier.bytes().all(|b| b.is_ascii_digit()) => format!("{} (tier {tier})", spaced(name)),
         _ => spaced(id),

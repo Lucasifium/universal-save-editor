@@ -17,7 +17,7 @@ pub fn looks(d: &[u8]) -> bool {
 fn stash(d: &[u8], list: &Prop) -> Option<Vec<(String, usize)>> {
     // The array's count, then the number of owners.
     let (owner, mut at) = text(d, list.at + 8)?;
-    if owner != "Player" || u32_at(d, list.at)? != list.end - list.at - 4 {
+    if owner != "Player" || list.end.checked_sub(list.at + 4) != Some(u32_at(d, list.at)?) {
         return None;
     }
     let n = u32_at(d, at)?;
