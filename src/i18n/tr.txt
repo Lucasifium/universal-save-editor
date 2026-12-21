@@ -3606,6 +3606,9 @@ A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\
 = 10 saniyelik yarış
 
 # src/game_ui/simple/specs.rs (console screens)
+An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added.
+= Bir Oblivion .ess kaydı: seviye, altın, sekiz özellik, 21 becerinin tümü, temel sağlık, taşınan eşyalar ve büyüler. Eşya ve büyü eklenebilir.
+
 
 100 coins
 = 100 madeni para
@@ -4314,9 +4317,6 @@ Ammo and SDUs
 
 Amount
 = Miktar
-
-An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added.
-= Bir Oblivion .ess kaydı: seviye, altın, sekiz özellik, 21 becerinin tümü, temel sağlık, taşınan eşyalar ve büyüler. Eşya ve büyü eklenebilir.
 
 An adventure save (.run) in the game's save folder. Each hero keeps their own gold. Health above the hero's maximum is cut back by the game; the life pool is how many times the party can still be revived.
 = Oyunun kayıt klasöründeki bir macera kaydı (.run). Her kahramanın kendi altını vardır. Kahramanın azami değerini aşan sağlık oyun tarafından kırpılır; can havuzu, grubun kaç kez daha diriltilebileceğidir.
@@ -27092,6 +27092,15 @@ testing switch
 = {0} adlı bayrak, bunların {1} tanesi açık.
 
 # src/game_ui/simple/specs.rs and src/fmt/ghost_tsushima.rs (Ghost of Tsushima)
+Game screen: bottle caps, experience, karma, S.P.E.C.I.A.L., the points added to each skill, carried items and perks. Ammo, aid items, crafting parts and regular perks can be added
+= Oyun ekranı: şişe kapakları, deneyim, karma, S.P.E.C.I.A.L., her beceriye eklenen puanlar, taşınan eşyalar ve avantajlar. Cephane, yardım eşyaları, üretim parçaları ve normal avantajlar eklenebilir
+
+Game screen: level (the load screen follows), gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added
+= Oyun ekranı: seviye (yükleme ekranı da değişir), altın, sekiz özellik, 21 becerinin tümü, temel sağlık, taşınan eşyalar ve büyüler. Eşya ve büyü eklenebilir
+
+Game screen: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction rank and reputation, carried items and spells. Items and spells can be added
+= Oyun ekranı: seviye, altın, sekiz özellik, 27 becerinin tümü, sağlık, yorgunluk ve magicka, gruplardaki rütbe ve itibar, taşınan eşyalar ve büyüler. Eşya ve büyü eklenebilir
+
 Jin Sakai
 = Jin Sakai
 
@@ -27863,9 +27872,6 @@ Game screen: berries, rank, experience, TP, MP, inventory and storage sizes, pla
 Game screen: both heroes' levels, experience, health, energy and core stats, plus playtime, deaths and kills. Checked on a public save
 = Oyun ekranı: her iki kahramanın seviyeleri, deneyimi, sağlığı, enerjisi ve temel istatistikleri, ayrıca oynama süresi, ölümler ve öldürmeler. Herkese açık bir kayıtta denetlendi
 
-Game screen: bottle caps, experience, karma, S.P.E.C.I.A.L., the points added to each skill, carried items and perks. Ammo, aid items, crafting parts and regular perks can be added
-= Oyun ekranı: şişe kapakları, deneyim, karma, S.P.E.C.I.A.L., her beceriye eklenen puanlar, taşınan eşyalar ve avantajlar. Cephane, yardım eşyaları, üretim parçaları ve normal avantajlar eklenebilir
-
 Game screen: campaign tokens and race counts (each is stored in three places, all shown). Checked on a public save from the Epic Games Store build
 = Oyun ekranı: kampanya jetonları ve yarış sayıları (her biri üç yerde saklanır, hepsi gösterilir). Epic Games Store sürümünden herkese açık bir kayıtta denetlendi
 
@@ -28297,12 +28303,6 @@ Game screen: level, experience, money, crystal points, perk points, health, mana
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Items and weapons are left as they are. Checked on public saves
 = Oyun ekranı: her karakter kaydının seviyesi, deneyimi, yetenek puanları, parası, yetenek seviyeleri ve cephanesi. Eşyalar ve silahlar olduğu gibi bırakılır. Herkese açık kayıtlarda denetlendi
-
-Game screen: level (the load screen follows), gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added
-= Oyun ekranı: seviye (yükleme ekranı da değişir), altın, sekiz özellik, 21 becerinin tümü, temel sağlık, taşınan eşyalar ve büyüler. Eşya ve büyü eklenebilir
-
-Game screen: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction rank and reputation, carried items and spells. Items and spells can be added
-= Oyun ekranı: seviye, altın, sekiz özellik, 27 becerinin tümü, sağlık, yorgunluk ve magicka, gruplardaki rütbe ve itibar, taşınan eşyalar ve büyüler. Eşya ve büyü eklenebilir
 
 Game screen: level, hit points, skill points and difficulty, and the level and quantity of every carried item, consumable and pet item. The Unreal save holds the character as JSON text, which is opened and written back as that string. Checked on a public save
 = Oyun ekranı: seviye, can puanları, yetenek puanları ve zorluk ile taşınan her eşya, tüketilebilir ve evcil hayvan eşyasının seviyesi ve miktarı. Unreal kaydı karakteri JSON metni olarak tutar; bu açılır ve o dize olarak geri yazılır. Herkese açık bir kayıtta denetlendi
@@ -29807,6 +29807,9 @@ YoRHa
 = YoRHa
 
 # src/fmt/*.rs file notes, Bonus stat, Broken
+Level, gold, attributes, skills, base health, carried items and spells of an Oblivion .ess save. Items and spells can be added.
+= Bir Oblivion .ess kaydının seviyesi, altını, özellikleri, becerileri, temel sağlığı, taşınan eşyaları ve büyüleri. Eşya ve büyü eklenebilir.
+
 
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = Bir karakter dosyası. Bir kayıt klasöründe oyun oyuncuyu .sav dosyasından yükler: onu açın (player.bic onunla birlikte güncellenir).
@@ -29814,8 +29817,8 @@ A character file. In a save folder the game loads the player from the .sav inste
 Alyx as saved in the current map. The save's description in the game's Load menu (its health, resin and ammo) is written when the game saves, so it shows the old numbers until you save again.
 = Alyx, geçerli haritada kaydedildiği haliyle. Kaydın oyunun Yükle menüsündeki açıklaması (sağlığı, reçinesi ve mühimmatı) oyun kaydettiğinde yazılır, bu yüzden yeniden kaydedene kadar eski sayıları gösterir.
 
-Big sections show their first few thousand values; your own country is shown in full. \n         The game may stop awarding achievements for an edited ironman campaign.
-= Büyük bölümler ilk birkaç bin değeri gösterir; kendi ülkeniz tam olarak gösterilir. \n         Oyun, düzenlenmiş bir ironman kampanyası için başarım vermeyi bırakabilir.
+Big sections show their first few thousand values; your own country is shown in full. The game may stop awarding achievements for an edited ironman campaign.
+= Büyük bölümler ilk birkaç bin değeri gösterir; kendi ülkeniz tam olarak gösterilir. Oyun, düzenlenmiş bir ironman kampanyası için başarım vermeyi bırakabilir.
 
 Bonus stat {0}
 = Bonus istatistik {0}
@@ -29823,17 +29826,11 @@ Bonus stat {0}
 Broken
 = Bozuk
 
-Checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats; empty bag slots \n         move to the end like in the game. Close the game in your emulator before saving, and don't load a save state afterwards.
-= Sağlama toplamları otomatik düzeltilir. Bir Pokémon'un seviyesini değiştirmek deneyimini ve istatistiklerini de ayarlar; boş çanta slotları \n         oyundaki gibi sona kayar. Kaydetmeden önce emülatörde oyunu kapatın ve sonrasında bir kayıt durumu yüklemeyin.
-
 Chuck's level, PP, money and the five level-up stats. The checksum is updated when you save.
 = Chuck'ın seviyesi, PP'si, parası ve beş seviye atlama istatistiği. Sağlama toplamı kaydettiğinizde güncellenir.
 
 Close Cairn (or go back to its title screen) before saving: the game keeps the slot file locked while a climb is loaded. Added items go at the bottom of the bag; “Shake up bag” in the game settles them.
 = Kaydetmeden önce Cairn'i kapatın (veya başlık ekranına dönün): bir tırmanış yüklüyken oyun slot dosyasını kilitli tutar. Eklenen eşyalar çantanın en altına gider; oyun ayarlarındaki “Shake up bag” onları yerleştirir.
-
-Close OpenXcom first. Saving rewrites the data part of the file, so its comments and spacing are not kept. \n         The money is Funds > Current; the soldiers of every base are in one list, each with the name of its base.
-= Önce OpenXcom'u kapatın. Kaydetme, dosyanın veri kısmını yeniden yazar, bu yüzden yorumlar ve boşluklar korunmaz. \n         Para Funds > Current altındadır; tüm üslerin askerleri tek bir listededir, her biri kendi üssünün adıyla.
 
 Close Terraria (or at least go back to the title screen) before saving, or the game will overwrite your edit.
 = Kaydetmeden önce Terraria'yı kapatın (veya en azından başlık ekranına dönün), yoksa oyun düzenlemenizin üzerine yazar.
@@ -29862,9 +29859,6 @@ Close the emulator first. Star bits are kept per course; a course's six stars an
 Close the emulator first. Strength, defense and the other derived stats are worked out by the game from level and equipment, so they're not shown. Each slot's sum is rewritten on save.
 = Önce emülatörü kapatın. Güç, savunma ve diğer türetilmiş istatistikler oyun tarafından seviye ve ekipmandan hesaplanır, bu yüzden gösterilmez. Her slotun toplamı kaydederken yeniden yazılır.
 
-Close the game (and DOSBox) first. The game's money is a signed 32-bit number: keep it well under 2,000,000,000, \n         because monthly income is added to it and a total past the limit wraps around.
-= Önce oyunu (ve DOSBox'ı) kapatın. Oyunun parası işaretli 32 bitlik bir sayıdır: 2.000.000.000'ın epey altında tutun, \n         çünkü aylık gelir buna eklenir ve sınırı aşan bir toplam başa sarar.
-
 Close the game and turn off Ubisoft Connect cloud saves first. Followers raise your level; each number is stored in only as many bytes as it needs, so a small value can be raised only up to 255 or 65,535 until the game itself saves a bigger one; research points are only saved while you have some unspent.
 = Önce oyunu kapatın ve Ubisoft Connect bulut kayıtlarını kapatın. Takipçiler seviyenizi yükseltir; her sayı yalnızca ihtiyacı kadar baytta saklanır, bu yüzden küçük bir değer, oyunun kendisi daha büyük birini kaydedene kadar yalnızca 255 veya 65.535'e kadar yükseltilebilir; araştırma puanları yalnızca harcanmamış puanınız varken kaydedilir.
 
@@ -29885,9 +29879,6 @@ Close the game first. Cash is in cents (500000 is $5,000). The level is stored c
 
 Close the game first. Cash is in cents (500000 is $5,000). The save's checksum is rewritten. Changing the respect level alone doesn't change the respect the game thinks you have earned, so set total respect with it.
 = Önce oyunu kapatın. Nakit sent cinsindendir (500000 = 5.000 $). Kaydın sağlama toplamı yeniden yazılır. Yalnızca saygı seviyesini değiştirmek oyunun kazandığınızı düşündüğü saygıyı değiştirmez, bu yüzden toplam saygıyı da onunla birlikte ayarlayın.
-
-Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). \n         The park's chunk is unpacked and packed again on save, with the file's sum written right.
-= Önce oyunu kapatın. Nakit, kredi ve ücretler bir ondalıklı tam para birimi cinsindendir (oyun onda birleri tutar). \n         Parkın bloğu kaydederken açılıp yeniden paketlenir ve dosyanın toplamı doğru yazılır.
 
 Close the game first. Edit a copy of a SAVEn.GAM, then load it in the game. The treasury and research points are the values the game itself keeps.
 = Önce oyunu kapatın. Bir SAVEn.GAM kopyasını düzenleyin, sonra oyunda yükleyin. Hazine ve araştırma puanları oyunun kendi tuttuğu değerlerdir.
@@ -29967,38 +29958,17 @@ Each of the four playable characters' money (it is kept apart), experience, skil
 Each slot's checksum is updated when you save. Max HP/MP are recalculated by the game from level and equipment when needed.
 = Her slotun sağlama toplamı kaydettiğinizde güncellenir. Azami HP/MP gerektiğinde oyun tarafından seviye ve ekipmandan yeniden hesaplanır.
 
-Edits go into the newest of the two copies the game keeps, and checksums are fixed automatically. \n         Changing a Pokémon's level also sets its experience and stats. Close the game in your emulator before saving, \n         and don't load a save state afterwards (that would overwrite the edit).
-= Düzenlemeler, oyunun tuttuğu iki kopyanın en yenisine gider ve sağlama toplamları otomatik düzeltilir. \n         Bir Pokémon'un seviyesini değiştirmek deneyimini ve istatistiklerini de ayarlar. Kaydetmeden önce emülatörde oyunu kapatın \n         ve sonrasında bir kayıt durumu yüklemeyin (düzenlemenin üzerine yazar).
-
-Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `driver_player`. \n         Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.
-= Euro Truck Simulator 2 / American Truck Simulator kaydı. Para `bank` içindedir, deneyim ve yetenekler `driver_player` içinde. \n         `&3f000000` olarak yazılan kayan noktalı sayılar sayı olarak gösterilir. Paketli geldiyse oyunun kendi paketli biçiminde yeniden kaydedilir. Önce Steam Cloud'u kapatın, yoksa eski kayıt geri gelebilir.
-
-Every saved game in game.sav (newest first): XP, hacksilver and resources, the equipment each one owns, and \n         equipment to add at its base level. Pick the save by its title and date; the slot number can differ from the \n         game's list.
-= game.sav içindeki her kayıtlı oyun (en yenisi başta): XP, hacksilver ve kaynaklar, her birinin sahip olduğu ekipman ve \n         taban seviyesinde eklenecek ekipman. Kaydı başlığı ve tarihiyle seçin; slot numarası oyunun \n         listesinden farklı olabilir.
-
-Every saved object's numbers, by class (money is in Group › Main › Cash). Text and links between \n         objects are shown but not changed.
-= Kaydedilmiş her nesnenin sayıları, sınıfa göre (para Group › Main › Cash içindedir). Metin ve nesneler \n         arasındaki bağlantılar gösterilir ama değiştirilmez.
-
-Fields whose names aren't known yet show as #hash. Numbers, ticks and choices can be edited; \n         use Tools › Compare with another save to find a value you know.
-= Adları henüz bilinmeyen alanlar #hash olarak görünür. Sayılar, işaretler ve seçimler düzenlenebilir; \n         bildiğiniz bir değeri bulmak için Araçlar › Başka bir kayıtla karşılaştır'ı kullanın.
-
 Food, seafood and crafting materials (up to 999 each), the valuables (virtue, tokens, tickets), ammunition, style experience and training orbs. The wrapper's checksum is rewritten.
 = Yiyecek, deniz ürünleri ve üretim malzemeleri (her biri 999'a kadar), değerli eşyalar (erdem, jetonlar, biletler), mühimmat, stil deneyimi ve eğitim küreleri. Sarmalayıcının sağlama toplamı yeniden yazılır.
 
 Frank's level, PP, maximum health and skills. The block checksums are updated when you save.
 = Frank'in seviyesi, PP'si, azami sağlığı ve yetenekleri. Blok sağlama toplamları kaydettiğinizde güncellenir.
 
-Frank's level, PP, money and the five level-up stats (the load screen's copy is kept in step). The \n         checksums are updated when you save.
-= Frank'in seviyesi, PP'si, parası ve beş seviye atlama istatistiği (yükleme ekranındaki kopya uyumlu tutulur). \n         Sağlama toplamları kaydettiğinizde güncellenir.
-
 GAMEDATA slot files from Documents\\KoeiTecmo\\A18\\SAVEDATA (the original 2017 release). Cole; item qualities and recipes are left alone.
 = Documents\KoeiTecmo\A18\SAVEDATA içinden GAMEDATA slot dosyaları (2017'deki orijinal sürüm). Cole; eşya kaliteleri ve tarifler olduğu gibi bırakılır.
 
 GAMEDATA00 to GAMEDATA30 from Documents\\KoeiTecmo\\A17\\SAVEDATA (the original 2017 release). Cole and Tess exchange tickets; item qualities and recipes are left alone.
 = Documents\KoeiTecmo\A17\SAVEDATA içinden GAMEDATA00 – GAMEDATA30 (2017'deki orijinal sürüm). Cole ve Tess bilet takas eder; eşya kaliteleri ve tarifler olduğu gibi bırakılır.
-
-GLOBALVARS.res: the story's global flags and numbers (who you saved, light and dark side choices, quest steps), by the game's own names. \n         Changing one doesn't replay the scene behind it, and flags that contradict each other can confuse later dialogue.
-= GLOBALVARS.res: hikâyenin genel bayrakları ve sayıları (kimi kurtardığınız, aydınlık ve karanlık taraf seçimleri, görev adımları), oyunun kendi adlarıyla. \n         Birini değiştirmek arkasındaki sahneyi yeniden oynatmaz ve birbiriyle çelişen bayraklar sonraki diyalogları karıştırabilir.
 
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\\userdata\\<account>\\311340\\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = Oyun ekranı: GMP (ve FOB cüzdanı), kahramanlık ve iblis puanları, her Mother Base personeli (rütbe, yetenek, bölüm, moral, ustalık, istatistik bonusu; herkesi S++'a terfi ettirmek ve morali en üste çıkarmak için düğmeler), Üretim malzemelerini en üste çıkar düğmesiyle kaynak stokları, her Mother Base bölümünü açan bir düğme, Mother Base ve ömür boyu istatistik sayaçları; kayıttaki diğer her değişken Ağaç'ta oyunun kendi değişken adlarıyla bulunur. Kaydın şifrelemesi ve sağlama toplamı yazarken yeniden yapılır. Ground Zeroes kayıtları (Steam\userdata\<account>\311340\remote içinde mgsv_gz_save_data_gl_en0/1) onaltılık görünüm için çözülür, sağlama toplamı yazarken yeniden yapılır. Gerçek bir kayıtta denendi
@@ -30057,15 +30027,6 @@ Some abilities grow stronger with these totals, such as Frog Drop with frogs cau
 Gil, ability points, medals, each character's experience waiting to be banked (spend it by resting) and item amounts. Levels, HP and stats are shown; the game works them out from experience.
 = Gil, yetenek puanları, madalyalar, her karakterin bankaya yatırılmayı bekleyen deneyimi (dinlenerek harcayın) ve eşya miktarları. Seviyeler, HP ve istatistikler gösterilir; oyun bunları deneyimden hesaplar.
 
-Gil, items, key items, every character's and aeon's HP, MP, stats, abilities and overdrives, and the Monster Arena captures. \n         The checksum is updated when you save.
-= Gil, eşyalar, anahtar eşyalar, her karakterin ve aeon'un HP'si, MP'si, istatistikleri, yetenekleri ve overdrive'ları ile Monster Arena yakalamaları. \n         Sağlama toplamı kaydettiğinizde güncellenir.
-
-Gil, the inventory and materia (add, remove and change amounts), party levels, HP, MP and experience. The game \n         may recalculate max HP and MP from level and equipment when it loads. Weapons aren't listed.
-= Gil, envanter ve materialar (ekleme, kaldırma ve miktar değiştirme), grup seviyeleri, HP, MP ve deneyim. Oyun yüklenirken \n         azami HP ve MP'yi seviye ve ekipmandan yeniden hesaplayabilir. Silahlar listelenmez.
-
-HQ resources and soldiers (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base \n         value together. Values the game left at their default aren't written in the save, so they can't be changed here.
-= Karargâh kaynakları ve askerler (rütbe, öldürmeler, görevler, istatistikler) değiştirilebilir. Bir istatistik mevcut, azami ve taban \n         değerini birlikte ayarlar. Oyunun varsayılan bıraktığı değerler kayda yazılmaz, bu yüzden burada değiştirilemez.
-
 Kiryu's and Majima's money and CP, the takings waiting in the real estate and cabaret businesses, and the difficulty.
 = Kiryu ve Majima'nın parası ve CP'si, emlak ve kabare işlerinde bekleyen hasılat ve zorluk.
 
@@ -30075,20 +30036,8 @@ Kiryu's money and the experience he hasn't spent yet.
 Kiryu's money, the hostess club's money and his experience. The save has no checksum; close the game first.
 = Kiryu'nun parası, hostes kulübünün parası ve deneyimi. Kaydın sağlama toplamı yok; önce oyunu kapatın.
 
-Level, experience, fame, gold, unspent points, the four stats, health, mana and item stacks. The save is \n         scrambled again and its checksum updated when you save.
-= Seviye, deneyim, şöhret, altın, harcanmamış puanlar, dört istatistik, sağlık, mana ve eşya yığınları. Kayıt kaydettiğinizde \n         yeniden karıştırılır ve sağlama toplamı güncellenir.
-
 Level, experience, gold, attributes, unspent points and skill points; the file's size and checksum are fixed when you save. Gold can be at most 10,000 × level on the character.
 = Seviye, deneyim, altın, nitelikler, harcanmamış puanlar ve yetenek puanları; dosyanın boyutu ve sağlama toplamı kaydettiğinizde düzeltilir. Altın en fazla karakterdeki 10.000 × seviye olabilir.
-
-Level, experience, money, unspent points, the five attributes and skill levels (skills show the game's \n         internal record names). This file has no checksum; values are changed in place.
-= Seviye, deneyim, para, harcanmamış puanlar, beş nitelik ve yetenek seviyeleri (yetenekler oyunun \n         dahili kayıt adlarını gösterir). Bu dosyanın sağlama toplamı yok; değerler yerinde değiştirilir.
-
-Level, gold, attributes, skills, base health, carried items and spells of an Oblivion .ess save. Items and spells can be added.
-= Bir Oblivion .ess kaydının seviyesi, altını, özellikleri, becerileri, temel sağlığı, taşınan eşyaları ve büyüleri. Eşya ve büyü eklenebilir.
-
-Military-grade rounds (the metro's money) and the ammunition Artyom carries at the start of this level. \n         The level's own save (the auto save) keeps the current state.
-= Askeri sınıf mermiler (metronun parası) ve Artyom'un bu seviyenin başında taşıdığı mühimmat. \n         Seviyenin kendi kaydı (otomatik kayıt) mevcut durumu tutar.
 
 Mira, DP, medals, Sepith, play time, difficulty, every character's stats and the bonding values. Both checksums are updated when you save.
 = Mira, DP, madalyalar, Sepith, oynama süresi, zorluk, her karakterin istatistikleri ve bağ değerleri. Her iki sağlama toplamı kaydettiğinizde güncellenir.
@@ -30102,26 +30051,11 @@ Money, experience and skill orbs for each of the five playable characters. The s
 Money, health, rune points, the base attributes, order points, tourists, lumber, material stone and fertilizer. The save's CRC is written again on save.
 = Para, sağlık, rün puanları, temel nitelikler, düzen puanları, turistler, kereste, malzeme taşı ve gübre. Kaydın CRC'si kaydederken yeniden yazılır.
 
-Money, level, experience, unspent points, attributes, skill ranks and item stacks. Skills and items show the \n         game's internal record names (the real names are in the game's own database). The save is encrypted again \n         and its checksums updated when you save.
-= Para, seviye, deneyim, harcanmamış puanlar, nitelikler, yetenek rütbeleri ve eşya yığınları. Yetenekler ve eşyalar oyunun \n         dahili kayıt adlarını gösterir (gerçek adlar oyunun kendi veritabanındadır). Kayıt kaydettiğinizde yeniden şifrelenir \n         ve sağlama toplamları güncellenir.
-
 Numbers and ticks of every saved object can be edited (soldier stats, money…); names and other text are shown as they are.
 = Kaydedilmiş her nesnenin sayıları ve işaretleri düzenlenebilir (asker istatistikleri, para…); adlar ve diğer metin olduğu gibi gösterilir.
 
 One squad of a Kenshi save (a file in the save's platoon folder). The player's squads are the files named after your faction, "Nameless" unless you renamed it.
 = Bir Kenshi kaydının bir mangası (kaydın platoon klasöründeki bir dosya). Oyuncunun mangaları hizbinizin adını taşıyan dosyalardır; adını değiştirmediyseniz “Nameless”.
-
-PARTYTABLE.res: credits, party XP and (KOTOR II) influence, components and chemicals. The player and the party \n         members' stats are in SAVEGAME.sav in the same folder.
-= PARTYTABLE.res: krediler, grup XP'si ve (KOTOR II) etki, bileşenler ve kimyasallar. Oyuncunun ve grup \n         üyelerinin istatistikleri aynı klasördeki SAVEGAME.sav içindedir.
-
-Ryder's credits, crafting materials and research data, and each squad member's level and \n         skill points. A level change is copied to the member's progression data too.
-= Ryder'ın kredileri, üretim malzemeleri ve araştırma verileri ile her manga üyesinin seviyesi ve \n         yetenek puanları. Bir seviye değişikliği üyenin ilerleme verisine de kopyalanır.
-
-SAVEGAME.sav: the player and the party members. Credits, party XP, influence, components and chemicals are in \n         PARTYTABLE.res in the same folder.
-= SAVEGAME.sav: oyuncu ve grup üyeleri. Krediler, grup XP'si, etki, bileşenler ve kimyasallar aynı klasördeki \n         PARTYTABLE.res içindedir.
-
-Shepard, resources and the squad from player.sav. Paragon and Renegade live in state.sav \n         (pick it from the archive's entries).
-= player.sav içinden Shepard, kaynaklar ve manga. Paragon ve Renegade state.sav içinde yer alır \n         (arşivin girdilerinden seçin).
 
 Silver Eagles, salts and lockpicks, and the infusion levels you've picked (a kind you've never picked has no entry yet). The save's MD5 is written again on save.
 = Silver Eagles, tuzlar ve maymuncuklar ile seçtiğiniz infüzyon seviyeleri (hiç seçmediğiniz bir türün henüz girdisi yok). Kaydın MD5'i kaydederken yeniden yazılır.
@@ -30131,15 +30065,6 @@ Sims are listed by their file name (user00012 is Characters\\User00012.iff, whic
 
 Sims are listed by their id; their names are in the character files. Edited parts are stored uncompressed when you save. Change the file while the game is closed.
 = Sim'ler kimlikleriyle listelenir; adları karakter dosyalarındadır. Düzenlenen parçalar kaydettiğinizde sıkıştırılmadan saklanır. Dosyayı oyun kapalıyken değiştirin.
-
-Skill tree levels (every copy the save keeps is changed together). The game may recalculate a level \n         from the points earned in that tree.
-= Yetenek ağacı seviyeleri (kaydın tuttuğu her kopya birlikte değiştirilir). Oyun, o ağaçta kazanılan puanlardan \n         bir seviyeyi yeniden hesaplayabilir.
-
-Terra tokens, terraformation levels, your gauges, the game settings and the raw materials in your backpack. \n         Every item takes one backpack slot, so a material count can't go past the free slots. Close the game before saving.
-= Terra jetonları, terraformasyon seviyeleri, göstergeleriniz, oyun ayarları ve sırt çantanızdaki ham maddeler. \n         Her eşya bir sırt çantası slotu kaplar, bu yüzden bir malzemenin sayısı boş slotları aşamaz. Kaydetmeden önce oyunu kapatın.
-
-The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, and whose turn it is \n         can be changed (as hotseat and Play Your Damn Turn games do). Gold, faith and the map are in the packed part of the save, which isn't mapped.
-= Oyunun ayarları ve medeniyetleri. Her medeniyet bir insan oyuncuya veya yapay zekâya verilebilir ve sıranın kimde olduğu \n         değiştirilebilir (hotseat ve Play Your Damn Turn oyunlarındaki gibi). Altın, inanç ve harita kaydın paketli kısmındadır ve eşlenmemiştir.
 
 The player as saved in the current map. Values that are zero (no armour, an empty magazine) aren't stored by the game, so they can't be set here.
 = Oyuncu, geçerli haritada kaydedildiği haliyle. Sıfır olan değerler (zırh yok, boş şarjör) oyun tarafından saklanmaz, bu yüzden burada ayarlanamaz.
@@ -30152,12 +30077,6 @@ The player faction's cats. Each squad's characters (stats, health) are in the sa
 
 This character comes from an early-access version of Starbound (before 1.0); the game converts it when it loads, and the screen shows only what that older layout has.
 = Bu karakter Starbound'un erken erişim sürümünden (1.0 öncesi) geliyor; oyun yüklerken onu dönüştürür ve ekran yalnızca o eski düzenin sahip olduğunu gösterir.
-
-Variables are named by the hash of their Lua name; the few the Player screen uses are named. \n         The save's MD5 and encryption are redone on save. Turn off Steam Cloud first, and edit the file the game reads (in 311340\\remote for the PC version), not only the backup copy.
-= Değişkenler Lua adlarının hash'iyle adlandırılır; Oyuncu ekranının kullandığı birkaçının adı vardır. \n         Kaydın MD5'i ve şifrelemesi kaydederken yeniden yapılır. Önce Steam Cloud'u kapatın ve yalnızca yedek kopyayı değil, oyunun okuduğu dosyayı (PC sürümü için 311340\remote içinde) düzenleyin.
-
-XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources, Yggdrasil's dew, health and rage, \n         the level of each piece of equipment, and new pieces to add (campaign saves).
-= Kratos, Atreus ve Freya için XP, hacksilver ve diğer para birimleri, kaynaklar, Yggdrasil çiyi, sağlık ve öfke, \n         her ekipman parçasının seviyesi ve eklenecek yeni parçalar (kampanya kayıtları).
 
 YAML: saving rewrites the file, so comments and custom formatting are not kept.
 = YAML: kaydetme dosyayı yeniden yazar, bu yüzden yorumlar ve özel biçimlendirme korunmaz.
@@ -41655,6 +41574,103 @@ House upgrades
 Deepest mine level
 = En derin maden katı
 
+# multi-line game notes
+Checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats; empty bag slots move to the end like in the game. Close the game in your emulator before saving, and don't load a save state afterwards.
+= Sağlama toplamları otomatik olarak düzeltilir. Bir Pokémon’un seviyesini değiştirmek deneyimini ve istatistiklerini de ayarlar; çantadaki boş yuvalar oyundaki gibi sona kayar. Kaydetmeden önce emülatörde oyunu kapatın, ardından durum kaydı yüklemeyin.
+
+Close OpenXcom first. Saving rewrites the data part of the file, so its comments and spacing are not kept. The money is Funds > Current; the soldiers of every base are in one list, each with the name of its base.
+= Önce OpenXcom’u kapatın. Kaydetmek dosyanın veri bölümünü yeniden yazar, bu yüzden açıklamalar ve boşluk düzeni korunmaz. Para Funds > Current altındadır; tüm üslerin askerleri, üslerinin adıyla birlikte tek listede yer alır.
+
+Close the game (and DOSBox) first. The game's money is a signed 32-bit number: keep it well under 2,000,000,000, because monthly income is added to it and a total past the limit wraps around.
+= Önce oyunu (ve DOSBox’ı) kapatın. Oyundaki para işaretli 32 bitlik bir sayıdır: aylık gelir üzerine eklendiği ve sınırı aşan toplam başa sardığı için 2.000.000.000’un epey altında tutun.
+
+Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). The park's chunk is unpacked and packed again on save, with the file's sum written right.
+= Önce oyunu kapatın. Nakit, borç ve ücretler tek ondalıklı tam para birimi olarak gösterilir (oyun onda birleri saklar). Parkın bölümü kaydederken açılıp yeniden paketlenir ve dosyanın toplamı doğru yazılır.
+
+Close the game first. The save's signature is written again when you save. Cards, decks and unlocks are not edited.
+= Önce oyunu kapatın. Kaydın imzası kaydederken yeniden yazılır. Kartlar, desteler ve kilit açmalar düzenlenmez.
+
+Close the game first. The save's two checksums are written again when you save. Level only changes the number the game shows; the stat points a level gives are not added.
+= Önce oyunu kapatın. Kaydın iki sağlama toplamı kaydederken yeniden yazılır. Seviye yalnızca oyunun gösterdiği sayıyı değiştirir; seviyenin verdiği istatistik puanları eklenmez.
+
+Edits go into the newest of the two copies the game keeps, and checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. Close the game in your emulator before saving, and don't load a save state afterwards (that would overwrite the edit).
+= Değişiklikler oyunun tuttuğu iki kopyadan yeni olanına yazılır ve sağlama toplamları otomatik olarak düzeltilir. Bir Pokémon’un seviyesini değiştirmek deneyimini ve istatistiklerini de ayarlar. Kaydetmeden önce emülatörde oyunu kapatın, ardından durum kaydı yüklemeyin (değişikliğin üzerine yazar).
+
+Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `driver_player`. Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.
+= Euro Truck Simulator 2 / American Truck Simulator kaydı. Para `bank` içinde, deneyim ve beceriler `driver_player` içindedir. `&3f000000` biçiminde yazılan ondalıklı sayılar sayı olarak gösterilir. Sıkıştırılmış gelen dosya yine oyunun sıkıştırılmış biçiminde kaydedilir. Önce Steam Cloud’u kapatın, yoksa eski kayıt geri gelebilir.
+
+Every saved game in game.sav (newest first): XP, hacksilver and resources, the equipment each one owns, and equipment to add at its base level. Pick the save by its title and date; the slot number can differ from the game's list.
+= game.sav içindeki tüm kayıtlar (en yeni önce): XP, hacksilver ve kaynaklar, her birinin sahip olduğu ekipman ve temel seviyesinde eklenebilecek ekipman. Kaydı başlığı ve tarihiyle seçin; yuva numarası oyundaki listeden farklı olabilir.
+
+Every saved object's numbers, by class (money is in Group › Main › Cash). Text and links between objects are shown but not changed.
+= Kaydedilmiş her nesnenin sayıları, sınıfa göre (para Group › Main › Cash altındadır). Metinler ve nesneler arası bağlantılar gösterilir ama değiştirilmez.
+
+Fields whose names aren't known yet show as #hash. Numbers, ticks and choices can be edited; use Tools › Compare with another save to find a value you know.
+= Adı henüz bilinmeyen alanlar #hash olarak görünür. Sayılar, işaret kutuları ve seçenekler düzenlenebilir; bildiğiniz bir değeri bulmak için Araçlar › Başka bir kayıtla karşılaştır… seçeneğini kullanın.
+
+Frank's level, PP, money and the five level-up stats (the load screen's copy is kept in step). The checksums are updated when you save.
+= Frank’in seviyesi, PP’si, parası ve seviye atladıkça artan beş istatistiği (yükleme ekranının kopyası da birlikte güncellenir). Sağlama toplamları kaydederken güncellenir.
+
+GLOBALVARS.res: the story's global flags and numbers (who you saved, light and dark side choices, quest steps), by the game's own names. Changing one doesn't replay the scene behind it, and flags that contradict each other can confuse later dialogue.
+= GLOBALVARS.res: hikâyenin genel bayrakları ve sayıları (kimi kurtardığınız, aydınlık ve karanlık taraf seçimleri, görev aşamaları), oyunun kendi adlarıyla. Birini değiştirmek ardındaki sahneyi yeniden oynatmaz; birbiriyle çelişen bayraklar sonraki diyalogları karıştırabilir.
+
+Gear is read from each item's serial; names and parts need the game's own tables, so they aren't shown or changed. Level goes from 1 to {0} and changes the item's stats with it. Equipped gear can't be removed; Copy puts the item's BL2(…) code on the clipboard.
+= Ekipman her eşyanın seri numarasından okunur; adlar ve parçalar oyunun kendi tablolarını gerektirdiğinden gösterilmez ve değiştirilmez. Seviye 1 ile {0} arasındadır ve eşyanın istatistikleri de onunla değişir. Kuşanılan ekipman kaldırılamaz; Kopyala, eşyanın BL2(…) kodunu panoya koyar.
+
+Gil, items, key items, every character's and aeon's HP, MP, stats, abilities and overdrives, and the Monster Arena captures. The checksum is updated when you save.
+= Gil, eşyalar, anahtar eşyalar, her karakterin ve aeon’un HP, MP, istatistik, yetenek ve overdrive’ları ile Canavar Arenası yakalamaları. Sağlama toplamı kaydederken güncellenir.
+
+Gil, the inventory and materia (add, remove and change amounts), party levels, HP, MP and experience. The game may recalculate max HP and MP from level and equipment when it loads. Weapons aren't listed.
+= Gil, envanter ve materia (ekleme, kaldırma ve miktar değiştirme), ekibin seviyeleri, HP, MP ve deneyimi. Oyun yüklerken azami HP ve MP’yi seviye ve ekipmandan yeniden hesaplayabilir. Silahlar listelenmez.
+
+HQ resources and soldiers (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base value together. Values the game left at their default aren't written in the save, so they can't be changed here.
+= Karargâh kaynakları ve askerler (rütbe, öldürme, görev, istatistik) değiştirilebilir. Bir istatistik güncel, azami ve temel değeri birlikte ayarlar. Oyunun varsayılanda bıraktığı değerler kayıtta yazılı olmadığından burada değiştirilemez.
+
+Level goes from 1 to {0}; parts, anointments and Mayhem level are kept as they are. Rarity shows when the item's own data names it. Equipped gear can't be removed; Copy puts the item's BL3(…) code on the clipboard. The character's level follows experience: changing one sets the other.
+= Seviye 1 ile {0} arasındadır; parçalar, kutsamalar ve Mayhem seviyesi olduğu gibi kalır. Nadirlik, eşyanın verisinde belirtiliyorsa gösterilir. Kuşanılan ekipman kaldırılamaz; Kopyala, eşyanın BL3(…) kodunu panoya koyar. Karakterin seviyesi deneyimi izler: birini değiştirmek diğerini de ayarlar.
+
+Level, experience, fame, gold, unspent points, the four stats, health, mana and item stacks. The save is scrambled again and its checksum updated when you save.
+= Seviye, deneyim, ün, altın, harcanmamış puanlar, dört istatistik, sağlık, mana ve eşya yığınları. Kaydederken dosya yeniden karıştırılır ve sağlama toplamı güncellenir.
+
+Level, experience, money, unspent points, the five attributes and skill levels (skills show the game's internal record names). This file has no checksum; values are changed in place.
+= Seviye, deneyim, para, harcanmamış puanlar, beş nitelik ve beceri seviyeleri (beceriler oyunun iç kayıt adlarıyla gösterilir). Bu dosyada sağlama toplamı yoktur; değerler yerinde değiştirilir.
+
+Military-grade rounds (the metro's money) and the ammunition Artyom carries at the start of this level. The level's own save (the auto save) keeps the current state.
+= Askerî mermiler (metronun parası) ve Artyom’un bu bölümün başında taşıdığı cephane. Bölümün kendi kaydı (otomatik kayıt) güncel durumu korur.
+
+Money, level, experience, unspent points, attributes, skill ranks and item stacks. Skills and items show the game's internal record names (the real names are in the game's own database). The save is encrypted again and its checksums updated when you save.
+= Para, seviye, deneyim, harcanmamış puanlar, nitelikler, beceri rütbeleri ve eşya yığınları. Beceriler ve eşyalar oyunun iç kayıt adlarıyla gösterilir (gerçek adlar oyunun kendi veritabanındadır). Kaydederken dosya yeniden şifrelenir ve sağlama toplamları güncellenir.
+
+PARTYTABLE.res: credits, party XP and (KOTOR II) influence, components and chemicals. The player and the party members' stats are in SAVEGAME.sav in the same folder.
+= PARTYTABLE.res: krediler, ekip XP’si ve (KOTOR II’de) nüfuz, bileşenler ve kimyasallar. Oyuncunun ve ekip üyelerinin istatistikleri aynı klasördeki SAVEGAME.sav dosyasındadır.
+
+Ryder's credits, crafting materials and research data, and each squad member's level and skill points. A level change is copied to the member's progression data too.
+= Ryder’ın kredileri, üretim malzemeleri ve araştırma verileri ile her takım üyesinin seviyesi ve beceri puanları. Seviye değişikliği üyenin gelişim verisine de kopyalanır.
+
+SAVEGAME.sav: the player and the party members. Credits, party XP, influence, components and chemicals are in PARTYTABLE.res in the same folder.
+= SAVEGAME.sav: oyuncu ve ekip üyeleri. Krediler, ekip XP’si, nüfuz, bileşenler ve kimyasallar aynı klasördeki PARTYTABLE.res dosyasındadır.
+
+Shepard, resources and the squad from player.sav. Paragon and Renegade live in state.sav (pick it from the archive's entries).
+= player.sav dosyasından Shepard, kaynaklar ve takım. Paragon ve Renegade state.sav içindedir (arşivin girdilerinden seçin).
+
+Skill tree levels (every copy the save keeps is changed together). The game may recalculate a level from the points earned in that tree.
+= Beceri ağacı seviyeleri (kaydın tuttuğu tüm kopyalar birlikte değiştirilir). Oyun, o ağaçta kazanılan puanlardan bir seviyeyi yeniden hesaplayabilir.
+
+Terra tokens, terraformation levels, your gauges, the game settings and the raw materials in your backpack. Every item takes one backpack slot, so a material count can't go past the free slots. Close the game before saving.
+= Terra jetonları, dünyalaştırma seviyeleri, göstergeleriniz, oyun ayarları ve sırt çantanızdaki ham maddeler. Her eşya bir çanta yuvası kaplar, bu yüzden malzeme sayısı boş yuvaları aşamaz. Kaydetmeden önce oyunu kapatın.
+
+The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, and whose turn it is can be changed (as hotseat and Play Your Damn Turn games do). Gold, faith and the map are in the packed part of the save, which isn't mapped.
+= Oyunun ayarları ve uygarlıkları. Her uygarlık bir insan oyuncuya veya yapay zekâya devredilebilir ve sıranın kimde olduğu değiştirilebilir (hotseat ve Play Your Damn Turn oyunlarındaki gibi). Altın, inanç ve harita kaydın henüz çözülmemiş sıkıştırılmış bölümündedir.
+
+Variables are named by the hash of their Lua name; the few the Player screen uses are named. The save's MD5 and encryption are redone on save. Turn off Steam Cloud first, and edit the file the game reads (in 311340\\remote for the PC version), not only the backup copy.
+= Değişkenler Lua adlarının karmasıyla adlandırılır; yalnızca Oyuncu ekranının kullandığı birkaçının adı vardır. Kaydın MD5’i ve şifrelemesi kaydederken yeniden yapılır. Önce Steam Cloud’u kapatın ve yalnızca yedek kopyayı değil, oyunun okuduğu dosyayı düzenleyin (PC sürümünde 311340\\remote içinde).
+
+XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources, Yggdrasil's dew, health and rage, the level of each piece of equipment, and new pieces to add (campaign saves).
+= Kratos, Atreus ve Freya’nın XP’si, hacksilver ve diğer para birimleri, kaynaklar, Yggdrasil çiyi, sağlık ve öfke, her ekipman parçasının seviyesi ve eklenecek yeni parçalar (ana oyun kayıtları).
+
+{0} slots, {1} carried, {2} free. Raising a count adds items to the backpack; lowering it removes some.
+= {0} yuva, {1} dolu, {2} boş. Sayıyı artırmak sırt çantasına eşya ekler, azaltmak bir kısmını çıkarır.
+
 Changing a Pokémon's level, IVs, AVs, nature or friendship also sets its stats and CP. Your partner Pokémon can't be changed into another one. This works on saves you extract from your console (JKSV, Checkpoint) or from a Switch emulator.
 = Bir Pokémon'un seviyesini, IV'lerini, AV'lerini, doğasını veya dostluğunu değiştirmek istatistiklerini ve CP'sini de ayarlar. Partner Pokémon'un başka bir Pokémon'a dönüştürülemez. Konsoldan (JKSV, Checkpoint) veya bir Switch emülatöründen aldığın kayıtlarla çalışır.
 
@@ -41669,3 +41685,4 @@ Genderless
 
 Alolan
 = Alola
+

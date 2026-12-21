@@ -3574,6 +3574,9 @@ A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\
 = キャラクターのセーブ（1.sav、2.sav …）。場所は Documents\My Games\Borderlands 4\Saved\SaveGames\<Steam ID または Epic アカウント ID>。復号に使うアカウントを見つけるため、そのフォルダから開いてください。所持金、エリジウム、レベル、弾薬、スキルポイント、そしてすべての装備（種類とレベル）を編集できます。その他はツリーにあります。
 
 # game screens (translation audit)
+An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added.
+= Oblivion の .ess セーブ。レベル、ゴールド、8つの能力値、21種すべてのスキル、基本体力、所持品、呪文を扱います。アイテムと呪文は追加できます。
+
 
 (empty slot)
 = （空きスロット）
@@ -4312,9 +4315,6 @@ Ammo and SDUs
 
 Amount
 = 数量
-
-An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added.
-= Oblivion の .ess セーブ。レベル、ゴールド、8つの能力値、21種すべてのスキル、基本体力、所持品、呪文を扱います。アイテムと呪文は追加できます。
 
 An adventure save (.run) in the game's save folder. Each hero keeps their own gold. Health above the hero's maximum is cut back by the game; the life pool is how many times the party can still be revived.
 = ゲームのセーブフォルダにある冒険のセーブ(.run)。ゴールドは英雄ごとに持ちます。英雄の最大値を超える体力はゲームが切り詰めます。ライフプールはパーティをあと何回蘇生できるかを表します。
@@ -27183,6 +27183,15 @@ testing switch
 = 名前付きフラグ {0} 個、うち {1} 個がオン。
 
 # src/game_ui/simple/specs.rs and src/fmt/ghost_tsushima.rs (Ghost of Tsushima)
+Game screen: bottle caps, experience, karma, S.P.E.C.I.A.L., the points added to each skill, carried items and perks. Ammo, aid items, crafting parts and regular perks can be added
+= ゲーム画面: ボトルキャップ、経験値、カルマ、S.P.E.C.I.A.L.、各スキルに加えたポイント、所持品、Perk。弾薬、医薬品、クラフト部品、通常の Perk は追加できます
+
+Game screen: level (the load screen follows), gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added
+= ゲーム画面: レベル(ロード画面の表示も合わせます)、ゴールド、8つの能力値、21種すべてのスキル、基本体力、所持品、呪文。アイテムと呪文は追加できます
+
+Game screen: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction rank and reputation, carried items and spells. Items and spells can be added
+= ゲーム画面: レベル、ゴールド、8つの能力値、27種すべてのスキル、体力・疲労・マジカ、派閥の階級と評判、所持品、呪文。アイテムと呪文は追加できます
+
 Jin Sakai
 = 境井仁
 
@@ -27954,9 +27963,6 @@ Game screen: berries, rank, experience, TP, MP, inventory and storage sizes, pla
 Game screen: both heroes' levels, experience, health, energy and core stats, plus playtime, deaths and kills. Checked on a public save
 = ゲーム画面: 両ヒーローのレベル、経験値、体力、エネルギー、基本ステータス、さらにプレイ時間、死亡回数、撃破数。公開セーブで確認済みですが
 
-Game screen: bottle caps, experience, karma, S.P.E.C.I.A.L., the points added to each skill, carried items and perks. Ammo, aid items, crafting parts and regular perks can be added
-= ゲーム画面: ボトルキャップ、経験値、カルマ、S.P.E.C.I.A.L.、各スキルに加えたポイント、所持品、Perk。弾薬、医薬品、クラフト部品、通常の Perk は追加できます
-
 Game screen: campaign tokens and race counts (each is stored in three places, all shown). Checked on a public save from the Epic Games Store build
 = ゲーム画面: キャンペーントークンとレース回数 (それぞれ 3 か所に保存されており、すべて表示されます)。Epic Games Store 版の公開セーブで確認済みですが
 
@@ -28388,12 +28394,6 @@ Game screen: level, experience, money, crystal points, perk points, health, mana
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Items and weapons are left as they are. Checked on public saves
 = ゲーム画面: 各キャラクターセーブのレベル、経験値、スキルポイント、所持金、スキルレベル、弾薬。アイテムと武器はそのままです。公開セーブで確認済みですが
-
-Game screen: level (the load screen follows), gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added
-= ゲーム画面: レベル(ロード画面の表示も合わせます)、ゴールド、8つの能力値、21種すべてのスキル、基本体力、所持品、呪文。アイテムと呪文は追加できます
-
-Game screen: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction rank and reputation, carried items and spells. Items and spells can be added
-= ゲーム画面: レベル、ゴールド、8つの能力値、27種すべてのスキル、体力・疲労・マジカ、派閥の階級と評判、所持品、呪文。アイテムと呪文は追加できます
 
 Game screen: level, hit points, skill points and difficulty, and the level and quantity of every carried item, consumable and pet item. The Unreal save holds the character as JSON text, which is opened and written back as that string. Checked on a public save
 = ゲーム画面: レベル、ヒットポイント、スキルポイント、難易度、所持しているすべてのアイテム、消耗品、ペットアイテムのレベルと数量。Unreal のセーブはキャラクターを JSON テキストとして保持しており、その文字列を開いて書き戻します。公開セーブで確認済みですが
@@ -29892,6 +29892,9 @@ YoRHa
 = YoRHa
 
 # src/fmt/*.rs file notes, Bonus stat, Broken
+Level, gold, attributes, skills, base health, carried items and spells of an Oblivion .ess save. Items and spells can be added.
+= Oblivion の .ess セーブのレベル、ゴールド、能力値、スキル、基本体力、所持品、呪文です。アイテムと呪文は追加できます。
+
 
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = キャラクターファイルです。セーブフォルダーではゲームは .sav からプレイヤーを読み込むため、そちらを開いてください（player.bic も一緒に更新されます）。
@@ -29899,8 +29902,8 @@ A character file. In a save folder the game loads the player from the .sav inste
 Alyx as saved in the current map. The save's description in the game's Load menu (its health, resin and ammo) is written when the game saves, so it shows the old numbers until you save again.
 = 現在のマップに保存されている Alyx。ゲームのロードメニューに出るセーブの説明（体力、レジン、弾薬）はゲームが保存するときに書き込まれるため、再度保存するまで古い数値のままです。
 
-Big sections show their first few thousand values; your own country is shown in full. \n         The game may stop awarding achievements for an edited ironman campaign.
-= 大きなセクションは最初の数千個の値のみ表示されます。自国は全件表示されます。\nアイアンマンキャンペーンを編集すると、ゲームが実績を付与しなくなることがあります。
+Big sections show their first few thousand values; your own country is shown in full. The game may stop awarding achievements for an edited ironman campaign.
+= 大きなセクションは最初の数千個の値のみ表示されます。自国は全件表示されます。アイアンマンキャンペーンを編集すると、ゲームが実績を付与しなくなることがあります。
 
 Bonus stat {0}
 = ボーナスステータス {0}
@@ -29908,17 +29911,11 @@ Bonus stat {0}
 Broken
 = 壊れている
 
-Checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats; empty bag slots \n         move to the end like in the game. Close the game in your emulator before saving, and don't load a save state afterwards.
-= チェックサムは自動的に修正されます。ポケモンのレベルを変えると、経験値とステータスも設定されます。空のバッグスロットはゲームと同様に末尾へ詰められます。\n保存前にエミュレーターでゲームを閉じ、その後でセーブステートを読み込まないでください。
-
 Chuck's level, PP, money and the five level-up stats. The checksum is updated when you save.
 = Chuck のレベル、PP、お金、レベルアップ時の5つのステータス。チェックサムは保存時に更新されます。
 
 Close Cairn (or go back to its title screen) before saving: the game keeps the slot file locked while a climb is loaded. Added items go at the bottom of the bag; “Shake up bag” in the game settles them.
 = 保存前に Cairn を閉じる（またはタイトル画面に戻る）してください。登山を読み込んでいる間、ゲームはスロットファイルをロックしています。追加したアイテムはバッグの末尾に入ります。ゲーム設定の「バッグを整える」で整理されます。
-
-Close OpenXcom first. Saving rewrites the data part of the file, so its comments and spacing are not kept. \n         The money is Funds > Current; the soldiers of every base are in one list, each with the name of its base.
-= 先に OpenXcom を閉じてください。保存するとファイルのデータ部分が書き直されるため、コメントや空白は保持されません。\n資金は Funds > Current にあり、全基地の兵士が1つの一覧に基地名付きで並びます。
 
 Close Terraria (or at least go back to the title screen) before saving, or the game will overwrite your edit.
 = 保存前に Terraria を閉じる（または少なくともタイトル画面に戻る）してください。そうしないとゲームが編集内容を上書きします。
@@ -29947,9 +29944,6 @@ Close the emulator first. Star bits are kept per course; a course's six stars an
 Close the emulator first. Strength, defense and the other derived stats are worked out by the game from level and equipment, so they're not shown. Each slot's sum is rewritten on save.
 = 先にエミュレーターを閉じてください。強さ、防御力などの派生ステータスはゲームがレベルと装備から計算するため、表示されません。各スロットの合計値は保存時に書き直されます。
 
-Close the game (and DOSBox) first. The game's money is a signed 32-bit number: keep it well under 2,000,000,000, \n         because monthly income is added to it and a total past the limit wraps around.
-= 先にゲーム（と DOSBox）を閉じてください。ゲーム内のお金は符号付き32ビットの数値です。月々の収入が加算され、上限を超えると一周してしまうため、2,000,000,000 を十分下回る値にしてください。
-
 Close the game and turn off Ubisoft Connect cloud saves first. Followers raise your level; each number is stored in only as many bytes as it needs, so a small value can be raised only up to 255 or 65,535 until the game itself saves a bigger one; research points are only saved while you have some unspent.
 = 先にゲームを閉じ、Ubisoft Connect のクラウドセーブをオフにしてください。フォロワーはレベルを上げます。各数値は必要なバイト数だけで保存されるため、小さな値はゲーム自身がより大きな値を保存するまで255か65,535までしか上げられません。研究ポイントは未使用分がある間だけ保存されます。
 
@@ -29970,9 +29964,6 @@ Close the game first. Cash is in cents (500000 is $5,000). The level is stored c
 
 Close the game first. Cash is in cents (500000 is $5,000). The save's checksum is rewritten. Changing the respect level alone doesn't change the respect the game thinks you have earned, so set total respect with it.
 = 先にゲームを閉じてください。現金はセント単位です（500000 は $5,000）。セーブのチェックサムは書き直されます。リスペクトレベルだけを変えても、ゲームが認識している獲得リスペクトは変わらないので、合計リスペクトも一緒に設定してください。
-
-Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). \n         The park's chunk is unpacked and packed again on save, with the file's sum written right.
-= 先にゲームを閉じてください。現金、ローン、手数料は小数1桁の通貨単位です（ゲームは10分の1単位で保持）。\nパークのチャンクは保存時に展開して再パックされ、ファイルの合計値も正しく書き込まれます。
 
 Close the game first. Edit a copy of a SAVEn.GAM, then load it in the game. The treasury and research points are the values the game itself keeps.
 = 先にゲームを閉じてください。SAVEn.GAM のコピーを編集してから、ゲームで読み込んでください。国庫と研究ポイントはゲーム自身が保持している値です。
@@ -30052,38 +30043,17 @@ Each of the four playable characters' money (it is kept apart), experience, skil
 Each slot's checksum is updated when you save. Max HP/MP are recalculated by the game from level and equipment when needed.
 = 各スロットのチェックサムは保存時に更新されます。最大 HP/MP は、必要に応じてゲームがレベルと装備から再計算します。
 
-Edits go into the newest of the two copies the game keeps, and checksums are fixed automatically. \n         Changing a Pokémon's level also sets its experience and stats. Close the game in your emulator before saving, \n         and don't load a save state afterwards (that would overwrite the edit).
-= 編集内容は、ゲームが保持する2つのコピーのうち新しい方に書き込まれ、チェックサムは自動的に修正されます。\nポケモンのレベルを変えると、経験値とステータスも設定されます。保存前にエミュレーターでゲームを閉じ、\nその後でセーブステートを読み込まないでください（編集が上書きされます）。
-
-Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `driver_player`. \n         Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.
-= Euro Truck Simulator 2 / American Truck Simulator のセーブ。お金は `bank`、経験値とスキルは `driver_player` にあります。\n`&3f000000` と書かれた浮動小数点数は数値で表示されます。元がパック形式だった場合は、ゲーム自身のパック形式で再保存されます。先に Steam Cloud をオフにしないと、古いセーブが戻ることがあります。
-
-Every saved game in game.sav (newest first): XP, hacksilver and resources, the equipment each one owns, and \n         equipment to add at its base level. Pick the save by its title and date; the slot number can differ from the \n         game's list.
-= game.sav 内のすべてのセーブゲーム（新しい順）：XP、ハックシルバー、リソース、各自が所有する装備、そして\nベースレベルで追加する装備。タイトルと日付でセーブを選んでください。スロット番号は\nゲームの一覧と異なることがあります。
-
-Every saved object's numbers, by class (money is in Group › Main › Cash). Text and links between \n         objects are shown but not changed.
-= 保存されたすべてのオブジェクトの数値をクラス別に表示します（お金は Group › Main › Cash）。テキストと\nオブジェクト間のリンクは表示されますが、変更はできません。
-
-Fields whose names aren't known yet show as #hash. Numbers, ticks and choices can be edited; \n         use Tools › Compare with another save to find a value you know.
-= 名前がまだ分かっていないフィールドは #hash と表示されます。数値、ティック、選択肢は編集できます。\n知っている値を見つけるには、ツール › 別のセーブデータと比較 を使ってください。
-
 Food, seafood and crafting materials (up to 999 each), the valuables (virtue, tokens, tickets), ammunition, style experience and training orbs. The wrapper's checksum is rewritten.
 = 食料、海産物、クラフト素材（各999まで）、貴重品（美徳、トークン、チケット）、弾薬、スタイル経験値、トレーニングオーブ。ラッパーのチェックサムは書き直されます。
 
 Frank's level, PP, maximum health and skills. The block checksums are updated when you save.
 = Frank のレベル、PP、最大体力、スキル。ブロックのチェックサムは保存時に更新されます。
 
-Frank's level, PP, money and the five level-up stats (the load screen's copy is kept in step). The \n         checksums are updated when you save.
-= Frank のレベル、PP、お金、レベルアップ時の5つのステータス（ロード画面のコピーも同期されます）。\nチェックサムは保存時に更新されます。
-
 GAMEDATA slot files from Documents\\KoeiTecmo\\A18\\SAVEDATA (the original 2017 release). Cole; item qualities and recipes are left alone.
 = Documents\\KoeiTecmo\\A18\\SAVEDATA の GAMEDATA スロットファイル（2017年発売の初期版）。Cole。アイテムの品質とレシピはそのままです。
 
 GAMEDATA00 to GAMEDATA30 from Documents\\KoeiTecmo\\A17\\SAVEDATA (the original 2017 release). Cole and Tess exchange tickets; item qualities and recipes are left alone.
 = Documents\\KoeiTecmo\\A17\\SAVEDATA の GAMEDATA00〜GAMEDATA30（2017年発売の初期版）。Cole と Tess はチケットを交換します。アイテムの品質とレシピはそのままです。
-
-GLOBALVARS.res: the story's global flags and numbers (who you saved, light and dark side choices, quest steps), by the game's own names. \n         Changing one doesn't replay the scene behind it, and flags that contradict each other can confuse later dialogue.
-= GLOBALVARS.res：ストーリーのグローバルフラグと数値（誰を救ったか、ライトサイドとダークサイドの選択、クエストの段階）を、ゲーム自身の名前で表示します。\n1つ変更しても背後のシーンは再生されず、互いに矛盾するフラグは後の会話を混乱させることがあります。
 
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\\userdata\\<account>\\311340\\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = ゲーム画面：GMP（と FOB ウォレット）、英雄ポイントと悪魔ポイント、マザーベースの全スタッフ（ランク、スキル、部門、士気、熟練度、ステータスボーナス。全員を S++ に昇進・士気を最大にするボタン付き）、「クラフト素材を最大に」ボタン付きのリソース備蓄、マザーベースの全部門を開くボタン、マザーベースと通算統計のカウンター。セーブ内のその他の変数はすべて、ゲーム自身の変数名でツリーにあります。セーブの暗号化とチェックサムは書き込み時にやり直されます。Ground Zeroes のセーブ (Steam\\userdata\\<account>\\311340\\remote 内の mgsv_gz_save_data_gl_en0/1) は16進ビュー用に復号され、チェックサムは書き込み時にやり直されます。実際のセーブで試しました
@@ -30142,15 +30112,6 @@ Some abilities grow stronger with these totals, such as Frog Drop with frogs cau
 Gil, ability points, medals, each character's experience waiting to be banked (spend it by resting) and item amounts. Levels, HP and stats are shown; the game works them out from experience.
 = ギル、アビリティポイント、メダル、各キャラクターの未精算の経験値（休憩で消費）、アイテムの数量。レベル、HP、ステータスは表示されますが、ゲームが経験値から計算します。
 
-Gil, items, key items, every character's and aeon's HP, MP, stats, abilities and overdrives, and the Monster Arena captures. \n         The checksum is updated when you save.
-= ギル、アイテム、キーアイテム、全キャラクターと召喚獣の HP、MP、ステータス、アビリティ、オーバードライブ、そして魔物闘技場の捕獲数。\nチェックサムは保存時に更新されます。
-
-Gil, the inventory and materia (add, remove and change amounts), party levels, HP, MP and experience. The game \n         may recalculate max HP and MP from level and equipment when it loads. Weapons aren't listed.
-= ギル、インベントリとマテリア（追加、削除、数量変更）、パーティのレベル、HP、MP、経験値。ゲームは\n読み込み時に最大 HP と MP をレベルと装備から再計算することがあります。武器は一覧にありません。
-
-HQ resources and soldiers (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base \n         value together. Values the game left at their default aren't written in the save, so they can't be changed here.
-= HQ のリソースと兵士（ランク、キル数、ミッション、ステータス）を変更できます。ステータスは現在値、最大値、基本値を\nまとめて設定します。ゲームが既定値のままにしている値はセーブに書かれないため、ここでは変更できません。
-
 Kiryu's and Majima's money and CP, the takings waiting in the real estate and cabaret businesses, and the difficulty.
 = 龍が如くの桐生と真島のお金と CP、不動産とキャバクラ事業で待機している売上、難易度。
 
@@ -30160,20 +30121,8 @@ Kiryu's money and the experience he hasn't spent yet.
 Kiryu's money, the hostess club's money and his experience. The save has no checksum; close the game first.
 = 桐生のお金、ホステスクラブのお金、経験値。セーブにチェックサムはありません。先にゲームを閉じてください。
 
-Level, experience, fame, gold, unspent points, the four stats, health, mana and item stacks. The save is \n         scrambled again and its checksum updated when you save.
-= レベル、経験値、名声、ゴールド、未使用ポイント、4つのステータス、体力、マナ、アイテムスタック。保存時にセーブは\n再びスクランブルされ、チェックサムが更新されます。
-
 Level, experience, gold, attributes, unspent points and skill points; the file's size and checksum are fixed when you save. Gold can be at most 10,000 × level on the character.
 = レベル、経験値、ゴールド、属性、未使用ポイント、スキルポイント。保存時にファイルのサイズとチェックサムが修正されます。ゴールドはキャラクターの 10,000 × レベルまでです。
-
-Level, experience, money, unspent points, the five attributes and skill levels (skills show the game's \n         internal record names). This file has no checksum; values are changed in place.
-= レベル、経験値、お金、未使用ポイント、5つの属性、スキルレベル（スキルはゲームの\n内部レコード名で表示されます）。このファイルにチェックサムはなく、値はその場で変更されます。
-
-Level, gold, attributes, skills, base health, carried items and spells of an Oblivion .ess save. Items and spells can be added.
-= Oblivion の .ess セーブのレベル、ゴールド、能力値、スキル、基本体力、所持品、呪文です。アイテムと呪文は追加できます。
-
-Military-grade rounds (the metro's money) and the ammunition Artyom carries at the start of this level. \n         The level's own save (the auto save) keeps the current state.
-= 軍用弾（メトロの通貨）と、このレベルの開始時に Artyom が持っている弾薬。\nレベル自体のセーブ（オートセーブ）は現在の状態を保持します。
 
 Mira, DP, medals, Sepith, play time, difficulty, every character's stats and the bonding values. Both checksums are updated when you save.
 = Mira、DP、メダル、セピス、プレイ時間、難易度、全キャラクターのステータス、絆の値。両方のチェックサムは保存時に更新されます。
@@ -30187,26 +30136,11 @@ Money, experience and skill orbs for each of the five playable characters. The s
 Money, health, rune points, the base attributes, order points, tourists, lumber, material stone and fertilizer. The save's CRC is written again on save.
 = お金、体力、ルーンポイント、基本属性、オーダーポイント、観光客、木材、素材石、肥料。セーブの CRC は保存時に書き直されます。
 
-Money, level, experience, unspent points, attributes, skill ranks and item stacks. Skills and items show the \n         game's internal record names (the real names are in the game's own database). The save is encrypted again \n         and its checksums updated when you save.
-= お金、レベル、経験値、未使用ポイント、属性、スキルランク、アイテムスタック。スキルとアイテムは\nゲームの内部レコード名で表示されます（実際の名前はゲーム自身のデータベースにあります）。保存時にセーブは再び暗号化され、\nチェックサムが更新されます。
-
 Numbers and ticks of every saved object can be edited (soldier stats, money…); names and other text are shown as they are.
 = 保存されたすべてのオブジェクトの数値とティックを編集できます（兵士のステータス、お金など）。名前とその他のテキストはそのまま表示されます。
 
 One squad of a Kenshi save (a file in the save's platoon folder). The player's squads are the files named after your faction, "Nameless" unless you renamed it.
 = Kenshi セーブの1つの分隊（セーブの platoon フォルダー内のファイル）。プレイヤーの分隊は、名前を変えていなければ「Nameless」の、勢力名のファイルです。
-
-PARTYTABLE.res: credits, party XP and (KOTOR II) influence, components and chemicals. The player and the party \n         members' stats are in SAVEGAME.sav in the same folder.
-= PARTYTABLE.res：クレジット、パーティ XP、（KOTOR II では）影響力、コンポーネント、ケミカル。プレイヤーと\nパーティメンバーのステータスは、同じフォルダーの SAVEGAME.sav にあります。
-
-Ryder's credits, crafting materials and research data, and each squad member's level and \n         skill points. A level change is copied to the member's progression data too.
-= Ryder のクレジット、クラフト素材、研究データ、各分隊メンバーのレベルと\nスキルポイント。レベルの変更はメンバーの成長データにもコピーされます。
-
-SAVEGAME.sav: the player and the party members. Credits, party XP, influence, components and chemicals are in \n         PARTYTABLE.res in the same folder.
-= SAVEGAME.sav：プレイヤーとパーティメンバー。クレジット、パーティ XP、影響力、コンポーネント、ケミカルは\n同じフォルダーの PARTYTABLE.res にあります。
-
-Shepard, resources and the squad from player.sav. Paragon and Renegade live in state.sav \n         (pick it from the archive's entries).
-= player.sav の Shepard、リソース、分隊。Paragon と Renegade は state.sav にあります\n（アーカイブのエントリーから選んでください）。
 
 Silver Eagles, salts and lockpicks, and the infusion levels you've picked (a kind you've never picked has no entry yet). The save's MD5 is written again on save.
 = Silver Eagles、塩、ロックピック、選択済みのインフュージョンレベル（一度も選んだことのない種類はまだエントリーがありません）。セーブの MD5 は保存時に書き直されます。
@@ -30216,15 +30150,6 @@ Sims are listed by their file name (user00012 is Characters\\User00012.iff, whic
 
 Sims are listed by their id; their names are in the character files. Edited parts are stored uncompressed when you save. Change the file while the game is closed.
 = シムは ID で一覧表示されます。名前はキャラクターファイルにあります。編集した部分は保存時に非圧縮で保存されます。ファイルの変更はゲームを閉じている間に行ってください。
-
-Skill tree levels (every copy the save keeps is changed together). The game may recalculate a level \n         from the points earned in that tree.
-= スキルツリーのレベル（セーブが保持するすべてのコピーが一緒に変更されます）。ゲームは、そのツリーで\n獲得したポイントからレベルを再計算することがあります。
-
-Terra tokens, terraformation levels, your gauges, the game settings and the raw materials in your backpack. \n         Every item takes one backpack slot, so a material count can't go past the free slots. Close the game before saving.
-= Terra トークン、テラフォーミングレベル、ゲージ、ゲーム設定、バックパック内の原材料。\nすべてのアイテムはバックパックのスロットを1つ使うため、素材数は空きスロット数を超えられません。保存前にゲームを閉じてください。
-
-The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, and whose turn it is \n         can be changed (as hotseat and Play Your Damn Turn games do). Gold, faith and the map are in the packed part of the save, which isn't mapped.
-= ゲームの設定と文明。各文明は人間プレイヤーか AI に割り当てられ、誰のターンかも\n変更できます（ホットシートや Play Your Damn Turn のゲームと同様）。金、信仰、マップはセーブのパック部分にあり、対応していません。
 
 The player as saved in the current map. Values that are zero (no armour, an empty magazine) aren't stored by the game, so they can't be set here.
 = 現在のマップに保存されているプレイヤー。値がゼロのもの（防具なし、空のマガジン）はゲームが保存しないため、ここでは設定できません。
@@ -30237,12 +30162,6 @@ The player faction's cats. Each squad's characters (stats, health) are in the sa
 
 This character comes from an early-access version of Starbound (before 1.0); the game converts it when it loads, and the screen shows only what that older layout has.
 = このキャラクターは Starbound の早期アクセス版（1.0より前）のものです。ゲームは読み込み時に変換し、画面にはその古いレイアウトにある内容だけが表示されます。
-
-Variables are named by the hash of their Lua name; the few the Player screen uses are named. \n         The save's MD5 and encryption are redone on save. Turn off Steam Cloud first, and edit the file the game reads (in 311340\\remote for the PC version), not only the backup copy.
-= 変数は Lua 名のハッシュで名付けられており、プレイヤー画面で使われる少数のものには名前が付いています。\nセーブの MD5 と暗号化は保存時にやり直されます。先に Steam Cloud をオフにし、バックアップコピーだけでなく、ゲームが読むファイル（PC 版では 311340\\remote 内）を編集してください。
-
-XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources, Yggdrasil's dew, health and rage, \n         the level of each piece of equipment, and new pieces to add (campaign saves).
-= Kratos、Atreus、Freya の XP、ハックシルバーとその他の通貨、リソース、ユグドラシルの露、体力と怒り、\n各装備のレベル、追加する新しい装備（キャンペーンのセーブ）。
 
 YAML: saving rewrites the file, so comments and custom formatting are not kept.
 = YAML：保存するとファイルが書き直されるため、コメントや独自の書式は保持されません。
@@ -41738,6 +41657,103 @@ House upgrades
 Deepest mine level
 = 鉱山の最深階
 
+# multi-line game notes
+Checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats; empty bag slots move to the end like in the game. Close the game in your emulator before saving, and don't load a save state afterwards.
+= チェックサムは自動的に修正されます。ポケモンのレベルを変えると経験値と能力値も設定され、バッグの空き枠はゲームと同じように末尾へ移動します。保存する前にエミュレーターのゲームを終了し、その後ステートロードはしないでください。
+
+Close OpenXcom first. Saving rewrites the data part of the file, so its comments and spacing are not kept. The money is Funds > Current; the soldiers of every base are in one list, each with the name of its base.
+= 先にOpenXcomを終了してください。保存するとファイルのデータ部分が書き直されるため、コメントや空白は残りません。資金はFunds > Currentです。全基地の兵士は1つの一覧にまとめられ、それぞれに基地名が付きます。
+
+Close the game (and DOSBox) first. The game's money is a signed 32-bit number: keep it well under 2,000,000,000, because monthly income is added to it and a total past the limit wraps around.
+= 先にゲーム（とDOSBox）を終了してください。ゲーム内の資金は符号付き32ビットの数値です。毎月の収入が加算され、上限を超えると値が反転するため、2,000,000,000を十分に下回る値にしてください。
+
+Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). The park's chunk is unpacked and packed again on save, with the file's sum written right.
+= 先にゲームを終了してください。現金、ローン、料金は通貨単位で小数第1位まで表示されます（ゲームは10分の1単位で保持します）。パークのチャンクは保存時に展開して再圧縮され、ファイルの合計値も正しく書き込まれます。
+
+Close the game first. The save's signature is written again when you save. Cards, decks and unlocks are not edited.
+= 先にゲームを終了してください。セーブの署名は保存時に書き直されます。カード、デッキ、アンロックは編集されません。
+
+Close the game first. The save's two checksums are written again when you save. Level only changes the number the game shows; the stat points a level gives are not added.
+= 先にゲームを終了してください。セーブの2つのチェックサムは保存時に書き直されます。レベルはゲームに表示される数値が変わるだけで、レベルアップでもらえる能力ポイントは加算されません。
+
+Edits go into the newest of the two copies the game keeps, and checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. Close the game in your emulator before saving, and don't load a save state afterwards (that would overwrite the edit).
+= 編集はゲームが保持する2つのコピーのうち新しい方に反映され、チェックサムは自動的に修正されます。ポケモンのレベルを変えると経験値と能力値も設定されます。保存する前にエミュレーターのゲームを終了し、その後ステートロードはしないでください（編集が上書きされます）。
+
+Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, experience and skills in `driver_player`. Floats written as `&3f000000` are shown as numbers. Saved again in the game's own packed form when it came packed. Turn off Steam Cloud first, or the old save may come back.
+= Euro Truck Simulator 2 / American Truck Simulator のセーブです。資金は `bank`、経験値とスキルは `driver_player` にあります。`&3f000000` の形式で書かれた小数は数値で表示されます。圧縮されていた場合はゲーム独自の圧縮形式で保存し直します。先にSteamクラウドをオフにしないと、古いセーブが戻ることがあります。
+
+Every saved game in game.sav (newest first): XP, hacksilver and resources, the equipment each one owns, and equipment to add at its base level. Pick the save by its title and date; the slot number can differ from the game's list.
+= game.sav内のすべてのセーブ（新しい順）：XP、ハックシルバーと資源、それぞれが持つ装備、基本レベルで追加できる装備。タイトルと日付でセーブを選んでください。スロット番号はゲーム内の一覧と異なることがあります。
+
+Every saved object's numbers, by class (money is in Group › Main › Cash). Text and links between objects are shown but not changed.
+= 保存されている全オブジェクトの数値をクラスごとに表示します（資金はGroup › Main › Cashにあります）。テキストとオブジェクト間のリンクは表示のみで、変更されません。
+
+Fields whose names aren't known yet show as #hash. Numbers, ticks and choices can be edited; use Tools › Compare with another save to find a value you know.
+= 名前がまだ分かっていない項目は#hashで表示されます。数値、チェック、選択肢は編集できます。知っている値を探すには「ツール › 別のセーブデータと比較…」を使ってください。
+
+Frank's level, PP, money and the five level-up stats (the load screen's copy is kept in step). The checksums are updated when you save.
+= フランクのレベル、PP、所持金、レベルアップで上がる5つの能力値（ロード画面用のコピーも一緒に更新されます）。チェックサムは保存時に更新されます。
+
+GLOBALVARS.res: the story's global flags and numbers (who you saved, light and dark side choices, quest steps), by the game's own names. Changing one doesn't replay the scene behind it, and flags that contradict each other can confuse later dialogue.
+= GLOBALVARS.res：ストーリー全体のフラグと数値（誰を救ったか、ライトサイドとダークサイドの選択、クエストの進行）をゲーム内の名前で表示します。変更しても対応する場面は再生されず、矛盾するフラグは後の会話をおかしくすることがあります。
+
+Gear is read from each item's serial; names and parts need the game's own tables, so they aren't shown or changed. Level goes from 1 to {0} and changes the item's stats with it. Equipped gear can't be removed; Copy puts the item's BL2(…) code on the clipboard.
+= 装備は各アイテムのシリアルから読み取ります。名前とパーツの表示にはゲーム側のデータ表が必要なため、表示も変更もできません。レベルは1〜{0}で、アイテムの性能も変わります。装備中のものは削除できません。コピーするとアイテムのBL2(…)コードがクリップボードに入ります。
+
+Gil, items, key items, every character's and aeon's HP, MP, stats, abilities and overdrives, and the Monster Arena captures. The checksum is updated when you save.
+= ギル、アイテム、貴重品、全キャラクターと召喚獣のHP・MP・能力値・アビリティ・オーバードライブ、モンスター訓練場の捕獲数。チェックサムは保存時に更新されます。
+
+Gil, the inventory and materia (add, remove and change amounts), party levels, HP, MP and experience. The game may recalculate max HP and MP from level and equipment when it loads. Weapons aren't listed.
+= ギル、持ち物とマテリア（追加、削除、個数の変更）、パーティのレベル、HP、MP、経験値。ゲームは読み込み時にレベルと装備から最大HP・MPを再計算することがあります。武器は表示されません。
+
+HQ resources and soldiers (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base value together. Values the game left at their default aren't written in the save, so they can't be changed here.
+= 本部の資源と兵士（階級、撃破数、任務数、能力値）を変更できます。能力値は現在値、最大値、基本値がまとめて設定されます。ゲームが初期値のままにした値はセーブに書かれていないため、ここでは変更できません。
+
+Level goes from 1 to {0}; parts, anointments and Mayhem level are kept as they are. Rarity shows when the item's own data names it. Equipped gear can't be removed; Copy puts the item's BL3(…) code on the clipboard. The character's level follows experience: changing one sets the other.
+= レベルは1〜{0}で、パーツ、聖油、メイヘムレベルはそのままです。アイテムのデータにレアリティがあれば表示されます。装備中のものは削除できません。コピーするとアイテムのBL3(…)コードがクリップボードに入ります。キャラクターのレベルは経験値に連動し、片方を変えるともう片方も設定されます。
+
+Level, experience, fame, gold, unspent points, the four stats, health, mana and item stacks. The save is scrambled again and its checksum updated when you save.
+= レベル、経験値、名声、ゴールド、未使用ポイント、4つの能力値、体力、マナ、アイテムの個数。保存時にセーブは再びスクランブルされ、チェックサムも更新されます。
+
+Level, experience, money, unspent points, the five attributes and skill levels (skills show the game's internal record names). This file has no checksum; values are changed in place.
+= レベル、経験値、所持金、未使用ポイント、5つの能力値、スキルレベル（スキルはゲーム内部のレコード名で表示されます）。このファイルにはチェックサムがなく、値はその場で書き換えます。
+
+Military-grade rounds (the metro's money) and the ammunition Artyom carries at the start of this level. The level's own save (the auto save) keeps the current state.
+= 軍用弾（メトロの通貨）と、このレベルの開始時にアルチョムが持っている弾薬。レベル専用のセーブ（オートセーブ）は現在の状態を保持します。
+
+Money, level, experience, unspent points, attributes, skill ranks and item stacks. Skills and items show the game's internal record names (the real names are in the game's own database). The save is encrypted again and its checksums updated when you save.
+= 所持金、レベル、経験値、未使用ポイント、能力値、スキルランク、アイテムの個数。スキルとアイテムはゲーム内部のレコード名で表示されます（本来の名前はゲームのデータベースにあります）。保存時にセーブは再び暗号化され、チェックサムも更新されます。
+
+PARTYTABLE.res: credits, party XP and (KOTOR II) influence, components and chemicals. The player and the party members' stats are in SAVEGAME.sav in the same folder.
+= PARTYTABLE.res：クレジット、パーティXP、（KOTOR IIでは）影響力、部品、化学物質。プレイヤーとパーティメンバーの能力値は同じフォルダーのSAVEGAME.savにあります。
+
+Ryder's credits, crafting materials and research data, and each squad member's level and skill points. A level change is copied to the member's progression data too.
+= ライダーのクレジット、クラフト素材と研究データ、各分隊メンバーのレベルとスキルポイント。レベルの変更はそのメンバーの成長データにも反映されます。
+
+SAVEGAME.sav: the player and the party members. Credits, party XP, influence, components and chemicals are in PARTYTABLE.res in the same folder.
+= SAVEGAME.sav：プレイヤーとパーティメンバー。クレジット、パーティXP、影響力、部品、化学物質は同じフォルダーのPARTYTABLE.resにあります。
+
+Shepard, resources and the squad from player.sav. Paragon and Renegade live in state.sav (pick it from the archive's entries).
+= player.savのシェパード、資源、分隊。パラゴンとレネゲードはstate.savにあります（アーカイブの項目から選んでください）。
+
+Skill tree levels (every copy the save keeps is changed together). The game may recalculate a level from the points earned in that tree.
+= スキルツリーのレベル（セーブ内のすべてのコピーがまとめて変更されます）。ゲームはそのツリーで獲得したポイントからレベルを再計算することがあります。
+
+Terra tokens, terraformation levels, your gauges, the game settings and the raw materials in your backpack. Every item takes one backpack slot, so a material count can't go past the free slots. Close the game before saving.
+= テラトークン、テラフォーミングレベル、各ゲージ、ゲーム設定、バックパック内の素材。アイテムはそれぞれ1枠を使うため、素材の個数は空き枠を超えられません。保存する前にゲームを終了してください。
+
+The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, and whose turn it is can be changed (as hotseat and Play Your Damn Turn games do). Gold, faith and the map are in the packed part of the save, which isn't mapped.
+= ゲーム設定と各文明。各文明は人間のプレイヤーやAIに引き継がせることができ、手番も変更できます（ホットシートやPlay Your Damn Turnのゲームと同じです）。ゴールド、信仰力、マップはセーブの圧縮部分にあり、まだ解析されていません。
+
+Variables are named by the hash of their Lua name; the few the Player screen uses are named. The save's MD5 and encryption are redone on save. Turn off Steam Cloud first, and edit the file the game reads (in 311340\\remote for the PC version), not only the backup copy.
+= 変数はLua名のハッシュで表示されます。プレイヤー画面で使う一部の変数には名前があります。セーブのMD5と暗号化は保存時にやり直されます。先にSteamクラウドをオフにして、ゲームが読み込むファイル（PC版では311340\\remote内）を編集してください。バックアップのコピーだけでは反映されません。
+
+XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources, Yggdrasil's dew, health and rage, the level of each piece of equipment, and new pieces to add (campaign saves).
+= クレイトス、アトレウス、フレイヤのXP、ハックシルバーなどの通貨、資源、ユグドラシルの露、体力と怒り、各装備のレベル、追加できる新しい装備（キャンペーンのセーブ）。
+
+{0} slots, {1} carried, {2} free. Raising a count adds items to the backpack; lowering it removes some.
+= {0}枠中{1}枠使用、空き{2}枠。個数を増やすとバックパックにアイテムが追加され、減らすと取り除かれます。
+
 Changing a Pokémon's level, IVs, AVs, nature or friendship also sets its stats and CP. Your partner Pokémon can't be changed into another one. This works on saves you extract from your console (JKSV, Checkpoint) or from a Switch emulator.
 = ポケモンのレベル、個体値、AV、せいかく、なかよし度を変えると、能力値とCPも合わせて変わります。相棒のポケモンは別のポケモンに変えられません。本体から取り出したセーブ（JKSV、Checkpoint）やSwitchエミュレーターのセーブで使えます。
 
@@ -41752,3 +41768,4 @@ Genderless
 
 Alolan
 = アローラ
+
