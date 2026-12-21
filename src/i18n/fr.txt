@@ -7328,7 +7328,7 @@ Grade points (x100)
 = Points de note (x100)
 
 Grappling beam
-= Grappling beam
+= Rayon grappin
 
 Graveyard
 = Cimetière
@@ -7337,7 +7337,7 @@ Gravity Boots
 = Gravity Boots
 
 Gravity suit
-= Gravity suit
+= Combinaison de gravité
 
 Green
 = Vert
@@ -7385,7 +7385,7 @@ Gunner
 = Artilleur
 
 HEV suit
-= HEV suit
+= Combinaison HEV
 
 HP Bean
 = HP Bean
@@ -10590,7 +10590,7 @@ Skills: points added
 = Compétences : points ajoutés
 
 Slab revolvers
-= Slab revolvers
+= Revolvers Slab
 
 Sleaze
 = Sleaze
@@ -12834,7 +12834,7 @@ A-Class License
 = A-Class License
 
 A-Class License final test
-= A-Class License final test
+= Permis A : examen final
 
 Advanced Techniques
 = Advanced Techniques
@@ -12849,7 +12849,7 @@ All-night II
 = All-night II
 
 Autumn Ring time trial
-= Autumn Ring time trial
+= Autumn Ring : contre-la-montre
 
 Autumn Ring-Mini
 = Autumn Ring-Mini
@@ -12858,43 +12858,43 @@ B-Class License
 = B-Class License
 
 B-Class License final test
-= B-Class License final test
+= Permis B : examen final
 
 Basics of cornering 1
-= Basics of cornering 1
+= Bases des virages 1
 
 Basics of cornering 2
-= Basics of cornering 2
+= Bases des virages 2
 
 Basics of cornering 3
-= Basics of cornering 3
+= Bases des virages 3
 
 Basics of multiple cornering 1
-= Basics of multiple cornering 1
+= Bases des enchaînements de virages 1
 
 Basics of multiple cornering 2
-= Basics of multiple cornering 2
+= Bases des enchaînements de virages 2
 
 Boulder Dash gem
-= Boulder Dash gem
+= Boulder Dash : gemme
 
 Boulders gem
-= Boulders gem
+= Boulders : gemme
 
 Castle Machinery gem
-= Castle Machinery gem
+= Castle Machinery : gemme
 
 Clubman Cup
 = Clubman Cup
 
 Cortex Power gem
-= Cortex Power gem
+= Cortex Power : gemme
 
 Deep Forest
 = Deep Forest
 
 Deep Forest time trial
-= Deep Forest time trial
+= Deep Forest : contre-la-montre
 
 FF Cars
 = FF Cars
@@ -12903,10 +12903,10 @@ FR Cars
 = FR Cars
 
 Fumbling in the Dark gem
-= Fumbling in the Dark gem
+= Fumbling in the Dark : gemme
 
 Fumbling in the Dark key
-= Fumbling in the Dark key
+= Fumbling in the Dark : clé
 
 GT Cup
 = GT Cup
@@ -12918,7 +12918,7 @@ GT World Cup
 = GT World Cup
 
 Generator Room gem
-= Generator Room gem
+= Generator Room : gemme
 
 Grand Valley
 = Grand Valley
@@ -12927,7 +12927,7 @@ Grand Valley East
 = Grand Valley East
 
 Grand Valley time trial
-= Grand Valley time trial
+= Grand Valley : contre-la-montre
 
 Gravity
 = Gravity
@@ -12942,31 +12942,31 @@ Handling Multiple Corners 3
 = Handling Multiple Corners 3
 
 Heavy Machinery gem
-= Heavy Machinery gem
+= Heavy Machinery : gemme
 
 High Speed Ring
 = High Speed Ring
 
 High Speed Ring time trial
-= High Speed Ring time trial
+= High Speed Ring : contre-la-montre
 
 Hog Wild gem
-= Hog Wild gem
+= Hog Wild : gemme
 
 IA-Class License
 = IA-Class License
 
 IA-Class License final test
-= IA-Class License final test
+= Permis IA : examen final
 
 Jaws of Darkness gem
-= Jaws of Darkness gem
+= Jaws of Darkness : gemme
 
 Jungle Rollers gem
-= Jungle Rollers gem
+= Jungle Rollers : gemme
 
 Lights Out gem
-= Lights Out gem
+= Lights Out : gemme
 
 Lightweight Cars
 = Lightweight Cars
@@ -12975,10 +12975,10 @@ Megaspeed
 = Megaspeed
 
 N. Sanity Beach gem
-= N. Sanity Beach gem
+= N. Sanity Beach : gemme
 
 Native Fortress gem
-= Native Fortress gem
+= Native Fortress : gemme
 
 Normal Cars
 = Normal Cars
@@ -12993,19 +12993,19 @@ Practical Cornering 3
 = Practical Cornering 3
 
 Road to Nowhere gem
-= Road to Nowhere gem
+= Road to Nowhere : gemme
 
 Rolling Stones gem
-= Rolling Stones gem
+= Rolling Stones : gemme
 
 SS Route 11 time trial
-= SS Route 11 time trial
+= SS Route 11 : contre-la-montre
 
 SS Route 5 time trial
-= SS Route 5 time trial
+= SS Route 5 : contre-la-montre
 
 Slippery Climb gem
-= Slippery Climb gem
+= Slippery Climb : gemme
 
 Special Event
 = Special Event
@@ -13014,10 +13014,10 @@ Spot Race
 = Spot Race
 
 Starting and stopping 1
-= Starting and stopping 1
+= Démarrer et s'arrêter 1
 
 Starting and stopping 2
-= Starting and stopping 2
+= Démarrer et s'arrêter 2
 
 Stop
 = Stop
@@ -13026,31 +13026,31 @@ Sunday Cup
 = Sunday Cup
 
 Sunset Vista gem
-= Sunset Vista gem
+= Sunset Vista : gemme
 
 Temple Ruins gem
-= Temple Ruins gem
+= Temple Ruins : gemme
 
 The Great Gate gem
-= The Great Gate gem
+= The Great Gate : gemme
 
 The High Road gem
-= The High Road gem
+= The High Road : gemme
 
 The Lab gem
-= The Lab gem
+= The Lab : gemme
 
 The Lost City gem
-= The Lost City gem
+= The Lost City : gemme
 
 Toxic Waste gem
-= Toxic Waste gem
+= Toxic Waste : gemme
 
 Trial Mountain
 = Trial Mountain
 
 Trial Mountain time trial
-= Trial Mountain time trial
+= Trial Mountain : contre-la-montre
 
 Tuned Cars
 = Tuned Cars
@@ -13065,16 +13065,16 @@ US v Japan
 = US v Japan
 
 Up the Creek gem
-= Up the Creek gem
+= Up the Creek : gemme
 
 Upstream gem
-= Upstream gem
+= Upstream : gemme
 
 Whole Dog gem
-= Whole Dog gem
+= Whole Dog : gemme
 
 Whole Dog key
-= Whole Dog key
+= Whole Dog : clé
 
 <id>-<n>-CharacterData.sav in %LOCALAPPDATA%\\Frontiers\\Saved\\SaveGames. The save is an Unreal file holding the whole character as JSON text; it is opened and written back as that string. Close the game first.
 = <id>-<n>-CharacterData.sav dans %LOCALAPPDATA%\Frontiers\Saved\SaveGames. La sauvegarde est un fichier Unreal contenant tout le personnage sous forme de texte JSON ; elle est ouverte et réécrite comme cette chaîne. Fermez d'abord le jeu.
@@ -14658,7 +14658,7 @@ Lumafly Lantern
 = Lumafly Lantern
 
 Lumina from Colours of Lumina
-= Lumina from Colours of Lumina
+= Lumina provenant des Couleurs de Lumina
 
 Lump of Fat Wax
 = Lump of Fat Wax
@@ -14856,7 +14856,7 @@ NPCs
 = PNJ
 
 Nail arts
-= Nail arts
+= Arts du dard
 
 Nailmaster's Glory
 = Nailmaster's Glory
@@ -15393,7 +15393,7 @@ Silk hearts
 = Silk hearts
 
 Silk spool
-= Silk spool
+= Bobine de soie
 
 Silver
 = Argent
@@ -15537,7 +15537,7 @@ Spirit Emblem capacity
 = Capacité de Spirit Emblem
 
 Spool fragments
-= Spool fragments
+= Fragments de bobine
 
 Spore Shroom
 = Spore Shroom
@@ -18180,13 +18180,13 @@ solid
 = 09 Sue Pea
 
 10 Blue Coins exchanged
-= 10 Blue Coins exchanged
+= 10 pièces bleues échangées
 
 10 The Floating Whirlindas
 = 10 The Floating Whirlindas
 
 100 Blue Coins exchanged
-= 100 Blue Coins exchanged
+= 100 pièces bleues échangées
 
 100 Coins
 = 100 Coins
@@ -18195,142 +18195,142 @@ solid
 = 11 Mr. Luggs
 
 110 Blue Coins exchanged
-= 110 Blue Coins exchanged
+= 110 pièces bleues échangées
 
 12 Jarvis
 = 12 Jarvis
 
 120 Blue Coins exchanged
-= 120 Blue Coins exchanged
+= 120 pièces bleues échangées
 
 13 Spooky
 = 13 Spooky
 
 130 Blue Coins exchanged
-= 130 Blue Coins exchanged
+= 130 pièces bleues échangées
 
 14 Henry and Orville
 = 14 Henry and Orville
 
 140 Blue Coins exchanged
-= 140 Blue Coins exchanged
+= 140 pièces bleues échangées
 
 15 Clockwork Soldiers
 = 15 Clockwork Soldiers
 
 150 Blue Coins exchanged
-= 150 Blue Coins exchanged
+= 150 pièces bleues échangées
 
 16 Biff Atlas
 = 16 Biff Atlas
 
 160 Blue Coins exchanged
-= 160 Blue Coins exchanged
+= 160 pièces bleues échangées
 
 17 Slim Bankshot
 = 17 Slim Bankshot
 
 170 Blue Coins exchanged
-= 170 Blue Coins exchanged
+= 170 pièces bleues échangées
 
 18 Sir Weston
 = 18 Sir Weston
 
 180 Blue Coins exchanged
-= 180 Blue Coins exchanged
+= 180 pièces bleues échangées
 
 19 Bogmire
 = 19 Bogmire
 
 190 Blue Coins exchanged
-= 190 Blue Coins exchanged
+= 190 pièces bleues échangées
 
 20 Blue Coins exchanged
-= 20 Blue Coins exchanged
+= 20 pièces bleues échangées
 
 20 Uncle Grimmly
 = 20 Uncle Grimmly
 
 200 Blue Coins exchanged
-= 200 Blue Coins exchanged
+= 200 pièces bleues échangées
 
 21 Vincent Van Gore
 = 21 Vincent Van Gore
 
 210 Blue Coins exchanged
-= 210 Blue Coins exchanged
+= 210 pièces bleues échangées
 
 22 Boolossus
 = 22 Boolossus
 
 220 Blue Coins exchanged
-= 220 Blue Coins exchanged
+= 220 pièces bleues échangées
 
 23 King Boo
 = 23 King Boo
 
 230 Blue Coins exchanged
-= 230 Blue Coins exchanged
+= 230 pièces bleues échangées
 
 240 Blue Coins exchanged
-= 240 Blue Coins exchanged
+= 240 pièces bleues échangées
 
 2F Observatory accessible
-= 2F Observatory accessible
+= Observatoire (2F) accessible
 
 30 Blue Coins exchanged
-= 30 Blue Coins exchanged
+= 30 pièces bleues échangées
 
 40 Blue Coins exchanged
-= 40 Blue Coins exchanged
+= 40 pièces bleues échangées
 
 50 Blue Coins exchanged
-= 50 Blue Coins exchanged
+= 50 pièces bleues échangées
 
 60 Blue Coins exchanged
-= 60 Blue Coins exchanged
+= 60 pièces bleues échangées
 
 70 Blue Coins exchanged
-= 70 Blue Coins exchanged
+= 70 pièces bleues échangées
 
 80 Blue Coins exchanged
-= 80 Blue Coins exchanged
+= 80 pièces bleues échangées
 
 90 Blue Coins exchanged
-= 90 Blue Coins exchanged
+= 90 pièces bleues échangées
 
 Abe
 = Abe
 
 Above a cloud in the Sand Bird level
-= Above a cloud in the Sand Bird level
+= Au-dessus d'un nuage dans le niveau de l'oiseau de sable
 
 Above a fountain
-= Above a fountain
+= Au-dessus d'une fontaine
 
 Above a platform with an umbrella on the left side of the beach
-= Above a platform with an umbrella on the left side of the beach
+= Au-dessus d'une plateforme avec un parasol à gauche de la plage
 
 Above a rotating crane below a blue scaffolding
-= Above a rotating crane below a blue scaffolding
+= Au-dessus d'une grue rotative sous un échafaudage bleu
 
 Above one of the highest platform near the windmill
-= Above one of the highest platform near the windmill
+= Au-dessus d'une des plus hautes plateformes près du moulin
 
 Above the Ricco Tower
-= Above the Ricco Tower
+= Au-dessus de la Ricco Tower
 
 Above the angry Pianta and her two children
-= Above the angry Pianta and her two children
+= Au-dessus de la Pianta en colère et de ses deux enfants
 
 Above the lighthouse
-= Above the lighthouse
+= Au-dessus du phare
 
 Above the water near a flag
-= Above the water near a flag
+= Au-dessus de l'eau près d'un drapeau
 
 Above the water near the tunnel to the race
-= Above the water near the tunnel to the race
+= Au-dessus de l'eau près du tunnel vers la course
 
 Aldo
 = Aldo
@@ -18357,55 +18357,55 @@ Armos Knight
 = Armos Knight
 
 Around the last platform
-= Around the last platform
+= Autour de la dernière plateforme
 
 Aryll
 = Aryll
 
 Astral path appeared
-= Astral path appeared
+= Le chemin astral est apparu
 
 At one end of the river
-= At one end of the river
+= À une extrémité de la rivière
 
 At the base of the stage
-= At the base of the stage
+= Au pied de la scène
 
 At the end of the Turbo Nozzle mini-game
-= At the end of the Turbo Nozzle mini-game
+= À la fin du mini-jeu de la turbobuse
 
 At the end of the amphitheater path, between two walls
-= At the end of the amphitheater path, between two walls
+= Au bout du chemin de l'amphithéâtre, entre deux murs
 
 At the end of the slide mini-game
-= At the end of the slide mini-game
+= À la fin du mini-jeu du toboggan
 
 At the top of a pillar in the underwater city
-= At the top of a pillar in the underwater city
+= Au sommet d'un pilier dans la cité engloutie
 
 At the top of a platform near the two clouds
-= At the top of a platform near the two clouds
+= Au sommet d'une plateforme près des deux nuages
 
 At the top of a pole near the amphitheater
-= At the top of a pole near the amphitheater
+= Au sommet d'un poteau près de l'amphithéâtre
 
 At the top of the gate
-= At the top of the gate
+= Au sommet du portail
 
 At the top of the highest platform of the swinging ships
-= At the top of the highest platform of the swinging ships
+= Au sommet de la plus haute plateforme des bateaux balançoires
 
 At the top of the palm tree near the hot spring
-= At the top of the palm tree near the hot spring
+= Au sommet du palmier près de la source chaude
 
 At the top of the palm tree with the swing
-= At the top of the palm tree with the swing
+= Au sommet du palmier à la balançoire
 
 At the top right side of the level, above the Rocket Nozzle box
-= At the top right side of the level, above the Rocket Nozzle box
+= En haut à droite du niveau, au-dessus de la caisse de la buse fusée
 
 At the top right side of the level, using the Rocket Nozzle
-= At the top right side of the level, using the Rocket Nozzle
+= En haut à droite du niveau, avec la buse fusée
 
 Bait Bag
 = Bait Bag
@@ -18426,34 +18426,34 @@ Beedle
 = Beedle
 
 Beedle's Chart obtained
-= Beedle's Chart obtained
+= Carte de Beedle : obtenu
 
 Behind a yellow jelly above the police station
-= Behind a yellow jelly above the police station
+= Derrière une gelée jaune au-dessus du poste de police
 
 Behind a yellow jelly near the Pinna Park cannon
-= Behind a yellow jelly near the Pinna Park cannon
+= Derrière une gelée jaune près du canon de Pinna Park
 
 Behind breakable doors above the water near the lighthouse
-= Behind breakable doors above the water near the lighthouse
+= Derrière des portes cassables au-dessus de l'eau près du phare
 
 Behind breakable doors below the antenna
-= Behind breakable doors below the antenna
+= Derrière des portes cassables sous l'antenne
 
 Below a bridge above the river
-= Below a bridge above the river
+= Sous un pont au-dessus de la rivière
 
 Below a yellow jelly
-= Below a yellow jelly
+= Sous une gelée jaune
 
 Below the Surf Cabana
-= Below the Surf Cabana
+= Sous la Surf Cabana
 
 Below the bridge to the windmill
-= Below the bridge to the windmill
+= Sous le pont menant au moulin
 
 Below the stairs of the swinging ships
-= Below the stairs of the swinging ships
+= Sous l'escalier des bateaux balançoires
 
 Big Catch Flag
 = Big Catch Flag
@@ -18480,7 +18480,7 @@ Blue Chu Jelly
 = Blue Chu Jelly
 
 Blue Clockwork Soldier captured
-= Blue Clockwork Soldier captured
+= Soldat mécanique bleu capturé
 
 Blue Jewels
 = Blue Jewels
@@ -18498,7 +18498,7 @@ Bomb Bags
 = Bomb Bags
 
 Bomb Island: Inside a chest in a submarine
-= Bomb Island: Inside a chest in a submarine
+= Bomb Island : dans un coffre d'un sous-marin
 
 Bomb-Master Cannon
 = Bomb-Master Cannon
@@ -18675,199 +18675,199 @@ Bottles
 = Bouteilles
 
 Burning door to 1F Boneyard extinguished
-= Burning door to 1F Boneyard extinguished
+= Porte en feu éteinte : Cimetière (1F)
 
 Burning door to 2F Tea Room extinguished
-= Burning door to 2F Tea Room extinguished
+= Porte en feu éteinte : Salon de thé (2F)
 
 Button moving wall pressed
-= Button moving wall pressed
+= Bouton du mur mobile enfoncé
 
 Button releasing Boos pressed
-= Button releasing Boos pressed
+= Bouton libérant les Boos enfoncé
 
 By cleaning a Pianta after the bridge
-= By cleaning a Pianta after the bridge
+= En nettoyant un Pianta après le pont
 
 By cleaning a Pianta near the couple
-= By cleaning a Pianta near the couple
+= En nettoyant un Pianta près du couple
 
 By cleaning a Pianta near the fruit tree
-= By cleaning a Pianta near the fruit tree
+= En nettoyant un Pianta près de l'arbre fruitier
 
 By cleaning a Pianta near the giant tree
-= By cleaning a Pianta near the giant tree
+= En nettoyant un Pianta près de l'arbre géant
 
 By cleaning a Pianta near the hot spring
-= By cleaning a Pianta near the hot spring
+= En nettoyant un Pianta près de la source chaude
 
 By cleaning a Pianta on the right side of the level
-= By cleaning a Pianta on the right side of the level
+= En nettoyant un Pianta à droite du niveau
 
 By cleaning the Shine Gate
-= By cleaning the Shine Gate
+= En nettoyant le portail Soleil
 
 By cleaning the dirty bell above the jail
-= By cleaning the dirty bell above the jail
+= En nettoyant la cloche sale au-dessus de la prison
 
 By cleaning the dirty bell below the antenna
-= By cleaning the dirty bell below the antenna
+= En nettoyant la cloche sale sous l'antenne
 
 By collecting 8 coins on the lilypad mini-game
-= By collecting 8 coins on the lilypad mini-game
+= En ramassant 8 pièces dans le mini-jeu des nénuphars
 
 By collecting 8 coins on the pachinko mini-game
-= By collecting 8 coins on the pachinko mini-game
+= En ramassant 8 pièces dans le mini-jeu du pachinko
 
 By collecting 8 coins on the tall grass mini-game
-= By collecting 8 coins on the tall grass mini-game
+= En ramassant 8 pièces dans le mini-jeu des hautes herbes
 
 By defeating Bowser
-= By defeating Bowser
+= En battant Bowser
 
 By defeating a Blooper inside the yellow cage
-= By defeating a Blooper inside the yellow cage
+= En battant un Blooper dans la cage jaune
 
 By defeating a Klamber on a ship
-= By defeating a Klamber on a ship
+= En battant un Klamber sur un bateau
 
 By defeating a Pokey at the top of the windmill
-= By defeating a Pokey at the top of the windmill
+= En battant un Pokey au sommet du moulin
 
 By defeating a Pokey on a brick platform
-= By defeating a Pokey on a brick platform
+= En battant un Pokey sur une plateforme en briques
 
 By defeating a blue Cataquack at the top of a palm tree
-= By defeating a blue Cataquack at the top of a palm tree
+= En battant un Cataquack bleu au sommet d'un palmier
 
 By defeating a red Cataquack on the beach
-= By defeating a red Cataquack on the beach
+= En battant un Cataquack rouge sur la plage
 
 By defeating a tower of Strollin' Stu
-= By defeating a tower of Strollin' Stu
+= En battant une tour de Strollin' Stu
 
 By defeating the boo in the air duct
-= By defeating the boo in the air duct
+= En battant le Boo dans le conduit d'aération
 
 By eating a Klamber with Yoshi
-= By eating a Klamber with Yoshi
+= En mangeant un Klamber avec Yoshi
 
 By eating a blue butterfly with Yoshi
-= By eating a blue butterfly with Yoshi
+= En mangeant un papillon bleu avec Yoshi
 
 By eating a blue butterfly with Yoshi near the pond
-= By eating a blue butterfly with Yoshi near the pond
+= En mangeant un papillon bleu avec Yoshi près de l'étang
 
 By eating a blue butterfly with Yoshi near the sunflowers
-= By eating a blue butterfly with Yoshi near the sunflowers
+= En mangeant un papillon bleu avec Yoshi près des tournesols
 
 By eating bees with Yoshi
-= By eating bees with Yoshi
+= En mangeant des abeilles avec Yoshi
 
 By eating bees with Yoshi after the main bridge
-= By eating bees with Yoshi after the main bridge
+= En mangeant des abeilles avec Yoshi après le pont principal
 
 By eating bees with Yoshi near the hot spring
-= By eating bees with Yoshi near the hot spring
+= En mangeant des abeilles avec Yoshi près de la source chaude
 
 By eating blue butterflies with Yoshi near the fruit tree
-= By eating blue butterflies with Yoshi near the fruit tree
+= En mangeant des papillons bleus avec Yoshi près de l'arbre fruitier
 
 By ground pounding a slot machine in the casino
-= By ground pounding a slot machine in the casino
+= Avec une attaque rodéo sur une machine à sous du casino
 
 By ground pounding the nose of the Pianta statue at the hot spring
-= By ground pounding the nose of the Pianta statue at the hot spring
+= Avec une attaque rodéo sur le nez de la statue Pianta à la source chaude
 
 By putting a fruit into the watermelon shredder
-= By putting a fruit into the watermelon shredder
+= En mettant un fruit dans le broyeur à pastèques
 
 By spraying a cupboard in the storage room
-= By spraying a cupboard in the storage room
+= En arrosant un placard dans la réserve
 
 By spraying a flowerbed to the right of the hotel
-= By spraying a flowerbed to the right of the hotel
+= En arrosant un parterre de fleurs à droite de l'hôtel
 
 By spraying a golden bird
-= By spraying a golden bird
+= En arrosant un oiseau doré
 
 By spraying a lamp in the third floor of the hotel
-= By spraying a lamp in the third floor of the hotel
+= En arrosant une lampe au troisième étage de l'hôtel
 
 By spraying a mirror in the room with the glass table
-= By spraying a mirror in the room with the glass table
+= En arrosant un miroir dans la pièce à la table en verre
 
 By spraying a pillar near the windmill
-= By spraying a pillar near the windmill
+= En arrosant un pilier près du moulin
 
 By spraying a tablet near the lawn chairs
-= By spraying a tablet near the lawn chairs
+= En arrosant une tablette près des transats
 
 By spraying a torch in front of the hotel
-= By spraying a torch in front of the hotel
+= En arrosant une torche devant l'hôtel
 
 By spraying a torch in the casino
-= By spraying a torch in the casino
+= En arrosant une torche dans le casino
 
 By spraying a vase in the ancient Noki king's tomb
-= By spraying a vase in the ancient Noki king's tomb
+= En arrosant un vase dans le tombeau de l'ancien roi Noki
 
 By spraying a windmill near the 3 bells
-= By spraying a windmill near the 3 bells
+= En arrosant un moulin près des 3 cloches
 
 By spraying the blue bird above the amphitheater
-= By spraying the blue bird above the amphitheater
+= En arrosant l'oiseau bleu au-dessus de l'amphithéâtre
 
 By spraying the blue bird at the entrance
-= By spraying the blue bird at the entrance
+= En arrosant l'oiseau bleu à l'entrée
 
 By spraying the blue bird in the village
-= By spraying the blue bird in the village
+= En arrosant l'oiseau bleu dans le village
 
 By spraying the blue bird near the Sirena Beach pipe
-= By spraying the blue bird near the Sirena Beach pipe
+= En arrosant l'oiseau bleu près du tuyau de Sirena Beach
 
 By spraying the blue bird near the wooden bridge
-= By spraying the blue bird near the wooden bridge
+= En arrosant l'oiseau bleu près du pont en bois
 
 By spraying the blue bird on the giant tree
-= By spraying the blue bird on the giant tree
+= En arrosant l'oiseau bleu sur l'arbre géant
 
 By spraying the blue bird to the left of the Shine Gate
-= By spraying the blue bird to the left of the Shine Gate
+= En arrosant l'oiseau bleu à gauche du portail Soleil
 
 By spraying the ceiling lamp of the hotel
-= By spraying the ceiling lamp of the hotel
+= En arrosant le plafonnier de l'hôtel
 
 By spraying the moon at the top of the golden mushroom
-= By spraying the moon at the top of the golden mushroom
+= En arrosant la lune au sommet du champignon doré
 
 By spraying the signpost after the main bridge
-= By spraying the signpost after the main bridge
+= En arrosant le panneau après le pont principal
 
 By spraying the top of a palm tree near the wooden wheel
-= By spraying the top of a palm tree near the wooden wheel
+= En arrosant la cime d'un palmier près de la roue en bois
 
 By spraying water on a basket of fish
-= By spraying water on a basket of fish
+= En arrosant un panier de poissons
 
 By spraying water on the propeller that raises the submarine
-= By spraying water on the propeller that raises the submarine
+= En arrosant l'hélice qui fait monter le sous-marin
 
 By spraying water on wooden bars on the giant tree
-= By spraying water on wooden bars on the giant tree
+= En arrosant les barres en bois de l'arbre géant
 
 By using a swing on a palm tree at the starting point
-= By using a swing on a palm tree at the starting point
+= Avec une balançoire sur un palmier au point de départ
 
 By watering a plant
-= By watering a plant
+= En arrosant une plante
 
 By winning the crate mini-game 1
-= By winning the crate mini-game 1
+= En gagnant le mini-jeu des caisses 1
 
 By winning the crate mini-game 2
-= By winning the crate mini-game 2
+= En gagnant le mini-jeu des caisses 2
 
 Cabana Puzzle Level
 = Cabana Puzzle Level
@@ -18882,7 +18882,7 @@ Carlov the Sculptor
 = Carlov the Sculptor
 
 Chest opened
-= Chest opened
+= Coffre ouvert
 
 ChuChu
 = ChuChu
@@ -18900,16 +18900,16 @@ Close the emulator first. The count of shine sprites is kept in step with the on
 = Ferme d'abord l'émulateur. Le total de Shine Sprites suit ceux que tu coches. La somme de chaque section modifiée est recalculée.
 
 Club Key to 1F Courtyard obtained
-= Club Key to 1F Courtyard obtained
+= Obtenue : clé trèfle (Cour (1F))
 
 Club door to 1F Hallway unlocked
-= Club door to 1F Hallway unlocked
+= Porte trèfle déverrouillée : Couloir (1F)
 
 Command Melody
 = Command Melody
 
 Complimentary ID obtained
-= Complimentary ID obtained
+= Carte de membre offerte : obtenu
 
 Controls
 = Controls
@@ -18936,85 +18936,85 @@ Delivery Bag
 = Delivery Bag
 
 Diamond Key to 3F Balcony obtained
-= Diamond Key to 3F Balcony obtained
+= Obtenue : clé carreau (Balcon (3F))
 
 Diamond Steppe Island
 = Diamond Steppe Island
 
 Diamond door to 3F West Hallway unlocked
-= Diamond door to 3F West Hallway unlocked
+= Porte carreau déverrouillée : Couloir ouest (3F)
 
 Diamond door to 3F West Hallway unsealed
-= Diamond door to 3F West Hallway unsealed
+= Porte carreau descellée : Couloir ouest (3F)
 
 Din's Pearl
 = Din's Pearl
 
 Door from BF Stairs to 1F unlocked
-= Door from BF Stairs to 1F unlocked
+= Porte de l'escalier BF vers 1F déverrouillée
 
 Door to 1F Ball Room unlocked
-= Door to 1F Ball Room unlocked
+= Porte déverrouillée : Salle de bal (1F)
 
 Door to 1F Hallway unlocked
-= Door to 1F Hallway unlocked
+= Porte déverrouillée : Couloir (1F)
 
 Door to 1F Storage Room unlocked
-= Door to 1F Storage Room unlocked
+= Porte déverrouillée : Débarras (1F)
 
 Door to 2F Anteroom unlocked
-= Door to 2F Anteroom unlocked
+= Porte déverrouillée : Antichambre (2F)
 
 Door to 2F Foyer unlocked
-= Door to 2F Foyer unlocked
+= Porte déverrouillée : Vestibule (2F)
 
 Door to 2F Hallway unlocked
-= Door to 2F Hallway unlocked
+= Porte déverrouillée : Couloir (2F)
 
 Door to 2F Master Bedroom unlocked
-= Door to 2F Master Bedroom unlocked
+= Porte déverrouillée : Chambre principale (2F)
 
 Door to 2F Nursery unlocked
-= Door to 2F Nursery unlocked
+= Porte déverrouillée : Chambre d'enfant (2F)
 
 Door to 2F Parlor unlocked
-= Door to 2F Parlor unlocked
+= Porte déverrouillée : Petit salon (2F)
 
 Door to 2F The Twins' Room unlocked
-= Door to 2F The Twins' Room unlocked
+= Porte déverrouillée : Chambre des jumeaux (2F)
 
 Door to 2F West Hallway unlocked
-= Door to 2F West Hallway unlocked
+= Porte déverrouillée : Couloir ouest (2F)
 
 Door to 3F Clockwork Room unlocked
-= Door to 3F Clockwork Room unlocked
+= Porte déverrouillée : Salle des automates (3F)
 
 Door to 3F East Hallway unlocked
-= Door to 3F East Hallway unlocked
+= Porte déverrouillée : Couloir est (3F)
 
 Door to 3F Stairs to 2F unlocked
-= Door to 3F Stairs to 2F unlocked
+= Porte déverrouillée : Escalier vers 2F (3F)
 
 Door to 3F Telephone Room unlocked
-= Door to 3F Telephone Room unlocked
+= Porte déverrouillée : Salle du téléphone (3F)
 
 Door to 3F The Artist's Studio unlocked
-= Door to 3F The Artist's Studio unlocked
+= Porte déverrouillée : Atelier de l'artiste (3F)
 
 Door to 3F West Hallway unlocked
-= Door to 3F West Hallway unlocked
+= Porte déverrouillée : Couloir ouest (3F)
 
 Door to BF Breaker Room unlocked
-= Door to BF Breaker Room unlocked
+= Porte déverrouillée : Salle du disjoncteur (BF)
 
 Door to BF Cellar unlocked
-= Door to BF Cellar unlocked
+= Porte déverrouillée : Cave (BF)
 
 Door to BF Stairs to 1F unlocked
-= Door to BF Stairs to 1F unlocked
+= Porte déverrouillée : Escalier vers 1F (BF)
 
 Dragon Roost Island: Received from Medli
-= Dragon Roost Island: Received from Medli
+= Dragon Roost Island : reçu de Medli
 
 Drona
 = Drona
@@ -19023,10 +19023,10 @@ Dungeon Map
 = Dungeon Map
 
 Dungeon accessible
-= Dungeon accessible
+= Donjon accessible
 
 Dungeon cleared
-= Dungeon cleared
+= Donjon terminé
 
 Dungeons
 = Donjons
@@ -19050,19 +19050,19 @@ Episode 1: Mecha-Bowser Appears!
 = Episode 1: Mecha-Bowser Appears!
 
 Episode 1: Road to the Big Windmill
-= Episode 1: Road to the Big Windmill
+= Épisode 1 : La route du grand moulin
 
 Episode 1: The Manta Storm
 = Episode 1: The Manta Storm
 
 Episode 1: Uncork the Waterfall
-= Episode 1: Uncork the Waterfall
+= Épisode 1 : Débouchez la cascade
 
 Episode 2: Blooper Surfing Safari
 = Episode 2: Blooper Surfing Safari
 
 Episode 2: Down with Petey Piranha!
-= Episode 2: Down with Petey Piranha!
+= Épisode 2 : À bas Flora Piranha !
 
 Episode 2: Il Piantissimo's Crazy Climb
 = Episode 2: Il Piantissimo's Crazy Climb
@@ -19086,7 +19086,7 @@ Episode 3: Red Coins in a Bottle
 = Episode 3: Red Coins in a Bottle
 
 Episode 3: Red Coins of the Pirate Ships
-= Episode 3: Red Coins of the Pirate Ships
+= Épisode 3 : Les pièces rouges des bateaux pirates
 
 Episode 3: The Caged Shine Sprite
 = Episode 3: The Caged Shine Sprite
@@ -19137,7 +19137,7 @@ Episode 5: Petey Piranha Strikes Back
 = Episode 5: Petey Piranha Strikes Back
 
 Episode 5: Secret of the Village Underside
-= Episode 5: Secret of the Village Underside
+= Épisode 5 : Le secret sous le village
 
 Episode 5: The Runaway Ferris Wheel
 = Episode 5: The Runaway Ferris Wheel
@@ -19146,16 +19146,16 @@ Episode 6: Piantas in Need
 = Episode 6: Piantas in Need
 
 Episode 6: Red Coins in the Coral Reef
-= Episode 6: Red Coins in the Coral Reef
+= Épisode 6 : Les pièces rouges du récif de corail
 
 Episode 6: Red Coins on the Water
-= Episode 6: Red Coins on the Water
+= Épisode 6 : Les pièces rouges sur l'eau
 
 Episode 6: Scrubbing Sirena Beach
 = Episode 6: Scrubbing Sirena Beach
 
 Episode 6: The Secret of the Dirty Lake
-= Episode 6: The Secret of the Dirty Lake
+= Épisode 6 : Le secret du lac sale
 
 Episode 6: The Shell's Secret
 = Episode 6: The Shell's Secret
@@ -19179,16 +19179,16 @@ Episode 7: Shadow Mario Runs Wild
 = Episode 7: Shadow Mario Runs Wild
 
 Episode 7: Shadow Mario in the Park
-= Episode 7: Shadow Mario in the Park
+= Épisode 7 : Mario Ombre au parc
 
 Episode 7: Shadow Mario on the Loose
-= Episode 7: Shadow Mario on the Loose
+= Épisode 7 : Mario Ombre s'est échappé
 
 Episode 8: Fluff Festival Coin Hunt
 = Episode 8: Fluff Festival Coin Hunt
 
 Episode 8: Red Coins in the Hotel
-= Episode 8: Red Coins in the Hotel
+= Épisode 8 : Les pièces rouges de l'hôtel
 
 Episode 8: Roller Coaster Balloons
 = Episode 8: Roller Coaster Balloons
@@ -19197,7 +19197,7 @@ Episode 8: The Red Coin Fish
 = Episode 8: The Red Coin Fish
 
 Episode 8: The Red Coins of the Lake
-= Episode 8: The Red Coins of the Lake
+= Épisode 8 : Les pièces rouges du lac
 
 Episode 8: The Watermelon Festival
 = Episode 8: The Watermelon Festival
@@ -19221,13 +19221,13 @@ Figurines
 = Figurines
 
 Fill-Up Coupon obtained
-= Fill-Up Coupon obtained
+= Coupon de remplissage : obtenu
 
 Fire Element Medal
 = Fire Element Medal
 
 Fire Element Medal obtained
-= Fire Element Medal obtained
+= Médaille de l'élément feu : obtenu
 
 Fire Mountain
 = Fire Mountain
@@ -19239,22 +19239,22 @@ Flight Control Platform
 = Flight Control Platform
 
 Floating above the swinging ships
-= Floating above the swinging ships
+= Flotte au-dessus des bateaux balançoires
 
 Floating above the water near the shore
-= Floating above the water near the shore
+= Flotte au-dessus de l'eau près du rivage
 
 Floating above the water near the starting point
-= Floating above the water near the starting point
+= Flotte au-dessus de l'eau près du point de départ
 
 Floating in a vertical tunnel at the end of a climbing ledge
-= Floating in a vertical tunnel at the end of a climbing ledge
+= Flotte dans un tunnel vertical au bout d'un rebord à escalader
 
 Floating near a spinning platform
-= Floating near a spinning platform
+= Flotte près d'une plateforme tournante
 
 Floating on the side of a metal support
-= Floating on the side of a metal support
+= Flotte sur le côté d'un support métallique
 
 Floor Master
 = Floor Master
@@ -19308,34 +19308,34 @@ Gillian
 = Gillian
 
 Given by a dirty Noki near the lawn chairs
-= Given by a dirty Noki near the lawn chairs
+= Donné par un Noki sale près des transats
 
 Given by a dirty Noki near the left pool
-= Given by a dirty Noki near the left pool
+= Donné par un Noki sale près du bassin de gauche
 
 Given by a dirty Pianta
-= Given by a dirty Pianta
+= Donné par un Pianta sale
 
 Given by extinguishing the Pianta on fire
-= Given by extinguishing the Pianta on fire
+= En éteignant le Pianta en feu
 
 Given by the 3 bananas Pianta
-= Given by the 3 bananas Pianta
+= Donné par le Pianta aux 3 bananes
 
 Given by the 3 coconuts Pianta
-= Given by the 3 coconuts Pianta
+= Donné par le Pianta aux 3 noix de coco
 
 Given by the 3 durians Pianta
-= Given by the 3 durians Pianta
+= Donné par le Pianta aux 3 durians
 
 Given by the 3 pineapples Pianta
-= Given by the 3 pineapples Pianta
+= Donné par le Pianta aux 3 ananas
 
 Given by the dirty Pianta at the top of the wall
-= Given by the dirty Pianta at the top of the wall
+= Donné par le Pianta sale en haut du mur
 
 Goddess Tingle Statue obtained
-= Goddess Tingle Statue obtained
+= Statue de Tingle déesse : obtenu
 
 Gohdan, The Great Arbiter
 = Gohdan, The Great Arbiter
@@ -19350,7 +19350,7 @@ Gold Diamonds
 = Gold Diamonds
 
 Gold Mouse captured
-= Gold Mouse captured
+= Souris dorée capturée
 
 Golden Feather
 = Golden Feather
@@ -19374,13 +19374,13 @@ Green Chu Jelly
 = Green Chu Jelly
 
 Green Clockwork Soldier captured
-= Green Clockwork Soldier captured
+= Soldat mécanique vert capturé
 
 Green Jewels
 = Green Jewels
 
 Green Rupee obtained
-= Green Rupee obtained
+= Rubis vert : obtenu
 
 GumBoo
 = GumBoo
@@ -19392,25 +19392,25 @@ Gyorg
 = Gyorg
 
 Health (quarter hearts)
-= Health (quarter hearts)
+= Santé (quarts de cœur)
 
 Heart Container
 = Heart Container
 
 Heart Key to 1F Hallway obtained
-= Heart Key to 1F Hallway obtained
+= Obtenue : clé cœur (Couloir (1F))
 
 Heart Piece Location
 = Heart Piece Location
 
 Heart Piece obtained
-= Heart Piece obtained
+= Quart de cœur : obtenu
 
 Heart door to 1F Hallway unlocked
-= Heart door to 1F Hallway unlocked
+= Porte cœur déverrouillée : Couloir (1F)
 
 Heart door to 1F Hallway unsealed
-= Heart door to 1F Hallway unsealed
+= Porte cœur descellée : Couloir (1F)
 
 Hero's Bow
 = Hero's Bow
@@ -19422,34 +19422,34 @@ Hero's Flag
 = Hero's Flag
 
 Hidden in a wall near a climbable ledge above the second vase
-= Hidden in a wall near a climbable ledge above the second vase
+= Caché dans un mur près d'un rebord à escalader au-dessus du deuxième vase
 
 Hidden in a wall near a climbable ledge near the second vase
-= Hidden in a wall near a climbable ledge near the second vase
+= Caché dans un mur près d'un rebord à escalader près du deuxième vase
 
 Hidden in one of the set of seven brown tiles on the left side
-= Hidden in one of the set of seven brown tiles on the left side
+= Caché dans l'une des sept dalles brunes à gauche
 
 Hidden in one of the set of two alcoves on the very left side
-= Hidden in one of the set of two alcoves on the very left side
+= Caché dans l'une des deux alcôves tout à gauche
 
 Hidden in one of the set of two brown tiles on the left side
-= Hidden in one of the set of two brown tiles on the left side
+= Caché dans l'une des deux dalles brunes à gauche
 
 Hidden in one of the set of two brown tiles on the very left side
-= Hidden in one of the set of two brown tiles on the very left side
+= Caché dans l'une des deux dalles brunes tout à gauche
 
 Hidden in one of the three alcoves on the left side
-= Hidden in one of the three alcoves on the left side
+= Caché dans l'une des trois alcôves à gauche
 
 Hidden in one of the two vertival alcoves on the left side
-= Hidden in one of the two vertival alcoves on the left side
+= Caché dans l'une des deux alcôves verticales à gauche
 
 Hidden in the center of a tall wall
-= Hidden in the center of a tall wall
+= Caché au centre d'un grand mur
 
 Hidden inside a small alcove above the tall wall
-= Hidden inside a small alcove above the tall wall
+= Caché dans une petite alcôve au-dessus du grand mur
 
 Hollo
 = Hollo
@@ -19461,328 +19461,328 @@ Hurricane Spin
 = Hurricane Spin
 
 IN-credible Chart obtained
-= IN-credible Chart obtained
+= Carte IN-credible : obtenu
 
 Ice Element Medal
 = Ice Element Medal
 
 Ice Element Medal obtained
-= Ice Element Medal obtained
+= Médaille de l'élément glace : obtenu
 
 Ilari
 = Ilari
 
 In a doorway of the house with the balcony
-= In a doorway of the house with the balcony
+= Dans une porte de la maison au balcon
 
 In a tall grass area
-= In a tall grass area
+= Dans une zone de hautes herbes
 
 In an alcove above the 1-Up on the left side
-= In an alcove above the 1-Up on the left side
+= Dans une alcôve au-dessus du 1-Up à gauche
 
 In an alcove at the same height as the purple shell
-= In an alcove at the same height as the purple shell
+= Dans une alcôve à la hauteur de la carapace violette
 
 In an alcove below the platform next to the top of the waterfall
-= In an alcove below the platform next to the top of the waterfall
+= Dans une alcôve sous la plateforme près du haut de la cascade
 
 In an alcove to the left of the 1-Up
-= In an alcove to the left of the 1-Up
+= Dans une alcôve à gauche du 1-Up
 
 In one of the tower of the building
-= In one of the tower of the building
+= Dans l'une des tours du bâtiment
 
 In the air duct
-= In the air duct
+= Dans le conduit d'aération
 
 In the room below the breakable glass table
-= In the room below the breakable glass table
+= Dans la pièce sous la table en verre cassable
 
 In the room next to the crates room
-= In the room next to the crates room
+= Dans la pièce à côté de la salle des caisses
 
 In the room next to the storage room behind a poster
-= In the room next to the storage room behind a poster
+= Dans la pièce à côté de la réserve, derrière une affiche
 
 In the sewer near an island with the 3 coconuts Pianta
-= In the sewer near an island with the 3 coconuts Pianta
+= Dans les égouts près d'une île avec le Pianta aux 3 noix de coco
 
 In the sewer near the Corona Mountain entrance
-= In the sewer near the Corona Mountain entrance
+= Dans les égouts près de l'entrée de Corona Mountain
 
 In the sewer near the Noki Bay entrance
-= In the sewer near the Noki Bay entrance
+= Dans les égouts près de l'entrée de Noki Bay
 
-Inside a <span style='color: #768457;'>X</span> on a building near the fruit dispenser
-= Inside a <span style='color: #768457;'>X</span> on a building near the fruit dispenser
+Inside a X on a building near the fruit dispenser
+= Dans un X sur un bâtiment près du distributeur de fruits
 
-Inside a <span style='color: #768457;'>X</span> on the Ricco Tower
-= Inside a <span style='color: #768457;'>X</span> on the Ricco Tower
+Inside a X on the Ricco Tower
+= Dans un X sur la Ricco Tower
 
-Inside a <span style='color: red;'>M</span> above the entrance of the casino
-= Inside a <span style='color: red;'>M</span> above the entrance of the casino
+Inside a M above the entrance of the casino
+= Dans un M au-dessus de l'entrée du casino
 
-Inside a <span style='color: red;'>M</span> above the warehouse at the entrance
-= Inside a <span style='color: red;'>M</span> above the warehouse at the entrance
+Inside a M above the warehouse at the entrance
+= Dans un M au-dessus de l'entrepôt à l'entrée
 
-Inside a <span style='color: red;'>M</span> behind a crate near the Shine Gate
-= Inside a <span style='color: red;'>M</span> behind a crate near the Shine Gate
+Inside a M behind a crate near the Shine Gate
+= Dans un M derrière une caisse près du portail Soleil
 
-Inside a <span style='color: red;'>M</span> behind a crate on a roof
-= Inside a <span style='color: red;'>M</span> behind a crate on a roof
+Inside a M behind a crate on a roof
+= Dans un M derrière une caisse sur un toit
 
-Inside a <span style='color: red;'>M</span> behind the starting point
-= Inside a <span style='color: red;'>M</span> behind the starting point
+Inside a M behind the starting point
+= Dans un M derrière le point de départ
 
-Inside a <span style='color: red;'>M</span> in the air duct
-= Inside a <span style='color: red;'>M</span> in the air duct
+Inside a M in the air duct
+= Dans un M dans le conduit d'aération
 
-Inside a <span style='color: red;'>M</span> near a movable wall
-= Inside a <span style='color: red;'>M</span> near a movable wall
+Inside a M near a movable wall
+= Dans un M près d'un mur mobile
 
-Inside a <span style='color: red;'>M</span> near the water wall
-= Inside a <span style='color: red;'>M</span> near the water wall
+Inside a M near the water wall
+= Dans un M près du mur d'eau
 
-Inside a <span style='color: red;'>M</span> on a blue platform
-= Inside a <span style='color: red;'>M</span> on a blue platform
+Inside a M on a blue platform
+= Dans un M sur une plateforme bleue
 
-Inside a <span style='color: red;'>M</span> on a building near the Pinna Park cannon
-= Inside a <span style='color: red;'>M</span> on a building near the Pinna Park cannon
+Inside a M on a building near the Pinna Park cannon
+= Dans un M sur un bâtiment près du canon de Pinna Park
 
-Inside a <span style='color: red;'>M</span> on a ledge near the Sand Cabana
-= Inside a <span style='color: red;'>M</span> on a ledge near the Sand Cabana
+Inside a M on a ledge near the Sand Cabana
+= Dans un M sur une corniche près de la Sand Cabana
 
-Inside a <span style='color: red;'>M</span> on a ledge with palm trees
-= Inside a <span style='color: red;'>M</span> on a ledge with palm trees
+Inside a M on a ledge with palm trees
+= Dans un M sur une corniche avec des palmiers
 
-Inside a <span style='color: red;'>M</span> on a roof near the fruit dispenser
-= Inside a <span style='color: red;'>M</span> on a roof near the fruit dispenser
+Inside a M on a roof near the fruit dispenser
+= Dans un M sur un toit près du distributeur de fruits
 
-Inside a <span style='color: red;'>M</span> on a wall below the village
-= Inside a <span style='color: red;'>M</span> on a wall below the village
+Inside a M on a wall below the village
+= Dans un M sur un mur sous le village
 
-Inside a <span style='color: red;'>M</span> on a wall near the giant tree
-= Inside a <span style='color: red;'>M</span> on a wall near the giant tree
+Inside a M on a wall near the giant tree
+= Dans un M sur un mur près de l'arbre géant
 
-Inside a <span style='color: red;'>M</span> on the beach near the pool
-= Inside a <span style='color: red;'>M</span> on the beach near the pool
+Inside a M on the beach near the pool
+= Dans un M sur la plage près du bassin
 
-Inside a <span style='color: red;'>M</span> on the ceiling below the village
-= Inside a <span style='color: red;'>M</span> on the ceiling below the village
+Inside a M on the ceiling below the village
+= Dans un M au plafond sous le village
 
-Inside a <span style='color: red;'>M</span> on the floor near the Ricco Tower
-= Inside a <span style='color: red;'>M</span> on the floor near the Ricco Tower
+Inside a M on the floor near the Ricco Tower
+= Dans un M au sol près de la Ricco Tower
 
-Inside a <span style='color: red;'>M</span> on the floor near the golden mushroom
-= Inside a <span style='color: red;'>M</span> on the floor near the golden mushroom
+Inside a M on the floor near the golden mushroom
+= Dans un M au sol près du champignon doré
 
-Inside a <span style='color: red;'>M</span> on the floor of a ship
-= Inside a <span style='color: red;'>M</span> on the floor of a ship
+Inside a M on the floor of a ship
+= Dans un M sur le pont d'un bateau
 
-Inside a <span style='color: red;'>M</span> on the floor of the wall near the wooden wheel
-= Inside a <span style='color: red;'>M</span> on the floor of the wall near the wooden wheel
+Inside a M on the floor of the wall near the wooden wheel
+= Dans un M au pied du mur près de la roue en bois
 
-Inside a <span style='color: red;'>M</span> on the side of a ship
-= Inside a <span style='color: red;'>M</span> on the side of a ship
+Inside a M on the side of a ship
+= Dans un M sur le flanc d'un bateau
 
-Inside a <span style='color: red;'>M</span> on the third floor
-= Inside a <span style='color: red;'>M</span> on the third floor
+Inside a M on the third floor
+= Dans un M au troisième étage
 
-Inside a <span style='color: red;'>M</span> on the towers building
-= Inside a <span style='color: red;'>M</span> on the towers building
+Inside a M on the towers building
+= Dans un M sur le bâtiment aux tours
 
-Inside a <span style='color: red;'>M</span> on the wall near the wooden wheel
-= Inside a <span style='color: red;'>M</span> on the wall near the wooden wheel
+Inside a M on the wall near the wooden wheel
+= Dans un M sur le mur près de la roue en bois
 
-Inside a <span style='color: red;'>M</span> on the wall of a building near the fruit dispenser
-= Inside a <span style='color: red;'>M</span> on the wall of a building near the fruit dispenser
+Inside a M on the wall of a building near the fruit dispenser
+= Dans un M sur le mur d'un bâtiment près du distributeur de fruits
 
-Inside a <span style='color: red;'>M</span> on the wall with the orange arch
-= Inside a <span style='color: red;'>M</span> on the wall with the orange arch
+Inside a M on the wall with the orange arch
+= Dans un M sur le mur à l'arche orange
 
-Inside a <span style='color: red;'>M</span> on the warehouse at the entrance
-= Inside a <span style='color: red;'>M</span> on the warehouse at the entrance
+Inside a M on the warehouse at the entrance
+= Dans un M sur l'entrepôt à l'entrée
 
-Inside a <span style='color: red;'>M</span> on the windmill
-= Inside a <span style='color: red;'>M</span> on the windmill
+Inside a M on the windmill
+= Dans un M sur le moulin
 
-Inside a <span style='color: red;'>M</span> to the right of the hotel
-= Inside a <span style='color: red;'>M</span> to the right of the hotel
+Inside a M to the right of the hotel
+= Dans un M à droite de l'hôtel
 
-Inside a <span style='color: red;'>X</span> on a wall near the boathouse
-= Inside a <span style='color: red;'>X</span> on a wall near the boathouse
+Inside a X on a wall near the boathouse
+= Dans un X sur un mur près du hangar à bateaux
 
-Inside a <span style='color: red;'>X</span> on the Bianco Hills statue
-= Inside a <span style='color: red;'>X</span> on the Bianco Hills statue
+Inside a X on the Bianco Hills statue
+= Dans un X sur la statue de Bianco Hills
 
-Inside a <span style='color: red;'>X</span> on the mouth of the Pianta tree
-= Inside a <span style='color: red;'>X</span> on the mouth of the Pianta tree
+Inside a X on the mouth of the Pianta tree
+= Dans un X sur la bouche de l'arbre Pianta
 
-Inside a <span style='color: red;'>X</span> on the second floor
-= Inside a <span style='color: red;'>X</span> on the second floor
+Inside a X on the second floor
+= Dans un X au deuxième étage
 
-Inside a <span style='color: red;'>X</span> on the third floor
-= Inside a <span style='color: red;'>X</span> on the third floor
+Inside a X on the third floor
+= Dans un X au troisième étage
 
-Inside a <span style='color: red;'>X</span> on the wall in the small alcove
-= Inside a <span style='color: red;'>X</span> on the wall in the small alcove
+Inside a X on the wall in the small alcove
+= Dans un X sur le mur dans la petite alcôve
 
-Inside a <span style='color: red;'>X</span> on the wall near the pool
-= Inside a <span style='color: red;'>X</span> on the wall near the pool
+Inside a X on the wall near the pool
+= Dans un X sur le mur près du bassin
 
-Inside a <span style='color: red;'>X</span> on the wall other side of the small alcove
-= Inside a <span style='color: red;'>X</span> on the wall other side of the small alcove
+Inside a X on the wall other side of the small alcove
+= Dans un X sur le mur de l'autre côté de la petite alcôve
 
-Inside a <span style='color: red;'>△</span> at the Ferris wheel
-= Inside a <span style='color: red;'>△</span> at the Ferris wheel
+Inside a △ at the Ferris wheel
+= Dans un △ à la grande roue
 
-Inside a <span style='color: red;'>△</span> on a wall near a swing
-= Inside a <span style='color: red;'>△</span> on a wall near a swing
+Inside a △ on a wall near a swing
+= Dans un △ sur un mur près d'une balançoire
 
-Inside a <span style='color: red;'>△</span> on a wall near the hot spring
-= Inside a <span style='color: red;'>△</span> on a wall near the hot spring
+Inside a △ on a wall near the hot spring
+= Dans un △ sur un mur près de la source chaude
 
-Inside a <span style='color: red;'>△</span> on the first floor
-= Inside a <span style='color: red;'>△</span> on the first floor
+Inside a △ on the first floor
+= Dans un △ au premier étage
 
-Inside a <span style='color: red;'>△</span> on the ledge with a banana
-= Inside a <span style='color: red;'>△</span> on the ledge with a banana
+Inside a △ on the ledge with a banana
+= Dans un △ sur la corniche avec une banane
 
-Inside a <span style='color: red;'>△</span> on the left side of the beach
-= Inside a <span style='color: red;'>△</span> on the left side of the beach
+Inside a △ on the left side of the beach
+= Dans un △ à gauche de la plage
 
-Inside a <span style='color: red;'>△</span> on the right side of the beach
-= Inside a <span style='color: red;'>△</span> on the right side of the beach
+Inside a △ on the right side of the beach
+= Dans un △ à droite de la plage
 
-Inside a <span style='color: red;'>△</span> on the second floor
-= Inside a <span style='color: red;'>△</span> on the second floor
+Inside a △ on the second floor
+= Dans un △ au deuxième étage
 
-Inside a <span style='color: red;'>◯</span> near the mudboat rental
-= Inside a <span style='color: red;'>◯</span> near the mudboat rental
+Inside a ◯ near the mudboat rental
+= Dans un ◯ près de la location de bateaux de boue
 
-Inside a <span style='color: red;'>◯</span> near the starting point
-= Inside a <span style='color: red;'>◯</span> near the starting point
+Inside a ◯ near the starting point
+= Dans un ◯ près du point de départ
 
-Inside a <span style='color: red;'>◯</span> on the floor of the Ferris wheel axe
-= Inside a <span style='color: red;'>◯</span> on the floor of the Ferris wheel axe
+Inside a ◯ on the floor of the Ferris wheel axe
+= Dans un ◯ au sol de l'axe de la grande roue
 
-Inside a <span style='color: red;'>◯</span> on the house with the balcony
-= Inside a <span style='color: red;'>◯</span> on the house with the balcony
+Inside a ◯ on the house with the balcony
+= Dans un ◯ sur la maison au balcon
 
-Inside a <span style='color: red;'>◯</span> on the side of the Ferris wheel axe
-= Inside a <span style='color: red;'>◯</span> on the side of the Ferris wheel axe
+Inside a ◯ on the side of the Ferris wheel axe
+= Dans un ◯ sur le côté de l'axe de la grande roue
 
-Inside a <span style='color: red;'>◯</span> on the towers building
-= Inside a <span style='color: red;'>◯</span> on the towers building
+Inside a ◯ on the towers building
+= Dans un ◯ sur le bâtiment aux tours
 
 Inside a basket near the entrance
-= Inside a basket near the entrance
+= Dans un panier près de l'entrée
 
 Inside a basket on the beach
-= Inside a basket on the beach
+= Dans un panier sur la plage
 
 Inside a blue shine outline near the cannon
-= Inside a blue shine outline near the cannon
+= Dans un contour de soleil bleu près du canon
 
 Inside a blue shine outline near the sunflowers
-= Inside a blue shine outline near the sunflowers
+= Dans un contour de soleil bleu près des tournesols
 
 Inside a blue shine outline on the wall near the Ricco Tower
-= Inside a blue shine outline on the wall near the Ricco Tower
+= Dans un contour de soleil bleu sur le mur près de la Ricco Tower
 
 Inside a book
-= Inside a book
+= Dans un livre
 
 Inside a bookshelf
-= Inside a bookshelf
+= Dans une bibliothèque
 
 Inside a bucket
-= Inside a bucket
+= Dans un seau
 
 Inside a building with the breakable window
-= Inside a building with the breakable window
+= Dans un bâtiment à la fenêtre cassable
 
 Inside a ceiling fan
-= Inside a ceiling fan
+= Dans un ventilateur de plafond
 
 Inside a ceiling light
-= Inside a ceiling light
+= Dans un plafonnier
 
 Inside a chandelier
-= Inside a chandelier
+= Dans un lustre
 
 Inside a chest
-= Inside a chest
+= Dans un coffre
 
 Inside a crate in the room below the storage room
-= Inside a crate in the room below the storage room
+= Dans une caisse dans la pièce sous la réserve
 
 Inside a crate near the Ricco Tower
-= Inside a crate near the Ricco Tower
+= Dans une caisse près de la Ricco Tower
 
 Inside a cubboard
-= Inside a cubboard
+= Dans un placard
 
 Inside a cup
-= Inside a cup
+= Dans une tasse
 
 Inside a cupboard
-= Inside a cupboard
+= Dans un placard
 
 Inside a drawer
-= Inside a drawer
+= Dans un tiroir
 
 Inside a green cage near the swinging ships
-= Inside a green cage near the swinging ships
+= Dans une cage verte près des bateaux balançoires
 
 Inside a gutter
-= Inside a gutter
+= Dans une gouttière
 
 Inside a jar
-= Inside a jar
+= Dans une jarre
 
 Inside a oven
-= Inside a oven
+= Dans un four
 
 Inside a sand shine outline in the sand near surfboards
-= Inside a sand shine outline in the sand near surfboards
+= Dans un contour de soleil dans le sable près des planches de surf
 
 Inside a sand shine outline near the Sand Cabana
-= Inside a sand shine outline near the Sand Cabana
+= Dans un contour de soleil dans le sable près de la Sand Cabana
 
 Inside a sand shine outline near the Surf Cabana
-= Inside a sand shine outline near the Surf Cabana
+= Dans un contour de soleil dans le sable près de la Surf Cabana
 
 Inside a sand shine outline on the peninsula
-= Inside a sand shine outline on the peninsula
+= Dans un contour de soleil dans le sable sur la péninsule
 
 Inside a shine drawing in the sand near the lighthouse
-= Inside a shine drawing in the sand near the lighthouse
+= Dans un dessin de soleil dans le sable près du phare
 
 Inside a statue
-= Inside a statue
+= Dans une statue
 
 Inside a torch
-= Inside a torch
+= Dans une torche
 
 Inside a trophy
-= Inside a trophy
+= Dans un trophée
 
 Inside a vase
-= Inside a vase
+= Dans un vase
 
 Inside a wardrobe
-= Inside a wardrobe
+= Dans une armoire
 
 Inside an ice cube on the Delfino Airstrip
-= Inside an ice cube on the Delfino Airstrip
+= Dans un glaçon sur le Delfino Airstrip
 
 Inside the green shell on the Clam Cups ride
-= Inside the green shell on the Clam Cups ride
+= Dans la carapace verte du manège Clam Cups
 
 Inside the jail
-= Inside the jail
+= Dans la prison
 
 Introduction
 = Introduction
@@ -19821,76 +19821,76 @@ Keese & Fire Keese
 = Keese & Fire Keese
 
 Key to 1F Ball Room obtained
-= Key to 1F Ball Room obtained
+= Clé obtenue : Salle de bal (1F)
 
 Key to 1F Billiards Room obtained
-= Key to 1F Billiards Room obtained
+= Clé obtenue : Salle de billard (1F)
 
 Key to 1F Conservatory obtained
-= Key to 1F Conservatory obtained
+= Clé obtenue : Jardin d'hiver (1F)
 
 Key to 1F Courtyard obtained
-= Key to 1F Courtyard obtained
+= Clé obtenue : Cour (1F)
 
 Key to 1F Dining Room obtained
-= Key to 1F Dining Room obtained
+= Clé obtenue : Salle à manger (1F)
 
 Key to 1F Fortune-teller's Room obtained
-= Key to 1F Fortune-teller's Room obtained
+= Clé obtenue : Salle de la voyante (1F)
 
 Key to 1F Laundry Room obtained
-= Key to 1F Laundry Room obtained
+= Clé obtenue : Buanderie (1F)
 
 Key to 1F Stairs to 2F obtained
-= Key to 1F Stairs to 2F obtained
+= Clé obtenue : Escalier vers 2F (1F)
 
 Key to 1F Storage Room obtained
-= Key to 1F Storage Room obtained
+= Clé obtenue : Débarras (1F)
 
 Key to 2F Anteroom obtained
-= Key to 2F Anteroom obtained
+= Clé obtenue : Antichambre (2F)
 
 Key to 2F Master Bedroom obtained
-= Key to 2F Master Bedroom obtained
+= Clé obtenue : Chambre principale (2F)
 
 Key to 2F Parlor obtained
-= Key to 2F Parlor obtained
+= Clé obtenue : Petit salon (2F)
 
 Key to 2F Sitting Room obtained
-= Key to 2F Sitting Room obtained
+= Clé obtenue : Salle de séjour (2F)
 
 Key to 2F The Twins' Room obtained
-= Key to 2F The Twins' Room obtained
+= Clé obtenue : Chambre des jumeaux (2F)
 
 Key to 2F West Hallway obtained
-= Key to 2F West Hallway obtained
+= Clé obtenue : Couloir ouest (2F)
 
 Key to 3F Armory obtained
-= Key to 3F Armory obtained
+= Clé obtenue : Armurerie (3F)
 
 Key to 3F Balcony obtained
-= Key to 3F Balcony obtained
+= Clé obtenue : Balcon (3F)
 
 Key to 3F Clockwork Room obtained
-= Key to 3F Clockwork Room obtained
+= Clé obtenue : Salle des automates (3F)
 
 Key to 3F Safari Room obtained
-= Key to 3F Safari Room obtained
+= Clé obtenue : Salle safari (3F)
 
 Key to 3F The Artist's Studio obtained
-= Key to 3F The Artist's Studio obtained
+= Clé obtenue : Atelier de l'artiste (3F)
 
 Key to BF Breaker Room obtained
-= Key to BF Breaker Room obtained
+= Clé obtenue : Salle du disjoncteur (BF)
 
 Key to BF Cellar obtained
-= Key to BF Cellar obtained
+= Clé obtenue : Cave (BF)
 
 Key to BF Cold Storage obtained
-= Key to BF Cold Storage obtained
+= Clé obtenue : Chambre froide (BF)
 
 Key to BF Pipe Room obtained
-= Key to BF Pipe Room obtained
+= Clé obtenue : Salle des tuyaux (BF)
 
 King of Hyrule
 = King of Hyrule
@@ -19935,10 +19935,10 @@ Little Boo Peep
 = Little Boo Peep
 
 Location unlocked
-= Location unlocked
+= Lieu débloqué
 
 Location visited
-= Location visited
+= Lieu visité
 
 Loot the Sailor
 = Loot the Sailor
@@ -20322,34 +20322,34 @@ Mario's Glove
 = Mario's Glove
 
 Mario's Glove obtained
-= Mario's Glove obtained
+= Gant de Mario : obtenu
 
 Mario's Hat
 = Mario's Hat
 
 Mario's Hat obtained
-= Mario's Hat obtained
+= Casquette de Mario : obtenu
 
 Mario's Letter
 = Mario's Letter
 
 Mario's Letter obtained
-= Mario's Letter obtained
+= Lettre de Mario : obtenu
 
 Mario's Shoe
 = Mario's Shoe
 
 Mario's Shoe obtained
-= Mario's Shoe obtained
+= Chaussure de Mario : obtenu
 
 Mario's Star
 = Mario's Star
 
 Mario's Star obtained
-= Mario's Star obtained
+= Étoile de Mario : obtenu
 
 Max health (quarter hearts; the lowest two bits count heart pieces)
-= Max health (quarter hearts; the lowest two bits count heart pieces)
+= Santé max. (quarts de cœur ; les deux bits de poids faible comptent les fragments de cœur)
 
 Medium Pearl
 = Medium Pearl
@@ -20409,28 +20409,28 @@ Near Chu Jelly Juice Shop
 = Near Chu Jelly Juice Shop
 
 Near the Hall of Wealth
-= Near the Hall of Wealth
+= Près de la salle des richesses
 
 New Game +
 = New Game +
 
 Next to Sam's bench
-= Next to Sam's bench
+= À côté du banc de Sam
 
 Next to a bookshelf
-= Next to a bookshelf
+= À côté d'une bibliothèque
 
 Next to a fireplace
-= Next to a fireplace
+= À côté d'une cheminée
 
 Next to the counter
-= Next to the counter
+= À côté du comptoir
 
 Next to the door
-= Next to the door
+= À côté de la porte
 
 Next to the stairs
-= Next to the stairs
+= À côté de l'escalier
 
 Niko
 = Niko
@@ -20454,52 +20454,52 @@ Olivio
 = Olivio
 
 On a blue scaffolding above a rotating crane
-= On a blue scaffolding above a rotating crane
+= Sur un échafaudage bleu au-dessus d'une grue rotative
 
 On a blue scaffolding above a ship
-= On a blue scaffolding above a ship
+= Sur un échafaudage bleu au-dessus d'un bateau
 
 On a ledge at the back of the second floor of the hotel
-= On a ledge at the back of the second floor of the hotel
+= Sur une corniche au fond du deuxième étage de l'hôtel
 
 On a ledge near the towers building
-= On a ledge near the towers building
+= Sur une corniche près du bâtiment aux tours
 
 On a platform at the top of a palm tree
-= On a platform at the top of a palm tree
+= Sur une plateforme au sommet d'un palmier
 
 On a shelf
-= On a shelf
+= Sur une étagère
 
 On a table
-= On a table
+= Sur une table
 
 On the ceiling of a hut
-= On the ceiling of a hut
+= Au plafond d'une hutte
 
 On the ceiling of the Sand Cabana
-= On the ceiling of the Sand Cabana
+= Au plafond de la Sand Cabana
 
 On the first platform
-= On the first platform
+= Sur la première plateforme
 
 On the ground
-= On the ground
+= Au sol
 
 On the highest platform near the Ricco Tower
-= On the highest platform near the Ricco Tower
+= Sur la plus haute plateforme près de la Ricco Tower
 
 On the highest rope at the end of the amphitheater path
-= On the highest rope at the end of the amphitheater path
+= Sur la plus haute corde au bout du chemin de l'amphithéâtre
 
 On the ledge of a pillar near the pool
-= On the ledge of a pillar near the pool
+= Sur le rebord d'un pilier près du bassin
 
 On the pillar near the two clouds
-= On the pillar near the two clouds
+= Sur le pilier près des deux nuages
 
 On the swinging ships support
-= On the swinging ships support
+= Sur le support des bateaux balançoires
 
 Orca
 = Orca
@@ -20520,7 +20520,7 @@ Picto Box
 = Picto Box
 
 Pink Clockwork Soldier captured
-= Pink Clockwork Soldier captured
+= Soldat mécanique rose capturé
 
 Pinwheel
 = Pinwheel
@@ -20529,16 +20529,16 @@ Pirate's Charm
 = Pirate's Charm
 
 Plant opened
-= Plant opened
+= Plante ouverte
 
 Plant watered on Area 2
-= Plant watered on Area 2
+= Plante arrosée dans la zone 2
 
 Plant watered on Area 3
-= Plant watered on Area 3
+= Plante arrosée dans la zone 3
 
 Plant watered on Area 4
-= Plant watered on Area 4
+= Plante arrosée dans la zone 4
 
 Poe
 = Poe
@@ -20550,7 +20550,7 @@ Postbox
 = Boîte aux lettres
 
 Postbox is wriggling
-= Postbox is wriggling
+= La boîte aux lettres gigote
 
 Postman Statue
 = Postman Statue
@@ -20604,19 +20604,19 @@ Red Jewels
 = Red Jewels
 
 Red Rupee obtained
-= Red Rupee obtained
+= Rubis rouge : obtenu
 
 River freezed
-= River freezed
+= Rivière gelée
 
 Rock Spire Isle: Purchased from Beedle
-= Rock Spire Isle: Purchased from Beedle
+= Rock Spire Isle : acheté à Beedle
 
 Rocket Nozzle unlocked
-= Rocket Nozzle unlocked
+= Buse fusée débloquée
 
 Room upside down
-= Room upside down
+= Pièce à l'envers
 
 Rose
 = Rose
@@ -20670,13 +20670,13 @@ Secret: Episode 6 Red Coins Challenge
 = Secret: Episode 6 Red Coins Challenge
 
 Secret: Episode 8 Spray the Sun
-= Secret: Episode 8 Spray the Sun
+= Secret : épisode 8, arrosez le soleil
 
 Secret: On the wall of Hidden Stairs
-= Secret: On the wall of Hidden Stairs
+= Secret : sur le mur de l'escalier caché
 
 Secret: Spray the Golden Bird
-= Secret: Spray the Golden Bird
+= Secret : arrosez l'oiseau doré
 
 Seen
 = Vus
@@ -22395,19 +22395,19 @@ Songs
 = Chansons
 
 Spade Key to BF Secret Altar obtained
-= Spade Key to BF Secret Altar obtained
+= Obtenue : clé pique (Autel secret (BF))
 
 Spade door to BF North Hallway unlocked
-= Spade door to BF North Hallway unlocked
+= Porte pique déverrouillée : Couloir nord (BF)
 
 Spade door to BF Secret Altar unlocked
-= Spade door to BF Secret Altar unlocked
+= Porte pique déverrouillée : Autel secret (BF)
 
 Spade door to BF Secret Altar unsealed
-= Spade door to BF Secret Altar unsealed
+= Porte pique descellée : Autel secret (BF)
 
 Speedy Spirit captured / escaped
-= Speedy Spirit captured / escaped
+= Esprit rapide capturé / échappé
 
 Spoils Bag
 = Spoils Bag
@@ -22461,7 +22461,7 @@ Tingle
 = Tingle
 
 Tingle Chest appeared
-= Tingle Chest appeared
+= Le coffre de Tingle est apparu
 
 Tingle Island
 = Tingle Island
@@ -22470,34 +22470,34 @@ Tingle Tuner
 = Tingle Tuner
 
 To the left of Zunari's Shop
-= To the left of Zunari's Shop
+= À gauche de la boutique de Zunari
 
 To the left of the blackboard
-= To the left of the blackboard
+= À gauche du tableau noir
 
 To the left of the door
-= To the left of the door
+= À gauche de la porte
 
 To the left of the stage
-= To the left of the stage
+= À gauche de la scène
 
 To the right of Zunari's Shop
-= To the right of Zunari's Shop
+= À droite de la boutique de Zunari
 
 To the right of the blackboard
-= To the right of the blackboard
+= À droite du tableau noir
 
 To the right of the door
-= To the right of the door
+= À droite de la porte
 
 To the right of the stage
-= To the right of the stage
+= À droite de la scène
 
 Toad reassured
-= Toad reassured
+= Toad rassuré
 
 Tombstone is glowing
-= Tombstone is glowing
+= La pierre tombale brille
 
 Tott
 = Tott
@@ -22512,7 +22512,7 @@ Treasures
 = Trésors
 
 Turbo Nozzle unlocked
-= Turbo Nozzle unlocked
+= Turbobuse débloquée
 
 Turboo
 = Turboo
@@ -22524,31 +22524,31 @@ UnderBoo
 = UnderBoo
 
 Underwater below a red platform with an arrow
-= Underwater below a red platform with an arrow
+= Sous l'eau, sous une plateforme rouge avec une flèche
 
 Underwater below the waterfall
-= Underwater below the waterfall
+= Sous l'eau, sous la cascade
 
 Underwater following a school of blue fish
-= Underwater following a school of blue fish
+= Sous l'eau, en suivant un banc de poissons bleus
 
 Underwater following a school of red fish
-= Underwater following a school of red fish
+= Sous l'eau, en suivant un banc de poissons rouges
 
 Underwater near the island with palm trees
-= Underwater near the island with palm trees
+= Sous l'eau près de l'île aux palmiers
 
 Underwater near the wooden planks in the river
-= Underwater near the wooden planks in the river
+= Sous l'eau près des planches de bois dans la rivière
 
 Underwater on the left side of the windmill
-= Underwater on the left side of the windmill
+= Sous l'eau à gauche du moulin
 
 Underwater on the right side of the beach
-= Underwater on the right side of the beach
+= Sous l'eau à droite de la plage
 
 Underwater on the right side of the windmill
-= Underwater on the right side of the windmill
+= Sous l'eau à droite du moulin
 
 Valoo
 = Valoo
@@ -22557,16 +22557,16 @@ Visited
 = Visited
 
 Walls fade away
-= Walls fade away
+= Les murs s'estompent
 
 Water Element Medal
 = Water Element Medal
 
 Water Element Medal obtained
-= Water Element Medal obtained
+= Médaille de l'élément eau : obtenu
 
 Waterfall stopped
-= Waterfall stopped
+= Cascade arrêtée
 
 Wild Pig
 = Wild Pig
@@ -22584,7 +22584,7 @@ Wind's Requiem
 = Wind's Requiem
 
 Windfall Island: Received from Mila
-= Windfall Island: Received from Mila
+= Windfall Island : reçu de Mila
 
 Windfall's Gang of Boys, The Killer Bees
 = Windfall's Gang of Boys, The Killer Bees
@@ -22593,7 +22593,7 @@ Wizzrobe
 = Wizzrobe
 
 Yoshi unlocked
-= Yoshi unlocked
+= Yoshi débloqué
 
 Zephos & Cyclos
 = Zephos & Cyclos
@@ -22763,10 +22763,10 @@ Kazuya
 = Kazuya
 
 Kick 13 level 1
-= Kick 13 level 1
+= Kick 13, niveau 1
 
 Kick 13 level 2
-= Kick 13 level 2
+= Kick 13, niveau 2
 
 King
 = King
@@ -22796,10 +22796,10 @@ Maximum health (units of 100)
 = Santé maximale (en centaines)
 
 Meteor level 1
-= Meteor level 1
+= Meteor, niveau 1
 
 Meteor level 2
-= Meteor level 2
+= Meteor, niveau 2
 
 Michelle
 = Michelle
@@ -22970,10 +22970,10 @@ Sound output
 = Sortie audio
 
 Stringer level 1
-= Stringer level 1
+= Stringer, niveau 1
 
 Stringer level 2
-= Stringer level 2
+= Stringer, niveau 2
 
 Stylish
 = Stylish
@@ -23015,10 +23015,10 @@ Versus wins
 = Victoires en versus
 
 Vortex level 1
-= Vortex level 1
+= Vortex, niveau 1
 
 Vortex level 2
-= Vortex level 2
+= Vortex, niveau 2
 
 Wang
 = Wang

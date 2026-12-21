@@ -10582,7 +10582,7 @@ Skills: points added
 = スキル：追加ポイント
 
 Slab revolvers
-= Slab revolvers
+= Slabリボルバー
 
 Sleaze
 = Sleaze
@@ -12824,7 +12824,7 @@ A-Class License
 = A-Class License
 
 A-Class License final test
-= A-Class License final test
+= Aライセンス最終試験
 
 Advanced Techniques
 = Advanced Techniques
@@ -12839,7 +12839,7 @@ All-night II
 = All-night II
 
 Autumn Ring time trial
-= Autumn Ring time trial
+= Autumn Ring：タイムトライアル
 
 Autumn Ring-Mini
 = Autumn Ring-Mini
@@ -12848,43 +12848,43 @@ B-Class License
 = B-Class License
 
 B-Class License final test
-= B-Class License final test
+= Bライセンス最終試験
 
 Basics of cornering 1
-= Basics of cornering 1
+= コーナリングの基本1
 
 Basics of cornering 2
-= Basics of cornering 2
+= コーナリングの基本2
 
 Basics of cornering 3
-= Basics of cornering 3
+= コーナリングの基本3
 
 Basics of multiple cornering 1
-= Basics of multiple cornering 1
+= 連続コーナーの基本1
 
 Basics of multiple cornering 2
-= Basics of multiple cornering 2
+= 連続コーナーの基本2
 
 Boulder Dash gem
-= Boulder Dash gem
+= Boulder Dash：ジェム
 
 Boulders gem
-= Boulders gem
+= Boulders：ジェム
 
 Castle Machinery gem
-= Castle Machinery gem
+= Castle Machinery：ジェム
 
 Clubman Cup
 = Clubman Cup
 
 Cortex Power gem
-= Cortex Power gem
+= Cortex Power：ジェム
 
 Deep Forest
 = Deep Forest
 
 Deep Forest time trial
-= Deep Forest time trial
+= Deep Forest：タイムトライアル
 
 FF Cars
 = FF Cars
@@ -12893,10 +12893,10 @@ FR Cars
 = FR Cars
 
 Fumbling in the Dark gem
-= Fumbling in the Dark gem
+= Fumbling in the Dark：ジェム
 
 Fumbling in the Dark key
-= Fumbling in the Dark key
+= Fumbling in the Dark：カギ
 
 GT Cup
 = GT Cup
@@ -12908,7 +12908,7 @@ GT World Cup
 = GT World Cup
 
 Generator Room gem
-= Generator Room gem
+= Generator Room：ジェム
 
 Grand Valley
 = Grand Valley
@@ -12917,7 +12917,7 @@ Grand Valley East
 = Grand Valley East
 
 Grand Valley time trial
-= Grand Valley time trial
+= Grand Valley：タイムトライアル
 
 Gravity
 = Gravity
@@ -12932,31 +12932,31 @@ Handling Multiple Corners 3
 = Handling Multiple Corners 3
 
 Heavy Machinery gem
-= Heavy Machinery gem
+= Heavy Machinery：ジェム
 
 High Speed Ring
 = High Speed Ring
 
 High Speed Ring time trial
-= High Speed Ring time trial
+= High Speed Ring：タイムトライアル
 
 Hog Wild gem
-= Hog Wild gem
+= Hog Wild：ジェム
 
 IA-Class License
 = IA-Class License
 
 IA-Class License final test
-= IA-Class License final test
+= IAライセンス最終試験
 
 Jaws of Darkness gem
-= Jaws of Darkness gem
+= Jaws of Darkness：ジェム
 
 Jungle Rollers gem
-= Jungle Rollers gem
+= Jungle Rollers：ジェム
 
 Lights Out gem
-= Lights Out gem
+= Lights Out：ジェム
 
 Lightweight Cars
 = Lightweight Cars
@@ -12965,10 +12965,10 @@ Megaspeed
 = Megaspeed
 
 N. Sanity Beach gem
-= N. Sanity Beach gem
+= N. Sanity Beach：ジェム
 
 Native Fortress gem
-= Native Fortress gem
+= Native Fortress：ジェム
 
 Normal Cars
 = Normal Cars
@@ -12983,19 +12983,19 @@ Practical Cornering 3
 = Practical Cornering 3
 
 Road to Nowhere gem
-= Road to Nowhere gem
+= Road to Nowhere：ジェム
 
 Rolling Stones gem
-= Rolling Stones gem
+= Rolling Stones：ジェム
 
 SS Route 11 time trial
-= SS Route 11 time trial
+= SS Route 11：タイムトライアル
 
 SS Route 5 time trial
-= SS Route 5 time trial
+= SS Route 5：タイムトライアル
 
 Slippery Climb gem
-= Slippery Climb gem
+= Slippery Climb：ジェム
 
 Special Event
 = Special Event
@@ -13004,10 +13004,10 @@ Spot Race
 = Spot Race
 
 Starting and stopping 1
-= Starting and stopping 1
+= 発進と停止1
 
 Starting and stopping 2
-= Starting and stopping 2
+= 発進と停止2
 
 Stop
 = Stop
@@ -13016,31 +13016,31 @@ Sunday Cup
 = Sunday Cup
 
 Sunset Vista gem
-= Sunset Vista gem
+= Sunset Vista：ジェム
 
 Temple Ruins gem
-= Temple Ruins gem
+= Temple Ruins：ジェム
 
 The Great Gate gem
-= The Great Gate gem
+= The Great Gate：ジェム
 
 The High Road gem
-= The High Road gem
+= The High Road：ジェム
 
 The Lab gem
-= The Lab gem
+= The Lab：ジェム
 
 The Lost City gem
-= The Lost City gem
+= The Lost City：ジェム
 
 Toxic Waste gem
-= Toxic Waste gem
+= Toxic Waste：ジェム
 
 Trial Mountain
 = Trial Mountain
 
 Trial Mountain time trial
-= Trial Mountain time trial
+= Trial Mountain：タイムトライアル
 
 Tuned Cars
 = Tuned Cars
@@ -13055,16 +13055,16 @@ US v Japan
 = US v Japan
 
 Up the Creek gem
-= Up the Creek gem
+= Up the Creek：ジェム
 
 Upstream gem
-= Upstream gem
+= Upstream：ジェム
 
 Whole Dog gem
-= Whole Dog gem
+= Whole Dog：ジェム
 
 Whole Dog key
-= Whole Dog key
+= Whole Dog：カギ
 
 <id>-<n>-CharacterData.sav in %LOCALAPPDATA%\\Frontiers\\Saved\\SaveGames. The save is an Unreal file holding the whole character as JSON text; it is opened and written back as that string. Close the game first.
 = %LOCALAPPDATA%\Frontiers\Saved\SaveGames 内の <id>-<n>-CharacterData.sav。セーブはキャラクター全体をJSONテキストとして保持するUnrealファイルで、その文字列として開き、書き戻されます。先にゲームを閉じてください。
@@ -14640,7 +14640,7 @@ Lumafly Lantern
 = Lumafly Lantern
 
 Lumina from Colours of Lumina
-= Lumina from Colours of Lumina
+= ルミナの色から得たルミナ
 
 Lump of Fat Wax
 = Lump of Fat Wax
@@ -14846,7 +14846,7 @@ NPCs
 = NPC
 
 Nail arts
-= Nail arts
+= 秘剣
 
 Nailmaster's Glory
 = Nailmaster's Glory
@@ -15383,7 +15383,7 @@ Silk hearts
 = Silk hearts
 
 Silk spool
-= Silk spool
+= シルクの糸巻き
 
 Silver
 = 銀
@@ -15527,7 +15527,7 @@ Spirit Emblem capacity
 = Spirit Emblemの容量
 
 Spool fragments
-= Spool fragments
+= 糸巻きのかけら
 
 Spore Shroom
 = Spore Shroom
@@ -18167,13 +18167,13 @@ solid
 = 09 Sue Pea
 
 10 Blue Coins exchanged
-= 10 Blue Coins exchanged
+= 青コイン10枚を交換済み
 
 10 The Floating Whirlindas
 = 10 The Floating Whirlindas
 
 100 Blue Coins exchanged
-= 100 Blue Coins exchanged
+= 青コイン100枚を交換済み
 
 100 Coins
 = 100 Coins
@@ -18182,142 +18182,142 @@ solid
 = 11 Mr. Luggs
 
 110 Blue Coins exchanged
-= 110 Blue Coins exchanged
+= 青コイン110枚を交換済み
 
 12 Jarvis
 = 12 Jarvis
 
 120 Blue Coins exchanged
-= 120 Blue Coins exchanged
+= 青コイン120枚を交換済み
 
 13 Spooky
 = 13 Spooky
 
 130 Blue Coins exchanged
-= 130 Blue Coins exchanged
+= 青コイン130枚を交換済み
 
 14 Henry and Orville
 = 14 Henry and Orville
 
 140 Blue Coins exchanged
-= 140 Blue Coins exchanged
+= 青コイン140枚を交換済み
 
 15 Clockwork Soldiers
 = 15 Clockwork Soldiers
 
 150 Blue Coins exchanged
-= 150 Blue Coins exchanged
+= 青コイン150枚を交換済み
 
 16 Biff Atlas
 = 16 Biff Atlas
 
 160 Blue Coins exchanged
-= 160 Blue Coins exchanged
+= 青コイン160枚を交換済み
 
 17 Slim Bankshot
 = 17 Slim Bankshot
 
 170 Blue Coins exchanged
-= 170 Blue Coins exchanged
+= 青コイン170枚を交換済み
 
 18 Sir Weston
 = 18 Sir Weston
 
 180 Blue Coins exchanged
-= 180 Blue Coins exchanged
+= 青コイン180枚を交換済み
 
 19 Bogmire
 = 19 Bogmire
 
 190 Blue Coins exchanged
-= 190 Blue Coins exchanged
+= 青コイン190枚を交換済み
 
 20 Blue Coins exchanged
-= 20 Blue Coins exchanged
+= 青コイン20枚を交換済み
 
 20 Uncle Grimmly
 = 20 Uncle Grimmly
 
 200 Blue Coins exchanged
-= 200 Blue Coins exchanged
+= 青コイン200枚を交換済み
 
 21 Vincent Van Gore
 = 21 Vincent Van Gore
 
 210 Blue Coins exchanged
-= 210 Blue Coins exchanged
+= 青コイン210枚を交換済み
 
 22 Boolossus
 = 22 Boolossus
 
 220 Blue Coins exchanged
-= 220 Blue Coins exchanged
+= 青コイン220枚を交換済み
 
 23 King Boo
 = 23 King Boo
 
 230 Blue Coins exchanged
-= 230 Blue Coins exchanged
+= 青コイン230枚を交換済み
 
 240 Blue Coins exchanged
-= 240 Blue Coins exchanged
+= 青コイン240枚を交換済み
 
 2F Observatory accessible
-= 2F Observatory accessible
+= 展望室（2F）に入れる
 
 30 Blue Coins exchanged
-= 30 Blue Coins exchanged
+= 青コイン30枚を交換済み
 
 40 Blue Coins exchanged
-= 40 Blue Coins exchanged
+= 青コイン40枚を交換済み
 
 50 Blue Coins exchanged
-= 50 Blue Coins exchanged
+= 青コイン50枚を交換済み
 
 60 Blue Coins exchanged
-= 60 Blue Coins exchanged
+= 青コイン60枚を交換済み
 
 70 Blue Coins exchanged
-= 70 Blue Coins exchanged
+= 青コイン70枚を交換済み
 
 80 Blue Coins exchanged
-= 80 Blue Coins exchanged
+= 青コイン80枚を交換済み
 
 90 Blue Coins exchanged
-= 90 Blue Coins exchanged
+= 青コイン90枚を交換済み
 
 Abe
 = Abe
 
 Above a cloud in the Sand Bird level
-= Above a cloud in the Sand Bird level
+= 砂の鳥のステージの雲の上
 
 Above a fountain
-= Above a fountain
+= 噴水の上
 
 Above a platform with an umbrella on the left side of the beach
-= Above a platform with an umbrella on the left side of the beach
+= 浜辺の左側、パラソルのある足場の上
 
 Above a rotating crane below a blue scaffolding
-= Above a rotating crane below a blue scaffolding
+= 青い足場の下で回るクレーンの上
 
 Above one of the highest platform near the windmill
-= Above one of the highest platform near the windmill
+= 風車の近くの一番高い足場のひとつの上
 
 Above the Ricco Tower
-= Above the Ricco Tower
+= リコタワーの上
 
 Above the angry Pianta and her two children
-= Above the angry Pianta and her two children
+= 怒っているモンテと2人の子どもの上
 
 Above the lighthouse
-= Above the lighthouse
+= 灯台の上
 
 Above the water near a flag
-= Above the water near a flag
+= 旗の近くの水面の上
 
 Above the water near the tunnel to the race
-= Above the water near the tunnel to the race
+= レースに続くトンネル近くの水面の上
 
 Aldo
 = Aldo
@@ -18344,55 +18344,55 @@ Armos Knight
 = Armos Knight
 
 Around the last platform
-= Around the last platform
+= 最後の足場の周り
 
 Aryll
 = Aryll
 
 Astral path appeared
-= Astral path appeared
+= 星の道が現れた
 
 At one end of the river
-= At one end of the river
+= 川の片端
 
 At the base of the stage
-= At the base of the stage
+= ステージの下
 
 At the end of the Turbo Nozzle mini-game
-= At the end of the Turbo Nozzle mini-game
+= ターボノズルのミニゲームの最後
 
 At the end of the amphitheater path, between two walls
-= At the end of the amphitheater path, between two walls
+= 円形劇場の道の突き当たり、2つの壁の間
 
 At the end of the slide mini-game
-= At the end of the slide mini-game
+= スライダーのミニゲームの最後
 
 At the top of a pillar in the underwater city
-= At the top of a pillar in the underwater city
+= 水中都市の柱の上
 
 At the top of a platform near the two clouds
-= At the top of a platform near the two clouds
+= 2つの雲の近くの足場の上
 
 At the top of a pole near the amphitheater
-= At the top of a pole near the amphitheater
+= 円形劇場の近くのポールの上
 
 At the top of the gate
-= At the top of the gate
+= 門の上
 
 At the top of the highest platform of the swinging ships
-= At the top of the highest platform of the swinging ships
+= バイキングの一番高い足場の上
 
 At the top of the palm tree near the hot spring
-= At the top of the palm tree near the hot spring
+= 温泉の近くのヤシの木の上
 
 At the top of the palm tree with the swing
-= At the top of the palm tree with the swing
+= ブランコのあるヤシの木の上
 
 At the top right side of the level, above the Rocket Nozzle box
-= At the top right side of the level, above the Rocket Nozzle box
+= ステージ右上、ロケットノズルの箱の上
 
 At the top right side of the level, using the Rocket Nozzle
-= At the top right side of the level, using the Rocket Nozzle
+= ステージ右上、ロケットノズルを使う
 
 Bait Bag
 = Bait Bag
@@ -18413,34 +18413,34 @@ Beedle
 = Beedle
 
 Beedle's Chart obtained
-= Beedle's Chart obtained
+= テリーの海図を入手
 
 Behind a yellow jelly above the police station
-= Behind a yellow jelly above the police station
+= 警察署の上の黄色いゼリーの裏
 
 Behind a yellow jelly near the Pinna Park cannon
-= Behind a yellow jelly near the Pinna Park cannon
+= ピンナパークの大砲の近く、黄色いゼリーの裏
 
 Behind breakable doors above the water near the lighthouse
-= Behind breakable doors above the water near the lighthouse
+= 灯台の近く、水面の上の壊せる扉の奥
 
 Behind breakable doors below the antenna
-= Behind breakable doors below the antenna
+= アンテナの下の壊せる扉の奥
 
 Below a bridge above the river
-= Below a bridge above the river
+= 川にかかる橋の下
 
 Below a yellow jelly
-= Below a yellow jelly
+= 黄色いゼリーの下
 
 Below the Surf Cabana
-= Below the Surf Cabana
+= サーフカバーナの下
 
 Below the bridge to the windmill
-= Below the bridge to the windmill
+= 風車へ続く橋の下
 
 Below the stairs of the swinging ships
-= Below the stairs of the swinging ships
+= バイキングの階段の下
 
 Big Catch Flag
 = Big Catch Flag
@@ -18467,7 +18467,7 @@ Blue Chu Jelly
 = Blue Chu Jelly
 
 Blue Clockwork Soldier captured
-= Blue Clockwork Soldier captured
+= 青のぜんまい兵を捕まえた
 
 Blue Jewels
 = Blue Jewels
@@ -18485,7 +18485,7 @@ Bomb Bags
 = Bomb Bags
 
 Bomb Island: Inside a chest in a submarine
-= Bomb Island: Inside a chest in a submarine
+= Bomb Island：潜水艦の中の宝箱
 
 Bomb-Master Cannon
 = Bomb-Master Cannon
@@ -18662,199 +18662,199 @@ Bottles
 = ビン
 
 Burning door to 1F Boneyard extinguished
-= Burning door to 1F Boneyard extinguished
+= 燃える扉を消火：墓地（1F）
 
 Burning door to 2F Tea Room extinguished
-= Burning door to 2F Tea Room extinguished
+= 燃える扉を消火：茶室（2F）
 
 Button moving wall pressed
-= Button moving wall pressed
+= 壁を動かすスイッチを押した
 
 Button releasing Boos pressed
-= Button releasing Boos pressed
+= テレサを解き放つスイッチを押した
 
 By cleaning a Pianta after the bridge
-= By cleaning a Pianta after the bridge
+= 橋の先でモンテをきれいにする
 
 By cleaning a Pianta near the couple
-= By cleaning a Pianta near the couple
+= カップルの近くのモンテをきれいにする
 
 By cleaning a Pianta near the fruit tree
-= By cleaning a Pianta near the fruit tree
+= 果物の木の近くのモンテをきれいにする
 
 By cleaning a Pianta near the giant tree
-= By cleaning a Pianta near the giant tree
+= 大きな木の近くのモンテをきれいにする
 
 By cleaning a Pianta near the hot spring
-= By cleaning a Pianta near the hot spring
+= 温泉の近くのモンテをきれいにする
 
 By cleaning a Pianta on the right side of the level
-= By cleaning a Pianta on the right side of the level
+= ステージ右側のモンテをきれいにする
 
 By cleaning the Shine Gate
-= By cleaning the Shine Gate
+= シャインゲートをきれいにする
 
 By cleaning the dirty bell above the jail
-= By cleaning the dirty bell above the jail
+= 牢屋の上の汚れた鐘をきれいにする
 
 By cleaning the dirty bell below the antenna
-= By cleaning the dirty bell below the antenna
+= アンテナの下の汚れた鐘をきれいにする
 
 By collecting 8 coins on the lilypad mini-game
-= By collecting 8 coins on the lilypad mini-game
+= ハスの葉のミニゲームでコインを8枚集める
 
 By collecting 8 coins on the pachinko mini-game
-= By collecting 8 coins on the pachinko mini-game
+= パチンコのミニゲームでコインを8枚集める
 
 By collecting 8 coins on the tall grass mini-game
-= By collecting 8 coins on the tall grass mini-game
+= 背の高い草のミニゲームでコインを8枚集める
 
 By defeating Bowser
-= By defeating Bowser
+= クッパを倒す
 
 By defeating a Blooper inside the yellow cage
-= By defeating a Blooper inside the yellow cage
+= 黄色いおりの中のゲッソーを倒す
 
 By defeating a Klamber on a ship
-= By defeating a Klamber on a ship
+= 船の上のKlamberを倒す
 
 By defeating a Pokey at the top of the windmill
-= By defeating a Pokey at the top of the windmill
+= 風車の上のサンボを倒す
 
 By defeating a Pokey on a brick platform
-= By defeating a Pokey on a brick platform
+= レンガの足場のサンボを倒す
 
 By defeating a blue Cataquack at the top of a palm tree
-= By defeating a blue Cataquack at the top of a palm tree
+= ヤシの木の上の青いCataquackを倒す
 
 By defeating a red Cataquack on the beach
-= By defeating a red Cataquack on the beach
+= 浜辺の赤いCataquackを倒す
 
 By defeating a tower of Strollin' Stu
-= By defeating a tower of Strollin' Stu
+= 積み重なったStrollin' Stuを倒す
 
 By defeating the boo in the air duct
-= By defeating the boo in the air duct
+= 通気ダクトのテレサを倒す
 
 By eating a Klamber with Yoshi
-= By eating a Klamber with Yoshi
+= ヨッシーでKlamberを食べる
 
 By eating a blue butterfly with Yoshi
-= By eating a blue butterfly with Yoshi
+= ヨッシーで青いチョウを食べる
 
 By eating a blue butterfly with Yoshi near the pond
-= By eating a blue butterfly with Yoshi near the pond
+= 池の近くでヨッシーで青いチョウを食べる
 
 By eating a blue butterfly with Yoshi near the sunflowers
-= By eating a blue butterfly with Yoshi near the sunflowers
+= ヒマワリの近くでヨッシーで青いチョウを食べる
 
 By eating bees with Yoshi
-= By eating bees with Yoshi
+= ヨッシーでハチを食べる
 
 By eating bees with Yoshi after the main bridge
-= By eating bees with Yoshi after the main bridge
+= 大橋の先でヨッシーでハチを食べる
 
 By eating bees with Yoshi near the hot spring
-= By eating bees with Yoshi near the hot spring
+= 温泉の近くでヨッシーでハチを食べる
 
 By eating blue butterflies with Yoshi near the fruit tree
-= By eating blue butterflies with Yoshi near the fruit tree
+= 果物の木の近くでヨッシーで青いチョウを食べる
 
 By ground pounding a slot machine in the casino
-= By ground pounding a slot machine in the casino
+= カジノのスロットをヒップドロップする
 
 By ground pounding the nose of the Pianta statue at the hot spring
-= By ground pounding the nose of the Pianta statue at the hot spring
+= 温泉のモンテ像の鼻をヒップドロップする
 
 By putting a fruit into the watermelon shredder
-= By putting a fruit into the watermelon shredder
+= スイカのシュレッダーに果物を入れる
 
 By spraying a cupboard in the storage room
-= By spraying a cupboard in the storage room
+= 物置の戸棚に水をかける
 
 By spraying a flowerbed to the right of the hotel
-= By spraying a flowerbed to the right of the hotel
+= ホテル右側の花壇に水をかける
 
 By spraying a golden bird
-= By spraying a golden bird
+= 金の鳥に水をかける
 
 By spraying a lamp in the third floor of the hotel
-= By spraying a lamp in the third floor of the hotel
+= ホテル3階のランプに水をかける
 
 By spraying a mirror in the room with the glass table
-= By spraying a mirror in the room with the glass table
+= ガラステーブルの部屋の鏡に水をかける
 
 By spraying a pillar near the windmill
-= By spraying a pillar near the windmill
+= 風車の近くの柱に水をかける
 
 By spraying a tablet near the lawn chairs
-= By spraying a tablet near the lawn chairs
+= デッキチェアの近くの石板に水をかける
 
 By spraying a torch in front of the hotel
-= By spraying a torch in front of the hotel
+= ホテル前のたいまつに水をかける
 
 By spraying a torch in the casino
-= By spraying a torch in the casino
+= カジノのたいまつに水をかける
 
 By spraying a vase in the ancient Noki king's tomb
-= By spraying a vase in the ancient Noki king's tomb
+= 古代マーレの王の墓のつぼに水をかける
 
 By spraying a windmill near the 3 bells
-= By spraying a windmill near the 3 bells
+= 3つの鐘の近くの風車に水をかける
 
 By spraying the blue bird above the amphitheater
-= By spraying the blue bird above the amphitheater
+= 円形劇場の上の青い鳥に水をかける
 
 By spraying the blue bird at the entrance
-= By spraying the blue bird at the entrance
+= 入口の青い鳥に水をかける
 
 By spraying the blue bird in the village
-= By spraying the blue bird in the village
+= 村の青い鳥に水をかける
 
 By spraying the blue bird near the Sirena Beach pipe
-= By spraying the blue bird near the Sirena Beach pipe
+= シレナビーチの土管の近くの青い鳥に水をかける
 
 By spraying the blue bird near the wooden bridge
-= By spraying the blue bird near the wooden bridge
+= 木の橋の近くの青い鳥に水をかける
 
 By spraying the blue bird on the giant tree
-= By spraying the blue bird on the giant tree
+= 大きな木の上の青い鳥に水をかける
 
 By spraying the blue bird to the left of the Shine Gate
-= By spraying the blue bird to the left of the Shine Gate
+= シャインゲート左の青い鳥に水をかける
 
 By spraying the ceiling lamp of the hotel
-= By spraying the ceiling lamp of the hotel
+= ホテルの天井の照明に水をかける
 
 By spraying the moon at the top of the golden mushroom
-= By spraying the moon at the top of the golden mushroom
+= 金色のキノコの上の月に水をかける
 
 By spraying the signpost after the main bridge
-= By spraying the signpost after the main bridge
+= 大橋の先の看板に水をかける
 
 By spraying the top of a palm tree near the wooden wheel
-= By spraying the top of a palm tree near the wooden wheel
+= 木の車輪の近くのヤシの木の上に水をかける
 
 By spraying water on a basket of fish
-= By spraying water on a basket of fish
+= 魚のかごに水をかける
 
 By spraying water on the propeller that raises the submarine
-= By spraying water on the propeller that raises the submarine
+= 潜水艦を上げるプロペラに水をかける
 
 By spraying water on wooden bars on the giant tree
-= By spraying water on wooden bars on the giant tree
+= 大きな木の木の棒に水をかける
 
 By using a swing on a palm tree at the starting point
-= By using a swing on a palm tree at the starting point
+= スタート地点のヤシの木のブランコを使う
 
 By watering a plant
-= By watering a plant
+= 植物に水をやる
 
 By winning the crate mini-game 1
-= By winning the crate mini-game 1
+= 木箱のミニゲーム1に勝つ
 
 By winning the crate mini-game 2
-= By winning the crate mini-game 2
+= 木箱のミニゲーム2に勝つ
 
 Cabana Puzzle Level
 = Cabana Puzzle Level
@@ -18869,7 +18869,7 @@ Carlov the Sculptor
 = Carlov the Sculptor
 
 Chest opened
-= Chest opened
+= 宝箱を開けた
 
 ChuChu
 = ChuChu
@@ -18887,16 +18887,16 @@ Close the emulator first. The count of shine sprites is kept in step with the on
 = 先にエミュレーターを閉じてください。シャインの合計はチェックした数に合わせます。編集したセクションのチェックサムは再計算されます。
 
 Club Key to 1F Courtyard obtained
-= Club Key to 1F Courtyard obtained
+= クラブのカギを入手（中庭（1F））
 
 Club door to 1F Hallway unlocked
-= Club door to 1F Hallway unlocked
+= クラブの扉の鍵を開けた：廊下（1F）
 
 Command Melody
 = Command Melody
 
 Complimentary ID obtained
-= Complimentary ID obtained
+= 割引会員証を入手
 
 Controls
 = Controls
@@ -18923,85 +18923,85 @@ Delivery Bag
 = Delivery Bag
 
 Diamond Key to 3F Balcony obtained
-= Diamond Key to 3F Balcony obtained
+= ダイヤのカギを入手（バルコニー（3F））
 
 Diamond Steppe Island
 = Diamond Steppe Island
 
 Diamond door to 3F West Hallway unlocked
-= Diamond door to 3F West Hallway unlocked
+= ダイヤの扉の鍵を開けた：西の廊下（3F）
 
 Diamond door to 3F West Hallway unsealed
-= Diamond door to 3F West Hallway unsealed
+= ダイヤの扉の封印を解いた：西の廊下（3F）
 
 Din's Pearl
 = Din's Pearl
 
 Door from BF Stairs to 1F unlocked
-= Door from BF Stairs to 1F unlocked
+= BFの階段から1Fへの扉の鍵を開けた
 
 Door to 1F Ball Room unlocked
-= Door to 1F Ball Room unlocked
+= 扉の鍵を開けた：舞踏室（1F）
 
 Door to 1F Hallway unlocked
-= Door to 1F Hallway unlocked
+= 扉の鍵を開けた：廊下（1F）
 
 Door to 1F Storage Room unlocked
-= Door to 1F Storage Room unlocked
+= 扉の鍵を開けた：物置（1F）
 
 Door to 2F Anteroom unlocked
-= Door to 2F Anteroom unlocked
+= 扉の鍵を開けた：控えの間（2F）
 
 Door to 2F Foyer unlocked
-= Door to 2F Foyer unlocked
+= 扉の鍵を開けた：ホワイエ（2F）
 
 Door to 2F Hallway unlocked
-= Door to 2F Hallway unlocked
+= 扉の鍵を開けた：廊下（2F）
 
 Door to 2F Master Bedroom unlocked
-= Door to 2F Master Bedroom unlocked
+= 扉の鍵を開けた：主寝室（2F）
 
 Door to 2F Nursery unlocked
-= Door to 2F Nursery unlocked
+= 扉の鍵を開けた：子ども部屋（2F）
 
 Door to 2F Parlor unlocked
-= Door to 2F Parlor unlocked
+= 扉の鍵を開けた：応接間（2F）
 
 Door to 2F The Twins' Room unlocked
-= Door to 2F The Twins' Room unlocked
+= 扉の鍵を開けた：双子の部屋（2F）
 
 Door to 2F West Hallway unlocked
-= Door to 2F West Hallway unlocked
+= 扉の鍵を開けた：西の廊下（2F）
 
 Door to 3F Clockwork Room unlocked
-= Door to 3F Clockwork Room unlocked
+= 扉の鍵を開けた：ぜんまいの部屋（3F）
 
 Door to 3F East Hallway unlocked
-= Door to 3F East Hallway unlocked
+= 扉の鍵を開けた：東の廊下（3F）
 
 Door to 3F Stairs to 2F unlocked
-= Door to 3F Stairs to 2F unlocked
+= 扉の鍵を開けた：2Fへの階段（3F）
 
 Door to 3F Telephone Room unlocked
-= Door to 3F Telephone Room unlocked
+= 扉の鍵を開けた：電話室（3F）
 
 Door to 3F The Artist's Studio unlocked
-= Door to 3F The Artist's Studio unlocked
+= 扉の鍵を開けた：画家のアトリエ（3F）
 
 Door to 3F West Hallway unlocked
-= Door to 3F West Hallway unlocked
+= 扉の鍵を開けた：西の廊下（3F）
 
 Door to BF Breaker Room unlocked
-= Door to BF Breaker Room unlocked
+= 扉の鍵を開けた：ブレーカー室（BF）
 
 Door to BF Cellar unlocked
-= Door to BF Cellar unlocked
+= 扉の鍵を開けた：地下倉庫（BF）
 
 Door to BF Stairs to 1F unlocked
-= Door to BF Stairs to 1F unlocked
+= 扉の鍵を開けた：1Fへの階段（BF）
 
 Dragon Roost Island: Received from Medli
-= Dragon Roost Island: Received from Medli
+= Dragon Roost Island：メドリからもらう
 
 Drona
 = Drona
@@ -19010,10 +19010,10 @@ Dungeon Map
 = Dungeon Map
 
 Dungeon accessible
-= Dungeon accessible
+= ダンジョンに入れる
 
 Dungeon cleared
-= Dungeon cleared
+= ダンジョンをクリア
 
 Dungeons
 = ダンジョン
@@ -19037,19 +19037,19 @@ Episode 1: Mecha-Bowser Appears!
 = Episode 1: Mecha-Bowser Appears!
 
 Episode 1: Road to the Big Windmill
-= Episode 1: Road to the Big Windmill
+= エピソード1：大風車への道
 
 Episode 1: The Manta Storm
 = Episode 1: The Manta Storm
 
 Episode 1: Uncork the Waterfall
-= Episode 1: Uncork the Waterfall
+= エピソード1：滝の栓を抜け
 
 Episode 2: Blooper Surfing Safari
 = Episode 2: Blooper Surfing Safari
 
 Episode 2: Down with Petey Piranha!
-= Episode 2: Down with Petey Piranha!
+= エピソード2：ボスパックンをやっつけろ！
 
 Episode 2: Il Piantissimo's Crazy Climb
 = Episode 2: Il Piantissimo's Crazy Climb
@@ -19073,7 +19073,7 @@ Episode 3: Red Coins in a Bottle
 = Episode 3: Red Coins in a Bottle
 
 Episode 3: Red Coins of the Pirate Ships
-= Episode 3: Red Coins of the Pirate Ships
+= エピソード3：海賊船の赤コイン
 
 Episode 3: The Caged Shine Sprite
 = Episode 3: The Caged Shine Sprite
@@ -19124,7 +19124,7 @@ Episode 5: Petey Piranha Strikes Back
 = Episode 5: Petey Piranha Strikes Back
 
 Episode 5: Secret of the Village Underside
-= Episode 5: Secret of the Village Underside
+= エピソード5：村の裏側のひみつ
 
 Episode 5: The Runaway Ferris Wheel
 = Episode 5: The Runaway Ferris Wheel
@@ -19133,16 +19133,16 @@ Episode 6: Piantas in Need
 = Episode 6: Piantas in Need
 
 Episode 6: Red Coins in the Coral Reef
-= Episode 6: Red Coins in the Coral Reef
+= エピソード6：サンゴ礁の赤コイン
 
 Episode 6: Red Coins on the Water
-= Episode 6: Red Coins on the Water
+= エピソード6：水上の赤コイン
 
 Episode 6: Scrubbing Sirena Beach
 = Episode 6: Scrubbing Sirena Beach
 
 Episode 6: The Secret of the Dirty Lake
-= Episode 6: The Secret of the Dirty Lake
+= エピソード6：汚れた湖のひみつ
 
 Episode 6: The Shell's Secret
 = Episode 6: The Shell's Secret
@@ -19166,16 +19166,16 @@ Episode 7: Shadow Mario Runs Wild
 = Episode 7: Shadow Mario Runs Wild
 
 Episode 7: Shadow Mario in the Park
-= Episode 7: Shadow Mario in the Park
+= エピソード7：パークのニセマリオ
 
 Episode 7: Shadow Mario on the Loose
-= Episode 7: Shadow Mario on the Loose
+= エピソード7：逃げ回るニセマリオ
 
 Episode 8: Fluff Festival Coin Hunt
 = Episode 8: Fluff Festival Coin Hunt
 
 Episode 8: Red Coins in the Hotel
-= Episode 8: Red Coins in the Hotel
+= エピソード8：ホテルの赤コイン
 
 Episode 8: Roller Coaster Balloons
 = Episode 8: Roller Coaster Balloons
@@ -19184,7 +19184,7 @@ Episode 8: The Red Coin Fish
 = Episode 8: The Red Coin Fish
 
 Episode 8: The Red Coins of the Lake
-= Episode 8: The Red Coins of the Lake
+= エピソード8：湖の赤コイン
 
 Episode 8: The Watermelon Festival
 = Episode 8: The Watermelon Festival
@@ -19208,13 +19208,13 @@ Figurines
 = フィギュア
 
 Fill-Up Coupon obtained
-= Fill-Up Coupon obtained
+= 満タン券を入手
 
 Fire Element Medal
 = Fire Element Medal
 
 Fire Element Medal obtained
-= Fire Element Medal obtained
+= 炎のエレメントのメダルを入手
 
 Fire Mountain
 = Fire Mountain
@@ -19226,22 +19226,22 @@ Flight Control Platform
 = Flight Control Platform
 
 Floating above the swinging ships
-= Floating above the swinging ships
+= バイキングの上に浮かんでいる
 
 Floating above the water near the shore
-= Floating above the water near the shore
+= 岸の近くの水面に浮かんでいる
 
 Floating above the water near the starting point
-= Floating above the water near the starting point
+= スタート地点近くの水面に浮かんでいる
 
 Floating in a vertical tunnel at the end of a climbing ledge
-= Floating in a vertical tunnel at the end of a climbing ledge
+= よじ登れる足場の先の縦穴に浮かんでいる
 
 Floating near a spinning platform
-= Floating near a spinning platform
+= 回る足場の近くに浮かんでいる
 
 Floating on the side of a metal support
-= Floating on the side of a metal support
+= 金属の支柱の横に浮かんでいる
 
 Floor Master
 = Floor Master
@@ -19295,34 +19295,34 @@ Gillian
 = Gillian
 
 Given by a dirty Noki near the lawn chairs
-= Given by a dirty Noki near the lawn chairs
+= デッキチェアの近くの汚れたマーレからもらう
 
 Given by a dirty Noki near the left pool
-= Given by a dirty Noki near the left pool
+= 左のプール近くの汚れたマーレからもらう
 
 Given by a dirty Pianta
-= Given by a dirty Pianta
+= 汚れたモンテからもらう
 
 Given by extinguishing the Pianta on fire
-= Given by extinguishing the Pianta on fire
+= 燃えているモンテの火を消すともらえる
 
 Given by the 3 bananas Pianta
-= Given by the 3 bananas Pianta
+= バナナ3本のモンテからもらう
 
 Given by the 3 coconuts Pianta
-= Given by the 3 coconuts Pianta
+= ヤシの実3つのモンテからもらう
 
 Given by the 3 durians Pianta
-= Given by the 3 durians Pianta
+= ドリアン3つのモンテからもらう
 
 Given by the 3 pineapples Pianta
-= Given by the 3 pineapples Pianta
+= パイナップル3つのモンテからもらう
 
 Given by the dirty Pianta at the top of the wall
-= Given by the dirty Pianta at the top of the wall
+= 壁の上の汚れたモンテからもらう
 
 Goddess Tingle Statue obtained
-= Goddess Tingle Statue obtained
+= 女神チンクル像を入手
 
 Gohdan, The Great Arbiter
 = Gohdan, The Great Arbiter
@@ -19337,7 +19337,7 @@ Gold Diamonds
 = Gold Diamonds
 
 Gold Mouse captured
-= Gold Mouse captured
+= 金のネズミを捕まえた
 
 Golden Feather
 = Golden Feather
@@ -19361,13 +19361,13 @@ Green Chu Jelly
 = Green Chu Jelly
 
 Green Clockwork Soldier captured
-= Green Clockwork Soldier captured
+= 緑のぜんまい兵を捕まえた
 
 Green Jewels
 = Green Jewels
 
 Green Rupee obtained
-= Green Rupee obtained
+= 緑ルピーを入手
 
 GumBoo
 = GumBoo
@@ -19379,25 +19379,25 @@ Gyorg
 = Gyorg
 
 Health (quarter hearts)
-= Health (quarter hearts)
+= 体力（1/4ハート単位）
 
 Heart Container
 = Heart Container
 
 Heart Key to 1F Hallway obtained
-= Heart Key to 1F Hallway obtained
+= ハートのカギを入手（廊下（1F））
 
 Heart Piece Location
 = Heart Piece Location
 
 Heart Piece obtained
-= Heart Piece obtained
+= ハートのかけらを入手
 
 Heart door to 1F Hallway unlocked
-= Heart door to 1F Hallway unlocked
+= ハートの扉の鍵を開けた：廊下（1F）
 
 Heart door to 1F Hallway unsealed
-= Heart door to 1F Hallway unsealed
+= ハートの扉の封印を解いた：廊下（1F）
 
 Hero's Bow
 = Hero's Bow
@@ -19409,34 +19409,34 @@ Hero's Flag
 = Hero's Flag
 
 Hidden in a wall near a climbable ledge above the second vase
-= Hidden in a wall near a climbable ledge above the second vase
+= 2つ目のつぼの上、よじ登れる足場近くの壁の中
 
 Hidden in a wall near a climbable ledge near the second vase
-= Hidden in a wall near a climbable ledge near the second vase
+= 2つ目のつぼの近く、よじ登れる足場の壁の中
 
 Hidden in one of the set of seven brown tiles on the left side
-= Hidden in one of the set of seven brown tiles on the left side
+= 左側の茶色いタイル7枚のどれかに隠れている
 
 Hidden in one of the set of two alcoves on the very left side
-= Hidden in one of the set of two alcoves on the very left side
+= 一番左の2つのくぼみのどちらかに隠れている
 
 Hidden in one of the set of two brown tiles on the left side
-= Hidden in one of the set of two brown tiles on the left side
+= 左側の茶色いタイル2枚のどちらかに隠れている
 
 Hidden in one of the set of two brown tiles on the very left side
-= Hidden in one of the set of two brown tiles on the very left side
+= 一番左の茶色いタイル2枚のどちらかに隠れている
 
 Hidden in one of the three alcoves on the left side
-= Hidden in one of the three alcoves on the left side
+= 左側の3つのくぼみのどれかに隠れている
 
 Hidden in one of the two vertival alcoves on the left side
-= Hidden in one of the two vertival alcoves on the left side
+= 左側の縦長のくぼみ2つのどちらかに隠れている
 
 Hidden in the center of a tall wall
-= Hidden in the center of a tall wall
+= 高い壁の中央に隠れている
 
 Hidden inside a small alcove above the tall wall
-= Hidden inside a small alcove above the tall wall
+= 高い壁の上の小さなくぼみに隠れている
 
 Hollo
 = Hollo
@@ -19448,328 +19448,328 @@ Hurricane Spin
 = Hurricane Spin
 
 IN-credible Chart obtained
-= IN-credible Chart obtained
+= IN-credibleの海図を入手
 
 Ice Element Medal
 = Ice Element Medal
 
 Ice Element Medal obtained
-= Ice Element Medal obtained
+= 氷のエレメントのメダルを入手
 
 Ilari
 = Ilari
 
 In a doorway of the house with the balcony
-= In a doorway of the house with the balcony
+= バルコニーのある家の戸口
 
 In a tall grass area
-= In a tall grass area
+= 背の高い草の中
 
 In an alcove above the 1-Up on the left side
-= In an alcove above the 1-Up on the left side
+= 左側の1UPの上のくぼみ
 
 In an alcove at the same height as the purple shell
-= In an alcove at the same height as the purple shell
+= 紫のこうらと同じ高さのくぼみ
 
 In an alcove below the platform next to the top of the waterfall
-= In an alcove below the platform next to the top of the waterfall
+= 滝の上の横にある足場の下のくぼみ
 
 In an alcove to the left of the 1-Up
-= In an alcove to the left of the 1-Up
+= 1UPの左のくぼみ
 
 In one of the tower of the building
-= In one of the tower of the building
+= 建物の塔のひとつ
 
 In the air duct
-= In the air duct
+= 通気ダクトの中
 
 In the room below the breakable glass table
-= In the room below the breakable glass table
+= 割れるガラステーブルの下の部屋
 
 In the room next to the crates room
-= In the room next to the crates room
+= 木箱の部屋の隣の部屋
 
 In the room next to the storage room behind a poster
-= In the room next to the storage room behind a poster
+= 物置の隣の部屋、ポスターの裏
 
 In the sewer near an island with the 3 coconuts Pianta
-= In the sewer near an island with the 3 coconuts Pianta
+= 下水道、ヤシの実3つのモンテがいる島の近く
 
 In the sewer near the Corona Mountain entrance
-= In the sewer near the Corona Mountain entrance
+= 下水道、コロナマウンテンの入口の近く
 
 In the sewer near the Noki Bay entrance
-= In the sewer near the Noki Bay entrance
+= 下水道、マーレベイの入口の近く
 
-Inside a <span style='color: #768457;'>X</span> on a building near the fruit dispenser
-= Inside a <span style='color: #768457;'>X</span> on a building near the fruit dispenser
+Inside a X on a building near the fruit dispenser
+= 果物の機械近くの建物のXの中
 
-Inside a <span style='color: #768457;'>X</span> on the Ricco Tower
-= Inside a <span style='color: #768457;'>X</span> on the Ricco Tower
+Inside a X on the Ricco Tower
+= リコタワーのXの中
 
-Inside a <span style='color: red;'>M</span> above the entrance of the casino
-= Inside a <span style='color: red;'>M</span> above the entrance of the casino
+Inside a M above the entrance of the casino
+= カジノ入口の上のMの中
 
-Inside a <span style='color: red;'>M</span> above the warehouse at the entrance
-= Inside a <span style='color: red;'>M</span> above the warehouse at the entrance
+Inside a M above the warehouse at the entrance
+= 入口の倉庫の上のMの中
 
-Inside a <span style='color: red;'>M</span> behind a crate near the Shine Gate
-= Inside a <span style='color: red;'>M</span> behind a crate near the Shine Gate
+Inside a M behind a crate near the Shine Gate
+= シャインゲート近くの木箱の裏のMの中
 
-Inside a <span style='color: red;'>M</span> behind a crate on a roof
-= Inside a <span style='color: red;'>M</span> behind a crate on a roof
+Inside a M behind a crate on a roof
+= 屋根の木箱の裏のMの中
 
-Inside a <span style='color: red;'>M</span> behind the starting point
-= Inside a <span style='color: red;'>M</span> behind the starting point
+Inside a M behind the starting point
+= スタート地点の後ろのMの中
 
-Inside a <span style='color: red;'>M</span> in the air duct
-= Inside a <span style='color: red;'>M</span> in the air duct
+Inside a M in the air duct
+= 通気ダクトのMの中
 
-Inside a <span style='color: red;'>M</span> near a movable wall
-= Inside a <span style='color: red;'>M</span> near a movable wall
+Inside a M near a movable wall
+= 動く壁の近くのMの中
 
-Inside a <span style='color: red;'>M</span> near the water wall
-= Inside a <span style='color: red;'>M</span> near the water wall
+Inside a M near the water wall
+= 水の壁の近くのMの中
 
-Inside a <span style='color: red;'>M</span> on a blue platform
-= Inside a <span style='color: red;'>M</span> on a blue platform
+Inside a M on a blue platform
+= 青い足場のMの中
 
-Inside a <span style='color: red;'>M</span> on a building near the Pinna Park cannon
-= Inside a <span style='color: red;'>M</span> on a building near the Pinna Park cannon
+Inside a M on a building near the Pinna Park cannon
+= ピンナパークの大砲近くの建物のMの中
 
-Inside a <span style='color: red;'>M</span> on a ledge near the Sand Cabana
-= Inside a <span style='color: red;'>M</span> on a ledge near the Sand Cabana
+Inside a M on a ledge near the Sand Cabana
+= サンドカバーナ近くの出っ張りのMの中
 
-Inside a <span style='color: red;'>M</span> on a ledge with palm trees
-= Inside a <span style='color: red;'>M</span> on a ledge with palm trees
+Inside a M on a ledge with palm trees
+= ヤシの木のある足場のMの中
 
-Inside a <span style='color: red;'>M</span> on a roof near the fruit dispenser
-= Inside a <span style='color: red;'>M</span> on a roof near the fruit dispenser
+Inside a M on a roof near the fruit dispenser
+= 果物の機械近くの屋根のMの中
 
-Inside a <span style='color: red;'>M</span> on a wall below the village
-= Inside a <span style='color: red;'>M</span> on a wall below the village
+Inside a M on a wall below the village
+= 村の下の壁のMの中
 
-Inside a <span style='color: red;'>M</span> on a wall near the giant tree
-= Inside a <span style='color: red;'>M</span> on a wall near the giant tree
+Inside a M on a wall near the giant tree
+= 大きな木の近くの壁のMの中
 
-Inside a <span style='color: red;'>M</span> on the beach near the pool
-= Inside a <span style='color: red;'>M</span> on the beach near the pool
+Inside a M on the beach near the pool
+= プール近くの浜辺のMの中
 
-Inside a <span style='color: red;'>M</span> on the ceiling below the village
-= Inside a <span style='color: red;'>M</span> on the ceiling below the village
+Inside a M on the ceiling below the village
+= 村の下の天井のMの中
 
-Inside a <span style='color: red;'>M</span> on the floor near the Ricco Tower
-= Inside a <span style='color: red;'>M</span> on the floor near the Ricco Tower
+Inside a M on the floor near the Ricco Tower
+= リコタワー近くの床のMの中
 
-Inside a <span style='color: red;'>M</span> on the floor near the golden mushroom
-= Inside a <span style='color: red;'>M</span> on the floor near the golden mushroom
+Inside a M on the floor near the golden mushroom
+= 金色のキノコ近くの床のMの中
 
-Inside a <span style='color: red;'>M</span> on the floor of a ship
-= Inside a <span style='color: red;'>M</span> on the floor of a ship
+Inside a M on the floor of a ship
+= 船の床のMの中
 
-Inside a <span style='color: red;'>M</span> on the floor of the wall near the wooden wheel
-= Inside a <span style='color: red;'>M</span> on the floor of the wall near the wooden wheel
+Inside a M on the floor of the wall near the wooden wheel
+= 木の車輪近くの壁の下の床のMの中
 
-Inside a <span style='color: red;'>M</span> on the side of a ship
-= Inside a <span style='color: red;'>M</span> on the side of a ship
+Inside a M on the side of a ship
+= 船の側面のMの中
 
-Inside a <span style='color: red;'>M</span> on the third floor
-= Inside a <span style='color: red;'>M</span> on the third floor
+Inside a M on the third floor
+= 3階のMの中
 
-Inside a <span style='color: red;'>M</span> on the towers building
-= Inside a <span style='color: red;'>M</span> on the towers building
+Inside a M on the towers building
+= 塔の建物のMの中
 
-Inside a <span style='color: red;'>M</span> on the wall near the wooden wheel
-= Inside a <span style='color: red;'>M</span> on the wall near the wooden wheel
+Inside a M on the wall near the wooden wheel
+= 木の車輪近くの壁のMの中
 
-Inside a <span style='color: red;'>M</span> on the wall of a building near the fruit dispenser
-= Inside a <span style='color: red;'>M</span> on the wall of a building near the fruit dispenser
+Inside a M on the wall of a building near the fruit dispenser
+= 果物の機械近くの建物の壁のMの中
 
-Inside a <span style='color: red;'>M</span> on the wall with the orange arch
-= Inside a <span style='color: red;'>M</span> on the wall with the orange arch
+Inside a M on the wall with the orange arch
+= オレンジのアーチがある壁のMの中
 
-Inside a <span style='color: red;'>M</span> on the warehouse at the entrance
-= Inside a <span style='color: red;'>M</span> on the warehouse at the entrance
+Inside a M on the warehouse at the entrance
+= 入口の倉庫のMの中
 
-Inside a <span style='color: red;'>M</span> on the windmill
-= Inside a <span style='color: red;'>M</span> on the windmill
+Inside a M on the windmill
+= 風車のMの中
 
-Inside a <span style='color: red;'>M</span> to the right of the hotel
-= Inside a <span style='color: red;'>M</span> to the right of the hotel
+Inside a M to the right of the hotel
+= ホテルの右のMの中
 
-Inside a <span style='color: red;'>X</span> on a wall near the boathouse
-= Inside a <span style='color: red;'>X</span> on a wall near the boathouse
+Inside a X on a wall near the boathouse
+= ボート小屋近くの壁のXの中
 
-Inside a <span style='color: red;'>X</span> on the Bianco Hills statue
-= Inside a <span style='color: red;'>X</span> on the Bianco Hills statue
+Inside a X on the Bianco Hills statue
+= ビアンコヒルズの像のXの中
 
-Inside a <span style='color: red;'>X</span> on the mouth of the Pianta tree
-= Inside a <span style='color: red;'>X</span> on the mouth of the Pianta tree
+Inside a X on the mouth of the Pianta tree
+= モンテの木の口のXの中
 
-Inside a <span style='color: red;'>X</span> on the second floor
-= Inside a <span style='color: red;'>X</span> on the second floor
+Inside a X on the second floor
+= 2階のXの中
 
-Inside a <span style='color: red;'>X</span> on the third floor
-= Inside a <span style='color: red;'>X</span> on the third floor
+Inside a X on the third floor
+= 3階のXの中
 
-Inside a <span style='color: red;'>X</span> on the wall in the small alcove
-= Inside a <span style='color: red;'>X</span> on the wall in the small alcove
+Inside a X on the wall in the small alcove
+= 小さなくぼみの壁のXの中
 
-Inside a <span style='color: red;'>X</span> on the wall near the pool
-= Inside a <span style='color: red;'>X</span> on the wall near the pool
+Inside a X on the wall near the pool
+= プール近くの壁のXの中
 
-Inside a <span style='color: red;'>X</span> on the wall other side of the small alcove
-= Inside a <span style='color: red;'>X</span> on the wall other side of the small alcove
+Inside a X on the wall other side of the small alcove
+= 小さなくぼみの反対側の壁のXの中
 
-Inside a <span style='color: red;'>△</span> at the Ferris wheel
-= Inside a <span style='color: red;'>△</span> at the Ferris wheel
+Inside a △ at the Ferris wheel
+= 観覧車の△の中
 
-Inside a <span style='color: red;'>△</span> on a wall near a swing
-= Inside a <span style='color: red;'>△</span> on a wall near a swing
+Inside a △ on a wall near a swing
+= ブランコ近くの壁の△の中
 
-Inside a <span style='color: red;'>△</span> on a wall near the hot spring
-= Inside a <span style='color: red;'>△</span> on a wall near the hot spring
+Inside a △ on a wall near the hot spring
+= 温泉近くの壁の△の中
 
-Inside a <span style='color: red;'>△</span> on the first floor
-= Inside a <span style='color: red;'>△</span> on the first floor
+Inside a △ on the first floor
+= 1階の△の中
 
-Inside a <span style='color: red;'>△</span> on the ledge with a banana
-= Inside a <span style='color: red;'>△</span> on the ledge with a banana
+Inside a △ on the ledge with a banana
+= バナナのある足場の△の中
 
-Inside a <span style='color: red;'>△</span> on the left side of the beach
-= Inside a <span style='color: red;'>△</span> on the left side of the beach
+Inside a △ on the left side of the beach
+= 浜辺の左側の△の中
 
-Inside a <span style='color: red;'>△</span> on the right side of the beach
-= Inside a <span style='color: red;'>△</span> on the right side of the beach
+Inside a △ on the right side of the beach
+= 浜辺の右側の△の中
 
-Inside a <span style='color: red;'>△</span> on the second floor
-= Inside a <span style='color: red;'>△</span> on the second floor
+Inside a △ on the second floor
+= 2階の△の中
 
-Inside a <span style='color: red;'>◯</span> near the mudboat rental
-= Inside a <span style='color: red;'>◯</span> near the mudboat rental
+Inside a ◯ near the mudboat rental
+= どろ舟のレンタル所近くの◯の中
 
-Inside a <span style='color: red;'>◯</span> near the starting point
-= Inside a <span style='color: red;'>◯</span> near the starting point
+Inside a ◯ near the starting point
+= スタート地点近くの◯の中
 
-Inside a <span style='color: red;'>◯</span> on the floor of the Ferris wheel axe
-= Inside a <span style='color: red;'>◯</span> on the floor of the Ferris wheel axe
+Inside a ◯ on the floor of the Ferris wheel axe
+= 観覧車の軸の床の◯の中
 
-Inside a <span style='color: red;'>◯</span> on the house with the balcony
-= Inside a <span style='color: red;'>◯</span> on the house with the balcony
+Inside a ◯ on the house with the balcony
+= バルコニーのある家の◯の中
 
-Inside a <span style='color: red;'>◯</span> on the side of the Ferris wheel axe
-= Inside a <span style='color: red;'>◯</span> on the side of the Ferris wheel axe
+Inside a ◯ on the side of the Ferris wheel axe
+= 観覧車の軸の側面の◯の中
 
-Inside a <span style='color: red;'>◯</span> on the towers building
-= Inside a <span style='color: red;'>◯</span> on the towers building
+Inside a ◯ on the towers building
+= 塔の建物の◯の中
 
 Inside a basket near the entrance
-= Inside a basket near the entrance
+= 入口近くのかごの中
 
 Inside a basket on the beach
-= Inside a basket on the beach
+= 浜辺のかごの中
 
 Inside a blue shine outline near the cannon
-= Inside a blue shine outline near the cannon
+= 大砲近くの青いシャインの輪郭の中
 
 Inside a blue shine outline near the sunflowers
-= Inside a blue shine outline near the sunflowers
+= ヒマワリ近くの青いシャインの輪郭の中
 
 Inside a blue shine outline on the wall near the Ricco Tower
-= Inside a blue shine outline on the wall near the Ricco Tower
+= リコタワー近くの壁の青いシャインの輪郭の中
 
 Inside a book
-= Inside a book
+= 本の中
 
 Inside a bookshelf
-= Inside a bookshelf
+= 本棚の中
 
 Inside a bucket
-= Inside a bucket
+= バケツの中
 
 Inside a building with the breakable window
-= Inside a building with the breakable window
+= 割れる窓のある建物の中
 
 Inside a ceiling fan
-= Inside a ceiling fan
+= 天井の扇風機の中
 
 Inside a ceiling light
-= Inside a ceiling light
+= 天井の照明の中
 
 Inside a chandelier
-= Inside a chandelier
+= シャンデリアの中
 
 Inside a chest
-= Inside a chest
+= 宝箱の中
 
 Inside a crate in the room below the storage room
-= Inside a crate in the room below the storage room
+= 物置の下の部屋の木箱の中
 
 Inside a crate near the Ricco Tower
-= Inside a crate near the Ricco Tower
+= リコタワー近くの木箱の中
 
 Inside a cubboard
-= Inside a cubboard
+= 戸棚の中
 
 Inside a cup
-= Inside a cup
+= カップの中
 
 Inside a cupboard
-= Inside a cupboard
+= 戸棚の中
 
 Inside a drawer
-= Inside a drawer
+= 引き出しの中
 
 Inside a green cage near the swinging ships
-= Inside a green cage near the swinging ships
+= バイキング近くの緑のおりの中
 
 Inside a gutter
-= Inside a gutter
+= 雨どいの中
 
 Inside a jar
-= Inside a jar
+= びんの中
 
 Inside a oven
-= Inside a oven
+= オーブンの中
 
 Inside a sand shine outline in the sand near surfboards
-= Inside a sand shine outline in the sand near surfboards
+= サーフボード近くの砂のシャインの輪郭の中
 
 Inside a sand shine outline near the Sand Cabana
-= Inside a sand shine outline near the Sand Cabana
+= サンドカバーナ近くの砂のシャインの輪郭の中
 
 Inside a sand shine outline near the Surf Cabana
-= Inside a sand shine outline near the Surf Cabana
+= サーフカバーナ近くの砂のシャインの輪郭の中
 
 Inside a sand shine outline on the peninsula
-= Inside a sand shine outline on the peninsula
+= 半島の砂のシャインの輪郭の中
 
 Inside a shine drawing in the sand near the lighthouse
-= Inside a shine drawing in the sand near the lighthouse
+= 灯台近くの砂に描かれたシャインの中
 
 Inside a statue
-= Inside a statue
+= 像の中
 
 Inside a torch
-= Inside a torch
+= たいまつの中
 
 Inside a trophy
-= Inside a trophy
+= トロフィーの中
 
 Inside a vase
-= Inside a vase
+= つぼの中
 
 Inside a wardrobe
-= Inside a wardrobe
+= タンスの中
 
 Inside an ice cube on the Delfino Airstrip
-= Inside an ice cube on the Delfino Airstrip
+= ドルピック空港の氷の中
 
 Inside the green shell on the Clam Cups ride
-= Inside the green shell on the Clam Cups ride
+= シェルカップの緑のこうらの中
 
 Inside the jail
-= Inside the jail
+= 牢屋の中
 
 Introduction
 = Introduction
@@ -19808,76 +19808,76 @@ Keese & Fire Keese
 = Keese & Fire Keese
 
 Key to 1F Ball Room obtained
-= Key to 1F Ball Room obtained
+= カギを入手：舞踏室（1F）
 
 Key to 1F Billiards Room obtained
-= Key to 1F Billiards Room obtained
+= カギを入手：ビリヤード室（1F）
 
 Key to 1F Conservatory obtained
-= Key to 1F Conservatory obtained
+= カギを入手：温室（1F）
 
 Key to 1F Courtyard obtained
-= Key to 1F Courtyard obtained
+= カギを入手：中庭（1F）
 
 Key to 1F Dining Room obtained
-= Key to 1F Dining Room obtained
+= カギを入手：食堂（1F）
 
 Key to 1F Fortune-teller's Room obtained
-= Key to 1F Fortune-teller's Room obtained
+= カギを入手：占いの部屋（1F）
 
 Key to 1F Laundry Room obtained
-= Key to 1F Laundry Room obtained
+= カギを入手：洗濯室（1F）
 
 Key to 1F Stairs to 2F obtained
-= Key to 1F Stairs to 2F obtained
+= カギを入手：2Fへの階段（1F）
 
 Key to 1F Storage Room obtained
-= Key to 1F Storage Room obtained
+= カギを入手：物置（1F）
 
 Key to 2F Anteroom obtained
-= Key to 2F Anteroom obtained
+= カギを入手：控えの間（2F）
 
 Key to 2F Master Bedroom obtained
-= Key to 2F Master Bedroom obtained
+= カギを入手：主寝室（2F）
 
 Key to 2F Parlor obtained
-= Key to 2F Parlor obtained
+= カギを入手：応接間（2F）
 
 Key to 2F Sitting Room obtained
-= Key to 2F Sitting Room obtained
+= カギを入手：居間（2F）
 
 Key to 2F The Twins' Room obtained
-= Key to 2F The Twins' Room obtained
+= カギを入手：双子の部屋（2F）
 
 Key to 2F West Hallway obtained
-= Key to 2F West Hallway obtained
+= カギを入手：西の廊下（2F）
 
 Key to 3F Armory obtained
-= Key to 3F Armory obtained
+= カギを入手：武具の間（3F）
 
 Key to 3F Balcony obtained
-= Key to 3F Balcony obtained
+= カギを入手：バルコニー（3F）
 
 Key to 3F Clockwork Room obtained
-= Key to 3F Clockwork Room obtained
+= カギを入手：ぜんまいの部屋（3F）
 
 Key to 3F Safari Room obtained
-= Key to 3F Safari Room obtained
+= カギを入手：サファリの部屋（3F）
 
 Key to 3F The Artist's Studio obtained
-= Key to 3F The Artist's Studio obtained
+= カギを入手：画家のアトリエ（3F）
 
 Key to BF Breaker Room obtained
-= Key to BF Breaker Room obtained
+= カギを入手：ブレーカー室（BF）
 
 Key to BF Cellar obtained
-= Key to BF Cellar obtained
+= カギを入手：地下倉庫（BF）
 
 Key to BF Cold Storage obtained
-= Key to BF Cold Storage obtained
+= カギを入手：冷蔵室（BF）
 
 Key to BF Pipe Room obtained
-= Key to BF Pipe Room obtained
+= カギを入手：配管室（BF）
 
 King of Hyrule
 = King of Hyrule
@@ -19922,10 +19922,10 @@ Little Boo Peep
 = Little Boo Peep
 
 Location unlocked
-= Location unlocked
+= 場所を解放済み
 
 Location visited
-= Location visited
+= 場所を訪れた
 
 Loot the Sailor
 = Loot the Sailor
@@ -20309,34 +20309,34 @@ Mario's Glove
 = Mario's Glove
 
 Mario's Glove obtained
-= Mario's Glove obtained
+= マリオの手袋を入手
 
 Mario's Hat
 = Mario's Hat
 
 Mario's Hat obtained
-= Mario's Hat obtained
+= マリオの帽子を入手
 
 Mario's Letter
 = Mario's Letter
 
 Mario's Letter obtained
-= Mario's Letter obtained
+= マリオの手紙を入手
 
 Mario's Shoe
 = Mario's Shoe
 
 Mario's Shoe obtained
-= Mario's Shoe obtained
+= マリオの靴を入手
 
 Mario's Star
 = Mario's Star
 
 Mario's Star obtained
-= Mario's Star obtained
+= マリオのスターを入手
 
 Max health (quarter hearts; the lowest two bits count heart pieces)
-= Max health (quarter hearts; the lowest two bits count heart pieces)
+= 最大体力（1/4ハート単位、下位2ビットはハートのかけらの数）
 
 Medium Pearl
 = Medium Pearl
@@ -20396,28 +20396,28 @@ Near Chu Jelly Juice Shop
 = Near Chu Jelly Juice Shop
 
 Near the Hall of Wealth
-= Near the Hall of Wealth
+= 富の広間の近く
 
 New Game +
 = New Game +
 
 Next to Sam's bench
-= Next to Sam's bench
+= サムのベンチの横
 
 Next to a bookshelf
-= Next to a bookshelf
+= 本棚の横
 
 Next to a fireplace
-= Next to a fireplace
+= 暖炉の横
 
 Next to the counter
-= Next to the counter
+= カウンターの横
 
 Next to the door
-= Next to the door
+= 扉の横
 
 Next to the stairs
-= Next to the stairs
+= 階段の横
 
 Niko
 = Niko
@@ -20441,52 +20441,52 @@ Olivio
 = Olivio
 
 On a blue scaffolding above a rotating crane
-= On a blue scaffolding above a rotating crane
+= 回るクレーンの上の青い足場
 
 On a blue scaffolding above a ship
-= On a blue scaffolding above a ship
+= 船の上の青い足場
 
 On a ledge at the back of the second floor of the hotel
-= On a ledge at the back of the second floor of the hotel
+= ホテル2階の奥の出っ張り
 
 On a ledge near the towers building
-= On a ledge near the towers building
+= 塔の建物の近くの出っ張り
 
 On a platform at the top of a palm tree
-= On a platform at the top of a palm tree
+= ヤシの木の上の足場
 
 On a shelf
-= On a shelf
+= 棚の上
 
 On a table
-= On a table
+= テーブルの上
 
 On the ceiling of a hut
-= On the ceiling of a hut
+= 小屋の天井
 
 On the ceiling of the Sand Cabana
-= On the ceiling of the Sand Cabana
+= サンドカバーナの天井
 
 On the first platform
-= On the first platform
+= 最初の足場の上
 
 On the ground
-= On the ground
+= 地面
 
 On the highest platform near the Ricco Tower
-= On the highest platform near the Ricco Tower
+= リコタワー近くの一番高い足場
 
 On the highest rope at the end of the amphitheater path
-= On the highest rope at the end of the amphitheater path
+= 円形劇場の道の突き当たりの一番高いロープ
 
 On the ledge of a pillar near the pool
-= On the ledge of a pillar near the pool
+= プール近くの柱の出っ張り
 
 On the pillar near the two clouds
-= On the pillar near the two clouds
+= 2つの雲の近くの柱の上
 
 On the swinging ships support
-= On the swinging ships support
+= バイキングの支柱の上
 
 Orca
 = Orca
@@ -20507,7 +20507,7 @@ Picto Box
 = Picto Box
 
 Pink Clockwork Soldier captured
-= Pink Clockwork Soldier captured
+= ピンクのぜんまい兵を捕まえた
 
 Pinwheel
 = Pinwheel
@@ -20516,16 +20516,16 @@ Pirate's Charm
 = Pirate's Charm
 
 Plant opened
-= Plant opened
+= 植物が開いた
 
 Plant watered on Area 2
-= Plant watered on Area 2
+= エリア2の植物に水をやった
 
 Plant watered on Area 3
-= Plant watered on Area 3
+= エリア3の植物に水をやった
 
 Plant watered on Area 4
-= Plant watered on Area 4
+= エリア4の植物に水をやった
 
 Poe
 = Poe
@@ -20537,7 +20537,7 @@ Postbox
 = ポスト
 
 Postbox is wriggling
-= Postbox is wriggling
+= ポストが揺れている
 
 Postman Statue
 = Postman Statue
@@ -20591,19 +20591,19 @@ Red Jewels
 = Red Jewels
 
 Red Rupee obtained
-= Red Rupee obtained
+= 赤ルピーを入手
 
 River freezed
-= River freezed
+= 川が凍った
 
 Rock Spire Isle: Purchased from Beedle
-= Rock Spire Isle: Purchased from Beedle
+= Rock Spire Isle：テリーから購入
 
 Rocket Nozzle unlocked
-= Rocket Nozzle unlocked
+= ロケットノズルを解放済み
 
 Room upside down
-= Room upside down
+= 部屋が逆さま
 
 Rose
 = Rose
@@ -20657,13 +20657,13 @@ Secret: Episode 6 Red Coins Challenge
 = Secret: Episode 6 Red Coins Challenge
 
 Secret: Episode 8 Spray the Sun
-= Secret: Episode 8 Spray the Sun
+= ひみつ：エピソード8、太陽に水をかける
 
 Secret: On the wall of Hidden Stairs
-= Secret: On the wall of Hidden Stairs
+= ひみつ：隠し階段の壁
 
 Secret: Spray the Golden Bird
-= Secret: Spray the Golden Bird
+= ひみつ：金の鳥に水をかける
 
 Seen
 = 遭遇済み
@@ -22382,19 +22382,19 @@ Songs
 = 曲
 
 Spade Key to BF Secret Altar obtained
-= Spade Key to BF Secret Altar obtained
+= スペードのカギを入手（秘密の祭壇（BF））
 
 Spade door to BF North Hallway unlocked
-= Spade door to BF North Hallway unlocked
+= スペードの扉の鍵を開けた：北の廊下（BF）
 
 Spade door to BF Secret Altar unlocked
-= Spade door to BF Secret Altar unlocked
+= スペードの扉の鍵を開けた：秘密の祭壇（BF）
 
 Spade door to BF Secret Altar unsealed
-= Spade door to BF Secret Altar unsealed
+= スペードの扉の封印を解いた：秘密の祭壇（BF）
 
 Speedy Spirit captured / escaped
-= Speedy Spirit captured / escaped
+= すばやいオバケを捕まえた／逃げられた
 
 Spoils Bag
 = Spoils Bag
@@ -22448,7 +22448,7 @@ Tingle
 = Tingle
 
 Tingle Chest appeared
-= Tingle Chest appeared
+= チンクルの宝箱が現れた
 
 Tingle Island
 = Tingle Island
@@ -22457,34 +22457,34 @@ Tingle Tuner
 = Tingle Tuner
 
 To the left of Zunari's Shop
-= To the left of Zunari's Shop
+= Zunariの店の左
 
 To the left of the blackboard
-= To the left of the blackboard
+= 黒板の左
 
 To the left of the door
-= To the left of the door
+= 扉の左
 
 To the left of the stage
-= To the left of the stage
+= ステージの左
 
 To the right of Zunari's Shop
-= To the right of Zunari's Shop
+= Zunariの店の右
 
 To the right of the blackboard
-= To the right of the blackboard
+= 黒板の右
 
 To the right of the door
-= To the right of the door
+= 扉の右
 
 To the right of the stage
-= To the right of the stage
+= ステージの右
 
 Toad reassured
-= Toad reassured
+= キノピオを落ち着かせた
 
 Tombstone is glowing
-= Tombstone is glowing
+= 墓石が光っている
 
 Tott
 = Tott
@@ -22499,7 +22499,7 @@ Treasures
 = 財宝
 
 Turbo Nozzle unlocked
-= Turbo Nozzle unlocked
+= ターボノズルを解放済み
 
 Turboo
 = Turboo
@@ -22511,31 +22511,31 @@ UnderBoo
 = UnderBoo
 
 Underwater below a red platform with an arrow
-= Underwater below a red platform with an arrow
+= 水中、矢印のある赤い足場の下
 
 Underwater below the waterfall
-= Underwater below the waterfall
+= 水中、滝の下
 
 Underwater following a school of blue fish
-= Underwater following a school of blue fish
+= 水中、青い魚の群れを追う
 
 Underwater following a school of red fish
-= Underwater following a school of red fish
+= 水中、赤い魚の群れを追う
 
 Underwater near the island with palm trees
-= Underwater near the island with palm trees
+= 水中、ヤシの木の島の近く
 
 Underwater near the wooden planks in the river
-= Underwater near the wooden planks in the river
+= 水中、川の木の板の近く
 
 Underwater on the left side of the windmill
-= Underwater on the left side of the windmill
+= 水中、風車の左側
 
 Underwater on the right side of the beach
-= Underwater on the right side of the beach
+= 水中、浜辺の右側
 
 Underwater on the right side of the windmill
-= Underwater on the right side of the windmill
+= 水中、風車の右側
 
 Valoo
 = Valoo
@@ -22544,16 +22544,16 @@ Visited
 = Visited
 
 Walls fade away
-= Walls fade away
+= 壁が消える
 
 Water Element Medal
 = Water Element Medal
 
 Water Element Medal obtained
-= Water Element Medal obtained
+= 水のエレメントのメダルを入手
 
 Waterfall stopped
-= Waterfall stopped
+= 滝が止まった
 
 Wild Pig
 = Wild Pig
@@ -22571,7 +22571,7 @@ Wind's Requiem
 = Wind's Requiem
 
 Windfall Island: Received from Mila
-= Windfall Island: Received from Mila
+= Windfall Island：Milaからもらう
 
 Windfall's Gang of Boys, The Killer Bees
 = Windfall's Gang of Boys, The Killer Bees
@@ -22580,7 +22580,7 @@ Wizzrobe
 = Wizzrobe
 
 Yoshi unlocked
-= Yoshi unlocked
+= ヨッシーを解放済み
 
 Zephos & Cyclos
 = Zephos & Cyclos
@@ -22750,10 +22750,10 @@ Kazuya
 = Kazuya
 
 Kick 13 level 1
-= Kick 13 level 1
+= Kick 13 レベル1
 
 Kick 13 level 2
-= Kick 13 level 2
+= Kick 13 レベル2
 
 King
 = King
@@ -22783,10 +22783,10 @@ Maximum health (units of 100)
 = 最大体力(100単位)
 
 Meteor level 1
-= Meteor level 1
+= Meteor レベル1
 
 Meteor level 2
-= Meteor level 2
+= Meteor レベル2
 
 Michelle
 = Michelle
@@ -22957,10 +22957,10 @@ Sound output
 = サウンド出力
 
 Stringer level 1
-= Stringer level 1
+= Stringer レベル1
 
 Stringer level 2
-= Stringer level 2
+= Stringer レベル2
 
 Stylish
 = スタイリッシュ
@@ -23002,10 +23002,10 @@ Versus wins
 = 対戦の勝利
 
 Vortex level 1
-= Vortex level 1
+= Vortex レベル1
 
 Vortex level 2
-= Vortex level 2
+= Vortex レベル2
 
 Wang
 = Wang
@@ -27351,298 +27351,298 @@ the file is being saved
 = ファイルを保存中です
 
 %APPDATA%\\bitburner\\saves (or the browser's Export Save button)
-= %APPDATA%\bitburner\saves (ou o botão Export Save do navegador)
+= %APPDATA%\bitburner\saves（またはブラウザーの「Export Save」ボタン）
 
 %LOCALAPPDATA%\\Astro\\Saved\\SaveGames (Steam version; Microsoft Store: the Xbox app container)
-= %LOCALAPPDATA%\Astro\Saved\SaveGames (versão Steam; Microsoft Store: o contêiner do app Xbox)
+= %LOCALAPPDATA%\Astro\Saved\SaveGames（Steam版。Microsoft StoreはXboxアプリのコンテナー）
 
 %LOCALAPPDATA%\\JH\\Saved\\SaveGames (the game's Unreal project is called JH)
-= %LOCALAPPDATA%\JH\Saved\SaveGames (o projeto Unreal do jogo se chama JH)
+= %LOCALAPPDATA%\JH\Saved\SaveGames（このゲームのUnrealプロジェクト名はJH）
 
 %LOCALAPPDATA%\\Ori and the Blind Forest DE (the original: %LOCALAPPDATA%\\Ori and the Blind Forest)
-= %LOCALAPPDATA%\Ori and the Blind Forest DE (o original: %LOCALAPPDATA%\Ori and the Blind Forest)
+= %LOCALAPPDATA%\Ori and the Blind Forest DE（オリジナル版：%LOCALAPPDATA%\Ori and the Blind Forest）
 
 %LOCALAPPDATA%\\Remnant2\\Saved\\SaveGames\\<Steam id> (Microsoft Store and Epic: the same folder under the account)
-= %LOCALAPPDATA%\Remnant2\Saved\SaveGames\<Steam id> (Microsoft Store e Epic: a mesma pasta dentro da conta)
+= %LOCALAPPDATA%\Remnant2\Saved\SaveGames\<Steam id>（Microsoft StoreとEpic：アカウント下の同じフォルダー）
 
 %LOCALAPPDATA%\\Warner Bros. Interactive Entertainment\\LEGO Batman - Legacy of the Dark Knight\\SaveGames\\steam\\<Steam id>
 = %LOCALAPPDATA%\Warner Bros. Interactive Entertainment\LEGO Batman - Legacy of the Dark Knight\SaveGames\steam\<Steam id>
 
 %USERPROFILE%\\AppData\\LocalLow\\IronGate\\Valheim\\characters_local (older or Steam Cloud: characters)
-= %USERPROFILE%\AppData\LocalLow\IronGate\Valheim\characters_local (versões antigas ou Steam Cloud: characters)
+= %USERPROFILE%\AppData\LocalLow\IronGate\Valheim\characters_local（旧版やSteam Cloudはcharacters）
 
 %USERPROFILE%\\AppData\\LocalLow\\Playsaurus\\Clicker Heroes (the saved game file; the in-game Save to file option also works)
-= %USERPROFILE%\AppData\LocalLow\Playsaurus\Clicker Heroes (o arquivo do jogo salvo; a opção Save to file do jogo também funciona)
+= %USERPROFILE%\AppData\LocalLow\Playsaurus\Clicker Heroes（セーブ済みのゲームファイル。ゲーム内の「Save to file」も使えます）
 
 %USERPROFILE%\\AppData\\LocalLow\\RedHook\\Darkest Dungeon II\\SaveFiles\\<id>\\profiles (runs in profile_<n>_runs\\<run>\\Save_<nnnn>_<stage>)
-= %USERPROFILE%\AppData\LocalLow\RedHook\Darkest Dungeon II\SaveFiles\<id>\profiles (partidas em profile_<n>_runs\<run>\Save_<nnnn>_<stage>)
+= %USERPROFILE%\AppData\LocalLow\RedHook\Darkest Dungeon II\SaveFiles\<id>\profiles（進行中の遠征はprofile_<n>_runs\<run>\Save_<nnnn>_<stage>）
 
 %USERPROFILE%\\Saved Games\\Arkane Studios\\Prey\\SaveGames (Prey_MS for the Microsoft Store version)
-= %USERPROFILE%\Saved Games\Arkane Studios\Prey\SaveGames (Prey_MS na versão da Microsoft Store)
+= %USERPROFILE%\Saved Games\Arkane Studios\Prey\SaveGames（Microsoft Store版はPrey_MS）
 
 %USERPROFILE%\\Saved Games\\Assassin's Creed Brotherhood\\SAVES (or the Ubisoft Connect savegames folder, game 26)
-= %USERPROFILE%\Saved Games\Assassin's Creed Brotherhood\SAVES (ou a pasta de savegames do Ubisoft Connect, jogo 26)
+= %USERPROFILE%\Saved Games\Assassin's Creed Brotherhood\SAVES（またはUbisoft Connectのsavegamesフォルダー、ゲーム26）
 
 %USERPROFILE%\\Saved Games\\Diablo II (1.13 and older: <install folder>\\Save)
-= %USERPROFILE%\Saved Games\Diablo II (1.13 e anteriores: <install folder>\Save)
+= %USERPROFILE%\Saved Games\Diablo II（1.13以前：<install folder>\Save）
 
 %USERPROFILE%\\Saved Games\\FALCOM\\Ao\\data<nnnn> (KAI: its own Saved Games folder)
-= %USERPROFILE%\Saved Games\FALCOM\Ao\data<nnnn> (KAI: sua própria pasta Saved Games)
+= %USERPROFILE%\Saved Games\FALCOM\Ao\data<nnnn>（KAIは専用のSaved Gamesフォルダー）
 
 %USERPROFILE%\\Saved Games\\TheGameBakers\\Cairn_RETAIL\\SAVEGAMES\\RETAIL\\STORY (SUMMIT for summit runs)
-= %USERPROFILE%\Saved Games\TheGameBakers\Cairn_RETAIL\SAVEGAMES\RETAIL\STORY (SUMMIT para partidas do Summit)
+= %USERPROFILE%\Saved Games\TheGameBakers\Cairn_RETAIL\SAVEGAMES\RETAIL\STORY（Summitの挑戦はSUMMIT）
 
 (an Aquiris folder under LocalLow is searched; otherwise open the file with the file browser)
-= (procura-se uma pasta Aquiris em LocalLow; caso contrário, abra o arquivo pelo navegador de arquivos)
+= （LocalLow内のAquirisフォルダーを探します。見つからない場合はファイルブラウザーで開いてください）
 
 (a Legends of Kingdom Rush folder under LocalLow is searched; otherwise open the file with the file browser)
-= (procura-se uma pasta Legends of Kingdom Rush em LocalLow; caso contrário, abra o arquivo pelo navegador de arquivos)
+= （LocalLow内のLegends of Kingdom Rushフォルダーを探します。見つからない場合はファイルブラウザーで開いてください）
 
 *.memory (one per save)
-= *.memory (um por save)
+= *.memory（セーブごとに1つ）
 
 *.ocs (players and worlds)
-= *.ocs (jogadores e mundos)
+= *.ocs（プレイヤーとワールド）
 
 *.sav (auto, quick and named saves)
-= *.sav (saves automáticos, rápidos e nomeados)
+= *.sav（オートセーブ、クイックセーブ、名前付きセーブ）
 
 0.celeste, 1.celeste, 2.celeste (settings.celeste holds the options)
-= 0.celeste, 1.celeste, 2.celeste (settings.celeste guarda as opções)
+= 0.celeste、1.celeste、2.celeste（settings.celesteは設定）
 
 1CHARACTERSLOT_BETA_<n> (and Epoch_Local_Global_Data_Beta, the stash files)
-= 1CHARACTERSLOT_BETA_<n> (e Epoch_Local_Global_Data_Beta, os arquivos do baú)
+= 1CHARACTERSLOT_BETA_<n>（保管箱のファイルはEpoch_Local_Global_Data_Beta）
 
 <Farm>_<id> (no extension)
-= <Farm>_<id> (sem extensão)
+= <Farm>_<id>（拡張子なし）
 
 <Module>.sav (the player as the game loads it), player.bic, localvault\\*.bic
-= <Module>.sav (o jogador como o jogo o carrega), player.bic, localvault\*.bic
+= <Module>.sav（ゲームが読み込むプレイヤー）、player.bic、localvault\*.bic
 
 <ROM name>.fla (128 KiB) or the .gci of the GameCube disc
-= <ROM name>.fla (128 KiB) ou o .gci do disco de GameCube
+= <ROM name>.fla（128 KiB）、またはゲームキューブ版ディスクの.gci
 
 <ROM name>.mpk (Controller Pak) or .sra
-= <ROM name>.mpk (Controller Pak) ou .sra
+= <ROM name>.mpk（コントローラパック）または.sra
 
 <ROM name>.sra (32 KiB) or the .gci of the GameCube disc
-= <ROM name>.sra (32 KiB) ou o .gci do disco de GameCube
+= <ROM name>.sra（32 KiB）、またはゲームキューブ版ディスクの.gci
 
 <Steam library>\\steamapps\\common\\XCom Terror from the Deep\\TFD\\GAME_<1-10>
 = <Steam library>\steamapps\common\XCom Terror from the Deep\TFD\GAME_<1-10>
 
 <adventure>_<date>.run (one per adventure in progress)
-= <adventure>_<date>.run (um por aventura em andamento)
+= <adventure>_<date>.run（進行中の冒険ごとに1つ）
 
 <company> - <game>.reg (exported for you), prefs, unity.<company>.<game>.plist
-= <company> - <game>.reg (exportado para você), prefs, unity.<company>.<game>.plist
+= <company> - <game>.reg（書き出したもの）、prefs、unity.<company>.<game>.plist
 
 <game id> save folder (the save file inside it, named like the folder)
-= pasta de saves <game id> (o arquivo de save dentro dela, com o mesmo nome da pasta)
+= <game id>のセーブフォルダー（中のセーブファイルはフォルダーと同じ名前）
 
 <game id>/<game id> inside the save folder
-= <game id>/<game id> dentro da pasta de saves
+= セーブフォルダー内の<game id>/<game id>
 
 <game id>/SaveData-00 … SaveData-09 inside the save folder
-= <game id>/SaveData-00 … SaveData-09 dentro da pasta de saves
+= セーブフォルダー内の<game id>/SaveData-00 … SaveData-09
 
 <game id>DOTHACK/dhdata01 … dhdata12 inside the save folder
-= <game id>DOTHACK/dhdata01 … dhdata12 dentro da pasta de saves
+= セーブフォルダー内の<game id>DOTHACK/dhdata01 … dhdata12
 
 <game id>G<slot> inside the save folder
-= <game id>G<slot> dentro da pasta de saves
+= セーブフォルダー内の<game id>G<slot>
 
 <game>.gci (one file for the whole game)
-= <game>.gci (um arquivo para o jogo todo)
+= <game>.gci（ゲーム全体で1ファイル）
 
 <hero id>.dat (decrypted, and encrypted again on save)
-= <hero id>.dat (descriptografado e criptografado de novo ao salvar)
+= <hero id>.dat（復号して開き、保存時に再び暗号化）
 
 <id>.player (one per character)
-= <id>.player (um por personagem)
+= <id>.player（キャラクターごとに1つ）
 
 <install folder>\\Save\\Save#### (Steam: steamapps\\common\\Deus Ex\\Save; some installs: Documents\\Deus Ex\\Save)
-= <install folder>\Save\Save#### (Steam: steamapps\common\Deus Ex\Save; em algumas instalações: Documents\Deus Ex\Save)
+= <install folder>\Save\Save####（Steam：steamapps\common\Deus Ex\Save。環境によってはDocuments\Deus Ex\Save）
 
 <map>.dxs: open the map named in SaveInfo.dxs, which holds JC (open SaveInfo.dxs to see which)
-= <map>.dxs: abra o mapa citado em SaveInfo.dxs, que guarda JC (abra SaveInfo.dxs para ver qual)
+= <map>.dxs：SaveInfo.dxsに書かれたマップを開いてください。JCのデータが入っています（どれかはSaveInfo.dxsを開くと分かります）
 
 <n>.sav (1.sav, 2.sav … one per character; profile.sav is the profile)
-= <n>.sav (1.sav, 2.sav … um por personagem; profile.sav é o perfil)
+= <n>.sav（1.sav、2.sav…とキャラクターごとに1つ。profile.savはプロフィール）
 
 <n>.sav (one per character; profile.sav is the profile)
-= <n>.sav (um por personagem; profile.sav é o perfil)
+= <n>.sav（キャラクターごとに1つ。profile.savはプロフィール）
 
 <n>.sav (one per slot)
-= <n>.sav (um por slot)
+= <n>.sav（スロットごとに1つ）
 
 <name>.d2s (SharedStash*.d2i is the shared stash)
-= <name>.d2s (SharedStash*.d2i é o baú compartilhado)
+= <name>.d2s（SharedStash*.d2iは共有の保管箱）
 
 <name>.das, savegame.das (auto and quick saves)
-= <name>.das, savegame.das (saves automáticos e rápidos)
+= <name>.das、savegame.das（オートセーブとクイックセーブ）
 
 <name>.sol (text, unlike Flash's .sol)
-= <name>.sol (texto, ao contrário do .sol do Flash)
+= <name>.sol（Flashの.solと違いテキスト形式）
 
 <number>.save (zlib-packed ones end in .save.z)
-= <number>.save (os compactados com zlib terminam em .save.z)
+= <number>.save（zlib圧縮されたものは.save.z）
 
 <save name>.xml (packed, despite the name)
-= <save name>.xml (compactado, apesar do nome)
+= <save name>.xml（名前に反して圧縮されています）
 
 <save name>.xml (the .bin beside it is not edited)
-= <save name>.xml (o .bin ao lado não é editado)
+= <save name>.xml（隣の.binは編集されません）
 
 <slot>.dat (and .hh)
-= <slot>.dat (e .hh)
+= <slot>.dat（と.hh）
 
 <world>.wld (Terraria 1.4 or later)
-= <world>.wld (Terraria 1.4 ou posterior)
+= <world>.wld（Terraria 1.4以降）
 
 <world>_0x….nhd (one per saved town)
-= <world>_0x….nhd (un par ville sauvegardée)
+= <world>_0x….nhd（保存した町ごとに1つ）
 
 An emulator's save folder or a dump from your own console: yuzu-style emulators keep it under nand\\user\\save\\0000000000000000\\<profile>\\<title id>, Ryujinx under bis\\user\\save\\<number>\\0
-= Le dossier de sauvegarde d'un émulateur ou un dump de votre propre console : les émulateurs de type yuzu le gardent sous nand\user\save\0000000000000000\<profile>\<title id>, Ryujinx sous bis\user\save\<number>\0
+= エミュレーターのセーブフォルダー、または自分の本体から吸い出したデータ：yuzu系エミュレーターはnand\user\save\0000000000000000\<profile>\<title id>、Ryujinxはbis\user\save\<number>\0にあります
 
 AutoSave, AutoSave.qs, Manual - Save1 ... (no extension)
-= AutoSave, AutoSave.qs, Manual - Save1 ... (sans extension)
+= AutoSave、AutoSave.qs、Manual - Save1 …（拡張子なし）
 
 BALDUR.gam (BALDUR.SAV holds the areas)
-= BALDUR.gam (BALDUR.SAV contient les zones)
+= BALDUR.gam（エリアはBALDUR.SAVにあります）
 
 BISLPSP02124GRA-S00 (one file per save, in a numbered folder)
-= BISLPSP02124GRA-S00 (un fichier par sauvegarde, dans un dossier numéroté)
+= BISLPSP02124GRA-S00（番号付きフォルダー内に、セーブごとに1ファイル）
 
 Binary saves (the game's default, and ironman) are edited in place and stay binary, with names read from the save's own string table. Debug-mode text saves open too
-= Les sauvegardes binaires (par défaut dans le jeu, et ironman) sont modifiées sur place et restent binaires, avec les noms lus dans la table de chaînes de la sauvegarde. Les sauvegardes texte du mode debug s'ouvrent aussi
+= バイナリー形式のセーブ（ゲームの標準とアイアンマン）はその場で編集され、バイナリーのままです。名前はセーブ自体の文字列表から読み取ります。デバッグモードのテキスト形式も開けます
 
 Binary saves (the game's default, and ironman) are edited in place and stay binary; the game doesn't publish its field names, so most fields show as numbers unless you add a token file. Debug-mode text saves open with every name
-= Les sauvegardes binaires (par défaut dans le jeu, et ironman) sont modifiées sur place et restent binaires ; le jeu ne publie pas les noms de ses champs, donc la plupart des champs s'affichent sous forme de nombres, sauf si vous ajoutez un fichier de jetons. Les sauvegardes texte du mode debug s'ouvrent avec tous leurs noms
+= バイナリー形式のセーブ（ゲームの標準とアイアンマン）はその場で編集され、バイナリーのままです。このゲームは項目名を公開していないため、トークンファイルを追加しない限り、ほとんどの項目は番号で表示されます。デバッグモードのテキスト形式はすべての名前付きで開けます
 
 Campaign<n>\\<slot>\\save.CSF (the player), <level>.level (each area)
-= Campaign<n>\<slot>\save.CSF (le joueur), <level>.level (chaque zone)
+= Campaign<n>\<slot>\save.CSF（プレイヤー）、<level>.level（各エリア）
 
 Career<id>-<slot> (no extension)
-= Career<id>-<slot> (sans extension)
+= Career<id>-<slot>（拡張子なし）
 
 Cemu: mlc01\\usr\\save\\00050000\\101c9400\\user\\80000001. Switch: an emulator's save folder or a dump from your own console (title id 01007EF00011E000)
-= Cemu : mlc01\usr\save\00050000\101c9400\user\80000001. Switch : le dossier de sauvegarde d'un émulateur ou un dump de votre propre console (title id 01007EF00011E000)
+= Cemu：mlc01\usr\save\00050000\101c9400\user\80000001。Switch：エミュレーターのセーブフォルダー、または自分の本体から吸い出したデータ（title id 01007EF00011E000）
 
 CompleteSave.cfg, CompleteSave1.cfg … (the profile is in user_profile.cfg)
-= CompleteSave.cfg, CompleteSave1.cfg … (le profil est dans user_profile.cfg)
+= CompleteSave.cfg、CompleteSave1.cfg …（プロフィールはuser_profile.cfg）
 
 CurrentPlayerSave.sav (the pilot); the run saves beside it
-= CurrentPlayerSave.sav (le pilote) ; les sauvegardes de parties se trouvent à côté
+= CurrentPlayerSave.sav（パイロット）。周回のセーブは同じ場所にあります
 
 DCSAV00.DSF … (one per slot)
-= DCSAV00.DSF … (un par emplacement)
+= DCSAV00.DSF …（スロットごとに1つ）
 
 DeadRising_01_Main … DeadRising_05_Main (one per slot; _Photo holds the photos)
-= DeadRising_01_Main … DeadRising_05_Main (un par emplacement ; _Photo contient les photos)
+= DeadRising_01_Main … DeadRising_05_Main（スロットごとに1つ。_Photoは写真）
 
 Decrypted and encrypted again on save, keeping the file's own keys: Nioh, Nioh 2 and Nioh 3 (the data opens for Value search), Wo Long: Fallen Dynasty and Fatal Frame II: Crimson Butterfly Remake (the JSON opens with every value by name; both checksums are made again), Stranger of Paradise: Final Fantasy Origin (Value search). Checked on the test files of KatanaSaveDataResigner
-= Déchiffrées et rechiffrées à l'enregistrement, en gardant les clés propres au fichier : Nioh, Nioh 2 et Nioh 3 (les données s'ouvrent pour la Recherche de valeur), Wo Long: Fallen Dynasty et Fatal Frame II: Crimson Butterfly Remake (le JSON s'ouvre avec chaque valeur par son nom ; les deux sommes de contrôle sont recalculées), Stranger of Paradise: Final Fantasy Origin (Recherche de valeur).
+= ファイル固有のキーを保ったまま、復号して開き保存時に再び暗号化します：仁王、仁王2、仁王3（データは値の検索用に開きます）、Wo Long: Fallen DynastyとFatal Frame II: Crimson Butterfly Remake（JSONがすべての値を名前付きで開き、両方のチェックサムを作り直します）、Stranger of Paradise: Final Fantasy Origin（値の検索）。KatanaSaveDataResignerのテストファイルで確認済み
 
 Decrypted for you (AES, with the save's MD5 worked out again) and opened with its slot, chapter and play time shown; edit values with Value search.
-= Déchiffrée pour vous (AES, avec le MD5 de la sauvegarde recalculé) et ouverte avec son emplacement, son chapitre et son temps de jeu affichés ; modifiez les valeurs avec la Recherche de valeur.
+= 自動で復号し（AES、セーブのMD5は再計算）、スロット、章、プレイ時間を表示して開きます。値は「値の検索」で編集します。
 
 Decrypted with your Steam account and encrypted again on save (the layer is the one Monster Hunter Rise uses); values in the Tree
-= Déchiffrée avec votre compte Steam et rechiffrée à l'enregistrement ; valeurs dans l'Arbre
+= Steamアカウントで復号し、保存時に再び暗号化します（暗号の層はモンスターハンターライズと同じ）。値はツリーにあります
 
 Decrypted, with its checksum kept right; values in the Tree
-= Déchiffrée, avec sa somme de contrôle maintenue correcte ; valeurs dans l'Arbre
+= チェックサムを正しく保ったまま復号します。値はツリーにあります
 
 Documents\\Forspoken\\<id> (the folder of your Steam account)
-= Documents\Forspoken\<id> (le dossier de votre compte Steam)
+= Documents\Forspoken\<id>（Steamアカウントのフォルダー）
 
 Documents\\My Games\\Runic Games\\Torchlight 2\\save\\<Steam id> (modsave\\<Steam id> with mods)
-= Documents\My Games\Runic Games\Torchlight 2\save\<Steam id> (modsave\<Steam id> avec des mods)
+= Documents\My Games\Runic Games\Torchlight 2\save\<Steam id>（MOD使用時はmodsave\<Steam id>）
 
 Documents\\My Games\\Wasteland2DC\\Save Games\\<save name> (Wasteland2 for the original release)
-= Documents\My Games\Wasteland2DC\Save Games\<save name> (Wasteland2 pour la version originale)
+= Documents\My Games\Wasteland2DC\Save Games\<save name>（オリジナル版はWasteland2）
 
 Documents\\My Games\\XCOM2 War of the Chosen\\XComGame\\SaveData
 = Documents\My Games\XCOM2 War of the Chosen\XComGame\SaveData
 
 Dolphin keeps GameCube saves as .gci files in its User\\GC folder, under the region and then Card A (Windows: Documents\\Dolphin Emulator\\GC or %APPDATA%\\Dolphin Emulator\\GC); export one from a card with Dolphin's memory card manager
-= Dolphin garde les sauvegardes GameCube sous forme de fichiers .gci dans son dossier User\GC, sous la région puis Card A (Windows : Documents\Dolphin Emulator\GC ou %APPDATA%\Dolphin Emulator\GC) ; exportez-en une depuis une carte avec le gestionnaire de cartes mémoire de Dolphin
+= Dolphinはゲームキューブのセーブを.gciファイルとしてUser\GCフォルダー内の地域、Card Aの下に保存します（Windows：Documents\Dolphin Emulator\GCまたは%APPDATA%\Dolphin Emulator\GC）。カードからはDolphinのメモリーカードマネージャーで書き出してください
 
 ES2_<date>.sav (the game), ES2__PREVIEW_<date>.sav and MetaData.sav (small, no progress)
-= ES2_<date>.sav (le jeu), ES2__PREVIEW_<date>.sav et MetaData.sav (petits, sans progression)
+= ES2_<date>.sav（ゲーム本体）、ES2__PREVIEW_<date>.sav、MetaData.sav（小さく、進行状況なし）
 
 Each save on the card opens on its own (Tools › Open another file in this archive lists them by product code and title) and is written back into its own blocks; use the value search for the numbers. Raw, DexDrive and VGS images. Checked on a public card image
-= Chaque sauvegarde de la carte s'ouvre séparément (Outils › Ouvrir un autre fichier de cette archive les liste par code produit et titre) et est réécrite dans ses propres blocs ; utilisez la Recherche de valeur pour les nombres. Images brutes, DexDrive et VGS. Vérifié sur une image de carte publique
+= カード内の各セーブは個別に開きます（「ツール › このアーカイブ内の別のファイルを開く」に製品コードとタイトルで一覧表示されます）。書き戻し先はそのセーブのブロックです。数値は「値の検索」を使ってください。raw、DexDrive、VGS形式のイメージに対応。公開されているカードイメージで確認済み
 
 Every PlayerPref by name (coins, unlocks, settings): ints, decimals and text, written back with their types. On Windows they're read from the registry and imported back on save; close the game first
-= Chaque PlayerPref par son nom (pièces, déblocages, réglages) : entiers, décimaux et texte, réécrits avec leurs types. Sous Windows, ils sont lus dans le registre et réimportés à l'enregistrement ; fermez d'abord le jeu
+= すべてのPlayerPrefを名前付きで表示（コイン、解除状況、設定）：整数、小数、テキストを型を保って書き戻します。Windowsではレジストリから読み取り、保存時に取り込み直します。先にゲームを終了してください
 
 Every file in every save folder on the card opens on its own (Tools › Open another file in this archive) and is written back with the card's error-correction codes made again; use the value search for the numbers. .ps2 images with ECC and .bin images without. Checked on cards made by mymc, the reference tool
-= Chaque fichier de chaque dossier de sauvegarde de la carte s'ouvre séparément (Outils › Ouvrir un autre fichier de cette archive) et est réécrit avec les codes de correction d'erreurs recalculés ; utilisez la Recherche de valeur pour les nombres. Images .ps2 avec ECC et images .bin sans. Vérifié sur des cartes créées par mymc, l'outil de référence
+= カード内のすべてのセーブフォルダーの各ファイルは個別に開き（「ツール › このアーカイブ内の別のファイルを開く」）、カードの誤り訂正符号を作り直して書き戻します。数値は「値の検索」を使ってください。ECC付きの.ps2イメージとECCなしの.binイメージに対応。基準ツールのmymcで作ったカードで確認済み
 
 Every save the Xbox app keeps, listed under the names the game gave them; each opens like the same game's Steam save (the game's screen if it has one) and is written back in place. Let the Xbox app finish syncing first
-= Toutes les sauvegardes que conserve l'application Xbox, listées sous les noms que leur a donnés le jeu ; chacune s'ouvre comme la sauvegarde Steam du même jeu (l'écran de jeu s'il en a un) et est réécrite sur place. Laissez d'abord l'application Xbox finir de se synchroniser
+= Xboxアプリが保持するすべてのセーブを、ゲームが付けた名前で一覧表示します。それぞれ同じゲームのSteam版セーブと同じように開き（ゲーム画面があれば表示）、その場に書き戻します。先にXboxアプリの同期を終わらせてください
 
 Every value by name (numbers, flags, text, lists), written back with its own type; dates, byte arrays and class names are kept as they were. Checked on 66 public sample files, each written back byte for byte
-= Chaque valeur par son nom (nombres, indicateurs, texte, listes), réécrite avec son propre type ; les dates, tableaux d'octets et noms de classes sont conservés tels quels. Vérifié sur 66 fichiers d'exemple publics, chacun réécrit octet par octet
+= すべての値を名前付きで表示（数値、フラグ、テキスト、リスト）し、型を保って書き戻します。日付、バイト配列、クラス名はそのまま残します。公開サンプル66ファイルで確認し、すべてバイト単位で一致して書き戻せました
 
 Every value by name (numbers, flags, text, lists, maps), written back with its own kind; dates, bytes and shared references are kept as they were. Covers Friday Night Funkin' and its engines and mods. Checked on a public Friday Night Funkin' save, written back byte for byte
-= Chaque valeur par son nom (nombres, indicateurs, texte, listes, tables), réécrite avec son propre genre ; les dates, octets et références partagées sont conservés tels quels. Couvre Friday Night Funkin' ainsi que ses moteurs et mods. Vérifié sur une sauvegarde publique de Friday Night Funkin', réécrite octet par octet
+= すべての値を名前付きで表示（数値、フラグ、テキスト、リスト、マップ）し、種類を保って書き戻します。日付、バイト列、共有参照はそのまま残します。Friday Night Funkin'とそのエンジンやMODに対応。公開されているFriday Night Funkin'のセーブで確認し、バイト単位で一致して書き戻せました
 
 File A.rxdata, File B.rxdata … (backups\\ holds the game's own backups)
-= File A.rxdata, File B.rxdata … (backups\ contient les copies de secours du jeu)
+= File A.rxdata、File B.rxdata …（backups\にはゲーム独自のバックアップがあります）
 
 GAMEDATA slot files
-= Fichiers d'emplacement GAMEDATA
+= GAMEDATAのスロットファイル
 
 Game screen
-= Écran de jeu
+= ゲーム画面
 
 Game screen (USA and Europe saves): the Ark you hold and the total earned, clear count, slain enemies, endings seen, every trap unlocked and how often each was used, and the options; the save's check bytes are written again. Checked on public saves
-= Écran de jeu (sauvegardes USA et Europe) : l'Arche que vous détenez et le total gagné, le nombre de parties terminées, les ennemis tués, les fins vues, chaque piège débloqué et le nombre de fois où chacun a servi, et les options ; les octets de contrôle de la sauvegarde sont réécrits. Vérifié sur des sauvegardes publiques
+= ゲーム画面（米国版と欧州版のセーブ）：所持しているArkと累計獲得量、クリア回数、倒した敵の数、見たエンディング、解除した各トラップと使用回数、オプション。セーブの検査バイトは書き直されます。公開セーブで確認済み
 
 Game screen (original 2017 release): Cole and Tess exchange tickets; the tagged profile has no checksum and item qualities and recipes are left alone. Checked on a public save
-= Écran de jeu (version originale de 2017) : les tickets d'échange de Cole et Tess ; le profil balisé n'a pas de somme de contrôle, et les qualités d'objets et les recettes sont laissées intactes. Vérifié sur une sauvegarde publique
+= ゲーム画面（2017年のオリジナル版）：ColeとTessの交換チケット。タグ付きプロフィールにはチェックサムがなく、アイテムの品質とレシピは変更しません。公開セーブで確認済み
 
 Game screen (original 2017 release): Cole; the tagged profile has no checksum and item qualities and recipes are left alone. Checked on a public save
-= Écran de jeu (version originale de 2017) : Cole ; le profil balisé n'a pas de somme de contrôle, et les qualités d'objets et les recettes sont laissées intactes. Vérifié sur une sauvegarde publique
+= ゲーム画面（2017年のオリジナル版）：Cole。タグ付きプロフィールにはチェックサムがなく、アイテムの品質とレシピは変更しません。公開セーブで確認済み
 
 Game screen (original and Ultimate): Gems, Crystals, Growth Points, Skill Orbs (lower only), the weapon-element stacks you own with a Max crafting materials button, and each progressed officer's skill points; both AES blocks and their seeds are handled. Checked on public saves of both editions
-= Écran de jeu (original et Ultimate) : Gems, Crystals, Growth Points, Skill Orbs (réduction uniquement), les piles d'éléments d'arme que vous possédez avec un bouton Matériaux d'artisanat au maximum, et les points de compétence de chaque officier ayant progressé ; les deux blocs AES et leurs graines sont gérés. Vérifié sur des sauvegardes publiques des deux éditions
+= ゲーム画面（通常版とUltimate版）：Gems、Crystals、Growth Points、Skill Orbs（減らすのみ）、所持している武器属性の束（「素材を最大」ボタン付き）、育成した各武将のスキルポイント。2つのAESブロックとそのシードにも対応。両エディションの公開セーブで確認済み
 
 Game screen (shared with Fallen Order): skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save. Checked on public saves
-= Écran de jeu (partagé avec Fallen Order) : points de compétence (non dépensés et total), stims, améliorations de santé et de la Force, secrets et progression de la carte, morts. Les enregistrements d'acteurs compressés en zlib sont ouverts puis recompressés à l'enregistrement. Vérifié sur des sauvegardes publiques
+= ゲーム画面（Fallen Orderと共通）：スキルポイント（未使用と合計）、スティム、体力とフォースの強化、シークレットとマップの進行度、死亡回数。zlib圧縮されたアクター記録は展開して開き、保存時に再び圧縮します。公開セーブで確認済み
 
 Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions (gold bars too), horses' bonding XP, dirt and hunger, every gun's wear, rust, soot and dirt, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves
-= Écran de jeu (mode histoire, PC) : argent, honneur, les cœurs de santé, d'endurance et de Dead Eye et leur XP, poids, santé sauvegardée, fonds du camp, munitions de la sacoche, consommables, herbes et provisions (lingots d'or compris), XP de lien, saleté et faim des chevaux, usure, rouille, suie et saleté de chaque arme à feu, 17 statistiques et l'horloge ; les primes sont affichées. Les provisions manquantes peuvent être ajoutées à la sacoche (expérimental). Rangs de défi pour les neuf défis de l'histoire, et cases étudié, découvert et possédé du compendium. Déchiffrée, avec chaque somme de contrôle réécrite, et rechiffrée à l'enregistrement. Vérifié sur de vraies sauvegardes
+= ゲーム画面（ストーリーモード、PC版）：所持金、名誉、体力・スタミナ・デッドアイの各コアとXP、体重、保存された体力、キャンプ資金、サッチェル内の弾薬、消耗品、ハーブ、食料（金の延べ棒も）、馬の絆XP、汚れと空腹、各銃の摩耗・錆・煤・汚れ、17種類の統計、時刻。懸賞金は表示のみ。足りない物資はサッチェルに追加できます（実験的）。ストーリーの9種類のチャレンジランクと、図鑑の調査・発見・所持のチェック。復号し、すべてのチェックサムを書き直して保存時に暗号化します。実際のセーブで確認済み
 
 Game screen (the original 2008 release): the shared Growth Points and each officer's Life, Musou, Attack, Defense and Speed; the checksum is rewritten. Checked on a public save
-= Écran de jeu (version originale de 2008) : les Growth Points partagés et, pour chaque officier, Life, Musou, Attack, Defense et Speed ; la somme de contrôle est réécrite. Vérifié sur une sauvegarde publique
+= ゲーム画面（2008年のオリジナル版）：共有のGrowth Pointsと各武将のLife、Musou、Attack、Defense、Speed。チェックサムは書き直されます。公開セーブで確認済み
 
 Game screen (the original PC release): money and the stored stats of each unlocked officer; the checksum is rewritten. Checked on a public save
-= Écran de jeu (version PC originale) : l'argent et les stats enregistrées de chaque officier débloqué ; la somme de contrôle est réécrite. Vérifié sur une sauvegarde publique
+= ゲーム画面（オリジナルPC版）：所持金と解放した各武将の保存ステータス。チェックサムは書き直されます。公開セーブで確認済み
 
 Game screen for .hack//Infection, Mutation, Outbreak and Quarantine: play time, unlocked servers, each party member's class, level, experience, money, affection and stats, and the items in Elf's Haven; each dhdata file of the save folder is one slot, and its checksum and preview in the system file are written again. Checked on public saves
-= Écran de jeu pour .hack//Infection, Mutation, Outbreak et Quarantine : temps de jeu, serveurs débloqués, classe, niveau, expérience, argent, affection et stats de chaque membre du groupe, et les objets d'Elf's Haven ; chaque fichier dhdata du dossier de sauvegarde est un emplacement, et sa somme de contrôle et son aperçu dans le fichier système sont réécrits. Vérifié sur des sauvegardes publiques
+= .hack//Infection、Mutation、Outbreak、Quarantineのゲーム画面：プレイ時間、解放したサーバー、各パーティーメンバーのクラス、レベル、経験値、所持金、親密度、ステータス、Elf's Havenのアイテム。セーブフォルダー内の各dhdataファイルが1スロットで、システムファイル内のチェックサムとプレビューも書き直されます。公開セーブで確認済み
 
 Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play time for each used slot. Checked on a public save
-= Écran de jeu pour Devil May Cry 1 (dmc1.sav) : orbes rouges, jaunes et bleus et temps de jeu pour chaque emplacement utilisé. Vérifié sur une sauvegarde publique
+= Devil May Cry 1（dmc1.sav）のゲーム画面：使用中の各スロットのレッド、イエロー、ブルーオーブとプレイ時間。公開セーブで確認済み
 
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set).
-= Écran de jeu pour JC Denton : crédits, points de compétence, énergie bioélectrique, santé par partie du corps, munitions, nombre de trousses de soin et d'autres objets, niveaux de compétences et d'augmentations (les valeurs que le jeu a omises ne peuvent pas être définies).
+= JC Dentonのゲーム画面：クレジット、スキルポイント、バイオ電気エネルギー、部位ごとの体力、弾薬、医療キットなどの所持数、スキルと強化のレベル（ゲームが省いた値は設定できません）。
 
 Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. The Unlocks panel adds every recipe, material, trophy and biome the game has to the character's lists.
 = プロフィールバージョン 33～47（現行のゲームバージョンを含む）で保存されたキャラクター用のゲーム画面。体力、スタミナ、スキル、アイテムのスタック（ゴールドは Coins）、品質と耐久度を編集でき、SHA-512 は書き直されます。「クラフト素材を最大に」ボタンは、所持している木材、石、鉱石、金属、毛皮などの通常素材をスタック上限まで増やし、ボスのドロップ、召喚アイテム、鍵の欠片はそのままにします。構造を認識できないキャラクターは読み取り専用で開きます。「解放」パネルは、ゲームにあるすべてのレシピ、素材、トロフィー、バイオームをキャラクターのリストに追加します。
 
 Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet. Checked on a public save
-= Écran de jeu pour le fichier du jardin des Chao : le niveau et les points de chaque stat (nage, vol, course, force, endurance, chance, intelligence) de chaque Chao ; la somme de contrôle du jardin est réécrite. La sauvegarde principale (anneaux, emblèmes) n'est pas encore modifiable. Vérifié sur une sauvegarde publique
+= チャオガーデンのファイル用ゲーム画面：各チャオのレベルと全ステータス（スイム、フライ、ラン、パワー、スタミナ、ラック、インテリ）のポイント。ガーデンのチェックサムは書き直されます。メインセーブ（リング、エンブレム）はまだ編集できません。公開セーブで確認済み
 
 Game screen for the level saves (.player); the auto save is unpacked for Value search. Metro Exodus has a Max crafting materials button that fills metal and chemicals to 300 (the Reader and Ranger Hardcore limit; Normal allows more)
-= Écran de jeu pour les sauvegardes de niveau (.player) ; la sauvegarde automatique est décompressée pour la Recherche de valeur. Metro Exodus a un bouton Matériaux d'artisanat au maximum qui remplit le métal et les produits chimiques à 300 (la limite des modes Reader et Ranger Hardcore ; Normal en permet davantage)
+= ステージセーブ（.player）のゲーム画面。オートセーブは展開して値の検索に使えます。Metro Exodusには金属と化学物質を300にする「素材を最大」ボタンがあります（ReaderとRanger Hardcoreの上限。Normalはさらに持てます）
 
 Game screen: Adol's level, maximum HP, experience and gold, and the difficulty (all six levels, written everywhere the game keeps it); the save's two cipher layers and checksums are handled. Checked on a public save
-= Écran de jeu : niveau, PV maximum, expérience et or d'Adol, et la difficulté (les six niveaux, écrite partout où le jeu la conserve) ; les deux couches de chiffrement et les sommes de contrôle de la sauvegarde sont gérées. Vérifié sur une sauvegarde publique
+= ゲーム画面：アドルのレベル、最大HP、経験値、所持金、難易度（全6段階、ゲームが記録するすべての場所に書き込みます）。セーブの2層の暗号とチェックサムにも対応。公開セーブで確認済み
 
 Game screen: Alucard's level, experience, HP, MP, hearts, strength, constitution, intelligence and luck, gold, kills, play time, subweapon, equipment, every relic, form and familiar card, spells, familiar levels, warp rooms, and the count of every weapon, shield, armor, accessory and potion. The memory-card preview of the save (gold and time) is kept in step. Checked on public saves
 = ゲーム画面: Alucard のレベル、経験値、HP、MP、ハート、筋力、体力、知力、運、ゴールド、撃破数、プレイ時間、サブウェポン、装備、すべてのレリック、フォームと使い魔のカード、魔法、使い魔のレベル、ワープルーム、すべての武器・盾・防具・アクセサリー・ポーションの所持数。セーブのメモリーカード用プレビュー (ゴールドと時間) も連動して更新されます。公開セーブで確認済みですが
