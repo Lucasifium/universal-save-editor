@@ -34,9 +34,9 @@ struct Token {
     end: usize,
 }
 
-fn tokenize(d: &[u8]) -> Vec<Token> {
-    let mut out = Vec::with_capacity(d.len() / 6);
-    let mut i = 0;
+/// The next token at or after `*i`, which moves past it.
+fn next_token(d: &[u8], at: &mut usize) -> Option<Token> {
+    let mut i = *at;
     while i < d.len() {
         let c = d[i];
         match c {
@@ -47,12 +47,12 @@ fn tokenize(d: &[u8]) -> Vec<Token> {
                 }
             }
             b'{' => {
-                out.push(Token { kind: Tok::Open, start: i, end: i + 1 });
-                i += 1;
+                *at = i + 1;
+                return Some(Token { kind: Tok::Open, start: i, end: i + 1 });
             }
             b'}' => {
-                out.push(Token { kind: Tok::Close, start: i, end: i + 1 });
-                i += 1;
+                *at = i + 1;
+                return Some(Token { kind: Tok::Close, start: i, end: i + 1 });
             }
             b'=' | b'<' | b'>' | b'!' | b'?' => {
                 let s = i;
@@ -60,7 +60,8 @@ fn tokenize(d: &[u8]) -> Vec<Token> {
                 if i < d.len() && d[i] == b'=' {
                     i += 1;
                 }
-                out.push(Token { kind: Tok::Op, start: s, end: i });
+                *at = i;
+                return Some(Token { kind: Tok::Op, start: s, end: i });
             }
             b'"' => {
                 let s = i;
@@ -72,18 +73,21 @@ fn tokenize(d: &[u8]) -> Vec<Token> {
                     i += 1;
                 }
                 i = (i + 1).min(d.len());
-                out.push(Token { kind: Tok::Quoted, start: s, end: i });
+                *at = i;
+                return Some(Token { kind: Tok::Quoted, start: s, end: i });
             }
             _ => {
                 let s = i;
                 while i < d.len() && !matches!(d[i], b' ' | b'\t' | b'\r' | b'\n' | b'{' | b'}' | b'=' | b'"' | b'<' | b'>' | b'#' | b';') {
                     i += 1;
                 }
-                out.push(Token { kind: Tok::Word, start: s, end: i });
+                *at = i;
+                return Some(Token { kind: Tok::Word, start: s, end: i });
             }
         }
     }
-    out
+    *at = i;
+    None
 }
 
 /// One editable scalar: where its text is and how to write it.
@@ -105,6 +109,9 @@ enum Kind {
     Deposits(u32),
     /// New Stellaris star systems, as `bodies::NewSystem`s.
     Systems,
+    /// A Crusader Kings III character's traits by name (index into `Traits::had`), written
+    /// over the numbers in its `traits` list.
+    Traits(usize),
 }
 
 #[derive(Clone, Copy, Debug)]
@@ -116,13 +123,21 @@ struct Leaf {
 
 struct Builder<'a> {
     d: &'a [u8],
+    /// The tokens read so far, from number `base` on. Files the Stellaris pages don't rewrite
+    /// keep only the last few: a Crusader Kings III save has a hundred million of them.
     toks: Vec<Token>,
+    base: usize,
+    lex_at: usize,
+    keep: bool,
     pos: usize,
     utf8: bool,
     leaves: Vec<Leaf>,
     editable: PtrMap,
     /// Paths always shown in full (the player's country).
     focus: Vec<String>,
+    /// Those of `focus` in the section being read.
+    near: Vec<String>,
+    depth: usize,
     budget: usize,
     /// Pointer of each leaf (same order as `leaves`).
     leaf_ptrs: Vec<u32>,
@@ -156,6 +171,12 @@ fn decode(b: &[u8], utf8: bool) -> String {
     } else {
         b.iter().map(|&c| super::bethesda_cp1252(c)).collect()
     }
+}
+
+/// Whether `ptr` is `focus`, inside it, or on the way to it.
+pub(super) fn on_path(focus: &str, ptr: &str) -> bool {
+    let (long, short) = if focus.len() > ptr.len() { (focus, ptr) } else { (ptr, focus) };
+    long.starts_with(short) && (long.len() == short.len() || long.as_bytes()[short.len()] == b'/')
 }
 
 /// Gives `ptr` to the leaf that is added next, number `leaf`.
@@ -201,8 +222,17 @@ impl Builder<'_> {
         v
     }
 
-    fn peek(&self, k: usize) -> Option<Token> {
-        self.toks.get(self.pos + k).copied()
+    fn peek(&mut self, k: usize) -> Option<Token> {
+        if !self.keep && self.pos - self.base > 4096 {
+            let read = (self.pos - self.base).min(self.toks.len());
+            self.toks.drain(..read);
+            self.base += read;
+        }
+        while self.base + self.toks.len() <= self.pos + k {
+            let t = next_token(self.d, &mut self.lex_at)?;
+            self.toks.push(t);
+        }
+        Some(self.toks[self.pos + k - self.base])
     }
 
     /// Skips a block whose `{` was just taken; returns how many values it held.
@@ -233,12 +263,12 @@ impl Builder<'_> {
         match t.kind {
             Tok::Open => {
                 self.pos += 1;
-                self.block(ptr, false)
+                self.nested(ptr)
             }
             Tok::Word if self.peek(1).is_some_and(|n| n.kind == Tok::Open) && !self.peek(2).is_some_and(|n| n.kind == Tok::Op) => {
                 // A tagged block: rgb { … }, hsv { … }, LIST { … }.
                 self.pos += 2;
-                self.block(ptr, false)
+                self.nested(ptr)
             }
             Tok::Close | Tok::Op => {
                 self.pos += 1;
@@ -249,6 +279,18 @@ impl Builder<'_> {
                 self.scalar(t, ptr)
             }
         }
+    }
+
+    /// A block whose `{` was just taken. Absurdly deep nesting is skipped, not recursed into.
+    fn nested(&mut self, ptr: &str) -> Value {
+        if self.depth >= super::pdxbin::MAX_DEPTH {
+            self.skip_block();
+            return Value::Null;
+        }
+        self.depth += 1;
+        let v = self.block(ptr, false);
+        self.depth -= 1;
+        v
     }
 
     fn field(&self, ptr: &str) -> Field {
@@ -285,7 +327,28 @@ impl Builder<'_> {
     }
 
     fn focused(&self, ptr: &str) -> bool {
-        self.focus.iter().any(|f| ptr == f || ptr.starts_with(&format!("{f}/")) || f.starts_with(&format!("{ptr}/")))
+        self.near.iter().any(|f| on_path(f, ptr))
+    }
+
+    /// Gives plain list items that turned out to share their block with keys the numbered keys
+    /// they are shown under, before a key such as `0` can claim an item's old path.
+    fn number_items(&mut self, ptr: &str, kv: &mut Map<String, Value>, list: &mut Vec<Value>, items: &[(usize, usize)]) {
+        for (i, v) in list.drain(..).enumerate() {
+            let (index, first) = items[i];
+            let last = items.get(i + 1).map_or(self.leaves.len(), |n| n.1);
+            let key = unique_key(kv, &format!("#{}", index + 1));
+            let (from, to) = (format!("{ptr}/{index}"), format!("{ptr}/{}", esc(&key)));
+            for leaf in first..last {
+                let old = self.editable.ptr(self.leaf_ptrs[leaf]);
+                if old == from || old.starts_with(&format!("{from}/")) {
+                    let new = format!("{to}{}", &old[from.len()..]);
+                    self.editable.remove(&old);
+                    self.editable.insert_str(&new, leaf);
+                    self.leaf_ptrs[leaf] = self.editable.node_or_add(&new).unwrap_or(ROOT);
+                }
+            }
+            kv.insert(key, v);
+        }
     }
 
     /// The items of a block (its `{` already taken), up to the closing `}` (or the end of
@@ -293,10 +356,10 @@ impl Builder<'_> {
     fn block(&mut self, ptr: &str, top: bool) -> Value {
         let mut kv = Map::new();
         let mut list: Vec<Value> = vec![];
-        let mut mixed = false;
         let mut hidden = 0usize;
-        // First leaf of each plain list item (to re-point them if the block turns out mixed).
-        let mut item_leaves: Vec<usize> = vec![];
+        // The index and first leaf of each plain list item, for `number_items`.
+        let mut items: Vec<(usize, usize)> = vec![];
+        let mut index = 0usize;
         loop {
             let Some(t) = self.peek(0) else { break };
             if t.kind == Tok::Close {
@@ -311,11 +374,15 @@ impl Builder<'_> {
                 self.budget = SECTION_BUDGET;
             }
             if keyed {
+                self.number_items(ptr, &mut kv, &mut list, &items);
                 let raw = self.text(t);
                 let name = raw.trim_matches('"').to_string();
                 let key = unique_key(&kv, &name);
                 let p = format!("{ptr}/{}", esc(&key));
                 self.pos += 2;
+                if top {
+                    self.near = self.focus.iter().filter(|f| on_path(f, &p)).cloned().collect();
+                }
                 if !self.fields.is_empty() && ptr.len() > 16 && ptr.starts_with("/planets/planet/") && !ptr[16..].contains('/') && !bodies::PLAIN_KEYS.contains(&name.as_str()) {
                     self.odd.entry(ptr[16..].to_string()).or_default().push(name.clone());
                 }
@@ -354,8 +421,9 @@ impl Builder<'_> {
                 }
                 kv.insert(key, v);
             } else {
-                mixed |= !kv.is_empty();
-                let p = format!("{ptr}/{}", list.len());
+                let numbered = !kv.is_empty();
+                let key = if numbered { unique_key(&kv, &format!("#{}", index + 1)) } else { index.to_string() };
+                let p = format!("{ptr}/{}", esc(&key));
                 if self.budget == 0 && !self.focused(&p) && self.field(&p) == Field::No {
                     hidden += 1;
                     if t.kind == Tok::Open {
@@ -364,14 +432,23 @@ impl Builder<'_> {
                     } else {
                         self.pos += 1;
                     }
-                    item_leaves.push(self.leaves.len());
-                    list.push(Value::Null);
+                    if !numbered {
+                        items.push((index, self.leaves.len()));
+                        list.push(Value::Null);
+                    }
+                    index += 1;
                     continue;
                 }
                 self.budget = self.budget.saturating_sub(1);
-                item_leaves.push(self.leaves.len());
+                let first = self.leaves.len();
                 let v = self.value(&p);
-                list.push(v);
+                if numbered {
+                    kv.insert(key, v);
+                } else {
+                    items.push((index, first));
+                    list.push(v);
+                }
+                index += 1;
             }
         }
         if hidden > 0 {
@@ -381,27 +458,7 @@ impl Builder<'_> {
         if kv.is_empty() {
             return Value::Array(list);
         }
-        if !list.is_empty() {
-            // Keys and plain values together: keep the plain ones under numbered keys.
-            let _ = mixed;
-            let end = self.leaves.len();
-            for (i, v) in list.into_iter().enumerate() {
-                let key = unique_key(&kv, &format!("#{}", i + 1));
-                // The item's values were recorded under "{ptr}/{i}"; move them to the key shown.
-                let (from, to) = (format!("{ptr}/{i}"), format!("{ptr}/{}", esc(&key)));
-                let last = item_leaves.get(i + 1).copied().unwrap_or(end);
-                for leaf in item_leaves[i]..last {
-                    let old = self.editable.ptr(self.leaf_ptrs[leaf]);
-                    if old == from || old.starts_with(&format!("{from}/")) {
-                        let new = format!("{to}{}", &old[from.len()..]);
-                        self.editable.remove(&old);
-                        self.editable.insert_str(&new, leaf);
-                        self.leaf_ptrs[leaf] = self.editable.node_or_add(&new).unwrap_or(ROOT);
-                    }
-                }
-                kv.insert(key, v);
-            }
-        }
+        self.number_items(ptr, &mut kv, &mut list, &items);
         Value::Object(kv)
     }
 }
@@ -460,6 +517,56 @@ struct PdxBackend {
     meta: Option<(usize, usize)>,
     lanes: Arc<Lanes>,
     bodies: Arc<bodies::Bodies>,
+    traits: Arc<Traits>,
+}
+
+/// Crusader Kings III: trait names by number, and what each character shown holds.
+#[derive(Debug, Default)]
+pub(super) struct Traits {
+    names: Vec<String>,
+    tracked: std::collections::HashSet<String>,
+    had: Vec<Vec<String>>,
+}
+
+impl Traits {
+    /// Adds the `trait_names` value of each character to the tree, replacing its numbers as
+    /// what is edited. Calls `leaf` with the value's path, its place and its number here.
+    pub(super) fn add(found: super::pdx_player::Found, nav: &dyn super::pdx_player::Nav, view: &mut Value, editable: &mut PtrMap, mut leaf: impl FnMut(&mut PtrMap, &str, (usize, usize), usize)) -> Traits {
+        let mut out = Traits { names: found.trait_names, tracked: found.tracked, had: vec![] };
+        if out.names.is_empty() {
+            return out;
+        }
+        if let (false, Some(top)) = (out.tracked.is_empty(), view.as_object_mut()) {
+            top.insert("traits_locked".into(), Value::from(out.tracked.iter().map(String::as_str).collect::<Vec<_>>().join(" ")));
+        }
+        for (ptr, v) in found.traits {
+            let items = nav.list(v);
+            let had: Vec<String> = items.iter().filter_map(|i| nav.id(*i)).filter_map(|i| out.names.get(i as usize).cloned()).collect();
+            let (Some(first), Some(last), true) = (items.first(), items.last(), had.len() == items.len()) else { continue };
+            // One value for the whole list, so a name given twice couldn't be told apart.
+            if had.iter().collect::<std::collections::HashSet<_>>().len() != had.len() {
+                continue;
+            }
+            let Some(obj) = view.pointer_mut(&ptr).and_then(Value::as_object_mut) else { continue };
+            obj.insert("trait_names".into(), Value::from(had.join(" ")));
+            for i in 0..had.len() {
+                editable.remove(&format!("{ptr}/traits/{i}"));
+            }
+            leaf(editable, &format!("{ptr}/trait_names"), (first.start, last.end), out.had.len());
+            out.had.push(had);
+        }
+        out
+    }
+
+    /// The trait numbers to write for a new `trait_names` value.
+    pub(super) fn numbers(&self, i: usize, v: &Value) -> Result<Vec<usize>, String> {
+        let want: Vec<&str> = v.as_str().ok_or("expected trait names separated by spaces")?.split_whitespace().collect();
+        if want.is_empty() {
+            return Err("a character needs at least one trait".into());
+        }
+        let list = super::ck3_traits::change(&self.had[i], &want, &self.names, &self.tracked)?;
+        list.iter().map(|t| self.names.iter().position(|n| n == t).ok_or_else(|| format!("there is no trait {t}"))).collect()
+    }
 }
 
 /// Every Stellaris system's hyperlanes, for rewriting them.
@@ -677,7 +784,19 @@ impl PdxBackend {
                 format!("{f:.prec$}", prec = decimals.max(1))
             }
             Kind::Bool => (if v.as_bool().ok_or("tick or untick it")? { "yes" } else { "no" }).to_string(),
-            Kind::Quoted => format!("\"{}\"", v.as_str().ok_or("expected text")?.replace('"', "\\\"")),
+            Kind::Quoted => {
+                let text = format!("\"{}\"", v.as_str().ok_or("expected text")?.replace('"', "\\\""));
+                // A backslash takes the character after it along: the closing quote must not be it.
+                let mut at = 1;
+                let bytes = text.as_bytes();
+                while at < bytes.len() && bytes[at] != b'"' {
+                    at += if bytes[at] == b'\\' { 2 } else { 1 };
+                }
+                if at + 1 != bytes.len() {
+                    return Err("a backslash can't stand at the end or before a quote".into());
+                }
+                text
+            }
             Kind::Lanes(i) => {
                 self.lanes.targets(i, v)?;
                 return Ok(vec![]);
@@ -694,6 +813,7 @@ impl PdxBackend {
                 self.bodies.new_systems(v, self.utf8)?;
                 return Ok(vec![]);
             }
+            Kind::Traits(i) => self.traits.numbers(i, v)?.iter().map(usize::to_string).collect::<Vec<_>>().join(" "),
             Kind::Name => bodies::literal_name(&self.data, self.utf8, leaf.start, v.as_str().ok_or("expected a name")?)?,
             Kind::Word => {
                 let s = match v {
@@ -701,7 +821,7 @@ impl PdxBackend {
                     Value::Number(n) => n.to_string(),
                     _ => return Err("expected a word".into()),
                 };
-                if s.is_empty() || s.bytes().any(|c| c.is_ascii_whitespace() || b"{}=\"#".contains(&c)) {
+                if s.is_empty() || s.bytes().any(|c| c.is_ascii_whitespace() || b"{}=\"#;<>".contains(&c)) {
                     return Err("this value can't contain spaces, quotes or braces".into());
                 }
                 s
@@ -768,7 +888,8 @@ impl Backend for PdxBackend {
         out.extend_from_slice(&self.data[at..]);
         if let (Some((field, _)), true) = (self.meta, meta_delta != 0) {
             let old = std::str::from_utf8(&out[field..field + 8]).ok().and_then(|h| i64::from_str_radix(h, 16).ok()).ok_or("the save's header can't be read")?;
-            out[field..field + 8].copy_from_slice(format!("{:08x}", old + meta_delta).as_bytes());
+            let len = u32::try_from(old + meta_delta).map_err(|_| "the save's header can't be read")?;
+            out[field..field + 8].copy_from_slice(format!("{len:08x}").as_bytes());
         }
         Ok(out)
     }
@@ -788,7 +909,7 @@ impl Backend for PdxBackend {
     /// Hyperlanes rewrite whole blocks (at both ends of a lane), so the file reads back with
     /// more changed than the one value edited.
     fn reshapes(&self, leaf: usize) -> bool {
-        matches!(self.leaves[leaf].kind, Kind::Lanes(_) | Kind::Bodies(_) | Kind::Name | Kind::Deposits(_) | Kind::Systems) || self.bodies.models.contains_key(&leaf)
+        matches!(self.leaves[leaf].kind, Kind::Lanes(_) | Kind::Bodies(_) | Kind::Name | Kind::Deposits(_) | Kind::Systems | Kind::Traits(_)) || self.bodies.models.contains_key(&leaf)
     }
 
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -857,32 +978,104 @@ const STELLARIS_FIELDS: &[&str] = &[
     "/last_created_system",
 ];
 
+/// Numbers the games never let past a cap: Crusader Kings III skills (100), Europa
+/// Universalis IV rulers' and leaders' abilities (6) and its technology (32).
+pub(super) fn limit_skills(doc: &mut TreeDoc) {
+    let (mut hundred, mut six, mut tech) = (vec![], vec![], vec![]);
+    for (p, _) in doc.editable.iter() {
+        let part: Vec<&str> = p.split('/').collect();
+        match part[1..] {
+            ["living", _, "skill", _] => hundred.push(p),
+            ["countries", _, "history", .., "ADM" | "DIP" | "MIL" | "fire" | "shock" | "manuever" | "siege"] => six.push(p),
+            ["countries", _, "technology", _] => tech.push(p),
+            _ => {}
+        }
+    }
+    doc.limit(&hundred, 0, 100);
+    doc.limit(&six, 0, 6);
+    doc.limit(&tech, 0, 32);
+}
+
+/// Where the first `key={ … }` of a text save ends.
+pub fn first_block(d: &[u8]) -> Option<usize> {
+    use super::pdx_player::{Nav, TextNav};
+    let nav = TextNav { d, from: 0 };
+    let mut end = None;
+    nav.each(nav.root(), &mut |k, v| {
+        end = (!k.is_empty() && v.block && d.get(v.end) == Some(&b'}')).then_some(v.end + 1);
+        false
+    });
+    end
+}
+
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
+    parse_with_meta(d, &[])
+}
+
+/// Opens the `gamestate` of a zipped save whose `meta` entry (text too) holds the date and the
+/// player: both are shown, read-only, and the player's country is shown in full.
+pub fn parse_with_meta(d: &[u8], side: &[u8]) -> Result<TreeDoc, String> {
     let (name, skip) = magic(d).unwrap_or((if is_eu3(d) { "Europa Universalis III save" } else { "Paradox save" }, 0));
     let utf8 = std::str::from_utf8(d).is_ok();
-    let toks = tokenize(&d[skip..]).into_iter().map(|t| Token { start: t.start + skip, end: t.end + skip, ..t }).collect();
-    let fields = if magic(d).is_none() && !is_eu3(d) { STELLARIS_FIELDS } else { &[] };
-    let mut b = Builder { d, toks, pos: 0, utf8, leaves: vec![], editable: PtrMap::new(), focus: focus_paths(d, utf8), budget: SECTION_BUDGET, leaf_ptrs: vec![], fields, lane_blocks: HashMap::new(), star_classes: HashMap::new(), marks: HashMap::new(), odd: HashMap::new() };
+    // Stellaris starts with its version; the newer games (and their unzipped text) with metadata.
+    let stellaris = magic(d).is_none() && d.starts_with(b"version=");
+    let fields = if stellaris { STELLARIS_FIELDS } else { &[] };
+    let mut focus = focus_paths(d, utf8);
+    let same_game = !side.is_empty() && magic(side).is_some_and(|m| m.0 == name);
+    if focus.is_empty() && same_game {
+        focus = focus_paths(side, utf8);
+    }
+    let nav = super::pdx_player::TextNav { d, from: skip };
+    let found = if name == "Paradox save" && !stellaris { super::pdx_player::find(&nav) } else { Default::default() };
+    focus.extend(found.focus.iter().cloned());
+    if name.starts_with("Hearts") {
+        let tag = focus.first().and_then(|p| p.strip_prefix("/countries/")).unwrap_or_default().to_string();
+        focus.extend(super::pdx_player::hoi4_leaders(&nav, &tag));
+    }
+    let title = found.title;
+    let mut b = Builder { d, toks: vec![], base: 0, lex_at: skip, keep: stellaris, pos: 0, utf8, leaves: vec![], editable: PtrMap::new(), focus, near: vec![], depth: 0, budget: SECTION_BUDGET, leaf_ptrs: vec![], fields, lane_blocks: HashMap::new(), star_classes: HashMap::new(), marks: HashMap::new(), odd: HashMap::new() };
     let mut view = b.block("", true);
     let lanes = lane_leaves(&mut b, &mut view);
     let bodies = bodies::body_leaves(&mut b, &mut view);
     bodies::name_leaves(&mut b, &mut view);
+    let traits = Traits::add(found, &nav, &mut view, &mut b.editable, |editable, ptr, (start, end), i| {
+        add_leaf(editable, &mut b.leaf_ptrs, ptr, b.leaves.len());
+        b.leaves.push(Leaf { start, end, kind: Kind::Traits(i) });
+    });
     if view.as_object().is_none_or(|m| m.len() < 2) {
         return Err("not a Paradox save".into());
+    }
+    if same_game {
+        if let (Ok(beside), Value::Object(top)) = (parse(side), &mut view) {
+            for key in ["date", "player", "displayed_country_name"] {
+                if let (Some(v), false) = (beside.view.get(key), top.contains_key(key)) {
+                    top.insert(key.into(), v.clone());
+                }
+            }
+        }
     }
     let kind = if view.pointer("/player_countries").is_some() || name.starts_with("Hearts") {
         "Hearts of Iron IV save"
     } else if view.pointer("/species_db").is_some() || view.pointer("/galaxy").is_some() || view.pointer("/required_dlcs").is_some() && view.pointer("/version").and_then(Value::as_str).is_some_and(|v| !v.contains('.')) {
         "Stellaris save"
     } else {
-        name
+        match title {
+            Some(super::pdx_player::Title::Ck3) => "Crusader Kings III save",
+            Some(super::pdx_player::Title::Eu5) => "Europa Universalis V save",
+            Some(super::pdx_player::Title::Vic3) => "Victoria 3 save",
+            Some(super::pdx_player::Title::Imperator) => "Imperator: Rome save",
+            None => name,
+        }
     };
     let meta = super::pdxbin::SavHeader::read(d).filter(|h| h.kind == 0 && h.meta_len > 0).map(|h| (15, h.len + h.meta_len));
-    let backend = PdxBackend { data: Arc::new(d.to_vec()), utf8, leaves: b.leaves, meta, lanes: Arc::new(lanes), bodies: Arc::new(bodies) };
+    let backend = PdxBackend { data: Arc::new(d.to_vec()), utf8, leaves: b.leaves, meta, lanes: Arc::new(lanes), bodies: Arc::new(bodies), traits: Arc::new(traits) };
     let mut doc = TreeDoc::new(view, b.editable, kind, Box::new(backend)).with_note(
         crate::i18n::tx("Big sections show their first few thousand values; your own country is shown in full. \
          The game may stop awarding achievements for an edited ironman campaign."),
     );
+    if matches!(kind, "Crusader Kings III save" | "Europa Universalis IV save") {
+        limit_skills(&mut doc);
+    }
     if kind == "Stellaris save" {
         // Leaders go from level 1 to 10.
         let levels: Vec<String> = doc.editable.iter().map(|(p, _)| p).filter(|p| p.starts_with("/leaders/") && p.ends_with("/level") && p.matches('/').count() == 3).collect();
@@ -1185,6 +1378,58 @@ mod tests {
         assert_eq!(v["planets"]["planet"]["2"]["deposits"], serde_json::json!([2, 3]));
         assert_eq!((v["deposit"]["3"]["type"].as_str(), v["deposit"]["3"]["deposit_holder"]["id"].as_i64()), (Some("d_physics_3"), Some(2)));
         assert_eq!(v["deposit"]["1"]["type"], "d_minerals_5");
+    }
+
+    /// Compressed Europa Universalis IV saves name the player in the entry beside the game state.
+    #[test]
+    fn the_player_is_read_from_the_entry_beside() {
+        let state = b"EU4txt\nspeed=0\ncountries={\n\tENG={\n\t\ttreasury=100.000\n\t}\n}\n";
+        let meta = b"EU4txt\ndate=1444.11.11\nplayer=\"ENG\"\n";
+        let mut doc = parse_with_meta(state, meta).unwrap();
+        assert_eq!((&doc.view["player"], &doc.view["date"]), (&Value::from("ENG"), &Value::from("1444.11.11")));
+        assert!(!doc.editable.contains_key("/player"));
+        doc.set("/countries/ENG/treasury", Value::from(250)).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), String::from_utf8_lossy(state).replace("100.000", "250.000").as_bytes());
+        // Another game's entry, or a broken one, changes nothing.
+        assert!(parse_with_meta(state, b"HOI4txt\nplayer=\"ENG\"\n").unwrap().view.get("player").is_none());
+    }
+
+    /// Hostile or cut-off files must not overflow the loader's stack or read past the end.
+    #[test]
+    fn odd_files_are_survived() {
+        std::thread::spawn(|| {
+            for path in ["a", "countries={ FRA"] {
+                let deep = format!("HOI4txt\nplayer=\"FRA\"\nx=1\n{path}={}", "{ a=".repeat(100_000));
+                let _ = parse(deep.as_bytes());
+            }
+        })
+        .join()
+        .unwrap();
+        for n in 4085..4110 {
+            let _ = parse(format!("EU4txt\nb=1\nc={{ {} }}\nd=", "7 ".repeat(n)).as_bytes());
+        }
+    }
+
+    #[test]
+    fn list_items_beside_numeric_keys_keep_their_own_place() {
+        let src = "HOI4txt\nplayer=\"FRA\"\ncountries={ FRA={ levels={ 10 0=2 1=3 20 } } }\n";
+        let mut doc = parse(src.as_bytes()).unwrap();
+        doc.set("/countries/FRA/levels/#1", Value::from(11)).unwrap();
+        doc.set("/countries/FRA/levels/0", Value::from(4)).unwrap();
+        doc.set("/countries/FRA/levels/#2", Value::from(21)).unwrap();
+        assert_eq!(String::from_utf8(doc.to_bytes().unwrap()).unwrap(), src.replace("10 0=2 1=3 20", "11 0=4 1=3 21"));
+    }
+
+    #[test]
+    fn text_that_would_break_the_file_is_refused() {
+        let mut doc = parse(b"HOI4txt\nplayer=\"FRA\"\nname=\"x\"\nword=abc\n").unwrap();
+        for bad in ["abc\\", "a\\\"b"] {
+            assert!(doc.set("/name", Value::from(bad)).is_err() || doc.to_bytes().is_err(), "{bad}");
+        }
+        for bad in ["a;b", "a<b"] {
+            assert!(doc.set("/word", Value::from(bad)).is_err() || doc.to_bytes().is_err(), "{bad}");
+        }
+        assert_eq!(first_block(b"meta_data={ a={ b=1 } }\nx=1"), Some(23));
     }
 
     #[test]
