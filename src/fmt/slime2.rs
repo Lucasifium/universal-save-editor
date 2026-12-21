@@ -734,7 +734,9 @@ impl Backend for B {
             _ => return self.check_leaf(leaf, v),
         };
         let own = self.slot(leaf).map_or(0, |(s, _)| i64::from(s.count));
-        int_in(v, 0.into(), max.max(own).into(), NOT_WHOLE)?;
+        if v.as_i64() != Some(own) {
+            int_in(v, 0.into(), max.into(), NOT_WHOLE)?;
+        }
         count_fits(view.pointer(&format!("{at}/Item")) == Some(&EMPTY.into()), v, own)
     }
     fn choices(&self, leaf: usize, _view: &Value) -> Option<Arc<Vec<String>>> {
