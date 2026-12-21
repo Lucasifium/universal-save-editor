@@ -1,0 +1,292 @@
+# Slime Rancher 2: names that differ from the words in the key, facts read from SR2SE (MIT).
+GadgetDefinition.AcceleratorGold	Gold Accelerator
+GadgetDefinition.AcceleratorGreen	Green Accelerator
+GadgetDefinition.AcceleratorGrey	Grey Accelerator
+GadgetDefinition.AcceleratorPink	Pink Accelerator
+GadgetDefinition.AcceleratorPurple	Purple Accelerator
+GadgetDefinition.AcceleratorRed	Red Accelerator
+GadgetDefinition.AuroraGrass	Aurora Flowers
+GadgetDefinition.AzureGlowShroom	Azure Glow Shrooms
+GadgetDefinition.BeachBlanketStriped	Striped Beach Blanket
+GadgetDefinition.BeachBlanketWaves	Wavey Beach Blanket
+GadgetDefinition.BlueSwampFlower	Azure Water Flower
+GadgetDefinition.BlueSwirlTreePrismatic	Prismatic Swirl Tree
+GadgetDefinition.BoomboxGrey	Grey Boombox
+GadgetDefinition.BoomboxPink	Pink Boombox
+GadgetDefinition.Bumper	Round Bumper
+GadgetDefinition.BumperBlue	Blue Round Bumper
+GadgetDefinition.BumperMint	Mint Round Bumper
+GadgetDefinition.Cannon	Stunt Cannon
+GadgetDefinition.CannonBlue	Blue Stunt Cannon
+GadgetDefinition.CannonMint	Mint Stunt Cannon
+GadgetDefinition.CarouselBlue	Blue Carousel
+GadgetDefinition.CarouselMint	Mint Carousel
+GadgetDefinition.CarouselPrismatic	Prismatic Carousel
+GadgetDefinition.ChillySlimeStackPrismatic	Prismatic Chilly Slime Stack
+GadgetDefinition.CouchSeat	Short Comfy Couch
+GadgetDefinition.CurvedStoneFencePrismatic	Curved Prismatic Stone Fence
+GadgetDefinition.DoubleCouchSeat	Long Comfy Couch
+GadgetDefinition.DreamLanternT2	Dream Lantern II
+GadgetDefinition.DroneStation	Quantum Drone Station
+GadgetDefinition.ElectricLampPillar	Electric Pillar Lamp
+GadgetDefinition.EmeraldVineTrellis	Small Emerald Trellis
+GadgetDefinition.EmeraldVineTrellisLarge	Wide Emerald Trellis
+GadgetDefinition.EnergyBeamNode	Radiant Projector
+GadgetDefinition.Fan	Easy Breezy Fan
+GadgetDefinition.FanPink	Pink Easy Breezy Fan
+GadgetDefinition.FanTarr	Tarr Fan
+GadgetDefinition.FerrisWheelBlue	Blue Ferris Wheel
+GadgetDefinition.FerrisWheelMint	Mint Ferris Wheel
+GadgetDefinition.FerrisWheelPrismatic	Prismatic Ferris Wheel
+GadgetDefinition.FlagAttention	Attention Flag
+GadgetDefinition.FlagCautious	Cautious Flag
+GadgetDefinition.FlagCurious	Curious Flag
+GadgetDefinition.FlagFruit	Fruit Flag
+GadgetDefinition.FlagHive	Hive Resource Flag
+GadgetDefinition.FlagMeat	Meat Flag
+GadgetDefinition.FlagMineral	Mineral Resource Flag
+GadgetDefinition.FlagSpout	Spout Resource Flag
+GadgetDefinition.FlagStabilizer	Stabilizer Flag
+GadgetDefinition.FlagVeggie	Veggie Flag
+GadgetDefinition.FlowerLamp	Blue Flower Lamp
+GadgetDefinition.FlowerLampOrange	Orange Flower Lamp
+GadgetDefinition.FlowerLampPink	Pink Flower Lamp
+GadgetDefinition.FlowerLampPrismatic	Prismatic Flower Lamp
+GadgetDefinition.FlowerLampPurple	Purple Flower Lamp
+GadgetDefinition.FlowerPillowLarge	Large Blue Flower Pillow
+GadgetDefinition.FlowerPillowLargeCoral	Large Coral Flower Pillow
+GadgetDefinition.FlowerPillowLargePurple	Large Purple Flower Pillow
+GadgetDefinition.FlowerPillowLargeYellow	Large Yellow Flower Pillow
+GadgetDefinition.FlowerPillowSmall	Small Pink Flower Pillow
+GadgetDefinition.FlowerPillowSmallBlue	Small Blue Flower Pillow
+GadgetDefinition.FlowerPillowSmallPurple	Small Purple Flower Pillow
+GadgetDefinition.FlowerPillowSmallYellow	Small Yellow Flower Pillow
+GadgetDefinition.FlowerSlimeTree	Blue Floral Slime Tree
+GadgetDefinition.FlowerSlimeTreeCoral	Coral Floral Slime Tree
+GadgetDefinition.FlowerSlimeTreePurple	Purple Floral Slime Tree
+GadgetDefinition.FlowerSlimeTreeYellow	Yellow Floral Slime Tree
+GadgetDefinition.FrozenFlamePrismatic	Prismatic Frozen Flame
+GadgetDefinition.GigiBattery	High-Tech Battery
+GadgetDefinition.GigisCoreBarrier	High-Tech Wall
+GadgetDefinition.GordoSnareAdvanced	Advanced Gordo Snare
+GadgetDefinition.GordoSnareMaster	Master Gordo Snare
+GadgetDefinition.GordoSnareNovice	Novice Gordo Snare
+GadgetDefinition.GreenGrass	Emerald Grass
+GadgetDefinition.Harmonizer	Nullifier
+GadgetDefinition.IceFrostedShell	Frosted Shell
+GadgetDefinition.ItemDisplay	Display Case
+GadgetDefinition.LaZeeDistributor	Distributor
+GadgetDefinition.LanternBeach	Beach Lantern
+GadgetDefinition.LargePinkBonsaiPrismatic	Large Prismatic Bonsai
+GadgetDefinition.LavaFountain	Magma Fountain
+GadgetDefinition.LavaLampBlue	Blue Lava Lamp
+GadgetDefinition.LavaLampGold	Gold Lava Lamp
+GadgetDefinition.LavaLampGreen	Green Lava Lamp
+GadgetDefinition.LavaLampGrey	Shadow Lava Lamp
+GadgetDefinition.LavaLampRed	Red Lava Lamp
+GadgetDefinition.LavaLampViolet	Prismatic Lava Lamp
+GadgetDefinition.LinkedCannon	Blue Linked Cannon
+GadgetDefinition.LinkedCannonGold	Gold Linked Cannon
+GadgetDefinition.LinkedCannonGreen	Green Linked Cannon
+GadgetDefinition.LinkedCannonGrey	Grey Linked Cannon
+GadgetDefinition.LinkedCannonOutput	Blue Linked Cannon
+GadgetDefinition.LinkedCannonOutputGold	Gold Linked Cannon
+GadgetDefinition.LinkedCannonOutputGreen	Green Linked Cannon
+GadgetDefinition.LinkedCannonOutputGrey	Grey Linked Cannon
+GadgetDefinition.LinkedCannonOutputPink	Pink Linked Cannon
+GadgetDefinition.LinkedCannonOutputRed	Red Linked Cannon
+GadgetDefinition.LinkedCannonOutputViolet	Violet Linked Cannon
+GadgetDefinition.LinkedCannonPink	Pink Linked Cannon
+GadgetDefinition.LinkedCannonRed	Red Linked Cannon
+GadgetDefinition.LinkedCannonViolet	Violet Linked Cannon
+GadgetDefinition.MediumPalmPrismatic	Medium Prismatic Palm
+GadgetDefinition.MediumRedAshwoodPrismatic	Medium Prismatic Ashwood
+GadgetDefinition.MiniatureWindmillPrismatic	Prismatic Miniature Windmill
+GadgetDefinition.MinisDome	Miniatures Dome
+GadgetDefinition.MossyHenStatuePrismatic	Prismatic Mossy Hen Statue
+GadgetDefinition.Net	Medium Net
+GadgetDefinition.NetPost	Small Net
+GadgetDefinition.NetTall	Large Net
+GadgetDefinition.PinkGlowShroom	Pink Glow Shrooms
+GadgetDefinition.PinkStripedLampBlue	Blue Striped Lamp
+GadgetDefinition.PinkStripedLampMint	Mint Striped Lamp
+GadgetDefinition.PinkStripedLampPrismatic	Prismatic Striped Lamp
+GadgetDefinition.PinwheelLarge	Large Pinwheel
+GadgetDefinition.PinwheelLargePinkLemonade	Large Pink Lemonade Pinwheel
+GadgetDefinition.PinwheelLargePrismatic	Large Prismatic Pinwheel
+GadgetDefinition.PinwheelLargeTeal	Large Teal Pinwheel
+GadgetDefinition.PinwheelSmall	Small Pinwheel
+GadgetDefinition.PinwheelSmallPinkLemonade	Small Pink Lemonade Pinwheel
+GadgetDefinition.PinwheelSmallPrismatic	Small Prismatic Pinwheel
+GadgetDefinition.PinwheelSmallTeal	Small Teal Pinwheel
+GadgetDefinition.PlatformHalfCircleGrass	Half-Circle Grass Platform
+GadgetDefinition.PlatformHalfCircleIce	Half-Circle Ice Platform
+GadgetDefinition.PlatformHalfCircleMagma	Half-Circle Magma Platform
+GadgetDefinition.PlatformHalfCircleMoss	Half-Circle Moss Platform
+GadgetDefinition.PlatformRoundGrass	Round Grass Platform
+GadgetDefinition.PlatformRoundIce	Round Ice Platform
+GadgetDefinition.PlatformRoundMagma	Round Magma Platform
+GadgetDefinition.PlatformRoundMoss	Round Moss Platform
+GadgetDefinition.PlatformStepGrass	Step Grass Platform
+GadgetDefinition.PlatformStepIce	Step Ice Platform
+GadgetDefinition.PlatformStepMagma	Step Magma Platform
+GadgetDefinition.PlatformStepMoss	Step Moss Platform
+GadgetDefinition.PortableScareSlime	Portable Scareslime
+GadgetDefinition.PortableSlimeBaitFruit	Fruit Slime Bait
+GadgetDefinition.PortableSlimeBaitMeat	Meat Slime Bait
+GadgetDefinition.PortableSlimeBaitVeggie	Veggie Slime Bait
+GadgetDefinition.PrismaDisruptionDetector	Disruption Detector
+GadgetDefinition.PurpleOak	Ancient Purple Oak
+GadgetDefinition.RedGrass	Ruby Grass
+GadgetDefinition.ScientistChair	Scientist's Chair
+GadgetDefinition.ScientistDesk	Scientist's Desk
+GadgetDefinition.SeesawBlue	Blue Seesaw
+GadgetDefinition.SeesawMint	Mint Seesaw
+GadgetDefinition.SeesawPrismatic	Prismatic Seesaw
+GadgetDefinition.ShipInABottle	Ship in a Bottle
+GadgetDefinition.SimpleBench	Conservatory Bench
+GadgetDefinition.SimpleChair	Conservatory Chair
+GadgetDefinition.SimpleFlag	Pennant
+GadgetDefinition.SimpleTable	Conservatory Table
+GadgetDefinition.SlimeJailStandie	Slime Jail Standee
+GadgetDefinition.SlimeStage	#1 Slime Stage
+GadgetDefinition.SlimeStageFloral	Pink Floral Slime Stage
+GadgetDefinition.SlimeStageFloralBlue	Blue Floral Slime Stage
+GadgetDefinition.SlimeStageFloralPurple	Purple Floral Slime Stage
+GadgetDefinition.SlimeStageFloralYellow	Yellow Floral Slime Stage
+GadgetDefinition.SlimeStageMonochromatic	Monochromatic #1 Slime Stage
+GadgetDefinition.SlimeStagePastel	Pastel #1 Slime Stage
+GadgetDefinition.SlimeStagePrismatic	Prismatic #1 Slime Stage
+GadgetDefinition.SnowZBench	SnowZ Bench
+GadgetDefinition.SnowmanStandie	Snowman Standee
+GadgetDefinition.StonePlatformRound	Round Stone Platform
+GadgetDefinition.StonePlatformSquare	Square Stone Platform
+GadgetDefinition.StraightStoneFencePrismatic	Straight Prismatic Stone Fence
+GadgetDefinition.Streamer	Ribbon Streamers
+GadgetDefinition.StreamerScarf	Scarf Streamers
+GadgetDefinition.SunflowerStandie	Sunflower Standee
+GadgetDefinition.SwingBlue	Blue Swing
+GadgetDefinition.SwingMint	Mint Swing
+GadgetDefinition.SwingPrismatic	Prismatic Swing
+GadgetDefinition.TallPinkFlowerReefPrismatic	Tall Prismatic Flower Reef
+GadgetDefinition.TarrStandie	Tarr Standee
+GadgetDefinition.TeacupLarge	Bountiful Teacup
+GadgetDefinition.TeacupLargeBlue	Bountiful Blue Teacup
+GadgetDefinition.TeacupLargeMint	Bountiful Mint Teacup
+GadgetDefinition.TeacupLargePrismatic	Bountiful Prismatic Teacup
+GadgetDefinition.TeacupSmall	Dainty Teacup
+GadgetDefinition.TeacupSmallBlue	Dainty Blue Teacup
+GadgetDefinition.TeacupSmallMint	Dainty Mint Teacup
+GadgetDefinition.TeacupSmallPrismatic	Dainty Prismatic Teacup
+GadgetDefinition.TeleporterAmber	Amber Teleporter
+GadgetDefinition.TeleporterBerry	Berry Teleporter
+GadgetDefinition.TeleporterBlue	Blue Teleporter
+GadgetDefinition.TeleporterButterscotch	Butterscotch Teleporter
+GadgetDefinition.TeleporterCocoa	Cocoa Teleporter
+GadgetDefinition.TeleporterGold	Gold Teleporter
+GadgetDefinition.TeleporterGreen	Green Teleporter
+GadgetDefinition.TeleporterGrey	Grey Teleporter
+GadgetDefinition.TeleporterHomeBlue	Blue Return Home Portal
+GadgetDefinition.TeleporterHomeGreen	Green Return Home Portal
+GadgetDefinition.TeleporterHomeRed	Red Return Home Portal
+GadgetDefinition.TeleporterHomeYellow	Yellow Return Home Portal
+GadgetDefinition.TeleporterPink	Pink Teleporter
+GadgetDefinition.TeleporterRed	Red Teleporter
+GadgetDefinition.TeleporterSanctuaryBlue	Blue Sanctuary Portal
+GadgetDefinition.TeleporterSanctuaryGreen	Green Sanctuary Portal
+GadgetDefinition.TeleporterSanctuaryTeal	Teal Sanctuary Portal
+GadgetDefinition.TeleporterSanctuaryViolet	Violet Sanctuary Portal
+GadgetDefinition.TeleporterSnowy	Snowy Teleporter
+GadgetDefinition.TeleporterViolet	Violet Teleporter
+GadgetDefinition.TeleporterZoneBluffs	Powderfall Bluffs Portal
+GadgetDefinition.TeleporterZoneGorge	Ember Valley Portal
+GadgetDefinition.TeleporterZoneLabyrinth	Grey Labyrinth Portal
+GadgetDefinition.TeleporterZoneStrand	Starlight Strand Portal
+GadgetDefinition.TrellisLarge	Wide Trellis
+GadgetDefinition.TripleHydroTurret	Trydro Turret
+GadgetDefinition.TwistyOvergrownTree	Giant Stalks
+GadgetDefinition.TwistyOvergrownTreePrismatic	Prismatic Giant Stalks
+GadgetDefinition.UmbrellaBeach	Beach Umbrella
+GadgetDefinition.UmbrellaBeachPinkLemonade	Pink Lemonade Beach Umbrella
+GadgetDefinition.UmbrellaBeachTeal	Teal Beach Umbrella
+GadgetDefinition.UmbrellaCherryBlossom	Sakura Umbrella
+GadgetDefinition.UmbrellaMoonflower	Moonflower Umbrella
+GadgetDefinition.UmbrellaSunflower	Sunflower Umbrella
+GadgetDefinition.UmbrellaSunflowerPeach	Peach Sunflower Umbrella
+GadgetDefinition.VioletSwirlShroomPrismatic	Prismatic Swirl Shroom
+GadgetDefinition.WarpDepotAmber	Amber Warp Depot
+GadgetDefinition.WarpDepotBerry	Berry Warp Depot
+GadgetDefinition.WarpDepotBlue	Blue Warp Depot
+GadgetDefinition.WarpDepotButterscotch	Butterscotch Warp Depot
+GadgetDefinition.WarpDepotCocoa	Cocoa Warp Depot
+GadgetDefinition.WarpDepotGold	Gold Warp Depot
+GadgetDefinition.WarpDepotGreen	Green Warp Depot
+GadgetDefinition.WarpDepotGrey	Grey Warp Depot
+GadgetDefinition.WarpDepotPink	Pink Warp Depot
+GadgetDefinition.WarpDepotRed	Red Warp Depot
+GadgetDefinition.WarpDepotSnowy	Snowy Warp Depot
+GadgetDefinition.WarpDepotViolet	Violet Warp Depot
+GadgetDefinition.WindSocks	Windsocks
+GadgetDefinition.trellisSmall	Small Trellis
+IdentifiableType.BeetVeggie	Heart Beet
+IdentifiableType.Chick	Chickadoo
+IdentifiableType.ComponentAcqDrone	Ghostly Drone
+IdentifiableType.ElderRooster	Elder Roostro
+IdentifiableType.GiantEggBriar	Giant Egg
+IdentifiableType.GiantEggCandied	Giant Egg
+IdentifiableType.GiantEggPainted	Giant Egg
+IdentifiableType.GiantEggSea	Giant Egg
+IdentifiableType.GiantEggStony	Giant Egg
+IdentifiableType.GiantEggThunder	Giant Egg
+IdentifiableType.GingerVeggie	Gilded Ginger
+IdentifiableType.GlitchBugReport	Bug Report
+IdentifiableType.Hen	Hen Hen
+IdentifiableType.LemonFruit	Phase Lemon
+IdentifiableType.LemonPhase	Phase Lemon
+IdentifiableType.LettuceVeggie	Water Lettuce
+IdentifiableType.MangoFruit	Mint Mango
+IdentifiableType.OcaocaVeggie	Oca Oca
+IdentifiableType.OnionVeggie	Odd Onion
+IdentifiableType.ParsnipVeggie	Silver Parsnip
+IdentifiableType.PearFruit	Prickle Pear
+IdentifiableType.PogoFruit	Pogofruit
+IdentifiableType.RanchDrone	Rancher Drone
+IdentifiableType.RingtailStatueLarge	Mysterious Statue
+IdentifiableType.RingtailStatueSmall	Mysterious Statue
+IdentifiableType.Rooster	Roostro
+IdentifiableType.Scarecrow	Scareslime
+IdentifiableType.StablePlort	Prisma Plort
+IdentifiableType.TarrGrowthLarge	Giant Tarr Barrier
+IdentifiableType.TaterVeggie	Turbo Tater
+IdentifiableType.ThunderChick	Thundercluck Chick
+IdentifiableType.ThunderHen	Thundercluck Hen
+IdentifiableType.UnstableFruit	Unstable Fruit
+IdentifiableType.UnstableVeggie	Unstable Veggie
+IdentifiableType.VineBulb	Vine Bud
+LiquidDefinition.GlitchDebugSpray	Debug Spray
+LiquidDefinition.MagicWater	Ancient Water
+LiquidDefinition.Snow	Snowball
+SlimeDefinition.GlitchTarr	Tarr Slime
+SlimeDefinition.SaberPink	Pink Saber Largo
+SlimeDefinition.TwinRingtail	Ringtail Twin Largo
+SlimeDefinition.TwinRock	Rock Twin Largo
+SlimeDefinition.TwinSaber	Saber Twin Largo
+SlimeDefinition.TwinSloomber	Sloomber Twin Largo
+SlimeDefinition.TwinTabby	Tabby Twin Largo
+SlimeDefinition.TwinTangle	Tangle Twin Largo
+ToyDefinition.FullMoon	Full Moon Ball
+ToyDefinition.Puffer	Plushie Puffer Fish
+ToyDefinition.SteamFox	Glo Glo Foxifur
+UpgradeComponent.ArchiveKeyComponent	Drone Archive Key
+UpgradeComponent.DashBootComponent	Dash Boot Module
+UpgradeComponent.DroneStationComponent	Drone Station Module
+UpgradeComponent.ExtraTankComponent	Vac Tank
+UpgradeComponent.HeartModuleComponent	Heart Cell
+UpgradeComponent.JetpackComponent	Jetpack Drive
+UpgradeComponent.PowerCoreComponent	Power Chip
+UpgradeComponent.PowerInjectorComponent	Injector Module
+UpgradeComponent.RegenComponent	Regen Module
+UpgradeComponent.ShadowSureShotComponent	Shadow Sureshot Module
+UpgradeComponent.SureShotComponent	Golden Sureshot Module
+UpgradeComponent.TankBoosterComponent	Storage Cell
+UpgradeComponent.TankGuardComponent	Tank Liner

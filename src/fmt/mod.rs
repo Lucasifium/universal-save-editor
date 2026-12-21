@@ -46,6 +46,7 @@ pub mod re5;
 pub mod anno;
 pub mod fable;
 pub mod slime;
+pub mod slime2;
 pub mod slime_items;
 pub mod hzd;
 pub mod hzd_items;
@@ -92,6 +93,7 @@ pub mod hld;
 pub mod payday2;
 pub mod wwz;
 pub mod ffpr;
+pub mod ffpr_magic;
 pub mod ffpr_names;
 pub mod fantasian;
 pub mod kh3;
@@ -696,6 +698,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if let Some(t) = nfsu2::parse(d) {
         return Some(t);
+    }
+    if slime2::looks(d) {
+        if let Some(t) = slime2::parse(d) {
+            return Some(t);
+        }
     }
     if slime::looks(d) {
         if let Some(t) = slime::parse(d) {

@@ -920,11 +920,19 @@ fn xcom2_details(ui: &mut Ui, cx: &mut GameCtx, soldiers: &[String], chimera: bo
                 for g in &gear {
                     ui.label(xcom2_slot(g["Slot"].as_str().unwrap_or_default()));
                     ui.label(template_words(g["Item"].as_str().unwrap_or_default())); // i18n-ok: a name from the save
+                    match g["tier"].as_str() {
+                        Some(label) => cx.cell(ui, &format!("{b}/Item tier/{}", crate::tree::esc(label)), 130.0),
+                        None => {
+                            ui.label("");
+                        }
+                    }
                     ui.end_row();
                 }
             }));
         }
-        ui.weak(tr("Class and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save."));
+        if !chimera {
+            ui.weak(tr("Weapons and armour with a drop-down can move to another tier. Change them in a save made at base, not during a mission. The soldier's class is shown only."));
+        }
     });
     ui.data_mut(|d| d.insert_temp(sid, pick));
 }
