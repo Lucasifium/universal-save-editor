@@ -1032,8 +1032,25 @@ pub(crate) mod tests {
 
     fn put(root: &mut Value, ptr: &str, v: Value) {
         let mut cur = root;
-        let parts: Vec<String> = ptr.split('/').skip(1).map(|s| s.replace("~1", "/").replace("~0", "~")).collect();
+        // The last entry of a list of one is the entry itself.
+        let parts: Vec<String> = ptr.split('/').skip(1).filter(|s| *s != "$").map(|s| s.replace("~1", "/").replace("~0", "~")).collect();
         for (i, k) in parts.iter().enumerate() {
+            // Two arrays side by side: the wanted name goes at the end of one, the value of the other.
+            if let Some((names, wanted)) = k.strip_prefix('^').and_then(|s| s.split_once('=')) {
+                let at = resolve(cur, &format!("/{k}/{}", parts[i + 1]));
+                if cur.pointer(&at).is_none() {
+                    for (key, v) in [(names, json!(wanted)), (&parts[i + 1], json!({}))] {
+                        if !cur[key].is_array() {
+                            cur[key] = json!([]);
+                        }
+                        cur[key].as_array_mut().unwrap().push(v);
+                    }
+                }
+                let at = resolve(cur, &format!("/{k}/{}", parts[i + 1]));
+                let cell = cur.pointer_mut(&at).unwrap();
+                let rest: String = parts[i + 2..].iter().map(|p| format!("/{p}")).collect();
+                return if rest.is_empty() { *cell = v } else { put(cell, &rest, v) };
+            }
             if !cur.is_object() {
                 *cur = json!({});
             }
