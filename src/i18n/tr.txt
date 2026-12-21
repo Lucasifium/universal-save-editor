@@ -40900,6 +40900,219 @@ Learn
 Learn ability
 = Yetenek öğren
 
+# src/game_ui/simple/classic_specs.rs
+
+Add weapons
+= Silah ekle
+Amulet sockets
+= Muska yuvaları
+Barbara
+= Barbara
+Body armor (%)
+= Çelik yelek (%)
+Bullets that hit
+= İsabet eden mermiler
+Businesses
+= İşletmeler
+Carried items
+= Taşınan eşyalar
+Catalina's robberies
+= Catalina'nın soygunları
+Chi
+= Chi
+Chi (maximum)
+= Chi (en fazla)
+Clip
+= Şarjör
+Cloth, leather and thread
+= Kumaş, deri ve iplik
+Crane
+= Vinç
+Criminals killed
+= Öldürülen suçlular
+Delivered
+= Teslim edildi
+Denise
+= Denise
+Dreamers' Mazes cleared
+= Tamamlanan rüya labirentleri
+Fighting styles
+= Dövüş stilleri
+Fires extinguished
+= Söndürülen yangınlar
+Focus (maximum)
+= Odak (en fazla)
+Franklin
+= Franklin
+Franklin's weapons
+= Franklin'in silahları
+GTA3sfN.sav in Documents\\Rockstar Games\\GTA III Definitive Edition\\Profiles\\<id>. The save has no health, armor or weapons in it: the game hands those out again when it loads. Ticking a stunt jump also adds its point to the progress. Close the game first.
+= Documents\Rockstar Games\GTA III Definitive Edition\Profiles\<id> içindeki GTA3sfN.sav. Kayıtta sağlık, zırh ve silah bulunmaz: oyun bunları yüklerken yeniden verir. Bir akrobasi atlayışını işaretlemek ilerlemeye de puanını ekler. Önce oyunu kapatın.
+GTASAsfN.sav in Documents\\Rockstar Games\\GTA San Andreas Definitive Edition\\Profiles\\<id>. The story table says which mission each contact offers next. Skipping missions leaves out everything they would have changed, such as new areas and contacts, so keep a backup. Close the game first.
+= Documents\Rockstar Games\GTA San Andreas Definitive Edition\Profiles\<id> içindeki GTASAsfN.sav. Hikâye tablosu her kişinin sıradaki görevini gösterir. Görevleri atlamak, yeni bölgeler ve kişiler gibi değiştirecekleri her şeyi dışarıda bırakır; bu yüzden bir yedek saklayın. Önce oyunu kapatın.
+GTAVCsfN.sav in Documents\\Rockstar Games\\GTA Vice City Definitive Edition\\Profiles\\<id>. A weapon picked for a slot comes with ammo. Close the game first.
+= Documents\Rockstar Games\GTA Vice City Definitive Edition\Profiles\<id> içindeki GTAVCsfN.sav. Bir yuva için seçilen silah cephanesiyle gelir. Önce oyunu kapatın.
+Game screen (story mode, PC): cash, health, armor, special ability, wanted level and skills of all three characters, their weapons with attachments, businesses, collectibles, the 100% checklist, statistics and the clock
+= Oyun ekranı (hikâye modu, PC): üç karakterin parası, sağlığı, yeleği, özel yeteneği, aranma seviyesi ve becerileri, eklentileriyle silahları, işletmeler, toplanabilirler, %100 listesi, istatistikler ve saat
+Game screen: guilders, kingsguilders and tokens, difficulty, each party member's experience, HP and MP, and all 554 remedies, sweets, meals, ingredients and materials by name, with a Max crafting materials button
+= Oyun ekranı: guilder, krallık parası ve jetonlar, zorluk, her grup üyesinin tecrübesi, HP ve MP'si ve adlarıyla 554 ilaç, şekerleme, yemek, malzeme ve materyal; üretim malzemelerini en yükseğe çıkarma düğmesiyle
+Game screen: money, health, armor and weapons by slot, body stats, skills, girlfriends, collectibles, territories and statistics, the next mission of 24 story contacts, the clock and weather
+= Oyun ekranı: para, sağlık, zırh ve yuvalara göre silahlar, vücut istatistikleri, beceriler, kız arkadaşlar, toplanabilirler, bölgeler ve istatistikler, 24 hikâye kişisinin sıradaki görevi, saat ve hava
+Game screen: money, health, armor and weapons by slot, hidden packages, mission rewards such as infinite sprint, the clock and weather, side jobs and statistics
+= Oyun ekranı: para, sağlık, zırh ve yuvalara göre silahlar, gizli paketler, sınırsız koşu gibi görev ödülleri, saat ve hava, yan işler ve istatistikler
+Game screen: money, hidden packages, the twenty unique stunt jumps, mission rewards such as infinite sprint, the clock and weather, and statistics
+= Oyun ekranı: para, gizli paketler, yirmi benzersiz akrobasi atlayışı, sınırsız koşu gibi görev ödülleri, saat ve hava ile istatistikler
+Game screen: silver, level, experience, attributes, conversation skills, alignment, health, chi and focus, appearance and follower levels; fighting styles, gems and carried items are shown by name
+= Oyun ekranı: gümüş, seviye, tecrübe, nitelikler, konuşma becerileri, yönelim, sağlık, chi ve odak, görünüş ve yoldaş seviyeleri; dövüş stilleri, mücevherler ve taşınan eşyalar adlarıyla gösterilir
+Gang tags sprayed
+= Boyanan çete işaretleri
+Gem
+= Mücevher
+Girlfriends
+= Kız arkadaşlar
+Grand Theft Auto V save: decrypted, and its checksum written again and encrypted when you save.
+= Grand Theft Auto V kaydı: şifresi çözüldü; kaydederken sağlama toplamı yeniden yazılır ve dosya yeniden şifrelenir.
+Grip
+= Tutamaç
+Guilders
+= Guilder
+Headshots
+= Kafadan vuruşlar
+Health, chi and focus
+= Sağlık, chi ve odak
+Helena
+= Helena
+Higgledy sweets
+= Higgledy şekerlemeleri
+Highest Firefighter level
+= En yüksek itfaiyeci seviyesi
+Highest Paramedic level
+= En yüksek ambulans seviyesi
+Highest Vigilante level
+= En yüksek kanunsuz seviyesi
+Highest damage in one hit
+= Tek vuruşta en yüksek hasar
+Hobbies and pastimes
+= Hobiler ve eğlenceler
+Ice cream sold
+= Satılan dondurma
+Import and export cars
+= İthalat ve ihracat araçları
+Intimidation
+= Gözdağı
+Katie
+= Katie
+Kingsguilders
+= Krallık parası
+Lives saved
+= Kurtarılan hayatlar
+Maximum armor
+= En fazla zırh
+Meals
+= Yemekler
+Meals cooked
+= Pişirilen yemekler
+Michael
+= Michael
+Michael's weapons
+= Michael'ın silahları
+Millie
+= Millie
+Next mission
+= Sıradaki görev
+Ore, wood and other materials
+= Cevher, odun ve diğer malzemeler
+Passed
+= Geçilen
+Photos taken
+= Çekilen fotoğraflar
+Pizzas delivered
+= Teslim edilen pizzalar
+Playing as
+= Oynanan karakter
+Property destroyed ($)
+= Verilen maddi zarar ($)
+Property owned
+= Sahip olunan mülkler
+Rampages passed
+= Geçilen katliamlar
+Random events
+= Rastgele olaylar
+Remedies
+= İlaçlar
+Rifle
+= Tüfek
+SGTA5nnnn in Documents\\Rockstar Games\\GTA V\\Profiles\\<id> (story mode on PC; GTA Online is kept on Rockstar's servers and can't be edited). Close the game and turn off cloud saves in the Rockstar Games Launcher first, or the old save may come back. Collectible counts, the checklist and the completion figure are kept in step with each other. Ticking the checklist changes the record only: it doesn't play the activity for you.
+= Documents\Rockstar Games\GTA V\Profiles\<id> içindeki SGTA5nnnn (PC hikâye modu; GTA Online Rockstar sunucularında tutulur ve düzenlenemez). Önce oyunu kapatın ve Rockstar Games Launcher'da bulut kayıtlarını kapatın, yoksa eski kayıt geri gelebilir. Toplanabilir sayıları, liste ve tamamlanma yüzdesi birbiriyle uyumlu tutulur. Listeyi işaretlemek yalnızca kaydı değiştirir: etkinliği sizin yerinize oynamaz.
+Safehouse visits
+= Sığınak ziyaretleri
+Save title
+= Kayıt başlığı
+Saved on
+= Kaydedilme tarihi
+Scope
+= Dürbün
+Sets every ingredient and crafting material in this list to 999, the most the game holds, including the ones you haven't found yet. Remedies, sweets and meals are left alone.
+= Bu listedeki her malzemeyi ve üretim materyalini, henüz bulmadıklarınız dahil, oyunun en yüksek değeri olan 999 yapar. İlaçlara, şekerlemelere ve yemeklere dokunulmaz.
+Side jobs
+= Yan işler
+Side quests finished
+= Tamamlanan yan görevler
+Skills used
+= Kullanılan beceriler
+Skirmishes won
+= Kazanılan çarpışmalar
+Special ability (%)
+= Özel yetenek (%)
+Spell upgrades
+= Büyü yükseltmeleri
+Spent on clothes ($)
+= Giysilere harcanan ($)
+Spent on weapons ($)
+= Silahlara harcanan ($)
+Strangers and freaks
+= Yabancılar ve tuhaflar
+Suppressor
+= Susturucu
+Taxi fares
+= Taksi yolculukları
+Territories held
+= Elde tutulan bölgeler
+This Ni no Kuni II save is cut short or damaged.
+= Bu Ni no Kuni II kaydı eksik veya hasarlı.
+Time fought (seconds)
+= Dövüş süresi (saniye)
+Time used (seconds)
+= Kullanım süresi (saniye)
+Tint
+= Renk
+Total
+= Toplam
+Total damage dealt
+= Verilen toplam hasar
+Trevor
+= Trevor
+Trevor's weapons
+= Trevor'ın silahları
+Unique jumps done
+= Tamamlanan benzersiz atlayışlar
+Unique stunt jumps
+= Benzersiz akrobasi atlayışları
+Wanted level
+= Aranma seviyesi
+Wanted stars attained
+= Alınan aranma yıldızları
+Wanted stars evaded
+= Atlatılan aranma yıldızları
+Weapon upgrades
+= Silah yükseltmeleri
+Weapons made
+= Yapılan silahlar
+data.bin in the USERDATA00 … USERDATA31 and AUTOSAVE folders of Steam\\userdata\\<account>\\589360\\remote. Every item is listed, held or not: give one you don't have a count to add it, or set a count to 0 to take the item out. Close the game and turn Steam Cloud off for it first, or the old save may come back. Saves from before the expansions have room for fewer items, so some you don't have are missing from their lists.
+= Steam\userdata\<account>\589360\remote içindeki USERDATA00 … USERDATA31 ve AUTOSAVE klasörlerinde bulunan data.bin. Sizde olsun olmasın her eşya listelenir: olmayan birini eklemek için sayı girin, çıkarmak için 0 yapın. Önce oyunu kapatın ve onun için Steam Cloud'u kapatın, yoksa eski kayıt geri gelebilir. Genişlemelerden önceki kayıtlarda daha az yer vardır, bu yüzden sizde olmayan bazı eşyalar listelerinde görünmez.
+save.sac in the save\\<save name> folders where the game is installed. Alignment runs from 0 (Closed Fist) to 255 (Open Palm), with 128 in the middle. Raising the level here gives no attribute points by itself: set those under Unspent attribute points.
+= Oyunun kurulu olduğu yerdeki save\<save name> klasörlerinde bulunan save.sac. Yönelim 0 (Kapalı Yumruk) ile 255 (Açık Avuç) arasındadır, ortası 128'dir. Burada seviyeyi yükseltmek nitelik puanı vermez: puanları harcanmamış nitelik puanlarından ayarlayın.
+
 Pokémon fan game
 = Pokémon hayran oyunu
 
@@ -41266,6 +41479,83 @@ Phone numbers
 
 Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
 = Oyun ekranı: 1-5. bölümlerde grup istatistikleri, ekipman ve büyüler, Karanlık Dünya eşyaları, önemli eşyalar, silahlar, zırhlar ve depo adlarıyla, kara dolarlar ve Aydınlık Dünya. Dosyanın her satırı düzenlenebilir.
+
+# src/game_ui/simple/classic_specs.rs (labels)
+
+Body (health)
+= Beden (sağlık)
+Charm (persuasion)
+= Cazibe (ikna)
+Closed Fist to Open Palm
+= Kapalı Yumruk'tan Açık Avuç'a
+Mind (focus)
+= Zihin (odak)
+Saved game
+= Kayıtlı oyun
+Spirit (chi)
+= Ruh (chi)
+
+# Mount & Blade: With Fire & Sword
+
+Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, your party's troops, wounded and prisoners, and your inventory, with items and troops by name
+= Oyun ekranı: karakterinin ve grubundaki kahramanların altını, deneyimi, harcanmamış puanları, nitelikleri, silah yeterlilikleri ve becerileri, grubunun askerleri, yaralıları ve esirleri ile envanterin; eşyalar ve askerler adlarıyla
+Grenade Throwing
+= El bombası atma
+Shooting from Horseback
+= At üstünde atış
+sg00.sav and the others from Documents\\Mount&Blade With Fire and Sword\\Savegames\\<module>. New items are plain and go into free inventory slots you can see. Singleplayer saves only. Close the game first.
+= Documents\Mount&Blade With Fire and Sword\Savegames\<module> içindeki sg00.sav ve diğerleri. Yeni eşyalar normal kalitededir ve envanterdeki görünen boş yuvalara gider. Yalnızca tek oyunculu kayıtlar. Önce oyunu kapatın.
+
+# Torment: Tides of Numenera, Vampyr, Might and Magic VII
+
+<save name>.mm7 from the game's Saves folder. Attributes and resistances are the base values, before items and spells. A skill at level 0 hasn't been learned. Close the game first.
+= Oyunun Saves klasöründeki <ad>.mm7. Nitelikler ve dirençler, eşyalar ve büyüler olmadan temel değerlerdir. 0. seviyedeki beceri öğrenilmemiştir. Önce oyunu kapatın.
+<save name>.ttn from %USERPROFILE%\\AppData\\LocalLow\\InXile Entertainment\\Torment\\Saves. The base value of a pool is its full size before bonuses from gear and effects. Supplies you already carry can be changed. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\InXile Entertainment\Torment\Saves içindeki <ad>.ttn. Bir havuzun temel değeri, donanım ve etki bonusları olmadan tam boyutudur. Zaten taşıdığın sarf malzemeleri değiştirilebilir. Önce oyunu kapatın.
+Arcomage losses
+= Arcomage yenilgileri
+Arcomage wins
+= Arcomage galibiyetleri
+Blood level
+= Kan miktarı
+Bounties collected
+= Toplanan ödüller
+Companions outside the party
+= Grup dışındaki yoldaşlar
+Fine
+= Para cezası
+Game screen: gold, food, alignment and fines, each party member's class, level, experience, skill points, health, spell points, attributes and resistances, every skill's level and rank, and which spells are learned
+= Oyun ekranı: altın, yiyecek, yönelim ve para cezaları, her grup üyesinin sınıfı, seviyesi, deneyimi, beceri puanları, sağlığı, büyü puanları, nitelikleri ve dirençleri, her becerinin seviyesi ve rütbesi ile öğrenilmiş büyüler
+Game screen: shillings, XP to spend, health, blood, deaths, and the count of every serum, kind of ammunition and crafting material you have carried
+= Oyun ekranı: şilin, harcanacak XP, sağlık, kan, ölümler ve taşıdığın her serumun, cephane türünün ve üretim malzemesinin sayısı
+Game screen: shins, and for you and every companion the tier, the XP left to spend and the health, might, speed and intellect pools, plus how many of each healing item and other supplies you carry
+= Oyun ekranı: shin, senin ve her yoldaşın kademesi, harcanacak XP'si ve sağlık, güç, hız ve zekâ havuzları, ayrıca taşıdığın iyileştirici eşya ve diğer malzemelerin sayısı
+GameSave_Slot<n>.sav from %LOCALAPPDATA%\\AVGame\\Saved\\SaveGames. The level goes up when you spend XP in the game. Items are listed once you have carried them. Close the game first.
+= %LOCALAPPDATA%\AVGame\Saved\SaveGames içindeki GameSave_Slot<n>.sav. Oyunda XP harcadıkça seviye yükselir. Eşyalar bir kez taşıdıktan sonra listelenir. Önce oyunu kapatın.
+Gold in the bank
+= Bankadaki altın
+Health (base)
+= Sağlık (temel)
+Intellect (base)
+= Zekâ (temel)
+Might (base)
+= Güç (temel)
+Party money
+= Grubun parası
+Prison terms
+= Hapis cezaları
+Scrap and valuables
+= Hurda ve değerli eşyalar
+Shillings
+= Şilin
+Shins
+= Shin
+Skill resets
+= Beceri sıfırlamaları
+Speed (base)
+= Hız (temel)
+XP to spend
+= Harcanacak XP
 
 Money is counted in silver (100 = 1 gold, with copper as the decimals). Items are listed by the game's own ids.
 = Para gümüş olarak sayılır (100 = 1 altın, bakır ondalık kısımdır). Eşyalar oyunun kendi kimlikleriyle listelenir.

@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- Grand Theft Auto V: new screen for story mode saves on PC, with cash, skills, weapons, businesses, collectibles and the 100% checklist.
+- Grand Theft Auto III, Vice City and San Andreas - The Definitive Edition: new screens for money, statistics and collectibles, plus weapons, side jobs, skills and story progress where the game saves them.
+- Ni no Kuni II: new screen for money, the party and every item by name, with a Max crafting materials button.
+- Jade Empire: new screen for silver, attributes, alignment, health, chi, focus and follower levels.
+- Mount & Blade: With Fire & Sword: new screen for gold, attributes, skills, companions, troops, prisoners and inventory.
+- Torment: Tides of Numenera: new screen for shins, XP, health and stat pools of the whole party, and supplies.
+- Vampyr: new screen for shillings, XP, health, blood, ammunition, serums and crafting materials.
+- Might and Magic VII: new screen for gold, food, classes, attributes, resistances, skills and spells.
 - Persona 5 Royal: add Personas to Joker's empty slots and register any Persona in the compendium. Skill, weapon, gun and accessory names now match the game.
 - Persona 4 Golden: edit the party's levels, stats and skills, Social Link ranks and the compendium, and add new Personas. Setting a level sets its experience too.
 - Persona 3 Reload: edit items, difficulty, Personas and their skills, party stats and the compendium. Episode Aigis saves open too. Ken and Koromaru are no longer swapped.
