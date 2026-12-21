@@ -747,6 +747,190 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# src/game_ui/cult.rs
+
+Unknown ({0})
+= 不明 ({0})
+
+Add an item…
+= アイテムを追加…
+
+e.g. bone
+= 例：骨
+
+An added item starts at 1: type the amount you want. Story items, meals and the weapons of quests are only shown when the save already has them.
+= 追加したアイテムは1個から始まります。欲しい数を入力してください。ストーリーアイテム、料理、クエストの武器は、セーブに既にある場合だけ表示されます。
+
+Loyalty
+= 忠誠心
+
+Life expectancy
+= 寿命
+
+Exhaustion
+= 過労
+
+Starvation
+= 飢餓
+
+Dissent
+= 反抗
+
+Feed, rest and heal everyone
+= 全員の食事・休息・病気を回復
+
+Fills every follower's food and rest and clears illness, exhaustion and starvation.
+= すべての信者の食事と休息を満たし、病気、過労、飢餓を取り除きます。
+
+Fill everyone's loyalty
+= 全員の忠誠心を満たす
+
+Fills every follower's loyalty bar, so each can level up at the next talk.
+= すべての信者の忠誠心ゲージを満たします。次に話しかけたときにレベルアップできます。
+
+Loyalty fills from 0 to 100, then the follower is ready to level up. A follower past their life expectancy can die of old age.
+= 忠誠心は0から100まで増え、満ちると信者がレベルアップできます。寿命を過ぎた信者は老衰で死ぬことがあります。
+
+Remove {0}
+= {0}を外す
+
+Add a trait…
+= 特性を追加…
+
+Work and Worship
+= 労働と崇拝
+
+Possessions
+= 財産
+
+Sustenance
+= 食料
+
+Afterlife
+= 死後の世界
+
+Law and Order
+= 法と秩序
+
+Sins
+= 罪
+
+Both
+= 両方
+
+Declared doctrines
+= 宣言した教義
+
+Not declared yet
+= 未宣言
+
+Swap a doctrine you have declared for the other one of its pair. The ritual, building or trait it brings is swapped with it.
+= 宣言した教義を、対になるもう一方と入れ替えます。教義で得られる儀式、建物、特性も一緒に入れ替わります。
+
+Tarot cards
+= タロットカード
+
+Curses
+= 呪い
+
+Fleeces
+= フリース
+
+Follower forms
+= 信者の姿
+
+Comes from the story, a boss, an event or an expansion: shown only.
+= ストーリー、ボス、イベント、拡張コンテンツで手に入るものです。表示のみです。
+
+Being worn: take it off in the game first.
+= 着用中です。先にゲーム内で外してください。
+
+The only one left: the game needs at least one.
+= 最後の1つです。ゲームには少なくとも1つ必要です。
+
+Adds the ones you don't have yet. What comes from the story, a boss, an event or an expansion you don't have is left out.
+= まだ持っていないものを追加します。ストーリー、ボス、イベント、持っていない拡張コンテンツのものは除きます。
+
+A ticked entry is unlocked. Unticking a weapon or a curse keeps it from turning up on a crusade.
+= チェックが付いたものは解放済みです。武器や呪いのチェックを外すと、聖戦に出てこなくなります。
+
+Cult name
+= 教団名
+
+Sins level
+= 罪のレベル
+
+Game screen: level, hearts and fervour, the cult's name, faith and levels, every item by name with new ones added, each follower's level, loyalty, needs and traits, a swap for each doctrine you declared, and tarot cards, relics, weapons, curses, fleeces, outfits and follower forms to unlock. Opens the encrypted slots of version 1.5 and later and the older JSON ones
+= ゲーム画面：レベル、ハート、熱意、教団の名前・信仰・レベル、名前付きの全アイテムと新規追加、信者ごとのレベル・忠誠心・欲求・特性、宣言した教義の入れ替え、タロットカード・遺物・武器・呪い・フリース・衣装・信者の姿の解放。バージョン1.5以降の暗号化されたセーブと、それ以前のJSONセーブを開けます
+
+slot_0.mp, slot_1.mp … (slot_0.json before version 1.5)
+= slot_0.mp、slot_1.mp …(バージョン1.5より前は slot_0.json)
+
+# src/game_ui: Nioh 2, S.T.A.L.K.E.R., Salt and Sanctuary
+
+Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Items are listed by name. You can change how many consumables, smithing materials and ammunition you have, and the level, familiarity and effects of your gear. Edit offline only
+= ゲーム画面: アムリタ、ゴールド、レベル、8 つの能力値、各武器・忍術・陰陽術の熟練度経験値。アイテムは名前で表示されます。消費アイテム、鍛冶素材、弾薬の数と、装備のレベル・熟練・効果を変更できます。編集はオフラインでのみ行ってください
+
+Game screen: level, salt, gold, kills, deaths, sanctuary rests, corruption, the playthrough number, your creed, and your standing and devotion with each creed
+= ゲーム画面: レベル、塩、ゴールド、撃破数、死亡回数、聖域での休息回数、腐敗、周回番号、信条、各信条との関係と信仰度
+
+Game screen: money, rank and reputation, how many supplies and ammo boxes you carry, the rounds in each box, and the condition of weapons and suits. The save may change size
+= ゲーム画面：所持金・ランク・評判、持っている物資と弾薬箱の数、各箱の弾数、武器とスーツの状態。セーブのサイズが変わることがあります
+
+Close the game first. Salt and gold are what you carry.
+= 先にゲームを閉じてください。塩とゴールドは所持分です。
+
+datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Devotion runs from 0 to 7, and -1 means you left that creed.
+= ゲームの savedata フォルダー内の datN.slv（キャラクターごとに 1 ファイル）。塩とゴールドはキャラクターの所持分です。信仰度は 0～7 で、-1 はその信条を捨てたことを表します。
+
+<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
+= ゲームの savedgames フォルダーの <name>.sav（Shadow of Chernobyl、Clear Sky）または <name>.scop（Call of Pripyat）。所持金・ランク・評判、物資と弾薬箱の数、武器とスーツの傷み具合。先にゲームを終了してください。
+
+Close the game first. New supplies and ammo boxes go into the backpack, and what you wear or have in a slot stays.
+= 先にゲームを終了してください。追加した物資と弾薬箱はバックパックに入り、装備中やスロット内の物はそのままです。
+
+How much familiarity a piece can reach depends on its rarity. An effect's number is the value the save keeps, which isn't always the number the game shows. Effects without a number box can't be changed.
+= 到達できる熟練は装備のレア度によって異なります。効果の数値はセーブに保存された値で、ゲーム内の表示と同じとは限りません。数値欄のない効果は変更できません。
+
+Ammo boxes
+= 弾薬箱
+
+Condition (%)
+= 状態 (%)
+
+Rounds
+= 弾数
+
+Creed
+= 信条
+
+Creed standing
+= 信条との関係
+
+Creed devotion
+= 信仰度
+
+The Iron Ones
+= The Iron Ones
+
+Devara's Light
+= Devara's Light
+
+The Three
+= The Three
+
+The Stone Roots
+= The Stone Roots
+
+Order of the Betrayer
+= Order of the Betrayer
+
+The House of Splendor
+= The House of Splendor
+
+Keepers of Fire and Sky
+= Keepers of Fire and Sky
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
@@ -4645,9 +4829,6 @@ Chapter
 Chapters
 = チャプター
 
-Chapters 2–4: the inventory's place in the file isn't mapped yet; every line is under Other lines (Advanced).
-= チャプター2–4：インベントリのファイル内の位置はまだ特定されていません。すべての行はその他の行（詳細）にあります。
-
 Chapters unlocked
 = 解放済みチャプター
 
@@ -4809,9 +4990,6 @@ Click a square to change it.
 
 Click an artifact to switch it on or off.
 = アーティファクトをクリックしてオン/オフを切り替えます。
-
-Click an item to change it. Empty slots can't be filled from here (use the Tree tab).
-= アイテムをクリックして変更します。空のスロットはここでは埋められません（ツリータブを使用）。
 
 Click damage
 = クリックダメージ
@@ -6373,14 +6551,8 @@ Gambling
 Game clock
 = ゲーム内時計
 
-Game item numbers; 0 is an empty slot.
-= ゲームのアイテム番号。0は空きスロット。
-
 Game mode
 = ゲームモード
-
-Game mode: 0 Survival, 1 Creative, 2 Adventure, 3 Spectator. Health and food go up to 20.
-= ゲームモード: 0 サバイバル、1 クリエイティブ、2 アドベンチャー、3 スペクテイター。体力と満腹度は最大20。
 
 Game settings
 = ゲーム設定
@@ -12138,9 +12310,6 @@ chest name or item
 count
 = 個数
 
-datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Items and the skill tree are not edited yet.
-= ゲームのsavedataフォルダー内のdatN.slv（キャラクターごとに1ファイル）。塩とゴールドはキャラクターの所持分です。アイテムとスキルツリーはまだ編集できません。
-
 defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
 = defaultES2File.txt（items.txt にショップのアイテムがあります）。お金の単位はマルクです。欲求は 0（良好）から 100（失神）までで、空腹や喉の渇きなどは低めに設定するのがおすすめです。
 
@@ -13128,9 +13297,6 @@ Chain
 
 Chapter 1
 = 第1章
-
-Chapter 2, 3 or 4
-= 第2・3・4章
 
 Character & ship
 = キャラクターと船
@@ -27379,9 +27545,6 @@ Game screen: CP (money) and its limit, PP, garage size and the race records. Che
 Game screen: Candles of Hope (profile), Relics, torch and inventory (run.json), heroes' HP and stress (actors.json). Checked on saves made before the Kingdoms update; Kingdoms' own files aren't covered
 = ゲーム画面: Candles of Hope (プロフィール)、Relics、トーチとインベントリ (run.json)、ヒーローの HP とストレス (actors.json)。Kingdoms アップデート前に作成されたセーブで確認済みです。Kingdoms 専用のファイルは対象外です
 
-Game screen: Chapter 1 fully (party, inventory as item numbers, Light World); Chapters 2–4: dark dollars and the party's stats and equipment. Every line of the file can be edited.
-= ゲーム画面: チャプター 1 のすべて (パーティ、アイテム番号で表したインベントリ、Light World)。チャプター 2〜4: ダークダラーとパーティのステータスおよび装備。ファイルのすべての行を編集できます。
-
 Game screen: Chris or Jill, health, poison, ink ribbons used, the eight inventory slots and all 48 item box slots with item and quantity (Director's Cut saves too). Checked on public saves
 = ゲーム画面: Chris または Jill、体力、毒、使用したインクリボン、8 つのインベントリスロット、アイテムボックスの全 48 スロットのアイテムと数量 (Director's Cut のセーブにも対応)。公開セーブで確認済みですが
 
@@ -27895,9 +28058,6 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set. The 20th-anniversary build hasn't been checked
 = ゲーム画面: 体力、アーマー、スーツのパワー、種類別の弾薬と各武器のマガジン。その場で変更します。ゲームが 0 のため省略した値 (アーマーなし、空のマガジン) は設定できません。20 周年記念ビルドは確認していません
 
-Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the count of each stack the player carries)
-= ゲーム画面: 体力、満腹度、XP、ゲームモード、ワールド設定、インベントリ、エンダーチェスト(各アイテムのエンチャントとダメージ付き、level.dat またはワールドのプレイヤーファイルから)。すでに所持しているインゴット、原石、宝石、糸、革などの素材を 64 まで増やす「クラフト素材を最大に」ボタン付きで、エンダーパール、エンダーアイ、その他の進行用アイテムは変更しません。統合版も開けます：ワールドのlevel.dat（ゲームモード、難易度、チート、ゲームルール）と
-
 Game screen: health, food, water, sleep, the five skills and the day count. Checked on a public save
 = ゲーム画面: 体力、食料、水、睡眠、5 つのスキル、日数。公開セーブで確認済みですが
 
@@ -27931,9 +28091,6 @@ Game screen: how many episodes of each of the three games are unlocked, the volu
 Game screen: level and experience (to 40), skill points, gold (to 2 billion), moon orbs (to 16,000), Lost Souls, the six hero stats (1 to 30), the chaos level up to the highest unlocked, and ammo; gear is listed (slot, favourite/junk), not edited. The profile (profile.sav): Skeleton Keys, Myth Rank, bank and lost loot SDUs, and unlocking every cosmetic. Encrypted again on save.
 = ゲーム画面: レベルと経験値 (40 まで)、スキルポイント、ゴールド (20 億まで)、ムーンオーブ (16,000 まで)、ロストソウル、6 つのヒーローステータス (1〜30)、解放済みの最高値までのカオスレベル、弾薬。ギアは一覧表示のみ (スロット、お気に入り/ジャンク) で、編集はできません。プロファイル (profile.sav): スケルトンキー、ミスランク、銀行と落とし物の SDU、全コスメティックの解放。保存時に再び暗号化します。
 
-Game screen: level, XP, hearts and fervour, cult faith, level and doctrine levels, and the inventory by item name. Checked on a public sample save
-= ゲーム画面: レベル、XP、ハートと熱情、教団の信仰、レベルと教義レベル、アイテム名別のインベントリ。公開サンプルのセーブで確認済みですが
-
 Game screen: level, experience, ability points, life and energy cells, keystones, mapstones, deaths, and every skill and ability-tree upgrade to tick on or off; the load menu's copy of life and energy is kept in step. Definitive Edition and the original. Checked on a public save
 = ゲーム画面: レベル、経験値、アビリティポイント、ライフセルとエネルギーセル、キーストーン、マップストーン、死亡回数、オン/オフを切り替えられるすべてのスキルとアビリティツリーのアップグレード。ロードメニュー側のライフとエネルギーのコピーも連動して更新されます。Definitive Edition とオリジナル版に対応。公開セーブで確認済みですが
 
@@ -27963,9 +28120,6 @@ Game screen: level, hit points, skill points and difficulty, and the level and q
 
 Game screen: level, money, lives, the charging station and total haul; each player's health and upgrades; the items in the truck and bought in total. Decrypted and encrypted again on save. Checked on a public save
 = ゲーム画面: レベル、所持金、ライフ、充電ステーションと総収益、各プレイヤーの体力とアップグレード、トラック内のアイテムと累計の購入品。復号して開き、保存時に再び暗号化します。公開セーブで確認済みですが
-
-Game screen: level, salt, gold, kills, deaths, sanctuary rests, corruption and the playthrough number. Items and the skill tree are not edited yet. Checked on public saves
-= ゲーム画面: レベル、塩、ゴールド、撃破数、死亡回数、聖域での休息回数、腐敗、周回番号。アイテムとスキルツリーはまだ編集できません。公開セーブで確認済みですが
 
 Game screen: life and mana, permanent upgrades, inventory, equipment and storage as item grids, with a Max crafting materials button (characters from 1.4.4 on) that fills the ores, bars, gems, woods, monster drops and other materials you already have to 9999, leaving critters, fish and boss summons alone.
 = ゲーム画面: ライフとマナ、恒久アップグレード、インベントリ、装備、ストレージ (アイテムのグリッド表示)。すでに持っている鉱石、インゴット、宝石、木材、モンスターのドロップ品、その他の素材を 9999 まで増やす「クラフト素材を最大に」ボタン付き (1.4.4 以降のキャラクター) で、小動物、魚、ボス召喚アイテムは変更しません。
@@ -28669,8 +28823,8 @@ data000.sav (and the other slots)
 file0 (file9 is a copy; undertale.ini is the load menu)
 = file0 (file9 はコピー。undertale.ini はロードメニュー)
 
-filech1_0 … filech4_2 (chapter and slot; dr.ini is the load menu)
-= filech1_0 … filech4_2 (チャプターとスロット。dr.ini はロードメニュー)
+filech1_0 … filech5_2 (chapter and slot; dr.ini is the load menu)
+= filech1_0 … filech5_2 (チャプターとスロット。dr.ini はロードメニュー)
 
 game (no extension)
 = game (拡張子なし)
@@ -28770,9 +28924,6 @@ slot saves
 
 slot1_save01.ff8 (the auto save) … slot2_save30.ff8
 = slot1_save01.ff8 (オートセーブ) … slot2_save30.ff8
-
-slot_0.json … (the .json save; a .mp file is a different format)
-= slot_0.json … (.json のセーブ。.mp ファイルは別の形式)
 
 system_data.bin (title id 01006A800016E000)
 = system_data.bin (タイトル ID 01006A800016E000)
@@ -29564,9 +29715,6 @@ Close the game first. Life counts quarters: 4 is one cell (the game's most is 15
 
 Close the game first. Money is stored divided by 10; the game's cap is 99,990. Achievements aren't shown.
 = 先にゲームを閉じてください。お金は10で割って保存されます。ゲームの上限は99,990です。実績は表示されません。
-
-Close the game first. Salt and gold are what you carry; items and the skill tree are not edited yet.
-= 先にゲームを閉じてください。塩と金は所持分です。アイテムとスキルツリーはまだ編集できません。
 
 Close the game first. Skill points are what the skill tree spends. Unlocked abilities are kept as text that changes length, so they are left alone.
 = 先にゲームを閉じてください。スキルポイントはスキルツリーで消費されます。解放済みのアビリティは長さが変わるテキストとして保存されているため、そのままです。
@@ -36594,9 +36742,6 @@ Lucre
 Close the game first. Edit offline only: Nioh 2 has online play, and edited values may be flagged. The save is decrypted and encrypted again for you.
 = 先にゲームを閉じてください。編集はオフラインでのみ行ってください。Nioh 2 にはオンラインプレイがあり、編集した値が検出される場合があります。セーブデータは自動で復号・再暗号化されます。
 
-Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Every item is listed by name, and the counts of consumables, smithing materials and ammunition can be changed; gear is shown with its level, familiarity and effects. The save is decrypted and encrypted again. Edit offline only. Checked on a public save
-= ゲーム画面: アムリタ、ゴールド、レベル、8 つの能力値、各武器・忍術・陰陽術の熟練度経験値。すべてのアイテムを名前で一覧表示し、消費アイテム、鍛冶素材、弾薬の数を変更できます。装備はレベル・熟練・効果とともに表示されます。セーブデータは復号・再暗号化されます。編集はオフラインでのみ行ってください。公開されているセーブデータで確認済み
-
 SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and accessories are listed with their level, familiarity and effects, other items by name. Edit offline only, and close the game first.
 = Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00 の SAVEDATA.BIN。アムリタ、ゴールド、レベル、8 つの能力値、各武器・忍術・陰陽術の熟練度経験値。さらに全アイテムを名前で表示：消耗品、鍛冶素材、弾薬の数を変更できます（1〜9,999）。武器、防具、魂代、装飾品はレベル・熟練・効果とともに、その他のアイテムは名前で一覧表示のみです。編集はオフラインでのみ行い、先にゲームを閉じてください。
 
@@ -36932,15 +37077,6 @@ Vault
 = Vault
 
 # S.T.A.L.K.E.R.
-
-<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Your money; the carried items are listed by their game names. The save is unpacked and packed again for you. Close the game first.
-= ゲームの savedgames フォルダーの <name>.sav（Shadow of Chernobyl、Clear Sky）または <name>.scop（Call of Pripyat）。所持金。持ち物はゲーム内の名前で一覧表示されます。セーブは展開され、再圧縮されます。先にゲームを終了してください。
-
-Close the game first. The save is packed again for you; only the money, rank, reputation and ammo (rounds, boxes added or taken out) are changed.
-= 先にゲームを終了してください。セーブは自動的に再圧縮されます。変更されるのは所持金、ランク、評判、弾薬（弾数、箱の追加・削除）のみです。
-
-Game screen: the money, rank and reputation of the player's character, with name, health and the carried items; the rounds in each ammo box can be changed and boxes added or taken out (other items read only). The save is unpacked and packed again (LZO) and may change size. Checked on public saves of all three games
-= ゲーム画面：主人公の所持金・ランク・評判と、名前、体力、持ち物。各弾薬箱の弾数は変更でき、箱の追加・削除もできます（他の持ち物は読み取りのみ）。セーブは展開して再圧縮され（LZO）、サイズが変わることがあります。3 作すべての公開セーブで確認済み
 
 Health (%)
 = 体力 (%)
@@ -37359,17 +37495,11 @@ Minecraft player
 Enchantments
 = エンチャント
 
-Stored enchantments
-= 保存されたエンチャント
-
 Enchantment {0}
 = エンチャント {0}
 
 This world keeps its players in separate files. Open one from the world's playerdata folder (players/data in the newest versions) to edit a player.
 = このワールドはプレイヤーを別々のファイルに保存しています。プレイヤーを編集するには、ワールドのplayerdataフォルダ(最新バージョンではplayers/data)から1つ開いてください。
-
-Enchantment levels from 1 to 255 are accepted, and levels above the game's usual limit work. Adding or removing an enchantment isn't possible here (use the Tree tab).
-= エンチャントのレベルは1〜255まで指定でき、通常の上限を超えるレベルもゲーム内で機能します。ここではエンチャントの追加や削除はできません(ツリータブを使ってください)。
 
 Ender chest
 = エンダーチェスト
@@ -39282,12 +39412,6 @@ Minecraft (Bedrock)
 World's game mode
 = ワールドのゲームモード
 
-{0} (slot {1})
-= {0}(スロット{1})
-
-Only the number in each stack can be changed; empty slots stay empty. Most stacks hold up to 64, some (eggs, snowballs, ender pearls, signs) 16, and tools and armour 1. The world's database is written again inside the .mcworld when you save; import the edited .mcworld into the game.
-= 変更できるのは各スタックの個数だけで、空のスロットは空のままです。ほとんどのスタックは64個まで、一部(卵、雪玉、エンダーパール、看板)は16個、道具と防具は1個です。保存すると.mcworld内のワールドのデータベースが書き直されます。編集した.mcworldをゲームにインポートしてください。
-
 # data/games/nioh-2.toml (items)
 Smithing materials
 = 鍛冶素材
@@ -39806,9 +39930,6 @@ Gear ({0})
 
 a name or an effect
 = 名前または効果
-
-Gear is shown, not changed: how much familiarity a piece can reach depends on its rarity, and each effect has its own range. An effect's number is the value the save keeps, which isn't always the number the game shows.
-= 装備は表示のみで変更しません。到達できる熟練はレア度によって異なり、効果ごとに範囲があります。効果の数値はセーブに保存された値で、ゲーム内の表示と同じとは限りません。
 
 # src/fmt/totk.rs
 Shields
@@ -40504,3 +40625,180 @@ Learn
 
 Learn ability
 = アビリティを習得
+
+Add an enchantment
+= エンチャントを追加
+
+Advancement messages
+= 進捗メッセージ
+
+Angry mobs calm down when you die
+= 死亡すると怒ったモブが落ち着く
+
+Armour and off hand
+= 防具とオフハンド
+
+Torso
+= 胴
+
+Click a slot to change it. An empty slot can be given an item.
+= スロットをクリックすると変更できます。空のスロットにはアイテムを入れられます。
+
+Day time
+= 時刻
+
+Dimension
+= ディメンション
+
+Ender pearls vanish on death
+= 死亡時にエンダーパールが消える
+
+Feet
+= 足
+
+Fire spread distance
+= 火の延焼距離
+
+Food goes up to 20. XP progress runs from 0 to 1, the next level.
+= 食料は20までです。経験値の進み具合は0から1までで、1で次のレベルになります。
+
+Game mode for new players
+= 新しいプレイヤーのゲームモード
+
+Hotbar {0}
+= ホットバー {0}
+
+Import the edited .mcworld into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
+= 保存したら、編集した .mcworld をゲームにインポートしてください。Bedrockでは建築ブロックは追加できませんが、道具、防具、食料、素材などのアイテムは追加できます。
+
+Inside it
+= 中身
+
+Items can only be added to saves from Java 1.13 or later.
+= アイテムを追加できるのは Java 1.13 以降のセーブだけです。
+
+Lava sources form
+= 溶岩源ができる
+
+Legs
+= 脚
+
+Levels go up to 255. The game keeps levels above its usual limit.
+= レベルは255までです。通常の上限を超えたレベルもゲームで保たれます。
+
+Locator bar
+= ロケーターバー
+
+Max enchantment levels
+= エンチャントを最大レベルに
+
+Mob crowding limit
+= モブの密集上限
+
+Monster spawning
+= モンスターのスポーン
+
+Nether
+= ネザー
+
+Nether portals work
+= ネザーポータルが使える
+
+No enchantment is below its highest level.
+= 最高レベルに届いていないエンチャントはありません。
+
+Nothing is damaged.
+= 傷んだアイテムはありません。
+
+Off hand
+= オフハンド
+
+Overworld
+= オーバーワールド
+
+Patrols
+= 襲撃隊
+
+Pick a spot with room to stand. A player inside a block takes damage.
+= 立てる広さのある場所を選んでください。ブロックの中にいるプレイヤーはダメージを受けます。
+
+Raids
+= 襲撃
+
+Raids turned off
+= 襲撃をオフ
+
+Raining
+= 雨
+
+Raises every enchantment already on an item to the highest level the game gives it, such as Sharpness 5. Higher levels stay as they are.
+= アイテムに付いているエンチャントをすべて、ダメージ増加5のようなゲームの最高レベルまで上げます。それより高いレベルはそのままです。
+
+Remove item
+= アイテムを削除
+
+Repair all items
+= すべてのアイテムを修理
+
+Respawn point
+= リスポーン地点
+
+Sets the damage of every tool, weapon and armour piece in the inventory, armour slots and ender chest to 0.
+= インベントリ、防具欄、エンダーチェストにある道具、武器、防具のダメージをすべて0にします。
+
+Snow layers
+= 積雪の層数
+
+Spawner blocks work
+= スポナーが動く
+
+The End
+= ジ・エンド
+
+The bed or respawn anchor the player used last. Without one there, they return to the world's spawn point.
+= プレイヤーが最後に使ったベッドかリスポーンアンカーです。そこになくなっている場合は、ワールドのスポーン地点に戻ります。
+
+The game rules are in data/minecraft/game_rules.dat in the world's folder. Open that file to change them.
+= ゲームルールは、ワールドのフォルダーにある data/minecraft/game_rules.dat に入っています。変更するにはそのファイルを開いてください。
+
+Thundering
+= 雷雨
+
+Vines spread
+= ツタが広がる
+
+Wandering traders
+= 行商人
+
+Wardens
+= ウォーデン
+
+Water sources form
+= 水源ができる
+
+XP progress
+= 経験値の進み具合
+
+Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the player's items, health, XP and position)
+= ゲーム画面: 体力、食料、経験値、ゲームモード、位置、ワールド設定、ゲームルールに加え、インベントリ、防具、エンダーチェストのすべてのスロット。空のスロットを埋める、アイテムを入れ替える・削除する、個数を変える、道具を修理する、エンチャントを追加・削除することができます。level.dat、ワールドのプレイヤーファイル、game_rules.dat を開けます。「クラフト素材を最大に」ボタンは、所持しているインゴット、原石、宝石、糸、革などの素材を64まで増やし、エンダーパール、エンダーアイなどの進行アイテムはそのままにします。Bedrock Edition も開けます: ワールドの level.dat(ゲームモード、難易度、チート、ゲームルール)と、書き出した .mcworld(プレイヤーのアイテム、体力、経験値、位置)
+
+Chapter 2 or later
+= チャプター2以降
+
+Changing key items can stop the story from moving on.
+= 大事なものを変えると、ストーリーが進まなくなることがあります。
+
+Changing a Weapon or Armor box keeps the old gear bonus. Equip from the inventory in the game to get the new one.
+= 武器や防具の欄を変えても、装備ボーナスは前のままです。ゲーム内で持ち物から装備すると新しいボーナスになります。
+
+Pick things that exist in the chapter you are playing.
+= 遊んでいるチャプターに存在するものを選んでください。
+
+Storage holds 24 items in Chapters 2 and 3, 36 in Chapter 4 and 48 in Chapter 5.
+= 倉庫に入る数は、チャプター2と3で24個、4で36個、5で48個です。
+
+Phone numbers
+= 電話番号
+
+Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
+= ゲーム画面：チャプター1〜5のパーティーの能力値・装備・呪文、ダークワールドのアイテム・大事なもの・武器・防具・倉庫を名前で表示し、ダークドルとライトワールドも編集できます。ファイルの全行を編集できます。

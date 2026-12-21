@@ -3,7 +3,7 @@ tab = "Stalker"
 accent = [150, 140, 70]
 kind = "S.T.A.L.K.E.R. save"
 markers = ["/Actor/Money", "/Actor/Game"]
-subtitle = '''<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Your money; the carried items are listed by their game names. The save is unpacked and packed again for you. Close the game first.'''
+subtitle = '''<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.'''
 tiles = [
     ["Money", "/Actor/Money"],
 ]
@@ -18,6 +18,74 @@ rows = [
     ["Rank", "/Actor/Rank"],
     ["Reputation", "/Actor/Reputation"],
 ]
+
+[[lists]]
+title = "Supplies"
+path = "/Supplies"
+shape = "map"
+names = [
+    ["antirad", "Anti-radiation drugs"],
+    ["bandage", "Bandage"],
+    ["bread", "Bread"],
+    ["conserva", "Tourist's Delight"],
+    ["drug_antidot", "Antidote"],
+    ["drug_booster", "Hercules"],
+    ["drug_coagulant", "Barrier"],
+    ["drug_psy_blockade", "Psy-block"],
+    ["drug_radioprotector", "Radioprotectant"],
+    ["energy_drink", "Energy drink"],
+    ["grenade_f1", "F1 grenade"],
+    ["grenade_rgd5", "RGD-5 grenade"],
+    ["kolbasa", "Diet sausage"],
+    ["medkit", "First-aid kit"],
+    ["medkit_army", "Army first-aid kit"],
+    ["medkit_scientic", "Scientific first-aid kit"],
+    ["vodka", "Vodka"],
+]
+
+[[lists]]
+title = "Ammo boxes"
+path = "/Ammo boxes"
+shape = "map"
+names = [
+    ["ammo_11.43x23_fmj", ".45 ACP"],
+    ["ammo_11.43x23_hydro", ".45 ACP Hydro"],
+    ["ammo_12x70_buck", "12x70 Shot"],
+    ["ammo_12x76_dart", "12x76 Dart"],
+    ["ammo_12x76_zhekan", "12x76 Slug"],
+    ["ammo_5.45x39_ap", "5.45x39 mm AP"],
+    ["ammo_5.45x39_fmj", "5.45x39 mm"],
+    ["ammo_5.56x45_ap", "5.56x45 mm AP"],
+    ["ammo_5.56x45_ss190", "5.56x45 mm"],
+    ["ammo_7.62x54_7h1", "7.62x54 mm"],
+    ["ammo_7.62x54_7h14", "7.62x54 mm 7H14"],
+    ["ammo_7.62x54_ap", "7.62x54 mm AP"],
+    ["ammo_9x18_fmj", "9x18 mm"],
+    ["ammo_9x18_pbp", "9x18 mm +P+"],
+    ["ammo_9x18_pmm", "9x18 mm (9x18_pmm)"],
+    ["ammo_9x19_fmj", "9x19 mm FMJ"],
+    ["ammo_9x19_pbp", "9x19 mm +P"],
+    ["ammo_9x39_ap", "9x39 mm AP"],
+    ["ammo_9x39_pab9", "9x39 mm PAB-9"],
+    ["ammo_9x39_sp5", "9x39 mm SP-5"],
+    ["ammo_gauss", "Batteries"],
+    ["ammo_gauss_cardan", "Home-made batteries"],
+    ["ammo_m209", "M209 grenade"],
+    ["ammo_og-7b", "OG-7V rocket"],
+    ["ammo_pkm_100", "7.62x54 mm belt"],
+    ["ammo_vog-25", "VOG-25 grenade"],
+    ["ammo_vog-25p", "VOG-25P grenade"],
+]
+
+[[lists]]
+title = "Rounds"
+path = "/Rounds"
+shape = "map"
+
+[[lists]]
+title = "Condition (%)"
+path = "/Condition (%)"
+shape = "map"
 
 [[lists]]
 title = "Inventory"

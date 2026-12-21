@@ -747,6 +747,190 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜尋驅動器
 
+# src/game_ui/cult.rs
+
+Unknown ({0})
+= 未知({0})
+
+Add an item…
+= 新增物品…
+
+e.g. bone
+= 例如：骨頭
+
+An added item starts at 1: type the amount you want. Story items, meals and the weapons of quests are only shown when the save already has them.
+= 新增的物品數量為 1，請輸入想要的數量。劇情物品、料理和任務武器只有在存檔已擁有時才會顯示。
+
+Loyalty
+= 忠誠度
+
+Life expectancy
+= 預期壽命
+
+Exhaustion
+= 疲憊
+
+Starvation
+= 飢餓
+
+Dissent
+= 異議
+
+Feed, rest and heal everyone
+= 讓所有人吃飽、休息並痊癒
+
+Fills every follower's food and rest and clears illness, exhaustion and starvation.
+= 填滿所有信徒的食物和休息，並清除疾病、疲憊和飢餓。
+
+Fill everyone's loyalty
+= 填滿所有人的忠誠度
+
+Fills every follower's loyalty bar, so each can level up at the next talk.
+= 填滿每位信徒的忠誠度條，下次對話時即可升級。
+
+Loyalty fills from 0 to 100, then the follower is ready to level up. A follower past their life expectancy can die of old age.
+= 忠誠度從 0 漲到 100，之後信徒即可升級。超過預期壽命的信徒可能會老死。
+
+Remove {0}
+= 移除{0}
+
+Add a trait…
+= 新增特質…
+
+Work and Worship
+= 工作與崇拜
+
+Possessions
+= 財產
+
+Sustenance
+= 食糧
+
+Afterlife
+= 來世
+
+Law and Order
+= 法律與秩序
+
+Sins
+= 罪孽
+
+Both
+= 兩者
+
+Declared doctrines
+= 已頒布的教義
+
+Not declared yet
+= 尚未頒布
+
+Swap a doctrine you have declared for the other one of its pair. The ritual, building or trait it brings is swapped with it.
+= 把已頒布的教義換成同一對中的另一條。它帶來的儀式、建築或特質也會一起更換。
+
+Tarot cards
+= 塔羅牌
+
+Curses
+= 詛咒
+
+Fleeces
+= 羊毛披風
+
+Follower forms
+= 信徒外形
+
+Comes from the story, a boss, an event or an expansion: shown only.
+= 來自劇情、頭目、活動或擴充內容：僅供檢視。
+
+Being worn: take it off in the game first.
+= 正在穿戴：請先在遊戲中脫下。
+
+The only one left: the game needs at least one.
+= 只剩這一個：遊戲至少需要一個。
+
+Adds the ones you don't have yet. What comes from the story, a boss, an event or an expansion you don't have is left out.
+= 新增你還沒有的項目。來自劇情、頭目、活動或你未擁有的擴充內容的項目不會新增。
+
+A ticked entry is unlocked. Unticking a weapon or a curse keeps it from turning up on a crusade.
+= 勾選的項目已解鎖。取消勾選某件武器或詛咒後，它不會再在聖戰中出現。
+
+Cult name
+= 教派名稱
+
+Sins level
+= 罪孽等級
+
+Game screen: level, hearts and fervour, the cult's name, faith and levels, every item by name with new ones added, each follower's level, loyalty, needs and traits, a swap for each doctrine you declared, and tarot cards, relics, weapons, curses, fleeces, outfits and follower forms to unlock. Opens the encrypted slots of version 1.5 and later and the older JSON ones
+= 遊戲畫面：等級、紅心和狂熱，教派的名稱、信仰和等級，所有物品按名稱列出並可新增物品，每位信徒的等級、忠誠度、需求和特質，更換已頒布的教義，以及可解鎖的塔羅牌、聖物、武器、詛咒、羊毛披風、服裝和信徒外形。可開啟 1.5 及更高版本的加密存檔和更早的 JSON 存檔
+
+slot_0.mp, slot_1.mp … (slot_0.json before version 1.5)
+= slot_0.mp、slot_1.mp …(1.5 版本之前為 slot_0.json)
+
+# src/game_ui: Nioh 2, S.T.A.L.K.E.R., Salt and Sanctuary
+
+Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Items are listed by name. You can change how many consumables, smithing materials and ammunition you have, and the level, familiarity and effects of your gear. Edit offline only
+= 遊戲畫面：阿彌陀（Amrita）、金幣、等級、八項屬性，以及每種武器、忍術和陰陽術熟練度的經驗。物品依名稱列出。可以修改消耗品、鍛造材料和彈藥的數量，以及裝備的等級、熟練度和效果。請僅在離線時編輯
+
+Game screen: level, salt, gold, kills, deaths, sanctuary rests, corruption, the playthrough number, your creed, and your standing and devotion with each creed
+= 遊戲畫面：等級、鹽、金幣、擊殺數、死亡次數、聖所休息次數、腐化度、周目數、你的信條，以及與每個信條的關係和虔誠度
+
+Game screen: money, rank and reputation, how many supplies and ammo boxes you carry, the rounds in each box, and the condition of weapons and suits. The save may change size
+= 遊戲畫面：金錢、等級和聲望，攜帶的補給品和彈藥盒數量，每盒的子彈數，以及武器和防護服的狀況。存檔大小可能改變
+
+Close the game first. Salt and gold are what you carry.
+= 請先關閉遊戲。鹽和金幣是你隨身攜帶的數量。
+
+datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Devotion runs from 0 to 7, and -1 means you left that creed.
+= 遊戲 savedata 資料夾中的 datN.slv（每個角色一個檔案）。鹽和金幣為角色隨身攜帶的數量。虔誠度為 0 到 7，-1 表示你已背離該信條。
+
+<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
+= 遊戲 savedgames 資料夾中的 <name>.sav（Shadow of Chernobyl、Clear Sky）或 <name>.scop（Call of Pripyat）。金錢、等級和聲望，攜帶的補給品和彈藥盒數量，以及武器和防護服的磨損程度。請先關閉遊戲。
+
+Close the game first. New supplies and ammo boxes go into the backpack, and what you wear or have in a slot stays.
+= 請先關閉遊戲。新增的補給品和彈藥盒會放進背包，穿戴中或裝在欄位裡的物品保持不變。
+
+How much familiarity a piece can reach depends on its rarity. An effect's number is the value the save keeps, which isn't always the number the game shows. Effects without a number box can't be changed.
+= 裝備能達到的熟練度取決於稀有度。效果的數值是存檔保存的值，不一定與遊戲顯示的數字相同。沒有數字框的效果無法修改。
+
+Ammo boxes
+= 彈藥盒
+
+Condition (%)
+= 狀況 (%)
+
+Rounds
+= 子彈數
+
+Creed
+= 信條
+
+Creed standing
+= 信條關係
+
+Creed devotion
+= 信條虔誠度
+
+The Iron Ones
+= The Iron Ones
+
+Devara's Light
+= Devara's Light
+
+The Three
+= The Three
+
+The Stone Roots
+= The Stone Roots
+
+Order of the Betrayer
+= Order of the Betrayer
+
+The House of Splendor
+= The House of Splendor
+
+Keepers of Fire and Sky
+= Keepers of Fire and Sky
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
@@ -4641,9 +4825,6 @@ Chapter
 Chapters
 = 章節
 
-Chapters 2–4: the inventory's place in the file isn't mapped yet; every line is under Other lines (Advanced).
-= 第2–4章：物品欄在檔案中的位置尚未確定；所有行都在「其他行（高階）」中。
-
 Chapters unlocked
 = 已解鎖章節
 
@@ -4796,9 +4977,6 @@ Click a square to change it.
 
 Click an artifact to switch it on or off.
 = 點選神器可開啟或關閉。
-
-Click an item to change it. Empty slots can't be filled from here (use the Tree tab).
-= 點選物品可進行更改。此處無法填充空欄位（請使用「樹」標籤頁）。
 
 Click damage
 = 點選傷害
@@ -6360,14 +6538,8 @@ Gambling
 Game clock
 = 遊戲時鐘
 
-Game item numbers; 0 is an empty slot.
-= 遊戲道具編號;0 表示空槽位。
-
 Game mode
 = 遊戲模式
-
-Game mode: 0 Survival, 1 Creative, 2 Adventure, 3 Spectator. Health and food go up to 20.
-= 遊戲模式:0 生存,1 創造,2 冒險,3 旁觀。生命值和飢餓值最高 20。
 
 Game settings
 = 遊戲設定
@@ -12106,9 +12278,6 @@ chest name or item
 count
 = 數量
 
-datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Items and the skill tree are not edited yet.
-= 遊戲savedata資料夾中的datN.slv（每個角色一個檔案）。鹽和金幣為角色隨身攜帶的數量。物品和技能樹暫不可編輯。
-
 defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
 = defaultES2File.txt（items.txt 儲存商店物品）。金錢單位為馬克。需求值範圍 0（良好）到 100（昏厥）；飢餓、口渴等建議設得低一些。
 
@@ -13098,9 +13267,6 @@ Chain
 
 Chapter 1
 = 第1章
-
-Chapter 2, 3 or 4
-= 第2、3或4章
 
 Character & ship
 = 角色與船
@@ -27346,9 +27512,6 @@ Game screen: CP (money) and its limit, PP, garage size and the race records. Che
 Game screen: Candles of Hope (profile), Relics, torch and inventory (run.json), heroes' HP and stress (actors.json). Checked on saves made before the Kingdoms update; Kingdoms' own files aren't covered
 = 遊戲畫面：Candles of Hope（個人資料）、Relics、火把和物品欄（run.json）、英雄的 HP 和壓力（actors.json）。已在 Kingdoms 更新之前生成的存檔上檢查；不涵蓋 Kingdoms 自身的檔案
 
-Game screen: Chapter 1 fully (party, inventory as item numbers, Light World); Chapters 2–4: dark dollars and the party's stats and equipment. Every line of the file can be edited.
-= 遊戲畫面：第 1 章完整支援（隊伍、以物品編號顯示的物品欄、Light World）；第 2 至 4 章：dark dollars 以及隊伍的屬性和裝備。檔案的每一行都可以編輯。
-
 Game screen: Chris or Jill, health, poison, ink ribbons used, the eight inventory slots and all 48 item box slots with item and quantity (Director's Cut saves too). Checked on public saves
 = 遊戲畫面：Chris 或 Jill、生命值、中毒狀態、已使用的墨帶數、八個物品欄位以及全部 48 個物品箱欄位的物品和數量（Director's Cut 存檔同樣支援）。已在公開存檔上檢查
 
@@ -27862,9 +28025,6 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set. The 20th-anniversary build hasn't been checked
 = 遊戲畫面：生命值、護甲、防護服電量、各類彈藥以及每件武器的彈匣，就地修改。遊戲因數值為零而未記錄的專案（無護甲、空彈匣）無法設定。
 
-Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the count of each stack the player carries)
-= 遊戲畫面：生命值、飢餓值、XP、遊戲模式、世界設定、物品欄和末影箱(含每件物品的附魔和損耗，來自 level.dat 或世界的玩家檔案)，並帶有「製作材料拉滿」按鈕，可將已攜帶的金屬錠、原礦、寶石、線、皮革及其他材料補滿至 64，末影珍珠、末影之眼及其他進度物品不受影響。也能開啟基岩版：世界的 level.dat（遊戲模式、難度、作弊、遊戲規則）和匯出的 .mcworld（玩家攜帶的每一堆物品的數量）
-
 Game screen: health, food, water, sleep, the five skills and the day count. Checked on a public save
 = 遊戲畫面：生命值、食物、水、睡眠、五項技能和天數。已在公開存檔上檢查
 
@@ -27898,9 +28058,6 @@ Game screen: how many episodes of each of the three games are unlocked, the volu
 Game screen: level and experience (to 40), skill points, gold (to 2 billion), moon orbs (to 16,000), Lost Souls, the six hero stats (1 to 30), the chaos level up to the highest unlocked, and ammo; gear is listed (slot, favourite/junk), not edited. The profile (profile.sav): Skeleton Keys, Myth Rank, bank and lost loot SDUs, and unlocking every cosmetic. Encrypted again on save.
 = 遊戲畫面：等級和經驗（最高 40 級）、技能點、金幣（最多 20 億）、月之寶珠（最多 16,000）、迷失之魂、六項英雄屬性（1 到 30）、最高到已解鎖等級的混亂等級和彈藥；裝備只列出（欄位、收藏/垃圾標記），不可編輯。設定檔（profile.sav）：骷髏鑰匙、神話等級、銀行和失物招領 SDU，以及解鎖全部外觀。儲存時會重新加密。
 
-Game screen: level, XP, hearts and fervour, cult faith, level and doctrine levels, and the inventory by item name. Checked on a public sample save
-= 遊戲畫面：等級、XP、心和 fervour、教團信仰、等級和教義等級，以及按物品名稱列出的物品欄。已在公開的樣本存檔上檢查
-
 Game screen: level, experience, ability points, life and energy cells, keystones, mapstones, deaths, and every skill and ability-tree upgrade to tick on or off; the load menu's copy of life and energy is kept in step. Definitive Edition and the original. Checked on a public save
 = 遊戲畫面：等級、經驗、能力點、生命和能量單元、keystone、mapstone、死亡次數，以及每項可勾選開關的技能和能力樹升級；讀取選單中的生命和能量副本會同步更新。適用於 Definitive Edition 和原版。已在公開存檔上檢查
 
@@ -27930,9 +28087,6 @@ Game screen: level, hit points, skill points and difficulty, and the level and q
 
 Game screen: level, money, lives, the charging station and total haul; each player's health and upgrades; the items in the truck and bought in total. Decrypted and encrypted again on save. Checked on a public save
 = 遊戲畫面：等級、金錢、生命數、充電站和總收益；每位玩家的生命值和升級；卡車中的物品以及累計購買的物品。會解密，並在儲存時重新加密。已在公開存檔上檢查
-
-Game screen: level, salt, gold, kills, deaths, sanctuary rests, corruption and the playthrough number. Items and the skill tree are not edited yet. Checked on public saves
-= 遊戲畫面：等級、salt、金幣、擊殺數、死亡次數、聖所休息次數、腐化度和周目數。物品和技能樹暫不支援編輯。已在公開存檔上檢查
 
 Game screen: life and mana, permanent upgrades, inventory, equipment and storage as item grids, with a Max crafting materials button (characters from 1.4.4 on) that fills the ores, bars, gems, woods, monster drops and other materials you already have to 9999, leaving critters, fish and boss summons alone.
 = 遊戲畫面：生命和法力、永久升級、以物品網格顯示的物品欄、裝備和儲物，並帶有「製作材料拉滿」按鈕（1.4.4 及以後的角色），可將你已有的礦石、金屬錠、寶石、木材、怪物掉落物及其他材料補滿至 9999，小動物、魚和 Boss 召喚物不受影響。
@@ -28636,8 +28790,8 @@ data000.sav (and the other slots)
 file0 (file9 is a copy; undertale.ini is the load menu)
 = file0（file9 是副本；undertale.ini 是讀取選單）
 
-filech1_0 … filech4_2 (chapter and slot; dr.ini is the load menu)
-= filech1_0 … filech4_2（章節和存檔位；dr.ini 是讀取選單）
+filech1_0 … filech5_2 (chapter and slot; dr.ini is the load menu)
+= filech1_0 … filech5_2（章節和存檔位；dr.ini 是讀取選單）
 
 game (no extension)
 = game（無副檔名）
@@ -28737,9 +28891,6 @@ slot saves
 
 slot1_save01.ff8 (the auto save) … slot2_save30.ff8
 = slot1_save01.ff8（自動存檔）… slot2_save30.ff8
-
-slot_0.json … (the .json save; a .mp file is a different format)
-= slot_0.json …（.json 存檔；.mp 檔案是另一種格式）
 
 system_data.bin (title id 01006A800016E000)
 = system_data.bin（title id 01006A800016E000）
@@ -29531,9 +29682,6 @@ Close the game first. Life counts quarters: 4 is one cell (the game's most is 15
 
 Close the game first. Money is stored divided by 10; the game's cap is 99,990. Achievements aren't shown.
 = 請先關閉遊戲。金錢按除以 10 儲存；遊戲上限為 99,990。成就不顯示。
-
-Close the game first. Salt and gold are what you carry; items and the skill tree are not edited yet.
-= 請先關閉遊戲。鹽和金幣是你隨身攜帶的；物品和技能樹尚不可編輯。
 
 Close the game first. Skill points are what the skill tree spends. Unlocked abilities are kept as text that changes length, so they are left alone.
 = 請先關閉遊戲。技能點用於技能樹消耗。已解鎖的能力以長度會變化的文字儲存，因此保持不動。
@@ -36521,9 +36669,6 @@ Vows
 Close the game first. Edit offline only: Nioh 2 has online play, and edited values may be flagged. The save is decrypted and encrypted again for you.
 = 請先關閉遊戲。請僅在離線時編輯：Nioh 2 有連線模式，被編輯的數值可能會被標記。存檔會自動解密並重新加密。
 
-Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Every item is listed by name, and the counts of consumables, smithing materials and ammunition can be changed; gear is shown with its level, familiarity and effects. The save is decrypted and encrypted again. Edit offline only. Checked on a public save
-= 遊戲畫面：阿彌陀（Amrita）、金幣、等級、八項屬性，以及每種武器、忍術和陰陽術熟練度的經驗。每件物品都依名稱列出，消耗品、鍛造材料和彈藥的數量可以修改；裝備連同等級、熟練度和效果一起顯示。存檔會解密並重新加密。請僅在離線時編輯。已在公開存檔上檢查
-
 SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and accessories are listed with their level, familiarity and effects, other items by name. Edit offline only, and close the game first.
 = 位於 Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00 的 SAVEDATA.BIN。阿彌陀（Amrita）、金幣、等級、八項屬性，以及每種武器、忍術和陰陽術熟練度的經驗。以及依名稱列出的每件物品：消耗品、鍛造材料和彈藥的數量可修改（1 到 9,999）；武器、防具、魂代和飾品連同等級、熟練度和效果僅列出，其他物品依名稱列出。請僅在離線時編輯，並先關閉遊戲。
 
@@ -36661,15 +36806,6 @@ Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay'
 = Ubisoft Connect 存檔資料夾（420、856 或 969）中帶編號的 .save 檔案。阿傑的金錢，就地修改；完成度依存檔列表中的樣子顯示。
 
 # S.T.A.L.K.E.R.
-
-<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Your money; the carried items are listed by their game names. The save is unpacked and packed again for you. Close the game first.
-= 遊戲 savedgames 資料夾中的 <name>.sav（Shadow of Chernobyl、Clear Sky）或 <name>.scop（Call of Pripyat）。你的金錢；隨身物品按遊戲內名稱列出。存檔會為你解包並重新打包。請先關閉遊戲。
-
-Close the game first. The save is packed again for you; only the money, rank, reputation and ammo (rounds, boxes added or taken out) are changed.
-= 請先關閉遊戲。存檔會自動重新打包；只修改金錢、等級、聲望和彈藥（子彈數、新增或移除彈藥盒）。
-
-Game screen: the money, rank and reputation of the player's character, with name, health and the carried items; the rounds in each ammo box can be changed and boxes added or taken out (other items read only). The save is unpacked and packed again (LZO) and may change size. Checked on public saves of all three games
-= 遊戲畫面：主角的金錢、等級和聲望，以及名字、生命值和隨身物品；每個彈藥盒裡的子彈數可以修改，也可以新增或移除彈藥盒（其他物品唯讀）。存檔會解包並重新打包（LZO），大小可能改變。已用三部遊戲的公開存檔檢查
 
 Health (%)
 = 生命值 (%)
@@ -37329,17 +37465,11 @@ Minecraft player
 Enchantments
 = 附魔
 
-Stored enchantments
-= 儲存的附魔
-
 Enchantment {0}
 = 附魔 {0}
 
 This world keeps its players in separate files. Open one from the world's playerdata folder (players/data in the newest versions) to edit a player.
 = 此世界把玩家儲存在個別的檔案中。要編輯玩家，請開啟世界 playerdata 資料夾(最新版本為 players/data)中的一個檔案。
-
-Enchantment levels from 1 to 255 are accepted, and levels above the game's usual limit work. Adding or removing an enchantment isn't possible here (use the Tree tab).
-= 接受 1 到 255 的附魔等級，超過遊戲一般上限的等級在遊戲中也有效。這裡不能新增或移除附魔(請使用「樹」分頁)。
 
 Ender chest
 = 末影箱
@@ -39252,12 +39382,6 @@ Minecraft (Bedrock)
 World's game mode
 = 世界的遊戲模式
 
-{0} (slot {1})
-= {0}（第 {1} 格）
-
-Only the number in each stack can be changed; empty slots stay empty. Most stacks hold up to 64, some (eggs, snowballs, ender pearls, signs) 16, and tools and armour 1. The world's database is written again inside the .mcworld when you save; import the edited .mcworld into the game.
-= 只能修改每一堆的數量；空格子保持為空。大多數物品一堆最多 64 個，部分（雞蛋、雪球、終界珍珠、告示牌）16 個，工具和盔甲 1 個。儲存時會在 .mcworld 內重寫世界資料庫；請把編輯後的 .mcworld 匯入遊戲。
-
 # data/games/nioh-2.toml (items)
 Smithing materials
 = 鍛造材料
@@ -39774,9 +39898,6 @@ Gear ({0})
 
 a name or an effect
 = 名稱或效果
-
-Gear is shown, not changed: how much familiarity a piece can reach depends on its rarity, and each effect has its own range. An effect's number is the value the save keeps, which isn't always the number the game shows.
-= 裝備僅顯示，不修改：裝備能達到的熟練度取決於稀有度，每種效果也有各自的範圍。效果的數值是存檔保存的值，不一定與遊戲顯示的數字相同。
 
 # src/fmt/totk.rs
 Shields
@@ -40472,3 +40593,180 @@ Learn
 
 Learn ability
 = 學習技能
+
+Add an enchantment
+= 新增附魔
+
+Advancement messages
+= 進度訊息
+
+Angry mobs calm down when you die
+= 死亡後憤怒的生物會平靜下來
+
+Armour and off hand
+= 護甲和副手
+
+Torso
+= 軀幹
+
+Click a slot to change it. An empty slot can be given an item.
+= 點擊格子即可修改。空格子可以放入物品。
+
+Day time
+= 一天中的時間
+
+Dimension
+= 維度
+
+Ender pearls vanish on death
+= 死亡時終界珍珠消失
+
+Feet
+= 腳部
+
+Fire spread distance
+= 火焰蔓延距離
+
+Food goes up to 20. XP progress runs from 0 to 1, the next level.
+= 食物最高為 20。經驗進度從 0 到 1，到 1 即升級。
+
+Game mode for new players
+= 新玩家的遊戲模式
+
+Hotbar {0}
+= 快捷欄 {0}
+
+Import the edited .mcworld into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
+= 儲存後，把修改過的 .mcworld 匯入遊戲。基岩版不能新增建築方塊，但可以新增工具、護甲、食物、材料和其他物品。
+
+Inside it
+= 內含物品
+
+Items can only be added to saves from Java 1.13 or later.
+= 只有 Java 1.13 或更新版本的存檔才能新增物品。
+
+Lava sources form
+= 形成熔岩源
+
+Legs
+= 腿部
+
+Levels go up to 255. The game keeps levels above its usual limit.
+= 等級最高為 255。超出一般上限的等級在遊戲中會保留。
+
+Locator bar
+= 定位列
+
+Max enchantment levels
+= 附魔等級拉滿
+
+Mob crowding limit
+= 生物擁擠上限
+
+Monster spawning
+= 怪物生成
+
+Nether
+= 地獄
+
+Nether portals work
+= 地獄傳送門可用
+
+No enchantment is below its highest level.
+= 沒有低於最高等級的附魔。
+
+Nothing is damaged.
+= 沒有損壞的物品。
+
+Off hand
+= 副手
+
+Overworld
+= 主世界
+
+Patrols
+= 掠奪者巡邏隊
+
+Pick a spot with room to stand. A player inside a block takes damage.
+= 請選擇有空間站立的位置。卡在方塊裡的玩家會受到傷害。
+
+Raids
+= 突襲
+
+Raids turned off
+= 關閉突襲
+
+Raining
+= 下雨
+
+Raises every enchantment already on an item to the highest level the game gives it, such as Sharpness 5. Higher levels stay as they are.
+= 把物品上已有的每個附魔提升到遊戲給予的最高等級，例如鋒利 5。更高的等級保持不變。
+
+Remove item
+= 移除物品
+
+Repair all items
+= 修復所有物品
+
+Respawn point
+= 重生點
+
+Sets the damage of every tool, weapon and armour piece in the inventory, armour slots and ender chest to 0.
+= 把物品欄、護甲格和末影箱中所有工具、武器和護甲的損壞值設為 0。
+
+Snow layers
+= 積雪層數
+
+Spawner blocks work
+= 生怪磚可用
+
+The End
+= 終界
+
+The bed or respawn anchor the player used last. Without one there, they return to the world's spawn point.
+= 玩家最後使用的床或重生錨。如果那裡已經沒有，玩家會回到世界出生點。
+
+The game rules are in data/minecraft/game_rules.dat in the world's folder. Open that file to change them.
+= 遊戲規則在世界資料夾的 data/minecraft/game_rules.dat 中。開啟該檔案即可修改。
+
+Thundering
+= 雷雨
+
+Vines spread
+= 藤蔓蔓延
+
+Wandering traders
+= 流浪商人
+
+Wardens
+= 伏守者
+
+Water sources form
+= 形成水源
+
+XP progress
+= 經驗進度
+
+Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the player's items, health, XP and position)
+= 遊戲介面：生命、食物、經驗、遊戲模式、位置、世界設定和遊戲規則，以及物品欄、護甲和末影箱的每個格子。可以填滿空格子，更換或移除物品，設定數量，修復工具，新增或移除附魔。可開啟 level.dat、世界的玩家檔案和 game_rules.dat。「製作材料拉滿」按鈕會把已攜帶的錠、原礦、寶石、線、皮革等材料補到 64，不會更動終界珍珠、終界之眼等進度物品。也能開啟基岩版：世界的 level.dat（遊戲模式、難度、作弊、遊戲規則）和匯出的 .mcworld（玩家的物品、生命、經驗和位置）
+
+Chapter 2 or later
+= 第2章及以後
+
+Changing key items can stop the story from moving on.
+= 更改重要物品可能讓劇情無法推進。
+
+Changing a Weapon or Armor box keeps the old gear bonus. Equip from the inventory in the game to get the new one.
+= 修改武器或防具欄後，裝備加成仍是舊的。請在遊戲中從物品欄裝備，才會得到新的加成。
+
+Pick things that exist in the chapter you are playing.
+= 請選擇目前章節裡存在的東西。
+
+Storage holds 24 items in Chapters 2 and 3, 36 in Chapter 4 and 48 in Chapter 5.
+= 倉庫在第2、3章可放24件，第4章36件，第5章48件。
+
+Phone numbers
+= 電話號碼
+
+Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
+= 遊戲畫面：第1至5章的隊伍能力值、裝備與法術，暗世界道具、重要物品、武器、防具與倉庫均依名稱顯示，另有暗元與光世界。檔案的每一行都可以編輯。

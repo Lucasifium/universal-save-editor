@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Cult of the Lamb: opens the saves of version 1.5 and later. Add items, edit followers and their traits, swap doctrines, and unlock tarot cards, relics, weapons, fleeces and more.
+- Nioh 2: change the level, familiarity and effect values of weapons, armour, soul cores and accessories.
+- S.T.A.L.K.E.R.: set how many medkits, food, grenades and ammo boxes you carry, and repair weapons and suits.
+- Salt and Sanctuary: change your creed, and your standing and devotion with each one.
+- Deltarune: items, gear, storage and spells are listed by name, including in Chapter 2 and later.
+- Minecraft Java and Bedrock: fill empty slots, swap or remove items, and add or remove enchantments in the inventory, armour slots and ender chest. The player's position, the game rules and a Repair all items button are new too.
 - JSON saves keep the layout the game gave them. Only the values you change are rewritten.
 - A save marked read-only is left as it is, with a message saying how to turn that off.
 - If the game writes the save while the editor is still preparing its own copy, the game's file is kept.

@@ -227,6 +227,12 @@ pub enum Layer {
     Chronicon(Arc<fmt::chronicon::Wrap>),
     /// Sword Art Online: Fatal Bullet: AES-256-ECB blocks, optional HMAC-SHA1 tail.
     Saofb { tail: Arc<Vec<u8>> },
+    /// Cult of the Lamb: `E`, a key and IV of its own, then AES-128-CBC data.
+    CotlSeal(fmt::cotl::Sealed),
+    /// Cult of the Lamb 1.5 and later: MessagePack in LZ4 blocks.
+    CotlBlocks(Arc<fmt::cotl::Blocks>),
+    /// Cult of the Lamb on Apple devices: `ZB` in front of a gzip stream.
+    CotlZb,
     /// Dragon Quest Builders 2 common data: an `aerC` header and one zlib stream.
     Dqb2 { header: Arc<Vec<u8>> },
     /// Death Stranding 2: XORed chunks, the game data in LZ4 pieces with an MD5.
@@ -523,6 +529,9 @@ impl Layer {
             Layer::Forspoken { .. } => "Forspoken save encryption (AES, MD5)".into(),
             Layer::Torchlight(_) => "Torchlight III save (JSON in an Unreal string)".into(),
             Layer::Chronicon(_) => "Chronicon character (hex text)".into(),
+            Layer::CotlSeal(_) => "Cult of the Lamb save encryption (AES)".into(),
+            Layer::CotlBlocks(_) => "Cult of the Lamb save (LZ4 blocks)".into(),
+            Layer::CotlZb => "Cult of the Lamb save (ZB header)".into(),
             Layer::Dqb2 { .. } => "Dragon Quest Builders 2 save (aerC header, zlib)".into(),
             Layer::Saofb { .. } => "Sword Art Online: Fatal Bullet save encryption (AES-256)".into(),
             Layer::Koei(_) => "Koei Tecmo save encryption".into(),
@@ -737,6 +746,12 @@ pub fn decode_with(raw: &[u8], opts: &Options) -> Decoded {
     crate::progress::stage(crate::progress::Stage::Unpacking);
     while layers.len() < MAX_LAYERS && !crate::progress::cancelled() {
         let json = JsonOnce::new(&data);
+        // What comes out of a Cult of the Lamb seal is known: packed blocks, or JSON.
+        if let Some((b, p)) = matches!(layers.last(), Some(Layer::CotlSeal(_))).then(|| fmt::cotl::unpack(&data)).flatten() {
+            layers.push(Layer::CotlBlocks(Arc::new(b)));
+            data = p;
+            break;
+        }
         match peel(&data, &mut ctx, &json) {
             Some((layer, inner)) => {
                 layers.push(layer);
@@ -776,6 +791,7 @@ pub fn decode_with(raw: &[u8], opts: &Options) -> Decoded {
         // Larian saves: the screen also reads the package's other files (summary, metadata).
         Some(Layer::Larian { archive, file }) => fmt::larian::parse(&data, archive, file),
         Some(Layer::PdxSav { original, .. }) => pdx_sav_doc(&data, original, opts),
+        Some(Layer::CotlBlocks(_)) => fmt::cotl::parse(&data),
         // Dragon Quest Builders 2's data has no marker of its own: it is only what came out of
         // the game's `aerC` file. (Read from any data of a fitting size, it took other games'
         // saves for it.)
@@ -1299,6 +1315,9 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Koei(w) => fmt::koei::pack(w, &data)?,
         Layer::Torchlight(w) => fmt::torchlight::pack(w, &data)?,
         Layer::Chronicon(w) => fmt::chronicon::pack(w, &data)?,
+        Layer::CotlSeal(s) => fmt::cotl::seal(s, &data),
+        Layer::CotlBlocks(b) => fmt::cotl::pack(b, &data),
+        Layer::CotlZb => [b"ZB", &data[..]].concat(),
         Layer::Dqb2 { header } => fmt::dqb2::pack(&data, header)?,
         Layer::Saofb { tail } => fmt::saofb::pack(&data, tail)?,
         Layer::Ds2(w) => fmt::ds2::pack(w, &data)?,
@@ -1624,6 +1643,12 @@ impl<'a> JsonOnce<'a> {
 }
 
 fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)> {
+    if let Some((s, p)) = fmt::cotl::unseal(data) {
+        return Some((Layer::CotlSeal(s), p));
+    }
+    if data.starts_with(b"ZB\x1f\x8b") {
+        return Some((Layer::CotlZb, data[2..].to_vec()));
+    }
     if fmt::sv6::maybe(data) {
         if let Some((p, inner)) = fmt::sv6::open(data) {
             return Some((Layer::Sv6(p), inner));

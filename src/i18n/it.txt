@@ -747,6 +747,190 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Cerca di nuovo nei dischi
 
+# src/game_ui/cult.rs
+
+Unknown ({0})
+= Sconosciuto ({0})
+
+Add an item…
+= Aggiungi un oggetto…
+
+e.g. bone
+= es. osso
+
+An added item starts at 1: type the amount you want. Story items, meals and the weapons of quests are only shown when the save already has them.
+= Un oggetto aggiunto parte da 1: scrivi la quantità che vuoi. Gli oggetti della storia, i pasti e le armi delle missioni compaiono solo se il salvataggio li ha già.
+
+Loyalty
+= Lealtà
+
+Life expectancy
+= Aspettativa di vita
+
+Exhaustion
+= Sfinimento
+
+Starvation
+= Inedia
+
+Dissent
+= Dissenso
+
+Feed, rest and heal everyone
+= Nutri, riposa e cura tutti
+
+Fills every follower's food and rest and clears illness, exhaustion and starvation.
+= Riempie cibo e riposo di tutti i seguaci ed elimina malattia, sfinimento e inedia.
+
+Fill everyone's loyalty
+= Riempi la lealtà di tutti
+
+Fills every follower's loyalty bar, so each can level up at the next talk.
+= Riempie la barra della lealtà di ogni seguace, che potrà salire di livello al prossimo dialogo.
+
+Loyalty fills from 0 to 100, then the follower is ready to level up. A follower past their life expectancy can die of old age.
+= La lealtà va da 0 a 100, poi il seguace può salire di livello. Chi supera la propria aspettativa di vita può morire di vecchiaia.
+
+Remove {0}
+= Rimuovi {0}
+
+Add a trait…
+= Aggiungi un tratto…
+
+Work and Worship
+= Lavoro e adorazione
+
+Possessions
+= Possedimenti
+
+Sustenance
+= Sostentamento
+
+Afterlife
+= Aldilà
+
+Law and Order
+= Legge e ordine
+
+Sins
+= Peccati
+
+Both
+= Entrambe
+
+Declared doctrines
+= Dottrine dichiarate
+
+Not declared yet
+= Non ancora dichiarata
+
+Swap a doctrine you have declared for the other one of its pair. The ritual, building or trait it brings is swapped with it.
+= Scambia una dottrina dichiarata con l'altra della coppia. Il rituale, l'edificio o il tratto che concede cambia con lei.
+
+Tarot cards
+= Carte dei tarocchi
+
+Curses
+= Maledizioni
+
+Fleeces
+= Velli
+
+Follower forms
+= Forme dei seguaci
+
+Comes from the story, a boss, an event or an expansion: shown only.
+= Viene dalla storia, da un boss, da un evento o da un'espansione: solo visualizzazione.
+
+Being worn: take it off in the game first.
+= È indossato: toglilo prima nel gioco.
+
+The only one left: the game needs at least one.
+= È l'ultimo rimasto: al gioco ne serve almeno uno.
+
+Adds the ones you don't have yet. What comes from the story, a boss, an event or an expansion you don't have is left out.
+= Aggiunge quelli che non hai ancora. Resta escluso ciò che viene dalla storia, da un boss, da un evento o da un'espansione che non hai.
+
+A ticked entry is unlocked. Unticking a weapon or a curse keeps it from turning up on a crusade.
+= Una voce spuntata è sbloccata. Togliendo la spunta a un'arma o a una maledizione, questa non compare più nelle crociate.
+
+Cult name
+= Nome del culto
+
+Sins level
+= Livello dei peccati
+
+Game screen: level, hearts and fervour, the cult's name, faith and levels, every item by name with new ones added, each follower's level, loyalty, needs and traits, a swap for each doctrine you declared, and tarot cards, relics, weapons, curses, fleeces, outfits and follower forms to unlock. Opens the encrypted slots of version 1.5 and later and the older JSON ones
+= Schermata di gioco: livello, cuori e fervore, nome, fede e livelli del culto, tutti gli oggetti per nome e altri da aggiungere, livello, lealtà, bisogni e tratti di ogni seguace, uno scambio per ogni dottrina dichiarata e carte dei tarocchi, reliquie, armi, maledizioni, velli, abiti e forme dei seguaci da sbloccare. Apre gli slot cifrati dalla versione 1.5 in poi e quelli più vecchi in JSON
+
+slot_0.mp, slot_1.mp … (slot_0.json before version 1.5)
+= slot_0.mp, slot_1.mp … (slot_0.json prima della versione 1.5)
+
+# src/game_ui: Nioh 2, S.T.A.L.K.E.R., Salt and Sanctuary
+
+Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Items are listed by name. You can change how many consumables, smithing materials and ammunition you have, and the level, familiarity and effects of your gear. Edit offline only
+= Schermata del gioco: amrita, oro, livello, gli otto attributi e l'esperienza di ogni competenza di arma, ninjutsu e onmyo. Gli oggetti sono elencati per nome. Puoi cambiare le quantità di consumabili, materiali da forgia e munizioni, e il livello, la familiarità e gli effetti del tuo equipaggiamento. Modifica solo offline
+
+Game screen: level, salt, gold, kills, deaths, sanctuary rests, corruption, the playthrough number, your creed, and your standing and devotion with each creed
+= Schermata del gioco: livello, sale, oro, uccisioni, morti, riposi al santuario, corruzione, il numero della partita, il tuo credo, e la reputazione e la devozione con ogni credo
+
+Game screen: money, rank and reputation, how many supplies and ammo boxes you carry, the rounds in each box, and the condition of weapons and suits. The save may change size
+= Schermata di gioco: soldi, grado e reputazione, quante provviste e scatole di munizioni porti, i colpi di ogni scatola e le condizioni di armi e tute. Il salvataggio può cambiare dimensione
+
+Close the game first. Salt and gold are what you carry.
+= Chiudi prima il gioco. Sale e oro sono ciò che porti con te.
+
+datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Devotion runs from 0 to 7, and -1 means you left that creed.
+= datN.slv nella cartella savedata del gioco (un file per personaggio). Sale e oro sono ciò che il personaggio porta con sé. La devozione va da 0 a 7, e -1 significa che hai abbandonato quel credo.
+
+<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
+= <name>.sav (Shadow of Chernobyl, Clear Sky) o <name>.scop (Call of Pripyat) dalla cartella savedgames del gioco. Soldi, grado e reputazione, quante provviste e scatole di munizioni porti e quanto sono usurate armi e tute. Chiudi prima il gioco.
+
+Close the game first. New supplies and ammo boxes go into the backpack, and what you wear or have in a slot stays.
+= Chiudi prima il gioco. Le nuove provviste e scatole di munizioni vanno nello zaino, e ciò che indossi o hai in uno slot resta al suo posto.
+
+How much familiarity a piece can reach depends on its rarity. An effect's number is the value the save keeps, which isn't always the number the game shows. Effects without a number box can't be changed.
+= La familiarità che un pezzo può raggiungere dipende dalla sua rarità. Il numero di un effetto è il valore che il salvataggio conserva, non sempre quello che mostra il gioco. Gli effetti senza casella numerica non si possono cambiare.
+
+Ammo boxes
+= Scatole di munizioni
+
+Condition (%)
+= Condizioni (%)
+
+Rounds
+= Colpi
+
+Creed
+= Credo
+
+Creed standing
+= Reputazione con il credo
+
+Creed devotion
+= Devozione al credo
+
+The Iron Ones
+= The Iron Ones
+
+Devara's Light
+= Devara's Light
+
+The Three
+= The Three
+
+The Stone Roots
+= The Stone Roots
+
+Order of the Betrayer
+= Order of the Betrayer
+
+The House of Splendor
+= The House of Splendor
+
+Keepers of Fire and Sky
+= Keepers of Fire and Sky
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
@@ -4629,9 +4813,6 @@ Chapter
 Chapters
 = Capitoli
 
-Chapters 2–4: the inventory's place in the file isn't mapped yet; every line is under Other lines (Advanced).
-= Capitoli 2–4: la posizione dell'inventario nel file non è ancora mappata; tutte le righe sono sotto Altre righe (Avanzate).
-
 Chapters unlocked
 = Capitoli sbloccati
 
@@ -4784,9 +4965,6 @@ Click a square to change it.
 
 Click an artifact to switch it on or off.
 = Fai clic su un artefatto per attivarlo o disattivarlo.
-
-Click an item to change it. Empty slots can't be filled from here (use the Tree tab).
-= Fai clic su un oggetto per modificarlo. Gli slot vuoti non possono essere riempiti da qui (usa la scheda Albero).
 
 Click damage
 = Danno per clic
@@ -6362,14 +6540,8 @@ Gambling
 Game clock
 = Orologio di gioco
 
-Game item numbers; 0 is an empty slot.
-= Numeri oggetto del gioco; 0 è uno slot vuoto.
-
 Game mode
 = Modalità di gioco
-
-Game mode: 0 Survival, 1 Creative, 2 Adventure, 3 Spectator. Health and food go up to 20.
-= Modalità di gioco: 0 Sopravvivenza, 1 Creativa, 2 Avventura, 3 Spettatore. Salute e cibo arrivano a 20.
 
 Game settings
 = Impostazioni di gioco
@@ -12039,9 +12211,6 @@ chest name or item
 count
 = quantità
 
-datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Items and the skill tree are not edited yet.
-= datN.slv nella cartella savedata del gioco (un file per personaggio). Sale e oro sono ciò che il personaggio porta con sé. Oggetti e albero delle abilità non sono ancora modificabili.
-
 defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
 = defaultES2File.txt (items.txt contiene gli oggetti del negozio). Il denaro è in marchi. I bisogni vanno da 0 (a posto) a 100 (svenimento); fame, sete e il resto è meglio impostarli bassi.
 
@@ -13031,9 +13200,6 @@ Chain
 
 Chapter 1
 = Capitolo 1
-
-Chapter 2, 3 or 4
-= Capitolo 2, 3 o 4
 
 Character & ship
 = Personaggio e nave
@@ -27288,9 +27454,6 @@ Game screen: CP (money) and its limit, PP, garage size and the race records. Che
 Game screen: Candles of Hope (profile), Relics, torch and inventory (run.json), heroes' HP and stress (actors.json). Checked on saves made before the Kingdoms update; Kingdoms' own files aren't covered
 = Schermata del gioco: Candles of Hope (profilo), Reliquie, torcia e inventario (run.json), PV e stress degli eroi (actors.json). Verificato su salvataggi creati prima dell'aggiornamento Kingdoms; i file propri di Kingdoms non sono coperti
 
-Game screen: Chapter 1 fully (party, inventory as item numbers, Light World); Chapters 2–4: dark dollars and the party's stats and equipment. Every line of the file can be edited.
-= Schermata del gioco: Capitolo 1 per intero (gruppo, inventario come numeri di oggetto, Mondo della Luce); Capitoli 2–4: dark dollar e statistiche ed equipaggiamento del gruppo. Ogni riga del file può essere modificata.
-
 Game screen: Chris or Jill, health, poison, ink ribbons used, the eight inventory slots and all 48 item box slots with item and quantity (Director's Cut saves too). Checked on public saves
 = Schermata del gioco: Chris o Jill, salute, veleno, nastri d'inchiostro usati, gli otto slot dell'inventario e tutti i 48 slot del baule con oggetto e quantità (anche i salvataggi Director's Cut). Verificato su salvataggi pubblici
 
@@ -27804,9 +27967,6 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set. The 20th-anniversary build hasn't been checked
 = Schermata del gioco: salute, armatura, energia della tuta, munizioni per tipo e i caricatori di ogni arma, modificati sul posto. I valori che il gioco omette perché sono zero (nessuna armatura, caricatore vuoto) non possono essere impostati.
 
-Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the count of each stack the player carries)
-= Schermata del gioco: salute, cibo, XP, modalità di gioco, impostazioni del mondo, inventario ed ender chest con gli incantesimi e il danno di ogni oggetto, da level.dat o dai file giocatore di un mondo, con un pulsante Materiali di creazione al massimo che porta a 64 lingotti, minerali grezzi, gemme, filo, cuoio e altri materiali già trasportati, lasciando invariati perle di Ender, occhi di Ender e altri oggetti di progressione. Si apre anche la Bedrock Edition: il level.dat di un mondo (modalità di gioco, difficoltà, trucchi, regole di gioco) e un . mcworld esportato (il numero di ogni pila che porta il giocatore)
-
 Game screen: health, food, water, sleep, the five skills and the day count. Checked on a public save
 = Schermata del gioco: salute, cibo, acqua, sonno, le cinque abilità e il conteggio dei giorni. Verificato su un salvataggio pubblico
 
@@ -27840,9 +28000,6 @@ Game screen: how many episodes of each of the three games are unlocked, the volu
 Game screen: level and experience (to 40), skill points, gold (to 2 billion), moon orbs (to 16,000), Lost Souls, the six hero stats (1 to 30), the chaos level up to the highest unlocked, and ammo; gear is listed (slot, favourite/junk), not edited. The profile (profile.sav): Skeleton Keys, Myth Rank, bank and lost loot SDUs, and unlocking every cosmetic. Encrypted again on save.
 = Schermata del gioco: livello ed esperienza (fino a 40), punti abilità, oro (fino a 2 miliardi), sfere lunari (fino a 16.000), Anime perdute, le sei statistiche dell'eroe (da 1 a 30), il livello di caos fino al massimo sbloccato e munizioni; l'equipaggiamento è elencato (slot, preferito/spazzatura), non modificato. Il profilo (profile.sav): chiavi scheletro, Grado mitico, SDU di banca e oggetti smarriti, e lo sblocco di tutti i cosmetici. Cifrato di nuovo al salvataggio.
 
-Game screen: level, XP, hearts and fervour, cult faith, level and doctrine levels, and the inventory by item name. Checked on a public sample save
-= Schermata del gioco: livello, XP, cuori e fervore, fede del culto, livello e livelli di dottrina, e l'inventario per nome di oggetto. Verificato su un salvataggio di esempio pubblico
-
 Game screen: level, experience, ability points, life and energy cells, keystones, mapstones, deaths, and every skill and ability-tree upgrade to tick on or off; the load menu's copy of life and energy is kept in step. Definitive Edition and the original. Checked on a public save
 = Schermata del gioco: livello, esperienza, punti abilità, celle di vita ed energia, keystone, mapstone, morti e ogni potenziamento di abilità e dell'albero delle abilità da attivare o disattivare; la copia di vita ed energia nel menu di caricamento viene mantenuta allineata. Definitive Edition e originale. Verificato su un salvataggio pubblico
 
@@ -27872,9 +28029,6 @@ Game screen: level, hit points, skill points and difficulty, and the level and q
 
 Game screen: level, money, lives, the charging station and total haul; each player's health and upgrades; the items in the truck and bought in total. Decrypted and encrypted again on save. Checked on a public save
 = Schermata del gioco: livello, denaro, vite, la stazione di ricarica e il bottino totale; salute e potenziamenti di ogni giocatore; gli oggetti nel camion e acquistati in totale. Decifrato e cifrato di nuovo al salvataggio. Verificato su un salvataggio pubblico
-
-Game screen: level, salt, gold, kills, deaths, sanctuary rests, corruption and the playthrough number. Items and the skill tree are not edited yet. Checked on public saves
-= Schermata del gioco: livello, sale, oro, uccisioni, morti, riposi al santuario, corruzione e il numero della partita. Oggetti e albero delle abilità non sono ancora modificabili. Verificato su salvataggi pubblici
 
 Game screen: life and mana, permanent upgrades, inventory, equipment and storage as item grids, with a Max crafting materials button (characters from 1.4.4 on) that fills the ores, bars, gems, woods, monster drops and other materials you already have to 9999, leaving critters, fish and boss summons alone.
 = Schermata del gioco: vita e mana, potenziamenti permanenti, inventario, equipaggiamento e deposito come griglie di oggetti, con un pulsante Materiali di creazione al massimo (personaggi dalla 1.4.4 in poi) che porta a 9999 minerali, lingotti, gemme, legni, drop dei mostri e altri materiali che già possiedi, lasciando invariati creature, pesci e evocazioni di boss.
@@ -28578,8 +28732,8 @@ data000.sav (and the other slots)
 file0 (file9 is a copy; undertale.ini is the load menu)
 = file0 (file9 è una copia; undertale.ini è il menu di caricamento)
 
-filech1_0 … filech4_2 (chapter and slot; dr.ini is the load menu)
-= filech1_0 … filech4_2 (capitolo e slot; dr.ini è il menu di caricamento)
+filech1_0 … filech5_2 (chapter and slot; dr.ini is the load menu)
+= filech1_0 … filech5_2 (capitolo e slot; dr.ini è il menu di caricamento)
 
 game (no extension)
 = game (senza estensione)
@@ -28679,9 +28833,6 @@ slot saves
 
 slot1_save01.ff8 (the auto save) … slot2_save30.ff8
 = slot1_save01.ff8 (il salvataggio automatico) … slot2_save30.ff8
-
-slot_0.json … (the .json save; a .mp file is a different format)
-= slot_0.json … (il salvataggio .json; un file .mp è un formato diverso)
 
 system_data.bin (title id 01006A800016E000)
 = system_data.bin (title id 01006A800016E000)
@@ -29481,9 +29632,6 @@ Close the game first. Life counts quarters: 4 is one cell (the game's most is 15
 
 Close the game first. Money is stored divided by 10; the game's cap is 99,990. Achievements aren't shown.
 = Chiudi prima il gioco. Il denaro è memorizzato diviso per 10; il limite del gioco è 99.990. Gli obiettivi non vengono mostrati.
-
-Close the game first. Salt and gold are what you carry; items and the skill tree are not edited yet.
-= Chiudi prima il gioco. Sale e oro sono ciò che porti con te; oggetti e albero delle abilità non sono ancora modificabili.
 
 Close the game first. Skill points are what the skill tree spends. Unlocked abilities are kept as text that changes length, so they are left alone.
 = Chiudi prima il gioco. I punti abilità sono ciò che spende l'albero delle abilità. Le abilità sbloccate sono memorizzate come testo che cambia lunghezza, quindi non vengono toccate.
@@ -36471,9 +36619,6 @@ Vows
 Close the game first. Edit offline only: Nioh 2 has online play, and edited values may be flagged. The save is decrypted and encrypted again for you.
 = Chiudi prima il gioco. Modifica solo offline: Nioh 2 ha il gioco online e i valori modificati possono essere segnalati. Il salvataggio viene decifrato e cifrato di nuovo per te.
 
-Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Every item is listed by name, and the counts of consumables, smithing materials and ammunition can be changed; gear is shown with its level, familiarity and effects. The save is decrypted and encrypted again. Edit offline only. Checked on a public save
-= Schermata del gioco: amrita, oro, livello, gli otto attributi e l'esperienza di ogni competenza di arma, ninjutsu e onmyo. Ogni oggetto è elencato per nome, e le quantità di consumabili, materiali da forgia e munizioni si possono cambiare; l'equipaggiamento è mostrato con livello, familiarità ed effetti. Il salvataggio viene decifrato e cifrato di nuovo. Modifica solo offline. Verificato su un salvataggio pubblico
-
 SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and accessories are listed with their level, familiarity and effects, other items by name. Edit offline only, and close the game first.
 = SAVEDATA.BIN da Documents\KoeiTecmo\NIOH2\Savedata\<id>\SAVEDATA00. Amrita, oro, livello, gli otto attributi e l'esperienza di ogni competenza di arma, ninjutsu e onmyo. Inoltre ogni oggetto per nome: si può cambiare la quantità di consumabili, materiali di forgiatura e munizioni (da 1 a 9.999); armi, armature, nuclei dell'anima e accessori sono elencati con livello, familiarità ed effetti, gli altri oggetti per nome. Modifica solo offline e chiudi prima il gioco.
 
@@ -36611,15 +36756,6 @@ Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay'
 = File .save numerati nella cartella dei salvataggi di Ubisoft Connect (420, 856 o 969). Il denaro di Ajay, modificato sul posto; il completamento è mostrato come nell'elenco dei salvataggi.
 
 # S.T.A.L.K.E.R.
-
-<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Your money; the carried items are listed by their game names. The save is unpacked and packed again for you. Close the game first.
-= <name>.sav (Shadow of Chernobyl, Clear Sky) o <name>.scop (Call of Pripyat) dalla cartella savedgames del gioco. I tuoi soldi; gli oggetti trasportati sono elencati con il loro nome nel gioco. Il salvataggio viene decompresso e ricompresso per te. Chiudi prima il gioco.
-
-Close the game first. The save is packed again for you; only the money, rank, reputation and ammo (rounds, boxes added or taken out) are changed.
-= Chiudi prima il gioco. Il salvataggio viene ricompresso per te; vengono modificati solo denaro, grado, reputazione e munizioni (colpi, scatole aggiunte o tolte).
-
-Game screen: the money, rank and reputation of the player's character, with name, health and the carried items; the rounds in each ammo box can be changed and boxes added or taken out (other items read only). The save is unpacked and packed again (LZO) and may change size. Checked on public saves of all three games
-= Schermata di gioco: soldi, grado e reputazione del personaggio, con nome, salute e gli oggetti trasportati; i colpi di ogni scatola di munizioni si possono cambiare e le scatole aggiungere o togliere (altri oggetti in sola lettura). Il salvataggio viene decompresso e ricompresso (LZO) e può cambiare dimensione. Verificato su salvataggi pubblici di tutti e tre i giochi
 
 Health (%)
 = Salute (%)
@@ -37279,17 +37415,11 @@ Minecraft player
 Enchantments
 = Incantesimi
 
-Stored enchantments
-= Incantesimi memorizzati
-
 Enchantment {0}
 = Incantesimo {0}
 
 This world keeps its players in separate files. Open one from the world's playerdata folder (players/data in the newest versions) to edit a player.
 = Questo mondo conserva i suoi giocatori in file separati. Apri un file dalla cartella playerdata del mondo (players/data nelle versioni più recenti) per modificare un giocatore.
-
-Enchantment levels from 1 to 255 are accepted, and levels above the game's usual limit work. Adding or removing an enchantment isn't possible here (use the Tree tab).
-= Sono accettati livelli di incantesimo da 1 a 255 e i livelli oltre il limite abituale funzionano nel gioco. Qui non si possono aggiungere né rimuovere incantesimi (usa la scheda Albero).
 
 Ender chest
 = Ender chest
@@ -39202,12 +39332,6 @@ Minecraft (Bedrock)
 World's game mode
 = Modalità di gioco del mondo
 
-{0} (slot {1})
-= {0} (slot {1})
-
-Only the number in each stack can be changed; empty slots stay empty. Most stacks hold up to 64, some (eggs, snowballs, ender pearls, signs) 16, and tools and armour 1. The world's database is written again inside the .mcworld when you save; import the edited .mcworld into the game.
-= Si può cambiare solo il numero di ogni pila; gli slot vuoti restano vuoti. La maggior parte delle pile arriva a 64, alcune (uova, palle di neve, perle dell'Ender, cartelli) a 16, e strumenti e armature a 1. Il database del mondo viene riscritto dentro il .mcworld al salvataggio; importa nel gioco il .mcworld modificato.
-
 # data/games/nioh-2.toml (items)
 Smithing materials
 = Materiali di forgiatura
@@ -39727,9 +39851,6 @@ Gear ({0})
 
 a name or an effect
 = un nome o un effetto
-
-Gear is shown, not changed: how much familiarity a piece can reach depends on its rarity, and each effect has its own range. An effect's number is the value the save keeps, which isn't always the number the game shows.
-= L'equipaggiamento è mostrato, non modificato: la familiarità che un pezzo può raggiungere dipende dalla sua rarità, e ogni effetto ha il suo intervallo. Il numero di un effetto è il valore che il salvataggio conserva, non sempre quello che mostra il gioco.
 
 # src/fmt/totk.rs
 Shields
@@ -40425,3 +40546,180 @@ Learn
 
 Learn ability
 = Impara abilità
+
+Add an enchantment
+= Aggiungi un incantesimo
+
+Advancement messages
+= Messaggi dei progressi
+
+Angry mobs calm down when you die
+= I mob arrabbiati si calmano quando muori
+
+Armour and off hand
+= Armatura e mano secondaria
+
+Torso
+= Busto
+
+Click a slot to change it. An empty slot can be given an item.
+= Fai clic su uno slot per modificarlo. Uno slot vuoto può ricevere un oggetto.
+
+Day time
+= Ora del giorno
+
+Dimension
+= Dimensione
+
+Ender pearls vanish on death
+= Le perle di ender spariscono alla morte
+
+Feet
+= Piedi
+
+Fire spread distance
+= Distanza di propagazione del fuoco
+
+Food goes up to 20. XP progress runs from 0 to 1, the next level.
+= Il cibo arriva a 20. Il progresso XP va da 0 a 1, il livello successivo.
+
+Game mode for new players
+= Modalità di gioco per i nuovi giocatori
+
+Hotbar {0}
+= Barra rapida {0}
+
+Import the edited .mcworld into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
+= Importa nel gioco il .mcworld modificato dopo il salvataggio. Su Bedrock non si possono aggiungere blocchi da costruzione, ma attrezzi, armature, cibo, materiali e altri oggetti sì.
+
+Inside it
+= Contenuto
+
+Items can only be added to saves from Java 1.13 or later.
+= Gli oggetti si possono aggiungere solo ai salvataggi di Java 1.13 o successivi.
+
+Lava sources form
+= Si formano sorgenti di lava
+
+Legs
+= Gambe
+
+Levels go up to 255. The game keeps levels above its usual limit.
+= I livelli arrivano a 255. Il gioco mantiene i livelli oltre il suo limite abituale.
+
+Locator bar
+= Barra di localizzazione
+
+Max enchantment levels
+= Incantesimi al livello massimo
+
+Mob crowding limit
+= Limite di affollamento dei mob
+
+Monster spawning
+= Generazione dei mostri
+
+Nether
+= Nether
+
+Nether portals work
+= I portali del Nether funzionano
+
+No enchantment is below its highest level.
+= Nessun incantesimo è sotto il suo livello più alto.
+
+Nothing is damaged.
+= Niente è danneggiato.
+
+Off hand
+= Mano secondaria
+
+Overworld
+= Overworld
+
+Patrols
+= Pattuglie
+
+Pick a spot with room to stand. A player inside a block takes damage.
+= Scegli un punto con spazio per stare in piedi. Un giocatore dentro un blocco subisce danni.
+
+Raids
+= Incursioni
+
+Raids turned off
+= Incursioni disattivate
+
+Raining
+= Pioggia
+
+Raises every enchantment already on an item to the highest level the game gives it, such as Sharpness 5. Higher levels stay as they are.
+= Porta ogni incantesimo già presente su un oggetto al livello più alto previsto dal gioco, come Affilatezza 5. I livelli superiori restano come sono.
+
+Remove item
+= Rimuovi oggetto
+
+Repair all items
+= Ripara tutti gli oggetti
+
+Respawn point
+= Punto di rinascita
+
+Sets the damage of every tool, weapon and armour piece in the inventory, armour slots and ender chest to 0.
+= Porta a 0 il danno di ogni attrezzo, arma e pezzo di armatura nell'inventario, negli slot armatura e nell'ender chest.
+
+Snow layers
+= Strati di neve
+
+Spawner blocks work
+= I generatori funzionano
+
+The End
+= L'End
+
+The bed or respawn anchor the player used last. Without one there, they return to the world's spawn point.
+= Il letto o l'ancora di rinascita usati per ultimi dal giocatore. Se non ci sono più, il giocatore torna al punto di generazione del mondo.
+
+The game rules are in data/minecraft/game_rules.dat in the world's folder. Open that file to change them.
+= Le regole di gioco sono in data/minecraft/game_rules.dat nella cartella del mondo. Apri quel file per cambiarle.
+
+Thundering
+= Temporale
+
+Vines spread
+= I rampicanti si diffondono
+
+Wandering traders
+= Mercanti erranti
+
+Wardens
+= Warden
+
+Water sources form
+= Si formano sorgenti d'acqua
+
+XP progress
+= Progresso XP
+
+Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the player's items, health, XP and position)
+= Schermata di gioco: salute, cibo, XP, modalità di gioco, posizione, impostazioni del mondo e regole di gioco, più ogni slot dell'inventario, dell'armatura e dell'ender chest. Riempi gli slot vuoti, cambia o rimuovi oggetti, imposta le quantità, ripara gli attrezzi e aggiungi o rimuovi incantesimi. Apre level.dat, i file dei giocatori di un mondo e game_rules.dat, con un pulsante Materiali di creazione al massimo che porta a 64 lingotti, minerali grezzi, gemme, filo, cuoio e altri materiali già posseduti, senza toccare perle di ender, occhi di ender e altri oggetti di progressione. Si apre anche la Bedrock Edition: il level.dat di un mondo (modalità di gioco, difficoltà, trucchi, regole di gioco) e un .mcworld esportato (oggetti, salute, XP e posizione del giocatore)
+
+Chapter 2 or later
+= Capitolo 2 o successivo
+
+Changing key items can stop the story from moving on.
+= Modificare gli oggetti chiave può bloccare la storia.
+
+Changing a Weapon or Armor box keeps the old gear bonus. Equip from the inventory in the game to get the new one.
+= Cambiare la casella Arma o Armatura mantiene il vecchio bonus. Equipaggia dall'inventario nel gioco per avere quello nuovo.
+
+Pick things that exist in the chapter you are playing.
+= Scegli cose che esistono nel capitolo che stai giocando.
+
+Storage holds 24 items in Chapters 2 and 3, 36 in Chapter 4 and 48 in Chapter 5.
+= Il deposito contiene 24 oggetti nei capitoli 2 e 3, 36 nel 4 e 48 nel 5.
+
+Phone numbers
+= Numeri di telefono
+
+Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
+= Schermata di gioco: statistiche, equipaggiamento e magie del gruppo, oggetti del Mondo Oscuro, oggetti chiave, armi, armature e deposito per nome, dollari oscuri e il Mondo della Luce, nei capitoli da 1 a 5. Ogni riga del file si può modificare.
