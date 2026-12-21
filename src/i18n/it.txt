@@ -36489,9 +36489,6 @@ Hatchet
 Onmyo magic
 = Magia onmyo
 
-Proficiency experience
-= Esperienza di competenza
-
 Samurai
 = Samurai
 
@@ -39197,9 +39194,6 @@ Only the number in each stack can be changed; empty slots stay empty. Most stack
 = Si può cambiare solo il numero di ogni pila; gli slot vuoti restano vuoti. La maggior parte delle pile arriva a 64, alcune (uova, palle di neve, perle dell'Ender, cartelli) a 16, e strumenti e armature a 1. Il database del mondo viene riscritto dentro il .mcworld al salvataggio; importa nel gioco il .mcworld modificato.
 
 # data/games/nioh-2.toml (items)
-Smithing materials
-= Materiali di forgiatura
-
 Soul cores
 = Nuclei dell'anima
 
@@ -40420,3 +40414,44 @@ Move {0}
 Under construction
 = In costruzione
 
+Level comes from experience ({0} for level 99).
+= Il livello dipende dall'esperienza ({0} per il livello 99).
+
+Drinking
+= Bere
+
+Reading
+= Lettura
+
+Horsemanship
+= Equitazione
+
+Pickpocketing
+= Borseggio
+
+Mace
+= Mazza
+
+Day time
+= Ora del giorno
+
+Raining
+= Pioggia
+
+Thundering
+= Temporale
+
+{0} by enemies
+= {0} per i nemici
+
+{0} by players
+= {0} per i giocatori
+
+Backpack slots
+= Spazi dello zaino
+
+House upgrades
+= Migliorie della casa
+
+Deepest mine level
+= Livello più profondo della miniera

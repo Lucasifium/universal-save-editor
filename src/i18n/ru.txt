@@ -12560,7 +12560,7 @@ Steps
 = Шаги
 
 Vigor
-= Сила
+= Жизненная сила
 
 Slot 1: party
 = Слот 1: группа
@@ -36487,9 +36487,6 @@ Hatchet
 Onmyo magic
 = Магия онмё
 
-Proficiency experience
-= Опыт мастерства
-
 Samurai
 = Самурай
 
@@ -39195,9 +39192,6 @@ Only the number in each stack can be changed; empty slots stay empty. Most stack
 = Меняется только число предметов в стопке; пустые ячейки остаются пустыми. Большинство стопок вмещают до 64, некоторые (яйца, снежки, жемчуг Края, таблички) 16, инструменты и броня 1. При сохранении база данных мира перезаписывается внутри .mcworld; импортируйте изменённый .mcworld в игру.
 
 # data/games/nioh-2.toml (items)
-Smithing materials
-= Кузнечные материалы
-
 Soul cores
 = Ядра душ
 
@@ -40415,3 +40409,44 @@ Move {0}
 Under construction
 = Строится
 
+Level comes from experience ({0} for level 99).
+= Уровень определяется опытом ({0} для 99-го уровня).
+
+Drinking
+= Выпивка
+
+Reading
+= Чтение
+
+Horsemanship
+= Верховая езда
+
+Pickpocketing
+= Карманные кражи
+
+Mace
+= Булава
+
+Day time
+= Время суток
+
+Raining
+= Дождь
+
+Thundering
+= Гроза
+
+{0} by enemies
+= от врагов: {0}
+
+{0} by players
+= от игроков: {0}
+
+Backpack slots
+= Ячейки рюкзака
+
+House upgrades
+= Улучшения дома
+
+Deepest mine level
+= Самый глубокий уровень шахты

@@ -6949,7 +6949,7 @@ Human players
 = 人間のプレイヤー
 
 Humanity
-= Humanity
+= 人間性
 
 Humanity gained
 = 獲得したHumanity
@@ -12657,7 +12657,7 @@ Steps
 = 歩数
 
 Vigor
-= 力
+= 生命力
 
 Slot 1: party
 = スロット 1: パーティ
@@ -36612,9 +36612,6 @@ Hatchet
 Onmyo magic
 = 陰陽術
 
-Proficiency experience
-= 熟練度経験値
-
 Samurai
 = 侍
 
@@ -39277,9 +39274,6 @@ Only the number in each stack can be changed; empty slots stay empty. Most stack
 = 変更できるのは各スタックの個数だけで、空のスロットは空のままです。ほとんどのスタックは64個まで、一部(卵、雪玉、エンダーパール、看板)は16個、道具と防具は1個です。保存すると.mcworld内のワールドのデータベースが書き直されます。編集した.mcworldをゲームにインポートしてください。
 
 # data/games/nioh-2.toml (items)
-Smithing materials
-= 鍛冶素材
-
 Soul cores
 = 魂代
 
@@ -40499,3 +40493,44 @@ Move {0}
 Under construction
 = 建設中
 
+Level comes from experience ({0} for level 99).
+= レベルは経験値で決まります（レベル99は{0}）。
+
+Drinking
+= 飲酒
+
+Reading
+= 読書
+
+Horsemanship
+= 馬術
+
+Pickpocketing
+= スリ
+
+Mace
+= メイス
+
+Day time
+= 時刻
+
+Raining
+= 雨
+
+Thundering
+= 雷雨
+
+{0} by enemies
+= 敵により{0}回
+
+{0} by players
+= プレイヤーにより{0}回
+
+Backpack slots
+= バックパックの枠数
+
+House upgrades
+= 家の改築
+
+Deepest mine level
+= 鉱山の最深階

@@ -671,7 +671,7 @@ pub fn xcom(ui: &mut Ui, cx: &mut GameCtx) {
             let stat = |base: &str, c: &str, i: usize| format!("{base}/{c}/aStats[{i}]");
             let area = egui::ScrollArea::both().show_list(ui, "xcom_s", 420.0, |ui| {
                 egui::Grid::new("xcom_grid").num_columns(9).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
-                    crate::widgets::header_row(ui, "xcom_s", ["Soldier", "Class", "Rank", "XP", "Kills", "HP", "Aim", "Mobility", "Will"]);
+                    crate::widgets::header_row(ui, "xcom_s", ["Soldier", "Class", "Rank", "XP", "Kills", "HP", "Aim", "Mobility", "Will"].map(crate::i18n::tr_any));
                     // The living first, then the fallen.
                     let mut order: Vec<(bool, &(String, &str, &str))> =
                         soldiers.iter().map(|x| (cx.text(&format!("{}/m_strKIAReport", x.0)).is_some_and(|r| !r.is_empty()), x)).collect();
@@ -752,7 +752,7 @@ pub fn xcom2(ui: &mut Ui, cx: &mut GameCtx) {
             let q = filter_box(ui, "xcom2_sold", tr("name or class"));
             let area = egui::ScrollArea::both().show_list(ui, "xcom2_s", 460.0, |ui| {
                 egui::Grid::new("xcom2_grid").num_columns(6 + shown.len()).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
-                    crate::widgets::header_row(ui, "xcom2_s", [if chimera { "Agent" } else { "Soldier" }, "Class", "Rank", "Kills", "Missions", "Ability points"].into_iter().chain(shown.iter().map(|s| s.as_ref())));
+                    crate::widgets::header_row(ui, "xcom2_s", [if chimera { "Agent" } else { "Soldier" }, "Class", "Rank", "Kills", "Missions", "Ability points"].into_iter().chain(shown.iter().map(|s| s.as_ref())).map(crate::i18n::tr_any));
                     for b in &soldiers {
                         let first = cx.text(&format!("{b}/First name")).unwrap_or_default();
                         let last = cx.text(&format!("{b}/Last name")).unwrap_or_default();
@@ -1494,7 +1494,7 @@ fn ff7r_materia(ui: &mut Ui, cx: &mut GameCtx) {
         let shown: Vec<&String> = all.iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).collect();
         let area = egui::ScrollArea::vertical().show_list(ui, "ff7r_materia_scroll", 360.0, |ui| {
             egui::Grid::new("ff7r_materia_grid").num_columns(5).striped(true).spacing([12.0, 4.0]).show(ui, |ui| {
-                crate::widgets::header_row(ui, "ff7r_materia", ["", "Level", "AP", "Equipped", ""]);
+                crate::widgets::header_row(ui, "ff7r_materia", ["", "Level", "AP", "Equipped", ""].map(crate::i18n::tr_any));
                 for m in shown {
                     let p = join("/Materia", m);
                     ui.label(m.as_str());

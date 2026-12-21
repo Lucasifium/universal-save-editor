@@ -491,7 +491,7 @@ pub fn stardew(ui: &mut Ui, cx: &mut GameCtx) {
             if let (Some(h), Some(m)) = (cx.num(&join(p, "stamina")), cx.num(&join(p, "maxStamina"))) {
                 meter(ui, "Energy", h, m, Color32::from_rgb(220, 180, 50));
             }
-            grid(ui, cx, "sdv_health", &[("Max health", join(p, "maxHealth")), ("Max energy", join(p, "maxStamina")), ("Backpack slots", join(p, "maxItems")), ("House upgrades", join(p, "houseUpgradeLevel")), ("Deepest mine level", join(p, "deepestMineLevel"))]);
+            grid(ui, cx, "sdv_health", &[("Max health", join(p, "maxHealth")), ("Max energy", join(p, "maxStamina")), (crate::i18n::tx("Backpack slots"), join(p, "maxItems")), (crate::i18n::tx("House upgrades"), join(p, "houseUpgradeLevel")), (crate::i18n::tx("Deepest mine level"), join(p, "deepestMineLevel"))]);
         });
     };
     let right = |ui: &mut Ui, cx: &mut GameCtx| {

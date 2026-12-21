@@ -36489,9 +36489,6 @@ Hatchet
 Onmyo magic
 = Magia onmyo
 
-Proficiency experience
-= Doświadczenie biegłości
-
 Samurai
 = Samuraj
 
@@ -39197,9 +39194,6 @@ Only the number in each stack can be changed; empty slots stay empty. Most stack
 = Można zmienić tylko liczbę w każdym stosie; puste miejsca zostają puste. Większość stosów mieści do 64, niektóre (jajka, śnieżki, perły Kresu, tabliczki) 16, a narzędzia i zbroje 1. Przy zapisie baza danych świata jest zapisywana na nowo w pliku .mcworld; zaimportuj edytowany .mcworld do gry.
 
 # data/games/nioh-2.toml (items)
-Smithing materials
-= Materiały kowalskie
-
 Soul cores
 = Rdzenie duszy
 
@@ -40417,3 +40411,44 @@ Move {0}
 Under construction
 = W budowie
 
+Level comes from experience ({0} for level 99).
+= Poziom wynika z doświadczenia ({0} dla poziomu 99).
+
+Drinking
+= Picie
+
+Reading
+= Czytanie
+
+Horsemanship
+= Jeździectwo
+
+Pickpocketing
+= Kradzież kieszonkowa
+
+Mace
+= Maczuga
+
+Day time
+= Pora dnia
+
+Raining
+= Deszcz
+
+Thundering
+= Burza
+
+{0} by enemies
+= {0} od wrogów
+
+{0} by players
+= {0} od graczy
+
+Backpack slots
+= Miejsca w plecaku
+
+House upgrades
+= Rozbudowy domu
+
+Deepest mine level
+= Najgłębszy poziom kopalni

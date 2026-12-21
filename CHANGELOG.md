@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Screen readers now read the name of more fields, and Preferences and the Save manager start with the keyboard on their first control.
+- More names are translated, RimWorld needs show as percentages, and Tears of the Kingdom lists more materials by name.
+
 ## 0.9.15
 
 > S.T.A.L.K.E.R., Fallout 1 and 2, XCOM 2 and Gran Turismo edits

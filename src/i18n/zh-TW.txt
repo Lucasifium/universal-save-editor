@@ -6936,7 +6936,7 @@ Human players
 = 人類玩家
 
 Humanity
-= Humanity
+= 人性
 
 Humanity gained
 = 獲得的 Humanity
@@ -12627,7 +12627,7 @@ Steps
 = 步數
 
 Vigor
-= 力量
+= 生命力
 
 Slot 1: party
 = 存檔位 1:隊伍
@@ -36539,9 +36539,6 @@ Hatchet
 Onmyo magic
 = 陰陽術
 
-Proficiency experience
-= 熟練度經驗
-
 Samurai
 = 武士
 
@@ -39247,9 +39244,6 @@ Only the number in each stack can be changed; empty slots stay empty. Most stack
 = 只能修改每一堆的數量；空格子保持為空。大多數物品一堆最多 64 個，部分（雞蛋、雪球、終界珍珠、告示牌）16 個，工具和盔甲 1 個。儲存時會在 .mcworld 內重寫世界資料庫；請把編輯後的 .mcworld 匯入遊戲。
 
 # data/games/nioh-2.toml (items)
-Smithing materials
-= 鍛造材料
-
 Soul cores
 = 魂代
 
@@ -40467,3 +40461,44 @@ Move {0}
 Under construction
 = 建造中
 
+Level comes from experience ({0} for level 99).
+= 等級由經驗值決定（99級需要{0}）。
+
+Drinking
+= 酒量
+
+Reading
+= 閱讀
+
+Horsemanship
+= 馬術
+
+Pickpocketing
+= 扒竊
+
+Mace
+= 釘錘
+
+Day time
+= 遊戲時間
+
+Raining
+= 下雨
+
+Thundering
+= 雷雨
+
+{0} by enemies
+= 被敵人擊殺{0}次
+
+{0} by players
+= 被玩家擊殺{0}次
+
+Backpack slots
+= 背包格數
+
+House upgrades
+= 房屋升級
+
+Deepest mine level
+= 礦井最深層數

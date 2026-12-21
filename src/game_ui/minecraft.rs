@@ -338,7 +338,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             } else {
                 cx.difficulty(ui, "Difficulty", &join(d, "Difficulty"), &[("Peaceful", 0.into()), ("Easy", 1.into()), ("Normal", 2.into()), ("Hard", 3.into())]);
             }
-            let rows = [("Cheats", join(d, "allowCommands")), ("Day time", join(d, "DayTime")), ("Raining", join(d, "raining")), ("Thundering", join(d, "thundering"))];
+            let rows = [(crate::i18n::tx("Cheats"), join(d, "allowCommands")), (crate::i18n::tx("Day time"), join(d, "DayTime")), (crate::i18n::tx("Raining"), join(d, "raining")), (crate::i18n::tx("Thundering"), join(d, "thundering"))];
             let rows: Vec<(&str, &str, f32)> = rows.iter().map(|(l, p)| (*l, p.as_str(), 160.0)).collect();
             cx.value_grid(ui, "mc_world", &rows);
             ui.weak(tr("Day time 0 is sunrise, 6000 noon, 13000 night."));

@@ -12560,7 +12560,7 @@ Steps
 = Adımlar
 
 Vigor
-= Güç
+= Canlılık
 
 Slot 1: party
 = Slot 1: grup
@@ -36487,9 +36487,6 @@ Hatchet
 Onmyo magic
 = Onmyo büyüsü
 
-Proficiency experience
-= Ustalık deneyimi
-
 Samurai
 = Samuray
 
@@ -39195,9 +39192,6 @@ Only the number in each stack can be changed; empty slots stay empty. Most stack
 = Yalnızca her yığındaki sayı değiştirilebilir; boş yuvalar boş kalır. Çoğu yığın 64'e kadar, bazıları (yumurta, kartopu, ender incisi, tabela) 16'ya kadar, aletler ve zırhlar 1 alır. Kaydettiğinizde dünyanın veritabanı .mcworld içinde yeniden yazılır; düzenlenen .mcworld'ü oyuna içe aktarın.
 
 # data/games/nioh-2.toml (items)
-Smithing materials
-= Demircilik malzemeleri
-
 Soul cores
 = Ruh çekirdekleri
 
@@ -40415,3 +40409,44 @@ Move {0}
 Under construction
 = Yapım aşamasında
 
+Level comes from experience ({0} for level 99).
+= Seviye deneyime göre belirlenir (99. seviye için {0}).
+
+Drinking
+= İçki
+
+Reading
+= Okuma
+
+Horsemanship
+= Binicilik
+
+Pickpocketing
+= Yankesicilik
+
+Mace
+= Gürz
+
+Day time
+= Günün saati
+
+Raining
+= Yağmurlu
+
+Thundering
+= Gök gürültülü
+
+{0} by enemies
+= düşmanlardan {0}
+
+{0} by players
+= oyunculardan {0}
+
+Backpack slots
+= Sırt çantası yuvaları
+
+House upgrades
+= Ev yükseltmeleri
+
+Deepest mine level
+= En derin maden katı

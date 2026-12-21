@@ -6919,7 +6919,7 @@ Human players
 = Jugadores humanos
 
 Humanity
-= Humanity
+= Humanidad
 
 Humanity gained
 = Humanity obtenida
@@ -36479,9 +36479,6 @@ Hatchet
 Onmyo magic
 = Magia onmyo
 
-Proficiency experience
-= Experiencia de competencia
-
 Samurai
 = Samurái
 
@@ -39187,9 +39184,6 @@ Only the number in each stack can be changed; empty slots stay empty. Most stack
 = Solo se puede cambiar la cantidad de cada pila; los espacios vacíos siguen vacíos. La mayoría de las pilas llegan a 64, algunas (huevos, bolas de nieve, perlas de ender, carteles) a 16, y las herramientas y armaduras a 1. La base de datos del mundo se vuelve a escribir dentro del . mcworld al guardar; importa el .
 
 # data/games/nioh-2.toml (items)
-Smithing materials
-= Materiales de herrería
-
 Soul cores
 = Núcleos de alma
 
@@ -40407,3 +40401,44 @@ Move {0}
 Under construction
 = En construcción
 
+Level comes from experience ({0} for level 99).
+= El nivel sale de la experiencia ({0} para el nivel 99).
+
+Drinking
+= Bebida
+
+Reading
+= Lectura
+
+Horsemanship
+= Equitación
+
+Pickpocketing
+= Carterismo
+
+Mace
+= Maza
+
+Day time
+= Hora del día
+
+Raining
+= Lloviendo
+
+Thundering
+= Tormenta
+
+{0} by enemies
+= {0} por enemigos
+
+{0} by players
+= {0} por jugadores
+
+Backpack slots
+= Huecos de la mochila
+
+House upgrades
+= Mejoras de la casa
+
+Deepest mine level
+= Nivel más profundo de la mina

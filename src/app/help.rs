@@ -224,6 +224,7 @@ impl App {
         let mut changed = false;
         let mut pick_dir = false;
         let mut open_space = false;
+        let opened = crate::widgets::just_opened(ctx, "preferences");
         egui::Window::new(tr("Preferences"))
             .open(&mut open)
             .collapsible(false)
@@ -243,7 +244,7 @@ impl App {
                         None => auto.to_string(),
                         Some(c) => crate::i18n::LANGS.iter().find(|l| &l.code == c).map_or(c.clone(), |l| l.name.to_string()),
                     };
-                    egui::ComboBox::from_id_salt("language").selected_text(shown).show_named(ui, tr("Language"), |ui| {
+                    let combo = egui::ComboBox::from_id_salt("language").selected_text(shown).show_named(ui, tr("Language"), |ui| {
                         let mut pick: Option<Option<String>> = None;
                         if ui.selectable_label(self.settings.language.is_none(), auto).clicked() {
                             pick = Some(None);
@@ -261,6 +262,9 @@ impl App {
                             changed = true;
                         }
                     });
+                    if opened {
+                        combo.response.request_focus();
+                    }
                 })
                 .response
                 .on_hover_text(tr("Menus, buttons and messages. Game screens and value names stay as the game has them."));
@@ -271,7 +275,8 @@ impl App {
                 ui.horizontal(|ui| {
                     ui.label(tr("Zoom:"));
                     let mut z = ui.ctx().zoom_factor();
-                    if ui.add(egui::Slider::new(&mut z, 0.5..=3.0).step_by(0.05).custom_formatter(|v, _| format!("{:.0}%", v * 100.0))).changed() {
+                    let slider = ui.add(egui::Slider::new(&mut z, 0.5..=3.0).step_by(0.05).custom_formatter(|v, _| format!("{:.0}%", v * 100.0)));
+                    if crate::widgets::named(slider, egui::WidgetType::Slider, tr("Zoom:").trim_end_matches([':', '：'])).changed() {
                         ui.ctx().set_zoom_factor(z);
                     }
                     if crate::widgets::small_button(ui, tr("Reset")).clicked() {
@@ -326,7 +331,8 @@ impl App {
                     ui.horizontal(|ui| {
                         ui.label(tr("Automatic backups to keep per save:"));
                         let mut n = self.settings.backup_keep;
-                        if ui.add(egui::DragValue::new(&mut n).range(crate::backups::KEEP_MIN..=crate::backups::KEEP_MAX)).changed() {
+                        let keep = ui.add(egui::DragValue::new(&mut n).range(crate::backups::KEEP_MIN..=crate::backups::KEEP_MAX));
+                        if crate::widgets::named(keep, egui::WidgetType::DragValue, tr("Automatic backups to keep per save:").trim_end_matches([':', '：'])).changed() {
                             self.settings.backup_keep = n;
                             crate::backups::set_keep(n);
                             changed = true;
