@@ -40766,3 +40766,89 @@ Phone numbers
 
 Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
 = 游戏界面：第1至5章的队伍属性、装备和法术，暗世界道具、关键道具、武器、防具和仓库均按名称显示，另有暗元与光世界。文件的每一行都可以编辑。
+
+# src/game_ui/rpgmaker.rs
+
+(no name)
+= （无名称）
+
+A name left empty is the one in the game's data.
+= 名称留空时使用游戏数据中的名称。
+
+Add someone…
+= 添加成员…
+
+Add…
+= 添加…
+
+Carried items to 99
+= 携带物品设为 99
+
+Changing the level sets the EXP it starts at. HP and MP above the maximum are cut back by the game.
+= 更改等级时会同时设为该等级的起始经验。超过上限的生命和魔力会被游戏削减。
+
+Every ordinary item the party carries is at 99 already.
+= 队伍携带的普通物品都已是 99。
+
+Every skill the character learns on the way up to this level in the normal game.
+= 角色在正常游戏中升到此等级前会学到的所有技能。
+
+Forget this skill
+= 遗忘此技能
+
+Items and equipment
+= 物品与装备
+
+Learn a skill…
+= 学习技能…
+
+Learn the skills of this level
+= 学习此等级的技能
+
+Map events
+= 地图事件
+
+Playthrough
+= 游玩记录
+
+Raises the healing and other ordinary items the party already carries to 99 each. Key items are left alone.
+= 将队伍已携带的恢复类等普通物品提高到各 99 个。关键物品不变。
+
+Select the game's folder
+= 选择游戏文件夹
+
+Shows the first {0} of {1}. Use the filter to find others.
+= 显示 {1} 项中的前 {0} 项。使用筛选查找其他项。
+
+Switches
+= 开关
+
+The game works the level out from EXP the next time EXP is gained, so raise both.
+= 下次获得经验时，游戏会按经验重新计算等级，因此两者都要提高。
+
+The numbers are the pieces' places in the game's database. 0 means nothing is worn.
+= 数字是装备在游戏数据库中的编号。0 表示未装备。
+
+The party
+= 队伍
+
+The story decides who should be there. Someone added or removed at the wrong time can confuse a scene.
+= 队伍里该有谁由剧情决定。在错误的时机添加或移除成员可能会扰乱场景。
+
+What the events on each map remember, such as an opened chest or a talk already had. Turning one off usually lets it happen again.
+= 各地图事件所记住的内容，例如已打开的宝箱或已进行的对话。关闭后通常会再次发生。
+
+What you pick is worn at once. The piece it replaces isn't put back in the bag.
+= 选中的装备会立即穿上。被替换的装备不会放回背包。
+
+map or event
+= 地图或事件
+
+name, number or value
+= 名称、编号或数值
+
+{0} has no RPG Maker data files. Pick the game's own folder.
+= {0} 中没有 RPG Maker 数据文件。请选择游戏自身的文件夹。
+
+{0}, event {1}, switch {2}
+= {0}，事件 {1}，开关 {2}

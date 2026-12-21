@@ -21,6 +21,12 @@ enum Kind {
     Str,
     /// A nil offered as on/off (it can become true or false, or go back to nil).
     NilBool,
+    /// A nil in a list of variables: it can become a whole number, or go back to nil.
+    NilNum,
+    /// A hash of whole numbers (what the party carries), as one value: entries can be added.
+    IntMap,
+    /// A list of whole numbers (skills learned, party members), as one value.
+    IntList,
     /// A symbol. Changing one renumbers the symbol links after it, see `relink`.
     Sym,
 }
@@ -38,6 +44,29 @@ struct P<'a> {
     syms: Vec<String>,
     leaves: Vec<Leaf>,
     editable: HashMap<String, usize>,
+    /// Inside a Game_Variables or Game_Switches object.
+    slots: Slots,
+}
+
+/// Whose `@data` list is being read: an entry the game never wrote is nil there.
+#[derive(Clone, Copy, PartialEq)]
+enum Slots {
+    None,
+    Variables,
+    Switches,
+}
+
+/// Whole numbers the 32-bit Ruby of these games keeps as plain numbers; a bigger one would come
+/// back as something else.
+const FIX_MIN: i128 = -(1 << 30);
+const FIX_MAX: i128 = (1 << 30) - 1;
+
+/// The hashes and lists of whole numbers offered as one value.
+const INT_MAPS: [&str; 3] = ["@items", "@weapons", "@armors"];
+const INT_LISTS: [&str; 2] = ["@skills", "@actors"];
+
+fn last_key(ptr: Option<&str>) -> &str {
+    ptr.and_then(|p| p.rsplit('/').next()).unwrap_or("")
 }
 
 fn w_long(x: i64) -> Vec<u8> {
@@ -162,6 +191,11 @@ impl P<'_> {
         Ok(match self.byte()? {
             b'0' => match ptr {
                 Some(p) if essentials::nil_editable(p) => self.leaf(ptr, start, Kind::NilBool, Value::Null),
+                // Entry 0 is never used.
+                Some(p) if self.slots != Slots::None && !p.ends_with("/0") && p.rsplit('/').nth(1) == Some("@data") => {
+                    let kind = if self.slots == Slots::Variables { Kind::NilNum } else { Kind::NilBool };
+                    self.leaf(ptr, start, kind, Value::Null)
+                }
                 _ => Value::Null,
             },
             b'T' => self.leaf(ptr, start, Kind::Bool, Value::Bool(true)),
@@ -223,16 +257,26 @@ impl P<'_> {
             b'[' => {
                 let n = self.count()?;
                 let mut out = Vec::with_capacity(n.min(4096));
+                let mut whole = INT_LISTS.contains(&last_key(ptr));
                 for i in 0..n {
+                    whole &= self.d.get(self.pos) == Some(&b'i');
                     out.push(self.value(ptr.map(|p| format!("{p}/{i}")).as_deref(), depth + 1)?);
                 }
-                Value::Array(out)
+                let v = Value::Array(out);
+                if whole {
+                    self.leaf(ptr, start, Kind::IntList, v)
+                } else {
+                    v
+                }
             }
             t @ (b'{' | b'}') => {
                 let n = self.count()?;
                 let mut m = Map::new();
+                let mut whole = t == b'{' && INT_MAPS.contains(&last_key(ptr));
                 for _ in 0..n {
+                    whole &= self.d.get(self.pos) == Some(&b'i');
                     let k = Self::key_text(&self.value(None, depth + 1)?);
+                    whole &= self.d.get(self.pos) == Some(&b'i') && !m.contains_key(&k);
                     let key = unique_key(&m, &k);
                     let v = self.value(sub(&key).as_deref(), depth + 1)?;
                     m.insert(key, v);
@@ -240,12 +284,23 @@ impl P<'_> {
                 if t == b'}' {
                     self.value(None, depth + 1)?; // default value
                 }
-                Value::Object(m)
+                let v = Value::Object(m);
+                if whole {
+                    self.leaf(ptr, start, Kind::IntMap, v)
+                } else {
+                    v
+                }
             }
             t @ (b'o' | b'S') => {
                 let class = self.symbol()?;
                 let n = self.count()?;
                 let mut m = Map::new();
+                let outer = self.slots;
+                self.slots = match class.as_str() {
+                    "Game_Variables" => Slots::Variables,
+                    "Game_Switches" => Slots::Switches,
+                    _ => Slots::None,
+                };
                 m.insert("__class__".into(), Value::String(class));
                 for _ in 0..n {
                     let k = self.symbol()?;
@@ -253,6 +308,7 @@ impl P<'_> {
                     let v = self.value(sub(&key).as_deref(), depth + 1)?;
                     m.insert(key, v);
                 }
+                self.slots = outer;
                 Value::Object(m)
             }
             b'u' => {
@@ -303,8 +359,30 @@ fn encode(kind: Kind, v: &Value) -> Result<Vec<u8>, String> {
     Ok(match kind {
         Kind::Bool => vec![if v.as_bool().ok_or("must be on/off")? { b'T' } else { b'F' }],
         Kind::Fixnum => {
-            let n = int_in(v, i32::MIN as i128, i32::MAX as i128, "This number")? as i64;
+            let n = int_in(v, FIX_MIN, FIX_MAX, "This number")? as i64;
             [vec![b'i'], w_long(n)].concat()
+        }
+        Kind::NilNum if v.is_null() => vec![b'0'],
+        Kind::NilNum => return encode(Kind::Fixnum, v),
+        Kind::IntMap => {
+            let m = v.as_object().ok_or("must be a list")?;
+            let mut out = vec![b'{'];
+            out.extend(w_long(m.len() as i64));
+            for (k, n) in m {
+                let k = k.parse::<i64>().map_err(|_| "an id must be a whole number")?;
+                out.extend(encode(Kind::Fixnum, &Value::from(k))?);
+                out.extend(encode(Kind::Fixnum, n)?);
+            }
+            out
+        }
+        Kind::IntList => {
+            let a = v.as_array().ok_or("must be a list")?;
+            let mut out = vec![b'['];
+            out.extend(w_long(a.len() as i64));
+            for n in a {
+                out.extend(encode(Kind::Fixnum, n)?);
+            }
+            out
         }
         Kind::Bignum => {
             let n = int_in(v, i64::MIN as i128, i64::MAX as i128, "This number")? as i64;
@@ -347,8 +425,13 @@ impl Backend for MarshalBackend {
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         let mut scalars = HashMap::new();
         let mut syms = HashMap::new();
+        // A list written as one value already holds what changed inside it.
+        let whole: Vec<(usize, usize)> = changes.iter().map(|(id, _)| &self.leaves[*id]).filter(|l| matches!(l.kind, Kind::IntMap | Kind::IntList)).map(|l| (l.start, l.end)).collect();
         for (id, v) in changes {
             let l = &self.leaves[*id];
+            if whole.iter().any(|&(a, b)| l.start > a && l.end <= b) {
+                continue;
+            }
             match l.kind {
                 Kind::Sym => {
                     let name = v.as_str().and_then(|s| s.strip_prefix(':')).ok_or("must be a :symbol")?;
@@ -383,6 +466,14 @@ impl Backend for MarshalBackend {
 
     fn choices(&self, leaf: usize, _view: &Value) -> Option<Arc<Vec<String>>> {
         self.ess.as_ref()?.choices(leaf)
+    }
+
+    fn reshapes(&self, leaf: usize) -> bool {
+        matches!(self.leaves[leaf].kind, Kind::IntMap | Kind::IntList)
+    }
+
+    fn agrees(&self, view: &Value, changes: &[(usize, Value)], other: &Value) -> Option<bool> {
+        changes.iter().any(|(l, _)| self.reshapes(*l)).then(|| view == other)
     }
 
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -541,7 +632,7 @@ fn relink(d: &[u8], scalars: &HashMap<usize, (usize, Vec<u8>)>, syms: &HashMap<u
             Ok(())
         }
     }
-    let mut w = W { p: P { d, pos: 0, syms: vec![], leaves: vec![], editable: HashMap::new() }, out: Vec::with_capacity(d.len() + 64), scalars, syms, new_syms: HashMap::new() };
+    let mut w = W { p: P { d, pos: 0, syms: vec![], leaves: vec![], editable: HashMap::new(), slots: Slots::None }, out: Vec::with_capacity(d.len() + 64), scalars, syms, new_syms: HashMap::new() };
     while w.p.pos < d.len() {
         if w.p.take(2)? != [4, 8] {
             return Err("not Ruby Marshal 4.8".into());
@@ -555,7 +646,7 @@ fn relink(d: &[u8], scalars: &HashMap<usize, (usize, Vec<u8>)>, syms: &HashMap<u
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let mut p = P { d, pos: 0, syms: vec![], leaves: vec![], editable: HashMap::new() };
+    let mut p = P { d, pos: 0, syms: vec![], leaves: vec![], editable: HashMap::new(), slots: Slots::None };
     let mut parts = Vec::new();
     while p.pos < d.len() {
         if p.take(2)? != [4, 8] {
@@ -626,7 +717,7 @@ pub(crate) mod tests {
     fn long_encoding_round_trips() {
         for x in [0, 1, 122, 123, -1, -123, -124, 255, 256, -256, 65535, -65536, 1 << 20, i32::MAX as i64, i32::MIN as i64] {
             let b = w_long(x);
-            let mut p = P { d: &b, pos: 0, syms: vec![], leaves: vec![], editable: HashMap::new() };
+            let mut p = P { d: &b, pos: 0, syms: vec![], leaves: vec![], editable: HashMap::new(), slots: Slots::None };
             assert_eq!(p.long().unwrap(), x, "value {x}");
             assert_eq!(p.pos, b.len());
         }

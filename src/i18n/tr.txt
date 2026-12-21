@@ -40715,3 +40715,89 @@ Phone numbers
 
 Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
 = Oyun ekranı: 1-5. bölümlerde grup istatistikleri, ekipman ve büyüler, Karanlık Dünya eşyaları, önemli eşyalar, silahlar, zırhlar ve depo adlarıyla, kara dolarlar ve Aydınlık Dünya. Dosyanın her satırı düzenlenebilir.
+
+# src/game_ui/rpgmaker.rs
+
+(no name)
+= (adsız)
+
+A name left empty is the one in the game's data.
+= Boş bırakılan ad, oyun verisindeki addır.
+
+Add someone…
+= Birini ekle…
+
+Add…
+= Ekle…
+
+Carried items to 99
+= Taşınan eşyaları 99 yap
+
+Changing the level sets the EXP it starts at. HP and MP above the maximum are cut back by the game.
+= Seviyeyi değiştirmek, o seviyenin başladığı EXP'yi de ayarlar. Azamiyi aşan HP ve MP'yi oyun düşürür.
+
+Every ordinary item the party carries is at 99 already.
+= Grubun taşıdığı tüm sıradan eşyalar zaten 99.
+
+Every skill the character learns on the way up to this level in the normal game.
+= Karakterin normal oyunda bu seviyeye kadar öğrendiği tüm yetenekler.
+
+Forget this skill
+= Bu yeteneği unut
+
+Items and equipment
+= Eşyalar ve ekipman
+
+Learn a skill…
+= Yetenek öğren…
+
+Learn the skills of this level
+= Bu seviyenin yeteneklerini öğren
+
+Map events
+= Harita olayları
+
+Playthrough
+= Oynanış
+
+Raises the healing and other ordinary items the party already carries to 99 each. Key items are left alone.
+= Grubun zaten taşıdığı iyileştirme ve diğer sıradan eşyaları 99'a çıkarır. Anahtar eşyalara dokunulmaz.
+
+Select the game's folder
+= Oyunun klasörünü seçin
+
+Shows the first {0} of {1}. Use the filter to find others.
+= {1} kayıttan ilk {0} tanesi gösteriliyor. Diğerlerini filtreyle bulun.
+
+Switches
+= Anahtarlar
+
+The game works the level out from EXP the next time EXP is gained, so raise both.
+= Oyun, bir sonraki EXP kazanımında seviyeyi EXP'den hesaplar, bu yüzden ikisini de artırın.
+
+The numbers are the pieces' places in the game's database. 0 means nothing is worn.
+= Sayılar, parçaların oyun veritabanındaki sırasıdır. 0, hiçbir şey giyilmediği anlamına gelir.
+
+The party
+= Grup
+
+The story decides who should be there. Someone added or removed at the wrong time can confuse a scene.
+= Kimin orada olacağına hikâye karar verir. Yanlış zamanda birini eklemek ya da çıkarmak bir sahneyi bozabilir.
+
+What the events on each map remember, such as an opened chest or a talk already had. Turning one off usually lets it happen again.
+= Açılmış bir sandık ya da yapılmış bir konuşma gibi, her haritadaki olayların hatırladıkları. Kapatınca genellikle yeniden gerçekleşir.
+
+What you pick is worn at once. The piece it replaces isn't put back in the bag.
+= Seçtiğiniz parça hemen giyilir. Yerini aldığı parça çantaya geri konmaz.
+
+map or event
+= harita veya olay
+
+name, number or value
+= ad, numara veya değer
+
+{0} has no RPG Maker data files. Pick the game's own folder.
+= {0} klasöründe RPG Maker veri dosyası yok. Oyunun kendi klasörünü seçin.
+
+{0}, event {1}, switch {2}
+= {0}, olay {1}, anahtar {2}

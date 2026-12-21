@@ -121,6 +121,7 @@ pub mod gears_tactics;
 pub mod midnight_suns;
 pub mod splitfiction;
 pub mod es3;
+pub mod lcf;
 pub mod fromsoft;
 pub mod sekiro_inv;
 pub mod er_inv;
@@ -1903,6 +1904,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if ree::looks(d) {
         if let Ok(t) = ree::parse(d) {
+            return Some(t);
+        }
+    }
+    if lcf::looks(d) {
+        if let Ok(t) = lcf::parse(d) {
             return Some(t);
         }
     }

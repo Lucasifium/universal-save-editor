@@ -40719,3 +40719,89 @@ Phone numbers
 
 Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
 = 게임 화면: 챕터 1~5의 파티 능력치, 장비, 주문과 다크 월드의 아이템, 중요한 물건, 무기, 방어구, 창고를 이름으로 보여 주고 다크 달러와 라이트 월드도 편집합니다. 파일의 모든 줄을 편집할 수 있습니다.
+
+# src/game_ui/rpgmaker.rs
+
+(no name)
+= (이름 없음)
+
+A name left empty is the one in the game's data.
+= 비어 있는 이름은 게임 데이터의 이름을 씁니다.
+
+Add someone…
+= 동료 추가…
+
+Add…
+= 추가…
+
+Carried items to 99
+= 소지 아이템을 99로
+
+Changing the level sets the EXP it starts at. HP and MP above the maximum are cut back by the game.
+= 레벨을 바꾸면 그 레벨이 시작되는 EXP도 함께 설정됩니다. 최대치를 넘는 HP와 MP는 게임이 줄입니다.
+
+Every ordinary item the party carries is at 99 already.
+= 파티가 가진 일반 아이템은 모두 이미 99개입니다.
+
+Every skill the character learns on the way up to this level in the normal game.
+= 일반 플레이에서 이 레벨까지 배우는 모든 스킬입니다.
+
+Forget this skill
+= 이 스킬 잊기
+
+Items and equipment
+= 아이템과 장비
+
+Learn a skill…
+= 스킬 배우기…
+
+Learn the skills of this level
+= 이 레벨의 스킬 배우기
+
+Map events
+= 맵 이벤트
+
+Playthrough
+= 플레이 기록
+
+Raises the healing and other ordinary items the party already carries to 99 each. Key items are left alone.
+= 파티가 이미 가진 회복 아이템 등 일반 아이템을 각각 99개로 올립니다. 핵심 아이템은 그대로 둡니다.
+
+Select the game's folder
+= 게임 폴더 선택
+
+Shows the first {0} of {1}. Use the filter to find others.
+= {1}개 중 처음 {0}개를 표시합니다. 나머지는 필터로 찾으세요.
+
+Switches
+= 스위치
+
+The game works the level out from EXP the next time EXP is gained, so raise both.
+= 다음에 EXP를 얻을 때 게임이 EXP로 레벨을 다시 계산하므로 둘 다 올리세요.
+
+The numbers are the pieces' places in the game's database. 0 means nothing is worn.
+= 숫자는 게임 데이터베이스에서의 번호입니다. 0은 아무것도 착용하지 않았다는 뜻입니다.
+
+The party
+= 파티
+
+The story decides who should be there. Someone added or removed at the wrong time can confuse a scene.
+= 누가 있어야 하는지는 이야기가 정합니다. 잘못된 때에 추가하거나 빼면 장면이 꼬일 수 있습니다.
+
+What the events on each map remember, such as an opened chest or a talk already had. Turning one off usually lets it happen again.
+= 열린 상자나 이미 나눈 대화처럼 각 맵의 이벤트가 기억하는 내용입니다. 끄면 보통 다시 일어납니다.
+
+What you pick is worn at once. The piece it replaces isn't put back in the bag.
+= 고른 장비는 바로 착용됩니다. 교체된 장비는 가방으로 돌아가지 않습니다.
+
+map or event
+= 맵 또는 이벤트
+
+name, number or value
+= 이름, 번호 또는 값
+
+{0} has no RPG Maker data files. Pick the game's own folder.
+= {0}에 RPG Maker 데이터 파일이 없습니다. 게임 폴더를 고르세요.
+
+{0}, event {1}, switch {2}
+= {0}, 이벤트 {1}, 스위치 {2}

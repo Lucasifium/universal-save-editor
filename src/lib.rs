@@ -56,6 +56,7 @@ mod progress;
 #[cfg(not(target_arch = "wasm32"))]
 mod playerprefs;
 mod renpy_sign;
+mod rpgmaker;
 mod risks;
 mod cloud;
 mod running;

@@ -40717,3 +40717,89 @@ Phone numbers
 
 Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
 = Ekran gry: statystyki, sprzęt i zaklęcia drużyny, przedmioty Mrocznego Świata, kluczowe przedmioty, broń, pancerze i magazyn według nazw, mroczne dolary i Jasny Świat, w rozdziałach od 1 do 5. Każdą linię pliku można edytować.
+
+# src/game_ui/rpgmaker.rs
+
+(no name)
+= (bez nazwy)
+
+A name left empty is the one in the game's data.
+= Pusta nazwa oznacza tę z danych gry.
+
+Add someone…
+= Dodaj kogoś…
+
+Add…
+= Dodaj…
+
+Carried items to 99
+= Niesione przedmioty do 99
+
+Changing the level sets the EXP it starts at. HP and MP above the maximum are cut back by the game.
+= Zmiana poziomu ustawia też EXP, od którego się zaczyna. Gra obetnie HP i MP powyżej maksimum.
+
+Every ordinary item the party carries is at 99 already.
+= Wszystkie zwykłe przedmioty drużyny są już na 99.
+
+Every skill the character learns on the way up to this level in the normal game.
+= Wszystkie umiejętności, których postać uczy się w zwykłej grze do tego poziomu.
+
+Forget this skill
+= Zapomnij tę umiejętność
+
+Items and equipment
+= Przedmioty i ekwipunek
+
+Learn a skill…
+= Naucz umiejętności…
+
+Learn the skills of this level
+= Naucz umiejętności tego poziomu
+
+Map events
+= Zdarzenia na mapach
+
+Playthrough
+= Rozgrywka
+
+Raises the healing and other ordinary items the party already carries to 99 each. Key items are left alone.
+= Podnosi do 99 leczące i inne zwykłe przedmioty, które drużyna już ma. Przedmioty fabularne pozostają bez zmian.
+
+Select the game's folder
+= Wybierz folder gry
+
+Shows the first {0} of {1}. Use the filter to find others.
+= Pokazuje pierwsze {0} z {1}. Pozostałe znajdziesz filtrem.
+
+Switches
+= Przełączniki
+
+The game works the level out from EXP the next time EXP is gained, so raise both.
+= Gra przelicza poziom z EXP przy następnym zdobyciu EXP, więc podnieś oba.
+
+The numbers are the pieces' places in the game's database. 0 means nothing is worn.
+= Liczby to pozycje przedmiotów w bazie danych gry. 0 oznacza, że nic nie jest założone.
+
+The party
+= Drużyna
+
+The story decides who should be there. Someone added or removed at the wrong time can confuse a scene.
+= O tym, kto powinien być w drużynie, decyduje fabuła. Dodanie lub usunięcie kogoś w złym momencie może zepsuć scenę.
+
+What the events on each map remember, such as an opened chest or a talk already had. Turning one off usually lets it happen again.
+= To, co pamiętają zdarzenia na każdej mapie, np. otwarta skrzynia lub odbyta rozmowa. Po wyłączeniu zwykle dzieje się to ponownie.
+
+What you pick is worn at once. The piece it replaces isn't put back in the bag.
+= Wybrana rzecz jest od razu założona. Zastąpiona nie wraca do torby.
+
+map or event
+= mapa lub zdarzenie
+
+name, number or value
+= nazwa, numer lub wartość
+
+{0} has no RPG Maker data files. Pick the game's own folder.
+= {0} nie zawiera plików danych RPG Makera. Wskaż folder samej gry.
+
+{0}, event {1}, switch {2}
+= {0}, zdarzenie {1}, przełącznik {2}

@@ -40799,3 +40799,89 @@ Phone numbers
 
 Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
 = ゲーム画面：チャプター1〜5のパーティーの能力値・装備・呪文、ダークワールドのアイテム・大事なもの・武器・防具・倉庫を名前で表示し、ダークドルとライトワールドも編集できます。ファイルの全行を編集できます。
+
+# src/game_ui/rpgmaker.rs
+
+(no name)
+= （名前なし）
+
+A name left empty is the one in the game's data.
+= 空欄の名前は、ゲームデータの名前が使われます。
+
+Add someone…
+= メンバーを追加…
+
+Add…
+= 追加…
+
+Carried items to 99
+= 所持アイテムを99に
+
+Changing the level sets the EXP it starts at. HP and MP above the maximum are cut back by the game.
+= レベルを変えると、そのレベルになるEXPも設定されます。最大値を超えたHPとMPはゲームが切り詰めます。
+
+Every ordinary item the party carries is at 99 already.
+= パーティの普通のアイテムはすべて99になっています。
+
+Every skill the character learns on the way up to this level in the normal game.
+= 通常のプレイでこのレベルまでに覚えるスキルすべてです。
+
+Forget this skill
+= このスキルを忘れる
+
+Items and equipment
+= アイテムと装備
+
+Learn a skill…
+= スキルを覚える…
+
+Learn the skills of this level
+= このレベルまでのスキルを覚える
+
+Map events
+= マップイベント
+
+Playthrough
+= プレイ記録
+
+Raises the healing and other ordinary items the party already carries to 99 each. Key items are left alone.
+= パーティがすでに持っている回復などの普通のアイテムを99個にします。大事なものは変えません。
+
+Select the game's folder
+= ゲームのフォルダーを選択
+
+Shows the first {0} of {1}. Use the filter to find others.
+= {1}件中、最初の{0}件を表示しています。ほかはフィルターで探せます。
+
+Switches
+= スイッチ
+
+The game works the level out from EXP the next time EXP is gained, so raise both.
+= 次にEXPを得たとき、ゲームはEXPからレベルを計算し直します。両方を上げてください。
+
+The numbers are the pieces' places in the game's database. 0 means nothing is worn.
+= 数字はゲームのデータベースでの番号です。0は何も装備していないことを示します。
+
+The party
+= パーティ
+
+The story decides who should be there. Someone added or removed at the wrong time can confuse a scene.
+= だれがいるべきかは物語が決めます。時期を誤って追加や削除をすると、場面がおかしくなることがあります。
+
+What the events on each map remember, such as an opened chest or a talk already had. Turning one off usually lets it happen again.
+= 開けた宝箱や済んだ会話など、各マップのイベントが覚えていることです。オフにすると、たいていもう一度起こります。
+
+What you pick is worn at once. The piece it replaces isn't put back in the bag.
+= 選んだものはすぐに装備されます。外した装備は持ち物に戻りません。
+
+map or event
+= マップまたはイベント
+
+name, number or value
+= 名前、番号、値
+
+{0} has no RPG Maker data files. Pick the game's own folder.
+= {0} にRPGツクールのデータファイルがありません。ゲーム本体のフォルダーを選んでください。
+
+{0}, event {1}, switch {2}
+= {0}、イベント{1}、スイッチ{2}
