@@ -747,6 +747,192 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Relancer la recherche sur les lecteurs
 
+# src/game_ui/isaac.rs, src/games.rs
+
+Game screen: Eden tokens, win streaks, deaths and the other counters, every achievement, seen collectible and challenge by name, and each character's completion marks, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again
+= Écran de jeu : jetons Eden, séries de victoires, morts et autres compteurs, tous les succès, objets vus et défis par leur nom, et les marques de complétion de chaque personnage, pour Rebirth, Afterbirth, Afterbirth+ et Repentance. La somme de contrôle est réécrite
+
+# src/game_ui/isaac.rs
+
+Basement
+= Sous-sol
+
+Complete every challenge
+= Terminer tous les défis
+
+Completion marks
+= Marques de complétion
+
+Fills the Collection page of the stats menu.
+= Remplit la page Collection du menu des statistiques.
+
+Get every completion mark
+= Obtenir toutes les marques
+
+Gives every character every mark on hard, and Greedier for Greed mode. What the marks unlock is on the Achievements tab.
+= Donne à chaque personnage toutes les marques en difficile, et Greedier pour le mode Greed. Ce que les marques débloquent est dans l'onglet des succès.
+
+Greedier
+= Greedier
+
+Mark every collectible as seen
+= Marquer tous les objets comme vus
+
+Not done
+= Pas fait
+
+The Binding of Isaac
+= The Binding of Isaac
+
+The Binding of Isaac: Rebirth
+= The Binding of Isaac: Rebirth
+
+Ticks every achievement in the save, so every character, item and floor they unlock is available.
+= Coche tous les succès de la sauvegarde : les personnages, objets et étages qu'ils débloquent sont disponibles.
+
+Ticks every challenge as done.
+= Coche tous les défis comme terminés.
+
+Unlock every achievement
+= Débloquer tous les succès
+
+Mom's Heart kills
+= Mom's Heart vaincu
+
+Pills eaten
+= Pilules avalées
+
+Arcades entered
+= Salles d'arcade visitées
+
+Blood donations
+= Dons de sang
+
+Angel deals taken
+= Pactes avec l'ange acceptés
+
+Devil deals taken
+= Pactes avec le diable acceptés
+
+# src/game_ui/balatro.rs, src/game_ui/spire.rs
+
+Add a card
+= Ajouter une carte
+
+Add a card…
+= Ajouter une carte…
+
+Add a relic
+= Ajouter une relique
+
+Add a relic…
+= Ajouter une relique…
+
+All suits
+= Toutes les couleurs
+
+Card suit
+= Couleur
+
+Cards drawn each turn
+= Cartes piochées par tour
+
+Cards: {0}
+= Cartes : {0}
+
+Choose…
+= Choisir…
+
+Counter
+= Compteur
+
+Discard pile
+= Défausse
+
+Draw pile
+= Pioche
+
+In play
+= En jeu
+
+Edition
+= Édition
+
+Enhancement
+= Amélioration
+
+Seal
+= Sceau
+
+No edition
+= Aucune édition
+
+No seal
+= Aucun sceau
+
+Set all {0} cards shown to
+= Régler les {0} cartes affichées sur
+
+Sells for
+= Prix de vente
+
+Stickers
+= Autocollants
+
+Eternal
+= Éternel
+
+Perishable
+= Périssable
+
+Rental
+= En location
+
+Empty slot
+= Emplacement vide
+
+Energy each turn
+= Énergie par tour
+
+Orb slots
+= Emplacements d'orbe
+
+Relics: {0}
+= Reliques : {0}
+
+Upgrade the whole deck
+= Améliorer tout le deck
+
+Upgrades every card that isn't upgraded yet. Curses and statuses stay as they are.
+= Améliore chaque carte qui ne l'est pas encore. Les malédictions et les statuts ne changent pas.
+
+Every card is already upgraded.
+= Toutes les cartes sont déjà améliorées.
+
+Most cards take one upgrade. Searing Blow can be upgraded any number of times.
+= La plupart des cartes s'améliorent une fois. Searing Blow peut l'être autant de fois que vous voulez.
+
+What a relic gives when you pick it up (max HP, gold, extra energy) isn't added with it. Set those yourself on the other tabs.
+= Ce qu'une relique donne quand on la ramasse (PV max, or, énergie en plus) n'est pas ajouté avec elle. Réglez-le vous-même dans les autres onglets.
+
+The three keys unlock the Heart; Final act lets the run go on to Act 4.
+= Les trois clés ouvrent la voie vers le Cœur ; « Acte final » permet de continuer jusqu'à l'acte 4.
+
+Emerald key
+= Clé d'émeraude
+
+Ruby key
+= Clé de rubis
+
+Sapphire key
+= Clé de saphir
+
+Ascension mode
+= Mode ascension
+
+Final act
+= Acte final
+
 # data/games (2025 and 2026 games)
 
 Game screen: credits, skill points, upgrade components and skills of every character
@@ -4110,9 +4296,6 @@ A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for yo
 A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.
 = Un fichier Slot ou Autosave dans le dossier SaveGames. La ferraille et les pièces d'arme forment le stock commun de l'Arche ; chaque membre de l'escouade a son propre niveau, sa santé et ses points de mutation.
 
-A Switch save from an emulator or a dump (bf3game*.sav). Gold, play time, each character's level and experience, and the cylinder, gem and collectible amounts.
-= Une sauvegarde Switch issue d'un émulateur ou d'un dump (bf3game*.sav). Or, temps de jeu, niveau et expérience de chaque personnage, et quantités de cylindres, gemmes et objets de collection.
-
 A Switch system_data.bin (decrypted). Gold, tickets, hammers, snacks, SP and the spirit board item counts.
 = Un fichier Switch system_data.bin (déchiffré). Or, tickets, marteaux, en-cas, PC et quantités des objets du tableau des esprits.
 
@@ -4950,9 +5133,6 @@ Basement key
 Basement key door open
 = Porte de la cave ouverte
 
-Basements cleared
-= Caves nettoyées
-
 Bash
 = Coup violent
 
@@ -5399,9 +5579,6 @@ Cave
 
 Cavern of the Metal Cap
 = Cavern of the Metal Cap
-
-Caves cleared
-= Grottes nettoyées
 
 Centaurian
 = Centaurian
@@ -6116,9 +6293,6 @@ Demon level
 
 Demon points
 = Points de démon
-
-Depths cleared
-= Profondeurs terminées
 
 Derived values (max hit points, action points, carry weight…) are stored as their own numbers: changing S.P.E.C.I.A.L. doesn't change them.
 = Les valeurs dérivées (points de vie max., points d'action, capacité de charge…) sont enregistrées comme des nombres à part : modifier S.P.E.C.I.A.L. ne les change pas.
@@ -7166,9 +7340,6 @@ Gear is shown with its slot, marks and serial check; its parts need the game's i
 Gearbox damage
 = Dégâts de la boîte de vitesses
 
-Gem crystals
-= Cristaux de gemme
-
 Geralt of Rivia
 = Geralt de Riv
 
@@ -7647,9 +7818,6 @@ How many of each item is in the stack, by the item's tag. The game may cut a sta
 
 How many of each item you own. The shop sells them one at a time; the save itself takes any number.
 = Combien de chaque objet vous possédez. La boutique les vend un par un ; la sauvegarde accepte n'importe quel nombre.
-
-How many times the card was upgraded (0 = not upgraded; most cards take 1)
-= Combien de fois la carte a été améliorée (0 = non améliorée ; la plupart des cartes en acceptent 1)
 
 Hub score
 = Score du hub
@@ -8675,9 +8843,6 @@ Modifier
 
 Mods and DLC
 = Mods et DLC
-
-Mom kills
-= Éliminations de maman
 
 Monarch power
 = Pouvoir du monarque
@@ -11688,9 +11853,6 @@ The save's summary lists no party.
 The size of each bar. Prayer Beads and Gourd Seeds raise them in the game.
 = La taille de chaque barre. Les Perles de prière et les Graines de gourde les augmentent en jeu.
 
-The three keys unlock the Heart; Final act lets the run go on to Act 4. Ids must be the game's own (a wrong one can stop the run loading); removing a relic also drops its counter.
-= Les trois clés déverrouillent le Cœur ; Acte final permet à la partie de continuer vers l'Acte 4. Les ids doivent être ceux du jeu (un id erroné peut empêcher le chargement) ; retirer une relique supprime aussi son compteur.
-
 The tier of each item in your loadout: 0, 1 or 2 for tiers I, II and III. A tier also has to be unlocked (next tab).
 = Le palier de chaque objet de votre équipement : 0, 1 ou 2 pour les paliers I, II et III. Un palier doit aussi être déverrouillé (onglet suivant).
 
@@ -12137,9 +12299,6 @@ Item to add
 
 Up to 999 of each item.
 = Jusqu'à 999 de chaque objet.
-
-Upgrade count
-= Nombre d'améliorations
 
 Ups
 = Ups
@@ -12608,9 +12767,6 @@ drgs.dat. Plain JSON; close the game before editing.
 e.g. Smithing
 = p. ex. Smithing
 
-edition
-= édition
-
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat. La sauvegarde est déchiffrée pour l'édition et rechiffrée à l'enregistrement. Les gils vont jusqu'à 9 999 999 ; les objets et composants jusqu'à 99. Les PV, la force et la magie sont les valeurs propres du personnage, sans armes ni accessoires.
 
@@ -12631,9 +12787,6 @@ max
 
 not met yet
 = pas encore rempli
-
-persistentgamedata1.dat (Rebirth), ab_ / abp_ (Afterbirth, Afterbirth+) or rep_ / rep+ (Repentance), in the Steam remote folder. Counters, achievements, collectibles seen and challenges; each unlock is 0 (locked) or 1 (unlocked), numbered as in the game's own lists. The checksum is written again on save.
-= persistentgamedata1.dat (Rebirth), ab_ / abp_ (Afterbirth, Afterbirth+) ou rep_ / rep+ (Repentance), dans le dossier remote de Steam. Compteurs, succès, objets vus et défis ; chaque déverrouillage vaut 0 (verrouillé) ou 1 (déverrouillé), numéroté comme dans les listes du jeu. La somme de contrôle est réécrite à l'enregistrement.
 
 pg
 = pg
@@ -12668,9 +12821,6 @@ savegameN.sav in the Steam remote folder. Each of the four playable characters k
 savegameN.sav in the Steam remote folder. The save has no checksum; close the game first.
 = savegameN.sav dans le dossier remote de Steam. La sauvegarde n'a pas de somme de contrôle ; fermez d'abord le jeu.
 
-sells for
-= vend pour
-
 sr3save_NN.sr3s_pc. Cash is kept in cents; the save's checksum is rewritten.
 = sr3save_NN.sr3s_pc. L'argent liquide est stocké en centimes ; la somme de contrôle de la sauvegarde est réécrite.
 
@@ -12697,9 +12847,6 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game an
 
 {0} blueprints known
 = {0} plans connus
-
-{0} cards in the deck (edit them in the Tree tab).
-= {0} cartes dans le deck (modifiez-les dans l'onglet Arbre).
 
 {0} codex entries
 = {0} entrées du codex
@@ -16052,9 +16199,6 @@ Close the emulator first. The save is the decrypted system0.dat.
 Close the emulator first. The save is the decrypted system_data.bin.
 = Fermez d'abord l'émulateur. La sauvegarde est le system_data.bin déchiffré.
 
-Close the game first. Item names are not stored in the save, so items show by id; amounts above 99 are not allowed because the game caps stacks there.
-= Fermez d'abord le jeu. Les noms d'objets ne sont pas stockés dans la sauvegarde, ils sont donc affichés par identifiant ; les quantités supérieures à 99 sont refusées car le jeu plafonne les piles à cette valeur.
-
 Close the game or emulator first. Weapons, armour and key items are not edited. Item names show in English.
 = Fermez d'abord le jeu ou l'émulateur. Les armes, armures et objets clés ne sont pas modifiés. Les noms d'objets s'affichent en anglais.
 
@@ -17364,9 +17508,6 @@ Change perk ranks
 Charm {0}
 = Charme {0}
 
-Consumables, key items and cosmetics you carry; 99 at most of each.
-= Consommables, objets clés et cosmétiques que vous portez ; 99 au maximum de chaque.
-
 Cycle {0}  ·  {1} duplicants  ·  Oxygen Not Included
 = Cycle {0}  ·  {1} Duplicants  ·  Oxygen Not Included
 
@@ -17423,9 +17564,6 @@ Upgrade and selling materials; 99 is the most of one the game holds.
 
 Vehicles ({0})
 = Véhicules ({0})
-
-Weapons you own and their level (1–4); upgrading needs no materials once set here.
-= Armes que vous possédez et leur niveau (1–4) ; l'amélioration ne demande plus de matériaux une fois définie ici.
 
 age {0}
 = âge {0}
@@ -27684,9 +27822,6 @@ Game screen: Clams, each friend's level, heart and juice in Headspace and Farawa
 Game screen: DNA fragments, the pilot's records and every perk with its level and lock, from CurrentPlayerSave.sav (the unlocked perks and blueprints stay in the Tree). Checked on a public save
 = Écran de jeu : fragments d'ADN, records du pilote et chaque avantage avec son niveau et son verrou, depuis CurrentPlayerSave.sav (les avantages et plans débloqués restent dans l'Arbre). Vérifié sur une sauvegarde publique
 
-Game screen: Eden tokens, win streaks, deaths and the other counters, and every achievement, seen collectible and challenge as an unlock flag, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again. Checked on public saves of all four versions
-= Écran de jeu : jetons d'Eden, séries de victoires, morts et autres compteurs, ainsi que chaque succès, objet de collection vu et défi sous forme d'indicateur de déblocage, pour Rebirth, Afterbirth, Afterbirth+ et Repentance. La somme de contrôle de la sauvegarde est réécrite. Vérifié sur des sauvegardes publiques des quatre versions
-
 Game screen: Ergo, level, humanity, the six stats, and every item's count. Checked on a public save
 = Écran de jeu : Ergo, niveau, humanité, les six stats et le nombre de chaque objet. Vérifié sur une sauvegarde publique
 
@@ -28128,9 +28263,6 @@ Game screen: gold, level, experience, HP, MP, knife and clock upgrades, the seve
 Game screen: gold, level, experience, the four attributes and the attribute and passive skill points to spend, difficulty and league, from a character file. Checked on a public save
 = Écran de jeu : or, niveau, expérience, les quatre attributs et les points d'attribut et de compétence passive à dépenser, difficulté et ligue, depuis un fichier de personnage. Vérifié sur une sauvegarde publique
 
-Game screen: gold, play time, every character's level, experience and bonus experience, and the amounts of ether cylinders, gem crystals and collectibles (by id, up to the game's stack size). Checked on a public save
-= Écran de jeu : or, temps de jeu, niveau, expérience et expérience bonus de chaque personnage, et quantités de cylindres d'éther, de cristaux de gemme et d'objets de collection (par identifiant, jusqu'à la taille de pile du jeu). Vérifié sur une sauvegarde publique
-
 Game screen: gold, popularity, karma, experience and the whole inventory (ingredients, crafted potions). The .pcsave is decoded to JSON and encoded again on save. Checked on a public save
 = Écran de jeu : or, popularité, karma, expérience et tout l'inventaire (ingrédients, potions fabriquées). Le .pcsave est décodé en JSON et réencodé à l'enregistrement. Vérifié sur une sauvegarde publique
 
@@ -28286,9 +28418,6 @@ Game screen: money, coins, Battle Points, badges and the difficulty; every Poké
 
 Game screen: money, each ranger's level, XP, hit points, attributes, skills by name and unspent points, item quantities, fame and faction reputation; unpacked (LZF) and packed again on save.
 = Écran de jeu : argent, niveau, XP, points de vie, attributs, compétences par nom et points non dépensés de chaque ranger, quantités d'objets, renommée et réputation de faction ; décompressée (LZF) et recompressée à l'enregistrement.
-
-Game screen: money, experience (with the level it gives), item and material counts, weapon levels, and Max crafting materials. Checked on a real save
-= Écran de jeu : argent, expérience (avec le niveau qu'elle donne), nombre d'objets et de matériaux, niveaux d'armes, et Matériaux d'artisanat au maximum. Vérifié sur une vraie sauvegarde
 
 Game screen: money, experience and skill orbs for each of the five playable characters. The save has no checksum. Checked on a public save
 = Écran de jeu : argent, expérience et orbes de compétence de chacun des cinq personnages jouables. La sauvegarde n'a pas de somme de contrôle. Vérifié sur une sauvegarde publique
@@ -29772,9 +29901,6 @@ Close the game first (and turn off Steam cloud saves).
 
 Close the game first.
 = Fermez d'abord le jeu.
-
-Close the game first. Achievements, items seen and challenges are 0 (locked) or 1 (unlocked), numbered as in the game's own lists; the checksum is written again on save.
-= Fermez d'abord le jeu. Les succès, objets vus et défis valent 0 (verrouillé) ou 1 (débloqué), numérotés comme dans les listes du jeu ; la somme de contrôle est réécrite à l'enregistrement.
 
 Close the game first. Cash is in cents (500000 is $5,000). The level is stored counting from 0, so 49 is the top level. Changing the level alone doesn't change the respect the game thinks you have earned, so set total respect with it. The save's checksum is rewritten.
 = Fermez d'abord le jeu. L'argent est en cents (500000 font 5 000 $). Le niveau est stocké en comptant depuis 0, donc 49 est le niveau maximal. Changer seul le niveau ne change pas le respect que le jeu croit gagné, donc réglez aussi le respect total. La somme de contrôle de la sauvegarde est réécrite.
@@ -39936,6 +40062,78 @@ Magic and abilities
 Learn all magic
 = Apprendre toute la magie
 
+Learn all abilities
+= Apprendre toutes les capacités
+
+Close the game first. Weapons, gear and abilities added here still have to be equipped in the game's menu.
+= Fermez d'abord le jeu. Les armes, l'équipement et les capacités ajoutés ici restent à équiper dans le menu du jeu.
+
+Game screen: gold, Nopon Coins, ether cylinders, every character's level and experience, class ranks and unlocks, gem levels, collectibles and accessories by name, and Max crafting materials (99 each)
+= Écran du jeu : or, pièces nopon, cylindres d'éther, niveau et expérience de chaque personnage, rangs et déblocage des classes, niveaux des gemmes, objets à collecter et accessoires par nom, et matériaux de fabrication au maximum (99 chacun)
+
+Game screen: money, experience (with the level it gives), every item and material by name, weapons and their levels, plug-in chips, and Max crafting materials
+= Écran du jeu : argent, expérience (avec le niveau qu'elle donne), tous les objets et matériaux par nom, armes et leurs niveaux, puces de programme et matériaux de fabrication au maximum
+
+Class ranks
+= Rangs de classe
+
+Nopon Coins (Silver)
+= Pièces nopon (argent)
+
+Nopon Coins (Gold)
+= Pièces nopon (or)
+
+A Switch save from an emulator or a dump (bf3game*.sav).
+= Une sauvegarde Switch d'un émulateur ou d'une copie (bf3game*.sav).
+
+Sets everything gem recipes use to 99, the most the game holds. Quest items are left alone.
+= Met à 99, le maximum du jeu, tout ce qu'utilisent les recettes de gemmes. Les objets de quête ne changent pas.
+
+Set a class at 0 to 1 to unlock it. Ranks stop at 10 until the class is ascended in the game, then at 20. Classes nobody has yet come with their hero.
+= Passez une classe de 0 à 1 pour la débloquer. Le rang s'arrête à 10 tant que la classe n'a pas été élevée en jeu, puis à 20. Les classes que personne n'a encore viennent avec leur héros.
+
+Set A
+= Ensemble A
+
+Set B
+= Ensemble B
+
+Set C
+= Ensemble C
+
+Set a weapon you don't have to 1 to get it. The highest level is 4. Weapons the story hands out are listed once you have them.
+= Mettez à 1 une arme que vous n'avez pas pour l'obtenir. Le niveau maximal est 4. Les armes données par l'histoire apparaissent une fois que vous les avez.
+
+Recovery items and boosts go from 0 to 99. Key items and cosmetics show once you have them.
+= Les objets de soin et de renfort vont de 0 à 99. Les objets clés et cosmétiques apparaissent une fois que vous les avez.
+
+Lowest storage cost for all chips
+= Coût de stockage minimal pour toutes les puces
+
+Gives every chip the smallest storage cost its level can have, so more of them fit.
+= Donne à chaque puce le plus petit coût possible à son niveau, pour en installer davantage.
+
+{0} of {1} chips
+= {0} puces sur {1}
+
+Add a chip
+= Ajouter une puce
+
+Chip
+= Puce
+
+Storage cost
+= Coût de stockage
+
+Installed in
+= Installée dans
+
+Plug-in chips
+= Puces de programme
+
+Levels go from 0 to 8. An installed chip can only grow into room the set already uses, so take it out in the game first.
+= Les niveaux vont de 0 à 8. Une puce installée ne peut grandir que dans la place déjà utilisée par l'ensemble, retirez-la donc d'abord en jeu.
+
 Action
 = Action
 
@@ -40482,9 +40680,6 @@ Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ 
 
 Game screen: gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and the count of each usable item, food and synthesis material by name. Checked on public saves
 = Écran du jeu : gald (aussi dans la liste des sauvegardes), niveau, expérience, PV, PT et statistiques de base des neuf personnages, et la quantité de chaque objet utilisable, aliment et matériau de synthèse par nom. Vérifié sur des sauvegardes publiques
-
-Munny, level and experience, each character's HP, MP and boosts, synthesis materials, the items already in the inventory and the consumables (which can be added). Munny earned is moved with munny so the two totals still agree.
-= Munnies, niveau et expérience, PV, PM et bonus de chaque personnage, matériaux de synthèse, les objets déjà dans l'inventaire et les consommables (qui peuvent être ajoutés). Les munnies gagnés suivent les munnies pour que les deux totaux restent cohérents.
 
 TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and how many of each usable item, food and synthesis material the party carries (0 to 99; an item set from 0 is added). Without the Grade Shop's Max 99 Items bonus the game holds only 15 of a usable item or food.
 = TLSaveData0_NN dans le dossier remote de Steam. Gald (aussi dans la liste des sauvegardes), niveau, expérience, PV, PT et statistiques de base des neuf personnages, et combien de chaque objet utilisable, aliment et matériau de synthèse le groupe porte (0 à 99 ; un objet réglé depuis 0 est ajouté). Sans le bonus « 99 objets max » de la boutique de Grade, le jeu ne garde que 15 exemplaires d'un objet utilisable ou d'un aliment.

@@ -24,6 +24,9 @@
 - Torment: Tides of Numenera: new screen for shins, XP, health and stat pools of the whole party, and supplies.
 - Vampyr: new screen for shillings, XP, health, blood, ammunition, serums and crafting materials.
 - Might and Magic VII: new screen for gold, food, classes, attributes, resistances, skills and spells.
+- NieR:Automata: add any recovery item, material or weapon, and add plug-in chips or change their level and storage cost.
+- Xenoblade Chronicles 3: items and characters show by name. Add collectibles and accessories, set Nopon Coins, gem levels and class ranks, and unlock classes for the whole party.
+- Kingdom Hearts III: add Keyblades, staves, shields, armor, accessories and cooking ingredients, teach Sora abilities, and change the difficulty.
 - Persona 5 Royal: add Personas to Joker's empty slots and register any Persona in the compendium. Skill, weapon, gun and accessory names now match the game.
 - Persona 4 Golden: edit the party's levels, stats and skills, Social Link ranks and the compendium, and add new Personas. Setting a level sets its experience too.
 - Persona 3 Reload: edit items, difficulty, Personas and their skills, party stats and the compendium. Episode Aigis saves open too. Ken and Koromaru are no longer swapped.
@@ -48,6 +51,9 @@
 - Slime Rancher: pick items by name, set the refinery's counts, and bring plort prices back to full.
 - Nioh 2: change the level, familiarity and effect values of weapons, armour, soul cores and accessories.
 - S.T.A.L.K.E.R.: set how many medkits, food, grenades and ammo boxes you carry, and repair weapons and suits.
+- Balatro: change the rank, suit, enhancement, edition and seal of any card in your deck, and the edition of your jokers. Runs played with Steamodded and big-number mods open too.
+- Slay the Spire: pick cards, relics and potions by name, upgrade the whole deck at once, and set energy, cards drawn and orb slots.
+- The Binding of Isaac: Rebirth: achievements, collectibles and challenges are listed by name, and completion marks can be set for each character. Several counters were showing the wrong number, and the first Rebirth's saves did not open. Both are fixed.
 - Salt and Sanctuary: change your creed, and your standing and devotion with each one.
 - Skyrim: raise the perks of all 18 skill trees, without perk points.
 - XCOM 2: move a soldier's weapon or armour to another tier.

@@ -166,49 +166,6 @@ pub(super) const CLICKER_HEROES: Spec = Spec {
     ],
 };
 
-// ------------------------------------------------------------------ The Binding of Isaac: Rebirth
-pub(super) const ISAAC: Spec = Spec {
-    name: "The Binding of Isaac: Rebirth",
-    tab: "Basement",
-    accent: (200, 60, 60),
-    kind: Some(crate::fmt::isaac::KIND),
-    markers: &["/Counters/Eden tokens", "/Counters/Deaths"],
-    subtitle: "persistentgamedata1.dat (Rebirth), ab_ / abp_ (Afterbirth, Afterbirth+) or rep_ / rep+ (Repentance), in the Steam remote folder. Counters, achievements, collectibles seen and challenges; each unlock is 0 (locked) or 1 (unlocked), numbered as in the game's own lists. The checksum is written again on save.",
-    tiles: &[("Eden tokens", "/Counters/Eden tokens"), ("Deaths", "/Counters/Deaths"), ("Win streak", "/Counters/Win streak")],
-    sections: &[
-        Section {
-            title: "Counters",
-            rows: &[
-                ("Mom kills", "/Counters/Mom kills"),
-                ("Rocks broken", "/Counters/Rocks broken"),
-                ("Tinted rocks broken", "/Counters/Tinted rocks broken"),
-                ("Poop destroyed", "/Counters/Poop destroyed"),
-                ("Deaths", "/Counters/Deaths"),
-                ("Shopkeepers destroyed", "/Counters/Shopkeepers destroyed"),
-                ("Shell game plays", "/Counters/Shell game plays"),
-                ("Slots destroyed", "/Counters/Slots destroyed"),
-                ("Coins in the donation machine", "/Counters/Coins in the donation machine"),
-                ("Eden tokens", "/Counters/Eden tokens"),
-                ("Win streak", "/Counters/Win streak"),
-                ("Best win streak", "/Counters/Best win streak"),
-                ("Loss streak", "/Counters/Loss streak"),
-                ("Coins in the greed donation machine", "/Counters/Coins in the greed donation machine"),
-                ("Caves cleared", "/Counters/Caves cleared"),
-                ("Basements cleared", "/Counters/Basements cleared"),
-                ("Depths cleared", "/Counters/Depths cleared"),
-            ],
-        },
-    ],
-    lists: &[
-        List { title: "Achievements", path: "/Achievements", shape: Shape::Map, names: &[], max: None },
-    
-        List { title: "Collectibles seen", path: "/Items seen", shape: Shape::Map, names: &[], max: None },
-    
-        List { title: "Challenges", path: "/Challenges", shape: Shape::Map, names: &[], max: None },
-    ],
-    tables: &[],
-};
-
 // ------------------------------------------------------------------ Risk of Rain 2
 pub(super) const ROR2: Spec = Spec {
     name: "Risk of Rain 2",
