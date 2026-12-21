@@ -747,6 +747,19 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# src/fmt/bethesda.rs, src/game_ui/dashboards.rs
+
+Gold, skills and the number of each carried item can be changed.
+= 골드, 기술, 지닌 각 아이템의 수를 바꿀 수 있습니다.
+
+Skills can be changed. Items and gold can't be read in this save.
+= 기술을 바꿀 수 있습니다. 이 세이브에서는 아이템과 골드를 읽을 수 없습니다.
+
+Gold and the number of each carried item can be changed. Skills can't be changed here.
+= 골드와 소지한 각 아이템의 개수를 변경할 수 있습니다. 스킬은 여기서 변경할 수 없습니다.
+
+A perk can be raised to its top rank. This uses no perk points, and ranks can't be taken away. Skill and perk requirements aren't checked. Vampire Lord and werewolf perks aren't listed.
+= 퍽은 최고 랭크까지 올릴 수 있습니다. 퍽 포인트를 쓰지 않으며 랭크를 내릴 수는 없습니다. 기술과 선행 퍽 조건은 확인하지 않습니다. 흡혈귀 군주와 늑대인간 퍽은 표시되지 않습니다.
 Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
 = 돈, 소셜 스탯, 협력자 랭크, 아이템, 조커의 페르소나와 페르소나 전서, 그리고 괴도단 각자의 레벨, 능력치, 스킬.
 
@@ -38693,9 +38706,6 @@ Arrows and bolts
 Potions and food
 = 물약과 음식
 
-Gold and the number of each carried item can be changed. Skills and perks can't be changed here.
-= 골드와 소지한 각 아이템의 개수를 변경할 수 있습니다. 스킬과 특전은 여기서 변경할 수 없습니다.
-
 How many of each item the character carries. Items without a name (weapons, armour, books, items from mods) are shown by the game's item number. Quest items are shown but can't be changed.
 = 캐릭터가 소지한 각 아이템의 개수입니다. 이름이 없는 아이템(무기, 방어구, 책, 모드 아이템)은 게임의 아이템 번호로 표시됩니다. 퀘스트 아이템은 표시되지만 변경할 수 없습니다.
 
@@ -39071,7 +39081,7 @@ Bobbleheads
 = 버블헤드
 
 The rank of each base-game perk; for a magazine, the issues read. A perk of the S.P.E.C.I.A.L. chart can be raised to its top rank (it uses no perk points, and ranks can't be taken away), and so can the issues read of a magazine whose issues all raise one perk. Level and S.P.E.C.I.A.L. requirements aren't checked. Perks from add-ons aren't listed.
-= 본편 퍽의 랭크입니다. 잡지는 읽은 호수입니다. S.P.E.C.I.A.L. 차트의 퍽은 최고 랭크까지 올릴 수 있으며(퍽 포인트를 쓰지 않고, 랭크를 내릴 수는 없음), 모든 호가 같은 퍽을 올리는 잡지의 읽은 호수도 마찬가지입니다. 레벨과 S.P.E.C.I.A.L. 애드온 퍽은 표시되지 않습니다.
+= 본편 퍽의 랭크입니다. 잡지는 읽은 호수입니다. S.P.E.C.I.A.L. 차트의 퍽은 최고 랭크까지 올릴 수 있으며(퍽 포인트를 쓰지 않고, 랭크를 내릴 수는 없음), 모든 호가 같은 퍽을 올리는 잡지의 읽은 호수도 마찬가지입니다. 레벨과 S.P.E.C.I.A.L. 조건은 확인하지 않습니다. 애드온 퍽은 표시되지 않습니다.
 
 Base-game items the character doesn't carry. Set a count and save; the items join the inventory.
 = 캐릭터가 갖고 있지 않은 본편 아이템입니다. 개수를 정하고 저장하면 인벤토리에 들어갑니다.
@@ -39084,12 +39094,6 @@ Enchanting
 
 Each skill's level, 15 to 100. The Skill Increases statistic moves with it; the character's level and perk points don't change.
 = 각 기술의 레벨(15~100)입니다. 통계 "Skill Increases"도 함께 바뀝니다. 캐릭터 레벨과 퍽 포인트는 바뀌지 않습니다.
-
-Gold, skills and the number of each carried item can be changed. Perks can't be changed here.
-= 골드, 기술, 지닌 각 아이템의 수를 바꿀 수 있습니다. 퍽은 여기서 바꿀 수 없습니다.
-
-Skills can be changed. Items, gold and perks can't be read in this save.
-= 기술을 바꿀 수 있습니다. 이 세이브에서는 아이템, 골드, 퍽을 읽을 수 없습니다.
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves
 = 게임 화면: 길, 스토리 진행도와 트리플 트라이어드 전적, 파티의 경험치·HP·능력치 보너스, 보유한 모든 마법, 가디언 포스, 가방, 트리플 트라이어드 카드(2000년 PC 버전의 저장 파일 포함). 저장 파일은 압축을 풀었다가 다시 압축하며 CRC도 다시 기록됩니다. 공개 저장 파일로 확인했습니다

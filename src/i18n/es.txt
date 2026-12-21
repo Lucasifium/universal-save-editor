@@ -747,6 +747,19 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Buscar de nuevo en las unidades
 
+# src/fmt/bethesda.rs, src/game_ui/dashboards.rs
+
+Gold, skills and the number of each carried item can be changed.
+= Se pueden cambiar el oro, las habilidades y la cantidad de cada objeto que se lleva.
+
+Skills can be changed. Items and gold can't be read in this save.
+= Se pueden cambiar las habilidades. Los objetos y el oro no se pueden leer en esta partida.
+
+Gold and the number of each carried item can be changed. Skills can't be changed here.
+= Se pueden cambiar el oro y la cantidad de cada objeto que lleva el personaje. Las habilidades no se pueden cambiar aquí.
+
+A perk can be raised to its top rank. This uses no perk points, and ranks can't be taken away. Skill and perk requirements aren't checked. Vampire Lord and werewolf perks aren't listed.
+= Una ventaja se puede subir hasta su rango máximo. No gasta puntos de ventaja y los rangos no se pueden quitar. No se comprueban los requisitos de habilidad ni de otras ventajas. Las ventajas de señor vampiro y de hombre lobo no aparecen.
 Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
 = Dinero, atributos sociales, rangos de confidentes, objetos, las Personas de Joker y el compendio, y el nivel, las estadísticas y las habilidades de cada Phantom Thief.
 
@@ -38691,9 +38704,6 @@ Arrows and bolts
 Potions and food
 = Pociones y comida
 
-Gold and the number of each carried item can be changed. Skills and perks can't be changed here.
-= Se pueden cambiar el oro y la cantidad de cada objeto que lleva el personaje. Las habilidades y las ventajas no se pueden cambiar aquí.
-
 How many of each item the character carries. Items without a name (weapons, armour, books, items from mods) are shown by the game's item number. Quest items are shown but can't be changed.
 = Cuántas unidades de cada objeto lleva el personaje. Los objetos sin nombre (armas, armaduras, libros, objetos de mods) se muestran con el número de objeto del juego. Los objetos de misión se muestran, pero no se pueden cambiar.
 
@@ -39082,12 +39092,6 @@ Enchanting
 
 Each skill's level, 15 to 100. The Skill Increases statistic moves with it; the character's level and perk points don't change.
 = El nivel de cada habilidad, de 15 a 100. La estadística «Skill Increases» cambia con él; el nivel del personaje y sus puntos de ventaja no cambian.
-
-Gold, skills and the number of each carried item can be changed. Perks can't be changed here.
-= Se pueden cambiar el oro, las habilidades y la cantidad de cada objeto que se lleva. Las ventajas no se pueden cambiar aquí.
-
-Skills can be changed. Items, gold and perks can't be read in this save.
-= Se pueden cambiar las habilidades. Los objetos, el oro y las ventajas no se pueden leer en esta partida.
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves
 = Pantalla de juego: guiles, progreso de la historia y registro de Triple Triad, experiencia, PS y bonos de estadísticas del grupo, toda la magia almacenada, las Guardian Forces, la bolsa y las cartas de Triple Triad (también partidas de la versión de PC del 2000). La partida se desempaqueta y se vuelve a empaquetar, y su CRC se escribe de nuevo. Probado con partidas públicas
