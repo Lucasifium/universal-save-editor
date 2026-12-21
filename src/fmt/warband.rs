@@ -359,6 +359,8 @@ enum Field {
     Float { at: usize, max: f64 },
     /// A 4-bit skill: byte offset, upper half?
     Nibble { at: usize, high: bool },
+    /// The skill that decides how many inventory slots the player can use.
+    Bag { at: usize, high: bool },
     /// A party stack's troop count (`at`), and where its upgradeable count is kept.
     Troops { at: usize, upgradeable: Option<usize> },
     /// A party stack's wounded count; `at` is the stack's troop count, the wounded follow it.
@@ -456,7 +458,7 @@ impl WbBackend {
                     return Err(format!("this value must be between 0 and {max}"));
                 }
             }
-            Field::Nibble { .. } => {
+            Field::Nibble { .. } | Field::Bag { .. } => {
                 int_in(v, 0, 10, "a skill")?;
             }
             Field::Troops { .. } => {
@@ -497,7 +499,7 @@ impl Backend for WbBackend {
                 }
                 Field::Int { at, .. } => p.add(at, at + 4, (int_in(v, 0, u32::MAX.into(), "this value")? as u32).to_le_bytes().to_vec()),
                 Field::Float { at, .. } => p.add(at, at + 4, (v.as_f64().unwrap_or(0.0) as f32).to_le_bytes().to_vec()),
-                Field::Nibble { at, high } => {
+                Field::Nibble { at, high } | Field::Bag { at, high } => {
                     let n = int_in(v, 0, 10, "a skill")? as u8;
                     let b = nibbles.entry(at).or_insert(self.raw[at]);
                     *b = if high { (*b & 0x0f) | (n << 4) } else { (*b & 0xf0) | n };
@@ -543,9 +545,13 @@ impl Backend for WbBackend {
     }
 
     /// Item counts move items between slots: the free-slot count changes, and an item set to 0
-    /// leaves the list.
+    /// leaves the list. Inventory Management changes the free-slot count too.
     fn reshapes(&self, leaf: usize) -> bool {
-        matches!(self.fields.get(leaf), Some(Field::Items { .. }))
+        matches!(self.fields.get(leaf), Some(Field::Items { .. } | Field::Bag { .. }))
+    }
+
+    fn offers(&self, leaf: usize) -> bool {
+        matches!(self.fields.get(leaf), Some(Field::Bag { .. }))
     }
 
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -621,7 +627,8 @@ impl Builder<'_> {
             let high = slot % 2 == 1;
             let b = d[at];
             skills.insert(s.into(), json!(if high { b >> 4 } else { b & 0x0f }));
-            self.add(format!("{base}/Skills/{s}"), Field::Nibble { at, high });
+            // Inventory Management
+            self.add(format!("{base}/Skills/{s}"), if slot == 12 { Field::Bag { at, high } } else { Field::Nibble { at, high } });
         }
         o.insert("Skills".into(), Value::Object(skills));
         Value::Object(o)
@@ -821,6 +828,23 @@ pub(crate) mod tests {
         }
         w.z(42 * 4).i(2).slots(0).slots(0).z(32);
         w.0
+    }
+
+    #[test]
+    fn a_changed_inventory_skill_reads_back() {
+        let raw = sample();
+        for n in [0, 10] {
+            let mut doc = parse(&raw).unwrap();
+            doc.set("/Player/Skills/Inventory Management", json!(n)).unwrap();
+            let back = parse(&doc.to_bytes().unwrap()).unwrap();
+            assert_eq!(back.view.pointer("/Player/Skills/Inventory Management"), Some(&json!(n)));
+            let tree = |t: TreeDoc| crate::formats::Content::Tree(Box::new(t));
+            let mut other = back.clone();
+            assert!(crate::formats::verified(&tree(back), &tree(doc.clone())), "{n}");
+            // Another skill that differs in the file read back is still noticed.
+            other.set("/Player/Skills/Trade", json!(9)).unwrap();
+            assert!(!crate::formats::verified(&tree(other), &tree(doc)), "{n}");
+        }
     }
 
     #[test]

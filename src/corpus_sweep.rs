@@ -514,6 +514,9 @@ fn field_checks(baseline: Option<&[u8]>, d: &Decoded, opts: &Options, p: &str, i
                     cx.add("EDGE VALUE ACCEPTED, BUT THE SAVED FILE NO LONGER OPENS AS THIS SAVE", format!("set {p} = {}: the file reads back as {}", short(&stored), describe(&again.layers, &again.content)));
                 } else if back.is_none() && matches!(&stored, Value::Number(n) if n.as_f64() == Some(0.0)) {
                     // A count of 0 takes the entry off the list it was shown in.
+                    if !verified(&again.content, &c) {
+                        cx.add("EDGE VALUE: the app would refuse to write the file", format!("set {p} = 0: the entry is gone and other data reads back differently"));
+                    }
                 } else if back.is_none_or(|b| !same_value(b, &stored)) {
                     cx.add("EDGE VALUE READS BACK DIFFERENTLY", format!("set {p} = {}, read back {}", short(&stored), back.map_or("nothing".into(), short)));
                 } else if !verified(&again.content, &c) {

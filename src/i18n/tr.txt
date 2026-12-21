@@ -747,6 +747,477 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# src/formats.rs
+
+Civilization VII save: unpacked for you and packed again on save. Each civilization's gold and influence are on the game screen; any other number can be found with Value search.
+= Civilization VII kaydı: sizin için açılır ve kaydederken yeniden paketlenir. Her uygarlığın altını ve nüfuzu oyun ekranındadır; diğer sayılar değer aramasıyla bulunabilir.
+
+# src/games.rs
+
+Game screen: every civilization's gold and influence, with its leader, who plays it, the turn, age, speed and map size. The packed game data is packed again on save
+= Oyun ekranı: her uygarlığın altını ve nüfuzu, lideri, kimin oynadığı, tur, çağ, hız ve harita boyutu. Paketlenmiş oyun verisi kaydederken yeniden paketlenir
+
+# src/fmt/civ5.rs
+
+Last turn
+= Son tur
+
+Era
+= Çağ
+
+Single player
+= Tek oyunculu
+
+Multiplayer
+= Çok oyunculu
+
+Hotseat
+= Aynı bilgisayarda sırayla
+
+Domination
+= Hakimiyet
+
+Cultural
+= Kültürel
+
+Victory conditions
+= Zafer koşulları
+
+Game options
+= Oyun seçenekleri
+
+Quick combat
+= Hızlı savaş
+
+Quick movement
+= Hızlı hareket
+
+No barbarians
+= Barbar yok
+
+Raging barbarians
+= Öfkeli barbarlar
+
+No ancient ruins
+= Antik harabe yok
+
+No city razing
+= Şehir yıkma yok
+
+One-city challenge
+= Tek şehir mücadelesi
+
+Allow policy saving
+= Politika biriktirmeye izin ver
+
+Allow promotion saving
+= Terfi biriktirmeye izin ver
+
+Complete kills
+= Tam imha
+
+Always war
+= Her zaman savaş
+
+Always peace
+= Her zaman barış
+
+No changing war or peace
+= Savaş ve barış değişmez
+
+New random seed
+= Yeni rastgele tohum
+
+Random personalities
+= Rastgele kişilikler
+
+No science
+= Bilim yok
+
+No policies
+= Politika yok
+
+No happiness
+= Mutluluk yok
+
+No religion
+= Din yok
+
+No espionage
+= Casusluk yok
+
+No World Congress
+= Dünya Kongresi yok
+
+Simultaneous turns
+= Eşzamanlı turlar
+
+Dynamic turns
+= Dinamik turlar
+
+Pitboss server
+= Pitboss sunucusu
+
+No start bias
+= Başlangıç tercihi yok
+
+Turn timer
+= Tur zamanlayıcısı
+
+No tutorial
+= Eğitim yok
+
+Culture overview hidden
+= Kültür özeti gizli
+
+Lock mods
+= Modları kilitle
+
+Gold shows from the fourth turn on, for games where every civilization's treasury can be told apart.
+= Altın, her uygarlığın hazinesinin ayırt edilebildiği oyunlarda dördüncü turdan itibaren görünür.
+
+The game ends on its last turn only while the time victory is on. A last turn of 0 means there is no limit.
+= Oyun, yalnızca süre zaferi açıkken son turda biter. Son turun 0 olması sınır olmadığı anlamına gelir.
+
+What already happened in the game stays when an option changes.
+= Bir seçenek değiştiğinde oyunda daha önce olanlar aynı kalır.
+
+Game screen: every civilization's gold, the last turn, the victory conditions and the game options (barbarians, city razing, policy saving and the rest). The packed game data is packed again on save
+= Oyun ekranı: her uygarlığın altını, son tur, zafer koşulları ve oyun seçenekleri (barbarlar, şehir yıkma, politika biriktirme ve diğerleri). Sıkıştırılmış oyun verisi kaydederken yeniden sıkıştırılır
+
+Game screen: your ruler's gold, prestige, piety, influence, renown, skills, health, stress, dread and lifestyle experience. Personality, education and inherited traits can be swapped or removed by name, for you, your spouses and your children. Ironman saves can be edited and stay ironman
+= Oyun ekranı: hükümdarının altını, prestiji, dindarlığı, nüfuzu, ünü, yetenekleri, sağlığı, stresi, korkusu ve yaşam tarzı deneyimi. Kişilik, eğitim ve kalıtsal özellikler sen, eşlerin ve çocukların için adıyla değiştirilebilir veya kaldırılabilir. Ironman kayıtları düzenlenebilir ve Ironman kalır
+
+Game screen: the treasury, investment pool, infamy and the progress of each technology. Ironman saves can be edited and stay ironman. Fields outside this screen show as numbers
+= Oyun ekranı: hazine, yatırım havuzu, kötü ün ve her teknolojinin ilerlemesi. Ironman kayıtları düzenlenebilir ve Ironman kalır. Bu ekranın dışındaki alanlar numara olarak görünür
+
+Game screen: gold, manpower, political influence, stability and the country's other values, technology levels, and the ruler's attributes. Ironman saves can be edited and stay ironman
+= Oyun ekranı: altın, insan gücü, siyasi nüfuz, istikrar ve ülkenin diğer değerleri, teknoloji seviyeleri ve hükümdarın nitelikleri. Ironman kayıtları düzenlenebilir ve Ironman kalır
+
+Game screen: gold, manpower, stability, prestige, estate satisfaction, societal values, and the abilities of your ruler, heir and consort. Ironman saves can be edited and stay ironman. Debug-mode text saves open too
+= Oyun ekranı: altın, insan gücü, istikrar, prestij, zümre memnuniyeti, toplumsal değerler ve hükümdarının, varisinin ve eşinin yetenekleri. Ironman kayıtları düzenlenebilir ve Ironman kalır. Debug modundaki metin kayıtları da açılır
+
+# src/game_ui/screens2.rs
+
+Civilization VII
+= Civilization VII
+
+AI
+= YZ
+
+Gold and influence are whole numbers up to 8,000,000. Civilizations you haven't met yet are listed too.
+= Altın ve nüfuz 8.000.000'a kadar tam sayıdır. Henüz karşılaşmadığınız uygarlıklar da listelenir.
+
+Calm every country
+= Tüm ülkeleri sakinleştir
+
+0 is calm. A country that has left the council shows −1 and stays out.
+= 0 sakin demektir. Konseyden ayrılan ülke −1 gösterir ve geri dönmez.
+
+Avatar Project
+= Avatar Projesi
+
+Fortress
+= Kale
+
+Facility: {0}
+= Tesis: {0}
+
+The progress bar is the sum of these. Set them to 0 to push the project back.
+= İlerleme çubuğu bunların toplamıdır. Projeyi geriletmek için 0 yapın.
+
+# src/game_ui/paradox.rs
+
+Abilities run from 0 to 6.
+= Yetenekler 0 ile 6 arasındadır.
+
+Generals and admirals
+= Generaller ve amiraller
+
+Maneuver
+= Manevra
+
+Siege
+= Kuşatma
+
+From 0 to 6. A skill that is 0 isn't in the save, so it is left blank.
+= 0 ile 6 arası. 0 olan değer kayıtta bulunmaz, bu yüzden boş kalır.
+
+Technology levels run from 0 to 32.
+= Teknoloji seviyeleri 0 ile 32 arasındadır.
+
+Estate loyalty
+= Zümre sadakati
+
+In percent, from 0 to 100.
+= Yüzde olarak, 0 ile 100 arası.
+
+Crusader Kings III
+= Crusader Kings III
+
+Europa Universalis V save
+= Europa Universalis V kaydı
+
+Europa Universalis V
+= Europa Universalis V
+
+Victoria 3 save
+= Victoria 3 kaydı
+
+Victoria 3
+= Victoria 3
+
+Imperator: Rome save
+= Imperator: Rome kaydı
+
+Imperator: Rome
+= Imperator: Rome
+
+Field marshal
+= Mareşal
+
+Corps commander
+= Kolordu komutanı
+
+Admiral
+= Amiral
+
+Commanders
+= Komutanlar
+
+Nuclear bombs
+= Nükleer bombalar
+
+Convoys
+= Konvoylar
+
+Party popularity
+= Parti popülerliği
+
+Planning or maneuvering
+= Planlama veya manevra
+
+Logistics or coordination
+= Lojistik veya koordinasyon
+
+Fuel storage holds {0}.
+= Yakıt deposu {0} alır.
+
+In percent. Together they should make 100; now they make {0}.
+= Yüzde olarak. Toplamı 100 olmalı, şu anda {0}.
+
+The four skills are saved on their own, so raising the level doesn't raise them. Traits are shown, not edited.
+= Dört beceri ayrı kaydedilir; seviyeyi yükseltmek onları yükseltmez. Özellikler yalnızca gösterilir.
+
+These are the character's own points. Traits, perks, artifacts and the spouse add to them in the game.
+= Bunlar karakterin kendi puanlarıdır. Oyunda özellikler, yetenekler, eserler ve eş bunlara eklenir.
+
+Every 100 stress is one stress level, up to level 3 at 300. A value that is 0 isn't in the save and isn't listed. Health and fertility go on changing with age and traits.
+= Her 100 stres bir stres seviyesidir, 300'de 3. seviyeye kadar. 0 olan değer kayıtta bulunmaz ve listelenmez. Sağlık ve doğurganlık yaş ve özelliklerle değişmeye devam eder.
+
+Nothing here yet in this save.
+= Bu kayıtta burada henüz bir şey yok.
+
+The totals decide your levels of fame, devotion and dynasty splendor. Dread and court grandeur go up to 100.
+= Toplamlar şöhret, adanmışlık ve hanedan ihtişamı seviyelerinizi belirler. Dehşet ve saray ihtişamı 100'e kadar çıkar.
+
+Every 1,000 points give one perk point in that lifestyle.
+= Her 1.000 puan, o yaşam tarzında bir yetenek puanı verir.
+
+Perks taken: {0}
+= Alınan yetenekler: {0}
+
+This save doesn't name its traits, so they can't be edited.
+= Bu kayıtta özelliklerin adları yok, bu yüzden düzenlenemezler.
+
+A character has three as a rule. Ticking one takes out its opposite.
+= Bir karakterde genellikle üç tane olur. Birini işaretlemek zıddını kaldırır.
+
+These earn experience or belong to the story, so they are shown and not edited.
+= Bunlar deneyim kazanır ya da hikâyeye aittir, bu yüzden yalnızca gösterilir.
+
+Family
+= Aile
+
+Spouse
+= Eş
+
+Concubine
+= Cariye
+
+Betrothed
+= Nişanlı
+
+Prowess
+= Yiğitlik
+
+Health and stress
+= Sağlık ve stres
+
+Fertility
+= Doğurganlık
+
+Realm and dynasty
+= Ülke ve hanedan
+
+Dread
+= Dehşet
+
+Herd
+= Sürü
+
+Merit
+= Liyakat
+
+Court grandeur
+= Saray ihtişamı
+
+Prestige earned in total
+= Toplam kazanılan prestij
+
+Piety earned in total
+= Toplam kazanılan dindarlık
+
+Influence earned in total
+= Toplam kazanılan nüfuz
+
+Renown earned in total
+= Toplam kazanılan nam
+
+Lifestyle experience
+= Yaşam tarzı deneyimi
+
+Inborn traits
+= Doğuştan gelen özellikler
+
+Lifestyle traits
+= Yaşam tarzı özellikleri
+
+Coping with stress
+= Stresle baş etme
+
+Illnesses and wounds
+= Hastalıklar ve yaralar
+
+Combat training
+= Savaş eğitimi
+
+Looks
+= Görünüş
+
+Other traits
+= Diğer özellikler
+
+Government power
+= Hükümet gücü
+
+War exhaustion
+= Savaş yorgunluğu
+
+Religious influence
+= Dinî nüfuz
+
+Purity
+= Saflık
+
+Righteousness
+= Doğruluk
+
+Estate satisfaction
+= Zümre memnuniyeti
+
+Consort
+= Kraliyet eşi
+
+Ruler and family
+= Hükümdar ve aile
+
+Societal values
+= Toplumsal değerler
+
+Investment pool
+= Yatırım havuzu
+
+Infamy
+= Kötü şöhret
+
+Economy
+= Ekonomi
+
+Political influence
+= Siyasi nüfuz
+
+Military experience
+= Askerî deneyim
+
+Tyranny
+= Zorbalık
+
+Aggressive expansion
+= Saldırgan genişleme
+
+Centralization
+= Merkezileşme
+
+Martial level
+= Askerî seviye
+
+Martial progress
+= Askerî ilerleme
+
+Civic level
+= Sivil seviye
+
+Civic progress
+= Sivil ilerleme
+
+Oratory level
+= Hitabet seviyesi
+
+Oratory progress
+= Hitabet ilerlemesi
+
+Religious level
+= Dinî seviye
+
+Religious progress
+= Dinî ilerleme
+
+Zeal
+= Gayret
+
+Prominence
+= Tanınmışlık
+
+Manpower and sailors count thousands: 0.3 is 300 men. Values the country doesn't have yet aren't in the save.
+= İnsan gücü ve denizciler bin olarak sayılır: 0,3 300 kişidir. Ülkenin henüz sahip olmadığı değerler kayıtta bulunmaz.
+
+From 0 to 1: 0.5 is 50%.
+= 0 ile 1 arası: 0,5 %50 demektir.
+
+Abilities run from 0 to 100.
+= Yetenekler 0 ile 100 arasındadır.
+
+From −100 (fully the first of the two) to 100 (fully the second).
+= −100 (tamamen ilki) ile 100 (tamamen ikincisi) arası.
+
+Credit limit: {0}. A treasury below 0 is debt.
+= Kredi limiti: {0}. 0'ın altındaki hazine borçtur.
+
+Researching: {0}
+= Araştırılıyor: {0}
+
+No technology has progress in this save yet.
+= Bu kayıtta henüz ilerleme kaydedilmiş teknoloji yok.
+
+Innovation already put into each technology.
+= Her teknolojiye şimdiye kadar harcanan inovasyon.
+
+Researched technologies: {0}
+= Araştırılan teknolojiler: {0}
+
+Manpower counts thousands. Stability runs from 0 to 100.
+= İnsan gücü bin olarak sayılır. İstikrar 0 ile 100 arasındadır.
 # src/game_ui/isaac.rs, src/games.rs
 
 Game screen: Eden tokens, win streaks, deaths and the other counters, every achievement, seen collectible and challenge by name, and each character's completion marks, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again
@@ -27655,12 +28126,6 @@ BALDUR.gam (BALDUR.SAV holds the areas)
 BISLPSP02124GRA-S00 (one file per save, in a numbered folder)
 = BISLPSP02124GRA-S00 (her kayıt için bir dosya, numaralı bir klasörde)
 
-Binary saves (the game's default, and ironman) are edited in place and stay binary, with names read from the save's own string table. Debug-mode text saves open too
-= İkili kayıtlar (oyunun varsayılanı ve ironman) yerinde düzenlenir ve ikili kalır; adlar kaydın kendi dize tablosundan okunur. Hata ayıklama modundaki metin kayıtları da açılır
-
-Binary saves (the game's default, and ironman) are edited in place and stay binary; the game doesn't publish its field names, so most fields show as numbers unless you add a token file. Debug-mode text saves open with every name
-= İkili kayıtlar (oyunun varsayılanı ve ironman) yerinde düzenlenir ve ikili kalır; oyun alan adlarını yayımlamadığından, bir belirteç dosyası eklemezseniz çoğu alan sayı olarak görünür. Hata ayıklama modundaki metin kayıtları tüm adlarla açılır
-
 Campaign<n>\\<slot>\\save.CSF (the player), <level>.level (each area)
 = Campaign<n>\<slot>\save.CSF (oyuncu), <level>.level (her bölge)
 
@@ -28983,9 +29448,6 @@ The save's SHA-1 checksum and zlib packing are handled, so the unpacked data can
 
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = Değer arama için açılır (bildiğiniz bir sayıyı bulun, sonra değiştirin); kaydederken yeniden paketlenir
-
-Unpacked for Value search and packed again on save (the header, chunk layout and footer are kept). Players' gold and influence are on the Tree for the game versions that keep them in the known place. Checked on public sample saves for unpack and repack
-= Değer arama için açılır ve kaydederken yeniden paketlenir (başlık, parça düzeni ve alt bilgi korunur). Oyuncuların altını ve etkisi, bunları bilinen yerde tutan oyun sürümleri için Ağaç'ta. Açma ve yeniden paketleme herkese açık örnek kayıtlarda denetlendi
 
 Unpacked for Value search: the RC4 encryption and zlib chunks are removed and put back, with the save's MD5 written again
 = Değer arama için açılır: RC4 şifrelemesi ve zlib parçaları çıkarılıp geri konur, kaydın MD5 değeri yeniden yazılır
@@ -38241,6 +38703,27 @@ Game screen: money, renown and the count of every item by name in the inventory'
 
 # src/game_ui/stellaris.rs
 
+This empire has no research in the save.
+= Bu imparatorluğun kayıtta araştırması yok.
+
+Physics
+= Fizik
+
+Society
+= Toplum
+
+Engineering
+= Mühendislik
+
+Nothing being researched
+= Araştırılan bir şey yok
+
+Stored points
+= Birikmiş puan
+
+A technology is finished when its progress reaches its cost. Stored points speed up research until they run out.
+= Bir teknoloji, ilerlemesi maliyetine ulaşınca tamamlanır. Birikmiş puanlar bitene kadar araştırmayı hızlandırır.
+
 A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems.
 = Bir koloninin sınıfı yalnızca yaşanabilir sınıflar arasında değişebilir; yıldızlar, habitatlar, halka dünyalar ve diğer inşa edilmiş ya da özel cisimler kendi sınıfını korur. Yaşanabilirliği, bölgeleri ve işleri oyun kendisi yeniden hesaplar. Bir kaynak yatağını değiştirmek onu galakside zaten olan başka bir türle değiştirir. Bir hiper şerit iki uçta birlikte eklenir ya da kesilir; yenisinin uzunluğu iki sistem arasındaki mesafedir.
 
@@ -39013,9 +39496,6 @@ Baldur's Gate 3 save: the party summary is shown read-only.
 
 Larian save package: its game data is unpacked here and packed again, with the package checksum, when you save.
 = Larian kayıt paketi: oyun verisi burada açılır ve kaydederken paket sağlama toplamıyla yeniden paketlenir.
-
-Civilization VII save: unpacked for you and packed again on save. Where the save keeps its players' gold and influence in a known place they are on the Tree; any other number can be found with Value search.
-= Civilization VII kaydı: sizin için açıldı ve kaydederken yeniden paketlenir. Kayıt oyuncuların altınını ve etkisini bilinen bir yerde tutuyorsa bunlar Ağaç'tadır; diğer her sayı Değer araması ile bulunabilir.
 
 Unreal save with a length in front: unpacked for you and packed again on save.
 = Başında uzunluk olan Unreal kaydı: sizin için açıldı ve kaydederken yeniden paketlenir.

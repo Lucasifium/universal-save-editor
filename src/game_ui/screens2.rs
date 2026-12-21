@@ -484,8 +484,9 @@ pub fn eu4(ui: &mut Ui, cx: &mut GameCtx) {
     let tag = cx.text("/player").unwrap_or_default();
     let c = join("/countries", &tag);
     let date = cx.text("/date").unwrap_or_default();
-    let name = cx.text(&format!("{c}/name")).unwrap_or_else(|| tag.clone());
-    hero(ui, accent, &name, &format!("{date}  \u{00B7}  {tag}  \u{00B7}  Europa Universalis IV"), |ui| {
+    let name = cx.text(&format!("{c}/name")).or_else(|| cx.text("/displayed_country_name")).filter(|n| !n.is_empty()).unwrap_or_else(|| tag.clone());
+    let tag = if name == tag { String::new() } else { format!("{tag}  \u{00B7}  ") };
+    hero(ui, accent, &name, &format!("{date}  \u{00B7}  {tag}Europa Universalis IV"), |ui| {
         for (label, k) in EU4_TILES {
             cx.tile(ui, label, &join(&c, k), accent);
         }
@@ -501,13 +502,15 @@ pub fn eu4(ui: &mut Ui, cx: &mut GameCtx) {
             });
         });
     }
+    super::paradox::eu4_realm(ui, cx, &c);
     panel(ui, "Country", |ui| {
         if cx.get(&c).is_none() {
             ui.weak(tr("The player's country isn't in this save."));
             return;
         }
         let q = filter_box(ui, "eu4", tr("e.g. mercantilism"));
-        let rows = scalar_rows(cx, &c, |k, v| v.is_number() && (q.is_empty() || k.contains(&q)));
+        // Codes without a known name (compressed ironman saves) stay in Advanced.
+        let rows = scalar_rows(cx, &c, |k, v| v.is_number() && !k.starts_with("0x") && (q.is_empty() || k.contains(&q)));
         egui::ScrollArea::vertical().show_list(ui, "eu4_c", 360.0, |ui| value_rows(ui, cx, "eu4_rows", &rows));
     });
     ui.weak(tr("Stability runs \u{2212}3 to 3; prestige and legitimacy up to 100. Ironman saves are edited in place and stay ironman; the game may stop awarding achievements for an edited campaign."));
@@ -783,6 +786,7 @@ pub fn xcom(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("Rank 0 is Squaddie\u{2026} 7 is Colonel. Stats are the soldier's own, before armour and items."));
         });
     }
+    xcom_base(ui, cx);
     let store = objects_with(cx.root, "m_arrItems", 1).pop();
     if let Some(sp) = store {
         let base = format!("{sp}/m_arrItems");
@@ -795,6 +799,39 @@ pub fn xcom(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("Items HQ holds, by the game's item number (only ones you have are listed). Elerium, alloys and Meld are among them \u{2014} change one and check it in the game."));
         });
     }
+}
+
+/// Enemy Unknown's strategy side: the staff at HQ, the lab's current project and how much panic
+/// each council country is in.
+fn xcom_base(ui: &mut Ui, cx: &mut GameCtx) {
+    let mut staff: Vec<(String, String)> = vec![];
+    for (label, field) in [("Scientists", "m_iNumScientists"), ("Engineers", "m_iNumEngineers")] {
+        staff.extend(objects_with(cx.root, field, 1).pop().map(|p| (label.to_string(), format!("{p}/{field}"))));
+    }
+    if !staff.is_empty() {
+        panel(ui, "Staff", |ui| value_rows(ui, cx, "xcom_staff", &staff));
+    }
+    let mut countries: Vec<(String, String)> = objects_with(cx.root, "m_kTCountry", 200)
+        .into_iter()
+        .filter(|p| cx.get(&format!("{p}/m_kTCountry/bCouncilMember")) == Some(&Value::Bool(true)) && cx.int(&format!("{p}/m_iPanic")).is_some())
+        .map(|p| (cx.text(&format!("{p}/m_kTCountry/strName")).unwrap_or_default(), format!("{p}/m_iPanic")))
+        .collect();
+    if countries.is_empty() {
+        return;
+    }
+    super::sort_by_name(&mut countries);
+    panel(ui, "Panic", |ui| {
+        let worried = countries.iter().any(|(_, p)| cx.int(p).is_some_and(|n| n > 0));
+        if ui.add_enabled(worried, egui::Button::new(tr("Calm every country"))).clicked() {
+            for (_, p) in &countries {
+                if cx.int(p).is_some_and(|n| n > 0) {
+                    cx.set(p, Value::from(0));
+                }
+            }
+        }
+        value_rows(ui, cx, "xcom_panic", &countries);
+        ui.weak(tr("0 is calm. A country that has left the council shows \u{2212}1 and stays out."));
+    });
 }
 
 // ------------------------------------------------------------------ XCOM 2 / War of the Chosen
@@ -872,6 +909,16 @@ pub fn xcom2(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("Rank 0 is Rookie \u{2026} 7 is Colonel (8 Brigadier with some classes). A stat sets the soldier's current, maximum and base value together, so a wounded soldier is healed to it. A blank cell is a value the game left at its default."));
         });
         xcom2_details(ui, cx, &soldiers, chimera);
+    }
+    let doom: Vec<(String, String)> = match cx.get("/Avatar Project") {
+        Some(Value::Object(m)) => m.keys().map(|k| (if k == "Fortress" { tr("Fortress").to_string() } else { trf("Facility: {0}", &[&template_words(k.trim_start_matches("Facility "))]) }, join("/Avatar Project", k))).collect(),
+        _ => vec![],
+    };
+    if !doom.is_empty() {
+        panel(ui, "Avatar Project", |ui| {
+            value_rows(ui, cx, "xcom2_doom", &doom);
+            ui.weak(tr("The progress bar is the sum of these. Set them to 0 to push the project back."));
+        });
     }
     let rows: Vec<(String, String)> = match cx.get("/Storage") {
         Some(Value::Object(m)) => m.iter().filter(|(_, v)| v.as_i64().is_some_and(|n| n > 0)).map(|(k, _)| (words(k), join("/Storage", k))).collect(),
@@ -1022,6 +1069,93 @@ fn template_words_keep_capitals() {
     assert_eq!(template_words("DeadEye"), "Dead Eye");
 }
 
+// ------------------------------------------------------------------ Civilization V
+
+pub fn civ5(ui: &mut Ui, cx: &mut GameCtx) {
+    let accent = Color32::from_rgb(70, 130, 180);
+    let mut sub = vec![cx.int("/Game/Turn").map(|t| trf("Turn {0}", &[&t])).unwrap_or_default()];
+    for k in ["Difficulty", "Speed", "Map size", "Map"] {
+        if let Some(v) = cx.text(&format!("/Game/{k}")) {
+            sub.push(format!("{}: {v}", crate::i18n::tr_any(k)));
+        }
+    }
+    let name = cx.text("/Game/Civilization").unwrap_or_default();
+    let civs: Vec<String> = match cx.get("/Civilizations") {
+        Some(Value::Object(m)) => m.keys().map(|k| join("/Civilizations", k)).collect(),
+        _ => vec![],
+    };
+    let gold = civs.iter().any(|c| cx.get(&format!("{c}/Gold")).is_some());
+    hero(ui, accent, &name, &format!("{}  \u{00B7}  Civilization V", sub.join("  \u{00B7}  ")), |ui| {
+        if let Some(e) = cx.text("/Game/Current era") {
+            fact(ui, "Era", &e, accent);
+        }
+        if let Some(m) = cx.text("/Game/Mode") {
+            fact(ui, "Mode", crate::i18n::tr_any(&m), accent);
+        }
+        cx.tile(ui, "Last turn", "/Game/Last turn", accent);
+    });
+    if !civs.is_empty() {
+        panel(ui, "Civilizations", |ui| {
+            egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("civ5_scroll").show_locked(ui, |ui| {
+                egui::Grid::new("civ5_grid").num_columns(if gold { 3 } else { 2 }).striped(true).spacing([14.0, 6.0]).show(ui, |ui| {
+                    ui.strong(tr("Civilization"));
+                    ui.strong(tr("Played by"));
+                    if gold {
+                        ui.strong(tr("Gold"));
+                    }
+                    ui.end_row();
+                    for c in &civs {
+                        ui.label(cx.text(&format!("{c}/Civilization")).unwrap_or_default());
+                        ui.label(crate::i18n::tr_any(&cx.text(&format!("{c}/Played by")).unwrap_or_default()));
+                        if gold {
+                            let g = format!("{c}/Gold");
+                            if cx.get(&g).is_some() {
+                                cx.compact(ui, &g, 100.0);
+                            } else {
+                                ui.label("");
+                            }
+                        }
+                        ui.end_row();
+                    }
+                });
+            });
+            if !gold {
+                ui.weak(tr("Gold shows from the fourth turn on, for games where every civilization's treasury can be told apart."));
+            }
+        });
+    }
+    let switches = |cx: &GameCtx, base: &str| -> Vec<(String, String)> {
+        let mut v: Vec<(String, String)> = match cx.get(base) {
+            Some(Value::Object(m)) => m.keys().map(|k| (k.clone(), join(base, k))).collect(),
+            _ => vec![],
+        };
+        super::sort_by_name(&mut v);
+        v
+    };
+    let wins = switches(cx, "/Victory conditions");
+    if !wins.is_empty() {
+        panel(ui, "Victory conditions", |ui| {
+            super::row_columns(ui, 240.0, wins.len(), |ui, range, _| {
+                for (label, p) in &wins[range] {
+                    cx.row_fixed(ui, label, p, 130.0, 60.0);
+                }
+            });
+            ui.weak(tr("The game ends on its last turn only while the time victory is on. A last turn of 0 means there is no limit."));
+        });
+    }
+    let options = switches(cx, "/Game options");
+    if !options.is_empty() {
+        panel(ui, "Game options", |ui| {
+            super::row_columns(ui, 300.0, options.len(), |ui, range, _| {
+                for (label, p) in &options[range] {
+                    cx.row_fixed(ui, label, p, 190.0, 70.0);
+                }
+            });
+            ui.weak(tr("What already happened in the game stays when an option changes."));
+        });
+    }
+}
+
 // ------------------------------------------------------------------ Civilization VI
 
 pub fn civ6(ui: &mut Ui, cx: &mut GameCtx) {
@@ -1099,6 +1233,55 @@ pub fn civ6(ui: &mut Ui, cx: &mut GameCtx) {
             }
         });
     }
+}
+
+pub fn civ7(ui: &mut Ui, cx: &mut GameCtx) {
+    let accent = Color32::from_rgb(170, 125, 70);
+    let mut sub = vec![cx.int("/Game/Turn").map(|t| trf("Turn {0}", &[&t])).unwrap_or_default()];
+    for k in ["Era", "Speed", "Map size", "Difficulty"] {
+        if let Some(v) = cx.text(&format!("/Game/{k}")) {
+            sub.push(format!("{}: {v}", crate::i18n::tr_any(k)));
+        }
+    }
+    let civs: Vec<String> = match cx.get("/Civilizations") {
+        Some(Value::Object(m)) => m.keys().map(|k| join("/Civilizations", k)).collect(),
+        _ => vec![],
+    };
+    hero(ui, accent, "Civilization VII", &sub.join("  \u{00B7}  "), |ui| {
+        let humans = civs.iter().filter(|c| cx.text(&format!("{c}/Played by")).as_deref() == Some("Human")).count();
+        fact(ui, "Civilizations", &civs.len().to_string(), accent);
+        fact(ui, "Human players", &humans.to_string(), accent);
+    });
+    panel(ui, "Civilizations", |ui| {
+        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("civ7_scroll").show_locked(ui, |ui| {
+            egui::Grid::new("civ7_grid").num_columns(6).striped(true).spacing([14.0, 6.0]).show(ui, |ui| {
+                for h in ["Civilization", "Leader", "Played by", "Alive", "Gold", "Influence"] {
+                    ui.strong(crate::i18n::tr_any(h));
+                }
+                ui.end_row();
+                for c in &civs {
+                    ui.label(cx.text(&format!("{c}/Civilization")).unwrap_or_default());
+                    ui.label(cx.text(&format!("{c}/Leader")).unwrap_or_default());
+                    ui.label(crate::i18n::tr_any(&cx.text(&format!("{c}/Played by")).unwrap_or_default()));
+                    ui.label(match cx.get(&format!("{c}/Alive")).and_then(Value::as_bool) {
+                        Some(true) => tr("Yes"),
+                        Some(false) => tr("Defeated"),
+                        None => "",
+                    });
+                    for k in ["Gold", "Influence"] {
+                        let p = format!("{c}/{k}");
+                        if cx.get(&p).is_some() {
+                            cx.compact(ui, &p, 100.0);
+                        } else {
+                            ui.label("");
+                        }
+                    }
+                    ui.end_row();
+                }
+            });
+        });
+        ui.weak(tr("Gold and influence are whole numbers up to 8,000,000. Civilizations you haven't met yet are listed too."));
+    });
 }
 
 // ------------------------------------------------------------------ Diablo II

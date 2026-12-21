@@ -747,6 +747,477 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# src/formats.rs
+
+Civilization VII save: unpacked for you and packed again on save. Each civilization's gold and influence are on the game screen; any other number can be found with Value search.
+= Civilization VII 세이브: 자동으로 압축을 풀고 저장할 때 다시 압축합니다. 각 문명의 금과 영향력은 게임 화면에 있으며, 다른 숫자는 값 검색으로 찾을 수 있습니다.
+
+# src/games.rs
+
+Game screen: every civilization's gold and influence, with its leader, who plays it, the turn, age, speed and map size. The packed game data is packed again on save
+= 게임 화면: 모든 문명의 금과 영향력, 지도자, 플레이 주체, 턴, 시대, 속도, 지도 크기. 압축된 게임 데이터는 저장할 때 다시 압축됩니다
+
+# src/fmt/civ5.rs
+
+Last turn
+= 마지막 턴
+
+Era
+= 시대
+
+Single player
+= 싱글플레이
+
+Multiplayer
+= 멀티플레이
+
+Hotseat
+= 핫시트
+
+Domination
+= 정복
+
+Cultural
+= 문화
+
+Victory conditions
+= 승리 조건
+
+Game options
+= 게임 옵션
+
+Quick combat
+= 빠른 전투
+
+Quick movement
+= 빠른 이동
+
+No barbarians
+= 야만인 없음
+
+Raging barbarians
+= 성난 야만인
+
+No ancient ruins
+= 고대 유적 없음
+
+No city razing
+= 도시 파괴 없음
+
+One-city challenge
+= 도시 하나로 도전
+
+Allow policy saving
+= 정책 저장 허용
+
+Allow promotion saving
+= 승급 저장 허용
+
+Complete kills
+= 완전 섬멸
+
+Always war
+= 항상 전쟁
+
+Always peace
+= 항상 평화
+
+No changing war or peace
+= 전쟁과 평화 고정
+
+New random seed
+= 새 난수 시드
+
+Random personalities
+= 무작위 성격
+
+No science
+= 과학 없음
+
+No policies
+= 정책 없음
+
+No happiness
+= 행복 없음
+
+No religion
+= 종교 없음
+
+No espionage
+= 첩보 없음
+
+No World Congress
+= 세계 의회 없음
+
+Simultaneous turns
+= 동시 턴
+
+Dynamic turns
+= 동적 턴
+
+Pitboss server
+= Pitboss 서버
+
+No start bias
+= 시작 지형 선호 없음
+
+Turn timer
+= 턴 타이머
+
+No tutorial
+= 튜토리얼 없음
+
+Culture overview hidden
+= 문화 개요 숨김
+
+Lock mods
+= 모드 잠금
+
+Gold shows from the fourth turn on, for games where every civilization's treasury can be told apart.
+= 각 문명의 국고를 구분할 수 있는 게임에서는 4턴부터 골드가 표시됩니다.
+
+The game ends on its last turn only while the time victory is on. A last turn of 0 means there is no limit.
+= 시간 승리가 켜져 있을 때만 마지막 턴에 게임이 끝납니다. 마지막 턴이 0이면 제한이 없습니다.
+
+What already happened in the game stays when an option changes.
+= 옵션을 바꿔도 이미 일어난 일은 그대로 남습니다.
+
+Game screen: every civilization's gold, the last turn, the victory conditions and the game options (barbarians, city razing, policy saving and the rest). The packed game data is packed again on save
+= 게임 화면: 각 문명의 골드, 마지막 턴, 승리 조건, 게임 옵션(야만인, 도시 파괴, 정책 저장 등). 압축된 게임 데이터는 저장할 때 다시 압축됩니다
+
+Game screen: your ruler's gold, prestige, piety, influence, renown, skills, health, stress, dread and lifestyle experience. Personality, education and inherited traits can be swapped or removed by name, for you, your spouses and your children. Ironman saves can be edited and stay ironman
+= 게임 화면: 통치자의 골드, 위신, 신앙심, 영향력, 명성, 능력치, 건강, 스트레스, 공포, 생활양식 경험치. 성격, 교육, 유전 특성을 본인과 배우자, 자녀에 대해 이름으로 바꾸거나 없앨 수 있습니다. 철인 모드 저장도 편집할 수 있고 철인 모드로 유지됩니다
+
+Game screen: the treasury, investment pool, infamy and the progress of each technology. Ironman saves can be edited and stay ironman. Fields outside this screen show as numbers
+= 게임 화면: 국고, 투자 기금, 악명, 각 기술의 진행도. 철인 모드 저장도 편집할 수 있고 철인 모드로 유지됩니다. 이 화면 밖의 항목은 번호로 표시됩니다
+
+Game screen: gold, manpower, political influence, stability and the country's other values, technology levels, and the ruler's attributes. Ironman saves can be edited and stay ironman
+= 게임 화면: 골드, 인력, 정치적 영향력, 안정도와 국가의 다른 수치, 기술 레벨, 통치자의 능력치. 철인 모드 저장도 편집할 수 있고 철인 모드로 유지됩니다
+
+Game screen: gold, manpower, stability, prestige, estate satisfaction, societal values, and the abilities of your ruler, heir and consort. Ironman saves can be edited and stay ironman. Debug-mode text saves open too
+= 게임 화면: 골드, 인력, 안정도, 위신, 신분 만족도, 사회 가치, 통치자와 후계자, 배우자의 능력치. 철인 모드 저장도 편집할 수 있고 철인 모드로 유지됩니다. 디버그 모드의 텍스트 저장도 열립니다
+
+# src/game_ui/screens2.rs
+
+Civilization VII
+= Civilization VII
+
+AI
+= AI
+
+Gold and influence are whole numbers up to 8,000,000. Civilizations you haven't met yet are listed too.
+= 금과 영향력은 8,000,000까지의 정수입니다. 아직 만나지 않은 문명도 표시됩니다.
+
+Calm every country
+= 모든 국가 진정시키기
+
+0 is calm. A country that has left the council shows −1 and stays out.
+= 0은 평온한 상태입니다. 위원회를 떠난 국가는 −1로 표시되며 돌아오지 않습니다.
+
+Avatar Project
+= 아바타 프로젝트
+
+Fortress
+= 요새
+
+Facility: {0}
+= 시설: {0}
+
+The progress bar is the sum of these. Set them to 0 to push the project back.
+= 진행 막대는 이 값들의 합계입니다. 0으로 설정하면 프로젝트가 뒤로 밀립니다.
+
+# src/game_ui/paradox.rs
+
+Abilities run from 0 to 6.
+= 능력은 0에서 6까지입니다.
+
+Generals and admirals
+= 장군과 제독
+
+Maneuver
+= 기동
+
+Siege
+= 공성
+
+From 0 to 6. A skill that is 0 isn't in the save, so it is left blank.
+= 0에서 6까지입니다. 0인 값은 저장 파일에 없어 비어 있습니다.
+
+Technology levels run from 0 to 32.
+= 기술 레벨은 0에서 32까지입니다.
+
+Estate loyalty
+= 계층 충성도
+
+In percent, from 0 to 100.
+= 백분율이며 0에서 100까지입니다.
+
+Crusader Kings III
+= Crusader Kings III
+
+Europa Universalis V save
+= Europa Universalis V 세이브
+
+Europa Universalis V
+= Europa Universalis V
+
+Victoria 3 save
+= Victoria 3 세이브
+
+Victoria 3
+= Victoria 3
+
+Imperator: Rome save
+= Imperator: Rome 세이브
+
+Imperator: Rome
+= Imperator: Rome
+
+Field marshal
+= 원수
+
+Corps commander
+= 군단장
+
+Admiral
+= 제독
+
+Commanders
+= 지휘관
+
+Nuclear bombs
+= 핵폭탄
+
+Convoys
+= 수송선단
+
+Party popularity
+= 정당 지지율
+
+Planning or maneuvering
+= 계획 또는 기동
+
+Logistics or coordination
+= 병참 또는 협동
+
+Fuel storage holds {0}.
+= 연료 저장 한도는 {0}입니다.
+
+In percent. Together they should make 100; now they make {0}.
+= 백분율입니다. 합계는 100이어야 하며 지금은 {0}입니다.
+
+The four skills are saved on their own, so raising the level doesn't raise them. Traits are shown, not edited.
+= 네 가지 능력은 따로 저장되므로 레벨을 올려도 오르지 않습니다. 특성은 표시만 됩니다.
+
+These are the character's own points. Traits, perks, artifacts and the spouse add to them in the game.
+= 캐릭터 자신의 점수입니다. 게임에서는 특성, 특전, 유물, 배우자의 점수가 더해집니다.
+
+Every 100 stress is one stress level, up to level 3 at 300. A value that is 0 isn't in the save and isn't listed. Health and fertility go on changing with age and traits.
+= 스트레스는 100마다 한 단계이며 300에서 3단계입니다. 0인 값은 저장 파일에 없어 표시되지 않습니다. 건강과 생식력은 나이와 특성에 따라 계속 변합니다.
+
+Nothing here yet in this save.
+= 이 저장 파일에는 아직 아무것도 없습니다.
+
+The totals decide your levels of fame, devotion and dynasty splendor. Dread and court grandeur go up to 100.
+= 누적 값이 명성, 신앙심, 가문의 위광 단계를 정합니다. 공포와 궁정의 위엄은 100까지입니다.
+
+Every 1,000 points give one perk point in that lifestyle.
+= 1,000점마다 그 생활 방식의 특전 점수를 하나 얻습니다.
+
+Perks taken: {0}
+= 획득한 특전: {0}
+
+This save doesn't name its traits, so they can't be edited.
+= 이 저장 파일에는 특성 이름이 없어 편집할 수 없습니다.
+
+A character has three as a rule. Ticking one takes out its opposite.
+= 보통 세 개입니다. 하나를 선택하면 반대 특성이 빠집니다.
+
+These earn experience or belong to the story, so they are shown and not edited.
+= 경험치를 얻거나 이야기에 속한 특성이라 표시만 합니다.
+
+Family
+= 가족
+
+Spouse
+= 배우자
+
+Concubine
+= 첩
+
+Betrothed
+= 약혼자
+
+Prowess
+= 무용
+
+Health and stress
+= 건강과 스트레스
+
+Fertility
+= 생식력
+
+Realm and dynasty
+= 영토와 가문
+
+Dread
+= 공포
+
+Herd
+= 가축
+
+Merit
+= 공적
+
+Court grandeur
+= 궁정의 위엄
+
+Prestige earned in total
+= 누적 위신
+
+Piety earned in total
+= 누적 신앙
+
+Influence earned in total
+= 누적 영향력
+
+Renown earned in total
+= 누적 명망
+
+Lifestyle experience
+= 생활 방식 경험치
+
+Inborn traits
+= 타고난 특성
+
+Lifestyle traits
+= 생활 방식 특성
+
+Coping with stress
+= 스트레스 대처
+
+Illnesses and wounds
+= 질병과 부상
+
+Combat training
+= 전투 훈련
+
+Looks
+= 외모
+
+Other traits
+= 기타 특성
+
+Government power
+= 정부 권력
+
+War exhaustion
+= 전쟁 피로도
+
+Religious influence
+= 종교 영향력
+
+Purity
+= 순수
+
+Righteousness
+= 정의
+
+Estate satisfaction
+= 계층 만족도
+
+Consort
+= 국서
+
+Ruler and family
+= 통치자와 가족
+
+Societal values
+= 사회 가치관
+
+Investment pool
+= 투자 풀
+
+Infamy
+= 악명
+
+Economy
+= 경제
+
+Political influence
+= 정치적 영향력
+
+Military experience
+= 군사 경험
+
+Tyranny
+= 폭정
+
+Aggressive expansion
+= 공격적 확장
+
+Centralization
+= 중앙집권화
+
+Martial level
+= 군사 단계
+
+Martial progress
+= 군사 진행도
+
+Civic level
+= 시민 단계
+
+Civic progress
+= 시민 진행도
+
+Oratory level
+= 웅변 단계
+
+Oratory progress
+= 웅변 진행도
+
+Religious level
+= 종교 단계
+
+Religious progress
+= 종교 진행도
+
+Zeal
+= 열성
+
+Prominence
+= 저명도
+
+Manpower and sailors count thousands: 0.3 is 300 men. Values the country doesn't have yet aren't in the save.
+= 인력과 선원은 천 단위입니다. 0.3은 300명입니다. 국가에 아직 없는 값은 저장 파일에 없습니다.
+
+From 0 to 1: 0.5 is 50%.
+= 0에서 1까지이며 0.5는 50%입니다.
+
+Abilities run from 0 to 100.
+= 능력은 0에서 100까지입니다.
+
+From −100 (fully the first of the two) to 100 (fully the second).
+= −100(완전히 앞쪽)에서 100(완전히 뒤쪽)까지입니다.
+
+Credit limit: {0}. A treasury below 0 is debt.
+= 신용 한도: {0}. 국고가 0보다 작으면 빚입니다.
+
+Researching: {0}
+= 연구 중: {0}
+
+No technology has progress in this save yet.
+= 이 저장 파일에는 아직 진행된 기술이 없습니다.
+
+Innovation already put into each technology.
+= 각 기술에 이미 투입된 혁신입니다.
+
+Researched technologies: {0}
+= 연구한 기술: {0}
+
+Manpower counts thousands. Stability runs from 0 to 100.
+= 인력은 천 단위입니다. 안정도는 0에서 100까지입니다.
 # src/game_ui/isaac.rs, src/games.rs
 
 Game screen: Eden tokens, win streaks, deaths and the other counters, every achievement, seen collectible and challenge by name, and each character's completion marks, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again
@@ -27655,12 +28126,6 @@ BALDUR.gam (BALDUR.SAV holds the areas)
 BISLPSP02124GRA-S00 (one file per save, in a numbered folder)
 = BISLPSP02124GRA-S00 (세이브당 파일 하나, 번호가 붙은 폴더 안)
 
-Binary saves (the game's default, and ironman) are edited in place and stay binary, with names read from the save's own string table. Debug-mode text saves open too
-= 바이너리 세이브(게임 기본값 및 아이언맨)는 그 자리에서 편집되며 바이너리로 유지되고, 이름은 세이브 자체의 문자열 테이블에서 읽습니다. 디버그 모드 텍스트 세이브도 열 수 있습니다
-
-Binary saves (the game's default, and ironman) are edited in place and stay binary; the game doesn't publish its field names, so most fields show as numbers unless you add a token file. Debug-mode text saves open with every name
-= 바이너리 세이브(게임 기본값 및 아이언맨)는 그 자리에서 편집되며 바이너리로 유지됩니다. 게임이 필드 이름을 공개하지 않으므로 토큰 파일을 추가하지 않으면 대부분의 필드가 숫자로 표시됩니다. 디버그 모드 텍스트 세이브는 모든 이름과 함께 열립니다
-
 Campaign<n>\\<slot>\\save.CSF (the player), <level>.level (each area)
 = Campaign<n>\<slot>\save.CSF (플레이어), <level>.level (각 지역)
 
@@ -28983,9 +29448,6 @@ The save's SHA-1 checksum and zlib packing are handled, so the unpacked data can
 
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = 값 검색을 위해 압축을 풉니다(아는 숫자를 찾은 다음 변경하세요). 저장할 때 다시 압축합니다
-
-Unpacked for Value search and packed again on save (the header, chunk layout and footer are kept). Players' gold and influence are on the Tree for the game versions that keep them in the known place. Checked on public sample saves for unpack and repack
-= 값 검색을 위해 압축을 풀고 저장할 때 다시 압축합니다(헤더, 청크 구조, 푸터는 유지). 알려진 위치에 보관하는 게임 버전에서는 플레이어의 골드와 영향력이 트리에 있습니다. 압축 해제와 재압축은 공개 샘플 세이브로 확인했으며
 
 Unpacked for Value search: the RC4 encryption and zlib chunks are removed and put back, with the save's MD5 written again
 = 값 검색을 위해 압축을 풉니다: RC4 암호화와 zlib 청크를 제거했다가 다시 적용하며 세이브의 MD5가 다시 기록됩니다
@@ -38244,6 +38706,27 @@ Game screen: money, renown and the count of every item by name in the inventory'
 
 # src/game_ui/stellaris.rs
 
+This empire has no research in the save.
+= 이 제국의 연구가 세이브에 없습니다.
+
+Physics
+= 물리학
+
+Society
+= 사회학
+
+Engineering
+= 공학
+
+Nothing being researched
+= 연구 중인 기술 없음
+
+Stored points
+= 저장된 점수
+
+A technology is finished when its progress reaches its cost. Stored points speed up research until they run out.
+= 기술은 진행도가 비용에 도달하면 완료됩니다. 저장된 점수는 다 쓸 때까지 연구 속도를 높입니다.
+
 A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems.
 = 식민지의 등급은 거주 가능한 등급 사이에서만 바꿀 수 있습니다. 항성, 거주구, 고리 세계 등 건설되거나 특별한 천체는 그대로 유지됩니다. 거주 적합도, 구역, 일자리는 게임이 직접 다시 계산합니다. 매장지를 바꾸면 은하에 이미 있는 다른 종류로 교체됩니다. 하이퍼레인은 양쪽 끝에서 함께 추가되거나 끊기며, 새 레인의 길이는 두 성계 사이의 거리입니다.
 
@@ -39016,9 +39499,6 @@ Baldur's Gate 3 save: the party summary is shown read-only.
 
 Larian save package: its game data is unpacked here and packed again, with the package checksum, when you save.
 = Larian 세이브 패키지: 게임 데이터를 여기서 풀고, 저장할 때 패키지 체크섬과 함께 다시 압축합니다.
-
-Civilization VII save: unpacked for you and packed again on save. Where the save keeps its players' gold and influence in a known place they are on the Tree; any other number can be found with Value search.
-= 문명 VII 세이브: 자동으로 압축을 풀고 저장할 때 다시 압축합니다. 세이브가 플레이어의 금과 영향력을 알려진 위치에 두는 경우 트리에 있습니다. 다른 숫자는 값 검색으로 찾을 수 있습니다.
 
 Unreal save with a length in front: unpacked for you and packed again on save.
 = 앞에 길이가 붙은 Unreal 세이브: 자동으로 압축을 풀고 저장할 때 다시 압축합니다.

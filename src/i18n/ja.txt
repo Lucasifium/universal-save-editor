@@ -747,6 +747,477 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# src/formats.rs
+
+Civilization VII save: unpacked for you and packed again on save. Each civilization's gold and influence are on the game screen; any other number can be found with Value search.
+= Civilization VII のセーブ：自動で展開され、保存時に再び圧縮されます。各文明のゴールドと影響力はゲーム画面にあり、その他の数値は値検索で見つけられます。
+
+# src/games.rs
+
+Game screen: every civilization's gold and influence, with its leader, who plays it, the turn, age, speed and map size. The packed game data is packed again on save
+= ゲーム画面：各文明のゴールドと影響力、指導者、操作しているプレイヤー、ターン、時代、速度、マップサイズ。圧縮されたゲームデータは保存時に再び圧縮されます
+
+# src/fmt/civ5.rs
+
+Last turn
+= 最終ターン
+
+Era
+= 時代
+
+Single player
+= シングルプレイヤー
+
+Multiplayer
+= マルチプレイヤー
+
+Hotseat
+= ホットシート
+
+Domination
+= 制覇
+
+Cultural
+= 文化
+
+Victory conditions
+= 勝利条件
+
+Game options
+= ゲームオプション
+
+Quick combat
+= 高速戦闘
+
+Quick movement
+= 高速移動
+
+No barbarians
+= 蛮族なし
+
+Raging barbarians
+= 怒れる蛮族
+
+No ancient ruins
+= 古代遺跡なし
+
+No city razing
+= 都市の破壊なし
+
+One-city challenge
+= 1都市チャレンジ
+
+Allow policy saving
+= 社会政策の保留を許可
+
+Allow promotion saving
+= 昇進の保留を許可
+
+Complete kills
+= 完全な殲滅
+
+Always war
+= 常に戦争
+
+Always peace
+= 常に平和
+
+No changing war or peace
+= 戦争と平和の変更なし
+
+New random seed
+= 新しい乱数シード
+
+Random personalities
+= ランダムな性格
+
+No science
+= 科学なし
+
+No policies
+= 社会政策なし
+
+No happiness
+= 幸福度なし
+
+No religion
+= 宗教なし
+
+No espionage
+= スパイ活動なし
+
+No World Congress
+= 世界会議なし
+
+Simultaneous turns
+= 同時ターン
+
+Dynamic turns
+= 動的ターン
+
+Pitboss server
+= Pitbossサーバー
+
+No start bias
+= 開始位置の傾向なし
+
+Turn timer
+= ターンタイマー
+
+No tutorial
+= チュートリアルなし
+
+Culture overview hidden
+= 文化の概要を隠す
+
+Lock mods
+= MODを固定
+
+Gold shows from the fourth turn on, for games where every civilization's treasury can be told apart.
+= ゴールドは、各文明の国庫を区別できるゲームで4ターン目から表示されます。
+
+The game ends on its last turn only while the time victory is on. A last turn of 0 means there is no limit.
+= 時間による勝利が有効な場合のみ、ゲームは最終ターンで終了します。最終ターンが0なら制限はありません。
+
+What already happened in the game stays when an option changes.
+= オプションを変えても、すでに起きたことはそのままです。
+
+Game screen: every civilization's gold, the last turn, the victory conditions and the game options (barbarians, city razing, policy saving and the rest). The packed game data is packed again on save
+= ゲーム画面：各文明のゴールド、最終ターン、勝利条件、ゲームオプション（蛮族、都市の破壊、社会政策の保留など）。圧縮されたゲームデータは保存時に再び圧縮されます
+
+Game screen: your ruler's gold, prestige, piety, influence, renown, skills, health, stress, dread and lifestyle experience. Personality, education and inherited traits can be swapped or removed by name, for you, your spouses and your children. Ironman saves can be edited and stay ironman
+= ゲーム画面：君主のゴールド、威信、信仰心、影響力、名声、能力、健康、ストレス、恐怖、ライフスタイル経験値。性格・教育・遺伝の特性は、自分・配偶者・子供について名前で入れ替えや削除ができます。アイアンマンのセーブも編集でき、アイアンマンのままです
+
+Game screen: the treasury, investment pool, infamy and the progress of each technology. Ironman saves can be edited and stay ironman. Fields outside this screen show as numbers
+= ゲーム画面：国庫、投資プール、悪名、各技術の進捗。アイアンマンのセーブも編集でき、アイアンマンのままです。この画面以外の項目は番号で表示されます
+
+Game screen: gold, manpower, political influence, stability and the country's other values, technology levels, and the ruler's attributes. Ironman saves can be edited and stay ironman
+= ゲーム画面：ゴールド、人的資源、政治的影響力、安定度などの国の値、技術レベル、君主の能力。アイアンマンのセーブも編集でき、アイアンマンのままです
+
+Game screen: gold, manpower, stability, prestige, estate satisfaction, societal values, and the abilities of your ruler, heir and consort. Ironman saves can be edited and stay ironman. Debug-mode text saves open too
+= ゲーム画面：ゴールド、人的資源、安定度、威信、身分の満足度、社会的価値観、君主・後継者・配偶者の能力。アイアンマンのセーブも編集でき、アイアンマンのままです。デバッグモードのテキストセーブも開けます
+
+# src/game_ui/screens2.rs
+
+Civilization VII
+= シヴィライゼーションVII
+
+AI
+= AI
+
+Gold and influence are whole numbers up to 8,000,000. Civilizations you haven't met yet are listed too.
+= ゴールドと影響力は8,000,000までの整数です。まだ出会っていない文明も表示されます。
+
+Calm every country
+= すべての国を落ち着かせる
+
+0 is calm. A country that has left the council shows −1 and stays out.
+= 0は平穏です。評議会を脱退した国は−1と表示され、戻りません。
+
+Avatar Project
+= アバター・プロジェクト
+
+Fortress
+= 要塞
+
+Facility: {0}
+= 施設: {0}
+
+The progress bar is the sum of these. Set them to 0 to push the project back.
+= 進行バーはこれらの合計です。0にすると計画が後退します。
+
+# src/game_ui/paradox.rs
+
+Abilities run from 0 to 6.
+= 能力は0から6までです。
+
+Generals and admirals
+= 将軍と提督
+
+Maneuver
+= 機動
+
+Siege
+= 攻城
+
+From 0 to 6. A skill that is 0 isn't in the save, so it is left blank.
+= 0から6までです。0の値はセーブに含まれないため空欄になります。
+
+Technology levels run from 0 to 32.
+= 技術レベルは0から32までです。
+
+Estate loyalty
+= 階級の忠誠度
+
+In percent, from 0 to 100.
+= パーセント表示で0から100までです。
+
+Crusader Kings III
+= Crusader Kings III
+
+Europa Universalis V save
+= Europa Universalis V のセーブ
+
+Europa Universalis V
+= Europa Universalis V
+
+Victoria 3 save
+= Victoria 3 のセーブ
+
+Victoria 3
+= Victoria 3
+
+Imperator: Rome save
+= Imperator: Rome のセーブ
+
+Imperator: Rome
+= Imperator: Rome
+
+Field marshal
+= 元帥
+
+Corps commander
+= 軍団長
+
+Admiral
+= 提督
+
+Commanders
+= 指揮官
+
+Nuclear bombs
+= 核爆弾
+
+Convoys
+= 輸送船団
+
+Party popularity
+= 政党支持率
+
+Planning or maneuvering
+= 計画または機動
+
+Logistics or coordination
+= 兵站または連携
+
+Fuel storage holds {0}.
+= 燃料の貯蔵上限は{0}です。
+
+In percent. Together they should make 100; now they make {0}.
+= パーセント表示です。合計は100になるはずで、現在は{0}です。
+
+The four skills are saved on their own, so raising the level doesn't raise them. Traits are shown, not edited.
+= 4つのスキルは別々に保存されるため、レベルを上げてもスキルは上がりません。特性は表示のみです。
+
+These are the character's own points. Traits, perks, artifacts and the spouse add to them in the game.
+= キャラクター自身のポイントです。ゲーム内では特性、パーク、アーティファクト、配偶者の分が加わります。
+
+Every 100 stress is one stress level, up to level 3 at 300. A value that is 0 isn't in the save and isn't listed. Health and fertility go on changing with age and traits.
+= ストレスは100ごとに1レベル上がり、300でレベル3になります。0の値はセーブに含まれないため表示されません。健康と生殖力は年齢や特性によって変わり続けます。
+
+Nothing here yet in this save.
+= このセーブにはまだ何もありません。
+
+The totals decide your levels of fame, devotion and dynasty splendor. Dread and court grandeur go up to 100.
+= 合計値で名声、信仰、王朝の威光のレベルが決まります。恐怖と宮廷の壮麗さは100までです。
+
+Every 1,000 points give one perk point in that lifestyle.
+= 1,000ポイントごとに、その生活様式のパークポイントが1つ得られます。
+
+Perks taken: {0}
+= 取得済みのパーク: {0}
+
+This save doesn't name its traits, so they can't be edited.
+= このセーブには特性の名前がないため、編集できません。
+
+A character has three as a rule. Ticking one takes out its opposite.
+= 通常は3つです。チェックを入れると、反対の特性は外れます。
+
+These earn experience or belong to the story, so they are shown and not edited.
+= 経験値を持つ特性や物語に関わる特性のため、表示のみです。
+
+Family
+= 家族
+
+Spouse
+= 配偶者
+
+Concubine
+= 側室
+
+Betrothed
+= 婚約者
+
+Prowess
+= 武勇
+
+Health and stress
+= 健康とストレス
+
+Fertility
+= 生殖力
+
+Realm and dynasty
+= 領国と王朝
+
+Dread
+= 恐怖
+
+Herd
+= 家畜
+
+Merit
+= 功績
+
+Court grandeur
+= 宮廷の壮麗さ
+
+Prestige earned in total
+= 威信の累計
+
+Piety earned in total
+= 敬虔の累計
+
+Influence earned in total
+= 影響力の累計
+
+Renown earned in total
+= 名望の累計
+
+Lifestyle experience
+= 生活様式の経験値
+
+Inborn traits
+= 先天的な特性
+
+Lifestyle traits
+= 生活様式の特性
+
+Coping with stress
+= ストレスへの対処
+
+Illnesses and wounds
+= 病気と負傷
+
+Combat training
+= 戦闘訓練
+
+Looks
+= 容姿
+
+Other traits
+= その他の特性
+
+Government power
+= 政府権力
+
+War exhaustion
+= 厭戦度
+
+Religious influence
+= 宗教的影響力
+
+Purity
+= 純粋さ
+
+Righteousness
+= 正義
+
+Estate satisfaction
+= 身分の満足度
+
+Consort
+= 配偶君主
+
+Ruler and family
+= 統治者と家族
+
+Societal values
+= 社会的価値観
+
+Investment pool
+= 投資プール
+
+Infamy
+= 悪名
+
+Economy
+= 経済
+
+Political influence
+= 政治的影響力
+
+Military experience
+= 軍事経験
+
+Tyranny
+= 暴政
+
+Aggressive expansion
+= 攻撃的拡大
+
+Centralization
+= 中央集権
+
+Martial level
+= 軍事レベル
+
+Martial progress
+= 軍事の進行度
+
+Civic level
+= 市民レベル
+
+Civic progress
+= 市民の進行度
+
+Oratory level
+= 弁論レベル
+
+Oratory progress
+= 弁論の進行度
+
+Religious level
+= 宗教レベル
+
+Religious progress
+= 宗教の進行度
+
+Zeal
+= 熱意
+
+Prominence
+= 著名度
+
+Manpower and sailors count thousands: 0.3 is 300 men. Values the country doesn't have yet aren't in the save.
+= 人的資源と水兵は千人単位です。0.3は300人です。国がまだ持っていない値はセーブに含まれません。
+
+From 0 to 1: 0.5 is 50%.
+= 0から1までで、0.5は50%です。
+
+Abilities run from 0 to 100.
+= 能力は0から100までです。
+
+From −100 (fully the first of the two) to 100 (fully the second).
+= −100（完全に前者）から100（完全に後者）までです。
+
+Credit limit: {0}. A treasury below 0 is debt.
+= 信用限度額: {0}。国庫が0を下回ると負債になります。
+
+Researching: {0}
+= 研究中: {0}
+
+No technology has progress in this save yet.
+= このセーブではまだ進行中の技術がありません。
+
+Innovation already put into each technology.
+= 各技術にすでに投入された革新力です。
+
+Researched technologies: {0}
+= 研究済みの技術: {0}
+
+Manpower counts thousands. Stability runs from 0 to 100.
+= 人的資源は千人単位です。安定度は0から100までです。
 # src/game_ui/isaac.rs, src/games.rs
 
 Game screen: Eden tokens, win streaks, deaths and the other counters, every achievement, seen collectible and challenge by name, and each character's completion marks, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again
@@ -27653,12 +28124,6 @@ BALDUR.gam (BALDUR.SAV holds the areas)
 BISLPSP02124GRA-S00 (one file per save, in a numbered folder)
 = BISLPSP02124GRA-S00 (un fichier par sauvegarde, dans un dossier numéroté)
 
-Binary saves (the game's default, and ironman) are edited in place and stay binary, with names read from the save's own string table. Debug-mode text saves open too
-= Les sauvegardes binaires (par défaut dans le jeu, et ironman) sont modifiées sur place et restent binaires, avec les noms lus dans la table de chaînes de la sauvegarde. Les sauvegardes texte du mode debug s'ouvrent aussi
-
-Binary saves (the game's default, and ironman) are edited in place and stay binary; the game doesn't publish its field names, so most fields show as numbers unless you add a token file. Debug-mode text saves open with every name
-= Les sauvegardes binaires (par défaut dans le jeu, et ironman) sont modifiées sur place et restent binaires ; le jeu ne publie pas les noms de ses champs, donc la plupart des champs s'affichent sous forme de nombres, sauf si vous ajoutez un fichier de jetons. Les sauvegardes texte du mode debug s'ouvrent avec tous leurs noms
-
 Campaign<n>\\<slot>\\save.CSF (the player), <level>.level (each area)
 = Campaign<n>\<slot>\save.CSF (le joueur), <level>.level (chaque zone)
 
@@ -28981,9 +29446,6 @@ The save's SHA-1 checksum and zlib packing are handled, so the unpacked data can
 
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = 値の検索用に展開します (知っている数値を探してから変更します)。保存時に再び圧縮します
-
-Unpacked for Value search and packed again on save (the header, chunk layout and footer are kept). Players' gold and influence are on the Tree for the game versions that keep them in the known place. Checked on public sample saves for unpack and repack
-= 値の検索用に展開し、保存時に再び圧縮します (ヘッダー、チャンク構成、フッターは保たれます)。既知の位置にプレイヤーのゴールドと影響力を持つゲームバージョンでは、それらがツリーに表示されます。展開と再圧縮は公開サンプルのセーブで確認済みですが
 
 Unpacked for Value search: the RC4 encryption and zlib chunks are removed and put back, with the save's MD5 written again
 = 値の検索用に展開します: RC4 暗号化と zlib チャンクは取り除かれて元に戻され、セーブの MD5 は書き直されます
@@ -38229,6 +38691,27 @@ Game screen: money, renown and the count of every item by name in the inventory'
 
 # src/game_ui/stellaris.rs
 
+This empire has no research in the save.
+= この帝国の研究データはセーブにありません。
+
+Physics
+= 物理学
+
+Society
+= 社会学
+
+Engineering
+= 工学
+
+Nothing being researched
+= 研究中の技術なし
+
+Stored points
+= 備蓄ポイント
+
+A technology is finished when its progress reaches its cost. Stored points speed up research until they run out.
+= 技術は進捗がコストに達すると完了します。備蓄ポイントはなくなるまで研究を速めます。
+
 A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems.
 = 植民地のクラスは居住可能なクラスの間でのみ変更できます。恒星、ハビタット、リングワールドなど建造された特殊な天体はそのままです。居住性、地区、職業はゲームが自動で再計算します。資源を変えると、銀河にすでにある別の種類に置き換わります。ハイパーレーンは両端で追加・切断され、新しいレーンの長さは2つの星系の距離になります。
 
@@ -39001,9 +39484,6 @@ Baldur's Gate 3 save: the party summary is shown read-only.
 
 Larian save package: its game data is unpacked here and packed again, with the package checksum, when you save.
 = Larian のセーブパッケージ：ゲームデータはここで展開され、保存時にパッケージのチェックサムとともに再パックされます。
-
-Civilization VII save: unpacked for you and packed again on save. Where the save keeps its players' gold and influence in a known place they are on the Tree; any other number can be found with Value search.
-= Civilization VII のセーブ：自動で展開され、保存時に再パックされます。プレイヤーのゴールドと影響力が既知の場所にある場合はツリーに表示されます。それ以外の数値は値の検索で探せます。
 
 Unreal save with a length in front: unpacked for you and packed again on save.
 = 先頭に長さがある Unreal のセーブ：自動で展開され、保存時に再パックされます。

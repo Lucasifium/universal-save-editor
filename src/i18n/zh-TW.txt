@@ -747,6 +747,477 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜尋驅動器
 
+# src/formats.rs
+
+Civilization VII save: unpacked for you and packed again on save. Each civilization's gold and influence are on the game screen; any other number can be found with Value search.
+= 《文明 VII》存檔：自動解包，儲存時重新打包。每個文明的金幣和影響力在遊戲畫面上；其他數字可以用數值搜尋找到。
+
+# src/games.rs
+
+Game screen: every civilization's gold and influence, with its leader, who plays it, the turn, age, speed and map size. The packed game data is packed again on save
+= 遊戲畫面：每個文明的金幣和影響力，以及領袖、操控者、回合、時代、速度和地圖大小。壓縮的遊戲資料在儲存時會重新壓縮
+
+# src/fmt/civ5.rs
+
+Last turn
+= 最後回合
+
+Era
+= 時代
+
+Single player
+= 單人遊戲
+
+Multiplayer
+= 多人遊戲
+
+Hotseat
+= 熱座模式
+
+Domination
+= 征服
+
+Cultural
+= 文化
+
+Victory conditions
+= 勝利條件
+
+Game options
+= 遊戲選項
+
+Quick combat
+= 快速戰鬥
+
+Quick movement
+= 快速移動
+
+No barbarians
+= 無蠻族
+
+Raging barbarians
+= 狂暴蠻族
+
+No ancient ruins
+= 無古代遺跡
+
+No city razing
+= 禁止摧毀城市
+
+One-city challenge
+= 單城挑戰
+
+Allow policy saving
+= 允許保留政策
+
+Allow promotion saving
+= 允許保留晉升
+
+Complete kills
+= 完全消滅
+
+Always war
+= 永遠戰爭
+
+Always peace
+= 永遠和平
+
+No changing war or peace
+= 戰爭與和平不可更改
+
+New random seed
+= 新隨機種子
+
+Random personalities
+= 隨機性格
+
+No science
+= 無科技
+
+No policies
+= 無社會政策
+
+No happiness
+= 無幸福度
+
+No religion
+= 無宗教
+
+No espionage
+= 無間諜活動
+
+No World Congress
+= 無世界議會
+
+Simultaneous turns
+= 同時回合
+
+Dynamic turns
+= 動態回合
+
+Pitboss server
+= Pitboss 伺服器
+
+No start bias
+= 無起始偏好
+
+Turn timer
+= 回合計時器
+
+No tutorial
+= 無教學
+
+Culture overview hidden
+= 隱藏文化概覽
+
+Lock mods
+= 鎖定模組
+
+Gold shows from the fourth turn on, for games where every civilization's treasury can be told apart.
+= 從第四回合起，在能夠區分各文明國庫的遊戲中會顯示金幣。
+
+The game ends on its last turn only while the time victory is on. A last turn of 0 means there is no limit.
+= 只有啟用時間勝利時，遊戲才會在最後回合結束。最後回合為 0 表示沒有限制。
+
+What already happened in the game stays when an option changes.
+= 更改選項後，遊戲中已經發生的事情保持不變。
+
+Game screen: every civilization's gold, the last turn, the victory conditions and the game options (barbarians, city razing, policy saving and the rest). The packed game data is packed again on save
+= 遊戲介面：各文明的金幣、最後回合、勝利條件和遊戲選項（蠻族、摧毀城市、保留政策等）。壓縮的遊戲資料會在儲存時重新壓縮
+
+Game screen: your ruler's gold, prestige, piety, influence, renown, skills, health, stress, dread and lifestyle experience. Personality, education and inherited traits can be swapped or removed by name, for you, your spouses and your children. Ironman saves can be edited and stay ironman
+= 遊戲介面：統治者的金幣、威望、虔誠、影響力、聲望、能力、健康、壓力、恐懼和生活方式經驗。可以依名稱為自己、配偶和子女更換或移除性格、教育和遺傳特質。鐵人存檔可以編輯，並保持鐵人模式
+
+Game screen: the treasury, investment pool, infamy and the progress of each technology. Ironman saves can be edited and stay ironman. Fields outside this screen show as numbers
+= 遊戲介面：國庫、投資池、惡名和每項科技的進度。鐵人存檔可以編輯，並保持鐵人模式。此介面以外的欄位顯示為編號
+
+Game screen: gold, manpower, political influence, stability and the country's other values, technology levels, and the ruler's attributes. Ironman saves can be edited and stay ironman
+= 遊戲介面：金幣、人力、政治影響力、穩定度和國家的其他數值、科技等級，以及統治者的屬性。鐵人存檔可以編輯，並保持鐵人模式
+
+Game screen: gold, manpower, stability, prestige, estate satisfaction, societal values, and the abilities of your ruler, heir and consort. Ironman saves can be edited and stay ironman. Debug-mode text saves open too
+= 遊戲介面：金幣、人力、穩定度、威望、階層滿意度、社會價值觀，以及統治者、繼承人和配偶的能力。鐵人存檔可以編輯，並保持鐵人模式。除錯模式的文字存檔也能開啟
+
+# src/game_ui/screens2.rs
+
+Civilization VII
+= 文明VII
+
+AI
+= AI
+
+Gold and influence are whole numbers up to 8,000,000. Civilizations you haven't met yet are listed too.
+= 金幣和影響力為不超過 8,000,000 的整數。尚未遇到的文明也會列出。
+
+Calm every country
+= 安撫所有國家
+
+0 is calm. A country that has left the council shows −1 and stays out.
+= 0 表示平靜。已退出議會的國家顯示 −1，且不會回歸。
+
+Avatar Project
+= 化身計畫
+
+Fortress
+= 要塞
+
+Facility: {0}
+= 設施：{0}
+
+The progress bar is the sum of these. Set them to 0 to push the project back.
+= 進度條是這些數值的總和。設為 0 可讓計畫倒退。
+
+# src/game_ui/paradox.rs
+
+Abilities run from 0 to 6.
+= 能力範圍為 0 到 6。
+
+Generals and admirals
+= 將軍與海軍上將
+
+Maneuver
+= 機動
+
+Siege
+= 圍城
+
+From 0 to 6. A skill that is 0 isn't in the save, so it is left blank.
+= 範圍為 0 到 6。值為 0 時不在存檔中，因此留空。
+
+Technology levels run from 0 to 32.
+= 科技等級範圍為 0 到 32。
+
+Estate loyalty
+= 階層忠誠度
+
+In percent, from 0 to 100.
+= 以百分比計，範圍為 0 到 100。
+
+Crusader Kings III
+= Crusader Kings III
+
+Europa Universalis V save
+= 歐陸風雲 V 存檔
+
+Europa Universalis V
+= Europa Universalis V
+
+Victoria 3 save
+= 維多利亞 3 存檔
+
+Victoria 3
+= Victoria 3
+
+Imperator: Rome save
+= 大將軍：羅馬 存檔
+
+Imperator: Rome
+= Imperator: Rome
+
+Field marshal
+= 陸軍元帥
+
+Corps commander
+= 軍長
+
+Admiral
+= 海軍上將
+
+Commanders
+= 指揮官
+
+Nuclear bombs
+= 核彈
+
+Convoys
+= 運輸船
+
+Party popularity
+= 黨派支持率
+
+Planning or maneuvering
+= 計畫或機動
+
+Logistics or coordination
+= 後勤或協同
+
+Fuel storage holds {0}.
+= 燃料儲存上限為 {0}。
+
+In percent. Together they should make 100; now they make {0}.
+= 以百分比計。總和應為 100，現在是 {0}。
+
+The four skills are saved on their own, so raising the level doesn't raise them. Traits are shown, not edited.
+= 四項技能單獨儲存，提升等級不會提升它們。特質僅供檢視。
+
+These are the character's own points. Traits, perks, artifacts and the spouse add to them in the game.
+= 這是角色自身的點數。遊戲中還會加上特質、天賦、寶物和配偶的加成。
+
+Every 100 stress is one stress level, up to level 3 at 300. A value that is 0 isn't in the save and isn't listed. Health and fertility go on changing with age and traits.
+= 每 100 點壓力為一級，300 點時達到 3 級。為 0 的數值不在存檔中，因此不會列出。健康和生育力會繼續隨年齡和特質變化。
+
+Nothing here yet in this save.
+= 此存檔中這裡還沒有內容。
+
+The totals decide your levels of fame, devotion and dynasty splendor. Dread and court grandeur go up to 100.
+= 累計值決定你的名望、虔誠和宗族榮光等級。恐怖和宮廷威儀最高為 100。
+
+Every 1,000 points give one perk point in that lifestyle.
+= 每 1,000 點可在該生活方式中獲得一個天賦點。
+
+Perks taken: {0}
+= 已選天賦：{0}
+
+This save doesn't name its traits, so they can't be edited.
+= 此存檔沒有記錄特質名稱，因此無法編輯。
+
+A character has three as a rule. Ticking one takes out its opposite.
+= 角色通常有三個。勾選一個會移除與其相反的特質。
+
+These earn experience or belong to the story, so they are shown and not edited.
+= 這些特質會累積經驗或與劇情有關，因此僅顯示，不可編輯。
+
+Family
+= 家庭
+
+Spouse
+= 配偶
+
+Concubine
+= 妾室
+
+Betrothed
+= 訂婚對象
+
+Prowess
+= 勇武
+
+Health and stress
+= 健康與壓力
+
+Fertility
+= 生育力
+
+Realm and dynasty
+= 領地與宗族
+
+Dread
+= 恐怖
+
+Herd
+= 牧群
+
+Merit
+= 功績
+
+Court grandeur
+= 宮廷威儀
+
+Prestige earned in total
+= 累計威望
+
+Piety earned in total
+= 累計虔誠
+
+Influence earned in total
+= 累計影響力
+
+Renown earned in total
+= 累計聲望
+
+Lifestyle experience
+= 生活方式經驗
+
+Inborn traits
+= 先天特質
+
+Lifestyle traits
+= 生活方式特質
+
+Coping with stress
+= 應對壓力
+
+Illnesses and wounds
+= 疾病與傷勢
+
+Combat training
+= 戰鬥訓練
+
+Looks
+= 外貌
+
+Other traits
+= 其他特質
+
+Government power
+= 政府力量
+
+War exhaustion
+= 厭戰度
+
+Religious influence
+= 宗教影響力
+
+Purity
+= 純潔
+
+Righteousness
+= 正直
+
+Estate satisfaction
+= 階層滿意度
+
+Consort
+= 君主配偶
+
+Ruler and family
+= 統治者與家庭
+
+Societal values
+= 社會價值觀
+
+Investment pool
+= 投資池
+
+Infamy
+= 惡名
+
+Economy
+= 經濟
+
+Political influence
+= 政治影響力
+
+Military experience
+= 軍事經驗
+
+Tyranny
+= 暴政
+
+Aggressive expansion
+= 侵略擴張
+
+Centralization
+= 中央集權
+
+Martial level
+= 軍事等級
+
+Martial progress
+= 軍事進度
+
+Civic level
+= 公民等級
+
+Civic progress
+= 公民進度
+
+Oratory level
+= 演說等級
+
+Oratory progress
+= 演說進度
+
+Religious level
+= 宗教等級
+
+Religious progress
+= 宗教進度
+
+Zeal
+= 熱忱
+
+Prominence
+= 顯赫度
+
+Manpower and sailors count thousands: 0.3 is 300 men. Values the country doesn't have yet aren't in the save.
+= 人力和水手以千計：0.3 即 300 人。國家尚未擁有的數值不在存檔中。
+
+From 0 to 1: 0.5 is 50%.
+= 範圍為 0 到 1：0.5 即 50%。
+
+Abilities run from 0 to 100.
+= 能力範圍為 0 到 100。
+
+From −100 (fully the first of the two) to 100 (fully the second).
+= 從 −100（完全偏向前者）到 100（完全偏向後者）。
+
+Credit limit: {0}. A treasury below 0 is debt.
+= 信用額度：{0}。國庫低於 0 即為負債。
+
+Researching: {0}
+= 正在研究：{0}
+
+No technology has progress in this save yet.
+= 此存檔中還沒有任何科技取得進度。
+
+Innovation already put into each technology.
+= 已投入每項科技的創新力。
+
+Researched technologies: {0}
+= 已研究的科技：{0}
+
+Manpower counts thousands. Stability runs from 0 to 100.
+= 人力以千計。穩定度範圍為 0 到 100。
 # src/game_ui/isaac.rs, src/games.rs
 
 Game screen: Eden tokens, win streaks, deaths and the other counters, every achievement, seen collectible and challenge by name, and each character's completion marks, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again
@@ -27653,12 +28124,6 @@ BALDUR.gam (BALDUR.SAV holds the areas)
 BISLPSP02124GRA-S00 (one file per save, in a numbered folder)
 = BISLPSP02124GRA-S00（每個存檔一個檔案，位於編號資料夾中）
 
-Binary saves (the game's default, and ironman) are edited in place and stay binary, with names read from the save's own string table. Debug-mode text saves open too
-= 二進位存檔（遊戲預設格式及鐵人模式）會就地編輯並保持二進位格式，名稱讀取自存檔自帶的字串表。除錯模式的文字存檔也可以開啟
-
-Binary saves (the game's default, and ironman) are edited in place and stay binary; the game doesn't publish its field names, so most fields show as numbers unless you add a token file. Debug-mode text saves open with every name
-= 二進位存檔（遊戲預設格式及鐵人模式）會就地編輯並保持二進位格式；遊戲未公開其欄位名稱，因此除非新增令牌檔案，大多數字段只顯示為數字。除錯模式的文字存檔開啟時會顯示所有名稱
-
 Campaign<n>\\<slot>\\save.CSF (the player), <level>.level (each area)
 = Campaign<n>\<slot>\save.CSF（玩家），<level>.level（各區域）
 
@@ -28981,9 +29446,6 @@ The save's SHA-1 checksum and zlib packing are handled, so the unpacked data can
 
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = 會解包以供數值搜尋（查詢一個你知道的數字，然後修改它）；儲存時重新打包
-
-Unpacked for Value search and packed again on save (the header, chunk layout and footer are kept). Players' gold and influence are on the Tree for the game versions that keep them in the known place. Checked on public sample saves for unpack and repack
-= 會解包以供數值搜尋，並在儲存時重新打包（頭部、資料塊佈局和尾部都會保留）。對於將玩家金幣和影響力儲存在已知位置的遊戲版本，它們會顯示在樹狀檢視中。已在公開的樣本存檔上檢查解包和重新打包
 
 Unpacked for Value search: the RC4 encryption and zlib chunks are removed and put back, with the save's MD5 written again
 = 會解包以供數值搜尋：RC4 加密和 zlib 資料塊會被去除並重新套上，同時重新寫入存檔的 MD5
@@ -38236,6 +38698,27 @@ Game screen: money, renown and the count of every item by name in the inventory'
 
 # src/game_ui/stellaris.rs
 
+This empire has no research in the save.
+= 存檔中沒有該帝國的研究資料。
+
+Physics
+= 物理學
+
+Society
+= 社會學
+
+Engineering
+= 工程學
+
+Nothing being researched
+= 沒有正在研究的科技
+
+Stored points
+= 儲存的點數
+
+A technology is finished when its progress reaches its cost. Stored points speed up research until they run out.
+= 進度達到所需點數時，科技即完成。儲存的點數會加快研究，直到用完為止。
+
 A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems.
 = 殖民地只能在宜居類別之間更換類別；恆星、棲息地、環形世界及其他建造或特殊天體維持原樣。宜居度、區劃和職位由遊戲自行重新計算。更改礦藏會把它換成銀河中已有的另一種。超空間航道會在兩端同時新增或切斷；新航道的長度等於兩個星系之間的距離。
 
@@ -39008,9 +39491,6 @@ Baldur's Gate 3 save: the party summary is shown read-only.
 
 Larian save package: its game data is unpacked here and packed again, with the package checksum, when you save.
 = Larian 存檔包：遊戲資料在此解包，儲存時連同包校驗和重新打包。
-
-Civilization VII save: unpacked for you and packed again on save. Where the save keeps its players' gold and influence in a known place they are on the Tree; any other number can be found with Value search.
-= 文明 VII 存檔：已為你解包，儲存時重新打包。如果存檔把玩家的金幣和影響力放在已知位置，它們會顯示在樹中；其他數字可用數值搜尋找到。
 
 Unreal save with a length in front: unpacked for you and packed again on save.
 = 開頭帶長度的 Unreal 存檔：已為你解包，儲存時重新打包。

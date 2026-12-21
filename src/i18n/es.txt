@@ -747,6 +747,477 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Buscar de nuevo en las unidades
 
+# src/formats.rs
+
+Civilization VII save: unpacked for you and packed again on save. Each civilization's gold and influence are on the game screen; any other number can be found with Value search.
+= Partida de Civilization VII: se desempaqueta y se vuelve a empaquetar al guardar. El oro y la influencia de cada civilización están en la pantalla del juego; cualquier otro número se encuentra con la búsqueda de valores.
+
+# src/games.rs
+
+Game screen: every civilization's gold and influence, with its leader, who plays it, the turn, age, speed and map size. The packed game data is packed again on save
+= Pantalla del juego: el oro y la influencia de cada civilización, con su líder, quién la juega, el turno, la era, la velocidad y el tamaño del mapa. Los datos empaquetados se vuelven a empaquetar al guardar
+
+# src/fmt/civ5.rs
+
+Last turn
+= Último turno
+
+Era
+= Era
+
+Single player
+= Un jugador
+
+Multiplayer
+= Multijugador
+
+Hotseat
+= Por turnos en el mismo equipo
+
+Domination
+= Dominación
+
+Cultural
+= Cultural
+
+Victory conditions
+= Condiciones de victoria
+
+Game options
+= Opciones de partida
+
+Quick combat
+= Combate rápido
+
+Quick movement
+= Movimiento rápido
+
+No barbarians
+= Sin bárbaros
+
+Raging barbarians
+= Bárbaros enfurecidos
+
+No ancient ruins
+= Sin ruinas antiguas
+
+No city razing
+= Sin arrasar ciudades
+
+One-city challenge
+= Desafío de una ciudad
+
+Allow policy saving
+= Permitir guardar políticas
+
+Allow promotion saving
+= Permitir guardar ascensos
+
+Complete kills
+= Eliminación total
+
+Always war
+= Siempre en guerra
+
+Always peace
+= Siempre en paz
+
+No changing war or peace
+= Sin cambios de guerra o paz
+
+New random seed
+= Nueva semilla aleatoria
+
+Random personalities
+= Personalidades aleatorias
+
+No science
+= Sin ciencia
+
+No policies
+= Sin políticas
+
+No happiness
+= Sin felicidad
+
+No religion
+= Sin religión
+
+No espionage
+= Sin espionaje
+
+No World Congress
+= Sin Congreso Mundial
+
+Simultaneous turns
+= Turnos simultáneos
+
+Dynamic turns
+= Turnos dinámicos
+
+Pitboss server
+= Servidor Pitboss
+
+No start bias
+= Sin preferencia de inicio
+
+Turn timer
+= Límite de tiempo por turno
+
+No tutorial
+= Sin tutorial
+
+Culture overview hidden
+= Resumen de cultura oculto
+
+Lock mods
+= Bloquear mods
+
+Gold shows from the fourth turn on, for games where every civilization's treasury can be told apart.
+= El oro aparece desde el cuarto turno, en partidas donde se puede distinguir el tesoro de cada civilización.
+
+The game ends on its last turn only while the time victory is on. A last turn of 0 means there is no limit.
+= La partida solo acaba en el último turno si la victoria por tiempo está activada. Un último turno de 0 significa que no hay límite.
+
+What already happened in the game stays when an option changes.
+= Lo que ya ha pasado en la partida se mantiene al cambiar una opción.
+
+Game screen: every civilization's gold, the last turn, the victory conditions and the game options (barbarians, city razing, policy saving and the rest). The packed game data is packed again on save
+= Pantalla del juego: el oro de cada civilización, el último turno, las condiciones de victoria y las opciones de partida (bárbaros, arrasar ciudades, guardar políticas y demás). Los datos comprimidos se vuelven a comprimir al guardar
+
+Game screen: your ruler's gold, prestige, piety, influence, renown, skills, health, stress, dread and lifestyle experience. Personality, education and inherited traits can be swapped or removed by name, for you, your spouses and your children. Ironman saves can be edited and stay ironman
+= Pantalla del juego: oro, prestigio, piedad, influencia, renombre, habilidades, salud, estrés, temor y experiencia de estilo de vida de tu gobernante. Los rasgos de personalidad, educación y herencia se cambian o quitan por nombre, para ti, tus cónyuges y tus hijos. Las partidas Ironman se pueden editar y siguen siendo Ironman
+
+Game screen: the treasury, investment pool, infamy and the progress of each technology. Ironman saves can be edited and stay ironman. Fields outside this screen show as numbers
+= Pantalla del juego: el tesoro, el fondo de inversión, la infamia y el progreso de cada tecnología. Las partidas Ironman se pueden editar y siguen siendo Ironman. Los campos fuera de esta pantalla aparecen como números
+
+Game screen: gold, manpower, political influence, stability and the country's other values, technology levels, and the ruler's attributes. Ironman saves can be edited and stay ironman
+= Pantalla del juego: oro, recursos humanos, influencia política, estabilidad y los demás valores del país, niveles de tecnología y atributos del gobernante. Las partidas Ironman se pueden editar y siguen siendo Ironman
+
+Game screen: gold, manpower, stability, prestige, estate satisfaction, societal values, and the abilities of your ruler, heir and consort. Ironman saves can be edited and stay ironman. Debug-mode text saves open too
+= Pantalla del juego: oro, recursos humanos, estabilidad, prestigio, satisfacción de los estamentos, valores sociales y las capacidades de tu gobernante, heredero y consorte. Las partidas Ironman se pueden editar y siguen siendo Ironman. También se abren las partidas de texto del modo debug
+
+# src/game_ui/screens2.rs
+
+Civilization VII
+= Civilization VII
+
+AI
+= IA
+
+Gold and influence are whole numbers up to 8,000,000. Civilizations you haven't met yet are listed too.
+= El oro y la influencia son números enteros hasta 8.000.000. También aparecen las civilizaciones que aún no has encontrado.
+
+Calm every country
+= Calmar todos los países
+
+0 is calm. A country that has left the council shows −1 and stays out.
+= 0 es calma. Un país que ha dejado el consejo muestra −1 y sigue fuera.
+
+Avatar Project
+= Proyecto Avatar
+
+Fortress
+= Fortaleza
+
+Facility: {0}
+= Instalación: {0}
+
+The progress bar is the sum of these. Set them to 0 to push the project back.
+= La barra de progreso es la suma de estos valores. Ponlos a 0 para retrasar el proyecto.
+
+# src/game_ui/paradox.rs
+
+Abilities run from 0 to 6.
+= Las habilidades van de 0 a 6.
+
+Generals and admirals
+= Generales y almirantes
+
+Maneuver
+= Maniobra
+
+Siege
+= Asedio
+
+From 0 to 6. A skill that is 0 isn't in the save, so it is left blank.
+= De 0 a 6. Un valor 0 no está en la partida, por eso queda en blanco.
+
+Technology levels run from 0 to 32.
+= Los niveles de tecnología van de 0 a 32.
+
+Estate loyalty
+= Lealtad de los estamentos
+
+In percent, from 0 to 100.
+= En porcentaje, de 0 a 100.
+
+Crusader Kings III
+= Crusader Kings III
+
+Europa Universalis V save
+= Partida de Europa Universalis V
+
+Europa Universalis V
+= Europa Universalis V
+
+Victoria 3 save
+= Partida de Victoria 3
+
+Victoria 3
+= Victoria 3
+
+Imperator: Rome save
+= Partida de Imperator: Rome
+
+Imperator: Rome
+= Imperator: Rome
+
+Field marshal
+= Mariscal de campo
+
+Corps commander
+= Comandante de cuerpo
+
+Admiral
+= Almirante
+
+Commanders
+= Comandantes
+
+Nuclear bombs
+= Bombas nucleares
+
+Convoys
+= Convoyes
+
+Party popularity
+= Popularidad de los partidos
+
+Planning or maneuvering
+= Planificación o maniobra
+
+Logistics or coordination
+= Logística o coordinación
+
+Fuel storage holds {0}.
+= El depósito de combustible admite {0}.
+
+In percent. Together they should make 100; now they make {0}.
+= En porcentaje. Juntos deben sumar 100; ahora suman {0}.
+
+The four skills are saved on their own, so raising the level doesn't raise them. Traits are shown, not edited.
+= Las cuatro habilidades se guardan por separado, así que subir el nivel no las sube. Los rasgos se muestran, no se editan.
+
+These are the character's own points. Traits, perks, artifacts and the spouse add to them in the game.
+= Son los puntos propios del personaje. En el juego se suman los de rasgos, ventajas, artefactos y cónyuge.
+
+Every 100 stress is one stress level, up to level 3 at 300. A value that is 0 isn't in the save and isn't listed. Health and fertility go on changing with age and traits.
+= Cada 100 de estrés es un nivel de estrés, hasta el nivel 3 con 300. Un valor de 0 no está en la partida y no aparece. La salud y la fertilidad siguen cambiando con la edad y los rasgos.
+
+Nothing here yet in this save.
+= Aún no hay nada aquí en esta partida.
+
+The totals decide your levels of fame, devotion and dynasty splendor. Dread and court grandeur go up to 100.
+= Los totales deciden tus niveles de fama, devoción y esplendor dinástico. El temor y la grandeza de la corte llegan a 100.
+
+Every 1,000 points give one perk point in that lifestyle.
+= Cada 1000 puntos dan un punto de ventaja en ese estilo de vida.
+
+Perks taken: {0}
+= Ventajas elegidas: {0}
+
+This save doesn't name its traits, so they can't be edited.
+= Esta partida no nombra sus rasgos, así que no se pueden editar.
+
+A character has three as a rule. Ticking one takes out its opposite.
+= Un personaje suele tener tres. Al marcar uno se quita su opuesto.
+
+These earn experience or belong to the story, so they are shown and not edited.
+= Estos ganan experiencia o pertenecen a la historia, así que se muestran pero no se editan.
+
+Family
+= Familia
+
+Spouse
+= Cónyuge
+
+Concubine
+= Concubina
+
+Betrothed
+= Prometido
+
+Prowess
+= Destreza
+
+Health and stress
+= Salud y estrés
+
+Fertility
+= Fertilidad
+
+Realm and dynasty
+= Reino y dinastía
+
+Dread
+= Temor
+
+Herd
+= Rebaño
+
+Merit
+= Mérito
+
+Court grandeur
+= Grandeza de la corte
+
+Prestige earned in total
+= Prestigio total obtenido
+
+Piety earned in total
+= Piedad total obtenida
+
+Influence earned in total
+= Influencia total obtenida
+
+Renown earned in total
+= Renombre total obtenido
+
+Lifestyle experience
+= Experiencia de estilo de vida
+
+Inborn traits
+= Rasgos congénitos
+
+Lifestyle traits
+= Rasgos de estilo de vida
+
+Coping with stress
+= Cómo afronta el estrés
+
+Illnesses and wounds
+= Enfermedades y heridas
+
+Combat training
+= Entrenamiento de combate
+
+Looks
+= Apariencia
+
+Other traits
+= Otros rasgos
+
+Government power
+= Poder del gobierno
+
+War exhaustion
+= Agotamiento bélico
+
+Religious influence
+= Influencia religiosa
+
+Purity
+= Pureza
+
+Righteousness
+= Rectitud
+
+Estate satisfaction
+= Satisfacción de los estamentos
+
+Consort
+= Consorte
+
+Ruler and family
+= Gobernante y familia
+
+Societal values
+= Valores sociales
+
+Investment pool
+= Fondo de inversión
+
+Infamy
+= Infamia
+
+Economy
+= Economía
+
+Political influence
+= Influencia política
+
+Military experience
+= Experiencia militar
+
+Tyranny
+= Tiranía
+
+Aggressive expansion
+= Expansión agresiva
+
+Centralization
+= Centralización
+
+Martial level
+= Nivel marcial
+
+Martial progress
+= Progreso marcial
+
+Civic level
+= Nivel cívico
+
+Civic progress
+= Progreso cívico
+
+Oratory level
+= Nivel de oratoria
+
+Oratory progress
+= Progreso de oratoria
+
+Religious level
+= Nivel religioso
+
+Religious progress
+= Progreso religioso
+
+Zeal
+= Celo
+
+Prominence
+= Prominencia
+
+Manpower and sailors count thousands: 0.3 is 300 men. Values the country doesn't have yet aren't in the save.
+= Los efectivos y marineros se cuentan en miles: 0,3 son 300 hombres. Los valores que el país aún no tiene no están en la partida.
+
+From 0 to 1: 0.5 is 50%.
+= De 0 a 1: 0,5 es el 50 %.
+
+Abilities run from 0 to 100.
+= Las habilidades van de 0 a 100.
+
+From −100 (fully the first of the two) to 100 (fully the second).
+= De −100 (del todo el primero de los dos) a 100 (del todo el segundo).
+
+Credit limit: {0}. A treasury below 0 is debt.
+= Límite de crédito: {0}. Un tesoro por debajo de 0 es deuda.
+
+Researching: {0}
+= Investigando: {0}
+
+No technology has progress in this save yet.
+= Ninguna tecnología tiene progreso aún en esta partida.
+
+Innovation already put into each technology.
+= Innovación ya invertida en cada tecnología.
+
+Researched technologies: {0}
+= Tecnologías investigadas: {0}
+
+Manpower counts thousands. Stability runs from 0 to 100.
+= Los efectivos se cuentan en miles. La estabilidad va de 0 a 100.
 # src/game_ui/isaac.rs, src/games.rs
 
 Game screen: Eden tokens, win streaks, deaths and the other counters, every achievement, seen collectible and challenge by name, and each character's completion marks, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again
@@ -27666,12 +28137,6 @@ BALDUR.gam (BALDUR.SAV holds the areas)
 BISLPSP02124GRA-S00 (one file per save, in a numbered folder)
 = BISLPSP02124GRA-S00 (un archivo por partida, en una carpeta numerada)
 
-Binary saves (the game's default, and ironman) are edited in place and stay binary, with names read from the save's own string table. Debug-mode text saves open too
-= Las partidas binarias (las predeterminadas del juego y las de ironman) se editan en el sitio y siguen siendo binarias, con los nombres leídos de la propia tabla de cadenas de la partida. También se abren las partidas de texto del modo de depuración
-
-Binary saves (the game's default, and ironman) are edited in place and stay binary; the game doesn't publish its field names, so most fields show as numbers unless you add a token file. Debug-mode text saves open with every name
-= Las partidas binarias (las predeterminadas del juego y las de ironman) se editan en el sitio y siguen siendo binarias; el juego no publica los nombres de sus campos, así que la mayoría de los campos se muestran como números salvo que añada un archivo de tokens. Las partidas de texto del modo de depuración se abren con todos los nombres
-
 Campaign<n>\\<slot>\\save.CSF (the player), <level>.level (each area)
 = Campaign<n>\<slot>\save.CSF (el jugador), <level>.level (cada área)
 
@@ -28994,9 +29459,6 @@ The save's SHA-1 checksum and zlib packing are handled, so the unpacked data can
 
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = Desempaquetado para la Búsqueda de valores (encuentre un número que conozca y luego cámbielo); se vuelve a empaquetar al guardar
-
-Unpacked for Value search and packed again on save (the header, chunk layout and footer are kept). Players' gold and influence are on the Tree for the game versions that keep them in the known place. Checked on public sample saves for unpack and repack
-= Desempaquetado para la Búsqueda de valores y vuelto a empaquetar al guardar (se conservan la cabecera, la estructura de fragmentos y el pie). El oro y la influencia de los jugadores están en el Árbol para las versiones del juego que los guardan en el lugar conocido. Comprobado con partidas de muestra públicas en cuanto a desempaquetar y volver a empaquetar
 
 Unpacked for Value search: the RC4 encryption and zlib chunks are removed and put back, with the save's MD5 written again
 = Desempaquetado para la Búsqueda de valores: el cifrado RC4 y los fragmentos zlib se quitan y se vuelven a poner, con el MD5 de la partida reescrito
@@ -38242,6 +38704,27 @@ Game screen: money, renown and the count of every item by name in the inventory'
 
 # src/game_ui/stellaris.rs
 
+This empire has no research in the save.
+= Este imperio no tiene investigación en la partida.
+
+Physics
+= Física
+
+Society
+= Sociedad
+
+Engineering
+= Ingeniería
+
+Nothing being researched
+= Nada en investigación
+
+Stored points
+= Puntos almacenados
+
+A technology is finished when its progress reaches its cost. Stored points speed up research until they run out.
+= Una tecnología se completa cuando su progreso alcanza su coste. Los puntos almacenados aceleran la investigación hasta que se agotan.
+
 A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems.
 = Una colonia solo puede cambiar entre clases habitables; las estrellas, hábitats, mundos anillo y otros cuerpos construidos o especiales conservan la suya. El juego recalcula por sí mismo la habitabilidad, los distritos y los empleos. Cambiar un depósito lo sustituye por otro tipo que ya existe en la galaxia. Una hiperruta se añade o se corta en ambos extremos; una nueva mide la distancia entre los dos sistemas.
 
@@ -39014,9 +39497,6 @@ Baldur's Gate 3 save: the party summary is shown read-only.
 
 Larian save package: its game data is unpacked here and packed again, with the package checksum, when you save.
 = Paquete de partida de Larian: sus datos de juego se desempaquetan aquí y se vuelven a empaquetar, con la suma de comprobación del paquete, al guardar.
-
-Civilization VII save: unpacked for you and packed again on save. Where the save keeps its players' gold and influence in a known place they are on the Tree; any other number can be found with Value search.
-= Partida de Civilization VII: desempaquetada por ti y empaquetada de nuevo al guardar. Donde la partida guarda el oro y la influencia de los jugadores en un lugar conocido, están en el Árbol; cualquier otro número se encuentra con la búsqueda de valores.
 
 Unreal save with a length in front: unpacked for you and packed again on save.
 = Partida de Unreal con una longitud delante: desempaquetada por ti y empaquetada de nuevo al guardar.
