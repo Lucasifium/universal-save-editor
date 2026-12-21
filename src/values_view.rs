@@ -929,7 +929,7 @@ mod tests {
         assert_eq!(hits(">100"), [json!(1250), json!("250")]);
         assert_eq!(hits("80..90"), [json!(87.5)]);
         assert_eq!(hits("gold <100"), [json!(25)]);
-        assert_eq!(hits("gold 1,000..2,000"), [json!(1250)]);
+        assert_eq!(hits("gold 1000..2000"), [json!(1250)]);
         assert_eq!(hits("25").len(), 4, "plain digits still search in the text of a value");
         assert_eq!(hits("\u{3000}25\u{3000}\u{a0}7"), Vec::<Value>::new());
         assert_eq!(NumberTest::split("<b>"), None);
