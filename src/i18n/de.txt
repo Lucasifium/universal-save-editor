@@ -747,6 +747,663 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Laufwerke erneut durchsuchen
 
+# src/formats.rs
+
+Civilization VII save: unpacked for you and packed again on save. Each civilization's gold and influence are on the game screen; any other number can be found with Value search.
+= Civilization-VII-Spielstand: für Sie entpackt und beim Speichern wieder gepackt. Gold und Einfluss jeder Zivilisation stehen auf dem Spielbildschirm; jede andere Zahl findet die Wertsuche.
+
+# src/games.rs
+
+Game screen: every civilization's gold and influence, with its leader, who plays it, the turn, age, speed and map size. The packed game data is packed again on save
+= Spielbildschirm: Gold und Einfluss jeder Zivilisation mit Anführer und Spieler, dazu Runde, Zeitalter, Geschwindigkeit und Kartengröße. Die gepackten Spieldaten werden beim Speichern wieder gepackt
+
+# src/fmt/civ5.rs
+
+Last turn
+= Letzte Runde
+
+Era
+= Zeitalter
+
+Single player
+= Einzelspieler
+
+Multiplayer
+= Mehrspieler
+
+Hotseat
+= Hotseat
+
+Domination
+= Eroberung
+
+Cultural
+= Kultur
+
+Victory conditions
+= Siegbedingungen
+
+Game options
+= Spieloptionen
+
+Quick combat
+= Schneller Kampf
+
+Quick movement
+= Schnelle Bewegung
+
+No barbarians
+= Keine Barbaren
+
+Raging barbarians
+= Wütende Barbaren
+
+No ancient ruins
+= Keine antiken Ruinen
+
+No city razing
+= Keine Zerstörung von Städten
+
+One-city challenge
+= Ein-Stadt-Herausforderung
+
+Allow policy saving
+= Sozialpolitiken aufsparen
+
+Allow promotion saving
+= Beförderungen aufsparen
+
+Complete kills
+= Vollständige Vernichtung
+
+Always war
+= Immer Krieg
+
+Always peace
+= Immer Frieden
+
+No changing war or peace
+= Krieg und Frieden bleiben unverändert
+
+New random seed
+= Neuer Zufallsstartwert
+
+Random personalities
+= Zufällige Persönlichkeiten
+
+No science
+= Keine Wissenschaft
+
+No policies
+= Keine Sozialpolitiken
+
+No happiness
+= Keine Zufriedenheit
+
+No religion
+= Keine Religion
+
+No espionage
+= Keine Spionage
+
+No World Congress
+= Kein Weltkongress
+
+Simultaneous turns
+= Gleichzeitige Runden
+
+Dynamic turns
+= Dynamische Runden
+
+Pitboss server
+= Pitboss-Server
+
+No start bias
+= Keine Startpräferenz
+
+Turn timer
+= Rundenzeitbegrenzung
+
+No tutorial
+= Kein Tutorial
+
+Culture overview hidden
+= Kulturübersicht ausgeblendet
+
+Lock mods
+= Mods sperren
+
+Gold shows from the fourth turn on, for games where every civilization's treasury can be told apart.
+= Gold erscheint ab der vierten Runde, wenn sich die Staatskasse jeder Zivilisation eindeutig zuordnen lässt.
+
+The game ends on its last turn only while the time victory is on. A last turn of 0 means there is no limit.
+= Das Spiel endet nur dann in der letzten Runde, wenn der Zeitsieg aktiv ist. Eine letzte Runde von 0 bedeutet: keine Begrenzung.
+
+What already happened in the game stays when an option changes.
+= Was im Spiel schon geschehen ist, bleibt bestehen, wenn sich eine Option ändert.
+
+Game screen: every civilization's gold, the last turn, the victory conditions and the game options (barbarians, city razing, policy saving and the rest). The packed game data is packed again on save
+= Spielansicht: das Gold jeder Zivilisation, die letzte Runde, die Siegbedingungen und die Spieloptionen (Barbaren, Zerstörung von Städten, Aufsparen von Sozialpolitiken und weitere). Die gepackten Spieldaten werden beim Speichern wieder gepackt
+
+Game screen: your ruler's gold, prestige, piety, influence, renown, skills, health, stress, dread and lifestyle experience. Personality, education and inherited traits can be swapped or removed by name, for you, your spouses and your children. Ironman saves can be edited and stay ironman
+= Spielansicht: Gold, Prestige, Frömmigkeit, Einfluss, Ansehen, Fähigkeiten, Gesundheit, Stress, Furcht und Lebensstil-Erfahrung deines Herrschers. Persönlichkeits-, Bildungs- und Erbmerkmale lassen sich nach Namen tauschen oder entfernen, bei dir, deinen Ehepartnern und deinen Kindern. Ironman-Spielstände lassen sich bearbeiten und bleiben Ironman
+
+Game screen: the treasury, investment pool, infamy and the progress of each technology. Ironman saves can be edited and stay ironman. Fields outside this screen show as numbers
+= Spielansicht: Staatskasse, Investitionspool, Verrufenheit und der Fortschritt jeder Technologie. Ironman-Spielstände lassen sich bearbeiten und bleiben Ironman. Felder außerhalb dieser Ansicht erscheinen als Nummern
+
+Game screen: gold, manpower, political influence, stability and the country's other values, technology levels, and the ruler's attributes. Ironman saves can be edited and stay ironman
+= Spielansicht: Gold, Mannstärke, politischer Einfluss, Stabilität und die übrigen Werte des Landes, Technologiestufen und die Attribute des Herrschers. Ironman-Spielstände lassen sich bearbeiten und bleiben Ironman
+
+Game screen: gold, manpower, stability, prestige, estate satisfaction, societal values, and the abilities of your ruler, heir and consort. Ironman saves can be edited and stay ironman. Debug-mode text saves open too
+= Spielansicht: Gold, Mannstärke, Stabilität, Prestige, Zufriedenheit der Stände, gesellschaftliche Werte und die Fähigkeiten von Herrscher, Erbe und Gemahl. Ironman-Spielstände lassen sich bearbeiten und bleiben Ironman. Textspielstände aus dem Debug-Modus öffnen sich auch
+
+# src/game_ui/screens2.rs
+
+Civilization VII
+= Civilization VII
+
+AI
+= KI
+
+Gold and influence are whole numbers up to 8,000,000. Civilizations you haven't met yet are listed too.
+= Gold und Einfluss sind ganze Zahlen bis 8.000.000. Zivilisationen, denen Sie noch nicht begegnet sind, stehen ebenfalls in der Liste.
+
+Calm every country
+= Alle Länder beruhigen
+
+0 is calm. A country that has left the council shows −1 and stays out.
+= 0 ist ruhig. Ein Land, das den Rat verlassen hat, zeigt −1 und bleibt draußen.
+
+Avatar Project
+= Avatar-Projekt
+
+Fortress
+= Festung
+
+Facility: {0}
+= Einrichtung: {0}
+
+The progress bar is the sum of these. Set them to 0 to push the project back.
+= Der Fortschrittsbalken ist die Summe dieser Werte. Setze sie auf 0, um das Projekt zurückzuwerfen.
+
+# src/game_ui/paradox.rs
+
+Abilities run from 0 to 6.
+= Fähigkeiten reichen von 0 bis 6.
+
+Generals and admirals
+= Generäle und Admirale
+
+Maneuver
+= Manöver
+
+Siege
+= Belagerung
+
+From 0 to 6. A skill that is 0 isn't in the save, so it is left blank.
+= Von 0 bis 6. Ein Wert von 0 steht nicht im Spielstand und bleibt daher leer.
+
+Technology levels run from 0 to 32.
+= Technologiestufen reichen von 0 bis 32.
+
+Estate loyalty
+= Loyalität der Stände
+
+In percent, from 0 to 100.
+= In Prozent, von 0 bis 100.
+
+Crusader Kings III
+= Crusader Kings III
+
+Europa Universalis V save
+= Europa Universalis V-Spielstand
+
+Europa Universalis V
+= Europa Universalis V
+
+Victoria 3 save
+= Victoria 3-Spielstand
+
+Victoria 3
+= Victoria 3
+
+Imperator: Rome save
+= Imperator: Rome-Spielstand
+
+Imperator: Rome
+= Imperator: Rome
+
+Field marshal
+= Feldmarschall
+
+Corps commander
+= Korpskommandeur
+
+Admiral
+= Admiral
+
+Commanders
+= Befehlshaber
+
+Nuclear bombs
+= Atombomben
+
+Convoys
+= Konvois
+
+Party popularity
+= Beliebtheit der Parteien
+
+Planning or maneuvering
+= Planung oder Manövrieren
+
+Logistics or coordination
+= Logistik oder Koordination
+
+Fuel storage holds {0}.
+= Das Treibstofflager fasst {0}.
+
+In percent. Together they should make 100; now they make {0}.
+= In Prozent. Zusammen sollten sie 100 ergeben, jetzt sind es {0}.
+
+The four skills are saved on their own, so raising the level doesn't raise them. Traits are shown, not edited.
+= Die vier Fähigkeiten werden einzeln gespeichert, eine höhere Stufe hebt sie also nicht an. Eigenschaften werden nur angezeigt.
+
+These are the character's own points. Traits, perks, artifacts and the spouse add to them in the game.
+= Das sind die eigenen Punkte der Figur. Eigenschaften, Vorzüge, Artefakte und der Ehepartner kommen im Spiel hinzu.
+
+Every 100 stress is one stress level, up to level 3 at 300. A value that is 0 isn't in the save and isn't listed. Health and fertility go on changing with age and traits.
+= Je 100 Stress ergeben eine Stressstufe, bis Stufe 3 bei 300. Ein Wert von 0 steht nicht im Spielstand und wird nicht aufgeführt. Gesundheit und Fruchtbarkeit ändern sich weiter mit Alter und Eigenschaften.
+
+Nothing here yet in this save.
+= In diesem Spielstand ist hier noch nichts.
+
+The totals decide your levels of fame, devotion and dynasty splendor. Dread and court grandeur go up to 100.
+= Die Gesamtwerte bestimmen deine Stufen für Ruhm, Hingabe und dynastische Pracht. Schrecken und Hofpracht gehen bis 100.
+
+Every 1,000 points give one perk point in that lifestyle.
+= Je 1.000 Punkte geben einen Vorzugspunkt in diesem Lebensstil.
+
+Perks taken: {0}
+= Gewählte Vorzüge: {0}
+
+This save doesn't name its traits, so they can't be edited.
+= Dieser Spielstand nennt seine Eigenschaften nicht, daher lassen sie sich nicht ändern.
+
+A character has three as a rule. Ticking one takes out its opposite.
+= Eine Figur hat in der Regel drei. Ein Haken entfernt das Gegenteil.
+
+These earn experience or belong to the story, so they are shown and not edited.
+= Diese sammeln Erfahrung oder gehören zur Geschichte, daher werden sie nur angezeigt.
+
+Family
+= Familie
+
+Spouse
+= Ehepartner
+
+Concubine
+= Konkubine
+
+Betrothed
+= Verlobt
+
+Prowess
+= Kampfkunst
+
+Health and stress
+= Gesundheit und Stress
+
+Fertility
+= Fruchtbarkeit
+
+Realm and dynasty
+= Reich und Dynastie
+
+Dread
+= Schrecken
+
+Herd
+= Herde
+
+Merit
+= Verdienst
+
+Court grandeur
+= Hofpracht
+
+Prestige earned in total
+= Prestige insgesamt
+
+Piety earned in total
+= Frömmigkeit insgesamt
+
+Influence earned in total
+= Einfluss insgesamt
+
+Renown earned in total
+= Ansehen insgesamt
+
+Lifestyle experience
+= Lebensstil-Erfahrung
+
+Inborn traits
+= Angeborene Eigenschaften
+
+Lifestyle traits
+= Lebensstil-Eigenschaften
+
+Coping with stress
+= Umgang mit Stress
+
+Illnesses and wounds
+= Krankheiten und Wunden
+
+Combat training
+= Kampfausbildung
+
+Looks
+= Aussehen
+
+Other traits
+= Andere Eigenschaften
+
+Government power
+= Regierungsmacht
+
+War exhaustion
+= Kriegsmüdigkeit
+
+Religious influence
+= Religiöser Einfluss
+
+Purity
+= Reinheit
+
+Righteousness
+= Rechtschaffenheit
+
+Estate satisfaction
+= Zufriedenheit der Stände
+
+Consort
+= Gemahl
+
+Ruler and family
+= Herrscher und Familie
+
+Societal values
+= Gesellschaftliche Werte
+
+Investment pool
+= Investitionspool
+
+Infamy
+= Verrufenheit
+
+Economy
+= Wirtschaft
+
+Political influence
+= Politischer Einfluss
+
+Military experience
+= Militärerfahrung
+
+Tyranny
+= Tyrannei
+
+Aggressive expansion
+= Aggressive Expansion
+
+Centralization
+= Zentralisierung
+
+Martial level
+= Kriegskunst-Stufe
+
+Martial progress
+= Kriegskunst-Fortschritt
+
+Civic level
+= Bürgerkunde-Stufe
+
+Civic progress
+= Bürgerkunde-Fortschritt
+
+Oratory level
+= Redekunst-Stufe
+
+Oratory progress
+= Redekunst-Fortschritt
+
+Religious level
+= Religions-Stufe
+
+Religious progress
+= Religions-Fortschritt
+
+Zeal
+= Eifer
+
+Prominence
+= Prominenz
+
+Manpower and sailors count thousands: 0.3 is 300 men. Values the country doesn't have yet aren't in the save.
+= Mannstärke und Matrosen zählen in Tausenden: 0,3 sind 300 Mann. Werte, die das Land noch nicht hat, stehen nicht im Spielstand.
+
+From 0 to 1: 0.5 is 50%.
+= Von 0 bis 1: 0,5 sind 50 %.
+
+Abilities run from 0 to 100.
+= Fähigkeiten reichen von 0 bis 100.
+
+From −100 (fully the first of the two) to 100 (fully the second).
+= Von −100 (ganz der erste der beiden) bis 100 (ganz der zweite).
+
+Credit limit: {0}. A treasury below 0 is debt.
+= Kreditrahmen: {0}. Eine Staatskasse unter 0 bedeutet Schulden.
+
+Researching: {0}
+= Wird erforscht: {0}
+
+No technology has progress in this save yet.
+= In diesem Spielstand hat noch keine Technologie Fortschritt.
+
+Innovation already put into each technology.
+= Innovation, die bereits in jede Technologie geflossen ist.
+
+Researched technologies: {0}
+= Erforschte Technologien: {0}
+
+Manpower counts thousands. Stability runs from 0 to 100.
+= Die Mannstärke zählt in Tausenden. Stabilität reicht von 0 bis 100.
+# src/game_ui/isaac.rs, src/games.rs
+
+Game screen: Eden tokens, win streaks, deaths and the other counters, every achievement, seen collectible and challenge by name, and each character's completion marks, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again
+= Spielbildschirm: Eden-Marken, Siegesserien, Tode und die übrigen Zähler, alle Erfolge, gesehenen Sammelobjekte und Herausforderungen mit Namen sowie die Abschlussmarken jeder Figur, für Rebirth, Afterbirth, Afterbirth+ und Repentance. Die Prüfsumme des Spielstands wird neu geschrieben
+
+# src/game_ui/isaac.rs
+
+Basement
+= Keller
+
+Complete every challenge
+= Alle Herausforderungen abschließen
+
+Completion marks
+= Abschlussmarken
+
+Fills the Collection page of the stats menu.
+= Füllt die Sammlungsseite im Statistikmenü.
+
+Get every completion mark
+= Alle Abschlussmarken holen
+
+Gives every character every mark on hard, and Greedier for Greed mode. What the marks unlock is on the Achievements tab.
+= Gibt jeder Figur jede Marke auf „Schwer“ und im Gier-Modus Greedier. Was die Marken freischalten, steht im Tab „Erfolge“.
+
+Greedier
+= Greedier
+
+Mark every collectible as seen
+= Alle Sammelobjekte als gesehen markieren
+
+Not done
+= Nicht geschafft
+
+The Binding of Isaac
+= The Binding of Isaac
+
+The Binding of Isaac: Rebirth
+= The Binding of Isaac: Rebirth
+
+Ticks every achievement in the save, so every character, item and floor they unlock is available.
+= Hakt alle Erfolge im Spielstand ab, sodass alle Figuren, Gegenstände und Ebenen verfügbar sind, die sie freischalten.
+
+Ticks every challenge as done.
+= Hakt jede Herausforderung als geschafft ab.
+
+Unlock every achievement
+= Alle Erfolge freischalten
+
+Mom's Heart kills
+= Mom's Heart besiegt
+
+Pills eaten
+= Geschluckte Pillen
+
+Arcades entered
+= Besuchte Spielhallen
+
+Blood donations
+= Blutspenden
+
+Angel deals taken
+= Angenommene Engelsangebote
+
+Devil deals taken
+= Angenommene Teufelspakte
+
+# src/game_ui/balatro.rs, src/game_ui/spire.rs
+
+Add a card
+= Karte hinzufügen
+
+Add a card…
+= Karte hinzufügen…
+
+Add a relic
+= Relikt hinzufügen
+
+Add a relic…
+= Relikt hinzufügen…
+
+All suits
+= Alle Farben
+
+Card suit
+= Kartenfarbe
+
+Cards drawn each turn
+= Gezogene Karten pro Zug
+
+Cards: {0}
+= Karten: {0}
+
+Choose…
+= Auswählen…
+
+Counter
+= Zähler
+
+Discard pile
+= Ablagestapel
+
+Draw pile
+= Nachziehstapel
+
+In play
+= Im Spiel
+
+Edition
+= Edition
+
+Enhancement
+= Verbesserung
+
+Seal
+= Siegel
+
+No edition
+= Keine Edition
+
+No seal
+= Kein Siegel
+
+Set all {0} cards shown to
+= Alle {0} gezeigten Karten setzen auf
+
+Sells for
+= Verkaufswert
+
+Stickers
+= Sticker
+
+Eternal
+= Ewig
+
+Perishable
+= Verderblich
+
+Rental
+= Gemietet
+
+Empty slot
+= Leerer Platz
+
+Energy each turn
+= Energie pro Zug
+
+Orb slots
+= Sphärenplätze
+
+Relics: {0}
+= Relikte: {0}
+
+Upgrade the whole deck
+= Ganzes Deck verbessern
+
+Upgrades every card that isn't upgraded yet. Curses and statuses stay as they are.
+= Verbessert jede Karte, die noch nicht verbessert ist. Flüche und Statuskarten bleiben, wie sie sind.
+
+Every card is already upgraded.
+= Alle Karten sind schon verbessert.
+
+Most cards take one upgrade. Searing Blow can be upgraded any number of times.
+= Die meisten Karten lassen sich einmal verbessern. Searing Blow geht beliebig oft.
+
+What a relic gives when you pick it up (max HP, gold, extra energy) isn't added with it. Set those yourself on the other tabs.
+= Was ein Relikt beim Aufheben gibt (max. LP, Gold, zusätzliche Energie), kommt nicht automatisch dazu. Stelle das in den anderen Tabs selbst ein.
+
+The three keys unlock the Heart; Final act lets the run go on to Act 4.
+= Die drei Schlüssel öffnen den Weg zum Herzen; mit „Letzter Akt“ geht der Lauf in Akt 4 weiter.
+
+Emerald key
+= Smaragdschlüssel
+
+Ruby key
+= Rubinschlüssel
+
+Sapphire key
+= Saphirschlüssel
+
+Ascension mode
+= Aufstiegsmodus
+
+Final act
+= Letzter Akt
+
 # data/games (2025 and 2026 games)
 
 Game screen: credits, skill points, upgrade components and skills of every character
@@ -4944,9 +5601,6 @@ Basement key
 Basement key door open
 = Kellertür offen
 
-Basements cleared
-= Keller geräumt
-
 Bash
 = Schmettern
 
@@ -5395,9 +6049,6 @@ Cave
 
 Cavern of the Metal Cap
 = Cavern of the Metal Cap
-
-Caves cleared
-= Höhlen geräumt
 
 Centaurian
 = Centaurian
@@ -6144,9 +6795,6 @@ Demon level
 
 Demon points
 = Dämonenpunkte
-
-Depths cleared
-= Abgeschlossene Tiefen
 
 Derived values (max hit points, action points, carry weight…) are stored as their own numbers: changing S.P.E.C.I.A.L. doesn't change them.
 = Abgeleitete Werte (max. Trefferpunkte, Aktionspunkte, Tragelast …) werden als eigene Zahlen gespeichert: Eine Änderung von S.P.E.C.I.A.L. ändert sie nicht.
@@ -7351,7 +7999,7 @@ Grade points (x100)
 = Notenpunkte (x100)
 
 Grappling beam
-= Grappling beam
+= Greifstrahl
 
 Graveyard
 = Friedhof
@@ -7360,7 +8008,7 @@ Gravity Boots
 = Gravity Boots
 
 Gravity suit
-= Gravity suit
+= Gravitationsanzug
 
 Green
 = Grün
@@ -7408,7 +8056,7 @@ Gunner
 = Schütze
 
 HEV suit
-= HEV suit
+= HEV-Anzug
 
 HP Bean
 = HP Bean
@@ -7670,9 +8318,6 @@ How many of each item is in the stack, by the item's tag. The game may cut a sta
 
 How many of each item you own. The shop sells them one at a time; the save itself takes any number.
 = Wie viele von jedem Gegenstand Sie besitzen. Der Laden verkauft sie einzeln; der Spielstand selbst akzeptiert jede Anzahl.
-
-How many times the card was upgraded (0 = not upgraded; most cards take 1)
-= Wie oft die Karte verbessert wurde (0 = nicht verbessert; die meisten Karten erlauben 1)
 
 Hub score
 = Hub-Punktzahl
@@ -8680,9 +9325,6 @@ Modifier
 
 Mods and DLC
 = Mods und DLC
-
-Mom kills
-= Mama-Kills
 
 Monarch power
 = Monarchenmacht
@@ -10593,7 +11235,7 @@ Skills: points added
 = Fertigkeiten: hinzugefügte Punkte
 
 Slab revolvers
-= Slab revolvers
+= Slab-Revolver
 
 Sleaze
 = Sleaze
@@ -11677,9 +12319,6 @@ The save's summary lists no party.
 The size of each bar. Prayer Beads and Gourd Seeds raise them in the game.
 = Die Größe jeder Leiste. Gebetsperlen und Flaschenkürbissamen erhöhen sie im Spiel.
 
-The three keys unlock the Heart; Final act lets the run go on to Act 4. Ids must be the game's own (a wrong one can stop the run loading); removing a relic also drops its counter.
-= Die drei Schlüssel öffnen das Herz; Letzter Akt lässt den Durchlauf mit Akt 4 weitergehen. IDs müssen die des Spiels sein (eine falsche kann das Laden des Durchlaufs verhindern); beim Entfernen eines Relikts entfällt auch sein Zähler.
-
 The tier of each item in your loadout: 0, 1 or 2 for tiers I, II and III. A tier also has to be unlocked (next tab).
 = Die Stufe jedes Gegenstands in Ihrer Ausrüstung: 0, 1 oder 2 für Stufen I, II und III. Eine Stufe muss außerdem freigeschaltet sein (nächster Tab).
 
@@ -12126,9 +12765,6 @@ Item to add
 
 Up to 999 of each item.
 = Bis zu 999 pro Gegenstand.
-
-Upgrade count
-= Anzahl Upgrades
 
 Ups
 = Ups
@@ -12595,9 +13231,6 @@ drgs.dat. Plain JSON; close the game before editing.
 e.g. Smithing
 = z. B. Smithing
 
-edition
-= Edition
-
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat. Der Spielstand wird zum Bearbeiten entschlüsselt und beim Speichern wieder verschlüsselt. Gil geht bis 9.999.999, Gegenstände und Komponenten bis 99. LP, Stärke und Magie sind die eigenen Werte der Figur, ohne Waffen und Accessoires.
 
@@ -12618,9 +13251,6 @@ max
 
 not met yet
 = noch nicht erfüllt
-
-persistentgamedata1.dat (Rebirth), ab_ / abp_ (Afterbirth, Afterbirth+) or rep_ / rep+ (Repentance), in the Steam remote folder. Counters, achievements, collectibles seen and challenges; each unlock is 0 (locked) or 1 (unlocked), numbered as in the game's own lists. The checksum is written again on save.
-= persistentgamedata1.dat (Rebirth), ab_ / abp_ (Afterbirth, Afterbirth+) oder rep_ / rep+ (Repentance), im Steam-Ordner „remote“. Zähler, Erfolge, gesehene Sammelobjekte und Herausforderungen; jede Freischaltung ist 0 (gesperrt) oder 1 (freigeschaltet), nummeriert wie in den Listen des Spiels. Die Prüfsumme wird beim Speichern neu geschrieben.
 
 pg
 = pg
@@ -12655,9 +13285,6 @@ savegameN.sav in the Steam remote folder. Each of the four playable characters k
 savegameN.sav in the Steam remote folder. The save has no checksum; close the game first.
 = savegameN.sav im Steam-Ordner „remote“. Der Spielstand hat keine Prüfsumme; schließen Sie zuerst das Spiel.
 
-sells for
-= Verkaufspreis
-
 sr3save_NN.sr3s_pc. Cash is kept in cents; the save's checksum is rewritten.
 = sr3save_NN.sr3s_pc. Bargeld wird in Cent gespeichert; die Prüfsumme des Spielstands wird neu geschrieben.
 
@@ -12684,9 +13311,6 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game an
 
 {0} blueprints known
 = {0} Baupläne bekannt
-
-{0} cards in the deck (edit them in the Tree tab).
-= {0} Karten im Deck (bearbeiten Sie sie im Tab „Baum“).
 
 {0} codex entries
 = {0} Kodex-Einträge
@@ -12821,7 +13445,7 @@ A-Class License
 = A-Class License
 
 A-Class License final test
-= A-Class License final test
+= A-Lizenz: Abschlussprüfung
 
 Advanced Techniques
 = Advanced Techniques
@@ -12836,7 +13460,7 @@ All-night II
 = All-night II
 
 Autumn Ring time trial
-= Autumn Ring time trial
+= Autumn Ring: Zeitfahren
 
 Autumn Ring-Mini
 = Autumn Ring-Mini
@@ -12845,43 +13469,43 @@ B-Class License
 = B-Class License
 
 B-Class License final test
-= B-Class License final test
+= B-Lizenz: Abschlussprüfung
 
 Basics of cornering 1
-= Basics of cornering 1
+= Grundlagen der Kurvenfahrt 1
 
 Basics of cornering 2
-= Basics of cornering 2
+= Grundlagen der Kurvenfahrt 2
 
 Basics of cornering 3
-= Basics of cornering 3
+= Grundlagen der Kurvenfahrt 3
 
 Basics of multiple cornering 1
-= Basics of multiple cornering 1
+= Grundlagen der Kurvenfolgen 1
 
 Basics of multiple cornering 2
-= Basics of multiple cornering 2
+= Grundlagen der Kurvenfolgen 2
 
 Boulder Dash gem
-= Boulder Dash gem
+= Boulder Dash: Edelstein
 
 Boulders gem
-= Boulders gem
+= Boulders: Edelstein
 
 Castle Machinery gem
-= Castle Machinery gem
+= Castle Machinery: Edelstein
 
 Clubman Cup
 = Clubman Cup
 
 Cortex Power gem
-= Cortex Power gem
+= Cortex Power: Edelstein
 
 Deep Forest
 = Deep Forest
 
 Deep Forest time trial
-= Deep Forest time trial
+= Deep Forest: Zeitfahren
 
 FF Cars
 = FF Cars
@@ -12890,10 +13514,10 @@ FR Cars
 = FR Cars
 
 Fumbling in the Dark gem
-= Fumbling in the Dark gem
+= Fumbling in the Dark: Edelstein
 
 Fumbling in the Dark key
-= Fumbling in the Dark key
+= Fumbling in the Dark: Schlüssel
 
 GT Cup
 = GT Cup
@@ -12905,7 +13529,7 @@ GT World Cup
 = GT World Cup
 
 Generator Room gem
-= Generator Room gem
+= Generator Room: Edelstein
 
 Grand Valley
 = Grand Valley
@@ -12914,7 +13538,7 @@ Grand Valley East
 = Grand Valley East
 
 Grand Valley time trial
-= Grand Valley time trial
+= Grand Valley: Zeitfahren
 
 Gravity
 = Gravity
@@ -12929,31 +13553,31 @@ Handling Multiple Corners 3
 = Handling Multiple Corners 3
 
 Heavy Machinery gem
-= Heavy Machinery gem
+= Heavy Machinery: Edelstein
 
 High Speed Ring
 = High Speed Ring
 
 High Speed Ring time trial
-= High Speed Ring time trial
+= High Speed Ring: Zeitfahren
 
 Hog Wild gem
-= Hog Wild gem
+= Hog Wild: Edelstein
 
 IA-Class License
 = IA-Class License
 
 IA-Class License final test
-= IA-Class License final test
+= IA-Lizenz: Abschlussprüfung
 
 Jaws of Darkness gem
-= Jaws of Darkness gem
+= Jaws of Darkness: Edelstein
 
 Jungle Rollers gem
-= Jungle Rollers gem
+= Jungle Rollers: Edelstein
 
 Lights Out gem
-= Lights Out gem
+= Lights Out: Edelstein
 
 Lightweight Cars
 = Lightweight Cars
@@ -12962,10 +13586,10 @@ Megaspeed
 = Megaspeed
 
 N. Sanity Beach gem
-= N. Sanity Beach gem
+= N. Sanity Beach: Edelstein
 
 Native Fortress gem
-= Native Fortress gem
+= Native Fortress: Edelstein
 
 Normal Cars
 = Normal Cars
@@ -12980,19 +13604,19 @@ Practical Cornering 3
 = Practical Cornering 3
 
 Road to Nowhere gem
-= Road to Nowhere gem
+= Road to Nowhere: Edelstein
 
 Rolling Stones gem
-= Rolling Stones gem
+= Rolling Stones: Edelstein
 
 SS Route 11 time trial
-= SS Route 11 time trial
+= SS Route 11: Zeitfahren
 
 SS Route 5 time trial
-= SS Route 5 time trial
+= SS Route 5: Zeitfahren
 
 Slippery Climb gem
-= Slippery Climb gem
+= Slippery Climb: Edelstein
 
 Special Event
 = Special Event
@@ -13001,10 +13625,10 @@ Spot Race
 = Spot Race
 
 Starting and stopping 1
-= Starting and stopping 1
+= Anfahren und Bremsen 1
 
 Starting and stopping 2
-= Starting and stopping 2
+= Anfahren und Bremsen 2
 
 Stop
 = Stop
@@ -13013,31 +13637,31 @@ Sunday Cup
 = Sunday Cup
 
 Sunset Vista gem
-= Sunset Vista gem
+= Sunset Vista: Edelstein
 
 Temple Ruins gem
-= Temple Ruins gem
+= Temple Ruins: Edelstein
 
 The Great Gate gem
-= The Great Gate gem
+= The Great Gate: Edelstein
 
 The High Road gem
-= The High Road gem
+= The High Road: Edelstein
 
 The Lab gem
-= The Lab gem
+= The Lab: Edelstein
 
 The Lost City gem
-= The Lost City gem
+= The Lost City: Edelstein
 
 Toxic Waste gem
-= Toxic Waste gem
+= Toxic Waste: Edelstein
 
 Trial Mountain
 = Trial Mountain
 
 Trial Mountain time trial
-= Trial Mountain time trial
+= Trial Mountain: Zeitfahren
 
 Tuned Cars
 = Tuned Cars
@@ -13052,16 +13676,16 @@ US v Japan
 = US v Japan
 
 Up the Creek gem
-= Up the Creek gem
+= Up the Creek: Edelstein
 
 Upstream gem
-= Upstream gem
+= Upstream: Edelstein
 
 Whole Dog gem
-= Whole Dog gem
+= Whole Dog: Edelstein
 
 Whole Dog key
-= Whole Dog key
+= Whole Dog: Schlüssel
 
 <id>-<n>-CharacterData.sav in %LOCALAPPDATA%\\Frontiers\\Saved\\SaveGames. The save is an Unreal file holding the whole character as JSON text; it is opened and written back as that string. Close the game first.
 = <id>-<n>-CharacterData.sav in %LOCALAPPDATA%\Frontiers\Saved\SaveGames. Der Spielstand ist eine Unreal-Datei, die den gesamten Charakter als JSON-Text enthält; sie wird als dieser String geöffnet und zurückgeschrieben. Schließen Sie zuerst das Spiel.
@@ -14647,7 +15271,7 @@ Lumafly Lantern
 = Lumafly Lantern
 
 Lumina from Colours of Lumina
-= Lumina from Colours of Lumina
+= Lumina aus Lumina-Farben
 
 Lump of Fat Wax
 = Lump of Fat Wax
@@ -14842,7 +15466,7 @@ NPCs
 = NPCs
 
 Nail arts
-= Nail arts
+= Nagelkünste
 
 Nailmaster's Glory
 = Nailmaster's Glory
@@ -15379,7 +16003,7 @@ Silk hearts
 = Silk hearts
 
 Silk spool
-= Silk spool
+= Seidenspule
 
 Silver
 = Silber
@@ -15523,7 +16147,7 @@ Spirit Emblem capacity
 = Spirit-Emblem-Kapazität
 
 Spool fragments
-= Spool fragments
+= Spulenfragmente
 
 Spore Shroom
 = Spore Shroom
@@ -18160,13 +18784,13 @@ solid
 = 09 Sue Pea
 
 10 Blue Coins exchanged
-= 10 Blue Coins exchanged
+= 10 blaue Münzen eingetauscht
 
 10 The Floating Whirlindas
 = 10 The Floating Whirlindas
 
 100 Blue Coins exchanged
-= 100 Blue Coins exchanged
+= 100 blaue Münzen eingetauscht
 
 100 Coins
 = 100 Coins
@@ -18175,142 +18799,142 @@ solid
 = 11 Mr. Luggs
 
 110 Blue Coins exchanged
-= 110 Blue Coins exchanged
+= 110 blaue Münzen eingetauscht
 
 12 Jarvis
 = 12 Jarvis
 
 120 Blue Coins exchanged
-= 120 Blue Coins exchanged
+= 120 blaue Münzen eingetauscht
 
 13 Spooky
 = 13 Spooky
 
 130 Blue Coins exchanged
-= 130 Blue Coins exchanged
+= 130 blaue Münzen eingetauscht
 
 14 Henry and Orville
 = 14 Henry and Orville
 
 140 Blue Coins exchanged
-= 140 Blue Coins exchanged
+= 140 blaue Münzen eingetauscht
 
 15 Clockwork Soldiers
 = 15 Clockwork Soldiers
 
 150 Blue Coins exchanged
-= 150 Blue Coins exchanged
+= 150 blaue Münzen eingetauscht
 
 16 Biff Atlas
 = 16 Biff Atlas
 
 160 Blue Coins exchanged
-= 160 Blue Coins exchanged
+= 160 blaue Münzen eingetauscht
 
 17 Slim Bankshot
 = 17 Slim Bankshot
 
 170 Blue Coins exchanged
-= 170 Blue Coins exchanged
+= 170 blaue Münzen eingetauscht
 
 18 Sir Weston
 = 18 Sir Weston
 
 180 Blue Coins exchanged
-= 180 Blue Coins exchanged
+= 180 blaue Münzen eingetauscht
 
 19 Bogmire
 = 19 Bogmire
 
 190 Blue Coins exchanged
-= 190 Blue Coins exchanged
+= 190 blaue Münzen eingetauscht
 
 20 Blue Coins exchanged
-= 20 Blue Coins exchanged
+= 20 blaue Münzen eingetauscht
 
 20 Uncle Grimmly
 = 20 Uncle Grimmly
 
 200 Blue Coins exchanged
-= 200 Blue Coins exchanged
+= 200 blaue Münzen eingetauscht
 
 21 Vincent Van Gore
 = 21 Vincent Van Gore
 
 210 Blue Coins exchanged
-= 210 Blue Coins exchanged
+= 210 blaue Münzen eingetauscht
 
 22 Boolossus
 = 22 Boolossus
 
 220 Blue Coins exchanged
-= 220 Blue Coins exchanged
+= 220 blaue Münzen eingetauscht
 
 23 King Boo
 = 23 King Boo
 
 230 Blue Coins exchanged
-= 230 Blue Coins exchanged
+= 230 blaue Münzen eingetauscht
 
 240 Blue Coins exchanged
-= 240 Blue Coins exchanged
+= 240 blaue Münzen eingetauscht
 
 2F Observatory accessible
-= 2F Observatory accessible
+= Observatorium (2F) zugänglich
 
 30 Blue Coins exchanged
-= 30 Blue Coins exchanged
+= 30 blaue Münzen eingetauscht
 
 40 Blue Coins exchanged
-= 40 Blue Coins exchanged
+= 40 blaue Münzen eingetauscht
 
 50 Blue Coins exchanged
-= 50 Blue Coins exchanged
+= 50 blaue Münzen eingetauscht
 
 60 Blue Coins exchanged
-= 60 Blue Coins exchanged
+= 60 blaue Münzen eingetauscht
 
 70 Blue Coins exchanged
-= 70 Blue Coins exchanged
+= 70 blaue Münzen eingetauscht
 
 80 Blue Coins exchanged
-= 80 Blue Coins exchanged
+= 80 blaue Münzen eingetauscht
 
 90 Blue Coins exchanged
-= 90 Blue Coins exchanged
+= 90 blaue Münzen eingetauscht
 
 Abe
 = Abe
 
 Above a cloud in the Sand Bird level
-= Above a cloud in the Sand Bird level
+= Über einer Wolke im Level mit dem Sandvogel
 
 Above a fountain
-= Above a fountain
+= Über einem Brunnen
 
 Above a platform with an umbrella on the left side of the beach
-= Above a platform with an umbrella on the left side of the beach
+= Über einer Plattform mit Sonnenschirm links am Strand
 
 Above a rotating crane below a blue scaffolding
-= Above a rotating crane below a blue scaffolding
+= Über einem drehenden Kran unter einem blauen Gerüst
 
 Above one of the highest platform near the windmill
-= Above one of the highest platform near the windmill
+= Über einer der höchsten Plattformen bei der Windmühle
 
 Above the Ricco Tower
-= Above the Ricco Tower
+= Über dem Ricco Tower
 
 Above the angry Pianta and her two children
-= Above the angry Pianta and her two children
+= Über der wütenden Pianta und ihren zwei Kindern
 
 Above the lighthouse
-= Above the lighthouse
+= Über dem Leuchtturm
 
 Above the water near a flag
-= Above the water near a flag
+= Über dem Wasser bei einer Flagge
 
 Above the water near the tunnel to the race
-= Above the water near the tunnel to the race
+= Über dem Wasser beim Tunnel zum Rennen
 
 Aldo
 = Aldo
@@ -18337,55 +18961,55 @@ Armos Knight
 = Armos Knight
 
 Around the last platform
-= Around the last platform
+= Rund um die letzte Plattform
 
 Aryll
 = Aryll
 
 Astral path appeared
-= Astral path appeared
+= Astralpfad erschienen
 
 At one end of the river
-= At one end of the river
+= An einem Ende des Flusses
 
 At the base of the stage
-= At the base of the stage
+= Am Fuß der Bühne
 
 At the end of the Turbo Nozzle mini-game
-= At the end of the Turbo Nozzle mini-game
+= Am Ende des Turbodüsen-Minispiels
 
 At the end of the amphitheater path, between two walls
-= At the end of the amphitheater path, between two walls
+= Am Ende des Amphitheaterwegs, zwischen zwei Wänden
 
 At the end of the slide mini-game
-= At the end of the slide mini-game
+= Am Ende des Rutschen-Minispiels
 
 At the top of a pillar in the underwater city
-= At the top of a pillar in the underwater city
+= Oben auf einer Säule in der Unterwasserstadt
 
 At the top of a platform near the two clouds
-= At the top of a platform near the two clouds
+= Oben auf einer Plattform bei den zwei Wolken
 
 At the top of a pole near the amphitheater
-= At the top of a pole near the amphitheater
+= Oben auf einem Mast beim Amphitheater
 
 At the top of the gate
-= At the top of the gate
+= Oben auf dem Tor
 
 At the top of the highest platform of the swinging ships
-= At the top of the highest platform of the swinging ships
+= Oben auf der höchsten Plattform der Schiffschaukeln
 
 At the top of the palm tree near the hot spring
-= At the top of the palm tree near the hot spring
+= Oben auf der Palme bei der heißen Quelle
 
 At the top of the palm tree with the swing
-= At the top of the palm tree with the swing
+= Oben auf der Palme mit der Schaukel
 
 At the top right side of the level, above the Rocket Nozzle box
-= At the top right side of the level, above the Rocket Nozzle box
+= Oben rechts im Level, über der Raketendüsen-Kiste
 
 At the top right side of the level, using the Rocket Nozzle
-= At the top right side of the level, using the Rocket Nozzle
+= Oben rechts im Level, mit der Raketendüse
 
 Bait Bag
 = Bait Bag
@@ -18406,34 +19030,34 @@ Beedle
 = Beedle
 
 Beedle's Chart obtained
-= Beedle's Chart obtained
+= Beedles Karte: erhalten
 
 Behind a yellow jelly above the police station
-= Behind a yellow jelly above the police station
+= Hinter einem gelben Gelee über der Polizeiwache
 
 Behind a yellow jelly near the Pinna Park cannon
-= Behind a yellow jelly near the Pinna Park cannon
+= Hinter einem gelben Gelee bei der Kanone im Pinna Park
 
 Behind breakable doors above the water near the lighthouse
-= Behind breakable doors above the water near the lighthouse
+= Hinter zerbrechlichen Türen über dem Wasser beim Leuchtturm
 
 Behind breakable doors below the antenna
-= Behind breakable doors below the antenna
+= Hinter zerbrechlichen Türen unter der Antenne
 
 Below a bridge above the river
-= Below a bridge above the river
+= Unter einer Brücke über dem Fluss
 
 Below a yellow jelly
-= Below a yellow jelly
+= Unter einem gelben Gelee
 
 Below the Surf Cabana
-= Below the Surf Cabana
+= Unter der Surf Cabana
 
 Below the bridge to the windmill
-= Below the bridge to the windmill
+= Unter der Brücke zur Windmühle
 
 Below the stairs of the swinging ships
-= Below the stairs of the swinging ships
+= Unter der Treppe der Schiffschaukeln
 
 Big Catch Flag
 = Big Catch Flag
@@ -18460,7 +19084,7 @@ Blue Chu Jelly
 = Blue Chu Jelly
 
 Blue Clockwork Soldier captured
-= Blue Clockwork Soldier captured
+= Blauer Aufzieh-Soldat gefangen
 
 Blue Jewels
 = Blue Jewels
@@ -18478,7 +19102,7 @@ Bomb Bags
 = Bomb Bags
 
 Bomb Island: Inside a chest in a submarine
-= Bomb Island: Inside a chest in a submarine
+= Bomb Island: in einer Truhe im U-Boot
 
 Bomb-Master Cannon
 = Bomb-Master Cannon
@@ -18655,199 +19279,199 @@ Bottles
 = Flaschen
 
 Burning door to 1F Boneyard extinguished
-= Burning door to 1F Boneyard extinguished
+= Brennende Tür gelöscht: Friedhof (1F)
 
 Burning door to 2F Tea Room extinguished
-= Burning door to 2F Tea Room extinguished
+= Brennende Tür gelöscht: Teezimmer (2F)
 
 Button moving wall pressed
-= Button moving wall pressed
+= Knopf für die bewegliche Wand gedrückt
 
 Button releasing Boos pressed
-= Button releasing Boos pressed
+= Knopf, der die Buus freilässt, gedrückt
 
 By cleaning a Pianta after the bridge
-= By cleaning a Pianta after the bridge
+= Durch Säubern eines Pianta nach der Brücke
 
 By cleaning a Pianta near the couple
-= By cleaning a Pianta near the couple
+= Durch Säubern eines Pianta beim Pärchen
 
 By cleaning a Pianta near the fruit tree
-= By cleaning a Pianta near the fruit tree
+= Durch Säubern eines Pianta beim Obstbaum
 
 By cleaning a Pianta near the giant tree
-= By cleaning a Pianta near the giant tree
+= Durch Säubern eines Pianta beim Riesenbaum
 
 By cleaning a Pianta near the hot spring
-= By cleaning a Pianta near the hot spring
+= Durch Säubern eines Pianta bei der heißen Quelle
 
 By cleaning a Pianta on the right side of the level
-= By cleaning a Pianta on the right side of the level
+= Durch Säubern eines Pianta rechts im Level
 
 By cleaning the Shine Gate
-= By cleaning the Shine Gate
+= Durch Säubern des Sonnentors
 
 By cleaning the dirty bell above the jail
-= By cleaning the dirty bell above the jail
+= Durch Säubern der schmutzigen Glocke über dem Gefängnis
 
 By cleaning the dirty bell below the antenna
-= By cleaning the dirty bell below the antenna
+= Durch Säubern der schmutzigen Glocke unter der Antenne
 
 By collecting 8 coins on the lilypad mini-game
-= By collecting 8 coins on the lilypad mini-game
+= Durch Sammeln von 8 Münzen im Seerosen-Minispiel
 
 By collecting 8 coins on the pachinko mini-game
-= By collecting 8 coins on the pachinko mini-game
+= Durch Sammeln von 8 Münzen im Pachinko-Minispiel
 
 By collecting 8 coins on the tall grass mini-game
-= By collecting 8 coins on the tall grass mini-game
+= Durch Sammeln von 8 Münzen im Minispiel im hohen Gras
 
 By defeating Bowser
-= By defeating Bowser
+= Durch Besiegen von Bowser
 
 By defeating a Blooper inside the yellow cage
-= By defeating a Blooper inside the yellow cage
+= Durch Besiegen eines Blooper im gelben Käfig
 
 By defeating a Klamber on a ship
-= By defeating a Klamber on a ship
+= Durch Besiegen eines Klamber auf einem Schiff
 
 By defeating a Pokey at the top of the windmill
-= By defeating a Pokey at the top of the windmill
+= Durch Besiegen eines Pokey oben auf der Windmühle
 
 By defeating a Pokey on a brick platform
-= By defeating a Pokey on a brick platform
+= Durch Besiegen eines Pokey auf einer Ziegelplattform
 
 By defeating a blue Cataquack at the top of a palm tree
-= By defeating a blue Cataquack at the top of a palm tree
+= Durch Besiegen eines blauen Cataquack oben auf einer Palme
 
 By defeating a red Cataquack on the beach
-= By defeating a red Cataquack on the beach
+= Durch Besiegen eines roten Cataquack am Strand
 
 By defeating a tower of Strollin' Stu
-= By defeating a tower of Strollin' Stu
+= Durch Besiegen eines Turms aus Strollin' Stu
 
 By defeating the boo in the air duct
-= By defeating the boo in the air duct
+= Durch Besiegen des Buu im Lüftungsschacht
 
 By eating a Klamber with Yoshi
-= By eating a Klamber with Yoshi
+= Durch Fressen eines Klamber mit Yoshi
 
 By eating a blue butterfly with Yoshi
-= By eating a blue butterfly with Yoshi
+= Durch Fressen eines blauen Schmetterlings mit Yoshi
 
 By eating a blue butterfly with Yoshi near the pond
-= By eating a blue butterfly with Yoshi near the pond
+= Durch Fressen eines blauen Schmetterlings mit Yoshi beim Teich
 
 By eating a blue butterfly with Yoshi near the sunflowers
-= By eating a blue butterfly with Yoshi near the sunflowers
+= Durch Fressen eines blauen Schmetterlings mit Yoshi bei den Sonnenblumen
 
 By eating bees with Yoshi
-= By eating bees with Yoshi
+= Durch Fressen von Bienen mit Yoshi
 
 By eating bees with Yoshi after the main bridge
-= By eating bees with Yoshi after the main bridge
+= Durch Fressen von Bienen mit Yoshi nach der Hauptbrücke
 
 By eating bees with Yoshi near the hot spring
-= By eating bees with Yoshi near the hot spring
+= Durch Fressen von Bienen mit Yoshi bei der heißen Quelle
 
 By eating blue butterflies with Yoshi near the fruit tree
-= By eating blue butterflies with Yoshi near the fruit tree
+= Durch Fressen blauer Schmetterlinge mit Yoshi beim Obstbaum
 
 By ground pounding a slot machine in the casino
-= By ground pounding a slot machine in the casino
+= Durch eine Stampfattacke auf einen Spielautomaten im Casino
 
 By ground pounding the nose of the Pianta statue at the hot spring
-= By ground pounding the nose of the Pianta statue at the hot spring
+= Durch eine Stampfattacke auf die Nase der Pianta-Statue bei der heißen Quelle
 
 By putting a fruit into the watermelon shredder
-= By putting a fruit into the watermelon shredder
+= Durch eine Frucht im Melonenhäcksler
 
 By spraying a cupboard in the storage room
-= By spraying a cupboard in the storage room
+= Durch Abspritzen eines Schranks im Lagerraum
 
 By spraying a flowerbed to the right of the hotel
-= By spraying a flowerbed to the right of the hotel
+= Durch Abspritzen eines Blumenbeets rechts vom Hotel
 
 By spraying a golden bird
-= By spraying a golden bird
+= Durch Abspritzen eines goldenen Vogels
 
 By spraying a lamp in the third floor of the hotel
-= By spraying a lamp in the third floor of the hotel
+= Durch Abspritzen einer Lampe im dritten Stock des Hotels
 
 By spraying a mirror in the room with the glass table
-= By spraying a mirror in the room with the glass table
+= Durch Abspritzen eines Spiegels im Raum mit dem Glastisch
 
 By spraying a pillar near the windmill
-= By spraying a pillar near the windmill
+= Durch Abspritzen einer Säule bei der Windmühle
 
 By spraying a tablet near the lawn chairs
-= By spraying a tablet near the lawn chairs
+= Durch Abspritzen einer Tafel bei den Liegestühlen
 
 By spraying a torch in front of the hotel
-= By spraying a torch in front of the hotel
+= Durch Abspritzen einer Fackel vor dem Hotel
 
 By spraying a torch in the casino
-= By spraying a torch in the casino
+= Durch Abspritzen einer Fackel im Casino
 
 By spraying a vase in the ancient Noki king's tomb
-= By spraying a vase in the ancient Noki king's tomb
+= Durch Abspritzen einer Vase im Grab des alten Noki-Königs
 
 By spraying a windmill near the 3 bells
-= By spraying a windmill near the 3 bells
+= Durch Abspritzen einer Windmühle bei den 3 Glocken
 
 By spraying the blue bird above the amphitheater
-= By spraying the blue bird above the amphitheater
+= Durch Abspritzen des blauen Vogels über dem Amphitheater
 
 By spraying the blue bird at the entrance
-= By spraying the blue bird at the entrance
+= Durch Abspritzen des blauen Vogels am Eingang
 
 By spraying the blue bird in the village
-= By spraying the blue bird in the village
+= Durch Abspritzen des blauen Vogels im Dorf
 
 By spraying the blue bird near the Sirena Beach pipe
-= By spraying the blue bird near the Sirena Beach pipe
+= Durch Abspritzen des blauen Vogels beim Rohr in Sirena Beach
 
 By spraying the blue bird near the wooden bridge
-= By spraying the blue bird near the wooden bridge
+= Durch Abspritzen des blauen Vogels bei der Holzbrücke
 
 By spraying the blue bird on the giant tree
-= By spraying the blue bird on the giant tree
+= Durch Abspritzen des blauen Vogels auf dem Riesenbaum
 
 By spraying the blue bird to the left of the Shine Gate
-= By spraying the blue bird to the left of the Shine Gate
+= Durch Abspritzen des blauen Vogels links vom Sonnentor
 
 By spraying the ceiling lamp of the hotel
-= By spraying the ceiling lamp of the hotel
+= Durch Abspritzen der Deckenlampe des Hotels
 
 By spraying the moon at the top of the golden mushroom
-= By spraying the moon at the top of the golden mushroom
+= Durch Abspritzen des Mondes oben auf dem goldenen Pilz
 
 By spraying the signpost after the main bridge
-= By spraying the signpost after the main bridge
+= Durch Abspritzen des Wegweisers nach der Hauptbrücke
 
 By spraying the top of a palm tree near the wooden wheel
-= By spraying the top of a palm tree near the wooden wheel
+= Durch Abspritzen einer Palmenkrone beim Holzrad
 
 By spraying water on a basket of fish
-= By spraying water on a basket of fish
+= Durch Abspritzen eines Fischkorbs
 
 By spraying water on the propeller that raises the submarine
-= By spraying water on the propeller that raises the submarine
+= Durch Abspritzen des Propellers, der das U-Boot hebt
 
 By spraying water on wooden bars on the giant tree
-= By spraying water on wooden bars on the giant tree
+= Durch Abspritzen der Holzstangen am Riesenbaum
 
 By using a swing on a palm tree at the starting point
-= By using a swing on a palm tree at the starting point
+= Mit der Schaukel an einer Palme am Startpunkt
 
 By watering a plant
-= By watering a plant
+= Durch Gießen einer Pflanze
 
 By winning the crate mini-game 1
-= By winning the crate mini-game 1
+= Durch Gewinnen des Kisten-Minispiels 1
 
 By winning the crate mini-game 2
-= By winning the crate mini-game 2
+= Durch Gewinnen des Kisten-Minispiels 2
 
 Cabana Puzzle Level
 = Cabana Puzzle Level
@@ -18862,7 +19486,7 @@ Carlov the Sculptor
 = Carlov the Sculptor
 
 Chest opened
-= Chest opened
+= Truhe geöffnet
 
 ChuChu
 = ChuChu
@@ -18880,16 +19504,16 @@ Close the emulator first. The count of shine sprites is kept in step with the on
 = Schließe zuerst den Emulator. Die Zahl der Shine Sprites wird mit den angekreuzten abgeglichen. Die Prüfsumme jedes geänderten Abschnitts wird neu berechnet.
 
 Club Key to 1F Courtyard obtained
-= Club Key to 1F Courtyard obtained
+= Kreuz-Schlüssel erhalten (Innenhof (1F))
 
 Club door to 1F Hallway unlocked
-= Club door to 1F Hallway unlocked
+= Kreuz-Tür aufgeschlossen: Flur (1F)
 
 Command Melody
 = Command Melody
 
 Complimentary ID obtained
-= Complimentary ID obtained
+= Gratis-Ausweis: erhalten
 
 Controls
 = Controls
@@ -18916,85 +19540,85 @@ Delivery Bag
 = Delivery Bag
 
 Diamond Key to 3F Balcony obtained
-= Diamond Key to 3F Balcony obtained
+= Karo-Schlüssel erhalten (Balkon (3F))
 
 Diamond Steppe Island
 = Diamond Steppe Island
 
 Diamond door to 3F West Hallway unlocked
-= Diamond door to 3F West Hallway unlocked
+= Karo-Tür aufgeschlossen: Westflur (3F)
 
 Diamond door to 3F West Hallway unsealed
-= Diamond door to 3F West Hallway unsealed
+= Karo-Tür entsiegelt: Westflur (3F)
 
 Din's Pearl
 = Din's Pearl
 
 Door from BF Stairs to 1F unlocked
-= Door from BF Stairs to 1F unlocked
+= Tür von der BF-Treppe zum 1F aufgeschlossen
 
 Door to 1F Ball Room unlocked
-= Door to 1F Ball Room unlocked
+= Tür aufgeschlossen: Ballsaal (1F)
 
 Door to 1F Hallway unlocked
-= Door to 1F Hallway unlocked
+= Tür aufgeschlossen: Flur (1F)
 
 Door to 1F Storage Room unlocked
-= Door to 1F Storage Room unlocked
+= Tür aufgeschlossen: Lagerraum (1F)
 
 Door to 2F Anteroom unlocked
-= Door to 2F Anteroom unlocked
+= Tür aufgeschlossen: Vorzimmer (2F)
 
 Door to 2F Foyer unlocked
-= Door to 2F Foyer unlocked
+= Tür aufgeschlossen: Foyer (2F)
 
 Door to 2F Hallway unlocked
-= Door to 2F Hallway unlocked
+= Tür aufgeschlossen: Flur (2F)
 
 Door to 2F Master Bedroom unlocked
-= Door to 2F Master Bedroom unlocked
+= Tür aufgeschlossen: Elternschlafzimmer (2F)
 
 Door to 2F Nursery unlocked
-= Door to 2F Nursery unlocked
+= Tür aufgeschlossen: Kinderzimmer (2F)
 
 Door to 2F Parlor unlocked
-= Door to 2F Parlor unlocked
+= Tür aufgeschlossen: Salon (2F)
 
 Door to 2F The Twins' Room unlocked
-= Door to 2F The Twins' Room unlocked
+= Tür aufgeschlossen: Zimmer der Zwillinge (2F)
 
 Door to 2F West Hallway unlocked
-= Door to 2F West Hallway unlocked
+= Tür aufgeschlossen: Westflur (2F)
 
 Door to 3F Clockwork Room unlocked
-= Door to 3F Clockwork Room unlocked
+= Tür aufgeschlossen: Uhrwerkzimmer (3F)
 
 Door to 3F East Hallway unlocked
-= Door to 3F East Hallway unlocked
+= Tür aufgeschlossen: Ostflur (3F)
 
 Door to 3F Stairs to 2F unlocked
-= Door to 3F Stairs to 2F unlocked
+= Tür aufgeschlossen: Treppe zum 2F (3F)
 
 Door to 3F Telephone Room unlocked
-= Door to 3F Telephone Room unlocked
+= Tür aufgeschlossen: Telefonzimmer (3F)
 
 Door to 3F The Artist's Studio unlocked
-= Door to 3F The Artist's Studio unlocked
+= Tür aufgeschlossen: Atelier des Künstlers (3F)
 
 Door to 3F West Hallway unlocked
-= Door to 3F West Hallway unlocked
+= Tür aufgeschlossen: Westflur (3F)
 
 Door to BF Breaker Room unlocked
-= Door to BF Breaker Room unlocked
+= Tür aufgeschlossen: Sicherungsraum (BF)
 
 Door to BF Cellar unlocked
-= Door to BF Cellar unlocked
+= Tür aufgeschlossen: Keller (BF)
 
 Door to BF Stairs to 1F unlocked
-= Door to BF Stairs to 1F unlocked
+= Tür aufgeschlossen: Treppe zum 1F (BF)
 
 Dragon Roost Island: Received from Medli
-= Dragon Roost Island: Received from Medli
+= Dragon Roost Island: von Medli erhalten
 
 Drona
 = Drona
@@ -19003,10 +19627,10 @@ Dungeon Map
 = Dungeon Map
 
 Dungeon accessible
-= Dungeon accessible
+= Dungeon zugänglich
 
 Dungeon cleared
-= Dungeon cleared
+= Dungeon abgeschlossen
 
 Dungeons
 = Dungeons
@@ -19030,19 +19654,19 @@ Episode 1: Mecha-Bowser Appears!
 = Episode 1: Mecha-Bowser Appears!
 
 Episode 1: Road to the Big Windmill
-= Episode 1: Road to the Big Windmill
+= Episode 1: Der Weg zur großen Windmühle
 
 Episode 1: The Manta Storm
 = Episode 1: The Manta Storm
 
 Episode 1: Uncork the Waterfall
-= Episode 1: Uncork the Waterfall
+= Episode 1: Befreit den Wasserfall
 
 Episode 2: Blooper Surfing Safari
 = Episode 2: Blooper Surfing Safari
 
 Episode 2: Down with Petey Piranha!
-= Episode 2: Down with Petey Piranha!
+= Episode 2: Nieder mit Mutant Tyranha!
 
 Episode 2: Il Piantissimo's Crazy Climb
 = Episode 2: Il Piantissimo's Crazy Climb
@@ -19066,7 +19690,7 @@ Episode 3: Red Coins in a Bottle
 = Episode 3: Red Coins in a Bottle
 
 Episode 3: Red Coins of the Pirate Ships
-= Episode 3: Red Coins of the Pirate Ships
+= Episode 3: Rote Münzen der Piratenschiffe
 
 Episode 3: The Caged Shine Sprite
 = Episode 3: The Caged Shine Sprite
@@ -19117,7 +19741,7 @@ Episode 5: Petey Piranha Strikes Back
 = Episode 5: Petey Piranha Strikes Back
 
 Episode 5: Secret of the Village Underside
-= Episode 5: Secret of the Village Underside
+= Episode 5: Das Geheimnis unter dem Dorf
 
 Episode 5: The Runaway Ferris Wheel
 = Episode 5: The Runaway Ferris Wheel
@@ -19126,16 +19750,16 @@ Episode 6: Piantas in Need
 = Episode 6: Piantas in Need
 
 Episode 6: Red Coins in the Coral Reef
-= Episode 6: Red Coins in the Coral Reef
+= Episode 6: Rote Münzen im Korallenriff
 
 Episode 6: Red Coins on the Water
-= Episode 6: Red Coins on the Water
+= Episode 6: Rote Münzen auf dem Wasser
 
 Episode 6: Scrubbing Sirena Beach
 = Episode 6: Scrubbing Sirena Beach
 
 Episode 6: The Secret of the Dirty Lake
-= Episode 6: The Secret of the Dirty Lake
+= Episode 6: Das Geheimnis des schmutzigen Sees
 
 Episode 6: The Shell's Secret
 = Episode 6: The Shell's Secret
@@ -19159,16 +19783,16 @@ Episode 7: Shadow Mario Runs Wild
 = Episode 7: Shadow Mario Runs Wild
 
 Episode 7: Shadow Mario in the Park
-= Episode 7: Shadow Mario in the Park
+= Episode 7: Schatten-Mario im Park
 
 Episode 7: Shadow Mario on the Loose
-= Episode 7: Shadow Mario on the Loose
+= Episode 7: Schatten-Mario ist los
 
 Episode 8: Fluff Festival Coin Hunt
 = Episode 8: Fluff Festival Coin Hunt
 
 Episode 8: Red Coins in the Hotel
-= Episode 8: Red Coins in the Hotel
+= Episode 8: Rote Münzen im Hotel
 
 Episode 8: Roller Coaster Balloons
 = Episode 8: Roller Coaster Balloons
@@ -19177,7 +19801,7 @@ Episode 8: The Red Coin Fish
 = Episode 8: The Red Coin Fish
 
 Episode 8: The Red Coins of the Lake
-= Episode 8: The Red Coins of the Lake
+= Episode 8: Die roten Münzen des Sees
 
 Episode 8: The Watermelon Festival
 = Episode 8: The Watermelon Festival
@@ -19201,13 +19825,13 @@ Figurines
 = Figuren
 
 Fill-Up Coupon obtained
-= Fill-Up Coupon obtained
+= Auffüll-Gutschein: erhalten
 
 Fire Element Medal
 = Fire Element Medal
 
 Fire Element Medal obtained
-= Fire Element Medal obtained
+= Medaille des Feuerelements: erhalten
 
 Fire Mountain
 = Fire Mountain
@@ -19219,22 +19843,22 @@ Flight Control Platform
 = Flight Control Platform
 
 Floating above the swinging ships
-= Floating above the swinging ships
+= Schwebt über den Schiffschaukeln
 
 Floating above the water near the shore
-= Floating above the water near the shore
+= Schwebt über dem Wasser nahe am Ufer
 
 Floating above the water near the starting point
-= Floating above the water near the starting point
+= Schwebt über dem Wasser beim Startpunkt
 
 Floating in a vertical tunnel at the end of a climbing ledge
-= Floating in a vertical tunnel at the end of a climbing ledge
+= Schwebt in einem senkrechten Tunnel am Ende einer Kletterkante
 
 Floating near a spinning platform
-= Floating near a spinning platform
+= Schwebt bei einer drehenden Plattform
 
 Floating on the side of a metal support
-= Floating on the side of a metal support
+= Schwebt an der Seite einer Metallstütze
 
 Floor Master
 = Floor Master
@@ -19288,34 +19912,34 @@ Gillian
 = Gillian
 
 Given by a dirty Noki near the lawn chairs
-= Given by a dirty Noki near the lawn chairs
+= Von einem schmutzigen Noki bei den Liegestühlen
 
 Given by a dirty Noki near the left pool
-= Given by a dirty Noki near the left pool
+= Von einem schmutzigen Noki beim linken Becken
 
 Given by a dirty Pianta
-= Given by a dirty Pianta
+= Von einem schmutzigen Pianta
 
 Given by extinguishing the Pianta on fire
-= Given by extinguishing the Pianta on fire
+= Durch Löschen des brennenden Pianta
 
 Given by the 3 bananas Pianta
-= Given by the 3 bananas Pianta
+= Vom Pianta, der 3 Bananen will
 
 Given by the 3 coconuts Pianta
-= Given by the 3 coconuts Pianta
+= Vom Pianta, der 3 Kokosnüsse will
 
 Given by the 3 durians Pianta
-= Given by the 3 durians Pianta
+= Vom Pianta, der 3 Durians will
 
 Given by the 3 pineapples Pianta
-= Given by the 3 pineapples Pianta
+= Vom Pianta, der 3 Ananas will
 
 Given by the dirty Pianta at the top of the wall
-= Given by the dirty Pianta at the top of the wall
+= Vom schmutzigen Pianta oben auf der Mauer
 
 Goddess Tingle Statue obtained
-= Goddess Tingle Statue obtained
+= Göttin-Tingle-Statue: erhalten
 
 Gohdan, The Great Arbiter
 = Gohdan, The Great Arbiter
@@ -19330,7 +19954,7 @@ Gold Diamonds
 = Gold Diamonds
 
 Gold Mouse captured
-= Gold Mouse captured
+= Goldene Maus gefangen
 
 Golden Feather
 = Golden Feather
@@ -19354,13 +19978,13 @@ Green Chu Jelly
 = Green Chu Jelly
 
 Green Clockwork Soldier captured
-= Green Clockwork Soldier captured
+= Grüner Aufzieh-Soldat gefangen
 
 Green Jewels
 = Green Jewels
 
 Green Rupee obtained
-= Green Rupee obtained
+= Grüner Rubin: erhalten
 
 GumBoo
 = GumBoo
@@ -19372,25 +19996,25 @@ Gyorg
 = Gyorg
 
 Health (quarter hearts)
-= Health (quarter hearts)
+= Gesundheit (Viertelherzen)
 
 Heart Container
 = Heart Container
 
 Heart Key to 1F Hallway obtained
-= Heart Key to 1F Hallway obtained
+= Herz-Schlüssel erhalten (Flur (1F))
 
 Heart Piece Location
 = Heart Piece Location
 
 Heart Piece obtained
-= Heart Piece obtained
+= Herzteil: erhalten
 
 Heart door to 1F Hallway unlocked
-= Heart door to 1F Hallway unlocked
+= Herztür aufgeschlossen: Flur (1F)
 
 Heart door to 1F Hallway unsealed
-= Heart door to 1F Hallway unsealed
+= Herztür entsiegelt: Flur (1F)
 
 Hero's Bow
 = Hero's Bow
@@ -19402,34 +20026,34 @@ Hero's Flag
 = Hero's Flag
 
 Hidden in a wall near a climbable ledge above the second vase
-= Hidden in a wall near a climbable ledge above the second vase
+= In einer Wand versteckt bei einer Kletterkante über der zweiten Vase
 
 Hidden in a wall near a climbable ledge near the second vase
-= Hidden in a wall near a climbable ledge near the second vase
+= In einer Wand versteckt bei einer Kletterkante neben der zweiten Vase
 
 Hidden in one of the set of seven brown tiles on the left side
-= Hidden in one of the set of seven brown tiles on the left side
+= In einer der sieben braunen Kacheln links versteckt
 
 Hidden in one of the set of two alcoves on the very left side
-= Hidden in one of the set of two alcoves on the very left side
+= In einer der zwei Nischen ganz links versteckt
 
 Hidden in one of the set of two brown tiles on the left side
-= Hidden in one of the set of two brown tiles on the left side
+= In einer der zwei braunen Kacheln links versteckt
 
 Hidden in one of the set of two brown tiles on the very left side
-= Hidden in one of the set of two brown tiles on the very left side
+= In einer der zwei braunen Kacheln ganz links versteckt
 
 Hidden in one of the three alcoves on the left side
-= Hidden in one of the three alcoves on the left side
+= In einer der drei Nischen links versteckt
 
 Hidden in one of the two vertival alcoves on the left side
-= Hidden in one of the two vertival alcoves on the left side
+= In einer der zwei senkrechten Nischen links versteckt
 
 Hidden in the center of a tall wall
-= Hidden in the center of a tall wall
+= In der Mitte einer hohen Wand versteckt
 
 Hidden inside a small alcove above the tall wall
-= Hidden inside a small alcove above the tall wall
+= In einer kleinen Nische über der hohen Wand versteckt
 
 Hollo
 = Hollo
@@ -19441,328 +20065,328 @@ Hurricane Spin
 = Hurricane Spin
 
 IN-credible Chart obtained
-= IN-credible Chart obtained
+= IN-credible-Karte: erhalten
 
 Ice Element Medal
 = Ice Element Medal
 
 Ice Element Medal obtained
-= Ice Element Medal obtained
+= Medaille des Eiselements: erhalten
 
 Ilari
 = Ilari
 
 In a doorway of the house with the balcony
-= In a doorway of the house with the balcony
+= In einem Eingang des Hauses mit dem Balkon
 
 In a tall grass area
-= In a tall grass area
+= In einem Bereich mit hohem Gras
 
 In an alcove above the 1-Up on the left side
-= In an alcove above the 1-Up on the left side
+= In einer Nische über dem 1-Up links
 
 In an alcove at the same height as the purple shell
-= In an alcove at the same height as the purple shell
+= In einer Nische auf Höhe des lila Panzers
 
 In an alcove below the platform next to the top of the waterfall
-= In an alcove below the platform next to the top of the waterfall
+= In einer Nische unter der Plattform neben der Spitze des Wasserfalls
 
 In an alcove to the left of the 1-Up
-= In an alcove to the left of the 1-Up
+= In einer Nische links vom 1-Up
 
 In one of the tower of the building
-= In one of the tower of the building
+= In einem der Türme des Gebäudes
 
 In the air duct
-= In the air duct
+= Im Lüftungsschacht
 
 In the room below the breakable glass table
-= In the room below the breakable glass table
+= Im Raum unter dem zerbrechlichen Glastisch
 
 In the room next to the crates room
-= In the room next to the crates room
+= Im Raum neben dem Kistenraum
 
 In the room next to the storage room behind a poster
-= In the room next to the storage room behind a poster
+= Im Raum neben dem Lagerraum, hinter einem Poster
 
 In the sewer near an island with the 3 coconuts Pianta
-= In the sewer near an island with the 3 coconuts Pianta
+= In der Kanalisation bei einer Insel mit dem 3-Kokosnuss-Pianta
 
 In the sewer near the Corona Mountain entrance
-= In the sewer near the Corona Mountain entrance
+= In der Kanalisation beim Eingang zum Corona Mountain
 
 In the sewer near the Noki Bay entrance
-= In the sewer near the Noki Bay entrance
+= In der Kanalisation beim Eingang zur Noki Bay
 
-Inside a <span style='color: #768457;'>X</span> on a building near the fruit dispenser
-= Inside a <span style='color: #768457;'>X</span> on a building near the fruit dispenser
+Inside a X on a building near the fruit dispenser
+= In einem X an einem Gebäude beim Obstspender
 
-Inside a <span style='color: #768457;'>X</span> on the Ricco Tower
-= Inside a <span style='color: #768457;'>X</span> on the Ricco Tower
+Inside a X on the Ricco Tower
+= In einem X am Ricco Tower
 
-Inside a <span style='color: red;'>M</span> above the entrance of the casino
-= Inside a <span style='color: red;'>M</span> above the entrance of the casino
+Inside a M above the entrance of the casino
+= In einem M über dem Casino-Eingang
 
-Inside a <span style='color: red;'>M</span> above the warehouse at the entrance
-= Inside a <span style='color: red;'>M</span> above the warehouse at the entrance
+Inside a M above the warehouse at the entrance
+= In einem M über dem Lagerhaus am Eingang
 
-Inside a <span style='color: red;'>M</span> behind a crate near the Shine Gate
-= Inside a <span style='color: red;'>M</span> behind a crate near the Shine Gate
+Inside a M behind a crate near the Shine Gate
+= In einem M hinter einer Kiste beim Sonnentor
 
-Inside a <span style='color: red;'>M</span> behind a crate on a roof
-= Inside a <span style='color: red;'>M</span> behind a crate on a roof
+Inside a M behind a crate on a roof
+= In einem M hinter einer Kiste auf einem Dach
 
-Inside a <span style='color: red;'>M</span> behind the starting point
-= Inside a <span style='color: red;'>M</span> behind the starting point
+Inside a M behind the starting point
+= In einem M hinter dem Startpunkt
 
-Inside a <span style='color: red;'>M</span> in the air duct
-= Inside a <span style='color: red;'>M</span> in the air duct
+Inside a M in the air duct
+= In einem M im Lüftungsschacht
 
-Inside a <span style='color: red;'>M</span> near a movable wall
-= Inside a <span style='color: red;'>M</span> near a movable wall
+Inside a M near a movable wall
+= In einem M bei einer beweglichen Wand
 
-Inside a <span style='color: red;'>M</span> near the water wall
-= Inside a <span style='color: red;'>M</span> near the water wall
+Inside a M near the water wall
+= In einem M bei der Wasserwand
 
-Inside a <span style='color: red;'>M</span> on a blue platform
-= Inside a <span style='color: red;'>M</span> on a blue platform
+Inside a M on a blue platform
+= In einem M auf einer blauen Plattform
 
-Inside a <span style='color: red;'>M</span> on a building near the Pinna Park cannon
-= Inside a <span style='color: red;'>M</span> on a building near the Pinna Park cannon
+Inside a M on a building near the Pinna Park cannon
+= In einem M an einem Gebäude bei der Kanone im Pinna Park
 
-Inside a <span style='color: red;'>M</span> on a ledge near the Sand Cabana
-= Inside a <span style='color: red;'>M</span> on a ledge near the Sand Cabana
+Inside a M on a ledge near the Sand Cabana
+= In einem M auf einem Vorsprung bei der Sand Cabana
 
-Inside a <span style='color: red;'>M</span> on a ledge with palm trees
-= Inside a <span style='color: red;'>M</span> on a ledge with palm trees
+Inside a M on a ledge with palm trees
+= In einem M auf einem Vorsprung mit Palmen
 
-Inside a <span style='color: red;'>M</span> on a roof near the fruit dispenser
-= Inside a <span style='color: red;'>M</span> on a roof near the fruit dispenser
+Inside a M on a roof near the fruit dispenser
+= In einem M auf einem Dach beim Obstspender
 
-Inside a <span style='color: red;'>M</span> on a wall below the village
-= Inside a <span style='color: red;'>M</span> on a wall below the village
+Inside a M on a wall below the village
+= In einem M an einer Wand unter dem Dorf
 
-Inside a <span style='color: red;'>M</span> on a wall near the giant tree
-= Inside a <span style='color: red;'>M</span> on a wall near the giant tree
+Inside a M on a wall near the giant tree
+= In einem M an einer Wand beim Riesenbaum
 
-Inside a <span style='color: red;'>M</span> on the beach near the pool
-= Inside a <span style='color: red;'>M</span> on the beach near the pool
+Inside a M on the beach near the pool
+= In einem M am Strand beim Becken
 
-Inside a <span style='color: red;'>M</span> on the ceiling below the village
-= Inside a <span style='color: red;'>M</span> on the ceiling below the village
+Inside a M on the ceiling below the village
+= In einem M an der Decke unter dem Dorf
 
-Inside a <span style='color: red;'>M</span> on the floor near the Ricco Tower
-= Inside a <span style='color: red;'>M</span> on the floor near the Ricco Tower
+Inside a M on the floor near the Ricco Tower
+= In einem M am Boden beim Ricco Tower
 
-Inside a <span style='color: red;'>M</span> on the floor near the golden mushroom
-= Inside a <span style='color: red;'>M</span> on the floor near the golden mushroom
+Inside a M on the floor near the golden mushroom
+= In einem M am Boden beim goldenen Pilz
 
-Inside a <span style='color: red;'>M</span> on the floor of a ship
-= Inside a <span style='color: red;'>M</span> on the floor of a ship
+Inside a M on the floor of a ship
+= In einem M auf dem Boden eines Schiffs
 
-Inside a <span style='color: red;'>M</span> on the floor of the wall near the wooden wheel
-= Inside a <span style='color: red;'>M</span> on the floor of the wall near the wooden wheel
+Inside a M on the floor of the wall near the wooden wheel
+= In einem M am Fuß der Wand beim Holzrad
 
-Inside a <span style='color: red;'>M</span> on the side of a ship
-= Inside a <span style='color: red;'>M</span> on the side of a ship
+Inside a M on the side of a ship
+= In einem M an der Seite eines Schiffs
 
-Inside a <span style='color: red;'>M</span> on the third floor
-= Inside a <span style='color: red;'>M</span> on the third floor
+Inside a M on the third floor
+= In einem M im dritten Stock
 
-Inside a <span style='color: red;'>M</span> on the towers building
-= Inside a <span style='color: red;'>M</span> on the towers building
+Inside a M on the towers building
+= In einem M am Turmgebäude
 
-Inside a <span style='color: red;'>M</span> on the wall near the wooden wheel
-= Inside a <span style='color: red;'>M</span> on the wall near the wooden wheel
+Inside a M on the wall near the wooden wheel
+= In einem M an der Wand beim Holzrad
 
-Inside a <span style='color: red;'>M</span> on the wall of a building near the fruit dispenser
-= Inside a <span style='color: red;'>M</span> on the wall of a building near the fruit dispenser
+Inside a M on the wall of a building near the fruit dispenser
+= In einem M an der Wand eines Gebäudes beim Obstspender
 
-Inside a <span style='color: red;'>M</span> on the wall with the orange arch
-= Inside a <span style='color: red;'>M</span> on the wall with the orange arch
+Inside a M on the wall with the orange arch
+= In einem M an der Wand mit dem orangen Bogen
 
-Inside a <span style='color: red;'>M</span> on the warehouse at the entrance
-= Inside a <span style='color: red;'>M</span> on the warehouse at the entrance
+Inside a M on the warehouse at the entrance
+= In einem M am Lagerhaus am Eingang
 
-Inside a <span style='color: red;'>M</span> on the windmill
-= Inside a <span style='color: red;'>M</span> on the windmill
+Inside a M on the windmill
+= In einem M an der Windmühle
 
-Inside a <span style='color: red;'>M</span> to the right of the hotel
-= Inside a <span style='color: red;'>M</span> to the right of the hotel
+Inside a M to the right of the hotel
+= In einem M rechts vom Hotel
 
-Inside a <span style='color: red;'>X</span> on a wall near the boathouse
-= Inside a <span style='color: red;'>X</span> on a wall near the boathouse
+Inside a X on a wall near the boathouse
+= In einem X an einer Wand beim Bootshaus
 
-Inside a <span style='color: red;'>X</span> on the Bianco Hills statue
-= Inside a <span style='color: red;'>X</span> on the Bianco Hills statue
+Inside a X on the Bianco Hills statue
+= In einem X an der Statue in Bianco Hills
 
-Inside a <span style='color: red;'>X</span> on the mouth of the Pianta tree
-= Inside a <span style='color: red;'>X</span> on the mouth of the Pianta tree
+Inside a X on the mouth of the Pianta tree
+= In einem X am Mund des Pianta-Baums
 
-Inside a <span style='color: red;'>X</span> on the second floor
-= Inside a <span style='color: red;'>X</span> on the second floor
+Inside a X on the second floor
+= In einem X im zweiten Stock
 
-Inside a <span style='color: red;'>X</span> on the third floor
-= Inside a <span style='color: red;'>X</span> on the third floor
+Inside a X on the third floor
+= In einem X im dritten Stock
 
-Inside a <span style='color: red;'>X</span> on the wall in the small alcove
-= Inside a <span style='color: red;'>X</span> on the wall in the small alcove
+Inside a X on the wall in the small alcove
+= In einem X an der Wand in der kleinen Nische
 
-Inside a <span style='color: red;'>X</span> on the wall near the pool
-= Inside a <span style='color: red;'>X</span> on the wall near the pool
+Inside a X on the wall near the pool
+= In einem X an der Wand beim Becken
 
-Inside a <span style='color: red;'>X</span> on the wall other side of the small alcove
-= Inside a <span style='color: red;'>X</span> on the wall other side of the small alcove
+Inside a X on the wall other side of the small alcove
+= In einem X an der Wand gegenüber der kleinen Nische
 
-Inside a <span style='color: red;'>△</span> at the Ferris wheel
-= Inside a <span style='color: red;'>△</span> at the Ferris wheel
+Inside a △ at the Ferris wheel
+= In einem △ am Riesenrad
 
-Inside a <span style='color: red;'>△</span> on a wall near a swing
-= Inside a <span style='color: red;'>△</span> on a wall near a swing
+Inside a △ on a wall near a swing
+= In einem △ an einer Wand bei einer Schaukel
 
-Inside a <span style='color: red;'>△</span> on a wall near the hot spring
-= Inside a <span style='color: red;'>△</span> on a wall near the hot spring
+Inside a △ on a wall near the hot spring
+= In einem △ an einer Wand bei der heißen Quelle
 
-Inside a <span style='color: red;'>△</span> on the first floor
-= Inside a <span style='color: red;'>△</span> on the first floor
+Inside a △ on the first floor
+= In einem △ im ersten Stock
 
-Inside a <span style='color: red;'>△</span> on the ledge with a banana
-= Inside a <span style='color: red;'>△</span> on the ledge with a banana
+Inside a △ on the ledge with a banana
+= In einem △ auf dem Vorsprung mit einer Banane
 
-Inside a <span style='color: red;'>△</span> on the left side of the beach
-= Inside a <span style='color: red;'>△</span> on the left side of the beach
+Inside a △ on the left side of the beach
+= In einem △ links am Strand
 
-Inside a <span style='color: red;'>△</span> on the right side of the beach
-= Inside a <span style='color: red;'>△</span> on the right side of the beach
+Inside a △ on the right side of the beach
+= In einem △ rechts am Strand
 
-Inside a <span style='color: red;'>△</span> on the second floor
-= Inside a <span style='color: red;'>△</span> on the second floor
+Inside a △ on the second floor
+= In einem △ im zweiten Stock
 
-Inside a <span style='color: red;'>◯</span> near the mudboat rental
-= Inside a <span style='color: red;'>◯</span> near the mudboat rental
+Inside a ◯ near the mudboat rental
+= In einem ◯ beim Schlammboot-Verleih
 
-Inside a <span style='color: red;'>◯</span> near the starting point
-= Inside a <span style='color: red;'>◯</span> near the starting point
+Inside a ◯ near the starting point
+= In einem ◯ beim Startpunkt
 
-Inside a <span style='color: red;'>◯</span> on the floor of the Ferris wheel axe
-= Inside a <span style='color: red;'>◯</span> on the floor of the Ferris wheel axe
+Inside a ◯ on the floor of the Ferris wheel axe
+= In einem ◯ am Boden der Riesenradachse
 
-Inside a <span style='color: red;'>◯</span> on the house with the balcony
-= Inside a <span style='color: red;'>◯</span> on the house with the balcony
+Inside a ◯ on the house with the balcony
+= In einem ◯ am Haus mit dem Balkon
 
-Inside a <span style='color: red;'>◯</span> on the side of the Ferris wheel axe
-= Inside a <span style='color: red;'>◯</span> on the side of the Ferris wheel axe
+Inside a ◯ on the side of the Ferris wheel axe
+= In einem ◯ an der Seite der Riesenradachse
 
-Inside a <span style='color: red;'>◯</span> on the towers building
-= Inside a <span style='color: red;'>◯</span> on the towers building
+Inside a ◯ on the towers building
+= In einem ◯ am Turmgebäude
 
 Inside a basket near the entrance
-= Inside a basket near the entrance
+= In einem Korb beim Eingang
 
 Inside a basket on the beach
-= Inside a basket on the beach
+= In einem Korb am Strand
 
 Inside a blue shine outline near the cannon
-= Inside a blue shine outline near the cannon
+= In einem blauen Sonnenumriss bei der Kanone
 
 Inside a blue shine outline near the sunflowers
-= Inside a blue shine outline near the sunflowers
+= In einem blauen Sonnenumriss bei den Sonnenblumen
 
 Inside a blue shine outline on the wall near the Ricco Tower
-= Inside a blue shine outline on the wall near the Ricco Tower
+= In einem blauen Sonnenumriss an der Wand beim Ricco Tower
 
 Inside a book
-= Inside a book
+= In einem Buch
 
 Inside a bookshelf
-= Inside a bookshelf
+= In einem Bücherregal
 
 Inside a bucket
-= Inside a bucket
+= In einem Eimer
 
 Inside a building with the breakable window
-= Inside a building with the breakable window
+= In einem Gebäude mit dem zerbrechlichen Fenster
 
 Inside a ceiling fan
-= Inside a ceiling fan
+= In einem Deckenventilator
 
 Inside a ceiling light
-= Inside a ceiling light
+= In einer Deckenlampe
 
 Inside a chandelier
-= Inside a chandelier
+= In einem Kronleuchter
 
 Inside a chest
-= Inside a chest
+= In einer Truhe
 
 Inside a crate in the room below the storage room
-= Inside a crate in the room below the storage room
+= In einer Kiste im Raum unter dem Lagerraum
 
 Inside a crate near the Ricco Tower
-= Inside a crate near the Ricco Tower
+= In einer Kiste beim Ricco Tower
 
 Inside a cubboard
-= Inside a cubboard
+= In einem Schrank
 
 Inside a cup
-= Inside a cup
+= In einer Tasse
 
 Inside a cupboard
-= Inside a cupboard
+= In einem Schrank
 
 Inside a drawer
-= Inside a drawer
+= In einer Schublade
 
 Inside a green cage near the swinging ships
-= Inside a green cage near the swinging ships
+= In einem grünen Käfig bei den Schiffschaukeln
 
 Inside a gutter
-= Inside a gutter
+= In einer Dachrinne
 
 Inside a jar
-= Inside a jar
+= In einem Krug
 
 Inside a oven
-= Inside a oven
+= In einem Ofen
 
 Inside a sand shine outline in the sand near surfboards
-= Inside a sand shine outline in the sand near surfboards
+= In einem Sonnenumriss im Sand bei den Surfbrettern
 
 Inside a sand shine outline near the Sand Cabana
-= Inside a sand shine outline near the Sand Cabana
+= In einem Sonnenumriss im Sand bei der Sand Cabana
 
 Inside a sand shine outline near the Surf Cabana
-= Inside a sand shine outline near the Surf Cabana
+= In einem Sonnenumriss im Sand bei der Surf Cabana
 
 Inside a sand shine outline on the peninsula
-= Inside a sand shine outline on the peninsula
+= In einem Sonnenumriss im Sand auf der Halbinsel
 
 Inside a shine drawing in the sand near the lighthouse
-= Inside a shine drawing in the sand near the lighthouse
+= In einer Sonnenzeichnung im Sand beim Leuchtturm
 
 Inside a statue
-= Inside a statue
+= In einer Statue
 
 Inside a torch
-= Inside a torch
+= In einer Fackel
 
 Inside a trophy
-= Inside a trophy
+= In einem Pokal
 
 Inside a vase
-= Inside a vase
+= In einer Vase
 
 Inside a wardrobe
-= Inside a wardrobe
+= In einem Kleiderschrank
 
 Inside an ice cube on the Delfino Airstrip
-= Inside an ice cube on the Delfino Airstrip
+= In einem Eiswürfel auf dem Delfino Airstrip
 
 Inside the green shell on the Clam Cups ride
-= Inside the green shell on the Clam Cups ride
+= In dem grünen Panzer der Muschel-Tassen-Fahrt
 
 Inside the jail
-= Inside the jail
+= Im Gefängnis
 
 Introduction
 = Introduction
@@ -19801,76 +20425,76 @@ Keese & Fire Keese
 = Keese & Fire Keese
 
 Key to 1F Ball Room obtained
-= Key to 1F Ball Room obtained
+= Schlüssel erhalten: Ballsaal (1F)
 
 Key to 1F Billiards Room obtained
-= Key to 1F Billiards Room obtained
+= Schlüssel erhalten: Billardzimmer (1F)
 
 Key to 1F Conservatory obtained
-= Key to 1F Conservatory obtained
+= Schlüssel erhalten: Wintergarten (1F)
 
 Key to 1F Courtyard obtained
-= Key to 1F Courtyard obtained
+= Schlüssel erhalten: Innenhof (1F)
 
 Key to 1F Dining Room obtained
-= Key to 1F Dining Room obtained
+= Schlüssel erhalten: Esszimmer (1F)
 
 Key to 1F Fortune-teller's Room obtained
-= Key to 1F Fortune-teller's Room obtained
+= Schlüssel erhalten: Zimmer der Wahrsagerin (1F)
 
 Key to 1F Laundry Room obtained
-= Key to 1F Laundry Room obtained
+= Schlüssel erhalten: Waschküche (1F)
 
 Key to 1F Stairs to 2F obtained
-= Key to 1F Stairs to 2F obtained
+= Schlüssel erhalten: Treppe zum 2F (1F)
 
 Key to 1F Storage Room obtained
-= Key to 1F Storage Room obtained
+= Schlüssel erhalten: Lagerraum (1F)
 
 Key to 2F Anteroom obtained
-= Key to 2F Anteroom obtained
+= Schlüssel erhalten: Vorzimmer (2F)
 
 Key to 2F Master Bedroom obtained
-= Key to 2F Master Bedroom obtained
+= Schlüssel erhalten: Elternschlafzimmer (2F)
 
 Key to 2F Parlor obtained
-= Key to 2F Parlor obtained
+= Schlüssel erhalten: Salon (2F)
 
 Key to 2F Sitting Room obtained
-= Key to 2F Sitting Room obtained
+= Schlüssel erhalten: Wohnzimmer (2F)
 
 Key to 2F The Twins' Room obtained
-= Key to 2F The Twins' Room obtained
+= Schlüssel erhalten: Zimmer der Zwillinge (2F)
 
 Key to 2F West Hallway obtained
-= Key to 2F West Hallway obtained
+= Schlüssel erhalten: Westflur (2F)
 
 Key to 3F Armory obtained
-= Key to 3F Armory obtained
+= Schlüssel erhalten: Rüstkammer (3F)
 
 Key to 3F Balcony obtained
-= Key to 3F Balcony obtained
+= Schlüssel erhalten: Balkon (3F)
 
 Key to 3F Clockwork Room obtained
-= Key to 3F Clockwork Room obtained
+= Schlüssel erhalten: Uhrwerkzimmer (3F)
 
 Key to 3F Safari Room obtained
-= Key to 3F Safari Room obtained
+= Schlüssel erhalten: Safarizimmer (3F)
 
 Key to 3F The Artist's Studio obtained
-= Key to 3F The Artist's Studio obtained
+= Schlüssel erhalten: Atelier des Künstlers (3F)
 
 Key to BF Breaker Room obtained
-= Key to BF Breaker Room obtained
+= Schlüssel erhalten: Sicherungsraum (BF)
 
 Key to BF Cellar obtained
-= Key to BF Cellar obtained
+= Schlüssel erhalten: Keller (BF)
 
 Key to BF Cold Storage obtained
-= Key to BF Cold Storage obtained
+= Schlüssel erhalten: Kühlraum (BF)
 
 Key to BF Pipe Room obtained
-= Key to BF Pipe Room obtained
+= Schlüssel erhalten: Rohrraum (BF)
 
 King of Hyrule
 = King of Hyrule
@@ -19915,10 +20539,10 @@ Little Boo Peep
 = Little Boo Peep
 
 Location unlocked
-= Location unlocked
+= Ort freigeschaltet
 
 Location visited
-= Location visited
+= Ort besucht
 
 Loot the Sailor
 = Loot the Sailor
@@ -20302,34 +20926,34 @@ Mario's Glove
 = Mario's Glove
 
 Mario's Glove obtained
-= Mario's Glove obtained
+= Marios Handschuh: erhalten
 
 Mario's Hat
 = Mario's Hat
 
 Mario's Hat obtained
-= Mario's Hat obtained
+= Marios Mütze: erhalten
 
 Mario's Letter
 = Mario's Letter
 
 Mario's Letter obtained
-= Mario's Letter obtained
+= Marios Brief: erhalten
 
 Mario's Shoe
 = Mario's Shoe
 
 Mario's Shoe obtained
-= Mario's Shoe obtained
+= Marios Schuh: erhalten
 
 Mario's Star
 = Mario's Star
 
 Mario's Star obtained
-= Mario's Star obtained
+= Marios Stern: erhalten
 
 Max health (quarter hearts; the lowest two bits count heart pieces)
-= Max health (quarter hearts; the lowest two bits count heart pieces)
+= Max. Gesundheit (Viertelherzen; die untersten zwei Bits zählen Herzteile)
 
 Medium Pearl
 = Medium Pearl
@@ -20389,28 +21013,28 @@ Near Chu Jelly Juice Shop
 = Near Chu Jelly Juice Shop
 
 Near the Hall of Wealth
-= Near the Hall of Wealth
+= Bei der Halle des Reichtums
 
 New Game +
 = New Game +
 
 Next to Sam's bench
-= Next to Sam's bench
+= Neben Sams Bank
 
 Next to a bookshelf
-= Next to a bookshelf
+= Neben einem Bücherregal
 
 Next to a fireplace
-= Next to a fireplace
+= Neben einem Kamin
 
 Next to the counter
-= Next to the counter
+= Neben der Theke
 
 Next to the door
-= Next to the door
+= Neben der Tür
 
 Next to the stairs
-= Next to the stairs
+= Neben der Treppe
 
 Niko
 = Niko
@@ -20434,52 +21058,52 @@ Olivio
 = Olivio
 
 On a blue scaffolding above a rotating crane
-= On a blue scaffolding above a rotating crane
+= Auf einem blauen Gerüst über einem drehenden Kran
 
 On a blue scaffolding above a ship
-= On a blue scaffolding above a ship
+= Auf einem blauen Gerüst über einem Schiff
 
 On a ledge at the back of the second floor of the hotel
-= On a ledge at the back of the second floor of the hotel
+= Auf einem Vorsprung hinten im zweiten Stock des Hotels
 
 On a ledge near the towers building
-= On a ledge near the towers building
+= Auf einem Vorsprung beim Turmgebäude
 
 On a platform at the top of a palm tree
-= On a platform at the top of a palm tree
+= Auf einer Plattform oben auf einer Palme
 
 On a shelf
-= On a shelf
+= Auf einem Regal
 
 On a table
-= On a table
+= Auf einem Tisch
 
 On the ceiling of a hut
-= On the ceiling of a hut
+= An der Decke einer Hütte
 
 On the ceiling of the Sand Cabana
-= On the ceiling of the Sand Cabana
+= An der Decke der Sand Cabana
 
 On the first platform
-= On the first platform
+= Auf der ersten Plattform
 
 On the ground
-= On the ground
+= Auf dem Boden
 
 On the highest platform near the Ricco Tower
-= On the highest platform near the Ricco Tower
+= Auf der höchsten Plattform beim Ricco Tower
 
 On the highest rope at the end of the amphitheater path
-= On the highest rope at the end of the amphitheater path
+= Auf dem höchsten Seil am Ende des Amphitheaterwegs
 
 On the ledge of a pillar near the pool
-= On the ledge of a pillar near the pool
+= Auf dem Vorsprung einer Säule beim Becken
 
 On the pillar near the two clouds
-= On the pillar near the two clouds
+= Auf der Säule bei den zwei Wolken
 
 On the swinging ships support
-= On the swinging ships support
+= Auf der Stütze der Schiffschaukeln
 
 Orca
 = Orca
@@ -20500,7 +21124,7 @@ Picto Box
 = Picto Box
 
 Pink Clockwork Soldier captured
-= Pink Clockwork Soldier captured
+= Rosa Aufzieh-Soldat gefangen
 
 Pinwheel
 = Pinwheel
@@ -20509,16 +21133,16 @@ Pirate's Charm
 = Pirate's Charm
 
 Plant opened
-= Plant opened
+= Pflanze geöffnet
 
 Plant watered on Area 2
-= Plant watered on Area 2
+= Pflanze in Gebiet 2 gegossen
 
 Plant watered on Area 3
-= Plant watered on Area 3
+= Pflanze in Gebiet 3 gegossen
 
 Plant watered on Area 4
-= Plant watered on Area 4
+= Pflanze in Gebiet 4 gegossen
 
 Poe
 = Poe
@@ -20530,7 +21154,7 @@ Postbox
 = Briefkasten
 
 Postbox is wriggling
-= Postbox is wriggling
+= Briefkasten zappelt
 
 Postman Statue
 = Postman Statue
@@ -20584,19 +21208,19 @@ Red Jewels
 = Red Jewels
 
 Red Rupee obtained
-= Red Rupee obtained
+= Roter Rubin: erhalten
 
 River freezed
-= River freezed
+= Fluss gefroren
 
 Rock Spire Isle: Purchased from Beedle
-= Rock Spire Isle: Purchased from Beedle
+= Rock Spire Isle: bei Beedle gekauft
 
 Rocket Nozzle unlocked
-= Rocket Nozzle unlocked
+= Raketendüse freigeschaltet
 
 Room upside down
-= Room upside down
+= Raum steht kopf
 
 Rose
 = Rose
@@ -20650,13 +21274,13 @@ Secret: Episode 6 Red Coins Challenge
 = Secret: Episode 6 Red Coins Challenge
 
 Secret: Episode 8 Spray the Sun
-= Secret: Episode 8 Spray the Sun
+= Geheimnis: Episode 8, die Sonne abspritzen
 
 Secret: On the wall of Hidden Stairs
-= Secret: On the wall of Hidden Stairs
+= Geheimnis: an der Wand der versteckten Treppe
 
 Secret: Spray the Golden Bird
-= Secret: Spray the Golden Bird
+= Geheimnis: den goldenen Vogel abspritzen
 
 Seen
 = Gesehen
@@ -22375,19 +22999,19 @@ Songs
 = Lieder
 
 Spade Key to BF Secret Altar obtained
-= Spade Key to BF Secret Altar obtained
+= Pik-Schlüssel erhalten (Geheimer Altar (BF))
 
 Spade door to BF North Hallway unlocked
-= Spade door to BF North Hallway unlocked
+= Pik-Tür aufgeschlossen: Nordflur (BF)
 
 Spade door to BF Secret Altar unlocked
-= Spade door to BF Secret Altar unlocked
+= Pik-Tür aufgeschlossen: Geheimer Altar (BF)
 
 Spade door to BF Secret Altar unsealed
-= Spade door to BF Secret Altar unsealed
+= Pik-Tür entsiegelt: Geheimer Altar (BF)
 
 Speedy Spirit captured / escaped
-= Speedy Spirit captured / escaped
+= Flinker Geist gefangen / entkommen
 
 Spoils Bag
 = Spoils Bag
@@ -22441,7 +23065,7 @@ Tingle
 = Tingle
 
 Tingle Chest appeared
-= Tingle Chest appeared
+= Tingle-Truhe erschienen
 
 Tingle Island
 = Tingle Island
@@ -22450,34 +23074,34 @@ Tingle Tuner
 = Tingle Tuner
 
 To the left of Zunari's Shop
-= To the left of Zunari's Shop
+= Links von Zunaris Laden
 
 To the left of the blackboard
-= To the left of the blackboard
+= Links von der Tafel
 
 To the left of the door
-= To the left of the door
+= Links von der Tür
 
 To the left of the stage
-= To the left of the stage
+= Links von der Bühne
 
 To the right of Zunari's Shop
-= To the right of Zunari's Shop
+= Rechts von Zunaris Laden
 
 To the right of the blackboard
-= To the right of the blackboard
+= Rechts von der Tafel
 
 To the right of the door
-= To the right of the door
+= Rechts von der Tür
 
 To the right of the stage
-= To the right of the stage
+= Rechts von der Bühne
 
 Toad reassured
-= Toad reassured
+= Toad beruhigt
 
 Tombstone is glowing
-= Tombstone is glowing
+= Grabstein leuchtet
 
 Tott
 = Tott
@@ -22492,7 +23116,7 @@ Treasures
 = Schätze
 
 Turbo Nozzle unlocked
-= Turbo Nozzle unlocked
+= Turbodüse freigeschaltet
 
 Turboo
 = Turboo
@@ -22504,31 +23128,31 @@ UnderBoo
 = UnderBoo
 
 Underwater below a red platform with an arrow
-= Underwater below a red platform with an arrow
+= Unter Wasser unter einer roten Plattform mit einem Pfeil
 
 Underwater below the waterfall
-= Underwater below the waterfall
+= Unter Wasser unter dem Wasserfall
 
 Underwater following a school of blue fish
-= Underwater following a school of blue fish
+= Unter Wasser, einem Schwarm blauer Fische folgen
 
 Underwater following a school of red fish
-= Underwater following a school of red fish
+= Unter Wasser, einem Schwarm roter Fische folgen
 
 Underwater near the island with palm trees
-= Underwater near the island with palm trees
+= Unter Wasser bei der Insel mit Palmen
 
 Underwater near the wooden planks in the river
-= Underwater near the wooden planks in the river
+= Unter Wasser bei den Holzplanken im Fluss
 
 Underwater on the left side of the windmill
-= Underwater on the left side of the windmill
+= Unter Wasser links von der Windmühle
 
 Underwater on the right side of the beach
-= Underwater on the right side of the beach
+= Unter Wasser rechts am Strand
 
 Underwater on the right side of the windmill
-= Underwater on the right side of the windmill
+= Unter Wasser rechts von der Windmühle
 
 Valoo
 = Valoo
@@ -22537,16 +23161,16 @@ Visited
 = Visited
 
 Walls fade away
-= Walls fade away
+= Wände verblassen
 
 Water Element Medal
 = Water Element Medal
 
 Water Element Medal obtained
-= Water Element Medal obtained
+= Medaille des Wasserelements: erhalten
 
 Waterfall stopped
-= Waterfall stopped
+= Wasserfall gestoppt
 
 Wild Pig
 = Wild Pig
@@ -22564,7 +23188,7 @@ Wind's Requiem
 = Wind's Requiem
 
 Windfall Island: Received from Mila
-= Windfall Island: Received from Mila
+= Windfall Island: von Mila erhalten
 
 Windfall's Gang of Boys, The Killer Bees
 = Windfall's Gang of Boys, The Killer Bees
@@ -22573,7 +23197,7 @@ Wizzrobe
 = Wizzrobe
 
 Yoshi unlocked
-= Yoshi unlocked
+= Yoshi freigeschaltet
 
 Zephos & Cyclos
 = Zephos & Cyclos
@@ -22743,10 +23367,10 @@ Kazuya
 = Kazuya
 
 Kick 13 level 1
-= Kick 13 level 1
+= Kick 13, Stufe 1
 
 Kick 13 level 2
-= Kick 13 level 2
+= Kick 13, Stufe 2
 
 King
 = King
@@ -22776,10 +23400,10 @@ Maximum health (units of 100)
 = Maximale Gesundheit (in Hundertern)
 
 Meteor level 1
-= Meteor level 1
+= Meteor, Stufe 1
 
 Meteor level 2
-= Meteor level 2
+= Meteor, Stufe 2
 
 Michelle
 = Michelle
@@ -22950,10 +23574,10 @@ Sound output
 = Tonausgabe
 
 Stringer level 1
-= Stringer level 1
+= Stringer, Stufe 1
 
 Stringer level 2
-= Stringer level 2
+= Stringer, Stufe 2
 
 Stylish
 = Stylish
@@ -22995,10 +23619,10 @@ Versus wins
 = Versus-Siege
 
 Vortex level 1
-= Vortex level 1
+= Vortex, Stufe 1
 
 Vortex level 2
-= Vortex level 2
+= Vortex, Stufe 2
 
 Wang
 = Wang
@@ -27505,12 +28129,6 @@ BALDUR.gam (BALDUR.SAV holds the areas)
 BISLPSP02124GRA-S00 (one file per save, in a numbered folder)
 = BISLPSP02124GRA-S00 (eine Datei pro Spielstand, in einem nummerierten Ordner)
 
-Binary saves (the game's default, and ironman) are edited in place and stay binary, with names read from the save's own string table. Debug-mode text saves open too
-= Binäre Spielstände (der Standard des Spiels und Ironman) werden direkt bearbeitet und bleiben binär, mit Namen aus der eigenen Zeichenfolgentabelle des Spielstands. Auch Textspielstände aus dem Debug-Modus lassen sich öffnen
-
-Binary saves (the game's default, and ironman) are edited in place and stay binary; the game doesn't publish its field names, so most fields show as numbers unless you add a token file. Debug-mode text saves open with every name
-= Binäre Spielstände (der Standard des Spiels und Ironman) werden direkt bearbeitet und bleiben binär; das Spiel veröffentlicht seine Feldnamen nicht, daher erscheinen die meisten Felder als Zahlen, solange Sie keine Token-Datei hinzufügen. Textspielstände aus dem Debug-Modus lassen sich mit allen Namen öffnen
-
 Campaign<n>\\<slot>\\save.CSF (the player), <level>.level (each area)
 = Campaign<n>\<slot>\save.CSF (der Spieler), <level>.level (jedes Gebiet)
 
@@ -27663,9 +28281,6 @@ Game screen: Clams, each friend's level, heart and juice in Headspace and Farawa
 
 Game screen: DNA fragments, the pilot's records and every perk with its level and lock, from CurrentPlayerSave.sav (the unlocked perks and blueprints stay in the Tree). Checked on a public save
 = Spielansicht: DNA-Fragmente, die Aufzeichnungen des Piloten und jeder Perk mit Level und Sperre, aus CurrentPlayerSave.sav (die freigeschalteten Perks und Baupläne bleiben im Baum). An einem öffentlichen Spielstand geprüft
-
-Game screen: Eden tokens, win streaks, deaths and the other counters, and every achievement, seen collectible and challenge as an unlock flag, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again. Checked on public saves of all four versions
-= Spielansicht: Eden-Token, Siegesserien, Tode und die übrigen Zähler sowie jeder Erfolg, jedes gesehene Sammelobjekt und jede Herausforderung als Freischaltungs-Flag, für Rebirth, Afterbirth, Afterbirth+ und Repentance. Die Prüfsumme des Spielstands wird neu geschrieben. An öffentlichen Spielständen aller vier Versionen geprüft
 
 Game screen: Ergo, level, humanity, the six stats, and every item's count. Checked on a public save
 = Spielansicht: Ergo, Level, Humanity, die sechs Werte und die Anzahl jedes Gegenstands. An einem öffentlichen Spielstand geprüft
@@ -28834,9 +29449,6 @@ The save's SHA-1 checksum and zlib packing are handled, so the unpacked data can
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = Für die Wertsuche entpackt (eine bekannte Zahl finden, dann ändern); beim Speichern wieder gepackt
 
-Unpacked for Value search and packed again on save (the header, chunk layout and footer are kept). Players' gold and influence are on the Tree for the game versions that keep them in the known place. Checked on public sample saves for unpack and repack
-= Für die Wertsuche entpackt und beim Speichern wieder gepackt (Header, Chunk-Layout und Footer bleiben erhalten). Gold und Einfluss der Spieler stehen im Baum für die Spielversionen, die sie an der bekannten Stelle führen. Entpacken und erneutes Packen an öffentlichen Beispielspielständen geprüft
-
 Unpacked for Value search: the RC4 encryption and zlib chunks are removed and put back, with the save's MD5 written again
 = Für die Wertsuche entpackt: Die RC4-Verschlüsselung und die zlib-Chunks werden entfernt und wieder angebracht, mit neu geschriebenem MD5 des Spielstands
 
@@ -29746,9 +30358,6 @@ Close the game first (and turn off Steam cloud saves).
 
 Close the game first.
 = Zuerst das Spiel schließen.
-
-Close the game first. Achievements, items seen and challenges are 0 (locked) or 1 (unlocked), numbered as in the game's own lists; the checksum is written again on save.
-= Zuerst das Spiel schließen. Erfolge, gesehene Gegenstände und Herausforderungen sind 0 (gesperrt) oder 1 (freigeschaltet), nummeriert wie in den Listen des Spiels; die Prüfsumme wird beim Speichern neu geschrieben.
 
 Close the game first. Cash is in cents (500000 is $5,000). The level is stored counting from 0, so 49 is the top level. Changing the level alone doesn't change the respect the game thinks you have earned, so set total respect with it. The save's checksum is rewritten.
 = Zuerst das Spiel schließen. Bargeld steht in Cent (500000 sind 5.000 $). Die Stufe wird ab 0 gezählt gespeichert, daher ist 49 die höchste Stufe. Eine geänderte Stufe allein ändert nicht den Respekt, den das Spiel als verdient ansieht; deshalb den Gesamtrespekt mit setzen. Die Prüfsumme des Spielstands wird neu geschrieben.
@@ -38093,6 +38702,27 @@ Game screen: money, renown and the count of every item by name in the inventory'
 
 # src/game_ui/stellaris.rs
 
+This empire has no research in the save.
+= Dieses Imperium hat keine Forschung im Spielstand.
+
+Physics
+= Physik
+
+Society
+= Gesellschaft
+
+Engineering
+= Ingenieurwesen
+
+Nothing being researched
+= Keine laufende Forschung
+
+Stored points
+= Gespeicherte Punkte
+
+A technology is finished when its progress reaches its cost. Stored points speed up research until they run out.
+= Eine Technologie ist fertig, wenn ihr Fortschritt ihre Kosten erreicht. Gespeicherte Punkte beschleunigen die Forschung, bis sie aufgebraucht sind.
+
 A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems.
 = Eine Kolonie kann ihre Klasse nur zwischen den bewohnbaren Klassen wechseln; Sterne, Habitate, Ringwelten und andere gebaute oder besondere Himmelskörper behalten ihre. Bewohnbarkeit, Bezirke und Jobs berechnet das Spiel selbst neu. Ein geändertes Vorkommen wird gegen eine andere Art getauscht, die es in der Galaxie schon gibt. Eine Hyperraumroute wird an beiden Enden hinzugefügt oder gekappt; eine neue ist so lang wie der Abstand der beiden Systeme.
 
@@ -38865,9 +39495,6 @@ Baldur's Gate 3 save: the party summary is shown read-only.
 
 Larian save package: its game data is unpacked here and packed again, with the package checksum, when you save.
 = Larian-Spielstandpaket: Seine Spieldaten werden hier entpackt und beim Speichern mit der Paketprüfsumme wieder gepackt.
-
-Civilization VII save: unpacked for you and packed again on save. Where the save keeps its players' gold and influence in a known place they are on the Tree; any other number can be found with Value search.
-= Civilization-VII-Spielstand: für dich entpackt und beim Speichern wieder gepackt. Wo der Spielstand Gold und Einfluss der Spieler an einer bekannten Stelle ablegt, stehen sie im Baum; jede andere Zahl findest du mit der Wertsuche.
 
 Unreal save with a length in front: unpacked for you and packed again on save.
 = Unreal-Spielstand mit vorangestellter Länge: für dich entpackt und beim Speichern wieder gepackt.

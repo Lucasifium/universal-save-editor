@@ -721,32 +721,9 @@ pub fn balatro(ui: &mut Ui, cx: &mut GameCtx) {
             ("Consumable slots", "/cardAreas/consumeables/config/card_limit".into()),
         ]);
     });
-    for (title, area) in [("Jokers", "/cardAreas/jokers/cards"), ("Consumables", "/cardAreas/consumeables/cards")] {
-        let cards = keys(cx, area);
-        panel(ui, title, |ui| {
-            if cards.is_empty() {
-                ui.weak(tr("None right now."));
-            }
-            egui::Grid::new(("bal_cards", title)).num_columns(3).striped(true).spacing([12.0, 4.0]).show(ui, |ui| {
-                for c in &cards {
-                    let cp = join(area, c);
-                    let card = cx.text(&format!("{cp}/label")).unwrap_or_else(|| c.clone());
-                    ui.label(RichText::new(&card).strong());
-                    ui.horizontal(|ui| {
-                        ui.weak(tr("sells for"));
-                        cx.editor_named(ui, &format!("{cp}/sell_cost"), 50.0, &format!("{card}, {}", tr("sells for")));
-                    });
-                    ui.horizontal(|ui| {
-                        if cx.get(&format!("{cp}/edition")).is_some() {
-                            ui.weak(tr("edition"));
-                            cx.editor_named(ui, &format!("{cp}/edition/type"), 90.0, &format!("{card}, {}", tr("edition")));
-                        }
-                    });
-                    ui.end_row();
-                }
-            });
-        });
-    }
+    super::balatro::held(ui, cx, "Jokers", "/cardAreas/jokers/cards");
+    super::balatro::held(ui, cx, "Consumables", "/cardAreas/consumeables/cards");
+    super::balatro::deck(ui, cx);
     let hands = keys(cx, "/GAME/hands");
     if !hands.is_empty() {
         panel(ui, "Poker hands", |ui| {
@@ -771,10 +748,6 @@ pub fn balatro(ui: &mut Ui, cx: &mut GameCtx) {
                 }
             });
         });
-    }
-    let deck = keys(cx, "/cardAreas/deck/cards").len();
-    if deck > 0 {
-        ui.weak(trf("{0} cards in the deck (edit them in the Tree tab).", &[&deck]));
     }
 }
 
@@ -962,124 +935,6 @@ fn balatro_name(id: &str) -> String {
         })
         .collect::<Vec<_>>()
         .join(" ")
-}
-
-// ------------------------------------------------------------------ Slay the Spire
-
-pub fn slay_the_spire(ui: &mut Ui, cx: &mut GameCtx) {
-    let accent = Color32::from_rgb(200, 90, 60);
-    let who = cx.text("/name").map(|n| words(&n.to_lowercase())).unwrap_or_else(|| "Run".into());
-    let mut sub = vec![];
-    if let Some(a) = cx.int("/act_num") {
-        sub.push(trf("Act {0}", &[&a]));
-    }
-    if let Some(f) = cx.int("/floor_num") {
-        sub.push(trf("Floor {0}", &[&f]));
-    }
-    if let Some(a) = cx.int("/ascension_level").filter(|&a| a > 0) {
-        sub.push(trf("Ascension {0}", &[&a]));
-    }
-    hero(ui, accent, &who, &sub.join("  \u{00B7}  "), |ui| {
-        cx.tile(ui, "Gold", "/gold", accent);
-        cx.tile(ui, "HP", "/current_health", accent);
-        cx.tile(ui, "Max HP", "/max_health", accent);
-        cx.tile(ui, "Potion slots", "/potion_slots", accent);
-    });
-    if let (Some(h), Some(m)) = (cx.num("/current_health"), cx.num("/max_health")) {
-        meter(ui, "HP", h, m, Color32::from_rgb(200, 60, 60));
-        ui.add_space(8.0);
-    }
-    let lists: [(&str, &str); 3] = [("Deck", "/cards"), ("Relics", "/relics"), ("Potions", "/potions")];
-    let mut change: Option<(String, Value)> = None;
-    columns(ui, 280.0, lists.len(), |ui, i| {
-        let (title, p) = lists[i];
-        let Some(Value::Array(items)) = cx.get(p).cloned() else { return };
-        panel(ui, &trf("{0} ({1})", &[&crate::i18n::tr_any(title), &items.len()]), |ui| {
-            // The name column keeps its width: a grid otherwise sizes it from the narrowest first frame.
-            egui::Grid::new(("sts", title)).num_columns(3).striped(true).spacing([8.0, 3.0]).min_col_width(150.0).show(ui, |ui| {
-                if items.first().is_some_and(Value::is_object) {
-                    ui.weak(tr("Card"));
-                    ui.weak(tr("Upgrades")).on_hover_text(tr("How many times the card was upgraded (0 = not upgraded; most cards take 1)"));
-                    ui.label("");
-                    ui.end_row();
-                }
-                for (n, it) in items.iter().enumerate() {
-                    let ip = format!("{p}/{n}");
-                    if it.is_object() {
-                        cx.editor_named(ui, &format!("{ip}/id"), 150.0, &tr("Card"));
-                        ui.horizontal(|ui| {
-                            ui.weak("+").on_hover_text(tr("Upgrade count"));
-                            cx.editor_named(ui, &format!("{ip}/upgrades"), 34.0, &tr("Upgrades"));
-                        });
-                    } else {
-                        cx.editor_named(ui, &ip, 150.0, &tr("Card"));
-                        ui.label("");
-                    }
-                    if crate::widgets::small_button(ui, "\u{00D7}").on_hover_text(tr("Remove")).clicked() {
-                        let mut left = items.clone();
-                        left.remove(n);
-                        change = Some((p.to_string(), Value::Array(left)));
-                        if p == "/relics" {
-                            if let Some(Value::Array(mut counters)) = cx.get("/relic_counters").cloned() {
-                                if n < counters.len() {
-                                    counters.remove(n);
-                                    cx.set("/relic_counters", Value::Array(counters));
-                                }
-                            }
-                        }
-                    }
-                    ui.end_row();
-                }
-            });
-            let id = egui::Id::new(("sts_add", title));
-            let mut name = ui.data(|d| d.get_temp::<String>(id)).unwrap_or_default();
-            // Ids already in this save, so a card, relic or potion that is there can be picked
-            // instead of typed (the game's own spelling matters).
-            let mut known: Vec<String> = items.iter().filter_map(|it| it.as_str().or_else(|| it.get("id").and_then(|v| v.as_str()))).map(str::to_string).collect();
-            known.sort();
-            known.dedup();
-            ui.horizontal(|ui| {
-                widgets::id_picker(ui, title, &mut name, &known, "internal id, e.g. Strike_R", 150.0);
-                if ui.button(tr("Add")).clicked() && !name.trim().is_empty() {
-                    let mut more = items.clone();
-                    more.push(match i {
-                        0 => serde_json::json!({"id": name.trim(), "upgrades": 0, "misc": 0}),
-                        _ => Value::String(name.trim().to_string()),
-                    });
-                    change = Some((p.to_string(), Value::Array(more)));
-                    if p == "/relics" {
-                        if let Some(Value::Array(mut counters)) = cx.get("/relic_counters").cloned() {
-                            counters.push(Value::from(-1));
-                            cx.set("/relic_counters", Value::Array(counters));
-                        }
-                    }
-                    name.clear();
-                }
-            });
-            ui.data_mut(|d| d.insert_temp(id, name));
-        });
-    });
-    if let Some((p, v)) = change {
-        cx.set(&p, v);
-    }
-    let flags: Vec<&str> = ["has_emerald_key", "has_ruby_key", "has_sapphire_key", "is_ascension_mode", "is_final_act_on"].into_iter().filter(|k| cx.get(&format!("/{k}")).is_some()).collect();
-    if !flags.is_empty() || cx.get("/ascension_level").is_some() {
-        panel(ui, "Run settings", |ui| {
-            super::row_grid(ui, "sts_run", [14.0, 4.0], 80.0).show(ui, |ui| {
-                for (label, k) in [("Ascension level", "ascension_level"), ("Floor", "floor_num"), ("Act", "act_num"), ("Shop card removal cost", "purgeCost")] {
-                    if cx.get(&format!("/{k}")).is_some() {
-                        cx.grid_row(ui, label, &format!("/{k}"), 80.0);
-                    }
-                }
-            });
-            ui.horizontal_wrapped(|ui| {
-                for k in &flags {
-                    cx.chip(ui, &words(k.trim_start_matches("has_")), &format!("/{k}"), accent);
-                }
-            });
-            ui.weak(tr("The three keys unlock the Heart; Final act lets the run go on to Act 4. Ids must be the game's own (a wrong one can stop the run loading); removing a relic also drops its counter."));
-        });
-    }
 }
 
 /// Where an RE Engine save keeps its save slots: the first array of objects with `_Data`
@@ -1421,10 +1276,11 @@ pub fn paradox(ui: &mut Ui, cx: &mut GameCtx, kind: &str) {
                 }
             }
         });
-        let names: Vec<String> = ["Empire", "Systems", "Leaders"].iter().map(|s| s.to_string()).collect();
+        let names: Vec<String> = ["Empire", "Systems", "Leaders", "Research"].iter().map(|s| s.to_string()).collect();
         match super::pages(ui, "st_tab", &names) {
             1 => return super::stellaris::systems(ui, cx, id, accent),
             2 => return super::stellaris::leaders(ui, cx, id),
+            3 => return super::stellaris::research(ui, cx, id),
             _ => {}
         }
         if cx.get(&format!("{c}/new_name")).is_some() {
@@ -1449,35 +1305,7 @@ pub fn paradox(ui: &mut Ui, cx: &mut GameCtx, kind: &str) {
         return;
     }
     if kind.starts_with("Hearts of Iron") {
-        let tag = cx.text("/player").unwrap_or_default();
-        let c = format!("/countries/{tag}");
-        let mut sub = vec![date.clone()];
-        if let Some(i) = cx.text("/ideology") {
-            sub.push(words(&i));
-        }
-        if let Some(d) = cx.text("/difficulty") {
-            sub.push(trf("{0} difficulty", &[&d]));
-        }
-        if cx.text("/ironman").is_some_and(|s| !s.is_empty()) {
-            sub.push(tr("ironman").into());
-        }
-        hero(ui, accent, &tag, &sub.join("  \u{00B7}  "), |ui| {
-            cx.tile(ui, "Political power", &format!("{c}/politics/political_power"), accent);
-            cx.tile(ui, "Stability", &format!("{c}/stability"), accent);
-            cx.tile(ui, "War support", &format!("{c}/war_support"), accent);
-            cx.tile(ui, "Command power", &format!("{c}/command_power"), accent);
-        });
-        panel(ui, "Country", |ui| {
-            grid(ui, cx, "hoi_c", &[
-                ("Army experience", format!("{c}/army_experience")),
-                ("Navy experience", format!("{c}/navy_experience")),
-                ("Air experience", format!("{c}/air_experience")),
-                ("Research slots", format!("{c}/research_slot")),
-                ("Capital state", format!("{c}/capital")),
-            ]);
-            ui.weak(tr("Stability and war support run from 0 to 1 (0.5 is 50%)."));
-        });
-        return;
+        return super::paradox::hoi4(ui, cx);
     }
     if kind.starts_with("Europa Universalis IV") {
         return super::screens2::eu4(ui, cx);
@@ -1510,6 +1338,18 @@ pub fn paradox(ui: &mut Ui, cx: &mut GameCtx, kind: &str) {
     }
     if kind.starts_with("Crusader Kings II ") {
         return super::screens2::ck2(ui, cx);
+    }
+    if kind.starts_with("Crusader Kings III ") {
+        return super::paradox::ck3(ui, cx);
+    }
+    if kind.starts_with("Europa Universalis V ") {
+        return super::paradox::eu5(ui, cx);
+    }
+    if kind.starts_with("Victoria 3 ") {
+        return super::paradox::vic3(ui, cx);
+    }
+    if kind.starts_with("Imperator") {
+        return super::paradox::imperator(ui, cx);
     }
     hero(ui, accent, kind, &date, |_| {});
     panel(ui, "Save", |ui| {
