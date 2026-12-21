@@ -878,9 +878,6 @@ Carried items
 world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Research points, ammo and the items in your backpack. Close the game first.
 = world.sav dans un dossier SaveSlot ou Autosave sous %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Points de recherche, munitions et objets de votre sac à dos. Fermez d'abord le jeu.
 
-Train
-= Train
-
 Maps completed
 = Cartes terminées
 
@@ -1010,9 +1007,6 @@ Perfect wins
 Profile_1.survival from AppData\LocalLow\Pine Creek Games\Winter Burrow. Skill points, money, friendships, and how many of each item you carry or keep in chests. Close the game first.
 = Profile_1.survival de AppData\LocalLow\Pine Creek Games\Winter Burrow. Points de compétence, argent, amitiés et quantité de chaque objet que vous portez ou gardez dans des coffres. Fermez d'abord le jeu.
 
-Burrow
-= Terrier
-
 Your mouse
 = Votre souris
 
@@ -1114,6 +1108,137 @@ Zone Krill
 
 Zone Leth
 = Zone Leth
+
+# src/game_ui/simple/specs/part_02.rs
+
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.
+= Un .sav dans %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher (le premier jeu). Les newbucks de l'écran de chargement changent avec les vôtres. Le jeu ramène l'énergie à votre maximum. Choisissez l'objet d'un emplacement par son nom, puis réglez la quantité. Choisissez « Empty slot » pour en vider un. Le jeu peut réduire les quantités supérieures à votre réservoir. Sur le marché des plorts, 0 correspond au plein tarif.
+
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\MonomiPark\\SlimeRancher2; the one ending in _0 is the newest of its slot. The load screen's newbucks are changed with yours. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Extra tanks and the water tank can be added but not taken away.
+= Un .sav dans %USERPROFILE%\AppData\LocalLow\MonomiPark\SlimeRancher2 ; celui qui se termine par _0 est le plus récent de son emplacement. Les newbucks de l'écran de chargement changent avec les vôtres. Choisissez l'objet d'un emplacement par son nom, puis réglez la quantité. Choisissez « Empty slot » pour en vider un. Les réservoirs supplémentaires et le réservoir d'eau peuvent être ajoutés, mais pas retirés.
+
+Refinery
+= Raffinerie
+
+Plort market
+= Marché des plorts
+
+Upgrade parts
+= Pièces d'amélioration
+
+Silos and feeders
+= Silos et distributeurs
+
+Corral upgrades
+= Améliorations des enclos
+
+Coop upgrades
+= Améliorations des poulaillers
+
+Garden upgrades
+= Améliorations des jardins
+
+Silo upgrades
+= Améliorations des silos
+
+Raises every plort and Slime Science resource in the refinery to 999, the most it holds of each.
+= Porte chaque plort et chaque ressource de science slime de la raffinerie à 999, le maximum qu'elle contient.
+
+Rainbow Coins
+= Pièces arc-en-ciel
+
+Sprinkles
+= Vermicelles
+
+Heart Module
+= Module cardiaque
+
+Regenerator
+= Régénérateur
+
+Power Injector
+= Injecteur d'énergie
+
+Tank Booster
+= Extension de réservoir
+
+Extra Tank
+= Réservoir supplémentaire
+
+Water Tank
+= Réservoir d'eau
+
+Tank Guard
+= Protection de réservoir
+
+Dash Boots
+= Bottes de course
+
+Pulse Wave
+= Onde d'impulsion
+
+Resource Harvester
+= Récolteur de ressources
+
+Golden Sureshot
+= Tir précis doré
+
+Shadow Sureshot
+= Tir précis de l'ombre
+
+Drone Archive Key
+= Clé des archives de drones
+
+High Walls
+= Hauts murs
+
+Air Net
+= Filet aérien
+
+Solar Shield
+= Écran solaire
+
+Music Box
+= Boîte à musique
+
+Vitamizer
+= Vitaminiseur
+
+Sprinkler
+= Arroseur
+
+Scareslime
+= Épouvantail à slimes
+
+Storage 2
+= Stockage 2
+
+Storage 3
+= Stockage 3
+
+Storage 4
+= Stockage 4
+
+Improved Storage Capacity
+= Capacité de stockage accrue
+
+Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, the refinery, the plort market, and the items in the vacpack and ranch storage slots
+= Écran du jeu : newbucks (la copie de l'écran de chargement suit), santé, énergie, radiation et clés slime, les améliorations du sac aspirateur, la raffinerie, le marché des plorts et les objets du sac aspirateur et des emplacements de stockage du ranch
+
+Game screen: newbucks and the other currencies, health and energy, the vacpack upgrades with their levels, upgrade parts, the refinery, the items in the vacpack and silos, and the upgrades of each corral, coop, garden and silo
+= Écran du jeu : newbucks et les autres monnaies, santé et énergie, les améliorations du sac aspirateur avec leurs niveaux, pièces d'amélioration, la raffinerie, les objets du sac aspirateur et des silos, et les améliorations de chaque enclos, poulailler, jardin et silo
+
+<date>_<slot>_<n>.sav (0 is the newest)
+= <date>_<slot>_<n>.sav (0 est la plus récente)
+
+Sets how flooded the market is with each plort to 0. Prices drop again as you sell.
+= Remet à 0 la saturation du marché pour chaque plort. Les prix baissent de nouveau quand vous vendez.
+
+Full price for all plorts
+= Plein tarif pour tous les plorts
+
+Every plort is at full price already.
+= Tous les plorts sont déjà au plein tarif.
 
 # src/game_ui/cult.rs
 
@@ -12726,9 +12851,6 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game an
 
 A .a7s save (Documents\\Anno 1800\\accounts\\<id>\\<profile>\\savegame). Coins are your company's money; the load screen's figure is changed with them. Other amounts of your company's storage are in the Tree, by GUID.
 = Une sauvegarde .a7s (Documents\Anno 1800\accounts\<id>\<profile>\savegame). Les pièces sont l'argent de votre société ; le chiffre de l'écran de chargement change avec elles. Les autres quantités du stockage de votre société sont dans l'Arbre, par GUID.
-
-A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game; Slime Rancher 2 isn't read yet). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Vacpack slots take a game item id (the list shows the name); a slot with no item or no count is emptied, and counts above your tank's size may be cut back by the game.
-= Un .sav dans %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher (le premier jeu ; Slime Rancher 2 n'est pas encore pris en charge). Les newbucks de l'écran de chargement changent avec les vôtres. L'énergie au-delà de votre maximum est ramenée par le jeu. Les emplacements du sac prennent un ID d'objet du jeu (la liste affiche le nom) ; un emplacement sans objet ou sans quantité est vidé, et le jeu peut réduire les quantités supérieures à la taille de votre réservoir.
 
 A .savegame from Saved Games\\Tyranny (a zip; its MobileObjects.save is edited, the rest is kept). Money, camping supplies, and each character's experience, attributes, skill points and skills.
 = Un .savegame de Saved Games\Tyranny (un zip ; son MobileObjects.save est modifié, le reste est conservé). L'argent, les provisions de camp et, pour chaque personnage, l'expérience, les attributs, les points de compétence et les compétences.
@@ -28559,9 +28681,6 @@ Game screen: munny, difficulty, magic levels, the ten party members' level, expe
 Game screen: name, gold, experience, play time, party members and the item, weapon and armor ids; the save's .NET BinaryFormatter data is opened and written back. Checked on public saves
 = Écran de jeu : nom, or, expérience, temps de jeu, membres du groupe et identifiants d'objets, d'armes et d'armures ; les données BinaryFormatter .NET de la sauvegarde sont ouvertes et réécrites. Vérifié sur des sauvegardes publiques
 
-Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, and the items in the vacpack's slots and the ranch's storage slots, changed in place. Checked on public saves of version 1.4; Slime Rancher 2 isn't read yet
-= Écran de jeu : newbucks (la copie de l'écran de chargement suit), santé, énergie, radiations et clés de slime, modifiés sur place. Vérifié sur des sauvegardes publiques de la version 1.4 ; Slime Rancher 2 n'est pas encore lu (les améliorations du sac aspirateur et les objets de ses emplacements et de ceux du stockage du ranch, modifiés sur place)
-
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file
 = Écran de jeu : pépites, victoires, morts et parties jouées, et chaque agent, objet, trait et étage avec son état de déblocage et son coût. Vérifié sur un fichier de déblocages public
 
@@ -38552,9 +38671,6 @@ Vacpack slots
 
 Ranch storage slots
 = Emplacements de stockage du ranch
-
-Item id
-= ID d'objet
 
 Skill cards
 = Cartes de compétence

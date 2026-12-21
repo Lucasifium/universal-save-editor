@@ -214,8 +214,9 @@ mod tests {
         for l in &LANGS[1..] {
             let pairs = parse(l.catalog);
             assert!(!pairs.is_empty(), "{} catalog is empty", l.code);
+            let gone: Vec<&String> = pairs.iter().map(|(k, _)| k).filter(|k| !keys.contains(*k)).collect();
+            assert!(gone.is_empty(), "{}: not in the program any more: {gone:?}", l.code);
             for (k, t) in &pairs {
-                assert!(keys.contains(k), "{}: \"{k}\" is not in the program any more", l.code);
                 assert_eq!(placeholders(k), placeholders(t), "{}: placeholders differ for \"{k}\"", l.code);
             }
         }
