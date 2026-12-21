@@ -380,9 +380,3 @@ Players have confirmed {0} games so far.
 
 The offline download and the browser version are both free, with no ads or tracking.
 = オフラインのダウンロード版もブラウザー版も無料で、広告もトラッキングもありません。
-
-In the downloaded editor, <em>Find my game's saves</em> lists them for you.
-= ダウンロード版では、<em>自分のゲームのセーブデータを探す</em>が一覧にしてくれます。
-
-<a href="{0}">Download the editor</a> and run it.
-= <a href="{0}">エディターをダウンロード</a>して起動してください。

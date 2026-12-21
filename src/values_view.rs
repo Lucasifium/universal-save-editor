@@ -365,7 +365,8 @@ pub fn filter_with(model: &Model, root: &Value, needle: &str, advanced: bool, co
                 let r = &model.rows[i];
                 (advanced || r.editable) && (needle.is_empty() || r.text_matches(section, &needle) || root.pointer(&r.ptr).is_some_and(|v| value_contains(v, &needle)))
             };
-            let hits: Vec<usize> = if needle.is_empty() || end - start < PARALLEL_ROWS {
+            // The browser version has no threads.
+            let hits: Vec<usize> = if cfg!(target_arch = "wasm32") || needle.is_empty() || end - start < PARALLEL_ROWS {
                 (start..end).filter(|&i| wanted(i)).collect()
             } else {
                 // Searching the values of millions of rows: split the rows over the cores.

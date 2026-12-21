@@ -380,9 +380,3 @@ Players have confirmed {0} games so far.
 
 The offline download and the browser version are both free, with no ads or tracking.
 = 离线下载版和浏览器版都免费，没有广告，也没有跟踪。
-
-In the downloaded editor, <em>Find my game's saves</em> lists them for you.
-= 在下载版中，<em>查找我的游戏存档</em>会为你列出它们。
-
-<a href="{0}">Download the editor</a> and run it.
-= <a href="{0}">下载编辑器</a>并运行。

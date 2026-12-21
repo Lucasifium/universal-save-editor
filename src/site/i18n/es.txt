@@ -380,9 +380,3 @@ Players have confirmed {0} games so far.
 
 The offline download and the browser version are both free, with no ads or tracking.
 = La descarga sin conexión y la versión para navegador son gratis, sin anuncios ni rastreo.
-
-In the downloaded editor, <em>Find my game's saves</em> lists them for you.
-= En el editor descargado, <em>Buscar las partidas de mi juego</em> te las muestra.
-
-<a href="{0}">Download the editor</a> and run it.
-= <a href="{0}">Descarga el editor</a> y ejecútalo.
