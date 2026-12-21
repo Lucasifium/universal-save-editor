@@ -790,6 +790,13 @@ mod tests {
     }
 
     #[test]
+    fn elden_ring_materials_hold_999() {
+        for m in super::ELDEN_RING {
+            assert_eq!(crate::fmt::er_inv::most_carried(m), Some(999), "{m}");
+        }
+    }
+
+    #[test]
     fn terraria_ids_are_known_items() {
         for &i in &TERRARIA_IDS {
             assert!(!crate::fmt::terraria::item_name(i).starts_with("Unknown"), "{i}");

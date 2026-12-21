@@ -145,6 +145,7 @@ mod ds3_flags;
 mod ds3_items;
 mod er_equip;
 mod er_flags;
+mod er_limits;
 pub mod slot_copy;
 pub mod autostrong;
 pub mod citrus;

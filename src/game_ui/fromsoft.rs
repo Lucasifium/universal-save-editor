@@ -460,6 +460,7 @@ fn item_lists(g: Game, ui: &mut Ui, cx: &mut GameCtx, accent: Color32) {
                 cx.grid_row(ui, "Infusion", &format!("{p}/Infusion"), 160.0);
             });
             ui.weak(match g {
+                Game::EldenRing => tr("Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have."),
                 Game::Sekiro => tr("Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped here."),
                 _ => {
                     tr("Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.")
@@ -595,8 +596,6 @@ fn progress(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
             (_, 7) => tr("A ticked gesture is unlocked, so you can put it on your gesture wheel in the game. Gestures on your wheel stay ticked; pre-order and unused gestures aren't listed."),
             _ => tr("Ticked map pieces are shown on your map."),
         });
-        if g == Game::EldenRing && t >= 5 {
-        }
     });
 }
 
@@ -674,6 +673,7 @@ mod tests {
         assert_eq!((list.len(), max), (39, 999));
         for m in &list {
             assert!(crate::fmt::er_inv::good_id(m).is_some(), "{m}");
+            assert_eq!(crate::fmt::er_inv::most_carried(m), Some(999), "{m}");
         }
     }
 

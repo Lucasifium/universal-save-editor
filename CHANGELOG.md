@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Elden Ring: weapons, armor and Ashes of War you add are registered in the save the way the game does it. You can now remove any item that isn't equipped, quantities stop at the most the game lets you carry or store, Shadow of the Erdtree weapon types can be upgraded, and the item lists open on more characters.
+
 ## 0.9.15
 
 > S.T.A.L.K.E.R., Fallout 1 and 2, XCOM 2 and Gran Turismo edits

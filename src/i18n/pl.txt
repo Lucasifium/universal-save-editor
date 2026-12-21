@@ -17481,6 +17481,9 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = Wybierz (puste), aby usunąć coś, co tu dodano. Tego, co jest założone lub w szybkim slocie, nie można zamienić, a poziom broni pozostaje w dozwolonym zakresie.
 
+Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
+= Wybierz (puste), aby usunąć przedmiot. To, co jest założone lub w szybkim slocie, zostaje na miejscu, przedmiotów fabularnych nie można usunąć, a poziom broni pozostaje w dozwolonym zakresie.
+
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = Wybierz, kto trzyma każdego Djinni: w składzie, w rezerwie lub nikt. Gra wylicza klasę i Psynergy z Djinnów w składzie przy następnej zmianie Djinnów w swoim menu, więc po wczytaniu otwórz menu Djinnów i ustaw jednego ponownie. Djinny przekazywane przez fabułę nie są oznaczone w świecie jako zebrane: gra może zaoferować je ponownie.
 
@@ -39249,8 +39252,8 @@ Storehouse
 Other gear
 = Inne wyposażenie
 
-Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited.
-= Przedmioty, Przedmioty fabularne i Magazyn pokazują twój dobytek (przedmioty, materiały, klucze): zmień przedmiot lub jego liczbę (do 999) albo wybierz przedmiot dla jednego z pustych miejsc na końcu, aby go dodać. Broń, pancerz, talizmany i Popioły wojny są liczone, nie edytowane.
+Items, Key items and Storage list your goods; weapons, armor, talismans and Ashes of War have lists of their own. Change an item or its quantity, or pick an item for one of the empty slots at the end to add it. A quantity stops at the most the game lets you carry or store.
+= Przedmioty, Przedmioty fabularne i Magazyn pokazują twój dobytek, a broń, pancerz, talizmany i Popioły wojny mają własne listy. Zmień przedmiot lub jego liczbę albo wybierz przedmiot dla jednego z pustych miejsc na końcu, aby go dodać. Liczba kończy się na tym, ile gra pozwala nieść lub przechować.
 
 Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
 = Poziom wynika z atrybutów, a PZ, PS i wytrzymałość z nich podczas wczytywania gry. Ekran wczytywania pokazuje stary poziom, dopóki nie zapiszesz w grze. Zamknij grę przed zapisaniem. Użyj Narzędzia › Otwórz inny plik z tego archiwum, aby wybrać inne miejsce postaci.

@@ -12,6 +12,16 @@
 //! (past the last section, which editors write as zeros). An unused list entry is all
 //! zeros; an unused table entry is handle 0, id 0xFFFFFFFF.
 //!
+//! The low 16 bits of a handle are the entry's index, and the index decides where the entry
+//! goes: Ashes of War come first, in index order, then every other index in order, used or
+//! not (see `lay_out`). Saves from before patch 1.04 or so order it differently, so nothing
+//! that needs an entry is added to those.
+//!
+//! New items go after the last used entry of their list, whose place the next equip index
+//! follows. The acquisition order counts up by one per item; since Shadow of the Erdtree the
+//! entries hold it doubled, with a flag in the low bit. Two sorted lists elsewhere must know
+//! a new item too: every item ever acquired, and the items that can be refilled from storage.
+//!
 //! An Ash of War's table entry is 8 bytes (handle 0xC…, id 0x8000_0000 + its id); a weapon
 //! with one fitted points to it, so a fitted ash isn't touched.
 //!
@@ -25,10 +35,11 @@
 use super::er_equip::{ARMOR, ASHES, TALISMANS, WEAPONS};
 use super::er_flags::{BASE_COOKBOOKS, BASE_GRACES, BASE_MAPS, BASE_POOLS, BOSSES, COLOSSEUMS, COOKBOOKS, GRACES, MAPS, SUMMONING_POOLS, WHETBLADES};
 use super::er_items::{GESTURES, GOODS};
+use super::er_limits::{AMMO_INFO, CONTAINERS, GOODS_INFO};
 use super::sekiro_inv::EMPTY;
 use crate::tree::int_in;
 use serde_json::{Map, Value};
-use std::collections::{BTreeSet, HashMap};
+use std::collections::{BTreeMap, BTreeSet, HashMap};
 use std::sync::{Arc, OnceLock};
 
 const ENTRY: usize = 12;
@@ -57,7 +68,7 @@ const GESTURE_LIST: usize = 0x40;
 const GESTURE_PAD: u32 = 0xFFFF_FFFE;
 /// The DLC's gestures (by unlocked id).
 const DLC_GESTURES: [u32; 4] = [223, 225, 229, 231];
-/// After the ammunition: equipped items again, physick, a value and the face data.
+/// After the refill list: equipped items again, physick, a value and the face data.
 const EQUIPPED_LEN: usize = 0x9C;
 const AFTER_EQUIPPED: usize = 8 + 4 + 0x12F;
 const GA_START: usize = 0x20;
@@ -68,8 +79,12 @@ const UNARMED: u32 = 110_000;
 const TALISMAN: u32 = 0xA000_0000;
 const ARMOR_ID: u32 = 0x1000_0000;
 const ASH_ID: u32 = 0x8000_0000;
-/// Maximum carried or stored of any good.
-pub const MAX_QTY: i128 = 999;
+const GOOD_ID: u32 = 0x4000_0000;
+const TALISMAN_ID: u32 = 0x2000_0000;
+/// Most entries in the list of items ever acquired.
+const ACQUIRED_CAP: usize = 0x1B58;
+/// The flasks of Crimson and Cerulean Tears: an empty and a filled one per upgrade level.
+const FLASKS: [std::ops::RangeInclusive<u32>; 2] = [1000..=1025, 1050..=1075];
 pub const AFFINITIES: [&str; 13] = ["Standard", "Heavy", "Keen", "Quality", "Fire", "Flame Art", "Lightning", "Sacred", "Magic", "Cold", "Poison", "Blood", "Occult"];
 /// Shown as the affinity of weapons that can't have one.
 pub const NO_AFFINITY: &str = "\u{2014}";
@@ -92,12 +107,18 @@ fn used(d: &[u8], at: usize, cap: usize) -> Option<usize> {
     for i in 0..cap {
         let e = entry(d, at + i * ENTRY);
         match e[0] >> 28 {
-            0 if e == [0; 3] => {}
+            // The order of what was there before can stay behind.
+            0 if e[0] == 0 && e[1] == 0 => {}
             0x8..=0xC => n += 1,
             _ => return None,
         }
     }
     Some(n)
+}
+
+/// Does a list's count match its used entries? Some saves count a few more than there are.
+fn counts(d: &[u8], count_at: usize, used: usize) -> bool {
+    (used..=used + 8).contains(&(u32_at(d, count_at) as usize))
 }
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
@@ -184,14 +205,73 @@ pub fn good_id(name: &str) -> Option<u32> {
     names(Kind::Good).by_name.get(name).copied()
 }
 
+/// The most of a good the character can carry, by name.
+#[cfg(test)]
+pub fn most_carried(name: &str) -> Option<u32> {
+    good_id(name).map(|id| most(Kind::Good, id, false))
+}
+
 /// A weapon's highest upgrade level and affinity mask, if known.
 fn weapon_info(base: u32) -> Option<(Option<u8>, u16)> {
     static W: OnceLock<HashMap<u32, (Option<u8>, u16)>> = OnceLock::new();
     W.get_or_init(|| WEAPONS.iter().map(|&(i, _, m, a)| (i, (m, a))).collect()).get(&base).copied()
 }
 
+/// Arrows and bolts, the only weapons that stack.
 fn is_ammo(base: u32) -> bool {
-    base >= 50_000_000
+    (50_000_000..60_000_000).contains(&base)
+}
+
+/// What the game's data says about a good (see `GOODS_INFO`).
+#[derive(Clone, Copy, Debug)]
+struct Good {
+    carried: u32,
+    stored: u32,
+    place: Place,
+    refill: Option<bool>,
+    container: Option<usize>,
+}
+
+/// The list a good belongs in.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+enum Place {
+    Items,
+    KeyItems,
+    /// Never offered as a new item: leftovers, tutorial notes, gestures and the flasks.
+    Nowhere,
+}
+
+fn good_info(id: u32) -> Option<Good> {
+    let i = GOODS_INFO.binary_search_by_key(&id, |g| g.0).ok()?;
+    let (_, carried, stored, place, refill, container) = GOODS_INFO[i];
+    Some(Good {
+        carried: carried.into(),
+        stored: stored.into(),
+        place: match place {
+            0 => Place::Items,
+            1 => Place::KeyItems,
+            _ => Place::Nowhere,
+        },
+        refill: match refill {
+            0 => None,
+            r => Some(r == 2),
+        },
+        container: (container as usize).checked_sub(1),
+    })
+}
+
+/// The most of an item (weapons: ammunition) one entry can hold, carried or stored.
+fn most(kind: Kind, id: u32, stored: bool) -> u32 {
+    let (c, s) = match kind {
+        Kind::Good => good_info(id).map_or((999, 999), |g| (g.carried, g.stored)),
+        Kind::Weapon if is_ammo(id) => AMMO_INFO.binary_search_by_key(&id, |a| a.0).map_or((99, 600), |i| (AMMO_INFO[i].1.into(), AMMO_INFO[i].2.into())),
+        _ => (1, 1),
+    };
+    if stored { s } else { c }
+}
+
+fn is_flask(id: u32) -> bool {
+    FLASKS.iter().any(|f| f.contains(&id))
 }
 
 /// The affinities a weapon can have, by name ("—" alone when it can't have one).
@@ -235,22 +315,16 @@ struct Row {
     /// Handle when the file was read.
     handle: Option<u32>,
     orig_name: String,
+    orig_qty: u32,
     ga: Option<Ga>,
     /// Worn, held, or in a quick slot or the pouch.
     equipped: bool,
-    /// One of the empty entries reserved for new items of this kind (see `OFFERED`).
-    offered: bool,
 }
 
-/// Item table facts needed to add weapons and armor.
+/// An item table laid out the way the game does it, so entries can be added and removed.
 #[derive(Clone, Debug)]
 struct Table {
-    /// Unused entries after the first weapon (where the game puts new ones).
-    free: Vec<usize>,
-    /// Highest handle number in use (the low 16 bits are shared by every kind).
-    last_handle: u32,
-    /// Bytes that can be given up at the end of the slot.
-    spare: usize,
+    len: usize,
 }
 
 /// One grace, boss or gesture: its pointer in the view, the byte in the slot and the bit.
@@ -276,7 +350,16 @@ pub struct Inventory {
     lists: Vec<List>,
     rows: Vec<Row>,
     first_leaf: usize,
+    vigor: usize,
     table: Option<Table>,
+    /// Bytes that can be given up at the end of the slot.
+    spare: usize,
+    /// The refill list's count.
+    refill_at: usize,
+    /// The count of the items ever acquired.
+    acquired_at: Option<usize>,
+    /// Goods the game now keeps with the key items are still among the other items.
+    old_places: bool,
     /// Leaves after the rows' (four per row).
     flags: Vec<Flag>,
     /// Leaves after the flags'.
@@ -285,10 +368,9 @@ pub struct Inventory {
     known_spells: Arc<Vec<String>>,
 }
 
-/// Unused entries reserved for each kind at the end of each list (carried, key, storage),
-/// counted back from the end: goods, weapons, armor, talismans, ashes. They're always the same
-/// entries, so a list reads back the same after saving. Lists are nowhere near full in
-/// sample saves. Items elsewhere can't be removed here (they'd drop out of the list).
+/// Unused entries offered for new items of each kind at the end of each list (carried, key,
+/// storage), counted back from the end: goods, weapons, armor, talismans, ashes. Saving puts
+/// what was picked after the last used entry, as the game does, so these read back empty.
 const OFFERED: [[usize; 5]; 3] = [[64, 32, 32, 16, 16], [16, 0, 0, 0, 0], [32, 0, 0, 0, 0]];
 
 fn offered_kind(list: usize, cap: usize, i: usize) -> Option<Kind> {
@@ -310,6 +392,8 @@ struct Located {
     used_end: Option<usize>,
     /// Start of the event flags.
     flags_at: Option<usize>,
+    refill_at: usize,
+    acquired_at: Option<usize>,
     spells_at: usize,
     /// The gesture wheel (six gestures, each stored one less than its id).
     wheel_at: usize,
@@ -324,8 +408,8 @@ fn locate(d: &[u8], vigor: usize) -> Option<Located> {
     let next = key + 4 + KEY_CAP * ENTRY;
     let end = next + 8;
     if end > d.len()
-        || used(d, inv + 4, CARRIED_CAP)? != u32_at(d, inv) as usize
-        || used(d, key + 4, KEY_CAP)? != u32_at(d, key) as usize
+        || !counts(d, inv, used(d, inv + 4, CARRIED_CAP)?)
+        || !counts(d, key, used(d, key + 4, KEY_CAP)?)
     {
         return None;
     }
@@ -355,20 +439,21 @@ fn locate(d: &[u8], vigor: usize) -> Option<Located> {
     let st_next = st_key + 4 + STORAGE_KEY_CAP * ENTRY;
     let mut used_end = None;
     let mut flags_at = None;
+    let mut acquired_at = None;
     let mut gestures_at = None;
     if n_ammo < 0x1000 && st_next + 8 <= d.len() {
         let storage = used(d, st + 4, STORAGE_CAP);
         let storage_key = used(d, st_key + 4, STORAGE_KEY_CAP);
-        // The storage boxes are listed only when their entry counts add up. Some saves from
-        // late patches have a count a few higher than the entries present; the section after
-        // them sits at a fixed place, so the flags are still found (and checked by `walk`).
-        if storage.is_some() && storage_key.is_some() {
-            let counted = storage == Some(u32_at(d, st) as usize) && storage_key == Some(u32_at(d, st_key) as usize);
+        // The storage boxes are listed only when their entry counts add up. The section after
+        // them sits at a fixed place, so the flags are found either way (and checked by `walk`).
+        if let (Some(storage), Some(storage_key)) = (storage, storage_key) {
+            let counted = counts(d, st, storage) && counts(d, st_key, storage_key);
             if counted {
                 lists.push(List { section: "Storage", start: st + 4, cap: STORAGE_CAP, count_at: st, next_at: st_next });
             }
-            if let Some((f, e)) = walk(d, st_next + 8) {
+            if let Some((a, f, e)) = walk(d, st_next + 8) {
                 flags_at = Some(f);
+                acquired_at = Some(a);
                 gestures_at = Some(st_next + 8);
                 // Adding gear shifts the data after the storage boxes, so it needs them listed.
                 used_end = counted.then_some(e);
@@ -379,7 +464,7 @@ fn locate(d: &[u8], vigor: usize) -> Option<Located> {
     for (id, _) in spell_slots(d, end).into_iter().flatten().flatten() {
         equipped.insert(GOOD | id);
     }
-    Some(Located { lists, equipped, used_end, flags_at, spells_at: end, wheel_at: equip_items + EQUIP_ITEMS_LEN, gestures_at })
+    Some(Located { lists, equipped, used_end, flags_at, refill_at: ammo, acquired_at, spells_at: end, wheel_at: equip_items + EQUIP_ITEMS_LEN, gestures_at })
 }
 
 fn is_spell(id: u32) -> bool {
@@ -421,13 +506,14 @@ fn gesture_list(d: &[u8], at: usize) -> Option<Vec<(usize, u32, bool)>> {
 }
 
 /// From the end of storage to the end of the last known section, checking the one marker
-/// on the way (a value the game always writes as 2 on a used slot). Returns where the event
-/// flags start and where the sections end.
-fn walk(d: &[u8], mut o: usize) -> Option<(usize, usize)> {
+/// on the way (a value the game always writes as 2 on a used slot). Returns where the items
+/// ever acquired and the event flags start, and where the sections end.
+fn walk(d: &[u8], mut o: usize) -> Option<(usize, usize, usize)> {
     o += 0x40 * 4; // gestures
     o += 4 + 4 * u32_at(d, o) as usize; // unlocked regions
     o += 0x28 + 1 + 0x40 + 12 + 0x1008 + 0x34; // horse, menu and trophy data
-    o += 8 + 0x1B58 * 16; // items ever acquired
+    let acquired = o;
+    o += 8 + ACQUIRED_CAP * 16; // items ever acquired
     o += 0x408 + 0x1D; // tutorial data, deaths, online state, play time
     let flags = o;
     o += 0x1B_F99F + 1; // event flags
@@ -442,45 +528,123 @@ fn walk(d: &[u8], mut o: usize) -> Option<(usize, usize)> {
         return None;
     }
     o += 4 + 0x2_0000 + 12 + 12 + 0x10 + 8 + 0x20 + 0x32 + 0x80;
-    (o <= d.len()).then_some((flags, o))
+    (o <= d.len()).then_some((acquired, flags, o))
 }
 
-/// The item table, if it ends where the character data begins.
-fn read_table(d: &[u8], vigor: usize) -> Option<(HashMap<u32, Ga>, Vec<usize>, usize, u32)> {
+/// Puts `ids` into the sorted list of items ever acquired. Entries are 16 bytes (id, a flag,
+/// a value, zero) up to patch 1.10 and 8 bytes (id, flag) since; the ids only come out in
+/// order when read the right way.
+fn note_acquired(d: &mut [u8], at: usize, ids: &BTreeSet<u32>) -> Result<(), String> {
+    let n = u32_at(d, at) as usize;
+    let first = at + 8;
+    let read = |d: &[u8], len: usize| -> Option<Vec<u32>> {
+        let v: Vec<u32> = (0..n).map(|i| u32_at(d, first + i * len)).collect();
+        v.windows(2).all(|w| w[0] < w[1]).then_some(v)
+    };
+    if n > ACQUIRED_CAP || first + ACQUIRED_CAP * 16 > d.len() {
+        return Err(NOT_UNDERSTOOD.into());
+    }
+    // With one entry or none both readings work; the slot's version settles it.
+    let old = n < 2 && u32_at(d, 0) < 200;
+    let (len, have) = [16, 8]
+        .into_iter()
+        .filter(|&l| n >= 2 || (l == 16) == old)
+        .find_map(|l| read(d, l).map(|v| (l, v)))
+        .ok_or(NOT_UNDERSTOOD)?;
+    let new: Vec<u32> = ids.iter().copied().filter(|id| have.binary_search(id).is_err()).collect();
+    if have.len() + new.len() > ACQUIRED_CAP {
+        return Err("this save's list of items ever acquired is full".into());
+    }
+    let mut entries: Vec<Vec<u8>> = (0..n).map(|i| d[first + i * len..first + (i + 1) * len].to_vec()).collect();
+    for id in &new {
+        let mut e = vec![0; len];
+        put(&mut e, 0, *id);
+        put(&mut e, 4, if len == 16 { 0xFFFF_FF01 } else { 1 });
+        entries.push(e);
+    }
+    entries.sort_by_key(|e| u32_at(e, 0));
+    for (i, e) in entries.iter().enumerate() {
+        d[first + i * len..first + (i + 1) * len].copy_from_slice(e);
+    }
+    put(d, at, entries.len() as u32);
+    Ok(())
+}
+
+const NOT_UNDERSTOOD: &str = "this save's item lists aren't laid out as expected, so nothing was added";
+
+/// The refill list with `add` put in, or `None` if it isn't the sorted list it should be.
+fn with_refills(d: &[u8], at: usize, add: &BTreeMap<u32, bool>) -> Option<Vec<u8>> {
+    let n = u32_at(d, at) as usize;
+    let have: Vec<(u32, u32)> = (0..n).map(|i| (u32_at(d, at + 4 + i * 8), u32_at(d, at + 8 + i * 8))).collect();
+    if !have.windows(2).all(|w| w[0].0 < w[1].0) || have.iter().any(|e| e.1 > 1) {
+        return None;
+    }
+    let mut all: BTreeMap<u32, u32> = add.iter().map(|(&id, &on)| (id, on as u32)).collect();
+    all.extend(have);
+    let mut out = (all.len() as u32).to_le_bytes().to_vec();
+    for (id, on) in all {
+        out.extend(id.to_le_bytes());
+        out.extend(on.to_le_bytes());
+    }
+    Some(out)
+}
+
+fn record_len(handle: u32) -> usize {
+    match handle >> 28 {
+        0x8 => 21,
+        0x9 => 16,
+        _ => 8,
+    }
+}
+
+/// Where the attributes would start, going by the item table before them.
+pub fn after_table(d: &[u8]) -> Option<usize> {
+    let mut o = GA_START;
+    for _ in 0..GA_COUNT {
+        o += record_len(u32_at(d, o));
+    }
+    (o + 0x34 + INV_FROM_VIGOR < d.len()).then_some(o + 0x34)
+}
+
+/// The item table's used entries by handle and its length, if it ends where the character
+/// data begins.
+fn read_table(d: &[u8], vigor: usize) -> Option<(HashMap<u32, Ga>, usize)> {
+    if after_table(d) != Some(vigor) {
+        return None;
+    }
     let mut o = GA_START;
     let mut by_handle = HashMap::new();
-    let mut empties = vec![];
-    let mut first_weapon = None;
-    let mut last = 0;
     for _ in 0..GA_COUNT {
         let (h, id) = (u32_at(d, o), u32_at(d, o + 4));
-        let len = match h >> 28 {
-            _ if h == 0 => 8,
-            0x8 => 21,
-            0x9 => 16,
-            _ => 8,
-        };
-        if h == 0 {
-            if id == u32::MAX {
-                empties.push(o);
-            }
-        } else {
-            last = last.max(h & 0xFFFF);
-            if h >> 28 == 0x8 && first_weapon.is_none() {
-                first_weapon = Some(o);
-            }
+        let len = record_len(h);
+        if h != 0 {
             let aow = if len == 21 { u32_at(d, o + 16) } else { 0 };
             by_handle.insert(h, Ga { off: o, len, id, aow });
         }
         o += len;
-        if o > d.len() {
-            return None;
-        }
     }
-    (o + 0x34 == vigor).then(|| {
-        let after = first_weapon.unwrap_or(GA_START);
-        (by_handle, empties.into_iter().filter(|&e| e > after).collect(), o, last)
-    })
+    Some((by_handle, o - GA_START))
+}
+
+/// The item table holding `entries`, in the game's order: Ashes of War by index, then every
+/// other index. `None` when two entries want the same place.
+fn lay_out(entries: &HashMap<u32, Vec<u8>>) -> Option<Vec<u8>> {
+    let ashes: BTreeMap<usize, &Vec<u8>> = entries.iter().filter(|(h, _)| *h >> 28 == 0xC).map(|(h, e)| ((h & 0xFFFF) as usize, e)).collect();
+    let others: BTreeMap<usize, &Vec<u8>> = entries.iter().filter(|(h, _)| *h >> 28 != 0xC).map(|(h, e)| ((h & 0xFFFF) as usize, e)).collect();
+    let clash = ashes.keys().any(|i| others.contains_key(i)) || ashes.len() + others.len() != entries.len();
+    if clash || ashes.keys().chain(others.keys()).any(|&i| i >= GA_COUNT) {
+        return None;
+    }
+    const UNUSED: [u8; 8] = [0, 0, 0, 0, 0xFF, 0xFF, 0xFF, 0xFF];
+    let mut out: Vec<u8> = ashes.values().flat_map(|e| e.iter().copied()).collect();
+    for i in (0..GA_COUNT).filter(|i| !ashes.contains_key(i)) {
+        out.extend_from_slice(others.get(&i).map_or(&UNUSED[..], |e| e));
+    }
+    Some(out)
+}
+
+fn table_entries(d: &[u8], by_handle: &HashMap<u32, Ga>) -> HashMap<u32, Vec<u8>> {
+    by_handle.iter().map(|(&h, g)| (h, d[g.off..g.off + g.len].to_vec())).collect()
 }
 
 /// Adds the item sections to `root` (leaves numbered from `first_leaf`).
@@ -491,10 +655,15 @@ pub fn build(d: &[u8], vigor: usize, first_leaf: usize, root: &mut Map<String, V
         lists: loc.lists.clone(),
         rows: vec![],
         first_leaf,
+        vigor,
         table: match (&table, loc.used_end) {
-            (Some((_, free, _, last)), Some(end)) => Some(Table { free: free.clone(), last_handle: *last, spare: d.len() - end }),
+            (Some((by_handle, len)), Some(_)) if lay_out(&table_entries(d, by_handle)).is_some_and(|t| t == d[GA_START..GA_START + len]) => Some(Table { len: *len }),
             _ => None,
         },
+        spare: loc.used_end.map_or(0, |end| d.len() - end),
+        refill_at: loc.refill_at,
+        acquired_at: loc.acquired_at,
+        old_places: false,
         flags: vec![],
         spells: vec![],
         known_spells: Arc::new(vec![]),
@@ -512,7 +681,7 @@ pub fn build(d: &[u8], vigor: usize, first_leaf: usize, root: &mut Map<String, V
             let offered = offered_kind(li, l.cap, i);
             let kind = match (Kind::of(e[0]), offered) {
                 (Some(k), _) => k,
-                (None, Some(k)) if e == [0; 3] => k,
+                (None, Some(k)) if e[0] == 0 => k,
                 _ => continue,
             };
             // Goods keep their lists; equipment from every list is gathered by kind.
@@ -572,12 +741,13 @@ pub fn build(d: &[u8], vigor: usize, first_leaf: usize, root: &mut Map<String, V
                 ptrs,
                 handle,
                 orig_name: name,
+                orig_qty: if handle.is_some() { e[1] } else { 0 },
                 ga: g,
                 equipped: handle.is_some_and(|h| loc.equipped.contains(&h)),
-                offered: offered == Some(kind),
             });
         }
     }
+    inv.old_places = inv.rows.iter().any(|r| r.list == 0 && r.kind == Kind::Good && r.handle.is_some_and(|h| good_info(h & 0x0FFF_FFFF).is_some_and(|g| g.place == Place::KeyItems)));
     for (s, m) in sections {
         if s != "Storage" || inv.lists.len() > 2 {
             root.insert(s.into(), Value::Object(m));
@@ -713,7 +883,8 @@ impl Inventory {
         }
         let (row, f) = self.row(leaf).ok_or("unknown value")?;
         match f {
-            1 => return int_in(v, 0, MAX_QTY, "Quantity").map(|_| ()),
+            // The item's own limit depends on what the entry holds by then: see `check_with`.
+            1 => return int_in(v, 0, 999.max(row.orig_qty.into()), "Quantity").map(|_| ()),
             2 => return int_in(v, 0, 25, "Level").map(|_| ()),
             3 => {
                 let had = row.ga.map(|g| AFFINITIES.get(((g.id / 100) % 100) as usize).copied().unwrap_or(NO_AFFINITY));
@@ -735,13 +906,127 @@ impl Inventory {
         if row.kind == Kind::Weapon && name != row.orig_name && row.ga.is_some_and(|g| g.aow != 0 && g.aow != u32::MAX) {
             return Err("this weapon has an Ash of War on it \u{2014} take it off in the game first".into());
         }
-        if name == EMPTY && row.handle.is_some() && !row.offered {
-            return Err(format!("this {what} can't be removed here \u{2014} drop or sell it in the game"));
+        // Ammunition both carried and stored can share one item table entry.
+        if name != row.orig_name && name != EMPTY && self.rows.iter().any(|r| r.off != row.off && r.ga.is_some() && r.handle == row.handle) {
+            return Err("this ammunition is both carried and stored \u{2014} pick the new kind in an empty slot instead".into());
+        }
+        if name == EMPTY && row.handle.is_some() && !self.removable(row) {
+            return Err(format!("this {what} can't be removed here"));
         }
         if name != EMPTY && row.handle.is_none() && matches!(row.kind, Kind::Weapon | Kind::Armor | Kind::Ash) && self.table.is_none() {
             return Err("new weapons, armor and Ashes of War can't be added to this save".into());
         }
+        if row.kind == Kind::Good && name != row.orig_name && row.handle.is_some_and(|h| is_flask(h & 0x0FFF_FFFF)) {
+            return Err("a flask can't be swapped for something else".into());
+        }
+        if name != row.orig_name && name != EMPTY && Self::id_of(row.kind, name).is_some_and(|id| !self.offers(row, id)) {
+            return Err(format!("\u{201C}{name}\u{201D} can't be put in {}", self.lists[row.list].section));
+        }
         Ok(())
+    }
+
+    /// Can this entry be emptied? Key items and flasks stay.
+    fn removable(&self, row: &Row) -> bool {
+        if matches!(row.kind, Kind::Weapon | Kind::Armor | Kind::Ash) && self.table.is_none() {
+            return false;
+        }
+        row.list != 1 && (row.kind != Kind::Good || row.handle.is_some_and(|h| good_info(h & 0x0FFF_FFFF).is_some_and(|g| g.place == Place::Items)))
+    }
+
+    /// Does the game keep this item in the row's list?
+    fn offers(&self, row: &Row, id: u32) -> bool {
+        if row.kind != Kind::Good {
+            return true;
+        }
+        let Some(g) = good_info(id) else { return false };
+        match row.list {
+            0 => g.place == Place::Items || (g.place == Place::KeyItems && self.old_places),
+            1 => g.place == Place::KeyItems,
+            _ => g.stored > 0 && (g.place == Place::Items || (g.place == Place::KeyItems && self.old_places)),
+        }
+    }
+
+    /// What the other entries of this kind hold, and the list each is in: goods, talismans and
+    /// ammunition are carried and stored once each; other gear can repeat.
+    fn elsewhere<'a>(&'a self, row: &Row, view: &'a Value) -> BTreeMap<&'a str, usize> {
+        self.rows
+            .iter()
+            .filter(|r| (r.list == 2) == (row.list == 2) && r.kind == row.kind && r.off != row.off)
+            .filter_map(|r| Self::get(r, view, 0).and_then(Value::as_str).map(|n| (n, r.list)))
+            .filter(|(n, _)| match row.kind {
+                Kind::Good | Kind::Talisman => *n != EMPTY,
+                Kind::Weapon => Self::id_of(Kind::Weapon, n).is_some_and(is_ammo),
+                Kind::Armor | Kind::Ash => false,
+            })
+            .collect()
+    }
+
+    /// The most this row can hold of the item called `name`, and why when a pot or bottle
+    /// is what runs out.
+    fn room(&self, row: &Row, name: &str, view: &Value) -> (u32, Option<&'static str>) {
+        let same = name == row.orig_name;
+        let Some(id) = Self::id_of(row.kind, name) else { return (row.orig_qty.max(999), None) };
+        let mut max = most(row.kind, id, row.list == 2);
+        let mut lacking = None;
+        if let Some(c) = good_info(id).filter(|_| row.kind == Kind::Good && row.list < 2).and_then(|g| g.container) {
+            let count = |pick: &dyn Fn(u32) -> bool| -> u32 {
+                self.rows
+                    .iter()
+                    .filter(|r| r.kind == Kind::Good && r.list < 2 && r.off != row.off)
+                    .filter(|r| Self::get(r, view, 0).and_then(Value::as_str).and_then(|n| Self::id_of(Kind::Good, n)).is_some_and(pick))
+                    .filter_map(|r| Self::get(r, view, 1).and_then(Value::as_u64))
+                    .sum::<u64>() as u32
+            };
+            let left = count(&|id| id == CONTAINERS[c]).saturating_sub(count(&|id| good_info(id).is_some_and(|g| g.container == Some(c))));
+            if left < max {
+                max = left;
+                lacking = Some(["Cracked Pots", "Ritual Pots", "Perfume Bottles", "Hefty Cracked Pots"][c]);
+            }
+        }
+        // More than the limit is kept when the save already has it.
+        (if same { max.max(row.orig_qty) } else { max }, lacking)
+    }
+
+    /// `check`, plus the limits that depend on the other values.
+    pub fn check_with(&self, leaf: usize, v: &Value, view: &Value) -> Result<(), String> {
+        let Some((row, f)) = self.row(leaf) else { return Ok(()) };
+        match f {
+            0 => {
+                let name = v.as_str().unwrap_or(EMPTY);
+                let now = Self::get(row, view, 0).and_then(Value::as_str).unwrap_or(EMPTY);
+                if name != now && row.kind == Kind::Good && row.list < 2 && self.spells.iter().any(|s| now != EMPTY && view.pointer(&s.ptr).and_then(Value::as_str) == Some(now)) {
+                    return Err(format!("\u{201C}{now}\u{201D} is memorised \u{2014} take it out of its memory slot first"));
+                }
+                if name != EMPTY && name != now {
+                    if let Some(&l) = self.elsewhere(row, view).get(name) {
+                        return Err(format!("{} already has {name} \u{2014} change its quantity instead", self.lists[l].section));
+                    }
+                }
+                if name != EMPTY && name != row.orig_name {
+                    if let (0, Some(c)) = self.room(row, name, view) {
+                        return Err(format!("you need more {c} to carry this"));
+                    }
+                }
+                Ok(())
+            }
+            1 => {
+                let name = Self::get(row, view, 0).and_then(Value::as_str).unwrap_or(EMPTY);
+                if name == EMPTY {
+                    return Ok(());
+                }
+                match self.room(row, name, view) {
+                    (max, Some(c)) if v.as_u64().is_some_and(|n| n > max.max(1) as u64) => Err(format!("you have {c} for {max} of these")),
+                    (max, _) => int_in(v, 0, max.max(1).into(), "Quantity").map(|_| ()),
+                }
+            }
+            _ => Ok(()),
+        }
+    }
+
+    /// Adding, removing or swapping an item moves things, so the saved file reads back with
+    /// new items in other slots.
+    pub fn reshapes(&self, leaf: usize) -> bool {
+        self.row(leaf).is_some_and(|(r, f)| f == 0 || r.handle.is_none())
     }
 
     /// Keeps a row consistent: an empty slot holds nothing; a weapon's level and affinity
@@ -760,11 +1045,11 @@ impl Inventory {
         };
         let qty = Self::get(row, view, 1).and_then(Value::as_u64).unwrap_or(0);
         match row.kind {
-            Kind::Good => set(1, Value::from(if empty { 0 } else { qty.max(1) })),
+            Kind::Good => set(1, Value::from(if empty { 0 } else { qty.clamp(1, self.room(row, name, view).0.max(1) as u64) })),
             Kind::Weapon => {
                 let base = Self::id_of(Kind::Weapon, name).or_else(|| (name == row.orig_name).then(|| row.ga.map(|g| g.id - g.id % 10_000)).flatten());
                 let ammo = base.is_some_and(is_ammo);
-                set(1, Value::from(if empty { 0 } else if ammo { qty.clamp(1, 999) } else { 1 }));
+                set(1, Value::from(if empty { 0 } else if ammo { qty.clamp(1, self.room(row, name, view).0.max(1) as u64) } else { 1 }));
                 let level = Self::get(row, view, 2).and_then(Value::as_u64).unwrap_or(0);
                 let max = match base.and_then(weapon_info) {
                     Some((Some(m), _)) => m as u64,
@@ -803,19 +1088,14 @@ impl Inventory {
             }
             _ => return None,
         }
-        // Goods and talismans are listed once per list; weapons and armor can repeat.
-        let taken: BTreeSet<&str> = if matches!(row.kind, Kind::Good | Kind::Talisman) {
-            self.rows
-                .iter()
-                .filter(|r| r.list == row.list && r.kind == row.kind && r.ptrs[0] != row.ptrs[0])
-                .filter_map(|r| Self::get(r, view, 0).and_then(Value::as_str))
-                .filter(|n| *n != EMPTY)
-                .collect()
-        } else {
-            BTreeSet::new()
-        };
-        let mut all: Vec<String> = names(row.kind).all.iter().filter(|n| !taken.contains(n.as_str())).cloned().collect();
-        if row.handle.is_some() && !row.offered {
+        let taken = self.elsewhere(row, view);
+        if row.kind == Kind::Good && row.handle.is_some_and(|h| is_flask(h & 0x0FFF_FFFF)) {
+            return Some(Arc::new(vec![row.orig_name.clone()]));
+        }
+        let known = names(row.kind);
+        let mut all: Vec<String> =
+            known.all.iter().filter(|n| !taken.contains_key(n.as_str())).filter(|n| **n == EMPTY || **n == row.orig_name || self.offers(row, known.by_name[n.as_str()])).cloned().collect();
+        if row.handle.is_some() && !self.removable(row) {
             all.retain(|n| n != EMPTY);
         }
         if row.orig_name != EMPTY && Self::id_of(row.kind, &row.orig_name).is_none() {
@@ -856,121 +1136,64 @@ impl Inventory {
         if touched.is_empty() {
             return Ok(());
         }
-        let mut next: HashMap<usize, (u32, u32)> = self.lists.iter().map(|l| (l.next_at, (u32_at(out, l.next_at), u32_at(out, l.next_at + 4)))).collect();
-        let mut delta = vec![0i64; self.lists.len()];
-        let mut added: Vec<(usize, Kind, u32)> = vec![];
-        // Item table changes, applied last (they move everything after them).
-        let mut table_ops: Vec<(usize, usize, Vec<u8>)> = vec![];
-        let mut free = self.table.as_ref().map(|t| t.free.iter()).into_iter().flatten();
-        let mut last_handle = self.table.as_ref().map_or(0, |t| t.last_handle);
+        let mut pending = Pending::default();
+        let mut swapped = vec![];
         for r in touched {
             let row = &self.rows[r];
-            let name = Self::get(row, view, 0).and_then(Value::as_str).unwrap_or(EMPTY);
-            let qty = Self::get(row, view, 1).and_then(Value::as_u64).unwrap_or(1) as u32;
-            let level = Self::get(row, view, 2).and_then(Value::as_u64).unwrap_or(0) as u32;
-            let aff = Self::get(row, view, 3).and_then(Value::as_str).unwrap_or(NO_AFFINITY);
-            let aff_n = AFFINITIES.iter().position(|a| *a == aff).unwrap_or(0) as u32;
             let what = kind_word(row.kind).to_lowercase();
-            let id = if name == EMPTY {
-                None
-            } else if name == row.orig_name && row.handle.is_some() {
-                Some(match (row.kind, row.ga) {
-                    (Kind::Weapon, Some(g)) => g.id - g.id % 10_000,
-                    (Kind::Armor | Kind::Ash, Some(g)) => g.id & 0x0FFF_FFFF,
-                    _ => row.handle.unwrap() & 0x0FFF_FFFF,
-                })
-            } else {
-                Some(Self::id_of(row.kind, name).ok_or_else(|| format!("\u{201C}{name}\u{201D} isn't an Elden Ring {what}"))?)
+            let id = self.wanted(row, view)?;
+            let qty = match row.kind {
+                Kind::Good | Kind::Weapon => (Self::get(row, view, 1).and_then(Value::as_u64).unwrap_or(1) as u32).max(1),
+                _ => 1,
             };
-            // What the item table entry should hold for this row.
-            let ga_id = id.map(|id| match row.kind {
-                Kind::Weapon => id + aff_n * 100 + level,
-                Kind::Armor => ARMOR_ID | id,
-                Kind::Ash => ASH_ID | id,
-                _ => id,
-            });
             let o = row.off;
-            let l = &self.lists[row.list];
-            match (row.handle, ga_id) {
+            match (row.handle, id) {
                 (None, None) => {}
-                (Some(_), None) => {
+                (Some(h), None) => {
                     out[o..o + ENTRY].fill(0);
-                    delta[row.list] -= 1;
-                    if let Some(g) = row.ga {
-                        let mut empty = vec![0u8; 8];
-                        empty[4..].copy_from_slice(&u32::MAX.to_le_bytes());
-                        table_ops.push((g.off, g.len, empty));
+                    let at = self.lists[row.list].count_at;
+                    let n = u32_at(out, at).saturating_sub(1);
+                    put(out, at, n);
+                    if row.ga.is_some() {
+                        pending.gone.push(h);
                     }
                 }
-                (None, Some(gid)) => {
-                    let handle = match row.kind {
-                        Kind::Good => GOOD | gid,
-                        Kind::Talisman => TALISMAN | gid,
-                        k => {
-                            let at = *free.next().ok_or("the item table is full")?;
-                            last_handle += 1;
-                            let h = match k {
-                                Kind::Weapon => 0x8080_0000,
-                                Kind::Armor => 0x9080_0000,
-                                _ => 0xC080_0000,
-                            } | last_handle;
-                            let mut e = Vec::with_capacity(21);
-                            e.extend(h.to_le_bytes());
-                            e.extend(gid.to_le_bytes());
-                            e.resize(
-                                match k {
-                                    Kind::Weapon => 21,
-                                    Kind::Armor => 16,
-                                    _ => 8,
-                                },
-                                0,
-                            );
-                            table_ops.push((at, 8, e));
-                            h
-                        }
-                    };
-                    added.push((row.list, row.kind, handle));
-                    let n = next.get_mut(&l.next_at).unwrap();
-                    put(out, o, handle);
-                    put(out, o + 4, if row.kind == Kind::Weapon || row.kind == Kind::Good { qty.max(1) } else { 1 });
-                    put(out, o + 8, n.1);
-                    n.0 += 1;
-                    n.1 += 1;
-                    delta[row.list] += 1;
-                }
-                (Some(h), Some(gid)) => match (row.kind, row.ga) {
+                (None, Some(id)) => pending.new.push((row, id, qty)),
+                (Some(h), Some(id)) => match (row.kind, row.ga) {
                     (Kind::Weapon | Kind::Armor | Kind::Ash, Some(g)) => {
-                        put(out, g.off + 4, gid);
+                        put(out, g.off + 4, id);
                         if row.kind == Kind::Weapon {
-                            put(out, o + 4, qty.max(1));
+                            put(out, o + 4, qty);
+                        }
+                        if id != g.id {
+                            pending.note(row.kind, id);
                         }
                     }
                     (Kind::Good | Kind::Talisman, _) => {
-                        let nh = if row.kind == Kind::Good { GOOD } else { TALISMAN } | gid;
+                        let nh = if row.kind == Kind::Good { GOOD } else { TALISMAN } | id;
                         if nh != h {
-                            added.push((row.list, row.kind, nh));
                             put(out, o, nh);
+                            swapped.push((row, nh));
+                            pending.note(row.kind, id);
                         }
                         if row.kind == Kind::Good {
-                            put(out, o + 4, qty.max(1));
+                            put(out, o + 4, qty);
                         }
                     }
                     _ => return Err(format!("this {what} isn't in the item table")),
                 },
             }
         }
-        for (i, l) in self.lists.iter().enumerate() {
-            for &(_, kind, h) in added.iter().filter(|(li, k, _)| *li == i && matches!(k, Kind::Good | Kind::Talisman)) {
-                let n = (0..l.cap).filter(|k| u32_at(out, l.start + k * ENTRY) == h).count();
-                if n > 1 {
-                    return Err(format!("{} already has {} \u{2014} change its quantity instead", l.section, names(kind).name(h & 0x0FFF_FFFF, kind_word(kind))));
-                }
-            }
-            let n = (u32_at(out, l.count_at) as i64 + delta[i]) as u32;
-            put(out, l.count_at, n);
-            let (eq, acq) = next[&l.next_at];
-            put(out, l.next_at, eq);
-            put(out, l.next_at + 4, acq);
+        // An entry another list still uses stays.
+        pending.gone.retain(|&h| !self.lists.iter().any(|l| (0..l.cap).any(|k| u32_at(out, l.start + k * ENTRY) == h)));
+        let table = self.place(out, &mut pending)?;
+        for (row, handle) in swapped {
+            self.once(out, row, handle)?;
+        }
+        if let Some(at) = self.acquired_at {
+            note_acquired(out, at, &pending.acquired)?;
+        } else if pending.new.iter().any(|(r, _, _)| matches!(r.kind, Kind::Weapon | Kind::Armor | Kind::Ash)) {
+            return Err(NOT_UNDERSTOOD.into());
         }
         // A memorised spell has to stay among the items (checked before the table moves them).
         for s in &self.spells {
@@ -981,21 +1204,194 @@ impl Inventory {
                 return Err(format!("\u{201C}{name}\u{201D} is memorised \u{2014} take it out of its memory slot before removing it"));
             }
         }
-        if !table_ops.is_empty() {
-            let len = out.len();
-            let grow: i64 = table_ops.iter().map(|(_, old, new)| new.len() as i64 - *old as i64).sum();
-            let spare = self.table.as_ref().map_or(0, |t| t.spare) as i64;
-            if grow > spare {
+        // Last, the two sections that change length, the later one first. The slot keeps its
+        // size: unused bytes at the end make up the difference.
+        let len = out.len();
+        let mut spare = self.spare;
+        let old = 4 + 8 * u32_at(out, self.refill_at) as usize;
+        let mut vigor = self.vigor;
+        if let Some(t) = table {
+            let was = self.table.as_ref().map_or(0, |t| t.len);
+            if t.len() > was + spare {
                 return Err("there's no room left in this save for more weapons and armor".into());
             }
-            table_ops.sort_by(|a, b| b.0.cmp(&a.0));
-            for (at, old, new) in table_ops {
-                out.splice(at..at + old, new);
+            spare = spare + was - t.len();
+            vigor = vigor + t.len() - was;
+            // A save with no room left for a refill entry goes without: that only means the
+            // item isn't topped up from storage until the game lists it itself.
+            self.refill(out, &pending, old, spare);
+            out.splice(GA_START..GA_START + was, t);
+        } else {
+            self.refill(out, &pending, old, spare);
+        }
+        out.resize(len, 0);
+        self.confirm(out, vigor, view)
+    }
+
+    fn refill(&self, out: &mut Vec<u8>, pending: &Pending, old: usize, spare: usize) {
+        if let Some(list) = with_refills(out, self.refill_at, &pending.refills).filter(|l| l.len() <= old + spare) {
+            out.splice(self.refill_at..self.refill_at + old, list);
+        }
+    }
+
+    /// The id a row should hold: the good's, talisman's or armor's own, or a weapon's with its
+    /// level and affinity, as the item table has it. `None` when it's empty.
+    fn wanted(&self, row: &Row, view: &Value) -> Result<Option<u32>, String> {
+        let name = Self::get(row, view, 0).and_then(Value::as_str).unwrap_or(EMPTY);
+        if name == EMPTY {
+            return Ok(None);
+        }
+        let id = match (row.handle, row.ga) {
+            (Some(_), Some(g)) if name == row.orig_name && row.kind == Kind::Weapon => g.id - g.id % 10_000,
+            (Some(_), Some(g)) if name == row.orig_name => return Ok(Some(g.id)),
+            (Some(h), None) if name == row.orig_name => h & 0x0FFF_FFFF,
+            _ => Self::id_of(row.kind, name).ok_or_else(|| format!("\u{201C}{name}\u{201D} isn't an Elden Ring {}", kind_word(row.kind).to_lowercase()))?,
+        };
+        Ok(Some(match row.kind {
+            Kind::Weapon => {
+                let level = Self::get(row, view, 2).and_then(Value::as_u64).unwrap_or(0) as u32;
+                let aff = Self::get(row, view, 3).and_then(Value::as_str).unwrap_or(NO_AFFINITY);
+                id + AFFINITIES.iter().position(|a| *a == aff).unwrap_or(0) as u32 * 100 + level
             }
-            // The slot keeps its size: unused bytes at the end make up the difference.
-            out.resize(len, 0);
+            Kind::Armor => ARMOR_ID | id,
+            Kind::Ash => ASH_ID | id,
+            Kind::Good | Kind::Talisman => id,
+        }))
+    }
+
+    /// Refuses more than one entry of a good or talisman in the same list.
+    fn once(&self, d: &[u8], row: &Row, handle: u32) -> Result<(), String> {
+        let l = &self.lists[row.list];
+        if (0..l.cap).filter(|k| u32_at(d, l.start + k * ENTRY) == handle).count() > 1 {
+            let name = names(row.kind).name(handle & 0x0FFF_FFFF, kind_word(row.kind));
+            return Err(format!("{} already has {name} \u{2014} change its quantity instead", l.section));
         }
         Ok(())
+    }
+
+    /// Writes the new items into their lists, and returns the item table when it changed.
+    fn place(&self, out: &mut [u8], pending: &mut Pending) -> Result<Option<Vec<u8>>, String> {
+        let geared = |k: Kind| matches!(k, Kind::Weapon | Kind::Armor | Kind::Ash);
+        let mut entries = match &self.table {
+            Some(_) if !pending.gone.is_empty() || pending.new.iter().any(|n| geared(n.0.kind)) => {
+                let (by_handle, _) = read_table(out, self.vigor).ok_or(NOT_UNDERSTOOD)?;
+                Some(table_entries(out, &by_handle))
+            }
+            _ => None,
+        };
+        if let Some(e) = &mut entries {
+            for h in &pending.gone {
+                e.remove(h);
+            }
+        }
+        // The game writes the part above the index alike for a run of entries: go on with it.
+        let part = entries.as_ref().and_then(|e| e.keys().map(|h| h & 0x00FF_0000).max()).unwrap_or(0x0080_0000);
+        let mut used: BTreeSet<u32> = entries.iter().flat_map(|e| e.keys()).map(|h| h & 0xFFFF).collect();
+        let doubled = self.doubled(out);
+        for (row, id, qty) in std::mem::take(&mut pending.new) {
+            let handle = match row.kind {
+                Kind::Good => GOOD | id,
+                Kind::Talisman => TALISMAN | id,
+                k => {
+                    let e = entries.as_mut().ok_or(NOT_UNDERSTOOD)?;
+                    let index = (0..GA_COUNT as u32).find(|i| !used.contains(i)).ok_or("the item table is full")?;
+                    used.insert(index);
+                    let h = part
+                        | index
+                        | match k {
+                            Kind::Weapon => 0x8000_0000,
+                            Kind::Armor => 0x9000_0000,
+                            _ => 0xC000_0000,
+                        };
+                    let mut entry = vec![0; record_len(h)];
+                    put(&mut entry, 0, h);
+                    put(&mut entry, 4, id);
+                    e.insert(h, entry);
+                    h
+                }
+            };
+            let l = &self.lists[row.list];
+            let free = |k: &usize| u32_at(out, l.start + k * ENTRY) == 0;
+            let after = (0..l.cap).rfind(|k| !free(k)).map_or(0, |k| k + 1);
+            let slot = (after..l.cap).chain(0..after).find(free).ok_or_else(|| format!("{} is full", l.section))?;
+            let (equip, order) = (u32_at(out, l.next_at), u32_at(out, l.next_at + 4));
+            let o = l.start + slot * ENTRY;
+            put(out, o, handle);
+            put(out, o + 4, qty);
+            put(out, o + 8, if doubled { order * 2 } else { order });
+            put(out, l.next_at + 4, order + 1);
+            // Counts on from the key items before the list; adding a key item leaves it alone.
+            let first = if row.list == 2 { STORAGE_KEY_CAP } else { KEY_CAP };
+            if row.list != 1 {
+                put(out, l.next_at, equip.max((first + slot) as u32));
+            }
+            let n = u32_at(out, l.count_at) + 1;
+            put(out, l.count_at, n);
+            if matches!(row.kind, Kind::Good | Kind::Talisman) {
+                self.once(out, row, handle)?;
+            }
+            pending.note(row.kind, id);
+        }
+        entries.map(|e| lay_out(&e).ok_or_else(|| NOT_UNDERSTOOD.to_string())).transpose()
+    }
+
+    /// Do the lists hold twice the acquisition order? Some entry is past the next one then.
+    fn doubled(&self, d: &[u8]) -> bool {
+        u32_at(d, 0) >= 200
+            || self.lists.iter().any(|l| {
+                let next = u32_at(d, l.next_at + 4);
+                (0..l.cap).any(|k| u32_at(d, l.start + k * ENTRY) != 0 && u32_at(d, l.start + k * ENTRY + 8) > next)
+            })
+    }
+
+    /// Reads the lists back and makes sure they hold what was asked for: new items land in
+    /// other slots than the ones they were picked in, so the usual comparison can't tell.
+    fn confirm(&self, out: &[u8], vigor: usize, view: &Value) -> Result<(), String> {
+        let mut root = Map::new();
+        let back = build(out, vigor, 0, &mut root, &mut HashMap::new()).ok_or(NOT_UNDERSTOOD)?;
+        let root = Value::Object(root);
+        let held = |inv: &Inventory, view: &Value| {
+            let mut v: Vec<String> = inv
+                .rows
+                .iter()
+                .filter(|r| Self::get(r, view, 0).is_some_and(|n| n != EMPTY))
+                .map(|r| format!("{} {:?} {:?}", r.list, r.kind, (0..4).map(|f| Self::get(r, view, f)).collect::<Vec<_>>()))
+                .collect();
+            v.sort();
+            v
+        };
+        if back.lists.len() != self.lists.len() || held(&back, &root) != held(self, view) {
+            return Err(NOT_UNDERSTOOD.into());
+        }
+        Ok(())
+    }
+}
+
+/// What a save has to register once every row was looked at.
+#[derive(Default)]
+struct Pending<'a> {
+    /// Items to add: the row they were picked in, the id and the quantity.
+    new: Vec<(&'a Row, u32, u32)>,
+    /// Handles of item table entries to give up.
+    gone: Vec<u32>,
+    acquired: BTreeSet<u32>,
+    refills: BTreeMap<u32, bool>,
+}
+
+impl Pending<'_> {
+    /// An item the character may not have had before (ids as in the item table).
+    fn note(&mut self, kind: Kind, id: u32) {
+        let good = if kind == Kind::Good { good_info(id) } else { None };
+        self.acquired.insert(match kind {
+            Kind::Good => GOOD_ID | id,
+            Kind::Talisman => TALISMAN_ID | id,
+            _ => id,
+        });
+        if let Some(on) = good.and_then(|g| g.refill) {
+            self.refills.insert(GOOD_ID | id, on);
+        } else if kind == Kind::Weapon && is_ammo(id) {
+            self.refills.insert(id, true);
+        }
     }
 }
 
@@ -1003,31 +1399,40 @@ impl Inventory {
 pub mod tests {
     use super::*;
 
+    /// From Vigor to the storage's counters, with an empty refill list.
+    const STORAGE_NEXT_FROM_VIGOR: usize = INV_FROM_VIGOR
+        + 4 + CARRIED_CAP * ENTRY + 4 + KEY_CAP * ENTRY + 8
+        + SPELLS_LEN + EQUIP_ITEMS_LEN + GESTURES_LEN + 4
+        + EQUIPPED_LEN + AFTER_EQUIPPED
+        + 4 + STORAGE_CAP * ENTRY + 4 + STORAGE_KEY_CAP * ENTRY;
+
     /// Lays out empty lists after Vigor at `vigor` with `ammo` arrows registered.
     pub fn blank(d: &mut [u8], vigor: usize, ammo: u32) {
         let inv = vigor + INV_FROM_VIGOR;
         let next = inv + 4 + CARRIED_CAP * ENTRY + 4 + KEY_CAP * ENTRY;
         put(d, next, 10);
         put(d, next + 4, 100);
+        put(d, vigor + STORAGE_NEXT_FROM_VIGOR + 8 * ammo as usize, 0x80);
+        put(d, vigor + STORAGE_NEXT_FROM_VIGOR + 8 * ammo as usize + 4, 100);
         let ammo_at = next + 8 + SPELLS_LEN + EQUIP_ITEMS_LEN + GESTURES_LEN;
         put(d, ammo_at, ammo);
     }
 
-    /// An item table of unused entries with `weapons` (handle, id) first, ending where the
+    /// An item table of unused entries and `weapons` (handle, id), ending where the
     /// character data at the returned Vigor offset starts; the slot's end marker is set.
     pub fn with_table(d: &mut Vec<u8>, weapons: &[(u32, u32)]) -> usize {
-        let mut o = GA_START;
-        for &(h, id) in weapons {
-            put(d, o, h);
-            put(d, o + 4, id);
-            o += 21;
-        }
-        for _ in weapons.len()..GA_COUNT {
-            put(d, o, 0);
-            put(d, o + 4, u32::MAX);
-            o += 8;
-        }
-        o + 0x34
+        let entries = weapons
+            .iter()
+            .map(|&(h, id)| {
+                let mut e = vec![0; 21];
+                put(&mut e, 0, h);
+                put(&mut e, 4, id);
+                (h, e)
+            })
+            .collect();
+        let t = lay_out(&entries).unwrap();
+        d[GA_START..GA_START + t.len()].copy_from_slice(&t);
+        GA_START + t.len() + 0x34
     }
 
     /// Writes the "2" that `walk_to_end` checks (after the lists are laid out).
@@ -1073,6 +1478,81 @@ pub mod tests {
     pub fn spells_wheel_gestures(d: &[u8], vigor: usize) -> (usize, usize, Option<usize>) {
         let l = locate(d, vigor).unwrap();
         (l.spells_at, l.wheel_at, l.gestures_at)
+    }
+
+    /// The ids in the list of items ever acquired.
+    pub fn acquired(d: &[u8], vigor: usize) -> Vec<u32> {
+        let at = locate(d, vigor).unwrap().acquired_at.unwrap();
+        let len = if u32_at(d, 0) < 200 { 16 } else { 8 };
+        (0..u32_at(d, at) as usize).map(|i| u32_at(d, at + 8 + i * len)).collect()
+    }
+
+    pub fn refills(d: &[u8], vigor: usize) -> Vec<(u32, u32)> {
+        let at = locate(d, vigor).unwrap().refill_at;
+        (0..u32_at(d, at) as usize).map(|i| (u32_at(d, at + 4 + i * 8), u32_at(d, at + 8 + i * 8))).collect()
+    }
+
+    /// Adds, swaps and removes on every slot in SAVE_EDITOR_SLOTS, written to SAVE_EDITOR_OUT.
+    #[test]
+    #[ignore]
+    fn real_slot_edits() {
+        let (dir, to) = (std::env::var("SAVE_EDITOR_SLOTS").unwrap(), std::env::var("SAVE_EDITOR_OUT").unwrap());
+        std::thread::scope(|sc| {
+            for e in std::fs::read_dir(dir).unwrap().flatten() {
+                let to = to.clone();
+                sc.spawn(move || {
+                    let raw = std::fs::read(e.path()).unwrap();
+                    let Ok(mut doc) = crate::fmt::fromsoft::parse(&raw) else { return println!("{:?} not opened", e.path()) };
+                    assert_eq!(doc.to_bytes().unwrap(), raw);
+                    let mut log = vec![];
+                    let mut set = |doc: &mut crate::tree::TreeDoc, p: String, v: Value| log.push(format!("{p}={v}: {:?}", doc.set(&p, v.clone()).err()));
+                    for (sec, picks) in [
+                        ("Weapons", vec!["Milady", "Arrow", "Uchigatana", "Moonveil"]),
+                        ("Armor", vec!["Fur Raiment", "Vagabond Knight Helm"]),
+                        ("Talismans", vec!["Radagon Icon"]),
+                        ("Ashes of War", vec!["Bloodhound's Step"]),
+                        ("Items", vec!["Rune Arc", "Lord's Rune", "Throwing Dagger", "Fire Pot"]),
+                        ("Key items", vec!["Stonesword Key", "Cracked Pot"]),
+                        ("Storage", vec!["Rune Arc", "Lord's Rune"]),
+                    ] {
+                        let Some(Value::Object(m)) = doc.view.get(sec).cloned() else { continue };
+                        let mut free = m.iter().filter(|(_, v)| v["Item"] == EMPTY).map(|(k, _)| k.clone());
+                        for p in picks {
+                            let Some(k) = free.next() else { break };
+                            set(&mut doc, format!("/{sec}/{k}/Item"), p.into());
+                            if sec == "Weapons" {
+                                set(&mut doc, format!("/{sec}/{k}/Level"), 10.into());
+                            }
+                            set(&mut doc, format!("/{sec}/{k}/Quantity"), 7.into());
+                        }
+                        // Take the third item away if it can be.
+                        if let Some((k, _)) = m.iter().filter(|(_, v)| v["Item"] != EMPTY).nth(2) {
+                            set(&mut doc, format!("/{sec}/{k}/Item"), EMPTY.into());
+                        }
+                        if let (Some((k, _)), "Weapons") = (m.iter().find(|(_, v)| v["Item"] != EMPTY), sec) {
+                            set(&mut doc, format!("/{sec}/{k}/Level"), 3.into());
+                        }
+                    }
+                    let name = e.file_name().to_string_lossy().to_string();
+                    match doc.to_bytes() {
+                        Ok(out) => {
+                            assert!(doc.agrees_with(&crate::fmt::fromsoft::parse(&out).unwrap()));
+                            std::fs::write(format!("{to}/{name}"), out).unwrap();
+                            println!("{name} ok\n   {}", log.iter().filter(|l| !l.ends_with(": None")).cloned().collect::<Vec<_>>().join("\n   "));
+                        }
+                        Err(e) => println!("{name} FAILED {e}\n   {}", log.join("\n   ")),
+                    }
+                });
+            }
+        });
+    }
+
+    #[test]
+    fn goods_info_is_complete_and_sorted() {
+        assert!(GOODS_INFO.windows(2).all(|w| w[0].0 < w[1].0) && AMMO_INFO.windows(2).all(|w| w[0].0 < w[1].0));
+        assert!(GOODS.iter().all(|g| good_info(g.0).is_some()));
+        assert!(WEAPONS.iter().filter(|w| is_ammo(w.0)).all(|w| AMMO_INFO.iter().any(|a| a.0 == w.0)));
+        assert!(CONTAINERS.iter().all(|&c| good_info(c).is_some_and(|g| g.place == Place::KeyItems)));
     }
 
     pub fn storage_at(d: &[u8], vigor: usize) -> Option<usize> {

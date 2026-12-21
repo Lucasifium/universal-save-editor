@@ -16,6 +16,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Elden Ring Nightreign save editor (save layout; relic, effect and effect pool tables)](https://github.com/alfizari/Elden-Ring-Nightreign-Save-Editor) | alfizari | MIT |
 | [Dark Souls Remastered and Sekiro save editors (item tables)](https://github.com/alfizari/Sekiro-Save-Editor) | alfizari | Apache-2.0 |
 | [Nioh 2 save editor (save offsets, item and gear slot layout, item and effect names)](https://github.com/alfizari/Nioh-2-Save-Editor) | alfizari | Apache-2.0 |
+| [EldenRing-SaveForge (Elden Ring carry and storage limits, and upgrade levels and affinities of the Shadow of the Erdtree weapon types)](https://github.com/oisis/EldenRing-SaveForge) | oisis | GPL-3.0 |
 | [ER-Save-Editor (Elden Ring item names)](https://github.com/ClayAmore/ER-Save-Editor) | ClayAmore | Apache-2.0 |
 | [elden-ring-weapon-calculator (weapon upgrade levels and affinities)](https://github.com/ThomasJClark/elden-ring-weapon-calculator) | Tom Clark | MIT |
 | [MandarinJuice (encrypted save layer, ported)](https://github.com/mi5hmash/MandarinJuice) | Michał Gębicki | MIT |
@@ -288,6 +289,7 @@ Copyright notices of the projects above whose code or tables were used:
 - Elden Ring Nightreign save editor (relic, effect and effect pool tables): Copyright (c) 2024 Ahmed. Licensed under MIT.
 - Dark Souls Remastered and Sekiro save editors (item tables): alfizari. Licensed under Apache-2.0.
 - Nioh 2 save editor (item and effect names): alfizari. Licensed under Apache-2.0.
+- EldenRing-SaveForge (Elden Ring carry and storage limits, weapon data): oisis. Licensed under GPL-3.0.
 - ER-Save-Editor (Elden Ring item names): ClayAmore. Licensed under Apache-2.0.
 - elden-ring-weapon-calculator (weapon upgrade levels and affinities): Copyright (c) 2022 Tom Clark <tom@tclark.io>. Licensed under MIT.
 - MandarinJuice (encrypted save layer, ported): Copyright (c) 2026 Michał Gębicki. Licensed under MIT.

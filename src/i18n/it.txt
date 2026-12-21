@@ -17481,6 +17481,9 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = Scegli (vuoto) per rimuovere ciò che hai aggiunto qui. Ciò che è equipaggiato o in uno slot rapido non può essere scambiato, e il livello di un'arma resta entro i limiti consentiti.
 
+Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
+= Scegli (vuoto) per rimuovere un oggetto. Ciò che è equipaggiato o in uno slot rapido resta al suo posto, gli oggetti chiave non si possono rimuovere e il livello di un'arma resta entro i limiti consentiti.
+
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = Scegli chi tiene ogni Djinni, in squadra o in attesa, oppure nessuno. Il gioco calcola classe e Psynergy dai Djinn in squadra alla prossima modifica dei Djinn nel suo menu, quindi dopo il caricamento apri il menu Djinn e impostane di nuovo uno. I Djinn che la storia consegna non sono segnati come raccolti nel mondo: il gioco potrebbe offrirli di nuovo.
 
@@ -39249,8 +39252,8 @@ Storehouse
 Other gear
 = Altro equipaggiamento
 
-Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited.
-= Oggetti, Oggetti chiave e Deposito elencano i tuoi beni (oggetti, materiali, chiavi): cambia un oggetto o la sua quantità (fino a 999), oppure scegli un oggetto per uno degli slot vuoti alla fine per aggiungerlo. Armi, armature, talismani e Ceneri di guerra sono contati, non modificati.
+Items, Key items and Storage list your goods; weapons, armor, talismans and Ashes of War have lists of their own. Change an item or its quantity, or pick an item for one of the empty slots at the end to add it. A quantity stops at the most the game lets you carry or store.
+= Oggetti, Oggetti chiave e Deposito elencano i tuoi beni; armi, armature, talismani e Ceneri di guerra hanno elenchi propri. Cambia un oggetto o la sua quantità, oppure scegli un oggetto per uno degli slot vuoti alla fine per aggiungerlo. La quantità si ferma al massimo che il gioco permette di portare o depositare.
 
 Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
 = Il livello viene ricavato dagli attributi, e PS, PM e vigore da questi quando il gioco si carica. La schermata di caricamento mostra il livello precedente finché non salvi nel gioco. Chiudi il gioco prima di salvare. Usa Strumenti › Apri un altro file in questo archivio per scegliere un altro slot personaggio.
