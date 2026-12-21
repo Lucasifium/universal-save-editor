@@ -747,6 +747,748 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# data/games, indies 3
+
+<name>.gd (one file per slot) from AppData\\LocalLow\\Algorock\\Startup Panic. Cash, trait points, contract points and the skills of every employee. Close the game first.
+= <name>.gd (по файлу на слот) из AppData\LocalLow\Algorock\Startup Panic. Деньги, очки черт, очки контрактов и навыки каждого сотрудника. Сначала закройте игру.
+
+<name>.profile (one file per profile) from Documents\\Gamepires\\GasGuzzlersExtreme\\Profiles. Money, sponsor level, and the upgrades and damage of every car. Close the game first.
+= <name>.profile (по файлу на профиль) из Documents\Gamepires\GasGuzzlersExtreme\Profiles. Деньги, уровень спонсора, улучшения и повреждения каждой машины. Сначала закройте игру.
+
+Aesthetics
+= Эстетика
+
+AllManagers.dat.bson from AppData\\LocalLow\\Fallen Tree Games Ltd\\American Fugitive\\SaveGame\\SceneMap_default. Cash, upgrade points, health, ammunition and upgrade levels. Close the game first.
+= AllManagers.dat.bson из AppData\LocalLow\Fallen Tree Games Ltd\American Fugitive\SaveGame\SceneMap_default. Деньги, очки улучшений, здоровье, боеприпасы и уровни улучшений. Сначала закройте игру.
+
+Ammo carried
+= Запас патронов
+
+Aragami2.lin from AppData\\LocalLow\\Lince Works\\Aragami 2. Money and experience of every save slot. Close the game first.
+= Aragami2.lin из AppData\LocalLow\Lince Works\Aragami 2. Деньги и опыт в каждом сохранении. Сначала закройте игру.
+
+Armor durability
+= Прочность брони
+
+Bad reputation
+= Плохая репутация
+
+Blacksmithing
+= Кузнечное дело
+
+Blue coins
+= Синие монеты
+
+Brakes
+= Тормоза
+
+Cars
+= Машины
+
+CoffinDodgersUpgradesData.dat from <install folder>\\CoffinDodgers_Data\\SaveData. Coins, experience and kart upgrades. Close the game first.
+= CoffinDodgersUpgradesData.dat из <install folder>\CoffinDodgers_Data\SaveData. Монеты, опыт и улучшения карта. Сначала закройте игру.
+
+Combo shield
+= Щит комбо
+
+Combo time
+= Время комбо
+
+Contract points
+= Очки контрактов
+
+Convoy
+= Конвой
+
+Critical chance
+= Шанс крит. удара
+
+Critical damage
+= Критический урон
+
+Desmond
+= Десмонд
+
+Electronics
+= Электроника
+
+Employees
+= Сотрудники
+
+Engine
+= Двигатель
+
+Fans spent
+= Потрачено фанатов
+
+Fury unlocked
+= Ярость открыта
+
+Game screen: cash, trait points, contract points and the skills of every employee
+= Экран игры: деньги, очки черт, очки контрактов и навыки каждого сотрудника
+
+Game screen: cash, upgrade points, health, ammunition and upgrade levels
+= Экран игры: деньги, очки улучшений, здоровье, боеприпасы и уровни улучшений
+
+Game screen: coins, experience and kart upgrades
+= Экран игры: монеты, опыт и улучшения карта
+
+Game screen: credits, blue coins, and the level, skill points and experience of every car
+= Экран игры: кредиты, синие монеты, а также уровень, очки навыков и опыт каждой машины
+
+Game screen: fans and Mini-Qwasas
+= Экран игры: фанаты и мини-квасы
+
+Game screen: flower points and the star keys in the bag and found so far
+= Экран игры: цветочные очки, звёздные ключи в сумке и найденные за всё время
+
+Game screen: health and the ammunition of every weapon
+= Экран игры: здоровье и боеприпасы каждого оружия
+
+Game screen: health, hunger, oxygen and the points to spend
+= Экран игры: здоровье, голод, кислород и нераспределённые очки
+
+Game screen: health, level, experience and every item in the inventory and vault
+= Экран игры: здоровье, уровень, опыт и все предметы в инвентаре и хранилище
+
+Game screen: health, stamina, the day, and everything in the backpack and quick slots
+= Экран игры: здоровье, выносливость, день и всё содержимое рюкзака и быстрого доступа
+
+Game screen: hero level, skill points, skill levels and totals
+= Экран игры: уровень героя, очки и уровни навыков и общие итоги
+
+Game screen: money and experience of every save slot
+= Экран игры: деньги и опыт в каждом сохранении
+
+Game screen: money, and the money earned and spent
+= Экран игры: деньги, а также заработанные и потраченные деньги
+
+Game screen: money, sponsor level, and the upgrades and damage of every car
+= Экран игры: деньги, уровень спонсора, улучшения и повреждения каждой машины
+
+Game screen: money, supplies, oil, building materials, reputation and every hero
+= Экран игры: деньги, припасы, нефть, стройматериалы, репутация и каждый герой
+
+Game screen: money, the day and every ingredient
+= Экран игры: деньги, день и все ингредиенты
+
+Game screen: ore, health, stamina and spirit slots
+= Экран игры: руда, здоровье, выносливость и ячейки духов
+
+Game screen: souls and fury
+= Экран игры: души и ярость
+
+Game screen: upgrade points, level and progress to the next level
+= Экран игры: очки улучшений, уровень и прогресс до следующего уровня
+
+Good reputation
+= Хорошая репутация
+
+Grenade capacity
+= Запас гранат
+
+Health drop chance
+= Шанс выпадения здоровья
+
+Hero level
+= Уровень героя
+
+Ink collected
+= Собрано чернил
+
+Ink pickup range
+= Радиус сбора чернил
+
+MST.sav from AppData\\Local\\Mist21\\Saved\\SaveGames. Health, stamina, the day, and everything in the backpack and quick slots. Close the game first.
+= MST.sav из AppData\Local\Mist21\Saved\SaveGames. Здоровье, выносливость, день и всё содержимое рюкзака и быстрого доступа. Сначала закройте игру.
+
+Management
+= Управление
+
+Marketing
+= Маркетинг
+
+Maximum stamina
+= Максимальная выносливость
+
+Mini-Qwasas
+= Мини-квасы
+
+Moon star keys
+= Лунные звёздные ключи
+
+Most members
+= Максимум участников
+
+Nitro
+= Нитро
+
+Oil
+= Нефть
+
+Orb star keys
+= Звёздные ключи-сферы
+
+Ore collected in total
+= Всего собрано руды
+
+PlayerSaveData_0.sav from AppData\\Local\\HorizonChase2\\Saved\\SaveGames. Credits, blue coins, and the level, skill points and experience of every car. Close the game first.
+= PlayerSaveData_0.sav из AppData\Local\HorizonChase2\Saved\SaveGames. Кредиты, синие монеты, а также уровень, очки навыков и опыт каждой машины. Сначала закройте игру.
+
+PlayerSave_<id>.sav from AppData\\Local\\Rune\\Saved\\SaveGames. Health, level, experience and every item in the inventory and vault. Close the game first.
+= PlayerSave_<id>.sav из AppData\Local\Rune\Saved\SaveGames. Здоровье, уровень, опыт и все предметы в инвентаре и хранилище. Сначала закройте игру.
+
+Profile 1.sav (one file per profile) from AppData\\Local\\Hellsplit_Arena\\Saved\\SaveGames. Money, and the money earned and spent. Close the game first.
+= Profile 1.sav (по файлу на профиль) из AppData\Local\Hellsplit_Arena\Saved\SaveGames. Деньги, а также заработанные и потраченные деньги. Сначала закройте игру.
+
+Progress to the next level (%)
+= Прогресс до следующего уровня (%)
+
+Quick slots
+= Быстрый доступ
+
+ReSave.dat from <install folder>\\HomeBehind2_Data\\Save. Money, supplies, oil, building materials, reputation and every hero. Close the game first.
+= ReSave.dat из <install folder>\HomeBehind2_Data\Save. Деньги, припасы, нефть, стройматериалы, репутация и каждый герой. Сначала закройте игру.
+
+Reload speed
+= Скорость перезарядки
+
+Rounds loaded
+= Патронов в магазине
+
+SaveGame.sav from AppData\\LocalLow\\Awesome Games Studio\\Fury Unleashed. Hero level, skill points, skill levels and totals. Close the game first.
+= SaveGame.sav из AppData\LocalLow\Awesome Games Studio\Fury Unleashed. Уровень героя, очки и уровни навыков и общие итоги. Сначала закройте игру.
+
+SaveGame1.sav (one file per slot) from AppData\\Local\\Blue Fire\\Saved\\SaveGames. Ore, health, stamina and spirit slots. Close the game first.
+= SaveGame1.sav (по файлу на слот) из AppData\Local\Blue Fire\Saved\SaveGames. Руда, здоровье, выносливость и ячейки духов. Сначала закройте игру.
+
+SaveGame1_EE.sav (one file per slot) from AppData\\Local\\NoStraightRoads\\Saved\\SaveGames. Fans and Mini-Qwasas. Close the game first.
+= SaveGame1_EE.sav (по файлу на слот) из AppData\Local\NoStraightRoads\Saved\SaveGames. Фанаты и мини-квасы. Сначала закройте игру.
+
+SaveSlotIndex1.sav (one file per slot) from AppData\\Local\\SW3\\Saved\\SaveGames. Health and the ammunition of every weapon. Close the game first.
+= SaveSlotIndex1.sav (по файлу на слот) из AppData\Local\SW3\Saved\SaveGames. Здоровье и боеприпасы каждого оружия. Сначала закройте игру.
+
+Save_01.sav (one file per slot) from AppData\\Local\\Ravenous_Devils\\Saved\\SaveGames. Money, the day and every ingredient. Close the game first.
+= Save_01.sav (по файлу на слот) из AppData\Local\Ravenous_Devils\Saved\SaveGames. Деньги, день и все ингредиенты. Сначала закройте игру.
+
+Spiky star keys
+= Шипастые звёздные ключи
+
+Spirit slots
+= Ячейки духов
+
+Sponsor level
+= Уровень спонсора
+
+Star keys found
+= Найдено звёздных ключей
+
+Star keys in the bag
+= Звёздные ключи в сумке
+
+Tech
+= Техника
+
+Times fed
+= Кормлений
+
+Tires
+= Шины
+
+Umbra
+= Umbra
+
+Upgrade points
+= Очки улучшений
+
+Usability
+= Удобство
+
+autosave.sav from AppData\\LocalLow\\Antab Studio\\Foreclosed. Upgrade points, level and progress to the next level. Close the game first.
+= autosave.sav из AppData\LocalLow\Antab Studio\Foreclosed. Очки улучшений, уровень и прогресс до следующего уровня. Сначала закройте игру.
+
+profile_1.sav (one file per profile) from AppData\\Local\\DevilsHuntUnreal\\Saved\\SaveGames. Souls and fury. Close the game first.
+= profile_1.sav (по файлу на профиль) из AppData\Local\DevilsHuntUnreal\Saved\SaveGames. Души и ярость. Сначала закройте игру.
+
+save1.json (one file per slot) from AppData\\LocalLow\\SpiffyBit\\Scrapnaut\\Saves. Health, hunger, oxygen and the points to spend. Close the game first.
+= save1.json (по файлу на слот) из AppData\LocalLow\SpiffyBit\Scrapnaut\Saves. Здоровье, голод, кислород и нераспределённые очки. Сначала закройте игру.
+
+saveA.sav (one file per slot) from <install folder>\\CastleOnTheCoast\\Saved\\SaveGames. Flower points and the star keys in the bag and found so far. Close the game first.
+= saveA.sav (по файлу на слот) из <install folder>\CastleOnTheCoast\Saved\SaveGames. Цветочные очки, звёздные ключи в сумке и найденные за всё время. Сначала закройте игру.
+
+# data/games, indies 2
+
+1.dat (one file per slot) from AppData\\LocalLow\\Lazy Bear Games\\Punch Club 2_ Fast Forward. Money, Good Person Points, stats, condition, reputation and the items you carry. The .info file beside it is only for the load menu. Close the game first.
+= 1.dat (по файлу на слот) из AppData\LocalLow\Lazy Bear Games\Punch Club 2_ Fast Forward. Деньги, Good Person Points, характеристики, состояние, репутация и предметы при себе. Файл .info рядом нужен только меню загрузки. Сначала закройте игру.
+
+<name>.sav from Documents\\My Games\\TerraTech\\Saves\\<profile>\\Campaign. Money and the license level and experience with every corporation. The load menu shows the old money until the game saves again. Close the game first.
+= <name>.sav из Documents\My Games\TerraTech\Saves\<profile>\Campaign. Деньги, а также уровень лицензии и опыт у каждой корпорации. Меню загрузки показывает прежнюю сумму, пока игра снова не сохранится. Сначала закройте игру.
+
+<steam id>_farm_0 (one file per farm) from Steam\\userdata\\<account>\\673950\\remote or AppData\\LocalLow\\Milkstone Studios\\FarmTogether. Coins, diamonds, medals, the farm's level and the level of everything you grow. Close the game first.
+= <steam id>_farm_0 (один файл на ферму) из Steam\userdata\<account>\673950\remote или AppData\LocalLow\Milkstone Studios\FarmTogether. Монеты, алмазы, медали, уровень фермы и уровень всего, что вы выращиваете. Сначала закройте игру.
+
+Absorbent padding
+= Absorbent padding
+
+Action points
+= Очки действий
+
+Agility experience
+= Опыт ловкости
+
+Agility points added
+= Вложено в ловкость
+
+Air compressor
+= Air compressor
+
+Aircraft
+= Самолёты
+
+Alert level
+= Уровень тревоги
+
+Alert progress
+= Прогресс тревоги
+
+Arrows caught
+= Поймано стрел
+
+Arrows collected
+= Собрано стрел
+
+Arrows shot
+= Выпущено стрел
+
+Atomic clock
+= Atomic clock
+
+Attack points added
+= Вложено в атаку
+
+Best score
+= Лучший результат
+
+Biomass
+= Biomass
+
+Bosses beaten
+= Побеждено боссов
+
+Bought
+= Куплено
+
+Bucks spent
+= Потрачено денег
+
+CNT stamp
+= CNT stamp
+
+CO2 insufflator
+= CO2 insufflator
+
+CPU
+= CPU
+
+Combustion chamber
+= Combustion chamber
+
+Commanding
+= Командование
+
+Conquest
+= Conquest
+
+Conquest.sav from AppData\\Local\\ProjectWingman\\Saved\\SaveGames. Credits, alert level and unlocked aircraft of a Conquest run. Close the game first.
+= Conquest.sav из AppData\Local\ProjectWingman\Saved\SaveGames. Кредиты, уровень тревоги и открытые самолёты в режиме Conquest. Сначала закройте игру.
+
+Cool pops
+= Cool pops
+
+CoopSlot_SaveFile_0.save from AppData\\LocalLow\\Ghost Town Games\\Overcooked. The score, stars and state of every level. The DLC1 and DLC2 files hold the expansions. Close the game first.
+= CoopSlot_SaveFile_0.save из AppData\LocalLow\Ghost Town Games\Overcooked. Очки, звёзды и состояние каждого уровня. Файлы DLC1 и DLC2 относятся к дополнениям. Сначала закройте игру.
+
+Corporation
+= Корпорация
+
+Corporation licenses
+= Лицензии корпораций
+
+Cosmic coins
+= Космические монеты
+
+Crops, trees and animals
+= Культуры, деревья и животные
+
+Cryo fluid
+= Cryo fluid
+
+Current level
+= Текущий уровень
+
+Dark World towers
+= Башни Dark World
+
+Decoy
+= Decoy
+
+Dodges
+= Уклонения
+
+Dot matrix printer
+= Dot matrix printer
+
+Drone controller
+= Drone controller
+
+Duct tape
+= Duct tape
+
+Duranium
+= Duranium
+
+Energy cell
+= Energy cell
+
+First aid
+= Первая помощь
+
+Foilium
+= Foilium
+
+Form T82B
+= Form T82B
+
+Fridge
+= Холодильник
+
+Fruits
+= Фрукты
+
+Game screen: coins, diamonds, medals, the farm's level and the level of everything you grow
+= Экран игры: монеты, алмазы, медали, уровень фермы и уровень всего, что вы выращиваете
+
+Game screen: coins, every other currency and the day
+= Экран игры: монеты, все остальные валюты и день
+
+Game screen: credits, alert level and unlocked aircraft of a Conquest run
+= Экран игры: кредиты, уровень тревоги и открытые самолёты в режиме Conquest
+
+Game screen: credits, renown, level, attributes, skills, weapon points and every soldier
+= Экран игры: кредиты, известность, уровень, характеристики, навыки, очки оружия и каждый солдат
+
+Game screen: health, ammunition, fuel, food, materials and every part on board
+= Экран игры: здоровье, боеприпасы, топливо, еда, материалы и все детали на борту
+
+Game screen: level, experience, skills to pick and every material in storage
+= Экран игры: уровень, опыт, невыбранные навыки и все материалы на складе
+
+Game screen: money and the license level and experience with every corporation
+= Экран игры: деньги, а также уровень лицензии и опыт у каждой корпорации
+
+Game screen: money, Good Person Points, stats, condition, reputation and the items you carry
+= Экран игры: деньги, Good Person Points, характеристики, состояние, репутация и предметы при себе
+
+Game screen: money, level, experience and stat points of Misako, Kyoko, Kunio and Riki for each save slot
+= Экран игры: деньги, уровень, опыт и очки характеристик Мисако, Кёко, Кунио и Рики в каждом сохранении
+
+Game screen: money, the week and day, and the startup's servers, views and action points
+= Экран игры: деньги, неделя и день, а также серверы, просмотры и очки действий стартапа
+
+Game screen: plastic, what each trader can pay, and the level, stat points and hit points of the squad
+= Экран игры: пластик, деньги каждого торговца, а также уровень, очки характеристик и здоровье отряда
+
+Game screen: the score, stars and state of every level
+= Экран игры: очки, звёзды и состояние каждого уровня
+
+Game screen: the score, time and completion of every level, and which characters are open
+= Экран игры: очки, время и прохождение каждого уровня, а также открытые персонажи
+
+Game screen: the towers and archers you unlocked, the Quest and Dark World records and your totals
+= Экран игры: открытые башни и лучники, рекорды Quest и Dark World и общие итоги
+
+Good Person Points
+= Good Person Points
+
+Grenade
+= Grenade
+
+GunnStyle
+= GunnStyle
+
+Handset
+= Handset
+
+ID card
+= ID card
+
+Infrared sensor
+= Infrared sensor
+
+Ink
+= Чернила
+
+Inventory management
+= Управление инвентарём
+
+Ironman
+= Ironman
+
+Kept credits
+= Сохранённые кредиты
+
+Known
+= Открыта
+
+Kunio
+= Кунио
+
+Kunio, save slot 2
+= Кунио, сохранение 2
+
+Kunio, save slot 3
+= Кунио, сохранение 3
+
+Kyoko
+= Кёко
+
+Kyoko, save slot 2
+= Кёко, сохранение 2
+
+Kyoko, save slot 3
+= Кёко, сохранение 3
+
+Laminator
+= Laminator
+
+Laser charge
+= Laser charge
+
+Last level entered
+= Последний открытый уровень
+
+Launcher
+= Гранатомёт
+
+Levels played
+= Сыграно уровней
+
+Luck points added
+= Вложено в удачу
+
+Mafia
+= Мафия
+
+Magnifying glass
+= Magnifying glass
+
+MapAgent.json from AppData\\LocalLow\\KK Game Studio\\Freeman Guerrilla Warfare\\OrdinaryCache\\<save>. Credits, renown, level, attributes, skills, weapon points and every soldier. Close the game first.
+= MapAgent.json из AppData\LocalLow\KK Game Studio\Freeman Guerrilla Warfare\OrdinaryCache\<save>. Кредиты, известность, уровень, характеристики, навыки, очки оружия и каждый солдат. Сначала закройте игру.
+
+Marksmanship
+= Меткость
+
+Materials in storage
+= Материалы на складе
+
+Metal tube
+= Metal tube
+
+Misako
+= Мисако
+
+Misako, save slot 2
+= Мисако, сохранение 2
+
+Misako, save slot 3
+= Мисако, сохранение 3
+
+Mouse ball
+= Mouse ball
+
+Nail
+= Nail
+
+Nanobot
+= Nanobot
+
+No deaths
+= Без смертей
+
+Obedience collar
+= Obedience collar
+
+Overload
+= Перегрузка
+
+Pistol bullet
+= Pistol bullet
+
+Plasma tube
+= Plasma tube
+
+Plastic
+= Пластик
+
+Pleasure stimulator
+= Pleasure stimulator
+
+Poison dart
+= Poison dart
+
+Power pack
+= Power pack
+
+Prisoner management
+= Управление пленными
+
+Prisoners used
+= Использовано заключённых
+
+Quest towers
+= Башни Quest
+
+Rad dart
+= Rad dart
+
+Resurrect
+= Resurrect
+
+Rift keys
+= Ключи разлома
+
+Riki
+= Рики
+
+Riki, save slot 2
+= Рики, сохранение 2
+
+Riki, save slot 3
+= Рики, сохранение 3
+
+Roulette wheel
+= Roulette wheel
+
+Rubber seal
+= Rubber seal
+
+Runs since the last prestige
+= Забегов с последнего престижа
+
+Scrambler charge
+= Scrambler charge
+
+Servers
+= Серверы
+
+Shield charge
+= Shield charge
+
+Shotgun shell
+= Shotgun shell
+
+Shown
+= Показано
+
+Skills to pick
+= Навыков к выбору
+
+Skulls
+= Черепа
+
+Slot1.sav (one file per slot) from AppData\\Local\\Miasma\\Saved\\SaveGames\\Session1. Plastic, what each trader can pay, and the level, stat points and hit points of the squad. Close the game first.
+= Slot1.sav (по файлу на слот) из AppData\Local\Miasma\Saved\SaveGames\Session1. Пластик, деньги каждого торговца, а также уровень, очки характеристик и здоровье отряда. Сначала закройте игру.
+
+Special points added
+= Вложено в спецприёмы
+
+Stamina experience
+= Опыт выносливости
+
+Stamina points added
+= Вложено в выносливость
+
+Startup
+= Стартап
+
+Stealing
+= Воровство
+
+Strength experience
+= Опыт силы
+
+Sunken City
+= Sunken City
+
+Supplies and materials
+= Припасы и материалы
+
+Tactical computer
+= Tactical computer
+
+Teleporter charge
+= Teleporter charge
+
+Thermal engines
+= Тепловые двигатели
+
+Torpedo
+= Torpedo
+
+TowerForge
+= TowerForge
+
+Traders
+= Торговцы
+
+Trading
+= Торговля
+
+Transit regulations
+= Transit regulations
+
+VB.xml from AppData\\LocalLow\\BlueManchu\\VoidBastards\\Standalone. Health, ammunition, fuel, food, materials and every part on board. Close the game first.
+= VB.xml из AppData\LocalLow\BlueManchu\VoidBastards\Standalone. Здоровье, боеприпасы, топливо, еда, материалы и все детали на борту. Сначала закройте игру.
+
+Vac charge
+= Vac charge
+
+WTL_saves_game_idPLAYER0 (1, 2) from Steam\\userdata\\<account>\\619150\\remote. Money, the week and day, and the startup's servers, views and action points. Close the game first.
+= WTL_saves_game_idPLAYER0 (1, 2) из Steam\userdata\<account>\619150\remote. Деньги, неделя и день, а также серверы, просмотры и очки действий стартапа. Сначала закройте игру.
+
+Warp
+= Warp
+
+Water based lubricant
+= Water based lubricant
+
+Weapon points added
+= Вложено в оружие
+
+Wiring diagram
+= Wiring diagram
+
+Yakuza
+= Якудза
+
+Zenith
+= Зенит
+
+blackbox_save_v1.json from AppData\\LocalLow\\zup games\\Booster Pack Heroes. Coins, every other currency and the day. Close the game first.
+= blackbox_save_v1.json из AppData\LocalLow\zup games\Booster Pack Heroes. Монеты, все остальные валюты и день. Сначала закройте игру.
+
+profile.save from AppData\\Roaming\\10tons\\DYSMANTLE\\save\\0. Level, experience, skills to pick and every material in storage. There is one folder per slot. Close the game first.
+= profile.save из AppData\Roaming\10tons\DYSMANTLE\save\0. Уровень, опыт, невыбранные навыки и все материалы на складе. У каждого сохранения своя папка. Сначала закройте игру.
+
+savedGames.gd from AppData\\LocalLow\\PinoklGames\\PartyHardGame. The score, time and completion of every level, and which characters are open. Close the game first.
+= savedGames.gd из AppData\LocalLow\PinoklGames\PartyHardGame. Очки, время и прохождение каждого уровня, а также открытые персонажи. Сначала закройте игру.
+
+savefile.sav from AppData\\LocalLow\\WayForward Technologies\\River City Girls\\_savedata. Money, level, experience and stat points of Misako, Kyoko, Kunio and Riki for each save slot. Close the game first.
+= savefile.sav из AppData\LocalLow\WayForward Technologies\River City Girls\_savedata. Деньги, уровень, опыт и очки характеристик Мисако, Кёко, Кунио и Рики в каждом сохранении. Сначала закройте игру.
+
+tf_saveData from the game's install folder. The towers and archers you unlocked, the Quest and Dark World records and your totals. Close the game first.
+= tf_saveData из <папка игры>. Открытые башни и лучники, рекорды Quest и Dark World и общие итоги. Сначала закройте игру.
+
 # data/games, indies
 
 %USERPROFILE%\\AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and the Impossible Lair

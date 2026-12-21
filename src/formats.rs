@@ -465,6 +465,8 @@ pub enum Layer {
     /// One value per line, each line the base64 of the value's text (Touhou Luna Nights):
     /// opened as a JSON array of numbers and text.
     Base64Values { crlf: bool },
+    /// A text save in a small frame of the game's own (DYSMANTLE, Farm Together, TerraTech…).
+    Framed(fmt::framed::Frame),
 }
 
 impl Layer {
@@ -478,6 +480,7 @@ impl Layer {
             Layer::OldenEra { .. } => "Heroes of Might and Magic: Olden Era save".into(),
             Layer::NineKings => "JSON kept inside JSON (9 Kings)".into(),
             Layer::ContentWarning => "Named JSON parts (Content Warning)".into(),
+            Layer::Framed(f) => f.label().into(),
             Layer::CharXor { .. } => "XORed JSON text".into(),
             Layer::JsonByPath { .. } => "JSON lines (one object per node path)".into(),
             Layer::Base64Values { .. } => "One base64 value per line".into(),
@@ -1194,6 +1197,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::OldenEra { around } => fmt::olden_era::pack(around, &data),
         Layer::NineKings => fmt::nine_kings::pack(&data)?,
         Layer::ContentWarning => fmt::content_warning::pack(&data)?,
+        Layer::Framed(f) => fmt::framed::pack(f, &data)?,
         Layer::CharXor { tail } => fmt::charxor::pack(&data, tail)?,
         Layer::JsonByPath { ends_with_newline } => json_by_path_close(&data, *ends_with_newline)?,
         Layer::Base64Values { crlf } => base64_values_close(&data, *crlf)?,
@@ -1954,6 +1958,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if let Some(opened) = json_by_path_open(data) {
         return Some(opened);
+    }
+    if let Some((frame, text)) = fmt::framed::open(data) {
+        return Some((Layer::Framed(frame), text));
     }
     if data.last() == Some(&0) {
         let end = data.iter().rposition(|&b| b != 0).map_or(0, |i| i + 1);

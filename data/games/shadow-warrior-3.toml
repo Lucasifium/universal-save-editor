@@ -1,0 +1,28 @@
+name = "Shadow Warrior 3"
+tab = "Lo Wang"
+accent = [230, 60, 60]
+kind = "Unreal Engine save (SW3SaveGame)"
+markers = ["/WeaponsSavedData", "/Health", "/MaxHealth", "/PlayerStartTag"]
+subtitle = 'SaveSlotIndex1.sav (one file per slot) from AppData\Local\SW3\Saved\SaveGames. Health and the ammunition of every weapon. Close the game first.'
+tiles = [
+    ["Health", "/Health"],
+    ["Maximum health", "/MaxHealth"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/WeaponsSavedData"
+name = ["/WeaponTag/TagName"]
+cols = [
+    ["Rounds loaded", "/MagazineAmmo"],
+    ["Ammo carried", "/InventoryAmmo"],
+]
+names = [
+    ["Weapon.ChargedGun", "Charged Gun"],
+    ["Weapon.DiscLauncher", "Disc Launcher"],
+    ["Weapon.GrenadeLauncher", "Grenade Launcher"],
+    ["Weapon.Katana", "Katana"],
+    ["Weapon.Revolver", "Revolver"],
+    ["Weapon.SMG", "SMG"],
+    ["Weapon.Shotgun", "Shotgun"],
+]

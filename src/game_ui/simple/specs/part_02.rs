@@ -242,7 +242,7 @@ pub(super) const MYZ: Spec = Spec {
     tab: "Squad",
     accent: (150, 170, 70),
     kind: Some("Unreal Engine save (ZoneSavegame)"),
-    markers: &["/Inventory/Scrap", "/PlayerUnits"],
+    markers: &["/Inventory/Scrap", "/PlayerUnits", "/Ark/Population"],
     subtitle: "A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.",
     tiles: &[("Scrap", "/Inventory/Scrap"), ("Weapon parts", "/Inventory/WeaponParts"), ("Medpacks", "/Inventory/Medpacks")],
     sections: &[

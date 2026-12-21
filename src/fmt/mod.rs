@@ -128,6 +128,7 @@ pub mod midnight_suns;
 pub mod splitfiction;
 pub mod es3;
 pub mod lcf;
+pub mod framed;
 pub mod fromsoft;
 pub mod sekiro_inv;
 pub mod er_inv;

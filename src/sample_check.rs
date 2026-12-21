@@ -187,6 +187,9 @@ fn which_screen() {
         let r = catch_unwind(AssertUnwindSafe(|| {
             let d = decode_with(&raw, &opts);
             let screen = screen_of(&d);
+            if std::env::var_os("SAVE_EDITOR_SCREEN_ONLY").is_some() {
+                return (screen, "not written".to_string());
+            }
             let res = match encode(&d.layers, &d.content) {
                 Err(_) => "noencode".to_string(),
                 Ok(out) => {
@@ -206,6 +209,64 @@ fn which_screen() {
             Ok((Some(s), res)) => println!("SCREEN\t{s}\t{path}\t{res}"),
             Ok((None, _)) => {}
             Err(_) => println!("PANIC\t-\t{path}\t-"),
+        }
+    }
+}
+
+/// Research aid: what every place of a data/games screen reads as in a real save. Each line of
+/// SAVE_EDITOR_SCAN is `game name<TAB>save`.
+#[test]
+#[ignore]
+fn screen_values() {
+    use crate::game_ui::simple::{all, detect, resolve};
+    use serde_json::Value;
+    let list = std::fs::read_to_string(std::env::var("SAVE_EDITOR_SCAN").expect("SAVE_EDITOR_SCAN")).unwrap();
+    for (name, path) in list.lines().filter_map(|l| l.split_once('\t')) {
+        let d = decode_with(&std::fs::read(path).unwrap(), &Options::for_path(Path::new(path)));
+        let (kind, root): (&str, &Value) = match &d.content {
+            crate::formats::Content::Tree(t) => (&t.kind_name, &t.view),
+            crate::formats::Content::Json { value, .. } => ("JSON", value),
+            _ => {
+                println!("== {name}: no tree");
+                continue;
+            }
+        };
+        let opens = detect(&kind, root).map(|i| all()[i as usize].name);
+        println!("== {name}: {kind}, opens as {opens:?}");
+        let Some(spec) = all().iter().find(|s| s.name == name) else { continue };
+        let show = |label: &str, base: &Value, p: &str| {
+            let v = base.pointer(&resolve(base, p));
+            let text = v.map_or("MISSING".into(), |v| v.to_string().chars().take(60).collect::<String>());
+            println!("  {label} = {text}{}", if v.is_none() { format!("  {p}") } else { String::new() });
+        };
+        for m in spec.markers {
+            show("marker", root, m);
+        }
+        for (label, p) in spec.tiles.iter().chain(spec.sections.iter().flat_map(|s| s.rows)) {
+            show(label, root, p);
+        }
+        for l in spec.lists {
+            show(l.title, root, l.path);
+        }
+        for t in spec.tables {
+            println!("  table {} {}", t.title, t.path);
+            let Some(rows) = root.pointer(&resolve(root, t.path)) else {
+                println!("  no list at {}", t.path);
+                continue;
+            };
+            let first: Vec<&Value> = match rows {
+                Value::Array(a) => a.iter().take(2).collect(),
+                Value::Object(o) => o.values().take(2).collect(),
+                _ => vec![],
+            };
+            for r in first {
+                for p in t.name {
+                    show("  name", r, p);
+                }
+                for (label, p) in t.cols {
+                    show(&format!("  {label}"), r, p);
+                }
+            }
         }
     }
 }
