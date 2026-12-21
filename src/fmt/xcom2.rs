@@ -790,6 +790,9 @@ pub(crate) mod tests {
             let back = parse(&doc.to_bytes().unwrap()).unwrap();
             assert_eq!(back.view.pointer("/Soldiers/0020 Ana Test/Rank"), Some(&rank.into()));
             assert!(doc.reshaped() && doc.agrees_with(&back), "{rank}");
+            let mut other = back;
+            other.set("/Soldiers/0020 Ana Test/Rank", 5.into()).unwrap();
+            assert!(!doc.agrees_with(&other), "{rank}");
         }
     }
 

@@ -402,6 +402,10 @@ impl Backend for FieldsBackend {
         self.leaves[leaf].tag.is_some() || self.leaves[leaf].moves
     }
 
+    fn offers(&self, leaf: usize) -> bool {
+        self.leaves[leaf].moves
+    }
+
     fn clone_box(&self) -> Box<dyn Backend> {
         Box::new(self.clone())
     }
@@ -643,8 +647,8 @@ impl<'a> Builder<'a> {
     }
 
     /// True when no editable value was added.
-    /// The screen offers other fields after the value at `path` (just added) changes, so the file
-    /// read back is compared on the fields that both have.
+    /// The screen offers other choices (see `option`) after the value at `path` (just added)
+    /// changes, so those are left out when the file read back is compared.
     pub fn moves(&mut self, path: &[&str]) {
         let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
         if let Some(&id) = self.editable.get(&ptr) {
