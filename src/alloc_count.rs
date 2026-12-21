@@ -32,6 +32,11 @@ pub fn global_peak(baseline: usize) -> usize {
     (TOP.load(Relaxed) - baseline as isize).max(0) as usize
 }
 
+/// The bytes held now, above the baseline `global_reset` returned.
+pub fn global_held(baseline: usize) -> usize {
+    (NOW.load(Relaxed) - baseline as isize).max(0) as usize
+}
+
 fn global_add(n: isize) {
     if !TRACK.load(Relaxed) {
         return;

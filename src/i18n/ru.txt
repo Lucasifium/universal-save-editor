@@ -8230,9 +8230,6 @@ Money earned in total
 Money invested with the banker
 = Деньги, вложенные у банкира
 
-Money is counted in silver (100 = 1 gold, with copper as the decimals); technology points (red, green and blue) are in the Tree under _res_v
-= Деньги считаются в серебре (100 = 1 золото, медь в десятичных долях); очки технологий (красные, зелёные и синие) находятся в Tree под _res_v
-
 Money shown on screen
 = Деньги, показанные на экране
 
@@ -40748,3 +40745,26 @@ Phone numbers
 
 Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
 = Экран игры: характеристики, снаряжение и заклинания отряда, предметы Тёмного мира, ключевые предметы, оружие, броня и хранилище по названиям, тёмные доллары и Светлый мир в главах 1–5. Любую строку файла можно изменить.
+
+Money is counted in silver (100 = 1 gold, with copper as the decimals). Items are listed by the game's own ids.
+= Деньги считаются в серебре (100 = 1 золотой, медь идёт после запятой). Предметы показаны под внутренними именами игры.
+
+Red points
+= Красные очки
+
+Green points
+= Зелёные очки
+
+Blue points
+= Синие очки
+
+Tools and gear
+= Инструменты и снаряжение
+
+Keeper
+= Смотритель
+This save ({0} MB) is too big to open as a tree in the browser version, so it is shown as hex. Use the desktop app for this one, or use Value search.
+= Это сохранение ({0} МБ) слишком велико, чтобы открыть его деревом в браузерной версии, поэтому оно показано в шестнадцатеричном виде. Используйте для него настольное приложение или поиск значения.
+
+it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
+= он слишком велик для браузерной версии ({0} МБ, а предел {1} МБ). Используйте для него настольное приложение.

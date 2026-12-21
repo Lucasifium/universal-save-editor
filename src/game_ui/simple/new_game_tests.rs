@@ -24,8 +24,8 @@ fn edit_and_reopen(name: &str, bytes: &[u8], pointer: &str, value: Value) -> (St
     let again = decode_with(&out, &opts);
     assert_eq!(again.layers, d.layers, "{name}: same wrapping after a save");
     let root = match &again.content {
-        Content::Tree(t) => t.view.clone(),
-        Content::Json { value, .. } => value.clone(),
+        Content::Tree(t) => (*t.view).clone(),
+        Content::Json { value, .. } => (**value).clone(),
         other => panic!("{name}: reopened as {}", other.kind()),
     };
     (kind, root)
@@ -330,7 +330,7 @@ fn edit_chunk(name: &str, bytes: &[u8], pointer: &str, value: Value) -> Value {
     let out = encode(&d.layers, &d.content).expect("writes");
     assert_eq!(out.len(), bytes.len());
     match decode_with(&out, &opts).content {
-        Content::Json { value, .. } => value,
+        Content::Json { value, .. } => (*value).clone(),
         other => panic!("{name}: reopened as {}", other.kind()),
     }
 }

@@ -8230,9 +8230,6 @@ Money earned in total
 Money invested with the banker
 = 은행가에게 투자한 돈
 
-Money is counted in silver (100 = 1 gold, with copper as the decimals); technology points (red, green and blue) are in the Tree under _res_v
-= 돈은 은화 단위로 계산됩니다 (100 = 금화 1개, 동화는 소수 부분). 기술 포인트(빨강, 초록, 파랑)는 Tree의 _res_v 아래에 있습니다
-
 Money shown on screen
 = 화면에 표시되는 돈
 
@@ -40752,3 +40749,26 @@ Phone numbers
 
 Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
 = 게임 화면: 챕터 1~5의 파티 능력치, 장비, 주문과 다크 월드의 아이템, 중요한 물건, 무기, 방어구, 창고를 이름으로 보여 주고 다크 달러와 라이트 월드도 편집합니다. 파일의 모든 줄을 편집할 수 있습니다.
+
+Money is counted in silver (100 = 1 gold, with copper as the decimals). Items are listed by the game's own ids.
+= 돈은 은화 단위입니다(100 = 금화 1개, 소수점 아래는 동화). 아이템은 게임 내부 ID로 표시됩니다.
+
+Red points
+= 빨간 포인트
+
+Green points
+= 초록 포인트
+
+Blue points
+= 파란 포인트
+
+Tools and gear
+= 도구와 장비
+
+Keeper
+= 묘지기
+This save ({0} MB) is too big to open as a tree in the browser version, so it is shown as hex. Use the desktop app for this one, or use Value search.
+= 이 세이브({0} MB)는 너무 커서 브라우저 버전에서 트리로 열 수 없어 16진수로 표시합니다. 데스크톱 앱에서 열거나 값 검색을 사용하세요.
+
+it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
+= 브라우저 버전에서 열기에는 너무 큽니다({0} MB, 최대 {1} MB). 데스크톱 앱에서 여세요.

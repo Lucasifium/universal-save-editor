@@ -8248,9 +8248,6 @@ Money earned in total
 Money invested with the banker
 = 投资给银行家的金钱
 
-Money is counted in silver (100 = 1 gold, with copper as the decimals); technology points (red, green and blue) are in the Tree under _res_v
-= 金钱以银币计数(100 = 1 金币，铜币为小数部分);科技点数(红、绿、蓝)位于树中的 _res_v 下
-
 Money shown on screen
 = 屏幕显示的金钱
 
@@ -40799,3 +40796,26 @@ Phone numbers
 
 Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
 = 游戏界面：第1至5章的队伍属性、装备和法术，暗世界道具、关键道具、武器、防具和仓库均按名称显示，另有暗元与光世界。文件的每一行都可以编辑。
+
+Money is counted in silver (100 = 1 gold, with copper as the decimals). Items are listed by the game's own ids.
+= 金钱以银币计算（100 = 1 金币，小数部分为铜币）。物品按游戏内部 ID 列出。
+
+Red points
+= 红色点数
+
+Green points
+= 绿色点数
+
+Blue points
+= 蓝色点数
+
+Tools and gear
+= 工具和装备
+
+Keeper
+= 守墓人
+This save ({0} MB) is too big to open as a tree in the browser version, so it is shown as hex. Use the desktop app for this one, or use Value search.
+= 此存档（{0} MB）太大，无法在浏览器版本中以树形打开，因此以十六进制显示。请使用桌面版应用打开它，或使用数值搜索。
+
+it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
+= 文件对浏览器版本来说太大（{0} MB，上限为 {1} MB）。请使用桌面版应用打开它。
