@@ -15,10 +15,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 |---|---|
 | 7 Days to Die | *Player*: level, unspent skill points and the five attributes, from a player `.ttp` file. |
 | 9 Kings | *Kings*: every king's experience and whether it is unlocked, which challenges are open, and the quest and multiplayer modes, from `9KingsSettings.json`. |
-| King's Bounty II | *Hero*: gold, mana and unspent talent points, with level and experience shown. *Reserve*: how many of each unit wait outside the army. *Scrolls* and *Gear*: the count of each. The *Army* in the field is shown only. From `SaveSlot_N.sav`, `AutosaveSlot_N.sav` and `QuicksaveSlot.sav`. |
-| MechWarrior 5: Mercenaries | *Company*: C-Bills, with reputation and missions shown. *Pilot experience*: up to 20,000 in Ballistics, Energy, Missiles, Evasion, Shielding and Heat management. *Pilot skill limits*: from 1 to 10. *Weapons* and *Equipment*: the count of each in cold storage. *Faction standing*: from -200 to 300. From `<long code>.sav`. |
-| Psychonauts 2 | *Raz*: Psitanium up to 5,000, upgrade points, PSI Cards and Challenge Cores, Supply Chest Keys and Dream Fluffs, with Nuggets of Wisdom and Half-A-Minds shown. *Pins*: which ones you own. From `Psychonauts2Save_N.sav`. |
-| Solasta: Crown of the Magister | *Money*: platinum, gold, electrum, silver and copper. *Heroes*: experience, hit points and the six ability scores, up to 20. *Ingredients* and *Other stacks*: the count of each, up to a full slot, with a Max crafting materials button. From `<number>.sav`, `QuickSave.sav` and `AutoSave.sav`. |
 
 </details>
 
@@ -64,13 +60,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Attack on Titan 2 | *Resources*: regiment funds, base supplies (up to 999,999), Wings of Freedom (up to 999), player level (up to 120) and experience, training points for each Training Field course, and the Titan Research Room's level and EXP. Also the friendship points of every character you've met, the camaraderie XP of every pair of soldiers, and which soldiers have camaraderie unlocked (with an Unlock all soldiers button). Crafting materials and gifts are listed by name, including ones you don't own yet, with a *Max crafting materials* button (999 each). Blades, Scabbards and ODM gear can be upgraded up to +99, added into free slots or raised together with Max gear upgrades, and you can pick which skills are equipped (Equip all skills) in the Final Battle save. |
 | Attack on Titan 3 (A.O.T. 3) | *Regiment*: money and renown (renown moves only the rank and skill capacity, not the rewards of a real rank-up), and the count of every named item in the inventory tabs (materials, ingredients, Recon Squad supplies, training manuals, gifts and key items). Each tab has a *Max all* button that leaves key items and unnamed items alone. *Motivation*: the Bravery, Knowledge and Leadership points. |
 | Axiom Verge | *Trace*: deaths, screens explored, red goo and bricks destroyed, from `Save<n>.sav`. |
-| Dead Space (2008) | *Isaac*: credits, power nodes, health, air and stasis. *Inventory* and *Safe*: the count of each kind of ammunition, with everything else shown. From `ds_slot_NN.deadspacesaved`. |
-| Fable Anniversary | *Hero*: gold, morality from -2,000 to 2,000, renown level and age. *Experience*: the general, strength, skill and will experience left to spend. From `AutoSave` and the `Manual - Save` files (PC). |
-| Freelancer | *Pilot*: credits, level, ships destroyed and missions. *Standing*: how each of 47 factions sees you, from -0.91 to 0.91, grouped into navies and police, companies, guilds and outlaws. From `<save name>.fl`, encoded or plain text. |
-| Shadowrun Returns | *Latest point*: the scene, your runner and their nuyen. *Attribute points*: the points put into Body, Quickness, Strength, Charisma, Intelligence and Willpower, from 0 to 8. *Earlier points*: the same for every point the game can go back to. From `<save id>.sav`. |
-| Shadowrun: Dragonfall - Director's Cut | *Latest point*: the scene, your runner and their nuyen. *Attribute points*: the points put into Body, Quickness, Strength, Charisma, Intelligence and Willpower, from 0 to 8. *Earlier points*: the same for every point the game can go back to. From `<save id>.sav`. |
-| Shadowrun: Hong Kong | *Latest point*: the scene, your runner and their nuyen. *Attribute points*: the points put into Body, Quickness, Strength, Charisma, Intelligence and Willpower, from 0 to 8. *Earlier points*: the same for every point the game can go back to. From `<save id>.sav`. |
-| The Witcher: Enhanced Edition | *Geralt*: orens, experience, the bronze, silver and gold talents left to spend, and toxicity. *Ingredients*: how many of each you carry, up to a stack of 50, with a Max crafting materials button. *Food*: up to 10. *Potions* and *Other items* are shown only. From `<save name>.TheWitcherSave`. |
 
 </details>
 
@@ -135,7 +124,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>D</strong> (55)</summary>
+<summary><strong>D</strong> (56)</summary>
 
 | Game | Screen |
 |---|---|
@@ -154,6 +143,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Dead Rising | *Survivor*: Frank's level, PP, maximum health and skills, with buttons to learn every skill or reach level 50. |
 | Dead Rising 2 | *Survivor*: Chuck's level, PP and money, plus attack, speed, health, item slots and throwing as bars up to the game's maximum, with a button to max them. |
 | Dead Rising 2: Off the Record | *Survivor*: Frank's level, PP and money (the load screen's copy follows), plus attack, speed, health, item slots and throwing as bars up to the game's maximum, with a button to max them. |
+| Dead Space (2008) | *Isaac*: credits, power nodes, health, air and stasis. *Inventory* and *Safe*: the count of each kind of ammunition, with everything else shown. From `ds_slot_NN.deadspacesaved`. |
 | Dead Space 2 | *Isaac*: credits, power nodes, health, stasis and air, and the quantity of every item in the inventory by slot (ammo, med packs, stasis packs, power nodes, schematics), from `ds_slot_NN.deadspace2saved`. |
 | Death Must Die | *Profile*: gold, runs, wins, current and best streak, time in runs and in the game, and the selected character. |
 | Death Stranding (Director's Cut) | *Facilities*: the material stocks (chiral crystals, resins, metals, ceramics, chemicals, special alloys) at every facility you've found, with its connection level, and likes received. Needs a compression library from any game already on your computer. |
@@ -220,11 +210,12 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>F</strong> (25)</summary>
+<summary><strong>F</strong> (27)</summary>
 
 | Game | Screen |
 |---|---|
 | F1 Manager 2022 | *Team*: your team's money, with the manager, team and season shown. The 2023 and 2024 games use the same container. |
+| Fable Anniversary | *Hero*: gold, morality from -2,000 to 2,000, renown level and age. *Experience*: the general, strength, skill and will experience left to spend. From `AutoSave` and the `Manual - Save` files (PC). |
 | Fable: The Lost Chapters | *Albion*: the hero's gold, morality, renown level and age, and the experience left to spend. |
 | Factorio | *Save* (read only): the game version, scenario and mods from a Factorio 2.x save's `level-init.dat`. Nothing is edited. |
 | Fallout 3 | Bottle caps, experience, karma, S.P.E.C.I.A.L. and the points added to each skill. Every carried item by name in tabs (weapons, apparel, aid, ammo, misc), where plain stacks such as ammo, Stimpaks and food can be edited. Stacks with a condition, like most weapons and armour, are shown only. Ammo, food, chems and crafting parts the character lacks can be added. Perks with their ranks, and regular perks the character lacks can be added. |
@@ -248,6 +239,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Final Fantasy XVI (PC) | *Clive*: gil and Ability Points, with level and max HP shown. Every consumable and material you have picked up, with a **Max crafting materials** button (99, 999 or 9999 per material, as the game's Items menu shows them). Needs your own installed copy of the game. |
 | Food Truck Simulator | *Truck*: money, prestige and the truck's fuel. |
 | For The King | *Party*: each hero's gold, level, XP, health and focus, and the party's life pool. |
+| Freelancer | *Pilot*: credits, level, ships destroyed and missions. *Standing*: how each of 47 factions sees you, from -0.91 to 0.91, grouped into navies and police, companies, guilds and outlaws. From `<save name>.fl`, encoded or plain text. |
 | FTL: Faster Than Light | *Run*: scrap, fuel, missiles, drone parts and hull, the run's difficulty, sector and counters, and each crew member's health and records, from `continue.sav` (file format 11, the current version). |
 
 </details>
@@ -344,7 +336,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>K</strong> (14)</summary>
+<summary><strong>K</strong> (15)</summary>
 
 | Game | Screen |
 |---|---|
@@ -352,6 +344,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Kerbal Space Program | *Space Center*: funds, science, reputation, the level of each Space Center facility, and a table of every Kerbal (courage, stupidity, veteran, extra XP, trait, state). |
 | Kerbal Space Program | *Space program*: career funds, science and reputation. Every other value, vessel and Kerbal is in the Tree. |
 | King Arthur: Knight's Tale | *Camelot*: gold, relic dust, soul, spire shards and every hero's level, experience and skill points. |
+| King's Bounty II | *Hero*: gold, mana and unspent talent points, with level and experience shown. *Reserve*: how many of each unit wait outside the army. *Scrolls* and *Gear*: the count of each. The *Army* in the field is shown only. From `SaveSlot_N.sav`, `AutosaveSlot_N.sav` and `QuicksaveSlot.sav`. |
 | Kingdom Come: Deliverance | *Henry*: the skills as experience, with the level each gives, editable up to the top (level 20 is 6,700 experience). The stats are shown as experience only. From the `.whs` save. |
 | Kingdom Come: Deliverance II | *Henry*: groschen and everything he carries, by name in groups (weapons, clothing and armour, herbs, food and potions, documents and more). Counts of ammunition, herbs, food, potions and crafting materials can be changed. The place and the number of items carried are shown too. From a `.whs` save. |
 | Kingdom Hearts Final Mix (1.5+2.5 ReMIX, PC) | *Sora*: munny, difficulty, magic levels, the ten party members' level, experience, HP, MP, AP, strength, defense and weapon, and the stock of every item, for each save slot in `KHFM_WW.png`. |
@@ -407,7 +400,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>M</strong> (33)</summary>
+<summary><strong>M</strong> (34)</summary>
 
 | Game | Screen |
 |---|---|
@@ -421,6 +414,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Mass Effect 2, Mass Effect 3 (original and Legendary Edition) | *Shepard*: level, experience, talent points, difficulty, credits, medi-gel, element zero, iridium, palladium, platinum, probes, fuel, grenades, power ranks, spare ammo, and each squad member's level, talent points and powers. Paragon and Renegade points (reputation too in Mass Effect 3). A *Story* panel of named story flags to switch on or off: who is loyal, alive or romanced, choices imported from the earlier games, and research upgrades. There are over 500 in Mass Effect 2 and about 400 in Mass Effect 3. |
 | Mass Effect: Andromeda | Credits, Ryder's level and skill points, and each squad member's level and skill points. Research data (Milky Way, Heleus, Remnant), minerals, salvage, biological and faction materials, augmentations and consumables in the inventory, with a **Max crafting materials** button that fills the minerals, biological and faction materials to 999, the game's resource limit. Location, completion and play time. |
 | Master of Orion II | *Empires*: each empire's treasury (BC), research points and ship range, and each colony's stored production, marines and tanks, from `SAVEn.GAM`. |
+| MechWarrior 5: Mercenaries | *Company*: C-Bills, with reputation and missions shown. *Pilot experience*: up to 20,000 in Ballistics, Energy, Missiles, Evasion, Shielding and Heat management. *Pilot skill limits*: from 1 to 10. *Weapons* and *Equipment*: the count of each in cold storage. *Faction standing*: from -200 to 300. From `<long code>.sav`. |
 | Medieval Dynasty | *Settler*: health, stamina, food and water, reputation, tax, the four technology point pools, the six skill levels and every stack in the bag. Money is the Coin item. |
 | Metal Gear Solid V: The Phantom Pain | GMP (and the FOB wallet), heroism and demon points. Every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus), with buttons to promote everyone to S++ and max morale. Resource stockpiles with a Max crafting materials button (materials to 1,000,000 and plants to 30,000 online, the game's caps). A research and development list covering every weapon, suit, item and support gear entry, with developed and available switches and a Develop everything available button that leaves out DLC, enemy and unused entries, blueprint-gated items and story-locked lines. A button to open every Mother Base section, the Mother Base and lifetime-statistics counters, and the Mother Base and FOB platform grades with a finish-everything button. Every other variable is in the Tree under the game's own names. Ground Zeroes saves (`MGSV_GZ_Save_Data_GL_EN`) open in the hex view. |
 | Metro 2033 / Last Light Redux, Exodus | *Artyom*: military-grade rounds, every ammo type and (Exodus) crafting metal and chemicals in the level saves (`.player`), with a **Max crafting materials** button that fills metal and chemicals to 300, the Reader and Ranger Hardcore limit (Normal allows more). Auto and quick saves open for Value search. |
@@ -493,7 +487,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>P</strong> (28)</summary>
+<summary><strong>P</strong> (29)</summary>
 
 | Game | Screen |
 |---|---|
@@ -525,6 +519,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Prison Architect | *Prison*: the bank balance, play time, the main prison settings and the progress of every bureaucracy research item, with a **Finish all research** button. |
 | Project Warlock | *Warlock*: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition. |
 | Project Zomboid | *Survivors*: every character's hours survived, kills, weight and death flag, hunger, thirst, tiredness and the other needs, pain, sickness and infection, the health of each body part, and every skill's level and experience, from `players.db` (Build 42). |
+| Psychonauts 2 | *Raz*: Psitanium up to 5,000, upgrade points, PSI Cards and Challenge Cores, Supply Chest Keys and Dream Fluffs, with Nuggets of Wisdom and Half-A-Minds shown. *Pins*: which ones you own. From `Psychonauts2Save_N.sav`. |
 
 </details>
 
@@ -564,7 +559,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (51)</summary>
+<summary><strong>S</strong> (55)</summary>
 
 | Game | Screen |
 |---|---|
@@ -582,6 +577,9 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Sea of Stars | *Party*: the party's level, total experience, gold and deaths, from `SOS_SaveSlotN.sos`. |
 | Sekiro | Sen, Attack Power, carried Spirit Emblems, skill points to spend, skill experience (points earned and total experience shown), Vitality and Posture. Items, key items and storage as grids with an item picker and quantity. A *Max upgrade materials* button sets the nine prosthetic materials to the 99 you can hold. Skills, prosthetic tools and the New Game+ cycle. |
 | Shadow Warrior 2 | *Lo Wang*: level, experience, money, crystal points, perk points, health, mana, rage and every kind of ammunition. Weapons and upgrades are in the Tree. |
+| Shadowrun Returns | *Latest point*: the scene, your runner and their nuyen. *Attribute points*: the points put into Body, Quickness, Strength, Charisma, Intelligence and Willpower, from 0 to 8. *Earlier points*: the same for every point the game can go back to. From `<save id>.sav`. |
+| Shadowrun: Dragonfall - Director's Cut | *Latest point*: the scene, your runner and their nuyen. *Attribute points*: the points put into Body, Quickness, Strength, Charisma, Intelligence and Willpower, from 0 to 8. *Earlier points*: the same for every point the game can go back to. From `<save id>.sav`. |
+| Shadowrun: Hong Kong | *Latest point*: the scene, your runner and their nuyen. *Attribute points*: the points put into Body, Quickness, Strength, Charisma, Intelligence and Willpower, from 0 to 8. *Earlier points*: the same for every point the game can go back to. From `<save id>.sav`. |
 | Shape of Dreams | *Traveler*: stardust, spent stardust, completed reveries, preferred traveler and difficulty, from `r_profile<id>.json`. Mastery level, mastery points and the record of every traveler, from `r_stats<id>.json`. The unlocked items are in an encrypted file that isn't opened. |
 | Sid Meier's Civilization VII | *Civilizations*: every civilization's gold and influence, with its leader and who plays it. The turn, age, speed, map size and difficulty are shown. |
 | Single Player Tarkov (SPT) | *Character*: level, experience, skills, trader standing and loyalty, health, and the roubles, dollars and euros stacks in the stash. |
@@ -592,6 +590,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Slime Rancher | *Ranch*: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, how much of each plort and resource the refinery holds, how flooded the plort market is, and the items in the vacpack slots and ranch storage slots by name. |
 | Slime Rancher 2 | *Ranch*: newbucks, Rainbow Coins and Sprinkles, health and energy, the level of each vacpack upgrade, upgrade parts, the refinery, the items in the vacpack and silos by name, and the upgrades of each corral, coop, garden and silo. |
 | SnowRunner | *Garage*: money, rank, experience, the statistics (money earned and spent, trucks and add-ons bought and sold, sessions), the difficulty factors and the trucks in the warehouse. |
+| Solasta: Crown of the Magister | *Money*: platinum, gold, electrum, silver and copper. *Heroes*: experience, hit points and the six ability scores, up to 20. *Ingredients* and *Other stacks*: the count of each, up to a full slot, with a Max crafting materials button. From `<number>.sav`, `QuickSave.sav` and `AutoSave.sav`. |
 | Sonic Adventure 2 | *Chao* (the garden file `SONIC2B__ALF`): the level and the points of the seven stats of every Chao. The main save with rings and emblems isn't editable yet. |
 | Sonic Mania | *Slots*: all eight Mania Mode and three Encore Mode slots (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage). |
 | Sons of the Forest | *Game* (`GameStateSaveData.json`): the day and time. *Weather* (`WeatherSystemSaveData.json`): the season. *Player* (`PlayerStateSaveData.json`): health, stamina, hydration, rest, strength and its level. *Inventory* (`PlayerInventorySaveData.json`): the items carried, by name. Its **Max crafting materials** button fills logs, sticks, rocks, bones, cloth, circuit boards, wire, duct tape, rope, feathers, leaves, small rocks, tech mesh, Solafite ore and printer resin to the game's own carrying limit for each, and leaves weapons, ammo, food, blueprints and story items alone. |
@@ -623,7 +622,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (58)</summary>
+<summary><strong>T</strong> (59)</summary>
 
 | Game | Screen |
 |---|---|
@@ -659,6 +658,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Sims 4 | One tab per household: funds (up to 99,999,999) and every Sim's needs and skill levels, with Max every skill and Fill every need. Every Sim's satisfaction points and their friendship and romance (-100 to 100) with each Sim they know. Each teen's or grown-up's personality traits can be swapped one for one from about 60 named traits, and a pair the game rules out, such as Good and Evil, is refused. A Sim's job level can be set within their current career track or branch. Open `Slot_0000000N.save`. The file grows when saved. For game versions 1.112 to 1.124. Skills and jobs from packs whose highest level isn't known are shown, not changed. |
 | The Witcher 2: Assassins of Kings | *Geralt*: experience, unspent talent points and Orens, plus an *Inventory* list of every stackable item by name with its count. Other items are listed, not editable. From `ManualSave_N.sav`, `AutoSave_N.sav` or `QuickSave.sav`. |
 | The Witcher 3 | *Geralt*: crowns, level, unspent skill points and experience, and a *Story* panel of about 3,000 quest facts by quest type and area (choices made, who lived, who ruled, romances). |
+| The Witcher: Enhanced Edition | *Geralt*: orens, experience, the bronze, silver and gold talents left to spend, and toxicity. *Ingredients*: how many of each you carry, up to a stack of 50, with a Max crafting materials button. *Food*: up to 10. *Potions* and *Other items* are shown only. From `<save name>.TheWitcherSave`. |
 | theHunter: Call of the Wild | *Hunter*: cash, level, XP and the skill and perk points of the profile (`thp_player_profile_adf`). The game has no crafting materials. |
 | Thief Simulator | *Thief*: cash, level, experience, skill points, hard mode and New Game Plus, from the `playerdata_…` file. |
 | Thymesia | *Corvus*: experience, healing potions, play time and a table of the carried items with their quantities. |

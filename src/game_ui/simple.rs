@@ -1117,7 +1117,7 @@ pub(crate) mod tests {
                 Shape::Records { qty_key } => {
                     let o: serde_json::Map<String, Value> = ids
                         .iter()
-                        .map(|id| (id.to_string(), json!({ *qty_key: if l.max.as_ref().is_some_and(|m| m.takes(id)) { 0 } else { 3 } })))
+                        .map(|id| (id.to_string(), json!({ *qty_key: if l.max.as_ref().is_some_and(|m| m.takes(id)) { 0 } else { 3 }, "MaxAmount": 9999 })))
                         .collect();
                     set_path(&mut root, l.path, Value::Object(o));
                 }
@@ -1457,6 +1457,7 @@ pub(crate) mod tests {
                     Shape::Records { qty_key } => {
                         for (id, v) in arr.as_object().unwrap() {
                             let cap = m.caps.iter().find(|(c, _)| *c == id.as_str()).map_or(m.cap, |(_, c)| *c);
+                            let cap = if cap == 0 { 9999 } else { cap };
                             let want = if m.takes(id) { cap } else { 3 };
                             assert_eq!(v[*qty_key].as_i64(), Some(want), "{} {id}", s.name);
                         }
