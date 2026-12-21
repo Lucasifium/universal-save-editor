@@ -328,16 +328,18 @@ struct Goal {
 }
 
 fn checklist(s: &Save) -> Option<Vec<Goal>> {
-    fn table(s: &Save, n: Node, depth: usize) -> Option<Node> {
+    /// `left` keeps a damaged schema that refers to itself from being searched without end.
+    fn table(s: &Save, n: Node, depth: usize, left: &mut usize) -> Option<Node> {
+        *left = left.checked_sub(1)?;
         if let Some(t) = s.sub(n, 0x1A34_1F71) {
             return Some(t);
         }
         if depth == 0 {
             return None;
         }
-        s.subs(n).into_iter().find_map(|c| table(s, c, depth - 1))
+        s.subs(n).into_iter().find_map(|c| table(s, c, depth - 1, left))
     }
-    let t = table(s, s.script, 3)?;
+    let t = table(s, s.script, 3, &mut 5000)?;
     let mut out = vec![];
     for e in s.subs(t) {
         let at = |name, kind| s.value(e, name, kind);

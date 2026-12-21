@@ -6,6 +6,11 @@
 - Grand Theft Auto III, Vice City and San Andreas - The Definitive Edition: new screens for money, statistics and collectibles, plus weapons, side jobs, skills and story progress where the game saves them.
 - Ni no Kuni II: new screen for money, the party and every item by name, with a Max crafting materials button.
 - Jade Empire: new screen for silver, attributes, alignment, health, chi, focus and follower levels.
+- Mount & Blade: With Fire & Sword: new screen for gold, attributes, skills, companions, troops, prisoners and inventory.
+- Nioh 2: change the level, familiarity and effect values of weapons, armour, soul cores and accessories.
+- S.T.A.L.K.E.R.: set how many medkits, food, grenades and ammo boxes you carry, and repair weapons and suits.
+- Salt and Sanctuary: change your creed, and your standing and devotion with each one.
+- Deltarune: items, gear, storage and spells are listed by name, including in Chapter 2 and later.
 
 ## 0.9.15
 

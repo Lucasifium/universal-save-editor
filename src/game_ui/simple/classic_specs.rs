@@ -261,7 +261,7 @@ const GTASA_DE: Spec = Spec {
             ],
         },
         Section {
-            title: tx("Body"),
+            title: tx("Physique"),
             rows: &[
                 (tx("Maximum health"), "/Body/Maximum health"),
                 (tx("Respect"), "/Body/Respect"),
@@ -369,7 +369,7 @@ const NINOKUNI2: Spec = Spec {
     accent: (60, 130, 170),
     kind: Some(crate::fmt::ninokuni2::KIND),
     markers: &["/Save/Guilders"],
-    subtitle: tx("data.bin in the USERDATA00 … USERDATA31 and AUTOSAVE folders of Steam\\userdata\\<account>\\589360\\remote. Every item is listed, held or not: give one you don't have a count to add it, or set a count to 0 to take the item out. Close the game and turn Steam Cloud off for it first, or the old save may come back."),
+    subtitle: tx("data.bin in the USERDATA00 … USERDATA31 and AUTOSAVE folders of Steam\\userdata\\<account>\\589360\\remote. Every item is listed, held or not: give one you don't have a count to add it, or set a count to 0 to take the item out. Close the game and turn Steam Cloud off for it first, or the old save may come back. Saves from before the expansions have room for fewer items, so some you don't have are missing from their lists."),
     tiles: &[
         (tx("Guilders"), "/Save/Guilders"),
         (tx("Kingsguilders"), "/Save/Kingsguilders"),
@@ -377,7 +377,7 @@ const NINOKUNI2: Spec = Spec {
     ],
     sections: &[
         Section {
-            title: tx("Save"),
+            title: tx("Saved game"),
             rows: &[
                 (tx("Difficulty"), "/Save/Difficulty"),
                 (tx("Play time (seconds)"), "/Save/Play time (seconds)"),
@@ -440,13 +440,13 @@ const JADE: Spec = Spec {
         Section {
             title: tx("Attributes"),
             rows: &[
-                (tx("Body"), "/Character/Body"),
-                (tx("Mind"), "/Character/Mind"),
-                (tx("Spirit"), "/Character/Spirit"),
-                (tx("Charm"), "/Character/Charm"),
+                (tx("Body (health)"), "/Character/Body"),
+                (tx("Mind (focus)"), "/Character/Mind"),
+                (tx("Spirit (chi)"), "/Character/Spirit"),
+                (tx("Charm (persuasion)"), "/Character/Charm"),
                 (tx("Intuition"), "/Character/Intuition"),
                 (tx("Intimidation"), "/Character/Intimidation"),
-                (tx("Alignment"), "/Character/Alignment (0 Closed Fist, 255 Open Palm)"),
+                (tx("Closed Fist to Open Palm"), "/Character/Alignment (0 Closed Fist, 255 Open Palm)"),
             ],
         },
         Section {
@@ -482,7 +482,7 @@ const JADE: Spec = Spec {
             names: &[],
         },
         Table {
-            title: tx("Followers"),
+            title: tx("Companions"),
             path: "/Followers",
             name: &[],
             cols: &[(tx("Level"), "/Level"), (tx("Time fought (seconds)"), "/Time fought (seconds)")],

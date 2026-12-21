@@ -747,6 +747,71 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Laufwerke erneut durchsuchen
 
+# src/game_ui: Nioh 2, S.T.A.L.K.E.R., Salt and Sanctuary
+
+Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Items are listed by name. You can change how many consumables, smithing materials and ammunition you have, and the level, familiarity and effects of your gear. Edit offline only
+= Spielansicht: Amrita, Gold, Level, die acht Attribute und die Erfahrung jeder Waffen-, Ninjutsu- und Onmyo-Fertigkeit. Gegenstände werden mit Namen aufgeführt. Ändern lassen sich die Anzahl von Verbrauchsgegenständen, Schmiedematerialien und Munition sowie Level, Vertrautheit und Effekte deiner Ausrüstung. Nur offline bearbeiten
+
+Game screen: level, salt, gold, kills, deaths, sanctuary rests, corruption, the playthrough number, your creed, and your standing and devotion with each creed
+= Spielansicht: Level, Salz, Gold, Kills, Tode, Zufluchtsrasten, Verderbnis, die Durchgangsnummer, dein Glaube sowie Ansehen und Hingabe bei jedem Glauben
+
+Game screen: money, rank and reputation, how many supplies and ammo boxes you carry, the rounds in each box, and the condition of weapons and suits. The save may change size
+= Spielansicht: Geld, Rang und Ruf, wie viele Vorräte und Munitionspackungen du trägst, die Schüsse in jeder Packung und der Zustand von Waffen und Anzügen. Der Spielstand kann seine Größe ändern
+
+Close the game first. Salt and gold are what you carry.
+= Zuerst das Spiel schließen. Salz und Gold sind, was du bei dir trägst.
+
+datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Devotion runs from 0 to 7, and -1 means you left that creed.
+= datN.slv im Savedata-Ordner des Spiels (eine Datei pro Charakter). Salz und Gold trägt der Charakter bei sich. Hingabe geht von 0 bis 7, und -1 heißt, dass du den Glauben verlassen hast.
+
+<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
+= <name>.sav (Shadow of Chernobyl, Clear Sky) oder <name>.scop (Call of Pripyat) aus dem Ordner savedgames des Spiels. Geld, Rang und Ruf, wie viele Vorräte und Munitionspackungen du trägst und wie abgenutzt Waffen und Anzüge sind. Schließe zuerst das Spiel.
+
+Close the game first. New supplies and ammo boxes go into the backpack, and what you wear or have in a slot stays.
+= Schließe zuerst das Spiel. Neue Vorräte und Munitionspackungen kommen in den Rucksack. Was du trägst oder in einem Slot hast, bleibt dort.
+
+How much familiarity a piece can reach depends on its rarity. An effect's number is the value the save keeps, which isn't always the number the game shows. Effects without a number box can't be changed.
+= Wie viel Vertrautheit ein Teil erreichen kann, hängt von seiner Seltenheit ab. Die Zahl eines Effekts ist der Wert im Spielstand, nicht immer die Zahl, die das Spiel anzeigt. Effekte ohne Zahlenfeld lassen sich nicht ändern.
+
+Ammo boxes
+= Munitionspackungen
+
+Condition (%)
+= Zustand (%)
+
+Rounds
+= Schuss
+
+Creed
+= Glaube
+
+Creed standing
+= Ansehen beim Glauben
+
+Creed devotion
+= Hingabe zum Glauben
+
+The Iron Ones
+= The Iron Ones
+
+Devara's Light
+= Devara's Light
+
+The Three
+= The Three
+
+The Stone Roots
+= The Stone Roots
+
+Order of the Betrayer
+= Order of the Betrayer
+
+The House of Splendor
+= The House of Splendor
+
+Keepers of Fire and Sky
+= Keepers of Fire and Sky
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
@@ -4629,9 +4694,6 @@ Chapter
 Chapters
 = Kapitel
 
-Chapters 2–4: the inventory's place in the file isn't mapped yet; every line is under Other lines (Advanced).
-= Kapitel 2–4: Die Position des Inventars in der Datei ist noch nicht erfasst; alle Zeilen stehen unter Sonstige Zeilen (Erweitert).
-
 Chapters unlocked
 = Freigeschaltete Kapitel
 
@@ -6361,9 +6423,6 @@ Gambling
 
 Game clock
 = Spieluhr
-
-Game item numbers; 0 is an empty slot.
-= Spiel-Itemnummern; 0 ist ein leerer Slot.
 
 Game mode
 = Spielmodus
@@ -12042,9 +12101,6 @@ chest name or item
 count
 = Anzahl
 
-datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Items and the skill tree are not edited yet.
-= datN.slv im Savedata-Ordner des Spiels (eine Datei pro Charakter). Salz und Gold trägt der Charakter bei sich. Gegenstände und Fertigkeitsbaum werden noch nicht bearbeitet.
-
 defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
 = defaultES2File.txt (items.txt enthält die Shop-Gegenstände). Geld wird in Mark gezählt. Die Bedürfnisse reichen von 0 (gut) bis 100 (Ohnmacht); Hunger, Durst und die übrigen setzt man am besten niedrig.
 
@@ -13037,9 +13093,6 @@ Chain
 
 Chapter 1
 = Kapitel 1
-
-Chapter 2, 3 or 4
-= Kapitel 2, 3 oder 4
 
 Character & ship
 = Charakter & Schiff
@@ -27294,9 +27347,6 @@ Game screen: CP (money) and its limit, PP, garage size and the race records. Che
 Game screen: Candles of Hope (profile), Relics, torch and inventory (run.json), heroes' HP and stress (actors.json). Checked on saves made before the Kingdoms update; Kingdoms' own files aren't covered
 = Spielansicht: Candles of Hope (Profil), Relikte, Fackel und Inventar (run.json), HP und Stress der Helden (actors.json). An Spielständen geprüft, die vor dem Kingdoms-Update erstellt wurden; die eigenen Dateien von Kingdoms werden nicht abgedeckt
 
-Game screen: Chapter 1 fully (party, inventory as item numbers, Light World); Chapters 2–4: dark dollars and the party's stats and equipment. Every line of the file can be edited.
-= Spielansicht: Kapitel 1 vollständig (Gruppe, Inventar als Gegenstandsnummern, Licht-Welt); Kapitel 2–4: Dark Dollars sowie Werte und Ausrüstung der Gruppe. Jede Zeile der Datei kann bearbeitet werden.
-
 Game screen: Chris or Jill, health, poison, ink ribbons used, the eight inventory slots and all 48 item box slots with item and quantity (Director's Cut saves too). Checked on public saves
 = Spielansicht: Chris oder Jill, Gesundheit, Gift, benutzte Farbbänder, die acht Inventarplätze und alle 48 Plätze der Gegenstandskiste mit Gegenstand und Menge (auch Director's-Cut-Spielstände). An öffentlichen Spielständen geprüft
 
@@ -27878,9 +27928,6 @@ Game screen: level, hit points, skill points and difficulty, and the level and q
 
 Game screen: level, money, lives, the charging station and total haul; each player's health and upgrades; the items in the truck and bought in total. Decrypted and encrypted again on save. Checked on a public save
 = Spielansicht: Level, Geld, Leben, die Ladestation und die Gesamtausbeute; Gesundheit und Upgrades jedes Spielers; die Gegenstände im Truck und insgesamt gekaufte. Beim Speichern entschlüsselt und wieder verschlüsselt. An einem öffentlichen Spielstand geprüft
-
-Game screen: level, salt, gold, kills, deaths, sanctuary rests, corruption and the playthrough number. Items and the skill tree are not edited yet. Checked on public saves
-= Spielansicht: Level, Salz, Gold, Kills, Tode, Zufluchtsrasten, Verderbnis und die Durchgangsnummer. Gegenstände und der Fertigkeitenbaum werden noch nicht bearbeitet. An öffentlichen Spielständen geprüft
 
 Game screen: life and mana, permanent upgrades, inventory, equipment and storage as item grids, with a Max crafting materials button (characters from 1.4.4 on) that fills the ores, bars, gems, woods, monster drops and other materials you already have to 9999, leaving critters, fish and boss summons alone.
 = Spielansicht: Leben und Mana, permanente Upgrades, Inventar, Ausrüstung und Lager als Gegenstandsraster, mit einer Schaltfläche Max. Herstellungsmaterialien (Charaktere ab 1.4.4), die die Erze, Barren, Edelsteine, Hölzer, Monsterbeute und anderen Materialien, die Sie bereits haben, auf 9999 füllt und Kleintiere, Fische und Boss-Beschwörungen unberührt lässt.
@@ -28584,8 +28631,8 @@ data000.sav (and the other slots)
 file0 (file9 is a copy; undertale.ini is the load menu)
 = file0 (file9 ist eine Kopie; undertale.ini ist das Lade-Menü)
 
-filech1_0 … filech4_2 (chapter and slot; dr.ini is the load menu)
-= filech1_0 … filech4_2 (Kapitel und Slot; dr.ini ist das Lade-Menü)
+filech1_0 … filech5_2 (chapter and slot; dr.ini is the load menu)
+= filech1_0 … filech5_2 (Kapitel und Slot; dr.ini ist das Lade-Menü)
 
 game (no extension)
 = game (ohne Dateiendung)
@@ -29484,9 +29531,6 @@ Close the game first. Life counts quarters: 4 is one cell (the game's most is 15
 
 Close the game first. Money is stored divided by 10; the game's cap is 99,990. Achievements aren't shown.
 = Zuerst das Spiel schließen. Geld wird durch 10 geteilt gespeichert; die Obergrenze des Spiels ist 99.990. Erfolge werden nicht angezeigt.
-
-Close the game first. Salt and gold are what you carry; items and the skill tree are not edited yet.
-= Zuerst das Spiel schließen. Salz und Gold sind, was man bei sich trägt; Gegenstände und der Fertigkeitenbaum werden noch nicht bearbeitet.
 
 Close the game first. Skill points are what the skill tree spends. Unlocked abilities are kept as text that changes length, so they are left alone.
 = Zuerst das Spiel schließen. Fertigkeitspunkte sind das, was der Fertigkeitenbaum ausgibt. Freigeschaltete Fähigkeiten werden als Text mit wechselnder Länge gespeichert und daher unverändert gelassen.
@@ -36467,9 +36511,6 @@ Vows
 Close the game first. Edit offline only: Nioh 2 has online play, and edited values may be flagged. The save is decrypted and encrypted again for you.
 = Spiel zuerst schließen. Nur offline bearbeiten: Nioh 2 hat Online-Spiel, und bearbeitete Werte können markiert werden. Der Spielstand wird für dich entschlüsselt und wieder verschlüsselt.
 
-Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Every item is listed by name, and the counts of consumables, smithing materials and ammunition can be changed; gear is shown with its level, familiarity and effects. The save is decrypted and encrypted again. Edit offline only. Checked on a public save
-= Spielansicht: Amrita, Gold, Level, die acht Attribute und die Erfahrung jeder Waffen-, Ninjutsu- und Onmyo-Fertigkeit. Jeder Gegenstand wird mit Namen aufgeführt, und die Anzahl von Verbrauchsgegenständen, Schmiedematerialien und Munition lässt sich ändern; Ausrüstung wird mit Level, Vertrautheit und Effekten angezeigt. Der Spielstand wird entschlüsselt und wieder verschlüsselt. Nur offline bearbeiten. An einem öffentlichen Spielstand geprüft
-
 SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and accessories are listed with their level, familiarity and effects, other items by name. Edit offline only, and close the game first.
 = SAVEDATA.BIN aus Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00. Amrita, Gold, Level, die acht Attribute und die Erfahrung jeder Waffen-, Ninjutsu- und Onmyo-Fertigkeit. Dazu jeder Gegenstand mit Namen: die Anzahl von Verbrauchsgegenständen, Schmiedematerialien und Munition lässt sich ändern (1 bis 9.999); Waffen, Rüstung, Seelenkerne und Accessoires werden mit Level, Vertrautheit und Effekten aufgeführt, andere Gegenstände mit Namen. Nur offline bearbeiten und das Spiel vorher schließen.
 
@@ -36607,15 +36648,6 @@ Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay'
 = Nummerierte .save-Dateien im Ubisoft-Connect-Speicherordner (420, 856 oder 969). Ajays Geld, direkt geändert; der Spielfortschritt wird so angezeigt wie in der Spielstandliste.
 
 # S.T.A.L.K.E.R.
-
-<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Your money; the carried items are listed by their game names. The save is unpacked and packed again for you. Close the game first.
-= <name>.sav (Shadow of Chernobyl, Clear Sky) oder <name>.scop (Call of Pripyat) aus dem Ordner savedgames des Spiels. Dein Geld; die getragenen Gegenstände werden mit ihren Spielnamen aufgelistet. Der Spielstand wird für dich entpackt und neu gepackt. Schließe zuerst das Spiel.
-
-Close the game first. The save is packed again for you; only the money, rank, reputation and ammo (rounds, boxes added or taken out) are changed.
-= Schließe zuerst das Spiel. Der Spielstand wird für dich neu gepackt; nur Geld, Rang, Ruf und Munition (Schuss, hinzugefügte oder entfernte Packungen) werden geändert.
-
-Game screen: the money, rank and reputation of the player's character, with name, health and the carried items; the rounds in each ammo box can be changed and boxes added or taken out (other items read only). The save is unpacked and packed again (LZO) and may change size. Checked on public saves of all three games
-= Spielansicht: Geld, Rang und Ruf der Spielfigur, mit Name, Gesundheit und den getragenen Gegenständen; die Schüsse in jeder Munitionspackung lassen sich ändern, Packungen hinzufügen oder entfernen (andere Gegenstände nur lesbar). Der Spielstand wird entpackt und neu gepackt (LZO) und kann seine Größe ändern. An öffentlichen Spielständen aller drei Spiele geprüft
 
 Health (%)
 = Gesundheit (%)
@@ -39721,9 +39753,6 @@ Gear ({0})
 a name or an effect
 = ein Name oder Effekt
 
-Gear is shown, not changed: how much familiarity a piece can reach depends on its rarity, and each effect has its own range. An effect's number is the value the save keeps, which isn't always the number the game shows.
-= Ausrüstung wird angezeigt, nicht geändert: Wie viel Vertrautheit ein Teil erreichen kann, hängt von seiner Seltenheit ab, und jeder Effekt hat seinen eigenen Bereich. Die Zahl eines Effekts ist der Wert im Spielstand, nicht immer die Zahl, die das Spiel anzeigt.
-
 # src/fmt/totk.rs
 Shields
 = Schilde
@@ -40466,11 +40495,11 @@ Franklin
 Franklin's weapons
 = Franklins Waffen
 GTA3sfN.sav in Documents\\Rockstar Games\\GTA III Definitive Edition\\Profiles\\<id>. The save has no health, armor or weapons in it: the game hands those out again when it loads. Ticking a stunt jump also adds its point to the progress. Close the game first.
-= GTA3sfN.sav in Documents\\Rockstar Games\\GTA III Definitive Edition\\Profiles\\<id>. Gesundheit, Panzerung und Waffen stehen nicht im Spielstand: Das Spiel gibt sie beim Laden neu aus. Ein angehakter Stunt-Sprung zählt auch beim Fortschritt mit. Schließe zuerst das Spiel.
+= GTA3sfN.sav in Documents\Rockstar Games\GTA III Definitive Edition\Profiles\<id>. Gesundheit, Panzerung und Waffen stehen nicht im Spielstand: Das Spiel gibt sie beim Laden neu aus. Ein angehakter Stunt-Sprung zählt auch beim Fortschritt mit. Schließe zuerst das Spiel.
 GTASAsfN.sav in Documents\\Rockstar Games\\GTA San Andreas Definitive Edition\\Profiles\\<id>. The story table says which mission each contact offers next. Skipping missions leaves out everything they would have changed, such as new areas and contacts, so keep a backup. Close the game first.
-= GTASAsfN.sav in Documents\\Rockstar Games\\GTA San Andreas Definitive Edition\\Profiles\\<id>. Die Tabelle Story zeigt, welche Mission jede Kontaktperson als Nächstes anbietet. Beim Überspringen fehlt alles, was die Missionen geändert hätten, etwa neue Gebiete und Kontakte; behalte also eine Sicherung. Schließe zuerst das Spiel.
+= GTASAsfN.sav in Documents\Rockstar Games\GTA San Andreas Definitive Edition\Profiles\<id>. Die Tabelle Story zeigt, welche Mission jede Kontaktperson als Nächstes anbietet. Beim Überspringen fehlt alles, was die Missionen geändert hätten, etwa neue Gebiete und Kontakte; behalte also eine Sicherung. Schließe zuerst das Spiel.
 GTAVCsfN.sav in Documents\\Rockstar Games\\GTA Vice City Definitive Edition\\Profiles\\<id>. A weapon picked for a slot comes with ammo. Close the game first.
-= GTAVCsfN.sav in Documents\\Rockstar Games\\GTA Vice City Definitive Edition\\Profiles\\<id>. Eine für einen Platz gewählte Waffe bringt Munition mit. Schließe zuerst das Spiel.
+= GTAVCsfN.sav in Documents\Rockstar Games\GTA Vice City Definitive Edition\Profiles\<id>. Eine für einen Platz gewählte Waffe bringt Munition mit. Schließe zuerst das Spiel.
 Game screen (story mode, PC): cash, health, armor, special ability, wanted level and skills of all three characters, their weapons with attachments, businesses, collectibles, the 100% checklist, statistics and the clock
 = Spielansicht (Story-Modus, PC): Bargeld, Gesundheit, Schutzweste, Spezialfähigkeit, Fahndungslevel und Fähigkeiten aller drei Figuren, ihre Waffen mit Zubehör, Geschäfte, Sammelobjekte, die 100-%-Checkliste, Statistiken und die Uhrzeit
 Game screen: guilders, kingsguilders and tokens, difficulty, each party member's experience, HP and MP, and all 554 remedies, sweets, meals, ingredients and materials by name, with a Max crafting materials button
@@ -40562,7 +40591,7 @@ Remedies
 Rifle
 = Gewehr
 SGTA5nnnn in Documents\\Rockstar Games\\GTA V\\Profiles\\<id> (story mode on PC; GTA Online is kept on Rockstar's servers and can't be edited). Close the game and turn off cloud saves in the Rockstar Games Launcher first, or the old save may come back. Collectible counts, the checklist and the completion figure are kept in step with each other. Ticking the checklist changes the record only: it doesn't play the activity for you.
-= SGTA5nnnn in Documents\\Rockstar Games\\GTA V\\Profiles\\<id> (Story-Modus auf dem PC; GTA Online liegt auf Rockstars Servern und lässt sich nicht bearbeiten). Schließe das Spiel und schalte zuerst die Cloud-Spielstände im Rockstar Games Launcher aus, sonst kann der alte Spielstand zurückkommen. Die Zahl der Sammelobjekte, die Checkliste und die Fertigstellung bleiben im Einklang. Das Abhaken ändert nur den Eintrag: Es spielt die Aktivität nicht für dich.
+= SGTA5nnnn in Documents\Rockstar Games\GTA V\Profiles\<id> (Story-Modus auf dem PC; GTA Online liegt auf Rockstars Servern und lässt sich nicht bearbeiten). Schließe das Spiel und schalte zuerst die Cloud-Spielstände im Rockstar Games Launcher aus, sonst kann der alte Spielstand zurückkommen. Die Zahl der Sammelobjekte, die Checkliste und die Fertigstellung bleiben im Einklang. Das Abhaken ändert nur den Eintrag: Es spielt die Aktivität nicht für dich.
 Safehouse visits
 = Besuche im Unterschlupf
 Save title
@@ -40627,7 +40656,54 @@ Weapon upgrades
 = Waffenverbesserungen
 Weapons made
 = Hergestellte Waffen
-data.bin in the USERDATA00 … USERDATA31 and AUTOSAVE folders of Steam\\userdata\\<account>\\589360\\remote. Every item is listed, held or not: give one you don't have a count to add it, or set a count to 0 to take the item out. Close the game and turn Steam Cloud off for it first, or the old save may come back.
-= data.bin in den Ordnern USERDATA00 … USERDATA31 und AUTOSAVE von Steam\\userdata\\<account>\\589360\\remote. Jeder Gegenstand ist aufgelistet, ob vorhanden oder nicht: Gib einem fehlenden eine Anzahl, um ihn hinzuzufügen, oder setze eine Anzahl auf 0, um ihn zu entfernen. Schließe zuerst das Spiel und schalte die Steam Cloud dafür aus, sonst kann der alte Spielstand zurückkommen.
+data.bin in the USERDATA00 … USERDATA31 and AUTOSAVE folders of Steam\\userdata\\<account>\\589360\\remote. Every item is listed, held or not: give one you don't have a count to add it, or set a count to 0 to take the item out. Close the game and turn Steam Cloud off for it first, or the old save may come back. Saves from before the expansions have room for fewer items, so some you don't have are missing from their lists.
+= data.bin in den Ordnern USERDATA00 … USERDATA31 und AUTOSAVE von Steam\userdata\<account>\589360\remote. Jeder Gegenstand ist aufgelistet, ob vorhanden oder nicht: Gib einem fehlenden eine Anzahl, um ihn hinzuzufügen, oder setze eine Anzahl auf 0, um ihn zu entfernen. Schließe zuerst das Spiel und schalte die Steam Cloud dafür aus, sonst kann der alte Spielstand zurückkommen. Spielstände von vor den Erweiterungen haben weniger Platz, daher fehlen in ihren Listen einige Gegenstände, die du nicht hast.
 save.sac in the save\\<save name> folders where the game is installed. Alignment runs from 0 (Closed Fist) to 255 (Open Palm), with 128 in the middle. Raising the level here gives no attribute points by itself: set those under Unspent attribute points.
-= save.sac in den Ordnern save\\<save name> am Installationsort des Spiels. Die Gesinnung reicht von 0 (Geschlossene Faust) bis 255 (Offene Handfläche), 128 ist die Mitte. Eine höhere Stufe bringt hier von sich aus keine Attributpunkte: Trage sie unter „Nicht verteilte Attributpunkte“ ein.
+= save.sac in den Ordnern save\<save name> am Installationsort des Spiels. Die Gesinnung reicht von 0 (Geschlossene Faust) bis 255 (Offene Handfläche), 128 ist die Mitte. Eine höhere Stufe bringt hier von sich aus keine Attributpunkte: Trage sie unter „Nicht verteilte Attributpunkte“ ein.
+
+Chapter 2 or later
+= Kapitel 2 oder später
+
+Changing key items can stop the story from moving on.
+= Änderungen an Schlüsselgegenständen können die Geschichte blockieren.
+
+Changing a Weapon or Armor box keeps the old gear bonus. Equip from the inventory in the game to get the new one.
+= Ein neuer Eintrag bei Waffe oder Rüstung behält den alten Ausrüstungsbonus. Lege die Sache im Spiel aus dem Inventar an, um den neuen zu bekommen.
+
+Pick things that exist in the chapter you are playing.
+= Wähle Dinge, die es in dem Kapitel gibt, das du spielst.
+
+Storage holds 24 items in Chapters 2 and 3, 36 in Chapter 4 and 48 in Chapter 5.
+= Das Lager fasst 24 Gegenstände in Kapitel 2 und 3, 36 in Kapitel 4 und 48 in Kapitel 5.
+
+Phone numbers
+= Telefonnummern
+
+Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
+= Spielansicht: Werte, Ausrüstung und Zauber der Gruppe, Gegenstände der Dunkelwelt, Schlüsselgegenstände, Waffen, Rüstungen und Lager mit Namen, Dark Dollars und die Licht-Welt, in Kapitel 1 bis 5. Jede Zeile der Datei kann bearbeitet werden.
+
+# src/game_ui/simple/classic_specs.rs (labels)
+
+Body (health)
+= Körper (Gesundheit)
+Charm (persuasion)
+= Charme (Überzeugung)
+Closed Fist to Open Palm
+= Geschlossene Faust bis Offene Hand
+Mind (focus)
+= Geist (Fokus)
+Saved game
+= Spielstand
+Spirit (chi)
+= Seele (Chi)
+
+# Mount & Blade: With Fire & Sword
+
+Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, your party's troops, wounded and prisoners, and your inventory, with items and troops by name
+= Spielansicht: Gold, Erfahrung, unverteilte Punkte, Attribute, Waffenfertigkeiten und Fertigkeiten deiner Figur und der Helden in deiner Gruppe, Truppen, Verwundete und Gefangene deiner Gruppe und dein Inventar, mit Gegenständen und Truppen beim Namen
+Grenade Throwing
+= Granatenwurf
+Shooting from Horseback
+= Schießen zu Pferd
+sg00.sav and the others from Documents\\Mount&Blade With Fire and Sword\\Savegames\\<module>. New items are plain and go into free inventory slots you can see. Singleplayer saves only. Close the game first.
+= sg00.sav und die anderen aus Documents\Mount&Blade With Fire and Sword\Savegames\<module>. Neue Gegenstände haben normale Qualität und kommen in freie, sichtbare Inventarplätze. Nur Einzelspieler-Spielstände. Spiel vorher schließen.

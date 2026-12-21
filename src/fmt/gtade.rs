@@ -235,7 +235,7 @@ fn variables(d: &[u8], text: &[u8], script: Block) -> Option<HashMap<String, (us
         let mut parts = line.split(',').map(str::trim);
         let (true, Some(_), Some(name), Some(count), Some(at)) = (inside, parts.next(), parts.next(), parts.next(), parts.next()) else { continue };
         let (Ok(count), Ok(at)) = (count.parse::<usize>(), at.parse::<usize>()) else { continue };
-        if count.checked_mul(4).and_then(|n| n.checked_add(at)).is_none_or(|end| end > size) {
+        if count == 0 || count.checked_mul(4).and_then(|n| n.checked_add(at)).is_none_or(|end| end > size) {
             continue;
         }
         if vars.insert(name.to_string(), (base + at, count)).is_some() {
@@ -486,7 +486,7 @@ fn settle(d: &mut [u8], touched: &[usize]) {
                 continue;
             };
             if hit(at) {
-                let ammo = if w.4 == 0 { 1 } else if ammo > 1 { ammo } else { w.4 };
+                let ammo = if w.4 == 0 { 1 } else if ammo > 1 || hit(at + 12) { ammo } else { w.4 };
                 // A melee weapon has one round in Vice City's clip and none in San Andreas'.
                 let clip = if w.4 > 0 { w.3.min(ammo) } else { u32::from(s.game == Game::Vice) };
                 put(d, at + 4, 0);
@@ -507,7 +507,7 @@ fn settle(d: &mut [u8], touched: &[usize]) {
                 // Each jump is one point of the completion figure.
                 let points = u32_at(d, s.stats.0 + 0x70).unwrap_or(0);
                 if !hit(s.stats.0 + 0x70) {
-                    put(d, s.stats.0 + 0x70, (points + now).saturating_sub(was));
+                    put(d, s.stats.0 + 0x70, points.saturating_add(now).saturating_sub(was));
                 }
                 for (name, v) in [("TOTAL_COMPLETED_USJ", now), ("CASH_REWARD_USJ", (now + 1) * 5000)] {
                     if let Some(at) = s.var(name) {

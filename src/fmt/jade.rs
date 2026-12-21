@@ -108,7 +108,8 @@ impl<'a> Gff<'a> {
     fn field(&self, s: usize, name: &str) -> Option<Field> {
         let at = self.structure(s)?;
         let (first, n) = (size_at(self.b, at + 4)?, size_at(self.b, at + 8)?);
-        for k in 0..n {
+        // A structure of a real save has a few dozen fields.
+        for k in 0..n.min(512) {
             let i = if n == 1 { first } else { size_at(self.b, self.head(INDICES)?.checked_add(first)?.checked_add(4 * k)?)? };
             let f = self.head(FIELDS)?.checked_add(i.checked_mul(12)?)?;
             if self.label(size_at(self.b, f + 4)?)? == name.as_bytes() {
@@ -127,7 +128,7 @@ impl<'a> Gff<'a> {
         let read = || {
             let (kind, at) = self.field(s, name)?;
             let at = self.head(LISTS)?.checked_add(size_at(self.b, at)?)?;
-            let n = size_at(self.b, at).filter(|_| kind == LIST)?;
+            let n = size_at(self.b, at).filter(|n| kind == LIST && *n <= 4096)?;
             let all = self.b.get(at + 4..(at + 4).checked_add(n.checked_mul(4)?)?)?;
             Some(all.chunks_exact(4).map(|c| u32::from_le_bytes([c[0], c[1], c[2], c[3]]) as usize).collect())
         };

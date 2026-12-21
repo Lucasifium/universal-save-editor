@@ -183,7 +183,7 @@ fn weapons(d: &[u8], c: &[Rec], gear: &HashMap<u32, u32>, codes: &HashMap<u32, S
 
 fn party(b: &mut Builder, d: &[u8]) -> Option<()> {
     let data = section(d, 5)?;
-    let players = find(&find(&data, "m_Permanent")?.inside[0], "m_stPlayer")?;
+    let players = find(&find(&data, "m_Permanent")?.inside.first()?, "m_stPlayer")?;
     let names: HashMap<u32, &str> = PARTY.iter().map(|(c, n)| (crc(c), *n)).collect();
     let bag = section(d, 4)?;
     let ids = ["handle", "item_id_crc"].map(crc);
