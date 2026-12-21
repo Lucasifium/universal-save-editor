@@ -747,6 +747,190 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# src/game_ui/cult.rs
+
+Unknown ({0})
+= 알 수 없음 ({0})
+
+Add an item…
+= 아이템 추가…
+
+e.g. bone
+= 예: 뼈
+
+An added item starts at 1: type the amount you want. Story items, meals and the weapons of quests are only shown when the save already has them.
+= 추가한 아이템은 1개로 시작하니 원하는 수량을 입력하세요. 스토리 아이템, 요리, 퀘스트 무기는 세이브에 이미 있을 때만 표시됩니다.
+
+Loyalty
+= 충성심
+
+Life expectancy
+= 기대 수명
+
+Exhaustion
+= 탈진
+
+Starvation
+= 굶주림
+
+Dissent
+= 반항심
+
+Feed, rest and heal everyone
+= 모두 먹이고 쉬게 하고 치료하기
+
+Fills every follower's food and rest and clears illness, exhaustion and starvation.
+= 모든 추종자의 음식과 휴식을 채우고 질병, 탈진, 굶주림을 없앱니다.
+
+Fill everyone's loyalty
+= 모두의 충성심 채우기
+
+Fills every follower's loyalty bar, so each can level up at the next talk.
+= 모든 추종자의 충성심 막대를 채워 다음 대화 때 레벨을 올릴 수 있게 합니다.
+
+Loyalty fills from 0 to 100, then the follower is ready to level up. A follower past their life expectancy can die of old age.
+= 충성심은 0에서 100까지 차고, 가득 차면 추종자의 레벨을 올릴 수 있습니다. 기대 수명을 넘긴 추종자는 노환으로 죽을 수 있습니다.
+
+Remove {0}
+= {0} 제거
+
+Add a trait…
+= 특성 추가…
+
+Work and Worship
+= 노동과 숭배
+
+Possessions
+= 소유물
+
+Sustenance
+= 식량
+
+Afterlife
+= 사후 세계
+
+Law and Order
+= 법과 질서
+
+Sins
+= 죄악
+
+Both
+= 둘 다
+
+Declared doctrines
+= 선포한 교리
+
+Not declared yet
+= 아직 선포하지 않음
+
+Swap a doctrine you have declared for the other one of its pair. The ritual, building or trait it brings is swapped with it.
+= 선포한 교리를 짝이 되는 다른 교리로 바꿉니다. 교리가 주는 의식, 건물, 특성도 함께 바뀝니다.
+
+Tarot cards
+= 타로 카드
+
+Curses
+= 저주
+
+Fleeces
+= 플리스
+
+Follower forms
+= 추종자 모습
+
+Comes from the story, a boss, an event or an expansion: shown only.
+= 스토리, 보스, 이벤트 또는 확장팩에서 얻는 것으로, 표시만 됩니다.
+
+Being worn: take it off in the game first.
+= 착용 중입니다. 먼저 게임에서 벗으세요.
+
+The only one left: the game needs at least one.
+= 마지막 하나입니다. 게임에는 적어도 하나가 필요합니다.
+
+Adds the ones you don't have yet. What comes from the story, a boss, an event or an expansion you don't have is left out.
+= 아직 없는 것을 추가합니다. 스토리, 보스, 이벤트 또는 없는 확장팩에서 얻는 것은 제외됩니다.
+
+A ticked entry is unlocked. Unticking a weapon or a curse keeps it from turning up on a crusade.
+= 체크된 항목은 해금된 것입니다. 무기나 저주의 체크를 풀면 성전에서 나오지 않습니다.
+
+Cult name
+= 교단 이름
+
+Sins level
+= 죄악 레벨
+
+Game screen: level, hearts and fervour, the cult's name, faith and levels, every item by name with new ones added, each follower's level, loyalty, needs and traits, a swap for each doctrine you declared, and tarot cards, relics, weapons, curses, fleeces, outfits and follower forms to unlock. Opens the encrypted slots of version 1.5 and later and the older JSON ones
+= 게임 화면: 레벨, 하트와 열정, 교단의 이름, 믿음, 레벨, 이름으로 표시되는 모든 아이템과 새 아이템 추가, 추종자별 레벨, 충성심, 욕구, 특성, 선포한 교리 바꾸기, 그리고 해금할 수 있는 타로 카드, 유물, 무기, 저주, 플리스, 의상, 추종자 모습. 버전 1.5 이후의 암호화된 세이브와 이전 JSON 세이브를 엽니다
+
+slot_0.mp, slot_1.mp … (slot_0.json before version 1.5)
+= slot_0.mp, slot_1.mp … (버전 1.5 이전은 slot_0.json)
+
+# src/game_ui: Nioh 2, S.T.A.L.K.E.R., Salt and Sanctuary
+
+Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Items are listed by name. You can change how many consumables, smithing materials and ammunition you have, and the level, familiarity and effects of your gear. Edit offline only
+= 게임 화면: 아므리타, 골드, 레벨, 능력치 8종, 각 무기·인술·음양술 숙련도 경험치. 아이템은 이름으로 표시됩니다. 소모품, 대장장이 재료, 탄약의 개수와 장비의 레벨, 숙련도, 효과를 바꿀 수 있습니다. 오프라인에서만 편집하세요
+
+Game screen: level, salt, gold, kills, deaths, sanctuary rests, corruption, the playthrough number, your creed, and your standing and devotion with each creed
+= 게임 화면: 레벨, 소금, 골드, 처치 수, 사망 횟수, 성소 휴식, 타락, 플레이스루 번호, 신조, 각 신조와의 관계와 헌신도
+
+Game screen: money, rank and reputation, how many supplies and ammo boxes you carry, the rounds in each box, and the condition of weapons and suits. The save may change size
+= 게임 화면: 소지금, 계급, 평판, 가지고 있는 보급품과 탄약 상자 수, 각 상자의 탄 수, 무기와 방호복의 상태. 세이브 크기가 달라질 수 있습니다
+
+Close the game first. Salt and gold are what you carry.
+= 먼저 게임을 종료하세요. 소금과 골드는 소지한 양입니다.
+
+datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Devotion runs from 0 to 7, and -1 means you left that creed.
+= 게임의 savedata 폴더에 있는 datN.slv입니다(캐릭터당 파일 하나). 소금과 골드는 캐릭터가 소지한 양입니다. 헌신도는 0에서 7까지이며, -1은 그 신조를 떠났다는 뜻입니다.
+
+<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
+= 게임의 savedgames 폴더에 있는 <name>.sav(Shadow of Chernobyl, Clear Sky) 또는 <name>.scop(Call of Pripyat). 소지금, 계급, 평판, 가지고 있는 보급품과 탄약 상자 수, 무기와 방호복의 마모 상태입니다. 먼저 게임을 종료하세요.
+
+Close the game first. New supplies and ammo boxes go into the backpack, and what you wear or have in a slot stays.
+= 먼저 게임을 종료하세요. 새 보급품과 탄약 상자는 배낭에 들어가고, 착용 중이거나 슬롯에 있는 것은 그대로 남습니다.
+
+How much familiarity a piece can reach depends on its rarity. An effect's number is the value the save keeps, which isn't always the number the game shows. Effects without a number box can't be changed.
+= 장비가 도달할 수 있는 숙련도는 희귀도에 따라 다릅니다. 효과의 숫자는 세이브에 저장된 값이며 게임에 표시되는 숫자와 항상 같지는 않습니다. 숫자 칸이 없는 효과는 바꿀 수 없습니다.
+
+Ammo boxes
+= 탄약 상자
+
+Condition (%)
+= 상태 (%)
+
+Rounds
+= 탄 수
+
+Creed
+= 신조
+
+Creed standing
+= 신조와의 관계
+
+Creed devotion
+= 신조 헌신도
+
+The Iron Ones
+= The Iron Ones
+
+Devara's Light
+= Devara's Light
+
+The Three
+= The Three
+
+The Stone Roots
+= The Stone Roots
+
+Order of the Betrayer
+= Order of the Betrayer
+
+The House of Splendor
+= The House of Splendor
+
+Keepers of Fire and Sky
+= Keepers of Fire and Sky
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
@@ -12029,9 +12213,6 @@ chest name or item
 
 count
 = 개수
-
-datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Items and the skill tree are not edited yet.
-= 게임의 savedata 폴더에 있는 datN.slv입니다(캐릭터당 파일 하나). 소금과 골드는 캐릭터가 소지한 양입니다. 아이템과 스킬 트리는 아직 편집할 수 없습니다.
 
 defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
 = defaultES2File.txt입니다(items.txt에는 상점 아이템이 들어 있습니다). 돈은 마르크 단위입니다. 욕구는 0(양호)에서 100(기절)까지이며, 배고픔, 갈증 등은 낮게 설정하는 것이 좋습니다.
@@ -27825,9 +28006,6 @@ Game screen: how many episodes of each of the three games are unlocked, the volu
 Game screen: level and experience (to 40), skill points, gold (to 2 billion), moon orbs (to 16,000), Lost Souls, the six hero stats (1 to 30), the chaos level up to the highest unlocked, and ammo; gear is listed (slot, favourite/junk), not edited. The profile (profile.sav): Skeleton Keys, Myth Rank, bank and lost loot SDUs, and unlocking every cosmetic. Encrypted again on save.
 = 게임 화면: 레벨과 경험치(40까지), 스킬 포인트, 골드(20억까지), 문 오브(16,000까지), 잃어버린 영혼, 영웅 능력치 6종(1~30), 해금된 최고 단계까지의 카오스 단계, 탄약. 장비는 나열만 하며(슬롯, 즐겨찾기/잡동사니) 편집하지 않습니다. 프로필(profile.sav): 해골 열쇠, 신화 등급, 은행과 분실물 SDU, 모든 치장품 해금. 저장할 때 다시 암호화합니다.
 
-Game screen: level, XP, hearts and fervour, cult faith, level and doctrine levels, and the inventory by item name. Checked on a public sample save
-= 게임 화면: 레벨, XP, 하트와 열정, 교단 신앙, 레벨, 교리 레벨, 그리고 아이템 이름별 인벤토리. 공개 샘플 세이브로 확인했습니다
-
 Game screen: level, experience, ability points, life and energy cells, keystones, mapstones, deaths, and every skill and ability-tree upgrade to tick on or off; the load menu's copy of life and energy is kept in step. Definitive Edition and the original. Checked on a public save
 = 게임 화면: 레벨, 경험치, 능력 포인트, 생명 및 에너지 셀, keystone, mapstone, 사망 횟수, 그리고 켜거나 끌 수 있는 모든 스킬 및 능력 트리 업그레이드. 불러오기 메뉴에 표시되는 생명과 에너지 사본도 함께 맞춥니다. Definitive Edition과 오리지널. 공개 세이브로 확인했습니다
 
@@ -27857,9 +28035,6 @@ Game screen: level, hit points, skill points and difficulty, and the level and q
 
 Game screen: level, money, lives, the charging station and total haul; each player's health and upgrades; the items in the truck and bought in total. Decrypted and encrypted again on save. Checked on a public save
 = 게임 화면: 레벨, 돈, 목숨, 충전소, 총 수확량. 각 플레이어의 체력과 업그레이드. 트럭 안의 아이템과 총 구매 아이템. 복호화하고 저장할 때 다시 암호화합니다. 공개 세이브로 확인했습니다
-
-Game screen: level, salt, gold, kills, deaths, sanctuary rests, corruption and the playthrough number. Items and the skill tree are not edited yet. Checked on public saves
-= 게임 화면: 레벨, 소금, 골드, 처치 수, 사망 횟수, 성소 휴식, 타락, 플레이스루 번호. 아이템과 스킬 트리는 아직 편집하지 않습니다. 공개 세이브로 확인했습니다
 
 Game screen: life and mana, permanent upgrades, inventory, equipment and storage as item grids, with a Max crafting materials button (characters from 1.4.4 on) that fills the ores, bars, gems, woods, monster drops and other materials you already have to 9999, leaving critters, fish and boss summons alone.
 = 게임 화면: 생명력과 마나, 영구 업그레이드, 인벤토리, 장비, 보관함(아이템 그리드). 제작 재료 최대로 버튼(1.4.4 이후 캐릭터)은 이미 가진 광석, 주괴, 보석, 목재, 몬스터 드랍 및 기타 재료를 9999까지 채우며 소형 동물, 물고기, 보스 소환 아이템은 건드리지 않습니다.
@@ -28665,9 +28840,6 @@ slot saves
 slot1_save01.ff8 (the auto save) … slot2_save30.ff8
 = slot1_save01.ff8 (자동 저장) … slot2_save30.ff8
 
-slot_0.json … (the .json save; a .mp file is a different format)
-= slot_0.json … (.json 세이브이며, .mp 파일은 다른 형식)
-
 system_data.bin (title id 01006A800016E000)
 = system_data.bin (title id 01006A800016E000)
 
@@ -29463,9 +29635,6 @@ Close the game first. Life counts quarters: 4 is one cell (the game's most is 15
 
 Close the game first. Money is stored divided by 10; the game's cap is 99,990. Achievements aren't shown.
 = 먼저 게임을 종료하세요. 돈은 10으로 나눈 값으로 저장되며, 게임의 상한은 99,990입니다. 업적은 표시되지 않습니다.
-
-Close the game first. Salt and gold are what you carry; items and the skill tree are not edited yet.
-= 먼저 게임을 종료하세요. 소금과 골드는 소지한 것이며, 아이템과 스킬 트리는 아직 편집되지 않습니다.
 
 Close the game first. Skill points are what the skill tree spends. Unlocked abilities are kept as text that changes length, so they are left alone.
 = 먼저 게임을 종료하세요. 스킬 포인트는 스킬 트리가 소모하는 것입니다. 해제한 능력은 길이가 바뀌는 텍스트로 보관되므로 그대로 둡니다.
@@ -36453,9 +36622,6 @@ Vows
 Close the game first. Edit offline only: Nioh 2 has online play, and edited values may be flagged. The save is decrypted and encrypted again for you.
 = 먼저 게임을 종료하세요. 오프라인에서만 편집하세요. Nioh 2에는 온라인 플레이가 있어 편집한 값이 탐지될 수 있습니다. 저장 파일은 자동으로 복호화 및 다시 암호화됩니다.
 
-Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Every item is listed by name, and the counts of consumables, smithing materials and ammunition can be changed; gear is shown with its level, familiarity and effects. The save is decrypted and encrypted again. Edit offline only. Checked on a public save
-= 게임 화면: 아므리타, 골드, 레벨, 능력치 8종, 각 무기·인술·음양술 숙련도 경험치. 모든 아이템을 이름으로 표시하며, 소모품, 대장장이 재료, 탄약의 개수를 바꿀 수 있습니다. 장비는 레벨·숙련도·효과와 함께 표시됩니다. 저장 파일은 복호화되고 다시 암호화됩니다. 오프라인에서만 편집하세요. 공개된 저장 파일로 확인했습니다
-
 SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and accessories are listed with their level, familiarity and effects, other items by name. Edit offline only, and close the game first.
 = Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00의 SAVEDATA.BIN. 아므리타, 골드, 레벨, 능력치 8종, 각 무기·인술·음양술 숙련도 경험치. 또한 모든 아이템을 이름으로 보여 줍니다. 소모품, 대장장이 재료, 탄약 개수는 바꿀 수 있고(1~9,999), 무기, 방어구, 혼대, 장신구는 레벨·숙련도·효과와 함께, 기타 아이템은 이름으로 목록에만 나옵니다. 오프라인에서만 편집하고 먼저 게임을 종료하세요.
 
@@ -36593,15 +36759,6 @@ Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay'
 = Ubisoft Connect 세이브 폴더(420, 856 또는 969)의 번호가 붙은 .save 파일. 에이제이의 돈을 그 자리에서 변경합니다. 진행률은 세이브 목록과 같이 표시됩니다.
 
 # S.T.A.L.K.E.R.
-
-<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Your money; the carried items are listed by their game names. The save is unpacked and packed again for you. Close the game first.
-= 게임의 savedgames 폴더에 있는 <name>.sav(Shadow of Chernobyl, Clear Sky) 또는 <name>.scop(Call of Pripyat). 소지금이며, 가지고 다니는 아이템은 게임 내 이름으로 표시됩니다. 세이브를 풀었다가 다시 압축해 줍니다. 먼저 게임을 종료하세요.
-
-Close the game first. The save is packed again for you; only the money, rank, reputation and ammo (rounds, boxes added or taken out) are changed.
-= 먼저 게임을 종료하세요. 저장 파일은 자동으로 다시 압축됩니다. 돈, 계급, 평판, 탄약(탄 수, 상자 추가·제거)만 변경됩니다.
-
-Game screen: the money, rank and reputation of the player's character, with name, health and the carried items; the rounds in each ammo box can be changed and boxes added or taken out (other items read only). The save is unpacked and packed again (LZO) and may change size. Checked on public saves of all three games
-= 게임 화면: 주인공의 소지금·계급·평판과 이름, 체력, 가지고 다니는 아이템. 각 탄약 상자의 탄 수를 바꾸고 상자를 추가하거나 제거할 수 있습니다(다른 아이템은 읽기 전용). 세이브를 풀었다가 다시 압축하며(LZO) 크기가 달라질 수 있습니다. 세 게임 모두의 공개 세이브로 확인했습니다
 
 Health (%)
 = 체력 (%)
@@ -39708,9 +39865,6 @@ Gear ({0})
 
 a name or an effect
 = 이름 또는 효과
-
-Gear is shown, not changed: how much familiarity a piece can reach depends on its rarity, and each effect has its own range. An effect's number is the value the save keeps, which isn't always the number the game shows.
-= 장비는 보여 주기만 하고 바꾸지 않습니다. 장비가 도달할 수 있는 숙련도는 희귀도에 따라 다르고, 효과마다 범위가 따로 있습니다. 효과의 숫자는 세이브에 저장된 값이며 게임에 표시되는 숫자와 항상 같지는 않습니다.
 
 # src/fmt/totk.rs
 Shields
