@@ -192,6 +192,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             skills: persona::names(SKILLS),
             traits: Default::default(),
             original: Default::default(),
+            fixed: Default::default(),
         },
     );
     Ok(doc)
@@ -263,6 +264,16 @@ mod tests {
         assert_eq!(t.view["Social links"].as_object().unwrap().len(), 2);
         assert!(!t.editable.contains_key("/Social links/Investigation Team (Fool)"));
         assert!(t.set("/Personas/Persona 02/Level", 5.into()).is_err());
+        {
+            // A compendium entry with data that isn't registered is left alone.
+            let mut d = d.clone();
+            d[COMPENDIUM + PERSONA_SIZE * 11 + 4] = 9;
+            let name = by_id(FORMS, 12).unwrap().name;
+            let mut t = parse(&d).unwrap();
+            t.set("/Personas/Persona 02/Persona", name.into()).unwrap();
+            let out = t.to_bytes().unwrap();
+            assert_eq!(parse(&out).unwrap().view, t.view);
+        }
         assert!(t.set("/Personas/Persona 02/Persona", "Izanagi".into()).is_err());
         t.set("/Personas/Persona 02/Persona", "Pixie".into()).unwrap();
         assert_eq!(t.view["Compendium"]["Pixie"], true);

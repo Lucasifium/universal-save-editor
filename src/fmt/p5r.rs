@@ -427,6 +427,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             skills: persona::names(SKILLS),
             traits: persona::names(TRAITS),
             original: Default::default(),
+            fixed: Default::default(),
         },
     );
     Ok(doc)

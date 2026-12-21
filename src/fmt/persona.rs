@@ -5,7 +5,7 @@
 use super::fields::{Builder, Kind};
 use crate::tree::{esc, Rules, TreeDoc};
 use serde_json::Value;
-use std::collections::HashMap;
+use std::collections::{HashMap, HashSet};
 use std::sync::Arc;
 
 pub const STATS: [&str; 5] = ["Strength", "Magic", "Endurance", "Agility", "Luck"];
@@ -49,6 +49,8 @@ pub struct Links {
     pub traits: HashMap<u16, String>,
     /// The values the file holds for each of `slots` and `levels`, by pointer (`link` fills it).
     pub original: HashMap<String, Value>,
+    /// Compendium entries that can't be changed (`link` fills it).
+    pub fixed: HashSet<String>,
 }
 
 impl Links {
@@ -80,8 +82,8 @@ impl Links {
         for i in 0..8 {
             put(&format!("Skill {}", i + 1), named(&self.skills, form.and_then(|f| f.skills.get(i)).copied().unwrap_or(0)));
         }
-        if let Some(f) = form {
-            out.push((format!("/Compendium/{}", esc(f.name)), true.into()));
+        if let Some(p) = form.map(|f| format!("/Compendium/{}", esc(f.name))).filter(|p| !self.fixed.contains(p)) {
+            out.push((p, true.into()));
         }
         out
     }
@@ -227,6 +229,7 @@ pub fn link(doc: &mut TreeDoc, mut links: Links) {
             links.original.extend(m.iter().filter(|(_, v)| !v.is_object()).map(|(k, v)| (format!("{base}/{}", esc(k)), v.clone())));
         }
     }
+    links.fixed = links.forms.iter().map(|f| format!("/Compendium/{}", esc(f.name))).filter(|p| !doc.editable.contains_key(p)).collect();
     doc.rule(Arc::new(links));
 }
 

@@ -344,7 +344,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut doc = b.finish("Persona 3 Reload save", Checksum::Touched(if aigis { settle_aigis } else { settle_journey })).with_note(crate::i18n::tx("Yen, difficulty, items, Personas and the compendium, party levels, stats and skills, social stats and Social Link ranks."));
     persona::link(
         &mut doc,
-        persona::Links { forms, exp_key: "Experience", slots, curve: persona_exp, levels, skills: persona::names(SKILLS), traits: HashMap::new(), original: HashMap::new() },
+        persona::Links { forms, exp_key: "Experience", slots, curve: persona_exp, levels, skills: persona::names(SKILLS), traits: HashMap::new(), original: HashMap::new(), fixed: Default::default() },
     );
     Ok(doc)
 }
