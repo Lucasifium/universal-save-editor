@@ -8313,9 +8313,6 @@ Money earned in total
 Money invested with the banker
 = 銀行家に投資した金額
 
-Money is counted in silver (100 = 1 gold, with copper as the decimals); technology points (red, green and blue) are in the Tree under _res_v
-= 所持金は銀貨単位で数えます(100=金貨1枚、銅貨は小数部)。技術ポイント(赤・緑・青)はツリーの_res_v内にあります。
-
 Money shown on screen
 = 画面に表示される金額
 
@@ -40826,3 +40823,26 @@ Phone numbers
 
 Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
 = ゲーム画面：チャプター1〜5のパーティーの能力値・装備・呪文、ダークワールドのアイテム・大事なもの・武器・防具・倉庫を名前で表示し、ダークドルとライトワールドも編集できます。ファイルの全行を編集できます。
+
+Money is counted in silver (100 = 1 gold, with copper as the decimals). Items are listed by the game's own ids.
+= 所持金は銀貨で数えます（100で金貨1枚、小数部分が銅貨）。アイテムはゲーム内部のIDで表示します。
+
+Red points
+= 赤ポイント
+
+Green points
+= 緑ポイント
+
+Blue points
+= 青ポイント
+
+Tools and gear
+= 道具と装備
+
+Keeper
+= 墓守
+This save ({0} MB) is too big to open as a tree in the browser version, so it is shown as hex. Use the desktop app for this one, or use Value search.
+= このセーブ（{0} MB）は大きすぎてブラウザー版ではツリーとして開けないため、16進数で表示しています。デスクトップ版のアプリで開くか、値の検索を使ってください。
+
+it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
+= ブラウザー版で開くには大きすぎます（{0} MB、上限は {1} MB）。デスクトップ版のアプリで開いてください。

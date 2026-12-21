@@ -6,7 +6,7 @@ impl App {
     /// Pins or unpins the Values row `i` for the game `key` (see `pins::game_key`).
     pub(super) fn toggle_pin(&mut self, key: &str, i: usize) {
         let Some(row) = self.model.rows.get(i) else { return };
-        let (ptr, name) = (row.ptr.to_string(), row.name().to_string());
+        let (ptr, name) = (self.model.ptr(i), row.name().to_string());
         match self.pins.toggle(key, &ptr) {
             Ok(true) => self.info(trf("Pinned {0}. It stays at the top of the list for every save of this game.", &[&name])),
             Ok(false) => self.info(trf("Unpinned {0}.", &[&name])),
@@ -58,7 +58,7 @@ mod tests {
             }
         }
         // Common edits: gold and level, not the zoom or the name.
-        let common: Vec<_> = app.disp.iter().filter_map(|d| if let Disp::Extra(i) = d { Some(app.model.rows[*i].ptr.to_string()) } else { None }).collect();
+        let common: Vec<_> = app.disp.iter().filter_map(|d| if let Disp::Extra(i) = d { Some(app.model.ptr(*i)) } else { None }).collect();
         assert_eq!(common, ["/gold", "/hero/level"]);
         let out = run(&mut app, &f.ctx, 1150.0, vec![]);
         assert_eq!(named(&out, "Pin").len(), 5 + common.len(), "every editable value has its pin");

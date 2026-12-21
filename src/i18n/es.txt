@@ -8268,9 +8268,6 @@ Money earned in total
 Money invested with the banker
 = Dinero invertido con el banquero
 
-Money is counted in silver (100 = 1 gold, with copper as the decimals); technology points (red, green and blue) are in the Tree under _res_v
-= El dinero se cuenta en plata (100 = 1 de oro, con el cobre como decimales); los puntos de tecnología (rojos, verdes y azules) están en el árbol, en _res_v
-
 Money shown on screen
 = Dinero mostrado en pantalla
 
@@ -40734,3 +40731,26 @@ Phone numbers
 
 Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
 = Pantalla del juego: estadísticas, equipo y hechizos del grupo, objetos del Mundo Oscuro, objetos clave, armas, armaduras y almacén por nombre, dólares oscuros y el Mundo Luminoso, en los capítulos 1 a 5. Se puede editar cada línea del archivo.
+
+Money is counted in silver (100 = 1 gold, with copper as the decimals). Items are listed by the game's own ids.
+= El dinero se cuenta en plata (100 = 1 de oro, con el cobre como decimales). Los objetos aparecen con los identificadores del juego.
+
+Red points
+= Puntos rojos
+
+Green points
+= Puntos verdes
+
+Blue points
+= Puntos azules
+
+Tools and gear
+= Herramientas y equipo
+
+Keeper
+= Guardián
+This save ({0} MB) is too big to open as a tree in the browser version, so it is shown as hex. Use the desktop app for this one, or use Value search.
+= Esta partida ({0} MB) es demasiado grande para abrirla como árbol en la versión del navegador, así que se muestra en hexadecimal. Usa la aplicación de escritorio para esta, o usa la búsqueda de valores.
+
+it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
+= es demasiado grande para la versión del navegador ({0} MB, y el máximo es {1} MB). Usa la aplicación de escritorio para este.
