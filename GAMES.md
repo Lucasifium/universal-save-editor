@@ -15,6 +15,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 |---|---|
 | 7 Days to Die | *Player*: level, unspent skill points and the five attributes, from a player `.ttp` file. |
 | 9 Kings | *Kings*: every king's experience and whether it is unlocked, which challenges are open, and the quest and multiplayer modes, from `9KingsSettings.json`. |
+| South Park: The Stick of Truth | *Backpack*: how many of each consumable you carry, up to 10, with level, place and the number of weapons, costume pieces and patches shown. From `Save Slot NNN.sav` and `Checkpoint N.sav`. |
 
 </details>
 

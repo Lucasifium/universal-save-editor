@@ -42770,3 +42770,14 @@ Game screen: Psitanium, upgrade points, PSI Cards and Cores, Supply Chest Keys, 
 
 Raz
 = Raz
+
+# South Park: The Stick of Truth
+
+Game screen: how many of each consumable you carry, up to 10, with your level and place shown
+= 游戏界面：携带的每种消耗品数量，最多 10 个，并显示等级和地点
+Save Slot and Checkpoint files from Documents\\My Games\\South Park - The Stick of Truth\\save. The backpack holds up to 10 of each consumable. Names come from the item pictures, so a few read differently in the game. Close the game first.
+= Documents\My Games\South Park - The Stick of Truth\save 中的 Save Slot 和 Checkpoint 文件。背包里每种消耗品最多放 10 个。名称来自物品图片，少数与游戏中不同。请先关闭游戏。
+Costume pieces
+= 服装部件
+Patches and strap-ons
+= 补丁和配件

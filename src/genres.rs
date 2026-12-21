@@ -619,4 +619,5 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("MechWarrior 5: Mercenaries", "simulation"),
     ("King's Bounty II", "rpg"),
     ("Psychonauts 2", "action"),
+    ("South Park: The Stick of Truth", "rpg"),
 ];

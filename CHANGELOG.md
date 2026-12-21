@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- South Park: The Stick of Truth: new screen for the consumables in your backpack.
 - Psychonauts 2: new screen for Psitanium, upgrade points, PSI Cards, keys, Dream Fluffs and pins.
 - MechWarrior 5: Mercenaries: new screen for C-Bills, pilot experience and skill limits, stored weapons and equipment, and faction standing.
 - King's Bounty II: new screen for gold, mana, talent points, scrolls, gear and reserve units.

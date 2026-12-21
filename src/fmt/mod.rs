@@ -442,6 +442,7 @@ pub mod solasta;
 pub mod witcher1;
 pub mod freelancer;
 pub mod deadspace1;
+pub mod southpark;
 pub mod shadowrun;
 pub mod numenera;
 pub mod vampyr;
@@ -1271,6 +1272,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if freelancer::looks(d) {
         if let Some(t) = freelancer::parse(d) {
+            return Some(t);
+        }
+    }
+    if southpark::looks(d) {
+        if let Ok(t) = southpark::parse(d) {
             return Some(t);
         }
     }
