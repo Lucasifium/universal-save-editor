@@ -1109,6 +1109,135 @@ Zone Krill
 Zone Leth
 = ゾーン Leth
 
+Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
+= 所持金、パラメータ、コープのランク、アイテム、ジョーカーのペルソナとペルソナ全書、そして怪盗団それぞれのレベル・能力値・スキル。
+
+Compendium
+= ペルソナ全書
+
+Compendium ({0} of {1})
+= ペルソナ全書（{0}/{1}）
+
+e.g. Jack Frost
+= 例: Jack Frost
+
+Register every Persona
+= すべてのペルソナを登録
+
+Every Persona is already registered.
+= すべてのペルソナが登録済みです。
+
+Fills the compendium. Personas you already have there keep their level and skills.
+= ペルソナ全書を埋めます。登録済みのペルソナはレベルもスキルもそのままです。
+
+Click a Persona to register it as it starts out, ready to summon from the compendium. The ones already registered stay as they are.
+= ペルソナをクリックすると初期状態で登録され、全書から呼び出せるようになります。登録済みのものは変わりません。
+
+Pick a Persona for one of Joker's slots, empty ones included, and it arrives as it starts out: level, stats, trait and skills. For the others only the name changes.
+= ジョーカーの枠（空きも可）でペルソナを選ぶと、レベル・能力値・特性・スキルが初期状態で入ります。ほかの仲間は名前だけが変わります。
+
+Setting a level also sets the experience it starts at. Stats stay as they are.
+= レベルを変えると、経験値もそのレベルの開始値になります。能力値はそのままです。
+
+Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium
+= ゲーム画面：所持金、パラメータ、コープのランク、すべてのアイテムの所持数、そしてジョーカーと仲間のペルソナの HP・SP・レベル・経験値・能力値・特性・スキル。ジョーカーの空き枠にペルソナを追加したり、好きなペルソナを全書に登録したりできます
+
+Game screen: yen, difficulty, every item by name, the Personas you carry and the compendium, each party member's level, stats and skills, the three social stats and every Social Link rank. Also opens Episode Aigis saves
+= ゲーム画面: 円、難易度、すべてのアイテム、所持ペルソナとペルソナ全書、パーティメンバーそれぞれのレベル・能力値・スキル、3 つの人間パラメータ、すべてのコミュのランク。Episode Aigis のセーブも開けます
+
+Yen, difficulty, items, Personas and the compendium, party levels, stats and skills, social stats and Social Link ranks.
+= 円、難易度、アイテム、ペルソナとペルソナ全書、仲間のレベル・能力値・スキル、人間パラメータ、コミュのランク。
+
+Level and stats
+= レベルと能力値
+
+Personas and skills
+= ペルソナとスキル
+
+Social Links and stats
+= コミュと人間パラメータ
+
+Event items
+= イベントアイテム
+
+Merciless
+= MANIAC
+
+Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills. DLC Personas are listed once the save has them.
+= どの枠（空きも可）でもペルソナを選ぶと、そのペルソナ本来のレベル・能力値・スキルで入ります。DLC のペルソナは、セーブが持っている場合だけ一覧に出ます。
+
+Points in each stat. The top rank needs 230 in Academics, 100 in Charm and 80 in Courage.
+= 各パラメータのポイント。最高ランクには学識 230、魅力 100、勇気 80 が必要です。
+
+Only the links you have started are listed. Raising a rank skips its scenes.
+= 始まっているコミュだけが表示されます。ランクを上げると、そのイベントは見られません。
+
+How many of each item you carry, up to 99. Costumes are 0 or 1. Event items are shown, not changed.
+= 各アイテムの所持数（最大 99）。コスチュームは 0 か 1 です。イベントアイテムは表示のみです。
+
+Yen, level, social stats, Social Link ranks, items, Personas and the compendium, and the party's levels, stats and skills. Keep the .binslot file beside it, as saving updates both.
+= 円、レベル、人間パラメータ、コミュのランク、アイテム、ペルソナとペルソナ全書、仲間のレベル・能力値・スキル。.binslot ファイルは同じ場所に置いてください。保存時に両方が更新されます。
+
+Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills.
+= どの枠（空きも可）でもペルソナを選ぶと、そのペルソナ本来のレベル・能力値・スキルで入ります。
+
+Friends who haven't joined yet are listed too. The game may set them again when they join.
+= まだ加入していない仲間も表示されます。加入時にゲームが値を設定し直すことがあります。
+
+Only the links you have started are listed. The ranks the story raises are shown, not changed. Raising a rank skips its scenes.
+= 始まっているコミュだけが表示されます。物語で上がるランクは表示のみです。ランクを上げると、そのイベントは見られません。
+
+Game screen: yen, social stats, Social Link ranks, every item by name, the Personas you carry and the compendium, and each party member's level, stats and skills
+= ゲーム画面: 円、人間パラメータ、コミュのランク、名前つきの全アイテム、所持ペルソナとペルソナ全書、仲間それぞれのレベル・能力値・スキル
+
+Ailment remedies
+= 状態異常の回復薬
+
+Cooking ingredients
+= 料理の材料
+
+Game screen: money, Persona points and BOND points, every item by name, the party's levels and skills, and the Personas you carry with the compendium, for each save slot
+= ゲーム画面：セーブスロットごとに、所持金、ペルソナポイント、BONDポイント、名前つきの全アイテム、仲間のレベルとスキル、所持ペルソナとペルソナ全書
+
+How many of each item you carry, up to 99. Equipped gear isn't counted.
+= 各アイテムの所持数です（最大99）。装備中のものは数に入りません。
+
+Level and skills
+= レベルとスキル
+
+Money, items, the party's levels and skills, and the Personas you carry, for each save slot.
+= セーブスロットごとの所持金、アイテム、仲間のレベルとスキル、所持ペルソナ。
+
+Persona 5 Strikers
+= ペルソナ5 スクランブル
+
+Persona 5 Strikers save
+= Persona 5 Strikers のセーブ
+
+Persona points
+= ペルソナポイント
+
+Personas you carry
+= 所持ペルソナ
+
+Save slot {0}
+= セーブスロット{0}
+
+Setting a level also sets the experience it starts at. Futaba always has the protagonist's level.
+= レベルを変えると、経験値もそのレベルの開始値になります。双葉のレベルは常に主人公と同じです。
+
+Setting a level also sets the experience it starts at. Skills fill up from the first slot, and only the last one can be removed.
+= レベルを変えると、経験値もそのレベルの開始値になります。スキルは最初の枠から順に埋まり、外せるのは最後のものだけです。
+
+Unspent BOND points
+= 未使用のBONDポイント
+
+Pick a Persona in the empty place to add it, or None to let the last one go. The one in use has to stay.
+= 空きの枠でペルソナを選ぶと追加され、最後の枠で「なし」を選ぶと手放します。使用中のペルソナは外せません。
+
+Nothing was saved: an unticked change can't be put back while another one stays. Untick both, or use Undo.
+= 保存していません：チェックを外した変更は、ほかの変更が残っていると元に戻せません。両方のチェックを外すか、「元に戻す」を使ってください。
+
 # src/game_ui/ffpr.rs, src/formats.rs
 
 The Sims 4 save: the file grows when you save. Close the game first.
@@ -3566,9 +3695,6 @@ Each character's health, attack, defence, special bars and skill slots (a level-
 
 Beli and the quantity of every coin you already own (by coin id). The object checksums are updated when you save.
 = ベリーと、すでに所持している各コインの数量（コインID別）。保存時にオブジェクトのチェックサムが更新されます。
-
-For each save slot: money, Persona points, BOND points and the stacks you already hold of consumables, cooking ingredients, incenses, remedies and skill cards. The checksum is updated when you save.
-= 各セーブスロットの、お金、ペルソナポイント、BONDポイントと、すでに持っている消耗品、料理の材料、お香、状態異常の薬、スキルカードのスタック。保存時にチェックサムが更新されます。
 
 Each custom character's level, experience, attribute points and the six attributes (up to 100). The save has no checksum we know of.
 = 各カスタムキャラクターのレベル、経験値、アトリビュートポイントと6つのアトリビュート（最大100）。このセーブには既知のチェックサムはありません。
@@ -11871,7 +11997,6 @@ The maximum before items and bonuses; the game adds those on top
 The names are the game's own variables; hover over a section's flag to guess what it does, or leave the rest alone.
 = 名前はゲーム独自の変数です。各セクションのフラグにカーソルを合わせて役割を推測するか、それ以外は触らないでください。
 
-
 The number is the entry's id in the game's database (the order of the list in the editor, starting at 1). Most games cap a stack at 99.
 = この数字はゲームのデータベースにおけるエントリのIDです(エディタ内のリスト順で、1から始まります)。ほとんどのゲームでスタックの上限は99です。
 
@@ -11934,9 +12059,6 @@ These are the current amounts; the most a character can have comes from its armo
 
 These are the game's own variable names; values inside characters or other objects are shown as name.value. Each save keeps its own copy; the Values tab also shows lists.
 = ゲーム独自の変数名です。キャラクターなどのオブジェクト内の値はname.valueの形式で表示されます。各セーブに独自のコピーがあり、「値」タブにはリストも表示されます。
-
-These are the points behind each stat's rank. The level follows the experience when the game loads it, so change both together.
-= 各ステータスのランクの元になるポイントです。レベルはゲームの読み込み時に経験値から決まるため、両方を一緒に変更してください。
 
 Thirst
 = 渇き
@@ -13480,9 +13602,6 @@ Aeonian Butterfly
 Aeons
 = Aeons
 
-Aigis
-= アイギス
-
 Aim
 = エイム
 
@@ -13491,9 +13610,6 @@ Air experience
 
 Akechi
 = 明智
-
-Akihiko
-= 明彦
 
 Albinauric Bloodclot
 = Albinauric Bloodclot
@@ -14473,9 +14589,6 @@ Fusion
 Futaba
 = Futaba
 
-Fuuka
-= Fuuka
-
 GREED
 = 強欲
 
@@ -14830,17 +14943,11 @@ Joni's Blessing
 Junk
 = ガラクタ
 
-Junpei
-= Junpei
-
 KILLS
 = KILLS
 
 Kasumi
 = Kasumi
-
-Ken
-= Ken
 
 Kenshi save
 = Kenshi のセーブ
@@ -14883,9 +14990,6 @@ Known recipes
 
 Knuts
 = Knuts
-
-Koromaru
-= Koromaru
 
 Kratos
 = Kratos
@@ -15140,9 +15244,6 @@ Miquella's Lily
 
 Miranda Powder
 = Miranda Powder
-
-Mitsuru
-= Mitsuru
 
 Mobility
 = 機動力
@@ -15704,9 +15805,6 @@ Shell Shards
 
 Shepard
 = Shepard
-
-Shinjiro
-= Shinjiro
 
 Ship speed
 = 船の速度
@@ -16388,9 +16486,6 @@ Yggdrasil's Dew
 
 Your squad
 = あなたの分隊
-
-Yukari
-= Yukari
 
 Yuna
 = Yuna
@@ -28483,9 +28578,6 @@ Game screen: for each of the three slots the treasures you hold, the medals and 
 Game screen: for each player slot the best time of all twenty missions on every difficulty, all cheats and the control options. The slot's Rare sum is made again on save. Checked on public saves
 = ゲーム画面: 各プレイヤースロットの、すべての難易度における 20 ミッション全部のベストタイム、すべてのチート、操作オプション。スロットの Rare 合計値は保存時に作り直されます。公開セーブで確認済みですが
 
-Game screen: for each save slot, money, Persona points, BOND points and the consumable, cooking, incense, remedy and skill-card stacks you hold. The encrypted save is opened and its checksum kept right. Checked on a public save
-= ゲーム画面: 各セーブスロットの所持金、ペルソナポイント、BOND ポイント、所持している消耗品、料理、お香、治療薬、スキルカードのスタック。暗号化されたセーブを開き、チェックサムを正しく保ちます。公開セーブで確認済みですが
-
 Game screen: for each slot health (in quarter hearts), magic, rupees, the equipment and wallet, every item, bag and quantity, the figurines, the dungeons' maps, compasses and keys, the songs and quest items and the events (Big Octos, mini-games, postbox and more). Opens the .gci of the NTSC, PAL, Japanese and Korean discs; the sum is made again and the sword, shield and bracelet flags follow the equipment you pick. The heart piece flags, day time and map location are left out. Checked on public saves
 = ゲーム画面: 各スロットの体力 (ハート 1/4 単位)、魔力、ルピー、装備とお財布、すべてのアイテム、バッグ、数量、フィギュア、ダンジョンのマップ、コンパス、鍵、歌とクエストアイテム、イベント (Big Octo、ミニゲーム、ポストなど)。NTSC、PAL、日本版、韓国版ディスクの .gci を開きます。合計値は作り直され、剣、盾、ブレスレットのフラグは選んだ装備に合わせて変わります。ハートのかけらのフラグ、時刻、マップ上の位置は対象外です。公開セーブで確認済みですが
 
@@ -29076,9 +29168,6 @@ Game screen: which campaign missions are marked complete. Checked on a public sa
 
 Game screen: wrenches, wrenches spent, difficulty, class, player level and the run statistics. Plain Unreal GVAS; checked on a public save
 = ゲーム画面: レンチ、使用済みのレンチ、難易度、クラス、プレイヤーレベル、ランの統計。プレーンな Unreal GVAS です。公開セーブで確認済みですが
-
-Game screen: yen, each party member's level, experience, HP and SP, the three social stats and every Social Link rank. Opens Steam saves (decrypted and re-encrypted for you). Checked on public sample saves
-= ゲーム画面: 円、各パーティメンバーのレベル、経験値、HP、SP、3 つの社会ステータス、すべてのソーシャルリンクのランク。Steam のセーブを開きます (自動で復号し、再び暗号化します)。公開サンプルのセーブで確認済みですが
 
 Game screen: your PMC's level, experience, skills, trader standing, health and the roubles, dollars and euros stacks in the stash. The profile is a plain JSON file. Checked on a public profile
 = ゲーム画面: PMC のレベル、経験値、スキル、トレーダーとの評価、体力、保管庫内のルーブル、ドル、ユーロのスタック。プロフィールはプレーンな JSON ファイルです。公開プロフィールで確認済みですが
@@ -30167,7 +30256,6 @@ YoRHa
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = キャラクターファイルです。セーブフォルダーではゲームは .sav からプレイヤーを読み込むため、そちらを開いてください（player.bic も一緒に更新されます）。
 
-
 Alyx as saved in the current map. The save's description in the game's Load menu (its health, resin and ammo) is written when the game saves, so it shows the old numbers until you save again.
 = 現在のマップに保存されている Alyx。ゲームのロードメニューに出るセーブの説明（体力、レジン、弾薬）はゲームが保存するときに書き込まれるため、再度保存するまで古い数値のままです。
 
@@ -30522,12 +30610,8 @@ XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources,
 YAML: saving rewrites the file, so comments and custom formatting are not kept.
 = YAML：保存するとファイルが書き直されるため、コメントや独自の書式は保持されません。
 
-
 Yen, level, experience, social stats, the Persona slots in use and every item count. The matching .BINslot file's checksum is updated when you save. Key items are left out (the game needs a flag as well).
 = 円、レベル、経験値、社会ステータス、使用中のペルソナスロット、すべてのアイテム数。対応する .BINslot ファイルのチェックサムは保存時に更新されます。キーアイテムは除外されています（ゲームにはフラグも必要です）。
-
-Yen, party HP, SP, level and experience, social stats and Social Link ranks. A value the game left at zero has no record in the file and is not listed.
-= 円、パーティの HP、SP、レベル、経験値、社会ステータス、コープランク。ゲームがゼロのままにしている値はファイルにレコードがなく、一覧に表示されません。
 
 pifo.ifo: the player as this auto-save keeps it (the game loads the player from here).
 = pifo.ifo：このオートセーブが保持するプレイヤー（ゲームはここからプレイヤーを読み込みます）。
@@ -37798,7 +37882,6 @@ Profile.pro in the profile's folder in the game's install folder (Profiles\<name
 Game screen: the money kept in each of the four save slots of a profile (a plain binary file, changed in place). Checked on a public profile
 = ゲーム画面：プロフィールの4つのセーブスロットそれぞれの所持金（単純なバイナリファイル、その場で変更）。公開プロフィールで確認済み
 
-
 This farm took the Joja route (it has a JojaMart membership), so the Community Center bundles are not in play. Completing them here would mix the two routes, so it is turned off.
 = この牧場はJojaルートを選んでいます(JojaMartの会員です)。そのため公民館のバンドルは使われません。ここで完成させると2つのルートが混ざるため、無効になっています。
 
@@ -38462,12 +38545,6 @@ Skill {0}
 Personas, traits and skills
 = ペルソナ・特性・スキル
 
-Changing a Persona's name leaves its level, stats, skills and trait as they are: set those as well. Names, skills and traits come from the game's own tables.
-= ペルソナを変更しても、レベル・能力値・スキル・特性はそのままです。必要に応じて個別に設定してください。名前・スキル・特性はゲーム自身のデータ表に基づきます。
-
-Game screen: money, social stats, Confidant ranks and the count of every item by name, and for Joker and each party member the HP, SP, levels, experience and stats of their Personas, with each Persona, its trait and its eight skills chosen by name from lists (Joker's own Personas included). The encrypted, compressed save is opened and packed again with its checksums kept right. Checked on public saves
-= ゲーム画面：お金、パラメータ、コープのランク、各アイテムの所持数（名前付き）と、ジョーカーおよび各仲間のペルソナのHP・SP・レベル・経験値・能力値。ペルソナ本体・特性・8つのスキルを一覧から名前で選べます（ジョーカー自身のペルソナを含む）。暗号化・圧縮されたセーブを開き
-
 # src/game_ui/screens2.rs (Diablo II items)
 Where
 = 場所
@@ -38651,7 +38728,6 @@ Training manuals
 
 Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up.
 = ゲーム画面：お金、名声、インベントリの各タブのアイテム所持数を名前で表示（タブごとの「すべて最大に」ボタン付き、重要アイテムには使いません）、および勇気・知識・統率の動機づけポイント。セーブの暗号化は解除され、元に戻されます。名声は階級とスキル容量だけを変え、本当の階級アップの報酬は付与されません。
-
 
 # src/game_ui/stellaris.rs
 
@@ -38838,14 +38914,8 @@ Personas
 {0} weapons
 = {0}の武器
 
-Level and experience aren't worked out from each other, so change both. A Persona's skills are the eight it has learned now; the game still teaches it the rest as it levels.
-= レベルと経験値は互いに自動計算されないため、両方を変更してください。ペルソナのスキルは現在覚えている8つで、レベルが上がるとゲームが残りを覚えさせます。
-
 The count of each item you can carry, from 0 to 99. Key items are left out.
 = 所持できる各アイテムの数(0〜99)。キーアイテムは含まれません。
-
-Yen, level, experience, social stats, the Persona slots in use (level, experience, stats, skills) and the item counts. The matching .binslot file's checksum is updated when you save. Key items are left out.
-= 円、レベル、経験値、社会ステータス、使用中のペルソナ枠(レベル、経験値、ステータス、スキル)、アイテム数。保存時に対応する.binslotファイルのチェックサムが更新されます。キーアイテムは含まれません。
 
 # src/game_ui/stellaris.rs
 
@@ -38921,7 +38991,6 @@ Add this body to the system
 {0} deposits
 = 資源 {0} 件
 
-
 # src/game_ui/stellaris.rs
 
 Add a deposit
@@ -38945,12 +39014,10 @@ New: {0}
 Type a new name; it is kept when you leave the field.
 = 新しい名前を入力してください。欄を離れると反映されます。
 
-
 # src/game_ui/stellaris.rs
 
 Body:
 = 天体:
-
 
 # src/game_ui/stellaris.rs
 
@@ -38971,7 +39038,6 @@ Cut when you save
 
 Keep this hyperlane
 = このハイパーレーンを残す
-
 
 # src/game_ui/stellaris.rs
 
@@ -39004,7 +39070,6 @@ A colony is offered planet features only: resource deposits are mined from orbit
 
 Resource deposits are mined from orbit; planet features work once the body is colonised.
 = 資源は軌道上から採掘されます。惑星の特徴は天体に植民すると効果を発揮します。
-
 
 # src/game_ui/stellaris.rs
 
@@ -39040,7 +39105,6 @@ A new system is written with its star when you save; open the save again to add 
 
 New systems
 = 新しい星系
-
 
 # src/game_ui/stellaris.rs
 
@@ -39140,7 +39204,6 @@ Weapon skins
 
 Weapon trinkets
 = 武器トリンケット
-
 
 # src/game_ui/stellaris.rs
 
@@ -39409,7 +39472,6 @@ This file should hold JSON but couldn't be read as JSON (line {0}, column {1}), 
 Missing a game?
 = ゲームが見つかりませんか？
 
-
 # src/formats.rs (notes about games' saves), src/app/home.rs, src/app/palette.rs
 
 No saves were found in the usual places on this computer. If your game keeps them somewhere else, use Open a file… above.
@@ -39597,7 +39659,6 @@ This is an encrypted Capcom (RE Engine) save, but none of the Steam accounts on 
 
 This save is packed with a compression library that this program doesn't include, and none was found on this computer. It is found automatically when a game that uses it is installed (for example Sekiro or Telltale games); or open the save on a computer that has one.
 = このセーブは、このプログラムに含まれていない圧縮ライブラリでパックされており、このコンピューターにも見つかりませんでした。それを使うゲーム（例：SEKIRO や Telltale のゲーム）がインストールされていれば自動で見つかります。または、ライブラリのあるコンピューターでセーブを開いてください。
-
 
 Game screen: gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The save's gzip blocks are unpacked and packed again with the header and preview kept. Checked on public late-game saves
 = ゲーム画面：主人公と各仲間のゴールド、経験値、属性レベル、スキルポイント、パーティと主人公の所持品のスタック数。セーブのgzipブロックは展開して再び圧縮され、ヘッダーとプレビューはそのまま残ります。公開されている終盤のセーブで確認済み
@@ -39805,9 +39866,6 @@ How many of each item you carry (up to 99; outfits 0 or 1). Key items are shown,
 Only Confidants already met are listed. Ranks go to 10; ranks the story raises (Igor, Morgana, Caroline and Justine, Mishima, Yoshida and Sae) are shown, not changed. Raising a rank skips its scenes and the abilities they give may not unlock.
 = すでに出会ったコープのみ表示します。ランクは 10 まで。物語で上がるランク（イゴール、モルガナ、カロリーヌ＆ジュスティーヌ、三島、吉田、冴）は表示のみで変更しません。ランクを上げるとそのイベントは飛ばされ、得られる能力が解放されないことがあります。
 
-Money, social stats, Confidant ranks, item counts, and HP, SP, levels, experience and Persona stats for the Phantom Thieves (a party member's level is their Persona's).
-= 所持金、パラメータ、コープのランク、アイテムの所持数、そして怪盗団の HP・SP・レベル・経験値・ペルソナのステータス（仲間のレベルはそのペルソナのレベルです）。
-
 # src/game_ui/fallout3nv.rs
 
 Apparel
@@ -39985,7 +40043,6 @@ The game's settings and its civilisations. Each civilisation can be handed to a 
 Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
 = 文明を人間か AI に任せる、手番を変える(ホットシートやクラウド対戦で誰かが抜けたとき)、またはゴールドを設定できます。信仰・都市・ユニットはセーブの圧縮部分にあり、まだ解析されていません。
 
-
 Game screen: amrita, gold, the seven attributes, and every item by name: the counts of consumables and materials can be changed, gear is listed with its level. The save is decrypted, its checksum made again and encrypted again. Edit offline only. Checked on a public save
 = ゲーム画面: アムリタ、金、7つの能力値、すべてのアイテムを名前で表示。消費アイテムと素材の数を変更でき、装備はレベル付きで一覧表示されます。セーブは復号され、チェックサムを作り直して再び暗号化されます。オフラインでのみ編集してください。公開セーブで確認済み
 
@@ -40044,7 +40101,6 @@ Gold, skills and the number of each carried item can be changed. Perks can't be 
 
 Skills can be changed. Items, gold and perks can't be read in this save.
 = スキルを変更できます。このセーブではアイテム、ゴールド、パークを読み取れません。
-
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves
 = ゲーム画面：ギル、ストーリーの進行とトリプルトライアドの戦績、パーティの経験値・HP・能力ボーナス、所持している全ての魔法、ガーディアンフォース、バッグ、トリプルトライアドのカード（2000年のPC版のセーブにも対応）。セーブは展開して再びパックされ、CRCも書き直されます。公開セーブで確認済みで
@@ -40133,7 +40189,6 @@ Each character can hold only their own weapons.
 The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
 = 所持しているマテリアとそのAP。16,777,215はマスター済みを示します。空きの欄で種類を選ぶとマテリアを追加できます(マスター済みで始まります。必要ならAPを下げてください)。
 
-
 # src/game_ui/survival.rs (Valheim unlocks)
 Biomes
 = バイオーム
@@ -40207,7 +40262,6 @@ A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam 
 Company
 = 会社
 
-
 # src/game_ui/octopath.rs
 
 Job skills
@@ -40273,7 +40327,6 @@ Supers owned
 
 The game's own markers for bosses beaten, shop items unlocked and helpers met. A ticked flag is in the save. Unticking one makes the game treat it as not yet reached, and ticking one the game would only set itself later can skip a scene, so change them only when you know what a flag does.
 = 倒したボス、アンロックしたショップのアイテム、出会った協力者についてゲーム自身が使う目印です。チェックの入ったフラグはセーブに入っています。外すとゲームは未到達として扱い、本来はあとでゲームが立てるフラグを入れると場面が飛ぶことがあるので、フラグの働きが分かる場合だけ変更してください。
-
 
 Weapons owned
 = 所持ウェポン
@@ -40488,7 +40541,6 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = スキル{0}のレベル
-
 
 # src/game_ui/ffpr.rs
 
@@ -41059,10 +41111,8 @@ Line {0}, column {1}: {2}
 Dye colour
 = 染色
 
-
 Enchantment level
 = エンチャントレベル
-
 
 Default colour
 = 元の色
@@ -41123,7 +41173,6 @@ Block up
 
 Block up plus
 = ガード性能アップ+
-
 
 Fragments
 = フラグメント

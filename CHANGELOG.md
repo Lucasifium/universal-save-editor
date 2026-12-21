@@ -13,6 +13,10 @@
 - Voidtrain: new screen for research points, ammo and the backpack.
 - Content Warning: new screen for money, the day and the quota.
 - The Ascent: new screen for credits, skill points, components and skills.
+- Persona 5 Royal: add Personas to Joker's empty slots and register any Persona in the compendium. Skill, weapon, gun and accessory names now match the game.
+- Persona 4 Golden: edit the party's levels, stats and skills, Social Link ranks and the compendium, and add new Personas. Setting a level sets its experience too.
+- Persona 3 Reload: edit items, difficulty, Personas and their skills, party stats and the compendium. Episode Aigis saves open too. Ken and Koromaru are no longer swapped.
+- Persona 5 Strikers: add any item, change the party's levels and skills, carry new Personas and fill the compendium.
 - Monster Hunter Rise: add items and charms, fill the pouch, upgrade armour and max crafting materials. Sunbreak items now show by name.
 - Monster Hunter Wilds: add items and decorations, and edit the item pouch.
 - Monster Hunter: World (saves from before Iceborne): edit the item and ammo pouches.

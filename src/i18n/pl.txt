@@ -1109,6 +1109,135 @@ Zone Krill
 Zone Leth
 = Strefa Leth
 
+Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
+= Pieniądze, cechy społeczne, rangi powierników, przedmioty, Persony Jokera i kompendium oraz poziom, statystyki i umiejętności każdego z Phantom Thieves.
+
+Compendium
+= Kompendium
+
+Compendium ({0} of {1})
+= Kompendium ({0} z {1})
+
+e.g. Jack Frost
+= np. Jack Frost
+
+Register every Persona
+= Zarejestruj wszystkie Persony
+
+Every Persona is already registered.
+= Wszystkie Persony są już zarejestrowane.
+
+Fills the compendium. Personas you already have there keep their level and skills.
+= Uzupełnia kompendium. Persony, które już tam są, zachowują poziom i umiejętności.
+
+Click a Persona to register it as it starts out, ready to summon from the compendium. The ones already registered stay as they are.
+= Kliknij Personę, aby zarejestrować ją w początkowej postaci i móc ją przywołać z kompendium. Już zarejestrowane zostają bez zmian.
+
+Pick a Persona for one of Joker's slots, empty ones included, and it arrives as it starts out: level, stats, trait and skills. For the others only the name changes.
+= Wybierz Personę do miejsca Jokera, także pustego, a pojawi się w początkowej postaci: z poziomem, statystykami, cechą i umiejętnościami. U pozostałych zmienia się tylko nazwa.
+
+Setting a level also sets the experience it starts at. Stats stay as they are.
+= Zmiana poziomu ustawia też doświadczenie, od którego się zaczyna. Statystyki zostają bez zmian.
+
+Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium
+= Ekran gry: pieniądze, cechy społeczne, rangi powierników i liczba każdego przedmiotu według nazwy oraz PŻ, PU, poziom, doświadczenie, statystyki, cecha i umiejętności Person Jokera i każdego członka drużyny. Dodawaj Persony do pustych miejsc Jokera i rejestruj dowolne w kompendium
+
+Game screen: yen, difficulty, every item by name, the Personas you carry and the compendium, each party member's level, stats and skills, the three social stats and every Social Link rank. Also opens Episode Aigis saves
+= Ekran gry: jeny, poziom trudności, każdy przedmiot według nazwy, noszone Persony i kompendium, poziom, statystyki i umiejętności każdego członka drużyny, trzy statystyki społeczne i ranga każdej więzi społecznej. Otwiera też zapisy Episode Aigis
+
+Yen, difficulty, items, Personas and the compendium, party levels, stats and skills, social stats and Social Link ranks.
+= Jeny, poziom trudności, przedmioty, Persony i kompendium, poziomy, statystyki i umiejętności drużyny, statystyki społeczne i rangi więzi społecznych.
+
+Level and stats
+= Poziom i statystyki
+
+Personas and skills
+= Persony i umiejętności
+
+Social Links and stats
+= Więzi i statystyki społeczne
+
+Event items
+= Przedmioty wydarzeń
+
+Merciless
+= Bezlitosny
+
+Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills. DLC Personas are listed once the save has them.
+= Wybierz Personę do dowolnego miejsca, także pustego, a pojawi się w początkowej postaci, z własnym poziomem, statystykami i umiejętnościami. Persony z DLC są na liście, gdy zapis już je ma.
+
+Points in each stat. The top rank needs 230 in Academics, 100 in Charm and 80 in Courage.
+= Punkty każdej statystyki. Najwyższa ranga wymaga 230 w wiedzy akademickiej, 100 w uroku i 80 w męstwie.
+
+Only the links you have started are listed. Raising a rank skips its scenes.
+= Na liście są tylko rozpoczęte więzi. Podniesienie rangi pomija jej sceny.
+
+How many of each item you carry, up to 99. Costumes are 0 or 1. Event items are shown, not changed.
+= Ile masz każdego przedmiotu, do 99. Stroje mają 0 lub 1. Przedmioty wydarzeń są tylko pokazywane.
+
+Yen, level, social stats, Social Link ranks, items, Personas and the compendium, and the party's levels, stats and skills. Keep the .binslot file beside it, as saving updates both.
+= Jeny, poziom, statystyki społeczne, rangi więzi społecznych, przedmioty, Persony i kompendium oraz poziomy, statystyki i umiejętności drużyny. Zostaw plik .binslot obok zapisu, bo zapisywanie aktualizuje oba.
+
+Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills.
+= Wybierz Personę do dowolnego miejsca, także pustego, a pojawi się w początkowej postaci, z własnym poziomem, statystykami i umiejętnościami.
+
+Friends who haven't joined yet are listed too. The game may set them again when they join.
+= Na liście są też przyjaciele, którzy jeszcze nie dołączyli. Gra może ustawić ich wartości od nowa, gdy dołączą.
+
+Only the links you have started are listed. The ranks the story raises are shown, not changed. Raising a rank skips its scenes.
+= Na liście są tylko rozpoczęte więzi. Rangi podnoszone przez fabułę są pokazane, nie zmieniane. Podniesienie rangi pomija jej sceny.
+
+Game screen: yen, social stats, Social Link ranks, every item by name, the Personas you carry and the compendium, and each party member's level, stats and skills
+= Ekran gry: jeny, statystyki społeczne, rangi więzi społecznych, każdy przedmiot z nazwy, noszone Persony i kompendium oraz poziom, statystyki i umiejętności każdego członka drużyny
+
+Ailment remedies
+= Leki na stany
+
+Cooking ingredients
+= Składniki do gotowania
+
+Game screen: money, Persona points and BOND points, every item by name, the party's levels and skills, and the Personas you carry with the compendium, for each save slot
+= Ekran gry: dla każdego slotu zapisu pieniądze, punkty Person i punkty BOND, wszystkie przedmioty z nazwami, poziomy i umiejętności drużyny oraz posiadane Persony i kompendium
+
+How many of each item you carry, up to 99. Equipped gear isn't counted.
+= Ile masz każdego przedmiotu, do 99. Założony ekwipunek się nie liczy.
+
+Level and skills
+= Poziom i umiejętności
+
+Money, items, the party's levels and skills, and the Personas you carry, for each save slot.
+= Pieniądze, przedmioty, poziomy i umiejętności drużyny oraz posiadane Persony, dla każdego slotu zapisu.
+
+Persona 5 Strikers
+= Persona 5 Strikers
+
+Persona 5 Strikers save
+= Zapis Persona 5 Strikers
+
+Persona points
+= Punkty Person
+
+Personas you carry
+= Posiadane Persony
+
+Save slot {0}
+= Slot zapisu {0}
+
+Setting a level also sets the experience it starts at. Futaba always has the protagonist's level.
+= Zmiana poziomu ustawia też doświadczenie, od którego się zaczyna. Futaba ma zawsze poziom protagonisty.
+
+Setting a level also sets the experience it starts at. Skills fill up from the first slot, and only the last one can be removed.
+= Zmiana poziomu ustawia też doświadczenie, od którego się zaczyna. Umiejętności zapełniają miejsca po kolei i tylko ostatnią można usunąć.
+
+Unspent BOND points
+= Niewydane punkty BOND
+
+Pick a Persona in the empty place to add it, or None to let the last one go. The one in use has to stay.
+= Wybierz Personę w pustym miejscu, aby ją dodać, albo Brak, aby pozbyć się ostatniej. Używana Persona musi zostać.
+
+Nothing was saved: an unticked change can't be put back while another one stays. Untick both, or use Undo.
+= Nic nie zapisano: odznaczonej zmiany nie da się cofnąć, dopóki inna zostaje. Odznacz obie albo użyj Cofnij.
+
 # src/game_ui/ffpr.rs, src/formats.rs
 
 The Sims 4 save: the file grows when you save. Close the game first.
@@ -3566,9 +3695,6 @@ Each character's health, attack, defence, special bars and skill slots (a level-
 
 Beli and the quantity of every coin you already own (by coin id). The object checksums are updated when you save.
 = Beli oraz ilość każdej monety, którą już posiadasz (według identyfikatora monety). Sumy kontrolne obiektów są aktualizowane przy zapisie.
-
-For each save slot: money, Persona points, BOND points and the stacks you already hold of consumables, cooking ingredients, incenses, remedies and skill cards. The checksum is updated when you save.
-= Dla każdego slotu zapisu: pieniądze, punkty Persony, punkty BOND oraz zapasy, które już posiadasz: materiały zużywalne, składniki do gotowania, kadzidła, lekarstwa i karty umiejętności. Suma kontrolna jest aktualizowana przy zapisie.
 
 Each custom character's level, experience, attribute points and the six attributes (up to 100). The save has no checksum we know of.
 = Poziom, doświadczenie, punkty atrybutów i sześć atrybutów (do 100) każdej własnej postaci. Zapis nie ma żadnej znanej nam sumy kontrolnej.
@@ -11777,7 +11903,6 @@ The maximum before items and bonuses; the game adds those on top
 The names are the game's own variables; hover over a section's flag to guess what it does, or leave the rest alone.
 = Nazwy to własne zmienne gry; najedź na flagę sekcji, aby zgadnąć, do czego służy, albo zostaw resztę w spokoju.
 
-
 The number is the entry's id in the game's database (the order of the list in the editor, starting at 1). Most games cap a stack at 99.
 = Liczba to identyfikator wpisu w bazie danych gry (kolejność na liście w edytorze, od 1). Większość gier ogranicza stos do 99.
 
@@ -11840,9 +11965,6 @@ These are the current amounts; the most a character can have comes from its armo
 
 These are the game's own variable names; values inside characters or other objects are shown as name.value. Each save keeps its own copy; the Values tab also shows lists.
 = To własne nazwy zmiennych gry; wartości wewnątrz postaci lub innych obiektów są pokazane jako nazwa.wartość. Każdy zapis ma własną kopię; karta Wartości pokazuje także listy.
-
-These are the points behind each stat's rank. The level follows the experience when the game loads it, so change both together.
-= To punkty stojące za rangą każdej statystyki. Poziom wynika z doświadczenia przy wczytywaniu przez grę, więc zmień oba razem.
 
 Thirst
 = Pragnienie
@@ -13383,9 +13505,6 @@ Aeonian Butterfly
 Aeons
 = Eony
 
-Aigis
-= Aigis
-
 Aim
 = Celność
 
@@ -13394,9 +13513,6 @@ Air experience
 
 Akechi
 = Akechi
-
-Akihiko
-= Akihiko
 
 Albinauric Bloodclot
 = Albinauric Bloodclot
@@ -14376,9 +14492,6 @@ Fusion
 Futaba
 = Futaba
 
-Fuuka
-= Fuuka
-
 GREED
 = CHCIWOŚĆ
 
@@ -14741,17 +14854,11 @@ Joni's Blessing
 Junk
 = Śmieci
 
-Junpei
-= Junpei
-
 KILLS
 = ZABÓJSTWA
 
 Kasumi
 = Kasumi
-
-Ken
-= Ken
 
 Kenshi save
 = Zapis Kenshi
@@ -14794,9 +14901,6 @@ Known recipes
 
 Knuts
 = Knuts
-
-Koromaru
-= Koromaru
 
 Kratos
 = Kratos
@@ -15037,9 +15141,6 @@ Miquella's Lily
 
 Miranda Powder
 = Miranda Powder
-
-Mitsuru
-= Mitsuru
 
 Mobility
 = Mobilność
@@ -15601,9 +15702,6 @@ Shell Shards
 
 Shepard
 = Shepard
-
-Shinjiro
-= Shinjiro
 
 Ship speed
 = Prędkość statku
@@ -16285,9 +16383,6 @@ Yggdrasil's Dew
 
 Your squad
 = Twój oddział
-
-Yukari
-= Yukari
 
 Yuna
 = Yuna
@@ -28392,9 +28487,6 @@ Game screen: for each of the three slots the treasures you hold, the medals and 
 Game screen: for each player slot the best time of all twenty missions on every difficulty, all cheats and the control options. The slot's Rare sum is made again on save. Checked on public saves
 = Ekran gry: dla każdego slotu gracza najlepszy czas wszystkich dwudziestu misji na każdym poziomie trudności, wszystkie kody i opcje sterowania. Suma Rare slotu jest wyliczana ponownie przy zapisie. Sprawdzono na publicznych zapisach
 
-Game screen: for each save slot, money, Persona points, BOND points and the consumable, cooking, incense, remedy and skill-card stacks you hold. The encrypted save is opened and its checksum kept right. Checked on a public save
-= Ekran gry: dla każdego slotu zapisu pieniądze, punkty Persony, punkty BOND oraz posiadane stosy materiałów zużywalnych, gotowania, kadzideł, środków leczniczych i kart umiejętności. Zaszyfrowany zapis jest otwierany, a jego suma kontrolna pozostaje poprawna. Sprawdzono na publicznym zapisie
-
 Game screen: for each slot health (in quarter hearts), magic, rupees, the equipment and wallet, every item, bag and quantity, the figurines, the dungeons' maps, compasses and keys, the songs and quest items and the events (Big Octos, mini-games, postbox and more). Opens the .gci of the NTSC, PAL, Japanese and Korean discs; the sum is made again and the sword, shield and bracelet flags follow the equipment you pick. The heart piece flags, day time and map location are left out. Checked on public saves
 = Ekran gry: dla każdego slotu zdrowie (w ćwiartkach serc), magia, rupie, wyposażenie i portfel, każdy przedmiot, torba i ilość, figurki, mapy, kompasy i klucze lochów, pieśni i przedmioty zadaniowe oraz wydarzenia (Big Octos, minigry, skrzynka pocztowa i więcej). Otwiera .gci płyt NTSC, PAL, japońskiej i koreańskiej; suma jest wyliczana ponownie, a flagi miecza, tarczy i bransolety podążają za wybranym wyposażeniem. Flagi kawałków serc, pora dnia i położenie na mapie są pominięte. Sprawdzono na publicznych zapisach
 
@@ -28985,9 +29077,6 @@ Game screen: which campaign missions are marked complete. Checked on a public sa
 
 Game screen: wrenches, wrenches spent, difficulty, class, player level and the run statistics. Plain Unreal GVAS; checked on a public save
 = Ekran gry: klucze, wydane klucze, poziom trudności, klasa, poziom gracza i statystyki przejścia. Zwykły Unreal GVAS; sprawdzono na publicznym zapisie
-
-Game screen: yen, each party member's level, experience, HP and SP, the three social stats and every Social Link rank. Opens Steam saves (decrypted and re-encrypted for you). Checked on public sample saves
-= Ekran gry: jeny, poziom, doświadczenie, HP i SP każdego członka drużyny, trzy statystyki społeczne i ranga każdego Social Linka. Otwiera zapisy Steam (odszyfrowane i ponownie zaszyfrowane za Ciebie). Sprawdzono na publicznych przykładowych zapisach
 
 Game screen: your PMC's level, experience, skills, trader standing, health and the roubles, dollars and euros stacks in the stash. The profile is a plain JSON file. Checked on a public profile
 = Ekran gry: poziom, doświadczenie, umiejętności, pozycja u handlarzy i zdrowie Twojej PMC oraz stosy rubli, dolarów i euro w skrytce. Profil to zwykły plik JSON. Sprawdzono na publicznym profilu
@@ -30439,12 +30528,8 @@ XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources,
 YAML: saving rewrites the file, so comments and custom formatting are not kept.
 = YAML: zapis przepisuje plik, więc komentarze i niestandardowe formatowanie nie są zachowywane.
 
-
 Yen, level, experience, social stats, the Persona slots in use and every item count. The matching .BINslot file's checksum is updated when you save. Key items are left out (the game needs a flag as well).
 = Jeny, poziom, doświadczenie, statystyki społeczne, używane sloty Person i ilość każdego przedmiotu. Suma kontrolna odpowiadającego pliku .BINslot jest aktualizowana przy zapisie. Przedmioty kluczowe są pominięte (gra potrzebuje też flagi).
-
-Yen, party HP, SP, level and experience, social stats and Social Link ranks. A value the game left at zero has no record in the file and is not listed.
-= Jeny, HP i SP drużyny, poziom i doświadczenie, statystyki społeczne i rangi Social Link. Wartość, którą gra pozostawiła na zero, nie ma rekordu w pliku i nie jest wymieniona.
 
 pifo.ifo: the player as this auto-save keeps it (the game loads the player from here).
 = pifo.ifo: gracz w takiej postaci, w jakiej trzyma go ten zapis automatyczny (gra wczytuje gracza stąd).
@@ -38382,12 +38467,6 @@ Skill {0}
 Personas, traits and skills
 = Persony, cechy i umiejętności
 
-Changing a Persona's name leaves its level, stats, skills and trait as they are: set those as well. Names, skills and traits come from the game's own tables.
-= Zmiana Persony nie zmienia jej poziomu, statystyk, umiejętności ani cechy: ustaw je osobno. Nazwy, umiejętności i cechy pochodzą z tabel samej gry.
-
-Game screen: money, social stats, Confidant ranks and the count of every item by name, and for Joker and each party member the HP, SP, levels, experience and stats of their Personas, with each Persona, its trait and its eight skills chosen by name from lists (Joker's own Personas included). The encrypted, compressed save is opened and packed again with its checksums kept right. Checked on public saves
-= Ekran gry: pieniądze, cechy społeczne, rangi powierników i liczba każdego przedmiotu z nazwą oraz dla Jokera i każdego członka drużyny HP, SP, poziomy, doświadczenie i statystyki ich Person, przy czym każdą Personę, jej cechę i osiem umiejętności wybiera się z list po nazwie (także własne Persony Jokera). Zaszyfrowany, skompresowany zapis jest otwierany i pakowany z powrotem z poprawnymi sumami kontrolnymi. Sprawdzone na publicznych zapisach
-
 # src/game_ui/screens2.rs (Diablo II items)
 Where
 = Miejsce
@@ -38571,7 +38650,6 @@ Training manuals
 
 Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up.
 = Ekran gry: pieniądze, rozgłos i liczba każdego przedmiotu według nazwy w zakładkach ekwipunku (z przyciskiem „Maksymalizuj wszystko” dla każdej zakładki, nigdy dla przedmiotów fabularnych) oraz punkty motywacji Odwagi, Wiedzy i Przywództwa. Szyfrowanie zapisu jest zdejmowane i zakładane z powrotem. Rozgłos zmienia tylko rangę i pojemność umiejętności, a nie nagrody prawdziwego awansu.
-
 
 # src/game_ui/stellaris.rs
 
@@ -38758,14 +38836,8 @@ Personas
 {0} weapons
 = Broń: {0}
 
-Level and experience aren't worked out from each other, so change both. A Persona's skills are the eight it has learned now; the game still teaches it the rest as it levels.
-= Poziom i doświadczenie nie są liczone jedno z drugiego, więc zmień oba. Umiejętności Persony to osiem, których właśnie się nauczyła; resztę gra uczy ją wraz z poziomem.
-
 The count of each item you can carry, from 0 to 99. Key items are left out.
 = Liczba każdego przedmiotu, który możesz nosić, od 0 do 99. Przedmioty fabularne są pominięte.
-
-Yen, level, experience, social stats, the Persona slots in use (level, experience, stats, skills) and the item counts. The matching .binslot file's checksum is updated when you save. Key items are left out.
-= Jeny, poziom, doświadczenie, statystyki społeczne, używane sloty Person (poziom, doświadczenie, statystyki, umiejętności) i liczby przedmiotów. Suma kontrolna pliku .binslot jest aktualizowana przy zapisie. Przedmioty fabularne są pominięte.
 
 # src/game_ui/stellaris.rs
 
@@ -38841,7 +38913,6 @@ Add this body to the system
 {0} deposits
 = Złoża: {0}
 
-
 # src/game_ui/stellaris.rs
 
 Add a deposit
@@ -38865,12 +38936,10 @@ New: {0}
 Type a new name; it is kept when you leave the field.
 = Wpisz nową nazwę; zostanie zachowana po opuszczeniu pola.
 
-
 # src/game_ui/stellaris.rs
 
 Body:
 = Ciało:
-
 
 # src/game_ui/stellaris.rs
 
@@ -38891,7 +38960,6 @@ Cut when you save
 
 Keep this hyperlane
 = Zachowaj ten hipertrasę
-
 
 # src/game_ui/stellaris.rs
 
@@ -38924,7 +38992,6 @@ A colony is offered planet features only: resource deposits are mined from orbit
 
 Resource deposits are mined from orbit; planet features work once the body is colonised.
 = Złoża surowców wydobywa się z orbity; cechy planety działają po skolonizowaniu ciała.
-
 
 # src/game_ui/stellaris.rs
 
@@ -38960,7 +39027,6 @@ A new system is written with its star when you save; open the save again to add 
 
 New systems
 = Nowe układy
-
 
 # src/game_ui/stellaris.rs
 
@@ -39060,7 +39126,6 @@ Weapon skins
 
 Weapon trinkets
 = Zawieszki broni
-
 
 # src/game_ui/stellaris.rs
 
@@ -39329,7 +39394,6 @@ This file should hold JSON but couldn't be read as JSON (line {0}, column {1}), 
 Missing a game?
 = Brakuje gry?
 
-
 # src/formats.rs (notes about games' saves), src/app/home.rs, src/app/palette.rs
 
 No saves were found in the usual places on this computer. If your game keeps them somewhere else, use Open a file… above.
@@ -39517,7 +39581,6 @@ This is an encrypted Capcom (RE Engine) save, but none of the Steam accounts on 
 
 This save is packed with a compression library that this program doesn't include, and none was found on this computer. It is found automatically when a game that uses it is installed (for example Sekiro or Telltale games); or open the save on a computer that has one.
 = Ten zapis jest spakowany biblioteką kompresji, której ten program nie zawiera, i nie znaleziono jej na tym komputerze. Zostanie znaleziona sama, gdy zainstalowana jest gra, która jej używa (np. Sekiro lub gry Telltale); albo otwórz zapis na komputerze, który ją ma.
-
 
 Game screen: gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The save's gzip blocks are unpacked and packed again with the header and preview kept. Checked on public late-game saves
 = Ekran gry: złoto, doświadczenie, poziomy atrybutów i punkty umiejętności bohatera i każdego towarzysza oraz rozmiary stosów w ekwipunku drużyny i bohatera. Bloki gzip zapisu są rozpakowywane i pakowane ponownie, a nagłówek i podgląd zostają zachowane. Sprawdzone na publicznych zapisach z końca gry
@@ -39725,9 +39788,6 @@ How many of each item you carry (up to 99; outfits 0 or 1). Key items are shown,
 Only Confidants already met are listed. Ranks go to 10; ranks the story raises (Igor, Morgana, Caroline and Justine, Mishima, Yoshida and Sae) are shown, not changed. Raising a rank skips its scenes and the abilities they give may not unlock.
 = Wymienieni są tylko już poznani powiernicy. Rangi idą do 10; te, które podnosi fabuła (Igor, Morgana, Caroline i Justine, Mishima, Yoshida i Sae), są pokazane, nie zmieniane. Podniesienie rangi pomija jej sceny, a zdolności, które dają, mogą się nie odblokować.
 
-Money, social stats, Confidant ranks, item counts, and HP, SP, levels, experience and Persona stats for the Phantom Thieves (a party member's level is their Persona's).
-= Pieniądze, cechy społeczne, rangi powierników, liczby przedmiotów oraz PŻ, PU, poziomy, doświadczenie i statystyki Person Phantom Thieves (poziom członka drużyny to poziom jego Persony).
-
 # src/game_ui/fallout3nv.rs
 
 Apparel
@@ -39905,7 +39965,6 @@ The game's settings and its civilisations. Each civilisation can be handed to a 
 Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
 = Oddaj cywilizację człowiekowi lub SI, zmień, czyja jest tura (w grach hotseat lub w chmurze, gdy ktoś odpadnie), albo ustaw jej złoto. Wiara, miasta i jednostki są w spakowanej części zapisu, jeszcze nieodczytanej.
 
-
 Game screen: amrita, gold, the seven attributes, and every item by name: the counts of consumables and materials can be changed, gear is listed with its level. The save is decrypted, its checksum made again and encrypted again. Edit offline only. Checked on a public save
 = Ekran gry: amrita, złoto, siedem atrybutów i każdy przedmiot z nazwy: liczbę przedmiotów użytkowych i materiałów można zmienić, wyposażenie jest wymienione z poziomem. Zapis jest odszyfrowywany, jego suma kontrolna liczona od nowa i szyfrowany ponownie. Edytuj tylko offline. Sprawdzone na publicznym zapisie
 
@@ -39964,7 +40023,6 @@ Gold, skills and the number of each carried item can be changed. Perks can't be 
 
 Skills can be changed. Items, gold and perks can't be read in this save.
 = Można zmienić umiejętności. Przedmiotów, złota i atutów nie da się odczytać w tym zapisie.
-
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves
 = Ekran gry: gil, postęp fabuły i bilans Triple Triad, doświadczenie, HP i premie do statystyk drużyny, cała zgromadzona magia, Guardian Forces, torba i karty Triple Triad (także zapisy wersji PC z 2000 roku). Zapis jest rozpakowywany i pakowany ponownie, a jego CRC jest zapisywane od nowa. Sprawdzono na publicznych zapisach
@@ -40053,7 +40111,6 @@ Each character can hold only their own weapons.
 The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
 = Posiadane materie i ich AP; 16 777 215 oznacza opanowaną. Wybierz rodzaj na pustym miejscu, aby dodać materię (zaczyna jako opanowana; obniż AP, jeśli chcesz).
 
-
 # src/game_ui/survival.rs (Valheim unlocks)
 Biomes
 = Biomy
@@ -40127,7 +40184,6 @@ A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam 
 Company
 = Firma
 
-
 # src/game_ui/octopath.rs
 
 Job skills
@@ -40193,7 +40249,6 @@ Supers owned
 
 The game's own markers for bosses beaten, shop items unlocked and helpers met. A ticked flag is in the save. Unticking one makes the game treat it as not yet reached, and ticking one the game would only set itself later can skip a scene, so change them only when you know what a flag does.
 = Własne znaczniki gry dla pokonanych bossów, odblokowanych przedmiotów sklepu i spotkanych pomocników. Zaznaczona flaga jest w zapisie. Odznaczenie jej sprawia, że gra uzna ją za nieosiągniętą, a zaznaczenie flagi, którą gra ustawiłaby dopiero później, może pominąć scenę – zmieniaj je tylko wtedy, gdy wiesz, co dana flaga robi.
-
 
 Weapons owned
 = Posiadane bronie
@@ -40406,7 +40461,6 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = Poziom umiejętności {0}
-
 
 # src/game_ui/ffpr.rs
 
@@ -40977,10 +41031,8 @@ Line {0}, column {1}: {2}
 Dye colour
 = Kolor farby
 
-
 Enchantment level
 = Poziom zaklęcia
-
 
 Default colour
 = Kolor domyślny
@@ -41041,7 +41093,6 @@ Block up
 
 Block up plus
 = Blok ++
-
 
 Fragments
 = Fragmenty
