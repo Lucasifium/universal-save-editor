@@ -997,6 +997,21 @@ Loyalty fills from 0 to 100, then the follower is ready to level up. A follower 
 Remove {0}
 = Kaldır: {0}
 
+Poké Ball
+= Poké Topu
+
+Turning this off leaves the Pokémon that is the head.
+= Kapatırsanız baş olan Pokémon kalır.
+
+Move
+= Hamle
+
+PP Ups
+= PP Up
+
+Add a move
+= Hamle ekle
+
 Add a trait…
 = Özellik ekle…
 
@@ -8490,9 +8505,6 @@ Moves
 Moves, dream nail and travel
 = Hamleler, rüya çivisi ve seyahat
 
-Moves: {0}
-= Hamleler: {0}
-
 Moxie XP
 = Moxie XP
 
@@ -11912,6 +11924,12 @@ Untrained skills aren't written in the save, so they can't be raised here (spend
 
 Up to 999 of each item. Items you don't have yet can't be added here.
 = Her eşyadan en fazla 999. Henüz sahip olmadığınız eşyalar buraya eklenemez.
+
+Item to add
+= Eklenecek eşya
+
+Up to 999 of each item.
+= Her eşyadan en fazla 999.
 
 Upgrade count
 = Yükseltme sayısı
@@ -17547,9 +17565,6 @@ EVs in all: {0} of 510
 Factions ({0})
 = Gruplar ({0})
 
-Holds {0}
-= Taşıdığı: {0}
-
 How many are in each stack (items that don't stack are 1). Names are the item's record (folder: file name).
 = Her yığında kaç tane olduğu (yığınlanmayan eşyalar 1'dir). Adlar eşyanın kaydıdır (klasör: dosya adı).
 
@@ -17672,9 +17687,6 @@ east
 
 game version {0}
 = oyun sürümü {0}
-
-head #{0}, body #{1}
-= kafa no. {0}, gövde no. {1}
 
 holding the {0}
 = {0} tutuyor
@@ -28260,8 +28272,14 @@ Game screen: money, HP and Kiryu's five experience pools; decrypted, with its ch
 Game screen: money, camping supplies and each character's experience, attribute and talent points, attributes and skills. The save's zip is repacked; the rest of its data is kept. Checked on a public save
 = Oyun ekranı: para, kamp erzakı ve her karakterin deneyimi, nitelik ve yetenek puanları, nitelikleri ve becerileri. Kaydın zip'i yeniden paketlenir; verilerinin geri kalanı korunur. Herkese açık bir kayıtta denetlendi
 
-Game screen: money, coins, Battle Points, badges and the difficulty; every Pokémon in the party and PC boxes (fusions shown with their head and body) with level and Exp. kept in step, nature, shiny, happiness, IVs and EVs, and stats worked out again with the game's own formula; and how many of each item is in the bag. Checked on real saves (game versions 5 and 6)
-= Oyun ekranı: para, jetonlar, Battle Points, rozetler ve zorluk; partideki ve PC kutularındaki her Pokémon (füzyonlar başı ve gövdesiyle gösterilir) seviyesi ve Exp'i uyumlu tutularak, doğası, shiny, mutluluk, IV'ler ve EV'ler ile oyunun kendi formülüyle yeniden hesaplanan istatistikler; ve çantada her eşyadan kaç tane olduğu. Gerçek kayıtlarda denetlendi (oyun sürümleri 5 ve 6)
+%USERPROFILE%\Saved Games\<game> (newer ones %APPDATA%\<game>)
+= %USERPROFILE%\Saved Games\<game> (yeniler %APPDATA%\<game>)
+
+Game screen: money, coins and badges; every Pokémon in the party and PC boxes with its nickname, level, Exp. Points, happiness, IVs, EVs and PP; and how many of each item is in the bag. Works with fan games made with Pokémon Essentials that save to Game.rxdata, older versions included
+= Oyun ekranı: para, jetonlar ve rozetler; partideki ve PC kutularındaki her Pokémon'un takma adı, seviyesi, deneyim puanı, mutluluğu, IV'leri, EV'leri ve PP'si; ve çantadaki her eşyanın sayısı. Pokémon Essentials ile yapılmış ve Game.rxdata dosyasına kaydeden hayran oyunlarında çalışır, eski sürümler dahil
+
+Game screen: money, coins, Battle Points, badges and the difficulty; every Pokémon in the party and PC boxes, with its species or the head and body of its fusion, nickname, level, nature, Ability, shiny, held item, moves, IVs and EVs, with the stats kept in step; and the bag, where you can change counts and add or remove items
+= Oyun ekranı: para, jetonlar, Battle Points, rozetler ve zorluk; partideki ve PC kutularındaki her Pokémon'un türü ya da füzyonunun başı ve gövdesi, takma adı, seviyesi, doğası, yeteneği, shiny durumu, tuttuğu eşya, hamleleri, IV ve EV'leri (istatistikler de uyar); ve miktarları değiştirebileceğiniz, eşya ekleyip çıkarabileceğiniz çanta
 
 Game screen: money, each ranger's level, XP, hit points, attributes, skills by name and unspent points, item quantities, fame and faction reputation; unpacked (LZF) and packed again on save.
 = Oyun ekranı: para, her korucunun seviyesi, XP'si, can puanları, nitelikleri, adlarıyla yetenekleri ve harcanmamış puanları, eşya miktarları, şöhret ve hizip itibarı; kaydederken açılır (LZF) ve yeniden paketlenir.
@@ -40585,6 +40603,27 @@ Learn
 
 Learn ability
 = Yetenek öğren
+
+Pokémon fan game
+= Pokémon hayran oyunu
+
+The save only keeps the number of each item. The names are in the game's own files.
+= Kayıtta her eşyanın yalnızca numarası var. Adları oyunun kendi dosyalarında.
+
+Pokémon number {0}
+= {0} numaralı Pokémon
+
+This Pokémon isn't one of the main games', or this game changed it, so its level isn't shown and its stats change when it next levels up.
+= Bu Pokémon ana oyunlarda yok ya da bu oyun onu değiştirmiş. Bu yüzden seviyesi gösterilmez ve istatistikleri bir sonraki seviye atlayışında değişir.
+
+This save is a database, which the browser version can't open. The downloaded app can.
+= Bu kayıt bir veritabanı ve tarayıcı sürümü onu açamıyor. İndirilen uygulama açabilir.
+
+This is a Flash save (.sol), which the browser version can't open. The downloaded app can.
+= Bu bir Flash kaydı (.sol) ve tarayıcı sürümü onu açamıyor. İndirilen uygulama açabilir.
+
+This save is packed with a compression library that the browser version can't use. The downloaded app can open it when a game that has the library is installed (for example Sekiro or a Telltale game).
+= Bu kayıt, tarayıcı sürümünün kullanamadığı bir sıkıştırma kitaplığıyla paketlenmiş. Kitaplığı içeren bir oyun (örneğin Sekiro veya bir Telltale oyunu) kuruluysa indirilen uygulama kaydı açabilir.
 
 # src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
 

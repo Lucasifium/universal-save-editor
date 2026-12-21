@@ -997,6 +997,21 @@ Loyalty fills from 0 to 100, then the follower is ready to level up. A follower 
 Remove {0}
 = 移除{0}
 
+Poké Ball
+= 精灵球
+
+Turning this off leaves the Pokémon that is the head.
+= 关闭后会保留作为头部的宝可梦。
+
+Move
+= 招式
+
+PP Ups
+= PP提升剂
+
+Add a move
+= 添加招式
+
 Add a trait…
 = 添加特质…
 
@@ -8508,9 +8523,6 @@ Moves
 Moves, dream nail and travel
 = 招式、梦之钉与旅行
 
-Moves: {0}
-= 招式:{0}
-
 Moxie XP
 = Moxie 经验
 
@@ -11985,6 +11997,12 @@ Untrained skills aren't written in the save, so they can't be raised here (spend
 
 Up to 999 of each item. Items you don't have yet can't be added here.
 = 每种物品最多999个。尚未拥有的物品无法在此添加。
+
+Item to add
+= 要添加的物品
+
+Up to 999 of each item.
+= 每种物品最多999个。
 
 Upgrade count
 = 升级数量
@@ -17611,9 +17629,6 @@ EVs in all: {0} of 510
 Factions ({0})
 = 势力 ({0})
 
-Holds {0}
-= 携带 {0}
-
 How many are in each stack (items that don't stack are 1). Names are the item's record (folder: file name).
 = 每组的数量（不可堆叠的物品为 1）。名称为物品的记录（文件夹：文件名）。
 
@@ -17736,9 +17751,6 @@ east
 
 game version {0}
 = 游戏版本 {0}
-
-head #{0}, body #{1}
-= 头 #{0}，身体 #{1}
 
 holding the {0}
 = 手持{0}
@@ -28324,8 +28336,14 @@ Game screen: money, HP and Kiryu's five experience pools; decrypted, with its ch
 Game screen: money, camping supplies and each character's experience, attribute and talent points, attributes and skills. The save's zip is repacked; the rest of its data is kept. Checked on a public save
 = 游戏界面：金钱、露营补给，以及每位角色的经验、属性点和天赋点、属性和技能。存档的 zip 会被重新打包；其余数据保持不变。已在公开存档上检查
 
-Game screen: money, coins, Battle Points, badges and the difficulty; every Pokémon in the party and PC boxes (fusions shown with their head and body) with level and Exp. kept in step, nature, shiny, happiness, IVs and EVs, and stats worked out again with the game's own formula; and how many of each item is in the bag. Checked on real saves (game versions 5 and 6)
-= 游戏界面：金钱、硬币、Battle Points、徽章和难度；队伍和 PC 箱子中的每只 Pokémon（融合体会显示其头部和身体），其等级和经验值会同步更新，另有性格、闪光、亲密度、个体值和努力值，属性值按游戏自身的公式重新计算；以及背包中每种物品的数量。已在真实存档（游戏版本 5 和 6）上检查
+%USERPROFILE%\Saved Games\<game> (newer ones %APPDATA%\<game>)
+= %USERPROFILE%\Saved Games\<game> (较新的 %APPDATA%\<game>)
+
+Game screen: money, coins and badges; every Pokémon in the party and PC boxes with its nickname, level, Exp. Points, happiness, IVs, EVs and PP; and how many of each item is in the bag. Works with fan games made with Pokémon Essentials that save to Game.rxdata, older versions included
+= 游戏界面：金钱、硬币和徽章；队伍和 PC 箱子中每只宝可梦的昵称、等级、经验值、亲密度、个体值、努力值和 PP；以及背包中每种物品的数量。适用于用 Pokémon Essentials 制作、存档为 Game.rxdata 的同人游戏，包括旧版本
+
+Game screen: money, coins, Battle Points, badges and the difficulty; every Pokémon in the party and PC boxes, with its species or the head and body of its fusion, nickname, level, nature, Ability, shiny, held item, moves, IVs and EVs, with the stats kept in step; and the bag, where you can change counts and add or remove items
+= 游戏界面：金钱、硬币、Battle Points、徽章和难度；队伍和 PC 箱子中的每只宝可梦，包括种类或融合体的头部和身体、昵称、等级、性格、特性、闪光、携带物品、招式、个体值和努力值，能力值会随之更新；以及背包，可修改数量、添加或移除物品
 
 Game screen: money, each ranger's level, XP, hit points, attributes, skills by name and unspent points, item quantities, fame and faction reputation; unpacked (LZF) and packed again on save.
 = 游戏界面：金钱、每位游侠的等级、XP、生命值、属性、按名称列出的技能和未分配点数、物品数量、名望和派系声望；会解包（LZF），并在保存时重新打包。
@@ -40636,6 +40654,27 @@ Learn
 
 Learn ability
 = 学习技能
+
+Pokémon fan game
+= 宝可梦同人游戏
+
+The save only keeps the number of each item. The names are in the game's own files.
+= 存档只保存每种物品的编号，名称在游戏自己的文件里。
+
+Pokémon number {0}
+= 宝可梦编号 {0}
+
+This Pokémon isn't one of the main games', or this game changed it, so its level isn't shown and its stats change when it next levels up.
+= 这只宝可梦不属于正作，或被这款游戏改动过，因此不显示等级，能力值会在下次升级时变化。
+
+This save is a database, which the browser version can't open. The downloaded app can.
+= 此存档是一个数据库，浏览器版无法打开。下载版可以打开。
+
+This is a Flash save (.sol), which the browser version can't open. The downloaded app can.
+= 这是 Flash 存档（.sol），浏览器版无法打开。下载版可以打开。
+
+This save is packed with a compression library that the browser version can't use. The downloaded app can open it when a game that has the library is installed (for example Sekiro or a Telltale game).
+= 此存档使用了浏览器版无法使用的压缩库。安装了带有该库的游戏（例如《只狼》或 Telltale 的游戏）时，下载版可以打开它。
 
 # src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
 

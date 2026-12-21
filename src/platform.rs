@@ -2,6 +2,19 @@
 
 use std::path::{Path, PathBuf};
 
+/// The time now, in nanoseconds since 1970. The browser has no clock the standard library can
+/// read (asking it ends the program), so there it comes from the page.
+pub fn unix_nanos() -> u128 {
+    #[cfg(target_arch = "wasm32")]
+    {
+        (js_sys::Date::now() * 1e6) as u128
+    }
+    #[cfg(not(target_arch = "wasm32"))]
+    {
+        std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).map_or(0, |d| d.as_nanos())
+    }
+}
+
 pub const APP_NAME: &str = "UniversalSaveEditor";
 /// The name people see (window title, start screen); `APP_NAME` names folders and settings.
 pub const DISPLAY_NAME: &str = "Universal Save Editor";
