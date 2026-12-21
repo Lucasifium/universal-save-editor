@@ -34,6 +34,7 @@ pub mod mechanicus;
 pub mod planet_crafter;
 pub mod prison;
 pub mod dq11;
+pub mod dq11_items;
 pub mod koei;
 pub mod chronicon;
 pub mod lastremnant;

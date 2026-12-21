@@ -3163,7 +3163,6 @@ Progress to next level
 A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction ranks, carried items and spells. Items and spells can be added.
 = Сохранение Morrowind (.ess): уровень, золото, восемь характеристик, все 27 навыков, здоровье, усталость и магия, ранги во фракциях, предметы в инвентаре и заклинания. Предметы и заклинания можно добавлять.
 
-
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = Файл .pcsave из AppData\LocalLow\niceplay games\Potion Craft\SavesSteam (отображается из двух частей: имя и день сохранения, затем состояние игры). Закройте игру перед редактированием.
 
@@ -4316,9 +4315,6 @@ save-<name>-<number>.json. Meat is the money; muscle, mysticality, moxie and eve
 Play time, Adol's and Laxia's equipment and every item you hold, by item id (up to 999 each). Both checksums are updated when you save.
 = Время игры, снаряжение Адола и Лаксии и все ваши предметы по идентификатору предмета (до 999 каждого). Обе контрольные суммы обновляются при сохранении.
 
-Each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to the item's own maximum). The CRC is updated when you save.
-= Уровень, HP, MP, характеристики и опыт каждого члена отряда, а также количество предметов в каждой сумке (до собственного максимума предмета). CRC обновляется при сохранении.
-
 Gold, gems, facility and weapon materials, each officer's attack, defence and health, and the weapon-compatibility stars. The checksums are updated when you save.
 = Золото, самоцветы, материалы для построек и оружия, атака, защита и здоровье каждого офицера, а также звёзды совместимости оружия. Контрольные суммы обновляются при сохранении.
 
@@ -4588,7 +4584,6 @@ A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\
 # src/game_ui/simple/specs.rs (console screens)
 An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added.
 = Сохранение Oblivion (.ess): уровень, золото, восемь характеристик, все 21 навык, базовое здоровье, предметы в инвентаре и заклинания. Предметы и заклинания можно добавлять.
-
 
 100 coins
 = 100 монет
@@ -28534,9 +28529,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 Game screen: each party member's experience, vitality, gold and item stack sizes, on the same screen as Original Sin 2; the save package is unpacked and packed again. Checked on a public save
 = Экран игры: опыт, жизненная сила, золото и размеры стопок предметов каждого члена отряда на том же экране, что и в Original Sin 2; пакет сохранения распаковывается и снова упаковывается. Проверено на публичном сохранении
 
-Game screen: each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to each item's maximum). The encrypted save is opened and its CRC kept right. Checked on a public save
-= Экран игры: уровень, HP, MP, характеристики и опыт каждого члена отряда, а также количество предметов в каждой сумке (до максимума для каждого предмета). Зашифрованное сохранение открывается, а CRC остаётся верным. Проверено на публичном сохранении
-
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save.
 = Экран игры: опыт, жизненная сила, атрибуты, навыки, таланты, изученные умения, нераспределённые очки и золото каждого персонажа игрока, а также размер стопки каждого носимого предмета, и добавление предметов в сумку персонажа (любой вид, найденный в инвентаре сохранения); при сохранении упаковывается снова с контрольной суммой пакета.
 
@@ -30294,7 +30286,6 @@ YoRHa
 # src/fmt/*.rs file notes, Bonus stat, Broken
 Level, gold, attributes, skills, base health, carried items and spells of an Oblivion .ess save. Items and spells can be added.
 = Уровень, золото, характеристики, навыки, базовое здоровье, предметы и заклинания сохранения Oblivion (.ess). Предметы и заклинания можно добавлять.
-
 
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = Файл персонажа. В папке сохранений игра загружает игрока из .sav: откройте его (player.bic обновится вместе с ним).
@@ -33158,7 +33149,7 @@ Survival and crafting
 = Выживание и крафт
 
 The badge beside each game says how far editing goes: Screen (a screen of its own), Values (every value by name) or Hex (find a number you know, then change it).
-= Значок рядом с каждой игрой показывает, насколько глубоко можно редактировать: Screen (отдельный экран), Values (все значения по именам) или Hex (найдите известное число, затем измените его).
+= Значок рядом с каждой игрой показывает, насколько глубоко можно редактировать: Экран (отдельный экран), Значения (все значения по именам) или Hex (найдите известное число, затем измените его).
 
 The most this field takes. Click to set it to {0}.
 = Максимум, который принимает это поле. Нажмите, чтобы установить {0}.
@@ -37505,7 +37496,6 @@ Tick a spell to learn it, as if the character had read its spell tome. Known spe
 The character's own values, before gear and perks. Health, magicka and stamina start at 100, and one of them grows by 10 at each level. The game adds 5 to the carry weight for every level put into stamina.
 = Собственные значения персонажа без снаряжения и способностей. Здоровье, магия и запас сил начинаются со 100, и с каждым уровнем одно из них растёт на 10. За каждый уровень, вложенный в запас сил, игра добавляет 5 к переносимому весу.
 
-
 Text encoding
 = Кодировка текста
 
@@ -39702,7 +39692,6 @@ Carry weight
 Dragon souls
 = Души драконов
 
-
 Arrows and bolts
 = Стрелы и болты
 
@@ -40549,6 +40538,30 @@ Magic and abilities
 
 Learn all magic
 = Выучить всю магию
+
+A PC save (data000.sav and the other slots).
+= Сохранение с ПК (data000.sav и другие ячейки).
+
+Deftness
+= Ловкость рук
+
+Magical might
+= Сила боевой магии
+
+Magical mending
+= Сила лечебной магии
+
+Mini medals
+= Мини-медали
+
+Perfectionist pearls
+= Жемчужины перфекциониста
+
+Sets everything used in forging to 99, the most the bag holds. Key items are left alone.
+= Устанавливает всё, что нужно для ковки, на 99, предел сумки. Ключевые предметы не меняются.
+
+Game screen: gold, mini medals, Perfectionist's Pearls and casino tokens, every party member's level and stats, and items and equipment by name with ones you don't have yet. Max crafting materials fills up everything used in forging
+= Экран игры: золото, мини-медали, жемчужины перфекциониста и жетоны казино, уровень и характеристики каждого члена отряда, предметы и снаряжение по названиям, включая те, которых у вас ещё нет. «Максимум материалов для крафта» пополняет всё, что нужно для ковки
 
 bf2savefile.sav (title id 0100E95004038000)
 = bf2savefile.sav (ID игры 0100E95004038000)
@@ -42693,6 +42706,24 @@ These are the game's own variable names; values inside characters or other objec
 Ren'Py persistent data
 = Общие данные Ren'Py
 
+Minor
+= Малая
+
+Left arm
+= Левая рука
+
+Right arm
+= Правая рука
+
+Left leg
+= Левая нога
+
+Right leg
+= Правая нога
+
+This map file only holds the copy of JC Denton from when he last left this map; the game loads him from the map you were on when saving (its name is in SaveInfo.dxs in the same folder). Open that map's .dxs file to edit him; this copy is shown read-only.
+= В этом файле карты хранится только копия JC Denton на тот момент, когда он в последний раз покинул эту карту; игра загружает его из карты, на которой вы были при сохранении (её название указано в SaveInfo.dxs в той же папке). Откройте файл .dxs той карты, чтобы изменить персонажа; эта копия доступна только для чтения.
+
 # RPG Maker and Ren'Py
 
 Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · GameMaker · KiriKiri · WOLF RPG Editor · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
@@ -42728,3 +42759,4 @@ Naninovel
 
 Twine
 = Twine
+

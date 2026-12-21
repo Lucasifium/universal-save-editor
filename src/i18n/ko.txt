@@ -3163,7 +3163,6 @@ Progress to next level
 A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction ranks, carried items and spells. Items and spells can be added.
 = Morrowind .ess 세이브: 레벨, 골드, 여덟 가지 능력치, 27개 기술 전부, 체력, 피로, 매지카, 세력 계급, 소지품과 주문. 아이템과 주문을 추가할 수 있습니다.
 
-
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = AppData\LocalLow\niceplay games\Potion Craft\SavesSteam의 .pcsave 파일입니다 (세이브 이름과 날짜, 게임 상태의 두 부분으로 표시됩니다). 편집하기 전에 게임을 종료하세요.
 
@@ -4316,9 +4315,6 @@ save-<name>-<number>.json. Meat is the money; muscle, mysticality, moxie and eve
 Play time, Adol's and Laxia's equipment and every item you hold, by item id (up to 999 each). Both checksums are updated when you save.
 = 플레이 시간, 아돌과 락시아의 장비, 보유한 모든 아이템(아이템 ID별, 각각 최대 999개). 저장할 때 두 체크섬이 모두 갱신됩니다.
 
-Each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to the item's own maximum). The CRC is updated when you save.
-= 각 파티원의 레벨, HP, MP, 스탯, 경험치와 모든 가방의 아이템 개수(아이템 자체 최대치까지). 저장할 때 CRC가 갱신됩니다.
-
 Gold, gems, facility and weapon materials, each officer's attack, defence and health, and the weapon-compatibility stars. The checksums are updated when you save.
 = 골드, 보석, 시설 및 무기 재료, 각 장교의 공격력, 방어력, 체력, 무기 호환 별. 저장할 때 체크섬이 갱신됩니다.
 
@@ -4588,7 +4584,6 @@ A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\
 # src/game_ui/simple/specs.rs (console screens)
 An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added.
 = Oblivion .ess 세이브: 레벨, 골드, 여덟 가지 능력치, 21개 기술 전부, 기본 체력, 소지품과 주문. 아이템과 주문을 추가할 수 있습니다.
-
 
 100 coins
 = 100 코인
@@ -28534,9 +28529,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 Game screen: each party member's experience, vitality, gold and item stack sizes, on the same screen as Original Sin 2; the save package is unpacked and packed again. Checked on a public save
 = 게임 화면: Original Sin 2와 같은 화면에서 각 파티원의 경험치, 활력, 골드, 아이템 스택 크기. 세이브 패키지는 압축 해제 후 다시 압축합니다. 공개 세이브로 확인했습니다
 
-Game screen: each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to each item's maximum). The encrypted save is opened and its CRC kept right. Checked on a public save
-= 게임 화면: 각 파티원의 레벨, HP, MP, 능력치, 경험치와 모든 가방 속 아이템 개수(각 아이템의 최대치까지). 암호화된 세이브를 열고 CRC는 올바르게 유지합니다. 공개 세이브로 확인했습니다
-
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save.
 = 게임 화면: 각 플레이어 캐릭터의 경험치, 활력, 속성, 능력, 재능, 배운 스킬, 미사용 포인트, 골드, 소지한 각 아이템의 스택 크기, 그리고 캐릭터의 가방에 아이템 추가(세이브의 인벤토리에서 발견되는 모든 종류). 저장할 때 패키지 체크섬과 함께 다시 압축합니다.
 
@@ -30294,7 +30286,6 @@ YoRHa
 # src/fmt/*.rs file notes, Bonus stat, Broken
 Level, gold, attributes, skills, base health, carried items and spells of an Oblivion .ess save. Items and spells can be added.
 = Oblivion .ess 세이브의 레벨, 골드, 능력치, 기술, 기본 체력, 소지품과 주문입니다. 아이템과 주문을 추가할 수 있습니다.
-
 
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = 캐릭터 파일입니다. 세이브 폴더에서는 게임이 .sav에서 플레이어를 불러오므로 그 파일을 여세요 (player.bic도 함께 갱신됩니다).
@@ -33161,7 +33152,7 @@ Survival and crafting
 = 생존 및 제작
 
 The badge beside each game says how far editing goes: Screen (a screen of its own), Values (every value by name) or Hex (find a number you know, then change it).
-= 각 게임 옆의 배지는 편집 범위를 나타냅니다: Screen(전용 화면), Values(모든 값을 이름으로), Hex(아는 숫자를 찾아 변경).
+= 각 게임 옆의 배지는 편집 범위를 나타냅니다: 화면(전용 화면), 값(모든 값을 이름으로), Hex(아는 숫자를 찾아 변경).
 
 The most this field takes. Click to set it to {0}.
 = 이 필드에 입력할 수 있는 최댓값입니다. 클릭하면 {0}(으)로 설정됩니다.
@@ -37508,7 +37499,6 @@ Tick a spell to learn it, as if the character had read its spell tome. Known spe
 The character's own values, before gear and perks. Health, magicka and stamina start at 100, and one of them grows by 10 at each level. The game adds 5 to the carry weight for every level put into stamina.
 = 장비와 퍽을 제외한 캐릭터 자체의 값입니다. 체력, 매지카, 스태미나는 100에서 시작하고 레벨이 오를 때마다 그중 하나가 10 늘어납니다. 스태미나를 고를 때마다 게임이 최대 소지 무게를 5 늘립니다.
 
-
 Text encoding
 = 텍스트 인코딩
 
@@ -39705,7 +39695,6 @@ Carry weight
 Dragon souls
 = 드래곤 영혼
 
-
 Arrows and bolts
 = 화살과 볼트
 
@@ -40554,6 +40543,30 @@ Magic and abilities
 
 Learn all magic
 = 모든 마법 습득
+
+A PC save (data000.sav and the other slots).
+= PC 세이브 (data000.sav 및 다른 슬롯).
+
+Deftness
+= 솜씨
+
+Magical might
+= 공격 마력
+
+Magical mending
+= 회복 마력
+
+Mini medals
+= 작은 메달
+
+Perfectionist pearls
+= 다시 두드리기 보주
+
+Sets everything used in forging to 99, the most the bag holds. Key items are left alone.
+= 대장간에서 쓰이는 모든 재료를 가방 최대치인 99로 설정합니다. 중요한 물건은 그대로 둡니다.
+
+Game screen: gold, mini medals, Perfectionist's Pearls and casino tokens, every party member's level and stats, and items and equipment by name with ones you don't have yet. Max crafting materials fills up everything used in forging
+= 게임 화면: 골드, 작은 메달, 다시 두드리기 보주, 카지노 토큰, 모든 동료의 레벨과 능력치, 이름으로 표시되는 아이템과 장비(아직 없는 것도 추가 가능). ‘제작 재료 최대로’는 대장간 재료를 모두 채웁니다
 
 bf2savefile.sav (title id 0100E95004038000)
 = bf2savefile.sav (타이틀 ID 0100E95004038000)
@@ -42858,6 +42871,24 @@ These are the game's own variable names; values inside characters or other objec
 Ren'Py persistent data
 = Ren'Py 공유 데이터
 
+Minor
+= 마이너
+
+Left arm
+= 왼팔
+
+Right arm
+= 오른팔
+
+Left leg
+= 왼다리
+
+Right leg
+= 오른다리
+
+This map file only holds the copy of JC Denton from when he last left this map; the game loads him from the map you were on when saving (its name is in SaveInfo.dxs in the same folder). Open that map's .dxs file to edit him; this copy is shown read-only.
+= 이 맵 파일에는 JC Denton이 이 맵을 마지막으로 떠났을 때의 사본만 있습니다. 게임은 저장할 때 있던 맵에서 불러옵니다(이름은 같은 폴더의 SaveInfo.dxs에 있습니다). 편집하려면 그 맵의 .dxs 파일을 여세요. 이 사본은 읽기 전용입니다.
+
 # RPG Maker and Ren'Py
 
 Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · GameMaker · KiriKiri · WOLF RPG Editor · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
@@ -42893,3 +42924,4 @@ Naninovel
 
 Twine
 = Twine
+

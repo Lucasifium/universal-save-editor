@@ -3163,7 +3163,6 @@ Progress to next level
 A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction ranks, carried items and spells. Items and spells can be added.
 = Morrowind 的 .ess 存档：等级、金币、八项属性、全部 27 项技能、生命、疲劳和魔法、派系等级、携带的物品和法术。可以添加物品和法术。
 
-
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = 来自 AppData\LocalLow\niceplay games\Potion Craft\SavesSteam 的 .pcsave（分为两部分显示：存档名称与天数，以及游戏状态）。编辑前请关闭游戏。
 
@@ -4316,9 +4315,6 @@ save-<name>-<number>.json. Meat is the money; muscle, mysticality, moxie and eve
 Play time, Adol's and Laxia's equipment and every item you hold, by item id (up to 999 each). Both checksums are updated when you save.
 = 游戏时间、阿道和拉克西的装备以及你持有的所有物品（按物品 ID，每种最多 999）。保存时会更新两个校验和。
 
-Each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to the item's own maximum). The CRC is updated when you save.
-= 每位队员的等级、HP、MP、属性和经验，以及每个背包中各物品的数量（最多为该物品自身的上限）。保存时会更新 CRC。
-
 Gold, gems, facility and weapon materials, each officer's attack, defence and health, and the weapon-compatibility stars. The checksums are updated when you save.
 = 金币、宝石、设施和武器材料，每位武将的攻击、防御和生命，以及武器适性星级。保存时会更新校验和。
 
@@ -4556,7 +4552,6 @@ A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\
 # game screens (translation audit)
 An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added.
 = Oblivion 的 .ess 存档：等级、金币、八项属性、全部 21 项技能、基础生命、携带的物品和法术。可以添加物品和法术。
-
 
 (empty slot)
 = （空槽位）
@@ -28538,9 +28533,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 Game screen: each party member's experience, vitality, gold and item stack sizes, on the same screen as Original Sin 2; the save package is unpacked and packed again. Checked on a public save
 = 游戏界面：每位队伍成员的经验、体力、金币和物品堆叠数量，与 Original Sin 2 使用同一界面；存档包会被解包并重新打包。已在公开存档上检查
 
-Game screen: each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to each item's maximum). The encrypted save is opened and its CRC kept right. Checked on a public save
-= 游戏界面：每位队伍成员的等级、HP、MP、属性和经验，以及每个背包中的物品数量（不超过各物品的上限）。加密的存档会被打开，并保持其 CRC 正确。已在公开存档上检查
-
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save.
 = 游戏界面：每个玩家角色的经验、体力、属性、技能、天赋、已学技能、未分配点数和金币，以及每件携带物品的堆叠数量，并可向角色背包中添加物品（存档中任一物品栏里出现过的种类均可）；保存时连同存档包校验和重新打包。
 
@@ -30295,7 +30287,6 @@ YoRHa
 # src/fmt/*.rs file notes, Bonus stat, Broken
 Level, gold, attributes, skills, base health, carried items and spells of an Oblivion .ess save. Items and spells can be added.
 = Oblivion .ess 存档的等级、金币、属性、技能、基础生命、携带的物品和法术。可以添加物品和法术。
-
 
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = 这是角色文件。在存档文件夹中，游戏会改为从 .sav 加载玩家：请打开那个文件（player.bic 会随之更新）。
@@ -37499,7 +37490,6 @@ Tick a spell to learn it, as if the character had read its spell tome. Known spe
 The character's own values, before gear and perks. Health, magicka and stamina start at 100, and one of them grows by 10 at each level. The game adds 5 to the carry weight for every level put into stamina.
 = 角色自身的数值，不含装备和技能加成。生命值、法力和耐力从 100 开始，每升一级其中一项增加 10。每次选择耐力，游戏会把负重增加 5。
 
-
 Text encoding
 = 文本编码
 
@@ -39696,7 +39686,6 @@ Carry weight
 Dragon souls
 = 龙魂
 
-
 Arrows and bolts
 = 箭矢和弩箭
 
@@ -40543,6 +40532,30 @@ Magic and abilities
 
 Learn all magic
 = 学会全部魔法
+
+A PC save (data000.sav and the other slots).
+= PC 存档（data000.sav 及其他栏位）。
+
+Deftness
+= 灵巧
+
+Magical might
+= 攻击魔力
+
+Magical mending
+= 回复魔力
+
+Mini medals
+= 小奖章
+
+Perfectionist pearls
+= 重铸宝珠
+
+Sets everything used in forging to 99, the most the bag holds. Key items are left alone.
+= 将锻造所用的一切设为 99，即袋子的上限。关键物品不变。
+
+Game screen: gold, mini medals, Perfectionist's Pearls and casino tokens, every party member's level and stats, and items and equipment by name with ones you don't have yet. Max crafting materials fills up everything used in forging
+= 游戏页面：金币、小奖章、重铸宝珠和赌场代币，每位队员的等级和属性，以及按名称列出的道具和装备（包括你还没有的）。“制作材料拉满”会补满锻造所用的一切
 
 bf2savefile.sav (title id 0100E95004038000)
 = bf2savefile.sav（标题 ID 0100E95004038000）
@@ -42687,6 +42700,24 @@ These are the game's own variable names; values inside characters or other objec
 Ren'Py persistent data
 = Ren'Py 共享数据
 
+Minor
+= 小
+
+Left arm
+= 左臂
+
+Right arm
+= 右臂
+
+Left leg
+= 左腿
+
+Right leg
+= 右腿
+
+This map file only holds the copy of JC Denton from when he last left this map; the game loads him from the map you were on when saving (its name is in SaveInfo.dxs in the same folder). Open that map's .dxs file to edit him; this copy is shown read-only.
+= 此地图文件只保存着 JC Denton 上次离开该地图时的副本；游戏会从你存档时所在的地图载入他（地图名称在同一文件夹的 SaveInfo.dxs 中）。要编辑他，请打开那张地图的 .dxs 文件；此副本为只读。
+
 # RPG Maker and Ren'Py
 
 Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · GameMaker · KiriKiri · WOLF RPG Editor · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
@@ -42722,3 +42753,4 @@ Naninovel
 
 Twine
 = Twine
+
