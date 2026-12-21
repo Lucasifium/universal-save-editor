@@ -1,5 +1,6 @@
 //! Structured save formats. Each module turns bytes into an editable `TreeDoc`.
 
+pub mod adventure_creator;
 pub mod bedrock_db;
 pub mod bethesda;
 pub mod borderlands;
@@ -21,6 +22,7 @@ pub mod pssave;
 pub mod dreamcast;
 pub mod saturn;
 pub mod keyed;
+pub mod kirikiri;
 pub mod ksp;
 pub mod adf;
 pub mod forest;
@@ -73,6 +75,7 @@ pub mod genzero;
 pub mod genzero_names;
 pub mod nier_replicant;
 pub mod potion;
+pub mod wolf;
 pub mod wreckfest;
 pub mod deadisland;
 pub mod dontstarve;
@@ -196,7 +199,11 @@ pub mod last_epoch;
 pub mod octopath;
 pub mod octopath_items;
 pub mod octopath_skills;
+pub mod gamemaker;
 pub mod godot;
+pub mod godot_pack;
+pub mod godot_res;
+pub mod godot_text;
 pub mod goldensun;
 pub mod c2ar;
 pub mod ini;
@@ -2042,12 +2049,18 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if godot_res::looks(d) {
+        return godot_res::parse(d).ok();
+    }
     None
 }
 
-/// BioWare Aurora saves (KOTOR 1 and 2, Neverwinter Nights). `path` finds the files kept
-/// beside a save (KOTOR's savenfo.res names the module the player is in).
+/// Saves that need the files beside them, found from `path`: BioWare Aurora (KOTOR 1 and 2,
+/// Neverwinter Nights; KOTOR's savenfo.res names the module the player is in) and WOLF RPG Editor.
 pub fn parse_aurora(d: &[u8], path: Option<&std::path::Path>) -> Option<TreeDoc> {
+    if wolf::looks(d) {
+        return wolf::parse(d, path).ok();
+    }
     if kotor::looks(d) {
         return kotor::parse(d, path).ok();
     }
@@ -2078,6 +2091,9 @@ pub fn parse_binary_late(d: &[u8]) -> Option<TreeDoc> {
 
 /// Text formats. Ambiguous ones (YAML, TOML) are only trusted by file extension.
 pub fn parse_text(text: &str, ext: &str) -> Option<TreeDoc> {
+    if let Some(doc) = gamemaker::parse(text).or_else(|| kirikiri::parse(text)).or_else(|| adventure_creator::parse(text)) {
+        return Some(doc);
+    }
     if openxcom::looks(text) {
         if let Ok(doc) = openxcom::parse(text) {
             return Some(doc);
@@ -2199,7 +2215,7 @@ pub fn parse_text(text: &str, ext: &str) -> Option<TreeDoc> {
         "toml" => return tomlf::parse(text).ok(),
         _ => {}
     }
-    ini::parse(text, ext).ok()
+    godot_text::parse(text).or_else(|| ini::parse(text, ext).ok())
 }
 
 /// Windows-1252 byte to character (older Paradox and Bethesda text).
