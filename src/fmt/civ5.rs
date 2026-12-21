@@ -289,7 +289,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let map = words[6].rsplit(['/', '\\']).next().unwrap_or("");
     b.info(&["Game", "Map"], map.rsplit_once('.').map_or(map, |x| x.0).replace('_', " "));
-    if let Some(m) = u32_at(h, 4).filter(|v| *v >= 7).and(["Single player", "Multiplayer", "Hotseat"].get(mode as usize)) {
+    if let Some(m) = u32_at(h, 4).filter(|v| *v >= 7).and([crate::i18n::tx("Single player"), "Multiplayer", "Hotseat"].get(mode as usize)) {
         b.info(&["Game", "Mode"], *m);
     }
     if let Some(at) = turn_limit(h, &words[6]) {

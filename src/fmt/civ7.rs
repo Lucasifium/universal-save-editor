@@ -370,6 +370,14 @@ pub(crate) mod tests {
             out.extend(b"FXSBLKED other data");
             out.extend(table(INFLUENCE, 1, influence));
         }
+        // Real games fill more than one chunk: noise that doesn't pack smaller.
+        let mut x = 1u32;
+        for _ in 0..20_000 {
+            x ^= x << 13;
+            x ^= x >> 17;
+            x ^= x << 5;
+            out.extend(x.to_le_bytes());
+        }
         out
     }
 
@@ -405,7 +413,7 @@ pub(crate) mod tests {
         let doc = parse(&d).unwrap();
         assert!(doc.view.pointer("/Civilizations/1. Xerxes/Gold").is_none());
         assert!(doc.view.pointer("/Civilizations/1. Xerxes/Influence").is_some());
-        for n in (0..d.len()).step_by(7) {
+        for n in (0..2_000).step_by(7) {
             let _ = parse(&d[..n]);
         }
     }

@@ -1387,7 +1387,7 @@ mod tests {
         let meta = b"EU4txt\ndate=1444.11.11\nplayer=\"ENG\"\n";
         let mut doc = parse_with_meta(state, meta).unwrap();
         assert_eq!((&doc.view["player"], &doc.view["date"]), (&Value::from("ENG"), &Value::from("1444.11.11")));
-        assert!(doc.set("/player", Value::from("FRA")).is_err());
+        assert!(!doc.editable.contains_key("/player"));
         doc.set("/countries/ENG/treasury", Value::from(250)).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), String::from_utf8_lossy(state).replace("100.000", "250.000").as_bytes());
         // Another game's entry, or a broken one, changes nothing.

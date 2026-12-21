@@ -1352,7 +1352,7 @@ pub fn research(ui: &mut Ui, cx: &mut GameCtx, player: i64) {
             };
             for (label, p) in [("Progress", format!("{now}/progress")), ("Stored points", format!("{base}/stored_techpoints/{i}"))] {
                 if cx.get(&p).is_some() {
-                    cx.row_fixed(ui, label, &p, 110.0, 110.0);
+                    cx.row_fixed(ui, label, &p, 150.0, 110.0);
                 }
             }
             ui.add_space(6.0);
