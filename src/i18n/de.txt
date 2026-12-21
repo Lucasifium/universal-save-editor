@@ -3163,7 +3163,6 @@ Progress to next level
 A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction ranks, carried items and spells. Items and spells can be added.
 = Ein Morrowind-.ess-Spielstand: Stufe, Gold, die acht Attribute, alle 27 Fertigkeiten, Gesundheit, Ausdauer und Magicka, Fraktionsränge, getragene Gegenstände und Zauber. Gegenstände und Zauber können hinzugefügt werden.
 
-
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = Eine .pcsave aus AppData\LocalLow\niceplay games\Potion Craft\SavesSteam (in zwei Teilen angezeigt: Name und Tag des Spielstands, dann der Spielzustand). Spiel vor dem Bearbeiten schließen.
 
@@ -4558,7 +4557,6 @@ A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\
 # src/game_ui/simple/specs.rs (console screens)
 An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added.
 = Ein Oblivion-.ess-Spielstand: Stufe, Gold, die acht Attribute, alle 21 Fertigkeiten, Grundgesundheit, getragene Gegenstände und Zauber. Gegenstände und Zauber können hinzugefügt werden.
-
 
 100 coins
 = 100 Münzen
@@ -30262,7 +30260,6 @@ YoRHa
 Level, gold, attributes, skills, base health, carried items and spells of an Oblivion .ess save. Items and spells can be added.
 = Stufe, Gold, Attribute, Fertigkeiten, Grundgesundheit, getragene Gegenstände und Zauber eines Oblivion-.ess-Spielstands. Gegenstände und Zauber können hinzugefügt werden.
 
-
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = Eine Charakterdatei. In einem Spielstand-Ordner lädt das Spiel den Spieler stattdessen aus der .sav: diese öffnen (player.bic wird mit aktualisiert).
 
@@ -37468,7 +37465,6 @@ Tick a spell to learn it, as if the character had read its spell tome. Known spe
 The character's own values, before gear and perks. Health, magicka and stamina start at 100, and one of them grows by 10 at each level. The game adds 5 to the carry weight for every level put into stamina.
 = Die eigenen Werte des Charakters, ohne Ausrüstung und Talente. Gesundheit, Magicka und Ausdauer beginnen bei 100, und mit jeder Stufe steigt einer der drei um 10. Für jede Stufe, die in Ausdauer fließt, erhöht das Spiel die Traglast um 5.
 
-
 Text encoding
 = Textkodierung
 
@@ -39664,7 +39660,6 @@ Carry weight
 
 Dragon souls
 = Drachenseelen
-
 
 Arrows and bolts
 = Pfeile und Bolzen
@@ -42855,6 +42850,24 @@ These are the game's own variable names; values inside characters or other objec
 Ren'Py persistent data
 = Gemeinsame Ren'Py-Daten
 
+Minor
+= Kleine
+
+Left arm
+= Linker Arm
+
+Right arm
+= Rechter Arm
+
+Left leg
+= Linkes Bein
+
+Right leg
+= Rechtes Bein
+
+This map file only holds the copy of JC Denton from when he last left this map; the game loads him from the map you were on when saving (its name is in SaveInfo.dxs in the same folder). Open that map's .dxs file to edit him; this copy is shown read-only.
+= Diese Kartendatei enthält nur die Kopie von JC Denton von dem Zeitpunkt, als er diese Karte zuletzt verlassen hat; das Spiel lädt ihn von der Karte, auf der du beim Speichern warst (ihr Name steht in SaveInfo.dxs im selben Ordner). Öffne die .dxs-Datei dieser Karte, um ihn zu bearbeiten; diese Kopie wird nur lesbar angezeigt.
+
 # RPG Maker and Ren'Py
 
 Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · GameMaker · KiriKiri · WOLF RPG Editor · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
@@ -42890,3 +42903,4 @@ Naninovel
 
 Twine
 = Twine
+
