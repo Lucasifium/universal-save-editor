@@ -396,16 +396,7 @@ impl Item {
     pub fn rolls(&self) -> Vec<usize> {
         self.implicits.iter().chain(&self.unique_rolls).copied().chain(self.affixes.iter().map(|a| a.roll)).collect()
     }
-
-    /// Whether this item's layout has been checked against a real save. Newer layouts are read
-    /// from the format notes alone, so they are only shown.
-    pub fn editable(&self) -> bool {
-        self.version <= CHECKED_VERSION
-    }
 }
-
-/// The newest item layout seen in a real save.
-pub const CHECKED_VERSION: u8 = 5;
 
 pub fn affix_name(id: u16) -> Option<&'static str> {
     data().affixes.get(&id).copied()
@@ -468,7 +459,6 @@ mod tests {
         let u = [2, 22, 2, 7, 0, 145, 155, 180, 0, 68, 160, 194, 179, 131, 55, 154, 98, 152, 0];
         let it = read_item(0, 12, &u).unwrap();
         assert_eq!((it.unique, it.unique_rolls.len(), it.affixes.len(), it.fp), (Some(68), 8, 0, None));
-        assert!(it.editable());
         assert_eq!(it.rarity_name(), "Unique");
         // Version 6 helmet with five affixes, the first one sealed at tier 7.
         let v6 = [6, 7, 91, 205, 21, 0, 9, 4, 0, 10, 200, 255, 87, 133, 97, 245, 77, 64, 13, 3, 52, 0, 255, 16, 2, 0, 15, 255, 128];
@@ -476,11 +466,18 @@ mod tests {
         assert_eq!((it.base, it.sub, it.fp), (0, 9, Some(12)));
         assert_eq!(it.affixes.iter().map(|a| (a.id, a.tier)).collect::<Vec<_>>(), vec![(501, 7), (13, 5), (1024, 4), (2, 2), (4095, 1)]);
         assert_eq!(it.rarity_name(), "Exalted");
-        // No real save of version 6 has been seen, so it is only shown.
-        assert!(!it.editable());
+        // Version 6 unique ring, its layout as IgorBabayan/le-save-editor (MIT) also reads it.
+        let ring = [6, 1, 2, 3, 4, 21, 1, 7, 0, 5, 6, 7, 1, 2, 1, 2, 3, 4, 5, 6, 7, 8, 3];
+        let it = read_item(0, 9, &ring).unwrap();
+        assert_eq!((it.base, it.sub, it.unique, it.affixes.len()), (21, 1, Some(0x102), 0));
+        assert_eq!(it.rolls().iter().map(|&k| ring[k]).collect::<Vec<_>>(), vec![5, 6, 7, 1, 2, 3, 4, 5, 6, 7, 8]);
+        // Version 6 legendary with two affixes, the last one a corruption.
+        let legendary = [6, 9, 9, 9, 9, 5, 0, 9, 16, 1, 2, 3, 0, 42, 1, 2, 3, 4, 5, 6, 7, 8, 0x82, 16, 5, 9, 32, 6, 10];
+        let it = read_item(0, 4, &legendary).unwrap();
+        assert_eq!(it.affixes.iter().map(|a| (a.id, a.tier, legendary[a.roll])).collect::<Vec<_>>(), vec![(5, 2, 9), (6, 3, 10)]);
         // Version 5 (two-byte id) normal body armour.
         let v5 = [5, 101, 64, 1, 8, 0, 0, 0, 0, 0, 0, 0, 0];
-        assert_eq!(read_item(0, 3, &v5).map(|i| (i.base, i.sub, i.affixes.len(), i.editable())), Some((1, 8, 0, true)));
+        assert_eq!(read_item(0, 3, &v5).map(|i| (i.base, i.sub, i.affixes.len())), Some((1, 8, 0)));
         // Too short for its affix count, or an unknown version: not read.
         assert!(read_item(0, 2, &v6[..20]).is_none());
         assert!(read_item(0, 2, &[7, 0, 0, 0, 0, 0, 0]).is_none());

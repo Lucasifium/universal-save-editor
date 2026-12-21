@@ -116,6 +116,7 @@ pub static SPECS: &[Spec] = &[
     STELLAR_BLADE,
     PRAGMATA,
     SLIME_RANCHER,
+    SLIME_RANCHER_2,
     SUBNAUTICA2,
     HZD,
     HFW,
