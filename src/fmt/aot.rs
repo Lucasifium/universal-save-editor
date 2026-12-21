@@ -582,6 +582,14 @@ mod tests {
         doc.set("/Items/Item 08", 999.into()).unwrap();
         assert!(doc.set("/Items/Item 08", 1000.into()).is_err());
         assert!(doc.view.pointer("/Items/Item 01").is_none());
+        // An item set to 0 is no longer listed, and that is the only thing allowed to differ.
+        let mut none = doc.clone();
+        none.set("/Items/Item 08", 0.into()).unwrap();
+        let mut back = parse(&none.to_bytes().unwrap()).unwrap();
+        assert!(back.view.pointer("/Items/Item 08").is_none());
+        assert!(none.emptied_in(&back) && !doc.emptied_in(&back));
+        back.set("/Resources/Funds", 5.into()).unwrap();
+        assert!(!none.emptied_in(&back));
         let out = doc.to_bytes().unwrap();
         assert!(looks(&out));
         assert_eq!(parse(&out).unwrap().view.pointer("/Resources/Funds").unwrap(), 99_999_999);
