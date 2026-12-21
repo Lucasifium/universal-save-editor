@@ -747,6 +747,663 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# src/formats.rs
+
+Civilization VII save: unpacked for you and packed again on save. Each civilization's gold and influence are on the game screen; any other number can be found with Value search.
+= Civilization VII のセーブ：自動で展開され、保存時に再び圧縮されます。各文明のゴールドと影響力はゲーム画面にあり、その他の数値は値検索で見つけられます。
+
+# src/games.rs
+
+Game screen: every civilization's gold and influence, with its leader, who plays it, the turn, age, speed and map size. The packed game data is packed again on save
+= ゲーム画面：各文明のゴールドと影響力、指導者、操作しているプレイヤー、ターン、時代、速度、マップサイズ。圧縮されたゲームデータは保存時に再び圧縮されます
+
+# src/fmt/civ5.rs
+
+Last turn
+= 最終ターン
+
+Era
+= 時代
+
+Single player
+= シングルプレイヤー
+
+Multiplayer
+= マルチプレイヤー
+
+Hotseat
+= ホットシート
+
+Domination
+= 制覇
+
+Cultural
+= 文化
+
+Victory conditions
+= 勝利条件
+
+Game options
+= ゲームオプション
+
+Quick combat
+= 高速戦闘
+
+Quick movement
+= 高速移動
+
+No barbarians
+= 蛮族なし
+
+Raging barbarians
+= 怒れる蛮族
+
+No ancient ruins
+= 古代遺跡なし
+
+No city razing
+= 都市の破壊なし
+
+One-city challenge
+= 1都市チャレンジ
+
+Allow policy saving
+= 社会政策の保留を許可
+
+Allow promotion saving
+= 昇進の保留を許可
+
+Complete kills
+= 完全な殲滅
+
+Always war
+= 常に戦争
+
+Always peace
+= 常に平和
+
+No changing war or peace
+= 戦争と平和の変更なし
+
+New random seed
+= 新しい乱数シード
+
+Random personalities
+= ランダムな性格
+
+No science
+= 科学なし
+
+No policies
+= 社会政策なし
+
+No happiness
+= 幸福度なし
+
+No religion
+= 宗教なし
+
+No espionage
+= スパイ活動なし
+
+No World Congress
+= 世界会議なし
+
+Simultaneous turns
+= 同時ターン
+
+Dynamic turns
+= 動的ターン
+
+Pitboss server
+= Pitbossサーバー
+
+No start bias
+= 開始位置の傾向なし
+
+Turn timer
+= ターンタイマー
+
+No tutorial
+= チュートリアルなし
+
+Culture overview hidden
+= 文化の概要を隠す
+
+Lock mods
+= MODを固定
+
+Gold shows from the fourth turn on, for games where every civilization's treasury can be told apart.
+= ゴールドは、各文明の国庫を区別できるゲームで4ターン目から表示されます。
+
+The game ends on its last turn only while the time victory is on. A last turn of 0 means there is no limit.
+= 時間による勝利が有効な場合のみ、ゲームは最終ターンで終了します。最終ターンが0なら制限はありません。
+
+What already happened in the game stays when an option changes.
+= オプションを変えても、すでに起きたことはそのままです。
+
+Game screen: every civilization's gold, the last turn, the victory conditions and the game options (barbarians, city razing, policy saving and the rest). The packed game data is packed again on save
+= ゲーム画面：各文明のゴールド、最終ターン、勝利条件、ゲームオプション（蛮族、都市の破壊、社会政策の保留など）。圧縮されたゲームデータは保存時に再び圧縮されます
+
+Game screen: your ruler's gold, prestige, piety, influence, renown, skills, health, stress, dread and lifestyle experience. Personality, education and inherited traits can be swapped or removed by name, for you, your spouses and your children. Ironman saves can be edited and stay ironman
+= ゲーム画面：君主のゴールド、威信、信仰心、影響力、名声、能力、健康、ストレス、恐怖、ライフスタイル経験値。性格・教育・遺伝の特性は、自分・配偶者・子供について名前で入れ替えや削除ができます。アイアンマンのセーブも編集でき、アイアンマンのままです
+
+Game screen: the treasury, investment pool, infamy and the progress of each technology. Ironman saves can be edited and stay ironman. Fields outside this screen show as numbers
+= ゲーム画面：国庫、投資プール、悪名、各技術の進捗。アイアンマンのセーブも編集でき、アイアンマンのままです。この画面以外の項目は番号で表示されます
+
+Game screen: gold, manpower, political influence, stability and the country's other values, technology levels, and the ruler's attributes. Ironman saves can be edited and stay ironman
+= ゲーム画面：ゴールド、人的資源、政治的影響力、安定度などの国の値、技術レベル、君主の能力。アイアンマンのセーブも編集でき、アイアンマンのままです
+
+Game screen: gold, manpower, stability, prestige, estate satisfaction, societal values, and the abilities of your ruler, heir and consort. Ironman saves can be edited and stay ironman. Debug-mode text saves open too
+= ゲーム画面：ゴールド、人的資源、安定度、威信、身分の満足度、社会的価値観、君主・後継者・配偶者の能力。アイアンマンのセーブも編集でき、アイアンマンのままです。デバッグモードのテキストセーブも開けます
+
+# src/game_ui/screens2.rs
+
+Civilization VII
+= シヴィライゼーションVII
+
+AI
+= AI
+
+Gold and influence are whole numbers up to 8,000,000. Civilizations you haven't met yet are listed too.
+= ゴールドと影響力は8,000,000までの整数です。まだ出会っていない文明も表示されます。
+
+Calm every country
+= すべての国を落ち着かせる
+
+0 is calm. A country that has left the council shows −1 and stays out.
+= 0は平穏です。評議会を脱退した国は−1と表示され、戻りません。
+
+Avatar Project
+= アバター・プロジェクト
+
+Fortress
+= 要塞
+
+Facility: {0}
+= 施設: {0}
+
+The progress bar is the sum of these. Set them to 0 to push the project back.
+= 進行バーはこれらの合計です。0にすると計画が後退します。
+
+# src/game_ui/paradox.rs
+
+Abilities run from 0 to 6.
+= 能力は0から6までです。
+
+Generals and admirals
+= 将軍と提督
+
+Maneuver
+= 機動
+
+Siege
+= 攻城
+
+From 0 to 6. A skill that is 0 isn't in the save, so it is left blank.
+= 0から6までです。0の値はセーブに含まれないため空欄になります。
+
+Technology levels run from 0 to 32.
+= 技術レベルは0から32までです。
+
+Estate loyalty
+= 階級の忠誠度
+
+In percent, from 0 to 100.
+= パーセント表示で0から100までです。
+
+Crusader Kings III
+= Crusader Kings III
+
+Europa Universalis V save
+= Europa Universalis V のセーブ
+
+Europa Universalis V
+= Europa Universalis V
+
+Victoria 3 save
+= Victoria 3 のセーブ
+
+Victoria 3
+= Victoria 3
+
+Imperator: Rome save
+= Imperator: Rome のセーブ
+
+Imperator: Rome
+= Imperator: Rome
+
+Field marshal
+= 元帥
+
+Corps commander
+= 軍団長
+
+Admiral
+= 提督
+
+Commanders
+= 指揮官
+
+Nuclear bombs
+= 核爆弾
+
+Convoys
+= 輸送船団
+
+Party popularity
+= 政党支持率
+
+Planning or maneuvering
+= 計画または機動
+
+Logistics or coordination
+= 兵站または連携
+
+Fuel storage holds {0}.
+= 燃料の貯蔵上限は{0}です。
+
+In percent. Together they should make 100; now they make {0}.
+= パーセント表示です。合計は100になるはずで、現在は{0}です。
+
+The four skills are saved on their own, so raising the level doesn't raise them. Traits are shown, not edited.
+= 4つのスキルは別々に保存されるため、レベルを上げてもスキルは上がりません。特性は表示のみです。
+
+These are the character's own points. Traits, perks, artifacts and the spouse add to them in the game.
+= キャラクター自身のポイントです。ゲーム内では特性、パーク、アーティファクト、配偶者の分が加わります。
+
+Every 100 stress is one stress level, up to level 3 at 300. A value that is 0 isn't in the save and isn't listed. Health and fertility go on changing with age and traits.
+= ストレスは100ごとに1レベル上がり、300でレベル3になります。0の値はセーブに含まれないため表示されません。健康と生殖力は年齢や特性によって変わり続けます。
+
+Nothing here yet in this save.
+= このセーブにはまだ何もありません。
+
+The totals decide your levels of fame, devotion and dynasty splendor. Dread and court grandeur go up to 100.
+= 合計値で名声、信仰、王朝の威光のレベルが決まります。恐怖と宮廷の壮麗さは100までです。
+
+Every 1,000 points give one perk point in that lifestyle.
+= 1,000ポイントごとに、その生活様式のパークポイントが1つ得られます。
+
+Perks taken: {0}
+= 取得済みのパーク: {0}
+
+This save doesn't name its traits, so they can't be edited.
+= このセーブには特性の名前がないため、編集できません。
+
+A character has three as a rule. Ticking one takes out its opposite.
+= 通常は3つです。チェックを入れると、反対の特性は外れます。
+
+These earn experience or belong to the story, so they are shown and not edited.
+= 経験値を持つ特性や物語に関わる特性のため、表示のみです。
+
+Family
+= 家族
+
+Spouse
+= 配偶者
+
+Concubine
+= 側室
+
+Betrothed
+= 婚約者
+
+Prowess
+= 武勇
+
+Health and stress
+= 健康とストレス
+
+Fertility
+= 生殖力
+
+Realm and dynasty
+= 領国と王朝
+
+Dread
+= 恐怖
+
+Herd
+= 家畜
+
+Merit
+= 功績
+
+Court grandeur
+= 宮廷の壮麗さ
+
+Prestige earned in total
+= 威信の累計
+
+Piety earned in total
+= 敬虔の累計
+
+Influence earned in total
+= 影響力の累計
+
+Renown earned in total
+= 名望の累計
+
+Lifestyle experience
+= 生活様式の経験値
+
+Inborn traits
+= 先天的な特性
+
+Lifestyle traits
+= 生活様式の特性
+
+Coping with stress
+= ストレスへの対処
+
+Illnesses and wounds
+= 病気と負傷
+
+Combat training
+= 戦闘訓練
+
+Looks
+= 容姿
+
+Other traits
+= その他の特性
+
+Government power
+= 政府権力
+
+War exhaustion
+= 厭戦度
+
+Religious influence
+= 宗教的影響力
+
+Purity
+= 純粋さ
+
+Righteousness
+= 正義
+
+Estate satisfaction
+= 身分の満足度
+
+Consort
+= 配偶君主
+
+Ruler and family
+= 統治者と家族
+
+Societal values
+= 社会的価値観
+
+Investment pool
+= 投資プール
+
+Infamy
+= 悪名
+
+Economy
+= 経済
+
+Political influence
+= 政治的影響力
+
+Military experience
+= 軍事経験
+
+Tyranny
+= 暴政
+
+Aggressive expansion
+= 攻撃的拡大
+
+Centralization
+= 中央集権
+
+Martial level
+= 軍事レベル
+
+Martial progress
+= 軍事の進行度
+
+Civic level
+= 市民レベル
+
+Civic progress
+= 市民の進行度
+
+Oratory level
+= 弁論レベル
+
+Oratory progress
+= 弁論の進行度
+
+Religious level
+= 宗教レベル
+
+Religious progress
+= 宗教の進行度
+
+Zeal
+= 熱意
+
+Prominence
+= 著名度
+
+Manpower and sailors count thousands: 0.3 is 300 men. Values the country doesn't have yet aren't in the save.
+= 人的資源と水兵は千人単位です。0.3は300人です。国がまだ持っていない値はセーブに含まれません。
+
+From 0 to 1: 0.5 is 50%.
+= 0から1までで、0.5は50%です。
+
+Abilities run from 0 to 100.
+= 能力は0から100までです。
+
+From −100 (fully the first of the two) to 100 (fully the second).
+= −100（完全に前者）から100（完全に後者）までです。
+
+Credit limit: {0}. A treasury below 0 is debt.
+= 信用限度額: {0}。国庫が0を下回ると負債になります。
+
+Researching: {0}
+= 研究中: {0}
+
+No technology has progress in this save yet.
+= このセーブではまだ進行中の技術がありません。
+
+Innovation already put into each technology.
+= 各技術にすでに投入された革新力です。
+
+Researched technologies: {0}
+= 研究済みの技術: {0}
+
+Manpower counts thousands. Stability runs from 0 to 100.
+= 人的資源は千人単位です。安定度は0から100までです。
+# src/game_ui/isaac.rs, src/games.rs
+
+Game screen: Eden tokens, win streaks, deaths and the other counters, every achievement, seen collectible and challenge by name, and each character's completion marks, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again
+= ゲーム画面: エデントークン、連勝、死亡回数などのカウンター、すべての実績・発見済みアイテム・チャレンジの名前付き一覧、各キャラクターの達成マーク。Rebirth、Afterbirth、Afterbirth+、Repentance に対応。チェックサムは書き直されます
+
+# src/game_ui/isaac.rs
+
+Basement
+= 地下室
+
+Complete every challenge
+= すべてのチャレンジをクリア済みにする
+
+Completion marks
+= 達成マーク
+
+Fills the Collection page of the stats menu.
+= 統計メニューのコレクションページを埋めます。
+
+Get every completion mark
+= すべての達成マークを付ける
+
+Gives every character every mark on hard, and Greedier for Greed mode. What the marks unlock is on the Achievements tab.
+= 全キャラクターにハードの達成マークをすべて付け、Greed モードは Greedier にします。マークで解除されるものは実績タブにあります。
+
+Greedier
+= Greedier
+
+Mark every collectible as seen
+= すべてのアイテムを発見済みにする
+
+Not done
+= 未達成
+
+The Binding of Isaac
+= The Binding of Isaac
+
+The Binding of Isaac: Rebirth
+= The Binding of Isaac: Rebirth
+
+Ticks every achievement in the save, so every character, item and floor they unlock is available.
+= セーブ内の実績をすべてオンにし、それで解除されるキャラクター、アイテム、フロアを使えるようにします。
+
+Ticks every challenge as done.
+= すべてのチャレンジをクリア済みにします。
+
+Unlock every achievement
+= すべての実績を解除
+
+Mom's Heart kills
+= Mom's Heart 撃破数
+
+Pills eaten
+= 飲んだ薬の数
+
+Arcades entered
+= 入ったアーケードの数
+
+Blood donations
+= 献血した回数
+
+Angel deals taken
+= 天使部屋で取ったアイテム
+
+Devil deals taken
+= 悪魔との取引回数
+
+# src/game_ui/balatro.rs, src/game_ui/spire.rs
+
+Add a card
+= カードを追加
+
+Add a card…
+= カードを追加…
+
+Add a relic
+= レリックを追加
+
+Add a relic…
+= レリックを追加…
+
+All suits
+= すべてのスート
+
+Card suit
+= スート
+
+Cards drawn each turn
+= 毎ターンのドロー枚数
+
+Cards: {0}
+= カード: {0}
+
+Choose…
+= 選択…
+
+Counter
+= カウンター
+
+Discard pile
+= 捨て札
+
+Draw pile
+= 山札
+
+In play
+= プレイ中
+
+Edition
+= エディション
+
+Enhancement
+= 強化
+
+Seal
+= シール
+
+No edition
+= エディションなし
+
+No seal
+= シールなし
+
+Set all {0} cards shown to
+= 表示中の{0}枚をまとめて変更
+
+Sells for
+= 売値
+
+Stickers
+= ステッカー
+
+Eternal
+= エターナル
+
+Perishable
+= 期限付き
+
+Rental
+= レンタル
+
+Empty slot
+= 空きスロット
+
+Energy each turn
+= 毎ターンのエナジー
+
+Orb slots
+= オーブスロット
+
+Relics: {0}
+= レリック: {0}
+
+Upgrade the whole deck
+= デッキ全体をアップグレード
+
+Upgrades every card that isn't upgraded yet. Curses and statuses stay as they are.
+= まだアップグレードしていないカードをすべてアップグレードします。呪いと状態異常はそのままです。
+
+Every card is already upgraded.
+= すべてのカードがアップグレード済みです。
+
+Most cards take one upgrade. Searing Blow can be upgraded any number of times.
+= ほとんどのカードは1回だけアップグレードできます。Searing Blow は何度でもできます。
+
+What a relic gives when you pick it up (max HP, gold, extra energy) isn't added with it. Set those yourself on the other tabs.
+= レリック入手時の効果（最大HP、ゴールド、追加エナジー）は一緒に加算されません。ほかのタブで設定してください。
+
+The three keys unlock the Heart; Final act lets the run go on to Act 4.
+= 3つの鍵で心臓への道が開きます。「最終章」をオンにするとACT 4まで進めます。
+
+Emerald key
+= エメラルドの鍵
+
+Ruby key
+= ルビーの鍵
+
+Sapphire key
+= サファイアの鍵
+
+Ascension mode
+= アセンションモード
+
+Final act
+= 最終章
+
 # data/games (2025 and 2026 games)
 
 Game screen: credits, skill points, upgrade components and skills of every character
@@ -2611,7 +3268,6 @@ Progress to next level
 A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction ranks, carried items and spells. Items and spells can be added.
 = Morrowind の .ess セーブ。レベル、ゴールド、8つの能力値、27種すべてのスキル、体力・疲労・マジカ、派閥の階級、所持品、呪文を扱います。アイテムと呪文は追加できます。
 
-
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = AppData\LocalLow\niceplay games\Potion Craft\SavesSteam の .pcsave（セーブ名と日数、ゲーム状態の2つに分けて表示）。編集前にゲームを終了してください。
 
@@ -3900,7 +4556,6 @@ A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\
 An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added.
 = Oblivion の .ess セーブ。レベル、ゴールド、8つの能力値、21種すべてのスキル、基本体力、所持品、呪文を扱います。アイテムと呪文は追加できます。
 
-
 (empty slot)
 = （空きスロット）
 
@@ -4107,9 +4762,6 @@ A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for yo
 
 A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.
 = SaveGamesフォルダ内のSlotまたはAutosaveファイル。スクラップと武器パーツは方舟の共有ストックで、各分隊員には個別のレベル、体力、ミューテーションポイントがあります。
-
-A Switch save from an emulator or a dump (bf3game*.sav). Gold, play time, each character's level and experience, and the cylinder, gem and collectible amounts.
-= エミュレーターまたはダンプからのSwitchのセーブ（bf3game*.sav）。ゴールド、プレイ時間、各キャラクターのレベルと経験値、シリンダー・ジェム・コレクタブルの数。
 
 A Switch system_data.bin (decrypted). Gold, tickets, hammers, snacks, SP and the spirit board item counts.
 = Switchのsystem_data.bin（復号済み）。ゴールド、チケット、ハンマー、おやつ、SP、スピリットボードのアイテム数。
@@ -4950,9 +5602,6 @@ Basement key
 Basement key door open
 = 地下室のドアが開いた
 
-Basements cleared
-= クリア済み地下室
-
 Bash
 = バッシュ
 
@@ -5399,9 +6048,6 @@ Cave
 
 Cavern of the Metal Cap
 = Cavern of the Metal Cap
-
-Caves cleared
-= クリア済みの洞窟
 
 Centaurian
 = Centaurian
@@ -6116,9 +6762,6 @@ Demon level
 
 Demon points
 = 悪魔ポイント
-
-Depths cleared
-= クリア済みの深度
 
 Derived values (max hit points, action points, carry weight…) are stored as their own numbers: changing S.P.E.C.I.A.L. doesn't change them.
 = 派生値（最大HP、APとアクションポイント、積載量など）は個別の数値として保存されます。S.P.E.C.I.A.L.を変更しても変わりません。
@@ -7158,9 +7801,6 @@ Gear is shown with its slot, marks and serial check; its parts need the game's i
 Gearbox damage
 = ギアボックスの損傷
 
-Gem crystals
-= 宝石の結晶
-
 Geralt of Rivia
 = リヴィアのゲラルト
 
@@ -7639,9 +8279,6 @@ How many of each item is in the stack, by the item's tag. The game may cut a sta
 
 How many of each item you own. The shop sells them one at a time; the save itself takes any number.
 = 所持している各アイテムの数。店では1個ずつ販売しますが、セーブ自体は任意の数を受け付けます。
-
-How many times the card was upgraded (0 = not upgraded; most cards take 1)
-= カードの強化回数(0=未強化。ほとんどのカードは1回まで)
 
 Hub score
 = ハブスコア
@@ -8667,9 +9304,6 @@ Modifier
 
 Mods and DLC
 = MODとDLC
-
-Mom kills
-= ママの撃破数
 
 Monarch power
 = 君主の力
@@ -11678,9 +12312,6 @@ The save's summary lists no party.
 The size of each bar. Prayer Beads and Gourd Seeds raise them in the game.
 = 各ゲージの大きさです。ゲーム内では数珠とヒョウタンの種で増えます。
 
-The three keys unlock the Heart; Final act lets the run go on to Act 4. Ids must be the game's own (a wrong one can stop the run loading); removing a relic also drops its counter.
-= 3つの鍵でハートが開きます。最終幕を有効にすると第4幕へ進めます。IDはゲーム固有のものを使ってください(誤ったIDはランの読み込み不能の原因になります)。レリックを削除するとそのカウンターも消えます。
-
 The tier of each item in your loadout: 0, 1 or 2 for tiers I, II and III. A tier also has to be unlocked (next tab).
 = 装備中の各アイテムのティア:0、1、2がティアI、II、IIIに対応します。ティアは解放済みである必要もあります(次のタブ)。
 
@@ -12127,9 +12758,6 @@ Item to add
 
 Up to 999 of each item.
 = 各アイテム最大999個。
-
-Upgrade count
-= アップグレード数
 
 Ups
 = アップ
@@ -12598,9 +13226,6 @@ drgs.dat. Plain JSON; close the game before editing.
 e.g. Smithing
 = 例: Smithing
 
-edition
-= エディション
-
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat。セーブは編集のために復号され、保存時に再び暗号化されます。ギルは 9,999,999 まで、アイテムと素材は 99 まで。HP・物理・魔力は武器やアクセサリを除いたキャラクター自身の値です。
 
@@ -12621,9 +13246,6 @@ max
 
 not met yet
 = 未達成
-
-persistentgamedata1.dat (Rebirth), ab_ / abp_ (Afterbirth, Afterbirth+) or rep_ / rep+ (Repentance), in the Steam remote folder. Counters, achievements, collectibles seen and challenges; each unlock is 0 (locked) or 1 (unlocked), numbered as in the game's own lists. The checksum is written again on save.
-= persistentgamedata1.dat（Rebirth）、ab_ / abp_（Afterbirth、Afterbirth+）、または rep_ / rep+（Repentance）。Steam の remote フォルダ内。カウンター、実績、確認済みコレクション、チャレンジ。各アンロックは 0（未解放）か 1（解放済み）で、ゲーム内リストと同じ番号です。チェックサムは保存時に書き直されます。
 
 pg
 = pg
@@ -12658,9 +13280,6 @@ savegameN.sav in the Steam remote folder. Each of the four playable characters k
 savegameN.sav in the Steam remote folder. The save has no checksum; close the game first.
 = Steam の remote フォルダにある savegameN.sav。セーブにチェックサムはありません。先にゲームを終了してください。
 
-sells for
-= 売値
-
 sr3save_NN.sr3s_pc. Cash is kept in cents; the save's checksum is rewritten.
 = sr3save_NN.sr3s_pc。現金はセント単位で保存され、セーブのチェックサムは書き直されます。
 
@@ -12687,9 +13306,6 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game an
 
 {0} blueprints known
 = 既知の設計図 {0} 件
-
-{0} cards in the deck (edit them in the Tree tab).
-= デッキ内のカード {0} 枚（ツリータブで編集できます）。
 
 {0} codex entries
 = コデックス {0} 件
@@ -16042,9 +16658,6 @@ Close the emulator first. The save is the decrypted system0.dat.
 Close the emulator first. The save is the decrypted system_data.bin.
 = 先にエミュレーターを閉じてください。セーブは復号済みのsystem_data.binです。
 
-Close the game first. Item names are not stored in the save, so items show by id; amounts above 99 are not allowed because the game caps stacks there.
-= 先にゲームを閉じてください。アイテム名はセーブに保存されていないため、IDで表示されます。ゲームはスタックを99までに制限しているので、99を超える数量は設定できません。
-
 Close the game or emulator first. Weapons, armour and key items are not edited. Item names show in English.
 = 先にゲームまたはエミュレーターを閉じてください。武器、防具、キーアイテムは編集しません。アイテム名は英語で表示されます。
 
@@ -17354,9 +17967,6 @@ Change perk ranks
 Charm {0}
 = お守り {0}
 
-Consumables, key items and cosmetics you carry; 99 at most of each.
-= 所持している消耗品、キーアイテム、コスメ。各99個まで。
-
 Cycle {0}  ·  {1} duplicants  ·  Oxygen Not Included
 = サイクル {0}  ·  デュプリカント {1} 人  ·  Oxygen Not Included
 
@@ -17413,9 +18023,6 @@ Upgrade and selling materials; 99 is the most of one the game holds.
 
 Vehicles ({0})
 = 車両（{0}）
-
-Weapons you own and their level (1–4); upgrading needs no materials once set here.
-= 所持している武器とそのレベル（1～4）。ここで設定すれば、強化に素材は不要です。
 
 age {0}
 = 年齢 {0}
@@ -27674,9 +28281,6 @@ Game screen: Clams, each friend's level, heart and juice in Headspace and Farawa
 Game screen: DNA fragments, the pilot's records and every perk with its level and lock, from CurrentPlayerSave.sav (the unlocked perks and blueprints stay in the Tree). Checked on a public save
 = ゲーム画面: CurrentPlayerSave.sav の DNA フラグメント、パイロットの記録、すべてのパークのレベルとロット (アンロック済みのパークとブループリントはツリーに残ります)。公開セーブで確認済みですが
 
-Game screen: Eden tokens, win streaks, deaths and the other counters, and every achievement, seen collectible and challenge as an unlock flag, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again. Checked on public saves of all four versions
-= ゲーム画面: Rebirth、Afterbirth、Afterbirth+、Repentance 向けに、Eden トークン、連勝数、死亡回数などのカウンター、およびすべての実績、確認済みのコレクタブル、チャレンジをアンロックフラグとして表示。セーブのチェックサムは書き直されます。4 つのバージョンすべての公開セーブで確認済みですが
-
 Game screen: Ergo, level, humanity, the six stats, and every item's count. Checked on a public save
 = ゲーム画面: Ergo、レベル、人間性、6 つのステータス、すべてのアイテムの所持数。公開セーブで確認済みですが
 
@@ -28118,9 +28722,6 @@ Game screen: gold, level, experience, HP, MP, knife and clock upgrades, the seve
 Game screen: gold, level, experience, the four attributes and the attribute and passive skill points to spend, difficulty and league, from a character file. Checked on a public save
 = ゲーム画面: キャラクターファイルのゴールド、レベル、経験値、4 つの能力値、使用可能な能力ポイントとパッシブスキルポイント、難易度とリーグ。公開セーブで確認済みですが
 
-Game screen: gold, play time, every character's level, experience and bonus experience, and the amounts of ether cylinders, gem crystals and collectibles (by id, up to the game's stack size). Checked on a public save
-= ゲーム画面: ゴールド、プレイ時間、全キャラクターのレベル、経験値、ボーナス経験値、エーテルシリンダー、ジェムクリスタル、収集品の数量 (ID 別、ゲームのスタック上限まで)。公開セーブで確認済みですが
-
 Game screen: gold, popularity, karma, experience and the whole inventory (ingredients, crafted potions). The .pcsave is decoded to JSON and encoded again on save. Checked on a public save
 = ゲーム画面: ゴールド、人気、カルマ、経験値、インベントリ全体 (材料、調合したポーション)。.pcsave は JSON にデコードし、保存時に再びエンコードします。公開セーブで確認済みですが
 
@@ -28276,9 +28877,6 @@ Game screen: money, coins, Battle Points, badges and the difficulty; every Poké
 
 Game screen: money, each ranger's level, XP, hit points, attributes, skills by name and unspent points, item quantities, fame and faction reputation; unpacked (LZF) and packed again on save.
 = ゲーム画面: 所持金、各レンジャーのレベル、XP、ヒットポイント、能力値、名前付きのスキルと未使用ポイント、アイテム数量、名声、勢力の評判。展開 (LZF) し、保存時に再び圧縮します。
-
-Game screen: money, experience (with the level it gives), item and material counts, weapon levels, and Max crafting materials. Checked on a real save
-= ゲーム画面: 所持金、経験値 (それに対応するレベル付き)、アイテムと素材の数、武器のレベル、クラフト素材を最大に。実際のセーブで確認済みですが
 
 Game screen: money, experience and skill orbs for each of the five playable characters. The save has no checksum. Checked on a public save
 = ゲーム画面: 操作できる 5 人のキャラクターそれぞれの所持金、経験値、スキルオーブ。このセーブにはチェックサムがありません。公開セーブで確認済みですが
@@ -28852,9 +29450,6 @@ The save's SHA-1 checksum and zlib packing are handled, so the unpacked data can
 
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = 値の検索用に展開します (知っている数値を探してから変更します)。保存時に再び圧縮します
-
-Unpacked for Value search and packed again on save (the header, chunk layout and footer are kept). Players' gold and influence are on the Tree for the game versions that keep them in the known place. Checked on public sample saves for unpack and repack
-= 値の検索用に展開し、保存時に再び圧縮します (ヘッダー、チャンク構成、フッターは保たれます)。既知の位置にプレイヤーのゴールドと影響力を持つゲームバージョンでは、それらがツリーに表示されます。展開と再圧縮は公開サンプルのセーブで確認済みですが
 
 Unpacked for Value search: the RC4 encryption and zlib chunks are removed and put back, with the save's MD5 written again
 = 値の検索用に展開します: RC4 暗号化と zlib チャンクは取り除かれて元に戻され、セーブの MD5 は書き直されます
@@ -29699,7 +30294,6 @@ YoRHa
 Level, gold, attributes, skills, base health, carried items and spells of an Oblivion .ess save. Items and spells can be added.
 = Oblivion の .ess セーブのレベル、ゴールド、能力値、スキル、基本体力、所持品、呪文です。アイテムと呪文は追加できます。
 
-
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = キャラクターファイルです。セーブフォルダーではゲームは .sav からプレイヤーを読み込むため、そちらを開いてください（player.bic も一緒に更新されます）。
 
@@ -29759,9 +30353,6 @@ Close the game first (and turn off Steam cloud saves).
 
 Close the game first.
 = 先にゲームを閉じてください。
-
-Close the game first. Achievements, items seen and challenges are 0 (locked) or 1 (unlocked), numbered as in the game's own lists; the checksum is written again on save.
-= 先にゲームを閉じてください。実績、確認済みアイテム、チャレンジは0（未解除）か1（解除済み）で、ゲーム自身の一覧と同じ番号です。チェックサムは保存時に書き直されます。
 
 Close the game first. Cash is in cents (500000 is $5,000). The level is stored counting from 0, so 49 is the top level. Changing the level alone doesn't change the respect the game thinks you have earned, so set total respect with it. The save's checksum is rewritten.
 = 先にゲームを閉じてください。現金はセント単位です（500000 は $5,000）。レベルは0から数えて保存されるため、49が最高レベルです。レベルだけを変えても、ゲームが認識している獲得リスペクトは変わらないので、合計リスペクトも一緒に設定してください。セーブのチェックサムは書き直されます。
@@ -36680,7 +37271,6 @@ Tick a spell to learn it, as if the character had read its spell tome. Known spe
 The character's own values, before gear and perks. Health, magicka and stamina start at 100, and one of them grows by 10 at each level. The game adds 5 to the carry weight for every level put into stamina.
 = 装備やPerkを含まないキャラクター自身の値です。体力、マジカ、スタミナは100から始まり、レベルアップごとにどれか1つが10増えます。スタミナを選ぶたびに、ゲームが所持重量の上限を5増やします。
 
-
 Text encoding
 = 文字コード
 
@@ -38106,6 +38696,27 @@ Game screen: money, renown and the count of every item by name in the inventory'
 
 # src/game_ui/stellaris.rs
 
+This empire has no research in the save.
+= この帝国の研究データはセーブにありません。
+
+Physics
+= 物理学
+
+Society
+= 社会学
+
+Engineering
+= 工学
+
+Nothing being researched
+= 研究中の技術なし
+
+Stored points
+= 備蓄ポイント
+
+A technology is finished when its progress reaches its cost. Stored points speed up research until they run out.
+= 技術は進捗がコストに達すると完了します。備蓄ポイントはなくなるまで研究を速めます。
+
 A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems.
 = 植民地のクラスは居住可能なクラスの間でのみ変更できます。恒星、ハビタット、リングワールドなど建造された特殊な天体はそのままです。居住性、地区、職業はゲームが自動で再計算します。資源を変えると、銀河にすでにある別の種類に置き換わります。ハイパーレーンは両端で追加・切断され、新しいレーンの長さは2つの星系の距離になります。
 
@@ -38879,9 +39490,6 @@ Baldur's Gate 3 save: the party summary is shown read-only.
 Larian save package: its game data is unpacked here and packed again, with the package checksum, when you save.
 = Larian のセーブパッケージ：ゲームデータはここで展開され、保存時にパッケージのチェックサムとともに再パックされます。
 
-Civilization VII save: unpacked for you and packed again on save. Where the save keeps its players' gold and influence in a known place they are on the Tree; any other number can be found with Value search.
-= Civilization VII のセーブ：自動で展開され、保存時に再パックされます。プレイヤーのゴールドと影響力が既知の場所にある場合はツリーに表示されます。それ以外の数値は値の検索で探せます。
-
 Unreal save with a length in front: unpacked for you and packed again on save.
 = 先頭に長さがある Unreal のセーブ：自動で展開され、保存時に再パックされます。
 
@@ -39083,7 +39691,6 @@ Carry weight
 
 Dragon souls
 = ドラゴンソウル
-
 
 Arrows and bolts
 = 矢とボルト
@@ -39925,6 +40532,78 @@ Magic and abilities
 Learn all magic
 = 魔法をすべて習得
 
+Learn all abilities
+= アビリティをすべて習得
+
+Close the game first. Weapons, gear and abilities added here still have to be equipped in the game's menu.
+= 先にゲームを終了してください。ここで追加した武器、装備、アビリティは、ゲームのメニューで装備する必要があります。
+
+Game screen: gold, Nopon Coins, ether cylinders, every character's level and experience, class ranks and unlocks, gem levels, collectibles and accessories by name, and Max crafting materials (99 each)
+= ゲーム画面:ゴールド、ノポンコイン、エーテルシリンダー、各キャラクターのレベルと経験値、クラスランクと解放、ジェムのレベル、コレクションアイテムとアクセサリー(名前付き)、クラフト素材の最大化(各99)
+
+Game screen: money, experience (with the level it gives), every item and material by name, weapons and their levels, plug-in chips, and Max crafting materials
+= ゲーム画面:所持金、経験値(対応するレベル付き)、すべてのアイテムと素材(名前付き)、武器とそのレベル、プラグイン・チップ、クラフト素材の最大化
+
+Class ranks
+= クラスランク
+
+Nopon Coins (Silver)
+= ノポンコイン(銀)
+
+Nopon Coins (Gold)
+= ノポンコイン(金)
+
+A Switch save from an emulator or a dump (bf3game*.sav).
+= エミュレーターまたは吸い出したSwitchのセーブ(bf3game*.sav)。
+
+Sets everything gem recipes use to 99, the most the game holds. Quest items are left alone.
+= ジェムの作成に使う素材をすべて、ゲームの上限の99にします。クエスト用のアイテムは変わりません。
+
+Set a class at 0 to 1 to unlock it. Ranks stop at 10 until the class is ascended in the game, then at 20. Classes nobody has yet come with their hero.
+= 0のクラスは1にすると解放されます。ランクは、ゲーム内でクラスの上限を解放するまでは10、その後は20までです。まだ誰も持っていないクラスは、ヒーローの加入で手に入ります。
+
+Set A
+= セットA
+
+Set B
+= セットB
+
+Set C
+= セットC
+
+Set a weapon you don't have to 1 to get it. The highest level is 4. Weapons the story hands out are listed once you have them.
+= 持っていない武器は1にすると入手できます。最高レベルは4です。ストーリーで手に入る武器は、入手後に表示されます。
+
+Recovery items and boosts go from 0 to 99. Key items and cosmetics show once you have them.
+= 回復アイテムと強化アイテムは0から99までです。重要アイテムと見た目アイテムは、入手後に表示されます。
+
+Lowest storage cost for all chips
+= 全チップのコストを最小にする
+
+Gives every chip the smallest storage cost its level can have, so more of them fit.
+= 各チップをそのレベルでの最小コストにして、より多く装備できるようにします。
+
+{0} of {1} chips
+= チップ {0}/{1}
+
+Add a chip
+= チップを追加
+
+Chip
+= チップ
+
+Storage cost
+= コスト
+
+Installed in
+= 装備中
+
+Plug-in chips
+= プラグイン・チップ
+
+Levels go from 0 to 8. An installed chip can only grow into room the set already uses, so take it out in the game first.
+= レベルは0から8までです。装備中のチップは、そのセットで使用中の容量の範囲でしか大きくできません。先にゲーム内で外してください。
+
 Action
 = 行動
 
@@ -40471,9 +41150,6 @@ Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ 
 
 Game screen: gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and the count of each usable item, food and synthesis material by name. Checked on public saves
 = ゲーム画面：ガルド（セーブ一覧にも表示）、9人全員のレベル、経験値、HP、TP、基本能力値、そして各使用アイテム・食材・合成素材の数（名前表示）。公開セーブで確認済み
-
-Munny, level and experience, each character's HP, MP and boosts, synthesis materials, the items already in the inventory and the consumables (which can be added). Munny earned is moved with munny so the two totals still agree.
-= マニー、レベルと経験値、各キャラクターのHP・MP・ブースト、合成素材、すでにインベントリにあるアイテム、そして消費アイテム（追加もできます）。2つの合計が合うよう、獲得マニーはマニーと一緒に動かします。
 
 TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and how many of each usable item, food and synthesis material the party carries (0 to 99; an item set from 0 is added). Without the Grade Shop's Max 99 Items bonus the game holds only 15 of a usable item or food.
 = Steamのremoteフォルダー内の TLSaveData0_NN。ガルド（セーブ一覧にも表示）、9人全員のレベル、経験値、HP、TP、基本能力値、そしてパーティーが持っている使用アイテム・食材・合成素材の数（0〜99。0から設定したアイテムは追加されます）。 グレードショップの「アイテム最大99個」特典がないと、使用アイテムや食材は15個までしか持てません。

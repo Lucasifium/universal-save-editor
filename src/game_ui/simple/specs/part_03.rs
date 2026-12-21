@@ -591,48 +591,45 @@ pub(super) const LONGDRIVE_PROP: Spec = Spec {
 
 pub(super) const XC3: Spec = Spec {
     name: "Xenoblade Chronicles 3",
-    tab: "Xenoblade",
+    tab: "Party",
     accent: (64, 160, 220),
     kind: Some(crate::fmt::xc3::KIND),
     markers: &["/Party/Gold"],
-    subtitle: "A Switch save from an emulator or a dump (bf3game*.sav). Gold, play time, each character's level and experience, and the cylinder, gem and collectible amounts.",
-    tiles: &[("Gold", "/Party/Gold"), ("Play time (seconds)", "/Party/Play time (seconds)")],
+    subtitle: "A Switch save from an emulator or a dump (bf3game*.sav).",
+    tiles: &[
+        ("Gold", "/Party/Gold"),
+        ("Nopon Coins (Silver)", "/Party/Nopon Coins (Silver)"),
+        ("Nopon Coins (Gold)", "/Party/Nopon Coins (Gold)"),
+        ("Ether cylinders", "/Party/Ether cylinders"),
+        ("Play time (seconds)", "/Party/Play time (seconds)"),
+    ],
     sections: &[],
-    lists: &[],
-    tables: &[
-        Table {
-            title: "Characters",
-            path: "/Characters",
-            name: &[],
-            cols: &[("Level", "/Level"), ("Experience", "/Experience"), ("Bonus experience", "/Bonus experience")],
-            only: &[],
-            names: &[],
-        },
-        Table {
-            title: "Ether cylinders",
-            path: "/Ether cylinders",
-            name: &[],
-            cols: &[("Amount", "/Amount")],
-            only: &[],
-            names: &[],
-        },
-        Table {
-            title: "Gem crystals",
-            path: "/Gem crystals",
-            name: &[],
-            cols: &[("Amount", "/Amount")],
-            only: &[],
-            names: &[],
-        },
-        Table {
+    lists: &[
+        List {
             title: "Collectibles",
             path: "/Collectibles",
-            name: &[],
-            cols: &[("Amount", "/Amount")],
-            only: &[],
+            shape: Shape::Map,
             names: &[],
+            max: Some(Max {
+                ids: &crate::fmt::xc3_tables::GEM_MATERIALS,
+                cap: crate::fmt::xc3::STACK,
+                caps: &[],
+                estimate: false,
+                label: "",
+                about: "Sets everything gem recipes use to 99, the most the game holds. Quest items are left alone.",
+            }),
         },
+        List { title: "Accessories", path: "/Accessories", shape: Shape::Map, names: &[], max: None },
+        List { title: "Gems", path: "/Gems", shape: Shape::Map, names: &[], max: None },
     ],
+    tables: &[Table {
+        title: "Characters",
+        path: "/Characters",
+        name: &[],
+        cols: &[("Level", "/Level"), ("Experience", "/Experience"), ("Bonus experience", "/Bonus experience")],
+        only: &[],
+        names: &[],
+    }],
 };
 
 pub(super) const MLDT: Spec = Spec {
