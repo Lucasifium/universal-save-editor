@@ -71,24 +71,32 @@ pub struct Packed {
     parts: Vec<Part>,
     chosen: usize,
     pub locked: Option<Locked>,
+    /// The header holds a number that may be a checksum the editor doesn't know.
+    pub doubt: bool,
     /// Checksums of the whole file, worked out again after everything else.
     sums: Vec<Sum>,
 }
+
+/// The most one part may unpack to.
+const MAX_PLAIN: u64 = if cfg!(target_arch = "wasm32") { 256 << 20 } else { 1 << 30 };
 
 fn unpack(d: &[u8], codec: Codec) -> Option<(Vec<u8>, usize)> {
     let mut out = Vec::new();
     let rest = match codec {
         Codec::Zlib => {
             let mut z = flate2::bufread::ZlibDecoder::new(d);
-            z.read_to_end(&mut out).ok()?;
+            (&mut z).take(MAX_PLAIN).read_to_end(&mut out).ok()?;
             z.into_inner().len()
         }
         Codec::Gzip => {
             let mut z = flate2::bufread::GzDecoder::new(d);
-            z.read_to_end(&mut out).ok()?;
+            (&mut z).take(MAX_PLAIN).read_to_end(&mut out).ok()?;
             z.into_inner().len()
         }
     };
+    if out.len() as u64 >= MAX_PLAIN {
+        return None;
+    }
     Some((out, d.len() - rest))
 }
 
@@ -253,22 +261,53 @@ impl Packed {
         &self.parts[self.chosen].name
     }
 
-    /// Whether everything the file keeps about the chosen part can be written to match.
-    fn check(&self) -> Option<Locked> {
+    /// The part shown, when there are others to choose from.
+    pub fn entry(&self) -> Option<&str> {
+        (self.parts.len() > 1).then(|| self.name())
+    }
+
+    /// Checksums and hashes in the file the editor knows how to make, as places.
+    fn known_sums(&self, areas: &[(usize, usize)]) -> Vec<(usize, usize)> {
         let d = &self.original;
-        let part = &self.parts[self.chosen];
-        let areas = self.plain_areas();
         let mut known: Vec<(usize, usize)> = self.sums.iter().map(|s| (s.at, s.algo.width())).collect();
         for p in &self.parts {
             let packed = &d[p.at..p.at + p.packed];
             let plain = unpack(packed, p.codec).map(|x| x.0).unwrap_or_default();
             for over in [packed, &plain] {
-                known.extend(inner_sums(d, &areas, over).into_iter().map(|(at, a, _)| (at, a.width())));
+                known.extend(inner_sums(d, areas, over).into_iter().map(|(at, a, _)| (at, a.width())));
             }
             if self.parts.len() > 16 {
                 break;
             }
         }
+        known
+    }
+
+    /// A number in front of or behind the only part that has the look of a checksum the editor
+    /// doesn't know: nothing sure enough to refuse edits for, but the player should hear of it.
+    fn doubtful(&self) -> bool {
+        let d = &self.original;
+        if self.locked.is_some() || self.parts.len() > 1 {
+            return false;
+        }
+        let areas = self.plain_areas();
+        let known = self.known_sums(&areas);
+        areas.iter().any(|&(a, b)| {
+            let b = b.min(a + 64);
+            (a..b.saturating_sub(3)).step_by(4).any(|at| {
+                let w = &d[at..at + 4];
+                let random = !w.contains(&0) && !w.contains(&0xFF) && w.iter().filter(|c| (32..127).contains(*c)).count() < 4 && w.iter().any(|c| *c != w[0]);
+                random && !known.iter().any(|&(k, n)| at < k + n && k < at + 4)
+            })
+        })
+    }
+
+    /// Whether everything the file keeps about the chosen part can be written to match.
+    fn check(&self) -> Option<Locked> {
+        let d = &self.original;
+        let part = &self.parts[self.chosen];
+        let areas = self.plain_areas();
+        let known = self.known_sums(&areas);
         let hash = areas.iter().any(|&(a, b)| {
             (a..b.saturating_sub(15)).any(|at| hash_like(&d[at..at + 16]) && !known.iter().any(|&(k, w)| w >= 16 && at < k + w && k < at + 16))
         });
@@ -291,7 +330,7 @@ fn hash_like(w: &[u8]) -> bool {
 /// Checksums of exactly `over` kept outside the packed streams.
 fn inner_sums(d: &[u8], areas: &[(usize, usize)], over: &[u8]) -> Vec<(usize, Algo, bool)> {
     let mut out = vec![];
-    for algo in [Algo::Crc32, Algo::Adler32, Algo::Md5, Algo::Sha1, Algo::Sha256] {
+    for algo in [Algo::Crc32, Algo::Crc32c, Algo::Adler32, Algo::Fnv1a32, Algo::Md5, Algo::Sha1, Algo::Sha256] {
         let orders: &[bool] = if algo.width() == 4 { &[false, true] } else { &[false] };
         for &be in orders {
             let v = algo.bytes(over, be);
@@ -328,8 +367,9 @@ pub fn open(d: &[u8], wanted: Option<&str>) -> Option<(Packed, Vec<u8>)> {
     if parts.iter().map(|p| p.packed).sum::<usize>() * 2 < d.len() {
         return None;
     }
-    let mut out = Packed { original: Arc::new(d.to_vec()), parts, chosen, locked: None, sums: sumfind::auto(d) };
+    let mut out = Packed { original: Arc::new(d.to_vec()), parts, chosen, locked: None, doubt: false, sums: sumfind::auto(d) };
     out.locked = out.check();
+    out.doubt = out.doubtful();
     Some((out, plain))
 }
 

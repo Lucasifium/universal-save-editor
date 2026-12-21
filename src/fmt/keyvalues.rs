@@ -21,6 +21,8 @@ struct Leaf {
 struct Kv {
     raw: Vec<u8>,
     leaves: Vec<Leaf>,
+    /// How a line reads, in a file with one value per line.
+    shape: Option<Shape>,
 }
 
 impl Backend for Kv {
@@ -50,6 +52,21 @@ impl Backend for Kv {
         } else if s.is_empty() || s.trim() != s || s.contains(['"', '{', '}', '#', ';']) || s.contains("//") {
             return Err("this value can't be empty, start or end with a space, or contain quotes, braces, # or ;".into());
         }
+        // The line has to read the same way again.
+        let l = &self.leaves[leaf];
+        let ok = match self.shape {
+            None => l.quoted || !(s.contains(char::is_whitespace) || s.starts_with("[$")),
+            Some(shape) => {
+                let from = self.raw[..l.start].iter().rposition(|&b| b == b'\n').map_or(0, |i| i + 1);
+                let to = self.raw[l.end..].iter().position(|&b| b == b'\n').map_or(self.raw.len(), |i| l.end + i);
+                let part = |a: usize, b: usize| std::str::from_utf8(&self.raw[a..b]).unwrap_or_default();
+                let line = format!("{}{s}{}", part(from, l.start), part(l.end, to));
+                read_line(line.trim_end_matches('\r'), shape).is_some_and(|r| r.value == s && r.quoted == l.quoted)
+            }
+        };
+        if !ok {
+            return Err("this value would read as something else in this file".into());
+        }
         Ok(())
     }
 
@@ -58,21 +75,29 @@ impl Backend for Kv {
     }
 }
 
-#[derive(Default)]
 struct Out {
     leaves: Vec<Leaf>,
     editable: HashMap<String, usize>,
+    /// Bytes the names of the values may still take up.
+    room: usize,
 }
 
 impl Out {
-    fn add(&mut self, map: &mut Map<String, Value>, ptr: &str, key: &str, text: &str, span: (usize, usize), quoted: bool) {
+    fn add(&mut self, map: &mut Map<String, Value>, ptr: &str, key: &str, text: &str, span: (usize, usize), quoted: bool) -> Option<()> {
         let k = insert_unique(map, key, text_to_value(text));
-        self.editable.insert(child(ptr, &k), self.leaves.len());
+        let full = child(ptr, &k);
+        self.room = self.room.checked_sub(full.len())?;
+        self.editable.insert(full, self.leaves.len());
         self.leaves.push(Leaf { start: span.0, end: span.1, quoted });
+        Some(())
     }
 
-    fn doc(self, text: &str, view: Map<String, Value>, kind: &str) -> TreeDoc {
-        TreeDoc::new(Value::Object(view), self.editable, kind, Box::new(Kv { raw: text.as_bytes().to_vec(), leaves: self.leaves }))
+    fn new(text: &str) -> Self {
+        Self { leaves: vec![], editable: HashMap::new(), room: super::laxjson::name_room(text.len()) }
+    }
+
+    fn doc(self, text: &str, view: Map<String, Value>, kind: &str, shape: Option<Shape>) -> TreeDoc {
+        TreeDoc::new(Value::Object(view), self.editable, kind, Box::new(Kv { raw: text.as_bytes().to_vec(), leaves: self.leaves, shape }))
     }
 }
 
@@ -151,7 +176,7 @@ fn block(lex: &mut Lex, ptr: &str, depth: usize, out: &mut Out) -> Option<Map<St
                 let inner = block(lex, &child(ptr, &k), depth + 1, out)?;
                 map.insert(k, Value::Object(inner));
             }
-            Tok::Word(w, span, quoted) => out.add(&mut map, ptr, key, w, span, quoted),
+            Tok::Word(w, span, quoted) => out.add(&mut map, ptr, key, w, span, quoted)?,
             Tok::Close => return None,
         }
     }
@@ -163,9 +188,9 @@ fn valve(text: &str) -> Option<TreeDoc> {
     if !first.starts_with('"') || !text.contains('{') {
         return None;
     }
-    let mut out = Out::default();
+    let mut out = Out::new(text);
     let view = block(&mut Lex { text, at: 0 }, "", 0, &mut out)?;
-    (!out.leaves.is_empty() && view.values().all(Value::is_object)).then(|| out.doc(text, view, KIND))
+    (!out.leaves.is_empty() && view.values().all(Value::is_object)).then(|| out.doc(text, view, KIND, None))
 }
 
 /// A name in a line-by-line file: a word that starts with a letter and isn't a web address or a time.
@@ -173,7 +198,7 @@ fn name_ok(s: &str) -> bool {
     s.len() <= 80 && s.starts_with(|c: char| c.is_alphabetic() || c == '_') && s.chars().all(|c| c.is_alphanumeric() || matches!(c, '_' | '.' | '-' | '[' | ']' | ' ')) && s.split(' ').count() <= 3
 }
 
-#[derive(Clone, Copy, PartialEq)]
+#[derive(Clone, Copy, Debug, PartialEq)]
 enum Shape {
     Colon,
     Quoted,
@@ -229,24 +254,24 @@ fn lines(text: &str) -> Option<TreeDoc> {
         let first = body.next()?;
         [Shape::Quoted, Shape::Verb, Shape::Colon].into_iter().find(|&s| read_line(first, s).is_some())?
     };
-    let (mut out, mut root, mut n) = (Out::default(), Map::new(), 0);
+    let (mut out, mut root, mut n) = (Out::new(text), Map::new(), 0);
     for line in text.lines().filter(|l| !comment(l)) {
         let l = read_line(line, shape)?;
         n += 1;
         let start = l.value.as_ptr() as usize - text.as_ptr() as usize;
         let span = (start, start + l.value.len());
         if l.verb.is_empty() {
-            out.add(&mut root, "", l.key, l.value, span, l.quoted);
+            out.add(&mut root, "", l.key, l.value, span, l.quoted)?;
         } else {
             let map = root.entry(l.verb).or_insert_with(|| Value::Object(Map::new())).as_object_mut()?;
-            out.add(map, &child("", l.verb), l.key, l.value, span, l.quoted);
+            out.add(map, &child("", l.verb), l.key, l.value, span, l.quoted)?;
         }
     }
-    (n >= 2).then(|| out.doc(text, root, KIND_LINES))
+    (n >= 2).then(|| out.doc(text, root, KIND_LINES, Some(shape)))
 }
 
 pub fn parse(text: &str) -> Option<TreeDoc> {
-    if !crate::memory::text_fits(text.len(), || text.lines().count() as u64) {
+    if !crate::memory::text_fits(text.len(), || (text.lines().count() + text.bytes().filter(|&b| b == b'"').count() / 2) as u64) {
         return None;
     }
     valve(text).or_else(|| lines(text))
@@ -281,6 +306,10 @@ mod tests {
         let t = "sfx_on: 1\nhud_on: True\ntime.played:1516\nname: Ash K\n";
         assert_eq!(parse(t).unwrap().kind_name, KIND_LINES);
         assert_eq!(edit(t, "/time.played", 20.into()), t.replace("1516", "20"));
+        let mut doc = parse(t).unwrap();
+        for bad in ["Ash: K", "[x]", "/x", "a #b"] {
+            assert!(doc.set("/name", bad.into()).is_err(), "{bad}");
+        }
         assert_eq!(edit(t, "/hud_on", false.into()), t.replace("True", "False"));
         let t = "\"Volume\" \"0.5\"\n\"Lang\" \"en\"\n";
         assert_eq!(edit(t, "/Lang", "de".into()), t.replace("en", "de"));

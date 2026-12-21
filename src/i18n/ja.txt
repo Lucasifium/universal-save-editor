@@ -42236,3 +42236,6 @@ this file has a checksum or signature the editor can't work out, so the game wou
 
 {0} possible locations
 = 候補 {0} か所
+
+The start of this file holds a number the editor doesn't know. If the game refuses the changed save, that number is probably a checksum: restore the backup.
+= このファイルの先頭に、エディターの知らない数値があります。変更したセーブデータをゲームが受け付けない場合、それはおそらくチェックサムです。バックアップを復元してください。

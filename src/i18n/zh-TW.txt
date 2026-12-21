@@ -42081,3 +42081,6 @@ this file has a checksum or signature the editor can't work out, so the game wou
 
 {0} possible locations
 = {0} 個可能的位置
+
+The start of this file holds a number the editor doesn't know. If the game refuses the changed save, that number is probably a checksum: restore the backup.
+= 此檔案開頭有一個編輯器不認識的數字。如果遊戲拒絕修改後的存檔，它很可能是總和檢查碼：請還原備份。

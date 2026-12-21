@@ -64,7 +64,7 @@ impl App {
         let Some(d) = &self.doc else { return };
         let inner = d.layers.iter().rev().find_map(|l| match l {
             Layer::ZipEntry { name, .. } | Layer::Copeck { name, .. } => Some(name.clone()),
-            Layer::Packed(p) => Some(p.name().to_string()),
+            Layer::Packed(p) => p.entry().map(str::to_string),
             Layer::Ps2Card { file, .. } => Some(file.name.clone()),
             Layer::PsSave { name, .. } => Some(name.clone()),
             _ => None,

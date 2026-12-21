@@ -42086,3 +42086,6 @@ this file has a checksum or signature the editor can't work out, so the game wou
 
 {0} possible locations
 = Возможных мест: {0}
+
+The start of this file holds a number the editor doesn't know. If the game refuses the changed save, that number is probably a checksum: restore the backup.
+= В начале этого файла есть число, которое редактор не знает. Если игра отклонит изменённое сохранение, скорее всего, это контрольная сумма: восстановите резервную копию.

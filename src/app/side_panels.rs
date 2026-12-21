@@ -430,7 +430,8 @@ impl App {
                     let scanning = h.scanning();
                     let mut start = false;
                     ui.horizontal(|ui| {
-                        search_type_combo(ui, h);
+                        // Places already found were read as one kind of number.
+                        ui.add_enabled_ui(!scanning || h.all_locations, |ui| search_type_combo(ui, h));
                         let mode = if scanning { &mut h.next_mode } else { &mut h.first_mode };
                         let modes: &[hex_view::ScanMode] = if scanning { &hex_view::ScanMode::NEXT } else { &hex_view::ScanMode::FIRST };
                         egui::ComboBox::from_id_salt("scan_mode").selected_text(mode.name()).width(140.0).show_named(ui, mode.name(), |ui| {
@@ -494,7 +495,7 @@ impl App {
                     }
                     if h.searched {
                         let n = h.found();
-                        ui.label(if h.results.len() >= hex_view::MAX_RESULTS { trf("{0} result(s) (capped)", &[&n]) } else { trf("{0} result(s)", &[&n]) });
+                        ui.label(if h.capped { trf("{0} result(s) (capped)", &[&n]) } else { trf("{0} result(s)", &[&n]) });
                         if n == 0 && !h.all_locations {
                             ui.weak(tr("Nothing holds that number. Untick Aligned, try Big-endian below, or start with Unknown starting value. Some games keep a number multiplied (12.50 as 1250) or as text."));
                         }

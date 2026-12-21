@@ -56,6 +56,14 @@ impl Backend for Lax {
         p.apply(&self.raw)
     }
 
+    /// A number with decimals keeps them, so it still reads as one.
+    fn normalize(&self, leaf: usize, v: Value) -> Value {
+        match (self.leaves[leaf].tok, v.as_f64().and_then(Number::from_f64)) {
+            (Tok::Float, Some(n)) => Value::Number(n),
+            _ => v,
+        }
+    }
+
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         match (self.leaves[leaf].tok, v) {
             (Tok::Text(_), Value::String(_)) | (Tok::Bool, Value::Bool(_)) | (Tok::Float, Value::Number(_)) => Ok(()),
@@ -113,6 +121,12 @@ fn unescape(s: &str) -> String {
     out
 }
 
+/// How much the full names of a text's values may take up: a very long name with many values
+/// under it would otherwise fill the memory.
+pub(super) fn name_room(text: usize) -> usize {
+    (text * 64).max(1 << 20)
+}
+
 struct Scan<'a> {
     text: &'a str,
     d: &'a [u8],
@@ -120,6 +134,8 @@ struct Scan<'a> {
     depth: usize,
     leaves: Vec<Leaf>,
     editable: HashMap<String, usize>,
+    /// Bytes the names of the values may still take up.
+    room: usize,
 }
 
 impl Scan<'_> {
@@ -194,9 +210,11 @@ impl Scan<'_> {
         }
     }
 
-    fn leaf(&mut self, ptr: &str, start: usize, tok: Tok) {
+    fn leaf(&mut self, ptr: &str, start: usize, tok: Tok) -> Option<()> {
+        self.room = self.room.checked_sub(ptr.len())?;
         self.editable.insert(ptr.to_string(), self.leaves.len());
         self.leaves.push(Leaf { start, end: self.at, tok });
+        Some(())
     }
 
     /// After an item: a comma or a line break, or the closing bracket (left to be read).
@@ -254,14 +272,14 @@ impl Scan<'_> {
             }
             quote @ (b'"' | b'\'') => {
                 let s = self.string()?;
-                self.leaf(ptr, start, Tok::Text(quote));
+                self.leaf(ptr, start, Tok::Text(quote))?;
                 Some(Value::String(s))
             }
             _ => {
                 let w = self.word().to_string();
                 match w.as_str() {
                     "true" | "false" => {
-                        self.leaf(ptr, start, Tok::Bool);
+                        self.leaf(ptr, start, Tok::Bool)?;
                         Some(Value::Bool(w == "true"))
                     }
                     "null" | "undefined" => Some(Value::Null),
@@ -270,7 +288,7 @@ impl Scan<'_> {
                     _ => {
                         let n: Number = serde_json::from_str(&w).ok()?;
                         let whole = !w.contains(['.', 'e', 'E']);
-                        self.leaf(ptr, start, if whole { Tok::Int } else { Tok::Float });
+                        self.leaf(ptr, start, if whole { Tok::Int } else { Tok::Float })?;
                         Some(Value::Number(n))
                     }
                 }
@@ -281,7 +299,10 @@ impl Scan<'_> {
 
 /// Reads `text` when it is one or more objects or lists in this looser JSON, and nothing else.
 pub fn parse(text: &str) -> Option<TreeDoc> {
-    if !text.trim_start().starts_with(['{', '[']) {
+    let scan = || Scan { text, d: text.as_bytes(), at: 0, depth: 0, leaves: vec![], editable: HashMap::new(), room: name_room(text.len()) };
+    let mut start = scan();
+    start.space()?;
+    if !matches!(start.peek(), Some(b'{' | b'[')) {
         return None;
     }
     let count = |what: u8| text.bytes().filter(|&c| c == what).count() as u64;
@@ -289,7 +310,7 @@ pub fn parse(text: &str) -> Option<TreeDoc> {
         return None;
     }
     let one = |many: bool| {
-        let mut s = Scan { text, d: text.as_bytes(), at: 0, depth: 0, leaves: vec![], editable: HashMap::new() };
+        let mut s = scan();
         s.space()?;
         let mut docs = vec![];
         while let Some(c) = s.peek() {
@@ -325,6 +346,14 @@ pub fn parse(text: &str) -> Option<TreeDoc> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn comments_first_decimals_and_huge_names() {
+        let t = "// settings\n{\"speed\": 100.5, \"n\": 1,}";
+        assert_eq!(edit(t, "/speed", 100.into()), t.replace("100.5", "100.0"));
+        let t = format!("{{\"{}\":[{}],}}", "k".repeat(100_000), "1,".repeat(20_000));
+        assert!(parse(&t).is_none());
+    }
 
     fn edit(text: &str, ptr: &str, v: Value) -> String {
         let mut doc = parse(text).unwrap_or_else(|| panic!("not read: {text}"));

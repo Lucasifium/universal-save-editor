@@ -42249,3 +42249,6 @@ this file has a checksum or signature the editor can't work out, so the game wou
 
 {0} possible locations
 = {0} posizioni possibili
+
+The start of this file holds a number the editor doesn't know. If the game refuses the changed save, that number is probably a checksum: restore the backup.
+= All'inizio di questo file c'è un numero che l'editor non conosce. Se il gioco rifiuta il salvataggio modificato, probabilmente è un checksum: ripristina il backup.

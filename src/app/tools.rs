@@ -547,7 +547,7 @@ impl App {
         let (mut added, mut outside) = (0, 0);
         for (at, name, ty) in names {
             let Some(ty) = NumType::from_name(&ty) else { continue };
-            if at + ty.size().max(1) > len {
+            if at.checked_add(ty.size().max(1)).is_none_or(|e| e > len) {
                 outside += 1;
                 continue;
             }

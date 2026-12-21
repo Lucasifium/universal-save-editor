@@ -81,7 +81,7 @@ impl Options {
         if o.zip_entry.is_none() {
             o.zip_entry = layers.iter().find_map(|l| match l {
                 Layer::ZipEntry { name, .. } => Some(name.clone()),
-                Layer::Packed(p) => Some(p.name().to_string()),
+                Layer::Packed(p) => p.entry().map(str::to_string),
                 _ => None,
             });
         }
@@ -754,7 +754,7 @@ pub fn decode_with(raw: &[u8], opts: &Options) -> Decoded {
 /// the whole file, which must not get in the way of a format's own reader.
 fn decode_deep(raw: &[u8], opts: &Options, depth: usize) -> Decoded {
     let mut d = decode_here(raw, opts);
-    if matches!(opts.read_as, ReadAs::Bytes | ReadAs::Text) || opts.sum.is_some() || depth >= 4 || d.layers.len() >= MAX_LAYERS || crate::progress::cancelled() {
+    if matches!(opts.read_as, ReadAs::Bytes | ReadAs::Text) || depth >= 4 || d.layers.len() >= MAX_LAYERS || crate::progress::cancelled() {
         return d;
     }
     // Unpacked data is only looked into when it isn't something the editor reads.
@@ -762,28 +762,63 @@ fn decode_deep(raw: &[u8], opts: &Options, depth: usize) -> Decoded {
         return d;
     }
     let wanted = opts.zip_entry.as_deref().filter(|_| d.zip_entries.is_empty());
-    if let Some((layer, inner)) = second_look(&d.content, wanted) {
+    if let Some((layer, inner)) = opts.sum.is_none().then(|| second_look(&d.content, wanted)).flatten() {
         let mut hint = None;
         let mut entries = d.zip_entries;
         if let Layer::Packed(p) = &layer {
             if entries.is_empty() && p.names().len() > 1 {
                 entries = p.names();
             }
-            hint = p.locked.map(|_| tx("The packed data in this file can be read, but not changed: the file has a checksum or layout of its own that the editor can't write to match, so the game would refuse it.").to_string());
+            if p.doubt {
+                hint = Some(tx("The start of this file holds a number the editor doesn't know. If the game refuses the changed save, that number is probably a checksum: restore the backup.").to_string());
+            }
+            hint = hint.or(p.locked.map(|_| tx("The packed data in this file can be read, but not changed: the file has a checksum or layout of its own that the editor can't write to match, so the game would refuse it.").to_string()));
         }
-        let rest = decode_deep(&inner, &Options { zip_entry: None, ..opts.clone() }, depth + 1);
+        // An entry asked for is somewhere below, unless this layer had it.
+        let used = matches!(&layer, Layer::Packed(p) if p.entry().is_some()) || d.layers.iter().any(|l| matches!(l, Layer::ZipEntry { .. }));
+        let zip_entry = opts.zip_entry.clone().filter(|_| !used);
+        let rest = decode_deep(&inner, &Options { zip_entry, ..opts.clone() }, depth + 1);
         d.layers.push(layer);
         d.layers.extend(rest.layers);
         return Decoded { layers: d.layers, content: rest.content, zip_entries: if entries.is_empty() { rest.zip_entries } else { entries }, hint: hint.or(rest.hint) };
     }
-    if let (Content::Binary(b), ReadAs::Detected | ReadAs::NoScreen) = (&mut d.content, opts.read_as) {
-        // Checksums kept fixed show as zeros: they are filled in when the file is saved.
-        for s in fmt::sumfind::auto(b).into_iter().filter(|_| !d.layers.iter().any(|l| matches!(l, Layer::Sum(_)))).collect::<Vec<_>>() {
-            b[s.at..s.at + s.algo.width()].fill(0);
-            d.layers.push(Layer::Sum(s));
-        }
+    if let (Content::Binary(_), ReadAs::Detected | ReadAs::NoScreen) = (&d.content, opts.read_as) {
+        keep_sums(&mut d);
     }
     d
+}
+
+/// Unknown data with its checksums as the file has them; they show as zeros while editing.
+pub fn with_sums(layers: &[Layer], content: &Content) -> Result<Vec<u8>, String> {
+    let n = layers.iter().rev().take_while(|l| matches!(l, Layer::Sum(_))).count();
+    encode(&layers[layers.len() - n..], content)
+}
+
+/// Finds the checksums of unknown data, to write them again when the file is saved.
+fn keep_sums(d: &mut Decoded) {
+    let Ok(whole) = with_sums(&d.layers, &d.content) else { return };
+    let split = d.layers.iter().rposition(|l| !matches!(l, Layer::Sum(_))).map_or(0, |i| i + 1);
+    let mut sums: Vec<_> = d.layers[split..].iter().filter_map(|l| if let Layer::Sum(s) = l { Some(*s) } else { None }).collect();
+    // One the player picked stays.
+    let picked = sums.len();
+    for s in fmt::sumfind::auto(&whole) {
+        if sums.iter().all(|p| s.at >= p.at + p.algo.width() || p.at >= s.at + s.algo.width()) {
+            sums.push(s);
+        }
+    }
+    if sums.len() == picked {
+        return;
+    }
+    let Some(sums) = fmt::sumfind::in_order(sums) else { return };
+    let mut shown = whole.clone();
+    sums.iter().for_each(|s| shown[s.at..s.at + s.algo.width()].fill(0));
+    let layers: Vec<Layer> = sums.into_iter().map(Layer::Sum).collect();
+    let shown = Content::Binary(shown);
+    if encode(&layers, &shown).is_ok_and(|b| b == whole) {
+        d.layers.truncate(split);
+        d.layers.extend(layers);
+        d.content = shown;
+    }
 }
 
 /// Packing found in data that nothing else could read.
@@ -4827,5 +4862,70 @@ mod download_only_tests {
         assert!(note(b"SQLite format 3\0rest").is_some());
         assert!(note(b"\0\xbf\0\0\0\x20TCSO\0\x04\0\0\0\0\0").is_some());
         assert!(note(&[1, 2, 3, 4]).is_none());
+    }
+}
+
+#[cfg(test)]
+mod second_look_tests {
+    use super::*;
+    use base64::Engine as _;
+
+    fn data(n: u32) -> Vec<u8> {
+        (0..n).flat_map(|i| (i.wrapping_mul(2_654_435_761) >> 9).to_le_bytes()).collect()
+    }
+
+    fn unchanged(raw: &[u8]) -> Decoded {
+        let d = decode(raw);
+        assert_eq!(encode(&d.layers, &d.content).unwrap(), raw);
+        d
+    }
+
+    #[test]
+    fn checksums_over_checksums_are_kept_right() {
+        // An MD5 of the data, and a CRC-32 over both.
+        let make = |body: &[u8]| {
+            let mut inner = <md5::Md5 as md5::Digest>::digest(body).to_vec();
+            inner.extend(body);
+            let mut out = flate2::Crc::new();
+            out.update(&inner);
+            [&out.sum().to_le_bytes()[..], &inner].concat()
+        };
+        let mut body = data(500);
+        let d = unchanged(&make(&body));
+        assert_eq!(d.layers.iter().filter(|l| matches!(l, Layer::Sum(_))).count(), 2);
+        let Content::Binary(mut b) = d.content else { panic!("not binary") };
+        b[20 + 100] ^= 0x11;
+        body[100] ^= 0x11;
+        assert_eq!(encode(&d.layers, &Content::Binary(b)).unwrap(), make(&body));
+    }
+
+    #[test]
+    fn base64_text_is_unpacked_also_after_a_prefix() {
+        let b64 = |d: &[u8]| base64::engine::general_purpose::STANDARD.encode(d);
+        let d = unchanged(b64(&data(300)).as_bytes());
+        assert!(matches!((&d.layers[..], &d.content), ([Layer::Base64Text { .. }], Content::Binary(b)) if *b == data(300)));
+        let json = format!("{{\"gold\":250,\"note\":\"{}\"}}", "x".repeat(90));
+        let d = unchanged(format!("v2|{}", b64(json.as_bytes())).as_bytes());
+        assert!(matches!((&d.layers[..], &d.content), ([Layer::Base64Text { .. }], Content::Json { .. })));
+    }
+
+    #[test]
+    fn json_behind_a_header_or_a_key_opens_by_name() {
+        let json = format!("{{\"gold\":250,\"names\":[{}\"end\"]}}", "\"Harbor\",\"Lamp\",".repeat(40));
+        let mut z = flate2::write::ZlibEncoder::new(vec![], flate2::Compression::default());
+        z.write_all(json.as_bytes()).unwrap();
+        let z = z.finish().unwrap();
+        let file = [b"SAV1", &(json.len() as u32).to_le_bytes()[..], &(z.len() as u32).to_le_bytes(), &z].concat();
+        let d = unchanged(&file);
+        assert!(matches!((&d.layers[..], &d.content), ([Layer::Packed(_)], Content::Json { .. })));
+        let hidden: Vec<u8> = json.bytes().zip(b"lantern".iter().cycle()).map(|(b, k)| b ^ k).collect();
+        let d = unchanged(&hidden);
+        assert!(matches!((&d.layers[..], &d.content), ([Layer::XorFound(_)], Content::Json { .. })));
+    }
+
+    #[test]
+    fn a_picture_is_named_as_one() {
+        let d = decode(&[b"\x89PNG\r\n\x1a\n", &data(50)[..]].concat());
+        assert!(d.hint.is_some_and(|h| h.contains("PNG")));
     }
 }

@@ -258,7 +258,8 @@ fn near(ty: NumType, a: f64, b: f64) -> bool {
 /// `before` is the data the existing locations were found in (or `None` on a first scan),
 /// `now` the data to test. `candidates` are the locations still in play; `None` means every
 /// location (a first scan, or after an unknown-value start). `aligned` tests only offsets that
-/// are a multiple of the type's size, which is how most games lay numbers out.
+/// are a multiple of the type's size, which is how most games lay numbers out. `guess` leaves out
+/// floats no game would keep: any other bytes read as floats give wild numbers.
 #[allow(clippy::too_many_arguments)]
 pub fn scan(
     ty: NumType,
@@ -270,6 +271,7 @@ pub fn scan(
     b: &str,
     be: bool,
     aligned: bool,
+    guess: bool,
 ) -> Result<Vec<usize>, String> {
     let size = ty.size();
     if size == 0 {
@@ -304,6 +306,17 @@ pub fn scan(
             return false;
         }
         let old = || before.and_then(|d| number_at(ty, d, o, be));
+        if guess && ty.is_float() {
+            let fits = match mode {
+                // The player typed the number.
+                ScanMode::Exact => true,
+                ScanMode::Between => v == 0.0 || v.abs() >= [x, y].iter().filter(|n| **n != 0.0).fold(1e-3, |l: f64, n| l.min(n.abs())),
+                _ => sensible(ty, v) && old().is_none_or(|p| sensible(ty, p)),
+            };
+            if !fits {
+                return false;
+            }
+        }
         let raw_same = || before.and_then(|d| d.get(o..o + size)) == now.get(o..o + size);
         match mode {
             ScanMode::Exact => near(ty, v, x),
@@ -332,8 +345,8 @@ pub fn scan(
 pub type Hit = (usize, NumType);
 
 /// A float that could be a game's number, rather than other bytes read as one.
-fn sensible(v: f64) -> bool {
-    v == 0.0 || (1e-3..1e9).contains(&v.abs())
+fn sensible(ty: NumType, v: f64) -> bool {
+    v == 0.0 || (1e-3..if ty == NumType::F64 { 1e15 } else { 1e9 }).contains(&v.abs())
 }
 
 /// The kinds of number that could hold `x`. A small number in a wide field is found by the
@@ -370,7 +383,7 @@ pub fn changed_number(a: &[u8], b: &[u8], s: usize, e: usize, be: bool) -> Optio
     let (fx, fy) = both(NumType::F32, at)?;
     // A decimal number that changed hardly ever changes in its last digits only.
     let top = if be { at..at + 2 } else { at + 2..at + 4 };
-    if fx.is_finite() && fy.is_finite() && sensible(fx) && sensible(fy) && a[top.clone()] != b[top] {
+    if fx.is_finite() && fy.is_finite() && sensible(NumType::F32, fx) && sensible(NumType::F32, fy) && a[top.clone()] != b[top] {
         return Some((at, NumType::F32));
     }
     let half = s & !1;
@@ -419,6 +432,8 @@ pub struct HexState {
     pub shown: Vec<Hit>,
     /// The bytes the results cover.
     pub result_set: HashSet<usize>,
+    /// A kind of number had more places than are kept.
+    pub capped: bool,
     pub searched: bool,
     /// Scan options: how the first scan and each refine pick locations.
     pub first_mode: ScanMode,
@@ -456,6 +471,7 @@ impl Default for HexState {
             results: Vec::new(),
             shown: Vec::new(),
             result_set: HashSet::new(),
+            capped: false,
             searched: false,
             first_mode: ScanMode::Exact,
             next_mode: ScanMode::Exact,
@@ -479,6 +495,7 @@ impl HexState {
         self.shown.sort_by_key(|&(o, t)| (rank(t), o));
         let text = encode_value(self.search_type, &self.search_text, self.big_endian).map(|p| p.len()).unwrap_or(1);
         self.result_set = self.shown.iter().flat_map(|&(o, t)| o..o + if t.size() == 0 { text } else { t.size() }).collect();
+        self.capped = NumType::ALL.iter().any(|t| results.iter().filter(|h| h.1 == *t).count() >= MAX_RESULTS);
         self.results = results;
         self.searched = true;
     }
@@ -505,16 +522,17 @@ impl HexState {
             vec![self.search_type]
         } else if mode == ScanMode::Exact {
             kinds_for(parse_num(&self.search_text)?)
+        } else if mode == ScanMode::Between {
+            let (a, b) = (kinds_for(parse_num(&self.search_text)?.round()), kinds_for(parse_num(&self.search_text2)?.round()));
+            NumType::GUESSES.into_iter().filter(|t| a.contains(t) || b.contains(t)).collect()
         } else {
             vec![NumType::I32, NumType::F32, NumType::F64, NumType::U16, NumType::U8]
         };
         let mut out = vec![];
         for ty in kinds {
             let at: Vec<usize> = self.results.iter().filter(|h| h.1 == ty).map(|h| h.0).collect();
-            let found = scan(ty, mode, before, now, (!everywhere).then_some(&at[..]), &self.search_text, &self.search_text2, self.big_endian, self.aligned)?;
-            // Read as floats, other bytes give wild numbers: a guess leaves those out.
-            let ok = |o: usize| !self.search_any || !ty.is_float() || [Some(now), before].into_iter().flatten().all(|d| number_at(ty, d, o, self.big_endian).is_some_and(sensible));
-            out.extend(found.into_iter().filter(|&o| ok(o)).map(|o| (o, ty)));
+            let found = scan(ty, mode, before, now, (!everywhere).then_some(&at[..]), &self.search_text, &self.search_text2, self.big_endian, self.aligned, self.search_any)?;
+            out.extend(found.into_iter().map(|o| (o, ty)));
         }
         Ok(out)
     }

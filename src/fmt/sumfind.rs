@@ -285,6 +285,23 @@ pub fn find(d: &[u8], others: &[Vec<u8>]) -> Vec<Sum> {
     out
 }
 
+/// Puts checksums in the order they were made: writing each once, from the last to the first,
+/// makes them all right. `None` when two of them cover each other.
+pub fn in_order(mut sums: Vec<Sum>) -> Option<Vec<Sum>> {
+    let covers = |a: &Sum, b: &Sum| match a.span {
+        Span::After => b.at > a.at,
+        Span::Before => b.at < a.at,
+        Span::Zeroed => true,
+    };
+    let mut out = vec![];
+    while !sums.is_empty() {
+        let i = (0..sums.len()).find(|&i| (0..sums.len()).all(|j| i == j || !covers(&sums[i], &sums[j])))?;
+        out.push(sums.remove(i));
+    }
+    out.reverse();
+    Some(out)
+}
+
 /// The checksums that a file holds beyond doubt, found without being asked: only kinds that
 /// don't match by chance (32 bits or more), in the places games keep them, and, when there is
 /// more than one, only if all of them can be kept right together.
@@ -297,7 +314,9 @@ pub fn auto(d: &[u8]) -> Vec<Sum> {
     for algo in [Algo::Sha256, Algo::Sha1, Algo::Md5, Algo::Crc32, Algo::Crc32c, Algo::Fnv1a32, Algo::Adler32] {
         let w = algo.width();
         // The slower ones on big files would hold up opening them.
-        if n < w + 16 || (algo != Algo::Crc32 && n > 2 << 20) || (algo == Algo::Adler32 && n < 512) {
+        let most = if algo == Algo::Crc32 { 8 << 20 } else { 1 << 20 };
+        let most = if cfg!(target_arch = "wasm32") { most / 4 } else { most };
+        if n < w + 16 || n > most || (algo == Algo::Adler32 && n < 512) {
             continue;
         }
         let head: Vec<usize> = (0..=if algo.is_hash() { 32 } else { 64 }).step_by(4).filter(|at| at + w + 16 <= n).collect();
@@ -309,18 +328,24 @@ pub fn auto(d: &[u8]) -> Vec<Sum> {
                 continue;
             }
             let orders: &[bool] = if algo.is_hash() { &[false] } else { &[false, true] };
-            let hit = spans.iter().flat_map(|&span| orders.iter().map(move |&be| Sum { algo, at, be, span })).find(|s| s.holds(d));
+            let hit = spans.iter().find_map(|&span| {
+                let sum = Sum { algo, at, be: false, span };
+                let v = sum.compute(d)?;
+                let stored = &d[at..at + w];
+                orders.iter().find(|&&be| if be { v.iter().rev().eq(stored) } else { v == stored }).map(|&be| Sum { be, ..sum })
+            });
             out.extend(hit);
         }
     }
+    let Some(out) = in_order(out) else { return vec![] };
     // Changes a byte none of them holds and sees whether they can all be made right again.
     let free = (0..n).rev().find(|&i| out.iter().all(|s| i < s.at || i >= s.at + s.algo.width()));
     let mut trial = d.to_vec();
     if let Some(i) = free {
         trial[i] ^= 0x55;
     }
-    if fix_all(&out, &mut trial).is_err() {
-        out.clear();
+    if out.iter().rev().any(|s| s.fix(&mut trial).is_err()) || !out.iter().all(|s| s.holds(&trial)) {
+        return vec![];
     }
     out
 }

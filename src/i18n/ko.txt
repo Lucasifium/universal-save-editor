@@ -42251,3 +42251,6 @@ this file has a checksum or signature the editor can't work out, so the game wou
 
 {0} possible locations
 = 가능한 위치 {0}곳
+
+The start of this file holds a number the editor doesn't know. If the game refuses the changed save, that number is probably a checksum: restore the backup.
+= 이 파일의 시작 부분에 편집기가 모르는 숫자가 있습니다. 바꾼 세이브를 게임이 거부하면 그 숫자는 체크섬일 가능성이 큽니다. 백업을 복원하세요.

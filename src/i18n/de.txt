@@ -1998,7 +1998,7 @@ Add names from a file someone shared (exported names or a template)
 = Namen aus einer geteilten Datei hinzufügen (exportierte Namen oder eine Vorlage)
 
 Find a value, step by step
-= Einen Wert finden, Schritt für Schritt
+= Wert finden, Schritt für Schritt
 
 Hide
 = Ausblenden
@@ -42248,3 +42248,6 @@ this file has a checksum or signature the editor can't work out, so the game wou
 
 {0} possible locations
 = {0} mögliche Stellen
+
+The start of this file holds a number the editor doesn't know. If the game refuses the changed save, that number is probably a checksum: restore the backup.
+= Am Anfang dieser Datei steht eine Zahl, die der Editor nicht kennt. Lehnt das Spiel den geänderten Spielstand ab, ist sie wahrscheinlich eine Prüfsumme: Stellen Sie dann die Sicherung wieder her.

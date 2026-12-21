@@ -8,7 +8,7 @@ pub(super) struct TextFind {
     text: String,
     /// The match shown, counting from 0.
     at: usize,
-    /// Select the match and scroll to it.
+    /// Scroll to the match.
     go: bool,
 }
 
@@ -77,20 +77,21 @@ impl App {
             }
         });
         ui.add_space(4.0);
-        let target = found.get(f.at).copied().filter(|_| std::mem::take(&mut f.go));
+        let target = found.get(f.at).copied();
+        let go = std::mem::take(&mut f.go);
         let len = f.text.trim().chars().count();
         let changed = ScrollArea::both()
             .auto_shrink([false, false])
             .show_locked(ui, |ui| {
-                let mut out = TextEdit::multiline(text).code_editor().interactive(live).desired_width(f32::INFINITY).show(ui);
+                let out = TextEdit::multiline(text).code_editor().interactive(live).desired_width(f32::INFINITY).show(ui);
                 if let Some(at) = target {
-                    use egui::text::{CCursor, CCursorRange};
                     let from = text.get(..at).map_or(0, |t| t.chars().count());
-                    let range = CCursorRange::two(CCursor::new(from), CCursor::new(from + len));
-                    let place = out.galley.pos_from_ccursor(range.primary).translate(out.galley_pos.to_vec2());
-                    out.state.cursor.set_char_range(Some(range));
-                    out.state.store(ui.ctx(), out.response.id);
-                    ui.scroll_to_rect(place.expand(24.0), Some(egui::Align::Center));
+                    let place = |i: usize| out.galley.pos_from_ccursor(egui::text::CCursor::new(i)).translate(out.galley_pos.to_vec2());
+                    let hit = place(from).union(place(from + len));
+                    ui.painter().rect_filled(hit.expand2(egui::vec2(1.0, 0.0)), 2.0, ui.visuals().selection.bg_fill.gamma_multiply(0.45));
+                    if go {
+                        ui.scroll_to_rect(hit.expand(24.0), Some(egui::Align::Center));
+                    }
                 }
                 out.response.changed()
             })

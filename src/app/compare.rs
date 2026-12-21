@@ -16,6 +16,15 @@ pub(super) struct Compare {
     moved: Moved,
     /// Places in unknown data that were read as numbers, and how.
     kinds: std::sync::Arc<HashMap<String, NumType>>,
+    /// The byte order those numbers were read in.
+    big_endian: bool,
+}
+
+impl Compare {
+    /// The rows are places in the bytes shown, so they mean nothing in another file.
+    pub fn by_place(&self) -> bool {
+        self.diffs.iter().any(|d| d.0.starts_with("0x"))
+    }
 }
 
 /// Which differences to list, by how the other save's number compares.
@@ -165,7 +174,7 @@ impl App {
             return self.fail(tr("Those two files aren't the same kind of save, so they can't be compared."));
         };
         let n = diffs.len();
-        self.compare = Some(Compare { other, diffs, filter: String::new(), moved: Moved::Any, kinds: kinds.into() });
+        self.compare = Some(Compare { other, diffs, filter: String::new(), moved: Moved::Any, kinds: kinds.into(), big_endian: self.hex.big_endian });
         self.info(if n == 1 { tr("1 difference found.").to_string() } else { trf("{0} differences found.", &[&n]) });
     }
 
@@ -198,12 +207,13 @@ impl App {
         };
         let binary = bytes.is_some();
         let kinds = cmp.kinds.clone();
+        let big_endian = cmp.big_endian;
         let place = |p: &str| p.strip_prefix("0x").and_then(|h| usize::from_str_radix(h, 16).ok());
         let show = |v: &Option<Value>| v.as_ref().map(widgets::display_shown).unwrap_or_else(|| tr("(missing)").into());
         // This save's *current* value, so rows update after edits.
         let mine_of = |p: &str, original: &Option<Value>| -> Option<Value> {
             if let Some(b) = bytes {
-                let now = kinds.get(p).and_then(|&ty| hex_view::read_value(ty, b, place(p)?, self.hex.big_endian));
+                let now = kinds.get(p).and_then(|&ty| hex_view::read_value(ty, b, place(p)?, big_endian));
                 now.and_then(|t| serde_json::from_str(&t).ok()).or_else(|| original.clone())
             } else {
                 self.doc.as_ref().and_then(|d| root(&d.content)).and_then(|r| r.pointer(p)).cloned()
@@ -328,7 +338,7 @@ impl App {
             self.apply_edit(p, v, now);
         }
         if let Some((at, ty, v)) = take_bytes {
-            match hex_view::encode_value(ty, &v.to_string(), self.hex.big_endian) {
+            match hex_view::encode_value(ty, &v.to_string(), big_endian) {
                 Ok(b) => self.apply_bytes(at, b),
                 Err(e) => self.fail(e),
             }

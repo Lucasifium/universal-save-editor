@@ -416,9 +416,9 @@ struct NumberTest {
 impl NumberTest {
     /// The test at the end of a search, and the text in front of it.
     fn split(needle: &str) -> Option<(NumberTest, &str)> {
-        let at = needle.find(['=', '<', '>']).or_else(|| needle.rfind(char::is_whitespace).map(|i| i + 1)).unwrap_or(0);
+        let at = needle.find(['=', '<', '>']).or_else(|| needle.char_indices().rev().find(|(_, c)| c.is_whitespace()).map(|(i, c)| i + c.len_utf8())).unwrap_or(0);
         let (text, test) = (needle[..at].trim(), needle[at..].trim());
-        let num = |s: &str| s.trim().replace(',', "").parse::<f64>().ok().filter(|n| n.is_finite());
+        let num = |s: &str| widgets::parse_number(s, false).and_then(|n| n.as_f64()).filter(|n| n.is_finite());
         let (inf, t) = (f64::INFINITY, test);
         let made = |lo, hi, ends| Some(NumberTest { lo, hi, ends });
         let test = if let Some(r) = t.strip_prefix(">=") {
@@ -480,6 +480,7 @@ pub fn filter_with(model: &Model, root: &Value, needle: &str, advanced: bool, co
     }
     let test = NumberTest::split(&needle);
     let text = test.map_or(needle.as_str(), |t| t.1);
+    let whole = Search { needle: &needle, contexts: if needle.is_empty() { Vec::new() } else { model.contexts.matching(&needle) } };
     let search = Search { needle: text, contexts: if text.is_empty() { Vec::new() } else { model.contexts.matching(text) } };
     // (The browser has one thread and can't start another.)
     let threads = std::thread::available_parallelism().map_or(1, |n| n.get());
@@ -494,8 +495,9 @@ pub fn filter_with(model: &Model, root: &Value, needle: &str, advanced: bool, co
                 (advanced || r.editable)
                     && match test {
                         Some((t, _)) => model.value(root, i).is_some_and(|v| t.passes(v)) && (text.is_empty() || search.text_matches(model, i)),
-                        None => needle.is_empty() || search.text_matches(model, i) || model.value(root, i).is_some_and(|v| value_contains(v, &needle)),
+                        None => needle.is_empty(),
                     }
+                    || !needle.is_empty() && (whole.text_matches(model, i) || model.value(root, i).is_some_and(|v| value_contains(v, &needle)))
             };
             let hits: Vec<usize> = if needle.is_empty() || end - start < PARALLEL_ROWS || threads == 1 {
                 (start..end).filter(|&i| wanted(i)).collect()
@@ -929,6 +931,7 @@ mod tests {
         assert_eq!(hits("gold <100"), [json!(25)]);
         assert_eq!(hits("gold 1,000..2,000"), [json!(1250)]);
         assert_eq!(hits("25").len(), 4, "plain digits still search in the text of a value");
+        assert_eq!(hits("\u{3000}25\u{3000}\u{a0}7"), Vec::<Value>::new());
         assert_eq!(NumberTest::split("<b>"), None);
         assert_eq!(NumberTest::split("a..b"), None);
     }

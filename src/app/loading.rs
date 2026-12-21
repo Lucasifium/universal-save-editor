@@ -235,6 +235,9 @@ impl App {
     /// Shows a decoded file (from `load_with` or the worker thread).
     pub(super) fn finish_load(&mut self, path: &Path, opts: formats::Options, raw_len: usize, p: Prepared) {
         let Prepared { decoded, baseline, names, note, game, model, running, stamp, cjk } = p;
+        if self.compare.as_ref().is_some_and(|c| c.by_place()) {
+            self.compare = None;
+        }
         // Saving, reloading and reverting read the file back from the entry shown now.
         let opts = opts.pinned(&decoded.layers);
         // Opened without the game screen (File \u{203A} Open as).
@@ -337,7 +340,7 @@ impl App {
             return;
         }
         let Some(kept) = crate::hexnames::Store::load().of(path) else { return };
-        let labels: BTreeMap<usize, OffsetLabel> = kept.labels.into_iter().filter(|(o, l)| o + l.ty.size() <= b.len()).collect();
+        let labels: BTreeMap<usize, OffsetLabel> = kept.labels.into_iter().filter(|(o, l)| o.checked_add(l.ty.size()).is_some_and(|e| e <= b.len())).collect();
         if labels.is_empty() {
             return;
         }
@@ -441,11 +444,14 @@ impl App {
         let own = formats::Options::for_path(other);
         let opts = formats::Options { ext: own.ext, path: own.path, sum: d.opts.sum, ..d.opts.clone() };
         let there = formats::decode_with(&raw, &opts);
-        let Content::Binary(there) = there.content else {
+        // A save shown as hex by choice opens as something else.
+        let own = || crate::vfs::read(&d.path).ok().map(|raw| formats::decode_with(&raw, &d.opts).content);
+        let alike = matches!(there.content, Content::Binary(_)) || own().is_some_and(|c| std::mem::discriminant(&c) == std::mem::discriminant(&there.content));
+        let Some(there) = there.content.to_bytes().ok().filter(|_| alike) else {
             return self.fail(tr("Those two files aren't the same kind of save, so they can't be compared."));
         };
         let same_size = here.len() == there.len();
-        match self.hex.refine(here, &there) {
+        match self.hex.refine(here, &there[..there.len().min(here.len())]) {
             Err(e) => self.fail(e),
             Ok((before, after)) => {
                 let mut said = trf("Checked against {0}: {1} \u{203A} {2} possible locations.", &[&file_name(other), &before, &after]);
