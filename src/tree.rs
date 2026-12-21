@@ -28,6 +28,11 @@ pub trait Backend: std::fmt::Debug + Send + Sync {
     fn check_with(&self, leaf: usize, v: &Value, _view: &Value) -> Result<(), String> {
         self.check(leaf, v)
     }
+    /// Why this value can't go in even if it's the one the file held (it no longer fits the
+    /// other values).
+    fn refuses(&self, _leaf: usize, _v: &Value, _view: &Value) -> Option<String> {
+        None
+    }
     /// Number of extra places kept in sync with a leaf (e.g. Ren'Py rollback history).
     fn linked(&self, _leaf: usize) -> usize {
         0
@@ -95,6 +100,9 @@ impl Backend for Limited {
         }
         self.inner.check_with(leaf, v, view)
     }
+    fn refuses(&self, leaf: usize, v: &Value, view: &Value) -> Option<String> {
+        self.inner.refuses(leaf, v, view)
+    }
     fn linked(&self, leaf: usize) -> usize {
         self.inner.linked(leaf)
     }
@@ -140,6 +148,9 @@ impl Backend for Follows {
     }
     fn check_with(&self, leaf: usize, v: &Value, view: &Value) -> Result<(), String> {
         self.inner.check_with(leaf, v, view)
+    }
+    fn refuses(&self, leaf: usize, v: &Value, view: &Value) -> Option<String> {
+        self.inner.refuses(leaf, v, view)
     }
     fn linked(&self, leaf: usize) -> usize {
         self.inner.linked(leaf)
@@ -199,6 +210,9 @@ impl Backend for Ruled {
     fn check_with(&self, leaf: usize, v: &Value, view: &Value) -> Result<(), String> {
         self.inner.check_with(leaf, v, view)?;
         self.pointers.get(&leaf).map_or(Ok(()), |p| self.rules.check(p, v, view))
+    }
+    fn refuses(&self, leaf: usize, v: &Value, view: &Value) -> Option<String> {
+        self.pointers.get(&leaf).and_then(|p| self.rules.check(p, v, view).err()).or_else(|| self.inner.refuses(leaf, v, view))
     }
     fn linked(&self, leaf: usize) -> usize {
         self.inner.linked(leaf)
@@ -305,7 +319,7 @@ impl TreeDoc {
                     // The value the file itself held can always be put back (undo, or typing it
                     // again), even when it is outside the range the format allows for edits:
                     // otherwise undo after editing such a value would leave the edit in place.
-                    let as_read = self.original.pointer(ptr) == Some(&v) && self.backend.check(leaf, &v).is_err() && !self.reshaped();
+                    let as_read = self.original.pointer(ptr) == Some(&v) && self.backend.check(leaf, &v).is_err() && !self.reshaped() && self.backend.refuses(leaf, &v, &self.view).is_none();
                     if !as_read {
                         return Err(e);
                     }

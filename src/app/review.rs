@@ -452,6 +452,32 @@ pub(super) mod tests {
     }
 
     #[test]
+    fn undo_puts_back_values_a_new_edit_could_not() {
+        let mut head = vec![0u8; 0x40];
+        head[..4].copy_from_slice(b"DATA");
+        head[0x20] = 0x40;
+        let f = Fixture::new("undo-refused", &crate::fmt::p5r::pack(&head, &crate::fmt::p5r::tests::blank()));
+        let mut app = f.app();
+        let edit = |app: &mut App, ptr: &str, v: Value| {
+            app.apply_edit(ptr.into(), v, 0.0);
+            app.last_edit = None;
+        };
+        let (one, two) = ("/Joker/Persona 01/Persona", "/Joker/Persona 02/Persona");
+        edit(&mut app, one, json!("Jack Frost"));
+        // One Persona, one slot; no level below 1 for a new one, though the empty slot had 0.
+        edit(&mut app, two, json!("Jack Frost"));
+        edit(&mut app, "/Joker/Persona 01/Level", json!(0));
+        edit(&mut app, "/Joker/Persona 01/Luck", json!(0));
+        assert_eq!((val(&app, two), val(&app, "/Joker/Persona 01/Level"), val(&app, "/Joker/Persona 01/Luck")), (json!("None"), json!(11), json!(7)));
+        let states = [val(&app, "")];
+        edit(&mut app, one, json!("Pixie"));
+        edit(&mut app, two, json!("Jack Frost"));
+        app.undo_redo(true);
+        app.undo_redo(true);
+        assert_eq!(val(&app, ""), states[0]);
+    }
+
+    #[test]
     fn with_nothing_ticked_nothing_is_written() {
         let f = Fixture::new("review-none", br#"{"gold": 100, "level": 3}"#);
         let before = std::fs::read(&f.path).unwrap();

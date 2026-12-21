@@ -127,13 +127,23 @@ impl Rules for Links {
         let slot = self.slots.iter().any(|s| s == base);
         let name = v.as_str().filter(|n| *n != NONE);
         if slot && key == "Persona" {
-            if name.is_some() && self.original.get(ptr) != Some(v) && self.slots.iter().any(|s| s != base && Self::text(view, &format!("{s}/Persona")) == name) {
+            // Two slots that hold the same Persona in the file can stay that way.
+            let read_so = self.original.get(ptr) == Some(v);
+            let held = |s: &String| {
+                let other = format!("{s}/Persona");
+                *s != base && Self::text(view, &other) == name && !(read_so && self.as_read(&other, view))
+            };
+            if name.is_some() && self.slots.iter().any(held) {
                 return Err("This Persona is already in another slot".into());
             }
             return Ok(());
         }
         if slot && Self::text(view, &format!("{base}/Persona")) == Some(NONE) {
             return Err("Pick a Persona for this slot first".into());
+        }
+        // A Persona that wasn't in the file has no old level or stats to go back to.
+        if slot && (key == "Level" || STATS.contains(&key)) && v.as_i64().is_none_or(|n| n < 1) && !self.as_read(&format!("{base}/Persona"), view) {
+            return Err("Must be between 1 and 99".into());
         }
         Ok(())
     }

@@ -580,6 +580,25 @@ pub mod tests {
     }
 
     #[test]
+    fn a_persona_fits_in_one_slot() {
+        let mut d = blank();
+        let at = TABLE + 0x4C;
+        persona::write_form(&mut d[at..at + PERSONA], by_id(FORMS, 5).unwrap(), persona_exp);
+        d[at] = 1;
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Joker/Persona 01/Persona", "Pixie".into()).unwrap();
+        doc.set("/Joker/Persona 02/Persona", "Jack Frost".into()).unwrap();
+        // Not even back where the file had it, while another slot holds it.
+        assert!(doc.set("/Joker/Persona 01/Persona", "Jack Frost".into()).is_err());
+        // Twice in the file: that can be put back.
+        d.copy_within(at..at + PERSONA, at + PERSONA);
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Joker/Persona 01/Persona", "Pixie".into()).unwrap();
+        doc.set("/Joker/Persona 01/Persona", "Jack Frost".into()).unwrap();
+        assert_eq!(doc.view["Joker"]["Persona 01"], doc.view["Joker"]["Persona 02"]);
+    }
+
+    #[test]
     fn levels_bring_their_experience() {
         assert_eq!([4, 5, 15, 30, 36, 45, 60].map(party_exp), [99, 185, 4735, 37810, 65328, 127585, 302410]);
         assert_eq!((persona_exp(1), persona_exp(98), persona_exp(99)), (0, 1_729_921, 1_764_984));
