@@ -6,6 +6,13 @@ use crate::i18n::tr;
 #[allow(dead_code)]
 pub fn all() -> Vec<&'static str> {
     vec![
+        tr("Money is counted in silver (100 = 1 gold, with copper as the decimals). Items are listed by the game's own ids."),
+        tr("Red points"),
+        tr("Green points"),
+        tr("Blue points"),
+        tr("Tools and gear"),
+        tr("Energy"),
+        tr("Keeper"),
         tr("A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing."),
         tr("A character .json from AppData\\LocalLow\\Pugstorm\\Core Keeper\\Steam\\<id>\\saves. Skill experience, coins, health and inventory counts. Close the game before editing."),
         tr("A map.wbox from AppData\\LocalLow\\mkarpenko\\WorldBox\\saves\\saveN (zlib-compressed JSON, unpacked and packed again). Every unit's level, experience, health, hunger and ruler stats, and the first village's stored resources."),

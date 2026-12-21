@@ -163,7 +163,7 @@ static HASH_KEYS: [&str; 2] = ["_Hash", "Hash"];
 ///   nesting differ between games, versions and saves; a field with a distinctive name is
 ///   found wherever it is.
 pub fn resolve(root: &Value, p: &str) -> String {
-    if !p.contains("/@") && !p.contains("/=") && !p.contains("/**/") {
+    if !p.contains("/@") && !p.contains("/=") && !p.contains("/**/") && !p.contains("/^") {
         return p.to_string();
     }
     if p.contains("/**/") {
@@ -197,6 +197,16 @@ fn resolve_steps(root: &Value, p: &str) -> String {
             }
             cur = Some(found);
             i += if stop { 2 } else { 1 };
+            continue;
+        }
+        // `^names=wanted/values`: two arrays side by side. The entry of `values` at the place
+        // where `names` holds `wanted`.
+        if let Some((names, wanted)) = seg.strip_prefix('^').and_then(|s| s.split_once('=')) {
+            let at = cur.and_then(|c| c.get(names)).and_then(Value::as_array).and_then(|a| a.iter().position(|v| v.as_str() == Some(wanted)));
+            let (Some(at), Some(values)) = (at, segs.get(i + 1)) else { return "/\u{0}no such entry".to_string() };
+            out.push_str(&format!("/{values}/{at}"));
+            cur = cur.and_then(|c| c.get(*values)).and_then(|a| a.get(at));
+            i += 2;
             continue;
         }
         let seg = match (seg.strip_prefix('@').and_then(|h| h.parse::<u64>().ok()), cur) {
@@ -786,12 +796,14 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                                     let short = short_item_name(&name);
                                     let resp = ui.label(short.clone());
                                     if short != name {
-                                        resp.on_hover_text(name);
+                                        resp.on_hover_text(name.as_str());
                                     }
                                 }
                                 for (ci, (_, k)) in used.iter().map(|&ci| (ci, &t.cols[ci])) {
                                     let p = resolve(cx.root, &cell_path(t_path, key, k));
                                     if cx.get(&p).is_some() {
+                                        let row = if name.is_empty() { format!("#{}", r + 1) } else { short_item_name(&name) };
+                                        cx.name_value(ui, &p, &format!("{row}, {}", tr_text(t.cols[ci].0)));
                                         // A column that mixes small and big numbers gets no −/+ at all, so its boxes line up.
                                         if mixed[ci] {
                                             cx.compact(ui, &p, widths[ci]);
@@ -865,7 +877,13 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                         let grid = egui::Grid::new(("simple_list", i, li, col)).num_columns(2).spacing([14.0, 4.0]).max_col_width((ui.available_width() - 110.0 - 14.0 - 84.0).max(90.0));
                         grid.show(ui, |ui| {
                             for (name, p) in &shown[range] {
-                                cx.label(ui, name, p);
+                                // Long tables of names are the game's own item names: left as they are
+                                // rather than translating the few that match a word of the editor.
+                                if l.names.len() > 100 {
+                                    cx.label_as_is(ui, name, p);
+                                } else {
+                                    cx.label(ui, name, p);
+                                }
                                 let n = cx.edits.len();
                                 ui.horizontal(|ui| cx.editor(ui, p, 110.0));
                                 if cx.edits.len() > n {
@@ -885,6 +903,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     if s.name == COTL {
         super::cult::show(ui, cx);
     }
+    if s.name == "Slime Rancher" {
+        full_plort_prices(ui, cx);
+    }
     if s.name == "Cuphead" {
         super::cuphead::show(ui, cx);
     }
@@ -896,6 +917,18 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     }
     if s.name == "Final Fantasy Pixel Remaster (I-VI)" {
         super::ffpr::show(ui, cx);
+    }
+}
+
+/// The button that takes every plort off Slime Rancher's market, so that all sell at full price.
+fn full_plort_prices(ui: &Ui, cx: &mut GameCtx) {
+    let Some(Value::Object(market)) = cx.get("/Market") else { return };
+    let flooded: Vec<String> = market.iter().filter(|(_, v)| v.as_f64() != Some(0.0)).map(|(k, _)| format!("/Market/{k}")).collect();
+    let tip = tr("Sets how flooded the market is with each plort to 0. Prices drop again as you sell.");
+    if super::quick_action(ui, &tr("Full price for all plorts"), &tip, !flooded.is_empty(), &tr("Every plort is at full price already.")) {
+        for at in flooded {
+            cx.set(&at, 0.0.into());
+        }
     }
 }
 
@@ -921,6 +954,13 @@ pub(crate) mod tests {
             }
             cur = o.entry(k.clone()).or_insert(json!({}));
         }
+    }
+
+    #[test]
+    fn a_step_can_look_up_the_same_place_in_the_array_beside() {
+        let v = serde_json::json!({"p": {"keys": ["a", "r"], "values": [1, 7]}});
+        assert_eq!(super::resolve(&v, "/p/^keys=r/values"), "/p/values/1");
+        assert!(super::resolve(&v, "/p/^keys=x/values").starts_with("/\u{0}"));
     }
 
     #[test]

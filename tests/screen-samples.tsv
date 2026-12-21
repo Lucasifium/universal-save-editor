@@ -279,7 +279,7 @@ PC Building Simulator	sample	public saves from savegameworld.com (pc-pc-building
 Palworld	sample	public fixture from the pygvas repository
 PalworldWorld	sample	public fixtures from the palworld-save-tools repository
 Paper Mario	sample	public fixture from the game-tools-collection repository
-Paradox	sample	public Stellaris 4.4, 4.5 and 4.6 saves from the test data of an open-source galaxy editor
+Paradox	sample	public Stellaris 4.4, 4.5 and 4.6 saves from the test data of an open-source galaxy editor; public CK3, EU5, Victoria 3 and Imperator saves from the test fixtures of the jomini parser
 Pathfinder	sample	public saves from savegameworld.com (Kingmaker and Wrath of the Righteous)
 Pathway	sample	public save from savegame.pro (pc-pathway-savegame)
 Phasmophobia	sample	public save from savegameworld.com (pc-phasmaphobia-savegame-180lvl; older file layout)
@@ -351,6 +351,7 @@ Slay the Spire 2	sample	public progress.save from open-source repositories (disc
 SlayTheSpire	sample	public fixture from the spireslayer repository
 Sleeping Dogs	sample	public fixture from the Game-Saves repository
 Slime Rancher	sample	public practice/speedrun save pack
+Slime Rancher 2	sample	public early access save from a save-parser repository; the 1.1 to 1.3 layouts are covered by made-up saves
 SnowRunner	sample	public CompleteSave.cfg files from three open-source repositories
 Sonic Adventure 2	sample	public save files from a save-sharing site
 Sonic Mania	sample	public fixture from the sonic-mania-save-editor repository

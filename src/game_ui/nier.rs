@@ -52,8 +52,5 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             _ => tr("Consumables, key items and cosmetics you carry; 99 at most of each."),
         });
     });
-    ui.weak(trf(
-        "Level comes from experience ({0} for level 99). The save has no checksum.",
-        &[&fmt_num(crate::fmt::nier::LEVEL_XP[98] as f64)],
-    ));
+    ui.weak(trf("Level comes from experience ({0} for level 99).", &[&fmt_num(crate::fmt::nier::LEVEL_XP[98] as f64)]));
 }
