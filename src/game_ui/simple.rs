@@ -474,8 +474,9 @@ fn entries(cx: &GameCtx, l: &List) -> Vec<(String, String)> {
             .collect(),
         (Shape::Map, Value::Object(m)) => m
             .iter()
-            // "@c" and "@r" are RPG Maker MV's object-reference markers, not items.
-            .filter(|(k, v)| v.is_number() && !k.starts_with('@'))
+            // "@c" and "@r" are RPG Maker MV's object-reference markers, not items. The attributes
+            // of an XML entry start with "@" too, so those show when the list names them.
+            .filter(|(k, v)| v.is_number() && (!k.starts_with('@') || l.names.iter().any(|(id, _)| id == k)))
             .map(|(k, _)| (k.clone(), format!("{}/{}", l_path, crate::json_view::pointer_escape(k))))
             .collect(),
         (Shape::Records { qty_key }, Value::Object(m)) => m

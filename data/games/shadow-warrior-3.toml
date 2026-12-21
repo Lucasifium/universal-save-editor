@@ -6,7 +6,6 @@ markers = ["/WeaponsSavedData", "/Health", "/MaxHealth", "/PlayerStartTag"]
 subtitle = 'SaveSlotIndex1.sav (one file per slot) from AppData\Local\SW3\Saved\SaveGames. Health and the ammunition of every weapon. Close the game first.'
 tiles = [
     ["Health", "/Health"],
-    ["Maximum health", "/MaxHealth"],
 ]
 
 [[tables]]
@@ -17,11 +16,11 @@ cols = [
     ["Rounds loaded", "/MagazineAmmo"],
     ["Ammo carried", "/InventoryAmmo"],
 ]
+only = ["!Weapon.Katana"]
 names = [
     ["Weapon.ChargedGun", "Charged Gun"],
     ["Weapon.DiscLauncher", "Disc Launcher"],
     ["Weapon.GrenadeLauncher", "Grenade Launcher"],
-    ["Weapon.Katana", "Katana"],
     ["Weapon.Revolver", "Revolver"],
     ["Weapon.SMG", "SMG"],
     ["Weapon.Shotgun", "Shotgun"],
