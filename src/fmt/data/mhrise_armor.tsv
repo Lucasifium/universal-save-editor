@@ -1,0 +1,1561 @@
+# Monster Hunter Rise armour: id, upgrade table, name
+202375168	0	Kamura Head Scarf
+202375169	8	Kamura Head Scarf S
+202375170	0	Leather Headgear
+202375171	8	Leather Headgear S
+202375172	1	Chainmail Headgear
+202375173	8	Chainmail Headgear S
+202375174	1	Hunter's Helm
+202375175	8	Hunter's Helm S
+202375176	13	Dober Helm
+202375177	2	Alloy Helm
+202375178	8	Alloy Helm S
+202375179	3	Ingot Helm
+202375180	9	Ingot Helm S
+202375181	18	Damascus Helm
+202375182	3	Melahoa Hat
+202375183	11	Melahoa Hat S
+202375184	4	Makluva Hood
+202375185	11	Makluva Hood S
+202375186	3	Death Stench Brain
+202375187	11	Death Stench Brain S
+202375188	3	Mosgharl Vizor
+202375189	11	Mosgharl Vizor S
+202375190	3	Mosgharl Vizor
+202375191	11	Mosgharl Vizor S
+202375192	4	Aelucanth Vertex
+202375193	13	Aelucanth Vertex S
+202375194	4	Rhopessa Vertex
+202375195	13	Rhopessa Vertex S
+202375196	3	Vaik Helm
+202375197	11	Vaik Helm S
+202375198	2	Chaoshroom
+202375199	9	Chaos Archbun
+202375200	2	Edel Vizor
+202375201	9	Edel Vizor S
+202375202	2	Skalda Vertex
+202375203	8	Skalda Vertex S
+202375204	2	Spio Vertex
+202375205	8	Spio Vertex S
+202375206	4	Utsushi Mask (V)
+202375207	11	Utsushi Mask (V) S
+202375208	4	Channeler's Hair-tie
+202375209	11	Channeler's Hair-tie S
+202375210	4	Utsushi Mask (H)
+202375211	11	Utsushi Mask (H) S
+202375212	4	Medium's Hair-tie
+202375213	11	Medium's Hair-tie S
+202375214	2	S. Studded Hat
+202375215	11	S. Studded Hat S
+202375216	4	Jelly Hat
+202375217	13	Jelly Hat S
+202375218	3	Bishaten Helm
+202375219	10	Bishaten Helm S
+202375220	2	Aknosom Helm
+202375221	8	Aknosom Helm S
+202375222	2	Tetranadon Helm
+202375223	8	Tetranadon Helm S
+202375224	3	Somnacanth Helm
+202375225	11	Somnacanth Helm S
+202375226	13	Rakna Helm
+202375227	13	Rakna Helm
+202375228	5	Goss Harag Helm
+202375229	13	Goss Harag Helm S
+202375230	5	Almudron Helm
+202375231	13	Almudron Helm S
+202375232	14	Ibushi's Helm
+202375233	14	Ibushi's Helm
+202375234	16	Narwa's Helm
+202375235	16	Narwa's Helm
+202375236	1	Izuchi Helm
+202375237	8	Izuchi Helm S
+202375238	17	Kushala Glare
+202375239	17	Mizuha Cap
+202375240	17	Kaiser Crown
+202375241	3	Gargwa Mask
+202375242	13	Gargwa Mask S
+202375243	2	Slagtoth Hood
+202375244	9	Slagtoth Hood S
+202375245	2	Rhenoplos Helm
+202375246	9	Rhenoplos Helm S
+202375249	2	Bnahabra Hat
+202375250	8	Bnahabra Hat S
+202375251	3	Bullfango Mask
+202375252	9	Bullfango Mask S
+202375253	3	Remobra Headgear
+202375254	11	Remobra Headgear S
+202375259	2	Wroggi Helm
+202375260	8	Wroggi Helm S
+202375261	1	Baggi Helm
+202375262	8	Baggi Helm S
+202375263	1	Arzuros Helm
+202375264	8	Arzuros Helm S
+202375265	3	Volvidon Helm
+202375266	9	Volvidon Helm S
+202375267	2	Ludroth Helm
+202375268	9	Ludroth Helm S
+202375269	2	Barroth Helm
+202375270	9	Barroth Helm S
+202375271	2	Khezu Helm
+202375272	8	Khezu Helm S
+202375273	4	Nargacuga Helm
+202375274	12	Nargacuga Helm S
+202375275	3	Barioth Helm
+202375276	11	Barioth Helm S
+202375277	3	Rathian Helm
+202375278	10	Rathian Helm S
+202375279	4	Rathalos Helm
+202375280	12	Rathalos Helm S
+202375281	5	Tigrex Helm
+202375282	13	Tigrex Helm S
+202375283	5	Diablos Helm
+202375284	13	Diablos Helm S
+202375285	3	Basarios Helm
+202375286	10	Basarios Helm S
+202375287	4	Zinogre Helm
+202375288	12	Zinogre Helm S
+202375289	15	Golden Headdress
+202375290	17	Valstrax Helm
+202375291	2	Kulu-Ya-Ku Helm
+202375292	8	Kulu-Ya-Ku Helm S
+202375293	3	Pukei-Pukei Helm
+202375294	10	Pukei-Pukei Helm S
+202375295	10	Jyuratodus Helm
+202375296	3	Kadachi Helm
+202375297	11	Kadachi Helm S
+202375298	4	Anjanath Helm
+202375299	12	Anjanath Helm S
+202375300	18	Bazelgeuse Helm
+202375302	5	Skull Visage
+202375303	18	Flame Seal
+202375305	17	Shadow Shades
+202375306	3	Jaggi Mask
+202375307	9	Jaggi Mask S
+202375308	13	Cunning Specs
+202375309	13	Mighty Bow Feather
+202375310	4	Sinister Helm
+202375311	13	Sinister Helm S
+202375312	1	Lagombi Helm
+202375313	8	Lagombi Helm S
+202375314	2	Bone Helm
+202375315	8	Bone Helm S
+202375316	4	Mizutsune Helm
+202375317	12	Mizutsune Helm S
+202375318	4	Brigade Lobos
+202375319	18	Feather of Mastery
+202375320	11	Skull Visage S
+202375321	13	Brigade Lobos S
+202375322	4	Kamurai Hat
+202375323	4	Sinister Seal Mask
+202375325	4	Fox Mask
+202375326	4	Theater Wig
+202375331	12	Floral Mask
+202375332	14	Akuma's Face
+202375334	14	Azure Age Hair
+202375337	12	Arthur's Helm
+202375339	12	Bombadgy Mask
+202375340	6	Diver's Mask
+202375341	12	Gorgeous Earrings
+202375342	12	Spiribird Earrings
+202375343	12	Woofpurr Earrings
+202375344	12	Bunny Dango Earrings
+202375345	12	Kunai Earrings
+202375346	12	Orion Cap
+202375347	12	Reverent Wrap
+202375348	12	Bow Necklace
+202375349	12	Leather Choker
+202375350	12	Benevolent Bandage
+202375351	12	Frilled Choker
+202375352	12	Origin Helm
+202375353	12	Felyne Stealth Hood
+202375354	12	Gala Suit Top Hat
+202375355	12	Blossom Headgear
+202375356	12	Black Belt Helm
+202375358	7	Sonic Cap
+202375468	19	Kamura Legacy Head Scarf
+202375469	19	Leather Headgear X
+202375470	19	Chainmail Headgear X
+202375471	19	Hunter's Helm X
+202375472	21	Dober Helm X
+202375473	19	Alloy Helm X
+202375474	20	Ingot Helm X
+202375475	26	Damascus Helm X
+202375476	20	Melahoa Hat X
+202375477	21	Makluva Hood X
+202375478	21	Death Stench Brain X
+202375479	21	Mosgharl Vizor X
+202375480	21	Mosgharl Vizor X
+202375481	21	Aelucanth Vertex X
+202375482	21	Rhopessa Vertex X
+202375483	21	Vaik Helm X
+202375484	20	Grand Chaoshroom
+202375485	20	Edel Vizor X
+202375486	20	Skalda Vertex X
+202375487	20	Spio Vertex X
+202375488	25	Utsushi True Mask (V)
+202375489	25	Channeler's Hair Tie (Spring)
+202375490	25	Utsushi True Mask (H)
+202375491	25	Medium's Hair Tie (Light)
+202375492	20	S. Studded Hat X
+202375493	26	Jelly Hat X
+202375494	20	Bishaten Helm X
+202375495	19	Aknosom Helm X
+202375496	19	Tetranadon Helm X
+202375497	20	Somnacanth Helm X
+202375498	21	Rakna Helm X
+202375499	21	Rakna Helm X
+202375500	21	Goss Harag Helm X
+202375501	21	Almudron Helm X
+202375502	29	Ibushi's Pure Helm
+202375504	29	Narwa's Pure Helm
+202375506	19	Izuchi Helm X
+202375507	26	Kushala Glare X
+202375508	26	Grand Mizuha Mask
+202375509	26	Kaiser Crown X
+202375510	19	Gargwa Mask X
+202375511	20	Slagtoth Hood X
+202375512	19	Rhenoplos Helm X
+202375514	19	Bnahabra Hat X
+202375515	19	Bullfango Mask X
+202375516	25	Remobra Headgear X
+202375519	19	Wroggi Helm X
+202375520	19	Baggi Helm X
+202375521	19	Arzuros Helm X
+202375522	19	Volvidon Helm X
+202375523	19	Ludroth Helm X
+202375524	19	Barroth Helm X
+202375525	20	Khezu Helm X
+202375526	21	Nargacuga Helm X
+202375527	21	Barioth Helm X
+202375528	20	Rathian Helm X
+202375529	25	Rathalos Helm X
+202375530	25	Tigrex Helm X
+202375531	25	Diablos Helm X
+202375532	20	Basarios Helm X
+202375533	25	Zinogre Helm X
+202375534	26	Grand God's Peer Mask
+202375535	29	Valstrax Helm - Eclipse
+202375536	19	Kulu-Ya-Ku Helm X
+202375537	20	Pukei-Pukei Helm X
+202375538	20	Jyuratodus Helm X
+202375539	20	Kadachi Helm X
+202375540	20	Anjanath Helm X
+202375541	26	Bazelgeuse Helm X
+202375543	21	Skull Visage X
+202375545	19	Jaggi Mask X
+202375548	21	Sinister Demon Helm
+202375549	19	Lagombi Helm X
+202375550	19	Bone Helm X
+202375551	25	Mizutsune Helm X
+202375552	21	Brigade Lobos X
+202375554	19	Hermitaur Helm
+202375555	21	Ceanataur Helm
+202375556	29	Divine Ire Mask
+202375557	25	Gore Helm
+202375558	26	Arc Helm
+202375559	26	Storge Helm
+202375560	25	Regios Helm
+202375561	25	Astalos Helm
+202375562	29	Onmyo Toukan
+202375563	29	Sinister Grudge Helm
+202375564	20	Orangaten Helm
+202375565	21	Auroracanth Head
+202375566	25	Pyre-Kadaki Helm
+202375567	25	Pyre-Kadaki Helm
+202375568	25	Magmadron Helm
+202375569	29	Pride Helm
+202375570	26	Malzeno Helm
+202375571	25	Lunagaron Helm
+202375572	21	Golm Helm
+202375573	29	Archfiend Armor Cerato
+202375574	25	Espinas Brain
+202375575	19	Velociprey Helm
+202375576	19	Vespoid Helm
+202375577	19	Hornetaur Helm
+202375578	26	Professor's Goggles
+202375579	26	Charité Barrette
+202375580	21	Guild Bard Lobos
+202375581	21	Scholar's Beret
+202375582	26	Sailor Hat
+202375583	25	Hawkhat
+202375584	25	Lecturer's Hood
+202375585	26	Scholarly Hood
+202375586	26	Commission Gorget
+202375587	29	Outpost HQ Earrings
+202375588	29	Outpost HQ Earrings
+202375589	29	Harp Crown
+202375590	25	Barbania Patch
+202375591	25	Snowshear Headgear
+202375592	20	Five Element Mask
+202375593	21	Guardian Helm
+202375594	29	Guild Palace Helm
+202375595	20	Yukumo Sky Kasa
+202375596	29	Silver Solhelm
+202375597	29	Golden Lunehelm
+202375598	29	Flaming Espinas Brain
+202375599	29	Lambent Casque
+202375600	13	Azure Headgear
+202375601	13	Shui Helm
+202375602	13	Lien Headgear
+202375603	13	Lennigan Headgear
+202375604	13	Reflet Headgear
+202375605	13	Marine Headgear
+202375606	13	Dusk Headgear
+202375607	13	Cielo Headgear
+202375608	13	Alice Head
+202375609	25	Hoplite's Helm
+202375610	21	Squire's Earrings
+202375611	21	Artillery Corps Helm
+202375612	13	Cohoot Mask
+202375613	13	Monksnail Hat
+202375614	13	Ethereal Diadem
+202375615	13	Relunea Glasses
+202375616	13	Summer Hat
+202375617	13	Fall Scarf
+202375618	13	Fluffy Fur Hat
+202375619	13	Wild Head
+202375621	13	Face Scarf
+202375622	13	Dragonsbane Headwear
+202375623	13	Formal Dragon Barrette
+202375624	25	Dignified Earrings
+202375625	32	Black Belt Helm S
+202375627	29	Soaring Feather
+202375628	29	Blessed Feather
+202375630	13	Fiorayne Face
+202375631	13	Utsushi Face
+202375632	13	Arlow Face
+202375633	13	Hinoa Face
+202375634	13	Minoto Face
+202375649	13	Qurio Crown
+202375650	13	Clockwork Helm
+202375651	13	Elfin Crown
+202375652	13	Monocle of Clarity
+202375653	13	Artian Helm
+202375654	13	Black Wing Earrings
+202375655	13	Palamask
+202375656	13	Snowy Cohoot Earmuffs
+202375659	29	Risen Mizuha Headdress
+202375660	29	Risen Kushala Glare
+202375661	29	Risen Kaiser Horns
+202375662	29	Chaotic Helm
+202375663	29	Nephilim Helm
+202375664	13	Lance Gunn Face
+202375665	13	Ran Page Face
+202375666	29	Rimeguard Helm
+202375667	29	Valstrax Helm - Epoch
+202375668	29	Tempest Crown
+202375669	29	Virtue Helm
+202375670	29	Primordial Helm
+202375674	29	Prudence Helm
+203423744	0	Kamura Garb
+203423745	8	Kamura Garb S
+203423746	0	Leather Vest
+203423747	8	Leather Vest S
+203423748	1	Chainmail Vest
+203423749	8	Chainmail Vest S
+203423750	1	Hunter's Mail
+203423751	8	Hunter's Mail S
+203423752	13	Dober Mail
+203423753	2	Alloy Mail
+203423754	8	Alloy Mail S
+203423755	3	Ingot Mail
+203423756	9	Ingot Mail S
+203423757	18	Damascus Mail
+203423758	3	Melahoa Jacket
+203423759	11	Melahoa Jacket S
+203423760	4	Makluva Cover
+203423761	11	Makluva Cover S
+203423762	3	Death Stench Muscle
+203423763	11	Death Stench Muscle S
+203423764	3	Mosgharl Ribplate
+203423765	11	Mosgharl Ribplate S
+203423766	3	Mosgharl Ribplate
+203423767	11	Mosgharl Ribplate S
+203423768	4	Aelucanth Thorax
+203423769	13	Aelucanth Thorax S
+203423770	4	Rhopessa Thorax
+203423771	13	Rhopessa Thorax S
+203423772	3	Vaik Mail
+203423773	11	Vaik Mail S
+203423774	2	Chaos Plate
+203423775	9	Chaos Archplate
+203423776	2	Edel Ribplate
+203423777	9	Edel Ribplate S
+203423778	2	Skalda Thorax
+203423779	8	Skalda Thorax S
+203423780	2	Spio Thorax
+203423781	8	Spio Thorax S
+203423782	4	Utsushi Chest (V)
+203423783	11	Utsushi Chest (V) S
+203423784	4	Channeler's Robe
+203423785	11	Channeler's Robe S
+203423786	4	Utsushi Chest (H)
+203423787	11	Utsushi Chest (H) S
+203423788	4	Medium's Robe
+203423789	11	Medium's Robe S
+203423790	2	S. Studded Vest
+203423791	11	S. Studded Vest S
+203423792	4	Jelly Vest
+203423793	13	Jelly Vest S
+203423794	3	Bishaten Mail
+203423795	10	Bishaten Mail S
+203423796	2	Aknosom Mail
+203423797	8	Aknosom Mail S
+203423798	2	Tetranadon Mail
+203423799	8	Tetranadon Mail S
+203423800	3	Somnacanth Mail
+203423801	11	Somnacanth Mail S
+203423802	13	Rakna Mail
+203423803	13	Rakna Mail
+203423804	5	Goss Harag Mail
+203423805	13	Goss Harag Mail S
+203423806	5	Almudron Mail
+203423807	13	Almudron Mail S
+203423808	14	Ibushi's Breastplate
+203423809	14	Ibushi's Breastplate
+203423810	16	Narwa's Breastplate
+203423811	16	Narwa's Breastplate
+203423812	1	Izuchi Mail
+203423813	8	Izuchi Mail S
+203423814	17	Kushala Cista
+203423815	17	Mizuha Guards
+203423816	17	Kaiser Mail
+203423819	2	Slagtoth Cloak
+203423820	9	Slagtoth Cloak S
+203423821	2	Rhenoplos Mail
+203423822	9	Rhenoplos Mail S
+203423825	2	Bnahabra Suit
+203423826	8	Bnahabra Suit S
+203423829	3	Remobra Suit
+203423830	11	Remobra Suit S
+203423831	2	Droth Mail
+203423832	9	Droth Mail S
+203423833	3	Uroktor Torso
+203423834	11	Uroktor Torso S
+203423835	2	Wroggi Mail
+203423836	8	Wroggi Mail S
+203423837	1	Baggi Mail
+203423838	8	Baggi Mail S
+203423839	1	Arzuros Mail
+203423840	8	Arzuros Mail S
+203423841	3	Volvidon Mail
+203423842	9	Volvidon Mail S
+203423843	2	Ludroth Mail
+203423844	9	Ludroth Mail S
+203423845	2	Barroth Mail
+203423846	9	Barroth Mail S
+203423847	2	Khezu Mail
+203423848	8	Khezu Mail S
+203423849	4	Nargacuga Mail
+203423850	12	Nargacuga Mail S
+203423851	3	Barioth Mail
+203423852	11	Barioth Mail S
+203423853	3	Rathian Mail
+203423854	10	Rathian Mail S
+203423855	4	Rathalos Mail
+203423856	12	Rathalos Mail S
+203423857	5	Tigrex Mail
+203423858	13	Tigrex Mail S
+203423859	5	Diablos Mail
+203423860	13	Diablos Mail S
+203423861	3	Basarios Mail
+203423862	10	Basarios Mail S
+203423863	4	Zinogre Mail
+203423864	12	Zinogre Mail S
+203423865	15	Golden Haori
+203423866	17	Valstrax Mail
+203423867	2	Kulu-Ya-Ku Mail
+203423868	8	Kulu-Ya-Ku Mail S
+203423869	3	Pukei-Pukei Mail
+203423870	10	Pukei-Pukei Mail S
+203423871	10	Jyuratodus Mail
+203423872	3	Tobi-Kadachi Mail
+203423873	11	Tobi-Kadachi Mail S
+203423874	4	Anjanath Mail
+203423875	12	Anjanath Mail S
+203423876	18	Bazelgeuse Mail
+203423886	4	Sinister Garb
+203423887	13	Sinister Garb S
+203423888	1	Lagombi Mail
+203423889	8	Lagombi Mail S
+203423890	2	Bone Mail
+203423891	8	Bone Mail S
+203423892	4	Mizutsune Mail
+203423893	12	Mizutsune Mail S
+203423894	4	Brigade Suit
+203423897	13	Brigade Suit S
+203423898	4	Kamurai Garb
+203423899	4	Sinister Seal Garb
+203423908	14	Akuma's Body
+203423910	14	Azure Age Haori
+203423916	6	Diver's Suit
+203423930	12	Gala Suit Jacket
+203423932	12	Black Belt Mail
+203423933	12	Kamura Cloak Garb
+203423934	7	Sonic Jersey
+203424044	19	Kamura Legacy Garb
+203424045	19	Leather Vest X
+203424046	19	Chainmail Vest X
+203424047	19	Hunter's Mail X
+203424048	21	Dober Mail X
+203424049	19	Alloy Mail X
+203424050	20	Ingot Mail X
+203424051	26	Damascus Mail X
+203424052	20	Melahoa Jacket X
+203424053	21	Makluva Cover X
+203424054	21	Death Stench Muscle X
+203424055	21	Mosgharl Ribplate X
+203424056	21	Mosgharl Ribplate X
+203424057	21	Aelucanth Thorax X
+203424058	21	Rhopessa Thorax X
+203424059	21	Vaik Mail X
+203424060	20	Grand Chaos Plate
+203424061	20	Edel Ribplate X
+203424062	20	Skalda Thorax X
+203424063	20	Spio Thorax X
+203424064	25	Utsushi True Chest (V)
+203424065	25	Channeler's Robe (Spring)
+203424066	25	Utsushi True Chest (H)
+203424067	25	Medium's Robe (Light)
+203424068	20	S. Studded Vest X
+203424069	26	Jelly Vest X
+203424070	20	Bishaten Mail X
+203424071	19	Aknosom Mail X
+203424072	19	Tetranadon Mail X
+203424073	20	Somnacanth Mail X
+203424074	21	Rakna Mail X
+203424075	21	Rakna Mail X
+203424076	21	Goss Harag Mail X
+203424077	21	Almudron Mail X
+203424078	29	Ibushi's Pure Breastplate
+203424080	29	Narwa's Pure Breastplate
+203424082	19	Izuchi Mail X
+203424083	26	Kushala Cista X
+203424084	26	Grand Mizuha Guards
+203424085	26	Kaiser Mail X
+203424087	20	Slagtoth Cloak X
+203424088	19	Rhenoplos Mail X
+203424090	19	Bnahabra Suit X
+203424092	25	Remobra Suit X
+203424093	19	Droth Mail X
+203424094	25	Uroktor Torso X
+203424095	19	Wroggi Mail X
+203424096	19	Baggi Mail X
+203424097	19	Arzuros Mail X
+203424098	19	Volvidon Mail X
+203424099	19	Ludroth Mail X
+203424100	19	Barroth Mail X
+203424101	20	Khezu Mail X
+203424102	21	Nargacuga Mail X
+203424103	21	Barioth Mail X
+203424104	20	Rathian Mail X
+203424105	25	Rathalos Mail X
+203424106	25	Tigrex Mail X
+203424107	25	Diablos Mail X
+203424108	20	Basarios Mail X
+203424109	25	Zinogre Mail X
+203424110	26	Grand God's Peer Robe
+203424111	29	Valstrax Mail - Eclipse
+203424112	19	Kulu-Ya-Ku Mail X
+203424113	20	Pukei-Pukei Mail X
+203424114	20	Jyuratodus Mail X
+203424115	20	Tobi-Kadachi Mail X
+203424116	20	Anjanath Mail X
+203424117	26	Bazelgeuse Mail X
+203424124	21	Sinister Demon Garb
+203424125	19	Lagombi Mail X
+203424126	19	Bone Mail X
+203424127	25	Mizutsune Mail X
+203424128	21	Brigade Suit X
+203424130	19	Hermitaur Mail
+203424131	21	Ceanataur Mail
+203424132	29	Divine Ire Haori
+203424133	25	Gore Mail
+203424134	26	Arc Mail
+203424135	26	Storge Mail
+203424136	25	Regios Mail
+203424137	25	Astalos Mail
+203424138	29	Onmyo Kariginu
+203424139	29	Sinister Grudge Garb
+203424140	20	Orangaten Mail
+203424141	21	Auroracanth Mail
+203424142	25	Pyre-Kadaki Mail
+203424143	25	Pyre-Kadaki Mail
+203424144	25	Magmadron Mail
+203424145	29	Pride Mail
+203424146	26	Malzeno Mail
+203424147	25	Lunagaron Mail
+203424148	21	Golm Mail
+203424149	29	Archfiend Armor Baulo
+203424150	25	Espinas Muscle
+203424151	19	Velociprey Mail
+203424152	19	Vespoid Mail
+203424153	19	Hornetaur Mail
+203424154	26	Professor's Jacket
+203424155	26	Charité Jacket
+203424156	21	Guild Bard Bolero
+203424157	21	Scholar's Blouse
+203424158	26	Sailor Suit
+203424159	25	Hawksuit
+203424160	25	Lecturer's Suit
+203424161	26	Scholarly Suit
+203424162	26	Commission Vest
+203424163	29	Outpost HQ Armor
+203424164	29	Outpost HQ Armor
+203424166	25	Barbania Vest
+203424167	25	Snowshear Mail
+203424168	20	Five Element Garb
+203424169	21	Guardian Suit
+203424170	29	Guild Palace Mail
+203424171	20	Yukumo Sky Dogi
+203424172	29	Silver Solmail
+203424173	29	Golden Lunemail
+203424174	29	Flaming Espinas Muscle
+203424175	29	Lambent Hauberk
+203424176	13	Azure Jacket
+203424177	13	Shui Mail
+203424178	13	Lien Vest
+203424179	13	Lennigan Suit
+203424180	13	Reflet Mail
+203424181	13	Marine Vest
+203424182	13	Dusk Suit
+203424183	13	Cielo Mail
+203424184	13	Alice Suit
+203424185	25	Hoplite's Armor
+203424186	21	Squire's Cuirass
+203424187	21	Artillery Corps Vest
+203424191	13	Relunea Jacket
+203424192	13	Summer Top
+203424193	13	Fall Jacket
+203424194	13	Fluffy Fur Robe
+203424195	13	Wild Body
+203424198	13	Dragonsbane Jacket
+203424199	13	Formal Dragon Jacket
+203424200	25	Dignified Jacket
+203424201	32	Black Belt Mail S
+203424205	13	Elgado Vest
+203424206	13	Fiorayne Body
+203424207	13	Utsushi Body
+203424208	13	Arlow Body
+203424209	13	Hinoa Body
+203424210	13	Minoto Body
+203424226	13	Clockwork Mail
+203424229	13	Artian Mail
+203424235	29	Risen Mizuha Robes
+203424236	29	Risen Kushala Iram
+203424237	29	Risen Kaiser Mail
+203424238	29	Chaotic Mail
+203424239	29	Nephilim Mail
+203424240	13	Lance Gunn Body
+203424241	13	Ran Page Body
+203424242	29	Rimeguard Mail
+203424243	29	Valstrax Mail - Epoch
+203424244	29	Tempest Robe
+203424245	29	Virtue Mail
+203424246	29	Primordial Mail
+203424248	25	Buff Chest
+203424250	29	Prudence Mail
+204472320	0	Kamura Braces
+204472321	8	Kamura Braces S
+204472322	0	Leather Gloves
+204472323	8	Leather Gloves S
+204472324	1	Chainmail Gloves
+204472325	8	Chainmail Gloves S
+204472326	1	Hunter's Vambraces
+204472327	8	Hunter's Vambraces S
+204472328	13	Dober Vambraces
+204472329	2	Alloy Vambraces
+204472330	8	Alloy Vambraces S
+204472331	3	Ingot Vambraces
+204472332	9	Ingot Vambraces S
+204472333	18	Damascus Vambraces
+204472334	3	Melahoa Branch
+204472335	11	Melahoa Branch S
+204472336	4	Makluva Sleeves
+204472337	11	Makluva Sleeves S
+204472338	3	Death Stench Grip
+204472339	11	Death Stench Grip S
+204472340	3	Mosgharl Creeper
+204472341	11	Mosgharl Creeper S
+204472342	3	Mosgharl Creeper
+204472343	11	Mosgharl Creeper S
+204472344	4	Aelucanth Brachia
+204472345	13	Aelucanth Brachia S
+204472346	4	Rhopessa Brachia
+204472347	13	Rhopessa Brachia S
+204472348	3	Vaik Braces
+204472349	11	Vaik Braces S
+204472352	2	Edel Creeper
+204472353	9	Edel Creeper S
+204472354	2	Skalda Brachia
+204472355	8	Skalda Brachia S
+204472356	2	Spio Brachia
+204472357	8	Spio Brachia S
+204472358	4	Utsushi Braces (V)
+204472359	11	Utsushi Braces (V) S
+204472360	4	Channeler's Hope
+204472361	11	Channeler's Hope S
+204472362	4	Utsushi Braces (H)
+204472363	11	Utsushi Braces (H) S
+204472364	4	Medium's Prayer
+204472365	11	Medium's Prayer S
+204472366	2	S. Studded Gloves
+204472367	11	S. Studded Gloves S
+204472368	4	Jelly Gloves
+204472369	13	Jelly Gloves S
+204472370	3	Bishaten Vambraces
+204472371	10	Bishaten Vambraces S
+204472372	2	Aknosom Braces
+204472373	8	Aknosom Braces S
+204472374	2	Tetranadon Braces
+204472375	8	Tetranadon Braces S
+204472376	3	Somnacanth Braces
+204472377	11	Somnacanth Braces S
+204472378	13	Rakna Armguards
+204472379	13	Rakna Armguards
+204472380	5	Goss Harag Braces
+204472381	13	Goss Harag Braces S
+204472382	5	Almudron Vambraces
+204472383	13	Almudron Vambraces S
+204472384	14	Ibushi's Pauldrons
+204472385	14	Ibushi's Pauldrons
+204472386	16	Narwa's Pauldrons
+204472387	16	Narwa's Pauldrons
+204472388	1	Izuchi Braces
+204472389	8	Izuchi Braces S
+204472390	17	Kushala Grip
+204472391	17	Mizuha Sleeves
+204472392	17	Kaiser Vambraces
+204472397	2	Rhenoplos Braces
+204472398	9	Rhenoplos Braces S
+204472399	2	Jaggi Gauntlets
+204472400	9	Jaggi Gauntlets S
+204472401	2	Bnahabra Gloves
+204472402	8	Bnahabra Gloves S
+204472405	3	Remobra Gloves
+204472406	11	Remobra Gloves S
+204472411	2	Wroggi Vambraces
+204472412	8	Wroggi Vambraces S
+204472413	1	Baggi Vambraces
+204472414	8	Baggi Vambraces S
+204472415	1	Arzuros Vambraces
+204472416	8	Arzuros Vambraces S
+204472417	3	Volvidon Vambraces
+204472418	9	Volvidon Vambraces S
+204472419	2	Ludroth Braces
+204472420	9	Ludroth Braces S
+204472421	2	Barroth Vambraces
+204472422	9	Barroth Vambraces S
+204472423	2	Khezu Vambraces
+204472424	8	Khezu Vambraces S
+204472425	4	Nargacuga Braces
+204472426	12	Nargacuga Braces S
+204472427	3	Barioth Vambraces
+204472428	11	Barioth Vambraces S
+204472429	3	Rathian Braces
+204472430	10	Rathian Braces S
+204472431	4	Rathalos Braces
+204472432	12	Rathalos Braces S
+204472433	5	Tigrex Braces
+204472434	13	Tigrex Braces S
+204472435	5	Diablos Vambraces
+204472436	13	Diablos Vambraces S
+204472437	3	Basarios Vambraces
+204472438	10	Basarios Vambraces S
+204472439	4	Zinogre Braces
+204472440	12	Zinogre Braces S
+204472441	15	Golden Kote
+204472442	17	Valstrax Braces
+204472443	2	Kulu-Ya-Ku Braces
+204472444	8	Kulu-Ya-Ku Braces S
+204472445	3	Pukei-Pukei Braces
+204472446	10	Pukei-Pukei Braces S
+204472447	10	Jyuratodus Vambraces
+204472448	3	Tobi-Kadachi Braces
+204472449	11	Kadachi Braces S
+204472450	4	Anjanath Vambraces
+204472451	12	Anjanath Vambraces S
+204472452	18	Bazelgeuse Braces
+204472462	4	Sinister Gauntlets
+204472463	13	Sinister Gauntlets S
+204472464	1	Lagombi Vambraces
+204472465	8	Lagombi Vambraces S
+204472466	2	Bone Vambraces
+204472467	8	Bone Vambraces S
+204472468	4	Mizutsune Braces
+204472469	12	Mizutsune Braces S
+204472470	4	Brigade Vambraces
+204472473	13	Brigade Vambraces S
+204472474	4	Kamurai Braces
+204472475	4	Sinister Seal Braces
+204472484	14	Akuma's Arms
+204472486	14	Azure Age Sleeve
+204472492	6	Diver's Braces
+204472506	12	Gala Suit Cuffs
+204472508	12	Black Belt Braces
+204472509	12	Kamura Cloak Braces
+204472510	7	Sonic Gloves
+204472620	19	Kamura Legacy Braces
+204472621	19	Leather Gloves X
+204472622	19	Chainmail Gloves X
+204472623	19	Hunter's Vambraces X
+204472624	21	Dober Vambraces X
+204472625	19	Alloy Vambraces X
+204472626	20	Ingot Vambraces X
+204472627	26	Damascus Vambraces X
+204472628	20	Melahoa Branch X
+204472629	21	Makluva Sleeves X
+204472630	21	Death Stench Grip X
+204472631	21	Mosgharl Creeper X
+204472632	21	Mosgharl Creeper X
+204472633	21	Aelucanth Brachia X
+204472634	21	Rhopessa Brachia X
+204472635	21	Vaik Braces X
+204472637	20	Edel Creeper X
+204472638	20	Skalda Brachia X
+204472639	20	Spio Brachia X
+204472640	25	Utsushi True Braces (V)
+204472641	25	Channeler's Hope (Spring)
+204472642	25	Utsushi True Braces (H)
+204472643	25	Medium's Prayer (Light)
+204472644	20	S. Studded Gloves X
+204472645	26	Jelly Gloves X
+204472646	20	Bishaten Vambraces X
+204472647	19	Aknosom Braces X
+204472648	19	Tetranadon Braces X
+204472649	20	Somnacanth Braces X
+204472650	21	Rakna Armguards X
+204472651	21	Rakna Armguards X
+204472652	21	Goss Harag Braces X
+204472653	21	Almudron Vambraces X
+204472654	29	Ibushi's Pure Pauldrons
+204472656	29	Narwa's Pure Pauldrons
+204472658	19	Izuchi Braces X
+204472659	26	Kushala Grip X
+204472660	26	Grand Mizuha Sleeves
+204472661	26	Kaiser Vambraces X
+204472664	19	Rhenoplos Braces X
+204472665	19	Jaggi Gauntlets X
+204472666	19	Bnahabra Gloves X
+204472668	25	Remobra Gloves X
+204472671	19	Wroggi Vambraces X
+204472672	19	Baggi Vambraces X
+204472673	19	Arzuros Vambraces X
+204472674	19	Volvidon Vambraces X
+204472675	19	Ludroth Braces X
+204472676	19	Barroth Vambraces X
+204472677	20	Khezu Vambraces X
+204472678	21	Nargacuga Braces X
+204472679	21	Barioth Vambraces X
+204472680	20	Rathian Braces X
+204472681	25	Rathalos Braces X
+204472682	25	Tigrex Braces X
+204472683	25	Diablos Vambraces X
+204472684	20	Basarios Vambraces X
+204472685	25	Zinogre Braces X
+204472686	26	Grand God's Peer Arms
+204472687	29	Valstrax Braces - Eclipse
+204472688	19	Kulu-Ya-Ku Braces X
+204472689	20	Pukei-Pukei Braces X
+204472690	20	Jyuratodus Vambraces X
+204472691	20	Kadachi Braces X
+204472692	20	Anjanath Vambraces X
+204472693	26	Bazelgeuse Braces X
+204472700	21	Sinister Demon Gauntlets
+204472701	19	Lagombi Vambraces X
+204472702	19	Bone Vambraces X
+204472703	25	Mizutsune Braces X
+204472704	21	Brigade Vambraces X
+204472706	19	Hermitaur Braces
+204472707	21	Ceanataur Braces
+204472708	29	Divine Ire Kote
+204472709	25	Gore Braces
+204472710	26	Arc Vambraces
+204472711	26	Storge Vambraces
+204472712	25	Regios Vambraces
+204472713	25	Astalos Braces
+204472714	29	Onmyo Tekkou
+204472715	29	Sinister Grudge Gauntlets
+204472716	20	Orangaten Braces
+204472717	21	Auroracanth Braces
+204472718	25	Pyre-Kadaki Braces
+204472719	25	Pyre-Kadaki Braces
+204472720	25	Magmadron Vambraces
+204472721	29	Pride Vambraces
+204472722	26	Malzeno Braces
+204472723	25	Lunagaron Braces
+204472724	21	Golm Braces
+204472725	29	Archfiend Armor Epine
+204472726	25	Espinas Vambraces
+204472727	19	Velociprey Braces
+204472728	19	Vespoid Vambraces
+204472729	19	Hornetaur Braces
+204472730	26	Professor's Mittens
+204472731	26	Charité Gloves
+204472732	21	Guild Bard Braces
+204472733	21	Scholar's Gloves
+204472734	26	Sailor Gloves
+204472735	25	Hawk Gloves
+204472736	25	Lecturer Gloves
+204472737	26	Scholarly Strongarm
+204472738	26	Commission Vambraces
+204472739	29	Outpost HQ Braces
+204472740	29	Outpost HQ Braces
+204472742	25	Barbania Gloves
+204472743	25	Snowshear Braces
+204472744	20	Five Element Arms
+204472745	21	Guardian Vambraces
+204472746	29	Guild Palace Braces
+204472747	20	Yukumo Sky Kote
+204472748	29	Silver Solbraces
+204472749	29	Golden Lunebraces
+204472750	29	Flaming Espinas Grip
+204472751	29	Lambent Wristrays
+204472752	13	Azure Braces
+204472753	13	Shui Braces
+204472754	13	Lien Braces
+204472755	13	Lennigan Braces
+204472756	13	Reflet Braces
+204472757	13	Marine Braces
+204472758	13	Dusk Braces
+204472759	13	Cielo Braces
+204472760	13	Alice Braces
+204472761	25	Hoplite's Braces
+204472762	21	Squire's Braces
+204472763	21	Artillery Corps Gauntlets
+204472768	13	Summer Bracelets
+204472769	13	Fall Sleeves
+204472770	13	Fluffy Fur Gloves
+204472771	13	Wild Arms
+204472774	13	Dragonsbane Gauntlets
+204472775	13	Formal Dragon Gauntlets
+204472776	25	Dignified Gloves
+204472777	32	Black Belt Braces S
+204472782	13	Fiorayne Arms
+204472783	13	Utsushi Arms
+204472784	13	Arlow Arms
+204472785	13	Hinoa Arms
+204472786	13	Minoto Arms
+204472802	13	Clockwork Braces
+204472805	13	Artian Braces
+204472811	29	Risen Mizuha Sleeves
+204472812	29	Risen Kushala Grande
+204472813	29	Risen Kaiser Braces
+204472814	29	Chaotic Vambraces
+204472815	29	Nephilim Vambraces
+204472816	13	Lance Gunn Arms
+204472817	13	Ran Page Arms
+204472818	29	Rimeguard Gloves
+204472819	29	Valstrax Braces - Epoch
+204472820	29	Tempest Sleeves
+204472821	29	Virtue Braces
+204472822	29	Primordial Vambraces
+204472824	25	Buff Arms
+204472826	29	Prudence Braces
+205520896	0	Kamura Obi
+205520897	8	Kamura Obi S
+205520898	0	Leather Belt
+205520899	8	Leather Belt S
+205520900	1	Chainmail Belt
+205520901	8	Chainmail Belt S
+205520902	1	Hunter's Coil
+205520903	8	Hunter's Coil S
+205520904	13	Dober Coil
+205520905	2	Alloy Coil
+205520906	8	Alloy Coil S
+205520907	3	Ingot Coil
+205520908	9	Ingot Coil S
+205520909	18	Damascus Coil
+205520910	3	Melahoa Folia
+205520911	11	Melahoa Folia S
+205520912	4	Makluva Coil
+205520913	11	Makluva Coil S
+205520914	3	Death Stench Bowels
+205520915	11	Death Stench Bowels S
+205520916	3	Mosgharl Folia
+205520917	11	Mosgharl Folia S
+205520918	3	Mosgharl Folia
+205520919	11	Mosgharl Folia S
+205520920	4	Aelucanth Elytra
+205520921	13	Aelucanth Elytra S
+205520922	4	Rhopessa Elytra
+205520923	13	Rhopessa Elytra S
+205520924	3	Vaik Coil
+205520925	11	Vaik Coil S
+205520928	2	Edel Folia
+205520929	9	Edel Folia S
+205520930	2	Skalda Elytra
+205520931	8	Skalda Elytra S
+205520932	2	Spio Elytra
+205520933	8	Spio Elytra S
+205520934	4	Utsushi Tassets (V)
+205520935	11	Utsushi Tassets (V) S
+205520936	4	Channeler's Obi
+205520937	11	Channeler's Obi S
+205520938	4	Utsushi Tassets (H)
+205520939	11	Utsushi Tassets (H) S
+205520940	4	Medium's Obi
+205520941	11	Medium's Obi S
+205520942	2	S. Studded Sash
+205520943	11	S. Studded Sash S
+205520944	4	Jelly Coil
+205520945	13	Jelly Coil S
+205520946	3	Bishaten Coil
+205520947	10	Bishaten Coil S
+205520948	2	Aknosom Coil
+205520949	8	Aknosom Coil S
+205520950	2	Tetranadon Coil
+205520951	8	Tetranadon Coil S
+205520952	3	Somnacanth Coil
+205520953	11	Somnacanth Coil S
+205520954	13	Rakna Coil
+205520955	13	Rakna Coil
+205520956	5	Goss Harag Coil
+205520957	13	Goss Harag Coil S
+205520958	5	Almudron Coil
+205520959	13	Almudron Coil S
+205520960	14	Ibushi's Fauld
+205520961	14	Ibushi's Fauld
+205520962	16	Narwa's Fauld
+205520963	16	Narwa's Fauld
+205520964	1	Izuchi Coil
+205520965	8	Izuchi Coil S
+205520966	17	Kushala Cocoon
+205520967	17	Mizuha Sash
+205520968	17	Kaiser Coil
+205520973	2	Rhenoplos Coil
+205520974	9	Rhenoplos Coil S
+205520977	2	Bnahabra Coil
+205520978	8	Bnahabra Coil S
+205520981	3	Remobra Belt
+205520982	11	Remobra Belt S
+205520983	2	Droth Coil
+205520984	9	Droth Coil S
+205520985	3	Uroktor Coil
+205520986	11	Uroktor Coil S
+205520987	2	Wroggi Coil
+205520988	8	Wroggi Coil S
+205520989	1	Baggi Coil
+205520990	8	Baggi Coil S
+205520991	1	Arzuros Coil
+205520992	8	Arzuros Coil S
+205520993	3	Volvidon Coil
+205520994	9	Volvidon Coil S
+205520995	2	Ludroth Coil
+205520996	9	Ludroth Coil S
+205520997	2	Barroth Coil
+205520998	9	Barroth Coil S
+205520999	2	Khezu Coil
+205521000	8	Khezu Coil S
+205521001	4	Nargacuga Coil
+205521002	12	Nargacuga Coil S
+205521003	3	Barioth Coil
+205521004	11	Barioth Coil S
+205521005	3	Rathian Coil
+205521006	10	Rathian Coil S
+205521007	4	Rathalos Coil
+205521008	12	Rathalos Coil S
+205521009	5	Tigrex Coil
+205521010	13	Tigrex Coil S
+205521011	5	Diablos Coil
+205521012	13	Diablos Coil S
+205521013	3	Basarios Coil
+205521014	10	Basarios Coil S
+205521015	4	Zinogre Coil
+205521016	12	Zinogre Coil S
+205521017	15	Golden Obi
+205521018	17	Valstrax Coil
+205521019	2	Kulu-Ya-Ku Coil
+205521020	8	Kulu-Ya-Ku Coil S
+205521021	3	Pukei-Pukei Coil
+205521022	10	Pukei-Pukei Coil S
+205521023	10	Jyuratodus Coil
+205521024	3	Tobi-Kadachi Coil
+205521025	11	Tobi-Kadachi Coil S
+205521026	4	Anjanath Coil
+205521027	12	Anjanath Coil S
+205521028	18	Bazelgeuse Coil
+205521029	11	Chrome Metal Coil
+205521038	4	Sinister Tassets
+205521039	13	Sinister Tassets S
+205521040	1	Lagombi Coil
+205521041	8	Lagombi Coil S
+205521042	2	Bone Coil
+205521043	8	Bone Coil S
+205521044	4	Mizutsune Coil
+205521045	12	Mizutsune Coil S
+205521046	4	Brigade Coil
+205521049	13	Brigade Coil S
+205521050	4	Kamurai Obi
+205521051	4	Sinister Seal Obi
+205521058	12	Rider Coil
+205521060	14	Akuma's Waist
+205521062	14	Azure Age Obi
+205521064	18	Canyne Tail
+205521066	12	Guild Cross Coil
+205521068	6	Diver's Belt
+205521082	12	Gala Suit Tail
+205521084	12	Black Belt Tassets
+205521196	19	Kamura Legacy Obi
+205521197	19	Leather Belt X
+205521198	19	Chainmail Belt X
+205521199	19	Hunter's Coil X
+205521200	21	Dober Coil X
+205521201	19	Alloy Coil X
+205521202	20	Ingot Coil X
+205521203	26	Damascus Coil X
+205521204	20	Melahoa Folia X
+205521205	21	Makluva Coil X
+205521206	21	Death Stench Bowels X
+205521207	21	Mosgharl Folia X
+205521208	21	Mosgharl Folia X
+205521209	21	Aelucanth Elytra X
+205521210	21	Rhopessa Elytra X
+205521211	21	Vaik Coil X
+205521213	20	Edel Folia X
+205521214	20	Skalda Elytra X
+205521215	20	Spio Elytra X
+205521216	25	Utsushi True Tassets (V)
+205521217	25	Channeler's Obi (Spring)
+205521218	25	Utsushi True Tassets (H)
+205521219	25	Medium's Obi (Light)
+205521220	20	S. Studded Sash X
+205521221	26	Jelly Coil X
+205521222	20	Bishaten Coil X
+205521223	19	Aknosom Coil X
+205521224	19	Tetranadon Coil X
+205521225	20	Somnacanth Coil X
+205521226	21	Rakna Coil X
+205521227	21	Rakna Coil X
+205521228	21	Goss Harag Coil X
+205521229	21	Almudron Coil X
+205521230	29	Ibushi's Pure Fauld
+205521232	29	Narwa's Pure Fauld
+205521234	19	Izuchi Coil X
+205521235	26	Kushala Cocoon X
+205521236	26	Grand Mizuha Sash
+205521237	26	Kaiser Coil X
+205521240	19	Rhenoplos Coil X
+205521242	19	Bnahabra Coil X
+205521244	25	Remobra Belt X
+205521245	19	Droth Coil X
+205521246	25	Uroktor Coil X
+205521247	19	Wroggi Coil X
+205521248	19	Baggi Coil X
+205521249	19	Arzuros Coil X
+205521250	19	Volvidon Coil X
+205521251	19	Ludroth Coil X
+205521252	19	Barroth Coil X
+205521253	20	Khezu Coil X
+205521254	21	Nargacuga Coil X
+205521255	21	Barioth Coil X
+205521256	20	Rathian Coil X
+205521257	25	Rathalos Coil X
+205521258	25	Tigrex Coil X
+205521259	25	Diablos Coil X
+205521260	20	Basarios Coil X
+205521261	25	Zinogre Coil X
+205521262	26	Grand God's Peer Belt
+205521263	29	Valstrax Coil - Eclipse
+205521264	19	Kulu-Ya-Ku Coil X
+205521265	20	Pukei-Pukei Coil X
+205521266	20	Jyuratodus Coil X
+205521267	20	Tobi-Kadachi Coil X
+205521268	20	Anjanath Coil X
+205521269	26	Bazelgeuse Coil X
+205521270	25	Chrome Metal Coil X
+205521276	21	Sinister Demon Tassets
+205521277	19	Lagombi Coil X
+205521278	19	Bone Coil X
+205521279	25	Mizutsune Coil X
+205521280	21	Brigade Coil X
+205521282	19	Hermitaur Coil
+205521283	21	Ceanataur Coil
+205521284	29	Divine Ire Obi
+205521285	25	Gore Coil
+205521286	26	Arc Coil
+205521287	26	Storge Coil
+205521288	25	Regios Coil
+205521289	25	Astalos Coil
+205521290	29	Onmyo Ateobi
+205521291	29	Sinister Grudge Tassets
+205521292	20	Orangaten Coil
+205521293	21	Auroracanth Coil
+205521294	25	Pyre-Kadaki Coil
+205521295	25	Pyre-Kadaki Coil
+205521296	25	Magmadron Coil
+205521297	29	Pride Coil
+205521298	26	Malzeno Coil
+205521299	25	Lunagaron Coil
+205521300	21	Golm Faulds
+205521301	29	Archfiend Armor Ura
+205521302	25	Espinas Bowels
+205521303	19	Velociprey Tassets
+205521304	19	Vespoid Tassets
+205521305	19	Hornetaur Tassets
+205521306	26	Professor's Bottoms
+205521307	26	Charité Skirt
+205521308	21	Guild Bard Coil
+205521309	21	Scholar's Skirt
+205521310	26	Sailor Skirt
+205521311	25	Hawkcoil
+205521312	25	Lecturer's Skirt
+205521313	26	Scholarly Sash
+205521314	26	Commission Belt
+205521315	29	Outpost HQ Belt
+205521316	29	Outpost HQ Belt
+205521318	25	Barbania Belt
+205521319	25	Snowshear Coil
+205521320	20	Five Element Obi
+205521321	21	Guardian Coil
+205521322	29	Guild Palace Coil
+205521323	20	Yukumo Sky Obi
+205521324	29	Silver Solcoil
+205521325	29	Golden Lunecoil
+205521326	29	Flaming Espinas Bowels
+205521327	29	Lambent Sash
+205521328	13	Azure Faulds
+205521329	13	Shui Coil
+205521330	13	Lien Coil
+205521331	13	Lennigan Coil
+205521332	13	Reflet Coil
+205521333	13	Marine Coil
+205521334	13	Dusk Waist
+205521335	13	Cielo Coil
+205521336	13	Alice Coil
+205521337	25	Hoplite's Belt
+205521338	21	Squire's Belt
+205521339	21	Artillery Corps Tassets
+205521344	13	Summer Belt
+205521345	13	Fall Waist
+205521346	13	Fluffy Fur Belt
+205521347	13	Wild Waist
+205521350	13	Dragonsbane Belt
+205521351	13	Formal Dragon Belt
+205521352	25	Dignified Cuisse
+205521353	32	Black Belt Tassets S
+205521358	13	Fiorayne Waist
+205521359	13	Utsushi Waist
+205521360	13	Arlow Waist
+205521361	13	Hinoa Waist
+205521362	13	Minoto Waist
+205521378	13	Clockwork Coil
+205521381	13	Artian Coil
+205521387	29	Risen Mizuha Sash
+205521388	29	Risen Kushala Cocoon
+205521389	29	Risen Kaiser Coil
+205521390	29	Chaotic Faulds
+205521391	29	Nephilim Tassets
+205521392	13	Lance Gunn Waist
+205521393	13	Ran Page Waist
+205521394	29	Rimeguard Coil
+205521395	29	Valstrax Coil - Epoch
+205521396	29	Tempest Obi
+205521397	29	Virtue Coil
+205521398	29	Primordial Coil
+205521400	25	Buff Waist
+205521402	29	Prudence Coil
+206569472	0	Kamura Leggings
+206569473	8	Kamura Leggings S
+206569474	0	Leather Pants
+206569475	8	Leather Pants S
+206569476	1	Chainmail Pants
+206569477	8	Chainmail Pants S
+206569478	1	Hunter's Greaves
+206569479	8	Hunter's Greaves S
+206569480	13	Dober Greaves
+206569481	2	Alloy Greaves
+206569482	8	Alloy Greaves S
+206569483	3	Ingot Greaves
+206569484	9	Ingot Greaves S
+206569485	18	Damascus Greaves
+206569486	3	Melahoa Roots
+206569487	11	Melahoa Roots S
+206569488	4	Makluva Pants
+206569489	11	Makluva Pants S
+206569490	3	Death Stench Heel
+206569491	11	Death Stench Heel S
+206569492	3	Mosgharl Roots
+206569493	11	Mosgharl Roots S
+206569494	3	Mosgharl Roots
+206569495	11	Mosgharl Roots S
+206569496	4	Aelucanth Crura
+206569497	13	Aelucanth Crura S
+206569498	4	Rhopessa Crura
+206569499	13	Rhopessa Crura S
+206569500	3	Vaik Greaves
+206569501	11	Vaik Greaves S
+206569504	2	Edel Roots
+206569505	9	Edel Roots S
+206569506	2	Skalda Crura
+206569507	8	Skalda Crura S
+206569508	2	Spio Crura
+206569509	8	Spio Crura S
+206569510	4	Utsushi Greaves (V)
+206569511	11	Utsushi Greaves (V) S
+206569512	4	Channeler's Hakama
+206569513	11	Channeler's Hakama S
+206569514	4	Utsushi Greaves (H)
+206569515	11	Utsushi Greaves (H) S
+206569516	4	Medium's Hakama
+206569517	11	Medium's Hakama S
+206569518	2	S. Studded Sandals
+206569519	11	S. Studded Sandals S
+206569520	4	Jelly Boots
+206569521	13	Jelly Boots S
+206569522	3	Bishaten Greaves
+206569523	10	Bishaten Greaves S
+206569524	2	Aknosom Greaves
+206569525	8	Aknosom Greaves S
+206569526	2	Tetranadon Greaves
+206569527	8	Tetranadon Greaves S
+206569528	3	Somnacanth Greaves
+206569529	11	Somnacanth Greaves S
+206569530	13	Rakna Greaves
+206569531	13	Rakna Greaves
+206569532	5	Goss Harag Greaves
+206569533	13	Goss Harag Greaves S
+206569534	5	Almudron Greaves
+206569535	13	Almudron Greaves S
+206569536	14	Ibushi's Foot
+206569537	14	Ibushi's Foot
+206569538	16	Narwa's Foot
+206569539	16	Narwa's Foot
+206569540	1	Izuchi Greaves
+206569541	8	Izuchi Greaves S
+206569542	17	Kushala Crus
+206569543	17	Mizuha Gaiters
+206569544	17	Kaiser Greaves
+206569549	2	Rhenoplos Greaves
+206569550	9	Rhenoplos Greaves S
+206569551	2	Jaggi Shinguards
+206569552	9	Jaggi Shinguards S
+206569553	2	Bnahabra Boots
+206569554	8	Bnahabra Boots S
+206569557	3	Remobra Feet
+206569558	11	Remobra Feet S
+206569559	2	Droth Greaves
+206569560	9	Droth Greaves S
+206569563	2	Wroggi Greaves
+206569564	8	Wroggi Greaves S
+206569565	1	Baggi Greaves
+206569566	8	Baggi Greaves S
+206569567	1	Arzuros Greaves
+206569568	8	Arzuros Greaves S
+206569569	3	Volvidon Greaves
+206569570	9	Volvidon Greaves S
+206569571	2	Ludroth Greaves
+206569572	9	Ludroth Greaves S
+206569573	2	Barroth Greaves
+206569574	9	Barroth Greaves S
+206569575	2	Khezu Greaves
+206569576	8	Khezu Greaves S
+206569577	4	Nargacuga Greaves
+206569578	12	Nargacuga Greaves S
+206569579	3	Barioth Greaves
+206569580	11	Barioth Greaves S
+206569581	3	Rathian Greaves
+206569582	10	Rathian Greaves S
+206569583	4	Rathalos Greaves
+206569584	12	Rathalos Greaves S
+206569585	5	Tigrex Greaves
+206569586	13	Tigrex Greaves S
+206569587	5	Diablos Greaves
+206569588	13	Diablos Greaves S
+206569589	3	Basarios Greaves
+206569590	10	Basarios Greaves S
+206569591	4	Zinogre Greaves
+206569592	12	Zinogre Greaves S
+206569593	15	Golden Hakama
+206569594	17	Valstrax Greaves
+206569595	2	Kulu-Ya-Ku Greaves
+206569596	8	Kulu-Ya-Ku Greaves S
+206569597	3	Pukei Greaves
+206569598	10	Pukei Greaves S
+206569599	10	Jyuratodus Greaves
+206569600	3	Kadachi Greaves
+206569601	11	Kadachi Greaves S
+206569602	4	Anjanath Greaves
+206569603	12	Anjanath Greaves S
+206569604	18	Bazelgeuse Greaves
+206569605	11	Chrome Metal Boots
+206569608	13	Black Leather Legs
+206569614	4	Sinister Greaves
+206569615	13	Sinister Greaves S
+206569616	1	Lagombi Greaves
+206569617	8	Lagombi Greaves S
+206569618	2	Bone Greaves
+206569619	8	Bone Greaves S
+206569620	4	Mizutsune Greaves
+206569621	12	Mizutsune Greaves S
+206569622	4	Brigade Boots
+206569625	13	Brigade Boots S
+206569626	4	Kamurai Leggings
+206569627	4	Sinister Seal Greaves
+206569636	14	Akuma's Legs
+206569638	14	Azure Age Geta
+206569644	6	Diver's Boots
+206569658	12	Gala Suit Slacks
+206569660	12	Black Belt Greaves
+206569662	7	Sonic Shoes
+206569772	19	Kamura Legacy Leggings
+206569773	19	Leather Trousers X
+206569774	19	Chainmail Pants X
+206569775	19	Hunter's Greaves X
+206569776	21	Dober Greaves X
+206569777	19	Alloy Greaves X
+206569778	20	Ingot Greaves X
+206569779	26	Damascus Greaves X
+206569780	20	Melahoa Roots X
+206569781	21	Makluva Pants X
+206569782	21	Death Stench Heel X
+206569783	21	Mosgharl Roots X
+206569784	21	Mosgharl Roots X
+206569785	21	Aelucanth Crura X
+206569786	21	Rhopessa Crura X
+206569787	21	Vaik Greaves X
+206569789	20	Edel Roots X
+206569790	20	Skalda Crura X
+206569791	20	Spio Crura X
+206569792	25	Utsushi True Greaves (V)
+206569793	25	Channeler's Hakama (Spring)
+206569794	25	Utsushi True Greaves (H)
+206569795	25	Medium's Hakama (Light)
+206569796	20	S. Studded Sandals X
+206569797	26	Jelly Boots X
+206569798	20	Bishaten Greaves X
+206569799	19	Aknosom Greaves X
+206569800	19	Tetranadon Greaves x
+206569801	20	Somnacanth Greaves X
+206569802	21	Rakna Greaves X
+206569803	21	Rakna Greaves X
+206569804	21	Goss Harag Greaves X
+206569805	21	Almudron Greaves X
+206569806	29	Ibushi's Pure Foot
+206569808	29	Narwa's Pure Foot
+206569810	19	Izuchi Greaves X
+206569811	26	Kushala Crus X
+206569812	26	Grand Mizuha Leg Wrap
+206569813	26	Kaiser Greaves X
+206569816	19	Rhenoplos Greaves X
+206569817	19	Jaggi Shinguards X
+206569818	19	Bnahabra Boots X
+206569820	25	Remobra Feet X
+206569821	19	Droth Greaves X
+206569823	19	Wroggi Greaves X
+206569824	19	Baggi Greaves X
+206569825	19	Arzuros Greaves X
+206569826	19	Volvidon Greaves X
+206569827	19	Ludroth Greaves X
+206569828	19	Barroth Greaves X
+206569829	20	Khezu Greaves X
+206569830	21	Nargacuga Greaves X
+206569831	21	Barioth Greaves X
+206569832	20	Rathian Greaves X
+206569833	25	Rathalos Greaves X
+206569834	25	Tigrex Greaves X
+206569835	25	Diablos Greaves X
+206569836	20	Basarios Greaves X
+206569837	25	Zinogre Greaves X
+206569838	26	Grand God's Peer Feet
+206569839	29	Valstrax Greaves - Eclipse
+206569840	19	Kulu-Ya-Ku Greaves X
+206569841	20	Pukei Greaves X
+206569842	20	Jyuratodus Greaves X
+206569843	20	Kadachi Greaves X
+206569844	20	Anjanath Greaves X
+206569845	26	Bazelgeuse Greaves X
+206569846	25	Chrome Metal Boots X
+206569852	21	Sinister Demon Greaves
+206569853	19	Lagombi Greaves X
+206569854	19	Bone Greaves X
+206569855	25	Mizutsune Greaves X
+206569856	21	Brigade Boots X
+206569858	19	Hermitaur Greaves
+206569859	21	Ceanataur Greaves
+206569860	29	Holy Ire Hakama
+206569861	25	Gore Greaves
+206569862	26	Arc Greaves
+206569863	26	Storge Greaves
+206569864	25	Regios Greaves
+206569865	25	Astalos Greaves
+206569866	29	Onmyo Sashiko
+206569867	29	Sinister Grudge Greaves
+206569868	20	Orangaten Greaves
+206569869	21	Auroracanth Greaves
+206569870	25	Pyre-Kadaki Greaves
+206569871	25	Pyre-Kadaki Greaves
+206569872	25	Magmadron Greaves
+206569873	29	Pride Greaves
+206569874	26	Malzeno Greaves
+206569875	25	Lunagaron Greaves
+206569876	21	Golm Greaves
+206569877	29	Archfiend Armor Sceros
+206569878	25	Espinas Heel
+206569879	19	Velociprey Greaves
+206569880	19	Vespoid Greaves
+206569881	19	Hornetaur Greaves
+206569882	26	Professor's Boots
+206569883	26	Charité Boots
+206569884	21	Guild Bard Boots
+206569885	21	Scholar's Socks
+206569886	26	Sailor Socks
+206569887	25	Hawkboots
+206569888	25	Lecturer's Boots
+206569889	26	Scholarly Boots
+206569890	26	Commission Trousers
+206569891	29	Outpost HQ Greaves
+206569892	29	Outpost HQ Greaves
+206569894	25	Barbania Boots
+206569895	25	Snowshear Greaves
+206569896	20	Five Element Legwear
+206569897	21	Guardian Boots
+206569898	29	Guild Palace Greaves
+206569899	20	Yukumo Sky Hakama
+206569900	29	Silver Solgreaves
+206569901	29	Golden Lunegreaves
+206569902	29	Flaming Espinas Heel
+206569903	29	Lambent Gaiters
+206569904	13	Azure Greaves
+206569905	13	Shui Greaves
+206569906	13	Lien Pants
+206569907	13	Lennigan Pants
+206569908	13	Reflet Pants
+206569909	13	Marine Pants
+206569910	13	Dusk Pants
+206569911	13	Cielo Pants
+206569912	13	Alice Legs
+206569913	25	Hoplite's Greaves
+206569914	21	Squire's Greaves
+206569915	21	Artillery Corps Greaves
+206569919	13	Relunea Bottom
+206569920	13	Summer Pants
+206569921	13	Fall Pants
+206569922	13	Fluffy Fur Boots
+206569923	13	Wild Legs
+206569926	13	Dragonsbane Greaves
+206569927	13	Formal Dragon Greaves
+206569928	25	Dignified Greaves
+206569929	32	Black Belt Greaves S
+206569933	13	Elgado Pants
+206569934	13	Fiorayne Legs
+206569935	13	Utsushi Legs
+206569936	13	Arlow Legs
+206569937	13	Hinoa Legs
+206569938	13	Minoto Legs
+206569954	13	Clockwork Greaves
+206569957	13	Artian Greaves
+206569963	29	Risen Mizuha Gaiters
+206569964	29	Risen Kushala Crus
+206569965	29	Risen Kaiser Cuisse
+206569966	29	Chaotic Greaves
+206569967	29	Nephilim Greaves
+206569968	13	Lance Gunn Legs
+206569969	13	Ran Page Legs
+206569970	29	Rimeguard Greaves
+206569971	29	Valstrax Greaves - Epoch
+206569972	29	Tempest Hakama
+206569973	29	Virtue Greaves
+206569974	29	Primordial Greaves
+206569976	25	Buff Legs
+206569978	29	Prudence Greaves
