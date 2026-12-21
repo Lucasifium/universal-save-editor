@@ -40427,3 +40427,172 @@ Learn
 
 Learn ability
 = Apprendre une capacité
+
+# src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
+
+Flask of Crimson Tears charges
+= Charges de la fiole de larmes pourpres
+
+Flask of Cerulean Tears charges
+= Charges de la fiole de larmes azurées
+
+Flask upgrade level
+= Niveau des fioles
+
+Wondrous Physick, first tear
+= Fiole de salut, première larme
+
+Wondrous Physick, second tear
+= Fiole de salut, seconde larme
+
+Great Rune
+= Grande rune
+
+Talisman Pouches
+= Bourses à talismans
+
+Flasks, Great Rune and talismans
+= Fioles, grande rune et talismans
+
+The two flasks share up to 14 charges and go up to +12.
+= Les deux fioles se partagent jusqu'à 14 charges et montent jusqu'à +12.
+
+Crystal Tears and Great Runes are picked from the ones you carry. A Great Rune shows here once it's restored at its Divine Tower, and its effect starts when you use a Rune Arc in the game.
+= Les larmes de cristal et les grandes runes se choisissent parmi celles que vous portez. Une grande rune apparaît ici une fois restaurée dans sa Tour divine, et son effet commence quand vous utilisez un arc runique en jeu.
+
+Each Talisman Pouch opens one more talisman slot, up to three.
+= Chaque bourse à talismans ouvre un emplacement de talisman de plus, jusqu'à trois.
+
+Bell bearings
+= Perles-clochettes
+
+Hand in every bell bearing
+= Remettre toutes les perles-clochettes
+
+A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
+= Une perle-clochette cochée compte comme remise aux jumelles de la Table ronde, qui vendent alors ses articles. Si vous la portez encore, elle reste dans vos objets.
+
+Ash of War
+= Cendre de guerre
+
+# src/game_ui/crafting.rs (Elden Ring: Shadow of the Erdtree materials)
+
+Beast Horn
+= Beast Horn
+
+Black Pyrefly
+= Black Pyrefly
+
+Blessed Bone Shard
+= Blessed Bone Shard
+
+Congealed Putrescence
+= Congealed Putrescence
+
+Deep-Purple Lily
+= Deep-Purple Lily
+
+Dewgem
+= Dewgem
+
+Dragon's Calorbloom
+= Dragon's Calorbloom
+
+Ember of Messmer
+= Ember of Messmer
+
+Empyrean-Blood Burgeon
+= Empyrean-Blood Burgeon
+
+Finger Mimic
+= Finger Mimic
+
+Fly Mold
+= Fly Mold
+
+Frozen Maggot
+= Frozen Maggot
+
+Furnace Visage
+= Furnace Visage
+
+Gas Stone
+= Gas Stone
+
+Ghostflame Bloom
+= Ghostflame Bloom
+
+Glintslab Firefly
+= Glintslab Firefly
+
+Grave Cricket
+= Grave Cricket
+
+Grave Keeper's Brainpan
+= Grave Keeper's Brainpan
+
+Horn-Strewn Excrement
+= Horn-Strewn Excrement
+
+Knot Resin
+= Knot Resin
+
+Nailstone
+= Nailstone
+
+Nectarblood Burgeon
+= Nectarblood Burgeon
+
+Pearlescent Scale
+= Pearlescent Scale
+
+Rada Fruit
+= Rada Fruit
+
+Rauh Burrow
+= Rauh Burrow
+
+Red Fulgurbloom
+= Red Fulgurbloom
+
+Redflesh Mushroom
+= Redflesh Mushroom
+
+Roundrock
+= Roundrock
+
+Sanguine Amaryllis
+= Sanguine Amaryllis
+
+Scarlet Bud
+= Scarlet Bud
+
+Scorpion Liver
+= Scorpion Liver
+
+Shadow Sunflower
+= Shadow Sunflower
+
+Sharp Gravel Stone
+= Sharp Gravel Stone
+
+Spirit Calculus
+= Spirit Calculus
+
+Spiritgrave Stone
+= Spiritgrave Stone
+
+Swollen Grape
+= Swollen Grape
+
+Toxic Mossling
+= Toxic Mossling
+
+Whiteflesh Mushroom
+= Whiteflesh Mushroom
+
+Winter-Lantern Fly
+= Winter-Lantern Fly
+
+Yellow Fulgurbloom
+= Yellow Fulgurbloom

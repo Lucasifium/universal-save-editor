@@ -40424,3 +40424,172 @@ Learn
 
 Learn ability
 = 능력 습득
+
+# src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
+
+Flask of Crimson Tears charges
+= 붉은 물방울 성배병 횟수
+
+Flask of Cerulean Tears charges
+= 푸른 물방울 성배병 횟수
+
+Flask upgrade level
+= 성배병 강화 단계
+
+Wondrous Physick, first tear
+= 영약의 성배병, 첫 번째 물방울
+
+Wondrous Physick, second tear
+= 영약의 성배병, 두 번째 물방울
+
+Great Rune
+= 거대한 룬
+
+Talisman Pouches
+= 탈리스만 주머니
+
+Flasks, Great Rune and talismans
+= 성배병, 거대한 룬, 탈리스만
+
+The two flasks share up to 14 charges and go up to +12.
+= 두 성배병은 합쳐서 14회까지이고, 강화는 +12까지입니다.
+
+Crystal Tears and Great Runes are picked from the ones you carry. A Great Rune shows here once it's restored at its Divine Tower, and its effect starts when you use a Rune Arc in the game.
+= 결정 물방울과 거대한 룬은 가지고 있는 것 중에서 고릅니다. 거대한 룬은 신수탑에서 힘을 되찾으면 여기에 나오고, 게임에서 룬의 호를 쓰면 효과가 시작됩니다.
+
+Each Talisman Pouch opens one more talisman slot, up to three.
+= 탈리스만 주머니 하나마다 탈리스만 칸이 하나씩, 최대 세 개까지 늘어납니다.
+
+Bell bearings
+= 방울 구슬
+
+Hand in every bell bearing
+= 모든 방울 구슬 넘기기
+
+A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
+= 체크한 방울 구슬은 원탁의 쌍둥이 노파에게 넘긴 것으로 처리되어 그 물건이 판매됩니다. 아직 가지고 있는 것은 아이템에 남습니다.
+
+Ash of War
+= 전회
+
+# src/game_ui/crafting.rs (Elden Ring: Shadow of the Erdtree materials)
+
+Beast Horn
+= Beast Horn
+
+Black Pyrefly
+= Black Pyrefly
+
+Blessed Bone Shard
+= Blessed Bone Shard
+
+Congealed Putrescence
+= Congealed Putrescence
+
+Deep-Purple Lily
+= Deep-Purple Lily
+
+Dewgem
+= Dewgem
+
+Dragon's Calorbloom
+= Dragon's Calorbloom
+
+Ember of Messmer
+= Ember of Messmer
+
+Empyrean-Blood Burgeon
+= Empyrean-Blood Burgeon
+
+Finger Mimic
+= Finger Mimic
+
+Fly Mold
+= Fly Mold
+
+Frozen Maggot
+= Frozen Maggot
+
+Furnace Visage
+= Furnace Visage
+
+Gas Stone
+= Gas Stone
+
+Ghostflame Bloom
+= Ghostflame Bloom
+
+Glintslab Firefly
+= Glintslab Firefly
+
+Grave Cricket
+= Grave Cricket
+
+Grave Keeper's Brainpan
+= Grave Keeper's Brainpan
+
+Horn-Strewn Excrement
+= Horn-Strewn Excrement
+
+Knot Resin
+= Knot Resin
+
+Nailstone
+= Nailstone
+
+Nectarblood Burgeon
+= Nectarblood Burgeon
+
+Pearlescent Scale
+= Pearlescent Scale
+
+Rada Fruit
+= Rada Fruit
+
+Rauh Burrow
+= Rauh Burrow
+
+Red Fulgurbloom
+= Red Fulgurbloom
+
+Redflesh Mushroom
+= Redflesh Mushroom
+
+Roundrock
+= Roundrock
+
+Sanguine Amaryllis
+= Sanguine Amaryllis
+
+Scarlet Bud
+= Scarlet Bud
+
+Scorpion Liver
+= Scorpion Liver
+
+Shadow Sunflower
+= Shadow Sunflower
+
+Sharp Gravel Stone
+= Sharp Gravel Stone
+
+Spirit Calculus
+= Spirit Calculus
+
+Spiritgrave Stone
+= Spiritgrave Stone
+
+Swollen Grape
+= Swollen Grape
+
+Toxic Mossling
+= Toxic Mossling
+
+Whiteflesh Mushroom
+= Whiteflesh Mushroom
+
+Winter-Lantern Fly
+= Winter-Lantern Fly
+
+Yellow Fulgurbloom
+= Yellow Fulgurbloom

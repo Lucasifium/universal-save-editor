@@ -9,7 +9,7 @@
 //! (handle, item id = base + affinity × 100 + level, two values, its Ash of War, a byte),
 //! armor 16 and anything else 8, so adding a weapon or armor makes the table longer and
 //! moves everything after it; the slot keeps its size by giving up unused bytes at its end
-//! (past the last section, which editors write as zeros). An unused list entry is all
+//! (past the last section, where the game leaves whatever its memory held). An unused list entry is all
 //! zeros; an unused table entry is handle 0, id 0xFFFFFFFF.
 //!
 //! The low 16 bits of a handle are the entry's index, and the index decides where the entry
@@ -32,8 +32,9 @@
 //! equipment, the variable-length ammunition list and the face data. Checked against real
 //! saves, ClayAmore's ER-Save-Editor and alfizari's Elden-Ring-Save-Editor.
 
+use super::er_ashes::{ASH_FITS, FITTED};
 use super::er_equip::{ARMOR, ASHES, TALISMANS, WEAPONS};
-use super::er_flags::{BASE_COOKBOOKS, BASE_GRACES, BASE_MAPS, BASE_POOLS, BOSSES, COLOSSEUMS, COOKBOOKS, GRACES, MAPS, SUMMONING_POOLS, WHETBLADES};
+use super::er_flags::{BELL_BEARINGS, BASE_COOKBOOKS, BASE_GRACES, BASE_MAPS, BASE_POOLS, BOSSES, COLOSSEUMS, COOKBOOKS, GRACES, MAPS, SUMMONING_POOLS, WHETBLADES};
 use super::er_items::{GESTURES, GOODS};
 use super::er_limits::{AMMO_INFO, CONTAINERS, GOODS_INFO};
 use super::sekiro_inv::EMPTY;
@@ -63,6 +64,17 @@ const SPELL_SLOTS: usize = 14;
 const BASE_MEMORY: usize = 2;
 const MAX_STONES: usize = 8;
 const MEMORY_STONE: u32 = 10_030;
+/// Each Talisman Pouch adds a talisman slot; the character data counts the added ones.
+const TALISMAN_POUCH: u32 = 10_040;
+const POUCHES_FROM_VIGOR: usize = 0x8A;
+const MAX_POUCHES: u32 = 3;
+/// Most charges of the Crimson flask, then of the Cerulean one.
+const CHARGES_FROM_VIGOR: usize = 0xC5;
+const MAX_CHARGES: u64 = 14;
+/// In the equipped items (quick slots and pouch): the Great Rune's handle and place.
+const GREAT_RUNE: usize = 0x84;
+/// In the equipped items' ids: the quick slots and the pouch.
+const QUICK_IDS: std::ops::Range<usize> = 22..38;
 /// The gesture list after the storage boxes: one entry per gesture, in order, then this.
 const GESTURE_LIST: usize = 0x40;
 const GESTURE_PAD: u32 = 0xFFFF_FFFE;
@@ -81,6 +93,8 @@ const ARMOR_ID: u32 = 0x1000_0000;
 const ASH_ID: u32 = 0x8000_0000;
 const GOOD_ID: u32 = 0x4000_0000;
 const TALISMAN_ID: u32 = 0x2000_0000;
+/// More entries than this isn't a refill list.
+const MAX_REFILLS: usize = 0x1000;
 /// Most entries in the list of items ever acquired.
 const ACQUIRED_CAP: usize = 0x1B58;
 /// The flasks of Crimson and Cerulean Tears: an empty and a filled one per upgrade level.
@@ -270,6 +284,23 @@ fn most(kind: Kind, id: u32, stored: bool) -> u32 {
     if stored { s } else { c }
 }
 
+/// Crystal Tears for the Flask of Wondrous Physick.
+fn is_tear(id: u32) -> bool {
+    (11_000..12_000).contains(&id) || (2_011_000..2_012_000).contains(&id)
+}
+
+/// Great Runes restored at their Divine Tower.
+fn is_great_rune(id: u32) -> bool {
+    (191..=196).contains(&id)
+}
+
+/// Can the Ash of War `ash` go on this weapon?
+fn fits(ash: u32, base: u32) -> bool {
+    let class = FITTED.binary_search_by_key(&base, |w| w.0).ok().map(|i| FITTED[i].1);
+    let on = ASH_FITS.binary_search_by_key(&ash, |a| a.0).map_or(0, |i| ASH_FITS[i].1);
+    class.is_some_and(|c| on & (1 << c) != 0)
+}
+
 fn is_flask(id: u32) -> bool {
     FLASKS.iter().any(|f| f.contains(&id))
 }
@@ -305,20 +336,31 @@ struct Ga {
     aow: u32,
 }
 
+/// Leaves per row: item, quantity, level, affinity, Ash of War.
+const FIELDS: usize = 5;
+
 #[derive(Clone, Debug)]
 struct Row {
     list: usize,
     kind: Kind,
     off: usize,
-    /// Pointers: item, quantity, level, affinity (the last three only where the kind has them).
-    ptrs: [Option<String>; 4],
+    /// Pointers to its fields (all but the item only where the kind has them).
+    ptrs: [Option<String>; FIELDS],
     /// Handle when the file was read.
     handle: Option<u32>,
     orig_name: String,
     orig_qty: u32,
+    orig_ash: String,
     ga: Option<Ga>,
     /// Worn, held, or in a quick slot or the pouch.
     equipped: bool,
+}
+
+impl Row {
+    /// A flask changes with its level only, and a Talisman Pouch the character has stays.
+    fn stays(&self) -> bool {
+        self.kind == Kind::Good && self.handle.is_some_and(|h| h == GOOD | TALISMAN_POUCH || is_flask(h & 0x0FFF_FFFF))
+    }
 }
 
 /// An item table laid out the way the game does it, so entries can be added and removed.
@@ -345,6 +387,27 @@ struct Spell {
     orig: String,
 }
 
+/// A setting of its own next to the lists: the byte or bytes at `at`, or a row it follows.
+#[derive(Clone, Debug)]
+struct Extra {
+    ptr: String,
+    at: usize,
+    orig: Value,
+    kind: Setting,
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+enum Setting {
+    /// Most charges of the Crimson or the Cerulean flask.
+    Charges(usize),
+    /// Upgrade level of both flasks.
+    FlaskLevel,
+    /// Crystal Tear mixed in the Flask of Wondrous Physick.
+    Tear,
+    GreatRune,
+    TalismanPouches,
+}
+
 #[derive(Clone, Debug)]
 pub struct Inventory {
     lists: Vec<List>,
@@ -364,6 +427,10 @@ pub struct Inventory {
     flags: Vec<Flag>,
     /// Leaves after the flags'.
     spells: Vec<Spell>,
+    /// Leaves after the spells'.
+    extras: Vec<Extra>,
+    /// Where the equipped items' ids are (quick slots and pouch from the 23rd).
+    worn_ids: usize,
     /// Spells the character carries, by name, sorted, "(empty)" first.
     known_spells: Arc<Vec<String>>,
 }
@@ -441,7 +508,7 @@ fn locate(d: &[u8], vigor: usize) -> Option<Located> {
     let mut flags_at = None;
     let mut acquired_at = None;
     let mut gestures_at = None;
-    if n_ammo < 0x1000 && st_next + 8 <= d.len() {
+    if n_ammo < MAX_REFILLS && st_next + 8 <= d.len() {
         let storage = used(d, st + 4, STORAGE_CAP);
         let storage_key = used(d, st_key + 4, STORAGE_KEY_CAP);
         // The storage boxes are listed only when their entry counts add up. The section after
@@ -575,6 +642,9 @@ const NOT_UNDERSTOOD: &str = "this save's item lists aren't laid out as expected
 /// The refill list with `add` put in, or `None` if it isn't the sorted list it should be.
 fn with_refills(d: &[u8], at: usize, add: &BTreeMap<u32, bool>) -> Option<Vec<u8>> {
     let n = u32_at(d, at) as usize;
+    if n >= MAX_REFILLS {
+        return None;
+    }
     let have: Vec<(u32, u32)> = (0..n).map(|i| (u32_at(d, at + 4 + i * 8), u32_at(d, at + 8 + i * 8))).collect();
     if !have.windows(2).all(|w| w[0].0 < w[1].0) || have.iter().any(|e| e.1 > 1) {
         return None;
@@ -666,12 +736,15 @@ pub fn build(d: &[u8], vigor: usize, first_leaf: usize, root: &mut Map<String, V
         old_places: false,
         flags: vec![],
         spells: vec![],
+        extras: vec![],
+        worn_ids: loc.refill_at + 4 + 8 * u32_at(d, loc.refill_at) as usize,
         known_spells: Arc::new(vec![]),
     };
     let ga = table.map(|t| t.0).unwrap_or_default();
     let mut loc = loc;
-    // An ash fitted to a weapon stays put.
-    loc.equipped.extend(ga.values().filter(|g| g.len == 21 && g.aow != 0 && g.aow != u32::MAX).map(|g| g.aow));
+    // An ash stays put while it's on a weapon that isn't in the lists (see `check_with` for the rest).
+    let listed: BTreeSet<u32> = inv.lists.iter().flat_map(|l| (0..l.cap).map(|k| u32_at(d, l.start + k * ENTRY))).collect();
+    loc.equipped.extend(ga.iter().filter(|(h, g)| g.len == 21 && g.aow != 0 && g.aow != u32::MAX && (inv.table.is_none() || !listed.contains(h))).map(|(_, g)| g.aow));
     let mut sections: Vec<(&str, Map<String, Value>)> =
         ["Items", "Key items", "Storage", "Weapons", "Armor", "Talismans", "Ashes of War"].iter().map(|s| (*s, Map::new())).collect();
     for (li, l) in inv.lists.iter().enumerate() {
@@ -714,7 +787,8 @@ pub fn build(d: &[u8], vigor: usize, first_leaf: usize, root: &mut Map<String, V
             };
             let base = format!("/{}/{key}", sections[sec_i].0);
             let mut slot = Map::new();
-            let mut ptrs: [Option<String>; 4] = Default::default();
+            let mut ptrs: [Option<String>; FIELDS] = Default::default();
+            let mut ash = EMPTY.to_string();
             slot.insert("Item".into(), Value::from(name.clone()));
             ptrs[0] = Some(format!("{base}/Item"));
             if matches!(kind, Kind::Good | Kind::Weapon) {
@@ -726,12 +800,17 @@ pub fn build(d: &[u8], vigor: usize, first_leaf: usize, root: &mut Map<String, V
                 slot.insert("Affinity".into(), Value::from(affinity));
                 ptrs[2] = Some(format!("{base}/Level"));
                 ptrs[3] = Some(format!("{base}/Affinity"));
+                if let Some(a) = g.and_then(|g| ga.get(&g.aow)) {
+                    ash = names(Kind::Ash).name(a.id & 0x0FFF_FFFF, kind_word(Kind::Ash));
+                }
+                slot.insert("Ash of War".into(), Value::from(ash.clone()));
+                ptrs[4] = Some(format!("{base}/Ash of War"));
             }
             sections[sec_i].1.insert(key, Value::Object(slot));
             let r = inv.rows.len();
             for (f, p) in ptrs.iter().enumerate() {
                 if let Some(p) = p {
-                    editable.insert(p.clone(), first_leaf + r * 4 + f);
+                    editable.insert(p.clone(), first_leaf + r * FIELDS + f);
                 }
             }
             inv.rows.push(Row {
@@ -742,6 +821,7 @@ pub fn build(d: &[u8], vigor: usize, first_leaf: usize, root: &mut Map<String, V
                 handle,
                 orig_name: name,
                 orig_qty: if handle.is_some() { e[1] } else { 0 },
+                orig_ash: ash,
                 ga: g,
                 equipped: handle.is_some_and(|h| loc.equipped.contains(&h)),
             });
@@ -754,8 +834,8 @@ pub fn build(d: &[u8], vigor: usize, first_leaf: usize, root: &mut Map<String, V
         }
     }
     if let Some(at) = loc.flags_at {
-        let leaf0 = first_leaf + inv.rows.len() * 4;
-        for (section, list) in [("Sites of Grace", GRACES), ("Bosses defeated", BOSSES), ("Cookbooks", COOKBOOKS), ("Whetblades", WHETBLADES), ("Map fragments", MAPS), ("Summoning pools", SUMMONING_POOLS), ("Colosseums", COLOSSEUMS)] {
+        let leaf0 = first_leaf + inv.rows.len() * FIELDS;
+        for (section, list) in [("Sites of Grace", GRACES), ("Bosses defeated", BOSSES), ("Cookbooks", COOKBOOKS), ("Whetblades", WHETBLADES), ("Map fragments", MAPS), ("Summoning pools", SUMMONING_POOLS), ("Colosseums", COLOSSEUMS), ("Bell bearings", BELL_BEARINGS)] {
             let mut m = Map::new();
             for &(name, off, bit) in list {
                 let o = at + off as usize;
@@ -768,7 +848,7 @@ pub fn build(d: &[u8], vigor: usize, first_leaf: usize, root: &mut Map<String, V
             root.insert(section.into(), Value::Object(m));
         }
     }
-    let leaf0 = first_leaf + inv.rows.len() * 4;
+    let leaf0 = first_leaf + inv.rows.len() * FIELDS;
     if let Some(list) = loc.gestures_at.and_then(|at| gesture_list(d, at)) {
         // The wheel holds each gesture as one less than its id; an empty place holds -2.
         let wheel: BTreeSet<u32> = (0..6).map(|i| u32_at(d, loc.wheel_at + i * 4).wrapping_add(1)).collect();
@@ -809,6 +889,7 @@ pub fn build(d: &[u8], vigor: usize, first_leaf: usize, root: &mut Map<String, V
         }
         root.insert("Memorised spells".into(), Value::Object(m));
     }
+    inv.build_extras(d, root, editable);
     Some(inv)
 }
 
@@ -836,21 +917,153 @@ impl Inventory {
     /// (row, field: 0 item, 1 quantity, 2 level, 3 affinity) for one of these leaves.
     fn row(&self, leaf: usize) -> Option<(&Row, usize)> {
         let i = leaf.checked_sub(self.first_leaf)?;
-        self.rows.get(i / 4).map(|r| (r, i % 4))
+        self.rows.get(i / FIELDS).map(|r| (r, i % FIELDS))
     }
 
     fn flag(&self, leaf: usize) -> Option<&Flag> {
-        let i = leaf.checked_sub(self.first_leaf + self.rows.len() * 4)?;
+        let i = leaf.checked_sub(self.first_leaf + self.rows.len() * FIELDS)?;
         self.flags.get(i)
     }
 
     fn spell(&self, leaf: usize) -> Option<&Spell> {
-        let i = leaf.checked_sub(self.first_leaf + self.rows.len() * 4 + self.flags.len())?;
+        let i = leaf.checked_sub(self.first_leaf + self.rows.len() * FIELDS + self.flags.len())?;
         self.spells.get(i)
     }
 
+    fn extra(&self, leaf: usize) -> Option<&Extra> {
+        let i = leaf.checked_sub(self.extras_leaf())?;
+        self.extras.get(i)
+    }
+
+    fn extras_leaf(&self) -> usize {
+        self.first_leaf + self.rows.len() * FIELDS + self.flags.len() + self.spells.len()
+    }
+
     pub fn owns(&self, leaf: usize) -> bool {
-        self.row(leaf).is_some() || self.flag(leaf).is_some() || self.spell(leaf).is_some()
+        self.row(leaf).is_some() || self.flag(leaf).is_some() || self.spell(leaf).is_some() || self.extra(leaf).is_some()
+    }
+
+    /// The first carried row holding goods that `pick` wants, as the file has them.
+    fn carried(&self, pick: impl Fn(u32) -> bool) -> Option<(&Row, u32)> {
+        self.rows.iter().filter(|r| r.list < 2 && r.kind == Kind::Good).find_map(|r| r.handle.map(|h| (r, h & 0x0FFF_FFFF)).filter(|(_, id)| pick(*id)))
+    }
+
+    /// The goods that `pick` wants among those carried in the view, by name.
+    fn owned(&self, view: &Value, pick: impl Fn(u32) -> bool) -> BTreeSet<String> {
+        self.rows
+            .iter()
+            .filter(|r| r.list < 2 && r.kind == Kind::Good)
+            .filter_map(|r| Self::get(r, view, 0).and_then(Value::as_str))
+            .filter(|n| Self::id_of(Kind::Good, n).is_some_and(&pick))
+            .map(str::to_string)
+            .collect()
+    }
+
+    /// Flasks, the Great Rune and talisman slots, each only where the save holds what's expected.
+    fn build_extras(&mut self, d: &[u8], root: &mut Map<String, Value>, editable: &mut HashMap<String, usize>) {
+        let goods = names(Kind::Good);
+        let mut found: Vec<(&str, &str, usize, Value, Setting)> = vec![];
+        let charges = [0, 1].map(|i| d[self.vigor + CHARGES_FROM_VIGOR + i] as u64);
+        let levels: Vec<u32> = FLASKS.iter().filter_map(|f| self.carried(|id| f.contains(&id)).map(|(_, id)| (id - f.start()) / 2)).collect();
+        if levels.len() == 2 && (1..=MAX_CHARGES).contains(&(charges[0] + charges[1])) {
+            for (i, name) in ["Crimson Tears charges", "Cerulean Tears charges"].into_iter().enumerate() {
+                found.push(("Flasks", name, self.vigor + CHARGES_FROM_VIGOR + i, charges[i].into(), Setting::Charges(i)));
+            }
+            if levels[0] == levels[1] {
+                found.push(("Flasks", "Flask level", 0, levels[0].into(), Setting::FlaskLevel));
+            }
+        }
+        let tears = [0, 4].map(|o| (self.worn_ids + EQUIPPED_LEN + o, u32_at(d, self.worn_ids + EQUIPPED_LEN + o)));
+        if tears.iter().all(|t| t.1 == u32::MAX || (t.1 >> 28 == 4 && is_tear(t.1 & 0x0FFF_FFFF))) && self.carried(is_tear).is_some() {
+            for (name, (at, t)) in ["Physick tear 1", "Physick tear 2"].into_iter().zip(tears) {
+                let v = if t == u32::MAX { EMPTY.into() } else { goods.name(t & 0x0FFF_FFFF, "Item") };
+                found.push(("Flasks", name, at, v.into(), Setting::Tear));
+            }
+        }
+        let at = self.spells_end() + GREAT_RUNE;
+        let (rune, place) = (u32_at(d, at), u32_at(d, at + 4));
+        let on = rune >> 28 == 0xB && is_great_rune(rune & 0x0FFF_FFFF);
+        if (on || (rune == 0 && place == u32::MAX)) && self.carried(is_great_rune).is_some() {
+            let v = if on { goods.name(rune & 0x0FFF_FFFF, "Item") } else { EMPTY.into() };
+            found.push(("Great Rune", "Equipped", at, v.into(), Setting::GreatRune));
+        }
+        let pouches = d[self.vigor + POUCHES_FROM_VIGOR] as u32;
+        let held = self.carried(|id| id == TALISMAN_POUCH).map_or(0, |(r, _)| r.orig_qty);
+        if pouches == held && held <= MAX_POUCHES {
+            found.push(("Character", "Talisman pouches", self.vigor + POUCHES_FROM_VIGOR, held.into(), Setting::TalismanPouches));
+        }
+        let leaf0 = self.extras_leaf();
+        for (section, name, at, orig, kind) in found {
+            let ptr = format!("/{section}/{name}");
+            if let Some(m) = root.entry(section).or_insert_with(|| Value::Object(Map::new())).as_object_mut() {
+                m.insert(name.into(), orig.clone());
+            }
+            editable.insert(ptr.clone(), leaf0 + self.extras.len());
+            self.extras.push(Extra { ptr, at, orig, kind });
+        }
+    }
+
+    /// Where the equipped items (quick slots, pouch, Great Rune) start.
+    fn spells_end(&self) -> usize {
+        self.refill_at - GESTURES_LEN - EQUIP_ITEMS_LEN
+    }
+
+    fn setting(&self, kind: Setting) -> Option<&Extra> {
+        self.extras.iter().find(|e| e.kind == kind)
+    }
+
+    fn check_extra(&self, e: &Extra, v: &Value) -> Result<(), String> {
+        match e.kind {
+            Setting::Charges(_) => int_in(v, 0, MAX_CHARGES.into(), "Charges").map(|_| ()),
+            Setting::FlaskLevel => int_in(v, 0, 12, "Flask level").map(|_| ()),
+            // A pouch the character has can't be taken away again.
+            Setting::TalismanPouches => int_in(v, e.orig.as_u64().unwrap_or(0).into(), MAX_POUCHES.into(), "Talisman pouches").map(|_| ()),
+            Setting::Tear | Setting::GreatRune => v.as_str().map(|_| ()).ok_or_else(|| "pick one from the list".into()),
+        }
+    }
+
+    /// What a tear slot or the Great Rune can hold: something carried that isn't in use.
+    fn picks(&self, e: &Extra, view: &Value) -> Option<Vec<String>> {
+        let mut all: Vec<String> = match e.kind {
+            Setting::GreatRune => self.owned(view, is_great_rune).into_iter().collect(),
+            Setting::Tear => {
+                let other = self.extras.iter().find(|o| o.kind == Setting::Tear && o.ptr != e.ptr).and_then(|o| view.pointer(&o.ptr)).and_then(Value::as_str);
+                self.owned(view, is_tear).into_iter().filter(|n| Some(n.as_str()) != other).collect()
+            }
+            _ => return None,
+        };
+        all.sort_by_key(|n| n.to_lowercase());
+        all.insert(0, EMPTY.into());
+        // What the save has can stay, unless the other slot took it.
+        let elsewhere = |o: &str| self.extras.iter().any(|x| x.kind == e.kind && x.ptr != e.ptr && view.pointer(&x.ptr).and_then(Value::as_str) == Some(o));
+        if let Some(o) = e.orig.as_str().filter(|o| !all.iter().any(|n| n == o) && !elsewhere(o)) {
+            all.insert(1, o.into());
+        }
+        Some(all)
+    }
+
+    /// The Ashes of War that can go on this row's weapon: ones carried or stored that no other
+    /// weapon has.
+    fn ashes_for(&self, row: &Row, view: &Value) -> Vec<String> {
+        let mut out = vec![EMPTY.to_string()];
+        let name = Self::get(row, view, 0).and_then(Value::as_str).unwrap_or(EMPTY);
+        let Some(base) = Self::id_of(Kind::Weapon, name).filter(|b| FITTED.binary_search_by_key(b, |w| w.0).is_ok()) else { return out };
+        let mut left: BTreeMap<&str, i32> = BTreeMap::new();
+        for r in &self.rows {
+            let (f, n) = match r.kind {
+                Kind::Ash => (0, 1),
+                Kind::Weapon if r.off != row.off => (4, -1),
+                _ => continue,
+            };
+            if let Some(a) = Self::get(r, view, f).and_then(Value::as_str).filter(|a| *a != EMPTY) {
+                *left.entry(a).or_default() += n;
+            }
+        }
+        let mut free: Vec<String> =
+            left.into_iter().filter(|(a, n)| *n > 0 && Self::id_of(Kind::Ash, a).is_some_and(|a| fits(a, base))).map(|(a, _)| a.to_string()).collect();
+        free.sort_by_key(|n| n.to_lowercase());
+        out.extend(free);
+        out
     }
 
     /// Spells in the other memory slots, as the view has them.
@@ -867,6 +1080,9 @@ impl Inventory {
     }
 
     pub fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
+        if let Some(e) = self.extra(leaf) {
+            return self.check_extra(e, v);
+        }
         if let Some(f) = self.flag(leaf) {
             let on = v.as_bool().ok_or_else(|| "tick or untick it".to_string())?;
             if f.on_wheel && !on {
@@ -886,13 +1102,7 @@ impl Inventory {
             // The item's own limit depends on what the entry holds by then: see `check_with`.
             1 => return int_in(v, 0, 999.max(row.orig_qty.into()), "Quantity").map(|_| ()),
             2 => return int_in(v, 0, 25, "Level").map(|_| ()),
-            3 => {
-                let had = row.ga.map(|g| AFFINITIES.get(((g.id / 100) % 100) as usize).copied().unwrap_or(NO_AFFINITY));
-                if row.ga.is_some_and(|g| g.aow != 0 && g.aow != u32::MAX) && v.as_str() != had {
-                    return Err("this weapon has an Ash of War on it, which sets its affinity \u{2014} change it in the game".into());
-                }
-                return Ok(());
-            }
+            3 | 4 => return v.as_str().map(|_| ()).ok_or_else(|| "pick one from the list".into()),
             _ => {}
         }
         let name = v.as_str().ok_or("pick an item from the list")?;
@@ -902,9 +1112,6 @@ impl Inventory {
         }
         if row.equipped && name != row.orig_name {
             return Err(format!("this {what} is equipped or in a quick slot \u{2014} take it off in the game first"));
-        }
-        if row.kind == Kind::Weapon && name != row.orig_name && row.ga.is_some_and(|g| g.aow != 0 && g.aow != u32::MAX) {
-            return Err("this weapon has an Ash of War on it \u{2014} take it off in the game first".into());
         }
         // Ammunition both carried and stored can share one item table entry.
         if name != row.orig_name && name != EMPTY && self.rows.iter().any(|r| r.off != row.off && r.ga.is_some() && r.handle == row.handle) {
@@ -916,8 +1123,8 @@ impl Inventory {
         if name != EMPTY && row.handle.is_none() && matches!(row.kind, Kind::Weapon | Kind::Armor | Kind::Ash) && self.table.is_none() {
             return Err("new weapons, armor and Ashes of War can't be added to this save".into());
         }
-        if row.kind == Kind::Good && name != row.orig_name && row.handle.is_some_and(|h| is_flask(h & 0x0FFF_FFFF)) {
-            return Err("a flask can't be swapped for something else".into());
+        if name != row.orig_name && row.stays() {
+            return Err(format!("{} can't be swapped for something else", row.orig_name));
         }
         if name != row.orig_name && name != EMPTY && Self::id_of(row.kind, name).is_some_and(|id| !self.offers(row, id)) {
             return Err(format!("\u{201C}{name}\u{201D} can't be put in {}", self.lists[row.list].section));
@@ -967,6 +1174,12 @@ impl Inventory {
         let same = name == row.orig_name;
         let Some(id) = Self::id_of(row.kind, name) else { return (row.orig_qty.max(999), None) };
         let mut max = most(row.kind, id, row.list == 2);
+        // A flask holds the charges it was given.
+        if let Some(i) = FLASKS.iter().position(|f| row.kind == Kind::Good && f.contains(&id)) {
+            if let Some(n) = self.setting(Setting::Charges(i)).and_then(|e| view.pointer(&e.ptr)).and_then(Value::as_u64) {
+                max = max.min((n as u32).max(1));
+            }
+        }
         let mut lacking = None;
         if let Some(c) = good_info(id).filter(|_| row.kind == Kind::Good && row.list < 2).and_then(|g| g.container) {
             let count = |pick: &dyn Fn(u32) -> bool| -> u32 {
@@ -989,6 +1202,23 @@ impl Inventory {
 
     /// `check`, plus the limits that depend on the other values.
     pub fn check_with(&self, leaf: usize, v: &Value, view: &Value) -> Result<(), String> {
+        if let Some(e) = self.extra(leaf) {
+            if let (Some(all), Some(name)) = (self.picks(e, view), v.as_str()) {
+                if !all.iter().any(|n| n == name) {
+                    return Err(format!("you don't carry \u{201C}{name}\u{201D}, or it's already in use"));
+                }
+            }
+            if let Setting::Charges(i) = e.kind {
+                let other = self.setting(Setting::Charges(1 - i)).and_then(|o| view.pointer(&o.ptr)).and_then(Value::as_u64).unwrap_or(0);
+                if v.as_u64().unwrap_or(0) + other == 0 {
+                    return Err("one flask needs at least one charge".into());
+                }
+                if v.as_u64().unwrap_or(0) + other > MAX_CHARGES {
+                    return Err(format!("the two flasks share {MAX_CHARGES} charges: lower the other one first"));
+                }
+            }
+            return Ok(());
+        }
         let Some((row, f)) = self.row(leaf) else { return Ok(()) };
         match f {
             0 => {
@@ -996,6 +1226,12 @@ impl Inventory {
                 let now = Self::get(row, view, 0).and_then(Value::as_str).unwrap_or(EMPTY);
                 if name != now && row.kind == Kind::Good && row.list < 2 && self.spells.iter().any(|s| now != EMPTY && view.pointer(&s.ptr).and_then(Value::as_str) == Some(now)) {
                     return Err(format!("\u{201C}{now}\u{201D} is memorised \u{2014} take it out of its memory slot first"));
+                }
+                if name != now && row.list < 2 && self.extras.iter().any(|e| matches!(e.kind, Setting::Tear | Setting::GreatRune) && now != EMPTY && view.pointer(&e.ptr).and_then(Value::as_str) == Some(now)) {
+                    return Err(format!("\u{201C}{now}\u{201D} is in use \u{2014} take it off first"));
+                }
+                if row.kind == Kind::Ash && name != now && self.fitted(now, view) >= self.rows.iter().filter(|r| r.kind == Kind::Ash && Self::get(r, view, 0).and_then(Value::as_str) == Some(now)).count() && now != EMPTY {
+                    return Err(format!("\u{201C}{now}\u{201D} is on a weapon \u{2014} take it off first"));
                 }
                 if name != EMPTY && name != now {
                     if let Some(&l) = self.elsewhere(row, view).get(name) {
@@ -1014,24 +1250,61 @@ impl Inventory {
                 if name == EMPTY {
                     return Ok(());
                 }
+                if row.handle == Some(GOOD | TALISMAN_POUCH) && v.as_u64().is_some_and(|n| n < row.orig_qty.into()) {
+                    return Err("talisman slots can't be taken away".into());
+                }
                 match self.room(row, name, view) {
                     (max, Some(c)) if v.as_u64().is_some_and(|n| n > max.max(1) as u64) => Err(format!("you have {c} for {max} of these")),
                     (max, _) => int_in(v, 0, max.max(1).into(), "Quantity").map(|_| ()),
                 }
             }
+            3 => {
+                let name = Self::get(row, view, 0).and_then(Value::as_str).unwrap_or(EMPTY);
+                let now = Self::get(row, view, 3);
+                let base = self.weapon_base(row, name);
+                if Some(v) != now && !affinity_names(base).iter().any(|a| Some(a.as_str()) == v.as_str()) {
+                    return Err("this weapon can't have that affinity".into());
+                }
+                Ok(())
+            }
+            4 => {
+                let now = Self::get(row, view, 4);
+                if Some(v) != now && !self.ashes_for(row, view).iter().any(|a| Some(a.as_str()) == v.as_str()) {
+                    return Err("that Ash of War doesn't fit this weapon, or none is free".into());
+                }
+                if Some(v) != now && self.table.is_none() {
+                    return Err("Ashes of War can't be changed on this save".into());
+                }
+                Ok(())
+            }
             _ => Ok(()),
         }
+    }
+
+    /// How many weapons have this Ash of War on them in the view.
+    fn fitted(&self, ash: &str, view: &Value) -> usize {
+        self.rows.iter().filter(|r| r.kind == Kind::Weapon && Self::get(r, view, 4).and_then(Value::as_str) == Some(ash)).count()
+    }
+
+    /// The weapon called `name` in this row, without level and affinity.
+    fn weapon_base(&self, row: &Row, name: &str) -> Option<u32> {
+        Self::id_of(Kind::Weapon, name).or_else(|| (name == row.orig_name).then(|| row.ga.map(|g| g.id - g.id % 10_000)).flatten())
     }
 
     /// Adding, removing or swapping an item moves things, so the saved file reads back with
     /// new items in other slots.
     pub fn reshapes(&self, leaf: usize) -> bool {
-        self.row(leaf).is_some_and(|(r, f)| f == 0 || r.handle.is_none())
+        // Memory Stones open more memory slots.
+        let opens = |r: &Row, f: usize| f == 1 && r.handle == Some(GOOD | MEMORY_STONE);
+        self.row(leaf).is_some_and(|(r, f)| f == 0 || r.handle.is_none() || opens(r, f)) || self.extra(leaf).is_some_and(|e| e.kind == Setting::TalismanPouches)
     }
 
     /// Keeps a row consistent: an empty slot holds nothing; a weapon's level and affinity
     /// stay within what it can have.
     pub fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {
+        if let Some(e) = self.extra(leaf) {
+            return self.derived_from(e, view);
+        }
         let Some((row, _)) = self.row(leaf) else { return vec![] };
         let name = Self::get(row, view, 0).and_then(Value::as_str).unwrap_or(EMPTY);
         let empty = name == EMPTY;
@@ -1044,10 +1317,12 @@ impl Inventory {
             }
         };
         let qty = Self::get(row, view, 1).and_then(Value::as_u64).unwrap_or(0);
+        // Some saves hold entries of none: those can stay as they are.
+        let least = (name != row.orig_name || row.orig_qty > 0) as u64;
         match row.kind {
-            Kind::Good => set(1, Value::from(if empty { 0 } else { qty.clamp(1, self.room(row, name, view).0.max(1) as u64) })),
+            Kind::Good => set(1, Value::from(if empty { 0 } else { qty.clamp(least, self.room(row, name, view).0.max(1) as u64) })),
             Kind::Weapon => {
-                let base = Self::id_of(Kind::Weapon, name).or_else(|| (name == row.orig_name).then(|| row.ga.map(|g| g.id - g.id % 10_000)).flatten());
+                let base = self.weapon_base(row, name);
                 let ammo = base.is_some_and(is_ammo);
                 set(1, Value::from(if empty { 0 } else if ammo { qty.clamp(1, self.room(row, name, view).0.max(1) as u64) } else { 1 }));
                 let level = Self::get(row, view, 2).and_then(Value::as_u64).unwrap_or(0);
@@ -1063,13 +1338,87 @@ impl Inventory {
                 if !allowed.iter().any(|a| a == aff) {
                     set(3, Value::from(allowed[0].clone()));
                 }
+                // An Ash of War that doesn't fit the new weapon comes off.
+                let ash = Self::get(row, view, 4).and_then(Value::as_str).unwrap_or(EMPTY);
+                if ash != EMPTY && (name != row.orig_name || ash != row.orig_ash) && !base.zip(Self::id_of(Kind::Ash, ash)).is_some_and(|(b, a)| fits(a, b)) {
+                    set(4, Value::from(EMPTY));
+                }
             }
             _ => {}
+        }
+        // Both flasks have the same level, which shows as a setting too.
+        let level = |id: u32| FLASKS.iter().find(|f| f.contains(&id)).map(|f| (id - f.start()) / 2);
+        if let (Some(e), Some(n)) = (self.setting(Setting::FlaskLevel), Self::id_of(row.kind, name).filter(|_| row.kind == Kind::Good).and_then(level)) {
+            if view.pointer(&e.ptr).and_then(Value::as_u64) != Some(n.into()) {
+                out.push((e.ptr.clone(), n.into()));
+                out.extend(self.flasks_at(n).into_iter().filter(|(p, _)| Some(p) != row.ptrs[0].as_ref()));
+            }
+        }
+        // The talisman pouches show as a number of their own too.
+        if row.kind == Kind::Good {
+            if let Some(e) = self.setting(Setting::TalismanPouches) {
+                let n = self.pouch_row(view).and_then(|r| Self::get(r, view, 1)).and_then(Value::as_u64).unwrap_or(0);
+                let involved = row.handle == Some(GOOD | TALISMAN_POUCH) || Self::id_of(Kind::Good, name) == Some(TALISMAN_POUCH) || n == 0;
+                if involved && view.pointer(&e.ptr).and_then(Value::as_u64) != Some(n) {
+                    out.push((e.ptr.clone(), n.into()));
+                }
+            }
+        }
+        out
+    }
+
+    fn pouch_row(&self, view: &Value) -> Option<&Row> {
+        self.rows.iter().find(|r| r.list < 2 && r.kind == Kind::Good && Self::get(r, view, 0).and_then(Value::as_str).and_then(|n| Self::id_of(Kind::Good, n)) == Some(TALISMAN_POUCH))
+    }
+
+    /// The names of the carried flasks at level `n`.
+    fn flasks_at(&self, n: u32) -> Vec<(String, Value)> {
+        let mut out = vec![];
+        for f in &FLASKS {
+            for r in self.rows.iter().filter(|r| r.kind == Kind::Good && r.list < 2) {
+                let Some(id) = r.handle.map(|h| h & 0x0FFF_FFFF).filter(|id| f.contains(id)) else { continue };
+                if let Some(p) = &r.ptrs[0] {
+                    out.push((p.clone(), names(Kind::Good).name(f.start() + 2 * n + id % 2, "Item").into()));
+                }
+            }
+        }
+        out
+    }
+
+    /// The item rows that follow a setting.
+    fn derived_from(&self, e: &Extra, view: &Value) -> Vec<(String, Value)> {
+        let n = view.pointer(&e.ptr).and_then(Value::as_u64).unwrap_or(0) as u32;
+        let goods = names(Kind::Good);
+        let mut out = vec![];
+        match e.kind {
+            // Full flasks, as after a rest. An empty flask is another item, so it stays empty.
+            Setting::Charges(i) => {
+                if let Some((r, id)) = self.carried(|id| FLASKS[i].contains(&id)) {
+                    if let (true, Some(q)) = (id % 2 == 1, &r.ptrs[1]) {
+                        out.push((q.clone(), n.max(1).into()));
+                    }
+                }
+            }
+            Setting::FlaskLevel => out = self.flasks_at(n),
+            Setting::TalismanPouches => {
+                let row = self.pouch_row(view).or_else(|| {
+                    let list = if self.old_places { 0 } else { 1 };
+                    self.rows.iter().find(|r| r.list == list && r.kind == Kind::Good && Self::get(r, view, 0).is_some_and(|v| v == EMPTY))
+                });
+                if let Some([Some(item), Some(qty), ..]) = row.map(|r| &r.ptrs) {
+                    out.push((item.clone(), if n == 0 { EMPTY.into() } else { goods.name(TALISMAN_POUCH, "Item").into() }));
+                    out.push((qty.clone(), n.into()));
+                }
+            }
+            Setting::Tear | Setting::GreatRune => {}
         }
         out
     }
 
     pub fn choices(&self, leaf: usize, view: &Value) -> Option<Arc<Vec<String>>> {
+        if let Some(e) = self.extra(leaf) {
+            return self.picks(e, view).map(Arc::new);
+        }
         if let Some(s) = self.spell(leaf) {
             let taken = self.other_spells(s, view);
             let mut all: Vec<String> = self.known_spells.iter().filter(|n| !taken.contains(n.as_str())).cloned().collect();
@@ -1083,14 +1432,21 @@ impl Inventory {
             0 => {}
             3 => {
                 let name = Self::get(row, view, 0).and_then(Value::as_str).unwrap_or(EMPTY);
-                let base = Self::id_of(Kind::Weapon, name).or_else(|| (name == row.orig_name).then(|| row.ga.map(|g| g.id - g.id % 10_000)).flatten());
+                let base = self.weapon_base(row, name);
                 return Some(Arc::new(affinity_names(if name == EMPTY { None } else { base })));
+            }
+            4 => {
+                let mut all = self.ashes_for(row, view);
+                if let Some(now) = Self::get(row, view, 4).and_then(Value::as_str).filter(|a| !all.iter().any(|b| b == a)) {
+                    all.insert(1, now.to_string());
+                }
+                return Some(Arc::new(all));
             }
             _ => return None,
         }
         let taken = self.elsewhere(row, view);
-        if row.kind == Kind::Good && row.handle.is_some_and(|h| is_flask(h & 0x0FFF_FFFF)) {
-            return Some(Arc::new(vec![row.orig_name.clone()]));
+        if row.stays() {
+            return Some(Arc::new(vec![Self::get(row, view, 0).and_then(Value::as_str).unwrap_or(&row.orig_name).to_string()]));
         }
         let known = names(row.kind);
         let mut all: Vec<String> =
@@ -1132,8 +1488,9 @@ impl Inventory {
                 put(out, s.at + 4, second);
             }
         }
-        let touched: BTreeSet<usize> = changes.iter().filter_map(|(l, _)| l.checked_sub(self.first_leaf).map(|i| i / 4)).filter(|&r| r < self.rows.len()).collect();
-        if touched.is_empty() {
+        let touched: BTreeSet<usize> = changes.iter().filter_map(|(l, _)| l.checked_sub(self.first_leaf).map(|i| i / FIELDS)).filter(|&r| r < self.rows.len()).collect();
+        let settings: Vec<&Extra> = changes.iter().filter_map(|(l, _)| self.extra(*l)).collect();
+        if touched.is_empty() && settings.is_empty() {
             return Ok(());
         }
         let mut pending = Pending::default();
@@ -1143,7 +1500,7 @@ impl Inventory {
             let what = kind_word(row.kind).to_lowercase();
             let id = self.wanted(row, view)?;
             let qty = match row.kind {
-                Kind::Good | Kind::Weapon => (Self::get(row, view, 1).and_then(Value::as_u64).unwrap_or(1) as u32).max(1),
+                Kind::Good | Kind::Weapon => (Self::get(row, view, 1).and_then(Value::as_u64).unwrap_or(1) as u32).max((row.handle.is_none() || row.orig_qty > 0) as u32),
                 _ => 1,
             };
             let o = row.off;
@@ -1158,12 +1515,22 @@ impl Inventory {
                         pending.gone.push(h);
                     }
                 }
-                (None, Some(id)) => pending.new.push((row, id, qty)),
+                (None, Some(id)) => {
+                    pending.new.push((row, id, qty));
+                    let ash = Self::get(row, view, 4).and_then(Value::as_str).unwrap_or(EMPTY);
+                    if ash != EMPTY {
+                        pending.fits.push((o, Self::id_of(Kind::Ash, ash)));
+                    }
+                }
                 (Some(h), Some(id)) => match (row.kind, row.ga) {
                     (Kind::Weapon | Kind::Armor | Kind::Ash, Some(g)) => {
                         put(out, g.off + 4, id);
                         if row.kind == Kind::Weapon {
                             put(out, o + 4, qty);
+                            let ash = Self::get(row, view, 4).and_then(Value::as_str).unwrap_or(EMPTY);
+                            if ash != row.orig_ash {
+                                pending.fits.push((o, Self::id_of(Kind::Ash, ash)));
+                            }
                         }
                         if id != g.id {
                             pending.note(row.kind, id);
@@ -1174,7 +1541,11 @@ impl Inventory {
                         if nh != h {
                             put(out, o, nh);
                             swapped.push((row, nh));
-                            pending.note(row.kind, id);
+                            if is_flask(id) && row.kind == Kind::Good {
+                                self.same_quick_slots(out, h & 0x0FFF_FFFF, id);
+                            } else {
+                                pending.note(row.kind, id);
+                            }
                         }
                         if row.kind == Kind::Good {
                             put(out, o + 4, qty);
@@ -1182,6 +1553,20 @@ impl Inventory {
                     }
                     _ => return Err(format!("this {what} isn't in the item table")),
                 },
+            }
+        }
+        // A weapon whose own Ash of War entry goes or becomes another takes the next of the kind.
+        let changed: BTreeSet<u32> = self
+            .rows
+            .iter()
+            .filter(|r| r.kind == Kind::Ash && Self::get(r, view, 0).and_then(Value::as_str) != Some(&r.orig_name))
+            .filter_map(|r| r.handle)
+            .collect();
+        for r in self.rows.iter().filter(|r| r.kind == Kind::Weapon && r.ga.is_some_and(|g| g.len == 21 && changed.contains(&g.aow))) {
+            let kept = Self::get(r, view, 0).is_some_and(|n| n != EMPTY) && !pending.fits.iter().any(|(o, _)| *o == r.off);
+            if kept {
+                let ash = Self::get(r, view, 4).and_then(Value::as_str).unwrap_or(EMPTY);
+                pending.fits.push((r.off, Self::id_of(Kind::Ash, ash)));
             }
         }
         // An entry another list still uses stays.
@@ -1195,7 +1580,21 @@ impl Inventory {
         } else if pending.new.iter().any(|(r, _, _)| matches!(r.kind, Kind::Weapon | Kind::Armor | Kind::Ash)) {
             return Err(NOT_UNDERSTOOD.into());
         }
-        // A memorised spell has to stay among the items (checked before the table moves them).
+        for e in settings {
+            self.write_setting(out, e, view)?;
+        }
+        // What's in use has to stay among the items (checked before the table moves them).
+        for e in self.extras.iter().filter(|e| matches!(e.kind, Setting::Tear | Setting::GreatRune)) {
+            let name = view.pointer(&e.ptr).and_then(Value::as_str).unwrap_or(EMPTY);
+            let Some(id) = Self::id_of(Kind::Good, name) else { continue };
+            let carried = self.lists.iter().take(2).any(|l| (0..l.cap).any(|k| u32_at(out, l.start + k * ENTRY) == GOOD | id));
+            if !carried && (e.orig != *name || self.carried(|i| i == id).is_some()) {
+                return Err(format!("\u{201C}{name}\u{201D} is in use \u{2014} take it off before removing it"));
+            }
+            if self.extras.iter().any(|o| o.kind == e.kind && o.ptr != e.ptr && view.pointer(&o.ptr) == Some(&Value::from(name)) && (e.orig != *name || o.orig != *name)) {
+                return Err(format!("\u{201C}{name}\u{201D} is in both tear slots \u{2014} pick another"));
+            }
+        }
         for s in &self.spells {
             let name = view.pointer(&s.ptr).and_then(Value::as_str).unwrap_or(EMPTY);
             let Some(id) = Self::id_of(Kind::Good, name).filter(|_| self.known_spells.iter().any(|k| k == name)) else { continue };
@@ -1228,7 +1627,53 @@ impl Inventory {
         self.confirm(out, vigor, view)
     }
 
+    /// The quick slots and the pouch refer to a flask by its level.
+    fn same_quick_slots(&self, out: &mut [u8], old: u32, new: u32) {
+        for o in QUICK_IDS.map(|i| self.worn_ids + i * 4) {
+            if u32_at(out, o) == GOOD_ID | old {
+                put(out, o, GOOD_ID | new);
+            }
+        }
+    }
+
+    fn write_setting(&self, out: &mut [u8], e: &Extra, view: &Value) -> Result<(), String> {
+        let v = view.pointer(&e.ptr).ok_or("unknown value")?;
+        self.check_extra(e, v)?;
+        let n = v.as_u64().unwrap_or(0) as u8;
+        let id = v.as_str().filter(|n| *n != EMPTY).and_then(|n| Self::id_of(Kind::Good, n));
+        // Where the item is: key items count from 0, the others go on from there.
+        let place = |id: u32| {
+            [(1, 0), (0, KEY_CAP)].into_iter().find_map(|(l, first)| {
+                let l = &self.lists[l];
+                (0..l.cap).find(|k| u32_at(out, l.start + k * ENTRY) == GOOD | id).map(|k| (first + k) as u32)
+            })
+        };
+        let gone = || format!("{v} isn't among the items");
+        match e.kind {
+            Setting::Charges(_) | Setting::TalismanPouches => out[e.at] = n,
+            Setting::FlaskLevel => {} // the flasks' rows
+            Setting::Tear => {
+                if let Some(id) = id {
+                    place(id).ok_or_else(gone)?;
+                }
+                put(out, e.at, id.map_or(u32::MAX, |id| GOOD_ID | id));
+            }
+            Setting::GreatRune => {
+                let (h, at) = match id {
+                    Some(id) => (GOOD | id, place(id).ok_or_else(gone)?),
+                    None => (0, u32::MAX),
+                };
+                put(out, e.at, h);
+                put(out, e.at + 4, at);
+            }
+        }
+        Ok(())
+    }
+
     fn refill(&self, out: &mut Vec<u8>, pending: &Pending, old: usize, spare: usize) {
+        if pending.refills.is_empty() {
+            return;
+        }
         if let Some(list) = with_refills(out, self.refill_at, &pending.refills).filter(|l| l.len() <= old + spare) {
             out.splice(self.refill_at..self.refill_at + old, list);
         }
@@ -1273,7 +1718,7 @@ impl Inventory {
     fn place(&self, out: &mut [u8], pending: &mut Pending) -> Result<Option<Vec<u8>>, String> {
         let geared = |k: Kind| matches!(k, Kind::Weapon | Kind::Armor | Kind::Ash);
         let mut entries = match &self.table {
-            Some(_) if !pending.gone.is_empty() || pending.new.iter().any(|n| geared(n.0.kind)) => {
+            Some(_) if !pending.gone.is_empty() || !pending.fits.is_empty() || pending.new.iter().any(|n| geared(n.0.kind)) => {
                 let (by_handle, _) = read_table(out, self.vigor).ok_or(NOT_UNDERSTOOD)?;
                 Some(table_entries(out, &by_handle))
             }
@@ -1288,6 +1733,7 @@ impl Inventory {
         let part = entries.as_ref().and_then(|e| e.keys().map(|h| h & 0x00FF_0000).max()).unwrap_or(0x0080_0000);
         let mut used: BTreeSet<u32> = entries.iter().flat_map(|e| e.keys()).map(|h| h & 0xFFFF).collect();
         let doubled = self.doubled(out);
+        let mut placed = HashMap::new();
         for (row, id, qty) in std::mem::take(&mut pending.new) {
             let handle = match row.kind {
                 Kind::Good => GOOD | id,
@@ -1311,7 +1757,10 @@ impl Inventory {
                 }
             };
             let l = &self.lists[row.list];
-            let free = |k: &usize| u32_at(out, l.start + k * ENTRY) == 0;
+            // A slot emptied by this same save waits for the next one, so the file reads back
+            // the way the lists look on screen.
+            let held: BTreeSet<usize> = self.rows.iter().filter(|r| r.handle.is_some()).map(|r| r.off).collect();
+            let free = |k: &usize| u32_at(out, l.start + k * ENTRY) == 0 && !held.contains(&(l.start + k * ENTRY));
             let after = (0..l.cap).rfind(|k| !free(k)).map_or(0, |k| k + 1);
             let slot = (after..l.cap).chain(0..after).find(free).ok_or_else(|| format!("{} is full", l.section))?;
             let (equip, order) = (u32_at(out, l.next_at), u32_at(out, l.next_at + 4));
@@ -1331,8 +1780,32 @@ impl Inventory {
                 self.once(out, row, handle)?;
             }
             pending.note(row.kind, id);
+            placed.insert(row.off, handle);
         }
+        self.fit(out, pending, &placed, entries.as_mut())?;
         entries.map(|e| lay_out(&e).ok_or_else(|| NOT_UNDERSTOOD.to_string())).transpose()
+    }
+
+    /// Points weapons at the Ashes of War picked for them: a free one of the kind for each.
+    fn fit(&self, out: &[u8], pending: &Pending, placed: &HashMap<usize, u32>, entries: Option<&mut HashMap<u32, Vec<u8>>>) -> Result<(), String> {
+        if pending.fits.is_empty() {
+            return Ok(());
+        }
+        let entries = entries.ok_or(NOT_UNDERSTOOD)?;
+        let weapon = |off: usize| placed.get(&off).copied().unwrap_or_else(|| u32_at(out, off));
+        for &(off, _) in &pending.fits {
+            put(entries.get_mut(&weapon(off)).ok_or(NOT_UNDERSTOOD)?, 16, 0);
+        }
+        let listed: BTreeSet<u32> = self.lists.iter().flat_map(|l| (0..l.cap).map(|k| u32_at(out, l.start + k * ENTRY))).filter(|h| h >> 28 == 0xC).collect();
+        let mut used: BTreeSet<u32> = entries.values().filter(|e| e.len() == 21).map(|e| u32_at(e, 16)).collect();
+        for &(off, ash) in &pending.fits {
+            let Some(ash) = ash else { continue };
+            let free = listed.iter().copied().find(|h| !used.contains(h) && entries.get(h).is_some_and(|e| u32_at(e, 4) == ASH_ID | ash));
+            let h = free.ok_or_else(|| format!("no \u{201C}{}\u{201D} is free", names(Kind::Ash).name(ash, "Ash of War")))?;
+            used.insert(h);
+            put(entries.get_mut(&weapon(off)).ok_or(NOT_UNDERSTOOD)?, 16, h);
+        }
+        Ok(())
     }
 
     /// Do the lists hold twice the acquisition order? Some entry is past the next one then.
@@ -1355,12 +1828,13 @@ impl Inventory {
                 .rows
                 .iter()
                 .filter(|r| Self::get(r, view, 0).is_some_and(|n| n != EMPTY))
-                .map(|r| format!("{} {:?} {:?}", r.list, r.kind, (0..4).map(|f| Self::get(r, view, f)).collect::<Vec<_>>()))
+                .map(|r| format!("{} {:?} {:?}", r.list, r.kind, (0..FIELDS).map(|f| Self::get(r, view, f)).collect::<Vec<_>>()))
                 .collect();
             v.sort();
             v
         };
-        if back.lists.len() != self.lists.len() || held(&back, &root) != held(self, view) {
+        let settings = self.extras.iter().all(|e| view.pointer(&e.ptr) == Some(root.pointer(&e.ptr).unwrap_or(&e.orig)));
+        if !settings || back.lists.len() != self.lists.len() || held(&back, &root) != held(self, view) {
             return Err(NOT_UNDERSTOOD.into());
         }
         Ok(())
@@ -1374,6 +1848,8 @@ struct Pending<'a> {
     new: Vec<(&'a Row, u32, u32)>,
     /// Handles of item table entries to give up.
     gone: Vec<u32>,
+    /// Weapons, by where their list entry is, and the Ash of War each should have.
+    fits: Vec<(usize, Option<u32>)>,
     acquired: BTreeSet<u32>,
     refills: BTreeMap<u32, bool>,
 }
@@ -1411,11 +1887,16 @@ pub mod tests {
         let inv = vigor + INV_FROM_VIGOR;
         let next = inv + 4 + CARRIED_CAP * ENTRY + 4 + KEY_CAP * ENTRY;
         put(d, next, 10);
+        put(d, next + 8 + SPELLS_LEN + GREAT_RUNE + 4, u32::MAX);
         put(d, next + 4, 100);
         put(d, vigor + STORAGE_NEXT_FROM_VIGOR + 8 * ammo as usize, 0x80);
         put(d, vigor + STORAGE_NEXT_FROM_VIGOR + 8 * ammo as usize + 4, 100);
         let ammo_at = next + 8 + SPELLS_LEN + EQUIP_ITEMS_LEN + GESTURES_LEN;
         put(d, ammo_at, ammo);
+        // No tears in the physick.
+        let tears = ammo_at + 4 + 8 * ammo as usize + EQUIPPED_LEN;
+        put(d, tears, u32::MAX);
+        put(d, tears + 4, u32::MAX);
     }
 
     /// An item table of unused entries and `weapons` (handle, id), ending where the
@@ -1532,6 +2013,38 @@ pub mod tests {
                         if let (Some((k, _)), "Weapons") = (m.iter().find(|(_, v)| v["Item"] != EMPTY), sec) {
                             set(&mut doc, format!("/{sec}/{k}/Level"), 3.into());
                         }
+                    }
+                    // Settings that aren't list rows, set to other values the save allows.
+                    let settings: Vec<String> = [
+                        "/Flasks/Flask level",
+                        "/Flasks/Crimson Tears charges",
+                        "/Flasks/Cerulean Tears charges",
+                        "/Character/Talisman pouches",
+                        "/Flasks/Physick tear 1",
+                        "/Flasks/Physick tear 2",
+                        "/Great Rune/Equipped",
+                    ]
+                    .map(String::from)
+                    .into_iter()
+                    .filter(|p| doc.view.pointer(p).is_some())
+                    .collect();
+                    for p in settings {
+                        let v = match p.as_str() {
+                            "/Flasks/Flask level" => Value::from(9),
+                            "/Flasks/Crimson Tears charges" => Value::from(8),
+                            "/Flasks/Cerulean Tears charges" => Value::from(5),
+                            "/Character/Talisman pouches" => Value::from(3),
+                            _ => doc.choices(&p).and_then(|c| c.last().cloned()).unwrap_or_default().into(),
+                        };
+                        set(&mut doc, p, v);
+                    }
+                    // The first weapon that takes one gets the last Ash of War it can have.
+                    let weapons: Vec<String> = doc.view["Weapons"].as_object().unwrap().iter().filter(|(_, v)| v["Item"] != EMPTY).map(|(k, _)| k.clone()).collect();
+                    for k in weapons {
+                        let p = format!("/Weapons/{k}/Ash of War");
+                        let Some(c) = doc.choices(&p).filter(|c| c.len() > 1) else { continue };
+                        set(&mut doc, p, c.last().cloned().into());
+                        break;
                     }
                     let name = e.file_name().to_string_lossy().to_string();
                     match doc.to_bytes() {

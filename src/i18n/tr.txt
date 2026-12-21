@@ -40420,3 +40420,172 @@ Learn
 
 Learn ability
 = Yetenek öğren
+
+# src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
+
+Flask of Crimson Tears charges
+= Kızıl Gözyaşı Şişesi dolumu
+
+Flask of Cerulean Tears charges
+= Gök Mavisi Gözyaşı Şişesi dolumu
+
+Flask upgrade level
+= Şişe geliştirme seviyesi
+
+Wondrous Physick, first tear
+= Mucizevi İksir, birinci gözyaşı
+
+Wondrous Physick, second tear
+= Mucizevi İksir, ikinci gözyaşı
+
+Great Rune
+= Büyük Rün
+
+Talisman Pouches
+= Tılsım Keseleri
+
+Flasks, Great Rune and talismans
+= Şişeler, Büyük Rün ve tılsımlar
+
+The two flasks share up to 14 charges and go up to +12.
+= İki şişe en fazla 14 dolumu paylaşır ve +12'ye kadar çıkar.
+
+Crystal Tears and Great Runes are picked from the ones you carry. A Great Rune shows here once it's restored at its Divine Tower, and its effect starts when you use a Rune Arc in the game.
+= Kristal Gözyaşları ve Büyük Rünler taşıdıklarınız arasından seçilir. Bir Büyük Rün, İlahi Kulesi'nde gücü geri getirildiğinde burada görünür ve etkisi oyunda Rün Yayı kullandığınızda başlar.
+
+Each Talisman Pouch opens one more talisman slot, up to three.
+= Her Tılsım Kesesi bir tılsım yuvası daha açar, en fazla üç.
+
+Bell bearings
+= Çan bilyeleri
+
+Hand in every bell bearing
+= Tüm çan bilyelerini teslim et
+
+A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
+= İşaretli bir çan bilyesi, Yuvarlak Masa Kalesi'ndeki İkiz Bakirelere verilmiş sayılır, böylece onun mallarını satarlar. Hâlâ taşıdığınız bir bilye eşyalarınızda kalır.
+
+Ash of War
+= Savaş Külü
+
+# src/game_ui/crafting.rs (Elden Ring: Shadow of the Erdtree materials)
+
+Beast Horn
+= Beast Horn
+
+Black Pyrefly
+= Black Pyrefly
+
+Blessed Bone Shard
+= Blessed Bone Shard
+
+Congealed Putrescence
+= Congealed Putrescence
+
+Deep-Purple Lily
+= Deep-Purple Lily
+
+Dewgem
+= Dewgem
+
+Dragon's Calorbloom
+= Dragon's Calorbloom
+
+Ember of Messmer
+= Ember of Messmer
+
+Empyrean-Blood Burgeon
+= Empyrean-Blood Burgeon
+
+Finger Mimic
+= Finger Mimic
+
+Fly Mold
+= Fly Mold
+
+Frozen Maggot
+= Frozen Maggot
+
+Furnace Visage
+= Furnace Visage
+
+Gas Stone
+= Gas Stone
+
+Ghostflame Bloom
+= Ghostflame Bloom
+
+Glintslab Firefly
+= Glintslab Firefly
+
+Grave Cricket
+= Grave Cricket
+
+Grave Keeper's Brainpan
+= Grave Keeper's Brainpan
+
+Horn-Strewn Excrement
+= Horn-Strewn Excrement
+
+Knot Resin
+= Knot Resin
+
+Nailstone
+= Nailstone
+
+Nectarblood Burgeon
+= Nectarblood Burgeon
+
+Pearlescent Scale
+= Pearlescent Scale
+
+Rada Fruit
+= Rada Fruit
+
+Rauh Burrow
+= Rauh Burrow
+
+Red Fulgurbloom
+= Red Fulgurbloom
+
+Redflesh Mushroom
+= Redflesh Mushroom
+
+Roundrock
+= Roundrock
+
+Sanguine Amaryllis
+= Sanguine Amaryllis
+
+Scarlet Bud
+= Scarlet Bud
+
+Scorpion Liver
+= Scorpion Liver
+
+Shadow Sunflower
+= Shadow Sunflower
+
+Sharp Gravel Stone
+= Sharp Gravel Stone
+
+Spirit Calculus
+= Spirit Calculus
+
+Spiritgrave Stone
+= Spiritgrave Stone
+
+Swollen Grape
+= Swollen Grape
+
+Toxic Mossling
+= Toxic Mossling
+
+Whiteflesh Mushroom
+= Whiteflesh Mushroom
+
+Winter-Lantern Fly
+= Winter-Lantern Fly
+
+Yellow Fulgurbloom
+= Yellow Fulgurbloom

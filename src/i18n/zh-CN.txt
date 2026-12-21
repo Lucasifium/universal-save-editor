@@ -40471,3 +40471,172 @@ Learn
 
 Learn ability
 = 学习技能
+
+# src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
+
+Flask of Crimson Tears charges
+= 红露滴圣杯瓶次数
+
+Flask of Cerulean Tears charges
+= 蓝露滴圣杯瓶次数
+
+Flask upgrade level
+= 圣杯瓶强化等级
+
+Wondrous Physick, first tear
+= 灵药圣杯瓶，第一种露滴
+
+Wondrous Physick, second tear
+= 灵药圣杯瓶，第二种露滴
+
+Great Rune
+= 大卢恩
+
+Talisman Pouches
+= 护符皮袋
+
+Flasks, Great Rune and talismans
+= 圣杯瓶、大卢恩和护符
+
+The two flasks share up to 14 charges and go up to +12.
+= 两种圣杯瓶合计最多 14 次，最高强化到 +12。
+
+Crystal Tears and Great Runes are picked from the ones you carry. A Great Rune shows here once it's restored at its Divine Tower, and its effect starts when you use a Rune Arc in the game.
+= 结晶露滴和大卢恩从你携带的当中选择。大卢恩在对应的神授塔恢复力量后会出现在这里，在游戏中使用卢恩弯弧后开始生效。
+
+Each Talisman Pouch opens one more talisman slot, up to three.
+= 每个护符皮袋多开一个护符栏位，最多三个。
+
+Bell bearings
+= 铃珠
+
+Hand in every bell bearing
+= 交出所有铃珠
+
+A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
+= 勾选的铃珠视为已交给圆桌厅堂的双胞胎老妪，她们会出售对应的商品。你仍携带的铃珠会留在物品中。
+
+Ash of War
+= 战灰
+
+# src/game_ui/crafting.rs (Elden Ring: Shadow of the Erdtree materials)
+
+Beast Horn
+= Beast Horn
+
+Black Pyrefly
+= Black Pyrefly
+
+Blessed Bone Shard
+= Blessed Bone Shard
+
+Congealed Putrescence
+= Congealed Putrescence
+
+Deep-Purple Lily
+= Deep-Purple Lily
+
+Dewgem
+= Dewgem
+
+Dragon's Calorbloom
+= Dragon's Calorbloom
+
+Ember of Messmer
+= Ember of Messmer
+
+Empyrean-Blood Burgeon
+= Empyrean-Blood Burgeon
+
+Finger Mimic
+= Finger Mimic
+
+Fly Mold
+= Fly Mold
+
+Frozen Maggot
+= Frozen Maggot
+
+Furnace Visage
+= Furnace Visage
+
+Gas Stone
+= Gas Stone
+
+Ghostflame Bloom
+= Ghostflame Bloom
+
+Glintslab Firefly
+= Glintslab Firefly
+
+Grave Cricket
+= Grave Cricket
+
+Grave Keeper's Brainpan
+= Grave Keeper's Brainpan
+
+Horn-Strewn Excrement
+= Horn-Strewn Excrement
+
+Knot Resin
+= Knot Resin
+
+Nailstone
+= Nailstone
+
+Nectarblood Burgeon
+= Nectarblood Burgeon
+
+Pearlescent Scale
+= Pearlescent Scale
+
+Rada Fruit
+= Rada Fruit
+
+Rauh Burrow
+= Rauh Burrow
+
+Red Fulgurbloom
+= Red Fulgurbloom
+
+Redflesh Mushroom
+= Redflesh Mushroom
+
+Roundrock
+= Roundrock
+
+Sanguine Amaryllis
+= Sanguine Amaryllis
+
+Scarlet Bud
+= Scarlet Bud
+
+Scorpion Liver
+= Scorpion Liver
+
+Shadow Sunflower
+= Shadow Sunflower
+
+Sharp Gravel Stone
+= Sharp Gravel Stone
+
+Spirit Calculus
+= Spirit Calculus
+
+Spiritgrave Stone
+= Spiritgrave Stone
+
+Swollen Grape
+= Swollen Grape
+
+Toxic Mossling
+= Toxic Mossling
+
+Whiteflesh Mushroom
+= Whiteflesh Mushroom
+
+Winter-Lantern Fly
+= Winter-Lantern Fly
+
+Yellow Fulgurbloom
+= Yellow Fulgurbloom

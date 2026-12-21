@@ -3,6 +3,7 @@
 ## Unreleased
 
 - Elden Ring: weapons, armor and Ashes of War you add are registered in the save the way the game does it. You can now remove any item that isn't equipped, quantities stop at the most the game lets you carry or store, Shadow of the Erdtree weapon types can be upgraded, and the item lists open on more characters.
+- Elden Ring: set flask charges and level, the Wondrous Physick's tears, the equipped Great Rune and Talisman Pouches. Fit Ashes of War on weapons, and tick the bell bearings the Twin Maiden Husks have.
 
 ## 0.9.15
 
