@@ -40811,3 +40811,54 @@ Shooting from Horseback
 = Disparo a caballo
 sg00.sav and the others from Documents\\Mount&Blade With Fire and Sword\\Savegames\\<module>. New items are plain and go into free inventory slots you can see. Singleplayer saves only. Close the game first.
 = sg00.sav y las demás de Documents\Mount&Blade With Fire and Sword\Savegames\<module>. Los objetos nuevos son de calidad normal y van a huecos libres visibles del inventario. Solo partidas de un jugador. Cierra el juego antes.
+
+# Torment: Tides of Numenera, Vampyr, Might and Magic VII
+
+<save name>.mm7 from the game's Saves folder. Attributes and resistances are the base values, before items and spells. A skill at level 0 hasn't been learned. Close the game first.
+= <nombre>.mm7 de la carpeta Saves del juego. Los atributos y resistencias son los valores base, sin objetos ni hechizos. Una habilidad en nivel 0 no se ha aprendido. Cierra el juego antes.
+<save name>.ttn from %USERPROFILE%\\AppData\\LocalLow\\InXile Entertainment\\Torment\\Saves. The base value of a pool is its full size before bonuses from gear and effects. Supplies you already carry can be changed. Close the game first.
+= <nombre>.ttn de %USERPROFILE%\AppData\LocalLow\InXile Entertainment\Torment\Saves. El valor base de una reserva es su tamaño completo sin bonificaciones de equipo y efectos. Se pueden cambiar los suministros que ya llevas. Cierra el juego antes.
+Arcomage losses
+= Derrotas en Arcomage
+Arcomage wins
+= Victorias en Arcomage
+Blood level
+= Nivel de sangre
+Bounties collected
+= Recompensas cobradas
+Companions outside the party
+= Compañeros fuera del grupo
+Fine
+= Multa
+Game screen: gold, food, alignment and fines, each party member's class, level, experience, skill points, health, spell points, attributes and resistances, every skill's level and rank, and which spells are learned
+= Pantalla del juego: oro, comida, alineamiento y multas, la clase, nivel, experiencia, puntos de habilidad, salud, puntos de hechizo, atributos y resistencias de cada miembro del grupo, el nivel y rango de cada habilidad y los hechizos aprendidos
+Game screen: shillings, XP to spend, health, blood, deaths, and the count of every serum, kind of ammunition and crafting material you have carried
+= Pantalla del juego: chelines, PE por gastar, salud, sangre, muertes y la cantidad de cada suero, tipo de munición y material de fabricación que has llevado
+Game screen: shins, and for you and every companion the tier, the XP left to spend and the health, might, speed and intellect pools, plus how many of each healing item and other supplies you carry
+= Pantalla del juego: shins y, para ti y cada compañero, el rango, los PE por gastar y las reservas de salud, poder, velocidad e intelecto, además de cuántos objetos curativos y otros suministros llevas
+GameSave_Slot<n>.sav from %LOCALAPPDATA%\\AVGame\\Saved\\SaveGames. The level goes up when you spend XP in the game. Items are listed once you have carried them. Close the game first.
+= GameSave_Slot<n>.sav de %LOCALAPPDATA%\AVGame\Saved\SaveGames. El nivel sube al gastar PE en el juego. Los objetos aparecen cuando los has llevado alguna vez. Cierra el juego antes.
+Gold in the bank
+= Oro en el banco
+Health (base)
+= Salud (base)
+Intellect (base)
+= Intelecto (base)
+Might (base)
+= Poder (base)
+Party money
+= Dinero del grupo
+Prison terms
+= Condenas de prisión
+Scrap and valuables
+= Chatarra y objetos de valor
+Shillings
+= Chelines
+Shins
+= Shins
+Skill resets
+= Reinicios de habilidades
+Speed (base)
+= Velocidad (base)
+XP to spend
+= PE por gastar

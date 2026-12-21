@@ -7,6 +7,9 @@
 - Ni no Kuni II: new screen for money, the party and every item by name, with a Max crafting materials button.
 - Jade Empire: new screen for silver, attributes, alignment, health, chi, focus and follower levels.
 - Mount & Blade: With Fire & Sword: new screen for gold, attributes, skills, companions, troops, prisoners and inventory.
+- Torment: Tides of Numenera: new screen for shins, XP, health and stat pools of the whole party, and supplies.
+- Vampyr: new screen for shillings, XP, health, blood, ammunition, serums and crafting materials.
+- Might and Magic VII: new screen for gold, food, classes, attributes, resistances, skills and spells.
 - Cult of the Lamb: opens the saves of version 1.5 and later. Add items, edit followers and their traits, swap doctrines, and unlock tarot cards, relics, weapons, fleeces and more.
 - Nioh 2: change the level, familiarity and effect values of weapons, armour, soul cores and accessories.
 - S.T.A.L.K.E.R.: set how many medkits, food, grenades and ammo boxes you carry, and repair weapons and suits.

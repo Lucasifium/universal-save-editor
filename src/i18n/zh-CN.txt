@@ -40870,3 +40870,54 @@ Shooting from Horseback
 = 马上射击
 sg00.sav and the others from Documents\\Mount&Blade With Fire and Sword\\Savegames\\<module>. New items are plain and go into free inventory slots you can see. Singleplayer saves only. Close the game first.
 = Documents\Mount&Blade With Fire and Sword\Savegames\<module> 中的 sg00.sav 等文件。新物品为普通品质，会放入物品栏中可见的空格。仅限单人存档。请先关闭游戏。
+
+# Torment: Tides of Numenera, Vampyr, Might and Magic VII
+
+<save name>.mm7 from the game's Saves folder. Attributes and resistances are the base values, before items and spells. A skill at level 0 hasn't been learned. Close the game first.
+= 游戏 Saves 文件夹中的 <名称>.mm7。属性和抗性为基础值，不含物品和法术加成。等级为 0 的技能尚未学会。请先关闭游戏。
+<save name>.ttn from %USERPROFILE%\\AppData\\LocalLow\\InXile Entertainment\\Torment\\Saves. The base value of a pool is its full size before bonuses from gear and effects. Supplies you already carry can be changed. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\InXile Entertainment\Torment\Saves 中的 <名称>.ttn。数值池的基础值是不含装备和效果加成的完整大小。可以更改你已携带的消耗品数量。请先关闭游戏。
+Arcomage losses
+= Arcomage 败场
+Arcomage wins
+= Arcomage 胜场
+Blood level
+= 血量储备
+Bounties collected
+= 已领赏金
+Companions outside the party
+= 队伍外的同伴
+Fine
+= 罚款
+Game screen: gold, food, alignment and fines, each party member's class, level, experience, skill points, health, spell points, attributes and resistances, every skill's level and rank, and which spells are learned
+= 游戏界面：金币、食物、阵营和罚款，每名队员的职业、等级、经验、技能点、生命、法力、属性和抗性，每项技能的等级和级别，以及已学会的法术
+Game screen: shillings, XP to spend, health, blood, deaths, and the count of every serum, kind of ammunition and crafting material you have carried
+= 游戏界面：先令、可用经验、生命、血液、死亡次数，以及你携带过的每种血清、弹药和制作材料的数量
+Game screen: shins, and for you and every companion the tier, the XP left to spend and the health, might, speed and intellect pools, plus how many of each healing item and other supplies you carry
+= 游戏界面：欣币，你和每名同伴的阶级、可用经验以及生命、力量、速度和智力数值池，还有你携带的治疗物品和其他消耗品的数量
+GameSave_Slot<n>.sav from %LOCALAPPDATA%\\AVGame\\Saved\\SaveGames. The level goes up when you spend XP in the game. Items are listed once you have carried them. Close the game first.
+= %LOCALAPPDATA%\AVGame\Saved\SaveGames 中的 GameSave_Slot<n>.sav。在游戏中花费经验后等级会提升。物品在携带过一次后才会列出。请先关闭游戏。
+Gold in the bank
+= 银行存款
+Health (base)
+= 生命值（基础）
+Intellect (base)
+= 智力（基础）
+Might (base)
+= 力量（基础）
+Party money
+= 队伍资金
+Prison terms
+= 入狱次数
+Scrap and valuables
+= 废品与贵重品
+Shillings
+= 先令
+Shins
+= 欣币
+Skill resets
+= 技能重置次数
+Speed (base)
+= 速度（基础）
+XP to spend
+= 可用经验

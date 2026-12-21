@@ -670,7 +670,10 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
         s.sections.iter().map(|sec| (sec, rows_of(sec))).filter(|(_, rows)| rows.iter().any(|(_, p)| cx.get(p).is_some())).collect();
     columns(ui, 360.0, visible.len(), |ui, k| {
         let (sec, rows) = &visible[k];
-        panel(ui, &tr_text(sec.title), |ui| {
+        // `panel` translates the title itself; only a "Name: rest" title needs help here. (Twice
+        // turned the German for "Attributes" into the German for "Attribute".)
+        let known = crate::i18n::tr_any(sec.title) != sec.title;
+        panel(ui, if known { sec.title.to_string() } else { tr_text(sec.title) }.as_str(), |ui| {
             let shown: Vec<&(&str, String)> = rows.iter().filter(|(_, p)| cx.get(p).is_some()).collect();
             // In columns where the window is wide, so a long panel doesn't leave most of it empty.
             super::row_columns(ui, 380.0, shown.len(), |ui, range, col| {

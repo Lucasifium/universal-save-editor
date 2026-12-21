@@ -235,6 +235,7 @@ Metro	sample	public saves from savegameworld.com (Metro 2033 Redux, Last Light R
 Mewgenics	none	no public save found
 Middle-earth: Shadow of War	sample	public save pack from a save-sharing site (two Steam saves)
 Mgsv	sample	public practice/speedrun save pack
+Might and Magic VII: For Blood and Honor	sample	public test saves of an open-source engine (CC0)
 Minecraft	sample	public fixture from the hematite_nbt repository; player files of Java 1.21.1 (data version 3955) from a public world repository; the item component layouts of 1.20.5 to 1.21.5+ and enchantments are synthetic
 MinecraftBedrock	sample	public example worlds of Bedrock 1.16 to 1.20 (an R package's example data and a world converter's test fixtures); level.dat only
 Minecraft Dungeons	sample	public saves from savegame.pro and a public backup repository
@@ -424,6 +425,7 @@ Tooth and Tail	sample	public save from a save-sharing site
 Torchlight III	sample	public save from a save-sharing site
 Torchlight2	sample	public saves from a save-sharing site
 Torment	sample	public save from a save-sharing site (Planescape: Torment Enhanced Edition)
+Torment: Tides of Numenera	sample	public saves from a save-sharing site
 TotalWar	sample	public practice/speedrun save pack
 Touhou Luna Nights	sample	public fixture from the js-civ5save repository
 Trails in the Sky 1st Chapter	none	no public save found
@@ -435,6 +437,7 @@ Undertale	sample	public save files from three open-source repositories
 Undertale Yellow	sample	public practice/speedrun save pack
 Valheim	sample	public fixture from the valheim-save-tools repository
 VampireSurvivors	none	no public save found
+Vampyr	sample	public saves from a save-sharing site
 Vikings: Wolves of Midgard	sample	public 100% save from a save-sharing site
 Wandering Sword	none	no public save found
 Warhammer 40,000: Mechanicus	sample	public 100% save from a save-sharing site

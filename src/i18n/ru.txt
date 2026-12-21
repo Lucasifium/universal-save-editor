@@ -40819,3 +40819,54 @@ Shooting from Horseback
 = Стрельба верхом
 sg00.sav and the others from Documents\\Mount&Blade With Fire and Sword\\Savegames\\<module>. New items are plain and go into free inventory slots you can see. Singleplayer saves only. Close the game first.
 = sg00.sav и остальные из Documents\Mount&Blade With Fire and Sword\Savegames\<module>. Новые предметы обычного качества попадают в видимые свободные ячейки инвентаря. Только сохранения одиночной игры. Сначала закройте игру.
+
+# Torment: Tides of Numenera, Vampyr, Might and Magic VII
+
+<save name>.mm7 from the game's Saves folder. Attributes and resistances are the base values, before items and spells. A skill at level 0 hasn't been learned. Close the game first.
+= <имя>.mm7 из папки Saves игры. Характеристики и сопротивления — базовые значения, без предметов и заклинаний. Навык уровня 0 ещё не изучен. Сначала закройте игру.
+<save name>.ttn from %USERPROFILE%\\AppData\\LocalLow\\InXile Entertainment\\Torment\\Saves. The base value of a pool is its full size before bonuses from gear and effects. Supplies you already carry can be changed. Close the game first.
+= <имя>.ttn из %USERPROFILE%\AppData\LocalLow\InXile Entertainment\Torment\Saves. Базовое значение запаса — его полный размер без бонусов снаряжения и эффектов. Можно менять количество припасов, которые уже есть. Сначала закройте игру.
+Arcomage losses
+= Поражения в Аркомаг
+Arcomage wins
+= Победы в Аркомаг
+Blood level
+= Запас крови
+Bounties collected
+= Полученные награды
+Companions outside the party
+= Спутники вне отряда
+Fine
+= Штраф
+Game screen: gold, food, alignment and fines, each party member's class, level, experience, skill points, health, spell points, attributes and resistances, every skill's level and rank, and which spells are learned
+= Экран игры: золото, еда, мировоззрение и штрафы, класс, уровень, опыт, очки навыков, здоровье, очки магии, характеристики и сопротивления каждого члена отряда, уровень и ранг каждого навыка и изученные заклинания
+Game screen: shillings, XP to spend, health, blood, deaths, and the count of every serum, kind of ammunition and crafting material you have carried
+= Экран игры: шиллинги, доступный опыт, здоровье, кровь, смерти и количество каждой сыворотки, вида боеприпасов и материала для создания, что у вас были
+Game screen: shins, and for you and every companion the tier, the XP left to spend and the health, might, speed and intellect pools, plus how many of each healing item and other supplies you carry
+= Экран игры: шины, а для вас и каждого спутника ранг, доступный опыт и запасы здоровья, мощи, скорости и интеллекта, а также количество лечебных и других припасов
+GameSave_Slot<n>.sav from %LOCALAPPDATA%\\AVGame\\Saved\\SaveGames. The level goes up when you spend XP in the game. Items are listed once you have carried them. Close the game first.
+= GameSave_Slot<n>.sav из %LOCALAPPDATA%\AVGame\Saved\SaveGames. Уровень растёт, когда вы тратите опыт в игре. Предметы видны, если они у вас уже были. Сначала закройте игру.
+Gold in the bank
+= Золото в банке
+Health (base)
+= Здоровье (базовое)
+Intellect (base)
+= Интеллект (базовый)
+Might (base)
+= Мощь (базовая)
+Party money
+= Деньги отряда
+Prison terms
+= Тюремные сроки
+Scrap and valuables
+= Хлам и ценности
+Shillings
+= Шиллинги
+Shins
+= Шины
+Skill resets
+= Сбросы навыков
+Speed (base)
+= Скорость (базовая)
+XP to spend
+= Доступный опыт

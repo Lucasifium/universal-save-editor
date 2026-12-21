@@ -40819,3 +40819,54 @@ Shooting from Horseback
 = At üstünde atış
 sg00.sav and the others from Documents\\Mount&Blade With Fire and Sword\\Savegames\\<module>. New items are plain and go into free inventory slots you can see. Singleplayer saves only. Close the game first.
 = Documents\Mount&Blade With Fire and Sword\Savegames\<module> içindeki sg00.sav ve diğerleri. Yeni eşyalar normal kalitededir ve envanterdeki görünen boş yuvalara gider. Yalnızca tek oyunculu kayıtlar. Önce oyunu kapatın.
+
+# Torment: Tides of Numenera, Vampyr, Might and Magic VII
+
+<save name>.mm7 from the game's Saves folder. Attributes and resistances are the base values, before items and spells. A skill at level 0 hasn't been learned. Close the game first.
+= Oyunun Saves klasöründeki <ad>.mm7. Nitelikler ve dirençler, eşyalar ve büyüler olmadan temel değerlerdir. 0. seviyedeki beceri öğrenilmemiştir. Önce oyunu kapatın.
+<save name>.ttn from %USERPROFILE%\\AppData\\LocalLow\\InXile Entertainment\\Torment\\Saves. The base value of a pool is its full size before bonuses from gear and effects. Supplies you already carry can be changed. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\InXile Entertainment\Torment\Saves içindeki <ad>.ttn. Bir havuzun temel değeri, donanım ve etki bonusları olmadan tam boyutudur. Zaten taşıdığın sarf malzemeleri değiştirilebilir. Önce oyunu kapatın.
+Arcomage losses
+= Arcomage yenilgileri
+Arcomage wins
+= Arcomage galibiyetleri
+Blood level
+= Kan miktarı
+Bounties collected
+= Toplanan ödüller
+Companions outside the party
+= Grup dışındaki yoldaşlar
+Fine
+= Para cezası
+Game screen: gold, food, alignment and fines, each party member's class, level, experience, skill points, health, spell points, attributes and resistances, every skill's level and rank, and which spells are learned
+= Oyun ekranı: altın, yiyecek, yönelim ve para cezaları, her grup üyesinin sınıfı, seviyesi, deneyimi, beceri puanları, sağlığı, büyü puanları, nitelikleri ve dirençleri, her becerinin seviyesi ve rütbesi ile öğrenilmiş büyüler
+Game screen: shillings, XP to spend, health, blood, deaths, and the count of every serum, kind of ammunition and crafting material you have carried
+= Oyun ekranı: şilin, harcanacak XP, sağlık, kan, ölümler ve taşıdığın her serumun, cephane türünün ve üretim malzemesinin sayısı
+Game screen: shins, and for you and every companion the tier, the XP left to spend and the health, might, speed and intellect pools, plus how many of each healing item and other supplies you carry
+= Oyun ekranı: shin, senin ve her yoldaşın kademesi, harcanacak XP'si ve sağlık, güç, hız ve zekâ havuzları, ayrıca taşıdığın iyileştirici eşya ve diğer malzemelerin sayısı
+GameSave_Slot<n>.sav from %LOCALAPPDATA%\\AVGame\\Saved\\SaveGames. The level goes up when you spend XP in the game. Items are listed once you have carried them. Close the game first.
+= %LOCALAPPDATA%\AVGame\Saved\SaveGames içindeki GameSave_Slot<n>.sav. Oyunda XP harcadıkça seviye yükselir. Eşyalar bir kez taşıdıktan sonra listelenir. Önce oyunu kapatın.
+Gold in the bank
+= Bankadaki altın
+Health (base)
+= Sağlık (temel)
+Intellect (base)
+= Zekâ (temel)
+Might (base)
+= Güç (temel)
+Party money
+= Grubun parası
+Prison terms
+= Hapis cezaları
+Scrap and valuables
+= Hurda ve değerli eşyalar
+Shillings
+= Şilin
+Shins
+= Shin
+Skill resets
+= Beceri sıfırlamaları
+Speed (base)
+= Hız (temel)
+XP to spend
+= Harcanacak XP

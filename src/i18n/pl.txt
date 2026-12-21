@@ -40821,3 +40821,54 @@ Shooting from Horseback
 = Strzelanie z konia
 sg00.sav and the others from Documents\\Mount&Blade With Fire and Sword\\Savegames\\<module>. New items are plain and go into free inventory slots you can see. Singleplayer saves only. Close the game first.
 = sg00.sav i pozostałe z Documents\Mount&Blade With Fire and Sword\Savegames\<module>. Nowe przedmioty mają zwykłą jakość i trafiają do widocznych wolnych miejsc w ekwipunku. Tylko zapisy gry jednoosobowej. Najpierw zamknij grę.
+
+# Torment: Tides of Numenera, Vampyr, Might and Magic VII
+
+<save name>.mm7 from the game's Saves folder. Attributes and resistances are the base values, before items and spells. A skill at level 0 hasn't been learned. Close the game first.
+= <nazwa>.mm7 z folderu Saves gry. Atrybuty i odporności to wartości bazowe, bez przedmiotów i zaklęć. Umiejętność na poziomie 0 nie jest jeszcze poznana. Najpierw zamknij grę.
+<save name>.ttn from %USERPROFILE%\\AppData\\LocalLow\\InXile Entertainment\\Torment\\Saves. The base value of a pool is its full size before bonuses from gear and effects. Supplies you already carry can be changed. Close the game first.
+= <nazwa>.ttn z %USERPROFILE%\AppData\LocalLow\InXile Entertainment\Torment\Saves. Wartość bazowa puli to jej pełny rozmiar bez premii z ekwipunku i efektów. Można zmienić zapasy, które już nosisz. Najpierw zamknij grę.
+Arcomage losses
+= Porażki w Arcomage
+Arcomage wins
+= Zwycięstwa w Arcomage
+Blood level
+= Poziom krwi
+Bounties collected
+= Odebrane nagrody
+Companions outside the party
+= Towarzysze poza drużyną
+Fine
+= Grzywna
+Game screen: gold, food, alignment and fines, each party member's class, level, experience, skill points, health, spell points, attributes and resistances, every skill's level and rank, and which spells are learned
+= Ekran gry: złoto, żywność, charakter i grzywny, klasa, poziom, doświadczenie, punkty umiejętności, zdrowie, punkty magii, atrybuty i odporności każdego członka drużyny, poziom i ranga każdej umiejętności oraz poznane zaklęcia
+Game screen: shillings, XP to spend, health, blood, deaths, and the count of every serum, kind of ammunition and crafting material you have carried
+= Ekran gry: szylingi, PD do wydania, zdrowie, krew, zgony oraz liczba każdego serum, rodzaju amunicji i materiału rzemieślniczego, jakie miałeś
+Game screen: shins, and for you and every companion the tier, the XP left to spend and the health, might, speed and intellect pools, plus how many of each healing item and other supplies you carry
+= Ekran gry: shiny oraz dla ciebie i każdego towarzysza ranga, PD do wydania i pule zdrowia, mocy, szybkości i intelektu, a także liczba leczących przedmiotów i innych zapasów
+GameSave_Slot<n>.sav from %LOCALAPPDATA%\\AVGame\\Saved\\SaveGames. The level goes up when you spend XP in the game. Items are listed once you have carried them. Close the game first.
+= GameSave_Slot<n>.sav z %LOCALAPPDATA%\AVGame\Saved\SaveGames. Poziom rośnie, gdy wydajesz PD w grze. Przedmioty pojawiają się, gdy już je kiedyś miałeś. Najpierw zamknij grę.
+Gold in the bank
+= Złoto w banku
+Health (base)
+= Zdrowie (bazowe)
+Intellect (base)
+= Intelekt (bazowy)
+Might (base)
+= Potęga (bazowa)
+Party money
+= Pieniądze drużyny
+Prison terms
+= Pobyty w więzieniu
+Scrap and valuables
+= Złom i kosztowności
+Shillings
+= Szylingi
+Shins
+= Shiny
+Skill resets
+= Resety umiejętności
+Speed (base)
+= Szybkość (bazowa)
+XP to spend
+= PD do wydania

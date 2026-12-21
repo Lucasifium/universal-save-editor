@@ -396,6 +396,9 @@ pub mod sw2;
 pub mod dw4h;
 pub mod falcom;
 mod falcom_tables;
+pub mod mm7;
+pub mod numenera;
+pub mod vampyr;
 pub mod obsidian;
 pub mod pillars;
 pub mod roadhog;
@@ -1184,6 +1187,16 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if mm7::looks(d) {
+        if let Some(t) = mm7::parse(d) {
+            return Some(t);
+        }
+    }
+    if vampyr::looks(d) {
+        if let Ok(t) = vampyr::parse(d) {
+            return Some(t);
+        }
+    }
     if jade::looks(d) {
         if let Some(t) = jade::parse(d) {
             return Some(t);
@@ -1936,6 +1949,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if d.starts_with(&[4, 8]) {
         if let Ok(t) = marshal::parse(d) {
+            return Some(t);
+        }
+    }
+    if numenera::looks(d) {
+        if let Ok(t) = numenera::parse(d) {
             return Some(t);
         }
     }
