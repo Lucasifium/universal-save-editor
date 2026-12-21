@@ -81,7 +81,7 @@ fn unseal(b: &[u8]) -> Option<Vec<u8>> {
 fn seal(plain: &[u8]) -> Vec<u8> {
     use sha2::Digest;
     // The nonce only has to be new: taken from the clock and the data.
-    let now = std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).map_or(0, |d| d.as_nanos());
+    let now = crate::platform::unix_nanos();
     let h = sha2::Sha256::new().chain_update(now.to_le_bytes()).chain_update(plain).finalize();
     seal_with(plain, h[..12].try_into().unwrap_or([0; 12]))
 }

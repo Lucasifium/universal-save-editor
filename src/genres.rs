@@ -444,6 +444,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Slay the Spire 2", "roguelike"),
     ("Sleeping Dogs: Definitive Edition", "action"),
     ("Slime Rancher", "survival"),
+    ("Slime Rancher 2", "survival"),
     ("SnowRunner", "simulation"),
     ("Sonic Adventure 2", "action"),
     ("Sonic Mania", "action"),

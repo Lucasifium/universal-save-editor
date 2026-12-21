@@ -180,22 +180,39 @@ const DYES: [(&str, u32); 16] = [
 ];
 
 /// The armour pouch, one row per piece owned. Pieces that can be dyed get their colour as a
-/// drop-down; the piece itself and its upgrade level are shown as they are.
+/// drop-down, and pieces the Great Fairies can upgrade their level (0 to 4). Each level is a
+/// piece of its own in the save, so a new level changes the piece's id (see `upgrade`).
 fn armour(b: &mut Builder, d: &[u8], map: &HashMap<u32, usize>) {
     let (Some((n_at, n)), Some((c_at, c))) = (array(d, map, ARMOUR_NAMES), array(d, map, ARMOUR_DYE)) else { return };
     let options: Vec<(String, u64)> = DYES.iter().map(|(label, h)| (label.to_string(), u64::from(*h))).collect();
     for i in 0..n.min(c) {
         let Some(id) = item_name(d, n_at + i * 0x40) else { continue };
         let row = format!("{:03}", i + 1);
-        let mut shown = totk_armour::name(&id).unwrap_or(&id).to_string();
-        if let Some(level) = totk_armour::level(&id).filter(|l| *l > 0) {
-            shown = format!("{shown} +{level}");
+        b.info(&["Armour", &row, "Item"], totk_armour::name(&id).unwrap_or(&id));
+        if let Some(level) = totk_armour::level(&id).filter(|_| (0..=4).all(|l| totk_armour::at_level(&id, l).is_some())) {
+            b.count(&["Armour", &row, "Upgrade"], level as i64, 0, 4, (n_at + i * 0x40).to_string());
         }
-        b.info(&["Armour", &row, "Item"], shown);
         if totk_armour::dyeable(&id) {
             b.pick(&["Armour", &row, "Dye colour"], c_at + i * 4, Kind::U32, &options);
         }
     }
+}
+
+/// Writes the ids of upgraded pieces: the tag is where the id is, the choice its new level.
+fn upgrade(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Result<(), String> {
+    for (tag, level) in chosen {
+        let bad = || "this armour piece could not be found in the save again".to_string();
+        let (at, level): (usize, usize) = (tag.parse().map_err(|_| bad())?, level.parse().map_err(|_| bad())?);
+        let id = item_name(out, at).ok_or_else(bad)?;
+        if totk_armour::level(&id) == Some(level) {
+            continue;
+        }
+        let new = totk_armour::at_level(&id, level).ok_or_else(bad)?;
+        let field = out.get_mut(at..at + 0x40).ok_or_else(bad)?;
+        field.fill(0);
+        field[..new.len()].copy_from_slice(new.as_bytes());
+    }
+    Ok(())
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -223,7 +240,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         gear(&mut b, d, &map, g);
     }
     armour(&mut b, d, &map);
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game or emulator first. Food, key items and the map are not edited. Item names show in English.")))
+    Ok(b.finish_with(KIND, Checksum::None, Some(upgrade)).with_note(crate::i18n::tx("Close the game or emulator first. Food, key items and the map are not edited. Item names show in English.")))
 }
 
 #[cfg(test)]
@@ -278,7 +295,7 @@ mod tests {
             d[at..at + 4].copy_from_slice(&2u32.to_le_bytes());
         }
         d[0x60004..0x60004 + 16].copy_from_slice(b"Weapon_Sword_070");
-        d[0x64004..0x64004 + 14].copy_from_slice(b"Item_Enemy_226");
+        d[0x64004..0x64004 + 14].copy_from_slice(b"Item_Enemy_999");
         d[0x61004..0x61008].copy_from_slice(&40u32.to_le_bytes());
         d[0x62004..0x62008].copy_from_slice(&GEAR[0].bonuses[0].1.to_le_bytes());
         d[0x63004..0x63008].copy_from_slice(&u32::MAX.to_le_bytes());
@@ -292,7 +309,7 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         let v = &doc.view;
         assert_eq!(v.pointer("/Weapons/01/Item").unwrap(), "Master Sword");
-        assert_eq!(v.pointer("/Weapons/01/Fused with").unwrap(), "Item_Enemy_226");
+        assert_eq!(v.pointer("/Weapons/01/Fused with").unwrap(), "Item_Enemy_999");
         assert_eq!(v.pointer("/Weapons/01/Bonus").unwrap(), tx("No bonus"));
         assert!(v.pointer("/Weapons/02").is_none(), "an empty slot has no row");
         doc.set("/Weapons/01/Durability", 99.into()).unwrap();
@@ -327,6 +344,14 @@ mod tests {
         let dyed = armour.values().filter(|r| r.get("Dye colour").is_some()).count();
         println!("Armour: {} rows, {dyed} dyeable; first {}", armour.len(), armour.values().next().unwrap());
         assert!(!armour.is_empty());
+        let rows: Vec<String> = armour.iter().filter(|(_, r)| r.get("Upgrade").is_some()).map(|(k, _)| format!("/Armour/{k}/Upgrade")).collect();
+        println!("{} pieces have levels", rows.len());
+        let mut all = doc.clone();
+        for p in &rows {
+            all.set(p, 4.into()).unwrap();
+        }
+        let full = parse(&all.to_bytes().unwrap()).unwrap();
+        assert!(rows.iter().all(|p| full.view.pointer(p).unwrap() == 4));
         doc.set("/Weapons/03/Durability", 77.into()).unwrap();
         doc.set("/Bows/01/Bonus", tx("Quick shot").into()).unwrap();
         doc.set("/Shields/02/Bonus value", 3.into()).unwrap();
@@ -339,6 +364,33 @@ mod tests {
         assert_eq!(again.view.pointer("/Bows/01/Bonus").unwrap(), tx("Quick shot"));
         assert_eq!(again.view.pointer("/Shields/02/Bonus value").unwrap(), 3);
         assert_eq!(again.to_bytes().unwrap(), out);
+    }
+
+    #[test]
+    fn armour_upgrades_change_the_piece() {
+        let mut d = with_weapon();
+        for (k, h, v) in [(4, ARMOUR_NAMES, 0x70000u32), (5, ARMOUR_DYE, 0x71000)] {
+            d[TABLE + k * 8..TABLE + k * 8 + 4].copy_from_slice(&h.to_le_bytes());
+            d[TABLE + k * 8 + 4..TABLE + k * 8 + 8].copy_from_slice(&v.to_le_bytes());
+        }
+        for at in [0x70000, 0x71000] {
+            d[at..at + 4].copy_from_slice(&3u32.to_le_bytes());
+        }
+        // A piece whose last level has a longer id, one with none, and an empty slot.
+        d[0x70004..0x70004 + 14].copy_from_slice(b"Armor_179_Head");
+        d[0x70044..0x70044 + 14].copy_from_slice(b"Armor_022_Head");
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        assert_eq!(doc.view.pointer("/Armour/001/Upgrade").unwrap(), 0);
+        doc.set("/Armour/001/Upgrade", 4.into()).unwrap();
+        assert!(doc.set("/Armour/001/Upgrade", 5.into()).is_err());
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(item_name(&out, 0x70004).unwrap(), "Armor_1149_Head");
+        assert_eq!(item_name(&out, 0x70044).unwrap(), "Armor_022_Head");
+        let mut back = parse(&out).unwrap();
+        assert_eq!(back.view.pointer("/Armour/001/Upgrade").unwrap(), 4);
+        back.set("/Armour/001/Upgrade", 0.into()).unwrap();
+        assert_eq!(back.to_bytes().unwrap(), d);
     }
 
     #[test]
