@@ -110,6 +110,9 @@ impl Sections {
     /// `None` unless every section is where the one before it ends.
     pub fn read(d: &[u8]) -> Option<Sections> {
         let p: Vec<(usize, usize, usize)> = PAIRS.iter().map(|&at| (at, u32_at(d, at) as usize, u32_at(d, at + 4) as usize)).collect();
+        if p.iter().any(|&(_, o, n)| o > d.len() || n > d.len()) {
+            return None;
+        }
         let end = |i: usize| p[i].1 + p[i].2;
         let inside = p[1].1 == p[0].1 && end(1) == p[2].1 && end(2) == p[3].1 && end(3) <= end(0);
         let chained = end(0) == p[4].1 && (5..PAIRS.len()).all(|i| end(i - 1) == p[i].1);
@@ -192,12 +195,6 @@ pub fn flask_name(good: u32) -> String {
         0 => name.to_string(),
         n => format!("{name} +{n}"),
     }
-}
-
-/// The id of a flask by name, as full or empty as `was` (odd ids are filled flasks).
-pub fn flask_id(name: &str, was: u32) -> Option<u32> {
-    let first = if was < 190 { 150 } else { 190 };
-    (0..=MAX_FLASK as u32).map(|n| first + n * 2 + (was & 1)).find(|&id| flask_name(id) == name)
 }
 
 /// Spells that can be attuned at an Attunement of `a`.

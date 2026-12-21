@@ -378,6 +378,9 @@ fn read_table(d: &[u8], vigor: usize) -> Option<(HashMap<u32, Ga>, Vec<(usize, u
             return None;
         }
     }
+    // A new entry's handle is its position: leave out the ones a handle already uses.
+    let taken: BTreeSet<usize> = by_handle.keys().map(|h| (h & 0xFFFF) as usize).collect();
+    free.retain(|f| !taken.contains(&f.1));
     (o + 0x34 == vigor).then_some((by_handle, free))
 }
 
@@ -397,7 +400,7 @@ pub fn build(d: &[u8], vigor: usize, first_leaf: usize, root: &mut Map<String, V
     }
     let t_at = last + TABLE_FROM_LAST;
     let n = u32_at(d, t_at) as usize;
-    let copies = t_at + 4 + n * 8;
+    let copies = t_at + 4 + n.min(0x1000) * 8;
     let st = copies + STORAGE_AFTER_TABLE;
     let stored = n < 0x1000 && st + GESTURES_FROM_STORAGE + 0xA4 <= d.len() && all_valid(st, CAP);
     if stored {
@@ -467,8 +470,8 @@ pub fn build(d: &[u8], vigor: usize, first_leaf: usize, root: &mut Map<String, V
             let r = rows.len();
             let flask = kind == Kind::Good && handle.is_some() && ds3_more::is_flask(id);
             for (f, p) in ptrs.iter().enumerate() {
-                // Resting fills the flasks; what they hold is set by their uses.
-                if let Some(p) = p.as_ref().filter(|_| !(flask && f == 1)) {
+                // Resting fills the flasks, and their level is set for both at once.
+                if let Some(p) = p.as_ref().filter(|_| !flask) {
                     editable.insert(p.clone(), first_leaf + r * 4 + f);
                 }
             }
@@ -551,9 +554,6 @@ impl Inventory {
     fn id_in(row: &Row, name: &str) -> Option<u32> {
         if name == row.orig_name && row.handle.is_some() {
             return Some(if row.kind == Kind::Weapon { base_of(row.id) } else { row.id });
-        }
-        if row.kind == Kind::Good && ds3_more::is_flask(row.id) {
-            return ds3_more::flask_id(name, row.id);
         }
         names(row.kind).by_name.get(name).copied()
     }

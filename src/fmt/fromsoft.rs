@@ -1000,7 +1000,7 @@ mod tests {
         assert!(doc.set("/Items/Slot 2/Quantity", Value::from(100)).is_err());
         doc.set("/Items/Slot 3/Quantity", Value::from(99)).unwrap();
         assert_eq!(v(&doc, "/Items/Slot 3/Quantity"), 20, "no more Firebombs than that");
-        assert!(doc.set("/Items/Slot 5/Item", Value::from("Firebomb")).is_err(), "the flask stays");
+        assert!(!doc.editable.contains_key("/Items/Slot 5/Item"), "the flask stays");
         assert!(doc.set("/Key items/Slot 1/Item", Value::from("Cell Key")).is_err(), "key items stay");
         // A new weapon in the reserved slots (0x780 - 64 - 32 = 1824).
         doc.set("/Weapons/Slot 1825/Item", Value::from("Dagger")).unwrap();
