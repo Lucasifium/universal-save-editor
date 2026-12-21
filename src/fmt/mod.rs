@@ -123,6 +123,7 @@ pub mod gears_tactics;
 pub mod midnight_suns;
 pub mod splitfiction;
 pub mod es3;
+pub mod lcf;
 pub mod fromsoft;
 pub mod sekiro_inv;
 pub mod er_inv;
@@ -141,11 +142,17 @@ pub fn known_goods(game: &str) -> std::collections::HashSet<&'static str> {
     t.iter().map(|g| g.1).collect()
 }
 pub mod ds2_inv;
-pub mod ds1_inv;
+mod ds1_data;
+mod ds1_inv;
+mod ds2_data;
 mod ds2_items;
 mod ds1_items;
+pub mod ds1_more;
+mod ds3_data;
 mod ds3_flags;
 mod ds3_items;
+pub mod ds3_more;
+pub mod souls_stats;
 mod er_ashes;
 mod er_equip;
 mod er_flags;
@@ -1978,6 +1985,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if ree::looks(d) {
         if let Ok(t) = ree::parse(d) {
+            return Some(t);
+        }
+    }
+    if lcf::looks(d) {
+        if let Ok(t) = lcf::parse(d) {
             return Some(t);
         }
     }

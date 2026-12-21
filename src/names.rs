@@ -1,13 +1,14 @@
 //! Human-friendly labels for save data.
 //!
 //! * `humanize` turns raw keys like `store.max_hp` or `_partyGold` into "Max HP" / "Party Gold".
-//! * For RPG Maker MV/MZ saves we look for the game's `data/` folder and pull real
-//!   names for variables, switches, items, weapons, armors and actors.
+//! * For RPG Maker saves we look for the game's data files and pull real names for
+//!   variables, switches, items, weapons, armors and actors.
 
-use crate::json_view::pointer_escape;
+use crate::rpgmaker::{self, Db, Engine, Field, Kind};
 use serde_json::Value;
 use std::collections::HashMap;
 use std::path::{Path, PathBuf};
+use std::sync::Arc;
 
 #[derive(Default, Clone)]
 pub struct Names {
@@ -15,6 +16,8 @@ pub struct Names {
     pub by_ptr: HashMap<String, String>,
     /// Hide RPG Maker JsonEx bookkeeping keys (`@c`, `@`) and unwrap `@a` arrays.
     pub hide_meta: bool,
+    /// An RPG Maker game's database, for its screen.
+    pub db: Option<Arc<Db>>,
     /// Where names were loaded from, for the status bar.
     pub source: Option<PathBuf>,
     /// Top-level sections hidden unless "Show advanced" is on.
@@ -122,115 +125,76 @@ pub fn object_summary(v: &Value) -> Option<String> {
     None
 }
 
-// ----------------------------------------------------------- RPG Maker MV/MZ
+// ----------------------------------------------------------- RPG Maker
+
+/// The values of an open RPG Maker save of any version; `None` for any other file.
+pub fn rpgmaker_root(content: &crate::formats::Content) -> Option<&Value> {
+    match content {
+        crate::formats::Content::Json { value, .. } if is_rpgmaker(value) => Some(value),
+        crate::formats::Content::Tree(t) if rpgmaker::locate(&t.view).is_some() => Some(&t.view),
+        _ => None,
+    }
+}
 
 pub fn is_rpgmaker(v: &Value) -> bool {
     v.get("party").is_some() && v.get("actors").is_some() && v.get("system").is_some()
 }
 
-/// Candidate `data/` folders for a save at `save_path`.
-fn data_dir_candidates(save_path: &Path) -> Vec<PathBuf> {
-    let Some(dir) = save_path.parent() else { return vec![] };
-    let mut out = vec![dir.join("data"), dir.join("www").join("data")];
-    if let Some(up) = dir.parent() {
-        out.push(up.join("data"));
-        out.push(up.join("www").join("data"));
-        if let Some(up2) = up.parent() {
-            out.push(up2.join("www").join("data"));
-        }
-    }
-    out
+pub fn find_rpgmaker_data(root: &Value, save_path: &Path) -> Option<PathBuf> {
+    rpgmaker::find_data(engine(root), save_path)
 }
 
-pub fn find_rpgmaker_data(save_path: &Path) -> Option<PathBuf> {
-    data_dir_candidates(save_path).into_iter().find(|d| d.join("System.json").is_file())
+/// The data folder in a folder the player picked.
+pub fn rpgmaker_data_in(root: &Value, picked: &Path) -> Option<PathBuf> {
+    rpgmaker::data_in(engine(root), picked)
 }
 
-fn read_json(path: PathBuf) -> Option<Value> {
-    let text = std::fs::read_to_string(path).ok()?;
-    serde_json::from_str(text.trim_start_matches('\u{feff}')).ok()
+fn engine(root: &Value) -> Engine {
+    rpgmaker::locate(root).map_or(Engine::MvMz, |l| l.engine)
 }
 
-/// Names from a database file like Items.json: `[null, {"id":1,"name":"Potion"}, ...]`.
-fn db_names(dir: &Path, file: &str) -> HashMap<String, String> {
-    let mut out = HashMap::new();
-    if let Some(Value::Array(arr)) = read_json(dir.join(file)) {
-        for (i, entry) in arr.iter().enumerate() {
-            if let Some(name) = entry.get("name").and_then(Value::as_str).filter(|s| !s.trim().is_empty()) {
-                out.insert(i.to_string(), name.to_string());
-            }
-        }
-    }
-    out
-}
-
-/// Pointer to an RPG Maker array that may be wrapped as `{"@a": [...]}` by JsonEx.
-fn array_ptr(root: &Value, base: &str) -> Option<(String, usize)> {
-    match root.pointer(base)? {
-        Value::Array(a) => Some((base.to_string(), a.len())),
-        Value::Object(m) => match m.get("@a") {
-            Some(Value::Array(a)) => Some((format!("{base}/@a"), a.len())),
-            _ => None,
-        },
-        _ => None,
-    }
-}
-
+/// Names for the Values list and the game screen, from the game's data folder.
 pub fn rpgmaker_names(root: &Value, data_dir: &Path) -> Names {
-    let mut names = Names { source: Some(data_dir.to_path_buf()), ..Default::default() }.rpgmaker_layout();
-    let system = read_json(data_dir.join("System.json")).unwrap_or(Value::Null);
-
-    for (section, sys_key, kind) in [("variables", "variables", "Variable"), ("switches", "switches", "Switch")] {
-        let labels = system.get(sys_key).and_then(Value::as_array);
-        if let (Some(labels), Some((ptr, len))) = (labels, array_ptr(root, &format!("/{section}/_data"))) {
-            for i in 1..len.min(labels.len()) {
-                let label = labels[i].as_str().unwrap_or("").trim();
-                let text = if label.is_empty() { format!("{kind} {i}") } else { format!("{kind} {i}: {label}") };
-                names.by_ptr.insert(format!("{ptr}/{i}"), text);
+    let mut names = Names { source: Some(data_dir.to_path_buf()), ..Default::default() };
+    let Some(l) = rpgmaker::locate(root) else { return names.rpgmaker_layout() };
+    if l.engine == Engine::MvMz {
+        names = names.rpgmaker_layout();
+    }
+    let db = rpgmaker::load(l.engine, data_dir);
+    let first = l.first_id();
+    for (list, labels, kind) in [(&l.variables, &db.variables, "Variable"), (&l.switches, &db.switches, "Switch")] {
+        let Some(ptr) = list else { continue };
+        let len = root.pointer(ptr).and_then(Value::as_array).map_or(0, |a| a.len() as i64);
+        for (id, label) in labels.iter().filter(|(id, _)| (first..len + first).contains(*id)) {
+            names.by_ptr.insert(format!("{ptr}/{}", id - first), format!("{kind} {id}: {label}"));
+        }
+    }
+    for (list, kind) in [(Some(&l.items), Kind::Item), (l.weapons.as_ref(), Kind::Weapon), (l.armors.as_ref(), Kind::Armor)] {
+        let Some((ptr, Value::Object(owned))) = list.and_then(|p| Some((p, root.pointer(p)?))) else { continue };
+        for id in owned.keys() {
+            if let Some(name) = id.parse().ok().and_then(|n| db.name(kind, n)) {
+                names.by_ptr.insert(crate::tree::child(ptr, id), format!("{name}  (#{id})"));
             }
         }
     }
-
-    for (key, file) in [("_items", "Items.json"), ("_weapons", "Weapons.json"), ("_armors", "Armors.json")] {
-        let db = db_names(data_dir, file);
-        if let Some(Value::Object(owned)) = root.pointer(&format!("/party/{key}")) {
-            for id in owned.keys() {
-                if let Some(name) = db.get(id) {
-                    names.by_ptr.insert(format!("/party/{key}/{}", pointer_escape(id)), format!("{name}  (#{id})"));
-                }
+    for a in &l.actors {
+        let own = root.pointer(&l.field(root, &a.base, Field::Name)).and_then(Value::as_str).filter(|n| !n.is_empty() && !n.starts_with('<'));
+        if let Some(name) = own.or_else(|| db.actors.get(&a.id).map(|e| e.name.as_str())).filter(|n| !n.is_empty()) {
+            names.by_ptr.insert(a.base.clone(), format!("Actor {}: {name}", a.id));
+        }
+    }
+    if let Some((ptr, Value::Array(members))) = l.members.as_ref().and_then(|p| Some((p, root.pointer(p)?))) {
+        for (i, m) in members.iter().enumerate() {
+            if let Some(e) = m.as_i64().and_then(|id| db.actors.get(&id)) {
+                names.by_ptr.insert(format!("{ptr}/{i}"), format!("Party slot {}: {}", i + 1, e.name));
             }
         }
     }
-
-    let actors = db_names(data_dir, "Actors.json");
-    if let Some((ptr, len)) = array_ptr(root, "/actors/_data") {
-        for i in 1..len {
-            if let Some(name) = actors.get(&i.to_string()) {
-                names.by_ptr.insert(format!("{ptr}/{i}"), format!("Actor {i}: {name}"));
-            }
-        }
+    let fixed = [(l.gold.clone(), "Gold"), (l.steps.clone(), "Steps taken")].into_iter().chain(l.counters.iter().map(|(n, p)| (p.clone(), *n)));
+    for (ptr, label) in fixed.filter(|(p, _)| root.pointer(p).is_some()) {
+        names.by_ptr.insert(ptr, label.to_string());
     }
-    if let Some((ptr, len)) = array_ptr(root, "/party/_actors") {
-        for i in 0..len {
-            let id = root.pointer(&format!("{ptr}/{i}")).and_then(Value::as_u64);
-            if let Some(name) = id.and_then(|id| actors.get(&id.to_string())) {
-                names.by_ptr.insert(format!("{ptr}/{i}"), format!("Party slot {}: {name}", i + 1));
-            }
-        }
-    }
-
-    for (ptr, label) in [
-        ("/party/_gold", "Gold"),
-        ("/party/_steps", "Steps taken"),
-        ("/system/_saveCount", "Times saved"),
-        ("/system/_battleCount", "Battles fought"),
-        ("/system/_winCount", "Battles won"),
-        ("/system/_escapeCount", "Battles escaped"),
-    ] {
-        if root.pointer(ptr).is_some() {
-            names.by_ptr.insert(ptr.to_string(), label.to_string());
-        }
-    }
+    names.db = Some(Arc::new(db));
     names
 }
 

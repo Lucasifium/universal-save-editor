@@ -495,10 +495,43 @@ pub fn fallout4_perks(d: &[u8], known: impl Fn([u8; 3]) -> bool) -> Option<(Vec<
     found
 }
 
-/// Fallout 4's two perk runs (`span`, as [`fallout4_perks`] found them) with `added`
+/// Skyrim's perk list in the player's form, kept as Fallout 4 keeps it ([`fallout4_perks`]:
+/// each rank is a perk of its own with rank byte 1), then a third counted run of (reference
+/// id, 32-bit number) for the perks of the first run that the second leaves out (standing
+/// stones). The three must agree: the second and third together name the first exactly.
+/// Returns the perks held and where the first two runs are.
+pub fn skyrim_perks(d: &[u8], known: impl Fn([u8; 3]) -> bool) -> Option<(Vec<[u8; 3]>, std::ops::Range<usize>)> {
+    let id = |e: &[u8]| [e[0], e[1], e[2]];
+    let read = |at: usize| {
+        let mut r = R { d, i: at };
+        let n = r.vsval().ok().filter(|n| (1..=2048).contains(n))? as usize;
+        let first = d.get(r.i..r.i + n * 4)?;
+        r.i += n * 4;
+        if first.chunks(4).any(|e| e[0] >> 6 == 3 || e[3] != 1) || (n < 4 && !first.chunks(4).any(|e| known(id(e)))) {
+            return None;
+        }
+        let m = r.vsval().ok().filter(|&m| m as usize <= n)? as usize;
+        let second = d.get(r.i..r.i + m * 3)?;
+        r.i += m * 3;
+        let end = r.i;
+        let k = r.vsval().ok().filter(|&k| k as usize == n - m)? as usize;
+        let third = d.get(r.i..r.i + k * 7)?;
+        let mut held: Vec<[u8; 3]> = first.chunks(4).map(id).collect();
+        let mut rest: Vec<[u8; 3]> = second.chunks(3).chain(third.chunks(7)).map(id).collect();
+        let listed = held.clone();
+        held.sort_unstable();
+        rest.sort_unstable();
+        (held == rest).then_some((listed, at..end))
+    };
+    let mut found = (0..d.len()).filter_map(read);
+    let list = found.next()?;
+    found.next().is_none().then_some(list)
+}
+
+/// The two perk runs (`span`, as [`fallout4_perks`] or [`skyrim_perks`] found them) with `added`
 /// perks put at the end of both, each with rank byte 1, as the runs hold every rank of a
 /// chart perk.
-pub fn fallout4_perks_with(d: &[u8], span: std::ops::Range<usize>, added: &[[u8; 3]]) -> Option<Vec<u8>> {
+pub fn perks_with(d: &[u8], span: std::ops::Range<usize>, added: &[[u8; 3]]) -> Option<Vec<u8>> {
     let mut r = R { d, i: span.start };
     let n = r.vsval().ok()? as usize;
     let first = d.get(r.i..r.i + n * 4)?;
@@ -639,7 +672,7 @@ mod tests {
         d.extend_from_slice(&[3 << 2, 0x41, 0, 1, 1, 0x41, 0, 2, 1, 0x41, 0, 4, 1]);
         d.extend_from_slice(&[1 << 2, 0x41, 0, 1, 0x77]);
         let (_, span) = fallout4_perks(&d, known).unwrap();
-        let out = fallout4_perks_with(&d, span, &[[0x41, 0, 3]]).unwrap();
+        let out = perks_with(&d, span, &[[0x41, 0, 3]]).unwrap();
         assert_eq!(out, [9, 9, 4 << 2, 0x41, 0, 1, 1, 0x41, 0, 2, 1, 0x41, 0, 4, 1, 0x41, 0, 3, 1, 2 << 2, 0x41, 0, 1, 0x41, 0, 3, 0x77]);
         let (list, _) = fallout4_perks(&out, known).unwrap();
         assert_eq!(list.len(), 4);
@@ -709,6 +742,32 @@ mod tests {
         short.insert(end, 0);
         assert!(fallout4_items(&short).is_none());
         assert!(fallout4_items(&d[..end]).is_none());
+    }
+
+    #[test]
+    fn skyrim_perks_need_all_three_runs_to_agree() {
+        let known = |p: [u8; 3]| p[0] == 0x47;
+        let mut d = vec![0xFF; 9];
+        d.push(3 << 2);
+        d.extend_from_slice(&[0x47, 0, 1, 1, 0x47, 0, 2, 1, 0x4E, 0, 9, 1]);
+        d.push(2 << 2);
+        d.extend_from_slice(&[0x47, 0, 1, 0x47, 0, 2]);
+        d.push(1 << 2);
+        d.extend_from_slice(&[0x4E, 0, 9, 1, 0, 0, 0]);
+        d.extend_from_slice(&[0xFF; 9]);
+        let (list, span) = skyrim_perks(&d, known).unwrap();
+        assert_eq!(list, [[0x47, 0, 1], [0x47, 0, 2], [0x4E, 0, 9]]);
+        assert_eq!(span, 9..29);
+        // Added perks go in the first two runs, and the list still reads.
+        let out = perks_with(&d, span, &[[0x47, 0, 3]]).unwrap();
+        assert_eq!(out.len(), d.len() + 7);
+        assert_eq!(skyrim_perks(&out, known).unwrap().0, [[0x47, 0, 1], [0x47, 0, 2], [0x4E, 0, 9], [0x47, 0, 3]]);
+        // Another perk in the third run, or two such lists: nothing is offered.
+        let mut odd = d.clone();
+        odd[32] = 8;
+        assert!(skyrim_perks(&odd, known).is_none());
+        assert!(skyrim_perks(&[&d[..], &d[..]].concat(), known).is_none());
+        assert!(skyrim_perks(&d[..30], known).is_none());
     }
 
     #[test]

@@ -600,8 +600,13 @@ impl Conv {
     fn friendly_root(&mut self, root: &PV) -> (Value, PickleKind) {
         // Ren'Py save log: (roots, rollback_log) with roots = {"store.gold": 100, ...}
         if let PV::Tuple(t) = root {
-            if let Some(PV::Dict(roots)) = t.first() {
-                let entries = roots.borrow().clone();
+            // Ren'Py 7 games may keep the variables in one of its own dictionaries.
+            let entries = match t.first() {
+                Some(PV::Dict(roots)) => Some(roots.borrow().clone()),
+                Some(PV::Obj(o)) if o.borrow().class.ends_with("RevertableDict") => Some(o.borrow().entries.clone()),
+                _ => None,
+            };
+            if let Some(entries) = entries {
                 if entries.iter().any(|(k, _)| matches!(k, PV::Str(s, _) if s.starts_with("store"))) {
                     let view = self.split_vars(entries.iter().map(|(k, v)| {
                         let full = key_text(k);
