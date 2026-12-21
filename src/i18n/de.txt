@@ -4966,9 +4966,6 @@ Click a square to change it.
 Click an artifact to switch it on or off.
 = Artefakt anklicken, um es ein- oder auszuschalten.
 
-Click an item to change it. Empty slots can't be filled from here (use the Tree tab).
-= Gegenstand anklicken, um ihn zu ändern. Leere Slots lassen sich hier nicht füllen (Tab Baum nutzen).
-
 Click damage
 = Klickschaden
 
@@ -6545,9 +6542,6 @@ Game clock
 
 Game mode
 = Spielmodus
-
-Game mode: 0 Survival, 1 Creative, 2 Adventure, 3 Spectator. Health and food go up to 20.
-= Spielmodus: 0 Überleben, 1 Kreativ, 2 Abenteuer, 3 Zuschauer. Gesundheit und Nahrung gehen bis 20.
 
 Game settings
 = Spieleinstellungen
@@ -27976,9 +27970,6 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set. The 20th-anniversary build hasn't been checked
 = Spielansicht: Gesundheit, Rüstung, Anzugenergie, Munition nach Typ und die Magazine jeder Waffe, direkt geändert. Werte, die das Spiel weggelassen hat, weil sie null sind (keine Rüstung, ein leeres Magazin), lassen sich nicht setzen.
 
-Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the count of each stack the player carries)
-= Spielansicht: Gesundheit, Nahrung, XP, Spielmodus, Welteinstellungen, Inventar und Endertruhe mit den Verzauberungen und dem Schaden jedes Gegenstands, aus level.dat oder den Spielerdateien einer Welt, mit einer Schaltfläche Max. Herstellungsmaterialien, die die bereits getragenen Barren, rohen Erze, Edelsteine, Fäden, Leder und anderen Materialien auf 64 füllt und Enderperlen, Endauges und andere Fortschrittsgegenstände unberührt lässt. Die Bedrock Edition lässt sich ebenfalls öffnen: die level.dat einer Welt (Spielmodus, Schwierigkeit, Cheats, Spielregeln) und eine exportierte . mcworld (die Anzahl jedes Stapels, den der Spieler trägt)
-
 Game screen: health, food, water, sleep, the five skills and the day count. Checked on a public save
 = Spielansicht: Gesundheit, Nahrung, Wasser, Schlaf, die fünf Fertigkeiten und der Tageszähler. An einem öffentlichen Spielstand geprüft
 
@@ -37414,17 +37405,11 @@ Minecraft player
 Enchantments
 = Verzauberungen
 
-Stored enchantments
-= Gespeicherte Verzauberungen
-
 Enchantment {0}
 = Verzauberung {0}
 
 This world keeps its players in separate files. Open one from the world's playerdata folder (players/data in the newest versions) to edit a player.
 = Diese Welt speichert ihre Spieler in eigenen Dateien. Öffne eine aus dem Ordner playerdata der Welt (in den neuesten Versionen players/data), um einen Spieler zu bearbeiten.
-
-Enchantment levels from 1 to 255 are accepted, and levels above the game's usual limit work. Adding or removing an enchantment isn't possible here (use the Tree tab).
-= Verzauberungsstufen von 1 bis 255 werden akzeptiert, und Stufen über dem üblichen Limit funktionieren im Spiel. Verzauberungen hinzufügen oder entfernen geht hier nicht (nutze den Tab Baum).
 
 Ender chest
 = Endertruhe
@@ -39337,12 +39322,6 @@ Minecraft (Bedrock)
 World's game mode
 = Spielmodus der Welt
 
-{0} (slot {1})
-= {0} (Platz {1})
-
-Only the number in each stack can be changed; empty slots stay empty. Most stacks hold up to 64, some (eggs, snowballs, ender pearls, signs) 16, and tools and armour 1. The world's database is written again inside the .mcworld when you save; import the edited .mcworld into the game.
-= Nur die Anzahl in jedem Stapel lässt sich ändern; leere Plätze bleiben leer. Die meisten Stapel fassen bis zu 64, manche (Eier, Schneebälle, Enderperlen, Schilder) 16, Werkzeuge und Rüstung 1. Die Datenbank der Welt wird beim Speichern in der .mcworld neu geschrieben; importiere die bearbeitete .mcworld ins Spiel.
-
 # data/games/nioh-2.toml (items)
 Smithing materials
 = Schmiedematerialien
@@ -40650,6 +40629,162 @@ Soul level is worked out from your attributes.
 
 Items, Item box, Weapons, Armor, Rings and Key items list what you have: change an item or its quantity, a weapon's or armor's level, a weapon's infusion, or pick something for one of the empty slots at the end to add it.
 = Gegenstände, Itemkiste, Waffen, Rüstung, Ringe und Schlüsselgegenstände zeigen, was du hast: Ändere einen Gegenstand oder seine Menge, die Stufe einer Waffe oder Rüstung, die Infusion einer Waffe, oder wähle etwas für einen der leeren Plätze am Ende, um es hinzuzufügen.
+
+Add an enchantment
+= Verzauberung hinzufügen
+
+Advancement messages
+= Fortschrittsmeldungen
+
+Angry mobs calm down when you die
+= Wütende Kreaturen beruhigen sich, wenn du stirbst
+
+Armour and off hand
+= Rüstung und Zweithand
+
+Torso
+= Oberkörper
+
+Click a slot to change it. An empty slot can be given an item.
+= Klicke auf einen Platz, um ihn zu ändern. Ein leerer Platz kann einen Gegenstand bekommen.
+
+Day time
+= Tageszeit
+
+Dimension
+= Dimension
+
+Ender pearls vanish on death
+= Enderperlen verschwinden beim Tod
+
+Feet
+= Füße
+
+Fire spread distance
+= Reichweite der Feuerausbreitung
+
+Food goes up to 20. XP progress runs from 0 to 1, the next level.
+= Nahrung geht bis 20. Der EP-Fortschritt läuft von 0 bis 1, der nächsten Stufe.
+
+Game mode for new players
+= Spielmodus für neue Spieler
+
+Hotbar {0}
+= Schnellleiste {0}
+
+Import the edited .mcworld into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
+= Importiere die bearbeitete .mcworld nach dem Speichern ins Spiel. Baublöcke lassen sich in Bedrock nicht hinzufügen, Werkzeuge, Rüstung, Nahrung, Materialien und andere Gegenstände schon.
+
+Inside it
+= Inhalt
+
+Items can only be added to saves from Java 1.13 or later.
+= Gegenstände lassen sich nur in Spielständen ab Java 1.13 hinzufügen.
+
+Lava sources form
+= Lavaquellen entstehen
+
+Legs
+= Beine
+
+Levels go up to 255. The game keeps levels above its usual limit.
+= Stufen gehen bis 255. Das Spiel behält Stufen über seiner üblichen Grenze.
+
+Locator bar
+= Ortungsleiste
+
+Max enchantment levels
+= Verzauberungsstufen maximieren
+
+Mob crowding limit
+= Grenze für Kreaturengedränge
+
+Monster spawning
+= Monster-Spawnen
+
+Nether
+= Nether
+
+Nether portals work
+= Netherportale funktionieren
+
+No enchantment is below its highest level.
+= Keine Verzauberung liegt unter ihrer höchsten Stufe.
+
+Nothing is damaged.
+= Nichts ist beschädigt.
+
+Off hand
+= Zweithand
+
+Overworld
+= Oberwelt
+
+Patrols
+= Patrouillen
+
+Pick a spot with room to stand. A player inside a block takes damage.
+= Wähle eine Stelle mit genug Platz zum Stehen. Ein Spieler in einem Block nimmt Schaden.
+
+Raids
+= Überfälle
+
+Raids turned off
+= Überfälle ausgeschaltet
+
+Raining
+= Regen
+
+Raises every enchantment already on an item to the highest level the game gives it, such as Sharpness 5. Higher levels stay as they are.
+= Hebt jede Verzauberung, die ein Gegenstand schon hat, auf die höchste Stufe, die das Spiel vergibt, etwa Schärfe 5. Höhere Stufen bleiben, wie sie sind.
+
+Remove item
+= Gegenstand entfernen
+
+Repair all items
+= Alle Gegenstände reparieren
+
+Respawn point
+= Wiederbelebungspunkt
+
+Sets the damage of every tool, weapon and armour piece in the inventory, armour slots and ender chest to 0.
+= Setzt den Schaden aller Werkzeuge, Waffen und Rüstungsteile in Inventar, Rüstungsplätzen und Endertruhe auf 0.
+
+Snow layers
+= Schneeschichten
+
+Spawner blocks work
+= Spawner-Blöcke funktionieren
+
+The End
+= Das Ende
+
+The bed or respawn anchor the player used last. Without one there, they return to the world's spawn point.
+= Das Bett oder der Seelenanker, den der Spieler zuletzt benutzt hat. Steht dort keiner mehr, geht es zum Einstiegspunkt der Welt zurück.
+
+The game rules are in data/minecraft/game_rules.dat in the world's folder. Open that file to change them.
+= Die Spielregeln stehen in data/minecraft/game_rules.dat im Ordner der Welt. Öffne diese Datei, um sie zu ändern.
+
+Thundering
+= Gewitter
+
+Vines spread
+= Ranken breiten sich aus
+
+Wandering traders
+= Fahrende Händler
+
+Wardens
+= Wärter
+
+Water sources form
+= Wasserquellen entstehen
+
+XP progress
+= EP-Fortschritt
+
+Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the player's items, health, XP and position)
+= Spielansicht: Gesundheit, Nahrung, EP, Spielmodus, Position, Welteinstellungen und Spielregeln, dazu jeder Platz in Inventar, Rüstung und Endertruhe. Fülle leere Plätze, tausche oder entferne Gegenstände, ändere Mengen, repariere Werkzeuge und füge Verzauberungen hinzu oder entferne sie. Öffnet level.dat, die Spielerdateien einer Welt und game_rules.dat, mit einer Schaltfläche Max. Herstellungsmaterialien, die die bereits getragenen Barren, rohen Erze, Edelsteine, Fäden, Leder und anderen Materialien auf 64 füllt und Enderperlen, Enderaugen und andere Fortschrittsgegenstände unberührt lässt. Die Bedrock Edition lässt sich ebenfalls öffnen: die level.dat einer Welt (Spielmodus, Schwierigkeit, Cheats, Spielregeln) und eine exportierte .mcworld (Gegenstände, Gesundheit, EP und Position des Spielers)
 
 Chapter 2 or later
 = Kapitel 2 oder später
