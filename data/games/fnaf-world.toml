@@ -3,7 +3,7 @@ tab = "Party"
 accent = [200, 140, 40]
 kind = "INI / config"
 markers = ["/fnafw/1have", "/fnafw/tokens"]
-subtitle = 'fnafw1 (2, 3) from AppData\Roaming\MMFApplications. Faz Tokens and the level of every character you have. Close the game first.'
+subtitle = 'fnafw1 (2, 3) from AppData\Roaming\MMFApplications. Faz Tokens and the level of every character. Close the game first.'
 tiles = [
     ["Faz Tokens", "/fnafw/tokens"],
 ]

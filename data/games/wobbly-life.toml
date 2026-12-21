@@ -7,9 +7,3 @@ subtitle = 'SystemPlayer.sav (and LocalPlayer_2 to 4 for split-screen players) f
 tiles = [
     ["Money", "/MiscData/money"],
 ]
-
-[[sections]]
-title = "Player"
-rows = [
-    ["Money", "/MiscData/money"],
-]

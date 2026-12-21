@@ -2,7 +2,7 @@ name = "Yoku's Island Express"
 tab = "Yoku"
 accent = [240, 170, 60]
 markers = ["/_global/fruit", "/_global/ball_laps_rolled"]
-subtitle = '''0.save (1, 2) from Steam\userdata\<account>\334940\remote, or AppData\Roaming\Villa Gorilla\Yoku's Island Express. Fruit, collected totals and what you carry. Close the game first.'''
+subtitle = '''0.save (1, 2) from Steam\userdata\<account>\334940\remote, or AppData\Roaming\Villa Gorilla\Yoku's Island Express. Fruit and the collected totals. Close the game first.'''
 tiles = [
     ["Fruit", "/_global/fruit"],
 ]

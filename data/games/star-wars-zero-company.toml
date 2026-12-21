@@ -1,0 +1,67 @@
+name = "Star Wars: Zero Company"
+tab = "Campaign"
+accent = [196, 164, 88]
+kind = "Star Wars: Zero Company save"
+markers = ["/Campaign/Credits"]
+subtitle = '''HUB_Root_<date>.sav or an Autosave_….sav from %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames. Credits, Intel, the Den's limits, each operator's unspent focus points, bonds, spare gear and influence in every zone. In the gear lists, 1 means you own the item and 0 that it was used or sold. Close the game first.'''
+tiles = [
+    ["Credits", "/Campaign/Credits"],
+    ["Intel", "/Campaign/Intel"],
+    ["Cycle", "/Campaign/Cycle"],
+]
+
+[[sections]]
+title = "Campaign"
+rows = [
+    ["Credits", "/Campaign/Credits"],
+    ["Intel", "/Campaign/Intel"],
+    ["Facility upgrade resource", "/Campaign/Facility upgrade resource"],
+    ["Roster capacity", "/Campaign/Roster capacity"],
+    ["Field tasks per cycle", "/Campaign/Field tasks per cycle"],
+    ["Field tasks left this cycle", "/Campaign/Field tasks left this cycle"],
+    ["Black Market refresh cost", "/Campaign/Black Market refresh cost"],
+]
+
+[[sections]]
+title = "Zone influence"
+rows = [
+    ["Zone Aurek", "/Zone influence/Zone Aurek"],
+    ["Zone Besh", "/Zone influence/Zone Besh"],
+    ["Zone Cresh", "/Zone influence/Zone Cresh"],
+    ["Zone Dorn", "/Zone influence/Zone Dorn"],
+    ["Zone Esk", "/Zone influence/Zone Esk"],
+    ["Zone Forn", "/Zone influence/Zone Forn"],
+    ["Zone Grek", "/Zone influence/Zone Grek"],
+    ["Zone Herf", "/Zone influence/Zone Herf"],
+    ["Zone Isk", "/Zone influence/Zone Isk"],
+    ["Zone Jenth", "/Zone influence/Zone Jenth"],
+    ["Zone Krill", "/Zone influence/Zone Krill"],
+    ["Zone Leth", "/Zone influence/Zone Leth"],
+]
+
+[[tables]]
+title = "Operators"
+path = "/Operators"
+cols = [
+    ["Unspent focus points", "/Unspent focus points"],
+    ["Focus points spent", "/Focus points spent"],
+]
+
+[[tables]]
+title = "Bonds"
+path = "/Bonds"
+cols = [
+    ["Level (-4 to 4)", "/Level"],
+    ["Progress", "/Progress"],
+    ["Cross-trainings available", "/Cross-trainings available"],
+]
+
+[[lists]]
+title = "Utility items"
+path = "/Utility items"
+shape = "map"
+
+[[lists]]
+title = "Weapon modifications"
+path = "/Weapon modifications"
+shape = "map"

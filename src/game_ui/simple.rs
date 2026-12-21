@@ -360,10 +360,13 @@ fn holds(v: &Value, key: &str, want: &str) -> bool {
 
 /// The rows of a table whose path has a `*` step: `/chests/*/items` is every item of every chest.
 /// `*!name` leaves out the entries whose key starts with `name`, and `*?key=value` keeps only
-/// those holding that value. Returns the path before the `*` and each row's pointer from there.
+/// those holding that value. A `/` at the end lists what each entry holds itself (`/journal/*/`).
+/// Returns the path before the `*` and each row's pointer from there.
 fn nested_rows(root: &Value, path: &str) -> Option<(String, Vec<String>)> {
     let (base, step) = path.split_once("/*").filter(|(_, step)| !step.starts_with('*'))?;
-    let (step, rest) = step.split_once('/').map_or((step, String::new()), |(step, rest)| (step, format!("/{rest}")));
+    let (step, rest) = step.split_at(step.find('/').unwrap_or(step.len()));
+    let own = rest == "/";
+    let rest = rest.trim_end_matches('/');
     let keep = |key: &str, v: &Value| match (step.strip_prefix('!'), step.strip_prefix('?').and_then(|s| s.split_once('='))) {
         (Some(prefix), _) => !key.starts_with(prefix),
         (_, Some((k, want))) => holds(v, k, want),
@@ -374,9 +377,9 @@ fn nested_rows(root: &Value, path: &str) -> Option<(String, Vec<String>)> {
         if !keep(&key, v) {
             continue;
         }
-        if rest.is_empty() {
+        if rest.is_empty() && !own {
             rows.push(key);
-        } else if let Some(inner) = v.pointer(&rest) {
+        } else if let Some(inner) = v.pointer(rest) {
             rows.extend(children(inner).into_iter().map(|(k, _)| format!("{key}{rest}/{k}")));
         }
     }
@@ -768,7 +771,15 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                 let t_path = nested.as_ref().map_or_else(|| resolve(cx.root, t.path), |(base, _)| base.clone());
                 let t_path = t_path.as_str();
                 let rows: Vec<(String, String)> = match cx.get(t_path) {
-                    Some(_) if nested.is_some() => nested.map(|(_, rows)| rows).unwrap_or_default().into_iter().map(|key| (key, String::new())).collect(),
+                    Some(_) if nested.is_some() => {
+                        // A record is named by its own key; array entries are only numbered.
+                        let named = |key: String| {
+                            let own = key.rsplit('/').next().filter(|k| k.parse::<usize>().is_err()).unwrap_or_default();
+                            let own = own.replace("~1", "/").replace("~0", "~");
+                            (key, own)
+                        };
+                        nested.map(|(_, rows)| rows).unwrap_or_default().into_iter().map(named).collect()
+                    }
                     Some(Value::Array(a)) => (0..a.len()).map(|i| (i.to_string(), String::new())).collect(),
                     Some(Value::Object(o)) if !o.is_empty() && o.iter().all(|(k, v)| v.is_object() && !k.starts_with('@')) => {
                         o.keys().map(|k| (k.replace('~', "~0").replace('/', "~1"), k.clone())).collect()
@@ -823,8 +834,12 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                             // table that fits in English still fits in German or Russian.
                             for (h, _) in used.iter().map(|&ci| &t.cols[ci]) {
                                 ui.scope(|ui| {
-                                    ui.set_max_width(HEADING_W);
-                                    ui.add(egui::Label::new(egui::RichText::new(tr_text(h)).strong()).wrap());
+                                    let text = tr_text(h);
+                                    // It breaks between words only, so the column is never narrower than one word.
+                                    let font = egui::TextStyle::Body.resolve(ui.style());
+                                    let word = ui.fonts(|f| text.split_whitespace().map(|w| f.layout_no_wrap(w.into(), font.clone(), egui::Color32::WHITE).size().x.ceil()).fold(0.0, f32::max));
+                                    ui.set_max_width(HEADING_W.max(word));
+                                    ui.add(egui::Label::new(egui::RichText::new(text).strong()).wrap());
                                 });
                             }
                             ui.end_row();
@@ -1197,6 +1212,7 @@ pub(crate) mod tests {
         assert_eq!(rows("/heroes/*?side=0/army").unwrap(), ["0/army/0", "0/army/1"]);
         assert_eq!(rows("/heroes/*?side=-1").unwrap(), ["1"]);
         assert_eq!(rows("/heroes/*").unwrap().len(), 2);
+        assert_eq!(rows("/bags/player_0/*/").unwrap(), ["items/0"]);
         assert!(rows("/heroes").is_none());
         assert!(rows("/a/**/b").is_none());
         assert_eq!(resolve(&root, "/heroes/=?side=-1/army/0/n"), "/heroes/1/army/0/n");

@@ -752,7 +752,7 @@ Search the drives again
 %USERPROFILE%\\AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and the Impossible Lair
 = %USERPROFILE%\AppData\LocalLow\Playtonic Ltd\Yooka-Laylee and the Impossible Lair
 
-0.save (1, 2) from Steam\\userdata\\<account>\\334940\\remote, or AppData\\Roaming\\Villa Gorilla\\Yoku's Island Express. Fruit, collected totals and what you carry. Close the game first.
+0.save (1, 2) from Steam\\userdata\\<account>\\334940\\remote, or AppData\\Roaming\\Villa Gorilla\\Yoku's Island Express. Fruit and the collected totals. Close the game first.
 = 0.save (1, 2) da Steam\userdata\<account>\334940\remote o AppData\Roaming\Villa Gorilla\Yoku's Island Express. Frutta e totali degli oggetti raccolti. Chiudi prima il gioco.
 
 A .sav file from AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves. The world's difficulty settings, and the health and inventory of the first player. The drillship's storage stays in the Tree. Close the game first.
@@ -953,8 +953,8 @@ Game screen: experience, skill points, sanity, potions and the level of every bl
 Game screen: fruit and the collected totals
 = Schermata di gioco: frutta e totali degli oggetti raccolti
 
-Game screen: gold and the health and magic upgrades of every save slot, and the Showdown gems
-= Schermata di gioco: oro e potenziamenti di salute e magia di ogni slot, più le gemme di Showdown
+Game screen: gold and the health and magic upgrades of the first ten save slots, and the Showdown gems
+= Schermata di gioco: oro e potenziamenti di salute e magia dei primi dieci slot, più le gemme di Showdown
 
 Game screen: gold, and the level, experience and skill points of every monster you keep
 = Schermata di gioco: oro e livello, esperienza e punti abilità di tutti i tuoi mostri
@@ -1256,9 +1256,6 @@ Shroomer
 Six-month lease
 = Contratto di sei mesi
 
-Slot 10
-= Slot 10
-
 Slugs exploded
 = Lumache esplose
 
@@ -1364,7 +1361,7 @@ Withered Foxy
 Withered Freddy
 = Withered Freddy
 
-fnafw1 (2, 3) from AppData\\Roaming\\MMFApplications. Faz Tokens and the level of every character you have. Close the game first.
+fnafw1 (2, 3) from AppData\\Roaming\\MMFApplications. Faz Tokens and the level of every character. Close the game first.
 = fnafw1 (2, 3) da AppData\Roaming\MMFApplications. Faz Tokens e livello di ogni personaggio. Chiudi prima il gioco.
 
 infernax.666 from AppData\\LocalLow\\Berzerk Studio\\Infernax. For each save slot: money, experience, power, life and magic levels, lives, keys and morality. Close the game first.
@@ -1386,12 +1383,12 @@ save_file1.dat (one file per slot) from Documents\\Cat Quest II. Level, experien
 = save_file1.dat (un file per slot) da Documents\Cat Quest II. Livello, esperienza, oro, New Game+ e livelli dell'equipaggiamento e degli incantesimi in uso dei due eroi. Chiudi prima il gioco.
 
 savedata.bin from AppData\\Roaming\\Yacht Club Games\\Shovel Knight. Gold and the health and magic upgrades of the first ten save slots, and the gems of Shovel Knight Showdown. Close the game first.
-= savedata.bin da AppData\Roaming\Yacht Club Games\Shovel Knight. Oro e potenziamenti di salute e magia di ogni slot, più le gemme di Showdown. Chiudi prima il gioco.
+= savedata.bin da AppData\Roaming\Yacht Club Games\Shovel Knight. Oro e potenziamenti di salute e magia dei primi dieci slot, più le gemme di Showdown. Chiudi prima il gioco.
 
 sg_<company>.json from Saved Games\\Startup Company. Cash, experience, research points and the components and modules in stock. Close the game first.
 = sg_<company>.json da Saved Games\Startup Company. Denaro, esperienza, punti ricerca e tutti i componenti e moduli in magazzino. Chiudi prima il gioco.
 
-slot-patch-0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and the Impossible Lair. Quills, T.W.I.T. Coins, tonic ingredients and play time. Close the game first.
+slot-patch-0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and the Impossible Lair. Quills, T.W.I.T. Coins, butterflies and tonic ingredients. Close the game first.
 = slot-patch-0.dat (1, 2) da AppData\LocalLow\Playtonic Ltd\Yooka-Laylee and the Impossible Lair. Penne, T.W.I.T. Coins, farfalle e ingredienti per tonici. Chiudi prima il gioco.
 
 slot0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee. Unspent Pagies, the quills already paid to Trowzer, and the health, energy and play coin totals. What you collected in each world stays in the Tree. Close the game first.
@@ -1399,6 +1396,389 @@ slot0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee. Unspent Pa
 
 slot1.sav (one file per slot) from AppData\\Local\\MomodoraRUtM. Munny, health and maximum health. Items are kept as numbers and stay in the Tree. Close the game first.
 = slot1.sav (un file per slot) da AppData\Local\MomodoraRUtM. Munny, salute e salute massima. Gli oggetti sono salvati come numeri e restano nell'Albero. Chiudi prima il gioco.
+
+Save slot 4
+= Slot di salvataggio 4
+
+Save slot 5
+= Slot di salvataggio 5
+
+Save slot 6
+= Slot di salvataggio 6
+
+Save slot 7
+= Slot di salvataggio 7
+
+Save slot 8
+= Slot di salvataggio 8
+
+Save slot 9
+= Slot di salvataggio 9
+
+Save slot 10
+= Slot di salvataggio 10
+
+# data/games (2025 and 2026 games)
+
+Game screen: credits, skill points, upgrade components and skills of every character
+= Schermata del gioco: crediti, punti abilità, componenti di potenziamento e abilità di ogni personaggio
+
+Game screen: every player's health, hunger, thirst and carried items, and the world's hunger, thirst and stamina rates
+= Schermata del gioco: salute, fame, sete e oggetti di ogni giocatore, e i ritmi di fame, sete e resistenza del mondo
+
+Game screen: money, level, bait, rod upgrades, the camp loan, quests and the fishing journal
+= Schermata del gioco: denaro, livello, esche, potenziamenti della canna, il prestito del campo, missioni e il diario di pesca
+
+Game screen: research points, ammo and the items in the backpack
+= Schermata del gioco: punti ricerca, munizioni e gli oggetti nello zaino
+
+Game screen: the crew's money, the day and the views counted towards the quota
+= Schermata del gioco: il denaro della squadra, il giorno e le visualizzazioni contate per la quota
+
+SaveProfiles.sav from %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Credits, skill points, upgrade components and skills of every character. Each skill goes up to 20. Close the game first.
+= SaveProfiles.sav da %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Crediti, punti abilità, componenti di potenziamento e abilità di ogni personaggio. Ogni abilità arriva a 20. Chiudi prima il gioco.
+
+Basic components
+= Componenti base
+
+Advanced components
+= Componenti avanzati
+
+Superior components
+= Componenti superiori
+
+Critical hits
+= Colpi critici
+
+Weapon swap
+= Cambio arma
+
+Less spread
+= Meno dispersione
+
+Nimbleness
+= Agilità
+
+More skills
+= Altre abilità
+
+Tactical recharge
+= Ricarica tattica
+
+webfishing_save_slot_0.sav from %APPDATA%\Godot\app_userdata\webfishing_2_newver. Money, level, bait, rod upgrades, the camp loan, the quests and the fishing journal. Close the game first.
+= webfishing_save_slot_0.sav da %APPDATA%\Godot\app_userdata\webfishing_2_newver. Denaro, livello, esche, potenziamenti della canna, il prestito del campo, le missioni e il diario di pesca. Chiudi prima il gioco.
+
+Loan level
+= Livello del prestito
+
+Loan left to pay
+= Prestito da pagare
+
+Rod upgrades
+= Potenziamenti della canna
+
+Chance
+= Probabilità
+
+Fishing buddy
+= Compagno di pesca
+
+Bait capacity
+= Capienza esche
+
+Worms
+= Vermi
+
+Crickets
+= Grilli
+
+Leeches
+= Sanguisughe
+
+Minnows
+= Pesciolini
+
+Squid
+= Calamari
+
+Nautiluses
+= Nautili
+
+Gilded worms
+= Vermi dorati
+
+Goal
+= Obiettivo
+
+Fishing journal
+= Diario di pesca
+
+Caught
+= Pescati
+
+Record size (cm)
+= Dimensione record (cm)
+
+Save0.bin, Save1.bin or Save2.bin from AppData\LocalLow\Landfall Games\Content Warning\Saves. The crew's money, the day and the views counted towards the quota. Close the game first.
+= Save0.bin, Save1.bin o Save2.bin da AppData\LocalLow\Landfall Games\Content Warning\Saves. Il denaro della squadra, il giorno e le visualizzazioni contate per la quota. Chiudi prima il gioco.
+
+Day of the current quota
+= Giorno della quota attuale
+
+Views towards the quota
+= Visualizzazioni per la quota
+
+<world name>.sav from %LOCALAPPDATA%\MISERY\Saved\SaveGames. Every player's health, hunger and thirst, how many of each item they carry (roubles too), and the world's hunger, thirst and stamina rates. A rate of 1 is normal. Players are numbered in the order they joined. Large worlds take a few seconds to open. Close the game first.
+= <nome del mondo>.sav da %LOCALAPPDATA%\MISERY\Saved\SaveGames. Salute, fame e sete di ogni giocatore, quanti oggetti porta di ogni tipo (anche i rubli) e i ritmi di fame, sete e resistenza del mondo. Un ritmo di 1 è normale. I giocatori sono numerati in ordine di arrivo. I mondi grandi richiedono qualche secondo per aprirsi. Chiudi prima il gioco.
+
+Hunger rate
+= Ritmo della fame
+
+Thirst rate
+= Ritmo della sete
+
+World rates
+= Ritmi del mondo
+
+Stamina drain rate
+= Consumo di resistenza
+
+Carried items
+= Oggetti trasportati
+
+world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Research points, ammo and the items in your backpack. Close the game first.
+= world.sav in una cartella SaveSlot o Autosave sotto %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Punti ricerca, munizioni e gli oggetti nello zaino. Chiudi prima il gioco.
+
+Maps completed
+= Mappe completate
+
+Rifle ammo
+= Munizioni per fucile
+
+Spread ammo
+= Munizioni a dispersione
+
+Hunter ammo
+= Munizioni da caccia
+
+Special ammo
+= Munizioni speciali
+
+HUB_Root_<date>.sav or an Autosave_….sav from %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames. Credits, Intel, the Den's limits, each operator's unspent focus points, bonds, spare gear and influence in every zone. In the gear lists, 1 means you own the item and 0 that it was used or sold. Close the game first.
+= HUB_Root_<data>.sav o un Autosave_….sav da %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames. Crediti, informazioni, i limiti del Den, i punti concentrazione non spesi di ogni agente, legami, equipaggiamento libero e influenza in ogni zona. Negli elenchi dell'equipaggiamento, 1 significa che possiedi l'oggetto e 0 che è stato usato o venduto. Chiudi prima il gioco.
+
+Facility upgrade resource
+= Risorsa per potenziare le strutture
+
+Roster capacity
+= Capienza della squadra
+
+Field tasks per cycle
+= Incarichi sul campo per ciclo
+
+Field tasks left this cycle
+= Incarichi sul campo rimasti in questo ciclo
+
+Black Market refresh cost
+= Costo di aggiornamento del mercato nero
+
+Zone influence
+= Influenza nelle zone
+
+Operators
+= Agenti
+
+Unspent focus points
+= Punti concentrazione non spesi
+
+Focus points spent
+= Punti concentrazione spesi
+
+Bonds
+= Legami
+
+Level (-4 to 4)
+= Livello (da -4 a 4)
+
+Cross-trainings available
+= Addestramenti incrociati disponibili
+
+Utility items
+= Oggetti di supporto
+
+Weapon modifications
+= Modifiche per armi
+
+SaveGame.sav (or SaveGame_Checkpoint_StartOfDay.sav) from %LOCALAPPDATA%\Samson\Saved\SaveGames. Money, debt, skill points, painkillers, health and adrenaline. The skill branches and collectibles are shown only. Close the game first.
+= SaveGame.sav (o SaveGame_Checkpoint_StartOfDay.sav) da %LOCALAPPDATA%\Samson\Saved\SaveGames. Denaro, debito, punti abilità, antidolorifici, salute e adrenalina. I rami delle abilità e i collezionabili sono solo mostrati. Chiudi prima il gioco.
+
+Samson
+= Samson
+
+Debt
+= Debito
+
+Painkillers
+= Antidolorifici
+
+Adrenaline
+= Adrenalina
+
+Instinct
+= Istinto
+
+Aggression
+= Aggressività
+
+Collectibles found
+= Collezionabili trovati
+
+Combat magazines
+= Riviste di combattimento
+
+Car magazines
+= Riviste di auto
+
+Sandwich boards
+= Cartelloni pubblicitari
+
+quicksave.saveskirmish (or another .saveskirmish) from a folder in AppData\LocalLow\Unfrozen\HeroesOldenEra\users\<Steam id>\saves\singleplayer. Every side's resources, and the movement, mana, experience and army of side 1's heroes. Side 1 is the first row of Resources. Large maps take a few seconds to open. Close the game first.
+= quicksave.saveskirmish (o un altro .saveskirmish) da una cartella in AppData\LocalLow\Unfrozen\HeroesOldenEra\users\<ID Steam>\saves\singleplayer. Le risorse di ogni fazione e movimento, mana, esperienza ed esercito degli eroi della fazione 1. La fazione 1 è la prima riga delle risorse. Le mappe grandi impiegano qualche secondo ad aprirsi. Chiudi prima il gioco.
+
+Alchemical dust
+= Polvere alchemica
+
+Side 1's heroes
+= Eroi della fazione 1
+
+Side 1's armies
+= Eserciti della fazione 1
+
+9KingsSettings.json from AppData\LocalLow\SadSocket\9Kings. The experience of every king, which kings and challenges are unlocked, and the extra game modes. Level 99 takes 727,850 experience. Close the game first.
+= 9KingsSettings.json da AppData\LocalLow\SadSocket\9Kings. L'esperienza di ogni re, quali re e sfide sono sbloccati e le modalità di gioco aggiuntive. Il livello 99 richiede 727.850 punti esperienza. Chiudi prima il gioco.
+
+Kings
+= Re
+
+Runs won
+= Partite vinte
+
+Game modes
+= Modalità di gioco
+
+Quest mode unlocked
+= Modalità missioni sbloccata
+
+Multiplayer unlocked
+= Multigiocatore sbloccato
+
+Perfect wins
+= Vittorie perfette
+
+Profile_1.survival from AppData\LocalLow\Pine Creek Games\Winter Burrow. Skill points, money, friendships, and how many of each item you carry or keep in chests. Close the game first.
+= Profile_1.survival da AppData\LocalLow\Pine Creek Games\Winter Burrow. Punti abilità, denaro, amicizie e quantità di ogni oggetto che porti o tieni nei forzieri. Chiudi prima il gioco.
+
+Your mouse
+= Il tuo topo
+
+Challenge mode
+= Modalità sfida
+
+Friendship level
+= Livello di amicizia
+
+Chests and storage
+= Forzieri e depositi
+
+Sulfur_SaveSlot_1.sss from AppData\LocalLow\Perfect Random\Sulfur. SulfCoins and every kind of ammo you carry, plus the hardcore and cheat flags. Close the game first.
+= Sulfur_SaveSlot_1.sss da AppData\LocalLow\Perfect Random\Sulfur. SulfCoin e ogni tipo di munizione che porti, più i contrassegni di hardcore e trucchi. Chiudi prima il gioco.
+
+Hardcore run is over
+= La partita hardcore è finita
+
+Cheats were used
+= Sono stati usati trucchi
+
+Close the game first. The load menu keeps showing the old amounts until the game saves again.
+= Chiudi prima il gioco. Il menu di caricamento mostra i vecchi valori finché il gioco non salva di nuovo.
+
+Close the game first. Gear an operator is wearing is left out of the lists.
+= Chiudi prima il gioco. L'equipaggiamento indossato da un agente non compare negli elenchi.
+
+Game screen: credits, Intel, roster and field task limits, operators' focus points, bonds, spare gear and the influence in every zone
+= Schermata del gioco: crediti, informazioni, limiti di squadra e incarichi, punti concentrazione degli agenti, legami, equipaggiamento libero e influenza in ogni zona
+
+Game screen: money, debt, skill points, painkillers, health and adrenaline
+= Schermata del gioco: denaro, debito, punti abilità, antidolorifici, salute e adrenalina
+
+Game screen: every side's resources, and the movement, mana, experience and armies of side 1's heroes
+= Schermata del gioco: le risorse di ogni fazione e movimento, mana, esperienza ed eserciti degli eroi della fazione 1
+
+Game screen: each king's experience, the unlocked kings and challenges, and the extra game modes
+= Schermata del gioco: l'esperienza di ogni re, i re e le sfide sbloccati e le modalità di gioco aggiuntive
+
+Game screen: skill points, money, friendships and the items in the backpack and chests
+= Schermata del gioco: punti abilità, denaro, amicizie e gli oggetti nello zaino e nei forzieri
+
+Game screen: SulfCoins, every kind of ammo carried, and the hardcore and cheat flags
+= Schermata del gioco: SulfCoin, ogni tipo di munizione e i contrassegni di hardcore e trucchi
+
+9mm ammo
+= Munizioni 9 mm
+
+12 gauge shells
+= Cartucce calibro 12
+
+.50 BMG ammo
+= Munizioni .50 BMG
+
+5.56 ammo
+= Munizioni 5.56
+
+7.62 ammo
+= Munizioni 7.62
+
+Energy cells
+= Celle energetiche
+
+SulfCoins
+= SulfCoin
+
+Zone Aurek
+= Zona Aurek
+
+Zone Besh
+= Zona Besh
+
+Zone Cresh
+= Zona Cresh
+
+Zone Dorn
+= Zona Dorn
+
+Zone Esk
+= Zona Esk
+
+Zone Forn
+= Zona Forn
+
+Zone Grek
+= Zona Grek
+
+Zone Herf
+= Zona Herf
+
+Zone Isk
+= Zona Isk
+
+Zone Jenth
+= Zona Jenth
+
+Zone Krill
+= Zona Krill
+
+Zone Leth
+= Zona Leth
 
 # src/fmt/bethesda.rs, src/game_ui/dashboards.rs
 
@@ -1413,6 +1793,7 @@ Gold and the number of each carried item can be changed. Skills can't be changed
 
 A perk can be raised to its top rank. This uses no perk points, and ranks can't be taken away. Skill and perk requirements aren't checked. Vampire Lord and werewolf perks aren't listed.
 = Un vantaggio si può alzare fino al grado massimo. Non consuma punti vantaggio e i gradi non si possono togliere. I requisiti di abilità e di altri vantaggi non vengono controllati. I vantaggi di signore dei vampiri e lupo mannaro non sono elencati.
+
 Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
 = Denaro, statistiche sociali, gradi dei confidenti, oggetti, le Persona di Joker e il compendio, più livello, statistiche e abilità di ogni Phantom Thief.
 
@@ -1614,6 +1995,7 @@ Plated
 
 Powered
 = Potenziata
+
 # src/game_ui/simple/specs/part_02.rs
 
 A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.

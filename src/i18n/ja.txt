@@ -752,7 +752,7 @@ Search the drives again
 %USERPROFILE%\\AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and the Impossible Lair
 = %USERPROFILE%\AppData\LocalLow\Playtonic Ltd\Yooka-Laylee and the Impossible Lair
 
-0.save (1, 2) from Steam\\userdata\\<account>\\334940\\remote, or AppData\\Roaming\\Villa Gorilla\\Yoku's Island Express. Fruit, collected totals and what you carry. Close the game first.
+0.save (1, 2) from Steam\\userdata\\<account>\\334940\\remote, or AppData\\Roaming\\Villa Gorilla\\Yoku's Island Express. Fruit and the collected totals. Close the game first.
 = Steam\userdata\<account>\334940\remoteまたはAppData\Roaming\Villa Gorilla\Yoku's Island Express の 0.save（1、2）。果物と収集物の合計。先にゲームを終了してください。
 
 A .sav file from AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves. The world's difficulty settings, and the health and inventory of the first player. The drillship's storage stays in the Tree. Close the game first.
@@ -953,8 +953,8 @@ Game screen: experience, skill points, sanity, potions and the level of every bl
 Game screen: fruit and the collected totals
 = ゲーム画面：果物と収集物の合計
 
-Game screen: gold and the health and magic upgrades of every save slot, and the Showdown gems
-= ゲーム画面：セーブスロットごとのゴールドと体力・魔法の強化、Showdown のジェム
+Game screen: gold and the health and magic upgrades of the first ten save slots, and the Showdown gems
+= ゲーム画面：最初の10個のセーブスロットのゴールドと体力・魔法の強化、Showdown のジェム
 
 Game screen: gold, and the level, experience and skill points of every monster you keep
 = ゲーム画面：ゴールドと、所持する全モンスターのレベル・経験値・スキルポイント
@@ -1256,9 +1256,6 @@ Shroomer
 Six-month lease
 = 6か月契約
 
-Slot 10
-= スロット10
-
 Slugs exploded
 = 爆発させたナメクジ
 
@@ -1364,7 +1361,7 @@ Withered Foxy
 Withered Freddy
 = Withered Freddy
 
-fnafw1 (2, 3) from AppData\\Roaming\\MMFApplications. Faz Tokens and the level of every character you have. Close the game first.
+fnafw1 (2, 3) from AppData\\Roaming\\MMFApplications. Faz Tokens and the level of every character. Close the game first.
 = AppData\Roaming\MMFApplications の fnafw1（2、3）。Faz Tokens と全キャラクターのレベル。先にゲームを終了してください。
 
 infernax.666 from AppData\\LocalLow\\Berzerk Studio\\Infernax. For each save slot: money, experience, power, life and magic levels, lives, keys and morality. Close the game first.
@@ -1386,12 +1383,12 @@ save_file1.dat (one file per slot) from Documents\\Cat Quest II. Level, experien
 = Documents\Cat Quest II の save_file1.dat（スロットごとに1ファイル）。レベル、経験値、ゴールド、New Game+、2人の主人公が装備中の装備と魔法のレベル。先にゲームを終了してください。
 
 savedata.bin from AppData\\Roaming\\Yacht Club Games\\Shovel Knight. Gold and the health and magic upgrades of the first ten save slots, and the gems of Shovel Knight Showdown. Close the game first.
-= AppData\Roaming\Yacht Club Games\Shovel Knight の savedata.bin。セーブスロットごとのゴールドと体力・魔法の強化、Showdown のジェム。先にゲームを終了してください。
+= AppData\Roaming\Yacht Club Games\Shovel Knight の savedata.bin。最初の10個のセーブスロットのゴールドと体力・魔法の強化、Showdown のジェム。先にゲームを終了してください。
 
 sg_<company>.json from Saved Games\\Startup Company. Cash, experience, research points and the components and modules in stock. Close the game first.
 = Saved Games\Startup Company の sg_<company>.json。所持金、経験値、研究ポイント、在庫にある全コンポーネントとモジュール。先にゲームを終了してください。
 
-slot-patch-0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and the Impossible Lair. Quills, T.W.I.T. Coins, tonic ingredients and play time. Close the game first.
+slot-patch-0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and the Impossible Lair. Quills, T.W.I.T. Coins, butterflies and tonic ingredients. Close the game first.
 = AppData\LocalLow\Playtonic Ltd\Yooka-Laylee and the Impossible Lair の slot-patch-0.dat（1、2）。羽ペン、T.W.I.T. Coins、チョウ、トニックの材料。先にゲームを終了してください。
 
 slot0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee. Unspent Pagies, the quills already paid to Trowzer, and the health, energy and play coin totals. What you collected in each world stays in the Tree. Close the game first.
@@ -1399,6 +1396,389 @@ slot0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee. Unspent Pa
 
 slot1.sav (one file per slot) from AppData\\Local\\MomodoraRUtM. Munny, health and maximum health. Items are kept as numbers and stay in the Tree. Close the game first.
 = AppData\Local\MomodoraRUtM の slot1.sav（スロットごとに1ファイル）。マニー、体力、最大体力。アイテムは番号で保存されているため、「ツリー」に残ります。先にゲームを終了してください。
+
+Save slot 4
+= セーブスロット4
+
+Save slot 5
+= セーブスロット5
+
+Save slot 6
+= セーブスロット6
+
+Save slot 7
+= セーブスロット7
+
+Save slot 8
+= セーブスロット8
+
+Save slot 9
+= セーブスロット9
+
+Save slot 10
+= セーブスロット10
+
+# data/games (2025 and 2026 games)
+
+Game screen: credits, skill points, upgrade components and skills of every character
+= ゲーム画面: 各キャラクターのクレジット、スキルポイント、強化用部品、スキル
+
+Game screen: every player's health, hunger, thirst and carried items, and the world's hunger, thirst and stamina rates
+= ゲーム画面: 各プレイヤーの体力、空腹、渇き、持ち物と、ワールドの空腹・渇き・スタミナの速さ
+
+Game screen: money, level, bait, rod upgrades, the camp loan, quests and the fishing journal
+= ゲーム画面: お金、レベル、エサ、釣り竿の強化、キャンプのローン、クエスト、釣り図鑑
+
+Game screen: research points, ammo and the items in the backpack
+= ゲーム画面: 研究ポイント、弾薬、バックパックのアイテム
+
+Game screen: the crew's money, the day and the views counted towards the quota
+= ゲーム画面: チームのお金、日数、ノルマに数えられた再生数
+
+SaveProfiles.sav from %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Credits, skill points, upgrade components and skills of every character. Each skill goes up to 20. Close the game first.
+= %LOCALAPPDATA%\TheAscent\Saved\SaveGames の SaveProfiles.sav。各キャラクターのクレジット、スキルポイント、強化用部品、スキルを編集できます。スキルは 20 まで上がります。先にゲームを終了してください。
+
+Basic components
+= 基本部品
+
+Advanced components
+= 高度な部品
+
+Superior components
+= 最上級の部品
+
+Critical hits
+= クリティカル
+
+Weapon swap
+= 武器の切り替え
+
+Less spread
+= 集弾性
+
+Nimbleness
+= 身軽さ
+
+More skills
+= その他のスキル
+
+Tactical recharge
+= 戦術装備の回復
+
+webfishing_save_slot_0.sav from %APPDATA%\Godot\app_userdata\webfishing_2_newver. Money, level, bait, rod upgrades, the camp loan, the quests and the fishing journal. Close the game first.
+= %APPDATA%\Godot\app_userdata\webfishing_2_newver の webfishing_save_slot_0.sav。お金、レベル、エサ、釣り竿の強化、キャンプのローン、クエスト、釣り図鑑を編集できます。先にゲームを終了してください。
+
+Loan level
+= ローンの段階
+
+Loan left to pay
+= ローンの残り
+
+Rod upgrades
+= 釣り竿の強化
+
+Chance
+= 確率
+
+Fishing buddy
+= 釣り仲間
+
+Bait capacity
+= エサの上限
+
+Worms
+= ミミズ
+
+Crickets
+= コオロギ
+
+Leeches
+= ヒル
+
+Minnows
+= 小魚
+
+Squid
+= イカ
+
+Nautiluses
+= オウムガイ
+
+Gilded worms
+= 金のミミズ
+
+Goal
+= 目標
+
+Fishing journal
+= 釣り図鑑
+
+Caught
+= 釣った数
+
+Record size (cm)
+= 最大サイズ (cm)
+
+Save0.bin, Save1.bin or Save2.bin from AppData\LocalLow\Landfall Games\Content Warning\Saves. The crew's money, the day and the views counted towards the quota. Close the game first.
+= AppData\LocalLow\Landfall Games\Content Warning\Saves の Save0.bin、Save1.bin、Save2.bin。チームのお金、日数、ノルマに数えられた再生数を編集できます。先にゲームを終了してください。
+
+Day of the current quota
+= 今のノルマの日数
+
+Views towards the quota
+= ノルマの再生数
+
+<world name>.sav from %LOCALAPPDATA%\MISERY\Saved\SaveGames. Every player's health, hunger and thirst, how many of each item they carry (roubles too), and the world's hunger, thirst and stamina rates. A rate of 1 is normal. Players are numbered in the order they joined. Large worlds take a few seconds to open. Close the game first.
+= %LOCALAPPDATA%\MISERY\Saved\SaveGames の <ワールド名>.sav。各プレイヤーの体力、空腹、のどの渇き、持ち物の数（ルーブルも）、ワールドの空腹・渇き・スタミナの速さを編集できます。速さは 1 が標準です。プレイヤーは参加した順に番号が付きます。大きなワールドは開くのに数秒かかります。先にゲームを終了してください。
+
+Hunger rate
+= 空腹の速さ
+
+Thirst rate
+= 渇きの速さ
+
+World rates
+= ワールドの速さ
+
+Stamina drain rate
+= スタミナ消費の速さ
+
+Carried items
+= 持ち物
+
+world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Research points, ammo and the items in your backpack. Close the game first.
+= %LOCALAPPDATA%\VoidTrain\Saved\SaveGames の SaveSlot または Autosave フォルダーにある world.sav。研究ポイント、弾薬、バックパックのアイテムを編集できます。先にゲームを終了してください。
+
+Maps completed
+= クリアしたマップ
+
+Rifle ammo
+= ライフル弾
+
+Spread ammo
+= 散弾
+
+Hunter ammo
+= 狩猟用弾薬
+
+Special ammo
+= 特殊弾薬
+
+HUB_Root_<date>.sav or an Autosave_….sav from %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames. Credits, Intel, the Den's limits, each operator's unspent focus points, bonds, spare gear and influence in every zone. In the gear lists, 1 means you own the item and 0 that it was used or sold. Close the game first.
+= %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames の HUB_Root_<日付>.sav または Autosave_….sav。クレジット、情報、拠点の上限、各隊員の未使用フォーカスポイント、絆、予備の装備、各ゾーンの影響力を編集できます。装備の一覧では、1 は所持、0 は使用済みまたは売却済みを表します。先にゲームを終了してください。
+
+Facility upgrade resource
+= 施設強化用資源
+
+Roster capacity
+= 隊員の上限
+
+Field tasks per cycle
+= 1 サイクルの現地任務数
+
+Field tasks left this cycle
+= 今サイクルの残り現地任務
+
+Black Market refresh cost
+= 闇市の更新費用
+
+Zone influence
+= ゾーンの影響力
+
+Operators
+= 隊員
+
+Unspent focus points
+= 未使用のフォーカスポイント
+
+Focus points spent
+= 使用済みフォーカスポイント
+
+Bonds
+= 絆
+
+Level (-4 to 4)
+= レベル (-4 ～ 4)
+
+Cross-trainings available
+= 利用できる合同訓練
+
+Utility items
+= ユーティリティアイテム
+
+Weapon modifications
+= 武器改造パーツ
+
+SaveGame.sav (or SaveGame_Checkpoint_StartOfDay.sav) from %LOCALAPPDATA%\Samson\Saved\SaveGames. Money, debt, skill points, painkillers, health and adrenaline. The skill branches and collectibles are shown only. Close the game first.
+= %LOCALAPPDATA%\Samson\Saved\SaveGames の SaveGame.sav (または SaveGame_Checkpoint_StartOfDay.sav)。所持金、借金、スキルポイント、鎮痛剤、体力、アドレナリンを編集できます。スキルの系統と収集品は表示のみです。先にゲームを終了してください。
+
+Samson
+= サムソン
+
+Debt
+= 借金
+
+Painkillers
+= 鎮痛剤
+
+Adrenaline
+= アドレナリン
+
+Instinct
+= 本能
+
+Aggression
+= 攻撃性
+
+Collectibles found
+= 見つけた収集品
+
+Combat magazines
+= 格闘雑誌
+
+Car magazines
+= 自動車雑誌
+
+Sandwich boards
+= サンドイッチボード
+
+quicksave.saveskirmish (or another .saveskirmish) from a folder in AppData\LocalLow\Unfrozen\HeroesOldenEra\users\<Steam id>\saves\singleplayer. Every side's resources, and the movement, mana, experience and army of side 1's heroes. Side 1 is the first row of Resources. Large maps take a few seconds to open. Close the game first.
+= AppData\LocalLow\Unfrozen\HeroesOldenEra\users\<Steam ID>\saves\singleplayer のフォルダーにある quicksave.saveskirmish (またはほかの .saveskirmish)。全陣営の資源と、陣営 1 の英雄の移動力、マナ、経験値、軍隊を編集できます。陣営 1 は資源の最初の行です。大きなマップは開くのに数秒かかります。先にゲームを終了してください。
+
+Alchemical dust
+= 錬金術の粉
+
+Side 1's heroes
+= 陣営 1 の英雄
+
+Side 1's armies
+= 陣営 1 の軍隊
+
+9KingsSettings.json from AppData\LocalLow\SadSocket\9Kings. The experience of every king, which kings and challenges are unlocked, and the extra game modes. Level 99 takes 727,850 experience. Close the game first.
+= AppData\LocalLow\SadSocket\9Kings の 9KingsSettings.json。各王の経験値、解放済みの王とチャレンジ、追加のゲームモードを編集できます。レベル 99 には 727,850 の経験値が必要です。先にゲームを終了してください。
+
+Kings
+= 王
+
+Runs won
+= クリアした回数
+
+Game modes
+= ゲームモード
+
+Quest mode unlocked
+= クエストモード解放済み
+
+Multiplayer unlocked
+= マルチプレイ解放済み
+
+Perfect wins
+= 完全勝利
+
+Profile_1.survival from AppData\LocalLow\Pine Creek Games\Winter Burrow. Skill points, money, friendships, and how many of each item you carry or keep in chests. Close the game first.
+= AppData\LocalLow\Pine Creek Games\Winter Burrow の Profile_1.survival。スキルポイント、お金、友好度、持ち物とチェストの各アイテムの数を編集できます。先にゲームを終了してください。
+
+Your mouse
+= あなたのネズミ
+
+Challenge mode
+= チャレンジモード
+
+Friendship level
+= 友好度レベル
+
+Chests and storage
+= チェストと保管場所
+
+Sulfur_SaveSlot_1.sss from AppData\LocalLow\Perfect Random\Sulfur. SulfCoins and every kind of ammo you carry, plus the hardcore and cheat flags. Close the game first.
+= AppData\LocalLow\Perfect Random\Sulfur の Sulfur_SaveSlot_1.sss。SulfCoins と所持している各種弾薬、ハードコアとチートの記録を編集できます。先にゲームを終了してください。
+
+Hardcore run is over
+= ハードコアのプレイが終了している
+
+Cheats were used
+= チート使用済み
+
+Close the game first. The load menu keeps showing the old amounts until the game saves again.
+= 先にゲームを終了してください。ロード画面には、ゲームが次に保存するまで古い値が表示されます。
+
+Close the game first. Gear an operator is wearing is left out of the lists.
+= 先にゲームを終了してください。隊員が装備しているものは一覧に含まれません。
+
+Game screen: credits, Intel, roster and field task limits, operators' focus points, bonds, spare gear and the influence in every zone
+= ゲーム画面: クレジット、情報、隊員と現地任務の上限、隊員のフォーカスポイント、絆、予備の装備、各ゾーンの影響力
+
+Game screen: money, debt, skill points, painkillers, health and adrenaline
+= ゲーム画面: 所持金、借金、スキルポイント、鎮痛剤、体力、アドレナリン
+
+Game screen: every side's resources, and the movement, mana, experience and armies of side 1's heroes
+= ゲーム画面: 全陣営の資源と、陣営 1 の英雄の移動力、マナ、経験値、軍隊
+
+Game screen: each king's experience, the unlocked kings and challenges, and the extra game modes
+= ゲーム画面: 各王の経験値、解放済みの王とチャレンジ、追加のゲームモード
+
+Game screen: skill points, money, friendships and the items in the backpack and chests
+= ゲーム画面: スキルポイント、お金、友好度、バックパックとチェストのアイテム
+
+Game screen: SulfCoins, every kind of ammo carried, and the hardcore and cheat flags
+= ゲーム画面: SulfCoins、所持している各種弾薬、ハードコアとチートの記録
+
+9mm ammo
+= 9mm 弾
+
+12 gauge shells
+= 12 ゲージ散弾
+
+.50 BMG ammo
+= .50 BMG 弾
+
+5.56 ammo
+= 5.56 弾
+
+7.62 ammo
+= 7.62 弾
+
+Energy cells
+= エネルギーセル
+
+SulfCoins
+= SulfCoins
+
+Zone Aurek
+= ゾーン Aurek
+
+Zone Besh
+= ゾーン Besh
+
+Zone Cresh
+= ゾーン Cresh
+
+Zone Dorn
+= ゾーン Dorn
+
+Zone Esk
+= ゾーン Esk
+
+Zone Forn
+= ゾーン Forn
+
+Zone Grek
+= ゾーン Grek
+
+Zone Herf
+= ゾーン Herf
+
+Zone Isk
+= ゾーン Isk
+
+Zone Jenth
+= ゾーン Jenth
+
+Zone Krill
+= ゾーン Krill
+
+Zone Leth
+= ゾーン Leth
 
 # src/fmt/bethesda.rs, src/game_ui/dashboards.rs
 
@@ -1413,6 +1793,7 @@ Gold and the number of each carried item can be changed. Skills can't be changed
 
 A perk can be raised to its top rank. This uses no perk points, and ranks can't be taken away. Skill and perk requirements aren't checked. Vampire Lord and werewolf perks aren't listed.
 = パークは最大ランクまで上げられます。パークポイントは消費せず、ランクを下げることはできません。スキルや前提パークの条件は確認しません。吸血鬼の王とウェアウルフのパークは表示されません。
+
 Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
 = 所持金、パラメータ、コープのランク、アイテム、ジョーカーのペルソナとペルソナ全書、そして怪盗団それぞれのレベル・能力値・スキル。
 
@@ -1614,6 +1995,7 @@ Plated
 
 Powered
 = パワード
+
 # src/game_ui/simple/specs/part_02.rs
 
 A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.

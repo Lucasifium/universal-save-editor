@@ -99,6 +99,12 @@ pub enum Layer {
     Utf8Bom,
     /// JSON text behind a .NET 7-bit length prefix (Sea of Stars).
     LenJson,
+    /// Heroes of Might and Magic: Olden Era: the game's state among other length-prefixed parts.
+    OldenEra { around: fmt::olden_era::Around },
+    /// 9 Kings: JSON whose values are JSON again, kept in strings.
+    NineKings,
+    /// Content Warning: named JSON parts joined by `|` under a version line.
+    ContentWarning,
     /// JSON with every character XORed with 0x81 (The Messenger).
     CharXor { tail: Vec<u8> },
     /// JSON text followed by NUL bytes (SnowRunner's `CompleteSave.cfg` ends in one).
@@ -469,6 +475,9 @@ impl Layer {
             Layer::ZipEntry { name, .. } => format!("zip archive ({name})"),
             Layer::Utf8Bom => "UTF-8 BOM".into(),
             Layer::LenJson => "Length-prefixed JSON".into(),
+            Layer::OldenEra { .. } => "Heroes of Might and Magic: Olden Era save".into(),
+            Layer::NineKings => "JSON kept inside JSON (9 Kings)".into(),
+            Layer::ContentWarning => "Named JSON parts (Content Warning)".into(),
             Layer::CharXor { .. } => "XORed JSON text".into(),
             Layer::JsonByPath { .. } => "JSON lines (one object per node path)".into(),
             Layer::Base64Values { .. } => "One base64 value per line".into(),
@@ -964,6 +973,8 @@ fn generic_unzip(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
     }
     let chosen = match ctx.opts.zip_entry.as_ref().filter(|n| names.contains(n)) {
         Some(n) => n.clone(),
+        // Star Wars: Zero Company keeps the campaign in one entry among several Unreal ones.
+        None if names.iter().any(|n| n == fmt::zero_company::ENTRY) && fmt::zero_company::BESIDE.iter().all(|b| names.iter().any(|n| n == b)) => fmt::zero_company::ENTRY.to_string(),
         None => {
             let mut best: Option<(String, (u8, usize))> = None;
             let mut fallback: Option<(String, usize)> = None;
@@ -1172,6 +1183,9 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         }
         Layer::Utf8Bom => [BOM, &data].concat(),
         Layer::LenJson => fmt::lenjson::pack(&data),
+        Layer::OldenEra { around } => fmt::olden_era::pack(around, &data),
+        Layer::NineKings => fmt::nine_kings::pack(&data)?,
+        Layer::ContentWarning => fmt::content_warning::pack(&data)?,
         Layer::CharXor { tail } => fmt::charxor::pack(&data, tail)?,
         Layer::JsonByPath { ends_with_newline } => json_by_path_close(&data, *ends_with_newline)?,
         Layer::Base64Values { crlf } => base64_values_close(&data, *crlf)?,
@@ -1915,6 +1929,15 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if let Some((json, tail)) = fmt::charxor::open(data) {
         return Some((Layer::CharXor { tail }, json));
+    }
+    if let Some((around, json)) = fmt::olden_era::open(data) {
+        return Some((Layer::OldenEra { around }, json));
+    }
+    if let Some(json) = fmt::nine_kings::open(data) {
+        return Some((Layer::NineKings, json));
+    }
+    if let Some(json) = fmt::content_warning::open(data) {
+        return Some((Layer::ContentWarning, json));
     }
     if let Some((json, _)) = fmt::lenjson::open(data) {
         return Some((Layer::LenJson, json));

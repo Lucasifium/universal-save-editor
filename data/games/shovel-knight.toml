@@ -9,7 +9,7 @@ tiles = [
 ]
 
 [[sections]]
-title = "Slot 1"
+title = "Save slot 1"
 rows = [
     ["Name", "/m_rPlayerName_1"],
     ["Gold", "/uPlayerMoney_1"],
@@ -19,7 +19,7 @@ rows = [
 ]
 
 [[sections]]
-title = "Slot 2"
+title = "Save slot 2"
 rows = [
     ["Name", "/m_rPlayerName_2"],
     ["Gold", "/uPlayerMoney_2"],
@@ -29,7 +29,7 @@ rows = [
 ]
 
 [[sections]]
-title = "Slot 3"
+title = "Save slot 3"
 rows = [
     ["Name", "/m_rPlayerName_3"],
     ["Gold", "/uPlayerMoney_3"],
@@ -39,7 +39,7 @@ rows = [
 ]
 
 [[sections]]
-title = "Slot 4"
+title = "Save slot 4"
 rows = [
     ["Name", "/m_rPlayerName_4"],
     ["Gold", "/uPlayerMoney_4"],
@@ -49,7 +49,7 @@ rows = [
 ]
 
 [[sections]]
-title = "Slot 5"
+title = "Save slot 5"
 rows = [
     ["Name", "/m_rPlayerName_5"],
     ["Gold", "/uPlayerMoney_5"],
@@ -59,7 +59,7 @@ rows = [
 ]
 
 [[sections]]
-title = "Slot 6"
+title = "Save slot 6"
 rows = [
     ["Name", "/m_rPlayerName_6"],
     ["Gold", "/uPlayerMoney_6"],
@@ -69,7 +69,7 @@ rows = [
 ]
 
 [[sections]]
-title = "Slot 7"
+title = "Save slot 7"
 rows = [
     ["Name", "/m_rPlayerName_7"],
     ["Gold", "/uPlayerMoney_7"],
@@ -79,7 +79,7 @@ rows = [
 ]
 
 [[sections]]
-title = "Slot 8"
+title = "Save slot 8"
 rows = [
     ["Name", "/m_rPlayerName_8"],
     ["Gold", "/uPlayerMoney_8"],
@@ -89,7 +89,7 @@ rows = [
 ]
 
 [[sections]]
-title = "Slot 9"
+title = "Save slot 9"
 rows = [
     ["Name", "/m_rPlayerName_9"],
     ["Gold", "/uPlayerMoney_9"],
@@ -99,7 +99,7 @@ rows = [
 ]
 
 [[sections]]
-title = "Slot 10"
+title = "Save slot 10"
 rows = [
     ["Name", "/m_rPlayerName_10"],
     ["Gold", "/uPlayerMoney_10"],

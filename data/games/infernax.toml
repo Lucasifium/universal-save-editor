@@ -1,11 +1,11 @@
 name = "Infernax"
 tab = "Slots"
 accent = [190, 40, 40]
-markers = ["/game0/metaPerso/xp", "/game0/metaStoryProgress"]
+markers = ["/metaInfernoPower/bestiary", "/metaGameWizardGroup/zelda2"]
 subtitle = 'infernax.666 from AppData\LocalLow\Berzerk Studio\Infernax. For each save slot: money, experience, power, life and magic levels, lives, keys and morality. Close the game first.'
 
 [[sections]]
-title = "Slot 1"
+title = "Save slot 1"
 rows = [
     ["Money", "/game0/metaPerso/money"],
     ["Experience", "/game0/metaPerso/xp"],
@@ -21,7 +21,7 @@ rows = [
 ]
 
 [[sections]]
-title = "Slot 2"
+title = "Save slot 2"
 rows = [
     ["Money", "/game1/metaPerso/money"],
     ["Experience", "/game1/metaPerso/xp"],
@@ -37,7 +37,7 @@ rows = [
 ]
 
 [[sections]]
-title = "Slot 3"
+title = "Save slot 3"
 rows = [
     ["Money", "/game2/metaPerso/money"],
     ["Experience", "/game2/metaPerso/xp"],

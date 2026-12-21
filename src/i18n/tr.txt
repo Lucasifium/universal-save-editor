@@ -752,7 +752,7 @@ Search the drives again
 %USERPROFILE%\\AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and the Impossible Lair
 = %USERPROFILE%\AppData\LocalLow\Playtonic Ltd\Yooka-Laylee and the Impossible Lair
 
-0.save (1, 2) from Steam\\userdata\\<account>\\334940\\remote, or AppData\\Roaming\\Villa Gorilla\\Yoku's Island Express. Fruit, collected totals and what you carry. Close the game first.
+0.save (1, 2) from Steam\\userdata\\<account>\\334940\\remote, or AppData\\Roaming\\Villa Gorilla\\Yoku's Island Express. Fruit and the collected totals. Close the game first.
 = Steam\userdata\<account>\334940\remote ya da AppData\Roaming\Villa Gorilla\Yoku's Island Express içindeki 0.save (1, 2). Meyveler ve toplananların toplamları. Önce oyunu kapat.
 
 A .sav file from AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves. The world's difficulty settings, and the health and inventory of the first player. The drillship's storage stays in the Tree. Close the game first.
@@ -953,8 +953,8 @@ Game screen: experience, skill points, sanity, potions and the level of every bl
 Game screen: fruit and the collected totals
 = Oyun ekranı: meyveler ve toplananların toplamları
 
-Game screen: gold and the health and magic upgrades of every save slot, and the Showdown gems
-= Oyun ekranı: her slotun altını, can ve büyü yükseltmeleri ve Showdown mücevherleri
+Game screen: gold and the health and magic upgrades of the first ten save slots, and the Showdown gems
+= Oyun ekranı: ilk on slotun altını, can ve büyü yükseltmeleri ve Showdown mücevherleri
 
 Game screen: gold, and the level, experience and skill points of every monster you keep
 = Oyun ekranı: altın ve sahip olduğun her canavarın seviyesi, deneyimi ve yetenek puanları
@@ -1256,9 +1256,6 @@ Shroomer
 Six-month lease
 = Altı aylık kira
 
-Slot 10
-= Slot 10
-
 Slugs exploded
 = Patlatılan sümüklü böcekler
 
@@ -1364,7 +1361,7 @@ Withered Foxy
 Withered Freddy
 = Withered Freddy
 
-fnafw1 (2, 3) from AppData\\Roaming\\MMFApplications. Faz Tokens and the level of every character you have. Close the game first.
+fnafw1 (2, 3) from AppData\\Roaming\\MMFApplications. Faz Tokens and the level of every character. Close the game first.
 = AppData\Roaming\MMFApplications içindeki fnafw1 (2, 3). Faz Tokens ve her karakterin seviyesi. Önce oyunu kapat.
 
 infernax.666 from AppData\\LocalLow\\Berzerk Studio\\Infernax. For each save slot: money, experience, power, life and magic levels, lives, keys and morality. Close the game first.
@@ -1386,12 +1383,12 @@ save_file1.dat (one file per slot) from Documents\\Cat Quest II. Level, experien
 = Documents\Cat Quest II içindeki save_file1.dat (slot başına bir dosya). Seviye, deneyim, altın, New Game+ ve iki kahramanın üzerindeki ekipman ile büyülerin seviyeleri. Önce oyunu kapat.
 
 savedata.bin from AppData\\Roaming\\Yacht Club Games\\Shovel Knight. Gold and the health and magic upgrades of the first ten save slots, and the gems of Shovel Knight Showdown. Close the game first.
-= AppData\Roaming\Yacht Club Games\Shovel Knight içindeki savedata.bin. Her slotun altını, can ve büyü yükseltmeleri ve Showdown mücevherleri. Önce oyunu kapat.
+= AppData\Roaming\Yacht Club Games\Shovel Knight içindeki savedata.bin. Ilk on slotun altını, can ve büyü yükseltmeleri ve Showdown mücevherleri. Önce oyunu kapat.
 
 sg_<company>.json from Saved Games\\Startup Company. Cash, experience, research points and the components and modules in stock. Close the game first.
 = Saved Games\Startup Company içindeki sg_<company>.json. Para, deneyim, araştırma puanları ve stoktaki tüm bileşenler ile modüller. Önce oyunu kapat.
 
-slot-patch-0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and the Impossible Lair. Quills, T.W.I.T. Coins, tonic ingredients and play time. Close the game first.
+slot-patch-0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and the Impossible Lair. Quills, T.W.I.T. Coins, butterflies and tonic ingredients. Close the game first.
 = AppData\LocalLow\Playtonic Ltd\Yooka-Laylee and the Impossible Lair içindeki slot-patch-0.dat (1, 2). Tüyler, T.W.I.T. Coins, kelebekler ve tonik malzemeleri. Önce oyunu kapat.
 
 slot0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee. Unspent Pagies, the quills already paid to Trowzer, and the health, energy and play coin totals. What you collected in each world stays in the Tree. Close the game first.
@@ -1399,6 +1396,389 @@ slot0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee. Unspent Pa
 
 slot1.sav (one file per slot) from AppData\\Local\\MomodoraRUtM. Munny, health and maximum health. Items are kept as numbers and stay in the Tree. Close the game first.
 = AppData\Local\MomodoraRUtM içindeki slot1.sav (slot başına bir dosya). Munny, can ve azami can. Eşyalar numara olarak saklanır ve Ağaç sekmesinde kalır. Önce oyunu kapat.
+
+Save slot 4
+= Kayıt slotu 4
+
+Save slot 5
+= Kayıt slotu 5
+
+Save slot 6
+= Kayıt slotu 6
+
+Save slot 7
+= Kayıt slotu 7
+
+Save slot 8
+= Kayıt slotu 8
+
+Save slot 9
+= Kayıt slotu 9
+
+Save slot 10
+= Kayıt slotu 10
+
+# data/games (2025 and 2026 games)
+
+Game screen: credits, skill points, upgrade components and skills of every character
+= Oyun ekranı: her karakterin kredileri, beceri puanları, geliştirme parçaları ve becerileri
+
+Game screen: every player's health, hunger, thirst and carried items, and the world's hunger, thirst and stamina rates
+= Oyun ekranı: her oyuncunun sağlığı, açlığı, susuzluğu ve eşyaları ile dünyanın açlık, susuzluk ve dayanıklılık hızları
+
+Game screen: money, level, bait, rod upgrades, the camp loan, quests and the fishing journal
+= Oyun ekranı: para, seviye, yemler, olta geliştirmeleri, kamp borcu, görevler ve balıkçılık günlüğü
+
+Game screen: research points, ammo and the items in the backpack
+= Oyun ekranı: araştırma puanları, cephane ve sırt çantasındaki eşyalar
+
+Game screen: the crew's money, the day and the views counted towards the quota
+= Oyun ekranı: ekibin parası, gün ve kotaya sayılan izlenmeler
+
+SaveProfiles.sav from %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Credits, skill points, upgrade components and skills of every character. Each skill goes up to 20. Close the game first.
+= %LOCALAPPDATA%\TheAscent\Saved\SaveGames içindeki SaveProfiles.sav. Her karakterin kredileri, beceri puanları, geliştirme parçaları ve becerileri. Her beceri en fazla 20 olur. Önce oyunu kapatın.
+
+Basic components
+= Temel parçalar
+
+Advanced components
+= Gelişmiş parçalar
+
+Superior components
+= Üstün parçalar
+
+Critical hits
+= Kritik vuruşlar
+
+Weapon swap
+= Silah değiştirme
+
+Less spread
+= Daha az saçılma
+
+Nimbleness
+= Çeviklik
+
+More skills
+= Diğer beceriler
+
+Tactical recharge
+= Taktik şarjı
+
+webfishing_save_slot_0.sav from %APPDATA%\Godot\app_userdata\webfishing_2_newver. Money, level, bait, rod upgrades, the camp loan, the quests and the fishing journal. Close the game first.
+= %APPDATA%\Godot\app_userdata\webfishing_2_newver içindeki webfishing_save_slot_0.sav. Para, seviye, yemler, olta geliştirmeleri, kamp borcu, görevler ve balıkçılık günlüğü. Önce oyunu kapatın.
+
+Loan level
+= Borç seviyesi
+
+Loan left to pay
+= Kalan borç
+
+Rod upgrades
+= Olta geliştirmeleri
+
+Chance
+= Şans oranı
+
+Fishing buddy
+= Balıkçı dostu
+
+Bait capacity
+= Yem kapasitesi
+
+Worms
+= Solucanlar
+
+Crickets
+= Cırcır böcekleri
+
+Leeches
+= Sülükler
+
+Minnows
+= Küçük balıklar
+
+Squid
+= Kalamarlar
+
+Nautiluses
+= Notiluslar
+
+Gilded worms
+= Altın solucanlar
+
+Goal
+= Hedef
+
+Fishing journal
+= Balıkçılık günlüğü
+
+Caught
+= Yakalanan
+
+Record size (cm)
+= Rekor boy (cm)
+
+Save0.bin, Save1.bin or Save2.bin from AppData\LocalLow\Landfall Games\Content Warning\Saves. The crew's money, the day and the views counted towards the quota. Close the game first.
+= AppData\LocalLow\Landfall Games\Content Warning\Saves içindeki Save0.bin, Save1.bin veya Save2.bin. Ekibin parası, gün ve kotaya sayılan izlenmeler. Önce oyunu kapatın.
+
+Day of the current quota
+= Geçerli kotanın günü
+
+Views towards the quota
+= Kotaya sayılan izlenmeler
+
+<world name>.sav from %LOCALAPPDATA%\MISERY\Saved\SaveGames. Every player's health, hunger and thirst, how many of each item they carry (roubles too), and the world's hunger, thirst and stamina rates. A rate of 1 is normal. Players are numbered in the order they joined. Large worlds take a few seconds to open. Close the game first.
+= %LOCALAPPDATA%\MISERY\Saved\SaveGames içindeki <dünya adı>.sav. Her oyuncunun sağlığı, açlığı ve susuzluğu, taşıdığı eşya sayıları (rubleler dahil) ve dünyanın açlık, susuzluk ve dayanıklılık hızları. 1 normal hızdır. Oyuncular katılma sırasına göre numaralanır. Büyük dünyaların açılması birkaç saniye sürer. Önce oyunu kapatın.
+
+Hunger rate
+= Açlık hızı
+
+Thirst rate
+= Susuzluk hızı
+
+World rates
+= Dünya hızları
+
+Stamina drain rate
+= Dayanıklılık tüketimi
+
+Carried items
+= Taşınan eşyalar
+
+world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Research points, ammo and the items in your backpack. Close the game first.
+= %LOCALAPPDATA%\VoidTrain\Saved\SaveGames altındaki bir SaveSlot veya Autosave klasöründeki world.sav. Araştırma puanları, cephane ve sırt çantandaki eşyalar. Önce oyunu kapatın.
+
+Maps completed
+= Tamamlanan haritalar
+
+Rifle ammo
+= Tüfek cephanesi
+
+Spread ammo
+= Saçma cephanesi
+
+Hunter ammo
+= Av cephanesi
+
+Special ammo
+= Özel cephane
+
+HUB_Root_<date>.sav or an Autosave_….sav from %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames. Credits, Intel, the Den's limits, each operator's unspent focus points, bonds, spare gear and influence in every zone. In the gear lists, 1 means you own the item and 0 that it was used or sold. Close the game first.
+= %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames içindeki HUB_Root_<tarih>.sav ya da bir Autosave_….sav. Krediler, istihbarat, üssün sınırları, her ajanın harcanmamış odak puanları, bağlar, boştaki ekipman ve her bölgedeki etki. Ekipman listelerinde 1 eşyanın sende olduğunu, 0 ise kullanıldığını ya da satıldığını gösterir. Önce oyunu kapatın.
+
+Facility upgrade resource
+= Tesis yükseltme kaynağı
+
+Roster capacity
+= Kadro kapasitesi
+
+Field tasks per cycle
+= Döngü başına saha görevi
+
+Field tasks left this cycle
+= Bu döngüde kalan saha görevi
+
+Black Market refresh cost
+= Karaborsa yenileme ücreti
+
+Zone influence
+= Bölge etkisi
+
+Operators
+= Ajanlar
+
+Unspent focus points
+= Harcanmamış odak puanı
+
+Focus points spent
+= Harcanan odak puanı
+
+Bonds
+= Bağlar
+
+Level (-4 to 4)
+= Seviye (-4 ile 4)
+
+Cross-trainings available
+= Kullanılabilir ortak eğitim
+
+Utility items
+= Yardımcı eşyalar
+
+Weapon modifications
+= Silah modifikasyonları
+
+SaveGame.sav (or SaveGame_Checkpoint_StartOfDay.sav) from %LOCALAPPDATA%\Samson\Saved\SaveGames. Money, debt, skill points, painkillers, health and adrenaline. The skill branches and collectibles are shown only. Close the game first.
+= %LOCALAPPDATA%\Samson\Saved\SaveGames içindeki SaveGame.sav (ya da SaveGame_Checkpoint_StartOfDay.sav). Para, borç, yetenek puanları, ağrı kesiciler, sağlık ve adrenalin. Yetenek dalları ve koleksiyon eşyaları yalnızca gösterilir. Önce oyunu kapatın.
+
+Samson
+= Samson
+
+Debt
+= Borç
+
+Painkillers
+= Ağrı kesiciler
+
+Adrenaline
+= Adrenalin
+
+Instinct
+= İçgüdü
+
+Aggression
+= Saldırganlık
+
+Collectibles found
+= Bulunan koleksiyon eşyaları
+
+Combat magazines
+= Dövüş dergileri
+
+Car magazines
+= Araba dergileri
+
+Sandwich boards
+= Reklam panoları
+
+quicksave.saveskirmish (or another .saveskirmish) from a folder in AppData\LocalLow\Unfrozen\HeroesOldenEra\users\<Steam id>\saves\singleplayer. Every side's resources, and the movement, mana, experience and army of side 1's heroes. Side 1 is the first row of Resources. Large maps take a few seconds to open. Close the game first.
+= AppData\LocalLow\Unfrozen\HeroesOldenEra\users\<Steam ID>\saves\singleplayer içindeki bir klasörden quicksave.saveskirmish (ya da başka bir .saveskirmish). Her tarafın kaynakları ve 1. tarafın kahramanlarının hareketi, manası, deneyimi ve ordusu. 1. taraf, kaynakların ilk satırıdır. Büyük haritaların açılması birkaç saniye sürer. Önce oyunu kapatın.
+
+Alchemical dust
+= Simya tozu
+
+Side 1's heroes
+= 1. tarafın kahramanları
+
+Side 1's armies
+= 1. tarafın orduları
+
+9KingsSettings.json from AppData\LocalLow\SadSocket\9Kings. The experience of every king, which kings and challenges are unlocked, and the extra game modes. Level 99 takes 727,850 experience. Close the game first.
+= AppData\LocalLow\SadSocket\9Kings içindeki 9KingsSettings.json. Her kralın deneyimi, hangi kralların ve meydan okumaların açık olduğu ve ek oyun modları. 99. seviye için 727.850 deneyim gerekir. Önce oyunu kapatın.
+
+Kings
+= Krallar
+
+Runs won
+= Kazanılan turlar
+
+Game modes
+= Oyun modları
+
+Quest mode unlocked
+= Görev modu açık
+
+Multiplayer unlocked
+= Çok oyunculu açık
+
+Perfect wins
+= Kusursuz zaferler
+
+Profile_1.survival from AppData\LocalLow\Pine Creek Games\Winter Burrow. Skill points, money, friendships, and how many of each item you carry or keep in chests. Close the game first.
+= AppData\LocalLow\Pine Creek Games\Winter Burrow içindeki Profile_1.survival. Yetenek puanları, para, dostluklar ve yanında taşıdığın ya da sandıklarda tuttuğun her eşyanın sayısı. Önce oyunu kapatın.
+
+Your mouse
+= Faren
+
+Challenge mode
+= Meydan okuma modu
+
+Friendship level
+= Dostluk seviyesi
+
+Chests and storage
+= Sandıklar ve depolar
+
+Sulfur_SaveSlot_1.sss from AppData\LocalLow\Perfect Random\Sulfur. SulfCoins and every kind of ammo you carry, plus the hardcore and cheat flags. Close the game first.
+= AppData\LocalLow\Perfect Random\Sulfur içindeki Sulfur_SaveSlot_1.sss. SulfCoins ve taşıdığın her tür mermi, ayrıca hardcore ve hile işaretleri. Önce oyunu kapatın.
+
+Hardcore run is over
+= Hardcore tur bitti
+
+Cheats were used
+= Hile kullanıldı
+
+Close the game first. The load menu keeps showing the old amounts until the game saves again.
+= Önce oyunu kapatın. Yükleme menüsü, oyun yeniden kaydedene kadar eski değerleri gösterir.
+
+Close the game first. Gear an operator is wearing is left out of the lists.
+= Önce oyunu kapatın. Bir ajanın taktığı ekipman listelerde yer almaz.
+
+Game screen: credits, Intel, roster and field task limits, operators' focus points, bonds, spare gear and the influence in every zone
+= Oyun ekranı: krediler, istihbarat, kadro ve saha görevi sınırları, ajanların odak puanları, bağlar, boştaki ekipman ve her bölgedeki etki
+
+Game screen: money, debt, skill points, painkillers, health and adrenaline
+= Oyun ekranı: para, borç, yetenek puanları, ağrı kesiciler, sağlık ve adrenalin
+
+Game screen: every side's resources, and the movement, mana, experience and armies of side 1's heroes
+= Oyun ekranı: her tarafın kaynakları ve 1. tarafın kahramanlarının hareketi, manası, deneyimi ve orduları
+
+Game screen: each king's experience, the unlocked kings and challenges, and the extra game modes
+= Oyun ekranı: her kralın deneyimi, açık krallar ve meydan okumalar ve ek oyun modları
+
+Game screen: skill points, money, friendships and the items in the backpack and chests
+= Oyun ekranı: yetenek puanları, para, dostluklar ve sırt çantasıyla sandıklardaki eşyalar
+
+Game screen: SulfCoins, every kind of ammo carried, and the hardcore and cheat flags
+= Oyun ekranı: SulfCoins, taşınan her tür mermi ve hardcore ile hile işaretleri
+
+9mm ammo
+= 9 mm mermi
+
+12 gauge shells
+= 12 kalibre fişek
+
+.50 BMG ammo
+= .50 BMG mermi
+
+5.56 ammo
+= 5.56 mermi
+
+7.62 ammo
+= 7.62 mermi
+
+Energy cells
+= Enerji hücreleri
+
+SulfCoins
+= SulfCoins
+
+Zone Aurek
+= Aurek Bölgesi
+
+Zone Besh
+= Besh Bölgesi
+
+Zone Cresh
+= Cresh Bölgesi
+
+Zone Dorn
+= Dorn Bölgesi
+
+Zone Esk
+= Esk Bölgesi
+
+Zone Forn
+= Forn Bölgesi
+
+Zone Grek
+= Grek Bölgesi
+
+Zone Herf
+= Herf Bölgesi
+
+Zone Isk
+= Isk Bölgesi
+
+Zone Jenth
+= Jenth Bölgesi
+
+Zone Krill
+= Krill Bölgesi
+
+Zone Leth
+= Leth Bölgesi
 
 # src/fmt/bethesda.rs, src/game_ui/dashboards.rs
 
@@ -1413,6 +1793,7 @@ Gold and the number of each carried item can be changed. Skills can't be changed
 
 A perk can be raised to its top rank. This uses no perk points, and ranks can't be taken away. Skill and perk requirements aren't checked. Vampire Lord and werewolf perks aren't listed.
 = Bir avantaj en yüksek derecesine kadar yükseltilebilir. Bu, avantaj puanı harcamaz ve dereceler geri alınamaz. Beceri ve avantaj koşulları denetlenmez. Vampir Lordu ve kurt adam avantajları listelenmez.
+
 Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
 = Para, sosyal nitelikler, sırdaş rütbeleri, eşyalar, Joker'in Persona'ları ve rehber ile her Phantom Thief'in seviyesi, istatistikleri ve yetenekleri.
 
@@ -1614,6 +1995,7 @@ Plated
 
 Powered
 = Güçlendirilmiş
+
 # src/game_ui/simple/specs/part_02.rs
 
 A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.

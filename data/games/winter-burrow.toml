@@ -1,0 +1,182 @@
+name = "Winter Burrow"
+tab = "Burrow"
+accent = [120, 150, 180]
+kind = ".NET BinaryFormatter (PlayerData)"
+markers = ["/currentPlayerSkillPoints", "/moneyDataDictionary", "/gifting_Data"]
+subtitle = '''Profile_1.survival from AppData\LocalLow\Pine Creek Games\Winter Burrow. Skill points, money, friendships, and how many of each item you carry or keep in chests. Close the game first.'''
+tiles = [
+    ["Level", "/currentPlayerLevel"],
+    ["Skill points", "/currentPlayerSkillPoints"],
+    ["Money", "/moneyDataDictionary/player_0"],
+]
+
+[[sections]]
+title = "Your mouse"
+rows = [
+    ["Skill points", "/currentPlayerSkillPoints"],
+    ["Level", "/currentPlayerLevel"],
+    ["Experience", "/currentPlayerXP"],
+    ["Money", "/moneyDataDictionary/player_0"],
+    ["Challenge mode", "/difficultyMode_Challenge"],
+]
+
+[[tables]]
+title = "Friendships"
+path = "/gifting_Data"
+cols = [
+    ["Friendship level", "/friendshipLevelWithPlayer"],
+]
+
+[[tables]]
+title = "Backpack"
+path = "/inventories/player_0/items"
+name = ["/item_id"]
+cols = [
+    ["Count", "/quantity"],
+]
+names = [
+    ["acorn", "Acorn"],
+    ["AcornBiscuit", "Acorn biscuit"],
+    ["antMeat", "Ant meat"],
+    ["toolLanternBasic", "Basic lantern"],
+    ["plankBeech", "Beech plank"],
+    ["beechnut", "Beechnut"],
+    ["BeechNutBiscuit", "Beechnut biscuit"],
+    ["birchwood", "Birchwood"],
+    ["BlackTea", "Black tea"],
+    ["blackberry", "Blackberry"],
+    ["BlackberryPie", "Blackberry pie"],
+    ["blueberry", "Blueberry"],
+    ["BlueberryPie", "Blueberry pie"],
+    ["craftable_Campfire", "Campfire"],
+    ["craftable_CampfireKindle1", "Campfire kindling 1"],
+    ["craftable_CampfireKindle2", "Campfire kindling 2"],
+    ["chantarelle", "Chanterelle"],
+    ["CommonHealingPaste", "Common healing paste"],
+    ["commonHerbs", "Common herbs"],
+    ["ElderTea", "Elder tea"],
+    ["elderberry", "Elderberry"],
+    ["flint", "Flint"],
+    ["equipmentFlintAxe", "Flint axe"],
+    ["equipmentFlintPickaxe", "Flint pickaxe"],
+    ["equipmenFlintShovel", "Flint shovel"],
+    ["garlicparachute", "Garlic parachute"],
+    ["gatherersBag", "Gatherer's bag"],
+    ["granitePebble", "Granite pebble"],
+    ["grassfiber", "Grass fibre"],
+    ["hazelnut", "Hazelnut"],
+    ["HazelnutBiscuit", "Hazelnut biscuit"],
+    ["HealingTea", "Healing tea"],
+    ["hikersBag", "Hiker's bag"],
+    ["LeafBeetleMeat", "Leaf beetle meat"],
+    ["log", "Log"],
+    ["MeatyPie", "Meaty pie"],
+    ["MushroomStew", "Mushroom stew"],
+    ["oakwood", "Oakwood"],
+    ["pebble", "Pebble"],
+    ["plankPine", "Pine plank"],
+    ["pineSeed", "Pine seed"],
+    ["PineSeedBiscuit", "Pine seed biscuit"],
+    ["pineShoots", "Pine shoots"],
+    ["pinewood", "Pinewood"],
+    ["RareHealingPaste", "Rare healing paste"],
+    ["RoastedAnt", "Roasted ant"],
+    ["RoastedBrittle", "Roasted brittlegill"],
+    ["RoastedSpider", "Roasted spider"],
+    ["RoastedWoodBeetle", "Roasted wood beetle"],
+    ["rope", "Rope"],
+    ["rowanberry", "Rowanberry"],
+    ["RowanberryPie", "Rowanberry pie"],
+    ["shrimpmushroom", "Shrimp mushroom"],
+    ["shrimpMushroomSeed", "Shrimp mushroom seed"],
+    ["clothingSilk_Hat", "Silk hat"],
+    ["silkthread", "Silk thread"],
+    ["clothingSilk_Pants", "Silk trousers"],
+    ["clothingSilk_Vest", "Silk vest"],
+    ["strollingBag", "Strolling bag"],
+    ["travellersBag", "Traveller's bag"],
+    ["twig", "Twig"],
+    ["warmShoes", "Warm shoes"],
+    ["WildJam", "Wild jam"],
+    ["clothingWoolen_hat", "Woollen hat"],
+    ["clothingWoolen_sweater", "Woollen sweater"],
+    ["clothingWoolen_trousers", "Woollen trousers"],
+    ["yellowBrittlegill", "Yellow brittlegill"],
+]
+
+[[tables]]
+title = "Chests and storage"
+path = "/inventories/*!player_/items"
+name = ["/item_id"]
+cols = [
+    ["Count", "/quantity"],
+]
+names = [
+    ["acorn", "Acorn"],
+    ["AcornBiscuit", "Acorn biscuit"],
+    ["antMeat", "Ant meat"],
+    ["toolLanternBasic", "Basic lantern"],
+    ["plankBeech", "Beech plank"],
+    ["beechnut", "Beechnut"],
+    ["BeechNutBiscuit", "Beechnut biscuit"],
+    ["birchwood", "Birchwood"],
+    ["BlackTea", "Black tea"],
+    ["blackberry", "Blackberry"],
+    ["BlackberryPie", "Blackberry pie"],
+    ["blueberry", "Blueberry"],
+    ["BlueberryPie", "Blueberry pie"],
+    ["craftable_Campfire", "Campfire"],
+    ["craftable_CampfireKindle1", "Campfire kindling 1"],
+    ["craftable_CampfireKindle2", "Campfire kindling 2"],
+    ["chantarelle", "Chanterelle"],
+    ["CommonHealingPaste", "Common healing paste"],
+    ["commonHerbs", "Common herbs"],
+    ["ElderTea", "Elder tea"],
+    ["elderberry", "Elderberry"],
+    ["flint", "Flint"],
+    ["equipmentFlintAxe", "Flint axe"],
+    ["equipmentFlintPickaxe", "Flint pickaxe"],
+    ["equipmenFlintShovel", "Flint shovel"],
+    ["garlicparachute", "Garlic parachute"],
+    ["gatherersBag", "Gatherer's bag"],
+    ["granitePebble", "Granite pebble"],
+    ["grassfiber", "Grass fibre"],
+    ["hazelnut", "Hazelnut"],
+    ["HazelnutBiscuit", "Hazelnut biscuit"],
+    ["HealingTea", "Healing tea"],
+    ["hikersBag", "Hiker's bag"],
+    ["LeafBeetleMeat", "Leaf beetle meat"],
+    ["log", "Log"],
+    ["MeatyPie", "Meaty pie"],
+    ["MushroomStew", "Mushroom stew"],
+    ["oakwood", "Oakwood"],
+    ["pebble", "Pebble"],
+    ["plankPine", "Pine plank"],
+    ["pineSeed", "Pine seed"],
+    ["PineSeedBiscuit", "Pine seed biscuit"],
+    ["pineShoots", "Pine shoots"],
+    ["pinewood", "Pinewood"],
+    ["RareHealingPaste", "Rare healing paste"],
+    ["RoastedAnt", "Roasted ant"],
+    ["RoastedBrittle", "Roasted brittlegill"],
+    ["RoastedSpider", "Roasted spider"],
+    ["RoastedWoodBeetle", "Roasted wood beetle"],
+    ["rope", "Rope"],
+    ["rowanberry", "Rowanberry"],
+    ["RowanberryPie", "Rowanberry pie"],
+    ["shrimpmushroom", "Shrimp mushroom"],
+    ["shrimpMushroomSeed", "Shrimp mushroom seed"],
+    ["clothingSilk_Hat", "Silk hat"],
+    ["silkthread", "Silk thread"],
+    ["clothingSilk_Pants", "Silk trousers"],
+    ["clothingSilk_Vest", "Silk vest"],
+    ["strollingBag", "Strolling bag"],
+    ["travellersBag", "Traveller's bag"],
+    ["twig", "Twig"],
+    ["warmShoes", "Warm shoes"],
+    ["WildJam", "Wild jam"],
+    ["clothingWoolen_hat", "Woollen hat"],
+    ["clothingWoolen_sweater", "Woollen sweater"],
+    ["clothingWoolen_trousers", "Woollen trousers"],
+    ["yellowBrittlegill", "Yellow brittlegill"],
+]

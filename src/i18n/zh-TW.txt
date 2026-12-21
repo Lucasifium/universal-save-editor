@@ -752,7 +752,7 @@ Search the drives again
 %USERPROFILE%\\AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and the Impossible Lair
 = %USERPROFILE%\AppData\LocalLow\Playtonic Ltd\Yooka-Laylee and the Impossible Lair
 
-0.save (1, 2) from Steam\\userdata\\<account>\\334940\\remote, or AppData\\Roaming\\Villa Gorilla\\Yoku's Island Express. Fruit, collected totals and what you carry. Close the game first.
+0.save (1, 2) from Steam\\userdata\\<account>\\334940\\remote, or AppData\\Roaming\\Villa Gorilla\\Yoku's Island Express. Fruit and the collected totals. Close the game first.
 = Steam\userdata\<account>\334940\remote或AppData\Roaming\Villa Gorilla\Yoku's Island Express 中的 0.save（1、2）。水果和收集總數。請先關閉遊戲。
 
 A .sav file from AppData\\LocalLow\\Volcanoid\\Volcanoids\\Saves. The world's difficulty settings, and the health and inventory of the first player. The drillship's storage stays in the Tree. Close the game first.
@@ -953,8 +953,8 @@ Game screen: experience, skill points, sanity, potions and the level of every bl
 Game screen: fruit and the collected totals
 = 遊戲畫面：水果和收集總數
 
-Game screen: gold and the health and magic upgrades of every save slot, and the Showdown gems
-= 遊戲畫面：每個存檔位的金幣、生命和魔力升級，以及 Showdown 寶石
+Game screen: gold and the health and magic upgrades of the first ten save slots, and the Showdown gems
+= 遊戲畫面：前十個存檔位的金幣、生命和魔力升級，以及 Showdown 寶石
 
 Game screen: gold, and the level, experience and skill points of every monster you keep
 = 遊戲畫面：金幣，以及你擁有的所有怪物的等級、經驗和技能點
@@ -1256,9 +1256,6 @@ Shroomer
 Six-month lease
 = 六個月租約
 
-Slot 10
-= 存檔位10
-
 Slugs exploded
 = 炸掉的蛞蝓
 
@@ -1364,7 +1361,7 @@ Withered Foxy
 Withered Freddy
 = Withered Freddy
 
-fnafw1 (2, 3) from AppData\\Roaming\\MMFApplications. Faz Tokens and the level of every character you have. Close the game first.
+fnafw1 (2, 3) from AppData\\Roaming\\MMFApplications. Faz Tokens and the level of every character. Close the game first.
 = AppData\Roaming\MMFApplications 中的 fnafw1（2、3）。Faz Tokens 和每個角色的等級。請先關閉遊戲。
 
 infernax.666 from AppData\\LocalLow\\Berzerk Studio\\Infernax. For each save slot: money, experience, power, life and magic levels, lives, keys and morality. Close the game first.
@@ -1386,12 +1383,12 @@ save_file1.dat (one file per slot) from Documents\\Cat Quest II. Level, experien
 = Documents\Cat Quest II 中的 save_file1.dat（每個存檔位一個檔案）。等級、經驗、金幣、New Game+，以及兩位主角所裝備的裝備和法術的等級。請先關閉遊戲。
 
 savedata.bin from AppData\\Roaming\\Yacht Club Games\\Shovel Knight. Gold and the health and magic upgrades of the first ten save slots, and the gems of Shovel Knight Showdown. Close the game first.
-= AppData\Roaming\Yacht Club Games\Shovel Knight 中的 savedata.bin。每個存檔位的金幣、生命和魔力升級，以及 Showdown 寶石。請先關閉遊戲。
+= AppData\Roaming\Yacht Club Games\Shovel Knight 中的 savedata.bin。前十個存檔位的金幣、生命和魔力升級，以及 Showdown 寶石。請先關閉遊戲。
 
 sg_<company>.json from Saved Games\\Startup Company. Cash, experience, research points and the components and modules in stock. Close the game first.
 = Saved Games\Startup Company 中的 sg_<company>.json。現金、經驗、研究點數以及庫存中的所有元件和模組。請先關閉遊戲。
 
-slot-patch-0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and the Impossible Lair. Quills, T.W.I.T. Coins, tonic ingredients and play time. Close the game first.
+slot-patch-0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee and the Impossible Lair. Quills, T.W.I.T. Coins, butterflies and tonic ingredients. Close the game first.
 = AppData\LocalLow\Playtonic Ltd\Yooka-Laylee and the Impossible Lair 中的 slot-patch-0.dat（1、2）。羽毛筆、T.W.I.T. Coins、蝴蝶和補劑原料。請先關閉遊戲。
 
 slot0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee. Unspent Pagies, the quills already paid to Trowzer, and the health, energy and play coin totals. What you collected in each world stays in the Tree. Close the game first.
@@ -1399,6 +1396,389 @@ slot0.dat (1, 2) from AppData\\LocalLow\\Playtonic Ltd\\Yooka-Laylee. Unspent Pa
 
 slot1.sav (one file per slot) from AppData\\Local\\MomodoraRUtM. Munny, health and maximum health. Items are kept as numbers and stay in the Tree. Close the game first.
 = AppData\Local\MomodoraRUtM 中的 slot1.sav（每個存檔位一個檔案）。Munny、生命值和最大生命值。物品以編號儲存，留在「樹狀」中。請先關閉遊戲。
+
+Save slot 4
+= 存檔位 4
+
+Save slot 5
+= 存檔位 5
+
+Save slot 6
+= 存檔位 6
+
+Save slot 7
+= 存檔位 7
+
+Save slot 8
+= 存檔位 8
+
+Save slot 9
+= 存檔位 9
+
+Save slot 10
+= 存檔位 10
+
+# data/games (2025 and 2026 games)
+
+Game screen: credits, skill points, upgrade components and skills of every character
+= 遊戲畫面：每個角色的信用點、技能點、升級組件和技能
+
+Game screen: every player's health, hunger, thirst and carried items, and the world's hunger, thirst and stamina rates
+= 遊戲畫面：每名玩家的生命、飢餓、口渴和攜帶物品，以及世界的飢餓、口渴和體力消耗速度
+
+Game screen: money, level, bait, rod upgrades, the camp loan, quests and the fishing journal
+= 遊戲畫面：金錢、等級、魚餌、釣竿升級、營地貸款、任務和釣魚圖鑑
+
+Game screen: research points, ammo and the items in the backpack
+= 遊戲畫面：研究點數、彈藥和背包中的物品
+
+Game screen: the crew's money, the day and the views counted towards the quota
+= 遊戲畫面：團隊的金錢、天數和計入指標的觀看次數
+
+SaveProfiles.sav from %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Credits, skill points, upgrade components and skills of every character. Each skill goes up to 20. Close the game first.
+= %LOCALAPPDATA%\TheAscent\Saved\SaveGames 中的 SaveProfiles.sav。可編輯每個角色的信用點、技能點、升級組件和技能。每項技能最高 20。請先關閉遊戲。
+
+Basic components
+= 基礎組件
+
+Advanced components
+= 高級組件
+
+Superior components
+= 卓越組件
+
+Critical hits
+= 爆擊
+
+Weapon swap
+= 武器切換
+
+Less spread
+= 降低散布
+
+Nimbleness
+= 靈巧
+
+More skills
+= 更多技能
+
+Tactical recharge
+= 戰術充能
+
+webfishing_save_slot_0.sav from %APPDATA%\Godot\app_userdata\webfishing_2_newver. Money, level, bait, rod upgrades, the camp loan, the quests and the fishing journal. Close the game first.
+= %APPDATA%\Godot\app_userdata\webfishing_2_newver 中的 webfishing_save_slot_0.sav。可編輯金錢、等級、魚餌、釣竿升級、營地貸款、任務和釣魚圖鑑。請先關閉遊戲。
+
+Loan level
+= 貸款階段
+
+Loan left to pay
+= 未還貸款
+
+Rod upgrades
+= 釣竿升級
+
+Chance
+= 機率
+
+Fishing buddy
+= 釣魚夥伴
+
+Bait capacity
+= 魚餌上限
+
+Worms
+= 蚯蚓
+
+Crickets
+= 蟋蟀
+
+Leeches
+= 水蛭
+
+Minnows
+= 小魚
+
+Squid
+= 魷魚
+
+Nautiluses
+= 鸚鵡螺
+
+Gilded worms
+= 鍍金蚯蚓
+
+Goal
+= 目標
+
+Fishing journal
+= 釣魚圖鑑
+
+Caught
+= 捕獲數
+
+Record size (cm)
+= 最大尺寸（公分）
+
+Save0.bin, Save1.bin or Save2.bin from AppData\LocalLow\Landfall Games\Content Warning\Saves. The crew's money, the day and the views counted towards the quota. Close the game first.
+= AppData\LocalLow\Landfall Games\Content Warning\Saves 中的 Save0.bin、Save1.bin 或 Save2.bin。可編輯團隊的金錢、天數和計入指標的觀看次數。請先關閉遊戲。
+
+Day of the current quota
+= 目前指標的第幾天
+
+Views towards the quota
+= 計入指標的觀看次數
+
+<world name>.sav from %LOCALAPPDATA%\MISERY\Saved\SaveGames. Every player's health, hunger and thirst, how many of each item they carry (roubles too), and the world's hunger, thirst and stamina rates. A rate of 1 is normal. Players are numbered in the order they joined. Large worlds take a few seconds to open. Close the game first.
+= %LOCALAPPDATA%\MISERY\Saved\SaveGames 中的 <世界名稱>.sav。可編輯每名玩家的生命、飢餓和口渴、攜帶的各種物品數量（包括盧布），以及世界的飢餓、口渴和體力消耗速度。速度 1 為正常。玩家按加入順序編號。大型世界需要幾秒鐘才能開啟。請先關閉遊戲。
+
+Hunger rate
+= 飢餓速度
+
+Thirst rate
+= 口渴速度
+
+World rates
+= 世界速度
+
+Stamina drain rate
+= 體力消耗速度
+
+Carried items
+= 攜帶物品
+
+world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Research points, ammo and the items in your backpack. Close the game first.
+= %LOCALAPPDATA%\VoidTrain\Saved\SaveGames 下 SaveSlot 或 Autosave 資料夾中的 world.sav。可編輯研究點數、彈藥和背包中的物品。請先關閉遊戲。
+
+Maps completed
+= 已完成地圖
+
+Rifle ammo
+= 步槍彈藥
+
+Spread ammo
+= 散射彈藥
+
+Hunter ammo
+= 獵用彈藥
+
+Special ammo
+= 特殊彈藥
+
+HUB_Root_<date>.sav or an Autosave_….sav from %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames. Credits, Intel, the Den's limits, each operator's unspent focus points, bonds, spare gear and influence in every zone. In the gear lists, 1 means you own the item and 0 that it was used or sold. Close the game first.
+= %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames 中的 HUB_Root_<日期>.sav 或 Autosave_….sav。可編輯信用點、情報、基地上限、每名隊員未使用的專注點、羈絆、閒置裝備以及各區域的影響力。在裝備清單中，1 表示擁有該物品，0 表示已使用或已出售。請先關閉遊戲。
+
+Facility upgrade resource
+= 設施升級資源
+
+Roster capacity
+= 隊員名額
+
+Field tasks per cycle
+= 每週期外勤任務數
+
+Field tasks left this cycle
+= 本週期剩餘外勤任務
+
+Black Market refresh cost
+= 黑市刷新費用
+
+Zone influence
+= 區域影響力
+
+Operators
+= 隊員
+
+Unspent focus points
+= 未使用專注點
+
+Focus points spent
+= 已用專注點
+
+Bonds
+= 羈絆
+
+Level (-4 to 4)
+= 等級（-4 至 4）
+
+Cross-trainings available
+= 可用聯合訓練
+
+Utility items
+= 輔助物品
+
+Weapon modifications
+= 武器改裝件
+
+SaveGame.sav (or SaveGame_Checkpoint_StartOfDay.sav) from %LOCALAPPDATA%\Samson\Saved\SaveGames. Money, debt, skill points, painkillers, health and adrenaline. The skill branches and collectibles are shown only. Close the game first.
+= %LOCALAPPDATA%\Samson\Saved\SaveGames 中的 SaveGame.sav（或 SaveGame_Checkpoint_StartOfDay.sav）。可編輯金錢、債務、技能點、止痛藥、生命值和腎上腺素。技能分支和收集品僅供檢視。請先關閉遊戲。
+
+Samson
+= 薩姆森
+
+Debt
+= 債務
+
+Painkillers
+= 止痛藥
+
+Adrenaline
+= 腎上腺素
+
+Instinct
+= 本能
+
+Aggression
+= 侵略性
+
+Collectibles found
+= 已找到的收集品
+
+Combat magazines
+= 格鬥雜誌
+
+Car magazines
+= 汽車雜誌
+
+Sandwich boards
+= 廣告夾板
+
+quicksave.saveskirmish (or another .saveskirmish) from a folder in AppData\LocalLow\Unfrozen\HeroesOldenEra\users\<Steam id>\saves\singleplayer. Every side's resources, and the movement, mana, experience and army of side 1's heroes. Side 1 is the first row of Resources. Large maps take a few seconds to open. Close the game first.
+= AppData\LocalLow\Unfrozen\HeroesOldenEra\users\<Steam ID>\saves\singleplayer 下某個資料夾中的 quicksave.saveskirmish（或其他 .saveskirmish）。可編輯每一方的資源，以及第 1 方英雄的移動力、法力、經驗值和軍隊。第 1 方是資源表的第一列。大地圖需要幾秒鐘才能開啟。請先關閉遊戲。
+
+Alchemical dust
+= 煉金粉塵
+
+Side 1's heroes
+= 第 1 方的英雄
+
+Side 1's armies
+= 第 1 方的軍隊
+
+9KingsSettings.json from AppData\LocalLow\SadSocket\9Kings. The experience of every king, which kings and challenges are unlocked, and the extra game modes. Level 99 takes 727,850 experience. Close the game first.
+= AppData\LocalLow\SadSocket\9Kings 中的 9KingsSettings.json。可編輯每位國王的經驗值、已解鎖的國王和挑戰，以及額外的遊戲模式。99 級需要 727,850 點經驗值。請先關閉遊戲。
+
+Kings
+= 國王
+
+Runs won
+= 獲勝局數
+
+Game modes
+= 遊戲模式
+
+Quest mode unlocked
+= 已解鎖任務模式
+
+Multiplayer unlocked
+= 已解鎖多人模式
+
+Perfect wins
+= 完美勝利
+
+Profile_1.survival from AppData\LocalLow\Pine Creek Games\Winter Burrow. Skill points, money, friendships, and how many of each item you carry or keep in chests. Close the game first.
+= AppData\LocalLow\Pine Creek Games\Winter Burrow 中的 Profile_1.survival。可編輯技能點、金錢、友誼，以及隨身攜帶和箱子裡每種物品的數量。請先關閉遊戲。
+
+Your mouse
+= 你的老鼠
+
+Challenge mode
+= 挑戰模式
+
+Friendship level
+= 友誼等級
+
+Chests and storage
+= 箱子和儲物處
+
+Sulfur_SaveSlot_1.sss from AppData\LocalLow\Perfect Random\Sulfur. SulfCoins and every kind of ammo you carry, plus the hardcore and cheat flags. Close the game first.
+= AppData\LocalLow\Perfect Random\Sulfur 中的 Sulfur_SaveSlot_1.sss。可編輯 SulfCoins 和隨身攜帶的各種彈藥，以及硬核和作弊標記。請先關閉遊戲。
+
+Hardcore run is over
+= 硬核局已結束
+
+Cheats were used
+= 使用過作弊
+
+Close the game first. The load menu keeps showing the old amounts until the game saves again.
+= 請先關閉遊戲。在遊戲再次儲存之前，讀取選單會顯示舊數值。
+
+Close the game first. Gear an operator is wearing is left out of the lists.
+= 請先關閉遊戲。隊員已裝備的物品不在清單中。
+
+Game screen: credits, Intel, roster and field task limits, operators' focus points, bonds, spare gear and the influence in every zone
+= 遊戲畫面：信用點、情報、隊員和外勤任務上限、隊員的專注點、羈絆、閒置裝備以及各區域的影響力
+
+Game screen: money, debt, skill points, painkillers, health and adrenaline
+= 遊戲畫面：金錢、債務、技能點、止痛藥、生命值和腎上腺素
+
+Game screen: every side's resources, and the movement, mana, experience and armies of side 1's heroes
+= 遊戲畫面：每一方的資源，以及第 1 方英雄的移動力、法力、經驗值和軍隊
+
+Game screen: each king's experience, the unlocked kings and challenges, and the extra game modes
+= 遊戲畫面：每位國王的經驗值、已解鎖的國王和挑戰，以及額外的遊戲模式
+
+Game screen: skill points, money, friendships and the items in the backpack and chests
+= 遊戲畫面：技能點、金錢、友誼，以及背包和箱子裡的物品
+
+Game screen: SulfCoins, every kind of ammo carried, and the hardcore and cheat flags
+= 遊戲畫面：SulfCoins、隨身攜帶的各種彈藥，以及硬核和作弊標記
+
+9mm ammo
+= 9 公釐彈藥
+
+12 gauge shells
+= 12 號霰彈
+
+.50 BMG ammo
+= .50 BMG 彈藥
+
+5.56 ammo
+= 5.56 彈藥
+
+7.62 ammo
+= 7.62 彈藥
+
+Energy cells
+= 能量電池
+
+SulfCoins
+= SulfCoins
+
+Zone Aurek
+= Aurek 區
+
+Zone Besh
+= Besh 區
+
+Zone Cresh
+= Cresh 區
+
+Zone Dorn
+= Dorn 區
+
+Zone Esk
+= Esk 區
+
+Zone Forn
+= Forn 區
+
+Zone Grek
+= Grek 區
+
+Zone Herf
+= Herf 區
+
+Zone Isk
+= Isk 區
+
+Zone Jenth
+= Jenth 區
+
+Zone Krill
+= Krill 區
+
+Zone Leth
+= Leth 區
 
 # src/fmt/bethesda.rs, src/game_ui/dashboards.rs
 
@@ -1413,6 +1793,7 @@ Gold and the number of each carried item can be changed. Skills can't be changed
 
 A perk can be raised to its top rank. This uses no perk points, and ranks can't be taken away. Skill and perk requirements aren't checked. Vampire Lord and werewolf perks aren't listed.
 = 特長可以提升到最高等級。不消耗特技點，等級也無法降低。不檢查技能和前置特長的要求。吸血鬼領主和狼人的特長不會列出。
+
 Money, social stats, Confidant ranks, items, Joker's Personas and the compendium, and the level, stats and skills of every Phantom Thief.
 = 金錢、社會能力、協力者等級、物品、Joker 的人格面具和人格面具全書，以及每位怪盜團成員的等級、屬性與技能。
 
@@ -1614,6 +1995,7 @@ Plated
 
 Powered
 = 動力
+
 # src/game_ui/simple/specs/part_02.rs
 
 A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.
