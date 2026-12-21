@@ -747,6 +747,137 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜索驱动器
 
+# src/game_ui/simple/specs/part_02.rs
+
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.
+= %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher 中的 .sav（第一部游戏）。读取界面上的 Newbucks 会一起更改。超过上限的能量会被游戏削减。先按名称为格子选择物品，再设置数量。选择“Empty slot”可清空格子。超过吸尘背包容量的数量可能会被游戏削减。在珀罗市场中，0 表示全价。
+
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\MonomiPark\\SlimeRancher2; the one ending in _0 is the newest of its slot. The load screen's newbucks are changed with yours. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Extra tanks and the water tank can be added but not taken away.
+= %USERPROFILE%\AppData\LocalLow\MonomiPark\SlimeRancher2 中的 .sav，以 _0 结尾的是该存档位最新的一个。读取界面上的 Newbucks 会一起更改。先按名称为格子选择物品，再设置数量。选择“Empty slot”可清空格子。额外储罐和水箱只能添加，不能移除。
+
+Refinery
+= 精炼厂
+
+Plort market
+= 珀罗市场
+
+Upgrade parts
+= 升级零件
+
+Silos and feeders
+= 筒仓和喂食器
+
+Corral upgrades
+= 畜栏升级
+
+Coop upgrades
+= 鸡舍升级
+
+Garden upgrades
+= 菜园升级
+
+Silo upgrades
+= 筒仓升级
+
+Raises every plort and Slime Science resource in the refinery to 999, the most it holds of each.
+= 将精炼厂中的每种珀罗和史莱姆科学资源提升到 999，即每种的存放上限。
+
+Rainbow Coins
+= 彩虹币
+
+Sprinkles
+= 彩糖
+
+Heart Module
+= 心脏模块
+
+Regenerator
+= 再生器
+
+Power Injector
+= 能量注入器
+
+Tank Booster
+= 储罐增幅器
+
+Extra Tank
+= 额外储罐
+
+Water Tank
+= 水箱
+
+Tank Guard
+= 储罐防护
+
+Dash Boots
+= 冲刺靴
+
+Pulse Wave
+= 脉冲波
+
+Resource Harvester
+= 资源采集器
+
+Golden Sureshot
+= 黄金神射
+
+Shadow Sureshot
+= 暗影神射
+
+Drone Archive Key
+= 无人机档案钥匙
+
+High Walls
+= 高墙
+
+Air Net
+= 空中网
+
+Solar Shield
+= 遮阳罩
+
+Music Box
+= 音乐盒
+
+Vitamizer
+= 维生素机
+
+Sprinkler
+= 洒水器
+
+Scareslime
+= 史莱姆稻草人
+
+Storage 2
+= 存储 2
+
+Storage 3
+= 存储 3
+
+Storage 4
+= 存储 4
+
+Improved Storage Capacity
+= 更大存储容量
+
+Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, the refinery, the plort market, and the items in the vacpack and ranch storage slots
+= 游戏界面：Newbucks（读取界面的副本会同步）、生命、能量、辐射和史莱姆钥匙、吸尘背包升级、精炼厂、珀罗市场，以及吸尘背包和牧场存储格子中的物品
+
+Game screen: newbucks and the other currencies, health and energy, the vacpack upgrades with their levels, upgrade parts, the refinery, the items in the vacpack and silos, and the upgrades of each corral, coop, garden and silo
+= 游戏界面：Newbucks 和其他货币、生命和能量、吸尘背包升级及其等级、升级零件、精炼厂、吸尘背包和筒仓中的物品，以及每个畜栏、鸡舍、菜园和筒仓的升级
+
+<date>_<slot>_<n>.sav (0 is the newest)
+= <date>_<slot>_<n>.sav（0 为最新）
+
+Sets how flooded the market is with each plort to 0. Prices drop again as you sell.
+= 将每种珀罗的市场饱和度设为 0。出售后价格会再次下降。
+
+Full price for all plorts
+= 所有珀罗恢复全价
+
+Every plort is at full price already.
+= 所有珀罗已经是全价。
+
 # src/game_ui/cult.rs
 
 Unknown ({0})
@@ -12434,9 +12565,6 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game an
 A .a7s save (Documents\\Anno 1800\\accounts\\<id>\\<profile>\\savegame). Coins are your company's money; the load screen's figure is changed with them. Other amounts of your company's storage are in the Tree, by GUID.
 = .a7s存档（Documents\Anno 1800\accounts\<id>\<profile>\savegame）。金币是贵公司的资金；载入界面显示的金额随之改变。公司仓库中的其他数量在树中按GUID列出。
 
-A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game; Slime Rancher 2 isn't read yet). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Vacpack slots take a game item id (the list shows the name); a slot with no item or no count is emptied, and counts above your tank's size may be cut back by the game.
-= %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher 中的.sav（第一部游戏；暂不支持读取Slime Rancher 2）。载入界面的newbucks随您的一同更改。超过最大值的能量会被游戏削减。吸尘背包栏位填入游戏的物品ID（列表会显示名称）；没有物品或数量的栏位会被清空，超过储罐容量的数量可能被游戏削减。
-
 A .savegame from Saved Games\\Tyranny (a zip; its MobileObjects.save is edited, the rest is kept). Money, camping supplies, and each character's experience, attributes, skill points and skills.
 = Saved Games\Tyranny中的.savegame（zip；编辑其中的MobileObjects.save，其余保持不变）。金钱、露营补给，以及每个角色的经验、属性、技能点和技能。
 
@@ -17716,6 +17844,9 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = 选择 (empty) 可移除你在此添加的物品。已装备或在快捷栏中的物品无法更换，武器等级也会保持在其允许的范围内。
+
+Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
+= 选择 (empty) 可移除物品。已装备或在快捷栏中的物品会保持不动，关键物品无法移除，武器等级也会保持在其允许的范围内。
 
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = 选择每只 Djinni 由谁持有：装备中、待命或无人持有。下次在 Djinn 菜单中更换 Djinn 时，游戏会根据装备中的 Djinn 计算职业和 Psynergy，所以读取存档后请打开 Djinn 菜单并重新设置一只。剧情赠送的 Djinn 不会在世界中标记为已收集：游戏可能会再次提供。
@@ -28256,9 +28387,6 @@ Game screen: munny, difficulty, magic levels, the ten party members' level, expe
 Game screen: name, gold, experience, play time, party members and the item, weapon and armor ids; the save's .NET BinaryFormatter data is opened and written back. Checked on public saves
 = 游戏界面：名称、金币、经验、游戏时间、队伍成员以及物品、武器和护甲的 ID；存档的 .NET BinaryFormatter 数据会被打开并写回。已在公开存档上检查
 
-Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, and the items in the vacpack's slots and the ranch's storage slots, changed in place. Checked on public saves of version 1.4; Slime Rancher 2 isn't read yet
-= 游戏界面：newbucks（读取画面中的副本会随之更新）、生命值、能量、辐射和史莱姆钥匙，就地修改。已在 1.4 版的公开存档上检查；暂不读取 Slime Rancher 2（吸尘背包升级，以及背包栏位和牧场储存栏位中的物品，就地修改）
-
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file
 = 游戏界面：nuggets、胜场、死亡次数和游戏局数，以及每个 agent、物品、特质和楼层的解锁状态及其花费。已在公开的解锁文件上检查
 
@@ -38244,9 +38372,6 @@ Vacpack slots
 Ranch storage slots
 = 牧场储存栏位
 
-Item id
-= 物品ID
-
 Skill cards
 = 技能卡
 
@@ -39437,8 +39562,8 @@ Storehouse
 Other gear
 = 其他装备
 
-Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited.
-= 物品、关键物品和存储列出你的物品（物品、材料、钥匙）：可更改物品或其数量（最多 999），或在末尾的空格中选一个物品来添加。武器、防具、护符和战灰只计数，不可编辑。
+Items, Key items and Storage list your goods; weapons, armor, talismans and Ashes of War have lists of their own. Change an item or its quantity, or pick an item for one of the empty slots at the end to add it. A quantity stops at the most the game lets you carry or store.
+= 物品、关键物品和存储列出你的物品；武器、防具、护符和战灰各有自己的列表。可更改物品或其数量，或在末尾的空格中选一个物品来添加。数量以游戏允许携带或存放的上限为止。
 
 Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
 = 等级由属性得出，HP、FP 和耐力在游戏加载时由属性计算。在游戏内存档之前，加载画面仍显示旧等级。保存前请关闭游戏。要选择其他角色栏位，请使用 工具 › 打开此压缩包中的其他文件。
@@ -40619,6 +40744,175 @@ This Pokémon isn't one of the main games', or this game changed it, so its leve
 
 Move {0}
 = 招式 {0}
+
+# src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
+
+Flask of Crimson Tears charges
+= 红露滴圣杯瓶次数
+
+Flask of Cerulean Tears charges
+= 蓝露滴圣杯瓶次数
+
+Flask upgrade level
+= 圣杯瓶强化等级
+
+Wondrous Physick, first tear
+= 灵药圣杯瓶，第一种露滴
+
+Wondrous Physick, second tear
+= 灵药圣杯瓶，第二种露滴
+
+Great Rune
+= 大卢恩
+
+Talisman Pouches
+= 护符皮袋
+
+Flasks and Great Rune
+= 圣杯瓶和大卢恩
+
+The two flasks share up to 14 charges and go up to +12.
+= 两种圣杯瓶合计最多 14 次，最高强化到 +12。
+
+Crystal Tears and Great Runes are picked from the ones you carry. A Great Rune shows here once it's restored at its Divine Tower, and its effect starts when you use a Rune Arc in the game.
+= 结晶露滴和大卢恩从你携带的当中选择。大卢恩在对应的神授塔恢复力量后会出现在这里，在游戏中使用卢恩弯弧后开始生效。
+
+Each Talisman Pouch opens one more talisman slot, up to three.
+= 每个护符皮袋多开一个护符栏位，最多三个。
+
+Bell bearings
+= 铃珠
+
+Hand in every bell bearing
+= 交出所有铃珠
+
+A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
+= 勾选的铃珠视为已交给圆桌厅堂的双胞胎老妪，她们会出售对应的商品。你仍携带的铃珠会留在物品中。
+
+Ash of War
+= 战灰
+
+# src/game_ui/crafting.rs (Elden Ring: Shadow of the Erdtree materials)
+
+Beast Horn
+= Beast Horn
+
+Black Pyrefly
+= Black Pyrefly
+
+Blessed Bone Shard
+= Blessed Bone Shard
+
+Congealed Putrescence
+= Congealed Putrescence
+
+Deep-Purple Lily
+= Deep-Purple Lily
+
+Dewgem
+= Dewgem
+
+Dragon's Calorbloom
+= Dragon's Calorbloom
+
+Ember of Messmer
+= Ember of Messmer
+
+Empyrean-Blood Burgeon
+= Empyrean-Blood Burgeon
+
+Finger Mimic
+= Finger Mimic
+
+Fly Mold
+= Fly Mold
+
+Frozen Maggot
+= Frozen Maggot
+
+Furnace Visage
+= Furnace Visage
+
+Gas Stone
+= Gas Stone
+
+Ghostflame Bloom
+= Ghostflame Bloom
+
+Glintslab Firefly
+= Glintslab Firefly
+
+Grave Cricket
+= Grave Cricket
+
+Grave Keeper's Brainpan
+= Grave Keeper's Brainpan
+
+Horn-Strewn Excrement
+= Horn-Strewn Excrement
+
+Knot Resin
+= Knot Resin
+
+Nailstone
+= Nailstone
+
+Nectarblood Burgeon
+= Nectarblood Burgeon
+
+Pearlescent Scale
+= Pearlescent Scale
+
+Rada Fruit
+= Rada Fruit
+
+Rauh Burrow
+= Rauh Burrow
+
+Red Fulgurbloom
+= Red Fulgurbloom
+
+Redflesh Mushroom
+= Redflesh Mushroom
+
+Roundrock
+= Roundrock
+
+Sanguine Amaryllis
+= Sanguine Amaryllis
+
+Scarlet Bud
+= Scarlet Bud
+
+Scorpion Liver
+= Scorpion Liver
+
+Shadow Sunflower
+= Shadow Sunflower
+
+Sharp Gravel Stone
+= Sharp Gravel Stone
+
+Spirit Calculus
+= Spirit Calculus
+
+Spiritgrave Stone
+= Spiritgrave Stone
+
+Swollen Grape
+= Swollen Grape
+
+Toxic Mossling
+= Toxic Mossling
+
+Whiteflesh Mushroom
+= Whiteflesh Mushroom
+
+Winter-Lantern Fly
+= Winter-Lantern Fly
+
+Yellow Fulgurbloom
+= Yellow Fulgurbloom
 
 Add an enchantment
 = 添加附魔

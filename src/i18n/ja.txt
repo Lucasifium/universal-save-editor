@@ -747,6 +747,137 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# src/game_ui/simple/specs/part_02.rs
+
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.
+= %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher にある .sav（最初の作品）。ロード画面のニューバックスも一緒に変わります。最大値を超えたエネルギーはゲームが減らします。スロットのアイテムを名前で選んでから、数を入力してください。「Empty slot」を選ぶとスロットが空になります。タンクの容量を超えた数はゲームが減らすことがあります。プロート市場では 0 で満額になります。
+
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\MonomiPark\\SlimeRancher2; the one ending in _0 is the newest of its slot. The load screen's newbucks are changed with yours. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Extra tanks and the water tank can be added but not taken away.
+= %USERPROFILE%\AppData\LocalLow\MonomiPark\SlimeRancher2 にある .sav。末尾が _0 のものがそのスロットの最新です。ロード画面のニューバックスも一緒に変わります。スロットのアイテムを名前で選んでから、数を入力してください。「Empty slot」を選ぶとスロットが空になります。追加タンクと水タンクは増やせますが、外すことはできません。
+
+Refinery
+= 精製所
+
+Plort market
+= プロート市場
+
+Upgrade parts
+= アップグレード部品
+
+Silos and feeders
+= サイロと給餌器
+
+Corral upgrades
+= 囲いのアップグレード
+
+Coop upgrades
+= 鶏小屋のアップグレード
+
+Garden upgrades
+= 菜園のアップグレード
+
+Silo upgrades
+= サイロのアップグレード
+
+Raises every plort and Slime Science resource in the refinery to 999, the most it holds of each.
+= 精製所のすべてのプロートとスライム科学の資源を、入る上限の 999 にします。
+
+Rainbow Coins
+= レインボーコイン
+
+Sprinkles
+= スプリンクル
+
+Heart Module
+= ハートモジュール
+
+Regenerator
+= リジェネレーター
+
+Power Injector
+= パワーインジェクター
+
+Tank Booster
+= タンクブースター
+
+Extra Tank
+= 追加タンク
+
+Water Tank
+= 水タンク
+
+Tank Guard
+= タンクガード
+
+Dash Boots
+= ダッシュブーツ
+
+Pulse Wave
+= パルスウェーブ
+
+Resource Harvester
+= 資源ハーベスター
+
+Golden Sureshot
+= ゴールデンシュアショット
+
+Shadow Sureshot
+= シャドウシュアショット
+
+Drone Archive Key
+= ドローンアーカイブの鍵
+
+High Walls
+= 高い壁
+
+Air Net
+= エアネット
+
+Solar Shield
+= 日よけシールド
+
+Music Box
+= オルゴール
+
+Vitamizer
+= ビタマイザー
+
+Sprinkler
+= 散水機
+
+Scareslime
+= スライムかかし
+
+Storage 2
+= 倉庫 2
+
+Storage 3
+= 倉庫 3
+
+Storage 4
+= 倉庫 4
+
+Improved Storage Capacity
+= 倉庫容量アップ
+
+Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, the refinery, the plort market, and the items in the vacpack and ranch storage slots
+= ゲーム画面：ニューバックス（ロード画面の表示も変わります）、体力、エネルギー、放射線、スライムキー、バキュームのアップグレード、精製所、プロート市場、バキュームと牧場の倉庫スロットのアイテム
+
+Game screen: newbucks and the other currencies, health and energy, the vacpack upgrades with their levels, upgrade parts, the refinery, the items in the vacpack and silos, and the upgrades of each corral, coop, garden and silo
+= ゲーム画面：ニューバックスとその他の通貨、体力とエネルギー、バキュームのアップグレードとそのレベル、アップグレード部品、精製所、バキュームとサイロのアイテム、囲い・鶏小屋・菜園・サイロごとのアップグレード
+
+<date>_<slot>_<n>.sav (0 is the newest)
+= <date>_<slot>_<n>.sav（0 が最新）
+
+Sets how flooded the market is with each plort to 0. Prices drop again as you sell.
+= 各プロートの市場の飽和度を 0 にします。売ると価格はまた下がります。
+
+Full price for all plorts
+= すべてのプロートを満額に
+
+Every plort is at full price already.
+= すべてのプロートはすでに満額です。
+
 # src/game_ui/cult.rs
 
 Unknown ({0})
@@ -12463,9 +12594,6 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game an
 A .a7s save (Documents\\Anno 1800\\accounts\\<id>\\<profile>\\savegame). Coins are your company's money; the load screen's figure is changed with them. Other amounts of your company's storage are in the Tree, by GUID.
 = .a7sセーブ（Documents\Anno 1800\accounts\<id>\<profile>\savegame）。コインは会社のお金で、ロード画面の金額もこれで変わります。会社の倉庫にあるその他の数量はツリーにGUIDごとに表示されます。
 
-A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game; Slime Rancher 2 isn't read yet). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Vacpack slots take a game item id (the list shows the name); a slot with no item or no count is emptied, and counts above your tank's size may be cut back by the game.
-= %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher 内の.sav（初代ゲーム。Slime Rancher 2にはまだ対応していません）。ロード画面のnewbucksはあなたのnewbucksと一緒に変わります。最大値を超えたエネルギーはゲームにより引き下げられます。バキュームの枠にはゲームのアイテムIDを入れます（一覧に名前が表示されます）。アイテムまたは数量のない枠は空になり、タンクの容量を超える数量はゲームにより切り詰められることがあります。
-
 A .savegame from Saved Games\\Tyranny (a zip; its MobileObjects.save is edited, the rest is kept). Money, camping supplies, and each character's experience, attributes, skill points and skills.
 = Saved Games\Tyrannyの.savegame（zip。そのMobileObjects.saveを編集し、残りは保持されます）。お金、キャンプ用品、各キャラクターの経験値、能力値、スキルポイント、スキル。
 
@@ -17743,6 +17871,9 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = (empty) を選ぶと、ここで追加したものを削除できます。装備中のものやクイック枠のものは入れ替えられず、武器のレベルは上限の範囲内に収まります。
+
+Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
+= (empty) を選ぶとアイテムを削除できます。装備中のものやクイック枠のものはそのまま残り、大事なものは削除できず、武器のレベルは上限の範囲内に収まります。
 
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = 各Djinniを誰が持つか（セット中、待機中、または誰も持たない）を選びます。クラスとPsynergyは、次にDjinnメニューでDjinnを変更したときに、セット中のDjinnから決まります。ロード後はDjinnメニューを開いて、どれか一つを設定し直してください。ストーリーで手に入るDjinnは世界上では入手済みにならず、ゲームが再び入手の機会を出すことがあります。
@@ -28283,9 +28414,6 @@ Game screen: munny, difficulty, magic levels, the ten party members' level, expe
 Game screen: name, gold, experience, play time, party members and the item, weapon and armor ids; the save's .NET BinaryFormatter data is opened and written back. Checked on public saves
 = ゲーム画面: 名前、ゴールド、経験値、プレイ時間、パーティメンバー、アイテム、武器、防具の ID。セーブの .NET BinaryFormatter データを開き、書き戻します。公開セーブで確認済みですが
 
-Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, and the items in the vacpack's slots and the ranch's storage slots, changed in place. Checked on public saves of version 1.4; Slime Rancher 2 isn't read yet
-= ゲーム画面: newbuck (ロード画面側のコピーも連動)、体力、エネルギー、放射線とスライムのキー。その場で変更します。バージョン 1.4 のセーブで確認済み。Slime Rancher 2 にはまだ対応していません (バキュームの強化、バキュームの枠と牧場の貯蔵枠の中身を、その場で変更)
-
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file
 = ゲーム画面: ナゲット、勝利数、死亡回数、プレイしたゲーム数、およびすべてのエージェント、アイテム、特性、フロアのアンロック状況とコスト。公開されているアンロックファイルで確認済みですが
 
@@ -38275,9 +38403,6 @@ Vacpack slots
 Ranch storage slots
 = 牧場の貯蔵枠
 
-Item id
-= アイテムID
-
 Skill cards
 = スキルカード
 
@@ -39468,8 +39593,8 @@ Storehouse
 Other gear
 = その他の装備
 
-Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited.
-= アイテム、大事なもの、保管庫に所持品（アイテム、素材、鍵）が並びます。アイテムやその個数（999まで）を変更するか、末尾の空きスロットにアイテムを選んで追加できます。武器、防具、タリスマン、戦灰は数えるだけで、編集はできません。
+Items, Key items and Storage list your goods; weapons, armor, talismans and Ashes of War have lists of their own. Change an item or its quantity, or pick an item for one of the empty slots at the end to add it. A quantity stops at the most the game lets you carry or store.
+= アイテム、大事なもの、保管庫に所持品が並びます。武器、防具、タリスマン、戦灰にはそれぞれの一覧があります。アイテムやその個数を変更するか、末尾の空きスロットにアイテムを選んで追加できます。個数は、ゲームで所持または保管できる上限までです。
 
 Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
 = レベルは能力値から、HP・FP・スタミナはゲームの読み込み時にそれらから計算されます。ゲーム内でセーブするまで、ロード画面には古いレベルが表示されます。保存する前にゲームを閉じてください。別のキャラクタースロットを選ぶには ツール › このアーカイブ内の別のファイルを開く を使います。
@@ -40652,6 +40777,175 @@ This Pokémon isn't one of the main games', or this game changed it, so its leve
 
 Move {0}
 = わざ {0}
+
+# src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
+
+Flask of Crimson Tears charges
+= 緋雫の聖杯瓶の回数
+
+Flask of Cerulean Tears charges
+= 青雫の聖杯瓶の回数
+
+Flask upgrade level
+= 聖杯瓶の強化値
+
+Wondrous Physick, first tear
+= 霊薬の聖杯瓶、1つ目の雫
+
+Wondrous Physick, second tear
+= 霊薬の聖杯瓶、2つ目の雫
+
+Great Rune
+= 大ルーン
+
+Talisman Pouches
+= タリスマンポーチ
+
+Flasks and Great Rune
+= 聖杯瓶と大ルーン
+
+The two flasks share up to 14 charges and go up to +12.
+= 2つの聖杯瓶は合わせて14回まで、強化値は+12までです。
+
+Crystal Tears and Great Runes are picked from the ones you carry. A Great Rune shows here once it's restored at its Divine Tower, and its effect starts when you use a Rune Arc in the game.
+= 結晶雫と大ルーンは、持っているものから選びます。大ルーンは神授塔で力を取り戻すとここに表示され、ゲーム内でルーンの弧を使うと効果が始まります。
+
+Each Talisman Pouch opens one more talisman slot, up to three.
+= タリスマンポーチ1つにつきタリスマンの枠が1つ増え、最大3つまでです。
+
+Bell bearings
+= 鈴玉
+
+Hand in every bell bearing
+= すべての鈴玉を渡す
+
+A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
+= チェックした鈴玉は、円卓の双子の老婆に渡したことになり、その品物が売られます。まだ持っている鈴玉はアイテムに残ります。
+
+Ash of War
+= 戦灰
+
+# src/game_ui/crafting.rs (Elden Ring: Shadow of the Erdtree materials)
+
+Beast Horn
+= Beast Horn
+
+Black Pyrefly
+= Black Pyrefly
+
+Blessed Bone Shard
+= Blessed Bone Shard
+
+Congealed Putrescence
+= Congealed Putrescence
+
+Deep-Purple Lily
+= Deep-Purple Lily
+
+Dewgem
+= Dewgem
+
+Dragon's Calorbloom
+= Dragon's Calorbloom
+
+Ember of Messmer
+= Ember of Messmer
+
+Empyrean-Blood Burgeon
+= Empyrean-Blood Burgeon
+
+Finger Mimic
+= Finger Mimic
+
+Fly Mold
+= Fly Mold
+
+Frozen Maggot
+= Frozen Maggot
+
+Furnace Visage
+= Furnace Visage
+
+Gas Stone
+= Gas Stone
+
+Ghostflame Bloom
+= Ghostflame Bloom
+
+Glintslab Firefly
+= Glintslab Firefly
+
+Grave Cricket
+= Grave Cricket
+
+Grave Keeper's Brainpan
+= Grave Keeper's Brainpan
+
+Horn-Strewn Excrement
+= Horn-Strewn Excrement
+
+Knot Resin
+= Knot Resin
+
+Nailstone
+= Nailstone
+
+Nectarblood Burgeon
+= Nectarblood Burgeon
+
+Pearlescent Scale
+= Pearlescent Scale
+
+Rada Fruit
+= Rada Fruit
+
+Rauh Burrow
+= Rauh Burrow
+
+Red Fulgurbloom
+= Red Fulgurbloom
+
+Redflesh Mushroom
+= Redflesh Mushroom
+
+Roundrock
+= Roundrock
+
+Sanguine Amaryllis
+= Sanguine Amaryllis
+
+Scarlet Bud
+= Scarlet Bud
+
+Scorpion Liver
+= Scorpion Liver
+
+Shadow Sunflower
+= Shadow Sunflower
+
+Sharp Gravel Stone
+= Sharp Gravel Stone
+
+Spirit Calculus
+= Spirit Calculus
+
+Spiritgrave Stone
+= Spiritgrave Stone
+
+Swollen Grape
+= Swollen Grape
+
+Toxic Mossling
+= Toxic Mossling
+
+Whiteflesh Mushroom
+= Whiteflesh Mushroom
+
+Winter-Lantern Fly
+= Winter-Lantern Fly
+
+Yellow Fulgurbloom
+= Yellow Fulgurbloom
 
 Add an enchantment
 = エンチャントを追加

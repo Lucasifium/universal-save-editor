@@ -747,6 +747,137 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# src/game_ui/simple/specs/part_02.rs
+
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.
+= Файл .sav в %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher (первая игра). Newbucks на экране загрузки меняются вместе с вашими. Энергию выше максимума игра урезает. Выберите предмет ячейки по названию, затем укажите количество. Чтобы очистить ячейку, выберите «Empty slot». Количество больше размера бака игра может урезать. На рынке плортов 0 означает полную цену.
+
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\MonomiPark\\SlimeRancher2; the one ending in _0 is the newest of its slot. The load screen's newbucks are changed with yours. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Extra tanks and the water tank can be added but not taken away.
+= Файл .sav в %USERPROFILE%\AppData\LocalLow\MonomiPark\SlimeRancher2; файл с окончанием _0 самый новый в своём слоте. Newbucks на экране загрузки меняются вместе с вашими. Выберите предмет ячейки по названию, затем укажите количество. Чтобы очистить ячейку, выберите «Empty slot». Дополнительные баки и бак для воды можно добавить, но нельзя убрать.
+
+Refinery
+= Завод
+
+Plort market
+= Рынок плортов
+
+Upgrade parts
+= Детали улучшений
+
+Silos and feeders
+= Бункеры и кормушки
+
+Corral upgrades
+= Улучшения загонов
+
+Coop upgrades
+= Улучшения курятников
+
+Garden upgrades
+= Улучшения огородов
+
+Silo upgrades
+= Улучшения бункеров
+
+Raises every plort and Slime Science resource in the refinery to 999, the most it holds of each.
+= Поднимает каждый плорт и ресурс слаймонауки на заводе до 999, больше он не вмещает.
+
+Rainbow Coins
+= Радужные монеты
+
+Sprinkles
+= Посыпка
+
+Heart Module
+= Модуль сердца
+
+Regenerator
+= Регенератор
+
+Power Injector
+= Инжектор энергии
+
+Tank Booster
+= Усилитель бака
+
+Extra Tank
+= Дополнительный бак
+
+Water Tank
+= Бак для воды
+
+Tank Guard
+= Защита бака
+
+Dash Boots
+= Беговые ботинки
+
+Pulse Wave
+= Импульсная волна
+
+Resource Harvester
+= Сборщик ресурсов
+
+Golden Sureshot
+= Золотой меткий выстрел
+
+Shadow Sureshot
+= Теневой меткий выстрел
+
+Drone Archive Key
+= Ключ от архива дронов
+
+High Walls
+= Высокие стены
+
+Air Net
+= Воздушная сеть
+
+Solar Shield
+= Солнечный щит
+
+Music Box
+= Музыкальная шкатулка
+
+Vitamizer
+= Витаминизатор
+
+Sprinkler
+= Разбрызгиватель
+
+Scareslime
+= Пугало для слаймов
+
+Storage 2
+= Хранилище 2
+
+Storage 3
+= Хранилище 3
+
+Storage 4
+= Хранилище 4
+
+Improved Storage Capacity
+= Увеличенная вместимость
+
+Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, the refinery, the plort market, and the items in the vacpack and ranch storage slots
+= Экран игры: Newbucks (копия на экране загрузки меняется следом), здоровье, энергия, радиация и ключи слаймов, улучшения пылесоса, завод, рынок плортов, а также предметы в пылесосе и хранилищах ранчо
+
+Game screen: newbucks and the other currencies, health and energy, the vacpack upgrades with their levels, upgrade parts, the refinery, the items in the vacpack and silos, and the upgrades of each corral, coop, garden and silo
+= Экран игры: Newbucks и другие валюты, здоровье и энергия, улучшения пылесоса с уровнями, детали улучшений, завод, предметы в пылесосе и бункерах и улучшения каждого загона, курятника, огорода и бункера
+
+<date>_<slot>_<n>.sav (0 is the newest)
+= <date>_<slot>_<n>.sav (0 самый новый)
+
+Sets how flooded the market is with each plort to 0. Prices drop again as you sell.
+= Обнуляет насыщение рынка каждым плортом. Когда вы продаёте, цены снова падают.
+
+Full price for all plorts
+= Полная цена на все плорты
+
+Every plort is at full price already.
+= Все плорты уже по полной цене.
+
 # src/game_ui/cult.rs
 
 Unknown ({0})
@@ -12364,9 +12495,6 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game an
 A .a7s save (Documents\\Anno 1800\\accounts\\<id>\\<profile>\\savegame). Coins are your company's money; the load screen's figure is changed with them. Other amounts of your company's storage are in the Tree, by GUID.
 = Сохранение .a7s (Documents\Anno 1800\accounts\<id>\<profile>\savegame). Монеты — деньги вашей компании; значение на экране загрузки меняется вместе с ними. Другие количества на складе вашей компании находятся в Дереве, по GUID.
 
-A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game; Slime Rancher 2 isn't read yet). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Vacpack slots take a game item id (the list shows the name); a slot with no item or no count is emptied, and counts above your tank's size may be cut back by the game.
-= Файл .sav в %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher (первая игра; Slime Rancher 2 пока не поддерживается). Значение newbucks на экране загрузки меняется вместе с вашим. Энергию выше вашего максимума игра обрежет. В слоты пылесоса вводится ID предмета игры (в списке показано название); слот без предмета или без количества очищается, а количество больше размера бака игра может обрезать.
-
 A .savegame from Saved Games\\Tyranny (a zip; its MobileObjects.save is edited, the rest is kept). Money, camping supplies, and each character's experience, attributes, skill points and skills.
 = Файл .savegame из Saved Games\Tyranny (zip; редактируется его MobileObjects.save, остальное сохраняется). Деньги, походные припасы, а также опыт, атрибуты, очки навыков и навыки каждого персонажа.
 
@@ -17655,6 +17783,9 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = Выберите (пусто), чтобы убрать добавленное здесь. Надетое и находящееся в быстром слоте заменить нельзя, а уровень оружия остаётся в допустимых пределах.
+
+Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
+= Выберите (пусто), чтобы убрать предмет. Надетое и находящееся в быстром слоте остаётся на месте, ключевые предметы убрать нельзя, а уровень оружия остаётся в допустимых пределах.
 
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = Выберите, у кого находится каждый Djinni — в наборе, в запасе или ни у кого. Игра вычисляет класс и Psynergy по Djinn в наборе при следующей смене Djinn в её собственном меню, поэтому после загрузки откройте меню Djinn и снова назначьте одного. Djinn, которых выдаёт сюжет, не помечены в мире как собранные: игра может предложить их снова.
@@ -28192,9 +28323,6 @@ Game screen: munny, difficulty, magic levels, the ten party members' level, expe
 Game screen: name, gold, experience, play time, party members and the item, weapon and armor ids; the save's .NET BinaryFormatter data is opened and written back. Checked on public saves
 = Экран игры: имя, золото, опыт, время игры, члены отряда и идентификаторы предметов, оружия и брони; данные .NET BinaryFormatter в сохранении открываются и записываются обратно. Проверено на публичных сохранениях
 
-Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, and the items in the vacpack's slots and the ranch's storage slots, changed in place. Checked on public saves of version 1.4; Slime Rancher 2 isn't read yet
-= Экран игры: newbucks (копия на экране загрузки обновляется следом), здоровье, энергия, радиация и ключи слизи, изменяются на месте. Проверено на публичных сохранениях версии 1.4; Slime Rancher 2 пока не читается (улучшения пылесоса и предметы в его слотах и в слотах хранилища ранчо, меняются на месте)
-
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file
 = Экран игры: самородки, победы, смерти и сыгранные игры, а также каждый агент, предмет, особенность и этаж с отметкой о разблокировке и стоимостью. Проверено на публичном файле разблокировок
 
@@ -38193,9 +38321,6 @@ Vacpack slots
 Ranch storage slots
 = Слоты хранилища ранчо
 
-Item id
-= ID предмета
-
 Skill cards
 = Карты навыков
 
@@ -39386,8 +39511,8 @@ Storehouse
 Other gear
 = Другое снаряжение
 
-Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited.
-= Предметы, Ключевые предметы и Хранилище показывают ваше имущество (предметы, материалы, ключи): измените предмет или его количество (до 999) или выберите предмет для одного из пустых мест в конце, чтобы добавить его. Оружие, броня, талисманы и Пепел войны считаются, но не редактируются.
+Items, Key items and Storage list your goods; weapons, armor, talismans and Ashes of War have lists of their own. Change an item or its quantity, or pick an item for one of the empty slots at the end to add it. A quantity stops at the most the game lets you carry or store.
+= Предметы, Ключевые предметы и Хранилище показывают ваше имущество, а у оружия, брони, талисманов и Пепла войны свои списки. Измените предмет или его количество или выберите предмет для одного из пустых мест в конце, чтобы добавить его. Количество ограничено тем, сколько игра позволяет носить или хранить.
 
 Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
 = Уровень вычисляется из ваших характеристик, а ОЗ, ОК и выносливость — из них при загрузке игры. Экран загрузки показывает старый уровень, пока вы не сохранитесь в игре. Закройте игру перед сохранением. Чтобы выбрать другой слот персонажа, используйте Инструменты › Открыть другой файл в этом архиве.
@@ -40568,6 +40693,175 @@ This Pokémon isn't one of the main games', or this game changed it, so its leve
 
 Move {0}
 = Приём {0}
+
+# src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
+
+Flask of Crimson Tears charges
+= Заряды фляги багровых слёз
+
+Flask of Cerulean Tears charges
+= Заряды фляги лазурных слёз
+
+Flask upgrade level
+= Уровень фляг
+
+Wondrous Physick, first tear
+= Чудесный эликсир, первая слеза
+
+Wondrous Physick, second tear
+= Чудесный эликсир, вторая слеза
+
+Great Rune
+= Великая руна
+
+Talisman Pouches
+= Сумки для талисманов
+
+Flasks and Great Rune
+= Фляги и великая руна
+
+The two flasks share up to 14 charges and go up to +12.
+= Две фляги делят до 14 зарядов и улучшаются до +12.
+
+Crystal Tears and Great Runes are picked from the ones you carry. A Great Rune shows here once it's restored at its Divine Tower, and its effect starts when you use a Rune Arc in the game.
+= Хрустальные слёзы и великие руны выбираются из тех, что у вас с собой. Великая руна появляется здесь, когда её сила восстановлена в Божественной башне, а действует она после использования рунической дуги в игре.
+
+Each Talisman Pouch opens one more talisman slot, up to three.
+= Каждая сумка для талисманов открывает ещё одно место для талисмана, всего до трёх.
+
+Bell bearings
+= Шары-колокольчики
+
+Hand in every bell bearing
+= Сдать все шары-колокольчики
+
+A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
+= Отмеченный шар-колокольчик считается отданным двум девам-близнецам в Крепости Круглого стола, и они продают его товары. Если он ещё у вас, он останется среди предметов.
+
+Ash of War
+= Пепел войны
+
+# src/game_ui/crafting.rs (Elden Ring: Shadow of the Erdtree materials)
+
+Beast Horn
+= Beast Horn
+
+Black Pyrefly
+= Black Pyrefly
+
+Blessed Bone Shard
+= Blessed Bone Shard
+
+Congealed Putrescence
+= Congealed Putrescence
+
+Deep-Purple Lily
+= Deep-Purple Lily
+
+Dewgem
+= Dewgem
+
+Dragon's Calorbloom
+= Dragon's Calorbloom
+
+Ember of Messmer
+= Ember of Messmer
+
+Empyrean-Blood Burgeon
+= Empyrean-Blood Burgeon
+
+Finger Mimic
+= Finger Mimic
+
+Fly Mold
+= Fly Mold
+
+Frozen Maggot
+= Frozen Maggot
+
+Furnace Visage
+= Furnace Visage
+
+Gas Stone
+= Gas Stone
+
+Ghostflame Bloom
+= Ghostflame Bloom
+
+Glintslab Firefly
+= Glintslab Firefly
+
+Grave Cricket
+= Grave Cricket
+
+Grave Keeper's Brainpan
+= Grave Keeper's Brainpan
+
+Horn-Strewn Excrement
+= Horn-Strewn Excrement
+
+Knot Resin
+= Knot Resin
+
+Nailstone
+= Nailstone
+
+Nectarblood Burgeon
+= Nectarblood Burgeon
+
+Pearlescent Scale
+= Pearlescent Scale
+
+Rada Fruit
+= Rada Fruit
+
+Rauh Burrow
+= Rauh Burrow
+
+Red Fulgurbloom
+= Red Fulgurbloom
+
+Redflesh Mushroom
+= Redflesh Mushroom
+
+Roundrock
+= Roundrock
+
+Sanguine Amaryllis
+= Sanguine Amaryllis
+
+Scarlet Bud
+= Scarlet Bud
+
+Scorpion Liver
+= Scorpion Liver
+
+Shadow Sunflower
+= Shadow Sunflower
+
+Sharp Gravel Stone
+= Sharp Gravel Stone
+
+Spirit Calculus
+= Spirit Calculus
+
+Spiritgrave Stone
+= Spiritgrave Stone
+
+Swollen Grape
+= Swollen Grape
+
+Toxic Mossling
+= Toxic Mossling
+
+Whiteflesh Mushroom
+= Whiteflesh Mushroom
+
+Winter-Lantern Fly
+= Winter-Lantern Fly
+
+Yellow Fulgurbloom
+= Yellow Fulgurbloom
 
 Add an enchantment
 = Добавить чары
