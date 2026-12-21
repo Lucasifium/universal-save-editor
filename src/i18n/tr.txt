@@ -40113,6 +40113,48 @@ Magic and abilities
 Learn all magic
 = Tüm büyüleri öğren
 
+Set A
+= Set A
+
+Set B
+= Set B
+
+Set C
+= Set C
+
+Set a weapon you don't have to 1 to get it. The highest level is 4. Weapons the story hands out are listed once you have them.
+= Sahip olmadığın bir silahı almak için 1 yap. En yüksek seviye 4'tür. Hikâyenin verdiği silahlar, sende olduğunda listelenir.
+
+Recovery items and boosts go from 0 to 99. Key items and cosmetics show once you have them.
+= İyileştirme ve güçlendirme eşyaları 0 ile 99 arasındadır. Önemli eşyalar ve kozmetikler, sende olduğunda görünür.
+
+Lowest storage cost for all chips
+= Tüm çipler için en düşük depolama maliyeti
+
+Gives every chip the smallest storage cost its level can have, so more of them fit.
+= Her çipe seviyesinin izin verdiği en düşük maliyeti verir, böylece daha fazlası sığar.
+
+{0} of {1} chips
+= {0}/{1} çip
+
+Add a chip
+= Çip ekle
+
+Chip
+= Çip
+
+Storage cost
+= Depolama maliyeti
+
+Installed in
+= Takılı olduğu yer
+
+Plug-in chips
+= Eklenti çipleri
+
+Levels go from 0 to 8. An installed chip can only grow into room the set already uses, so take it out in the game first.
+= Seviyeler 0 ile 8 arasındadır. Takılı bir çip yalnızca setin zaten kullandığı alan içinde büyüyebilir, bu yüzden önce oyunda çıkar.
+
 Action
 = Eylem
 

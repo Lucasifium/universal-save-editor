@@ -10,6 +10,7 @@
 - Torment: Tides of Numenera: new screen for shins, XP, health and stat pools of the whole party, and supplies.
 - Vampyr: new screen for shillings, XP, health, blood, ammunition, serums and crafting materials.
 - Might and Magic VII: new screen for gold, food, classes, attributes, resistances, skills and spells.
+- NieR:Automata: add any recovery item, material or weapon, and add plug-in chips or change their level and storage cost.
 - Persona 5 Royal: add Personas to Joker's empty slots and register any Persona in the compendium. Skill, weapon, gun and accessory names now match the game.
 - Persona 4 Golden: edit the party's levels, stats and skills, Social Link ranks and the compendium, and add new Personas. Setting a level sets its experience too.
 - Persona 3 Reload: edit items, difficulty, Personas and their skills, party stats and the compendium. Episode Aigis saves open too. Ken and Koromaru are no longer swapped.

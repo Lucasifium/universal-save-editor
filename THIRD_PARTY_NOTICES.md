@@ -265,6 +265,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [golden_sun_save_converter and golden_sun_password_exporter (Golden Sun save blocks and checksum)](https://github.com/Hambaka/golden_sun_save_converter) | Hambaka | MIT |
 | [NieR.Automata.Editor (NieR:Automata save layout, item and weapon names, experience table)](https://github.com/MysteryDash/NieR.Automata.Editor) | Alexandre Quoniou | MIT |
 | [nierautomatasaveeditor (NieR:Automata money, experience and item offsets)](https://github.com/atilion/nierautomatasaveeditor) | atilion | MIT; offsets only, credited |
+| [nier-automata-save-editor (NieR:Automata plug-in chip layout and names)](https://github.com/x07x08/nier-automata-save-editor) | x07x08 | Unlicense |
 | [NieRAutomata_LVL-EXP_Editor (NieR:Automata experience offset)](https://github.com/Aemony/NieRAutomata_LVL-EXP_Editor) | Aemony | MIT; offset only, credited |
 | [NieRAutomata_Inventory_Editor (NieR:Automata 99-per-slot item limit)](https://github.com/Aemony/NieRAutomata_Inventory_Editor) | Aemony | facts only (item limit), credited |
 | [NieR:Automata Wiki (which items are in the Materials list)](https://nierautomata.wiki.fextralife.com/Materials) | Fextralife wiki contributors | facts only (item names and categories), credited |

@@ -40115,6 +40115,48 @@ Magic and abilities
 Learn all magic
 = Alle Zauber lernen
 
+Set A
+= Set A
+
+Set B
+= Set B
+
+Set C
+= Set C
+
+Set a weapon you don't have to 1 to get it. The highest level is 4. Weapons the story hands out are listed once you have them.
+= Setze eine Waffe, die du nicht hast, auf 1, um sie zu bekommen. Die höchste Stufe ist 4. Waffen aus der Geschichte erscheinen, sobald du sie hast.
+
+Recovery items and boosts go from 0 to 99. Key items and cosmetics show once you have them.
+= Heil- und Stärkungsgegenstände gehen von 0 bis 99. Schlüsselgegenstände und Kosmetik erscheinen, sobald du sie hast.
+
+Lowest storage cost for all chips
+= Niedrigste Speicherkosten für alle Chips
+
+Gives every chip the smallest storage cost its level can have, so more of them fit.
+= Gibt jedem Chip die kleinsten Speicherkosten seiner Stufe, damit mehr hineinpassen.
+
+{0} of {1} chips
+= {0} von {1} Chips
+
+Add a chip
+= Chip hinzufügen
+
+Chip
+= Chip
+
+Storage cost
+= Speicherkosten
+
+Installed in
+= Installiert in
+
+Plug-in chips
+= Plug-in-Chips
+
+Levels go from 0 to 8. An installed chip can only grow into room the set already uses, so take it out in the game first.
+= Stufen gehen von 0 bis 8. Ein installierter Chip kann nur in Platz wachsen, den das Set schon belegt. Nimm ihn sonst vorher im Spiel heraus.
+
 Action
 = Aktion
 

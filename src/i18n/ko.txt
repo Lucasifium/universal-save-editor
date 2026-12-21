@@ -40118,6 +40118,48 @@ Magic and abilities
 Learn all magic
 = 모든 마법 습득
 
+Set A
+= 세트 A
+
+Set B
+= 세트 B
+
+Set C
+= 세트 C
+
+Set a weapon you don't have to 1 to get it. The highest level is 4. Weapons the story hands out are listed once you have them.
+= 없는 무기는 1로 설정하면 얻습니다. 최고 레벨은 4입니다. 스토리에서 받는 무기는 얻은 뒤에 표시됩니다.
+
+Recovery items and boosts go from 0 to 99. Key items and cosmetics show once you have them.
+= 회복 아이템과 강화 아이템은 0에서 99까지입니다. 중요 아이템과 외형 아이템은 얻은 뒤에 표시됩니다.
+
+Lowest storage cost for all chips
+= 모든 칩의 용량을 최소로
+
+Gives every chip the smallest storage cost its level can have, so more of them fit.
+= 각 칩을 해당 레벨의 최소 용량으로 바꿔 더 많이 장착할 수 있게 합니다.
+
+{0} of {1} chips
+= 칩 {0}/{1}개
+
+Add a chip
+= 칩 추가
+
+Chip
+= 칩
+
+Storage cost
+= 용량
+
+Installed in
+= 장착 위치
+
+Plug-in chips
+= 플러그인 칩
+
+Levels go from 0 to 8. An installed chip can only grow into room the set already uses, so take it out in the game first.
+= 레벨은 0에서 8까지입니다. 장착한 칩은 세트가 이미 쓰는 용량 안에서만 커질 수 있으니 먼저 게임에서 빼 주세요.
+
 Action
 = 행동
 

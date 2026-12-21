@@ -40120,6 +40120,48 @@ Magic and abilities
 Learn all magic
 = Apprendre toute la magie
 
+Set A
+= Ensemble A
+
+Set B
+= Ensemble B
+
+Set C
+= Ensemble C
+
+Set a weapon you don't have to 1 to get it. The highest level is 4. Weapons the story hands out are listed once you have them.
+= Mettez à 1 une arme que vous n'avez pas pour l'obtenir. Le niveau maximal est 4. Les armes données par l'histoire apparaissent une fois que vous les avez.
+
+Recovery items and boosts go from 0 to 99. Key items and cosmetics show once you have them.
+= Les objets de soin et de renfort vont de 0 à 99. Les objets clés et cosmétiques apparaissent une fois que vous les avez.
+
+Lowest storage cost for all chips
+= Coût de stockage minimal pour toutes les puces
+
+Gives every chip the smallest storage cost its level can have, so more of them fit.
+= Donne à chaque puce le plus petit coût possible à son niveau, pour en installer davantage.
+
+{0} of {1} chips
+= {0} puces sur {1}
+
+Add a chip
+= Ajouter une puce
+
+Chip
+= Puce
+
+Storage cost
+= Coût de stockage
+
+Installed in
+= Installée dans
+
+Plug-in chips
+= Puces de programme
+
+Levels go from 0 to 8. An installed chip can only grow into room the set already uses, so take it out in the game first.
+= Les niveaux vont de 0 à 8. Une puce installée ne peut grandir que dans la place déjà utilisée par l'ensemble, retirez-la donc d'abord en jeu.
+
 Action
 = Action
 

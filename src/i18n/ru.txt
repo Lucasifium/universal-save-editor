@@ -40113,6 +40113,48 @@ Magic and abilities
 Learn all magic
 = Выучить всю магию
 
+Set A
+= Набор A
+
+Set B
+= Набор B
+
+Set C
+= Набор C
+
+Set a weapon you don't have to 1 to get it. The highest level is 4. Weapons the story hands out are listed once you have them.
+= Поставьте 1 у оружия, которого у вас нет, чтобы получить его. Высший уровень — 4. Сюжетное оружие появляется в списке, когда оно у вас есть.
+
+Recovery items and boosts go from 0 to 99. Key items and cosmetics show once you have them.
+= Лечащие и усиливающие предметы — от 0 до 99. Ключевые и косметические предметы появляются, когда они у вас есть.
+
+Lowest storage cost for all chips
+= Минимальный размер всех чипов
+
+Gives every chip the smallest storage cost its level can have, so more of them fit.
+= Даёт каждому чипу наименьший размер для его уровня, чтобы их поместилось больше.
+
+{0} of {1} chips
+= Чипов: {0} из {1}
+
+Add a chip
+= Добавить чип
+
+Chip
+= Чип
+
+Storage cost
+= Размер
+
+Installed in
+= Установлен в
+
+Plug-in chips
+= Чипы
+
+Levels go from 0 to 8. An installed chip can only grow into room the set already uses, so take it out in the game first.
+= Уровни — от 0 до 8. Установленный чип может вырасти только в пределах места, уже занятого набором, поэтому сначала снимите его в игре.
+
 Action
 = Действие
 

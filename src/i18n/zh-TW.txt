@@ -40165,6 +40165,48 @@ Magic and abilities
 Learn all magic
 = 學會全部魔法
 
+Set A
+= A組
+
+Set B
+= B組
+
+Set C
+= C組
+
+Set a weapon you don't have to 1 to get it. The highest level is 4. Weapons the story hands out are listed once you have them.
+= 將沒有的武器設為1即可獲得。最高等級為4。劇情給予的武器在擁有後才會列出。
+
+Recovery items and boosts go from 0 to 99. Key items and cosmetics show once you have them.
+= 恢復和強化道具的範圍為0到99。關鍵道具和外觀道具在擁有後才會顯示。
+
+Lowest storage cost for all chips
+= 所有晶片設為最低佔用
+
+Gives every chip the smallest storage cost its level can have, so more of them fit.
+= 將每個晶片設為其等級的最小佔用，以便裝入更多晶片。
+
+{0} of {1} chips
+= {0}/{1} 個晶片
+
+Add a chip
+= 新增晶片
+
+Chip
+= 晶片
+
+Storage cost
+= 佔用
+
+Installed in
+= 已裝入
+
+Plug-in chips
+= 插件晶片
+
+Levels go from 0 to 8. An installed chip can only grow into room the set already uses, so take it out in the game first.
+= 等級為0到8。已裝入的晶片只能在該組已佔用的空間內變大，請先在遊戲中取下。
+
 Action
 = 行動
 

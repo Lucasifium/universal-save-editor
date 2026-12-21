@@ -40196,6 +40196,48 @@ Magic and abilities
 Learn all magic
 = 魔法をすべて習得
 
+Set A
+= セットA
+
+Set B
+= セットB
+
+Set C
+= セットC
+
+Set a weapon you don't have to 1 to get it. The highest level is 4. Weapons the story hands out are listed once you have them.
+= 持っていない武器は1にすると入手できます。最高レベルは4です。ストーリーで手に入る武器は、入手後に表示されます。
+
+Recovery items and boosts go from 0 to 99. Key items and cosmetics show once you have them.
+= 回復アイテムと強化アイテムは0から99までです。重要アイテムと見た目アイテムは、入手後に表示されます。
+
+Lowest storage cost for all chips
+= 全チップのコストを最小にする
+
+Gives every chip the smallest storage cost its level can have, so more of them fit.
+= 各チップをそのレベルでの最小コストにして、より多く装備できるようにします。
+
+{0} of {1} chips
+= チップ {0}/{1}
+
+Add a chip
+= チップを追加
+
+Chip
+= チップ
+
+Storage cost
+= コスト
+
+Installed in
+= 装備中
+
+Plug-in chips
+= プラグイン・チップ
+
+Levels go from 0 to 8. An installed chip can only grow into room the set already uses, so take it out in the game first.
+= レベルは0から8までです。装備中のチップは、そのセットで使用中の容量の範囲でしか大きくできません。先にゲーム内で外してください。
+
 Action
 = 行動
 
