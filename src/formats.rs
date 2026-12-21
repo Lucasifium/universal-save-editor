@@ -32,6 +32,10 @@ pub struct Options {
     pub sum: Option<fmt::sumfind::Sum>,
     /// How the player chose to open the file (File › Open as), when not as detected.
     pub read_as: ReadAs,
+    /// How many values a tree may hold, from the memory that was free when the file was first
+    /// opened. Reading it again (to check a save) must not give up on it, or read it another
+    /// way, because less is free now.
+    pub most_values: Option<u64>,
 }
 
 /// File › Open as: another way to read a file than the one the editor picked.
@@ -65,7 +69,7 @@ impl Options {
         let sum = fmt::sumfind::remembered(path);
         #[cfg(target_arch = "wasm32")]
         let sum = None;
-        Self { ext, path: Some(path.to_path_buf()), sum, ..Default::default() }
+        Self { ext, path: Some(path.to_path_buf()), sum, most_values: Some(crate::memory::most_values()), ..Default::default() }
     }
 
     /// These options with the zip entry that was opened named, so the file reads back from
@@ -634,7 +638,7 @@ impl Layer {
 
 #[derive(Clone, Debug)]
 pub enum Content {
-    Json { value: Value, pretty: bool },
+    Json { value: crate::tree::Shared, pretty: bool },
     Text(String),
     Binary(Vec<u8>),
     /// Any structured format with an editable tree (Ren'Py, XML, NBT, …).
@@ -714,6 +718,13 @@ pub fn decode(raw: &[u8]) -> Decoded {
 }
 
 pub fn decode_with(raw: &[u8], opts: &Options) -> Decoded {
+    match opts.most_values {
+        Some(most) => crate::memory::with_most_values(most, || decode_here(raw, opts)),
+        None => decode_here(raw, opts),
+    }
+}
+
+fn decode_here(raw: &[u8], opts: &Options) -> Decoded {
     let plain = |content| Decoded { layers: vec![], content, zip_entries: vec![], hint: None };
     match opts.read_as {
         ReadAs::Bytes => return plain(Content::Binary(raw.to_vec())),
@@ -853,7 +864,12 @@ pub fn decode_with(raw: &[u8], opts: &Options) -> Decoded {
         }
     }
     if let (Content::Binary(_), None, Some(len)) = (&content, &ctx.hint, crate::progress::take_too_big()) {
-        ctx.hint = Some(crate::i18n::trf("This save ({0} MB) is too big to open as a tree with the memory free on this computer, so it is shown as hex. Close other programs and open it again, or use Value search.", &[&(len >> 20).max(1)]));
+        let mb = (len >> 20).max(1);
+        #[cfg(target_arch = "wasm32")]
+        let hint = crate::i18n::trf("This save ({0} MB) is too big to open as a tree in the browser version, so it is shown as hex. Use the desktop app for this one, or use Value search.", &[&mb]);
+        #[cfg(not(target_arch = "wasm32"))]
+        let hint = crate::i18n::trf("This save ({0} MB) is too big to open as a tree with the memory free on this computer, so it is shown as hex. Close other programs and open it again, or use Value search.", &[&mb]);
+        ctx.hint = Some(hint);
     }
     if matches!(content, Content::Binary(ref b) if ctx.hint.is_none() && fmt::crypto::looks_encrypted(b)) {
         ctx.hint = Some(tx("This data looks encrypted. If you know the game's password, use Tools \u{203A} Decrypt with password.").into());
@@ -3423,10 +3439,13 @@ fn classify(data: Vec<u8>, opts: &Options, json: Option<Option<Value>>) -> Conte
             let t = text.trim();
             if let Some(value) = json.unwrap_or_else(|| parse_json(t)) {
                 let pretty = t.contains('\n');
-                Content::Json { value, pretty }
+                Content::Json { value: value.into(), pretty }
+            } else if crate::progress::was_too_big(text.len()) {
+                // JSON with too many values: the readers of nearly-JSON text would run out too.
+                Content::Binary(text.into_bytes())
             } else if let Some(doc) = fmt::parse_text(&text, &opts.ext) {
                 Content::Tree(Box::new(doc))
-            } else if is_printable(&text) {
+            } else if is_printable(&text) && !crate::progress::was_too_big(text.len()) {
                 Content::Text(text)
             } else {
                 Content::Binary(text.into_bytes())
@@ -3469,6 +3488,10 @@ pub fn json_ruled_out_by_start(head: &[u8]) -> bool {
 
 pub fn parse_json(s: &str) -> Option<Value> {
     if !(s.starts_with('{') || s.starts_with('[')) {
+        return None;
+    }
+    let count = |what: u8| s.bytes().filter(|&c| c == what).count() as u64;
+    if !crate::memory::text_fits(s.len(), || count(b',') + count(b'[') + count(b'{')) {
         return None;
     }
     serde_json::from_str(s).ok()
@@ -3631,7 +3654,7 @@ mod tests {
     }
 
     fn roundtrip(layers: &[Layer]) {
-        let content = Content::Json { value: serde_json::json!({"gold": 1500, "name": "Hero", "items": [1, 2.5, null]}), pretty: false };
+        let content = Content::Json { value: serde_json::json!({"gold": 1500, "name": "Hero", "items": [1, 2.5, null]}).into(), pretty: false };
         let bytes = encode(layers, &content).unwrap();
         let decoded = decode(&bytes);
         assert_eq!(decoded.layers, layers, "layers for {layers:?}");
@@ -3672,7 +3695,7 @@ mod tests {
             ("save.sav", vec![Layer::Es2Wrap { version: 2 }]),
         ];
         for pretty in [false, true] {
-            let content = Content::Json { value: serde_json::json!({"gold": 1500, "name": "Héro ✓", "items": [1, 2.5, null, {"a": []}]}), pretty };
+            let content = Content::Json { value: serde_json::json!({"gold": 1500, "name": "Héro ✓", "items": [1, 2.5, null, {"a": []}]}).into(), pretty };
             for (name, layers) in &stacks {
                 let bytes = encode(layers, &content).unwrap();
                 let opts = Options::for_path(std::path::Path::new(name));
@@ -3733,7 +3756,7 @@ mod tests {
     fn antimatter_layer() { roundtrip(&[Layer::Antimatter { kind: 0, version: "AAB".into() }]); }
     #[test]
     fn nested_json_layer() {
-        let content = Content::Json { value: serde_json::json!({"Version": 2, "State": "{\"Hp\":12,\"Gold\":5}"}), pretty: false };
+        let content = Content::Json { value: serde_json::json!({"Version": 2, "State": "{\"Hp\":12,\"Gold\":5}"}).into(), pretty: false };
         let bytes = encode(&[], &content).unwrap();
         let d = decode(&bytes);
         assert!(matches!(d.layers.as_slice(), [Layer::NestedJson { .. }]), "{:?}", d.layers);
@@ -4124,7 +4147,7 @@ mod tests {
             assert!(!decode(&file).layers.iter().any(|l| matches!(l, Layer::Es3 { .. })), "{head:?}");
         }
         // A real compressed Easy Save 3 file still opens.
-        let gz = encode(&[Layer::Gzip], &Content::Json { value: serde_json::json!({"gold": 5}), pretty: false }).unwrap();
+        let gz = encode(&[Layer::Gzip], &Content::Json { value: serde_json::json!({"gold": 5}).into(), pretty: false }).unwrap();
         assert!(es3_plain(&gz));
     }
 
@@ -4145,7 +4168,7 @@ mod tests {
             vec![Layer::Es3 { password: "password".into(), iv: vec![3; 16] }],
             vec![Layer::Es3 { password: "password".into(), iv: vec![3; 16] }, Layer::Gzip],
         ] {
-            let content = Content::Json { value: serde_json::from_slice(&json).unwrap(), pretty: false };
+            let content = Content::Json { value: serde_json::from_slice::<Value>(&json).unwrap().into(), pretty: false };
             let bytes = encode(&layers, &content).unwrap();
             let d = decode(&bytes);
             assert!(same_layers(&d.layers, &layers), "{layers:?} detected as {:?}", d.layers);
@@ -4214,7 +4237,7 @@ mod tests {
     #[test]
     fn godot_encrypted_needs_password() {
         let info = crate::fmt::crypto::GodotEnc { password: "hunter2".into(), iv: Some(vec![1; 16]), mode: 1 };
-        let bytes = encode(&[Layer::GodotEnc(info)], &Content::Json { value: serde_json::json!({"hp": 5}), pretty: false }).unwrap();
+        let bytes = encode(&[Layer::GodotEnc(info)], &Content::Json { value: serde_json::json!({"hp": 5}).into(), pretty: false }).unwrap();
         let locked = decode(&bytes);
         assert!(matches!(locked.content, Content::Binary(_)));
         assert!(locked.hint.unwrap().contains("password"));

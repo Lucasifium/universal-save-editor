@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Graveyard Keeper: edit technology points, energy and the counts of the items you carry.
 - Cult of the Lamb: opens the saves of version 1.5 and later. Add items, edit followers and their traits, swap doctrines, and unlock tarot cards, relics, weapons, fleeces and more.
 - Slime Rancher 2: a new screen for newbucks, upgrades, the refinery, the vacpack, silos and ranch plots.
 - Slime Rancher: pick items by name, set the refinery's counts, and bring plort prices back to full.
@@ -10,6 +11,7 @@
 - Salt and Sanctuary: change your creed, and your standing and devotion with each one.
 - Deltarune: items, gear, storage and spells are listed by name, including in Chapter 2 and later.
 - Minecraft Java and Bedrock: fill empty slots, swap or remove items, and add or remove enchantments in the inventory, armour slots and ender chest. The player's position, the game rules and a Repair all items button are new too.
+- Big saves open in about half the time and use far less memory, so more late-game X4: Foundations saves open in full. The browser version says when a file is too big for it.
 
 ## 0.9.15
 

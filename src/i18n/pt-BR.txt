@@ -8375,9 +8375,6 @@ Money earned in total
 Money invested with the banker
 = Dinheiro investido com o banqueiro
 
-Money is counted in silver (100 = 1 gold, with copper as the decimals); technology points (red, green and blue) are in the Tree under _res_v
-= O dinheiro é contado em prata (100 = 1 de ouro, com o cobre como decimais); os pontos de tecnologia (vermelhos, verdes e azuis) estão na árvore, em _res_v
-
 Money shown on screen
 = Dinheiro exibido na tela
 
@@ -40808,3 +40805,26 @@ Phone numbers
 
 Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
 = Tela do jogo: atributos, equipamentos e magias do grupo, itens do Mundo Sombrio, itens-chave, armas, armaduras e depósito por nome, dólares sombrios e o Mundo da Luz, nos capítulos 1 a 5. Todas as linhas do arquivo podem ser editadas.
+
+Money is counted in silver (100 = 1 gold, with copper as the decimals). Items are listed by the game's own ids.
+= O dinheiro é contado em prata (100 = 1 ouro, com o cobre nas casas decimais). Os itens aparecem pelos IDs do jogo.
+
+Red points
+= Pontos vermelhos
+
+Green points
+= Pontos verdes
+
+Blue points
+= Pontos azuis
+
+Tools and gear
+= Ferramentas e equipamentos
+
+Keeper
+= Coveiro
+This save ({0} MB) is too big to open as a tree in the browser version, so it is shown as hex. Use the desktop app for this one, or use Value search.
+= Este save ({0} MB) é grande demais para abrir como árvore na versão do navegador, então é mostrado em hexadecimal. Use o aplicativo para computador para este, ou use a busca de valores.
+
+it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
+= ele é grande demais para a versão do navegador ({0} MB, e o máximo é {1} MB). Use o aplicativo para computador para este.
