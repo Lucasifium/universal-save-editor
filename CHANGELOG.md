@@ -5,6 +5,7 @@
 - Persona 5 Royal: add Personas to Joker's empty slots and register any Persona in the compendium. Skill, weapon, gun and accessory names now match the game.
 - Persona 4 Golden: edit the party's levels, stats and skills, Social Link ranks and the compendium, and add new Personas. Setting a level sets its experience too.
 - Persona 3 Reload: edit items, difficulty, Personas and their skills, party stats and the compendium. Episode Aigis saves open too. Ken and Koromaru are no longer swapped.
+- Persona 5 Strikers: add any item, change the party's levels and skills, carry new Personas and fill the compendium.
 - Nioh 2: change the level, familiarity and effect values of weapons, armour, soul cores and accessories.
 - S.T.A.L.K.E.R.: set how many medkits, food, grenades and ammo boxes you carry, and repair weapons and suits.
 - Salt and Sanctuary: change your creed, and your standing and devotion with each one.

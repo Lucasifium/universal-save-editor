@@ -2133,7 +2133,7 @@ pub fn p3r(ui: &mut Ui, cx: &mut GameCtx) {
     match super::pages(ui, "p3r_tab", &pages) {
         0 => p3r_party(ui, cx, leader),
         1 => persona_stock(ui, cx, "p3r", tr("Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills. DLC Personas are listed once the save has them.")),
-        2 => persona_compendium(ui, cx, accent),
+        2 => persona_compendium(ui, cx, "", accent),
         3 if bonds => p3r_bonds(ui, cx),
         _ => p3r_items(ui, cx),
     }
@@ -2193,7 +2193,7 @@ fn p3r_bonds(ui: &mut Ui, cx: &mut GameCtx) {
 
 fn p3r_items(ui: &mut Ui, cx: &mut GameCtx) {
     const ORDER: [&str; 9] = ["Consumables", "Materials", "Skill cards", "Weapons", "Armour", "Footwear", "Accessories", "Costumes", "Event items"];
-    persona_items(ui, cx, "p3r_items", &ORDER, tr("How many of each item you carry, up to 99. Costumes are 0 or 1. Event items are shown, not changed."));
+    persona_items(ui, cx, "", "p3r_items", &ORDER, tr("How many of each item you carry, up to 99. Costumes are 0 or 1. Event items are shown, not changed."));
 }
 
 // ------------------------------------------------------------------ Persona 4 Golden
@@ -2213,11 +2213,11 @@ pub fn p4g(ui: &mut Ui, cx: &mut GameCtx) {
     match super::pages(ui, "p4g_tab", &pages) {
         0 => p4g_party(ui, cx),
         1 => persona_stock(ui, cx, "p4g", tr("Pick a Persona for any slot, empty ones included, and it arrives as it starts out, with its own level, stats and skills.")),
-        2 => persona_compendium(ui, cx, accent),
+        2 => persona_compendium(ui, cx, "", accent),
         3 => p4g_bonds(ui, cx),
         _ => {
             const ORDER: [&str; 11] = ["Consumables", "Materials", "Skill cards", "Books", "Vegetables", "Fish", "Bugs", "Minerals", "Armor", "Accessories", "Costumes"];
-            persona_items(ui, cx, "p4g_items", &ORDER, tr("The count of each item you can carry, from 0 to 99. Key items are left out."));
+            persona_items(ui, cx, "", "p4g_items", &ORDER, tr("The count of each item you can carry, from 0 to 99. Key items are left out."));
         }
     }
 }
@@ -2242,6 +2242,111 @@ fn p4g_bonds(ui: &mut Ui, cx: &mut GameCtx) {
         ui.weak(tr("Points in each social stat; the game works out the rank from them (0 to 999)."));
     });
     social_links(ui, cx, "p4g_links", tr("Only the links you have started are listed. The ranks the story raises are shown, not changed. Raising a rank skips its scenes."));
+}
+
+// ------------------------------------------------------------------ Persona 5 Strikers
+
+pub fn p5s(ui: &mut Ui, cx: &mut GameCtx) {
+    let accent = Color32::from_rgb(220, 30, 40);
+    let slots: Vec<String> = keys_of(cx, "").into_iter().filter(|k| cx.get(&join(&join("", k), "Money")).is_some()).collect();
+    if slots.is_empty() {
+        return;
+    }
+    let names: Vec<String> = slots.iter().map(|s| trf("Save slot {0}", &[&s.trim_start_matches(|c: char| !c.is_ascii_digit())])).collect();
+    let t = tabs(ui, "p5s_slot", &names);
+    let base = join("", &slots[t]);
+    hero(ui, accent, "Persona 5 Strikers", &names[t], |ui| {
+        cx.tile(ui, "Money", &join(&base, "Money"), accent);
+        cx.tile(ui, "Persona points", &join(&base, "Persona points"), accent);
+        cx.tile(ui, "Unspent BOND points", &join(&base, "Unspent BOND points"), accent);
+    });
+    // Without its party and Personas a slot still has its items.
+    let mut pages = vec!["Items".to_string()];
+    if cx.get(&join(&base, "Personas")).is_some() {
+        pages.splice(0..0, ["Party".to_string(), "Personas".into(), "Compendium".into()]);
+    }
+    match pages[super::pages(ui, "p5s_tab", &pages)].as_str() {
+        "Party" => p5s_party(ui, cx, &base),
+        "Personas" => p5s_personas(ui, cx, &base),
+        "Compendium" => persona_compendium(ui, cx, &base, accent),
+        _ => {
+            const ORDER: [&str; 9] = ["Consumables", "Ailment remedies", "Incenses", "Cooking ingredients", "Skill cards", "Weapons", "Armour", "Accessories", "Treasures"];
+            persona_items(ui, cx, &base, "p5s_items", &ORDER, tr("How many of each item you carry, up to 99. Equipped gear isn't counted."));
+        }
+    }
+}
+
+/// The item categories of the Persona 5 Strikers save, listed so their names are translated.
+#[allow(dead_code)] // read by the translation test
+const P5S_CATEGORIES: [&str; 2] = [crate::i18n::tx("Cooking ingredients"), crate::i18n::tx("Ailment remedies")];
+
+fn p5s_party(ui: &mut Ui, cx: &mut GameCtx, base: &str) {
+    let list = join(base, "Party");
+    let party: Vec<(String, String)> = keys_of(cx, &list).into_iter().map(|k| (crate::i18n::tr_any(&k).to_string(), join(&list, &k))).collect();
+    panel(ui, "Party", |ui| {
+        p5s_levels(ui, cx, "p5s_party", &party);
+        ui.weak(tr("Setting a level also sets the experience it starts at. Futaba always has the protagonist's level."));
+    });
+    let others: Vec<(String, String)> = party.into_iter().filter(|(_, p)| cx.get(&join(p, "Skill 1")).is_some()).collect();
+    panel(ui, "Skills", |ui| persona_names(ui, cx, "p5s_party_skills", &others, false));
+}
+
+fn p5s_personas(ui: &mut Ui, cx: &mut GameCtx, base: &str) {
+    let list = join(base, "Carried");
+    let slots: Vec<(String, String)> = keys_of(cx, &list).into_iter().map(|k| (cx.text(&join(&list, &k)).unwrap_or_default(), join(&list, &k))).collect();
+    if slots.is_empty() {
+        return;
+    }
+    let held: Vec<(String, String)> = slots.iter().filter(|(n, _)| n != "None").map(|(n, _)| (n.clone(), join(&join(base, "Personas"), n))).collect();
+    panel(ui, "Personas you carry", |ui| {
+        ui.horizontal_wrapped(|ui| {
+            // The filled places and the next empty one.
+            for (_, p) in slots.iter().take(held.len() + 1) {
+                cx.compact(ui, p, 150.0);
+            }
+        });
+        ui.weak(tr("Pick a Persona in the empty place to add it, or None to let one go. The one in use has to stay."));
+    });
+    panel(ui, "Level and skills", |ui| {
+        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("p5s_personas_s").show_locked(ui, |ui| {
+            egui::Grid::new("p5s_personas").striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
+                ui.strong(tr("Persona"));
+                ui.strong(tr("Level"));
+                ui.strong(tr("Experience"));
+                for i in 1..=8 {
+                    ui.strong(trf("Skill {0}", &[&i]));
+                }
+                ui.end_row();
+                for (name, p) in &held {
+                    ui.label(name); // i18n-ok: a name from the game
+                    cx.compact(ui, &join(p, "Level"), 44.0);
+                    cx.compact(ui, &join(p, "Experience"), 90.0);
+                    for i in 1..=8 {
+                        cx.compact(ui, &join(p, &format!("Skill {i}")), 130.0);
+                    }
+                    ui.end_row();
+                }
+            });
+        });
+        ui.weak(tr("Setting a level also sets the experience it starts at. Skills fill up from the first slot, and only the last one can be removed."));
+    });
+}
+
+fn p5s_levels(ui: &mut Ui, cx: &mut GameCtx, id: &str, rows: &[(String, String)]) {
+    egui::Grid::new(id).striped(true).spacing([16.0, 4.0]).show(ui, |ui| {
+        ui.label("");
+        ui.strong(tr("Persona"));
+        ui.strong(tr("Level"));
+        ui.strong(tr("Experience"));
+        ui.end_row();
+        for (label, p) in rows {
+            ui.label(label); // i18n-ok: a name from the save, or already translated
+            ui.label(cx.text(&join(p, "Persona")).unwrap_or_default()); // i18n-ok: a name from the game
+            cx.compact(ui, &join(p, "Level"), 44.0);
+            cx.compact(ui, &join(p, "Experience"), 90.0);
+            ui.end_row();
+        }
+    });
 }
 
 // ------------------------------------------------------------------ Final Fantasy X-2
@@ -2319,26 +2424,27 @@ pub fn p5r(ui: &mut Ui, cx: &mut GameCtx) {
     let pages = ["Phantom Thieves".to_string(), "Compendium".into(), "Confidants and social stats".into(), "Items".into()];
     match super::pages(ui, "p5r_tab", &pages) {
         0 => p5r_party(ui, cx),
-        1 => persona_compendium(ui, cx, accent),
+        1 => persona_compendium(ui, cx, "", accent),
         2 => p5r_bonds(ui, cx),
         _ => p5r_items(ui, cx),
     }
 }
 
-/// A Persona game's compendium: a chip per Persona, on when it's registered.
-fn persona_compendium(ui: &mut Ui, cx: &mut GameCtx, accent: Color32) {
-    let mut all = keys_of(cx, "/Compendium");
+/// A Persona game's compendium (in `base`): a chip per Persona, on when it's registered.
+fn persona_compendium(ui: &mut Ui, cx: &mut GameCtx, base: &str, accent: Color32) {
+    let list = join(base, "Compendium");
+    let mut all = keys_of(cx, &list);
     all.sort_by_key(|k| k.to_lowercase());
     if all.is_empty() {
         return;
     }
-    let left: Vec<String> = all.iter().map(|k| join("/Compendium", k)).filter(|p| !cx.flag(p) && cx.can_edit(p)).collect();
+    let left: Vec<String> = all.iter().map(|k| join(&list, k)).filter(|p| !cx.flag(p) && cx.can_edit(p)).collect();
     if super::quick_action(ui, tr("Register every Persona"), tr("Fills the compendium. Personas you already have there keep their level and skills."), !left.is_empty(), tr("Every Persona is already registered.")) {
         for p in &left {
             cx.set(p, Value::Bool(true));
         }
     }
-    let on = all.iter().filter(|k| cx.flag(&join("/Compendium", k))).count();
+    let on = all.iter().filter(|k| cx.flag(&join(&list, k))).count();
     panel(ui, &trf("Compendium ({0} of {1})", &[&on, &all.len()]), |ui| {
         let q = filter_box(ui, "persona_compendium_q", tr("e.g. Jack Frost"));
         let shown: Vec<&String> = all.iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).collect();
@@ -2348,7 +2454,7 @@ fn persona_compendium(ui: &mut Ui, cx: &mut GameCtx, accent: Color32) {
         egui::ScrollArea::vertical().show_list(ui, "persona_compendium", 420.0, |ui| {
             ui.horizontal_wrapped(|ui| {
                 for k in shown {
-                    cx.chip(ui, k, &join("/Compendium", k), accent);
+                    cx.chip(ui, k, &join(&list, k), accent);
                 }
             });
         });
@@ -2393,12 +2499,13 @@ fn p5r_bonds(ui: &mut Ui, cx: &mut GameCtx) {
 
 fn p5r_items(ui: &mut Ui, cx: &mut GameCtx) {
     const ORDER: [&str; 9] = ["Consumables", "Materials and treasures", "Skill cards", "Melee weapons", "Guns", "Armour", "Accessories", "Outfits", "Key items"];
-    persona_items(ui, cx, "p5r_items", &ORDER, tr("How many of each item you carry (up to 99; outfits 0 or 1). Key items are shown, not changed. Items the name list doesn't know show by their item number."));
+    persona_items(ui, cx, "", "p5r_items", &ORDER, tr("How many of each item you carry (up to 99; outfits 0 or 1). Key items are shown, not changed. Items the name list doesn't know show by their item number."));
 }
 
-/// The bag: a tab per kind of item in `order`, a filter and a count for each item.
-fn persona_items(ui: &mut Ui, cx: &mut GameCtx, id: &str, order: &[&str], note: &str) {
-    let mut parts: Vec<String> = keys_of(cx, "/Items").into_iter().filter(|k| !keys_of(cx, &join("/Items", k)).is_empty()).collect();
+/// The bag in `base`: a tab per kind of item in `order`, a filter and a count for each item.
+fn persona_items(ui: &mut Ui, cx: &mut GameCtx, base: &str, id: &str, order: &[&str], note: &str) {
+    let bag = join(base, "Items");
+    let mut parts: Vec<String> = keys_of(cx, &bag).into_iter().filter(|k| !keys_of(cx, &join(&bag, k)).is_empty()).collect();
     if parts.is_empty() {
         return;
     }
@@ -2414,7 +2521,7 @@ fn persona_items(ui: &mut Ui, cx: &mut GameCtx, id: &str, order: &[&str], note: 
             })
             .collect();
         let t = tabs(ui, id, &names);
-        let base = join("/Items", &parts[t]);
+        let base = join(&bag, &parts[t]);
         let q = filter_box(ui, &format!("{id}_q"), tr("item name"));
         let held = egui::Id::new((id, "held"));
         let mut only = ui.data(|d| d.get_temp::<bool>(held)).unwrap_or(false);

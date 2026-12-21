@@ -828,6 +828,51 @@ Only the links you have started are listed. The ranks the story raises are shown
 Game screen: yen, social stats, Social Link ranks, every item by name, the Personas you carry and the compendium, and each party member's level, stats and skills
 = Oyun ekranı: yen, sosyal istatistikler, sosyal bağ dereceleri, adıyla her eşya, taşıdığınız Persona'lar ve rehber ile her ekip üyesinin seviyesi, istatistikleri ve yetenekleri
 
+Ailment remedies
+= Durum tedavileri
+
+Cooking ingredients
+= Yemek malzemeleri
+
+Game screen: money, Persona points and BOND points, every item by name, the party's levels and skills, and the Personas you carry with the compendium, for each save slot
+= Oyun ekranı: her kayıt slotu için para, Persona puanları ve BOND puanları, adlarıyla tüm eşyalar, grubun seviyeleri ve yetenekleri, taşıdığın Persona'lar ve rehber
+
+How many of each item you carry, up to 99. Equipped gear isn't counted.
+= Her eşyadan kaç tane taşıdığın, en fazla 99. Kuşanılan ekipman sayılmaz.
+
+Level and skills
+= Seviye ve yetenekler
+
+Money, items, the party's levels and skills, and the Personas you carry, for each save slot.
+= Her kayıt slotu için para, eşyalar, grubun seviyeleri ve yetenekleri ve taşıdığın Persona'lar.
+
+Persona 5 Strikers
+= Persona 5 Strikers
+
+Persona 5 Strikers save
+= Persona 5 Strikers kaydı
+
+Persona points
+= Persona puanları
+
+Personas you carry
+= Taşıdığın Persona'lar
+
+Pick a Persona in the empty place to add it, or None to let one go. The one in use has to stay.
+= Eklemek için boş yerde bir Persona seç, bırakmak için Yok'u seç. Kullanılan Persona kalmak zorunda.
+
+Save slot {0}
+= Kayıt slotu {0}
+
+Setting a level also sets the experience it starts at. Futaba always has the protagonist's level.
+= Seviyeyi değiştirmek, o seviyenin başladığı deneyimi de ayarlar. Futaba'nın seviyesi her zaman başkarakterle aynıdır.
+
+Setting a level also sets the experience it starts at. Skills fill up from the first slot, and only the last one can be removed.
+= Seviyeyi değiştirmek, o seviyenin başladığı deneyimi de ayarlar. Yetenekler ilk yerden başlayarak dolar ve yalnızca sonuncusu kaldırılabilir.
+
+Unspent BOND points
+= Harcanmamış BOND puanları
+
 # src/game_ui: Nioh 2, S.T.A.L.K.E.R., Salt and Sanctuary
 
 Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Items are listed by name. You can change how many consumables, smithing materials and ammunition you have, and the level, familiarity and effects of your gear. Edit offline only
@@ -2953,9 +2998,6 @@ Each character's health, attack, defence, special bars and skill slots (a level-
 
 Beli and the quantity of every coin you already own (by coin id). The object checksums are updated when you save.
 = Beli ve zaten sahip olduğunuz her madeni paranın miktarı (para kimliğine göre). Nesne sağlama toplamları kaydederken güncellenir.
-
-For each save slot: money, Persona points, BOND points and the stacks you already hold of consumables, cooking ingredients, incenses, remedies and skill cards. The checksum is updated when you save.
-= Her kayıt slotu için: para, Persona puanları, BOND puanları ve zaten elinizde bulunan sarf malzemesi, yemek malzemesi, tütsü, ilaç ve yetenek kartı yığınları. Sağlama toplamı kaydederken güncellenir.
 
 Each custom character's level, experience, attribute points and the six attributes (up to 100). The save has no checksum we know of.
 = Her özel karakterin seviyesi, deneyimi, nitelik puanları ve altı niteliği (en fazla 100). Kayıtta bildiğimiz bir sağlama toplamı yoktur.
@@ -27771,9 +27813,6 @@ Game screen: for each of the three slots the treasures you hold, the medals and 
 
 Game screen: for each player slot the best time of all twenty missions on every difficulty, all cheats and the control options. The slot's Rare sum is made again on save. Checked on public saves
 = Oyun ekranı: her oyuncu slotu için her zorlukta yirmi görevin tümünün en iyi süresi, tüm hileler ve kontrol seçenekleri. Slotun Rare toplamı kaydederken yeniden üretilir. Herkese açık kayıtlarda denetlendi
-
-Game screen: for each save slot, money, Persona points, BOND points and the consumable, cooking, incense, remedy and skill-card stacks you hold. The encrypted save is opened and its checksum kept right. Checked on a public save
-= Oyun ekranı: her kayıt slotu için para, Persona puanları, BOND puanları ve elinizdeki tüketilebilir, yemek, tütsü, ilaç ve yetenek kartı yığınları. Şifreli kayıt açılır ve sağlama toplamı doğru tutulur. Herkese açık bir kayıtta denetlendi
 
 Game screen: for each slot health (in quarter hearts), magic, rupees, the equipment and wallet, every item, bag and quantity, the figurines, the dungeons' maps, compasses and keys, the songs and quest items and the events (Big Octos, mini-games, postbox and more). Opens the .gci of the NTSC, PAL, Japanese and Korean discs; the sum is made again and the sword, shield and bracelet flags follow the equipment you pick. The heart piece flags, day time and map location are left out. Checked on public saves
 = Oyun ekranı: her slot için sağlık (çeyrek kalp olarak), büyü, rupiler, ekipman ve cüzdan, her eşya, çanta ve miktar, heykelcikler, zindanların haritaları, pusulaları ve anahtarları, şarkılar ve görev eşyaları ile olaylar (Big Octo'lar, mini oyunlar, posta kutusu ve daha fazlası). NTSC, PAL, Japon ve Kore disklerinin .gci dosyasını açar; toplam yeniden üretilir ve kılıç, kalkan ve bilezik bayrakları seçtiğiniz ekipmanı izler. Kalp parçası bayrakları, günün saati ve harita konumu dışarıda bırakılır. Herkese açık kayıtlarda denetlendi

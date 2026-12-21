@@ -828,6 +828,51 @@ Only the links you have started are listed. The ranks the story raises are shown
 Game screen: yen, social stats, Social Link ranks, every item by name, the Personas you carry and the compendium, and each party member's level, stats and skills
 = Schermata del gioco: yen, statistiche sociali, gradi dei legami sociali, ogni oggetto per nome, le Persona che porti e il compendio, e livello, statistiche e abilità di ogni membro del gruppo
 
+Ailment remedies
+= Rimedi per gli stati
+
+Cooking ingredients
+= Ingredienti da cucina
+
+Game screen: money, Persona points and BOND points, every item by name, the party's levels and skills, and the Personas you carry with the compendium, for each save slot
+= Schermata di gioco: per ogni slot di salvataggio, denaro, punti Persona e punti BOND, tutti gli oggetti per nome, livelli e abilità del gruppo, le Persona che porti e il compendio
+
+How many of each item you carry, up to 99. Equipped gear isn't counted.
+= Quanti ne porti di ogni oggetto, fino a 99. L'equipaggiamento indossato non è contato.
+
+Level and skills
+= Livello e abilità
+
+Money, items, the party's levels and skills, and the Personas you carry, for each save slot.
+= Denaro, oggetti, livelli e abilità del gruppo e le Persona che porti, per ogni slot di salvataggio.
+
+Persona 5 Strikers
+= Persona 5 Strikers
+
+Persona 5 Strikers save
+= Salvataggio di Persona 5 Strikers
+
+Persona points
+= Punti Persona
+
+Personas you carry
+= Persona che porti
+
+Pick a Persona in the empty place to add it, or None to let one go. The one in use has to stay.
+= Scegli una Persona nel posto vuoto per aggiungerla, o Nessuno per lasciarne una. Quella in uso deve restare.
+
+Save slot {0}
+= Slot di salvataggio {0}
+
+Setting a level also sets the experience it starts at. Futaba always has the protagonist's level.
+= Cambiando il livello cambia anche l'esperienza con cui inizia. Futaba ha sempre il livello del protagonista.
+
+Setting a level also sets the experience it starts at. Skills fill up from the first slot, and only the last one can be removed.
+= Cambiando il livello cambia anche l'esperienza con cui inizia. Le abilità si riempiono dal primo posto e solo l'ultima si può togliere.
+
+Unspent BOND points
+= Punti BOND non spesi
+
 # src/game_ui: Nioh 2, S.T.A.L.K.E.R., Salt and Sanctuary
 
 Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Items are listed by name. You can change how many consumables, smithing materials and ammunition you have, and the level, familiarity and effects of your gear. Edit offline only
@@ -2953,9 +2998,6 @@ Each character's health, attack, defence, special bars and skill slots (a level-
 
 Beli and the quantity of every coin you already own (by coin id). The object checksums are updated when you save.
 = Beli e la quantità di ogni moneta che possiedi già (per id moneta). I checksum degli oggetti vengono aggiornati al salvataggio.
-
-For each save slot: money, Persona points, BOND points and the stacks you already hold of consumables, cooking ingredients, incenses, remedies and skill cards. The checksum is updated when you save.
-= Per ogni slot di salvataggio: denaro, punti Persona, punti BOND e le scorte che possiedi già di consumabili, ingredienti di cucina, incensi, rimedi e carte abilità. Il checksum viene aggiornato al salvataggio.
 
 Each custom character's level, experience, attribute points and the six attributes (up to 100). The save has no checksum we know of.
 = Livello, esperienza, punti attributo e i sei attributi (fino a 100) di ogni personaggio personalizzato. Il salvataggio non ha alcun checksum a noi noto.
@@ -27771,9 +27813,6 @@ Game screen: for each of the three slots the treasures you hold, the medals and 
 
 Game screen: for each player slot the best time of all twenty missions on every difficulty, all cheats and the control options. The slot's Rare sum is made again on save. Checked on public saves
 = Schermata del gioco: per ogni slot giocatore il miglior tempo di tutte le venti missioni a ogni difficoltà, tutti i trucchi e le opzioni dei controlli. La somma Rare dello slot viene rifatta al salvataggio. Verificato su salvataggi pubblici
-
-Game screen: for each save slot, money, Persona points, BOND points and the consumable, cooking, incense, remedy and skill-card stacks you hold. The encrypted save is opened and its checksum kept right. Checked on a public save
-= Schermata del gioco: per ogni slot di salvataggio, denaro, punti Persona, punti BOND e le pile di consumabili, cucina, incenso, rimedi e carte abilità che possiedi. Il salvataggio cifrato viene aperto e il suo checksum mantenuto corretto. Verificato su un salvataggio pubblico
 
 Game screen: for each slot health (in quarter hearts), magic, rupees, the equipment and wallet, every item, bag and quantity, the figurines, the dungeons' maps, compasses and keys, the songs and quest items and the events (Big Octos, mini-games, postbox and more). Opens the .gci of the NTSC, PAL, Japanese and Korean discs; the sum is made again and the sword, shield and bracelet flags follow the equipment you pick. The heart piece flags, day time and map location are left out. Checked on public saves
 = Schermata del gioco: per ogni slot salute (in quarti di cuore), magia, rupie, l'equipaggiamento e il portafoglio, ogni oggetto, borsa e quantità, le statuette, le mappe, le bussole e le chiavi dei dungeon, i canti e gli oggetti missione e gli eventi (Big Octo, minigiochi, cassetta postale e altro). Apre il .gci dei dischi NTSC, PAL, giapponese e coreano; la somma viene rifatta e i flag di spada, scudo e bracciale seguono l'equipaggiamento che scegli. I flag dei pezzi di cuore, l'ora del giorno e la posizione sulla mappa sono omessi. Verificato su salvataggi pubblici

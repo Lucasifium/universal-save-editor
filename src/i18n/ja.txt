@@ -828,6 +828,51 @@ Only the links you have started are listed. The ranks the story raises are shown
 Game screen: yen, social stats, Social Link ranks, every item by name, the Personas you carry and the compendium, and each party member's level, stats and skills
 = ゲーム画面: 円、人間パラメータ、コミュのランク、名前つきの全アイテム、所持ペルソナとペルソナ全書、仲間それぞれのレベル・能力値・スキル
 
+Ailment remedies
+= 状態異常の回復薬
+
+Cooking ingredients
+= 料理の材料
+
+Game screen: money, Persona points and BOND points, every item by name, the party's levels and skills, and the Personas you carry with the compendium, for each save slot
+= ゲーム画面：セーブスロットごとに、所持金、ペルソナポイント、BONDポイント、名前つきの全アイテム、仲間のレベルとスキル、所持ペルソナとペルソナ全書
+
+How many of each item you carry, up to 99. Equipped gear isn't counted.
+= 各アイテムの所持数です（最大99）。装備中のものは数に入りません。
+
+Level and skills
+= レベルとスキル
+
+Money, items, the party's levels and skills, and the Personas you carry, for each save slot.
+= セーブスロットごとの所持金、アイテム、仲間のレベルとスキル、所持ペルソナ。
+
+Persona 5 Strikers
+= ペルソナ5 スクランブル
+
+Persona 5 Strikers save
+= Persona 5 Strikers のセーブ
+
+Persona points
+= ペルソナポイント
+
+Personas you carry
+= 所持ペルソナ
+
+Pick a Persona in the empty place to add it, or None to let one go. The one in use has to stay.
+= 空きの枠でペルソナを選ぶと追加され、「なし」を選ぶと手放します。使用中のペルソナは外せません。
+
+Save slot {0}
+= セーブスロット{0}
+
+Setting a level also sets the experience it starts at. Futaba always has the protagonist's level.
+= レベルを変えると、経験値もそのレベルの開始値になります。双葉のレベルは常に主人公と同じです。
+
+Setting a level also sets the experience it starts at. Skills fill up from the first slot, and only the last one can be removed.
+= レベルを変えると、経験値もそのレベルの開始値になります。スキルは最初の枠から順に埋まり、外せるのは最後のものだけです。
+
+Unspent BOND points
+= 未使用のBONDポイント
+
 # src/game_ui: Nioh 2, S.T.A.L.K.E.R., Salt and Sanctuary
 
 Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Items are listed by name. You can change how many consumables, smithing materials and ammunition you have, and the level, familiarity and effects of your gear. Edit offline only
@@ -2953,9 +2998,6 @@ Each character's health, attack, defence, special bars and skill slots (a level-
 
 Beli and the quantity of every coin you already own (by coin id). The object checksums are updated when you save.
 = ベリーと、すでに所持している各コインの数量（コインID別）。保存時にオブジェクトのチェックサムが更新されます。
-
-For each save slot: money, Persona points, BOND points and the stacks you already hold of consumables, cooking ingredients, incenses, remedies and skill cards. The checksum is updated when you save.
-= 各セーブスロットの、お金、ペルソナポイント、BONDポイントと、すでに持っている消耗品、料理の材料、お香、状態異常の薬、スキルカードのスタック。保存時にチェックサムが更新されます。
 
 Each custom character's level, experience, attribute points and the six attributes (up to 100). The save has no checksum we know of.
 = 各カスタムキャラクターのレベル、経験値、アトリビュートポイントと6つのアトリビュート（最大100）。このセーブには既知のチェックサムはありません。
@@ -27862,9 +27904,6 @@ Game screen: for each of the three slots the treasures you hold, the medals and 
 
 Game screen: for each player slot the best time of all twenty missions on every difficulty, all cheats and the control options. The slot's Rare sum is made again on save. Checked on public saves
 = ゲーム画面: 各プレイヤースロットの、すべての難易度における 20 ミッション全部のベストタイム、すべてのチート、操作オプション。スロットの Rare 合計値は保存時に作り直されます。公開セーブで確認済みですが
-
-Game screen: for each save slot, money, Persona points, BOND points and the consumable, cooking, incense, remedy and skill-card stacks you hold. The encrypted save is opened and its checksum kept right. Checked on a public save
-= ゲーム画面: 各セーブスロットの所持金、ペルソナポイント、BOND ポイント、所持している消耗品、料理、お香、治療薬、スキルカードのスタック。暗号化されたセーブを開き、チェックサムを正しく保ちます。公開セーブで確認済みですが
 
 Game screen: for each slot health (in quarter hearts), magic, rupees, the equipment and wallet, every item, bag and quantity, the figurines, the dungeons' maps, compasses and keys, the songs and quest items and the events (Big Octos, mini-games, postbox and more). Opens the .gci of the NTSC, PAL, Japanese and Korean discs; the sum is made again and the sword, shield and bracelet flags follow the equipment you pick. The heart piece flags, day time and map location are left out. Checked on public saves
 = ゲーム画面: 各スロットの体力 (ハート 1/4 単位)、魔力、ルピー、装備とお財布、すべてのアイテム、バッグ、数量、フィギュア、ダンジョンのマップ、コンパス、鍵、歌とクエストアイテム、イベント (Big Octo、ミニゲーム、ポストなど)。NTSC、PAL、日本版、韓国版ディスクの .gci を開きます。合計値は作り直され、剣、盾、ブレスレットのフラグは選んだ装備に合わせて変わります。ハートのかけらのフラグ、時刻、マップ上の位置は対象外です。公開セーブで確認済みですが

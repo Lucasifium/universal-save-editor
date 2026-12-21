@@ -828,6 +828,51 @@ Only the links you have started are listed. The ranks the story raises are shown
 Game screen: yen, social stats, Social Link ranks, every item by name, the Personas you carry and the compendium, and each party member's level, stats and skills
 = 游戏界面：日元、社交属性、Social Link 等级、按名称列出的所有物品、携带的人格面具和人格面具全书，以及每位队员的等级、属性和技能
 
+Ailment remedies
+= 异常状态药品
+
+Cooking ingredients
+= 烹饪食材
+
+Game screen: money, Persona points and BOND points, every item by name, the party's levels and skills, and the Personas you carry with the compendium, for each save slot
+= 游戏界面：每个存档位的金钱、Persona 点数和 BOND 点数、按名称列出的所有物品、队伍的等级和技能，以及携带的 Persona 和人格面具全书
+
+How many of each item you carry, up to 99. Equipped gear isn't counted.
+= 每种物品的携带数量，最多 99。已装备的不计算在内。
+
+Level and skills
+= 等级和技能
+
+Money, items, the party's levels and skills, and the Personas you carry, for each save slot.
+= 每个存档位的金钱、物品、队伍的等级和技能，以及携带的 Persona。
+
+Persona 5 Strikers
+= 女神异闻录5 对决：幽灵先锋
+
+Persona 5 Strikers save
+= Persona 5 Strikers 存档
+
+Persona points
+= Persona 点数
+
+Personas you carry
+= 携带的 Persona
+
+Pick a Persona in the empty place to add it, or None to let one go. The one in use has to stay.
+= 在空位选择 Persona 即可添加，选择“无”则移除。正在使用的必须保留。
+
+Save slot {0}
+= 存档位 {0}
+
+Setting a level also sets the experience it starts at. Futaba always has the protagonist's level.
+= 更改等级时，经验值也会设为该等级的起始值。双叶的等级始终与主角相同。
+
+Setting a level also sets the experience it starts at. Skills fill up from the first slot, and only the last one can be removed.
+= 更改等级时，经验值也会设为该等级的起始值。技能从第一格起依次填入，只能移除最后一个。
+
+Unspent BOND points
+= 未使用的 BOND 点数
+
 # src/game_ui: Nioh 2, S.T.A.L.K.E.R., Salt and Sanctuary
 
 Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Items are listed by name. You can change how many consumables, smithing materials and ammunition you have, and the level, familiarity and effects of your gear. Edit offline only
@@ -2953,9 +2998,6 @@ Each character's health, attack, defence, special bars and skill slots (a level-
 
 Beli and the quantity of every coin you already own (by coin id). The object checksums are updated when you save.
 = 贝里以及你已拥有的每种硬币的数量（按硬币 ID）。保存时会更新对象校验和。
-
-For each save slot: money, Persona points, BOND points and the stacks you already hold of consumables, cooking ingredients, incenses, remedies and skill cards. The checksum is updated when you save.
-= 每个存档位：金钱、人格面具点数、羁绊点数，以及你已持有的消耗品、烹饪食材、香、状态药和技能卡的数量。保存时会更新校验和。
 
 Each custom character's level, experience, attribute points and the six attributes (up to 100). The save has no checksum we know of.
 = 每个自定义角色的等级、经验、属性点和六项属性（最高 100）。该存档没有我们已知的校验和。
@@ -27835,9 +27877,6 @@ Game screen: for each of the three slots the treasures you hold, the medals and 
 
 Game screen: for each player slot the best time of all twenty missions on every difficulty, all cheats and the control options. The slot's Rare sum is made again on save. Checked on public saves
 = 游戏界面：每个玩家存档位在各难度下全部二十个任务的最佳时间、所有秘籍和操作选项。保存时会重新生成存档位的 Rare 校验和。已在公开存档上检查
-
-Game screen: for each save slot, money, Persona points, BOND points and the consumable, cooking, incense, remedy and skill-card stacks you hold. The encrypted save is opened and its checksum kept right. Checked on a public save
-= 游戏界面：每个存档位的金钱、Persona 点数、BOND 点数，以及你持有的消耗品、料理、香、药剂和技能卡堆叠。加密的存档会被打开，并保持其校验和正确。已在公开存档上检查
 
 Game screen: for each slot health (in quarter hearts), magic, rupees, the equipment and wallet, every item, bag and quantity, the figurines, the dungeons' maps, compasses and keys, the songs and quest items and the events (Big Octos, mini-games, postbox and more). Opens the .gci of the NTSC, PAL, Japanese and Korean discs; the sum is made again and the sword, shield and bracelet flags follow the equipment you pick. The heart piece flags, day time and map location are left out. Checked on public saves
 = 游戏界面：每个存档位的生命值（以四分之一心为单位）、魔力、卢比、装备和钱包、每件物品、背包和数量、手办、地牢的地图、指南针和钥匙、歌曲和任务物品，以及事件（Big Octo、小游戏、邮箱等）。可打开 NTSC、PAL、日版和韩版光盘的 .gci；校验和会重新生成，剑、盾和手镯的标志会跟随你选择的装备。心之碎片标志、白天时间和地图位置未包含在内。已在公开存档上检查

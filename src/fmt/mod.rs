@@ -263,6 +263,8 @@ mod p3r_tables;
 pub mod p4g;
 mod p4g_forms;
 mod p4g_tables;
+mod p5s;
+mod p5s_tables;
 pub mod ao;
 pub mod p3p;
 mod p3p_tables;
