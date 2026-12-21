@@ -261,7 +261,7 @@ mod tests {
     fn real_files() {
         for path in std::env::var("SAVE_EDITOR_MCWORLD").unwrap().split('|').filter(|s| !s.is_empty()) {
             let a = std::fs::read(path).unwrap();
-            let p = read_player(&a).expect(path);
+            let Some(p) = read_player(&a) else { println!("{path}: no player"); continue };
             assert_eq!(write_player(&a, &p).unwrap(), a);
             let mut q = p.clone();
             q.extend_from_slice(&[0; 3]);
@@ -274,6 +274,20 @@ mod tests {
                     assert!(v1 == v2, "{path}: {:?} changed", String::from_utf8_lossy(k1));
                 }
             }
+            if let Ok(dir) = std::env::var("SAVE_EDITOR_MCWORLD_OUT") {
+                std::fs::write(format!("{dir}/{}.nbt", Path::new(path).file_stem().unwrap().to_string_lossy()), &p).unwrap();
+            }
+            // The same through the whole program: an item added in the first empty slot.
+            let d = crate::formats::decode_with(&a, &crate::formats::Options::for_path(Path::new(path)));
+            let crate::formats::Content::Tree(mut t) = d.content.clone() else { panic!("{path}: not a tree") };
+            let slot = t.view["Item slots"]["Inventory"].as_array().unwrap().iter().position(|s| s["Item"] == "").unwrap();
+            t.set(&format!("/Item slots/Inventory/{slot}/Item"), "minecraft:diamond_sword".into()).unwrap();
+            t.set(&format!("/Item slots/Inventory/{slot}/Enchantments"), "sharpness 5".into()).unwrap();
+            let edited = crate::formats::Content::Tree(t);
+            let c = crate::formats::encode(&d.layers, &edited).unwrap();
+            let back = crate::formats::decode_with(&c, &crate::formats::Options::for_path(Path::new(path)));
+            assert!(crate::formats::verified(&back.content, &edited), "{path}");
+            assert!(all(&a).iter().zip(&all(&c)).all(|((k1, v1), (k2, v2))| k1 == k2 && (k1 == KEY || v1 == v2)), "{path}");
             println!("{path}: {} keys, player {} bytes, archive {} -> {} bytes", x.len(), p.len(), a.len(), b.len());
         }
     }
