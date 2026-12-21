@@ -3551,7 +3551,7 @@ pub fn inquisition(ui: &mut Ui, cx: &mut GameCtx) {
                     if i > 0 {
                         ui.add_space(32.0);
                     }
-                    egui::Grid::new(("dai_party", i)).striped(true).spacing([16.0, 4.0]).show(ui, |ui| {
+                    egui::Grid::new(("dai_party", i)).striped(true).spacing([if tables == 2 { 16.0 } else { 10.0 }, 4.0]).show(ui, |ui| {
                         ui.strong("");
                         ui.strong(tr("Experience"));
                         ui.strong(tr("Ability points"));
@@ -3559,8 +3559,8 @@ pub fn inquisition(ui: &mut Ui, cx: &mut GameCtx) {
                         for n in part {
                             let p = join(&base, n);
                             ui.label(tr_any(n));
-                            cx.compact(ui, &join(&p, "Experience"), 100.0);
-                            cx.compact(ui, &join(&p, "Ability points"), 80.0);
+                            cx.compact(ui, &join(&p, "Experience"), if tables == 2 { 100.0 } else { 72.0 });
+                            cx.compact(ui, &join(&p, "Ability points"), if tables == 2 { 80.0 } else { 60.0 });
                             ui.end_row();
                         }
                     });
