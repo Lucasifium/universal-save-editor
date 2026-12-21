@@ -40535,6 +40535,60 @@ Magic and abilities
 Learn all magic
 = Выучить всю магию
 
+bf2savefile.sav (title id 0100E95004038000)
+= bf2savefile.sav (ID игры 0100E95004038000)
+
+Game screen: gold, every driver's bonus experience, SP, ideas and weapon points, and items by name (collectibles, core crystals, core chips, accessories, aux cores, pouch items, boosters, treasure), with Max crafting materials (99 each)
+= Экран игры: золото, бонусный опыт, SP, идеи и очки оружия каждого мастера и все предметы по названиям (коллекционные предметы, кристаллы ядра, чипы ядра, аксессуары, вспомогательные ядра, предметы для сумки, усилители, сокровища), с кнопкой максимума материалов (по 99)
+
+A Switch save from an emulator or a dump (bf2savefile.sav).
+= Сохранение Switch из эмулятора или дампа (bf2savefile.sav).
+
+Aux cores
+= Вспомогательные ядра
+
+Unrefined aux cores
+= Необработанные вспомогательные ядра
+
+Boosters
+= Усилители
+
+Truth
+= Истина
+
+Compassion
+= Сострадание
+
+Justice
+= Справедливость
+
+Core chips
+= Чипы ядра
+
+Core crystals
+= Кристаллы ядра
+
+Drivers
+= Мастера клинков
+
+Ether crystals
+= Кристаллы эфира
+
+Pouch items
+= Предметы для сумки
+
+Salvage cylinders
+= Баллоны для подъёма
+
+Treasure
+= Сокровища
+
+The points left to spend on arts. Only the weapons a driver has used are listed.
+= Очки, которые ещё можно потратить на приёмы. Показано только оружие, которым мастер уже пользовался.
+
+Sets everything used to refine aux cores to 99, the most the game holds. Quest items are left alone.
+= Устанавливает всё, что нужно для обработки вспомогательных ядер, на 99, предел игры. Предметы заданий не меняются.
+
 Learn all abilities
 = Выучить все способности
 

@@ -587,6 +587,63 @@ pub(super) const LONGDRIVE_PROP: Spec = Spec {
     tables: &[],
 };
 
+// ------------------------------------------------------------------ Xenoblade Chronicles 2
+
+/// An item list of Xenoblade Chronicles 2.
+const fn xc2_items(title: &'static str, path: &'static str, max: Option<Max>) -> List {
+    List { title, path, shape: Shape::Map, names: &[], max }
+}
+
+pub(super) const XC2: Spec = Spec {
+    name: "Xenoblade Chronicles 2",
+    tab: "Party",
+    accent: (70, 190, 130),
+    kind: Some(crate::fmt::xc2::KIND),
+    markers: &["/Party/Gold"],
+    subtitle: "A Switch save from an emulator or a dump (bf2savefile.sav).",
+    tiles: &[("Gold", "/Party/Gold"), ("Ether crystals", "/Party/Ether crystals"), ("Play time", "/Party/Play time")],
+    sections: &[],
+    lists: &[
+        xc2_items(
+            "Collectibles",
+            "/Collectibles",
+            Some(Max {
+                ids: &crate::fmt::xc2_tables::REFINING,
+                cap: crate::fmt::xc2::STACK,
+                caps: &[],
+                estimate: false,
+                label: "",
+                about: "Sets everything used to refine aux cores to 99, the most the game holds. Quest items are left alone.",
+            }),
+        ),
+        xc2_items("Core crystals", "/Core crystals", None),
+        xc2_items("Core chips", "/Core chips", None),
+        xc2_items("Accessories", "/Accessories", None),
+        xc2_items("Aux cores", "/Aux cores", None),
+        xc2_items("Unrefined aux cores", "/Unrefined aux cores", None),
+        xc2_items("Pouch items", "/Pouch items", None),
+        xc2_items("Boosters", "/Boosters", None),
+        xc2_items("Treasure", "/Treasure", None),
+        xc2_items("Salvage cylinders", "/Salvage cylinders", None),
+    ],
+    tables: &[Table {
+        title: "Drivers",
+        path: "/Drivers",
+        name: &[],
+        cols: &[
+            ("Level", "/Level"),
+            ("Bonus experience", "/Bonus experience"),
+            ("SP", "/SP"),
+            ("Bravery", "/Bravery"),
+            ("Truth", "/Truth"),
+            ("Compassion", "/Compassion"),
+            ("Justice", "/Justice"),
+        ],
+        only: &[],
+        names: &[],
+    }],
+};
+
 // ------------------------------------------------------------------ Xenoblade Chronicles 3
 
 pub(super) const XC3: Spec = Spec {

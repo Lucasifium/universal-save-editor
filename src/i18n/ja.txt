@@ -40520,6 +40520,60 @@ Magic and abilities
 Learn all magic
 = 魔法をすべて習得
 
+bf2savefile.sav (title id 0100E95004038000)
+= bf2savefile.sav（タイトルID 0100E95004038000）
+
+Game screen: gold, every driver's bonus experience, SP, ideas and weapon points, and items by name (collectibles, core crystals, core chips, accessories, aux cores, pouch items, boosters, treasure), with Max crafting materials (99 each)
+= ゲーム画面：ゴールド、各ドライバーのボーナス経験値、SP、イデア、ウェポンポイント、すべてのアイテムを名前付きで（コレクション、コアクリスタル、コアチップ、アクセサリー、アシストコア、ポーチアイテム、ブースター、お宝）。クラフト素材を最大に（各99）
+
+A Switch save from an emulator or a dump (bf2savefile.sav).
+= エミュレーターまたは吸い出しで得た Switch のセーブ（bf2savefile.sav）。
+
+Aux cores
+= アシストコア
+
+Unrefined aux cores
+= 未精製のアシストコア
+
+Boosters
+= ブースター
+
+Truth
+= 理
+
+Compassion
+= 慈
+
+Justice
+= 義
+
+Core chips
+= コアチップ
+
+Core crystals
+= コアクリスタル
+
+Drivers
+= ドライバー
+
+Ether crystals
+= エーテル結晶
+
+Pouch items
+= ポーチアイテム
+
+Salvage cylinders
+= サルベージ用シリンダー
+
+Treasure
+= お宝
+
+The points left to spend on arts. Only the weapons a driver has used are listed.
+= アーツに使える残りのポイントです。ドライバーが使ったことのある武器だけが表示されます。
+
+Sets everything used to refine aux cores to 99, the most the game holds. Quest items are left alone.
+= アシストコアの精製に使うものをすべて、ゲームの上限の99にします。クエストアイテムは変更しません。
+
 Learn all abilities
 = アビリティをすべて習得
 

@@ -40538,6 +40538,60 @@ Magic and abilities
 Learn all magic
 = Impara tutte le magie
 
+bf2savefile.sav (title id 0100E95004038000)
+= bf2savefile.sav (ID titolo 0100E95004038000)
+
+Game screen: gold, every driver's bonus experience, SP, ideas and weapon points, and items by name (collectibles, core crystals, core chips, accessories, aux cores, pouch items, boosters, treasure), with Max crafting materials (99 each)
+= Schermata di gioco: oro, esperienza bonus, SP, idee e punti arma di ogni ductor, e tutti gli oggetti per nome (collezionabili, cristalli nucleo, chip nucleo, accessori, nuclei ausiliari, oggetti della borsa, booster, tesori), con Materiali da creazione al massimo (99 ciascuno)
+
+A Switch save from an emulator or a dump (bf2savefile.sav).
+= Un salvataggio Switch da un emulatore o da un dump (bf2savefile.sav).
+
+Aux cores
+= Nuclei ausiliari
+
+Unrefined aux cores
+= Nuclei ausiliari grezzi
+
+Boosters
+= Booster
+
+Truth
+= Verità
+
+Compassion
+= Compassione
+
+Justice
+= Giustizia
+
+Core chips
+= Chip nucleo
+
+Core crystals
+= Cristalli nucleo
+
+Drivers
+= Ductor
+
+Ether crystals
+= Cristalli di etere
+
+Pouch items
+= Oggetti della borsa
+
+Salvage cylinders
+= Bombole da recupero
+
+Treasure
+= Tesori
+
+The points left to spend on arts. Only the weapons a driver has used are listed.
+= I punti ancora da spendere nelle arti. Sono elencate solo le armi già usate dal ductor.
+
+Sets everything used to refine aux cores to 99, the most the game holds. Quest items are left alone.
+= Porta a 99, il massimo del gioco, tutto ciò che serve a raffinare i nuclei ausiliari. Gli oggetti delle missioni non vengono toccati.
+
 Learn all abilities
 = Impara tutte le abilità
 

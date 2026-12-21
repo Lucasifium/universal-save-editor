@@ -40540,6 +40540,60 @@ Magic and abilities
 Learn all magic
 = 모든 마법 습득
 
+bf2savefile.sav (title id 0100E95004038000)
+= bf2savefile.sav (타이틀 ID 0100E95004038000)
+
+Game screen: gold, every driver's bonus experience, SP, ideas and weapon points, and items by name (collectibles, core crystals, core chips, accessories, aux cores, pouch items, boosters, treasure), with Max crafting materials (99 each)
+= 게임 화면: 골드, 각 드라이버의 보너스 경험치, SP, 이데아, 무기 포인트, 이름으로 표시되는 모든 아이템(수집품, 코어 크리스탈, 코어 칩, 액세서리, 보조 코어, 파우치 아이템, 부스터, 보물), 제작 재료 최대(각 99)
+
+A Switch save from an emulator or a dump (bf2savefile.sav).
+= 에뮬레이터나 덤프에서 가져온 Switch 세이브 (bf2savefile.sav).
+
+Aux cores
+= 보조 코어
+
+Unrefined aux cores
+= 정제 전 보조 코어
+
+Boosters
+= 부스터
+
+Truth
+= 진실
+
+Compassion
+= 자비
+
+Justice
+= 정의
+
+Core chips
+= 코어 칩
+
+Core crystals
+= 코어 크리스탈
+
+Drivers
+= 드라이버
+
+Ether crystals
+= 에테르 결정
+
+Pouch items
+= 파우치 아이템
+
+Salvage cylinders
+= 샐비지용 실린더
+
+Treasure
+= 보물
+
+The points left to spend on arts. Only the weapons a driver has used are listed.
+= 아츠에 쓸 수 있는 남은 포인트입니다. 드라이버가 사용해 본 무기만 표시됩니다.
+
+Sets everything used to refine aux cores to 99, the most the game holds. Quest items are left alone.
+= 보조 코어 정제에 쓰이는 모든 것을 게임 최대치인 99로 설정합니다. 퀘스트 아이템은 그대로 둡니다.
+
 Learn all abilities
 = 모든 어빌리티 습득
 

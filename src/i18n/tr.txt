@@ -40535,6 +40535,60 @@ Magic and abilities
 Learn all magic
 = Tüm büyüleri öğren
 
+bf2savefile.sav (title id 0100E95004038000)
+= bf2savefile.sav (oyun kimliği 0100E95004038000)
+
+Game screen: gold, every driver's bonus experience, SP, ideas and weapon points, and items by name (collectibles, core crystals, core chips, accessories, aux cores, pouch items, boosters, treasure), with Max crafting materials (99 each)
+= Oyun ekranı: altın, her sürücünün bonus deneyimi, SP'si, fikirleri ve silah puanları, adlarıyla tüm eşyalar (koleksiyon eşyaları, çekirdek kristalleri, çekirdek çipleri, aksesuarlar, yardımcı çekirdekler, kese eşyaları, güçlendiriciler, hazineler) ve en fazla üretim malzemesi (her biri 99)
+
+A Switch save from an emulator or a dump (bf2savefile.sav).
+= Emülatörden veya dökümden alınmış Switch kaydı (bf2savefile.sav).
+
+Aux cores
+= Yardımcı çekirdekler
+
+Unrefined aux cores
+= İşlenmemiş yardımcı çekirdekler
+
+Boosters
+= Güçlendiriciler
+
+Truth
+= Hakikat
+
+Compassion
+= Merhamet
+
+Justice
+= Adalet
+
+Core chips
+= Çekirdek çipleri
+
+Core crystals
+= Çekirdek kristalleri
+
+Drivers
+= Sürücüler
+
+Ether crystals
+= Eter kristalleri
+
+Pouch items
+= Kese eşyaları
+
+Salvage cylinders
+= Kurtarma tüpleri
+
+Treasure
+= Hazineler
+
+The points left to spend on arts. Only the weapons a driver has used are listed.
+= Sanatlara harcanabilecek kalan puanlar. Yalnızca sürücünün kullandığı silahlar listelenir.
+
+Sets everything used to refine aux cores to 99, the most the game holds. Quest items are left alone.
+= Yardımcı çekirdekleri işlemekte kullanılan her şeyi oyunun üst sınırı olan 99 yapar. Görev eşyalarına dokunulmaz.
+
 Learn all abilities
 = Tüm yetenekleri öğren
 
