@@ -1,0 +1,108 @@
+name = "Mount & Blade: With Fire & Sword"
+tab = "Character"
+accent = [170, 70, 50]
+kind = "Mount & Blade: With Fire & Sword save"
+markers = ["/Player/Gold", "/Player/Skills", "/Companions"]
+subtitle = '''sg00.sav and the others from Documents\Mount&Blade With Fire and Sword\Savegames\<module>. New items are plain and go into free inventory slots you can see. Singleplayer saves only. Close the game first.'''
+tiles = [
+    ["Gold", "/Player/Gold"],
+    ["Level", "/Player/Level"],
+    ["Free inventory slots", "/Free inventory slots"],
+]
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Gold", "/Player/Gold"],
+    ["Experience", "/Player/Experience"],
+    ["Level", "/Player/Level"],
+    ["Attribute points", "/Player/Attribute points"],
+    ["Skill points", "/Player/Skill points"],
+    ["Weapon points", "/Player/Weapon points"],
+]
+
+[[sections]]
+title = "Attributes"
+rows = [
+    ["Strength", "/Player/Strength"],
+    ["Agility", "/Player/Agility"],
+    ["Intelligence", "/Player/Intelligence"],
+    ["Charisma", "/Player/Charisma"],
+]
+
+[[sections]]
+title = "Weapon proficiencies"
+rows = [
+    ["One-handed weapons", "/Player/Weapon proficiencies/One-handed weapons"],
+    ["Two-handed weapons", "/Player/Weapon proficiencies/Two-handed weapons"],
+    ["Polearms", "/Player/Weapon proficiencies/Polearms"],
+    ["Archery", "/Player/Weapon proficiencies/Archery"],
+    ["Firearms", "/Player/Weapon proficiencies/Firearms"],
+    ["Throwing", "/Player/Weapon proficiencies/Throwing"],
+]
+
+[[sections]]
+title = "Skills (0 to 10)"
+rows = [
+    ["Trade", "/Player/Skills/Trade"],
+    ["Leadership", "/Player/Skills/Leadership"],
+    ["Prisoner Management", "/Player/Skills/Prisoner Management"],
+    ["Persuasion", "/Player/Skills/Persuasion"],
+    ["Engineer", "/Player/Skills/Engineer"],
+    ["First Aid", "/Player/Skills/First Aid"],
+    ["Surgery", "/Player/Skills/Surgery"],
+    ["Wound Treatment", "/Player/Skills/Wound Treatment"],
+    ["Inventory Management", "/Player/Skills/Inventory Management"],
+    ["Spotting", "/Player/Skills/Spotting"],
+    ["Path-finding", "/Player/Skills/Path-finding"],
+    ["Tactics", "/Player/Skills/Tactics"],
+    ["Tracking", "/Player/Skills/Tracking"],
+    ["Trainer", "/Player/Skills/Trainer"],
+    ["Looting", "/Player/Skills/Looting"],
+    ["Shooting from Horseback", "/Player/Skills/Shooting from Horseback"],
+    ["Riding", "/Player/Skills/Riding"],
+    ["Athletics", "/Player/Skills/Athletics"],
+    ["Shield", "/Player/Skills/Shield"],
+    ["Weapon Master", "/Player/Skills/Weapon Master"],
+    ["Power Draw", "/Player/Skills/Power Draw"],
+    ["Grenade Throwing", "/Player/Skills/Grenade Throwing"],
+    ["Power Strike", "/Player/Skills/Power Strike"],
+    ["Ironflesh", "/Player/Skills/Ironflesh"],
+]
+
+[[tables]]
+title = "Companions"
+path = "/Companions"
+name = ["/Name"]
+cols = [
+    ["Experience", "/Experience"],
+    ["Attribute points", "/Attribute points"],
+    ["Skill points", "/Skill points"],
+    ["Strength", "/Strength"],
+    ["Agility", "/Agility"],
+    ["Intelligence", "/Intelligence"],
+    ["Charisma", "/Charisma"],
+]
+
+[[tables]]
+title = "Troops"
+path = "/Troops"
+name = ["/Name"]
+cols = [
+    ["Troops", "/Troops"],
+    ["Wounded", "/Wounded"],
+]
+
+[[tables]]
+title = "Prisoners"
+path = "/Prisoners"
+name = ["/Name"]
+cols = [
+    ["Troops", "/Troops"],
+    ["Wounded", "/Wounded"],
+]
+
+[[lists]]
+title = "Inventory"
+path = "/Inventory"
+shape = "map"

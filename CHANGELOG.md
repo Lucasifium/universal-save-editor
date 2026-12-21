@@ -13,6 +13,14 @@
 - Voidtrain: new screen for research points, ammo and the backpack.
 - Content Warning: new screen for money, the day and the quota.
 - The Ascent: new screen for credits, skill points, components and skills.
+- Grand Theft Auto V: new screen for story mode saves on PC, with cash, skills, weapons, businesses, collectibles and the 100% checklist.
+- Grand Theft Auto III, Vice City and San Andreas - The Definitive Edition: new screens for money, statistics and collectibles, plus weapons, side jobs, skills and story progress where the game saves them.
+- Ni no Kuni II: new screen for money, the party and every item by name, with a Max crafting materials button.
+- Jade Empire: new screen for silver, attributes, alignment, health, chi, focus and follower levels.
+- Mount & Blade: With Fire & Sword: new screen for gold, attributes, skills, companions, troops, prisoners and inventory.
+- Torment: Tides of Numenera: new screen for shins, XP, health and stat pools of the whole party, and supplies.
+- Vampyr: new screen for shillings, XP, health, blood, ammunition, serums and crafting materials.
+- Might and Magic VII: new screen for gold, food, classes, attributes, resistances, skills and spells.
 - Persona 5 Royal: add Personas to Joker's empty slots and register any Persona in the compendium. Skill, weapon, gun and accessory names now match the game.
 - Persona 4 Golden: edit the party's levels, stats and skills, Social Link ranks and the compendium, and add new Personas. Setting a level sets its experience too.
 - Persona 3 Reload: edit items, difficulty, Personas and their skills, party stats and the compendium. Episode Aigis saves open too. Ken and Koromaru are no longer swapped.
@@ -52,6 +60,7 @@
 - Several kinds of damaged file that could close the program are now refused with an error.
 - Screen readers now read the name of more fields, and Preferences and the Save manager start with the keyboard on their first control.
 - More names are translated, RimWorld needs show as percentages, and Tears of the Kingdom lists more materials by name.
+- Final Fantasy XII The Zodiac Age: new game screen. Edit gil, levels, stats, jobs, licenses, gambits and gear, and set how many of every item and piece of loot you own.
 
 ## 0.9.15
 

@@ -40527,6 +40527,75 @@ Magic and abilities
 Learn all magic
 = 学会全部魔法
 
+Action
+= 行动
+
+Clan points
+= 猎人公会点数
+
+Each FFXII_0NN file is one save slot. FFXII_000 is the autosave, which is shown only. The bag holds up to 99 of each thing.
+= 每个 FFXII_0NN 文件是一个存档位。FFXII_000 是自动存档，仅供查看。背包中每种物品最多 99 个。
+
+FFXII_001 … (one file per slot)
+= FFXII_001 …（每个存档位一个文件）
+
+First job
+= 第一职业
+
+Second job
+= 第二职业
+
+Gambit setup
+= 战术配置
+
+Gambits
+= 战术
+
+Game screen: gil and clan points, each character's level, experience, license points, stats, jobs, gear, licenses and gambits, every item, weapon, armor, accessory and piece of loot by name with a Max crafting materials button, and the magicks, technicks and gambits you own. The save is unpacked and packed again with its checksum rewritten; the autosave (slot 000) is shown only
+= 游戏界面：吉尔和猎人公会点数，每名角色的等级、经验、执照点数、属性、职业、装备、执照和战术，按名称列出的全部道具、武器、防具、饰品和战利品（带制作材料全满按钮），以及已有的魔法、技能和战术。存档解包后编辑，再重写校验和并打包；自动存档（000 号）仅供查看
+
+Get all gambits
+= 获得全部战术
+
+Jobs and gear
+= 职业与装备
+
+Learn all licenses
+= 学会全部执照
+
+Learn all magicks
+= 学会全部魔法
+
+Learn all technicks
+= 学会全部技能
+
+License points
+= 执照点数
+
+Licenses
+= 执照
+
+Magick power
+= 魔力
+
+Magicks
+= 魔法
+
+Technicks
+= 技能
+
+Quickenings, Espers and the second license board are shown only. Pick a second job under Jobs and gear to open the second board.
+= 灵力绝技、召唤兽和第二执照盘仅供查看。要开启第二执照盘，请在“职业与装备”中选择第二职业。
+
+Sets all loot the bazaar makes goods from to 99, the most the bag holds. Teleport Stones and loot for quests are left alone.
+= 将集市用来制作商品的所有战利品设为背包上限 99 个。传送石和任务用战利品保持不变。
+
+The party gets any gambit, magick or technick you pick here. The character still needs the license to use it.
+= 队伍会获得在此选择的战术、魔法或技能。角色仍需拥有对应执照才能使用。
+
+This is the game's autosave, which is shown only. Save in the game and open that save to change it.
+= 这是游戏的自动存档，仅供查看。请在游戏中存档后打开该存档进行修改。
+
 Ability {0}
 = 能力 {0}
 
@@ -41245,6 +41314,219 @@ Learn
 Learn ability
 = 学习技能
 
+# src/game_ui/simple/classic_specs.rs
+
+Add weapons
+= 添加武器
+Amulet sockets
+= 护身符插槽
+Barbara
+= 芭芭拉
+Body armor (%)
+= 防弹衣 (%)
+Bullets that hit
+= 命中的子弹
+Businesses
+= 产业
+Carried items
+= 携带的物品
+Catalina's robberies
+= 卡塔莉娜的抢劫
+Chi
+= 气
+Chi (maximum)
+= 气(上限)
+Clip
+= 弹匣
+Cloth, leather and thread
+= 布料、皮革和线
+Crane
+= 起重机
+Criminals killed
+= 击杀的罪犯
+Delivered
+= 已交付
+Denise
+= 丹妮丝
+Dreamers' Mazes cleared
+= 已通关的梦之迷宫
+Fighting styles
+= 战斗流派
+Fires extinguished
+= 扑灭的火灾
+Focus (maximum)
+= 专注(上限)
+Franklin
+= 富兰克林
+Franklin's weapons
+= 富兰克林的武器
+GTA3sfN.sav in Documents\\Rockstar Games\\GTA III Definitive Edition\\Profiles\\<id>. The save has no health, armor or weapons in it: the game hands those out again when it loads. Ticking a stunt jump also adds its point to the progress. Close the game first.
+= 位于 Documents\Rockstar Games\GTA III Definitive Edition\Profiles\<id> 的 GTA3sfN.sav。存档中没有生命值、护甲和武器：游戏读档时会重新发放。勾选特技跳跃也会为进度加上相应的一点。请先关闭游戏。
+GTASAsfN.sav in Documents\\Rockstar Games\\GTA San Andreas Definitive Edition\\Profiles\\<id>. The story table says which mission each contact offers next. Skipping missions leaves out everything they would have changed, such as new areas and contacts, so keep a backup. Close the game first.
+= 位于 Documents\Rockstar Games\GTA San Andreas Definitive Edition\Profiles\<id> 的 GTASAsfN.sav。剧情表显示每位联系人接下来给出的任务。跳过任务会缺少它们本应带来的变化，例如新区域和新联系人，因此请保留备份。请先关闭游戏。
+GTAVCsfN.sav in Documents\\Rockstar Games\\GTA Vice City Definitive Edition\\Profiles\\<id>. A weapon picked for a slot comes with ammo. Close the game first.
+= 位于 Documents\Rockstar Games\GTA Vice City Definitive Edition\Profiles\<id> 的 GTAVCsfN.sav。为槽位选择的武器会自带弹药。请先关闭游戏。
+Game screen (story mode, PC): cash, health, armor, special ability, wanted level and skills of all three characters, their weapons with attachments, businesses, collectibles, the 100% checklist, statistics and the clock
+= 游戏界面（故事模式，PC）：三位主角的现金、生命值、护甲、特殊能力、通缉等级和技能，武器及配件，产业，收集品，100% 清单，统计和时间
+Game screen: guilders, kingsguilders and tokens, difficulty, each party member's experience, HP and MP, and all 554 remedies, sweets, meals, ingredients and materials by name, with a Max crafting materials button
+= 游戏界面：金币、国库资金和代币，难度，每名队员的经验、HP 和 MP，以及全部 554 种有名称的药品、甜点、料理、食材和素材，并有制作材料最大化按钮
+Game screen: money, health, armor and weapons by slot, body stats, skills, girlfriends, collectibles, territories and statistics, the next mission of 24 story contacts, the clock and weather
+= 游戏界面：金钱、生命值、护甲和各槽位武器，体型属性，技能，女友，收集品，地盘和统计，24 位剧情联系人的下一个任务，时间和天气
+Game screen: money, health, armor and weapons by slot, hidden packages, mission rewards such as infinite sprint, the clock and weather, side jobs and statistics
+= 游戏界面：金钱、生命值、护甲和各槽位武器，隐藏包裹，无限冲刺等任务奖励，时间和天气，副业和统计
+Game screen: money, hidden packages, the twenty unique stunt jumps, mission rewards such as infinite sprint, the clock and weather, and statistics
+= 游戏界面：金钱、隐藏包裹、二十个特技跳跃、无限冲刺等任务奖励、时间和天气以及统计
+Game screen: silver, level, experience, attributes, conversation skills, alignment, health, chi and focus, appearance and follower levels; fighting styles, gems and carried items are shown by name
+= 游戏界面：银两、等级、经验、属性、对话技能、阵营、生命值、气和专注、外貌以及同伴等级；战斗流派、宝石和携带物品按名称显示
+Gang tags sprayed
+= 已喷涂的帮派涂鸦
+Gem
+= 宝石
+Girlfriends
+= 女友
+Grand Theft Auto V save: decrypted, and its checksum written again and encrypted when you save.
+= Grand Theft Auto V 存档：已解密；保存时会重新写入校验和并再次加密。
+Grip
+= 握把
+Guilders
+= 金币
+Headshots
+= 爆头数
+Health, chi and focus
+= 生命值、气和专注
+Helena
+= 海伦娜
+Higgledy sweets
+= 呼喵喵甜点
+Highest Firefighter level
+= 消防员最高等级
+Highest Paramedic level
+= 医护人员最高等级
+Highest Vigilante level
+= 义警最高等级
+Highest damage in one hit
+= 单次最高伤害
+Hobbies and pastimes
+= 爱好与消遣
+Ice cream sold
+= 售出的冰淇淋
+Import and export cars
+= 进出口车辆
+Intimidation
+= 威吓
+Katie
+= 凯蒂
+Kingsguilders
+= 国库资金
+Lives saved
+= 拯救的生命
+Maximum armor
+= 护甲上限
+Meals
+= 料理
+Meals cooked
+= 烹饪的料理
+Michael
+= 麦克
+Michael's weapons
+= 麦克的武器
+Millie
+= 米莉
+Next mission
+= 下一个任务
+Ore, wood and other materials
+= 矿石、木材和其他材料
+Passed
+= 已通过
+Photos taken
+= 拍摄的照片
+Pizzas delivered
+= 送出的披萨
+Playing as
+= 当前角色
+Property destroyed ($)
+= 财产损失 ($)
+Property owned
+= 拥有的房产
+Rampages passed
+= 完成的暴走任务
+Random events
+= 随机事件
+Remedies
+= 药品
+Rifle
+= 步枪
+SGTA5nnnn in Documents\\Rockstar Games\\GTA V\\Profiles\\<id> (story mode on PC; GTA Online is kept on Rockstar's servers and can't be edited). Close the game and turn off cloud saves in the Rockstar Games Launcher first, or the old save may come back. Collectible counts, the checklist and the completion figure are kept in step with each other. Ticking the checklist changes the record only: it doesn't play the activity for you.
+= 位于 Documents\Rockstar Games\GTA V\Profiles\<id> 的 SGTA5nnnn（PC 故事模式；GTA 在线模式存于 Rockstar 服务器，无法编辑）。请先关闭游戏并在 Rockstar Games Launcher 中关闭云存档，否则可能恢复为旧存档。收集品数量、清单和完成度会保持一致。勾选清单只改变记录，不会替你完成活动。
+Safehouse visits
+= 安全屋造访次数
+Save title
+= 存档标题
+Saved on
+= 保存时间
+Scope
+= 瞄准镜
+Sets every ingredient and crafting material in this list to 999, the most the game holds, including the ones you haven't found yet. Remedies, sweets and meals are left alone.
+= 将此列表中的所有食材和制作材料设为游戏上限 999，包括尚未找到的。药品、甜点和料理保持不变。
+Side jobs
+= 副业
+Side quests finished
+= 已完成的支线任务
+Skills used
+= 使用的技能
+Skirmishes won
+= 胜利的进军战
+Special ability (%)
+= 特殊能力 (%)
+Spell upgrades
+= 法术强化次数
+Spent on clothes ($)
+= 服装花费 ($)
+Spent on weapons ($)
+= 武器花费 ($)
+Strangers and freaks
+= 陌生人与怪胎
+Suppressor
+= 消音器
+Taxi fares
+= 出租车载客数
+Territories held
+= 占据的地盘
+This Ni no Kuni II save is cut short or damaged.
+= 此 Ni no Kuni II 存档不完整或已损坏。
+Time fought (seconds)
+= 战斗时间（秒）
+Time used (seconds)
+= 使用时间（秒）
+Tint
+= 涂装
+Total
+= 总数
+Total damage dealt
+= 造成的总伤害
+Trevor
+= 崔佛
+Trevor's weapons
+= 崔佛的武器
+Unique jumps done
+= 已完成的特技跳跃
+Unique stunt jumps
+= 特技跳跃
+Wanted level
+= 通缉等级
+Wanted stars attained
+= 获得的通缉星数
+Wanted stars evaded
+= 摆脱的通缉星数
+Weapon upgrades
+= 武器强化次数
+Weapons made
+= 制作的武器
+data.bin in the USERDATA00 … USERDATA31 and AUTOSAVE folders of Steam\\userdata\\<account>\\589360\\remote. Every item is listed, held or not: give one you don't have a count to add it, or set a count to 0 to take the item out. Close the game and turn Steam Cloud off for it first, or the old save may come back. Saves from before the expansions have room for fewer items, so some you don't have are missing from their lists.
+= 位于 Steam\userdata\<account>\589360\remote 的 USERDATA00 … USERDATA31 和 AUTOSAVE 文件夹中的 data.bin。无论是否持有，所有物品都会列出：为没有的物品填写数量即可添加，设为 0 则移除。请先关闭游戏并关闭其 Steam 云同步，否则可能恢复为旧存档。扩展内容推出前的存档容量较小，因此部分未持有的物品不会列出。
+save.sac in the save\\<save name> folders where the game is installed. Alignment runs from 0 (Closed Fist) to 255 (Open Palm), with 128 in the middle. Raising the level here gives no attribute points by itself: set those under Unspent attribute points.
+= 位于游戏安装目录 save\<save name> 文件夹中的 save.sac。阵营从 0（闭拳）到 255（开掌），128 为中间。在此提高等级不会附带属性点：请在未使用的属性点中设置。
+
 Pokémon fan game
 = 宝可梦同人游戏
 
@@ -41611,6 +41893,83 @@ Phone numbers
 
 Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
 = 游戏界面：第1至5章的队伍属性、装备和法术，暗世界道具、关键道具、武器、防具和仓库均按名称显示，另有暗元与光世界。文件的每一行都可以编辑。
+
+# src/game_ui/simple/classic_specs.rs (labels)
+
+Body (health)
+= 身体（生命）
+Charm (persuasion)
+= 魅力（说服）
+Closed Fist to Open Palm
+= 从闭拳到开掌
+Mind (focus)
+= 心智（专注）
+Saved game
+= 存档
+Spirit (chi)
+= 精神（真气）
+
+# Mount & Blade: With Fire & Sword
+
+Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, your party's troops, wounded and prisoners, and your inventory, with items and troops by name
+= 游戏界面：你的角色和队伍中英雄的金币、经验、未用点数、属性、武器熟练度和技能，队伍的部队、伤员和俘虏，以及物品栏，物品和部队均显示名称
+Grenade Throwing
+= 投掷手榴弹
+Shooting from Horseback
+= 马上射击
+sg00.sav and the others from Documents\\Mount&Blade With Fire and Sword\\Savegames\\<module>. New items are plain and go into free inventory slots you can see. Singleplayer saves only. Close the game first.
+= Documents\Mount&Blade With Fire and Sword\Savegames\<module> 中的 sg00.sav 等文件。新物品为普通品质，会放入物品栏中可见的空格。仅限单人存档。请先关闭游戏。
+
+# Torment: Tides of Numenera, Vampyr, Might and Magic VII
+
+<save name>.mm7 from the game's Saves folder. Attributes and resistances are the base values, before items and spells. A skill at level 0 hasn't been learned. Close the game first.
+= 游戏 Saves 文件夹中的 <名称>.mm7。属性和抗性为基础值，不含物品和法术加成。等级为 0 的技能尚未学会。请先关闭游戏。
+<save name>.ttn from %USERPROFILE%\\AppData\\LocalLow\\InXile Entertainment\\Torment\\Saves. The base value of a pool is its full size before bonuses from gear and effects. Supplies you already carry can be changed. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\InXile Entertainment\Torment\Saves 中的 <名称>.ttn。数值池的基础值是不含装备和效果加成的完整大小。可以更改你已携带的消耗品数量。请先关闭游戏。
+Arcomage losses
+= Arcomage 败场
+Arcomage wins
+= Arcomage 胜场
+Blood level
+= 血量储备
+Bounties collected
+= 已领赏金
+Companions outside the party
+= 队伍外的同伴
+Fine
+= 罚款
+Game screen: gold, food, alignment and fines, each party member's class, level, experience, skill points, health, spell points, attributes and resistances, every skill's level and rank, and which spells are learned
+= 游戏界面：金币、食物、阵营和罚款，每名队员的职业、等级、经验、技能点、生命、法力、属性和抗性，每项技能的等级和级别，以及已学会的法术
+Game screen: shillings, XP to spend, health, blood, deaths, and the count of every serum, kind of ammunition and crafting material you have carried
+= 游戏界面：先令、可用经验、生命、血液、死亡次数，以及你携带过的每种血清、弹药和制作材料的数量
+Game screen: shins, and for you and every companion the tier, the XP left to spend and the health, might, speed and intellect pools, plus how many of each healing item and other supplies you carry
+= 游戏界面：欣币，你和每名同伴的阶级、可用经验以及生命、力量、速度和智力数值池，还有你携带的治疗物品和其他消耗品的数量
+GameSave_Slot<n>.sav from %LOCALAPPDATA%\\AVGame\\Saved\\SaveGames. The level goes up when you spend XP in the game. Items are listed once you have carried them. Close the game first.
+= %LOCALAPPDATA%\AVGame\Saved\SaveGames 中的 GameSave_Slot<n>.sav。在游戏中花费经验后等级会提升。物品在携带过一次后才会列出。请先关闭游戏。
+Gold in the bank
+= 银行存款
+Health (base)
+= 生命值（基础）
+Intellect (base)
+= 智力（基础）
+Might (base)
+= 力量（基础）
+Party money
+= 队伍资金
+Prison terms
+= 入狱次数
+Scrap and valuables
+= 废品与贵重品
+Shillings
+= 先令
+Shins
+= 欣币
+Skill resets
+= 技能重置次数
+Speed (base)
+= 速度（基础）
+XP to spend
+= 可用经验
 
 Money is counted in silver (100 = 1 gold, with copper as the decimals). Items are listed by the game's own ids.
 = 金钱以银币计算（100 = 1 金币，小数部分为铜币）。物品按游戏内部 ID 列出。
