@@ -747,6 +747,205 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# src/game_ui/cult.rs
+
+Unknown ({0})
+= Неизвестно ({0})
+
+Add an item…
+= Добавить предмет…
+
+e.g. bone
+= напр. кость
+
+An added item starts at 1: type the amount you want. Story items, meals and the weapons of quests are only shown when the save already has them.
+= Добавленный предмет появляется в количестве 1: введите нужное число. Сюжетные предметы, блюда и оружие из заданий видны, только если они уже есть в сохранении.
+
+Loyalty
+= Преданность
+
+Life expectancy
+= Продолжительность жизни
+
+Exhaustion
+= Истощение
+
+Starvation
+= Голод
+
+Dissent
+= Инакомыслие
+
+Feed, rest and heal everyone
+= Накормить и вылечить всех
+
+Fills every follower's food and rest and clears illness, exhaustion and starvation.
+= Восполняет еду и отдых всех последователей и убирает болезнь, истощение и голод.
+
+Fill everyone's loyalty
+= Заполнить преданность всех
+
+Fills every follower's loyalty bar, so each can level up at the next talk.
+= Заполняет шкалу преданности каждого последователя, и он сможет повысить уровень при следующем разговоре.
+
+Loyalty fills from 0 to 100, then the follower is ready to level up. A follower past their life expectancy can die of old age.
+= Преданность растёт от 0 до 100, после чего последователь может повысить уровень. Проживший дольше своего срока может умереть от старости.
+
+Remove {0}
+= Убрать: {0}
+
+Poké Ball
+= Покебол
+
+Turning this off leaves the Pokémon that is the head.
+= Если выключить, останется покемон, который был головой.
+
+Move
+= Приём
+
+PP Ups
+= PP Up
+
+Add a move
+= Добавить приём
+
+Add a trait…
+= Добавить черту…
+
+Work and Worship
+= Труд и поклонение
+
+Possessions
+= Имущество
+
+Sustenance
+= Пропитание
+
+Afterlife
+= Загробная жизнь
+
+Law and Order
+= Закон и порядок
+
+Sins
+= Грехи
+
+Both
+= Обе
+
+Declared doctrines
+= Провозглашённые доктрины
+
+Not declared yet
+= Ещё не провозглашена
+
+Swap a doctrine you have declared for the other one of its pair. The ritual, building or trait it brings is swapped with it.
+= Замените провозглашённую доктрину на другую из её пары. Ритуал, постройка или черта, которые она даёт, меняются вместе с ней.
+
+Tarot cards
+= Карты Таро
+
+Curses
+= Проклятия
+
+Fleeces
+= Руна
+
+Follower forms
+= Облики последователей
+
+Comes from the story, a boss, an event or an expansion: shown only.
+= Даётся по сюжету, за босса, в событии или дополнении: только просмотр.
+
+Being worn: take it off in the game first.
+= Сейчас надето: сначала снимите в игре.
+
+The only one left: the game needs at least one.
+= Последнее из оставшихся: игре нужно хотя бы одно.
+
+Adds the ones you don't have yet. What comes from the story, a boss, an event or an expansion you don't have is left out.
+= Добавляет то, чего у вас ещё нет. Пропускается то, что даётся по сюжету, за босса, в событии или в дополнении, которого у вас нет.
+
+A ticked entry is unlocked. Unticking a weapon or a curse keeps it from turning up on a crusade.
+= Отмеченное открыто. Если снять отметку с оружия или проклятия, оно не будет попадаться в походах.
+
+Cult name
+= Название культа
+
+Sins level
+= Уровень грехов
+
+Game screen: level, hearts and fervour, the cult's name, faith and levels, every item by name with new ones added, each follower's level, loyalty, needs and traits, a swap for each doctrine you declared, and tarot cards, relics, weapons, curses, fleeces, outfits and follower forms to unlock. Opens the encrypted slots of version 1.5 and later and the older JSON ones
+= Игровой экран: уровень, сердца и рвение, название, вера и уровни культа, все предметы по названиям и добавление новых, уровень, преданность, потребности и черты каждого последователя, замена каждой провозглашённой доктрины, а также карты Таро, реликвии, оружие, проклятия, руна, наряды и облики последователей, которые можно открыть. Открывает зашифрованные сохранения версии 1.5 и новее и более старые в формате JSON
+
+slot_0.mp, slot_1.mp … (slot_0.json before version 1.5)
+= slot_0.mp, slot_1.mp … (slot_0.json до версии 1.5)
+
+# src/game_ui: Nioh 2, S.T.A.L.K.E.R., Salt and Sanctuary
+
+Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Items are listed by name. You can change how many consumables, smithing materials and ammunition you have, and the level, familiarity and effects of your gear. Edit offline only
+= Экран игры: амрита, золото, уровень, восемь характеристик и опыт каждого мастерства оружия, ниндзюцу и онмё. Предметы показаны по названиям. Можно изменить количество расходников, кузнечных материалов и боеприпасов, а также уровень, освоенность и эффекты снаряжения. Правьте только офлайн
+
+Game screen: level, salt, gold, kills, deaths, sanctuary rests, corruption, the playthrough number, your creed, and your standing and devotion with each creed
+= Экран игры: уровень, соль, золото, убийства, смерти, отдых в святилищах, порча, номер прохождения, ваша вера, а также отношение и преданность каждой вере
+
+Game screen: money, rank and reputation, how many supplies and ammo boxes you carry, the rounds in each box, and the condition of weapons and suits. The save may change size
+= Экран игры: деньги, ранг и репутация, количество припасов и коробок с патронами, патроны в каждой коробке, состояние оружия и костюмов. Размер сохранения может измениться
+
+Close the game first. Salt and gold are what you carry.
+= Сначала закройте игру. Соль и золото — это то, что вы носите с собой.
+
+datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Devotion runs from 0 to 7, and -1 means you left that creed.
+= datN.slv в папке savedata игры (по одному файлу на персонажа). Соль и золото — то, что персонаж носит с собой. Преданность бывает от 0 до 7, а -1 означает, что вы покинули эту веру.
+
+<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
+= <name>.sav (Shadow of Chernobyl, Clear Sky) или <name>.scop (Call of Pripyat) из папки savedgames игры. Деньги, ранг и репутация, количество припасов и коробок с патронами и износ оружия и костюмов. Сначала закройте игру.
+
+Close the game first. New supplies and ammo boxes go into the backpack, and what you wear or have in a slot stays.
+= Сначала закройте игру. Новые припасы и коробки с патронами попадают в рюкзак, а то, что надето или лежит в слоте, остаётся.
+
+How much familiarity a piece can reach depends on its rarity. An effect's number is the value the save keeps, which isn't always the number the game shows. Effects without a number box can't be changed.
+= До какой освоенности дойдёт предмет, зависит от его редкости. Число эффекта — значение из сохранения, оно не всегда совпадает с тем, что показывает игра. Эффекты без числового поля изменить нельзя.
+
+Ammo boxes
+= Коробки с патронами
+
+Condition (%)
+= Состояние (%)
+
+Rounds
+= Патроны
+
+Creed
+= Вера
+
+Creed standing
+= Отношение вер
+
+Creed devotion
+= Преданность вере
+
+The Iron Ones
+= The Iron Ones
+
+Devara's Light
+= Devara's Light
+
+The Three
+= The Three
+
+The Stone Roots
+= The Stone Roots
+
+Order of the Betrayer
+= Order of the Betrayer
+
+The House of Splendor
+= The House of Splendor
+
+Keepers of Fire and Sky
+= Keepers of Fire and Sky
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
@@ -4629,9 +4828,6 @@ Chapter
 Chapters
 = Главы
 
-Chapters 2–4: the inventory's place in the file isn't mapped yet; every line is under Other lines (Advanced).
-= Главы 2–4: место инвентаря в файле пока не определено; все строки находятся в разделе «Другие строки» (Дополнительно).
-
 Chapters unlocked
 = Открыто глав
 
@@ -4784,9 +4980,6 @@ Click a square to change it.
 
 Click an artifact to switch it on or off.
 = Щёлкните артефакт, чтобы включить или выключить его.
-
-Click an item to change it. Empty slots can't be filled from here (use the Tree tab).
-= Щёлкните предмет, чтобы изменить его. Пустые слоты отсюда заполнить нельзя (используйте вкладку «Дерево»).
 
 Click damage
 = Урон от клика
@@ -6362,14 +6555,8 @@ Gambling
 Game clock
 = Игровые часы
 
-Game item numbers; 0 is an empty slot.
-= Номера предметов игры; 0 — пустой слот.
-
 Game mode
 = Режим игры
-
-Game mode: 0 Survival, 1 Creative, 2 Adventure, 3 Spectator. Health and food go up to 20.
-= Режим игры: 0 Выживание, 1 Творчество, 2 Приключение, 3 Наблюдатель. Здоровье и еда доходят до 20.
 
 Game settings
 = Настройки игры
@@ -11550,24 +11737,6 @@ Item to add
 Up to 999 of each item.
 = До 999 каждого предмета.
 
-Remove {0}
-= Убрать: {0}
-
-Poké Ball
-= Покебол
-
-Turning this off leaves the Pokémon that is the head.
-= Если выключить, останется покемон, который был головой.
-
-Move
-= Приём
-
-PP Ups
-= PP Up
-
-Add a move
-= Добавить приём
-
 Upgrade count
 = Количество улучшений
 
@@ -12059,9 +12228,6 @@ chest name or item
 
 count
 = количество
-
-datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Items and the skill tree are not edited yet.
-= datN.slv в папке savedata игры (по одному файлу на персонажа). Соль и золото — то, что персонаж носит с собой. Предметы и дерево навыков пока не редактируются.
 
 defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
 = defaultES2File.txt (items.txt содержит предметы магазина). Деньги указаны в марках. Потребности меняются от 0 (в порядке) до 100 (потеря сознания); голод, жажду и остальное лучше установить низкими.
@@ -13052,9 +13218,6 @@ Chain
 
 Chapter 1
 = Глава 1
-
-Chapter 2, 3 or 4
-= Глава 2, 3 или 4
 
 Character & ship
 = Персонаж и корабль
@@ -27303,9 +27466,6 @@ Game screen: CP (money) and its limit, PP, garage size and the race records. Che
 Game screen: Candles of Hope (profile), Relics, torch and inventory (run.json), heroes' HP and stress (actors.json). Checked on saves made before the Kingdoms update; Kingdoms' own files aren't covered
 = Экран игры: Candles of Hope (профиль), Relics, факел и инвентарь (run.json), HP и стресс героев (actors.json). Проверено на сохранениях, сделанных до обновления Kingdoms; собственные файлы Kingdoms не охвачены
 
-Game screen: Chapter 1 fully (party, inventory as item numbers, Light World); Chapters 2–4: dark dollars and the party's stats and equipment. Every line of the file can be edited.
-= Экран игры: глава 1 полностью (отряд, инвентарь в виде номеров предметов, Светлый мир); главы 2–4: тёмные доллары, характеристики и снаряжение отряда. Можно править каждую строку файла.
-
 Game screen: Chris or Jill, health, poison, ink ribbons used, the eight inventory slots and all 48 item box slots with item and quantity (Director's Cut saves too). Checked on public saves
 = Экран игры: Крис или Джилл, здоровье, яд, использованные чернильные ленты, восемь слотов инвентаря и все 48 слотов сундука с предметом и количеством (сохранения Director's Cut тоже). Проверено на публичных сохранениях
 
@@ -27819,9 +27979,6 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set. The 20th-anniversary build hasn't been checked
 = Экран игры: здоровье, броня, энергия костюма, боеприпасы по типам и магазины каждого оружия, правится на месте. Значения, которые игра пропустила из-за нуля (нет брони, пустой магазин), задать нельзя.
 
-Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the count of each stack the player carries)
-= Экран игры: здоровье, еда, XP, игровой режим, настройки мира, инвентарь и сундук Предела с зачарованиями и повреждениями каждого предмета, из level.dat или файлов игроков мира, с кнопкой «Максимум материалов для крафта», которая доводит до 64 слитки, необработанные руды, самоцветы, нити, кожу и прочие уже имеющиеся материалы, не затрагивая жемчуг Предела, очи Предела и другие предметы прогресса. Открывается и Bedrock Edition: level.dat мира (режим игры, сложность, читы, правила игры) и экспортированный . mcworld (число предметов в каждой стопке игрока)
-
 Game screen: health, food, water, sleep, the five skills and the day count. Checked on a public save
 = Экран игры: здоровье, еда, вода, сон, пять навыков и счётчик дней. Проверено на публичном сохранении
 
@@ -27855,9 +28012,6 @@ Game screen: how many episodes of each of the three games are unlocked, the volu
 Game screen: level and experience (to 40), skill points, gold (to 2 billion), moon orbs (to 16,000), Lost Souls, the six hero stats (1 to 30), the chaos level up to the highest unlocked, and ammo; gear is listed (slot, favourite/junk), not edited. The profile (profile.sav): Skeleton Keys, Myth Rank, bank and lost loot SDUs, and unlocking every cosmetic. Encrypted again on save.
 = Экран игры: уровень и опыт (до 40), очки навыков, золото (до 2 миллиардов), лунные сферы (до 16 000), Потерянные души, шесть характеристик героя (от 1 до 30), уровень хаоса до наивысшего открытого и боеприпасы; снаряжение перечисляется (слот, избранное/хлам), но не правится. Профиль (profile.sav): ключи-скелеты, мифический ранг, SDU банка и потерянной добычи и открытие всей косметики. Снова шифруется при сохранении.
 
-Game screen: level, XP, hearts and fervour, cult faith, level and doctrine levels, and the inventory by item name. Checked on a public sample save
-= Экран игры: уровень, XP, сердца и пыл, вера культа, уровень и уровни доктрин, а также инвентарь по названиям предметов. Проверено на публичном образце сохранения
-
 Game screen: level, experience, ability points, life and energy cells, keystones, mapstones, deaths, and every skill and ability-tree upgrade to tick on or off; the load menu's copy of life and energy is kept in step. Definitive Edition and the original. Checked on a public save
 = Экран игры: уровень, опыт, очки способностей, ячейки жизни и энергии, keystones, mapstones, смерти, а также каждое улучшение навыков и дерева способностей, которое можно включить или выключить; копия жизни и энергии в меню загрузки синхронизируется. Definitive Edition и оригинал. Проверено на публичном сохранении
 
@@ -27887,9 +28041,6 @@ Game screen: level, hit points, skill points and difficulty, and the level and q
 
 Game screen: level, money, lives, the charging station and total haul; each player's health and upgrades; the items in the truck and bought in total. Decrypted and encrypted again on save. Checked on a public save
 = Экран игры: уровень, деньги, жизни, зарядная станция и общая добыча; здоровье и улучшения каждого игрока; предметы в грузовике и купленные в общей сложности. Расшифровывается и снова шифруется при сохранении. Проверено на публичном сохранении
-
-Game screen: level, salt, gold, kills, deaths, sanctuary rests, corruption and the playthrough number. Items and the skill tree are not edited yet. Checked on public saves
-= Экран игры: уровень, соль, золото, убийства, смерти, отдых в святилищах, порча и номер прохождения. Предметы и дерево навыков пока не редактируются. Проверено на публичных сохранениях
 
 Game screen: life and mana, permanent upgrades, inventory, equipment and storage as item grids, with a Max crafting materials button (characters from 1.4.4 on) that fills the ores, bars, gems, woods, monster drops and other materials you already have to 9999, leaving critters, fish and boss summons alone.
 = Экран игры: жизнь и мана, постоянные улучшения, инвентарь, снаряжение и хранилище в виде сеток предметов, с кнопкой «Максимум материалов для крафта» (для персонажей начиная с 1.4.4), которая доводит до 9999 руды, слитки, самоцветы, дерево, дроп с монстров и прочие уже имеющиеся материалы, не затрагивая животных, рыбу и призывы боссов.
@@ -28599,8 +28750,8 @@ data000.sav (and the other slots)
 file0 (file9 is a copy; undertale.ini is the load menu)
 = file0 (file9 — копия; undertale.ini — меню загрузки)
 
-filech1_0 … filech4_2 (chapter and slot; dr.ini is the load menu)
-= filech1_0 … filech4_2 (глава и слот; dr.ini — меню загрузки)
+filech1_0 … filech5_2 (chapter and slot; dr.ini is the load menu)
+= filech1_0 … filech5_2 (глава и слот; dr.ini — меню загрузки)
 
 game (no extension)
 = game (без расширения)
@@ -28700,9 +28851,6 @@ slot saves
 
 slot1_save01.ff8 (the auto save) … slot2_save30.ff8
 = slot1_save01.ff8 (автосохранение) … slot2_save30.ff8
-
-slot_0.json … (the .json save; a .mp file is a different format)
-= slot_0.json … (сохранение .json; файл .mp — другой формат)
 
 system_data.bin (title id 01006A800016E000)
 = system_data.bin (title id 01006A800016E000)
@@ -29497,9 +29645,6 @@ Close the game first. Life counts quarters: 4 is one cell (the game's most is 15
 
 Close the game first. Money is stored divided by 10; the game's cap is 99,990. Achievements aren't shown.
 = Сначала закройте игру. Деньги хранятся поделёнными на 10; предел в игре — 99 990. Достижения не показаны.
-
-Close the game first. Salt and gold are what you carry; items and the skill tree are not edited yet.
-= Сначала закройте игру. Соль и золото — это то, что вы носите с собой; предметы и дерево навыков пока не редактируются.
 
 Close the game first. Skill points are what the skill tree spends. Unlocked abilities are kept as text that changes length, so they are left alone.
 = Сначала закройте игру. Очки навыков — это то, что тратит дерево навыков. Открытые способности хранятся как текст, длина которого меняется, поэтому их не трогают.
@@ -36487,9 +36632,6 @@ Vows
 Close the game first. Edit offline only: Nioh 2 has online play, and edited values may be flagged. The save is decrypted and encrypted again for you.
 = Сначала закройте игру. Правьте только офлайн: в Nioh 2 есть онлайн-режим, и изменённые значения могут быть замечены. Сохранение автоматически расшифровывается и шифруется заново.
 
-Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Every item is listed by name, and the counts of consumables, smithing materials and ammunition can be changed; gear is shown with its level, familiarity and effects. The save is decrypted and encrypted again. Edit offline only. Checked on a public save
-= Экран игры: амрита, золото, уровень, восемь характеристик и опыт каждого мастерства оружия, ниндзюцу и онмё. Каждый предмет показан по названию, а количество расходников, кузнечных материалов и боеприпасов можно изменить; снаряжение показано с уровнем, освоенностью и эффектами. Сохранение расшифровывается и шифруется заново. Правьте только офлайн. Проверено на публичном сохранении
-
 SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and accessories are listed with their level, familiarity and effects, other items by name. Edit offline only, and close the game first.
 = SAVEDATA.BIN из Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00. Амрита, золото, уровень, восемь характеристик и опыт каждого мастерства оружия, ниндзюцу и онмё. А также каждый предмет по названию: количество расходников, кузнечных материалов и боеприпасов можно менять (от 1 до 9 999); оружие, доспехи, ядра душ и аксессуары показаны с уровнем, освоенностью и эффектами, прочие предметы — по названию. Правьте только офлайн и сначала закройте игру.
 
@@ -36627,15 +36769,6 @@ Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay'
 = Пронумерованные файлы .save в папке сохранений Ubisoft Connect (420, 856 или 969). Деньги Аджая, изменяемые на месте; прогресс показан так же, как в списке сохранений.
 
 # S.T.A.L.K.E.R.
-
-<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Your money; the carried items are listed by their game names. The save is unpacked and packed again for you. Close the game first.
-= <name>.sav (Shadow of Chernobyl, Clear Sky) или <name>.scop (Call of Pripyat) из папки savedgames игры. Ваши деньги; предметы в рюкзаке перечислены по их игровым именам. Сохранение распаковывается и снова упаковывается за вас. Сначала закройте игру.
-
-Close the game first. The save is packed again for you; only the money, rank, reputation and ammo (rounds, boxes added or taken out) are changed.
-= Сначала закройте игру. Сохранение будет упаковано заново; меняются только деньги, ранг, репутация и боеприпасы (патроны, добавленные или убранные коробки).
-
-Game screen: the money, rank and reputation of the player's character, with name, health and the carried items; the rounds in each ammo box can be changed and boxes added or taken out (other items read only). The save is unpacked and packed again (LZO) and may change size. Checked on public saves of all three games
-= Экран игры: деньги, ранг и репутация персонажа, с именем, здоровьем и предметами в рюкзаке; патроны в каждой коробке можно менять, коробки добавлять или убирать (остальные предметы только для чтения). Сохранение распаковывается и снова упаковывается (LZO) и может менять размер. Проверено на публичных сохранениях всех трёх игр
 
 Health (%)
 = Здоровье (%)
@@ -37295,17 +37428,11 @@ Minecraft player
 Enchantments
 = Зачарования
 
-Stored enchantments
-= Сохранённые зачарования
-
 Enchantment {0}
 = Зачарование {0}
 
 This world keeps its players in separate files. Open one from the world's playerdata folder (players/data in the newest versions) to edit a player.
 = Этот мир хранит игроков в отдельных файлах. Откройте один из папки playerdata мира (в новейших версиях players/data), чтобы изменить игрока.
-
-Enchantment levels from 1 to 255 are accepted, and levels above the game's usual limit work. Adding or removing an enchantment isn't possible here (use the Tree tab).
-= Допускаются уровни зачарований от 1 до 255, и уровни выше обычного предела работают в игре. Добавлять и удалять зачарования здесь нельзя (используйте вкладку «Дерево»).
 
 Ender chest
 = Сундук Предела
@@ -39218,12 +39345,6 @@ Minecraft (Bedrock)
 World's game mode
 = Режим игры мира
 
-{0} (slot {1})
-= {0} (ячейка {1})
-
-Only the number in each stack can be changed; empty slots stay empty. Most stacks hold up to 64, some (eggs, snowballs, ender pearls, signs) 16, and tools and armour 1. The world's database is written again inside the .mcworld when you save; import the edited .mcworld into the game.
-= Меняется только число предметов в стопке; пустые ячейки остаются пустыми. Большинство стопок вмещают до 64, некоторые (яйца, снежки, жемчуг Края, таблички) 16, инструменты и броня 1. При сохранении база данных мира перезаписывается внутри .mcworld; импортируйте изменённый .mcworld в игру.
-
 # data/games/nioh-2.toml (items)
 Smithing materials
 = Кузнечные материалы
@@ -39740,9 +39861,6 @@ Gear ({0})
 
 a name or an effect
 = название или эффект
-
-Gear is shown, not changed: how much familiarity a piece can reach depends on its rarity, and each effect has its own range. An effect's number is the value the save keeps, which isn't always the number the game shows.
-= Снаряжение только показывается, не меняется: до какой освоенности дойдёт предмет, зависит от его редкости, а у каждого эффекта свой диапазон. Число эффекта — значение из сохранения, оно не всегда совпадает с тем, что показывает игра.
 
 # src/fmt/totk.rs
 Shields
@@ -40439,8 +40557,6 @@ Learn
 Learn ability
 = Изучить умение
 
-# src/game_ui/essentials_classic.rs
-
 Pokémon fan game
 = Фанатская игра про покемонов
 
@@ -40455,3 +40571,180 @@ This Pokémon isn't one of the main games', or this game changed it, so its leve
 
 Move {0}
 = Приём {0}
+
+Add an enchantment
+= Добавить чары
+
+Advancement messages
+= Сообщения о достижениях
+
+Angry mobs calm down when you die
+= Разозлённые мобы успокаиваются после вашей смерти
+
+Armour and off hand
+= Броня и вторая рука
+
+Torso
+= Торс
+
+Click a slot to change it. An empty slot can be given an item.
+= Нажмите на ячейку, чтобы изменить её. В пустую ячейку можно положить предмет.
+
+Day time
+= Время суток
+
+Dimension
+= Измерение
+
+Ender pearls vanish on death
+= Жемчуг Края исчезает при смерти
+
+Feet
+= Ступни
+
+Fire spread distance
+= Дальность распространения огня
+
+Food goes up to 20. XP progress runs from 0 to 1, the next level.
+= Еда — до 20. Прогресс опыта идёт от 0 до 1, то есть до следующего уровня.
+
+Game mode for new players
+= Режим игры для новых игроков
+
+Hotbar {0}
+= Панель быстрого доступа {0}
+
+Import the edited .mcworld into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
+= После сохранения импортируйте изменённый .mcworld в игру. Строительные блоки в Bedrock добавить нельзя, а инструменты, броню, еду, материалы и другие предметы можно.
+
+Inside it
+= Содержимое
+
+Items can only be added to saves from Java 1.13 or later.
+= Предметы можно добавлять только в сохранения Java 1.13 и новее.
+
+Lava sources form
+= Образуются источники лавы
+
+Legs
+= Ноги
+
+Levels go up to 255. The game keeps levels above its usual limit.
+= Уровни доходят до 255. Игра сохраняет уровни выше обычного предела.
+
+Locator bar
+= Полоса обнаружения
+
+Max enchantment levels
+= Максимальные уровни чар
+
+Mob crowding limit
+= Предел скученности мобов
+
+Monster spawning
+= Появление монстров
+
+Nether
+= Нижний мир
+
+Nether portals work
+= Порталы в Нижний мир работают
+
+No enchantment is below its highest level.
+= Все чары уже на высшем уровне.
+
+Nothing is damaged.
+= Ничего не повреждено.
+
+Off hand
+= Вторая рука
+
+Overworld
+= Верхний мир
+
+Patrols
+= Патрули
+
+Pick a spot with room to stand. A player inside a block takes damage.
+= Выберите место, где можно стоять. Игрок внутри блока получает урон.
+
+Raids
+= Набеги
+
+Raids turned off
+= Набеги отключены
+
+Raining
+= Дождь
+
+Raises every enchantment already on an item to the highest level the game gives it, such as Sharpness 5. Higher levels stay as they are.
+= Поднимает все чары, которые уже есть на предметах, до высшего уровня, который даёт игра, например «Острота 5». Более высокие уровни не меняются.
+
+Remove item
+= Убрать предмет
+
+Repair all items
+= Починить все предметы
+
+Respawn point
+= Точка возрождения
+
+Sets the damage of every tool, weapon and armour piece in the inventory, armour slots and ender chest to 0.
+= Обнуляет урон всех инструментов, оружия и брони в инвентаре, ячейках брони и сундуке Предела.
+
+Snow layers
+= Слои снега
+
+Spawner blocks work
+= Рассадники работают
+
+The End
+= Край
+
+The bed or respawn anchor the player used last. Without one there, they return to the world's spawn point.
+= Кровать или якорь возрождения, которыми игрок пользовался последними. Если их там больше нет, игрок вернётся в точку появления мира.
+
+The game rules are in data/minecraft/game_rules.dat in the world's folder. Open that file to change them.
+= Правила игры находятся в data/minecraft/game_rules.dat в папке мира. Откройте этот файл, чтобы изменить их.
+
+Thundering
+= Гроза
+
+Vines spread
+= Лианы разрастаются
+
+Wandering traders
+= Странствующие торговцы
+
+Wardens
+= Хранители
+
+Water sources form
+= Образуются источники воды
+
+XP progress
+= Прогресс опыта
+
+Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the player's items, health, XP and position)
+= Игровой экран: здоровье, еда, опыт, режим игры, позиция, настройки мира и правила игры, а также каждая ячейка инвентаря, брони и сундука Предела. Заполняйте пустые ячейки, меняйте и убирайте предметы, задавайте количество, чините инструменты, добавляйте и снимайте чары. Открывает level.dat, файлы игроков мира и game_rules.dat, с кнопкой «Максимум материалов для крафта», которая доводит до 64 слитки, необработанную руду, самоцветы, нити, кожу и другие имеющиеся материалы, не трогая жемчуг Края, око Края и другие предметы прогресса. Bedrock Edition тоже открывается: level.dat мира (режим игры, сложность, читы, правила игры) и экспортированный .mcworld (предметы, здоровье, опыт и позиция игрока)
+
+Chapter 2 or later
+= Глава 2 или позже
+
+Changing key items can stop the story from moving on.
+= Изменение ключевых предметов может застопорить сюжет.
+
+Changing a Weapon or Armor box keeps the old gear bonus. Equip from the inventory in the game to get the new one.
+= При замене оружия или брони в этих полях остаётся старый бонус. Наденьте вещь из инвентаря в самой игре, чтобы получить новый.
+
+Pick things that exist in the chapter you are playing.
+= Выбирайте то, что есть в главе, которую вы проходите.
+
+Storage holds 24 items in Chapters 2 and 3, 36 in Chapter 4 and 48 in Chapter 5.
+= Хранилище вмещает 24 предмета в главах 2 и 3, 36 в главе 4 и 48 в главе 5.
+
+Phone numbers
+= Телефонные номера
+
+Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
+= Экран игры: характеристики, снаряжение и заклинания отряда, предметы Тёмного мира, ключевые предметы, оружие, броня и хранилище по названиям, тёмные доллары и Светлый мир в главах 1–5. Любую строку файла можно изменить.

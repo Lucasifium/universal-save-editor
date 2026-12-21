@@ -47,6 +47,11 @@ pub trait Backend: std::fmt::Debug + Send + Sync {
     fn reshapes(&self, _leaf: usize) -> bool {
         false
     }
+    /// After a layout-changing save: is `other` (the file read back) what `changes` should have
+    /// made of it? `None` when the format leaves that to the comparison in `TreeDoc`.
+    fn agrees(&self, _view: &Value, _changes: &[(usize, Value)], _other: &Value) -> Option<bool> {
+        None
+    }
     /// Extra decoded data a game screen draws from (e.g. a Terraria world's tile grid),
     /// too big for the value tree.
     fn attachment(&self) -> Option<Arc<dyn std::any::Any + Send + Sync>> {
@@ -107,6 +112,9 @@ impl Backend for Limited {
     fn reshapes(&self, leaf: usize) -> bool {
         self.inner.reshapes(leaf)
     }
+    fn agrees(&self, view: &Value, changes: &[(usize, Value)], other: &Value) -> Option<bool> {
+        self.inner.agrees(view, changes, other)
+    }
     fn attachment(&self) -> Option<Arc<dyn std::any::Any + Send + Sync>> {
         self.extra.clone().or_else(|| self.inner.attachment())
     }
@@ -158,6 +166,9 @@ impl Backend for Follows {
     }
     fn reshapes(&self, leaf: usize) -> bool {
         self.inner.reshapes(leaf)
+    }
+    fn agrees(&self, view: &Value, changes: &[(usize, Value)], other: &Value) -> Option<bool> {
+        self.inner.agrees(view, changes, other)
     }
     fn attachment(&self) -> Option<Arc<dyn std::any::Any + Send + Sync>> {
         self.inner.attachment()
@@ -448,13 +459,22 @@ impl TreeDoc {
     /// After a layout-changing save: every ordinary value that `other` (the file read back)
     /// still has must be what was edited here.
     pub fn agrees_with(&self, other: &TreeDoc) -> bool {
-        self.kind_name == other.kind_name
-            && self.editable.iter().all(|(ptr, &leaf)| {
+        if self.kind_name != other.kind_name {
+            return false;
+        }
+        self.backend.agrees(&self.view, &self.changes(), &other.view).unwrap_or_else(|| {
+            self.editable.iter().all(|(ptr, &leaf)| {
                 self.backend.reshapes(leaf) || other.view.pointer(ptr).is_none_or(|v| Some(v) == self.view.pointer(ptr))
             })
+        })
     }
 
     pub fn to_bytes(&self) -> Result<Vec<u8>, String> {
+        self.backend.write(&self.view, &self.changes())
+    }
+
+    /// The leaves that differ from the file, with their new values.
+    fn changes(&self) -> Vec<(usize, Value)> {
         let mut seen = HashSet::new();
         let mut changes: Vec<(usize, Value)> = Vec::new();
         match self.changed_pointers() {
@@ -478,7 +498,7 @@ impl TreeDoc {
             }
         }
         changes.sort_by_key(|(l, _)| *l);
-        self.backend.write(&self.view, &changes)
+        changes
     }
 }
 

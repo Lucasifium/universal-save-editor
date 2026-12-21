@@ -43,6 +43,10 @@ pub enum Kind {
     /// An unsigned 32-bit number kept in 1/256ths (Civilization VI gold), shown and edited
     /// whole; the fraction is dropped only when the value is changed.
     Fixed8U32,
+    /// A share kept as a 0 to 1 float, shown and edited in percent with at most one decimal.
+    PercentF32,
+    /// The same share kept in one byte (255 is all of it).
+    PercentU8,
 }
 
 fn from_bcd(mut n: u64) -> u64 {
@@ -68,7 +72,7 @@ fn to_bcd(mut n: u64) -> u64 {
 impl Kind {
     pub fn size(self) -> usize {
         match self {
-            Kind::U8 | Kind::B8 | Kind::Bcd8 => 1,
+            Kind::U8 | Kind::B8 | Kind::Bcd8 | Kind::PercentU8 => 1,
             Kind::I16 | Kind::U16 | Kind::Bcd16 => 2,
             Kind::U24 => 3,
             Kind::U64 | Kind::F64Int => 8,
@@ -155,10 +159,16 @@ pub fn read(d: &[u8], at: usize, kind: Kind, be: bool) -> Option<Value> {
         Kind::CentsI32 => crate::tree::num(f64::from(u(4) as u32 as i32) / 100.0),
         Kind::TenthsI32 => crate::tree::num(f64::from(u(4) as u32 as i32) / 10.0),
         Kind::Fixed8U32 => Value::from(u(4) >> 8),
+        Kind::PercentF32 => crate::tree::num((f64::from(f32::from_bits(u(4) as u32)) * 1000.0).round() / 10.0),
+        Kind::PercentU8 => crate::tree::num((f64::from(b[0]) / 0.255).round() / 10.0),
     })
 }
 
 fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
+    if l.tag.is_some() && l.names.is_none() {
+        let (lo, hi) = l.range.unwrap_or((0, 0));
+        return int_in(v, lo.into(), hi.into(), "This value").map(|_| vec![]);
+    }
     if l.tag.is_some() {
         let s = v.as_str().ok_or("pick one from the list")?;
         return match &l.names {
@@ -188,6 +198,21 @@ fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
                 return Err("at most one decimal place".into());
             }
             u64::from(tenths as i64 as i32 as u32)
+        }
+        Kind::PercentF32 | Kind::PercentU8 => {
+            let f = v.as_f64().filter(|f| f.is_finite()).ok_or("expected an amount")?;
+            let (lo, hi) = l.range.unwrap_or((0, 100));
+            if f < lo as f64 || f > hi as f64 {
+                return Err(format!("must be between {lo} and {hi}"));
+            }
+            if ((f * 10.0).round() / 10.0 - f).abs() > 1e-6 {
+                return Err("at most one decimal place".into());
+            }
+            if l.kind == Kind::PercentF32 {
+                u64::from(((f / 100.0) as f32).to_bits())
+            } else {
+                (f * 2.55).round().clamp(0.0, 255.0) as u64
+            }
         }
         Kind::CentsF32 | Kind::CentsI32 => {
             let f = v.as_f64().filter(|f| f.is_finite()).ok_or("expected an amount")?;
@@ -279,7 +304,7 @@ impl Backend for FieldsBackend {
             let l = &self.leaves[*leaf];
             let bytes = encode(l, v)?;
             if let Some(tag) = &l.tag {
-                chosen.push((tag.clone(), v.as_str().unwrap_or_default().to_string()));
+                chosen.push((tag.clone(), v.as_str().map_or_else(|| v.to_string(), str::to_string)));
                 continue;
             }
             for at in std::iter::once(l.at).chain(l.also.iter().copied()) {
@@ -351,7 +376,7 @@ impl Backend for FieldsBackend {
         match self.leaves[leaf].kind {
             Kind::F32 => crate::tree::round_f32(v),
             // Money is shown as a decimal number, so `500` and `500.0` are the same amount.
-            Kind::CentsF32 | Kind::CentsI32 | Kind::TenthsI32 => v.as_f64().map_or(v, crate::tree::num),
+            Kind::CentsF32 | Kind::CentsI32 | Kind::TenthsI32 | Kind::PercentF32 | Kind::PercentU8 => v.as_f64().map_or(v, crate::tree::num),
             _ => v,
         }
     }
@@ -448,6 +473,16 @@ impl<'a> Builder<'a> {
         if let Some(m) = self.slot(path) {
             m.insert(last, Value::String(first));
         }
+    }
+
+    /// A count with no number of its own in the file (how many records of one kind there are),
+    /// now `n`: when it's changed, `tag` and the new number go to the `Post` step.
+    pub fn count(&mut self, path: &[&str], n: i64, lo: i64, hi: i64, tag: String) {
+        let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
+        let id = self.leaves.len();
+        self.leaves.push(Leaf { at: 0, kind: Kind::I32, big_endian: false, range: Some((lo, hi)), names: None, also: vec![], also_as: vec![], also_less: vec![], values: None, tag: Some(tag.into()), bits: None });
+        self.editable.insert(ptr, id);
+        self.info(path, n);
     }
 
     fn field_with(&mut self, path: &[&str], at: usize, kind: Kind, range: Option<(i64, i64)>, names: Option<Arc<Vec<String>>>) -> Option<Value> {
