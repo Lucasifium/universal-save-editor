@@ -73,8 +73,8 @@ pub fn after_save(path: &Path) -> Result<Option<String>, String> {
         if !o.status.success() {
             return Err(format!("reg import failed: {}", String::from_utf8_lossy(&o.stderr).trim()));
         }
-        Ok(Some("PlayerPrefs written back to the registry.".into()))
+        Ok(Some(crate::i18n::tr("PlayerPrefs written back to the registry.").into()))
     }
     #[cfg(not(windows))]
-    Ok(Some("Saved the .reg file; import it on Windows (double-click it) to put the values in the registry.".into()))
+    Ok(Some(crate::i18n::tr("Saved the .reg file; import it on Windows (double-click it) to put the values in the registry.").into()))
 }

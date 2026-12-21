@@ -77,6 +77,7 @@ pub mod wreckfest;
 pub mod deadisland;
 pub mod dontstarve;
 pub mod geometrydash;
+pub mod content_warning;
 pub mod crosscode;
 pub mod rainworld;
 pub mod madden;
@@ -123,6 +124,7 @@ pub mod gears_tactics;
 pub mod midnight_suns;
 pub mod splitfiction;
 pub mod es3;
+pub mod lcf;
 pub mod fromsoft;
 pub mod sekiro_inv;
 pub mod er_inv;
@@ -141,11 +143,17 @@ pub fn known_goods(game: &str) -> std::collections::HashSet<&'static str> {
     t.iter().map(|g| g.1).collect()
 }
 pub mod ds2_inv;
-pub mod ds1_inv;
+mod ds1_data;
+mod ds1_inv;
+mod ds2_data;
 mod ds2_items;
 mod ds1_items;
+pub mod ds1_more;
+mod ds3_data;
 mod ds3_flags;
 mod ds3_items;
+pub mod ds3_more;
+pub mod souls_stats;
 mod er_ashes;
 mod er_equip;
 mod er_flags;
@@ -285,6 +293,8 @@ mod p3p_tables;
 pub mod ffx2;
 pub mod ffx2_tables;
 pub mod dead_rising;
+pub mod ff12;
+mod ff12_tables;
 pub mod ff13;
 pub mod ff13_tables;
 pub mod ffr;
@@ -371,6 +381,12 @@ pub mod zelda_lttp;
 pub mod alphaprotocol;
 pub mod isaac;
 pub mod wukong;
+pub mod zero_company;
+pub mod uprops;
+pub mod samson;
+pub mod the_ascent;
+pub mod olden_era;
+pub mod nine_kings;
 pub mod ysf;
 pub mod gust;
 pub mod ryza;
@@ -1556,6 +1572,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if ff12::looks(d) {
+        if let Ok(t) = ff12::parse(d) {
+            return Some(t);
+        }
+    }
     if ff13::looks(d) {
         if let Ok(t) = ff13::parse(d) {
             return Some(t);
@@ -1957,6 +1978,21 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if zero_company::looks(d) {
+        if let Ok(t) = zero_company::parse(d) {
+            return Some(t);
+        }
+    }
+    if the_ascent::looks(d) {
+        if let Ok(t) = the_ascent::parse(d) {
+            return Some(t);
+        }
+    }
+    if samson::looks(d) {
+        if let Ok(t) = samson::parse(d) {
+            return Some(t);
+        }
+    }
     if d.starts_with(b"GVAS") {
         let mut t = gvas::parse(d).ok()?;
         if ttgames::is_lego(&t.view) {
@@ -1978,6 +2014,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if ree::looks(d) {
         if let Ok(t) = ree::parse(d) {
+            return Some(t);
+        }
+    }
+    if lcf::looks(d) {
+        if let Ok(t) = lcf::parse(d) {
             return Some(t);
         }
     }

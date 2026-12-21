@@ -805,20 +805,20 @@ fn read_only_reason_for_key(ptr: &str, kind: &str) -> String {
     let key = ptr.rsplit('/').next().unwrap_or("").to_lowercase();
     let has = |words: &[&str]| words.iter().any(|w| key.contains(w));
     let why = if has(&["checksum", "crc", "hash", "signature", "digest", "md5", "sha1", "sha256"]) {
-        "a checksum or signature. The editor recalculates it when you save, so it can't be typed in"
+        crate::i18n::tr("Read-only: this looks like a checksum or signature. The editor recalculates it when you save, so it can't be typed in")
     } else if has(&["magic", "header", "version", "format"]) {
-        "part of the file's header. Changing it could make the game refuse the save"
+        crate::i18n::tr("Read-only: this looks like part of the file's header. Changing it could make the game refuse the save")
     } else if has(&["size", "length", "len", "count", "offset", "pointer", "ptr", "index", "num_"]) {
-        "a size, count or position the file uses to find its other data. It follows from the rest of the save and is kept in step automatically"
+        crate::i18n::tr("Read-only: this looks like a size, count or position the file uses to find its other data. It follows from the rest of the save and is kept in step automatically")
     } else if has(&["time", "date", "stamp", "playtime", "play_time"]) {
-        "a timestamp or play-time counter the game manages itself"
+        crate::i18n::tr("Read-only: this looks like a timestamp or play-time counter the game manages itself")
     } else {
         ""
     };
     if why.is_empty() {
-        format!("Read-only: this {kind} value isn't stored in a form the editor can safely rewrite")
+        crate::i18n::trf("Read-only: this {0} value isn't stored in a form the editor can safely rewrite", &[&kind])
     } else {
-        format!("Read-only: this looks like {why}")
+        why.to_string()
     }
 }
 

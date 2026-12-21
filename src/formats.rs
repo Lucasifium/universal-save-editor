@@ -99,6 +99,12 @@ pub enum Layer {
     Utf8Bom,
     /// JSON text behind a .NET 7-bit length prefix (Sea of Stars).
     LenJson,
+    /// Heroes of Might and Magic: Olden Era: the game's state among other length-prefixed parts.
+    OldenEra { around: fmt::olden_era::Around },
+    /// 9 Kings: JSON whose values are JSON again, kept in strings.
+    NineKings,
+    /// Content Warning: named JSON parts joined by `|` under a version line.
+    ContentWarning,
     /// JSON with every character XORed with 0x81 (The Messenger).
     CharXor { tail: Vec<u8> },
     /// JSON text followed by NUL bytes (SnowRunner's `CompleteSave.cfg` ends in one).
@@ -207,6 +213,8 @@ pub enum Layer {
     Ff9,
     /// Persona 5 Royal (PC): encrypted, zlib-packed game data; `head` is the file up to the data, decrypted.
     P5r { head: Arc<Vec<u8>> },
+    /// Final Fantasy XII (PC): RC4 over zlib; `turn` picks the key.
+    Ff12 { turn: u32 },
     /// Final Fantasy XIII (PC): the plain header, then 8-byte blocks encrypted one by one.
     Ff13 { head: Arc<Vec<u8>> },
     /// Final Fantasy Resonance: an SVHD header, then AES-256-ECB encrypted Unreal data.
@@ -467,6 +475,9 @@ impl Layer {
             Layer::ZipEntry { name, .. } => format!("zip archive ({name})"),
             Layer::Utf8Bom => "UTF-8 BOM".into(),
             Layer::LenJson => "Length-prefixed JSON".into(),
+            Layer::OldenEra { .. } => "Heroes of Might and Magic: Olden Era save".into(),
+            Layer::NineKings => "JSON kept inside JSON (9 Kings)".into(),
+            Layer::ContentWarning => "Named JSON parts (Content Warning)".into(),
             Layer::CharXor { .. } => "XORed JSON text".into(),
             Layer::JsonByPath { .. } => "JSON lines (one object per node path)".into(),
             Layer::Base64Values { .. } => "One base64 value per line".into(),
@@ -528,6 +539,7 @@ impl Layer {
             Layer::Rdr2 => "Red Dead Redemption 2 save encryption (checksums)".into(),
             Layer::Ff9 => "Final Fantasy IX save encryption".into(),
             Layer::P5r { .. } => "Persona 5 Royal save (encrypted, zlib)".into(),
+            Layer::Ff12 { .. } => "Final Fantasy XII save encryption".into(),
             Layer::Ff13 { .. } => "Final Fantasy XIII save encryption".into(),
             Layer::Ffr { .. } => "Final Fantasy Resonance save encryption".into(),
             Layer::MetroPlayer { .. } => "Metro level save (LZ4)".into(),
@@ -961,6 +973,8 @@ fn generic_unzip(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
     }
     let chosen = match ctx.opts.zip_entry.as_ref().filter(|n| names.contains(n)) {
         Some(n) => n.clone(),
+        // Star Wars: Zero Company keeps the campaign in one entry among several Unreal ones.
+        None if names.iter().any(|n| n == fmt::zero_company::ENTRY) && fmt::zero_company::BESIDE.iter().all(|b| names.iter().any(|n| n == b)) => fmt::zero_company::ENTRY.to_string(),
         None => {
             let mut best: Option<(String, (u8, usize))> = None;
             let mut fallback: Option<(String, usize)> = None;
@@ -1169,6 +1183,9 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         }
         Layer::Utf8Bom => [BOM, &data].concat(),
         Layer::LenJson => fmt::lenjson::pack(&data),
+        Layer::OldenEra { around } => fmt::olden_era::pack(around, &data),
+        Layer::NineKings => fmt::nine_kings::pack(&data)?,
+        Layer::ContentWarning => fmt::content_warning::pack(&data)?,
         Layer::CharXor { tail } => fmt::charxor::pack(&data, tail)?,
         Layer::JsonByPath { ends_with_newline } => json_by_path_close(&data, *ends_with_newline)?,
         Layer::Base64Values { crlf } => base64_values_close(&data, *crlf)?,
@@ -1361,6 +1378,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Ds2(w) => fmt::ds2::pack(w, &data)?,
         Layer::Ds1(w) => fmt::ds1::pack(w, &data)?,
         Layer::P5r { head } => fmt::p5r::pack(head, &data),
+        Layer::Ff12 { turn } => fmt::ff12::pack(*turn, &data)?,
         Layer::Ff13 { head } => fmt::ff13::pack(head, &data),
         Layer::Ffr { head } => fmt::ffr::pack(head, &data),
         Layer::MetroPlayer { head } => fmt::metro::pack_player(head, &data),
@@ -1912,6 +1930,15 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if let Some((json, tail)) = fmt::charxor::open(data) {
         return Some((Layer::CharXor { tail }, json));
     }
+    if let Some((around, json)) = fmt::olden_era::open(data) {
+        return Some((Layer::OldenEra { around }, json));
+    }
+    if let Some(json) = fmt::nine_kings::open(data) {
+        return Some((Layer::NineKings, json));
+    }
+    if let Some(json) = fmt::content_warning::open(data) {
+        return Some((Layer::ContentWarning, json));
+    }
     if let Some((json, _)) = fmt::lenjson::open(data) {
         return Some((Layer::LenJson, json));
     }
@@ -2094,7 +2121,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
             return Some((Layer::DoomEternal { steam, nonce, name }, plain));
         }
         // (the decrypted data passes through here again under the same name; keep the first hint)
-        ctx.hint.get_or_insert_with(|| "This looks like a DOOM Eternal save, but no Steam account on this computer opens it. Keep the file's own name and open it from its folder (Steam\\userdata\\<account>\\782330\\remote), or enter your Steam ID (17 digits) in Tools \u{203A} Decrypt with password.".into());
+        ctx.hint.get_or_insert_with(|| crate::i18n::tx("This looks like a DOOM Eternal save, but no Steam account on this computer opens it. Keep the file's own name and open it from its folder (Steam\\userdata\\<account>\\782330\\remote), or enter your Steam ID (17 digits) in Tools \u{203A} Decrypt with password.").into());
     }
     if fmt::sow::maybe(data) {
         let users = fmt::sow::users(ctx.opts.path.as_deref(), ctx.opts.password.as_deref());
@@ -2303,6 +2330,11 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if data.starts_with(b"DEZP") {
         if let Some((layout, p)) = fmt::metro::unpack_dezp(data) {
             return Some((Layer::MetroDezp { layout: Arc::new(layout) }, p));
+        }
+    }
+    if data.starts_with(b"SAFH") {
+        if let Some((turn, p)) = fmt::ff12::unpack(data) {
+            return Some((Layer::Ff12 { turn }, p));
         }
     }
     if data.starts_with(b"SVHD") {
@@ -3874,6 +3906,19 @@ mod tests {
     fn renpy_protocol2() { renpy_edit("renpy_p2-1-LT1.save"); }
     #[test]
     fn renpy_protocol5_signed() { renpy_edit("renpy_p5-1-LT1.save"); }
+
+    /// Ren'Py 7 keeps the variables in a dictionary class of its own.
+    #[test]
+    fn renpy_own_dictionary_as_roots() {
+        let raw = b"\x80\x02crenpy.python\nRevertableDict\nq\x00)\x81q\x01(X\n\x00\x00\x00store.goldq\x02K\x05X\t\x00\x00\x00store.bagq\x03crenpy.python\nRevertableList\nq\x04)\x81q\x05(X\x04\x00\x00\x00ropeq\x06K\x03euN\x86q\x07.";
+        let mut doc = crate::pickle::parse(raw).unwrap();
+        assert_eq!(doc.kind_name, "Ren'Py save");
+        assert_eq!(doc.view.pointer("/Variables/bag/1").unwrap(), 3);
+        doc.set("/Variables/gold", Value::from(900)).unwrap();
+        doc.set("/Variables/bag/0", Value::from("lamp")).unwrap();
+        let again = crate::pickle::parse(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!(again.view, doc.view);
+    }
 
     #[test]
     fn renpy_persistent() {

@@ -168,7 +168,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         root.insert(group.into(), Value::Object(g));
     }
     let mut doc = TreeDoc::new(Value::Object(root), edit, KIND, Box::new(B(p)));
-    doc.note = Some("Resident Evil 5 save: decrypted for you, with its checksum made again when you save.".into());
+    doc.note = Some(crate::i18n::tx("Resident Evil 5 save: decrypted for you, with its checksum made again when you save.").into());
     Some(doc)
 }
 

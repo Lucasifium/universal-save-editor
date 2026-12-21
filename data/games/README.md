@@ -65,11 +65,17 @@ cols = [["Level", "/Level"]]        # editable columns: [heading, pointer inside
 
 Pointers are JSON pointers into the decoded save (`/a/b/0/c`). Two extra steps help with
 shapes that change order between saves: `/@123` selects the array entry whose `_Hash` is 123
-(RE Engine saves), and `/=name` selects the entry whose `key` is `name`. `/**/name` finds the
+(RE Engine saves), and `/=name` selects the entry whose `key` is `name`
+(`/=?id=9` the one whose `id` is 9). `/**/name` finds the
 first object at any depth (depth first, in file order) that holds `name` and steps into it, for
 saves that keep their parts in lists whose order and nesting change (RE Engine managers);
 `/**/?name/other` stops at that object and takes its `other` instead, to reach a field whose
 own name also appears elsewhere.
+
+A table's path may hold one `*` step, for rows kept one level further down: `/chests/*/items`
+lists the items of every chest, and `/journal/*/` the records kept inside every group of
+`journal`. `*!player_` leaves out the entries whose key starts with
+`player_`, and `*?side=0` keeps only those whose `side` is 0 (`/heroes/*?side=0`).
 
 ### Rules
 

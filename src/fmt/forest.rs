@@ -179,7 +179,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut root = Map::new();
     root.insert("Inventory".into(), Value::Object(inv));
     let mut doc = TreeDoc::new(Value::Object(root), editable, KIND, Box::new(ForestBackend { file: d.to_vec(), at }));
-    doc.note = Some("Only the inventory amounts are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.".into());
+    doc.note = Some(crate::i18n::tx("Only the inventory amounts are shown; the rest of the save is kept exactly as it was. Max amount -1 means the game sets no limit.").into());
     Ok(doc)
 }
 
