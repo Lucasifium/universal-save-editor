@@ -9,6 +9,8 @@
 - Elden Ring: set flask charges and level, the Wondrous Physick's tears, the equipped Great Rune and Talisman Pouches. Fit Ashes of War on weapons, and tick the bell bearings the Twin Maiden Husks have.
 - Graveyard Keeper: edit technology points, energy and the counts of the items you carry.
 - Cult of the Lamb: opens the saves of version 1.5 and later. Add items, edit followers and their traits, swap doctrines, and unlock tarot cards, relics, weapons, fleeces and more.
+- Slime Rancher 2: a new screen for newbucks, upgrades, the refinery, the vacpack, silos and ranch plots.
+- Slime Rancher: pick items by name, set the refinery's counts, and bring plort prices back to full.
 - Nioh 2: change the level, familiarity and effect values of weapons, armour, soul cores and accessories.
 - S.T.A.L.K.E.R.: set how many medkits, food, grenades and ammo boxes you carry, and repair weapons and suits.
 - Salt and Sanctuary: change your creed, and your standing and devotion with each one.

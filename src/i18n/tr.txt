@@ -747,6 +747,137 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# src/game_ui/simple/specs/part_02.rs
+
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.
+= %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher içindeki bir .sav (ilk oyun). Yükleme ekranındaki newbucks da sizinkiyle değişir. En yüksek değerinizin üstündeki enerjiyi oyun düşürür. Bir yuvanın eşyasını adıyla seçin, sonra sayısını girin. Bir yuvayı boşaltmak için "Empty slot" seçin. Tankınızdan büyük sayıları oyun düşürebilir. Plort pazarında 0 tam fiyat öder.
+
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\MonomiPark\\SlimeRancher2; the one ending in _0 is the newest of its slot. The load screen's newbucks are changed with yours. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Extra tanks and the water tank can be added but not taken away.
+= %USERPROFILE%\AppData\LocalLow\MonomiPark\SlimeRancher2 içindeki bir .sav; _0 ile biten, yuvasının en yenisidir. Yükleme ekranındaki newbucks da sizinkiyle değişir. Bir yuvanın eşyasını adıyla seçin, sonra sayısını girin. Bir yuvayı boşaltmak için "Empty slot" seçin. Ek tanklar ve su tankı eklenebilir ama çıkarılamaz.
+
+Refinery
+= Rafineri
+
+Plort market
+= Plort pazarı
+
+Upgrade parts
+= Yükseltme parçaları
+
+Silos and feeders
+= Silolar ve yemlikler
+
+Corral upgrades
+= Ağıl yükseltmeleri
+
+Coop upgrades
+= Kümes yükseltmeleri
+
+Garden upgrades
+= Bahçe yükseltmeleri
+
+Silo upgrades
+= Silo yükseltmeleri
+
+Raises every plort and Slime Science resource in the refinery to 999, the most it holds of each.
+= Rafinerideki her plortu ve Slime Bilimi kaynağını, alabildiği en yüksek sayı olan 999'a çıkarır.
+
+Rainbow Coins
+= Gökkuşağı Paraları
+
+Sprinkles
+= Renkli Şekerler
+
+Heart Module
+= Kalp Modülü
+
+Regenerator
+= Yenileyici
+
+Power Injector
+= Güç Enjektörü
+
+Tank Booster
+= Tank Güçlendirici
+
+Extra Tank
+= Ek Tank
+
+Water Tank
+= Su Tankı
+
+Tank Guard
+= Tank Koruyucu
+
+Dash Boots
+= Koşu Botları
+
+Pulse Wave
+= Darbe Dalgası
+
+Resource Harvester
+= Kaynak Toplayıcı
+
+Golden Sureshot
+= Altın Keskin Atış
+
+Shadow Sureshot
+= Gölge Keskin Atış
+
+Drone Archive Key
+= Drone Arşivi Anahtarı
+
+High Walls
+= Yüksek Duvarlar
+
+Air Net
+= Hava Ağı
+
+Solar Shield
+= Güneş Kalkanı
+
+Music Box
+= Müzik Kutusu
+
+Vitamizer
+= Vitamin Verici
+
+Sprinkler
+= Fıskiye
+
+Scareslime
+= Slime Korkuluğu
+
+Storage 2
+= Depo 2
+
+Storage 3
+= Depo 3
+
+Storage 4
+= Depo 4
+
+Improved Storage Capacity
+= Artırılmış Depo Kapasitesi
+
+Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, the refinery, the plort market, and the items in the vacpack and ranch storage slots
+= Oyun ekranı: newbucks (yükleme ekranındaki kopya da değişir), sağlık, enerji, radyasyon ve slime anahtarları, vacpack yükseltmeleri, rafineri, plort pazarı ve vacpack ile çiftlik deposundaki eşyalar
+
+Game screen: newbucks and the other currencies, health and energy, the vacpack upgrades with their levels, upgrade parts, the refinery, the items in the vacpack and silos, and the upgrades of each corral, coop, garden and silo
+= Oyun ekranı: newbucks ve diğer para birimleri, sağlık ve enerji, seviyeleriyle vacpack yükseltmeleri, yükseltme parçaları, rafineri, vacpack ve silolardaki eşyalar ve her ağılın, kümesin, bahçenin ve silonun yükseltmeleri
+
+<date>_<slot>_<n>.sav (0 is the newest)
+= <date>_<slot>_<n>.sav (0 en yenisi)
+
+Sets how flooded the market is with each plort to 0. Prices drop again as you sell.
+= Pazarın her plorta doygunluğunu 0 yapar. Sattıkça fiyatlar yine düşer.
+
+Full price for all plorts
+= Tüm plortlar tam fiyat
+
+Every plort is at full price already.
+= Tüm plortlar zaten tam fiyatta.
+
 # src/game_ui/cult.rs
 
 Unknown ({0})
@@ -12345,9 +12476,6 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game an
 
 A .a7s save (Documents\\Anno 1800\\accounts\\<id>\\<profile>\\savegame). Coins are your company's money; the load screen's figure is changed with them. Other amounts of your company's storage are in the Tree, by GUID.
 = Bir .a7s kaydı (Documents\Anno 1800\accounts\<id>\<profile>\savegame). Jetonlar şirketinizin parasıdır; yükleme ekranındaki rakam bunlarla değişir. Şirketinizin deposundaki diğer miktarlar Ağaç'ta GUID'ye göre bulunur.
-
-A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game; Slime Rancher 2 isn't read yet). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Vacpack slots take a game item id (the list shows the name); a slot with no item or no count is emptied, and counts above your tank's size may be cut back by the game.
-= %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher içindeki bir .sav (ilk oyun; Slime Rancher 2 henüz okunmuyor). Yükleme ekranındaki newbuck değeri sizinkilerle değişir. Maksimumunuzun üzerindeki enerji oyun tarafından kısılır. Sırt çantası yuvaları oyunun eşya kimliğini alır (liste adı gösterir); eşyası veya miktarı olmayan yuva boşaltılır ve tank boyutunu aşan miktarları oyun kısaltabilir.
 
 A .savegame from Saved Games\\Tyranny (a zip; its MobileObjects.save is edited, the rest is kept). Money, camping supplies, and each character's experience, attributes, skill points and skills.
 = Saved Games\Tyranny içindeki bir .savegame (bir zip; MobileObjects.save dosyası düzenlenir, geri kalanı korunur). Para, kamp malzemeleri ve her karakterin deneyimi, özellikleri, yetenek puanları ve yetenekleri.
@@ -28177,9 +28305,6 @@ Game screen: munny, difficulty, magic levels, the ten party members' level, expe
 Game screen: name, gold, experience, play time, party members and the item, weapon and armor ids; the save's .NET BinaryFormatter data is opened and written back. Checked on public saves
 = Oyun ekranı: ad, altın, deneyim, oynama süresi, ekip üyeleri ile eşya, silah ve zırh kimlikleri; kaydın .NET BinaryFormatter verisi açılır ve geri yazılır. Herkese açık kayıtlarda denetlendi
 
-Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, and the items in the vacpack's slots and the ranch's storage slots, changed in place. Checked on public saves of version 1.4; Slime Rancher 2 isn't read yet
-= Oyun ekranı: newbucks (yükleme ekranındaki kopya onu izler), can, enerji, radyasyon ve balçık anahtarları, yerinde değiştirilir. Sürüm 1.4 genel kayıtlarla kontrol edildi; Slime Rancher 2 henüz okunmuyor (süpürge yükseltmeleri ile süpürgenin ve çiftlik deposunun yuvalarındaki eşyalar, yerinde değiştirilir)
-
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file
 = Oyun ekranı: külçeler, galibiyetler, ölümler ve oynanan oyunlar ile her ajan, eşya, özellik ve kat için kilidinin açık olup olmadığı ve maliyeti. Herkese açık bir kilit açma dosyasında denetlendi
 
@@ -38198,9 +38323,6 @@ Vacpack slots
 
 Ranch storage slots
 = Çiftlik depo yuvaları
-
-Item id
-= Eşya kimliği
 
 Skill cards
 = Beceri kartları
