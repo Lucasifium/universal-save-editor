@@ -666,7 +666,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let backend = NrbfBackend { raw: d.to_vec(), leaves: p.leaves, top_id: p.top_id, backs, messages: starts };
     if messages.len() == 1 {
         let (class, view) = messages.pop().unwrap();
-        let editable = editable.into_iter().map(|(k, l)| (k["/0".len()..].to_string(), l)).collect();
+        let editable: HashMap<String, usize> = editable.into_iter().map(|(k, l)| (k["/0".len()..].to_string(), l)).collect();
         let name = if class.is_empty() { ".NET BinaryFormatter".to_string() } else { format!(".NET BinaryFormatter ({class})") };
         return Ok(TreeDoc::new(view, editable, name, Box::new(backend)));
     }

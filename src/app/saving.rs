@@ -73,7 +73,15 @@ pub(super) fn guarded<T>(f: impl FnOnce() -> T) -> Option<T> {
 pub(super) fn build_save(layers: &[Layer], content: &Content, opts: &formats::Options) -> Result<(Vec<u8>, formats::Decoded), String> {
     let bytes = formats::encode(layers, content).map_err(|e| trf("Couldn't save: the new file couldn't be built ({0}). The save on disk wasn't changed.", &[&e]))?;
     // Verify before touching the disk: the new file must decode to exactly what's on screen.
-    let check = formats::decode_with(&bytes, &opts.pinned(layers));
+    let mut opts = opts.pinned(layers);
+    let is_tree = |c: &Content| matches!(c, Content::Tree(_) | Content::Json { .. });
+    let reads_back = |d: &formats::Decoded| formats::same_layers(&d.layers, layers) && formats::verified(&d.content, content) && (is_tree(&d.content) || !is_tree(content));
+    let mut check = formats::decode_with(&bytes, &opts);
+    if !reads_back(&check) && opts.most_values.is_some() {
+        // Values added since it was opened can take it over the number of values that fitted then.
+        opts.most_values = Some(u64::MAX);
+        check = formats::decode_with(&bytes, &opts);
+    }
     if !formats::same_layers(&check.layers, layers) || !formats::verified(&check.content, content) {
         return Err(tr("Couldn't save: the new file didn't read back exactly as edited, so nothing was written. The save on disk wasn't changed. Please report this with Help \u{203A} Report a problem.").into());
     }

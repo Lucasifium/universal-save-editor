@@ -643,9 +643,9 @@ mod tests {
     #[test]
     fn finds_cjk_text() {
         let v: Value = serde_json::json!({"party": [{"name": "Hero"}, {"name": "\u{30AF}\u{30E9}\u{30A6}\u{30C9}"}]});
-        assert!(content_has_cjk(&Content::Json { value: v, layout: crate::formats::Layout::Pretty }));
+        assert!(content_has_cjk(&Content::Json { value: v.into(), layout: crate::formats::Layout::Pretty }));
         let v: Value = serde_json::json!({"name": "Cloud", "gil": 100});
-        assert!(!content_has_cjk(&Content::Json { value: v, layout: crate::formats::Layout::Pretty }));
+        assert!(!content_has_cjk(&Content::Json { value: v.into(), layout: crate::formats::Layout::Pretty }));
         assert!(theme::has_cjk("\u{D55C}\u{AE00}"));
         assert!(!theme::has_cjk("Caf\u{E9} \u{2192} na\u{EF}ve"));
     }
