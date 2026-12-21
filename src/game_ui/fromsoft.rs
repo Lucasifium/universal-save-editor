@@ -639,7 +639,7 @@ fn flasks(ui: &mut Ui, cx: &mut GameCtx) {
         return;
     }
     let has = |p: &str| rows.iter().any(|r| r.1.starts_with(p));
-    panel(ui, "Flasks, Great Rune and talismans", |ui| {
+    panel(ui, "Flasks and Great Rune", |ui| {
         egui::Grid::new("er_flasks").num_columns(2).spacing([12.0, 6.0]).show(ui, |ui| {
             for (l, p, w) in &rows {
                 cx.grid_row(ui, l, p, *w);
