@@ -28122,12 +28122,6 @@ BALDUR.gam (BALDUR.SAV holds the areas)
 BISLPSP02124GRA-S00 (one file per save, in a numbered folder)
 = BISLPSP02124GRA-S00（番号付きフォルダー内に、セーブごとに1ファイル）
 
-Binary saves (the game's default, and ironman) are edited in place and stay binary, with names read from the save's own string table. Debug-mode text saves open too
-= バイナリー形式のセーブ（ゲームの標準とアイアンマン）はその場で編集され、バイナリーのままです。名前はセーブ自体の文字列表から読み取ります。デバッグモードのテキスト形式も開けます
-
-Binary saves (the game's default, and ironman) are edited in place and stay binary; the game doesn't publish its field names, so most fields show as numbers unless you add a token file. Debug-mode text saves open with every name
-= バイナリー形式のセーブ（ゲームの標準とアイアンマン）はその場で編集され、バイナリーのままです。このゲームは項目名を公開していないため、トークンファイルを追加しない限り、ほとんどの項目は番号で表示されます。デバッグモードのテキスト形式はすべての名前付きで開けます
-
 Campaign<n>\\<slot>\\save.CSF (the player), <level>.level (each area)
 = Campaign<n>\<slot>\save.CSF（プレイヤー）、<level>.level（各エリア）
 
