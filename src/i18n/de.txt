@@ -35835,9 +35835,6 @@ V's level, street cred, attributes, skill levels and unspent points, perk levels
 = Vs Level, Street Cred, Attribute, Fertigkeitsstufen und nicht vergebene Punkte, gekaufte Perk-Stufen (nur angezeigt), Eurodollar und jeder stapelbare Gegenstand (Herstellungskomponenten, Munition, Verbrauchsgüter und der Rest) in Vs Inventar und im Lager. Andere Werte: Wertsuche mit einer bekannten Zahl verwenden.
 
 # Dragon Age: The Veilguard
-<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
-= <Spielstand>.csav aus Documents\BioWare\Dragon Age The Veilguard\save games. Rooks Stufe, Erfahrung und Fertigkeitspunkte und die Fertigkeitspunkte der Gefährten, soweit der Spielstand sie schon enthält, die Währungen und Handwerksmaterialien, die Rook hat, und die in der Spielstandliste angezeigte Stufe (mit der Stufe ändern). Zahlen und Schalter werden direkt bearbeitet; Texte und IDs bleiben schreibgeschützt, alles andere steht im Baum. Cloud-Spielstände (EA-App, Steam) können die alte Datei zurückbringen. Spiel vorher schließen.
-
 Bellara
 = Bellara
 
@@ -35852,9 +35849,6 @@ Davrin
 
 Emmrich
 = Emmrich
-
-Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves from the start of the game, which hold only the save-list level
-= Spielbildschirm: Rooks Stufe, Erfahrung und Fertigkeitspunkte und die Fertigkeitspunkte der Gefährten, soweit der Spielstand sie enthält, die Währungen und Handwerksmaterialien sowie die in der Spielstandliste angezeigte Stufe. Der gepackte Spielstand wird geöffnet, direkt bearbeitet und seine Prüfsummen neu geschrieben. An öffentlichen Spielständen vom Spielbeginn geprüft
 
 Harding
 = Harding
@@ -37302,11 +37296,11 @@ Game screen: level and experience, skill points, money, Eridium, ammo and SDU le
 Game screen: level, experience, skill points, money, Eridium, Seraph crystals and Torgue tokens, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed (which opens True and Ultimate Vault Hunter Mode); gear in the backpack and bank: change each item's level, remove gear that isn't equipped, copy BL2(…) gear codes and add gear from codes. Packing and checksums are redone on save.
 = Spielansicht: Level, Erfahrung, Fertigkeitspunkte, Geld, Eridium, Seraphkristalle und Torgue-Marken, Munition und Munitions-SDUs, Rucksack- und Bank-SDUs (mit dem Platz, den sie geben), Waffenplätze und abgeschlossene Durchgänge (die den Wahren und den Ultimativen Kammerjäger-Modus freischalten); Ausrüstung in Rucksack und Bank: Level jedes Gegenstands ändern, nicht ausgerüstete Ausrüstung entfernen, BL2(…)-Ausrüstungscodes kopieren und Ausrüstung aus Codes hinzufügen. Packen und Prüfsummen werden beim Speichern neu erstellt.
 
-Game screen: level, experience, skill points, money, Moonstone, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed; gear is listed (level, slot), not edited. Packing and checksums are redone on save.
-= Spielansicht: Level, Erfahrung, Fertigkeitspunkte, Geld, Mondstein, Munition und Munitions-SDUs, Rucksack- und Bank-SDUs (mit dem Platz, den sie geben), Waffenplätze und abgeschlossene Durchgänge; Ausrüstung wird aufgelistet (Level, Platz), nicht bearbeitet. Packen und Prüfsummen werden beim Speichern neu erstellt.
+Game screen: level, experience, skill points, money, Moonstone, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed; gear in the backpack and bank: change each item's level, remove gear that isn't equipped, copy BLOZ(…) gear codes and add gear from codes. Packing and checksums are redone on save.
+= Spielansicht: Level, Erfahrung, Fertigkeitspunkte, Geld, Mondstein, Munition und Munitions-SDUs, Rucksack- und Bank-SDUs (mit dem Platz, den sie geben), Waffenplätze und abgeschlossene Durchgänge; Ausrüstung in Rucksack und Bank: Level jedes Gegenstands ändern, nicht ausgerüstete Ausrüstung entfernen, BLOZ(…)-Ausrüstungscodes kopieren und Ausrüstung aus Codes hinzufügen. Packen und Prüfsummen werden beim Speichern neu erstellt.
 
-Gear is read from each item's serial (level and its check); names need the game's part tables, so they aren't shown, and Pre-Sequel gear isn't edited.
-= Die Ausrüstung wird aus der Seriennummer jedes Gegenstands gelesen (Level und deren Prüfung); Namen brauchen die Teiletabellen des Spiels und werden daher nicht angezeigt, und Pre-Sequel-Ausrüstung wird nicht bearbeitet.
+Gear is read from each item's serial; names and parts need the game's own tables, so they aren't shown or changed. Level goes from 1 to {0} and changes the item's stats with it. Equipped gear can't be removed; Copy puts the item's {1}(…) code on the clipboard.
+= Die Ausrüstung wird aus der Seriennummer jedes Gegenstands gelesen; Namen und Teile stehen nur in den Tabellen des Spiels und werden daher weder angezeigt noch geändert. Das Level geht von 1 bis {0} und ändert die Werte des Gegenstands mit. Angelegte Ausrüstung lässt sich nicht entfernen; Kopieren legt den {1}(…)-Code des Gegenstands in die Zwischenablage.
 
 Golden keys
 = Goldschlüssel
@@ -37335,14 +37329,17 @@ Level goes from 1 to {0}; parts, anointments and Mayhem level are kept as they a
 Level, experience, skill points, money, Eridium, ammo, ammo SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Turn off Steam Cloud for the game first, or it may put the old save back.
 = Level, Erfahrung, Fertigkeitspunkte, Geld, Eridium, Munition, Munitions-SDU-Stufen und das Level jedes Ausrüstungsteils können geändert werden, Ausrüstung kann aus Codes hinzugefügt oder entfernt werden; die Charakterdaten werden neu kodiert und ihre Prüfsummen (CRC-32 und SHA-1) beim Speichern geschrieben. Schalte zuerst Steam Cloud für das Spiel aus, sonst kann es den alten Spielstand zurückspielen.
 
-Level, experience, skill points, money, moonstone, ammo and ammo SDU levels can be changed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Weapons and items are shown, not edited. Turn off Steam Cloud for the game first, or it may put the old save back.
-= Level, Erfahrung, Fertigkeitspunkte, Geld, Mondstein, Munition und Munitions-SDU-Stufen können geändert werden; die Charakterdaten werden neu kodiert und ihre Prüfsummen (CRC-32 und SHA-1) beim Speichern geschrieben. Waffen und Gegenstände werden angezeigt, nicht bearbeitet. Schalte zuerst Steam Cloud für das Spiel aus, sonst kann es den alten Spielstand zurückspielen.
+Level, experience, skill points, money, Moonstone, ammo, ammo SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Turn off Steam Cloud for the game first, or it may put the old save back.
+= Level, Erfahrung, Fertigkeitspunkte, Geld, Mondstein, Munition, Munitions-SDU-Stufen und das Level jedes Ausrüstungsteils können geändert werden, Ausrüstung kann aus Codes hinzugefügt oder entfernt werden; die Charakterdaten werden neu kodiert und ihre Prüfsummen (CRC-32 und SHA-1) beim Speichern geschrieben. Schalte zuerst Steam Cloud für das Spiel aus, sonst kann es den alten Spielstand zurückspielen.
 
 Manufacturer
 = Hersteller
 
 Paste one or more codes, such as BL2(BwAAAAD…)
 = Füge einen oder mehrere Codes ein, etwa BL2(BwAAAAD…)
+
+Paste one or more codes, such as BLOZ(CgAAAAB…)
+= Füge einen oder mehrere Codes ein, etwa BLOZ(CgAAAAB…)
 
 Paste one or more codes, such as BL3(AwAAAAB…)
 = Füge einen oder mehrere Codes ein, etwa BL3(AwAAAAB…)
@@ -41633,9 +41630,6 @@ Frank's level, PP, money and the five level-up stats (the load screen's copy is 
 GLOBALVARS.res: the story's global flags and numbers (who you saved, light and dark side choices, quest steps), by the game's own names. Changing one doesn't replay the scene behind it, and flags that contradict each other can confuse later dialogue.
 = GLOBALVARS.res: die globalen Flags und Zahlen der Geschichte (wen du gerettet hast, Entscheidungen für die helle oder dunkle Seite, Questschritte), unter den Namen des Spiels. Eine Änderung spielt die zugehörige Szene nicht neu ab, und widersprüchliche Flags können spätere Dialoge durcheinanderbringen.
 
-Gear is read from each item's serial; names and parts need the game's own tables, so they aren't shown or changed. Level goes from 1 to {0} and changes the item's stats with it. Equipped gear can't be removed; Copy puts the item's BL2(…) code on the clipboard.
-= Die Ausrüstung wird aus der Seriennummer jedes Gegenstands gelesen; Namen und Teile benötigen die Tabellen des Spiels und werden daher weder angezeigt noch geändert. Die Stufe reicht von 1 bis {0} und ändert die Werte des Gegenstands mit. Ausgerüstetes lässt sich nicht entfernen; Kopieren legt den BL2(…)-Code des Gegenstands in die Zwischenablage.
-
 Gil, items, key items, every character's and aeon's HP, MP, stats, abilities and overdrives, and the Monster Arena captures. The checksum is updated when you save.
 = Gil, Gegenstände, Schlüsselgegenstände, TP, MP, Werte, Fähigkeiten und Ekstasen jeder Figur und jeder Bestia sowie die Fänge der Monsterarena. Die Prüfsumme wird beim Speichern aktualisiert.
 
@@ -41704,6 +41698,108 @@ Genderless
 
 Alolan
 = Alola
+
+A number is how many copies you own. Cards you don't have yet can be added, one copy each.
+= Die Zahl ist die Anzahl deiner Exemplare. Karten, die dir fehlen, lassen sich hinzufügen, je ein Exemplar.
+
+Add missing Gwent cards
+= Fehlende Gwint-Karten hinzufügen
+
+Adds one copy of every card and leader you don't own yet.
+= Fügt je ein Exemplar aller Karten und Anführer hinzu, die dir noch fehlen.
+
+Counts stop at the most one stack holds. Quest items and things that don't stack are shown only.
+= Die Anzahl geht bis zur größten Stapelgröße. Questgegenstände und nicht stapelbare Dinge werden nur angezeigt.
+
+Each piece's condition, up to 100. A ✓ marks what Geralt has equipped.
+= Der Zustand jedes Teils, bis 100. Ein ✓ steht bei dem, was Geralt angelegt hat.
+
+Gwent cards
+= Gwint-Karten
+
+No card is missing.
+= Es fehlt keine Karte.
+
+Sets every weapon and armour piece Geralt carries to full condition.
+= Setzt alle Waffen und Rüstungsteile, die Geralt trägt, auf vollen Zustand.
+
+Things Geralt isn't carrying. Set how many to put in his bag when you save.
+= Dinge, die Geralt nicht bei sich hat. Lege fest, wie viele beim Speichern in seine Tasche kommen.
+
+Raises the crafting materials and alchemy ingredients Geralt carries to 100, the most one stack holds. Quest items are left alone.
+= Erhöht die Handwerksmaterialien und Alchemiezutaten, die Geralt trägt, auf 100, die größte Stapelgröße. Questgegenstände bleiben unverändert.
+
+Alchemy ingredients
+= Alchemiezutaten
+
+Books and letters
+= Bücher und Briefe
+
+Diagrams and recipes
+= Schemata und Rezepte
+
+Food and drink
+= Essen und Trinken
+
+Horse gear and trophies
+= Pferdeausrüstung und Trophäen
+
+Potions, bombs and oils
+= Tränke, Bomben und Öle
+
+Runes and glyphs
+= Runen und Glyphen
+
+Monsters
+= Monster
+
+Nilfgaardian Empire
+= Kaiserreich Nilfgaard
+
+Northern Realms
+= Nördliche Königreiche
+
+Scoia'tael
+= Scoia'tael
+
+Skellige
+= Skellige
+
+Ability points are the ones not spent yet.
+= Fähigkeitspunkte sind die noch nicht ausgegebenen.
+
+Add materials
+= Materialien hinzufügen
+
+Cloth
+= Stoff
+
+Gold, power, influence, each party member's experience and ability points, and the crafting materials, research items and valuables in the inventory. Gear and schematics stay as they are.
+= Gold, Macht, Einfluss, Erfahrung und Fähigkeitspunkte jedes Gruppenmitglieds sowie Handwerksmaterialien, Forschungsgegenstände und Wertsachen im Inventar. Ausrüstung und Baupläne bleiben, wie sie sind.
+
+Influence sets the Inquisition's rank. Perk points come with each rank, so add them here if you raise influence yourself.
+= Der Einfluss bestimmt den Rang der Inquisition. Talentpunkte gibt es mit jedem Rang, also hier ergänzen, wenn du den Einfluss selbst erhöhst.
+
+Inquisition
+= Inquisition
+
+Inquisitor
+= Inquisitor
+
+Masterwork materials
+= Meisterwerk-Materialien
+
+Materials you aren't carrying. Set how many to put in the inventory when you save.
+= Materialien, die du nicht dabeihast. Lege fest, wie viele beim Speichern ins Inventar kommen.
+
+Raises every crafting material in the inventory to 99, the most one stack holds. Research items and valuables are left alone.
+= Erhöht jedes Handwerksmaterial im Inventar auf 99, das Maximum eines Stapels. Forschungsgegenstände und Wertsachen bleiben unverändert.
+
+Research and requisition items
+= Forschungs- und Beschaffungsgegenstände
+
+Rune and tonic ingredients
+= Zutaten für Runen und Tonika
 
 # file notes, value warnings, read-only reasons
 A level above what the game expects can crash it or lock content. The allowed range shown is what the save file can hold, not what the game accepts.
@@ -42168,3 +42264,46 @@ Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unit
 Ren'Py persistent data
 = Gemeinsame Ren'Py-Daten
 
+# Dragon Age: The Veilguard
+<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level goes up to 50. When you change it, change the level shown in the save list too, and set the experience that level starts at: 12,600 for level 10, 36,100 for 20, 69,600 for 30, 113,480 for 40 and 196,080 for 50. The companions' experience follows the same steps. Values the save doesn't hold yet aren't shown. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
+= <Spielstand>.csav aus Documents\BioWare\Dragon Age The Veilguard\save games. Rooks Stufe geht bis 50. Wenn du sie änderst, ändere auch die Stufe in der Spielstandliste und setze die Erfahrung, bei der diese Stufe beginnt: 12.600 für Stufe 10, 36.100 für 20, 69.600 für 30, 113.480 für 40 und 196.080 für 50. Die Erfahrung der Gefährten folgt denselben Schritten. Werte, die der Spielstand noch nicht enthält, werden nicht angezeigt. Cloud-Spielstände (EA-App, Steam) können die alte Datei zurückbringen. Spiel vorher schließen.
+
+Game screen: Rook's level, experience and skill points; the companions' experience, bonds and skill points; each faction's reputation and strength; currencies and crafting materials
+= Spielansicht: Rooks Stufe, Erfahrung und Fertigkeitspunkte; Erfahrung, Bindung und Fertigkeitspunkte der Gefährten; Ruf und Stärke jeder Fraktion; Währungen und Handwerksmaterialien
+
+Companion experience
+= Erfahrung der Gefährten
+
+Companion bonds
+= Bindung der Gefährten
+
+Faction reputation
+= Ruf bei den Fraktionen
+
+Faction strength
+= Stärke der Fraktionen
+
+Antivan Crows
+= Antivan Crows
+
+Grey Wardens
+= Grey Wardens
+
+Lords of Fortune
+= Lords of Fortune
+
+Mourn Watch
+= Mourn Watch
+
+Shadow Dragons
+= Shadow Dragons
+
+Veil Jumpers
+= Veil Jumpers
+
+# Dragon Age: Inquisition
+Dragon Age: Inquisition
+= Dragon Age: Inquisition
+
+Game screen: gold, power, influence, perk points and shards, each party member's experience and ability points, and the stack sizes of the crafting materials, research items and valuables in the inventory. Materials you don't have can be added.
+= Spielansicht: Gold, Macht, Einfluss, Talentpunkte und Scherben, Erfahrung und Fähigkeitspunkte jedes Gruppenmitglieds sowie die Stapelgrößen der Handwerksmaterialien, Forschungsgegenstände und Wertsachen im Inventar. Fehlende Materialien lassen sich hinzufügen.

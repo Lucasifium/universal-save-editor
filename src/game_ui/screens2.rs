@@ -2,7 +2,7 @@
 //! Universalis IV and Crusader Kings II. As elsewhere, values are found by name and
 //! simply left out when a save doesn't have them.
 
-use crate::i18n::{tr, trf};
+use crate::i18n::{tr, tr_any, trf};
 use crate::widgets::{ListBox, ScrollLock};
 use super::{columns, crafting, fact, fmt_num, hero, panel, quick_action, tabs, words, Game, GameCtx};
 use crate::json_view::pointer_escape;
@@ -1922,7 +1922,71 @@ pub fn witcher3(ui: &mut Ui, cx: &mut GameCtx) {
         }
         ui.weak(tr("The game decides the level from the total experience when it loads, so change both together."));
     });
+    witcher3_gear(ui, cx);
+    witcher3_items(ui, cx);
+    witcher3_gwent(ui, cx);
     story(ui, cx, accent);
+}
+
+/// A tab per group under `base`, a filter, and the group's values in a scrolling list.
+fn grouped_rows(ui: &mut Ui, cx: &mut GameCtx, id: &str, base: &str, hint: &str) {
+    let groups = keys_of(cx, base);
+    let t = tabs(ui, id, &groups);
+    let Some(group) = groups.get(t) else { return };
+    let q = filter_box(ui, id, hint);
+    let group = join(base, group);
+    let rows: Vec<(String, String)> = keys_of(cx, &group).into_iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).map(|k| (k.clone(), join(&group, &k))).collect();
+    egui::ScrollArea::vertical().show_list(ui, (id, t), 380.0, |ui| value_rows(ui, cx, &format!("{id}_{t}"), &rows));
+}
+
+/// Every value two levels under `base` that can be changed.
+fn witcher3_leaves(cx: &GameCtx, base: &str) -> Vec<String> {
+    let groups = keys_of(cx, base).into_iter().map(|g| join(base, &g));
+    groups.flat_map(|g| keys_of(cx, &g).into_iter().map(|k| join(&g, &k)).collect::<Vec<_>>()).filter(|p| cx.can_edit(p)).collect()
+}
+
+fn witcher3_gear(ui: &mut Ui, cx: &mut GameCtx) {
+    if keys_of(cx, "/Gear").is_empty() {
+        return;
+    }
+    panel(ui, "Gear", |ui| {
+        grouped_rows(ui, cx, "w3_gear", "/Gear", tr("Type to filter…"));
+        ui.weak(tr("Each piece's condition, up to 100. A \u{2713} marks what Geralt has equipped."));
+    });
+    let worn: Vec<String> = witcher3_leaves(cx, "/Gear").into_iter().filter(|p| cx.num(p).is_some_and(|v| v < 100.0)).collect();
+    if super::quick_action(ui, tr("Repair all items"), tr("Sets every weapon and armour piece Geralt carries to full condition."), !worn.is_empty(), tr("Nothing is damaged.")) {
+        worn.iter().for_each(|p| cx.set(p, Value::from(100.0)));
+    }
+}
+
+fn witcher3_items(ui: &mut Ui, cx: &mut GameCtx) {
+    if !keys_of(cx, "/Inventory").is_empty() {
+        panel(ui, "Inventory", |ui| {
+            grouped_rows(ui, cx, "w3_items", "/Inventory", tr("Type to filter…"));
+            crafting::offer(Game::Witcher3, ui, cx);
+            ui.weak(tr("Counts stop at the most one stack holds. Quest items and things that don't stack are shown only."));
+        });
+    }
+    if !keys_of(cx, "/Add items").is_empty() {
+        panel(ui, "Add items", |ui| {
+            grouped_rows(ui, cx, "w3_add", "/Add items", tr("Type to filter…"));
+            ui.weak(tr("Things Geralt isn't carrying. Set how many to put in his bag when you save."));
+        });
+    }
+}
+
+fn witcher3_gwent(ui: &mut Ui, cx: &mut GameCtx) {
+    if keys_of(cx, "/Gwent").is_empty() {
+        return;
+    }
+    panel(ui, "Gwent cards", |ui| {
+        grouped_rows(ui, cx, "w3_gwent", "/Gwent", tr("Type to filter…"));
+        ui.weak(tr("A number is how many copies you own. Cards you don't have yet can be added, one copy each."));
+    });
+    let missing: Vec<String> = witcher3_leaves(cx, "/Gwent").into_iter().filter(|p| cx.text(p).as_deref() == Some("Don't add")).collect();
+    if super::quick_action(ui, tr("Add missing Gwent cards"), tr("Adds one copy of every card and leader you don't own yet."), !missing.is_empty(), tr("No card is missing.")) {
+        missing.iter().for_each(|p| cx.set(p, Value::from("Add")));
+    }
 }
 
 // ------------------------------------------------------------------ Cyberpunk 2077
@@ -3264,6 +3328,69 @@ pub fn andromeda(ui: &mut Ui, cx: &mut GameCtx) {
         });
     }
     ui.weak(tr("A level change is copied to the character's progression too; the load screen keeps showing the old level until the game saves again. Both checksums are written again on save."));
+}
+
+// ------------------------------------------------------------------ Dragon Age: Inquisition
+
+pub fn inquisition(ui: &mut Ui, cx: &mut GameCtx) {
+    use crate::fmt::dai::{ADD, INQUISITION, INVENTORY, PARTY};
+    let accent = Color32::from_rgb(90, 160, 90);
+    let title = cx.text("/Save/Name").filter(|n| !n.is_empty()).unwrap_or_else(|| tr("Inquisitor").to_string());
+    let mut sub = vec![];
+    if let Some(l) = cx.int("/Save/Level (load screen)") {
+        sub.push(trf("Level {0}", &[&l]));
+    }
+    sub.push(tr("Dragon Age: Inquisition").to_string());
+    hero(ui, accent, &title, &sub.join("  \u{00B7}  "), |ui| {
+        for k in ["Gold", "Power", "Influence"] {
+            let p = join(&join("", INQUISITION), k);
+            if cx.get(&p).is_some() {
+                cx.tile(ui, k, &p, accent);
+            }
+        }
+    });
+    let base = join("", INQUISITION);
+    let rows: Vec<(String, String)> = keys_of(cx, &base).into_iter().map(|k| (tr_any(&k).to_string(), join(&base, &k))).collect();
+    if !rows.is_empty() {
+        panel(ui, "Inquisition", |ui| {
+            value_rows(ui, cx, "dai_inq", &rows);
+            ui.weak(tr("Influence sets the Inquisition's rank. Perk points come with each rank, so add them here if you raise influence yourself."));
+        });
+    }
+    let base = join("", PARTY);
+    let party = keys_of(cx, &base);
+    if !party.is_empty() {
+        panel(ui, "Party", |ui| {
+            egui::Grid::new("dai_party").striped(true).spacing([12.0, 4.0]).show(ui, |ui| {
+                ui.strong("");
+                ui.strong(tr("Experience"));
+                ui.strong(tr("Ability points"));
+                ui.end_row();
+                for n in &party {
+                    let p = join(&base, n);
+                    ui.label(tr_any(n));
+                    cx.compact(ui, &join(&p, "Experience"), 80.0);
+                    cx.compact(ui, &join(&p, "Ability points"), 60.0);
+                    ui.end_row();
+                }
+            });
+            ui.weak(tr("Ability points are the ones not spent yet."));
+        });
+    }
+    let base = join("", INVENTORY);
+    if !keys_of(cx, &base).is_empty() {
+        panel(ui, "Inventory", |ui| {
+            grouped_rows(ui, cx, "dai_items", &base, tr("Type to filter…"));
+            crafting::offer(Game::Inquisition, ui, cx);
+        });
+    }
+    let base = join("", ADD);
+    if !keys_of(cx, &base).is_empty() {
+        panel(ui, "Add materials", |ui| {
+            grouped_rows(ui, cx, "dai_add", &base, tr("Type to filter…"));
+            ui.weak(tr("Materials you aren't carrying. Set how many to put in the inventory when you save."));
+        });
+    }
 }
 
 // ------------------------------------------------------------------ God of War (2018)

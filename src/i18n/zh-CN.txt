@@ -35827,9 +35827,6 @@ V's level, street cred, attributes, skill levels and unspent points, perk levels
 = V 的等级、街头声望、属性、技能等级和未使用点数，已购买的特长等级（仅显示），欧元，以及 V 的物品栏和储物箱中每种可堆叠物品（制作组件、弹药、消耗品等）。其他数值：用已知的数字进行数值搜索。
 
 # Dragon Age: The Veilguard
-<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
-= Documents\BioWare\Dragon Age The Veilguard\save games 中的 <存档>.csav。鲁克的等级、经验值和技能点，存档中已有的同伴技能点，鲁克拥有的货币和制作材料，以及存档列表中显示的等级（请与等级一起修改）。数字和开关原地编辑；文本和 ID 只读，其他内容都在“树”中。云存档（EA 应用、Steam）可能会恢复旧文件。请先关闭游戏。
-
 Bellara
 = 贝拉拉
 
@@ -35844,9 +35841,6 @@ Davrin
 
 Emmrich
 = 埃默里克
-
-Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves from the start of the game, which hold only the save-list level
-= 游戏界面：鲁克的等级、经验值和技能点，存档中有的同伴技能点，货币和制作材料，以及存档列表中显示的等级。打包的存档会被打开、原地编辑并重写校验和。已在游戏开头的公开存档上检查，但这些存档只有存档列表中的等级
 
 Harding
 = 哈丁
@@ -37294,11 +37288,11 @@ Game screen: level and experience, skill points, money, Eridium, ammo and SDU le
 Game screen: level, experience, skill points, money, Eridium, Seraph crystals and Torgue tokens, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed (which opens True and Ultimate Vault Hunter Mode); gear in the backpack and bank: change each item's level, remove gear that isn't equipped, copy BL2(…) gear codes and add gear from codes. Packing and checksums are redone on save.
 = 游戏界面：等级、经验、技能点、金钱、Eridium、Seraph 水晶和 Torgue 代币、弹药和弹药 SDU、背包和银行 SDU（及其提供的空间）、武器栏位和已完成的周目（解锁 True 和 Ultimate Vault Hunter Mode）；背包和银行中的装备：可更改每件物品的等级、移除未装备的装备、复制 BL2(…) 装备代码以及从代码添加装备。保存时会重做打包和校验和。
 
-Game screen: level, experience, skill points, money, Moonstone, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed; gear is listed (level, slot), not edited. Packing and checksums are redone on save.
-= 游戏界面：等级、经验、技能点、金钱、Moonstone、弹药和弹药 SDU、背包和银行 SDU（及其提供的空间）、武器栏位和已完成的周目；装备只列出（等级、栏位），不可编辑。保存时会重做打包和校验和。
+Game screen: level, experience, skill points, money, Moonstone, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed; gear in the backpack and bank: change each item's level, remove gear that isn't equipped, copy BLOZ(…) gear codes and add gear from codes. Packing and checksums are redone on save.
+= 游戏界面：等级、经验、技能点、金钱、Moonstone、弹药和弹药 SDU、背包和银行 SDU（及其提供的空间）、武器栏位和已完成的周目；背包和银行中的装备：可更改每件物品的等级、移除未装备的装备、复制 BLOZ(…) 装备代码以及从代码添加装备。保存时会重做打包和校验和。
 
-Gear is read from each item's serial (level and its check); names need the game's part tables, so they aren't shown, and Pre-Sequel gear isn't edited.
-= 装备从每件物品的序列号读取（等级及其校验）；名称需要游戏的部件表，因此不显示，Pre-Sequel 的装备不可编辑。
+Gear is read from each item's serial; names and parts need the game's own tables, so they aren't shown or changed. Level goes from 1 to {0} and changes the item's stats with it. Equipped gear can't be removed; Copy puts the item's {1}(…) code on the clipboard.
+= 装备信息从每件物品的序列号读取；名称和部件需要游戏自己的数据表，因此不显示也不更改。等级范围为 1 到 {0}，物品的属性会随之改变。已装备的物品不能移除；“复制”会把物品的 {1}(…) 代码放入剪贴板。
 
 Golden keys
 = 金色钥匙
@@ -37327,14 +37321,17 @@ Level goes from 1 to {0}; parts, anointments and Mayhem level are kept as they a
 Level, experience, skill points, money, Eridium, ammo, ammo SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Turn off Steam Cloud for the game first, or it may put the old save back.
 = 等级、经验、技能点、金钱、Eridium、弹药、弹药 SDU 等级和每件装备的等级都可以更改，装备可以从代码添加或移除；保存时会重新编码角色数据并写入其校验和（CRC-32 和 SHA-1）。请先关闭游戏的 Steam 云，否则它可能会把旧存档放回来。
 
-Level, experience, skill points, money, moonstone, ammo and ammo SDU levels can be changed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Weapons and items are shown, not edited. Turn off Steam Cloud for the game first, or it may put the old save back.
-= 等级、经验、技能点、金钱、Moonstone、弹药和弹药 SDU 等级可以更改；保存时会重新编码角色数据并写入其校验和（CRC-32 和 SHA-1）。武器和物品只显示，不可编辑。请先关闭游戏的 Steam 云，否则它可能会把旧存档放回来。
+Level, experience, skill points, money, Moonstone, ammo, ammo SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Turn off Steam Cloud for the game first, or it may put the old save back.
+= 等级、经验、技能点、金钱、Moonstone、弹药、弹药 SDU 等级和每件装备的等级都可以更改，装备可以从代码添加或移除；保存时会重新编码角色数据并写入其校验和（CRC-32 和 SHA-1）。请先关闭游戏的 Steam 云，否则它可能会把旧存档放回来。
 
 Manufacturer
 = 制造商
 
 Paste one or more codes, such as BL2(BwAAAAD…)
 = 粘贴一个或多个代码，例如 BL2(BwAAAAD…)
+
+Paste one or more codes, such as BLOZ(CgAAAAB…)
+= 粘贴一个或多个代码，例如 BLOZ(CgAAAAB…)
 
 Paste one or more codes, such as BL3(AwAAAAB…)
 = 粘贴一个或多个代码，例如 BL3(AwAAAAB…)
@@ -41625,9 +41622,6 @@ Frank's level, PP, money and the five level-up stats (the load screen's copy is 
 GLOBALVARS.res: the story's global flags and numbers (who you saved, light and dark side choices, quest steps), by the game's own names. Changing one doesn't replay the scene behind it, and flags that contradict each other can confuse later dialogue.
 = GLOBALVARS.res：剧情的全局标记和数值（你救了谁、光明面与黑暗面的选择、任务进度），使用游戏自己的名称。修改某一项不会重演相应场景，互相矛盾的标记可能让之后的对话混乱。
 
-Gear is read from each item's serial; names and parts need the game's own tables, so they aren't shown or changed. Level goes from 1 to {0} and changes the item's stats with it. Equipped gear can't be removed; Copy puts the item's BL2(…) code on the clipboard.
-= 装备从每件物品的序列号读取；名称和部件需要游戏自身的数据表，因此不显示也不修改。等级范围为 1 到 {0}，物品属性随之变化。已装备的物品无法移除；复制会把该物品的 BL2(…) 代码放入剪贴板。
-
 Gil, items, key items, every character's and aeon's HP, MP, stats, abilities and overdrives, and the Monster Arena captures. The checksum is updated when you save.
 = 金钱（Gil）、道具、重要道具，每个角色和召唤兽的 HP、MP、能力值、技能和超限技，以及怪物斗技场的捕获数。保存时会更新校验和。
 
@@ -41696,6 +41690,108 @@ Genderless
 
 Alolan
 = 阿罗拉
+
+A number is how many copies you own. Cards you don't have yet can be added, one copy each.
+= 数字是你拥有的张数。还没有的牌可以添加，每种一张。
+
+Add missing Gwent cards
+= 添加缺少的昆特牌
+
+Adds one copy of every card and leader you don't own yet.
+= 为你还没有的每张牌和领袖各添加一张。
+
+Counts stop at the most one stack holds. Quest items and things that don't stack are shown only.
+= 数量最多为一组的上限。任务物品和不能堆叠的东西仅供查看。
+
+Each piece's condition, up to 100. A ✓ marks what Geralt has equipped.
+= 每件装备的耐久状态，最高 100。✓ 表示杰洛特已装备。
+
+Gwent cards
+= 昆特牌
+
+No card is missing.
+= 没有缺少的牌。
+
+Sets every weapon and armour piece Geralt carries to full condition.
+= 将杰洛特携带的所有武器和护甲恢复到完好状态。
+
+Things Geralt isn't carrying. Set how many to put in his bag when you save.
+= 杰洛特没有携带的物品。设置保存时放入他背包的数量。
+
+Raises the crafting materials and alchemy ingredients Geralt carries to 100, the most one stack holds. Quest items are left alone.
+= 将杰洛特携带的制作材料和炼金材料提升到 100，即一组的上限。任务物品不受影响。
+
+Alchemy ingredients
+= 炼金材料
+
+Books and letters
+= 书籍和信件
+
+Diagrams and recipes
+= 图纸和配方
+
+Food and drink
+= 食物和饮料
+
+Horse gear and trophies
+= 马具和战利品
+
+Potions, bombs and oils
+= 药水、炸弹和油
+
+Runes and glyphs
+= 符文和雕文
+
+Monsters
+= 怪物
+
+Nilfgaardian Empire
+= 尼弗迦德帝国
+
+Northern Realms
+= 北方领域
+
+Scoia'tael
+= 松鼠党
+
+Skellige
+= 史凯利杰
+
+Ability points are the ones not spent yet.
+= 技能点是尚未使用的点数。
+
+Add materials
+= 添加材料
+
+Cloth
+= 布料
+
+Gold, power, influence, each party member's experience and ability points, and the crafting materials, research items and valuables in the inventory. Gear and schematics stay as they are.
+= 金币、力量、影响力、每名队员的经验和技能点，以及物品栏中的制作材料、研究物品和贵重物品。装备和图纸保持不变。
+
+Influence sets the Inquisition's rank. Perk points come with each rank, so add them here if you raise influence yourself.
+= 影响力决定审判庭的等级。每升一级会得到特长点，所以自行提高影响力时请在这里补上。
+
+Inquisition
+= 审判庭
+
+Inquisitor
+= 审判官
+
+Masterwork materials
+= 杰作材料
+
+Materials you aren't carrying. Set how many to put in the inventory when you save.
+= 你没有携带的材料。设定保存时放入物品栏的数量。
+
+Raises every crafting material in the inventory to 99, the most one stack holds. Research items and valuables are left alone.
+= 将物品栏中的每种制作材料提高到99，即一叠的上限。研究物品和贵重物品不变。
+
+Research and requisition items
+= 研究与征用物品
+
+Rune and tonic ingredients
+= 符文与药剂材料
 
 # file notes, value warnings, read-only reasons
 A level above what the game expects can crash it or lock content. The allowed range shown is what the save file can hold, not what the game accepts.
@@ -42000,3 +42096,46 @@ Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unit
 Ren'Py persistent data
 = Ren'Py 共享数据
 
+# Dragon Age: The Veilguard
+<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level goes up to 50. When you change it, change the level shown in the save list too, and set the experience that level starts at: 12,600 for level 10, 36,100 for 20, 69,600 for 30, 113,480 for 40 and 196,080 for 50. The companions' experience follows the same steps. Values the save doesn't hold yet aren't shown. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
+= Documents\BioWare\Dragon Age The Veilguard\save games 中的 <存档>.csav。Rook 的等级最高为 50。更改等级时，请同时更改存档列表中显示的等级，并把经验值设为该等级的起始值：10 级为 12,600，20 级为 36,100，30 级为 69,600，40 级为 113,480，50 级为 196,080。同伴的经验值也按同样的级距计算。存档中尚未出现的数值不会显示。云存档（EA app、Steam）可能会恢复旧文件。请先关闭游戏。
+
+Game screen: Rook's level, experience and skill points; the companions' experience, bonds and skill points; each faction's reputation and strength; currencies and crafting materials
+= 游戏界面：Rook 的等级、经验值和技能点；同伴的经验值、羁绊和技能点；各派系的声望和实力；货币和制作材料
+
+Companion experience
+= 同伴经验值
+
+Companion bonds
+= 同伴羁绊
+
+Faction reputation
+= 派系声望
+
+Faction strength
+= 派系实力
+
+Antivan Crows
+= Antivan Crows
+
+Grey Wardens
+= Grey Wardens
+
+Lords of Fortune
+= Lords of Fortune
+
+Mourn Watch
+= Mourn Watch
+
+Shadow Dragons
+= Shadow Dragons
+
+Veil Jumpers
+= Veil Jumpers
+
+# Dragon Age: Inquisition
+Dragon Age: Inquisition
+= Dragon Age: Inquisition
+
+Game screen: gold, power, influence, perk points and shards, each party member's experience and ability points, and the stack sizes of the crafting materials, research items and valuables in the inventory. Materials you don't have can be added.
+= 游戏界面：金币、势力、影响力、特长点和碎片，每名队员的经验值和技能点，以及物品栏中制作材料、研究物品和贵重物品的数量。可以添加你没有的材料。

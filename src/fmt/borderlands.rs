@@ -464,10 +464,23 @@ pub struct Serial {
     pub stage: u32,
 }
 
-/// The serial version Borderlands 2 writes (the Pre-Sequel's gear has its own tables).
-pub const BL2_SERIAL_VERSION: u8 = 7;
-/// The highest level gear can have (Ultimate Vault Hunter Mode with all Overpower levels).
-pub const MAX_GEAR_LEVEL: i64 = 80;
+/// How each game writes its gear: the serial version, the name its shared codes start with,
+/// and the highest level gear can have (in Borderlands 2, Ultimate Vault Hunter Mode with all
+/// Overpower levels). Both keep the level in the same place; the parts differ.
+#[derive(Clone, Copy, PartialEq, Eq, Debug)]
+pub struct GearRules {
+    version: u8,
+    pub code: &'static str,
+    pub max_level: i64,
+}
+
+pub const BL2: GearRules = GearRules { version: 7, code: "BL2", max_level: 80 };
+pub const TPS: GearRules = GearRules { version: 10, code: "BLOZ", max_level: 70 };
+
+/// The rules of the game a serial is from.
+fn rules_of(s: &Serial) -> Option<GearRules> {
+    [BL2, TPS].into_iter().find(|r| r.version == s.version)
+}
 
 /// Bit position of the level in a decrypted serial: after the header (5 bytes), the check
 /// (2), then, least significant bit first: set (8), type (17, or 13 for weapons), balance
@@ -488,10 +501,10 @@ pub fn serial(s: &[u8]) -> Option<Serial> {
     Some(Serial { ok: bl_serial::check_ok(&plain, true), weapon, version: s[0] & 0x7F, level, stage })
 }
 
-/// Can this serial's level be changed here: a Borderlands 2 serial whose check is right,
+/// Can this serial's level be changed here: a serial of a known version whose check is right,
 /// with a level (grade and game stage) inside what is stored.
 fn level_editable(s: &[u8]) -> bool {
-    serial(s).is_some_and(|x| x.ok && x.version == BL2_SERIAL_VERSION && x.level >= 1 && x.stage >= 1)
+    serial(s).is_some_and(|x| x.ok && rules_of(&x).is_some() && x.level >= 1 && x.stage >= 1)
         && s.len() * 8 >= level_at(s[0] & 0x80 != 0) + 14
 }
 
@@ -508,20 +521,21 @@ pub fn with_level(s: &[u8], level: i64) -> Result<Vec<u8>, String> {
     Ok(bl_serial::encrypt(&plain))
 }
 
-/// The item as a shareable "BL2(…)" code: seed 0, trailing padding dropped (as Gibbed's
+/// The item as a shareable "BL2(…)" or "BLOZ(…)" (The Pre-Sequel) code: seed 0, trailing padding dropped (as Gibbed's
 /// editor writes them).
 pub fn gear_code(s: &[u8]) -> Option<String> {
+    let rules = rules_of(&serial(s)?)?;
     let mut plain = bl_serial::decrypt(s)?;
     plain[1..5].fill(0);
     while plain.len() > 7 && plain.last() == Some(&0xFF) {
         plain.pop();
     }
     bl_serial::seal(&mut plain, true);
-    Some(bl_serial::code("BL2", &plain))
+    Some(bl_serial::code(rules.code, &plain))
 }
 
 /// Check a code's serial and give it a fresh seed (`n`: its place among the added items).
-pub fn import_serial(code: &[u8], n: usize) -> Result<Vec<u8>, String> {
+fn import_serial(rules: GearRules, code: &[u8], n: usize) -> Result<Vec<u8>, String> {
     if !(8..=40).contains(&code.len()) {
         return Err("a gear code doesn't have the right length".into());
     }
@@ -529,8 +543,8 @@ pub fn import_serial(code: &[u8], n: usize) -> Result<Vec<u8>, String> {
     if !bl_serial::check_ok(&plain, true) {
         return Err("a gear code's check doesn't match (is it complete?)".into());
     }
-    if code[0] & 0x7F != BL2_SERIAL_VERSION {
-        return Err("a gear code isn't from Borderlands 2".into());
+    if code[0] & 0x7F != rules.version {
+        return Err("a gear code isn't from this game".into());
     }
     let mut plain = plain;
     plain[1..5].copy_from_slice(&bl_serial::new_seed(code, n).to_be_bytes());
@@ -538,13 +552,13 @@ pub fn import_serial(code: &[u8], n: usize) -> Result<Vec<u8>, String> {
     Ok(bl_serial::encrypt(&plain))
 }
 
-/// Every BL2 code in `text`, checked and re-seeded.
-pub fn import_codes(text: &str) -> Result<Vec<Vec<u8>>, String> {
-    let codes = bl_serial::parse_codes("BL2", text)?;
+/// Every code of that game in `text`, checked and re-seeded.
+pub fn import_codes(rules: GearRules, text: &str) -> Result<Vec<Vec<u8>>, String> {
+    let codes = bl_serial::parse_codes(rules.code, text)?;
     if codes.len() > MAX_ADDED {
         return Err(format!("at most {MAX_ADDED} codes at once"));
     }
-    codes.iter().enumerate().map(|(i, c)| import_serial(c, i)).collect()
+    codes.iter().enumerate().map(|(i, c)| import_serial(rules, c, i)).collect()
 }
 
 /// The most gear codes added in one go.
@@ -569,7 +583,7 @@ enum Target {
     GearLevel { list: u32, idx: usize, serial: Arc<Vec<u8>> },
     /// Take that entry out of the save.
     Remove { list: u32, idx: usize },
-    /// Gear codes to add to the backpack (text with "BL2(…)" codes).
+    /// Gear codes to add to the backpack (text with "BL2(…)" or "BLOZ(…)" codes).
     AddCodes,
 }
 
@@ -597,6 +611,7 @@ struct Bl2Backend {
     proto: Arc<Vec<u8>>,
     targets: Vec<Target>,
     max_level: i64,
+    gear: GearRules,
 }
 
 fn whole(v: &Value) -> Result<i64, String> {
@@ -613,7 +628,7 @@ impl Bl2Backend {
             Target::BlackMarket(_) => (0, MAX_AMMO_SDU),
             Target::Ammo(_) => (0, 99_999),
             Target::GunSlots => (2, 4),
-            Target::GearLevel { .. } => (1, MAX_GEAR_LEVEL),
+            Target::GearLevel { .. } => (1, self.gear.max_level),
             Target::Remove { .. } | Target::AddCodes => (0, 1),
         }
     }
@@ -650,7 +665,7 @@ impl Backend for Bl2Backend {
                     continue;
                 }
                 Target::AddCodes => {
-                    added = import_codes(v.as_str().unwrap_or(""))?;
+                    added = import_codes(self.gear, v.as_str().unwrap_or(""))?;
                     continue;
                 }
                 _ => {}
@@ -775,7 +790,7 @@ impl Backend for Bl2Backend {
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         match &self.targets[leaf] {
             Target::Remove { .. } => return v.as_bool().map(|_| ()).ok_or_else(|| "expected yes or no".to_string()),
-            Target::AddCodes => return import_codes(v.as_str().ok_or("expected text")?).map(|_| ()),
+            Target::AddCodes => return import_codes(self.gear, v.as_str().ok_or("expected text")?).map(|_| ()),
             _ => {}
         }
         let n = whole(v)?;
@@ -892,8 +907,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
 
     // Gear: one row per entry (an unreadable one too, so rows line up with the save's lists).
-    // Borderlands 2 gear can have its level changed, be removed when it isn't equipped,
-    // and be shared as codes; the Pre-Sequel's is only shown.
+    // Gear can have its level changed, be removed when it isn't equipped, and be shared as codes.
+    let gear = if tps { TPS } else { BL2 };
     for (num, key) in GEAR_LISTS {
         let mut rows = vec![];
         for (i, f) in pb::all(&top, num).enumerate() {
@@ -918,8 +933,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             m.insert("Weapon".into(), s.as_ref().is_some_and(|s| s.weapon).into());
             m.insert("Serial check".into(), match &s { Some(s) if s.ok => "OK", Some(_) => "doesn't match", None => "unreadable" }.into());
             let ptr = |k: &str| format!("/{}/{i}/{k}", crate::tree::esc(key));
-            if let (Some(raw), false) = (raw, tps) {
-                if s.as_ref().is_some_and(|s| s.ok && s.version == BL2_SERIAL_VERSION) {
+            if let Some(raw) = raw {
+                if s.as_ref().is_some_and(|s| s.ok && s.version == gear.version) {
                     if let Some(c) = gear_code(raw) {
                         m.insert("Code".into(), c.into());
                     }
@@ -929,7 +944,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                     targets.push(Target::GearLevel { list: num, idx: i, serial: Arc::new(raw.to_vec()) });
                 }
             }
-            if !tps && !equipped {
+            if !equipped {
                 m.insert("Remove".into(), false.into());
                 editable.insert(ptr("Remove"), targets.len());
                 targets.push(Target::Remove { list: num, idx: i });
@@ -939,18 +954,16 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         view.insert(key.into(), Value::Array(rows));
     }
     view.insert("Bank".into(), Value::from(pb::all(&top, 41).count()));
-    if !tps {
-        let mut add_gear = Map::new();
-        add_gear.insert("Codes".into(), "".into());
-        view.insert("Add gear".into(), Value::Object(add_gear));
-        editable.insert("/Add gear/Codes".into(), targets.len());
-        targets.push(Target::AddCodes);
-    }
+    let mut add_gear = Map::new();
+    add_gear.insert("Codes".into(), "".into());
+    view.insert("Add gear".into(), Value::Object(add_gear));
+    editable.insert("/Add gear/Codes".into(), targets.len());
+    targets.push(Target::AddCodes);
 
-    let backend = Bl2Backend { blob: Arc::new(d.to_vec()), proto: Arc::new(proto), targets, max_level: if tps { 70 } else { 80 } };
+    let backend = Bl2Backend { blob: Arc::new(d.to_vec()), proto: Arc::new(proto), targets, max_level: if tps { 70 } else { 80 }, gear };
     let kind = if tps { KIND_TPS } else { KIND_BL2 };
     let note = if tps {
-        crate::i18n::tx("Level, experience, skill points, money, moonstone, ammo and ammo SDU levels can be changed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Weapons and items are shown, not edited. Turn off Steam Cloud for the game first, or it may put the old save back.")
+        crate::i18n::tx("Level, experience, skill points, money, Moonstone, ammo, ammo SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Turn off Steam Cloud for the game first, or it may put the old save back.")
     } else {
         crate::i18n::tx("Level, experience, skill points, money, Eridium, ammo, ammo SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Turn off Steam Cloud for the game first, or it may put the old save back.")
     };
@@ -985,7 +998,7 @@ pub(crate) mod tests {
         p.extend(pb::bytes_field(19, &pb::bytes_field(1, b"Tester")));
         p.extend(pb::int_field(56, 6));
         p.extend(pb::packed_field(36, &[2, 1, 0, 0, 0, 0, 0, 1, 0]));
-        // One weapon: header byte (weapon, version 7), seed 0, check, then bit fields.
+        // One weapon: header byte (weapon, the game's version), seed 0, check, then bit fields.
         let mut body = vec![0u8; 30];
         let at = 8 + 13 + 20 + 11;
         // Grade and game stage, both 30.
@@ -994,7 +1007,7 @@ pub(crate) mod tests {
                 body[(at + k) / 8] |= 1 << ((at + k) % 8);
             }
         }
-        let mut s = vec![0x87, 0, 0, 0, 0, 0xFF, 0xFF];
+        let mut s = vec![if tps { 0x8A } else { 0x87 }, 0, 0, 0, 0, 0xFF, 0xFF];
         s.extend(&body);
         let mut padded = s.clone();
         padded.resize(40.max(s.len()), 0xFF);
@@ -1124,9 +1137,18 @@ pub(crate) mod tests {
         assert_eq!(back.view["Weapons"].as_array().unwrap().len(), 2);
         assert_eq!(back.view["Weapons"][0]["Level"], 72);
         assert_eq!(back.view["Currency"], doc.view["Currency"]);
-        // The Pre-Sequel's gear is only shown.
-        let tps = parse(&sample_blob(true)).unwrap();
-        assert!(!tps.editable.keys().any(|k| k.starts_with("/Weapons") || k.starts_with("/Add gear")));
+        // The Pre-Sequel's gear works the same way, with codes of its own and level 70 at most.
+        let mut tps = parse(&sample_blob(true)).unwrap();
+        assert!(tps.set("/Weapons/0/Level", 71.into()).is_err());
+        tps.set("/Weapons/0/Level", 70.into()).unwrap();
+        let own = tps.view.pointer("/Weapons/0/Code").and_then(Value::as_str).unwrap().to_string();
+        assert!(own.starts_with("BLOZ("));
+        assert!(tps.set("/Add gear/Codes", code.replace("BL2", "BLOZ").into()).is_err(), "a Borderlands 2 item");
+        tps.set("/Add gear/Codes", own.clone().into()).unwrap();
+        let again = parse(&tps.to_bytes().unwrap()).unwrap();
+        assert!(tps.agrees_with(&again));
+        assert_eq!(again.view["Weapons"].as_array().unwrap().len(), 2);
+        assert_eq!(again.view["Weapons"][1]["Code"], own.as_str());
     }
 
     #[test]
@@ -1188,7 +1210,7 @@ pub(crate) mod tests {
                     println!("  list {num}: version {} weapon {} level {} stage {} len {} fields {fields:?}", x.version, x.weapon, x.level, x.stage, s.len());
                     // A code reads back as the same item.
                     if let Some(c) = gear_code(&s) {
-                        let back = import_codes(&c).unwrap();
+                        let back = import_codes(rules_of(&x).unwrap(), &c).unwrap();
                         let y = serial(&back[0]).unwrap();
                         assert_eq!((y.level, y.stage, y.weapon), (x.level, x.stage, x.weapon));
                     }
@@ -1216,6 +1238,7 @@ pub(crate) mod tests {
                     assert_eq!(&p0[a.start..a.end], &p1[b.start..b.end], "field {}", a.num);
                 }
             }
+            let rules = if v["Character"]["Game"] == "Borderlands 2" { BL2 } else { TPS };
             // Every gear level to 50, one item removed, one added from a code: reads back.
             let mut doc = again.as_ref().clone();
             let levels: Vec<String> = doc.editable.keys().filter(|k| k.ends_with("/Level") && !k.starts_with("/Character")).cloned().collect();
@@ -1223,7 +1246,7 @@ pub(crate) mod tests {
                 doc.set(k, 50.into()).unwrap();
             }
             let code = doc.view["Weapons"].as_array().unwrap().iter().chain(doc.view["Items"].as_array().unwrap()).find_map(|i| i["Code"].as_str()).map(str::to_string);
-            let added_weapon = code.as_ref().is_some_and(|c| import_codes(c).unwrap()[0][0] & 0x80 != 0);
+            let added_weapon = code.as_ref().is_some_and(|c| import_codes(rules, c).unwrap()[0][0] & 0x80 != 0);
             if let Some(code) = code.clone() {
                 doc.set("/Add gear/Codes", code.into()).unwrap();
             }

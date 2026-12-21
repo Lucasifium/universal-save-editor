@@ -481,6 +481,7 @@ pub mod sims4;
 pub mod sims3;
 pub mod ds2;
 pub mod ds1;
+pub mod dai;
 pub mod mea;
 pub mod gow;
 pub mod plistf;
@@ -922,6 +923,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if gow::looks_ragnarok(d) {
         if let Ok(t) = gow::parse_ragnarok(d) {
+            return Some(t);
+        }
+    }
+    if dai::looks(d) {
+        if let Ok(t) = dai::parse(d) {
             return Some(t);
         }
     }

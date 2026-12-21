@@ -19,6 +19,8 @@
 - Grand Theft Auto V: new screen for story mode saves on PC, with cash, skills, weapons, businesses, collectibles and the 100% checklist.
 - Grand Theft Auto III, Vice City and San Andreas - The Definitive Edition: new screens for money, statistics and collectibles, plus weapons, side jobs, skills and story progress where the game saves them.
 - Ni no Kuni II: new screen for money, the party and every item by name, with a Max crafting materials button.
+- Dragon Age: Inquisition: new screen for gold, power, influence, the party's experience and ability points, and crafting materials, including ones you haven't found yet.
+- Dragon Age: The Veilguard: the experience box now shows and changes Rook's real experience. Also new are each companion's experience and bond, and every faction's reputation and strength.
 - Jade Empire: new screen for silver, attributes, alignment, health, chi, focus and follower levels.
 - Mount & Blade: With Fire & Sword: new screen for gold, attributes, skills, companions, troops, prisoners and inventory.
 - Torment: Tides of Numenera: new screen for shins, XP, health and stat pools of the whole party, and supplies.
@@ -44,6 +46,8 @@
 - Elden Ring: set flask charges and level, the Wondrous Physick's tears, the equipped Great Rune and Talisman Pouches. Fit Ashes of War on weapons, and tick the bell bearings the Twin Maiden Husks have.
 - Graveyard Keeper: edit technology points, energy and the counts of the items you carry.
 - Cult of the Lamb: opens the saves of version 1.5 and later. Add items, edit followers and their traits, swap doctrines, and unlock tarot cards, relics, weapons, fleeces and more.
+- Borderlands: The Pre-Sequel: change the level of your gear, remove items, and copy or add gear with BLOZ codes.
+- The Witcher 3: change item counts, repair weapons and armour, add ingredients, runes, dyes and food by name, and add missing Gwent cards. Crowns stop at 65,535, the most the save can hold.
 - Slime Rancher 2: a new screen for newbucks, upgrades, the refinery, the vacpack, silos and ranch plots.
 - Slime Rancher: pick items by name, set the refinery's counts, and bring plort prices back to full.
 - Nioh 2: change the level, familiarity and effect values of weapons, armour, soul cores and accessories.

@@ -79,7 +79,7 @@ const HAND: &[Game] = &[
     Game::Hogwarts, Game::RenPy, Game::MassEffect, Game::Xcom, Game::Xcom2, Game::Civ6, Game::Diablo2, Game::Diablo2Stash, Game::Pathfinder, Game::Ff7,
     Game::Ff7Remake, Game::HogwartsDb, Game::Ff9, Game::DyingLight2, Game::DyingLight, Game::Witcher3, Game::Cyberpunk, Game::Kenshi,
     Game::KenshiSquad, Game::Palworld, Game::PalworldWorld, Game::P3r, Game::P4g, Game::Ffx2, Game::P5r, Game::P5s, Game::Ffx, Game::Metro, Game::Yakuza0, Game::YakuzaDe,
-    Game::Kiwami, Game::Ffxv, Game::DeathStranding2, Game::DeathStranding1, Game::Andromeda, Game::Gow2018, Game::GowRagnarok, Game::Cairn,
+    Game::Kiwami, Game::Ffxv, Game::DeathStranding2, Game::DeathStranding1, Game::Andromeda, Game::Inquisition, Game::Gow2018, Game::GowRagnarok, Game::Cairn,
     Game::Borderlands, Game::Borderlands3, Game::Wonderlands, Game::TruckSim, Game::X4, Game::Mgsv, Game::TotalWar, Game::GrimDawn,
     Game::TitanQuest, Game::Torchlight2, Game::Fallout12, Game::DeusEx, Game::Kotor, Game::Nwn, Game::Infinity, Game::DragonAge,
     Game::HalfLife, Game::HalfLife2, Game::Silksong, Game::Undertale, Game::Deltarune, Game::VampireSurvivors, Game::DarkestDungeon,
@@ -98,7 +98,7 @@ fn listed(g: Game) -> bool {
         | Minecraft | MinecraftBedrock | Balatro | BalatroMeta | HollowKnight | SlayTheSpire | RpgMaker | Onimusha | Paradox | RimWorld | Subnautica | OxygenNotIncluded | GreenHell
         | ReSlot | Hogwarts | RenPy | MassEffect | Xcom | Xcom2 | Civ6 | Diablo2 | Diablo2Stash | Pathfinder | Ff7 | Ff7Remake | HogwartsDb | Ff9 | DyingLight2
         | DyingLight | Witcher3 | Cyberpunk | Kenshi | KenshiSquad | Palworld | PalworldWorld | P3r | P4g | Ffx2 | P5r | P5s | Ffx | Metro | Yakuza0 | YakuzaDe | Kiwami
-        | Ffxv | DeathStranding2 | DeathStranding1 | Andromeda | Gow2018 | GowRagnarok | Cairn | Borderlands | Borderlands3 | Wonderlands
+        | Ffxv | DeathStranding2 | DeathStranding1 | Andromeda | Inquisition | Gow2018 | GowRagnarok | Cairn | Borderlands | Borderlands3 | Wonderlands
         | TruckSim | X4 | Mgsv | TotalWar | GrimDawn | TitanQuest | Torchlight2 | Fallout12 | DeusEx | Kotor | Nwn | Infinity | DragonAge
         | HalfLife | HalfLife2 | Silksong | Undertale | Deltarune | VampireSurvivors | DarkestDungeon | DarkestDungeon2 | Octopath | LastEpoch | Dos2 | Bg3
         | Wasteland3 | Valheim | GoldenSun | Torment | Starbound | Expedition33 | Phasmophobia | LethalCompany | Repo | Fallout3Nv | Nier
@@ -344,6 +344,7 @@ pub(crate) fn samples() -> Vec<(Vec<u8>, &'static str)> {
         (nier::tests::synthetic(), "GameData.dat"),
         (mgsv::tests::sample(), "PERSONAL_DATA"),
         (mea::tests::synthetic(), "Career.sav"),
+        (dai::tests::synthetic(), "DAISAVE0001.DAS"),
         (ffxv::tests::synthetic(), "game.save"),
         (ff7r::tests::remake_slot(), "ff7remake000.sav"),
         (wasteland3::tests::synthetic_xml(), "save.xml"),

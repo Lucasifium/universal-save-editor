@@ -129,7 +129,10 @@ pub mod simple;
 /// Texts of the table-driven screens, for the translation check.
 #[allow(dead_code)] // only the tests call it (the i18n scan stops at the first cfg(test))
 pub fn spec_texts() -> Vec<&'static str> {
-    simple::texts()
+    let mut out = simple::texts();
+    out.extend(crate::fmt::witcher3::group_names());
+    out.extend(crate::fmt::dai::labels());
+    out
 }
 mod starbound;
 mod survival;
@@ -219,6 +222,7 @@ pub enum Game {
     DeathStranding2,
     DeathStranding1,
     Andromeda,
+    Inquisition,
     Gow2018,
     GowRagnarok,
     Cairn,
@@ -352,6 +356,7 @@ impl Game {
             Game::DeathStranding2 => crate::i18n::tx("Facilities"),
             Game::DeathStranding1 => crate::i18n::tx("Facilities"),
             Game::Andromeda => crate::i18n::tx("Pathfinder"),
+            Game::Inquisition => crate::i18n::tx("Inquisitor"),
             Game::Gow2018 => crate::i18n::tx("Kratos"),
             Game::GowRagnarok => crate::i18n::tx("Kratos"),
             Game::Cairn => crate::i18n::tx("Climber"),
@@ -469,6 +474,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         crate::fmt::ds2::KIND => Game::DeathStranding2,
         crate::fmt::ds1::KIND => Game::DeathStranding1,
         crate::fmt::mea::KIND => Game::Andromeda,
+        crate::fmt::dai::KIND => Game::Inquisition,
         "God of War save" => Game::Gow2018,
         "God of War Ragnarök save" => Game::GowRagnarok,
         "Cairn save" => Game::Cairn,
@@ -905,6 +911,7 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::DeathStranding2 => screens2::death_stranding2(ui, cx),
         Game::DeathStranding1 => screens2::death_stranding1(ui, cx),
         Game::Andromeda => screens2::andromeda(ui, cx),
+        Game::Inquisition => screens2::inquisition(ui, cx),
         Game::Gow2018 => screens2::gow2018(ui, cx),
         Game::GowRagnarok => screens2::gow_ragnarok(ui, cx),
         Game::Cairn => cairn::show(ui, cx),

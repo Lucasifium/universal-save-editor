@@ -35833,9 +35833,6 @@ V's level, street cred, attributes, skill levels and unspent points, perk levels
 = Уровень, Street Cred, атрибуты, уровни навыков и нераспределённые очки V, купленные уровни перков (только показ), эдди и каждый складываемый предмет (компоненты для создания, патроны, расходники и прочее) в инвентаре V и в тайнике. Другие значения: используйте поиск значения по известному числу.
 
 # Dragon Age: The Veilguard
-<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
-= <сохранение>.csav из Documents\BioWare\Dragon Age The Veilguard\save games. Уровень, опыт и очки навыков Рука и очки навыков спутников, если они уже есть в сохранении, валюты и материалы для крафта Рука, а также уровень в списке сохранений (меняйте его вместе с уровнем). Числа и переключатели меняются на месте; текст и идентификаторы только для чтения, всё остальное — в Дереве. Облачные сохранения (приложение EA, Steam) могут вернуть старый файл. Сначала закройте игру.
-
 Bellara
 = Bellara
 
@@ -35850,9 +35847,6 @@ Davrin
 
 Emmrich
 = Эммрих
-
-Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves from the start of the game, which hold only the save-list level
-= Экран игры: уровень, опыт и очки навыков Рука и очки навыков спутников, если они есть в сохранении, валюты и материалы для крафта, а также уровень в списке сохранений. Упакованное сохранение открывается, правится на месте, и его контрольные суммы записываются заново. Проверено на публичных сохранениях из начала игры, где есть только уровень из списка сохранений
 
 Harding
 = Хардинг
@@ -37300,11 +37294,11 @@ Game screen: level and experience, skill points, money, Eridium, ammo and SDU le
 Game screen: level, experience, skill points, money, Eridium, Seraph crystals and Torgue tokens, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed (which opens True and Ultimate Vault Hunter Mode); gear in the backpack and bank: change each item's level, remove gear that isn't equipped, copy BL2(…) gear codes and add gear from codes. Packing and checksums are redone on save.
 = Экран игры: уровень, опыт, очки навыков, деньги, Eridium, кристаллы Seraph и жетоны Torgue, боеприпасы и SDU боеприпасов, SDU рюкзака и банка (с местом, которое они дают), слоты оружия и пройденные прохождения (открывают True и Ultimate Vault Hunter Mode); снаряжение в рюкзаке и банке: изменение уровня каждого предмета, удаление неэкипированного снаряжения, копирование кодов снаряжения BL2(…) и добавление снаряжения из кодов. Упаковка и контрольные суммы пересоздаются при сохранении.
 
-Game screen: level, experience, skill points, money, Moonstone, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed; gear is listed (level, slot), not edited. Packing and checksums are redone on save.
-= Экран игры: уровень, опыт, очки навыков, деньги, Moonstone, боеприпасы и SDU боеприпасов, SDU рюкзака и банка (с местом, которое они дают), слоты оружия и пройденные прохождения; снаряжение перечисляется (уровень, слот), но не правится. Упаковка и контрольные суммы пересоздаются при сохранении.
+Game screen: level, experience, skill points, money, Moonstone, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed; gear in the backpack and bank: change each item's level, remove gear that isn't equipped, copy BLOZ(…) gear codes and add gear from codes. Packing and checksums are redone on save.
+= Экран игры: уровень, опыт, очки навыков, деньги, Moonstone, боеприпасы и SDU боеприпасов, SDU рюкзака и банка (с местом, которое они дают), слоты оружия и пройденные прохождения; снаряжение в рюкзаке и банке: изменение уровня каждого предмета, удаление неэкипированного снаряжения, копирование кодов снаряжения BLOZ(…) и добавление снаряжения из кодов. Упаковка и контрольные суммы пересоздаются при сохранении.
 
-Gear is read from each item's serial (level and its check); names need the game's part tables, so they aren't shown, and Pre-Sequel gear isn't edited.
-= Снаряжение читается из серийного номера каждого предмета (уровень и его проверка); для названий нужны таблицы деталей игры, поэтому они не показываются, а снаряжение Pre-Sequel не правится.
+Gear is read from each item's serial; names and parts need the game's own tables, so they aren't shown or changed. Level goes from 1 to {0} and changes the item's stats with it. Equipped gear can't be removed; Copy puts the item's {1}(…) code on the clipboard.
+= Снаряжение читается из серийного номера каждого предмета; для названий и деталей нужны таблицы самой игры, поэтому они не показаны и не меняются. Уровень от 1 до {0}, вместе с ним меняются характеристики предмета. Надетое снаряжение удалить нельзя; «Копировать» помещает код {1}(…) предмета в буфер обмена.
 
 Golden keys
 = Золотые ключи
@@ -37333,14 +37327,17 @@ Level goes from 1 to {0}; parts, anointments and Mayhem level are kept as they a
 Level, experience, skill points, money, Eridium, ammo, ammo SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Turn off Steam Cloud for the game first, or it may put the old save back.
 = Уровень, опыт, очки навыков, деньги, Eridium, боеприпасы, уровни SDU боеприпасов и уровень каждого предмета снаряжения можно изменить, снаряжение можно добавить из кодов или удалить; при сохранении данные персонажа снова кодируются и записываются их контрольные суммы (CRC-32 и SHA-1). Сначала отключите Steam Cloud для игры, иначе он может вернуть старое сохранение.
 
-Level, experience, skill points, money, moonstone, ammo and ammo SDU levels can be changed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Weapons and items are shown, not edited. Turn off Steam Cloud for the game first, or it may put the old save back.
-= Уровень, опыт, очки навыков, деньги, Moonstone, боеприпасы и уровни SDU боеприпасов можно изменить; при сохранении данные персонажа снова кодируются и записываются их контрольные суммы (CRC-32 и SHA-1). Оружие и предметы показываются, но не правятся. Сначала отключите Steam Cloud для игры, иначе он может вернуть старое сохранение.
+Level, experience, skill points, money, Moonstone, ammo, ammo SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Turn off Steam Cloud for the game first, or it may put the old save back.
+= Уровень, опыт, очки навыков, деньги, Moonstone, боеприпасы, уровни SDU боеприпасов и уровень каждого предмета снаряжения можно изменить, снаряжение можно добавить из кодов или удалить; при сохранении данные персонажа снова кодируются и записываются их контрольные суммы (CRC-32 и SHA-1). Сначала отключите Steam Cloud для игры, иначе он может вернуть старое сохранение.
 
 Manufacturer
 = Производитель
 
 Paste one or more codes, such as BL2(BwAAAAD…)
 = Вставьте один или несколько кодов, например BL2(BwAAAAD…)
+
+Paste one or more codes, such as BLOZ(CgAAAAB…)
+= Вставьте один или несколько кодов, например BLOZ(CgAAAAB…)
 
 Paste one or more codes, such as BL3(AwAAAAB…)
 = Вставьте один или несколько кодов, например BL3(AwAAAAB…)
@@ -41631,9 +41628,6 @@ Frank's level, PP, money and the five level-up stats (the load screen's copy is 
 GLOBALVARS.res: the story's global flags and numbers (who you saved, light and dark side choices, quest steps), by the game's own names. Changing one doesn't replay the scene behind it, and flags that contradict each other can confuse later dialogue.
 = GLOBALVARS.res: глобальные флаги и числа сюжета (кого вы спасли, выбор светлой или тёмной стороны, этапы заданий) под игровыми названиями. Изменение не проигрывает связанную сцену заново, а противоречащие друг другу флаги могут запутать дальнейшие диалоги.
 
-Gear is read from each item's serial; names and parts need the game's own tables, so they aren't shown or changed. Level goes from 1 to {0} and changes the item's stats with it. Equipped gear can't be removed; Copy puts the item's BL2(…) code on the clipboard.
-= Снаряжение читается из серийного номера каждого предмета; названия и детали требуют таблиц самой игры, поэтому не показываются и не меняются. Уровень от 1 до {0}, вместе с ним меняются характеристики предмета. Надетое снаряжение удалить нельзя; «Копировать» помещает код BL2(…) предмета в буфер обмена.
-
 Gil, items, key items, every character's and aeon's HP, MP, stats, abilities and overdrives, and the Monster Arena captures. The checksum is updated when you save.
 = Гили, предметы, ключевые предметы, HP, MP, характеристики, умения и овердрайвы всех персонажей и эонов, а также пойманные для Арены монстров. Контрольная сумма обновляется при сохранении.
 
@@ -41702,6 +41696,108 @@ Genderless
 
 Alolan
 = Алола
+
+A number is how many copies you own. Cards you don't have yet can be added, one copy each.
+= Число показывает, сколько у вас копий. Недостающие карты можно добавить, по одной копии.
+
+Add missing Gwent cards
+= Добавить недостающие карты для гвинта
+
+Adds one copy of every card and leader you don't own yet.
+= Добавляет по одной копии каждой карты и каждого лидера, которых у вас ещё нет.
+
+Counts stop at the most one stack holds. Quest items and things that don't stack are shown only.
+= Количество ограничено размером стопки. Предметы заданий и всё, что не складывается в стопки, только показаны.
+
+Each piece's condition, up to 100. A ✓ marks what Geralt has equipped.
+= Состояние каждого предмета, до 100. Значок ✓ отмечает то, что надето на Геральте.
+
+Gwent cards
+= Карты для гвинта
+
+No card is missing.
+= Все карты уже есть.
+
+Sets every weapon and armour piece Geralt carries to full condition.
+= Полностью восстанавливает всё оружие и доспехи, которые есть у Геральта.
+
+Things Geralt isn't carrying. Set how many to put in his bag when you save.
+= То, чего у Геральта нет. Укажите, сколько положить в его сумку при сохранении.
+
+Raises the crafting materials and alchemy ingredients Geralt carries to 100, the most one stack holds. Quest items are left alone.
+= Поднимает до 100 (предел стопки) материалы для ремесла и алхимические ингредиенты, которые есть у Геральта. Предметы заданий не меняются.
+
+Alchemy ingredients
+= Алхимические ингредиенты
+
+Books and letters
+= Книги и письма
+
+Diagrams and recipes
+= Чертежи и рецепты
+
+Food and drink
+= Еда и напитки
+
+Horse gear and trophies
+= Снаряжение коня и трофеи
+
+Potions, bombs and oils
+= Эликсиры, бомбы и масла
+
+Runes and glyphs
+= Руны и глифы
+
+Monsters
+= Чудовища
+
+Nilfgaardian Empire
+= Империя Нильфгаард
+
+Northern Realms
+= Королевства Севера
+
+Scoia'tael
+= Скоя'таэли
+
+Skellige
+= Скеллиге
+
+Ability points are the ones not spent yet.
+= Очки способностей — ещё не потраченные.
+
+Add materials
+= Добавить материалы
+
+Cloth
+= Ткань
+
+Gold, power, influence, each party member's experience and ability points, and the crafting materials, research items and valuables in the inventory. Gear and schematics stay as they are.
+= Золото, сила, влияние, опыт и очки способностей каждого члена отряда, а также материалы, предметы для исследований и ценности в инвентаре. Снаряжение и чертежи остаются как есть.
+
+Influence sets the Inquisition's rank. Perk points come with each rank, so add them here if you raise influence yourself.
+= Влияние определяет ранг Инквизиции. Очки перков даются за каждый ранг, поэтому добавьте их здесь, если повышаете влияние сами.
+
+Inquisition
+= Инквизиция
+
+Inquisitor
+= Инквизитор
+
+Masterwork materials
+= Материалы для шедевров
+
+Materials you aren't carrying. Set how many to put in the inventory when you save.
+= Материалы, которых у вас нет. Укажите, сколько положить в инвентарь при сохранении.
+
+Raises every crafting material in the inventory to 99, the most one stack holds. Research items and valuables are left alone.
+= Поднимает каждый материал в инвентаре до 99, предела одной стопки. Предметы для исследований и ценности не меняются.
+
+Research and requisition items
+= Предметы для исследований и заявок
+
+Rune and tonic ingredients
+= Ингредиенты для рун и тоников
 
 # file notes, value warnings, read-only reasons
 A level above what the game expects can crash it or lock content. The allowed range shown is what the save file can hold, not what the game accepts.
@@ -42006,3 +42102,46 @@ Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unit
 Ren'Py persistent data
 = Общие данные Ren'Py
 
+# Dragon Age: The Veilguard
+<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level goes up to 50. When you change it, change the level shown in the save list too, and set the experience that level starts at: 12,600 for level 10, 36,100 for 20, 69,600 for 30, 113,480 for 40 and 196,080 for 50. The companions' experience follows the same steps. Values the save doesn't hold yet aren't shown. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
+= <сохранение>.csav из Documents\BioWare\Dragon Age The Veilguard\save games. Уровень Рука — до 50. Меняя его, измените и уровень в списке сохранений, а также задайте опыт, с которого этот уровень начинается: 12 600 для уровня 10, 36 100 для 20, 69 600 для 30, 113 480 для 40 и 196 080 для 50. Опыт спутников идёт по тем же порогам. Значения, которых в сохранении ещё нет, не показываются. Облачные сохранения (EA app, Steam) могут вернуть старый файл. Сначала закройте игру.
+
+Game screen: Rook's level, experience and skill points; the companions' experience, bonds and skill points; each faction's reputation and strength; currencies and crafting materials
+= Экран игры: уровень, опыт и очки навыков Рука; опыт, узы и очки навыков спутников; репутация и сила каждой фракции; валюты и материалы для ремесла
+
+Companion experience
+= Опыт спутников
+
+Companion bonds
+= Узы со спутниками
+
+Faction reputation
+= Репутация у фракций
+
+Faction strength
+= Сила фракций
+
+Antivan Crows
+= Antivan Crows
+
+Grey Wardens
+= Grey Wardens
+
+Lords of Fortune
+= Lords of Fortune
+
+Mourn Watch
+= Mourn Watch
+
+Shadow Dragons
+= Shadow Dragons
+
+Veil Jumpers
+= Veil Jumpers
+
+# Dragon Age: Inquisition
+Dragon Age: Inquisition
+= Dragon Age: Inquisition
+
+Game screen: gold, power, influence, perk points and shards, each party member's experience and ability points, and the stack sizes of the crafting materials, research items and valuables in the inventory. Materials you don't have can be added.
+= Экран игры: золото, сила, влияние, очки преимуществ и осколки, опыт и очки способностей каждого члена отряда, а также количество материалов для ремесла, предметов для исследований и ценностей в инвентаре. Можно добавить материалы, которых у вас нет.
