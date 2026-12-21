@@ -1235,16 +1235,32 @@ fn percent_box(ui: &mut Ui, cx: &mut GameCtx, p: &str, name: &str) {
     let Some(v) = cx.num(p) else { return };
     let editable = cx.can_edit(p);
     let mut pct = v * 100.0;
-    let color = if cx.modified(p) { crate::theme::fg(ui, crate::theme::MODIFIED) } else { ui.visuals().text_color() };
-    ui.scope(|ui| {
-        ui.visuals_mut().override_text_color = Some(color);
-        let drag = egui::DragValue::new(&mut pct).range(0.0..=100.0).clamp_existing_to_range(false).max_decimals(1).suffix("%");
-        let r = ui.add_enabled(editable, drag);
-        r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, editable, name));
-        if r.changed() {
-            cx.set(p, Value::from(pct.clamp(0.0, 100.0) / 100.0));
+    let modified = cx.modified(p);
+    if modified {
+        super::note_edited(ui);
+    }
+    let color = if modified { crate::theme::fg(ui, crate::theme::MODIFIED) } else { ui.visuals().text_color() };
+    ui.horizontal(|ui| {
+        ui.scope(|ui| {
+            ui.visuals_mut().override_text_color = Some(color);
+            let drag = egui::DragValue::new(&mut pct).range(0.0..=100.0).clamp_existing_to_range(false).max_decimals(1).suffix("%");
+            let r = ui.add_enabled(editable, drag);
+            r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, editable, name));
+            if r.changed() && percent_changed(v, pct) {
+                cx.set(p, Value::from(pct.clamp(0.0, 100.0) / 100.0));
+            }
+        });
+        let opts = crate::widgets::EditOpts { tree: cx.tree, baseline: Some(cx.baseline), name: None, spoken: Some(name), kind: None, show_in_tree: false, reset_button: true };
+        if let Some(orig) = cx.get(p).cloned().and_then(|cur| crate::widgets::reset_button(ui, p, &cur, editable, &opts)) {
+            cx.set(p, orig);
         }
     });
+}
+
+/// Whether `pct` differs from what a percent box shows for `v`. Leaving a focused box hands
+/// the shown, rounded number back, which must not count as an edit.
+fn percent_changed(v: f64, pct: f64) -> bool {
+    (pct * 10.0 - (v * 1000.0).round()).abs() > 1e-6
 }
 
 /// The "Appearances" panel: which looks the game offers, and buttons to unlock the rest.
@@ -1806,5 +1822,16 @@ mod hades_name_tests {
         assert_eq!(super::hades_keepsake("ForceAresBoonKeepsake", false), "Blood-Filled Vial");
         assert_eq!(super::hades_keepsake("ReincarnationKeepsake", false), "Lucky Tooth");
         assert_eq!(super::hades_keepsake("ReincarnationKeepsake", true), "Luckier Tooth");
+    }
+}
+
+#[cfg(test)]
+mod percent_tests {
+    #[test]
+    fn leaving_a_percent_box_is_not_an_edit() {
+        assert!(!super::percent_changed(0.734562, 73.5));
+        assert!(!super::percent_changed(1.0, 100.0));
+        assert!(super::percent_changed(0.734562, 73.0));
+        assert!(super::percent_changed(0.5, 75.0));
     }
 }
