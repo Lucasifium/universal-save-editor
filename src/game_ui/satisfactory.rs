@@ -4,6 +4,7 @@
 
 use super::screens2::filter_box;
 use super::{fact, hero, panel, GameCtx};
+use crate::fmt::satisfactory::EMPTY;
 use crate::i18n::{tr, trf, tx};
 use crate::widgets::ListBox;
 use eframe::egui::{self, Color32, Ui};
@@ -148,6 +149,7 @@ fn inventories(ui: &mut Ui, cx: &mut GameCtx) {
         for (n, (i, inv_name, list)) in matching.iter().enumerate() {
             let title = format!("{}  \u{00B7}  {}", inv_name, trf("{0} stacks", &[&list.len()]));
             egui::CollapsingHeader::new(title).id_salt(("satisfactory_inv", i)).default_open(n == 0 || !q.is_empty()).show(ui, |ui| {
+                new_items(ui, cx, *i);
                 egui::Grid::new(("satisfactory_grid", i)).num_columns(2).spacing([14.0, 4.0]).striped(true).show(ui, |ui| {
                     for r in list {
                         cx.label(ui, &r.item, &r.ptr);
@@ -159,6 +161,24 @@ fn inventories(ui: &mut Ui, cx: &mut GameCtx) {
         }
     });
     ui.weak(tr("Counts go up to the item's stack size. Fluids and items the editor doesn't know are shown only."));
+    ui.weak(tr("Materials your world already holds somewhere can be added to an empty slot of your own inventory or a storage container."));
+}
+
+/// The items being put in an inventory's empty slots, and a row to add one more.
+fn new_items(ui: &mut Ui, cx: &mut GameCtx, i: usize) {
+    let slots = cx.get(&format!("/Inventories/{i}/New items")).and_then(Value::as_array).map_or(0, Vec::len);
+    let ptr = |k: usize, key: &str| format!("/Inventories/{i}/New items/{k}/{key}");
+    let picked: Vec<bool> = (0..slots).map(|k| cx.text(&ptr(k, "Item")).is_some_and(|t| t != EMPTY)).collect();
+    let next = picked.iter().position(|p| !p);
+    for k in (0..slots).filter(|k| picked[*k] || Some(*k) == next) {
+        ui.horizontal(|ui| {
+            ui.label(tr("Add item:"));
+            cx.editor_named(ui, &ptr(k, "Item"), 200.0, tr("Item to add"));
+            if picked[k] {
+                cx.editor(ui, &ptr(k, "Count"), 90.0);
+            }
+        });
+    }
 }
 
 fn depot(ui: &mut Ui, cx: &mut GameCtx) {

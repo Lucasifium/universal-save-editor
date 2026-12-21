@@ -747,6 +747,17 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Cerca di nuovo nei dischi
 
+# src/fmt/satisfactory.rs
+
+Materials your world already holds somewhere can be added to an empty slot of your own inventory or a storage container.
+= I materiali già presenti da qualche parte nel tuo mondo si possono aggiungere a uno spazio vuoto dell'inventario o di un contenitore.
+
+Pick an item from the list.
+= Scegli un oggetto dall'elenco.
+
+Game screen: the items in your inventory and every storage container (counts up to the stack size, materials added to empty slots, Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2
+= Schermata di gioco: gli oggetti nell'inventario e in ogni contenitore (quantità fino alla dimensione della pila, materiali aggiunti negli spazi vuoti, materiali al massimo), il deposito dimensionale, le tappe sbloccate, le ricerche MAM, le ricette alternative, gli acquisti dell'AWESOME Shop e le lumache raccolte. Salvataggi dall'Update 6 alla 1.2
+
 # src/game_ui/sotf.rs
 
 Bring back {0}
@@ -38211,9 +38222,6 @@ Material
 
 Stack size
 = Dimensione pila
-
-Game screen: the items in your inventory and every storage container (counts up to the stack size, with Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2; checked on public saves
-= Schermata del gioco: gli oggetti nell'inventario e in ogni contenitore di stoccaggio (quantità fino alla dimensione della pila, con Materiali di creazione al massimo), il deposito dimensionale, i traguardi sbloccati, la ricerca del MAM, le ricette alternative e gli acquisti nel negozio AWESOME, e le lumache energetiche raccolte. Salvataggi dall'Update 6 alla 1.2; verificato su salvataggi pubblici
 
 # Kingdom Come: Deliverance II
 Melee weapons

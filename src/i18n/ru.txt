@@ -747,6 +747,17 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# src/fmt/satisfactory.rs
+
+Materials your world already holds somewhere can be added to an empty slot of your own inventory or a storage container.
+= Материалы, которые уже есть где-то в вашем мире, можно добавить в пустую ячейку инвентаря или контейнера.
+
+Pick an item from the list.
+= Выберите предмет из списка.
+
+Game screen: the items in your inventory and every storage container (counts up to the stack size, materials added to empty slots, Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2
+= Игровой экран: предметы в инвентаре и каждом контейнере (количество до размера стопки, материалы в пустые ячейки, максимум материалов), пространственное хранилище, открытые этапы, исследования MAM, альтернативные рецепты, покупки в AWESOME Shop и собранные слизни. Сохранения от Update 6 до 1.2
+
 # src/game_ui/sotf.rs
 
 Bring back {0}
@@ -38208,9 +38219,6 @@ Material
 
 Stack size
 = Размер стопки
-
-Game screen: the items in your inventory and every storage container (counts up to the stack size, with Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2; checked on public saves
-= Экран игры: предметы в инвентаре и в каждом контейнере хранения (количество до размера стопки, с кнопкой «Максимум материалов для крафта»), пространственное хранилище, открытые этапы, исследования МАМ, альтернативные рецепты и покупки в магазине AWESOME, а также собранные энергетические слизни. Сохранения от Update 6 до 1.2; проверено на публичных сохранениях
 
 # Kingdom Come: Deliverance II
 Melee weapons

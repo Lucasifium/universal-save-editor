@@ -747,6 +747,17 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Laufwerke erneut durchsuchen
 
+# src/fmt/satisfactory.rs
+
+Materials your world already holds somewhere can be added to an empty slot of your own inventory or a storage container.
+= Materialien, die es in deiner Welt schon irgendwo gibt, lassen sich in einen leeren Platz deines Inventars oder eines Lagercontainers legen.
+
+Pick an item from the list.
+= Wähle einen Gegenstand aus der Liste.
+
+Game screen: the items in your inventory and every storage container (counts up to the stack size, materials added to empty slots, Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2
+= Spielansicht: die Gegenstände in deinem Inventar und jedem Lagercontainer (Mengen bis zur Stapelgröße, Materialien in leere Plätze legen, maximale Herstellungsmaterialien), das Dimensionsdepot, freigeschaltete Meilensteine, MAM-Forschung, alternative Rezepte und Käufe im AWESOME-Shop sowie gesammelte Energieschnecken. Spielstände von Update 6 bis 1.2
+
 # src/game_ui/sotf.rs
 
 Bring back {0}
@@ -38210,9 +38221,6 @@ Material
 
 Stack size
 = Stapelgröße
-
-Game screen: the items in your inventory and every storage container (counts up to the stack size, with Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2; checked on public saves
-= Spielbildschirm: die Gegenstände in deinem Inventar und in jedem Lagercontainer (Anzahlen bis zur Stapelgröße, mit Max. Herstellungsmaterialien), das Dimensionsdepot, freigeschaltete Meilensteine, MAM-Forschung, alternative Rezepte und Käufe im AWESOME-Shop sowie die aufgesammelten Energie-Schnecken. Spielstände von Update 6 bis 1.2; an öffentlichen Spielständen geprüft
 
 # Kingdom Come: Deliverance II
 Melee weapons

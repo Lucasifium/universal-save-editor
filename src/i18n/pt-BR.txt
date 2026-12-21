@@ -747,6 +747,17 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Procurar de novo nos discos
 
+# src/fmt/satisfactory.rs
+
+Materials your world already holds somewhere can be added to an empty slot of your own inventory or a storage container.
+= Materiais que já existem em algum lugar do seu mundo podem ser adicionados a um espaço vazio do inventário ou de um contêiner.
+
+Pick an item from the list.
+= Escolha um item da lista.
+
+Game screen: the items in your inventory and every storage container (counts up to the stack size, materials added to empty slots, Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2
+= Tela do jogo: os itens do inventário e de cada contêiner (quantidades até o tamanho da pilha, materiais adicionados em espaços vazios, materiais no máximo), o depósito dimensional, marcos desbloqueados, pesquisas do MAM, receitas alternativas, compras da AWESOME Shop e lesmas de energia coletadas. Saves da Update 6 à 1.2
+
 # src/game_ui/sotf.rs
 
 Bring back {0}
@@ -38210,9 +38221,6 @@ Material
 
 Stack size
 = Tamanho da pilha
-
-Game screen: the items in your inventory and every storage container (counts up to the stack size, with Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2; checked on public saves
-= Tela do jogo: os itens do seu inventário e de cada contêiner de armazenamento (quantidades até o tamanho da pilha, com Materiais de criação no máximo), o depósito dimensional, os marcos desbloqueados, a pesquisa do MAM, as receitas alternativas e as compras na loja AWESOME, e as lesmas de energia coletadas. Saves do Update 6 ao 1.2; verificado em saves públicos
 
 # Kingdom Come: Deliverance II
 Melee weapons

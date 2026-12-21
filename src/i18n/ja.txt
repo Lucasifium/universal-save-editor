@@ -747,6 +747,17 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# src/fmt/satisfactory.rs
+
+Materials your world already holds somewhere can be added to an empty slot of your own inventory or a storage container.
+= ワールドのどこかにすでにある素材は、自分のインベントリやコンテナの空きスロットに追加できます。
+
+Pick an item from the list.
+= 一覧からアイテムを選んでください。
+
+Game screen: the items in your inventory and every storage container (counts up to the stack size, materials added to empty slots, Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2
+= ゲーム画面: インベントリと全コンテナのアイテム (スタック上限までの個数、空きスロットへの素材追加、クラフト素材を最大に)、次元デポ、解放済みマイルストーン、MAM研究、代替レシピ、AWESOMEショップの購入品、集めたパワースラッグ。Update 6から1.2までのセーブ
+
 # src/game_ui/sotf.rs
 
 Bring back {0}
@@ -38196,9 +38207,6 @@ Material
 
 Stack size
 = スタック上限
-
-Game screen: the items in your inventory and every storage container (counts up to the stack size, with Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2; checked on public saves
-= ゲーム画面: インベントリとすべての保管コンテナ内のアイテム（数はスタック上限まで、クラフト素材を最大に対応）、次元保管庫、アンロック済みのマイルストーン、MAMリサーチ、代替レシピ、AWESOMEショップでの購入、拾ったパワースラッグ。Update 6から1.2までのセーブに対応。公開セーブで確認済み
 
 # Kingdom Come: Deliverance II
 Melee weapons

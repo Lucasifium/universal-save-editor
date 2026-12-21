@@ -747,6 +747,17 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# src/fmt/satisfactory.rs
+
+Materials your world already holds somewhere can be added to an empty slot of your own inventory or a storage container.
+= Dünyanızda zaten bir yerde bulunan malzemeler, envanterinizin ya da bir deponun boş yuvasına eklenebilir.
+
+Pick an item from the list.
+= Listeden bir eşya seçin.
+
+Game screen: the items in your inventory and every storage container (counts up to the stack size, materials added to empty slots, Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2
+= Oyun ekranı: envanterinizdeki ve her depodaki eşyalar (yığın boyutuna kadar miktar, boş yuvalara malzeme ekleme, malzemeleri en üste çıkarma), Boyut Deposu, açılan aşamalar, MAM araştırmaları, alternatif tarifler, AWESOME Shop alışverişleri ve toplanan güç salyangozları. Update 6'dan 1.2'ye kadar kayıtlar
+
 # src/game_ui/sotf.rs
 
 Bring back {0}
@@ -38208,9 +38219,6 @@ Material
 
 Stack size
 = Yığın boyutu
-
-Game screen: the items in your inventory and every storage container (counts up to the stack size, with Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2; checked on public saves
-= Oyun ekranı: envanterindeki ve her depolama konteynerindeki eşyalar (yığın boyutuna kadar miktarlar, Üretim malzemelerini en üste çıkar ile), boyutsal depo, açılan kilometre taşları, MAM araştırmaları, alternatif tarifler ve AWESOME Mağazası alımları ve toplanan enerji sümüklüleri. Update 6'dan 1.2'ye kadar kayıtlar; herkese açık kayıtlarda denendi
 
 # Kingdom Come: Deliverance II
 Melee weapons

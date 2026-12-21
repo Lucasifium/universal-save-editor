@@ -747,6 +747,17 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Buscar de nuevo en las unidades
 
+# src/fmt/satisfactory.rs
+
+Materials your world already holds somewhere can be added to an empty slot of your own inventory or a storage container.
+= Los materiales que ya existen en tu mundo se pueden añadir a un espacio vacío de tu inventario o de un contenedor.
+
+Pick an item from the list.
+= Elige un objeto de la lista.
+
+Game screen: the items in your inventory and every storage container (counts up to the stack size, materials added to empty slots, Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2
+= Pantalla del juego: los objetos de tu inventario y de cada contenedor (cantidades hasta el tamaño de la pila, materiales añadidos en espacios vacíos, materiales al máximo), el depósito dimensional, los hitos desbloqueados, la investigación MAM, las recetas alternativas, las compras de la tienda AWESOME y las babosas de energía recogidas. Partidas de la Update 6 a la 1.2
+
 # src/game_ui/sotf.rs
 
 Bring back {0}
@@ -38209,9 +38220,6 @@ Material
 
 Stack size
 = Tamaño de pila
-
-Game screen: the items in your inventory and every storage container (counts up to the stack size, with Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2; checked on public saves
-= Pantalla del juego: los objetos de tu inventario y de cada contenedor de almacenamiento (cantidades hasta el tamaño de pila, con Materiales de fabricación al máximo), el depósito dimensional, los hitos desbloqueados, la investigación del MAM, las recetas alternativas y las compras en la tienda AWESOME, y las babosas de energía recogidas. Partidas de Update 6 a 1.2; comprobado con partidas públicas
 
 # Kingdom Come: Deliverance II
 Melee weapons

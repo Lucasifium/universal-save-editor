@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Satisfactory: add materials to empty slots of your inventory and storage containers.
 - No Man's Sky: item names, stacks of crafted products and trade goods added to any inventory, ship, multi-tool and freighter classes, and an Unlock every slot button.
 - Sons of the Forest: heal, befriend or bring back Kelvin and Virginia, and add items to the inventory.
 - The Forest: set health, thirst, sanity, strength and the other needs, and add tools, weapons, food and materials by name.

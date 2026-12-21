@@ -747,6 +747,17 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜尋驅動器
 
+# src/fmt/satisfactory.rs
+
+Materials your world already holds somewhere can be added to an empty slot of your own inventory or a storage container.
+= 世界中已存在的材料可以新增到你的物品欄或儲存箱的空欄位。
+
+Pick an item from the list.
+= 請從清單中選擇物品。
+
+Game screen: the items in your inventory and every storage container (counts up to the stack size, materials added to empty slots, Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2
+= 遊戲畫面：你的物品欄和每個儲存箱中的物品（數量可至堆疊上限、向空欄位新增材料、製作材料最大化）、次元倉庫、已解鎖的里程碑、MAM 研究、替代配方、AWESOME 商店購買項，以及已拾取的能量蛞蝓。支援 Update 6 到 1.2 的存檔
+
 # src/game_ui/sotf.rs
 
 Bring back {0}
@@ -38203,9 +38214,6 @@ Material
 
 Stack size
 = 堆疊上限
-
-Game screen: the items in your inventory and every storage container (counts up to the stack size, with Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2; checked on public saves
-= 遊戲畫面：物品欄和每個儲物箱中的物品（數量可設到堆疊上限，支援「製作材料拉滿」）、維度倉庫、已解鎖的里程碑、MAM 研究、替代配方和 AWESOME 商店購買，以及拾取的能量蛞蝓。支援 Update 6 到 1.2 的存檔；已用公開存檔檢查
 
 # Kingdom Come: Deliverance II
 Melee weapons
