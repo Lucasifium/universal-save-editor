@@ -231,7 +231,10 @@ impl<'a> Reader<'a> {
                 if n < 0 || n as usize > self.d.len() {
                     return Err("Bad list length".into());
                 }
-                let mut v = Vec::with_capacity(n as usize);
+                if depth > 200 {
+                    return Err("Nested too deep".into());
+                }
+                let mut v = Vec::with_capacity((n as usize).min(1024));
                 for _ in 0..n {
                     v.push(self.value(depth + 1)?);
                 }

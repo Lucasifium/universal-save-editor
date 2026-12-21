@@ -49,7 +49,8 @@ impl Frame {
 pub fn open(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
     match d {
         [b'1', b'0', b't', b'c', ..] => ten_tons(d),
-        [b'<', b'?', b'x', b'm', b'l', ..] if d.last() == Some(&0) => {
+        // One or two closing NULs are a terminator, not a block of a fixed size.
+        [b'<', b'?', b'x', b'm', b'l', ..] if d.ends_with(&[0; 16]) => {
             let end = text_end(d);
             Some((Frame::PaddedXml(d.len()), d[..end].to_vec()))
         }
@@ -156,7 +157,7 @@ fn ten_tons(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
     let seg = c[..c.len().min(256)].windows(8).position(|w| w == b"SEGMENT\0")?;
     let text = seg + 20;
     let n = at(&c, seg + 16)?;
-    if c.get(seg + 12..seg + 16)? != XML_TAG || at(&c, seg + 8)? != n + 4 || !c.get(text + n..)?.starts_with(b"SEGMENT_END\0") {
+    if c.get(seg + 12..seg + 16)? != XML_TAG || at(&c, seg + 8)? != n.checked_add(4)? || !c.get(text.checked_add(n)?..)?.starts_with(b"SEGMENT_END\0") {
         return None;
     }
     let xml = c[text..text + n].to_vec();
