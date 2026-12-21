@@ -41783,8 +41783,39 @@ These are the game's own variable names; values inside characters or other objec
 
 # RPG Maker and Ren'Py
 
-Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
-= Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, zaszyfrowane) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · GameMaker · KiriKiri · WOLF RPG Editor · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+= Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, zaszyfrowane) · GameMaker · KiriKiri · WOLF RPG Editor · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
 
 Ren'Py persistent data
 = Wspólne dane Ren'Py
+
+# src/game_ui/story.rs
+
+at the passage {0}
+= fragment: {0}
+
+in the script {0}
+= skrypt: {0}
+
+# src/games.rs
+
+<game>-<date>.save, exported from the game's Saves menu
+= <game>-<date>.save, wyeksportowany z menu zapisów w grze
+
+Game screen: the story's variables (numbers, on/off flags and texts) and what the game's own parts keep, with a filter; the file every save shares also unlocks the gallery and the endings
+= Ekran gry: zmienne opowieści (liczby, przełączniki i teksty) oraz dane własnych części gry, z filtrem; plik wspólny dla wszystkich zapisów odblokowuje też galerię i zakończenia
+
+Game screen: the story's variables as they are at the moment you saved (numbers, on/off flags, texts and lists), with money and the like up front and a filter. Works on saves exported to disk from the game's own menu
+= Ekran gry: zmienne opowieści z chwili zapisu (liczby, przełączniki, teksty i listy), z pieniędzmi i podobnymi na wierzchu oraz filtrem. Dla zapisów wyeksportowanych na dysk z menu gry
+
+Game screen: the story's variables in every save slot (numbers, on/off flags, texts and lists), and the variables all slots share, with a button for the gallery and the endings
+= Ekran gry: zmienne opowieści w każdym slocie zapisu (liczby, przełączniki, teksty i listy) oraz zmienne wspólne dla wszystkich slotów, z przyciskiem galerii i zakończeń
+
+the game's own folder
+= folder samej gry
+
+Naninovel
+= Naninovel
+
+Twine
+= Twine

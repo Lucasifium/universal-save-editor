@@ -76,7 +76,7 @@ const HAND: &[Game] = &[
     Game::EldenRing, Game::DarkSouls3, Game::DarkSouls2, Game::DarkSouls1, Game::Sekiro, Game::Terraria, Game::TerrariaWorld, Game::Pokemon,
     Game::InfiniteFusion, Game::Essentials, Game::Bethesda, Game::Hades, Game::Stardew, Game::Minecraft, Game::MinecraftBedrock, Game::Balatro, Game::BalatroMeta, Game::HollowKnight, Game::SlayTheSpire,
     Game::RpgMaker, Game::Onimusha, Game::Paradox, Game::RimWorld, Game::Subnautica, Game::OxygenNotIncluded, Game::GreenHell, Game::ReSlot,
-    Game::Hogwarts, Game::RenPy, Game::MassEffect, Game::Xcom, Game::Xcom2, Game::Civ6, Game::Diablo2, Game::Diablo2Stash, Game::Pathfinder, Game::Ff7,
+    Game::Hogwarts, Game::RenPy, Game::SugarCube, Game::Tyrano, Game::Naninovel, Game::MassEffect, Game::Xcom, Game::Xcom2, Game::Civ6, Game::Diablo2, Game::Diablo2Stash, Game::Pathfinder, Game::Ff7,
     Game::Ff7Remake, Game::HogwartsDb, Game::Ff9, Game::DyingLight2, Game::DyingLight, Game::Witcher3, Game::Cyberpunk, Game::Kenshi,
     Game::KenshiSquad, Game::Palworld, Game::PalworldWorld, Game::P3r, Game::P4g, Game::Ffx2, Game::P5r, Game::P5s, Game::Ffx, Game::Metro, Game::Yakuza0, Game::YakuzaDe,
     Game::Kiwami, Game::Ffxv, Game::DeathStranding2, Game::DeathStranding1, Game::Andromeda, Game::Gow2018, Game::GowRagnarok, Game::Cairn,
@@ -96,7 +96,7 @@ fn listed(g: Game) -> bool {
     match g {
         EldenRing | DarkSouls3 | DarkSouls2 | DarkSouls1 | Sekiro | Terraria | TerrariaWorld | Pokemon | InfiniteFusion | Essentials | Bethesda | Hades | Stardew
         | Minecraft | MinecraftBedrock | Balatro | BalatroMeta | HollowKnight | SlayTheSpire | RpgMaker | Onimusha | Paradox | RimWorld | Subnautica | OxygenNotIncluded | GreenHell
-        | ReSlot | Hogwarts | RenPy | MassEffect | Xcom | Xcom2 | Civ6 | Diablo2 | Diablo2Stash | Pathfinder | Ff7 | Ff7Remake | HogwartsDb | Ff9 | DyingLight2
+        | ReSlot | Hogwarts | RenPy | SugarCube | Tyrano | Naninovel | MassEffect | Xcom | Xcom2 | Civ6 | Diablo2 | Diablo2Stash | Pathfinder | Ff7 | Ff7Remake | HogwartsDb | Ff9 | DyingLight2
         | DyingLight | Witcher3 | Cyberpunk | Kenshi | KenshiSquad | Palworld | PalworldWorld | P3r | P4g | Ffx2 | P5r | P5s | Ffx | Metro | Yakuza0 | YakuzaDe | Kiwami
         | Ffxv | DeathStranding2 | DeathStranding1 | Andromeda | Gow2018 | GowRagnarok | Cairn | Borderlands | Borderlands3 | Wonderlands
         | TruckSim | X4 | Mgsv | TotalWar | GrimDawn | TitanQuest | Torchlight2 | Fallout12 | DeusEx | Kotor | Nwn | Infinity | DragonAge
@@ -404,6 +404,15 @@ fn seed(g: Game) -> Value {
         Game::RpgMaker => json!({"actors": {"_data": {"@a": [null, {"_name": "Hero", "_level": 5, "_hp": 100, "_mp": 20}]}}, "party": {"_actors": {"@a": [1]}, "_gold": 100}}),
         Game::Onimusha => json!({"Slots": {"Data": [{"_Data": {"_ResourceData": {"PlayTime": 100}}, "Subtitle": "Chapter 1\tCastle"}]}}),
         Game::RenPy => json!({"Variables": {"money": 10, "name": "Player", "love": 3, "met_captain": true, "bag": ["Rope", "Lamp"], "scores": [3, 5]}}),
+        Game::SugarCube => json!({"id": "a-story", "state": {"index": 1, "delta": [
+            {"title": "Start", "variables": {"gold": 120, "name": "Player", "hasKey": false, "bag": {"rope": 1}, "marks": [1, 2]}},
+            {"title": [2, "Forest"], "variables": {"gold": [2, 95]}}
+        ]}}),
+        Game::Tyrano => json!({"data": [{"title": "Day 1", "save_date": "2025/1/1", "stat": {"f": {"money": 1250, "name": "Player", "hasKey": true, "bag": {"rope": 3}}}}, {"title": "", "stat": {"f": {"money": 40}}}]}),
+        Game::Naninovel => json!({"objectJsonMap": {
+            "keys": ["Naninovel.CustomVariableManager+GameState, Elringus.Naninovel.Runtime", "Game.InventoryService+State, Assembly-CSharp"],
+            "values": [{"LocalVariables": [{"name": "coins", "value": {"type": 1, "stringValue": "", "numericValue": 50, "booleanValue": false}}, {"name": "met_captain", "value": {"type": 2, "stringValue": "", "numericValue": 0, "booleanValue": true}}]}, {"items": {"potion": 3}}]
+        }, "playbackSpot": {"scriptPath": "Chapter1"}}),
         Game::HogwartsDb => json!({
             "MiscDataDynamic": [{"DataOwner": "ExperienceManager", "DataName": "ExperiencePoints", "DataValue": "100"}, {"DataOwner": "Player0", "DataName": "PerkPoints", "DataValue": "2"}],
             "InventoryDynamic": [{"CharacterID": "Player0", "HolderID": "ResourceInventory", "ItemID": "Knuts", "Count": 500}]
