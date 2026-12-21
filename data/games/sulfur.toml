@@ -1,0 +1,27 @@
+name = "SULFUR"
+tab = "Supplies"
+accent = [210, 110, 60]
+markers = ["/WORLD_RESOURCES/resourceEntries", "/WORLD_RESOURCES_STASH", "/HARDCORE_DEAD"]
+subtitle = '''Sulfur_SaveSlot_1.sss from AppData\LocalLow\Perfect Random\Sulfur. SulfCoins and every kind of ammo you carry, plus the hardcore and cheat flags. Close the game first.'''
+tiles = [
+    ["SulfCoins", "/WORLD_RESOURCES/resourceEntries/=?id=9/amount"],
+]
+
+[[sections]]
+title = "Supplies"
+rows = [
+    ["SulfCoins", "/WORLD_RESOURCES/resourceEntries/=?id=9/amount"],
+    ["9mm ammo", "/WORLD_RESOURCES/resourceEntries/=?id=1/amount"],
+    ["12 gauge shells", "/WORLD_RESOURCES/resourceEntries/=?id=2/amount"],
+    [".50 BMG ammo", "/WORLD_RESOURCES/resourceEntries/=?id=3/amount"],
+    ["5.56 ammo", "/WORLD_RESOURCES/resourceEntries/=?id=4/amount"],
+    ["7.62 ammo", "/WORLD_RESOURCES/resourceEntries/=?id=5/amount"],
+    ["Energy cells", "/WORLD_RESOURCES/resourceEntries/=?id=6/amount"],
+]
+
+[[sections]]
+title = "Run"
+rows = [
+    ["Hardcore run is over", "/HARDCORE_DEAD"],
+    ["Cheats were used", "/CHEATS_ENABLED"],
+]

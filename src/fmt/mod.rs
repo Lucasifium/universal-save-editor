@@ -349,6 +349,11 @@ pub mod zelda_lttp;
 pub mod alphaprotocol;
 pub mod isaac;
 pub mod wukong;
+pub mod zero_company;
+pub mod uprops;
+pub mod samson;
+pub mod olden_era;
+pub mod nine_kings;
 pub mod ysf;
 pub mod gust;
 pub mod ryza;
@@ -1877,6 +1882,16 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if gears_tactics::looks(d) {
         if let Ok(t) = gears_tactics::parse(d) {
+            return Some(t);
+        }
+    }
+    if zero_company::looks(d) {
+        if let Ok(t) = zero_company::parse(d) {
+            return Some(t);
+        }
+    }
+    if samson::looks(d) {
+        if let Ok(t) = samson::parse(d) {
             return Some(t);
         }
     }

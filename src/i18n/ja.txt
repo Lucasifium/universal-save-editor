@@ -747,6 +747,227 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# data/games (2025 and 2026 games)
+
+HUB_Root_<date>.sav or an Autosave_….sav from %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames. Credits, Intel, the Den's limits, each operator's unspent focus points, bonds, spare gear and influence in every zone. In the gear lists, 1 means you own the item and 0 that it was used or sold. Close the game first.
+= %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames の HUB_Root_<日付>.sav または Autosave_….sav。クレジット、情報、拠点の上限、各隊員の未使用フォーカスポイント、絆、予備の装備、各ゾーンの影響力を編集できます。装備の一覧では、1 は所持、0 は使用済みまたは売却済みを表します。先にゲームを終了してください。
+
+Facility upgrade resource
+= 施設強化用資源
+
+Roster capacity
+= 隊員の上限
+
+Field tasks per cycle
+= 1 サイクルの現地任務数
+
+Field tasks left this cycle
+= 今サイクルの残り現地任務
+
+Black Market refresh cost
+= 闇市の更新費用
+
+Zone influence
+= ゾーンの影響力
+
+Operators
+= 隊員
+
+Unspent focus points
+= 未使用のフォーカスポイント
+
+Focus points spent
+= 使用済みフォーカスポイント
+
+Bonds
+= 絆
+
+Level (-4 to 4)
+= レベル (-4 ～ 4)
+
+Cross-trainings available
+= 利用できる合同訓練
+
+Utility items
+= ユーティリティアイテム
+
+Weapon modifications
+= 武器改造パーツ
+
+SaveGame.sav (or SaveGame_Checkpoint_StartOfDay.sav) from %LOCALAPPDATA%\Samson\Saved\SaveGames. Money, debt, skill points, painkillers, health and adrenaline. The skill branches and collectibles are shown only. Close the game first.
+= %LOCALAPPDATA%\Samson\Saved\SaveGames の SaveGame.sav (または SaveGame_Checkpoint_StartOfDay.sav)。所持金、借金、スキルポイント、鎮痛剤、体力、アドレナリンを編集できます。スキルの系統と収集品は表示のみです。先にゲームを終了してください。
+
+Samson
+= サムソン
+
+Debt
+= 借金
+
+Painkillers
+= 鎮痛剤
+
+Adrenaline
+= アドレナリン
+
+Instinct
+= 本能
+
+Aggression
+= 攻撃性
+
+Collectibles found
+= 見つけた収集品
+
+Combat magazines
+= 格闘雑誌
+
+Car magazines
+= 自動車雑誌
+
+Sandwich boards
+= サンドイッチボード
+
+quicksave.saveskirmish (or another .saveskirmish) from a folder in AppData\LocalLow\Unfrozen\HeroesOldenEra\users\<Steam id>\saves\singleplayer. Every side's resources, and the movement, mana, experience and army of side 1's heroes. Side 1 is the first row of Resources. Large maps take a few seconds to open. Close the game first.
+= AppData\LocalLow\Unfrozen\HeroesOldenEra\users\<Steam ID>\saves\singleplayer のフォルダーにある quicksave.saveskirmish (またはほかの .saveskirmish)。全陣営の資源と、陣営 1 の英雄の移動力、マナ、経験値、軍隊を編集できます。陣営 1 は資源の最初の行です。大きなマップは開くのに数秒かかります。先にゲームを終了してください。
+
+Alchemical dust
+= 錬金術の粉
+
+Side 1's heroes
+= 陣営 1 の英雄
+
+Side 1's armies
+= 陣営 1 の軍隊
+
+9KingsSettings.json from AppData\LocalLow\SadSocket\9Kings. The experience of every king, which kings and challenges are unlocked, and the extra game modes. Level 99 takes 727,850 experience. Close the game first.
+= AppData\LocalLow\SadSocket\9Kings の 9KingsSettings.json。各王の経験値、解放済みの王とチャレンジ、追加のゲームモードを編集できます。レベル 99 には 727,850 の経験値が必要です。先にゲームを終了してください。
+
+Kings
+= 王
+
+Runs won
+= クリアした回数
+
+Game modes
+= ゲームモード
+
+Quest mode unlocked
+= クエストモード解放済み
+
+Multiplayer unlocked
+= マルチプレイ解放済み
+
+Perfect wins
+= 完全勝利
+
+Profile_1.survival from AppData\LocalLow\Pine Creek Games\Winter Burrow. Skill points, money, friendships, and how many of each item you carry or keep in chests. Close the game first.
+= AppData\LocalLow\Pine Creek Games\Winter Burrow の Profile_1.survival。スキルポイント、お金、友好度、持ち物とチェストの各アイテムの数を編集できます。先にゲームを終了してください。
+
+Burrow
+= 巣穴
+
+Your mouse
+= あなたのネズミ
+
+Challenge mode
+= チャレンジモード
+
+Friendship level
+= 友好度レベル
+
+Chests and storage
+= チェストと保管場所
+
+Sulfur_SaveSlot_1.sss from AppData\LocalLow\Perfect Random\Sulfur. SulfCoins and every kind of ammo you carry, plus the hardcore and cheat flags. Close the game first.
+= AppData\LocalLow\Perfect Random\Sulfur の Sulfur_SaveSlot_1.sss。SulfCoins と所持している各種弾薬、ハードコアとチートの記録を編集できます。先にゲームを終了してください。
+
+Hardcore run is over
+= ハードコアのプレイが終了している
+
+Cheats were used
+= チート使用済み
+
+Close the game first. The load menu keeps showing the old amounts until the game saves again.
+= 先にゲームを終了してください。ロード画面には、ゲームが次に保存するまで古い値が表示されます。
+
+Close the game first. Gear an operator is wearing is left out of the lists.
+= 先にゲームを終了してください。隊員が装備しているものは一覧に含まれません。
+
+Game screen: credits, Intel, roster and field task limits, operators' focus points, bonds, spare gear and the influence in every zone
+= ゲーム画面: クレジット、情報、隊員と現地任務の上限、隊員のフォーカスポイント、絆、予備の装備、各ゾーンの影響力
+
+Game screen: money, debt, skill points, painkillers, health and adrenaline
+= ゲーム画面: 所持金、借金、スキルポイント、鎮痛剤、体力、アドレナリン
+
+Game screen: every side's resources, and the movement, mana, experience and armies of side 1's heroes
+= ゲーム画面: 全陣営の資源と、陣営 1 の英雄の移動力、マナ、経験値、軍隊
+
+Game screen: each king's experience, the unlocked kings and challenges, and the extra game modes
+= ゲーム画面: 各王の経験値、解放済みの王とチャレンジ、追加のゲームモード
+
+Game screen: skill points, money, friendships and the items in the backpack and chests
+= ゲーム画面: スキルポイント、お金、友好度、バックパックとチェストのアイテム
+
+Game screen: SulfCoins, every kind of ammo carried, and the hardcore and cheat flags
+= ゲーム画面: SulfCoins、所持している各種弾薬、ハードコアとチートの記録
+
+9mm ammo
+= 9mm 弾
+
+12 gauge shells
+= 12 ゲージ散弾
+
+.50 BMG ammo
+= .50 BMG 弾
+
+5.56 ammo
+= 5.56 弾
+
+7.62 ammo
+= 7.62 弾
+
+Energy cells
+= エネルギーセル
+
+SulfCoins
+= SulfCoins
+
+Zone Aurek
+= ゾーン Aurek
+
+Zone Besh
+= ゾーン Besh
+
+Zone Cresh
+= ゾーン Cresh
+
+Zone Dorn
+= ゾーン Dorn
+
+Zone Esk
+= ゾーン Esk
+
+Zone Forn
+= ゾーン Forn
+
+Zone Grek
+= ゾーン Grek
+
+Zone Herf
+= ゾーン Herf
+
+Zone Isk
+= ゾーン Isk
+
+Zone Jenth
+= ゾーン Jenth
+
+Zone Krill
+= ゾーン Krill
+
+Zone Leth
+= ゾーン Leth
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).

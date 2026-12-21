@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Star Wars: Zero Company: new screen for credits, Intel, focus points, bonds, spare gear and zone influence.
+- Samson: A Tyndalston Story: new screen for money, debt, skill points, painkillers, health and adrenaline.
+- Heroes of Might and Magic: Olden Era: new screen for every side's resources and the heroes' movement, mana, experience and armies.
+- 9 Kings: new screen for each king's experience and the unlocked kings and challenges.
+- Winter Burrow: new screen for skill points, money, friendships and items.
+- SULFUR: new screen for SulfCoins and ammo.
+
 ## 0.9.15
 
 > S.T.A.L.K.E.R., Fallout 1 and 2, XCOM 2 and Gran Turismo edits

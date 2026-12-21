@@ -747,6 +747,227 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# data/games (2025 and 2026 games)
+
+HUB_Root_<date>.sav or an Autosave_….sav from %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames. Credits, Intel, the Den's limits, each operator's unspent focus points, bonds, spare gear and influence in every zone. In the gear lists, 1 means you own the item and 0 that it was used or sold. Close the game first.
+= %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames의 HUB_Root_<날짜>.sav 또는 Autosave_….sav. 크레딧, 정보, 기지 한도, 각 대원의 남은 집중 포인트, 유대, 남는 장비, 구역별 영향력을 편집합니다. 장비 목록에서 1은 보유, 0은 사용했거나 판매했음을 뜻합니다. 게임을 종료하세요.
+
+Facility upgrade resource
+= 시설 강화 자원
+
+Roster capacity
+= 대원 수용 한도
+
+Field tasks per cycle
+= 주기당 현장 임무
+
+Field tasks left this cycle
+= 이번 주기에 남은 현장 임무
+
+Black Market refresh cost
+= 암시장 새로고침 비용
+
+Zone influence
+= 구역 영향력
+
+Operators
+= 대원
+
+Unspent focus points
+= 남은 집중 포인트
+
+Focus points spent
+= 사용한 집중 포인트
+
+Bonds
+= 유대
+
+Level (-4 to 4)
+= 레벨 (-4~4)
+
+Cross-trainings available
+= 가능한 합동 훈련
+
+Utility items
+= 보조 아이템
+
+Weapon modifications
+= 무기 개조 부품
+
+SaveGame.sav (or SaveGame_Checkpoint_StartOfDay.sav) from %LOCALAPPDATA%\Samson\Saved\SaveGames. Money, debt, skill points, painkillers, health and adrenaline. The skill branches and collectibles are shown only. Close the game first.
+= %LOCALAPPDATA%\Samson\Saved\SaveGames의 SaveGame.sav(또는 SaveGame_Checkpoint_StartOfDay.sav). 돈, 빚, 스킬 포인트, 진통제, 체력, 아드레날린을 편집합니다. 스킬 분야와 수집품은 표시만 됩니다. 게임을 종료하세요.
+
+Samson
+= 샘슨
+
+Debt
+= 빚
+
+Painkillers
+= 진통제
+
+Adrenaline
+= 아드레날린
+
+Instinct
+= 본능
+
+Aggression
+= 공격성
+
+Collectibles found
+= 찾은 수집품
+
+Combat magazines
+= 격투 잡지
+
+Car magazines
+= 자동차 잡지
+
+Sandwich boards
+= 샌드위치 광고판
+
+quicksave.saveskirmish (or another .saveskirmish) from a folder in AppData\LocalLow\Unfrozen\HeroesOldenEra\users\<Steam id>\saves\singleplayer. Every side's resources, and the movement, mana, experience and army of side 1's heroes. Side 1 is the first row of Resources. Large maps take a few seconds to open. Close the game first.
+= AppData\LocalLow\Unfrozen\HeroesOldenEra\users\<Steam ID>\saves\singleplayer 안 폴더의 quicksave.saveskirmish(또는 다른 .saveskirmish). 모든 진영의 자원과 진영 1 영웅의 이동력, 마나, 경험치, 군대를 편집합니다. 진영 1은 자원의 첫 번째 줄입니다. 큰 지도는 여는 데 몇 초 걸립니다. 게임을 종료하세요.
+
+Alchemical dust
+= 연금술 가루
+
+Side 1's heroes
+= 진영 1의 영웅
+
+Side 1's armies
+= 진영 1의 군대
+
+9KingsSettings.json from AppData\LocalLow\SadSocket\9Kings. The experience of every king, which kings and challenges are unlocked, and the extra game modes. Level 99 takes 727,850 experience. Close the game first.
+= AppData\LocalLow\SadSocket\9Kings의 9KingsSettings.json. 각 왕의 경험치, 잠금 해제된 왕과 도전 과제, 추가 게임 모드를 편집합니다. 레벨 99에는 경험치 727,850이 필요합니다. 게임을 종료하세요.
+
+Kings
+= 왕
+
+Runs won
+= 승리한 판
+
+Game modes
+= 게임 모드
+
+Quest mode unlocked
+= 퀘스트 모드 잠금 해제
+
+Multiplayer unlocked
+= 멀티플레이 잠금 해제
+
+Perfect wins
+= 완벽한 승리
+
+Profile_1.survival from AppData\LocalLow\Pine Creek Games\Winter Burrow. Skill points, money, friendships, and how many of each item you carry or keep in chests. Close the game first.
+= AppData\LocalLow\Pine Creek Games\Winter Burrow의 Profile_1.survival. 스킬 포인트, 돈, 우정, 들고 있거나 상자에 넣어 둔 각 아이템의 개수를 편집합니다. 게임을 종료하세요.
+
+Burrow
+= 굴
+
+Your mouse
+= 내 생쥐
+
+Challenge mode
+= 도전 모드
+
+Friendship level
+= 우정 레벨
+
+Chests and storage
+= 상자와 보관함
+
+Sulfur_SaveSlot_1.sss from AppData\LocalLow\Perfect Random\Sulfur. SulfCoins and every kind of ammo you carry, plus the hardcore and cheat flags. Close the game first.
+= AppData\LocalLow\Perfect Random\Sulfur의 Sulfur_SaveSlot_1.sss. SulfCoins와 가지고 있는 모든 탄약, 하드코어 및 치트 표시를 편집합니다. 게임을 종료하세요.
+
+Hardcore run is over
+= 하드코어 플레이 종료됨
+
+Cheats were used
+= 치트 사용됨
+
+Close the game first. The load menu keeps showing the old amounts until the game saves again.
+= 게임을 종료하세요. 불러오기 메뉴에는 게임이 다시 저장할 때까지 이전 값이 표시됩니다.
+
+Close the game first. Gear an operator is wearing is left out of the lists.
+= 게임을 종료하세요. 대원이 착용한 장비는 목록에 나오지 않습니다.
+
+Game screen: credits, Intel, roster and field task limits, operators' focus points, bonds, spare gear and the influence in every zone
+= 게임 화면: 크레딧, 정보, 대원과 현장 임무 한도, 대원의 집중 포인트, 유대, 남는 장비, 구역별 영향력
+
+Game screen: money, debt, skill points, painkillers, health and adrenaline
+= 게임 화면: 돈, 빚, 스킬 포인트, 진통제, 체력, 아드레날린
+
+Game screen: every side's resources, and the movement, mana, experience and armies of side 1's heroes
+= 게임 화면: 모든 진영의 자원과 진영 1 영웅의 이동력, 마나, 경험치, 군대
+
+Game screen: each king's experience, the unlocked kings and challenges, and the extra game modes
+= 게임 화면: 각 왕의 경험치, 잠금 해제된 왕과 도전 과제, 추가 게임 모드
+
+Game screen: skill points, money, friendships and the items in the backpack and chests
+= 게임 화면: 스킬 포인트, 돈, 우정, 배낭과 상자의 아이템
+
+Game screen: SulfCoins, every kind of ammo carried, and the hardcore and cheat flags
+= 게임 화면: SulfCoins, 가지고 있는 모든 탄약, 하드코어 및 치트 표시
+
+9mm ammo
+= 9mm 탄약
+
+12 gauge shells
+= 12게이지 산탄
+
+.50 BMG ammo
+= .50 BMG 탄약
+
+5.56 ammo
+= 5.56 탄약
+
+7.62 ammo
+= 7.62 탄약
+
+Energy cells
+= 에너지 셀
+
+SulfCoins
+= SulfCoins
+
+Zone Aurek
+= Aurek 구역
+
+Zone Besh
+= Besh 구역
+
+Zone Cresh
+= Cresh 구역
+
+Zone Dorn
+= Dorn 구역
+
+Zone Esk
+= Esk 구역
+
+Zone Forn
+= Forn 구역
+
+Zone Grek
+= Grek 구역
+
+Zone Herf
+= Herf 구역
+
+Zone Isk
+= Isk 구역
+
+Zone Jenth
+= Jenth 구역
+
+Zone Krill
+= Krill 구역
+
+Zone Leth
+= Leth 구역
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).

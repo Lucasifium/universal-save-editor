@@ -747,6 +747,227 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# data/games (2025 and 2026 games)
+
+HUB_Root_<date>.sav or an Autosave_….sav from %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames. Credits, Intel, the Den's limits, each operator's unspent focus points, bonds, spare gear and influence in every zone. In the gear lists, 1 means you own the item and 0 that it was used or sold. Close the game first.
+= HUB_Root_<дата>.sav или Autosave_….sav из %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames. Кредиты, разведданные, лимиты базы, свободные очки концентрации каждого бойца, узы, свободное снаряжение и влияние в каждой зоне. В списках снаряжения 1 означает, что предмет есть, а 0 — что он использован или продан. Сначала закройте игру.
+
+Facility upgrade resource
+= Ресурс для улучшения построек
+
+Roster capacity
+= Вместимость отряда
+
+Field tasks per cycle
+= Полевых заданий за цикл
+
+Field tasks left this cycle
+= Осталось полевых заданий в цикле
+
+Black Market refresh cost
+= Цена обновления чёрного рынка
+
+Zone influence
+= Влияние в зонах
+
+Operators
+= Бойцы
+
+Unspent focus points
+= Свободные очки концентрации
+
+Focus points spent
+= Потраченные очки концентрации
+
+Bonds
+= Узы
+
+Level (-4 to 4)
+= Уровень (от -4 до 4)
+
+Cross-trainings available
+= Доступные совместные тренировки
+
+Utility items
+= Вспомогательные предметы
+
+Weapon modifications
+= Модификации оружия
+
+SaveGame.sav (or SaveGame_Checkpoint_StartOfDay.sav) from %LOCALAPPDATA%\Samson\Saved\SaveGames. Money, debt, skill points, painkillers, health and adrenaline. The skill branches and collectibles are shown only. Close the game first.
+= SaveGame.sav (или SaveGame_Checkpoint_StartOfDay.sav) из %LOCALAPPDATA%\Samson\Saved\SaveGames. Деньги, долг, очки навыков, обезболивающие, здоровье и адреналин. Ветки навыков и предметы коллекции только показываются. Сначала закройте игру.
+
+Samson
+= Самсон
+
+Debt
+= Долг
+
+Painkillers
+= Обезболивающие
+
+Adrenaline
+= Адреналин
+
+Instinct
+= Инстинкт
+
+Aggression
+= Агрессия
+
+Collectibles found
+= Найденные предметы коллекции
+
+Combat magazines
+= Журналы о боях
+
+Car magazines
+= Журналы об автомобилях
+
+Sandwich boards
+= Рекламные щиты
+
+quicksave.saveskirmish (or another .saveskirmish) from a folder in AppData\LocalLow\Unfrozen\HeroesOldenEra\users\<Steam id>\saves\singleplayer. Every side's resources, and the movement, mana, experience and army of side 1's heroes. Side 1 is the first row of Resources. Large maps take a few seconds to open. Close the game first.
+= quicksave.saveskirmish (или другой .saveskirmish) из папки в AppData\LocalLow\Unfrozen\HeroesOldenEra\users\<Steam ID>\saves\singleplayer. Ресурсы каждой стороны, а также запас хода, мана, опыт и армия героев стороны 1. Сторона 1 — первая строка ресурсов. Большие карты открываются несколько секунд. Сначала закройте игру.
+
+Alchemical dust
+= Алхимическая пыль
+
+Side 1's heroes
+= Герои стороны 1
+
+Side 1's armies
+= Армии стороны 1
+
+9KingsSettings.json from AppData\LocalLow\SadSocket\9Kings. The experience of every king, which kings and challenges are unlocked, and the extra game modes. Level 99 takes 727,850 experience. Close the game first.
+= 9KingsSettings.json из AppData\LocalLow\SadSocket\9Kings. Опыт каждого короля, открытые короли и испытания и дополнительные режимы игры. Для уровня 99 нужно 727 850 опыта. Сначала закройте игру.
+
+Kings
+= Короли
+
+Runs won
+= Выигранные забеги
+
+Game modes
+= Режимы игры
+
+Quest mode unlocked
+= Режим заданий открыт
+
+Multiplayer unlocked
+= Мультиплеер открыт
+
+Perfect wins
+= Идеальные победы
+
+Profile_1.survival from AppData\LocalLow\Pine Creek Games\Winter Burrow. Skill points, money, friendships, and how many of each item you carry or keep in chests. Close the game first.
+= Profile_1.survival из AppData\LocalLow\Pine Creek Games\Winter Burrow. Очки навыков, деньги, дружба и количество каждого предмета с собой и в сундуках. Сначала закройте игру.
+
+Burrow
+= Нора
+
+Your mouse
+= Ваша мышь
+
+Challenge mode
+= Режим испытания
+
+Friendship level
+= Уровень дружбы
+
+Chests and storage
+= Сундуки и хранилища
+
+Sulfur_SaveSlot_1.sss from AppData\LocalLow\Perfect Random\Sulfur. SulfCoins and every kind of ammo you carry, plus the hardcore and cheat flags. Close the game first.
+= Sulfur_SaveSlot_1.sss из AppData\LocalLow\Perfect Random\Sulfur. SulfCoins и все виды патронов с собой, а также отметки хардкора и читов. Сначала закройте игру.
+
+Hardcore run is over
+= Хардкорный забег окончен
+
+Cheats were used
+= Использовались читы
+
+Close the game first. The load menu keeps showing the old amounts until the game saves again.
+= Сначала закройте игру. Меню загрузки показывает старые значения, пока игра не сохранится снова.
+
+Close the game first. Gear an operator is wearing is left out of the lists.
+= Сначала закройте игру. Снаряжение, надетое на бойцов, в списки не входит.
+
+Game screen: credits, Intel, roster and field task limits, operators' focus points, bonds, spare gear and the influence in every zone
+= Экран игры: кредиты, разведданные, лимиты отряда и полевых заданий, очки концентрации бойцов, узы, свободное снаряжение и влияние в каждой зоне
+
+Game screen: money, debt, skill points, painkillers, health and adrenaline
+= Экран игры: деньги, долг, очки навыков, обезболивающие, здоровье и адреналин
+
+Game screen: every side's resources, and the movement, mana, experience and armies of side 1's heroes
+= Экран игры: ресурсы каждой стороны, а также запас хода, мана, опыт и армии героев стороны 1
+
+Game screen: each king's experience, the unlocked kings and challenges, and the extra game modes
+= Экран игры: опыт каждого короля, открытые короли и испытания и дополнительные режимы игры
+
+Game screen: skill points, money, friendships and the items in the backpack and chests
+= Экран игры: очки навыков, деньги, дружба и предметы в рюкзаке и сундуках
+
+Game screen: SulfCoins, every kind of ammo carried, and the hardcore and cheat flags
+= Экран игры: SulfCoins, все виды патронов с собой и отметки хардкора и читов
+
+9mm ammo
+= Патроны 9 мм
+
+12 gauge shells
+= Патроны 12 калибра
+
+.50 BMG ammo
+= Патроны .50 BMG
+
+5.56 ammo
+= Патроны 5.56
+
+7.62 ammo
+= Патроны 7.62
+
+Energy cells
+= Энергоячейки
+
+SulfCoins
+= SulfCoins
+
+Zone Aurek
+= Зона Aurek
+
+Zone Besh
+= Зона Besh
+
+Zone Cresh
+= Зона Cresh
+
+Zone Dorn
+= Зона Dorn
+
+Zone Esk
+= Зона Esk
+
+Zone Forn
+= Зона Forn
+
+Zone Grek
+= Зона Grek
+
+Zone Herf
+= Зона Herf
+
+Zone Isk
+= Зона Isk
+
+Zone Jenth
+= Зона Jenth
+
+Zone Krill
+= Зона Krill
+
+Zone Leth
+= Зона Leth
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).

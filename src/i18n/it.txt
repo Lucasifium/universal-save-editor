@@ -747,6 +747,227 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Cerca di nuovo nei dischi
 
+# data/games (2025 and 2026 games)
+
+HUB_Root_<date>.sav or an Autosave_….sav from %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames. Credits, Intel, the Den's limits, each operator's unspent focus points, bonds, spare gear and influence in every zone. In the gear lists, 1 means you own the item and 0 that it was used or sold. Close the game first.
+= HUB_Root_<data>.sav o un Autosave_….sav da %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames. Crediti, informazioni, i limiti del Den, i punti concentrazione non spesi di ogni agente, legami, equipaggiamento libero e influenza in ogni zona. Negli elenchi dell'equipaggiamento, 1 significa che possiedi l'oggetto e 0 che è stato usato o venduto. Chiudi prima il gioco.
+
+Facility upgrade resource
+= Risorsa per potenziare le strutture
+
+Roster capacity
+= Capienza della squadra
+
+Field tasks per cycle
+= Incarichi sul campo per ciclo
+
+Field tasks left this cycle
+= Incarichi sul campo rimasti in questo ciclo
+
+Black Market refresh cost
+= Costo di aggiornamento del mercato nero
+
+Zone influence
+= Influenza nelle zone
+
+Operators
+= Agenti
+
+Unspent focus points
+= Punti concentrazione non spesi
+
+Focus points spent
+= Punti concentrazione spesi
+
+Bonds
+= Legami
+
+Level (-4 to 4)
+= Livello (da -4 a 4)
+
+Cross-trainings available
+= Addestramenti incrociati disponibili
+
+Utility items
+= Oggetti di supporto
+
+Weapon modifications
+= Modifiche per armi
+
+SaveGame.sav (or SaveGame_Checkpoint_StartOfDay.sav) from %LOCALAPPDATA%\Samson\Saved\SaveGames. Money, debt, skill points, painkillers, health and adrenaline. The skill branches and collectibles are shown only. Close the game first.
+= SaveGame.sav (o SaveGame_Checkpoint_StartOfDay.sav) da %LOCALAPPDATA%\Samson\Saved\SaveGames. Denaro, debito, punti abilità, antidolorifici, salute e adrenalina. I rami delle abilità e i collezionabili sono solo mostrati. Chiudi prima il gioco.
+
+Samson
+= Samson
+
+Debt
+= Debito
+
+Painkillers
+= Antidolorifici
+
+Adrenaline
+= Adrenalina
+
+Instinct
+= Istinto
+
+Aggression
+= Aggressività
+
+Collectibles found
+= Collezionabili trovati
+
+Combat magazines
+= Riviste di combattimento
+
+Car magazines
+= Riviste di auto
+
+Sandwich boards
+= Cartelloni pubblicitari
+
+quicksave.saveskirmish (or another .saveskirmish) from a folder in AppData\LocalLow\Unfrozen\HeroesOldenEra\users\<Steam id>\saves\singleplayer. Every side's resources, and the movement, mana, experience and army of side 1's heroes. Side 1 is the first row of Resources. Large maps take a few seconds to open. Close the game first.
+= quicksave.saveskirmish (o un altro .saveskirmish) da una cartella in AppData\LocalLow\Unfrozen\HeroesOldenEra\users\<ID Steam>\saves\singleplayer. Le risorse di ogni fazione e movimento, mana, esperienza ed esercito degli eroi della fazione 1. La fazione 1 è la prima riga delle risorse. Le mappe grandi impiegano qualche secondo ad aprirsi. Chiudi prima il gioco.
+
+Alchemical dust
+= Polvere alchemica
+
+Side 1's heroes
+= Eroi della fazione 1
+
+Side 1's armies
+= Eserciti della fazione 1
+
+9KingsSettings.json from AppData\LocalLow\SadSocket\9Kings. The experience of every king, which kings and challenges are unlocked, and the extra game modes. Level 99 takes 727,850 experience. Close the game first.
+= 9KingsSettings.json da AppData\LocalLow\SadSocket\9Kings. L'esperienza di ogni re, quali re e sfide sono sbloccati e le modalità di gioco aggiuntive. Il livello 99 richiede 727.850 punti esperienza. Chiudi prima il gioco.
+
+Kings
+= Re
+
+Runs won
+= Partite vinte
+
+Game modes
+= Modalità di gioco
+
+Quest mode unlocked
+= Modalità missioni sbloccata
+
+Multiplayer unlocked
+= Multigiocatore sbloccato
+
+Perfect wins
+= Vittorie perfette
+
+Profile_1.survival from AppData\LocalLow\Pine Creek Games\Winter Burrow. Skill points, money, friendships, and how many of each item you carry or keep in chests. Close the game first.
+= Profile_1.survival da AppData\LocalLow\Pine Creek Games\Winter Burrow. Punti abilità, denaro, amicizie e quantità di ogni oggetto che porti o tieni nei forzieri. Chiudi prima il gioco.
+
+Burrow
+= Tana
+
+Your mouse
+= Il tuo topo
+
+Challenge mode
+= Modalità sfida
+
+Friendship level
+= Livello di amicizia
+
+Chests and storage
+= Forzieri e depositi
+
+Sulfur_SaveSlot_1.sss from AppData\LocalLow\Perfect Random\Sulfur. SulfCoins and every kind of ammo you carry, plus the hardcore and cheat flags. Close the game first.
+= Sulfur_SaveSlot_1.sss da AppData\LocalLow\Perfect Random\Sulfur. SulfCoin e ogni tipo di munizione che porti, più i contrassegni di hardcore e trucchi. Chiudi prima il gioco.
+
+Hardcore run is over
+= La partita hardcore è finita
+
+Cheats were used
+= Sono stati usati trucchi
+
+Close the game first. The load menu keeps showing the old amounts until the game saves again.
+= Chiudi prima il gioco. Il menu di caricamento mostra i vecchi valori finché il gioco non salva di nuovo.
+
+Close the game first. Gear an operator is wearing is left out of the lists.
+= Chiudi prima il gioco. L'equipaggiamento indossato da un agente non compare negli elenchi.
+
+Game screen: credits, Intel, roster and field task limits, operators' focus points, bonds, spare gear and the influence in every zone
+= Schermata del gioco: crediti, informazioni, limiti di squadra e incarichi, punti concentrazione degli agenti, legami, equipaggiamento libero e influenza in ogni zona
+
+Game screen: money, debt, skill points, painkillers, health and adrenaline
+= Schermata del gioco: denaro, debito, punti abilità, antidolorifici, salute e adrenalina
+
+Game screen: every side's resources, and the movement, mana, experience and armies of side 1's heroes
+= Schermata del gioco: le risorse di ogni fazione e movimento, mana, esperienza ed eserciti degli eroi della fazione 1
+
+Game screen: each king's experience, the unlocked kings and challenges, and the extra game modes
+= Schermata del gioco: l'esperienza di ogni re, i re e le sfide sbloccati e le modalità di gioco aggiuntive
+
+Game screen: skill points, money, friendships and the items in the backpack and chests
+= Schermata del gioco: punti abilità, denaro, amicizie e gli oggetti nello zaino e nei forzieri
+
+Game screen: SulfCoins, every kind of ammo carried, and the hardcore and cheat flags
+= Schermata del gioco: SulfCoin, ogni tipo di munizione e i contrassegni di hardcore e trucchi
+
+9mm ammo
+= Munizioni 9 mm
+
+12 gauge shells
+= Cartucce calibro 12
+
+.50 BMG ammo
+= Munizioni .50 BMG
+
+5.56 ammo
+= Munizioni 5.56
+
+7.62 ammo
+= Munizioni 7.62
+
+Energy cells
+= Celle energetiche
+
+SulfCoins
+= SulfCoin
+
+Zone Aurek
+= Zona Aurek
+
+Zone Besh
+= Zona Besh
+
+Zone Cresh
+= Zona Cresh
+
+Zone Dorn
+= Zona Dorn
+
+Zone Esk
+= Zona Esk
+
+Zone Forn
+= Zona Forn
+
+Zone Grek
+= Zona Grek
+
+Zone Herf
+= Zona Herf
+
+Zone Isk
+= Zona Isk
+
+Zone Jenth
+= Zona Jenth
+
+Zone Krill
+= Zona Krill
+
+Zone Leth
+= Zona Leth
+
 # src/game_ui/simple/owned.rs
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
