@@ -1,7 +1,7 @@
 //! Project Zomboid survivors: needs, condition, body, skills and traits. See `fmt::zomboid`.
 
 use super::{columns, hero, name_tabs, panel, GameCtx};
-use crate::fmt::zomboid::{clash, traits, xp_for, Trait, LASTING, MARKS, SKILLS, TIMES};
+use crate::fmt::zomboid::{clash, traits, xp_for, Trait, INFECTED, LASTING, MARKS, SKILLS, TIMES};
 use crate::i18n::{tr, tr_any, trf, tx};
 use crate::json_view::pointer_escape;
 use eframe::egui::{Checkbox, Color32, RichText, Ui};
@@ -59,7 +59,9 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         }
     });
     let heal = healing(cx, who);
-    if super::quick_action(ui, tr("Heal fully"), tr("Heals every wound, cures the zombie infection and settles hunger, thirst, tiredness, pain and the other needs."), !heal.is_empty(), tr("Already done.")) {
+    // A crowded server's file comes without its wounds, which Heal fully has to close too.
+    let whole = cx.get(&join("/Wounds", who)).is_some();
+    if whole && super::quick_action(ui, tr("Heal fully"), tr("Heals every wound, cures the zombie infection and settles hunger, thirst, tiredness, pain and the other needs."), !heal.is_empty(), tr("Already done.")) {
         set_all(cx, heal);
     }
     let learn = to_top(cx, who);
@@ -221,7 +223,7 @@ fn healing(cx: &GameCtx, who: &str) -> Vec<(String, Value)> {
 /// What has to change for the wounds of the part at `base` to be gone.
 fn closing(cx: &GameCtx, base: &str) -> Vec<(String, Value)> {
     let marks = MARKS.iter().map(|m| join(base, m)).filter(|p| cx.flag(p)).map(|p| (p, false.into()));
-    let times = TIMES.iter().map(|t| join(base, t)).filter(|p| cx.num(p).is_some_and(|n| n != 0.0)).map(|p| (p, 0.0.into()));
+    let times = TIMES.iter().chain([&INFECTED]).map(|t| join(base, t)).filter(|p| cx.num(p).is_some_and(|n| n != 0.0)).map(|p| (p, 0.0.into()));
     marks.chain(times).collect()
 }
 
@@ -236,6 +238,9 @@ fn body(ui: &mut Ui, cx: &mut GameCtx, who: &str) {
             // cap: 100 is an unhurt part.
             cx.capped_attribute(ui, &parts[i], &join(&health, &parts[i]), 100.0, ACCENT);
         });
+        if cx.get(&wounds).is_none() {
+            return;
+        }
         // A part stays listed until the edit is saved, so a wound can be ticked again.
         let hurt: Vec<&String> = parts.iter().filter(|k| wounded(cx, &join(&wounds, k))).collect();
         ui.add_space(6.0);

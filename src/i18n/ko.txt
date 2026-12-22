@@ -891,6 +891,9 @@ Up to 9,999 in one slot.
 
 # src/game_ui/zomboid.rs
 
+Infected wound
+= 감염된 상처
+
 Tailor
 = 재단사
 

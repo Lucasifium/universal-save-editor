@@ -891,6 +891,9 @@ Up to 9,999 in one slot.
 
 # src/game_ui/zomboid.rs
 
+Infected wound
+= 感染的傷口
+
 Tailor
 = 裁縫
 

@@ -33,14 +33,16 @@ const STATS: [&str; 24] = [
 ];
 
 /// Characters whose wounds are listed, so a crowded server's file stays quick to open.
-const MOST_WOUNDED: usize = 64;
+const MOST_WOUNDED: usize = 300;
 
 /// What a wounded part holds, in the order `walk` notes the offsets: true/false marks, then times.
 pub const MARKS: [&str; 10] =
     [tx("Cut"), tx("Bitten"), tx("Scratched"), tx("Bleeding"), tx("Deep wound"), tx("Zombie infection"), tx("False infection"), tx("Broken glass"), tx("Stitched"), tx("Bullet")];
 pub const TIMES: [&str; 9] = ["Cut time", "Bite time", "Scratch time", "Bleeding time", "Extra pain", "Deep wound time", "Stitch time", "Fracture time", "Burn time"];
+/// An infected wound's level; the game drops the infection when it reads 0.
+pub const INFECTED: &str = "Wound infection";
 /// Wounds that are only a time left to heal.
-pub const LASTING: [(&str, &str); 2] = [(tx("Fracture"), "Fracture time"), (tx("Burn"), "Burn time")];
+pub const LASTING: [(&str, &str); 3] = [(tx("Fracture"), "Fracture time"), (tx("Burn"), "Burn time"), (tx("Infected wound"), INFECTED)];
 
 pub struct Trait {
     pub id: &'static str,
@@ -270,6 +272,8 @@ struct Part {
     health: usize,
     marks: [usize; MARKS.len()],
     times: [usize; TIMES.len()],
+    /// How far an infected wound (not the zombie infection) has come, if there is one.
+    infected: Option<usize>,
     /// The cut's time is kept twice.
     cut_again: usize,
 }
@@ -357,8 +361,10 @@ fn walk(d: &[u8], ver: i32) -> Option<Walk> {
         if flags[3] {
             r.skip(4)?; // bandage life
         }
+        let mut infected = None;
         if r.flag()? {
-            r.skip(4)?; // wound infection level
+            infected = Some(r.at);
+            r.skip(4)?;
         }
         let times = r.at; // cut, bite, scratch, bleeding, alcohol, extra pain, deep wound
         r.skip(7 * 4)?;
@@ -383,6 +389,7 @@ fn walk(d: &[u8], ver: i32) -> Option<Walk> {
             health,
             marks: [first, first + 1, first + 2, first + 4, first + 5, first + 7, first + 6, glass, glass + 2, bullet],
             times: [times, times + 4, times + 8, times + 12, times + 20, times + 24, stitch, fracture, burn],
+            infected,
             cut_again: r.at,
         });
         r.skip(12)?;
@@ -779,6 +786,9 @@ fn build(d: &[u8]) -> Option<TreeDoc> {
                 b.ranged(&["Wounds", &who, part, name], o + at, Kind::F32, 0, 999_999)?;
             }
             b.mirror(&["Wounds", &who, part, TIMES[0]], o + p.cut_again);
+            if let Some(at) = p.infected {
+                b.ranged(&["Wounds", &who, part, INFECTED], o + at, Kind::F32, 0, 999_999)?;
+            }
         }
         b.ranged(&["Infection", &who, "Began at (hours, -1 for never)"], o + w.infection, Kind::F32, -1, 999_999)?;
         b.ranged(&["Infection", &who, "Lasts (hours, -1 for never)"], o + w.infection + 4, Kind::F32, -1, 999_999)?;
@@ -788,7 +798,10 @@ fn build(d: &[u8]) -> Option<TreeDoc> {
             perks.extend(SKILLS.iter().filter(|s| !w.perks.iter().any(|p| p.0 == s.id)).map(|s| (s.id, None, None)));
         }
         for (id, level, xp) in perks {
-            let name = SKILLS.iter().find(|s| s.id == id).map_or_else(|| skill_name(id), |s| s.name.to_string());
+            // A mod's skill named like one of the game's is shown by its whole id.
+            let own = skill_name(id);
+            let taken = SKILLS.iter().any(|s| s.name == own || s.id == own) || w.perks.iter().filter(|p| skill_name(&p.0) == own).count() > 1;
+            let name = SKILLS.iter().find(|s| s.id == id).map_or_else(|| if taken { id.to_string() } else { own }, |s| s.name.to_string());
             for (what, at, kind, most) in [("Level", level, Kind::I32, 10), ("XP", xp, Kind::F32, 999_999)] {
                 let path = ["Skills", who.as_str(), name.as_str(), what];
                 match at {
