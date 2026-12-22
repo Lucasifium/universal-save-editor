@@ -1314,7 +1314,7 @@ pub(super) const ROGUE_TRADER: Spec = Spec {
     kind: None,
     markers: &["/player/Scrap/m_Value", "/player/ProfitFactor", "/party"],
     subtitle: "",
-    tiles: &[("Scrap", "/player/Scrap/m_Value"), ("Profit Factor", "/player/ProfitFactor/InitialValue"), ("Navigator's insight", "/player/WarpTravelState/NavigatorResource")],
+    tiles: &[("Scrap", "/player/Scrap/m_Value"), ("Base Profit Factor", "/player/ProfitFactor/InitialValue"), ("Navigator's insight", "/player/WarpTravelState/NavigatorResource")],
     sections: &[Section {
         title: "Difficulty",
         rows: &[

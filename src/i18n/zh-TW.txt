@@ -14043,8 +14043,8 @@ Profile.dat next to CaveStory+.exe: up to three save slots. Equipment, items and
 Profile.dat of the freeware release: one save.
 = 免費版的 Profile.dat：一個存檔。
 
-Profit Factor
-= 利潤係數
+Base Profit Factor
+= Profit Factor 基礎值
 
 Profit quota
 = 利潤配額

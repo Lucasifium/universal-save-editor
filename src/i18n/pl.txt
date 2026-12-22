@@ -14061,8 +14061,8 @@ Profile.dat next to CaveStory+.exe: up to three save slots. Equipment, items and
 Profile.dat of the freeware release: one save.
 = Profile.dat z wersji freeware: jeden zapis.
 
-Profit Factor
-= Profit Factor
+Base Profit Factor
+= Bazowy Profit Factor
 
 Profit quota
 = Plan zysku
