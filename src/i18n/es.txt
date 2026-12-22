@@ -3472,9 +3472,6 @@ Class perks
 Clip capacity
 = Capacidad del cargador
 
-Close the game first. Items and weapons are left as they are.
-= Cierra primero el juego. Los objetos y las armas se dejan como están.
-
 Close the game first. Items are listed by their game id; quality is shown as Q1 to Q6. Only the amounts are edited.
 = Cierra primero el juego. Los objetos se listan por su id del juego; la calidad se muestra como Q1 a Q6. Solo se editan las cantidades.
 
@@ -4362,9 +4359,6 @@ SPD
 
 Safehouse storage
 = Almacén del refugio
-
-Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the Enhanced edition keeps them under Borderlands GOTY Enhanced\\WillowGame\\SaveData): level, experience, skill points, money, skill levels and ammunition. Items and weapons are left as they are.
-= Save0001.sav y los demás de Documents\My Games\Borderlands\SaveData (la edición Enhanced los guarda en Borderlands GOTY Enhanced\WillowGame\SaveData): nivel, experiencia, puntos de habilidad, dinero, niveles de habilidad y munición. Los objetos y las armas se dejan como están.
 
 Sebastian
 = Sebastian
@@ -28802,9 +28796,6 @@ Game screen: level, experience, fame, gold, unspent points, the four stats, heal
 Game screen: level, experience, money, crystal points, perk points, health, mana, rage and every kind of ammunition; weapons and upgrades are in the Tree. Each .bin is a zip whose text is opened and packed again for you. Checked on a public save
 = Pantalla del juego: nivel, experiencia, dinero, puntos de cristal, puntos de ventaja, salud, maná, furia y cada tipo de munición; las armas y mejoras están en el Árbol. Cada .bin es un zip cuyo texto se abre y se vuelve a empaquetar por usted. Comprobado con una partida pública
 
-Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Items and weapons are left as they are. Checked on public saves
-= Pantalla del juego: nivel, experiencia, puntos de habilidad, dinero, niveles de habilidad y munición de cada partida de personaje. Los objetos y las armas se dejan como están. Comprobado con partidas públicas
-
 Game screen: level, hit points, skill points and difficulty, and the level and quantity of every carried item, consumable and pet item. The Unreal save holds the character as JSON text, which is opened and written back as that string. Checked on a public save
 = Pantalla del juego: nivel, puntos de golpe, puntos de habilidad y dificultad, y el nivel y la cantidad de cada objeto que lleva, consumible y objeto de mascota. La partida de Unreal guarda al personaje como texto JSON, que se abre y se escribe de nuevo como esa cadena. Comprobado con una partida pública
 
@@ -43117,3 +43108,10 @@ Naninovel
 
 Twine
 = Twine
+
+# Borderlands (2009)
+Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the Enhanced edition keeps them under Borderlands GOTY Enhanced\\WillowGame\\SaveData): level, experience, skill points, money, skill levels and ammunition. Every weapon, shield, grenade mod and class mod is listed with its item level.
+= Save0001.sav y los demás de Documents\My Games\Borderlands\SaveData (la edición Enhanced los guarda en Borderlands GOTY Enhanced\WillowGame\SaveData): nivel, experiencia, puntos de habilidad, dinero, niveles de habilidad y munición. Cada arma, escudo, modificador de granada y modificador de clase aparece con su nivel de objeto.
+
+Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Every weapon, shield, grenade mod and class mod is listed with its item level
+= Pantalla del juego: nivel, experiencia, puntos de habilidad, dinero, niveles de habilidad y munición de cada partida de personaje. Cada arma, escudo, modificador de granada y modificador de clase aparece con su nivel de objeto

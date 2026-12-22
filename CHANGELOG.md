@@ -79,6 +79,7 @@
 - Mass Effect 3: pick the upgrades of every power at ranks 4, 5 and 6, for Shepard and the squad.
 - Divinity: Original Sin Enhanced Edition: edit the six attributes and the unspent attribute, ability and talent points.
 - Mass Effect 2 and 3: change Shepard's origin and reputation.
+- Borderlands (2009): change the item level of every weapon, shield, grenade mod and class mod.
 - Grim Dawn: factions, classes and masteries show by name.
 - Deltarune: items, gear, storage and spells are listed by name, including in Chapter 2 and later.
 - Minecraft Java and Bedrock: fill empty slots, swap or remove items, and add or remove enchantments in the inventory, armour slots and ender chest. The player's position, the game rules and a Repair all items button are new too.

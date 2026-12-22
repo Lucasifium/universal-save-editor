@@ -3472,9 +3472,6 @@ Class perks
 Clip capacity
 = Şarjör kapasitesi
 
-Close the game first. Items and weapons are left as they are.
-= Önce oyunu kapatın. Eşyalara ve silahlara dokunulmaz.
-
 Close the game first. Items are listed by their game id; quality is shown as Q1 to Q6. Only the amounts are edited.
 = Önce oyunu kapatın. Eşyalar oyun kimlikleriyle listelenir; kalite Q1’den Q6’ya olarak gösterilir. Yalnızca miktarlar düzenlenir.
 
@@ -4362,9 +4359,6 @@ SPD
 
 Safehouse storage
 = Sığınak deposu
-
-Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the Enhanced edition keeps them under Borderlands GOTY Enhanced\\WillowGame\\SaveData): level, experience, skill points, money, skill levels and ammunition. Items and weapons are left as they are.
-= Documents\My Games\Borderlands\SaveData içindeki Save0001.sav ve diğerleri (Enhanced sürümü bunları Borderlands GOTY Enhanced\WillowGame\SaveData altında tutar): seviye, deneyim, yetenek puanları, para, yetenek seviyeleri ve cephane. Eşyalar ve silahlar olduğu gibi bırakılır.
 
 Sebastian
 = Sebastian
@@ -28791,9 +28785,6 @@ Game screen: level, experience, fame, gold, unspent points, the four stats, heal
 Game screen: level, experience, money, crystal points, perk points, health, mana, rage and every kind of ammunition; weapons and upgrades are in the Tree. Each .bin is a zip whose text is opened and packed again for you. Checked on a public save
 = Oyun ekranı: seviye, deneyim, para, kristal puanları, avantaj puanları, sağlık, mana, öfke ve her tür cephane; silahlar ve yükseltmeler Ağaç'ta. Her .bin, metni sizin için açılan ve yeniden paketlenen bir zip'tir. Herkese açık bir kayıtta denetlendi
 
-Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Items and weapons are left as they are. Checked on public saves
-= Oyun ekranı: her karakter kaydının seviyesi, deneyimi, yetenek puanları, parası, yetenek seviyeleri ve cephanesi. Eşyalar ve silahlar olduğu gibi bırakılır. Herkese açık kayıtlarda denetlendi
-
 Game screen: level, hit points, skill points and difficulty, and the level and quantity of every carried item, consumable and pet item. The Unreal save holds the character as JSON text, which is opened and written back as that string. Checked on a public save
 = Oyun ekranı: seviye, can puanları, yetenek puanları ve zorluk ile taşınan her eşya, tüketilebilir ve evcil hayvan eşyasının seviyesi ve miktarı. Unreal kaydı karakteri JSON metni olarak tutar; bu açılır ve o dize olarak geri yazılır. Herkese açık bir kayıtta denetlendi
 
@@ -42956,3 +42947,10 @@ Naninovel
 
 Twine
 = Twine
+
+# Borderlands (2009)
+Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the Enhanced edition keeps them under Borderlands GOTY Enhanced\\WillowGame\\SaveData): level, experience, skill points, money, skill levels and ammunition. Every weapon, shield, grenade mod and class mod is listed with its item level.
+= Documents\My Games\Borderlands\SaveData içindeki Save0001.sav ve diğerleri (Enhanced sürümü bunları Borderlands GOTY Enhanced\WillowGame\SaveData altında tutar): seviye, deneyim, yetenek puanları, para, yetenek seviyeleri ve cephane. Her silah, kalkan, el bombası modu ve sınıf modu eşya seviyesiyle birlikte listelenir.
+
+Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Every weapon, shield, grenade mod and class mod is listed with its item level
+= Oyun ekranı: her karakter kaydının seviyesi, deneyimi, yetenek puanları, parası, yetenek seviyeleri ve cephanesi. Her silah, kalkan, el bombası modu ve sınıf modu eşya seviyesiyle birlikte listelenir
