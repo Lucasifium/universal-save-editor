@@ -189,6 +189,7 @@ it tries CRC-32, CRC-32C, Adler-32, Fletcher-32, FNV-1a, CRC-16, additive sums, 
 SHA-256 stored at the start or end of the file, over the bytes after it, before it, or the whole
 file. Earlier copies of the file (from *Backups › Quick restore*) weed out chance matches.
 Pick one and it is written again every time you save that file; it shows as zeros while editing.
+CRC-32, MD5 and SHA checksums at the start or end of a file are found when it opens.
 
 **Your own templates** (*Tools › Templates folder*, desktop only): for a game the editor doesn't
 know, write a small JSON file that says how to recognise its saves (size, magic bytes, extension)
@@ -286,6 +287,14 @@ IDs and keys read-only, 0/1 check-constrained columns shown as switches), Python
 line-wrapped), UTF-8 BOM, UTF-16, older code pages (Shift JIS, GBK, Big5, EUC-KR, Windows-1251 and 1252), XOR, Godot compression (FastLZ, zlib, zstd, gzip), Easy Save 3 AES, Godot AES, Terraria AES, Hollow Knight AES,
 FromSoftware BND4 (MD5 + AES), Minecraft region chunks, mGBA PNG save states, Final Fantasy XVI slot pictures (XOR and zlib with the game's own dictionary, read from your installed copy of the game), Supergiant (Adler-32 + LZ4), Stellar Blade's EVAS envelope (CRC-32 written again), Ace Combat 8's packed save data (checksum written again), Prey (2017) (RC4 and zlib chunks, MD5 written again).
 
+**Unknown wrappers** are worked out from the file itself when nothing above fits: compressed data after a
+game's own header (the sizes in the header are updated when the data grows), JSON or XML hidden behind a
+short repeating XOR key, Base64 text after a prefix, and CRC-32, MD5 or SHA checksums at the start or end
+of the file. If the header holds a value the editor can't recalculate, the save opens for reading only.
+
+**Text saves**: JSON, XML, INI, JSON lines, JSON with loose syntax (comments, trailing commas, unquoted
+names), Valve KeyValues, and settings files with one value per line.
+
 **Emulator save states** (mGBA `.ss0`–`.ss9`) open as emulator memory in the hex view with value search; GB and GBA `.sav`/`.srm` files of games without a screen open the same way.
 
 **Anything else** opens in the hex editor with value search and named offsets.
@@ -297,7 +306,11 @@ Encrypted saves: *Tools › Decrypt with password* (Easy Save 3, Godot). Archive
 
 *Tools › Compare with another save* lists every value that differs between the open save and
 another one (e.g. before and after you earned gold), with how much each number changed, a filter box,
-**Copy as text**, and a one-click **Use theirs**.
+**Copy as text**, and a one-click **Use theirs**. It can show only the numbers that are higher or
+lower in the other save. Saves in the hex view are compared too, with the bytes that differ shown as numbers.
+
+In the *Values* tab, the search box also takes numbers: `=250` lists every value that is 250, `>100`,
+`<5` and `10..20` list a range, and `gold >100` looks only at values with *gold* in the name.
 
 ## Languages
 
@@ -400,13 +413,16 @@ compression, encryption and checksums.
   *Unknown starting value* when you can't see the number (a health bar, a hidden counter). Then
   change it in-game, save, and *Refine*: keep what is now a given value, what changed, stayed the
   same, increased, decreased, or went up or down by a given amount. *Aligned* tests only offsets
-  that are a multiple of the value size, which is how most games store numbers.
+  that are a multiple of the value size, which is how most games store numbers. *Any number* looks for
+  whole numbers and decimals of every size at once. *Refine with another save…* narrows the results
+  with a second file, such as an older save or another slot, so you don't have to play in between.
 - **Find a value, step by step**: the hex view opens with a short guide (search for a number you
   see in the game, change it in the game and refine, name it, change it) that follows where you
   are. *Refine by itself each time the game saves* watches the file and refines as soon as the
   game writes it again, so you can keep playing (desktop).
 - **Binary saves**: use *Value search* to find a value, click the result, then give it a name under
-  *Named values*. Names are stored in `<save>.labels.json` and come back next time. *Use for every
+  *Named values*. Names are stored in `<save>.labels.json` and come back next time. Another save of
+  the same game gets them as well if it has the same size; if not, the editor asks first. *Use for every
   save…* turns your names into a template, so every save of that game opens with those values
   listed by name; *Export…* and *Import…* share names with other players (a template's fields
   import too).

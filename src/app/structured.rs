@@ -87,6 +87,7 @@ impl App {
                 let hint = if self.tab == Tab::Tree { tr("Filter the tree by name or value  (Ctrl+F)") } else { tr("Search names or values  (Ctrl+F)") };
                 let r = ui.add(TextEdit::singleline(&mut self.search).id(id).hint_text(hint).desired_width(w));
                 let r = widgets::named(r, egui::WidgetType::TextEdit, hint);
+                let r = if self.tab == Tab::Values { r.on_hover_text(tr("Part of a name or a value. For numbers: =250 finds exactly 250, >100 and <5 more or less, 10..20 a range. Put a name in front to look only there: gold >100")) } else { r };
                 if r.changed() {
                     self.search_typed_at = ui.input(|i| i.time);
                 }
@@ -453,6 +454,7 @@ impl App {
                         } else {
                             ui.label(trf("Nothing matches \u{201C}{0}\u{201D}.", &[&self.search.trim()]));
                             ui.weak(tr("Try part of a name (\u{201C}gold\u{201D}) or a current value (\u{201C}1500\u{201D})."));
+                            ui.weak(tr("Don't know the name? Tools \u{203A} Compare with another save lists what changed between an older save and this one."));
                             if !self.settings.show_advanced {
                                 ui.weak(tr("Rarely needed values are hidden \u{2014} turn on Rarely needed to search them too."));
                             }

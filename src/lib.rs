@@ -50,6 +50,7 @@ mod oodle;
 mod parity;
 mod pickle;
 mod pins;
+mod hexnames;
 mod par;
 mod platform;
 mod pointers;
