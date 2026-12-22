@@ -1,9 +1,10 @@
 //! Euro Truck Simulator 2 and American Truck Simulator (`game.sii`): money, experience,
-//! skills and the trucks' fuel and wear.
+//! skills, the trucks' fuel and wear, garages and visited cities.
 
 use crate::i18n::{tr, trf};
-use super::{hero, panel, GameCtx};
-use eframe::egui::{Color32, Ui};
+use super::{columns, hero, panel, GameCtx};
+use crate::fmt::trucks::{CITIES, GARAGES};
+use eframe::egui::{Checkbox, Color32, TextEdit, Ui};
 use serde_json::{json, Value};
 
 const ACCENT: Color32 = Color32::from_rgb(232, 142, 36);
@@ -111,6 +112,16 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         cx.tile(ui, "Experience", &xp, ACCENT);
         cx.tile(ui, "Loan limit", "/bank/loan_limit", ACCENT);
     });
+    let sections: Vec<&str> = [GARAGES, CITIES].into_iter().filter(|s| cx.get(&format!("/{s}")).is_some()).collect();
+    if !sections.is_empty() {
+        let mut names = vec![tr("Driver and trucks").to_string()];
+        names.extend(sections.iter().map(|&s| if s == GARAGES { tr("Garages").to_string() } else { tr("Cities").to_string() }));
+        match super::pages(ui, "truck_tab", &names) {
+            0 => {}
+            n if sections[n - 1] == GARAGES => return garages(ui, cx),
+            _ => return cities(ui, cx),
+        }
+    }
     if cx.get(&format!("{driver}/long_dist")).is_some() {
         panel(ui, "Skills", |ui| {
             for (name, key, max) in SKILLS {
@@ -168,7 +179,67 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("Vehicle units are named by their id in the Tree. Wear and fuel are fractions (0 = new, 1 = worn out; fuel 1 = full)."));
         });
     }
-    ui.weak(tr("The save is written back in the form it came in: packed, binary or text."));
+    ui.weak(tr("A packed save is written as plain text, which the game opens just the same."));
+}
+
+/// The cities of a section by name, and the ones the filter box keeps.
+fn listed(ui: &mut Ui, cx: &GameCtx, section: &str) -> (Vec<(String, String)>, String) {
+    let mut all: Vec<(String, String)> = cx.get(&format!("/{section}")).and_then(Value::as_object).map(|m| m.keys().map(|k| (model_name(k), format!("/{}/{}", esc(section), esc(k)))).collect()).unwrap_or_default();
+    all.sort();
+    let id = ui.id().with((section, "filter"));
+    let mut q = ui.data(|d| d.get_temp::<String>(id)).unwrap_or_default();
+    ui.horizontal(|ui| {
+        ui.label(tr("Filter:"));
+        ui.add(TextEdit::singleline(&mut q).hint_text(tr("Type to filter\u{2026}")).desired_width(220.0));
+    });
+    ui.data_mut(|d| d.insert_temp(id, q.clone()));
+    (all, q.to_lowercase())
+}
+
+fn garages(ui: &mut Ui, cx: &mut GameCtx) {
+    panel(ui, "Garages", |ui| {
+        let (all, q) = listed(ui, cx, GARAGES);
+        let small: Vec<&String> = all.iter().map(|(_, p)| p).filter(|p| cx.text(p).is_some_and(|s| s != "Large")).collect();
+        if super::quick_action(ui, tr("Own every garage"), tr("Buys every garage on the map and makes each one large, for free."), !small.is_empty(), tr("Already done.")) {
+            small.iter().for_each(|p| cx.set(p, "Large".into()));
+        }
+        ui.weak(tr("A tiny garage has room for one truck and driver, a small one for three and a large one for five. A garage can only be sold or made smaller when the places it loses are empty."));
+        ui.add_space(4.0);
+        let shown: Vec<&(String, String)> = all.iter().filter(|(n, _)| n.to_lowercase().contains(&q)).collect();
+        if shown.is_empty() {
+            ui.weak(tr("No city matches."));
+        }
+        columns(ui, 300.0, shown.len(), |ui, i| {
+            let (name, p) = shown[i];
+            ui.horizontal(|ui| {
+                cx.editor_named(ui, p, 130.0, name);
+                ui.label(name); // i18n-ok: already translated
+            });
+        });
+    });
+}
+
+fn cities(ui: &mut Ui, cx: &mut GameCtx) {
+    panel(ui, "Cities", |ui| {
+        let (all, q) = listed(ui, cx, CITIES);
+        let left: Vec<&String> = all.iter().map(|(_, p)| p).filter(|p| !cx.flag(p)).collect();
+        if super::quick_action(ui, tr("Visit every city"), tr("Marks every city with a company or garage as visited, as if you had driven there."), !left.is_empty(), tr("Already done.")) {
+            left.iter().for_each(|p| cx.set(p, true.into()));
+        }
+        ui.weak(trf("{0} of {1} visited. Cities the save already lists as visited are greyed out and stay visited, so there is nothing to untick there.", &[&(all.len() - left.len()), &all.len()]));
+        ui.add_space(4.0);
+        let shown: Vec<&(String, String)> = all.iter().filter(|(n, _)| n.to_lowercase().contains(&q)).collect();
+        if shown.is_empty() {
+            ui.weak(tr("No city matches."));
+        }
+        columns(ui, 200.0, shown.len(), |ui, i| {
+            let (name, p) = shown[i];
+            let mut on = cx.flag(p);
+            if ui.add_enabled(cx.can_edit(p), Checkbox::new(&mut on, name)).changed() {
+                cx.set(p, on.into());
+            }
+        });
+    });
 }
 
 #[cfg(test)]

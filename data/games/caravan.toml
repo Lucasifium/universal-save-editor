@@ -1,0 +1,28 @@
+name = "Caravan"
+tab = "Caravan"
+accent = [200, 150, 70]
+kind = ".NET BinaryFormatter (PlayerProfile)"
+markers = ["/playerRecord/credits", "/playerRecord/caravan", "/playerRecord/worldRecord/caravans"]
+subtitle = '''PlayerProfile00.sav from AppData\Local\Daedalic Entertainment GmbH\Caravan. Money and the main character's rank, experience, health and stats. Close the game first.'''
+tiles = [["Money", "/playerRecord/credits"]]
+
+[[sections]]
+title = "Caravan"
+rows = [
+    ["Name", "/playerRecord/name"],
+    ["Money", "/playerRecord/credits"],
+]
+
+[[tables]]
+title = "Main character"
+path = "/playerRecord/worldRecord/agents/RuntimeDatabase`1+records/*?AgentRecord+agentSettings~1id=cf19c772d8418d140928948eb10caea2"
+name = ["/AgentRecord+agentNameOverride"]
+cols = [
+    ["Rank", "/attributes/rank"],
+    ["Experience", "/attributes/experience"],
+    ["Health", "/AgentRecord+agentAttributes/health/Stat`1+baseValue"],
+    ["Maximum health", "/AgentRecord+agentAttributes/maxHealth/Stat`1+baseValue"],
+    ["Offense", "/attributes/offense/Stat`1+baseValue"],
+    ["Defense", "/attributes/defense/Stat`1+baseValue"],
+    ["Guile", "/attributes/guile/Stat`1+baseValue"],
+]

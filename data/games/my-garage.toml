@@ -1,0 +1,18 @@
+name = "My Garage"
+tab = "Player"
+accent = [200, 150, 60]
+kind = ".NET BinaryFormatter (Hashtable)"
+markers = ["/^Keys=Money/Values", "/^Keys=GarageYes/Values"]
+subtitle = '''save.dat (one folder per slot) from AppData\LocalLow\Viking\My Garage. Money, your needs and the clock. Close the game first.'''
+tiles = [
+    ["Money", "/^Keys=Money/Values"],
+    ["Day", "/^Keys=day/Values"],
+]
+
+[[sections]]
+title = "Needs"
+rows = [
+    ["Hunger", "/^Keys=Food/Values"],
+    ["Thirst", "/^Keys=Drink/Values"],
+    ["Tiredness", "/^Keys=Sleep/Values"],
+]

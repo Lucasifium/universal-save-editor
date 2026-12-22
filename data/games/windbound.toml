@@ -1,0 +1,12 @@
+name = "Windbound"
+tab = "Kara"
+accent = [50, 140, 170]
+markers = ["/m_UserSlotStates/0/m_UserState/m_PlayerMetaState"]
+subtitle = 'Profile.json from AppData\LocalLow\5 Lives Studios\Windbound\Saves. Sea shards. Close the game first.'
+
+[[tables]]
+title = "Save slots"
+path = "/m_UserSlotStates"
+cols = [
+    ["Sea shards", "/m_UserState/m_PlayerMetaState/m_Currency"],
+]

@@ -1,0 +1,8 @@
+name = "Biped"
+tab = "Coins"
+accent = [240, 170, 70]
+markers = ["/collectData/commintCollect", "/UnlockOutfitList"]
+subtitle = '''SavedGame_202004100318.json from AppData\LocalLow\NExTStudios\Biped. The coins you can spend on outfits. Close the game first.'''
+tiles = [
+    ["Coins", "/collectData/commintCollect/=?type=4/collectCount"],
+]

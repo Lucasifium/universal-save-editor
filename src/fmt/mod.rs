@@ -1,6 +1,7 @@
 //! Structured save formats. Each module turns bytes into an editable `TreeDoc`.
 
 pub mod adventure_creator;
+pub mod alien_shooter;
 pub mod bedrock_db;
 pub mod balatro_cards;
 pub mod brotato_names;
@@ -21,6 +22,7 @@ pub mod borderlands3;
 pub mod bsii;
 pub mod dat1;
 pub mod sii;
+pub mod trucks;
 mod timespinner;
 pub mod totalwar;
 pub mod mgsv;
@@ -472,7 +474,9 @@ pub mod wukong;
 pub mod zero_company;
 pub mod uprops;
 pub mod samson;
+pub mod rama;
 pub mod the_ascent;
+pub mod mafia_toc;
 pub mod olden_era;
 pub mod nine_kings;
 pub mod ysf;
@@ -480,7 +484,30 @@ pub mod gust;
 pub mod ryza;
 pub mod disgaea;
 pub mod xenoverse2;
+pub mod megadimension;
 pub mod neptunia;
+pub mod tropico4;
+pub mod spans;
+pub mod hotline2;
+pub mod brutal_legend;
+pub mod bards_tale;
+pub mod overlord;
+pub mod freedom_force;
+pub mod transistor;
+pub mod double_dragon_neon;
+pub mod chernobylite;
+pub mod depth_hunter2;
+pub mod super_luckys_tale;
+pub mod named_values;
+pub mod nine_years_of_shadows;
+pub mod zombotron;
+pub mod styx;
+pub mod headlander;
+pub mod storm;
+pub mod swashbucklers;
+pub mod altar;
+pub mod grimrock2;
+pub mod bloons;
 pub mod wo4;
 pub mod ninokuni;
 pub mod ninokuni2;
@@ -1512,6 +1539,111 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if grimrock2::looks(d) {
+        if let Ok(t) = grimrock2::parse(d) {
+            return Some(t);
+        }
+    }
+    if hotline2::looks(d) {
+        if let Ok(t) = hotline2::parse(d) {
+            return Some(t);
+        }
+    }
+    if transistor::looks(d) {
+        if let Ok(t) = transistor::parse(d) {
+            return Some(t);
+        }
+    }
+    if double_dragon_neon::looks(d) {
+        if let Ok(t) = double_dragon_neon::parse(d) {
+            return Some(t);
+        }
+    }
+    if chernobylite::looks(d) {
+        if let Ok(t) = chernobylite::parse(d) {
+            return Some(t);
+        }
+    }
+    if depth_hunter2::looks(d) {
+        if let Ok(t) = depth_hunter2::parse(d) {
+            return Some(t);
+        }
+    }
+    if super_luckys_tale::looks(d) {
+        if let Ok(t) = super_luckys_tale::parse(d) {
+            return Some(t);
+        }
+    }
+    if nine_years_of_shadows::looks(d) {
+        if let Ok(t) = nine_years_of_shadows::parse(d) {
+            return Some(t);
+        }
+    }
+    if zombotron::looks(d) {
+        if let Ok(t) = zombotron::parse(d) {
+            return Some(t);
+        }
+    }
+    if styx::looks(d) {
+        if let Ok(t) = styx::parse(d) {
+            return Some(t);
+        }
+    }
+    if headlander::looks(d) {
+        if let Ok(t) = headlander::parse(d) {
+            return Some(t);
+        }
+    }
+    if storm::looks(d) {
+        if let Ok(t) = storm::parse(d) {
+            return Some(t);
+        }
+    }
+    if swashbucklers::looks(d) {
+        if let Ok(t) = swashbucklers::parse(d) {
+            return Some(t);
+        }
+    }
+    if altar::looks(d) {
+        if let Ok(t) = altar::parse(d) {
+            return Some(t);
+        }
+    }
+    if named_values::looks(d) {
+        if let Ok(t) = named_values::parse(d) {
+            return Some(t);
+        }
+    }
+    if brutal_legend::looks(d) {
+        if let Ok(t) = brutal_legend::parse(d) {
+            return Some(t);
+        }
+    }
+    if bards_tale::looks(d) {
+        if let Ok(t) = bards_tale::parse(d) {
+            return Some(t);
+        }
+    }
+    if overlord::looks(d) {
+        if let Ok(t) = overlord::parse(d) {
+            return Some(t);
+        }
+    }
+    if freedom_force::looks(d) {
+        if let Ok(t) = freedom_force::parse(d) {
+            return Some(t);
+        }
+    }
+    if tropico4::looks(d) {
+        if let Ok(t) = tropico4::parse(d) {
+            return Some(t);
+        }
+    }
+    if megadimension::looks(d) {
+        if let Ok(t) = megadimension::parse(d) {
+            return Some(t);
+        }
+    }
     if neptunia::looks(d) {
         if let Ok(t) = neptunia::parse(d) {
             return Some(t);
@@ -2246,8 +2378,18 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if rama::looks(d) {
+        if let Ok(t) = rama::parse(d) {
+            return Some(t);
+        }
+    }
     if the_ascent::looks(d) {
         if let Ok(t) = the_ascent::parse(d) {
+            return Some(t);
+        }
+    }
+    if mafia_toc::looks(d) {
+        if let Some(t) = mafia_toc::parse(d) {
             return Some(t);
         }
     }

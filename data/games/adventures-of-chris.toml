@@ -1,0 +1,20 @@
+name = "The Adventures of Chris"
+tab = "Chris"
+accent = [240, 170, 60]
+kind = "XML"
+markers = ["/gameData/@maxBalloons", "/gameData/@cookies"]
+subtitle = '''save1v2.aoc (one file per slot) from AppData\LocalLow\Guin Entertainment LLC\Adventures of Chris. Health, balloons, magic and cookies. Close the game first.'''
+tiles = [
+    ["Health", "/gameData/@health"],
+    ["Balloons", "/gameData/@balloons"],
+    ["Magic", "/gameData/@mp"],
+    ["Cookies", "/gameData/@cookies"],
+]
+
+[[sections]]
+title = "Maximums"
+rows = [
+    ["Maximum health", "/gameData/@maxHealth"],
+    ["Maximum balloons", "/gameData/@maxBalloons"],
+    ["Maximum magic", "/gameData/@maxMp"],
+]
