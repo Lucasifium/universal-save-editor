@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- New look: dark navy panels with gold headings, square corners and the Nunito Sans typeface. The light theme follows the same style.
 - Painkiller, Weird West, Lionheart, Dark Sector and Forgive Me Father: new screens.
 - Might and Magic VI and VIII, Little Big Adventure 2, The Sinking City, Terminator: Resistance, Gun and Tony Hawk's American Wasteland: new screens.
 - AMID EVIL, Sacred 2: Fallen Angel and Space Siege: new screens.
