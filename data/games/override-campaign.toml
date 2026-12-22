@@ -1,0 +1,20 @@
+name = "Override: Mech City Brawl (campaign)"
+tab = "Campaign"
+accent = [230, 110, 50]
+kind = "Unreal Engine save (CampaignSaveGame_C)"
+markers = ["/Research Points", "/Completed Researches"]
+subtitle = '''story.sav from %LOCALAPPDATA%\Override\Saved\SaveGames. Research points and the rank of each finished research. Close the game first.'''
+tiles = [
+    ["Research points", "/Research Points"],
+    ["Day", "/Current Day"],
+]
+
+[[sections]]
+title = "Research"
+rows = [
+    ["Health", "/Completed Researches/=?Class_9_3D8B370447CF4DAD9FE48986F6988796=~1Game~1Data~1Research~1HP.HP/Rank_6_53E9AAD4424A674F49658BB641143B04"],
+    ["Speed", "/Completed Researches/=?Class_9_3D8B370447CF4DAD9FE48986F6988796=~1Game~1Data~1Research~1MoveSpeed.MoveSpeed/Rank_6_53E9AAD4424A674F49658BB641143B04"],
+    ["Stamina", "/Completed Researches/=?Class_9_3D8B370447CF4DAD9FE48986F6988796=~1Game~1Data~1Research~1Stamina.Stamina/Rank_6_53E9AAD4424A674F49658BB641143B04"],
+    ["Melee", "/Completed Researches/=?Class_9_3D8B370447CF4DAD9FE48986F6988796=~1Game~1Data~1Research~1Melee.Melee/Rank_6_53E9AAD4424A674F49658BB641143B04"],
+    ["Skill", "/Completed Researches/=?Class_9_3D8B370447CF4DAD9FE48986F6988796=~1Game~1Data~1Research~1Skill.Skill/Rank_6_53E9AAD4424A674F49658BB641143B04"],
+]

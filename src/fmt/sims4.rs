@@ -18,6 +18,7 @@
 //!   the skill tracker (13) one entry per skill. A need or skill entry is a tuning id (1) and its
 //!   value as a 32-bit float (2).
 //!
+//! - the Sim's species (60): 1 for people, other numbers for pets and horses.
 //! - the Sim's gameplay data (47) keeps the satisfaction points (field 7).
 //! - the save slot (2) holds the gameplay data (8) whose relationship service (13) keeps one
 //!   entry (1) per pair of Sims: their ids (1, 2) and the shared data (3), whose tracks (3) are
@@ -49,6 +50,9 @@ const FRIENDSHIP: u64 = 16650;
 const ROMANCE: u64 = 16651;
 /// Highest satisfaction points the editor writes.
 const MAX_POINTS: u32 = 9_999_999;
+
+/// The species (field 60) of a person; pets and horses have other numbers.
+const HUMAN: u64 = 1;
 
 /// Skill points at which levels 1 to 10 start.
 const LEVELS: [f32; 10] = [0.0, 1540.0, 3700.0, 7300.0, 12580.0, 19780.0, 29920.0, 43360.0, 60460.0, 81580.0];
@@ -362,6 +366,69 @@ fn put_traits(body: &[u8], changed: &HashMap<usize, Vec<u64>>) -> Option<Vec<u8>
     Some(out)
 }
 
+/// The save message with skills added to or, at level 0, taken from each Sim in `learnt` (its index
+/// among the Sims, then skill ids and levels). An entry is only the id and the points, as the game
+/// writes them.
+fn put_skills(body: &[u8], learnt: &HashMap<usize, Vec<(u64, u8)>>) -> Option<Vec<u8>> {
+    let mut out = Vec::with_capacity(body.len() + 1024);
+    let mut k = 0;
+    for f in &fields(body)? {
+        let sim = if f.num == 6 && f.wire == 2 { fields(f.bytes) } else { None };
+        let new = sim.is_some().then(|| learnt.get(&k)).flatten();
+        k += usize::from(sim.is_some());
+        let (Some(sf), Some(new)) = (sim, new) else {
+            encode(f.num, f.wire, f.varint, f.bytes, &mut out);
+            continue;
+        };
+        let mut added = vec![];
+        for &(id, level) in new.iter().filter(|n| n.1 > 0) {
+            let mut e = vec![];
+            encode(1, 0, id, &[], &mut e);
+            encode(2, 5, 0, &LEVELS.get(usize::from(level).checked_sub(1)?)?.to_le_bytes(), &mut e);
+            encode(1, 2, 0, &e, &mut added);
+        }
+        let mut sim_out = vec![];
+        let mut done = false;
+        for x in &sf {
+            if x.num != 30 || x.wire != 2 || done {
+                encode(x.num, x.wire, x.varint, x.bytes, &mut sim_out);
+                continue;
+            }
+            let mut attrs = vec![];
+            for a in &fields(x.bytes)? {
+                // A Sim without any skill has no tracker: it goes where the field order puts it.
+                if !done && a.num > 13 && !added.is_empty() {
+                    encode(13, 2, 0, &added, &mut attrs);
+                    done = true;
+                }
+                if !done && a.num == 13 && a.wire == 2 {
+                    let mut kept = vec![];
+                    for e in &fields(a.bytes)? {
+                        let id = fields(e.bytes).and_then(|f| get(&f, 1).map(|i| i.varint));
+                        if e.num != 1 || !new.iter().any(|n| n.1 == 0 && Some(n.0) == id) {
+                            encode(e.num, e.wire, e.varint, e.bytes, &mut kept);
+                        }
+                    }
+                    encode(13, 2, 0, &[kept, added.clone()].concat(), &mut attrs);
+                    done = true;
+                } else {
+                    encode(a.num, a.wire, a.varint, a.bytes, &mut attrs);
+                }
+            }
+            if !done {
+                encode(13, 2, 0, &added, &mut attrs);
+                done = true;
+            }
+            encode(30, 2, 0, &attrs, &mut sim_out);
+        }
+        if !done {
+            return None;
+        }
+        encode(6, 2, 0, &sim_out, &mut out);
+    }
+    Some(out)
+}
+
 /// The level a skill is at with `points` (1 to 10).
 pub fn level(points: f32) -> u8 {
     LEVELS.iter().filter(|&&t| points >= t).count().max(1) as u8
@@ -543,6 +610,8 @@ struct SimAt {
     careers: Vec<JobAt>,
     /// Satisfaction points (gameplay data, field 7), when the save has them.
     points: Option<u32>,
+    /// A human teen or older with an attributes message: can take skills it doesn't have yet.
+    learns: bool,
 }
 
 /// The `(id, value)` entries of a tracker message (field 1 repeated), with the value's offset.
@@ -583,14 +652,22 @@ fn sim_at(b: &[u8], base: usize) -> Option<SimAt> {
         ..Default::default()
     };
     let Some(a) = fs.iter().find(|f| f.num == 30 && f.wire == 2) else { return Some(s) };
+    s.learns = trait_age(s.age) && get(&fs, 60).is_some_and(|f| f.wire == 0 && f.varint == HUMAN);
     let abase = base + a.at;
+    let mut seen = false;
     for t in fields(a.bytes).unwrap_or_default() {
         if t.wire != 2 {
             continue;
         }
         match t.num {
             2 => s.needs = spots(t.bytes, abase + t.at, |id| NEEDS.iter().any(|n| n.0 == id)),
-            13 => s.skills = spots(t.bytes, abase + t.at, |_| true),
+            13 => {
+                // Skills are added only to one list of entries that all read as skills.
+                s.learns &= !std::mem::replace(&mut seen, true);
+                s.skills = spots(t.bytes, abase + t.at, |_| true);
+                let ids: HashSet<u64> = s.skills.iter().map(|k| k.id).collect();
+                s.learns &= fields(t.bytes).is_some_and(|e| e.len() == ids.len());
+            }
             10 => {
                 for f in fields(t.bytes).unwrap_or_default().iter().filter(|f| f.num == 1) {
                     match f.wire {
@@ -735,11 +812,17 @@ fn flat_of(body: &[u8]) -> Option<Vec<u8>> {
             out.extend(n.id.to_le_bytes());
             out.extend(n.value.to_le_bytes());
         }
-        out.extend((s.skills.len() as u16).to_le_bytes());
+        // After the skills the Sim has, those it could learn, at level 0.
+        let new: Vec<u64> = SKILLS.iter().map(|k| k.0).filter(|id| s.learns && s.skills.iter().all(|k| k.id != *id)).collect();
+        out.extend(((s.skills.len() + new.len()) as u16).to_le_bytes());
         for k in &s.skills {
             out.extend(k.id.to_le_bytes());
             out.extend(k.value.to_le_bytes());
             out.push(level(k.value));
+        }
+        for id in new {
+            out.extend(id.to_le_bytes());
+            out.extend([0; 5]);
         }
         out.extend((s.traits.len() as u16).to_le_bytes());
         for t in &s.traits {
@@ -1006,9 +1089,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 }
             }
             let mut other = vec![];
+            // A Sim that can learn has every skill in its list, those it doesn't have at level 0.
+            let learns = SKILLS.iter().all(|k| s.skills.iter().any(|x| x.0 == k.0));
             for &(id, p, l) in &s.skills {
                 if let Some((name, max)) = name_of(SKILLS, id) {
-                    b.ranged(&[&base[..], &["Skills", name]].concat(), l, Kind::U8, 1, max as i64);
+                    b.ranged(&[&base[..], &["Skills", name]].concat(), l, Kind::U8, i64::from(!learns), max.into());
                 } else if let Some(name) = name2(OTHER_SKILLS, id) {
                     other.push(format!("{name}|{}", level(f32_at(p))));
                 }
@@ -1074,7 +1159,7 @@ pub fn rebuild(original: &[u8], flat: &[u8]) -> Result<Vec<u8>, String> {
     let u32_of = |d: &[u8], o: usize| u32::from_le_bytes(d[o..o + 4].try_into().unwrap());
     // Needs and skills: the four bytes of each changed value, in place.
     for ((a, b), at) in os.iter().zip(&ns).zip(&sims) {
-        if a.needs.len() != b.needs.len() || a.skills.len() != b.skills.len() || a.needs.len() != at.needs.len() || a.skills.len() != at.skills.len() {
+        if a.needs.len() != b.needs.len() || a.skills.len() != b.skills.len() || a.needs.len() != at.needs.len() || a.skills.len() < at.skills.len() {
             return Err(damaged());
         }
         for ((x, y), spot) in a.needs.iter().zip(&b.needs).zip(&at.needs) {
@@ -1156,6 +1241,30 @@ pub fn rebuild(original: &[u8], flat: &[u8]) -> Result<Vec<u8>, String> {
     if !changed.is_empty() {
         body = put_traits(&body, &changed).ok_or_else(damaged)?;
     }
+    // Skills the Sim didn't have or no longer has: added to or taken from its skill tracker.
+    let mut learnt = HashMap::new();
+    for (i, ((a, b), at)) in os.iter().zip(&ns).zip(&sims).enumerate() {
+        let had = at.skills.len();
+        let mut new: Vec<(u64, u8)> = a.skills.iter().zip(&b.skills).take(had).filter(|(_, y)| flat[y.2] == 0).map(|(x, _)| (x.0, 0)).collect();
+        if !new.is_empty() && !at.learns {
+            return Err(damaged());
+        }
+        for (x, y) in a.skills.iter().zip(&b.skills).skip(had) {
+            let to = flat[y.2];
+            if x.0 != y.0 || to > name_of(SKILLS, x.0).ok_or_else(damaged)?.1 {
+                return Err(damaged());
+            }
+            if to > 0 {
+                new.push((x.0, to));
+            }
+        }
+        if !new.is_empty() {
+            learnt.insert(i, new);
+        }
+    }
+    if !learnt.is_empty() {
+        body = put_skills(&body, &learnt).ok_or_else(damaged)?;
+    }
     // Satisfaction points: each Sim whose points changed is written again.
     let mut points = HashMap::new();
     for (i, (a, b)) in os.iter().zip(&ns).enumerate() {
@@ -1218,12 +1327,18 @@ pub fn rebuild(original: &[u8], flat: &[u8]) -> Result<Vec<u8>, String> {
     let back = flat_of(&body).ok_or("the edited save can't be read back")?;
     let (bh, bs, br) = read_flat(&back).ok_or("the edited save can't be read back")?;
     let same_money = bh.iter().zip(&nh).all(|(a, b)| u32_of(&back, a.money_at) == u32_of(flat, b.money_at));
+    // By id: a skill just learnt sits with the others now.
+    let levels = |d: &[u8], s: &FlatSim| -> Vec<(u64, u8)> {
+        let mut all: Vec<(u64, u8)> = s.skills.iter().map(|k| (k.0, d[k.2])).collect();
+        all.sort_unstable();
+        all
+    };
     let same_sims = bs.iter().zip(&ns).zip(&os).all(|((a, b), o)| {
         a.needs.iter().zip(&b.needs).zip(&o.needs).all(|((x, y), z)| {
             let (now, was) = (u32_of(flat, y.1), u32_of(&old, z.1));
             let want = if now == was { was } else { f32::from_bits(now).clamp(-100.0, 100.0).to_bits() };
             u32_of(&back, x.1) == want
-        }) && a.skills.iter().zip(&b.skills).all(|(x, y)| back[x.2] == flat[y.2])
+        }) && levels(&back, a) == levels(flat, b)
             && a.careers.iter().map(|c| (c.id, c.level)).eq(b.careers.iter().map(|c| (c.id, c.level)))
             && ids(&a.traits) == ids(&b.traits)
             && match (a.points, b.points, o.points) {
@@ -1315,6 +1430,7 @@ pub(crate) mod tests {
         sim.extend(fld(8, 0, 16, &[]));
         sim.extend(fld(30, 2, 0, &attrs));
         sim.extend(fld(47, 2, 0, &fld(7, 0, 120, &[])));
+        sim.extend(fld(60, 0, HUMAN, &[]));
         // Mortimer, in the same household, and their relationship (friendship 40, romance 80).
         let mut mort = fld(1, 1, 0, &10u64.to_le_bytes());
         mort.extend(fld(4, 1, 0, &7u64.to_le_bytes()));
@@ -1452,6 +1568,46 @@ pub(crate) mod tests {
     }
 
     #[test]
+    fn a_new_skill_is_learnt() {
+        let d = package();
+        let mut doc = parse(&flatten(&d).unwrap()).unwrap();
+        let v = |doc: &TreeDoc, p: &str| doc.view.pointer(p).cloned();
+        let skill = |n: &str| format!("{BELLA}/Skills/{n}");
+        assert_eq!(v(&doc, &skill("Piano")), Some(Value::from(0)));
+        assert!(doc.set(&skill("Dancing"), Value::from(6)).is_err(), "a minor skill has five levels");
+        // Mortimer's species isn't known.
+        assert_eq!(v(&doc, "/Households/Goth/Sims/Mortimer Goth/Skills"), None);
+        doc.set(&skill("Piano"), Value::from(3)).unwrap();
+        doc.set(&skill("Dancing"), Value::from(5)).unwrap();
+        doc.set(&skill("Painting"), Value::from(7)).unwrap();
+        doc.set(&format!("{BELLA}/Satisfaction points"), Value::from(5000)).unwrap();
+        let out = rebuild(&d, &doc.to_bytes().unwrap()).unwrap();
+        let again = parse(&flatten(&out).unwrap()).unwrap();
+        assert_eq!(*again.view, *doc.view);
+        let sims = sims_at(&body_of(&out).unwrap()).unwrap();
+        let points: Vec<(u64, f32)> = sims[0].skills.iter().map(|s| (s.id, s.value)).collect();
+        assert_eq!(points, [(16708, 29_920.0), (239521, 12_580.0), (16709, 3700.0), (128145, 12_580.0)]);
+        // Set back to 0 after saving, the way undo does, the skills go again.
+        let mut undone = parse(&flatten(&out).unwrap()).unwrap();
+        undone.set(&skill("Piano"), Value::from(0)).unwrap();
+        undone.set(&skill("Dancing"), Value::from(0)).unwrap();
+        let gone = rebuild(&out, &undone.to_bytes().unwrap()).unwrap();
+        assert_eq!(*parse(&flatten(&gone).unwrap()).unwrap().view, *undone.view);
+        let sims = sims_at(&body_of(&gone).unwrap()).unwrap();
+        assert_eq!(sims[0].skills.iter().map(|s| s.id).collect::<Vec<_>>(), [16708, 239521]);
+        // An entry without points isn't offered again as a new skill.
+        let sim = |t: &[u8]| [fld(8, 0, 16, &[]), fld(30, 2, 0, &fld(13, 2, 0, t)), fld(60, 0, HUMAN, &[])].concat();
+        assert!(sim_at(&sim(&stat(16709, 0.0)), 0).unwrap().learns);
+        assert!(!sim_at(&sim(&fld(1, 2, 0, &fld(1, 0, 16709, &[]))), 0).unwrap().learns);
+        // A Sim with no skill tracker gets one, before the fields that come after it.
+        let attrs = [fld(12, 2, 0, b""), fld(14, 2, 0, b"x")].concat();
+        let body = [fld(6, 2, 0, &fld(30, 2, 0, &attrs)), fld(5, 2, 0, b"")].concat();
+        let got = put_skills(&body, &HashMap::from([(0, vec![(16709, 1)])])).unwrap();
+        let want = [fld(12, 2, 0, b""), fld(13, 2, 0, &stat(16709, 0.0)), fld(14, 2, 0, b"x")].concat();
+        assert_eq!(got, [fld(6, 2, 0, &fld(30, 2, 0, &want)), fld(5, 2, 0, b"")].concat());
+    }
+
+    #[test]
     fn a_trait_is_swapped_for_another() {
         let d = package();
         let mut doc = parse(&flatten(&d).unwrap()).unwrap();
@@ -1518,7 +1674,7 @@ pub(crate) mod tests {
         assert_eq!(v(&again, "/Households/Goth/Funds"), Some(Value::from(30_000)));
         assert_eq!(v(&again, &format!("{MORT}/Relationships/Bella Goth/Friendship")), Some(Value::from(-35)));
         assert_eq!(again.view, doc.view);
-        assert_eq!(body_of(&out).unwrap().len(), body_of(&d).unwrap().len() + 4);
+        assert_eq!(body_of(&out).unwrap().len(), body_of(&d).unwrap().len() + 3);
         assert_eq!(rebuild(&out, &flatten(&out).unwrap()).unwrap(), out);
         // Out-of-range values are refused when typed.
         assert!(doc.set(&format!("{BELLA}/Relationships/Mortimer Goth/Romance"), Value::from(101)).is_err());
@@ -1580,6 +1736,26 @@ pub(crate) mod tests {
             }
             rebuild(&d, &jobs.to_bytes().unwrap()).unwrap();
             println!("{n} jobs");
+            // Every skill a Sim doesn't have is learnt at its highest level and reads back.
+            let mut taught = doc.clone();
+            let mut n = 0;
+            for (h, hv) in &houses {
+                for (who, sv) in hv.get("Sims").and_then(|s| s.as_object()).into_iter().flatten() {
+                    for (name, l) in sv.get("Skills").and_then(|j| j.as_object()).into_iter().flatten() {
+                        if l == &Value::from(0) {
+                            let p = ["Households", h, "Sims", who, "Skills", name].iter().map(|k| format!("/{}", crate::json_view::pointer_escape(k))).collect::<String>();
+                            taught.set(&p, Value::from(skill_max(name))).unwrap();
+                            n += 1;
+                        }
+                    }
+                }
+            }
+            let out = rebuild(&d, &taught.to_bytes().unwrap()).unwrap();
+            assert_eq!(parse(&flatten(&out).unwrap()).unwrap().view, taught.view);
+            if let Ok(dir) = std::env::var("SAVE_EDITOR_OUT") {
+                std::fs::write(std::path::Path::new(&dir).join(std::path::Path::new(path).file_name().unwrap()), &out).unwrap();
+            }
+            println!("{n} skills learnt");
             println!("{path}: {} households, {sims} Sims, {skills} editable skills, {needs} needs", houses.len());
             assert_eq!(rebuild(&d, &doc.to_bytes().unwrap()).unwrap(), d);
             // A household with a Sim who has a skill and needs.

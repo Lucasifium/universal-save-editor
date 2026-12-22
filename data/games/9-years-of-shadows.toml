@@ -1,0 +1,41 @@
+name = "9 Years of Shadows"
+tab = "Europa"
+accent = [160, 120, 220]
+kind = "9 Years of Shadows save"
+markers = ["/Numbers/Money", "/Numbers/ArmorPieces"]
+subtitle = '''NineYearsSaveLog1.sf (one file per slot) from AppData\LocalLow\Halberd Studios\9 Years of Shadows\SaveData. Money, health and magic upgrades, notes, armor and moves. Close the game first.'''
+tiles = [
+    ["Money", "/Numbers/Money"],
+    ["Health upgrades", "/Numbers/HealthUpgrades"],
+    ["Magic upgrades", "/Numbers/MagicUpgrades"],
+    ["Armor pieces", "/Numbers/ArmorPieces"],
+    ["Light pieces", "/Numbers/LightPieces"],
+    ["Blue notes", "/Numbers/BlueNotes"],
+    ["Red notes", "/Numbers/RedNotes"],
+]
+
+[[sections]]
+title = "Armor"
+rows = [
+    ["Earth armor", "/Abilities/ArmorEarthUnlocked"],
+    ["Earth armor upgraded", "/Abilities/ArmorEarthUpgraded"],
+    ["Electric armor", "/Abilities/ArmorElectricUnlocked"],
+    ["Electric armor upgraded", "/Abilities/ArmorElectricUpgraded"],
+    ["Fire armor", "/Abilities/ArmorFireUnlocked"],
+    ["Fire armor upgraded", "/Abilities/ArmorFireUpgraded"],
+    ["Water armor", "/Abilities/ArmorWaterUnlocked"],
+    ["Water armor upgraded", "/Abilities/ArmorWaterUpgraded"],
+    ["Light armor", "/Abilities/ArmorLightUnlocked"],
+    ["Light armor upgraded", "/Abilities/ArmorLightUpgraded"],
+]
+
+[[sections]]
+title = "Moves"
+rows = [
+    ["Charged attack", "/Abilities/ChargeUpAttackUnlocked"],
+    ["Dive kick", "/Abilities/DiveKickUnlocked"],
+    ["Double jump", "/Abilities/DoubleJumpUnlocked"],
+    ["Uppercut", "/Abilities/UppercutUnlocked"],
+    ["Quick heal", "/Abilities/QuickHealUnlocked"],
+    ["Upgraded shot", "/Abilities/UpgradedShotUnlocked"],
+]

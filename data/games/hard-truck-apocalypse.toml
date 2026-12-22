@@ -1,0 +1,25 @@
+name = "Hard Truck Apocalypse"
+tab = "Truck"
+accent = [190, 120, 60]
+kind = "XML"
+markers = ["/General/DynamicScene/Object/=?@Prototype=player/@Money", "/General/GUI"]
+subtitle = '''currentmap.xml from <install folder>\data\profiles. Money, and the condition, fuel and stats of the truck and its guns. Close the game first.'''
+tiles = [
+    ["Money", "/General/DynamicScene/Object/=?@Prototype=player/@Money"],
+    ["Fuel", "/General/DynamicScene/Object/=?@Prototype=player/Object/Parts/CHASSIS/@Fuel"],
+]
+
+[[tables]]
+title = "Truck parts and guns"
+path = "/General/DynamicScene/Object/=?@Prototype=player/Object/Parts"
+name = ["/@Prototype"]
+cols = [
+    ["Condition", "/@Durability"],
+    ["Best condition", "/@MaxDurability"],
+    ["Damage", "/@Damage"],
+    ["Rate of fire", "/@FiringRate"],
+    ["Reload time", "/@ReChargingTime"],
+    ["Top speed", "/@MaxSpeed"],
+    ["Torque", "/@MaxTorque"],
+    ["Handling", "/@Control"],
+]

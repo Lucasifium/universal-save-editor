@@ -1,0 +1,56 @@
+name = "Dakar 18"
+tab = "Rally"
+accent = [220, 150, 50]
+kind = "Unreal Engine save (DKProfileSaveGame)"
+markers = ["/SaveData/CareerSlots", "/SaveData/ProfileGlobalStats/GeralInfo/WaypointsPassed"]
+subtitle = 'DakarSaveSlot.sav from AppData\Local\Dakar18Game\Saved\SaveGames. Career experience, fuel, vehicle damage and totals. Close the game first.'
+
+[[sections]]
+title = "Totals"
+rows = [
+    ["Total experience", "/SaveData/ProfileGlobalStats/GeralInfo/TotalXP"],
+    ["Stages finished", "/SaveData/ProfileGlobalStats/StagesInfo/StagesComplete"],
+    ["Stages won", "/SaveData/ProfileGlobalStats/StagesInfo/StagesWon"],
+    ["Waypoints passed", "/SaveData/ProfileGlobalStats/GeralInfo/WaypointsPassed"],
+    ["Top speed", "/SaveData/ProfileGlobalStats/GeralInfo/MaxSpeed"],
+    ["Crashes", "/SaveData/ProfileGlobalStats/CrashesInfo/Crashes"],
+    ["Repairs", "/SaveData/ProfileGlobalStats/CrashesInfo/Repairs"],
+]
+
+[[tables]]
+title = "Careers"
+path = "/SaveData/CareerSlots"
+name = ["/PlayerTeamInfo/VehicleClass"]
+cols = [
+    ["Experience", "/Xp"],
+    ["Overall rank", "/PlayerTeamInfo/OverallRank"],
+    ["Fuel", "/PlayerTeamInfo/VehicleInfo/Fuel"],
+]
+names = [
+    ["EDKVehicleType::Car", "Car"],
+    ["EDKVehicleType::Truck", "Truck"],
+    ["EDKVehicleType::Bike", "Motorbike"],
+    ["EDKVehicleType::Quad", "Quad"],
+    ["EDKVehicleType::Stv", "SxS"],
+]
+
+[[tables]]
+title = "Vehicle damage"
+path = "/SaveData/CareerSlots"
+name = ["/PlayerTeamInfo/VehicleClass"]
+cols = [
+    ["Brakes", "/PlayerTeamInfo/VehicleInfo/FunctionalDamage/BrakesDamage"],
+    ["Clutch", "/PlayerTeamInfo/VehicleInfo/FunctionalDamage/ClutchDamage"],
+    ["Gearbox", "/PlayerTeamInfo/VehicleInfo/FunctionalDamage/GearboxDamage"],
+    ["Transmission", "/PlayerTeamInfo/VehicleInfo/FunctionalDamage/TransmissionDamage"],
+    ["Suspension", "/PlayerTeamInfo/VehicleInfo/FunctionalDamage/SuspensionDamage"],
+    ["Electronics", "/PlayerTeamInfo/VehicleInfo/FunctionalDamage/ElectronicsDamage"],
+    ["Radiator", "/PlayerTeamInfo/VehicleInfo/FunctionalDamage/RadiatorDamage"],
+]
+names = [
+    ["EDKVehicleType::Car", "Car"],
+    ["EDKVehicleType::Truck", "Truck"],
+    ["EDKVehicleType::Bike", "Motorbike"],
+    ["EDKVehicleType::Quad", "Quad"],
+    ["EDKVehicleType::Stv", "SxS"],
+]

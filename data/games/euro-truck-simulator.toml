@@ -1,0 +1,39 @@
+name = "Euro Truck Simulator"
+tab = "Driver"
+accent = [232, 142, 36]
+kind = "SCS truck simulator save"
+markers = ["/bank/money_account", "/economy/difficulty_level", "/economy/total_distance", "/player/current_career_level"]
+subtitle = '''game.sii (one folder per slot) from Documents\Euro Truck Simulator\save. Money, career level, the truck's odometer and fuel, and totals. Close the game first.'''
+tiles = [
+    ["Money", "/bank/money_account"],
+    ["Career level", "/player/current_career_level"],
+    ["Total distance", "/economy/total_distance"],
+]
+
+[[sections]]
+title = "Driver"
+rows = [
+    ["Money", "/bank/money_account"],
+    ["Career level", "/player/current_career_level"],
+    ["Difficulty", "/economy/difficulty_level"],
+]
+
+[[sections]]
+title = "Truck"
+rows = [
+    ["Odometer", "/vehicle/odometer"],
+    ["Fuel (0\u20131)", "/vehicle/fuel_relative"],
+]
+
+[[sections]]
+title = "Totals"
+rows = [
+    ["Total distance", "/economy/total_distance"],
+    ["Fuel used (liters)", "/economy/total_fuel_litres"],
+    ["Money spent on fuel", "/economy/total_fuel_price"],
+    ["Deliveries without damage in a row", "/economy/undamaged_cargo_row"],
+    ["Service visits", "/economy/service_visit_count"],
+    ["Gas station visits", "/economy/gas_station_visit_count"],
+    ["Crashes with other cars", "/economy/ai_crash_count"],
+    ["Red light fines", "/economy/red_light_fine_count"],
+]

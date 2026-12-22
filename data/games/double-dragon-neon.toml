@@ -1,0 +1,7 @@
+name = "Double Dragon Neon"
+tab = "Progress"
+accent = [240, 60, 180]
+kind = "Double Dragon Neon save"
+markers = ["/Money"]
+subtitle = '''save0.sav from %APPDATA%\Wayforward Technologies\DoubleDragon. The money you spend in the shops. Close the game first.'''
+tiles = [["Money", "/Money"]]

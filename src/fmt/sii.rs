@@ -334,7 +334,10 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
     let backend = Box::new(SiiBackend { raw: text.as_bytes().to_vec(), leaves });
     let form = trucks::Form { places, number: |n| n.to_string().into_bytes(), entry };
     let backend = trucks::wrap(&mut root, &mut editable, backend, n, text.as_bytes(), form);
-    Ok(TreeDoc::new(Value::Object(root), editable, KIND, backend).with_note(note()))
+    // The games before Euro Truck Simulator 2 keep their values elsewhere than the note says.
+    let older = root.contains_key("game_actor") || root.get("economy").is_some_and(|e| e.get("difficulty_level").is_some());
+    let doc = TreeDoc::new(Value::Object(root), editable, KIND, backend);
+    Ok(if older { doc } else { doc.with_note(note()) })
 }
 
 /// Where the company's fields lie. A list is its count line, then one line per entry.

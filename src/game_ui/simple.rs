@@ -19,6 +19,10 @@ pub mod hyper_light_ids;
 pub mod messenger_ids;
 pub mod monster_train_ids;
 pub mod hellpoint_ids;
+pub mod evil_west_ids;
+pub mod nuclear_throne_ids;
+pub mod into_the_breach_ids;
+pub mod wasteland2_ids;
 pub mod minecraft_dungeons_2_ids;
 pub mod minecraft_dungeons_ids;
 pub mod momodora_ids;
@@ -256,7 +260,8 @@ fn resolve_steps(root: &Value, p: &str) -> String {
             // `=?name=value`: the entry whose `name` holds that text or number.
             (None, Some(Value::Array(a))) if seg.starts_with("=?") => {
                 let (k, want) = seg[2..].split_once('=').unwrap_or((&seg[2..], ""));
-                match a.iter().position(|e| holds(e, k, want)) {
+                let want = want.replace("~1", "/").replace("~0", "~");
+                match a.iter().position(|e| holds(e, k, &want)) {
                     Some(i) => i.to_string(),
                     None => return "/\u{0}no such entry".to_string(),
                 }
@@ -390,15 +395,25 @@ fn holds(v: &Value, key: &str, want: &str) -> bool {
 
 /// The rows of a table whose path has a `*` step: `/chests/*/items` is every item of every chest.
 /// `*!name` leaves out the entries whose key starts with `name`, and `*?key=value` keeps only
-/// those holding that value. A `/` at the end lists what each entry holds itself (`/journal/*/`).
+/// those holding that value. `*?team=@teams?own=1#id` keeps those whose `team` is the `id` of an
+/// entry of the top-level list `teams` whose `own` is 1. A `/` at the end lists what each entry
+/// holds itself (`/journal/*/`).
 /// Returns the path before the `*` and each row's pointer from there.
 fn nested_rows(root: &Value, path: &str) -> Option<(String, Vec<String>)> {
     let (base, step) = path.split_once("/*").filter(|(_, step)| !step.starts_with('*'))?;
     let (step, rest) = step.split_at(step.find('/').unwrap_or(step.len()));
     let own = rest == "/";
     let rest = rest.trim_end_matches('/');
+    // `=@list?key=value#id`: the ids of the entries of another list that hold the value.
+    let picked: Option<Vec<&Value>> = step.split_once("=@").and_then(|(_, from)| {
+        let (list, rule) = from.split_once('?')?;
+        let (k, rule) = rule.split_once('=')?;
+        let (want, id) = rule.split_once('#')?;
+        Some(root.get(list)?.as_array()?.iter().filter(|e| holds(e, k, want)).filter_map(|e| e.get(id)).collect())
+    });
     let keep = |key: &str, v: &Value| match (step.strip_prefix('!'), step.strip_prefix('?').and_then(|s| s.split_once('='))) {
         (Some(prefix), _) => !key.starts_with(prefix),
+        (_, Some((k, _))) if picked.is_some() => v.get(k).is_some_and(|x| picked.as_ref().is_some_and(|ids| ids.contains(&x))),
         (_, Some((k, want))) => holds(v, k, want),
         _ => true,
     };
@@ -593,7 +608,7 @@ fn table_row_name(t: &Table, name: String) -> String {
         return n.to_string();
     }
     if t.names.is_empty() {
-        return name;
+        return wasteland2_ids::ranger_name(&name);
     }
     let parts: Vec<&str> = name.split(' ').filter(|p| !matches!(*p, "0" | "-1")).collect();
     match parts.as_slice() {
@@ -1086,6 +1101,24 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     if s.name == "Minecraft Dungeons II" {
         super::minecraft_dungeons_2::show(ui, cx);
     }
+    if s.name == "Wasteland 2" {
+        super::wasteland2::show(ui, cx, &wasteland2_ids::DIRECTORS_CUT);
+    }
+    if s.name == wasteland2_ids::ORIGINAL_NAME {
+        super::wasteland2::show(ui, cx, &wasteland2_ids::ORIGINAL);
+    }
+    if s.name == "Nuclear Throne" {
+        super::nuclear_throne::show(ui, cx);
+    }
+    if s.name == "Evil West" {
+        super::evil_west::show(ui, cx);
+    }
+    if s.name == into_the_breach_ids::RUN {
+        super::into_the_breach::run(ui, cx);
+    }
+    if s.name == into_the_breach_ids::PROFILE {
+        super::into_the_breach::profile(ui, cx);
+    }
     if s.name == "Hellpoint" {
         super::hellpoint::show(ui, cx);
     }
@@ -1416,6 +1449,8 @@ pub(crate) mod tests {
         assert_eq!(rows("/bags/*!player_/items").unwrap(), ["a~1b/items/3"]);
         assert_eq!(rows("/heroes/*?side=0/army").unwrap(), ["0/army/0", "0/army/1"]);
         assert_eq!(rows("/heroes/*?side=-1").unwrap(), ["1"]);
+        let league = json!({"teams": [{"id": 5, "own": 0}, {"id": 7, "own": 1}], "players": [{"team": 5}, {"team": 7}, {"team": 9}]});
+        assert_eq!(nested_rows(&league, "/players/*?team=@teams?own=1#id").unwrap().1, ["1"]);
         assert_eq!(rows("/heroes/*").unwrap().len(), 2);
         assert_eq!(rows("/bags/player_0/*/").unwrap(), ["items/0"]);
         assert!(rows("/heroes").is_none());

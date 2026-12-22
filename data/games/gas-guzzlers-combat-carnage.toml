@@ -1,0 +1,22 @@
+name = "Gas Guzzlers: Combat Carnage"
+tab = "Driver"
+accent = [190, 60, 50]
+kind = "XML"
+markers = ["/Profile/Player/@Money", "/Profile/Categories/Category/0/@TournamentName", "/Profile/Player/Inventory/Cars"]
+subtitle = '*.profile (one file per profile) from Documents\Gamepires\GasGuzzlersCombatCarnage\Profiles. Money, sponsor level and the upgrades of every car. Close the game first.'
+tiles = [
+    ["Money", "/Profile/Player/@Money"],
+]
+
+[[tables]]
+title = "Cars"
+path = "/Profile/Player/Inventory/Cars/Car"
+cols = [
+    ["Engine", "/@EngineUpgradeLevel"],
+    ["Armor", "/@ArmorUpgradeLevel"],
+    ["Brakes", "/@BrakesUpgradeLevel"],
+    ["Tires", "/@TiresUpgradeLevel"],
+    ["Capacity", "/@CapacityUpgradeLevel"],
+    ["Nitro", "/@NitroUpgradeLevel"],
+    ["Damage", "/@Damage"],
+]
