@@ -3,7 +3,7 @@ tab = "Bunk Bed Junction"
 accent = [240, 60, 170]
 kind = "Unreal Engine save (BP_00_GP_SaveGame_C)"
 markers = ["/TotalFanAmount", "/UsedFanAmount", "/MiniQwasaCount"]
-subtitle = 'SaveGame1_EE.sav (one file per slot) from AppData\Local\NoStraightRoads\Saved\SaveGames. Fans and Mini-Qwasas. Close the game first.'
+subtitle = 'SaveGame1_EE.sav (one file per slot) from AppData\Local\NoStraightRoads\Saved\SaveGames. Fans, Mini-Qwasas, stickers and high scores. Close the game first.'
 tiles = [
     ["Fans", "/TotalFanAmount"],
     ["Mini-Qwasas", "/MiniQwasaCount"],
@@ -14,4 +14,57 @@ title = "Totals"
 rows = [
     ["Fans spent", "/UsedFanAmount"],
     ["Times fed", "/TotalFeedCount"],
+]
+
+[[tables]]
+title = "Stickers"
+path = "/Inventory"
+name = ["/Item"]
+only = ["/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_FinisherDamage_Lv1.DA_00_Sticker_FinisherDamage_Lv1", "/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_FinisherDamage_Lv2.DA_00_Sticker_FinisherDamage_Lv2", "/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_FinisherDamage_Lv3.DA_00_Sticker_FinisherDamage_Lv3", "/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_Health_Lv1.DA_00_Sticker_Health_Lv1", "/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_Health_Lv2.DA_00_Sticker_Health_Lv2", "/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_Health_Lv3.DA_00_Sticker_Health_Lv3", "/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_MeleeDamage_Lv1.DA_00_Sticker_MeleeDamage_Lv1", "/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_MeleeDamage_Lv2.DA_00_Sticker_MeleeDamage_Lv2", "/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_MovementSpeed_Lv1.DA_00_Sticker_MovementSpeed_Lv1", "/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_MovementSpeed_Lv2.DA_00_Sticker_MovementSpeed_Lv2", "/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_MovementSpeed_Lv3.DA_00_Sticker_MovementSpeed_Lv3", "/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_ParryDamage_Lv1.DA_00_Sticker_ParryDamage_Lv1", "/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_ParryDamage_Lv2.DA_00_Sticker_ParryDamage_Lv2", "/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_ParryDamage_Lv3.DA_00_Sticker_ParryDamage_Lv3", "/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_ParryRadius_Lv1.DA_00_Sticker_ParryRadius_Lv1", "/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_ParryRadius_Lv2.DA_00_Sticker_ParryRadius_Lv2", "/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_ParryRadius_Lv3.DA_00_Sticker_ParryRadius_Lv3", "/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_RangedDamage_Lv1.DA_00_Sticker_RangedDamage_Lv1", "/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_RangedDamage_Lv2.DA_00_Sticker_RangedDamage_Lv2", "/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_RangedDamage_Lv3.DA_00_Sticker_RangedDamage_Lv3", "/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_SpecialMovesEffectiveness_Lv1.DA_00_Sticker_SpecialMovesEffectiveness_Lv1", "/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_SpecialMovesEffectiveness_Lv2.DA_00_Sticker_SpecialMovesEffectiveness_Lv2", "/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_TransformationSpeed_Lv1.DA_00_Sticker_TransformationSpeed_Lv1", "/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_TransformationSpeed_Lv2.DA_00_Sticker_TransformationSpeed_Lv2"]
+cols = [
+    ["Count", "/ItemCount"],
+]
+names = [
+    ["/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_FinisherDamage_Lv1.DA_00_Sticker_FinisherDamage_Lv1", "Finisher damage 1"],
+    ["/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_FinisherDamage_Lv2.DA_00_Sticker_FinisherDamage_Lv2", "Finisher damage 2"],
+    ["/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_FinisherDamage_Lv3.DA_00_Sticker_FinisherDamage_Lv3", "Finisher damage 3"],
+    ["/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_Health_Lv1.DA_00_Sticker_Health_Lv1", "Health 1"],
+    ["/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_Health_Lv2.DA_00_Sticker_Health_Lv2", "Health 2"],
+    ["/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_Health_Lv3.DA_00_Sticker_Health_Lv3", "Health 3"],
+    ["/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_MeleeDamage_Lv1.DA_00_Sticker_MeleeDamage_Lv1", "Melee damage 1"],
+    ["/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_MeleeDamage_Lv2.DA_00_Sticker_MeleeDamage_Lv2", "Melee damage 2"],
+    ["/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_MovementSpeed_Lv1.DA_00_Sticker_MovementSpeed_Lv1", "Movement speed 1"],
+    ["/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_MovementSpeed_Lv2.DA_00_Sticker_MovementSpeed_Lv2", "Movement speed 2"],
+    ["/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_MovementSpeed_Lv3.DA_00_Sticker_MovementSpeed_Lv3", "Movement speed 3"],
+    ["/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_ParryDamage_Lv1.DA_00_Sticker_ParryDamage_Lv1", "Parry damage 1"],
+    ["/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_ParryDamage_Lv2.DA_00_Sticker_ParryDamage_Lv2", "Parry damage 2"],
+    ["/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_ParryDamage_Lv3.DA_00_Sticker_ParryDamage_Lv3", "Parry damage 3"],
+    ["/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_ParryRadius_Lv1.DA_00_Sticker_ParryRadius_Lv1", "Parry radius 1"],
+    ["/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_ParryRadius_Lv2.DA_00_Sticker_ParryRadius_Lv2", "Parry radius 2"],
+    ["/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_ParryRadius_Lv3.DA_00_Sticker_ParryRadius_Lv3", "Parry radius 3"],
+    ["/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_RangedDamage_Lv1.DA_00_Sticker_RangedDamage_Lv1", "Ranged damage 1"],
+    ["/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_RangedDamage_Lv2.DA_00_Sticker_RangedDamage_Lv2", "Ranged damage 2"],
+    ["/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_RangedDamage_Lv3.DA_00_Sticker_RangedDamage_Lv3", "Ranged damage 3"],
+    ["/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_SpecialMovesEffectiveness_Lv1.DA_00_Sticker_SpecialMovesEffectiveness_Lv1", "Special moves 1"],
+    ["/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_SpecialMovesEffectiveness_Lv2.DA_00_Sticker_SpecialMovesEffectiveness_Lv2", "Special moves 2"],
+    ["/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_TransformationSpeed_Lv1.DA_00_Sticker_TransformationSpeed_Lv1", "Transformation speed 1"],
+    ["/Game/_NoStraightRoads/DataAsset/Stickers/DA_00_Sticker_TransformationSpeed_Lv2.DA_00_Sticker_TransformationSpeed_Lv2", "Transformation speed 2"],
+]
+
+[[tables]]
+title = "High scores"
+path = "/HighScore"
+cols = [
+    ["Normal", "/HighScore_5_A35F92C74B0ACFD120C3499B4760688E/EDifficultyType::E_Normal/HighScore_16_EAEB2DF449F7DDD6A11E539DEAF001DB"],
+    ["Hard", "/HighScore_5_A35F92C74B0ACFD120C3499B4760688E/EDifficultyType::E_Hard/HighScore_16_EAEB2DF449F7DDD6A11E539DEAF001DB"],
+    ["Crazy", "/HighScore_5_A35F92C74B0ACFD120C3499B4760688E/EDifficultyType::E_Crazy/HighScore_16_EAEB2DF449F7DDD6A11E539DEAF001DB"],
+]
+names = [
+    ["EBossType::E_DJGalaxy", "DJ Subatomic Supernova"],
+    ["EBossType::E_DigitalIdol", "Sayu"],
+    ["EBossType::E_MotherChild", "Yinu"],
+    ["EBossType::E_KPopRobots", "1010"],
+    ["EBossType::E_TwoSidedDiva", "Eve"],
+    ["EBossType::E_RockLegendCeo", "Tatiana"],
+    ["EBossType::E_DKWEST", "DK West"],
 ]

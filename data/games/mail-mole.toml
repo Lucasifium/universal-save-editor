@@ -3,9 +3,35 @@ tab = "Molty"
 accent = [170, 120, 70]
 kind = "Unreal Engine save (GameSave_C)"
 markers = ["/Data/TotalCarrots_5_A525EA38480E29DB0FFFFE83161EB55C", "/Data/TotalRadishes_48_27FFF89940C2F4DFAD35D3B3C7127F15", "/Data/TotalPowercells_28_33A872A54B1506A29DA00BA4E9505ECA"]
-subtitle = 'Slot 1 - Gold.sav (one file per slot) from AppData\Local\MailMole\Saved\SaveGames. Carrots, radishes and power cells. Close the game first.'
+subtitle = 'Slot 1 - Gold.sav (one file per slot) from AppData\Local\MailMole\Saved\SaveGames. Carrots, radishes, power cells, the worlds, race times and the outfits you own. Close the game first.'
 tiles = [
     ["Carrots", "/Data/TotalCarrots_5_A525EA38480E29DB0FFFFE83161EB55C"],
     ["Radishes", "/Data/TotalRadishes_48_27FFF89940C2F4DFAD35D3B3C7127F15"],
     ["Power cells", "/Data/TotalPowercells_28_33A872A54B1506A29DA00BA4E9505ECA"],
+]
+
+[[tables]]
+title = "Worlds"
+path = "/Data/WorldData_16_353A4A9D456B0C401F7943AD67BE3885"
+name = ["/WorldData_19_ECA64DD044049E629EE48BAE067A1F5B/WorldName_EN_81_AB8B97A64512A22DD28FC082C9E3C135"]
+cols = [
+    ["Unlocked", "/Unlocked_5_19B69CDE4AA9CE11CB2749B34C4313DE"],
+    ["Completed", "/Complete_16_B3D5FD7C4FC0D7C23ECD2AB861C698E9"],
+]
+
+[[tables]]
+title = "Races"
+path = "/Data/Races_42_ABE92E2D4582B9E64B844AA24AA23D89"
+name = ["/LevelName_2_AB8B97A64512A22DD28FC082C9E3C135"]
+cols = [
+    ["Completed", "/Complete_32_09F668DE4D918A4C7DEBBFA1E634F4BB"],
+    ["Best time", "/TimeRecord_24_0BA3C66048879C0E898425BC8BF68C8B"],
+]
+
+[[tables]]
+title = "Outfits"
+path = "/Data/StoreItems_15_6F911166449BDD61BA2AC7A3AB0687CA"
+name = ["/NameEN_52_4883A3C944EC6F8F71B52DA938A1F533"]
+cols = [
+    ["Owned", "/Owned_9_780844854D7913A47FD04DB6AD31FA33"],
 ]

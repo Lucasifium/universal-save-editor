@@ -47,6 +47,11 @@ name = ["/id"]
 cols = [
     ["Count", "/value"],
 ]
+names = [
+    ["set_for_cooking", "Cooking set"],
+    ["slime_lunch", "Slime lunch"],
+    ["gpp_chip", "GPP chip"],
+]
 
 [[tables]]
 title = "Fridge"
@@ -54,4 +59,9 @@ path = "/playerData/inventoryList/=?id=fridge_inventory/itemsList"
 name = ["/id"]
 cols = [
     ["Count", "/value"],
+]
+names = [
+    ["set_for_cooking", "Cooking set"],
+    ["slime_lunch", "Slime lunch"],
+    ["gpp_chip", "GPP chip"],
 ]
