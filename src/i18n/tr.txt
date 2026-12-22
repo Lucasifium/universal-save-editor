@@ -747,6 +747,64 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# src/fmt/gvas_items.rs
+
+Everything else is in the Values tab.
+= Geri kalan her şey Değerler sekmesindedir.
+
+Tick an item and save; it joins Eve's inventory. Only items you don't have yet are listed. Story items and add-on content are left out.
+= Bir eşyayı işaretleyip kaydedin; Eve'in envanterine eklenir. Yalnızca henüz sahip olmadığınız eşyalar listelenir. Hikâye eşyaları ve ek içerikler dahil değildir.
+
+Tick an item or set a count and save; it joins your bag. Only items you don't have yet are listed. Weapons, keys and story items are left out.
+= Bir eşyayı işaretleyin ya da sayı girip kaydedin; çantanıza eklenir. Yalnızca henüz sahip olmadığınız eşyalar listelenir. Silahlar, anahtarlar ve hikâye eşyaları dahil değildir.
+
+Nano Suits
+= Nano Giysiler
+
+Hairstyles
+= Saç modelleri
+
+Glasses
+= Gözlükler
+
+Earrings
+= Küpeler
+
+Adam and Lily's outfits
+= Adam ve Lily'nin kıyafetleri
+
+Drone packs
+= Drone paketleri
+
+Exospines
+= Exospines
+
+Amulets
+= Muskalar
+
+Defense parts
+= Savunma parçaları
+
+Clothing
+= Giysiler
+
+Upgrade materials
+= Yükseltme malzemeleri
+
+StellarBladeSave00.sav in %LOCALAPPDATA%\\SB\\Saved\\SaveGames\\<Steam id>. The save's checksum is written again on save.
+= %LOCALAPPDATA%\SB\Saved\SaveGames\<Steam kimliği> içindeki StellarBladeSave00.sav. Sağlama toplamı kaydederken yeniden yazılır.
+
+Game screen: Ergo, level, humanity, the six stats, and every item by name with its count. Add amulets, defense parts, clothing, consumables and upgrade materials
+= Oyun ekranı: Ergo, seviye, insanlık, altı nitelik ve adıyla her eşya ile sayısı. Muska, savunma parçası, giysi, sarf malzemesi ve yükseltme malzemesi ekleyin
+
+Game screen: Eve's health, shield, gauges, level, experience and skill points, the play time and difficulty, and every item by name with its count. Add Nano Suits, hairstyles, accessories, gear and Exospines, or max out the crafting materials
+= Oyun ekranı: Eve'in canı, kalkanı, göstergeleri, seviyesi, deneyimi ve yetenek puanları, oynama süresi ve zorluk, ayrıca adıyla her eşya ile sayısı. Nano Giysi, saç modeli, aksesuar, dişli ve Exospine ekleyin ya da üretim malzemelerini doldurun
+
+Game screen: health of the player and other characters, money, every item by name with its count and the ammo it holds, and the save count
+= Oyun ekranı: oyuncunun ve diğer karakterlerin canı, para, adıyla her eşya, sayısı ve içindeki mermi, ayrıca kayıt sayısı
+
+# src/game_ui/re_box.rs
+
 # src/game_ui/astroneer.rs
 
 Full stacks
@@ -3228,7 +3286,7 @@ Trinkets worn by heroes are kept with the heroes, in the roster file. Some can o
 {0} in the estate's keeping
 = Malikânede {0} adet
 
-# # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
+# src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
 
 Unlock every blueprint found
 = Bulunan tüm planların kilidini aç
@@ -3491,7 +3549,7 @@ Game screen: runes, Boss Stem Cells, every blueprint by name, the Legendary Forg
 Game screen: coins, power-up ranks, golden eggs, and every character, stage, weapon, Arcana and relic by name. The checksum is worked out again on save.
 = Oyun ekranı: altınlar, güçlendirme kademeleri, altın yumurtalar ve adlarıyla tüm karakterler, bölümler, silahlar, Arkanalar ve kutsal emanetler. Sağlama toplamı kaydederken yeniden hesaplanır.
 
-# # src/game_ui/brotato.rs
+# src/game_ui/brotato.rs
 
 Brotato
 = Brotato
@@ -3508,7 +3566,7 @@ The Abyss
 The Jungle
 = The Jungle
 
-# # src/game_ui/dead_cells.rs
+# src/game_ui/dead_cells.rs
 
 Weapons and skills
 = Silahlar ve beceriler
@@ -11524,9 +11582,6 @@ Items and currencies
 Item names come from the game's data; an item the editor doesn't know yet shows as Item and its number. 999 is the most the editor lets you set.
 = Eşya adları oyunun verilerinden gelir; düzenleyicinin henüz tanımadığı bir eşya Eşya ve numarası olarak görünür. Düzenleyicinin ayarlamanıza izin verdiği azami değer 999'dur.
 
-Items are listed by their ID because the game's item names aren't in the save. Everything else is in the Values tab.
-= Oyunun eşya adları kayıtta olmadığı için eşyalar kimliklerine göre listelenir. Geri kalan her şey Değerler sekmesindedir.
-
 Items are shown by their template name. Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
 = Eşyalar şablon adlarıyla gösterilir. Parayı, seviyeleri veya XP'yi değiştirmek yalnızca kaydı günceller; kayıt listesindeki özet oyun bir sonraki kaydedişinde güncellenir.
 
@@ -16306,9 +16361,6 @@ SaveData.txt from a Daggerfall Unity save folder (LocalLow\\Daggerfall Workshop\
 
 Saves\\0.celeste … 2.celeste. Times are in ticks of 100 nanoseconds (10,000,000 per second).
 = Saves\0.celeste … 2.celeste. Süreler 100 nanosaniyelik tik cinsindendir (saniyede 10.000.000).
-
-StellarBladeSave00.sav in %LOCALAPPDATA%\\SB\\Saved\\SaveGames\\<Steam id>. Item names are the game's internal ids; the save's CRC-32 is written again on save. Checked on a real early-game save.
-= %LOCALAPPDATA%\SB\Saved\SaveGames\<Steam id> içindeki StellarBladeSave00.sav. Eşya adları oyunun dahili kimlikleridir; kaydın CRC-32 değeri kaydederken yeniden yazılır. Gerçek bir oyun başı kaydında denendi.
 
 The save file from %LOCALAPPDATA%\\UNDERTALE_YELLOW (the one with Save1 and Items sections). Stats, gold, equipment names, the eight item slots and the play time. Layout from KockaAdmiralac's uty-save-editor.
 = %LOCALAPPDATA%\UNDERTALE_YELLOW içindeki kayıt dosyası (Save1 ve Items bölümleri olan). İstatistikler, altın, ekipman adları, sekiz eşya slotu ve oynama süresi. Düzen, KockaAdmiralac'ın uty-save-editor projesinden alınmıştır.
@@ -31056,12 +31108,6 @@ Game screen: Clams, each friend's level, heart and juice in Headspace and Farawa
 
 Game screen: DNA fragments, the pilot's records and every perk with its level and lock, from CurrentPlayerSave.sav (the unlocked perks and blueprints stay in the Tree). Checked on a public save
 = Oyun ekranı: DNA parçaları, pilotun rekorları ve her avantaj, seviyesi ve kilidiyle, CurrentPlayerSave.sav'dan (açılan avantajlar ve planlar Ağaç'ta kalır). Herkese açık bir kayıtta denetlendi
-
-Game screen: Ergo, level, humanity, the six stats, and every item's count. Checked on a public save
-= Oyun ekranı: Ergo, seviye, insanlık, altı istatistik ve her eşyanın sayısı. Herkese açık bir kayıtta denetlendi
-
-Game screen: Eve's health, shield, gauges, level, experience and skill points, the play time and difficulty, and an inventory table with counts and levels (item names are the game's internal ids). The save's CRC-32 is written again. Checked on a real early-game save
-= Oyun ekranı: Eve'in sağlığı, kalkanı, göstergeleri, seviyesi, deneyimi ve yetenek puanları, oynama süresi ve zorluk ile sayı ve seviyeleri içeren bir envanter tablosu (eşya adları oyunun dahili kimlikleridir). Kaydın CRC-32 değeri yeniden yazılır. Gerçek bir oyun başı kaydında denetlendi
 
 Game screen: Ezio's akçe, smoke bombs, throwing knives, poison and bullets. The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves
 = Oyun ekranı: Ezio'nun akçesi, duman bombaları, fırlatma bıçakları, zehri ve mermileri. Kaydın karıştırması geri alınır (hesabın anahtarı dosyadan hesaplanır), açılır ve blok denetimleriyle yeniden paketlenir. Herkese açık kayıtlarda denetlendi

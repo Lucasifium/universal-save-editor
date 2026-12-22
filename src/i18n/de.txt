@@ -747,6 +747,64 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Laufwerke erneut durchsuchen
 
+# src/fmt/gvas_items.rs
+
+Everything else is in the Values tab.
+= Alles andere finden Sie im Reiter Werte.
+
+Tick an item and save; it joins Eve's inventory. Only items you don't have yet are listed. Story items and add-on content are left out.
+= Haken Sie einen Gegenstand an und speichern Sie; er kommt in Eves Inventar. Aufgeführt ist nur, was Sie noch nicht haben. Storygegenstände und Zusatzinhalte fehlen.
+
+Tick an item or set a count and save; it joins your bag. Only items you don't have yet are listed. Weapons, keys and story items are left out.
+= Haken Sie einen Gegenstand an oder geben Sie eine Anzahl ein und speichern Sie; er kommt in Ihre Tasche. Aufgeführt ist nur, was Sie noch nicht haben. Waffen, Schlüssel und Storygegenstände fehlen.
+
+Nano Suits
+= Nano-Anzüge
+
+Hairstyles
+= Frisuren
+
+Glasses
+= Brillen
+
+Earrings
+= Ohrringe
+
+Adam and Lily's outfits
+= Adams und Lilys Outfits
+
+Drone packs
+= Drohnen-Packs
+
+Exospines
+= Exospines
+
+Amulets
+= Amulette
+
+Defense parts
+= Verteidigungsteile
+
+Clothing
+= Kleidung
+
+Upgrade materials
+= Verbesserungsmaterial
+
+StellarBladeSave00.sav in %LOCALAPPDATA%\\SB\\Saved\\SaveGames\\<Steam id>. The save's checksum is written again on save.
+= StellarBladeSave00.sav in %LOCALAPPDATA%\SB\Saved\SaveGames\<Steam-ID>. Die Prüfsumme wird beim Speichern neu geschrieben.
+
+Game screen: Ergo, level, humanity, the six stats, and every item by name with its count. Add amulets, defense parts, clothing, consumables and upgrade materials
+= Spielbildschirm: Ergo, Stufe, Menschlichkeit, die sechs Werte und jeder Gegenstand mit Namen und Anzahl. Fügen Sie Amulette, Verteidigungsteile, Kleidung, Verbrauchsgüter und Verbesserungsmaterial hinzu
+
+Game screen: Eve's health, shield, gauges, level, experience and skill points, the play time and difficulty, and every item by name with its count. Add Nano Suits, hairstyles, accessories, gear and Exospines, or max out the crafting materials
+= Spielbildschirm: Eves Gesundheit, Schild, Leisten, Stufe, Erfahrung und Fertigkeitspunkte, Spielzeit und Schwierigkeit sowie jeder Gegenstand mit Namen und Anzahl. Fügen Sie Nano-Anzüge, Frisuren, Accessoires, Gears und Exospines hinzu oder füllen Sie die Handwerksmaterialien auf
+
+Game screen: health of the player and other characters, money, every item by name with its count and the ammo it holds, and the save count
+= Spielbildschirm: Gesundheit des Spielers und anderer Figuren, Geld, jeder Gegenstand mit Namen, Anzahl und geladener Munition sowie die Zahl der Speicherungen
+
+# src/game_ui/re_box.rs
+
 # src/game_ui/astroneer.rs
 
 Full stacks
@@ -3228,7 +3286,7 @@ Trinkets worn by heroes are kept with the heroes, in the roster file. Some can o
 {0} in the estate's keeping
 = {0} im Besitz des Anwesens
 
-# # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
+# src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
 
 Unlock every blueprint found
 = Alle gefundenen Baupläne freischalten
@@ -3491,7 +3549,7 @@ Game screen: runes, Boss Stem Cells, every blueprint by name, the Legendary Forg
 Game screen: coins, power-up ranks, golden eggs, and every character, stage, weapon, Arcana and relic by name. The checksum is worked out again on save.
 = Spielbildschirm: Münzen, Power-up-Ränge, goldene Eier sowie alle Figuren, Stufen, Waffen, Arkana und Relikte mit Namen. Die Prüfsumme wird beim Speichern neu berechnet.
 
-# # src/game_ui/brotato.rs
+# src/game_ui/brotato.rs
 
 Brotato
 = Brotato
@@ -3508,7 +3566,7 @@ The Abyss
 The Jungle
 = The Jungle
 
-# # src/game_ui/dead_cells.rs
+# src/game_ui/dead_cells.rs
 
 Weapons and skills
 = Waffen und Fertigkeiten
@@ -11524,9 +11582,6 @@ Items and currencies
 Item names come from the game's data; an item the editor doesn't know yet shows as Item and its number. 999 is the most the editor lets you set.
 = Gegenstandsnamen stammen aus den Spieldaten; ein dem Editor noch unbekannter Gegenstand erscheint als Item mit seiner Nummer. 999 ist das Maximum, das der Editor zulässt.
 
-Items are listed by their ID because the game's item names aren't in the save. Everything else is in the Values tab.
-= Gegenstände sind nach ID aufgelistet, da die Gegenstandsnamen des Spiels nicht im Spielstand stehen. Alles andere finden Sie im Reiter Werte.
-
 Items are shown by their template name. Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
 = Gegenstände werden nach Vorlagenname angezeigt. Änderungen an Geld, Stufen oder XP aktualisieren nur den Spielstand; die Zusammenfassung in der Spielstandliste wird beim nächsten Speichern des Spiels aktualisiert.
 
@@ -16312,9 +16367,6 @@ Saves\\0.celeste … 2.celeste. Times are in ticks of 100 nanoseconds (10,000,00
 
 Skills and personality go from 0 to 1000; every 100 is one point on the game's bars. Sims carry their file name (user00012 is Characters\\User00012.iff). Townies and visitors are under Other Sims on the Values tab with Rarely needed on.
 = Fertigkeiten und Persönlichkeit reichen von 0 bis 1000; je 100 ergeben einen Punkt auf den Balken des Spiels. Sims tragen ihren Dateinamen (user00012 ist Characters\User00012.iff). Stadtbewohner und Besucher finden Sie unter „Andere Sims“ im Reiter „Werte“ bei eingeschaltetem „Selten benötigt“.
-
-StellarBladeSave00.sav in %LOCALAPPDATA%\\SB\\Saved\\SaveGames\\<Steam id>. Item names are the game's internal ids; the save's CRC-32 is written again on save. Checked on a real early-game save.
-= StellarBladeSave00.sav in %LOCALAPPDATA%\SB\Saved\SaveGames\<Steam id>. Item-Namen sind die internen IDs des Spiels; die CRC-32 des Spielstands wird beim Speichern neu geschrieben. An einem echten Spielstand vom Spielanfang geprüft.
 
 The save file from %LOCALAPPDATA%\\UNDERTALE_YELLOW (the one with Save1 and Items sections). Stats, gold, equipment names, the eight item slots and the play time. Layout from KockaAdmiralac's uty-save-editor.
 = Die Spielstanddatei aus %LOCALAPPDATA%\UNDERTALE_YELLOW (die mit den Abschnitten Save1 und Items). Werte, Gold, Ausrüstungsnamen, die acht Gegenstandsslots und die Spielzeit. Aufbau von KockaAdmiralacs uty-save-editor.
@@ -31062,12 +31114,6 @@ Game screen: Clams, each friend's level, heart and juice in Headspace and Farawa
 
 Game screen: DNA fragments, the pilot's records and every perk with its level and lock, from CurrentPlayerSave.sav (the unlocked perks and blueprints stay in the Tree). Checked on a public save
 = Spielansicht: DNA-Fragmente, die Aufzeichnungen des Piloten und jeder Perk mit Level und Sperre, aus CurrentPlayerSave.sav (die freigeschalteten Perks und Baupläne bleiben im Baum). An einem öffentlichen Spielstand geprüft
-
-Game screen: Ergo, level, humanity, the six stats, and every item's count. Checked on a public save
-= Spielansicht: Ergo, Level, Humanity, die sechs Werte und die Anzahl jedes Gegenstands. An einem öffentlichen Spielstand geprüft
-
-Game screen: Eve's health, shield, gauges, level, experience and skill points, the play time and difficulty, and an inventory table with counts and levels (item names are the game's internal ids). The save's CRC-32 is written again. Checked on a real early-game save
-= Spielansicht: Eves Gesundheit, Schild, Anzeigen, Level, Erfahrung und Skillpunkte, die Spielzeit und der Schwierigkeitsgrad sowie eine Inventartabelle mit Anzahlen und Leveln (Gegenstandsnamen sind die internen IDs des Spiels). Die CRC-32 des Spielstands wird neu geschrieben. An einem echten Spielstand vom Spielanfang geprüft
 
 Game screen: Ezio's akçe, smoke bombs, throwing knives, poison and bullets. The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves
 = Spielansicht: Ezios Akçe, Rauchbomben, Wurfmesser, Gift und Kugeln. Der Spielstand wird entwürfelt (der Schlüssel des Kontos wird aus der Datei berechnet), entpackt und mit seinen Blockprüfungen wieder gepackt. An öffentlichen Spielständen geprüft

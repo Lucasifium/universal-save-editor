@@ -1423,26 +1423,13 @@ pub(super) const WANDERING_SWORD: Spec = Spec {
 
 // ------------------------------------------------------------------ Stellar Blade
 
-pub(super) const STELLAR_BLADE_ITEMS: &[(&str, &str)] = &[
-    ("BetaCrystal", "Beta crystal (probably the Gold balance)"), ("LowDensityWafer", "Low-density wafer (nano element)"), ("HighDensityWafer", "High-density wafer (nano element)"),
-    ("2DQuantumWafer", "2D quantum wafer (nano element)"), ("PolymerOrganicFilm", "Polymer organic film"), ("ElastomerFiber", "Elastomer fiber"),
-    ("ECelluloseRayon", "Cellulose rayon"), ("BodyCore", "Body core"), ("betacore", "Beta core"), ("BurstCore", "Burst core"),
-    ("DroneCore", "Drone core"), ("GearCore", "Gear core"), ("WeaponCore_Damaged", "Damaged weapon core"), ("SPInitializer", "Skill reset item"),
-    ("HP_Potion", "Health potion"), ("HP_Potion_Small", "Small health potion"), ("Recovery_HP_Potion", "Recovery potion"),
-    ("ResurrectionItem", "Resurrection item"), ("PulseGrenade", "Pulse grenade"), ("HealGrenade", "Heal grenade"),
-    ("ConcussionGrenade", "Concussion grenade"), ("FlashGrenade", "Flash grenade"), ("TrapGrenade", "Trap grenade"),
-    ("Bullet_Normal", "Standard rounds"), ("Bullet_Scatter", "Scatter rounds"), ("Bullet_Railgun", "Railgun rounds"),
-    ("Bullet_Explosive", "Explosive rounds"), ("Bullet_Missile", "Missiles"), ("ETC_Item_VendingMachineCoin", "Vending machine coin"),
-    ("Money_JunkIron_A", "Junk iron A"), ("Money_JunkIron_B", "Junk iron B"), ("Money_JunkIron_C", "Junk iron C"),
-];
-
 pub(super) const STELLAR_BLADE: Spec = Spec {
     name: "Stellar Blade",
     tab: "Eve",
     accent: (200, 205, 220),
     kind: Some("Unreal Engine save (SBSaveGame)"),
     markers: &["/DataMap_SBActor/PlayerActor/HP", "/DataMap_SBItem/Item/Inventory"],
-    subtitle: "StellarBladeSave00.sav in %LOCALAPPDATA%\\SB\\Saved\\SaveGames\\<Steam id>. Item names are the game's internal ids; the save's CRC-32 is written again on save. Checked on a real early-game save.",
+    subtitle: "StellarBladeSave00.sav in %LOCALAPPDATA%\\SB\\Saved\\SaveGames\\<Steam id>. The save's checksum is written again on save.",
     tiles: &[("Skill points", "/DataMap_SBActor/PlayerActor/SP"), ("Level", "/DataMap_SBActor/PlayerActor/SPLevel"), ("Beta gauge", "/DataMap_SBActor/PlayerActor/BetaGauge")],
     sections: &[
         Section {
@@ -1467,7 +1454,7 @@ pub(super) const STELLAR_BLADE: Spec = Spec {
         title: "Inventory",
         path: "/DataMap_SBItem/Item/Inventory",
         shape: Shape::Array { id_key: "/ItemInstance/ItemAlias", qty_keys: &["/ItemInstance/ItemCount", "/ItemInstance/ItemChargeCount"], empty: &[] },
-        names: STELLAR_BLADE_ITEMS,
+        names: crate::fmt::gvas_items::STELLAR_BLADE,
         max: Some(Max {
             ids: &["LowDensityWafer", "HighDensityWafer", "2DQuantumWafer", "PolymerOrganicFilm", "ElastomerFiber", "ECelluloseRayon"],
             cap: 1000,

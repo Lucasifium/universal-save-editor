@@ -747,6 +747,64 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# src/fmt/gvas_items.rs
+
+Everything else is in the Values tab.
+= その他はすべて「値」タブにあります。
+
+Tick an item and save; it joins Eve's inventory. Only items you don't have yet are listed. Story items and add-on content are left out.
+= アイテムにチェックを入れて保存すると、イヴの所持品に加わります。まだ持っていないアイテムだけが表示されます。ストーリー用のアイテムと追加コンテンツは含まれません。
+
+Tick an item or set a count and save; it joins your bag. Only items you don't have yet are listed. Weapons, keys and story items are left out.
+= アイテムにチェックを入れるか数を設定して保存すると、所持品に加わります。まだ持っていないアイテムだけが表示されます。武器、鍵、ストーリー用のアイテムは含まれません。
+
+Nano Suits
+= ナノスーツ
+
+Hairstyles
+= 髪型
+
+Glasses
+= メガネ
+
+Earrings
+= イヤリング
+
+Adam and Lily's outfits
+= アダムとリリーの衣装
+
+Drone packs
+= ドローンパック
+
+Exospines
+= エクソスパイン
+
+Amulets
+= アミュレット
+
+Defense parts
+= 防御パーツ
+
+Clothing
+= 衣装
+
+Upgrade materials
+= 強化素材
+
+StellarBladeSave00.sav in %LOCALAPPDATA%\\SB\\Saved\\SaveGames\\<Steam id>. The save's checksum is written again on save.
+= %LOCALAPPDATA%\SB\Saved\SaveGames\<Steam ID> の StellarBladeSave00.sav。チェックサムは保存時に書き直されます。
+
+Game screen: Ergo, level, humanity, the six stats, and every item by name with its count. Add amulets, defense parts, clothing, consumables and upgrade materials
+= ゲーム画面：エルゴ、レベル、人間性、6つのステータス、名前付きの全アイテムとその数。アミュレット、防御パーツ、衣装、消耗品、強化素材を追加できます
+
+Game screen: Eve's health, shield, gauges, level, experience and skill points, the play time and difficulty, and every item by name with its count. Add Nano Suits, hairstyles, accessories, gear and Exospines, or max out the crafting materials
+= ゲーム画面：イヴの体力、シールド、各ゲージ、レベル、経験値、スキルポイント、プレイ時間と難易度、名前付きの全アイテムとその数。ナノスーツ、髪型、アクセサリー、ギア、エクソスパインの追加や、製作素材の最大化ができます
+
+Game screen: health of the player and other characters, money, every item by name with its count and the ammo it holds, and the save count
+= ゲーム画面：プレイヤーと他のキャラクターの体力、所持金、名前付きの全アイテムとその数、装填された弾薬、セーブ回数
+
+# src/game_ui/re_box.rs
+
 # src/game_ui/astroneer.rs
 
 Full stacks
@@ -3228,7 +3286,7 @@ Trinkets worn by heroes are kept with the heroes, in the roster file. Some can o
 {0} in the estate's keeping
 = 領地に{0}個
 
-# # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
+# src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
 
 Unlock every blueprint found
 = 見つけた設計図をすべて解放
@@ -3491,7 +3549,7 @@ Game screen: runes, Boss Stem Cells, every blueprint by name, the Legendary Forg
 Game screen: coins, power-up ranks, golden eggs, and every character, stage, weapon, Arcana and relic by name. The checksum is worked out again on save.
 = ゲーム画面: コイン、パワーアップのランク、金のたまご、名前付きの全キャラクター、ステージ、武器、アルカナ、レリック。保存時にチェックサムを再計算します。
 
-# # src/game_ui/brotato.rs
+# src/game_ui/brotato.rs
 
 Brotato
 = Brotato
@@ -3508,7 +3566,7 @@ The Abyss
 The Jungle
 = The Jungle
 
-# # src/game_ui/dead_cells.rs
+# src/game_ui/dead_cells.rs
 
 Weapons and skills
 = 武器とスキル
@@ -11504,9 +11562,6 @@ Items and currencies
 Item names come from the game's data; an item the editor doesn't know yet shows as Item and its number. 999 is the most the editor lets you set.
 = アイテム名はゲームデータに基づきます。エディターがまだ知らないアイテムは「Item」と番号で表示されます。エディターで設定できる上限は 999 です。
 
-Items are listed by their ID because the game's item names aren't in the save. Everything else is in the Values tab.
-= ゲームのアイテム名はセーブに含まれないため、アイテムはIDで表示されます。その他はすべて「値」タブにあります。
-
 Items are shown by their template name. Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
 = アイテムはテンプレート名で表示されます。所持金、レベル、XPを変更してもセーブのみ更新され、セーブ一覧の概要は次回ゲームがセーブするときに更新されます。
 
@@ -16306,9 +16361,6 @@ Saves\\0.celeste … 2.celeste. Times are in ticks of 100 nanoseconds (10,000,00
 
 Skills and personality go from 0 to 1000; every 100 is one point on the game's bars. Sims carry their file name (user00012 is Characters\\User00012.iff). Townies and visitors are under Other Sims on the Values tab with Rarely needed on.
 = スキルと性格は0～1000で、100ごとにゲームのバーの1目盛りになります。Simにはファイル名が付きます（user00012はCharacters\User00012.iff）。タウニーと訪問者は、「値」タブで「めったに使わない値」をオンにした際の「その他のSim」にあります。
-
-StellarBladeSave00.sav in %LOCALAPPDATA%\\SB\\Saved\\SaveGames\\<Steam id>. Item names are the game's internal ids; the save's CRC-32 is written again on save. Checked on a real early-game save.
-= StellarBladeSave00.sav(%LOCALAPPDATA%\SB\Saved\SaveGames\<Steam id>)。アイテム名はゲーム内部のIDです。セーブのCRC-32は保存時に書き直されます。序盤の実際のセーブで確認済みで.
 
 The save file from %LOCALAPPDATA%\\UNDERTALE_YELLOW (the one with Save1 and Items sections). Stats, gold, equipment names, the eight item slots and the play time. Layout from KockaAdmiralac's uty-save-editor.
 = %LOCALAPPDATA%\UNDERTALE_YELLOWにあるセーブファイル(Save1とItemsセクションがあるもの)です。ステータス、ゴールド、装備名、8つのアイテム枠、プレイ時間を扱います。構造はKockaAdmiralacのuty-save-editorに基づきます。
@@ -31054,12 +31106,6 @@ Game screen: Clams, each friend's level, heart and juice in Headspace and Farawa
 
 Game screen: DNA fragments, the pilot's records and every perk with its level and lock, from CurrentPlayerSave.sav (the unlocked perks and blueprints stay in the Tree). Checked on a public save
 = ゲーム画面: CurrentPlayerSave.sav の DNA フラグメント、パイロットの記録、すべてのパークのレベルとロット (アンロック済みのパークとブループリントはツリーに残ります)。公開セーブで確認済みですが
-
-Game screen: Ergo, level, humanity, the six stats, and every item's count. Checked on a public save
-= ゲーム画面: Ergo、レベル、人間性、6 つのステータス、すべてのアイテムの所持数。公開セーブで確認済みですが
-
-Game screen: Eve's health, shield, gauges, level, experience and skill points, the play time and difficulty, and an inventory table with counts and levels (item names are the game's internal ids). The save's CRC-32 is written again. Checked on a real early-game save
-= ゲーム画面: Eve の体力、シールド、ゲージ、レベル、経験値、スキルポイント、プレイ時間、難易度、所持数とレベルを示すインベントリ表 (アイテム名はゲーム内部の ID)。セーブの CRC-32 は書き直されます。序盤の実際のセーブで確認済みですが
 
 Game screen: Ezio's akçe, smoke bombs, throwing knives, poison and bullets. The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves
 = ゲーム画面: Ezio の akçe、煙幕弾、投げナイフ、毒、弾丸。セーブのスクランブルを解除し (アカウントのキーはファイルから算出)、展開して、ブロックチェックとともに再び圧縮します。公開セーブで確認済みですが

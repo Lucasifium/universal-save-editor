@@ -747,6 +747,64 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# src/fmt/gvas_items.rs
+
+Everything else is in the Values tab.
+= 나머지는 모두 값 탭에 있습니다.
+
+Tick an item and save; it joins Eve's inventory. Only items you don't have yet are listed. Story items and add-on content are left out.
+= 아이템을 선택하고 저장하면 이브의 인벤토리에 추가됩니다. 아직 없는 아이템만 표시됩니다. 스토리 아이템과 추가 콘텐츠는 제외됩니다.
+
+Tick an item or set a count and save; it joins your bag. Only items you don't have yet are listed. Weapons, keys and story items are left out.
+= 아이템을 선택하거나 개수를 정하고 저장하면 가방에 추가됩니다. 아직 없는 아이템만 표시됩니다. 무기, 열쇠, 스토리 아이템은 제외됩니다.
+
+Nano Suits
+= 나노 슈트
+
+Hairstyles
+= 헤어스타일
+
+Glasses
+= 안경
+
+Earrings
+= 귀걸이
+
+Adam and Lily's outfits
+= 아담과 릴리의 의상
+
+Drone packs
+= 드론 팩
+
+Exospines
+= 엑소스파인
+
+Amulets
+= 아뮬렛
+
+Defense parts
+= 방어 파츠
+
+Clothing
+= 의상
+
+Upgrade materials
+= 강화 재료
+
+StellarBladeSave00.sav in %LOCALAPPDATA%\\SB\\Saved\\SaveGames\\<Steam id>. The save's checksum is written again on save.
+= %LOCALAPPDATA%\SB\Saved\SaveGames\<Steam ID>의 StellarBladeSave00.sav. 체크섬은 저장할 때 다시 기록됩니다.
+
+Game screen: Ergo, level, humanity, the six stats, and every item by name with its count. Add amulets, defense parts, clothing, consumables and upgrade materials
+= 게임 화면: 에르고, 레벨, 인간성, 여섯 가지 능력치, 이름으로 표시되는 모든 아이템과 개수. 아뮬렛, 방어 파츠, 의상, 소모품, 강화 재료를 추가할 수 있습니다
+
+Game screen: Eve's health, shield, gauges, level, experience and skill points, the play time and difficulty, and every item by name with its count. Add Nano Suits, hairstyles, accessories, gear and Exospines, or max out the crafting materials
+= 게임 화면: 이브의 체력, 실드, 게이지, 레벨, 경험치, 스킬 포인트, 플레이 시간과 난이도, 이름으로 표시되는 모든 아이템과 개수. 나노 슈트, 헤어스타일, 액세서리, 기어, 엑소스파인을 추가하거나 제작 재료를 최대로 채울 수 있습니다
+
+Game screen: health of the player and other characters, money, every item by name with its count and the ammo it holds, and the save count
+= 게임 화면: 플레이어와 다른 캐릭터의 체력, 돈, 이름으로 표시되는 모든 아이템과 개수 및 장전된 탄약, 저장 횟수
+
+# src/game_ui/re_box.rs
+
 # src/game_ui/astroneer.rs
 
 Full stacks
@@ -3228,7 +3286,7 @@ Trinkets worn by heroes are kept with the heroes, in the roster file. Some can o
 {0} in the estate's keeping
 = 영지에 {0}개 보관 중
 
-# # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
+# src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
 
 Unlock every blueprint found
 = 찾은 설계도 모두 해금
@@ -3491,7 +3549,7 @@ Game screen: runes, Boss Stem Cells, every blueprint by name, the Legendary Forg
 Game screen: coins, power-up ranks, golden eggs, and every character, stage, weapon, Arcana and relic by name. The checksum is worked out again on save.
 = 게임 화면: 코인, 파워업 등급, 황금 달걀, 그리고 모든 캐릭터, 스테이지, 무기, 아르카나, 유물을 이름으로 표시. 저장할 때 체크섬을 다시 계산합니다.
 
-# # src/game_ui/brotato.rs
+# src/game_ui/brotato.rs
 
 Brotato
 = Brotato
@@ -3508,7 +3566,7 @@ The Abyss
 The Jungle
 = The Jungle
 
-# # src/game_ui/dead_cells.rs
+# src/game_ui/dead_cells.rs
 
 Weapons and skills
 = 무기와 스킬
@@ -11524,9 +11582,6 @@ Items and currencies
 Item names come from the game's data; an item the editor doesn't know yet shows as Item and its number. 999 is the most the editor lets you set.
 = 아이템 이름은 게임 데이터에서 가져옵니다. 편집기가 아직 알지 못하는 아이템은 아이템과 번호로 표시됩니다. 편집기에서 설정할 수 있는 최대값은 999입니다.
 
-Items are listed by their ID because the game's item names aren't in the save. Everything else is in the Values tab.
-= 게임의 아이템 이름이 세이브에 없으므로 아이템은 ID로 표시됩니다. 나머지는 모두 값 탭에 있습니다.
-
 Items are shown by their template name. Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
 = 아이템은 템플릿 이름으로 표시됩니다. 돈, 레벨, XP를 변경하면 세이브만 갱신되며, 세이브 목록의 요약은 게임이 다음에 저장할 때 갱신됩니다.
 
@@ -16306,9 +16361,6 @@ SaveData.txt from a Daggerfall Unity save folder (LocalLow\\Daggerfall Workshop\
 
 Saves\\0.celeste … 2.celeste. Times are in ticks of 100 nanoseconds (10,000,000 per second).
 = Saves\0.celeste … 2.celeste입니다. 시간은 100나노초 단위의 틱입니다(초당 10,000,000틱).
-
-StellarBladeSave00.sav in %LOCALAPPDATA%\\SB\\Saved\\SaveGames\\<Steam id>. Item names are the game's internal ids; the save's CRC-32 is written again on save. Checked on a real early-game save.
-= %LOCALAPPDATA%\SB\Saved\SaveGames\<Steam id>의 StellarBladeSave00.sav입니다. 아이템 이름은 게임 내부 ID이며 세이브의 CRC-32는 저장할 때 다시 기록됩니다. 실제 초반 세이브로 확인했습니다
 
 The save file from %LOCALAPPDATA%\\UNDERTALE_YELLOW (the one with Save1 and Items sections). Stats, gold, equipment names, the eight item slots and the play time. Layout from KockaAdmiralac's uty-save-editor.
 = %LOCALAPPDATA%\UNDERTALE_YELLOW의 세이브 파일입니다(Save1과 Items 섹션이 있는 파일). 스탯, 골드, 장비 이름, 여덟 개의 아이템 슬롯, 플레이 시간이 들어 있습니다. 구조는 KockaAdmiralac의 uty-save-editor를 따랐습니다.
@@ -31056,12 +31108,6 @@ Game screen: Clams, each friend's level, heart and juice in Headspace and Farawa
 
 Game screen: DNA fragments, the pilot's records and every perk with its level and lock, from CurrentPlayerSave.sav (the unlocked perks and blueprints stay in the Tree). Checked on a public save
 = 게임 화면: DNA 조각, 파일럿의 기록, 그리고 CurrentPlayerSave.sav의 모든 퍽과 그 레벨 및 잠금(해금된 퍽과 설계도는 트리에 남음). 공개 세이브로 확인했습니다
-
-Game screen: Ergo, level, humanity, the six stats, and every item's count. Checked on a public save
-= 게임 화면: Ergo, 레벨, 인간성, 능력치 6종, 모든 아이템의 개수. 공개 세이브로 확인했습니다
-
-Game screen: Eve's health, shield, gauges, level, experience and skill points, the play time and difficulty, and an inventory table with counts and levels (item names are the game's internal ids). The save's CRC-32 is written again. Checked on a real early-game save
-= 게임 화면: Eve의 체력, 실드, 게이지, 레벨, 경험치, 스킬 포인트, 플레이 시간과 난이도, 그리고 개수와 레벨이 있는 인벤토리 표(아이템 이름은 게임의 내부 ID). 세이브의 CRC-32는 다시 기록됩니다. 초반부 실제 세이브로 확인했습니다
 
 Game screen: Ezio's akçe, smoke bombs, throwing knives, poison and bullets. The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves
 = 게임 화면: Ezio의 akçe, 연막탄, 투척용 칼, 독, 총알. 세이브는 스크램블이 해제되고(계정 키는 파일에서 계산) 압축 해제 후 블록 검사와 함께 다시 압축됩니다. 공개 세이브로 확인했습니다

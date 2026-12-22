@@ -1908,13 +1908,7 @@ pub(super) const LIES_OF_P: Spec = Spec {
         title: "Items",
         path: "/CharacterSaveData/CharacterItem/PlayerItems",
         shape: Shape::Array { id_key: "FirstCodeName", qty_keys: &["Count"], empty: &[] },
-        names: &[
-            ("Reinforce_Blade_Common_G1", "Hidden Moonstone"), ("Reinforce_Blade_Common_G2", "Crescent Moonstone"),
-            ("Reinforce_Blade_Common_G3", "Half Moonstone"), ("Reinforce_Blade_Common_G4", "Full Moonstone"),
-            ("Reinforce_Hero_G1", "Dark Moon Moonstone of the Covenant"), ("Reinforce_Hero_G2", "Full Moonstone of the Covenant"),
-            ("Reinforce_SlaveArm_G1", "Legion Caliber"), ("Exchange_GoldenFruit", "Gold Coin Fruit"),
-            ("Consume_Rechargeable_1", "Pulse Cell"), ("Helpmate_Material", "Star Fragment"),
-        ],
+        names: crate::fmt::gvas_items::LIES_OF_P,
         max: None,
     }],
     tables: &[Table {

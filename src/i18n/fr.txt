@@ -747,6 +747,64 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Relancer la recherche sur les lecteurs
 
+# src/fmt/gvas_items.rs
+
+Everything else is in the Values tab.
+= Tout le reste est dans l'onglet Valeurs.
+
+Tick an item and save; it joins Eve's inventory. Only items you don't have yet are listed. Story items and add-on content are left out.
+= Cochez un objet et enregistrez ; il rejoint l'inventaire d'Eve. Seuls les objets que vous n'avez pas encore sont listés. Les objets d'histoire et le contenu additionnel sont exclus.
+
+Tick an item or set a count and save; it joins your bag. Only items you don't have yet are listed. Weapons, keys and story items are left out.
+= Cochez un objet ou indiquez une quantité et enregistrez ; il rejoint votre sac. Seuls les objets que vous n'avez pas encore sont listés. Les armes, les clés et les objets d'histoire sont exclus.
+
+Nano Suits
+= Nanocombinaisons
+
+Hairstyles
+= Coiffures
+
+Glasses
+= Lunettes
+
+Earrings
+= Boucles d'oreilles
+
+Adam and Lily's outfits
+= Tenues d'Adam et Lily
+
+Drone packs
+= Packs de drone
+
+Exospines
+= Exospines
+
+Amulets
+= Amulettes
+
+Defense parts
+= Pièces de défense
+
+Clothing
+= Vêtements
+
+Upgrade materials
+= Matériaux d'amélioration
+
+StellarBladeSave00.sav in %LOCALAPPDATA%\\SB\\Saved\\SaveGames\\<Steam id>. The save's checksum is written again on save.
+= StellarBladeSave00.sav dans %LOCALAPPDATA%\SB\Saved\SaveGames\<identifiant Steam>. La somme de contrôle est réécrite à l'enregistrement.
+
+Game screen: Ergo, level, humanity, the six stats, and every item by name with its count. Add amulets, defense parts, clothing, consumables and upgrade materials
+= Écran de jeu : Ergo, niveau, humanité, les six caractéristiques et chaque objet par son nom avec sa quantité. Ajoutez amulettes, pièces de défense, vêtements, consommables et matériaux d'amélioration
+
+Game screen: Eve's health, shield, gauges, level, experience and skill points, the play time and difficulty, and every item by name with its count. Add Nano Suits, hairstyles, accessories, gear and Exospines, or max out the crafting materials
+= Écran de jeu : santé, bouclier, jauges, niveau, expérience et points de compétence d'Eve, temps de jeu et difficulté, et chaque objet par son nom avec sa quantité. Ajoutez nanocombinaisons, coiffures, accessoires, équipements et Exospines, ou remplissez les matériaux d'artisanat
+
+Game screen: health of the player and other characters, money, every item by name with its count and the ammo it holds, and the save count
+= Écran de jeu : santé du joueur et des autres personnages, argent, chaque objet par son nom avec sa quantité et les munitions qu'il contient, et le nombre de sauvegardes
+
+# src/game_ui/re_box.rs
+
 # src/game_ui/astroneer.rs
 
 Full stacks
@@ -3228,7 +3286,7 @@ Trinkets worn by heroes are kept with the heroes, in the roster file. Some can o
 {0} in the estate's keeping
 = {0} en réserve au domaine
 
-# # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
+# src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
 
 Unlock every blueprint found
 = Débloquer tous les plans trouvés
@@ -3491,7 +3549,7 @@ Game screen: runes, Boss Stem Cells, every blueprint by name, the Legendary Forg
 Game screen: coins, power-up ranks, golden eggs, and every character, stage, weapon, Arcana and relic by name. The checksum is worked out again on save.
 = Écran du jeu : pièces, rangs des améliorations, œufs dorés, et tous les personnages, niveaux, armes, arcanes et reliques par nom. La somme de contrôle est recalculée à l'enregistrement.
 
-# # src/game_ui/brotato.rs
+# src/game_ui/brotato.rs
 
 Brotato
 = Brotato
@@ -3508,7 +3566,7 @@ The Abyss
 The Jungle
 = The Jungle
 
-# # src/game_ui/dead_cells.rs
+# src/game_ui/dead_cells.rs
 
 Weapons and skills
 = Armes et compétences
@@ -11512,9 +11570,6 @@ Items and currencies
 Item names come from the game's data; an item the editor doesn't know yet shows as Item and its number. 999 is the most the editor lets you set.
 = Les noms des objets viennent des données du jeu ; un objet encore inconnu de l'éditeur apparaît comme Item suivi de son numéro. 999 est le maximum que l'éditeur permet.
 
-Items are listed by their ID because the game's item names aren't in the save. Everything else is in the Values tab.
-= Les objets sont listés par ID car les noms d'objets du jeu ne figurent pas dans la sauvegarde. Tout le reste est dans l'onglet Valeurs.
-
 Items are shown by their template name. Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
 = Les objets sont affichés par nom de modèle. Modifier l'argent, les niveaux ou l'XP ne met à jour que la sauvegarde ; le résumé de la liste se met à jour à la prochaine sauvegarde du jeu.
 
@@ -16316,9 +16371,6 @@ Saves\\0.celeste … 2.celeste. Times are in ticks of 100 nanoseconds (10,000,00
 
 Skills and personality go from 0 to 1000; every 100 is one point on the game's bars. Sims carry their file name (user00012 is Characters\\User00012.iff). Townies and visitors are under Other Sims on the Values tab with Rarely needed on.
 = Les compétences et la personnalité vont de 0 à 1000 ; chaque tranche de 100 correspond à un point sur les jauges du jeu. Les Sims portent le nom de leur fichier (user00012 correspond à Characters\User00012.iff). Les citadins et les visiteurs se trouvent sous Autres Sims, onglet Valeurs, avec Rarement utiles activé.
-
-StellarBladeSave00.sav in %LOCALAPPDATA%\\SB\\Saved\\SaveGames\\<Steam id>. Item names are the game's internal ids; the save's CRC-32 is written again on save. Checked on a real early-game save.
-= StellarBladeSave00.sav dans %LOCALAPPDATA%\SB\Saved\SaveGames\<Steam id>. Les noms d'objets sont les identifiants internes du jeu ; le CRC-32 de la sauvegarde est réécrit à l'enregistrement. Vérifié sur une vraie sauvegarde de début de partie.
 
 The save file from %LOCALAPPDATA%\\UNDERTALE_YELLOW (the one with Save1 and Items sections). Stats, gold, equipment names, the eight item slots and the play time. Layout from KockaAdmiralac's uty-save-editor.
 = Le fichier de sauvegarde de %LOCALAPPDATA%\UNDERTALE_YELLOW (celui avec les sections Save1 et Items). Stats, or, noms d'équipement, les huit emplacements d'objets et le temps de jeu. Structure issue de uty-save-editor de KockaAdmiralac.
@@ -31064,12 +31116,6 @@ Game screen: Clams, each friend's level, heart and juice in Headspace and Farawa
 
 Game screen: DNA fragments, the pilot's records and every perk with its level and lock, from CurrentPlayerSave.sav (the unlocked perks and blueprints stay in the Tree). Checked on a public save
 = Écran de jeu : fragments d'ADN, records du pilote et chaque avantage avec son niveau et son verrou, depuis CurrentPlayerSave.sav (les avantages et plans débloqués restent dans l'Arbre). Vérifié sur une sauvegarde publique
-
-Game screen: Ergo, level, humanity, the six stats, and every item's count. Checked on a public save
-= Écran de jeu : Ergo, niveau, humanité, les six stats et le nombre de chaque objet. Vérifié sur une sauvegarde publique
-
-Game screen: Eve's health, shield, gauges, level, experience and skill points, the play time and difficulty, and an inventory table with counts and levels (item names are the game's internal ids). The save's CRC-32 is written again. Checked on a real early-game save
-= Écran de jeu : santé, bouclier, jauges, niveau, expérience et points de compétence d'Eve, temps de jeu et difficulté, et un tableau d'inventaire avec quantités et niveaux (les noms d'objets sont les identifiants internes du jeu). Le CRC-32 de la sauvegarde est réécrit. Vérifié sur une vraie sauvegarde de début de jeu
 
 Game screen: Ezio's akçe, smoke bombs, throwing knives, poison and bullets. The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves
 = Écran de jeu : akçe, bombes fumigènes, couteaux de lancer, poison et balles d'Ezio. La sauvegarde est démêlée (la clé du compte est déduite du fichier), décompressée et recompressée avec ses contrôles de blocs. Vérifié sur des sauvegardes publiques

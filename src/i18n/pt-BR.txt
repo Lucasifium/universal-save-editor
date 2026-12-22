@@ -747,6 +747,64 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Procurar de novo nos discos
 
+# src/fmt/gvas_items.rs
+
+Everything else is in the Values tab.
+= Todo o resto está na aba Valores.
+
+Tick an item and save; it joins Eve's inventory. Only items you don't have yet are listed. Story items and add-on content are left out.
+= Marque um item e salve; ele entra no inventário de Eve. Só aparecem itens que você ainda não tem. Itens da história e conteúdo adicional ficam de fora.
+
+Tick an item or set a count and save; it joins your bag. Only items you don't have yet are listed. Weapons, keys and story items are left out.
+= Marque um item ou defina uma quantidade e salve; ele entra na sua bolsa. Só aparecem itens que você ainda não tem. Armas, chaves e itens da história ficam de fora.
+
+Nano Suits
+= Nanotrajes
+
+Hairstyles
+= Penteados
+
+Glasses
+= Óculos
+
+Earrings
+= Brincos
+
+Adam and Lily's outfits
+= Roupas de Adam e Lily
+
+Drone packs
+= Pacotes de drone
+
+Exospines
+= Exospines
+
+Amulets
+= Amuletos
+
+Defense parts
+= Peças de defesa
+
+Clothing
+= Roupas
+
+Upgrade materials
+= Materiais de melhoria
+
+StellarBladeSave00.sav in %LOCALAPPDATA%\\SB\\Saved\\SaveGames\\<Steam id>. The save's checksum is written again on save.
+= StellarBladeSave00.sav em %LOCALAPPDATA%\SB\Saved\SaveGames\<ID do Steam>. A soma de verificação é regravada ao salvar.
+
+Game screen: Ergo, level, humanity, the six stats, and every item by name with its count. Add amulets, defense parts, clothing, consumables and upgrade materials
+= Tela do jogo: Ergo, nível, humanidade, os seis atributos e cada item pelo nome com a quantidade. Adicione amuletos, peças de defesa, roupas, consumíveis e materiais de melhoria
+
+Game screen: Eve's health, shield, gauges, level, experience and skill points, the play time and difficulty, and every item by name with its count. Add Nano Suits, hairstyles, accessories, gear and Exospines, or max out the crafting materials
+= Tela do jogo: vida, escudo, medidores, nível, experiência e pontos de habilidade de Eve, tempo de jogo e dificuldade, e cada item pelo nome com a quantidade. Adicione nanotrajes, penteados, acessórios, equipamentos e Exospines, ou encha os materiais de criação
+
+Game screen: health of the player and other characters, money, every item by name with its count and the ammo it holds, and the save count
+= Tela do jogo: vida do jogador e de outros personagens, dinheiro, cada item pelo nome com a quantidade e a munição que carrega, e o número de salvamentos
+
+# src/game_ui/re_box.rs
+
 # src/game_ui/astroneer.rs
 
 Full stacks
@@ -3228,7 +3286,7 @@ Trinkets worn by heroes are kept with the heroes, in the roster file. Some can o
 {0} in the estate's keeping
 = {0} guardados na propriedade
 
-# # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
+# src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
 
 Unlock every blueprint found
 = Desbloquear todos os projetos encontrados
@@ -3491,7 +3549,7 @@ Game screen: runes, Boss Stem Cells, every blueprint by name, the Legendary Forg
 Game screen: coins, power-up ranks, golden eggs, and every character, stage, weapon, Arcana and relic by name. The checksum is worked out again on save.
 = Tela do jogo: moedas, níveis de melhorias, ovos dourados e todos os personagens, fases, armas, arcanos e relíquias por nome. A soma de verificação é recalculada ao salvar.
 
-# # src/game_ui/brotato.rs
+# src/game_ui/brotato.rs
 
 Brotato
 = Brotato
@@ -3508,7 +3566,7 @@ The Abyss
 The Jungle
 = The Jungle
 
-# # src/game_ui/dead_cells.rs
+# src/game_ui/dead_cells.rs
 
 Weapons and skills
 = Armas e habilidades
@@ -11514,9 +11572,6 @@ Items and currencies
 Item names come from the game's data; an item the editor doesn't know yet shows as Item and its number. 999 is the most the editor lets you set.
 = Os nomes dos itens vêm dos dados do jogo; um item que o editor ainda não conhece aparece como Item e seu número. 999 é o máximo que o editor permite.
 
-Items are listed by their ID because the game's item names aren't in the save. Everything else is in the Values tab.
-= Os itens são listados por ID porque os nomes dos itens do jogo não estão no save. Todo o resto está na aba Valores.
-
 Items are shown by their template name. Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
 = Os itens são mostrados pelo nome do modelo. Alterar dinheiro, níveis ou XP atualiza apenas o save; o resumo da lista de saves é atualizado na próxima vez que o jogo salvar.
 
@@ -16329,9 +16384,6 @@ Saves\\0.celeste … 2.celeste. Times are in ticks of 100 nanoseconds (10,000,00
 
 Skills and personality go from 0 to 1000; every 100 is one point on the game's bars. Sims carry their file name (user00012 is Characters\\User00012.iff). Townies and visitors are under Other Sims on the Values tab with Rarely needed on.
 = As habilidades e a personalidade vão de 0 a 1000; cada 100 é um ponto nas barras do jogo. Os Sims usam o nome do arquivo (user00012 é Characters\User00012.iff). Moradores e visitantes ficam em Outros Sims, na aba Valores, com Raramente necessários ativado.
-
-StellarBladeSave00.sav in %LOCALAPPDATA%\\SB\\Saved\\SaveGames\\<Steam id>. Item names are the game's internal ids; the save's CRC-32 is written again on save. Checked on a real early-game save.
-= StellarBladeSave00.sav em %LOCALAPPDATA%\SB\Saved\SaveGames\<Steam id>. Os nomes dos itens são os ids internos do jogo; o CRC-32 do save é regravado ao salvar. Verificado em um save real do início do jogo.
 
 The save file from %LOCALAPPDATA%\\UNDERTALE_YELLOW (the one with Save1 and Items sections). Stats, gold, equipment names, the eight item slots and the play time. Layout from KockaAdmiralac's uty-save-editor.
 = O arquivo de save de %LOCALAPPDATA%\UNDERTALE_YELLOW (o que tem as seções Save1 e Items). Atributos, ouro, nomes de equipamentos, os oito slots de itens e o tempo de jogo. Estrutura do uty-save-editor de KockaAdmiralac.
@@ -31065,12 +31117,6 @@ Game screen: Clams, each friend's level, heart and juice in Headspace and Farawa
 
 Game screen: DNA fragments, the pilot's records and every perk with its level and lock, from CurrentPlayerSave.sav (the unlocked perks and blueprints stay in the Tree). Checked on a public save
 = Tela do jogo: fragmentos de DNA, os recordes do piloto e cada perk com seu nível e bloqueio, a partir de CurrentPlayerSave.sav (os perks e projetos desbloqueados ficam na Árvore). Verificado em um save público
-
-Game screen: Ergo, level, humanity, the six stats, and every item's count. Checked on a public save
-= Tela do jogo: Ergo, nível, humanidade, os seis atributos e a quantidade de cada item. Verificado em um save público
-
-Game screen: Eve's health, shield, gauges, level, experience and skill points, the play time and difficulty, and an inventory table with counts and levels (item names are the game's internal ids). The save's CRC-32 is written again. Checked on a real early-game save
-= Tela do jogo: saúde, escudo, medidores, nível, experiência e pontos de habilidade de Eve, o tempo de jogo e a dificuldade, e uma tabela de inventário com quantidades e níveis (os nomes dos itens são os ids internos do jogo). O CRC-32 do save é gravado de novo. Verificado em um save real do início do jogo
 
 Game screen: Ezio's akçe, smoke bombs, throwing knives, poison and bullets. The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves
 = Tela do jogo: akçe, bombas de fumaça, facas de arremesso, veneno e balas de Ezio. O save é desembaralhado (a chave da conta é calculada a partir do arquivo), descompactado e compactado de novo com as verificações de seus blocos. Verificado em saves públicos

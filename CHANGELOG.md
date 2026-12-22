@@ -50,6 +50,9 @@
 - Torment: Tides of Numenera: new screen for shins, XP, health and stat pools of the whole party, and supplies.
 - Vampyr: new screen for shillings, XP, health, blood, ammunition, serums and crafting materials.
 - Might and Magic VII: new screen for gold, food, classes, attributes, resistances, skills and spells.
+- Stellar Blade: add Nano Suits, hairstyles, glasses, earrings, drone packs, gear and Exospines you don't have yet. Every item now shows by its name in the game.
+- Lies of P: add amulets, defense parts, clothing, consumables and upgrade materials. Every item now shows by name.
+- Resident Evil Requiem: weapons, parts, ammo and key items now show by name.
 - Cat Quest II: new screen for level, experience, gold and the levels of equipped gear and spells.
 - Death's Door: new screen for soul energy, stats, life seeds and shrine shards.
 - Monster Sanctuary: new screen for gold and the level, experience and skill points of every monster.

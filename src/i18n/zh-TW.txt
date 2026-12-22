@@ -747,6 +747,64 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜尋驅動器
 
+# src/fmt/gvas_items.rs
+
+Everything else is in the Values tab.
+= 其餘內容都在「數值」標籤頁。
+
+Tick an item and save; it joins Eve's inventory. Only items you don't have yet are listed. Story items and add-on content are left out.
+= 勾選物品並儲存，它就會進入伊芙的物品欄。只列出你還沒有的物品，不包括劇情物品和附加內容。
+
+Tick an item or set a count and save; it joins your bag. Only items you don't have yet are listed. Weapons, keys and story items are left out.
+= 勾選物品或設定數量並儲存，它就會進入你的背包。只列出你還沒有的物品，不包括武器、鑰匙和劇情物品。
+
+Nano Suits
+= 奈米戰衣
+
+Hairstyles
+= 髮型
+
+Glasses
+= 眼鏡
+
+Earrings
+= 耳環
+
+Adam and Lily's outfits
+= 亞當和莉莉的服裝
+
+Drone packs
+= 無人機背包
+
+Exospines
+= Exospine
+
+Amulets
+= 護符
+
+Defense parts
+= 防禦部件
+
+Clothing
+= 服裝
+
+Upgrade materials
+= 強化材料
+
+StellarBladeSave00.sav in %LOCALAPPDATA%\\SB\\Saved\\SaveGames\\<Steam id>. The save's checksum is written again on save.
+= %LOCALAPPDATA%\SB\Saved\SaveGames\<Steam ID> 中的 StellarBladeSave00.sav。儲存時會重新寫入校驗和。
+
+Game screen: Ergo, level, humanity, the six stats, and every item by name with its count. Add amulets, defense parts, clothing, consumables and upgrade materials
+= 遊戲畫面：Ergo、等級、人性、六項屬性，以及依名稱列出的所有物品和數量。可新增護符、防禦部件、服裝、消耗品和強化材料
+
+Game screen: Eve's health, shield, gauges, level, experience and skill points, the play time and difficulty, and every item by name with its count. Add Nano Suits, hairstyles, accessories, gear and Exospines, or max out the crafting materials
+= 遊戲畫面：伊芙的生命、護盾、各種量表、等級、經驗和技能點，遊戲時間和難度，以及依名稱列出的所有物品和數量。可新增奈米戰衣、髮型、飾品、裝備和Exospine，或補滿製作材料
+
+Game screen: health of the player and other characters, money, every item by name with its count and the ammo it holds, and the save count
+= 遊戲畫面：玩家和其他角色的生命，金錢，依名稱列出的所有物品、數量及裝填的彈藥，以及儲存次數
+
+# src/game_ui/re_box.rs
+
 # src/game_ui/astroneer.rs
 
 Full stacks
@@ -3228,7 +3286,7 @@ Trinkets worn by heroes are kept with the heroes, in the roster file. Some can o
 {0} in the estate's keeping
 = 莊園中有 {0} 件
 
-# # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
+# src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
 
 Unlock every blueprint found
 = 解鎖所有已找到的藍圖
@@ -3491,7 +3549,7 @@ Game screen: runes, Boss Stem Cells, every blueprint by name, the Legendary Forg
 Game screen: coins, power-up ranks, golden eggs, and every character, stage, weapon, Arcana and relic by name. The checksum is worked out again on save.
 = 遊戲介面：金幣、強化等級、金蛋，以及按名稱列出的所有角色、關卡、武器、秘法卡和遺物。儲存時重新計算校驗和。
 
-# # src/game_ui/brotato.rs
+# src/game_ui/brotato.rs
 
 Brotato
 = Brotato
@@ -3508,7 +3566,7 @@ The Abyss
 The Jungle
 = The Jungle
 
-# # src/game_ui/dead_cells.rs
+# src/game_ui/dead_cells.rs
 
 Weapons and skills
 = 武器和技能
@@ -11506,9 +11564,6 @@ Items and currencies
 Item names come from the game's data; an item the editor doesn't know yet shows as Item and its number. 999 is the most the editor lets you set.
 = 物品名稱來自遊戲資料；編輯器尚不認識的物品顯示為 Item 加編號。編輯器允許設定的最大值為 999。
 
-Items are listed by their ID because the game's item names aren't in the save. Everything else is in the Values tab.
-= 由於遊戲的物品名稱不在存檔中，物品按 ID 列出。其餘內容都在「數值」標籤頁。
-
 Items are shown by their template name. Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
 = 物品按模板名稱顯示。修改金錢、等級或經驗只會更新存檔；存檔清單中的摘要會在遊戲下次存檔時更新。
 
@@ -16304,9 +16359,6 @@ SaveData.txt from a Daggerfall Unity save folder (LocalLow\\Daggerfall Workshop\
 
 Saves\\0.celeste … 2.celeste. Times are in ticks of 100 nanoseconds (10,000,000 per second).
 = Saves\0.celeste … 2.celeste。時間以 100 納秒的刻度(tick)為單位(每秒 10,000,000)。
-
-StellarBladeSave00.sav in %LOCALAPPDATA%\\SB\\Saved\\SaveGames\\<Steam id>. Item names are the game's internal ids; the save's CRC-32 is written again on save. Checked on a real early-game save.
-= %LOCALAPPDATA%\SB\Saved\SaveGames\<Steam id> 中的 StellarBladeSave00.sav。物品名稱為遊戲內部 ID;儲存時會重新寫入存檔的 CRC-32。已在真實的遊戲初期存檔上檢查.
 
 The save file from %LOCALAPPDATA%\\UNDERTALE_YELLOW (the one with Save1 and Items sections). Stats, gold, equipment names, the eight item slots and the play time. Layout from KockaAdmiralac's uty-save-editor.
 = 來自 %LOCALAPPDATA%\UNDERTALE_YELLOW 的存檔檔案（含 Save1 和 Items 部分的那個）。包含屬性、金幣、裝備名稱、八個物品欄位和遊玩時間。結構參考 KockaAdmiralac 的 uty-save-editor。
@@ -31054,12 +31106,6 @@ Game screen: Clams, each friend's level, heart and juice in Headspace and Farawa
 
 Game screen: DNA fragments, the pilot's records and every perk with its level and lock, from CurrentPlayerSave.sav (the unlocked perks and blueprints stay in the Tree). Checked on a public save
 = 遊戲畫面：來自 CurrentPlayerSave.sav 的 DNA 碎片、飛行員記錄以及每個天賦的等級和鎖定狀態（已解鎖的天賦和藍圖保留在樹狀檢視中）。已在公開存檔上檢查
-
-Game screen: Ergo, level, humanity, the six stats, and every item's count. Checked on a public save
-= 遊戲畫面：Ergo、等級、humanity、六項屬性以及每件物品的數量。已在公開存檔上檢查
-
-Game screen: Eve's health, shield, gauges, level, experience and skill points, the play time and difficulty, and an inventory table with counts and levels (item names are the game's internal ids). The save's CRC-32 is written again. Checked on a real early-game save
-= 遊戲畫面：Eve 的生命值、護盾、計量條、等級、經驗和技能點、遊戲時間和難度，以及帶數量和等級的物品欄表格（物品名稱為遊戲內部 ID）。存檔的 CRC-32 會重新寫入。已在真實的遊戲前期存檔上檢查
 
 Game screen: Ezio's akçe, smoke bombs, throwing knives, poison and bullets. The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves
 = 遊戲畫面：Ezio 的 akçe、煙霧彈、飛刀、毒藥和子彈。存檔會被解除混淆（帳戶金鑰從檔案中推算得出）、解包，並在儲存時連同區塊校驗重新打包。已在公開存檔上檢查

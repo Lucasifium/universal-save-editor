@@ -1035,6 +1035,12 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     if s.name == "Enter the Gungeon" {
         super::gungeon::show(ui, cx);
     }
+    if s.name == "Stellar Blade" {
+        super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick an item and save; it joins Eve's inventory. Only items you don't have yet are listed. Story items and add-on content are left out."));
+    }
+    if s.name == "Lies of P" {
+        super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick an item or set a count and save; it joins your bag. Only items you don't have yet are listed. Weapons, keys and story items are left out."));
+    }
     if s.name.starts_with("Resident Evil 2 (") || s.name.starts_with("Resident Evil 3 (") {
         super::re_box::show(ui, cx, s);
     }
