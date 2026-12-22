@@ -1103,6 +1103,88 @@ Aspects
 Newer additions
 = Aggiunte più recenti
 
+# src/game_ui/inscryption.rs: names
+
+Inscryption
+= Inscryption
+
+Special Dagger
+= Special Dagger
+
+# src/game_ui/inscryption.rs
+
+Kaycee's Mod
+= Kaycee's Mod
+
+Kaycee's Mod deck
+= Mazzo di Kaycee's Mod
+
+Act 1
+= Atto 1
+
+Act 1 deck
+= Mazzo dell'atto 1
+
+Act 2 collection
+= Collezione dell'atto 2
+
+Act 2 deck
+= Mazzo dell'atto 2
+
+Act 3
+= Atto 3
+
+Act 3 currency
+= Valuta dell'atto 3
+
+Act 3 deck
+= Mazzo dell'atto 3
+
+Add a sigil
+= Aggiungi un sigillo
+
+Add an item
+= Aggiungi un oggetto
+
+Added health
+= Salute aggiunta
+
+Added power
+= Potenza aggiunta
+
+Added power, health and sigils are what a card gained at campfires, sacrifice stones and the like.
+= Potenza, salute e sigilli aggiunti sono ciò che una carta ha ottenuto ai falò, alle pietre sacrificali e simili.
+
+Added sigils
+= Sigilli aggiunti
+
+Adds one of each card you don't have yet to the act 2 collection.
+= Aggiunge alla collezione dell'atto 2 una copia di ogni carta che non hai ancora.
+
+Bounty
+= Taglia
+
+Cards
+= Carte
+
+Game screen: the decks of acts 1, 2 and 3 and of Kaycee's Mod, with every card picked by name; power, health and sigils added to a card; items, currency and lives; and the act 2 card collection
+= Schermata di gioco: i mazzi degli atti 1, 2 e 3 e di Kaycee's Mod, con ogni carta scelta per nome; potenza, salute e sigilli aggiunti a una carta; oggetti, valuta e vite; e la collezione di carte dell'atto 2
+
+Get every act 2 card
+= Ottieni tutte le carte dell'atto 2
+
+Pelts
+= Pellicce
+
+The deck keeps its 20 cards. A card you swap in is added to the collection too.
+= Il mazzo mantiene le sue 20 carte. Una carta che inserisci viene aggiunta anche alla collezione.
+
+This card is in the act 2 deck.
+= Questa carta è nel mazzo dell'atto 2.
+
+{0} cards
+= {0} carte
+
 # src/game_ui/noita.rs
 
 A full flask or pouch holds 1000.
@@ -26067,9 +26149,6 @@ Zeni
 Cabin
 = Cabina
 
-SaveFile.gwsave from %USERPROFILE%\\AppData\\LocalLow\\Daniel Mullins Games\\Inscryption. The save's bare values are shown with made-up names and written back as they were. Close the game first and keep a copy.
-= SaveFile.gwsave da %USERPROFILE%\AppData\LocalLow\Daniel Mullins Games\Inscryption. I valori grezzi del salvataggio vengono mostrati con nomi inventati e riscritti così com'erano. Chiudi prima il gioco e conserva una copia.
-
 Act 1 currency
 = Valuta dell'Atto 1
 
@@ -28768,9 +28847,6 @@ Game screen: Yagami's money and HP; decrypted with the game's key and the checks
 
 Game screen: account level and experience, rank, difficulty, and the level and experience of every class and weapon. The game writes every byte of the save one lower; that is undone and redone, and the rest (cosmetics, mods, challenge counters) opens for Tree editing. Checked on a public save
 = Schermata del gioco: livello ed esperienza dell'account, grado, difficoltà, e livello ed esperienza di ogni classe e arma. Il gioco scrive ogni byte del salvataggio diminuito di uno; ciò viene annullato e rifatto, e il resto (cosmetici, mod, contatori delle sfide) si apre per la modifica nell'Albero. Verificato su un salvataggio pubblico
-
-Game screen: act 1 currency and lives, act 2 gold and packs opened, play time. The save's bare values are shown with made-up names and written back as they were. Checked on a public save
-= Schermata del gioco: valuta e vite dell'atto 1, oro e pacchetti aperti dell'atto 2, tempo di gioco. I valori grezzi del salvataggio vengono mostrati con nomi inventati e riscritti com'erano. Verificato su un salvataggio pubblico
 
 Game screen: antimatter, infinity points, eternity points, reality machines and the counters behind them (galaxies, boosts, replicanti, dilation, perk points). Opens the text from Options > Saving > Export save as file (PC and mobile formats). Checked on public sample saves
 = Schermata del gioco: antimateria, punti infinito, punti eternità, macchine della realtà e i contatori dietro di essi (galassie, potenziamenti, replicanti, dilatazione, punti vantaggio). Apre il testo da Opzioni > Salvataggio > Esporta salvataggio come file (formati PC e mobile). Verificato su salvataggi di esempio pubblici

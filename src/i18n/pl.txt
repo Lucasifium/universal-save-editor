@@ -1103,6 +1103,88 @@ Aspects
 Newer additions
 = Nowsze dodatki
 
+# src/game_ui/inscryption.rs: names
+
+Inscryption
+= Inscryption
+
+Special Dagger
+= Special Dagger
+
+# src/game_ui/inscryption.rs
+
+Kaycee's Mod
+= Kaycee's Mod
+
+Kaycee's Mod deck
+= Talia w Kaycee's Mod
+
+Act 1
+= Akt 1
+
+Act 1 deck
+= Talia z aktu 1
+
+Act 2 collection
+= Kolekcja z aktu 2
+
+Act 2 deck
+= Talia z aktu 2
+
+Act 3
+= Akt 3
+
+Act 3 currency
+= Waluta w akcie 3
+
+Act 3 deck
+= Talia z aktu 3
+
+Add a sigil
+= Dodaj pieczęć
+
+Add an item
+= Dodaj przedmiot
+
+Added health
+= Dodane zdrowie
+
+Added power
+= Dodana siła
+
+Added power, health and sigils are what a card gained at campfires, sacrifice stones and the like.
+= Dodana siła, zdrowie i pieczęcie to to, co karta zyskała przy ogniskach, kamieniach ofiarnych i podobnych miejscach.
+
+Added sigils
+= Dodane pieczęcie
+
+Adds one of each card you don't have yet to the act 2 collection.
+= Dodaje do kolekcji z aktu 2 po jednej sztuce każdej brakującej karty.
+
+Bounty
+= Nagroda za głowę
+
+Cards
+= Karty
+
+Game screen: the decks of acts 1, 2 and 3 and of Kaycee's Mod, with every card picked by name; power, health and sigils added to a card; items, currency and lives; and the act 2 card collection
+= Ekran gry: talie z aktów 1, 2 i 3 oraz z Kaycee's Mod, z kartami wybieranymi po nazwie; siła, zdrowie i pieczęcie dodane do karty; przedmioty, waluta i życia; oraz kolekcja kart z aktu 2
+
+Get every act 2 card
+= Zdobądź wszystkie karty z aktu 2
+
+Pelts
+= Skóry
+
+The deck keeps its 20 cards. A card you swap in is added to the collection too.
+= Talia zachowuje swoje 20 kart. Wstawiona karta trafia też do kolekcji.
+
+This card is in the act 2 deck.
+= Ta karta jest w talii z aktu 2.
+
+{0} cards
+= Karty: {0}
+
 # src/game_ui/noita.rs
 
 A full flask or pouch holds 1000.
@@ -26067,9 +26149,6 @@ Zeni
 Cabin
 = Kabina
 
-SaveFile.gwsave from %USERPROFILE%\\AppData\\LocalLow\\Daniel Mullins Games\\Inscryption. The save's bare values are shown with made-up names and written back as they were. Close the game first and keep a copy.
-= SaveFile.gwsave z %USERPROFILE%\AppData\LocalLow\Daniel Mullins Games\Inscryption. Surowe wartości zapisu są wyświetlane pod zmyślonymi nazwami i zapisywane z powrotem w niezmienionej postaci. Najpierw zamknij grę i zachowaj kopię.
-
 Act 1 currency
 = Waluta aktu 1
 
@@ -28768,9 +28847,6 @@ Game screen: Yagami's money and HP; decrypted with the game's key and the checks
 
 Game screen: account level and experience, rank, difficulty, and the level and experience of every class and weapon. The game writes every byte of the save one lower; that is undone and redone, and the rest (cosmetics, mods, challenge counters) opens for Tree editing. Checked on a public save
 = Ekran gry: poziom i doświadczenie konta, ranga, poziom trudności oraz poziom i doświadczenie każdej klasy i broni. Gra zmniejsza każdy bajt zapisu o jeden; edytor odwraca to przy odczycie i stosuje ponownie przy zapisie, a reszta (kosmetyki, mody, liczniki wyzwań) jest dostępna do edycji w Drzewie. Sprawdzono na publicznym zapisie
-
-Game screen: act 1 currency and lives, act 2 gold and packs opened, play time. The save's bare values are shown with made-up names and written back as they were. Checked on a public save
-= Ekran gry: waluta i życia aktu 1, złoto i otwarte paczki aktu 2, czas gry. Surowe wartości zapisu są pokazywane z wymyślonymi nazwami i zapisywane z powrotem w niezmienionej postaci. Sprawdzono na publicznym zapisie
 
 Game screen: antimatter, infinity points, eternity points, reality machines and the counters behind them (galaxies, boosts, replicanti, dilation, perk points). Opens the text from Options > Saving > Export save as file (PC and mobile formats). Checked on public sample saves
 = Ekran gry: antymateria, punkty nieskończoności, punkty wieczności, maszyny rzeczywistości i stojące za nimi liczniki (galaktyki, wzmocnienia, replicanti, dylatacja, punkty perków). Otwiera tekst z Opcje > Zapisywanie > Eksportuj zapis jako plik (formaty PC i mobilny). Sprawdzono na publicznych zapisach przykładowych

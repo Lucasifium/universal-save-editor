@@ -1103,6 +1103,88 @@ Aspects
 Newer additions
 = Añadidos más recientes
 
+# src/game_ui/inscryption.rs: names
+
+Inscryption
+= Inscryption
+
+Special Dagger
+= Special Dagger
+
+# src/game_ui/inscryption.rs
+
+Kaycee's Mod
+= Kaycee's Mod
+
+Kaycee's Mod deck
+= Mazo de Kaycee's Mod
+
+Act 1
+= Acto 1
+
+Act 1 deck
+= Mazo del acto 1
+
+Act 2 collection
+= Colección del acto 2
+
+Act 2 deck
+= Mazo del acto 2
+
+Act 3
+= Acto 3
+
+Act 3 currency
+= Moneda del acto 3
+
+Act 3 deck
+= Mazo del acto 3
+
+Add a sigil
+= Añadir un sigilo
+
+Add an item
+= Añadir un objeto
+
+Added health
+= Salud añadida
+
+Added power
+= Fuerza añadida
+
+Added power, health and sigils are what a card gained at campfires, sacrifice stones and the like.
+= La fuerza, la salud y los sigilos añadidos son lo que una carta ganó en hogueras, piedras de sacrificio y sitios así.
+
+Added sigils
+= Sigilos añadidos
+
+Adds one of each card you don't have yet to the act 2 collection.
+= Añade a la colección del acto 2 una de cada carta que aún no tienes.
+
+Bounty
+= Recompensa
+
+Cards
+= Cartas
+
+Game screen: the decks of acts 1, 2 and 3 and of Kaycee's Mod, with every card picked by name; power, health and sigils added to a card; items, currency and lives; and the act 2 card collection
+= Pantalla del juego: los mazos de los actos 1, 2 y 3 y de Kaycee's Mod, con cada carta elegida por nombre; fuerza, salud y sigilos añadidos a una carta; objetos, moneda y vidas; y la colección de cartas del acto 2
+
+Get every act 2 card
+= Conseguir todas las cartas del acto 2
+
+Pelts
+= Pieles
+
+The deck keeps its 20 cards. A card you swap in is added to the collection too.
+= El mazo conserva sus 20 cartas. La carta que pongas también se añade a la colección.
+
+This card is in the act 2 deck.
+= Esta carta está en el mazo del acto 2.
+
+{0} cards
+= {0} cartas
+
 # src/game_ui/noita.rs
 
 A full flask or pouch holds 1000.
@@ -26075,9 +26157,6 @@ Zeni
 Cabin
 = Cabaña
 
-SaveFile.gwsave from %USERPROFILE%\\AppData\\LocalLow\\Daniel Mullins Games\\Inscryption. The save's bare values are shown with made-up names and written back as they were. Close the game first and keep a copy.
-= SaveFile.gwsave de %USERPROFILE%\AppData\LocalLow\Daniel Mullins Games\Inscryption. Los valores sueltos de la partida se muestran con nombres inventados y se escriben de vuelta tal como estaban. Cierra antes el juego y guarda una copia.
-
 Act 1 currency
 = Moneda del acto 1
 
@@ -28779,9 +28858,6 @@ Game screen: Yagami's money and HP; decrypted with the game's key and the checks
 
 Game screen: account level and experience, rank, difficulty, and the level and experience of every class and weapon. The game writes every byte of the save one lower; that is undone and redone, and the rest (cosmetics, mods, challenge counters) opens for Tree editing. Checked on a public save
 = Pantalla del juego: nivel y experiencia de la cuenta, rango, dificultad, y el nivel y la experiencia de cada clase y arma. El juego escribe cada byte de la partida con una unidad menos; eso se deshace y se rehace, y el resto (cosméticos, mods, contadores de desafíos) se abre para editar en el Árbol. Comprobado con una partida pública
-
-Game screen: act 1 currency and lives, act 2 gold and packs opened, play time. The save's bare values are shown with made-up names and written back as they were. Checked on a public save
-= Pantalla del juego: moneda y vidas del acto 1, oro y paquetes abiertos del acto 2, tiempo de juego. Los valores sin nombre de la partida se muestran con nombres inventados y se escriben de nuevo tal como estaban. Comprobado con una partida pública
 
 Game screen: antimatter, infinity points, eternity points, reality machines and the counters behind them (galaxies, boosts, replicanti, dilation, perk points). Opens the text from Options > Saving > Export save as file (PC and mobile formats). Checked on public sample saves
 = Pantalla del juego: antimateria, puntos de infinito, puntos de eternidad, máquinas de realidad y los contadores relacionados (galaxias, impulsos, replicanti, dilatación, puntos de ventaja). Abre el texto de Options > Saving > Export save as file (formatos de PC y móvil). Comprobado con partidas de muestra públicas

@@ -4,6 +4,8 @@ pub mod adventure_creator;
 pub mod bedrock_db;
 pub mod balatro_cards;
 pub mod brotato_names;
+pub mod inscryption;
+pub mod inscryption_names;
 pub mod noita_names;
 pub mod deadcells_names;
 pub mod hxbit;
