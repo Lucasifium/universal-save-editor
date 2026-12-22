@@ -171,7 +171,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Weapons", label, "Ammo"], at + 12, Kind::U32, 0, 99_999);
         }
     }
-    Ok(b.finish(l.kind, Checksum::Custom(fix_sum)).with_note(crate::i18n::tx("Close the game first. The save's checksum is rewritten. Money is kept in two places and both should match; the on-screen figure is what counts up and down.")))
+    Ok(b.finish(l.kind, Checksum::Custom(fix_sum)).with_note(crate::i18n::tx("Close the game first. Money is kept in two places and both should match; the on-screen figure is what counts up and down.")))
 }
 
 #[cfg(test)]

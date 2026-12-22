@@ -37,7 +37,9 @@ fn sums(d: &[u8]) -> (u32, u32) {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    if d.len() != SIZE {
+    // The place the game was saved at comes first. Ys: Memories of Celceta saves have the same size and checksums,
+    // but not this.
+    if d.len() != SIZE || &d[4..8] != b"map/" {
         return false;
     }
     let (a, b) = sums(d);
@@ -129,6 +131,7 @@ mod tests {
     #[test]
     fn added_items_are_marked_as_owned() {
         let mut d = vec![0u8; SIZE];
+        d[4..8].copy_from_slice(b"map/");
         d[STATS..STATS + 4].copy_from_slice(&1u32.to_le_bytes());
         d[EQUIP..EQUIP + 10].fill(0xFF);
         fix(&mut d, &[]);
@@ -143,6 +146,14 @@ mod tests {
         assert_eq!((rd(&out, ITEMS + 2 * 316), out[OWNED + 316 / 4] & 1), (999, 1));
         assert_eq!((rd(&out, EQUIP), out[OWNED + 2] & 0b1100), (9, 0b0100));
         assert_eq!(out[STATS + 12..STATS + 16], 500f32.to_le_bytes());
+    }
+
+    #[test]
+    fn a_save_without_a_place_is_refused() {
+        let mut d = vec![0u8; SIZE];
+        d[1] = 9;
+        fix(&mut d, &[]);
+        assert!(!looks(&d), "Ys: Memories of Celceta");
     }
 
     /// `YS8_SAVES`: a folder of real saves. Every count and level goes to its limit.

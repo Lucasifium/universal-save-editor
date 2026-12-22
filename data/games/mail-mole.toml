@@ -1,0 +1,11 @@
+name = "Mail Mole"
+tab = "Molty"
+accent = [170, 120, 70]
+kind = "Unreal Engine save (GameSave_C)"
+markers = ["/Data/TotalCarrots_5_A525EA38480E29DB0FFFFE83161EB55C", "/Data/TotalRadishes_48_27FFF89940C2F4DFAD35D3B3C7127F15", "/Data/TotalPowercells_28_33A872A54B1506A29DA00BA4E9505ECA"]
+subtitle = 'Slot 1 - Gold.sav (one file per slot) from AppData\Local\MailMole\Saved\SaveGames. Carrots, radishes and power cells. Close the game first.'
+tiles = [
+    ["Carrots", "/Data/TotalCarrots_5_A525EA38480E29DB0FFFFE83161EB55C"],
+    ["Radishes", "/Data/TotalRadishes_48_27FFF89940C2F4DFAD35D3B3C7127F15"],
+    ["Power cells", "/Data/TotalPowercells_28_33A872A54B1506A29DA00BA4E9505ECA"],
+]

@@ -1,0 +1,22 @@
+name = "Car Mechanic Simulator 2015"
+tab = "Garage"
+accent = [200, 60, 50]
+kind = "Easy Save 2 file"
+markers = ["/money", "/xp", "/bankLoan", "/Stats_Bolts"]
+subtitle = 'global (one file per profile) from AppData\LocalLow\Red Dot Games\Car Mechanic Simulator 2015\profile1. Money, experience and totals. Close the game first.'
+tiles = [
+    ["Money", "/money"],
+    ["Experience", "/xp"],
+]
+
+[[sections]]
+title = "Totals"
+rows = [
+    ["Jobs completed", "/Stats_JobsCompletted"],
+    ["Parts repaired", "/Stats_PartsRepaired"],
+    ["Parts removed", "/Stats_PartsUnmounted"],
+    ["Bolts turned", "/Stats_Bolts"],
+    ["Cars owned", "/Stats_CarsOwned"],
+    ["Cars sold", "/Stats_CarsSold"],
+    ["Money earned", "/Stats_MoneyIncome"],
+]

@@ -1,0 +1,28 @@
+name = "Project Wingman"
+tab = "Conquest"
+accent = [80, 130, 200]
+kind = "Unreal Engine save (ConquestSaveGame_C)"
+markers = ["/CQ_AircraftUnlock", "/PersistentCash", "/ThermalEngines"]
+subtitle = 'Conquest.sav from AppData\Local\ProjectWingman\Saved\SaveGames. Credits, alert level and unlocked aircraft of a Conquest run. Close the game first.'
+tiles = [
+    ["Credits", "/Cash"],
+    ["Kept credits", "/PersistentCash"],
+]
+
+[[sections]]
+title = "Conquest"
+rows = [
+    ["Score", "/TotalScore"],
+    ["Alert level", "/AlertLevel"],
+    ["Alert progress", "/AlertProgress"],
+    ["Thermal engines", "/ThermalEngines"],
+]
+
+[[tables]]
+title = "Aircraft"
+path = "/CQ_AircraftUnlock"
+name = ["/CQ_id_25_09478268441F52B2D438EE84F82D4C4A"]
+cols = [
+    ["Unlocked", "/CQ_Unlocked_16_9F7AE5304E6EAA8ED32E01894A5FF6DA"],
+    ["Bought", "/CQ_Purchased_17_A1BC0C5C432BC6913F497CAAFD11D2ED"],
+]

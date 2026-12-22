@@ -1,0 +1,17 @@
+name = "No Straight Roads"
+tab = "Bunk Bed Junction"
+accent = [240, 60, 170]
+kind = "Unreal Engine save (BP_00_GP_SaveGame_C)"
+markers = ["/TotalFanAmount", "/UsedFanAmount", "/MiniQwasaCount"]
+subtitle = 'SaveGame1_EE.sav (one file per slot) from AppData\Local\NoStraightRoads\Saved\SaveGames. Fans and Mini-Qwasas. Close the game first.'
+tiles = [
+    ["Fans", "/TotalFanAmount"],
+    ["Mini-Qwasas", "/MiniQwasaCount"],
+]
+
+[[sections]]
+title = "Totals"
+rows = [
+    ["Fans spent", "/UsedFanAmount"],
+    ["Times fed", "/TotalFeedCount"],
+]

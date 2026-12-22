@@ -1,0 +1,16 @@
+name = "RIDE 4"
+tab = "Rider"
+accent = [60, 120, 220]
+kind = "Unreal Engine save (SavePlayerProfile_BP_C)"
+markers = ["/PlayerProfile/PlayerProgress/SavedRewardData/PlayerCredits", "/PlayerProfile/PlayerProgress/SavedRewardData/PlayerExp"]
+subtitle = 'PlayerProfile.sav from AppData\Local\ride4\Saved\SaveGames. Credits and experience. Close the game first.'
+tiles = [
+    ["Credits", "/PlayerProfile/PlayerProgress/SavedRewardData/PlayerCredits"],
+    ["Experience", "/PlayerProfile/PlayerProgress/SavedRewardData/PlayerExp"],
+]
+
+[[sections]]
+title = "Totals"
+rows = [
+    ["Credits spent", "/PlayerProfile/PlayerProgress/SavedRewardData/SpentPlayerCredits"],
+]

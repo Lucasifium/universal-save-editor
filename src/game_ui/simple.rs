@@ -138,7 +138,10 @@ impl Spec {
 
 /// Index of the spec that recognises this save.
 pub fn detect(kind: &str, root: &Value) -> Option<u16> {
-    all().iter().position(|s| s.matches(kind, root)).map(|i| i as u16)
+    // Places in a list ("/118") say less than names do, so a game known only by those comes last.
+    let numbered = |s: &Spec| s.markers.iter().all(|m| m.bytes().all(|b| b == b'/' || b.is_ascii_digit()));
+    let find = |last: bool| all().iter().position(|s| numbered(s) == last && s.matches(kind, root));
+    find(false).or_else(|| find(true)).map(|i| i as u16)
 }
 
 pub fn game_name(i: u16) -> &'static str {
@@ -158,13 +161,17 @@ static HASH_KEYS: [&str; 2] = ["_Hash", "Hash"];
 ///   saves, whose lists change order between saves), the entry whose hash is that number.
 /// - `=name`: the entry whose `key` (or XML `key` / `identifier` attribute, or RE Engine
 ///   `SaveGuid`) is that name or number; `=?name=value` looks at the field `name` instead.
+/// - `$`: the last entry (a save that keeps every finished day). An XML list of one reads as
+///   the entry itself, so on an object the step is skipped.
+/// - `+1`: the entry after the one just found (`/=?key=gold/+1` in a list that puts a name and
+///   its number in two entries).
 /// - `**`: the first object at any depth below (depth first, in file order) that holds the
 ///   next step; `**/?name` stops at that object, so `/**/?_RankPoint/_Rank` is the `_Rank`
 ///   next to a `_RankPoint`. RE Engine saves keep their managers in lists whose order and
 ///   nesting differ between games, versions and saves; a field with a distinctive name is
 ///   found wherever it is.
 pub fn resolve(root: &Value, p: &str) -> String {
-    if !p.contains("/@") && !p.contains("/=") && !p.contains("/**/") && !p.contains("/^") {
+    if !p.contains("/@") && !p.contains("/=") && !p.contains("/**/") && !p.contains("/^") && !p.contains("/$/") && !p.ends_with("/$") {
         return p.to_string();
     }
     if p.contains("/**/") {
@@ -210,7 +217,24 @@ fn resolve_steps(root: &Value, p: &str) -> String {
             i += 2;
             continue;
         }
+        // `+1`: the entry after the one just found, for a list of a name and then its number.
+        if seg == "+1" {
+            let next = out.rsplit_once('/').and_then(|(list, at)| Some(format!("{list}/{}", at.parse::<usize>().ok()? + 1)));
+            let Some(next) = next else { return "/\u{0}no such entry".to_string() };
+            cur = root.pointer(&next);
+            out = next;
+            i += 1;
+            continue;
+        }
+        if seg == "$" && cur.is_some_and(Value::is_object) {
+            i += 1;
+            continue;
+        }
         let seg = match (seg.strip_prefix('@').and_then(|h| h.parse::<u64>().ok()), cur) {
+            (None, Some(Value::Array(a))) if seg == "$" => match a.len() {
+                0 => return "/\u{0}no such entry".to_string(),
+                n => (n - 1).to_string(),
+            },
             (Some(h), Some(Value::Array(a))) => match a.iter().position(|e| HASH_KEYS.iter().any(|k| e.get(*k).and_then(Value::as_u64) == Some(h))) {
                 Some(i) => i.to_string(),
                 None => return "/\u{0}no such entry".to_string(),
@@ -345,7 +369,9 @@ mod deep {
 
 /// Whether the field `key` of `v` is the text or number `want`.
 fn holds(v: &Value, key: &str, want: &str) -> bool {
-    v.get(key).is_some_and(|x| x.as_str().map_or_else(|| x.to_string() == want, |s| s == want))
+    // `value~1#text` looks at the text inside `value`.
+    let field = if key.contains("~1") { v.pointer(&format!("/{}", key.replace("~1", "/"))) } else { v.get(key) };
+    field.is_some_and(|x| x.as_str().map_or_else(|| x.to_string() == want, |s| s == want))
 }
 
 /// The rows of a table whose path has a `*` step: `/chests/*/items` is every item of every chest.
@@ -448,8 +474,9 @@ fn entries(cx: &GameCtx, l: &List) -> Vec<(String, String)> {
             .collect(),
         (Shape::Map, Value::Object(m)) => m
             .iter()
-            // "@c" and "@r" are RPG Maker MV's object-reference markers, not items.
-            .filter(|(k, v)| v.is_number() && !k.starts_with('@'))
+            // "@c" and "@r" are RPG Maker MV's object-reference markers, not items. The attributes
+            // of an XML entry start with "@" too, so those show when the list names them.
+            .filter(|(k, v)| v.is_number() && (!k.starts_with('@') || l.names.iter().any(|(id, _)| id == k)))
             .map(|(k, _)| (k.clone(), format!("{}/{}", l_path, crate::json_view::pointer_escape(k))))
             .collect(),
         (Shape::Records { qty_key }, Value::Object(m)) => m
@@ -836,8 +863,12 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                             // table that fits in English still fits in German or Russian.
                             for (h, _) in used.iter().map(|&ci| &t.cols[ci]) {
                                 ui.scope(|ui| {
-                                    ui.set_max_width(HEADING_W);
-                                    ui.add(egui::Label::new(egui::RichText::new(tr_text(h)).strong()).wrap());
+                                    let text = tr_text(h);
+                                    // It breaks between words only, so the column is never narrower than one word.
+                                    let font = egui::TextStyle::Body.resolve(ui.style());
+                                    let word = ui.fonts(|f| text.split_whitespace().map(|w| f.layout_no_wrap(w.into(), font.clone(), egui::Color32::WHITE).size().x.ceil()).fold(0.0, f32::max));
+                                    ui.set_max_width(HEADING_W.max(word));
+                                    ui.add(egui::Label::new(egui::RichText::new(text).strong()).wrap());
                                 });
                             }
                             ui.end_row();
@@ -1034,6 +1065,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     if s.kind == Some(crate::fmt::xc3::KIND) {
         super::xc3::class_ranks(ui, cx);
     }
+    if s.kind == Some(crate::fmt::xc1::KIND) {
+        super::xc3::xenoblade1(ui, cx);
+    }
     if s.kind == Some(crate::fmt::xc2::KIND) {
         super::xc3::weapon_points(ui, cx);
     }
@@ -1064,8 +1098,41 @@ pub(crate) mod tests {
 
     fn put(root: &mut Value, ptr: &str, v: Value) {
         let mut cur = root;
-        let parts: Vec<String> = ptr.split('/').skip(1).map(|s| s.replace("~1", "/").replace("~0", "~")).collect();
+        // The last entry of a list of one is the entry itself.
+        let parts: Vec<String> = ptr.split('/').skip(1).filter(|s| *s != "$").map(|s| s.replace("~1", "/").replace("~0", "~")).collect();
         for (i, k) in parts.iter().enumerate() {
+            // Two arrays side by side: the wanted name goes at the end of one, the value of the other.
+            if let Some((names, wanted)) = k.strip_prefix('^').and_then(|s| s.split_once('=')) {
+                let at = resolve(cur, &format!("/{k}/{}", parts[i + 1]));
+                if cur.pointer(&at).is_none() {
+                    for (key, v) in [(names, json!(wanted)), (&parts[i + 1], json!({}))] {
+                        if !cur[key].is_array() {
+                            cur[key] = json!([]);
+                        }
+                        cur[key].as_array_mut().unwrap().push(v);
+                    }
+                }
+                let at = resolve(cur, &format!("/{k}/{}", parts[i + 1]));
+                let cell = cur.pointer_mut(&at).unwrap();
+                let rest: String = parts[i + 2..].iter().map(|p| format!("/{p}")).collect();
+                return if rest.is_empty() { *cell = v } else { put(cell, &rest, v) };
+            }
+            // A list of a name and then its number: the named entry, with the counted one after it.
+            let next = parts.get(i + 1).is_some_and(|p| p == "+1");
+            if let Some((field, wanted)) = k.strip_prefix("=?").and_then(|s| s.split_once('=')).filter(|_| next || cur.is_array()) {
+                if !cur.is_array() {
+                    *cur = json!([]);
+                }
+                let list = cur.as_array_mut().unwrap();
+                let at = list.iter().position(|e| holds(e, &field.replace('/', "~1"), wanted)).unwrap_or_else(|| {
+                    let mut entry = json!({});
+                    put(&mut entry, &format!("/{field}"), json!(wanted));
+                    list.extend([entry, json!({})]);
+                    list.len() - 2
+                });
+                let rest: String = parts[i + 1 + usize::from(next)..].iter().map(|p| format!("/{p}")).collect();
+                return put(&mut list[at + usize::from(next)], &rest, v);
+            }
             if !cur.is_object() {
                 *cur = json!({});
             }
@@ -1188,6 +1255,7 @@ pub(crate) mod tests {
     fn long_class_paths_are_shortened_in_tables() {
         assert_eq!(short_item_name("/Game/Items/Consumable/BP_Potion_Heal.BP_Potion_Heal_C"), "BP_Potion_Heal");
         assert_eq!(short_item_name("Potion"), "Potion");
+        assert_eq!(short_item_name("7.62 x 51mm"), "7.62 x 51mm");
     }
 
     /// Thymesia's items hold long Unreal class paths; the table must stay inside a phone screen.
@@ -1249,6 +1317,25 @@ pub(crate) mod tests {
         assert!(rows("/a/**/b").is_none());
         assert_eq!(resolve(&root, "/heroes/=?side=-1/army/0/n"), "/heroes/1/army/0/n");
         assert!(root.pointer(&resolve(&root, "/heroes/=?side=5/army")).is_none());
+    }
+
+    #[test]
+    fn a_plus_step_is_the_entry_after_the_one_found() {
+        let root = json!({"data": [{"k": "0.name", "v": {"#text": "Gold"}}, {"k": "0.count", "v": {"#text": 7}}]});
+        assert_eq!(resolve(&root, "/data/=?v~1#text=Gold/+1/v/#text"), "/data/1/v/#text");
+        assert!(root.pointer(&resolve(&root, "/data/=?k=0.count/+1/v")).is_none());
+        assert!(root.pointer(&resolve(&root, "/data/=?v~1#text=Iron/+1/v")).is_none());
+    }
+
+    #[test]
+    fn a_dollar_step_is_the_last_entry() {
+        let many = json!({"days": [{"cash": 1}, {"cash": 2}]});
+        let one = json!({"days": {"cash": 1}});
+        assert_eq!(resolve(&many, "/days/$/cash"), "/days/1/cash");
+        assert_eq!(resolve(&many, "/days/$"), "/days/1");
+        assert_eq!(resolve(&one, "/days/$/cash"), "/days/cash");
+        assert!(json!({"days": []}).pointer(&resolve(&json!({"days": []}), "/days/$/cash")).is_none());
+        assert_eq!(resolve(&json!({"$type": 1}), "/$type"), "/$type");
     }
 
     /// Resident Evil 2 names its items ("id -1") and weapons ("0 id"); an id without a name
@@ -1650,7 +1737,8 @@ pub fn texts() -> Vec<&'static str> {
 
 /// The last part of a long class or asset path: `/Game/x/BP_Item.BP_Item_C` becomes `BP_Item`.
 fn short_item_name(name: &str) -> String {
-    if !name.contains('/') && !name.contains('.') {
+    // A written name can hold a dot too, such as `7.62 x 51mm`.
+    if !name.contains('/') && (!name.contains('.') || name.contains(' ')) {
         return name.to_string();
     }
     let last = name.rsplit('/').next().unwrap_or(name);

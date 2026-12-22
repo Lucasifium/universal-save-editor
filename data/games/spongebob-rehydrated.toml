@@ -1,0 +1,18 @@
+name = "SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated"
+tab = "SpongeBob"
+accent = [250, 210, 60]
+kind = "Unreal Engine save (PINE_SaveGame)"
+markers = ["/PlayerStats/Spatulas", "/PlayerStats/Socks", "/PlayerStats/Points"]
+subtitle = 'Slot1.sav (one file per slot) from AppData\Local\Pineapple\Saved\SaveGames. Shiny objects, golden spatulas, socks and health. Close the game first.'
+tiles = [
+    ["Shiny objects", "/PlayerStats/Points"],
+    ["Golden spatulas", "/PlayerStats/Spatulas"],
+    ["Socks", "/PlayerStats/Socks"],
+]
+
+[[sections]]
+title = "Health"
+rows = [
+    ["Health", "/PlayerStats/Health"],
+    ["Maximum health", "/PlayerStats/MaxHealth"],
+]

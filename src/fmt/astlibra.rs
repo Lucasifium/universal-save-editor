@@ -80,7 +80,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Force", name], RECORD_AT + FORCE_AT + 4 * i, Kind::I32, 0, MAX_FORCE);
     }
     Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx(
-        "Close the game first. The save's two checksums are written again when you save. Level only changes the number the game shows; the stat points a level gives are not added.",
+        "Close the game first. Level only changes the number the game shows; the stat points a level gives are not added.",
     )))
 }
 

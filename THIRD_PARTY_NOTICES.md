@@ -57,6 +57,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [ffxii-save-editor (Final Fantasy XII The Zodiac Age save layout, encryption and names)](https://github.com/mercurialuke/ffxii-save-editor) | mercurialuke | MIT |
 | [ff12tza-utils (Final Fantasy XII The Zodiac Age item, gambit and license names)](https://github.com/LuminaSapphira/ff12tza-utils) | LuminaSapphira | MIT |
 | [ff9SaveLib (Final Fantasy IX save field order, used to place the item list and party records)](https://github.com/EuanFH/ff9SaveLib) | EuanFH | GPL-3.0 |
+| [y0-cli-save (Yakuza 0 item ids, names, limits and places in the save, and the hostess list)](https://github.com/apocalyptech/y0-cli-save) | CJ Kucera (apocalyptech) | BSD-3-Clause |
 | [Memoria (Final Fantasy IX item and ability names and ability costs)](https://github.com/Albeoris/Memoria) | Albeoris and contributors | MIT |
 | [game-tools-collection (Octopath Traveler and Octopath Traveler II item ids, kinds, names and the 99 stack limit; equipment slots, job and support skill names and ids)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Final Fantasy VII item and materia names; its test save used for checks only, not included)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
@@ -243,6 +244,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Ys8SaveEditor (Ys VIII item ids, names and kinds, used for `src/fmt/ys8_items.rs`)](https://github.com/hsuanpai/Ys8SaveEditor) | hsuanpai | facts only (ids and names), credited |
 | [Yggdrasil modding resource (Dragon Quest XI S item ids and names, used for `src/fmt/dq11_items.rs`)](https://sites.google.com/view/dqxi-commands) | Yggdrasil contributors | facts only (ids and names), credited |
 | [Yakuza-Like-A-Dragon-Save-Editor (Yakuza: Like a Dragon item numbers and names, party order)](https://github.com/zXIJz999/Yakuza-Like-A-Dragon-Save-Editor) | zXIJz999 | facts only (ids and names), credited |
+| [XBDE Save Editor (Xenoblade Chronicles: Definitive Edition layout, limits, ids and names)](https://github.com/jinghaihan/xbde-save-editor) | Jing Haihan | MIT |
 | [XC2SaveNETThingy (Xenoblade Chronicles 2 save layout: gold, drivers, item box)](https://github.com/damysteryman/XC2SaveNETThingy) | damysteryman | facts only (offsets), credited |
 | [Xenoblade Data (Xenoblade Chronicles 2 item names, limits and idea levels)](https://xenobladedata.github.io/) | xenobladedata contributors | facts only (names and numbers), credited |
 | [Xenoblade Data (Xenoblade Chronicles 3 item, gem, class and character names, class points)](https://xenobladedata.github.io/) | xenobladedata contributors | facts only (names and numbers), credited |
@@ -293,7 +295,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [wl3 (Wasteland 3 save re-packing: header sizes; facts, no code)](https://github.com/xeus2001/wl3) | xeus2001 | MIT |
 | [w3se (Wasteland 3 save paths for money, attributes and items)](https://github.com/stolinator/w3se) | stolinator | facts only (file layouts, ids and names), credited |
 | [wasteland-3-save-editor (Wasteland 3 skill numbers)](https://github.com/consolelogreece/wasteland-3-save-editor) | R | MIT |
-| [CO-E33 Save Editor (Clair Obscur: Expedition 33 attribute order)](https://github.com/Infarctus/CO-E33_Save_editor) | Infarctus | GPL-3.0 |
+| [CO-E33 Save Editor (Clair Obscur: Expedition 33 attribute order, ids and names)](https://github.com/Infarctus/CO-E33_Save_editor) | Infarctus | GPL-3.0 |
 | [LibLZF (the LZF stream format; the editor has its own implementation)](http://software.schmorp.de/pkg/liblzf.html) | Marc Alexander Lehmann | facts only (format), credited |
 | [Nautilus (Subnautica item class ids)](https://github.com/SubnauticaModding/Nautilus) | Subnautica Modding | GPL-3.0; ids only |
 | [Subnautica_Autosplitter (Subnautica blueprint numbers)](https://github.com/Sprinter31/Subnautica_Autosplitter) | Sprinter31 | facts only (ids), credited |
@@ -362,6 +364,8 @@ Copyright notices of the projects above whose code or tables were used:
 - Elden Ring Nightreign save editor (relic, effect and effect pool tables): Copyright (c) 2024 Ahmed. Licensed under MIT.
 - er-save-manager 1.7.0 (Dark Souls and Dark Souls III carry limits, durabilities and event flags): Copyright (c) 2026 Hapfel. Licensed under MIT.
 - Dark Souls Remastered and Sekiro save editors (item tables): alfizari. Licensed under Apache-2.0.
+- XBDE Save Editor (Xenoblade Chronicles: Definitive Edition layout, limits, ids and names): Copyright (c) 2026 Jing Haihan. Licensed under MIT.
+- y0-cli-save (Yakuza 0 item ids, names, limits and places in the save, and the hostess list): Copyright (c) 2021 CJ Kucera. Licensed under BSD-3-Clause.
 - Nioh 2 save editor (item and effect names): alfizari. Licensed under Apache-2.0.
 - EldenRing-SaveForge (Elden Ring carry and storage limits, weapon and Ash of War data, bell bearing flags): oisis. Licensed under GPL-3.0.
 - ER-Save-Editor (Elden Ring item names): ClayAmore. Licensed under Apache-2.0.

@@ -206,6 +206,7 @@ impl<'a> Writer<'a> {
     }
 
     fn object(&mut self, m: &Map<String, Value>) -> Option<()> {
+        let from = self.at;
         self.eat(b'{')?;
         self.out.push('{');
         let gap = self.skip_space();
@@ -226,7 +227,15 @@ impl<'a> Writer<'a> {
             let at = self.at;
             self.skip()?;
             if !names.insert(plain(name)?) {
-                return None;
+                // A name used twice: which one an edit belongs to isn't clear, but an object
+                // without edits stays as it is.
+                self.at = from;
+                let old = self.skip()?;
+                if serde_json::from_str::<Map<String, Value>>(old).ok()? != *m {
+                    return None;
+                }
+                self.out.push_str(&old[1..]);
+                return Some(());
             }
             let gap = self.skip_space();
             old.push((lead, name, &self.text[c..at], at, gap));
@@ -366,9 +375,16 @@ mod tests {
     #[test]
     fn a_name_used_twice_is_written_afresh() {
         let text = "{\"a\": 1, \"a\": 2}";
-        let v: Value = serde_json::from_str(text).unwrap();
+        let mut v: Value = serde_json::from_str(text).unwrap();
+        assert_eq!(rewrite(text, &v).as_deref(), Some(text));
+        v["a"] = 3.into();
         assert!(rewrite(text, &v).is_none());
-        assert_eq!(Layout::Like(text.into()).write(&v).unwrap(), b"{\"a\":2}");
+        assert_eq!(Layout::Like(text.into()).write(&v).unwrap(), b"{\"a\":3}");
+        // An edit elsewhere leaves such an object alone.
+        let text = "{ \"b\": {\"a\": 1, \"a\": 2}, \"c\": 1 }";
+        let mut v: Value = serde_json::from_str(text).unwrap();
+        v["c"] = 5.into();
+        assert_eq!(rewrite(text, &v).unwrap(), "{ \"b\": {\"a\": 1, \"a\": 2}, \"c\": 5 }");
     }
 
     /// Made-up files in every kind of layout, edited at random: what is written reads back as

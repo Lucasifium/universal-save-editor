@@ -18,6 +18,8 @@ pub mod bl_serial;
 pub mod bl3_cosmetics;
 pub mod bl3_gear;
 pub mod borderlands3;
+pub mod bsii;
+pub mod dat1;
 pub mod sii;
 pub mod totalwar;
 pub mod mgsv;
@@ -86,6 +88,8 @@ pub mod bloodstained;
 pub mod dmc1;
 pub mod borderlands1;
 pub mod evil_within;
+pub mod expedition33;
+pub mod expedition33_tables;
 pub mod genzero;
 pub mod genzero_names;
 pub mod nier_replicant;
@@ -149,6 +153,7 @@ pub mod midnight_suns;
 pub mod splitfiction;
 pub mod es3;
 pub mod lcf;
+pub mod framed;
 pub mod fromsoft;
 pub mod sekiro_inv;
 pub mod er_inv;
@@ -381,6 +386,8 @@ pub mod totk_names;
 pub mod minishcap;
 pub mod mldt;
 pub mod nintendo;
+pub mod xc1;
+pub mod xc1_tables;
 pub mod xc2;
 pub mod xc2_tables;
 pub mod xc3;
@@ -484,6 +491,7 @@ pub mod lotd;
 pub mod cairn;
 pub mod rgg;
 pub mod yakuza0;
+pub mod yakuza0_items;
 pub mod kiwami;
 pub mod yakuza7_items;
 pub mod yakuza_old;
@@ -570,6 +578,16 @@ use crate::tree::TreeDoc;
 
 /// Binary formats with a recognisable signature (checked before text detection).
 pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
+    if dat1::looks(d) {
+        if let Ok(t) = dat1::parse(d) {
+            return Some(t);
+        }
+    }
+    if bsii::looks(d) {
+        if let Ok(t) = bsii::parse(d) {
+            return Some(t);
+        }
+    }
     if warband::looks(d) {
         if let Ok(t) = warband::parse(d) {
             return Some(t);
@@ -1183,6 +1201,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if mldt::looks(d) {
         if let Ok(t) = mldt::parse(d) {
+            return Some(t);
+        }
+    }
+    if xc1::looks(d) {
+        if let Ok(t) = xc1::parse(d) {
             return Some(t);
         }
     }
@@ -2104,7 +2127,18 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         } else if t.view.pointer("/Player/currentMoney").is_some() && t.view.pointer("/unitParameterList").is_some() && t.view.pointer("/visionList").is_some() {
             t.kind_name = ffr::KIND.into();
         }
+        expedition33::offer(&mut t, d);
         return Some(t);
+    }
+    if d.starts_with(gvas::MILESTONE) {
+        if let Ok(t) = gvas::parse_milestone(d) {
+            return Some(t);
+        }
+    }
+    if d.starts_with(&[1, 0, 0, 0]) {
+        if let Ok(t) = gvas::parse_bare(d) {
+            return Some(t);
+        }
     }
     if autostrong::is_plain(d) {
         if let Ok(t) = ree::parse_at(d, 0x20) {

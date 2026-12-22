@@ -8,7 +8,7 @@ pub(super) const GHOST_OF_TSUSHIMA: Spec = Spec {
     accent: (190, 40, 40),
     kind: Some(crate::fmt::ghost_tsushima::KIND),
     markers: &["/Resources/Bamboo"],
-    subtitle: "Documents\\Ghost of Tsushima DIRECTOR'S CUT\\<id>\\manual_NNNN.sav or auto.sav: supplies, flowers, Ghost Flowers, crafting materials and technique points to spend. The save's checksum is made again on save.",
+    subtitle: "Documents\\Ghost of Tsushima DIRECTOR'S CUT\\<id>\\manual_NNNN.sav or auto.sav: supplies, flowers, Ghost Flowers, crafting materials and technique points to spend.",
     tiles: &[("Supplies", "/Resources/Supplies"), ("Technique points to spend", "/Progress/Technique points to spend")],
     sections: &[Section {
         title: "Progress",
@@ -565,9 +565,43 @@ pub(super) const LONGDRIVE_PROP: Spec = Spec {
     tables: &[],
 };
 
+// ------------------------------------------------------------------ Xenoblade Chronicles: Definitive Edition
+
+pub(super) const XC1: Spec = Spec {
+    name: "Xenoblade Chronicles: Definitive Edition",
+    tab: "Party",
+    accent: (90, 160, 230),
+    kind: Some(crate::fmt::xc1::KIND),
+    markers: &["/Party/Money"],
+    subtitle: "A Switch save of the main story from an emulator or a dump (bfsgame00.sav).",
+    tiles: &[("Money", "/Party/Money"), ("Noponstones", "/Party/Noponstones")],
+    sections: &[],
+    lists: &[
+        xc2_items("Affinity", "/Affinity", None),
+        xc2_items("Region affinity", "/Region affinity", None),
+        xc2_items("Materials", "/Materials", None),
+        xc2_items("Collectables", "/Collectables", None),
+        xc2_items("Art manuals", "/Art manuals", None),
+        xc2_items("Weapons", "/Weapons", None),
+        xc2_items("Head", "/Head", None),
+        xc2_items("Torso", "/Torso", None),
+        xc2_items("Arms", "/Arms", None),
+        xc2_items("Legs", "/Legs", None),
+        xc2_items("Feet", "/Feet", None),
+    ],
+    tables: &[Table {
+        title: "Characters",
+        path: "/Characters",
+        name: &[],
+        cols: &[("Level", "/Level"), ("AP", "/AP"), ("Affinity coins", "/Affinity coins"), ("Reserve experience", "/Reserve experience")],
+        only: &[],
+        names: &[],
+    }],
+};
+
 // ------------------------------------------------------------------ Xenoblade Chronicles 2
 
-/// An item list of Xenoblade Chronicles 2.
+/// An item list of Xenoblade Chronicles 1 or 2.
 const fn xc2_items(title: &'static str, path: &'static str, max: Option<Max>) -> List {
     List { title, path, shape: Shape::Map, names: &[], max }
 }
@@ -858,7 +892,7 @@ pub(super) const MK7: Spec = Spec {
     accent: (230, 120, 30),
     kind: Some(crate::fmt::nintendo::MK7_KIND),
     markers: &["/Player/Coins"],
-    subtitle: "A decrypted 3DS system0.dat. Coins, StreetPass count, online wins and losses, and VR points; the save's checksum is rewritten.",
+    subtitle: "A decrypted 3DS system0.dat. Coins, StreetPass count, online wins and losses, and VR points.",
     tiles: &[("Coins", "/Player/Coins"), ("VR points", "/Player/VR points")],
     sections: &[
         Section {

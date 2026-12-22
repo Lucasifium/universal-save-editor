@@ -228,7 +228,7 @@ pub(super) const LEGO_CLASSIC: Spec = Spec {
     accent: (240, 200, 40),
     kind: Some(crate::fmt::lego_classic::KIND),
     markers: &["/Studs"],
-    subtitle: "Studs in LEGO Star Wars (2005), The Complete Saga, Batman and Indiana Jones; the save's checksum is rewritten.",
+    subtitle: "Studs in LEGO Star Wars (2005), The Complete Saga, Batman and Indiana Jones.",
     tiles: &[("Studs", "/Studs")],
     sections: &[Section { title: "Studs", rows: &[("Studs", "/Studs"), ("Game", "/Game")] }],
     lists: &[],
@@ -242,7 +242,7 @@ pub(super) const MYZ: Spec = Spec {
     tab: "Squad",
     accent: (150, 170, 70),
     kind: Some("Unreal Engine save (ZoneSavegame)"),
-    markers: &["/Inventory/Scrap", "/PlayerUnits"],
+    markers: &["/Inventory/Scrap", "/PlayerUnits", "/Ark/Population"],
     subtitle: "A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.",
     tiles: &[("Scrap", "/Inventory/Scrap"), ("Weapon parts", "/Inventory/WeaponParts"), ("Medpacks", "/Inventory/Medpacks")],
     sections: &[
@@ -1329,7 +1329,7 @@ pub(super) const SR3: Spec = Spec {
     accent: (150, 60, 190),
     kind: Some(crate::fmt::sr3::KIND),
     markers: &["/Player/Cash (in cents)"],
-    subtitle: "sr3save_NN.sr3s_pc. Cash is kept in cents; the save's checksum is rewritten.",
+    subtitle: "sr3save_NN.sr3s_pc. Cash is kept in cents.",
     tiles: &[("Cash (in cents)", "/Player/Cash (in cents)"), ("Respect level", "/Player/Respect level"), ("Crib stash (in cents)", "/Player/Crib money stash (in cents)")],
     sections: &[
         Section {
@@ -1354,7 +1354,7 @@ pub(super) const SR4: Spec = Spec {
     accent: (120, 70, 200),
     kind: Some(crate::fmt::sr4::KIND),
     markers: &["/Player/Cash (in cents)"],
-    subtitle: "sr4save_N.sr4s_pc. Cash is kept in cents; the save's checksum is rewritten.",
+    subtitle: "sr4save_N.sr4s_pc. Cash is kept in cents.",
     tiles: &[("Cash (in cents)", "/Player/Cash (in cents)"), ("Data clusters", "/Player/Data clusters"), ("Respect level", "/Player/Respect level")],
     sections: &[Section {
         title: "Player",
@@ -1442,7 +1442,7 @@ pub(super) const STELLAR_BLADE: Spec = Spec {
     accent: (200, 205, 220),
     kind: Some("Unreal Engine save (SBSaveGame)"),
     markers: &["/DataMap_SBActor/PlayerActor/HP", "/DataMap_SBItem/Item/Inventory"],
-    subtitle: "StellarBladeSave00.sav in %LOCALAPPDATA%\\SB\\Saved\\SaveGames\\<Steam id>. Item names are the game's internal ids; the save's CRC-32 is written again on save. Checked on a real early-game save.",
+    subtitle: "StellarBladeSave00.sav in %LOCALAPPDATA%\\SB\\Saved\\SaveGames\\<Steam id>. Item names are the game's internal ids; the save's CRC-32 is written again on save.",
     tiles: &[("Skill points", "/DataMap_SBActor/PlayerActor/SP"), ("Level", "/DataMap_SBActor/PlayerActor/SPLevel"), ("Beta gauge", "/DataMap_SBActor/PlayerActor/BetaGauge")],
     sections: &[
         Section {
@@ -1535,7 +1535,7 @@ pub(super) const PRAGMATA: Spec = Spec {
     accent: (120, 190, 230),
     kind: Some("RE Engine save"),
     markers: &["/#7c416083/_GameSaveDataList/@4249498766/_InventoryItems", "/#7c416083/_GameSaveDataList/@3874718496/_PurchaseWeapons"],
-    subtitle: "data000.bin and the slot files in Steam\\userdata\\<account>\\3357650\\remote\\win64_save, opened with your own Steam account. Items, weapons and perks are listed by the game's own codes (its text files, which hold the names, aren't read). Checked on real saves.",
+    subtitle: "data000.bin and the slot files in Steam\\userdata\\<account>\\3357650\\remote\\win64_save, opened with your own Steam account. Items, weapons and perks are listed by the game's own codes (its text files, which hold the names, aren't read).",
     tiles: &[("Difficulty rank points", "/#7c416083/_GameSaveDataList/@3086865873/RankPoint"), ("New Game+ playthroughs", "/#7c416083/_GameSaveDataList/@60430928/_CurrentCampaignPlaythroughCount")],
     sections: &[Section {
         title: "Progress",
@@ -1657,7 +1657,7 @@ pub(super) const SLIME_RANCHER_2: Spec = Spec {
     accent: (240, 130, 150),
     kind: Some(crate::fmt::slime2::KIND),
     markers: &["/Player/Newbucks"],
-    subtitle: "A .sav in %USERPROFILE%\\AppData\\LocalLow\\MonomiPark\\SlimeRancher2; the one ending in _0 is the newest of its slot. The load screen's newbucks are changed with yours. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Extra tanks and the water tank can be added but not taken away.",
+    subtitle: "A .sav in %USERPROFILE%\\AppData\\LocalLow\\MonomiPark\\SlimeRancher2; the one ending in _0 is the newest of its slot. The load screen's newbucks are changed with yours. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. In early access saves, extra tanks and the water tank can be added but not taken away.",
     tiles: &[("Newbucks", "/Player/Newbucks"), ("Rainbow Coins", "/Player/Rainbow Coins"), ("Sprinkles", "/Player/Sprinkles")],
     sections: &[
         Section {
@@ -1778,7 +1778,7 @@ pub(super) const HZD: Spec = Spec {
     accent: (222, 120, 60),
     kind: Some(crate::fmt::hzd::KIND),
     markers: &["/Aloy/Metal shards"],
-    subtitle: "checkpoint.dat in Documents\\Horizon Zero Dawn\\Saved Game\\<slot> (the PC Complete Edition). The save's checksum is made again on save. Level and experience are shown but not changed.",
+    subtitle: "checkpoint.dat in Documents\\Horizon Zero Dawn\\Saved Game\\<slot> (the PC Complete Edition). Level and experience are shown but not changed.",
     tiles: &[("Metal shards", "/Aloy/Metal shards"), ("Skill points", "/Aloy/Skill points"), ("Level", "/Aloy/Level")],
     sections: &[Section {
         title: "Aloy",
@@ -1796,7 +1796,7 @@ pub(super) const HFW: Spec = Spec {
     accent: (222, 120, 60),
     kind: Some(crate::fmt::hzd::KIND_FW),
     markers: &["/Aloy/Metal shards"],
-    subtitle: "<slot>.dat in Documents\\Horizon Forbidden West Complete Edition\\<Steam ID> (autosave, manualsave, quicksave and courtesy saves). The save's checksum is made again on save. Level and experience are shown but not changed. Resources are listed by name; a resource the save does not hold yet cannot be added here.",
+    subtitle: "<slot>.dat in Documents\\Horizon Forbidden West Complete Edition\\<Steam ID> (autosave, manualsave, quicksave and courtesy saves). Level and experience are shown but not changed. Resources are listed by name; a resource the save does not hold yet cannot be added here.",
     tiles: &[("Metal shards", "/Aloy/Metal shards"), ("Skill points", "/Aloy/Skill points"), ("Level", "/Aloy/Level")],
     sections: &[Section {
         title: "Aloy",

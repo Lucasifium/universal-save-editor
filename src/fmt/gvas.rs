@@ -40,8 +40,22 @@ enum Kind {
     /// A Palworld passive skill: a name in its list, or (`false`) an empty slot after the
     /// list's last name. An empty value means no skill there.
     Passive(bool),
+    /// A number inside a JSON text; the flag is whether it is written with decimals.
+    JsonNumber(bool),
     /// How many of an item a Palworld storage slot holds, with the most the item stacks to.
     Stack(u32),
+    /// `true` or `false` inside a JSON text.
+    JsonBool,
+}
+
+/// How a save differs from a plain `GVAS` file.
+#[derive(Clone, Copy, PartialEq, Eq, Debug)]
+enum Dialect {
+    Plain,
+    /// Milestone's racing games: whole objects are written where other games write a path.
+    Milestone,
+    /// Unreal Engine 3 save objects: tags without GUIDs, lists without the type of what they hold.
+    Unreal3,
 }
 
 /// A property's complete type as UE 5.4+ writes it: a name and its parameters.
@@ -62,6 +76,9 @@ enum As {
     /// A struct of so many bytes in its own form (a GUID, a vector).
     Raw(usize),
 }
+
+/// How deep property lists may be nested; real saves stay far below it.
+const MAX_DEPTH: usize = 64;
 
 /// The most names offered for editing: each is a value of its own, and a big save has too many.
 const MAX_NAMES: usize = 50_000;
@@ -123,6 +140,9 @@ struct P<'a> {
     /// The end of the value being read: nothing past it is taken, so a value that isn't what
     /// it looks like fails at once instead of reading (or decoding as text) the rest of the file.
     limit: usize,
+    dialect: Dialect,
+    /// Property lists being read inside one another.
+    depth: usize,
 }
 
 #[derive(Clone, Copy, PartialEq, Eq, Debug)]
@@ -146,7 +166,7 @@ const NATIVE: &[(&str, &str, usize)] = &[
 
 impl<'a> P<'a> {
     fn new(d: &'a [u8], pos: usize, stopped: &'a std::cell::Cell<Option<Stop>>) -> Self {
-        P { d, pos, leaves: vec![], editable: Vec::new(), names: Vec::new(), full_types: false, lwc: false, stopped, pal: false, pal_early: None, passive_lists: HashMap::new(), pal_world: false, skip_next: false, drop_next: false, limit: d.len(), last_chain: Arc::new([]) }
+        P { d, pos, leaves: vec![], editable: Vec::new(), names: Vec::new(), full_types: false, lwc: false, stopped, pal: false, pal_early: None, passive_lists: HashMap::new(), pal_world: false, skip_next: false, drop_next: false, limit: d.len(), last_chain: Arc::new([]), dialect: Dialect::Plain, depth: 0 }
     }
     fn take(&mut self, n: usize) -> Result<&[u8], String> {
         if self.stopped.get().is_some() {
@@ -199,6 +219,9 @@ impl<'a> P<'a> {
         self.last_chain.clone()
     }
     fn guid(&mut self) -> Result<(), String> {
+        if self.dialect == Dialect::Unreal3 {
+            return Ok(());
+        }
         if self.u8()? != 0 {
             self.take(16)?;
         }
@@ -238,7 +261,7 @@ impl<'a> P<'a> {
             Kind::Bool => Value::Bool(rd!(u8) != 0),
             Kind::TagBool(_) => Value::Bool(rd!(u8) & TAG_BOOL_TRUE != 0),
             Kind::Str | Kind::Enum => Value::String(self.fstring()?),
-            Kind::NewField(..) | Kind::Passive(_) | Kind::Stack(_) => return Err("not a value kind".into()),
+            Kind::NewField(..) | Kind::Passive(_) | Kind::Stack(_) | Kind::JsonNumber(_) | Kind::JsonBool => return Err("not a value kind".into()),
         };
         Ok(self.leaf(ptr, start, kind, sizes, v))
     }
@@ -397,6 +420,15 @@ impl<'a> P<'a> {
     }
     /// A property list terminated by "None".
     fn props(&mut self, ptr: &str, sizes: &[usize], end: Option<usize>) -> Result<Map<String, Value>, String> {
+        if self.depth >= MAX_DEPTH {
+            return Err("nested too deep".into());
+        }
+        self.depth += 1;
+        let m = self.prop_list(ptr, sizes, end);
+        self.depth -= 1;
+        m
+    }
+    fn prop_list(&mut self, ptr: &str, sizes: &[usize], end: Option<usize>) -> Result<Map<String, Value>, String> {
         let mut m = Map::new();
         loop {
             if end.is_some_and(|e| self.pos >= e) {
@@ -477,7 +509,9 @@ impl<'a> P<'a> {
             }
             "StructProperty" => {
                 let st = self.fstring()?;
-                self.take(16)?;
+                if self.dialect != Dialect::Unreal3 {
+                    self.take(16)?;
+                }
                 self.guid()?;
                 let start = self.pos;
                 Ok(self.value_or_skip(start, size, |p| p.struct_value(&st, size, ptr, &chain)))
@@ -492,6 +526,23 @@ impl<'a> P<'a> {
                     } else {
                         p.name(ptr, &chain)
                     }
+                }))
+            }
+            "ArrayProperty" if self.dialect == Dialect::Unreal3 => {
+                let start = self.pos;
+                Ok(self.value_or_skip(start, size, |p| p.untyped_array(start + size, ptr, &chain)))
+            }
+            "ObjectProperty" if self.dialect == Dialect::Milestone => {
+                self.guid()?;
+                let start = self.pos;
+                Ok(self.value_or_skip(start, size, |p| {
+                    if p.d.get(start..start + 4).is_some_and(|n| u32::from_le_bytes(n.try_into().unwrap()) as usize + 4 == size) {
+                        return p.fstring().map(Value::String);
+                    }
+                    let v = p.whole_object(ptr, &chain)?;
+                    // An object may add data of its own after its properties (a picture, say).
+                    p.pos = start + size;
+                    Ok(v)
                 }))
             }
             "ArrayProperty" => {
@@ -680,6 +731,131 @@ impl<'a> P<'a> {
     }
     /// Parse a value that must occupy exactly `size` bytes; on any mismatch, skip it
     /// (read-only) and drop leaves registered while trying.
+    /// A Milestone object: its address in the game's memory, five zeros, its class, its
+    /// properties and a zero.
+    fn whole_object(&mut self, ptr: &str, chain: &[usize]) -> Result<Value, String> {
+        self.object_class()?;
+        let v = self.props(ptr, chain, None)?;
+        self.i32()?;
+        Ok(Value::Object(v))
+    }
+    fn object_class(&mut self) -> Result<String, String> {
+        self.take(8)?;
+        let zeros = self.take(5)? == [0; 5];
+        let class = self.fstring()?;
+        if !zeros || !class.starts_with('/') {
+            return Err("not an object".into());
+        }
+        Ok(class.rsplit('.').next().unwrap_or(&class).to_string())
+    }
+    /// An Unreal Engine 3 list. Nothing says what it holds, so it is read as each kind in turn
+    /// and has to end exactly where its size says; anything else is kept as it is.
+    fn untyped_array(&mut self, end: usize, ptr: &str, chain: &[usize]) -> Result<Value, String> {
+        let n = self.count()?;
+        let (from, leaves) = (self.pos, self.leaves.len());
+        let mut objects = vec![];
+        while objects.len() < n {
+            let Ok(o) = self.props(&format!("{ptr}/{}", objects.len()), chain, Some(end)) else { break };
+            objects.push(Value::Object(o));
+        }
+        if objects.len() == n && self.pos == end {
+            return Ok(Value::Array(objects));
+        }
+        self.pos = from;
+        self.forget_from(leaves);
+        let mut texts = Vec::new();
+        for i in 0..n {
+            let at = self.pos;
+            let t = self.fstring()?;
+            texts.push(self.json_text(at, &t, &format!("{ptr}/{i}"), chain).unwrap_or(Value::String(t)));
+        }
+        if self.pos != end {
+            return Err("not a list of texts".into());
+        }
+        Ok(Value::Array(texts))
+    }
+    /// The text whose length is at `at`, read as JSON when it is an object, with its numbers
+    /// and switches editable where they stand.
+    fn json_text(&mut self, at: usize, text: &str, ptr: &str, chain: &[usize]) -> Option<Value> {
+        // Beyond ASCII a letter may not be one byte in the file.
+        if !text.starts_with('{') || self.pos - at != text.len() + 5 || self.d.get(at + 4..at + 4 + text.len())? != text.as_bytes() {
+            return None;
+        }
+        let after = self.pos;
+        let mut sizes = chain.to_vec();
+        sizes.push(at);
+        let leaves = self.leaves.len();
+        self.pos = at + 4;
+        // Never past the text, whose last byte is a zero.
+        let limit = std::mem::replace(&mut self.limit, after - 1);
+        let v = self.json_value(ptr, &sizes, 0).filter(|_| self.pos == after - 1);
+        self.limit = limit;
+        self.pos = after;
+        if v.is_none() {
+            self.forget_from(leaves);
+        }
+        v
+    }
+    fn json_value(&mut self, ptr: &str, sizes: &[usize], depth: usize) -> Option<Value> {
+        let byte = |p: &Self| p.d[..p.limit].get(p.pos).copied();
+        match byte(self)? {
+            _ if depth > 64 => None,
+            open @ (b'{' | b'[') => {
+                self.pos += 1;
+                let (mut map, mut list) = (Map::new(), vec![]);
+                let close = if open == b'{' { b'}' } else { b']' };
+                loop {
+                    if byte(self)? == close && map.is_empty() && list.is_empty() {
+                        break;
+                    }
+                    if open == b'{' {
+                        let key = unique_key(&map, &self.json_string()?);
+                        if byte(self)? != b':' {
+                            return None;
+                        }
+                        self.pos += 1;
+                        let v = self.json_value(&child(ptr, &key), sizes, depth + 1)?;
+                        map.insert(key, v);
+                    } else {
+                        list.push(self.json_value(&format!("{ptr}/{}", list.len()), sizes, depth + 1)?);
+                    }
+                    match byte(self)? {
+                        b',' => self.pos += 1,
+                        b if b == close => break,
+                        _ => return None,
+                    }
+                }
+                self.pos += 1;
+                Some(if open == b'{' { Value::Object(map) } else { Value::Array(list) })
+            }
+            b'"' => self.json_string().map(Value::String),
+            _ => {
+                let start = self.pos;
+                let len = self.d[start..self.limit].iter().position(|b| matches!(b, b',' | b'}' | b']'))?;
+                let word = std::str::from_utf8(&self.d[start..start + len]).ok()?;
+                let v: Value = serde_json::from_str(word).ok()?;
+                let decimals = word.contains('.');
+                self.pos += len;
+                Some(match v {
+                    Value::Number(_) => self.leaf(ptr, start, Kind::JsonNumber(decimals), sizes, v),
+                    Value::Bool(_) => self.leaf(ptr, start, Kind::JsonBool, sizes, v),
+                    v => v,
+                })
+            }
+        }
+    }
+    fn json_string(&mut self) -> Option<String> {
+        let rest = self.d[..self.limit].get(self.pos..)?;
+        if rest.first() != Some(&b'"') {
+            return None;
+        }
+        let mut i = 1;
+        while *rest.get(i)? != b'"' {
+            i += if rest[i] == b'\\' { 2 } else { 1 };
+        }
+        self.pos += i + 1;
+        serde_json::from_slice(&rest[..=i]).ok()
+    }
     fn value_or_skip(&mut self, start: usize, size: usize, f: impl FnOnce(&mut Self) -> Result<Value, String>) -> Value {
         // Leaves are numbered in order, so the ones added by a failed try are those past `leaves`
         // (no copy of the whole map per value: big saves have tens of thousands of them).
@@ -1041,6 +1217,13 @@ fn encode(kind: Kind, v: &Value) -> Result<Vec<u8>, String> {
         Kind::Bool => vec![v.as_bool().ok_or("must be on/off")? as u8],
         Kind::TagBool(rest) => vec![rest | if v.as_bool().ok_or("must be on/off")? { TAG_BOOL_TRUE } else { 0 }],
         Kind::Str | Kind::Enum => fstring_bytes(v.as_str().ok_or("must be text")?),
+        Kind::JsonNumber(false) => match v.as_i64() {
+            Some(n) => n.to_string().into_bytes(),
+            None => return Err("must be a whole number".into()),
+        },
+        // The games write four decimals.
+        Kind::JsonNumber(true) => format!("{:.4}", v.as_f64().filter(|n| n.is_finite()).ok_or("must be a number")?).into_bytes(),
+        Kind::JsonBool => v.as_bool().ok_or("must be on/off")?.to_string().into_bytes(),
         Kind::Stack(cap) => (int_in(v, 1, cap as i128, "This number")? as i32).to_le_bytes().to_vec(),
         Kind::NewField(f, early) => new_field(f as usize, early, v)?,
         Kind::Passive(_) => match v.as_str().ok_or("must be text")? {
@@ -1105,10 +1288,18 @@ impl Backend for GvasBackend {
     }
 
     fn normalize(&self, leaf: usize, v: Value) -> Value {
-        if matches!(self.leaves[leaf].kind, Kind::F32) {
-            crate::tree::round_f32(v)
-        } else {
-            v
+        let l = &self.leaves[leaf];
+        match l.kind {
+            Kind::F32 => crate::tree::round_f32(v),
+            // As it will be written, and so read again. The save's own number stays as it is.
+            Kind::JsonNumber(true) => {
+                let number = |b: &[u8]| serde_json::from_slice::<Value>(b).ok();
+                if number(&self.raw[l.start..l.end]).as_ref() == Some(&v) {
+                    return v;
+                }
+                encode(l.kind, &v).ok().and_then(|b| number(&b)).unwrap_or(v)
+            }
+            _ => v,
         }
     }
 
@@ -1231,6 +1422,55 @@ pub fn parse_slot(d: &[u8]) -> Result<TreeDoc, String> {
     parse_as_magic(d, false, 0, &[1, 0, 0, 0], false, None)
 }
 
+/// The document of a file that was read to its end.
+fn document(mut p: P, props: Map<String, Value>, name: String, raw: Arc<Vec<u8>>) -> TreeDoc {
+    let view = Value::Object(props);
+    let mut enums: HashMap<String, Vec<String>> = HashMap::new();
+    // A screen shows names as what they are; without one, the player may change them.
+    if !p.names.is_empty() && crate::game_ui::detect(&name, &view).is_none() {
+        for (ptr, id) in p.names {
+            if matches!(p.leaves[id].kind, Kind::Enum) {
+                let s = view.pointer(&ptr).and_then(Value::as_str).unwrap_or_default();
+                let known = enums.entry(enum_of(s).to_string()).or_default();
+                if let Err(at) = known.binary_search_by(|x| x.as_str().cmp(s)) {
+                    known.insert(at, s.to_string());
+                }
+            }
+            p.editable.push((ptr, id));
+        }
+    }
+    let editable: HashMap<String, usize> = p.editable.into_iter().collect();
+    let enums = Arc::new(enums.into_iter().map(|(k, v)| (k, Arc::new(v))).collect());
+    let backend = GvasBackend { raw, leaves: p.leaves, passive_lists: p.passive_lists, enums };
+    TreeDoc::new(view, editable, name, Box::new(backend))
+}
+
+/// Milestone's racing games (Ride, MotoGP, Supercross) write `mgvs` where other games have `GVAS`.
+/// Some follow the class name with a version and the time of saving.
+pub fn parse_milestone(d: &[u8]) -> Result<TreeDoc, String> {
+    [0, 16, 20].iter().find_map(|&stamp| parse_as_magic(d, false, stamp, MILESTONE, true, None).ok()).ok_or_else(|| "not a Milestone save".into())
+}
+
+pub const MILESTONE: &[u8] = b"mgvs";
+
+/// A property list with nothing in front of it but the number 1: Bus Simulator 18 (an unfinished
+/// `None` list ends it) and, with -1 after the 1, the save objects of Unreal Engine 3 games.
+pub fn parse_bare(d: &[u8]) -> Result<TreeDoc, String> {
+    let (at, dialect, name) = match d {
+        [1, 0, 0, 0, 0xFF, 0xFF, 0xFF, 0xFF, ..] => (8, Dialect::Unreal3, "Unreal Engine 3 save"),
+        [1, 0, 0, 0, ..] => (4, Dialect::Plain, "Unreal Engine properties"),
+        _ => return Err("not a property list".into()),
+    };
+    let stopped = std::cell::Cell::new(None);
+    let mut p = P::new(d, at, &stopped);
+    p.dialect = dialect;
+    let props = p.props("", &[], None)?;
+    if props.is_empty() || d[p.pos..].iter().any(|&b| b != 0) || d.len() - p.pos > 16 {
+        return Err("unexpected data after properties".into());
+    }
+    Ok(document(p, props, name.to_string(), Arc::new(d.to_vec())))
+}
+
 /// `tail_ok`: bytes after the properties (Maneater's world actors) are kept as they are.
 fn parse_as_magic(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: bool, own: Option<&Arc<Vec<u8>>>) -> Result<TreeDoc, String> {
     let stopped = std::cell::Cell::new(None);
@@ -1257,6 +1497,9 @@ fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: boo
     let engine = p.take(10)?; // engine major/minor/patch + changelist
     let (major, minor) = (u16::from_le_bytes([engine[0], engine[1]]), u16::from_le_bytes([engine[2], engine[3]]));
     p.full_types = (major, minor) >= (5, 4);
+    if magic == MILESTONE {
+        p.dialect = Dialect::Milestone;
+    }
     p.lwc = major >= 5;
     p.fstring()?; // branch
     p.i32()?; // custom version format
@@ -1300,6 +1543,26 @@ fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: boo
             }
         }
     }
+    if magic == MILESTONE {
+        // A career file has no properties of its own: the whole career is an object after them.
+        let (pos, leaves) = (p.pos, p.leaves.len());
+        let career = (|| {
+            p.i32()?;
+            let at = p.pos;
+            let class = p.object_class()?;
+            p.pos = at;
+            Ok::<_, String>((p.whole_object(&child("", &class), &[])?, class))
+        })();
+        match career {
+            Ok((v, class)) if !props.contains_key(&class) => {
+                props.insert(class, v);
+            }
+            _ => {
+                p.pos = pos;
+                p.forget_from(leaves);
+            }
+        }
+    }
     let trailing = d.len() - p.pos;
     // Wandering Sword (the 4-byte header variant) follows its properties with its own
     // binary records; they are kept byte for byte.
@@ -1316,25 +1579,7 @@ fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: boo
     }
     let raw = own.cloned().unwrap_or_else(|| Arc::new(d.to_vec()));
     let name = if short.is_empty() { "Unreal Engine save".to_string() } else { format!("Unreal Engine save ({short})") };
-    let view = Value::Object(props);
-    let mut enums: HashMap<String, Vec<String>> = HashMap::new();
-    // A screen shows names as what they are; without one, the player may change them.
-    if !p.names.is_empty() && crate::game_ui::detect(&name, &view).is_none() {
-        for (ptr, id) in p.names {
-            if matches!(p.leaves[id].kind, Kind::Enum) {
-                let s = view.pointer(&ptr).and_then(Value::as_str).unwrap_or_default();
-                let known = enums.entry(enum_of(s).to_string()).or_default();
-                if let Err(at) = known.binary_search_by(|x| x.as_str().cmp(s)) {
-                    known.insert(at, s.to_string());
-                }
-            }
-            p.editable.push((ptr, id));
-        }
-    }
-    let editable: HashMap<String, usize> = p.editable.into_iter().collect();
-    let enums = Arc::new(enums.into_iter().map(|(k, v)| (k, Arc::new(v))).collect());
-    let backend = GvasBackend { raw, leaves: p.leaves, passive_lists: p.passive_lists, enums };
-    Ok(TreeDoc::new(view, editable, name, Box::new(backend)))
+    Ok(document(p, props, name, raw))
 }
 
 #[cfg(test)]
@@ -1950,6 +2195,128 @@ pub(crate) mod tests {
         let after = rss();
         println!("leaves {} tree {} B/leaf; with copy and list {} B/leaf", 2_000_000, (after_tree - before) / 2_000_000, (after - before) / 2_000_000);
         drop((baseline, model));
+    }
+
+    /// Edits every value given, writes the save and reads it again.
+    fn edited(read: fn(&[u8]) -> Result<TreeDoc, String>, raw: &[u8], edits: &[(&str, Value)]) -> TreeDoc {
+        let mut doc = read(raw).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), raw);
+        for (p, v) in edits {
+            doc.set(p, v.clone()).unwrap();
+        }
+        let again = read(&doc.to_bytes().unwrap()).unwrap();
+        for (p, v) in edits {
+            assert_eq!(again.view.pointer(p), Some(v), "{p}");
+        }
+        again
+    }
+
+    #[test]
+    fn milestone_saves_hold_whole_objects() {
+        let object = |props: Vec<u8>| [&[9u8; 8][..], &[0; 5], &fs("/Script/Ride.PlayerProfile"), &props, &fs("None"), &[0; 4]].concat();
+        let credits = prop("Credits", "UInt32Property", &[], &500u32.to_le_bytes(), false);
+        let rider = [prop("Name", "StrProperty", &[], &fs("Player"), false), prop("Bike", "ObjectProperty", &[], &fs("/Game/Bike"), false)].concat();
+        // A picture after the properties of an object is kept.
+        let rider = [object(rider), vec![0xAB; 7]].concat();
+        let profile = object([credits, prop("Rider", "ObjectProperty", &[], &rider, false)].concat());
+        let head = |class: &str| {
+            let mut v = MILESTONE.to_vec();
+            v.extend(2i32.to_le_bytes());
+            v.extend(522i32.to_le_bytes());
+            v.extend([4, 0, 18, 0, 0, 0, 1, 2, 3, 4]);
+            v.extend(fs("++UE4+Release-4.18"));
+            v.extend([3i32.to_le_bytes(), 0i32.to_le_bytes()].concat());
+            v.extend(fs(class));
+            v
+        };
+        let raw = [head("SavePlayerProfile_BP_C"), prop("PlayerProfile", "ObjectProperty", &[], &profile, false), fs("None"), vec![0; 4]].concat();
+        let edits = [("/PlayerProfile/Credits", Value::from(999)), ("/PlayerProfile/Rider/Name", Value::from("Somebody else"))];
+        let again = edited(parse_milestone, &raw, &edits);
+        assert_eq!(again.view.pointer("/PlayerProfile/Rider/Bike").unwrap(), "/Game/Bike");
+        assert_eq!(again.to_bytes().unwrap().windows(7).filter(|w| **w == [0xAB; 7]).count(), 1);
+
+        // A career has no properties of its own, only the object after them.
+        let raw = [head("SaveCareer_BP_C"), fs("None"), vec![0; 4], object(prop("Season", "IntProperty", &[], &3i32.to_le_bytes(), false))].concat();
+        edited(parse_milestone, &raw, &[("/PlayerProfile/Season", Value::from(4))]);
+    }
+
+    /// An Unreal Engine 3 property: no byte for a GUID.
+    fn old_prop(name: &str, ty: &str, value: &[u8]) -> Vec<u8> {
+        [&fs(name)[..], &fs(ty), &(value.len() as i32).to_le_bytes(), &[0; 4], value].concat()
+    }
+
+    #[test]
+    fn unreal_3_saves_and_their_lists() {
+        let n = |n: i32| n.to_le_bytes().to_vec();
+        let act = |id: &str, score: i32| [old_prop("Id", "StrProperty", &fs(id)), old_prop("HighScore", "IntProperty", &n(score)), fs("None")].concat();
+        let world = "{\"Name\":\"a \\\"b\\\"\",\"Day\":42,\"Time\":10.2499,\"Rain\":true,\"Items\":[{\"count\":-3}],\"None\":[]}";
+        let raw = [
+            vec![1, 0, 0, 0, 0xFF, 0xFF, 0xFF, 0xFF],
+            old_prop("Pons", "IntProperty", &n(120)),
+            old_prop("Acts", "ArrayProperty", &[n(2), act("tutorial", 5), act("boss", 6)].concat()),
+            old_prop("World", "ArrayProperty", &[n(2), fs(world), fs("{not json")].concat()),
+            old_prop("Raw", "ArrayProperty", &[n(3), vec![1, 2, 3]].concat()),
+            fs("None"),
+        ]
+        .concat();
+        let edits = [
+            ("/Pons", Value::from(5000)),
+            ("/Acts/1/HighScore", Value::from(77)),
+            ("/Acts/0/Id", Value::from("a longer name")),
+            ("/World/0/Day", Value::from(1000)),
+            ("/World/0/Time", Value::from(7.2515)),
+            ("/World/0/Rain", Value::Bool(false)),
+            ("/World/0/Items/0/count", Value::from(12345)),
+        ];
+        let again = edited(parse_bare, &raw, &edits);
+        assert_eq!(again.view.pointer("/World/0/Name").unwrap(), "a \"b\"");
+        assert_eq!(again.view.pointer("/World/1").unwrap(), "{not json");
+        let text = String::from_utf8_lossy(&again.to_bytes().unwrap()).into_owned();
+        assert!(text.contains("\"Day\":1000,\"Time\":7.2515,\"Rain\":false"));
+        let mut doc = again;
+        // Shown as it is written, so the new file reads back the same.
+        doc.set("/World/0/Time", Value::from(255)).unwrap();
+        assert_eq!(doc.view["World"][0]["Time"].to_string(), "255.0000");
+        assert_eq!(parse_bare(&doc.to_bytes().unwrap()).unwrap().view, doc.view);
+        // Undo brings back a number written another way.
+        let at = raw.windows(7).position(|w| w == b"10.2499").unwrap();
+        let mut raw = raw;
+        raw[at..at + 7].copy_from_slice(b"1.23456");
+        let mut doc = parse_bare(&raw).unwrap();
+        let was = doc.view["World"][0]["Time"].clone();
+        for v in [Value::from(3), was] {
+            doc.set("/World/0/Time", v).unwrap();
+        }
+        assert_eq!(doc.to_bytes().unwrap(), raw);
+        assert!(doc.set("/World/0/Day", Value::from(1.5)).is_err());
+        assert!(doc.set("/World/0/Rain", Value::from(1)).is_err());
+    }
+
+    /// Texts that stop in the middle of a value, and lists nested without end, are kept as they are.
+    #[test]
+    fn broken_unreal_3_lists_are_no_danger() {
+        let start = vec![1, 0, 0, 0, 0xFF, 0xFF, 0xFF, 0xFF];
+        for text in ["{\"a\":[1,", "{\"a\":", "{\"a\":x", "{\"a", "{"] {
+            let list = [&1i32.to_le_bytes()[..], &(text.len() as i32).to_le_bytes(), text.as_bytes()].concat();
+            for after in [&b"[\""[..], &fs("None")] {
+                let raw = [&start[..], &old_prop("A", "ArrayProperty", &list), after].concat();
+                if let Ok(doc) = parse_bare(&raw) {
+                    assert_eq!(doc.to_bytes().unwrap(), raw);
+                }
+            }
+        }
+        let level = [&0i32.to_le_bytes()[..], &fs("ArrayProperty"), &4_000_000i32.to_le_bytes(), &[0; 4], &1i32.to_le_bytes()].concat();
+        let raw = [start, level.repeat(120_000)].concat();
+        assert!(parse_bare(&raw).is_err());
+    }
+
+    #[test]
+    fn a_property_list_with_no_header() {
+        let raw = [&1i32.to_le_bytes()[..], &prop("Money", "IntProperty", &[], &50i32.to_le_bytes(), false), &fs("None")].concat();
+        edited(parse_bare, &raw, &[("/Money", Value::from(51))]);
+        assert!(parse_bare(&[&raw[..], b"more"].concat()).is_err());
+        assert!(parse_bare(&[1, 0, 0, 0]).is_err());
+        assert!(parse_bare(&raw[..30]).is_err());
     }
 
     #[test]

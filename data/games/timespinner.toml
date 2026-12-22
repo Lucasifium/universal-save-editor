@@ -1,0 +1,25 @@
+name = "Timespinner"
+tab = "Lunais"
+accent = [120, 80, 190]
+kind = "XML"
+markers = ["/TimespinnerSave/Stats/@MaxSand", "/TimespinnerSave/@Money"]
+subtitle = 'TSSave.sav from Saved Games\Timespinner\Timespinner\AllPlayers. Money, experience, kills and the health, aura and sand upgrades you found. Items are kept as numbers and stay in the Tree. Close the game first.'
+tiles = [
+    ["Money", "/TimespinnerSave/@Money"],
+    ["Experience", "/TimespinnerSave/Stats/@Exp"],
+]
+
+[[sections]]
+title = "Upgrades"
+rows = [
+    ["Health upgrades", "/TimespinnerSave/Stats/@MaxHP"],
+    ["Aura upgrades", "/TimespinnerSave/Stats/@MaxAura"],
+    ["Sand upgrades", "/TimespinnerSave/Stats/@MaxSand"],
+]
+
+[[sections]]
+title = "Totals"
+rows = [
+    ["Enemies killed", "/TimespinnerSave/@Kills"],
+    ["Play time (seconds)", "/TimespinnerSave/@Time"],
+]

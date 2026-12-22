@@ -1,0 +1,19 @@
+name = "Hot Wheels Unleashed"
+tab = "Garage"
+accent = [240, 110, 30]
+kind = "Unreal Engine save (GameSpecificPlayerProfileSaveGame)"
+markers = ["/PlayerProfile/CurrenciesData/Coins", "/PlayerProfile/CurrenciesData/Gears"]
+subtitle = 'PlayerProfile.sav from AppData\Local\hotwheels\Saved\SaveGames. Coins, gears and blind boxes. Close the game first.'
+tiles = [
+    ["Coins", "/PlayerProfile/CurrenciesData/Coins"],
+    ["Gears", "/PlayerProfile/CurrenciesData/Gears"],
+    ["Blind boxes", "/PlayerProfile/BlindBoxData/NumOwnedBlindBoxes"],
+]
+
+[[sections]]
+title = "Totals"
+rows = [
+    ["Coins collected", "/PlayerProfile/CurrenciesData/TotalObtainedCoins"],
+    ["Gears collected", "/PlayerProfile/CurrenciesData/TotalObtainedGears"],
+    ["Blind boxes opened", "/PlayerProfile/BlindBoxData/NumTotBlindBoxesOpened"],
+]

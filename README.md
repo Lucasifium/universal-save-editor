@@ -1,6 +1,6 @@
 # Universal Save Editor
 
-A free save editor and save manager for 710+ PC games, with no ads or tracking. Download it and it works offline, or use the browser version. It is written in Rust, and nothing you open is uploaded.
+A free save editor and save manager for 810+ PC games, with no ads or tracking. Download it and it works offline, or use the browser version. It is written in Rust, and nothing you open is uploaded.
 
 [![Latest release](https://img.shields.io/github/v/release/Lucasifium/universal-save-editor)](../../releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Lucasifium/universal-save-editor/total)](../../releases)
@@ -53,7 +53,7 @@ The full list, with what each screen edits, is in **[GAMES.md](GAMES.md)**. Ever
 
 ## How games are checked
 
-Screens are tested on real saves of the game: the editor opens a public save, changes values, writes it and reads it back. 494 of the 549 game screens have such a save so far. If an edit worked or didn't work for you in the game, [tell me](https://github.com/Lucasifium/universal-save-editor/issues/new?template=worked-in-game.yml). No save is sent.
+Screens are tested on real saves of the game: the editor opens a public save, changes values, writes it and reads it back. 643 of the 693 game screens have such a save so far. If an edit worked or didn't work for you in the game, [tell me](https://github.com/Lucasifium/universal-save-editor/issues/new?template=worked-in-game.yml). No save is sent.
 
 Editing is meant for single-player games. Don't use edited saves online or in multiplayer, and back up your saves first.
 
