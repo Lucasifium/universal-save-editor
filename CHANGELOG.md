@@ -14,7 +14,7 @@
 - Big saves open in about half the time and use far less memory.
 - Fixed several saves that were refused when saving, text shown in the wrong language and crashes on damaged files.
 
-Many more games have new edits and fixes. [GAMES.md](https://github.com/Lucasifium/universal-save-editor/blob/main/GAMES.md) lists what each screen can change.
+Many more games have new edits and fixes. GAMES.md lists what each screen can change.
 
 ## 0.9.15
 
