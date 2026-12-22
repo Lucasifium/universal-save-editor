@@ -305,6 +305,7 @@ pub fn group(kind: u8) -> &'static str {
         b'B' => "Shoes",
         b'C' => "Accessories",
         b'Q' => "Quartz",
+        b'E' => "Elements",
         b'P' => "Arts plug-ins",
         _ => "Arts drivers",
     }

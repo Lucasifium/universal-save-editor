@@ -126,6 +126,7 @@ pub fn trails(ui: &mut Ui, cx: &mut GameCtx) {
         (tr("Shoes"), "/Items/Shoes"),
         (tr("Accessories"), "/Items/Accessories"),
         (tr("Quartz"), "/Items/Quartz"),
+        (tr("Elements"), "/Items/Elements"),
         (tr("Arts plug-ins"), "/Items/Arts plug-ins"),
         (tr("Arts drivers"), "/Items/Arts drivers"),
         (tr("Fish and bait"), "/Items/Fish and bait"),

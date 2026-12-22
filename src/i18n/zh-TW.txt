@@ -43169,6 +43169,12 @@ Magic and abilities
 Learn all magic
 = 學會全部魔法
 
+saveNNN.dat. The yen and items of the story you are playing.
+= saveNNN.dat。目前所玩劇情的日圓和物品。
+
+Game screen: yen and items by name. You can add items you don't have
+= 遊戲畫面：日圓，以及按名稱列出的物品。可以添加沒有的物品
+
 saveNNN.dat. The money, sepith and items of the party you are playing.
 = saveNNN.dat。目前所用隊伍的金錢、Sepith和物品。
 

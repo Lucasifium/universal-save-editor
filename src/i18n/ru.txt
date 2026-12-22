@@ -43174,6 +43174,12 @@ Magic and abilities
 Learn all magic
 = Выучить всю магию
 
+saveNNN.dat. The yen and items of the story you are playing.
+= saveNNN.dat. Иены и предметы сюжета, который вы проходите.
+
+Game screen: yen and items by name. You can add items you don't have
+= Экран игры: иены и предметы по названиям. Можно добавлять предметы, которых у вас нет
+
 saveNNN.dat. The money, sepith and items of the party you are playing.
 = saveNNN.dat. Деньги, Sepith и предметы отряда, за который вы играете.
 

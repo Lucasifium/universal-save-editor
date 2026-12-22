@@ -36,15 +36,14 @@ fn number(record: &[u8]) -> u16 {
     u16::from_le_bytes([record[0], record[1]])
 }
 
-/// The records of the bag in use, or None when it isn't one.
-fn bag(d: &[u8]) -> Option<Vec<&[u8]>> {
-    let all = d[BAG].chunks_exact(RECORD);
-    let held: Vec<_> = all.take_while(|r| number(r) != END).collect();
-    (held.len() < BAG.len() / RECORD && held.iter().all(|r| r[8..].iter().all(|b| *b == 0))).then_some(held)
+/// The records of a bag, or None when it isn't one. Tokyo Xanadu's is the same.
+pub(super) fn bag(area: &[u8]) -> Option<Vec<&[u8]>> {
+    let held: Vec<_> = area.chunks_exact(RECORD).take_while(|r| number(r) != END).collect();
+    (held.len() < area.len() / RECORD && held.iter().all(|r| r[8..].iter().all(|b| *b == 0))).then_some(held)
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() == SIZE && [u32_at(d, 0), u32_at(d, 4), u32_at(d, 8)] == [8, 3, SIZE as u32] && u32_at(d, 12) == checksum(d) && bag(d).is_some()
+    d.len() == SIZE && [u32_at(d, 0), u32_at(d, 4), u32_at(d, 8)] == [8, 3, SIZE as u32] && u32_at(d, 12) == checksum(d) && bag(&d[BAG]).is_some()
 }
 
 fn fix(d: &mut Vec<u8>) {
@@ -54,9 +53,13 @@ fn fix(d: &mut Vec<u8>) {
     }
 }
 
-/// Writes the changed counts: an item set to 0 leaves the bag and a new one goes to its end.
 fn put(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
-    let mut held: Vec<Vec<u8>> = bag(d).ok_or("This value is out of range")?.into_iter().map(<[u8]>::to_vec).collect();
+    refill(&mut d[BAG], chosen)
+}
+
+/// Writes the changed counts: an item set to 0 leaves the bag and a new one goes to its end.
+pub(super) fn refill(area: &mut [u8], chosen: &[(Arc<str>, String)]) -> Result<(), String> {
+    let mut held: Vec<Vec<u8>> = bag(area).ok_or("This value is out of range")?.into_iter().map(<[u8]>::to_vec).collect();
     let was = held.len();
     for (id, n) in chosen {
         let (Ok(id), Ok(n)) = (id.parse::<u16>(), n.parse::<u32>()) else { return Err("This value is out of range".into()) };
@@ -74,39 +77,42 @@ fn put(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
             }
         }
     }
-    let slots = BAG.len() / RECORD;
-    if held.len() >= slots {
+    if held.len() >= area.len() / RECORD {
         return Err("There is no room left in the bag".into());
     }
     let mut empty = vec![0; RECORD];
     empty[..2].copy_from_slice(&END.to_le_bytes());
     // A 9999 after the last item ends the list.
     held.resize((held.len() + 1).max(was), empty);
-    for (to, r) in d[BAG].chunks_exact_mut(RECORD).zip(held) {
+    for (to, r) in area.chunks_exact_mut(RECORD).zip(held) {
         to.copy_from_slice(&r);
     }
     Ok(())
+}
+
+/// Every item with its count. Kinds with a small letter are shown only when they are in the bag.
+pub(super) fn offer(b: &mut Builder, held: &[&[u8]], items: &[(u16, u8, &str)], most: impl Fn(u16, u8) -> i64) {
+    for &(id, kind, name) in items {
+        let mut here = held.iter().filter(|r| number(r) == id);
+        let n = here.next().map_or(0, |r| i64::from(u32_at(r, 4)));
+        if here.next().is_some() || (n == 0 && kind.is_ascii_lowercase()) {
+            continue;
+        }
+        let kind = kind.to_ascii_uppercase();
+        b.count(&["Items", super::trails::group(kind), name], n, 0, most(id, kind).max(n), id.to_string());
+    }
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
         return Err("not a Trails into Reverie save".into());
     }
-    let held = bag(d).unwrap_or_default();
     let mut b = Builder::new(d);
     b.ranged(&["Party", "Mira"], MIRA, Kind::U32, 0, MIRA_CAP);
     for (i, s) in ["Earth", "Water", "Fire", "Wind", "Time", "Space", "Mirage", "Mass"].into_iter().enumerate() {
         b.ranged(&["Sepith", s], SEPITH + i * 4, Kind::U32, 0, SEPITH_CAP);
     }
-    for &(id, kind, name) in ITEMS {
-        let mut here = held.iter().filter(|r| number(r) == id);
-        let n = here.next().map_or(0, |r| i64::from(u32_at(r, 4)));
-        if here.next().is_some() || (n == 0 && kind.is_ascii_lowercase()) {
-            continue;
-        }
-        let most = if id == U_MATERIAL.0 { U_MATERIAL.1 } else { STACK };
-        b.count(&["Items", super::trails::group(kind.to_ascii_uppercase()), name], n, 0, most.max(n), id.to_string());
-    }
+    offer(&mut b, &bag(&d[BAG]).unwrap_or_default(), ITEMS, |id, _| if id == U_MATERIAL.0 { U_MATERIAL.1 } else { STACK });
     Ok(b.finish_with(KIND, Checksum::Custom(fix), Some(put)))
 }
 
@@ -135,7 +141,7 @@ mod tests {
     }
 
     fn numbers(d: &[u8]) -> Vec<(u16, u32)> {
-        bag(d).unwrap().iter().map(|r| (number(r), u32_at(r, 4))).collect()
+        bag(&d[BAG]).unwrap().iter().map(|r| (number(r), u32_at(r, 4))).collect()
     }
 
     #[test]

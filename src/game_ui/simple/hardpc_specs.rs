@@ -354,6 +354,19 @@ pub const REVERIE: Spec = Spec {
     tables: &[],
 };
 
+pub const XANADU: Spec = Spec {
+    name: "Tokyo Xanadu eX+",
+    tab: "Party",
+    accent: (215, 60, 95),
+    kind: Some(crate::fmt::xanadu::KIND),
+    markers: &["/Party/Yen", "/Items"],
+    subtitle: tx("saveNNN.dat. The yen and items of the story you are playing."),
+    tiles: &[(tx("Yen"), "/Party/Yen")],
+    sections: &[],
+    lists: &[],
+    tables: &[],
+};
+
 // ------------------------------------------------------------------ Single Player Tarkov (SPT)
 
 pub const SPT: Spec = Spec {

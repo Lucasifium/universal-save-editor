@@ -1071,7 +1071,7 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     if s.kind == Some(crate::fmt::lastremnant::KIND) {
         super::xc3::last_remnant(ui, cx);
     }
-    if s.kind.is_some_and(|k| [crate::fmt::ao::KIND, crate::fmt::reverie::KIND].contains(&k) || crate::fmt::trails::KINDS.contains(&k)) {
+    if s.kind.is_some_and(|k| [crate::fmt::ao::KIND, crate::fmt::reverie::KIND, crate::fmt::xanadu::KIND].contains(&k) || crate::fmt::trails::KINDS.contains(&k)) {
         super::xc3::trails(ui, cx);
     }
     if s.kind == Some(crate::fmt::dqb2::KIND) {

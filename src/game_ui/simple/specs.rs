@@ -307,6 +307,7 @@ pub static SPECS: &[Spec] = &[
     ZERO,
     AZURE,
     REVERIE,
+    XANADU,
     SPT,
     ARKHAM_CITY,
     GRANDIA2,

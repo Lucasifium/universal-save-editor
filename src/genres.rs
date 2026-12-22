@@ -625,6 +625,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Titan Quest Anniversary Edition", "rpg"),
     ("Titan Quest II", "rpg"),
     ("Titan Quest II (skills)", "rpg"),
+    ("Tokyo Xanadu eX+", "rpg"),
     ("Tokyo Xtreme Racer (2025)", "simulation"),
     ("Tomb Raider (2013)", "action"),
     ("Tooth and Tail", "strategy"),

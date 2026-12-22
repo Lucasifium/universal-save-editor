@@ -84,6 +84,7 @@
 - Stranger of Paradise: Final Fantasy Origin: new screen for materials, job crests, job experience and points, and the Rift Labyrinth's money and items.
 - Dragon Quest Builders 2: items are shown by name, new ones can be added, and materials can be set to never run out. Mini medals now work in saves from the first game version.
 - The Legend of Heroes: Trails into Reverie: new screen for mira, sepith and every item by name, with adding items you don't have.
+- Tokyo Xanadu eX+: new screen for yen and items by name, with adding items you don't have.
 - Trails from Zero: new screen for mira, DP, medals, sepith, difficulty, bonds and the party.
 - Trails to Azure: every item by name, with adding items you don't have, bonds, and levels above 99.
 - The Legend of Heroes: Trails through Daybreak: new screen for mira, sepith, alignment, the party and every item by name, with adding items you don't have.

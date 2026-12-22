@@ -43164,6 +43164,12 @@ Magic and abilities
 Learn all magic
 = 魔法をすべて習得
 
+saveNNN.dat. The yen and items of the story you are playing.
+= saveNNN.dat。プレイ中のストーリーの所持金とアイテム。
+
+Game screen: yen and items by name. You can add items you don't have
+= ゲーム画面: 所持金とアイテム (名前で表示)。持っていないアイテムも追加できます
+
 saveNNN.dat. The money, sepith and items of the party you are playing.
 = saveNNN.dat。プレイ中のパーティの所持金、セピス、アイテム。
 

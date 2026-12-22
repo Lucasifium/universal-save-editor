@@ -43176,6 +43176,12 @@ Magic and abilities
 Learn all magic
 = Aprender todas as magias
 
+saveNNN.dat. The yen and items of the story you are playing.
+= saveNNN.dat. Os ienes e itens da história que você está jogando.
+
+Game screen: yen and items by name. You can add items you don't have
+= Tela do jogo: ienes e itens por nome. Você pode adicionar itens que não tem
+
 saveNNN.dat. The money, sepith and items of the party you are playing.
 = saveNNN.dat. O dinheiro, os sepith e os itens do grupo com que você está jogando.
 

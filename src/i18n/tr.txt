@@ -43174,6 +43174,12 @@ Magic and abilities
 Learn all magic
 = Tüm büyüleri öğren
 
+saveNNN.dat. The yen and items of the story you are playing.
+= saveNNN.dat. Oynadığınız hikâyenin yeni ve eşyaları.
+
+Game screen: yen and items by name. You can add items you don't have
+= Oyun ekranı: yen ve adlarıyla eşyalar. Sahip olmadığınız eşyaları ekleyebilirsiniz
+
 saveNNN.dat. The money, sepith and items of the party you are playing.
 = saveNNN.dat. Oynadığınız grubun parası, sepith'i ve eşyaları.
 

@@ -135,6 +135,8 @@ pub mod torchlight1;
 pub mod torchlight2;
 pub mod reverie;
 mod reverie_items;
+pub mod xanadu;
+mod xanadu_items;
 pub mod trails;
 pub mod trails_items;
 pub mod dragonage;
@@ -1369,6 +1371,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if reverie::looks(d) {
         if let Ok(t) = reverie::parse(d) {
+            return Some(t);
+        }
+    }
+    if xanadu::looks(d) {
+        if let Ok(t) = xanadu::parse(d) {
             return Some(t);
         }
     }
