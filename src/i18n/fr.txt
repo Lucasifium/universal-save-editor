@@ -7271,7 +7271,7 @@ save-<name>-<number>.json. Meat is the money; muscle, mysticality, moxie and eve
 = save-<name>-<number>.json. La viande est l'argent ; muscle, mysticisme, culot et toutes les compétences et avantages sont dans la liste de compétences ci-dessous (les compétences sont des niveaux, les avantages 1 ou 0). Le jeu stocke la plupart des nombres en texte : tapez uniquement des chiffres.
 
 Gold, gems, facility and weapon materials, each officer's attack, defence and health, and the weapon-compatibility stars.
-= Or, gemmes, matériaux d'installations et d'armes, attaque, défense et santé de chaque officier, et étoiles de compatibilité des armes. Les sommes de contrôle sont mises à jour à l'enregistrement.
+= Or, gemmes, matériaux d'installations et d'armes, attaque, défense et santé de chaque officier, et étoiles de compatibilité des armes.
 
 Each character's health, attack, defence, special bars and skill slots (a level-up may reset the stats).
 = Santé, attaque, défense, jauges spéciales et emplacements de compétence de chaque personnage (un niveau gagné peut réinitialiser les stats).
@@ -7734,7 +7734,7 @@ A heart
 = Un cœur
 
 A level change is copied to the character's progression too; the load screen keeps showing the old level until the game saves again.
-= Un changement de niveau est aussi copié dans la progression du personnage ; l'écran de chargement continue d'afficher l'ancien niveau jusqu'à la prochaine sauvegarde du jeu. Les deux sommes de contrôle sont réécrites à l'enregistrement.
+= Un changement de niveau est aussi copié dans la progression du personnage ; l'écran de chargement continue d'afficher l'ancien niveau jusqu'à la prochaine sauvegarde du jeu.
 
 A lost limb also needs its health above zero to come back. Robotic limbs are read from very few saves.
 = Un membre perdu a aussi besoin d'une santé supérieure à zéro pour revenir. Les membres robotiques ne sont lus que dans très peu de sauvegardes.
@@ -20281,7 +20281,7 @@ Slot 4: party
 = Emplacement 4 : équipe
 
 A PlayStation save (memory card, .mcs, .psx or .psv). The options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity.
-= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv). Les options et les fins débloquées et, pour chaque emplacement de sauvegarde du fichier, la difficulté, la santé, les compteurs de sauvegardes et de continuations, les statistiques de tir et tout l'inventaire avec objet et quantité. Les sommes de contrôle sont réécrites.
+= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv). Les options et les fins débloquées et, pour chaque emplacement de sauvegarde du fichier, la difficulté, la santé, les compteurs de sauvegardes et de continuations, les statistiques de tir et tout l'inventaire avec objet et quantité.
 
 Close the emulator first. The checksums of the options, the slots and the save previews are written again on save.
 = Ferme d'abord l'émulateur. Les sommes de contrôle des options, des emplacements et des aperçus de sauvegarde sont réécrites à l'enregistrement.
@@ -21317,7 +21317,7 @@ Items ({0})
 = Objets ({0})
 
 Level and HP come from experience and gear, so they are shown but not edited. Materials you have never picked up aren't in the save yet.
-= Le niveau et les PV dépendent de l'expérience et de l'équipement, ils sont donc affichés mais non modifiables. Les matériaux que vous n'avez jamais ramassés ne figurent pas encore dans la sauvegarde. Testé dans le jeu.
+= Le niveau et les PV dépendent de l'expérience et de l'équipement, ils sont donc affichés mais non modifiables. Les matériaux que vous n'avez jamais ramassés ne figurent pas encore dans la sauvegarde.
 
 Loot ({0})
 = Butin ({0})
@@ -31160,7 +31160,7 @@ Game screen: campaign tokens and race counts (each is stored in three places, al
 = Écran de jeu : jetons de campagne et nombre de courses (chacun est stocké à trois endroits, tous affichés)
 
 Game screen: caps, food, power, water, Stimpaks, RadAway, Lunchboxes, Mr. Handy, pet carriers and Nuka-Cola Quantum, and every dweller's level, happiness, health, radiation and S.P.E.C.I.A.L. Decrypted and encrypted again on save
-= Écran de jeu : capsules, nourriture, énergie, eau, Stimpaks, RadAway, Lunchboxes, Mr. Handy, caisses pour animaux et Nuka-Cola Quantum, ainsi que niveau, bonheur, santé, radiations et S.P.E.C.I.A.L. de chaque habitant. Déchiffrée et rechiffrée à l'enregistrement. Vérifié sur un exemple de sauvegarde public
+= Écran de jeu : capsules, nourriture, énergie, eau, Stimpaks, RadAway, Lunchboxes, Mr. Handy, caisses pour animaux et Nuka-Cola Quantum, ainsi que niveau, bonheur, santé, radiations et S.P.E.C.I.A.L. de chaque habitant. Déchiffrée et rechiffrée à l'enregistrement
 
 Game screen: career money and BeamXP from playerAttributes.json; branch levels and vehicles open by name in the Tree. Written from the game's own Lua source
 = Écran de jeu : argent de carrière et BeamXP depuis playerAttributes.json ; les niveaux de branches et les véhicules s'ouvrent par leur nom dans l'Arbre. Écrit d'après le code source Lua du jeu lui-même
@@ -31172,7 +31172,7 @@ Game screen: cash and the crib stash (in cents), respect level and respect, stun
 = Écran de jeu : argent et magot de la planque (en cents), niveau de respect et respect, sauts spectaculaires, barnstorms et difficulté ; la somme de contrôle de la sauvegarde (CRC-32) est réécrite
 
 Game screen: cash, Eridium, level and experience, specialization, skill points to spend, play time and ammunition for each character save, and every piece of gear in the backpack, the lost loot machine and the bank by its kind and level, with the level to change (equipped gear in both places the save keeps it) and the item code to copy or replace. The save is unlocked with the Steam account found in its folder and packed again when you save
-= Écran de jeu : argent, Eridium, niveau et expérience, spécialisation, points de compétence à dépenser, temps de jeu et munitions de chaque sauvegarde de personnage. Ainsi que chaque pièce d'équipement du sac, de la machine à butin perdu et de la banque par type et niveau, avec le niveau à changer (l'équipement porté aux deux endroits où la sauvegarde le garde) et le code de l'objet à copier ou remplacer. La sauvegarde est déverrouillée avec le compte Steam trouvé dans son dossier et recompressée à l'enregistrement. Vérifié sur des exemples de sauvegardes publics
+= Écran de jeu : argent, Eridium, niveau et expérience, spécialisation, points de compétence à dépenser, temps de jeu et munitions de chaque sauvegarde de personnage. Ainsi que chaque pièce d'équipement du sac, de la machine à butin perdu et de la banque par type et niveau, avec le niveau à changer (l'équipement porté aux deux endroits où la sauvegarde le garde) et le code de l'objet à copier ou remplacer. La sauvegarde est déverrouillée avec le compte Steam trouvé dans son dossier et recompressée à l'enregistrement
 
 Game screen: cash, every tool's ammunition and range, damage and size upgrades
 = Écran de jeu : argent, munitions et portée de chaque outil, améliorations de dégâts et de taille
@@ -31487,6 +31487,7 @@ Game screen: gold, runs, wins, streaks and play time. The JSON held inside the s
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save
 = Écran de jeu : or, EXP en réserve du Dojo, points de compétence partagés et maîtrise d'arme en réserve, et bois, minerai et tissu du château ; déchiffrée avec votre numéro de compte Steam et rechiffrée à l'enregistrement
 
+
 Game screen: gold, wood, iron, stone, mana crystals, loan and the day
 = Écran de jeu : or, bois, fer, pierre, cristaux de mana, prêt et jour
 
@@ -31497,7 +31498,7 @@ Game screen: green gel, trap parts, weapon upgrade levels for the handgun, shotg
 = Écran de jeu : gel vert, pièces de pièges, niveaux d'amélioration des armes (pistolet, fusil à pompe, fusil, magnum et Agony Crossbow) et améliorations de stats depuis inventory.zwei (sa somme de contrôle est réécrite à l'enregistrement)
 
 Game screen: health, armour, ammo by type (9mm, .357, buckshot, uranium and the rest) and each weapon's magazine, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
-= Écran de jeu : santé, armure, munitions par type (9mm, . 357, chevrotine, uranium et le reste) et chargeur de chaque arme, modifiés sur place. Les valeurs que le jeu a omises parce qu'elles valent zéro (pas d'armure, chargeur vide) ne peuvent pas être définies.
+= Écran de jeu : santé, armure, munitions par type (9mm, .357, chevrotine, uranium et le reste) et chargeur de chaque arme, modifiés sur place. Les valeurs que le jeu a omises parce qu'elles valent zéro (pas d'armure, chargeur vide) ne peuvent pas être définies.
 
 Game screen: health, armour, flashlight, ammo by type and each weapon's magazine, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
 = Écran de jeu : santé, armure, lampe torche, munitions par type et chargeur de chaque arme, modifiés sur place. Les valeurs que le jeu a omises parce qu'elles valent zéro (pas d'armure, chargeur vide) ne peuvent pas être définies.
@@ -31885,7 +31886,7 @@ Game screen: the player's and the station's money, popularity and station level.
 = Écran de jeu : argent, popularité et niveau de la station du joueur et de la station. Unreal GVAS simple
 
 Game screen: the player's credits, written to all three places the save keeps them (info line, player faction account, statistics); everything else in the XML tree. Opens the .xml.gz directly and packs it again.
-= Écran de jeu : crédits du joueur, écrits aux trois endroits où la sauvegarde les conserve (ligne d'info, compte de faction du joueur, statistiques) ; tout le reste dans l'arbre XML. Ouvre directement le . xml. gz et le recompresse.
+= Écran de jeu : crédits du joueur, écrits aux trois endroits où la sauvegarde les conserve (ligne d'info, compte de faction du joueur, statistiques) ; tout le reste dans l'arbre XML. Ouvre directement le .xml.gz et le recompresse.
 
 Game screen: the quantity of every weapon, costume, accessory, bullet and material in the inventory, with item names. The save is AES-256 encrypted blocks (with an HMAC at the end in newer versions), opened and re-sealed for you
 = Écran de jeu : quantité de chaque arme, costume, accessoire, balle et matériau de l'inventaire, avec les noms d'objets. La sauvegarde est faite de blocs chiffrés en AES-256 (avec un HMAC à la fin dans les versions récentes), ouverts et rescellés pour vous
@@ -33220,7 +33221,7 @@ Level, experience, gold, attributes, unspent points and skill points; the file's
 = Niveau, expérience, or, attributs, points non dépensés et points de compétence ; la taille et la somme de contrôle du fichier sont corrigées à l'enregistrement. L'or ne peut pas dépasser 10 000 × le niveau du personnage.
 
 Mira, DP, medals, Sepith, play time, difficulty, every character's stats and the bonding values.
-= Mira, DP, médailles, Sepith, temps de jeu, difficulté, stats de chaque personnage et valeurs de lien. Les deux sommes de contrôle sont mises à jour à l'enregistrement.
+= Mira, DP, médailles, Sepith, temps de jeu, difficulté, stats de chaque personnage et valeurs de lien.
 
 Mira, the eight sepith and each character's experience, HP and EP.
 = Mira, les huit sepith et l'expérience, les PV et les PE de chaque personnage.
@@ -39827,6 +39828,7 @@ Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's l
 
 # Castlevania: Aria of Sorrow
 
+
 # Advance Wars
 COs
 = COs
@@ -39880,9 +39882,11 @@ Sturm
 = Sturm
 
 
+
 # Fire Emblem: The Blazing Blade
 Strength / Magic
 = Force / Magie
+
 
 
 
@@ -40243,6 +40247,7 @@ Bloodtinge
 
 Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
 = Fermez d'abord le jeu. C'est une sauvegarde déchiffrée : le fichier PS4 doit d'abord être déchiffré, ou c'est une sauvegarde shadPS4. Modifier un vrai profil PlayStation Network et jouer en ligne peut entraîner un bannissement du compte.
+
 
 Insight
 = Perspicacité
@@ -45178,7 +45183,7 @@ Close the game first. The save's signature is written again when you save. Cards
 = Fermez d'abord le jeu. La signature de la sauvegarde est réécrite à l'enregistrement. Les cartes, les decks et les éléments débloqués ne sont pas modifiés.
 
 Close the game first. Level only changes the number the game shows; the stat points a level gives are not added.
-= Fermez d'abord le jeu. Les deux sommes de contrôle de la sauvegarde sont réécrites à l'enregistrement. Le niveau ne change que le nombre affiché par le jeu ; les points de statistique d'un niveau ne sont pas ajoutés.
+= Fermez d'abord le jeu. Le niveau ne change que le nombre affiché par le jeu ; les points de statistique d'un niveau ne sont pas ajoutés.
 
 Edits go into the newest of the two copies the game keeps, and checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. Close the game in your emulator before saving, and don't load a save state afterwards (that would overwrite the edit).
 = Les modifications vont dans la plus récente des deux copies que garde le jeu, et les sommes de contrôle sont corrigées automatiquement. Changer le niveau d'un Pokémon règle aussi son expérience et ses statistiques. Fermez le jeu dans votre émulateur avant d'enregistrer et ne chargez pas de sauvegarde d'état ensuite (elle écraserait la modification).
@@ -45196,7 +45201,7 @@ Fields whose names aren't known yet show as #hash. Numbers, ticks and choices ca
 = Les champs dont le nom n'est pas encore connu s'affichent sous la forme #hash. Nombres, cases et choix sont modifiables ; utilisez Outils › Comparer avec une autre sauvegarde pour trouver une valeur que vous connaissez.
 
 Frank's level, PP, money and the five level-up stats (the load screen's copy is kept in step).
-= Le niveau, les PP, l'argent et les cinq statistiques de montée de niveau de Frank (la copie de l'écran de chargement suit). Les sommes de contrôle sont mises à jour à l'enregistrement.
+= Le niveau, les PP, l'argent et les cinq statistiques de montée de niveau de Frank (la copie de l'écran de chargement suit).
 
 GLOBALVARS.res: the story's global flags and numbers (who you saved, light and dark side choices, quest steps), by the game's own names. Changing one doesn't replay the scene behind it, and flags that contradict each other can confuse later dialogue.
 = GLOBALVARS.res : les drapeaux et nombres globaux de l'histoire (qui vous avez sauvé, choix du côté lumineux ou obscur, étapes de quêtes), sous les noms du jeu. En modifier un ne rejoue pas la scène correspondante, et des drapeaux contradictoires peuvent troubler les dialogues suivants.

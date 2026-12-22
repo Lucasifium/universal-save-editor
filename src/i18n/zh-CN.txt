@@ -31483,6 +31483,7 @@ Game screen: gold, runs, wins, streaks and play time. The JSON held inside the s
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save
 = 游戏界面：金币、Dojo 的库存 EXP、共享技能点和库存武器熟练度，以及城堡的木材、矿物和布料；使用你的 Steam 账号解密，并在保存时重新加密
 
+
 Game screen: gold, wood, iron, stone, mana crystals, loan and the day
 = 游戏界面：金币、木材、铁、石头、法力水晶、贷款和天数
 
@@ -39820,6 +39821,7 @@ Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's l
 
 # Castlevania: Aria of Sorrow
 
+
 # Advance Wars
 COs
 = 指挥官
@@ -39873,9 +39875,11 @@ Sturm
 = Sturm
 
 
+
 # Fire Emblem: The Blazing Blade
 Strength / Magic
 = 力量／魔力
+
 
 
 
@@ -40236,6 +40240,7 @@ Bloodtinge
 
 Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
 = 请先关闭游戏。这是已解密的存档:PS4文件必须先解密，否则应使用shadPS4存档。修改真实的PlayStation Network档案并联网游玩可能导致账号被封禁。
+
 
 Insight
 = 感悟

@@ -31479,6 +31479,7 @@ Game screen: gold, runs, wins, streaks and play time. The JSON held inside the s
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save
 = Schermata del gioco: oro, l'EXP in scorta del Dojo, i punti abilità condivisi e la maestria delle armi in scorta, e il legname, i minerali e i tessuti del castello; decifrato con il numero del tuo account Steam e cifrato di nuovo al salvataggio
 
+
 Game screen: gold, wood, iron, stone, mana crystals, loan and the day
 = Schermata del gioco: oro, legno, ferro, pietra, cristalli di mana, prestito e il giorno
 
@@ -31489,7 +31490,7 @@ Game screen: green gel, trap parts, weapon upgrade levels for the handgun, shotg
 = Schermata del gioco: gel verde, parti di trappola, livelli di potenziamento delle armi per pistola, fucile a pompa, fucile, magnum e Agony Crossbow, e potenziamenti delle statistiche da inventory.zwei (il suo checksum viene riscritto al salvataggio)
 
 Game screen: health, armour, ammo by type (9mm, .357, buckshot, uranium and the rest) and each weapon's magazine, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
-= Schermata del gioco: salute, armatura, munizioni per tipo (9mm, . 357, pallettoni, uranio e il resto) e il caricatore di ogni arma, modificati sul posto. I valori che il gioco omette perché sono zero (nessuna armatura, caricatore vuoto) non possono essere impostati.
+= Schermata del gioco: salute, armatura, munizioni per tipo (9mm, .357, pallettoni, uranio e il resto) e il caricatore di ogni arma, modificati sul posto. I valori che il gioco omette perché sono zero (nessuna armatura, caricatore vuoto) non possono essere impostati.
 
 Game screen: health, armour, flashlight, ammo by type and each weapon's magazine, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
 = Schermata del gioco: salute, armatura, torcia, munizioni per tipo e il caricatore di ogni arma, modificati sul posto. I valori che il gioco omette perché sono zero (nessuna armatura, caricatore vuoto) non possono essere impostati.
@@ -31877,7 +31878,7 @@ Game screen: the player's and the station's money, popularity and station level.
 = Schermata del gioco: il denaro, la popolarità e il livello della stazione del giocatore e della stazione. Unreal GVAS semplice
 
 Game screen: the player's credits, written to all three places the save keeps them (info line, player faction account, statistics); everything else in the XML tree. Opens the .xml.gz directly and packs it again.
-= Schermata del gioco: i crediti del giocatore, scritti in tutti e tre i punti in cui il salvataggio li conserva (riga info, conto della fazione del giocatore, statistiche); tutto il resto nell'albero XML. Apre direttamente il . xml. gz e lo comprime di nuovo.
+= Schermata del gioco: i crediti del giocatore, scritti in tutti e tre i punti in cui il salvataggio li conserva (riga info, conto della fazione del giocatore, statistiche); tutto il resto nell'albero XML. Apre direttamente il .xml.gz e lo comprime di nuovo.
 
 Game screen: the quantity of every weapon, costume, accessory, bullet and material in the inventory, with item names. The save is AES-256 encrypted blocks (with an HMAC at the end in newer versions), opened and re-sealed for you
 = Schermata del gioco: la quantità di ogni arma, costume, accessorio, proiettile e materiale nell'inventario, con i nomi degli oggetti. Il salvataggio è composto da blocchi cifrati AES-256 (con un HMAC alla fine nelle versioni più recenti), aperti e risigillati per te
@@ -39829,6 +39830,7 @@ Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's l
 
 # Castlevania: Aria of Sorrow
 
+
 # Advance Wars
 COs
 = CO
@@ -39882,9 +39884,11 @@ Sturm
 = Sturm
 
 
+
 # Fire Emblem: The Blazing Blade
 Strength / Magic
 = Forza / Magia
+
 
 
 
@@ -40245,6 +40249,7 @@ Bloodtinge
 
 Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
 = Chiudi prima il gioco. È un salvataggio decifrato: il file PS4 va prima decifrato, oppure è un salvataggio shadPS4. Modificare un vero profilo PlayStation Network e andare online può causare il ban dell'account.
+
 
 Insight
 = Intuizione

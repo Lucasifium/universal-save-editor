@@ -7271,7 +7271,7 @@ save-<name>-<number>.json. Meat is the money; muscle, mysticality, moxie and eve
 = save-<name>-<number>.json. La carne es el dinero; músculo, misticismo, descaro y todas las habilidades y ventajas están en la lista de habilidades de abajo (las habilidades son niveles, las ventajas 1 o 0). El juego guarda la mayoría de los números como texto, así que escribe solo dígitos.
 
 Gold, gems, facility and weapon materials, each officer's attack, defence and health, and the weapon-compatibility stars.
-= Oro, gemas, materiales de instalaciones y de armas, el ataque, defensa y salud de cada oficial y las estrellas de compatibilidad de armas. Las sumas de comprobación se actualizan al guardar.
+= Oro, gemas, materiales de instalaciones y de armas, el ataque, defensa y salud de cada oficial y las estrellas de compatibilidad de armas.
 
 Each character's health, attack, defence, special bars and skill slots (a level-up may reset the stats).
 = Salud, ataque, defensa, barras especiales y ranuras de habilidad de cada personaje (subir de nivel puede reiniciar las estadísticas).
@@ -20281,7 +20281,7 @@ Slot 4: party
 = Ranura 4: grupo
 
 A PlayStation save (memory card, .mcs, .psx or .psv). The options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity.
-= Una partida de PlayStation (tarjeta de memoria, .mcs, .psx o .psv). Las opciones y los finales desbloqueados y, por cada ranura de guardado del archivo, la dificultad, la salud, los contadores de guardados y continuaciones, las estadísticas de disparos y todo el inventario con objeto y cantidad. Las sumas de comprobación se vuelven a escribir.
+= Una partida de PlayStation (tarjeta de memoria, .mcs, .psx o .psv). Las opciones y los finales desbloqueados y, por cada ranura de guardado del archivo, la dificultad, la salud, los contadores de guardados y continuaciones, las estadísticas de disparos y todo el inventario con objeto y cantidad.
 
 Close the emulator first. The checksums of the options, the slots and the save previews are written again on save.
 = Cierra primero el emulador. Las sumas de comprobación de las opciones, las ranuras y las vistas previas se vuelven a escribir al guardar.
@@ -31490,6 +31490,7 @@ Game screen: gold, runs, wins, streaks and play time. The JSON held inside the s
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save
 = Pantalla del juego: oro, la EXP almacenada del Dojo, puntos de habilidad compartidos y maestría de armas almacenada, y la madera, el mineral y la tela del castillo; descifrado con el número de su cuenta de Steam y cifrado de nuevo al guardar
 
+
 Game screen: gold, wood, iron, stone, mana crystals, loan and the day
 = Pantalla del juego: oro, madera, hierro, piedra, cristales de maná, préstamo y el día
 
@@ -31500,16 +31501,16 @@ Game screen: green gel, trap parts, weapon upgrade levels for the handgun, shotg
 = Pantalla del juego: gel verde, piezas de trampa, niveles de mejora de armas de la pistola, escopeta, rifle, magnum y Agony Crossbow, y mejoras de estadísticas de inventory.zwei (su suma de verificación se reescribe al guardar)
 
 Game screen: health, armour, ammo by type (9mm, .357, buckshot, uranium and the rest) and each weapon's magazine, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
-= Pantalla del juego: salud, armadura, munición por tipo (9 mm, . 357, perdigones, uranio y el resto) y el cargador de cada arma, modificados en el sitio. Los valores que el juego omitió por ser cero (sin armadura, un cargador vacío) no se pueden establecer.
+= Pantalla del juego: salud, armadura, munición por tipo (9 mm, .357, perdigones, uranio y el resto) y el cargador de cada arma, modificados en el sitio. Los valores que el juego omitió por ser cero (sin armadura, un cargador vacío) no se pueden establecer.
 
 Game screen: health, armour, flashlight, ammo by type and each weapon's magazine, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
-= Pantalla del juego: salud, armadura, linterna, munición por tipo y el cargador de cada arma, modificados en el sitio. Los valores que el juego omitió por ser cero (sin armadura, un cargador vacío) no se pueden establecer. º aniversario
+= Pantalla del juego: salud, armadura, linterna, munición por tipo y el cargador de cada arma, modificados en el sitio. Los valores que el juego omitió por ser cero (sin armadura, un cargador vacío) no se pueden establecer.
 
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
 = Pantalla del juego: salud, armadura, energía del traje, munición por tipo y los cargadores de cada arma, modificados en el sitio. Los valores que el juego omitió por ser cero (sin armadura, un cargador vacío) no se pueden establecer. º aniversario ni las partidas de Lost Coast
 
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
-= Pantalla del juego: salud, armadura, energía del traje, munición por tipo y los cargadores de cada arma, modificados en el sitio. Los valores que el juego omitió por ser cero (sin armadura, un cargador vacío) no se pueden establecer. º aniversario
+= Pantalla del juego: salud, armadura, energía del traje, munición por tipo y los cargadores de cada arma, modificados en el sitio. Los valores que el juego omitió por ser cero (sin armadura, un cargador vacío) no se pueden establecer.
 
 Game screen: health, food, water, sleep, the five skills and the day count
 = Pantalla del juego: salud, comida, agua, sueño, las cinco habilidades y el recuento de días
@@ -31888,7 +31889,7 @@ Game screen: the player's and the station's money, popularity and station level.
 = Pantalla del juego: el dinero, la popularidad y el nivel de la estación del jugador y de la estación. Unreal GVAS simple
 
 Game screen: the player's credits, written to all three places the save keeps them (info line, player faction account, statistics); everything else in the XML tree. Opens the .xml.gz directly and packs it again.
-= Pantalla del juego: los créditos del jugador, escritos en los tres sitios donde la partida los guarda (línea de información, cuenta de la facción del jugador, estadísticas); todo lo demás en el árbol XML. Abre directamente el . xml. gz y lo vuelve a empaquetar.
+= Pantalla del juego: los créditos del jugador, escritos en los tres sitios donde la partida los guarda (línea de información, cuenta de la facción del jugador, estadísticas); todo lo demás en el árbol XML. Abre directamente el .xml.gz y lo vuelve a empaquetar.
 
 Game screen: the quantity of every weapon, costume, accessory, bullet and material in the inventory, with item names. The save is AES-256 encrypted blocks (with an HMAC at the end in newer versions), opened and re-sealed for you
 = Pantalla del juego: la cantidad de cada arma, traje, accesorio, bala y material del inventario, con los nombres de los objetos. La partida son bloques cifrados con AES-256 (con un HMAC al final en las versiones más nuevas), abiertos y vueltos a sellar por usted
@@ -33220,7 +33221,7 @@ Level, experience, gold, attributes, unspent points and skill points; the file's
 = Nivel, experiencia, oro, atributos, puntos sin gastar y puntos de habilidad; el tamaño y la suma de comprobación del archivo se corrigen al guardar. El oro puede ser como máximo 10.000 × el nivel del personaje.
 
 Mira, DP, medals, Sepith, play time, difficulty, every character's stats and the bonding values.
-= Mira, DP, medallas, Sepith, tiempo de juego, dificultad, las estadísticas de cada personaje y los valores de vínculo. Ambas sumas de comprobación se actualizan al guardar.
+= Mira, DP, medallas, Sepith, tiempo de juego, dificultad, las estadísticas de cada personaje y los valores de vínculo.
 
 Mira, the eight sepith and each character's experience, HP and EP.
 = Mira, los ocho sepith y la experiencia, PV y PE de cada personaje.
@@ -39827,6 +39828,7 @@ Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's l
 
 # Castlevania: Aria of Sorrow
 
+
 # Advance Wars
 COs
 = COs
@@ -39880,9 +39882,11 @@ Sturm
 = Sturm
 
 
+
 # Fire Emblem: The Blazing Blade
 Strength / Magic
 = Fuerza / Magia
+
 
 
 
@@ -40243,6 +40247,7 @@ Bloodtinge
 
 Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
 = Cierra el juego antes. Es una partida descifrada: el archivo de PS4 debe descifrarse primero, o es una partida de shadPS4. Cambiar un perfil real de PlayStation Network y jugar en línea puede acarrear el bloqueo de la cuenta.
+
 
 Insight
 = Perspicacia
@@ -42664,7 +42669,7 @@ Time counts game ticks: 24,000 make one day, and 0 is sunrise. Turning cheats on
 = El tiempo cuenta tics de juego: 24.000 son un día y 0 es el amanecer. Activar los trucos desactiva los logros de este mundo para siempre.
 
 A Bedrock world keeps its players and their inventories in the world's database (the db folder): export the world as a .mcworld and open that to change the player's stacks. Close the world in the game first.
-= Un mundo de Bedrock guarda sus jugadores y sus inventarios en la base de datos del mundo (la carpeta db): exporta el mundo como . mcworld y ábrelo para cambiar las pilas del jugador.
+= Un mundo de Bedrock guarda sus jugadores y sus inventarios en la base de datos del mundo (la carpeta db): exporta el mundo como .mcworld y ábrelo para cambiar las pilas del jugador.
 
 Minecraft (Bedrock)
 = Minecraft (Bedrock)

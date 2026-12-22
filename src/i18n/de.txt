@@ -31426,7 +31426,7 @@ Game screen: gems, the difficulty, the upgrade ranks, the consumables and each h
 = Spielansicht: Gems, der Schwierigkeitsgrad, die Upgrade-Ränge, die Verbrauchsgüter und die Erfahrung jedes Helden. Reiner Lua-Text
 
 Game screen: gil, Ability Points, consumables and materials, and Max crafting materials (99, 999 or 9999 per material); level and max HP shown. The save inside each slot picture is unpacked with a dictionary read from your own installed copy of the game and packed again with its CRC-32 rewritten; the autosave's ten saves are picked with Tools › Open another file in this archive
-= Spielansicht: Gil, Ability Points, Verbrauchsgüter und Materialien sowie Max. Herstellungsmaterialien (99, 999 oder 9999 pro Material); Level und maximale HP werden angezeigt. Der Spielstand in jedem Slot-Bild wird mit einem Wörterbuch, das aus Ihrer eigenen installierten Kopie des Spiels gelesen wird, entpackt und mit neu geschriebener CRC-32 wieder gepackt; die zehn Spielstände des Autosaves werden über Werkzeuge › Weitere Datei in diesem Archiv öffnen ausgewählt. Im Spiel getestet
+= Spielansicht: Gil, Ability Points, Verbrauchsgüter und Materialien sowie Max. Herstellungsmaterialien (99, 999 oder 9999 pro Material); Level und maximale HP werden angezeigt. Der Spielstand in jedem Slot-Bild wird mit einem Wörterbuch, das aus Ihrer eigenen installierten Kopie des Spiels gelesen wird, entpackt und mit neu geschriebener CRC-32 wieder gepackt; die zehn Spielstände des Autosaves werden über Werkzeuge › Weitere Datei in diesem Archiv öffnen ausgewählt
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again
 = Spielansicht: Gil, Story-Fortschritt und Triple-Triad-Rekord, Erfahrung, HP und Wertebonus der Gruppe, jede gespeicherte Magie, die Guardian Forces (Erfahrung, HP, erhalten), alle 198 Beutelplätze und die Menge jeder Triple-Triad-Karte. Die CRC des Spielstands wird neu geschrieben
@@ -31485,6 +31485,7 @@ Game screen: gold, runs, wins, streaks and play time. The JSON held inside the s
 Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save
 = Spielansicht: Gold, Stock-EXP des Dojos, gemeinsame Skillpunkte und Stock-Waffenmeisterschaft sowie Holz, Mineral und Stoff der Burg; mit Ihrer Steam-Kontonummer entschlüsselt und beim Speichern wieder verschlüsselt
 
+
 Game screen: gold, wood, iron, stone, mana crystals, loan and the day
 = Spielansicht: Gold, Holz, Eisen, Stein, Manakristalle, Darlehen und der Tag
 
@@ -31495,7 +31496,7 @@ Game screen: green gel, trap parts, weapon upgrade levels for the handgun, shotg
 = Spielansicht: grünes Gel, Fallenteile, Waffen-Upgrade-Stufen für Handfeuerwaffe, Schrotflinte, Gewehr, Magnum und Agony-Armbrust sowie Werte-Upgrades aus inventory.zwei (seine Prüfsumme wird beim Speichern neu geschrieben)
 
 Game screen: health, armour, ammo by type (9mm, .357, buckshot, uranium and the rest) and each weapon's magazine, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
-= Spielansicht: Gesundheit, Rüstung, Munition nach Typ (9 mm, . 357, Schrot, Uran und die übrigen) und das Magazin jeder Waffe, direkt geändert. Werte, die das Spiel weggelassen hat, weil sie null sind (keine Rüstung, ein leeres Magazin), lassen sich nicht setzen.
+= Spielansicht: Gesundheit, Rüstung, Munition nach Typ (9 mm, .357, Schrot, Uran und die übrigen) und das Magazin jeder Waffe, direkt geändert. Werte, die das Spiel weggelassen hat, weil sie null sind (keine Rüstung, ein leeres Magazin), lassen sich nicht setzen.
 
 Game screen: health, armour, flashlight, ammo by type and each weapon's magazine, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
 = Spielansicht: Gesundheit, Rüstung, Taschenlampe, Munition nach Typ und das Magazin jeder Waffe, direkt geändert. Werte, die das Spiel weggelassen hat, weil sie null sind (keine Rüstung, ein leeres Magazin), lassen sich nicht setzen.
@@ -31883,7 +31884,7 @@ Game screen: the player's and the station's money, popularity and station level.
 = Spielansicht: das Geld, die Beliebtheit und das Stationslevel des Spielers und der Station. Reines Unreal GVAS
 
 Game screen: the player's credits, written to all three places the save keeps them (info line, player faction account, statistics); everything else in the XML tree. Opens the .xml.gz directly and packs it again.
-= Spielansicht: die Credits des Spielers, an alle drei Stellen geschrieben, an denen der Spielstand sie führt (Infozeile, Fraktionskonto des Spielers, Statistiken); alles andere im XML-Baum. Öffnet die . xml. gz direkt und packt sie wieder.
+= Spielansicht: die Credits des Spielers, an alle drei Stellen geschrieben, an denen der Spielstand sie führt (Infozeile, Fraktionskonto des Spielers, Statistiken); alles andere im XML-Baum. Öffnet die .xml.gz direkt und packt sie wieder.
 
 Game screen: the quantity of every weapon, costume, accessory, bullet and material in the inventory, with item names. The save is AES-256 encrypted blocks (with an HMAC at the end in newer versions), opened and re-sealed for you
 = Spielansicht: die Menge jeder Waffe, jedes Kostüms, Accessoires, jeder Kugel und jedes Materials im Inventar, mit Gegenstandsnamen. Der Spielstand besteht aus AES-256-verschlüsselten Blöcken (in neueren Versionen mit einem HMAC am Ende), die für Sie geöffnet und wieder versiegelt werden
@@ -39828,6 +39829,7 @@ Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's l
 
 # Castlevania: Aria of Sorrow
 
+
 # Advance Wars
 COs
 = Kommandeure
@@ -39881,9 +39883,11 @@ Sturm
 = Sturm
 
 
+
 # Fire Emblem: The Blazing Blade
 Strength / Magic
 = Stärke / Magie
+
 
 
 
@@ -40244,6 +40248,7 @@ Bloodtinge
 
 Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
 = Spiel zuerst schließen. Das ist ein entschlüsselter Spielstand: Die PS4-Datei muss zuerst entschlüsselt werden, oder es ist ein shadPS4-Spielstand. Ein echtes PlayStation-Network-Profil zu ändern und online zu gehen, kann zur Sperrung des Kontos führen.
+
 
 Insight
 = Einsicht
