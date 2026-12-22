@@ -1771,6 +1771,7 @@ mod tests {
         ("MinecraftBedrock", &["Minecraft"]),
         ("Attack on Titan 3 (Motivation)", &["Attack on Titan 3"]),
         ("Civ5", &["Civilization V"]),
+        ("SevenDays", &["7 Days to Die"]),
         ("Civ6", &["Civilization VI"]),
         ("Civ7", &["Sid Meier's Civilization VII"]),
         ("DarkSouls1", &["Dark Souls Remastered", "Dark Souls: Prepare"]),

@@ -45,7 +45,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     panel(ui, "Survivor", |ui| {
         for name in [tx("Health"), tx("Stamina"), tx("Food"), tx("Water")] {
             if let Some(most) = cx.num(&join("/Most needs", name)) {
-                // cap: the save holds the most each one can be right now.
+                // cap: 100 plus the level and food bonuses, which the save adds up itself.
                 cx.capped_attribute(ui, name, &join("/Needs", name), most, ACCENT);
             }
         }
@@ -98,8 +98,8 @@ fn skills(ui: &mut Ui, cx: &mut GameCtx) {
             ui.add_space(6.0);
             ui.label(RichText::new(tr_any(g)).strong());
             columns(ui, 330.0, names.len(), |ui, i| {
-                // cap: the game's own highest level for this perk.
                 let top = cx.num(&join(&most, &names[i])).unwrap_or(1.0);
+                // cap: 1 to 5, each perk's own (fmt/data/sdtd_skills.tsv).
                 cx.capped_attribute(ui, &names[i], &join(&base, &names[i]), top, ACCENT);
             });
         }
@@ -111,8 +111,8 @@ fn skills(ui: &mut Ui, cx: &mut GameCtx) {
     panel(ui, "Crafting skills", |ui| {
         ui.weak(tr("These go up by 1 for each magazine you read."));
         columns(ui, 330.0, craft.len(), |ui, i| {
-            // cap: the game's own highest level for this skill.
             let top = cx.num(&join("/Most crafting skills", &craft[i])).unwrap_or(1.0);
+            // cap: 20 to 100, each skill's own (fmt/data/sdtd_skills.tsv).
             cx.capped_attribute(ui, &craft[i], &join("/Crafting skills", &craft[i]), top, ACCENT);
         });
     });

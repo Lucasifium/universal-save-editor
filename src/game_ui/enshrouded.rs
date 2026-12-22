@@ -103,7 +103,7 @@ fn piece(ui: &mut Ui, cx: &mut GameCtx, p: &str) {
         });
         for (name, most) in [(tx("Upgrades"), "Most upgrades"), (tx("Durability"), "Full durability"), (tx("Water"), "Full water")] {
             let Some(top) = cx.int(&at(most)).filter(|_| cx.get(&at(name)).is_some()) else { continue };
-            // cap: the save holds the most this piece can have next to each value.
+            // cap: 3 upgrades, 200 durability and so on, each piece's own top as the save keeps it.
             cx.capped_attribute(ui, name, &at(name), top as f64, ACCENT);
         }
     });

@@ -88,7 +88,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             columns(ui, 260.0, have.len(), |ui, i| {
                 ui.horizontal(|ui| {
                     ui.label(&have[i].0);
-                    ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| ui.weak(fmt_num(have[i].1)));
+                    ui.weak(fmt_num(have[i].1));
                 });
             });
         });

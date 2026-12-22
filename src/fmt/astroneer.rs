@@ -76,7 +76,8 @@ impl<'a> Level<'a> {
         // A name takes at least its length.
         let mut names = Vec::with_capacity(count.min(r.d.len() / 4));
         for _ in 0..count {
-            names.push(r.text()?);
+            // The game's own stay far below this.
+            names.push(Some(r.text()?).filter(|n| n.len() <= 512).unwrap_or_default());
         }
         let ids = names.iter().enumerate().map(|(i, n)| (n.strip_suffix(&[0]).unwrap_or(n), i as i32 + 1)).collect();
         let count = r.len()?;
@@ -112,7 +113,7 @@ impl<'a> Level<'a> {
     }
 
     fn name(&self, id: i32) -> &'a str {
-        usize::try_from(id - 1).ok().and_then(|i| self.names.get(i)).map_or("", |n| plain(n))
+        id.checked_sub(1).and_then(|i| usize::try_from(i).ok()).and_then(|i| self.names.get(i)).map_or("", |n| plain(n))
     }
 }
 
@@ -417,7 +418,9 @@ fn agrees(now: &Value, back: &Value) -> bool {
         all
     };
     let (a, b) = (open(now), open(back));
-    ["Research", "Missions", "Backpack"].iter().all(|k| now[k] == back[k]) && a.len() == b.len() && a.iter().zip(&b).all(|(a, b)| a.1 == b.1)
+    // In a full list, others move up where one was filled.
+    let same = a.len() == b.len() || a.len() < b.len() && now["World"].as_object().is_some_and(|w| w.len() >= MOST_LISTED);
+    ["Research", "Missions", "Backpack"].iter().all(|k| now[k] == back[k]) && same && a.iter().zip(&b).all(|(a, b)| a.1 == b.1)
 }
 
 #[cfg(test)]
