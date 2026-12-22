@@ -121,7 +121,7 @@ fn check(bytes: &[u8], opts: &Options, _exact: bool) -> Option<String> {
 }
 
 /// Where two views first differ, with both values.
-fn first_difference(a: Option<&Value>, b: Option<&Value>, at: String) -> Option<String> {
+pub(crate) fn first_difference(a: Option<&Value>, b: Option<&Value>, at: String) -> Option<String> {
     match (a, b) {
         (Some(Value::Object(x)), Some(Value::Object(y))) => {
             x.keys().chain(y.keys().filter(|k| !x.contains_key(*k))).find_map(|k| first_difference(x.get(k), y.get(k), format!("{at}/{k}")))

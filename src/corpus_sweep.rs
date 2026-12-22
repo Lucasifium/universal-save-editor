@@ -520,7 +520,7 @@ fn field_checks(baseline: Option<&[u8]>, d: &Decoded, opts: &Options, p: &str, i
                 } else if back.is_none_or(|b| !same_value(b, &stored)) {
                     cx.add("EDGE VALUE READS BACK DIFFERENTLY", format!("set {p} = {}, read back {}", short(&stored), back.map_or("nothing".into(), short)));
                 } else if !verified(&again.content, &c) {
-                    cx.add("EDGE VALUE: the app would refuse to write the file", format!("set {p} = {}: other data reads back differently", short(&stored)));
+                    cx.add("EDGE VALUE: the app would refuse to write the file", format!("set {p} = {}: other data reads back differently: {}", short(&stored), crate::roundtrip_fuzz::first_difference(root(&c), root(&again.content), String::new()).unwrap_or_default()));
                 }
             }
         }
