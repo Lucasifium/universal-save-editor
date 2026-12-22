@@ -31127,9 +31127,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 = ゲーム画面: 4 人の操作キャラクターそれぞれの所持金、経験値、スキルオーブ、エコポイント。このセーブにはチェックサムがありません。公開セーブで確認済みですが
 
 
-Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save.
-= ゲーム画面: 各プレイヤーキャラクターの経験値、バイタリティ、能力値、アビリティ、タレント、習得済みスキル、未使用のポイント、ゴールド、所持している各アイテムのスタック数、およびキャラクターのバッグへのアイテム追加 (セーブ内のインベントリにある任意の種類)。保存時にパッケージのチェックサムとともに再び圧縮します。
-
 Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. Checked on a public save
 = ゲーム画面：各プレイヤーの元素資源と残りマナ、各ヒーローのレベル・経験値・スキル強化、キャンペーンのポイントと日数。公開セーブで確認済み
 
@@ -42306,9 +42303,6 @@ Tick a talent to give it, untick it to take it away; talent points aren't change
 Skills learned ({0})
 = 習得済みスキル（{0}）
 
-The skills this character has learned, as the game names them. They are shown, not changed.
-= このキャラクターが習得したスキル（ゲーム内の名前）。表示のみで、変更はしません。
-
 # src/fmt/gtasa.rs
 
 Garage cars
@@ -46612,3 +46606,22 @@ Next to a fireplace (2)
 
 Next to a fireplace (3)
 = 暖炉の横 (3)
+
+# Divinity: Original Sin 2
+Learn skills
+= スキルを習得
+
+{0} to learn
+= 習得予定: {0}
+
+skill…
+= スキル…
+
+Two schools
+= 2つの系統
+
+The skills taught by skill books that this character doesn't know. A ticked skill is learned when you save. In the game it shows up in the skill list, and can be memorised once the character has the ability levels it needs.
+= スキルブックで習得でき、このキャラクターがまだ知らないスキルです。チェックしたスキルは保存時に習得されます。ゲーム内ではスキル一覧に表示され、必要な能力レベルがあれば記憶できます。
+
+Game screen: each player character's experience, vitality, attributes, abilities, talents, unspent points, gold and item stack sizes. Skills can be learned by name, and any kind of item found in an inventory in the save can be added to a character's bag
+= ゲーム画面: 各プレイヤーキャラクターの経験値、体力、能力値、アビリティ、タレント、未使用ポイント、ゴールド、アイテムの所持数。スキルを名前で習得でき、セーブ内の所持品にある種類のアイテムをキャラクターのバッグに追加できます

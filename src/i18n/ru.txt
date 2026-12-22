@@ -31129,9 +31129,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 = Экран игры: деньги, опыт и сферы навыков каждого из четырёх играбельных персонажей, а также очки эко. У сохранения нет контрольной суммы. Проверено на публичном сохранении
 
 
-Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save.
-= Экран игры: опыт, жизненная сила, атрибуты, навыки, таланты, изученные умения, нераспределённые очки и золото каждого персонажа игрока, а также размер стопки каждого носимого предмета, и добавление предметов в сумку персонажа (любой вид, найденный в инвентаре сохранения); при сохранении упаковывается снова с контрольной суммой пакета.
-
 Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. Checked on a public save
 = Экран игры: ресурсы стихий и оставшаяся мана каждого игрока, уровень, опыт и улучшения навыков каждого героя, очки и день кампании. Проверено на публичном сохранении
 
@@ -42318,9 +42315,6 @@ Tick a talent to give it, untick it to take it away; talent points aren't change
 Skills learned ({0})
 = Изученные умения ({0})
 
-The skills this character has learned, as the game names them. They are shown, not changed.
-= Умения, которые изучил этот персонаж, под их названиями в игре. Они показаны, но не меняются.
-
 # src/fmt/gtasa.rs
 
 Garage cars
@@ -46466,3 +46460,22 @@ Next to a fireplace (2)
 
 Next to a fireplace (3)
 = Рядом с камином (3)
+
+# Divinity: Original Sin 2
+Learn skills
+= Изучить умения
+
+{0} to learn
+= К изучению: {0}
+
+skill…
+= умение…
+
+Two schools
+= Две школы
+
+The skills taught by skill books that this character doesn't know. A ticked skill is learned when you save. In the game it shows up in the skill list, and can be memorised once the character has the ability levels it needs.
+= Умения из книг, которых этот персонаж ещё не знает. Отмеченное умение будет изучено при сохранении. В игре оно появится в списке умений, и его можно будет запомнить, когда у персонажа будут нужные уровни способностей.
+
+Game screen: each player character's experience, vitality, attributes, abilities, talents, unspent points, gold and item stack sizes. Skills can be learned by name, and any kind of item found in an inventory in the save can be added to a character's bag
+= Экран игры: опыт, живучесть, характеристики, способности, таланты, свободные очки, золото и количество предметов каждого персонажа игрока. Умения можно изучать по названию, а любой вид предмета из инвентаря в сохранении — добавить в сумку персонажа

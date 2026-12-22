@@ -31129,9 +31129,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 = Oyun ekranı: dört oynanabilir karakterin her birinin parası, deneyimi ve yetenek küreleri ile eko puanları. Kaydın sağlama toplamı yoktur. Herkese açık bir kayıtta denetlendi
 
 
-Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save.
-= Oyun ekranı: her oyuncu karakterinin deneyimi, canlılığı, nitelikleri, yetenekleri, kabiliyetleri, öğrendiği becerileri, harcanmamış puanları ve altını ile taşınan her eşyanın yığın boyutu ve bir karakterin çantasına eşya ekleme (kayıttaki bir envanterde bulunan her tür); kaydederken paket sağlama toplamıyla yeniden paketlenir.
-
 Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. Checked on a public save
 = Oyun ekranı: her oyuncunun element kaynakları ve kalan manası, her kahramanın seviyesi, deneyimi ve beceri geliştirmeleri, kampanyanın puanı ve günü. Herkese açık bir kayıtta denendi
 
@@ -42316,10 +42313,7 @@ Tick a talent to give it, untick it to take it away; talent points aren't change
 = Bir kabiliyeti vermek için işaretle, almak için işareti kaldır; kabiliyet puanları değişmez. Irk, görev ve Gift Bag kabiliyetleri listelenmez ve olduğu gibi kalır.
 
 Skills learned ({0})
-= Öğrenilen beceriler ({0})
-
-The skills this character has learned, as the game names them. They are shown, not changed.
-= Bu karakterin öğrendiği beceriler, oyunun verdiği adlarla. Gösterilir, değiştirilmez.
+= Öğrenilen yetenekler ({0})
 
 # src/fmt/gtasa.rs
 
@@ -46466,3 +46460,22 @@ Next to a fireplace (2)
 
 Next to a fireplace (3)
 = Bir şöminenin yanında (3)
+
+# Divinity: Original Sin 2
+Learn skills
+= Yetenek öğret
+
+{0} to learn
+= Öğrenilecek: {0}
+
+skill…
+= yetenek…
+
+Two schools
+= İki okul
+
+The skills taught by skill books that this character doesn't know. A ticked skill is learned when you save. In the game it shows up in the skill list, and can be memorised once the character has the ability levels it needs.
+= Bu karakterin bilmediği, yetenek kitaplarıyla öğretilen yetenekler. İşaretlenen yetenek kaydettiğinizde öğrenilir. Oyunda yetenek listesinde görünür ve karakter gereken seviyelere ulaştığında ezberlenebilir.
+
+Game screen: each player character's experience, vitality, attributes, abilities, talents, unspent points, gold and item stack sizes. Skills can be learned by name, and any kind of item found in an inventory in the save can be added to a character's bag
+= Oyun ekranı: her oyuncu karakterinin deneyimi, canlılığı, nitelikleri, becerileri, hünerleri, harcanmamış puanları, altını ve eşya adetleri. Yetenekler adıyla öğretilebilir ve kayıttaki bir envanterde bulunan her tür eşya bir karakterin çantasına eklenebilir
