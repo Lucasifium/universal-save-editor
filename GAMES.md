@@ -210,7 +210,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Death's Door | *Crow*: soul energy, strength, dexterity, haste and magic, life seeds, and the vitality and magic shards you have not used yet. *Add items*: weapons, spells, shiny things and doors. |
 | Deathloop | *Colt*: Residuum, stress level and stress XP, the day, location and progress flags of the loop (first loop, Golden Loop, Julianna, void essence ability). Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back. |
 | Deep Rock Galactic | *Dwarves*: credits, perk points, vanity mastery and forge XP, each dwarf's XP and retirements, and the minerals and brewing ingredients. |
-| Deep Rock Galactic: Survivor | *Profile*: credits, the minerals and Power Cores, player rank, each class's XP and rank, and the stat upgrade levels. Open `drgs.dat`. |
+| Deep Rock Galactic: Survivor | *Profile*: credits, the minerals and Power Cores, player rank, each class's XP and rank, and the stat upgrade levels. Open the newest `drg_save_slot<n>_<m>.dat` (`drgs.dat` in older versions). |
 | Deltarune | Party stats, gear and spells, and the Dark World items, key items, weapons, armor and storage by name, in Chapters 1 to 5. Dark dollars, the Light World stats, items and phone numbers too. Every line of the file can be edited. |
 | Deltatraveler | *Party*: name, gold, experience, play time, party members and the item, weapon and armor ids. |
 | Depth Hunter 2: Deep Dive | *Diver*: coins, gold coins and experience. |
@@ -506,7 +506,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Legends of Kingdom Rush | *Heroes*: each hero's experience and unlocked flag, and the gems, stars, food, loot, fame and guild experience of a run in progress. |
 | LEGO Batman 2: DC Super Heroes | *Studs*: the stud wallet. |
 | LEGO Batman 3: Beyond Gotham | *Studs*: the stud wallet. The game keeps it in several places, and all of them are written. |
-| LEGO Batman: Legacy of the Dark Knight | *Studs*: the studs wallet, with every field the game keeps it in written together, and play time. Collectibles are in the Tree. |
+| LEGO Batman: Legacy of the Dark Knight | *Studs*: studs, WayneTech Chips and play time. Collectibles are in the Tree. |
 | LEGO Batman: The Videogame | *Studs*: the stud counter. |
 | LEGO City Undercover | *Studs*: the stud wallet. |
 | LEGO DC Super-Villains | *Studs*: the stud wallet. The game keeps it in several places, and all of them are written. |
@@ -827,7 +827,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Shadowrun Returns | *Latest point*: the scene, your runner and their nuyen. *Attribute points*: the points put into Body, Quickness, Strength, Charisma, Intelligence and Willpower, from 0 to 8. *Earlier points*: the same for every point the game can go back to. From `<save id>.sav`. |
 | Shadowrun: Dragonfall - Director's Cut | *Latest point*: the scene, your runner and their nuyen. *Attribute points*: the points put into Body, Quickness, Strength, Charisma, Intelligence and Willpower, from 0 to 8. *Earlier points*: the same for every point the game can go back to. From `<save id>.sav`. |
 | Shadowrun: Hong Kong | *Latest point*: the scene, your runner and their nuyen. *Attribute points*: the points put into Body, Quickness, Strength, Charisma, Intelligence and Willpower, from 0 to 8. *Earlier points*: the same for every point the game can go back to. From `<save id>.sav`. |
-| Shape of Dreams | *Traveler*: stardust, spent stardust, completed reveries, preferred traveler and difficulty, from `r_profile<id>.json`. Mastery level, mastery points and the record of every traveler, from `r_stats<id>.json`. The unlocked items are in an encrypted file that isn't opened. |
+| Shape of Dreams | *Traveler*: stardust, spent stardust, completed reveries, preferred traveler and difficulty, from `r_profile<id>.json`. Mastery level, mastery points and the record of every traveler, from `r_stats<id>.json`. |
 | Shovel Knight: Treasure Trove | *Slots*: the name, gold, health upgrades, magic upgrades and deaths of the first ten save slots, and the gems of Shovel Knight Showdown. |
 | Shred a Billion | *Progress*: money, gold bars, level, experience and skill points. |
 | Sid Meier's Civilization VII | *Civilizations*: every civilization's gold and influence, with its leader and who plays it. The turn, age, speed, map size and difficulty are shown. |

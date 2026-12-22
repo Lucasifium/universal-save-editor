@@ -11272,8 +11272,8 @@ SaveFile-<day>-<month>-<year>-<time>.save. Money is counted in copper (100 coppe
 gameN.sav is a list of 1,000 values, one per line (stored as base64 text); the screen names the lines worked out by the Luna Nights save editor. Abilities and keys are owned when the value equals their line number (80 to 84, 90 to 94) and 0 when not.
 = gameN.sav は1行に1つ、計1,000個の値のリスト（base64テキストで保存）です。画面にはLuna Nightsセーブエディタが突き止めた行の名前が表示されます。アビリティと鍵は、値が行番号（80〜84、90〜94）と等しいときに所持、そうでなければ0です。
 
-r_profile<id>.json in the QuickSave folder. Stardust is the meta currency; the unlocked items live in r_items.json, which the game encrypts (not opened). Mastery and records are in the r_stats file.
-= r_profile<id>.json（QuickSave フォルダ内）。スターダストはメタ通貨です。解放済みアイテムは r_items.json にあり、ゲームが暗号化しているため開けません。熟練度と記録は r_stats ファイルにあります。
+r_profile<id>.json in the QuickSave folder: Stardust, reveries and preferences. Mastery and records are in the r_stats file.
+= QuickSave フォルダーの r_profile<id>.json: スターダスト、レベリー、設定。マスタリーと記録は r_stats ファイルにあります。
 
 r_stats<id>.json in the QuickSave folder: mastery and the record of every traveler.
 = r_stats<id>.json（QuickSave フォルダ内）：各旅人の熟練度と記録。
@@ -13204,9 +13204,6 @@ Coins, player 2
 Cold
 = 寒さ
 
-Collectible counters (gold bricks, chips, tokens) count entries in the save, not their state, so they are in the Tree. Save slot files come with a BackupCopy file; edit both.
-= 収集品カウンター（ゴールドブリック、チップ、トークン）は状態ではなくセーブ内のエントリ数を数えるため、ツリーにあります。スロットのファイルにはBackupCopyファイルが付属するので、両方を編集してください。
-
 Collectibles
 = 収集品
 
@@ -13302,9 +13299,6 @@ Cop XP
 
 Coppers
 = 銅貨
-
-Copy the first value to every wallet field
-= 最初の値をすべての財布フィールドにコピー
 
 Core Eject
 = Core Eject
@@ -18711,9 +18705,6 @@ Studs
 Studs in LEGO Star Wars (2005), The Complete Saga, Batman and Indiana Jones.
 = LEGO Star Wars(2005)、The Complete Saga、Batman、Indiana JonesのStuds。
 
-Studs now: {1}. The game keeps the wallet in {0} places; the buttons write all of them.
-= 現在のStuds:{1}。ゲームは財布を{0}か所に保持しており、ボタンはそのすべてに書き込みます。
-
 Stuns
 = スタン回数
 
@@ -19662,9 +19653,6 @@ Wall:
 Wallet
 = 財布
 
-Wallet fields
-= 財布の項目
-
 Wanderers beaten
 = 倒した放浪者
 
@@ -19976,8 +19964,8 @@ count
 defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
 = defaultES2File.txt（items.txt にショップのアイテムがあります）。お金の単位はマルクです。欲求は 0（良好）から 100（失神）までで、空腹や喉の渇きなどは低めに設定するのがおすすめです。
 
-drgs.dat. Plain JSON; close the game before editing.
-= drgs.dat。プレーンな JSON です。編集前にゲームを終了してください。
+The game keeps four rolling files per slot (drg_save_slot<n>_0 to _3): edit the newest one. Close the game first.
+= ゲームはスロットごとに 4 つのファイル (drg_save_slot<n>_0 から _3) を順番に使います。いちばん新しいものを編集してください。先にゲームを終了してください。
 
 e.g. Smithing
 = 例: Smithing
@@ -35523,17 +35511,14 @@ Game screen: souls, coins, keys, health potions, the horsemen's powers, and the 
 Game screen: spending cash, offshore account, level, infamy rank and points, skill points, unspent perk points and Continental coins. The save's XOR encryption, block checksums and final hash are handled for you
 = ゲーム画面: 使用可能な現金、オフショア口座、レベル、悪名ランクとポイント、スキルポイント、未使用のパークポイント、Continental コイン。セーブの XOR 暗号化、ブロックチェックサム、最終ハッシュは自動で処理されます
 
-Game screen: stardust, spent stardust, completed reveries and the preferred traveler and difficulty from the profile file, and the mastery level, mastery points and record of every traveler from the stats file. The unlocked items are in an encrypted file that is not opened
-= ゲーム画面: プロフィールファイルのスターダスト、使用済みスターダスト、完了した夢想、優先するトラベラーと難易度、および stats ファイルのすべてのトラベラーのマスタリーレベル、マスタリーポイント、記録。アンロック済みのアイテムは暗号化されたファイルにあり、開きません
+Game screen: stardust, spent stardust, completed reveries and the preferred traveler and difficulty from the profile file, and the mastery level, mastery points and record of every traveler from the stats file
+= ゲーム画面: プロフィールファイルのスターダスト、使用済みスターダスト、完了した夢想、優先するトラベラーと難易度、および stats ファイルのすべてのトラベラーのマスタリーレベル、マスタリーポイント、記録
 
 Game screen: stats, gold, EXP, items, phone and equipment (by name), and the route record (kills per area, Genocide and Pacifist flags, boss outcomes); every line of the file can be edited.
 = ゲーム画面: ステータス、ゴールド、EXP、アイテム、携帯電話、装備 (名前別)、ルートの記録 (エリアごとの撃破数、Genocide と Pacifist のフラグ、ボスの結果)。ファイルのすべての行を編集できます。
 
 Game screen: strawberries, deaths and other totals, chapters unlocked, the assist options, and each chapter's cassette, completion, full clear and heart for the A, B and C sides
 = ゲーム画面: イチゴ、死亡回数などの合計、アンロック済みのチャプター、アシストオプション、A、B、C サイドそれぞれの各チャプターのカセット、クリア、フルクリア、ハート
-
-Game screen: studs (every wallet field written together) and play time; the encryption is handled for you and everything else is in the Tree.
-= ゲーム画面: スタッド (すべてのウォレット欄をまとめて書き込み) とプレイ時間。暗号化は自動で処理され、その他はすべてツリーにあります。
 
 Game screen: supplies, flowers, Ghost Flowers, bamboo, yew wood, wax wood, iron, steel, gold, linen, leather, silk and predator hides with a Max crafting materials button, and technique points to spend; the legend earned on Tsushima and Iki Island is shown
 = ゲーム画面: 物資、花、Ghost Flower、竹、イチイ材、蝋木、鉄、鋼、ゴールド、リネン、革、絹、捕食動物の毛皮 (「クラフト素材を最大に」ボタン付き)、使用可能な技ポイント。対馬と壱岐島で獲得した伝説が表示されます
@@ -48135,9 +48120,6 @@ Mastery points: {0}
 {0}:{1} played
 = プレイ時間 {0}:{1}
 
-{0} in this save
-= このセーブ内に {0}
-
 1 item
 = 1 個のアイテム
 
@@ -54404,3 +54386,9 @@ Game screen: money, Poké Coupons, the bag, and every Pokémon in the party and 
 
 Pokémon
 = ポケモン
+
+WayneTech Chips
+= ウェインテックチップ
+
+Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
+= ゲーム画面: スタッド、ウェインテックチップ、プレイ時間。暗号化は自動で処理され、その他はすべてツリーにあります。

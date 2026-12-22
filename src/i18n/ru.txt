@@ -11272,8 +11272,8 @@ SaveFile-<day>-<month>-<year>-<time>.save. Money is counted in copper (100 coppe
 gameN.sav is a list of 1,000 values, one per line (stored as base64 text); the screen names the lines worked out by the Luna Nights save editor. Abilities and keys are owned when the value equals their line number (80 to 84, 90 to 94) and 0 when not.
 = gameN.sav — это список из 1000 значений, по одному в строке (хранятся как текст base64); на экране показаны названия строк, выясненные редактором сохранений Luna Nights. Способности и ключи есть у вас, когда значение равно номеру их строки (80–84, 90–94), и 0, когда их нет.
 
-r_profile<id>.json in the QuickSave folder. Stardust is the meta currency; the unlocked items live in r_items.json, which the game encrypts (not opened). Mastery and records are in the r_stats file.
-= r_profile<id>.json в папке QuickSave. Звёздная пыль — метавалюта; открытые предметы хранятся в r_items.json, который игра шифрует (не открывается). Мастерство и рекорды находятся в файле r_stats.
+r_profile<id>.json in the QuickSave folder: Stardust, reveries and preferences. Mastery and records are in the r_stats file.
+= r_profile<id>.json в папке QuickSave: звёздная пыль, грёзы и настройки. Мастерство и рекорды — в файле r_stats.
 
 r_stats<id>.json in the QuickSave folder: mastery and the record of every traveler.
 = r_stats<id>.json в папке QuickSave: мастерство и рекорды каждого путешественника.
@@ -13206,9 +13206,6 @@ Coins, player 2
 Cold
 = Холод
 
-Collectible counters (gold bricks, chips, tokens) count entries in the save, not their state, so they are in the Tree. Save slot files come with a BackupCopy file; edit both.
-= Счётчики коллекционных предметов (золотые кирпичи, фишки, жетоны) считают записи в сохранении, а не их состояние, поэтому они находятся в «Дереве». Файлы слотов сохранения идут вместе с файлом BackupCopy; редактируйте оба.
-
 Collectibles
 = Коллекционные предметы
 
@@ -13304,9 +13301,6 @@ Cop XP
 
 Coppers
 = Медяки
-
-Copy the first value to every wallet field
-= Скопировать первое значение во все поля кошелька
 
 Core Eject
 = Core Eject
@@ -18716,9 +18710,6 @@ Studs
 Studs in LEGO Star Wars (2005), The Complete Saga, Batman and Indiana Jones.
 = Studs в LEGO Star Wars (2005), The Complete Saga, Batman и Indiana Jones.
 
-Studs now: {1}. The game keeps the wallet in {0} places; the buttons write all of them.
-= Studs сейчас: {1}. Игра хранит кошелёк в стольких местах: {0}; кнопки записывают во все.
-
 Stuns
 = Оглушения
 
@@ -19667,9 +19658,6 @@ Wall:
 Wallet
 = Кошелёк
 
-Wallet fields
-= Поля кошелька
-
 Wanderers beaten
 = Побеждено скитальцев
 
@@ -19979,8 +19967,8 @@ count
 defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
 = defaultES2File.txt (items.txt содержит предметы магазина). Деньги указаны в марках. Потребности меняются от 0 (в порядке) до 100 (потеря сознания); голод, жажду и остальное лучше установить низкими.
 
-drgs.dat. Plain JSON; close the game before editing.
-= drgs.dat. Обычный JSON; закройте игру перед редактированием.
+The game keeps four rolling files per slot (drg_save_slot<n>_0 to _3): edit the newest one. Close the game first.
+= Игра хранит по четыре сменяющихся файла на слот (drg_save_slot<n>_0 — _3): правьте самый новый. Сначала закройте игру.
 
 e.g. Smithing
 = напр., Smithing
@@ -35525,17 +35513,14 @@ Game screen: souls, coins, keys, health potions, the horsemen's powers, and the 
 Game screen: spending cash, offshore account, level, infamy rank and points, skill points, unspent perk points and Continental coins. The save's XOR encryption, block checksums and final hash are handled for you
 = Экран игры: наличные, офшорный счёт, уровень, ранг и очки дурной славы, очки навыков, неизрасходованные очки перков и монеты Континенталя. XOR-шифрование сохранения, контрольные суммы блоков и итоговый хеш обрабатываются за вас
 
-Game screen: stardust, spent stardust, completed reveries and the preferred traveler and difficulty from the profile file, and the mastery level, mastery points and record of every traveler from the stats file. The unlocked items are in an encrypted file that is not opened
-= Экран игры: звёздная пыль, потраченная звёздная пыль, завершённые грёзы, а также предпочитаемый путешественник и сложность из файла профиля, уровень мастерства, очки мастерства и рекорд каждого путешественника из файла статистики. Разблокированные предметы хранятся в зашифрованном файле, который редактор не открывает
+Game screen: stardust, spent stardust, completed reveries and the preferred traveler and difficulty from the profile file, and the mastery level, mastery points and record of every traveler from the stats file
+= Экран игры: звёздная пыль, потраченная звёздная пыль, завершённые грёзы, а также предпочитаемый путешественник и сложность из файла профиля, уровень мастерства, очки мастерства и рекорд каждого путешественника из файла статистики
 
 Game screen: stats, gold, EXP, items, phone and equipment (by name), and the route record (kills per area, Genocide and Pacifist flags, boss outcomes); every line of the file can be edited.
 = Экран игры: характеристики, золото, EXP, предметы, телефон и снаряжение (по названию), а также запись маршрута (убийства по областям, флаги Геноцида и Пацифиста, исходы боссов); можно редактировать каждую строку файла.
 
 Game screen: strawberries, deaths and other totals, chapters unlocked, the assist options, and each chapter's cassette, completion, full clear and heart for the A, B and C sides
 = Экран игры: клубника, смерти и другие итоги, открытые главы, параметры помощи, а также кассета, прохождение, полное прохождение и сердце каждой главы для сторон A, B и C
-
-Game screen: studs (every wallet field written together) and play time; the encryption is handled for you and everything else is in the Tree.
-= Экран игры: шипы (все поля кошелька записываются вместе) и время игры; шифрование обрабатывается за вас, а все остальное — в Дереве.
 
 Game screen: supplies, flowers, Ghost Flowers, bamboo, yew wood, wax wood, iron, steel, gold, linen, leather, silk and predator hides with a Max crafting materials button, and technique points to spend; the legend earned on Tsushima and Iki Island is shown
 = Экран игры: припасы, цветы, призрачные цветы, бамбук, тис, восковое дерево, железо, сталь, золото, лён, кожа, шёлк и шкуры хищников с кнопкой «Максимум материалов для крафта», а также очки техник для распределения; показывается легенда, заработанная на Цусиме и острове Ики
@@ -48145,9 +48130,6 @@ Mastery points: {0}
 {0}:{1} played
 = Время игры {0}:{1}
 
-{0} in this save
-= {0} в этом сохранении
-
 1 item
 = 1 предмет
 
@@ -54260,3 +54242,9 @@ Game screen: money, Poké Coupons, the bag, and every Pokémon in the party and 
 
 Pokémon
 = Покемоны
+
+WayneTech Chips
+= Чипы WayneTech
+
+Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
+= Экран игры: студы, чипы WayneTech и время игры; шифрование выполняется за вас, всё остальное — в Дереве.

@@ -1073,7 +1073,7 @@ pub(super) const DRGS: Spec = Spec {
     accent: (232, 150, 24),
     kind: None,
     markers: &["/Credits", "/ClassRanks", "/MetaStatUpgrades"],
-    subtitle: "drgs.dat. Plain JSON; close the game before editing.",
+    subtitle: "The game keeps four rolling files per slot (drg_save_slot<n>_0 to _3): edit the newest one. Close the game first.",
     tiles: &[("Credits", "/Credits"), ("Player rank", "/PlayerRank")],
     sections: &[
         Section {

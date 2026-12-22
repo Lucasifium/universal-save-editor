@@ -11272,8 +11272,8 @@ SaveFile-<day>-<month>-<year>-<time>.save. Money is counted in copper (100 coppe
 gameN.sav is a list of 1,000 values, one per line (stored as base64 text); the screen names the lines worked out by the Luna Nights save editor. Abilities and keys are owned when the value equals their line number (80 to 84, 90 to 94) and 0 when not.
 = gameN.sav 是包含 1000 個值的清單，每行一個（以 base64 文字儲存）；介面會標出 Luna Nights 存檔編輯器所推斷的行。當數值等於其行號（80 至 84、90 至 94）時表示擁有該能力或鑰匙，否則為 0。
 
-r_profile<id>.json in the QuickSave folder. Stardust is the meta currency; the unlocked items live in r_items.json, which the game encrypts (not opened). Mastery and records are in the r_stats file.
-= r_profile<id>.json，位於 QuickSave 資料夾。星塵是元貨幣；已解鎖物品在 r_items.json 中，遊戲對其加密（未開啟）。精通和記錄在 r_stats 檔案中。
+r_profile<id>.json in the QuickSave folder: Stardust, reveries and preferences. Mastery and records are in the r_stats file.
+= QuickSave 資料夾中的 r_profile<id>.json：星塵、幻想和偏好設定。精通和紀錄在 r_stats 檔案中。
 
 r_stats<id>.json in the QuickSave folder: mastery and the record of every traveler.
 = r_stats<id>.json，位於 QuickSave 資料夾：每位旅行者的精通和記錄。
@@ -13206,9 +13206,6 @@ Coins, player 2
 Cold
 = 寒冷
 
-Collectible counters (gold bricks, chips, tokens) count entries in the save, not their state, so they are in the Tree. Save slot files come with a BackupCopy file; edit both.
-= 收集品計數器（金磚、籌碼、代幣）統計的是存檔中的條目而非其狀態，因此位於「樹」中。存檔位檔案附帶BackupCopy檔案，請同時編輯兩者。
-
 Collectibles
 = 收集品
 
@@ -13304,9 +13301,6 @@ Cop XP
 
 Coppers
 = 銅幣
-
-Copy the first value to every wallet field
-= 將第一個值複製到所有錢包欄位
 
 Core Eject
 = Core Eject
@@ -18710,9 +18704,6 @@ Studs
 Studs in LEGO Star Wars (2005), The Complete Saga, Batman and Indiana Jones.
 = LEGO Star Wars(2005)、The Complete Saga、Batman 和 Indiana Jones 中的 Studs。
 
-Studs now: {1}. The game keeps the wallet in {0} places; the buttons write all of them.
-= 目前 Studs：{1}。遊戲在 {0} 處儲存錢包；按鈕會全部寫入。
-
 Stuns
 = 眩暈次數
 
@@ -19665,9 +19656,6 @@ Wall:
 Wallet
 = 錢包
 
-Wallet fields
-= 錢包欄位
-
 Wanderers beaten
 = 已擊敗的流浪者
 
@@ -19977,8 +19965,8 @@ count
 defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
 = defaultES2File.txt（items.txt 儲存商店物品）。金錢單位為馬克。需求值範圍 0（良好）到 100（昏厥）；飢餓、口渴等建議設得低一些。
 
-drgs.dat. Plain JSON; close the game before editing.
-= drgs.dat。純 JSON；編輯前請關閉遊戲。
+The game keeps four rolling files per slot (drg_save_slot<n>_0 to _3): edit the newest one. Close the game first.
+= 遊戲為每個存檔位輪流使用四個檔案（drg_save_slot<n>_0 到 _3）：請編輯最新的那個。請先關閉遊戲。
 
 e.g. Smithing
 = 例如 Smithing
@@ -35523,17 +35511,14 @@ Game screen: souls, coins, keys, health potions, the horsemen's powers, and the 
 Game screen: spending cash, offshore account, level, infamy rank and points, skill points, unspent perk points and Continental coins. The save's XOR encryption, block checksums and final hash are handled for you
 = 遊戲畫面：可用現金、離岸帳戶、等級、infamy 等級和點數、技能點、未使用的天賦點和 Continental coins。存檔的 XOR 加密、區塊總和檢查碼以及最終雜湊都會為你處理
 
-Game screen: stardust, spent stardust, completed reveries and the preferred traveler and difficulty from the profile file, and the mastery level, mastery points and record of every traveler from the stats file. The unlocked items are in an encrypted file that is not opened
-= 遊戲畫面：來自個人資料檔案的 stardust、已花費的 stardust、已完成的 reverie、偏好的 traveler 和難度，以及來自統計檔案的每位 traveler 的精通等級、精通點數和戰績。已解鎖的物品位於一個加密檔案中，不會被開啟
+Game screen: stardust, spent stardust, completed reveries and the preferred traveler and difficulty from the profile file, and the mastery level, mastery points and record of every traveler from the stats file
+= 遊戲畫面：來自個人資料檔案的 stardust、已花費的 stardust、已完成的 reverie、偏好的 traveler 和難度，以及來自統計檔案的每位 traveler 的精通等級、精通點數和戰績
 
 Game screen: stats, gold, EXP, items, phone and equipment (by name), and the route record (kills per area, Genocide and Pacifist flags, boss outcomes); every line of the file can be edited.
 = 遊戲畫面：屬性、金幣、EXP、物品、手機和裝備（按名稱），以及路線記錄（各區域擊殺數、Genocide 和 Pacifist 標誌、Boss 戰結果）；檔案的每一行都可以編輯。
 
 Game screen: strawberries, deaths and other totals, chapters unlocked, the assist options, and each chapter's cassette, completion, full clear and heart for the A, B and C sides
 = 遊戲畫面：草莓、死亡次數和其他總計、已解鎖的章節、輔助選項，以及每個章節 A、B、C 面的磁帶、完成度、完美通關和水晶之心
-
-Game screen: studs (every wallet field written together) and play time; the encryption is handled for you and everything else is in the Tree.
-= 遊戲畫面：studs（錢包的每個欄位會一併寫入）和遊戲時間；加密會為你處理，其他所有內容都在樹狀檢視中。
 
 Game screen: supplies, flowers, Ghost Flowers, bamboo, yew wood, wax wood, iron, steel, gold, linen, leather, silk and predator hides with a Max crafting materials button, and technique points to spend; the legend earned on Tsushima and Iki Island is shown
 = 遊戲畫面：補給、花、Ghost Flowers、竹子、紫杉木、蠟木、鐵、鋼、金、亞麻、皮革、絲綢和掠食者獸皮（帶有「製作材料拉滿」按鈕），以及可用的技藝點；會顯示在對馬島和壹岐島上獲得的傳說
@@ -48140,9 +48125,6 @@ Mastery points: {0}
 {0}:{1} played
 = 已玩 {0}:{1}
 
-{0} in this save
-= 此存檔中有 {0}
-
 1 item
 = 1 件物品
 
@@ -54255,3 +54237,9 @@ Game screen: money, Poké Coupons, the bag, and every Pokémon in the party and 
 
 Pokémon
 = 寶可夢
+
+WayneTech Chips
+= 韋恩科技晶片
+
+Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
+= 遊戲畫面：積木幣、韋恩科技晶片和遊戲時間；加密會自動處理，其餘內容都在樹狀檢視中。

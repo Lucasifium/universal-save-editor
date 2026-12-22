@@ -435,6 +435,22 @@ impl<'a> P<'a> {
         }
         Ok(out)
     }
+    /// LEGO Batman: Legacy of the Dark Knight: the property lists of the objects `SaveData` names
+    /// follow the properties, one per entry, in the same order.
+    fn tt_objects(&mut self, names: &[String]) -> Result<Map<String, Value>, String> {
+        let mut out = Map::new();
+        for name in names {
+            self.i32()?;
+            self.u8()?;
+            let key = unique_key(&out, name);
+            let props = self.props(&child("/SaveObjects", &key), &[], None)?;
+            out.insert(key, Value::Object(props));
+        }
+        if self.d.len() - self.pos != 4 {
+            return Err("save objects end early".into());
+        }
+        Ok(out)
+    }
     /// A property list terminated by "None".
     fn props(&mut self, ptr: &str, sizes: &[usize], end: Option<usize>) -> Result<Map<String, Value>, String> {
         if self.depth >= MAX_DEPTH {
@@ -1764,7 +1780,14 @@ fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: boo
         // Some UE 5 games (Mortal Shell II) follow the properties with a counted list of
         // save objects, each a class, a GUID and its own property list.
         let (pos, leaves) = (p.pos, p.leaves.len());
-        match p.save_objects() {
+        let named: Option<Vec<String>> = (class == "/Script/TtSaveSystem.TtSaveGame")
+            .then(|| props.get("SaveData")?.as_array()?.iter().map(|o| Some(o.pointer("/ClassName/AssetName")?.as_str()?.to_string())).collect())
+            .flatten();
+        let objects = match named {
+            Some(names) => p.tt_objects(&names),
+            None => p.save_objects(),
+        };
+        match objects {
             Ok(objs) => {
                 props.insert("SaveObjects".to_string(), Value::Object(objs));
             }
@@ -2987,6 +3010,50 @@ pub(crate) mod tests {
         let mut again = parse(&doc.to_bytes().unwrap()).unwrap();
         assert_eq!(again.view_and_editable().0.pointer("/SaveObjects/BP_Player_C/Gold"), Some(&json!(99999)));
         assert_eq!(again.view_and_editable().0.pointer("/SaveObjects/BP_Player_C (2)/Gold"), Some(&json!(9)));
+    }
+
+    /// A TT Games save: `SaveData` names the objects, whose property lists follow in that order.
+    pub(crate) fn tt_save(studs: i64, chips: i64) -> Vec<u8> {
+        let mut v = b"GVAS".to_vec();
+        v.extend(3i32.to_le_bytes());
+        v.extend(522i32.to_le_bytes());
+        v.extend(1017i32.to_le_bytes());
+        v.extend([5, 0, 6, 0, 1, 0, 0, 0, 0, 0x80]);
+        v.extend(fs("++Game+mainline"));
+        v.extend(3i32.to_le_bytes());
+        v.extend(0i32.to_le_bytes());
+        v.extend(fs("/Script/TtSaveSystem.TtSaveGame"));
+        v.push(0);
+        let core = |n: &str| tn(n, &[tn("/Script/CoreUObject", &[])]);
+        let names = ["TtSaveSingleSlotMetadata", "DinnerCurrency_Studs", "DinnerCurrency_WayneTechChips"];
+        let mut list = (names.len() as i32).to_le_bytes().to_vec();
+        for n in names {
+            let mut path = prop5("AssetName", tn("NameProperty", &[]), 0, &fs(n));
+            path.extend(fs("None"));
+            list.extend(prop5("ClassName", tn("StructProperty", &[core("TopLevelAssetPath")]), 0, &path));
+            list.extend(fs("None"));
+        }
+        let object = tn("StructProperty", &[tn("TtSaveObject", &[tn("/Script/TtSaveSystem", &[])])]);
+        v.extend(prop5("SaveData", tn("ArrayProperty", &[object]), 0, &list));
+        v.extend(fs("None"));
+        for (field, n) in [("StudsCollected", studs), ("Saved_Total", studs), ("Saved_Total", chips)] {
+            v.extend(0i32.to_le_bytes());
+            v.push(0);
+            v.extend(prop5(field, tn("Int64Property", &[]), 0, &n.to_le_bytes()));
+            v.extend(fs("None"));
+        }
+        v.extend(0i32.to_le_bytes());
+        v
+    }
+
+    #[test]
+    fn save_objects_named_by_a_list_follow_the_properties() {
+        let raw = tt_save(76, 4);
+        let mut doc = parse(&raw).unwrap();
+        assert_eq!(doc.view_and_editable().0.pointer("/SaveObjects/DinnerCurrency_Studs/Saved_Total"), Some(&json!(76)));
+        assert_eq!(doc.to_bytes().unwrap(), raw);
+        doc.set("/SaveObjects/DinnerCurrency_WayneTechChips/Saved_Total", json!(12)).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), tt_save(76, 12));
     }
 
     /// UE 4.25 with save version 3 (no UE 5 package version) and an 8-byte timestamp after

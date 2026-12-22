@@ -435,7 +435,7 @@ fn seed(g: Game) -> Value {
             "InventoryDynamic": [{"CharacterID": "Player0", "HolderID": "ResourceInventory", "ItemID": "Knuts", "Count": 500}]
         }),
         Game::DarkestDungeon2 => json!({"m_ProfileValues": {"m_Values": {}}, "m_UnlockContainer": {}}),
-        Game::LegoBatman => json!({"Game": {"StudsCollected": 100, "TotalPlaytime": 1000000000}}),
+        Game::LegoBatman => json!({"SaveObjects": {"TtSaveSingleSlotMetadata": {"TotalPlaytime": 1000000000i64, "StudsCollected": 100}, "DinnerCurrency_Studs": {"Saved_Total": 100}, "DinnerCurrency_WayneTechChips": {"Saved_Total": 4}}}),
         Game::Pathfinder => json!({
             "player": {"Money": 100, "Chapter": 2, "m_MainCharacter": "u1", "PartyCharacters": ["u1", "u2"]},
             "party": {"m_EntityData": [

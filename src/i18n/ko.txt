@@ -11272,8 +11272,8 @@ SaveFile-<day>-<month>-<year>-<time>.save. Money is counted in copper (100 coppe
 gameN.sav is a list of 1,000 values, one per line (stored as base64 text); the screen names the lines worked out by the Luna Nights save editor. Abilities and keys are owned when the value equals their line number (80 to 84, 90 to 94) and 0 when not.
 = gameN.sav는 한 줄에 하나씩 1,000개의 값으로 이루어진 목록입니다(base64 텍스트로 저장됨). 화면에는 Luna Nights 세이브 에디터가 알아낸 줄 이름이 표시됩니다. 능력과 열쇠는 값이 해당 줄 번호(80~84, 90~94)와 같으면 보유 중이고, 아니면 0입니다.
 
-r_profile<id>.json in the QuickSave folder. Stardust is the meta currency; the unlocked items live in r_items.json, which the game encrypts (not opened). Mastery and records are in the r_stats file.
-= QuickSave 폴더의 r_profile<id>.json. 스타더스트는 메타 화폐이며, 해금된 아이템은 게임이 암호화하는 r_items.json에 있습니다(열 수 없음). 숙련과 기록은 r_stats 파일에 있습니다.
+r_profile<id>.json in the QuickSave folder: Stardust, reveries and preferences. Mastery and records are in the r_stats file.
+= QuickSave 폴더의 r_profile<id>.json: 별가루, 몽상, 기본 설정. 숙련도와 기록은 r_stats 파일에 있습니다.
 
 r_stats<id>.json in the QuickSave folder: mastery and the record of every traveler.
 = QuickSave 폴더의 r_stats<id>.json: 모든 여행자의 숙련과 기록입니다.
@@ -13206,9 +13206,6 @@ Coins, player 2
 Cold
 = 추위
 
-Collectible counters (gold bricks, chips, tokens) count entries in the save, not their state, so they are in the Tree. Save slot files come with a BackupCopy file; edit both.
-= 수집품 카운터(골드 브릭, 칩, 토큰)는 상태가 아니라 세이브에 있는 항목 수를 세므로 트리에 있습니다. 세이브 슬롯 파일에는 BackupCopy 파일이 함께 있으니 둘 다 편집하세요.
-
 Collectibles
 = 수집품
 
@@ -13304,9 +13301,6 @@ Cop XP
 
 Coppers
 = 구리 동전
-
-Copy the first value to every wallet field
-= 첫 번째 값을 모든 지갑 필드에 복사
 
 Core Eject
 = Core Eject
@@ -18716,9 +18710,6 @@ Studs
 Studs in LEGO Star Wars (2005), The Complete Saga, Batman and Indiana Jones.
 = LEGO Star Wars (2005), The Complete Saga, Batman, Indiana Jones의 Studs입니다.
 
-Studs now: {1}. The game keeps the wallet in {0} places; the buttons write all of them.
-= 현재 Studs: {1}. 게임은 지갑을 {0}곳에 보관하며, 버튼은 모두에 기록합니다.
-
 Stuns
 = 기절
 
@@ -19667,9 +19658,6 @@ Wall:
 Wallet
 = 지갑
 
-Wallet fields
-= 지갑 필드
-
 Wanderers beaten
 = 이긴 방랑자
 
@@ -19979,8 +19967,8 @@ count
 defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
 = defaultES2File.txt입니다(items.txt에는 상점 아이템이 들어 있습니다). 돈은 마르크 단위입니다. 욕구는 0(양호)에서 100(기절)까지이며, 배고픔, 갈증 등은 낮게 설정하는 것이 좋습니다.
 
-drgs.dat. Plain JSON; close the game before editing.
-= drgs.dat입니다. 일반 JSON이므로 편집하기 전에 게임을 종료하세요.
+The game keeps four rolling files per slot (drg_save_slot<n>_0 to _3): edit the newest one. Close the game first.
+= 게임은 슬롯마다 파일 네 개(drg_save_slot<n>_0 ~ _3)를 번갈아 씁니다. 가장 최신 파일을 편집하세요. 먼저 게임을 종료하세요.
 
 e.g. Smithing
 = 예: Smithing
@@ -35525,17 +35513,14 @@ Game screen: souls, coins, keys, health potions, the horsemen's powers, and the 
 Game screen: spending cash, offshore account, level, infamy rank and points, skill points, unspent perk points and Continental coins. The save's XOR encryption, block checksums and final hash are handled for you
 = 게임 화면: 소지 현금, 해외 계좌, 레벨, 악명 랭크와 포인트, 스킬 포인트, 사용하지 않은 퍽 포인트, 콘티넨탈 코인. 세이브의 XOR 암호화, 블록 체크섬, 최종 해시는 자동으로 처리됩니다
 
-Game screen: stardust, spent stardust, completed reveries and the preferred traveler and difficulty from the profile file, and the mastery level, mastery points and record of every traveler from the stats file. The unlocked items are in an encrypted file that is not opened
-= 게임 화면: 프로필 파일의 별먼지, 사용한 별먼지, 완료한 몽상, 선호하는 여행자와 난이도, 통계 파일의 모든 여행자의 숙련 레벨, 숙련 포인트, 기록. 해금한 아이템은 열 수 없는 암호화된 파일에 있습니다
+Game screen: stardust, spent stardust, completed reveries and the preferred traveler and difficulty from the profile file, and the mastery level, mastery points and record of every traveler from the stats file
+= 게임 화면: 프로필 파일의 별먼지, 사용한 별먼지, 완료한 몽상, 선호하는 여행자와 난이도, 통계 파일의 모든 여행자의 숙련 레벨, 숙련 포인트, 기록
 
 Game screen: stats, gold, EXP, items, phone and equipment (by name), and the route record (kills per area, Genocide and Pacifist flags, boss outcomes); every line of the file can be edited.
 = 게임 화면: 스탯, 골드, EXP, 아이템, 휴대폰, 장비(이름 기준), 루트 기록(지역별 처치 수, 학살 및 평화주의 플래그, 보스 결과). 파일의 모든 줄을 편집할 수 있습니다.
 
 Game screen: strawberries, deaths and other totals, chapters unlocked, the assist options, and each chapter's cassette, completion, full clear and heart for the A, B and C sides
 = 게임 화면: 딸기, 사망 횟수 등의 합계, 해금한 챕터, 보조 옵션, A, B, C면 각 챕터의 카세트, 클리어, 풀 클리어, 하트
-
-Game screen: studs (every wallet field written together) and play time; the encryption is handled for you and everything else is in the Tree.
-= 게임 화면: 스터드(모든 지갑 필드를 함께 기록)와 플레이 시간. 암호화는 자동으로 처리되며 그 외 모든 것은 트리에 있습니다.
 
 Game screen: supplies, flowers, Ghost Flowers, bamboo, yew wood, wax wood, iron, steel, gold, linen, leather, silk and predator hides with a Max crafting materials button, and technique points to spend; the legend earned on Tsushima and Iki Island is shown
 = 게임 화면: 보급품, 꽃, 고스트 플라워, 대나무, 주목, 밀랍나무, 철, 강철, 금, 리넨, 가죽, 비단, 포식자 가죽(제작 재료 최대로 버튼 포함), 사용할 기술 포인트. 쓰시마와 이키 섬에서 얻은 전설이 표시됩니다
@@ -48150,9 +48135,6 @@ Mastery points: {0}
 {0}:{1} played
 = 플레이 시간 {0}:{1}
 
-{0} in this save
-= 이 세이브에 {0}개
-
 1 item
 = 아이템 1개
 
@@ -54419,3 +54401,9 @@ Game screen: money, Poké Coupons, the bag, and every Pokémon in the party and 
 
 Pokémon
 = 포켓몬
+
+WayneTech Chips
+= 웨인테크 칩
+
+Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
+= 게임 화면: 스터드, 웨인테크 칩, 플레이 시간. 암호화는 자동으로 처리되며 나머지는 모두 트리에 있습니다.

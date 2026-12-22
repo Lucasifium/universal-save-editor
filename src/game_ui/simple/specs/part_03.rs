@@ -1375,8 +1375,8 @@ pub(super) const SOD_PROFILE: Spec = Spec {
     tab: "Traveler",
     accent: (150, 120, 220),
     kind: None,
-    markers: &["/root/stardust", "/root/spentStardust", "/root/preferredHero"],
-    subtitle: tx("r_profile<id>.json in the QuickSave folder. Stardust is the meta currency; the unlocked items live in r_items.json, which the game encrypts (not opened). Mastery and records are in the r_stats file."),
+    markers: &["/root/stardust", "/root/spentStardust", "/root/completedReveries"],
+    subtitle: tx("r_profile<id>.json in the QuickSave folder: Stardust, reveries and preferences. Mastery and records are in the r_stats file."),
     tiles: &[(tx("Stardust"), "/root/stardust"), (tx("Spent stardust"), "/root/spentStardust"), (tx("Reveries done"), "/root/completedReveries")],
     sections: &[
         Section {
@@ -1390,7 +1390,10 @@ pub(super) const SOD_PROFILE: Spec = Spec {
             title: tx("Preferences"),
             rows: &[
                 ("Difficulty (diffNormal, …)", "/root/preferredDifficulty"), (tx("Traveler"), "/root/preferredHero"),
-                (tx("Lobby name"), "/root/preferredLobbyName"),
+                // Current versions keep these per game mode.
+                ("Difficulty (diffNormal, …)", "/root/preferredGameSettings/default/difficulty"),
+                (tx("Traveler"), "/root/preferredGameSettings/default/hero"),
+                (tx("Lobby name"), "/root/preferredLobbyName"), (tx("Lobby name"), "/root/preferredGameSettings/default/lobbyName"),
             ],
         },
     ],

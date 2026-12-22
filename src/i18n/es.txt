@@ -11272,8 +11272,8 @@ SaveFile-<day>-<month>-<year>-<time>.save. Money is counted in copper (100 coppe
 gameN.sav is a list of 1,000 values, one per line (stored as base64 text); the screen names the lines worked out by the Luna Nights save editor. Abilities and keys are owned when the value equals their line number (80 to 84, 90 to 94) and 0 when not.
 = gameN.sav es una lista de 1000 valores, uno por línea (guardados como texto base64); la pantalla nombra las líneas descubiertas por el editor de partidas de Luna Nights. Las habilidades y llaves se poseen cuando el valor es igual al número de su línea (80 a 84, 90 a 94) y 0 cuando no.
 
-r_profile<id>.json in the QuickSave folder. Stardust is the meta currency; the unlocked items live in r_items.json, which the game encrypts (not opened). Mastery and records are in the r_stats file.
-= r_profile<id>.json en la carpeta QuickSave. El polvo de estrellas es la moneda meta; los objetos desbloqueados están en r_items.json, que el juego cifra (no se abre). La maestría y los récords están en el archivo r_stats.
+r_profile<id>.json in the QuickSave folder: Stardust, reveries and preferences. Mastery and records are in the r_stats file.
+= r_profile<id>.json en la carpeta QuickSave: polvo estelar, ensoñaciones y preferencias. La maestría y los récords están en el archivo r_stats.
 
 r_stats<id>.json in the QuickSave folder: mastery and the record of every traveler.
 = r_stats<id>.json en la carpeta QuickSave: la maestría y el récord de cada viajero.
@@ -13208,9 +13208,6 @@ Coins, player 2
 Cold
 = Frío
 
-Collectible counters (gold bricks, chips, tokens) count entries in the save, not their state, so they are in the Tree. Save slot files come with a BackupCopy file; edit both.
-= Los contadores de coleccionables (ladrillos de oro, fichas, tokens) cuentan entradas de la partida, no su estado, por lo que están en el Árbol. Los archivos de ranura vienen con un archivo BackupCopy; edite ambos.
-
 Collectibles
 = Coleccionables
 
@@ -13306,9 +13303,6 @@ Cop XP
 
 Coppers
 = Cobres
-
-Copy the first value to every wallet field
-= Copiar el primer valor a todos los campos de la cartera
 
 Core Eject
 = Core Eject
@@ -18721,9 +18715,6 @@ Studs
 Studs in LEGO Star Wars (2005), The Complete Saga, Batman and Indiana Jones.
 = Studs de LEGO Star Wars (2005), The Complete Saga, Batman e Indiana Jones.
 
-Studs now: {1}. The game keeps the wallet in {0} places; the buttons write all of them.
-= Studs ahora: {1}. El juego guarda la cartera en {0} lugares; los botones escriben todos.
-
 Stuns
 = Aturdimientos
 
@@ -19725,9 +19716,6 @@ Wall:
 Wallet
 = Cartera
 
-Wallet fields
-= Campos de la cartera
-
 Wanderers beaten
 = Vagabundos derrotados
 
@@ -20001,8 +19989,8 @@ count
 defaultES2File.txt (items.txt holds the shop items). Money is in marks. The needs run from 0 (fine) to 100 (passing out); hunger, thirst and the rest are best set low.
 = defaultES2File.txt (items.txt contiene los artículos de la tienda). El dinero está en marcos. Las necesidades van de 0 (bien) a 100 (desmayo); es mejor dejar el hambre, la sed y las demás bajas.
 
-drgs.dat. Plain JSON; close the game before editing.
-= drgs.dat. JSON simple; cierre el juego antes de editar.
+The game keeps four rolling files per slot (drg_save_slot<n>_0 to _3): edit the newest one. Close the game first.
+= El juego guarda cuatro archivos rotativos por ranura (drg_save_slot<n>_0 a _3): edite el más reciente. Cierre el juego antes.
 
 e.g. Smithing
 = p. ej. Smithing
@@ -35536,17 +35524,14 @@ Game screen: souls, coins, keys, health potions, the horsemen's powers, and the 
 Game screen: spending cash, offshore account, level, infamy rank and points, skill points, unspent perk points and Continental coins. The save's XOR encryption, block checksums and final hash are handled for you
 = Pantalla del juego: efectivo para gastar, cuenta en el extranjero, nivel, rango y puntos de infamia, puntos de habilidad, puntos de ventaja sin gastar y monedas Continental. El cifrado XOR, las sumas de verificación de bloque y el hash final de la partida se gestionan por usted
 
-Game screen: stardust, spent stardust, completed reveries and the preferred traveler and difficulty from the profile file, and the mastery level, mastery points and record of every traveler from the stats file. The unlocked items are in an encrypted file that is not opened
-= Pantalla del juego: polvo de estrellas, polvo de estrellas gastado, ensoñaciones completadas y el viajero y la dificultad preferidos del archivo de perfil, y el nivel de maestría, los puntos de maestría y el récord de cada viajero del archivo de estadísticas. Los objetos desbloqueados están en un archivo cifrado que no se abre
+Game screen: stardust, spent stardust, completed reveries and the preferred traveler and difficulty from the profile file, and the mastery level, mastery points and record of every traveler from the stats file
+= Pantalla del juego: polvo de estrellas, polvo de estrellas gastado, ensoñaciones completadas y el viajero y la dificultad preferidos del archivo de perfil, y el nivel de maestría, los puntos de maestría y el récord de cada viajero del archivo de estadísticas
 
 Game screen: stats, gold, EXP, items, phone and equipment (by name), and the route record (kills per area, Genocide and Pacifist flags, boss outcomes); every line of the file can be edited.
 = Pantalla del juego: estadísticas, oro, EXP, objetos, teléfono y equipo (por nombre), y el registro de la ruta (bajas por zona, indicadores de Genocide y Pacifist, resultados de jefes); se puede editar cada línea del archivo.
 
 Game screen: strawberries, deaths and other totals, chapters unlocked, the assist options, and each chapter's cassette, completion, full clear and heart for the A, B and C sides
 = Pantalla del juego: fresas, muertes y otros totales, capítulos desbloqueados, las opciones de asistencia, y el casete, la finalización, el completado total y el corazón de cada capítulo para las caras A, B y C
-
-Game screen: studs (every wallet field written together) and play time; the encryption is handled for you and everything else is in the Tree.
-= Pantalla del juego: studs (todos los campos de la cartera se escriben juntos) y tiempo de juego; el cifrado se gestiona por usted y todo lo demás está en el Árbol.
 
 Game screen: supplies, flowers, Ghost Flowers, bamboo, yew wood, wax wood, iron, steel, gold, linen, leather, silk and predator hides with a Max crafting materials button, and technique points to spend; the legend earned on Tsushima and Iki Island is shown
 = Pantalla del juego: suministros, flores, Ghost Flowers, bambú, madera de tejo, madera de cera, hierro, acero, oro, lino, cuero, seda y pieles de depredadores con un botón «Materiales de fabricación al máximo», y puntos de técnica por gastar; se muestra la leyenda ganada en Tsushima y en la isla de Iki
@@ -48146,9 +48131,6 @@ Mastery points: {0}
 {0}:{1} played
 = {0}:{1} de juego
 
-{0} in this save
-= {0} en esta partida
-
 1 item
 = 1 objeto
 
@@ -54415,3 +54397,9 @@ Game screen: money, Poké Coupons, the bag, and every Pokémon in the party and 
 
 Pokémon
 = Pokémon
+
+WayneTech Chips
+= Chips de WayneTech
+
+Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
+= Pantalla del juego: studs, chips de WayneTech y tiempo de juego; el cifrado se resuelve solo y todo lo demás está en el Árbol.
