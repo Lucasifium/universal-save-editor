@@ -1,0 +1,17 @@
+name = "Filthy Lucre"
+tab = "Thief"
+accent = [190, 150, 50]
+markers = ["/PlayerStats/ProfileValues/Credits", "/MissionStats"]
+subtitle = '''<Steam ID>.json from the game's own folder. Credits and experience. Close the game first.'''
+tiles = [
+    ["Credits", "/PlayerStats/ProfileValues/Credits"],
+    ["Experience", "/PlayerStats/ProfileValues/XP"],
+]
+
+[[sections]]
+title = "Thief"
+rows = [
+    ["Credits", "/PlayerStats/ProfileValues/Credits"],
+    ["Experience", "/PlayerStats/ProfileValues/XP"],
+    ["Money earned", "/PlayerStats/ProfileValues/TotalMoney"],
+]

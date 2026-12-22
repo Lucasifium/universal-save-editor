@@ -1,0 +1,19 @@
+name = "Five Nights at Freddy's: Sister Location"
+tab = "Night"
+accent = [150, 90, 150]
+kind = "INI / config"
+markers = ["/sl/current"]
+subtitle = '''sl from %APPDATA%\MMFApplications. Night, lives and the keycard. Close the game first.'''
+tiles = [
+    ["Night", "/sl/current"],
+    ["Lives", "/sl/lives"],
+    ["Keycard", "/sl/keycard"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Night", "/sl/current"],
+    ["Lives", "/sl/lives"],
+    ["Keycard", "/sl/keycard"],
+]

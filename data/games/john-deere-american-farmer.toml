@@ -1,0 +1,18 @@
+name = "John Deere: American Farmer"
+tab = "Farm"
+accent = [90, 150, 60]
+kind = "XML"
+markers = ["/World/money", "/World/leisuresatisfaction"]
+subtitle = '''*.xml (one file per save, named after it) from <game folder>\Data\Games. Money and loan. Close the game first.'''
+tiles = [
+    ["Money", "/World/money"],
+    ["Loan", "/World/loan"],
+]
+
+[[sections]]
+title = "Farm"
+rows = [
+    ["Name", "/World/name"],
+    ["Money", "/World/money"],
+    ["Loan", "/World/loan"],
+]

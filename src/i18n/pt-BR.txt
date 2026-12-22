@@ -747,6 +747,409 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Procurar de novo nos discos
 
+# data/games, indies 15
+
+'Bullseye' Navior
+= 'Bullseye' Navior
+
+*.json from %USERPROFILE%\\AppData\\LocalLow\\Tortuga Team\\Spaceland. Money, rare money, reputation, and the level and experience of your heroes. Close the game first.
+= *.json de %USERPROFILE%\AppData\LocalLow\Tortuga Team\Spaceland. Dinheiro, dinheiro raro, reputação, e o nível e a experiência dos seus heróis. Feche o jogo primeiro.
+
+*.sav (one file per profile, named after it) from <game folder>\\data\\player. Truguts, pit droids, podracer parts and unlocked podracers. Close the game first.
+= *.sav (um arquivo por perfil, com o nome dele) de <pasta do jogo>\data\player. Truguts, droides de box, peças do podracer e podracers desbloqueados. Feche o jogo primeiro.
+
+*.sav (one file per save, named after it) from %LOCALAPPDATA%\\Ski-E-O\\SaveGames. Money, ticket price, experience, and the wage of the people you can hire. Close the game first.
+= *.sav (um arquivo por jogo salvo, com o mesmo nome) de %LOCALAPPDATA%\Ski-E-O\SaveGames. Dinheiro, preço do ingresso, experiência e o salário das pessoas que você pode contratar. Feche o jogo primeiro.
+
+*.xml (one file per save, named after it) from <game folder>\\Data\\Games. Money and loan. Close the game first.
+= *.xml (um arquivo por jogo salvo, com o mesmo nome) de <pasta do jogo>\Data\Games. Dinheiro e empréstimo. Feche o jogo primeiro.
+
+Air brake
+= Freio aerodinâmico
+
+Aldar Beedo
+= Aldar Beedo
+
+Anakin Skywalker
+= Anakin Skywalker
+
+Arenas
+= Arenas
+
+Ark 'Bumpy' Roose
+= Ark 'Bumpy' Roose
+
+Ben Quadinaros
+= Ben Quadinaros
+
+Best scores
+= Melhores pontuações
+
+Boles Roor
+= Boles Roor
+
+Bozzie Baranta
+= Bozzie Baranta
+
+Cars destroyed
+= Carros destruídos
+
+Clegg Holdfast
+= Clegg Holdfast
+
+Coins found
+= Moedas encontradas
+
+Cooling
+= Resfriamento
+
+Daily wage
+= Salário diário
+
+Dud Bolt
+= Dud Bolt
+
+Ebe Endocott
+= Ebe Endocott
+
+Elan Mak
+= Elan Mak
+
+Fud Sang
+= Fud Sang
+
+Fuel in canisters
+= Combustível em galões
+
+Game screen: Truguts, pit droids, podracer parts and unlocked podracers
+= Tela do jogo: truguts, droides de box, peças do podracer e podracers desbloqueados
+
+Game screen: coins and unlocked vehicles
+= Tela do jogo: moedas e veículos desbloqueados
+
+Game screen: money
+= Tela do jogo: dinheiro
+
+Game screen: money and loan
+= Tela do jogo: dinheiro e empréstimo
+
+Game screen: money, rare money, reputation, and the level and experience of your heroes
+= Tela do jogo: dinheiro, dinheiro raro, reputação, e o nível e a experiência dos seus heróis
+
+Game screen: money, stars, and the fuel and damage of your cars
+= Tela do jogo: dinheiro, estrelas, e o combustível e os danos dos seus carros
+
+Game screen: money, ticket price, experience, and the wage of the people you can hire
+= Tela do jogo: dinheiro, preço do ingresso, experiência e o salário das pessoas que você pode contratar
+
+Game screen: points to spend, career level and best scores
+= Tela do jogo: pontos para gastar, nível de carreira e melhores pontuações
+
+Game screen: points, and which cars and arenas are open
+= Tela do jogo: pontos, e quais carros e arenas estão abertos
+
+Gasgano
+= Gasgano
+
+Gold cups
+= Taças de ouro
+
+Mars Guo
+= Mars Guo
+
+Mawhonic
+= Mawhonic
+
+Neva Kee
+= Neva Kee
+
+Ody Mandrell
+= Ody Mandrell
+
+People to hire
+= Pessoas para contratar
+
+Pit droids
+= Droides de box
+
+Player<n>.xml (one file per profile) from <game folder>\\Players. Points to spend, career level and best scores. Close the game first.
+= Player<n>.xml (um arquivo por perfil) de <pasta do jogo>\Players. Pontos para gastar, nível de carreira e melhores pontuações. Feche o jogo primeiro.
+
+Podracers
+= Podracers
+
+Points earned
+= Pontos ganhos
+
+Profile<nn>.sav (one file per profile) from <game folder>\\Drive Green\\Profile<nn>. Coins and unlocked vehicles. Close the game first.
+= Profile<nn>.sav (um arquivo por perfil) de <pasta do jogo>\Drive Green\Profile<nn>. Moedas e veículos desbloqueados. Feche o jogo primeiro.
+
+Rare money
+= Dinheiro raro
+
+Ratts Tyerell
+= Ratts Tyerell
+
+Resort
+= Estação
+
+Sebulba
+= Sebulba
+
+Silver cups
+= Taças de prata
+
+Slide Paramita
+= Slide Paramita
+
+Teemto Pagalies
+= Teemto Pagalies
+
+Ticket price
+= Preço do ingresso
+
+Tournament
+= Torneio
+
+Toy Dampner
+= Toy Dampner
+
+Traction
+= Tração
+
+Truguts
+= Truguts
+
+Turning
+= Curva
+
+Unlocked vehicles
+= Veículos desbloqueados
+
+Vehicle 1
+= Veículo 1
+
+Vehicle 10
+= Veículo 10
+
+Vehicle 11
+= Veículo 11
+
+Vehicle 12
+= Veículo 12
+
+Vehicle 13
+= Veículo 13
+
+Vehicle 14
+= Veículo 14
+
+Vehicle 15
+= Veículo 15
+
+Vehicle 16
+= Veículo 16
+
+Vehicle 17
+= Veículo 17
+
+Vehicle 18
+= Veículo 18
+
+Vehicle 19
+= Veículo 19
+
+Vehicle 2
+= Veículo 2
+
+Vehicle 20
+= Veículo 20
+
+Vehicle 3
+= Veículo 3
+
+Vehicle 4
+= Veículo 4
+
+Vehicle 5
+= Veículo 5
+
+Vehicle 6
+= Veículo 6
+
+Vehicle 7
+= Veículo 7
+
+Vehicle 8
+= Veículo 8
+
+Vehicle 9
+= Veículo 9
+
+Wan Sandage
+= Wan Sandage
+
+local_player.cfg from <game folder>\\Game. Money. Close the game first.
+= local_player.cfg de <pasta do jogo>\Game. Dinheiro. Feche o jogo primeiro.
+
+player.xml from Documents\\Motorm4x. Money, stars, and the fuel and damage of your cars. Close the game first.
+= player.xml de Documents\Motorm4x. Dinheiro, estrelas, e o combustível e os danos dos seus carros. Feche o jogo primeiro.
+
+tournament.cfg from <game folder>\\core\\profiles\\profile<n>. Points, and which cars and arenas are open. Close the game first.
+= tournament.cfg de <pasta do jogo>\core\profiles\profile<n>. Pontos, e quais carros e arenas estão abertos. Feche o jogo primeiro.
+
+# data/games, indies 14
+
+*.apf (one file per character, named after them) from <game folder>\\save_game. Skill points. Close the game first.
+= *.apf (um arquivo por personagem, com o nome dele) de <pasta do jogo>\save_game. Pontos de habilidade. Feche o jogo primeiro.
+
+*.sww (one file per save, named after it) from Documents\\ANNO 2070\\Accounts\\<id>\\Savegames. Credits, licences and the goods on each of your islands. Close the game first.
+= *.sww (um arquivo por jogo salvo, com o mesmo nome) de Documents\ANNO 2070\Accounts\<id>\Savegames. Créditos, licenças e as mercadorias de cada uma das suas ilhas. Feche o jogo primeiro.
+
+*.sww (one file per save, named after it) from Documents\\Anno 1404\\Savegames or Documents\\Anno 1404 Venice\\Savegames. Gold, honour and the goods on each of your islands, with or without Venice. Close the game first.
+= *.sww (um arquivo por jogo salvo, com o mesmo nome) de Documents\Anno 1404\Savegames ou Documents\Anno 1404 Venice\Savegames. Ouro, honra e as mercadorias de cada uma das suas ilhas, com ou sem Venice. Feche o jogo primeiro.
+
+<Steam ID>.json from the game's own folder. Credits and experience. Close the game first.
+= <Steam ID>.json da pasta do jogo. Créditos e experiência. Feche o jogo primeiro.
+
+Aang
+= Aang
+
+Aang (Avatar state)
+= Aang (estado Avatar)
+
+Azula
+= Azula
+
+Azula (super)
+= Azula (super)
+
+First star
+= Primeira estrela
+
+Fourth star
+= Quarta estrela
+
+Game screen: coins and the experience of every fighter in story mode
+= Tela do jogo: moedas e a experiência de cada lutador no modo história
+
+Game screen: credits, licences and the goods on each of your islands
+= Tela do jogo: créditos, licenças e as mercadorias de cada uma das suas ilhas
+
+Game screen: gold, honour and the goods on each of your islands, with or without Venice
+= Tela do jogo: ouro, honra e as mercadorias de cada uma das suas ilhas, com ou sem Venice
+
+Game screen: high score and best time
+= Tela do jogo: recorde e melhor tempo
+
+Game screen: money of every profile, and the fuel and damage of your trucks
+= Tela do jogo: dinheiro de cada perfil, e o combustível e os danos dos seus caminhões
+
+Game screen: night and stars
+= Tela do jogo: noite e estrelas
+
+Game screen: night, and which nights are beaten
+= Tela do jogo: noite e quais noites foram vencidas
+
+Game screen: night, lives and the keycard
+= Tela do jogo: noite, vidas e o cartão de acesso
+
+Game screen: night, stars and the good ending
+= Tela do jogo: noite, estrelas e o final bom
+
+Game screen: skill points
+= Tela do jogo: pontos de habilidade
+
+Good ending
+= Final bom
+
+Honour
+= Honra
+
+Katara
+= Katara
+
+Keycard
+= Cartão de acesso
+
+Korra
+= Korra
+
+Korra (nightmare)
+= Korra (pesadelo)
+
+Kyoshi
+= Kyoshi
+
+Licences
+= Licenças
+
+Night 5 beaten
+= Noite 5 vencida
+
+Night 6 beaten
+= Noite 6 vencida
+
+Night 7 beaten
+= Noite 7 vencida
+
+Night 8 beaten
+= Noite 8 vencida
+
+Ozai
+= Ozai
+
+Profiles
+= Perfis
+
+Second star
+= Segunda estrela
+
+Sokka
+= Sokka
+
+Tens of seconds
+= Dezenas de segundos
+
+Tenths
+= Décimos
+
+Third star
+= Terceira estrela
+
+Toph
+= Toph
+
+Trucks of the first profile
+= Caminhões do primeiro perfil
+
+Zaheer
+= Zaheer
+
+cn from %APPDATA%\\MMFApplications. High score and best time. Close the game first.
+= cn de %APPDATA%\MMFApplications. Recorde e melhor tempo. Feche o jogo primeiro.
+
+fn4 from %APPDATA%\\MMFApplications. Night, and which nights are beaten. Close the game first.
+= fn4 de %APPDATA%\MMFApplications. Noite e quais noites foram vencidas. Feche o jogo primeiro.
+
+freddy from %APPDATA%\\MMFApplications. Night and stars. Close the game first.
+= freddy de %APPDATA%\MMFApplications. Noite e estrelas. Feche o jogo primeiro.
+
+freddy2 from %APPDATA%\\MMFApplications. Night and stars. Close the game first.
+= freddy2 de %APPDATA%\MMFApplications. Noite e estrelas. Feche o jogo primeiro.
+
+freddy3 from %APPDATA%\\MMFApplications. Night, stars and the good ending. Close the game first.
+= freddy3 de %APPDATA%\MMFApplications. Noite, estrelas e o final bom. Feche o jogo primeiro.
+
+profiles.xml from Documents\\Garbage Truck Simulator 2011. Money of every profile, and the fuel and damage of your trucks. Close the game first.
+= profiles.xml de Documents\Garbage Truck Simulator 2011. Dinheiro de cada perfil, e o combustível e os danos dos seus caminhões. Feche o jogo primeiro.
+
+savedata.dat from the game's own folder. Coins and the experience of every fighter in story mode. Close the game first.
+= savedata.dat da pasta do jogo. Moedas e a experiência de cada lutador no modo história. Feche o jogo primeiro.
+
+sl from %APPDATA%\\MMFApplications. Night, lives and the keycard. Close the game first.
+= sl de %APPDATA%\MMFApplications. Noite, vidas e o cartão de acesso. Feche o jogo primeiro.
+
 # data/games, indies 13
 
 *.vfs (one file per save, named after it) from <game folder>\\Profiles\\<profile>\\Saves. Resources, the items in storage and the experience of every soldier. Close the game first.

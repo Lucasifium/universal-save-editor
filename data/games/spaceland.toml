@@ -1,0 +1,23 @@
+name = "Spaceland"
+tab = "Company"
+accent = [90, 130, 200]
+markers = ["/moneyRare", "/isCampaignStarted"]
+subtitle = '''*.json from %USERPROFILE%\AppData\LocalLow\Tortuga Team\Spaceland. Money, rare money, reputation, and the level and experience of your heroes. Close the game first.'''
+tiles = [
+    ["Money", "/money"],
+    ["Rare money", "/moneyRare"],
+    ["Reputation", "/reputation"],
+]
+
+[[sections]]
+title = "Company"
+rows = [
+    ["Money", "/money"],
+    ["Rare money", "/moneyRare"],
+    ["Reputation", "/reputation"],
+]
+
+[[tables]]
+title = "Heroes"
+path = "/heroes"
+cols = [["Level", "/level"], ["Experience", "/exp"], ["Missions", "/missionsPassed"]]
