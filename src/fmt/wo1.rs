@@ -39,7 +39,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Officers", &n, stat], at + 4 + 2 * k, Kind::U16, 0, hi);
         }
     }
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the game first. The additive checksum is written again. Officers are shown by their number in the save; a level-up can reset their stats.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the game first. Officers are shown by their number in the save; a level-up can reset their stats.")))
 }
 
 #[cfg(test)]

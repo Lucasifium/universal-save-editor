@@ -80,7 +80,6 @@
 - Mr. Prepper: new screen for the count of every item you carry or store, money included.
 - Yoku's Island Express: new screen for fruit and the collected totals.
 - Volcanoids: new screen for the difficulty settings, health and inventory.
-
 - Hades: set the rank of every weapon aspect, hidden ones included, and unlock the House Contractor's work.
 - Mortal Shell II: set weapon and tarstone levels, and see weapons, shells, tarstones and treasures under their names in the game.
 - Hades II: unlock weapons, aspects, tools, familiars, incantations, Arcana cards and keepsakes, and add resources you haven't found yet.
@@ -237,7 +236,7 @@
 - Big saves open in about half the time and use far less memory, so more late-game X4: Foundations saves open in full. The browser version says when a file is too big for it.
 - RPG Maker: MZ, VX, VX Ace, 2000 and 2003 games get a full screen like MV and XP. Equipment, skills, items, variables and switches show by name when the game's folder is found, and skills, gear and party members can be added or removed.
 - Ren'Py: the shared `persistent` file has its own screen, with a button that unlocks the gallery and endings. Lists such as inventories show on the main screen, and saves from Ren'Py 7 open there too.
-- More engines open as named values: Godot 3 saves, resource files and compressed files, GameMaker's saved maps and lists, and KiriKiri and WOLF RPG Editor saves.
+- More engines open as named values: Godot 3 saves, resource files and compressed files, GameMaker's saved maps and lists, and KiriKiri saves. WOLF RPG Editor saves open for viewing.
 - Euro Truck Simulator 2 and American Truck Simulator: saves in the game's normal format open without changing its settings first. Experience and skills now show for your own driver, and the vehicle list has only the trucks you own, by model.
 - Unreal Engine: inventories and other lists that only showed as bytes now open by name. Text the player typed, item names and choices can be edited in games without a screen of their own.
 - Twine, TyranoScript and Naninovel games: a Story screen for the game's variables, with money and the like up front and a filter. In TyranoScript and Naninovel, the file all saves share has a button that unlocks the gallery and endings.
@@ -255,6 +254,9 @@
 - Notes on many game screens, warnings about risky values and the reasons a value is read-only now follow your language.
 - Fixed text that showed in the wrong language: folder hints and game screen descriptions in Japanese, and many location and event names in German, Spanish, French, Portuguese, Japanese and Chinese.
 - Super Mario Sunshine location names no longer show stray formatting codes.
+- Prison Architect: research marked as done saves again.
+- Dragon Quest Builders 2: mini medals show the right number in saves from the first version of the game.
+- Command line: `set` says when a value can't be edited.
 - More names are translated, RimWorld needs show as percentages, and Tears of the Kingdom lists more materials by name.
 - Final Fantasy XII The Zodiac Age: new game screen. Edit gil, levels, stats, jobs, licenses, gambits and gear, and set how many of every item and piece of loot you own.
 - Animal Crossing: New Horizons: new screens for Bells, Nook Miles, items, recipes, turnip prices, villagers and house loans.

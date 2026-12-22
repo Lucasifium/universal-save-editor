@@ -2,7 +2,7 @@ name = "Slay the Spire character record"
 tab = "Record"
 accent = [200, 90, 60]
 markers = ["/TOTAL_FLOORS"]
-subtitle = '''STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect or STSDataWatcher from the game's preferences folder (plain JSON; the numbers are stored as text). The highest Ascension unlocked, wins and losses, win streaks, floors climbed and play time. Built from the game's documented keys. Close the game first.'''
+subtitle = '''STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect or STSDataWatcher from the game's preferences folder (plain JSON; the numbers are stored as text). The highest Ascension unlocked, wins and losses, win streaks, floors climbed and play time. Close the game first.'''
 tiles = [
     ["Highest Ascension unlocked", "/ASCENSION_LEVEL"],
     ["Wins", "/WIN_COUNT"],

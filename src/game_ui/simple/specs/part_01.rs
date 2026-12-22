@@ -1633,7 +1633,7 @@ pub(super) const GTA3: Spec = Spec {
     accent: (210, 120, 60),
     kind: Some(crate::fmt::gta3::KIND),
     markers: &["/Player/Money", "/Statistics/Progress made"],
-    subtitle: "GTA3sf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.",
+    subtitle: "GTA3sf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.",
     tiles: &[("Money", "/Player/Money"), ("Progress", "/Statistics/Progress made"), ("Packages", "/Player/Hidden packages collected")],
     sections: &[
         Section {
@@ -1667,7 +1667,7 @@ pub(super) const GTAVC: Spec = Spec {
     accent: (240, 110, 170),
     kind: Some(crate::fmt::gta3::KIND_VC),
     markers: &["/Player/Money", "/Statistics/Progress made"],
-    subtitle: "GTAVCsf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.",
+    subtitle: "GTAVCsf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set.",
     tiles: &[("Money", "/Player/Money"), ("Progress", "/Statistics/Progress made"), ("Packages", "/Player/Hidden packages collected")],
     sections: &[
         Section {

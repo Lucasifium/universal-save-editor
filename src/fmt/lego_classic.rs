@@ -176,7 +176,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.info(&["Game"], title);
         b.info(&["Completion points"], u32at(d, d.len() - 4));
         return Ok(b.finish(KIND, Checksum::Custom(fix_hmgr)).with_note(
-            crate::i18n::tx("Close the game first. The checksum is rewritten."),
+            crate::i18n::tx("Close the game first."),
         ));
     }
     if let Some((title, places)) = bare_game(d) {
@@ -205,7 +205,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if is_lsw2(d) {
         b.ranged(&["Studs"], LSW2_STUDS, Kind::U32, 0, MAX_STUDS);
         b.info(&["Game"], "LEGO Star Wars II: The Original Trilogy");
-        return Ok(b.finish(KIND, Checksum::Custom(fix_lsw1)).with_note(crate::i18n::tx("Close the game first. The checksum is rewritten.")));
+        return Ok(b.finish(KIND, Checksum::Custom(fix_lsw1)).with_note(crate::i18n::tx("Close the game first.")));
     }
     Err("not an older LEGO save".into())
 }
