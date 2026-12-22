@@ -2520,6 +2520,219 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 체크하고 저장하면 루나이스가 그것을 갖게 됩니다. 아직 없는 것만 표시되며, 주문과 반지는 해당 오브가 먼저 있어야 합니다. 아이템과 장비는 1개로 시작합니다. 키카드와 스토리 아이템은 제외됩니다.
 
+# data/games/peglin.toml
+
+Classes unlocked
+= 해금한 직업
+
+Highest Cruciball beaten
+= 클리어한 최고 Cruciball
+
+Custom runs
+= 사용자 지정 런
+
+Custom runs won
+= 승리한 사용자 지정 런
+
+Pegs hit
+= 맞힌 페그
+
+Most pegs hit in one turn
+= 한 턴에 맞힌 최다 페그
+
+Coins earned
+= 획득한 코인
+
+Shots taken
+= 발사 횟수
+
+Bombs thrown
+= 던진 폭탄
+
+Save_0.data from AppData\\LocalLow\\Red Nexus Games Inc\\Peglin. The classes you can play, the Cruciball level each has beaten, and the orbs and relics unlocked. Close the game first.
+= AppData\LocalLow\Red Nexus Games Inc\Peglin의 Save_0.data. 플레이할 수 있는 직업, 직업마다 클리어한 Cruciball 레벨, 해금한 오브와 유물. 먼저 게임을 종료하세요.
+
+# data/games/peglin.toml (names)
+
+Balladin
+= Balladin
+
+Peglin
+= Peglin
+
+Roundrel
+= Roundrel
+
+Spinventor
+= Spinventor
+
+Game screen: the classes you can play and the Cruciball level each has beaten, every orb and relic by name to unlock or lock, and the totals of all runs
+= 게임 화면: 플레이할 수 있는 직업과 직업마다 클리어한 Cruciball 레벨, 이름으로 해금하거나 잠글 수 있는 모든 오브와 유물, 모든 런의 합계
+
+# data/games/gunfire-reborn.toml
+
+Soul Essence
+= 영혼 정수
+
+Talent level
+= 재능 레벨
+
+Hero levels
+= 영웅 레벨
+
+user_1.dat from Steam\\userdata\\<your id>\\1217060\\remote. Soul Essence and the level of each hero you have unlocked. Close the game first.
+= user_1.dat · Steam\userdata\<your id>\1217060\remote. 영혼 정수와 잠금 해제한 각 영웅의 레벨. 먼저 게임을 종료하세요.
+
+# data/games/gunfire-reborn.toml
+
+Game screen: Soul Essence and the level of each hero you have unlocked
+= 게임 화면: 영혼 정수와 잠금 해제한 각 영웅의 레벨
+
+Ao Bai
+= Ao Bai
+
+Cang Jue
+= Cang Jue
+
+Crown Prince
+= Crown Prince
+
+Lei Luo
+= Lei Luo
+
+Li
+= Li
+
+Lyn
+= Lyn
+
+Momo
+= Momo
+
+Nona
+= Nona
+
+Qian Sui
+= Qian Sui
+
+Qing Yan
+= Qing Yan
+
+Tao
+= Tao
+
+Xing Zhe
+= Xing Zhe
+
+Yoyo
+= Yoyo
+
+Zi Xiao
+= Zi Xiao
+
+# src/game_ui/nuclear_throne.rs
+
+Unlock all mutants
+= 모든 돌연변이 잠금 해제
+
+Unlocks the 12 mutants and their B-skins.
+= 돌연변이 12명과 B 스킨을 잠금 해제합니다.
+
+Unlock all crowns
+= 모든 왕관 잠금 해제
+
+Unlocks every crown for the 12 mutants.
+= 돌연변이 12명의 모든 왕관을 잠금 해제합니다.
+
+Mutant
+= 돌연변이
+
+B-skin
+= B 스킨
+
+The columns after B-skin are the crowns, Crown of Death to Crown of Protection.
+= B 스킨 다음 열은 Crown of Death부터 Crown of Protection까지의 왕관입니다.
+
+# src/game_ui/wasteland2.rs
+
+<save name>.xml in a folder under Save Games (the .bin beside it is not needed). Your rangers' levels, points, attributes, skills and the items they carry. Close the game first.
+= Save Games 안 폴더의 <세이브 이름>.xml(옆의 .bin은 필요 없음). 레인저의 레벨, 포인트, 능력치, 기술, 소지품입니다. 먼저 게임을 종료하세요.
+
+<save name>.xml in a folder under Documents\\My Games\\Wasteland2\\Save Games, from the release before the Director's Cut. Your rangers' levels, points, attributes, skills and the items they carry. Close the game first.
+= Documents\My Games\Wasteland2\Save Games 안 폴더의 <세이브 이름>.xml. Director's Cut 이전 버전의 세이브입니다. 레인저의 레벨, 포인트, 능력치, 기술, 소지품입니다. 먼저 게임을 종료하세요.
+
+Game screen: each ranger's level, experience, health, points, attributes, skill levels and item counts, for the Director's Cut and the original release. Open <save name>.xml
+= 게임 화면: 각 레인저의 레벨, 경험치, 체력, 포인트, 능력치, 기술 레벨, 아이템 수. Director's Cut과 원래 버전 지원. <세이브 이름>.xml을 여세요
+
+The skill points a level costs are written with it. Your unspent skill points stay as they are.
+= 레벨에 드는 기술 포인트도 함께 기록합니다. 쓰지 않은 기술 포인트는 그대로입니다.
+
+# src/game_ui/into_the_breach.rs
+
+Unlock all squads
+= 모든 분대 해금
+
+Unlock all pilots
+= 모든 조종사 해금
+
+# src/game_ui/into_the_breach.rs
+
+Game screen: the squads and pilots you have and the totals the game keeps; in a run's save, the Power Grid, Reputation, Reactor Cores, difficulty, your pilots' levels and skills, and the weapons in storage
+= 게임 화면: 보유한 분대와 조종사, 게임이 집계하는 합계. 진행 중인 게임의 세이브에서는 전력망, 평판, 반응로 코어, 난이도, 조종사의 레벨과 기술, 보관함의 무기
+
+profile.lua from Documents\\My Games\\Into the Breach\\profile_<name>. The squads and pilots you have, and the totals the game keeps. The run in progress is in saveData.lua next to it. Close the game first.
+= Documents\My Games\Into the Breach\profile_<이름>의 profile.lua입니다. 보유한 분대와 조종사, 게임이 집계하는 합계입니다. 진행 중인 게임은 같은 폴더의 saveData.lua에 있습니다. 먼저 게임을 종료하세요.
+
+saveData.lua from Documents\\My Games\\Into the Breach\\profile_<name>, while a run is going. The Power Grid, Reputation, Reactor Cores, pilots and stored weapons. Close the game first.
+= Documents\My Games\Into the Breach\profile_<이름>의 saveData.lua입니다(게임이 진행 중일 때). 전력망, 평판, 반응로 코어, 조종사, 보관함의 무기입니다. 먼저 게임을 종료하세요.
+
+# src/game_ui/into_the_breach.rs
+
+Power Grid
+= 전력망
+
+Reactor Cores to install
+= 장착할 반응로 코어
+
+Pilots can be changed between battles. Finish the battle first.
+= 조종사는 전투 사이에 바꿀 수 있습니다. 먼저 전투를 끝내세요.
+
++2 Mech HP
+= 메크 체력 +2
+
++1 Mech Move
+= 메크 이동 +1
+
++3 Grid DEF
+= 전력망 방어 +3
+
++1 Mech Reactor
+= 메크 반응로 +1
+
+Mech
+= 메크
+
+First skill
+= 첫 번째 기술
+
+Second skill
+= 두 번째 기술
+
+The first skill works from level 1 and the second from level 2. A skill shown as a number is one of the advanced ones and can only be replaced.
+= 첫 번째 기술은 레벨 1부터, 두 번째 기술은 레벨 2부터 적용됩니다. 숫자로 표시되는 기술은 고급 기술이며 교체만 할 수 있습니다.
+
+Weapons in storage can be given to a mech between battles.
+= 보관함의 무기는 전투 사이에 메크에 장착할 수 있습니다.
+
+The pilots a new run can start with.
+= 새 게임을 시작할 때 고를 수 있는 조종사입니다.
+
+Pilots
+= 조종사
+
+Squads
+= 분대
+
 # src/game_ui/minecraft_dungeons.rs
 
 Gilded with
@@ -3468,6 +3681,20 @@ Up to 9,999 in one slot.
 
 {0}: {1} of {2} points used
 = {0}: {2}포인트 중 {1} 사용
+
+# src/game_ui/sims.rs
+
+Teaches this household's teens and grown-ups every listed skill they don't have, at its highest level. The packs a skill belongs to must be installed.
+= 이 가구의 십대 이상 심에게 아직 없는 목록의 모든 스킬을 최고 레벨로 가르칩니다. 스킬이 속한 팩이 설치되어 있어야 합니다.
+
+Every listed skill is already learned.
+= 목록의 모든 스킬을 이미 배웠습니다.
+
+Teach a skill:
+= 스킬 가르치기:
+
+Teach only skills from packs you have.
+= 가지고 있는 팩의 스킬만 가르치세요.
 
 # src/game_ui/farming.rs
 
@@ -5038,11 +5265,11 @@ Single mission: weapons
 Single mission: cars
 = 단일 임무: 차량
 
-Game screen: experience, level and perk points
-= 게임 화면: 경험치, 레벨, 퍽 포인트
+Game screen: experience, level, perk points and money
+= 게임 화면: 경험치, 레벨, 퍽 포인트, 돈
 
-PlayerStateSave.sav from AppData\\Local\\HighMoon\\Saved\\SaveGames. Experience, level and perk points. Close the game first.
-= AppData\Local\HighMoon\Saved\SaveGames의 PlayerStateSave.sav. 경험치, 레벨, 퍽 포인트. 먼저 게임을 종료하세요.
+PlayerStateSave.sav from AppData\\Local\\HighMoon\\Saved\\SaveGames. Experience, level, perk points and money. Close the game first.
+= AppData\Local\HighMoon\Saved\SaveGames의 PlayerStateSave.sav. 경험치, 레벨, 퍽 포인트, 돈. 먼저 게임을 종료하세요.
 
 Game screen: coins and race totals
 = 게임 화면: 동전과 경주 합계
@@ -11452,9 +11679,6 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 
 <number>.save in the Ubisoft Connect savegames folder (games 625 and 632). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back.
 = Ubisoft Connect 세이브 폴더의 <number>.save(게임 625와 632). 세이브는 암호 해제 및 압축 해제된 후 블록 검사와 함께 다시 압축됩니다. 세이브가 속한 계정은 유지됩니다. 먼저 게임을 닫고 Ubisoft Connect에서 클라우드 세이브를 끄세요. 그렇지 않으면 이전 세이브가 돌아올 수 있습니다.
-
-<save name>.xml in a folder under Save Games (the .bin beside it is not needed). Character names are shown but not edited. Skills are in the Tree under each ranger's skillXps.
-= Save Games 아래 폴더의 <save name>.xml(옆에 있는 .bin은 필요 없습니다). 캐릭터 이름은 표시되지만 편집되지 않습니다. 스킬은 트리에서 각 레인저의 skillXps 아래에 있습니다.
 
 A
 = A
@@ -34866,9 +35090,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day
 = 게임 화면: 각 플레이어의 원소 자원과 남은 마나, 각 영웅의 레벨·경험치·기술 강화, 캠페인 점수와 일수
 
-Game screen: each ranger's level, experience, health, attribute, skill and trait points, kills and the seven attributes; skills and items are in the Tree. Open <save name>.xml
-= 게임 화면: 각 레인저의 레벨, 경험치, 체력, 속성·스킬·특성 포인트, 처치 수, 일곱 가지 속성. 스킬과 아이템은 트리에 있습니다. <save name>.xml을 여세요
-
 Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place
 = 게임 화면: 모든 Mania Mode 및 Encore Mode 슬롯(상태, 캐릭터, 존, 목숨, 점수, 카오스 에메랄드, 컨티뉴, 다음 스페셜 스테이지)을 그 자리에서 변경합니다
 
@@ -36954,9 +37175,6 @@ Save_<n>.sav from AppData\\LocalLow\\TeamSoda\\Duckov\\Saves (the .bac files bes
 = AppData\LocalLow\TeamSoda\Duckov\Saves의 Save_<n>.sav입니다 (옆의 .bac 파일은 게임 자체의 백업입니다). 돈, 경험치, 날짜를 편집합니다. 아이템, 보관함, 퀘스트는 트리에 남아 있습니다. 먼저 게임을 종료하세요.
 
 # Into the Breach
-Game screen: which squads are unlocked and the totals the game keeps (games played, enemies killed, islands secured, pods, total score). The Lua profile is edited in place
-= 게임 화면: 해제된 분대와 게임이 집계하는 합계(플레이한 게임, 처치한 적, 확보한 섬, 포드, 총점). Lua 프로필은 제자리에서 편집됩니다
-
 Island unlocked
 = 섬 해제됨
 
@@ -36966,47 +37184,8 @@ Islands secured
 Pods collected
 = 수집한 포드
 
-Squad 1
-= 분대 1
-
-Squad 10
-= 분대 10
-
-Squad 11
-= 분대 11
-
-Squad 2
-= 분대 2
-
-Squad 3
-= 분대 3
-
-Squad 4
-= 분대 4
-
-Squad 5
-= 분대 5
-
-Squad 6
-= 분대 6
-
-Squad 7
-= 분대 7
-
-Squad 8
-= 분대 8
-
-Squad 9
-= 분대 9
-
 Total score
 = 총점
-
-Unlocked squads
-= 해제된 분대
-
-profile.lua from Documents\\My Games\\Into the Breach\\profile_<name> (one folder per profile). Which squads are unlocked, and the totals the game keeps (games played, enemies killed, islands secured, pods). Pilots, achievements and the run in progress stay in the Tree. Close the game first.
-= Documents\My Games\Into the Breach\profile_<이름>(프로필당 폴더 하나)의 profile.lua입니다. 해제된 분대와 게임이 집계하는 합계(플레이한 게임, 처치한 적, 확보한 섬, 포드)를 편집합니다. 파일럿, 업적, 진행 중인 런은 트리에 남아 있습니다. 먼저 게임을 종료하세요.
 
 # data/games, src/games.rs (tycoon games)
 A .career save from Saved Games\\Frontier Developments\\Jurassic World Evolution\\<id>\\Saves (the .sandbox saves hold no career money). The money the career keeps for each island, up to the 100,000,000 the game reaches. Everything else in the save is kept as it was, with the file's checksum written again. Close the game first.
@@ -39653,11 +39832,11 @@ Bricks destroyed
 = 파괴한 벽돌
 
 # Nuclear Throne screen
-Game screen: each mutant's runs, wins, deaths and kills. Plain JSON, written back without the game's spacing; turn Steam Cloud off before editing
-= 게임 화면: 각 돌연변이의 플레이 횟수, 승리, 사망, 처치 수. 일반 JSON이며 게임의 공백 없이 다시 저장합니다. 편집하기 전에 Steam 클라우드를 끄세요
+Game screen: unlock mutants, B-skins, crowns and hard mode, and each mutant's runs, wins, deaths and kills. Turn Steam Cloud off before editing
+= 게임 화면: 돌연변이, B 스킨, 왕관, 하드 모드 잠금 해제와 각 돌연변이의 플레이 횟수, 승리, 사망, 처치 수. 편집하기 전에 Steam 클라우드를 끄세요
 
-nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; turn Steam Cloud off for the game or it can restore the old save). Each mutant's runs, wins, deaths and kills. Unlocks and crowns stay in the Tree. Close the game first.
-= %LOCALAPPDATA%\nuclearthrone의 nuclearthrone.sav입니다 (옆의 백업 파일이 아닙니다. 이 게임의 Steam 클라우드를 끄지 않으면 이전 세이브로 되돌려질 수 있습니다). 각 돌연변이의 플레이 횟수, 승리, 사망, 처치 수를 편집합니다. 잠금 해제와 왕관은 트리에 남아 있습니다. 먼저 게임을 종료하세요.
+nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; turn Steam Cloud off for the game or it can restore the old save). Each mutant's runs, wins, deaths and kills. Close the game first.
+= %LOCALAPPDATA%\nuclearthrone의 nuclearthrone.sav입니다 (옆의 백업 파일이 아닙니다. 이 게임의 Steam 클라우드를 끄지 않으면 이전 세이브로 되돌려질 수 있습니다). 각 돌연변이의 플레이 횟수, 승리, 사망, 처치 수를 편집합니다. 먼저 게임을 종료하세요.
 
 Mutants
 = 돌연변이
@@ -52327,3 +52506,6 @@ Antidotes
 
 Caravan
 = 캐러밴
+
+Island unlocked
+= 섬 해제됨
