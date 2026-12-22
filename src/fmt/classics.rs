@@ -254,7 +254,7 @@ fn slots(key: &str, d: &[u8]) -> Vec<(String, usize)> {
             let good = used.iter().chain(&[state(0x80, 0x140), state(0x140, 0x200)]).all(|s| s.1);
             (0..3).filter(|&s| good && used[s].0).map(|s| (name(s), s * 0x28)).collect()
         }
-        "ptcg" => one((d.len() == 0x8000 && has(d, 0, &[4, 0x21, 5]) && has(d, 0x5800, &[8, 0, 0xB3, 0]) && u16_at(d, 0x5804) == byte_sum(d, 0x5808, 0x58BB)).then_some(0)),
+        "ptcg" => one((d.len() == 0x8000 && has(d, 0, &[4, 0x21, 5]) && has(d, 0x5800, &[8, 0, 0xB3, 0]) && u16_at(d, 0x5804) == byte_sum(d, 0x5806, 0x58BB)).then_some(0)),
         "mp1" | "mp2" => {
             let version = if key == "mp1" { 0x12 } else { 5 };
             // Alone (512 or 2048 bytes), or at the start of an emulator's file for all of a cartridge's memory.
@@ -638,7 +638,7 @@ fn seal(d: &mut [u8], key: &str, bases: &[usize]) {
                 put(d, at, &sum);
             }
             "ptcg" => {
-                let sum = byte_sum(d, 0x5808, 0x58BB).to_le_bytes();
+                let sum = byte_sum(d, 0x5806, 0x58BB).to_le_bytes();
                 put(d, 0x5804, &sum);
             }
             "mp1" | "mp2" => {
@@ -746,7 +746,7 @@ mod tests {
                 d.resize(0x8000, 0x80);
                 d[0x2000..0x5808].fill(0x80);
                 put(&mut d, 0, &[4, 0x21, 5]);
-                d[0x5808..0x58BB].fill(0);
+                d[0x5806..0x58BB].fill(0);
                 put(&mut d, 0x5800, &[8, 0, 0xB3, 0, 0, 0]);
             }
             "mp1" | "mp2" => {

@@ -28,7 +28,8 @@ fn money_at(d: &[u8], slot: usize) -> Option<i32> {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    if d.len() < MIN_LEN || d.len() > 40_000 || name(d).is_none() {
+    // Two Game Boy Advance games write their name at the start of a mostly empty file.
+    if d.len() < MIN_LEN || d.len() > 40_000 || name(d).is_none() || d.starts_with(b"CASTLEVANIA") {
         return false;
     }
     // The counters in every header are small (the second one can be -1 for none), and the
@@ -66,6 +67,13 @@ mod tests {
             d[at + MONEY..at + MONEY + 4].copy_from_slice(&(277_000 + s as i32).to_le_bytes());
         }
         d
+    }
+
+    #[test]
+    fn game_boy_advance_saves_are_left_alone() {
+        let mut d = vec![0u8; 0x8000];
+        d[..16].copy_from_slice(b"CASTLEVANIA2-010");
+        assert!(!looks(&d));
     }
 
     #[test]
