@@ -6861,9 +6861,6 @@ Counters the game keeps for this player (captures, dungeons, effigies). Level an
 Country
 = 국가
 
-Counts only; weapons and picto sit in the list at their owned count.
-= 개수만 표시합니다. 무기와 picto는 보유 개수와 함께 목록에 있습니다.
-
 Courage
 = 용기
 
@@ -7435,9 +7432,6 @@ Each stack of these the colony has on the map, with its position. A stack can't 
 
 Each upgrade level is its own entry.
 = 각 업그레이드 레벨은 별도의 항목입니다.
-
-Each weapon you own and the level it has been upgraded to.
-= 보유한 각 무기와 업그레이드된 레벨입니다.
 
 Earned in all
 = 총 획득량
@@ -13324,9 +13318,6 @@ Weaken minions
 
 Weapon elements (fusion materials you own)
 = 무기 원소 (보유한 융합 재료)
-
-Weapon levels
-= 무기 레벨
 
 Weapon parts
 = 무기 부품
@@ -40903,6 +40894,42 @@ Magic and abilities
 
 Learn all magic
 = 모든 마법 습득
+
+Pictos
+= 픽토스
+
+Hairstyles
+= 헤어스타일
+
+Get all pictos
+= 모든 픽토스 획득
+
+Adds every picto you don't have, at level 1.
+= 없는 픽토스를 모두 1레벨로 추가합니다.
+
+Learn all pictos you have
+= 보유한 픽토스 모두 습득
+
+Marks the Lumina of each picto you have as learned.
+= 보유한 각 픽토스의 루미나를 습득한 것으로 표시합니다.
+
+Pick a level for a picto you don't have to add it. A learned picto can be used as a Lumina by everyone.
+= 없는 픽토스는 레벨을 고르면 추가됩니다. 습득한 픽토스는 모두가 루미나로 쓸 수 있습니다.
+
+Adds every weapon in the open tab that you don't have, at level 1.
+= 열린 탭에서 없는 무기를 모두 1레벨로 추가합니다.
+
+Pick a level for a weapon you don't have to add it. Weapons go up to level {0}.
+= 없는 무기는 레벨을 고르면 추가됩니다. 무기는 {0}레벨까지 올릴 수 있습니다.
+
+Only the ones you don't have yet are listed.
+= 아직 없는 것만 표시됩니다.
+
+Get all outfits
+= 모든 의상 획득
+
+Get all hairstyles
+= 모든 헤어스타일 획득
 
 Kiryu's and Majima's money, CP, items, weapons and gear, pocket circuit parts, crafting materials, hostesses, business takings and the difficulty.
 = 키류와 마지마의 돈, CP, 아이템, 무기, 장비, 포켓 서킷 부품, 제작 재료, 호스티스, 사업 수입, 난이도입니다.

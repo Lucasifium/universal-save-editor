@@ -6859,9 +6859,6 @@ Counters the game keeps for this player (captures, dungeons, effigies). Level an
 Country
 = Pays
 
-Counts only; weapons and picto sit in the list at their owned count.
-= Quantités uniquement ; les armes et les pictos figurent dans la liste avec leur quantité possédée.
-
 Courage
 = Courage
 
@@ -7401,9 +7398,6 @@ Each stack of these the colony has on the map, with its position. A stack can't 
 
 Each upgrade level is its own entry.
 = Chaque niveau d'amélioration est une entrée à part.
-
-Each weapon you own and the level it has been upgraded to.
-= Chaque arme que vous possédez et le niveau auquel elle a été améliorée.
 
 Earned in all
 = Total gagné
@@ -13331,9 +13325,6 @@ Weaken minions
 
 Weapon elements (fusion materials you own)
 = Éléments d'arme (matériaux de fusion possédés)
-
-Weapon levels
-= Niveaux des armes
 
 Weapon parts
 = Pièces d'arme
@@ -40899,6 +40890,42 @@ Magic and abilities
 
 Learn all magic
 = Apprendre toute la magie
+
+Pictos
+= Pictos
+
+Hairstyles
+= Coiffures
+
+Get all pictos
+= Obtenir tous les pictos
+
+Adds every picto you don't have, at level 1.
+= Ajoute au niveau 1 tous les pictos qu'il vous manque.
+
+Learn all pictos you have
+= Apprendre tous vos pictos
+
+Marks the Lumina of each picto you have as learned.
+= Marque comme apprise la Lumina de chaque picto que vous avez.
+
+Pick a level for a picto you don't have to add it. A learned picto can be used as a Lumina by everyone.
+= Choisissez un niveau pour un picto que vous n'avez pas et il sera ajouté. Un picto appris peut servir de Lumina à tout le monde.
+
+Adds every weapon in the open tab that you don't have, at level 1.
+= Ajoute au niveau 1 toutes les armes de l'onglet ouvert qu'il vous manque.
+
+Pick a level for a weapon you don't have to add it. Weapons go up to level {0}.
+= Choisissez un niveau pour une arme que vous n'avez pas et elle sera ajoutée. Les armes vont jusqu'au niveau {0}.
+
+Only the ones you don't have yet are listed.
+= Seuls ceux qu'il vous manque sont listés.
+
+Get all outfits
+= Obtenir toutes les tenues
+
+Get all hairstyles
+= Obtenir toutes les coiffures
 
 Kiryu's and Majima's money, CP, items, weapons and gear, pocket circuit parts, crafting materials, hostesses, business takings and the difficulty.
 = Argent, CP, objets, armes et équipement de Kiryu et Majima, pièces de Pocket Circuit, matériaux de fabrication, hôtesses, recettes des commerces et difficulté.

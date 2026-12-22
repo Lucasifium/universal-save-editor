@@ -6861,9 +6861,6 @@ Counters the game keeps for this player (captures, dungeons, effigies). Level an
 Country
 = Land
 
-Counts only; weapons and picto sit in the list at their owned count.
-= Nur Anzahlen; Waffen und Pictos stehen in der Liste mit ihrer Besitzanzahl.
-
 Courage
 = Mut
 
@@ -7435,9 +7432,6 @@ Each stack of these the colony has on the map, with its position. A stack can't 
 
 Each upgrade level is its own entry.
 = Jede Upgrade-Stufe ist ein eigener Eintrag.
-
-Each weapon you own and the level it has been upgraded to.
-= Jede Ihrer Waffen und die Stufe, auf die sie verbessert wurde.
 
 Earned in all
 = Insgesamt verdient
@@ -13327,9 +13321,6 @@ Weaken minions
 
 Weapon elements (fusion materials you own)
 = Waffenelemente (Fusionsmaterialien im Besitz)
-
-Weapon levels
-= Waffenstufen
 
 Weapon parts
 = Waffenteile
@@ -40900,6 +40891,42 @@ Magic and abilities
 
 Learn all magic
 = Alle Zauber lernen
+
+Pictos
+= Pictos
+
+Hairstyles
+= Frisuren
+
+Get all pictos
+= Alle Pictos holen
+
+Adds every picto you don't have, at level 1.
+= Fügt jedes fehlende Picto auf Stufe 1 hinzu.
+
+Learn all pictos you have
+= Alle eigenen Pictos lernen
+
+Marks the Lumina of each picto you have as learned.
+= Markiert das Lumina jedes Pictos, das du hast, als erlernt.
+
+Pick a level for a picto you don't have to add it. A learned picto can be used as a Lumina by everyone.
+= Wähle eine Stufe für ein fehlendes Picto, um es hinzuzufügen. Ein erlerntes Picto können alle als Lumina nutzen.
+
+Adds every weapon in the open tab that you don't have, at level 1.
+= Fügt jede fehlende Waffe im offenen Tab auf Stufe 1 hinzu.
+
+Pick a level for a weapon you don't have to add it. Weapons go up to level {0}.
+= Wähle eine Stufe für eine fehlende Waffe, um sie hinzuzufügen. Waffen gehen bis Stufe {0}.
+
+Only the ones you don't have yet are listed.
+= Hier stehen nur die, die dir noch fehlen.
+
+Get all outfits
+= Alle Outfits holen
+
+Get all hairstyles
+= Alle Frisuren holen
 
 Kiryu's and Majima's money, CP, items, weapons and gear, pocket circuit parts, crafting materials, hostesses, business takings and the difficulty.
 = Kiryus und Majimas Geld, CP, Gegenstände, Waffen und Ausrüstung, Pocket-Circuit-Teile, Handwerksmaterialien, Hostessen, Geschäftseinnahmen und der Schwierigkeitsgrad.

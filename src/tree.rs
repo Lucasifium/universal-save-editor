@@ -270,6 +270,81 @@ impl Backend for Ruled {
     }
 }
 
+/// Things a file doesn't hold yet and can take (an item to add): each is a value of its own in
+/// the tree, numbered from 0 (see `TreeDoc::offer`).
+pub trait Additions: std::fmt::Debug + Send + Sync {
+    /// Is `v` right for value `n`?
+    fn check(&self, n: usize, v: &Value) -> Result<(), String>;
+    /// Puts the changed values into the file, which already has every other change.
+    fn write(&self, file: Vec<u8>, changes: &[(usize, Value)]) -> Result<Vec<u8>, String>;
+    /// Is `other` (the file read back) what `changes` should have made of `view`?
+    fn agrees(&self, view: &Value, changes: &[(usize, Value)], other: &Value) -> bool;
+}
+
+/// A format's own backend, plus things to add. Their leaves are numbered from `first`.
+#[derive(Debug)]
+struct Offers {
+    inner: Arc<dyn Backend>,
+    first: usize,
+    adds: Arc<dyn Additions>,
+}
+
+impl Offers {
+    /// The changes to the format's own values, and to the things to add.
+    fn split(&self, changes: &[(usize, Value)]) -> (Vec<(usize, Value)>, Vec<(usize, Value)>) {
+        let (own, new): (Vec<_>, Vec<_>) = changes.iter().cloned().partition(|c| c.0 < self.first);
+        (own, new.into_iter().map(|(l, v)| (l - self.first, v)).collect())
+    }
+}
+
+impl Backend for Offers {
+    fn write(&self, view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
+        let (own, new) = self.split(changes);
+        let file = self.inner.write(view, &own)?;
+        if new.is_empty() { Ok(file) } else { self.adds.write(file, &new) }
+    }
+    fn normalize(&self, leaf: usize, v: Value) -> Value {
+        if leaf < self.first { self.inner.normalize(leaf, v) } else { v }
+    }
+    fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
+        if leaf < self.first { self.inner.check(leaf, v) } else { self.adds.check(leaf - self.first, v) }
+    }
+    fn check_with(&self, leaf: usize, v: &Value, view: &Value) -> Result<(), String> {
+        if leaf < self.first { self.inner.check_with(leaf, v, view) } else { self.adds.check(leaf - self.first, v) }
+    }
+    fn refuses(&self, leaf: usize, v: &Value, view: &Value) -> Option<String> {
+        (leaf < self.first).then(|| self.inner.refuses(leaf, v, view)).flatten()
+    }
+    fn linked(&self, leaf: usize) -> usize {
+        if leaf < self.first { self.inner.linked(leaf) } else { 0 }
+    }
+    fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {
+        if leaf < self.first { self.inner.derived(leaf, view) } else { vec![] }
+    }
+    fn choices(&self, leaf: usize, view: &Value) -> Option<Arc<Vec<String>>> {
+        (leaf < self.first).then(|| self.inner.choices(leaf, view)).flatten()
+    }
+    fn reshapes(&self, leaf: usize) -> bool {
+        leaf >= self.first || self.inner.reshapes(leaf)
+    }
+    fn offers(&self, leaf: usize) -> bool {
+        leaf < self.first && self.inner.offers(leaf)
+    }
+    fn agrees(&self, view: &Value, changes: &[(usize, Value)], other: &Value) -> Option<bool> {
+        let (own, new) = self.split(changes);
+        if new.is_empty() { self.inner.agrees(view, &own, other) } else { Some(self.adds.agrees(view, &new, other)) }
+    }
+    fn attachment(&self) -> Option<Arc<dyn std::any::Any + Send + Sync>> {
+        self.inner.attachment()
+    }
+    fn read_only_reason(&self, view: &Value, ptr: &str) -> Option<String> {
+        self.inner.read_only_reason(view, ptr)
+    }
+    fn clone_box(&self) -> Box<dyn Backend> {
+        Box::new(Offers { inner: self.inner.clone(), first: self.first, adds: self.adds.clone() })
+    }
+}
+
 /// A value tree that copies share until one of them is changed: the first change copies the
 /// tree. A document is kept three times over (as shown, as read, and as saved last), and the
 /// tree of a big save is hundreds of megabytes.
@@ -493,6 +568,22 @@ impl TreeDoc {
     pub fn rule(&mut self, rules: Arc<dyn Rules>) {
         let pointers = Arc::new(self.editable.iter().map(|(p, l)| (l, p)).collect());
         self.backend = Arc::new(Ruled { inner: self.backend.clone(), pointers, rules });
+    }
+
+    /// Adds top-level `groups` of things the file can take. `pointers` lists their values in the
+    /// order `adds` numbers them.
+    pub fn offer(&mut self, groups: Map<String, Value>, pointers: Vec<String>, adds: Arc<dyn Additions>) {
+        let first = self.editable.nodes().map(|(_, l)| l + 1).max().unwrap_or(0);
+        if let Value::Object(m) = &mut *self.view {
+            m.extend(groups);
+        }
+        self.original = self.view.clone();
+        for (i, p) in pointers.into_iter().enumerate() {
+            self.editable.insert(p, first + i);
+        }
+        self.backend = Arc::new(Offers { inner: self.backend.clone(), first, adds });
+        self.aliases = Default::default();
+        self.ranges = Default::default();
     }
 
     /// Hands `extra` to the game screen as `attachment()` (data it draws from that isn't in
