@@ -1,0 +1,27 @@
+name = "Aragami 2"
+tab = "Shadow"
+accent = [120, 60, 190]
+kind = ".NET BinaryFormatter (PlatformManager)"
+markers = ["/iCurrencySlot0", "/iExperienceSlot0", "/iMusicVol"]
+subtitle = 'Aragami2.lin from AppData\LocalLow\Lince Works\Aragami 2. Money and experience of every save slot. Close the game first.'
+
+[[sections]]
+title = "Save slot 1"
+rows = [
+    ["Money", "/iCurrencySlot0"],
+    ["Experience", "/iExperienceSlot0"],
+]
+
+[[sections]]
+title = "Save slot 2"
+rows = [
+    ["Money", "/iCurrencySlot1"],
+    ["Experience", "/iExperienceSlot1"],
+]
+
+[[sections]]
+title = "Save slot 3"
+rows = [
+    ["Money", "/iCurrencySlot2"],
+    ["Experience", "/iExperienceSlot2"],
+]

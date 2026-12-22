@@ -1,0 +1,39 @@
+name = "Battle Princess Madelyn"
+tab = "Madelyn"
+accent = [210, 90, 160]
+kind = ".NET BinaryFormatter (SaveGame)"
+markers = ["/numerics/Coins", "/numerics/ArmorShards", "/numerics/DogeMP"]
+subtitle = '''savegame.bpm from AppData\LocalLow\Causal Bit Games Inc_\Battle Princess Madelyn\BattlePrincessMadelyn. Coins, health, score, shards, upgrade levels and Fritzy's magic. Close the game first.'''
+tiles = [
+    ["Coins", "/numerics/Coins"],
+    ["Health", "/numerics/HP"],
+    ["Score", "/numerics/Score"],
+]
+
+[[sections]]
+title = "Shards"
+rows = [
+    ["Armor shards", "/numerics/ArmorShards"],
+    ["Weapon shards", "/numerics/WeaponShards"],
+]
+
+[[sections]]
+title = "Upgrades"
+rows = [
+    ["Armor", "/numerics/ArmorUpgradeLvl"],
+    ["Weapon", "/numerics/WeaponUpgradeLvl"],
+]
+
+[[sections]]
+title = "Fritzy"
+rows = [
+    ["Magic", "/numerics/DogeMP"],
+    ["Maximum magic", "/numerics/DogeMaxMP"],
+]
+
+[[sections]]
+title = "Totals"
+rows = [
+    ["Coins collected", "/numerics/TotalCoins"],
+    ["Enemies killed", "/numerics/TotalKills"],
+]

@@ -1,0 +1,52 @@
+name = "Knights of Braveland"
+tab = "Camp"
+accent = [80, 130, 210]
+markers = ["/fame", "/crystal", "/startingBonus", "/heroes"]
+subtitle = 'game_data.json from AppData\LocalLow\Tortuga Team\Knights. Fame, crystals, the gear levels of every hero and the starting bonuses. Close the game first.'
+tiles = [
+    ["Fame", "/fame"],
+    ["Crystals", "/crystal"],
+]
+
+[[tables]]
+title = "Heroes"
+path = "/heroes"
+cols = [
+    ["Weapon level", "/weaponLevel"],
+    ["Armor level", "/armorLevel"],
+    ["Gadget level", "/gadgetLevel"],
+    ["Hat level", "/hatLevel"],
+]
+
+[[tables]]
+title = "Starting bonuses"
+path = "/startingBonus"
+cols = [
+    ["Level", "/level"],
+]
+names = [
+    ["AdventureChest", "Adventure chest"],
+    ["ArmorSpeed", "Armor speed"],
+    ["CoinsFromChest", "Coins from chest"],
+    ["DamageGadget", "Damage gadget"],
+    ["DamageWeapon", "Damage weapon"],
+    ["ElixirDmgUpgrade", "Elixir dmg upgrade"],
+    ["ElixirFromChest", "Elixir from chest"],
+    ["ElixirHealUpgrade", "Elixir heal upgrade"],
+    ["ElixirTalentBonus", "Elixir talent bonus"],
+    ["EnergyRestoreBonus", "Energy restore bonus"],
+    ["FoodFromChest", "Food from chest"],
+    ["HealthBonus", "Health bonus"],
+    ["HealthForMove", "Health for move"],
+    ["MageCauldron", "Mage cauldron"],
+    ["MaterialConversion", "Material conversion"],
+    ["MaterialForBoss", "Material for boss"],
+    ["Resurrection", "Resurrection"],
+    ["ShopExtraLot", "Shop extra lot"],
+    ["ShopSale", "Shop sale"],
+    ["SmithSet", "Smith set"],
+    ["SmithSetUpgrade", "Smith set upgrade"],
+    ["StartEquip", "Start equip"],
+    ["StartFoodBonus", "Start food bonus"],
+    ["ToolsDrop", "Tools drop"],
+]

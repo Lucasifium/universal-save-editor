@@ -6,7 +6,8 @@
 //! field positions inside a slot were matched value by value against a decoded slot.
 
 use super::fields::{Builder, Checksum, Kind};
-use super::ff9_tables::ITEMS;
+use super::ff9_tables::{ABILITIES, ITEMS};
+use std::sync::Arc;
 use crate::tree::TreeDoc;
 use aes::cipher::{block_padding::Pkcs7, BlockDecryptMut, BlockEncryptMut, KeyIvInit};
 
@@ -93,6 +94,12 @@ const FIRST_NAME: usize = 5808;
 const MEMBER: usize = 244;
 /// 256 inventory entries of two bytes each: the count, then the item id.
 const INVENTORY: usize = 5239;
+/// Pumice Piece, Pumice and Dark Matter: each brings a summon the story hides, so they aren't offered.
+const HIDDEN: [usize; 3] = [210, 211, 250];
+/// From a member's name: which ability list they use (0 to 7 for the main eight) and the 48
+/// AP counts of that list. A learned ability holds exactly the AP it takes.
+const ABILITY_LIST: isize = -15;
+const AP: usize = 128;
 /// 16-bit totals kept for the whole party (escapes is unsigned, the others signed).
 const RECORDS: [(usize, &str); 6] =
     [(5233, "Frogs caught"), (5229, "Dragons defeated"), (5231, "Escapes"), (5227, "Card games won"), (5225, "Card games lost"), (5223, "Card games drawn")];
@@ -127,6 +134,13 @@ pub fn parse(plain: &[u8]) -> Result<TreeDoc, String> {
             let name = if seen.insert(id) { ITEMS[id].to_string() } else { format!("{} ({})", ITEMS[id], k + 1) };
             b.ranged(&[sl, "Items", &name], at, Kind::U8, 1, 99);
         }
+        // What isn't carried yet, as long as there is room for one of each.
+        let missing = |id: &usize| !seen.contains(id) && !HIDDEN.contains(id);
+        if (0..256).filter(|k| plain[s + INVENTORY + 2 * k] == 0).count() >= (0..ITEMS.len()).filter(missing).count() {
+            for id in (0..ITEMS.len()).filter(missing) {
+                b.count(&[sl, "Items", ITEMS[id]], 0, 0, 99, format!("{s}|{id}"));
+            }
+        }
         for m in 0..9 {
             let r = s + FIRST_NAME + m * MEMBER;
             let name: String = plain[r..r + 12].iter().take_while(|&&c| c != 0).map(|&c| c as char).collect();
@@ -147,14 +161,32 @@ pub fn parse(plain: &[u8]) -> Result<TreeDoc, String> {
             f("Strength", -51, Kind::U8, 1, 99);
             f("Magic", -52, Kind::U8, 1, 99);
             f("Spirit", -50, Kind::U8, 1, 50);
+            let list = ABILITIES.get(plain[(r as isize + ABILITY_LIST) as usize] as usize).copied().unwrap_or(&[]);
+            for (i, (cost, name)) in list.iter().enumerate() {
+                let at = r + AP + i;
+                b.ranged(&[sl, "Abilities", who, name], at, Kind::U8, 0, i64::from(plain[at].max(*cost)));
+            }
         }
     }
     if used == 0 {
         return Err("no saved games in this file".into());
     }
-    Ok(b.finish("Final Fantasy IX save", Checksum::None).with_note(
-        crate::i18n::tx("Gil, items, party records and each character's level, experience, HP/MP and base stats, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game."),
+    Ok(b.finish_with("Final Fantasy IX save", Checksum::None, Some(add_items)).with_note(
+        crate::i18n::tx("Gil, items, party records and each character's level, experience, HP/MP, base stats and abilities, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game."),
     ))
+}
+
+/// Puts each new item in the first empty place of its saved game's inventory.
+fn add_items(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
+    for (tag, value) in chosen {
+        let (s, id) = tag.split_once('|').and_then(|(s, id)| Some((s.parse::<usize>().ok()?, id.parse::<u8>().ok()?))).ok_or("unknown item")?;
+        let n: u8 = value.parse().map_err(|_| "not a number")?;
+        if n > 0 {
+            let at = (0..256).map(|k| s + INVENTORY + 2 * k).find(|at| d[*at] == 0).ok_or("The inventory is full.")?;
+            d[at..at + 2].copy_from_slice(&[n, id]);
+        }
+    }
+    Ok(())
 }
 
 #[cfg(test)]
@@ -183,12 +215,20 @@ mod tests {
         assert_eq!(doc.view.pointer("/Slot 1 file 2/Gil").unwrap(), 1234);
         assert_eq!(doc.view.pointer("/Slot 1 file 2/Party/Zidane/Level").unwrap(), 12);
         let items = doc.view.pointer("/Slot 1 file 2/Items").unwrap().as_object().unwrap();
-        assert_eq!(items.len(), 1, "the empty-slot id is not an item");
+        assert_eq!(items.values().filter(|v| **v != 0).count(), 1, "the empty-slot id is not an item");
+        assert!(!items.contains_key("Dark Matter"));
         assert_eq!(items[ITEMS[237]], 12);
         doc.set("/Slot 1 file 2/Gil", serde_json::Value::from(99999)).unwrap();
         doc.set(&format!("/Slot 1 file 2/Items/{}", ITEMS[237]), serde_json::Value::from(50)).unwrap();
         doc.set("/Slot 1 file 2/Records/Frogs caught", serde_json::Value::from(99)).unwrap();
+        doc.set("/Slot 1 file 2/Items/Ribbon", serde_json::Value::from(2)).unwrap();
+        doc.set("/Slot 1 file 2/Items/Ore", serde_json::Value::from(3)).unwrap();
+        assert!(doc.set("/Slot 1 file 2/Abilities/Zidane/Flee", serde_json::Value::from(41)).is_err());
+        doc.set("/Slot 1 file 2/Abilities/Zidane/Bandit", serde_json::Value::from(40)).unwrap();
         let out = doc.to_bytes().unwrap();
+        assert_eq!(out[s + INVENTORY + 4..s + INVENTORY + 8], [2, 221, 3, 254]);
+        assert_eq!(out[s + FIRST_NAME + AP + 47], 40);
+        assert_eq!(*parse(&out).unwrap().view, *doc.view);
         assert_eq!(u32::from_le_bytes(out[s + GIL..s + GIL + 4].try_into().unwrap()), 99999);
         assert_eq!(out[s + INVENTORY..s + INVENTORY + 4], [50, 237, 3, 255]);
         assert_eq!(i16::from_le_bytes([out[s + 5233], out[s + 5234]]), 99);
@@ -201,7 +241,39 @@ mod tests {
         let d = std::fs::read(std::env::var("SAVE_EDITOR_FF9").unwrap()).unwrap();
         let plain = decrypt(&d).expect("decrypt");
         assert_eq!(encrypt(&plain).unwrap(), d, "re-encrypting changes nothing");
-        let doc = parse(&plain).unwrap();
+        let mut doc = parse(&plain).unwrap();
+        for (slot, v) in doc.view.as_object().unwrap().clone() {
+            for name in v["Items"].as_object().unwrap().keys() {
+                doc.set(&format!("/{slot}/Items/{name}"), 99.into()).unwrap();
+            }
+            let (mut n, mut full, mut over) = (0, 0, 0);
+            for (who, list) in v["Abilities"].as_object().unwrap() {
+                for (name, ap) in list.as_object().unwrap() {
+                    let cost = ABILITIES.iter().flat_map(|l| l.iter()).any(|a| a.1 == name && ap.as_u64() == Some(a.0.into()));
+                    let p = format!("/{slot}/Abilities/{who}/{}", crate::json_view::pointer_escape(name));
+                    let top = doc.range(&p).unwrap().1.as_u64().unwrap();
+                    n += 1;
+                    full += usize::from(ap.as_u64() == Some(top));
+                    over += usize::from(ap.as_u64() == Some(top) && !cost);
+                    doc.set(&p, top.into()).unwrap();
+                }
+            }
+            println!("{slot}: {n} abilities, {full} learned, {over} over the cost");
+        }
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(*parse(&out).unwrap().view, *doc.view);
+        if let Ok(to) = std::env::var("USE_FF9_OUT") {
+            std::fs::write(to, encrypt(&out).unwrap()).unwrap();
+        }
+        // Every place of the file used: how long a full one takes to open.
+        let mut every = plain.clone();
+        let slots_at = META.0 + 150 * PREVIEW.0;
+        for i in 1..151 {
+            every.copy_within(slots_at..slots_at + SLOT.0, slots_at + i * SLOT.0);
+        }
+        let t = std::time::Instant::now();
+        parse(&every).unwrap();
+        println!("a full file opens in {:?}", t.elapsed());
         println!("{}", serde_json::to_string_pretty(&doc.view).unwrap().chars().take(1500).collect::<String>());
     }
 }

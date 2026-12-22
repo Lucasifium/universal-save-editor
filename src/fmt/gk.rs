@@ -18,6 +18,8 @@ use std::collections::HashMap;
 use std::sync::OnceLock;
 
 pub const KIND: &str = "Graveyard Keeper save";
+/// Punch Club 2 (same developer) keeps its game in the same layout, under names of its own.
+pub const KIND_PC2: &str = "Punch Club 2 save";
 const HEADER: usize = 80;
 
 fn names() -> &'static HashMap<i32, &'static str> {
@@ -229,7 +231,10 @@ impl<'a> Reader<'a> {
                 if n < 0 || n as usize > self.d.len() {
                     return Err("Bad list length".into());
                 }
-                let mut v = Vec::with_capacity(n as usize);
+                if depth > 200 {
+                    return Err("Nested too deep".into());
+                }
+                let mut v = Vec::with_capacity((n as usize).min(1024));
                 for _ in 0..n {
                     v.push(self.value(depth + 1)?);
                 }
@@ -551,7 +556,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut edit = HashMap::new();
     let view = build(&p.root, "", &p, &mut edit);
     let backend = GkBackend { head: d[..HEADER].to_vec(), root: p.root, leaves: p.leaves, types: p.types, table: p.table };
-    Ok(TreeDoc::new(view, edit, KIND, Box::new(backend)))
+    let kind = if view.pointer("/playerData/gameRes").is_some() { KIND_PC2 } else { KIND };
+    Ok(TreeDoc::new(view, edit, kind, Box::new(backend)))
 }
 
 #[cfg(test)]

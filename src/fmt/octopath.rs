@@ -37,7 +37,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let first = ptr(&doc.view, "", "PlayerBackpack").and_then(|p| doc.view.pointer(&p)?.as_object().map(|m| m.keys().any(|k| bare(k) != k))).unwrap_or(false);
     doc.kind_name = (if first { OT1 } else { OT2 }).into();
     // A count already above the limit (edited elsewhere) stays free, so it can be put back.
-    let counts: Vec<String> = held(&doc.view, &doc.kind_name).into_iter().filter(|h| h.have <= STACK).map(|h| h.count).collect();
+    let mut counts: Vec<String> = held(&doc.view, &doc.kind_name).into_iter().filter(|h| h.have <= STACK).map(|h| h.count).collect();
+    // The empty places too, for what gets added there.
+    counts.extend(bag(&doc.view).into_iter().filter(|(_, id, _, n)| *id == 0 && *n == 0).map(|(_, _, count, _)| count));
     doc.limit(&counts, 1, STACK);
     Ok(doc)
 }
@@ -63,18 +65,61 @@ pub struct Held {
 /// The stacks of known items in the bag, story items left out, in the save's order.
 pub fn held(root: &Value, kind_name: &str) -> Vec<Held> {
     let table: &[(i32, u8, &str)] = if kind_name == OT1 { &super::octopath_items::OT1_ITEMS } else { &super::octopath_items::OT2_ITEMS };
+    bag(root)
+        .into_iter()
+        .filter_map(|(_, id, count, have)| {
+            let at = table.binary_search_by_key(&id, |e| i64::from(e.0)).ok()?;
+            let (_, kind, name) = table[at];
+            (have > 0 && !STORY.contains(&kind)).then_some(Held { count, have, kind, name })
+        })
+        .collect()
+}
+
+/// Consumables that are only ever used up. The rest of that kind are odds and ends which side
+/// stories may ask for, so they aren't offered.
+fn usable(first: bool, id: i32) -> bool {
+    if first {
+        (1..90).contains(&id)
+    } else {
+        (1904..=1980).contains(&id) || (11056..=11081).contains(&id) || (11464..=11468).contains(&id) || (11478..=11485).contains(&id)
+    }
+}
+
+/// What the bag can take and doesn't hold yet: usable items, gear and ingredients, by name.
+pub fn addable(root: &Value, kind_name: &str) -> Vec<(i64, &'static str)> {
+    let first = kind_name == OT1;
+    let table: &[(i32, u8, &str)] = if first { &super::octopath_items::OT1_ITEMS } else { &super::octopath_items::OT2_ITEMS };
+    let have: std::collections::HashSet<i64> = bag(root).into_iter().map(|(_, id, _, _)| id).collect();
+    let mut v: Vec<(i64, &str)> = table
+        .iter()
+        .filter(|(id, kind, _)| if *kind == 0 { usable(first, *id) } else { !STORY.contains(kind) })
+        .map(|(id, _, name)| (i64::from(*id), *name))
+        .filter(|(id, _)| !have.contains(id))
+        .collect();
+    v.sort_by_key(|e| e.1);
+    // Two pieces that share a name: the first one stands for both.
+    v.dedup_by_key(|e| e.1);
+    v
+}
+
+/// The first empty place of the bag: the pointers of its item id and count.
+pub fn free_place(root: &Value) -> Option<(String, String)> {
+    bag(root).into_iter().find(|(_, id, _, n)| *id == 0 && *n == 0).map(|(at, _, count, _)| (at, count))
+}
+
+/// Every place of the bag: (pointer of the item id, the id, pointer of the count, the count).
+fn bag(root: &Value) -> Vec<(String, i64, String, i64)> {
     let Some(list) = ptr(root, "", "PlayerBackpack").and_then(|b| ptr(root, &b, "ItemList")) else { return vec![] };
     let n = root.pointer(&list).and_then(Value::as_array).map_or(0, Vec::len);
     (0..n)
         .filter_map(|i| {
             let entry = format!("{list}/{i}");
             // `ItemID` in the first game, `ItemId` in the second.
-            let id = ptr(root, &entry, "ItemID").or_else(|| ptr(root, &entry, "ItemId")).and_then(|p| root.pointer(&p)?.as_i64())?;
+            let at = ptr(root, &entry, "ItemID").or_else(|| ptr(root, &entry, "ItemId"))?;
+            let id = root.pointer(&at)?.as_i64()?;
             let count = ptr(root, &entry, "Num")?;
             let have = root.pointer(&count)?.as_i64()?;
-            let at = table.binary_search_by_key(&id, |e| i64::from(e.0)).ok()?;
-            let (_, kind, name) = table[at];
-            (have > 0 && !STORY.contains(&kind)).then_some(Held { count, have, kind, name })
+            Some((at, id, count, have))
         })
         .collect()
 }
@@ -150,7 +195,7 @@ pub const SLOTS: [(&str, &str, u8); 11] = {
         ("Dagger", tx("Dagger"), 3),
         ("Axe", tx("Axe"), 4),
         ("Bow", tx("Bow"), 5),
-        ("Rod", tx("Staff"), 6),
+        ("Rod", tx("Staves"), 6),
         ("Shield", tx("Shield"), 7),
         ("Head", tx("Head"), 8),
         ("Body", tx("Body"), 9),
@@ -349,6 +394,29 @@ mod tests {
             doc.set(&count, Value::from(99)).unwrap();
             let again = parse(&doc.to_bytes().unwrap()).unwrap();
             assert_eq!(again.view.pointer(&count), Some(&Value::from(99)));
+        }
+    }
+
+    #[test]
+    fn adds_an_item_to_the_first_empty_place() {
+        for first in [false, true] {
+            let mut doc = parse(&sample(first)).unwrap();
+            let kind = doc.kind_name.clone();
+            let more = addable(&doc.view, &kind);
+            // Neither what is held nor story items are offered.
+            let not = if first { [1, 2500, 332] } else { [1904, 10569, 302] };
+            assert!(more.iter().all(|(id, _)| !not.contains(id)));
+            let (id, name) = *more.iter().find(|m| m.1 == "Olive of Life").unwrap();
+            let (at, count) = free_place(&doc.view).unwrap();
+            assert!(at.contains("/3/"), "{at}");
+            doc.set(&at, Value::from(id)).unwrap();
+            doc.set(&count, Value::from(1)).unwrap();
+            assert!(doc.set(&count, Value::from(100)).is_err());
+            let again = parse(&doc.to_bytes().unwrap()).unwrap();
+            let bag = held(&again.view, &kind);
+            assert_eq!((bag.len(), bag[2].name, bag[2].have), (3, name, 1));
+            assert_eq!(addable(&again.view, &kind).len() + 1, more.len());
+            assert!(free_place(&again.view).is_none(), "the bag is full");
         }
     }
 
@@ -556,6 +624,20 @@ mod tests {
                     assert!(v == 0 || have.contains(&v), "{path}: {id} support {v} not learned");
                 }
             }
+            // Fill the bag with everything it can take; the places are used in order.
+            let mut full = parse(&d).unwrap();
+            let more = addable(&full.view, &kind);
+            let had = held(&full.view, &kind).len();
+            for (id, _) in &more {
+                let (at, count) = free_place(&full.view).unwrap();
+                full.set(&at, Value::from(*id)).unwrap();
+                full.set(&count, Value::from(99)).unwrap();
+            }
+            let out = full.to_bytes().unwrap();
+            let again = parse(&out).unwrap();
+            assert_eq!(again.view, full.view);
+            assert_eq!(held(&again.view, &kind).len(), had + more.len());
+            println!("   {had} items held, {} added", more.len());
             let mut doc = parse(&d).unwrap();
             let p = &ms[0].0;
             let body = slots(&before, p).into_iter().find(|s| s.kind == 9).unwrap();

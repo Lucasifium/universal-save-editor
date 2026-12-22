@@ -1,0 +1,27 @@
+name = "Death's Door"
+tab = "Crow"
+accent = [120, 140, 170]
+kind = ".NET BinaryFormatter (GameSave+GameSaveData)"
+markers = ["/intKeys/=?id=currency/value", "/boolKeys"]
+subtitle = 'Save_slot1.sav (2, 3) from AppData\LocalLow\Acid Nerve\DeathsDoor\SAVEDATA. Soul energy, the four stats, life seeds and shrine shards. Close the game first.'
+tiles = [
+    ["Soul energy", "/intKeys/=?id=currency/value"],
+    ["Life seeds", "/intKeys/=?id=seed/value"],
+]
+
+[[sections]]
+title = "Stats"
+rows = [
+    ["Strength", "/intKeys/=?id=stat_melee/value"],
+    ["Dexterity", "/intKeys/=?id=stat_dexterity/value"],
+    ["Haste", "/intKeys/=?id=stat_haste/value"],
+    ["Magic", "/intKeys/=?id=stat_magic/value"],
+]
+
+[[sections]]
+title = "Collected"
+rows = [
+    ["Life seeds", "/intKeys/=?id=seed/value"],
+    ["Vitality shards not used yet", "/intKeys/=?id=heart_shard/value"],
+    ["Magic shards not used yet", "/intKeys/=?id=arrow_shard/value"],
+]

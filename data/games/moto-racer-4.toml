@@ -1,0 +1,51 @@
+name = "Moto Racer 4"
+tab = "Riders"
+accent = [230, 160, 40]
+kind = "Unreal Engine save (BP_DefaultProfile_C)"
+markers = ["/Riders", "/Challenges", "/Paddock"]
+subtitle = 'Game_0.sav (one file per slot) from AppData\Local\MR4\Saved\SaveGames. The bike upgrades of every rider and challenge stars. Close the game first.'
+
+[[tables]]
+title = "Riders"
+path = "/Riders"
+cols = [
+    ["Locked", "/Locked"],
+]
+
+[[tables]]
+title = "Street bikes"
+path = "/Riders"
+cols = [
+    ["Speed", "/GpBike/UpgradeSpeed"],
+    ["Acceleration", "/GpBike/UpgradeAcceleration"],
+    ["Weight", "/GpBike/UpgradeWeight"],
+    ["Turbo", "/GpBike/UpgradeTurbo"],
+]
+
+[[tables]]
+title = "Dirt bikes"
+path = "/Riders"
+cols = [
+    ["Speed", "/CrossBike/UpgradeSpeed"],
+    ["Acceleration", "/CrossBike/UpgradeAcceleration"],
+    ["Weight", "/CrossBike/UpgradeWeight"],
+    ["Turbo", "/CrossBike/UpgradeTurbo"],
+]
+
+[[tables]]
+title = "Quads"
+path = "/Riders"
+cols = [
+    ["Speed", "/QuadBike/UpgradeSpeed"],
+    ["Acceleration", "/QuadBike/UpgradeAcceleration"],
+    ["Weight", "/QuadBike/UpgradeWeight"],
+    ["Turbo", "/QuadBike/UpgradeTurbo"],
+]
+
+[[tables]]
+title = "Challenges"
+path = "/Challenges"
+name = ["/ID"]
+cols = [
+    ["Stars", "/Stars"],
+]

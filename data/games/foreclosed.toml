@@ -1,0 +1,11 @@
+name = "Foreclosed"
+tab = "Evan"
+accent = [220, 40, 120]
+kind = ".NET BinaryFormatter (GameState)"
+markers = ["/playerProgressionData/availableUpgradePts", "/playerProgressionData/currentLevel"]
+subtitle = 'autosave.sav from AppData\LocalLow\Antab Studio\Foreclosed. Upgrade points, level and progress to the next level. Close the game first.'
+tiles = [
+    ["Upgrade points", "/playerProgressionData/availableUpgradePts"],
+    ["Level", "/playerProgressionData/currentLevel"],
+    ["Progress to the next level (%)", "/playerProgressionData/levelProgressionPercentage"],
+]
