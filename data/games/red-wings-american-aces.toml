@@ -1,0 +1,68 @@
+name = "Red Wings: American Aces"
+tab = "Progress"
+accent = [190, 60, 50]
+kind = ".NET BinaryFormatter (SaveDatabase)"
+markers = ["/Currency_SinglePlayer", "/AmericaMissionStats_SP", "/Planes_LockStatus"]
+subtitle = 'MySaveData.save from AppData\LocalLow\All in! Games\Red Wings_ American Aces. Skill stars, skills, planes and solo missions. Close the game first.'
+tiles = [["Stars to spend", "/Currency_SinglePlayer"]]
+
+[[sections]]
+title = "Stars to spend"
+rows = [
+    ["Solo", "/Currency_SinglePlayer"],
+    ["Co-op", "/Currency_MultiPlayer"],
+    ["Local battle, solo", "/Currency_SinglePlayer_LocalGame"],
+    ["Local battle, two players", "/Currency_MultiPlayer_LocalGame"],
+    ["Online", "/Currency_Online"],
+]
+
+[[tables]]
+title = "Planes"
+path = "/Planes_LockStatus"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Skills (solo)"
+path = "/SkillsStatuses_SP"
+name = []
+cols = [["Unlocked", "/Unlocked"], ["Active", "/Active"]]
+
+[[tables]]
+title = "Skills (co-op)"
+path = "/SkillsStatuses_MP"
+name = []
+cols = [["Unlocked", "/Unlocked"], ["Active", "/Active"]]
+
+[[tables]]
+title = "American missions"
+path = "/AmericaMissionStats_SP"
+name = []
+cols = [
+    ["Finished", "/Completed"],
+    ["Stars", "/amountOfUnlockedStars"],
+    ["Best score", "/totalScore"],
+    ["Seconds", "/completionTime"],
+]
+
+[[tables]]
+title = "Triple Alliance missions"
+path = "/AllianceMissionStats_SP"
+name = []
+cols = [
+    ["Finished", "/Completed"],
+    ["Stars", "/amountOfUnlockedStars"],
+    ["Best score", "/totalScore"],
+    ["Seconds", "/completionTime"],
+]
+
+[[tables]]
+title = "Triple Entente missions"
+path = "/EntenteMissionStats_SP"
+name = []
+cols = [
+    ["Finished", "/Completed"],
+    ["Stars", "/amountOfUnlockedStars"],
+    ["Best score", "/totalScore"],
+    ["Seconds", "/completionTime"],
+]

@@ -1,0 +1,71 @@
+name = "Zombotron"
+tab = "Player"
+accent = [200, 150, 60]
+kind = "Zombotron save"
+markers = ["/SaveSlot0/Vitality"]
+subtitle = '''SaveData.zsav from AppData\LocalLow\AntKarlovGames\Zombotron\Saves. Level, experience, stats, coins and ammo for each save slot. Close the game first.'''
+
+[[sections]]
+title = "Save slot 1"
+rows = [
+    ["Level", "/SaveSlot0/Level"],
+    ["Experience", "/SaveSlot0/Experience"],
+    ["Points to spend", "/SaveSlot0/Points to spend"],
+    ["Strength", "/SaveSlot0/Strength"],
+    ["Dexterity", "/SaveSlot0/Dexterity"],
+    ["Vitality", "/SaveSlot0/Vitality"],
+]
+
+[[sections]]
+title = "Save slot 2"
+rows = [
+    ["Level", "/SaveSlot1/Level"],
+    ["Experience", "/SaveSlot1/Experience"],
+    ["Points to spend", "/SaveSlot1/Points to spend"],
+    ["Strength", "/SaveSlot1/Strength"],
+    ["Dexterity", "/SaveSlot1/Dexterity"],
+    ["Vitality", "/SaveSlot1/Vitality"],
+]
+
+[[sections]]
+title = "Save slot 3"
+rows = [
+    ["Level", "/SaveSlot2/Level"],
+    ["Experience", "/SaveSlot2/Experience"],
+    ["Points to spend", "/SaveSlot2/Points to spend"],
+    ["Strength", "/SaveSlot2/Strength"],
+    ["Dexterity", "/SaveSlot2/Dexterity"],
+    ["Vitality", "/SaveSlot2/Vitality"],
+]
+
+[[lists]]
+title = "Backpack"
+path = "/SaveSlot0/Backpack"
+shape = "array"
+id_key = "Item"
+qty_keys = ["Amount"]
+names = [
+    ["CannedFoods", "Canned food"],
+    ["CopperCoin", "Copper coins"],
+    ["EffortlessGrenade", "Grenades"],
+    ["FoodTube", "Food tube"],
+    ["PistolAmmo", "Pistol ammo"],
+    ["SilverCoin", "Silver coins"],
+    ["SubmachineGunAmmo", "Submachine gun ammo"],
+]
+
+[[lists]]
+title = "Backpack, save slot 2"
+path = "/SaveSlot1/Backpack"
+shape = "array"
+id_key = "Item"
+qty_keys = ["Amount"]
+names_from = "Backpack"
+
+[[lists]]
+title = "Backpack, save slot 3"
+path = "/SaveSlot2/Backpack"
+shape = "array"
+id_key = "Item"
+qty_keys = ["Amount"]
+names_from = "Backpack"

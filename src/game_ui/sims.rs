@@ -90,10 +90,16 @@ pub fn show4(ui: &mut Ui, cx: &mut GameCtx) {
             })
             .collect()
     };
-    let skills = group(cx, "Skills");
+    // Level 0: a skill the Sim doesn't have yet.
+    let (skills, new): (Vec<_>, Vec<_>) = group(cx, "Skills").into_iter().partition(|(_, p)| cx.int(p) != Some(0));
     let can = skills.iter().any(|(k, p)| cx.int(p).is_some_and(|v| v < crate::fmt::sims4::skill_max(k) as i64));
     if super::quick_action(ui, "Max every skill", "Sets every listed skill of this household's Sims to its highest level.", can, "Every listed skill is already at its highest level.") {
         for (k, p) in &skills {
+            cx.set(p, Value::from(crate::fmt::sims4::skill_max(k)));
+        }
+    }
+    if super::quick_action(ui, tr("Learn every skill"), tr("Teaches this household's teens and grown-ups every listed skill they don't have, at its highest level. The packs a skill belongs to must be installed."), !new.is_empty(), tr("Every listed skill is already learned.")) {
+        for (k, p) in &new {
             cx.set(p, Value::from(crate::fmt::sims4::skill_max(k)));
         }
     }
@@ -144,10 +150,14 @@ pub fn show4(ui: &mut Ui, cx: &mut GameCtx) {
             }
             for (g, title) in [("Job level", tr("Job level")), ("Needs", tr("Needs")), ("Skills", tr("Skills"))] {
                 let rows: Vec<(String, String)> = keys(cx, &format!("{s}/{g}")).into_iter().map(|k| (k.clone(), format!("{s}/{g}/{}", pointer_escape(&k)))).collect();
+                let (rows, new): (Vec<_>, Vec<_>) = rows.into_iter().partition(|(_, p)| g != "Skills" || cx.int(p) != Some(0));
                 if !rows.is_empty() {
                     ui.add_space(4.0);
                     ui.strong(title); // i18n-ok: a name or value from the save, or already translated
                     value_rows(ui, cx, &format!("sims4_{t}_{n}_{g}"), &rows);
+                }
+                if !new.is_empty() {
+                    teach(ui, cx, &format!("sims4_{t}_{n}_teach"), new);
                 }
             }
             if let Some(o) = cx.text(&format!("{s}/Other skills")) {
@@ -158,6 +168,26 @@ pub fn show4(ui: &mut Ui, cx: &mut GameCtx) {
         });
     }
     ui.weak(tr("Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. A job's level stays on the career's current track or branch, and gives no promotion rewards. Skills and jobs from packs whose highest level isn't known are listed but not changed. A teen's or grown-up's personality traits can be swapped for others, one for one; pick only traits from packs you have. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first."));
+}
+
+/// Picks a skill the Sim doesn't have; it joins the list above at level 1.
+fn teach(ui: &mut Ui, cx: &mut GameCtx, id: &str, mut skills: Vec<(String, String)>) {
+    skills.sort_by_cached_key(|(k, _)| crate::i18n::tr_any(k).to_lowercase());
+    ui.horizontal(|ui| {
+        ui.label(tr("Teach a skill:"));
+        let r = egui::ComboBox::from_id_salt(id)
+            .width(180.0)
+            .selected_text(tr("Choose\u{2026}"))
+            .show_ui(ui, |ui| {
+                for (k, p) in &skills {
+                    if ui.selectable_label(false, crate::i18n::tr_any(k)).clicked() {
+                        cx.set(p, Value::from(1));
+                    }
+                }
+            });
+        r.response.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::ComboBox, true, tr("Teach a skill:")));
+    });
+    ui.weak(tr("Teach only skills from packs you have."));
 }
 
 /// A Sims 4 Sim's friendship and romance with each other Sim, A to Z, in a box of its own.

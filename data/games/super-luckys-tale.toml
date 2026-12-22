@@ -1,0 +1,17 @@
+name = "Super Lucky's Tale"
+tab = "Lucky"
+accent = [240, 140, 50]
+kind = "Super Lucky's Tale save"
+markers = ["/Coins", "/Lives"]
+subtitle = '''SaveFile from <game folder>\SLT_Data\SavesDir. Coins, lives and points. Close the game first.'''
+tiles = [
+    ["Coins", "/Coins"],
+    ["Lives", "/Lives"],
+    ["Points", "/Points"],
+]
+
+[[sections]]
+title = "Records"
+rows = [
+    ["Coins ever found", "/Coins ever found"],
+]

@@ -122,7 +122,7 @@ pub const THE_MESSENGER: Spec = Spec {
     accent: (230, 90, 60),
     kind: None,
     markers: &["/saveSlots/0/secondsPlayed", "/saveSlots/0/totalDeathCount"],
-    subtitle: "SaveGame.txt from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (every character is scrambled, unpacked and scrambled again). Each save slot's play time, deaths and New Game Plus. Close the game first.",
+    subtitle: "SaveGame.txt from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (every character is scrambled, unpacked and scrambled again). Each save slot's Time Shards, gear, play time, deaths and New Game Plus. Close the game first.",
     tiles: &[("Deaths", "/saveSlots/0/totalDeathCount")],
     sections: &[
         Section {

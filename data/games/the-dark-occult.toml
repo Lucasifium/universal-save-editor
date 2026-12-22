@@ -3,9 +3,15 @@ tab = "House"
 accent = [100, 90, 120]
 kind = "Unreal Engine save (TCHSaveGame_BP_C)"
 markers = ["/Talisman_Count", "/VoodooDoll_Count", "/CrowEye_Count"]
-subtitle = 'gamesaveslot_01.sav (one file per slot) from AppData\Local\The_Dark_Occult\Saved\SaveGames. Talismans, voodoo dolls and crow eyes. Close the game first.'
+subtitle = 'gamesaveslot_01.sav (one file per slot) from AppData\Local\The_Dark_Occult\Saved\SaveGames. Talismans, voodoo dolls, crow eyes and the flashlight battery. Close the game first.'
 tiles = [
     ["Talismans", "/Talisman_Count"],
     ["Voodoo dolls", "/VoodooDoll_Count"],
     ["Crow eyes", "/CrowEye_Count"],
+]
+
+[[sections]]
+title = "Flashlight"
+rows = [
+    ["Battery", "/PlayerAttributes/mBatteryPower_13_7FDABB034AA2C61A80BB7DBF485E5D73"],
 ]

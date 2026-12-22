@@ -376,6 +376,15 @@ impl App {
         let persistent = check.layers.iter().any(|l| matches!(l, Layer::RenpyPersistent { .. }));
         // The Values list is built again only when it could come out differently.
         let keep_model = self.model_from_baseline && same_values_list(&d.baseline, &check.content);
+        // A step that added something to the save can't be taken back once it is in the file:
+        // the place it was picked from is gone.
+        if let (Content::Tree(was), Content::Tree(now)) = (&d.content, &check.content) {
+            if was.reshaped() {
+                for steps in [&mut self.undo, &mut self.redo] {
+                    steps.retain(|c| c.fits(was, now));
+                }
+            }
+        }
         d.layers = check.layers;
         d.content = check.content;
         d.baseline = d.content.clone();

@@ -1,0 +1,41 @@
+name = "Ranch Simulator"
+tab = "Ranch"
+accent = [190, 130, 60]
+kind = "Ranch Simulator save"
+markers = ["/Ranch/Money"]
+subtitle = 'ranchsave_1.sav (one file per slot) from AppData\Local\Ranch_Simulator\Saved\SaveGames. Money, bullets and tools. Close the game first.'
+tiles = [
+    ["Money", "/Ranch/Money"],
+    ["Bullets", "/Ranch/Bullets"],
+]
+
+[[sections]]
+title = "Tools"
+rows = [
+    ["Rifle", "/Tools/Rifle"],
+    ["Axe", "/Tools/Axe"],
+    ["Crowbar", "/Tools/Crowbar"],
+    ["Hammer", "/Tools/Hammer"],
+    ["Paint brush", "/Tools/Paint brush"],
+]
+
+[[sections]]
+title = "Animals"
+rows = [
+    ["Hens", "/Animals/Hens"],
+    ["Roosters", "/Animals/Roosters"],
+    ["Chicks", "/Animals/Chicks"],
+    ["Sows", "/Animals/Sows"],
+    ["Boars", "/Animals/Boars"],
+    ["Piglets", "/Animals/Piglets"],
+    ["Cows", "/Animals/Cows"],
+    ["Bulls", "/Animals/Bulls"],
+    ["Calves", "/Animals/Calves"],
+]
+
+[[sections]]
+title = "Fuel"
+rows = [
+    ["UTV", "/Fuel/UTV"],
+    ["SUV", "/Fuel/SUV"],
+]

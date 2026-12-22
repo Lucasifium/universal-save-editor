@@ -14,6 +14,23 @@ mod choices;
 mod classic_specs;
 pub mod cuphead_ids;
 pub mod gungeon_flags;
+pub mod crosscode_ids;
+pub mod hyper_light_ids;
+pub mod messenger_ids;
+pub mod monster_train_ids;
+pub mod hellpoint_ids;
+pub mod evil_west_ids;
+pub mod nuclear_throne_ids;
+pub mod into_the_breach_ids;
+pub mod wasteland2_ids;
+pub mod minecraft_dungeons_2_ids;
+pub mod minecraft_dungeons_ids;
+pub mod momodora_ids;
+pub mod wizard_ids;
+pub mod dave_ids;
+pub mod mortal_shell_2_ids;
+pub mod schedule1_ids;
+pub mod team_cherry_ids;
 pub mod families;
 mod defs;
 #[cfg(test)]
@@ -60,7 +77,8 @@ pub enum Shape {
     Array { id_key: &'static str, qty_keys: &'static [&'static str], empty: &'static [&'static str] },
     /// An object of `name: count` (the name is the id).
     Map,
-    /// An object of records keyed by id, each holding its count under `qty_key`.
+    /// An object of records keyed by id, each holding its count under `qty_key`; or an array with
+    /// a fixed place for every item, where the ids in `names` are the places.
     Records { qty_key: &'static str },
     /// An array of text ids, one per thing owned (`["RB01", "RB04"]`), shown as ticks by name
     /// (see `owned.rs`). `free` are the ids the screen may add or take out; any other owned id
@@ -242,7 +260,8 @@ fn resolve_steps(root: &Value, p: &str) -> String {
             // `=?name=value`: the entry whose `name` holds that text or number.
             (None, Some(Value::Array(a))) if seg.starts_with("=?") => {
                 let (k, want) = seg[2..].split_once('=').unwrap_or((&seg[2..], ""));
-                match a.iter().position(|e| holds(e, k, want)) {
+                let want = want.replace("~1", "/").replace("~0", "~");
+                match a.iter().position(|e| holds(e, k, &want)) {
                     Some(i) => i.to_string(),
                     None => return "/\u{0}no such entry".to_string(),
                 }
@@ -376,15 +395,25 @@ fn holds(v: &Value, key: &str, want: &str) -> bool {
 
 /// The rows of a table whose path has a `*` step: `/chests/*/items` is every item of every chest.
 /// `*!name` leaves out the entries whose key starts with `name`, and `*?key=value` keeps only
-/// those holding that value. A `/` at the end lists what each entry holds itself (`/journal/*/`).
+/// those holding that value. `*?team=@teams?own=1#id` keeps those whose `team` is the `id` of an
+/// entry of the top-level list `teams` whose `own` is 1. A `/` at the end lists what each entry
+/// holds itself (`/journal/*/`).
 /// Returns the path before the `*` and each row's pointer from there.
 fn nested_rows(root: &Value, path: &str) -> Option<(String, Vec<String>)> {
     let (base, step) = path.split_once("/*").filter(|(_, step)| !step.starts_with('*'))?;
     let (step, rest) = step.split_at(step.find('/').unwrap_or(step.len()));
     let own = rest == "/";
     let rest = rest.trim_end_matches('/');
+    // `=@list?key=value#id`: the ids of the entries of another list that hold the value.
+    let picked: Option<Vec<&Value>> = step.split_once("=@").and_then(|(_, from)| {
+        let (list, rule) = from.split_once('?')?;
+        let (k, rule) = rule.split_once('=')?;
+        let (want, id) = rule.split_once('#')?;
+        Some(root.get(list)?.as_array()?.iter().filter(|e| holds(e, k, want)).filter_map(|e| e.get(id)).collect())
+    });
     let keep = |key: &str, v: &Value| match (step.strip_prefix('!'), step.strip_prefix('?').and_then(|s| s.split_once('='))) {
         (Some(prefix), _) => !key.starts_with(prefix),
+        (_, Some((k, _))) if picked.is_some() => v.get(k).is_some_and(|x| picked.as_ref().is_some_and(|ids| ids.contains(&x))),
         (_, Some((k, want))) => holds(v, k, want),
         _ => true,
     };
@@ -479,6 +508,13 @@ fn entries(cx: &GameCtx, l: &List) -> Vec<(String, String)> {
             .filter(|(k, v)| v.is_number() && (!k.starts_with('@') || l.names.iter().any(|(id, _)| id == k)))
             .map(|(k, _)| (k.clone(), format!("{}/{}", l_path, crate::json_view::pointer_escape(k))))
             .collect(),
+        // A list with a fixed place for every item: the id is the place.
+        (Shape::Records { qty_key }, Value::Array(a)) => l
+            .names
+            .iter()
+            .filter(|(i, _)| i.parse::<usize>().ok().and_then(|i| a.get(i)?.get(*qty_key)).is_some_and(Value::is_number))
+            .map(|(i, _)| (i.to_string(), format!("{l_path}/{i}/{}", crate::json_view::pointer_escape(qty_key))))
+            .collect(),
         (Shape::Records { qty_key }, Value::Object(m)) => m
             .iter()
             .filter(|(_, v)| v.get(*qty_key).is_some_and(|n| n.is_number()))
@@ -572,7 +608,7 @@ fn table_row_name(t: &Table, name: String) -> String {
         return n.to_string();
     }
     if t.names.is_empty() {
-        return name;
+        return wasteland2_ids::ranger_name(&name);
     }
     let parts: Vec<&str> = name.split(' ').filter(|p| !matches!(*p, "0" | "-1")).collect();
     match parts.as_slice() {
@@ -718,6 +754,12 @@ fn tr_text(s: &str) -> String {
     s.to_string()
 }
 
+/// The second places where the game of screen `i` keeps the value at `ptr`.
+pub fn copies(i: u16, ptr: &str) -> Vec<&'static str> {
+    let name = &all()[i as usize].name;
+    choices::MIRRORS.iter().filter(|(spec, from, _)| spec == name && *from == ptr).map(|(_, _, to)| *to).collect()
+}
+
 pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     let s = &all()[i as usize];
     let accent = Color32::from_rgb(s.accent.0, s.accent.1, s.accent.2);
@@ -734,15 +776,6 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
             }
         }
     });
-    for (spec, from, to) in choices::MIRRORS {
-        if *spec == s.name && cx.modified(from) {
-            if let Some(v) = cx.get(from).cloned() {
-                if cx.get(to) != Some(&v) {
-                    cx.set(to, v);
-                }
-            }
-        }
-    }
     let picks: Vec<&choices::Choice> = choices::CHOICES.iter().filter(|c| c.spec == s.name && cx.get(&resolve(cx.root, c.ptr)).is_some()).collect();
     if !picks.is_empty() {
         panel(ui, &tr("Difficulty"), |ui| {
@@ -979,6 +1012,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     if s.name == "Monster Hunter Rise" {
                         super::mhrise::add_item(ui, cx, l);
                     }
+                    if s.name == "FANTASIAN Neo Dimension" {
+                        super::fantasian::add_item(ui, cx);
+                    }
                     if s.name == "Sons of the Forest: inventory" {
                         super::sotf::add_item(ui, cx, l.names);
                     }
@@ -1038,6 +1074,87 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     if s.name == "Enter the Gungeon" {
         super::gungeon::show(ui, cx);
     }
+    if s.name.starts_with("Schedule I: ") {
+        super::schedule1::show(ui, cx, s);
+    }
+    if s.name == hyper_light_ids::NAME {
+        super::hyper_light::show(ui, cx);
+    }
+    if [monster_train_ids::RUN, monster_train_ids::RUN_2].contains(&s.name) {
+        super::monster_train::show(ui, cx, s.name == monster_train_ids::RUN_2);
+    }
+    if s.name == "The Messenger" {
+        super::messenger::show(ui, cx);
+    }
+    if s.name == "Wizard of Legend" {
+        super::wizard_of_legend::show(ui, cx);
+    }
+    if s.name == "Momodora: Reverie Under the Moonlight" {
+        super::momodora::show(ui, cx);
+    }
+    if s.name == "Minecraft Dungeons" {
+        super::minecraft_dungeons::show(ui, cx);
+    }
+    if s.name == "Minecraft Dungeons II" {
+        super::minecraft_dungeons_2::show(ui, cx);
+    }
+    if s.name == "Wasteland 2" {
+        super::wasteland2::show(ui, cx, &wasteland2_ids::DIRECTORS_CUT);
+    }
+    if s.name == wasteland2_ids::ORIGINAL_NAME {
+        super::wasteland2::show(ui, cx, &wasteland2_ids::ORIGINAL);
+    }
+    if s.name == "Nuclear Throne" {
+        super::nuclear_throne::show(ui, cx);
+    }
+    if s.name == "Evil West" {
+        super::evil_west::show(ui, cx);
+    }
+    if s.name == into_the_breach_ids::RUN {
+        super::into_the_breach::run(ui, cx);
+    }
+    if s.name == into_the_breach_ids::PROFILE {
+        super::into_the_breach::profile(ui, cx);
+    }
+    if s.name == "Hellpoint" {
+        super::hellpoint::show(ui, cx);
+    }
+    if s.name == "TUNIC" {
+        super::tunic::show(ui, cx);
+    }
+    if s.name == "CrossCode" {
+        super::crosscode::show(ui, cx);
+    }
+    if s.name == "Dave the Diver" {
+        super::dave::show(ui, cx);
+    }
+    if s.name == "Mortal Shell II" {
+        super::mortal_shell_2::show(ui, cx);
+    }
+    if s.name == "Stellar Blade" {
+        super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick an item and save; it joins Eve's inventory. Only items you don't have yet are listed. Story items and add-on content are left out."));
+    }
+    if s.name == "ENDER LILIES: Quietus of the Knights" {
+        super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick a spirit, relic or ability and save; Lily has it from then on. Only ones you don't have yet are listed. A new spirit starts at level 1."));
+    }
+    if s.name == "Death's Door" {
+        super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick something and save; the crow has it from then on, and it no longer lies in the world. Only what you don't have yet is listed. Story items are left out."));
+    }
+    if s.name == "Monster Sanctuary" {
+        super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick an item and save; it joins your inventory. Only items you don't have yet are listed, and each starts with one. Weapons, accessories, keys and story items are left out."));
+    }
+    if s.name == "Ghostrunner" {
+        super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick a sword, artifact or audio log and save; it counts as found from then on. Only ones you don't have yet are listed."));
+    }
+    if s.name == "Blue Fire" {
+        super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick something and save; Umbra has it from then on. Only what you don't have yet is listed."));
+    }
+    if s.name == "Timespinner" {
+        super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out."));
+    }
+    if s.name == "Lies of P" {
+        super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick an item or set a count and save; it joins your bag. Only items you don't have yet are listed. Weapons, keys and story items are left out."));
+    }
     if s.name.starts_with("Resident Evil 2 (") || s.name.starts_with("Resident Evil 3 (") {
         super::re_box::show(ui, cx, s);
     }
@@ -1067,6 +1184,21 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     }
     if s.kind == Some(crate::fmt::xc1::KIND) {
         super::xc3::xenoblade1(ui, cx);
+    }
+    if s.kind == Some(crate::fmt::lastremnant::KIND) {
+        super::xc3::last_remnant(ui, cx);
+    }
+    if s.kind.is_some_and(super::xc3::has_trails_bag) {
+        super::xc3::trails(ui, cx);
+    }
+    if s.kind == Some(crate::fmt::dqb2::KIND) {
+        super::xc3::builders2(ui, cx);
+    }
+    if s.kind == Some(crate::fmt::ff3_3d::KIND) {
+        super::xc3::ff3_remake(ui, cx);
+    }
+    if s.kind == Some(crate::fmt::ff4ay::KIND) {
+        super::xc3::after_years(ui, cx);
     }
     if s.kind == Some(crate::fmt::xc2::KIND) {
         super::xc3::weapon_points(ui, cx);
@@ -1311,6 +1443,8 @@ pub(crate) mod tests {
         assert_eq!(rows("/bags/*!player_/items").unwrap(), ["a~1b/items/3"]);
         assert_eq!(rows("/heroes/*?side=0/army").unwrap(), ["0/army/0", "0/army/1"]);
         assert_eq!(rows("/heroes/*?side=-1").unwrap(), ["1"]);
+        let league = json!({"teams": [{"id": 5, "own": 0}, {"id": 7, "own": 1}], "players": [{"team": 5}, {"team": 7}, {"team": 9}]});
+        assert_eq!(nested_rows(&league, "/players/*?team=@teams?own=1#id").unwrap().1, ["1"]);
         assert_eq!(rows("/heroes/*").unwrap().len(), 2);
         assert_eq!(rows("/bags/player_0/*/").unwrap(), ["items/0"]);
         assert!(rows("/heroes").is_none());
@@ -1614,7 +1748,7 @@ pub(crate) mod tests {
 #[cfg(test)]
 mod trials_of_mana_tests {
     /// TOM_SAMPLE: a real SDAT save opens on its screen, unchanged it writes back byte for byte,
-    /// and an item count and its ring menu number change and read back.
+    /// a count changes with its copy in the ring menu, and an item that wasn't there is added.
     #[test]
     #[ignore]
     fn item_counts_sample() {
@@ -1623,14 +1757,30 @@ mod trials_of_mana_tests {
         let crate::formats::Content::Tree(mut t) = crate::formats::decode(&raw).content else { panic!("not a tree") };
         assert_eq!(super::game_name(super::detect(&t.kind_name, &t.view).expect("screen")), "Trials of Mana");
         assert_eq!(t.to_bytes().unwrap(), raw);
-        let at = t.view["InventoryListInfo"]["InventoryList"].as_array().unwrap().iter().position(|e| e["ItemType"] == "EItemType::ITEM_ID_WALNUT").unwrap();
-        t.set(&format!("/InventoryListInfo/InventoryList/{at}/Num"), 42.into()).unwrap();
-        t.set(&format!("/InventoryListInfo/InventoryList/{at}/InRingCommandNum"), 7.into()).unwrap();
+        let bag = |i: usize| format!("/InventoryListInfo/InventoryList/{i}/Num");
+        t.set(&bag(3), 42.into()).unwrap();
+        t.set(&bag(9), 5.into()).unwrap();
+        t.set(&bag(23), 0.into()).unwrap();
+        assert!(t.set(&bag(3), 100.into()).is_err());
+        assert!(t.set(&bag(15), 11.into()).is_err());
+        assert!(t.set(&bag(0), 0.into()).is_err(), "it is in the ring menu");
         let out = t.to_bytes().unwrap();
+        if let Ok(o) = std::env::var("TOM_OUT") {
+            std::fs::write(o, &out).unwrap();
+        }
         let crate::formats::Content::Tree(back) = crate::formats::decode(&out).content else { panic!() };
-        let e = &back.view["InventoryListInfo"]["InventoryList"][at];
-        assert_eq!((e["Num"].as_i64(), e["InRingCommandNum"].as_i64()), (Some(42), Some(7)));
-        assert_eq!(out.len(), raw.len());
+        let list = &back.view["InventoryListInfo"]["InventoryList"];
+        let seen = |i: usize| (list[i]["ItemType"].as_str().unwrap(), list[i]["Num"].as_i64().unwrap(), list[i]["InRingCommandNum"].as_i64().unwrap());
+        assert_eq!(seen(3), ("EItemType::ITEM_ID_WALNUT", 42, 9));
+        assert_eq!(seen(9), ("EItemType::ITEM_ID_EXP_BOOST_1", 5, 5));
+        assert_eq!(seen(23), ("EItemType::ITEM_ID_NONE", 0, 0));
+        let ring = back.view["InventoryListInfo"]["InRingCommandList"].as_array().unwrap();
+        assert!(ring.iter().any(|e| e["ItemType"] == "EItemType::ITEM_ID_WALNUT" && e["Num"] == 42));
+        // Back to what it was gives the file back.
+        t.set(&bag(3), 11.into()).unwrap();
+        t.set(&bag(9), 0.into()).unwrap();
+        t.set(&bag(23), 3.into()).unwrap();
+        assert_eq!(t.to_bytes().unwrap(), raw);
     }
 }
 

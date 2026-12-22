@@ -4,20 +4,20 @@
 
 use crate::i18n::{tr, tr_any, trf, tx};
 use crate::widgets::ListBox;
-use super::{columns, fact, fmt_num, hero, meter, panel, tabs, words, GameCtx};
+use super::{fact, fmt_num, hero, meter, panel, tabs, words, GameCtx};
 use crate::json_view::pointer_escape;
 use eframe::egui::{self, Color32, RichText, Ui};
 use crate::widgets;
 use serde_json::Value;
 
-fn keys(cx: &GameCtx, p: &str) -> Vec<String> {
+pub(super) fn keys(cx: &GameCtx, p: &str) -> Vec<String> {
     match cx.get(p) {
         Some(Value::Object(m)) => m.keys().cloned().collect(),
         _ => vec![],
     }
 }
 
-fn join(base: &str, key: &str) -> String {
+pub(super) fn join(base: &str, key: &str) -> String {
     format!("{base}/{}", pointer_escape(key))
 }
 
@@ -277,18 +277,16 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
 
 /// Friendly names for Hades and Hades II resources (the rest are spelled out).
 fn hades_name(key: &str, two: bool) -> Option<&'static str> {
+    if two {
+        if let Some(r) = crate::fmt::hades_unlock_ids::RESOURCES2.iter().find(|r| r.0 == key) {
+            return Some(r.1);
+        }
+    }
     Some(match key {
         "GiftPoints" => "Nectar",
         "SuperGiftPoints" => "Ambrosia",
-        _ if two => match key {
-            "MetaCurrency" => "Bones",
-            "MetaCardPointsCommon" => "Ash",
-            "MemPointsCommon" => "Psyche",
-            "CardUpgradePoints" => "Moon Dust",
-            "MetaFabric" => "Silk",
-            "Money" => "Gold (this run)",
-            _ => return None,
-        },
+        "Money" if two => "Gold (this run)",
+        _ if two => return None,
         "MetaPoints" => "Darkness",
         "Gems" => "Gemstones",
         "LockKeys" => "Chthonic Keys",
@@ -353,7 +351,7 @@ pub fn hades(ui: &mut Ui, cx: &mut GameCtx) {
     if !present.is_empty() {
         hades_resources(ui, cx, two, &all, &present, &names, &group);
     }
-    hades_more(ui, cx, two);
+    hades_more(ui, cx, two, accent);
 }
 
 fn hades_resources(ui: &mut Ui, cx: &mut GameCtx, two: bool, all: &[String], present: &[usize], names: &[&str; 5], group: &dyn Fn(&str) -> usize) {
@@ -391,7 +389,7 @@ fn hades_keepsake(key: &str, two: bool) -> String {
 
 /// The panels past the resources: ranks, keepsakes and the rest of what the save keeps by name.
 /// Only what the save already holds is listed; nothing is added to it.
-fn hades_more(ui: &mut Ui, cx: &mut GameCtx, two: bool) {
+fn hades_more(ui: &mut Ui, cx: &mut GameCtx, two: bool, accent: Color32) {
     use crate::fmt::hades_data as data;
     let st = "/GameState";
     let general: Vec<(&str, String)> = vec![
@@ -410,6 +408,7 @@ fn hades_more(ui: &mut Ui, cx: &mut GameCtx, two: bool) {
             }
         });
     }
+    super::hades::unlocks(ui, cx, two, accent);
     let mu = join(st, "MetaUpgradeState");
     let cards: Vec<(&str, String, String)> = data::ARCANA
         .iter()
@@ -430,8 +429,10 @@ fn hades_more(ui: &mut Ui, cx: &mut GameCtx, two: bool) {
                 for (name, level, unlocked) in &cards {
                     cx.label(ui, name, level);
                     cx.compact(ui, level, 70.0);
-                    if cx.get(unlocked).is_some() {
-                        cx.editor_named(ui, unlocked, 40.0, &format!("{}, {}", crate::i18n::tr_any(name), tr("Unlocked")));
+                    // A card not unlocked yet has no such entry; the save can still be given one.
+                    let unlocked = if cx.get(unlocked).is_some() { unlocked.clone() } else { join("/Unlocks/Arcana", name) };
+                    if cx.get(&unlocked).is_some() {
+                        cx.editor_named(ui, &unlocked, 40.0, &format!("{}, {}", crate::i18n::tr_any(name), tr("Unlocked")));
                     } else {
                         ui.weak("\u{2013}");
                     }
@@ -447,8 +448,8 @@ fn hades_more(ui: &mut Ui, cx: &mut GameCtx, two: bool) {
         panel(ui, "Keepsakes", |ui| {
             ui.weak(tr("Chambers cleared with each keepsake equipped; the game works its rank out from this count."));
             ui.set_min_width(ui.available_width());
-            // On a narrow screen the "Received" column is left out so the names keep their room.
-            let narrow = ui.available_width() < 560.0;
+            // Only Hades II keeps "Received"; on a narrow screen it is left out so the names keep their room.
+            let narrow = !two || ui.available_width() < 560.0;
             egui::Grid::new("hades_keepsakes").num_columns(if narrow { 2 } else { 3 }).striped(true).spacing([18.0, 4.0]).show(ui, |ui| {
                 ui.strong(tr("Keepsake"));
                 ui.strong(tr("Chambers cleared"));
@@ -471,7 +472,10 @@ fn hades_more(ui: &mut Ui, cx: &mut GameCtx, two: bool) {
                     ui.end_row();
                 }
             });
+            super::hades::missing_keepsakes(ui, cx, accent);
         });
+    } else if cx.get("/Unlocks/Keepsakes").is_some() {
+        panel(ui, "Keepsakes", |ui| super::hades::missing_keepsakes(ui, cx, accent));
     }
     let su = join(st, "ShrineUpgrades");
     let vows: Vec<(&str, &str, i64)> = data::VOWS.iter().filter(|v| cx.get(&join(&su, v.0)).is_some()).map(|v| (v.0, v.1, v.2)).collect();
@@ -785,7 +789,7 @@ pub fn hollow_knight(ui: &mut Ui, cx: &mut GameCtx) {
         }
     }
     panel(ui, "Nail & soul", |ui| {
-        grid(ui, cx, "hk_nail", &[("Nail upgrades", join(p, "nailSmithUpgrades")), ("Nail damage", join(p, "nailDamage")), ("Max soul", join(p, "maxMP")), ("Soul vessels", join(p, "MPReserveMax")), ("Health", join(p, "health")), ("Max health", join(p, "maxHealth"))]);
+        grid(ui, cx, "hk_nail", &[("Nail upgrades", join(p, "nailSmithUpgrades")), ("Nail damage", join(p, "nailDamage")), ("Max soul", join(p, "maxMP")), ("Soul vessels", join(p, "MPReserveMax")), ("Health", join(p, "health")), ("Max health", join(p, "maxHealth")), ("Mask shards", join(p, "heartPieces")), ("Vessel fragments", join(p, "vesselFragments")), ("Geo in the bank", join(p, "bankerBalance"))]);
     });
     panel(ui, "Abilities", |ui| {
         ui.horizontal_wrapped(|ui| {
@@ -802,6 +806,13 @@ pub fn hollow_knight(ui: &mut Ui, cx: &mut GameCtx) {
                 ("City Crest", "hasCityKey"),
                 ("Tram Pass", "hasTramPass"),
                 ("Love Key", "hasLoveKey"),
+                ("Shopkeeper's Key", "hasSlykey"),
+                ("Elegant Key", "hasWhiteKey"),
+                ("Delicate Flower", "hasXunFlower"),
+                ("Godtuner", "hasGodfinder"),
+                ("Unbreakable Heart", "fragileHealth_unbreakable"),
+                ("Unbreakable Greed", "fragileGreed_unbreakable"),
+                ("Unbreakable Strength", "fragileStrength_unbreakable"),
             ] {
                 cx.chip(ui, label, &join(p, k), accent);
             }
@@ -866,6 +877,7 @@ pub fn hollow_knight(ui: &mut Ui, cx: &mut GameCtx) {
     panel(ui, "Relics", |ui| {
         grid(ui, cx, "hk_relics", &[("Wanderer's Journals", join(p, "trinket1")), ("Hallownest Seals", join(p, "trinket2")), ("King's Idols", join(p, "trinket3")), ("Arcane Eggs", join(p, "trinket4"))]);
     });
+    super::team_cherry::hollow_knight(ui, cx, accent);
 }
 
 /// Balatro's `meta.jkr`: which jokers, vouchers, decks, tags and the rest are unlocked, discovered
@@ -1557,8 +1569,8 @@ pub fn subnautica(ui: &mut Ui, cx: &mut GameCtx) {
 mod hades_name_tests {
     #[test]
     fn keepsakes_show_their_in_game_names() {
-        assert_eq!(super::hades_keepsake("ForceAresBoonKeepsake", false), "Blood-Filled Vial");
-        assert_eq!(super::hades_keepsake("ReincarnationKeepsake", false), "Lucky Tooth");
+        assert_eq!(super::hades_keepsake("ForceAresBoonTrait", false), "Blood-filled Vial");
+        assert_eq!(super::hades_keepsake("ReincarnationTrait", false), "Lucky Tooth");
         assert_eq!(super::hades_keepsake("ReincarnationKeepsake", true), "Luckier Tooth");
     }
 }

@@ -18,6 +18,8 @@ mod vampire;
 mod isaac;
 mod spire;
 mod gungeon;
+mod hades;
+mod team_cherry;
 mod re_box;
 mod cairn;
 mod coop;
@@ -50,6 +52,7 @@ mod palworld;
 mod enshrouded;
 mod seven_days;
 mod ark;
+pub mod farming;
 mod astroneer;
 mod dyson_sphere;
 mod paradox;
@@ -65,6 +68,7 @@ mod essentials_classic;
 mod infinite_fusion;
 mod pokemon;
 mod expedition33;
+mod fantasian;
 mod ffr;
 mod fallout3nv;
 mod ff12;
@@ -167,6 +171,23 @@ mod trucks;
 mod x4;
 mod mgsv;
 mod mhrise;
+mod tunic;
+mod crosscode;
+mod hyper_light;
+mod messenger;
+mod monster_train;
+mod hellpoint;
+mod evil_west;
+mod nuclear_throne;
+mod wasteland2;
+mod into_the_breach;
+mod minecraft_dungeons;
+mod minecraft_dungeons_2;
+mod momodora;
+mod wizard_of_legend;
+mod dave;
+mod mortal_shell_2;
+mod schedule1;
 mod mhwilds;
 mod ffpr;
 pub mod rpgmaker;
@@ -215,6 +236,7 @@ pub enum Game {
     Zomboid,
     DysonSphere,
     Ark,
+    Farming,
     CoreKeeper,
     Astroneer,
     OxygenNotIncluded,
@@ -358,6 +380,7 @@ impl Game {
             Game::Zomboid => "Project Zomboid",
             Game::DysonSphere => "Dyson Sphere Program",
             Game::Ark => "ARK: Survival Evolved",
+            Game::Farming => "Farming Simulator",
             Game::CoreKeeper => "Core Keeper",
             Game::Astroneer => "Astroneer",
             Game::DarkestDungeon2 => "Darkest Dungeon II",
@@ -462,6 +485,7 @@ impl Game {
             Game::PlanetCrafter => crate::i18n::tx("Terraformer"),
             Game::Satisfactory | Game::DysonSphere => crate::i18n::tx("Factory"),
             Game::Ark => crate::i18n::tx("Survivors"),
+            Game::Farming => crate::i18n::tx("Farm"),
             Game::CoreKeeper => crate::i18n::tx("Character"),
             Game::Astroneer => crate::i18n::tx("Base"),
             Game::FfResonance => crate::i18n::tx("Party"),
@@ -556,7 +580,8 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         crate::fmt::borderlands::KIND_BL2 | crate::fmt::borderlands::KIND_TPS => Game::Borderlands,
         crate::fmt::borderlands3::KIND | crate::fmt::borderlands3::KIND_PROFILE => Game::Borderlands3,
         crate::fmt::borderlands3::KIND_WL | crate::fmt::borderlands3::KIND_WL_PROFILE => Game::Wonderlands,
-        crate::fmt::sii::KIND => Game::TruckSim,
+        // The trucking games before Euro Truck Simulator 2 have screens of their own.
+        crate::fmt::sii::KIND if ["/economy/difficulty_level", "/game_actor/money"].iter().all(|p| root.pointer(p).is_none()) => Game::TruckSim,
         crate::fmt::totalwar::KIND => Game::TotalWar,
         "Grim Dawn character" => Game::GrimDawn,
         "Titan Quest character" => Game::TitanQuest,
@@ -604,6 +629,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         _ if coop::is_phasmophobia(root) => Game::Phasmophobia,
         _ if coop::is_lethal_company(root) => Game::LethalCompany,
         _ if coop::is_repo(root) => Game::Repo,
+        "XML" if farming::is_save(root) => Game::Farming,
         _ if has("/base/m_title") && has("/player") => Game::YakuzaDe,
         // Yakuza 6 has no title in its save; its spearfishing minigame marks it.
         _ if has("/base/m_subtitle") && has("/player/point/m_point") && has("/mg_spearfishing") => Game::YakuzaDe,
@@ -885,6 +911,13 @@ fn set_section_depth(ctx: &egui::Context, depth: usize) {
 }
 
 /// A changed field was drawn: the section around it gets the "edited" mark.
+/// Whether a changed number box was only left: on the way out it reads its rounded text back,
+/// which isn't an edit by the player.
+fn only_left(r: &egui::Response, was: f64, now: f64, most: f64, decimals: i32) -> bool {
+    let by = 10f64.powi(decimals);
+    r.lost_focus() && (now - ((was * by).round() / by).min(most)).abs() < 1e-9
+}
+
 fn note_edited(ui: &Ui) {
     ui.ctx().data_mut(|d| *d.get_temp_mut_or_default::<usize>(egui::Id::new(SEC_EDITS)) += 1);
 }
@@ -1008,6 +1041,7 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::Zomboid => zomboid::show(ui, cx),
         Game::DysonSphere => dyson_sphere::show(ui, cx),
         Game::Ark => ark::show(ui, cx),
+        Game::Farming => farming::show(ui, cx),
         Game::CoreKeeper => core_keeper::show(ui, cx),
         Game::Astroneer => astroneer::show(ui, cx),
         Game::Subnautica if cx.get("/Player").is_some() => survival::subnautica(ui, cx),

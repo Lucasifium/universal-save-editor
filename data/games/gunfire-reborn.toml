@@ -1,0 +1,29 @@
+name = "Gunfire Reborn"
+tab = "Heroes"
+accent = [230, 120, 50]
+kind = "Gunfire Reborn save"
+markers = ["/活动/Cash", "/英雄/Hero/Item"]
+subtitle = 'user_1.dat from Steam\userdata\<your id>\1217060\remote. Soul Essence and the level of each hero you have unlocked. Close the game first.'
+tiles = [
+    ["Soul Essence", "/活动/Cash"],
+    ["Talent level", "/活动/Grade"],
+]
+
+[[sections]]
+title = "Hero levels"
+rows = [
+    ["Crown Prince", "/英雄/Hero/Item/205/HG"],
+    ["Ao Bai", "/英雄/Hero/Item/201/HG"],
+    ["Qing Yan", "/英雄/Hero/Item/206/HG"],
+    ["Lei Luo", "/英雄/Hero/Item/207/HG"],
+    ["Tao", "/英雄/Hero/Item/212/HG"],
+    ["Qian Sui", "/英雄/Hero/Item/213/HG"],
+    ["Xing Zhe", "/英雄/Hero/Item/214/HG"],
+    ["Li", "/英雄/Hero/Item/215/HG"],
+    ["Zi Xiao", "/英雄/Hero/Item/216/HG"],
+    ["Nona", "/英雄/Hero/Item/217/HG"],
+    ["Lyn", "/英雄/Hero/Item/218/HG"],
+    ["Momo", "/英雄/Hero/Item/219/HG"],
+    ["Cang Jue", "/英雄/Hero/Item/220/HG"],
+    ["Yoyo", "/英雄/Hero/Item/221/HG"],
+]

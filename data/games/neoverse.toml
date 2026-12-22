@@ -1,0 +1,10 @@
+name = "Neoverse"
+tab = "Agent"
+accent = [140, 110, 220]
+markers = ["/accountInfo/neoCoin", "/playerInfo/SkillPoint"]
+subtitle = '''neoverse_data from Steam\userdata\<account>\994220\remote. NEO coins, and the gold and skill points of the current run. Close the game first.'''
+tiles = [
+    ["NEO coins", "/accountInfo/neoCoin"],
+    ["Gold", "/playerInfo/Gold"],
+    ["Skill points", "/playerInfo/SkillPoint"],
+]

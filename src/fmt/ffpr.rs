@@ -8,7 +8,7 @@
 //! ffpr-save-cypher (KiameV, MIT). The Rijndael with a 256-bit block is written here from the
 //! specification, since AES only has 128-bit blocks.
 
-use super::tld::{as_json, esc, expand, restring};
+use super::tld::{As, as_json, esc, expand, restring};
 use base64::Engine;
 use serde_json::Value;
 use std::io::{Read, Write};
@@ -219,7 +219,7 @@ pub fn open(d: &[u8]) -> Option<(Wrapped, Vec<u8>)> {
     if !root.get("userData").is_some_and(Value::is_string) {
         return None;
     }
-    let mut ptrs: Vec<(String, bool)> = vec![];
+    let mut ptrs: Vec<(String, As)> = vec![];
     // Each top-level string that is JSON is opened, with the strings inside it.
     let keys: Vec<String> = root.as_object()?.keys().cloned().collect();
     for k in keys {
@@ -228,7 +228,7 @@ pub fn open(d: &[u8]) -> Option<(Wrapped, Vec<u8>)> {
         if let Value::String(s) = slot {
             if let Some(mut inner) = as_json(s) {
                 expand(&mut inner, &p, &mut ptrs);
-                ptrs.push((p, false));
+                ptrs.push((p, As::Text));
                 *slot = inner;
             }
         }
@@ -238,14 +238,14 @@ pub fn open(d: &[u8]) -> Option<(Wrapped, Vec<u8>)> {
 
 /// The values that go back into strings: the ones that were strings, and each spell entry added
 /// since. A slot emptied since is plain text already.
-fn strings(root: &Value, was: &[(String, bool)]) -> Vec<(String, bool)> {
-    let mut out: Vec<(String, bool)> = was.iter().filter(|(p, _)| !root.pointer(p).is_some_and(Value::is_string)).cloned().collect();
+fn strings(root: &Value, was: &[(String, As)]) -> Vec<(String, As)> {
+    let mut out: Vec<(String, As)> = was.iter().filter(|(p, _)| !root.pointer(p).is_some_and(Value::is_string)).cloned().collect();
     let known: std::collections::HashSet<&str> = was.iter().map(|(p, _)| p.as_str()).collect();
     let mut add = |p: &str| {
         for (i, _) in root.pointer(p).and_then(Value::as_array).into_iter().flatten().enumerate().filter(|(_, v)| v.is_object()) {
             let p = format!("{p}/{i}");
             if !known.contains(p.as_str()) {
-                out.push((p, false));
+                out.push((p, As::Text));
             }
         }
     };

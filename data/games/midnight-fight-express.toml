@@ -1,0 +1,11 @@
+name = "Midnight Fight Express"
+tab = "Player"
+accent = [230, 80, 60]
+kind = "Midnight Fight Express save"
+markers = ["/Numbers/0_PlayerStats_Money", "/Numbers/0_PlayerStats_SkillPoints"]
+subtitle = '''MFEGameSaveData.dat from Steam\userdata\<your id>\1390410\remote. Money, skill points and level. Close the game first.'''
+tiles = [
+    ["Money", "/Numbers/0_PlayerStats_Money"],
+    ["Skill points", "/Numbers/0_PlayerStats_SkillPoints"],
+    ["Level", "/Numbers/0_PlayerStats_Level"],
+]
