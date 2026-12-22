@@ -1,0 +1,144 @@
+97245-rebirth.mod	Gear Storage	Core	1	0	
+1886-gamedata.base	Item Storage	Core	1	0	
+2051-gamedata.base	Public Sales	Core	1	0	
+1892-gamedata.base	Small House	Core	1	0	
+2008-gamedata.base	Tech Level 2	Core	1	0	1892-gamedata.base
+42179-rebirth.mod	Beds	Core	2	0	
+1879-gamedata.base	Medium Building Shells	Core	2	0	1892-gamedata.base
+2090-gamedata.base	Tech Level 3	Core	2	0	2008-gamedata.base
+1887-gamedata.base	Advanced Outpost Blueprints	Core	3	0	1878-gamedata.base 1879-gamedata.base
+2995-gamedata.base	Heavy Building Foundations	Core	3	0	
+1878-gamedata.base	Large Building Shells	Core	3	0	1879-gamedata.base
+1880-gamedata.base	Outpost Type III	Core	3	0	1887-gamedata.base 2995-gamedata.base
+2091-gamedata.base	Tech Level 4	Core	3	0	2090-gamedata.base
+50020-rebirth.mod	Copper Alloys	Core	4	0	
+1881-gamedata.base	Outpost Type IV	Core	4	0	1880-gamedata.base 2995-gamedata.base
+2092-gamedata.base	Tech Level 5	Core	4	0	2091-gamedata.base
+2093-gamedata.base	Tech Level 6	Core	5	0	2092-gamedata.base
+2025-gamedata.base	Fabric Manufacture	Crafting	1	0	
+2263-gamedata.base	Basic First Aid Kits	Crafting	2	0	
+47239-rebirth.mod	Hemp-Based Fabric	Crafting	2	0	
+56646-rebirth.mod	Sleeping Bags	Crafting	2	0	
+43924-rebirth.mod	Robotics	Crafting	3	0	2120-gamedata.base 43921-rebirth.mod
+62381-rebirth.mod	Automatic Loom (Cotton)	Crafting	4	0	2025-gamedata.base
+62380-rebirth.mod	Automatic Loom (Hemp)	Crafting	4	0	47239-rebirth.mod
+1533519-rebirth.mod	Hiver Skeleton Arms	Crafting	4	0	1533518-rebirth.mod
+1533518-rebirth.mod	Hiver Skeleton Legs	Crafting	4	0	43924-rebirth.mod
+1533521-rebirth.mod	Skeleton Arms	Crafting	5	0	1533519-rebirth.mod
+1533520-rebirth.mod	Skeleton Legs	Crafting	5	0	1533519-rebirth.mod
+1533525-rebirth.mod	Durable Arms	Crafting	6	0	1533521-rebirth.mod
+1533524-rebirth.mod	Extra Durable Legs	Crafting	6	0	1533520-rebirth.mod
+1533526-rebirth.mod	Extra Strong Arms	Crafting	6	0	1533521-rebirth.mod
+1533522-rebirth.mod	High-Speed Legs	Crafting	6	0	1533520-rebirth.mod
+1533523-rebirth.mod	Stealth Legs	Crafting	6	0	1533520-rebirth.mod
+2910-gamedata.base	Makeshift Walls	Defence	1	0	
+3965-gamedata.base	Corpse Disposal	Defence	2	0	
+2889-gamedata.base	Crossbow Turret Strings	Defence	2	0	2838-gamedata.base
+2915-gamedata.base	Defensive Walls	Defence	2	0	2910-gamedata.base
+2838-gamedata.base	Mounted Crossbows	Defence	2	0	
+2890-gamedata.base	Composite Runners	Defence	3	0	
+47762-rebirth.mod	Crossbow Turret Spotlight Fitting	Defence	3	0	2888-gamedata.base
+2793-gamedata.base	Imprisonment	Defence	3	0	
+2888-gamedata.base	Mounted Crossbows II	Defence	3	0	2838-gamedata.base
+3002-gamedata.base	Prototype Harpoon Turrets	Defence	3	0	2838-gamedata.base
+3008-gamedata.base	Advanced Harpoonery	Defence	4	0	3007-gamedata.base
+3009-gamedata.base	Double-Barrel Harpoon Turret	Defence	4	0	3008-gamedata.base
+47761-rebirth.mod	Double-Barrel Turret Spotlight Fitting	Defence	4	0	3009-gamedata.base
+47760-rebirth.mod	Harpoon Turret Spotlight Fitting	Defence	4	0	3007-gamedata.base
+3007-gamedata.base	Harpoon Turrets mkII	Defence	4	0	3002-gamedata.base
+2994-gamedata.base	Large Defensive Walls	Defence	5	0	2915-gamedata.base 2995-gamedata.base
+3010-gamedata.base	Revolving-Barrel Harpoon Turret	Defence	5	0	3008-gamedata.base 3009-gamedata.base
+2996-gamedata.base	Strong Defensive Walls	Defence	6	0	2994-gamedata.base
+42175-rebirth.mod	Fuel Generator Theory	Electrics	1	0	
+5346-gamedata.base	Indoor Lighting	Electrics	1	0	
+2224-gamedata.base	Wind Generator Theory	Electrics	1	0	
+5360-gamedata.base	Basic Exterior Lighting	Electrics	2	0	
+43913-rebirth.mod	Biofuel	Electrics	2	0	
+14444-gamedata.base	Light Post	Electrics	2	0	5346-gamedata.base
+46967-rebirth.mod	Light Wind Generator Theory	Electrics	2	0	2224-gamedata.base
+43923-rebirth.mod	Batteries	Electrics	3	0	
+43973-rebirth.mod	Battery Capacity	Electrics	3	4	43923-rebirth.mod
+43972-rebirth.mod	Battery Power	Electrics	3	4	43923-rebirth.mod
+43921-rebirth.mod	Electrical Crafting	Electrics	3	0	
+42191-rebirth.mod	Heavy Generator Theory	Electrics	3	0	42175-rebirth.mod 2050-gamedata.base
+50923-rebirth.mod	Hemp Oil Biofuel	Electrics	3	0	43913-rebirth.mod
+14445-gamedata.base	Light Post Efficiency	Electrics	3	0	14444-gamedata.base
+5366-gamedata.base	Search Lights	Electrics	3	0	5360-gamedata.base 5346-gamedata.base
+64616-rebirth.mod	Skeleton Repair Beds	Electrics	3	0	
+2050-gamedata.base	Upgraded Small Generators	Electrics	3	2	42175-rebirth.mod
+47920-rebirth.mod	Advanced Wind Generator Theory	Electrics	4	0	46967-rebirth.mod 2224-gamedata.base
+43982-rebirth.mod	Advanced Battery Capacity	Electrics	5	6	43923-rebirth.mod
+43983-rebirth.mod	Advanced Battery Power	Electrics	5	6	43923-rebirth.mod
+43981-rebirth.mod	Amplified Generators	Electrics	5	2	42175-rebirth.mod
+1962-gamedata.base	Baking	Farming	1	0	
+43317-rebirth.mod	Cactus Farming	Farming	1	0	2225-gamedata.base
+43962-rebirth.mod	Cooking	Farming	1	0	
+42176-rebirth.mod	Cotton Farming	Farming	1	0	
+2225-gamedata.base	Wheatstraw Farming	Farming	1	0	
+43964-rebirth.mod	Advanced Cooking	Farming	2	0	
+43963-rebirth.mod	Desert Cooking	Farming	2	0	
+52281-rebirth.mod	Grog Distillation	Farming	2	0	
+2024-gamedata.base	Hemp Farming	Farming	2	0	
+1938-gamedata.base	Rum Brewing	Farming	2	0	
+52161-rebirth.mod	Sake Distillation	Farming	2	0	
+55235-rebirth.mod	Hashish Production	Farming	3	0	
+1533315-rebirth.mod	Automatic Flour Grinding	Farming	4	0	1962-gamedata.base
+50024-rebirth.mod	Hydroponic Hemp	Farming	5	0	50023-rebirth.mod 2024-gamedata.base
+50027-rebirth.mod	Hydroponic Vegetables	Farming	5	0	50023-rebirth.mod
+50028-rebirth.mod	Hydroponic Wheatstraw	Farming	5	0	50023-rebirth.mod 2225-gamedata.base
+50023-rebirth.mod	Hydroponics	Farming	5	0	
+46045-rebirth.mod	Building Materials	Industry	1	0	
+2087-gamedata.base	Improved Stone Mining	Industry	1	3	
+42185-rebirth.mod	Iron Plates	Industry	1	4	
+1884-gamedata.base	Storage Boxes	Industry	1	0	
+2949-gamedata.base	Storage Boxes: Farming	Industry	1	0	
+2948-gamedata.base	Storage Boxes: Ore	Industry	1	0	
+42174-rebirth.mod	Powered Stone Refinery	Industry	2	0	
+1890-gamedata.base	Stone Refinery Upgrade	Industry	2	3	42174-rebirth.mod
+2947-gamedata.base	Storage Boxes: Crafting	Industry	2	0	
+1928-gamedata.base	Wells II	Industry	2	0	
+2089-gamedata.base	Automated Mining Tech	Industry	3	0	2087-gamedata.base
+2099-gamedata.base	Ore Drill	Industry	3	2	
+97859-rebirth.mod	Rain Collector	Industry	3	0	1928-gamedata.base
+2120-gamedata.base	Steel Bars	Industry	3	3	
+1929-gamedata.base	Wells III	Industry	3	0	1928-gamedata.base
+2088-gamedata.base	Advanced Stone Mining	Industry	4	2	2089-gamedata.base 2087-gamedata.base
+64563-rebirth.mod	Semi-Automatic Ore Drill	Industry	4	0	2099-gamedata.base 2089-gamedata.base
+64562-rebirth.mod	Fully Automatic Ore Drill	Industry	5	0	64563-rebirth.mod 2089-gamedata.base
+43968-rebirth.mod	Hybrid Stone Mine	Industry	5	0	2088-gamedata.base 1890-gamedata.base
+1532832-rebirth.mod	Iron Plates IV	Industry	5	0	42185-rebirth.mod
+43965-rebirth.mod	Automated Hybrid Mine	Industry	6	0	43968-rebirth.mod
+2058-gamedata.base	Basic Weapon Grades	Smithing	1	5	52323-rebirth.mod
+52323-rebirth.mod	Basic Weapon Smithing	Smithing	1	0	
+2932-gamedata.base	Clothing Manufacture	Smithing	1	0	
+52332-rebirth.mod	Hats and Headgear	Smithing	1	0	2932-gamedata.base
+2933-gamedata.base	Simple Clothing Types	Smithing	1	0	2932-gamedata.base
+97084-rebirth.mod	Crossbow Bolts	Smithing	2	0	
+2233-gamedata.base	Heavy Weapons	Smithing	2	0	
+2026-gamedata.base	Leather Armour Crafting	Smithing	2	0	
+3961-gamedata.base	Weapon Melting	Smithing	2	0	
+2106-gamedata.base	Advanced Weapon Smithing	Smithing	3	2	
+97088-rebirth.mod	Crossbow Crafting	Smithing	3	0	97084-rebirth.mod
+2270-gamedata.base	Medicine	Smithing	3	0	2263-gamedata.base
+2297-gamedata.base	Plate Armour Crafting	Smithing	3	0	
+3064-gamedata.base	Splints	Smithing	3	0	2263-gamedata.base
+2271-gamedata.base	Advanced Medicine	Smithing	4	0	2270-gamedata.base
+3065-gamedata.base	Advanced Splints	Smithing	4	0	3064-gamedata.base
+52310-rebirth.mod	Advanced Weapon Grades	Smithing	4	5	2058-gamedata.base
+2298-gamedata.base	Chain Armour Crafting	Smithing	4	0	
+53083-rebirth.mod	Edgewalkers	Smithing	6	0	52310-rebirth.mod 2106-gamedata.base
+2729-gamedata.base	Lockpick Training	Training	1	0	
+1889-gamedata.base	Simple Training Dummies	Training	1	0	
+43874-rebirth.mod	Assassin Training	Training	2	0	
+1897-gamedata.base	Better Training Dummies	Training	2	0	1889-gamedata.base
+2731-gamedata.base	Lockpick Training II	Training	2	0	2729-gamedata.base
+97504-rebirth.mod	Thievery Training	Training	2	0	
+3001-gamedata.base	Turret Training	Training	2	0	
+3005-gamedata.base	Turret Training II	Training	2	0	3001-gamedata.base
+1898-gamedata.base	Advanced Training Dummies	Training	3	0	1897-gamedata.base
+43875-rebirth.mod	Assassin Training II	Training	3	0	43874-rebirth.mod
+97505-rebirth.mod	Thievery Training II	Training	3	0	97504-rebirth.mod
+3006-gamedata.base	Turret Training III	Training	3	0	3005-gamedata.base
+43876-rebirth.mod	Assassin Training III	Training	4	0	43875-rebirth.mod
+97502-rebirth.mod	Lockpick Training III	Training	4	0	2731-gamedata.base
+97506-rebirth.mod	Thievery Training III	Training	4	0	97505-rebirth.mod

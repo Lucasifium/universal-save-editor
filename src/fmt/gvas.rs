@@ -1439,7 +1439,7 @@ fn document(mut p: P, props: Map<String, Value>, name: String, raw: Arc<Vec<u8>>
             p.editable.push((ptr, id));
         }
     }
-    let editable: HashMap<String, usize> = p.editable.into_iter().collect();
+    let editable: crate::pointers::PtrMap = p.editable.into_iter().collect();
     let enums = Arc::new(enums.into_iter().map(|(k, v)| (k, Arc::new(v))).collect());
     let backend = GvasBackend { raw, leaves: p.leaves, passive_lists: p.passive_lists, enums };
     TreeDoc::new(view, editable, name, Box::new(backend))

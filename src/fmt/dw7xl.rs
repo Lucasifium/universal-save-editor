@@ -71,7 +71,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             continue;
         }
         let n = format!("Officer {:02}", i + 1);
-        b.ranged(&["Officers", &n, "Health"], at + 6, Kind::U16, 0, 1000);
+        b.ranged(&["Officers", &n, "Health"], at + 6, Kind::U16, 1, 1000);
         b.ranged(&["Officers", &n, "Attack"], at + 8, Kind::U16, 1, 1400);
         b.ranged(&["Officers", &n, "Defense"], at + 10, Kind::U16, 1, 1400);
         b.ranged(&["Officers", &n, "Power"], at + 12, Kind::U16, 0, 100);
@@ -101,6 +101,8 @@ mod tests {
         doc.set("/Army/Gold", 999_999.into()).unwrap();
         doc.set("/Officers/Officer 01/Attack", 1400.into()).unwrap();
         assert!(doc.set("/Officers/Officer 01/Power", 500.into()).is_err());
+        // No health is how an unused place looks.
+        assert!(doc.set("/Officers/Officer 01/Health", 0.into()).is_err());
         let out = doc.to_bytes().unwrap();
         assert!(unpack(&out).is_some());
         assert_eq!(parse(&out).unwrap().view.pointer("/Army/Gold").unwrap(), 999_999);

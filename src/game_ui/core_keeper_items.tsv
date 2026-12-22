@@ -1,0 +1,1905 @@
+1	a	600	240	0	Copper Shovel
+2	a	603	800	0	Ancient Pickaxe
+3	a	603	400	0	Copper Pickaxe
+4	a	1200	1	0	Watering Can
+5	a	1200	1	0	Large Watering Can
+6	a	608	200	0	Roofing Gadget
+7	x	602	1	1	Leash
+8	x	602	1	0	Cattle Transport Box
+10	a	603	200	0	Wood Pickaxe
+11	a	600	100	0	Wood Shovel
+12	a	601	250	0	Copper Hoe
+13	a	601	50	0	Wooden Hoe
+15	a	603	550	0	Tin Pickaxe
+16	a	600	320	0	Tin Shovel
+17	a	601	150	0	Tin Hoe
+18	a	606	1	0	Bug Net
+20	a	603	800	0	Iron Pickaxe
+21	a	600	450	0	Iron Shovel
+22	a	601	250	0	Iron Hoe
+23	a	1250	250	0	Garden Trowel
+30	a	603	800	0	Scarlet Pickaxe
+31	a	601	250	0	Scarlet Hoe
+32	a	600	550	0	Scarlet Shovel
+34	a	1250	250	0	Octarine Garden Trowel
+35	a	603	800	0	Octarine Pickaxe
+36	a	600	650	0	Octarine Shovel
+37	a	603	800	0	Galaxite Pickaxe
+38	a	600	650	0	Galaxite Shovel
+39	a	1201	1	0	Bucket
+41	a	603	800	0	Solarite Pickaxe
+45	a	603	1	0	Soul Seeker
+50	a	605	1	0	Wood Fishing Rod
+51	a	605	1	0	Tin Fishing Rod
+52	a	605	1	0	Iron Fishing Rod
+53	a	605	1	0	Scarlet Fishing Rod
+54	a	605	1	0	Octarine Fishing Rod
+55	a	605	1	0	Galaxite Fishing Rod
+56	a	605	1	0	Solarite Fishing Rod
+60	a	607	200	0	Copper Sledge Hammer
+61	a	607	300	0	Tin Sledge Hammer
+62	a	607	400	0	Iron Sledge Hammer
+63	a	607	450	0	Scarlet Sledge Hammer
+64	a	607	500	0	Octarine Sledge Hammer
+65	a	607	600	0	Galaxite Sledge Hammer
+70	a	604	1	0	Red Paint Brush
+71	a	604	1	0	Yellow Paint Brush
+72	a	604	1	0	Green Paint Brush
+73	a	604	1	0	Purple Paint Brush
+74	a	604	1	0	Blue Paint Brush
+75	a	604	1	0	Brown Paint Brush
+76	a	604	1	0	White Paint Brush
+77	a	604	1	0	Black Paint Brush
+78	a	604	1	0	Orange Paint Brush
+79	a	604	1	0	Cyan Paint Brush
+80	a	604	1	0	Pink Paint Brush
+81	a	604	1	0	Gray Paint Brush
+82	a	604	1	0	Peach Paint Brush
+83	a	604	1	0	Teal Paint Brush
+90	a	609	250	0	Hand Drill
+91	a	610	250	0	Obliteration Ray
+92	a	609	250	0	Scarlet Hand Drill
+100	a	800	1	1	Chest
+101	a	800	1	1	Larva Hive Chest
+102	a	800	1	1	Mold Covered Chest
+103	a	800	1	1	Ancient Chest
+104	a	800	1	1	Seashell Chest
+105	a	800	1	1	Golden Ancient Chest
+106	a	800	1	1	Smoldering Chest
+107	a	800	1	1	Gingerbread House Chest
+108	a	800	1	1	Valentine's Chest
+109	a	800	1	1	Alien Tech Chest
+110	a	800	1	1	Torch
+111	a	800	1	1	Campfire
+112	a	800	1	1	Decorative Torch
+115	a	800	1	1	Crystal Lamp
+120	a	800	1	1	Decorative Pot
+121	a	800	1	1	Planter Box
+125	a	800	1	1	Pedestal
+126	a	800	1	1	Stone Pedestal
+127	a	800	1	1	Blue Glass Pedestal
+128	a	800	1	1	Deceased Explorer
+129	a	800	1	1	Decorative Skeleton
+135	a	800	1	1	Wood Stool
+136	a	800	1	1	Wood Table
+137	a	800	1	1	Painting
+138	a	800	1	1	Wooden Pillar
+139	a	800	1	1	Floor Pillow
+140	a	800	1	1	Lamp
+145	a	800	1	1	Signal Speaker
+150	x	800	1	1	Large Shiny Glimmering Object
+151	x	800	1	1	Thumper
+152	x	800	1	1	Bait Pillar
+153	x	800	1	1	Wind Organ of Wilderness
+154	x	800	1	1	Wind Organ of Ice
+155	x	800	1	1	Wind Organ of Fire
+156	x	800	1	1	Wind Organ of Void
+170	a	800	1	1	Titan's Chest
+171	a	800	1	1	Glurch Chest
+172	a	800	1	1	Ghorm Chest
+173	a	800	1	1	Hive Mother Chest
+174	a	800	1	1	Ivy's Chest
+175	a	800	1	1	Golden Titan's Chest
+176	a	800	1	1	Morpha's Chest
+177	a	800	1	1	Floating Titan's Chest
+178	a	800	1	1	King Slime's Chest
+179	a	800	1	1	Igneous' Chest
+180	a	800	1	1	Haunted Hive Mother Chest
+184	a	800	1	1	Desert Prince Chest
+185	a	800	1	1	Desert Queen Chest
+186	a	800	1	1	Desert King Chest
+187	a	800	1	1	Music Sheet Stand
+188	a	800	1	1	Wash Basin
+189	a	800	1	1	Atlantean Worm Chest
+190	a	800	1	1	Druidra Chest
+191	a	800	1	1	Crydra Chest
+192	a	800	1	1	Pyrdra Chest
+193	a	800	1	1	Core Tech Chest
+194	a	800	1	1	Urschleim's Chest
+195	a	800	1	1	Terrarium
+196	a	800	1	1	Aquarium
+197	a	800	1	1	Beach Terrarium
+198	a	800	1	1	Desert Terrarium
+199	a	800	1	1	Wilderness Terrarium
+200	a	800	1	1	Crystal Terrarium
+201	a	800	1	1	Passage Terrarium
+202	a	800	1	1	Sunken Aquarium
+203	a	800	1	1	Rocky Aquarium
+204	a	800	1	1	Wilderness Aquarium
+205	a	800	1	1	Crystal Aquarium
+206	a	800	1	1	Passage Aquarium
+207	a	800	1	1	Malugaz Chest
+208	a	800	1	1	Colossal Cicada Chest
+209	a	800	1	1	Metal Table
+210	a	800	1	1	Locked Copper Chest
+211	a	800	1	1	Copper Chest
+212	x	1500	1	1	Copper Key
+213	a	800	1	1	Locked Iron Chest
+214	a	800	1	1	Iron Chest
+215	x	1500	1	1	Iron Key
+216	a	800	1	1	Locked Scarlet Chest
+217	a	800	1	1	Scarlet Chest
+218	x	1500	1	1	Scarlet Key
+219	a	800	1	1	Locked Octarine Chest
+220	a	800	1	1	Octarine Chest
+221	x	1500	1	1	Octarine Key
+222	a	800	1	1	Locked Galaxite Chest
+223	a	800	1	1	Galaxite Chest
+224	x	1500	1	1	Galaxite Key
+225	a	800	1	1	Locked Solarite Chest
+226	a	800	1	1	Solarite Chest
+227	x	1500	1	1	Solarite Key
+228	a	800	1	1	Cultist Chest
+229	a	800	1	1	S.A.H.A.B.A.R. Chest
+285	a	800	1	1	Azeos Chest
+286	a	800	1	1	Ra-Akar Chest
+287	a	800	1	1	Omoroth Chest
+300	a	800	1	1	Dirt Block
+301	a	800	1	1	Stone Block
+302	a	800	1	1	Stone Bricks Wall
+303	a	800	1	1	Clay Block
+320	a	800	1	1	Wood Wall
+321	a	800	1	1	Larva Hive Block
+325	a	800	1	1	Grass Block
+326	a	800	1	1	Mold Block
+327	a	800	1	1	Beach Block
+328	a	800	1	1	Sand Block
+329	a	800	1	1	Turf Block
+330	a	800	1	1	Metropolis Block
+331	a	800	1	1	Desert Block
+332	a	800	1	1	Lava Rock Block
+333	a	800	1	1	Desert Temple Block
+334	a	800	1	1	Maze Block
+335	a	800	1	1	Snow Block
+350	a	800	1	1	Obsidian Block
+351	a	800	1	1	Paintable Wall
+352	a	800	1	1	Scarlet Wall
+353	a	800	1	1	Coral Wall
+354	a	800	1	1	Galaxite Wall
+355	x	800	1	1	Explosives Deposit
+356	a	800	1	1	Glass Wall
+357	a	800	1	1	Meadow Block
+358	a	800	1	1	Straw-bale Wall
+359	a	800	1	1	Crystal Block
+360	a	800	1	1	Alien Tech Block
+361	a	800	1	1	Gleam Wood Wall
+362	a	800	1	1	Thermite Wall
+363	a	800	1	1	Dark Stone Block
+364	a	800	1	1	Fossil Block
+365	a	800	1	1	Oasis Block
+366	a	800	1	1	Poison Berry Wall
+367	a	800	1	1	Molten Wall
+368	a	800	1	1	Excavation Block
+369	a	800	1	1	Industrial Block
+370	a	800	1	1	Tuff Block
+371	a	800	1	1	Silicate Block
+372	a	800	1	1	Void Infused Tuff Block
+373	a	800	1	1	Moss Block
+400	a	800	1	1	Dirt Ground
+401	a	800	1	1	Stone Ground
+402	a	800	1	1	Larva Hive Ground
+403	a	800	1	1	Grass Ground
+404	a	800	1	1	Mold Ground
+405	a	800	1	1	Beach Sand Ground
+406	a	800	1	1	Clay Ground
+407	a	800	1	1	Sand Ground
+408	a	800	1	1	Turf Ground
+409	a	800	1	1	City Floor
+410	a	800	1	1	Desert Sand Ground
+411	a	800	1	1	Lava Rock Ground
+412	a	800	1	1	Temple Floor
+413	a	800	1	1	Maze Floor
+414	a	800	1	1	Snow Ground
+415	a	800	1	1	Meadow Ground
+416	a	800	1	1	Dark Stone Ground
+417	a	800	1	1	Crystal Ground
+418	a	800	1	1	Alien Tech Floor
+450	a	800	1	1	Obsidian Ground
+950	a	800	1	1	Locked Relucite Chest
+951	a	800	1	1	Relucite Chest
+952	x	1500	1	1	Relucite Key
+1001	m	0	1	1	Copper Bar
+1002	m	0	1	1	Iron Bar
+1003	m	0	1	1	Gold Bar
+1004	m	0	1	1	Scarlet Bar
+1005	m	0	1	1	Tin Bar
+1006	m	0	1	1	Octarine Bar
+1007	m	0	1	1	Galaxite Bar
+1008	m	0	1	1	Solarite Bar
+1009	m	0	1	1	Pandorium Bar
+1010	m	0	1	1	Relucite Bar
+1025	m	0	1	1	Glass Piece
+1030	m	0	1	1	Plank
+1031	m	0	1	1	Coral Wood Plank
+1032	m	0	1	1	Gleam Wood Plank
+1200	a	800	1	1	Egg Incubator
+1201	a	1100	1	1	Pet Pellet
+1202	a	1100	1	1	Rare Candy
+1203	a	1100	1	1	Beast Booster
+1204	a	800	1	1	Pet Bed
+1205	a	800	1	1	Perch Pole
+1206	a	800	1	1	Naptree Nook
+1207	a	800	1	1	Woof Cabin
+1220	a	0	1	1	Loyal Egg
+1221	x	602	1	0	Cracked Loyal Egg
+1222	x	802	1	0	Subterrier
+1223	a	0	1	1	Curious Egg
+1224	x	602	1	0	Cracked Curious Egg
+1225	x	802	1	0	Embertail
+1226	a	0	1	1	Lively Egg
+1227	x	602	1	0	Cracked Lively Egg
+1228	x	802	1	0	Owlux
+1229	a	0	1	1	Oozy Egg
+1230	x	602	1	0	Cracked Oozy Egg
+1231	x	802	1	0	Jr. Orange Slime
+1232	a	0	1	1	Nimble Egg
+1233	x	602	1	0	Cracked Nimble Egg
+1234	x	802	1	0	Fanhare
+1235	a	0	1	1	Oozy Slippery Egg
+1236	x	602	1	0	Cracked Oozy Slippery Egg
+1237	x	802	1	0	Jr. Blue Slime
+1238	a	0	1	1	Oozy Poison Egg
+1239	x	602	1	0	Cracked Oozy Poison Egg
+1240	x	802	1	0	Jr. Purple Slime
+1241	a	0	1	1	Oozy Lava Egg
+1242	x	602	1	0	Cracked Oozy Lava Egg
+1243	x	802	1	0	Jr. Lava Slime
+1244	a	0	1	1	Oozy Royal Egg
+1245	x	602	1	0	Cracked Oozy Royal Egg
+1246	x	802	1	0	Prince Slime
+1247	x	802	1	0	Pheromoth
+1248	a	0	1	1	Fuzzy Egg
+1249	x	602	1	0	Cracked Fuzzy Egg
+1250	a	0	1	1	Squishy Egg
+1251	x	602	1	0	Cracked Squishy Egg
+1252	x	802	1	0	Snugglygrade
+1253	x	802	1	0	Arcane Symbiote
+1254	a	0	1	1	Arcane Egg
+1255	x	602	1	0	Cracked Arcane Egg
+1256	a	0	1	1	Pest Egg
+1257	x	602	1	0	Cracked Pest Egg
+1258	x	802	1	0	Electro-Pet
+1259	a	0	1	1	Nocturnal Egg
+1260	x	602	1	0	Cracked Nocturnal Egg
+1261	x	802	1	0	Earie
+1262	a	0	1	1	Hoppy Egg
+1263	x	602	1	0	Cracked Hoppy Egg
+1264	x	802	1	0	Hoppet
+1265	a	0	1	1	Lazy Egg
+1266	x	602	1	0	Cracked Lazy Egg
+1267	x	802	1	0	Cattiva
+1268	a	0	1	1	Glimmering Egg
+1269	x	602	1	0	Cracked Glimmering Egg
+1270	x	802	1	0	Azeos Jr.
+1301	a	800	1	1	Feeding Tray
+1400	a	0	1	1	Owlboy - Main Title
+1401	a	0	1	1	Core Keeper - Base Theme
+1402	a	0	1	1	CSD!3!? – It's Dangerous To Go Alone
+1403	a	0	1	1	Happy Birthday To You
+1404	a	0	1	1	Terraria - Journey's Beginning
+1405	a	0	1	1	Stardew Valley - Spring (It's a Big World Outside)
+1406	a	0	1	1	Valheim - Meadows
+1500	m	0	1	1	Copper Ore
+1505	m	0	1	1	Tin Ore
+1510	m	0	1	1	Iron Ore
+1520	m	0	1	1	Gold Ore
+1521	m	0	1	1	Scarlet Ore
+1522	m	0	1	1	Octarine Ore
+1523	m	0	1	1	Galaxite Ore
+1524	m	0	1	1	Solarite Ore
+1525	m	0	1	1	Pandorium Ore
+1526	m	0	1	1	Relucite Ore
+1600	m	0	1	1	Ancient Gemstone
+1601	m	0	1	1	Jungle Emerald
+1602	m	0	1	1	Ocean Sapphire
+1603	m	0	1	1	Desert Ruby
+1610	m	0	1	1	Wood
+1611	x	1	1	1	Thorn Wood
+1612	m	0	1	1	Coral Wood
+1613	m	0	1	1	Gleam Wood
+1630	m	0	1	1	Slime
+1631	m	0	1	1	Poison Slime
+1632	m	0	1	1	Slippery Slime
+1633	m	0	1	1	Magma Slime
+1640	m	0	1	1	Fiber
+1641	m	0	1	1	Wool
+1642	m	0	1	1	Strolly Poly Plate
+1645	a	1100	1	1	Larva Meat
+1646	a	1100	1	1	Shiny Larva Meat
+1647	m	0	1	1	Mechanical Part
+1648	m	0	1	1	Scrap Parts
+1649	m	0	1	1	Cytoplasm
+1650	m	0	1	1	Calcified Shell
+1651	m	0	1	1	Blasting Dung
+1652	x	0	1	1	Alien Fuse
+1653	x	0	1	1	Corrupted Alloy
+2021	x	0	1	1	Ancient Coin
+2207	x	800	1	1	Solarite Ore Boulder
+2209	x	800	1	1	Pandorium Ore Boulder
+2218	x	800	1	1	Relucite Ore Boulder
+2405	x	800	1	1	Invisible Trailer Wall
+2406	x	800	1	1	Invisible Trailer Wall
+2500	x	0	1	1	Ghorm's Horn
+2501	x	0	1	1	Glurch Eye
+2502	x	0	1	1	Stolen Crystal Heart
+2503	x	800	1	1	Giant Slime Summoning Idol
+2504	x	800	1	1	Ghorm Summoning Idol
+2505	x	800	1	1	Hive Mother Summoning Idol
+2506	x	800	1	1	Malugaz Summoning Idol
+2508	x	800	1	1	Crown Summoning Idol
+2509	x	800	1	1	Haunted Hive Mother Summoning Idol
+2510	x	800	1	1	Core Commander Summoning Idol
+2511	x	602	1	1	Primeval Slime Cell
+2512	x	800	1	1	Corrupted Sap
+2513	x	800	1	1	Hardened Sap
+2514	x	0	1	1	Brood Void Neuron
+2515	x	800	1	1	Profane Override
+3500	a	801	1	1	Yellow Glowbug
+3501	a	801	1	1	Blue Glowbug
+3502	a	801	1	1	Green Glowbug
+3503	a	801	1	1	Red Glowbug
+3504	a	801	1	1	Purple Glowbug
+3510	a	800	1	1	Gem-Jellyfish
+3680	x	602	1	1	Saddle
+3681	x	602	1	1	Racing Saddle
+3901	x	800	1	1	Ancient Hologram Pod
+3905	x	800	1	1	Little Helperling
+3930	x	800	1	1	Mysterious Idol
+3931	x	800	1	1	Slime Oil Idol
+3932	x	800	1	1	Pile of Chum Idol
+3933	x	0	1	1	Cookies & Milk
+3934	x	800	1	1	Seasonal Calendar
+3935	x	800	1	1	Nuclear Battery Idol
+3937	x	800	1	1	Void Idol
+4001	a	800	1	1	Ancient Fountain
+4003	a	800	1	1	Basic Workbench
+4004	a	800	1	1	Furnace
+4005	a	800	1	1	Electronics Table
+4006	a	800	1	1	Greenery Pod
+4007	a	800	1	1	Carpenter's Table
+4008	a	800	1	1	Alchemy Table
+4009	a	800	1	1	Table Saw
+4010	a	800	1	1	Iron Workbench
+4011	a	800	1	1	Copper Anvil
+4012	a	800	1	1	Jewelry Workbench
+4013	a	800	1	1	Cooking Pot
+4014	a	800	1	1	Iron Anvil
+4015	a	800	1	1	Smelter Kiln
+4016	a	800	1	1	Scarlet Workbench
+4017	a	800	1	1	Railway Forge
+4018	a	800	1	1	Painter's Table
+4019	a	800	1	1	Tin Workbench
+4020	a	800	1	1	Tin Anvil
+4021	a	800	1	1	Scarlet Anvil
+4022	a	800	1	1	Automation Table
+4023	a	800	1	1	Cartography Table
+4024	a	800	1	1	Octarine Anvil
+4025	a	800	1	1	Salvage and Repair Station
+4026	a	800	1	1	Distillery Table
+4027	a	800	1	1	Octarine Workbench
+4028	a	800	1	1	Fishing Workbench
+4029	a	800	1	1	Dresser
+4030	a	800	1	1	Proficient Jewelry Workbench
+4031	a	800	1	1	Boat Workbench
+4032	a	800	1	1	Fury Forge
+4033	a	800	1	1	Galaxite Workbench
+4034	a	800	1	1	Galaxite Anvil
+4035	a	800	1	1	Key Casting Table
+4036	a	800	1	1	Go-Kart Workbench
+4037	a	800	1	1	Festive Workbench
+4038	a	800	1	1	Magic Mirror
+4039	a	800	1	1	Mannequin
+4040	a	800	1	1	Valentine Crafting Table
+4041	a	800	1	1	Loom
+4042	a	800	1	1	Music Workbench
+4043	a	800	1	1	Copper Workbench
+4044	a	800	1	1	Glass Smelter
+4045	a	800	1	1	Glass Workbench
+4046	a	800	1	1	Upgrade Station
+4047	a	800	1	1	Solarite Anvil
+4048	a	800	1	1	Livestock Workbench
+4049	a	800	1	1	Solarite Workbench
+4050	a	800	1	1	Samhain Workbench
+4051	x	800	1	1	Hydra Altar
+4052	a	800	1	1	Pouch Workbench
+4053	a	800	1	1	Laboratory Table
+4054	a	800	1	1	Fishing Net
+4055	a	800	1	1	Advanced Automation Table
+4056	a	800	1	1	Relucite Smithing Table
+4057	a	800	1	1	Large Industrial Table
+4058	a	800	1	1	Industrial Table
+4059	a	800	1	1	Critter Catcher
+4060	a	800	1	1	Metalcrafter's Table
+4061	x	1700	1	1	Training Dummy
+4097	x	1	1	1	S.A.H.A.B.A.R. Console
+4099	a	800	1	1	Portal
+4100	a	800	1	1	Electricity Generator
+4151	a	800	1	1	Arrow Sign
+4152	a	800	1	1	Skull Effigy
+4153	a	800	1	1	Brute Sign
+4154	a	800	1	1	Sign
+4155	a	800	1	1	Metropolis Sign
+4156	a	800	1	1	Yellow Warning Sign
+4157	a	800	1	1	Red Warning Sign
+4700	a	800	1	1	Wood Floor
+4701	a	800	1	1	Wood Fence Gate
+4702	a	800	1	1	Wood Fence
+4703	a	800	1	1	Wood Bridge
+4704	a	800	1	1	Stone Floor
+4705	a	800	1	1	Stone Fence Gate
+4706	a	800	1	1	Stone Fence
+4707	a	800	1	1	Stone Bridge
+4708	a	800	1	1	Paintable Floor
+4709	a	800	1	1	Scarlet Floor
+4710	a	800	1	1	Scarlet Fence Gate
+4711	a	800	1	1	Scarlet Fence
+4712	a	800	1	1	Scarlet Bridge
+4713	a	800	1	1	Lit Floor
+4714	a	800	1	1	Coral Floor
+4715	a	800	1	1	Coral Fence Gate
+4716	a	800	1	1	Coral Fence
+4717	a	800	1	1	Coral Bridge
+4718	a	800	1	1	Galaxite Floor
+4719	a	800	1	1	Galaxite Fence Gate
+4720	a	800	1	1	Galaxite Fence
+4721	a	800	1	1	Galaxite Bridge
+4722	a	800	1	1	Glass Floor
+4723	a	800	1	1	Thin Glass Wall
+4724	a	800	1	1	Glass Bridge
+4725	a	800	1	1	Woven Straw Floor
+4726	a	800	1	1	Gleam Wood Floor
+4727	a	800	1	1	Gleam Wood Fence Gate
+4728	a	800	1	1	Gleam Wood Fence
+4729	a	800	1	1	Gleam Wood Bridge
+4750	a	800	1	1	Rug
+4751	a	800	1	1	Woven Mat
+4752	a	800	1	1	Loose Flooring
+4753	a	800	1	1	Rose Petal Flooring
+4760	a	800	1	1	Bed
+4770	a	800	1	1	Wood Door
+4771	a	800	1	1	Stone Door
+4772	a	800	1	1	Scarlet Door
+4773	a	800	1	1	Metal Grate
+4774	a	800	1	1	Gleam Wood Door
+4775	a	800	1	1	Coral Door
+4776	a	800	1	1	Galaxite Door
+4777	a	800	1	1	Tapestry
+4778	a	800	1	1	Banner
+4779	a	800	1	1	Lamp Post
+4800	a	800	1	1	Siren Lamp
+4801	a	800	1	1	Wall Light Bulb
+4802	a	800	1	1	Industrial Bridge
+4803	a	800	1	1	Obsidian Door
+4804	x	1500	1	1	Obsidian Key
+4805	x	800	1	1	Locked Obsidian Door
+5010	a	1300	1	1	Caveling Skull
+5011	a	1300	1	1	Leaf Fossil
+5012	a	1300	1	1	Ammonite
+5013	a	1300	1	1	Geode
+5014	a	1300	1	1	Broken Core Idol
+5015	a	1600	1	0	Ocarina
+5016	a	1300	1	1	Old Amulet
+5017	a	1300	1	1	Ear Plate
+5018	a	1300	1	1	Bone Creole
+5019	a	1300	1	1	Triangle Trinket
+5020	a	1300	1	1	Twisted Agate
+5021	a	1300	1	1	Blood Skull
+5022	a	1300	1	1	Grub Knot
+5023	a	1300	1	1	Petrified Egg
+5024	a	1300	1	1	Old Spore Mask
+5025	a	1300	1	1	Hard Thorn
+5026	a	1300	1	1	Balloon Spore
+5027	a	1300	1	1	Caveling Doll
+5028	a	1300	1	1	Small Caveling Skull
+5029	a	1300	1	1	Golden Feather
+5030	a	1300	1	1	Mechanical Arm
+5031	a	1300	1	1	Dry Butterfly
+5032	a	1300	1	1	Precious Urn
+5033	a	1300	1	1	Amber Chunk
+5034	a	1300	1	1	Petrified Coral
+5035	a	1300	1	1	Mold Dew
+5036	a	1300	1	1	Fungal Bone
+5037	a	1300	1	1	Mildew Leaf
+5038	a	1300	1	1	Chipped Plate
+5039	a	1300	1	1	Stone Cap
+5040	a	1300	1	1	Giant Mite
+5041	a	1300	1	1	Rusty Spoon
+5042	a	1100	1	1	Green Kelp
+5043	a	1300	1	1	Golden Starfish
+5044	a	1300	1	1	Amber Fish Egg
+5045	a	1300	1	1	Soft Sponge
+5046	a	1300	1	1	Adder Stone
+5047	a	1300	1	1	Caveling Perfume
+5048	a	1300	1	1	Enhydro Crystal
+5049	a	1300	1	1	Mucus Amoeba
+5050	a	1300	1	1	Parasite Fossil
+5051	a	1300	1	1	Golden Cocoon
+5052	a	1300	1	1	Grub Pearl
+5053	a	1300	1	1	Giant Germ
+5054	a	1300	1	1	Mold Shell
+5055	a	1300	1	1	Ceremonial Flute
+5056	a	1300	1	1	Data Slate
+5057	a	1300	1	1	Lost Paddle
+5058	a	1300	1	1	Feather Fish Scale
+5059	a	1300	1	1	Caveling Medal
+5060	a	1100	1	1	Rainbow Kelp
+5061	a	1300	1	1	Bubble Pearl
+5062	a	1300	1	1	Black Bubble Pearl
+5063	a	1300	1	1	Sealed Beverage
+5064	a	1300	1	1	Shark Tooth
+5065	a	1300	1	1	Forked Coral
+5066	a	1300	1	1	Petrified Trilobite
+5067	a	1300	1	1	Rusty Fishing Hook
+5068	a	1300	1	1	Fish Fossil
+5069	a	1300	1	1	Fizzy Crystal
+5070	a	1100	1	1	Gray Kelp
+5071	a	1100	1	1	Yellow Kelp
+5072	a	1100	1	1	Pale Kelp
+5073	a	1100	1	1	Red Kelp
+5074	a	1300	1	1	Early Human Skull
+5075	a	1300	1	1	Golden Caveling Mask
+5076	a	1300	1	1	Ancient Gem Plate
+5077	a	1300	1	1	Antique Board Game
+5078	a	1300	1	1	Music Bowl
+5079	a	1300	1	1	Seismic Clock
+5080	a	1300	1	1	Old Journal
+5081	a	1300	1	1	Mysterious Doll Set
+5082	a	1300	1	1	Ritual Goblet
+5083	a	0	1	1	Oracle Card "Entity"
+5084	a	800	1	1	Glurch Figurine
+5085	a	800	1	1	Ivy Figurine
+5086	a	800	1	1	Ghorm Figurine
+5087	a	800	1	1	Hive Mother Figurine
+5088	a	800	1	1	Slime Figurine
+5089	a	800	1	1	Purple Slime Figurine
+5090	a	800	1	1	Red Slime Figurine
+5091	a	800	1	1	Acid Larva Figurine
+5092	a	800	1	1	Larva Figurine
+5093	a	800	1	1	Big Larva Figurine
+5094	a	800	1	1	Hive Larva Figurine
+5095	a	800	1	1	Big Hive Larva Figurine
+5096	a	800	1	1	Caveling Figurine
+5097	a	800	1	1	Caveling Gardener Figurine
+5098	a	800	1	1	Caveling Hunter Figurine
+5099	a	800	1	1	Caveling Shaman Figurine
+5100	a	800	1	1	Infected Caveling Figurine
+5101	a	800	1	1	Caveling Brute Figurine
+5102	a	800	1	1	Azeos Figurine
+5103	a	800	1	1	Malugaz Figurine
+5104	a	800	1	1	Tentacle Figurine
+5105	a	800	1	1	Mold Tentacle Figurine
+5106	a	800	1	1	Snare Plant Figurine
+5107	a	800	1	1	Blue Slime Figurine
+5108	a	0	1	1	Oracle Card "Aura"
+5109	a	0	1	1	Oracle Card "Brilliance"
+5110	a	800	1	1	Awakened Azeos Figurine
+5111	a	1300	1	1	Screen Device
+5112	a	1300	1	1	Caveling Effigy
+5113	a	1300	1	1	Crystal Sphere
+5114	a	1300	1	1	Luxurious Handmirror
+5115	a	1300	1	1	Processor Chip
+5116	a	1300	1	1	Timeless Hourglass
+5117	a	1300	1	1	Playing Dice
+5118	a	1300	1	1	Golden Whistle
+5119	a	1300	1	1	Bent Fork
+5120	a	1300	1	1	Caveling Cup
+5121	a	0	1	1	Oracle Card "Wisdom"
+5122	a	0	1	1	Oracle Card "Metropolis"
+5123	a	0	1	1	Oracle Card "Inspiration"
+5124	a	800	1	1	Core Figurine
+5125	a	800	1	1	Morpha Figurine
+5126	a	800	1	1	Cocoon Figurine
+5127	a	800	1	1	Omoroth Figurine
+5128	a	800	1	1	Bubble Crab Figurine
+5129	a	800	1	1	Core Sentry Figurine
+5130	a	800	1	1	Caveling Scholar Figurine
+5131	a	1300	1	1	Giant Squid Eye
+5132	a	1300	1	1	Golden Needle
+5133	a	1300	1	1	Polished Shell
+5134	a	1300	1	1	Opabinia Fossil
+5135	a	1100	1	1	Blue Kelp
+5136	a	800	1	1	Shrooman Figurine
+5137	a	800	1	1	King Slime Figurine
+5138	a	0	1	1	Oracle Card "Radiance"
+5139	a	0	1	1	Oracle Card "Temperance"
+5140	a	0	1	1	Oracle Card "Endurance"
+5141	a	1300	1	1	Blue Glass Shard
+5142	a	1300	1	1	Charred Caveling Skull
+5143	a	1300	1	1	Caveling Sandal
+5144	a	1300	1	1	Worker Handcuff
+5145	a	1300	1	1	Crystal Spearhead
+5146	a	1300	1	1	Melting Lava Wing
+5147	a	1300	1	1	Plume Ball
+5148	a	1300	1	1	Pickaxe Head
+5149	a	1300	1	1	Desert Diamond
+5150	a	1300	1	1	Black Desert Diamond
+5151	a	1300	1	1	Bag of Marbles
+5152	a	1300	1	1	Ancient Golden Coin
+5153	a	1300	1	1	Incense Bowl
+5154	a	1300	1	1	Ancient Makeup Set
+5155	a	1300	1	1	Caveling Prophet Mask
+5156	a	1300	1	1	Frozen Flame
+5160	a	800	1	1	Igneous Figurine
+5161	a	800	1	1	Ra-Akar Figurine
+5162	a	800	1	1	Bomb Scarab Figurine
+5163	a	800	1	1	Lava Butterfly Figurine
+5164	a	800	1	1	Caveling Assassin Figurine
+5165	a	800	1	1	Lava Slime Figurine
+5166	a	1300	1	1	Broken Gourd
+5167	a	1300	1	1	Kingfish Scale
+5168	a	1300	1	1	Broken Toy Ship
+5169	a	1100	1	1	Flesh Kelp
+5170	a	1300	1	1	Ancient Fishing Hook
+5171	a	1300	1	1	Fusion Alloy
+5172	a	1300	1	1	Starlight Shards
+5173	a	1100	1	1	Dark Blue Kelp
+5174	a	1300	1	1	White Whistle
+5175	a	800	1	1	Haunted Hive Mother Figurine
+5176	a	800	1	1	Frankenbrute Figurine
+5177	a	800	1	1	Pumpking Caveling Figurine
+5178	a	800	1	1	Spookaveling Figurine
+5179	a	800	1	1	Big Dracularva Figurine
+5180	a	800	1	1	Caveling Skirmisher Figurine
+5181	a	800	1	1	Caveling Spearman Figurine
+5182	a	1300	1	1	Crystal Star
+5183	a	1300	1	1	Snow Globe
+5184	a	1300	1	1	Sentry Nutcracker
+5185	a	1300	1	1	Winter Bell
+5186	a	800	1	1	Starwand Shaman Figurine
+5187	a	800	1	1	Snowhead Slime Figurine
+5188	a	800	1	1	Carrot Slime Figurine
+5189	a	800	1	1	Bakery Brute Figurine
+5190	a	800	1	1	Gingerbreadling Figurine
+5191	a	800	1	1	Santa Shrooman Figurine
+5192	a	1300	1	1	Lump of Coal
+5193	a	800	1	1	Pink Rose Bouquet
+5194	a	800	1	1	White Rose Bouquet
+5195	a	800	1	1	Golden Rose Bouquet
+5196	a	1300	1	1	Enchanted Rose
+5197	a	1300	1	1	Rose Water
+5198	a	1300	1	1	Heart of Gold
+5199	a	1300	1	1	Blue Glass Kalimba
+5200	a	1300	1	1	Offspring Capsule
+5201	a	1300	1	1	Homeworld Reminiscence
+5202	a	1300	1	1	Catalyst Gemstone
+5203	a	1300	1	1	Chemical Ration
+5204	a	1300	1	1	Deepspace Log
+5205	a	1300	1	1	Triops Fossil
+5206	a	1300	1	1	Suspended Butterfly
+5207	a	1300	1	1	Crystal Bone
+5208	a	1300	1	1	Agartha Report
+5209	a	1300	1	1	Sparkle Opal
+5210	a	800	1	1	Atlantean Worm Figurine
+5212	a	800	1	1	Mimite Figurine
+5213	a	800	1	1	Orbital Turret Figurine
+5214	a	800	1	1	Nilipede Figurine
+5215	a	800	1	1	Clay Burrower Figurine
+5216	a	800	1	1	Druidra Figurine
+5217	a	800	1	1	Pyrdra Figurine
+5218	a	800	1	1	Crydra Figurine
+5219	a	800	1	1	Core Commander Figurine
+5220	a	800	1	1	Unleashed Core Commander Figurine
+5221	a	800	1	1	Colossal Amoeba Figurine
+5222	a	800	1	1	Sulfur Worm Figurine
+5223	a	800	1	1	Urschleim Figurine
+5224	a	800	1	1	Caveling Mummy Figurine
+5225	a	800	1	1	Shrooman Brute Figurine
+5226	a	800	1	1	Gold Scarab Figurine
+5227	a	800	1	1	Cicada Nymph Figurine
+5228	a	800	1	1	Floracada Figurine
+5229	a	800	1	1	Nimruza Figurine
+5230	a	800	1	1	S.A.H.A.B.A.R. Trophy
+5231	a	800	1	1	Void Larva Figurine
+5232	a	800	1	1	Void Larva Cocoon Figurine
+5233	a	800	1	1	Geobot Miner Figurine
+5234	a	800	1	1	Geobot Patroller Figurine
+5235	a	800	1	1	Geobot Scourer Figurine
+5236	a	800	1	1	Void Caveling Figurine
+5237	a	800	1	1	Void Caveling Shaman Figurine
+5238	a	800	1	1	Void Caveling Brute Figurine
+5239	a	800	1	1	Oblidra Figurine
+5240	a	800	1	1	Wingling Figurine
+5241	a	800	1	1	Searpent Figurine
+5500	a	1100	1	1	Mushroom
+5502	a	1100	1	1	Giant Mushroom
+5503	a	1100	1	1	Amber Larva
+5504	a	800	1	1	Ravine Coral
+5505	a	800	1	1	Stone Moss
+5506	a	800	1	1	Lush Moss
+5507	a	800	1	1	Urban Moss
+5508	a	800	1	1	Fungal Soil
+5509	a	800	1	1	Valley Moss
+5510	a	800	1	1	Clay Moss
+5511	a	800	1	1	Chrysalis
+5512	a	800	1	1	Ground Slime
+5513	a	800	1	1	Ground Acid Slime
+5514	a	800	1	1	Ground Poison Slime
+5515	a	800	1	1	Ground Slippery Slime
+5516	a	800	1	1	Ground Magma Slime
+5517	a	800	1	1	Crystal Crust
+5518	a	800	1	1	Ground Oil
+5520	a	800	1	1	Ancient Crate
+5570	a	800	1	1	Ruins Arc
+5571	a	800	1	1	Ruins Gate
+5572	a	800	1	1	Ruins Tile
+5573	a	800	1	1	Ruins Pillars
+5580	a	800	1	1	Potted Land Algae
+5581	a	800	1	1	Potted Bloom Tree
+5582	a	800	1	1	Potted Plume Tree
+5583	a	800	1	1	Potted Cherry Tree
+5584	a	800	1	1	Potted Lush Tree
+5585	a	800	1	1	Potted Mold Pompom
+5586	a	800	1	1	Potted Abyss Tree
+5587	a	800	1	1	Potted Magma Tulip
+5588	a	800	1	1	Potted Moonbell Tree
+5589	a	800	1	1	Potted Meadow Tree
+5590	a	800	1	1	Potted Lucent Oak
+5591	a	800	1	1	Potted Alien Flower
+5601	a	800	1	1	Colossal Cicada Husk
+5609	a	800	1	1	Hive Growth
+5611	a	800	1	1	Wooden Crate
+5612	a	800	1	1	Flower Vessel
+5616	x	0	1	1	Ancient Feather
+5619	a	800	1	1	Bush
+5620	a	800	1	1	Tall Grass
+5622	a	800	1	1	Lush Tree
+5624	a	800	1	1	Camp Tent
+5625	a	800	1	1	Camp Mattress
+5630	a	800	1	1	Mold Vessel
+5631	x	800	1	0	Large Mold Vessel
+5636	a	800	1	1	Overgrown Wooden Crate
+5639	a	800	1	1	Paradise Tree
+5640	a	800	1	1	Cicada Burrow
+5641	a	800	1	1	Fern
+5642	a	800	1	1	Evergreen Shrub
+5643	a	1100	1	1	Moorshroom
+5646	a	800	1	1	Small Pine Tree
+5647	a	800	1	1	Mossy Soil
+5648	a	800	1	1	Stoneware Pot
+5649	a	800	1	1	Large Stoneware Pot
+5650	a	800	1	1	Tall Pine Tree
+5700	a	800	1	1	Caveling Floor Tile
+5701	a	800	1	1	Broken Stone Pillar
+5702	a	800	1	1	Caveling Pot
+5703	a	800	1	1	Caveling Table
+5704	a	800	1	1	Caveling Chair
+5705	a	800	1	1	Caveling Toilet
+5706	a	800	1	1	Caveling Bed
+5709	a	800	1	1	Water Well
+5710	a	800	1	1	Dark Caveling Floor Tile
+5711	a	800	1	1	Caveling Throne
+5712	a	800	1	1	Roast Firepit
+5713	a	800	1	1	Larva Skewer
+5714	a	800	1	1	Larvaskin Tent
+5715	a	800	1	1	Spear Rack
+5716	a	800	1	1	Broken Clay Kiln
+5717	a	800	1	1	Clay Firing Bucket
+5718	a	800	1	1	Larvaskin Rug
+5719	a	800	1	1	Hive Larvaskin Rug
+5720	a	800	1	1	Small Clamping Frame
+5721	a	800	1	1	Clamping Frame
+5722	a	800	1	1	Clay Pot
+5750	a	800	1	1	Mold Tree
+5751	a	800	1	1	Mold Well
+5752	a	800	1	1	Mold Pillar
+5753	a	800	1	1	Mold Cicada (Sickle)
+5771	a	800	1	1	Rust Pile
+5772	a	800	1	1	Muddled Moss
+5773	a	1100	1	1	Glowing Mushroom
+5775	a	800	1	1	Broken Geobot Patroller
+5776	a	800	1	1	Broken Geobot Charger
+5777	a	800	1	1	Decrepit Geobot Charger
+5778	a	800	1	1	Broken Geobot Swarmer
+5779	a	800	1	1	Decrepit Geobot Swarmer
+5800	a	800	1	1	Beached Jelly
+5803	a	800	1	1	Land Algae
+5804	a	800	1	1	Tall Land Algae
+5805	a	800	1	1	Kelp Tree
+5806	a	800	1	1	Fishing Net Rack
+5807	a	800	1	1	Driftwood Table
+5808	a	800	1	1	Driftwood Stool
+5809	a	800	1	1	Wooden Sign "Core"
+5810	a	800	1	1	Wooden Sign "Tulip"
+5819	a	800	1	1	Metropolis Gate
+5820	a	800	1	1	Core Relief Tile
+5821	a	800	1	1	Gemstone Stone Tile
+5822	a	800	1	1	Cavelings Stone Tile
+5823	a	800	1	1	Scholar Stone Tile
+5824	a	800	1	1	Small Holoboard
+5825	a	800	1	1	Large Holoboard
+5826	a	800	1	1	Broken Holoboard
+5827	a	800	1	1	Big Gold-edged Table
+5828	a	800	1	1	Gold-edged Table
+5829	a	800	1	1	Caveling Stool
+5830	a	800	1	1	Stone Shelf
+5831	a	800	1	1	Large Stone Shelf
+5832	a	800	1	1	Caveling Fireplace
+5833	a	800	1	1	Caveling Pillar
+5834	a	800	1	1	Vending Machine
+5835	a	800	1	1	Broken Vending Machine
+5837	a	0	1	1	Sea Shell
+5840	a	800	1	1	Metropolis Crate
+5842	a	800	1	1	Driftwood Wooden Crate
+5844	a	800	1	1	Large Bicolor Coral
+5845	a	800	1	1	Bicolor Coral
+5846	a	800	1	1	Small Bicolor Coral
+5847	a	800	1	1	Large Crimson Coral
+5848	a	800	1	1	Crimson Coral
+5849	a	800	1	1	Large Dish Coral
+5850	a	800	1	1	Dish Coral
+5860	a	800	1	1	Desert Flower Vessel
+5863	a	800	1	1	Charred Crate
+5864	a	800	1	1	Temple Crate
+5866	a	800	1	1	Oasis Flower Vessel
+5868	a	800	1	1	Desert Shrub
+5869	a	800	1	1	Sandstone Rock
+5870	a	800	1	1	Large Left-Facing Rock Arc
+5871	a	800	1	1	Giant Right-Facing Rock Arc
+5874	a	800	1	1	Plume Tree
+5877	a	800	1	1	Small Sandstone Rock
+5878	a	0	1	1	Scarab Wingcover
+5881	a	800	1	1	Temple Pillar
+5882	a	800	1	1	Angled Glyph Wall
+5883	a	800	1	1	Glyph Wall
+5884	a	800	1	1	Temple Decor Rug
+5885	a	800	1	1	Large Temple Decor Rug
+5886	a	800	1	1	Temple Guardian Statue
+5887	a	800	1	1	Raided Temple Guardian Statue
+5888	a	800	1	1	Glyph Stele
+5889	a	800	1	1	Broken Glyph Stele
+5900	a	800	1	1	Temple Throne
+5901	a	800	1	1	Temple Pedestal
+5902	a	800	1	1	Azeos Urn
+5903	a	800	1	1	Ra-Akar Urn
+5904	a	800	1	1	Omoroth Urn
+5908	a	800	1	1	Raided Grave
+5909	a	800	1	1	Damaged Grave
+5910	a	800	1	1	Servant Grave
+5911	a	800	1	1	Tilted Grave
+5916	a	800	1	1	Lava Rock
+5917	a	800	1	1	Coal Pit
+5918	a	800	1	1	Old Smithing Bellow
+5919	a	800	1	1	Broken Quarry Timber
+5920	a	800	1	1	Large Quarry Timber
+5921	a	800	1	1	Old Wheelbarrow
+5922	a	800	1	1	Large Right-Facing Rock Arc
+5923	a	800	1	1	Giant Left-Facing Rock Arc
+5925	a	800	1	1	Amalgam Basin
+5926	a	800	1	1	Amalgam Vent
+5928	x	0	1	1	Herald Void Neuron
+5940	a	800	1	1	Alien Tech Crate
+5941	x	800	1	0	Large Alien Tech Destructible
+5945	a	800	1	1	Sun Crystal
+5946	x	1	1	0	Large Sun Crystal
+5947	x	800	1	1	Failed Titan
+5949	a	800	1	1	Lucent Oak
+5950	a	800	1	1	Tall Crystal Grass
+5951	a	800	1	1	Crystal Grass
+5952	a	800	1	1	Crystal Tent
+5953	a	800	1	1	Radiation Crystal
+5954	a	800	1	1	Geode Wall Display
+5955	a	800	1	1	Small Obelisk
+5956	a	800	1	1	Tall Obelisk
+5957	a	800	1	1	Singing Crystal
+5958	a	800	1	1	Dysfunctional Coil
+5959	a	800	1	1	Alien Crystal Light
+5960	a	800	1	1	Alien Floor Vent
+5961	a	800	1	1	Small Alien Obelisk
+5962	a	800	1	1	Tall Alien Obelisk
+5970	a	800	1	1	Sulfur Tree
+5971	a	800	1	1	Sulfur Bud
+5972	a	800	1	1	Purple Feather Tree
+5973	a	800	1	1	Small Purple Feather Tree
+5974	a	800	1	1	Cyan Feather Tree
+5975	a	800	1	1	Small Cyan Feather Tree
+5976	a	800	1	1	Tall Barnacle Grass
+5977	a	800	1	1	Barnacle Grass
+5979	a	800	1	1	Pandorium Crystal
+5980	a	800	1	1	Small Pandorium Crystal
+5981	a	800	1	1	Fossil Cluster
+5982	a	800	1	1	Large Fossil Cluster
+5983	a	800	1	1	Rift Statue
+5985	a	800	1	1	Grimy Stone Pillar
+5986	a	800	1	1	Grimy Stone Floor
+5987	a	800	1	1	Stone Lantern
+5988	a	800	1	1	Oasis Stalagmite
+5990	a	800	1	1	Gilded Aloe
+5991	a	800	1	1	Large Gilded Aloe
+5992	a	800	1	1	Water Reed
+5993	x	800	1	1	Colossal Cicada
+6002	a	800	1	1	Tombstone
+6500	a	800	1	1	Lever
+6501	a	800	1	1	Electrical Wire
+6502	a	800	1	1	Ancient Wire
+6504	a	800	1	1	Electrical Door
+6505	a	800	1	1	Logic Circuit
+6507	a	800	1	1	Delay Circuit
+6508	a	800	1	1	Electricity Stick
+6509	a	800	1	1	Dynamite Pack
+6510	a	800	1	1	Pressure Plate
+6511	a	800	1	1	Cross Circuit
+6512	a	800	1	1	Materializer
+6514	x	800	1	1	Ancient Waypoint
+6515	a	800	1	1	Remote Explosive Pack
+6516	a	800	1	1	Pressure Pedestal
+6517	a	800	1	1	Explorer Proximity Sensor
+6518	x	800	1	1	Lowered Electricity Generator
+6519	a	800	1	1	Electrical Drop Gate
+6520	a	800	1	1	Enemy Proximity Sensor
+6521	a	800	1	1	Kinematic Dynamo
+6522	a	800	1	1	T Circuit
+6523	a	800	1	1	L Circuit
+6524	a	800	1	1	I Circuit
+6550	a	800	1	1	Rail
+6551	a	800	1	1	Minecart
+6552	a	800	1	1	Wonky Minecart
+6580	a	800	1	1	Boat
+6581	a	800	1	1	Speeder
+6590	a	800	1	1	Speeder Go-Kart
+6591	a	800	1	1	Renegade Go-Kart
+6592	a	800	1	1	Primitive Go-Kart
+6600	a	800	1	1	Hive Spike Trap
+6601	a	800	1	1	Spike Trap
+6604	a	800	1	1	Poison Spike Trap
+6609	a	800	1	1	Galaxite Trap
+6610	a	800	1	1	Wooden Spike Trap
+6650	a	800	1	1	Drill
+6651	a	800	1	1	Conveyor Belt
+6652	a	800	1	1	Robot Arm
+6653	a	800	1	1	Sprinkler
+6654	a	800	1	1	Stone Turret
+6655	a	800	1	1	Galaxite Turret
+6656	a	800	1	1	Crude Drill
+6657	a	800	1	1	Seed Extractor
+6658	a	800	1	1	Robot Farm Arm
+6659	a	800	1	1	Conveyor Belt Splitter
+6660	a	800	1	1	Shredder
+6661	a	800	1	1	Incinerator
+6662	a	800	1	1	Item Collector
+6663	a	800	1	1	Flame Turret
+6800	a	800	1	1	Grimy Bookshelf
+6801	a	800	1	1	Large Grimy Bookshelf
+6803	a	800	1	1	Grimy Table
+6820	a	100	90	0	Makeshift Goggles
+6821	a	101	100	0	Researcher's Coat
+6822	a	102	95	0	Researcher's Pants
+6823	a	800	1	1	Whiteboard
+6824	a	800	1	1	Water Cooler
+6825	a	800	1	1	Bottled Anomaly
+6826	a	800	1	1	Snacks Vending Machine
+6827	a	800	1	1	Office Crate
+6829	a	500	175	0	Pipe Club
+6830	a	501	720	0	Quill Rifle
+6831	a	1100	1	1	Vit
+6832	a	1100	1	1	Rootbear
+6833	a	1100	1	1	Skip
+6834	a	1100	1	1	Slushie
+6835	a	1100	1	1	Mug of Coffee
+6836	a	1100	1	1	Kizz Cola
+6837	x	800	1	1	Anteverse Portal
+6840	a	800	1	1	Electro-Pest Figurine
+6848	x	1	1	1	Superior Ward Coil
+6849	x	1	1	1	Greater Ward Coil
+6850	x	1	1	1	Ward Coil
+6851	a	800	1	1	Explosive Barrel
+6852	a	800	1	1	Wall Thermostat
+6853	a	800	1	1	Wall Gauge
+6854	a	800	1	1	Wall Metal Sheet
+6858	a	800	1	1	Excavation Sign
+6859	a	800	1	1	Metal Barrel
+6860	a	800	1	1	Reinforced Industrial Box
+6861	a	800	1	1	Metal Industrial Box
+6862	a	800	1	1	Metal Barricade
+6863	a	800	1	1	Metal Pallet
+6864	a	800	1	1	Dull Tree
+6865	a	800	1	1	Column Monument
+6866	a	800	1	1	Sahabar Monument
+6867	a	800	1	1	Gear Monument
+6868	a	800	1	1	Drill Monument
+6869	a	800	1	1	Plain Chest
+6870	a	800	1	1	Pious Caveling Monument
+6871	a	800	1	1	Industrial Pedestal
+6872	a	800	1	1	Aether Candelabra
+6873	a	1300	1	1	Geobot Leg
+6874	a	1300	1	1	Disabled Datapad
+6875	a	1300	1	1	Sahabar Idol
+6876	a	800	1	1	Oblidra Chest
+7100	x	1500	1	1	Azeos Feather Fan
+7200	x	1500	1	1	Omoroth Compass
+7300	x	1500	1	1	Ra-Akar Automaton
+7400	a	1600	1	0	Harp
+7401	a	1600	1	0	Cello
+7402	a	1600	1	0	Flute
+7403	a	1600	1	0	Drumkit
+7404	a	1600	1	0	Pocket Piano
+7900	a	1100	1	1	Meadow Milk
+7901	a	1100	1	1	Marbled Meat
+7902	a	1100	1	1	Dodo Egg
+7903	a	1100	1	1	Orex Truffle
+8001	a	800	1	1	Heart Berry Seed
+8003	a	1100	1	1	Heart Berry
+8004	a	800	1	1	Glow Tulip Seed
+8006	a	1100	1	1	Glow Tulip
+8007	a	800	1	1	Bomb Pepper Seed
+8009	a	1100	1	1	Bomb Pepper
+8010	a	800	1	1	Carrock Seed
+8012	a	1100	1	1	Carrock
+8013	a	800	1	1	Puffungi Seed
+8015	a	1100	1	1	Puffungi
+8016	a	800	1	1	Root Seed
+8018	a	800	1	1	Grub Kapok Seed
+8020	a	800	1	1	Coral Wood Seed
+8022	a	800	1	1	Bloat Oat Seed
+8024	a	1100	1	1	Bloat Oat
+8025	a	800	1	1	Pewpaya Seed
+8027	a	1100	1	1	Pewpaya
+8028	a	800	1	1	Pinegrapple Seed
+8030	a	1100	1	1	Pinegrapple
+8031	a	800	1	1	Grumpkin Seed
+8033	a	1100	1	1	Grumpkin
+8034	a	800	1	1	Sunrice Seed
+8036	a	1100	1	1	Sunrice
+8037	a	800	1	1	Lunacorn Seed
+8039	a	1100	1	1	Lunacorn
+8040	a	800	1	1	Gleam Wood Seed
+8100	a	1100	1	1	Golden Heart Berry
+8101	a	1100	1	1	Golden Glow Tulip
+8102	a	1100	1	1	Golden Bomb Pepper
+8103	a	1100	1	1	Golden Carrock
+8104	a	1100	1	1	Golden Puffungi
+8105	a	1100	1	1	Golden Bloat Oat
+8106	a	1100	1	1	Golden Pewpaya
+8107	a	1100	1	1	Golden Pinegrapple
+8108	a	1100	1	1	Golden Grumpkin
+8109	a	1100	1	1	Golden Sunrice
+8110	a	1100	1	1	Golden Lunacorn
+8200	x	602	1	1	Recall Idol
+8210	x	602	1	1	Hive Mother Scanner
+8211	x	602	1	1	Ghorm the Devourer Scanner
+8212	x	602	1	1	Malugaz the Corrupted Scanner
+8220	x	602	1	1	Azeos the Sky Titan Scanner
+8221	x	602	1	1	Ivy the Poisonous Mass Scanner
+8225	x	602	1	1	Omoroth the Sea Titan Scanner
+8226	x	602	1	1	Morpha the Aquatic Mass Scanner
+8227	x	602	1	1	Ra-Akar the Sand Titan Scanner
+8228	x	602	1	1	Igneous the Molten Mass Scanner
+8229	x	602	1	1	Atlantean Worm Scanner
+8230	x	602	1	1	Core Commander Scanner
+8231	x	602	1	1	Druidra the Wild Titan Scanner
+8232	x	602	1	1	Crydra the Ice Titan Scanner
+8233	x	602	1	1	Pyrdra the Fire Titan Scanner
+8234	x	602	1	1	Urschleim Scanner
+8235	x	602	1	1	Nimruza, Queen of the Burrowed Sands Scanner
+8250	x	602	1	1	Rune Parchment
+8251	x	602	1	1	Glyph Parchment
+8252	x	602	1	1	Empty Crystal
+8253	x	1500	1	1	Admin Key
+8254	x	602	1	1	Cipher Parchment
+8255	x	602	1	1	Thread of Fate
+8257	x	602	1	1	Schematic Parchment
+8259	x	602	1	1	Oblidra the Void Lord Scanner
+8260	x	602	1	1	S.A.H.A.B.A.R. Scanner
+8262	x	602	1	1	Stillwater Echo-Map
+8263	x	602	1	1	Runic Echo-Map
+8265	x	602	1	1	Phantasmal Echo-Map
+8267	x	602	1	1	Fateful Echo-Map
+8269	x	602	1	1	Verdant Echo-Map
+8270	x	602	1	1	Gelid Echo-Map
+8271	x	602	1	1	Pyric Echo-Map
+8280	x	602	1	1	Sacred Echo-Map
+8281	x	602	1	1	Veil Echo-Map
+8300	a	107	1	0	Lantern
+8301	a	107	1	0	Orb Lantern
+8302	a	107	1	0	Small Lantern
+8303	a	107	1	0	Pumpkin Lantern
+8304	a	107	1	0	Pearl Lantern
+8305	a	107	1	0	Soul Lantern
+8320	a	105	100	0	Wooden Shield
+8321	a	105	100	0	Toxic Defender
+8322	a	105	100	0	Octarine Shield
+8323	a	105	100	0	Iron Shield
+8330	a	105	1	0	Minion Detonator
+8331	a	105	1	0	Minion Kindler
+8340	a	105	1	0	Swift Feather
+8341	a	105	1	0	Azeos' Dash Feather
+8350	a	105	1	0	Blue Leather Tome
+8351	a	105	1	0	Golden Jellyfish
+8352	a	105	1	0	Caveling ID
+8353	a	105	1	0	Turtle Shell
+8354	a	105	1	0	Omoroth's Beak
+8355	a	105	100	0	Sentry Shield
+8356	a	105	1	0	Royal Gel
+8357	a	105	1	0	Crystal Meteor Chunk
+8358	a	105	100	0	Scorching Aegis
+8359	a	105	1	0	Concealed Blade
+8360	a	105	1	0	Smithing Glove
+8361	a	105	1	0	Oracle Deck
+8362	a	105	1	0	Core Iris
+8363	a	105	1	0	Pet Rock
+8364	a	105	100	0	Hydra Bone Shield
+8365	a	105	1	0	Hydra Tooth
+8366	a	105	1	0	Trinity Heart
+8368	a	105	1	0	Rift Lens
+8369	a	105	1	0	Moonstone
+8370	a	105	1	0	Scratched Stone
+8371	a	105	1	0	Magnet
+8372	a	105	1	0	Remote Boom Clicker
+8373	a	105	1	0	Hookshot
+8374	a	105	1	0	Gilded Hookshot
+8380	a	105	1	1	Spicy Lure
+8381	a	105	1	1	Sweet Lure
+8382	a	105	1	1	Glowing Lure
+8383	a	105	1	1	Sticky Lure
+8384	a	105	1	1	Expert Lure
+8385	a	105	1	1	Purple Lure
+8386	a	105	1	1	Green Lure
+8387	a	105	1	1	Red Lure
+8400	a	106	1	0	Miner Backpack
+8401	a	106	1	0	Ghorm's Stomach Backpack
+8402	a	106	1	0	Scarlet Shell Backpack
+8403	a	106	1	0	Explorer Backpack
+8404	a	106	1	0	Octarine Backpack
+8405	a	106	1	0	Morpha's Bubble Backpack
+8406	a	106	1	0	Small Backpack
+8407	a	106	1	0	Scholar Backpack
+8450	x	108	1	0	Small Ore and Block Pouch
+8451	x	108	1	0	Medium Ore and Block Pouch
+8452	x	108	1	0	Small Seed and Crop Pouch
+8453	x	108	1	0	Medium Seed and Crop Pouch
+8454	x	108	1	0	Small Valuable Pouch
+8455	x	108	1	0	Medium Valuable Pouch
+8456	x	108	1	0	Small Fish Pouch
+8457	x	108	1	0	Medium Fish Pouch
+8458	x	108	1	0	Large Ore and Block Pouch
+8459	x	108	1	0	Large Seed and Crop Pouch
+8460	x	108	1	0	Large Valuable Pouch
+8461	x	108	1	0	Large Fish Pouch
+8462	x	108	1	0	Potion Pouch
+8463	x	108	1	0	Medium Potion Pouch
+8464	x	108	1	0	Large Potion Pouch
+8465	x	108	1	0	Critter Pouch
+8466	x	108	1	0	Medium Critter Pouch
+8467	x	108	1	0	Large Critter Pouch
+8500	a	100	90	0	Copper Helm
+8501	a	100	45	0	Wood Helm
+8502	a	100	40	0	Peasant Hat
+8503	a	100	90	0	Caveling Hood
+8504	a	100	90	0	Iron Helm
+8505	a	100	90	0	Bronze Helm
+8509	a	100	90	0	Carapace Helm
+8510	a	100	90	0	Larva Helm
+8511	a	100	90	0	Scarlet Helm
+8512	a	100	90	0	Hunter Hood
+8513	a	100	90	0	Farmer's Hat
+8514	a	100	90	0	Octarine Helm
+8515	a	100	90	0	Radical Rabbit Ears
+8516	a	100	90	0	Scholar's Hood
+8517	a	100	90	0	Diving Helm
+8518	a	100	90	0	Slime Helm
+8519	a	100	90	0	Sentry Helm
+8520	a	100	90	0	Sunglasses
+8521	a	100	90	0	Omoroth's Helm
+8522	a	100	90	0	King Slime Crown
+8523	a	100	90	0	Galaxite Helm
+8524	a	100	90	0	Assassin Hood
+8525	a	100	90	0	Magma Horn Armor
+8526	a	100	90	0	Scarab Visor
+8527	a	100	90	0	Miner's Protective Helm
+8528	a	100	90	0	Paladin Mask
+8529	a	100	90	0	Pumpkin Head
+8530	a	100	90	0	Spooky Blanket Hood
+8531	a	100	90	0	Frankenbrute Head
+8532	a	100	90	0	Godsent King Mask
+8533	a	100	90	0	Skirmisher Cap
+8534	a	100	90	0	Festive Hat
+8535	a	100	90	0	Gingerbreadman Head
+8536	a	100	90	0	Gingerbread Hood
+8537	a	100	90	0	Snowman Hat
+8538	a	100	45	0	Flower Crown
+8539	a	100	90	0	Top Hat
+8540	a	100	85	0	Explorer's Hat
+8541	a	100	85	0	Chef's Hat
+8542	a	100	90	0	Radical Rabbit Headband
+8543	a	100	50	0	Adventurer's Hat
+8544	a	100	90	0	Wildwarden Mask
+8545	a	100	90	0	Ranger Hood
+8546	a	100	90	0	Shrooman Cap
+8547	a	100	90	0	Pot Lid
+8548	a	100	90	0	Shaman Skull
+8549	a	100	90	0	Hivebone Helm
+8550	a	100	90	0	Mercenary Headband
+8551	a	100	90	0	Moldweb Helm
+8552	a	100	90	0	Plague Mask
+8553	a	100	90	0	Solarite Barbute
+8554	a	100	90	0	Atlantean Worm Helmet
+8555	a	100	90	0	Cooking Pot Lid
+8556	a	100	90	0	Ninja Cowl
+8557	a	100	90	0	Cosmos Visor Helm
+8558	a	100	90	0	Hazmat Helm
+8559	a	100	90	0	Hydra Bone Helm
+8560	a	100	90	0	Core Commander Helm
+8561	a	100	90	0	Corrupt Warden Mask
+8562	a	100	90	0	Witch Doctor Hat
+8563	a	100	90	0	Grim Hood
+8564	a	100	90	0	Apprentice Hat
+8565	a	100	90	0	Sorcerer Hood
+8566	a	100	90	0	Arcane Monk Blindfold
+8567	a	100	90	0	Pandorium Helm
+8568	a	100	90	0	Sulfossil Helmet
+8569	a	100	90	0	Chieftain Headdress
+8570	a	100	90	0	Soaring Headgear
+8571	a	100	90	0	Tassel Earrings
+8572	a	100	90	0	Lily Pad Hat
+8573	a	100	90	0	Desert Guardian Mask
+8574	a	100	90	0	Blast Helmet
+8575	a	100	90	0	Dreamer Headband
+8576	a	100	90	0	Pajama Cap
+8577	a	100	90	0	Shadow Helmet
+8578	a	100	90	0	Void-Fused Helmet
+8579	a	100	90	0	Inventor Goggles
+8580	a	100	90	0	Welder Helmet
+8581	a	100	90	0	Scarf
+8582	a	100	90	0	Bandana
+8600	a	101	100	0	Copper Breastplate
+8601	a	101	75	0	Wood Chest
+8602	a	101	50	0	Peasant Chest
+8603	a	101	100	0	Caveling Chest
+8604	a	101	100	0	Iron Breastplate
+8605	a	101	100	0	Bronze Breastplate
+8609	a	101	100	0	Carapace Breastplate
+8610	a	101	100	0	Larva Chest
+8611	a	101	100	0	Scarlet Breastplate
+8612	a	101	100	0	Hunter Cloak
+8613	a	101	100	0	Ivy's Thorn Harness
+8614	a	101	100	0	Octarine Breastplate
+8615	a	101	100	0	Scholar's Cloak
+8616	a	101	100	0	Kelp Mantle
+8617	a	101	100	0	Slime Armor
+8618	a	101	100	0	Towel
+8619	a	101	100	0	Green Bikini Top
+8620	a	101	100	0	Blue Bikini Top
+8621	a	101	100	0	Red Bikini Top
+8622	a	101	100	0	Omoroth's Chestplate
+8623	a	101	100	0	Galaxite Torso
+8624	a	101	100	0	Assassin Cloak
+8625	a	101	100	0	Magma Torso Armor
+8626	a	101	100	0	Scarab Harness
+8627	a	101	100	0	Miner's Labor Suit
+8628	a	101	100	0	Paladin Harness
+8629	a	101	100	0	Spooky Blanket Cape
+8630	a	101	100	0	Dracularva Cape
+8631	a	101	100	0	Godsent King Breast Armor
+8632	a	101	100	0	Gingerbread Top
+8633	a	101	100	0	Cupid Tunic
+8634	a	101	75	0	Wedding Dress
+8635	a	101	100	0	Suit Jacket
+8636	a	101	75	0	Explorer's Jacket
+8637	a	101	75	0	Chef's Jacket
+8638	a	101	100	0	Wildwarden Pauldrons
+8639	a	101	100	0	Ranger Tunic
+8640	a	101	100	0	Rain Coat
+8641	a	101	100	0	Pot Tub
+8643	a	101	100	0	Hivebone Breastplate
+8644	a	101	100	0	Trenchcoat
+8645	a	101	100	0	Stone Chestplate
+8646	a	101	100	0	Moldweb Breastplate
+8647	a	101	100	0	Solarite Cuirass
+8648	a	101	100	0	Cooking Pot Tub
+8649	a	101	100	0	Mercenary Tank Top
+8650	a	101	100	0	Ninja Garments
+8651	a	101	100	0	Gemstone Garment
+8652	a	101	100	0	Cosmos Torso
+8653	a	101	100	0	Hazmat Suit Jacket
+8654	a	101	100	0	Hydra Bone Breastplate
+8655	a	101	100	0	Core Commander Brigandine
+8656	a	101	100	0	Corrupt Warden Tunic
+8657	a	101	100	0	Witch Doctor Vest
+8658	a	101	100	0	Grim Breastplate
+8659	a	101	100	0	Apprentice Robe
+8660	a	101	100	0	Sorcerer Robe
+8661	a	101	100	0	Arcane Monk Cloak
+8662	a	101	100	0	Pandorium Chestplate and Bracers
+8663	a	101	100	0	Sulfossil Cuirass
+8664	a	101	100	0	Chieftain Tunic
+8665	a	101	100	0	Soaring Poncho
+8666	a	101	100	0	Tassel Top
+8667	a	101	100	0	Lily Pad Tunic
+8668	a	101	100	0	Desert Guardian Tunic
+8669	a	101	100	0	Blast Plackart
+8670	a	101	100	0	Dreamer Vest
+8671	a	101	100	0	Pajama Shirt
+8672	a	101	100	0	Shadow Chestplate
+8673	a	101	100	0	Void-Fused Chestpiece
+8674	a	101	100	0	Inventor Apron
+8675	a	101	100	0	Welder Chestplate
+8700	a	102	95	0	Copper Pants
+8701	a	102	70	0	Wood Pants
+8703	a	102	95	0	Caveling Pants
+8704	a	102	95	0	Iron Pants
+8705	a	102	95	0	Bronze Pants
+8706	a	102	95	0	Scarlet Pants
+8707	a	102	95	0	Ivy's Pants
+8708	a	102	95	0	Octarine Pants
+8709	a	102	95	0	Scuba Fins
+8710	a	102	95	0	Green Board Shorts
+8711	a	102	95	0	Blue Board Shorts
+8712	a	102	95	0	Red Board Shorts
+8713	a	102	95	0	Green Bikini Bottom
+8714	a	102	95	0	Blue Bikini Bottom
+8715	a	102	95	0	Red Bikini Bottom
+8716	a	102	95	0	Omoroth's Leg Armor
+8717	a	102	95	0	Galaxite Pants
+8718	a	102	95	0	Magma Shin Armor
+8719	a	102	95	0	Scarab Legs
+8720	a	102	95	0	Miner's Worker Pants
+8721	a	102	95	0	Paladin Pants
+8722	a	102	95	0	Godsent King Pants Armor
+8723	a	102	95	0	Gingerbread Pants
+8724	a	102	95	0	Suit Pants
+8725	a	102	70	0	Explorer's Pants
+8726	a	102	70	0	Chef's Pants
+8727	a	102	95	0	Wildwarden Pants
+8728	a	102	95	0	Ranger Pants
+8729	a	102	95	0	Rubber Boots
+8731	a	102	95	0	Hivebone Pants
+8732	a	102	95	0	Stone Pants
+8733	a	102	95	0	Mercenary Pants
+8734	a	102	95	0	Moldweb Pants
+8735	a	102	95	0	Solarite Tassets
+8736	a	102	95	0	Ninja Leggings
+8737	a	102	95	0	Gemstone Harem Pants
+8738	a	102	95	0	Cosmos Legwear
+8739	a	102	95	0	Hazmat Suit Pants
+8740	a	102	95	0	Hydra Bone Shins
+8741	a	102	95	0	Core Commander Greaves
+8742	a	102	95	0	Corrupt Warden Shorts
+8743	a	102	95	0	Witch Doctor Jeans
+8744	a	102	95	0	Grim Legwear
+8745	a	102	95	0	Apprentice Pants
+8746	a	102	95	0	Sorcerer Pants
+8747	a	102	95	0	Arcane Monk Leggings
+8748	a	102	95	0	Pandorium Pants
+8749	a	102	95	0	Sulfossil Boots
+8750	a	102	95	0	Chieftain Shorts
+8751	a	102	95	0	Soaring Pants
+8752	a	102	95	0	Tassel Skirt
+8753	a	102	95	0	Lily Pad Shorts
+8754	a	102	95	0	Desert Guardian Pants
+8755	a	102	95	0	Blast Pants
+8756	a	102	95	0	Dreamer Shalvar
+8757	a	102	95	0	Pajama Pants
+8758	a	102	95	0	Shadow Leggings
+8759	a	102	95	0	Void-Fused Leggings
+8760	a	102	95	0	Inventor Leggings
+8761	a	102	95	0	Welder Leggings
+8800	a	103	1	0	Copper Cross Necklace
+8801	a	103	1	0	Grub Egg Necklace
+8802	a	103	1	0	Iron Chunk Necklace
+8803	a	103	1	0	Heart Berry Necklace
+8804	a	103	1	0	Ammonite Necklace
+8805	a	103	1	0	Gold Crystal Necklace
+8806	a	103	1	0	Blob Rosary Necklace
+8807	a	103	1	0	Azeos Beak Necklace
+8808	a	103	1	0	Remedaisy Necklace
+8809	a	103	1	0	Ancient Guardian Necklace
+8810	a	103	1	0	Mold Vein Necklace
+8811	a	103	1	0	Cave Guppy Necklace
+8812	a	103	1	0	Bubble Pearl Necklace
+8813	a	103	1	0	Polished Copper Cross Necklace
+8814	a	103	1	0	Polished Iron Chunk Necklace
+8815	a	103	1	0	Polished Gold Crystal Necklace
+8816	a	103	1	0	Ancient Gem Necklace
+8817	a	103	1	0	Skull Necklace
+8818	a	103	1	0	Eostre Necklace
+8819	a	103	1	0	Neptune Necklace
+8820	a	103	1	0	Omoroth's Necklace
+8821	a	103	1	0	Octarine Necklace
+8822	a	103	1	0	Scarlet Chunk Necklace
+8823	a	103	1	0	Coral Amulet
+8824	a	103	1	0	Polished Octarine Necklace
+8825	a	103	1	0	Polished Scarlet Chunk Necklace
+8826	a	103	1	0	Polished Coral Amulet
+8827	a	103	1	0	Conch Shell Necklace
+8828	a	103	1	0	Oceanheart Necklace
+8829	a	103	1	0	Rusted Necklace
+8830	a	103	1	0	Torc Necklace
+8831	a	103	1	0	Ra-Akar's Necklace
+8832	a	103	1	0	Nomad Necklace
+8833	a	103	1	0	Bone Necklace
+8834	a	103	1	0	Black Necklace
+8835	a	103	1	0	Flame Necklace
+8836	a	103	1	0	Fusioned Chunk Necklace
+8837	a	103	1	0	Samhain Offering Necklace
+8838	a	103	1	0	Valentine Necklace
+8839	a	103	1	0	Fang Necklace
+8840	a	103	1	0	Wildwarden Necklace
+8841	a	103	1	0	Atlantean Worm Necklace
+8842	a	103	1	0	Tower Shell Necklace
+8843	a	103	1	0	Glass Bead Necklace
+8844	a	103	1	0	Pyrdra's Necklace
+8845	a	103	1	0	Crescent Necklace
+8846	a	103	1	0	Soul Medallion
+8847	a	103	1	0	Bomb Necklace
+8848	a	103	1	0	Black Charm Necklace
+8850	a	104	1	0	Clot Ring
+8851	a	104	1	0	Larva Ring
+8852	a	104	1	0	Wooden Thorn Ring
+8853	a	104	1	0	Glow Tulip Ring
+8854	a	104	1	0	Swift Ring
+8855	a	104	1	0	Ring of Rock
+8856	a	104	1	0	Ring of Stone
+8857	a	104	1	0	Gold Crystal Ring
+8858	a	104	1	0	Melting Crystal Ring
+8859	a	104	1	0	Sky Ring
+8860	a	104	1	0	Caveling Mother's Ring
+8861	a	104	1	0	Petal Ring
+8862	a	104	1	0	Mold Ring
+8863	a	104	1	0	Rusted Ring
+8864	a	104	1	0	Sea Foam Ring
+8865	a	104	1	0	Polished Gold Crystal Ring
+8866	a	104	1	0	Polished Glow Tulip Ring
+8867	a	104	1	0	Polished Swift Ring
+8868	a	104	1	0	Ancient Gem Ring
+8869	a	104	1	0	Ivy's Ring
+8870	a	104	1	0	Skull Ring
+8871	a	104	1	0	Ostara Ring
+8872	a	104	1	0	Morpha's Ring
+8873	a	104	1	0	Coral Ring
+8874	a	104	1	0	Goldfish Ring
+8875	a	104	1	0	Lucky Ring
+8876	a	104	1	0	Ancient Guardian Ring
+8877	a	104	1	0	Omoroth's Ring
+8878	a	104	1	0	Octarine Ring
+8879	a	104	1	0	Magnetic Ring
+8880	a	104	1	0	Golden Spike Ring
+8881	a	104	1	0	Polished Octarine Ring
+8882	a	104	1	0	Polished Magnetic Ring
+8883	a	104	1	0	Polished Golden Spike Ring
+8884	a	104	1	0	Spine Ring
+8885	a	104	1	0	Wooden Ring
+8886	a	104	1	0	Topaz Ring
+8887	a	104	1	0	White Glass Ring
+8888	a	104	1	0	Septum Ring
+8889	a	104	1	0	Ring of Sand
+8890	a	104	1	0	Bone Ring
+8891	a	104	1	0	Nomad Ring
+8892	a	104	1	0	Black Ring
+8893	a	104	1	0	Flame Ring
+8894	a	104	1	0	Bomb Ring
+8895	a	104	1	0	Noble Ring
+8896	a	104	1	0	Double Ring
+8897	a	104	1	0	Samhain Curse Ring
+8898	a	104	1	0	Valentine Ring
+8899	a	104	1	0	Wildwarden Ring
+8900	a	500	250	0	Copper Sword
+8901	a	500	350	0	Iron Sword
+8902	a	500	350	0	Scarlet Sword
+8903	a	500	300	0	Tin Sword
+8905	a	500	350	0	Slime Sword
+8906	a	500	350	0	Octarine Sword
+8907	a	500	350	0	Slippery Slime Sword
+8908	a	500	350	0	Galaxite Sword
+8909	a	500	88	0	Wooden Sword
+8910	a	500	350	0	Solarite Sword
+8911	a	500	525	0	Atlantean Worm Sword
+8930	a	500	350	0	Larva Spike Club
+8931	a	500	364	0	Crystal Shard Club
+8940	a	500	525	0	Poisonous Sickle
+8950	a	500	350	0	Broken Handle
+8951	a	500	1	0	Rune Song
+8952	a	500	400	0	Tin Dagger
+8953	a	500	200	0	Tin Axe
+8954	a	500	350	0	Battle Axe
+8955	a	500	350	0	Scarlet Dagger
+8956	a	500	467	0	Ritual Dagger
+8957	a	500	350	0	Octarine Axe
+8958	a	500	350	0	Anchor Axe
+8959	a	500	350	0	Lava Battle Axe
+8960	a	500	350	0	Galaxite Dagger
+8961	a	500	233	0	Rusty Dagger
+8970	a	500	233	0	Tentacle Whip
+8971	a	500	300	0	Hunting Spear
+8972	a	500	350	0	Prehistoric Crystal Spear
+8973	a	500	350	0	Iron Halberd
+8974	a	500	500	0	Hydra Bone Sword
+8976	a	500	350	0	Pandorium Axe
+8977	a	500	250	0	Void Club
+9001	a	800	1	1	Bomb
+9002	a	800	1	1	Crude Bomb
+9003	a	800	1	1	Large Bomb
+9004	a	800	1	1	Red Firework Rocket
+9005	a	800	1	1	Green Firework Rocket
+9006	a	800	1	1	Blue Firework Rocket
+9007	a	800	1	1	Yellow Firework Rocket
+9008	a	800	1	1	Purple Firework Rocket
+9009	a	800	1	1	The BIG
+9010	a	800	1	1	Sulfur Bomb
+9011	a	503	1	1	Fire Grenade
+9012	a	503	1	1	Poison Grenade
+9013	a	503	1	1	Grenade
+9014	a	503	1	1	Stun Grenade
+9015	a	503	1	1	Charm Grenade
+9016	a	800	1	1	Mouse Bomb
+9017	a	800	1	1	Blunder Bomb
+9018	a	800	1	1	Void Bomb
+9019	a	800	1	1	Proximity Bomb
+9020	a	503	1	1	Oil Grenade
+9021	a	503	1	1	Blast Bundle
+9100	a	501	150	0	Flintlock Musket
+9102	a	501	300	0	Slingshot
+9110	a	501	150	0	Grubzooka
+9111	a	501	250	0	Scrapzooka
+9112	a	501	250	0	Blowpipe
+9113	a	501	225	0	Fireball Staff
+9114	a	501	257	0	Octarine Bow
+9115	a	501	1	0	Phantom Spark
+9116	a	501	257	0	Iron Bow
+9117	a	501	257	0	Wood Bow
+9118	a	501	225	0	Scholar's Staff
+9119	a	501	375	0	Bubble Gun
+9120	a	501	375	0	Throwing Daggers
+9121	a	501	375	0	Galaxite Chakram
+9122	a	501	200	0	Burnzooka
+9123	a	501	250	0	Shellzooka
+9124	a	501	1	1	Snowball
+9125	a	501	30	0	Cupid Bow
+9126	a	501	150	0	Sticky Stick
+9130	a	501	255	0	Wood Crossbow
+9131	a	501	300	0	Scarlet Crossbow
+9132	a	501	257	0	Solarite Crossbow
+9133	a	501	375	0	Ricochet Shuriken
+9134	a	501	225	0	Void Gun
+9135	a	610	1	0	Stormbringer
+9136	a	501	225	0	Chaos Staff
+9137	a	501	300	0	Scrap Minigun
+9138	a	610	875	0	Flamethrower
+9139	a	501	150	0	Credence of Ruin
+9140	a	501	250	0	Volcano Mortar
+9141	a	501	250	0	Stone Mortar
+9151	a	501	500	0	Arcane Staff
+9152	a	500	233	0	Zealot's Scimitar
+9153	a	501	255	0	Simple Staff
+9154	a	501	225	0	Sun Caller
+9155	a	501	250	0	Corrupted Meteor Staff
+9156	a	501	250	0	Noxious Meteor Staff
+9157	a	610	250	0	Titan Breath
+9176	a	502	100	0	Tome of the Dark
+9177	a	502	100	0	Tome of the Deep
+9178	a	502	100	0	Tome of the Dead
+9179	a	502	100	0	Tome of Ashes
+9180	a	502	100	0	Tome of Sprouts
+9181	a	502	100	0	Tome of Decay
+9183	a	502	100	0	Tome of Breach
+9184	a	501	150	0	Withered Scepter
+9185	a	501	200	0	Runestone Scepter
+9186	a	501	231	0	Blightbloom Scepter
+9187	a	501	1	0	Veil Crux
+9188	a	501	214	0	Abyssal Scepter
+9189	a	501	214	0	Hollowcore Scepter
+9190	a	501	214	0	Pandoric Scepter
+9400	a	1100	1	1	Healing Potion
+9401	a	1100	1	1	Enrage Potion
+9402	a	1100	1	1	Stoneskin Potion
+9403	a	1100	1	1	Poison Aid Potion
+9404	a	1100	1	1	Greater Healing Potion
+9405	a	1100	1	1	Keen Potion
+9406	a	1100	1	1	Guardian's Potion
+9407	a	1100	1	1	Cave Coffee
+9408	a	1100	1	1	Heart Berry Soda
+9409	a	1100	1	1	Crystal Water
+9410	a	1100	1	1	Unusual Potion
+9411	a	1100	1	1	Splendid Amalgam
+9412	a	1100	1	1	Arcane Potion
+9413	a	1100	1	1	Pact of Power Potion
+9414	a	1100	1	1	Giant Mitochondrion
+9415	a	1100	1	1	Burn Resistance Potion
+9416	a	1100	1	1	Mana Potion
+9417	a	1100	1	1	Greater Mana Potion
+9500	x	1100	1	1	Soup
+9501	x	1100	1	1	Pudding
+9502	x	1100	1	1	Salad
+9503	x	1100	1	1	Wrap
+9504	x	1100	1	1	Steak
+9505	x	1100	1	1	Cheese
+9506	x	1100	1	1	Dip Snack
+9507	x	1100	1	1	Sushi
+9508	x	1100	1	1	Fish Balls
+9509	x	1100	1	1	Fillet
+9510	x	1100	1	1	Cereal
+9511	x	1100	1	1	Smoothie
+9512	x	1100	1	1	Sandwich
+9513	x	1100	1	1	Curry
+9514	x	1100	1	1	Cake
+9550	x	1100	1	1	Soup
+9551	x	1100	1	1	Pudding
+9552	x	1100	1	1	Salad
+9553	x	1100	1	1	Wrap
+9554	x	1100	1	1	Steak
+9555	x	1100	1	1	Cheese
+9556	x	1100	1	1	Dip Snack
+9557	x	1100	1	1	Sushi
+9558	x	1100	1	1	Fish Balls
+9559	x	1100	1	1	Fillet
+9560	x	1100	1	1	Cereal
+9561	x	1100	1	1	Smoothie
+9562	x	1100	1	1	Sandwich
+9563	x	1100	1	1	Curry
+9564	x	1100	1	1	Cake
+9575	x	1100	1	1	Soup
+9576	x	1100	1	1	Pudding
+9577	x	1100	1	1	Salad
+9578	x	1100	1	1	Wrap
+9579	x	1100	1	1	Steak
+9580	x	1100	1	1	Cheese
+9581	x	1100	1	1	Dip Snack
+9582	x	1100	1	1	Sushi
+9583	x	1100	1	1	Fish Balls
+9584	x	1100	1	1	Fillet
+9585	x	1100	1	1	Cereal
+9586	x	1100	1	1	Smoothie
+9587	x	1100	1	1	Sandwich
+9588	x	1100	1	1	Curry
+9589	x	1100	1	1	Cake
+9600	a	1100	1	1	Caveling Bread
+9601	a	1100	1	1	Jingle Jam Cookie
+9602	a	1100	1	1	Food Ration
+9603	a	1100	1	1	Cave Crunch
+9604	a	1100	1	1	Glazed Heart Berry
+9605	a	1100	1	1	Tentacle Jerky
+9606	a	1100	1	1	Chewy Cone Candy
+9607	a	1100	1	1	Spooky Pop Candy
+9608	a	1100	1	1	Evil Eye Candy
+9609	a	1100	1	1	Fruit Bread
+9610	a	1100	1	1	Winter Dinner
+9611	a	1100	1	1	Hot Punch
+9612	a	1100	1	1	Hot Chocolate
+9613	a	1100	1	1	Winter Cookies
+9614	a	1100	1	1	Golden Chocolate
+9615	a	1100	1	1	Box of Chocolates
+9616	a	1100	1	1	Distilled Love
+9617	a	1100	1	1	Kelp Dumpling
+9618	a	1100	1	1	Atlantean Worm Heart
+9619	a	1100	1	1	Crystal Kelp
+9620	a	1100	1	1	Lunar Cheese
+9621	a	1100	1	1	Paradise Fruit Basket
+9622	a	1100	1	1	Oblidra's Heart
+9700	a	1100	1	1	Orange Cave Guppy
+9701	a	1100	1	1	Blue Cave Guppy
+9702	a	1100	1	1	Rock Jaw
+9703	a	1100	1	1	Gem Crab
+9704	a	1100	1	1	Dagger Fin
+9705	a	1100	1	1	Pink Palace Fish
+9706	a	1100	1	1	Teal Palace Fish
+9707	a	1100	1	1	Crown Squid
+9708	a	1100	1	1	Yellow Blister Head
+9709	a	1100	1	1	Green Blister Head
+9710	a	1100	1	1	Devil Worm
+9711	a	1100	1	1	Vampire Eel
+9712	a	1100	1	1	Mold Shark
+9713	a	1100	1	1	Rot Fish
+9714	a	1100	1	1	Black Steel Urchin
+9715	a	1100	1	1	Azure Feather Fish
+9716	a	1100	1	1	Emerald Feather Fish
+9717	a	1100	1	1	Spirit Veil
+9718	a	1100	1	1	Astral Jelly
+9719	a	1100	1	1	Bottom Tracer
+9720	a	1100	1	1	Silver Dart
+9721	a	1100	1	1	Golden Dart
+9722	a	1100	1	1	Pink Coralotl
+9723	a	1100	1	1	White Coralotl
+9724	a	1100	1	1	Solid Spikeback
+9725	a	1100	1	1	Sandy Spikeback
+9726	a	1100	1	1	Gray Dune Tail
+9727	a	1100	1	1	Brown Dune Tail
+9728	a	1100	1	1	Tornis Kingfish
+9729	a	1100	1	1	Dark Lava Eater
+9730	a	1100	1	1	Bright Lava Eater
+9731	a	1100	1	1	Verdant Dragonfish
+9732	a	1100	1	1	Elder Dragonfish
+9733	a	1100	1	1	Starlight Nautilus
+9734	a	1100	1	1	Beryll Angle Fish
+9735	a	1100	1	1	Glistening Deepstalker
+9736	a	1100	1	1	Cosmic Form
+9737	a	1100	1	1	Jasper Angle Fish
+9738	a	1100	1	1	Splendid Deepstalker
+9739	a	1100	1	1	Terra Trilobite
+9740	a	1100	1	1	Litho Trilobite
+9741	a	1100	1	1	Pinkhorn Pico
+9742	a	1100	1	1	Greenhorn Pico
+9743	a	1100	1	1	Riftian Lampfish
+9800	a	801	1	1	Blackbug
+9801	a	801	1	1	Larvlet
+9802	a	801	1	1	Moon Pincher
+9803	a	801	1	1	Dusk Fairy
+9804	a	801	1	1	Dream Messenger
+9805	a	801	1	1	Citrus Pinion
+9806	a	801	1	1	Ice Wind
+9807	a	801	1	1	Crimson Wing
+9808	a	801	1	1	Little Death
+9809	a	801	1	1	Leafhopper
+9810	a	801	1	1	Earthworm
+9811	a	801	1	1	Manyleg
+9812	a	801	1	1	Pest Bug
+9813	a	801	1	1	Sun Pincher
+9814	a	801	1	1	Gem Snail
+9815	a	801	1	1	Snoot Fly
+9816	a	801	1	1	Shadow Newt
+9817	a	801	1	1	Drape Ray
+9818	a	801	1	1	Sniffling
+9819	a	801	1	1	Void Larvlet
+9900	x	1400	1	1	Chipped Blade
+9901	x	1400	1	1	Clear Gemstone
+9902	x	602	1	1	Crystal Skull Shard
+9903	x	1400	1	1	Shutdown Protocol
+9904	x	1400	1	1	Anomaly Report
+9905	x	1400	1	1	Overwrite Transcript
+9906	x	1400	1	1	Channeling Gemstone
+9907	x	1400	1	1	Fractured Limbs
+9908	x	1400	1	1	Energy String
+9909	x	602	1	1	Crystal Meteor Shard
+9910	x	1400	1	1	Giant Bug Brain
+9911	x	1400	1	1	Pink Hydra Eye
+9912	x	1400	1	1	White Hydra Eye
+9913	x	602	1	1	Oblivion Fragment
+9916	x	1400	1	1	Void-Forged Barrel
+9917	x	1400	1	1	Sanctified Firing Core
+9918	x	1400	1	1	S.A.H.A.B.A.R.'s Mortar Housing
+9919	x	1400	1	1	Coiled Branch
+9920	x	1400	1	1	Magma Rod
+9921	x	1400	1	1	Frozen Orb
+10000	a	0	1	1	Brown Easter Egg
+10001	a	0	1	1	Rose Easter Egg
+10002	a	0	1	1	Gray Easter Egg
+10003	a	0	1	1	Green Easter Egg
+10004	a	800	1	1	Large Golden Egg
+10005	a	100	85	0	Chicken Hat
+10006	a	101	75	0	Chicken Breast Piece
+10007	a	102	70	0	Chicken Pants
+10008	a	100	90	0	Eggcellent Hat
+10009	a	101	75	0	Eggcellent Breast Piece
+10010	a	102	70	0	Eggcellent Pants
+10011	a	800	1	1	Easter Pillar
+10012	a	800	1	1	Easter Egg Flowerpot
+10013	a	800	1	1	Daisy Flooring
+10014	a	800	1	1	Easter Garland
+10015	a	800	1	1	Easter Meadow Table
+10016	a	800	1	1	Easter Egg Lamp
+10017	a	800	1	1	Easter Meadow Stool
+10018	a	800	1	1	Easter Pedestal
+10019	a	800	1	1	Easter Workbench
+10100	x	602	1	1	Samhain Goodie Bag
+10101	a	0	1	1	Pumpkin Coin
+10102	a	800	1	1	Eerie Wall
+10103	a	800	1	1	Eerie Floor
+10104	a	800	1	1	Eerie Table
+10105	a	800	1	1	Eerie Stool
+10106	a	800	1	1	Eerie Dresser
+10107	a	800	1	1	Eerie Chest
+10108	a	800	1	1	Twisted Roots Torch
+10109	a	800	1	1	Eerie Rug
+10110	a	800	1	1	Candle Stack
+10200	x	602	1	1	Winter Present
+10201	a	800	1	1	Winter Wreath Wall Decoration
+10202	a	800	1	1	Holiday Sock Wall Decoration
+10203	a	800	1	1	Candy Cane Wall Decoration
+10204	a	800	1	1	Winter Candle Wall Decoration
+10205	a	800	1	1	Snowflake Wall Decoration
+10206	x	602	1	1	Luxury Winter Present
+10207	a	800	1	1	Decorated Winter Tree
+10208	a	800	1	1	Festive Table
+10209	a	800	1	1	Festive Stool
+10210	a	800	1	1	Festive Fireplace
+10211	a	800	1	1	Snowman
+10212	a	800	1	1	Snowball Pyramid
+10213	a	800	1	1	Candle
+10214	a	800	1	1	Festive Wall Lights
+10215	a	800	1	1	Paintable Festive Wall Lights
+10300	x	602	1	1	Valentine's Gift
+10301	a	0	1	1	Love Letter
+10302	a	800	1	1	Heart-shaped Rug
+10303	a	800	1	1	Valentine's Candles
+10304	a	800	1	1	Wall Hearts
+10305	a	800	1	1	Heart Painting
+10306	a	800	1	1	Caveling Brute Plushie
+10400	a	100	90	0	Green Party Hat
+10401	a	100	90	0	Red Party Hat
+10402	a	100	90	0	Blue Party Hat
+10404	a	100	90	0	Purple Party Hat
+10405	a	1100	1	1	Anniversary Cake
+10500	x	602	1	1	White Cherry Blossom
+10501	x	602	1	1	Pink Cherry Blossom
+10502	a	800	1	1	White Cherry Tree
+10503	a	800	1	1	Pink Cherry Tree
+10600	a	800	1	1	Paper Lantern
+10601	x	602	1	1	Red Envelope
+10602	a	800	1	1	Guardian Beast Statue
+10603	a	800	1	1	Mystic Knot Tassel
+10604	a	800	1	1	Wall Paper Lantern
+10605	a	100	90	0	Dragon Mask
+10606	a	0	1	1	Lucky Coin
+10607	a	800	1	1	Folding Screen
+10608	a	800	1	1	Lucky Cat
+15500	a	800	1	1	Meadow Tree
+15501	a	800	1	1	Meadow Bush
+15502	a	800	1	1	Tall Meadow Grass
+16009	a	800	1	1	Potted Tree with Red Envelopes
+18802	a	610	875	0	Corrosion Staff
+18806	a	501	100	0	Blizzard Staff
+18809	a	501	150	0	Sniper Rifle
+18850	a	104	1	0	Atlantean Worm Ring
+18851	a	104	1	0	Glass Bead Ring
+18852	a	104	1	0	Druidra's Ring
+18853	a	104	1	0	Crydra's Ring
+18854	a	104	1	0	Crescent Ring
+18855	a	104	1	0	Toothed Ring
+18856	a	104	1	0	Azure Ring
+18857	a	104	1	0	Singed Ring
+18858	a	104	1	0	Moonbell Ring
+18859	a	104	1	0	Infested Ring
+18861	a	104	1	0	Scaled Ring
+18862	a	104	1	0	Bubble Ring
+18863	a	104	1	0	Brimstone Shard Ring
+18864	a	104	1	0	Sacred Ring
+18865	a	104	1	0	Lava Spike Ring
+18866	a	104	1	0	Power Ring
+18867	a	104	1	0	Clarity Ring
+18868	a	104	1	0	Brimstone Ring
+18869	a	104	1	0	Warped Ring
+18870	a	104	1	0	Jailor's Ring
+18890	a	104	1	0	Hourglass Ring
+18891	a	104	1	0	Vicious Ring
+18892	a	104	1	0	Boundary Ring
+18893	a	104	1	0	Puppet Ring
+18894	a	104	1	0	Aether Ring
+18895	a	104	1	0	Helical Ring
+18900	a	103	1	0	Azure Necklace
+18901	a	103	1	0	Orb Necklace
+18902	a	103	1	0	Singed Necklace
+18903	a	103	1	0	Moonbell Necklace
+18904	a	103	1	0	Thorn Necklace
+18905	a	103	1	0	Codex Necklace
+18906	a	103	1	0	Smoke Pearl Necklace
+18907	a	103	1	0	Knight's Necklace
+18908	a	103	1	0	Chime Necklace
+18909	a	103	1	0	Enigmatic Necklace
+18910	a	103	1	0	Eruptive Necklace
+18911	a	103	1	0	Helio Necklace
+18912	a	103	1	0	Needle Necklace
+18913	a	103	1	0	Warped Necklace
+18914	a	103	1	0	Bombshell Necklace
+18940	a	100	90	0	Warrior Helmet
+18941	a	101	100	0	Warrior Chestplate
+18942	a	102	95	0	Warrior Greaves
+18943	a	101	100	0	Skirmisher Harness
+18944	a	100	90	0	Bomb Scarab Visor
+18945	a	101	100	0	Bomb Scarab Harness
+18946	a	102	95	0	Bomb Scarab Legs
+18947	a	100	90	0	Moss Mask
+18948	a	101	100	0	Moss Chestpiece
+18949	a	102	95	0	Moss Leggings
+18999	a	100	90	0	Make-A-Wish Hat
+19000	a	800	1	1	Pug Plushie
+19001	a	500	88	0	Splintered Wooden Sword
+19002	a	100	90	0	The Mad Hat
+19003	a	1300	1	1	Pictographic Sketchbook
+19004	a	800	1	1	Keeper's Throne

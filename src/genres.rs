@@ -24,6 +24,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Anno 1800", "strategy"),
     ("Antimatter Dimensions", "roguelike"),
     ("Aragami 2", "action"),
+    ("ARK: Survival Evolved", "survival"),
     ("Assassin's Creed (Ubisoft Connect games)", "action"),
     ("Assassin's Creed Brotherhood", "action"),
     ("Assassin's Creed III Remastered", "action"),

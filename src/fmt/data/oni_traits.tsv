@@ -1,0 +1,70 @@
+Twinkletoes	Twinkletoes	good		Anemic
+StrongArm	Buff	good		NoodleArms
+Greasemonkey	Grease Monkey	good		MachineryDown
+DiversLung	Diver's Lungs	good		MouthBreather
+IronGut	Iron Gut	good		
+StrongImmuneSystem	Germ Resistant	good		WeakImmuneSystem
+EarlyBird	Early Bird	good		NightOwl
+NightOwl	Night Owl	good		EarlyBird
+Meteorphile	Rock Fan	good		
+MoleHands	Mole Hands	good		CantDig,DiggingDown
+FastLearner	Quick Learner	good		SlowLearner,CantResearch
+InteriorDecorator	Interior Decorator	good		Uncultured,ArtDown
+Uncultured	Uncultured	good		InteriorDecorator,+Art
+SimpleTastes	Shrivelled Tastebuds	good		Foodie
+Foodie	Gourmet	good		SimpleTastes,CantCook,CookingDown,+Cooking
+BedsideManner	Caregiver	good		Hemophobia,CaringDown
+DecorUp	Innately Stylish	good		DecorDown
+Thriver	Duress to Impress	good		
+GreenThumb	Green Thumb	good		BotanistDown
+ConstructionUp	Handy	good		ConstructionDown,CantBuild
+RanchingUp	Animal Lover	good		RanchingDown
+Loner	Loner	good	EXPANSION1_ID	
+StarryEyed	Starry Eyed	good	EXPANSION1_ID	
+GlowStick	Glow Stick	good	EXPANSION1_ID	
+RadiationEater	Radiation Eater	good	EXPANSION1_ID	
+FrostProof	Frost Proof	good	DLC2_ID	
+Regeneration	Regenerative	good		
+DeeperDiversLungs	Deep Diver's Lungs	good		
+SunnyDisposition	Sunny Disposition	good		
+RockCrusher	Beefsteak	good		
+CantResearch	Yokel	bad		+Research
+CantDig	Trypophobia	bad		+Mining
+CantCook	Gastrophobia	bad		+Cooking
+CantBuild	Unconstructive	bad		+Building
+Hemophobia	Squeamish	bad		+MedicalAid
+ScaredyCat	Pacifist	bad		+Mining
+ConstructionDown	Building Impaired	bad		ConstructionUp,CantBuild
+RanchingDown	Critter Aversion	bad		RanchingUp
+CaringDown	Unempathetic	bad		Hemophobia
+BotanistDown	Plant Murderer	bad		
+ArtDown	Unpracticed Artist	bad		
+CookingDown	Kitchen Menace	bad		Foodie,CantCook
+MachineryDown	Luddite	bad		
+DiggingDown	Undigging	bad		MoleHands,CantDig
+SlowLearner	Slow Learner	bad		FastLearner,CantResearch
+NoodleArms	Noodle Arms	bad		
+DecorDown	Shabby Dresser	bad		
+Anemic	Anemic	bad		
+Flatulence	Flatulent	bad		
+IrritableBowel	Irritable Bowel	bad		
+Snorer	Loud Sleeper	bad		
+MouthBreather	Mouth Breather	bad		
+SmallBladder	Small Bladder	bad		
+CalorieBurner	Bottomless Stomach	bad		
+WeakImmuneSystem	Biohazardous	bad		
+Allergies	Allergies	bad		
+NightLight	Nyctophobic	bad		
+Narcolepsy	Narcoleptic	bad		
+Aggressive	Destructive	stress		
+StressVomiter	Vomiter	stress		
+UglyCrier	Ugly Crier	stress		
+BingeEater	Binge Eater	stress		
+Banshee	Banshee	stress		
+BalloonArtist	Balloon Artist	joy		
+SparkleStreaker	Sparkle Streaker	joy		
+StickerBomber	Sticker Bomber	joy		
+SuperProductive	Super Productive	joy		
+HappySinger	Yodeler	joy		
+DataRainer	Rainmaker	joy	DLC3_ID	
+RoboDancer	Flash Mobber	joy	DLC3_ID	

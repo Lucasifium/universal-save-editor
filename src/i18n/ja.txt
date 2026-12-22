@@ -869,9 +869,6 @@ Personal ability points
 Planks
 = 板材
 
-Repair
-= 修理
-
 Resources (cyborgs)
 = 資源（サイボーグ）
 
@@ -969,9 +966,6 @@ Baller Bucks
 
 Blue notes
 = 青い音符
-
-Calories
-= カロリー
 
 Carcass harvesting
 = 死骸の解体
@@ -2396,9 +2390,6 @@ Rooms visited
 Roosters
 = 雄鶏
 
-Runner
-= ランナー
-
 SUV
 = SUV
 
@@ -2494,6 +2485,928 @@ storageslot0.dat (one file per slot) from AppData\\LocalLow\\Outright Games Ltd\
 
 Extra hearts
 = 追加ハート
+
+# ARK: Survival Evolved
+
+Game screen: every survivor's stat levels and inventory, tamed creatures' wild and tamed levels and imprint, and the stacks in every storage box, with items added by name and a Max crafting materials button. The character file has stat levels, engram points and every engram
+= ゲーム画面:全サバイバーの能力レベルと持ち物、テイムした生物の野生・テイム後レベルと刷り込み、すべての保管箱のスタック。名前でアイテムを追加でき、クラフト素材を最大にするボタンもあります。キャラクターファイルでは能力レベル、エングラムポイント、全エングラムを編集できます
+
+ARK: Survival Evolved
+= ARK: Survival Evolved
+
+Base game
+= 基本ゲーム
+
+Creatures
+= 生物
+
+Engram points
+= エングラムポイント
+
+Engrams
+= エングラム
+
+Every engram is learned.
+= すべてのエングラムを習得済みです。
+
+Imprint (%)
+= 刷り込み (%)
+
+Learn every engram
+= すべてのエングラムを習得
+
+Learns every engram that is bought with points, for all maps. Tek engrams still come from bosses.
+= ポイントで習得するエングラムを全マップ分すべて習得します。Tekエングラムはこれまでどおりボスから入手します。
+
+Level {0}, {1} points
+= レベル{0}、{1}ポイント
+
+Levels put into each stat. Your level stays the same. LocalPlayer.arkprofile keeps its own copy, used when you respawn.
+= 各能力に割り振ったレベルです。自分のレベルは変わりません。LocalPlayer.arkprofileにも別に記録があり、リスポーン時に使われます。
+
+Levels put into each stat. Your level stays the same. The world file has its own copy for as long as you're alive there.
+= 各能力に割り振ったレベルです。自分のレベルは変わりません。そのワールドで生きている間は、ワールドのファイルにも別に記録があります。
+
+New items go to {0}.
+= 新しいアイテムは{0}に入ります。
+
+Nothing matches the filter.
+= 絞り込みに一致するものがありません。
+
+Raises every stack of wood, thatch, metal, hide and other plain materials to the game's stack size, in your inventory and in storage. Single pieces, Element and boss tributes are left alone.
+= 木材、わら、金属、皮などの普通の素材を、持ち物と保管庫の両方でゲームのスタック上限まで増やします。1個だけのもの、エレメント、ボスの貢ぎ物はそのままです。
+
+Survivors
+= サバイバー
+
+Tamed creatures
+= テイムした生物
+
+Tamed levels
+= テイム後のレベル
+
+Tick the ones to learn. They cost no points.
+= 習得するものにチェックを入れてください。ポイントは使いません。
+
+Wild levels
+= 野生のレベル
+
+box or item name
+= 箱またはアイテムの名前
+
+creature name
+= 生物の名前
+
+engram name
+= エングラムの名前
+
+{0} learned
+= {0}個習得済み
+
+# Core Keeper
+
+Bag and lantern
+= バッグとランタン
+
+Character type
+= キャラクターの種類
+
+Click a slot to put an item in it or change it. The first ten are the hotbar. Leave the world before you edit, or the game writes over it.
+= 枠をクリックするとアイテムを入れたり変えたりできます。最初の10枠はホットバーです。編集の前にワールドから出てください。出ないとゲームに上書きされます。
+
+Core Keeper
+= Core Keeper
+
+Every skill is at level 100.
+= すべてのスキルがレベル100です。
+
+Every skill to level 100
+= 全スキルをレベル100に
+
+Experience in each skill. It stops at level 100. A skill you haven't used yet isn't in the save.
+= 各スキルの経験値です。レベル100で止まります。まだ使っていないスキルはセーブにありません。
+
+Game screen: click a slot to add, swap or remove any item by name, in the backpack and in all three equipment sets. Skill levels and talents, Ancient Coins, the character type, a Repair everything button and a Max crafting materials button
+= ゲーム画面: 枠をクリックして、バックパックと3つの装備セットのアイテムを名前で追加、交換、削除できます。スキルのレベルとタレント、古代のコイン、キャラクターの種類、すべて修理するボタンと素材を最大にするボタンもあります
+
+New: {0}. Reinforced: up to {1}.
+= 新品: {0}。強化済み: 最大{1}。
+
+Pet: {0}
+= ペット: {0}
+
+Raises all skills to the top level. Each one then has 25 talent points.
+= すべてのスキルを最高レベルにします。それぞれタレントポイントが25になります。
+
+Raises every stack of ore, bars, wood, gemstones and other plain materials you carry to 9,999, the most one slot holds. Boss drops and key items are left alone.
+= 持っている鉱石、インゴット、木材、宝石などの普通の素材を、1枠の上限の9,999にします。ボスの戦利品とキーアイテムは変えません。
+
+Repair everything
+= すべて修理
+
+Set {0}
+= セット{0}
+
+Sets the durability of everything you carry or wear back to full.
+= 持ち物と装備の耐久度をすべて満タンに戻します。
+
+Souls collected
+= 集めた魂
+
+Standard
+= スタンダード
+
+Summoning
+= 召喚
+
+Up to 5 points in each talent. With more points than the skill's level gives, the game takes them all back.
+= タレントごとに5ポイントまでです。スキルのレベルで得られるより多いと、ゲームがすべて取り消します。
+
+Up to 9,999 in one slot.
+= 1枠に9,999個までです。
+
+{0}: {1} of {2} points used
+= {0}: {2}ポイント中{1}使用
+
+# src/game_ui/starbound.rs
+
+Learn all in this list
+= この一覧をすべて習得
+
+Learn all techs
+= すべてのテックを習得
+
+Tick a tech to learn it, then choose which one to use.
+= テックにチェックを入れると習得します。そのあと、使うものを選んでください。
+
+Unlocks every tech at the tech console. No tech cards are used.
+= テックコンソールのすべてのテックを解放します。テックカードは消費しません。
+
+Armor and clothes
+= 防具と衣服
+
+Weapons and tools
+= 武器と道具
+
+Materials and medicine
+= 素材と薬
+
+Blocks and platforms
+= ブロックと足場
+
+Furniture and objects
+= 家具とオブジェクト
+
+Distortion Sphere
+= ディストーションスフィア
+
+Aqua Sphere
+= アクアスフィア
+
+Spike Sphere
+= スパイクスフィア
+
+Sonic Sphere
+= ソニックスフィア
+
+Sprint
+= スプリント
+
+Blink Dash
+= ブリンクダッシュ
+
+Pulse Jump
+= パルスジャンプ
+
+Multi Jump
+= マルチジャンプ
+
+Rocket Jump
+= ロケットジャンプ
+
+# src/game_ui/kenshi.rs
+
+Game screen: cats, faction relations and research (quick.save), and each squad member's attributes, skills, health and bags (.platoon files)
+= ゲーム画面：猫、勢力との関係、研究（quick.save）、部隊メンバーごとの能力値、スキル、体力、持ち物（.platoonファイル）
+
+How each faction feels about yours, from −100 (at war) to 100 (allies).
+= 各勢力があなたの勢力をどう思っているか。−100（戦争状態）から100（同盟）まで。
+
+Learn all research
+= すべての研究を習得
+
+Learns everything the research bench can teach. Weapon and armour blueprints are still bought or found.
+= 研究台で学べることをすべて習得します。武器と防具の設計図は、これまでどおり購入するか見つける必要があります。
+
+Make friends with everyone you've met
+= 出会った全勢力と友好関係を結ぶ
+
+Met
+= 出会った勢力
+
+New items
+= 新しいアイテム
+
+Not met yet
+= まだ出会っていない勢力
+
+Put in backpack
+= バックパックに入れる
+
+Raises the building materials, plates, ores, fabrics, components, crops and other crafting materials this squad carries to a full stack each. Many of them stack only in trader's, wooden and animal backpacks. Food, medicine, books and gear are left alone.
+= この部隊が持っている建築資材、鉄板、鉱石、布、部品、作物などの製作素材を、それぞれ最大スタックまで増やします。多くは商人用、木製、動物用のバックパックでのみ重ねられます。食料、医薬品、本、装備は変更しません。
+
+Relations
+= 関係
+
+Save first, then add more.
+= 先に保存してから、さらに追加してください。
+
+Sets the relation with every faction you have met to 100, bandits included.
+= 出会ったすべての勢力との関係を、盗賊も含めて100にします。
+
+Take out
+= 取り出す
+
+Tech level {0}
+= 技術レベル{0}
+
+There is no room for it in the backpack.
+= バックパックに入れる場所がありません。
+
+There is no room left for {0} in the backpack.
+= バックパックに{0}を入れる場所が残っていません。
+
+Tick what to learn. What a subject builds on is learned with it, and nothing is used up.
+= 習得する項目にチェックを入れます。前提となる研究も一緒に習得され、何も消費しません。
+
+New gear comes in the best grade a smith can make. Put it on in the game.
+= 新しい装備は、鍛冶師が作れる最高の等級になります。ゲーム内で装備してください。
+
+New items go into a backpack. This character isn't wearing one.
+= 新しいアイテムはバックパックに入ります。このキャラクターは背負っていません。
+
+Core
+= 基本
+
+Electrics
+= 電気
+
+# src/game_ui/oni.rs
+
+Active (% of that time)
+= 活動期（その時間の％）
+
+Active and dormant time (cycles)
+= 活動期と休眠期の合計（サイクル）
+
+Add a bad trait
+= 悪い特性を追加
+
+Add a good trait
+= 良い特性を追加
+
+Art
+= 芸術
+
+Basekeeping
+= 基地の維持
+
+Battery charge
+= バッテリー残量
+
+Best geysers
+= 間欠泉を最高に
+
+Best output
+= 最大の噴出量
+
+Born with {0}
+= 生まれつき：{0}
+
+Calories
+= カロリー
+
+Decorating
+= 装飾
+
+Digging
+= 採掘
+
+Doctoring
+= 医療
+
+Duplicants, geysers, the map of every asteroid and rocket interior, world settings and rocket names can be changed. The rest of the colony is kept as it is.
+= デュプリカント、間欠泉、すべての小惑星とロケット内部のマップ、ワールド設定、ロケット名を変更できます。コロニーのほかの部分はそのまま残ります。
+
+Erupting (% of that time)
+= 噴出中（その時間の％）
+
+Every duplicant is healthy, fed and rested, with no stress or radiation.
+= 全員が健康で満腹、休息も十分になり、ストレスと放射線がなくなります。
+
+Every geyser, vent and volcano gives as much as its kind ever can, and stays active as long as it can.
+= すべての間欠泉、噴出孔、火山が、その種類で可能な最大量を噴出し、できるだけ長く活動します。
+
+Every skill raises the morale a duplicant needs. Experience goes up with them when there aren't enough skill points.
+= スキルを覚えるほど、必要な士気が上がります。スキルポイントが足りないときは、経験値も一緒に上がります。
+
+Gear oil
+= ギアオイル
+
+Geysers
+= 間欠泉
+
+Hauling
+= 運搬
+
+Immunity
+= 免疫力
+
+Interests
+= 興味
+
+Learn every skill
+= すべてのスキルを習得
+
+Look after everyone
+= 全員の世話をする
+
+One of this duplicant's traits rules it out.
+= このデュプリカントの特性のため選べません。
+
+Operating
+= 操作
+
+Output (kg per cycle)
+= 噴出量（kg／サイクル）
+
+Overjoyed response
+= 大喜び時の反応
+
+Radiation dose
+= 被曝量
+
+Raise every attribute to {0}
+= すべての属性を{0}に上げる
+
+Ranching
+= 牧畜
+
+Researching
+= 研究
+
+Rocketry
+= ロケット工学
+
+Stress (%)
+= ストレス（％）
+
+Stress reaction
+= ストレス時の反応
+
+Suit Wearing
+= スーツ着用
+
+Suits
+= スーツ
+
+Supplying
+= 補給
+
+Technicals
+= 技術
+
+The limits are what the game can roll for that kind of geyser. The average is over a whole active time.
+= 範囲は、その種類の間欠泉でゲームが決められる値です。平均は活動期全体のものです。
+
+This duplicant was born with it.
+= このデュプリカントが生まれつき持っているものです。
+
+Tidying
+= 片付け
+
+Time between eruptions (seconds)
+= 噴出の間隔（秒）
+
+Toggle
+= 切り替え
+
+Traits that rule each other out, or an interest this duplicant has, aren't offered.
+= 互いに両立しない特性や、このデュプリカントの興味と両立しない特性は表示されません。
+
+{0} skill points earned, {1} used.
+= スキルポイント：獲得{0}、使用{1}。
+
+{0} to {1}
+= {0}～{1}
+
+{0}: {1} kg per cycle
+= {0}：{1} kg／サイクル
+
+# src/game_ui/dont_starve.rs
+
+Uses left: {0}
+= 残り使用回数：{0}
+
+Armor left: {0}
+= 残り耐久（防具）：{0}
+
+Seconds of use left: {0}
+= 残り使用時間（秒）：{0}
+
+Autumn
+= 秋
+
+Winter
+= 冬
+
+Spring
+= 春
+
+Summer
+= 夏
+
+Click a slot to add, swap or remove an item.
+= スロットをクリックすると、アイテムの追加、入れ替え、削除ができます。
+
+Every material here is at its maximum.
+= 素材はすべて最大数です。
+
+Fills health, hunger and sanity.
+= 体力、空腹度、正気度を満タンにします。
+
+Freshen
+= 新鮮にする
+
+Freshen all food
+= 食べ物をすべて新鮮にする
+
+Goes off in {0} days
+= あと{0}日で腐ります
+
+Learns every recipe the science and magic stations can teach. Character recipes and those from blueprints or ruins are left out.
+= 科学と魔法の装置で学べるレシピをすべて習得します。キャラクター専用のものと、設計図や遺跡のものは含みません。
+
+Makes the food you carry as fresh as when it was made.
+= 持っている食べ物を作りたての新鮮さに戻します。
+
+Makes the tools, weapons, armor and clothes you carry or wear as good as new.
+= 持っている、または身につけている道具、武器、防具、衣服を新品同様にします。
+
+Only some items fit in here, so new ones can't be added.
+= ここには一部のアイテムしか入らないため、新しく追加することはできません。
+
+Repair
+= 修理
+
+Up to {0} in one slot.
+= 1スロットに{0}個まで。
+
+The newest numbered file in a player's folder inside Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves when the player is in the caves). Health, hunger, sanity, the inventory and backpack, and the recipes learned. Stop the server or the game first.
+= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 内のプレイヤーフォルダーにある、番号が最も新しいファイルです（洞窟にいる場合は Caves）。体力、空腹度、正気度、持ち物とバックパック、習得したレシピ。先にサーバーかゲームを止めてください。
+
+survival_1 (2, 3) from Documents\\Klei\\DoNotStarve\\save. Health, hunger, sanity, the inventory, backpack and chests, the recipes learned, the season and the day count. Close the game first.
+= Documents\Klei\DoNotStarve\save の survival_1（2、3）。体力、空腹度、正気度、持ち物、バックパック、チェスト、習得したレシピ、季節、日数。先にゲームを閉じてください。
+
+Health, hunger, sanity and temperature, the inventory, worn backpack and every chest (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials), the recipes learned, the season and the day count
+= 体力、空腹度、正気度、体温、持ち物、装備中のバックパック、すべてのチェスト（アイテムの追加・入れ替え・削除、装備の修理、食べ物の鮮度回復、素材を最大数に）、習得したレシピ、季節、日数
+
+A player's own file: health, hunger, sanity, temperature and wetness, the inventory and worn backpack (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials) and the recipes learned. The world file: days passed and the days into and left in the season
+= プレイヤーのファイル：体力、空腹度、正気度、体温、濡れ具合、持ち物と装備中のバックパック（アイテムの追加・入れ替え・削除、装備の修理、食べ物の鮮度回復、素材を最大数に）、習得したレシピ。ワールドのファイル：経過日数、季節の経過日数と残り日数
+
+# src/game_ui/raft.rs
+
+Learn every recipe
+= すべてのレシピを習得
+
+Learns every recipe the research table can teach. Recipes from blueprints still have to be found.
+= 研究テーブルで習得できるレシピをすべて習得します。設計図のレシピは自分で見つける必要があります。
+
+Recipes to learn
+= 未習得のレシピ
+
+Tick the ones to learn. No materials are used up.
+= 習得するものにチェックを入れてください。素材は消費しません。
+
+Game screen: a world's day, time, weather and game mode, the items in every storage box, with more added by name, and the recipes left to learn. The player file has health, hunger, thirst, hotbar and inventory in every world. Both have a Max crafting materials button
+= ゲーム画面: ワールドの日数、時刻、天気、ゲームモード、すべての収納箱のアイテム（名前で追加可能）、未習得のレシピ。プレイヤーファイルでは、各ワールドの体力、空腹、喉の渇き、ホットバー、インベントリを編集できます。どちらにもクラフト素材を最大にするボタンがあります
+
+A world .rgd from AppData\\LocalLow\\Redbeet Interactive\\Raft\\User\\<id>\\World. Day, time, weather and game mode, the items in every storage box, and the recipes learned and left to learn. Close the game first.
+= AppData\LocalLow\Redbeet Interactive\Raft\User\<id>\World にあるワールドの .rgd。日数、時刻、天気、ゲームモード、すべての収納箱のアイテム、習得済みと未習得のレシピ。先にゲームを終了してください。
+
+Game screen: every character's hours survived, kills and weight, needs, the health and wounds of each body part, all skills, and traits to add or remove, with buttons to heal fully and raise every skill to level 10. Dead characters can be brought back. For players.db (Build 42)
+= ゲーム画面: 各キャラクターの生存時間、キル数、体重、欲求、部位ごとの体力と傷、すべてのスキル、追加や削除ができる特性。完全に治療するボタンと全スキルをレベル10にするボタンがあります。死亡したキャラクターの復活もできます。players.db（Build 42）用
+
+# src/game_ui/zomboid.rs
+
+Infected wound
+= 化膿した傷
+
+Tailor
+= 仕立屋
+
+Agriculture
+= 耕作
+
+Aiming
+= 射撃
+
+Animal Care
+= 動物福祉
+
+Blacksmithing
+= 鍛冶
+
+Butchering
+= 食肉加工
+
+Carpentry
+= 大工仕事
+
+Carving
+= 彫刻
+
+Glassmaking
+= ガラス製造
+
+Knapping
+= 打製技術
+
+Lightfooted
+= 軽やかさ
+
+Long Blunt
+= 大型鈍器
+
+Masonry
+= 石工
+
+Nimble
+= 反射神経
+
+Pottery
+= 陶芸
+
+Reloading
+= リロード
+
+Short Blunt
+= 小型鈍器
+
+Sneaking
+= 忍び歩き
+
+Tailoring
+= 裁縫
+
+Trapping
+= 罠猟
+
+Welding
+= 溶接加工
+
+Body temperature
+= 体温
+
+Bullet
+= 銃弾
+
+Project Zomboid
+= Project Zomboid
+
+Other skills
+= その他のスキル
+
+Every skill to level 10
+= 全スキルをレベル10に
+
+Changing a level also sets the experience that level starts with.
+= レベルを変えると、経験値もそのレベルの開始値になります。
+
+Endurance, morale and sanity are best when full. Everything else is best at 0.
+= 持久力、士気、正気度は満タンが最良です。それ以外は0が最良です。
+
+Heals every wound, cures the zombie infection and settles hunger, thirst, tiredness, pain and the other needs.
+= すべての傷とゾンビ感染を治し、空腹、渇き、疲労、痛みなどの状態を回復します。
+
+Points are not counted. Skill levels that come with a trait are not added, so raise those in Skills.
+= ポイントは計算されません。特性に付くスキルレベルは加算されないので、「スキル」で上げてください。
+
+Raises every skill to its highest level, with the experience that level needs.
+= すべてのスキルを最高レベルに上げ、必要な経験値も入れます。
+
+To bring a dead character back, turn Dead off and use Heal fully.
+= 死んだキャラクターを復活させるには、「死亡」をオフにして「全回復」を使います。
+
+Untick a wound to heal it.
+= チェックを外すと傷が治ります。
+
+Adrenaline Junkie
+= アドレナリン中毒者
+
+Agoraphobic
+= 広場恐怖症
+
+All Thumbs
+= 不器用
+
+Short of Breath
+= 喘息持ち
+
+Ax-pert
+= 斧使い
+
+Baseball Player
+= 野球選手
+
+Blacksmith Knowledge
+= 鍛冶愛好家
+
+Burglar
+= 泥棒
+
+Claustrophobic
+= 閉所恐怖症
+
+Conspicuous
+= 人目を引く
+
+Keen Cook
+= 料理好き
+
+Cowardly
+= 臆病
+
+Crafty
+= 職人気質
+
+Deaf
+= ろう者
+
+Desensitized
+= 鈍感
+
+Dextrous
+= 器用
+
+Disorganized
+= 自堕落
+
+Eagle Eyed
+= 鷹の目
+
+Emaciated
+= やせ衰え
+
+Fast Healer
+= 急癒の使者
+
+Fast Learner
+= 賢者
+
+Fast Reader
+= 速読家
+
+Weak
+= 貧弱
+
+First Aider
+= 救急救命士
+
+Graceful
+= 優雅
+
+Gymnast
+= 体操選手
+
+Handy
+= 軽便
+
+Hard of Hearing
+= 難聴
+
+Hearty Appetite
+= 食欲旺盛
+
+Fear of Blood
+= 血液恐怖症
+
+Herbalist
+= ハーバリスト
+
+Hiker
+= ハイカー
+
+High Thirst
+= がぶ飲み
+
+Tinkerer
+= 修理屋
+
+Target Shooter
+= 名射手
+
+Illiterate
+= 無教育者
+
+Inconspicuous
+= 目立たない
+
+Inventive
+= ひらめき
+
+Iron Gut
+= 鉄の胃腸
+
+Restless Sleeper
+= 浅い眠り
+
+Runner
+= ランナー
+
+Keen Hearing
+= 鋭い聴覚
+
+Light Eater
+= 小食家
+
+Low Thirst
+= 渇き知らず
+
+Mason
+= 石工
+
+Vehicle Knowledge
+= 車両愛好家
+
+Wakeful
+= 短眠
+
+Sleepyhead
+= 寝ぼすけ
+
+Night Owl
+= 夜更かし
+
+Cat's Eyes
+= 猫目
+
+Nutritionist
+= 栄養士
+
+Very High Weight
+= 肥満
+
+Organized
+= 几帳面
+
+Outdoorsy
+= 野外活動愛好家
+
+Out of Shape
+= 不調気味
+
+High Weight
+= 太り過ぎ
+
+Reluctant Fighter
+= 平和主義者
+
+Prone to Illness
+= 病気がち
+
+Resilient
+= 快活
+
+Former Scout
+= 元スカウト
+
+Short Sighted
+= 近眼
+
+Slow Healer
+= 持病持ち
+
+Slow Reader
+= 遅読家
+
+Slow Learner
+= 愚者
+
+Smoker
+= 愛煙家
+
+Speed Demon
+= スピード狂
+
+Stout
+= 丈夫
+
+Strong
+= 強靭
+
+Sunday Driver
+= サンデードライバー
+
+Thick-skinned
+= 厚い皮膚
+
+Thin-skinned
+= 薄い皮膚
+
+Low Weight
+= 体重不足
+
+Unfit
+= 不調
+
+Very Low Weight
+= 痩せ過ぎ
+
+Puny
+= 弱々しい
+
+Weak Stomach
+= 胃弱
+
+Slow Metabolism
+= 低代謝
+
+Fast Metabolism
+= 高代謝
+
+Whittler
+= 木彫り師
+
+Bushcrafter
+= ブッシュクラフター
+
+Bite time
+= 咬傷の残り時間
+
+Bitten
+= 咬傷
+
+Bleeding
+= 出血
+
+Bleeding time
+= 出血の残り時間
+
+Burn
+= やけど
+
+Can't be combined with: {0}
+= 同時に持てない特性: {0}
+
+Cut time
+= 切り傷の残り時間
+
+Deep wound
+= 深い傷
+
+Deep wound time
+= 深い傷の残り時間
+
+Fracture
+= 骨折
+
+From the job, weight or mods: {0}
+= 職業、体重、MODによる特性: {0}
+
+Positive traits
+= 有利な特性
+
+Negative traits
+= 不利な特性
+
+No wounds.
+= 傷はありません。
+
+Scratch time
+= ひっかき傷の残り時間
+
+Scratched
+= ひっかき傷
+
+Stitch time
+= 縫合の残り時間
+
+Stitched
+= 縫合済み
+
+This character's traits can't be changed: the save is from an older version of the game.
+= このキャラクターの特性は変更できません。古いバージョンのセーブです。
+
+Wounds
+= 傷
+
+False infection
+= 偽の感染
+
+Broken glass
+= ガラス片
 
 # src/game_ui/astroneer.rs
 
@@ -4710,6 +5623,9 @@ Pick an item
 = アイテムを選択
 
 # src/games.rs
+
+Game screen: items by name in every bag, pixels and other currencies, techs, recipes, the ship, health and food
+= ゲーム画面：各バッグのアイテム（名前で追加）、ピクセルなどの通貨、テック、レシピ、船、体力と食料
 
 Ammonomicon
 = アモノミコン
@@ -8004,8 +8920,6 @@ A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health,
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = AppData\LocalLow\niceplay games\Potion Craft\SavesSteam の .pcsave（セーブ名と日数、ゲーム状態の2つに分けて表示）。編集前にゲームを終了してください。
 
-A character .json from AppData\\LocalLow\\Pugstorm\\Core Keeper\\Steam\\<id>\\saves. Skill experience, coins, health and inventory counts. Close the game before editing.
-= AppData\LocalLow\Pugstorm\Core Keeper\Steam\<id>\saves のキャラクター .json。スキル経験値、コイン、体力、インベントリの数量。編集前にゲームを終了してください。
 
 A map.wbox from AppData\\LocalLow\\mkarpenko\\WorldBox\\saves\\saveN (zlib-compressed JSON, unpacked and packed again). Every unit's level, experience, health, hunger and ruler stats, and the first village's stored resources.
 = AppData\LocalLow\mkarpenko\WorldBox\saves\saveN の map.wbox（zlib圧縮JSON。展開して再圧縮します）。各ユニットのレベル、経験値、体力、空腹、統治者ステータスと、最初の村の貯蔵資源。
@@ -10146,8 +11060,8 @@ Attractor
 Attribute
 = 属性
 
-Attribute levels top out at 20 without mods. Everything else about a duplicant is in the Values tab.
-= 属性レベルはMODなしでは20が上限です。複製人間のその他の項目は「値」タブにあります。
+Attribute levels top out at 20 without mods.
+= 属性レベルはMODなしでは20が上限です。
 
 Attribute points
 = 属性ポイント
@@ -15866,9 +16780,6 @@ Skills and personality go from 0 to 1000; every 100 is one point on the game's b
 
 Skills go from 0 to 6; ADR is the six hazardous-goods classes as bits (63 = all). Experience sets the driver level; the game works it out on load.
 = スキルは0～6です。ADRは6種類の危険物クラスをビットで表します（63＝すべて）。経験値でドライバーレベルが決まり、ゲームがロード時に計算します。
-
-Skills learned
-= 習得済みスキル
 
 Skills learned: {0} of 21
 = 習得済みスキル：{0}/21
@@ -28298,9 +29209,6 @@ Fall
 Pride
 = Pride
 
-A world .rgd from AppData\\LocalLow\\Redbeet Interactive\\Raft\\User\\<id>\\World (.NET BinaryFormatter, read and written in place). Day, time played, time of day, weather, game mode, the amounts in every storage box and the learned and researched items. Close the game first.
-= AppData\LocalLow\Redbeet Interactive\Raft\User\<id>\World のワールド .rgd(.NET BinaryFormatter、その場で読み書き)。日数、プレイ時間、時刻、天候、ゲームモード、各ストレージの数量、習得済みと研究済みのアイテム。先にゲームを閉じてください。
-
 Time played
 = プレイ時間
 
@@ -28849,9 +29757,6 @@ Watcher
 
 save_N.dat from the game's save folder under AppData\\LocalLow (the save's own copy of each room is left alone). Level, experience, level points, health, energy and the attributes of Aletheia and Thirty-Four. Close the game first.
 = AppData\\LocalLow 内のゲームのセーブフォルダにある save_N.dat(各部屋のコピーはそのままです)。アレーテイアとサーティフォーのレベル、経験値、レベルポイント、体力、エネルギー、能力値。先にゲームを閉じてください。
-
-survival_1 (2, 3) from Documents\\Klei\\DoNotStarve\\save (base64 and zlib are removed and put back; the Lua text inside is edited by name). Health, hunger, sanity, temperature and the day count. Close the game first.
-= Documents\Klei\DoNotStarve\save の survival_1(2、3)(base64 と zlib を外して元に戻し、中の Lua テキストを名前で編集します)。体力、空腹、正気度、気温、経過日数。先にゲームを閉じてください。
 
 Phase of the day
 = 一日の時間帯
@@ -33254,9 +34159,6 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 Game screen: health, food, water, sleep, the five skills and the day count
 = ゲーム画面: 体力、食料、水、睡眠、5 つのスキル、日数
 
-Game screen: health, hunger, sanity, temperature, time alive and the day count. The base64 and zlib wrapper is removed and put back, and the Lua text inside is edited by name (the whole world opens for Tree editing; profile opens as JSON)
-= ゲーム画面: 体力、空腹度、正気度、気温、生存時間、日数。base64 と zlib のラップは取り除かれ、保存時に元に戻されます。中の Lua テキストは名前で編集します (ワールド全体はツリー編集で開き、profile は JSON として開きます)
-
 Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (needs the compression library of any installed game, the same way the game reads it)
 = ゲーム画面: 体力、酸素、食料、水とそれぞれの最大値、プレイヤーのインベントリとすべてのロッカー、ビークル、収納コンテナー。セーブ内でその場で変更します (ゲームが読み込むのと同じ方法で、インストール済みの任意のゲームの 圧縮ライブラリが必要です)
 
@@ -33470,9 +34372,6 @@ Game screen: permanent upgrade ranks, kills, wins and XP carried over. Plain XML
 Game screen: pg (money), the difficulty, each party member's level, experience, HP and MP, special ability points and the character stat raises, and how many of each item is in the bag; the SAVE header and zlib packing are handled
 = ゲーム画面: pg (所持金)、難易度、各パーティメンバーのレベル、経験値、HP、MP、特殊アビリティポイント、キャラクターのステータス上昇、バッグ内の各アイテムの数。SAVE ヘッダーと zlib 圧縮にも対応しています
 
-Game screen: pixels and other currencies, item counts in every bag with a Max crafting materials button (ores, bars, cloth and other base-game materials to 1000), health, energy and food, ship level, crew size and fuel tank, deaths and play time; each value is rewritten on its own and the rest of the file kept. Early-access characters (before 1.0) open with what their older layout has
-= ゲーム画面: ピクセルとその他の通貨、すべてのバッグのアイテム数 (鉱石、インゴット、布など基本ゲームの素材を 1000 まで増やす「クラフト素材を最大に」ボタン付き)、体力、エネルギー、食料、船のレベル、乗組員数、燃料タンク、死亡回数、プレイ時間。各値は個別に書き換えられ、ファイルの残りはそのまま保たれます。アーリーアクセスのキャラクター (1.0 より前) は、古いレイアウトが持つ範囲で開きます
-
 Game screen: play time, shifts, encounters and each district's experience and duty stars. Plain Unreal GVAS
 = ゲーム画面: プレイ時間、シフト、遭遇回数、各地区の経験値と任務の星。プレーンな Unreal GVAS です
 
@@ -33564,12 +34463,6 @@ Game screen: the builder's level, experience, hit points, attack and defence, th
 Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses
 = ゲーム画面: キャラバンの名声、物資、士気、人数、および各ヒーローのランク、撃破数、ステータスボーナスの表
 
-Game screen: the character's skill experience, ancient coins, maximum health and the inventory counts. Plain JSON
-= ゲーム画面: キャラクターのスキル経験値、古代コイン、最大体力、インベントリの数。プレーンな JSON です
-
-Game screen: the day, time played, time of day, weather and the radio tower flag of a world (.rgd), the game mode, the amount of every stack in every storage box (with Max crafting materials) and the learned and researched items. A second screen for the player file (RGD_Users.rgd, in the Player folder): health, hunger and thirst, and the hotbar and inventory by item name in every world, with Max crafting materials. .NET BinaryFormatter, read and written in place; every other value opens for Tree editing.
-= ゲーム画面: ワールド (.rgd) の日数、プレイ時間、時刻、天気、ラジオ塔のフラグ。ゲームモード、各ストレージの全スタックの数量(クラフト素材を最大にするボタン付き)、習得済みと研究済みのアイテム。.NET BinaryFormatter で、その場で読み書きします。ワールドのその他すべての値はツリー編集で開きます。プレイヤーファイル(Player フォルダの RGD_Users.rgd)用の2つ目の画面で、各ワールドの体力・空腹・喉の渇き、ホットバーとインベントリをアイテム名で表示し、「Max crafting materials」ボタンもあります。
-
 Game screen: the difficulty rank points, New Game+ count and game time, every item and currency by its game code with its quantity, each weapon's level and unlock, and the perks. Items, weapons and perks use the game's codes because its text files aren't read. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back
 = ゲーム画面: 難易度ランクポイント、New Game+ の回数、ゲーム時間、すべてのアイテムと通貨 (ゲーム内コード別、数量付き)、各武器のレベルとアンロック、パーク。ゲームのテキストファイルは読み込まないため、アイテム、武器、パークはゲームのコードで表示されます。先にゲームを終了し、そのゲームの Steam Cloud をオフにしてください。そうしないと Steam が古いセーブを戻すことがあります
 
@@ -33581,9 +34474,6 @@ Game screen: the driver's health, food, water and sleep, the distance driven and
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not
 = ゲーム画面: 全アンロックのスイッチ、VS とサウンドのオプション、各カップのグランプリの進行状況、全クラスで 30 台すべてのマシンで獲得したカップ、全 24 コースのタイムアタックのタイム (5 位までとベストラップ)、デスレースのタイム。各ブロックの合計値は保存時に作り直されます。エミュレーターの .sra と .srm のセーブはワード入れ替えの有無にかかわらず開きます
-
-Game screen: the faction's cats (quick.save) and, in each squad's .platoon file, every member's attributes and skills, the health of each body part, blood, hunger, bleeding, lost or robotic limbs and the dead, unconscious and coma flags, with a button to max everyone's stats
-= ゲーム画面: 勢力のネコ (quick.save) と、各分隊の .platoon ファイル内にある全メンバーの能力値とスキル、各部位の体力、血液、空腹、出血、失った手足や義肢、死亡・気絶・昏睡のフラグ。全員のステータスを最大にするボタン付き
 
 Game screen: the farm's money and loan from farms.xml, and difficulty, game rules and play time from careerSavegame.xml (plain XML, every value by name in the Tree)
 = ゲーム画面: farms.xml の農場の所持金とローン、および careerSavegame.xml の難易度、ゲームルール、プレイ時間 (プレーンな XML で、すべての値が名前付きでツリーに表示されます)
@@ -34866,9 +35756,6 @@ Colonists' skills and passions, research and every silver stack can be changed. 
 Decrypted for you; the save's MD5 is worked out again and it is encrypted again on save. Edit values with Value search.
 = 復号済みです。セーブの MD5 は再計算され、保存時に再び暗号化されます。値は「値の検索」で編集してください。
 
-Duplicants, the map of every asteroid and rocket interior, world settings and rocket names can be changed; the rest of the colony is kept as it is.
-= 複製人間、すべての小惑星とロケット内部のマップ、ワールド設定、ロケット名を変更できます。コロニーの残りはそのまま保持されます。
-
 Each facility's material stocks and the likes counter; the data's MD5 is written again on save.
 = 各施設の素材ストックといいねカウンター。データの MD5 は保存時に書き直されます。
 
@@ -35723,17 +36610,11 @@ Game screen: level, experience, health, stamina and lives, karma, the day and wo
 Game screen: the campaign's money, levels passed, reputation with each faction, and the hired crew's experience, talent points, salary and skills. The .save file (a gzip bundle of the submarine and the game session) is opened and packed again with the submarine kept as it was
 = ゲーム画面：キャンペーンの所持金、クリアしたレベル数、各勢力との評判、雇った乗組員の経験値、タレントポイント、給料、スキル。.save ファイル（潜水艦とゲームセッションをまとめた gzip）を開き、潜水艦をそのままにして再び梱包します
 
-Body health (100 is unhurt)
-= 体の各部位の体力(100が無傷)
-
 Boredom
 = 退屈
 
 Food sickness
 = 食あたり
-
-Game screen: every character's hours survived, kills, weight and whether they are dead, hunger, thirst, tiredness and the other needs, pain, sickness and infection, the health of each body part, and every skill's level and experience, from players.db (Build 42)
-= ゲーム画面:各キャラクターの生存時間、撃破数、体重、死亡の有無、空腹・喉の渇き・疲労などの欲求、痛み・病気・感染、体の各部位の体力、各スキルのレベルと経験値(players.db、Build 42)
 
 Groin
 = 股間
@@ -35765,9 +36646,6 @@ Lower torso
 Neck
 = 首
 
-Needs (0 is best, 1 is worst; morale, sanity and endurance the other way round)
-= 欲求(0が最良、1が最悪。士気・正気・持久力は逆)
-
 Pain
 = 痛み
 
@@ -35792,9 +36670,6 @@ Right upper leg
 Sickness
 = 病気
 
-Skills (the game needs 75, 225, 525, 1275, 2775, 5775, 10275, 16275, 23775, 32775 experience for levels 1 to 10; Strength and Fitness need more)
-= スキル(レベル1〜10には経験値75、225、525、1275、2775、5775、10275、16275、23775、32775が必要。筋力とフィットネスはさらに必要)
-
 Survivor kills
 = 生存者の撃破数
 
@@ -35818,9 +36693,6 @@ Zombie infection
 
 Zombie kills
 = ゾンビ撃破数
-
-players.db from Zomboid\\Saves\\<mode>\\<save name> (the save's folder). Every character's hours survived, kills, weight and death flag, their needs and conditions, the health of each body part, and every skill's level and experience. Close the game first. To bring a dead character back, untick Dead and raise the body parts' health.
-= Zomboid\Saves\<モード>\<セーブ名> にある players.db(そのセーブのフォルダ)。各キャラクターの生存時間、撃破数、体重、死亡の有無、欲求と状態、体の各部位の体力、各スキルのレベルと経験値。先にゲームを終了してください。死亡したキャラクターを戻すには「死亡」のチェックを外し、各部位の体力を上げます。
 
 # data/games: Epic Battle Fantasy 5, Road 96
 
@@ -38156,9 +39028,6 @@ Days into the season
 
 Days left in the season
 = 季節の残り日数
-
-Game screen (world session file): days passed and the days into and left in the season; a player's own file: health, hunger, sanity, temperature, wetness and the count of each stack carried. The plain Lua text is edited in place
-= ゲーム画面(ワールドのセッションファイル): 経過日数と、季節の経過日数・残り日数。プレイヤー自身のファイル：体力、空腹、正気度、体温、濡れ具合、持っている各スタックの数。Lua テキストはその場で編集します
 
 The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
 = Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 内の番号が最も新しいファイル(洞窟のシャードは Caves)。ワールドの経過日数と、季節の経過日数・残り日数。プレイヤー自身のファイル(体力、インベントリ)は専用の画面で開きます。セーブ横の .meta ファイルは、ゲームが再び保存するまでサーバー一覧用に古い日数を保持します。先にサーバー(またはゲーム)を止めてください。
@@ -44239,9 +45108,6 @@ Unique jumps found
 
 Unique jumps in the world
 = 世界のユニークジャンプ数
-
-The newest numbered file in a player's folder inside Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves when the player is in the caves). Health, hunger, sanity, temperature and wetness, and the count of every stack in the pockets and in a worn backpack. The text is changed in place and the file's length field is written again. Stop the server (or the game) first.
-= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 内のプレイヤーのフォルダーで番号が最も新しいファイル(洞窟にいるときは Caves)。体力、空腹、正気度、体温、濡れ具合と、ポケットと身に着けたバックパックの各スタックの数。テキストはその場で変更され、ファイルの長さの欄が書き直されます。先にサーバー(またはゲーム)を止めてください。
 
 This Terraria player was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the character in the current game and let the game save it once; it then opens on the game screen.
 = この Terraria のプレイヤーは 1.4 より前のバージョンで保存されています(ファイルバージョン {0})。そのため 16 進表示になります。現在のゲームでキャラクターを読み込み、一度ゲームに保存させると、ゲーム画面で開けるようになります。
