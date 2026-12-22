@@ -196,4 +196,10 @@ mod tests {
         assert!(!looks(&d));
         assert!(parse(&sample()[..LEN - 1]).is_none());
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }

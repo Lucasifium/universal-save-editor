@@ -17,7 +17,7 @@ pub fn square<R>(ui: &mut Ui, add: impl FnOnce(&mut Ui) -> R) -> R {
     let old = ui.visuals().widgets.clone();
     let w = &mut ui.visuals_mut().widgets;
     for v in [&mut w.noninteractive, &mut w.inactive, &mut w.hovered, &mut w.active, &mut w.open] {
-        v.rounding = egui::Rounding::same(3.0);
+        v.rounding = egui::Rounding::ZERO;
     }
     let r = add(ui);
     ui.visuals_mut().widgets = old;
@@ -111,18 +111,17 @@ pub fn toggle_named(ui: &mut Ui, on: &mut bool, name: &str) -> Response {
         // Off: the button grey, with the edge and grey knob below so it shows in both themes.
         let off_fill = ui.visuals().widgets.inactive.bg_fill;
         let mix = |a: u8, b: u8| (a as f32 + (b as f32 - a as f32) * t).round() as u8;
-        let fill = Color32::from_rgb(
-            mix(off_fill.r(), theme::ACCENT.r()),
-            mix(off_fill.g(), theme::ACCENT.g()),
-            mix(off_fill.b(), theme::ACCENT.b()),
-        );
+        let on_fill = theme::fg(ui, theme::ACCENT);
+        let fill = Color32::from_rgb(mix(off_fill.r(), on_fill.r()), mix(off_fill.g(), on_fill.g()), mix(off_fill.b(), on_fill.b()));
         ui.painter().rect_filled(rect, radius, fill);
         // Off, the track gets an edge and a grey knob so the switch stands out from the panel.
         let edge = theme::edge_color(ui.visuals().dark_mode);
         if t < 1.0 {
             ui.painter().rect_stroke(rect, radius, egui::Stroke::new(1.0_f32, edge.gamma_multiply(1.0 - t)));
         }
-        let knob = Color32::from_rgb(mix(edge.r(), 255), mix(edge.g(), 255), mix(edge.b(), 255));
+        // On, the knob takes the panel's colour: dark on gold, light on the light theme's dark gold.
+        let on_knob = ui.visuals().panel_fill;
+        let knob = Color32::from_rgb(mix(edge.r(), on_knob.r()), mix(edge.g(), on_knob.g()), mix(edge.b(), on_knob.b()));
         let cx = egui::lerp((rect.left() + radius)..=(rect.right() - radius), t);
         ui.painter().circle_filled(egui::pos2(cx, rect.center().y), radius - 3.0, knob);
     }
@@ -702,11 +701,11 @@ fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32,
                     let pad = ui.spacing().button_padding.y;
                     ui.spacing_mut().button_padding.y = 0.0;
                     let tip = tr("Decrease by 1 (Shift: 10, Ctrl: 100)");
-                    if named(ui.add_sized([side, side], egui::Button::new("\u{2212}")), egui::WidgetType::Button, tip).on_hover_text(tip).clicked() {
+                    if named(ui.add_sized([side, side], egui::Button::new(egui::RichText::new("\u{2212}").color(theme::fg(ui, theme::ACCENT)))), egui::WidgetType::Button, tip).on_hover_text(tip).clicked() {
                         out = Some(clamp_to(range.clone(), Value::from(i.saturating_sub(step))));
                     }
                     let tip = tr("Increase by 1 (Shift: 10, Ctrl: 100)");
-                    if named(ui.add_sized([side, side], egui::Button::new("+")), egui::WidgetType::Button, tip).on_hover_text(tip).clicked() {
+                    if named(ui.add_sized([side, side], egui::Button::new(egui::RichText::new("+").color(theme::fg(ui, theme::ACCENT)))), egui::WidgetType::Button, tip).on_hover_text(tip).clicked() {
                         out = Some(clamp_to(range.clone(), Value::from(i.saturating_add(step))));
                     }
                     ui.spacing_mut().button_padding.y = pad;

@@ -357,4 +357,10 @@ pub(crate) mod tests {
         assert!(unpack(&d).is_err());
         assert!(!looks(b"PBZS\x01\x01\x00\x00"));
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }

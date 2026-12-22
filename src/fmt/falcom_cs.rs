@@ -319,4 +319,12 @@ mod tests {
             std::fs::write(to, encode(&opened.layers, &opened.content).unwrap()).unwrap();
         }
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        for g in &GAMES {
+            crate::edit_fuzz::edits_hold(g.kind, &made(g), 30);
+        }
+    }
 }

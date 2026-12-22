@@ -1510,9 +1510,9 @@ impl GameCtx<'_> {
             note_edited(ui);
         }
         let color = accent_of(ui, color);
-        let fill = if on { color.gamma_multiply(0.85) } else { ui.visuals().widgets.inactive.bg_fill };
-        let text_c = if on { Color32::WHITE } else { ui.visuals().weak_text_color() };
-        let mut btn = egui::Button::new(RichText::new(label).color(text_c).size(crate::theme::size::CAPTION)).fill(fill).rounding(12.0);
+        let fill = if on { color } else { ui.visuals().widgets.inactive.bg_fill };
+        let text_c = if on { theme::text_on(fill) } else { ui.visuals().weak_text_color() };
+        let mut btn = egui::Button::new(RichText::new(label).color(text_c).size(crate::theme::size::CAPTION)).fill(fill);
         if modified {
             btn = btn.stroke(egui::Stroke::new(1.5_f32, theme::fg(ui, theme::MODIFIED)));
         }
@@ -1587,8 +1587,8 @@ pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl
     // A short subtitle (class, difficulty) is drawn in the screen's colour; a longer one is a
     // description of the screen, easier to read in the normal text colour.
     let long_subtitle = subtitle.chars().count() > 120;
-    let fill = blend(ui.visuals().faint_bg_color, accent, 0.18);
-    let resp = egui::Frame::none().fill(fill).rounding(10.0).inner_margin(egui::Margin::symmetric(18.0, 14.0)).show(ui, |ui| {
+    let fill = blend(ui.visuals().window_fill, accent, 0.08);
+    let resp = egui::Frame::none().fill(fill).inner_margin(egui::Margin::symmetric(18.0, 14.0)).show(ui, |ui| {
         ui.set_width(ui.available_width());
         // On a wide window the facts about the file (when it was saved, play time) sit at the
         // right of the title; on a phone they follow the subtitle as one line.
@@ -1669,7 +1669,8 @@ pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl
         }
     });
     let r = resp.response.rect;
-    ui.painter().rect_filled(egui::Rect::from_min_size(r.min, egui::vec2(5.0, r.height())), egui::Rounding { nw: 10.0, sw: 10.0, ne: 0.0, se: 0.0 }, accent);
+    // The screen's colour edges the card.
+    theme::double_edge(ui, r, blend(theme::edge_color(ui.visuals().dark_mode), accent, 0.6));
     ui.add_space(10.0);
 }
 
@@ -1689,7 +1690,8 @@ pub fn panel(ui: &mut Ui, title: &str, add: impl FnOnce(&mut Ui)) {
     let title = tr_any(title);
     tab_body(ui, title, |ui| {
         theme::card(ui, |ui| {
-            let r = ui.add(egui::Label::new(crate::theme::panel_title(title)).truncate());
+            let r = ui.add(egui::Label::new(theme::heading(ui, title)).truncate());
+            theme::diamond(ui, egui::pos2(r.rect.left() - 5.5, r.rect.center().y));
             find_mark(ui, r.rect, title);
             ui.add_space(4.0);
             add(ui);
@@ -1764,7 +1766,6 @@ pub fn tile_frame_min(ui: &mut Ui, accent: Color32, modified: bool, min: f32, ad
     egui::Frame::none()
         .fill(inset_fill(ui, accent))
         .stroke(stroke)
-        .rounding(8.0)
         .inner_margin(egui::Margin::symmetric(10.0, 6.0))
         .show(ui, |ui| {
             ui.set_width(tile_w.min(ui.available_width()));
@@ -1788,11 +1789,12 @@ pub fn bar(ui: &mut Ui, width: f32, frac: f32, color: Color32, text: Option<&str
     let h = if text.is_some() { 18.0 } else { 8.0 };
     let (rect, _) = ui.allocate_exact_size(egui::vec2(width, h), Sense::hover());
     let p = ui.painter();
-    p.rect_filled(rect, h / 2.0, ui.visuals().extreme_bg_color);
+    p.rect_filled(rect, 0.0, ui.visuals().extreme_bg_color);
     let f = frac.clamp(0.0, 1.0);
     if f > 0.0 {
-        p.rect_filled(egui::Rect::from_min_size(rect.min, egui::vec2(rect.width() * f, h)), h / 2.0, color);
+        p.rect_filled(egui::Rect::from_min_size(rect.min, egui::vec2(rect.width() * f, h)), 0.0, color);
     }
+    p.rect_stroke(rect, 0.0, egui::Stroke::new(1.0_f32, ui.visuals().widgets.noninteractive.bg_stroke.color));
     if let Some(t) = text {
         // A dark copy underneath keeps the white figures readable where they lie on a light
         // fill (green health) or straddle the end of the fill.

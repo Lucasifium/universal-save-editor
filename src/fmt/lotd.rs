@@ -129,4 +129,10 @@ mod tests {
         check[12..16].fill(0);
         assert_eq!(super::super::crc32_raw(0xFFFF_FFFF, &check), stored);
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("save", &save(), 30);
+    }
 }

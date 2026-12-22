@@ -445,4 +445,10 @@ pub(crate) mod tests {
         };
         crate::fmt::grimdawn::tests::research("SAVE_EDITOR_TL2", want, "Torchlight II character", &["/Progress/Gold", "/Stats/Strength", "/Health and mana/Mana", "/Progress/Level"]);
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }
