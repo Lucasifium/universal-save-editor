@@ -25167,8 +25167,11 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = Wybierz (puste), aby usunąć coś, co tu dodano. Tego, co jest założone lub w szybkim slocie, nie można zamienić, a poziom broni pozostaje w dozwolonym zakresie.
 
-Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
-= Wybierz (puste), aby usunąć przedmiot. To, co jest założone lub w szybkim slocie, zostaje na miejscu, przedmiotów fabularnych nie można usunąć, a poziom broni pozostaje w dozwolonym zakresie.
+Pick (empty) to remove an item. What's in a quick slot stays put, equipped gear can go once its equipment slot holds something else, key items can't be removed, and a weapon's level stays within what it can have.
+= Wybierz (puste), aby usunąć przedmiot. To, co jest w szybkim slocie, zostaje na miejscu, założony ekwipunek można usunąć, gdy w jego slocie jest coś innego, przedmiotów fabularnych nie można usunąć, a poziom broni pozostaje w dozwolonym zakresie.
+
+Pick from what the character carries. Something you just added can be equipped after you save, and gear in storage has to be taken out in the game first.
+= Wybierz z tego, co postać ma przy sobie. To, co właśnie dodano, można założyć po zapisaniu, a ekwipunek ze skrzyni trzeba najpierw wyjąć w grze.
 
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = Wybierz, kto trzyma każdego Djinni: w składzie, w rezerwie lub nikt. Gra wylicza klasę i Psynergy z Djinnów w składzie przy następnej zmianie Djinnów w swoim menu, więc po wczytaniu otwórz menu Djinnów i ustaw jednego ponownie. Djinny przekazywane przez fabułę nie są oznaczone w świecie jako zebrane: gra może zaoferować je ponownie.
@@ -48415,6 +48418,30 @@ Pick from the spells you carry. Your Attunement decides how many slots you have.
 A ticked bonfire is lit, so you can warp to it. Areas marked (DLC) need the DLC.
 = Zaznaczone ognisko jest zapalone, więc możesz się do niego przenieść. Obszary oznaczone (DLC) wymagają DLC.
 
+Bonfire warps
+= Przenoszenie między ogniskami
+
+A ticked bonfire is in the list you can warp to. Warping itself starts once you have the Lordvessel. Areas marked (DLC) need the DLC.
+= Zaznaczone ognisko jest na liście miejsc, do których można się przenieść. Samo przenoszenie działa dopiero, gdy masz Królewskie Naczynie. Obszary oznaczone (DLC) wymagają DLC.
+
+A ticked bonfire is lit, so you can warp to it. The one last rested at stays lit. Areas marked (DLC) need the DLC.
+= Zaznaczone ognisko jest zapalone, więc możesz się do niego przenieść. Ostatnio używane pozostaje zapalone. Obszary oznaczone (DLC) wymagają DLC.
+
+A newly attuned spell has no uses until you rest at a bonfire. Spells that fill two slots have to be attuned in the game.
+= Nowo dostrojone zaklęcie nie ma użyć, dopóki nie odpoczniesz przy ognisku. Zaklęcia zajmujące dwa sloty trzeba dostroić w grze.
+
+Back to the character
+= Wróć do postaci
+
+Show this character's bonfires
+= Pokaż ogniska tej postaci
+
+The bonfires of one character. Close the game before saving.
+= Ogniska jednej postaci. Zamknij grę przed zapisaniem.
+
+The save keeps them apart from the character, so save or revert your changes first.
+= Zapis trzyma je osobno od postaci, więc najpierw zapisz lub cofnij zmiany.
+
 A ticked gesture is unlocked, so you can pick it in the gesture menu.
 = Zaznaczony gest jest odblokowany, więc możesz go wybrać w menu gestów.
 
@@ -48753,8 +48780,11 @@ Each Talisman Pouch opens one more talisman slot, up to three.
 Bell bearings
 = Kule dzwonków
 
-Hand in every bell bearing
-= Oddaj wszystkie kule dzwonków
+Hand in base game bell bearings
+= Oddaj kule dzwonków z podstawowej gry
+
+Hand in Shadow of the Erdtree bell bearings
+= Oddaj kule dzwonków z Shadow of the Erdtree
 
 A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
 = Zaznaczona kula dzwonka liczy się jako oddana bliźniaczym dwórkom w Twierdzy Okrągłego Stołu, więc sprzedają jej towary. Jeśli wciąż ją niesiesz, zostaje w przedmiotach.

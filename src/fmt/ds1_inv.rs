@@ -14,7 +14,7 @@
 //! decrypted block isn't part of the data).
 
 use super::ds1_data::{Upgrade, ARMOR_INFO, ARMOR_ORDER, CARRY, GOODS_KNOWN, GOODS_ORDER, KEY_GOODS, RING_ORDER, WEAPON_INFO, WEAPON_ORDER};
-use super::ds1_more::{self, Flask, More, ATTUNED, SPELL_SLOTS};
+use super::ds1_more::{self, attuned, Flask, More, ATTUNED, SPELL_SLOTS};
 use super::ds1_items::{ARMOR, GOODS, RINGS, WEAPONS};
 use super::er_inv::{Names, NO_AFFINITY};
 use super::sekiro_inv::EMPTY;
@@ -439,6 +439,10 @@ impl Inventory {
         self.check(leaf, v)?;
         let Some((row, 0)) = self.row(leaf) else { return Ok(()) };
         let name = v.as_str().unwrap_or(EMPTY);
+        let now = Self::get(row, view, 0).and_then(Value::as_str).unwrap_or(EMPTY);
+        if row.kind == Kind::Good && name != now && attuned(view).contains(&now) {
+            return Err(format!("{now} is attuned: take it out of its spell slot first"));
+        }
         if name != EMPTY && name != row.orig_name && self.taken(row, view).contains(name) {
             return Err(is_there(name));
         }
@@ -517,7 +521,8 @@ impl Inventory {
     }
 
     pub fn write(&self, out: &mut [u8], view: &Value, changes: &[(usize, Value)]) -> Result<(), String> {
-        self.more.write(out, view, changes, &|n| self.carried(n, view))?;
+        // A spell that was attuned without being carried can stay that way.
+        self.more.write(out, view, changes, &|n| self.carried(n, view) || !self.rows.iter().any(|r| r.orig_name == n))?;
         let touched: BTreeSet<usize> = changes.iter().filter_map(|(l, _)| l.checked_sub(self.first_leaf).map(|i| i / 4)).filter(|&r| r < self.rows.len()).collect();
         if touched.is_empty() {
             return Ok(());

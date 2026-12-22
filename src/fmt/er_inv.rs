@@ -1321,7 +1321,9 @@ impl Inventory {
     pub fn reshapes(&self, leaf: usize) -> bool {
         // Memory Stones open more memory slots.
         let opens = |r: &Row, f: usize| f == 1 && r.handle == Some(GOOD | MEMORY_STONE);
-        self.row(leaf).is_some_and(|(r, f)| f == 0 || r.handle.is_none() || opens(r, f)) || self.extra(leaf).is_some_and(|e| e.kind == Setting::TalismanPouches) || self.worn_slot(leaf).is_some()
+        // The equipment slots call a weapon by its level and affinity.
+        let renames = |r: &Row, f: usize| (f == 2 || f == 3) && r.list == 0 && !self.worn.is_empty();
+        self.row(leaf).is_some_and(|(r, f)| f == 0 || r.handle.is_none() || opens(r, f) || renames(r, f)) || self.extra(leaf).is_some_and(|e| e.kind == Setting::TalismanPouches) || self.worn_slot(leaf).is_some()
     }
 
     /// Keeps a row consistent: an empty slot holds nothing; a weapon's level and affinity
@@ -2016,13 +2018,17 @@ impl Inventory {
     /// The equipment slots, when every copy of them agrees with the items carried.
     fn build_worn(&mut self, d: &[u8], root: &mut Map<String, Value>, editable: &mut HashMap<String, usize>) {
         let Some((table, _)) = read_table(d, self.vigor) else { return };
+        if u32_at(d, self.refill_at) as usize >= MAX_REFILLS || self.worn_ids + EQUIPPED_LEN > d.len() {
+            return;
+        }
         let handle = |p: usize| u32_at(d, self.vigor + WORN_HANDLE + p * 4);
         let l = &self.lists[0];
         let sound = |p: usize| match handle(p) {
             0 | u32::MAX => !matches!(p, 0..=5 | 12..=15),
             h => {
                 let k = u32_at(d, self.vigor + WORN_INDEX + p * 4).wrapping_sub(KEY_CAP as u32) as usize;
-                k < l.cap && u32_at(d, l.start + k * ENTRY) == h && (h >> 28 == 0xA || table.contains_key(&h))
+                let id = u32_at(d, self.vigor + WORN_ID + p * 4);
+                k < l.cap && u32_at(d, l.start + k * ENTRY) == h && u32_at(d, self.worn_ids + p * 4) & 0x0FFF_FFFF == id && (h >> 28 == 0xA || table.contains_key(&h))
             }
         };
         if !UNUSED_PLACES.iter().all(|&p| matches!(handle(p), 0 | u32::MAX)) || !WORN_SLOTS.iter().all(|s| sound(s.1)) {
@@ -2095,8 +2101,9 @@ impl Inventory {
         if w.orig == EMPTY || self.bare.contains(&w.place) {
             all.insert(0, EMPTY.into());
         }
-        if !all.contains(&w.orig) && !taken.iter().any(|t| self.worn_label(t) == w.orig) {
-            all.insert(0, w.orig.clone());
+        let now = Self::worn_name(w, view);
+        if !all.iter().any(|n| n == now) {
+            all.insert(0, now.to_string());
         }
         all
     }
@@ -2201,7 +2208,7 @@ pub mod tests {
         let entries = weapons
             .iter()
             .map(|&(h, id)| {
-                let mut e = vec![0; 21];
+                let mut e = vec![0; if h >> 28 == 9 { 16 } else { 21 }];
                 put(&mut e, 0, h);
                 put(&mut e, 4, id);
                 (h, e)
@@ -2250,6 +2257,25 @@ pub mod tests {
     /// Wears the item with this handle (first right-hand weapon slot).
     pub fn wear(d: &mut [u8], vigor: usize, handle: u32) {
         put(d, vigor + WORN_FROM_VIGOR + 4, handle);
+    }
+
+    /// Wears the carried item at `slot` in one of the 22 places, in all four copies.
+    pub fn equip(d: &mut [u8], vigor: usize, place: usize, slot: usize, id: u32) {
+        let l = locate(d, vigor).unwrap();
+        let handle = u32_at(d, l.lists[0].start + slot * ENTRY);
+        put(d, vigor + WORN_INDEX + place * 4, (slot + KEY_CAP) as u32);
+        put(d, vigor + WORN_ID + place * 4, id & 0x0FFF_FFFF);
+        put(d, vigor + WORN_HANDLE + place * 4, handle);
+        let ids = l.lists[0].next_at + 8 + SPELLS_LEN + EQUIP_ITEMS_LEN + GESTURES_LEN;
+        put(d, ids + 4 + 8 * u32_at(d, ids) as usize + place * 4, id);
+    }
+
+    /// The four copies of what one of the 22 places holds: slot, id, handle and full id.
+    pub fn equipped(d: &[u8], vigor: usize, place: usize) -> [u32; 4] {
+        let l = locate(d, vigor).unwrap();
+        let ids = l.lists[0].next_at + 8 + SPELLS_LEN + EQUIP_ITEMS_LEN + GESTURES_LEN;
+        let ids = ids + 4 + 8 * u32_at(d, ids) as usize;
+        [vigor + WORN_INDEX, vigor + WORN_ID, vigor + WORN_HANDLE, ids].map(|at| u32_at(d, at + place * 4))
     }
 
     /// Where the memorised spells, the gesture wheel and the gesture list start.

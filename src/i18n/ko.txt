@@ -25167,8 +25167,11 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = (비어 있음)을 선택하면 여기서 추가한 것이 제거됩니다. 장착 중이거나 퀵 슬롯에 있는 것은 교체할 수 없으며, 무기 레벨은 가능한 범위 안으로 유지됩니다.
 
-Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
-= (비어 있음)을 선택하면 아이템이 제거됩니다. 장착 중이거나 퀵 슬롯에 있는 것은 그대로 남고, 핵심 아이템은 제거할 수 없으며, 무기 레벨은 가능한 범위 안으로 유지됩니다.
+Pick (empty) to remove an item. What's in a quick slot stays put, equipped gear can go once its equipment slot holds something else, key items can't be removed, and a weapon's level stays within what it can have.
+= (비어 있음)을 선택하면 아이템이 제거됩니다. 퀵 슬롯에 있는 것은 그대로 남고, 장착 중인 장비는 장비 슬롯에 다른 것을 넣으면 제거할 수 있으며, 핵심 아이템은 제거할 수 없고, 무기 레벨은 가능한 범위 안으로 유지됩니다.
+
+Pick from what the character carries. Something you just added can be equipped after you save, and gear in storage has to be taken out in the game first.
+= 캐릭터가 가지고 있는 것 중에서 고르세요. 방금 추가한 것은 저장한 뒤에 장착할 수 있고, 보관함에 있는 장비는 먼저 게임에서 꺼내야 합니다.
 
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = 각 Djinni를 누가 가지고 있는지(세트, 대기) 또는 아무도 갖지 않는지 선택하세요. 게임은 게임 내 메뉴에서 Djinn을 다음에 변경할 때 세트된 Djinn으로 클래스와 Psynergy를 계산하므로, 로드한 후 Djinn 메뉴를 열어 하나를 다시 세트하세요. 스토리에서 주는 Djinn은 월드에서 수집한 것으로 표시되지 않으므로 게임이 다시 제공할 수 있습니다.
@@ -48417,6 +48420,30 @@ Pick from the spells you carry. Your Attunement decides how many slots you have.
 A ticked bonfire is lit, so you can warp to it. Areas marked (DLC) need the DLC.
 = 체크한 화톳불은 켜진 상태가 되어 그곳으로 이동할 수 있습니다. (DLC)로 표시된 지역은 DLC가 필요합니다.
 
+Bonfire warps
+= 화톳불 이동
+
+A ticked bonfire is in the list you can warp to. Warping itself starts once you have the Lordvessel. Areas marked (DLC) need the DLC.
+= 체크한 화톳불은 이동할 수 있는 목록에 들어갑니다. 이동 자체는 왕의 그릇을 얻은 뒤부터 가능합니다. (DLC)로 표시된 지역은 DLC가 필요합니다.
+
+A ticked bonfire is lit, so you can warp to it. The one last rested at stays lit. Areas marked (DLC) need the DLC.
+= 체크한 화톳불은 켜진 상태가 되어 그곳으로 이동할 수 있습니다. 마지막으로 쉰 화톳불은 켜진 채로 유지됩니다. (DLC)로 표시된 지역은 DLC가 필요합니다.
+
+A newly attuned spell has no uses until you rest at a bonfire. Spells that fill two slots have to be attuned in the game.
+= 새로 기억한 마법은 화톳불에서 쉬기 전까지 사용 횟수가 없습니다. 슬롯 두 칸을 차지하는 마법은 게임에서 기억해야 합니다.
+
+Back to the character
+= 캐릭터로 돌아가기
+
+Show this character's bonfires
+= 이 캐릭터의 화톳불 보기
+
+The bonfires of one character. Close the game before saving.
+= 캐릭터 한 명의 화톳불입니다. 저장하기 전에 게임을 종료하세요.
+
+The save keeps them apart from the character, so save or revert your changes first.
+= 세이브에서 캐릭터와 따로 보관되므로 먼저 변경 사항을 저장하거나 되돌리세요.
+
 A ticked gesture is unlocked, so you can pick it in the gesture menu.
 = 체크한 제스처는 해금되어 제스처 메뉴에서 고를 수 있습니다.
 
@@ -48755,8 +48782,11 @@ Each Talisman Pouch opens one more talisman slot, up to three.
 Bell bearings
 = 방울 구슬
 
-Hand in every bell bearing
-= 모든 방울 구슬 넘기기
+Hand in base game bell bearings
+= 기본 게임 방울 구슬 넘기기
+
+Hand in Shadow of the Erdtree bell bearings
+= Shadow of the Erdtree 방울 구슬 넘기기
 
 A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
 = 체크한 방울 구슬은 원탁의 쌍둥이 노파에게 넘긴 것으로 처리되어 그 물건이 판매됩니다. 아직 가지고 있는 것은 아이템에 남습니다.

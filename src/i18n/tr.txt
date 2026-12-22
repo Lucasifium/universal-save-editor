@@ -25167,8 +25167,11 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = Burada eklediğiniz bir şeyi çıkarmak için (boş) seçin. Kuşanılanlar veya hızlı slottakiler değiştirilemez ve bir silahın seviyesi sahip olabileceği sınırlar içinde kalır.
 
-Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
-= Bir eşyayı çıkarmak için (boş) seçin. Kuşanılanlar veya hızlı slottakiler yerinde kalır, anahtar eşyalar çıkarılamaz ve bir silahın seviyesi sahip olabileceği sınırlar içinde kalır.
+Pick (empty) to remove an item. What's in a quick slot stays put, equipped gear can go once its equipment slot holds something else, key items can't be removed, and a weapon's level stays within what it can have.
+= Bir eşyayı çıkarmak için (boş) seçin. Hızlı slottakiler yerinde kalır, kuşanılan ekipman, ekipman slotuna başka bir şey konduktan sonra çıkarılabilir, anahtar eşyalar çıkarılamaz ve bir silahın seviyesi sahip olabileceği sınırlar içinde kalır.
+
+Pick from what the character carries. Something you just added can be equipped after you save, and gear in storage has to be taken out in the game first.
+= Karakterin taşıdıkları arasından seçin. Yeni eklediğiniz bir şey kaydettikten sonra kuşanılabilir, sandıktaki ekipmanı ise önce oyunda çıkarmanız gerekir.
 
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = Her Djinni'yi kimin tuttuğunu seçin: ayarlı, beklemede veya kimse. Oyun sınıfı ve Psynergy'yi, kendi menüsünde Djinn'i bir sonraki değiştirişinizde ayarlı Djinn'den hesaplar; bu yüzden yükledikten sonra Djinn menüsünü açın ve birini yeniden ayarlayın. Hikâyenin verdiği Djinn dünyada toplanmış olarak işaretlenmez: oyun onları yeniden sunabilir.
@@ -48412,6 +48415,30 @@ Pick from the spells you carry. Your Attunement decides how many slots you have.
 A ticked bonfire is lit, so you can warp to it. Areas marked (DLC) need the DLC.
 = İşaretli bir ateş yanar, böylece oraya ışınlanabilirsiniz. (DLC) ile işaretli bölgeler için DLC gerekir.
 
+Bonfire warps
+= Ateşler arası ışınlanma
+
+A ticked bonfire is in the list you can warp to. Warping itself starts once you have the Lordvessel. Areas marked (DLC) need the DLC.
+= İşaretli bir ateş, ışınlanabileceğiniz yerler listesindedir. Işınlanma, Lordvessel'i aldıktan sonra başlar. (DLC) ile işaretli bölgeler için DLC gerekir.
+
+A ticked bonfire is lit, so you can warp to it. The one last rested at stays lit. Areas marked (DLC) need the DLC.
+= İşaretli bir ateş yanar, böylece oraya ışınlanabilirsiniz. Son dinlendiğiniz ateş yanık kalır. (DLC) ile işaretli bölgeler için DLC gerekir.
+
+A newly attuned spell has no uses until you rest at a bonfire. Spells that fill two slots have to be attuned in the game.
+= Yeni uyumlanan bir büyünün, bir ateşte dinlenene kadar kullanımı yoktur. İki slot kaplayan büyüler oyunda uyumlanmalıdır.
+
+Back to the character
+= Karaktere dön
+
+Show this character's bonfires
+= Bu karakterin ateşlerini göster
+
+The bonfires of one character. Close the game before saving.
+= Bir karakterin ateşleri. Kaydetmeden önce oyunu kapatın.
+
+The save keeps them apart from the character, so save or revert your changes first.
+= Kayıt dosyası bunları karakterden ayrı tutar, bu yüzden önce değişikliklerinizi kaydedin veya geri alın.
+
 A ticked gesture is unlocked, so you can pick it in the gesture menu.
 = İşaretli bir jestin kilidi açıktır, jest menüsünden seçebilirsiniz.
 
@@ -48750,8 +48777,11 @@ Each Talisman Pouch opens one more talisman slot, up to three.
 Bell bearings
 = Çan bilyeleri
 
-Hand in every bell bearing
-= Tüm çan bilyelerini teslim et
+Hand in base game bell bearings
+= Ana oyunun çan bilyelerini teslim et
+
+Hand in Shadow of the Erdtree bell bearings
+= Shadow of the Erdtree çan bilyelerini teslim et
 
 A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
 = İşaretli bir çan bilyesi, Yuvarlak Masa Kalesi'ndeki İkiz Bakirelere verilmiş sayılır, böylece onun mallarını satarlar. Hâlâ taşıdığınız bir bilye eşyalarınızda kalır.

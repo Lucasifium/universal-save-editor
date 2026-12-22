@@ -25168,8 +25168,11 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = 选择 (empty) 可移除你在此添加的物品。已装备或在快捷栏中的物品无法更换，武器等级也会保持在其允许的范围内。
 
-Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
-= 选择 (empty) 可移除物品。已装备或在快捷栏中的物品会保持不动，关键物品无法移除，武器等级也会保持在其允许的范围内。
+Pick (empty) to remove an item. What's in a quick slot stays put, equipped gear can go once its equipment slot holds something else, key items can't be removed, and a weapon's level stays within what it can have.
+= 选择 (empty) 可移除物品。快捷栏中的物品会保持不动，已装备的物品在其装备栏换成别的东西后即可移除，关键物品无法移除，武器等级也会保持在其允许的范围内。
+
+Pick from what the character carries. Something you just added can be equipped after you save, and gear in storage has to be taken out in the game first.
+= 从角色携带的物品中选择。刚添加的物品在保存后才能装备，存放在箱子里的装备需要先在游戏中取出。
 
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = 选择每只 Djinni 由谁持有：装备中、待命或无人持有。下次在 Djinn 菜单中更换 Djinn 时，游戏会根据装备中的 Djinn 计算职业和 Psynergy，所以读取存档后请打开 Djinn 菜单并重新设置一只。剧情赠送的 Djinn 不会在世界中标记为已收集：游戏可能会再次提供。
@@ -48406,6 +48409,30 @@ Pick from the spells you carry. Your Attunement decides how many slots you have.
 A ticked bonfire is lit, so you can warp to it. Areas marked (DLC) need the DLC.
 = 勾选的篝火会被点燃，你可以传送过去。标有 (DLC) 的区域需要 DLC。
 
+Bonfire warps
+= 篝火传送
+
+A ticked bonfire is in the list you can warp to. Warping itself starts once you have the Lordvessel. Areas marked (DLC) need the DLC.
+= 勾选的篝火会出现在传送列表中。获得王器后才能开始传送。标有 (DLC) 的区域需要 DLC。
+
+A ticked bonfire is lit, so you can warp to it. The one last rested at stays lit. Areas marked (DLC) need the DLC.
+= 勾选的篝火会被点燃，你可以传送过去。上次休息的篝火会保持点燃。标有 (DLC) 的区域需要 DLC。
+
+A newly attuned spell has no uses until you rest at a bonfire. Spells that fill two slots have to be attuned in the game.
+= 新记忆的法术在篝火处休息之前没有使用次数。占用两个栏位的法术需要在游戏中记忆。
+
+Back to the character
+= 返回角色
+
+Show this character's bonfires
+= 显示该角色的篝火
+
+The bonfires of one character. Close the game before saving.
+= 一名角色的篝火。保存前请关闭游戏。
+
+The save keeps them apart from the character, so save or revert your changes first.
+= 存档将它们与角色分开存放，请先保存或还原你的更改。
+
 A ticked gesture is unlocked, so you can pick it in the gesture menu.
 = 勾选的手势已解锁，可以在手势菜单中选择。
 
@@ -48744,8 +48771,11 @@ Each Talisman Pouch opens one more talisman slot, up to three.
 Bell bearings
 = 铃珠
 
-Hand in every bell bearing
-= 交出所有铃珠
+Hand in base game bell bearings
+= 交出基础游戏的铃珠
+
+Hand in Shadow of the Erdtree bell bearings
+= 交出 Shadow of the Erdtree 的铃珠
 
 A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
 = 勾选的铃珠视为已交给圆桌厅堂的双胞胎老妪，她们会出售对应的商品。你仍携带的铃珠会留在物品中。

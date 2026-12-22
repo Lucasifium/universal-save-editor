@@ -364,7 +364,8 @@ impl App {
                 if ui.ctx().data_mut(|d| d.remove_temp::<bool>(want)).unwrap_or(false) && !WEB && d.path.is_file() {
                     self.backup_name = Some(String::new());
                 }
-                if let Some(e) = cx.open_entry {
+                // What was just typed comes first; the file can be switched after saving it.
+                if let Some(e) = cx.open_entry.filter(|_| edits.is_empty()) {
                     self.reopen_with(|o| o.zip_entry = Some(e));
                     return;
                 }

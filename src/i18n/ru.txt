@@ -25167,8 +25167,11 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = Выберите (пусто), чтобы убрать добавленное здесь. Надетое и находящееся в быстром слоте заменить нельзя, а уровень оружия остаётся в допустимых пределах.
 
-Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
-= Выберите (пусто), чтобы убрать предмет. Надетое и находящееся в быстром слоте остаётся на месте, ключевые предметы убрать нельзя, а уровень оружия остаётся в допустимых пределах.
+Pick (empty) to remove an item. What's in a quick slot stays put, equipped gear can go once its equipment slot holds something else, key items can't be removed, and a weapon's level stays within what it can have.
+= Выберите (пусто), чтобы убрать предмет. Находящееся в быстром слоте остаётся на месте, надетое можно убрать, когда в его ячейке снаряжения лежит что-то другое, ключевые предметы убрать нельзя, а уровень оружия остаётся в допустимых пределах.
+
+Pick from what the character carries. Something you just added can be equipped after you save, and gear in storage has to be taken out in the game first.
+= Выбирайте из того, что персонаж несёт с собой. Только что добавленное можно надеть после сохранения, а снаряжение из сундука сначала нужно достать в игре.
 
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = Выберите, у кого находится каждый Djinni — в наборе, в запасе или ни у кого. Игра вычисляет класс и Psynergy по Djinn в наборе при следующей смене Djinn в её собственном меню, поэтому после загрузки откройте меню Djinn и снова назначьте одного. Djinn, которых выдаёт сюжет, не помечены в мире как собранные: игра может предложить их снова.
@@ -48412,6 +48415,30 @@ Pick from the spells you carry. Your Attunement decides how many slots you have.
 A ticked bonfire is lit, so you can warp to it. Areas marked (DLC) need the DLC.
 = Отмеченный костёр зажжён, так что к нему можно переместиться. Области с пометкой (DLC) требуют DLC.
 
+Bonfire warps
+= Перемещение между кострами
+
+A ticked bonfire is in the list you can warp to. Warping itself starts once you have the Lordvessel. Areas marked (DLC) need the DLC.
+= Отмеченный костёр есть в списке для перемещения. Само перемещение доступно, когда у вас есть Великая Чаша. Области с пометкой (DLC) требуют DLC.
+
+A ticked bonfire is lit, so you can warp to it. The one last rested at stays lit. Areas marked (DLC) need the DLC.
+= Отмеченный костёр зажжён, так что к нему можно переместиться. Костёр последнего отдыха остаётся зажжённым. Области с пометкой (DLC) требуют DLC.
+
+A newly attuned spell has no uses until you rest at a bonfire. Spells that fill two slots have to be attuned in the game.
+= У только что настроенного заклинания нет использований, пока вы не отдохнёте у костра. Заклинания, занимающие две ячейки, нужно настраивать в игре.
+
+Back to the character
+= Назад к персонажу
+
+Show this character's bonfires
+= Показать костры этого персонажа
+
+The bonfires of one character. Close the game before saving.
+= Костры одного персонажа. Закройте игру перед сохранением.
+
+The save keeps them apart from the character, so save or revert your changes first.
+= Они хранятся отдельно от персонажа, поэтому сначала сохраните или отмените изменения.
+
 A ticked gesture is unlocked, so you can pick it in the gesture menu.
 = Отмеченный жест открыт, и его можно выбрать в меню жестов.
 
@@ -48750,8 +48777,11 @@ Each Talisman Pouch opens one more talisman slot, up to three.
 Bell bearings
 = Шары-колокольчики
 
-Hand in every bell bearing
-= Сдать все шары-колокольчики
+Hand in base game bell bearings
+= Сдать шары-колокольчики основной игры
+
+Hand in Shadow of the Erdtree bell bearings
+= Сдать шары-колокольчики из Shadow of the Erdtree
 
 A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
 = Отмеченный шар-колокольчик считается отданным двум девам-близнецам в Крепости Круглого стола, и они продают его товары. Если он ещё у вас, он останется среди предметов.

@@ -20,6 +20,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Elden Ring Nightreign save editor (save layout; relic, effect and effect pool tables)](https://github.com/alfizari/Elden-Ring-Nightreign-Save-Editor) | alfizari | MIT |
 | [er-save-manager 1.7.0 (Dark Souls and Dark Souls III carry limits, durabilities and event flags)](https://github.com/Hapfel1/er-save-manager) | Hapfel | MIT |
 | [SoulSplitter (Dark Souls bonfire ids and names, boss and event flags)](https://github.com/FrankvdStam/SoulSplitter) | FrankvdStam and contributors | GPL-3.0 |
+| [DSAP (Dark Souls bonfire warp flags)](https://github.com/ArsonAssassin/DSAP) | ArsonAssassin | MIT |
 | [Dark Souls Remastered and Sekiro save editors (item tables)](https://github.com/alfizari/Sekiro-Save-Editor) | alfizari | Apache-2.0 |
 | [Nioh 2 save editor (save offsets, item and gear slot layout, item and effect names)](https://github.com/alfizari/Nioh-2-Save-Editor) | alfizari | Apache-2.0 |
 | [EldenRing-SaveForge (Elden Ring carry and storage limits, upgrade levels and affinities of the Shadow of the Erdtree weapon types, which weapons take which Ashes of War, and bell bearing flags)](https://github.com/oisis/EldenRing-SaveForge) | oisis | GPL-3.0 |
@@ -423,6 +424,7 @@ Copyright notices of the projects above whose code or tables were used:
 - XBDE Save Editor (Xenoblade Chronicles: Definitive Edition layout, limits, ids and names): Copyright (c) 2026 Jing Haihan. Licensed under MIT.
 - y0-cli-save (Yakuza 0 item ids, names, limits and places in the save, and the hostess list): Copyright (c) 2021 CJ Kucera. Licensed under BSD-3-Clause.
 - Nioh 2 save editor (item and effect names): alfizari. Licensed under Apache-2.0.
+- DSAP (Dark Souls bonfire warp flags): Copyright (c) 2024 ArsonAssassin. Licensed under MIT.
 - EldenRing-SaveForge (Elden Ring carry and storage limits, weapon and Ash of War data, bell bearing flags): oisis. Licensed under GPL-3.0.
 - ER-Save-Editor (Elden Ring item names): ClayAmore. Licensed under Apache-2.0.
 - elden-ring-weapon-calculator (weapon upgrade levels and affinities): Copyright (c) 2022 Tom Clark <tom@tclark.io>. Licensed under MIT.

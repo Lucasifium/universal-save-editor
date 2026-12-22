@@ -169,7 +169,7 @@ pub fn attunement_slots(a: u64) -> usize {
 }
 
 /// The spells in the view's attunement slots, in order.
-fn attuned(view: &Value) -> Vec<&str> {
+pub fn attuned(view: &Value) -> Vec<&str> {
     let slots = view.get("Attuned spells").and_then(Value::as_object);
     slots.into_iter().flat_map(|m| m.values()).filter_map(Value::as_str).filter(|s| *s != EMPTY).collect()
 }

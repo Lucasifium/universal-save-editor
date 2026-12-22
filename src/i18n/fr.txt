@@ -25175,8 +25175,11 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = Choisissez (empty) pour retirer ce que vous avez ajouté ici. Ce qui est équipé ou dans un emplacement rapide ne peut pas être échangé, et le niveau d'une arme reste dans les limites permises.
 
-Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
-= Choisissez (empty) pour retirer un objet. Ce qui est équipé ou dans un emplacement rapide reste en place, les objets clés ne peuvent pas être retirés, et le niveau d'une arme reste dans les limites permises.
+Pick (empty) to remove an item. What's in a quick slot stays put, equipped gear can go once its equipment slot holds something else, key items can't be removed, and a weapon's level stays within what it can have.
+= Choisissez (empty) pour retirer un objet. Ce qui est dans un emplacement rapide reste en place, une pièce équipée peut partir une fois que son emplacement contient autre chose, les objets clés ne peuvent pas être retirés, et le niveau d'une arme reste dans les limites permises.
+
+Pick from what the character carries. Something you just added can be equipped after you save, and gear in storage has to be taken out in the game first.
+= Choisissez parmi ce que le personnage porte sur lui. Un objet que vous venez d'ajouter peut être équipé après l'enregistrement, et l'équipement du coffre doit d'abord être retiré dans le jeu.
 
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = Choisissez qui détient chaque Djinni, actif, en attente, ou personne. Le jeu calcule la classe et la Psynergy à partir des Djinn actifs la prochaine fois que vous changez de Djinn dans son menu ; ouvrez donc le menu Djinn et réactivez-en un après le chargement. Les Djinn donnés par l'histoire ne sont pas marqués comme récupérés dans le monde : le jeu peut les proposer de nouveau.
@@ -48413,6 +48416,30 @@ Pick from the spells you carry. Your Attunement decides how many slots you have.
 A ticked bonfire is lit, so you can warp to it. Areas marked (DLC) need the DLC.
 = Un feu de camp coché est allumé, vous pouvez donc vous y téléporter. Les zones marquées (DLC) nécessitent le DLC.
 
+Bonfire warps
+= Téléportations entre feux de camp
+
+A ticked bonfire is in the list you can warp to. Warping itself starts once you have the Lordvessel. Areas marked (DLC) need the DLC.
+= Un feu de camp coché figure dans la liste des destinations. La téléportation n'est possible qu'une fois le Calice du Seigneur obtenu. Les zones marquées (DLC) nécessitent le DLC.
+
+A ticked bonfire is lit, so you can warp to it. The one last rested at stays lit. Areas marked (DLC) need the DLC.
+= Un feu de camp coché est allumé, vous pouvez donc vous y téléporter. Celui du dernier repos reste allumé. Les zones marquées (DLC) nécessitent le DLC.
+
+A newly attuned spell has no uses until you rest at a bonfire. Spells that fill two slots have to be attuned in the game.
+= Un sort tout juste harmonisé n'a aucune utilisation avant un repos à un feu de camp. Les sorts qui occupent deux emplacements doivent être harmonisés dans le jeu.
+
+Back to the character
+= Retour au personnage
+
+Show this character's bonfires
+= Afficher les feux de camp de ce personnage
+
+The bonfires of one character. Close the game before saving.
+= Les feux de camp d'un personnage. Fermez le jeu avant d'enregistrer.
+
+The save keeps them apart from the character, so save or revert your changes first.
+= La sauvegarde les garde à part du personnage, alors enregistrez ou annulez d'abord vos modifications.
+
 A ticked gesture is unlocked, so you can pick it in the gesture menu.
 = Un geste coché est débloqué, vous pouvez donc le choisir dans le menu des gestes.
 
@@ -48751,8 +48778,11 @@ Each Talisman Pouch opens one more talisman slot, up to three.
 Bell bearings
 = Perles-clochettes
 
-Hand in every bell bearing
-= Remettre toutes les perles-clochettes
+Hand in base game bell bearings
+= Remettre les perles-clochettes du jeu de base
+
+Hand in Shadow of the Erdtree bell bearings
+= Remettre les perles-clochettes de Shadow of the Erdtree
 
 A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
 = Une perle-clochette cochée compte comme remise aux jumelles de la Table ronde, qui vendent alors ses articles. Si vous la portez encore, elle reste dans vos objets.

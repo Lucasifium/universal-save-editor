@@ -25162,8 +25162,11 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = (empty) を選ぶと、ここで追加したものを削除できます。装備中のものやクイック枠のものは入れ替えられず、武器のレベルは上限の範囲内に収まります。
 
-Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
-= (empty) を選ぶとアイテムを削除できます。装備中のものやクイック枠のものはそのまま残り、大事なものは削除できず、武器のレベルは上限の範囲内に収まります。
+Pick (empty) to remove an item. What's in a quick slot stays put, equipped gear can go once its equipment slot holds something else, key items can't be removed, and a weapon's level stays within what it can have.
+= (empty) を選ぶとアイテムを削除できます。クイック枠のものはそのまま残り、装備中のものは装備枠を別のものに替えると削除でき、大事なものは削除できず、武器のレベルは上限の範囲内に収まります。
+
+Pick from what the character carries. Something you just added can be equipped after you save, and gear in storage has to be taken out in the game first.
+= キャラクターの持ち物から選びます。追加したばかりのものは保存したあとに装備でき、木箱の中の装備は先にゲーム内で取り出す必要があります。
 
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = 各Djinniを誰が持つか（セット中、待機中、または誰も持たない）を選びます。クラスとPsynergyは、次にDjinnメニューでDjinnを変更したときに、セット中のDjinnから決まります。ロード後はDjinnメニューを開いて、どれか一つを設定し直してください。ストーリーで手に入るDjinnは世界上では入手済みにならず、ゲームが再び入手の機会を出すことがあります。
@@ -48402,6 +48405,30 @@ Pick from the spells you carry. Your Attunement decides how many slots you have.
 A ticked bonfire is lit, so you can warp to it. Areas marked (DLC) need the DLC.
 = チェックした篝火は灯った状態になり、そこへ移動できます。(DLC) と付いたエリアにはDLCが必要です。
 
+Bonfire warps
+= 篝火の転送先
+
+A ticked bonfire is in the list you can warp to. Warping itself starts once you have the Lordvessel. Areas marked (DLC) need the DLC.
+= チェックした篝火は転送先の一覧に入ります。転送そのものは「王の器」を手に入れてから使えます。(DLC) と付いたエリアにはDLCが必要です。
+
+A ticked bonfire is lit, so you can warp to it. The one last rested at stays lit. Areas marked (DLC) need the DLC.
+= チェックした篝火は灯った状態になり、そこへ移動できます。最後に休んだ篝火は灯ったままです。(DLC) と付いたエリアにはDLCが必要です。
+
+A newly attuned spell has no uses until you rest at a bonfire. Spells that fill two slots have to be attuned in the game.
+= 新しく記憶した魔法は、篝火で休むまで使用回数が0です。記憶スロットを2つ使う魔法は、ゲーム内で記憶してください。
+
+Back to the character
+= キャラクターに戻る
+
+Show this character's bonfires
+= このキャラクターの篝火を表示
+
+The bonfires of one character. Close the game before saving.
+= 1人のキャラクターの篝火です。保存する前にゲームを終了してください。
+
+The save keeps them apart from the character, so save or revert your changes first.
+= セーブデータではキャラクターと別に記録されているため、先に変更を保存するか元に戻してください。
+
 A ticked gesture is unlocked, so you can pick it in the gesture menu.
 = チェックしたジェスチャーは解放され、ジェスチャーメニューで選べます。
 
@@ -48740,8 +48767,11 @@ Each Talisman Pouch opens one more talisman slot, up to three.
 Bell bearings
 = 鈴玉
 
-Hand in every bell bearing
-= すべての鈴玉を渡す
+Hand in base game bell bearings
+= 基本ゲームの鈴玉を渡す
+
+Hand in Shadow of the Erdtree bell bearings
+= Shadow of the Erdtreeの鈴玉を渡す
 
 A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
 = チェックした鈴玉は、円卓の双子の老婆に渡したことになり、その品物が売られます。まだ持っている鈴玉はアイテムに残ります。

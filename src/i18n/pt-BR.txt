@@ -25173,8 +25173,11 @@ Pick (empty) to remove an item. Items set in a quick-item slot can't be swapped 
 Pick (empty) to remove something you added here. What's equipped or in a quick slot can't be swapped, and a weapon's level stays within what it can have.
 = Escolha (empty) para remover algo que você adicionou aqui. O que está equipado ou em um espaço rápido não pode ser trocado, e o nível de uma arma permanece dentro do que ela pode ter.
 
-Pick (empty) to remove an item. What's equipped or in a quick slot stays put, key items can't be removed, and a weapon's level stays within what it can have.
-= Escolha (empty) para remover um item. O que está equipado ou em um espaço rápido fica onde está, itens-chave não podem ser removidos e o nível de uma arma permanece dentro do que ela pode ter.
+Pick (empty) to remove an item. What's in a quick slot stays put, equipped gear can go once its equipment slot holds something else, key items can't be removed, and a weapon's level stays within what it can have.
+= Escolha (empty) para remover um item. O que está em um espaço rápido fica onde está, o que está equipado pode sair quando o espaço de equipamento tiver outra coisa, itens-chave não podem ser removidos e o nível de uma arma permanece dentro do que ela pode ter.
+
+Pick from what the character carries. Something you just added can be equipped after you save, and gear in storage has to be taken out in the game first.
+= Escolha entre o que o personagem carrega. Algo que você acabou de adicionar pode ser equipado depois de salvar, e o equipamento guardado no baú precisa ser retirado no jogo primeiro.
 
 Pick who holds each Djinni, set or on standby, or nobody. The game works out class and Psynergy from the set Djinn the next time you change Djinn in its own menu, so open the Djinn menu and set one again after loading. Djinn the story hands out are not marked as collected in the world: the game may offer them again.
 = Escolha quem segura cada Djinni, ativo, em espera ou ninguém. O jogo calcula a classe e a Psynergy a partir dos Djinn ativos na próxima vez que você mudar de Djinn no menu deles, então abra o menu de Djinn e ative um de novo após carregar. Os Djinn dados pela história não são marcados como coletados no mundo: o jogo pode oferecê-los de novo.
@@ -48414,6 +48417,30 @@ Pick from the spells you carry. Your Attunement decides how many slots you have.
 A ticked bonfire is lit, so you can warp to it. Areas marked (DLC) need the DLC.
 = Uma fogueira marcada está acesa, então você pode viajar até ela. As áreas marcadas com (DLC) exigem a DLC.
 
+Bonfire warps
+= Viagens entre fogueiras
+
+A ticked bonfire is in the list you can warp to. Warping itself starts once you have the Lordvessel. Areas marked (DLC) need the DLC.
+= Uma fogueira marcada aparece na lista de destinos. A viagem só funciona depois que você tem o Vaso do Senhor. As áreas marcadas com (DLC) exigem a DLC.
+
+A ticked bonfire is lit, so you can warp to it. The one last rested at stays lit. Areas marked (DLC) need the DLC.
+= Uma fogueira marcada está acesa, então você pode viajar até ela. A última em que você descansou continua acesa. As áreas marcadas com (DLC) exigem a DLC.
+
+A newly attuned spell has no uses until you rest at a bonfire. Spells that fill two slots have to be attuned in the game.
+= Um feitiço recém-sintonizado não tem usos até você descansar em uma fogueira. Feitiços que ocupam dois espaços precisam ser sintonizados no jogo.
+
+Back to the character
+= Voltar ao personagem
+
+Show this character's bonfires
+= Mostrar as fogueiras deste personagem
+
+The bonfires of one character. Close the game before saving.
+= As fogueiras de um personagem. Feche o jogo antes de salvar.
+
+The save keeps them apart from the character, so save or revert your changes first.
+= O save as guarda separadas do personagem, então salve ou reverta suas alterações primeiro.
+
 A ticked gesture is unlocked, so you can pick it in the gesture menu.
 = Um gesto marcado está desbloqueado e você pode escolhê-lo no menu de gestos.
 
@@ -48752,8 +48779,11 @@ Each Talisman Pouch opens one more talisman slot, up to three.
 Bell bearings
 = Rolamentos de sino
 
-Hand in every bell bearing
-= Entregar todos os rolamentos de sino
+Hand in base game bell bearings
+= Entregar rolamentos de sino do jogo base
+
+Hand in Shadow of the Erdtree bell bearings
+= Entregar rolamentos de sino de Shadow of the Erdtree
 
 A ticked bell bearing counts as handed to the Twin Maiden Husks at Roundtable Hold, so they sell its goods. One you still carry stays in your items.
 = Um rolamento de sino marcado conta como entregue às Donzelas Gêmeas na Mesa Redonda, então elas vendem os itens dele. Se você ainda carrega um, ele continua nos seus itens.
