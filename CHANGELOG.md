@@ -84,6 +84,7 @@
 - FANTASIAN Neo Dimension: new screen for money, experience, skill points and items, with adding items you don't have.
 - Stranger of Paradise: Final Fantasy Origin: new screen for materials, job crests, job experience and points, and the Rift Labyrinth's money and items.
 - Dragon Quest Builders 2: items are shown by name, new ones can be added, and materials can be set to never run out. Mini medals now work in saves from the first game version.
+- Ys VIII: saves from Ys: Memories of Celceta are no longer mistaken for Ys VIII saves.
 - Secret of Mana (2018): new screen for money, the party, healing items, and weapon and magic skills.
 - Final Fantasy IV: The After Years: new screen for gil, the party's experience, HP, MP and attributes, and every item by name.
 - The Last Remnant: set how many of each item you carry and add consumables, materials, monsters and recipes by name, with a Max crafting materials button.

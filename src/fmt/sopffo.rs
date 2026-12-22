@@ -92,12 +92,16 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
+    let mut in_bag = std::collections::HashMap::new();
     for i in 0..50 {
         let id = u32_at(d, RIFT_IDS + i * 4);
         let at = RIFT_COUNTS + i * 8;
         let held = i64::from(u32_at(d, at));
         if let Some(&(_, name)) = RIFT.iter().find(|x| x.0 == id && held > 0) {
-            b.ranged(&["Rift Labyrinth", name], at, Kind::U32, 0, held.max(999_999));
+            let n = in_bag.entry(name).or_insert(0);
+            *n += 1;
+            let label = if *n > 1 { format!("{name} #{n}") } else { name.to_string() };
+            b.ranged(&["Rift Labyrinth", &label], at, Kind::U32, 0, held.max(999_999));
         }
     }
     if b.is_empty() {
