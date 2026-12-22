@@ -37,6 +37,10 @@
 - Ash of Gods: Redemption: new screen for gold, strix, morale, and companions' loyalty and injuries.
 - The Banner Saga 2: new screen for each caravan's renown, supplies, morale and people, and every hero's stats.
 - The Banner Saga: new screen for each caravan's renown, supplies, morale and people, and every hero's stats.
+- Dragon Quest Builders 2: item changes in the pockets and the bag save again.
+- Dynasty Warriors 7 and Inscryption: some edits that were refused when saving now go through.
+- Castlevania saves from the Game Boy Advance no longer open as Hitman: Blood Money.
+- Zipped saves and large saves such as King's Bounty II open faster.
 - Starbound: add any item to your bags by name, learn techs and recipes, and pick which techs to use.
 - Kenshi: change faction relations, learn research, set weapon and armour grades, and put items into backpacks.
 - Oxygen Not Included: the map now opens for colonies where it said it couldn't be read.
