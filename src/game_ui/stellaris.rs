@@ -462,7 +462,7 @@ fn galaxy_map(ui: &mut Ui, cx: &GameCtx, ids: &[String], player: i64, accent: Co
     ui.data_mut(|d| d.insert_temp(view_id, (zoom, centre, last)));
     let at = |(x, y): (f32, f32)| rect.center() + (egui::vec2(x, y) - centre) * scale;
     let painter = ui.painter_at(rect);
-    painter.rect_filled(rect, 6.0, ui.visuals().extreme_bg_color);
+    painter.rect_filled(rect, 0.0, ui.visuals().extreme_bg_color);
     let lane = ui.visuals().weak_text_color().gamma_multiply(0.45);
     for (id, p) in &pts {
         for to in lanes_of(cx, id).unwrap_or_default() {
@@ -944,9 +944,9 @@ fn add_body(ui: &mut Ui, cx: &GameCtx, sys: &str, items: &[Item]) -> Option<Item
             }
         }
         ui.label(tr("Size"));
-        ui.add(egui::DragValue::new(&mut f.size).range(1..=50));
+        crate::widgets::drag(ui, egui::DragValue::new(&mut f.size).range(1..=50));
         ui.label(tr("Orbit"));
-        ui.add(egui::DragValue::new(&mut f.orbit).range(1.0..=1000.0).speed(1.0)).on_hover_text(tr("How far from the star, or from the planet for a moon"));
+        crate::widgets::drag(ui, egui::DragValue::new(&mut f.orbit).range(1.0..=1000.0).speed(1.0)).on_hover_text(tr("How far from the star, or from the planet for a moon"));
         ui.label(tr("Around"));
         let names: Vec<String> = around.iter().map(|a| a.1.clone()).collect();
         let cur = around.iter().position(|a| a.0 == f.parent).unwrap_or(0);
