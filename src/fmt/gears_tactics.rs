@@ -336,4 +336,10 @@ pub(crate) mod tests {
         assert!(parse(&dup).is_err());
         assert!(parse(&again).is_ok());
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(3), 30);
+    }
 }

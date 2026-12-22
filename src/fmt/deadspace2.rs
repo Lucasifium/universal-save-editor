@@ -211,4 +211,10 @@ mod tests {
         assert!(!looks(b"RGMH"));
         assert!(parse(&vec![0u8; 0x3000]).is_err());
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("synthetic", &synthetic(), 30);
+    }
 }

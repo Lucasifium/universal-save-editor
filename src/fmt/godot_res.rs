@@ -558,4 +558,10 @@ mod tests {
         raw.copy_within(a..a + 8, b);
         assert!(parse(&raw).is_err());
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }

@@ -128,7 +128,7 @@ impl App {
             ui.weak(tr("If you save anyway, the file as it is now is kept in this browser first: Backups \u{203A} Originals kept in this browser."));
             ui.add_space(8.0);
             ui.horizontal_wrapped(|ui| {
-                let reload = ui.add(egui::Button::new(RichText::new(tr("Reload the newer file")).color(Color32::WHITE)).fill(theme::ACCENT)).on_hover_text(tr("Open what's on disk now. Your unsaved changes are dropped."));
+                let reload = ui.add(egui::Button::new(RichText::new(tr("Reload the newer file")).color(theme::ON_ACCENT)).fill(theme::ACCENT)).on_hover_text(tr("Open what's on disk now. Your unsaved changes are dropped."));
                 if reload.clicked() {
                     choice = Some(0);
                 }

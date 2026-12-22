@@ -178,4 +178,10 @@ mod tests {
         assert_eq!(again.view.pointer("/Adventure.cfg/Gold").unwrap(), 123456);
         assert_eq!(again.view.pointer("/Info.cfg/Name").unwrap(), "Save");
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }

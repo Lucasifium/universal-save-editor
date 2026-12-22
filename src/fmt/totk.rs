@@ -420,4 +420,11 @@ mod tests {
         assert!(!looks(&[0u8; 2_307_656]));
         assert!(!looks(b"short"));
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+        crate::edit_fuzz::edits_hold("with_weapon", &with_weapon(), 30);
+    }
 }

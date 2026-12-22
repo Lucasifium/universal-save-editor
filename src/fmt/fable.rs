@@ -442,6 +442,13 @@ mod tests {
         assert!(!looks(b"FableSav"));
     }
 
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(false), 30);
+        crate::edit_fuzz::edits_hold("anniversary", &sample(true), 30);
+    }
+
     #[test]
     fn damaged_files_are_refused() {
         for anniversary in [false, true] {

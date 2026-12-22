@@ -7,6 +7,7 @@
 - Shining Resonance Refrain: new screen for money, each character's experience, HP, MP and affection, every item and material, and a Max crafting materials button.
 - SpellForce: The Order of Dawn: new screen for level, experience, free points, money, attributes and schools, also for The Breath of Winter and Shadow of the Phoenix.
 - Way of the Samurai 4: new screen for money, samurai points, health and vitality, items, and every weapon's attack, durability and quality.
+- New look: dark navy panels with gold headings, square corners and the Nunito Sans typeface. The light theme follows the same style.
 - Painkiller, Weird West, Lionheart, Dark Sector and Forgive Me Father: new screens.
 - Might and Magic VI and VIII, Little Big Adventure 2, The Sinking City, Terminator: Resistance, Gun and Tony Hawk's American Wasteland: new screens.
 - AMID EVIL, Sacred 2: Fallen Angel and Space Siege: new screens.
@@ -208,6 +209,8 @@
 - Triangle Strategy: new screen for money, convictions, levels and every item by name, with adding items you don't have.
 - More to edit in games added in 0.9.16: worlds, race times and outfits in Mail Mole, stickers and high scores in No Straight Roads, bait in Ultimate Fishing Simulator, worlds in SpongeBob: Battle for Bikini Bottom - Rehydrated, skills, tricks and tracks in Moto Racer 4, and abilities in Supraland Six Inches Under.
 - Undo and Revert now also put back the second copy of a value that some games keep in two places, such as the money in House Flipper.
+- Dead Age 2: edit the ammo, crafting parts and consumables in storage.
+- Bus Simulator 18: switch realistic driving on or off.
 - Drug Dealer Simulator: new screen for money, cash stacks, debt, level and skills.
 - Ranch Simulator: new screen for money, bullets and tools.
 - Daymare: 1998: new screen for the rounds in every ammo box and magazine.
@@ -311,6 +314,10 @@
 - Crimsonland: new screen for kills, shots and high scores.
 - Horizon Zero Dawn, RimWorld, Graveyard Keeper, Vintage Story, Moonlighter, Persona 5 Royal, Final Fantasy VIII, Golden Sun: The Lost Age, Hollow Knight: Silksong and Pokémon Scarlet, Violet and Legends: Arceus have a Max crafting materials button. It fills your materials up to the most the game lets you hold.
 - RimWorld: stacks of devilstrand, smokeleaf leaves and psychoid leaves now show under Other resources.
+- Fixed edits that were refused when saving in Super Mario 64, Donkey Kong 64, Ocarina of Time, Majora's Mask, Super Mario Galaxy 2, Paper Mario, The Bouncer, Golden Sun, Fallout 1 and 2, Attack on Titan 3, Persona 4 Golden, Divinity: Original Sin, NieR Replicant, Red Dead Redemption 2, Borderlands 4, Raft and other games. Values that belong together now change together on screen.
+- Dying Light: fixed a wrong number written into the save when a skill tree was at level 1.
+- Elden Ring Nightreign: a new effect on a relic that sits in a vessel can now be saved.
+- Baldur's Gate and other Infinity Engine games: reputation is one list, and an odd value can be changed to a round one.
 
 ## 0.9.16
 

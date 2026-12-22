@@ -534,4 +534,10 @@ pub(crate) mod tests {
             assert!(d[LIST..LIST + twin.len() * 260] == twin.concat(), "ability, height and weight come out as the game has them");
         }
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }

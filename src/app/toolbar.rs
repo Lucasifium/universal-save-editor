@@ -11,7 +11,6 @@ impl App {
         }
         egui::Frame::none()
             .fill(color.gamma_multiply(0.18))
-            .rounding(egui::Rounding::same(10.0))
             .inner_margin(egui::Margin::symmetric(8.0, 2.0))
             .show(ui, |ui| ui.add(egui::Label::new(RichText::new(text).color(theme::fg(ui, color)).size(crate::theme::size::CAPTION)).extend()))
             .response
@@ -83,7 +82,7 @@ impl App {
         let hi = self.has_icons;
         let label = self.save_label();
         let save_btn = if self.dirty {
-            egui::Button::new(widgets::icon_text_colored(ui, hi, icon::SAVE, &label, Color32::WHITE)).fill(theme::ACCENT)
+            egui::Button::new(widgets::icon_text_colored(ui, hi, icon::SAVE, &label, theme::ON_ACCENT)).fill(theme::ACCENT)
         } else {
             egui::Button::new(widgets::icon_text(ui, hi, icon::SAVE, &label))
         };

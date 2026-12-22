@@ -1295,4 +1295,11 @@ pub(crate) mod tests {
             }
         }
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample_blob", &sample_blob(false), 30);
+        crate::edit_fuzz::edits_hold("sample_blob", &sample_blob(true), 30);
+    }
 }

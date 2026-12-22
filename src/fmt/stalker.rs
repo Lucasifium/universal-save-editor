@@ -723,4 +723,11 @@ mod tests {
         let _ = parse(&d);
         assert!(parse(&[0xFF; 40]).is_err());
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("made", &made(500), 30);
+        crate::edit_fuzz::edits_hold("made_with_ammo", &made_with_ammo(30), 30);
+    }
 }

@@ -185,4 +185,10 @@ mod tests {
             println!("{:?}: {n} of {} edited, {} bytes", f.file_name(), fields.len(), out.iter().zip(&d).filter(|(a, b)| a != b).count());
         }
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }

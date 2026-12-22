@@ -197,4 +197,10 @@ mod tests {
         assert_eq!(t.to_bytes().unwrap(), file(7_000_000));
         assert!(parse(&d[..d.len() / 2]).is_none());
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("file", &file(50_000), 30);
+    }
 }

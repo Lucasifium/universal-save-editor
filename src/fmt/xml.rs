@@ -813,6 +813,18 @@ mod tests {
         doc.set(ptr, v).unwrap().expect("pointer exists");
     }
 
+    /// Text next to attributes is not listed once it is empty, also inside a list.
+    #[test]
+    fn emptied_text_in_a_list_is_kept() {
+        let mut doc = parse(SAMPLE).unwrap();
+        edit(&mut doc, "/SaveGame/player/items/Item/1/#text", "".into());
+        let read = |s: &str| parse(s).unwrap();
+        let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
+        assert!(doc.emptied_in(&read(&out)));
+        assert!(!doc.emptied_in(&read(&out.replace("Parsnip", ""))), "another text is gone");
+        assert!(!doc.emptied_in(&read(&out.replace("<Item q=\"1\">Parsnip</Item>", ""))), "an entry is gone");
+    }
+
     #[test]
     fn unchanged_round_trip_is_exact() {
         let doc = parse(SAMPLE).unwrap();
