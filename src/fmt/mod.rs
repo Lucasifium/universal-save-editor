@@ -504,6 +504,11 @@ pub mod ryza;
 pub mod disgaea;
 pub mod xenoverse2;
 pub mod megadimension;
+pub mod spellforce;
+pub mod shining;
+pub mod samurai4;
+pub mod dungeonlords;
+pub mod bof4;
 pub mod neptunia;
 pub mod tropico4;
 pub mod spans;
@@ -1691,6 +1696,31 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if tropico4::looks(d) {
         if let Ok(t) = tropico4::parse(d) {
+            return Some(t);
+        }
+    }
+    if bof4::looks(d) {
+        if let Ok(t) = bof4::parse(d) {
+            return Some(t);
+        }
+    }
+    if dungeonlords::looks(d) {
+        if let Ok(t) = dungeonlords::parse(d) {
+            return Some(t);
+        }
+    }
+    if samurai4::looks(d) {
+        if let Ok(t) = samurai4::parse(d) {
+            return Some(t);
+        }
+    }
+    if shining::looks(d) {
+        if let Ok(t) = shining::parse(d) {
+            return Some(t);
+        }
+    }
+    if spellforce::looks(d) {
+        if let Ok(t) = spellforce::parse(d) {
             return Some(t);
         }
     }

@@ -1,0 +1,53 @@
+name = "SpellForce: The Order of Dawn"
+tab = "Hero"
+accent = [120, 90, 180]
+kind = "SpellForce save"
+markers = ["/Hero/Free ability points", "/Hero/Free attribute points"]
+subtitle = '''.sav files from Documents\SpellForce\SAVE, and exported heroes from SAVE\CHAR. Level, experience, free points, money, attributes and magic and combat schools, for The Order of Dawn, The Breath of Winter and Shadow of the Phoenix. Close the game first.'''
+tiles = [
+    ["Level", "/Hero/Level"],
+    ["Gold", "/Money/Gold"],
+]
+
+[[sections]]
+title = "Hero"
+rows = [
+    ["Level", "/Hero/Level"],
+    ["Experience", "/Hero/Experience"],
+    ["Free ability points", "/Hero/Free ability points"],
+    ["Free attribute points", "/Hero/Free attribute points"],
+]
+
+[[sections]]
+title = "Money"
+rows = [
+    ["Gold", "/Money/Gold"],
+    ["Silver", "/Money/Silver"],
+    ["Copper", "/Money/Copper"],
+]
+
+[[sections]]
+title = "Attributes"
+rows = [
+    ["Strength", "/Attributes/Strength"],
+    ["Stamina", "/Attributes/Stamina"],
+    ["Agility", "/Attributes/Agility"],
+    ["Dexterity", "/Attributes/Dexterity"],
+    ["Charisma", "/Attributes/Charisma"],
+    ["Intelligence", "/Attributes/Intelligence"],
+    ["Wisdom", "/Attributes/Wisdom"],
+]
+
+[[sections]]
+title = "Resistances"
+rows = [
+    ["Fire", "/Resistances/Fire"],
+    ["Ice", "/Resistances/Ice"],
+    ["Black Magic", "/Resistances/Black Magic"],
+    ["Mind Magic", "/Resistances/Mind Magic"],
+]
+
+[[lists]]
+title = "Schools"
+path = "/Schools"
+shape = "map"
