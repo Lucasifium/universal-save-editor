@@ -1094,6 +1094,8 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     let q = filter(ui, &format!("t{i}/{ti}"), n);
                     // A table wider than the window scrolls sideways; a solid bar (only when it overflows) shows that more is there.
                     ui.style_mut().spacing.scroll = egui::style::ScrollStyle::solid();
+                    // The handle in the text colour: the button colour is too close to the track.
+                    ui.style_mut().spacing.scroll.foreground_color = true;
                     // A column no row has a value in (a Balatro stake no deck has won at) is left out
                     // rather than shown as an empty heading that widens the table.
                     let used: Vec<usize> = (0..t.cols.len()).filter(|&ci| rows.iter().any(|(_, key, _)| cx.get(&resolve(cx.root, &cell_path(t_path, key, t.cols[ci].1))).is_some())).collect();
