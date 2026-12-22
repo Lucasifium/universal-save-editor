@@ -513,7 +513,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Pragmata | *Progress*: the difficulty rank points, New Game+ count and game time. Every item and currency by the game's own code with its quantity, each weapon's level and unlock, and the perks. Needs the Steam account the save belongs to. |
 | Prison Architect | *Prison*: the bank balance, play time, the main prison settings and the progress of every bureaucracy research item, with a **Finish all research** button. |
 | Project Warlock | *Warlock*: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition. |
-| Project Zomboid | *Survivors*: every character's hours survived, kills, weight and death flag, hunger, thirst, tiredness and the other needs, pain, sickness and infection, the health of each body part, and every skill's level and experience, from `players.db` (Build 42). |
+| Project Zomboid | *Character*: every survivor's hours, kills and weight, hunger, thirst, tiredness and the other needs, the health and wounds of each body part, all skills with their experience, and traits to add or remove by name. Buttons heal a character fully, cure the zombie infection and raise every skill to level 10. Dead characters can be brought back. `players.db`, Build 42. |
 
 </details>
 

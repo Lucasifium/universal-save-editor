@@ -152,7 +152,7 @@ fn list(ui: &mut Ui, cx: &mut GameCtx, id: &str, hint: &str, all: &[String], tit
 
 fn points(ui: &mut Ui, cx: &mut GameCtx, base: &str) {
     let all: Vec<String> = cx.get(base).and_then(Value::as_object).map(|m| m.keys().cloned().collect()).unwrap_or_default();
-    columns(ui, 330.0, all.len(), |ui, i| {
+    columns(ui, 520.0, all.len(), |ui, i| {
         // cap: 254, each stat's levels are kept in one byte and the game breaks past 255.
         cx.capped_attribute(ui, &all[i], &format!("{base}/{}", pointer_escape(&all[i])), MOST_POINTS as f64, ACCENT);
     });

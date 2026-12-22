@@ -889,6 +889,413 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: использовано {1} из {2} очков
 
+# src/game_ui/zomboid.rs
+
+Tailor
+= Портной
+
+Agriculture
+= Фермерство
+
+Aiming
+= Точность
+
+Animal Care
+= Уход за животными
+
+Blacksmithing
+= Кузнечное дело
+
+Butchering
+= Мясницкое дело
+
+Carpentry
+= Плотничество
+
+Carving
+= Резьба
+
+Glassmaking
+= Стеклоделие
+
+Knapping
+= Камнеобработка
+
+Lightfooted
+= Лёгкий шаг
+
+Long Blunt
+= Длинное дробящее
+
+Masonry
+= Каменная кладка
+
+Nimble
+= Проворность
+
+Pottery
+= Гончарное дело
+
+Reloading
+= Перезарядка
+
+Short Blunt
+= Короткое дробящее
+
+Sneaking
+= Скрытность
+
+Tailoring
+= Шитьё
+
+Trapping
+= Звероловство
+
+Welding
+= Газосварка
+
+Body temperature
+= Температура тела
+
+Bullet
+= Пуля
+
+Project Zomboid
+= Project Zomboid
+
+Other skills
+= Прочие навыки
+
+Every skill to level 10
+= Все навыки до 10 уровня
+
+Changing a level also sets the experience that level starts with.
+= При смене уровня опыт тоже ставится на начало этого уровня.
+
+Endurance, morale and sanity are best when full. Everything else is best at 0.
+= Выносливость, боевой дух и рассудок лучше держать полными. Всё остальное лучше при 0.
+
+Heals every wound, cures the zombie infection and settles hunger, thirst, tiredness, pain and the other needs.
+= Залечивает все раны и зомби-инфекцию, снимает голод, жажду, усталость, боль и прочие нужды.
+
+Points are not counted. Skill levels that come with a trait are not added, so raise those in Skills.
+= Очки не считаются. Уровни навыков, которые даёт черта, не добавляются, поднимите их в разделе «Навыки».
+
+Raises every skill to its highest level, with the experience that level needs.
+= Поднимает каждый навык до высшего уровня вместе с нужным опытом.
+
+To bring a dead character back, turn Dead off and use Heal fully.
+= Чтобы вернуть погибшего персонажа, выключите «Мёртв» и нажмите «Полностью вылечить».
+
+Untick a wound to heal it.
+= Снимите галочку, чтобы залечить рану.
+
+Adrenaline Junkie
+= Любитель адреналина
+
+Agoraphobic
+= Агорафоб
+
+All Thumbs
+= Нерасторопный
+
+Short of Breath
+= Одышка
+
+Ax-pert
+= Владение топором
+
+Baseball Player
+= Бейсболист
+
+Blacksmith Knowledge
+= Основы кузнечного дела
+
+Burglar
+= Взломщик
+
+Claustrophobic
+= Клаустрофоб
+
+Conspicuous
+= Заметный
+
+Keen Cook
+= Кулинар
+
+Cowardly
+= Трусливый
+
+Crafty
+= Умелец
+
+Deaf
+= Глухой
+
+Desensitized
+= Железная психика
+
+Dextrous
+= Шустрый
+
+Disorganized
+= Неорганизованный
+
+Eagle Eyed
+= Орлиный глаз
+
+Emaciated
+= Крайне недостаточный вес
+
+Fast Healer
+= Ускоренное заживление
+
+Fast Learner
+= Быстрообучаемый
+
+Fast Reader
+= Быстрый читатель
+
+Weak
+= Хилый
+
+First Aider
+= Первая помощь
+
+Graceful
+= Грациозный
+
+Gymnast
+= Гимнаст
+
+Handy
+= Умелые руки
+
+Hard of Hearing
+= Слабый слух
+
+Hearty Appetite
+= Повышенный аппетит
+
+Fear of Blood
+= Боязнь крови
+
+Herbalist
+= Травник
+
+Hiker
+= Путешественник
+
+High Thirst
+= Высокая жажда
+
+Tinkerer
+= Кустарь
+
+Target Shooter
+= Стрелок по мишеням
+
+Illiterate
+= Безграмотный
+
+Inconspicuous
+= Незаметный
+
+Inventive
+= Изобретательный
+
+Iron Gut
+= Крепкий желудок
+
+Restless Sleeper
+= Бессонница
+
+Runner
+= Бегун
+
+Keen Hearing
+= Острый слух
+
+Light Eater
+= Пониженный аппетит
+
+Low Thirst
+= Низкая жажда
+
+Mason
+= Каменщик
+
+Vehicle Knowledge
+= Автолюбитель
+
+Wakeful
+= Бодрый
+
+Sleepyhead
+= Соня
+
+Night Owl
+= Ночная сова
+
+Cat's Eyes
+= Кошачье зрение
+
+Nutritionist
+= Диетолог
+
+Very High Weight
+= Очень избыточный вес
+
+Organized
+= Организованный
+
+Outdoorsy
+= Турист
+
+Out of Shape
+= Не в форме
+
+High Weight
+= Избыточный вес
+
+Reluctant Fighter
+= Нерешительный боец
+
+Prone to Illness
+= Слабый иммунитет
+
+Resilient
+= Стойкий иммунитет
+
+Former Scout
+= Бывший скаут
+
+Short Sighted
+= Близорукий
+
+Slow Healer
+= Длительное заживление
+
+Slow Reader
+= Медленный читатель
+
+Slow Learner
+= Плохообучаемый
+
+Smoker
+= Курильщик
+
+Speed Demon
+= Демон скорости
+
+Stout
+= Крепкий
+
+Strong
+= Сильный
+
+Sunday Driver
+= Неспешный водитель
+
+Thick-skinned
+= Толстая кожа
+
+Thin-skinned
+= Тонкая кожа
+
+Low Weight
+= Недостаточный вес
+
+Unfit
+= Негодный
+
+Very Low Weight
+= Очень низкий вес
+
+Puny
+= Слабый
+
+Weak Stomach
+= Слабый желудок
+
+Slow Metabolism
+= Медленный метаболизм
+
+Fast Metabolism
+= Быстрый метаболизм
+
+Whittler
+= Резчик
+
+Bushcrafter
+= Знаток дикой природы
+
+Bite time
+= Время укуса
+
+Bitten
+= Укус
+
+Bleeding
+= Кровотечение
+
+Bleeding time
+= Время кровотечения
+
+Burn
+= Ожог
+
+Can't be combined with: {0}
+= Не сочетается с: {0}
+
+Cut time
+= Время пореза
+
+Deep wound
+= Глубокая рана
+
+Deep wound time
+= Время глубокой раны
+
+Fracture
+= Перелом
+
+From the job, weight or mods: {0}
+= От профессии, веса или модов: {0}
+
+Positive traits
+= Положительные черты
+
+Negative traits
+= Отрицательные черты
+
+No wounds.
+= Ран нет.
+
+Scratch time
+= Время царапины
+
+Scratched
+= Царапина
+
+Stitch time
+= Время швов
+
+Stitched
+= Зашита
+
+This character's traits can't be changed: the save is from an older version of the game.
+= Черты этого персонажа нельзя изменить: сохранение из более старой версии игры.
+
+Wounds
+= Раны
+
+False infection
+= Ложная инфекция
+
+Broken glass
+= Осколки стекла
+
 # src/game_ui/astroneer.rs
 
 Full stacks
@@ -32130,9 +32537,6 @@ Game screen: level, experience, health, stamina and lives, karma, the day and wo
 Game screen: the campaign's money, levels passed, reputation with each faction, and the hired crew's experience, talent points, salary and skills. The .save file (a gzip bundle of the submarine and the game session) is opened and packed again with the submarine kept as it was. Checked on public saves
 = Игровой экран: деньги кампании, пройденные уровни, репутация у каждой фракции, а также опыт, очки талантов, жалованье и навыки нанятого экипажа. Файл .save (архив gzip с подводной лодкой и игровой сессией) распаковывается и упаковывается заново, а подводная лодка остаётся как была. Проверено на публичных сохранениях
 
-Body health (100 is unhurt)
-= Здоровье тела (100 — без повреждений)
-
 Boredom
 = Скука
 
@@ -32172,9 +32576,6 @@ Lower torso
 Neck
 = Шея
 
-Needs (0 is best, 1 is worst; morale, sanity and endurance the other way round)
-= Потребности (0 — лучшее значение, 1 — худшее; для морали, рассудка и выносливости наоборот)
-
 Pain
 = Боль
 
@@ -32199,9 +32600,6 @@ Right upper leg
 Sickness
 = Болезнь
 
-Skills (the game needs 75, 225, 525, 1275, 2775, 5775, 10275, 16275, 23775, 32775 experience for levels 1 to 10; Strength and Fitness need more)
-= Навыки (для уровней с 1 по 10 игре нужно 75, 225, 525, 1275, 2775, 5775, 10275, 16275, 23775, 32775 опыта; для силы и выносливости нужно больше)
-
 Survivor kills
 = Убито выживших
 
@@ -32225,9 +32623,6 @@ Zombie infection
 
 Zombie kills
 = Убито зомби
-
-players.db from Zomboid\\Saves\\<mode>\\<save name> (the save's folder). Every character's hours survived, kills, weight and death flag, their needs and conditions, the health of each body part, and every skill's level and experience. Close the game first. To bring a dead character back, untick Dead and raise the body parts' health.
-= players.db из Zomboid\Saves\<mode>\<save name> (папка сохранения). Часы выживания, убийства, вес и признак смерти каждого персонажа, их потребности и состояния, здоровье каждой части тела, а также уровень и опыт каждого навыка. Сначала закройте игру. Чтобы вернуть погибшего персонажа к жизни, снимите флажок «Мёртв» и повысьте здоровье частей тела.
 
 # data/games: Epic Battle Fantasy 5, Road 96
 

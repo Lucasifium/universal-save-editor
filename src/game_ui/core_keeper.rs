@@ -186,10 +186,12 @@ fn settle(cx: &mut GameCtx) {
             }
             _ => None,
         };
-        // More than that already in the save may stay.
-        let before = cx.baseline.pointer(&path).and_then(Value::as_i64).unwrap_or(0);
+        // What the save already had there may stay, as long as it is the same item.
+        let id = format!("/inventory/{at}/objectID");
+        let same = list != "inventory" || cx.baseline.pointer(&id) == cx.get(&id);
+        let before = cx.baseline.pointer(&path).and_then(Value::as_i64).filter(|_| same);
         if let Some((low, most)) = top {
-            cx.edits[n].1 = now.clamp(low, most.max(before)).into();
+            cx.edits[n].1 = now.clamp(low.min(before.unwrap_or(low)), most.max(before.unwrap_or(most))).into();
         }
     }
     if carried {
@@ -213,7 +215,6 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         if let Some(Value::Array(a)) = cx.get("/collectedSouls") {
             fact(ui, "Souls collected", &a.len().to_string(), ACCENT);
         }
-        cx.difficulty(ui, "Character type", "/characterType", &[(tx("Standard"), json!(0)), (tx("Hardcore"), json!(1)), (tx("Casual"), json!(2))]);
     });
     super::crafting::button(super::Game::CoreKeeper, ui, cx);
     let worn = |cx: &GameCtx, n: usize| {
@@ -288,6 +289,8 @@ fn skills(ui: &mut Ui, cx: &mut GameCtx) {
         .collect();
     cx.value_grid(ui, "core_keeper_skills", &rows);
     ui.weak(tr("Experience in each skill. It stops at level 100. A skill you haven't used yet isn't in the save."));
+    ui.add_space(8.0);
+    cx.difficulty(ui, "Character type", "/characterType", &[(tx("Standard"), json!(0)), (tx("Hardcore"), json!(1)), (tx("Casual"), json!(2))]);
 }
 
 /// The items a slot can take: by kind, and whether pets and the like are worn there.
@@ -406,7 +409,7 @@ fn talents(ui: &mut Ui, cx: &mut GameCtx) {
             let names: Vec<&str> = names.split('\t').collect();
             let Some((_, xp)) = skill_at(cx, id) else { continue };
             let at = trees.iter().position(|t| t.get("skillTreeID").and_then(Value::as_i64) == Some(id as i64));
-            let points: Vec<i64> = at.and_then(|n| trees[n].get("points")?.as_array()).into_iter().flatten().filter_map(Value::as_i64).collect();
+            let points: Vec<i64> = at.and_then(|n| trees[n].get("points")?.as_array()).into_iter().flatten().map(|p| p.as_i64().unwrap_or(0).clamp(0, TALENT_MAX)).collect();
             let (spent, given) = (points.iter().sum::<i64>(), talent_points(level(id, xp)));
             let title = trf("{0}: {1} of {2} points used", &[&tr_any(skill), &spent, &given]);
             let title = if spent > given { RichText::new(title).color(crate::theme::fg(ui, crate::theme::WARN)) } else { RichText::new(title) };

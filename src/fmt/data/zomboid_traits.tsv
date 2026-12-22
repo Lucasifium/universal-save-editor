@@ -1,0 +1,97 @@
+agoraphobic	Agoraphobic	bad	adrenalinejunkie,brave,desensitized,claustrophobic
+allthumbs	All Thumbs	bad	dextrous
+claustrophobic	Claustrophobic	bad	adrenalinejunkie,agoraphobic,brave,desensitized
+clumsy	Clumsy	bad	graceful
+conspicuous	Conspicuous	bad	inconspicuous
+cowardly	Cowardly	bad	adrenalinejunkie,brave,desensitized
+deaf	Deaf	bad	hardofhearing,keenhearing
+disorganized	Disorganized	bad	organized
+weightloss	Fast Metabolism	bad	weightgain
+hemophobic	Fear of Blood	bad	desensitized
+hardofhearing	Hard of Hearing	bad	deaf,keenhearing
+heartyappetite	Hearty Appetite	bad	lighteater,very underweight
+highthirst	High Thirst	bad	lowthirst
+illiterate	Illiterate	bad	fastreader,slowreader
+out of shape	Out of Shape	bad	athletic,fit,unfit
+pronetoillness	Prone to Illness	bad	resilient
+weak	Puny	bad	feeble,stout,strong
+pacifist	Reluctant Fighter	bad	
+insomniac	Restless Sleeper	bad	
+shortsighted	Short Sighted	bad	eagleeyed
+asthmatic	Short of Breath	bad	
+needsmoresleep	Sleepyhead	bad	needslesssleep
+slowhealer	Slow Healer	bad	fasthealer
+slowlearner	Slow Learner	bad	crafty,fastlearner
+weightgain	Slow Metabolism	bad	weightloss
+slowreader	Slow Reader	bad	fastreader,illiterate
+smoker	Smoker	bad	athletic
+sundaydriver	Sunday Driver	bad	speeddemon
+thinskinned	Thin-skinned	bad	thickskinned
+unfit	Unfit	bad	athletic,fit,out of shape
+feeble	Weak	bad	stout,strong,weak
+weakstomach	Weak Stomach	bad	irongut
+adrenalinejunkie	Adrenaline Junkie	good	agoraphobic,claustrophobic,cowardly,desensitized
+fishing	Angler	good	
+artisan	Artisan	good	
+athletic	Athletic	good	overweight,fit,obese,out of shape,unfit,very underweight,smoker
+baseballplayer	Baseball Player	good	
+blacksmith	Blacksmith Knowledge	good	blacksmith2
+brave	Brave	good	cowardly,agoraphobic,claustrophobic,desensitized
+brawler	Brawler	good	
+wildernessknowledge	Bushcrafter	good	
+nightvision	Cat's Eyes	good	
+crafty	Crafty	good	fastlearner,slowlearner
+dextrous	Dextrous	good	allthumbs
+eagleeyed	Eagle Eyed	good	shortsighted
+fasthealer	Fast Healer	good	slowhealer
+fastlearner	Fast Learner	good	crafty,slowlearner
+fastreader	Fast Reader	good	slowreader,illiterate
+firstaid	First Aider	good	
+fit	Fit	good	athletic,obese,out of shape,overweight,unfit
+formerscout	Former Scout	good	
+gardener	Gardener	good	
+graceful	Graceful	good	clumsy
+gymnast	Gymnast	good	
+handy	Handy	good	
+herbalist	Herbalist	good	herbalist_prof
+hiker	Hiker	good	
+hunter	Hunter	good	
+inconspicuous	Inconspicuous	good	conspicuous
+inventive	Inventive	good	inventive_prof
+irongut	Iron Gut	good	weakstomach
+cook	Keen Cook	good	cook2
+keenhearing	Keen Hearing	good	deaf,hardofhearing
+lighteater	Light Eater	good	heartyappetite,obese
+lowthirst	Low Thirst	good	highthirst
+mason	Mason	good	
+nutritionist	Nutritionist	good	nutritionist2
+organized	Organized	good	disorganized
+outdoorsman	Outdoorsy	good	
+resilient	Resilient	good	pronetoillness
+jogger	Runner	good	
+tailor	Tailor	good	
+speeddemon	Speed Demon	good	sundaydriver
+stout	Stout	good	feeble,strong,weak
+strong	Strong	good	feeble,stout,weak
+target_shooter	Target Shooter	good	
+thickskinned	Thick-skinned	good	thinskinned
+tinkerer	Tinkerer	good	
+mechanics	Vehicle Knowledge	good	mechanics2
+needslesssleep	Wakeful	good	needsmoresleep
+whittler	Whittler	good	
+axeman	Ax-pert	locked	
+blacksmith2	Blacksmith Knowledge	locked	blacksmith
+burglar	Burglar	locked	
+desensitized	Desensitized	locked	adrenalinejunkie,agoraphobic,brave,claustrophobic,cowardly,hemophobic
+emaciated	Emaciated	locked	obese,overweight
+herbalist_prof	Herbalist	locked	herbalist
+overweight	High Weight	locked	athletic,fit,emaciated,very underweight,underweight
+inventive_prof	Inventive	locked	inventive
+cook2	Keen Cook	locked	cook
+underweight	Low Weight	locked	obese,very underweight,overweight
+marksman	Marksman	locked	
+nightowl	Night Owl	locked	
+nutritionist2	Nutritionist	locked	nutritionist
+mechanics2	Vehicle Knowledge	locked	mechanics
+obese	Very High Weight	locked	athletic,emaciated,fit,lighteater,very underweight,underweight,overweight
+very underweight	Very Low Weight	locked	athletic,obese,overweight,heartyappetite,underweight

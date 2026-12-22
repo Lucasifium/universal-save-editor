@@ -889,6 +889,413 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: {2} puandan {1} kullanıldı
 
+# src/game_ui/zomboid.rs
+
+Tailor
+= Terzi
+
+Agriculture
+= Çiftçilik
+
+Aiming
+= Nişan Alma
+
+Animal Care
+= Hayvan Bakımı
+
+Blacksmithing
+= Demircilik
+
+Butchering
+= Kasaplık
+
+Carpentry
+= Marangozluk
+
+Carving
+= Oymacılık
+
+Glassmaking
+= Cam İşleme
+
+Knapping
+= Taş Yontma
+
+Lightfooted
+= Zariflik
+
+Long Blunt
+= Yakın Dövüş Silahları
+
+Masonry
+= Taş İşçiliği
+
+Nimble
+= Atiklik
+
+Pottery
+= Çömlekçilik
+
+Reloading
+= Şarjör Doldurma
+
+Short Blunt
+= Kısa Ezici
+
+Sneaking
+= Gizlilik
+
+Tailoring
+= Terzilik
+
+Trapping
+= Avcılık
+
+Welding
+= Metal İşleme
+
+Body temperature
+= Vücut ısısı
+
+Bullet
+= Mermi
+
+Project Zomboid
+= Project Zomboid
+
+Other skills
+= Diğer beceriler
+
+Every skill to level 10
+= Tüm beceriler 10. seviyeye
+
+Changing a level also sets the experience that level starts with.
+= Bir seviyeyi değiştirmek, tecrübeyi de o seviyenin başlangıcına ayarlar.
+
+Endurance, morale and sanity are best when full. Everything else is best at 0.
+= Dayanıklılık, moral ve akıl sağlığı doluyken en iyidir. Diğer her şey 0'da en iyidir.
+
+Heals every wound, cures the zombie infection and settles hunger, thirst, tiredness, pain and the other needs.
+= Tüm yaraları ve zombi enfeksiyonunu iyileştirir; açlık, susuzluk, yorgunluk, ağrı ve diğer ihtiyaçları giderir.
+
+Points are not counted. Skill levels that come with a trait are not added, so raise those in Skills.
+= Puanlar hesaplanmaz. Bir özellikle gelen beceri seviyeleri eklenmez, onları Beceriler bölümünde yükselt.
+
+Raises every skill to its highest level, with the experience that level needs.
+= Her beceriyi, gereken tecrübeyle birlikte en yüksek seviyeye çıkarır.
+
+To bring a dead character back, turn Dead off and use Heal fully.
+= Ölü bir karakteri geri getirmek için Ölü'yü kapat ve Tamamen iyileştir'i kullan.
+
+Untick a wound to heal it.
+= Bir yarayı iyileştirmek için işaretini kaldır.
+
+Adrenaline Junkie
+= Adrenalin Bağımlısı
+
+Agoraphobic
+= Agorafobik
+
+All Thumbs
+= Eli Ağır
+
+Short of Breath
+= Astım Hastası
+
+Ax-pert
+= Baltacı
+
+Baseball Player
+= Beyzbol Oyuncusu
+
+Blacksmith Knowledge
+= Demirci
+
+Burglar
+= Hırsız
+
+Claustrophobic
+= Klostrofobik
+
+Conspicuous
+= Dikkat Çekici
+
+Keen Cook
+= Aşçı
+
+Cowardly
+= Korkak
+
+Crafty
+= Eli Yatkın
+
+Deaf
+= Sağır
+
+Desensitized
+= Soğuk Kanlı
+
+Dextrous
+= Eli Çabuk
+
+Disorganized
+= Düzensiz
+
+Eagle Eyed
+= Kartal Görüşlü
+
+Emaciated
+= Sıska
+
+Fast Healer
+= Hızlı İyileşen
+
+Fast Learner
+= Hızlı Öğrenen
+
+Fast Reader
+= Hızlı Okuyan
+
+Weak
+= Çelimsiz
+
+First Aider
+= İlk Yardım Uzmanı
+
+Graceful
+= Zarif
+
+Gymnast
+= Jimnastikçi
+
+Handy
+= Hünerli
+
+Hard of Hearing
+= Ağır İşiten
+
+Hearty Appetite
+= Midesine Düşkün
+
+Fear of Blood
+= Hemofobik
+
+Herbalist
+= Bitki Uzmanı
+
+Hiker
+= Doğa Yürüyüşcüsü
+
+High Thirst
+= Çok Susayan
+
+Tinkerer
+= Tamirci
+
+Target Shooter
+= Nişancı
+
+Illiterate
+= Kör Cahil
+
+Inconspicuous
+= Farkedilmeyen
+
+Inventive
+= Mucit
+
+Iron Gut
+= Sağlam Mideli
+
+Restless Sleeper
+= Yorgun Kalkan
+
+Runner
+= Koşucu
+
+Keen Hearing
+= Keskin Kulaklı
+
+Light Eater
+= Az Yiyen
+
+Low Thirst
+= Az Susayan
+
+Mason
+= Taş Ustası
+
+Vehicle Knowledge
+= Araba Meraklısı
+
+Wakeful
+= Uyanık
+
+Sleepyhead
+= Uykucu
+
+Night Owl
+= Gece Kuşu
+
+Cat's Eyes
+= Kedi Gözlü
+
+Nutritionist
+= Diyetisyen
+
+Very High Weight
+= Obez
+
+Organized
+= Düzenli
+
+Outdoorsy
+= Doğa İnsanı
+
+Out of Shape
+= Formda Değil
+
+High Weight
+= Şişman
+
+Reluctant Fighter
+= Pasifist
+
+Prone to Illness
+= Hastalığa Eğilimli
+
+Resilient
+= Dirençli
+
+Former Scout
+= Eski İzci
+
+Short Sighted
+= Miyop
+
+Slow Healer
+= Yavaş İyileşen
+
+Slow Reader
+= Yavaş Okuyan
+
+Slow Learner
+= Yavaş Öğrenen
+
+Smoker
+= Tiryaki
+
+Speed Demon
+= Hız Şeytanı
+
+Stout
+= İri
+
+Strong
+= Güçlü
+
+Sunday Driver
+= Pazar Sürücüsü
+
+Thick-skinned
+= Derisi Kalın
+
+Thin-skinned
+= Derisi Narin
+
+Low Weight
+= Düşük Kilo
+
+Unfit
+= İşe Yaramaz
+
+Very Low Weight
+= Çok Zayıf
+
+Puny
+= Güçsüz
+
+Weak Stomach
+= Hassas Mideli
+
+Slow Metabolism
+= Yavaş Metabolizma
+
+Fast Metabolism
+= Hızlı Metabolizma
+
+Whittler
+= Oymacı
+
+Bushcrafter
+= Doğa Bilgisi
+
+Bite time
+= Isırık süresi
+
+Bitten
+= Isırılmış
+
+Bleeding
+= Kanama
+
+Bleeding time
+= Kanama süresi
+
+Burn
+= Yanık
+
+Can't be combined with: {0}
+= Şunlarla birlikte olmaz: {0}
+
+Cut time
+= Kesik süresi
+
+Deep wound
+= Derin yara
+
+Deep wound time
+= Derin yara süresi
+
+Fracture
+= Kırık
+
+From the job, weight or mods: {0}
+= Meslek, kilo veya modlardan: {0}
+
+Positive traits
+= Olumlu özellikler
+
+Negative traits
+= Olumsuz özellikler
+
+No wounds.
+= Yara yok.
+
+Scratch time
+= Çizik süresi
+
+Scratched
+= Çizilmiş
+
+Stitch time
+= Dikiş süresi
+
+Stitched
+= Dikilmiş
+
+This character's traits can't be changed: the save is from an older version of the game.
+= Bu karakterin özellikleri değiştirilemez: kayıt oyunun eski bir sürümünden.
+
+Wounds
+= Yaralar
+
+False infection
+= Sahte enfeksiyon
+
+Broken glass
+= Cam kırıkları
+
 # src/game_ui/astroneer.rs
 
 Full stacks
@@ -32130,9 +32537,6 @@ Game screen: level, experience, health, stamina and lives, karma, the day and wo
 Game screen: the campaign's money, levels passed, reputation with each faction, and the hired crew's experience, talent points, salary and skills. The .save file (a gzip bundle of the submarine and the game session) is opened and packed again with the submarine kept as it was. Checked on public saves
 = Oyun ekranı: kampanyanın parası, geçilen seviyeler, her grupla itibar ve işe alınan mürettebatın deneyimi, yetenek puanları, maaşı ve becerileri. .save dosyası (denizaltının ve oyun oturumunun gzip paketi) açılır ve denizaltı olduğu gibi korunarak yeniden paketlenir. Herkese açık kayıtlarda denendi
 
-Body health (100 is unhurt)
-= Vücut sağlığı (100 yarasız demektir)
-
 Boredom
 = Can sıkıntısı
 
@@ -32172,9 +32576,6 @@ Lower torso
 Neck
 = Boyun
 
-Needs (0 is best, 1 is worst; morale, sanity and endurance the other way round)
-= İhtiyaçlar (0 en iyi, 1 en kötü; moral, akıl sağlığı ve dayanıklılık tersi)
-
 Pain
 = Acı
 
@@ -32199,9 +32600,6 @@ Right upper leg
 Sickness
 = Hastalık
 
-Skills (the game needs 75, 225, 525, 1275, 2775, 5775, 10275, 16275, 23775, 32775 experience for levels 1 to 10; Strength and Fitness need more)
-= Beceriler (oyun, 1 ile 10 arası seviyeler için 75, 225, 525, 1275, 2775, 5775, 10275, 16275, 23775, 32775 deneyim ister; Güç ve Kondisyon daha fazlasını ister)
-
 Survivor kills
 = Hayatta kalan öldürmeleri
 
@@ -32225,9 +32623,6 @@ Zombie infection
 
 Zombie kills
 = Öldürülen zombiler
-
-players.db from Zomboid\\Saves\\<mode>\\<save name> (the save's folder). Every character's hours survived, kills, weight and death flag, their needs and conditions, the health of each body part, and every skill's level and experience. Close the game first. To bring a dead character back, untick Dead and raise the body parts' health.
-= Zomboid\Saves\<mode>\<save name> (kaydın klasörü) konumundaki players.db. Her karakterin hayatta kalma saatleri, öldürmeleri, ağırlığı ve ölüm işareti, ihtiyaçları ve durumları, her vücut bölümünün sağlığı ve her becerinin seviyesi ile deneyimi. Önce oyunu kapatın. Ölü bir karakteri geri getirmek için Ölü işaretini kaldırın ve vücut bölümlerinin sağlığını yükseltin.
 
 # data/games: Epic Battle Fantasy 5, Road 96
 

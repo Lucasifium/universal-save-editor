@@ -150,6 +150,7 @@ pub fn spec_texts() -> Vec<&'static str> {
     let mut out = simple::texts();
     out.extend(crate::fmt::witcher3::group_names());
     out.extend(crate::fmt::dai::labels());
+    out.extend(crate::fmt::zomboid::labels());
     out
 }
 mod starbound;
@@ -169,6 +170,7 @@ pub mod rpgmaker;
 mod woh;
 mod xc3;
 mod yakuza7;
+mod zomboid;
 
 use crate::i18n::{tr, tr_any, trf};
 use crate::theme;
@@ -207,6 +209,7 @@ pub enum Game {
     Subnautica,
     Enshrouded,
     SevenDays,
+    Zomboid,
     DysonSphere,
     Ark,
     CoreKeeper,
@@ -349,6 +352,7 @@ impl Game {
             Game::Subnautica => "Subnautica",
             Game::Enshrouded => "Enshrouded",
             Game::SevenDays => "7 Days to Die",
+            Game::Zomboid => "Project Zomboid",
             Game::DysonSphere => "Dyson Sphere Program",
             Game::Ark => "ARK: Survival Evolved",
             Game::CoreKeeper => "Core Keeper",
@@ -376,7 +380,7 @@ impl Game {
             Game::RpgMaker => crate::i18n::tx("Party"),
             Game::Paradox => crate::i18n::tx("Empire"),
             Game::Civ5 | Game::Civ6 | Game::Civ7 => crate::i18n::tx("Civilizations"),
-            Game::Diablo2 | Game::Enshrouded | Game::SevenDays => crate::i18n::tx("Character"),
+            Game::Diablo2 | Game::Enshrouded | Game::SevenDays | Game::Zomboid => crate::i18n::tx("Character"),
             Game::Diablo2Stash => crate::i18n::tx("Stash"),
             Game::Pathfinder => crate::i18n::tx("Party"),
             Game::RimWorld | Game::OxygenNotIncluded => crate::i18n::tx("Colony"),
@@ -573,6 +577,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         crate::fmt::subnautica::KIND => Game::Subnautica,
         crate::fmt::enshrouded::KIND => Game::Enshrouded,
         crate::fmt::sdtd::KIND => Game::SevenDays,
+        crate::fmt::zomboid::KIND => Game::Zomboid,
         crate::fmt::dyson_sphere::KIND => Game::DysonSphere,
         crate::fmt::ark::KIND | crate::fmt::ark::CHARACTER => Game::Ark,
         crate::fmt::astroneer::KIND => Game::Astroneer,
@@ -992,6 +997,7 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::RimWorld => dashboards::rimworld(ui, cx),
         Game::Enshrouded => enshrouded::show(ui, cx),
         Game::SevenDays => seven_days::show(ui, cx),
+        Game::Zomboid => zomboid::show(ui, cx),
         Game::DysonSphere => dyson_sphere::show(ui, cx),
         Game::Ark => ark::show(ui, cx),
         Game::CoreKeeper => core_keeper::show(ui, cx),

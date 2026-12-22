@@ -889,6 +889,413 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}：已用 {1}/{2} 点
 
+# src/game_ui/zomboid.rs
+
+Tailor
+= 裁缝
+
+Agriculture
+= 耕作
+
+Aiming
+= 瞄准
+
+Animal Care
+= 畜牧
+
+Blacksmithing
+= 锻造
+
+Butchering
+= 屠宰
+
+Carpentry
+= 木工
+
+Carving
+= 雕刻
+
+Glassmaking
+= 玻璃
+
+Knapping
+= 石器
+
+Lightfooted
+= 轻巧
+
+Long Blunt
+= 长棍
+
+Masonry
+= 石工
+
+Nimble
+= 灵活
+
+Pottery
+= 陶艺
+
+Reloading
+= 装填
+
+Short Blunt
+= 短棍
+
+Sneaking
+= 潜行
+
+Tailoring
+= 缝纫
+
+Trapping
+= 诱捕
+
+Welding
+= 金工
+
+Body temperature
+= 体温
+
+Bullet
+= 子弹
+
+Project Zomboid
+= Project Zomboid
+
+Other skills
+= 其他技能
+
+Every skill to level 10
+= 所有技能升到10级
+
+Changing a level also sets the experience that level starts with.
+= 更改等级时，经验值也会设为该等级的起始值。
+
+Endurance, morale and sanity are best when full. Everything else is best at 0.
+= 耐力、士气和理智越满越好，其他数值为0最好。
+
+Heals every wound, cures the zombie infection and settles hunger, thirst, tiredness, pain and the other needs.
+= 治愈所有伤口和僵尸感染，并消除饥饿、口渴、疲劳、疼痛等状态。
+
+Points are not counted. Skill levels that come with a trait are not added, so raise those in Skills.
+= 不计算点数。特质附带的技能等级不会自动增加，请在“技能”中提高。
+
+Raises every skill to its highest level, with the experience that level needs.
+= 将每项技能升到最高等级，并补足所需经验值。
+
+To bring a dead character back, turn Dead off and use Heal fully.
+= 要复活死亡角色，请关闭“死亡”并使用“完全治疗”。
+
+Untick a wound to heal it.
+= 取消勾选即可治愈伤口。
+
+Adrenaline Junkie
+= 心惊肉跳
+
+Agoraphobic
+= 开阔恐惧
+
+All Thumbs
+= 笨手笨脚
+
+Short of Breath
+= 哮喘患者
+
+Ax-pert
+= 伐木工
+
+Baseball Player
+= 棒球选手
+
+Blacksmith Knowledge
+= 铁匠
+
+Burglar
+= 窃贼
+
+Claustrophobic
+= 幽闭恐惧
+
+Conspicuous
+= 万众瞩目
+
+Keen Cook
+= 厨师
+
+Cowardly
+= 畏首畏尾
+
+Crafty
+= 工艺精湛
+
+Deaf
+= 双耳失聪
+
+Desensitized
+= 麻木不仁
+
+Dextrous
+= 眼疾手快
+
+Disorganized
+= 杂乱无章
+
+Eagle Eyed
+= 目光锐利
+
+Emaciated
+= 瘦骨嶙峋
+
+Fast Healer
+= 快速恢复
+
+Fast Learner
+= 学习神速
+
+Fast Reader
+= 阅读神速
+
+Weak
+= 身体虚弱
+
+First Aider
+= 急救员
+
+Graceful
+= 身轻如燕
+
+Gymnast
+= 体操运动员
+
+Handy
+= 巧手良工
+
+Hard of Hearing
+= 听力障碍
+
+Hearty Appetite
+= 食欲旺盛
+
+Fear of Blood
+= 恐惧血液
+
+Herbalist
+= 草药医生
+
+Hiker
+= 远足者
+
+High Thirst
+= 容易口渴
+
+Tinkerer
+= 修补高手
+
+Target Shooter
+= 精准射手
+
+Illiterate
+= 目不识丁
+
+Inconspicuous
+= 毫不起眼
+
+Inventive
+= 创新者
+
+Iron Gut
+= 钢肠铁胃
+
+Restless Sleeper
+= 辗转难眠
+
+Runner
+= 跑步爱好者
+
+Keen Hearing
+= 听觉灵敏
+
+Light Eater
+= 轻食简餐
+
+Low Thirst
+= 不易口渴
+
+Mason
+= 石工
+
+Vehicle Knowledge
+= 业余技工
+
+Wakeful
+= 精神抖擞
+
+Sleepyhead
+= 昏昏欲睡
+
+Night Owl
+= 夜猫子
+
+Cat's Eyes
+= 视夜如明
+
+Nutritionist
+= 营养学家
+
+Very High Weight
+= 身肥体胖
+
+Organized
+= 井井有条
+
+Outdoorsy
+= 户外专家
+
+Out of Shape
+= 身体不好
+
+High Weight
+= 体重过重
+
+Reluctant Fighter
+= 爱好和平
+
+Prone to Illness
+= 易患疾病
+
+Resilient
+= 生命强韧
+
+Former Scout
+= 前童子军
+
+Short Sighted
+= 视力障碍
+
+Slow Healer
+= 缓慢恢复
+
+Slow Reader
+= 阅读缓慢
+
+Slow Learner
+= 学习缓慢
+
+Smoker
+= 嗜烟如命
+
+Speed Demon
+= 超速狂魔
+
+Stout
+= 身体壮硕
+
+Strong
+= 身强力壮
+
+Sunday Driver
+= 新手司机
+
+Thick-skinned
+= 皮糙肉厚
+
+Thin-skinned
+= 细皮嫩肉
+
+Low Weight
+= 体重过轻
+
+Unfit
+= 身体很差
+
+Very Low Weight
+= 身形消瘦
+
+Puny
+= 弱不禁风
+
+Weak Stomach
+= 脾胃虚弱
+
+Slow Metabolism
+= 缓慢代谢
+
+Fast Metabolism
+= 快速代谢
+
+Whittler
+= 雕刻工
+
+Bushcrafter
+= 丛林专家
+
+Bite time
+= 咬伤时间
+
+Bitten
+= 咬伤
+
+Bleeding
+= 流血
+
+Bleeding time
+= 流血时间
+
+Burn
+= 烧伤
+
+Can't be combined with: {0}
+= 不能同时拥有：{0}
+
+Cut time
+= 割伤时间
+
+Deep wound
+= 深度伤口
+
+Deep wound time
+= 深度伤口时间
+
+Fracture
+= 骨折
+
+From the job, weight or mods: {0}
+= 来自职业、体重或模组：{0}
+
+Positive traits
+= 正面特质
+
+Negative traits
+= 负面特质
+
+No wounds.
+= 没有伤口。
+
+Scratch time
+= 抓伤时间
+
+Scratched
+= 抓伤
+
+Stitch time
+= 缝合时间
+
+Stitched
+= 已缝合
+
+This character's traits can't be changed: the save is from an older version of the game.
+= 无法更改此角色的特质：存档来自旧版游戏。
+
+Wounds
+= 伤口
+
+False infection
+= 假感染
+
+Broken glass
+= 碎玻璃
+
 # src/game_ui/astroneer.rs
 
 Full stacks
@@ -32131,9 +32538,6 @@ Game screen: level, experience, health, stamina and lives, karma, the day and wo
 Game screen: the campaign's money, levels passed, reputation with each faction, and the hired crew's experience, talent points, salary and skills. The .save file (a gzip bundle of the submarine and the game session) is opened and packed again with the submarine kept as it was. Checked on public saves
 = 游戏界面：战役资金、已通过的关卡数、与各阵营的声望，以及所雇船员的经验、天赋点、薪水和技能。.save 文件（包含潜艇和游戏会话的 gzip 包）会被打开并重新打包，潜艇保持原样。已用公开存档检查
 
-Body health (100 is unhurt)
-= 身体各部位健康(100为未受伤)
-
 Boredom
 = 无聊
 
@@ -32173,9 +32577,6 @@ Lower torso
 Neck
 = 颈部
 
-Needs (0 is best, 1 is worst; morale, sanity and endurance the other way round)
-= 需求(0最佳,1最差；士气、理智和耐力相反)
-
 Pain
 = 疼痛
 
@@ -32200,9 +32601,6 @@ Right upper leg
 Sickness
 = 疾病
 
-Skills (the game needs 75, 225, 525, 1275, 2775, 5775, 10275, 16275, 23775, 32775 experience for levels 1 to 10; Strength and Fitness need more)
-= 技能(1到10级分别需要75、225、525、1275、2775、5775、10275、16275、23775、32775经验；力量和体能需要更多)
-
 Survivor kills
 = 击杀幸存者
 
@@ -32226,9 +32624,6 @@ Zombie infection
 
 Zombie kills
 = 击杀丧尸
-
-players.db from Zomboid\\Saves\\<mode>\\<save name> (the save's folder). Every character's hours survived, kills, weight and death flag, their needs and conditions, the health of each body part, and every skill's level and experience. Close the game first. To bring a dead character back, untick Dead and raise the body parts' health.
-= Zomboid\Saves\<模式>\<存档名> 中的 players.db(存档所在文件夹)。每个角色的存活小时数、击杀数、体重和死亡标记，他们的需求与状态，各身体部位的健康，以及每项技能的等级和经验。请先关闭游戏。要让死亡的角色复活，取消勾选“已死亡”并提高各部位的健康。
 
 # data/games: Epic Battle Fantasy 5, Road 96
 

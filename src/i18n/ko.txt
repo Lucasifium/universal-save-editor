@@ -889,6 +889,413 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: {2}포인트 중 {1} 사용
 
+# src/game_ui/zomboid.rs
+
+Tailor
+= 재단사
+
+Agriculture
+= 농사
+
+Aiming
+= 조준
+
+Animal Care
+= 사육
+
+Blacksmithing
+= 금속세공
+
+Butchering
+= 도축
+
+Carpentry
+= 목공
+
+Carving
+= 조각
+
+Glassmaking
+= 유리 세공
+
+Knapping
+= 석기 제작
+
+Lightfooted
+= 조용한 발걸음
+
+Long Blunt
+= 긴 둔기
+
+Masonry
+= 석공
+
+Nimble
+= 조준시 발걸음
+
+Pottery
+= 도기 제작
+
+Reloading
+= 재장전
+
+Short Blunt
+= 짧은 둔기
+
+Sneaking
+= 은밀한 움직임
+
+Tailoring
+= 재단술
+
+Trapping
+= 함정
+
+Welding
+= 금속용접
+
+Body temperature
+= 체온
+
+Bullet
+= 총알
+
+Project Zomboid
+= Project Zomboid
+
+Other skills
+= 기타 스킬
+
+Every skill to level 10
+= 모든 스킬 10레벨로
+
+Changing a level also sets the experience that level starts with.
+= 레벨을 바꾸면 경험치도 그 레벨의 시작 값으로 맞춰집니다.
+
+Endurance, morale and sanity are best when full. Everything else is best at 0.
+= 지구력, 사기, 정신력은 가득 찰수록 좋고 나머지는 0일 때 가장 좋습니다.
+
+Heals every wound, cures the zombie infection and settles hunger, thirst, tiredness, pain and the other needs.
+= 모든 상처와 좀비 감염을 치료하고 배고픔, 갈증, 피로, 통증 등 모든 욕구를 해소합니다.
+
+Points are not counted. Skill levels that come with a trait are not added, so raise those in Skills.
+= 포인트는 계산하지 않습니다. 특성에 딸린 기술 레벨은 추가되지 않으니 스킬 탭에서 올리세요.
+
+Raises every skill to its highest level, with the experience that level needs.
+= 모든 기술을 최고 레벨로 올리고 필요한 경험치도 채웁니다.
+
+To bring a dead character back, turn Dead off and use Heal fully.
+= 죽은 캐릭터를 되살리려면 사망을 끄고 완전 회복을 사용하세요.
+
+Untick a wound to heal it.
+= 체크를 해제하면 상처가 치료됩니다.
+
+Adrenaline Junkie
+= 아드레날린 중독
+
+Agoraphobic
+= 광장 공포증
+
+All Thumbs
+= 서투른
+
+Short of Breath
+= 천식 환자
+
+Ax-pert
+= 도끼 전문
+
+Baseball Player
+= 야구 선수
+
+Blacksmith Knowledge
+= 단조 지식
+
+Burglar
+= 좀도둑
+
+Claustrophobic
+= 밀실 공포증
+
+Conspicuous
+= 넘치는 존재감
+
+Keen Cook
+= 열정적인 요리사
+
+Cowardly
+= 겁쟁이
+
+Crafty
+= 손재주꾼
+
+Deaf
+= 청각 장애
+
+Desensitized
+= 둔감한
+
+Dextrous
+= 민첩한
+
+Disorganized
+= 비체계적
+
+Eagle Eyed
+= 매의 눈
+
+Emaciated
+= 수척한
+
+Fast Healer
+= 빠른 회복
+
+Fast Learner
+= 현자
+
+Fast Reader
+= 속독
+
+Weak
+= 연약함
+
+First Aider
+= 응급처치
+
+Graceful
+= 우아함
+
+Gymnast
+= 체조선수
+
+Handy
+= 능숙함
+
+Hard of Hearing
+= 어두운 귀
+
+Hearty Appetite
+= 대식가
+
+Fear of Blood
+= 피 공포증
+
+Herbalist
+= 약초꾼
+
+Hiker
+= 도보 여행자
+
+High Thirst
+= 높은 갈증
+
+Tinkerer
+= 땜장이
+
+Target Shooter
+= 표적 사격
+
+Illiterate
+= 문맹
+
+Inconspicuous
+= 부족한 존재감
+
+Inventive
+= 발명가
+
+Iron Gut
+= 강철 위장
+
+Restless Sleeper
+= 수면장애
+
+Runner
+= 조깅 취미
+
+Keen Hearing
+= 예민한 청력
+
+Light Eater
+= 소식가
+
+Low Thirst
+= 낮은 갈증
+
+Mason
+= 석공
+
+Vehicle Knowledge
+= 차량 지식
+
+Wakeful
+= 잠이 적음
+
+Sleepyhead
+= 잠꾸러기
+
+Night Owl
+= 야행성
+
+Cat's Eyes
+= 고양이의 눈
+
+Nutritionist
+= 영양사
+
+Very High Weight
+= 비만
+
+Organized
+= 정리쟁이
+
+Outdoorsy
+= 등산 애호가
+
+Out of Shape
+= 건강 이상
+
+High Weight
+= 과체중
+
+Reluctant Fighter
+= 평화주의자
+
+Prone to Illness
+= 질병에 취약함
+
+Resilient
+= 강한 저항력
+
+Former Scout
+= 전직 청소년단
+
+Short Sighted
+= 짧은 시야
+
+Slow Healer
+= 느린 치유
+
+Slow Reader
+= 정독
+
+Slow Learner
+= 느린 학습
+
+Smoker
+= 골초
+
+Speed Demon
+= 속도광
+
+Stout
+= 통통함
+
+Strong
+= 튼튼함
+
+Sunday Driver
+= 초보 운전
+
+Thick-skinned
+= 두꺼운 피부
+
+Thin-skinned
+= 얇은 피부
+
+Low Weight
+= 저체중
+
+Unfit
+= 비실함
+
+Very Low Weight
+= 심한 저체중
+
+Puny
+= 약함
+
+Weak Stomach
+= 소화불량
+
+Slow Metabolism
+= 느린 신진대사
+
+Fast Metabolism
+= 빠른 신진대사
+
+Whittler
+= 조각가
+
+Bushcrafter
+= 야생 생존 취미
+
+Bite time
+= 물린 상처 시간
+
+Bitten
+= 물림
+
+Bleeding
+= 출혈
+
+Bleeding time
+= 출혈 시간
+
+Burn
+= 화상
+
+Can't be combined with: {0}
+= 함께 가질 수 없음: {0}
+
+Cut time
+= 베인 상처 시간
+
+Deep wound
+= 깊은 상처
+
+Deep wound time
+= 깊은 상처 시간
+
+Fracture
+= 골절
+
+From the job, weight or mods: {0}
+= 직업, 체중 또는 모드로 얻은 특성: {0}
+
+Positive traits
+= 긍정적 특성
+
+Negative traits
+= 부정적 특성
+
+No wounds.
+= 상처가 없습니다.
+
+Scratch time
+= 긁힌 상처 시간
+
+Scratched
+= 긁힘
+
+Stitch time
+= 봉합 시간
+
+Stitched
+= 봉합됨
+
+This character's traits can't be changed: the save is from an older version of the game.
+= 이 캐릭터의 특성은 바꿀 수 없습니다. 이전 버전 게임의 세이브입니다.
+
+Wounds
+= 상처
+
+False infection
+= 가짜 감염
+
+Broken glass
+= 유리 조각
+
 # src/game_ui/astroneer.rs
 
 Full stacks
@@ -32133,9 +32540,6 @@ Game screen: level, experience, health, stamina and lives, karma, the day and wo
 Game screen: the campaign's money, levels passed, reputation with each faction, and the hired crew's experience, talent points, salary and skills. The .save file (a gzip bundle of the submarine and the game session) is opened and packed again with the submarine kept as it was. Checked on public saves
 = 게임 화면: 캠페인의 자금, 통과한 레벨, 각 세력과의 평판, 그리고 고용한 승무원의 경험치, 재능 포인트, 급여, 스킬. .save 파일(잠수함과 게임 세션을 담은 gzip 묶음)을 열었다가 다시 패킹하며, 잠수함은 그대로 유지됩니다. 공개된 세이브로 확인했으며
 
-Body health (100 is unhurt)
-= 신체 건강 (100이면 무상)
-
 Boredom
 = 지루함
 
@@ -32175,9 +32579,6 @@ Lower torso
 Neck
 = 목
 
-Needs (0 is best, 1 is worst; morale, sanity and endurance the other way round)
-= 욕구 (0이 최상, 1이 최악. 사기, 정신력, 지구력은 반대)
-
 Pain
 = 통증
 
@@ -32202,9 +32603,6 @@ Right upper leg
 Sickness
 = 질병
 
-Skills (the game needs 75, 225, 525, 1275, 2775, 5775, 10275, 16275, 23775, 32775 experience for levels 1 to 10; Strength and Fitness need more)
-= 스킬 (레벨 1~10에 각각 경험치 75, 225, 525, 1275, 2775, 5775, 10275, 16275, 23775, 32775가 필요하며, 근력과 체력은 더 많이 필요함)
-
 Survivor kills
 = 생존자 처치 수
 
@@ -32228,9 +32626,6 @@ Zombie infection
 
 Zombie kills
 = 좀비 처치 수
-
-players.db from Zomboid\\Saves\\<mode>\\<save name> (the save's folder). Every character's hours survived, kills, weight and death flag, their needs and conditions, the health of each body part, and every skill's level and experience. Close the game first. To bring a dead character back, untick Dead and raise the body parts' health.
-= Zomboid\Saves\<mode>\<save name>(세이브 폴더)의 players.db. 모든 캐릭터의 생존 시간, 처치 수, 체중, 사망 여부, 욕구와 상태, 각 신체 부위의 건강, 그리고 모든 스킬의 레벨과 경험치. 먼저 게임을 종료하십시오. 사망한 캐릭터를 되살리려면 사망 체크를 해제하고 신체 부위의 건강을 높이십시오.
 
 # data/games: Epic Battle Fantasy 5, Road 96
 

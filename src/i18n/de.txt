@@ -889,6 +889,413 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: {1} von {2} Punkten vergeben
 
+# src/game_ui/zomboid.rs
+
+Tailor
+= Näher
+
+Agriculture
+= Landwirtschaft
+
+Aiming
+= Zielen
+
+Animal Care
+= Tierpflege
+
+Blacksmithing
+= Schmieden
+
+Butchering
+= Schlachten
+
+Carpentry
+= Tischlerei
+
+Carving
+= Schnitzen
+
+Glassmaking
+= Glasherstellung
+
+Knapping
+= Feuersteinbearbeitung
+
+Lightfooted
+= Leichtfüssig
+
+Long Blunt
+= Stumpfwaffe
+
+Masonry
+= Maurern
+
+Nimble
+= Flink
+
+Pottery
+= Töpfern
+
+Reloading
+= Nachladen
+
+Short Blunt
+= Kurze Stumpfwaffe
+
+Sneaking
+= Schleichen
+
+Tailoring
+= Schneiderei
+
+Trapping
+= Fallenstellen
+
+Welding
+= Metallbearbeitung
+
+Body temperature
+= Körpertemperatur
+
+Bullet
+= Kugel
+
+Project Zomboid
+= Project Zomboid
+
+Other skills
+= Andere Fertigkeiten
+
+Every skill to level 10
+= Alle Fertigkeiten auf Stufe 10
+
+Changing a level also sets the experience that level starts with.
+= Änderst du eine Stufe, wird auch die Erfahrung auf den Beginn dieser Stufe gesetzt.
+
+Endurance, morale and sanity are best when full. Everything else is best at 0.
+= Ausdauer, Moral und Verstand sind voll am besten. Alles andere ist bei 0 am besten.
+
+Heals every wound, cures the zombie infection and settles hunger, thirst, tiredness, pain and the other needs.
+= Heilt jede Wunde und die Zombie-Infektion und stillt Hunger, Durst, Müdigkeit, Schmerzen und die übrigen Bedürfnisse.
+
+Points are not counted. Skill levels that come with a trait are not added, so raise those in Skills.
+= Punkte werden nicht gezählt. Fertigkeitsstufen, die zu einer Eigenschaft gehören, kommen nicht dazu, die hebst du unter Fertigkeiten an.
+
+Raises every skill to its highest level, with the experience that level needs.
+= Hebt jede Fertigkeit auf die höchste Stufe, samt der nötigen Erfahrung.
+
+To bring a dead character back, turn Dead off and use Heal fully.
+= Um eine tote Figur zurückzuholen, schalte Tot aus und nutze Ganz heilen.
+
+Untick a wound to heal it.
+= Entferne das Häkchen, um eine Wunde zu heilen.
+
+Adrenaline Junkie
+= Adrenalinjunkie
+
+Agoraphobic
+= Agoraphobisch
+
+All Thumbs
+= Schusslig
+
+Short of Breath
+= Asthmatiker
+
+Ax-pert
+= Axt-Mann
+
+Baseball Player
+= Baseball-Spieler
+
+Blacksmith Knowledge
+= Schmied
+
+Burglar
+= Einbrecher
+
+Claustrophobic
+= Klaustrophobisch
+
+Conspicuous
+= Auffällig
+
+Keen Cook
+= Koch
+
+Cowardly
+= Feige
+
+Crafty
+= Raffiniert
+
+Deaf
+= Taub
+
+Desensitized
+= Desensibilisiert
+
+Dextrous
+= Gewandt
+
+Disorganized
+= Messie
+
+Eagle Eyed
+= Luchsaugen
+
+Emaciated
+= Abgemagert
+
+Fast Healer
+= Schnell-Heiler
+
+Fast Learner
+= Schnell-Lerner
+
+Fast Reader
+= Schnell-Leser
+
+Weak
+= Gebrechlich
+
+First Aider
+= Ersthelfer
+
+Graceful
+= Anmutig
+
+Gymnast
+= Turner
+
+Handy
+= Geschickt
+
+Hard of Hearing
+= Schwerhörig
+
+Hearty Appetite
+= Gesunder Appetit
+
+Fear of Blood
+= Hämatophobie
+
+Herbalist
+= Kräutersammler
+
+Hiker
+= Wanderer
+
+High Thirst
+= Durstig
+
+Tinkerer
+= Tüftler
+
+Target Shooter
+= Zielschütze
+
+Illiterate
+= Analphabet
+
+Inconspicuous
+= Unauffällig
+
+Inventive
+= Erfinderisch
+
+Iron Gut
+= Darm aus Stahl
+
+Restless Sleeper
+= Schlafgestört
+
+Runner
+= Läufer
+
+Keen Hearing
+= Gutes Hörvermögen
+
+Light Eater
+= Appetitlosigkeit
+
+Low Thirst
+= Kamel
+
+Mason
+= Maurer
+
+Vehicle Knowledge
+= Hobby-Kfz-Mechaniker
+
+Wakeful
+= Schlaflos
+
+Sleepyhead
+= Schlafmütze
+
+Night Owl
+= Nachteule
+
+Cat's Eyes
+= Katzenaugen
+
+Nutritionist
+= Ernährungswissenschaftler
+
+Very High Weight
+= Fettleibig
+
+Organized
+= Organisiert
+
+Outdoorsy
+= Naturbursche
+
+Out of Shape
+= Außer Form
+
+High Weight
+= Übergewichtig
+
+Reluctant Fighter
+= Pazifist
+
+Prone to Illness
+= Schwaches Immunsystem
+
+Resilient
+= Resistent
+
+Former Scout
+= Ehemaliger Pfadfinder
+
+Short Sighted
+= Kurzsichtig
+
+Slow Healer
+= Langsam-Heiler
+
+Slow Reader
+= Langsam-Leser
+
+Slow Learner
+= Langsam-Lerner
+
+Smoker
+= Raucher
+
+Speed Demon
+= Geschwindigkeitsdämon
+
+Stout
+= Stämmig
+
+Strong
+= Stark
+
+Sunday Driver
+= Sonntagsfahrer
+
+Thick-skinned
+= Dickhäutig
+
+Thin-skinned
+= Dünnhäutig
+
+Low Weight
+= Untergewichtig
+
+Unfit
+= Couch-Kartoffel
+
+Very Low Weight
+= Sehr Untergewichtig
+
+Puny
+= Schwach
+
+Weak Stomach
+= Magenleiden
+
+Slow Metabolism
+= Langsamer Stoffwechsel
+
+Fast Metabolism
+= Schneller Stoffwechsel
+
+Whittler
+= Schnitzer
+
+Bushcrafter
+= Wildniswissen
+
+Bite time
+= Bissdauer
+
+Bitten
+= Gebissen
+
+Bleeding
+= Blutend
+
+Bleeding time
+= Blutungsdauer
+
+Burn
+= Verbrennung
+
+Can't be combined with: {0}
+= Nicht kombinierbar mit: {0}
+
+Cut time
+= Schnittdauer
+
+Deep wound
+= Tiefe Wunde
+
+Deep wound time
+= Dauer der tiefen Wunde
+
+Fracture
+= Knochenbruch
+
+From the job, weight or mods: {0}
+= Durch Beruf, Gewicht oder Mods: {0}
+
+Positive traits
+= Positive Eigenschaften
+
+Negative traits
+= Negative Eigenschaften
+
+No wounds.
+= Keine Wunden.
+
+Scratch time
+= Kratzerdauer
+
+Scratched
+= Zerkratzt
+
+Stitch time
+= Nahtdauer
+
+Stitched
+= Genäht
+
+This character's traits can't be changed: the save is from an older version of the game.
+= Die Eigenschaften dieser Figur lassen sich nicht ändern: Der Spielstand stammt aus einer älteren Spielversion.
+
+Wounds
+= Wunden
+
+False infection
+= Falsche Infektion
+
+Broken glass
+= Glassplitter
+
 # src/game_ui/astroneer.rs
 
 Full stacks
@@ -32139,9 +32546,6 @@ Game screen: level, experience, health, stamina and lives, karma, the day and wo
 Game screen: the campaign's money, levels passed, reputation with each faction, and the hired crew's experience, talent points, salary and skills. The .save file (a gzip bundle of the submarine and the game session) is opened and packed again with the submarine kept as it was. Checked on public saves
 = Spielbildschirm: Geld der Kampagne, bestandene Level, Ruf bei jeder Fraktion sowie Erfahrung, Talentpunkte, Gehalt und Fertigkeiten der angeheuerten Crew. Die .save-Datei (ein gzip-Bündel aus U-Boot und Spielsitzung) wird geöffnet und wieder gepackt, das U-Boot bleibt dabei unverändert. An öffentlichen Spielständen geprüft
 
-Body health (100 is unhurt)
-= Körpergesundheit (100 ist unverletzt)
-
 Boredom
 = Langeweile
 
@@ -32181,9 +32585,6 @@ Lower torso
 Neck
 = Hals
 
-Needs (0 is best, 1 is worst; morale, sanity and endurance the other way round)
-= Bedürfnisse (0 ist am besten, 1 am schlechtesten; bei Moral, Verstand und Ausdauer umgekehrt)
-
 Pain
 = Schmerz
 
@@ -32208,9 +32609,6 @@ Right upper leg
 Sickness
 = Krankheit
 
-Skills (the game needs 75, 225, 525, 1275, 2775, 5775, 10275, 16275, 23775, 32775 experience for levels 1 to 10; Strength and Fitness need more)
-= Fertigkeiten (das Spiel braucht für Stufe 1 bis 10 jeweils 75, 225, 525, 1275, 2775, 5775, 10275, 16275, 23775, 32775 Erfahrung; Stärke und Fitness brauchen mehr)
-
 Survivor kills
 = Überlebende getötet
 
@@ -32234,9 +32632,6 @@ Zombie infection
 
 Zombie kills
 = Zombies getötet
-
-players.db from Zomboid\\Saves\\<mode>\\<save name> (the save's folder). Every character's hours survived, kills, weight and death flag, their needs and conditions, the health of each body part, and every skill's level and experience. Close the game first. To bring a dead character back, untick Dead and raise the body parts' health.
-= players.db aus Zomboid\Saves\<Modus>\<Spielstandname> (dem Ordner des Spielstands). Stunden, Kills, Gewicht und Todesstatus jeder Figur, ihre Bedürfnisse und Zustände, die Gesundheit jedes Körperteils sowie Stufe und Erfahrung jeder Fertigkeit. Schließe vorher das Spiel. Um eine tote Figur zurückzuholen, entferne das Häkchen bei „Tot“ und erhöhe die Gesundheit der Körperteile.
 
 # data/games: Epic Battle Fantasy 5, Road 96
 

@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Project Zomboid: add or remove traits by name, heal wounds, cure the zombie infection, raise any skill, and bring dead characters back.
 - Core Keeper: click a slot to add, swap or remove any item by name. Skill levels, talents, worn gear, and buttons to repair everything and max your materials.
 - ARK: Survival Evolved: new screen for worlds and characters. Set stat levels, tamed creatures' levels and imprint, item stacks in every box, add items by name, and learn engrams.
 - Astroneer: new screen for research bytes, your backpack and the canisters in your base, with buttons to fill resources and refill tethers, filters and power cells.

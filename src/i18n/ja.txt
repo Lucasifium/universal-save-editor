@@ -889,6 +889,413 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: {2}ポイント中{1}使用
 
+# src/game_ui/zomboid.rs
+
+Tailor
+= 仕立屋
+
+Agriculture
+= 耕作
+
+Aiming
+= 射撃
+
+Animal Care
+= 動物福祉
+
+Blacksmithing
+= 鍛冶
+
+Butchering
+= 食肉加工
+
+Carpentry
+= 大工仕事
+
+Carving
+= 彫刻
+
+Glassmaking
+= ガラス製造
+
+Knapping
+= 打製技術
+
+Lightfooted
+= 軽やかさ
+
+Long Blunt
+= 大型鈍器
+
+Masonry
+= 石工
+
+Nimble
+= 反射神経
+
+Pottery
+= 陶芸
+
+Reloading
+= リロード
+
+Short Blunt
+= 小型鈍器
+
+Sneaking
+= 忍び歩き
+
+Tailoring
+= 裁縫
+
+Trapping
+= 罠猟
+
+Welding
+= 溶接加工
+
+Body temperature
+= 体温
+
+Bullet
+= 銃弾
+
+Project Zomboid
+= Project Zomboid
+
+Other skills
+= その他のスキル
+
+Every skill to level 10
+= 全スキルをレベル10に
+
+Changing a level also sets the experience that level starts with.
+= レベルを変えると、経験値もそのレベルの開始値になります。
+
+Endurance, morale and sanity are best when full. Everything else is best at 0.
+= 持久力、士気、正気度は満タンが最良です。それ以外は0が最良です。
+
+Heals every wound, cures the zombie infection and settles hunger, thirst, tiredness, pain and the other needs.
+= すべての傷とゾンビ感染を治し、空腹、渇き、疲労、痛みなどの状態を回復します。
+
+Points are not counted. Skill levels that come with a trait are not added, so raise those in Skills.
+= ポイントは計算されません。特性に付くスキルレベルは加算されないので、「スキル」で上げてください。
+
+Raises every skill to its highest level, with the experience that level needs.
+= すべてのスキルを最高レベルに上げ、必要な経験値も入れます。
+
+To bring a dead character back, turn Dead off and use Heal fully.
+= 死んだキャラクターを復活させるには、「死亡」をオフにして「全回復」を使います。
+
+Untick a wound to heal it.
+= チェックを外すと傷が治ります。
+
+Adrenaline Junkie
+= アドレナリン中毒者
+
+Agoraphobic
+= 広場恐怖症
+
+All Thumbs
+= 不器用
+
+Short of Breath
+= 喘息持ち
+
+Ax-pert
+= 斧使い
+
+Baseball Player
+= 野球選手
+
+Blacksmith Knowledge
+= 鍛冶愛好家
+
+Burglar
+= 泥棒
+
+Claustrophobic
+= 閉所恐怖症
+
+Conspicuous
+= 人目を引く
+
+Keen Cook
+= 料理好き
+
+Cowardly
+= 臆病
+
+Crafty
+= 職人気質
+
+Deaf
+= ろう者
+
+Desensitized
+= 鈍感
+
+Dextrous
+= 器用
+
+Disorganized
+= 自堕落
+
+Eagle Eyed
+= 鷹の目
+
+Emaciated
+= やせ衰え
+
+Fast Healer
+= 急癒の使者
+
+Fast Learner
+= 賢者
+
+Fast Reader
+= 速読家
+
+Weak
+= 貧弱
+
+First Aider
+= 救急救命士
+
+Graceful
+= 優雅
+
+Gymnast
+= 体操選手
+
+Handy
+= 軽便
+
+Hard of Hearing
+= 難聴
+
+Hearty Appetite
+= 食欲旺盛
+
+Fear of Blood
+= 血液恐怖症
+
+Herbalist
+= ハーバリスト
+
+Hiker
+= ハイカー
+
+High Thirst
+= がぶ飲み
+
+Tinkerer
+= 修理屋
+
+Target Shooter
+= 名射手
+
+Illiterate
+= 無教育者
+
+Inconspicuous
+= 目立たない
+
+Inventive
+= ひらめき
+
+Iron Gut
+= 鉄の胃腸
+
+Restless Sleeper
+= 浅い眠り
+
+Runner
+= ランナー
+
+Keen Hearing
+= 鋭い聴覚
+
+Light Eater
+= 小食家
+
+Low Thirst
+= 渇き知らず
+
+Mason
+= 石工
+
+Vehicle Knowledge
+= 車両愛好家
+
+Wakeful
+= 短眠
+
+Sleepyhead
+= 寝ぼすけ
+
+Night Owl
+= 夜更かし
+
+Cat's Eyes
+= 猫目
+
+Nutritionist
+= 栄養士
+
+Very High Weight
+= 肥満
+
+Organized
+= 几帳面
+
+Outdoorsy
+= 野外活動愛好家
+
+Out of Shape
+= 不調気味
+
+High Weight
+= 太り過ぎ
+
+Reluctant Fighter
+= 平和主義者
+
+Prone to Illness
+= 病気がち
+
+Resilient
+= 快活
+
+Former Scout
+= 元スカウト
+
+Short Sighted
+= 近眼
+
+Slow Healer
+= 持病持ち
+
+Slow Reader
+= 遅読家
+
+Slow Learner
+= 愚者
+
+Smoker
+= 愛煙家
+
+Speed Demon
+= スピード狂
+
+Stout
+= 丈夫
+
+Strong
+= 強靭
+
+Sunday Driver
+= サンデードライバー
+
+Thick-skinned
+= 厚い皮膚
+
+Thin-skinned
+= 薄い皮膚
+
+Low Weight
+= 体重不足
+
+Unfit
+= 不調
+
+Very Low Weight
+= 痩せ過ぎ
+
+Puny
+= 弱々しい
+
+Weak Stomach
+= 胃弱
+
+Slow Metabolism
+= 低代謝
+
+Fast Metabolism
+= 高代謝
+
+Whittler
+= 木彫り師
+
+Bushcrafter
+= ブッシュクラフター
+
+Bite time
+= 咬傷の残り時間
+
+Bitten
+= 咬傷
+
+Bleeding
+= 出血
+
+Bleeding time
+= 出血の残り時間
+
+Burn
+= やけど
+
+Can't be combined with: {0}
+= 同時に持てない特性: {0}
+
+Cut time
+= 切り傷の残り時間
+
+Deep wound
+= 深い傷
+
+Deep wound time
+= 深い傷の残り時間
+
+Fracture
+= 骨折
+
+From the job, weight or mods: {0}
+= 職業、体重、MODによる特性: {0}
+
+Positive traits
+= 有利な特性
+
+Negative traits
+= 不利な特性
+
+No wounds.
+= 傷はありません。
+
+Scratch time
+= ひっかき傷の残り時間
+
+Scratched
+= ひっかき傷
+
+Stitch time
+= 縫合の残り時間
+
+Stitched
+= 縫合済み
+
+This character's traits can't be changed: the save is from an older version of the game.
+= このキャラクターの特性は変更できません。古いバージョンのセーブです。
+
+Wounds
+= 傷
+
+False infection
+= 偽の感染
+
+Broken glass
+= ガラス片
+
 # src/game_ui/astroneer.rs
 
 Full stacks
@@ -32125,9 +32532,6 @@ Game screen: level, experience, health, stamina and lives, karma, the day and wo
 Game screen: the campaign's money, levels passed, reputation with each faction, and the hired crew's experience, talent points, salary and skills. The .save file (a gzip bundle of the submarine and the game session) is opened and packed again with the submarine kept as it was. Checked on public saves
 = ゲーム画面：キャンペーンの所持金、クリアしたレベル数、各勢力との評判、雇った乗組員の経験値、タレントポイント、給料、スキル。.save ファイル（潜水艦とゲームセッションをまとめた gzip）を開き、潜水艦をそのままにして再び梱包します。公開セーブで確認済みで
 
-Body health (100 is unhurt)
-= 体の各部位の体力(100が無傷)
-
 Boredom
 = 退屈
 
@@ -32167,9 +32571,6 @@ Lower torso
 Neck
 = 首
 
-Needs (0 is best, 1 is worst; morale, sanity and endurance the other way round)
-= 欲求(0が最良、1が最悪。士気・正気・持久力は逆)
-
 Pain
 = 痛み
 
@@ -32194,9 +32595,6 @@ Right upper leg
 Sickness
 = 病気
 
-Skills (the game needs 75, 225, 525, 1275, 2775, 5775, 10275, 16275, 23775, 32775 experience for levels 1 to 10; Strength and Fitness need more)
-= スキル(レベル1〜10には経験値75、225、525、1275、2775、5775、10275、16275、23775、32775が必要。筋力とフィットネスはさらに必要)
-
 Survivor kills
 = 生存者の撃破数
 
@@ -32220,9 +32618,6 @@ Zombie infection
 
 Zombie kills
 = ゾンビ撃破数
-
-players.db from Zomboid\\Saves\\<mode>\\<save name> (the save's folder). Every character's hours survived, kills, weight and death flag, their needs and conditions, the health of each body part, and every skill's level and experience. Close the game first. To bring a dead character back, untick Dead and raise the body parts' health.
-= Zomboid\Saves\<モード>\<セーブ名> にある players.db(そのセーブのフォルダ)。各キャラクターの生存時間、撃破数、体重、死亡の有無、欲求と状態、体の各部位の体力、各スキルのレベルと経験値。先にゲームを終了してください。死亡したキャラクターを戻すには「死亡」のチェックを外し、各部位の体力を上げます。
 
 # data/games: Epic Battle Fantasy 5, Road 96
 
