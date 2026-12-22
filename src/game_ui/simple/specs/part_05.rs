@@ -1065,9 +1065,9 @@ pub(super) const PC_BUILDING_SIM: Spec = Spec {
     accent: (60, 150, 220),
     kind: Some(".NET BinaryFormatter stream"),
     markers: &["/0/m_cash", "/0/m_kudos"],
-    subtitle: "A save from Documents\\PCBS (save1.binary … or auto.binary; .NET BinaryFormatter, read and written in place). Cash, kudos and hard mode. Close the game first.",
-    tiles: &[("Cash", "/0/m_cash"), ("Kudos", "/0/m_kudos")],
-    sections: &[Section { title: "Career", rows: &[("Cash", "/0/m_cash"), ("Kudos", "/0/m_kudos"), ("Hard mode", "/0/m_hardMode"), ("Rent", "/0/m_rent"), ("Utility bill", "/0/m_utilityCost")] }],
+    subtitle: "A save from Documents\\PCBS (save1.binary … or auto.binary). Cash, kudos, rent, the utility bill and the state of your parts. Close the game first.",
+    tiles: &[("Cash", "/2/m_cash"), ("Kudos", "/2/m_kudos")],
+    sections: &[Section { title: "Career", rows: &[("Cash", "/2/m_cash"), ("Kudos", "/2/m_kudos"), ("Hard mode", "/0/m_hardMode"), ("Rent", "/2/m_rent"), ("Utility bill", "/2/m_utilityCost")] }],
     lists: &[],
     tables: &[],
 };

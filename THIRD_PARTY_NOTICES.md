@@ -6,6 +6,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 
 | What | By | Licence |
 |---|---|---|
+| [fallout-shelter-save-editor (Fallout Shelter weapon, outfit, junk and recipe ids and names)](https://github.com/dneverson/fallout-shelter-save-editor) | dneverson | MIT |
+| [snowrunner-save-editor (SnowRunner map names and where garages, watchtowers and upgrades are kept)](https://github.com/randombits-dev/snowrunner-save-editor) | Matthew Nienow | MIT |
+| [PCEdit (The Planet Crafter item ids and names)](https://github.com/Valkerran/PCEdit) | Valkerran | GPL-3.0 |
 | [Star Wars: Zero Company Save Editor (where the campaign values, gear, focus points and bonds are kept)](https://github.com/starmast/zero-company-save-editor) | Zero Company Save Editor contributors | MIT |
 | [bloons-td-5-vita (the Bloons TD 5 save checksum and byte shift)](https://github.com/reallootfury/bloons-td-5-vita) | Andy Nguyen | MIT |
 | [LastEpochBuilder (Last Epoch save and item layout notes; item, affix, unique and skill names and passive and skill tree shapes)](https://github.com/weksil/LastEpochBuilder) | Kirill Mamontov | MIT |

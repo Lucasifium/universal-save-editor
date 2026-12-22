@@ -24843,8 +24843,8 @@ Relics handed in
 Builder
 = ビルダー
 
-A save from Documents\\PCBS (save1.binary … or auto.binary; .NET BinaryFormatter, read and written in place). Cash, kudos and hard mode. Close the game first.
-= Documents\PCBS のセーブ(save1.binary … または auto.binary。.NET BinaryFormatter を直接読み書き)。現金、クドス、ハードモード。先にゲームを終了してください。
+A save from Documents\\PCBS (save1.binary … or auto.binary). Cash, kudos, rent, the utility bill and the state of your parts. Close the game first.
+= Documents\PCBS のセーブ(save1.binary … または auto.binary)。現金、クドス、家賃、光熱費、パーツの状態。先にゲームを終了してください。
 
 Kudos
 = クドス

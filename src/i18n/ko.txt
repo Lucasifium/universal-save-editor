@@ -24845,8 +24845,8 @@ Relics handed in
 Builder
 = 건축가
 
-A save from Documents\\PCBS (save1.binary … or auto.binary; .NET BinaryFormatter, read and written in place). Cash, kudos and hard mode. Close the game first.
-= Documents\PCBS의 세이브입니다(save1.binary … 또는 auto.binary, .NET BinaryFormatter, 제자리에서 읽고 기록). 현금, 쿠도스, 하드 모드를 편집합니다. 먼저 게임을 종료하십시오.
+A save from Documents\\PCBS (save1.binary … or auto.binary). Cash, kudos, rent, the utility bill and the state of your parts. Close the game first.
+= Documents\PCBS의 세이브입니다(save1.binary … 또는 auto.binary). 현금, 쿠도스, 임대료, 공과금, 부품 상태를 편집합니다. 먼저 게임을 종료하십시오.
 
 Kudos
 = 쿠도스

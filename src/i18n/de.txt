@@ -24851,8 +24851,8 @@ Relics handed in
 Builder
 = Bauer
 
-A save from Documents\\PCBS (save1.binary … or auto.binary; .NET BinaryFormatter, read and written in place). Cash, kudos and hard mode. Close the game first.
-= Ein Spielstand aus Documents\PCBS (save1.binary … oder auto.binary; .NET BinaryFormatter, direkt gelesen und geschrieben). Bargeld, Kudos und schwerer Modus. Zuerst das Spiel schließen.
+A save from Documents\\PCBS (save1.binary … or auto.binary). Cash, kudos, rent, the utility bill and the state of your parts. Close the game first.
+= Ein Spielstand aus Documents\PCBS (save1.binary … oder auto.binary). Bargeld, Kudos, Miete, Nebenkosten und der Zustand deiner Teile. Zuerst das Spiel schließen.
 
 Kudos
 = Kudos

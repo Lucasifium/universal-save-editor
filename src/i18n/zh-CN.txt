@@ -24849,8 +24849,8 @@ Relics handed in
 Builder
 = 装机师
 
-A save from Documents\\PCBS (save1.binary … or auto.binary; .NET BinaryFormatter, read and written in place). Cash, kudos and hard mode. Close the game first.
-= 来自 Documents\PCBS 的存档(save1.binary … 或 auto.binary;.NET BinaryFormatter,就地读写)。现金、声望点和困难模式。请先关闭游戏。
+A save from Documents\\PCBS (save1.binary … or auto.binary). Cash, kudos, rent, the utility bill and the state of your parts. Close the game first.
+= 来自 Documents\PCBS 的存档（save1.binary … 或 auto.binary）。现金、声望点、租金、水电费和配件状态。请先关闭游戏。
 
 Kudos
 = 声望点

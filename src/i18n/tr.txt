@@ -24845,8 +24845,8 @@ Relics handed in
 Builder
 = İnşaatçı
 
-A save from Documents\\PCBS (save1.binary … or auto.binary; .NET BinaryFormatter, read and written in place). Cash, kudos and hard mode. Close the game first.
-= Documents\PCBS içindeki bir kayıt (save1.binary … veya auto.binary; .NET BinaryFormatter, yerinde okunur ve yazılır). Nakit, kudos ve zor mod. Önce oyunu kapatın.
+A save from Documents\\PCBS (save1.binary … or auto.binary). Cash, kudos, rent, the utility bill and the state of your parts. Close the game first.
+= Documents\PCBS içindeki bir kayıt (save1.binary … veya auto.binary). Nakit, kudos, kira, faturalar ve parçalarının durumu. Önce oyunu kapat.
 
 Kudos
 = Kudos

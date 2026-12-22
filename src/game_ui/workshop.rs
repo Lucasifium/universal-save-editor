@@ -182,20 +182,23 @@ pub fn cars_2018(ui: &mut Ui, cx: &mut GameCtx) {
 }
 
 pub fn pc_building(ui: &mut Ui, cx: &mut GameCtx) {
-    if super::quick_button(ui, tr("Clean and fix every part"), tr("Every part in your PCs and your inventory works again and is free of dust. Customers' broken parts are left for the job.")) {
-        // A customer's PC names its job; what is broken there is the job itself.
-        let mut parts = vec![];
-        for own in ["/0/computersInStorage", "/0/computersOnBenches", "/0/m_inventory"] {
-            if let Some(at) = cx.get(own) {
-                find_parts(at, &mut own.to_string(), &mut parts);
-            }
+    // A customer's PC names its job; what is broken there is the job itself.
+    let mut parts = vec![];
+    for own in ["/1/computersInStorage", "/1/computersOnBenches", "/2/m_inventory"] {
+        if let Some(at) = cx.get(own) {
+            find_parts(at, &mut own.to_string(), &mut parts);
         }
+    }
+    let worn = |p: &String| cx.flag(&format!("{p}/m_broken")) || cx.num(&format!("{p}/m_filth")).is_some_and(|n| n > 0.0);
+    parts.retain(worn);
+    if super::quick_action(ui, tr("Clean and fix every part"), tr("Every part in your PCs and your inventory works again and is free of dust. Customers' broken parts are left for the job."), !parts.is_empty(), tr("There is nothing left to change.")) {
         for p in parts {
-            change(cx, &p, |p, v| match p {
-                "/m_broken" if v == &Value::Bool(true) => Some(false.into()),
-                "/m_filth" if v.as_f64().is_some_and(|n| n > 0.0) => Some(0.0.into()),
-                _ => None,
-            });
+            for (key, mended) in [("m_broken", Value::Bool(false)), ("m_filth", 0.0.into())] {
+                let p = format!("{p}/{key}");
+                if cx.can_edit(&p) && cx.get(&p).is_some_and(|v| *v != mended) {
+                    cx.set(&p, mended);
+                }
+            }
         }
     }
 }

@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Fallout Shelter: weapons, outfits and junk by name, what each dweller wears, crafting recipes, and the boxes waiting to be opened.
+- SnowRunner: a Maps tab to open garages, reveal watchtowers and collect hidden upgrades.
+- The Planet Crafter: every backpack item by name, and blueprints to unlock.
+- Car Mechanic Simulator 2021: repair your cars and parts in one click, set mileage and number plates, and unlock skills and garage upgrades. The 2018 game's upgrades.dat now has a screen too.
+- PC Building Simulator: clean and fix every part you own, and change rent and bills. Changing cash or kudos now reaches the career itself, where before only the number on the load screen changed.
+- House Flipper: every perk.
+- Tavern Master: train staff and guards, fill barrels and crates, and edit the winter and beach taverns.
+- Supermarket Simulator: store name, equipment, unpaid bills and rent.
+- BeamNG.drive: career skills and reputation.
 - Painkiller, Weird West, Lionheart, Dark Sector and Forgive Me Father: new screens.
 - Might and Magic VI and VIII, Little Big Adventure 2, The Sinking City, Terminator: Resistance, Gun and Tony Hawk's American Wasteland: new screens.
 - AMID EVIL, Sacred 2: Fallen Angel and Space Siege: new screens.

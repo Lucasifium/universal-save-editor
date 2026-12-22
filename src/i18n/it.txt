@@ -24845,8 +24845,8 @@ Relics handed in
 Builder
 = Costruttore
 
-A save from Documents\\PCBS (save1.binary … or auto.binary; .NET BinaryFormatter, read and written in place). Cash, kudos and hard mode. Close the game first.
-= Un salvataggio da Documents\PCBS (save1.binary … o auto.binary; .NET BinaryFormatter, letto e scritto sul posto). Contanti, kudos e modalità difficile. Chiudere prima il gioco.
+A save from Documents\\PCBS (save1.binary … or auto.binary). Cash, kudos, rent, the utility bill and the state of your parts. Close the game first.
+= Un salvataggio da Documents\PCBS (save1.binary … o auto.binary). Contanti, kudos, affitto, utenze e stato dei tuoi pezzi. Chiudere prima il gioco.
 
 Kudos
 = Kudos
