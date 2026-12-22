@@ -301,6 +301,7 @@ pub static SPECS: &[Spec] = &[
     DQB2,
     DAYBREAK,
     SKY1ST,
+    AZURE,
     SPT,
     ARKHAM_CITY,
     GRANDIA2,

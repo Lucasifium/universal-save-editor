@@ -33163,9 +33163,6 @@ Kiryu's money, the hostess club's money and his experience. The save has no chec
 Level, experience, gold, attributes, unspent points and skill points; the file's size and checksum are fixed when you save. Gold can be at most 10,000 × level on the character.
 = レベル、経験値、ゴールド、属性、未使用ポイント、スキルポイント。保存時にファイルのサイズとチェックサムが修正されます。ゴールドはキャラクターの 10,000 × レベルまでです。
 
-Mira, DP, medals, Sepith, play time, difficulty, every character's stats and the bonding values. Both checksums are updated when you save.
-= Mira、DP、メダル、セピス、プレイ時間、難易度、全キャラクターのステータス、絆の値。両方のチェックサムは保存時に更新されます。
-
 Money, experience and skill orbs for each of the five playable characters. The save has no checksum; close the game first.
 = 5人のプレイアブルキャラクターそれぞれのお金、経験値、スキルオーブ。セーブにチェックサムはありません。先にゲームを閉じてください。
 
@@ -43166,6 +43163,24 @@ Magic and abilities
 
 Learn all magic
 = 魔法をすべて習得
+
+Game screen: mira, DP, medals, sepith, difficulty, bonds, each character's level, HP, EP, CP and stats, and the bag with every item by name. You can add items you don't have
+= ゲーム画面: ミラ、DP、メダル、セピス、難易度、絆、各キャラクターのレベル、HP、EP、CP、能力値、そしてバッグの全アイテムを名前で表示。持っていないアイテムも追加できます
+
+savedata.dat or NNN_save.bin. The party, bonds, sepith and items.
+= savedata.dat または NNN_save.bin。パーティ、絆、セピス、アイテム。
+
+Detective points (DP)
+= 捜査ポイント (DP)
+
+Arts strength
+= 魔法攻撃力
+
+Arts defence
+= 魔法防御力
+
+Sets the U-Materials, ores, cloths and ingredients you carry to 99, the most the game holds.
+= 所持しているU-マテリアル、鉱石、布、食材を99にします。ゲームの上限です。
 
 SAVE.BIN from AppData\\Local\\FF3_Win32 (the 3D version on PC). It holds the three saves and the quicksave; pick one to edit its gil, party, jobs and items.
 = AppData\Local\FF3_Win32 の SAVE.BIN (PC の 3D 版)。3つのセーブと中断セーブが入っています。1つ選ぶと、ギル、パーティ、ジョブ、アイテムを編集できます。

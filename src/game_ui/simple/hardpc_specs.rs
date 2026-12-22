@@ -247,6 +247,33 @@ pub const SKY1ST: Spec = Spec {
     tables: &[TRAILS_PARTY],
 };
 
+// ------------------------------------------------------------------ Trails to Azure
+
+pub const AZURE: Spec = Spec {
+    name: "Trails to Azure / Ao no Kiseki KAI",
+    tab: "Party",
+    accent: (60, 120, 190),
+    kind: Some(crate::fmt::ao::KIND),
+    markers: &["/Party/Mira", "/Bonding"],
+    subtitle: tx("savedata.dat or NNN_save.bin. The party, bonds, sepith and items."),
+    tiles: &[(tx("Mira"), "/Party/Mira"), (tx("Medals"), "/Party/Medals")],
+    sections: &[Section { title: tx("Party"), rows: &[
+        (tx("Detective points (DP)"), "/Party/Detective points (DP)"), (tx("Difficulty"), "/Party/Difficulty"), (tx("Play time (seconds)"), "/Party/Play time (seconds)"),
+    ] }],
+    lists: &[
+    List { title: tx("Sepith"), path: "/Sepith", shape: Shape::Map, names: &[], max: None },
+    List { title: tx("Bonds"), path: "/Bonding", shape: Shape::Map, names: &[], max: None },
+    ],
+    tables: &[
+    Table { title: tx("Characters"), path: "/Characters", name: &[], cols: &[
+        (tx("Level"), "/Level"), (tx("Experience"), "/Experience"), (tx("HP"), "/HP"), (tx("Max HP"), "/Max HP"), (tx("EP"), "/EP"), (tx("Max EP"), "/Max EP"), (tx("CP"), "/CP"),
+    ], only: &[], names: &[] },
+    Table { title: tx("Stats"), path: "/Characters", name: &[], cols: &[
+        (tx("Strength"), "/Strength"), (tx("Defence"), "/Defence"), (tx("Arts strength"), "/Arts strength"), (tx("Arts defence"), "/Arts defence"),
+    ], only: &[], names: &[] },
+    ],
+};
+
 // ------------------------------------------------------------------ Single Player Tarkov (SPT)
 
 pub const SPT: Spec = Spec {

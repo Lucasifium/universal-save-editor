@@ -191,6 +191,22 @@ mod tests {
         assert!(looks(&binary));
     }
 
+    #[test]
+    fn mini_medals_are_found_in_both_versions() {
+        for n in [0, OLDER] {
+            let mut d = vec![0u8; 0x55C000];
+            d[0x6A9CF] = 5;
+            assert!(parse(&d).unwrap().view.get("Mini medals").is_none(), "nothing tells the version");
+            d[FLAGS - n..][..60].fill(1);
+            d[MEDALS - n] = 5;
+            let mut doc = parse(&d).unwrap();
+            assert_eq!(doc.view["Mini medals"]["Held"], 5);
+            doc.set("/Mini medals/Held", 90.into()).unwrap();
+            d[MEDALS - n] = 90;
+            assert_eq!(doc.to_bytes().unwrap(), d);
+        }
+    }
+
     /// Only what comes out of the game's own `aerC` file is read as its data: other games'
     /// saves of a fitting size (which have a small number at the level's place often enough)
     /// are not.

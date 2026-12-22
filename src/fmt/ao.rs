@@ -7,11 +7,23 @@
 //!
 //! Offsets and the checksum follow the BZH Ao no Kiseki save editor by 424778940z (GPL-3.0),
 //! in the form adapted for these two releases by lmaple0's ao-save-editor (facts only).
+//!
+//! The bag is one list of item numbers and counts in the order they were found, ended by a 0. What a character
+//! wears is not in it.
 
+use super::ao_items::ITEMS;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use aes::cipher::{block_padding::Pkcs7, BlockDecryptMut, BlockEncryptMut, KeyIvInit};
 use sha2::{Digest, Sha256};
+use std::ops::Range;
+use std::sync::Arc;
+
+pub const KIND: &str = "Trails to Azure save";
+/// The highest level and the largest stack in public saves.
+const MAX_LEVEL: i64 = 124;
+pub const STACK: i64 = 99;
+const BAG: Range<usize> = 0xE2C..0x194C;
 
 pub const SIZE: usize = 0x2643C;
 pub const CLE_SIZE: usize = 0x27448;
@@ -144,13 +156,58 @@ const CHARACTERS: [(&str, usize); 11] = [
     ("Garcia", 0x29C),
 ];
 
+/// The items in the bag with their counts, in its order.
+fn bag(d: &[u8]) -> Vec<(u16, u16)> {
+    let two = |w: &[u8]| u16::from_le_bytes([w[0], w[1]]);
+    d[BAG].chunks_exact(4).map(|e| (two(e), two(&e[2..]))).take_while(|e| e.0 != 0).collect()
+}
+
+/// Writes the changed counts: an item set to 0 leaves the list and a new one goes to its end.
+fn put(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
+    let mut held = bag(d);
+    let was = held.len();
+    for (id, n) in chosen {
+        let (Ok(id), Ok(n)) = (id.parse::<u16>(), n.parse::<u16>()) else { return Err("This value is out of range".into()) };
+        match held.iter_mut().find(|e| e.0 == id) {
+            Some(e) => e.1 = n,
+            None => held.push((id, n)),
+        }
+    }
+    held.retain(|e| e.1 > 0 || !chosen.iter().any(|c| c.0.parse() == Ok(e.0)));
+    if held.len() > BAG.len() / 4 {
+        return Err("There is no room left in the bag".into());
+    }
+    // A 0 after the last item ends the list.
+    held.resize((held.len() + 1).max(was).min(BAG.len() / 4), (0, 0));
+    for (e, (id, n)) in d[BAG].chunks_exact_mut(4).zip(held) {
+        e[..2].copy_from_slice(&id.to_le_bytes());
+        e[2..].copy_from_slice(&n.to_le_bytes());
+    }
+    Ok(())
+}
+
+pub fn group(kind: u8) -> &'static str {
+    match kind {
+        b'S' => "Supplies",
+        b'M' => "Upgrade materials",
+        b'I' => "Ingredients",
+        b'F' => "Food and drinks",
+        b'W' => "Weapons",
+        b'A' => "Clothing",
+        b'B' => "Shoes",
+        b'C' => "Accessories",
+        b'Q' => "Quartz",
+        _ => "Fish and bait",
+    }
+}
+
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
         return Err("not a Trails to Azure save".into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["Party", "Mira"], 0x19C2C, Kind::U32, 0, 9_999_999);
-    b.ranged(&["Party", "Diamond points (DP)"], 0x19C1C, Kind::U32, 0, 9_999_999);
+    b.ranged(&["Party", "Detective points (DP)"], 0x19C1C, Kind::U32, 0, 9_999_999);
     b.ranged(&["Party", "Medals"], 0x19C34, Kind::U32, 0, 9_999_999);
     b.named(&["Party", "Difficulty"], 0x1F36D, Kind::U8, &["Normal", "Hard", "Nightmare", "Easy"]);
     b.ranged(&["Party", "Play time (seconds)"], 0x19C84, Kind::U32, 0, u32::MAX as i64);
@@ -158,7 +215,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Sepith", s], 0x19C3C + 4 * i, Kind::U32, 0, 9_999);
     }
     for (name, at) in CHARACTERS {
-        b.ranged(&["Characters", name, "Level"], at + 0x08, Kind::U16, 1, 99);
+        b.ranged(&["Characters", name, "Level"], at + 0x08, Kind::U16, 1, MAX_LEVEL);
         b.ranged(&["Characters", name, "Max HP"], at, Kind::U32, 1, 999_999);
         b.ranged(&["Characters", name, "HP"], at + 0x04, Kind::U32, 0, 999_999);
         b.ranged(&["Characters", name, "Max EP"], at + 0x0A, Kind::U16, 0, 9_999);
@@ -172,9 +229,17 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (i, n) in ["Lloyd", "Elie", "Tio", "Randy", "Noel", "Wazy", "Rixia", "Dudley", "Ilia", "Cecile", "Fran", "Sully"].iter().enumerate() {
         b.ranged(&["Bonding", n], 0x1B334 + i, Kind::U8, 0, 255);
     }
-    Ok(b.finish("Trails to Azure save", Checksum::Custom(fix_sums)).with_note(
-        crate::i18n::tx("Mira, DP, medals, Sepith, play time, difficulty, every character's stats and the bonding values. Both checksums are updated when you save."),
-    ))
+    let held = bag(d);
+    let once = |id: u16| held.iter().filter(|e| e.0 == id).count() < 2;
+    for &(id, kind, name) in ITEMS.iter().filter(|x| once(x.0)) {
+        let n = held.iter().find(|e| e.0 == id).map_or(0, |e| e.1);
+        // The game hands out only a few of the ores and cloths for the last weapons, so new ones aren't offered.
+        if n == 0 && (916..=918).contains(&id) {
+            continue;
+        }
+        b.count(&["Items", group(kind), name], n.into(), 0, STACK, id.to_string());
+    }
+    Ok(b.finish_with(KIND, Checksum::Custom(fix_sums), Some(put)))
 }
 
 #[cfg(test)]
@@ -187,6 +252,71 @@ mod tests {
         d[0x94 + 8] = 30;
         fix_sums(&mut d);
         d
+    }
+
+    #[test]
+    fn items_are_counted_added_and_removed() {
+        let mut d = nisa();
+        for (i, (id, n)) in [(500u16, 5u16), (700, 1), (300, 9), (910, 2)].into_iter().enumerate() {
+            d[BAG.start + i * 4..][..2].copy_from_slice(&id.to_le_bytes());
+            d[BAG.start + i * 4 + 2..][..2].copy_from_slice(&n.to_le_bytes());
+        }
+        fix_sums(&mut d);
+        let mut t = parse(&d).unwrap();
+        assert_eq!(t.to_bytes().unwrap(), d);
+        assert_eq!(t.view["Items"]["Supplies"]["Tear Balm"], 5);
+        assert!(t.view["Items"]["Upgrade materials"].get("Divine Cloth").is_none());
+        t.set("/Items/Supplies/Tear Balm", 0.into()).unwrap();
+        t.set("/Items/Upgrade materials/U-Material", 99.into()).unwrap();
+        t.set("/Items/Quartz/Action 3", 4.into()).unwrap();
+        assert!(t.set("/Items/Quartz/Action 3", 100.into()).is_err());
+        let out = t.to_bytes().unwrap();
+        assert!(looks(&out));
+        assert_eq!(bag(&out), [(700, 1), (300, 9), (910, 99), (138, 4)]);
+        assert_eq!(out[BAG.end..SIZE - 8], d[BAG.end..SIZE - 8]);
+        assert_eq!(*parse(&out).unwrap().view, *t.view);
+        t.set("/Items/Quartz/Action 3", 0.into()).unwrap();
+        assert_eq!(bag(&t.to_bytes().unwrap()), [(700, 1), (300, 9), (910, 99)]);
+    }
+
+    #[test]
+    fn a_full_bag_takes_no_new_item() {
+        let mut d = nisa();
+        for (i, e) in d[BAG].chunks_exact_mut(4).enumerate() {
+            e.copy_from_slice(&[(i % 200) as u8, 0x20 + (i / 200) as u8, 1, 0]);
+        }
+        d[BAG.start] = 201;
+        fix_sums(&mut d);
+        let mut t = parse(&d).unwrap();
+        t.set("/Items/Quartz/Action 3", 4.into()).unwrap();
+        assert!(t.to_bytes().is_err());
+    }
+
+    #[test]
+    fn every_item_has_its_own_name() {
+        assert!(ITEMS.is_sorted_by_key(|x| x.0));
+        let mut names: Vec<_> = ITEMS.iter().map(|x| (group(x.1), x.2)).collect();
+        names.sort_unstable();
+        names.dedup();
+        assert_eq!(names.len(), ITEMS.len());
+    }
+
+    /// AZURE_SAMPLE = a savedata.dat.
+    #[test]
+    fn public_sample_if_given() {
+        use crate::formats::{decode_with, encode, Content, Options};
+        let Ok(path) = std::env::var("AZURE_SAMPLE") else { return };
+        let mut opened = decode_with(&std::fs::read(path).unwrap(), &Options::default());
+        let Content::Tree(doc) = &mut opened.content else { panic!("not opened") };
+        doc.set("/Party/Mira", 1_234_567.into()).unwrap();
+        doc.set("/Characters/Lloyd/Level", 123.into()).unwrap();
+        doc.set("/Items/Supplies/Tear Balm", 0.into()).unwrap();
+        doc.set("/Items/Supplies/Teara Balm", 98.into()).unwrap();
+        doc.set("/Items/Clothing/Kagemaru Haori", 2.into()).unwrap();
+        let out = encode(&opened.layers, &opened.content).unwrap();
+        if let Ok(to) = std::env::var("AZURE_OUT") {
+            std::fs::write(to, out).unwrap();
+        }
     }
 
     #[test]

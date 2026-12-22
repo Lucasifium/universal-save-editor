@@ -33176,9 +33176,6 @@ Kiryu's money, the hostess club's money and his experience. The save has no chec
 Level, experience, gold, attributes, unspent points and skill points; the file's size and checksum are fixed when you save. Gold can be at most 10,000 × level on the character.
 = Nivel, experiencia, oro, atributos, puntos sin gastar y puntos de habilidad; el tamaño y la suma de comprobación del archivo se corrigen al guardar. El oro puede ser como máximo 10.000 × el nivel del personaje.
 
-Mira, DP, medals, Sepith, play time, difficulty, every character's stats and the bonding values. Both checksums are updated when you save.
-= Mira, DP, medallas, Sepith, tiempo de juego, dificultad, las estadísticas de cada personaje y los valores de vínculo. Ambas sumas de comprobación se actualizan al guardar.
-
 Money, experience and skill orbs for each of the five playable characters. The save has no checksum; close the game first.
 = Dinero, experiencia y orbes de habilidad de cada uno de los cinco personajes jugables. La partida no tiene suma de comprobación; cierra primero el juego.
 
@@ -43177,6 +43174,24 @@ Magic and abilities
 
 Learn all magic
 = Aprender toda la magia
+
+Game screen: mira, DP, medals, sepith, difficulty, bonds, each character's level, HP, EP, CP and stats, and the bag with every item by name. You can add items you don't have
+= Pantalla del juego: mira, DP, medallas, sepith, dificultad, vínculos, el nivel, HP, EP, CP y atributos de cada personaje, y la bolsa con cada objeto por su nombre. Puedes añadir objetos que no tienes
+
+savedata.dat or NNN_save.bin. The party, bonds, sepith and items.
+= savedata.dat o NNN_save.bin. El grupo, los vínculos, los sepith y los objetos.
+
+Detective points (DP)
+= Puntos de detective (DP)
+
+Arts strength
+= Fuerza de artes
+
+Arts defence
+= Defensa de artes
+
+Sets the U-Materials, ores, cloths and ingredients you carry to 99, the most the game holds.
+= Pone en 99 los U-Material, minerales, telas e ingredientes que lleves. Es lo máximo que admite el juego.
 
 SAVE.BIN from AppData\\Local\\FF3_Win32 (the 3D version on PC). It holds the three saves and the quicksave; pick one to edit its gil, party, jobs and items.
 = SAVE.BIN de AppData\Local\FF3_Win32 (la versión 3D de PC). Contiene las tres partidas y el guardado rápido. Elige una para editar sus guiles, su grupo, sus trabajos y sus objetos.

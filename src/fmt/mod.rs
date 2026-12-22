@@ -327,6 +327,7 @@ mod p4g_tables;
 mod p5s;
 mod p5s_tables;
 pub mod ao;
+mod ao_items;
 pub mod p3p;
 mod p3p_tables;
 pub mod ffx2;
