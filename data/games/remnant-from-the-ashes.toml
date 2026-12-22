@@ -1,0 +1,36 @@
+name = "Remnant: From the Ashes"
+tab = "Characters"
+accent = [160, 50, 45]
+kind = "Remnant: From the Ashes save"
+markers = ["/Characters"]
+subtitle = '''profile.sav from %LOCALAPPDATA%\Remnant\Saved\SaveGames. With more than one character, each entry starts with whose it is. Close the game first.'''
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [
+    ["Gear level", "/Gear level"],
+    ["Trait rank", "/Trait rank"],
+    ["Trait points left", "/Trait points left"],
+    ["Experience", "/Experience"],
+]
+
+[[lists]]
+title = "Traits"
+path = "/Traits"
+shape = "map"
+
+[[lists]]
+title = "Materials"
+path = "/Materials"
+shape = "map"
+
+[[lists]]
+title = "Consumables"
+path = "/Consumables"
+shape = "map"
+
+[[lists]]
+title = "Gear"
+path = "/Gear"
+shape = "map"

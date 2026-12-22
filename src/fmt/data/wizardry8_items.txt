@@ -1,0 +1,819 @@
+Dagger
+Main Gauche
+Poignard
+Stiletto
+Poison Dagger
+Thieves Dagger
+Tarnished Sword
+Longsword
+Broadsword
+Bastard Sword
+Walriblade
+Enchanted Broadsword
+Saint Bastard
+Bipennis
+Crusader's 2H Axe +1
+Axe of Many Runes
+Blades of Aesir
+Bearded War Axe
+Battle Axe
+Anointed Flail
+Zizka Star
+War Scepter
+Mace
+Morning Star
+Maiden Head
+Diamond Eyes
+Hammer
+Vulcan Hammer
+Short Staff
+Cane of Corpus
+Claymore
+Zweihander
+Dragon Slayer
+Sword of 4 Winds
+Excaliber
+Rapier
+Sword of Hearts
+Estoc De Olivia
+Katana
+No-Dachi
+Bushido Blade
+Muramasa Blade
+Wand of Winds
+Stave of 12 Stars
+Stave of Silence
+Staff Pro Paralysis
+Potion of Dracon Breath
+Potion of Razor Cloak
+Coil of The Serpent
+Wakizashi
+Ninjato
+Enchanted Wakizashi
+War Hammer
+Bec De Corbin
+Flamberge
+Sai
+Nunchaka
+Vorpal Blade
+Blade Cuisinart
+Fang
+Sword of Fire
+The Avenger
+*Light* *Sword*
+Faerie Stick
+Wooden Dowel
+Notched Shaft
+Baselard
+Cutlass
+Winterwand
+Eye for an Eye Potion
+Rod of Sprites
+Ymmu's Paw
+Halberd
+Raven's Bill
+Faust Halberd
+Spear
+Awl Pike
+Mystic Spear
+Spear of Death
+Bo
+Hayai Bo
+Zatoichi Bo
+Quarter Staff
+Monstrance
+Holy Basher
+Rammbus Staff
+Staff of Doom
+Staff of Charming
+Staff of Blessing
+Crux of Crossing
+Bullwhip
+Fauchard
+Naginata
+Longstem Spade
+Cat'o Nine Tails
+Lance
+Maenad's Lance
+Stun Rod
+Shock Rod
+Throwing Knife
+Icicle Stix
+Fire Stix
+Rocket Stix
+Feather Darts
+Poison Dart
+Shuriken
+Death Star
+Thermal Pineapple
+Sparkle Stix
+Cracker Stix
+Short Bow
+Long Bow
+Enchanted Bow
+Light Crossbow
+Heavy Crossbow
+Seige Arbalest
+Sling
+Wrist Rocket
+Great Bow
+Elven Bow
+Cobaltine Powerglove
+Frontier Phaser
+Mystery Ray
+Musket
+Blunder Buss
+Bundle of Arrows
+Bundle of Shrike Arrows
+Bundle of Barbed Arrows
+Bundle of Armor Piercers
+Bundle of Viper Arrows
+Bundle of Mystic Arrows
+Bundle of Peacemakers
+Bullet Stones
+Spike Stones
+Impaling Stones
+Ta-Li Stones
+Medusa Stones
+Bundle of Quarrels
+Bundle of Hunter Quarrels
+Bundle of Lightning Bolts
+Powerpaks
+Musket Balls
+Dragon Kite
+Buckler Shield
+Round Shield
+Shield of Soaring
+*Light* *Shield*
+Heater Shield
+Plate Mail (U)
+Deathmail
+Plate Mail+2 (U)
+Plate Mail+3 (U)
+Ebony Plate (U)
+Leather Cuirass
+Bronze Cuirass
+Flak Vest
+Cloth Shirt
+Suede Doublet
+Quilt Tunic
+Leather Hauberk
+Oliveskin Doublet
+Studded Hauberk
+Jazeraint Tunic
+Chamail Doublet+2
+Flak Jacket
+Robes (U)
+Robes (U) +1
+Robes of Enchant(U)
+Black Gown of Death(U)
+Gossamer Gown (U)
+Fur Halter
+Stud-Cuir Bra+2
+Breast Plate
+Do-Maru (U)
+Tosei-Do (U)
+Hi-Kane-Do (U)
+Tarnished Mail
+Chain Hauberk
+Chain Mail+1 (U)
+Gown(U) of Divinemail
+Ninja Garb (U)
+Plate Mail (L)
+Plate Mail+2 (L)
+Plate Mail+3 (L)
+Ebony Plate (L)
+Leather Greaves
+Bronze Greaves
+Cloth Pants
+Suede Pants
+Leather Legging
+Stud Chausses
+Chamail Pants+2
+Robes (L)
+Robes (L) +1
+Robes of Enchant(L)
+Black Gown of Death(L)
+Gossamer Gown (L)
+Chamois Skirt
+Jazeraint Skirt
+Stud-Cuir Skirt+2
+Do-Maru (L)
+Tosei-Do (L)
+Hi-Kane-Do (L)
+Fur Legging
+Quilt Legging
+Oliveskin Leggings
+Chain Chausses
+Chain Mail+1 (L)
+Gown(L) of Divinemail
+Ninja Garb (L)
+Steel Helm
+Bascinet
+Helm & Coif
+Bascinet & Camail
+Wizard's Cone
+Leather Helm
+Skullcap
+Cap of Wiles
+Faerie Cap
+Beanie
+Feathered Hat
+Phrygian Cap
+Flynn's Cap
+Mitre
+Mitre De Sanct
+Kabuto
+Burgonet Helm
+Mail Coif
+Coif of Divinemail
+Armet
+Ninja Cowl
+Heaume
+Ebony Heaume
+Crusader Helm
+Necromatic Helm
+Steel Gauntlets
+Silver Gloves
+Cuir Gauntlets
+Silken Gloves
+Chamois Gloves
+Mantis Gloves
+Mail Mittens
+Copper Gloves
+Sollerets
+Silver Sollerets
+Magnetic Boots
+Sandals
+Buskins
+Rubber Shoe (1)
+Leather Boots
+Goatfoot Boots
+Mantis Boots
+Chain Hosen
+Tabi Boots
+Amulet of Healing
+Amulet of Spiders
+Amulet of Stillness
+Amulet of Airs
+Canned Elemental
+Amulet of Life
+Granite Potion
+Ring of Stars
+Ring of Sanity
+Ring of Resounding
+Magic Nectar
+Mystic's Ring
+Ring Pro Frost
+Ring Pro Magic
+Ring of Reflextion
+Smelling Salts
+Cameo Locket
+Ankh of Might
+Ankh of Youth
+Ankh of Speed
+Ankh of Dexterity
+Ankh of Sanctity
+Ankh of Life
+Ankh of Death
+Ankh of Healing
+Blackbelt of 5 Flowers
+Garland of Roses
+Silver Cross
+Dust of Dessication
+Cross of Protection
+Valentine Necklace
+Amulet of Asphyxiate
+Amulet Pro Magic
+Amulet of Rainbows
+Golden Medallion
+Emerald Talisman
+Helazoid Pendant
+Scarab Necklace
+Pk Crystal
+Bat Necklace
+Gem of Power
+Vitriolic Warder
+Diamond Ring
+Rock Crystals
+Brimstone Nuggets
+Aromatic Salts
+Manta Roots
+Lion's Claws
+Ju-Ju Stones
+Dragon's Teeth
+Medicine Bag
+Bag of Death
+Boom Bomb
+Skull Bones
+Deadman's Hair
+Stone Pro Airs
+Stone of New Life
+Bracers of Defense
+Filcher's Band
+Death Shroud
+Anointed Cloak
+Cloak of Perception
+Forest Cape
+Pickmeup Potion
+Shadow Cloak
+Midnight Cloak
+Pipes of Doom
+Chromatic Lyre
+Silent Lyre
+Lyre of Cakes
+Poet's Lute
+Lute of Sloth
+Angel's Tongue
+Siren's Wail
+Horn of Prometheus
+Potion of Haste
+Cornu of Demonspawn
+Knock Picks
+Mana Stone
+Helazoid Banner
+Potion of Poison Reduction
+Potion of Light Heal
+Potion of Mod. Heal
+Potion of Hv. Heal
+Potion of Superman
+Potion of Restoration
+Fuzzfas Fizzer
+Potion of Cure Poison
+Cure Paralysis Powder
+Napalm Bomb
+Chief's Swamp Malt
+Potion of Hv. Stamina
+Potion of Mod. Stamina
+Potion of Cure Light Condition
+Potion of Cure Disease
+Holy Water
+Cherry Bomb
+Fire Bomb
+Acid Bomb
+Stink Bomb
+Ice Bomb
+Skeleton Powder
+Death Bomb
+Devil Dust
+Faerie Dust
+Sneeze Powder
+Flash Powder
+Dust of Defection
+Dust of Banishment
+Pandemonium Powder
+Concussion Powder
+Short Gooda Vine
+Short Gooda Vine
+Gooda Vine Rope
+Book of Resting
+Book of Barriers
+Book of Knocks
+Book of Detection
+Book of Haste
+Mandolin of the Magus
+Book of Blessings
+Book of Charming
+Dulcimer of Mending
+Renaissance Lute
+Book of Removal
+Book of Banishing
+Jericho Horn
+Infernal Horn
+Book of Relics
+Frigid Fiddle
+Scroll of Magic Screen
+Scroll of Magic Missiles
+Scroll of Terror
+Arresting Aria
+Scroll of Slow
+Scroll of Knock Knock
+Scroll of Freeze Flesh
+Scroll of Whipping Rocks
+Scroll of Missile Shield
+Scroll of Armorplate
+Scroll of Enchanted Blade
+Scroll of Haste
+Scroll of Fireball
+Strings of Seduction
+Banshee's Howl
+Chaos Drone
+Succubus Song
+Hades Harp
+Scroll of Resurrect
+Scroll of Armormelt
+Scroll of Crush
+Scroll of Insanity
+Scroll of Remove Curse
+Scroll of Rest All
+Scroll of Heal All
+Scroll of Ego Whip
+Bread Rolls
+Golden Apples
+Bunch of Bananas
+Salted Munkmeat
+Moser's Mojo Tea
+
+Milk of Magmanasia
+Dungore's Malt Ale
+Bottle of Old Jake's
+Helm of Insight
+Hunter's Cape
+Key of Serenity
+Fellowship Pass
+Ratt Key
+Zip Gun
+Scroll of Identify
+Book of Traps
+Poseur's Cap
+Scroll of Cure Poison
+Resurrection Powder
+Sprite's Dagger
+Ring of Felix
+Earthshaker Bomb
+Tarnished Brass Key
+Blue Marble
+Zuzu Petals
+Rotten Meat
+Book of Light
+Book of Lesser Cures
+Book of Corrosion
+Book of Healing
+Book of Itching
+Book of Sleep
+Book of Stamina
+Book of Energy
+Book of Frost
+Storage Key
+Book of Terror
+Book of Wounding
+Book of Holding
+Drugged Meat
+Mystery Potion
+Covert Flag
+King's Apartment Key
+Portcullis Key
+Queen's Key
+Constable's Key
+Ornate Metal Rod
+Assassin's Cap
+Queen's Deposit Slip
+Ragged Deposit Slip
+Folded Deposit Slip
+Smudged Deposit Slip
+Red Silk Gown
+Flamethrower
+FlameQuencher Wand
+Burning Spear
+Fuel Tank
+Sacred Tome
+Bonebasher Staff
+Chieftan's Sceptre
+Dead Frog
+Incense
+Hunter's Bow
+Bonecrusher Brew
+Book of Blinding
+Book of Mind Stab
+Book of Breath
+Book of Enchantment
+Book of Angels
+Book of Holy Water
+Book of Insanity
+Book of Missiles
+Book of Razors
+Book of Sound
+Scuba Gear
+Glumph's Identity Tag
+Initiate's Badge
+Renewal Potion
+Instakiller
+Blue Feather
+Tinker's Carryall Bracers
+Ring of the Road
+Aqua Ring
+Brimstone Ring
+Granite Ring
+Ring of Breezes
+Giant Silver Nugget
+Piece of Obsidian
+Locket of Reflection
+Mirror Armor
+Ivory Blade
+Hogar Tusk
+Piece of Coral
+Vampire Chain
+Vampire Bat Wing
+Chain
+Heart of the Sorceress
+Dark Nectar
+Canezou Robe
+Canezou Helm
+Canezou Dagger
+Demonsting
+Demonsbane
+Tattered Note
+Book of Slowness
+Book of Booms
+Book of Webs
+Book of Armorplate
+Book of Chameleons
+Book of Paralysis Cures
+Book of Poison Cures
+Book of Fireballs
+Book of Freezing
+Book of Lures
+Book of Screens
+Book of Mindread
+Book of Fumes
+Book of Burning Thoughts
+Book of the Dark Hound
+Book of Silence
+Book of Rocks
+Book of Acid
+Book of Armormelt
+Book of Crushing
+Book of Disease Cures
+Book of Ego Whip
+Book of Elements
+Book of Retaliation
+Book of Fire
+Book of Ice
+Book of Souls
+Book of Summoning
+Book of Superman
+Book of Fiery Rings
+Book of Whirlwinds
+Book of Insight
+Book of Statues
+Book of Dessication
+Book of Freeze All
+Book of Heal All
+Book of Hexes
+Book of Death
+Book of Psionic Blast
+Book of Purification
+Book of Return
+Book of Sanity
+Book of Portals
+Book of Toxic Cloud
+Rapax Breastplate
+Kunar's Key
+Ring of Life
+Staff of Ash
+Rift Key
+Beckoning Stone
+Piercing Pipes
+Wooden Plank
+Sledgehammer
+Hook and Line
+Helm of Serenity
+Key to Marten's Tomb
+Sea Cave Gate Key
+Bag of Items
+Bela Powder #trynton
+Cape of Stealth
+Skull
+Shiny Metal Ball
+Damaged Black Box
+Astral Dominae
+Destinae Dominus
+Chaos Moliri
+Anna's Keycard
+Antone's Keycard
+He'Li's Keycard
+Snare of Delay
+Soulful Sax
+Viola D'Amore
+Bullroarer
+Wheel Key
+Safe Key
+Horn of Fear
+Thunder Stick
+Wand of Static
+Amulet of Static
+Crude Iron Key
+Black Box
+Spiked Boots
+Potion of Bless
+Potion of Guardian Angel
+Omnigun Mk 1
+Omnigun Mk 2
+Omnigun Mk 3
+Omnigun Mk 4
+Omnigun Mk 5
+Omnigun Mk 6
+Omnigun Mk 7
+Omnigun Mk 8
+Omnigun Mk 9
+Omnigun Mk 10
+Omnigun Mk 11
+Omnigun Mk 12
+Sanctum Key
+Astral Dominae (fake)
+Screg's Key
+Solar Powerpaks
+IUF Level 1 Security Pass
+IUF Level 2 Security Pass
+IUF Level 3 Security Pass
+IUF Level 4 Security Pass
+IUF Level 5 Security Pass
+IUF Level 6 Security Pass
+IUF Top Security Pass
+IUF Top Security Pass (fake)
+T'Rang Arm
+Armory Key
+Rockets
+Rocket Launcher
+Z'Ant Alliance
+Yamir Alliance
+Z'Ant Reciprocal Alliance
+Mook Alliance Offer
+Mook Alliance Acceptance
+Pulse Pick
+T'Rang Tracking Device
+IUF Identity Tags
+Marten ID Tag
+Diamond
+Rattus Note
+Venom Crab Shell
+Spider Silk
+Steelhide Skin
+Venom Sac
+Iron Weed Thorns
+Wasp Wings
+Plumed Serpent Feather
+Piercer Modai Claw
+Cleaver
+Spirit Staff
+Ebon Gem
+Mummy Dust
+Zynaryx Plate
+Steelhide Breastplate
+Featherweight Armor
+Beastslayer
+Ebon Staff
+Giant Picus Egg
+Umpani Flag
+Stone Idol
+Head of Raven Rapax
+Rousing Drums
+Bloodlust
+Necklace of Endurance
+Djinn Eye
+Stun Mace
+Mesh Leggings
+Disruptor Mace
+Diamond Epee
+Oilskin Cloak
+Ring of Protection
+Ale
+Giant Frog's Leg
+NAS-81
+T'Rang-Mook Letter
+Hatchet
+Plague Axe
+The Ripper
+Doublestrike Dagger
+Hand Axe
+Woodsman's Axe
+Dragonhide Cloak
+Doubleshot Crossbow
+Shillelah
+Duct Tape
+Lightning Rod
+Jack in the Box
+Searchlight
+Holograph Projector
+Noisemaker
+Watchdog Alarm
+Lava Lamp
+Forcefield Generator
+X-Ray Scanner
+Invigorator Belt
+Magic Mirror
+VapoRizer
+Demon in the Box
+Regenerating Stone
+Microwave Ray
+Strobe Light
+Electroshocker
+Water Cannon
+NegatAir
+Jackhammer
+Hinged Box
+Doll
+Magnifying Glass
+Large Prism
+Laser Pointer
+Gunpowder
+Port-O-Potty
+Electric Eye
+Loudspeaker
+Glowing Goo
+Orange Goo
+Voltage Amplifier
+Giant Magnet
+Porthole
+Pot with Hinge
+X-ray Chip
+Scanner
+Empty Bottle
+Electrodes
+Magic Polish
+Shiny Chrome Plate
+Demon Doll
+Lazurite Stone
+Ale
+Microwave Chip
+Broken Blaster
+Electric Lamp
+Oscillator
+High Voltage Transformer
+Hose
+Bellows
+Vacuum Pump
+Long Metal Tube
+Chisel
+Pendulum
+PTorch
+Tripleshot Crossbow
+Metal Belt
+Ale
+Ale
+Doubleman Draught
+Tincture of Shadows
+Red and Yellow Wires
+Eau D'Rapax Perfume
+Blue Flower
+Stinger
+Stinger
+Paper reading "7--"
+Paper reading "-4-"
+Paper reading "--0"
+Mindblast Rod
+Brilliant Helm
+Blarneystone Amulet
+Zoo Shed Key
+Pickled Trynnie
+Rapax Mageblade
+Doll's Armor (L)
+Doll's Gloves
+King's Cave Key
+Doom Darts
+Boomerang Shuriken
+Throwing Stiletto
+Bundle of Fear Bolts
+Bundle of Precision Arrows
+Doubleshot Sling
+Flail
+Short Sword
+Flame Staff
+Strong Bow
+The Mauler
+Ariel's Slippers
+Mercucio's Blade
+Puck's Cap
+Prospero's Cloak
+Ring of Beasts
+Giant's Sword
+Trynnie Breastplate
+Serpent's Tooth
+Fey Ring
+Geomancer's Ring
+Aeromancer's Ring
+Pyromancer's Ring
+Hydromancer's Ring
+Enchanted Katana
+Gold Nuggets
+Ring of Regeneration
+Rainbow Shield
+Lithe Buckler
+Shield of Sacrifice
+Philosopher's Shield
+Thieves Buckler
+Greenwood Bow
+Enchanted Longsword
+Enchanted Mace
+Gleaming Sword
+Cutlass of the Damned
+Granite Shield
+Brimstone Shield
+Aqua Shield
+Shield of Winds
+Spiked Spear
+Crab Cakes
+Cloak of Many Colors
+Golden Breastplate
+Winged Boots
+Snakeskin Boots
+Infinity Helm
+Platinum Greaves
+Robes of Rejuvenation
+Ring of Power
+Stockade Key
+Eagle Eye Bow
+Dread Spear
+Caliban's Cuirass
+Oberon's Greaves
+Amulet of Nebdar

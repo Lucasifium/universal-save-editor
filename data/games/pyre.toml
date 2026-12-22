@@ -1,0 +1,31 @@
+name = "Pyre"
+tab = "Team"
+accent = [88, 140, 214]
+kind = "Pyre save"
+markers = ["/Exiles"]
+subtitle = '''ProfileN.sav from Documents\Saved Games\Pyre. Enlightenment stops one short of the next level, which the exile then gains in a rite. Close the game first.'''
+tiles = [
+    ["Wins", "/Nightwings/Wins"],
+    ["Losses", "/Nightwings/Losses"],
+    ["Winning streak", "/Nightwings/Winning streak"],
+    ["Money earned", "/Nightwings/Money earned"],
+    ["Money spent", "/Nightwings/Money spent"],
+]
+
+[[sections]]
+title = "Team"
+rows = [["Sol", "/Nightwings/Sol"]]
+
+[[tables]]
+title = "Exiles"
+path = "/Exiles"
+cols = [
+    ["Level", "/Level"],
+    ["Enlightenment", "/Enlightenment"],
+    ["Mastery points", "/Mastery points"],
+    ["Masteries", "/Masteries"],
+    ["Glory", "/Glory"],
+    ["Quickness", "/Quickness"],
+    ["Presence", "/Presence"],
+    ["Hope", "/Hope"],
+]

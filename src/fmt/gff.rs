@@ -47,7 +47,8 @@ impl<'a> Gff<'a> {
     pub fn open(d: &'a [u8], base: usize, end: usize) -> Option<Self> {
         let end = end.min(d.len());
         let h = d.get(base..base + 56)?;
-        if &h[4..8] != b"V3.2" {
+        // V3.3 is The Witcher's; what is read here is laid out the same.
+        if &h[4..8] != b"V3.2" && &h[4..8] != b"V3.3" {
             return None;
         }
         let pair = |i: usize| -> Option<(usize, usize)> {
@@ -198,6 +199,28 @@ impl<'a> Gff<'a> {
             }
             _ => None,
         }
+    }
+
+    /// The texts of a CExoLocString: (language id, bytes).
+    pub fn texts_of(&self, f: &Field) -> Vec<(u32, &'a [u8])> {
+        let mut out = vec![];
+        if f.ty != 12 {
+            return out;
+        }
+        let count = self.data_at(f, 12).and_then(|at| u32_at(self.d, at + 8)).unwrap_or(0);
+        let mut used = 12usize;
+        for _ in 0..count {
+            let Some(at) = self.data_at(f, used + 8) else { break };
+            let (Some(id), Some(n)) = (u32_at(self.d, at + used), u32_at(self.d, at + used + 4)) else { break };
+            let from = at + used + 8;
+            used = match (n as usize).checked_add(8).and_then(|k| used.checked_add(k)) {
+                Some(u) if self.data_at(f, u).is_some() => u,
+                _ => break,
+            };
+            let Some(text) = self.d.get(from..from + n as usize) else { break };
+            out.push((id, text));
+        }
+        out
     }
 
     pub fn text(&self, s: u32, label: &str) -> Option<String> {

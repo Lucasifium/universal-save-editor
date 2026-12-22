@@ -1,0 +1,27 @@
+name = "Painkiller"
+tab = "Daniel"
+accent = [150, 60, 40]
+kind = "Painkiller save"
+markers = ["/Daniel/Gold"]
+subtitle = '''Save.dat from the numbered folder of a save. Gold, health, armor and ammo. Close the game first.'''
+tiles = [
+    ["Gold", "/Daniel/Gold"],
+    ["Health", "/Daniel/Health"],
+    ["Chapter", "/Daniel/Chapter"],
+    ["Tarot cards", "/Daniel/Tarot cards"],
+]
+
+[[sections]]
+title = "Daniel"
+rows = [
+    ["Gold", "/Daniel/Gold"],
+    ["Health", "/Daniel/Health"],
+    ["Armor", "/Daniel/Armor"],
+    ["Armor type", "/Daniel/Armor type"],
+    ["Weapons", "/Daniel/Weapons"],
+]
+
+[[lists]]
+title = "Ammunition"
+path = "/Ammunition"
+shape = "map"
