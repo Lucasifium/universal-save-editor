@@ -134,7 +134,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     b.inside(d, put);
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first. The save's checksum is rewritten. Money is kept twice (the amount and the figure on screen); both are set.")))
+    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first. Money is kept twice (the amount and the figure on screen); both are set.")))
 }
 
 #[cfg(test)]

@@ -3623,7 +3623,7 @@ pub fn death_stranding1(ui: &mut Ui, cx: &mut GameCtx) {
         });
         ui.weak(tr("Facilities you have found or connected, with the materials stored at each. Connection level runs 0\u{2013}5."));
     });
-    ui.weak(tr("Needs the compression library that many games install (found automatically). The save's MD5 is written again when you save."));
+    ui.weak(tr("Needs the compression library that many games install (found automatically)."));
 }
 
 // ------------------------------------------------------------------ Mass Effect: Andromeda
@@ -3683,7 +3683,7 @@ pub fn andromeda(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("Research data, minerals, salvage and the other stacks in Ryder's inventory, named from the save itself."));
         });
     }
-    ui.weak(tr("A level change is copied to the character's progression too; the load screen keeps showing the old level until the game saves again. Both checksums are written again on save."));
+    ui.weak(tr("A level change is copied to the character's progression too; the load screen keeps showing the old level until the game saves again."));
 }
 
 // ------------------------------------------------------------------ Dragon Age: Inquisition
