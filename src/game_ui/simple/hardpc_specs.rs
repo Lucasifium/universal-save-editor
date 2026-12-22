@@ -1,6 +1,6 @@
 //! Screens for PC games with packed or checksummed formats (see `crate::fmt`).
 
-use super::{List, Section, Shape, Spec, Table};
+use super::{List, Max, Section, Shape, Spec, Table};
 use crate::i18n::tx;
 
 pub const GTASA: Spec = Spec {
@@ -705,4 +705,35 @@ pub const NFSU2: Spec = Spec {
     ],
     lists: &[],
     tables: &[],
+};
+
+// ------------------------------------------------------------------ Triangle Strategy
+
+pub const TRIANGLE: Spec = Spec {
+    name: "Triangle Strategy",
+    tab: "Party",
+    accent: (170, 60, 60),
+    kind: Some(crate::fmt::triangle::KIND),
+    markers: &["/Money", "/Convictions"],
+    subtitle: tx("TRIANGLE_STRATEGY-SaveData_0.sav to SaveData_9.sav from Documents\\My Games\\TRIANGLE_STRATEGY\\Steam, the autosave too. Money, convictions, everyone's level, and what you carry. The other stats follow a new level in the next battle. Accessories can only go up, because some of them may be worn."),
+    tiles: &[(tx("Money"), "/Money"), (tx("Utility conviction"), "/Convictions/Utility"), (tx("Morality conviction"), "/Convictions/Morality"), (tx("Liberty conviction"), "/Convictions/Liberty")],
+    sections: &[
+    Section { title: tx("Convictions"), rows: &[
+        (tx("Utility conviction"), "/Convictions/Utility"), (tx("Morality conviction"), "/Convictions/Morality"), (tx("Liberty conviction"), "/Convictions/Liberty"),
+    ] },
+    ],
+    lists: &[
+    List { title: tx("Battle items"), path: "/Battle items", shape: Shape::Map, names: &[], max: None },
+    List { title: tx("Upgrade materials"), path: "/Upgrade materials", shape: Shape::Map, names: &[], max: Some(Max { ids: &[
+        "Iron", "Quality Iron", "Superior Iron", "Stone", "Quality Stone", "Superior Stone", "Timber", "Quality Timber", "Superior Timber", "Fiber",
+        "Quality Fiber", "Superior Fiber", "Silver", "Leather", "Oak", "Crystal", "Indestructible Stone", "Spider Silk", "Azure Crystal", "Obsidian",
+        "Parchment", "Meteorite Fragment", "Rare Thorn", "Curious Feather", "Lion's Heart", "Eternal Resin", "Electrum", "Sacred Bough", "Diamond",
+        "Jade", "Exotic Flower",
+    ], cap: 99, caps: &[], estimate: false, label: "", about: tx("Sets every upgrade material to 99, the most the game holds, including the ones you don't have yet.") }) },
+    List { title: tx("Medals"), path: "/Medals", shape: Shape::Map, names: &[], max: None },
+    List { title: tx("Accessories"), path: "/Accessories", shape: Shape::Map, names: &[], max: None },
+    ],
+    tables: &[
+    Table { title: tx("Characters"), path: "/Characters", name: &[], cols: &[(tx("Level"), "/Level"), (tx("Experience"), "/Experience")], only: &[], names: &[] },
+    ],
 };

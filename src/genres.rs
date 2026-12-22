@@ -650,6 +650,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Trails to Azure / Ao no Kiseki KAI", "rpg"),
     ("Travellers Rest", "simulation"),
     ("Trials of Mana", "rpg"),
+    ("Triangle Strategy", "strategy"),
     ("TUNIC", "action"),
     ("Tyranny", "rpg"),
     ("Ultimate Fishing Simulator", "simulation"),

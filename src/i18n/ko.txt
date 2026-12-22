@@ -43131,6 +43131,30 @@ Magic and abilities
 Learn all magic
 = 모든 마법 습득
 
+Convictions
+= 신념
+
+Liberty conviction
+= 신념: 자유
+
+Utility conviction
+= 신념: 실리
+
+Morality conviction
+= 신념: 도덕
+
+Game screen: money, the three convictions, the level and experience of everyone in your army, and every battle item, upgrade material, medal and accessory by name, including ones you don't have, with a Max crafting materials button
+= 게임 화면: 돈, 세 가지 신념, 부대원 전원의 레벨과 경험치, 그리고 갖고 있지 않은 것까지 모든 전투 아이템, 강화 재료, 훈장, 액세서리를 이름으로 표시하며 제작 재료 최대 버튼이 있습니다
+
+Sets every upgrade material to 99, the most the game holds, including the ones you don't have yet.
+= 아직 없는 것까지 모든 강화 재료를 게임의 최대치인 99로 설정합니다.
+
+TRIANGLE_STRATEGY-SaveData_0.sav to SaveData_9.sav from Documents\My Games\TRIANGLE_STRATEGY\Steam, the autosave too. Money, convictions, everyone's level, and what you carry. The other stats follow a new level in the next battle. Accessories can only go up, because some of them may be worn.
+= Documents\My Games\TRIANGLE_STRATEGY\Steam의 TRIANGLE_STRATEGY-SaveData_0.sav부터 SaveData_9.sav까지와 자동 저장. 돈, 신념, 모두의 레벨, 소지품. 다른 능력치는 다음 전투에서 새 레벨에 맞춰집니다. 액세서리는 착용 중인 것이 있을 수 있어 늘리기만 할 수 있습니다.
+
+TRIANGLE_STRATEGY-SaveData_0.sav … SaveData_9.sav (AutoSaveData is the autosave)
+= TRIANGLE_STRATEGY-SaveData_0.sav … SaveData_9.sav (AutoSaveData는 자동 저장)
+
 Magic items
 = 마법 아이템
 

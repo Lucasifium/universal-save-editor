@@ -43127,6 +43127,30 @@ Magic and abilities
 Learn all magic
 = Aprender toda la magia
 
+Convictions
+= Convicciones
+
+Liberty conviction
+= Convicción: libertad
+
+Utility conviction
+= Convicción: utilidad
+
+Morality conviction
+= Convicción: moralidad
+
+Game screen: money, the three convictions, the level and experience of everyone in your army, and every battle item, upgrade material, medal and accessory by name, including ones you don't have, with a Max crafting materials button
+= Pantalla del juego: dinero, las tres convicciones, el nivel y la experiencia de todo tu ejército, y cada objeto de batalla, material de mejora, medalla y accesorio por su nombre, incluidos los que no tienes, con un botón para llevar los materiales al máximo
+
+Sets every upgrade material to 99, the most the game holds, including the ones you don't have yet.
+= Pone cada material de mejora en 99, el máximo del juego, incluidos los que aún no tienes.
+
+TRIANGLE_STRATEGY-SaveData_0.sav to SaveData_9.sav from Documents\My Games\TRIANGLE_STRATEGY\Steam, the autosave too. Money, convictions, everyone's level, and what you carry. The other stats follow a new level in the next battle. Accessories can only go up, because some of them may be worn.
+= TRIANGLE_STRATEGY-SaveData_0.sav a SaveData_9.sav de Documents\My Games\TRIANGLE_STRATEGY\Steam, también el autoguardado. Dinero, convicciones, el nivel de todos y lo que llevas. Las demás estadísticas se ajustan al nuevo nivel en la próxima batalla. Los accesorios solo pueden aumentar, porque algunos pueden estar equipados.
+
+TRIANGLE_STRATEGY-SaveData_0.sav … SaveData_9.sav (AutoSaveData is the autosave)
+= TRIANGLE_STRATEGY-SaveData_0.sav … SaveData_9.sav (AutoSaveData es el autoguardado)
+
 Magic items
 = Objetos mágicos
 

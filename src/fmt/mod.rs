@@ -143,6 +143,8 @@ mod xanadu_items;
 pub mod trails;
 pub mod trails_items;
 pub mod trials_of_mana;
+pub mod triangle;
+pub mod triangle_items;
 pub mod dragonage;
 pub mod gff4;
 pub mod greedfall;
@@ -2157,6 +2159,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if samson::looks(d) {
         if let Ok(t) = samson::parse(d) {
+            return Some(t);
+        }
+    }
+    if triangle::looks(d) {
+        if let Ok(t) = triangle::parse(d) {
             return Some(t);
         }
     }

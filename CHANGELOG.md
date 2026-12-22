@@ -23,6 +23,7 @@
 - The Last Remnant: set how many of each item you carry and add consumables, materials, monsters and recipes by name, with a Max crafting materials button.
 - Suikoden I & II HD Remaster: new screens for potch, every fighter's level, stats and runes, and the warehouse, with adding items you don't have. Suikoden II also has gear, carried items and the bag.
 - Trials of Mana: items are shown by name, and you can add ones you don't have.
+- Triangle Strategy: new screen for money, convictions, levels and every item by name, with adding items you don't have.
 
 ## 0.9.16
 

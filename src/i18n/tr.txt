@@ -43126,6 +43126,30 @@ Magic and abilities
 Learn all magic
 = Tüm büyüleri öğren
 
+Convictions
+= İnançlar
+
+Liberty conviction
+= İnanç: özgürlük
+
+Utility conviction
+= İnanç: fayda
+
+Morality conviction
+= İnanç: ahlak
+
+Game screen: money, the three convictions, the level and experience of everyone in your army, and every battle item, upgrade material, medal and accessory by name, including ones you don't have, with a Max crafting materials button
+= Oyun ekranı: para, üç inanç, ordundaki herkesin seviyesi ve deneyimi, sahip olmadıkların dahil her savaş eşyası, geliştirme malzemesi, madalya ve aksesuar adıyla, malzemeleri en üste çıkaran bir düğmeyle
+
+Sets every upgrade material to 99, the most the game holds, including the ones you don't have yet.
+= Henüz sahip olmadıkların dahil her geliştirme malzemesini oyunun en üst sınırı olan 99 yapar.
+
+TRIANGLE_STRATEGY-SaveData_0.sav to SaveData_9.sav from Documents\My Games\TRIANGLE_STRATEGY\Steam, the autosave too. Money, convictions, everyone's level, and what you carry. The other stats follow a new level in the next battle. Accessories can only go up, because some of them may be worn.
+= Documents\My Games\TRIANGLE_STRATEGY\Steam içindeki TRIANGLE_STRATEGY-SaveData_0.sav ile SaveData_9.sav arası ve otomatik kayıt. Para, inançlar, herkesin seviyesi ve taşıdıkların. Diğer özellikler bir sonraki savaşta yeni seviyeye uyar. Aksesuarlar yalnızca artırılabilir, çünkü bazıları takılı olabilir.
+
+TRIANGLE_STRATEGY-SaveData_0.sav … SaveData_9.sav (AutoSaveData is the autosave)
+= TRIANGLE_STRATEGY-SaveData_0.sav … SaveData_9.sav (AutoSaveData otomatik kayıttır)
+
 Magic items
 = Büyülü eşyalar
 

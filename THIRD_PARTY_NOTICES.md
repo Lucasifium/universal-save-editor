@@ -137,6 +137,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Eiyuden-Chronicle-Save-Editor (Eiyuden Chronicle save key and IV; facts only)](https://github.com/TheSparda/Eiyuden-Chronicle-Save-Editor) | TheSparda | facts only (key and layout), credited |
 | [SuikodenSaveDecrypter (Suikoden I & II HD save encryption, ported)](https://github.com/d3xMachina/SuikodenSaveDecrypter) | d3xMachina | MIT |
 | [Types-of-Mania (Trials of Mana item order, limits and effects; facts only)](https://github.com/seiyria/Types-of-Mania) and the item list of the [Mana Wiki](https://mana.fandom.com/wiki/Items_in_Trials_of_Mana) (item names) | seiyria; Mana Wiki contributors | facts only, no code copied, credited |
+| [triangle-strategy-save-editor (Triangle Strategy save layout, item and character names; facts only)](https://github.com/ShaneQi/triangle-strategy-save-editor) | ShaneQi | facts only, no code copied, credited |
 | [suisaveeditor (Suikoden I & II HD Remaster item, rune and character numbers and names)](https://github.com/faospark/suisaveeditor) | faospark | MIT (Copyright (c) 2025 faospark) |
 | [Suikoden-HD-Remaster-Save-Editor (Suikoden I & II HD Remaster item kinds, warehouse layout and limits)](https://github.com/nintendogamer15/Suikoden-HD-Remaster-Save-Editor) | nintendogamer15 and contributors | 0BSD |
 | [suikoden_ref (Suikoden I & II HD Remaster number tables; facts only)](https://github.com/asilverthorn/suikoden_ref) | asilverthorn | facts only, no code copied, credited |

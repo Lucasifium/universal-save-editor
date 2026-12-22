@@ -43120,6 +43120,30 @@ Magic and abilities
 Learn all magic
 = 学会全部魔法
 
+Convictions
+= 信念
+
+Liberty conviction
+= 信念：自由
+
+Utility conviction
+= 信念：实利
+
+Morality conviction
+= 信念：道义
+
+Game screen: money, the three convictions, the level and experience of everyone in your army, and every battle item, upgrade material, medal and accessory by name, including ones you don't have, with a Max crafting materials button
+= 游戏界面：金钱、三种信念、全体部队成员的等级和经验，以及按名称列出的所有战斗道具、强化材料、勋章和饰品（包括你还没有的），并有一键拉满制作材料的按钮
+
+Sets every upgrade material to 99, the most the game holds, including the ones you don't have yet.
+= 将所有强化材料设为游戏上限 99，包括你还没有的。
+
+TRIANGLE_STRATEGY-SaveData_0.sav to SaveData_9.sav from Documents\My Games\TRIANGLE_STRATEGY\Steam, the autosave too. Money, convictions, everyone's level, and what you carry. The other stats follow a new level in the next battle. Accessories can only go up, because some of them may be worn.
+= Documents\My Games\TRIANGLE_STRATEGY\Steam 中的 TRIANGLE_STRATEGY-SaveData_0.sav 到 SaveData_9.sav，以及自动存档。金钱、信念、每个人的等级和携带的物品。其他属性会在下一场战斗中随新等级变化。饰品只能增加，因为有些可能正在佩戴。
+
+TRIANGLE_STRATEGY-SaveData_0.sav … SaveData_9.sav (AutoSaveData is the autosave)
+= TRIANGLE_STRATEGY-SaveData_0.sav … SaveData_9.sav（AutoSaveData 是自动存档）
+
 Magic items
 = 魔法道具
 
