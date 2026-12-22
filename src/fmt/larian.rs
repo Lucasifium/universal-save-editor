@@ -866,7 +866,7 @@ pub(crate) mod tests {
         assert_eq!(t.view.pointer("/Party/Testa/Combat abilities/Warfare"), Some(&json!(4)));
         assert!(t.view.pointer("/Party/Testa/Learn skills/Pyrokinetic/Fireball").is_none());
         let pkg = lspk::read(&out).unwrap();
-        let globals = pkg.file(&out, pkg.find("globals.lsf").unwrap()).unwrap();
+        let globals = lsf::unpack(&pkg.file(&out, pkg.find("globals.lsf").unwrap()).unwrap()).unwrap();
         let l = Lsf::read(&globals).unwrap();
         let m = l.at_path(&["Characters", "CharacterFactory", "Characters", "Character", "SkillManager"])[0];
         let new = l.children_named(m, "Skills").find(|&s| l.string_of(s, "MapKey").as_deref() == Some("Tornado_Air")).unwrap();
