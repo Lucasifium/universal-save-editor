@@ -1,0 +1,19 @@
+name = "Effie"
+tab = "Galand"
+accent = [70, 140, 200]
+kind = "Unreal Engine save (EffieSavegame_C)"
+markers = ["/NumberOfFinalGems", "/CurrentExperience", "/ObjectBitmasks"]
+subtitle = 'EffieGame.sav from AppData\Local\Effie\Saved\SaveGames. Level, experience and powers. Close the game first.'
+tiles = [
+    ["Level", "/PlayerLevel"],
+    ["Experience", "/CurrentExperience"],
+]
+
+[[sections]]
+title = "Powers"
+rows = [
+    ["Shield", "/PlayerState/HasShield_1_25BDAF404C8CDB872276CAA0F2D307AC"],
+    ["Dash", "/PlayerState/Dash_3_D728B703478A56D339CC23A10ED5F2D3"],
+    ["Light charged attack", "/PlayerState/LightChargedAttack_5_BF9E39CD46C61493FA710A849971965A"],
+    ["Heavy charged attack", "/PlayerState/HeavyChargedAttack_7_27AA67DD4EA11D414472B5947334294E"],
+]

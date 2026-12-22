@@ -13,8 +13,8 @@ use md5::{Digest, Md5};
 pub const ES3_DEFAULT_PASSWORD: &str = "password";
 
 /// Passwords of games known to use Easy Save 3 encryption with their own password, as
-/// published by those games' open-source save editors (Phasmophobia, Lethal Company, R.E.P.O.).
-pub const ES3_GAME_PASSWORDS: &[&str] = &["t36gref9u84y7f43g", "lcslime14a5", "Why would you want to cheat?... :o It's no fun. :') :'D"];
+/// published by those games' open-source save editors (Phasmophobia, Lethal Company, R.E.P.O., The Spell Brigade).
+pub const ES3_GAME_PASSWORDS: &[&str] = &["t36gref9u84y7f43g", "lcslime14a5", "Why would you want to cheat?... :o It's no fun. :') :'D", "vhp*UCETJFwjE*8B!EPE"];
 
 fn es3_key(password: &str, iv: &[u8]) -> [u8; 16] {
     let mut key = [0u8; 16];

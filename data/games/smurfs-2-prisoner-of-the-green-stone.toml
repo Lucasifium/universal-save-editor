@@ -1,0 +1,18 @@
+name = "The Smurfs 2: The Prisoner of the Green Stone"
+tab = "Saves"
+accent = [70, 130, 210]
+kind = "Unreal Engine save (SM2SaveGameFlow)"
+markers = ["/FlowSaveSlots/0/PlayerSave/SoftCurrency"]
+subtitle = 'flow.sav from AppData\Local\SM2\Saved\SaveGames. Essence, green crystals and health in every slot. Close the game first.'
+
+[[tables]]
+title = "Slots"
+path = "/FlowSaveSlots"
+name = []
+cols = [
+    ["In use", "/bIsSlotUsed"],
+    ["Essence", "/PlayerSave/SoftCurrency"],
+    ["Green crystals", "/PlayerSave/HardCurrency"],
+    ["Health", "/PlayerSave/HealthPoints"],
+    ["Seconds played", "/Time"],
+]

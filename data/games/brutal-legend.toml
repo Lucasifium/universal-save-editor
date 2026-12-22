@@ -1,0 +1,10 @@
+name = "Brütal Legend"
+tab = "Campaign"
+accent = [200, 70, 40]
+kind = "Brütal Legend save"
+markers = ["/Fire tributes"]
+subtitle = '''auto.sav.sav from %APPDATA%\Doublefine\BrutalLegend\<account>. The fire tributes to spend at the Motor Forge, and the difficulty. Close the game first.'''
+tiles = [
+    ["Fire tributes", "/Fire tributes"],
+    ["Difficulty", "/Difficulty"],
+]

@@ -1,0 +1,30 @@
+name = "Spyro Reignited Trilogy"
+tab = "Lives"
+accent = [150, 80, 200]
+kind = "Unreal Engine save (FalconModuleSaveGame)"
+markers = ["/saveDataMapArray"]
+subtitle = 'FalconSave.106.sav from AppData\Local\Falcon\Saved\SaveGames or Steam\userdata\<account>\996580\remote\Falcon\Saved\SaveGames. The lives in each of the three games. Close the game first.'
+
+[[sections]]
+title = "Spyro the Dragon"
+rows = [
+    ["Lives (slot 1)", "/saveDataMapArray/0/levelObjectMap/Global/objectDataMap/FalconGameState_C_0/saveDataList/=?itemData~1ItemType=EInventoryType::EIT_Life/itemParamList/saveParams/0/paramValue"],
+    ["Lives (slot 2)", "/saveDataMapArray/1/levelObjectMap/Global/objectDataMap/FalconGameState_C_0/saveDataList/=?itemData~1ItemType=EInventoryType::EIT_Life/itemParamList/saveParams/0/paramValue"],
+    ["Lives (slot 3)", "/saveDataMapArray/2/levelObjectMap/Global/objectDataMap/FalconGameState_C_0/saveDataList/=?itemData~1ItemType=EInventoryType::EIT_Life/itemParamList/saveParams/0/paramValue"],
+]
+
+[[sections]]
+title = "Spyro 2: Ripto's Rage!"
+rows = [
+    ["Lives (slot 1)", "/saveDataMapArray/3/levelObjectMap/Global/objectDataMap/FalconGameState_C_0/saveDataList/=?itemData~1ItemType=EInventoryType::EIT_Life/itemParamList/saveParams/0/paramValue"],
+    ["Lives (slot 2)", "/saveDataMapArray/4/levelObjectMap/Global/objectDataMap/FalconGameState_C_0/saveDataList/=?itemData~1ItemType=EInventoryType::EIT_Life/itemParamList/saveParams/0/paramValue"],
+    ["Lives (slot 3)", "/saveDataMapArray/5/levelObjectMap/Global/objectDataMap/FalconGameState_C_0/saveDataList/=?itemData~1ItemType=EInventoryType::EIT_Life/itemParamList/saveParams/0/paramValue"],
+]
+
+[[sections]]
+title = "Spyro: Year of the Dragon"
+rows = [
+    ["Lives (slot 1)", "/saveDataMapArray/6/levelObjectMap/Global/objectDataMap/FalconGameState_C_0/saveDataList/=?itemData~1ItemType=EInventoryType::EIT_Life/itemParamList/saveParams/0/paramValue"],
+    ["Lives (slot 2)", "/saveDataMapArray/7/levelObjectMap/Global/objectDataMap/FalconGameState_C_0/saveDataList/=?itemData~1ItemType=EInventoryType::EIT_Life/itemParamList/saveParams/0/paramValue"],
+    ["Lives (slot 3)", "/saveDataMapArray/8/levelObjectMap/Global/objectDataMap/FalconGameState_C_0/saveDataList/=?itemData~1ItemType=EInventoryType::EIT_Life/itemParamList/saveParams/0/paramValue"],
+]

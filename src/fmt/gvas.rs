@@ -933,6 +933,20 @@ impl<'a> P<'a> {
             m.insert("Asset".into(), Value::String(asset));
             return Ok(Value::Object(m));
         }
+        if matches!(st, "SoftObjectPath" | "SoftClassPath") {
+            // The asset's path (its package and its name apart from UE 5.1 on), then the object
+            // inside it. Shown, not editable: the game loads whatever it names.
+            let mut parts = vec![];
+            while self.pos < end && parts.len() < 3 {
+                parts.push(self.fstring()?);
+            }
+            let within = parts.pop().ok_or("not a path")?;
+            let mut path = parts.join(".");
+            if !within.is_empty() {
+                path = format!("{path}:{within}");
+            }
+            return Ok(Value::String(path));
+        }
         let first = self.leaves.len();
         let mut m = self.props(ptr, sizes, Some(end))?;
         if self.pal && st == pal::CHARACTER_STRUCT {
@@ -2147,6 +2161,30 @@ pub(crate) mod tests {
         v.extend(fs("None"));
         v.extend(0i32.to_le_bytes());
         v
+    }
+
+    #[test]
+    fn a_reference_to_an_asset_reads_as_its_path() {
+        let mut v = b"GVAS".to_vec();
+        v.extend(2i32.to_le_bytes());
+        v.extend(522i32.to_le_bytes());
+        v.extend([4, 0, 27, 0, 2, 0, 1, 2, 3, 4]);
+        v.extend(fs("++UE4+Release-4.27"));
+        v.extend(3i32.to_le_bytes());
+        v.extend(0i32.to_le_bytes());
+        v.extend(fs("/Script/Game.SaveGame"));
+        let mut tag = fs("SoftObjectPath");
+        tag.extend([0u8; 16]);
+        for (name, parts) in [("Old", &["/Game/Coin.Coin", ""][..]), ("New", &["/Game/Coin", "Coin", "Side"])] {
+            let path: Vec<u8> = parts.iter().flat_map(|p| if p.is_empty() { 0i32.to_le_bytes().to_vec() } else { fs(p) }).collect();
+            v.extend(prop(name, "StructProperty", &tag, &path, false));
+        }
+        v.extend(fs("None"));
+        v.extend(0i32.to_le_bytes());
+        let t = parse(&v).unwrap();
+        assert_eq!(t.view["Old"], "/Game/Coin.Coin");
+        assert_eq!(t.view["New"], "/Game/Coin.Coin:Side");
+        assert!(!t.editable.contains_key("/Old"));
     }
 
     /// A long byte array (here 2 MB, as a damaged packed save would leave) is kept as bytes, not

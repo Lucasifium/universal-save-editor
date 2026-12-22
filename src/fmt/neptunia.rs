@@ -1,7 +1,8 @@
-//! Hyperdimension Neptunia Re;Birth1 (`dataNNNN.sav`, 794,136 bytes, beside a `dataNNNN.savslot`
-//! of 884 bytes that keeps the save's MD5). The save is plain data: the credits at 0xF92C and a
-//! table of 0x508-byte character records from 0xF38 (name, experience, level, HP and SP, each
-//! of the last two written twice). The offsets are facts taken from a public save-tools
+//! Hyperdimension Neptunia Re;Birth1, Re;Birth2 and Re;Birth3, and Superdimension Neptune VS Sega
+//! Hard Girls (`dataNNNN.sav`, each game's always of one size, beside a `dataNNNN.savslot` of 884
+//! bytes that keeps the save's MD5). The saves are plain data: the credits at a fixed place and a
+//! table of character records (name, experience, level, HP and SP, and the last two again without
+//! what the equipment adds). The Re;Birth1 offsets are facts taken from a public save-tools
 //! repository; the code here is written for this editor.
 
 use super::fields::{Builder, Checksum, Kind};
@@ -10,48 +11,91 @@ use std::path::{Path, PathBuf};
 
 pub const KIND: &str = "Hyperdimension Neptunia Re;Birth1 save";
 
-const LEN: usize = 794_136;
-const CHARS: usize = 0xF38;
-const STRIDE: usize = 0x508;
-const COUNT: usize = 12;
-const CREDITS: usize = 0xF92C;
+struct Layout {
+    kind: &'static str,
+    len: usize,
+    chars: usize,
+    stride: usize,
+    count: usize,
+    /// Where the credits are and the most of them.
+    credits: Option<(usize, i64)>,
+    /// Places in a record.
+    experience: usize,
+    level: usize,
+    hp: usize,
+    sp: usize,
+    top_level: u16,
+    top_hp: i64,
+    /// Re;Birth1 has shown both copies of HP and SP as one value from the start.
+    one_hp: bool,
+}
 
-fn name_at(d: &[u8], i: usize) -> Option<String> {
-    let raw = d.get(CHARS + i * STRIDE..CHARS + i * STRIDE + 16)?;
+const LAYOUTS: [Layout; 4] = [
+    Layout { kind: KIND, len: 794_136, chars: 0xF38, stride: 0x508, count: 12, credits: Some((0xF92C, 99_999_999)), experience: 0x20, level: 0x26, hp: 0x38, sp: 0x40, top_level: 999, top_hp: 999_999, one_hp: true },
+    Layout { kind: "Hyperdimension Neptunia Re;Birth2 save", len: 831_696, chars: 0xF38, stride: 0x508, count: 32, credits: Some((0xF930, 9_999_999)), experience: 0x20, level: 0x26, hp: 0x38, sp: 0x40, top_level: 999, top_hp: 99_999, one_hp: false },
+    Layout { kind: "Hyperdimension Neptunia Re;Birth3 save", len: 1_012_776, chars: 0xF3C, stride: 0x51C, count: 32, credits: Some((0xF6B0, 99_999_999)), experience: 0x20, level: 0x26, hp: 0x38, sp: 0x40, top_level: 999, top_hp: 99_999, one_hp: false },
+    Layout { kind: "Superdimension Neptune VS Sega Hard Girls save", len: 878_576, chars: 0xFBE, stride: 0x5F8, count: 16, credits: None, experience: 0x22, level: 0x28, hp: 0x3E, sp: 0x46, top_level: 99, top_hp: 99_999, one_hp: false },
+];
+
+fn name_at(d: &[u8], l: &Layout, i: usize) -> Option<String> {
+    let at = l.chars + i * l.stride;
+    let raw = d.get(at..at + 16)?;
     let end = raw.iter().position(|c| *c == 0)?;
-    if end == 0 || !raw[..end].iter().all(|c| c.is_ascii_alphabetic()) || raw[end..].iter().any(|c| *c != 0) {
+    let letters = |c: &u8| c.is_ascii_alphanumeric() || matches!(c, b' ' | b'.' | b'-' | b'\'');
+    if end < 2 || !raw[0].is_ascii_alphanumeric() || !raw[..end].iter().all(letters) || raw[end..].iter().any(|c| *c != 0) {
         return None;
     }
-    Some(String::from_utf8_lossy(&raw[..end]).into_owned())
+    let level = u16_at(d, at + l.level)?;
+    (1..=l.top_level).contains(&level).then(|| String::from_utf8_lossy(&raw[..end]).into_owned())
+}
+
+fn u16_at(d: &[u8], at: usize) -> Option<u16> {
+    Some(u16::from_le_bytes(d.get(at..at + 2)?.try_into().ok()?))
+}
+
+fn u32_at(d: &[u8], at: usize) -> Option<u32> {
+    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
+}
+
+fn layout(d: &[u8]) -> Option<&'static Layout> {
+    let l = LAYOUTS.iter().find(|l| l.len == d.len())?;
+    name_at(d, l, 0)?;
+    let credits = match l.credits {
+        Some((at, most)) => i64::from(u32_at(d, at)?) <= most,
+        None => true,
+    };
+    ((!l.one_hp || d[..2] == [0, 0]) && credits).then_some(l)
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    if d.len() != LEN || d[..2] != [0, 0] || name_at(d, 0).is_none() {
-        return false;
-    }
-    let credits = u32::from_le_bytes(d[CREDITS..CREDITS + 4].try_into().unwrap());
-    let level = u16::from_le_bytes(d[CHARS + 0x26..CHARS + 0x28].try_into().unwrap());
-    credits <= 99_999_999 && (1..=999).contains(&level)
+    layout(d).is_some()
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    if !looks(d) {
-        return Err("not a Hyperdimension Neptunia Re;Birth1 save".into());
-    }
+    let l = layout(d).ok_or("not a Hyperdimension Neptunia save")?;
     let mut b = Builder::new(d);
-    b.ranged(&["Party", "Credits"], CREDITS, Kind::U32, 0, 99_999_999);
-    for i in 0..COUNT {
-        let Some(name) = name_at(d, i) else { continue };
-        let at = CHARS + i * STRIDE;
-        let slot = format!("Slot {} - {}", i + 1, name);
-        b.ranged(&["Characters", &slot, "Level"], at + 0x26, Kind::U16, 1, 999);
-        b.ranged(&["Characters", &slot, "Experience"], at + 0x20, Kind::U32, 0, 2_000_000_000);
-        b.ranged(&["Characters", &slot, "HP"], at + 0x38, Kind::U32, 1, 999_999);
-        b.mirror(&["Characters", &slot, "HP"], at + 0x48);
-        b.ranged(&["Characters", &slot, "SP"], at + 0x40, Kind::U32, 0, 99_999);
-        b.mirror(&["Characters", &slot, "SP"], at + 0x50);
+    if let Some((at, most)) = l.credits {
+        b.ranged(&["Party", "Credits"], at, Kind::U32, 0, most);
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first. The MD5 kept in the .savslot file beside the save is written again for you.")))
+    for i in 0..l.count {
+        let Some(name) = name_at(d, l, i) else {
+            // Re;Birth1 keeps fixed places; in the others the list ends at the first empty record.
+            if l.one_hp { continue } else { break }
+        };
+        let at = l.chars + i * l.stride;
+        let slot = format!("Slot {} - {}", i + 1, name);
+        b.ranged(&["Characters", &slot, "Level"], at + l.level, Kind::U16, 1, l.top_level.into());
+        b.ranged(&["Characters", &slot, "Experience"], at + l.experience, Kind::U32, 0, 2_000_000_000);
+        b.ranged(&["Characters", &slot, "HP"], at + l.hp, Kind::U32, 1, l.top_hp);
+        b.ranged(&["Characters", &slot, "SP"], at + l.sp, Kind::U32, 0, 99_999);
+        if l.one_hp {
+            b.mirror(&["Characters", &slot, "HP"], at + l.hp + 0x10);
+            b.mirror(&["Characters", &slot, "SP"], at + l.sp + 0x10);
+        } else {
+            b.ranged(&["Characters", &slot, "HP without equipment"], at + l.hp + 0x10, Kind::U32, 1, l.top_hp);
+        }
+    }
+    Ok(b.finish(l.kind, Checksum::None).with_note(crate::i18n::tx("Close the game first. The MD5 kept in the .savslot file beside the save is written again for you.")))
 }
 
 /// After `dataNNNN.sav` is written: its MD5 in the `dataNNNN.savslot` beside it (0x18-0x27).
@@ -76,6 +120,11 @@ pub fn companions(path: &Path, bytes: &[u8]) -> Vec<(PathBuf, Vec<u8>)> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    const LEN: usize = LAYOUTS[0].len;
+    const CHARS: usize = LAYOUTS[0].chars;
+    const STRIDE: usize = LAYOUTS[0].stride;
+    const CREDITS: usize = 0xF92C;
 
     fn made() -> Vec<u8> {
         let mut d = vec![0u8; LEN];
@@ -133,5 +182,29 @@ mod tests {
     fn other_files_are_not_taken() {
         assert!(!looks(&vec![0u8; LEN]));
         assert!(!looks(&made()[..1000]));
+    }
+
+    #[test]
+    fn the_other_games_have_their_own_places() {
+        for l in &LAYOUTS[1..] {
+            let mut d = vec![0u8; l.len];
+            for (i, n) in ["Player", "5pb.", "Mega Drive"].iter().enumerate() {
+                let at = l.chars + i * l.stride;
+                d[at..at + n.len()].copy_from_slice(n.as_bytes());
+                d[at + l.level] = 12;
+                d[at + l.experience..at + l.experience + 2].copy_from_slice(&700u16.to_le_bytes());
+                d[at + l.hp..at + l.hp + 2].copy_from_slice(&900u16.to_le_bytes());
+                d[at + l.hp + 0x10..at + l.hp + 0x12].copy_from_slice(&800u16.to_le_bytes());
+            }
+            let mut doc = parse(&d).unwrap();
+            assert_eq!(doc.kind_name, l.kind);
+            assert_eq!(doc.view["Characters"].as_object().unwrap().len(), 3, "{}", l.kind);
+            assert_eq!(doc.view.pointer("/Characters/Slot 2 - 5pb./Experience").unwrap(), 700);
+            doc.set("/Characters/Slot 3 - Mega Drive/HP", 1500.into()).unwrap();
+            let out = doc.to_bytes().unwrap();
+            let at = l.chars + 2 * l.stride + l.hp;
+            assert_eq!((u32_at(&out, at), u32_at(&out, at + 0x10)), (Some(1500), Some(800)));
+            assert!(doc.set("/Characters/Slot 1 - Player/Level", (l.top_level + 1).into()).is_err());
+        }
     }
 }
