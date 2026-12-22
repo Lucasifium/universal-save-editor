@@ -2726,8 +2726,8 @@ Adoption experience
 Adoption rank
 = Rango de adopción
 
-Autosave_Classic.sav from AppData\\Local\\PostalREDUX\\Saved\\SaveGames. Health and the ammo of every weapon. Close the game first.
-= Autosave_Classic.sav de AppData\Local\PostalREDUX\Saved\SaveGames. Salud y la munición de cada arma. Cierra primero el juego.
+Autosave_Classic.sav from AppData\\Local\\PostalREDUX\\Saved\\SaveGames. Health, armor and the ammo of every weapon. Close the game first.
+= Autosave_Classic.sav de AppData\Local\PostalREDUX\Saved\SaveGames. Salud, armadura y la munición de cada arma. Cierra primero el juego.
 
 Badge points
 = Puntos de insignia
@@ -2846,8 +2846,8 @@ Game screen: the bike upgrades of every rider and challenge stars
 Game screen: the day, the time, strength, hunger, hydration, proteins and vegetables
 = Pantalla del juego: el día, la hora, fuerza, hambre, hidratación, proteínas y verduras
 
-Game_0.sav (one file per slot) from AppData\\Local\\MR4\\Saved\\SaveGames. The bike upgrades of every rider and challenge stars. Close the game first.
-= Game_0.sav (un archivo por ranura) de AppData\Local\MR4\Saved\SaveGames. Las mejoras de moto de cada piloto y las estrellas de los desafíos. Cierra primero el juego.
+Game_0.sav (one file per slot) from AppData\\Local\\MR4\\Saved\\SaveGames. The bike upgrades of every rider, challenge stars, skills, tricks and tracks. Close the game first.
+= Game_0.sav (un archivo por ranura) de AppData\Local\MR4\Saved\SaveGames. Las mejoras de moto de cada piloto, las estrellas de los desafíos, habilidades, trucos y pistas. Cierra primero el juego.
 
 Gears
 = Engranajes
@@ -2894,8 +2894,8 @@ PlayerProfile.sav from AppData\\Local\\motogp20\\Saved\\SaveGames. Historic mode
 PlayerProfile.sav from AppData\\Local\\ride3\\Saved\\SaveGames. Credits, experience and events won. Close the game first.
 = PlayerProfile.sav de AppData\Local\ride3\Saved\SaveGames. Créditos, experiencia y eventos ganados. Cierra primero el juego.
 
-PlayerProfile.sav from AppData\\Local\\ride4\\Saved\\SaveGames. Credits and experience. Close the game first.
-= PlayerProfile.sav de AppData\Local\ride4\Saved\SaveGames. Créditos y experiencia. Cierra primero el juego.
+PlayerProfile.sav from AppData\\Local\\ride4\\Saved\\SaveGames. Credits, experience and manufacturer affinity. Close the game first.
+= PlayerProfile.sav de AppData\Local\ride4\Saved\SaveGames. Créditos, experiencia y afinidad con los fabricantes. Cierra primero el juego.
 
 PlayerProfile.sav from AppData\\Local\\supercross2\\Saved\\SaveGames. Credits and prestige. Close the game first.
 = PlayerProfile.sav de AppData\Local\supercross2\Saved\SaveGames. Créditos y prestigio. Cierra primero el juego.
@@ -2945,8 +2945,8 @@ Secret areas
 Shift
 = Turno
 
-SixInchesSave1.sav (one file per slot) from AppData\\Local\\SupralandSIU\\Saved\\SaveGames. Coins, health, sword stats, jumps and totals. Close the game first.
-= SixInchesSave1.sav (un archivo por ranura) de AppData\Local\SupralandSIU\Saved\SaveGames. Monedas, salud, valores de la espada, saltos y totales. Cierra primero el juego.
+SixInchesSave1.sav (one file per slot) from AppData\\Local\\SupralandSIU\\Saved\\SaveGames. Coins, health, sword stats, jumps, abilities and totals. Close the game first.
+= SixInchesSave1.sav (un archivo por ranura) de AppData\Local\SupralandSIU\Saved\SaveGames. Monedas, salud, valores de la espada, saltos, habilidades y totales. Cierra primero el juego.
 
 Speeding tickets
 = Multas por exceso de velocidad
@@ -2969,8 +2969,8 @@ Voodoo dolls
 Weapons picked up
 = Armas recogidas
 
-gamesaveslot_01.sav (one file per slot) from AppData\\Local\\The_Dark_Occult\\Saved\\SaveGames. Talismans, voodoo dolls and crow eyes. Close the game first.
-= gamesaveslot_01.sav (un archivo por ranura) de AppData\Local\The_Dark_Occult\Saved\SaveGames. Talismanes, muñecos vudú y ojos de cuervo. Cierra primero el juego.
+gamesaveslot_01.sav (one file per slot) from AppData\\Local\\The_Dark_Occult\\Saved\\SaveGames. Talismans, voodoo dolls, crow eyes and the flashlight battery. Close the game first.
+= gamesaveslot_01.sav (un archivo por ranura) de AppData\Local\The_Dark_Occult\Saved\SaveGames. Talismanes, muñecos vudú, ojos de cuervo y la batería de la linterna. Cierra primero el juego.
 
 global (one file per profile) from AppData\\LocalLow\\Red Dot Games\\Car Mechanic Simulator 2015\\profile1. Money, experience and totals. Close the game first.
 = global (un archivo por perfil) de AppData\LocalLow\Red Dot Games\Car Mechanic Simulator 2015\profile1. Dinero, experiencia y totales. Cierra primero el juego.
@@ -2978,8 +2978,8 @@ global (one file per profile) from AppData\\LocalLow\\Red Dot Games\\Car Mechani
 profiles2.json from AppData\\Local\\Quadriga Games\\Police Force 2. Score, shift and approval of every profile. Close the game first.
 = profiles2.json de AppData\Local\Quadriga Games\Police Force 2. Puntuación, turno y aprobación de cada perfil. Cierra primero el juego.
 
-saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, strength, hunger, hydration, proteins and vegetables. Close the game first.
-= saveGame1.sav (un archivo por ranura) de <carpeta del juego>\Binaries\Win32. El día, la hora, fuerza, hambre, hidratación, proteínas y verduras. Cierra primero el juego.
+saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, health, strength, hunger, hydration, proteins and vegetables. Close the game first.
+= saveGame1.sav (un archivo por ranura) de <carpeta del juego>\Binaries\Win32. El día, la hora, salud, fuerza, hambre, hidratación, proteínas y verduras. Cierra primero el juego.
 
 savedata.json from AppData\\LocalLow\\Outright Games Ltd\\DC League of Super Pets\\saves. Ability points, ability levels and pet adoption. Close the game first.
 = savedata.json de AppData\LocalLow\Outright Games Ltd\DC League of Super Pets\saves. Puntos de habilidad, niveles de habilidad y adopción de mascotas. Cierra primero el juego.
@@ -3241,8 +3241,8 @@ pfSaveData from AppData\\LocalLow\\titolovesyou\\PIGFACE. Money, parts, kills an
 Game screen: shiny objects, golden spatulas, socks and health
 = Pantalla del juego: objetos brillantes, espátulas doradas, calcetines y salud
 
-Slot1.sav (one file per slot) from AppData\\Local\\Pineapple\\Saved\\SaveGames. Shiny objects, golden spatulas, socks and health. Close the game first.
-= Slot1.sav (un archivo por ranura) de AppData\Local\Pineapple\Saved\SaveGames. Objetos brillantes, espátulas doradas, calcetines y salud. Cierra primero el juego.
+Slot1.sav (one file per slot) from AppData\\Local\\Pineapple\\Saved\\SaveGames. Shiny objects, golden spatulas, socks, health and which worlds are open. Close the game first.
+= Slot1.sav (un archivo por ranura) de AppData\Local\Pineapple\Saved\SaveGames. Objetos brillantes, espátulas doradas, calcetines, salud y los mundos abiertos. Cierra primero el juego.
 
 Game screen: jelly, gold doubloons and maximum health
 = Pantalla del juego: gelatina, doblones de oro y salud máxima
@@ -3277,8 +3277,8 @@ saveslot_<id>.dat (one file per slot) from AppData\\LocalLow\\Breadcrumbs\\Yaga\
 Game screen: carrots, radishes and power cells
 = Pantalla del juego: zanahorias, rábanos y células de energía
 
-Slot 1 - Gold.sav (one file per slot) from AppData\\Local\\MailMole\\Saved\\SaveGames. Carrots, radishes and power cells. Close the game first.
-= Slot 1 - Gold.sav (un archivo por ranura) de AppData\Local\MailMole\Saved\SaveGames. Zanahorias, rábanos y células de energía. Cierra primero el juego.
+Slot 1 - Gold.sav (one file per slot) from AppData\\Local\\MailMole\\Saved\\SaveGames. Carrots, radishes, power cells, the worlds, race times and the outfits you own. Close the game first.
+= Slot 1 - Gold.sav (un archivo por ranura) de AppData\Local\MailMole\Saved\SaveGames. Zanahorias, rábanos, células de energía, mundos, tiempos de carrera y tus atuendos. Cierra primero el juego.
 
 Game screen: lives, campaign score and every statistic
 = Pantalla del juego: vidas, puntuación de campaña y todas las estadísticas
@@ -3528,8 +3528,8 @@ Rounds loaded
 SaveGame.sav from AppData\\LocalLow\\Awesome Games Studio\\Fury Unleashed. Hero level, skill points, skill levels and totals. Close the game first.
 = SaveGame.sav de AppData\LocalLow\Awesome Games Studio\Fury Unleashed. Nivel del héroe, puntos de habilidad, niveles de habilidades y totales. Cierra primero el juego.
 
-SaveGame1_EE.sav (one file per slot) from AppData\\Local\\NoStraightRoads\\Saved\\SaveGames. Fans and Mini-Qwasas. Close the game first.
-= SaveGame1_EE.sav (un archivo por ranura) de AppData\Local\NoStraightRoads\Saved\SaveGames. Fans y Mini-Qwasas. Cierra primero el juego.
+SaveGame1_EE.sav (one file per slot) from AppData\\Local\\NoStraightRoads\\Saved\\SaveGames. Fans, Mini-Qwasas, stickers and high scores. Close the game first.
+= SaveGame1_EE.sav (un archivo por ranura) de AppData\Local\NoStraightRoads\Saved\SaveGames. Fans, Mini-Qwasas, pegatinas y mejores puntuaciones. Cierra primero el juego.
 
 SaveSlotIndex1.sav (one file per slot) from AppData\\Local\\SW3\\Saved\\SaveGames. Health and the ammunition of every weapon. Close the game first.
 = SaveSlotIndex1.sav (un archivo por ranura) de AppData\Local\SW3\Saved\SaveGames. Salud y la munición de cada arma. Cierra primero el juego.
@@ -3576,8 +3576,8 @@ autosave.sav from AppData\\LocalLow\\Antab Studio\\Foreclosed. Upgrade points, l
 profile_1.sav (one file per profile) from AppData\\Local\\DevilsHuntUnreal\\Saved\\SaveGames. Souls and fury. Close the game first.
 = profile_1.sav (un archivo por perfil) de AppData\Local\DevilsHuntUnreal\Saved\SaveGames. Almas y furia. Cierra primero el juego.
 
-save1.json (one file per slot) from AppData\\LocalLow\\SpiffyBit\\Scrapnaut\\Saves. Health, hunger, oxygen and the points to spend. Close the game first.
-= save1.json (un archivo por ranura) de AppData\LocalLow\SpiffyBit\Scrapnaut\Saves. Salud, hambre, oxígeno y los puntos por gastar. Cierra primero el juego.
+save1.json (one file per slot) from AppData\\LocalLow\\SpiffyBit\\Scrapnaut\\Saves. Health, hunger, oxygen, the day and the points to spend. Close the game first.
+= save1.json (un archivo por ranura) de AppData\LocalLow\SpiffyBit\Scrapnaut\Saves. Salud, hambre, oxígeno, el día y los puntos por gastar. Cierra primero el juego.
 
 saveA.sav (one file per slot) from <install folder>\\CastleOnTheCoast\\Saved\\SaveGames. Flower points and the star keys in the bag and found so far. Close the game first.
 = saveA.sav (un archivo por ranura) de <install folder>\CastleOnTheCoast\Saved\SaveGames. Puntos de flores y las llaves estelares de la bolsa y las encontradas hasta ahora. Cierra primero el juego.
@@ -4429,8 +4429,8 @@ Officers and detectives
 Open houses completed
 = Jornadas de puertas abiertas completadas
 
-PROFILE_0 (one file per profile) from AppData\\LocalLow\\PlayWay\\UltimateFishing. Money, level, experience, score and skill points. Rods, reels and bait stay in the Tree. Close the game first.
-= PROFILE_0 (un archivo por perfil) de AppData\LocalLow\PlayWay\UltimateFishing. Dinero, nivel, experiencia, puntuación y puntos de habilidad. Las cañas, los carretes y los cebos se quedan en el Árbol. Cierra primero el juego.
+PROFILE_0 (one file per profile) from AppData\\LocalLow\\PlayWay\\UltimateFishing. Money, level, experience, score, skill points and bait. Rods and reels stay in the Tree. Close the game first.
+= PROFILE_0 (un archivo por perfil) de AppData\LocalLow\PlayWay\UltimateFishing. Dinero, nivel, experiencia, puntuación, puntos de habilidad y cebos. Las cañas y los carretes se quedan en el Árbol. Cierra primero el juego.
 
 Paper Pals
 = Paper Pals
@@ -49786,3 +49786,99 @@ Bosses and T.T.
 
 Game screen: races, silver coins, bosses, trophies and keys of all three slots, plus Drumstick, T.T. and Adventure Two
 = Pantalla del juego: carreras, monedas de plata, jefes, trofeos y llaves de las tres ranuras, además de Drumstick, T.T. y Adventure Two
+
+Worlds
+= Mundos
+
+Tracks
+= Pistas
+
+Crazy
+= Loco
+
+Manufacturer affinity
+= Afinidad con fabricantes
+
+Double speed
+= Doble velocidad
+
+Force Cube
+= Cubo de fuerza
+
+Grapple
+= Gancho
+
+Translocator
+= Translocador
+
+Fire gun
+= Arma de llamas
+
+Electricity gun
+= Arma eléctrica
+
+Crouching
+= Agacharse
+
+Higher jumps
+= Saltos más altos
+
+Chest detector
+= Detector de cofres
+
+Maggots
+= Gusanos blancos
+
+Red worms
+= Lombrices rojas
+
+Wax worms
+= Gusanos de cera
+
+Flies
+= Moscas
+
+Dragonflies
+= Libélulas
+
+Grasshoppers
+= Saltamontes
+
+Bread
+= Pan
+
+Corn
+= Maíz
+
+Peas
+= Guisantes
+
+Cheese
+= Queso
+
+Dough balls
+= Bolas de masa
+
+Semolina balls
+= Bolas de sémola
+
+Artificial eggs
+= Huevas artificiales
+
+Natural eggs
+= Huevas naturales
+
+Cut bait 1
+= Cebo cortado 1
+
+Cut bait 2
+= Cebo cortado 2
+
+Small young fish
+= Pececillos pequeños
+
+Medium young fish
+= Pececillos medianos
+
+Large young fish
+= Pececillos grandes

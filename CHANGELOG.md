@@ -92,6 +92,8 @@
 - Trials of Mana: items are shown by name, and you can add ones you don't have.
 - Final Fantasy VII Remake Intergrade: add weapons you missed, change the level and AP of materia, and see party members by name.
 - Triangle Strategy: new screen for money, convictions, levels and every item by name, with adding items you don't have.
+- More to edit in games added in 0.9.16: worlds, race times and outfits in Mail Mole, stickers and high scores in No Straight Roads, bait in Ultimate Fishing Simulator, worlds in SpongeBob: Battle for Bikini Bottom - Rehydrated, skills, tricks and tracks in Moto Racer 4, and abilities in Supraland Six Inches Under.
+- Undo and Revert now also put back the second copy of a value that some games keep in two places, such as the money in House Flipper.
 
 ## 0.9.16
 
