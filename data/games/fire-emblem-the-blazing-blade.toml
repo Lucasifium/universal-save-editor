@@ -2,34 +2,25 @@ name = "Fire Emblem: The Blazing Blade"
 tab = "Army"
 accent = [60, 100, 190]
 kind = "Fire Emblem: The Blazing Blade save"
-markers = ["/Info/Slots in use"]
-subtitle = '''A GBA emulator's .sav save. Per used slot: the funds and each unit's level, experience, maximum HP and stats. A suspended chapter keeps its own copy of the units: restart the chapter to see the changes.'''
-tiles = [
-    ["Slots in use", "/Info/Slots in use"],
-]
+markers = []
+subtitle = '''An emulator's .sav file. Funds, characters, equipment and Merlinus's stock of each slot in use.'''
 
-[[sections]]
-title = "Slot 1"
-rows = [
-    ["Funds", "/Slot 1/Funds"],
-]
-
-[[sections]]
-title = "Slot 2"
-rows = [
-    ["Funds", "/Slot 2/Funds"],
-]
-
-[[sections]]
-title = "Slot 3"
-rows = [
-    ["Funds", "/Slot 3/Funds"],
+[[tables]]
+title = "Save slots"
+path = "/Slots"
+cols = [
+    ["Main character", "/Main character"],
+    ["Chapter", "/Chapter"],
+    ["Difficulty", "/Difficulty"],
+    ["Funds", "/Funds"],
 ]
 
 [[tables]]
-title = "Slot 1 units"
-path = "/Slot 1/Party"
+title = "Characters"
+path = "/Characters"
 cols = [
+    ["Class", "/Class"],
+    ["Status", "/Status"],
     ["Level", "/Level"],
     ["Experience", "/Experience"],
     ["Max HP", "/Max HP"],
@@ -42,31 +33,39 @@ cols = [
 ]
 
 [[tables]]
-title = "Slot 2 units"
-path = "/Slot 2/Party"
+title = "Weapon experience"
+path = "/Weapon experience"
 cols = [
-    ["Level", "/Level"],
-    ["Experience", "/Experience"],
-    ["Max HP", "/Max HP"],
-    ["Strength / Magic", "/Strength / Magic"],
-    ["Skill", "/Skill"],
-    ["Speed", "/Speed"],
-    ["Luck", "/Luck"],
-    ["Defense", "/Defense"],
-    ["Resistance", "/Resistance"],
+    ["Sword", "/Sword"],
+    ["Lance", "/Lance"],
+    ["Axe", "/Axe"],
+    ["Bow", "/Bow"],
+    ["Staff", "/Staff"],
+    ["Anima", "/Anima"],
+    ["Light", "/Light"],
+    ["Dark", "/Dark"],
 ]
 
 [[tables]]
-title = "Slot 3 units"
-path = "/Slot 3/Party"
+title = "Equipment"
+path = "/Equipment"
 cols = [
-    ["Level", "/Level"],
-    ["Experience", "/Experience"],
-    ["Max HP", "/Max HP"],
-    ["Strength / Magic", "/Strength / Magic"],
-    ["Skill", "/Skill"],
-    ["Speed", "/Speed"],
-    ["Luck", "/Luck"],
-    ["Defense", "/Defense"],
-    ["Resistance", "/Resistance"],
+    ["Item 1", "/Item 1"],
+    ["Item 1 uses", "/Item 1 uses"],
+    ["Item 2", "/Item 2"],
+    ["Item 2 uses", "/Item 2 uses"],
+    ["Item 3", "/Item 3"],
+    ["Item 3 uses", "/Item 3 uses"],
+    ["Item 4", "/Item 4"],
+    ["Item 4 uses", "/Item 4 uses"],
+    ["Item 5", "/Item 5"],
+    ["Item 5 uses", "/Item 5 uses"],
+]
+
+[[tables]]
+title = "Merlinus's stock"
+path = "/Merlinus"
+cols = [
+    ["Item", "/Item"],
+    ["Uses", "/Uses"],
 ]

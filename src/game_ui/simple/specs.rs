@@ -9,6 +9,8 @@ use super::retro_specs::*;
 use super::n64_specs::*;
 use super::Spec;
 
+mod castlevania;
+mod classics;
 mod part_01;
 mod part_02;
 mod part_03;
@@ -17,6 +19,9 @@ mod part_05;
 mod part_06;
 mod part_07;
 mod part_08;
+mod shining_force;
+use self::castlevania::*;
+use self::classics::*;
 use self::part_01::*;
 use self::part_02::*;
 use self::part_03::*;
@@ -25,6 +30,7 @@ use self::part_05::*;
 use self::part_06::*;
 use self::part_07::*;
 use self::part_08::*;
+use self::shining_force::*;
 
 pub static SPECS: &[Spec] = &[
     OPENXCOM,
@@ -156,7 +162,45 @@ pub static SPECS: &[Spec] = &[
     XC3,
     ACNH_ISLAND,
     ACNH_RESIDENT,
+    FE9,
+    P3_PS2,
     FE_ENGAGE,
+    SMO,
+    MDREAD,
+    SMBW,
+    MHGU,
+    LINKS_AWAKENING,
+    DKC,
+    DKC2,
+    DKC3,
+    WARIO1,
+    WARIO2,
+    WARIO3,
+    WARIO4,
+    SONIC1,
+    SONIC2,
+    SONIC3,
+    KIRBY,
+    SKIES,
+    RE0,
+    BRAWL,
+    PARTY1,
+    PARTY2,
+    PTCG,
+    DKR,
+    COTM,
+    HOD,
+    AOS,
+    DOS,
+    POR,
+    OOE,
+    ADVANCE,
+    SHINING_FORCE,
+    DOMINUS,
+    MK8D,
+    DKCTF,
+    KIRBY_LAND,
+    KIRBY_ALLIES,
     MLDT,
     SMASH,
     MK7,
