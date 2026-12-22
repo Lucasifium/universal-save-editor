@@ -20,6 +20,7 @@ pub mod messenger_ids;
 pub mod monster_train_ids;
 pub mod hellpoint_ids;
 pub mod minecraft_dungeons_2_ids;
+pub mod minecraft_dungeons_ids;
 pub mod momodora_ids;
 pub mod wizard_ids;
 pub mod dave_ids;
@@ -1064,6 +1065,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     }
     if s.name == "Momodora: Reverie Under the Moonlight" {
         super::momodora::show(ui, cx);
+    }
+    if s.name == "Minecraft Dungeons" {
+        super::minecraft_dungeons::show(ui, cx);
     }
     if s.name == "Minecraft Dungeons II" {
         super::minecraft_dungeons_2::show(ui, cx);

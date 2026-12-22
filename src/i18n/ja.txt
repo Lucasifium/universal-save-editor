@@ -802,6 +802,20 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 選んで保存すると、ルナイスが持った状態になります。まだ持っていないものだけが並び、スペルと指輪は先にそのオーブが必要です。アイテムと装備は1個から始まります。キーカードと物語のアイテムは含まれません。
 
+# src/game_ui/minecraft_dungeons.rs
+
+Gilded with
+= 金装飾
+
+New gear is as strong as the best item you carry. Set its rarity, power and enchantments under Items.
+= 新しい装備の強さは、持っている中で一番強いアイテムと同じです。レア度、パワー、エンチャントは「アイテム」で設定できます。
+
+A hero's save (Players\\Active\\*.dat). Level, emeralds, and everything you wear and carry by name with its rarity, power and enchantments, plus items to add. Close the game first.
+= ヒーローのセーブ（Players\Active\*.dat）。レベル、エメラルド、装備中と所持中のすべてを名前、レア度、パワー、エンチャント付きで表示し、アイテムも追加できます。先にゲームを終了してください。
+
+Game screen: level, emeralds, gold and Eyes of Ender, the gear you wear, and every weapon, armor and artifact by name, with rarity, power, enchantments and gilding to change and items to add
+= ゲーム画面：レベル、エメラルド、ゴールド、エンダーアイ、装備中のギア、すべての武器、防具、アーティファクトを名前で表示し、レア度、パワー、エンチャント、金装飾の変更とアイテムの追加ができます
+
 # src/game_ui/minecraft_dungeons_2.rs
 
 Enchantment
@@ -17156,9 +17170,6 @@ A character file from Saved Games\\wolcen\\savegames\\characters (plain JSON). G
 
 A checkpoint .sav from Documents\\Alpha Protocol\\Checkpoints. Money, experience, skill points, skill ranks, ammunition and gadgets.
 = Documents\Alpha Protocol\Checkpointsにあるチェックポイントの.sav。お金、経験値、スキルポイント、スキルランク、弾薬、ガジェット。
-
-A hero's save (Players\\Active\\*.dat), decrypted; items and enchantments are in the Tree
-= ヒーローのセーブ（Players\Active\*.dat）、復号済み。アイテムとエンチャントはツリーにあります
 
 A profile XML from Steam\\userdata\\<account>\\632360\\remote\\UserProfiles. Lunar coins and the profile's totals. Unlocked achievements, discovered items and the logbook are space-separated lists in the Tree; the per-stat table is under UserProfile > stats.
 = Steam\userdata\<account>\632360\remote\UserProfilesにあるプロフィールXML。月のコインとプロフィールの合計値。解除済みの実績、発見したアイテム、航海日誌はツリー内のスペース区切りのリストで、統計ごとの表はUserProfile > statsにあります。

@@ -266,7 +266,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [minecraft-data (Minecraft item ids, stack sizes, durability and enchantments of Java and Bedrock Edition)](https://github.com/PrismarineJS/minecraft-data) | PrismarineJS contributors | MIT |
 | [mcmeta (item, enchantment and version lists from Minecraft's own data generator; facts, no code)](https://github.com/misode/mcmeta) | misode | MIT |
 | [Geyser (Bedrock Edition enchantment numbers; facts, no code)](https://github.com/GeyserMC/Geyser) | GeyserMC contributors | MIT |
-| [MCDSaveEdit and DungeonTools (Minecraft Dungeons save key, header and JSON field names; facts only)](https://github.com/CutFlame/MCDSaveEdit) | CutFlame | MIT (MCDSaveEdit); AGPL-3.0 (DungeonTools), facts only |
+| [MCDSaveEdit and DungeonTools (Minecraft Dungeons save key, header, JSON field names, enchantment lists and level and power formulas; facts only)](https://github.com/CutFlame/MCDSaveEdit) | CutFlame | MIT (MCDSaveEdit); AGPL-3.0 (DungeonTools), facts only |
+| [MCD-StorageChest (Minecraft Dungeons item ids)](https://github.com/CarJem/MCD-StorageChest) | Michael Holt | MIT |
+| [Minecraft-Dungeons-Apworld (Minecraft Dungeons item kinds and enchantment names)](https://github.com/BarbeucTheCat/Minecraft-Dungeons-Apworld) | BarbeucTheCat | MIT |
 | [mcd2-save-editor (Minecraft Dungeons II item, effect and enchantment ids, names and strengths, talisman levels, caps and save layout)](https://github.com/IshiakiZ/mcd2-save-editor) | Ishiaki | MIT |
 | [stoneshard-save-editor (Stoneshard save layout, MD5 salt and character fields; facts only)](https://github.com/denbkh/stoneshard-save-editor) | denbkh | Apache-2.0 |
 | [lib.remnant2.saves (Remnant 2 save header, chunks and CRC-32; facts, no code)](https://github.com/AndrewSav/lib.remnant2.saves) | Andrew Savinykh | MIT |

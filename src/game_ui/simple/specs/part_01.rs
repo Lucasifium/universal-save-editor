@@ -1342,7 +1342,7 @@ pub(super) const MCD: Spec = Spec {
     accent: (90, 170, 70),
     kind: None,
     markers: &["/currency", "/playerId", "/xp"],
-    subtitle: "A hero's save (Players\\Active\\*.dat), decrypted; items and enchantments are in the Tree",
+    subtitle: "A hero's save (Players\\Active\\*.dat). Level, emeralds, and everything you wear and carry by name with its rarity, power and enchantments, plus items to add. Close the game first.",
     tiles: &[("Experience", "/xp"), ("Total gear power", "/totalGearPower")],
     sections: &[],
     lists: &[List { title: "Currency", path: "/currency", shape: Shape::Array { id_key: "type", qty_keys: &["count"], empty: &[] }, names: &[("Emerald", "Emeralds"), ("Gold", "Gold"), ("EyeOfEnder", "Eyes of Ender")], max: None }],

@@ -802,6 +802,20 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Hak etwas an und speichere; Lunais hat es ab dann. Aufgeführt ist nur, was dir noch fehlt, und ein Zauber oder Ring braucht zuerst seinen Orb. Gegenstände und Ausrüstung beginnen mit einem Stück. Schlüsselkarten und Storygegenstände fehlen hier.
 
+# src/game_ui/minecraft_dungeons.rs
+
+Gilded with
+= Vergoldet mit
+
+New gear is as strong as the best item you carry. Set its rarity, power and enchantments under Items.
+= Neue Ausrüstung ist so stark wie dein bester Gegenstand. Seltenheit, Kraft und Verzauberungen stellst du unter Gegenstände ein.
+
+A hero's save (Players\\Active\\*.dat). Level, emeralds, and everything you wear and carry by name with its rarity, power and enchantments, plus items to add. Close the game first.
+= Der Spielstand eines Helden (Players\Active\*.dat). Stufe, Smaragde und alles, was du trägst und dabeihast, mit Namen, Seltenheit, Kraft und Verzauberungen, dazu Gegenstände zum Hinzufügen. Schließe zuerst das Spiel.
+
+Game screen: level, emeralds, gold and Eyes of Ender, the gear you wear, and every weapon, armor and artifact by name, with rarity, power, enchantments and gilding to change and items to add
+= Spielseite: Stufe, Smaragde, Gold und Enderaugen, die getragene Ausrüstung und jede Waffe, Rüstung und jedes Artefakt mit Namen; Seltenheit, Kraft, Verzauberungen und Vergoldung lassen sich ändern und Gegenstände hinzufügen
+
 # src/game_ui/minecraft_dungeons_2.rs
 
 Enchantment
@@ -17162,9 +17176,6 @@ A character file from Saved Games\\wolcen\\savegames\\characters (plain JSON). G
 
 A checkpoint .sav from Documents\\Alpha Protocol\\Checkpoints. Money, experience, skill points, skill ranks, ammunition and gadgets.
 = Ein Checkpoint-.sav aus Documents\Alpha Protocol\Checkpoints. Geld, Erfahrung, Fertigkeitspunkte, Fertigkeitsränge, Munition und Gadgets.
-
-A hero's save (Players\\Active\\*.dat), decrypted; items and enchantments are in the Tree
-= Der Spielstand eines Helden (Players\Active\*.dat), entschlüsselt; Gegenstände und Verzauberungen stehen im Baum
 
 A profile XML from Steam\\userdata\\<account>\\632360\\remote\\UserProfiles. Lunar coins and the profile's totals. Unlocked achievements, discovered items and the logbook are space-separated lists in the Tree; the per-stat table is under UserProfile > stats.
 = Eine Profil-XML aus Steam\userdata\<account>\632360\remote\UserProfiles. Mondmünzen und die Gesamtwerte des Profils. Freigeschaltete Erfolge, entdeckte Gegenstände und das Logbuch sind durch Leerzeichen getrennte Listen im Baum; die Tabelle pro Wert steht unter UserProfile > stats.

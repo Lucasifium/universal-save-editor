@@ -802,6 +802,20 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Cochez un élément et enregistrez ; Lunais l'aura dès lors. Seul ce qui vous manque encore est listé, et un sort ou un anneau exige d'abord son orbe. Objets et équipement commencent à un exemplaire. Les cartes d'accès et les objets d'histoire ne sont pas proposés.
 
+# src/game_ui/minecraft_dungeons.rs
+
+Gilded with
+= Doré avec
+
+New gear is as strong as the best item you carry. Set its rarity, power and enchantments under Items.
+= Le nouvel équipement est aussi puissant que votre meilleur objet. Réglez sa rareté, sa puissance et ses enchantements dans Objets.
+
+A hero's save (Players\\Active\\*.dat). Level, emeralds, and everything you wear and carry by name with its rarity, power and enchantments, plus items to add. Close the game first.
+= La sauvegarde d'un héros (Players\Active\*.dat). Niveau, émeraudes et tout ce que vous portez par son nom avec rareté, puissance et enchantements, plus des objets à ajouter. Fermez d'abord le jeu.
+
+Game screen: level, emeralds, gold and Eyes of Ender, the gear you wear, and every weapon, armor and artifact by name, with rarity, power, enchantments and gilding to change and items to add
+= Écran du jeu : niveau, émeraudes, or et yeux de l'Ender, l'équipement porté et chaque arme, armure et artefact par son nom, avec rareté, puissance, enchantements et dorure modifiables et objets à ajouter
+
 # src/game_ui/minecraft_dungeons_2.rs
 
 Enchantment
@@ -17166,9 +17180,6 @@ A character file from Saved Games\\wolcen\\savegames\\characters (plain JSON). G
 
 A checkpoint .sav from Documents\\Alpha Protocol\\Checkpoints. Money, experience, skill points, skill ranks, ammunition and gadgets.
 = Un .sav de point de contrôle depuis Documents\Alpha Protocol\Checkpoints. Argent, expérience, points de compétence, rangs de compétence, munitions et gadgets.
-
-A hero's save (Players\\Active\\*.dat), decrypted; items and enchantments are in the Tree
-= La sauvegarde d'un héros (Players\Active\*.dat), déchiffrée ; les objets et enchantements sont dans l'Arborescence
 
 A profile XML from Steam\\userdata\\<account>\\632360\\remote\\UserProfiles. Lunar coins and the profile's totals. Unlocked achievements, discovered items and the logbook are space-separated lists in the Tree; the per-stat table is under UserProfile > stats.
 = Un XML de profil depuis Steam\userdata\<account>\632360\remote\UserProfiles. Pièces lunaires et totaux du profil. Les succès débloqués, les objets découverts et le journal de bord sont des listes séparées par des espaces dans l'Arborescence ; le tableau par statistique est sous UserProfile > stats.

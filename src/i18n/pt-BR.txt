@@ -802,6 +802,20 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Marque algo e salve; Lunais passa a ter. Só aparece o que você ainda não tem, e um feitiço ou anel precisa antes do seu orbe. Itens e equipamentos começam com um. Cartões de acesso e itens da história ficam de fora.
 
+# src/game_ui/minecraft_dungeons.rs
+
+Gilded with
+= Dourado com
+
+New gear is as strong as the best item you carry. Set its rarity, power and enchantments under Items.
+= O equipamento novo é tão forte quanto o seu melhor item. Ajuste raridade, poder e encantamentos em Itens.
+
+A hero's save (Players\\Active\\*.dat). Level, emeralds, and everything you wear and carry by name with its rarity, power and enchantments, plus items to add. Close the game first.
+= O save de um herói (Players\Active\*.dat). Nível, esmeraldas e tudo o que você veste e carrega pelo nome, com raridade, poder e encantamentos, além de itens para adicionar. Feche o jogo antes.
+
+Game screen: level, emeralds, gold and Eyes of Ender, the gear you wear, and every weapon, armor and artifact by name, with rarity, power, enchantments and gilding to change and items to add
+= Tela do jogo: nível, esmeraldas, ouro e olhos do Ender, o equipamento em uso e cada arma, armadura e artefato pelo nome, com raridade, poder, encantamentos e douração para mudar e itens para adicionar
+
 # src/game_ui/minecraft_dungeons_2.rs
 
 Enchantment
@@ -17179,9 +17193,6 @@ A character file from Saved Games\\wolcen\\savegames\\characters (plain JSON). G
 
 A checkpoint .sav from Documents\\Alpha Protocol\\Checkpoints. Money, experience, skill points, skill ranks, ammunition and gadgets.
 = Um .sav de checkpoint de Documents\Alpha Protocol\Checkpoints. Dinheiro, experiência, pontos de habilidade, ranks de habilidade, munição e gadgets.
-
-A hero's save (Players\\Active\\*.dat), decrypted; items and enchantments are in the Tree
-= O save de um herói (Players\Active\*.dat), descriptografado; itens e encantamentos estão na Árvore
 
 A profile XML from Steam\\userdata\\<account>\\632360\\remote\\UserProfiles. Lunar coins and the profile's totals. Unlocked achievements, discovered items and the logbook are space-separated lists in the Tree; the per-stat table is under UserProfile > stats.
 = Um XML de perfil de Steam\userdata\<account>\632360\remote\UserProfiles. Moedas lunares e os totais do perfil. Conquistas desbloqueadas, itens descobertos e o diário de bordo são listas separadas por espaços na Árvore; a tabela por estatística fica em UserProfile > stats.

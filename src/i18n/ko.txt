@@ -802,6 +802,20 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 체크하고 저장하면 루나이스가 그것을 갖게 됩니다. 아직 없는 것만 표시되며, 주문과 반지는 해당 오브가 먼저 있어야 합니다. 아이템과 장비는 1개로 시작합니다. 키카드와 스토리 아이템은 제외됩니다.
 
+# src/game_ui/minecraft_dungeons.rs
+
+Gilded with
+= 금장식
+
+New gear is as strong as the best item you carry. Set its rarity, power and enchantments under Items.
+= 새 장비의 세기는 가지고 있는 가장 좋은 아이템과 같습니다. 희귀도, 위력, 마법 부여는 아이템에서 정하세요.
+
+A hero's save (Players\\Active\\*.dat). Level, emeralds, and everything you wear and carry by name with its rarity, power and enchantments, plus items to add. Close the game first.
+= 영웅의 세이브(Players\Active\*.dat)입니다. 레벨, 에메랄드, 착용하고 지닌 모든 것을 이름, 희귀도, 위력, 마법 부여와 함께 보여 주며 아이템을 추가할 수 있습니다. 먼저 게임을 닫으세요.
+
+Game screen: level, emeralds, gold and Eyes of Ender, the gear you wear, and every weapon, armor and artifact by name, with rarity, power, enchantments and gilding to change and items to add
+= 게임 화면: 레벨, 에메랄드, 금, 엔더의 눈, 착용한 장비, 모든 무기, 방어구, 유물을 이름으로 표시하며 희귀도, 위력, 마법 부여, 금장식을 바꾸고 아이템을 추가할 수 있습니다
+
 # src/game_ui/minecraft_dungeons_2.rs
 
 Enchantment
@@ -17159,9 +17173,6 @@ A character file from Saved Games\\wolcen\\savegames\\characters (plain JSON). G
 
 A checkpoint .sav from Documents\\Alpha Protocol\\Checkpoints. Money, experience, skill points, skill ranks, ammunition and gadgets.
 = Documents\Alpha Protocol\Checkpoints의 체크포인트 .sav입니다. 돈, 경험치, 스킬 포인트, 스킬 랭크, 탄약, 가젯이 들어 있습니다.
-
-A hero's save (Players\\Active\\*.dat), decrypted; items and enchantments are in the Tree
-= 영웅의 세이브(Players\Active\*.dat)이며 복호화되어 있습니다. 아이템과 인챈트는 트리에 있습니다
 
 A profile XML from Steam\\userdata\\<account>\\632360\\remote\\UserProfiles. Lunar coins and the profile's totals. Unlocked achievements, discovered items and the logbook are space-separated lists in the Tree; the per-stat table is under UserProfile > stats.
 = Steam\userdata\<account>\632360\remote\UserProfiles의 프로필 XML입니다. 달 코인과 프로필 총계가 들어 있습니다. 해금한 업적, 발견한 아이템, 일지는 트리의 공백으로 구분된 목록이며 스탯별 표는 UserProfile > stats 아래에 있습니다.

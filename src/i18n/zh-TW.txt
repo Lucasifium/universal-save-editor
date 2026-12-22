@@ -802,6 +802,20 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 勾選後儲存，露娜伊斯便會擁有它。只列出你還沒有的東西，法術和戒指需要先有對應的法球。物品和裝備從一件開始。門禁卡和劇情物品不在此列。
 
+# src/game_ui/minecraft_dungeons.rs
+
+Gilded with
+= 鍍金附魔
+
+New gear is as strong as the best item you carry. Set its rarity, power and enchantments under Items.
+= 新裝備的強度與你攜帶的最強物品相同。可在「物品」中設定稀有度、力量和附魔。
+
+A hero's save (Players\\Active\\*.dat). Level, emeralds, and everything you wear and carry by name with its rarity, power and enchantments, plus items to add. Close the game first.
+= 英雄存檔（Players\Active\*.dat）。等級、綠寶石，以及你穿戴和攜帶的所有物品的名稱、稀有度、力量和附魔，還可新增物品。請先關閉遊戲。
+
+Game screen: level, emeralds, gold and Eyes of Ender, the gear you wear, and every weapon, armor and artifact by name, with rarity, power, enchantments and gilding to change and items to add
+= 遊戲畫面：等級、綠寶石、金幣和終界之眼、穿戴的裝備，以及按名稱列出的所有武器、護甲和神器，可修改稀有度、力量、附魔和鍍金，也可新增物品
+
 # src/game_ui/minecraft_dungeons_2.rs
 
 Enchantment
@@ -17157,9 +17171,6 @@ A character file from Saved Games\\wolcen\\savegames\\characters (plain JSON). G
 
 A checkpoint .sav from Documents\\Alpha Protocol\\Checkpoints. Money, experience, skill points, skill ranks, ammunition and gadgets.
 = 來自 Documents\Alpha Protocol\Checkpoints 的檢查點 .sav。金錢、經驗、技能點、技能等級、彈藥和小工具。
-
-A hero's save (Players\\Active\\*.dat), decrypted; items and enchantments are in the Tree
-= 英雄存檔（Players\Active\*.dat），已解密；道具和附魔在樹中
 
 A profile XML from Steam\\userdata\\<account>\\632360\\remote\\UserProfiles. Lunar coins and the profile's totals. Unlocked achievements, discovered items and the logbook are space-separated lists in the Tree; the per-stat table is under UserProfile > stats.
 = 來自 Steam\userdata\<account>\632360\remote\UserProfiles 的檔案 XML。月幣和檔案的總計資料。已解鎖的成就、已發現的道具和日誌是樹中以空格分隔的清單；各項統計的表格位於 UserProfile > stats。

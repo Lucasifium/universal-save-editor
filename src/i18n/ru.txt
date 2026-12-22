@@ -802,6 +802,20 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Отметьте что-нибудь и сохраните: с этого момента оно есть у Лунаис. Показано только то, чего у вас ещё нет, а заклинанию или кольцу сначала нужна их сфера. Предметы и снаряжение начинаются с одной штуки. Ключ-карты и сюжетные предметы не показаны.
 
+# src/game_ui/minecraft_dungeons.rs
+
+Gilded with
+= Позолота
+
+New gear is as strong as the best item you carry. Set its rarity, power and enchantments under Items.
+= Новое снаряжение по силе равно лучшему вашему предмету. Редкость, силу и чары можно задать в разделе «Предметы».
+
+A hero's save (Players\\Active\\*.dat). Level, emeralds, and everything you wear and carry by name with its rarity, power and enchantments, plus items to add. Close the game first.
+= Сохранение героя (Players\Active\*.dat). Уровень, изумруды и всё надетое и носимое по названиям с редкостью, силой и чарами, а также предметы для добавления. Сначала закройте игру.
+
+Game screen: level, emeralds, gold and Eyes of Ender, the gear you wear, and every weapon, armor and artifact by name, with rarity, power, enchantments and gilding to change and items to add
+= Экран игры: уровень, изумруды, золото и очи Эндера, надетое снаряжение и всё оружие, броня и артефакты по названиям; можно менять редкость, силу, чары и позолоту и добавлять предметы
+
 # src/game_ui/minecraft_dungeons_2.rs
 
 Enchantment
@@ -17159,9 +17173,6 @@ A character file from Saved Games\\wolcen\\savegames\\characters (plain JSON). G
 
 A checkpoint .sav from Documents\\Alpha Protocol\\Checkpoints. Money, experience, skill points, skill ranks, ammunition and gadgets.
 = Файл контрольной точки .sav из Documents\Alpha Protocol\Checkpoints. Деньги, опыт, очки навыков, ранги навыков, боеприпасы и гаджеты.
-
-A hero's save (Players\\Active\\*.dat), decrypted; items and enchantments are in the Tree
-= Сохранение героя (Players\Active\*.dat), расшифрованное; предметы и зачарования находятся в Дереве
 
 A profile XML from Steam\\userdata\\<account>\\632360\\remote\\UserProfiles. Lunar coins and the profile's totals. Unlocked achievements, discovered items and the logbook are space-separated lists in the Tree; the per-stat table is under UserProfile > stats.
 = Профиль XML из Steam\userdata\<account>\632360\remote\UserProfiles. Лунные монеты и итоги профиля. Открытые достижения, найденные предметы и журнал — списки через пробел в Дереве; таблица статистики находится в UserProfile > stats.

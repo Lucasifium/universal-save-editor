@@ -169,6 +169,7 @@ mod hyper_light;
 mod messenger;
 mod monster_train;
 mod hellpoint;
+mod minecraft_dungeons;
 mod minecraft_dungeons_2;
 mod momodora;
 mod wizard_of_legend;
