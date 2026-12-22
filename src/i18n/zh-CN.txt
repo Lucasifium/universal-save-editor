@@ -747,6 +747,65 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜索驱动器
 
+# src/game_ui/seven_days.rs
+
+7 Days to Die
+= 7 Days to Die
+
+Already done.
+= 已经完成。
+
+Crafting skills
+= 制作技能
+
+Game screen: level and skill points, health, stamina, food and water, attributes, perks, crafting skills and every book, plus the toolbelt and backpack: stack amounts, gear quality and repairs, adding materials, food, medicine and ammo by name, and a Max crafting materials button
+= 游戏界面：等级和技能点、生命、耐力、食物和水、属性、技能专长、制作技能和所有书籍，以及工具腰带和背包：堆叠数量、装备品质与修理、按名称添加材料、食物、药品和弹药，还有制作材料全满按钮
+
+In the game a perk only works as far as its attribute allows, so raise the attribute too.
+= 在游戏中，专长只能发挥到对应属性允许的程度，所以也要提高属性。
+
+Materials, food, medicine and ammo can be added. Gear, mods, schematics and building blocks can't.
+= 可以添加材料、食物、药品和弹药，但不能添加装备、改装件、图纸和建筑方块。
+
+Max every crafting skill
+= 所有制作技能满级
+
+Raises the iron, wood, stone, cloth, parts and other crafting materials you carry to a full stack each. Food, medicine, ammo, coins and gear are left alone.
+= 把你携带的铁、木头、石头、布料、零件等制作材料各补满一组。食物、药品、弹药、代币和装备保持不变。
+
+Read every book
+= 读完所有书籍
+
+Sets every crafting skill to its highest level, as if you had read all its magazines.
+= 把每项制作技能设为最高等级，就像读完了它的所有杂志。
+
+Sets every weapon, tool and armour piece in your toolbelt and backpack to full durability.
+= 把工具腰带和背包中的所有武器、工具和护甲恢复到满耐久。
+
+Sets health, stamina, food and water to the most they can be right now.
+= 把生命、耐力、食物和水设为当前可达到的最大值。
+
+The highest level is {0}.
+= 最高等级为 {0}。
+
+The number beside a weapon, tool or armour piece is its quality.
+= 武器、工具或护甲旁边的数字是它的品质。
+
+The numbers are the volumes you have read. A series' bonus comes with all seven.
+= 数字表示你读过的卷。读完全部七卷即可获得该系列的加成。
+
+These go up by 1 for each magazine you read.
+= 每读一本杂志提升 1 级。
+
+Ticks every volume of every book series, which also gives each series' bonus.
+= 勾选每个系列的所有卷，同时获得各系列的加成。
+
+To edit what you carry, open the file from its own Player folder. The names come from itemmappings.nim in the folder above it. Works with versions 1.0 to 2.6.
+= 要编辑携带的物品，请从原本的 Player 文件夹打开文件。名称来自上一级文件夹中的 itemmappings.nim。适用于 1.0 到 2.6 版本。
+
+Toolbelt
+= 工具腰带
+
 # src/game_ui/dyson_sphere.rs
 
 Depot {0}
@@ -34509,12 +34568,6 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 = Steam\userdata\<account>\582010\remote 中的 SAVEDATA1000，冰原之前的存档（读取时解密，保存时重新加密并签名）；冰原之后写入的存档暂不支持。每位猎人的金币和调查点数，以及道具、弹药、素材和装饰品箱中的数量（1 到 9,999），还有随身物品袋和弹药袋中的数量（不超过携带上限）。等级、装备等留在树中。请先关闭游戏，并等 Steam 云同步完成，否则它可能放回自己的副本。在线时其他玩家能看到你的猎人，请使用游戏中可能获得的数值。
 
 # 7 Days to Die
-<id>.ttp from %APPDATA%\\7DaysToDie\\Saves\\<world>\\<save>\\Player (on a server, in its Saves folder). The player level, unspent skill points and the five attributes (1 to 10), read from the progression block; checked on player files of versions 1.0 to 2.x (file versions 55 and 57). Perks, books, inventory and the rest stay in the Tree. Close the game or stop the server first; on servers that use EasyAntiCheat, change only your own worlds.
-= %APPDATA%\7DaysToDie\Saves\<world>\<save>\Player 中的 <id>.ttp（服务器上则在其 Saves 文件夹中）。玩家等级、未使用的技能点和五项属性（1 到 10），从进度块读取；已在 1.0 到 2.x 版本的玩家文件（文件版本 55 和 57）上检查。天赋、书籍、物品栏等留在树中。请先关闭游戏或停止服务器；在使用 EasyAntiCheat 的服务器上只修改你自己的世界。
-
-Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x
-= 游戏界面：玩家 .ttp 文件中的玩家等级、未使用的技能点和五项属性（只读取并原地修改进度块，文件其余部分保持不变）。已在 1.0 到 2.x 版本的公开玩家文件上检查
-
 # Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
 Raises every crafting material in the item box to 9,999, the most the box holds of one item. Only materials already in the box are raised. Consumables, ammo, trade-in goods and collaboration items stay as they are.
 = 将物品箱中的每种制作素材提高到9,999，即单种物品的上限。只提高箱中已有的素材，消耗品、弹药、换金物品和联动物品保持不变。

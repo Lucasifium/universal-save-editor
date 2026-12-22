@@ -2,7 +2,7 @@
 //! bags. See `fmt::enshrouded`.
 
 use super::{columns, fact, hero, panel, GameCtx};
-use crate::fmt::enshrouded::{EMPTY, TOP_LEVEL};
+use crate::fmt::enshrouded::TOP_LEVEL;
 use crate::i18n::{tr, tr_any, trf, tx};
 use crate::json_view::pointer_escape;
 use eframe::egui::{self, Color32, RichText, Ui};
@@ -111,31 +111,8 @@ fn piece(ui: &mut Ui, cx: &mut GameCtx, p: &str) {
 }
 
 fn bags(ui: &mut Ui, cx: &mut GameCtx, carried: &[String]) {
-    let slots: Vec<String> = cx.get("/New items").and_then(Value::as_object).map(|m| m.keys().map(|k| join("/New items", k)).collect()).unwrap_or_default();
-    let (used, mut open): (Vec<String>, Vec<String>) = slots.into_iter().partition(|p| cx.text(p).is_some_and(|t| t != EMPTY));
-    open.sort_by_key(|p| p.rsplit('/').next().and_then(|n| n.parse::<u32>().ok()));
     panel(ui, "Inventory", |ui| {
-        ui.label(trf("{0} free slots", &[&open.len()]));
-        if let Some(first) = open.first().or(used.first()) {
-            let names = cx.tree.and_then(|t| t.choices(first)).unwrap_or_default();
-            let id = ui.id().with("ens_add");
-            let picked = ui.data(|d| d.get_temp::<String>(id)).unwrap_or_else(|| "Iron Bars".into());
-            ui.horizontal_wrapped(|ui| {
-                if let Some(Value::String(v)) = crate::widgets::choice_editor_named(ui, "ens_add", &picked, names.get(1..).unwrap_or_default(), 220.0, tr("Item")) {
-                    ui.data_mut(|d| d.insert_temp(id, v));
-                }
-                ui.add_enabled_ui(!open.is_empty(), |ui| {
-                    if ui.button(tr("Add a full stack")).clicked() {
-                        cx.set(&open[0], picked.clone().into());
-                    }
-                });
-            });
-        }
-        if !used.is_empty() {
-            ui.add_space(4.0);
-            ui.label(RichText::new(tr("Added")).strong());
-            columns(ui, 260.0, used.len(), |ui, i| cx.editor_named(ui, &used[i], 220.0, tr("Item")));
-        }
+        super::add_to_slots(ui, cx, "ens_add");
         for place in [tx("Action bar"), tx("Bag"), tx("Backpack")] {
             let held: Vec<(String, String, f32)> = carried
                 .iter()

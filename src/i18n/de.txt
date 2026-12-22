@@ -747,6 +747,65 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Laufwerke erneut durchsuchen
 
+# src/game_ui/seven_days.rs
+
+7 Days to Die
+= 7 Days to Die
+
+Already done.
+= Schon erledigt.
+
+Crafting skills
+= Herstellungsfertigkeiten
+
+Game screen: level and skill points, health, stamina, food and water, attributes, perks, crafting skills and every book, plus the toolbelt and backpack: stack amounts, gear quality and repairs, adding materials, food, medicine and ammo by name, and a Max crafting materials button
+= Spielbildschirm: Stufe und Skillpunkte, Gesundheit, Ausdauer, Essen und Wasser, Attribute, Perks, Herstellungsfertigkeiten und jedes Buch, dazu Werkzeuggürtel und Rucksack: Stapelmengen, Qualität und Reparatur der Ausrüstung, Materialien, Essen, Medizin und Munition per Name hinzufügen und ein Knopf für maximale Herstellungsmaterialien
+
+In the game a perk only works as far as its attribute allows, so raise the attribute too.
+= Im Spiel wirkt ein Perk nur so weit, wie sein Attribut es erlaubt. Erhöhe also auch das Attribut.
+
+Materials, food, medicine and ammo can be added. Gear, mods, schematics and building blocks can't.
+= Materialien, Essen, Medizin und Munition können hinzugefügt werden, Ausrüstung, Mods, Baupläne und Bauteile nicht.
+
+Max every crafting skill
+= Alle Herstellungsfertigkeiten maximieren
+
+Raises the iron, wood, stone, cloth, parts and other crafting materials you carry to a full stack each. Food, medicine, ammo, coins and gear are left alone.
+= Füllt Eisen, Holz, Stein, Stoff, Teile und andere Herstellungsmaterialien, die du trägst, jeweils auf einen vollen Stapel auf. Essen, Medizin, Munition, Münzen und Ausrüstung bleiben unverändert.
+
+Read every book
+= Alle Bücher lesen
+
+Sets every crafting skill to its highest level, as if you had read all its magazines.
+= Setzt jede Herstellungsfertigkeit auf ihre höchste Stufe, als hättest du alle Magazine dazu gelesen.
+
+Sets every weapon, tool and armour piece in your toolbelt and backpack to full durability.
+= Setzt jede Waffe, jedes Werkzeug und jedes Rüstungsteil in Werkzeuggürtel und Rucksack auf volle Haltbarkeit.
+
+Sets health, stamina, food and water to the most they can be right now.
+= Setzt Gesundheit, Ausdauer, Essen und Wasser auf das, was gerade höchstens möglich ist.
+
+The highest level is {0}.
+= Die höchste Stufe ist {0}.
+
+The number beside a weapon, tool or armour piece is its quality.
+= Die Zahl neben einer Waffe, einem Werkzeug oder Rüstungsteil ist die Qualität.
+
+The numbers are the volumes you have read. A series' bonus comes with all seven.
+= Die Zahlen sind die Bände, die du gelesen hast. Den Bonus einer Reihe gibt es mit allen sieben.
+
+These go up by 1 for each magazine you read.
+= Sie steigen mit jedem gelesenen Magazin um 1.
+
+Ticks every volume of every book series, which also gives each series' bonus.
+= Hakt jeden Band jeder Buchreihe ab und gibt damit auch den Bonus jeder Reihe.
+
+To edit what you carry, open the file from its own Player folder. The names come from itemmappings.nim in the folder above it. Works with versions 1.0 to 2.6.
+= Um zu ändern, was du trägst, öffne die Datei aus ihrem eigenen Ordner Player. Die Namen stehen in itemmappings.nim im Ordner darüber. Geht mit den Versionen 1.0 bis 2.6.
+
+Toolbelt
+= Werkzeuggürtel
+
 # src/game_ui/dyson_sphere.rs
 
 Depot {0}
@@ -34517,12 +34576,6 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 = SAVEDATA1000 aus Steam\userdata\<account>\582010\remote, von vor Iceborne (beim Speichern entschlüsselt, dann wieder verschlüsselt und signiert); Spielstände seit Iceborne werden noch nicht unterstützt. Zenny und Forschungspunkte jedes Jägers sowie die Stapel in den Gegenstands-, Munitions-, Material- und Dekorationskisten (1 bis 9.999) und in Item- und Munitionsbeutel (bis zum Traglimit). Ränge, Ausrüstung und der Rest stehen im Baum. Spiel vorher schließen und Steam Cloud fertig synchronisieren lassen, sonst kann es seine eigene Kopie zurückspielen. Andere Spieler sehen deinen Jäger online, also nur Werte verwenden, die das Spiel auch geben könnte.
 
 # 7 Days to Die
-<id>.ttp from %APPDATA%\\7DaysToDie\\Saves\\<world>\\<save>\\Player (on a server, in its Saves folder). The player level, unspent skill points and the five attributes (1 to 10), read from the progression block; checked on player files of versions 1.0 to 2.x (file versions 55 and 57). Perks, books, inventory and the rest stay in the Tree. Close the game or stop the server first; on servers that use EasyAntiCheat, change only your own worlds.
-= <id>.ttp aus %APPDATA%\7DaysToDie\Saves\<world>\<save>\Player (auf einem Server in dessen Saves-Ordner). Spielerstufe, freie Skillpunkte und die fünf Attribute (1 bis 10), gelesen aus dem Fortschrittsblock; geprüft an Spielerdateien der Versionen 1.0 bis 2.x (Dateiversionen 55 und 57). Perks, Bücher, Inventar und der Rest stehen im Baum. Spiel vorher schließen oder Server anhalten; auf Servern mit EasyAntiCheat nur eigene Welten ändern.
-
-Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x
-= Spielbildschirm: Spielerstufe, freie Skillpunkte und die fünf Attribute aus einer Spielerdatei .ttp (nur der Fortschrittsblock wird gelesen und an Ort und Stelle geändert, der Rest der Datei bleibt, wie er war). An öffentlichen Spielerdateien der Spielversionen 1.0 bis 2.x geprüft
-
 # Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
 Raises every crafting material in the item box to 9,999, the most the box holds of one item. Only materials already in the box are raised. Consumables, ammo, trade-in goods and collaboration items stay as they are.
 = Hebt jedes Herstellungsmaterial in der Itemkiste auf 9.999, das Höchste, was die Kiste von einem Item fasst. Nur Materialien, die schon in der Kiste liegen, werden erhöht. Verbrauchsitems, Munition, Tauschwaren und Kollaborations-Items bleiben unverändert.

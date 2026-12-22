@@ -747,6 +747,65 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Buscar de nuevo en las unidades
 
+# src/game_ui/seven_days.rs
+
+7 Days to Die
+= 7 Days to Die
+
+Already done.
+= Ya está hecho.
+
+Crafting skills
+= Habilidades de fabricación
+
+Game screen: level and skill points, health, stamina, food and water, attributes, perks, crafting skills and every book, plus the toolbelt and backpack: stack amounts, gear quality and repairs, adding materials, food, medicine and ammo by name, and a Max crafting materials button
+= Pantalla del juego: nivel y puntos de habilidad, salud, aguante, comida y agua, atributos, ventajas, habilidades de fabricación y todos los libros, además del cinturón y la mochila: cantidades, calidad y reparación del equipo, añadir materiales, comida, medicinas y munición por su nombre, y un botón para llenar los materiales de fabricación
+
+In the game a perk only works as far as its attribute allows, so raise the attribute too.
+= En el juego una ventaja solo funciona hasta donde permite su atributo, así que sube también el atributo.
+
+Materials, food, medicine and ammo can be added. Gear, mods, schematics and building blocks can't.
+= Se pueden añadir materiales, comida, medicinas y munición, pero no equipo, modificaciones, esquemas ni bloques.
+
+Max every crafting skill
+= Maximizar todas las habilidades de fabricación
+
+Raises the iron, wood, stone, cloth, parts and other crafting materials you carry to a full stack each. Food, medicine, ammo, coins and gear are left alone.
+= Sube el hierro, la madera, la piedra, la tela, las piezas y los demás materiales de fabricación que llevas a una pila completa cada uno. La comida, las medicinas, la munición, las monedas y el equipo no cambian.
+
+Read every book
+= Leer todos los libros
+
+Sets every crafting skill to its highest level, as if you had read all its magazines.
+= Pone cada habilidad de fabricación en su nivel más alto, como si hubieras leído todas sus revistas.
+
+Sets every weapon, tool and armour piece in your toolbelt and backpack to full durability.
+= Deja todas las armas, herramientas y piezas de armadura del cinturón y la mochila con la durabilidad completa.
+
+Sets health, stamina, food and water to the most they can be right now.
+= Pone la salud, el aguante, la comida y el agua en el máximo posible ahora mismo.
+
+The highest level is {0}.
+= El nivel más alto es {0}.
+
+The number beside a weapon, tool or armour piece is its quality.
+= El número junto a un arma, herramienta o pieza de armadura es su calidad.
+
+The numbers are the volumes you have read. A series' bonus comes with all seven.
+= Los números son los tomos que has leído. La bonificación de una serie llega con los siete.
+
+These go up by 1 for each magazine you read.
+= Suben 1 por cada revista que lees.
+
+Ticks every volume of every book series, which also gives each series' bonus.
+= Marca todos los tomos de cada serie de libros, lo que también da la bonificación de cada serie.
+
+To edit what you carry, open the file from its own Player folder. The names come from itemmappings.nim in the folder above it. Works with versions 1.0 to 2.6.
+= Para editar lo que llevas, abre el archivo desde su propia carpeta Player. Los nombres salen de itemmappings.nim, en la carpeta superior. Funciona con las versiones 1.0 a 2.6.
+
+Toolbelt
+= Cinturón
+
 # src/game_ui/dyson_sphere.rs
 
 Depot {0}
@@ -34516,12 +34575,6 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 = SAVEDATA1000 de Steam\userdata\<account>\582010\remote, de antes de Iceborne (se descifra y al guardar se vuelve a cifrar y firmar); las partidas guardadas desde Iceborne aún no son compatibles. Los zenis y puntos de investigación de cada cazador y las pilas de las cajas de objetos, munición, materiales y adornos (de 1 a 9999) y de las bolsas de objetos y munición (hasta el máximo que se puede llevar). Rangos, equipo y lo demás quedan en el Árbol. Cierra antes el juego y deja que Steam Cloud termine de sincronizar, o podría restaurar su propia copia. Otros jugadores ven a tu cazador en línea, así que usa valores que el juego podría dar.
 
 # 7 Days to Die
-<id>.ttp from %APPDATA%\\7DaysToDie\\Saves\\<world>\\<save>\\Player (on a server, in its Saves folder). The player level, unspent skill points and the five attributes (1 to 10), read from the progression block; checked on player files of versions 1.0 to 2.x (file versions 55 and 57). Perks, books, inventory and the rest stay in the Tree. Close the game or stop the server first; on servers that use EasyAntiCheat, change only your own worlds.
-= <id>.ttp de %APPDATA%\7DaysToDie\Saves\<world>\<save>\Player (en un servidor, en su carpeta Saves). El nivel del jugador, los puntos de habilidad sin gastar y los cinco atributos (de 1 a 10), leídos del bloque de progreso; comprobado con archivos de jugador de las versiones 1.0 a 2.x (versiones de archivo 55 y 57). Ventajas, libros, inventario y lo demás quedan en el Árbol. Cierra antes el juego o detén el servidor; en servidores con EasyAntiCheat, cambia solo tus propios mundos.
-
-Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x
-= Pantalla del juego: el nivel del jugador, los puntos de habilidad sin gastar y los cinco atributos de un archivo de jugador .ttp (solo se lee el bloque de progreso y se modifica en su sitio, así que el resto del archivo queda igual). Comprobado con archivos de jugador públicos de las versiones 1.0 a 2.x
-
 # Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
 Raises every crafting material in the item box to 9,999, the most the box holds of one item. Only materials already in the box are raised. Consumables, ammo, trade-in goods and collaboration items stay as they are.
 = Sube cada material de fabricación del baúl a 9.999, lo máximo que guarda de un objeto. Solo cambian los materiales que ya están en el baúl. Consumibles, munición, artículos de venta y objetos de colaboración no se tocan.

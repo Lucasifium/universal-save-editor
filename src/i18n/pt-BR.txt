@@ -747,6 +747,65 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Procurar de novo nos discos
 
+# src/game_ui/seven_days.rs
+
+7 Days to Die
+= 7 Days to Die
+
+Already done.
+= Já está feito.
+
+Crafting skills
+= Habilidades de fabricação
+
+Game screen: level and skill points, health, stamina, food and water, attributes, perks, crafting skills and every book, plus the toolbelt and backpack: stack amounts, gear quality and repairs, adding materials, food, medicine and ammo by name, and a Max crafting materials button
+= Tela do jogo: nível e pontos de habilidade, saúde, vigor, comida e água, atributos, vantagens, habilidades de fabricação e todos os livros, além do cinto e da mochila: quantidades, qualidade e reparo do equipamento, adicionar materiais, comida, remédios e munição pelo nome e um botão para encher os materiais de fabricação
+
+In the game a perk only works as far as its attribute allows, so raise the attribute too.
+= No jogo, uma vantagem só funciona até onde o atributo dela permite, então aumente também o atributo.
+
+Materials, food, medicine and ammo can be added. Gear, mods, schematics and building blocks can't.
+= Dá para adicionar materiais, comida, remédios e munição, mas não equipamento, mods, esquemas nem blocos.
+
+Max every crafting skill
+= Maximizar todas as habilidades de fabricação
+
+Raises the iron, wood, stone, cloth, parts and other crafting materials you carry to a full stack each. Food, medicine, ammo, coins and gear are left alone.
+= Eleva ferro, madeira, pedra, tecido, peças e outros materiais de fabricação que você carrega a uma pilha cheia cada. Comida, remédios, munição, moedas e equipamento não mudam.
+
+Read every book
+= Ler todos os livros
+
+Sets every crafting skill to its highest level, as if you had read all its magazines.
+= Coloca cada habilidade de fabricação no nível máximo, como se você tivesse lido todas as revistas dela.
+
+Sets every weapon, tool and armour piece in your toolbelt and backpack to full durability.
+= Deixa todas as armas, ferramentas e peças de armadura do cinto e da mochila com durabilidade total.
+
+Sets health, stamina, food and water to the most they can be right now.
+= Coloca saúde, vigor, comida e água no máximo possível no momento.
+
+The highest level is {0}.
+= O nível máximo é {0}.
+
+The number beside a weapon, tool or armour piece is its quality.
+= O número ao lado de uma arma, ferramenta ou peça de armadura é a qualidade.
+
+The numbers are the volumes you have read. A series' bonus comes with all seven.
+= Os números são os volumes que você leu. O bônus da série vem com os sete.
+
+These go up by 1 for each magazine you read.
+= Sobem 1 a cada revista lida.
+
+Ticks every volume of every book series, which also gives each series' bonus.
+= Marca todos os volumes de cada série de livros, o que também dá o bônus de cada série.
+
+To edit what you carry, open the file from its own Player folder. The names come from itemmappings.nim in the folder above it. Works with versions 1.0 to 2.6.
+= Para editar o que você carrega, abra o arquivo na própria pasta Player. Os nomes vêm de itemmappings.nim, na pasta acima. Funciona com as versões 1.0 a 2.6.
+
+Toolbelt
+= Cinto
+
 # src/game_ui/dyson_sphere.rs
 
 Depot {0}
@@ -34517,12 +34576,6 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 = SAVEDATA1000 em Steam\userdata\<account>\582010\remote, de antes de Iceborne (descriptografado e, ao salvar, criptografado e assinado de novo); saves gravados desde Iceborne ainda não são suportados. Zenny e pontos de pesquisa de cada caçador e as pilhas nas caixas de itens, munição, materiais e joias (de 1 a 9.999) e nas bolsas de itens e munição (até o limite de transporte). Ranks, equipamentos e o resto ficam na Árvore. Feche o jogo antes e deixe o Steam Cloud terminar de sincronizar, senão ele pode pôr a própria cópia de volta. Outros jogadores veem seu caçador online, então use valores que o jogo poderia dar.
 
 # 7 Days to Die
-<id>.ttp from %APPDATA%\\7DaysToDie\\Saves\\<world>\\<save>\\Player (on a server, in its Saves folder). The player level, unspent skill points and the five attributes (1 to 10), read from the progression block; checked on player files of versions 1.0 to 2.x (file versions 55 and 57). Perks, books, inventory and the rest stay in the Tree. Close the game or stop the server first; on servers that use EasyAntiCheat, change only your own worlds.
-= <id>.ttp em %APPDATA%\7DaysToDie\Saves\<world>\<save>\Player (num servidor, na pasta Saves dele). O nível do jogador, os pontos de habilidade não gastos e os cinco atributos (de 1 a 10), lidos do bloco de progresso; verificado em arquivos de jogador das versões 1.0 a 2.x (versões de arquivo 55 e 57). Vantagens, livros, inventário e o resto ficam na Árvore. Feche o jogo ou pare o servidor antes; em servidores com EasyAntiCheat, altere só os seus próprios mundos.
-
-Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x
-= Tela do jogo: o nível do jogador, os pontos de habilidade não gastos e os cinco atributos de um arquivo de jogador .ttp (só o bloco de progresso é lido e alterado no lugar, então o resto do arquivo fica como estava). Verificado em arquivos de jogador públicos das versões 1.0 a 2.x
-
 # Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
 Raises every crafting material in the item box to 9,999, the most the box holds of one item. Only materials already in the box are raised. Consumables, ammo, trade-in goods and collaboration items stay as they are.
 = Eleva cada material de criação do baú a 9.999, o máximo de um item. Só aumentam os materiais que já estão no baú. Consumíveis, munição, itens de venda e itens de colaboração ficam como estão.

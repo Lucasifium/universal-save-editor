@@ -747,6 +747,65 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# src/game_ui/seven_days.rs
+
+7 Days to Die
+= 7 Days to Die
+
+Already done.
+= すでに完了しています。
+
+Crafting skills
+= クラフトスキル
+
+Game screen: level and skill points, health, stamina, food and water, attributes, perks, crafting skills and every book, plus the toolbelt and backpack: stack amounts, gear quality and repairs, adding materials, food, medicine and ammo by name, and a Max crafting materials button
+= ゲーム画面: レベルとスキルポイント、体力、スタミナ、食料と水分、能力値、パーク、クラフトスキル、すべての本。ツールベルトとバックパックでは個数、装備の品質と修理、素材・食料・薬・弾薬の名前での追加、クラフト素材を最大にするボタン
+
+In the game a perk only works as far as its attribute allows, so raise the attribute too.
+= ゲーム内では、パークは対応する能力値が許す範囲でしか働きません。能力値も上げてください。
+
+Materials, food, medicine and ammo can be added. Gear, mods, schematics and building blocks can't.
+= 素材、食料、薬、弾薬を追加できます。装備、MOD、設計図、建築ブロックは追加できません。
+
+Max every crafting skill
+= クラフトスキルをすべて最大にする
+
+Raises the iron, wood, stone, cloth, parts and other crafting materials you carry to a full stack each. Food, medicine, ammo, coins and gear are left alone.
+= 持っている鉄、木材、石、布、部品などのクラフト素材を、それぞれ1スタック分の上限まで増やします。食料、薬、弾薬、コイン、装備は変わりません。
+
+Read every book
+= すべての本を読む
+
+Sets every crafting skill to its highest level, as if you had read all its magazines.
+= すべてのクラフトスキルを、雑誌を全部読んだときと同じ最高レベルにします。
+
+Sets every weapon, tool and armour piece in your toolbelt and backpack to full durability.
+= ツールベルトとバックパックにあるすべての武器、道具、防具の耐久度を最大にします。
+
+Sets health, stamina, food and water to the most they can be right now.
+= 体力、スタミナ、食料、水分を、現在の上限まで回復します。
+
+The highest level is {0}.
+= 最高レベルは{0}です。
+
+The number beside a weapon, tool or armour piece is its quality.
+= 武器、道具、防具の横の数字は品質です。
+
+The numbers are the volumes you have read. A series' bonus comes with all seven.
+= 数字は読んだ巻です。7巻すべて読むとシリーズのボーナスが付きます。
+
+These go up by 1 for each magazine you read.
+= 雑誌を1冊読むごとに1上がります。
+
+Ticks every volume of every book series, which also gives each series' bonus.
+= すべてのシリーズの全巻にチェックを入れます。各シリーズのボーナスも付きます。
+
+To edit what you carry, open the file from its own Player folder. The names come from itemmappings.nim in the folder above it. Works with versions 1.0 to 2.6.
+= 持ち物を編集するには、元の Player フォルダーからファイルを開いてください。名前は1つ上のフォルダーの itemmappings.nim から読み込みます。バージョン1.0～2.6に対応しています。
+
+Toolbelt
+= ツールベルト
+
 # src/game_ui/dyson_sphere.rs
 
 Depot {0}
@@ -34503,12 +34562,6 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 = Steam\userdata\<account>\582010\remote の SAVEDATA1000（アイスボーン以前のセーブ。読み込み時に復号し、保存時に再び暗号化と署名を行います）。アイスボーン以後に書かれたセーブにはまだ対応していません。各ハンターのゼニーと調査ポイント、アイテム・弾薬・素材・装飾品ボックスの所持数（1〜9,999）と、アイテム・弾薬ポーチの所持数（持てる上限まで）。ランク、装備などはツリーにあります。先にゲームを閉じ、Steam クラウドの同期が終わるのを待ってください。そうしないと元のコピーに戻されることがあります。オンラインでは他のプレイヤーにハンターが見えるので、ゲームで得られる範囲の値にしてください。
 
 # 7 Days to Die
-<id>.ttp from %APPDATA%\\7DaysToDie\\Saves\\<world>\\<save>\\Player (on a server, in its Saves folder). The player level, unspent skill points and the five attributes (1 to 10), read from the progression block; checked on player files of versions 1.0 to 2.x (file versions 55 and 57). Perks, books, inventory and the rest stay in the Tree. Close the game or stop the server first; on servers that use EasyAntiCheat, change only your own worlds.
-= %APPDATA%\7DaysToDie\Saves\<world>\<save>\Player の <id>.ttp（サーバーではその Saves フォルダー）。プレイヤーレベル、未使用のスキルポイント、5 つの能力値（1〜10）を進行ブロックから読み取ります。バージョン 1.0〜2.x のプレイヤーファイル（ファイルバージョン 55 と 57）で確認済み。パーク、本、インベントリなどはツリーにあります。先にゲームを閉じるかサーバーを停止してください。EasyAntiCheat を使うサーバーでは自分のワールドだけを変更してください。
-
-Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x
-= ゲーム画面: プレイヤーの .ttp ファイルからプレイヤーレベル、未使用のスキルポイント、5 つの能力値（進行ブロックだけを読み取ってその場で書き換えるため、ファイルの他の部分はそのままです）。バージョン 1.0〜2.x の公開プレイヤーファイルで確認済み
-
 # Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
 Raises every crafting material in the item box to 9,999, the most the box holds of one item. Only materials already in the box are raised. Consumables, ammo, trade-in goods and collaboration items stay as they are.
 = アイテムボックス内の生産素材をすべて、1種類の上限である9,999個にします。増えるのは既にボックスにある素材だけです。消耗品、弾、換金アイテム、コラボアイテムは変わりません。

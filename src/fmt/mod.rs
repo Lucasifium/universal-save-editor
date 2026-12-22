@@ -581,11 +581,6 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
-    if sdtd::looks(d) {
-        if let Ok(t) = sdtd::parse(d) {
-            return Some(t);
-        }
-    }
     if mhw::looks(d) {
         if let Ok(t) = mhw::parse(d) {
             return Some(t);
@@ -2112,7 +2107,8 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
 }
 
 /// Saves that need the files beside them, found from `path`: BioWare Aurora (KOTOR 1 and 2,
-/// Neverwinter Nights; KOTOR's savenfo.res names the module the player is in) and WOLF RPG Editor.
+/// Neverwinter Nights; KOTOR's savenfo.res names the module the player is in), WOLF RPG Editor and
+/// 7 Days to Die (the world's item list).
 pub fn parse_aurora(d: &[u8], path: Option<&std::path::Path>) -> Option<TreeDoc> {
     if wolf::looks(d) {
         return wolf::parse(d, path).ok();
@@ -2122,6 +2118,9 @@ pub fn parse_aurora(d: &[u8], path: Option<&std::path::Path>) -> Option<TreeDoc>
     }
     if nwn::looks(d) {
         return nwn::parse(d, path).ok();
+    }
+    if sdtd::looks(d) {
+        return sdtd::parse(d, path).ok();
     }
     if xcomdat::looks(d, path) {
         return xcomdat::parse(d).ok();

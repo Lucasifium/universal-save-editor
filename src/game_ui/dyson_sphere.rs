@@ -1,11 +1,10 @@
 //! Dyson Sphere Program: the soil pile, the inventory and every depot. See `fmt::dyson_sphere`.
 
 use super::screens2::filter_box;
-use super::{columns, fact, hero, panel, GameCtx};
-use crate::fmt::dyson_sphere::EMPTY;
+use super::{fact, hero, panel, GameCtx};
 use crate::i18n::{tr, tr_any, trf, tx};
 use crate::widgets::ListBox;
-use eframe::egui::{self, Color32, RichText, Ui};
+use eframe::egui::{self, Color32, Ui};
 use serde_json::Value;
 
 const ACCENT: Color32 = Color32::from_rgb(76, 156, 222);
@@ -73,30 +72,7 @@ fn rows(mut list: Vec<(String, String, f32)>) -> Vec<(String, String, f32)> {
 }
 
 fn inventory(ui: &mut Ui, cx: &mut GameCtx) {
-    let slots: Vec<String> = cx.get("/New items").and_then(Value::as_object).map(|m| m.keys().map(|k| format!("/New items/{k}")).collect()).unwrap_or_default();
-    let (used, mut open): (Vec<String>, Vec<String>) = slots.into_iter().partition(|p| cx.text(p).is_some_and(|t| t != EMPTY));
-    open.sort_by_key(|p| number(p));
-    ui.label(trf("{0} free slots", &[&open.len()]));
-    if let Some(first) = open.first().or(used.first()) {
-        let names = cx.tree.and_then(|t| t.choices(first)).unwrap_or_default();
-        let id = ui.id().with("dsp_add");
-        let picked = ui.data(|d| d.get_temp::<String>(id)).unwrap_or_else(|| "Iron Ingot".into());
-        ui.horizontal_wrapped(|ui| {
-            if let Some(Value::String(v)) = crate::widgets::choice_editor_named(ui, "dsp_add", &picked, names.get(1..).unwrap_or_default(), 240.0, tr("Item")) {
-                ui.data_mut(|d| d.insert_temp(id, v));
-            }
-            ui.add_enabled_ui(!open.is_empty(), |ui| {
-                if ui.button(tr("Add a full stack")).clicked() {
-                    cx.set(&open[0], picked.clone().into());
-                }
-            });
-        });
-    }
-    if !used.is_empty() {
-        ui.add_space(4.0);
-        ui.label(RichText::new(tr("Added")).strong());
-        columns(ui, 280.0, used.len(), |ui, i| cx.editor_named(ui, &used[i], 240.0, tr("Item")));
-    }
+    super::add_to_slots(ui, cx, "dsp_add");
     let held: Vec<(String, String, f32)> = cx.root.get("Inventory").map(|v| stacks(v).map(|s| (tr_any(s.name).to_string(), format!("/Inventory/{}/Amount", s.slot), 80.0)).collect()).unwrap_or_default();
     if !held.is_empty() {
         ui.add_space(6.0);

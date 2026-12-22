@@ -747,6 +747,65 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# src/game_ui/seven_days.rs
+
+7 Days to Die
+= 7 Days to Die
+
+Already done.
+= 이미 완료되었습니다.
+
+Crafting skills
+= 제작 기술
+
+Game screen: level and skill points, health, stamina, food and water, attributes, perks, crafting skills and every book, plus the toolbelt and backpack: stack amounts, gear quality and repairs, adding materials, food, medicine and ammo by name, and a Max crafting materials button
+= 게임 화면: 레벨과 기술 점수, 체력, 지구력, 음식과 물, 능력치, 특전, 제작 기술, 모든 책. 도구 벨트와 배낭에서는 수량, 장비 품질과 수리, 재료·음식·약품·탄약을 이름으로 추가, 제작 재료 최대 버튼
+
+In the game a perk only works as far as its attribute allows, so raise the attribute too.
+= 게임에서 특전은 해당 능력치가 허용하는 만큼만 작동하므로 능력치도 올리세요.
+
+Materials, food, medicine and ammo can be added. Gear, mods, schematics and building blocks can't.
+= 재료, 음식, 약품, 탄약은 추가할 수 있습니다. 장비, 개조 부품, 설계도, 건축 블록은 추가할 수 없습니다.
+
+Max every crafting skill
+= 모든 제작 기술 최대로
+
+Raises the iron, wood, stone, cloth, parts and other crafting materials you carry to a full stack each. Food, medicine, ammo, coins and gear are left alone.
+= 가지고 있는 철, 나무, 돌, 천, 부품 등 제작 재료를 각각 한 묶음 가득 채웁니다. 음식, 약품, 탄약, 동전, 장비는 그대로 둡니다.
+
+Read every book
+= 모든 책 읽기
+
+Sets every crafting skill to its highest level, as if you had read all its magazines.
+= 모든 제작 기술을 해당 잡지를 전부 읽은 것처럼 최고 레벨로 설정합니다.
+
+Sets every weapon, tool and armour piece in your toolbelt and backpack to full durability.
+= 도구 벨트와 배낭에 있는 모든 무기, 도구, 방어구의 내구도를 최대로 합니다.
+
+Sets health, stamina, food and water to the most they can be right now.
+= 체력, 지구력, 음식, 물을 현재 가능한 최대치로 설정합니다.
+
+The highest level is {0}.
+= 최고 레벨은 {0}입니다.
+
+The number beside a weapon, tool or armour piece is its quality.
+= 무기, 도구, 방어구 옆의 숫자는 품질입니다.
+
+The numbers are the volumes you have read. A series' bonus comes with all seven.
+= 숫자는 읽은 권입니다. 일곱 권을 모두 읽으면 시리즈 보너스를 받습니다.
+
+These go up by 1 for each magazine you read.
+= 잡지를 한 권 읽을 때마다 1씩 오릅니다.
+
+Ticks every volume of every book series, which also gives each series' bonus.
+= 모든 책 시리즈의 전권을 선택하며, 각 시리즈의 보너스도 함께 적용됩니다.
+
+To edit what you carry, open the file from its own Player folder. The names come from itemmappings.nim in the folder above it. Works with versions 1.0 to 2.6.
+= 소지품을 편집하려면 원래 Player 폴더에서 파일을 여세요. 이름은 상위 폴더의 itemmappings.nim에서 가져옵니다. 버전 1.0~2.6에서 작동합니다.
+
+Toolbelt
+= 도구 벨트
+
 # src/game_ui/dyson_sphere.rs
 
 Depot {0}
@@ -34518,12 +34577,6 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 = Steam\userdata\<account>\582010\remote의 SAVEDATA1000 (아이스본 이전 세이브; 복호화한 뒤 저장할 때 다시 암호화하고 서명). 아이스본 이후에 저장된 세이브는 아직 지원하지 않습니다. 각 헌터의 제니와 조사 포인트, 아이템·탄약·소재·장식주 상자의 개수 (1~9,999)와 아이템·탄약 파우치의 개수 (소지 한도까지). 랭크, 장비 등은 트리에 있습니다. 먼저 게임을 닫고 Steam 클라우드 동기화가 끝나길 기다리세요. 그렇지 않으면 자체 사본으로 되돌릴 수 있습니다. 온라인에서 다른 플레이어가 헌터를 보므로 게임에서 얻을 수 있는 값을 쓰세요.
 
 # 7 Days to Die
-<id>.ttp from %APPDATA%\\7DaysToDie\\Saves\\<world>\\<save>\\Player (on a server, in its Saves folder). The player level, unspent skill points and the five attributes (1 to 10), read from the progression block; checked on player files of versions 1.0 to 2.x (file versions 55 and 57). Perks, books, inventory and the rest stay in the Tree. Close the game or stop the server first; on servers that use EasyAntiCheat, change only your own worlds.
-= %APPDATA%\7DaysToDie\Saves\<world>\<save>\Player의 <id>.ttp (서버에서는 그 Saves 폴더). 플레이어 레벨, 쓰지 않은 스킬 포인트, 다섯 가지 능력치(1~10)를 진행 블록에서 읽습니다. 버전 1.0~2.x의 플레이어 파일(파일 버전 55와 57)로 확인했습니다. 퍽, 책, 인벤토리 등은 트리에 있습니다. 먼저 게임을 닫거나 서버를 멈추세요. EasyAntiCheat를 쓰는 서버에서는 자신의 월드만 바꾸세요.
-
-Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x
-= 게임 화면: 플레이어 .ttp 파일의 플레이어 레벨, 쓰지 않은 스킬 포인트, 다섯 가지 능력치 (진행 블록만 읽고 그 자리에서 고치므로 파일의 나머지는 그대로입니다). 버전 1.0~2.x의 공개 플레이어 파일로 확인했습니다
-
 # Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
 Raises every crafting material in the item box to 9,999, the most the box holds of one item. Only materials already in the box are raised. Consumables, ammo, trade-in goods and collaboration items stay as they are.
 = 아이템 상자의 모든 생산 소재를 한 종류의 최대치인 9,999개로 올립니다. 이미 상자에 있는 소재만 늘어납니다. 소모품, 탄, 환금 아이템, 콜라보 아이템은 그대로입니다.

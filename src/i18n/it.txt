@@ -747,6 +747,65 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Cerca di nuovo nei dischi
 
+# src/game_ui/seven_days.rs
+
+7 Days to Die
+= 7 Days to Die
+
+Already done.
+= Già fatto.
+
+Crafting skills
+= Abilità di fabbricazione
+
+Game screen: level and skill points, health, stamina, food and water, attributes, perks, crafting skills and every book, plus the toolbelt and backpack: stack amounts, gear quality and repairs, adding materials, food, medicine and ammo by name, and a Max crafting materials button
+= Schermata di gioco: livello e punti abilità, salute, resistenza, cibo e acqua, attributi, talenti, abilità di fabbricazione e tutti i libri, più cintura e zaino: quantità, qualità e riparazione dell'equipaggiamento, aggiunta di materiali, cibo, medicine e munizioni per nome e un pulsante per riempire i materiali di fabbricazione
+
+In the game a perk only works as far as its attribute allows, so raise the attribute too.
+= Nel gioco un talento funziona solo fin dove lo consente il suo attributo, quindi aumenta anche l'attributo.
+
+Materials, food, medicine and ammo can be added. Gear, mods, schematics and building blocks can't.
+= Si possono aggiungere materiali, cibo, medicine e munizioni, ma non equipaggiamento, mod, schemi o blocchi da costruzione.
+
+Max every crafting skill
+= Massimizza ogni abilità di fabbricazione
+
+Raises the iron, wood, stone, cloth, parts and other crafting materials you carry to a full stack each. Food, medicine, ammo, coins and gear are left alone.
+= Porta ferro, legno, pietra, stoffa, parti e altri materiali di fabbricazione che hai con te a una pila completa ciascuno. Cibo, medicine, munizioni, monete ed equipaggiamento restano invariati.
+
+Read every book
+= Leggi tutti i libri
+
+Sets every crafting skill to its highest level, as if you had read all its magazines.
+= Porta ogni abilità di fabbricazione al livello massimo, come se avessi letto tutte le sue riviste.
+
+Sets every weapon, tool and armour piece in your toolbelt and backpack to full durability.
+= Riporta alla durata massima ogni arma, attrezzo e pezzo d'armatura nella cintura e nello zaino.
+
+Sets health, stamina, food and water to the most they can be right now.
+= Porta salute, resistenza, cibo e acqua al massimo possibile in questo momento.
+
+The highest level is {0}.
+= Il livello massimo è {0}.
+
+The number beside a weapon, tool or armour piece is its quality.
+= Il numero accanto a un'arma, un attrezzo o un pezzo d'armatura è la sua qualità.
+
+The numbers are the volumes you have read. A series' bonus comes with all seven.
+= I numeri sono i volumi che hai letto. Il bonus di una serie arriva con tutti e sette.
+
+These go up by 1 for each magazine you read.
+= Aumentano di 1 per ogni rivista letta.
+
+Ticks every volume of every book series, which also gives each series' bonus.
+= Spunta ogni volume di ogni serie di libri, dando anche il bonus di ciascuna serie.
+
+To edit what you carry, open the file from its own Player folder. The names come from itemmappings.nim in the folder above it. Works with versions 1.0 to 2.6.
+= Per modificare ciò che porti, apri il file dalla sua cartella Player. I nomi vengono da itemmappings.nim nella cartella superiore. Funziona con le versioni da 1.0 a 2.6.
+
+Toolbelt
+= Cintura
+
 # src/game_ui/dyson_sphere.rs
 
 Depot {0}
@@ -34518,12 +34577,6 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 = SAVEDATA1000 da Steam\userdata\<account>\582010\remote, di prima di Iceborne (decifrato, poi cifrato e firmato di nuovo al salvataggio); i salvataggi scritti da Iceborne in poi non sono ancora supportati. Zenny e punti ricerca di ogni cacciatore e le pile nelle casse di oggetti, munizioni, materiali e decorazioni (da 1 a 9.999) e nelle borse di oggetti e munizioni (fino al massimo trasportabile). Gradi, equipaggiamento e il resto restano nell'Albero. Chiudi prima il gioco e lascia finire la sincronizzazione di Steam Cloud, altrimenti potrebbe rimettere la sua copia. Gli altri giocatori vedono il tuo cacciatore online: usa valori che il gioco potrebbe dare.
 
 # 7 Days to Die
-<id>.ttp from %APPDATA%\\7DaysToDie\\Saves\\<world>\\<save>\\Player (on a server, in its Saves folder). The player level, unspent skill points and the five attributes (1 to 10), read from the progression block; checked on player files of versions 1.0 to 2.x (file versions 55 and 57). Perks, books, inventory and the rest stay in the Tree. Close the game or stop the server first; on servers that use EasyAntiCheat, change only your own worlds.
-= <id>.ttp da %APPDATA%\7DaysToDie\Saves\<world>\<save>\Player (su un server, nella sua cartella Saves). Il livello del giocatore, i punti abilità non spesi e i cinque attributi (da 1 a 10), letti dal blocco dei progressi; verificato su file giocatore delle versioni da 1.0 a 2.x (versioni di file 55 e 57). Talenti, libri, inventario e il resto restano nell'Albero. Chiudi prima il gioco o ferma il server; sui server con EasyAntiCheat modifica solo i tuoi mondi.
-
-Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x
-= Schermata di gioco: il livello del giocatore, i punti abilità non spesi e i cinque attributi da un file giocatore .ttp (si legge solo il blocco dei progressi, modificato sul posto, quindi il resto del file resta com'era). Verificato su file giocatore pubblici delle versioni da 1.0 a 2.x
-
 # Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
 Raises every crafting material in the item box to 9,999, the most the box holds of one item. Only materials already in the box are raised. Consumables, ammo, trade-in goods and collaboration items stay as they are.
 = Porta ogni materiale di fabbricazione del baule a 9.999, il massimo per un oggetto. Cambiano solo i materiali già presenti. Consumabili, munizioni, merci da vendere e oggetti di collaborazione restano invariati.

@@ -182,7 +182,7 @@ fn show(b: &mut Builder, base: &[&str], at: usize) {
         b.info(&path("Material"), true);
     }
     // Proliferated items keep up to 4 points each, so a sprayed stack isn't cut below that.
-    let lowest = ((points + 3) / 4).clamp(1, count.max(1));
+    let lowest = (points / 4 + i32::from(points % 4 != 0)).clamp(1, count.max(1));
     b.ranged(&path("Amount"), at + 8, Kind::I32, lowest.into(), stack.max(count).into());
 }
 
@@ -367,6 +367,10 @@ pub mod tests {
             let mut b = d.clone();
             b[n] ^= 0xFF;
             let _ = parse(&b).map(|t| t.to_bytes());
+            if let Some(four) = b.get_mut(n..n + 4) {
+                four.copy_from_slice(&i32::MAX.to_le_bytes());
+                let _ = parse(&b).map(|t| t.to_bytes());
+            }
             b.truncate(n);
             b[6..14].copy_from_slice(&(n as u64).to_le_bytes());
             let _ = parse(&b);

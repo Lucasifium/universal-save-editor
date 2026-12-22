@@ -747,6 +747,65 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Relancer la recherche sur les lecteurs
 
+# src/game_ui/seven_days.rs
+
+7 Days to Die
+= 7 Days to Die
+
+Already done.
+= Déjà fait.
+
+Crafting skills
+= Compétences de fabrication
+
+Game screen: level and skill points, health, stamina, food and water, attributes, perks, crafting skills and every book, plus the toolbelt and backpack: stack amounts, gear quality and repairs, adding materials, food, medicine and ammo by name, and a Max crafting materials button
+= Écran de jeu : niveau et points de compétence, santé, endurance, nourriture et eau, attributs, atouts, compétences de fabrication et tous les livres, plus la ceinture et le sac à dos : quantités, qualité et réparation de l'équipement, ajout de matériaux, nourriture, médicaments et munitions par leur nom, et un bouton pour remplir les matériaux de fabrication
+
+In the game a perk only works as far as its attribute allows, so raise the attribute too.
+= Dans le jeu, un atout n'agit que dans la limite de son attribut : augmentez aussi l'attribut.
+
+Materials, food, medicine and ammo can be added. Gear, mods, schematics and building blocks can't.
+= On peut ajouter des matériaux, de la nourriture, des médicaments et des munitions, mais pas d'équipement, de mods, de schémas ni de blocs.
+
+Max every crafting skill
+= Maximiser toutes les compétences de fabrication
+
+Raises the iron, wood, stone, cloth, parts and other crafting materials you carry to a full stack each. Food, medicine, ammo, coins and gear are left alone.
+= Porte le fer, le bois, la pierre, le tissu, les pièces et les autres matériaux de fabrication que vous transportez à une pile complète chacun. La nourriture, les médicaments, les munitions, les pièces de monnaie et l'équipement ne changent pas.
+
+Read every book
+= Lire tous les livres
+
+Sets every crafting skill to its highest level, as if you had read all its magazines.
+= Met chaque compétence de fabrication à son niveau maximal, comme si vous aviez lu tous ses magazines.
+
+Sets every weapon, tool and armour piece in your toolbelt and backpack to full durability.
+= Rend toute leur durabilité aux armes, outils et pièces d'armure de votre ceinture et de votre sac à dos.
+
+Sets health, stamina, food and water to the most they can be right now.
+= Met la santé, l'endurance, la nourriture et l'eau au maximum possible en ce moment.
+
+The highest level is {0}.
+= Le niveau maximal est {0}.
+
+The number beside a weapon, tool or armour piece is its quality.
+= Le nombre à côté d'une arme, d'un outil ou d'une pièce d'armure est sa qualité.
+
+The numbers are the volumes you have read. A series' bonus comes with all seven.
+= Les numéros sont les tomes que vous avez lus. Le bonus d'une série vient avec les sept.
+
+These go up by 1 for each magazine you read.
+= Elles augmentent de 1 à chaque magazine lu.
+
+Ticks every volume of every book series, which also gives each series' bonus.
+= Coche tous les tomes de chaque série de livres, ce qui donne aussi le bonus de chaque série.
+
+To edit what you carry, open the file from its own Player folder. The names come from itemmappings.nim in the folder above it. Works with versions 1.0 to 2.6.
+= Pour modifier ce que vous transportez, ouvrez le fichier depuis son propre dossier Player. Les noms viennent de itemmappings.nim, dans le dossier au-dessus. Fonctionne avec les versions 1.0 à 2.6.
+
+Toolbelt
+= Ceinture
+
 # src/game_ui/dyson_sphere.rs
 
 Depot {0}
@@ -34516,12 +34575,6 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 = SAVEDATA1000 dans Steam\userdata\<account>\582010\remote, d'avant Iceborne (déchiffré, puis rechiffré et signé à l'enregistrement) ; les sauvegardes écrites depuis Iceborne ne sont pas encore prises en charge. Les zénis et points de recherche de chaque chasseur et les piles des caisses d'objets, de munitions, de matériaux et de joyaux (de 1 à 9 999) et des sacoches d'objets et de munitions (jusqu'au maximum transportable). Rangs, équipement et le reste restent dans l'Arbre. Fermez d'abord le jeu et laissez Steam Cloud finir la synchronisation, sinon il peut remettre sa propre copie. Les autres joueurs voient votre chasseur en ligne : gardez des valeurs que le jeu pourrait donner.
 
 # 7 Days to Die
-<id>.ttp from %APPDATA%\\7DaysToDie\\Saves\\<world>\\<save>\\Player (on a server, in its Saves folder). The player level, unspent skill points and the five attributes (1 to 10), read from the progression block; checked on player files of versions 1.0 to 2.x (file versions 55 and 57). Perks, books, inventory and the rest stay in the Tree. Close the game or stop the server first; on servers that use EasyAntiCheat, change only your own worlds.
-= <id>.ttp dans %APPDATA%\7DaysToDie\Saves\<world>\<save>\Player (sur un serveur, dans son dossier Saves). Le niveau du joueur, les points de compétence non dépensés et les cinq attributs (de 1 à 10), lus dans le bloc de progression ; vérifié sur des fichiers joueur des versions 1.0 à 2.x (versions de fichier 55 et 57). Atouts, livres, inventaire et le reste restent dans l'Arbre. Fermez d'abord le jeu ou arrêtez le serveur ; sur les serveurs avec EasyAntiCheat, ne modifiez que vos propres mondes.
-
-Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x
-= Écran du jeu : le niveau du joueur, les points de compétence non dépensés et les cinq attributs d'un fichier joueur .ttp (seul le bloc de progression est lu et modifié sur place, le reste du fichier reste tel quel). Vérifié sur des fichiers joueur publics des versions 1.0 à 2.x
-
 # Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
 Raises every crafting material in the item box to 9,999, the most the box holds of one item. Only materials already in the box are raised. Consumables, ammo, trade-in goods and collaboration items stay as they are.
 = Monte chaque matériau de fabrication du coffre à 9 999, le maximum par objet. Seuls les matériaux déjà présents augmentent. Consommables, munitions, objets à revendre et objets de collaboration restent inchangés.

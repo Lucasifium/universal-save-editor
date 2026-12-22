@@ -747,6 +747,65 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# src/game_ui/seven_days.rs
+
+7 Days to Die
+= 7 Days to Die
+
+Already done.
+= Zaten yapıldı.
+
+Crafting skills
+= Üretim becerileri
+
+Game screen: level and skill points, health, stamina, food and water, attributes, perks, crafting skills and every book, plus the toolbelt and backpack: stack amounts, gear quality and repairs, adding materials, food, medicine and ammo by name, and a Max crafting materials button
+= Oyun ekranı: seviye ve beceri puanları, sağlık, dayanıklılık, yiyecek ve su, özellikler, yetenekler, üretim becerileri ve tüm kitaplar; ayrıca alet kemeri ve sırt çantası: miktarlar, ekipman kalitesi ve onarımı, adıyla malzeme, yiyecek, ilaç ve mühimmat ekleme ve üretim malzemelerini doldurma düğmesi
+
+In the game a perk only works as far as its attribute allows, so raise the attribute too.
+= Oyunda bir yetenek yalnızca bağlı olduğu özelliğin izin verdiği kadar çalışır; özelliği de yükseltin.
+
+Materials, food, medicine and ammo can be added. Gear, mods, schematics and building blocks can't.
+= Malzeme, yiyecek, ilaç ve mühimmat eklenebilir. Ekipman, modlar, şemalar ve yapı blokları eklenemez.
+
+Max every crafting skill
+= Tüm üretim becerilerini en üste çıkar
+
+Raises the iron, wood, stone, cloth, parts and other crafting materials you carry to a full stack each. Food, medicine, ammo, coins and gear are left alone.
+= Taşıdığınız demir, odun, taş, kumaş, parça ve diğer üretim malzemelerinin her birini tam yığına çıkarır. Yiyecek, ilaç, mühimmat, para ve ekipmana dokunulmaz.
+
+Read every book
+= Tüm kitapları oku
+
+Sets every crafting skill to its highest level, as if you had read all its magazines.
+= Her üretim becerisini, tüm dergilerini okumuşsunuz gibi en yüksek seviyeye getirir.
+
+Sets every weapon, tool and armour piece in your toolbelt and backpack to full durability.
+= Alet kemerinizdeki ve sırt çantanızdaki tüm silah, alet ve zırh parçalarını tam dayanıklılığa getirir.
+
+Sets health, stamina, food and water to the most they can be right now.
+= Sağlığı, dayanıklılığı, yiyeceği ve suyu şu an olabilecek en yüksek değere getirir.
+
+The highest level is {0}.
+= En yüksek seviye {0}.
+
+The number beside a weapon, tool or armour piece is its quality.
+= Bir silahın, aletin veya zırh parçasının yanındaki sayı kalitesidir.
+
+The numbers are the volumes you have read. A series' bonus comes with all seven.
+= Sayılar okuduğunuz ciltlerdir. Serinin bonusu yedisi de okununca gelir.
+
+These go up by 1 for each magazine you read.
+= Okuduğunuz her dergiyle 1 artar.
+
+Ticks every volume of every book series, which also gives each series' bonus.
+= Her kitap serisinin tüm ciltlerini işaretler; böylece her serinin bonusu da gelir.
+
+To edit what you carry, open the file from its own Player folder. The names come from itemmappings.nim in the folder above it. Works with versions 1.0 to 2.6.
+= Taşıdıklarınızı düzenlemek için dosyayı kendi Player klasöründen açın. Adlar bir üst klasördeki itemmappings.nim dosyasından gelir. 1.0 ile 2.6 arası sürümlerde çalışır.
+
+Toolbelt
+= Alet kemeri
+
 # src/game_ui/dyson_sphere.rs
 
 Depot {0}
@@ -34515,12 +34574,6 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 = Steam\userdata\<account>\582010\remote içindeki SAVEDATA1000, Iceborne öncesi (şifresi çözülür, kaydederken yeniden şifrelenip imzalanır); Iceborne'dan beri yazılan kayıtlar henüz desteklenmiyor. Her avcının zenny ve araştırma puanları ile eşya, cephane, malzeme ve süs kutularındaki yığınlar (1 ile 9.999 arası) ve eşya ile cephane keselerindeki yığınlar (taşıma sınırına kadar). Rütbeler, ekipman ve geri kalanı Ağaç'ta. Önce oyunu kapatın ve Steam Cloud'un eşitlemeyi bitirmesini bekleyin, yoksa kendi kopyasını geri koyabilir. Diğer oyuncular avcınızı çevrimiçi görür, bu yüzden oyunun verebileceği değerler kullanın.
 
 # 7 Days to Die
-<id>.ttp from %APPDATA%\\7DaysToDie\\Saves\\<world>\\<save>\\Player (on a server, in its Saves folder). The player level, unspent skill points and the five attributes (1 to 10), read from the progression block; checked on player files of versions 1.0 to 2.x (file versions 55 and 57). Perks, books, inventory and the rest stay in the Tree. Close the game or stop the server first; on servers that use EasyAntiCheat, change only your own worlds.
-= %APPDATA%\7DaysToDie\Saves\<world>\<save>\Player içindeki <id>.ttp (sunucuda kendi Saves klasöründe). Oyuncu seviyesi, harcanmamış yetenek puanları ve beş özellik (1 ile 10 arası), ilerleme bloğundan okunur; 1.0 ile 2.x sürümlerinin oyuncu dosyalarında denetlendi (dosya sürümleri 55 ve 57). Yetenekler, kitaplar, envanter ve geri kalanı Ağaç'ta. Önce oyunu kapatın veya sunucuyu durdurun; EasyAntiCheat kullanan sunucularda yalnızca kendi dünyalarınızı değiştirin.
-
-Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x
-= Oyun ekranı: bir oyuncu .ttp dosyasından oyuncu seviyesi, harcanmamış yetenek puanları ve beş özellik (yalnızca ilerleme bloğu okunup yerinde değiştirilir, dosyanın geri kalanı olduğu gibi kalır). 1.0 ile 2.x sürümlerinin herkese açık oyuncu dosyalarında denetlendi
-
 # Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
 Raises every crafting material in the item box to 9,999, the most the box holds of one item. Only materials already in the box are raised. Consumables, ammo, trade-in goods and collaboration items stay as they are.
 = Sandıktaki her üretim malzemesini, bir eşya için en yüksek sayı olan 9.999'a çıkarır. Yalnızca sandıkta zaten bulunan malzemeler artar. Tüketilenler, mühimmat, satılık mallar ve iş birliği eşyaları olduğu gibi kalır.

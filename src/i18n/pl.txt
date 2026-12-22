@@ -747,6 +747,65 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Przeszukaj dyski ponownie
 
+# src/game_ui/seven_days.rs
+
+7 Days to Die
+= 7 Days to Die
+
+Already done.
+= Już zrobione.
+
+Crafting skills
+= Umiejętności wytwarzania
+
+Game screen: level and skill points, health, stamina, food and water, attributes, perks, crafting skills and every book, plus the toolbelt and backpack: stack amounts, gear quality and repairs, adding materials, food, medicine and ammo by name, and a Max crafting materials button
+= Ekran gry: poziom i punkty umiejętności, zdrowie, wytrzymałość, jedzenie i woda, atrybuty, atuty, umiejętności wytwarzania i wszystkie książki, a także pas i plecak: ilości, jakość i naprawa ekwipunku, dodawanie materiałów, jedzenia, leków i amunicji po nazwie oraz przycisk maksymalnych materiałów
+
+In the game a perk only works as far as its attribute allows, so raise the attribute too.
+= W grze atut działa tylko w takim stopniu, na jaki pozwala jego atrybut, więc podnieś też atrybut.
+
+Materials, food, medicine and ammo can be added. Gear, mods, schematics and building blocks can't.
+= Można dodawać materiały, jedzenie, leki i amunicję, ale nie ekwipunek, modyfikacje, schematy ani bloki.
+
+Max every crafting skill
+= Maksymalizuj umiejętności wytwarzania
+
+Raises the iron, wood, stone, cloth, parts and other crafting materials you carry to a full stack each. Food, medicine, ammo, coins and gear are left alone.
+= Uzupełnia żelazo, drewno, kamień, tkaninę, części i inne niesione materiały do pełnego stosu każdy. Jedzenie, leki, amunicja, monety i ekwipunek pozostają bez zmian.
+
+Read every book
+= Przeczytaj wszystkie książki
+
+Sets every crafting skill to its highest level, as if you had read all its magazines.
+= Ustawia każdą umiejętność wytwarzania na najwyższy poziom, jakby przeczytano wszystkie jej czasopisma.
+
+Sets every weapon, tool and armour piece in your toolbelt and backpack to full durability.
+= Przywraca pełną wytrzymałość każdej broni, narzędziu i części pancerza w pasie i plecaku.
+
+Sets health, stamina, food and water to the most they can be right now.
+= Ustawia zdrowie, wytrzymałość, jedzenie i wodę na największe wartości możliwe w tej chwili.
+
+The highest level is {0}.
+= Najwyższy poziom to {0}.
+
+The number beside a weapon, tool or armour piece is its quality.
+= Liczba przy broni, narzędziu lub części pancerza to jej jakość.
+
+The numbers are the volumes you have read. A series' bonus comes with all seven.
+= Liczby to przeczytane tomy. Premia za serię przychodzi po wszystkich siedmiu.
+
+These go up by 1 for each magazine you read.
+= Rosną o 1 z każdym przeczytanym czasopismem.
+
+Ticks every volume of every book series, which also gives each series' bonus.
+= Zaznacza każdy tom każdej serii książek, co daje też premię za każdą serię.
+
+To edit what you carry, open the file from its own Player folder. The names come from itemmappings.nim in the folder above it. Works with versions 1.0 to 2.6.
+= Aby edytować to, co niesiesz, otwórz plik z jego folderu Player. Nazwy pochodzą z itemmappings.nim w folderze wyżej. Działa z wersjami od 1.0 do 2.6.
+
+Toolbelt
+= Pas
+
 # src/game_ui/dyson_sphere.rs
 
 Depot {0}
@@ -34518,12 +34577,6 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 = SAVEDATA1000 z Steam\userdata\<account>\582010\remote, sprzed Iceborne (odszyfrowany, a przy zapisie ponownie zaszyfrowany i podpisany); zapisy utworzone od Iceborne nie są jeszcze obsługiwane. Zenny i punkty badań każdego łowcy oraz stosy w skrzyniach przedmiotów, amunicji, materiałów i ozdób (od 1 do 9999) oraz w torbach na przedmioty i amunicję (do limitu noszenia). Rangi, ekwipunek i reszta są w Drzewie. Najpierw zamknij grę i poczekaj, aż Steam Cloud skończy synchronizację, inaczej może przywrócić własną kopię. Inni gracze widzą twojego łowcę online, więc używaj wartości, które gra mogłaby dać.
 
 # 7 Days to Die
-<id>.ttp from %APPDATA%\\7DaysToDie\\Saves\\<world>\\<save>\\Player (on a server, in its Saves folder). The player level, unspent skill points and the five attributes (1 to 10), read from the progression block; checked on player files of versions 1.0 to 2.x (file versions 55 and 57). Perks, books, inventory and the rest stay in the Tree. Close the game or stop the server first; on servers that use EasyAntiCheat, change only your own worlds.
-= <id>.ttp z %APPDATA%\7DaysToDie\Saves\<world>\<save>\Player (na serwerze w jego folderze Saves). Poziom gracza, niewydane punkty umiejętności i pięć atrybutów (od 1 do 10), odczytane z bloku postępów; sprawdzone na plikach gracza z wersji od 1.0 do 2.x (wersje pliku 55 i 57). Atuty, książki, ekwipunek i reszta są w Drzewie. Najpierw zamknij grę lub zatrzymaj serwer; na serwerach z EasyAntiCheat zmieniaj tylko własne światy.
-
-Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x
-= Ekran gry: poziom gracza, niewydane punkty umiejętności i pięć atrybutów z pliku gracza .ttp (odczytywany i zmieniany na miejscu jest tylko blok postępów, więc reszta pliku zostaje bez zmian). Sprawdzone na publicznych plikach gracza z wersji od 1.0 do 2.x
-
 # Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
 Raises every crafting material in the item box to 9,999, the most the box holds of one item. Only materials already in the box are raised. Consumables, ammo, trade-in goods and collaboration items stay as they are.
 = Podnosi każdy materiał rzemieślniczy w skrzyni do 9 999, największej liczby jednego przedmiotu. Zwiększane są tylko materiały, które już tam są. Przedmioty zużywalne, amunicja, towary na sprzedaż i przedmioty z kolaboracji pozostają bez zmian.
