@@ -114,6 +114,13 @@
 - Super Mario Sunshine, Luigi's Mansion and The Wind Waker: collectibles that share a description are numbered, so every blue coin, money spot and decoration can be changed.
 - Noita: every spell in your wands and bag shows by name. Swap it for another, make it always cast or give it unlimited uses, and change what your flasks and pouches hold.
 - Rogue Legacy 2: new screen for gold, ore, aether, the Living Safe, the heir's class, weapon, talent, spell and traits, New Game Plus and the house rules.
+- Donkey Kong Country: Tropical Freeze: new screen for Banana Coins, balloons and the items from Funky's shop.
+- Kirby and the Forgotten Land: new screen for Star Coins, Rare Stones, stages, Copy Abilities and figures.
+- Kirby Star Allies: new screen for lives, Point Stars, stages and Dream Friends in all three files.
+- Mario Kart 8 Deluxe: new screen for total coins, drifts and turbos.
+- Metroid Dread: new screen for energy, missiles, Power Bombs, suits, beams and abilities.
+- Super Mario Bros. Wonder: new screen for coins, Flower Coins and lives.
+- Super Mario Odyssey: new screen for coins, Power Moons, outfits, caps, souvenirs and stickers.
 
 ## 0.9.15
 

@@ -894,12 +894,19 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Switch</strong> (5)</summary>
+<summary><strong>Switch</strong> (12)</summary>
 
 | Game | Screen |
 |---|---|
 | Animal Crossing: New Horizons | *Resident* (`personal.dat` in a Villager folder): Bells, Nook Miles, hotel tickets, every item in the pockets and storage, recipes and reactions, with a Max crafting materials button that fills stacks to 30. *Island* (`main.dat`): hemisphere, airport colour, native fruit and flower, turnip prices, villagers and their friendship with each resident, house levels and loans. Keep the header file beside each save. |
+| Donkey Kong Country: Tropical Freeze | *Items* (`save.bin`): Banana Coins, red, blue and green balloons, Squawks, Crash Guards, Heart Boosts, Banana Juice and the three Kong barrels. |
 | Fire Emblem Engage | *Army* (`Auto` and `Manual` files): money, bond fragments, difficulty and mode, every character's class, level, experience, skill points, stats, inherited skills and equipment, the convoy, items, ingots with a Max crafting materials button, Emblem bonds, supports and bond rings. |
+| Kirby and the Forgotten Land | *Kirby* (`file0` to `file2`): Star Coins, Rare Stones, the stages cleared with their hidden Waddle Dees and missions, Copy Abilities and figures. |
+| Kirby Star Allies | *Files* (`savedata.dat`): lives and Point Stars of each file, the stages opened and cleared with their Big Switches, and Dream Friends. |
+| Mario Kart 8 Deluxe | *Records* (`userdata.dat`): total coins, which unlock kart parts, and the counts of drifts, jump boosts and turbos. |
+| Metroid Dread | *Samus* (`common.bmssv`): energy, missiles and Power Bombs with their maximums, play time, and every suit, beam, missile, Morph Ball, movement and Aeion ability. |
+| Super Mario Bros. Wonder | *Mario* (`game_data.sav`): coins, Flower Coins and the lives of all four players. |
+| Super Mario Odyssey | *Mario* (`File1.bin` to `File5.bin`): coins, the Life-Up Heart, Assist Mode, the Jump-Rope Challenge and Beach Volleyball records, every Power Moon by kingdom, and outfits, caps, souvenirs and stickers. Moons that move a kingdom's story on are shown but left to the game. |
 | Super Smash Bros. Ultimate | *Main*: gold, tickets, hammers, snacks, SP and the spirit board item counts, from Switch `system_data.bin`. |
 | Xenoblade Chronicles 2 | Gold, every driver's bonus experience, SP, ideas and weapon points, and items by name: collectibles, core crystals, core chips, accessories, aux cores, pouch items, boosters and treasure, with Max crafting materials (99 each). Switch saves from an emulator or a dump. |
 | Xenoblade Chronicles 3 | Gold, Nopon Coins, ether cylinders, play time, every character's level and experience, class ranks and unlocks for the six main characters, gem levels, and all collectibles and accessories by name, with Max crafting materials (99 each). Switch saves from an emulator or a dump. |

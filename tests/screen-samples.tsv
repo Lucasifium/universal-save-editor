@@ -76,6 +76,7 @@ Cult of the Lamb	sample	public fixtures from the Cult-of-the-Lamb-Save-Editor (J
 Cuphead	sample	public fixture from the savefiles repository
 Cyberdimension Neptunia: 4 Goddesses Online	sample	public saves from a save-sharing site
 Cyberpunk	sample	public fixture from the Game-Saves repository
+Donkey Kong Country: Tropical Freeze	sample	public save from a Switch save repository
 DREDGE	sample	public fixture from the Game-Saves repository
 DarkSouls1	sample	public saves from a save-sharing site
 DarkSouls2	sample	public saves from a save-sharing site
@@ -220,6 +221,8 @@ Kingdom Rush 5: Alliance TD	sample	public saves from a public backup repository
 Kingdom Rush Origins	sample	public save from savegame.pro and a public backup repository
 Kingdom Rush Vengeance	sample	public saves from savegame.pro and a public backup repository
 Kingdom Rush and Kingdom Rush Frontiers	sample	public saves from savegame.pro and a public backup repository (the Frontiers save has no gems field)
+Kirby and the Forgotten Land	sample	public save from a Switch save repository
+Kirby Star Allies	sample	public save from a Switch save repository
 Kiwami	sample	public fixture from the Game-Saves repository
 Kotor	sample	public saves from savegame.pro (pc-star-wars-knights-of-the-old-republic-savegame)
 LEGO Star Wars: The Skywalker Saga	sample	public save from savegame.pro (pc-lego-star-wars-the-skywalker-saga-savegame)
@@ -237,10 +240,12 @@ Maneater	sample	public save from savegameworld.com (pc-maneater-savegame)
 Mario & Luigi: Dream Team	sample	public save from a save-editor repository (MIT)
 Mario Kart 64	sample	public fixture from the game-tools-collection repository
 Mario Kart 7	none	no public save found
+Mario Kart 8 Deluxe	sample	public save from a Switch save repository
 MassEffect	sample	public fixture from the trilogy-save-editor repository
 Master of Orion II	sample	public fixture from the masteroforion2 repository
 Medieval Dynasty	sample	public saves from savegameworld.com (pc-medieval-dynasty-savegame)
 Metro	sample	public saves from savegameworld.com (Metro 2033 Redux, Last Light Redux and Exodus)
+Metroid Dread	sample	public saves of every stage of the game from a format research repository
 Mewgenics	none	no public save found
 Middle-earth: Shadow of War	sample	public save pack from a save-sharing site (two Steam saves)
 Mgsv	sample	public practice/speedrun save pack
@@ -389,6 +394,8 @@ SugarCube	sample	public test fixtures of the SavePrism project
 SULFUR	sample	public save from a save-sharing site
 Super Kirby Clash	sample	public sample save from the savegame-editors repository (MIT)
 Super Mario 64	sample	public fixture from the game-tools-collection repository
+Super Mario Bros. Wonder	sample	public save from a Switch save repository
+Super Mario Odyssey	sample	public saves from a Switch save repository and a save editor's repository
 Super Mario Sunshine	sample	public fixture from the game-tools-collection repository
 Super Metroid	sample	public fixture from the game-tools-collection repository
 Super Smash Bros. (N64)	sample	public fixture from the game-tools-collection repository

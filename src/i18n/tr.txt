@@ -43722,3 +43722,204 @@ Next to a fireplace (2)
 
 Next to a fireplace (3)
 = Bir şöminenin yanında (3)
+
+Close the game or emulator first. Moons you tick still have to be put into the Odyssey. The ones that move a kingdom's story on are left to the game. Names show in English.
+= Önce oyunu veya emülatörü kapat. İşaretlediğin ayların yine de Odyssey'ye konması gerekir. Bir krallığın hikâyesini ilerletenler oyuna bırakılır. Adlar İngilizce görünür.
+
+File1.bin to File5.bin from the Switch game: coins, Power Moons by kingdom, outfits, caps, souvenirs and stickers.
+= Switch oyunundan File1.bin ile File5.bin arası: altınlar, krallıklara göre Güç Ayları, kıyafetler, şapkalar, hediyelikler ve çıkartmalar.
+
+Moons collected
+= Toplanan aylar
+
+Power Moons
+= Güç Ayları
+
+Life-Up Heart
+= Can Artırıcı Kalp
+
+Assist Mode
+= Yardım Modu
+
+Coins collected in all
+= Toplam toplanan altın
+
+Jump-Rope Challenge
+= İp atlama
+
+Beach Volleyball
+= Plaj voleybolu
+
+Souvenirs
+= Hediyelikler
+
+there is no free slot left
+= boş yuva kalmadı
+
+Game screen: coins, the Life-Up Heart, Assist Mode, two mini-game records, every Power Moon by kingdom, and the outfits, caps, souvenirs and stickers Mario owns
+= Oyun ekranı: altınlar, Can Artırıcı Kalp, Yardım Modu, iki mini oyun rekoru, krallıklara göre her Güç Ayı ve Mario'nun kıyafetleri, şapkaları, hediyelikleri ve çıkartmaları
+
+File1.bin to File5.bin (title id 0100000000010000)
+= File1.bin ile File5.bin arası (başlık kimliği 0100000000010000)
+
+Banana Juice
+= Muz suyu
+
+Big Switch
+= Büyük düğme
+
+Blue Balloon
+= Mavi balon
+
+Close the game or emulator first.
+= Önce oyunu veya emülatörü kapat.
+
+Close the game or emulator first. Abilities you add early can open areas out of order, so keep a copy of the save.
+= Önce oyunu veya emülatörü kapat. Erken eklediğin yetenekler bölgeleri sıra dışı açabilir, bu yüzden kaydın bir kopyasını sakla.
+
+Close the game or emulator first. Hidden Waddle Dees and missions can be changed in stages you have cleared. Names show in English.
+= Önce oyunu veya emülatörü kapat. Gizli Waddle Dee'ler ve görevler tamamladığın bölümlerde değiştirilebilir. Adlar İngilizce görünür.
+
+Close the game or emulator first. Names show in English.
+= Önce oyunu veya emülatörü kapat. Adlar İngilizce görünür.
+
+Copy Abilities
+= Kopyalama yetenekleri
+
+Cranky Kong Barrel
+= Cranky Kong fıçısı
+
+Crash Guard
+= Çarpma koruması
+
+Diddy Kong Barrel
+= Diddy Kong fıçısı
+
+Dixie Kong Barrel
+= Dixie Kong fıçısı
+
+Dream Friends
+= Hayal arkadaşları
+
+Drifts
+= Driftler
+
+Figures
+= Figürler
+
+Flower Coins
+= Çiçek altınları
+
+Game screen: Banana Coins, balloons and the items from Funky's shop
+= Oyun ekranı: muz paraları, balonlar ve Funky'nin dükkânındaki eşyalar
+
+Game screen: Star Coins, Rare Stones, Waddle Dees, cleared stages, Copy Abilities and figures
+= Oyun ekranı: yıldız paraları, nadir taşlar, Waddle Dee'ler, tamamlanan bölümler, kopyalama yetenekleri ve figürler
+
+Game screen: coins, Flower Coins and the lives of all four players
+= Oyun ekranı: altınlar, çiçek altınları ve dört oyuncunun canları
+
+Game screen: energy, missiles and Power Bombs with their maximums, suits, beams, missiles and every other ability, and play time
+= Oyun ekranı: enerji, füzeler ve Güç Bombaları ile üst sınırları, giysiler, ışınlar, füzeler ve diğer tüm yetenekler, oynama süresi
+
+Game screen: for each file the lives, Point Stars, stages with their Big Switches, and Dream Friends
+= Oyun ekranı: her dosya için canlar, puan yıldızları, büyük düğmeleriyle bölümler ve hayal arkadaşları
+
+Game screen: total coins, drifts, jump boosts and turbos
+= Oyun ekranı: toplam altın, driftler, zıplama hızlanmaları ve turbolar
+
+Green Balloon
+= Yeşil balon
+
+Heart Boost
+= Ek kalp
+
+Hidden Waddle Dees
+= Gizli Waddle Dee'ler
+
+Jump Boosts
+= Zıplama hızlanmaları
+
+Maximum Power Bombs
+= En fazla Güç Bombası
+
+Maximum missiles
+= En fazla füze
+
+Mini-Turbos
+= Mini turbolar
+
+Missions done
+= Tamamlanan görevler
+
+Player 3
+= Oyuncu 3
+
+Player 4
+= Oyuncu 4
+
+Point Stars
+= Puan yıldızları
+
+Power Bombs
+= Güç Bombaları
+
+Rare Stones
+= Nadir taşlar
+
+Rare piece
+= Nadir parça
+
+Red Balloon
+= Kırmızı balon
+
+Samus
+= Samus
+
+Squawks
+= Squawks
+
+Star Coins
+= Yıldız paraları
+
+Super Mini-Turbos
+= Süper mini turbolar
+
+Ultra Mini-Turbos
+= Ultra mini turbolar
+
+common.bmssv in a profile folder (title id 010093801237C000)
+= profil klasöründeki common.bmssv (başlık kimliği 010093801237C000)
+
+common.bmssv in a profile folder: energy, missiles, Power Bombs, suits, beams and abilities.
+= Profil klasöründeki common.bmssv: enerji, füzeler, Güç Bombaları, giysiler, ışınlar ve yetenekler.
+
+file0, file1 or file2 (title id 01004D300C5AE000)
+= file0, file1 veya file2 (başlık kimliği 01004D300C5AE000)
+
+file0, file1 or file2 from the Switch game: Star Coins, Rare Stones, Waddle Dees, Copy Abilities and figures.
+= Switch oyunundan file0, file1 veya file2: yıldız paraları, nadir taşlar, Waddle Dee'ler, kopyalama yetenekleri ve figürler.
+
+game_data.sav (title id 010015100B514000)
+= game_data.sav (başlık kimliği 010015100B514000)
+
+game_data.sav from the Switch game: coins, Flower Coins and every player's lives.
+= Switch oyunundan game_data.sav: altınlar, çiçek altınları ve her oyuncunun canları.
+
+save.bin (title id 0100C1F0051B6000)
+= save.bin (başlık kimliği 0100C1F0051B6000)
+
+save.bin from the Switch game: Banana Coins, balloons and the items from Funky's shop.
+= Switch oyunundan save.bin: muz paraları, balonlar ve Funky'nin dükkânındaki eşyalar.
+
+savedata.dat (title id 01007E3006DDA000)
+= savedata.dat (başlık kimliği 01007E3006DDA000)
+
+savedata.dat from the Switch game: lives, Point Stars, stages and Dream Friends in each of the three files.
+= Switch oyunundan savedata.dat: üç dosyanın her birinde canlar, puan yıldızları, bölümler ve hayal arkadaşları.
+
+userdata.dat (title id 0100152000022000)
+= userdata.dat (başlık kimliği 0100152000022000)
+
+userdata.dat from the Switch game: total coins, drifts and turbos.
+= Switch oyunundan userdata.dat: toplam altın, driftler ve turbolar.

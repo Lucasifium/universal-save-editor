@@ -43716,3 +43716,204 @@ Next to a fireplace (2)
 
 Next to a fireplace (3)
 = 壁炉旁 (3)
+
+Close the game or emulator first. Moons you tick still have to be put into the Odyssey. The ones that move a kingdom's story on are left to the game. Names show in English.
+= 请先关闭游戏或模拟器。勾选的力量之月仍需放入奥德赛号。推进王国剧情的月亮只能在游戏中获得。名称以英文显示。
+
+File1.bin to File5.bin from the Switch game: coins, Power Moons by kingdom, outfits, caps, souvenirs and stickers.
+= Switch 版的 File1.bin 至 File5.bin：金币、各王国的力量之月、服装、帽子、纪念品和贴纸。
+
+Moons collected
+= 已收集的力量之月
+
+Power Moons
+= 力量之月
+
+Life-Up Heart
+= 生命上限心心
+
+Assist Mode
+= 辅助模式
+
+Coins collected in all
+= 累计收集的金币
+
+Jump-Rope Challenge
+= 跳绳
+
+Beach Volleyball
+= 沙滩排球
+
+Souvenirs
+= 纪念品
+
+there is no free slot left
+= 没有空位了
+
+Game screen: coins, the Life-Up Heart, Assist Mode, two mini-game records, every Power Moon by kingdom, and the outfits, caps, souvenirs and stickers Mario owns
+= 游戏界面：金币、生命上限心心、辅助模式、两项小游戏纪录、各王国的全部力量之月，以及马力欧拥有的服装、帽子、纪念品和贴纸
+
+File1.bin to File5.bin (title id 0100000000010000)
+= File1.bin 至 File5.bin（游戏 ID 0100000000010000）
+
+Banana Juice
+= 香蕉汁
+
+Big Switch
+= 大开关
+
+Blue Balloon
+= 蓝气球
+
+Close the game or emulator first.
+= 请先关闭游戏或模拟器。
+
+Close the game or emulator first. Abilities you add early can open areas out of order, so keep a copy of the save.
+= 请先关闭游戏或模拟器。过早添加的能力可能会打乱区域的开启顺序，请保留一份存档副本。
+
+Close the game or emulator first. Hidden Waddle Dees and missions can be changed in stages you have cleared. Names show in English.
+= 请先关闭游戏或模拟器。隐藏的瓦豆鲁迪和任务可在已通过的关卡中修改。名称以英文显示。
+
+Close the game or emulator first. Names show in English.
+= 请先关闭游戏或模拟器。名称以英文显示。
+
+Copy Abilities
+= 复制能力
+
+Cranky Kong Barrel
+= 酷奇刚木桶
+
+Crash Guard
+= 碰撞保护
+
+Diddy Kong Barrel
+= 迪迪刚木桶
+
+Dixie Kong Barrel
+= 蒂克西刚木桶
+
+Dream Friends
+= 梦幻伙伴
+
+Drifts
+= 漂移次数
+
+Figures
+= 手办
+
+Flower Coins
+= 花朵硬币
+
+Game screen: Banana Coins, balloons and the items from Funky's shop
+= 游戏界面：香蕉硬币、气球和放克刚商店的道具
+
+Game screen: Star Coins, Rare Stones, Waddle Dees, cleared stages, Copy Abilities and figures
+= 游戏界面：星星币、稀有石、瓦豆鲁迪、已通过的关卡、复制能力和手办
+
+Game screen: coins, Flower Coins and the lives of all four players
+= 游戏界面：金币、花朵硬币和四名玩家的剩余命数
+
+Game screen: energy, missiles and Power Bombs with their maximums, suits, beams, missiles and every other ability, and play time
+= 游戏界面：能量、导弹、强力炸弹及其上限，服装、光束、导弹和其他所有能力，以及游戏时间
+
+Game screen: for each file the lives, Point Stars, stages with their Big Switches, and Dream Friends
+= 游戏界面：每个档案的剩余命数、点数星星、关卡及其大开关，以及梦幻伙伴
+
+Game screen: total coins, drifts, jump boosts and turbos
+= 游戏界面：金币总数、漂移、跳跃加速和涡轮次数
+
+Green Balloon
+= 绿气球
+
+Heart Boost
+= 额外红心
+
+Hidden Waddle Dees
+= 隐藏的瓦豆鲁迪
+
+Jump Boosts
+= 跳跃加速次数
+
+Maximum Power Bombs
+= 强力炸弹上限
+
+Maximum missiles
+= 导弹上限
+
+Mini-Turbos
+= 迷你涡轮次数
+
+Missions done
+= 已完成任务
+
+Player 3
+= 玩家 3
+
+Player 4
+= 玩家 4
+
+Point Stars
+= 点数星星
+
+Power Bombs
+= 强力炸弹
+
+Rare Stones
+= 稀有石
+
+Rare piece
+= 稀有拼图
+
+Red Balloon
+= 红气球
+
+Samus
+= 萨姆斯
+
+Squawks
+= 斯夸克斯
+
+Star Coins
+= 星星币
+
+Super Mini-Turbos
+= 超级迷你涡轮次数
+
+Ultra Mini-Turbos
+= 究极迷你涡轮次数
+
+common.bmssv in a profile folder (title id 010093801237C000)
+= 配置文件夹中的 common.bmssv（游戏 ID 010093801237C000）
+
+common.bmssv in a profile folder: energy, missiles, Power Bombs, suits, beams and abilities.
+= 配置文件夹中的 common.bmssv：能量、导弹、强力炸弹、服装、光束和能力。
+
+file0, file1 or file2 (title id 01004D300C5AE000)
+= file0、file1 或 file2（游戏 ID 01004D300C5AE000）
+
+file0, file1 or file2 from the Switch game: Star Coins, Rare Stones, Waddle Dees, Copy Abilities and figures.
+= Switch 版的 file0、file1 或 file2：星星币、稀有石、瓦豆鲁迪、复制能力和手办。
+
+game_data.sav (title id 010015100B514000)
+= game_data.sav（游戏 ID 010015100B514000）
+
+game_data.sav from the Switch game: coins, Flower Coins and every player's lives.
+= Switch 版的 game_data.sav：金币、花朵硬币和每名玩家的剩余命数。
+
+save.bin (title id 0100C1F0051B6000)
+= save.bin（游戏 ID 0100C1F0051B6000）
+
+save.bin from the Switch game: Banana Coins, balloons and the items from Funky's shop.
+= Switch 版的 save.bin：香蕉硬币、气球和放克刚商店的道具。
+
+savedata.dat (title id 01007E3006DDA000)
+= savedata.dat（游戏 ID 01007E3006DDA000）
+
+savedata.dat from the Switch game: lives, Point Stars, stages and Dream Friends in each of the three files.
+= Switch 版的 savedata.dat：三个档案各自的剩余命数、点数星星、关卡和梦幻伙伴。
+
+userdata.dat (title id 0100152000022000)
+= userdata.dat（游戏 ID 0100152000022000）
+
+userdata.dat from the Switch game: total coins, drifts and turbos.
+= Switch 版的 userdata.dat：金币总数、漂移和涡轮次数。

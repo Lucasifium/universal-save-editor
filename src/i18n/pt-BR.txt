@@ -43724,3 +43724,204 @@ Next to a fireplace (2)
 
 Next to a fireplace (3)
 = Ao lado de uma lareira (3)
+
+Close the game or emulator first. Moons you tick still have to be put into the Odyssey. The ones that move a kingdom's story on are left to the game. Names show in English.
+= Feche antes o jogo ou emulador. As luas que você marcar ainda precisam ser colocadas na Odyssey. As que avançam a história de um reino ficam por conta do jogo. Os nomes aparecem em inglês.
+
+File1.bin to File5.bin from the Switch game: coins, Power Moons by kingdom, outfits, caps, souvenirs and stickers.
+= File1.bin a File5.bin do jogo de Switch: moedas, luas por reino, trajes, bonés, lembranças e adesivos.
+
+Moons collected
+= Luas coletadas
+
+Power Moons
+= Luas
+
+Life-Up Heart
+= Coração Vida Extra
+
+Assist Mode
+= Modo assistido
+
+Coins collected in all
+= Moedas coletadas no total
+
+Jump-Rope Challenge
+= Pular corda
+
+Beach Volleyball
+= Vôlei de praia
+
+Souvenirs
+= Lembranças
+
+there is no free slot left
+= não há mais espaço livre
+
+Game screen: coins, the Life-Up Heart, Assist Mode, two mini-game records, every Power Moon by kingdom, and the outfits, caps, souvenirs and stickers Mario owns
+= Tela do jogo: moedas, Coração Vida Extra, modo assistido, dois recordes de minijogos, todas as luas por reino e os trajes, bonés, lembranças e adesivos do Mario
+
+File1.bin to File5.bin (title id 0100000000010000)
+= File1.bin a File5.bin (ID do título 0100000000010000)
+
+Banana Juice
+= Suco de banana
+
+Big Switch
+= Interruptor grande
+
+Blue Balloon
+= Balão azul
+
+Close the game or emulator first.
+= Feche antes o jogo ou emulador.
+
+Close the game or emulator first. Abilities you add early can open areas out of order, so keep a copy of the save.
+= Feche antes o jogo ou emulador. Habilidades adicionadas cedo demais podem abrir áreas fora de ordem, então guarde uma cópia do save.
+
+Close the game or emulator first. Hidden Waddle Dees and missions can be changed in stages you have cleared. Names show in English.
+= Feche antes o jogo ou emulador. Os Waddle Dees escondidos e as missões podem ser alterados nas fases concluídas. Os nomes aparecem em inglês.
+
+Close the game or emulator first. Names show in English.
+= Feche antes o jogo ou emulador. Os nomes aparecem em inglês.
+
+Copy Abilities
+= Habilidades de cópia
+
+Cranky Kong Barrel
+= Barril do Cranky Kong
+
+Crash Guard
+= Proteção contra batidas
+
+Diddy Kong Barrel
+= Barril do Diddy Kong
+
+Dixie Kong Barrel
+= Barril da Dixie Kong
+
+Dream Friends
+= Amigos dos sonhos
+
+Drifts
+= Derrapagens
+
+Figures
+= Miniaturas
+
+Flower Coins
+= Moedas de flor
+
+Game screen: Banana Coins, balloons and the items from Funky's shop
+= Tela do jogo: moedas de banana, balões e os itens da loja do Funky
+
+Game screen: Star Coins, Rare Stones, Waddle Dees, cleared stages, Copy Abilities and figures
+= Tela do jogo: moedas estrela, pedras raras, Waddle Dees, fases concluídas, habilidades de cópia e miniaturas
+
+Game screen: coins, Flower Coins and the lives of all four players
+= Tela do jogo: moedas, moedas de flor e as vidas dos quatro jogadores
+
+Game screen: energy, missiles and Power Bombs with their maximums, suits, beams, missiles and every other ability, and play time
+= Tela do jogo: energia, mísseis e superbombas com seus máximos, trajes, raios, mísseis e todas as outras habilidades, e o tempo de jogo
+
+Game screen: for each file the lives, Point Stars, stages with their Big Switches, and Dream Friends
+= Tela do jogo: em cada arquivo, as vidas, estrelas de pontos, fases com seus interruptores grandes e amigos dos sonhos
+
+Game screen: total coins, drifts, jump boosts and turbos
+= Tela do jogo: total de moedas, derrapagens, impulsos de salto e turbos
+
+Green Balloon
+= Balão verde
+
+Heart Boost
+= Coração extra
+
+Hidden Waddle Dees
+= Waddle Dees escondidos
+
+Jump Boosts
+= Impulsos de salto
+
+Maximum Power Bombs
+= Máximo de superbombas
+
+Maximum missiles
+= Máximo de mísseis
+
+Mini-Turbos
+= Miniturbos
+
+Missions done
+= Missões cumpridas
+
+Player 3
+= Jogador 3
+
+Player 4
+= Jogador 4
+
+Point Stars
+= Estrelas de pontos
+
+Power Bombs
+= Superbombas
+
+Rare Stones
+= Pedras raras
+
+Rare piece
+= Peça rara
+
+Red Balloon
+= Balão vermelho
+
+Samus
+= Samus
+
+Squawks
+= Squawks
+
+Star Coins
+= Moedas estrela
+
+Super Mini-Turbos
+= Superminiturbos
+
+Ultra Mini-Turbos
+= Ultraminiturbos
+
+common.bmssv in a profile folder (title id 010093801237C000)
+= common.bmssv em uma pasta de perfil (ID do título 010093801237C000)
+
+common.bmssv in a profile folder: energy, missiles, Power Bombs, suits, beams and abilities.
+= common.bmssv em uma pasta de perfil: energia, mísseis, superbombas, trajes, raios e habilidades.
+
+file0, file1 or file2 (title id 01004D300C5AE000)
+= file0, file1 ou file2 (ID do título 01004D300C5AE000)
+
+file0, file1 or file2 from the Switch game: Star Coins, Rare Stones, Waddle Dees, Copy Abilities and figures.
+= file0, file1 ou file2 do jogo de Switch: moedas estrela, pedras raras, Waddle Dees, habilidades de cópia e miniaturas.
+
+game_data.sav (title id 010015100B514000)
+= game_data.sav (ID do título 010015100B514000)
+
+game_data.sav from the Switch game: coins, Flower Coins and every player's lives.
+= game_data.sav do jogo de Switch: moedas, moedas de flor e as vidas de cada jogador.
+
+save.bin (title id 0100C1F0051B6000)
+= save.bin (ID do título 0100C1F0051B6000)
+
+save.bin from the Switch game: Banana Coins, balloons and the items from Funky's shop.
+= save.bin do jogo de Switch: moedas de banana, balões e os itens da loja do Funky.
+
+savedata.dat (title id 01007E3006DDA000)
+= savedata.dat (ID do título 01007E3006DDA000)
+
+savedata.dat from the Switch game: lives, Point Stars, stages and Dream Friends in each of the three files.
+= savedata.dat do jogo de Switch: vidas, estrelas de pontos, fases e amigos dos sonhos em cada um dos três arquivos.
+
+userdata.dat (title id 0100152000022000)
+= userdata.dat (ID do título 0100152000022000)
+
+userdata.dat from the Switch game: total coins, drifts and turbos.
+= userdata.dat do jogo de Switch: total de moedas, derrapagens e turbos.

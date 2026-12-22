@@ -43880,3 +43880,204 @@ Next to a fireplace (2)
 
 Next to a fireplace (3)
 = Neben einem Kamin (3)
+
+Close the game or emulator first. Moons you tick still have to be put into the Odyssey. The ones that move a kingdom's story on are left to the game. Names show in English.
+= Schließe zuerst das Spiel oder den Emulator. Angehakte Monde müssen noch in die Odyssey geladen werden. Monde, die die Geschichte eines Landes voranbringen, bleiben dem Spiel überlassen. Namen erscheinen auf Englisch.
+
+File1.bin to File5.bin from the Switch game: coins, Power Moons by kingdom, outfits, caps, souvenirs and stickers.
+= File1.bin bis File5.bin aus dem Switch-Spiel: Münzen, Monde nach Land, Outfits, Mützen, Souvenirs und Sticker.
+
+Moons collected
+= Gesammelte Monde
+
+Power Moons
+= Monde
+
+Life-Up Heart
+= Extraherz
+
+Assist Mode
+= Hilfemodus
+
+Coins collected in all
+= Insgesamt gesammelte Münzen
+
+Jump-Rope Challenge
+= Seilspringen
+
+Beach Volleyball
+= Beachvolleyball
+
+Souvenirs
+= Souvenirs
+
+there is no free slot left
+= es ist kein Platz mehr frei
+
+Game screen: coins, the Life-Up Heart, Assist Mode, two mini-game records, every Power Moon by kingdom, and the outfits, caps, souvenirs and stickers Mario owns
+= Spielbildschirm: Münzen, Extraherz, Hilfemodus, zwei Minispielrekorde, jeder Mond nach Land sowie Marios Outfits, Mützen, Souvenirs und Sticker
+
+File1.bin to File5.bin (title id 0100000000010000)
+= File1.bin bis File5.bin (Titel-ID 0100000000010000)
+
+Banana Juice
+= Bananensaft
+
+Big Switch
+= Großer Schalter
+
+Blue Balloon
+= Blauer Ballon
+
+Close the game or emulator first.
+= Schließe zuerst das Spiel oder den Emulator.
+
+Close the game or emulator first. Abilities you add early can open areas out of order, so keep a copy of the save.
+= Schließe zuerst das Spiel oder den Emulator. Zu früh hinzugefügte Fähigkeiten können Gebiete in falscher Reihenfolge öffnen, also behalte eine Kopie des Spielstands.
+
+Close the game or emulator first. Hidden Waddle Dees and missions can be changed in stages you have cleared. Names show in English.
+= Schließe zuerst das Spiel oder den Emulator. Versteckte Waddle Dees und Missionen lassen sich in geschafften Levels ändern. Namen erscheinen auf Englisch.
+
+Close the game or emulator first. Names show in English.
+= Schließe zuerst das Spiel oder den Emulator. Namen erscheinen auf Englisch.
+
+Copy Abilities
+= Kopierfähigkeiten
+
+Cranky Kong Barrel
+= Cranky-Kong-Fass
+
+Crash Guard
+= Crashschutz
+
+Diddy Kong Barrel
+= Diddy-Kong-Fass
+
+Dixie Kong Barrel
+= Dixie-Kong-Fass
+
+Dream Friends
+= Traumfreunde
+
+Drifts
+= Drifts
+
+Figures
+= Figuren
+
+Flower Coins
+= Blumenmünzen
+
+Game screen: Banana Coins, balloons and the items from Funky's shop
+= Spielansicht: Bananenmünzen, Ballons und die Gegenstände aus Funkys Laden
+
+Game screen: Star Coins, Rare Stones, Waddle Dees, cleared stages, Copy Abilities and figures
+= Spielansicht: Sternmünzen, seltene Steine, Waddle Dees, geschaffte Levels, Kopierfähigkeiten und Figuren
+
+Game screen: coins, Flower Coins and the lives of all four players
+= Spielansicht: Münzen, Blumenmünzen und die Leben aller vier Spieler
+
+Game screen: energy, missiles and Power Bombs with their maximums, suits, beams, missiles and every other ability, and play time
+= Spielansicht: Energie, Raketen und Superbomben samt Höchstwerten, Anzüge, Strahlen, Raketen und alle weiteren Fähigkeiten sowie die Spielzeit
+
+Game screen: for each file the lives, Point Stars, stages with their Big Switches, and Dream Friends
+= Spielansicht: für jede Datei die Leben, Punktesterne, Levels mit ihren großen Schaltern und Traumfreunde
+
+Game screen: total coins, drifts, jump boosts and turbos
+= Spielansicht: gesammelte Münzen, Drifts, Sprungturbos und Turbos
+
+Green Balloon
+= Grüner Ballon
+
+Heart Boost
+= Extraherz
+
+Hidden Waddle Dees
+= Versteckte Waddle Dees
+
+Jump Boosts
+= Sprungturbos
+
+Maximum Power Bombs
+= Maximale Superbomben
+
+Maximum missiles
+= Maximale Raketen
+
+Mini-Turbos
+= Miniturbos
+
+Missions done
+= Erledigte Missionen
+
+Player 3
+= Spieler 3
+
+Player 4
+= Spieler 4
+
+Point Stars
+= Punktesterne
+
+Power Bombs
+= Superbomben
+
+Rare Stones
+= Seltene Steine
+
+Rare piece
+= Seltenes Teil
+
+Red Balloon
+= Roter Ballon
+
+Samus
+= Samus
+
+Squawks
+= Squawks
+
+Star Coins
+= Sternmünzen
+
+Super Mini-Turbos
+= Super-Miniturbos
+
+Ultra Mini-Turbos
+= Ultra-Miniturbos
+
+common.bmssv in a profile folder (title id 010093801237C000)
+= common.bmssv in einem Profilordner (Titel-ID 010093801237C000)
+
+common.bmssv in a profile folder: energy, missiles, Power Bombs, suits, beams and abilities.
+= common.bmssv in einem Profilordner: Energie, Raketen, Superbomben, Anzüge, Strahlen und Fähigkeiten.
+
+file0, file1 or file2 (title id 01004D300C5AE000)
+= file0, file1 oder file2 (Titel-ID 01004D300C5AE000)
+
+file0, file1 or file2 from the Switch game: Star Coins, Rare Stones, Waddle Dees, Copy Abilities and figures.
+= file0, file1 oder file2 aus dem Switch-Spiel: Sternmünzen, seltene Steine, Waddle Dees, Kopierfähigkeiten und Figuren.
+
+game_data.sav (title id 010015100B514000)
+= game_data.sav (Titel-ID 010015100B514000)
+
+game_data.sav from the Switch game: coins, Flower Coins and every player's lives.
+= game_data.sav aus dem Switch-Spiel: Münzen, Blumenmünzen und die Leben aller Spieler.
+
+save.bin (title id 0100C1F0051B6000)
+= save.bin (Titel-ID 0100C1F0051B6000)
+
+save.bin from the Switch game: Banana Coins, balloons and the items from Funky's shop.
+= save.bin aus dem Switch-Spiel: Bananenmünzen, Ballons und die Gegenstände aus Funkys Laden.
+
+savedata.dat (title id 01007E3006DDA000)
+= savedata.dat (Titel-ID 01007E3006DDA000)
+
+savedata.dat from the Switch game: lives, Point Stars, stages and Dream Friends in each of the three files.
+= savedata.dat aus dem Switch-Spiel: Leben, Punktesterne, Levels und Traumfreunde in jeder der drei Dateien.
+
+userdata.dat (title id 0100152000022000)
+= userdata.dat (Titel-ID 0100152000022000)
+
+userdata.dat from the Switch game: total coins, drifts and turbos.
+= userdata.dat aus dem Switch-Spiel: gesammelte Münzen, Drifts und Turbos.

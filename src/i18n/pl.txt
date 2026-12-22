@@ -43725,3 +43725,204 @@ Next to a fireplace (2)
 
 Next to a fireplace (3)
 = Obok kominka (3)
+
+Close the game or emulator first. Moons you tick still have to be put into the Odyssey. The ones that move a kingdom's story on are left to the game. Names show in English.
+= Najpierw zamknij grę lub emulator. Zaznaczone księżyce trzeba jeszcze załadować do Odyssey. Te, które posuwają historię królestwa, zostają dla gry. Nazwy są po angielsku.
+
+File1.bin to File5.bin from the Switch game: coins, Power Moons by kingdom, outfits, caps, souvenirs and stickers.
+= File1.bin do File5.bin z gry na Switch: monety, księżyce według królestw, stroje, czapki, pamiątki i naklejki.
+
+Moons collected
+= Zebrane księżyce
+
+Power Moons
+= Księżyce mocy
+
+Life-Up Heart
+= Serce życia
+
+Assist Mode
+= Tryb pomocy
+
+Coins collected in all
+= Monety zebrane łącznie
+
+Jump-Rope Challenge
+= Skakanka
+
+Beach Volleyball
+= Siatkówka plażowa
+
+Souvenirs
+= Pamiątki
+
+there is no free slot left
+= nie ma już wolnego miejsca
+
+Game screen: coins, the Life-Up Heart, Assist Mode, two mini-game records, every Power Moon by kingdom, and the outfits, caps, souvenirs and stickers Mario owns
+= Ekran gry: monety, serce życia, tryb pomocy, dwa rekordy minigier, każdy księżyc według królestwa oraz stroje, czapki, pamiątki i naklejki Maria
+
+File1.bin to File5.bin (title id 0100000000010000)
+= File1.bin do File5.bin (ID tytułu 0100000000010000)
+
+Banana Juice
+= Sok bananowy
+
+Big Switch
+= Duży przełącznik
+
+Blue Balloon
+= Niebieski balon
+
+Close the game or emulator first.
+= Najpierw zamknij grę lub emulator.
+
+Close the game or emulator first. Abilities you add early can open areas out of order, so keep a copy of the save.
+= Najpierw zamknij grę lub emulator. Zdolności dodane zbyt wcześnie mogą otworzyć obszary poza kolejnością, więc zachowaj kopię zapisu.
+
+Close the game or emulator first. Hidden Waddle Dees and missions can be changed in stages you have cleared. Names show in English.
+= Najpierw zamknij grę lub emulator. Ukrytych Waddle Dee i misje można zmieniać na ukończonych etapach. Nazwy są po angielsku.
+
+Close the game or emulator first. Names show in English.
+= Najpierw zamknij grę lub emulator. Nazwy są po angielsku.
+
+Copy Abilities
+= Zdolności kopiowania
+
+Cranky Kong Barrel
+= Beczka Cranky Konga
+
+Crash Guard
+= Osłona przed zderzeniem
+
+Diddy Kong Barrel
+= Beczka Diddy Konga
+
+Dixie Kong Barrel
+= Beczka Dixie Kong
+
+Dream Friends
+= Przyjaciele ze snów
+
+Drifts
+= Drifty
+
+Figures
+= Figurki
+
+Flower Coins
+= Kwiatowe monety
+
+Game screen: Banana Coins, balloons and the items from Funky's shop
+= Ekran gry: bananowe monety, balony i przedmioty ze sklepu Funky'ego
+
+Game screen: Star Coins, Rare Stones, Waddle Dees, cleared stages, Copy Abilities and figures
+= Ekran gry: gwiezdne monety, rzadkie kamienie, Waddle Dee, ukończone etapy, zdolności kopiowania i figurki
+
+Game screen: coins, Flower Coins and the lives of all four players
+= Ekran gry: monety, kwiatowe monety i życia wszystkich czterech graczy
+
+Game screen: energy, missiles and Power Bombs with their maximums, suits, beams, missiles and every other ability, and play time
+= Ekran gry: energia, pociski i superbomby z ich maksimum, kombinezony, promienie, pociski i wszystkie inne zdolności oraz czas gry
+
+Game screen: for each file the lives, Point Stars, stages with their Big Switches, and Dream Friends
+= Ekran gry: dla każdego pliku życia, gwiazdki punktowe, etapy z dużymi przełącznikami i przyjaciele ze snów
+
+Game screen: total coins, drifts, jump boosts and turbos
+= Ekran gry: łączna liczba monet, drifty, doładowania ze skoków i turbo
+
+Green Balloon
+= Zielony balon
+
+Heart Boost
+= Dodatkowe serce
+
+Hidden Waddle Dees
+= Ukryci Waddle Dee
+
+Jump Boosts
+= Doładowania ze skoków
+
+Maximum Power Bombs
+= Maksimum superbomb
+
+Maximum missiles
+= Maksimum pocisków
+
+Mini-Turbos
+= Miniturbo
+
+Missions done
+= Ukończone misje
+
+Player 3
+= Gracz 3
+
+Player 4
+= Gracz 4
+
+Point Stars
+= Gwiazdki punktowe
+
+Power Bombs
+= Superbomby
+
+Rare Stones
+= Rzadkie kamienie
+
+Rare piece
+= Rzadki element
+
+Red Balloon
+= Czerwony balon
+
+Samus
+= Samus
+
+Squawks
+= Squawks
+
+Star Coins
+= Gwiezdne monety
+
+Super Mini-Turbos
+= Superminiturbo
+
+Ultra Mini-Turbos
+= Ultraminiturbo
+
+common.bmssv in a profile folder (title id 010093801237C000)
+= common.bmssv w folderze profilu (ID tytułu 010093801237C000)
+
+common.bmssv in a profile folder: energy, missiles, Power Bombs, suits, beams and abilities.
+= common.bmssv w folderze profilu: energia, pociski, superbomby, kombinezony, promienie i zdolności.
+
+file0, file1 or file2 (title id 01004D300C5AE000)
+= file0, file1 lub file2 (ID tytułu 01004D300C5AE000)
+
+file0, file1 or file2 from the Switch game: Star Coins, Rare Stones, Waddle Dees, Copy Abilities and figures.
+= file0, file1 lub file2 z gry na Switch: gwiezdne monety, rzadkie kamienie, Waddle Dee, zdolności kopiowania i figurki.
+
+game_data.sav (title id 010015100B514000)
+= game_data.sav (ID tytułu 010015100B514000)
+
+game_data.sav from the Switch game: coins, Flower Coins and every player's lives.
+= game_data.sav z gry na Switch: monety, kwiatowe monety i życia każdego gracza.
+
+save.bin (title id 0100C1F0051B6000)
+= save.bin (ID tytułu 0100C1F0051B6000)
+
+save.bin from the Switch game: Banana Coins, balloons and the items from Funky's shop.
+= save.bin z gry na Switch: bananowe monety, balony i przedmioty ze sklepu Funky'ego.
+
+savedata.dat (title id 01007E3006DDA000)
+= savedata.dat (ID tytułu 01007E3006DDA000)
+
+savedata.dat from the Switch game: lives, Point Stars, stages and Dream Friends in each of the three files.
+= savedata.dat z gry na Switch: życia, gwiazdki punktowe, etapy i przyjaciele ze snów w każdym z trzech plików.
+
+userdata.dat (title id 0100152000022000)
+= userdata.dat (ID tytułu 0100152000022000)
+
+userdata.dat from the Switch game: total coins, drifts and turbos.
+= userdata.dat z gry na Switch: łączna liczba monet, drifty i turbo.

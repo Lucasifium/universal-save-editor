@@ -223,6 +223,10 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [game-tools-collection (Octopath Traveler II character and job ids; Golden Sun Djinn counts and file-select totals; Final Fantasy X ability, overdrive, item, key item and Monster Arena layout and names; Super Mario 64, Mario Kart 64, GoldenEye 007, Banjo-Kazooie, Ocarina of Time, Super Smash Bros., F-Zero X, Mystical Ninja Starring Goemon, Goemon's Great Adventure, Gex 64 (with the Controller Pak reader and Gex password coding), Super Mario Sunshine, Luigi's Mansion, The Wind Waker, Super Metroid and A Link to the Past and Final Fantasy VI (SNES) and Chrono Trigger (SNES) and Secret of Mana (SNES) and Mystic Quest (SNES) and Oracle of Ages and Seasons (Game Boy Color) save layouts and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Kingdom Hearts: Chain of Memories save layout)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [Fire Emblem Save Editor (Fire Emblem Engage save layout, game tables and English names, ported)](https://github.com/mjsxi/fe-save-editor) | mjsxi | GPL-3.0 |
+| [mario-odyssey-save-editor (Super Mario Odyssey Power Moon and outfit names)](https://github.com/anorum/mario_odyssey_save_editor) | anorum | MIT |
+| [SuperMarioOdysseyArchipelago (Super Mario Odyssey Power Moon ids)](https://github.com/CraftyBoss/SuperMarioOdysseyArchipelago) | CraftyBoss | MIT |
+| [MDSaveEditor (Metroid Dread save layout and ability names)](https://github.com/KhaosVoid/MDSaveEditor) | KhaosVoid | BSD-3-Clause |
+| [Kirby Forgotten Land Save Editor (Kirby and the Forgotten Land value names)](https://github.com/Yeet2121/kirby-forgotten-land-sw1-2-save-editor) | Yeet2121 | free for any use |
 | [game-tools-collection (Fire Emblem: The Blazing Blade save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Advance Wars save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Castlevania: Aria of Sorrow save layout)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
@@ -373,6 +377,10 @@ Copyright notices of the projects above whose code or tables were used:
 - game-tools-collection (Octopath Traveler II character and job ids; Golden Sun Djinn counts and file-select totals; Final Fantasy X ability, overdrive, item, key item and Monster Arena layout and names; Super Mario 64, Mario Kart 64, GoldenEye 007, Banjo-Kazooie, Ocarina of Time, Super Smash Bros., F-Zero X, Mystical Ninja Starring Goemon, Goemon's Great Adventure, Gex 64 (with the Controller Pak reader and Gex password coding), Super Mario Sunshine, Luigi's Mansion, The Wind Waker, Super Metroid and A Link to the Past and Final Fantasy VI (SNES) and Chrono Trigger (SNES) and Secret of Mana (SNES) and Mystic Quest (SNES) and Oracle of Ages and Seasons (Game Boy Color) save layouts and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Kingdom Hearts: Chain of Memories save layout): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - Fire Emblem Save Editor (Fire Emblem Engage layout, tables and names): Copyright (c) mjsxi. Licensed under GPL-3.0.
+- mario-odyssey-save-editor (Super Mario Odyssey Power Moon and outfit names): Copyright (c) 2026 Alex Norum. Licensed under MIT.
+- SuperMarioOdysseyArchipelago (Super Mario Odyssey Power Moon ids): Copyright (c) 2022 CraftyBoss. Licensed under MIT.
+- MDSaveEditor (Metroid Dread save layout and ability names): Copyright (c) 2021, Zach "KhaosVoid" Tommey. Licensed under BSD-3-Clause.
+- Kirby Forgotten Land Save Editor (Kirby and the Forgotten Land value names): Copyright (c) Yeet2121. Free for any use.
 - game-tools-collection (Fire Emblem: The Blazing Blade save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Advance Wars save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Castlevania: Aria of Sorrow save layout): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.

@@ -473,3 +473,148 @@ pub(super) const FE_ENGAGE: Spec = Spec {
         Table { title: "Bond rings", path: "/Bond rings", name: &["/Ring"], only: &[], cols: &[("Copies", "/Copies")], names: &[] },
     ],
 };
+
+pub(super) const SMO: Spec = Spec {
+    name: "Super Mario Odyssey",
+    tab: "Mario",
+    accent: (200, 60, 50),
+    kind: Some(crate::fmt::smo::KIND),
+    markers: &["/Mario/Coins"],
+    subtitle: "File1.bin to File5.bin from the Switch game: coins, Power Moons by kingdom, outfits, caps, souvenirs and stickers.",
+    tiles: &[("Coins", "/Mario/Coins"), ("Moons collected", "/Mario/Moons collected")],
+    sections: &[
+        Section { title: "Mario", rows: &[("Life-Up Heart", "/Mario/Life-Up Heart"), ("Assist Mode", "/Mario/Assist Mode"), ("Coins collected in all", "/Mario/Coins collected in all")] },
+        Section { title: "Records", rows: &[("Jump-Rope Challenge", "/Mario/Jump-Rope Challenge record"), ("Beach Volleyball", "/Mario/Beach Volleyball record")] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: "Power Moons", path: "/Moons", name: &["/Moon"], only: &[], cols: &[("Kingdom", "/Kingdom"), ("Collected", "/Collected")], names: &[] },
+        Table { title: "Outfits", path: "/Outfits", name: &[], only: &[], cols: &[("Owned", "/Owned")], names: &[] },
+        Table { title: "Caps", path: "/Caps", name: &[], only: &[], cols: &[("Owned", "/Owned")], names: &[] },
+        Table { title: "Souvenirs", path: "/Souvenirs", name: &[], only: &[], cols: &[("Owned", "/Owned")], names: &[] },
+        Table { title: "Stickers", path: "/Stickers", name: &[], only: &[], cols: &[("Owned", "/Owned")], names: &[] },
+    ],
+};
+
+pub(super) const MDREAD: Spec = Spec {
+    name: "Metroid Dread",
+    tab: "Samus",
+    accent: (70, 120, 190),
+    kind: Some(crate::fmt::mdread::KIND),
+    markers: &["/Samus/Maximum energy"],
+    subtitle: "common.bmssv in a profile folder: energy, missiles, Power Bombs, suits, beams and abilities.",
+    tiles: &[("Energy", "/Samus/Energy"), ("Missiles", "/Samus/Missiles"), ("Power Bombs", "/Samus/Power Bombs")],
+    sections: &[Section {
+        title: "Samus",
+        rows: &[
+            ("Maximum energy", "/Samus/Maximum energy"), ("Maximum missiles", "/Samus/Maximum missiles"), ("Maximum Power Bombs", "/Samus/Maximum Power Bombs"),
+            ("Area", "/Samus/Area"), ("Play time (seconds)", "/Samus/Play time (seconds)"),
+        ],
+    }],
+    lists: &[],
+    tables: &[Table { title: "Abilities", path: "/Abilities", name: &[], only: &[], cols: &[("Owned", "/Owned")], names: &[] }],
+};
+
+pub(super) const SMBW: Spec = Spec {
+    name: "Super Mario Bros. Wonder",
+    tab: "Mario",
+    accent: (200, 80, 150),
+    kind: Some(crate::fmt::smbw::KIND),
+    markers: &["/Mario/Flower Coins"],
+    subtitle: "game_data.sav from the Switch game: coins, Flower Coins and every player's lives.",
+    tiles: &[("Coins", "/Mario/Coins"), ("Flower Coins", "/Mario/Flower Coins")],
+    sections: &[Section { title: "Lives", rows: &[("Player 1", "/Lives/Player 1"), ("Player 2", "/Lives/Player 2"), ("Player 3", "/Lives/Player 3"), ("Player 4", "/Lives/Player 4")] }],
+    lists: &[],
+    tables: &[],
+};
+
+pub(super) const KIRBY_LAND: Spec = Spec {
+    name: "Kirby and the Forgotten Land",
+    tab: "Kirby",
+    accent: (225, 110, 150),
+    kind: Some(crate::fmt::kirby::FORGOTTEN_LAND),
+    markers: &["/Kirby/Star Coins"],
+    subtitle: "file0, file1 or file2 from the Switch game: Star Coins, Rare Stones, Waddle Dees, Copy Abilities and figures.",
+    tiles: &[("Star Coins", "/Kirby/Star Coins"), ("Rare Stones", "/Kirby/Rare Stones")],
+    sections: &[],
+    lists: &[],
+    tables: &[
+        Table {
+            title: "Stages",
+            path: "/Stages",
+            name: &["/Stage"],
+            only: &[],
+            cols: &[("Cleared", "/Cleared"), ("Hidden Waddle Dees", "/Hidden Waddle Dees"), ("Missions done", "/Missions done")],
+            names: &[],
+        },
+        Table { title: "Copy Abilities", path: "/Copy Abilities", name: &["/Ability"], only: &[], cols: &[("Available", "/Available")], names: &[] },
+        Table { title: "Figures", path: "/Figures", name: &["/Figure"], only: &[], cols: &[("Owned", "/Owned")], names: &[] },
+    ],
+};
+
+pub(super) const KIRBY_ALLIES: Spec = Spec {
+    name: "Kirby Star Allies",
+    tab: "Files",
+    accent: (225, 110, 150),
+    kind: Some(crate::fmt::kirby::STAR_ALLIES),
+    markers: &["/Files"],
+    subtitle: "savedata.dat from the Switch game: lives, Point Stars, stages and Dream Friends in each of the three files.",
+    tiles: &[],
+    sections: &[],
+    lists: &[],
+    tables: &[
+        Table { title: "Files", path: "/Files", name: &[], only: &[], cols: &[("Lives", "/Lives"), ("Point Stars", "/Point Stars")], names: &[] },
+        Table {
+            title: "Stages",
+            path: "/Stages",
+            name: &["/Stage"],
+            only: &[],
+            cols: &[
+                ("File", "/File"), ("Open", "/Open"), ("Unlocked", "/Unlocked"), ("Cleared", "/Cleared"), ("Big Switch", "/Big Switch"),
+                ("Rare piece", "/Rare piece"),
+            ],
+            names: &[],
+        },
+        Table { title: "Dream Friends", path: "/Dream Friends", name: &["/Friend"], only: &[], cols: &[("File", "/File"), ("Unlocked", "/Unlocked")], names: &[] },
+    ],
+};
+
+pub(super) const MK8D: Spec = Spec {
+    name: "Mario Kart 8 Deluxe",
+    tab: "Records",
+    accent: (215, 60, 60),
+    kind: Some(crate::fmt::mk8d::KIND),
+    markers: &["/Records/Coins"],
+    subtitle: "userdata.dat from the Switch game: total coins, drifts and turbos.",
+    tiles: &[("Coins", "/Records/Coins")],
+    sections: &[Section {
+        title: "Records",
+        rows: &[
+            ("Drifts", "/Records/Drifts"), ("Jump Boosts", "/Records/Jump Boosts"), ("Mini-Turbos", "/Records/Mini-Turbos"),
+            ("Super Mini-Turbos", "/Records/Super Mini-Turbos"), ("Ultra Mini-Turbos", "/Records/Ultra Mini-Turbos"),
+        ],
+    }],
+    lists: &[],
+    tables: &[],
+};
+
+pub(super) const DKCTF: Spec = Spec {
+    name: "Donkey Kong Country: Tropical Freeze",
+    tab: "Items",
+    accent: (80, 150, 200),
+    kind: Some(crate::fmt::dkctf::KIND),
+    markers: &["/Items/Banana Coins"],
+    subtitle: "save.bin from the Switch game: Banana Coins, balloons and the items from Funky's shop.",
+    tiles: &[("Banana Coins", "/Items/Banana Coins"), ("Red Balloon", "/Items/Red Balloon")],
+    sections: &[Section {
+        title: "Items",
+        rows: &[
+            ("Squawks", "/Items/Squawks"), ("Crash Guard", "/Items/Crash Guard"), ("Heart Boost", "/Items/Heart Boost"),
+            ("Blue Balloon", "/Items/Blue Balloon"), ("Green Balloon", "/Items/Green Balloon"), ("Banana Juice", "/Items/Banana Juice"),
+            ("Diddy Kong Barrel", "/Items/Diddy Kong Barrel"), ("Dixie Kong Barrel", "/Items/Dixie Kong Barrel"),
+            ("Cranky Kong Barrel", "/Items/Cranky Kong Barrel"),
+        ],
+    }],
+    lists: &[],
+    tables: &[],
+};

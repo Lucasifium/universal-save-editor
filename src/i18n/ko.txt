@@ -43883,3 +43883,204 @@ Next to a fireplace (2)
 
 Next to a fireplace (3)
 = 벽난로 옆 (3)
+
+Close the game or emulator first. Moons you tick still have to be put into the Odyssey. The ones that move a kingdom's story on are left to the game. Names show in English.
+= 먼저 게임이나 에뮬레이터를 종료하세요. 체크한 문은 오디세이호에 넣어야 합니다. 왕국의 스토리를 진행시키는 문은 게임에서 직접 모아야 합니다. 이름은 영어로 표시됩니다.
+
+File1.bin to File5.bin from the Switch game: coins, Power Moons by kingdom, outfits, caps, souvenirs and stickers.
+= Switch 게임의 File1.bin~File5.bin: 코인, 왕국별 파워 문, 의상, 모자, 기념품, 스티커.
+
+Moons collected
+= 모은 파워 문
+
+Power Moons
+= 파워 문
+
+Life-Up Heart
+= 라이프 업 하트
+
+Assist Mode
+= 도우미 모드
+
+Coins collected in all
+= 모은 코인 합계
+
+Jump-Rope Challenge
+= 줄넘기
+
+Beach Volleyball
+= 비치발리볼
+
+Souvenirs
+= 기념품
+
+there is no free slot left
+= 남은 빈 칸이 없습니다
+
+Game screen: coins, the Life-Up Heart, Assist Mode, two mini-game records, every Power Moon by kingdom, and the outfits, caps, souvenirs and stickers Mario owns
+= 게임 화면: 코인, 라이프 업 하트, 도우미 모드, 미니게임 기록 두 가지, 왕국별 모든 파워 문, 마리오가 가진 의상, 모자, 기념품, 스티커
+
+File1.bin to File5.bin (title id 0100000000010000)
+= File1.bin~File5.bin(타이틀 ID 0100000000010000)
+
+Banana Juice
+= 바나나 주스
+
+Big Switch
+= 큰 스위치
+
+Blue Balloon
+= 파란 풍선
+
+Close the game or emulator first.
+= 먼저 게임이나 에뮬레이터를 종료하세요.
+
+Close the game or emulator first. Abilities you add early can open areas out of order, so keep a copy of the save.
+= 먼저 게임이나 에뮬레이터를 종료하세요. 능력을 일찍 추가하면 지역이 순서와 다르게 열릴 수 있으니 세이브 사본을 보관하세요.
+
+Close the game or emulator first. Hidden Waddle Dees and missions can be changed in stages you have cleared. Names show in English.
+= 먼저 게임이나 에뮬레이터를 종료하세요. 숨은 웨이들 디와 미션은 클리어한 스테이지에서 바꿀 수 있습니다. 이름은 영어로 표시됩니다.
+
+Close the game or emulator first. Names show in English.
+= 먼저 게임이나 에뮬레이터를 종료하세요. 이름은 영어로 표시됩니다.
+
+Copy Abilities
+= 카피 능력
+
+Cranky Kong Barrel
+= 크랭키콩 통
+
+Crash Guard
+= 충돌 방지
+
+Diddy Kong Barrel
+= 디디콩 통
+
+Dixie Kong Barrel
+= 딕시콩 통
+
+Dream Friends
+= 드림 프렌즈
+
+Drifts
+= 드리프트
+
+Figures
+= 피규어
+
+Flower Coins
+= 플라워 코인
+
+Game screen: Banana Coins, balloons and the items from Funky's shop
+= 게임 화면: 바나나 코인, 풍선, 펑키 상점의 아이템
+
+Game screen: Star Coins, Rare Stones, Waddle Dees, cleared stages, Copy Abilities and figures
+= 게임 화면: 스타 코인, 레어 스톤, 웨이들 디, 클리어한 스테이지, 카피 능력, 피규어
+
+Game screen: coins, Flower Coins and the lives of all four players
+= 게임 화면: 코인, 플라워 코인, 플레이어 4명의 목숨
+
+Game screen: energy, missiles and Power Bombs with their maximums, suits, beams, missiles and every other ability, and play time
+= 게임 화면: 에너지, 미사일, 파워 봄과 각 최대치, 슈트, 빔, 미사일과 그 밖의 모든 능력, 플레이 시간
+
+Game screen: for each file the lives, Point Stars, stages with their Big Switches, and Dream Friends
+= 게임 화면: 파일별 목숨, 포인트 스타, 큰 스위치가 있는 스테이지, 드림 프렌즈
+
+Game screen: total coins, drifts, jump boosts and turbos
+= 게임 화면: 총 코인, 드리프트, 점프 액션, 터보 횟수
+
+Green Balloon
+= 초록 풍선
+
+Heart Boost
+= 하트 부스트
+
+Hidden Waddle Dees
+= 숨은 웨이들 디
+
+Jump Boosts
+= 점프 액션
+
+Maximum Power Bombs
+= 파워 봄 최대치
+
+Maximum missiles
+= 미사일 최대치
+
+Mini-Turbos
+= 미니 터보
+
+Missions done
+= 완료한 미션
+
+Player 3
+= 플레이어 3
+
+Player 4
+= 플레이어 4
+
+Point Stars
+= 포인트 스타
+
+Power Bombs
+= 파워 봄
+
+Rare Stones
+= 레어 스톤
+
+Rare piece
+= 레어 피스
+
+Red Balloon
+= 빨간 풍선
+
+Samus
+= 사무스
+
+Squawks
+= 스쿽스
+
+Star Coins
+= 스타 코인
+
+Super Mini-Turbos
+= 슈퍼 미니 터보
+
+Ultra Mini-Turbos
+= 울트라 미니 터보
+
+common.bmssv in a profile folder (title id 010093801237C000)
+= 프로필 폴더의 common.bmssv (타이틀 ID 010093801237C000)
+
+common.bmssv in a profile folder: energy, missiles, Power Bombs, suits, beams and abilities.
+= 프로필 폴더의 common.bmssv: 에너지, 미사일, 파워 봄, 슈트, 빔, 능력.
+
+file0, file1 or file2 (title id 01004D300C5AE000)
+= file0, file1 또는 file2 (타이틀 ID 01004D300C5AE000)
+
+file0, file1 or file2 from the Switch game: Star Coins, Rare Stones, Waddle Dees, Copy Abilities and figures.
+= Switch 게임의 file0, file1 또는 file2: 스타 코인, 레어 스톤, 웨이들 디, 카피 능력, 피규어.
+
+game_data.sav (title id 010015100B514000)
+= game_data.sav (타이틀 ID 010015100B514000)
+
+game_data.sav from the Switch game: coins, Flower Coins and every player's lives.
+= Switch 게임의 game_data.sav: 코인, 플라워 코인, 각 플레이어의 목숨.
+
+save.bin (title id 0100C1F0051B6000)
+= save.bin (타이틀 ID 0100C1F0051B6000)
+
+save.bin from the Switch game: Banana Coins, balloons and the items from Funky's shop.
+= Switch 게임의 save.bin: 바나나 코인, 풍선, 펑키 상점의 아이템.
+
+savedata.dat (title id 01007E3006DDA000)
+= savedata.dat (타이틀 ID 01007E3006DDA000)
+
+savedata.dat from the Switch game: lives, Point Stars, stages and Dream Friends in each of the three files.
+= Switch 게임의 savedata.dat: 세 파일 각각의 목숨, 포인트 스타, 스테이지, 드림 프렌즈.
+
+userdata.dat (title id 0100152000022000)
+= userdata.dat (타이틀 ID 0100152000022000)
+
+userdata.dat from the Switch game: total coins, drifts and turbos.
+= Switch 게임의 userdata.dat: 총 코인, 드리프트, 터보 횟수.

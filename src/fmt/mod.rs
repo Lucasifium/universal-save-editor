@@ -397,6 +397,12 @@ pub mod majora;
 pub mod papermario;
 pub mod zelda64;
 pub mod smash64;
+pub mod smo;
+pub mod mdread;
+pub mod kirby;
+pub mod mk8d;
+pub mod dkctf;
+pub mod smbw;
 pub mod n64data;
 pub mod rare;
 pub mod supermetroid;
@@ -928,6 +934,36 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if pkm_switch::looks(d) {
         if let Ok(t) = pkm_switch::parse(d) {
+            return Some(t);
+        }
+    }
+    if kirby::looks(d) {
+        if let Ok(t) = kirby::parse(d) {
+            return Some(t);
+        }
+    }
+    if mk8d::looks(d) {
+        if let Ok(t) = mk8d::parse(d) {
+            return Some(t);
+        }
+    }
+    if dkctf::looks(d) {
+        if let Ok(t) = dkctf::parse(d) {
+            return Some(t);
+        }
+    }
+    if smbw::looks(d) {
+        if let Ok(t) = smbw::parse(d) {
+            return Some(t);
+        }
+    }
+    if mdread::looks(d) {
+        if let Ok(t) = mdread::parse(d) {
+            return Some(t);
+        }
+    }
+    if smo::looks(d) {
+        if let Ok(t) = smo::parse(d) {
             return Some(t);
         }
     }

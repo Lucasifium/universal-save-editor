@@ -43881,3 +43881,204 @@ Next to a fireplace (2)
 
 Next to a fireplace (3)
 = Accanto a un camino (3)
+
+Close the game or emulator first. Moons you tick still have to be put into the Odyssey. The ones that move a kingdom's story on are left to the game. Names show in English.
+= Chiudi prima il gioco o l'emulatore. Le lune che spunti vanno ancora caricate sulla Odyssey. Quelle che fanno avanzare la storia di un regno restano al gioco. I nomi sono in inglese.
+
+File1.bin to File5.bin from the Switch game: coins, Power Moons by kingdom, outfits, caps, souvenirs and stickers.
+= Da File1.bin a File5.bin del gioco Switch: monete, lune per regno, costumi, cappelli, souvenir e adesivi.
+
+Moons collected
+= Lune raccolte
+
+Power Moons
+= Lune
+
+Life-Up Heart
+= Cuore Vitamax
+
+Assist Mode
+= Modalità assistita
+
+Coins collected in all
+= Monete raccolte in totale
+
+Jump-Rope Challenge
+= Salto della corda
+
+Beach Volleyball
+= Beach volley
+
+Souvenirs
+= Souvenir
+
+there is no free slot left
+= non c'è più nessuno slot libero
+
+Game screen: coins, the Life-Up Heart, Assist Mode, two mini-game records, every Power Moon by kingdom, and the outfits, caps, souvenirs and stickers Mario owns
+= Schermata di gioco: monete, Cuore Vitamax, modalità assistita, due record dei minigiochi, ogni luna per regno e i costumi, cappelli, souvenir e adesivi di Mario
+
+File1.bin to File5.bin (title id 0100000000010000)
+= Da File1.bin a File5.bin (ID titolo 0100000000010000)
+
+Banana Juice
+= Succo di banana
+
+Big Switch
+= Interruttore gigante
+
+Blue Balloon
+= Palloncino blu
+
+Close the game or emulator first.
+= Chiudi prima il gioco o l'emulatore.
+
+Close the game or emulator first. Abilities you add early can open areas out of order, so keep a copy of the save.
+= Chiudi prima il gioco o l'emulatore. Le abilità aggiunte in anticipo possono aprire aree fuori ordine, quindi tieni una copia del salvataggio.
+
+Close the game or emulator first. Hidden Waddle Dees and missions can be changed in stages you have cleared. Names show in English.
+= Chiudi prima il gioco o l'emulatore. I Waddle Dee nascosti e le missioni si possono cambiare nei livelli completati. I nomi sono in inglese.
+
+Close the game or emulator first. Names show in English.
+= Chiudi prima il gioco o l'emulatore. I nomi sono in inglese.
+
+Copy Abilities
+= Abilità copia
+
+Cranky Kong Barrel
+= Barile di Cranky Kong
+
+Crash Guard
+= Paracolpi
+
+Diddy Kong Barrel
+= Barile di Diddy Kong
+
+Dixie Kong Barrel
+= Barile di Dixie Kong
+
+Dream Friends
+= Amici dei sogni
+
+Drifts
+= Derapate
+
+Figures
+= Statuine
+
+Flower Coins
+= Monete fiore
+
+Game screen: Banana Coins, balloons and the items from Funky's shop
+= Schermata del gioco: monete banana, palloncini e gli oggetti del negozio di Funky
+
+Game screen: Star Coins, Rare Stones, Waddle Dees, cleared stages, Copy Abilities and figures
+= Schermata del gioco: monete stella, pietre rare, Waddle Dee, livelli completati, abilità copia e statuine
+
+Game screen: coins, Flower Coins and the lives of all four players
+= Schermata del gioco: monete, monete fiore e le vite dei quattro giocatori
+
+Game screen: energy, missiles and Power Bombs with their maximums, suits, beams, missiles and every other ability, and play time
+= Schermata del gioco: energia, missili e superbombe con i loro massimi, tute, raggi, missili e tutte le altre abilità, e il tempo di gioco
+
+Game screen: for each file the lives, Point Stars, stages with their Big Switches, and Dream Friends
+= Schermata del gioco: per ogni file le vite, le stelle punto, i livelli con i loro interruttori giganti e gli amici dei sogni
+
+Game screen: total coins, drifts, jump boosts and turbos
+= Schermata del gioco: monete totali, derapate, acrobazie e turbo
+
+Green Balloon
+= Palloncino verde
+
+Heart Boost
+= Cuore extra
+
+Hidden Waddle Dees
+= Waddle Dee nascosti
+
+Jump Boosts
+= Acrobazie
+
+Maximum Power Bombs
+= Superbombe massime
+
+Maximum missiles
+= Missili massimi
+
+Mini-Turbos
+= Miniturbo
+
+Missions done
+= Missioni completate
+
+Player 3
+= Giocatore 3
+
+Player 4
+= Giocatore 4
+
+Point Stars
+= Stelle punto
+
+Power Bombs
+= Superbombe
+
+Rare Stones
+= Pietre rare
+
+Rare piece
+= Pezzo raro
+
+Red Balloon
+= Palloncino rosso
+
+Samus
+= Samus
+
+Squawks
+= Squawks
+
+Star Coins
+= Monete stella
+
+Super Mini-Turbos
+= Super miniturbo
+
+Ultra Mini-Turbos
+= Ultra miniturbo
+
+common.bmssv in a profile folder (title id 010093801237C000)
+= common.bmssv in una cartella profilo (ID titolo 010093801237C000)
+
+common.bmssv in a profile folder: energy, missiles, Power Bombs, suits, beams and abilities.
+= common.bmssv in una cartella profilo: energia, missili, superbombe, tute, raggi e abilità.
+
+file0, file1 or file2 (title id 01004D300C5AE000)
+= file0, file1 o file2 (ID titolo 01004D300C5AE000)
+
+file0, file1 or file2 from the Switch game: Star Coins, Rare Stones, Waddle Dees, Copy Abilities and figures.
+= file0, file1 o file2 del gioco Switch: monete stella, pietre rare, Waddle Dee, abilità copia e statuine.
+
+game_data.sav (title id 010015100B514000)
+= game_data.sav (ID titolo 010015100B514000)
+
+game_data.sav from the Switch game: coins, Flower Coins and every player's lives.
+= game_data.sav del gioco Switch: monete, monete fiore e le vite di ogni giocatore.
+
+save.bin (title id 0100C1F0051B6000)
+= save.bin (ID titolo 0100C1F0051B6000)
+
+save.bin from the Switch game: Banana Coins, balloons and the items from Funky's shop.
+= save.bin del gioco Switch: monete banana, palloncini e gli oggetti del negozio di Funky.
+
+savedata.dat (title id 01007E3006DDA000)
+= savedata.dat (ID titolo 01007E3006DDA000)
+
+savedata.dat from the Switch game: lives, Point Stars, stages and Dream Friends in each of the three files.
+= savedata.dat del gioco Switch: vite, stelle punto, livelli e amici dei sogni in ciascuno dei tre file.
+
+userdata.dat (title id 0100152000022000)
+= userdata.dat (ID titolo 0100152000022000)
+
+userdata.dat from the Switch game: total coins, drifts and turbos.
+= userdata.dat del gioco Switch: monete totali, derapate e turbo.
