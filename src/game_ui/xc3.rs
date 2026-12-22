@@ -115,8 +115,8 @@ pub fn birth_by_sleep(ui: &mut Ui, cx: &mut GameCtx) {
 
 /// The games whose bag `trails` shows.
 pub fn has_trails_bag(kind: &str) -> bool {
-    use crate::fmt::{ao, falcom, falcom_cs, reverie, trails, xanadu};
-    trails::KINDS.contains(&kind) || [ao::KIND, reverie::KIND, xanadu::KIND, falcom::KIND_CS1, falcom_cs::KIND_CS2, falcom_cs::KIND_CS3, falcom_cs::KIND_CS4].contains(&kind)
+    use crate::fmt::{ao, falcom, falcom_cs, reverie, sky, trails, xanadu};
+    trails::KINDS.contains(&kind) || sky::KINDS.contains(&kind) || [ao::KIND, reverie::KIND, xanadu::KIND, falcom::KIND_CS1, falcom_cs::KIND_CS2, falcom_cs::KIND_CS3, falcom_cs::KIND_CS4].contains(&kind)
 }
 
 /// The Trails games: the bag with a tab for each kind of item.
@@ -136,12 +136,16 @@ pub fn trails(ui: &mut Ui, cx: &mut GameCtx) {
         (tr("Arts plug-ins"), "/Items/Arts plug-ins"),
         (tr("Arts drivers"), "/Items/Arts drivers"),
         (tr("Fish and bait"), "/Items/Fish and bait"),
+        (tr("Books"), "/Items/Books"),
     ];
     let bag: Vec<_> = bag.into_iter().filter(|(_, p)| cx.get(p).is_some()).map(|(n, p)| (n.to_string(), p.to_string())).collect();
     // The limits of Trails in the Sky aren't known for certain, nor that of the U-Materials after the first Daybreak.
     let later = ["/Party/S-Tokens", "/Party/G-Tokens"].iter().any(|p| cx.get(p).is_some());
     let cold_steel = cx.tree.is_some_and(|t| t.kind_name.starts_with("Trails of Cold Steel"));
-    let tip = if cold_steel {
+    let sky = cx.tree.is_some_and(|t| crate::fmt::sky::KINDS.contains(&t.kind_name.as_str()));
+    let tip = if sky {
+        Some(tr("Sets the ingredients you carry to 99, the most the game holds."))
+    } else if cold_steel {
         Some(tr("Sets the U-Materials and ingredients you carry to the most the game holds. Zemurian Ore is left alone, because the story hands it out."))
     } else if cx.get("/Alignment").is_some() {
         Some(tr("Sets the U-Materials you carry to 250, and the Onyx Steel and ingredients to 99. That is the most the game holds."))
@@ -151,7 +155,7 @@ pub fn trails(ui: &mut Ui, cx: &mut GameCtx) {
         cx.get("/Bonding").is_some().then(|| tr("Sets the U-Materials, ores, cloths and ingredients you carry to 99, the most the game holds."))
     };
     if let Some(tip) = tip {
-        let rows: Vec<_> = ["/Items/Upgrade materials", "/Items/Ingredients"].iter().flat_map(|g| below(cx, g, true, i64::MAX)).filter(|(p, n)| if cold_steel { !p.contains("Zemurian Ore") } else { !later || *n == crate::fmt::trails::STACK }).collect();
+        let rows: Vec<_> = ["/Items/Upgrade materials", "/Items/Ingredients"].iter().flat_map(|g| below(cx, g, true, i64::MAX)).filter(|(p, n)| if cold_steel || sky { !p.contains("Zemurian Ore") } else { !later || *n == crate::fmt::trails::STACK }).collect();
         if !rows.is_empty() && super::quick_button(ui, tr("Max crafting materials"), tip) {
             for (p, n) in rows {
                 cx.set(&p, n.into());

@@ -11493,9 +11493,6 @@ Items carried
 Items, constructions and quests are in the Values tab.
 = Itens, construções e missões estão na aba Valores.
 
-Items, quartz, equipment and meals
-= Itens, quartzo, equipamento e refeições
-
 Items: {0}
 = Itens: {0}
 
@@ -16276,9 +16273,6 @@ SAVEDATA0000.dat from Documents\\KoeiTecmo\\SAMURAI WARRIORS 4-II\\Savedata. Gol
 SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Horses show their bonding XP (2,450 reaches bonding level 4 on any horse), dirt and hunger, and each gun its wear, rust, soot and dirt (0 like new, 1 worn out); gold bars can be changed or added. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back. The gold bars are the treasure-hunting bars you sell to fences, not Online gold.
 = SRDR3<nnnn> em Documents\Rockstar Games\Red Dead Redemption 2\Profiles\<id> (modo história, PC). O save é descriptografado, seus checksums são gravados de novo e ele é criptografado ao salvar. Pilhas da bolsa podem ser alteradas, e suprimentos que faltam na bolsa podem ser adicionados (Adicionar à bolsa: uma etapa experimental que aumenta o save; faça um backup). As armas mantêm sua própria munição carregada, que não é alterada. Níveis de desafio e marcações do compêndio mudam apenas o registro: não dão recompensas. Entradas do compêndio cujo nome ainda não é conhecido são mostradas pelo número. Honra e fundos do acampamento também atualizam a estatística salva correspondente. Desative antes os saves na nuvem da Steam/Rockstar para o jogo, ou o save antigo pode voltar. Os cavalos mostram o XP de vínculo (2.450 alcança o nível de vínculo 4 em qualquer cavalo), sujeira e fome, e cada arma de fogo o desgaste, ferrugem, fuligem e sujeira (0 como nova, 1 desgastada); barras de ouro podem ser alteradas ou adicionadas. Os lingotes de ouro são os da caça ao tesouro, vendidos a receptadores, e não o ouro do Online.
 
-SVDATnnn.SAV or Auto*.sav from Saved Games\\FALCOM\\ED_SORA3. Mira, sepith, character levels and the item counts.
-= SVDATnnn.SAV ou Auto*.sav em Saved Games\FALCOM\ED_SORA3. Mira, sepith, níveis dos personagens e quantidades de itens.
-
 SaveData.txt from a Daggerfall Unity save folder (LocalLow\\Daggerfall Workshop\\Daggerfall Unity\\Saves\\<name>-<n>). Gold carried, level, health, the eight attributes, all 35 skills, resistances, reputations and the gold in each region's bank. Attributes and skills run 0 to 100.
 = SaveData.txt de uma pasta de saves do Daggerfall Unity (LocalLow\Daggerfall Workshop\Daggerfall Unity\Saves\<nome>-<n>). Ouro carregado, nível, vida, os oito atributos, as 35 habilidades, resistências, reputações e o ouro no banco de cada região. Atributos e habilidades vão de 0 a 100.
 
@@ -20183,15 +20177,9 @@ SAVEDATA.BIN (original) or SAVEDATAU.BIN (Ultimate) from Documents\KoeiTecmo\WAR
 SAVEDATA0000.dat from Documents\KoeiTecmo\SAMURAI WARRIORS 4-II\Savedata. Gold, strategy tomes and each officer's five stat bonuses.
 = SAVEDATA0000.dat de Documents\KoeiTecmo\SAMURAI WARRIORS 4-II\Savedata. Ouro, tomos de estratégia e os cinco bônus de atributos de cada oficial.
 
-SVDATnnn.SAV or Auto*.sav from Saved Games\FALCOM\ED_SORA3. Mira, sepith, character levels and the item counts.
-= SVDATnnn.SAV ou Auto*.sav de Saved Games\FALCOM\ED_SORA3. Mira, sepith, níveis dos personagens e quantidades de itens.
-
 # src/fmt (first-batch screens)
 Close the game and turn off Steam cloud saves first. The game's two checksums are rewritten. Choosing a difficulty writes every place the game keeps it.
 = Feche o jogo e desative os saves na nuvem da Steam primeiro. As duas somas de verificação do jogo são reescritas. Escolher uma dificuldade a grava em todos os lugares onde o jogo a guarda.
-
-Close the game first. Counts of items already in the bag are edited; setting a count to 0 leaves the slot in the bag. The save has no checksum.
-= Feche o jogo primeiro. As quantidades de itens que já estão na bolsa são editadas; definir uma quantidade como 0 mantém o espaço na bolsa. O save não tem soma de verificação.
 
 Close the game first. Both encrypted blocks are written again with their own seeds. Weapon elements and officers are shown by number; only existing elements (1 or more) and progressed officers are listed.
 = Feche o jogo primeiro. Os dois blocos criptografados são reescritos com suas próprias sementes. Os elementos de arma e os oficiais são mostrados por número; só aparecem os elementos existentes (1 ou mais) e os oficiais com progresso.
@@ -31068,9 +31056,6 @@ Game screen: Lunar coins, coins collected, runs and play time of a profile XML. 
 
 Game screen: Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items. USA and Europe saves; checked on public saves
 = Tela do jogo: Macca e o ciclo da campanha, o nível, experiência, HP, MP, atributos e habilidades do protagonista e de cada demônio, o estoque de cada item e gema, e os itens especiais. Saves dos EUA e da Europa; verificado em saves públicos
-
-Game screen: Mira, the seven kinds of sepith, each character's level, and how many of every item, quartz, weapon and meal the party carries (named). Checked on public saves
-= Tela do jogo: Mira, os sete tipos de sepith, o nível de cada personagem, e quantos de cada item, quartzo, arma e refeição o grupo carrega (com nomes). Verificado em saves públicos
 
 Game screen: Raw Whalebone, runes, and bolts, bullets, grenades, spring razors and stun mines (each up to what the player can carry), plus the map and how many bonecharm traits are learned, for Dishonored 2. checkpoint.dat is unpacked and packed again with its check value on save; game.details opens as values (chapter, chaos level…). Checked on real saves and tried in the game
 = Tela do jogo: Raw Whalebone, runas, e virotes, balas, granadas, spring razors e minas de atordoamento (cada um até o que o jogador pode carregar), além do mapa e de quantos traços de bonecharm foram aprendidos, para Dishonored 2. checkpoint.dat é descompactado e compactado de novo com seu valor de verificação ao salvar; game.details abre como valores (capítulo, nível de caos…). Verificado em saves reais e testado no jogo
@@ -43152,6 +43137,15 @@ Magic and abilities
 
 Learn all magic
 = Aprender todas as magias
+
+SVDATnnn.SAV. Mira, sepith, the levels of the characters and the items.
+= SVDATnnn.SAV. Mira, sepith, os níveis dos personagens e os itens.
+
+SVDATnnn.SAV or Auto*.sav. Mira, sepith, the levels of the characters and the items.
+= SVDATnnn.SAV ou Auto*.sav. Mira, sepith, os níveis dos personagens e os itens.
+
+Sets the ingredients you carry to 99, the most the game holds.
+= Coloca seus ingredientes em 99, o máximo do jogo.
 
 saveNNN.dat from Saved Games\\Falcom\\ed8. Mira, sepith, items, and each member's level, experience, HP, EP, CP and stats.
 = saveNNN.dat de Saved Games\Falcom\ed8. Mira, sepith, itens e o nível, a experiência, os HP, EP, CP e os atributos de cada membro.

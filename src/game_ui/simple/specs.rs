@@ -191,6 +191,8 @@ pub static SPECS: &[Spec] = &[
     MOO2,
     YSF,
     BD2,
+    SKY_FC,
+    SKY_SC,
     SKY3,
     CS1,
     WO4,

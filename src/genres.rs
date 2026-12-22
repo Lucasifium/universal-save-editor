@@ -598,6 +598,8 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("The Evil Within", "action"),
     ("The Forest", "survival"),
     ("The Legend of Heroes: Trails beyond the Horizon", "rpg"),
+    ("The Legend of Heroes: Trails in the Sky", "rpg"),
+    ("The Legend of Heroes: Trails in the Sky SC", "rpg"),
     ("The Legend of Heroes: Trails in the Sky the 3rd", "rpg"),
     ("The Legend of Heroes: Trails into Reverie", "rpg"),
     ("The Legend of Heroes: Trails of Cold Steel", "rpg"),

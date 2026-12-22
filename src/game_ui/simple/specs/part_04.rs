@@ -432,28 +432,43 @@ pub(super) const BD2: Spec = Spec {
     }],
 };
 
+pub(super) const SKY_FC: Spec = Spec {
+    name: "The Legend of Heroes: Trails in the Sky",
+    tab: "Party",
+    accent: (90, 150, 210),
+    kind: Some(crate::fmt::sky::KIND_SKY),
+    markers: &["/Party/Mira"],
+    subtitle: "SVDATnnn.SAV. Mira, sepith, the levels of the characters and the items.",
+    tiles: &[("Mira", "/Party/Mira")],
+    sections: &[],
+    lists: &[List { title: "Sepith", path: "/Sepith", shape: Shape::Map, names: &[], max: None }],
+    tables: &[Table { title: "Characters", path: "/Characters", name: &[], only: &[], cols: &[("Level", "/Level")], names: &[] }],
+};
+
+pub(super) const SKY_SC: Spec = Spec {
+    name: "The Legend of Heroes: Trails in the Sky SC",
+    tab: "Party",
+    accent: (110, 130, 200),
+    kind: Some(crate::fmt::sky::KIND_SC),
+    markers: &["/Party/Mira"],
+    subtitle: "SVDATnnn.SAV. Mira, sepith, the levels of the characters and the items.",
+    tiles: &[("Mira", "/Party/Mira")],
+    sections: &[],
+    lists: &[List { title: "Sepith", path: "/Sepith", shape: Shape::Map, names: &[], max: None }],
+    tables: &[Table { title: "Characters", path: "/Characters", name: &[], only: &[], cols: &[("Level", "/Level"), ("HP", "/HP"), ("EP", "/EP"), ("CP", "/CP")], names: &[] }],
+};
+
 pub(super) const SKY3: Spec = Spec {
     name: "The Legend of Heroes: Trails in the Sky the 3rd",
     tab: "Party",
     accent: (200, 150, 60),
-    kind: Some(crate::fmt::falcom::KIND_SKY3),
+    kind: Some(crate::fmt::sky::KIND_THIRD),
     markers: &["/Party/Mira"],
-    subtitle: "SVDATnnn.SAV or Auto*.sav from Saved Games\\FALCOM\\ED_SORA3. Mira, sepith, character levels and the item counts.",
+    subtitle: "SVDATnnn.SAV or Auto*.sav. Mira, sepith, the levels of the characters and the items.",
     tiles: &[("Mira", "/Party/Mira")],
-    sections: &[Section {
-        title: "Sepith",
-        rows: &[
-            ("Earth", "/Sepith/Earth"),
-            ("Water", "/Sepith/Water"),
-            ("Fire", "/Sepith/Fire"),
-            ("Wind", "/Sepith/Wind"),
-            ("Time", "/Sepith/Time"),
-            ("Space", "/Sepith/Space"),
-            ("Mirage", "/Sepith/Mirage"),
-        ],
-    }],
-    lists: &[List { title: "Items, quartz, equipment and meals", path: "/Items", shape: Shape::Map, names: &[], max: None }],
-    tables: &[Table { title: "Characters", path: "/Characters", name: &[], only: &[], cols: &[("Level", "/Level")], names: &[] }],
+    sections: &[],
+    lists: &[List { title: "Sepith", path: "/Sepith", shape: Shape::Map, names: &[], max: None }],
+    tables: &[Table { title: "Characters", path: "/Characters", name: &[], only: &[], cols: &[("Level", "/Level"), ("HP", "/HP"), ("EP", "/EP"), ("CP", "/CP")], names: &[] }],
 };
 
 pub(super) const CS1: Spec = Spec {

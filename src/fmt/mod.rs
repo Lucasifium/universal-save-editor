@@ -488,7 +488,8 @@ pub mod wo1;
 pub mod sw2;
 pub mod dw4h;
 pub mod falcom;
-mod falcom_tables;
+pub mod sky;
+mod sky_items;
 pub mod mm7;
 pub mod numenera;
 pub mod vampyr;
@@ -1386,8 +1387,8 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
-    if falcom::looks_sky3(d) {
-        if let Ok(t) = falcom::parse_sky3(d) {
+    if sky::looks(d) {
+        if let Ok(t) = sky::parse(d) {
             return Some(t);
         }
     }

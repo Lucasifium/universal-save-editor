@@ -1,10 +1,9 @@
-//! The bag of Falcom's PC games: records of an item number, its count and zeros, ended by the item number 9999.
+//! The bag of Falcom's PC games: records of an item number, its count and zeros, ended by the item number 9999 (or 0,
+//! in the first Trails in the Sky games).
 //! The Trails of Cold Steel games use longer records with a shorter count than Trails into Reverie and Tokyo Xanadu.
 
 use super::fields::Builder;
 use std::sync::Arc;
-
-const END: u16 = 9999;
 
 #[derive(Clone, Copy)]
 pub(super) enum Records {
@@ -12,6 +11,8 @@ pub(super) enum Records {
     Short,
     /// 32 or 36 bytes: the item (2), the count (2).
     Long(usize),
+    /// 4 bytes: the item (2), the count (2). Everything after the last item is 0.
+    Pairs,
 }
 
 impl Records {
@@ -19,27 +20,40 @@ impl Records {
         match self {
             Records::Short => 16,
             Records::Long(n) => n,
+            Records::Pairs => 4,
+        }
+    }
+
+    /// The item number after the last item.
+    fn end(self) -> u16 {
+        if matches!(self, Records::Pairs) {
+            0
+        } else {
+            9999
         }
     }
 
     fn count(self, r: &[u8]) -> u32 {
         match self {
             Records::Short => u32::from_le_bytes([r[4], r[5], r[6], r[7]]),
-            Records::Long(_) => number(&r[2..]).into(),
+            _ => number(&r[2..]).into(),
         }
     }
 
     fn set(self, r: &mut [u8], n: u32) {
         match self {
             Records::Short => r[4..8].copy_from_slice(&n.to_le_bytes()),
-            Records::Long(_) => r[2..4].copy_from_slice(&(n as u16).to_le_bytes()),
+            _ => r[2..4].copy_from_slice(&(n as u16).to_le_bytes()),
         }
     }
 
     /// The records of a bag, or None when it isn't one.
     pub fn held(self, area: &[u8]) -> Option<Vec<&[u8]>> {
         let zeros = if matches!(self, Records::Short) { 8 } else { 4 };
-        let held: Vec<_> = area.chunks_exact(self.size()).take_while(|r| number(r) != END).collect();
+        let held: Vec<_> = area.chunks_exact(self.size()).take_while(|r| number(r) != self.end()).collect();
+        if matches!(self, Records::Pairs) && area[held.len() * 4..].iter().any(|b| *b != 0) {
+            return None;
+        }
         (held.len() < area.len() / self.size() && held.iter().all(|r| r[zeros..].iter().all(|b| *b == 0))).then_some(held)
     }
 
@@ -81,8 +95,8 @@ impl Records {
             return Err("There is no room left in the bag".into());
         }
         let mut empty = vec![0; self.size()];
-        empty[..2].copy_from_slice(&END.to_le_bytes());
-        // A 9999 after the last item ends the list.
+        empty[..2].copy_from_slice(&self.end().to_le_bytes());
+        // An empty record after the last item ends the list.
         held.resize((held.len() + 1).max(was), empty);
         for (to, r) in area.chunks_exact_mut(self.size()).zip(held) {
             to.copy_from_slice(&r);

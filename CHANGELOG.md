@@ -85,6 +85,8 @@
 - Dragon Quest Builders 2: items are shown by name, new ones can be added, and materials can be set to never run out. Mini medals now work in saves from the first game version.
 - The Legend of Heroes: Trails into Reverie: new screen for mira, sepith and every item by name, with adding items you don't have.
 - Tokyo Xanadu eX+: new screen for yen and items by name, with adding items you don't have.
+- The Legend of Heroes: Trails in the Sky and Trails in the Sky SC (the original releases): new screens for mira, sepith, levels and items by name.
+- The Legend of Heroes: Trails in the Sky the 3rd: you can add items you don't have, and change HP, EP and CP.
 - The Legend of Heroes: Trails of Cold Steel II: new screen for mira, sepith, levels and items by name.
 - The Legend of Heroes: Trails of Cold Steel I, III and IV: items now have names, and you can add ones you don't have. III and IV also show mira, sepith and levels.
 - Trails from Zero: new screen for mira, DP, medals, sepith, difficulty, bonds and the party.
