@@ -408,5 +408,9 @@ mod tests {
             }
         }
         assert!(parse(&raw[..raw.len() - 1]).is_err());
+        // Two sections over the same bytes.
+        let mut twice = raw.clone();
+        twice.copy_within(20..28, 32);
+        assert!(parse(&twice).is_err());
     }
 }
