@@ -359,6 +359,8 @@ pub enum Layer {
     DsssPlain,
     /// Borderlands 4: AES-256-ECB under the Steam account's key around zlib, Adler-32 and length.
     Bl4 { user: Vec<u8> },
+    /// Animal Crossing: New Horizons: AES-CTR with the key in the header file beside the save.
+    Acnh { header: Vec<u8> },
     /// Samurai Warriors 5: AES-128-CBC keyed by the Steam account number, the IV seed kept.
     Sw5 { account: u32, seed: u32 },
     /// Middle-earth: Shadow of War: AES-256-CBC keyed by the user id, the CRC-32 of the plain data in the header.
@@ -626,6 +628,7 @@ impl Layer {
             Layer::Autostrong { game } => format!("{} save encryption", fmt::autostrong::GAMES[*game].title),
             Layer::DsssPlain => "Capcom save checksum".into(),
             Layer::Bl4 { .. } => "Borderlands 4 save encryption".into(),
+            Layer::Acnh { .. } => "Animal Crossing save encryption".into(),
             Layer::Sw5 { .. } => "Samurai Warriors 5 save encryption".into(),
             Layer::Sow { .. } => "Shadow of War save encryption (checksum written again)".into(),
             Layer::DoomEternal { .. } => "DOOM Eternal save encryption".into(),
@@ -1662,6 +1665,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Autostrong { game } => fmt::autostrong::encrypt(&data, *game)?,
         Layer::DsssPlain => fmt::ree::seal_plain(&data)?,
         Layer::Bl4 { user } => fmt::bl4::encrypt(&data, user)?,
+        Layer::Acnh { header } => fmt::acnh::crypt(&data, header)?,
         Layer::Sw5 { account, seed } => fmt::sw5::encrypt(&data, *account, *seed)?,
         Layer::Sow { user } => fmt::sow::encrypt(&data, *user),
         Layer::DoomEternal { steam, nonce, name } => fmt::doometernal::encrypt(&data, nonce, *steam, name),
@@ -1726,10 +1730,21 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
             fmt::memcard::ps1_write(image, *offset, &fmt::memcard::Ps1Save { name: String::new(), blocks: blocks.clone() }, &data)?
         }
         Layer::Cdpr { prefix, fzlc, sizes, footer, tagged } => {
-            if data.len() != sizes.iter().map(|&n| n as usize).sum::<usize>() {
-                return Err("this save's data can't change size".into());
-            }
             let mut out = prefix.as_ref().clone();
+            let mut sizes = sizes.clone();
+            if data.len() != sizes.iter().map(|&n| n as usize).sum::<usize>() {
+                // The Witcher 3's chunks are all as big as the first, except the last.
+                // Cyberpunk's section table holds positions in the data, so it stays the same size.
+                // A lone chunk is that last one, so the size the game uses stands in for it.
+                let full = if sizes.len() == 1 { sizes[0].max(0x10_0000) } else { sizes[0] } as usize;
+                let room = (prefix.len() - fzlc - 12) / 12;
+                if *tagged || full == 0 || data.is_empty() || data.len().div_ceil(full) > room {
+                    return Err("this save's data can't change size".into());
+                }
+                sizes = data.chunks(full).map(|c| c.len() as u32).collect();
+                out[fzlc + 4..fzlc + 8].copy_from_slice(&(sizes.len() as u32).to_le_bytes());
+                out[fzlc + 12..].fill(0);
+            }
             let mut at = 0;
             let parts: Vec<(usize, u32)> = sizes
                 .iter()
@@ -1749,6 +1764,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
                 end += chunk.len();
                 let e = fzlc + 12 + 12 * k;
                 out[e..e + 4].copy_from_slice(&(chunk.len() as u32).to_le_bytes());
+                out[e + 4..e + 8].copy_from_slice(&sizes[k].to_le_bytes());
                 if k + 1 < sizes.len() {
                     out[e + 8..e + 12].copy_from_slice(&(end as u32).to_le_bytes());
                 }
@@ -2347,6 +2363,19 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
             return Some((Layer::Sow { user }, plain));
         }
         ctx.hint = Some(tx("This looks like a Shadow of War save, but no user id opens it. Keep the file's own name (<8 hex digits>_ShadowOfWar.sav) or enter its user id in Tools \u{203A} Decrypt with password (0 opens a GOG save).").into());
+    }
+    match fmt::acnh::open(data, ctx.opts.path.as_deref()) {
+        Some(fmt::acnh::Found::Open { header, plain }) => {
+            ctx.hint = Some(tx("Animal Crossing: New Horizons save: decrypted with the header file beside it and encrypted again on save. Keep the two files together.").into());
+            return Some((Layer::Acnh { header }, plain));
+        }
+        Some(fmt::acnh::Found::NoHeader) => {
+            ctx.hint = Some(tx("This looks like an Animal Crossing: New Horizons save, but the header file that opens it is missing or belongs to another save. Open main.dat with mainHeader.dat beside it, or personal.dat with personalHeader.dat beside it.").into());
+        }
+        Some(fmt::acnh::Found::Newer) => {
+            ctx.hint = Some(tx("This Animal Crossing: New Horizons save is from a newer version of the game than the editor knows, so it isn't opened.").into());
+        }
+        None => {}
     }
     if data.len() == fmt::sw5::SIZE {
         let mut ids: Vec<u32> = vec![];
@@ -3931,6 +3960,26 @@ fn inflate_with_rest(d: &[u8]) -> std::io::Result<(Vec<u8>, &[u8])> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn witcher3_chunks_follow_the_data_size() {
+        // Two 1000-byte chunks and a short one, with room for eight in the header.
+        let start = 16 + 12 * 8;
+        let mut prefix = b"SNFHFZLC".to_vec();
+        prefix.extend([0; 8 + 12 * 8]);
+        prefix[8..12].copy_from_slice(&3u32.to_le_bytes());
+        prefix[12..16].copy_from_slice(&(start as u32).to_le_bytes());
+        let layer = |tagged| Layer::Cdpr { prefix: Arc::new(prefix.clone()), fzlc: 4, sizes: vec![1000, 1000, 10], footer: Arc::new(vec![]), tagged };
+        let peel = |raw: &[u8]| cdpr_plain(raw).unwrap().1;
+        for n in [2010usize, 1500, 3000, 7999] {
+            let data: Vec<u8> = (0..n).map(|k| (k * k % 251) as u8).collect();
+            let raw = encode(&[layer(false)], &Content::Binary(data.clone())).unwrap();
+            assert_eq!(peel(&raw), data, "{n} bytes");
+        }
+        // More than the header has room for, and Cyberpunk's saves, which can't change size.
+        assert!(encode(&[layer(false)], &Content::Binary(vec![1; 8001])).is_err());
+        assert!(encode(&[layer(true)], &Content::Binary(vec![1; 2011])).is_err());
+    }
 
     #[test]
     fn mgsv_save_is_not_taken_by_bioshock() {

@@ -92,7 +92,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let toks = tokens(d)?;
     let mut b = Builder::new(d);
     let text = |t: &Tok| -> String {
-        let s = &d[t.at + 4..t.at + t.len];
+        let s = d.get(t.at + 4..t.at + t.len).unwrap_or_default();
         match t.ty {
             Ty::Text => s.iter().map(|&c| c as char).collect(),
             Ty::Wide => String::from_utf16_lossy(&s.chunks(2).map(|c| u16::from_le_bytes([c[0], c[1]])).collect::<Vec<_>>()),
@@ -119,6 +119,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         if let Some(h) = word("playerLevel") {
             b.mirror(&["Character", "Level"], h.at);
         }
+        // The highest level reached, the same number unless something else wrote the save.
+        if let Some(h) = word("maxLevel").filter(|h| u32_at(d, h.at) == u32_at(d, t.at)) {
+            b.mirror(&["Character", "Level"], h.at);
+        }
     }
     if let Some(t) = word("currentStats.experiencePoints") {
         b.ranged(&["Character", "Experience"], t.at, Kind::U32, 0, max);
@@ -131,6 +135,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Points", label], t.at, Kind::U32, 0, 10_000);
         }
     }
+    for (key, label, hi) in [("masteriesAllowed", "Masteries allowed", 2), ("skillReclamationPointsUsed", "Skill points bought back", 10_000)] {
+        if let Some(t) = word(key) {
+            b.ranged(&["Points", label], t.at, Kind::U32, 0, hi);
+        }
+    }
     // The five attributes: the next `temp` values after skillPoints (past block markers).
     if let Some(i) = first("skillPoints") {
         let temps: Vec<&Tok> = toks[i + 1..].iter().filter(|t| t.key != "begin_block" && t.key != "end_block").take(5).collect();
@@ -140,16 +149,28 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
+    let mut masteries: Vec<String> = vec![];
     // Skills: a skillName followed straight away by its skillLevel.
     let mut seen: HashMap<String, usize> = HashMap::new();
     for w in toks.windows(2) {
         if w[0].key == "skillName" && w[0].ty == Ty::Text && w[1].key == "skillLevel" && w[1].ty == Ty::Word {
             let name = record_name(&text(&w[0]));
+            if let Some((m, _)) = name.split_once(": ").filter(|n| n.1.ends_with(" mastery")) {
+                // The two folders that aren't called what the game calls the mastery.
+                masteries.push(match m {
+                    "Defensive" => "Defense".into(),
+                    "Stealth" => "Rogue".into(),
+                    m => m.into(),
+                });
+            }
             let n = seen.entry(name.clone()).or_default();
             *n += 1;
             let label = if *n > 1 { format!("{name} ({n})") } else { name };
             b.ranged(&["Skills", &label], w[1].at, Kind::U32, 0, 255);
         }
+    }
+    if !masteries.is_empty() {
+        b.info(&["Character", "Masteries"], masteries.join(", "));
     }
     if let Some(v) = word("playTimeInSeconds").and_then(|t| u32_at(d, t.at)) {
         b.info(&["Statistics", "Play time (seconds)"], v);
@@ -201,6 +222,9 @@ pub(crate) mod tests {
         word(&mut d, "end_block", 0xDEAD_C0DE);
         word(&mut d, "currentStats.charLevel", 10);
         word(&mut d, "currentStats.experiencePoints", 5000);
+        word(&mut d, "maxLevel", 10);
+        word(&mut d, "masteriesAllowed", 1);
+        word(&mut d, "skillReclamationPointsUsed", 9);
         word(&mut d, "modifierPoints", 2);
         word(&mut d, "skillPoints", 6);
         word(&mut d, "end_block", 0xDEAD_C0DE);
@@ -216,6 +240,16 @@ pub(crate) mod tests {
     }
 
     #[test]
+    fn a_name_cut_short_is_not_read() {
+        let d = sample();
+        let key = b"myPlayerName";
+        let end = d.windows(key.len()).position(|w| w == key).unwrap() + key.len();
+        for n in 0..8 {
+            let _ = parse(&d[..end + n]);
+        }
+    }
+
+    #[test]
     fn reads_and_edits_in_place() {
         let d = sample();
         assert!(looks(&d));
@@ -227,17 +261,24 @@ pub(crate) mod tests {
         assert_eq!(v.pointer("/Attributes/Intelligence"), Some(&70.0.into()));
         assert_eq!(v.pointer("/Skills/Storm: Storm mastery"), Some(&8.into()));
         assert_eq!(v.pointer("/Skills/Storm: Ice shard"), Some(&3.into()));
+        assert_eq!(v.pointer("/Character/Masteries"), Some(&"Storm".into()));
         assert_eq!(doc.to_bytes().unwrap(), d);
         doc.set("/Character/Level", 11.into()).unwrap();
+        doc.set("/Points/Masteries allowed", 2.into()).unwrap();
+        doc.set("/Points/Skill points bought back", 0.into()).unwrap();
         doc.set("/Attributes/Strength", 55.0.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.len(), d.len());
         let again = parse(&out).unwrap();
         assert_eq!(again.view.pointer("/Character/Level"), Some(&11.into()));
         assert_eq!(again.view.pointer("/Attributes/Strength"), Some(&55.0.into()));
-        // The header's copy of the level follows.
-        let at = d.windows(11).position(|w| w == b"playerLevel").unwrap() + 11;
-        assert_eq!(&out[at..at + 4], &11u32.to_le_bytes());
+        assert_eq!(again.view.pointer("/Points/Masteries allowed"), Some(&2.into()));
+        assert_eq!(again.view.pointer("/Points/Skill points bought back"), Some(&0.into()));
+        // The header's copy of the level and the highest level follow.
+        for key in ["playerLevel", "maxLevel"] {
+            let at = d.windows(key.len()).position(|w| w == key.as_bytes()).unwrap() + key.len();
+            assert_eq!(&out[at..at + 4], &11u32.to_le_bytes());
+        }
     }
 
     /// SAVE_EDITOR_TQ = a folder with Player.chr files.

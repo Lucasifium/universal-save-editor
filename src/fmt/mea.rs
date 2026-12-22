@@ -26,7 +26,7 @@ pub const KIND: &str = "Mass Effect: Andromeda save";
 const MAGIC: &[u8; 8] = b"FBCHUNKS";
 /// "FB\0SAVE\n" read as a little-endian u64: the start of the data block and of each member blob.
 const SAVE_MAGIC: u64 = 0x0A45_5641_5300_4246;
-const CRC_SEED: u32 = 0x1234_5678;
+pub(super) const CRC_SEED: u32 = 0x1234_5678;
 
 /// Party members by character id (names from Gibbed's PartyMembers.json).
 const MEMBERS: &[(i64, &str)] = &[(0, "Ryder"), (1, "Cora"), (2, "Jaal"), (4, "Vetra"), (5, "Drack"), (6, "Peebee"), (7, "Liam")];
@@ -40,7 +40,7 @@ fn djb(s: &str) -> u32 {
 }
 
 /// zlib's CRC-32 continued from `seed`.
-fn crc32(d: &[u8], seed: u32) -> u32 {
+pub(super) fn crc32(d: &[u8], seed: u32) -> u32 {
     let mut table = [0u32; 256];
     for (i, t) in table.iter_mut().enumerate() {
         let mut c = i as u32;
@@ -57,13 +57,14 @@ fn crc32(d: &[u8], seed: u32) -> u32 {
 }
 
 /// The two blocks: (start, length) of the meta block and of the data block.
-fn blocks(d: &[u8]) -> Option<((usize, usize), (usize, usize))> {
+#[allow(clippy::type_complexity)]
+pub(super) fn blocks(d: &[u8]) -> Option<((usize, usize), (usize, usize))> {
     if !looks(d) {
         return None;
     }
     let meta = u32::from_le_bytes(d[10..14].try_into().ok()?) as usize;
     let data = u32::from_le_bytes(d[14..18].try_into().ok()?) as usize;
-    if meta < 4 || data < 4 || 18 + meta + data > d.len() {
+    if meta < 4 || data < 4 || 18usize.checked_add(meta).and_then(|n| n.checked_add(data)).is_none_or(|n| n > d.len()) {
         return None;
     }
     Some(((18, meta), (18 + meta, data)))
