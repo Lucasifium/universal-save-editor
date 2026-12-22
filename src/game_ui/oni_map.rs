@@ -303,15 +303,15 @@ pub fn map_tab(ui: &mut Ui, cx: &mut GameCtx) {
         let gas_or_vac = om::element(v.element).map(|e| e.state);
         if (v.tool == Tool::Paint && gas_or_vac != Some(State::Vacuum)) || v.tool == Tool::Mass {
             ui.label(tr("Mass:"));
-            ui.add(egui::DragValue::new(&mut v.mass).range(0.001..=om::MAX_MASS).speed(1.0).suffix(" kg"));
+            crate::widgets::drag(ui, egui::DragValue::new(&mut v.mass).range(0.001..=om::MAX_MASS).speed(1.0).suffix(" kg"));
         }
         if (v.tool == Tool::Paint && gas_or_vac != Some(State::Vacuum)) || v.tool == Tool::Heat {
             ui.label(tr("Temperature:"));
-            ui.add(egui::DragValue::new(&mut v.temp_c).range(-273.0..=om::MAX_TEMP - KELVIN).speed(0.5).suffix(" \u{00B0}C"));
+            crate::widgets::drag(ui, egui::DragValue::new(&mut v.temp_c).range(-273.0..=om::MAX_TEMP - KELVIN).speed(0.5).suffix(" \u{00B0}C"));
         }
         if painting {
             ui.label(tr("Brush:"));
-            ui.add(egui::DragValue::new(&mut v.size).range(1..=32).suffix(format!(" {}", crate::i18n::tr("cells"))));
+            crate::widgets::drag(ui, egui::DragValue::new(&mut v.size).range(1..=32).suffix(format!(" {}", crate::i18n::tr("cells"))));
             crate::widgets::checkbox(ui, &mut v.neutronium, crate::i18n::tr("Also change Neutronium"));
         }
     });
@@ -522,7 +522,7 @@ fn poi_panel(ui: &mut Ui, map: &OniMap, v: &mut MapView, world: &om::World) {
                 }
                 let c = Color32::from_rgb(kind.color[0], kind.color[1], kind.color[2]);
                 let (r, _) = ui.allocate_exact_size(Vec2::splat(10.0), Sense::hover());
-                ui.painter().rect_filled(r, 2.0, c);
+                ui.painter().rect_filled(r, 0.0, c);
                 crate::widgets::checkbox(ui, &mut v.shown[k], format!("{} ({})", kind.name, counts[k]));
             }
         });
