@@ -31796,9 +31796,6 @@ Game screen: the budget, ingredient points, restaurant level, rating, seats and 
 Game screen: the builder's level, experience, hit points, attack and defence, the mini medals, equipment, and the item ids and quantities of the pockets and the bag, from the slot's CMNDAT.BIN (the compressed data is opened and re-sealed for you). The island files are not opened
 = Oyun ekranı: inşaatçının seviyesi, deneyimi, can puanları, saldırısı ve savunması, mini madalyalar, teçhizat ile ceplerin ve çantanın eşya kimlikleri ve miktarları; yuvanın CMNDAT.BIN dosyasından (sıkıştırılmış veri sizin için açılır ve yeniden mühürlenir). Ada dosyaları açılmaz
 
-Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses
-= Oyun ekranı: kervanın şöhreti, erzakı, morali ve sayıları ile her kahramanın derecesi, öldürmeleri ve istatistik bonuslarından oluşan bir tablo
-
 Game screen: the character's skill experience, ancient coins, maximum health and the inventory counts. Plain JSON
 = Oyun ekranı: karakterin yetenek deneyimi, kadim paralar, azami can ve envanter sayıları. Düz JSON
 

@@ -31794,9 +31794,6 @@ Game screen: the budget, ingredient points, restaurant level, rating, seats and 
 Game screen: the builder's level, experience, hit points, attack and defence, the mini medals, equipment, and the item ids and quantities of the pockets and the bag, from the slot's CMNDAT.BIN (the compressed data is opened and re-sealed for you). The island files are not opened
 = ゲーム画面: スロットの CMNDAT.BIN にある、ビルダーのレベル、経験値、ヒットポイント、攻撃力と防御力、ちいさなメダル、装備、ポケットとバッグのアイテム ID と数量 (圧縮データは自動で開き、再び封じられます)。島のファイルは開きません
 
-Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses
-= ゲーム画面: キャラバンの名声、物資、士気、人数、および各ヒーローのランク、撃破数、ステータスボーナスの表
-
 Game screen: the character's skill experience, ancient coins, maximum health and the inventory counts. Plain JSON
 = ゲーム画面: キャラクターのスキル経験値、古代コイン、最大体力、インベントリの数。プレーンな JSON です
 

@@ -31796,9 +31796,6 @@ Game screen: the budget, ingredient points, restaurant level, rating, seats and 
 Game screen: the builder's level, experience, hit points, attack and defence, the mini medals, equipment, and the item ids and quantities of the pockets and the bag, from the slot's CMNDAT.BIN (the compressed data is opened and re-sealed for you). The island files are not opened
 = 게임 화면: 빌더의 레벨, 경험치, 체력, 공격력, 방어력, 미니 메달, 장비, 주머니와 가방에 있는 아이템의 ID와 수량(슬롯의 CMNDAT.BIN 기준이며, 압축 데이터는 자동으로 열고 다시 봉인합니다). 섬 파일은 열지 않습니다
 
-Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses
-= 게임 화면: 캐러밴의 명성, 보급품, 사기, 개수 및 각 영웅의 랭크, 처치 수, 능력치 보너스 표
-
 Game screen: the character's skill experience, ancient coins, maximum health and the inventory counts. Plain JSON
 = 게임 화면: 캐릭터의 스킬 경험치, 고대 주화, 최대 체력, 인벤토리 개수. 일반 JSON입니다
 

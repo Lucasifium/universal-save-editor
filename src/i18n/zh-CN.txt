@@ -31800,9 +31800,6 @@ Game screen: the budget, ingredient points, restaurant level, rating, seats and 
 Game screen: the builder's level, experience, hit points, attack and defence, the mini medals, equipment, and the item ids and quantities of the pockets and the bag, from the slot's CMNDAT.BIN (the compressed data is opened and re-sealed for you). The island files are not opened
 = 游戏界面：来自存档位 CMNDAT.BIN 的建造者等级、经验、生命值、攻击和防御、小奖章、装备，以及口袋和背包中的物品 ID 和数量（压缩数据会为你打开并重新封装）。不会打开岛屿文件
 
-Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses
-= 游戏界面：商队的声望、补给、士气和数量，以及每位英雄的等级、击杀数和属性加成的表格
-
 Game screen: the character's skill experience, ancient coins, maximum health and the inventory counts. Plain JSON
 = 游戏界面：角色的技能经验、古代硬币、最大生命值和物品栏数量。纯 JSON
 

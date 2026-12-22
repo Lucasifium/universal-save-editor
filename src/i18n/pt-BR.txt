@@ -31805,9 +31805,6 @@ Game screen: the budget, ingredient points, restaurant level, rating, seats and 
 Game screen: the builder's level, experience, hit points, attack and defence, the mini medals, equipment, and the item ids and quantities of the pockets and the bag, from the slot's CMNDAT.BIN (the compressed data is opened and re-sealed for you). The island files are not opened
 = Tela do jogo: o nível, experiência, pontos de vida, ataque e defesa do construtor, as mini medalhas, o equipamento, e os ids e quantidades de itens dos bolsos e da bolsa, a partir do CMNDAT.BIN do slot (os dados compactados são abertos e selados de novo para você). Os arquivos da ilha não são abertos
 
-Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses
-= Tela do jogo: a renown, os suprimentos, a moral e as contagens da caravana e uma tabela com o rank, abates e bônus de atributos de cada herói
-
 Game screen: the character's skill experience, ancient coins, maximum health and the inventory counts. Plain JSON
 = Tela do jogo: a experiência de habilidades, as moedas antigas, a saúde máxima do personagem e as quantidades do inventário. JSON simples
 
