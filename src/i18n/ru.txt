@@ -2666,9 +2666,6 @@ Bring it back from Value search
 Watches the file and refines with the test chosen in Value search as soon as the game writes it again
 = Следит за файлом и уточняет по проверке, выбранной в «Поиске значения», как только игра снова его запишет
 
-No luck? Try another number type, or
-= Не получилось? Попробуйте другой числовой тип или
-
 The game saved, but you have unsaved changes here, so refining stopped. Revert or save them, then refine.
 = Игра сохранилась, но здесь есть несохранённые изменения, поэтому уточнение остановлено. Откатите или сохраните их, затем уточняйте.
 
@@ -30128,9 +30125,6 @@ type a name for the backup
 {0} other files (routes, tutorials, run info) are in the pack too: Tools › Open another file in this archive.
 = В пакете есть и другие файлы ({0}: маршруты, обучение, данные забега): Инструменты › Открыть другой файл в этом архиве.
 
-{0} places hold that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left.
-= Это число хранится в стольких местах: {0}. Измените его в игре (потратьте или заработайте немного), сохраните, введите новое число и нажмите «Уточнить». Повторяйте, пока не останется несколько вариантов.
-
 {0} s. Big saves take a moment.
 = {0} с. Большие сохранения обрабатываются некоторое время.
 
@@ -42692,6 +42686,96 @@ These are the game's own variable names; values inside characters or other objec
 
 Ren'Py persistent data
 = Общие данные Ren'Py
+
+All differences
+= Все различия
+
+Another save of this game has {0} named values, but it isn't the same size, so they may sit elsewhere in this one.
+= В другом сохранении этой игры есть именованные значения ({0}), но его размер другой, поэтому здесь они могут лежать в других местах.
+
+Any number
+= Любое число
+
+Check against which save?
+= С каким сохранением сверить?
+
+Checked against {0}: {1} › {2} possible locations.
+= Сверено с {0}: {1} › {2} возможных мест.
+
+Don't know the name? Tools › Compare with another save lists what changed between an older save and this one.
+= Не знаете название? Инструменты › Сравнить с другим сохранением покажет, что изменилось между более старым сохранением и этим.
+
+Don't use them here
+= Не использовать здесь
+
+Every place in the file is still possible. Change the value in the game, save, then refine with Increased, Decreased or Changed.
+= Пока подходит любое место в файле. Измените значение в игре, сохраните и уточните вариантом «Увеличилось», «Уменьшилось» или «Изменилось».
+
+Higher in the other save
+= Больше в другом сохранении
+
+Looks for the number in every size and as a decimal number, so you don't have to know how the game stores it
+= Ищет число любого размера, в том числе дробное, поэтому не нужно знать, как его хранит игра
+
+Lower in the other save
+= Меньше в другом сохранении
+
+No luck? Untick Aligned or try Big-endian. A game can also keep its number multiplied or hidden: start with Unknown starting value instead, or
+= Не получилось? Снимите «Выровнено» или попробуйте Big-endian. Игра также может хранить число умноженным или скрытым: тогда начните с варианта «Неизвестное начальное значение» или
+
+Nothing holds that number. Untick Aligned, try Big-endian below, or start with Unknown starting value. Some games keep a number multiplied (12.50 as 1250) or as text.
+= Этого числа нигде нет. Снимите «Выровнено», попробуйте Big-endian ниже или начните с варианта «Неизвестное начальное значение». Некоторые игры хранят число умноженным (12,50 как 1250) или текстом.
+
+Part of a name or a value. For numbers: =250 finds exactly 250, >100 and <5 more or less, 10..20 a range. Put a name in front to look only there: gold >100
+= Часть названия или значения. Для чисел: =250 находит ровно 250, >100 и <5 больше или меньше, 10..20 диапазон. Поставьте название впереди, чтобы искать только там: gold >100
+
+Pick an older or newer save of the same game. The test above is applied to that save, and only the places that pass it are kept; this save stays open.
+= Выберите более старое или более новое сохранение той же игры. Условие выше проверяется на нём, и остаются только подходящие места; это сохранение остаётся открытым.
+
+Refine with another save…
+= Уточнить другим сохранением…
+
+The editor doesn't know this format, so the names are places in the file and the numbers are its best guess. Click a place to see it in the grid and name it.
+= Редактор не знает этот формат, поэтому вместо названий указаны места в файле, а числа определены приблизительно. Щёлкните место, чтобы увидеть его в сетке и дать ему имя.
+
+The packed data in this file can be read, but not changed: the file has a checksum or layout of its own that the editor can't write to match, so the game would refuse it.
+= Сжатые данные в этом файле можно прочитать, но не изменить: у файла своя контрольная сумма или структура, которую редактор не может воспроизвести, и игра его отклонит.
+
+The two saves differ in size, so a value may sit in another place in each.
+= Размеры сохранений различаются, поэтому значение может лежать в них в разных местах.
+
+These names come from another save of this game. Check that the numbers look right before you change one: some games move their data around.
+= Эти имена взяты из другого сохранения этой игры. Прежде чем менять число, проверьте, что оно похоже на правду: некоторые игры перемещают свои данные.
+
+This is a picture ({0}), not a save. Games often keep one next to the save it was taken for: look for a file with a similar name.
+= Это изображение ({0}), а не сохранение. Игры часто хранят его рядом с сохранением, к которому оно относится: поищите файл с похожим именем.
+
+This is a program or one of its libraries, not a save.
+= Это программа или одна из её библиотек, а не сохранение.
+
+This is a {0} archive. Unpack it first, then open the files inside.
+= Это архив {0}. Сначала распакуйте его, затем откройте файлы внутри.
+
+This save is plain text. Find a number or a name you know, change it here and save; leave the lines and punctuation around it as they are.
+= Это сохранение в виде обычного текста. Найдите знакомое число или имя, измените его здесь и сохраните; строки и знаки вокруг оставьте как есть.
+
+Try them here
+= Попробовать здесь
+
+there is more data after this part and nothing the editor knows says where it starts, so a changed file wouldn't load
+= после этой части идут ещё данные, и редактор не знает, где указано их начало, поэтому изменённый файл не загрузится
+
+this file has a checksum or signature the editor can't work out, so the game would refuse a changed file
+= у этого файла контрольная сумма или подпись, которую редактор не может вычислить, поэтому игра отклонит изменённый файл
+
+{0} places hold that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left. Have an older save with another number? Type that number and press Refine with another save.
+= Это число хранится в стольких местах: {0}. Измените его в игре (потратьте или заработайте немного), сохраните, введите новое число и нажмите «Уточнить». Повторяйте, пока не останется несколько вариантов. Есть более старое сохранение с другим числом? Введите то число и нажмите «Уточнить другим сохранением».
+
+{0} possible locations
+= Возможных мест: {0}
+
+The start of this file holds a number the editor doesn't know. If the game refuses the changed save, that number is probably a checksum: restore the backup.
+= В начале этого файла есть число, которое редактор не знает. Если игра отклонит изменённое сохранение, скорее всего, это контрольная сумма: восстановите резервную копию.
 
 Minor
 = Малая

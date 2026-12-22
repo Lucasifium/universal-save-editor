@@ -81,6 +81,11 @@
 - Fallout 3 and New Vegas: add ammo, food, chems and crafting parts the character doesn't carry.
 - Morrowind: items and spells are listed by name and new ones can be added. Faction rank and reputation can be edited.
 - Oblivion: add base-game items and learn spells. Names in saves from a Russian Windows show in the right letters.
+- More saves of games without a screen open with their values readable: compressed data behind a game's own header, JSON hidden by a simple XOR key, Valve settings files and loosely written JSON. CRC-32, MD5 and SHA checksums are found and updated by themselves.
+- Value search can look for any type of number at once, and a second save can narrow the results. Names you give to values show up in the game's other saves too.
+- Compare with another save shows numbers for saves in the hex view, and can list only what is higher or lower.
+- The Values search box takes `=250`, `>100`, `<5` and `10..20`, and text saves have a find box.
+- A picture, archive or program opened by mistake is named as one.
 - Big saves open in about half the time and use far less memory, so more late-game X4: Foundations saves open in full. The browser version says when a file is too big for it.
 - RPG Maker: MZ, VX, VX Ace, 2000 and 2003 games get a full screen like MV and XP. Equipment, skills, items, variables and switches show by name when the game's folder is found, and skills, gear and party members can be added or removed.
 - Ren'Py: the shared `persistent` file has its own screen, with a button that unlocks the gallery and endings. Lists such as inventories show on the main screen, and saves from Ren'Py 7 open there too.

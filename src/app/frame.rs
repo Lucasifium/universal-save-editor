@@ -181,18 +181,7 @@ impl App {
         egui::CentralPanel::default().show(ctx, |ui| match kind {
             None => self.welcome(ui),
             Some('s') => self.structured_panel(ui, now),
-            Some('t') => {
-                let live = self.saving.is_none();
-                let Some(Doc { content: Content::Text(text), .. }) = &mut self.doc else { return };
-                let changed = ScrollArea::both()
-                    .auto_shrink([false, false])
-                    .show_locked(ui, |ui| ui.add(TextEdit::multiline(text).code_editor().interactive(live).desired_width(f32::INFINITY)).changed())
-                    .inner;
-                if changed {
-                    self.edit_gen += 1;
-                    self.recompute_dirty();
-                }
-            }
+            Some('t') => self.text_panel(ui),
             _ => {
                 let Some(Doc { content: Content::Binary(data), baseline: Content::Binary(base), .. }) = &self.doc else { return };
                 if data.is_empty() {

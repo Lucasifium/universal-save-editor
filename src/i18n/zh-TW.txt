@@ -2666,9 +2666,6 @@ Bring it back from Value search
 Watches the file and refines with the test chosen in Value search as soon as the game writes it again
 = 監視檔案，遊戲一再次寫入就立即按「數值搜尋」中選定的條件篩選
 
-No luck? Try another number type, or
-= 沒找到？試試其他數字型別，或者
-
 The game saved, but you have unsaved changes here, so refining stopped. Revert or save them, then refine.
 = 遊戲已儲存，但這裡有未儲存的更改，因此篩選已停止。請還原或儲存更改，然後再篩選。
 
@@ -30126,9 +30123,6 @@ type a name for the backup
 {0} other files (routes, tutorials, run info) are in the pack too: Tools › Open another file in this archive.
 = 包中還有 {0} 個其他檔案（路線、教程、流程資訊）：工具 › 開啟此壓縮包中的其他檔案。
 
-{0} places hold that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left.
-= 有 {0} 個位置存有這個數字。在遊戲中改變它（花掉或賺取一些），儲存後輸入新數字並點選「篩選」。重複直到只剩幾個。
-
 {0} s. Big saves take a moment.
 = {0} 秒。較大的存檔需要一點時間。
 
@@ -42687,6 +42681,96 @@ These are the game's own variable names; values inside characters or other objec
 
 Ren'Py persistent data
 = Ren'Py 共用資料
+
+All differences
+= 所有差異
+
+Another save of this game has {0} named values, but it isn't the same size, so they may sit elsewhere in this one.
+= 此遊戲的另一個存檔有 {0} 個已命名的值，但大小不同，它們在這個存檔裡可能位於別處。
+
+Any number
+= 任意數字
+
+Check against which save?
+= 用哪個存檔核對？
+
+Checked against {0}: {1} › {2} possible locations.
+= 已用 {0} 核對：{1} › {2} 個可能的位置。
+
+Don't know the name? Tools › Compare with another save lists what changed between an older save and this one.
+= 不知道名稱？「工具 › 與另一個存檔比較」會列出較早的存檔與此存檔之間的變化。
+
+Don't use them here
+= 不在此使用
+
+Every place in the file is still possible. Change the value in the game, save, then refine with Increased, Decreased or Changed.
+= 檔案中的每個位置都還有可能。在遊戲中改變這個值，儲存，然後用「增加」「減少」或「已變化」篩選。
+
+Higher in the other save
+= 在另一個存檔中較高
+
+Looks for the number in every size and as a decimal number, so you don't have to know how the game stores it
+= 以各種大小的整數和小數尋找這個數字，不需要知道遊戲的儲存方式
+
+Lower in the other save
+= 在另一個存檔中較低
+
+No luck? Untick Aligned or try Big-endian. A game can also keep its number multiplied or hidden: start with Unknown starting value instead, or
+= 沒找到？取消「對齊」或試試「大端序」。遊戲也可能把數字乘以倍數或隱藏起來：改用「未知初始值」開始，或者
+
+Nothing holds that number. Untick Aligned, try Big-endian below, or start with Unknown starting value. Some games keep a number multiplied (12.50 as 1250) or as text.
+= 沒有位置存有這個數字。取消「對齊」，試試下面的「大端序」，或用「未知初始值」開始。有些遊戲會把數字乘以倍數（12.50 存為 1250）或存為文字。
+
+Part of a name or a value. For numbers: =250 finds exactly 250, >100 and <5 more or less, 10..20 a range. Put a name in front to look only there: gold >100
+= 名稱或值的一部分。對於數字：=250 尋找正好 250，>100 和 <5 尋找更大或更小，10..20 尋找範圍。在前面加上名稱則只在其中尋找：gold >100
+
+Pick an older or newer save of the same game. The test above is applied to that save, and only the places that pass it are kept; this save stays open.
+= 選擇同一遊戲較早或較新的存檔。上面的條件會用於該存檔，只保留符合的位置；目前的存檔保持開啟。
+
+Refine with another save…
+= 用另一個存檔篩選…
+
+The editor doesn't know this format, so the names are places in the file and the numbers are its best guess. Click a place to see it in the grid and name it.
+= 編輯器不認識這種格式，因此名稱是檔案中的位置，數字是推測的。點選某個位置可在網格中檢視並命名。
+
+The packed data in this file can be read, but not changed: the file has a checksum or layout of its own that the editor can't write to match, so the game would refuse it.
+= 此檔案中的壓縮資料可以讀取，但不能修改：檔案帶有編輯器無法重新產生的總和檢查碼或結構，遊戲會拒絕它。
+
+The two saves differ in size, so a value may sit in another place in each.
+= 兩個存檔大小不同，同一個值在兩邊可能位於不同位置。
+
+These names come from another save of this game. Check that the numbers look right before you change one: some games move their data around.
+= 這些名稱來自此遊戲的另一個存檔。修改前請確認數字看起來正確：有些遊戲會移動資料的位置。
+
+This is a picture ({0}), not a save. Games often keep one next to the save it was taken for: look for a file with a similar name.
+= 這是圖片（{0}），不是存檔。遊戲常把它放在對應存檔旁邊：請找名稱相近的檔案。
+
+This is a program or one of its libraries, not a save.
+= 這是程式或程式庫，不是存檔。
+
+This is a {0} archive. Unpack it first, then open the files inside.
+= 這是 {0} 壓縮檔。請先解壓縮，再開啟裡面的檔案。
+
+This save is plain text. Find a number or a name you know, change it here and save; leave the lines and punctuation around it as they are.
+= 此存檔是純文字。找到你知道的數字或名稱，在這裡修改並儲存；前後的行和標點保持原樣。
+
+Try them here
+= 在此試用
+
+there is more data after this part and nothing the editor knows says where it starts, so a changed file wouldn't load
+= 這部分後面還有資料，而編輯器不知道其起始位置記錄在哪裡，修改後的檔案將無法載入
+
+this file has a checksum or signature the editor can't work out, so the game would refuse a changed file
+= 此檔案帶有編輯器無法計算的總和檢查碼或簽章，遊戲會拒絕修改後的檔案
+
+{0} places hold that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left. Have an older save with another number? Type that number and press Refine with another save.
+= 有 {0} 個位置存有這個數字。在遊戲中改變它（花掉或賺取一些），儲存後輸入新數字並點選「篩選」。重複直到只剩幾個。有數字不同的較早存檔嗎？輸入那個數字並點選「用另一個存檔篩選」。
+
+{0} possible locations
+= {0} 個可能的位置
+
+The start of this file holds a number the editor doesn't know. If the game refuses the changed save, that number is probably a checksum: restore the backup.
+= 此檔案開頭有一個編輯器不認識的數字。如果遊戲拒絕修改後的存檔，它很可能是總和檢查碼：請還原備份。
 
 Minor
 = 小
