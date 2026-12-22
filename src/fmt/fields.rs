@@ -116,6 +116,10 @@ pub type Post = fn(&mut Vec<u8>, &[(Arc<str>, String)]) -> Result<(), String>;
 /// edited inner bytes): a save kept inside a container such as a GameCube `.gci`.
 pub type Wrap = fn(&[u8], &[u8]) -> Vec<u8>;
 
+/// For a layout where a row's name depends on the rows before it: does the file read back (second)
+/// hold what was edited (first)? Used after `Post` ran.
+pub type Agrees = fn(&Value, &Value) -> bool;
+
 /// How the file's checksum is kept right after an edit.
 #[allow(dead_code)]
 #[derive(Clone, Debug)]
@@ -297,9 +301,14 @@ struct FieldsBackend {
     leaves: Vec<Leaf>,
     checksum: Checksum,
     post: Option<Post>,
+    agrees: Option<Agrees>,
 }
 
 impl Backend for FieldsBackend {
+    fn agrees(&self, view: &Value, _changes: &[(usize, Value)], other: &Value) -> Option<bool> {
+        self.agrees.map(|f| f(view, other))
+    }
+
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         if let (Some((outer, _)), true) = (&self.wrap, changes.is_empty()) {
             return Ok(outer.as_ref().clone());
@@ -435,11 +444,12 @@ pub struct Builder<'a> {
     leaves: Vec<Leaf>,
     editable: HashMap<String, usize>,
     wrap: Option<(Arc<Vec<u8>>, Wrap)>,
+    agrees: Option<Agrees>,
 }
 
 impl<'a> Builder<'a> {
     pub fn new(d: &'a [u8]) -> Self {
-        Self { d, big_endian: false, view: Map::new(), leaves: vec![], editable: HashMap::new(), wrap: None }
+        Self { d, big_endian: false, view: Map::new(), leaves: vec![], editable: HashMap::new(), wrap: None, agrees: None }
     }
 
     fn slot(&mut self, path: &[&str]) -> Option<&mut Map<String, Value>> {
@@ -502,14 +512,27 @@ impl<'a> Builder<'a> {
 
     /// The same, with the choice in use now at `now` in `names`.
     pub fn option_at(&mut self, path: &[&str], names: Vec<String>, now: usize, tag: String) {
+        self.option_list(path, Arc::new(names), now, tag);
+    }
+
+    /// The same, for a long list of names many choices share.
+    pub fn option_list(&mut self, path: &[&str], names: Arc<Vec<String>>, now: usize, tag: String) {
         let Some(first) = names.get(now).cloned() else { return };
         let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
         let id = self.leaves.len();
-        self.leaves.push(Leaf { at: 0, kind: Kind::U8, big_endian: false, range: None, names: Some(Arc::new(names)), also: vec![], also_as: vec![], also_less: vec![], values: None, tag: Some(tag.into()), bits: None, moves: false });
+        self.leaves.push(Leaf { at: 0, kind: Kind::U8, big_endian: false, range: None, names: Some(names), also: vec![], also_as: vec![], also_less: vec![], values: None, tag: Some(tag.into()), bits: None, moves: false });
         self.editable.insert(ptr, id);
         let last = path[path.len() - 1].to_string();
         if let Some(m) = self.slot(path) {
             m.insert(last, Value::String(first));
+        }
+    }
+
+    /// The same, with a list that many fields share.
+    pub fn option_from(&mut self, path: &[&str], options: &Choices, now: &str, tag: String) {
+        self.option_at(path, vec![now.to_string()], 0, tag);
+        if let Some(l) = self.leaves.last_mut() {
+            l.names = Some(options.names.clone());
         }
     }
 
@@ -666,12 +689,17 @@ impl<'a> Builder<'a> {
         self.wrap = Some((Arc::new(outer.to_vec()), put));
     }
 
+    /// Checks a file read back after a change of layout with `f`.
+    pub fn agree_by(&mut self, f: Agrees) {
+        self.agrees = Some(f);
+    }
+
     pub fn finish(self, kind_name: &str, checksum: Checksum) -> TreeDoc {
         self.finish_with(kind_name, checksum, None)
     }
 
     pub fn finish_with(self, kind_name: &str, checksum: Checksum, post: Option<Post>) -> TreeDoc {
-        let backend = FieldsBackend { wrap: self.wrap, data: Arc::new(self.d.to_vec()), leaves: self.leaves, checksum, post };
+        let backend = FieldsBackend { wrap: self.wrap, data: Arc::new(self.d.to_vec()), leaves: self.leaves, checksum, post, agrees: self.agrees };
         TreeDoc::new(Value::Object(self.view), self.editable, kind_name, Box::new(backend))
     }
 }

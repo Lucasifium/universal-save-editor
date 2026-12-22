@@ -3,7 +3,7 @@ tab = "Rook"
 accent = [70, 150, 140]
 kind = "Dragon Age: The Veilguard save"
 markers = ["/server/contributors/RegisteredPersistence/RegisteredData/Persistence", "/Summary/projdata"]
-subtitle = '''<save>.csav from Documents\BioWare\Dragon Age The Veilguard\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.'''
+subtitle = '''<save>.csav from Documents\BioWare\Dragon Age The Veilguard\save games. Rook's level goes up to 50. When you change it, change the level shown in the save list too, and set the experience that level starts at: 12,600 for level 10, 36,100 for 20, 69,600 for 30, 113,480 for 40 and 196,080 for 50. The companions' experience follows the same steps. Values the save doesn't hold yet aren't shown. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.'''
 tiles = [
     ["Level", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1576630552/Properties/2062776528:Int32"],
 ]
@@ -12,7 +12,7 @@ tiles = [
 title = "Rook"
 rows = [
     ["Level", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1576630552/Properties/2062776528:Int32"],
-    ["Experience", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 2027853126/Properties/264381177:Int32"],
+    ["Experience", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1137295114/Properties/264381177:Int32"],
     ["Skill points", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1414565872/Properties/2271481620:Uint32"],
     ["Level shown in the save list", "/Summary/projdata/level"],
 ]
@@ -27,6 +27,52 @@ rows = [
     ["Lucanis", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1969410800/Properties/2271481620:Uint32"],
     ["Neve", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1218516147/Properties/2271481620:Uint32"],
     ["Taash", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1151124387/Properties/2271481620:Uint32"],
+]
+
+[[sections]]
+title = "Companion experience"
+rows = [
+    ["Bellara", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1135958718/Properties/3442105829:Int32"],
+    ["Davrin", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1160045836/Properties/3442105829:Int32"],
+    ["Emmrich", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1548220455/Properties/3442105829:Int32"],
+    ["Harding", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1580103331/Properties/3442105829:Int32"],
+    ["Lucanis", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1623302849/Properties/3442105829:Int32"],
+    ["Neve", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1978619566/Properties/3442105829:Int32"],
+    ["Taash", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1259630094/Properties/3442105829:Int32"],
+]
+
+[[sections]]
+title = "Companion bonds"
+rows = [
+    ["Bellara", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1135958718/Properties/1363998350:Int32"],
+    ["Davrin", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1160045836/Properties/1363998350:Int32"],
+    ["Emmrich", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1548220455/Properties/1363998350:Int32"],
+    ["Harding", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1580103331/Properties/1363998350:Int32"],
+    ["Lucanis", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1623302849/Properties/1363998350:Int32"],
+    ["Neve", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1978619566/Properties/1363998350:Int32"],
+    ["Taash", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1259630094/Properties/1363998350:Int32"],
+]
+
+[[sections]]
+title = "Faction reputation"
+rows = [
+    ["Antivan Crows", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1947141027/Properties/836139687:Int32"],
+    ["Grey Wardens", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1793983220/Properties/836139687:Int32"],
+    ["Lords of Fortune", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1604031236/Properties/836139687:Int32"],
+    ["Mourn Watch", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1648677464/Properties/836139687:Int32"],
+    ["Shadow Dragons", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1235554634/Properties/836139687:Int32"],
+    ["Veil Jumpers", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1822830084/Properties/836139687:Int32"],
+]
+
+[[sections]]
+title = "Faction strength"
+rows = [
+    ["Antivan Crows", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1947141027/Properties/2374116801:Int32"],
+    ["Grey Wardens", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1793983220/Properties/1381090647:Int32"],
+    ["Lords of Fortune", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1604031236/Properties/5185996:Int32"],
+    ["Mourn Watch", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1648677464/Properties/3250645730:Int32"],
+    ["Shadow Dragons", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1235554634/Properties/2983243664:Int32"],
+    ["Veil Jumpers", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1822830084/Properties/1997498116:Int32"],
 ]
 
 [[lists]]
