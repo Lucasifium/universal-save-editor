@@ -277,7 +277,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Europa Universalis V | *Country*: gold, manpower, sailors, stability, prestige and more, estate satisfaction, societal values, and the abilities of your ruler, heir and consort. Ironman saves can be edited and stay ironman. |
 | EVERSPACE | *Pilot*: DNA fragments, flashback progression, the pilot's records and every perk with its level and lock, from `CurrentPlayerSave.sav`. |
 | Everspace 2 | *Pilot*: credits, level, experience, device upgrade tokens, and every crafting resource by name. Ships, items and missions are in the Tree. |
-| Evil West | *Jesse*: experience, level and perk points, in the current save and in the one from the start of the mission. |
+| Evil West | *Jesse*: experience, level, perk points and money, in the current save and in the one from the start of the mission. |
 | Expeditions: A MudRunner Game | *Base*: money, and statistics such as money earned and trucks bought. |
 
 </details>
@@ -336,7 +336,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>G</strong> (32)</summary>
+<summary><strong>G</strong> (33)</summary>
 
 | Game | Screen |
 |---|---|
@@ -372,6 +372,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Green Hell | *Survivor*: health, energy, hydration, the three nutrients, dirtiness, sanity, every skill and the statistics. |
 | Grim Dawn | *Character*: difficulty and highest difficulty unlocked, money, level, experience, unspent attribute, skill and devotion points, attributes, skill ranks and item stack sizes. *Factions*: each faction's reputation (-20,000 to 25,000) and whether it is unlocked. |
 | Gun | *Colton*: cash, the five skills up to 100, and ammunition for every weapon |
+| Gunfire Reborn | *Heroes*: Soul Essence and the level of each hero you have unlocked, from `user_1.dat`. |
 
 </details>
 
@@ -431,7 +432,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Imperator: Rome | *Country*: gold, manpower, political influence, stability, tyranny and more, the four technology levels, and the ruler's attributes, popularity and health. Ironman saves can be edited and stay ironman. |
 | Infernax | *Slots*: money, experience, power, life and magic levels, lives, keys, morality, days passed and casual mode for each save slot. |
 | Inscryption | *Cards*: the decks of acts 1, 2 and 3 and of Kaycee's Mod. Pick cards by name, add and remove them, and change the power, health and sigils a card has gained. Also items, currency, lives, and the act 2 collection with a button to get every card. In `SaveFile.gwsave`. |
-| Into the Breach | Which squads are unlocked and the totals the game keeps (games played, enemies killed, islands secured, pods, total score). |
+| Into the Breach | *Profile*: the squads and pilots you have, and the totals the game keeps, from `profile.lua`. *Run*: Power Grid, Reputation, Reactor Cores, difficulty, your pilots' levels, XP and skills, and the weapons in storage, from `saveData.lua`. |
 | Invisible, Inc. | *Agency*: experience, games played, campaigns and story wins in the profile `savegame.lua`, and each save slot's credits, day, hours used, missions played and rewinds left. |
 | Ittle Dew 2 | *Ittle*: health and the level of every item, with shards, lockpicks and raft pieces shown |
 
@@ -622,7 +623,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | No Man's Sky | *Currencies*: units, nanites and quicksilver. *Exosuit* (general, cargo and technology), *Starships* (each owned ship), *Multi-tools*, *Freighter* and *Storage* (every storage container and ingredient storage): every item and technology by name and the amount in every stack. **Add item** puts a new stack of a raw material, crafted product or trade good in the first empty slot, and **Unlock every slot** opens the rest of the grid. Every ship, multi-tool and freighter can be set to class C, B, A or S. A **Max crafting materials** button per inventory raises the raw materials you hold (elements, refined metals, plants) to the limit stored with each stack, and leaves story items, salvage and junk alone. **Repair and recharge technology** clears damage, finishes unfinished installs and fills charge. |
 | No Straight Roads | *Bunk Bed Junction*: fans to spend, fans spent, Mini-Qwasas, stickers and the high score of every boss. |
 | Noita | *Health and gold*: gold, health and maximum health (the game shows 25 times the stored value), from `player.xml`. *Wands*: mana, charge speed, capacity, spells per cast, recharge time, cast delay, spread and shuffle of each wand, and its spells by name: swap a spell for another, set its uses, or make it always cast. *Spells in the bag* work the same way. *Flasks and pouches*: what each holds and how much. Spells can't be added to an empty slot, and perks are in the Tree. |
-| Nuclear Throne | *Mutants*: each mutant's runs, wins, deaths and kills, from `nuclearthrone.sav`. |
+| Nuclear Throne | *Mutants*: unlock mutants, B-skins, crowns and hard mode; each mutant's runs, wins, deaths and kills, from `nuclearthrone.sav`. |
 
 </details>
 
@@ -653,7 +654,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>P</strong> (45)</summary>
+<summary><strong>P</strong> (46)</summary>
 
 | Game | Screen |
 |---|---|
@@ -664,6 +665,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Pathway | *Expedition*: cash, fuel, ammunition, supplies and the day of the expedition. |
 | PAYDAY 2 | *Crew*: spending cash, offshore account, level, infamy rank and points, skill points, unspent perk points (the perk point total the game checks moves with them) and Continental coins, from `saveNNN.sav`. |
 | PC Building Simulator | *Builder*: cash, kudos and hard mode, from the career `.binary` save. |
+| Peglin | *Classes*: the classes you can play and the highest Cruciball level each has beaten. *Orbs* and *Relics*: tick any of them by name to unlock it. The totals of all runs, from `Save_0.data`. |
 | Penumbra: Black Plague | *Player*: health, flashlight battery, flare time, and how many painkillers, batteries, flares and other supplies you carry |
 | Penumbra: Overture | *Player*: health, flashlight battery, flare time, and how many painkillers, batteries, flares and other supplies you carry |
 | Penumbra: Requiem | *Player*: health, flashlight battery, flare time, and how many painkillers, flares and other supplies you carry |
@@ -1034,7 +1036,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Warriors Orochi | *Army*: the shared Growth Points and each officer's Life, Musou, Attack, Defense and Speed, for the original 2008 release. |
 | Warriors Orochi 3 Ultimate Definitive Edition | *Resources*: Growth Points, Gems, each officer's health, Musou, attack, defense and speed, and the weapon attribute orbs and crafting materials you own. |
 | Warriors Orochi 4 | *Resources*: Gems, Crystals, Growth Points, Skill Orbs (lower only), the weapon-element stacks you own (with *Max crafting materials*, 999 each) and each progressed officer's skill points. Works for the original and Ultimate saves. |
-| Wasteland 2 | *Rangers*: each ranger's level, experience, health, attribute, skill and trait points, kills and the seven attributes. Skills and items are in the Tree. |
+| Wasteland 2 | *Rangers*: each ranger's level, experience, health, attribute, skill and trait points, kills and the seven attributes. *Skills*: every skill's level. *Items*: how many of each thing a ranger carries. Opens saves of the Director's Cut and of the original release. |
 | Wasteland 3 | *Rangers*: money, each ranger's level, XP, hit points, attributes, unspent points and skills by name (Automatic Weapons, First Aid, Lockpicking and the rest), item quantities in the inventory and stash, Fame, each faction's reputation (negative allowed) and the quest counters the game keeps. |
 | Watch Dogs | *Aiden*: money, unspent skill points and experience. |
 | Watch Dogs 2 | *Marcus*: money, followers and research points (while some are unspent), and the lifetime totals. |

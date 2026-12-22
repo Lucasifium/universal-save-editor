@@ -2520,6 +2520,219 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 勾选后保存，露娜伊斯便会拥有它。只列出你还没有的东西，法术和戒指需要先有对应的法球。物品和装备从一件开始。门禁卡和剧情物品不在此列。
 
+# data/games/peglin.toml
+
+Classes unlocked
+= 已解锁职业
+
+Highest Cruciball beaten
+= 已通过的最高 Cruciball
+
+Custom runs
+= 自定义局数
+
+Custom runs won
+= 自定义胜局
+
+Pegs hit
+= 击中的钉子
+
+Most pegs hit in one turn
+= 单回合击中最多钉子
+
+Coins earned
+= 获得的金币
+
+Shots taken
+= 发射次数
+
+Bombs thrown
+= 投掷的炸弹
+
+Save_0.data from AppData\\LocalLow\\Red Nexus Games Inc\\Peglin. The classes you can play, the Cruciball level each has beaten, and the orbs and relics unlocked. Close the game first.
+= AppData\LocalLow\Red Nexus Games Inc\Peglin 中的 Save_0.data。可用的职业、每个职业通过的 Cruciball 等级，以及已解锁的宝珠和遗物。请先关闭游戏。
+
+# data/games/peglin.toml (names)
+
+Balladin
+= Balladin
+
+Peglin
+= Peglin
+
+Roundrel
+= Roundrel
+
+Spinventor
+= Spinventor
+
+Game screen: the classes you can play and the Cruciball level each has beaten, every orb and relic by name to unlock or lock, and the totals of all runs
+= 游戏界面：可用的职业和每个职业通过的 Cruciball 等级、可按名称解锁或锁定的所有宝珠和遗物，以及所有局的总计
+
+# data/games/gunfire-reborn.toml
+
+Soul Essence
+= 灵魂精华
+
+Talent level
+= 天赋等级
+
+Hero levels
+= 英雄等级
+
+user_1.dat from Steam\\userdata\\<your id>\\1217060\\remote. Soul Essence and the level of each hero you have unlocked. Close the game first.
+= user_1.dat · Steam\userdata\<your id>\1217060\remote. 灵魂精华和每位已解锁英雄的等级。请先关闭游戏。
+
+# data/games/gunfire-reborn.toml
+
+Game screen: Soul Essence and the level of each hero you have unlocked
+= 游戏界面：灵魂精华和每位已解锁英雄的等级
+
+Ao Bai
+= Ao Bai
+
+Cang Jue
+= Cang Jue
+
+Crown Prince
+= Crown Prince
+
+Lei Luo
+= Lei Luo
+
+Li
+= Li
+
+Lyn
+= Lyn
+
+Momo
+= Momo
+
+Nona
+= Nona
+
+Qian Sui
+= Qian Sui
+
+Qing Yan
+= Qing Yan
+
+Tao
+= Tao
+
+Xing Zhe
+= Xing Zhe
+
+Yoyo
+= Yoyo
+
+Zi Xiao
+= Zi Xiao
+
+# src/game_ui/nuclear_throne.rs
+
+Unlock all mutants
+= 解锁所有变异体
+
+Unlocks the 12 mutants and their B-skins.
+= 解锁 12 个变异体及其 B 皮肤。
+
+Unlock all crowns
+= 解锁所有王冠
+
+Unlocks every crown for the 12 mutants.
+= 为 12 个变异体解锁所有王冠。
+
+Mutant
+= 变异体
+
+B-skin
+= B 皮肤
+
+The columns after B-skin are the crowns, Crown of Death to Crown of Protection.
+= “B 皮肤”之后的各列是王冠，从 Crown of Death 到 Crown of Protection。
+
+# src/game_ui/wasteland2.rs
+
+<save name>.xml in a folder under Save Games (the .bin beside it is not needed). Your rangers' levels, points, attributes, skills and the items they carry. Close the game first.
+= Save Games 下文件夹中的 <存档名>.xml（旁边的 .bin 不需要）。游侠的等级、点数、属性、技能和携带的物品。请先关闭游戏。
+
+<save name>.xml in a folder under Documents\\My Games\\Wasteland2\\Save Games, from the release before the Director's Cut. Your rangers' levels, points, attributes, skills and the items they carry. Close the game first.
+= Documents\My Games\Wasteland2\Save Games 下文件夹中的 <存档名>.xml，来自 Director's Cut 之前的版本。游侠的等级、点数、属性、技能和携带的物品。请先关闭游戏。
+
+Game screen: each ranger's level, experience, health, points, attributes, skill levels and item counts, for the Director's Cut and the original release. Open <save name>.xml
+= 游戏界面：每名游侠的等级、经验、生命、点数、属性、技能等级和物品数量，适用于 Director's Cut 和原版。打开 <存档名>.xml
+
+The skill points a level costs are written with it. Your unspent skill points stay as they are.
+= 等级所需的技能点会一并写入。未使用的技能点保持不变。
+
+# src/game_ui/into_the_breach.rs
+
+Unlock all squads
+= 解锁全部小队
+
+Unlock all pilots
+= 解锁全部驾驶员
+
+# src/game_ui/into_the_breach.rs
+
+Game screen: the squads and pilots you have and the totals the game keeps; in a run's save, the Power Grid, Reputation, Reactor Cores, difficulty, your pilots' levels and skills, and the weapons in storage
+= 游戏界面：拥有的小队和驾驶员，以及游戏记录的累计数据；在进行中的存档里可改电网、声望、反应堆核心、难度、驾驶员等级与技能，以及仓库中的武器
+
+profile.lua from Documents\\My Games\\Into the Breach\\profile_<name>. The squads and pilots you have, and the totals the game keeps. The run in progress is in saveData.lua next to it. Close the game first.
+= Documents\My Games\Into the Breach\profile_<名称> 中的 profile.lua。拥有的小队和驾驶员，以及游戏记录的累计数据。进行中的战役在同一文件夹的 saveData.lua 里。请先关闭游戏。
+
+saveData.lua from Documents\\My Games\\Into the Breach\\profile_<name>, while a run is going. The Power Grid, Reputation, Reactor Cores, pilots and stored weapons. Close the game first.
+= Documents\My Games\Into the Breach\profile_<名称> 中的 saveData.lua（仅在战役进行中）。电网、声望、反应堆核心、驾驶员和仓库中的武器。请先关闭游戏。
+
+# src/game_ui/into_the_breach.rs
+
+Power Grid
+= 电网
+
+Reactor Cores to install
+= 待安装的反应堆核心
+
+Pilots can be changed between battles. Finish the battle first.
+= 驾驶员只能在战斗之间修改。请先结束战斗。
+
++2 Mech HP
+= 机甲生命 +2
+
++1 Mech Move
+= 机甲移动 +1
+
++3 Grid DEF
+= 电网防御 +3
+
++1 Mech Reactor
+= 机甲反应堆 +1
+
+Mech
+= 机甲
+
+First skill
+= 第一个技能
+
+Second skill
+= 第二个技能
+
+The first skill works from level 1 and the second from level 2. A skill shown as a number is one of the advanced ones and can only be replaced.
+= 第一个技能从1级起生效，第二个从2级起生效。显示为数字的是高级技能，只能替换。
+
+Weapons in storage can be given to a mech between battles.
+= 仓库中的武器可在战斗之间装备到机甲上。
+
+The pilots a new run can start with.
+= 新开局时可选的驾驶员。
+
+Pilots
+= 驾驶员
+
+Squads
+= 小队
+
 # src/game_ui/minecraft_dungeons.rs
 
 Gilded with
@@ -5020,11 +5233,11 @@ Single mission: weapons
 Single mission: cars
 = 单独任务：车辆
 
-Game screen: experience, level and perk points
-= 游戏界面：经验、等级和特长点数
+Game screen: experience, level, perk points and money
+= 游戏界面：经验、等级、特长点数和金钱
 
-PlayerStateSave.sav from AppData\\Local\\HighMoon\\Saved\\SaveGames. Experience, level and perk points. Close the game first.
-= AppData\Local\HighMoon\Saved\SaveGames 中的 PlayerStateSave.sav。经验、等级和特长点数。请先关闭游戏。
+PlayerStateSave.sav from AppData\\Local\\HighMoon\\Saved\\SaveGames. Experience, level, perk points and money. Close the game first.
+= AppData\Local\HighMoon\Saved\SaveGames 中的 PlayerStateSave.sav。经验、等级、特长点数和金钱。请先关闭游戏。
 
 Game screen: coins and race totals
 = 游戏界面：金币和比赛统计
@@ -11433,9 +11646,6 @@ An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base he
 
 <number>.save in the Ubisoft Connect savegames folder (games 625 and 632). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back.
 = <number>.save位于Ubisoft Connect存档文件夹（游戏625和632）。存档会被解扰、解包，并连同其块校验重新打包；所属账号保持不变。请先关闭游戏，并在Ubisoft Connect中关闭云存档，否则旧存档可能会恢复。
-
-<save name>.xml in a folder under Save Games (the .bin beside it is not needed). Character names are shown but not edited. Skills are in the Tree under each ranger's skillXps.
-= Save Games下某文件夹中的 <save name>.xml（旁边的.bin不需要）。角色名称仅显示，不可编辑。技能在树中每位游骑兵的skillXps下。
 
 A
 = A
@@ -34871,9 +35081,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day
 = 游戏界面：每位玩家的元素资源和剩余法力，每位英雄的等级、经验和技能升级，以及战役的点数和天数
 
-Game screen: each ranger's level, experience, health, attribute, skill and trait points, kills and the seven attributes; skills and items are in the Tree. Open <save name>.xml
-= 游戏界面：每位游侠的等级、经验、生命值、属性点、技能点和特质点、击杀数以及七项属性；技能和物品在树状视图中。请打开 <save name>.xml
-
 Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place
 = 游戏界面：每个 Mania Mode 和 Encore Mode 存档位（状态、角色、关卡区域、生命数、得分、Chaos Emerald、续关次数、下一个特殊关卡），就地修改
 
@@ -36962,9 +37169,6 @@ Save_<n>.sav from AppData\\LocalLow\\TeamSoda\\Duckov\\Saves (the .bac files bes
 = AppData\LocalLow\TeamSoda\Duckov\Saves 中的 Save_<n>.sav（旁边的 .bac 是游戏自带的备份）。你的金钱、经验和天数。物品、仓库和任务在“树”中。请先关闭游戏。
 
 # Into the Breach
-Game screen: which squads are unlocked and the totals the game keeps (games played, enemies killed, islands secured, pods, total score). The Lua profile is edited in place
-= 游戏界面：已解锁的小队以及游戏记录的累计数据（游戏局数、击杀数、已守住的岛屿、容器、总分）。Lua 配置文件就地编辑
-
 Island unlocked
 = 已解锁的岛屿
 
@@ -36974,47 +37178,8 @@ Islands secured
 Pods collected
 = 已收集的容器
 
-Squad 1
-= 小队 1
-
-Squad 10
-= 小队 10
-
-Squad 11
-= 小队 11
-
-Squad 2
-= 小队 2
-
-Squad 3
-= 小队 3
-
-Squad 4
-= 小队 4
-
-Squad 5
-= 小队 5
-
-Squad 6
-= 小队 6
-
-Squad 7
-= 小队 7
-
-Squad 8
-= 小队 8
-
-Squad 9
-= 小队 9
-
 Total score
 = 总分
-
-Unlocked squads
-= 已解锁的小队
-
-profile.lua from Documents\\My Games\\Into the Breach\\profile_<name> (one folder per profile). Which squads are unlocked, and the totals the game keeps (games played, enemies killed, islands secured, pods). Pilots, achievements and the run in progress stay in the Tree. Close the game first.
-= Documents\My Games\Into the Breach\profile_<名称>（每个配置文件一个文件夹）中的 profile.lua。已解锁的小队以及游戏记录的累计数据（游戏局数、击杀数、已守住的岛屿、容器）。飞行员、成就和进行中的战役在“树”中。请先关闭游戏。
 
 # data/games, src/games.rs (tycoon games)
 A .career save from Saved Games\\Frontier Developments\\Jurassic World Evolution\\<id>\\Saves (the .sandbox saves hold no career money). The money the career keeps for each island, up to the 100,000,000 the game reaches. Everything else in the save is kept as it was, with the file's checksum written again. Close the game first.
@@ -39656,11 +39821,11 @@ Bricks destroyed
 = 摧毁的砖块
 
 # Nuclear Throne screen
-Game screen: each mutant's runs, wins, deaths and kills. Plain JSON, written back without the game's spacing; turn Steam Cloud off before editing
-= 游戏界面：每个变异体的游玩局数、胜利、死亡和击杀。纯 JSON，写回时不保留游戏原有的空格；编辑前请关闭 Steam 云存档
+Game screen: unlock mutants, B-skins, crowns and hard mode, and each mutant's runs, wins, deaths and kills. Turn Steam Cloud off before editing
+= 游戏界面：解锁变异体、B 皮肤、王冠和困难模式，以及每个变异体的游玩局数、胜利、死亡和击杀。编辑前请关闭 Steam 云存档
 
-nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; turn Steam Cloud off for the game or it can restore the old save). Each mutant's runs, wins, deaths and kills. Unlocks and crowns stay in the Tree. Close the game first.
-= %LOCALAPPDATA%\nuclearthrone 中的 nuclearthrone.sav（不是旁边的备份；请为该游戏关闭 Steam 云存档，否则它可能恢复旧存档）。每个变异体的游玩局数、胜利、死亡和击杀。解锁项和王冠在“树”中。请先关闭游戏。
+nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; turn Steam Cloud off for the game or it can restore the old save). Each mutant's runs, wins, deaths and kills. Close the game first.
+= %LOCALAPPDATA%\nuclearthrone 中的 nuclearthrone.sav（不是旁边的备份；请为该游戏关闭 Steam 云存档，否则它可能恢复旧存档）。每个变异体的游玩局数、胜利、死亡和击杀。请先关闭游戏。
 
 Mutants
 = 变异体

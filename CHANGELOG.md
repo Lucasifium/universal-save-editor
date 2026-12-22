@@ -67,6 +67,9 @@
 - Freelancer: new screen for credits, level, missions and your standing with every faction.
 - Dead Space (2008): new screen for credits, power nodes, health, air, stasis and ammunition.
 - Shadowrun Returns, Dragonfall and Hong Kong: new screens for nuyen and attributes, at every point a save can go back to.
+- Nuclear Throne: unlock mutants, B-skins, crowns and hard mode.
+- Gunfire Reborn: new screen for Soul Essence and hero levels.
+- Peglin: new screen to unlock classes, orbs and relics by name, and to set the Cruciball level of each class.
 - Farming Simulator: repair, wash and renew every machine, buy land, and change animals and storage. Works on the other files of the savegame folder.
 - Euro Truck Simulator 2 and American Truck Simulator: buy, enlarge and sell garages, and mark cities as visited.
 - Euro Truck Simulator 2 and American Truck Simulator: packed saves are now written as plain text, so there is no signature for the game to turn down.
@@ -90,6 +93,9 @@
 - Monster Train 2: clan levels, Pyre Hearts, souls, cards and artifacts by name, and the gold, Pyre health and deck of a run.
 - The Messenger: set your Time Shards and tick the Climbing Claws, Wingsuit, Rope Dart and Lightfoot Tabi.
 - Wizard of Legend: unlock any arcana, signature or relic by name.
+- Into the Breach: change the run you are in (Power Grid, Reputation, Reactor Cores, pilot levels and skills, weapons in storage), and unlock squads and pilots by name.
+- Wasteland 2: set skill levels and item counts for each ranger, and open saves of the original release as well as the Director's Cut.
+- Evil West: change your money.
 - Megabonk: new screen for silver, shop upgrades, characters, unlocks and run totals.
 - Hyper Light Drifter: new screen for gearbits, keys, guns and their upgrades, outfits, skills, modules and warp points.
 - CrossCode: every item by name in the auto save and each save slot, and change what Lea wears.
