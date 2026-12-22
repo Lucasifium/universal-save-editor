@@ -747,6 +747,928 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜尋驅動器
 
+# ARK: Survival Evolved
+
+Game screen: every survivor's stat levels and inventory, tamed creatures' wild and tamed levels and imprint, and the stacks in every storage box, with items added by name and a Max crafting materials button. The character file has stat levels, engram points and every engram
+= 遊戲介面：每位倖存者的屬性等級和物品欄，已馴服生物的野生等級、馴服等級和印記，以及每個儲物箱裡的堆疊，可按名稱新增物品，並有補滿製作材料的按鈕。角色檔案可編輯屬性等級、印痕點數和所有印痕
+
+ARK: Survival Evolved
+= 方舟：生存進化
+
+Base game
+= 基礎遊戲
+
+Creatures
+= 生物
+
+Engram points
+= 印痕點數
+
+Engrams
+= 印痕
+
+Every engram is learned.
+= 已學會所有印痕。
+
+Imprint (%)
+= 印記 (%)
+
+Learn every engram
+= 學會所有印痕
+
+Learns every engram that is bought with points, for all maps. Tek engrams still come from bosses.
+= 學會所有地圖中用點數購買的印痕。泰克印痕仍需從首領處獲得。
+
+Level {0}, {1} points
+= 等級 {0}，{1} 點
+
+Levels put into each stat. Your level stays the same. LocalPlayer.arkprofile keeps its own copy, used when you respawn.
+= 投入到各項屬性的等級。你的等級不變。LocalPlayer.arkprofile 另有一份，重生時使用。
+
+Levels put into each stat. Your level stays the same. The world file has its own copy for as long as you're alive there.
+= 投入到各項屬性的等級。你的等級不變。只要你在該世界中活著，世界檔案裡就另有一份。
+
+New items go to {0}.
+= 新物品會放進 {0} 的物品欄。
+
+Nothing matches the filter.
+= 沒有符合篩選的內容。
+
+Raises every stack of wood, thatch, metal, hide and other plain materials to the game's stack size, in your inventory and in storage. Single pieces, Element and boss tributes are left alone.
+= 將物品欄和儲物箱裡的木材、茅草、金屬、獸皮等普通材料補到遊戲的堆疊上限。單個物品、元素和首領貢品保持不變。
+
+Survivors
+= 倖存者
+
+Tamed creatures
+= 已馴服的生物
+
+Tamed levels
+= 馴服後的等級
+
+Tick the ones to learn. They cost no points.
+= 勾選要學會的印痕，不消耗點數。
+
+Wild levels
+= 野生等級
+
+box or item name
+= 箱子或物品名稱
+
+creature name
+= 生物名稱
+
+engram name
+= 印痕名稱
+
+{0} learned
+= 已學會 {0} 個
+
+# Core Keeper
+
+Bag and lantern
+= 背包和燈籠
+
+Character type
+= 角色類型
+
+Click a slot to put an item in it or change it. The first ten are the hotbar. Leave the world before you edit, or the game writes over it.
+= 點選格子可以放入或更換物品。前十格是快捷列。編輯前請先離開世界，否則遊戲會覆蓋修改。
+
+Core Keeper
+= Core Keeper
+
+Every skill is at level 100.
+= 所有技能都已達到 100 級。
+
+Every skill to level 100
+= 所有技能升到 100 級
+
+Experience in each skill. It stops at level 100. A skill you haven't used yet isn't in the save.
+= 每項技能的經驗，到 100 級為止。還沒用過的技能不在存檔裡。
+
+Game screen: click a slot to add, swap or remove any item by name, in the backpack and in all three equipment sets. Skill levels and talents, Ancient Coins, the character type, a Repair everything button and a Max crafting materials button
+= 遊戲介面：點選格子，按名稱新增、更換或移除背包和三套裝備裡的任何物品。還有技能等級和天賦、遠古硬幣、角色類型、全部修理按鈕和製作材料全滿按鈕
+
+New: {0}. Reinforced: up to {1}.
+= 全新：{0}。強化後：最多 {1}。
+
+Pet: {0}
+= 寵物：{0}
+
+Raises all skills to the top level. Each one then has 25 talent points.
+= 把所有技能提升到最高級，每項技能會有 25 點天賦。
+
+Raises every stack of ore, bars, wood, gemstones and other plain materials you carry to 9,999, the most one slot holds. Boss drops and key items are left alone.
+= 把攜帶的每堆礦石、錠、木材、寶石和其他普通材料加到 9,999，也就是一格的上限。首領掉落物和關鍵物品不變。
+
+Repair everything
+= 全部修理
+
+Set {0}
+= 套裝 {0}
+
+Sets the durability of everything you carry or wear back to full.
+= 把攜帶和穿戴的所有物品的耐久恢復到滿。
+
+Souls collected
+= 已收集的靈魂
+
+Standard
+= 標準
+
+Summoning
+= 召喚
+
+Up to 5 points in each talent. With more points than the skill's level gives, the game takes them all back.
+= 每個天賦最多 5 點。如果點數超過技能等級給的數量，遊戲會全部收回。
+
+Up to 9,999 in one slot.
+= 每格最多 9,999 個。
+
+{0}: {1} of {2} points used
+= {0}：已用 {1}/{2} 點
+
+# src/game_ui/starbound.rs
+
+Learn all in this list
+= 學會此列表中的全部
+
+Learn all techs
+= 學會全部科技
+
+Tick a tech to learn it, then choose which one to use.
+= 勾選科技即可學會，然後選擇要使用的科技。
+
+Unlocks every tech at the tech console. No tech cards are used.
+= 解鎖科技控制檯中的全部科技，不消耗科技卡。
+
+Armor and clothes
+= 護甲與服裝
+
+Weapons and tools
+= 武器與工具
+
+Materials and medicine
+= 材料與藥品
+
+Blocks and platforms
+= 方塊與平臺
+
+Furniture and objects
+= 傢俱與物件
+
+Distortion Sphere
+= 扭曲球
+
+Aqua Sphere
+= 水球
+
+Spike Sphere
+= 尖刺球
+
+Sonic Sphere
+= 音速球
+
+Sprint
+= 衝刺
+
+Blink Dash
+= 閃現衝刺
+
+Pulse Jump
+= 脈衝跳
+
+Multi Jump
+= 多段跳
+
+Rocket Jump
+= 火箭跳
+
+# src/game_ui/kenshi.rs
+
+Game screen: cats, faction relations and research (quick.save), and each squad member's attributes, skills, health and bags (.platoon files)
+= 遊戲介面：貓、派系關係和研究（quick.save），以及每名隊員的屬性、技能、生命和背包（.platoon 檔案）
+
+How each faction feels about yours, from −100 (at war) to 100 (allies).
+= 各派系對你的派系的態度，從 −100（交戰）到 100（同盟）。
+
+Learn all research
+= 學會全部研究
+
+Learns everything the research bench can teach. Weapon and armour blueprints are still bought or found.
+= 學會研究臺能教的一切。武器和護甲藍圖仍需購買或尋找。
+
+Make friends with everyone you've met
+= 與所有遇見過的派系交好
+
+Met
+= 已遇見
+
+New items
+= 新物品
+
+Not met yet
+= 尚未遇見
+
+Put in backpack
+= 放入背包
+
+Raises the building materials, plates, ores, fabrics, components, crops and other crafting materials this squad carries to a full stack each. Many of them stack only in trader's, wooden and animal backpacks. Food, medicine, books and gear are left alone.
+= 將這支小隊攜帶的建築材料、板材、礦石、布料、零件、作物及其他製作材料各補滿一組。其中許多只能在商人背包、木製背包和動物背包中堆疊。食物、藥品、書籍和裝備保持不變。
+
+Relations
+= 關係
+
+Save first, then add more.
+= 請先儲存，再繼續新增。
+
+Sets the relation with every faction you have met to 100, bandits included.
+= 將與所有遇見過的派系（包括強盜）的關係設為 100。
+
+Take out
+= 取出
+
+Tech level {0}
+= 科技等級 {0}
+
+There is no room for it in the backpack.
+= 背包裡放不下。
+
+There is no room left for {0} in the backpack.
+= 背包裡已沒有空間放 {0}。
+
+Tick what to learn. What a subject builds on is learned with it, and nothing is used up.
+= 勾選要學會的內容。前置研究會一併學會，不消耗任何物品。
+
+New gear comes in the best grade a smith can make. Put it on in the game.
+= 新裝備為鐵匠能打造的最高等級。請在遊戲中穿戴。
+
+New items go into a backpack. This character isn't wearing one.
+= 新物品會放入背包。該角色沒有背背包。
+
+Core
+= 核心
+
+Electrics
+= 電力
+
+# src/game_ui/oni.rs
+
+Active (% of that time)
+= 活躍（佔該時間的 %）
+
+Active and dormant time (cycles)
+= 活躍與休眠總時間（週期）
+
+Add a bad trait
+= 新增負面特質
+
+Add a good trait
+= 新增正面特質
+
+Art
+= 藝術
+
+Basekeeping
+= 基地維護
+
+Battery charge
+= 電池電量
+
+Best geysers
+= 最佳噴泉
+
+Best output
+= 最佳產量
+
+Born with {0}
+= 與生俱來：{0}
+
+Calories
+= 卡路里
+
+Decorating
+= 裝飾
+
+Digging
+= 挖掘
+
+Doctoring
+= 醫療
+
+Duplicants, geysers, the map of every asteroid and rocket interior, world settings and rocket names can be changed. The rest of the colony is kept as it is.
+= 可以更改複製人、噴泉、每個小行星和火箭內部的地圖、世界設定以及火箭名稱。殖民地的其餘部分保持原樣。
+
+Erupting (% of that time)
+= 噴發中（佔該時間的 %）
+
+Every duplicant is healthy, fed and rested, with no stress or radiation.
+= 所有複製人都健康、吃飽、休息充足，沒有壓力和輻射。
+
+Every geyser, vent and volcano gives as much as its kind ever can, and stays active as long as it can.
+= 每個噴泉、噴口和火山都達到同類的最高產量，並盡可能長時間保持活躍。
+
+Every skill raises the morale a duplicant needs. Experience goes up with them when there aren't enough skill points.
+= 每個技能都會提高複製人所需的士氣。技能點不足時，經驗會隨之增加。
+
+Gear oil
+= 齒輪油
+
+Geysers
+= 噴泉
+
+Hauling
+= 搬運
+
+Immunity
+= 免疫力
+
+Interests
+= 興趣
+
+Learn every skill
+= 學會所有技能
+
+Look after everyone
+= 照顧所有人
+
+One of this duplicant's traits rules it out.
+= 該複製人的某個特質與此衝突。
+
+Operating
+= 操作
+
+Output (kg per cycle)
+= 產量（公斤/週期）
+
+Overjoyed response
+= 狂喜反應
+
+Radiation dose
+= 輻射劑量
+
+Raise every attribute to {0}
+= 將所有屬性提升到 {0}
+
+Ranching
+= 畜牧
+
+Researching
+= 研究
+
+Rocketry
+= 火箭技術
+
+Stress (%)
+= 壓力（%）
+
+Stress reaction
+= 壓力反應
+
+Suit Wearing
+= 穿戴防護衣
+
+Suits
+= 防護衣
+
+Supplying
+= 補給
+
+Technicals
+= 技術
+
+The limits are what the game can roll for that kind of geyser. The average is over a whole active time.
+= 範圍是遊戲能為該類噴泉隨機出的數值。平均值按整個活躍期計算。
+
+This duplicant was born with it.
+= 該複製人天生就會。
+
+Tidying
+= 整理
+
+Time between eruptions (seconds)
+= 噴發間隔（秒）
+
+Toggle
+= 開關
+
+Traits that rule each other out, or an interest this duplicant has, aren't offered.
+= 相互衝突或與該複製人興趣衝突的特質不會列出。
+
+{0} skill points earned, {1} used.
+= 已獲得 {0} 個技能點，已使用 {1} 個。
+
+{0} to {1}
+= {0} 到 {1}
+
+{0}: {1} kg per cycle
+= {0}：每週期 {1} 公斤
+
+# src/game_ui/dont_starve.rs
+
+Uses left: {0}
+= 剩餘使用次數：{0}
+
+Armor left: {0}
+= 剩餘護甲：{0}
+
+Seconds of use left: {0}
+= 剩餘使用秒數：{0}
+
+Autumn
+= 秋季
+
+Winter
+= 冬季
+
+Spring
+= 春季
+
+Summer
+= 夏季
+
+Click a slot to add, swap or remove an item.
+= 點選格子即可新增、更換或移除物品。
+
+Every material here is at its maximum.
+= 這裡的材料都已達到上限。
+
+Fills health, hunger and sanity.
+= 將生命值、飢餓值和理智值補滿。
+
+Freshen
+= 恢復新鮮
+
+Freshen all food
+= 恢復所有食物的新鮮度
+
+Goes off in {0} days
+= {0} 天後腐壞
+
+Learns every recipe the science and magic stations can teach. Character recipes and those from blueprints or ruins are left out.
+= 學會科學和魔法工作站能教的所有配方。角色專屬配方以及來自藍圖或遺跡的配方除外。
+
+Makes the food you carry as fresh as when it was made.
+= 讓攜帶的食物恢復到剛做好時的新鮮度。
+
+Makes the tools, weapons, armor and clothes you carry or wear as good as new.
+= 讓攜帶或穿戴的工具、武器、護甲和衣物煥然一新。
+
+Only some items fit in here, so new ones can't be added.
+= 這裡只能放部分物品，因此無法新增新物品。
+
+Repair
+= 修復
+
+Up to {0} in one slot.
+= 每格最多 {0} 個。
+
+The newest numbered file in a player's folder inside Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves when the player is in the caves). Health, hunger, sanity, the inventory and backpack, and the recipes learned. Stop the server or the game first.
+= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 中玩家資料夾裡編號最新的檔案（玩家在洞穴中時為 Caves）。生命值、飢餓值、理智值、物品欄和背包，以及已學會的配方。請先關閉伺服器或遊戲。
+
+survival_1 (2, 3) from Documents\\Klei\\DoNotStarve\\save. Health, hunger, sanity, the inventory, backpack and chests, the recipes learned, the season and the day count. Close the game first.
+= Documents\Klei\DoNotStarve\save 中的 survival_1（2、3）。生命值、飢餓值、理智值、物品欄、背包和箱子、已學會的配方、季節和天數。請先關閉遊戲。
+
+Health, hunger, sanity and temperature, the inventory, worn backpack and every chest (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials), the recipes learned, the season and the day count
+= 生命值、飢餓值、理智值和體溫，物品欄、穿戴的背包和所有箱子（新增、更換或移除物品，修復裝備，恢復食物新鮮度，材料堆滿），已學會的配方、季節和天數
+
+A player's own file: health, hunger, sanity, temperature and wetness, the inventory and worn backpack (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials) and the recipes learned. The world file: days passed and the days into and left in the season
+= 玩家檔案：生命值、飢餓值、理智值、體溫和潮濕度，物品欄和穿戴的背包（新增、更換或移除物品，修復裝備，恢復食物新鮮度，材料堆滿），以及已學會的配方。世界檔案：已過天數，目前季節已過和剩餘的天數
+
+# src/game_ui/raft.rs
+
+Learn every recipe
+= 學會所有配方
+
+Learns every recipe the research table can teach. Recipes from blueprints still have to be found.
+= 學會研究台能教的所有配方。來自藍圖的配方仍需自己尋找。
+
+Recipes to learn
+= 待學習的配方
+
+Tick the ones to learn. No materials are used up.
+= 勾選要學會的配方，不消耗材料。
+
+Game screen: a world's day, time, weather and game mode, the items in every storage box, with more added by name, and the recipes left to learn. The player file has health, hunger, thirst, hotbar and inventory in every world. Both have a Max crafting materials button
+= 遊戲介面：世界的天數、時間、天氣和遊戲模式，每個儲物箱中的物品（可按名稱新增），以及尚未學會的配方。玩家檔案包含每個世界中的生命、飢餓、口渴、快捷欄和物品欄。兩者都有製作材料加滿按鈕
+
+A world .rgd from AppData\\LocalLow\\Redbeet Interactive\\Raft\\User\\<id>\\World. Day, time, weather and game mode, the items in every storage box, and the recipes learned and left to learn. Close the game first.
+= 來自 AppData\LocalLow\Redbeet Interactive\Raft\User\<id>\World 的世界 .rgd。天數、時間、天氣和遊戲模式，每個儲物箱中的物品，以及已學會和待學習的配方。請先關閉遊戲。
+
+Game screen: every character's hours survived, kills and weight, needs, the health and wounds of each body part, all skills, and traits to add or remove, with buttons to heal fully and raise every skill to level 10. Dead characters can be brought back. For players.db (Build 42)
+= 遊戲介面：每個角色的存活時間、擊殺數和體重，各項需求，每個身體部位的生命和傷口，所有技能，以及可新增或移除的特質，並有完全治療和將所有技能升到 10 級的按鈕。死亡的角色可以復活。適用於 players.db（Build 42）
+
+# src/game_ui/zomboid.rs
+
+Infected wound
+= 感染的傷口
+
+Tailor
+= 裁縫
+
+Agriculture
+= 耕作
+
+Aiming
+= 瞄準
+
+Animal Care
+= 畜牧
+
+Blacksmithing
+= 鍛造
+
+Butchering
+= 屠宰
+
+Carpentry
+= 木工
+
+Carving
+= 雕刻
+
+Glassmaking
+= 玻璃
+
+Knapping
+= 石器
+
+Lightfooted
+= 輕巧
+
+Long Blunt
+= 長棍
+
+Masonry
+= 石工
+
+Nimble
+= 靈活
+
+Pottery
+= 陶藝
+
+Reloading
+= 裝填
+
+Short Blunt
+= 短棍
+
+Sneaking
+= 潛行
+
+Tailoring
+= 縫紉
+
+Trapping
+= 誘捕
+
+Welding
+= 金工
+
+Body temperature
+= 體溫
+
+Bullet
+= 子彈
+
+Project Zomboid
+= Project Zomboid
+
+Other skills
+= 其他技能
+
+Every skill to level 10
+= 所有技能升到10級
+
+Changing a level also sets the experience that level starts with.
+= 更改等級時，經驗值也會設為該等級的起始值。
+
+Endurance, morale and sanity are best when full. Everything else is best at 0.
+= 耐力、士氣和理智越滿越好，其他數值為0最好。
+
+Heals every wound, cures the zombie infection and settles hunger, thirst, tiredness, pain and the other needs.
+= 治癒所有傷口和殭屍感染，並消除飢餓、口渴、疲勞、疼痛等狀態。
+
+Points are not counted. Skill levels that come with a trait are not added, so raise those in Skills.
+= 不計算點數。特質附帶的技能等級不會自動增加，請在「技能」中提高。
+
+Raises every skill to its highest level, with the experience that level needs.
+= 將每項技能升到最高等級，並補足所需經驗值。
+
+To bring a dead character back, turn Dead off and use Heal fully.
+= 要復活死亡角色，請關閉「死亡」並使用「完全治療」。
+
+Untick a wound to heal it.
+= 取消勾選即可治癒傷口。
+
+Adrenaline Junkie
+= 腎上腺素成癮
+
+Agoraphobic
+= 廣場恐懼症
+
+All Thumbs
+= 手指不靈
+
+Short of Breath
+= 氣喘
+
+Ax-pert
+= 斧頭人
+
+Baseball Player
+= 棒球員
+
+Blacksmith Knowledge
+= 鐵匠
+
+Burglar
+= 竊賊
+
+Claustrophobic
+= 幽閉恐懼症
+
+Conspicuous
+= 引人注目
+
+Keen Cook
+= 廚師
+
+Cowardly
+= 懦弱
+
+Crafty
+= 工藝精湛
+
+Deaf
+= 耳聾
+
+Desensitized
+= 麻木
+
+Dextrous
+= 靈巧
+
+Disorganized
+= 毫無條理
+
+Eagle Eyed
+= 鷹眼
+
+Emaciated
+= 骨瘦如柴
+
+Fast Healer
+= 恢復快
+
+Fast Learner
+= 學習高手
+
+Fast Reader
+= 閱讀快
+
+Weak
+= 軟弱
+
+First Aider
+= 急救員
+
+Graceful
+= 優雅
+
+Gymnast
+= 體操選手
+
+Handy
+= 巧手
+
+Hard of Hearing
+= 聽力較差
+
+Hearty Appetite
+= 食量大
+
+Fear of Blood
+= 怕血
+
+Herbalist
+= 草藥師
+
+Hiker
+= 遠行者
+
+High Thirst
+= 口乾
+
+Tinkerer
+= 修補高手
+
+Target Shooter
+= 精準射手
+
+Illiterate
+= 文盲
+
+Inconspicuous
+= 不起眼
+
+Inventive
+= 創新者
+
+Iron Gut
+= 鐵胃
+
+Restless Sleeper
+= 失眠
+
+Runner
+= 跑者
+
+Keen Hearing
+= 聽覺敏銳
+
+Light Eater
+= 食量小
+
+Low Thirst
+= 不易口渴
+
+Mason
+= 石工
+
+Vehicle Knowledge
+= 業餘機工
+
+Wakeful
+= 有活力
+
+Sleepyhead
+= 貪睡
+
+Night Owl
+= 夜貓族
+
+Cat's Eyes
+= 貓眼
+
+Nutritionist
+= 營養師
+
+Very High Weight
+= 肥胖
+
+Organized
+= 有條理
+
+Outdoorsy
+= 喜好戶外
+
+Out of Shape
+= 身材不理想
+
+High Weight
+= 體重過重
+
+Reluctant Fighter
+= 和平主義者
+
+Prone to Illness
+= 體弱多病
+
+Resilient
+= 堅強韌性
+
+Former Scout
+= 前童子軍
+
+Short Sighted
+= 近視
+
+Slow Healer
+= 恢復慢
+
+Slow Reader
+= 閱讀慢
+
+Slow Learner
+= 腦筋慢
+
+Smoker
+= 老菸槍
+
+Speed Demon
+= 飆仔
+
+Stout
+= 壯碩
+
+Strong
+= 強壯
+
+Sunday Driver
+= 新手上路
+
+Thick-skinned
+= 皮厚
+
+Thin-skinned
+= 薄皮
+
+Low Weight
+= 體重過輕
+
+Unfit
+= 體態不佳
+
+Very Low Weight
+= 嚴重過輕
+
+Puny
+= 虛弱
+
+Weak Stomach
+= 胃虛
+
+Slow Metabolism
+= 代謝緩慢
+
+Fast Metabolism
+= 代謝快速
+
+Whittler
+= 削刻師
+
+Bushcrafter
+= 荒野知識
+
+Bite time
+= 咬傷時間
+
+Bitten
+= 咬傷
+
+Bleeding
+= 流血
+
+Bleeding time
+= 流血時間
+
+Burn
+= 燒傷
+
+Can't be combined with: {0}
+= 不能同時擁有：{0}
+
+Cut time
+= 割傷時間
+
+Deep wound
+= 深度傷口
+
+Deep wound time
+= 深度傷口時間
+
+Fracture
+= 骨折
+
+From the job, weight or mods: {0}
+= 來自職業、體重或模組：{0}
+
+Positive traits
+= 正面特質
+
+Negative traits
+= 負面特質
+
+No wounds.
+= 沒有傷口。
+
+Scratch time
+= 抓傷時間
+
+Scratched
+= 抓傷
+
+Stitch time
+= 縫合時間
+
+Stitched
+= 已縫合
+
+This character's traits can't be changed: the save is from an older version of the game.
+= 無法更改此角色的特質：存檔來自舊版遊戲。
+
+Wounds
+= 傷口
+
+False infection
+= 假感染
+
+Broken glass
+= 碎玻璃
+
 # src/game_ui/astroneer.rs
 
 Full stacks
@@ -2962,6 +3884,9 @@ Pick an item
 = 選擇物品
 
 # src/games.rs
+
+Game screen: items by name in every bag, pixels and other currencies, techs, recipes, the ship, health and food
+= 遊戲介面：各揹包中的物品（按名稱添加）、像素和其他貨幣、科技、配方、飛船、生命與食物
 
 Ammonomicon
 = 槍械圖鑑
@@ -6151,8 +7076,6 @@ A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health,
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = 來自 AppData\LocalLow\niceplay games\Potion Craft\SavesSteam 的 .pcsave（分為兩部分顯示：存檔名稱與天數，以及遊戲狀態）。編輯前請關閉遊戲。
 
-A character .json from AppData\\LocalLow\\Pugstorm\\Core Keeper\\Steam\\<id>\\saves. Skill experience, coins, health and inventory counts. Close the game before editing.
-= 來自 AppData\LocalLow\Pugstorm\Core Keeper\Steam\<id>\saves 的角色 .json。技能經驗、金幣、生命值和物品數量。編輯前請關閉遊戲。
 
 A map.wbox from AppData\\LocalLow\\mkarpenko\\WorldBox\\saves\\saveN (zlib-compressed JSON, unpacked and packed again). Every unit's level, experience, health, hunger and ruler stats, and the first village's stored resources.
 = 來自 AppData\LocalLow\mkarpenko\WorldBox\saves\saveN 的 map.wbox（zlib 壓縮的 JSON，會解壓並重新壓縮）。每個單位的等級、經驗、生命值、飢餓和統治者屬性，以及第一個村莊的庫存資源。
@@ -8398,8 +9321,8 @@ Attractor
 Attribute
 = 屬性
 
-Attribute levels top out at 20 without mods. Everything else about a duplicant is in the Values tab.
-= 無模組時屬性等級上限為 20。複製人的其他內容在「數值」標籤頁中。
+Attribute levels top out at 20 without mods.
+= 無模組時屬性等級上限為 20。
 
 Attribute points
 = 屬性點
@@ -14117,9 +15040,6 @@ Skill trees
 
 Skills go from 0 to 6; ADR is the six hazardous-goods classes as bits (63 = all). Experience sets the driver level; the game works it out on load.
 = 技能範圍為0到6；ADR是六類危險品，以位表示（63＝全部）。經驗決定司機等級；遊戲在載入時自行計算。
-
-Skills learned
-= 已學技能
 
 Skills learned: {0} of 21
 = 已學技能：{0}/21
@@ -26550,9 +27470,6 @@ Fall
 Pride
 = Pride
 
-A world .rgd from AppData\\LocalLow\\Redbeet Interactive\\Raft\\User\\<id>\\World (.NET BinaryFormatter, read and written in place). Day, time played, time of day, weather, game mode, the amounts in every storage box and the learned and researched items. Close the game first.
-= AppData\LocalLow\Redbeet Interactive\Raft\User\<id>\World 中的世界 .rgd(.NET BinaryFormatter,就地讀寫)。天數、遊戲時間、時間、天氣、遊戲模式、每個儲物箱中的數量，以及已學習和已研究的物品。請先關閉遊戲。
-
 Time played
 = 遊戲時間
 
@@ -27101,9 +28018,6 @@ Watcher
 
 save_N.dat from the game's save folder under AppData\\LocalLow (the save's own copy of each room is left alone). Level, experience, level points, health, energy and the attributes of Aletheia and Thirty-Four. Close the game first.
 = AppData\\LocalLow 下游戲存檔資料夾中的 save_N.dat(存檔中每個房間的副本保持不變)。阿勒忒亞和三十四的等級、經驗、等級點數、生命值、能量和屬性。請先關閉遊戲。
-
-survival_1 (2, 3) from Documents\\Klei\\DoNotStarve\\save (base64 and zlib are removed and put back; the Lua text inside is edited by name). Health, hunger, sanity, temperature and the day count. Close the game first.
-= Documents\Klei\DoNotStarve\save 中的 survival_1(2、3)(去除並還原 base64 與 zlib,按名稱編輯其中的 Lua 文字)。生命值、飢餓、理智、溫度和天數。請先關閉遊戲。
 
 Phase of the day
 = 晝夜階段
@@ -31506,9 +32420,6 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 Game screen: health, food, water, sleep, the five skills and the day count
 = 遊戲畫面：生命值、食物、水、睡眠、五項技能和天數
 
-Game screen: health, hunger, sanity, temperature, time alive and the day count. The base64 and zlib wrapper is removed and put back, and the Lua text inside is edited by name (the whole world opens for Tree editing; profile opens as JSON)
-= 遊戲畫面：生命值、飢餓值、理智、體溫、存活時間和天數。base64 和 zlib 外層會被去除並重新套上，其中的 Lua 文字按名稱編輯（整個世界可在樹狀檢視中編輯；profile 以 JSON 開啟）
-
 Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (needs the compression library of any installed game, the same way the game reads it)
 = 遊戲畫面：生命值、氧氣、食物和水及其上限、玩家物品欄以及每個儲物櫃、載具和儲存容器，在存檔中就地修改（需要任一已安裝遊戲自帶的 壓縮庫，與遊戲讀取它的方式相同）
 
@@ -31722,9 +32633,6 @@ Game screen: permanent upgrade ranks, kills, wins and XP carried over. Plain XML
 Game screen: pg (money), the difficulty, each party member's level, experience, HP and MP, special ability points and the character stat raises, and how many of each item is in the bag; the SAVE header and zlib packing are handled
 = 遊戲畫面：pg（金錢）、難度、每位隊伍成員的等級、經驗、HP 和 MP、特殊能力點和角色屬性提升，以及背包中每種物品的數量；SAVE 頭部和 zlib 壓縮會被處理
 
-Game screen: pixels and other currencies, item counts in every bag with a Max crafting materials button (ores, bars, cloth and other base-game materials to 1000), health, energy and food, ship level, crew size and fuel tank, deaths and play time; each value is rewritten on its own and the rest of the file kept. Early-access characters (before 1.0) open with what their older layout has
-= 遊戲畫面：pixels 和其他貨幣、每個背包中的物品數量（附「製作材料拉滿」按鈕，可將礦石、金屬錠、布料及其他本體遊戲材料補滿至 1000）、生命值、能量和食物、飛船等級、船員規模和燃料箱、死亡次數和遊戲時間；每個數值都單獨重寫，檔案的其餘部分保持不變。搶先體驗期（1.0 之前）的角色會依其較舊版面配置所含的內容開啟
-
 Game screen: play time, shifts, encounters and each district's experience and duty stars. Plain Unreal GVAS
 = 遊戲畫面：遊戲時間、班次、遭遇次數以及每個轄區的經驗和值勤星級。純 Unreal GVAS
 
@@ -31816,12 +32724,6 @@ Game screen: the builder's level, experience, hit points, attack and defence, th
 Game screen: the caravan's renown, supplies, morale and counts and a table of each hero's rank, kills and stat bonuses
 = 遊戲畫面：商隊的聲望、補給、士氣和數量，以及每位英雄的等級、擊殺數和屬性加成的表格
 
-Game screen: the character's skill experience, ancient coins, maximum health and the inventory counts. Plain JSON
-= 遊戲畫面：角色的技能經驗、古代硬幣、最大生命值和物品欄數量。純 JSON
-
-Game screen: the day, time played, time of day, weather and the radio tower flag of a world (.rgd), the game mode, the amount of every stack in every storage box (with Max crafting materials) and the learned and researched items. A second screen for the player file (RGD_Users.rgd, in the Player folder): health, hunger and thirst, and the hotbar and inventory by item name in every world, with Max crafting materials. .NET BinaryFormatter, read and written in place; every other value opens for Tree editing.
-= 遊戲畫面：某個世界（.rgd）的天數、遊玩時間、一天中的時間、天氣和無線電塔標誌。遊戲模式、每個儲物箱中每個堆疊的數量(帶「最大製作材料」按鈕),以及已學習和已研究的物品。.NET BinaryFormatter，就地讀寫；該世界的其他所有數值可在樹狀檢視中編輯。另有一個玩家檔案介面(Player 資料夾中的 RGD_Users.rgd):每個世界中的生命、飢餓和口渴，以及按物品名稱顯示的快捷欄和背包，並帶有「Max crafting materials」按鈕。
-
 Game screen: the difficulty rank points, New Game+ count and game time, every item and currency by its game code with its quantity, each weapon's level and unlock, and the perks. Items, weapons and perks use the game's codes because its text files aren't read. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back
 = 遊戲畫面：難度等級點數、New Game+ 次數和遊戲時間，每件物品和貨幣（按遊戲程式碼）及其數量，每件武器的等級和解鎖狀態，以及特技。物品、武器和特技使用遊戲程式碼，因為不會讀取其文字檔案。請先關閉遊戲併為其關閉 Steam 雲存檔，否則 Steam 可能會恢復舊存檔
 
@@ -31833,9 +32735,6 @@ Game screen: the driver's health, food, water and sleep, the distance driven and
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not
 = 遊戲畫面：全部解鎖開關、VS 和聲音選項、每個盃賽的大獎賽進度、在每個級別中使用全部三十臺機體贏得的杯賽、全部二十四條賽道的計時賽成績（前五名和最佳圈速）以及 Death Race 時間。儲存時會重新生成每個區塊的總和檢查碼；模擬器的 .sra 和 .srm 存檔無論字序是否交換均可開啟
-
-Game screen: the faction's cats (quick.save) and, in each squad's .platoon file, every member's attributes and skills, the health of each body part, blood, hunger, bleeding, lost or robotic limbs and the dead, unconscious and coma flags, with a button to max everyone's stats
-= 遊戲畫面：派系的 cats（quick.save），以及每個小隊 .platoon 檔案中每位成員的屬性和技能、各身體部位的生命值、血量、飢餓、出血、缺失或機械肢體，以及死亡、昏迷和昏厥標誌，並帶有將所有人屬性拉滿的按鈕
 
 Game screen: the farm's money and loan from farms.xml, and difficulty, game rules and play time from careerSavegame.xml (plain XML, every value by name in the Tree)
 = 遊戲畫面：來自 farms.xml 的農場金錢和貸款，以及來自 careerSavegame.xml 的難度、遊戲規則和遊戲時間（純 XML，每個數值都以名稱顯示在樹狀檢視中）
@@ -33121,9 +34020,6 @@ Colonists' skills and passions, research and every silver stack can be changed. 
 Decrypted for you; the save's MD5 is worked out again and it is encrypted again on save. Edit values with Value search.
 = 已為你解密；儲存時會重新計算存檔的 MD5 並再次加密。請用「數值搜尋」編輯數值。
 
-Duplicants, the map of every asteroid and rocket interior, world settings and rocket names can be changed; the rest of the colony is kept as it is.
-= 可以更改複製人、每個小行星和火箭內部的地圖、世界設定以及火箭名稱；殖民地的其餘部分保持原樣。
-
 Each facility's material stocks and the likes counter; the data's MD5 is written again on save.
 = 每個設施的材料庫存和點贊計數；儲存時會重新寫入資料的 MD5。
 
@@ -33978,17 +34874,11 @@ Game screen: level, experience, health, stamina and lives, karma, the day and wo
 Game screen: the campaign's money, levels passed, reputation with each faction, and the hired crew's experience, talent points, salary and skills. The .save file (a gzip bundle of the submarine and the game session) is opened and packed again with the submarine kept as it was
 = 遊戲畫面：戰役資金、已透過的關卡數、與各陣營的聲望，以及所僱船員的經驗、天賦點、薪水和技能。.save 檔案（包含潛艇和遊戲會話的 gzip 包）會被開啟並重新打包，潛艇保持原樣
 
-Body health (100 is unhurt)
-= 身體各部位健康(100為未受傷)
-
 Boredom
 = 無聊
 
 Food sickness
 = 食物中毒
-
-Game screen: every character's hours survived, kills, weight and whether they are dead, hunger, thirst, tiredness and the other needs, pain, sickness and infection, the health of each body part, and every skill's level and experience, from players.db (Build 42)
-= 遊戲畫面:每個角色的存活小時數、擊殺數、體重和是否死亡，飢餓、口渴、疲勞等需求，疼痛、疾病和感染，各身體部位的健康，以及每項技能的等級和經驗(來自 players.db,Build 42)
 
 Groin
 = 腹股溝
@@ -34020,9 +34910,6 @@ Lower torso
 Neck
 = 頸部
 
-Needs (0 is best, 1 is worst; morale, sanity and endurance the other way round)
-= 需求(0最佳,1最差；士氣、理智和耐力相反)
-
 Pain
 = 疼痛
 
@@ -34047,9 +34934,6 @@ Right upper leg
 Sickness
 = 疾病
 
-Skills (the game needs 75, 225, 525, 1275, 2775, 5775, 10275, 16275, 23775, 32775 experience for levels 1 to 10; Strength and Fitness need more)
-= 技能(1到10級分別需要75、225、525、1275、2775、5775、10275、16275、23775、32775經驗；力量和體能需要更多)
-
 Survivor kills
 = 擊殺倖存者
 
@@ -34073,9 +34957,6 @@ Zombie infection
 
 Zombie kills
 = 擊殺喪屍
-
-players.db from Zomboid\\Saves\\<mode>\\<save name> (the save's folder). Every character's hours survived, kills, weight and death flag, their needs and conditions, the health of each body part, and every skill's level and experience. Close the game first. To bring a dead character back, untick Dead and raise the body parts' health.
-= Zomboid\Saves\<模式>\<存檔名> 中的 players.db(存檔所在資料夾)。每個角色的存活小時數、擊殺數、體重和死亡標記，他們的需求與狀態，各身體部位的健康，以及每項技能的等級和經驗。請先關閉遊戲。要讓死亡的角色復活，取消勾選「已死亡」並提高各部位的健康。
 
 # data/games: Epic Battle Fantasy 5, Road 96
 
@@ -36418,9 +37299,6 @@ Days into the season
 
 Days left in the season
 = 本季剩餘天數
-
-Game screen (world session file): days passed and the days into and left in the season; a player's own file: health, hunger, sanity, temperature, wetness and the count of each stack carried. The plain Lua text is edited in place
-= 遊戲畫面（世界工作階段檔案）：已過天數，以及本季已過和剩餘天數；玩家自己的檔案：生命值、飢餓、理智、體溫、潮濕度以及攜帶的每一堆的數量。Lua 文字就地編輯
 
 The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
 = Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 中編號最新的檔案（洞穴分片為 Caves）。世界的已過天數，以及本季已過和剩餘天數。玩家自己的檔案（生命值、物品欄）會在單獨的畫面中開啟，存檔旁的 .meta 檔案會在遊戲再次儲存前為伺服器清單保留舊的天數。請先停止伺服器（或遊戲）。
@@ -42501,9 +43379,6 @@ Unique jumps found
 
 Unique jumps in the world
 = 世界中的特技跳躍
-
-The newest numbered file in a player's folder inside Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves when the player is in the caves). Health, hunger, sanity, temperature and wetness, and the count of every stack in the pockets and in a worn backpack. The text is changed in place and the file's length field is written again. Stop the server (or the game) first.
-= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 中某個玩家資料夾裡編號最新的檔案（玩家在洞穴時為 Caves）。生命值、飢餓、理智、體溫和潮濕度，以及口袋和所背背包中每一堆的數量。文字會原地修改，並重新寫入檔案的長度欄位。請先停止伺服器（或遊戲）。
 
 This Terraria player was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the character in the current game and let the game save it once; it then opens on the game screen.
 = 這個 Terraria 玩家由 1.4 之前的版本儲存（檔案版本 {0}），因此以十六進位顯示。請在目前版本的遊戲中載入該角色，讓遊戲儲存一次；之後它就會在遊戲畫面中開啟。

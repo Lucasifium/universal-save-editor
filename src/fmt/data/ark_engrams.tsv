@@ -1,0 +1,541 @@
+/Game/Genesis2/Structures/AmmoBox/PrimalItemStructure_AmmoContainer	Genesis: Part 2	29	24	Ammo Box
+/Game/Genesis2/Dinos/Canoe/PrimalItemCanoe	Genesis: Part 2	8	10	Canoe
+/Game/Genesis2/Structures/EggIncubator/PrimalItemStructure_EggIncubator	Genesis: Part 2	89	55	Egg Incubator
+/Game/Genesis2/Weapons/FireBoulder/PrimalItemAmmo_Boulder_Fire	Genesis: Part 2	35	18	Jar of Pitch
+/Game/Genesis2/Structures/LoadoutMannequin/PrimalItemStructure_LoadoutDummy	Genesis: Part 2	23	8	Loadout Mannequin
+/Game/Genesis2/Dinos/MilkGlider/PrimalItemArmor_MilkGliderSaddle	Genesis: Part 2	19	24	Maewing Saddle
+/Game/Genesis2/Weapons/MiniGun/PrimalItem_WeaponMinigun	Genesis: Part 2	94	35	Minigun
+/Game/Genesis2/Weapons/NetAmmo/PrimalItemAmmo_ArrowNet	Genesis: Part 2	43	12	Net Projectile
+/Game/Aberration/Dinos/Basilisk/PrimalItemArmor_BasiliskSaddle	Aberration	85	28	Basilisk Saddle
+/Game/Aberration/WeaponGlowStickCharge/PrimalItem_ChargeBattery	Aberration	71	22	Charge Battery
+/Game/Aberration/WeaponRadioactiveLanternCharge/PrimalItem_WeaponRadioactiveLanternCharge	Aberration	80	32	Charge Lantern
+/Game/Aberration/CoreBlueprints/Weapons/PrimalItem_WeaponClimbPick	Aberration	34	16	Climbing Pick
+~Items/Structures/Wooden/PrimalItemStructure_FishBasket	Aberration	13	6	Fish Basket
+/Game/Aberration/Structures/GasCollector/PrimalItemStructure_GasCollector	Aberration	40	35	Gas Collector
+/Game/Aberration/CoreBlueprints/Items/Armor/PrimalItemArmor_Glider	Aberration	62	26	Glider Suit Skin
+/Game/Aberration/WeaponGlowStickThrow/PrimalItem_GlowStick	Aberration	10	4	Glow Stick
+/Game/Aberration/CoreBlueprints/Items/Armor/HazardSuit/PrimalItemArmor_HazardSuitBoots	Aberration	68	16	Hazard Suit Boots
+/Game/Aberration/CoreBlueprints/Items/Armor/HazardSuit/PrimalItemArmor_HazardSuitGloves	Aberration	68	16	Hazard Suit Gloves
+/Game/Aberration/CoreBlueprints/Items/Armor/HazardSuit/PrimalItemArmor_HazardSuitHelmet	Aberration	68	28	Hazard Suit Hat
+/Game/Aberration/CoreBlueprints/Items/Armor/HazardSuit/PrimalItemArmor_HazardSuitPants	Aberration	68	22	Hazard Suit Pants
+/Game/Aberration/CoreBlueprints/Items/Armor/HazardSuit/PrimalItemArmor_HazardSuitShirt	Aberration	68	22	Hazard Suit Shirt
+/Game/Aberration/Dinos/Crab/PrimalItemArmor_CrabSaddle	Aberration	65	28	Karkinos Saddle
+/Game/Aberration/Structures/PrimitiveElevator/PrimalItemStructure_WoodElevatorPlatform_Large	Aberration	30	8	Large Wood Elevator Platform
+/Game/Aberration/Structures/PrimitiveElevator/PrimalItemStructure_WoodElevatorPlatform_Medium	Aberration	23	7	Medium Wood Elevator Platform
+/Game/Aberration/Structures/CliffPlatforms/Metal_CliffPlatform/PrimalItemStructure_Metal_CliffPlatform	Aberration	51	48	Metal Cliff Platform
+~Items/PrimalItem_Pliers	Aberration	45	16	Pliers
+/Game/Aberration/Structures/PortableRopeLadder/PrimalItemStructure_PortableLadder	Aberration	15	7	Portable Rope Ladder
+/Game/Aberration/Dinos/CaveWolf/PrimalItemArmor_CavewolfSaddle	Aberration	47	20	Ravager Saddle
+/Game/Aberration/Dinos/RockDrake/PrimalItemArmor_RockDrakeSaddle	Aberration	75	26	Rock Drake Saddle
+/Game/Aberration/Dinos/MoleRat/PrimalItemArmor_MoleRatSaddle	Aberration	58	26	Roll Rat Saddle
+/Game/Aberration/CoreBlueprints/Items/Structures/PrimalItemStructure_Furniture_Rug	Aberration	17	4	Shag Rug
+/Game/Aberration/Structures/PrimitiveElevator/PrimalItemStructure_WoodElevatorPlatform_Small	Aberration	20	4	Small Wood Elevator Platform
+/Game/Aberration/Structures/CliffPlatforms/Stone_CliffPlatform/PrimalItemStructure_Stone_CliffPlatform	Aberration	37	28	Stone Cliff Platform
+/Game/Aberration/Structures/PrimitiveElevator/PrimalItemStructure_WoodElevatorTopSwitch	Aberration	20	16	Wood Elevator Top Switch
+/Game/Aberration/Structures/PrimitiveElevator/PrimalItemStructure_WoodElevatorTrack	Aberration	20	4	Wood Elevator Track
+/Game/Aberration/CoreBlueprints/Weapons/PrimalItemAmmo_Zipline	Aberration	31	8	Zip-Line Anchor
+/Game/Aberration/CoreBlueprints/Items/Armor/PrimalItemArmor_ZiplineMotor	Aberration	54	34	Zip-Line Motor Attachment Skin
+~Resources/PrimalItemResource_SubstrateAbsorbent	Base game	84	60	Absorbent Substrate
+~Weapons/PrimalItemAmmo_AdvancedBullet	Base game	55	8	Advanced Bullet
+~Weapons/PrimalItemAmmo_AdvancedRifleBullet	Base game	58	8	Advanced Rifle Bullet
+~Weapons/PrimalItemAmmo_AdvancedSniperBullet	Base game	83	16	Advanced Sniper Bullet
+~Items/Structures/Misc/PrimalItemStructure_AirConditioner	Base game	61	21	Air Conditioner
+~Items/Armor/Saddles/PrimalItemArmor_AlloSaddle	Base game	67	35	Allosaurus Saddle
+/Game/LostIsland/Dinos/Amargasaurus/PrimalItemArmor_AmargaSaddle	Base game	55	18	Amargasaurus Saddle
+/Game/Fjordur/Dinos/Andrewsarchus/PrimalItemArmor_AndrewsarchusSaddle	Base game	74	45	Andrewsarchus Saddle
+~Items/Armor/Saddles/PrimalItemArmor_AnkyloSaddle	Base game	36	18	Ankylo Saddle
+~Items/Armor/Saddles/PrimalItemArmor_SpiderSaddle	Base game	40	18	Araneo Saddle
+~Items/Armor/Saddles/PrimalItemArmor_ArgentavisSaddle	Base game	62	21	Argentavis Saddle
+~Items/Armor/Saddles/PrimalItemArmor_ArthroSaddle	Base game	54	30	Arthropluera Saddle
+~Items/Structures/Misc/PrimalItemStructure_TrophyBase	Base game	25	10	Artifact Pedestal
+~Weapons/PrimalItem_WeaponRifle	Base game	58	24	Assault Rifle
+~Items/Structures/Misc/PrimalItemStructure_Turret	Base game	68	40	Auto Turret
+~Items/Structures/Misc/PrimalItemStructure_TurretBallista	Base game	29	25	Ballista Turret
+~Items/Armor/Saddles/PrimalItemArmor_BaryonyxSaddle	Base game	49	24	Baryonyx Saddle
+~Items/Armor/Saddles/PrimalItemArmor_BasiloSaddle	Base game	60	30	Basilosaurus Saddle
+~Items/Structures/Misc/PrimalItemStructure_BearTrap	Base game	28	9	Bear Trap
+~Items/Armor/Saddles/PrimalItemArmor_ToadSaddle	Base game	40	16	Beelzebufo Saddle
+~Items/Structures/Misc/PrimalItemStructure_BeerBarrel	Base game	36	24	Beer Barrel
+~Items/Structures/Metal/PrimalItemStructure_MetalGate_Large	Base game	57	15	Behemoth Gate
+~Items/Structures/Metal/PrimalItemStructure_MetalGateframe_Large	Base game	57	28	Behemoth Gateway
+~Items/Structures/Stone/PrimalItemStructure_StoneGateLarge	Base game	31	16	Behemoth Reinforced Dinosaur Gate
+~Items/Structures/Stone/PrimalItemStructure_StoneGateframe_Large	Base game	31	12	Behemoth Stone Dinosaur Gateway
+/Game/PrimalEarth/Test/PrimalItem_BloodExtractor	Base game	6	6	Blood Extraction Syringe
+~Weapons/PrimalItem_WeaponBola	Base game	9	8	Bola
+~Items/Structures/Misc/PrimalItemStructure_Bookshelf	Base game	19	15	Bookshelf
+~Weapons/PrimalItem_WeaponBow	Base game	10	11	Bow
+~Items/Armor/Saddles/PrimalItemArmor_SauroSaddle_Platform	Base game	82	35	Bronto Platform Saddle
+~Items/Armor/Saddles/PrimalItemArmor_SauroSaddle	Base game	63	21	Bronto Saddle
+~Items/Consumables/PrimalItemConsumable_BugRepellant	Base game	16	12	Bug Repellant
+~Items/Structures/Misc/PrimalItemStructure_Bed_Modern	Base game	54	28	Bunk Bed
+/Game/PrimalEarth/Test/PrimalItemC4Ammo	Base game	65	12	C4 Charge
+~Weapons/PrimalItem_WeaponC4	Base game	65	24	C4 Remote Detonator
+/Game/PrimalEarth/Test/PrimalItem_Camera	Base game	50	30	Camera
+~Items/Structures/Misc/PrimalItemStructure_Campfire	Base game	2	3	Campfire
+~Items/Structures/Misc/PrimalItemStructure_Cannon	Base game	34	25	Cannon
+~Weapons/PrimalItemAmmo_CannonBall	Base game	34	5	Cannon Ball
+~Items/Consumables/PrimalItemConsumable_CanteenCraftable	Base game	54	24	Canteen
+~Items/Armor/Saddles/PrimalItemArmor_TurtleSaddle	Base game	10	12	Carbonemys Saddle
+~Items/Armor/Saddles/PrimalItemArmor_CarchaSaddle	Base game	96	75	Carcharo Saddle
+~Items/Armor/Saddles/PrimalItemArmor_CarnoSaddle	Base game	46	21	Carno Saddle
+~Items/Armor/Saddles/PrimalItemArmor_BeaverSaddle	Base game	61	50	Castoroides Saddle
+~Items/Structures/Misc/PrimalItemStructure_TurretCatapult	Base game	31	25	Catapult Turret
+~Resources/PrimalItemResource_ChitinPaste	Base game	13	3	Cementing Paste
+~Weapons/PrimalItemAmmo_ChainBola	Base game	51	30	Chain Bola
+~Items/Armor/Saddles/PrimalItemArmor_ChalicoSaddle	Base game	42	30	Chalicotherium Saddle
+~Items/Structures/Misc/PrimalItemStructure_ChemBench	Base game	82	65	Chemistry Bench
+~Items/Armor/Chitin/PrimalItemArmor_ChitinBoots	Base game	37	15	Chitin Boots
+~Items/Armor/Chitin/PrimalItemArmor_ChitinShirt	Base game	37	18	Chitin Chestpiece
+~Items/Armor/Chitin/PrimalItemArmor_ChitinGloves	Base game	37	15	Chitin Gauntlets
+~Items/Armor/Chitin/PrimalItemArmor_ChitinHelmet	Base game	37	18	Chitin Helmet
+~Items/Armor/Chitin/PrimalItemArmor_ChitinPants	Base game	37	15	Chitin Leggings
+~Items/Armor/Cloth/PrimalItemArmor_ClothBoots	Base game	3	3	Cloth Boots
+~Items/Armor/Cloth/PrimalItemArmor_ClothGloves	Base game	3	3	Cloth Gloves
+~Items/Armor/Cloth/PrimalItemArmor_ClothHelmet	Base game	3	3	Cloth Hat
+~Items/Armor/Cloth/PrimalItemArmor_ClothPants	Base game	3	3	Cloth Pants
+~Items/Armor/Cloth/PrimalItemArmor_ClothShirt	Base game	3	3	Cloth Shirt
+/Game/PrimalEarth/Test/PrimalItem_WeaponCompass	Base game	8	5	Compass
+~Items/Structures/Misc/PrimalItemStructure_CompostBin	Base game	15	6	Compost Bin
+~Weapons/PrimalItem_WeaponCompoundBow	Base game	79	40	Compound Bow
+~Items/Structures/Misc/PrimalItemStructure_CookingPot	Base game	8	9	Cooking Pot
+~Weapons/PrimalItem_WeaponCrossbow	Base game	25	12	Crossbow
+/Game/Extinction/CoreBlueprints/Items/PrimalItemStructure_CryoFridge	Base game	88	60	Cryofridge
+~Items/Armor/Saddles/PrimalItemArmor_DaeodonSaddle	Base game	59	24	Daeodon Saddle
+/Game/Valguero/Dinos/Deinonychus/PrimalItemArmor_DeinonychusSaddle	Base game	32	30	Deinonychus Saddle
+/Game/Fjordur/Dinos/Desmodus/PrimalItemArmor_DesmodusSaddle	Base game	74	45	Desmodus Saddle
+~Items/Structures/Wooden/PrimalItemStructure_WoodGate	Base game	18	5	Dinosaur Gate
+~Items/Structures/Wooden/PrimalItemStructure_WoodGateframe	Base game	18	7	Dinosaur Gateway
+~Items/Armor/Saddles/PrimalItemArmor_DiplodocusSaddle	Base game	32	30	Diplodocus Saddle
+~Items/Armor/Saddles/PrimalItemArmor_DireBearSaddle	Base game	45	24	Dire Bear Saddle
+~Items/Armor/Saddles/PrimalItemArmor_DoedSaddle	Base game	34	20	Doedicurus Saddle
+~Items/Armor/Saddles/PrimalItemArmor_DunkleosteusSaddle	Base game	44	20	Dunkleosteus Saddle
+~Weapons/PrimalItem_WeaponProd	Base game	95	60	Electric Prod
+~Items/Structures/Pipes/PrimalItemStructure_PowerCableIntersection	Base game	49	24	Electrical Cable Intersection
+~Items/Structures/Pipes/PrimalItemStructure_PowerGenerator	Base game	49	24	Electrical Generator
+~Items/Structures/Pipes/PrimalItemStructure_PowerOutlet	Base game	49	16	Electrical Outlet
+~Resources/PrimalItemResource_Electronics	Base game	48	6	Electronics
+~Items/Structures/BuildingBases/PrimalItemStructure_ElevatorTrackBase	Base game	70	40	Elevator Track
+/Game/Extinction/CoreBlueprints/Weapons/PrimalItem_WeaponEmptyCryopod	Base game	51	20	Empty Cryopod
+~Items/Armor/Saddles/PrimalItemArmor_EquusSaddle	Base game	20	22	Equus Saddle
+~Weapons/PrimalItem_WeaponMachinedPistol	Base game	55	18	Fabricated Pistol
+~Weapons/PrimalItem_WeaponMachinedSniper	Base game	83	36	Fabricated Sniper Rifle
+~Items/Structures/Misc/PrimalItemStructure_Fabricator	Base game	48	24	Fabricator
+~Items/Structures/Misc/PrimalItemStructure_FeedingTrough	Base game	18	12	Feeding Trough
+~Weapons/PrimalItem_WeaponFishingRod	Base game	18	15	Fishing Rod
+~Items/Armor/Metal/PrimalItemArmor_MetalBoots	Base game	56	16	Flak Boots
+~Items/Armor/Metal/PrimalItemArmor_MetalShirt	Base game	56	18	Flak Chestpiece
+~Items/Armor/Metal/PrimalItemArmor_MetalGloves	Base game	56	16	Flak Gauntlets
+~Items/Armor/Metal/PrimalItemArmor_MetalHelmet	Base game	56	20	Flak Helmet
+~Items/Armor/Metal/PrimalItemArmor_MetalPants	Base game	56	15	Flak Leggings
+~Weapons/PrimalItem_WeaponFlareGun	Base game	15	6	Flare Gun
+~Items/WeaponAttachments/PrimalItemWeaponAttachment_Flashlight	Base game	52	18	Flashlight Attachment
+/Game/PrimalEarth/StructuresPlus/Wires/Flex/PrimalItemStructure_Wire_Flex	Base game	49	24	Flexible Electrical Cable
+~Items/Armor/Fur/PrimalItemArmor_FurBoots	Base game	23	12	Fur Boots
+~Items/Armor/Fur/PrimalItemArmor_FurHelmet	Base game	23	14	Fur Cap
+~Items/Armor/Fur/PrimalItemArmor_FurShirt	Base game	23	16	Fur Chestpiece
+~Items/Armor/Fur/PrimalItemArmor_FurGloves	Base game	23	12	Fur Gauntlets
+~Items/Armor/Fur/PrimalItemArmor_FurPants	Base game	23	16	Fur Leggings
+~Items/Armor/Saddles/PrimalItemArmor_Gallimimus	Base game	29	20	Gallimimus Saddle
+~Items/Armor/SCUBA/PrimalItemArmor_GasMask	Base game	85	100	Gas Mask
+~Items/Armor/Ghillie/PrimalItemArmor_GhillieBoots	Base game	33	11	Ghillie Boots
+~Items/Armor/Ghillie/PrimalItemArmor_GhillieShirt	Base game	33	11	Ghillie Chestpiece
+~Items/Armor/Ghillie/PrimalItemArmor_GhillieGloves	Base game	33	11	Ghillie Gauntlets
+~Items/Armor/Ghillie/PrimalItemArmor_GhilliePants	Base game	33	11	Ghillie Leggings
+~Items/Armor/Ghillie/PrimalItemArmor_GhillieHelmet	Base game	33	13	Ghillie Mask
+~Items/Structures/Metal/PrimalItemStructure_MetalCeilingWithTrapdoorGiant	Base game	54	30	Giant Metal Hatchframe
+~Items/Structures/Metal/PrimalItemStructure_MetalTrapdoorGiant	Base game	54	30	Giant Metal Trapdoor
+~Items/Structures/Stone/PrimalItemStructure_StoneCeilingDoorGiant	Base game	30	20	Giant Reinforced Trapdoor
+~Items/Structures/Stone/PrimalItemStructure_StoneCeilingWithTrapdoorGiant	Base game	30	20	Giant Stone Hatchframe
+~Items/Armor/Saddles/PrimalItemArmor_GigantSaddle	Base game	96	75	Giganotosaurus Saddle
+/Game/PrimalEarth/Test/PrimalItem_WeaponGPS	Base game	52	21	GPS
+~Weapons/PrimalItemAmmo_GrapplingHook	Base game	47	40	Grappling Hook
+~Items/Structures/Wooden/PrimalItemStructure_Furniture_Gravestone	Base game	16	8	Gravestone
+~Items/Structures/Greenhouse/PrimalItemStructure_GreenhouseCeiling	Base game	42	30	Greenhouse Ceiling
+~Items/Structures/Greenhouse/PrimalItemStructure_GreenhouseDoor	Base game	43	15	Greenhouse Door
+~Items/Structures/Greenhouse/PrimalItemStructure_GreenhouseWallWithDoor	Base game	43	15	Greenhouse Doorframe
+/Game/PrimalEarth/StructuresPlus/Doors/Doors_Double/Greenhouse/PrimalItemStructure_DoubleDoor_Greenhouse	Base game	50	15	Greenhouse Double Door
+/Game/PrimalEarth/StructuresPlus/Structures/Doorframes_Double/Greenhouse/PrimalItemStructure_DoubleDoorframe_Greenhouse	Base game	50	15	Greenhouse Double Doorframe
+/Game/PrimalEarth/StructuresPlus/Structures/Ceilings/Triangle/Greenhouse/PrimalItemStructure_TriCeiling_Greenhouse	Base game	42	30	Greenhouse Triangle Ceiling
+/Game/PrimalEarth/StructuresPlus/Structures/Roofs_Tri/Greenhouse/PrimalItemStructure_TriRoof_Greenhouse	Base game	44	30	Greenhouse Triangle Roof
+~Items/Structures/Greenhouse/PrimalItemStructure_GreenhouseWall	Base game	42	30	Greenhouse Wall
+~Items/Structures/Greenhouse/PrimalItemStructure_GreenhouseWindow	Base game	44	15	Greenhouse Window
+~Weapons/PrimalItem_WeaponGrenade	Base game	38	20	Grenade
+~Resources/PrimalItemResource_Gunpowder	Base game	15	2	Gunpowder
+~Weapons/PrimalItem_WeaponHandcuffs	Base game	28	16	Handcuffs
+~Weapons/PrimalItem_WeaponHarpoon	Base game	43	38	Harpoon Launcher
+~Items/Structures/Misc/PrimalItemStructure_HeavyTurret	Base game	100	100	Heavy Auto Turret
+~Items/Armor/Metal/PrimalItemArmor_MinersHelmet	Base game	63	35	Heavy Miner's Helmet
+~Items/Armor/Leather/PrimalItemArmor_HideBoots	Base game	15	7	Hide Boots
+~Items/Armor/Leather/PrimalItemArmor_HideGloves	Base game	15	7	Hide Gloves
+~Items/Armor/Leather/PrimalItemArmor_HideHelmet	Base game	15	9	Hide Hat
+~Items/Armor/Leather/PrimalItemArmor_HidePants	Base game	15	9	Hide Pants
+~Items/Armor/Leather/PrimalItemArmor_HideShirt	Base game	15	6	Hide Shirt
+~Items/Structures/Misc/PrimalItemStructure_SleepingBag_Hide	Base game	4	3	Hide Sleeping Bag
+~Items/WeaponAttachments/PrimalItemWeaponAttachment_HoloScope	Base game	77	24	Holo-Scope Attachment
+~Items/Structures/Misc/PrimalItemStructure_SeaMine	Base game	88	30	Homing Underwater Mine
+~Items/Armor/Saddles/PrimalItemArmor_HyaenodonSaddle	Base game	19	14	Hyaenodon Meatpack
+~Items/Armor/Saddles/PrimalItemArmor_DolphinSaddle	Base game	13	8	Ichthyosaurus Saddle
+~Items/Armor/Saddles/PrimalItemArmor_IguanodonSaddle	Base game	30	12	Iguanodon Saddle
+~Weapons/PrimalItem_WeaponTripwireC4	Base game	44	30	Improvised Explosive Device
+~Items/Structures/Pipes/PrimalItemStructure_PowerCableIncline	Base game	49	16	Inclined Electrical Cable
+~Items/Structures/Misc/PrimalItemStructure_IndustrialCookingPot	Base game	89	60	Industrial Cooker
+~Items/Structures/Misc/PrimalItemStructure_IndustrialForge	Base game	80	90	Industrial Forge
+~Items/Structures/Misc/PrimalItemStructure_Grill	Base game	50	40	Industrial Grill
+~Items/Structures/Misc/PrimalItemStructure_Grinder	Base game	64	45	Industrial Grinder
+~Items/Armor/Saddles/PrimalItemArmor_KaprosuchusSaddle	Base game	39	28	Kaprosuchus Saddle
+~Items/Structures/Misc/PrimalItemStructure_Lamppost	Base game	50	20	Lamppost
+~Weapons/PrimalItem_WeaponLance	Base game	32	30	Lance
+~Items/Structures/Misc/PrimalItemStructure_BearTrap_Large	Base game	31	12	Large Bear Trap
+~Items/Structures/Misc/PrimalItemStructure_CropPlot_Large	Base game	36	15	Large Crop Plot
+~Items/Structures/BuildingBases/PrimalItemStructure_ElevatorPlatformLarge	Base game	73	40	Large Elevator Platform
+/Game/PrimalEarth/StructuresPlus/Structures/Walls_L/Metal/PrimalItemStructure_LargeWall_Metal	Base game	49	17	Large Metal Wall
+/Game/PrimalEarth/StructuresPlus/Structures/Walls_L/Stone/PrimalItemStructure_LargeWall_Stone	Base game	28	10	Large Stone Wall
+~Items/Structures/Misc/PrimalItemStructure_StorageBox_Large	Base game	16	9	Large Storage Box
+/Game/PrimalEarth/StructuresPlus/Structures/Walls_L/Wood/PrimalItemStructure_LargeWall_Wood	Base game	15	9	Large Wooden Wall
+~Items/WeaponAttachments/PrimalItemWeaponAttachment_Laser	Base game	59	24	Laser Attachment
+~Items/Consumables/BaseBPs/PrimalItemConsumable_CureLow	Base game	18	16	Lesser Antidote
+~Weapons/PrimalItem_WeaponOneShotRifle	Base game	35	18	Longneck Rifle
+/Game/PrimalEarth/Test/PrimalItem_WeaponMagnifyingGlass	Base game	25	16	Magnifying Glass
+~Items/Armor/Saddles/PrimalItemArmor_MammothSaddle	Base game	31	18	Mammoth Saddle
+~Items/Armor/Saddles/PrimalItemArmor_MantaSaddle	Base game	28	16	Manta Saddle
+~Items/Structures/Misc/PrimalItemStructure_CropPlot_Medium	Base game	26	12	Medium Crop Plot
+~Items/Structures/BuildingBases/PrimalItemStructure_ElevatorPlatfromMedium	Base game	72	40	Medium Elevator Platform
+~Items/Armor/Saddles/PrimalItemArmor_MegalaniaSaddle	Base game	73	65	Megalania Saddle
+~Items/Armor/Saddles/PrimalItemArmor_StagSaddle	Base game	30	20	Megaloceros Saddle
+~Items/Armor/Saddles/PrimalItemArmor_MegalodonSaddle	Base game	47	18	Megalodon Saddle
+~Items/Armor/Saddles/PrimalItemArmor_MegalosaurusSaddle	Base game	57	50	Megalosaurus Saddle
+~Items/Armor/Saddles/PrimalItemArmor_MegatheriumSaddle	Base game	52	24	Megatherium Saddle
+~Weapons/PrimalItemAmmo_CompoundBowArrow	Base game	79	35	Metal Arrow
+~Items/Structures/Metal/PrimalItemStructure_MetalSign_Large	Base game	46	15	Metal Billboard
+~Items/Structures/Metal/PrimalItemStructure_MetalCatwalk	Base game	47	18	Metal Catwalk
+~Items/Structures/Metal/PrimalItemStructure_MetalCeiling	Base game	45	15	Metal Ceiling
+~Items/Structures/Metal/PrimalItemStructure_MetalGate	Base game	52	8	Metal Dinosaur Gate
+~Items/Structures/Metal/PrimalItemStructure_MetalGateframe	Base game	52	12	Metal Dinosaur Gateway
+~Items/Structures/Metal/PrimalItemStructure_MetalDoor	Base game	45	12	Metal Door
+~Items/Structures/Metal/PrimalItemStructure_MetalWallWithDoor	Base game	45	24	Metal Doorframe
+/Game/PrimalEarth/StructuresPlus/Doors/Doors_Double/Metal/PrimalItemStructure_DoubleDoor_Metal	Base game	52	12	Metal Double Door
+/Game/PrimalEarth/StructuresPlus/Structures/Doorframes_Double/Metal/PrimalItemStructure_DoubleDoorframe_Metal	Base game	52	24	Metal Double Doorframe
+~Items/Structures/Metal/PrimalItemStructure_MetalFenceFoundation	Base game	48	12	Metal Fence Foundation
+/Game/PrimalEarth/StructuresPlus/Structures/FenceSupports/Metal/PrimalItemStructure_FenceSupport_Metal	Base game	48	12	Metal Fence Support
+~Items/Structures/Metal/PrimalItemStructure_MetalFloor	Base game	45	24	Metal Foundation
+~Weapons/PrimalItem_WeaponMetalHatchet	Base game	20	6	Metal Hatchet
+~Items/Structures/Metal/PrimalItemStructure_MetalCeilingWithTrapdoor	Base game	48	18	Metal Hatchframe
+/Game/PrimalEarth/StructuresPlus/Pipes/Flex/Metal/PrimalItemStructure_PipeFlex_Metal	Base game	40	18	Metal Irrigation Pipe - Flexible
+~Items/Structures/Pipes/PrimalItemStructure_MetalPipeIncline	Base game	40	12	Metal Irrigation Pipe - Inclined
+~Items/Structures/Pipes/PrimalItemStructure_MetalPipeIntake	Base game	40	15	Metal Irrigation Pipe - Intake
+~Items/Structures/Pipes/PrimalItemStructure_MetalPipeIntersection	Base game	40	18	Metal Irrigation Pipe - Intersection
+~Items/Structures/Pipes/PrimalItemStructure_MetalPipeStraight	Base game	40	12	Metal Irrigation Pipe - Straight
+~Items/Structures/Pipes/PrimalItemStructure_MetalPipeTap	Base game	40	18	Metal Irrigation Pipe - Tap
+~Items/Structures/Pipes/PrimalItemStructure_MetalPipeVertical	Base game	40	12	Metal Irrigation Pipe - Vertical
+~Items/Structures/Metal/PrimalItemStructure_MetalLadder	Base game	48	21	Metal Ladder
+~Weapons/PrimalItem_WeaponMetalPick	Base game	20	6	Metal Pick
+~Items/Structures/Metal/PrimalItemStructure_MetalPillar	Base game	46	18	Metal Pillar
+~Items/Structures/Metal/PrimalItemStructure_MetalRailing	Base game	46	7	Metal Railing
+~Items/Structures/Metal/PrimalItemStructure_MetalRamp	Base game	47	12	Metal Ramp
+~Items/Armor/Shields/PrimalItemArmor_MetalShield	Base game	39	9	Metal Shield
+~Weapons/PrimalItem_WeaponSickle	Base game	30	12	Metal Sickle
+~Items/Structures/Metal/PrimalItemStructure_MetalSign	Base game	50	10	Metal Sign
+~Items/Structures/Metal/PrimalItemStructure_MetalSpikeWall	Base game	29	11	Metal Spike Wall
+~Items/Structures/Metal/PrimalItemStructure_MetalStairs	Base game	46	20	Metal Staircase
+/Game/PrimalEarth/StructuresPlus/Structures/Ramps/Metal/PrimalItemStructure_Ramp_Metal	Base game	47	12	Metal Stairs
+~Items/Structures/Metal/PrimalItemStructure_MetalTrapdoor	Base game	48	14	Metal Trapdoor
+~Items/Structures/Wooden/PrimalItemStructure_TreePlatform_Metal	Base game	59	55	Metal Tree Platform
+/Game/PrimalEarth/StructuresPlus/Structures/Ceilings/Triangle/Metal/PrimalItemStructure_TriCeiling_Metal	Base game	45	15	Metal Triangle Ceiling
+/Game/PrimalEarth/StructuresPlus/Structures/Foundations/Triangle/Metal/PrimalItemStructure_TriFoundation_Metal	Base game	45	24	Metal Triangle Foundation
+/Game/PrimalEarth/StructuresPlus/Structures/Roofs_Tri/Metal/PrimalItemStructure_TriRoof_Metal	Base game	47	10	Metal Triangle Roof
+~Items/Structures/Metal/PrimalItemStructure_MetalWall	Base game	45	15	Metal Wall
+~Items/Structures/Metal/PrimalItemStructure_MetalSign_Wall	Base game	50	6	Metal Wall Sign
+~Items/Structures/Pipes/PrimalItemStructure_WaterTankMetal	Base game	41	20	Metal Water Reservoir
+~Items/Structures/Metal/PrimalItemStructure_MetalWindow	Base game	46	18	Metal Window
+~Items/Structures/Metal/PrimalItemStructure_MetalWallWithWindow	Base game	46	18	Metal Windowframe
+~Items/Structures/Misc/PrimalItemStructure_TurretMinigun	Base game	94	80	Minigun Turret
+~Items/Structures/Misc/PrimalItemStructure_MortarAndPestle	Base game	6	6	Mortar and Pestle
+~Items/Armor/Saddles/PrimalItemArmor_MosaSaddle_Platform	Base game	93	80	Mosasaur Platform Saddle
+~Items/Armor/Saddles/PrimalItemArmor_MosaSaddle	Base game	78	60	Mosasaur Saddle
+/Game/PrimalEarth/Items/Raft/PrimalItemMotorboat	Base game	57	45	Motorboat
+~Items/Structures/Misc/PrimalItemStructure_Flag	Base game	8	6	Multi-Panel Flag
+~Items/Consumables/PrimalItemConsumable_Narcotic	Base game	6	6	Narcotic
+~Items/Armor/SCUBA/PrimalItemArmor_NightVisionGoggles	Base game	86	100	Night Vision Goggles
+~Items/Notes/PrimalItem_Note	Base game	1	0	Note
+~Items/Structures/Misc/PrimalItemStructure_LamppostOmni	Base game	50	20	Omnidirectional Lamppost
+~Items/Armor/Saddles/PrimalItemArmor_PachySaddle	Base game	14	9	Pachy Saddle
+~Items/Armor/Saddles/PrimalItemArmor_PachyrhinoSaddle	Base game	27	18	Pachyrhinosaurus Saddle
+~Weapons/PrimalItem_WeaponPaintbrush	Base game	9	3	Paintbrush
+~Items/Structures/Misc/PrimalItemStructure_PaintingCanvas	Base game	21	2	Painting Canvas
+~Items/Armor/Saddles/PrimalItemArmor_ParacerSaddle_Platform	Base game	50	24	Paracer Platform Saddle
+~Items/Armor/Saddles/PrimalItemArmor_Paracer_Saddle	Base game	41	18	Paracer Saddle
+~Items/Consumables/BaseBPs/PrimalItemConsumableBuff_Parachute	Base game	22	6	Parachute
+~Items/Armor/Saddles/PrimalItemArmor_ParaSaddle	Base game	9	9	Parasaur Saddle
+~Items/Armor/Saddles/PrimalItemArmor_PelaSaddle	Base game	43	30	Pelagornis Saddle
+~Weapons/PrimalItemAmmo_AggroTranqDart	Base game	90	60	Pheromone Dart
+~Items/Armor/Saddles/PrimalItemArmor_PhiomiaSaddle	Base game	5	6	Phiomia Saddle
+~Weapons/PrimalItem_WeaponPike	Base game	25	10	Pike
+~Items/Armor/Saddles/PrimalItemArmor_PlesiSaddle_Platform	Base game	84	80	Plesiosaur Platform Saddle
+~Items/Armor/Saddles/PrimalItemArmor_PlesiaSaddle	Base game	64	40	Plesiosaur Saddle
+~Weapons/PrimalItem_PoisonGrenade	Base game	40	18	Poison Grenade
+~Resources/PrimalItemResource_Polymer	Base game	48	6	Polymer
+~Items/Structures/Misc/PrimalItemStructure_PreservingBin	Base game	18	9	Preserving Bin
+~Items/Armor/Saddles/PrimalItemArmor_ProcoptodonSaddle	Base game	23	35	Procoptodon Saddle
+~Items/Armor/Saddles/PrimalItemArmor_PteroSaddle	Base game	38	15	Pteranodon Saddle
+~Items/Armor/Saddles/PrimalItemArmor_ScorpionSaddle	Base game	22	12	Pulmonoscorpius Saddle
+~Weapons/PrimalItem_WeaponMachinedShotgun	Base game	55	18	Pump-Action Shotgun
+~Items/Armor/Saddles/PrimalItemArmor_QuetzSaddle_Platform	Base game	97	80	Quetz Platform Saddle
+~Items/Armor/Saddles/PrimalItemArmor_QuetzSaddle	Base game	76	44	Quetz Saddle
+~Weapons/PrimalItemRadio	Base game	51	8	Radio
+~Items/Armor/Saddles/PrimalItemArmor_RaptorSaddle	Base game	18	9	Raptor Saddle
+~Items/Consumables/BaseBPs/PrimalItemConsumableMiracleGro	Base game	38	20	Re-Fertilizer
+~Items/Structures/Misc/PrimalItemStructure_Forge	Base game	20	21	Refining Forge
+~Items/Structures/Misc/PrimalItemStructure_IceBox	Base game	60	20	Refrigerator
+~Items/Structures/Stone/PrimalItemStructure_StoneGate	Base game	27	6	Reinforced Dinosaur Gate
+/Game/PrimalEarth/StructuresPlus/Doors/Doors_Double/Stone/PrimalItemStructure_DoubleDoor_Stone	Base game	31	4	Reinforced Double Door
+~Items/Structures/Wooden/PrimalItemStructure_StoneTrapdoor	Base game	26	10	Reinforced Trapdoor
+~Items/Structures/Wooden/PrimalItemStructure_StoneWindow	Base game	26	10	Reinforced Window
+~Items/Structures/Stone/PrimalItemStructure_StoneDoor	Base game	24	4	Reinforced Wooden Door
+~Items/Structures/Misc/PrimalItemStructure_Keypad	Base game	53	18	Remote Keypad
+~Items/Armor/Saddles/PrimalItemArmor_RexSaddle	Base game	74	40	Rex Saddle
+~Items/Armor/Saddles/PrimalItemArmor_RhynioSaddle	Base game	90	65	Rhyniognatha Saddle
+~Items/Armor/Riot/PrimalItemArmor_RiotBoots	Base game	98	40	Riot Boots
+~Items/Armor/Riot/PrimalItemArmor_RiotShirt	Base game	98	40	Riot Chestpiece
+~Items/Armor/Riot/PrimalItemArmor_RiotGloves	Base game	98	40	Riot Gauntlets
+~Items/Armor/Riot/PrimalItemArmor_RiotHelmet	Base game	98	40	Riot Helmet
+~Items/Armor/Riot/PrimalItemArmor_RiotPants	Base game	98	40	Riot Leggings
+~Items/Armor/Shields/PrimalItemArmor_TransparentRiotShield	Base game	92	35	Riot Shield
+~Weapons/PrimalItem_WeaponRocketLauncher	Base game	87	32	Rocket Launcher
+~Weapons/PrimalItemAmmo_Rocket	Base game	87	8	Rocket Propelled Grenade
+~Items/Structures/Misc/PrimalItemStructure_TurretRocket	Base game	99	100	Rocket Turret
+~Items/Structures/Wooden/PrimalItemStructure_RopeLadder	Base game	16	5	Rope Ladder
+~Items/Armor/Saddles/PrimalItemArmor_SaberSaddle	Base game	37	18	Sabertooth Saddle
+~Items/Armor/Saddles/PrimalItemArmor_SarcoSaddle	Base game	35	15	Sarco Saddle
+~Weapons/PrimalItem_WeaponScissors	Base game	21	10	Scissors
+~Items/WeaponAttachments/PrimalItemWeaponAttachment_Scope	Base game	35	13	Scope Attachment
+~Items/Armor/SCUBA/PrimalItemArmor_ScubaBoots_Flippers	Base game	81	20	SCUBA Flippers
+~Items/Armor/SCUBA/PrimalItemArmor_ScubaPants	Base game	81	35	SCUBA Leggings
+~Items/Armor/SCUBA/PrimalItemArmor_ScubaHelmet_Goggles	Base game	81	25	SCUBA Mask
+~Items/Armor/SCUBA/PrimalItemArmor_ScubaShirt_SuitWithTank	Base game	81	35	SCUBA Tank
+~Weapons/PrimalItemAmmo_RefinedTranqDart	Base game	96	30	Shocking Tranquilizer Dart
+~Weapons/PrimalItem_WeaponShotgun	Base game	39	18	Shotgun
+~Items/WeaponAttachments/PrimalItemWeaponAttachment_Silencer	Base game	41	13	Silencer Attachment
+~Items/Structures/Misc/PrimalItemStructure_Bed_Simple	Base game	7	8	Simple Bed
+~Weapons/PrimalItemAmmo_SimpleBullet	Base game	34	6	Simple Bullet
+~Weapons/PrimalItem_WeaponGun	Base game	34	15	Simple Pistol
+~Weapons/PrimalItemAmmo_SimpleRifleBullet	Base game	35	6	Simple Rifle Ammo
+~Weapons/PrimalItemAmmo_SimpleShotgunBullet	Base game	39	6	Simple Shotgun Ammo
+~Items/Structures/Misc/PrimalItemStructure_Flag_Single	Base game	7	6	Single Panel Flag
+~Weapons/PrimalItem_WeaponSlingshot	Base game	5	6	Slingshot
+~Items/Structures/Greenhouse/PrimalItemStructure_GreenhouseRoof	Base game	44	30	Sloped Greenhouse Roof
+~Items/Structures/Greenhouse/PrimalItemStructure_GreenhouseWall_Sloped_Left	Base game	44	15	Sloped Greenhouse Wall Left
+~Items/Structures/Greenhouse/PrimalItemStructure_GreenhouseWall_Sloped_Right	Base game	44	15	Sloped Greenhouse Wall Right
+~Items/Structures/Roofs/Metal/PrimalItemStructure_MetalRoof	Base game	47	10	Sloped Metal Roof
+~Items/Structures/Roofs/Metal/PrimalItemStructure_MetalWall_Sloped_Left	Base game	47	7	Sloped Metal Wall Left
+~Items/Structures/Roofs/Metal/PrimalItemStructure_MetalWall_Sloped_Right	Base game	47	7	Sloped Metal Wall Right
+~Items/Structures/Roofs/Stone/PrimalItemStructure_StoneRoof	Base game	27	4	Sloped Stone Roof
+~Items/Structures/Roofs/Stone/PrimalItemStructure_StoneWall_Sloped_Left	Base game	27	4	Sloped Stone Wall Left
+~Items/Structures/Roofs/Stone/PrimalItemStructure_StoneWall_Sloped_Right	Base game	27	4	Sloped Stone Wall Right
+~Items/Structures/Roofs/Thatch/PrimalItemStructure_ThatchRoof	Base game	5	3	Sloped Thatch Roof
+~Items/Structures/Roofs/Thatch/PrimalItemStructure_ThatchWall_Sloped_Left	Base game	5	3	Sloped Thatch Wall Left
+~Items/Structures/Roofs/Thatch/PrimalItemStructure_ThatchWall_Sloped_Right	Base game	5	3	Sloped Thatch Wall Right
+~Items/Structures/Roofs/Wood/PrimalItemStructure_WoodWall_Sloped_Left	Base game	12	3	Sloped Wood Wall Left
+~Items/Structures/Roofs/Wood/PrimalItemStructure_WoodWall_Sloped_Right	Base game	12	3	Sloped Wood Wall Right
+~Items/Structures/Roofs/Wood/PrimalItemStructure_WoodRoof	Base game	14	4	Sloped Wooden Roof
+~Items/Structures/Misc/PrimalItemStructure_CropPlot_Small	Base game	10	9	Small Crop Plot
+~Items/Structures/BuildingBases/PrimalItemStructure_ElevatorPlatformSmall	Base game	70	40	Small Elevator Platform
+~Items/Structures/Misc/PrimalItemStructure_AnvilBench	Base game	20	18	Smithy
+~Weapons/PrimalItem_GasGrenade	Base game	24	18	Smoke Grenade
+~Resources/PrimalItemResource_Sparkpowder	Base game	6	3	Sparkpowder
+~Weapons/PrimalItem_WeaponSpear	Base game	2	3	Spear
+~Weapons/PrimalItemAmmo_BallistaArrow	Base game	29	10	Spear Bolt
+~Items/Armor/Saddles/PrimalItemArmor_SpinoSaddle	Base game	71	40	Spino Saddle
+~Weapons/PrimalItem_WeaponSprayPaint	Base game	53	30	Spray Painter
+/Game/PrimalEarth/Test/PrimalItem_WeaponSpyglass	Base game	7	2	Spyglass
+~Items/Structures/Misc/PrimalItemStructure_StandingTorch	Base game	7	6	Standing Torch
+~Items/Armor/Saddles/PrimalItemArmor_StegoSaddle	Base game	26	15	Stego Saddle
+~Items/Consumables/PrimalItemConsumable_Stimulant	Base game	11	6	Stimulant
+~Weapons/PrimalItemAmmo_ArrowStone	Base game	10	2	Stone Arrow
+~Items/Structures/Stone/PrimalItemStructure_StoneCeiling	Base game	24	6	Stone Ceiling
+~Items/Structures/Stone/PrimalItemStructure_StoneGateframe	Base game	27	9	Stone Dinosaur Gateway
+~Items/Structures/Stone/PrimalItemStructure_StoneWallWithDoor	Base game	24	6	Stone Doorframe
+/Game/PrimalEarth/StructuresPlus/Structures/Doorframes_Double/Stone/PrimalItemStructure_DoubleDoorframe_Stone	Base game	31	6	Stone Double Doorframe
+~Items/Structures/Stone/PrimalItemStructure_StoneFenceFoundation	Base game	25	6	Stone Fence Foundation
+/Game/PrimalEarth/StructuresPlus/Structures/FenceSupports/Stone/PrimalItemStructure_FenceSupport_Stone	Base game	25	6	Stone Fence Support
+~Items/Structures/Misc/PrimalItemStructure_Fireplace	Base game	28	15	Stone Fireplace
+~Items/Structures/Stone/PrimalItemStructure_StoneFloor	Base game	24	6	Stone Foundation
+~Weapons/PrimalItem_WeaponStoneHatchet	Base game	2	3	Stone Hatchet
+~Items/Structures/Stone/PrimalItemStructure_StoneCeilingWithTrapdoor	Base game	26	8	Stone Hatchframe
+/Game/PrimalEarth/StructuresPlus/Pipes/Flex/Stone/PrimalItemStructure_PipeFlex_Stone	Base game	17	5	Stone Irrigation Pipe - Flexible
+~Items/Structures/Pipes/PrimalItemStructure_StonePipeIncline	Base game	17	3	Stone Irrigation Pipe - Inclined
+~Items/Structures/Pipes/PrimalItemStructure_StonePipeIntake	Base game	17	5	Stone Irrigation Pipe - Intake
+~Items/Structures/Pipes/PrimalItemStructure_StonePipeIntersection	Base game	17	5	Stone Irrigation Pipe - Intersection
+~Items/Structures/Pipes/PrimalItemStructure_StonePipeStraight	Base game	17	2	Stone Irrigation Pipe - Straight
+~Items/Structures/Pipes/PrimalItemStructure_StonePipeTap	Base game	17	5	Stone Irrigation Pipe - Tap
+~Items/Structures/Pipes/PrimalItemStructure_StonePipeVertical	Base game	17	3	Stone Irrigation Pipe - Vertical
+~Weapons/PrimalItem_WeaponStonePick	Base game	1	0	Stone Pick
+~Items/Structures/Stone/PrimalItemStructure_StonePillar	Base game	25	8	Stone Pillar
+~Items/Structures/Stone/PrimalItemStructure_StoneRailing	Base game	28	4	Stone Railing
+~Items/Structures/Stone/PrimalItemStructure_StoneStairs	Base game	28	15	Stone Staircase
+/Game/PrimalEarth/StructuresPlus/Structures/Ramps/Stone/PrimalItemStructure_Ramp_Stone	Base game	24	6	Stone Stairs
+/Game/PrimalEarth/StructuresPlus/Structures/Ceilings/Triangle/Stone/PrimalItemStructure_TriCeiling_Stone	Base game	24	6	Stone Triangle Ceiling
+/Game/PrimalEarth/StructuresPlus/Structures/Foundations/Triangle/Stone/PrimalItemStructure_TriFoundation_Stone	Base game	24	6	Stone Triangle Foundation
+/Game/PrimalEarth/StructuresPlus/Structures/Roofs_Tri/Stone/PrimalItemStructure_TriRoof_Stone	Base game	27	4	Stone Triangle Roof
+~Items/Structures/Stone/PrimalItemStructure_StoneWall	Base game	24	8	Stone Wall
+~Items/Structures/Stone/PrimalItemStructure_StoneWallWithWindow	Base game	26	11	Stone Windowframe
+~Items/Structures/Misc/PrimalItemStructure_StorageBox_Small	Base game	4	6	Storage Box
+~Items/Structures/Pipes/PrimalItemStructure_PowerCableStraight	Base game	49	16	Straight Electrical Cable
+~Weapons/PrimalItem_WeaponSword	Base game	30	11	Sword
+~Items/Armor/Saddles/PrimalItemArmor_TapejaraSaddle	Base game	55	21	Tapejara Saddle
+~Items/Armor/Saddles/PrimalItemArmor_TerrorBirdSaddle	Base game	33	15	Terror Bird Saddle
+~Items/Structures/Thatch/PrimalItemStructure_ThatchCeiling	Base game	4	3	Thatch Ceiling
+~Items/Structures/Thatch/PrimalItemStructure_ThatchDoor	Base game	4	3	Thatch Door
+~Items/Structures/Thatch/PrimalItemStructure_ThatchWallWithDoor	Base game	4	3	Thatch Doorframe
+~Items/Structures/Thatch/PrimalItemStructure_ThatchFloor	Base game	4	3	Thatch Foundation
+~Items/Structures/Thatch/PrimalItemStructure_ThatchWall	Base game	4	3	Thatch Wall
+~Items/Armor/Saddles/PrimalItemArmor_TherizinosaurusSaddle	Base game	69	40	Therizinosaurus Saddle
+~Items/Armor/Saddles/PrimalItemArmor_ThylacoSaddle	Base game	51	18	Thylacoleo Saddle
+~Items/Armor/Saddles/PrimalItemArmor_TitanSaddle_Platform	Base game	100	120	Titanosaur Platform Saddle
+~Items/Structures/Pipes/PrimalItemStructure_Toilet	Base game	32	35	Toilet
+~Weapons/PrimalItem_WeaponTorch	Base game	1	0	Torch
+~Items/Structures/Halloween/PrimalItemStructure_TrainingDummy	Base game	9	8	Training Dummy
+~Weapons/PrimalItemAmmo_ArrowTranq	Base game	21	8	Tranq Arrow
+~Weapons/PrimalItemAmmo_TranqSpearBolt	Base game	72	40	Tranq Spear Bolt
+~Weapons/PrimalItemAmmo_TranqDart	Base game	62	30	Tranquilizer Dart
+/Game/PrimalEarth/Test/PrimalItemTransGPSAmmo	Base game	66	20	Transponder Node
+~Weapons/PrimalItem_WeaponTransGPS	Base game	66	30	Transponder Tracker
+~Items/Structures/Pipes/PrimalItemStructure_TreeTap	Base game	36	18	Tree Sap Tap
+~Items/Armor/Saddles/PrimalItemArmor_TrikeSaddle	Base game	16	12	Trike Saddle
+~Weapons/PrimalItem_WeaponAlarmTrap	Base game	22	7	Tripwire Alarm Trap
+~Weapons/PrimalItem_WeaponPoisonTrap	Base game	29	9	Tripwire Narcotic Trap
+/Game/PrimalEarth/Dinos/Tropeognathus/PrimalItemArmor_TropeSaddle	Base game	65	21	Tropeognathus Saddle
+~Items/Structures/Misc/PrimalItemStructure_TrophyWall	Base game	22	10	Trophy Wall-Mount
+~Items/Armor/Saddles/PrimalItemArmor_TusoSaddle	Base game	91	40	Tusoteuthis Saddle
+~Items/Structures/Misc/PrimalItemStructure_StorageBox_Huge	Base game	75	30	Vault
+~Items/Structures/Pipes/PrimalItemStructure_PowerCableVertical	Base game	49	16	Vertical Electrical Cable
+~Items/Structures/Misc/PrimalItemStructure_WallTorch	Base game	21	8	Wall Torch
+~Items/Structures/Wooden/PrimalItemStructure_WarMap	Base game	51	15	War Map
+~Items/Structures/Wooden/PrimalItemStructure_Wardrums	Base game	13	6	Wardrums
+~Items/Consumables/PrimalItemConsumable_WaterJarCraftable	Base game	26	12	Water Jar
+~Items/Structures/Pipes/PrimalItemStructure_WaterTank	Base game	17	7	Water Reservoir
+~Items/Consumables/PrimalItemConsumable_WaterskinCraftable	Base game	3	6	Waterskin
+~Items/Structures/Wooden/PrimalItemStructure_Furniture_WoodBench	Base game	19	10	Wooden Bench
+~Items/Structures/Wooden/PrimalItemStructure_WoodSign_Large	Base game	19	4	Wooden Billboard
+~Items/Structures/Wooden/PrimalItemStructure_WoodCage	Base game	12	10	Wooden Cage
+~Items/Structures/Wooden/PrimalItemStructure_WoodCatwalk	Base game	14	8	Wooden Catwalk
+~Items/Structures/Wooden/PrimalItemStructure_WoodCeiling	Base game	11	6	Wooden Ceiling
+~Items/Structures/Wooden/PrimalItemStructure_Furniture_WoodChair	Base game	19	6	Wooden Chair
+~Weapons/PrimalItem_WeaponStoneClub	Base game	8	4	Wooden Club
+~Items/Structures/Wooden/PrimalItemStructure_WoodDoor	Base game	11	4	Wooden Door
+~Items/Structures/Wooden/PrimalItemStructure_WoodWallWithDoor	Base game	11	6	Wooden Doorframe
+/Game/PrimalEarth/StructuresPlus/Doors/Doors_Double/Wood/PrimalItemStructure_DoubleDoor_Wood	Base game	18	4	Wooden Double Door
+/Game/PrimalEarth/StructuresPlus/Structures/Doorframes_Double/Wood/PrimalItemStructure_DoubleDoorframe_Wood	Base game	18	6	Wooden Double Doorframe
+~Items/Structures/Wooden/PrimalItemStructure_WoodFenceFoundation	Base game	11	6	Wooden Fence Foundation
+/Game/PrimalEarth/StructuresPlus/Structures/FenceSupports/Wood/PrimalItemStructure_FenceSupport_Wood	Base game	11	6	Wooden Fence Support
+~Items/Structures/Wooden/PrimalItemStructure_WoodFloor	Base game	11	6	Wooden Foundation
+~Items/Structures/Wooden/PrimalItemStructure_WoodCeilingWithTrapdoor	Base game	13	9	Wooden Hatchframe
+~Items/Structures/Wooden/PrimalItemStructure_WoodLadder	Base game	13	6	Wooden Ladder
+~Items/Structures/Wooden/PrimalItemStructure_WoodPillar	Base game	12	9	Wooden Pillar
+/Game/PrimalEarth/Items/Raft/PrimalItemRaft	Base game	16	11	Wooden Raft
+~Items/Structures/Wooden/PrimalItemStructure_WoodRailing	Base game	14	3	Wooden Railing
+~Items/Structures/Wooden/PrimalItemStructure_WoodRamp	Base game	12	3	Wooden Ramp
+~Items/Armor/Shields/PrimalItemArmor_WoodShield	Base game	12	7	Wooden Shield
+~Items/Structures/Wooden/PrimalItemStructure_WoodSign	Base game	5	3	Wooden Sign
+~Items/Structures/Wooden/PrimalItemStructure_WoodSpikeWall	Base game	13	4	Wooden Spike Wall
+~Items/Structures/Wooden/PrimalItemStructure_WoodStairs	Base game	14	10	Wooden Staircase
+/Game/PrimalEarth/StructuresPlus/Structures/Ramps/Wood/PrimalItemStructure_Ramp_Wood	Base game	12	3	Wooden Stairs
+~Items/Structures/Wooden/PrimalItemStructure_Furniture_WoodTable	Base game	19	7	Wooden Table
+~Items/Structures/Wooden/PrimalItemStructure_WoodTrapdoor	Base game	13	6	Wooden Trapdoor
+~Items/Structures/Wooden/PrimalItemStructure_TreePlatform_Wood	Base game	33	28	Wooden Tree Platform
+/Game/PrimalEarth/StructuresPlus/Structures/Ceilings/Triangle/Wood/PrimalItemStructure_TriCeiling_Wood	Base game	11	6	Wooden Triangle Ceiling
+/Game/PrimalEarth/StructuresPlus/Structures/Foundations/Triangle/Wood/PrimalItemStructure_TriFoundation_Wood	Base game	11	6	Wooden Triangle Foundation
+/Game/PrimalEarth/StructuresPlus/Structures/Roofs_Tri/Wood/PrimalItemStructure_TriRoof_Wood	Base game	14	4	Wooden Triangle Roof
+~Items/Structures/Wooden/PrimalItemStructure_WoodWall	Base game	11	7	Wooden Wall
+~Items/Structures/Wooden/PrimalItemStructure_WoodSign_Wall	Base game	19	2	Wooden Wall Sign
+~Items/Structures/Wooden/PrimalItemStructure_WoodWindow	Base game	14	6	Wooden Window
+~Items/Structures/Wooden/PrimalItemStructure_WoodWallWithWindow	Base game	14	9	Wooden Windowframe
+~Items/Armor/Saddles/PrimalItemArmor_RhinoSaddle	Base game	53	24	Woolly Rhino Saddle
+~Items/Armor/Saddles/PrimalItemArmor_YutySaddle	Base game	80	50	Yutyrannus Saddle
+/Game/Extinction/CoreBlueprints/Weapons/PrimalItemAmmo_CannonShell	Extinction	97	35	Cannon Shell
+/Game/Extinction/Structures/ItemBalloon/PrimalItemStructure_StorageBox_Balloon	Extinction	16	6	Delivery Crate
+/Game/Extinction/Structures/DinoLeash/PrimalItemStructure_DinoLeash	Extinction	22	6	Dino Leash
+/Game/Extinction/CoreBlueprints/Items/Saddle/PrimalItemArmor_GachaSaddle	Extinction	38	6	Gacha Saddle
+/Game/Extinction/CoreBlueprints/Items/Saddle/PrimalItemArmor_GasBagsSaddle	Extinction	43	6	Gasbags Saddle
+/Game/Extinction/CoreBlueprints/Items/PrimalItemStructure_TaxidermyBase_Large	Extinction	32	4	Large Taxidermy Base
+/Game/Extinction/CoreBlueprints/Items/Saddle/PrimalItemArmor_MekBackpack_Shield	Extinction	93	40	M.D.S.M.
+/Game/Extinction/CoreBlueprints/Items/Saddle/PrimalItemArmor_MekBackpack_MissilePod	Extinction	95	40	M.R.L.M.
+/Game/Extinction/CoreBlueprints/Items/Saddle/PrimalItemArmor_MekBackpack_SiegeCannon	Extinction	97	40	M.S.C.M.
+/Game/Extinction/CoreBlueprints/Items/Saddle/PrimalItemArmor_IceJumperSaddle	Extinction	66	8	Managarmr Saddle
+/Game/Extinction/CoreBlueprints/Items/PrimalItemStructure_TaxidermyBase_Medium	Extinction	21	4	Medium Taxidermy Base
+/Game/Extinction/CoreBlueprints/Weapons/PrimalItemAmmo_RocketPod	Extinction	95	35	Rocket Pod
+/Game/Extinction/CoreBlueprints/Items/PrimalItemStructure_TaxidermyBase_Small	Extinction	10	4	Small Taxidermy Base
+/Game/Extinction/CoreBlueprints/Items/Saddle/PrimalItemArmor_OwlSaddle	Extinction	61	6	Snow Owl Saddle
+/Game/Extinction/CoreBlueprints/Weapons/PrimalItem_WeaponTaxidermyTool	Extinction	10	3	Taxidermy Tool
+/Game/Extinction/CoreBlueprints/Items/PrimalItem_Spawner_Mek	Extinction	91	38	Unassembled Mek
+/Game/Extinction/CoreBlueprints/Resources/PrimalItemResource_ElementRefined	Extinction	58	6	Unstable Element
+/Game/Extinction/CoreBlueprints/Resources/PrimalItemResource_ShardRefined	Extinction	55	6	Unstable Element Shard
+/Game/Extinction/CoreBlueprints/Items/Saddle/PrimalItemArmor_SpindlesSaddle	Extinction	27	8	Velonasaur Saddle
+/Game/Genesis/Weapons/CruiseMissile/PrimalItem_WeaponTekCruiseMissile	Genesis: Part 1	0	0	Cruise Missile
+/Game/Genesis/Weapons/FishingNet/PrimalItem_WeaponFishingNet	Genesis: Part 1	6	4	Fish Net
+/Game/Genesis/Dinos/Cherufe/PrimalItemArmor_CherufeSaddle	Genesis: Part 1	95	35	Magmasaur Saddle
+/Game/Genesis/Dinos/GiantTurtle/PrimalItemArmor_GiantTurtleSaddle	Genesis: Part 1	45	35	Megachelon Platform Saddle
+/Game/Genesis/Structures/OceanPlatform/OceanPlatform_Wood/PrimalItemStructure_Metal_OceanPlatform	Genesis: Part 1	53	50	Metal Ocean Platform
+/Game/Genesis/Weapons/MiningDrill/PrimalItem_WeaponMiningDrill	Genesis: Part 1	80	35	Mining Drill
+/Game/Genesis/Structures/TekAlarm/PrimalItemStructure_PressurePlate	Genesis: Part 1	12	6	Pressure Plate
+/Game/Genesis/CoreBlueprints/Items/PrimalItem_Spawner_HoverSkiff	Genesis: Part 1	0	0	Unassembled TEK Hover Skiff
+/Game/Genesis/Structures/OceanPlatform/OceanPlatform_Wood/PrimalItemStructure_Wood_OceanPlatform	Genesis: Part 1	25	24	Wood Ocean Platform
+/Game/ScorchedEarth/Structures/Adobe/Blueprints/PrimalItemStructure_AdobeCeiling	Scorched Earth	15	5	Adobe Ceiling
+/Game/ScorchedEarth/Structures/Adobe/Blueprints/PrimalItemStructure_AdobeGateDoor	Scorched Earth	30	8	Adobe Dinosaur Gate
+/Game/ScorchedEarth/Structures/Adobe/Blueprints/PrimalItemStructure_AdobeFrameGate	Scorched Earth	30	12	Adobe Dinosaur Gateway
+/Game/ScorchedEarth/Structures/Adobe/Blueprints/PrimalItemStructure_AdobeDoor	Scorched Earth	15	4	Adobe Door
+/Game/ScorchedEarth/Structures/Adobe/Blueprints/PrimalItemStructure_AdobeWallWithDoor	Scorched Earth	15	6	Adobe Doorframe
+/Game/PrimalEarth/StructuresPlus/Doors/Doors_Double/Adobe/PrimalItemStructure_DoubleDoor_Adobe	Scorched Earth	22	4	Adobe Double Door
+/Game/PrimalEarth/StructuresPlus/Structures/Doorframes_Double/Adobe/PrimalItemStructure_DoubleDoorframe_Adobe	Scorched Earth	22	6	Adobe Double Doorframe
+/Game/ScorchedEarth/Structures/Adobe/Blueprints/PrimalItemStructure_AdobeFenceFoundation	Scorched Earth	15	6	Adobe Fence Foundation
+/Game/PrimalEarth/StructuresPlus/Structures/FenceSupports/Adobe/PrimalItemStructure_FenceSupport_Adobe	Scorched Earth	15	6	Adobe Fence Support
+/Game/ScorchedEarth/Structures/Adobe/Blueprints/PrimalItemStructure_AdobeFloor	Scorched Earth	15	6	Adobe Foundation
+/Game/ScorchedEarth/Structures/Adobe/Blueprints/PrimalItemStructure_AdobeCeilingWithTrapdoor	Scorched Earth	16	8	Adobe Hatchframe
+/Game/ScorchedEarth/Structures/Adobe/Blueprints/PrimalItemStructure_AdobeLader	Scorched Earth	16	6	Adobe Ladder
+/Game/ScorchedEarth/Structures/Adobe/Blueprints/PrimalItemStructure_AdobePillar	Scorched Earth	17	8	Adobe Pillar
+/Game/ScorchedEarth/Structures/Adobe/Blueprints/PrimalItemStructure_AdobeRailing	Scorched Earth	17	2	Adobe Railing
+/Game/ScorchedEarth/Structures/Adobe/Blueprints/PrimalItemStructure_AdobeRamp	Scorched Earth	16	3	Adobe Ramp
+/Game/ScorchedEarth/Structures/Adobe/Blueprints/PrimalItemStructure_AdobeStaircase	Scorched Earth	17	15	Adobe Staircase
+/Game/PrimalEarth/StructuresPlus/Structures/Ramps/Adobe/PrimalItemStructure_Ramp_Adobe	Scorched Earth	16	3	Adobe Stairs
+/Game/ScorchedEarth/Structures/Adobe/Blueprints/PrimalItemStructure_AdobeTrapdoor	Scorched Earth	16	6	Adobe Trapdoor
+/Game/PrimalEarth/StructuresPlus/Structures/Ceilings/Triangle/Adobe/PrimalItemStructure_TriCeiling_Adobe	Scorched Earth	15	5	Adobe Triangle Ceiling
+/Game/PrimalEarth/StructuresPlus/Structures/Foundations/Triangle/Adobe/PrimalItemStructure_TriFoundation_Adobe	Scorched Earth	15	6	Adobe Triangle Foundation
+/Game/PrimalEarth/StructuresPlus/Structures/Roofs_Tri/Adobe/PrimalItemStructure_TriRoof_Adobe	Scorched Earth	18	5	Adobe Triangle Roof
+/Game/ScorchedEarth/Structures/Adobe/Blueprints/PrimalItemStructure_AdobeWall	Scorched Earth	15	7	Adobe Wall
+/Game/ScorchedEarth/Structures/Adobe/Blueprints/PrimalItemStructure_AdobeWindow	Scorched Earth	20	6	Adobe Window
+/Game/ScorchedEarth/Structures/Adobe/Blueprints/PrimalItemStructure_AdobeWallWithWindow	Scorched Earth	20	8	Adobe Windowframe
+/Game/ScorchedEarth/Structures/Adobe/Blueprints/PrimalItemStructure_AdobeGateDoor_Large	Scorched Earth	38	15	Behemoth Adobe Dinosaur Gate
+/Game/ScorchedEarth/Structures/Adobe/Blueprints/PrimalItemStructure_AdobeGateframe_Large	Scorched Earth	38	18	Behemoth Adobe Dinosaur Gateway
+/Game/ScorchedEarth/WeaponBoomerang/PrimalItem_WeaponBoomerang	Scorched Earth	9	2	Boomerang
+/Game/ScorchedEarth/WeaponChainsaw/PrimalItem_ChainSaw	Scorched Earth	55	21	Chainsaw
+/Game/ScorchedEarth/CoreBlueprints/Resources/PrimalItemResource_Clay	Scorched Earth	5	3	Clay
+/Game/ScorchedEarth/WeaponClusterGrenade/PrimalItem_WeaponClusterGrenade	Scorched Earth	80	8	Cluster Grenade
+/Game/ScorchedEarth/Outfits/PrimalItemArmor_DesertClothBoots	Scorched Earth	28	7	Desert Cloth Boots
+/Game/ScorchedEarth/Outfits/PrimalItemArmor_DesertClothGloves	Scorched Earth	28	7	Desert Cloth Gloves
+/Game/ScorchedEarth/Outfits/PrimalItemArmor_DesertClothPants	Scorched Earth	28	5	Desert Cloth Pants
+/Game/ScorchedEarth/Outfits/PrimalItemArmor_DesertClothShirt	Scorched Earth	28	4	Desert Cloth Shirt
+/Game/ScorchedEarth/Outfits/PrimalItemArmor_DesertClothGogglesHelmet	Scorched Earth	28	7	Desert Goggles and Hat
+~Weapons/PrimalItemAmmo_ArrowFlame	Scorched Earth	26	15	Flame Arrow
+/Game/ScorchedEarth/WeaponFlamethrower/PrimalItem_WeapFlamethrower	Scorched Earth	65	25	Flamethrower
+/Game/ScorchedEarth/WeaponFlamethrower/PrimalItemAmmo_Flamethrower	Scorched Earth	65	10	Flamethrower Ammo
+/Game/ScorchedEarth/Structures/Adobe/Blueprints/PrimalItemStructure_AdobeCeilingWithDoorWay_Giant	Scorched Earth	34	15	Giant Adobe Hatchframe
+/Game/ScorchedEarth/Structures/Adobe/Blueprints/PrimalItemStructure_AdobeCeilingDoorGiant	Scorched Earth	34	12	Giant Adobe Trapdoor
+/Game/PrimalEarth/StructuresPlus/Structures/Walls_L/Adobe/PrimalItemStructure_LargeWall_Adobe	Scorched Earth	19	9	Large Adobe Wall
+/Game/ScorchedEarth/Dinos/Moth/PrimalItemArmor_MothSaddle	Scorched Earth	36	12	Lymantria Saddle
+/Game/ScorchedEarth/Dinos/Mantis/PrimalItemArmor_MantisSaddle	Scorched Earth	45	18	Mantis Saddle
+/Game/ScorchedEarth/Structures/DesertFurnitureSet/Mirror/PrimalItemStructure_Mirror	Scorched Earth	32	25	Mirror
+/Game/ScorchedEarth/Dinos/Camelsaurus/PrimalItemArmor_CamelsaurusSaddle	Scorched Earth	11	11	Morellatops Saddle
+/Game/ScorchedEarth/WeaponOilJar/PrimalItem_WeaponOilJar	Scorched Earth	24	15	Oil Jar
+/Game/ScorchedEarth/Structures/OilPump/PrimalItemStructure_oilPump	Scorched Earth	60	24	Oil Pump
+/Game/ScorchedEarth/CoreBlueprints/Resources/PrimalItemResource_PreservingSalt	Scorched Earth	5	3	Preserving Salt
+/Game/ScorchedEarth/CoreBlueprints/Resources/PrimalItemResource_Propellant	Scorched Earth	22	12	Propellant
+/Game/ScorchedEarth/Dinos/RockGolem/PrimalItemArmor_RockGolemSaddle	Scorched Earth	70	40	Rock Golem Saddle
+/Game/ScorchedEarth/WeaponHomingMissile/PrimalItemAmmo_RocketHomingMissile	Scorched Earth	90	25	Rocket Homing Missile
+/Game/ScorchedEarth/Structures/Adobe/Blueprints/PrimalItemStructure_AdobeRoof	Scorched Earth	18	5	Sloped Adobe Roof
+/Game/ScorchedEarth/Structures/Adobe/Blueprints/PrimalItemStructure_AdobeWall_Sloped_Left	Scorched Earth	18	3	Sloped Adobe Wall Left
+/Game/ScorchedEarth/Structures/Adobe/Blueprints/PrimalItemStructure_AdobeWall_Sloped_Right	Scorched Earth	18	3	Sloped Adobe Wall Right
+/Game/ScorchedEarth/Structures/Tent/PrimalItemStructure_Tent	Scorched Earth	7	8	Tent
+/Game/ScorchedEarth/Dinos/SpineyLizard/PrimalItemArmor_SpineyLizardSaddle	Scorched Earth	40	18	Thorny Dragon Saddle
+/Game/ScorchedEarth/Structures/DesertFurnitureSet/Vessel/PrimalItemStructure_Vessel	Scorched Earth	13	10	Vessel
+/Game/ScorchedEarth/Structures/WaterWell/PrimalItemStructure_WaterWell	Scorched Earth	15	10	Water Well
+/Game/ScorchedEarth/WeaponWhip/PrimalItem_WeaponWhip	Scorched Earth	20	6	Whip
+/Game/ScorchedEarth/Structures/WindTurbine/PrimalItemStructure_WindTurbine	Scorched Earth	50	18	Wind Turbine
