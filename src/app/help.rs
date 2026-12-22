@@ -331,7 +331,7 @@ impl App {
                     ui.horizontal(|ui| {
                         ui.label(tr("Automatic backups to keep per save:"));
                         let mut n = self.settings.backup_keep;
-                        let keep = ui.add(egui::DragValue::new(&mut n).range(crate::backups::KEEP_MIN..=crate::backups::KEEP_MAX));
+                        let keep = crate::widgets::drag(ui, egui::DragValue::new(&mut n).range(crate::backups::KEEP_MIN..=crate::backups::KEEP_MAX));
                         if crate::widgets::named(keep, egui::WidgetType::DragValue, tr("Automatic backups to keep per save:").trim_end_matches([':', '：'])).changed() {
                             self.settings.backup_keep = n;
                             crate::backups::set_keep(n);

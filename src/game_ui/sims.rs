@@ -175,20 +175,18 @@ pub fn show4(ui: &mut Ui, cx: &mut GameCtx) {
 /// Picks a skill the Sim doesn't have; it joins the list above at level 1.
 fn teach(ui: &mut Ui, cx: &mut GameCtx, id: &str, mut skills: Vec<(String, String)>) {
     skills.sort_by_cached_key(|(k, _)| crate::i18n::tr_any(k).to_lowercase());
-    ui.horizontal(|ui| {
-        ui.label(tr("Teach a skill:"));
-        let r = egui::ComboBox::from_id_salt(id)
-            .width(180.0)
-            .selected_text(tr("Choose\u{2026}"))
-            .show_ui(ui, |ui| {
-                for (k, p) in &skills {
-                    if ui.selectable_label(false, crate::i18n::tr_any(k)).clicked() {
-                        cx.set(p, Value::from(1));
-                    }
+    ui.label(tr("Teach a skill:"));
+    let r = egui::ComboBox::from_id_salt(id)
+        .width(180.0)
+        .selected_text(tr("Choose\u{2026}"))
+        .show_ui(ui, |ui| {
+            for (k, p) in &skills {
+                if ui.selectable_label(false, crate::i18n::tr_any(k)).clicked() {
+                    cx.set(p, Value::from(1));
                 }
-            });
-        r.response.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::ComboBox, true, tr("Teach a skill:")));
-    });
+            }
+        });
+    r.response.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::ComboBox, true, tr("Teach a skill:")));
     ui.weak(tr("Teach only skills from packs you have."));
 }
 

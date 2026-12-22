@@ -228,4 +228,10 @@ mod tests {
         assert_eq!(le(&open(&out).unwrap().entity.1, ENTITY_HEALTH), Some(100));
         assert!(!looks(&sample(0)) && !looks(&d[..d.len() - 40]));
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(62), 30);
+    }
 }

@@ -116,7 +116,7 @@ fn tree_editor(ui: &mut Ui, cx: &mut GameCtx, a: &Alloc, section: Option<u8>, id
                 match a.range(n.id) {
                     Some((lo, hi)) if lo < hi => {
                         let mut v = cur;
-                        let r = ui.add(egui::DragValue::new(&mut v).range(lo..=hi).speed(0.1).suffix(format!(" / {}", n.max)));
+                        let r = crate::widgets::drag(ui, egui::DragValue::new(&mut v).range(lo..=hi).speed(0.1).suffix(format!(" / {}", n.max)));
                         r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, n.name));
                         if v != cur {
                             change = Some((n.id, v));
@@ -229,7 +229,7 @@ fn byte(ui: &mut Ui, cx: &mut GameCtx, p: &str, max: i64, keep: i64, name: &str)
         super::note_edited(ui);
     }
     let was = v;
-    let r = ui.add(egui::DragValue::new(&mut v).range(0..=max).speed(0.5));
+    let r = crate::widgets::drag(ui, egui::DragValue::new(&mut v).range(0..=max).speed(0.5));
     r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, name));
     if v != was {
         cx.set(p, Value::from(v | (raw & keep)));

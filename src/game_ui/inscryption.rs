@@ -112,7 +112,7 @@ fn deck_panel(ui: &mut Ui, cx: &mut GameCtx, d: &Deck) {
                         let was = c.total(what);
                         let mut n = was;
                         let spoken = format!("{name}, {}", if what == ATTACK { tr("Added power") } else { tr("Added health") });
-                        let r = ui.add_enabled(c.can_change(), egui::DragValue::new(&mut n).range(-99..=99).clamp_existing_to_range(false).speed(0.1));
+                        let r = ui.add_enabled_ui(c.can_change(), |ui| crate::widgets::drag(ui, egui::DragValue::new(&mut n).range(-99..=99).clamp_existing_to_range(false).speed(0.1))).inner;
                         r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, &spoken));
                         if n != was {
                             edit = Some(Box::new(move |to, blank| to[i].set_total(what, n, blank)));

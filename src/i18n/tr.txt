@@ -3446,14 +3446,14 @@ Gear you add early lets you into places the story opens later. Shop upgrades are
 SaveGame.txt from %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger (every character is scrambled, unpacked and scrambled again). Each save slot's Time Shards, gear, play time, deaths and New Game Plus. Close the game first.
 = %USERPROFILE%\\AppData\\LocalLow\\Sabotage Studio\\The Messenger içindeki SaveGame.txt (her karakter karıştırılmıştır; çözülür ve yeniden karıştırılır). Her kayıt yuvasının Zaman Parçaları, ekipmanı, oyun süresi, ölümleri ve Yeni Oyun+ sayısı. Önce oyunu kapat.
 
-Game screen: each save slot's Time Shards, gear, play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you
-= Oyun ekranı: her kayıt yuvasının Zaman Parçaları, ekipmanı, oyun süresi, ölümleri ve Yeni Oyun+ sayısı. Karıştırılmış metin senin için çözülür ve yeniden karıştırılır
+Game screen: each save slot's Time Shards, gear, play time, deaths and New Game Plus count
+= Oyun ekranı: her kayıt yuvasının Zaman Parçaları, ekipmanı, oyun süresi, ölümleri ve Yeni Oyun+ sayısı
 
 GameData.gd from AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, read and written in place). Chaos gems, play time, outfits, arcana and relics. Close the game first.
 = AppData\\LocalLow\\Contingent99\\Wizard of Legend içindeki GameData.gd (.NET BinaryFormatter, yerinde okunur ve yazılır). Kaos taşları, oyun süresi, kıyafetler, arkana ve kalıntılar. Önce oyunu kapat.
 
-Game screen: chaos gems, play time, the outfits, and every arcana, signature and relic to unlock. .NET BinaryFormatter, read and written in place
-= Oyun ekranı: kaos taşları, oyun süresi, kıyafetler ve açılacak tüm arkana, imza ve kalıntılar. .NET BinaryFormatter, yerinde okunur ve yazılır
+Game screen: chaos gems, play time, the outfits, and every arcana, signature and relic to unlock
+= Oyun ekranı: kaos taşları, oyun süresi, kıyafetler ve açılacak tüm arkana, imza ve kalıntılar
 
 # src/games.rs
 
@@ -7287,11 +7287,11 @@ Beastling Call
 Elegy of the Deep
 = Elegy of the Deep
 
-Game screen: geo, masks, notches, Pale Ore, every charm and ability, spells, maps and pins, the Hunter's Journal, stag stations and the Hall of Gods; decrypted and encrypted again on save
-= Oyun ekranı: geo, maskeler, çentikler, solgun cevher, tüm tılsımlar ve yetenekler, büyüler, haritalar ve iğneler, Avcının Günlüğü, geyik istasyonları ve Tanrılar Salonu; şifresi çözülür ve kaydederken yeniden şifrelenir
+Game screen: geo, masks, notches, Pale Ore, every charm and ability, spells, maps and pins, the Hunter's Journal, stag stations and the Hall of Gods
+= Oyun ekranı: geo, maskeler, çentikler, solgun cevher, tüm tılsımlar ve yetenekler, büyüler, haritalar ve iğneler, Avcının Günlüğü, geyik istasyonları ve Tanrılar Salonu
 
-Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, every tool and silk skill, items, maps, stations and the Hunter's Journal; decrypted and encrypted again on save. Has a Max crafting materials button
-= Oyun ekranı: tespihler, kabuk parçaları, maskeler, ipek, iğne, yetenekler, armalar, tüm araçlar ve ipek becerileri, eşyalar, haritalar, istasyonlar ve Avcının Günlüğü; şifresi çözülür ve kaydederken yeniden şifrelenir. "Üretim malzemelerini en üste çıkar" düğmesiyle
+Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, every tool and silk skill, items, maps, stations and the Hunter's Journal. Has a Max crafting materials button
+= Oyun ekranı: tespihler, kabuk parçaları, maskeler, ipek, iğne, yetenekler, armalar, tüm araçlar ve ipek becerileri, eşyalar, haritalar, istasyonlar ve Avcının Günlüğü. "Üretim malzemelerini en üste çıkar" düğmesiyle
 
 # src/game_ui/re_box.rs
 
@@ -19357,8 +19357,8 @@ The game leaves out values that are zero, so there is nothing in the file to cha
 The game may recalculate level and stats from experience.
 = Oyun seviyeyi ve istatistikleri deneyimden yeniden hesaplayabilir.
 
-The game shows Owned = online + local (the number with the globe is the online part). Checked against the in-game vehicle, walker gear and placed-weapon screens.
-= Oyun Sahip olunan = çevrimiçi + yerel olarak gösterir (küre simgeli sayı çevrimiçi kısımdır). Oyundaki araç, yürüyen makine donanımı ve yerleştirilmiş silah ekranlarıyla karşılaştırılarak doğrulandı.
+The game shows Owned = online + local (the number with the globe is the online part).
+= Oyun Sahip olunan = çevrimiçi + yerel olarak gösterir (küre simgeli sayı çevrimiçi kısımdır).
 
 The game shows these counts as On Hand and In Storage. Key items (weapons, the bow) have no count.
 = Oyun bu sayıları Elde ve Depoda olarak gösterir. Anahtar eşyaların (silahlar, yay) sayısı yoktur.
@@ -34215,9 +34215,6 @@ Homing Ammo
 Jetpac
 = Jetpac
 
-Jetpac high score
-= Jetpac yüksek puanı
-
 Jungle Boss
 = Jungle Boss
 
@@ -35200,8 +35197,8 @@ Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts in
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot)
 = Oyun ekranı: Terra jetonları, her gezegenin terraformasyon seviyeleri, oksijeniniz, susuzluğunuz ve sağlığınız, oyun ayarları ve sırt çantanızdaki ham maddeler (her eşya bir slot kapladığı için boş slotları dolduran bir Üretim malzemelerini en üste çıkar düğmesiyle)
 
-Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Has a Max crafting materials button
-= Oyun ekranı: Will'in altını, geçen günler, bankacının yatırılmış parası ile sırt çantası ve kuşanılan eşyalar, adlarıyla, sayıları ve büyü seviyeleriyle. JSON olarak açılır, aynı şekilde geri yazılır. "Üretim malzemelerini en üste çıkar" düğmesiyle
+Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Has a Max crafting materials button
+= Oyun ekranı: Will'in altını, geçen günler, bankacının yatırılmış parası ile sırt çantası ve kuşanılan eşyalar, adlarıyla, sayıları ve büyü seviyeleriyle. "Üretim malzemelerini en üste çıkar" düğmesiyle
 
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree
 = Oyun ekranı: Yagami'nin parası ve HP'si; oyunun anahtarıyla şifresi çözülür ve sağlama toplamı doğru tutulur, diğer her değer Ağaç'ta
@@ -35248,8 +35245,8 @@ Game screen: cash, every tool's ammunition and range, damage and size upgrades
 Game screen: cash, fuel, ammunition, supplies and the day of the expedition
 = Oyun ekranı: nakit, yakıt, cephane, erzak ve seferin günü
 
-Game screen: cash, kudos and hard mode. .NET BinaryFormatter, read and written in place
-= Oyun ekranı: nakit, kudos ve zor mod. .NET BinaryFormatter, yerinde okunur ve yazılır
+Game screen: cash, kudos and hard mode
+= Oyun ekranı: nakit, kudos ve zor mod
 
 Game screen: cash, level, XP and the skill and perk points of the profile, read from the ADF file's own type definitions and edited in place
 = Oyun ekranı: profilin nakdi, seviyesi, XP'si ile yetenek ve avantaj puanları; ADF dosyasının kendi tür tanımlarından okunur ve yerinde düzenlenir
@@ -35257,8 +35254,8 @@ Game screen: cash, level, XP and the skill and perk points of the profile, read 
 Game screen: cash, level, experience, skill points and hard mode. Plain JSON
 = Oyun ekranı: nakit, seviye, deneyim, yetenek puanları ve zor mod. Düz JSON
 
-Game screen: cash, the player's meters and the hard mode and permadeath flags (marguerite.txt). .NET BinaryFormatter, read and written in place; the vehicle, garden and other files open for Tree editing
-= Oyun ekranı: nakit, oyuncunun göstergeleri ile zor mod ve kalıcı ölüm bayrakları (marguerite.txt). .NET BinaryFormatter, yerinde okunur ve yazılır; araç, bahçe ve diğer dosyalar Ağaç düzenlemesi için açılır
+Game screen: cash, the player's meters and the hard mode and permadeath flags (marguerite.txt); the vehicle, garden and other files open for Tree editing
+= Oyun ekranı: nakit, oyuncunun göstergeleri ile zor mod ve kalıcı ölüm bayrakları (marguerite.txt)
 
 Game screen: cash
 = Oyun ekranı: nakit
@@ -35377,11 +35374,8 @@ Game screen: every Mania Mode and Encore Mode slot (state, character, zone, live
 Game screen: every faction's money, influence, operations, research, boost, mission control and space resources
 = Oyun ekranı: her hizbin parası, nüfuzu, operasyonları, araştırması, güçlendirmesi, görev kontrolü ve uzay kaynakları
 
-Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows). Read and round-tripped on Warhammer II and Troy campaign saves
-= Oyun ekranı: her hizbin hazinesi, sizinki ilk sırada, doldurmak için bir düğmeyle. Kaydın içindeki kampanya açılır, üstündeki her boyut yeniden hesaplanarak düzenlenir ve yeniden paketlenir (dosya büyür). Warhammer II ve Troy kampanya kayıtlarında okundu ve gidiş dönüş denendi
-
-Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows). Read on public campaign saves of the game
-= Oyun ekranı: her hizbin hazinesi, sizinki ilk sırada, doldurmak için bir düğmeyle. Kaydın içindeki kampanya açılır, üstündeki her boyut yeniden hesaplanarak düzenlenir ve yeniden paketlenir (dosya büyür). Oyunun herkese açık kampanya kayıtlarında okundu
+Game screen: every faction's treasury, yours first, with a button to fill it
+= Oyun ekranı: her hizbin hazinesi, sizinki ilk sırada, doldurmak için bir düğmeyle
 
 Game screen: every file in the flash with its coins, each party member's level, experience, HP/PP, base stats and items, and the Djinn per element (give one to a character, set it or put it on standby, or take it away); in Golden Sun, the story choices the password carries into The Lost Age; checksums kept right.
 = Oyun ekranı: flaştaki her dosya jetonlarıyla, her parti üyesinin seviyesi, deneyimi, HP/PP'si, temel istatistikleri ve eşyaları ile element başına Djinn'ler (bir karaktere verin, ayarlayın veya beklemeye alın ya da alın); Golden Sun'da parolanın The Lost Age'e taşıdığı hikâye seçimleri; sağlama toplamları doğru tutulur.
@@ -35467,8 +35461,8 @@ Game screen: for every save on the Controller Pak the lives and each level's red
 Game screen: francs and Creed Points, smoke bombs, berserk darts, medicine, bullets, cherry bombs and stun grenades. The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks
 = Oyun ekranı: frank ve Creed Points, duman bombaları, çılgınlık okları, ilaç, mermiler, kiraz bombaları ve sersemletme el bombaları. Kaydın karıştırması geri alınır (hesabın anahtarı dosyadan hesaplanır), açılır ve blok denetimleriyle yeniden paketlenir
 
-Game screen: funds, hull tier, sanity and catch counts. .NET BinaryFormatter, read and written in place
-= Oyun ekranı: para, gövde kademesi, akıl sağlığı ve av sayıları. .NET BinaryFormatter, yerinde okunur ve yazılır
+Game screen: funds, hull tier, sanity and catch counts
+= Oyun ekranı: para, gövde kademesi, akıl sağlığı ve av sayıları
 
 Game screen: funds, months and days passed, difficulty, scientists and engineers, every soldier's rank, missions, kills and stats, and the stores of the first three bases, from an OpenXcom or OpenXcom Extended save (also plays The X-Com Files and X-Piratez). The data part of the file is rewritten on save
 = Oyun ekranı: para, geçen aylar ve günler, zorluk, bilim insanları ve mühendisler, her askerin rütbesi, görevleri, öldürmeleri ve istatistikleri ile ilk üç üssün stokları; bir OpenXcom veya OpenXcom Extended kaydından (The X-Com Files ve X-Piratez'i de oynatır). Dosyanın veri kısmı kaydederken yeniden yazılır
@@ -35614,8 +35608,8 @@ Game screen: magic crystals, ancient blood, chaos cores, the permanent upgrade l
 Game screen: meat (money), level, experience, the class and resistances, the stats, skills and perks by name, and the inventory with quantities
 = Oyun ekranı: et (para), seviye, deneyim, sınıf ve dirençler, istatistikler, adlarıyla yetenekler ve avantajlar ile miktarlarıyla envanter
 
-Game screen: memento souls, red souls, souls, upgrade levels, health and difficulty. .NET BinaryFormatter, read and written in place
-= Oyun ekranı: hatıra ruhları, kırmızı ruhlar, ruhlar, yükseltme seviyeleri, sağlık ve zorluk. .NET BinaryFormatter, yerinde okunur ve yazılır
+Game screen: memento souls, red souls, souls, upgrade levels, health and difficulty
+= Oyun ekranı: hatıra ruhları, kırmızı ruhlar, ruhlar, yükseltme seviyeleri, sağlık ve zorluk
 
 Game screen: metal shards, skill points and every named resource, with level and experience shown. Has a Max crafting materials button
 = Oyun ekranı: metal kırıkları, yetenek puanları ve adı olan her kaynak, seviye ve deneyim gösterilerek. "Üretim malzemelerini en üste çıkar" düğmesiyle
@@ -37108,8 +37102,8 @@ Close the game first. Weapons fill the slots from Weapon 1 with no gaps: to add 
 Close the world in Terraria (go back to the title screen) before saving, or the game will overwrite your edit. Keep a copy of the .wld until you've loaded it in the game.
 = Kaydetmeden önce Terraria'daki dünyayı kapatın (başlık ekranına dönün), yoksa oyun düzenlemenizin üzerine yazar. .wld dosyasını oyunda yükleyene kadar bir kopyasını saklayın.
 
-Coins. Tried in the game on a save from the end of a mission. Back up the save first: runes, rewire tools and elixirs aren't located yet.
-= Madeni paralar. Bir görev sonundaki bir kayıtta oyunda denendi. Önce kaydı yedekleyin: rünler, yeniden bağlama araçları ve iksirlerin yeri henüz bulunmadı.
+Coins only. Back up the save first. Runes, rewire tools and elixirs can't be edited yet.
+= Yalnızca sikkeler. Önce kaydın yedeğini alın. Rünler, yeniden kablolama aletleri ve iksirler henüz düzenlenemiyor.
 
 Colonists' skills and passions, research and every silver stack can be changed. The rest of this (very large) save is kept as it is.
 = Kolonicilerin yetenekleri ve tutkuları, araştırmalar ve her gümüş yığını değiştirilebilir. Bu (çok büyük) kaydın geri kalanı olduğu gibi korunur.
@@ -40564,8 +40558,8 @@ Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research
 Game screen: each hunter's zenny, Guild Points and Hunter Rank points, the item box by name with items you can add, pouch counts, and the decorations each hunter owns, which you can also add. Encrypted saves open with your Steam account
 = Oyun ekranı: her avcının zennysi, lonca puanı ve avcı rütbesi puanı, eşya ekleyebildiğin adlarıyla eşya sandığı, kese miktarları ve her avcının, ekleme de yapabildiğin süsleri. Şifreli kayıtlar Steam hesabınla açılır
 
-Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file)
-= Oyun ekranı: pezetalar, spineller ve çantadaki her şeyin sayısı, adına göre (silahlar, cephane, şifalı otlar, hazineler, önemli eşyalar ve tılsımlar). Steam hesabınla çözülür ve kaydederken yeniden şifrelenir (herkese açık bir test dosyasında bayt bayt denetlendi)
+Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms)
+= Oyun ekranı: pezetalar, spineller ve çantadaki her şeyin sayısı, adına göre (silahlar, cephane, şifalı otlar, hazineler, önemli eşyalar ve tılsımlar)
 
 # Xenonauts
 %USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)
@@ -44185,8 +44179,8 @@ Dairy
 <world>.vcdbs in %APPDATA%\VintagestoryData\Saves. The first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (the game may trim a stack above its own limit). Close the game first.
 = %APPDATA%\VintagestoryData\Saves içindeki <dünya>.vcdbs. İlk oyuncunun sağlığı ve yiyeceği ile hızlı çubuktaki ve çantalarıyla sırt çantasındaki her yığının boyutu (oyun, sınırı aşan bir yığını kırpabilir). Önce oyunu kapatın.
 
-Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database. Has a Max crafting materials button
-= Oyun ekranı: ilk oyuncunun sağlığı ve yiyeceği ile hızlı çubuktaki ve çantalarıyla sırt çantasındaki her yığının boyutu (adlar dünyanın kendi eşya listesinden), dünyanın veritabanında yerinde değiştirilir. "Üretim malzemelerini en üste çıkar" düğmesiyle
+Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list). Has a Max crafting materials button
+= Oyun ekranı: ilk oyuncunun sağlığı ve yiyeceği ile hızlı çubuktaki ve çantalarıyla sırt çantasındaki her yığının boyutu (adlar dünyanın kendi eşya listesinden). "Üretim malzemelerini en üste çıkar" düğmesiyle
 
 # Necesse
 players/<steam id>.dat inside a world's save folder. The character's health and mana and the amount of every stack in the main inventory (stack limits differ per item, so keep to what the game allows). Close the game first.
@@ -46631,8 +46625,8 @@ Enchanting
 Each skill's level, 15 to 100. The Skill Increases statistic moves with it; the character's level and perk points don't change.
 = Her becerinin seviyesi, 15 ile 100 arası. "Skill Increases" istatistiği de birlikte değişir; karakterin seviyesi ve yetenek puanları değişmez.
 
-Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Has a Max crafting materials button
-= Oyun ekranı: gil, hikâye ilerlemesi ve Triple Triad kaydı, grubun deneyimi, HP'si ve istatistik bonusları, depolanmış tüm büyüler, Guardian Force'lar, çanta ve Triple Triad kartları (2000 PC sürümünün kayıtları da). Kayıt açılıp yeniden paketlenir ve CRC değeri yeniden yazılır. "Üretim malzemelerini en üste çıkar" düğmesiyle
+Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). Has a Max crafting materials button
+= Oyun ekranı: gil, hikâye ilerlemesi ve Triple Triad kaydı, grubun deneyimi, HP'si ve istatistik bonusları, depolanmış tüm büyüler, Guardian Force'lar, çanta ve Triple Triad kartları (2000 PC sürümünün kayıtları da). "Üretim malzemelerini en üste çıkar" düğmesiyle
 
 1 agent
 = 1 ajan
@@ -54520,3 +54514,189 @@ What the Avenger has in storage.
 
 Class {0}
 = Sınıf {0}
+
+Air jump
+= Havada zıplama
+
+Bond
+= Bağ
+
+Campus
+= Kampüs
+
+Can jump attack
+= Zıplayarak saldırabilir
+
+Can spin attack
+= Dönerek saldırabilir
+
+Can throw the sword
+= Kılıcı fırlatabilir
+
+Cannon slag
+= Top cürufu
+
+Chainsaw Blaster rounds
+= Testere silahı mermisi
+
+Christopher's items
+= Christopher'ın eşyaları
+
+Crow skulls spent
+= Harcanan karga kafatasları
+
+Dark armor
+= Karanlık zırh
+
+Dashes in the air
+= Havada atılma sayısı
+
+Heals left
+= Kalan iyileştirme
+
+Jumps in the air
+= Havada zıplama sayısı
+
+Kudosh
+= Kudosh
+
+Lances
+= Mızraklar
+
+Left to pay
+= Kalan borç
+
+Levels unlocked
+= Açılan bölümler
+
+Life restored by a heal
+= İyileştirme başına can
+
+Light bulbs
+= Ampuller
+
+Loaded rounds
+= Doldurulmuş mermi
+
+Loans
+= Krediler
+
+Lollipops
+= Lolipoplar
+
+Megabeam
+= Mega ışın
+
+Most heals
+= En fazla iyileştirme
+
+Most life
+= En fazla can
+
+Nick tickets
+= Nick biletleri
+
+People on campus
+= Kampüsteki kişiler
+
+Platinum medals
+= Platin madalyalar
+
+Ranking mode
+= Sıralama modu
+
+Recompile
+= Yeniden derle
+
+Respawn
+= Yeniden doğma
+
+Retcher cysts
+= Kusmuk kistleri
+
+Roberto's items
+= Roberto'nun eşyaları
+
+Roberto's storage box
+= Roberto'nun sandığı
+
+Slow time
+= Zamanı yavaşlatma
+
+Spin attack level
+= Dönme saldırısı seviyesi
+
+Spitter fangs
+= Tükürücü dişleri
+
+Story mode
+= Hikâye modu
+
+Sword throw level
+= Kılıç fırlatma seviyesi
+
+Weapons unlocked
+= Açılan silahlar
+
+Zombie medals
+= Zombi madalyaları
+
+<number>.sav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. Money, loans, and every staff member's rank, experience, salary, energy and happiness. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud içindeki <number>.sav. Para, krediler ve her çalışanın rütbesi, deneyimi, maaşı, enerjisi ve mutluluğu. Önce oyunu kapat.
+
+Game screen: money, loans, and every staff member's rank, experience, salary, energy and happiness
+= Oyun ekranı: para, krediler ve her çalışanın rütbesi, deneyimi, maaşı, enerjisi ve mutluluğu
+
+<number>.sav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. Money, loans, salaries, and the energy and happiness of everyone on campus. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud içindeki <number>.sav. Para, krediler, maaşlar ve kampüsteki herkesin enerjisi ile mutluluğu. Önce oyunu kapat.
+
+Game screen: money, loans, salaries, and the energy and happiness of everyone on campus
+= Oyun ekranı: para, krediler, maaşlar ve kampüsteki herkesin enerjisi ile mutluluğu
+
+career.csav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. The Kudosh you spend on new items. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud içindeki career.csav. Yeni eşyalara harcadığın Kudosh. Önce oyunu kapat.
+
+career.csav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. The Kudosh you spend on new items. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud içindeki career.csav. Yeni eşyalara harcadığın Kudosh. Önce oyunu kapat.
+
+<map>.sav from <Steam>\steamapps\common\WRATH\kp1\data\profiles. Health, armor and the ammunition of every weapon. Close the game first.
+= <Steam>\steamapps\common\WRATH\kp1\data\profiles içindeki <map>.sav. Can, zırh ve her silahın cephanesi. Önce oyunu kapat.
+
+Game screen: health, armor and the ammunition of every weapon
+= Oyun ekranı: can, zırh ve her silahın cephanesi
+
+Recompile.sav from %USERPROFILE%\AppData\LocalLow\Phigames\Recompile. Bits, abilities, weapons, and jumps and dashes in the air. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Phigames\Recompile içindeki Recompile.sav. Bitler, yetenekler, silahlar ve havada zıplama ile atılma sayısı. Önce oyunu kapat.
+
+Game screen: bits, abilities, weapons, and jumps and dashes in the air
+= Oyun ekranı: bitler, yetenekler, silahlar ve havada zıplama ile atılma sayısı
+
+slot1.sav from %USERPROFILE%\AppData\LocalLow\Grimbart Tales\Itorah\Itorah\gamestates. Money, life, stamina and heals. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Grimbart Tales\Itorah\Itorah\gamestates içindeki slot1.sav. Para, can, dayanıklılık ve iyileştirmeler. Önce oyunu kapat.
+
+Game screen: money, life, stamina and heals
+= Oyun ekranı: para, can, dayanıklılık ve iyileştirmeler
+
+PlayerSlot<n>.sav from %LOCALAPPDATA%\Storybook\Saved\SaveGames. Light bulbs, moves and sword upgrades. Close the game first.
+= %LOCALAPPDATA%\Storybook\Saved\SaveGames içindeki PlayerSlot<n>.sav. Ampuller, hareketler ve kılıç geliştirmeleri. Önce oyunu kapat.
+
+Game screen: light bulbs, moves and sword upgrades
+= Oyun ekranı: ampuller, hareketler ve kılıç geliştirmeleri
+
+lollipop.sav from %LOCALAPPDATA%\<game>\Saved\SaveGames. Medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode. Close the game first.
+= %LOCALAPPDATA%\<game>\Saved\SaveGames içindeki lollipop.sav. Madalyalar, can, lolipoplar, testere silahı mermisi ve Nick biletleri, hikâye ve sıralama modunda. Önce oyunu kapat.
+
+Game screen: medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode
+= Oyun ekranı: madalyalar, can, lolipoplar, testere silahı mermisi ve Nick biletleri, hikâye ve sıralama modunda
+
+GameSave.sav from %LOCALAPPDATA%\PumpkinJack\Saved\SaveGames. The crow skulls you have spent (lower it to spend them again), and the weapons and levels unlocked. Close the game first.
+= %LOCALAPPDATA%\PumpkinJack\Saved\SaveGames içindeki GameSave.sav. Harcanan karga kafatasları (yeniden harcamak için sayıyı düşür) ile açılan silahlar ve bölümler. Önce oyunu kapat.
+
+Game screen: the crow skulls you have spent (lower it to spend them again), and the weapons and levels unlocked
+= Oyun ekranı: harcanan karga kafatasları (yeniden harcamak için sayıyı düşür) ile açılan silahlar ve bölümler
+
+FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box. Close the game first.
+= %LOCALAPPDATA%\Fobia\Saved\SaveGames içindeki FobiaSave<n>.sav. Can, geliştirme puanı, doldurulmuş mermi ve taşıdığın ya da sandıkta tuttuğun her eşyanın sayısı. Önce oyunu kapat.
+
+Game screen: health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box
+= Oyun ekranı: can, geliştirme puanı, doldurulmuş mermi ve taşıdığın ya da sandıkta tuttuğun her eşyanın sayısı

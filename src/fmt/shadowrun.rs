@@ -364,4 +364,11 @@ mod tests {
         }
         assert!(!looks(&d[..d.len() - 30]));
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("made_up", &made_up("The Dead Man's Switch"), 30);
+        crate::edit_fuzz::edits_hold("made_up", &made_up("Shadowrun: Hong Kong"), 30);
+    }
 }

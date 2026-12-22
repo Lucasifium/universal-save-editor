@@ -366,4 +366,10 @@ pub mod tests {
         let (_, back) = unpack(&out).unwrap();
         assert_eq!(crate::fmt::oblivion::parse(&back).unwrap().view.pointer("/Character/Gold"), Some(&serde_json::json!(777_777)));
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("remastered_ess", &remastered_ess(), 30);
+    }
 }

@@ -452,7 +452,7 @@ fn map_tab(ui: &mut Ui, cx: &mut GameCtx) {
         }
         if painting {
             ui.label(tr("Brush:"));
-            ui.add(egui::DragValue::new(&mut v.size).range(1..=32).suffix(format!(" {}", crate::i18n::tr("tiles"))));
+            crate::widgets::drag(ui, egui::DragValue::new(&mut v.size).range(1..=32).suffix(format!(" {}", crate::i18n::tr("tiles"))));
         }
         if ui.button(tr("Fit")).clicked() {
             v.zoom = 0.0;
@@ -575,7 +575,7 @@ fn map_tab(ui: &mut Ui, cx: &mut GameCtx) {
         for &(x, y) in &map.chests {
             let r = Rect::from_min_max(to_screen(x as f32, y as f32), to_screen(x as f32 + 2.0, y as f32 + 2.0));
             if r.intersects(rect) {
-                painter.rect_stroke(r, 1.0, Stroke::new(1.5_f32, Color32::from_rgb(255, 210, 60)));
+                painter.rect_stroke(r, 0.0, Stroke::new(1.5_f32, Color32::from_rgb(255, 210, 60)));
             }
         }
     }

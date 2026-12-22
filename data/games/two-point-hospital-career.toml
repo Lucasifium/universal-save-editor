@@ -1,0 +1,12 @@
+name = "Two Point Hospital (career)"
+tab = "Career"
+accent = [60, 170, 200]
+markers = ["/Metagame/_totalSilver", "/Metagame/_organisationName"]
+subtitle = '''career.csav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. The Kudosh you spend on new items. Close the game first.'''
+tiles = [["Kudosh", "/Metagame/_totalSilver"]]
+
+[[sections]]
+title = "Career"
+rows = [
+    ["Kudosh", "/Metagame/_totalSilver"],
+]

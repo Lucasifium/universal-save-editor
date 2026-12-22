@@ -39,7 +39,7 @@ fn number(ui: &mut Ui, cx: &mut GameCtx, line: &str, name: &str, most: Option<i6
     };
     let mut v = have;
     let drag = egui::DragValue::new(&mut v).range(0..=most.unwrap_or(i64::from(i32::MAX))).clamp_existing_to_range(false).speed(0.1);
-    let r = ui.add_enabled_ui(cx.can_edit(&p), |ui| ui.add_sized([60.0, ui.spacing().interact_size.y], drag)).inner;
+    let r = ui.add_enabled_ui(cx.can_edit(&p), |ui| crate::widgets::drag_sized(ui, [60.0, ui.spacing().interact_size.y], drag)).inner;
     r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, name));
     if v != have && !super::only_left(&r, have as f64, v as f64, most.unwrap_or(i64::MAX) as f64, 0) {
         cx.set(&p, json!(v));

@@ -22,7 +22,7 @@ fn drag(ui: &mut Ui, cx: &mut GameCtx, p: &str, most: i64, name: &str) {
     let Some(was) = cx.int(p) else { return };
     let mut v = was;
     let r = ui.add_enabled_ui(cx.can_edit(p), |ui| {
-        ui.add_sized([70.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut v).range(0..=most).clamp_existing_to_range(false))
+        crate::widgets::drag_sized(ui, [70.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut v).range(0..=most).clamp_existing_to_range(false))
     });
     r.inner.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, name));
     if v != was && !super::only_left(&r.inner, was as f64, v as f64, most as f64, 0) {

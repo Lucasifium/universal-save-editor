@@ -1,0 +1,83 @@
+name = "Fobia - St. Dinfna Hotel"
+tab = "Player"
+accent = [170, 70, 60]
+kind = "Unreal Engine save (BP_SaveGameFobia_C)"
+markers = ["/PontosEvolucao", "/ItensRoberto"]
+subtitle = '''FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box. Close the game first.'''
+tiles = [["Health", "/Vida"], ["Upgrade points", "/PontosEvolucao"]]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Vida"],
+    ["Upgrade points", "/PontosEvolucao"],
+]
+
+[[sections]]
+title = "Loaded rounds"
+rows = [
+    ["Pistol", "/SaveItensConcluidos/SaveBalaPistola"],
+    ["Shotgun", "/SaveItensConcluidos/SaveBalaShotgun"],
+    ["SMG", "/SaveItensConcluidos/SaveBalaSMG"],
+    ["Revolver", "/SaveItensConcluidos/SaveBalaRevolver"],
+]
+
+[[lists]]
+title = "Roberto's items"
+path = "/ItensRoberto"
+shape = "array"
+id_key = "Nome_2_0DEF776F4D6A41639C1C61BA2AA6C6BC"
+qty_keys = ["Quantidade_5_4D901CC548064B7600C3A6A836E41A7A"]
+empty = ["Vazio", "2"]
+names = [
+    ["BalaPistola", "Pistol rounds"],
+    ["BalaEscopeta", "Shotgun shells"],
+    ["BalaSMG", "SMG rounds"],
+    ["BalaRevolver", "Revolver rounds"],
+    ["Cura_Gaze", "Gauze"],
+    ["Pistola", "Pistol"],
+    ["Shotgun", "Shotgun"],
+    ["SMG", "SMG"],
+    ["PeDeCabra", "Crowbar"],
+    ["Lanterna", "Flashlight"],
+    ["CameraCarregada", "Camera"],
+    ["AlicateCorrente", "Bolt cutters"],
+    ["AlicateAntigo", "Old pliers"],
+    ["HasteEscada", "Ladder rod"],
+    ["EsferaTecnologica", "Technological sphere"],
+    ["Redirecionador", "Redirector"],
+    ["Acionador", "Trigger"],
+    ["Gas_320", "Gas canister 320"],
+    ["Gas_320B", "Gas canister 320B"],
+    ["CartaoVermelho", "Red card"],
+    ["CartaoAzul", "Blue card"],
+    ["CartaoNivel3", "Level 3 card"],
+    ["Cartao_Acesso_Subsolo2", "Basement 2 access card"],
+    ["ChaveBiblioteca", "Library key"],
+    ["FlorestaChaveAdministracao", "Administration key"],
+    ["ChaveModularCombinada4", "Modular key"],
+    ["CuboEngrenagemManivela9Numeros", "Cube with gear and crank"],
+    ["Livro3Mosqueteiros", "The Three Musketeers"],
+    ["DiarioInvestigador2010", "Investigator's diary, 2010"],
+    ["FitaK7_01", "Cassette tape 1"],
+    ["FitaK7_02", "Cassette tape 2"],
+    ["GravadorK7_ComFita_03", "Tape recorder with tape 3"],
+]
+
+[[lists]]
+title = "Roberto's storage box"
+path = "/BauRoberto"
+shape = "array"
+id_key = "Nome_2_0DEF776F4D6A41639C1C61BA2AA6C6BC"
+qty_keys = ["Quantidade_5_4D901CC548064B7600C3A6A836E41A7A"]
+empty = ["Vazio", "2"]
+names_from = "Roberto's items"
+
+[[lists]]
+title = "Christopher's items"
+path = "/ItensInventarioChristopher"
+shape = "array"
+id_key = "Nome_2_0DEF776F4D6A41639C1C61BA2AA6C6BC"
+qty_keys = ["Quantidade_5_4D901CC548064B7600C3A6A836E41A7A"]
+empty = ["Vazio", "2"]
+names_from = "Roberto's items"

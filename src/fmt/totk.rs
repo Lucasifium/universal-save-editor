@@ -140,7 +140,7 @@ fn pouch(b: &mut Builder, d: &[u8], map: &HashMap<u32, usize>, group: &str, name
 /// The words of a part's id without the kind before them and the letter and number after:
 /// "DgnObj_Small_SpikeDynamic_A_01" is "Small Spike Dynamic".
 fn part_words(id: &str) -> String {
-    let short = |w: &&str| w.len() == 1 || w.bytes().all(|c| c.is_ascii_digit());
+    let short = |w: &&str| w.len() == 1 || w.len() == 2 && w.bytes().all(|c| c.is_ascii_digit());
     let words: Vec<&str> = id.split('_').filter(|w| !w.is_empty() && !w.ends_with("Obj")).filter(|w| !short(w)).collect();
     let mut out = String::new();
     for c in words.join(" ").chars() {
@@ -324,7 +324,7 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         let v = &doc.view;
         assert_eq!(v.pointer("/Weapons/01/Item").unwrap(), "Master Sword");
-        assert_eq!(v.pointer("/Weapons/01/Fused with").unwrap(), "Item_Enemy_999");
+        assert_eq!(v.pointer("/Weapons/01/Fused with").unwrap(), "Item Enemy 999");
         assert_eq!(v.pointer("/Weapons/01/Bonus").unwrap(), tx("No bonus"));
         assert!(v.pointer("/Weapons/02").is_none(), "an empty slot has no row");
         doc.set("/Weapons/01/Durability", 99.into()).unwrap();

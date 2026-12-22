@@ -24,6 +24,30 @@ pub fn square<R>(ui: &mut Ui, add: impl FnOnce(&mut Ui) -> R) -> R {
     r
 }
 
+/// A number box that is dragged or typed into, drawn dark like the other number boxes
+/// (on its own it is filled like a button).
+pub fn drag(ui: &mut Ui, w: egui::DragValue<'_>) -> Response {
+    boxed(ui, |ui| ui.add(w))
+}
+
+/// [`drag`] at a fixed size.
+pub fn drag_sized(ui: &mut Ui, size: impl Into<egui::Vec2>, w: egui::DragValue<'_>) -> Response {
+    boxed(ui, |ui| ui.add_sized(size, w))
+}
+
+fn boxed<R>(ui: &mut Ui, add: impl FnOnce(&mut Ui) -> R) -> R {
+    let old = ui.visuals().widgets.clone();
+    let fill = ui.visuals().extreme_bg_color;
+    let w = &mut ui.visuals_mut().widgets;
+    for v in [&mut w.inactive, &mut w.hovered, &mut w.active] {
+        v.weak_bg_fill = fill;
+        v.bg_fill = fill;
+    }
+    let r = add(ui);
+    ui.visuals_mut().widgets = old;
+    r
+}
+
 /// A tick box with a label (see [`square`]).
 pub fn checkbox(ui: &mut Ui, on: &mut bool, text: impl Into<WidgetText>) -> Response {
     square(ui, |ui| ui.checkbox(on, text))
