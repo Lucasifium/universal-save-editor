@@ -565,11 +565,16 @@ fn fixtures(ctx: &egui::Context) -> Vec<Fixture> {
             }
         }
     }
-    // The panels a plain screen adds show only for a save that holds what they edit.
-    let d = decode_with(&game_ui::dont_starve::tests::sample(), &Options::for_path(std::path::Path::new("survival_1")));
-    if let Content::Tree(t) = &d.content {
-        if let Some(game) = game_ui::detect(&t.kind_name, &t.view) {
-            out.push(Fixture { game, name: "Don't Starve (world)".into(), source: "sample", doc: Some(d), root: Value::Null });
+    // Panels that show only for a save that holds what they edit.
+    for (raw, file, name) in [
+        (game_ui::dont_starve::tests::sample(), "survival_1", "Don't Starve (world)"),
+        (crate::fmt::oni::tests::sample(), "Test Colony.sav", "Oxygen Not Included (made-up colony)"),
+    ] {
+        let d = decode_with(&raw, &Options::for_path(std::path::Path::new(file)));
+        if let Content::Tree(t) = &d.content {
+            if let Some(game) = game_ui::detect(&t.kind_name, &t.view) {
+                out.push(Fixture { game, name: name.into(), source: "sample", doc: Some(d), root: Value::Null });
+            }
         }
     }
     out

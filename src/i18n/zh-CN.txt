@@ -889,6 +889,158 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}：已用 {1}/{2} 点
 
+# src/game_ui/oni.rs
+
+Active (% of that time)
+= 活跃（占该时间的 %）
+
+Active and dormant time (cycles)
+= 活跃与休眠总时间（周期）
+
+Add a bad trait
+= 添加负面特质
+
+Add a good trait
+= 添加正面特质
+
+Art
+= 艺术
+
+Basekeeping
+= 基地维护
+
+Battery charge
+= 电池电量
+
+Best geysers
+= 最佳喷泉
+
+Best output
+= 最佳产量
+
+Born with {0}
+= 与生俱来：{0}
+
+Calories
+= 卡路里
+
+Decorating
+= 装饰
+
+Digging
+= 挖掘
+
+Doctoring
+= 医疗
+
+Duplicants, geysers, the map of every asteroid and rocket interior, world settings and rocket names can be changed. The rest of the colony is kept as it is.
+= 可以更改复制人、喷泉、每个小行星和火箭内部的地图、世界设置以及火箭名称。殖民地的其余部分保持原样。
+
+Erupting (% of that time)
+= 喷发中（占该时间的 %）
+
+Every duplicant is healthy, fed and rested, with no stress or radiation.
+= 所有复制人都健康、吃饱、休息充足，没有压力和辐射。
+
+Every geyser, vent and volcano gives as much as its kind ever can, and stays active as long as it can.
+= 每个喷泉、喷口和火山都达到同类的最高产量，并尽可能长时间保持活跃。
+
+Every skill raises the morale a duplicant needs. Experience goes up with them when there aren't enough skill points.
+= 每个技能都会提高复制人所需的士气。技能点不足时，经验会随之增加。
+
+Gear oil
+= 齿轮油
+
+Geysers
+= 喷泉
+
+Hauling
+= 搬运
+
+Immunity
+= 免疫力
+
+Interests
+= 兴趣
+
+Learn every skill
+= 学会所有技能
+
+Look after everyone
+= 照顾所有人
+
+One of this duplicant's traits rules it out.
+= 该复制人的某个特质与此冲突。
+
+Operating
+= 操作
+
+Output (kg per cycle)
+= 产量（千克/周期）
+
+Overjoyed response
+= 狂喜反应
+
+Radiation dose
+= 辐射剂量
+
+Raise every attribute to {0}
+= 将所有属性提升到 {0}
+
+Ranching
+= 畜牧
+
+Researching
+= 研究
+
+Rocketry
+= 火箭技术
+
+Stress (%)
+= 压力（%）
+
+Stress reaction
+= 压力反应
+
+Suit Wearing
+= 穿戴防护服
+
+Suits
+= 防护服
+
+Supplying
+= 补给
+
+Technicals
+= 技术
+
+The limits are what the game can roll for that kind of geyser. The average is over a whole active time.
+= 范围是游戏能为该类喷泉随机出的数值。平均值按整个活跃期计算。
+
+This duplicant was born with it.
+= 该复制人天生就会。
+
+Tidying
+= 整理
+
+Time between eruptions (seconds)
+= 喷发间隔（秒）
+
+Toggle
+= 开关
+
+Traits that rule each other out, or an interest this duplicant has, aren't offered.
+= 相互冲突或与该复制人兴趣冲突的特质不会列出。
+
+{0} skill points earned, {1} used.
+= 已获得 {0} 个技能点，已使用 {1} 个。
+
+{0} to {1}
+= {0} 到 {1}
+
+{0}: {1} kg per cycle
+= {0}：每周期 {1} 千克
+
 # src/game_ui/dont_starve.rs
 
 Uses left: {0}
@@ -7022,8 +7174,8 @@ Attractor
 Attribute
 = 属性
 
-Attribute levels top out at 20 without mods. Everything else about a duplicant is in the Values tab.
-= 无模组时属性等级上限为 20。复制人的其他内容在“数值”标签页中。
+Attribute levels top out at 20 without mods.
+= 无模组时属性等级上限为 20。
 
 Attribute points
 = 属性点
@@ -12759,9 +12911,6 @@ Skills and personality go from 0 to 1000; every 100 is one point on the game's b
 
 Skills go from 0 to 6; ADR is the six hazardous-goods classes as bits (63 = all). Experience sets the driver level; the game works it out on load.
 = 技能范围为0到6；ADR是六类危险品，以位表示（63＝全部）。经验决定司机等级；游戏在加载时自行计算。
-
-Skills learned
-= 已学技能
 
 Skills learned: {0} of 21
 = 已学技能：{0}/21
@@ -31762,9 +31911,6 @@ Colonists' skills and passions, research and every silver stack can be changed. 
 
 Decrypted for you; the save's MD5 is worked out again and it is encrypted again on save. Edit values with Value search.
 = 已为你解密；保存时会重新计算存档的 MD5 并再次加密。请用“数值搜索”编辑数值。
-
-Duplicants, the map of every asteroid and rocket interior, world settings and rocket names can be changed; the rest of the colony is kept as it is.
-= 可以更改复制人、每个小行星和火箭内部的地图、世界设置以及火箭名称；殖民地的其余部分保持原样。
 
 Each facility's material stocks and the likes counter; the data's MD5 is written again on save.
 = 每个设施的材料库存和点赞计数；保存时会重新写入数据的 MD5。

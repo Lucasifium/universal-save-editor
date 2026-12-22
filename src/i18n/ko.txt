@@ -889,6 +889,158 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: {2}포인트 중 {1} 사용
 
+# src/game_ui/oni.rs
+
+Active (% of that time)
+= 활동(해당 시간의 %)
+
+Active and dormant time (cycles)
+= 활동 및 휴면 시간(주기)
+
+Add a bad trait
+= 나쁜 특성 추가
+
+Add a good trait
+= 좋은 특성 추가
+
+Art
+= 예술
+
+Basekeeping
+= 기지 관리
+
+Battery charge
+= 배터리 충전량
+
+Best geysers
+= 최고의 간헐천
+
+Best output
+= 최대 분출량
+
+Born with {0}
+= 타고남: {0}
+
+Calories
+= 칼로리
+
+Decorating
+= 장식
+
+Digging
+= 굴착
+
+Doctoring
+= 의료
+
+Duplicants, geysers, the map of every asteroid and rocket interior, world settings and rocket names can be changed. The rest of the colony is kept as it is.
+= 듀플리컨트, 간헐천, 모든 소행성과 로켓 내부의 지도, 월드 설정, 로켓 이름을 변경할 수 있습니다. 콜로니의 나머지는 그대로 유지됩니다.
+
+Erupting (% of that time)
+= 분출 중(해당 시간의 %)
+
+Every duplicant is healthy, fed and rested, with no stress or radiation.
+= 모든 듀플리컨트가 건강하고 배부르고 충분히 쉰 상태가 되며, 스트레스와 방사선이 없어집니다.
+
+Every geyser, vent and volcano gives as much as its kind ever can, and stays active as long as it can.
+= 모든 간헐천, 분출구, 화산이 해당 종류에서 가능한 최대량을 내고 최대한 오래 활동합니다.
+
+Every skill raises the morale a duplicant needs. Experience goes up with them when there aren't enough skill points.
+= 스킬을 배울 때마다 듀플리컨트에게 필요한 사기가 올라갑니다. 스킬 포인트가 부족하면 경험치도 함께 올라갑니다.
+
+Gear oil
+= 기어 오일
+
+Geysers
+= 간헐천
+
+Hauling
+= 운반
+
+Immunity
+= 면역력
+
+Interests
+= 관심사
+
+Learn every skill
+= 모든 스킬 배우기
+
+Look after everyone
+= 모두 돌보기
+
+One of this duplicant's traits rules it out.
+= 이 듀플리컨트의 특성 때문에 선택할 수 없습니다.
+
+Operating
+= 조작
+
+Output (kg per cycle)
+= 분출량(주기당 kg)
+
+Overjoyed response
+= 기쁨 반응
+
+Radiation dose
+= 방사선 피폭량
+
+Raise every attribute to {0}
+= 모든 능력치를 {0}(으)로 올리기
+
+Ranching
+= 목축
+
+Researching
+= 연구
+
+Rocketry
+= 로켓 공학
+
+Stress (%)
+= 스트레스(%)
+
+Stress reaction
+= 스트레스 반응
+
+Suit Wearing
+= 슈트 착용
+
+Suits
+= 슈트
+
+Supplying
+= 보급
+
+Technicals
+= 기술
+
+The limits are what the game can roll for that kind of geyser. The average is over a whole active time.
+= 범위는 해당 종류의 간헐천에서 게임이 정할 수 있는 값입니다. 평균은 활동 시간 전체 기준입니다.
+
+This duplicant was born with it.
+= 이 듀플리컨트가 타고난 스킬입니다.
+
+Tidying
+= 정리
+
+Time between eruptions (seconds)
+= 분출 간격(초)
+
+Toggle
+= 전환
+
+Traits that rule each other out, or an interest this duplicant has, aren't offered.
+= 서로 양립할 수 없거나 이 듀플리컨트의 관심사와 맞지 않는 특성은 표시되지 않습니다.
+
+{0} skill points earned, {1} used.
+= 스킬 포인트 {0} 획득, {1} 사용.
+
+{0} to {1}
+= {0}~{1}
+
+{0}: {1} kg per cycle
+= {0}: 주기당 {1} kg
+
 # src/game_ui/dont_starve.rs
 
 Uses left: {0}
@@ -7022,8 +7174,8 @@ Attractor
 Attribute
 = 능력치
 
-Attribute levels top out at 20 without mods. Everything else about a duplicant is in the Values tab.
-= 능력치 레벨은 모드 없이는 최대 20입니다. 듀플리컨트의 나머지 항목은 값 탭에 있습니다.
+Attribute levels top out at 20 without mods.
+= 능력치 레벨은 모드 없이는 최대 20입니다.
 
 Attribute points
 = 능력치 포인트
@@ -12774,9 +12926,6 @@ Skill trees
 
 Skills go from 0 to 6; ADR is the six hazardous-goods classes as bits (63 = all). Experience sets the driver level; the game works it out on load.
 = 스킬은 0에서 6까지이며, ADR은 위험물 6개 등급을 비트로 나타낸 값입니다(63 = 전부). 경험치가 운전자 레벨을 결정하며, 게임이 불러올 때 계산합니다.
-
-Skills learned
-= 습득한 스킬
 
 Skills learned: {0} of 21
 = 습득한 스킬: 21개 중 {0}개
@@ -31764,9 +31913,6 @@ Colonists' skills and passions, research and every silver stack can be changed. 
 
 Decrypted for you; the save's MD5 is worked out again and it is encrypted again on save. Edit values with Value search.
 = 자동으로 복호화되며, 세이브의 MD5가 다시 계산되고 저장할 때 다시 암호화됩니다. 값은 값 검색으로 편집하세요.
-
-Duplicants, the map of every asteroid and rocket interior, world settings and rocket names can be changed; the rest of the colony is kept as it is.
-= 듀플리컨트, 모든 소행성과 로켓 내부의 지도, 월드 설정, 로켓 이름을 변경할 수 있으며, 나머지 콜로니는 그대로 유지됩니다.
 
 Each facility's material stocks and the likes counter; the data's MD5 is written again on save.
 = 각 시설의 재료 비축량과 좋아요 카운터입니다. 데이터의 MD5는 저장할 때 다시 기록됩니다.

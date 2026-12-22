@@ -201,7 +201,7 @@ pub mod pdx;
 pub mod pdxbin;
 pub mod pdx_player;
 mod rimworld;
-mod oni;
+pub(crate) mod oni;
 pub mod oni_map;
 pub mod owlcat;
 pub(crate) mod ree;

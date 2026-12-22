@@ -889,6 +889,158 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: {1} punti usati su {2}
 
+# src/game_ui/oni.rs
+
+Active (% of that time)
+= Attivo (% di quel tempo)
+
+Active and dormant time (cycles)
+= Tempo attivo e dormiente (cicli)
+
+Add a bad trait
+= Aggiungi un tratto negativo
+
+Add a good trait
+= Aggiungi un tratto positivo
+
+Art
+= Arte
+
+Basekeeping
+= Manutenzione della base
+
+Battery charge
+= Carica della batteria
+
+Best geysers
+= Geyser migliori
+
+Best output
+= Resa migliore
+
+Born with {0}
+= Dalla nascita: {0}
+
+Calories
+= Calorie
+
+Decorating
+= Decorazione
+
+Digging
+= Scavo
+
+Doctoring
+= Cure mediche
+
+Duplicants, geysers, the map of every asteroid and rocket interior, world settings and rocket names can be changed. The rest of the colony is kept as it is.
+= Si possono modificare i duplicanti, i geyser, la mappa di ogni asteroide e interno di razzo, le impostazioni del mondo e i nomi dei razzi. Il resto della colonia rimane com'è.
+
+Erupting (% of that time)
+= In eruzione (% di quel tempo)
+
+Every duplicant is healthy, fed and rested, with no stress or radiation.
+= Tutti i duplicanti sono sani, sazi e riposati, senza stress né radiazioni.
+
+Every geyser, vent and volcano gives as much as its kind ever can, and stays active as long as it can.
+= Ogni geyser, sfiato e vulcano rende il massimo possibile per il suo tipo e resta attivo il più a lungo possibile.
+
+Every skill raises the morale a duplicant needs. Experience goes up with them when there aren't enough skill points.
+= Ogni abilità aumenta il morale di cui un duplicante ha bisogno. Se i punti abilità non bastano, sale anche l'esperienza.
+
+Gear oil
+= Olio per ingranaggi
+
+Geysers
+= Geyser
+
+Hauling
+= Trasporto
+
+Immunity
+= Immunità
+
+Interests
+= Interessi
+
+Learn every skill
+= Impara tutte le abilità
+
+Look after everyone
+= Prenditi cura di tutti
+
+One of this duplicant's traits rules it out.
+= Uno dei tratti di questo duplicante lo esclude.
+
+Operating
+= Uso dei macchinari
+
+Output (kg per cycle)
+= Resa (kg per ciclo)
+
+Overjoyed response
+= Reazione di gioia
+
+Radiation dose
+= Dose di radiazioni
+
+Raise every attribute to {0}
+= Porta tutti gli attributi a {0}
+
+Ranching
+= Allevamento
+
+Researching
+= Ricerca
+
+Rocketry
+= Missilistica
+
+Stress (%)
+= Stress (%)
+
+Stress reaction
+= Reazione allo stress
+
+Suit Wearing
+= Uso delle tute
+
+Suits
+= Tute
+
+Supplying
+= Rifornimento
+
+Technicals
+= Tecnica
+
+The limits are what the game can roll for that kind of geyser. The average is over a whole active time.
+= I limiti sono quelli che il gioco può assegnare a quel tipo di geyser. La media è su tutto un periodo attivo.
+
+This duplicant was born with it.
+= Questo duplicante ce l'ha dalla nascita.
+
+Tidying
+= Pulizia
+
+Time between eruptions (seconds)
+= Tempo tra le eruzioni (secondi)
+
+Toggle
+= Azionamento
+
+Traits that rule each other out, or an interest this duplicant has, aren't offered.
+= I tratti incompatibili tra loro o con un interesse di questo duplicante non vengono proposti.
+
+{0} skill points earned, {1} used.
+= {0} punti abilità ottenuti, {1} usati.
+
+{0} to {1}
+= da {0} a {1}
+
+{0}: {1} kg per cycle
+= {0}: {1} kg per ciclo
+
 # src/game_ui/dont_starve.rs
 
 Uses left: {0}
@@ -7022,8 +7174,8 @@ Attractor
 Attribute
 = Attributo
 
-Attribute levels top out at 20 without mods. Everything else about a duplicant is in the Values tab.
-= I livelli degli attributi arrivano al massimo a 20 senza mod. Tutto il resto di un duplicante è nella scheda Valori.
+Attribute levels top out at 20 without mods.
+= I livelli degli attributi arrivano al massimo a 20 senza mod.
 
 Attribute points
 = Punti attributo
@@ -12774,9 +12926,6 @@ Skill trees
 
 Skills go from 0 to 6; ADR is the six hazardous-goods classes as bits (63 = all). Experience sets the driver level; the game works it out on load.
 = Le abilità vanno da 0 a 6; ADR indica le sei classi di merci pericolose come bit (63 = tutte). L'esperienza determina il livello del conducente; il gioco lo calcola al caricamento.
-
-Skills learned
-= Abilità apprese
 
 Skills learned: {0} of 21
 = Abilità apprese: {0} su 21
@@ -31764,9 +31913,6 @@ Colonists' skills and passions, research and every silver stack can be changed. 
 
 Decrypted for you; the save's MD5 is worked out again and it is encrypted again on save. Edit values with Value search.
 = Decifrato per te; l'MD5 del salvataggio viene ricalcolato e il salvataggio viene cifrato di nuovo al salvataggio. Modifica i valori con Ricerca valori.
-
-Duplicants, the map of every asteroid and rocket interior, world settings and rocket names can be changed; the rest of the colony is kept as it is.
-= Duplicants, la mappa di ogni asteroide e interno di razzo, le impostazioni del mondo e i nomi dei razzi possono essere modificati; il resto della colonia viene mantenuto così com'è.
 
 Each facility's material stocks and the likes counter; the data's MD5 is written again on save.
 = Le scorte di materiali di ogni struttura e il contatore dei like; l'MD5 dei dati viene riscritto al salvataggio.

@@ -889,6 +889,158 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: {2} puandan {1} kullanıldı
 
+# src/game_ui/oni.rs
+
+Active (% of that time)
+= Etkin (bu sürenin %'si)
+
+Active and dormant time (cycles)
+= Etkin ve uyku süresi (döngü)
+
+Add a bad trait
+= Kötü özellik ekle
+
+Add a good trait
+= İyi özellik ekle
+
+Art
+= Sanat
+
+Basekeeping
+= Üs bakımı
+
+Battery charge
+= Pil şarjı
+
+Best geysers
+= En iyi gayzerler
+
+Best output
+= En iyi verim
+
+Born with {0}
+= Doğuştan: {0}
+
+Calories
+= Kalori
+
+Decorating
+= Dekorasyon
+
+Digging
+= Kazı
+
+Doctoring
+= Doktorluk
+
+Duplicants, geysers, the map of every asteroid and rocket interior, world settings and rocket names can be changed. The rest of the colony is kept as it is.
+= Duplicant'lar, gayzerler, her asteroidin ve roket iç mekânının haritası, dünya ayarları ve roket adları değiştirilebilir. Koloninin geri kalanı olduğu gibi kalır.
+
+Erupting (% of that time)
+= Püskürme (bu sürenin %'si)
+
+Every duplicant is healthy, fed and rested, with no stress or radiation.
+= Tüm duplicant'lar sağlıklı, tok ve dinlenmiş olur; stres ve radyasyon kalmaz.
+
+Every geyser, vent and volcano gives as much as its kind ever can, and stays active as long as it can.
+= Her gayzer, baca ve yanardağ türünün verebileceği en fazla miktarı verir ve olabildiğince uzun süre etkin kalır.
+
+Every skill raises the morale a duplicant needs. Experience goes up with them when there aren't enough skill points.
+= Her yetenek, bir duplicant'ın ihtiyaç duyduğu morali artırır. Yetenek puanı yetmezse deneyim de birlikte yükselir.
+
+Gear oil
+= Dişli yağı
+
+Geysers
+= Gayzerler
+
+Hauling
+= Taşıma
+
+Immunity
+= Bağışıklık
+
+Interests
+= İlgi alanları
+
+Learn every skill
+= Tüm yetenekleri öğren
+
+Look after everyone
+= Herkesle ilgilen
+
+One of this duplicant's traits rules it out.
+= Bu duplicant'ın özelliklerinden biri buna engel.
+
+Operating
+= Makine kullanımı
+
+Output (kg per cycle)
+= Verim (döngü başına kg)
+
+Overjoyed response
+= Sevinç tepkisi
+
+Radiation dose
+= Radyasyon dozu
+
+Raise every attribute to {0}
+= Tüm nitelikleri {0} yap
+
+Ranching
+= Hayvancılık
+
+Researching
+= Araştırma
+
+Rocketry
+= Roketçilik
+
+Stress (%)
+= Stres (%)
+
+Stress reaction
+= Stres tepkisi
+
+Suit Wearing
+= Giysi kullanımı
+
+Suits
+= Giysiler
+
+Supplying
+= İkmal
+
+Technicals
+= Teknik işler
+
+The limits are what the game can roll for that kind of geyser. The average is over a whole active time.
+= Sınırlar, oyunun o tür gayzer için belirleyebileceği değerlerdir. Ortalama, tüm etkin süreye aittir.
+
+This duplicant was born with it.
+= Bu duplicant bununla doğdu.
+
+Tidying
+= Temizlik
+
+Time between eruptions (seconds)
+= Püskürmeler arası süre (saniye)
+
+Toggle
+= Anahtarlama
+
+Traits that rule each other out, or an interest this duplicant has, aren't offered.
+= Birbiriyle ya da bu duplicant'ın bir ilgi alanıyla çelişen özellikler sunulmaz.
+
+{0} skill points earned, {1} used.
+= {0} yetenek puanı kazanıldı, {1} kullanıldı.
+
+{0} to {1}
+= {0} ile {1} arası
+
+{0}: {1} kg per cycle
+= {0}: döngü başına {1} kg
+
 # src/game_ui/dont_starve.rs
 
 Uses left: {0}
@@ -7022,8 +7174,8 @@ Attractor
 Attribute
 = Özellik
 
-Attribute levels top out at 20 without mods. Everything else about a duplicant is in the Values tab.
-= Özellik seviyeleri modsuz 20'de sınırlanır. Bir duplikantla ilgili geri kalan her şey Değerler sekmesindedir.
+Attribute levels top out at 20 without mods.
+= Özellik seviyeleri modsuz 20'de sınırlanır.
 
 Attribute points
 = Özellik puanları
@@ -12774,9 +12926,6 @@ Skill trees
 
 Skills go from 0 to 6; ADR is the six hazardous-goods classes as bits (63 = all). Experience sets the driver level; the game works it out on load.
 = Yetenekler 0 ile 6 arasındadır; ADR, altı tehlikeli madde sınıfının bit olarak gösterimidir (63 = hepsi). Deneyim sürücü seviyesini belirler; oyun bunu yüklenirken hesaplar.
-
-Skills learned
-= Öğrenilen yetenekler
 
 Skills learned: {0} of 21
 = Öğrenilen yetenekler: 21 üzerinden {0}
@@ -31761,9 +31910,6 @@ Colonists' skills and passions, research and every silver stack can be changed. 
 
 Decrypted for you; the save's MD5 is worked out again and it is encrypted again on save. Edit values with Value search.
 = Sizin için şifresi çözüldü; kaydın MD5'i yeniden hesaplanır ve kaydederken yeniden şifrelenir. Değerleri Değer arama ile düzenleyin.
-
-Duplicants, the map of every asteroid and rocket interior, world settings and rocket names can be changed; the rest of the colony is kept as it is.
-= Duplicant'lar, her asteroidin ve roket iç mekânının haritası, dünya ayarları ve roket adları değiştirilebilir; kolonin geri kalanı olduğu gibi korunur.
 
 Each facility's material stocks and the likes counter; the data's MD5 is written again on save.
 = Her tesisin malzeme stokları ve beğeni sayacı; verinin MD5'i kaydederken yeniden yazılır.

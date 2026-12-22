@@ -889,6 +889,158 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: использовано {1} из {2} очков
 
+# src/game_ui/oni.rs
+
+Active (% of that time)
+= Активен (% этого времени)
+
+Active and dormant time (cycles)
+= Время активности и покоя (циклы)
+
+Add a bad trait
+= Добавить плохую черту
+
+Add a good trait
+= Добавить хорошую черту
+
+Art
+= Искусство
+
+Basekeeping
+= Уход за базой
+
+Battery charge
+= Заряд батареи
+
+Best geysers
+= Лучшие гейзеры
+
+Best output
+= Лучшая отдача
+
+Born with {0}
+= С рождения: {0}
+
+Calories
+= Калории
+
+Decorating
+= Оформление
+
+Digging
+= Копание
+
+Doctoring
+= Врачевание
+
+Duplicants, geysers, the map of every asteroid and rocket interior, world settings and rocket names can be changed. The rest of the colony is kept as it is.
+= Можно изменить дубликантов, гейзеры, карту каждого астероида и отсека ракет, настройки мира и названия ракет. Остальная часть колонии не меняется.
+
+Erupting (% of that time)
+= Извержение (% этого времени)
+
+Every duplicant is healthy, fed and rested, with no stress or radiation.
+= Все дубликанты здоровы, сыты и отдохнули, без стресса и радиации.
+
+Every geyser, vent and volcano gives as much as its kind ever can, and stays active as long as it can.
+= Каждый гейзер, выход газа и вулкан даёт максимум для своего вида и остаётся активным как можно дольше.
+
+Every skill raises the morale a duplicant needs. Experience goes up with them when there aren't enough skill points.
+= Каждый навык повышает нужный дубликанту уровень морали. Если очков навыков не хватает, растёт и опыт.
+
+Gear oil
+= Трансмиссионное масло
+
+Geysers
+= Гейзеры
+
+Hauling
+= Переноска
+
+Immunity
+= Иммунитет
+
+Interests
+= Интересы
+
+Learn every skill
+= Изучить все навыки
+
+Look after everyone
+= Позаботиться обо всех
+
+One of this duplicant's traits rules it out.
+= Этому мешает одна из черт дубликанта.
+
+Operating
+= Управление машинами
+
+Output (kg per cycle)
+= Отдача (кг за цикл)
+
+Overjoyed response
+= Реакция на радость
+
+Radiation dose
+= Доза радиации
+
+Raise every attribute to {0}
+= Поднять все атрибуты до {0}
+
+Ranching
+= Скотоводство
+
+Researching
+= Исследования
+
+Rocketry
+= Ракетное дело
+
+Stress (%)
+= Стресс (%)
+
+Stress reaction
+= Реакция на стресс
+
+Suit Wearing
+= Ношение костюмов
+
+Suits
+= Костюмы
+
+Supplying
+= Снабжение
+
+Technicals
+= Техника
+
+The limits are what the game can roll for that kind of geyser. The average is over a whole active time.
+= Пределы: то, что игра может назначить гейзеру этого вида. Среднее считается за всё время активности.
+
+This duplicant was born with it.
+= Дубликант владеет этим с рождения.
+
+Tidying
+= Уборка
+
+Time between eruptions (seconds)
+= Время между извержениями (секунды)
+
+Toggle
+= Переключение
+
+Traits that rule each other out, or an interest this duplicant has, aren't offered.
+= Черты, несовместимые друг с другом или с интересом дубликанта, не предлагаются.
+
+{0} skill points earned, {1} used.
+= Очков навыков получено: {0}, потрачено: {1}.
+
+{0} to {1}
+= от {0} до {1}
+
+{0}: {1} kg per cycle
+= {0}: {1} кг за цикл
+
 # src/game_ui/dont_starve.rs
 
 Uses left: {0}
@@ -7022,8 +7174,8 @@ Attractor
 Attribute
 = Атрибут
 
-Attribute levels top out at 20 without mods. Everything else about a duplicant is in the Values tab.
-= Уровни атрибутов без модов ограничены 20. Всё остальное о дубликанте находится на вкладке «Значения».
+Attribute levels top out at 20 without mods.
+= Уровни атрибутов без модов ограничены 20.
 
 Attribute points
 = Очки атрибутов
@@ -12774,9 +12926,6 @@ Skill trees
 
 Skills go from 0 to 6; ADR is the six hazardous-goods classes as bits (63 = all). Experience sets the driver level; the game works it out on load.
 = Навыки — от 0 до 6; ADR — это шесть классов опасных грузов в виде битов (63 = все). Опыт задаёт уровень водителя; игра вычисляет его при загрузке.
-
-Skills learned
-= Изученные навыки
 
 Skills learned: {0} of 21
 = Изучено навыков: {0} из 21
@@ -31761,9 +31910,6 @@ Colonists' skills and passions, research and every silver stack can be changed. 
 
 Decrypted for you; the save's MD5 is worked out again and it is encrypted again on save. Edit values with Value search.
 = Расшифровано для вас; MD5 сохранения вычисляется заново, а при сохранении оно снова шифруется. Редактируйте значения через поиск значений.
-
-Duplicants, the map of every asteroid and rocket interior, world settings and rocket names can be changed; the rest of the colony is kept as it is.
-= Можно изменить дубликантов, карту каждого астероида и внутренностей ракет, настройки мира и названия ракет; остальная часть колонии остаётся как есть.
 
 Each facility's material stocks and the likes counter; the data's MD5 is written again on save.
 = Запасы материалов каждого объекта и счётчик лайков; MD5 данных записывается заново при сохранении.

@@ -889,6 +889,158 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: {2}ポイント中{1}使用
 
+# src/game_ui/oni.rs
+
+Active (% of that time)
+= 活動期（その時間の％）
+
+Active and dormant time (cycles)
+= 活動期と休眠期の合計（サイクル）
+
+Add a bad trait
+= 悪い特性を追加
+
+Add a good trait
+= 良い特性を追加
+
+Art
+= 芸術
+
+Basekeeping
+= 基地の維持
+
+Battery charge
+= バッテリー残量
+
+Best geysers
+= 間欠泉を最高に
+
+Best output
+= 最大の噴出量
+
+Born with {0}
+= 生まれつき：{0}
+
+Calories
+= カロリー
+
+Decorating
+= 装飾
+
+Digging
+= 採掘
+
+Doctoring
+= 医療
+
+Duplicants, geysers, the map of every asteroid and rocket interior, world settings and rocket names can be changed. The rest of the colony is kept as it is.
+= デュプリカント、間欠泉、すべての小惑星とロケット内部のマップ、ワールド設定、ロケット名を変更できます。コロニーのほかの部分はそのまま残ります。
+
+Erupting (% of that time)
+= 噴出中（その時間の％）
+
+Every duplicant is healthy, fed and rested, with no stress or radiation.
+= 全員が健康で満腹、休息も十分になり、ストレスと放射線がなくなります。
+
+Every geyser, vent and volcano gives as much as its kind ever can, and stays active as long as it can.
+= すべての間欠泉、噴出孔、火山が、その種類で可能な最大量を噴出し、できるだけ長く活動します。
+
+Every skill raises the morale a duplicant needs. Experience goes up with them when there aren't enough skill points.
+= スキルを覚えるほど、必要な士気が上がります。スキルポイントが足りないときは、経験値も一緒に上がります。
+
+Gear oil
+= ギアオイル
+
+Geysers
+= 間欠泉
+
+Hauling
+= 運搬
+
+Immunity
+= 免疫力
+
+Interests
+= 興味
+
+Learn every skill
+= すべてのスキルを習得
+
+Look after everyone
+= 全員の世話をする
+
+One of this duplicant's traits rules it out.
+= このデュプリカントの特性のため選べません。
+
+Operating
+= 操作
+
+Output (kg per cycle)
+= 噴出量（kg／サイクル）
+
+Overjoyed response
+= 大喜び時の反応
+
+Radiation dose
+= 被曝量
+
+Raise every attribute to {0}
+= すべての属性を{0}に上げる
+
+Ranching
+= 牧畜
+
+Researching
+= 研究
+
+Rocketry
+= ロケット工学
+
+Stress (%)
+= ストレス（％）
+
+Stress reaction
+= ストレス時の反応
+
+Suit Wearing
+= スーツ着用
+
+Suits
+= スーツ
+
+Supplying
+= 補給
+
+Technicals
+= 技術
+
+The limits are what the game can roll for that kind of geyser. The average is over a whole active time.
+= 範囲は、その種類の間欠泉でゲームが決められる値です。平均は活動期全体のものです。
+
+This duplicant was born with it.
+= このデュプリカントが生まれつき持っているものです。
+
+Tidying
+= 片付け
+
+Time between eruptions (seconds)
+= 噴出の間隔（秒）
+
+Toggle
+= 切り替え
+
+Traits that rule each other out, or an interest this duplicant has, aren't offered.
+= 互いに両立しない特性や、このデュプリカントの興味と両立しない特性は表示されません。
+
+{0} skill points earned, {1} used.
+= スキルポイント：獲得{0}、使用{1}。
+
+{0} to {1}
+= {0}～{1}
+
+{0}: {1} kg per cycle
+= {0}：{1} kg／サイクル
+
 # src/game_ui/dont_starve.rs
 
 Uses left: {0}
@@ -7022,8 +7174,8 @@ Attractor
 Attribute
 = 属性
 
-Attribute levels top out at 20 without mods. Everything else about a duplicant is in the Values tab.
-= 属性レベルはMODなしでは20が上限です。複製人間のその他の項目は「値」タブにあります。
+Attribute levels top out at 20 without mods.
+= 属性レベルはMODなしでは20が上限です。
 
 Attribute points
 = 属性ポイント
@@ -12757,9 +12909,6 @@ Skills and personality go from 0 to 1000; every 100 is one point on the game's b
 
 Skills go from 0 to 6; ADR is the six hazardous-goods classes as bits (63 = all). Experience sets the driver level; the game works it out on load.
 = スキルは0～6です。ADRは6種類の危険物クラスをビットで表します（63＝すべて）。経験値でドライバーレベルが決まり、ゲームがロード時に計算します。
-
-Skills learned
-= 習得済みスキル
 
 Skills learned: {0} of 21
 = 習得済みスキル：{0}/21
@@ -31756,9 +31905,6 @@ Colonists' skills and passions, research and every silver stack can be changed. 
 
 Decrypted for you; the save's MD5 is worked out again and it is encrypted again on save. Edit values with Value search.
 = 復号済みです。セーブの MD5 は再計算され、保存時に再び暗号化されます。値は「値の検索」で編集してください。
-
-Duplicants, the map of every asteroid and rocket interior, world settings and rocket names can be changed; the rest of the colony is kept as it is.
-= 複製人間、すべての小惑星とロケット内部のマップ、ワールド設定、ロケット名を変更できます。コロニーの残りはそのまま保持されます。
 
 Each facility's material stocks and the likes counter; the data's MD5 is written again on save.
 = 各施設の素材ストックといいねカウンター。データの MD5 は保存時に書き直されます。

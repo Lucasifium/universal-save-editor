@@ -52,6 +52,7 @@ mod ark;
 mod astroneer;
 mod dyson_sphere;
 mod paradox;
+mod oni;
 mod oni_map;
 mod pathfinder;
 mod planet_crafter;
@@ -1010,7 +1011,7 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::Astroneer => astroneer::show(ui, cx),
         Game::Subnautica if cx.get("/Player").is_some() => survival::subnautica(ui, cx),
         Game::Subnautica => dashboards::subnautica(ui, cx),
-        Game::OxygenNotIncluded => dashboards::oxygen_not_included(ui, cx),
+        Game::OxygenNotIncluded => oni::show(ui, cx),
         Game::GreenHell => screens2::green_hell(ui, cx),
         Game::ReSlot => screens2::re_slot(ui, cx),
         Game::Hogwarts => screens2::hogwarts(ui, cx),
