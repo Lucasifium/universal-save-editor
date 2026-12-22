@@ -1,0 +1,821 @@
+PrimalItemAmmo_AdvancedBullet	a	100	Advanced Bullet
+PrimalItemAmmo_AdvancedRifleBullet	a	100	Advanced Rifle Bullet
+PrimalItemAmmo_AdvancedSniperBullet	a	100	Advanced Sniper Bullet
+PrimalItemAmmo_AggroTranqDart	x	100	Pheromone Dart
+PrimalItemAmmo_ArrowFlame	a	100	Flame Arrow
+PrimalItemAmmo_ArrowNet	x	100	Net Projectile
+PrimalItemAmmo_ArrowNet_Hunt	x	100	Net Projectile
+PrimalItemAmmo_ArrowStone	a	100	Stone Arrow
+PrimalItemAmmo_ArrowTranq	a	100	Tranq Arrow
+PrimalItemAmmo_BallistaArrow	x	100	Spear Bolt
+PrimalItemAmmo_Boulder	x	100	Boulder
+PrimalItemAmmo_Boulder_Fire	x	100	Jar of Pitch
+PrimalItemAmmo_ChainBola	a	20	Chain Bola
+PrimalItemAmmo_CompoundBowArrow	a	100	Metal Arrow
+PrimalItemAmmo_ExplosiveArrow	x	100	Explosive Arrow
+PrimalItemAmmo_Flamethrower	x	30	Flamethrower Ammo
+PrimalItemAmmo_GrapplingHook	a	10	Grappling Hook
+PrimalItemAmmo_RefinedTranqDart	x	100	Shocking Tranquilizer Dart
+PrimalItemAmmo_Rocket	a	100	Rocket Propelled Grenade
+PrimalItemAmmo_RocketHomingMissile	x	100	Rocket Homing Missile
+PrimalItemAmmo_SimpleBullet	a	100	Simple Bullet
+PrimalItemAmmo_SimpleRifleBullet	a	100	Simple Rifle Ammo
+PrimalItemAmmo_SimpleShotgunBullet	a	100	Simple Shotgun Ammo
+PrimalItemAmmo_TracerRound	x	100	Tracer Rounds
+PrimalItemAmmo_TranqDart	a	100	Tranquilizer Dart
+PrimalItemAmmo_TranqSpearBolt	x	100	Tranq Spear Bolt
+PrimalItemAmmo_Zipline	x	100	Zip-Line Anchor
+PrimalItemC4Ammo	x	100	C4 Charge
+PrimalItemConsumableBuff_Parachute	a	20	Parachute
+PrimalItemConsumableEatable_WaterContainer	x	100	Water
+PrimalItemConsumableMiracleGro	a	100	Re-Fertilizer
+PrimalItemConsumableRespecSoup	x	100	Mindwipe Tonic
+PrimalItemConsumableSoap	a	100	Soap
+PrimalItemConsumable_BeerJar	a	20	Beer Jar
+PrimalItemConsumable_BerrySoup	x	100	Bingleberry Soup
+PrimalItemConsumable_Berry_Amarberry	x	100	Amarberry
+PrimalItemConsumable_Berry_Azulberry	x	100	Azulberry
+PrimalItemConsumable_Berry_Base	x	100	Bingleberry
+PrimalItemConsumable_Berry_Mejoberry	x	100	Mejoberry
+PrimalItemConsumable_Berry_Narcoberry	x	100	Narcoberry
+PrimalItemConsumable_Berry_Stimberry	x	100	Stimberry
+PrimalItemConsumable_Berry_Tintoberry	x	100	Tintoberry
+PrimalItemConsumable_BloodPack	x	100	Blood Pack
+PrimalItemConsumable_BugRepellant	x	100	Bug Repellant
+PrimalItemConsumable_CactusBuffSoup	x	100	Cactus Broth
+PrimalItemConsumable_CactusSap	x	100	Cactus Sap
+PrimalItemConsumable_CookedLambChop	x	30	Cooked Lamb Chop
+PrimalItemConsumable_CookedMeat	x	50	Cooked Meat
+PrimalItemConsumable_CookedMeat_Fish	x	50	Cooked Fish Meat
+PrimalItemConsumable_CookedMeat_Jerky	x	50	Cooked Meat Jerky
+PrimalItemConsumable_CookedPrimeMeat	x	30	Cooked Prime Meat
+PrimalItemConsumable_CookedPrimeMeat_Fish	x	30	Cooked Prime Fish Meat
+PrimalItemConsumable_CookedPrimeMeat_Jerky	x	30	Prime Meat Jerky
+PrimalItemConsumable_CureLow	x	100	Lesser Antidote
+PrimalItemConsumable_Egg	x	100	Dinosaur Egg
+PrimalItemConsumable_Egg_Allo	x	100	Allosaurus Egg
+PrimalItemConsumable_Egg_Allo_Gen2	x	100	R-Allosaurus Egg
+PrimalItemConsumable_Egg_Amargasaurus	x	100	Amargasaurus Egg
+PrimalItemConsumable_Egg_Ankylo	x	100	Ankylo Egg
+PrimalItemConsumable_Egg_Archa	x	100	Archaeopteryx Egg
+PrimalItemConsumable_Egg_Argent	x	100	Argentavis Egg
+PrimalItemConsumable_Egg_Arthro	x	100	Arthropluera Egg
+PrimalItemConsumable_Egg_Baryonyx	x	100	Baryonyx Egg
+PrimalItemConsumable_Egg_Basilisk	x	100	Basilisk Egg
+PrimalItemConsumable_Egg_Boa	x	100	Titanboa Egg
+PrimalItemConsumable_Egg_BogSpider	x	100	Bloodstalker Egg
+PrimalItemConsumable_Egg_Bronto	x	100	Bronto Egg
+PrimalItemConsumable_Egg_Bronto_Gen2	x	100	R-Bronto Egg
+PrimalItemConsumable_Egg_Camelsaurus	x	100	Camelsaurus Egg
+PrimalItemConsumable_Egg_Carcha	x	100	Carcharodontosaurus Egg
+PrimalItemConsumable_Egg_Carno	x	100	Carno Egg
+PrimalItemConsumable_Egg_Carno_Gen2	x	100	R-Carno Egg
+PrimalItemConsumable_Egg_Cherufe	x	100	Magmasaur Egg
+PrimalItemConsumable_Egg_Compy	x	100	Compy Egg
+PrimalItemConsumable_Egg_CrystalWyvern	x	100	Crystal Wyvern Egg
+PrimalItemConsumable_Egg_Dilo	x	100	Dilo Egg
+PrimalItemConsumable_Egg_Dilo_Gen2	x	100	R-Dilo Egg
+PrimalItemConsumable_Egg_Dimetrodon	x	100	Dimetrodon Egg
+PrimalItemConsumable_Egg_Dimorph	x	100	Dimorph Egg
+PrimalItemConsumable_Egg_Diplo	x	100	Diplo Egg
+PrimalItemConsumable_Egg_Dodo	x	100	Dodo Egg
+PrimalItemConsumable_Egg_Fjordhawk	x	100	Fjordhawk Egg
+PrimalItemConsumable_Egg_Galli	x	100	Gallimimus Egg
+PrimalItemConsumable_Egg_GiantTurtle	x	100	Megachelon Egg
+PrimalItemConsumable_Egg_Gigant	x	100	Giganotosaurus Egg
+PrimalItemConsumable_Egg_Gigant_Bionic	x	100	Giganotosaurus Egg
+PrimalItemConsumable_Egg_Gigant_Gen2	x	100	R-Giganotosaurus Egg
+PrimalItemConsumable_Egg_Hesperonis	x	100	Hesperornis Egg
+PrimalItemConsumable_Egg_Ichthyornis	x	100	Ichthyornis Egg
+PrimalItemConsumable_Egg_Iguanodon	x	100	Iguanodon Egg
+PrimalItemConsumable_Egg_Kairuku	x	100	Kairuku Egg
+PrimalItemConsumable_Egg_Kaprosuchus	x	100	Kaprosuchus Egg
+PrimalItemConsumable_Egg_Kentro	x	100	Kentro Egg
+PrimalItemConsumable_Egg_LanternBird	x	100	Featherlight Egg
+PrimalItemConsumable_Egg_LanternLizard	x	100	Glowtail Egg
+PrimalItemConsumable_Egg_Large	x	100	Dinosaur Egg
+PrimalItemConsumable_Egg_Lystro	x	100	Lystro Egg
+PrimalItemConsumable_Egg_Mantis	x	100	Mantis Egg
+PrimalItemConsumable_Egg_Medium	x	100	Dinosaur Egg
+PrimalItemConsumable_Egg_Megalania	x	100	Megalania Egg
+PrimalItemConsumable_Egg_Megalosaurus	x	100	Megalosaurus Egg
+PrimalItemConsumable_Egg_MicroRaptor	x	100	Microraptor Egg
+PrimalItemConsumable_Egg_MilkGlider_Large	x	100	Superior Maewing Egg
+PrimalItemConsumable_Egg_MilkGlider_Medium	x	100	Regular Maewing Egg
+PrimalItemConsumable_Egg_MilkGlider_Small	x	100	Simple Maewing Egg
+PrimalItemConsumable_Egg_MilkGlider_Special	x	100	Extraordinary Maewing Egg
+PrimalItemConsumable_Egg_MilkGlider_XLarge	x	100	Exceptional Maewing Egg
+PrimalItemConsumable_Egg_MilkGlider_XSmall	x	100	Basic Maewing Egg
+PrimalItemConsumable_Egg_Moschops	x	100	Moschops Egg
+PrimalItemConsumable_Egg_Moth	x	100	Moth Egg
+PrimalItemConsumable_Egg_Oviraptor	x	100	Oviraptor Egg
+PrimalItemConsumable_Egg_Owl	x	100	Snow Owl Egg
+PrimalItemConsumable_Egg_Owl_Gen2	x	100	R-Snow Owl Egg
+PrimalItemConsumable_Egg_Pachy	x	100	Pachycephalosaurus Egg
+PrimalItemConsumable_Egg_Pachyrhino	x	100	Pachyrhino Egg
+PrimalItemConsumable_Egg_Para	x	100	Parasaur Egg
+PrimalItemConsumable_Egg_Para_Bionic	x	100	Tek Parasaur Egg
+PrimalItemConsumable_Egg_Para_Gen2	x	100	R-Parasaur Egg
+PrimalItemConsumable_Egg_Pegomastax	x	100	Pegomastax Egg
+PrimalItemConsumable_Egg_Pela	x	100	Pelagornis Egg
+PrimalItemConsumable_Egg_Ptero	x	100	Pteranodon Egg
+PrimalItemConsumable_Egg_Quetz	x	100	Quetzal Egg
+PrimalItemConsumable_Egg_Quetz_Bionic	x	100	Tek Quetzal Egg
+PrimalItemConsumable_Egg_Quetz_Gen2	x	100	R-Quetzal Egg
+PrimalItemConsumable_Egg_Raptor	x	100	Raptor Egg
+PrimalItemConsumable_Egg_Raptor_Bionic	x	100	Tek Raptor Egg
+PrimalItemConsumable_Egg_Rex	x	100	Rex Egg
+PrimalItemConsumable_Egg_Rex_Bionic	x	100	Tek Rex Egg
+PrimalItemConsumable_Egg_RockDrake	x	100	Rock Drake Egg
+PrimalItemConsumable_Egg_Sarco	x	100	Sarco Egg
+PrimalItemConsumable_Egg_Scorpion	x	100	Pulminoscorpius Egg
+PrimalItemConsumable_Egg_Sinomacrops	x	100	Sinomacrops Egg
+PrimalItemConsumable_Egg_Small	x	100	Dinosaur Egg
+PrimalItemConsumable_Egg_Special	x	100	Dinosaur Egg
+PrimalItemConsumable_Egg_Spider	x	100	Araneo Egg
+PrimalItemConsumable_Egg_Spindles	x	100	Velonasaur Egg
+PrimalItemConsumable_Egg_Spindles_Gen2	x	100	R-Velonasaur Egg
+PrimalItemConsumable_Egg_SpineyLizard	x	100	Thorny Dragon Egg
+PrimalItemConsumable_Egg_Spino	x	100	Spino Egg
+PrimalItemConsumable_Egg_Stego	x	100	Stego Egg
+PrimalItemConsumable_Egg_Stego_Bionic	x	100	Tek Stego Egg
+PrimalItemConsumable_Egg_Tapejara	x	100	Tapejara Egg
+PrimalItemConsumable_Egg_Terrorbird	x	100	Terror Bird Egg
+PrimalItemConsumable_Egg_Therizino	x	100	Therizino Egg
+PrimalItemConsumable_Egg_Trike	x	100	Trike Egg
+PrimalItemConsumable_Egg_Trike_Bionic	x	100	Tek Trike Egg
+PrimalItemConsumable_Egg_Troodon	x	100	Troodon Egg
+PrimalItemConsumable_Egg_Tropeognathus	x	100	Tropeognathus Egg
+PrimalItemConsumable_Egg_Turtle	x	100	Turtle Egg
+PrimalItemConsumable_Egg_Turtle_Gen2	x	100	R-Turtle Egg
+PrimalItemConsumable_Egg_Vulture	x	100	Vulture Egg
+PrimalItemConsumable_Egg_Wyvern	x	100	Wyvern Egg
+PrimalItemConsumable_Egg_XSmall	x	100	Dinosaur Egg
+PrimalItemConsumable_Egg_XtraLarge	x	100	Dinosaur Egg
+PrimalItemConsumable_Egg_Yuty	x	100	Yutyrannus Egg
+PrimalItemConsumable_HealSoup	x	100	Medical Brew
+PrimalItemConsumable_JellyVenom	x	100	Bio Toxin
+PrimalItemConsumable_Kibble_Allo	x	100	Kibble (Allosaurus Egg)
+PrimalItemConsumable_Kibble_AnkyloEgg	x	100	Kibble (Ankylo Egg)
+PrimalItemConsumable_Kibble_ArchaEgg	x	100	Kibble (Archaeopteryx Egg)
+PrimalItemConsumable_Kibble_ArgentEgg	x	100	Kibble (Argentavis Egg)
+PrimalItemConsumable_Kibble_BaryonyxEgg	x	100	Kibble (Baryonyx Egg)
+PrimalItemConsumable_Kibble_Base_Large	x	100	Superior Kibble
+PrimalItemConsumable_Kibble_Base_Large_EX	x	100	Superior Augmented Kibble
+PrimalItemConsumable_Kibble_Base_Medium	x	100	Regular Kibble
+PrimalItemConsumable_Kibble_Base_Medium_EX	x	100	Regular Augmented Kibble
+PrimalItemConsumable_Kibble_Base_Small	x	100	Simple Kibble
+PrimalItemConsumable_Kibble_Base_Small_EX	x	100	Simple Augmented Kibble
+PrimalItemConsumable_Kibble_Base_Special	x	100	Extraordinary Kibble
+PrimalItemConsumable_Kibble_Base_Special_EX	x	100	Extraordinary Augmented Kibble
+PrimalItemConsumable_Kibble_Base_XLarge	x	100	Exceptional Kibble
+PrimalItemConsumable_Kibble_Base_XLarge_EX	x	100	Exceptional Augmented Kibble
+PrimalItemConsumable_Kibble_Base_XSmall	x	100	Basic Kibble
+PrimalItemConsumable_Kibble_Base_XSmall_EX	x	100	Basic Augmented Kibble
+PrimalItemConsumable_Kibble_BoaEgg	x	100	Kibble (Titanboa Egg)
+PrimalItemConsumable_Kibble_Camelsaurus	x	100	Kibble (Camelsaurus Egg)
+PrimalItemConsumable_Kibble_CarnoEgg	x	100	Kibble (Carno Egg)
+PrimalItemConsumable_Kibble_Compy	x	100	Kibble (Compy Egg)
+PrimalItemConsumable_Kibble_DiloEgg	x	100	Kibble (Dilo Egg)
+PrimalItemConsumable_Kibble_DimetroEgg	x	100	Kibble (Dimetrodon Egg)
+PrimalItemConsumable_Kibble_DimorphEgg	x	100	Kibble (Dimorph Egg)
+PrimalItemConsumable_Kibble_DiploEgg	x	100	Kibble (Diplo Egg)
+PrimalItemConsumable_Kibble_DodoEgg	x	100	Kibble (Dodo Egg)
+PrimalItemConsumable_Kibble_GalliEgg	x	100	Kibble (Gallimimus Egg)
+PrimalItemConsumable_Kibble_IchthyornisEgg	x	100	Kibble (Ichthyornis Egg)
+PrimalItemConsumable_Kibble_IguanodonEgg	x	100	Kibble (Iguanodon Egg)
+PrimalItemConsumable_Kibble_KairukuEgg	x	100	Kibble (Kairuku Egg)
+PrimalItemConsumable_Kibble_KaproEgg	x	100	Kibble (Kaprosuchus Egg)
+PrimalItemConsumable_Kibble_KentroEgg	x	100	Kibble (Kentrosaurus Egg)
+PrimalItemConsumable_Kibble_LanternBirdEgg	x	100	Kibble (Featherlight Egg)
+PrimalItemConsumable_Kibble_LanternLizardEgg	x	100	Kibble (Glowtail Egg)
+PrimalItemConsumable_Kibble_LystroEgg	x	100	Kibble (Lystrosaurus Egg)
+PrimalItemConsumable_Kibble_Mantis	x	100	Kibble (Mantis Egg)
+PrimalItemConsumable_Kibble_Megalania	x	100	Kibble (Megalania Egg)
+PrimalItemConsumable_Kibble_MegalosaurusEgg	x	100	Kibble (Megalosaurus Egg)
+PrimalItemConsumable_Kibble_MicroraptorEgg	x	100	Kibble (Microraptor Egg)
+PrimalItemConsumable_Kibble_MoschopsEgg	x	100	Kibble (Moschops Egg)
+PrimalItemConsumable_Kibble_Moth	x	100	Kibble (Moth Egg)
+PrimalItemConsumable_Kibble_OviraptorEgg	x	100	Kibble (Oviraptor Egg)
+PrimalItemConsumable_Kibble_PachyEgg	x	100	Kibble (Pachy Egg)
+PrimalItemConsumable_Kibble_PachyRhinoEgg	x	100	Kibble (Pachyrhino Egg)
+PrimalItemConsumable_Kibble_ParaEgg	x	100	Kibble (Parasaur Egg)
+PrimalItemConsumable_Kibble_PegomastaxEgg	x	100	Kibble (Pegomastax Egg)
+PrimalItemConsumable_Kibble_Pela	x	100	Kibble (Pelagornis Egg)
+PrimalItemConsumable_Kibble_PteroEgg	x	100	Kibble (Pteranodon Egg)
+PrimalItemConsumable_Kibble_QuetzEgg	x	100	Kibble (Quetzal Egg)
+PrimalItemConsumable_Kibble_RaptorEgg	x	100	Kibble (Raptor Egg)
+PrimalItemConsumable_Kibble_RexEgg	x	100	Kibble (Rex Egg)
+PrimalItemConsumable_Kibble_RockDrakeEgg	x	100	Kibble (Rock Drake Egg)
+PrimalItemConsumable_Kibble_SarcoEgg	x	100	Kibble (Sarco Egg)
+PrimalItemConsumable_Kibble_SauroEgg	x	100	Kibble (Bronto Egg)
+PrimalItemConsumable_Kibble_ScorpionEgg	x	100	Kibble (Pulminoscorpius Egg)
+PrimalItemConsumable_Kibble_SpiderEgg	x	100	Kibble (Araneo Egg)
+PrimalItemConsumable_Kibble_SpineyLizard	x	100	Kibble (Thorny Dragon Egg)
+PrimalItemConsumable_Kibble_SpinoEgg	x	100	Kibble (Spino Egg)
+PrimalItemConsumable_Kibble_StegoEgg	x	100	Kibble (Stego Egg)
+PrimalItemConsumable_Kibble_TapejaraEgg	x	100	Kibble (Tapejara Egg)
+PrimalItemConsumable_Kibble_TerrorbirdEgg	x	100	Kibble (Terror Bird Egg)
+PrimalItemConsumable_Kibble_TherizinoEgg	x	100	Kibble (Therizinosaurus Egg)
+PrimalItemConsumable_Kibble_TrikeEgg	x	100	Kibble (Trike Egg)
+PrimalItemConsumable_Kibble_TroodonEgg	x	100	Kibble (Troodon Egg)
+PrimalItemConsumable_Kibble_TurtleEgg	x	100	Kibble (Carbonemys Egg)
+PrimalItemConsumable_Kibble_Vulture	x	100	Kibble (Vulture Egg)
+PrimalItemConsumable_Meat_Base	x	20	Raw Meat
+PrimalItemConsumable_Mushroom_Aquatic	x	100	Aquatic Mushroom
+PrimalItemConsumable_Mushroom_Ascerbic	x	100	Ascerbic Mushroom
+PrimalItemConsumable_Mushroom_Auric	x	100	Auric Mushroom
+PrimalItemConsumable_Mutagel	x	100	Mutagel
+PrimalItemConsumable_Mutagen	x	100	Mutagen
+PrimalItemConsumable_Narcotic	a	100	Narcotic
+PrimalItemConsumable_RawMeat	x	40	Raw Meat
+PrimalItemConsumable_RawMeat_Fish	x	40	Raw Fish Meat
+PrimalItemConsumable_Seed_Amarberry	x	100	Amarberry Seed
+PrimalItemConsumable_Seed_Amarberry_SpeedHack	x	100	Amarberry Seed
+PrimalItemConsumable_Seed_Azulberry	x	100	Azulberry Seed
+PrimalItemConsumable_Seed_Azulberry_SpeedHack	x	100	Azulberry Seed
+PrimalItemConsumable_Seed_Citronal	x	100	Citronal Seed
+PrimalItemConsumable_Seed_Citronal_SpeedHack	x	100	Citronal Seed
+PrimalItemConsumable_Seed_DefensePlant	a	100	Plant Species X Seed
+PrimalItemConsumable_Seed_DefensePlant_SpeedHack	x	100	Plant Species X Seed
+PrimalItemConsumable_Seed_Longrass	x	100	Longrass Seed
+PrimalItemConsumable_Seed_Longrass_SpeedHack	x	100	Longrass Seed
+PrimalItemConsumable_Seed_Mejoberry	x	100	Mejoberry Seed
+PrimalItemConsumable_Seed_Mejoberry_SpeedHack	x	100	Mejoberry Seed
+PrimalItemConsumable_Seed_Narcoberry	x	100	Narcoberry Seed
+PrimalItemConsumable_Seed_Narcoberry_SpeedHack	x	100	Narcoberry Seed
+PrimalItemConsumable_Seed_PlantSpeciesR	x	100	Plant Species R Seed
+PrimalItemConsumable_Seed_PlantSpeciesR_PrimeFish	x	100	Plant Species R-5 Seed
+PrimalItemConsumable_Seed_PlantSpeciesR_PrimeMeat	x	100	Plant Species R-4 Seed
+PrimalItemConsumable_Seed_PlantSpeciesR_RawFish	x	100	Plant Species R-2 Seed
+PrimalItemConsumable_Seed_PlantSpeciesR_RawMeat	x	100	Plant Species R-1 Seed
+PrimalItemConsumable_Seed_PlantSpeciesR_SpoiledMeat	x	100	Plant Species R-3 Seed
+PrimalItemConsumable_Seed_PlantSpeciesY	x	100	Plant Species Y Seed
+PrimalItemConsumable_Seed_PlantSpeciesY_SpeedHack	x	100	Plant Species Y Seed (SpeedHack)
+PrimalItemConsumable_Seed_PlantSpeciesZ	x	100	Plant Species Z Seed
+PrimalItemConsumable_Seed_PlantSpeciesZ_SpeedHack	x	100	Plant Species Z Seed (SpeedHack)
+PrimalItemConsumable_Seed_Rockarrot	x	100	Rockarrot Seed
+PrimalItemConsumable_Seed_Rockarrot_SpeedHack	x	100	Rockarrot Seed
+PrimalItemConsumable_Seed_Savoroot	x	100	Savoroot Seed
+PrimalItemConsumable_Seed_Savoroot_SpeedHack	x	100	Savoroot Seed
+PrimalItemConsumable_Seed_Stimberry	x	100	Stimberry Seed
+PrimalItemConsumable_Seed_Stimberry_SpeedHack	x	100	Stimberry Seed
+PrimalItemConsumable_Seed_Test	x	100	Berrybush Seeds
+PrimalItemConsumable_Seed_Tintoberry	x	100	Tintoberry Seed
+PrimalItemConsumable_Seed_Tintoberry_SpeedHack	x	100	Tintoberry Seed
+PrimalItemConsumable_Soup_BattleTartare	x	100	Battle Tartare
+PrimalItemConsumable_Soup_CalienSoup	x	100	Calien Soup
+PrimalItemConsumable_Soup_EnduroStew	x	100	Enduro Stew
+PrimalItemConsumable_Soup_FocalChili	x	100	Focal Chili
+PrimalItemConsumable_Soup_FriaCurry	x	100	Fria Curry
+PrimalItemConsumable_Soup_LazarusChowder	x	100	Lazarus Chowder
+PrimalItemConsumable_Soup_MushroomSoup	x	100	Mushroom Brew
+PrimalItemConsumable_Soup_ShadowSteak	x	100	Shadow Steak Saute
+PrimalItemConsumable_SpoiledMeat	x	100	Spoiled Meat
+PrimalItemConsumable_StaminaSoup	x	100	Energy Brew
+PrimalItemConsumable_Stimulant	a	100	Stimulant
+PrimalItemConsumable_SuperTestMeat	x	20	Super Test Meat
+PrimalItemConsumable_SweetVeggieCake	x	10	Sweet Vegetable Cake
+PrimalItemConsumable_TheHorn	x	100	Broth of Enlightenment
+PrimalItemConsumable_UnderwaterEgg	x	100	Fish Egg
+PrimalItemConsumable_UnlockEmote_AirDrum	x	100	Air Drums Emote
+PrimalItemConsumable_UnlockEmote_AirGuitar	x	100	Air Guitar Emote
+PrimalItemConsumable_UnlockEmote_Backflip	x	100	"Backflip" Emote
+PrimalItemConsumable_UnlockEmote_BellyRub	x	100	Belly Rub Emote
+PrimalItemConsumable_UnlockEmote_BunnyHopDance	x	100	Bunny Hop Dance Emote
+PrimalItemConsumable_UnlockEmote_Caroling	x	100	Caroling Emote
+PrimalItemConsumable_UnlockEmote_ChestBeat	x	100	"Chest Beat" Emote
+PrimalItemConsumable_UnlockEmote_Dance	x	100	"Dance" Emote
+PrimalItemConsumable_UnlockEmote_Evil	x	100	"Evil" Emote
+PrimalItemConsumable_UnlockEmote_FEKnock	x	100	"Knock" Emote
+PrimalItemConsumable_UnlockEmote_FEScare	x	100	"Scare" Emote
+PrimalItemConsumable_UnlockEmote_Flex1	x	100	"Bicep Smooch" Emote
+PrimalItemConsumable_UnlockEmote_Flex2	x	100	"Archer Flex" Emote
+PrimalItemConsumable_UnlockEmote_Flirt	x	100	Flirty Emote
+PrimalItemConsumable_UnlockEmote_FoodComa	x	100	Food Coma Emote
+PrimalItemConsumable_UnlockEmote_HappyClap	x	100	Happy Clap Emote
+PrimalItemConsumable_UnlockEmote_Heart	x	100	"Heart" Emote
+PrimalItemConsumable_UnlockEmote_HulaDance	x	100	"Hula Dance" Emote
+PrimalItemConsumable_UnlockEmote_Hungry	x	100	Hungry Emote
+PrimalItemConsumable_UnlockEmote_MoshPit	x	100	Mosh Pit Emote
+PrimalItemConsumable_UnlockEmote_NutcrackerDance	x	100	Nutcracker Dance Emote
+PrimalItemConsumable_UnlockEmote_Panic	x	100	Panic Emote
+PrimalItemConsumable_UnlockEmote_Santa	x	100	Santa Emote
+PrimalItemConsumable_UnlockEmote_SelfHug	x	100	"Self Hug" Emote
+PrimalItemConsumable_UnlockEmote_Snowball	x	100	"Snowball" Emote
+PrimalItemConsumable_UnlockEmote_TailWiggle	x	100	Tail Wiggle Emote
+PrimalItemConsumable_UnlockEmote_Turkey	x	100	"Turkey" Emote
+PrimalItemConsumable_UnlockEmote_Zombie	x	100	"Zombie" Emote
+PrimalItemConsumable_UnlockHair_Facial_CurlyBeard	x	100	"Curly Beard" Facial Hair Style
+PrimalItemConsumable_UnlockHair_Facial_Dreadbeard	x	100	"Dread Beard" Facial Hair Style
+PrimalItemConsumable_UnlockHair_Facial_Goatee	x	100	"Goatee" Facial Hair Style
+PrimalItemConsumable_UnlockHair_Facial_Moustache	x	100	"Moustache" Facial Hair Style
+PrimalItemConsumable_UnlockHair_Facial_MuttonChops	x	100	"Mutton Chops" Facial Hair Style
+PrimalItemConsumable_UnlockHair_Facial_VikingBeard	x	100	"Viking Beard" Facial Hair Style
+PrimalItemConsumable_UnlockHair_Head_Afro	x	100	"Afro" Head Hair Style
+PrimalItemConsumable_UnlockHair_Head_Braids	x	100	"Braids" Head Hair Style
+PrimalItemConsumable_UnlockHair_Head_Dreadlocks	x	100	"Dreadlocks" Head Hair Style
+PrimalItemConsumable_UnlockHair_Head_Mohawk	x	100	"Mohawk" Head Hair Style
+PrimalItemConsumable_UnlockHair_Head_Ponytail	x	100	"Ponytail" Head Hair Style
+PrimalItemConsumable_UnlockHair_Head_Viking	x	100	"Viking" Head Hair Style
+PrimalItemConsumable_UnlockHairstyle_Facial_Romantic	x	100	"Romantic" Facial Hair Style
+PrimalItemConsumable_UnlockHairstyle_Head_Romantic	x	100	"Romantic" Head Hair Style
+PrimalItemConsumable_Veggie_Citronal	x	100	Citronal
+PrimalItemConsumable_Veggie_Longrass	x	100	Longrass
+PrimalItemConsumable_Veggie_Rockarrot	x	100	Rockarrot
+PrimalItemConsumable_Veggie_Savoroot	x	100	Savoroot
+PrimalItemCustomDrinkRecipe_Base	x	20	A Food Recipe
+PrimalItemCustomDrinkRecipe_Type1	x	20	A Food Recipe
+PrimalItemCustomDrinkRecipe_Type2	x	20	A Food Recipe
+PrimalItemCustomFoodRecipe_Base	x	20	A Food Recipe
+PrimalItemCustomFoodRecipe_Type1	x	20	A Food Recipe
+PrimalItemCustomFoodRecipe_Type2	x	20	A Food Recipe
+PrimalItemCustomFoodRecipe_Type3	x	20	A Food Recipe
+PrimalItemDyeGeneric	x	100	Paint
+PrimalItemDye_ActuallyMagenta	x	100	Magenta Coloring
+PrimalItemDye_Black	x	100	Black Coloring
+PrimalItemDye_Blue	x	100	Blue Coloring
+PrimalItemDye_Brick	x	100	Brick Coloring
+PrimalItemDye_Brown	x	100	Brown Coloring
+PrimalItemDye_Cantaloupe	x	100	Cantaloupe Coloring
+PrimalItemDye_Cyan	x	100	Cyan Coloring
+PrimalItemDye_Forest	x	100	Forest Coloring
+PrimalItemDye_Green	x	100	Green Coloring
+PrimalItemDye_Magenta	x	100	Purple Coloring
+PrimalItemDye_Mud	x	100	Mud Coloring
+PrimalItemDye_Navy	x	100	Navy Coloring
+PrimalItemDye_Olive	x	100	Olive Coloring
+PrimalItemDye_Orange	x	100	Orange Coloring
+PrimalItemDye_Parchment	x	100	Parchement Coloring
+PrimalItemDye_Pink	x	100	Pink Coloring
+PrimalItemDye_Purple	x	100	Purple Coloring
+PrimalItemDye_Red	x	100	Red Coloring
+PrimalItemDye_Royalty	x	100	Royalty Coloring
+PrimalItemDye_Silver	x	100	Silver Coloring
+PrimalItemDye_Sky	x	100	Sky Coloring
+PrimalItemDye_Slate	x	100	Slate Coloring
+PrimalItemDye_Tan	x	100	Tan Coloring
+PrimalItemDye_Tangerine	x	100	Tangerine Coloring
+PrimalItemDye_White	x	100	White Coloring
+PrimalItemDye_Yellow	x	100	Yellow Coloring
+PrimalItemResourceGeneric_Curing	x	100	Leech Blood / Horns
+PrimalItemResource_ARKBone	x	200	Dinosaur Bone
+PrimalItemResource_AmmoniteBlood	n	50	Ammonite Bile
+PrimalItemResource_AnglerGel	m	100	Angler Gel
+PrimalItemResource_ApexDrop_Allo	x	100	Allosaurus Brain
+PrimalItemResource_ApexDrop_AlphaCarno	x	100	Alpha Carnotaurus Arm
+PrimalItemResource_ApexDrop_AlphaCrystalWyvern	x	100	Alpha Crystal Talon
+PrimalItemResource_ApexDrop_AlphaLeeds	x	100	Alpha Leedsichthys Blubber
+PrimalItemResource_ApexDrop_AlphaMegalodon	x	100	Alpha Megalodon Fin
+PrimalItemResource_ApexDrop_AlphaMosasaur	x	100	Alpha Mosasaur Tooth
+PrimalItemResource_ApexDrop_AlphaRaptor	x	100	Alpha Raptor Claw
+PrimalItemResource_ApexDrop_AlphaRex	x	100	Alpha Tyrannosaur Tooth
+PrimalItemResource_ApexDrop_AlphaTuso	x	100	Alpha Tusoteuthis Eye
+PrimalItemResource_ApexDrop_Argentavis	x	100	Argentavis Talon
+PrimalItemResource_ApexDrop_Basilisk	x	100	Basilisk Scale
+PrimalItemResource_ApexDrop_Basilisk_Alpha	x	100	Alpha Basilisk Fang
+PrimalItemResource_ApexDrop_Basilo	x	100	Basilosaurus Blubber
+PrimalItemResource_ApexDrop_Boa	x	100	Titanoboa Venom
+PrimalItemResource_ApexDrop_CrabClaw	x	100	Alpha Karkinos Claw
+PrimalItemResource_ApexDrop_CrystalWyvern	x	100	Crystal Talon
+PrimalItemResource_ApexDrop_FireWyvern	x	100	Fire Talon
+PrimalItemResource_ApexDrop_GasBag	x	100	Gasbags bladder
+PrimalItemResource_ApexDrop_Giga	x	100	Giganotosaurus Heart
+PrimalItemResource_ApexDrop_LightningWyvern	x	100	Lightning Talon
+PrimalItemResource_ApexDrop_Megalania	x	100	Megalania Toxin
+PrimalItemResource_ApexDrop_Megalodon	x	100	Megalodon Tooth
+PrimalItemResource_ApexDrop_PoisonWyvern	x	100	Poison Talon
+PrimalItemResource_ApexDrop_ReaperBarb	x	100	Alpha Reaper King Barb
+PrimalItemResource_ApexDrop_Rex	x	100	Tyrannosaurus Arm
+PrimalItemResource_ApexDrop_RockDrake	x	100	Rock Drake Feather
+PrimalItemResource_ApexDrop_Sarco	x	100	Sarcosuchus Skin
+PrimalItemResource_ApexDrop_Sauro	x	100	Sauropod Vertebra
+PrimalItemResource_ApexDrop_Spino	x	100	Spinosaurus Sail
+PrimalItemResource_ApexDrop_Theriz	x	100	Therizino Claws
+PrimalItemResource_ApexDrop_Thylaco	x	100	Thylacoleo Hook-Claw
+PrimalItemResource_ApexDrop_Tuso	x	100	Tusoteuthis Tentacle
+PrimalItemResource_ApexDrop_Yuty	x	100	Yutyrannus Lungs
+PrimalItemResource_Beer	x	100	Beer Liquid
+PrimalItemResource_BlackPearl	m	200	Black Pearl
+PrimalItemResource_BlueSap	n	100	Blue Crystalized Sap
+PrimalItemResource_CakeSlice	x	50	Cake Slice
+PrimalItemResource_Charcoal	m	100	Charcoal
+PrimalItemResource_Chitin	m	100	Chitin
+PrimalItemResource_ChitinOrKeratin	x	100	Chitin/Keratin
+PrimalItemResource_ChitinPaste	m	100	Cementing Paste
+PrimalItemResource_Clay	n	100	Clay
+PrimalItemResource_Coal	x	200	Coal
+PrimalItemResource_CodeKey	x	100	Code-Key
+PrimalItemResource_CommonMushroom	x	100	Aggeravic Mushroom
+PrimalItemResource_CondensedGas	n	100	Condensed Gas
+PrimalItemResource_CorruptedPolymer	n	20	Corrupted Nodule
+PrimalItemResource_CorruptedWood	n	100	Corrupted Wood
+PrimalItemResource_Crystal	m	100	Crystal
+PrimalItemResource_Electronics	m	100	Electronics
+PrimalItemResource_Element	x	100	Element
+PrimalItemResource_ElementDust	x	1000	Element Dust
+PrimalItemResource_ElementDustFromElement	x	1000	Crafted Element Dust
+PrimalItemResource_ElementDustFromShards	x	1000	Crafted Element Dust
+PrimalItemResource_ElementOre	x	100	Element Ore
+PrimalItemResource_ElementPowerNode	x	10	Element
+PrimalItemResource_ElementShard	x	1000	Element Shard
+PrimalItemResource_Fibers	m	300	Fiber
+PrimalItemResource_Flint	m	100	Flint
+PrimalItemResource_FracturedGem	n	100	Fragmented Green Gem
+PrimalItemResource_FungalWood	n	100	Fungal Wood
+PrimalItemResource_Gas	n	100	Congealed Gas Ball
+PrimalItemResource_Gasoline	m	100	Gasoline
+PrimalItemResource_Gasoline_GasCrafted	x	100	Gasoline (Gas-Crafted)
+PrimalItemResource_Gem_BioLum	n	100	Blue Gem
+PrimalItemResource_Gem_Element	x	100	Red Gem
+PrimalItemResource_Gem_Fertile	n	100	Green Gem
+PrimalItemResource_Gunpowder	m	100	Gunpowder
+PrimalItemResource_Hair	m	200	Human Hair
+PrimalItemResource_Hide	m	200	Hide
+PrimalItemResource_Horn	m	20	Woolly Rhino Horn
+PrimalItemResource_Keratin	m	100	Keratin
+PrimalItemResource_KeratinSpike	n	20	Deathworm Horn
+PrimalItemResource_LeechBlood	n	50	Leech Blood
+PrimalItemResource_Metal	m	300	Metal
+PrimalItemResource_MetalIngot	m	300	Metal Ingot
+PrimalItemResource_MistleToe	x	200	Mistletoe
+PrimalItemResource_Obsidian	m	100	Obsidian
+PrimalItemResource_Oil	m	100	Oil
+PrimalItemResource_Pelt	m	200	Pelt
+PrimalItemResource_PeltOrHair	x	200	Pelt, Hair, or Wool
+PrimalItemResource_Polymer	m	100	Polymer
+PrimalItemResource_Polymer_Organic	n	20	Organic Polymer
+PrimalItemResource_PreservingSalt	n	6	Preserving Salt
+PrimalItemResource_Propellant	n	100	Propellant
+PrimalItemResource_RareDrop_CorruptHeart	x	100	Corrupt Heart
+PrimalItemResource_RareFlower	x	100	Rare Flower
+PrimalItemResource_RareMushroom	x	100	Rare Mushroom
+PrimalItemResource_RawSalt	n	100	Raw Salt
+PrimalItemResource_RedSap	n	100	Red Crystalized Sap
+PrimalItemResource_Resin	n	100	Resin
+PrimalItemResource_Sand	n	100	Sand
+PrimalItemResource_Sap	m	30	Sap
+PrimalItemResource_ScrapMetal	n	200	Scrap Metal
+PrimalItemResource_ScrapMetalIngot	n	300	Scrap Metal Ingot
+PrimalItemResource_Silicate	n	100	Silicate
+PrimalItemResource_Silicon	m	100	Silica Pearls
+PrimalItemResource_Silk	n	200	Silk
+PrimalItemResource_SnailPaste	n	100	Achatina Paste
+PrimalItemResource_Sparkpowder	m	100	Sparkpowder
+PrimalItemResource_SquidOil	x	100	Oil
+PrimalItemResource_Stone	m	100	Stone
+PrimalItemResource_SubstrateAbsorbent	m	100	Absorbent Substrate
+PrimalItemResource_Sulfur	n	100	Sulfur
+PrimalItemResource_Thatch	m	200	Thatch
+PrimalItemResource_TurtleShell	n	100	Shell Fragment
+PrimalItemResource_Wishbone	x	200	Wishbone
+PrimalItemResource_Wood	m	100	Wood
+PrimalItemResource_Wool	m	200	Wool
+PrimalItemResource_XenomorphPheromoneGland	x	100	Reaper Pheromone Gland
+PrimalItemStructure_AdobeCeiling	x	100	Adobe Ceiling
+PrimalItemStructure_AdobeCeilingDoorGiant	x	5	Giant Adobe Trapdoor
+PrimalItemStructure_AdobeCeilingWithDoorWay_Giant	x	5	Giant Adobe Hatchframe
+PrimalItemStructure_AdobeCeilingWithTrapdoor	x	100	Adobe Hatchframe
+PrimalItemStructure_AdobeDoor	x	100	Adobe Door
+PrimalItemStructure_AdobeFenceFoundation	x	100	Adobe Fence Foundation
+PrimalItemStructure_AdobeFloor	x	100	Adobe Foundation
+PrimalItemStructure_AdobeFrameGate	x	100	Adobe Dinosaur Gateway
+PrimalItemStructure_AdobeGateDoor	x	100	Adobe Dinosaur Gate
+PrimalItemStructure_AdobeGateDoor_Large	x	5	Behemoth Adobe Dinosaur Gate
+PrimalItemStructure_AdobeGateframe_Large	x	5	Behemoth Adobe Dinosaur Gateway
+PrimalItemStructure_AdobeLader	x	100	Adobe Ladder
+PrimalItemStructure_AdobePillar	x	100	Adobe Pillar
+PrimalItemStructure_AdobeRailing	x	100	Adobe Railing
+PrimalItemStructure_AdobeRamp	x	100	Adobe Ramp
+PrimalItemStructure_AdobeRoof	x	100	Sloped Adobe Roof
+PrimalItemStructure_AdobeStaircase	x	100	Adobe Staircase
+PrimalItemStructure_AdobeTrapdoor	x	100	Adobe Trapdoor
+PrimalItemStructure_AdobeWall	x	100	Adobe Wall
+PrimalItemStructure_AdobeWallWithDoor	x	100	Adobe Doorframe
+PrimalItemStructure_AdobeWallWithWindow	x	100	Adobe Windowframe
+PrimalItemStructure_AdobeWall_Sloped_Left	x	100	Sloped Adobe Wall Left
+PrimalItemStructure_AdobeWall_Sloped_Right	x	100	Sloped Adobe Wall Right
+PrimalItemStructure_AdobeWindow	x	100	Adobe Window
+PrimalItemStructure_AmmoContainer	x	100	Ammo Box
+PrimalItemStructure_AnvilBench	x	100	Smithy
+PrimalItemStructure_BaseCliffPlatform	x	100	Wooden Platform
+PrimalItemStructure_BearTrap	x	10	Bear Trap
+PrimalItemStructure_BearTrap_Large	x	10	Large Bear Trap
+PrimalItemStructure_Bed_Modern	x	3	Bunk Bed
+PrimalItemStructure_Bed_Simple	x	3	Simple Bed
+PrimalItemStructure_Bed_Tek	x	3	Tek Sleeping Pod
+PrimalItemStructure_BeerBarrel	x	3	Beer Barrel
+PrimalItemStructure_BirthdayCake	x	100	ARK Anniversary Surprise Cake
+PrimalItemStructure_Bookshelf	x	100	Bookshelf
+PrimalItemStructure_Campfire	x	3	Campfire
+PrimalItemStructure_ChristmasTree	x	100	Holiday Tree
+PrimalItemStructure_CompostBin	x	100	Compost Bin
+PrimalItemStructure_CookingPot	x	100	Cooking Pot
+PrimalItemStructure_CropPlot_Large	x	100	Large Crop Plot
+PrimalItemStructure_CropPlot_Medium	x	100	Medium Crop Plot
+PrimalItemStructure_CropPlot_Small	x	100	Small Crop Plot
+PrimalItemStructure_CropPlot_Tek	x	100	Tek Crop Plot
+PrimalItemStructure_DedicatedStorage	x	100	Tek Dedicated Storage
+PrimalItemStructure_DinoLeash	x	100	Dino Leash
+PrimalItemStructure_DoubleDoor_Adobe	x	100	Adobe Double Door
+PrimalItemStructure_DoubleDoor_Greenhouse	x	100	Greenhouse Double Door
+PrimalItemStructure_DoubleDoor_Metal	x	100	Metal Double Door
+PrimalItemStructure_DoubleDoor_Stone	x	100	Reinforced Double Door
+PrimalItemStructure_DoubleDoor_Tek	x	100	Tek Double Door
+PrimalItemStructure_DoubleDoor_Wood	x	100	Wooden Double Door
+PrimalItemStructure_DoubleDoorframe_Adobe	x	100	Adobe Double Doorframe
+PrimalItemStructure_DoubleDoorframe_Greenhouse	x	100	Greenhouse Double Doorframe
+PrimalItemStructure_DoubleDoorframe_Metal	x	100	Metal Double Doorframe
+PrimalItemStructure_DoubleDoorframe_Stone	x	100	Stone Double Doorframe
+PrimalItemStructure_DoubleDoorframe_Tek	x	100	Tek Double Doorframe
+PrimalItemStructure_DoubleDoorframe_Wood	x	100	Wooden Double Doorframe
+PrimalItemStructure_EasterEgg	x	100	Bunny Egg
+PrimalItemStructure_EggIncubator	x	5	Egg Incubator
+PrimalItemStructure_ElevatorTrackBase	x	100	Elevator Track
+PrimalItemStructure_FeedingTrough	x	100	Feeding Trough
+PrimalItemStructure_FenceSupport_Adobe	x	100	Adobe Fence Support
+PrimalItemStructure_FenceSupport_Metal	x	100	Metal Fence Support
+PrimalItemStructure_FenceSupport_Stone	x	100	Stone Fence Support
+PrimalItemStructure_FenceSupport_Tek	x	100	Tek Fence Support
+PrimalItemStructure_FenceSupport_Wood	x	100	Wooden Fence Support
+PrimalItemStructure_Fireplace	x	3	Stone Fireplace
+PrimalItemStructure_FishBasket	x	5	Fish Basket
+PrimalItemStructure_Flag	x	100	Multi-Panel Flag
+PrimalItemStructure_Flag_BossDinopithecus	x	100	Dinopithecus King Flag
+PrimalItemStructure_Flag_Dragon	x	100	Dragon Flag
+PrimalItemStructure_Flag_EelBoss	x	100	Moeder Flag
+PrimalItemStructure_Flag_Fjordur	x	100	Fenrisúlfr Flag
+PrimalItemStructure_Flag_Gorilla	x	100	Gorilla Flag
+PrimalItemStructure_Flag_KingKaiju	x	100	King Titan Flag
+PrimalItemStructure_Flag_KingKaijuMecha	x	100	King Titan Flag
+PrimalItemStructure_Flag_Manticore	x	100	Manticore Flag
+PrimalItemStructure_Flag_Rockwell	x	100	Rockwell Flag
+PrimalItemStructure_Flag_RockwellGen2	x	100	Rockwell Final Form Flag
+PrimalItemStructure_Flag_Single	x	100	Single Panel Flag
+PrimalItemStructure_Flag_Spider	x	100	Spider Flag
+PrimalItemStructure_Flag_VRBoss	x	100	VR Boss Flag
+PrimalItemStructure_Forge	x	100	Refining Forge
+PrimalItemStructure_Furniture_Gravestone	x	100	Gravestone
+PrimalItemStructure_Furniture_Rug	x	100	Shag Rug
+PrimalItemStructure_Furniture_WoodBench	x	100	Wooden Bench
+PrimalItemStructure_Furniture_WoodChair	x	100	Wooden Chair
+PrimalItemStructure_Furniture_WoodTable	x	100	Wooden Table
+PrimalItemStructure_GreenhouseCeiling	x	100	Greenhouse Ceiling
+PrimalItemStructure_GreenhouseDoor	x	100	Greenhouse Door
+PrimalItemStructure_GreenhouseRoof	x	100	Sloped Greenhouse Roof
+PrimalItemStructure_GreenhouseWall	x	100	Greenhouse Wall
+PrimalItemStructure_GreenhouseWallWithDoor	x	100	Greenhouse Doorframe
+PrimalItemStructure_GreenhouseWall_Sloped_Left	x	100	Sloped Greenhouse Wall Left
+PrimalItemStructure_GreenhouseWall_Sloped_Right	x	100	Sloped Greenhouse Wall Right
+PrimalItemStructure_GreenhouseWindow	x	100	Greenhouse Window
+PrimalItemStructure_HW_Grave	x	100	Stolen Headstone
+PrimalItemStructure_Keypad	x	100	Remote Keypad
+PrimalItemStructure_Lamppost	x	100	Lamppost
+PrimalItemStructure_LamppostOmni	x	100	Omnidirectional Lamppost
+PrimalItemStructure_LargeWall_Adobe	x	100	Large Adobe Wall
+PrimalItemStructure_LargeWall_Metal	x	100	Large Metal Wall
+PrimalItemStructure_LargeWall_Stone	x	100	Large Stone Wall
+PrimalItemStructure_LargeWall_Tek	x	100	Large Tek Wall
+PrimalItemStructure_LargeWall_Wood	x	100	Large Wooden Wall
+PrimalItemStructure_LoadoutDummy	x	100	Loadout Mannequin
+PrimalItemStructure_LoadoutDummyHotbar	x	100	Loadout Dummy Hotbar
+PrimalItemStructure_MetalCatwalk	x	100	Metal Catwalk
+PrimalItemStructure_MetalCeiling	x	100	Metal Ceiling
+PrimalItemStructure_MetalCeilingWithTrapdoor	x	100	Metal Hatchframe
+PrimalItemStructure_MetalCeilingWithTrapdoorGiant	x	5	Giant Metal Hatchframe
+PrimalItemStructure_MetalDoor	x	100	Metal Door
+PrimalItemStructure_MetalFenceFoundation	x	100	Metal Fence Foundation
+PrimalItemStructure_MetalFloor	x	100	Metal Foundation
+PrimalItemStructure_MetalGate	x	100	Metal Dinosaur Gate
+PrimalItemStructure_MetalGate_Large	x	5	Behemoth Gate
+PrimalItemStructure_MetalGateframe	x	100	Metal Dinosaur Gateway
+PrimalItemStructure_MetalGateframe_Large	x	5	Behemoth Gateway
+PrimalItemStructure_MetalLadder	x	100	Metal Ladder
+PrimalItemStructure_MetalPillar	x	100	Metal Pillar
+PrimalItemStructure_MetalPipeIncline	x	100	Metal Irrigation Pipe - Inclined
+PrimalItemStructure_MetalPipeIntake	x	100	Metal Irrigation Pipe - Intake
+PrimalItemStructure_MetalPipeIntersection	x	100	Metal Irrigation Pipe - Intersection
+PrimalItemStructure_MetalPipeStraight	x	100	Metal Irrigation Pipe - Straight
+PrimalItemStructure_MetalPipeTap	x	100	Metal Irrigation Pipe - Tap
+PrimalItemStructure_MetalPipeVertical	x	100	Metal Irrigation Pipe - Vertical
+PrimalItemStructure_MetalRailing	x	100	Metal Railing
+PrimalItemStructure_MetalRamp	x	100	Metal Ramp
+PrimalItemStructure_MetalRoof	x	100	Sloped Metal Roof
+PrimalItemStructure_MetalSign	x	100	Metal Sign
+PrimalItemStructure_MetalSign_Large	x	100	Metal Billboard
+PrimalItemStructure_MetalSign_Wall	x	100	Metal Wall Sign
+PrimalItemStructure_MetalSpikeWall	x	100	Metal Spike Wall
+PrimalItemStructure_MetalStairs	x	100	Metal Staircase
+PrimalItemStructure_MetalTrapdoor	x	100	Metal Trapdoor
+PrimalItemStructure_MetalTrapdoorGiant	x	5	Giant Metal Trapdoor
+PrimalItemStructure_MetalWall	x	100	Metal Wall
+PrimalItemStructure_MetalWallWithDoor	x	100	Metal Doorframe
+PrimalItemStructure_MetalWallWithWindow	x	100	Metal Windowframe
+PrimalItemStructure_MetalWall_Sloped_Left	x	100	Sloped Metal Wall Left
+PrimalItemStructure_MetalWall_Sloped_Right	x	100	Sloped Metal Wall Right
+PrimalItemStructure_MetalWindow	x	100	Metal Window
+PrimalItemStructure_Metal_CliffPlatform	x	3	Metal Cliff Platform
+PrimalItemStructure_Metal_OceanPlatform	x	3	Metal Ocean Platform
+PrimalItemStructure_Mirror	x	100	Mirror
+PrimalItemStructure_MortarAndPestle	x	100	Mortar and Pestle
+PrimalItemStructure_PaintingCanvas	x	100	Painting Canvas
+PrimalItemStructure_PipeFlex_Metal	x	100	Metal Irrigation Pipe - Flexible
+PrimalItemStructure_PipeFlex_Stone	x	100	Stone Irrigation Pipe - Flexible
+PrimalItemStructure_PlantSpeciesYTrap	x	10	Plant Species Y Trap
+PrimalItemStructure_PortableLadder	x	100	Portable Rope Ladder
+PrimalItemStructure_PowerCableIncline	x	100	Inclined Electrical Cable
+PrimalItemStructure_PowerCableIntersection	x	100	Electrical Cable Intersection
+PrimalItemStructure_PowerCableStraight	x	100	Straight Electrical Cable
+PrimalItemStructure_PowerCableVertical	x	100	Vertical Electrical Cable
+PrimalItemStructure_PowerGenerator	x	100	Electrical Generator
+PrimalItemStructure_PowerOutlet	x	100	Electrical Outlet
+PrimalItemStructure_PreservingBin	x	100	Preserving Bin
+PrimalItemStructure_PressurePlate	x	5	Pressure Plate
+PrimalItemStructure_Pumpkin	x	100	Pumpkin
+PrimalItemStructure_Ramp_Adobe	x	100	Adobe Stairs
+PrimalItemStructure_Ramp_Metal	x	100	Metal Stairs
+PrimalItemStructure_Ramp_Stone	x	100	Stone Stairs
+PrimalItemStructure_Ramp_Tek	x	100	Tek Stairs
+PrimalItemStructure_Ramp_Wood	x	100	Wooden Stairs
+PrimalItemStructure_RopeLadder	x	100	Rope Ladder
+PrimalItemStructure_Scarecrow	x	100	Scarecrow
+PrimalItemStructure_SeaMine	x	10	Homing Underwater Mine
+PrimalItemStructure_SleepingBag_Hide	x	3	Hide Sleeping Bag
+PrimalItemStructure_Snowman	x	100	Snowman
+PrimalItemStructure_StandingTorch	x	3	Standing Torch
+PrimalItemStructure_Stocking	x	100	Holiday Stocking
+PrimalItemStructure_StoneCeiling	x	100	Stone Ceiling
+PrimalItemStructure_StoneCeilingDoorGiant	x	5	Giant Reinforced Trapdoor
+PrimalItemStructure_StoneCeilingWithTrapdoor	x	100	Stone Hatchframe
+PrimalItemStructure_StoneCeilingWithTrapdoorGiant	x	5	Giant Stone Hatchframe
+PrimalItemStructure_StoneDoor	x	100	Reinforced Wooden Door
+PrimalItemStructure_StoneFenceFoundation	x	100	Stone Fence Foundation
+PrimalItemStructure_StoneFloor	x	100	Stone Foundation
+PrimalItemStructure_StoneGate	x	100	Reinforced Dinosaur Gate
+PrimalItemStructure_StoneGateLarge	x	5	Behemoth Reinforced Dinosaur Gate
+PrimalItemStructure_StoneGateframe	x	100	Stone Dinosaur Gateway
+PrimalItemStructure_StoneGateframe_Large	x	5	Behemoth Stone Dinosaur Gateway
+PrimalItemStructure_StonePillar	x	100	Stone Pillar
+PrimalItemStructure_StonePipeIncline	x	100	Stone Irrigation Pipe - Inclined
+PrimalItemStructure_StonePipeIntake	x	100	Stone Irrigation Pipe - Intake
+PrimalItemStructure_StonePipeIntersection	x	100	Stone Irrigation Pipe - Intersection
+PrimalItemStructure_StonePipeStraight	x	100	Stone Irrigation Pipe - Straight
+PrimalItemStructure_StonePipeTap	x	100	Stone Irrigation Pipe - Tap
+PrimalItemStructure_StonePipeVertical	x	100	Stone Irrigation Pipe - Vertical
+PrimalItemStructure_StoneRailing	x	100	Stone Railing
+PrimalItemStructure_StoneRoof	x	100	Sloped Stone Roof
+PrimalItemStructure_StoneStairs	x	100	Stone Staircase
+PrimalItemStructure_StoneTrapdoor	x	100	Reinforced Trapdoor
+PrimalItemStructure_StoneWall	x	100	Stone Wall
+PrimalItemStructure_StoneWallWithDoor	x	100	Stone Doorframe
+PrimalItemStructure_StoneWallWithWindow	x	100	Stone Windowframe
+PrimalItemStructure_StoneWall_Sloped_Left	x	100	Sloped Stone Wall Left
+PrimalItemStructure_StoneWall_Sloped_Right	x	100	Sloped Stone Wall Right
+PrimalItemStructure_StoneWindow	x	100	Reinforced Window
+PrimalItemStructure_Stone_CliffPlatform	x	3	Stone Cliff Platform
+PrimalItemStructure_StorageBox_Balloon	x	100	Delivery Crate
+PrimalItemStructure_StorageBox_ChristmasGift	x	100	Gift Box
+PrimalItemStructure_StorageBox_Large	x	100	Large Storage Box
+PrimalItemStructure_StorageBox_Small	x	100	Storage Box
+PrimalItemStructure_TaxidermyBase_Large	x	100	Large Taxidermy Base
+PrimalItemStructure_TaxidermyBase_Medium	x	100	Medium Taxidermy Base
+PrimalItemStructure_TaxidermyBase_Small	x	100	Small Taxidermy Base
+PrimalItemStructure_TekBridge	x	100	Tek Bridge
+PrimalItemStructure_TekCatwalk	x	100	Tek Catwalk
+PrimalItemStructure_TekCeiling	x	100	Tek Ceiling
+PrimalItemStructure_TekCeilingWithTrapdoor	x	100	Tek Hatchframe
+PrimalItemStructure_TekDoor	x	100	Tek Door
+PrimalItemStructure_TekFenceFoundation	x	100	Tek Fence Foundation
+PrimalItemStructure_TekFloor	x	100	Tek Foundation
+PrimalItemStructure_TekGate	x	100	Tek Dinosaur Gate
+PrimalItemStructure_TekGate_Large	x	5	Behemoth Tek Gate
+PrimalItemStructure_TekGateframe	x	100	Tek Dinosaur Gateway
+PrimalItemStructure_TekGateframe_Large	x	5	Behemoth Tek Gateway
+PrimalItemStructure_TekLadder	x	100	Tek Ladder
+PrimalItemStructure_TekLight	x	100	Tek Light
+PrimalItemStructure_TekPillar	x	100	Tek Pillar
+PrimalItemStructure_TekRailing	x	100	Tek Railing
+PrimalItemStructure_TekRamp	x	100	Tek Ramp
+PrimalItemStructure_TekRoof	x	100	Sloped Tek Roof
+PrimalItemStructure_TekSecurityConsole	x	5	Tek Surveillance Console
+PrimalItemStructure_TekStairs	x	100	Tek Staircase
+PrimalItemStructure_TekTrapdoor	x	100	Tek Trapdoor
+PrimalItemStructure_TekWall	x	100	Tek Wall
+PrimalItemStructure_TekWallWithDoor	x	100	Tek Doorframe
+PrimalItemStructure_TekWallWithWindow	x	100	Tek Windowframe
+PrimalItemStructure_TekWall_Sloped_Left	x	100	Sloped Tek Wall Left
+PrimalItemStructure_TekWall_Sloped_Right	x	100	Sloped Tek Wall Right
+PrimalItemStructure_TekWindow	x	100	Tek Window
+PrimalItemStructure_ThatchCeiling	x	100	Thatch Ceiling
+PrimalItemStructure_ThatchDoor	x	100	Thatch Door
+PrimalItemStructure_ThatchFloor	x	100	Thatch Foundation
+PrimalItemStructure_ThatchRoof	x	100	Sloped Thatch Roof
+PrimalItemStructure_ThatchWall	x	100	Thatch Wall
+PrimalItemStructure_ThatchWallWithDoor	x	100	Thatch Doorframe
+PrimalItemStructure_ThatchWall_Sloped_Left	x	100	Sloped Thatch Wall Left
+PrimalItemStructure_ThatchWall_Sloped_Right	x	100	Sloped Thatch Wall Right
+PrimalItemStructure_Toilet	x	100	Toilet
+PrimalItemStructure_TrainingDummy	x	100	Training Dummy
+PrimalItemStructure_TreeTap	x	100	Tree Sap Tap
+PrimalItemStructure_TriCeiling_Adobe	x	100	Adobe Triangle Ceiling
+PrimalItemStructure_TriCeiling_Greenhouse	x	100	Greenhouse Triangle Ceiling
+PrimalItemStructure_TriCeiling_Metal	x	100	Metal Triangle Ceiling
+PrimalItemStructure_TriCeiling_Stone	x	100	Stone Triangle Ceiling
+PrimalItemStructure_TriCeiling_Tek	x	100	Tek Triangle Ceiling
+PrimalItemStructure_TriCeiling_Wood	x	100	Wooden Triangle Ceiling
+PrimalItemStructure_TriFoundation_Adobe	x	100	Adobe Triangle Foundation
+PrimalItemStructure_TriFoundation_Metal	x	100	Metal Triangle Foundation
+PrimalItemStructure_TriFoundation_Stone	x	100	Stone Triangle Foundation
+PrimalItemStructure_TriFoundation_Tek	x	100	Tek Triangle Foundation
+PrimalItemStructure_TriFoundation_Wood	x	100	Wooden Triangle Foundation
+PrimalItemStructure_TriRoof_Adobe	x	100	Adobe Triangle Roof
+PrimalItemStructure_TriRoof_Greenhouse	x	100	Greenhouse Triangle Roof
+PrimalItemStructure_TriRoof_Metal	x	100	Metal Triangle Roof
+PrimalItemStructure_TriRoof_Stone	x	100	Stone Triangle Roof
+PrimalItemStructure_TriRoof_Tek	x	100	Tek Triangle Roof
+PrimalItemStructure_TriRoof_Wood	x	100	Wooden Triangle Roof
+PrimalItemStructure_TrophyBase	x	100	Artifact Pedestal
+PrimalItemStructure_TrophyWall	x	100	Trophy Wall-Mount
+PrimalItemStructure_UnderwaterBase	x	5	Vacuum Compartment
+PrimalItemStructure_UnderwaterBase_Moonpool	x	5	Vacuum Compartment Moonpool
+PrimalItemStructure_Vessel	x	100	Vessel
+PrimalItemStructure_WallTorch	x	3	Wall Torch
+PrimalItemStructure_WarMap	x	100	War Map
+PrimalItemStructure_Wardrums	x	100	Wardrums
+PrimalItemStructure_WaterTank	x	100	Water Reservoir
+PrimalItemStructure_WaterTankMetal	x	100	Metal Water Reservoir
+PrimalItemStructure_WaterWell	x	100	Water Well
+PrimalItemStructure_Wire_Flex	x	100	Flexible Electrical Cable
+PrimalItemStructure_WoodCatwalk	x	100	Wooden Catwalk
+PrimalItemStructure_WoodCeiling	x	100	Wooden Ceiling
+PrimalItemStructure_WoodCeilingWithTrapdoor	x	100	Wooden Hatchframe
+PrimalItemStructure_WoodDoor	x	100	Wooden Door
+PrimalItemStructure_WoodElevatorPlatform_Large	x	100	Large Wood Elevator Platform
+PrimalItemStructure_WoodElevatorPlatform_Medium	x	100	Medium Wood Elevator Platform
+PrimalItemStructure_WoodElevatorPlatform_Small	x	100	Small Wood Elevator Platform
+PrimalItemStructure_WoodElevatorTopSwitch	x	100	Wood Elevator Top Switch
+PrimalItemStructure_WoodElevatorTrack	x	100	Wood Elevator Track
+PrimalItemStructure_WoodFenceFoundation	x	100	Wooden Fence Foundation
+PrimalItemStructure_WoodFloor	x	100	Wooden Foundation
+PrimalItemStructure_WoodGate	x	100	Dinosaur Gate
+PrimalItemStructure_WoodGateframe	x	100	Dinosaur Gateway
+PrimalItemStructure_WoodLadder	x	100	Wooden Ladder
+PrimalItemStructure_WoodPillar	x	100	Wooden Pillar
+PrimalItemStructure_WoodRailing	x	100	Wooden Railing
+PrimalItemStructure_WoodRamp	x	100	Wooden Ramp
+PrimalItemStructure_WoodRoof	x	100	Sloped Wooden Roof
+PrimalItemStructure_WoodSign	x	100	Wooden Sign
+PrimalItemStructure_WoodSign_Large	x	100	Wooden Billboard
+PrimalItemStructure_WoodSign_Wall	x	100	Wooden Wall Sign
+PrimalItemStructure_WoodSpikeWall	x	100	Wooden Spike Wall
+PrimalItemStructure_WoodStairs	x	100	Wooden Staircase
+PrimalItemStructure_WoodTrapdoor	x	100	Wooden Trapdoor
+PrimalItemStructure_WoodWall	x	100	Wooden Wall
+PrimalItemStructure_WoodWallWithDoor	x	100	Wooden Doorframe
+PrimalItemStructure_WoodWallWithWindow	x	100	Wooden Windowframe
+PrimalItemStructure_WoodWall_Sloped_Left	x	100	Sloped Wood Wall Left
+PrimalItemStructure_WoodWall_Sloped_Right	x	100	Sloped Wood Wall Right
+PrimalItemStructure_WoodWindow	x	100	Wooden Window
+PrimalItemStructure_Wood_OceanPlatform	x	3	Wood Ocean Platform
+PrimalItemStructure_Wreath	x	100	Wreath
+PrimalItemStructure_XmasLights	x	100	Holiday Lights
+PrimalItemTransGPSAmmo	x	100	Transponder Node
+PrimalItem_ChibiDino_RandomCraftable	x	100	Random Chibi-Dino
+PrimalItem_ChibiDino_RandomCraftable_Birthday	x	100	Random Chibi-Dino
+PrimalItem_ChibiDino_RandomCraftable_Common	x	100	Random Chibi-Dino (COMMON)
+PrimalItem_ChibiDino_RandomCraftable_FearEvolved	x	100	Random Chibi-Dino
+PrimalItem_ChibiDino_RandomCraftable_Legendary	x	100	Random Chibi-Dino (LEGENDARY)
+PrimalItem_ChibiDino_RandomCraftable_LoveEvolved	x	100	Random Chibi-Dino
+PrimalItem_ChibiDino_RandomCraftable_Rare	x	100	Random Chibi-Dino (RARE)
+PrimalItem_ChibiDino_RandomCraftable_SummerBash	x	100	Random Chibi-Dino
+PrimalItem_ChibiDino_RandomCraftable_TurkeyTrial	x	100	Random Chibi-Dino
+PrimalItem_ChibiDino_RandomCraftable_TurkeyTrial_Rare	x	100	Random Chibi-Dino (RARE)
+PrimalItem_ChibiDino_RandomCraftable_Uncommon	x	100	Random Chibi-Dino (UNCOMMON)
+PrimalItem_ChibiDino_RandomCraftable_VeryRare	x	100	Random Chibi-Dino (VERY RARE)
+PrimalItem_GasGrenade	x	10	Smoke Grenade
+PrimalItem_GlowStick	x	20	Glow Stick
+PrimalItem_PlantSpeciesZ_Grenade	x	100	Plant Species Z Fruit
+PrimalItem_PoisonGrenade	x	10	Poison Grenade
+PrimalItem_TekGrenade	x	10	Tek Grenade
+PrimalItem_TekGrenade_Gauntlet	x	10	Tek Grenade
+PrimalItem_WeaponAlarmTrap	x	10	Tripwire Alarm Trap
+PrimalItem_WeaponBola	x	10	Bola
+PrimalItem_WeaponBoomerang	x	10	Boomerang
+PrimalItem_WeaponBoomerang_Gauntlet	x	10	Boomerang
+PrimalItem_WeaponClusterGrenade	x	100	Cluster Grenade
+PrimalItem_WeaponClusterGrenade_Gauntlet	x	100	Cluster Grenade
+PrimalItem_WeaponElectronicBinoculars	x	100	Electronic Binoculars
+PrimalItem_WeaponFishingNet	x	10	Fish Net
+PrimalItem_WeaponFishingNet_BogMission	x	10	Fish Net
+PrimalItem_WeaponFishingNet_MaintainAfterCatch	x	10	Fish Net
+PrimalItem_WeaponFlareGun	x	10	Flare Gun
+PrimalItem_WeaponGrenade	x	10	Grenade
+PrimalItem_WeaponGrenade_Gauntlet	x	10	Grenade
+PrimalItem_WeaponLasso	x	10	Lasso
+PrimalItem_WeaponOilJar	x	10	Oil Jar
+PrimalItem_WeaponPoisonTrap	x	10	Tripwire Narcotic Trap
+PrimalItem_WeaponSpear	x	10	Spear
+PrimalItem_WeaponSpear_Flame_Gauntlet	x	10	Flaming Spear
+PrimalItem_WeaponSpear_Gauntlet	x	10	Spear
+PrimalItem_WeaponTekGravityGrenade	x	10	Tek Gravity Grenade
+PrimalItem_WeaponTripwireC4	x	10	Improvised Explosive Device

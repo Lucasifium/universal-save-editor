@@ -9,7 +9,7 @@ pub(super) const DONT_STARVE: Spec = Spec {
     accent: (200, 150, 70),
     kind: Some("Lua table"),
     markers: &["/playerinfo/data/sanity/current", "/map/persistdata/clock/numcycles"],
-    subtitle: "survival_1 (2, 3) from Documents\\Klei\\DoNotStarve\\save (base64 and zlib are removed and put back; the Lua text inside is edited by name). Health, hunger, sanity, temperature and the day count. Close the game first.",
+    subtitle: "survival_1 (2, 3) from Documents\\Klei\\DoNotStarve\\save. Health, hunger, sanity, the inventory, backpack and chests, the recipes learned, the season and the day count. Close the game first.",
     tiles: &[("Health", "/playerinfo/data/health/health"), ("Hunger", "/playerinfo/data/hunger/hunger"), ("Sanity", "/playerinfo/data/sanity/current")],
     sections: &[
         Section {

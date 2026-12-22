@@ -2,8 +2,9 @@
 //! and the "Max crafting materials" button. Shown below the world values of the Raft screen.
 
 use super::raft_items::items;
-use super::{panel, GameCtx};
-use crate::i18n::{tr, trf};
+use super::{columns, panel, GameCtx};
+use crate::i18n::{tr, tr_any, trf};
+use crate::json_view::pointer_escape;
 use crate::widgets::ListBox;
 use eframe::egui::{self, Ui};
 use serde_json::Value;
@@ -14,6 +15,23 @@ pub const ABOUT_PLAYER: &str = "Raises the planks, palm leaves, scrap, plastic, 
 
 /// Plain crafting materials: ids from the game's item table, all with a stack size of 20.
 const MATERIALS: &[i32] = &[19, 20, 21, 22, 23, 24, 25, 50, 53, 65, 66, 67, 70, 72, 73, 95, 125, 154, 155, 177, 178, 179, 239, 243, 246, 247, 254, 301, 307];
+
+/// Items that can be put into a free slot: everything that stacks, is worn by no use and has a name
+/// of its own. Trophies, recipes, hats and other one-off finds are left out.
+const ADDABLE: &[i32] = &[6, 8, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 31, 50, 51, 53, 65, 66, 67, 70, 73, 78, 91, 92, 95, 97, 98, 99, 104, 105, 106, 107, 108, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 125, 129, 130, 131, 132, 134, 136, 137, 138, 140, 154, 155, 162, 164, 165, 166, 167, 168, 172, 177, 178, 179, 186, 198, 199, 200, 201, 202, 207, 208, 210, 211, 215, 216, 217, 239, 243, 245, 246, 247, 248, 254, 276, 277, 283, 284, 286, 288, 289, 292, 294, 295, 301, 307, 308, 310, 327, 328, 329, 330, 341, 367, 512, 513, 528, 545, 564, 573, 574, 577, 578];
+
+/// What the research table can teach (blueprint finds and furniture that share a name are left out).
+const RECIPES: &[i32] = &[6, 8, 32, 36, 37, 42, 46, 47, 63, 64, 71, 77, 78, 79, 92, 100, 101, 109, 124, 154, 155, 162, 169, 170, 176, 178, 185, 186, 194, 195, 196, 197, 199, 207, 237, 238, 240, 242, 244, 245, 248, 249, 250, 251, 252, 259, 276, 290, 291, 295, 366, 367, 389, 391, 412, 415, 433, 434, 448, 449, 450, 451, 452, 453, 454, 461, 462, 463, 473, 474, 482, 483, 503, 557, 558, 559, 560, 628];
+
+/// `(id, name, stack)` of every item that can be added to a storage box.
+pub fn addable() -> impl Iterator<Item = (i32, &'static str, i32)> {
+    ADDABLE.iter().filter_map(|&id| item(id).map(|(n, stack)| (id, n, stack)))
+}
+
+/// `(id, name)` of every recipe that can be learned.
+pub fn recipes() -> impl Iterator<Item = (i32, &'static str)> {
+    RECIPES.iter().filter_map(|&id| item(id).map(|(n, _)| (id, n)))
+}
 
 pub fn item(id: i32) -> Option<(&'static str, i32)> {
     let t = items();
@@ -33,6 +51,8 @@ pub struct Stack {
 
 pub struct Chest {
     pub label: String,
+    /// Its place in `/Behaviours`, which its free slots are listed by.
+    pub at: usize,
     pub id: i64,
     pub stacks: Vec<Stack>,
 }
@@ -53,7 +73,7 @@ pub fn chests(root: &Value) -> Vec<Chest> {
                 Some(Stack { item, amount_ptr: format!("/Behaviours/{bi}/Slots/{si}/ItemAmount"), amount })
             })
             .collect();
-        out.push(Chest { label: trf("{0} #{1}", &[&item_name(block), &id]), id, stacks });
+        out.push(Chest { label: trf("{0} #{1}", &[&tr_any(&item_name(block)), &id]), at: bi, id, stacks });
     }
     out
 }
@@ -181,6 +201,29 @@ fn show_players(ui: &mut Ui, cx: &mut GameCtx) {
     }
 }
 
+fn recipes_to_learn(ui: &mut Ui, cx: &mut GameCtx) {
+    let mut open: Vec<&str> = cx.get("/Recipes to learn").and_then(Value::as_object).map(|m| recipes().map(|r| r.1).filter(|n| m.contains_key(*n)).collect()).unwrap_or_default();
+    if open.is_empty() {
+        return;
+    }
+    open.sort_by_key(|n| tr_any(n).to_lowercase());
+    let path = |n: &str| format!("/Recipes to learn/{}", pointer_escape(n));
+    let left: Vec<&str> = open.iter().copied().filter(|n| !cx.flag(&path(n))).collect();
+    if super::quick_action(ui, tr("Learn every recipe"), tr("Learns every recipe the research table can teach. Recipes from blueprints still have to be found."), !left.is_empty(), tr("Already done.")) {
+        left.iter().for_each(|n| cx.set(&path(n), true.into()));
+    }
+    panel(ui, "Recipes to learn", |ui| {
+        ui.weak(tr("Tick the ones to learn. No materials are used up."));
+        columns(ui, 220.0, open.len(), |ui, i| {
+            let p = path(open[i]);
+            let mut on = cx.flag(&p);
+            if ui.checkbox(&mut on, tr_any(open[i])).changed() {
+                cx.set(&p, on.into());
+            }
+        });
+    });
+}
+
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     if cx.root.pointer("/Users").is_some() {
         show_players(ui, cx);
@@ -199,7 +242,8 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         });
     }
     let boxes = chests(cx.root);
-    if !boxes.iter().all(|c| c.stacks.is_empty()) {
+    let free = |cx: &GameCtx, c: &Chest| cx.get(&format!("/New items/{}", c.at)).is_some();
+    if !boxes.iter().all(|c| c.stacks.is_empty() && !free(cx, c)) {
         if super::quick_button(ui, tr("Max crafting materials"), tr(ABOUT)) {
             max_materials(cx);
         }
@@ -215,7 +259,8 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             egui::ScrollArea::vertical().show_list(ui, "raft_storage", 420.0, |ui| {
                 for c in &boxes {
                     let rows: Vec<&Stack> = c.stacks.iter().filter(|s| q.is_empty() || item_name(s.item).to_lowercase().contains(&q)).collect();
-                    if rows.is_empty() {
+                    let room = q.is_empty() && free(cx, c);
+                    if rows.is_empty() && !room {
                         continue;
                     }
                     egui::CollapsingHeader::new(&c.label).id_salt(("raft_chest", c.id)).default_open(false).show(ui, |ui| {
@@ -226,11 +271,15 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
                                 ui.end_row();
                             }
                         });
+                        if room {
+                            super::add_to_slots_of(ui, cx, &format!("raft_add_{}", c.at), &format!("/New items/{}", c.at));
+                        }
                     });
                 }
             });
         });
     }
+    recipes_to_learn(ui, cx);
     for (p, many) in [("/ResearchTableWorld/LearnedItems", false), ("/ResearchTableWorld/ResearchedItems", true)] {
         let list = names(cx.root, p);
         if !list.is_empty() {
