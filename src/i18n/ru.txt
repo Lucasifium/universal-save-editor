@@ -1751,6 +1751,20 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: использовано {1} из {2} очков
 
+# src/game_ui/sims.rs
+
+Teaches this household's teens and grown-ups every listed skill they don't have, at its highest level. The packs a skill belongs to must be installed.
+= Обучает подростков и взрослых этой семьи всем навыкам из списка, которых у них нет, на максимальном уровне. Дополнения, к которым относятся навыки, должны быть установлены.
+
+Every listed skill is already learned.
+= Все навыки из списка уже изучены.
+
+Teach a skill:
+= Обучить навыку:
+
+Teach only skills from packs you have.
+= Обучайте только навыкам из дополнений, которые у вас есть.
+
 # src/game_ui/farming.rs
 
 Farming Simulator
