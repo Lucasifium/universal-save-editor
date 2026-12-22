@@ -27,6 +27,69 @@ struct VsBackend {
     dotnet: bool,
     /// Per leaf: was the number written as a float (`0.5`, `1.0`, `1E+21`)?
     float: Vec<bool>,
+    /// The golden eggs, replaced as a whole.
+    eggs: Option<Eggs>,
+}
+
+/// How the save writes the numbers of `/EggData`.
+#[derive(Clone, Debug)]
+struct Eggs {
+    leaf: usize,
+    /// The egg data the file came with.
+    held: Arc<Value>,
+    /// A whole bonus as `2` rather than `2.0`.
+    whole: bool,
+    /// The egg counts (`total`) as `20.0` rather than `20`.
+    float_total: bool,
+}
+
+const EGGS: &str = "/EggData";
+
+/// Every number of the egg data that is a bonus (`total` false) or a count (`total` true).
+fn egg_numbers(v: &Value, total: bool, f: &mut impl FnMut(&Number)) {
+    for (k, x) in v.as_object().into_iter().flatten() {
+        match x {
+            Value::Number(n) if (k == "total") == total => f(n),
+            Value::Object(_) => egg_numbers(x, total, f),
+            _ => {}
+        }
+    }
+}
+
+impl Eggs {
+    fn of(view: &Value, leaf: usize) -> Self {
+        let v = &view["EggData"];
+        let (mut whole, mut float_total) = (false, false);
+        egg_numbers(v, false, &mut |n| whole |= !is_float_text(&n.to_string()));
+        egg_numbers(v, true, &mut |n| float_total |= is_float_text(&n.to_string()));
+        Eggs { leaf, held: Arc::new(v.clone()), whole, float_total }
+    }
+
+    /// The egg data with its numbers in the save's style.
+    /// One that is as it was keeps its text (`held`).
+    fn styled(&self, v: Value, held: &Value, dotnet: bool) -> Value {
+        let Value::Object(m) = v else { return v };
+        let number = |k: &str, n: Number| {
+            let float = if k == "total" { self.float_total } else { !self.whole };
+            match n.as_f64() {
+                Some(f) if f.fract() != 0.0 => Value::Number(n),
+                Some(f) if dotnet && float => number_from(dotnet_number(f)),
+                Some(f) => number_from(js_number(f)),
+                None => Value::Number(n),
+            }
+        };
+        let style = |(k, x): (String, Value)| {
+            let x = match x {
+                Value::Number(n) => match held.get(&k) {
+                    Some(Value::Number(o)) if o.as_f64() == n.as_f64() => Value::Number(o.clone()),
+                    _ => number(&k, n),
+                },
+                x => self.styled(x, held.get(&k).unwrap_or(&Value::Null), dotnet),
+            };
+            (k, x)
+        };
+        Value::Object(m.into_iter().map(style).collect())
+    }
 }
 
 /// SHA-256 (FIPS 180-4).
@@ -222,6 +285,9 @@ impl Backend for VsBackend {
 
     /// An edited number in the style the game itself writes it, so the checksum matches.
     fn normalize(&self, leaf: usize, v: Value) -> Value {
+        if let Some(e) = self.eggs.as_ref().filter(|e| e.leaf == leaf) {
+            return e.styled(v, &e.held, self.dotnet);
+        }
         let Value::Number(n) = &v else { return v };
         let Some(f) = n.as_f64().filter(|f| f.is_finite()) else { return v };
         let int = n.as_i64().is_some() || n.as_u64().is_some();
@@ -313,7 +379,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut editable = HashMap::new();
     let mut float = Vec::new();
     register(&view, &mut String::new(), &mut editable, &mut float);
-    let backend = VsBackend { raw: Arc::new(d.to_vec()), at, dotnet, float };
+    let mut eggs = None;
+    if view.pointer(EGGS).is_some_and(Value::is_object) {
+        eggs = Some(Eggs::of(&view, float.len()));
+        editable.insert(EGGS.to_string(), float.len());
+        float.push(false);
+    }
+    let backend = VsBackend { raw: Arc::new(d.to_vec()), at, dotnet, float, eggs };
     let note = crate::i18n::trf(
         "Vampire Survivors save ({0} build): the checksum is worked out again when you save. The game reads the copy in \
          Steam\\userdata\\<account>\\1794680\\remote; close the game (and let Steam Cloud finish) before editing.",
@@ -388,6 +460,25 @@ mod tests {
         let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
         assert!(out.starts_with(r#"{"Version":15101,"Coins":300.0,"Kills":4,"checksum":""#), "{out}");
         assert!(parse(out.as_bytes()).is_ok());
+    }
+
+    #[test]
+    fn egg_data_keeps_the_saves_number_style() {
+        for (body, want) in [
+            (
+                r#"{"Version":15101,"Coins":1.0,"EggData":{"LAMA":{"maxHp":2.0,"luck":0.02,"total":4.0},"total":4.0},"checksum":""}"#,
+                r#""EggData":{"LAMA":{"maxHp":3.0,"luck":0.02,"total":5.0},"total":5.0}"#,
+            ),
+            (r#"{"Version":7220,"Coins":1,"EggData":{"LAMA":{"maxHp":2,"luck":0.02,"total":4},"total":4},"checksum":""}"#, r#""EggData":{"LAMA":{"maxHp":3,"luck":0.02,"total":5},"total":5}"#),
+        ] {
+            let raw = save(body);
+            let mut doc = parse(&raw).unwrap();
+            let new = serde_json::json!({"LAMA": {"maxHp": 3.0, "luck": 0.02, "total": 5}, "total": 5});
+            doc.set("/EggData", new).unwrap();
+            let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
+            assert!(out.contains(want), "{out}");
+            assert_eq!(parse(out.as_bytes()).unwrap().view, doc.view);
+        }
     }
 
     /// Real saves: `VS_SAVES` = files separated by `|`.

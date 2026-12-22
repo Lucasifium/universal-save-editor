@@ -915,6 +915,421 @@ Game screen: health, food, water and oxygen, battery charge, the inventory with 
 
 Game screen: health, food, water and oxygen, battery charge and the game mode
 = Écran du jeu : santé, nourriture, eau et oxygène, charge des batteries et le mode de jeu
+# # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
+
+Unlock every blueprint found
+= Débloquer tous les plans trouvés
+
+Pays off the blueprints already handed to the Collector, and adds no others.
+= Paie les plans déjà remis au Collectionneur, sans en ajouter d'autres.
+
+Unlock every blueprint
+= Débloquer tous les plans
+
+Every weapon, skill, mutation, aspect, outfit, head and upgrade. Those from an expansion need that expansion installed.
+= Toutes les armes, compétences, mutations, aspects, tenues, têtes et améliorations. Ceux d'une extension demandent qu'elle soit installée.
+
+Handed in. Cells put in so far: {0}
+= Remis. Cellules investies pour l'instant : {0}
+
+A ticked blueprint is paid off, so the item turns up in runs. Outfits and heads can be worn at the Tailor.
+= Un plan coché est payé, l'objet apparaît donc en partie. Les tenues et les têtes se portent chez le Tailleur.
+
+Finish the Legendary Forge
+= Terminer la Forge légendaire
+
+Puts in the cells for all three qualities: 500, 3,000 and 10,000.
+= Investit les cellules des trois qualités : 500, 3 000 et 10 000.
+
+Legendary Forge
+= Forge légendaire
+
+Cells for quality {0}
+= Cellules pour la qualité {0}
+
+Each quality has to be full before the next one can be raised.
+= Chaque qualité doit être pleine avant de pouvoir monter la suivante.
+
+Unlock all of Boss Rush
+= Débloquer tout le Boss Rush
+
+Opens every Boss Rush stage and every part of its statue.
+= Ouvre toutes les étapes du Boss Rush et toutes les pièces de sa statue.
+
+Boss Rush
+= Boss Rush
+
+Stages unlocked: {0} of {1}
+= Étapes débloquées : {0} sur {1}
+
+Statue parts unlocked: {0} of {1}
+= Pièces de statue débloquées : {0} sur {1}
+
+Stage {0}
+= Étape {0}
+
+Gold for the next run
+= Or pour la prochaine partie
+
+Boss Stem Cells active
+= Cellules souches de boss actives
+
+Runs won
+= Parties gagnées
+
+Next run
+= Prochaine partie
+
+Runs won in a row
+= Parties gagnées d'affilée
+
+Outfit
+= Tenue
+
+Gold is what the Gold Reserves upgrade carried over from the last run. Boss Stem Cells set the difficulty, so activate only as many as you own.
+= L'or est ce que l'amélioration Gold Reserves a gardé de la dernière partie. Les cellules souches de boss fixent la difficulté : n'en activez pas plus que vous n'en avez.
+
+Runes and Boss Stem Cells
+= Runes et cellules souches de boss
+
+Boss Stem Cells
+= Cellules souches de boss
+
+Runes open new paths between biomes. Each Boss Stem Cell makes one more difficulty available.
+= Les runes ouvrent de nouveaux chemins entre les biomes. Chaque cellule souche de boss rend une difficulté de plus disponible.
+
+Get every rune
+= Obtenir toutes les runes
+
+All the runes and the Training Room key. Boss Stem Cells are left as they are.
+= Toutes les runes et la clé de la salle d'entraînement. Les cellules souches de boss ne changent pas.
+
+Most gold in a run
+= Record d'or en une partie
+
+Most cells in a run
+= Record de cellules en une partie
+
+Cells earned
+= Cellules gagnées
+
+Cells spent
+= Cellules dépensées
+
+Cells lost
+= Cellules perdues
+
+Flasks used
+= Flasques utilisées
+
+Curses survived
+= Malédictions surmontées
+
+Teleports used
+= Téléportations utilisées
+
+Cursed chests opened
+= Coffres maudits ouverts
+
+Daily runs won
+= Parties quotidiennes gagnées
+
+Timed doors reached
+= Portes chronométrées atteintes
+
+No-hit doors reached
+= Portes sans dégâts atteintes
+
+HP Regeneration
+= Régénération de PV
+
+Life Steal
+= Vol de vie
+
+Melee Damage
+= Dégâts au corps à corps
+
+Ranged Damage
+= Dégâts à distance
+
+Elemental Damage
+= Dégâts élémentaires
+
+Attack Speed
+= Vitesse d'attaque
+
+Crit Chance
+= Chances de critique
+
+Engineering
+= Ingénierie
+
+Range
+= Portée
+
+Bagged materials
+= Matériaux dans le sac
+
+These are the stats before the bonuses a weapon class or an item works out during a wave.
+= Ce sont les stats avant les bonus qu'une classe d'arme ou un objet calcule pendant une vague.
+
+Danger levels
+= Niveaux de danger
+
+Unlock Danger 5 for every character
+= Débloquer Danger 5 pour tous les personnages
+
+Every character in the save can be played on any Danger level, on every map listed for them.
+= Chaque personnage de la sauvegarde peut être joué à tous les niveaux de danger, sur toutes les cartes indiquées pour lui.
+
+The highest Danger level each character can be started on. The game goes up to Danger 5.
+= Le niveau de danger le plus élevé auquel chaque personnage peut commencer. Le jeu va jusqu'à Danger 5.
+
+Covers the base game and every expansion this save already has something from.
+= Couvre le jeu de base et chaque extension dont cette sauvegarde a déjà quelque chose.
+
+A ticked character can be picked for a run.
+= Un personnage coché peut être choisi pour une partie.
+
+Unlock every character
+= Débloquer tous les personnages
+
+A ticked item can turn up in the shop and in crates.
+= Un objet coché peut apparaître en boutique et dans les caisses.
+
+Unlock every item
+= Débloquer tous les objets
+
+A ticked weapon can turn up in the shop.
+= Une arme cochée peut apparaître en boutique.
+
+Unlock every weapon
+= Débloquer toutes les armes
+
+Enemies killed from afar
+= Ennemis tués de loin
+
+Materials collected
+= Matériaux ramassés
+
+Trees killed
+= Arbres détruits
+
+Steps taken
+= Pas effectués
+
+Runs started
+= Parties commencées
+
+Dig sites dug up
+= Sites de fouille déterrés
+
+{0}: {1} golden eggs
+= {0} : {1} œufs dorés
+
+Each number is how many eggs went into that stat. The character's total and the save's total follow.
+= Chaque nombre est la quantité d'œufs mise dans cette stat. Le total du personnage et celui de la sauvegarde suivent.
+
+A ticked character can be played. Characters from an expansion need that expansion installed.
+= Un personnage coché est jouable. Ceux d'une extension demandent qu'elle soit installée.
+
+Stages
+= Niveaux
+
+Stages from an expansion need that expansion installed.
+= Les niveaux d'une extension demandent qu'elle soit installée.
+
+Unlock every stage
+= Débloquer tous les niveaux
+
+Hyper mode can be turned on for a ticked stage.
+= Le mode Hyper peut être activé sur un niveau coché.
+
+Unlock every Hyper mode
+= Débloquer tous les modes Hyper
+
+Weapons and passive items
+= Armes et objets passifs
+
+A ticked one can be offered when you level up. Evolutions need no unlocking, so they aren't listed.
+= Ce qui est coché peut être proposé à la montée de niveau. Les évolutions n'ont pas à être débloquées et ne sont donc pas listées.
+
+Arcanas also need the Randomazzo relic, and Darkanas the Darkasso.
+= Les arcanes demandent aussi la relique Randomazzo, et les Darkanas la Darkasso.
+
+Unlock every Arcana
+= Débloquer tous les arcanes
+
+Relics open up parts of the game such as Arcanas, Limit Break and new stages, so tick only what you want to skip ahead to.
+= Les reliques ouvrent des parties du jeu comme les arcanes, Limit Break et de nouveaux niveaux : ne cochez que ce que vous voulez avoir en avance.
+
+Every save starts with this one.
+= Toute sauvegarde commence avec celui-ci.
+
+Dead Cells save: its checksum and compression are handled for you. A run in progress is kept as it is, so change things between runs.
+= Sauvegarde de Dead Cells : la somme de contrôle et la compression sont gérées pour vous. Une partie en cours reste telle quelle, faites donc vos changements entre deux parties.
+
+Game screen: characters, items and weapons unlocked by name, the highest Danger level of every character, and the materials, level and stats of the run in progress
+= Écran du jeu : personnages, objets et armes débloqués par nom, niveau de danger maximal de chaque personnage, et matériaux, niveau et stats de la partie en cours
+
+Game screen: runes, Boss Stem Cells, every blueprint by name, the Legendary Forge, Boss Rush, outfits and statistics. The checksum is worked out again on save
+= Écran du jeu : runes, cellules souches de boss, tous les plans par nom, la Forge légendaire, Boss Rush, tenues et statistiques. La somme de contrôle est recalculée à l'enregistrement
+
+Game screen: coins, power-up ranks, golden eggs, and every character, stage, weapon, Arcana and relic by name. The checksum is worked out again on save.
+= Écran du jeu : pièces, rangs des améliorations, œufs dorés, et tous les personnages, niveaux, armes, arcanes et reliques par nom. La somme de contrôle est recalculée à l'enregistrement.
+
+# # src/game_ui/brotato.rs
+
+Brotato
+= Brotato
+
+Dead Cells
+= Dead Cells
+
+Crash Zone
+= Crash Zone
+
+The Abyss
+= The Abyss
+
+The Jungle
+= The Jungle
+
+# # src/game_ui/dead_cells.rs
+
+Weapons and skills
+= Armes et compétences
+
+Mutations
+= Mutations
+
+Aspects
+= Aspects
+
+Newer additions
+= Ajouts plus récents
+
+# src/game_ui/noita.rs
+
+A full flask or pouch holds 1000.
+= Une fiole ou une bourse pleine contient 1000.
+
+Always cast
+= Toujours lancé
+
+Container
+= Récipient
+
+Every spell already has unlimited uses.
+= Tous les sorts ont déjà des utilisations illimitées.
+
+Every spell in your wands and your bag can be cast without running out.
+= Tous les sorts de vos baguettes et de votre sac peuvent être lancés sans s'épuiser.
+
+Flasks and pouches
+= Fioles et bourses
+
+Heal fully
+= Soigner entièrement
+
+Health and gold
+= Santé et or
+
+Health is already full.
+= La santé est déjà au maximum.
+
+Keep the capacity at least as high as the last slot in use. A spell set to always cast goes off with every shot.
+= Gardez une capacité au moins égale au dernier emplacement utilisé. Un sort marqué « Toujours lancé » part à chaque tir.
+
+Noita
+= Noita
+
+Powder pouch
+= Bourse de poudre
+
+Sets health to the maximum.
+= Met la santé au maximum.
+
+Spells in the bag
+= Sorts dans le sac
+
+The game shows health as 25 times the number stored here.
+= Le jeu affiche la santé comme 25 fois le nombre enregistré ici.
+
+This wand has no spells.
+= Cette baguette n'a aucun sort.
+
+Unlimited uses for every spell
+= Utilisations illimitées pour tous les sorts
+
+Uses left
+= Utilisations restantes
+
+player.xml from the save00 folder. Close the game first.
+= player.xml du dossier save00. Fermez d'abord le jeu.
+
+Game screen: gold and health, each wand's statistics, every spell in your wands and bag by name (swap it for another, set its uses or make it always cast), and what the flasks and powder pouches hold (player.xml)
+= Écran de jeu : or et santé, statistiques de chaque baguette, tous les sorts des baguettes et du sac par leur nom (échangez-les, réglez leurs utilisations ou lancez-les à chaque tir) et contenu des fioles et des bourses de poudre (player.xml)
+
+# src/game_ui/simple: Rogue Legacy 2
+
+Aether
+= Éther
+
+Burdens needed (1 = normal)
+= Fardeaux requis (1 = normal)
+
+Enemy damage (1 = normal)
+= Dégâts des ennemis (1 = normal)
+
+Enemy health (1 = normal)
+= Santé des ennemis (1 = normal)
+
+First trait
+= Premier trait
+
+Second trait
+= Deuxième trait
+
+Game screen: gold, ore, aether and the Living Safe, the heir's name, class, weapon, talent, spell and traits, New Game Plus and the house rules (Player.rc2dat). The other files open as .NET data with every value by name
+= Écran de jeu : or, minerai, éther et coffre-fort vivant, nom, classe, arme, talent, sort et traits de l'héritier, New Game Plus et règles maison (Player.rc2dat). Les autres fichiers s'ouvrent en données .NET avec chaque valeur par son nom
+
+Gold given to Charon
+= Or donné à Charon
+
+Gold in the Living Safe
+= Or dans le coffre-fort vivant
+
+Heir's name
+= Nom de l'héritier
+
+Highest New Game Plus beaten
+= New Game Plus le plus élevé terminé
+
+House rules
+= Règles maison
+
+House rules on
+= Règles maison activées
+
+No contact damage
+= Pas de dégâts de contact
+
+No trait
+= Aucun trait
+
+No traits
+= Sans traits
+
+Speed while aiming (1 = normal)
+= Vitesse en visant (1 = normal)
+
+Talent
+= Talent
+
+Player.rc2dat from AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves (.NET BinaryFormatter, changed in place). Gold, ore and aether, the current heir and the house rules. Close the game first.
+= Player.rc2dat dans AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves (.NET BinaryFormatter, modifié sur place). Or, minerai et éther, l'héritier actuel et les règles maison. Fermez d'abord le jeu.
+
 # src/formats.rs
 
 Civilization VII save: unpacked for you and packed again on save. Each civilization's gold and influence are on the game screen; any other number can be found with Value search.
@@ -2850,9 +3265,6 @@ Bring it back from Value search
 Watches the file and refines with the test chosen in Value search as soon as the game writes it again
 = Surveille le fichier et affine avec le test choisi dans la Recherche de valeur dès que le jeu l'écrit à nouveau
 
-No luck? Try another number type, or
-= Pas de chance ? Essayez un autre type de nombre, ou
-
 The game saved, but you have unsaved changes here, so refining stopped. Revert or save them, then refine.
 = Le jeu a enregistré, mais vous avez des modifications non enregistrées ici, donc l'affinage s'est arrêté. Annulez-les ou enregistrez-les, puis affinez.
 
@@ -3752,9 +4164,6 @@ First village: stored resources
 Food
 = Nourriture
 
-GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>: health, level, experience, money, recovery items and materials of each used slot. Slot checksums are written again on save.
-= GAMEDATA de Documents\My Games\NieR Replicant ver.1.22474487139...\Steam\<account> : santé, niveau, expérience, argent, objets de soin et matériaux de chaque emplacement utilisé. Les sommes de contrôle des emplacements sont réécrites à l'enregistrement.
-
 Gadgets unlocked
 = Gadgets débloqués
 
@@ -4184,20 +4593,11 @@ Item limit
 Kaine 1: materials
 = Kaine 1: Matériaux
 
-Kaine 1: recovery items
-= Kaine 1: Objets de soin
-
 Kaine 2: materials
 = Kaine 2: Matériaux
 
-Kaine 2: recovery items
-= Kaine 2: Objets de soin
-
 Kaine 3: materials
 = Kaine 3: Matériaux
-
-Kaine 3: recovery items
-= Kaine 3: Objets de soin
 
 Karma
 = Karma
@@ -4271,26 +4671,14 @@ Money gain
 NieR (after ending D): materials
 = NieR (après la fin D): Matériaux
 
-NieR (after ending D): recovery items
-= NieR (après la fin D): Objets de soin
-
 NieR 1: materials
 = NieR 1: Matériaux
-
-NieR 1: recovery items
-= NieR 1: Objets de soin
 
 NieR 2: materials
 = NieR 2: Matériaux
 
-NieR 2: recovery items
-= NieR 2: Objets de soin
-
 NieR 3: materials
 = NieR 3: Matériaux
-
-NieR 3: recovery items
-= NieR 3: Objets de soin
 
 Pickup range
 = Portée de ramassage
@@ -4513,9 +4901,6 @@ Each custom character's level, experience, attribute points and the six attribut
 
 RQProfile.sav from %LOCALAPPDATA%\\RoboQuest\\Saved\\SaveGames. Wrenches, difficulty, class and statistics.
 = RQProfile.sav de %LOCALAPPDATA%\RoboQuest\Saved\SaveGames. Clés à molette, difficulté, classe et statistiques.
-
-Raises every material this slot already holds (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries.
-= Porte à 99, le maximum du jeu, chaque matériau que cet emplacement possède déjà (plantes, minerais, parties d'animaux, pièces de machines, récupération).
 
 Red orbs
 = Orbes rouges
@@ -8288,9 +8673,6 @@ Health (Endurance pool)
 
 Health (maximum)
 = Santé (maximum)
-
-Health (shown value = stored x 25)
-= Santé (valeur affichée = stockée x 25)
 
 Health (stored)
 = Santé (stockée)
@@ -12419,9 +12801,6 @@ The large key
 The level follows from experience; points not yet spent can be spent in the game. Vitality is the current value.
 = Le niveau découle de l'expérience ; les points non dépensés peuvent l'être en jeu. Vitalité est la valeur actuelle.
 
-The lists themselves are in the Tree tab.
-= Les listes elles-mêmes se trouvent dans l'onglet Arbre.
-
 The load menu shows the name, LV and time from undertale.ini in the same folder; the game itself loads file0.
 = Le menu de chargement affiche le nom, le LV et le temps de undertale.ini dans le même dossier ; le jeu charge file0.
 
@@ -14345,12 +14724,6 @@ Chapter 1
 Character & ship
 = Personnage et navire
 
-Characters bought
-= Personnages achetés
-
-Characters unlocked
-= Personnages débloqués
-
 Charm notches
 = Emplacements d'amulette
 
@@ -15220,9 +15593,6 @@ Hyper modes
 INT
 = INT
 
-Ichiban
-= Ichiban
-
 In the party
 = Dans le groupe
 
@@ -15282,9 +15652,6 @@ Item
 
 Item upgrades
 = Améliorations d'objets
-
-Items found
-= Objets trouvés
 
 JSON
 = JSON
@@ -16372,9 +16739,6 @@ Stagecoach armour
 Stagecoach wheels
 = Roues de diligence
 
-Stages unlocked
-= Niveaux débloqués
-
 Stalwart Shell
 = Stalwart Shell
 
@@ -16719,12 +17083,6 @@ Weapon AT
 
 Weapon Modding
 = Modification d'armes
-
-Weapons found
-= Armes trouvées
-
-Weapons unlocked
-= Armes débloquées
 
 Weaversong
 = Weaversong
@@ -28613,9 +28971,6 @@ Game screen: coins, each brother's level, experience, HP, BP, Power, Defense, Sp
 Game screen: coins, extra prestige, landing permissions, and the health, food, water, oxygen, sleep and morale of every colonist and the condition of every bot. Checked on public saves
 = Écran de jeu : pièces, prestige supplémentaire, autorisations d'atterrissage, et santé, nourriture, eau, oxygène, sommeil et moral de chaque colon ainsi que l'état de chaque robot. Vérifié sur des sauvegardes publiques
 
-Game screen: coins, power-up ranks and what's unlocked; the checksum is worked out again on save.
-= Écran de jeu : pièces, rangs des bonus et éléments débloqués ; la somme de contrôle est recalculée à l'enregistrement.
-
 Game screen: coins, removal and reroll tokens, spins, the floor, the rent due and the run's progress. The save's JSON lines are opened as one object keyed by each node's path and written back line by line. Checked on a public save
 = Écran de jeu : pièces, jetons de suppression et de relance, tours, étage, loyer dû et progression de la partie. Les lignes JSON de la sauvegarde sont ouvertes comme un seul objet indexé par le chemin de chaque nœud et réécrites ligne par ligne. Vérifié sur une sauvegarde publique
 
@@ -28871,9 +29226,6 @@ Game screen: gold, experience, ability scores, hit points, alignment, skills and
 Game screen: gold, gems, facility and weapon materials, and each officer's attack, defence, health and weapon-compatibility stars. The encrypted save is opened and both checksums kept right. Checked on a public save
 = Écran de jeu : or, gemmes, matériaux d'installations et d'armes, et attaque, défense, santé et étoiles de compatibilité d'arme de chaque officier. La sauvegarde chiffrée est ouverte et les deux sommes de contrôle maintenues correctes. Vérifié sur une sauvegarde publique
 
-Game screen: gold, health, each wand's statistics (mana, capacity, recharge, cast delay, spread) and its spells' uses left from player.xml. Checked on a public save
-= Écran de jeu : or, santé, statistiques de chaque baguette (mana, capacité, rechargement, délai de lancer, dispersion) et utilisations restantes de ses sorts depuis player.xml. Vérifié sur une sauvegarde publique
-
 Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secrets found and finished runs. Plain JSON; checked on a public save
 = Écran de jeu : or, fer, acier, sang, jotunjarn, minerais et bloodstone, secrets trouvés et parties terminées. JSON simple ; vérifié sur une sauvegarde publique
 
@@ -28927,9 +29279,6 @@ Game screen: health, food, water, sleep, the five skills and the day count. Chec
 
 Game screen: health, hunger, sanity, temperature, time alive and the day count. The base64 and zlib wrapper is removed and put back, and the Lua text inside is edited by name (the whole world opens for Tree editing; profile opens as JSON). Checked on a public save
 = Écran de jeu : santé, faim, santé mentale, température, temps de survie et nombre de jours. L'enveloppe base64 et zlib est retirée puis remise, et le texte Lua qu'elle contient est modifié par nom (tout le monde s'ouvre pour modification dans l'Arbre ; le profil s'ouvre en JSON). Vérifié sur une sauvegarde publique
-
-Game screen: health, level, experience and money of each used slot, plus recovery items and materials with a Max crafting materials button (99 each). Slot checksums are written again on save. Checked on a public save
-= Écran de jeu : santé, niveau, expérience et argent de chaque emplacement utilisé, plus objets de soin et matériaux avec un bouton Matériaux d'artisanat au maximum (99 chacun). Les sommes de contrôle des emplacements sont réécrites à l'enregistrement. Vérifié sur une sauvegarde publique
 
 Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (checked on a real early-access save; needs the compression library of any installed game, the same way the game reads it)
 = Écran de jeu : santé, oxygène, nourriture et eau avec leurs maximums, l'inventaire du joueur et chaque casier, véhicule et conteneur de stockage, modifiés sur place dans la sauvegarde (vérifié sur une vraie sauvegarde en accès anticipé ; nécessite la bibliothèque de compression de n'importe quel jeu installé, comme le fait le jeu pour la lire)
@@ -29459,9 +29808,6 @@ Neighborhood.iff (one per neighbourhood: UserData, UserData2 …)
 OKAMI (all 30 save slots in one file)
 = OKAMI (les 30 emplacements de sauvegarde dans un seul fichier)
 
-Opens as .NET data: gold (GoldCollected), ore (EquipmentOreCollected) and aether (RuneOreCollected) in Player.rc2dat, with every other value by name. Values are changed in place; there is no checksum
-= S'ouvre comme des données .NET : or (GoldCollected), minerai (EquipmentOreCollected) et éther (RuneOreCollected) dans Player.rc2dat, avec chaque autre valeur par nom. Les valeurs sont modifiées sur place ; il n'y a pas de somme de contrôle
-
 Opens as JSON (with its byte-order mark kept): the session in each slot, every value by name. Most numbers are stored as text ("4355"), so keep them in quotes
 = S'ouvre en JSON (avec son indicateur d'ordre des octets conservé) : la session de chaque emplacement, chaque valeur par nom. La plupart des nombres sont stockés sous forme de texte ("4355"), gardez-les donc entre guillemets
 
@@ -29494,9 +29840,6 @@ Opens as JSON: party, recruited stars, items, runes and story flags, every value
 
 Opens as JSON: the hex header and base64 wrapper are removed and put back, so every value is shown by name (health and special upgrades, keys, deaths, play time and the packed room, boss and item lists). Checked on a public save
 = S'ouvre en JSON : l'en-tête hexadécimal et l'enveloppe base64 sont retirés puis remis, si bien que chaque valeur est affichée par nom (améliorations de santé et spéciales, clés, morts, temps de jeu et listes compressées des salles, des boss et des objets). Vérifié sur une sauvegarde publique
-
-Opens as JSON: the run in progress and the progress file, every value by name
-= S'ouvre en JSON : la partie en cours et le fichier de progression, chaque valeur par nom
 
 Opens as JSON: unlocks, progression and stats, every value by name. The save's AES encryption is removed and put back on save (saves up to version 1.0.17)
 = S'ouvre en JSON : déblocages, progression et stats, chaque valeur par nom. Le chiffrement AES de la sauvegarde est retiré puis remis à l'enregistrement
@@ -29599,9 +29942,6 @@ The emulator's save folder: Snes9x keeps <ROM name>.srm in Saves\\, bsnes and hi
 
 The emulator's save folder: mGBA and VisualBoyAdvance-M keep <ROM name>.sav next to the ROM (or in the save folder set in their options)
 = Le dossier de sauvegarde de l'émulateur : mGBA et VisualBoyAdvance-M gardent <ROM name>.sav à côté de la ROM (ou dans le dossier de sauvegarde défini dans leurs options)
-
-The save's SHA-1 checksum and zlib packing are handled, so the unpacked data can be changed in the hex view or found with the value search (cells, gold) and saved back for the game to accept
-= La somme de contrôle SHA-1 et la compression zlib de la sauvegarde sont gérées, si bien que les données décompressées peuvent être modifiées dans la vue hexadécimale ou retrouvées avec la Recherche de valeur (cellules, or) et réenregistrées pour que le jeu les accepte.
 
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = Décompressée pour la Recherche de valeur (trouvez un nombre que vous connaissez, puis changez-le) ; recompressée à l'enregistrement
@@ -30292,9 +30632,6 @@ type a name for the backup
 
 {0} other files (routes, tutorials, run info) are in the pack too: Tools › Open another file in this archive.
 = {0} autres fichiers (itinéraires, tutoriels, infos de partie) sont aussi dans le paquet : Outils › Ouvrir un autre fichier de cette archive.
-
-{0} places hold that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left.
-= {0} emplacements contiennent ce nombre. Modifiez-le dans le jeu (dépensez ou gagnez-en), enregistrez, saisissez le nouveau nombre et appuyez sur Affiner. Recommencez jusqu'à ce qu'il en reste peu.
 
 {0} s. Big saves take a moment.
 = {0} s. Les grosses sauvegardes prennent un moment.
@@ -39738,9 +40075,6 @@ This looks like an encrypted Kingdom Hearts III save, but the Steam account that
 FANTASIAN Neo Dimension save: one save slot is open, decrypted (Tools › Open another file in this archive lists the others). It is encrypted again on save and the other slots are left as they were.
 = Sauvegarde de FANTASIAN Neo Dimension : un emplacement est ouvert, déchiffré (Outils › Ouvrir un autre fichier de cette archive liste les autres). Il est rechiffré à l'enregistrement et les autres emplacements restent tels quels.
 
-Dead Cells save: its checksum and compression are handled for you. The values inside are hxbit binary data, so use the value search to find gold or cells.
-= Sauvegarde de Dead Cells : sa somme de contrôle et sa compression sont gérées pour toi. Les valeurs à l'intérieur sont des données binaires hxbit ; utilise donc la recherche de valeur pour trouver l'or ou les cellules.
-
 DOOM Eternal save: decrypted with your Steam account and encrypted again on save. game.details carries a checksum the editor doesn't work out, so change values in profile.bin. Close the game first and turn Steam Cloud off for it.
 = Sauvegarde de DOOM Eternal : déchiffrée avec ton compte Steam et rechiffrée à l'enregistrement. game.details porte une somme de contrôle que l'éditeur ne calcule pas ; modifie donc les valeurs dans profile.bin. Ferme d'abord le jeu et désactive Steam Cloud pour lui.
 
@@ -40697,6 +41031,30 @@ Magic and abilities
 Learn all magic
 = Apprendre toute la magie
 
+Raises every material (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries. Ones this slot doesn't have yet are added too.
+= Porte à 99, le maximum du jeu, chaque matériau (plantes, minerais, parties d'animaux, pièces de machines, récupération). Ceux que cet emplacement n'a pas encore sont ajoutés aussi.
+
+Seeds and crops
+= Graines et récoltes
+
+Bait and fish
+= Appâts et poissons
+
+Pick a level for a weapon you don't have to add it. Weapons you own can't be taken away.
+= Choisissez un niveau pour une arme que vous n'avez pas afin de l'ajouter. Les armes que vous possédez ne peuvent pas être retirées.
+
+Game screen: health, level, experience and money of each used slot, every weapon and its level, recovery items, seeds, crops, bait, fish and materials, with a Max crafting materials button (99 each)
+= Écran du jeu : santé, niveau, expérience et argent de chaque emplacement utilisé, toutes les armes et leur niveau, objets de soin, graines, récoltes, appâts, poissons et matériaux, avec un bouton pour mettre les matériaux au maximum (99 chacun)
+
+GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>: health, level, experience, money, weapons, items, seeds, crops, bait and fish of each used slot.
+= GAMEDATA de Documents\My Games\NieR Replicant ver.1.22474487139...\Steam\<account> : santé, niveau, expérience, argent, armes, objets, graines, récoltes, appâts et poissons de chaque emplacement utilisé.
+
+Raises the lumber, cloth, metals, glass, plastics, hides, stones, nails and wire in the bag to 500, the most it holds of each. High-density Metal, gems, ingots, insects and key items are left alone.
+= Porte à 500, le maximum du sac, le bois, le tissu, les métaux, le verre, les plastiques, les peaux, les pierres, les clous et le fil de fer. Le High-density Metal, les gemmes, les lingots, les insectes et les objets clés restent tels quels.
+
+What the party carries, up to the most the bag holds of each. Items in the item box, gear and key items aren't in this list.
+= Ce que le groupe transporte, jusqu'au maximum du sac pour chaque objet. Les objets du coffre, l'équipement et les objets clés ne figurent pas dans cette liste.
+
 A PC save (data000.sav and the other slots).
 = Une sauvegarde PC (data000.sav et les autres emplacements).
 
@@ -40989,33 +41347,6 @@ Shuffle
 
 Uses left (-1: unlimited)
 = Utilisations restantes (-1 : illimité)
-
-player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells (by its slot among the carried items; slots holding flasks stay empty) can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
-= player.xml du dossier save00 (fermez d'abord le jeu). Or et santé (le jeu affiche 25 fois la valeur enregistrée), les statistiques de chaque baguette et les utilisations restantes de chaque sort. Les sorts d'une baguette (selon son emplacement parmi les objets portés ; les emplacements de fioles restent vides) ne peuvent pas être ajoutés ni retirés ici, et sa capacité doit rester au moins égale au nombre de sorts. Les atouts sont des entités dans le fichier, dans l'arborescence.
-
-Slot 1 spells
-= Sorts de l'emplacement 1
-
-Slot 2 spells
-= Sorts de l'emplacement 2
-
-Slot 3 spells
-= Sorts de l'emplacement 3
-
-Slot 4 spells
-= Sorts de l'emplacement 4
-
-Slot 5 spells
-= Sorts de l'emplacement 5
-
-Slot 6 spells
-= Sorts de l'emplacement 6
-
-Slot 7 spells
-= Sorts de l'emplacement 7
-
-Slot 8 spells
-= Sorts de l'emplacement 8
 
 # src/game_ui/last_epoch.rs
 
@@ -43080,6 +43411,96 @@ These are the game's own variable names; values inside characters or other objec
 Ren'Py persistent data
 = Données communes de Ren'Py
 
+All differences
+= Toutes les différences
+
+Another save of this game has {0} named values, but it isn't the same size, so they may sit elsewhere in this one.
+= Une autre sauvegarde de ce jeu a {0} valeurs nommées, mais sa taille est différente : elles peuvent se trouver ailleurs dans celle-ci.
+
+Any number
+= N'importe quel nombre
+
+Check against which save?
+= Vérifier avec quelle sauvegarde ?
+
+Checked against {0}: {1} › {2} possible locations.
+= Vérifié avec {0} : {1} › {2} emplacements possibles.
+
+Don't know the name? Tools › Compare with another save lists what changed between an older save and this one.
+= Vous ne connaissez pas le nom ? Outils › Comparer avec une autre sauvegarde montre ce qui a changé entre une sauvegarde plus ancienne et celle-ci.
+
+Don't use them here
+= Ne pas les utiliser ici
+
+Every place in the file is still possible. Change the value in the game, save, then refine with Increased, Decreased or Changed.
+= Tous les emplacements du fichier sont encore possibles. Changez la valeur dans le jeu, enregistrez, puis affinez avec Augmenté, Diminué ou Modifié.
+
+Higher in the other save
+= Plus élevé dans l'autre sauvegarde
+
+Looks for the number in every size and as a decimal number, so you don't have to know how the game stores it
+= Cherche le nombre dans toutes les tailles et comme nombre décimal ; inutile de savoir comment le jeu l'enregistre
+
+Lower in the other save
+= Plus bas dans l'autre sauvegarde
+
+No luck? Untick Aligned or try Big-endian. A game can also keep its number multiplied or hidden: start with Unknown starting value instead, or
+= Pas de chance ? Décochez Aligné ou essayez Big-endian. Un jeu peut aussi multiplier ou masquer son nombre : commencez alors par Valeur de départ inconnue, ou
+
+Nothing holds that number. Untick Aligned, try Big-endian below, or start with Unknown starting value. Some games keep a number multiplied (12.50 as 1250) or as text.
+= Aucun emplacement ne contient ce nombre. Décochez Aligné, essayez Big-endian ci-dessous ou commencez par Valeur de départ inconnue. Certains jeux enregistrent un nombre multiplié (12,50 devient 1250) ou sous forme de texte.
+
+Part of a name or a value. For numbers: =250 finds exactly 250, >100 and <5 more or less, 10..20 a range. Put a name in front to look only there: gold >100
+= Partie d'un nom ou d'une valeur. Pour les nombres : =250 trouve exactement 250, >100 et <5 plus ou moins, 10..20 un intervalle. Mettez un nom devant pour ne chercher que là : gold >100
+
+Pick an older or newer save of the same game. The test above is applied to that save, and only the places that pass it are kept; this save stays open.
+= Choisissez une sauvegarde plus ancienne ou plus récente du même jeu. Le critère ci-dessus lui est appliqué et seuls les emplacements qui y répondent sont gardés ; cette sauvegarde reste ouverte.
+
+Refine with another save…
+= Affiner avec une autre sauvegarde…
+
+The editor doesn't know this format, so the names are places in the file and the numbers are its best guess. Click a place to see it in the grid and name it.
+= L'éditeur ne connaît pas ce format : les noms sont des emplacements du fichier et les nombres sont estimés. Cliquez sur un emplacement pour le voir dans la grille et le nommer.
+
+The packed data in this file can be read, but not changed: the file has a checksum or layout of its own that the editor can't write to match, so the game would refuse it.
+= Les données compressées de ce fichier peuvent être lues, mais pas modifiées : le fichier a une somme de contrôle ou une structure propre que l'éditeur ne peut pas reproduire, et le jeu le refuserait.
+
+The two saves differ in size, so a value may sit in another place in each.
+= Les deux sauvegardes n'ont pas la même taille : une valeur peut se trouver à un autre emplacement dans chacune.
+
+These names come from another save of this game. Check that the numbers look right before you change one: some games move their data around.
+= Ces noms viennent d'une autre sauvegarde de ce jeu. Vérifiez que les nombres semblent justes avant d'en changer un : certains jeux déplacent leurs données.
+
+This is a picture ({0}), not a save. Games often keep one next to the save it was taken for: look for a file with a similar name.
+= C'est une image ({0}), pas une sauvegarde. Les jeux la placent souvent à côté de la sauvegarde correspondante : cherchez un fichier au nom semblable.
+
+This is a program or one of its libraries, not a save.
+= C'est un programme ou une de ses bibliothèques, pas une sauvegarde.
+
+This is a {0} archive. Unpack it first, then open the files inside.
+= C'est une archive {0}. Décompressez-la d'abord, puis ouvrez les fichiers qu'elle contient.
+
+This save is plain text. Find a number or a name you know, change it here and save; leave the lines and punctuation around it as they are.
+= Cette sauvegarde est du texte brut. Cherchez un nombre ou un nom que vous connaissez, changez-le ici et enregistrez ; laissez les lignes et la ponctuation autour telles quelles.
+
+Try them here
+= Les essayer ici
+
+there is more data after this part and nothing the editor knows says where it starts, so a changed file wouldn't load
+= d'autres données suivent cette partie et l'éditeur ne sait pas où leur position est notée ; un fichier modifié ne se chargerait pas
+
+this file has a checksum or signature the editor can't work out, so the game would refuse a changed file
+= ce fichier a une somme de contrôle ou une signature que l'éditeur ne peut pas calculer ; le jeu refuserait un fichier modifié
+
+{0} places hold that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left. Have an older save with another number? Type that number and press Refine with another save.
+= {0} emplacements contiennent ce nombre. Modifiez-le dans le jeu (dépensez ou gagnez-en), enregistrez, saisissez le nouveau nombre et appuyez sur Affiner. Recommencez jusqu'à ce qu'il en reste peu. Vous avez une sauvegarde plus ancienne avec un autre nombre ? Saisissez ce nombre et appuyez sur Affiner avec une autre sauvegarde.
+
+{0} possible locations
+= {0} emplacements possibles
+
+The start of this file holds a number the editor doesn't know. If the game refuses the changed save, that number is probably a checksum: restore the backup.
+= Le début de ce fichier contient un nombre que l'éditeur ne connaît pas. Si le jeu refuse la sauvegarde modifiée, il s'agit sans doute d'une somme de contrôle : restaurez la copie de secours.
+
 Minor
 = Mineure
 
@@ -43133,4 +43554,3 @@ Naninovel
 
 Twine
 = Twine
-
