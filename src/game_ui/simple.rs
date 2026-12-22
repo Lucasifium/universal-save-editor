@@ -1200,16 +1200,17 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     // The Pixel Remasters share one screen, but an item's id means something else in each game.
                     let ffpr = (s.name == "Final Fantasy Pixel Remaster (I-VI)").then(|| crate::fmt::ffpr_names::which_game(cx.root)).flatten();
                     let named = |id: &str| ffpr.zip(id.parse().ok()).and_then(|(game, id)| crate::fmt::ffpr_names::item_name(game, id));
-                    let mut shown: Vec<(String, &String)> = list.iter().map(|(id, p)| (named(id).map_or_else(|| name_of(l, id), str::to_string), p)).filter(|(name, _)| q.is_empty() || name.to_lowercase().contains(&q)).collect();
-                    // A to Z, as the other lists of names are; entries without a name of their
-                    // own ("Item 302") after the named ones. Each list keeps its rows in place
-                    // while it is edited, as names don't change.
-                    let unnamed: std::collections::HashSet<&str> = list.iter().filter(|(id, _)| (ffpr.is_some() || !l.names.is_empty()) && id.parse::<f64>().is_ok() && named(id).is_none() && !l.names.iter().any(|(i, _)| i == id)).map(|(_, p)| p.as_str()).collect();
                     // Names the game gives its own items are left as they are rather than translating
                     // the few that match a word of the editor.
                     let translated = ffpr.is_none()
                         && if l.names.is_empty() { crate::i18n::mostly_known(list.iter().map(|(id, _)| id.as_str())) } else { crate::i18n::mostly_known(l.names.iter().map(|(_, n)| *n)) };
-                    shown.sort_by(|a, b| unnamed.contains(a.1.as_str()).cmp(&unnamed.contains(b.1.as_str())).then_with(|| natural_cmp(&a.0, &b.0)));
+                    let mut shown: Vec<(String, &String)> = list.iter().map(|(id, p)| (named(id).map_or_else(|| name_of(l, id), str::to_string), p)).filter(|(name, _)| q.is_empty() || name.to_lowercase().contains(&q) || (translated && tr_any(name).to_lowercase().contains(&q))).collect();
+                    // A to Z, as the other lists of names are; entries without a name of their
+                    // own ("Item 302") after the named ones. Each list keeps its rows in place
+                    // while it is edited, as names don't change.
+                    let unnamed: std::collections::HashSet<&str> = list.iter().filter(|(id, _)| (ffpr.is_some() || !l.names.is_empty()) && id.parse::<f64>().is_ok() && named(id).is_none() && !l.names.iter().any(|(i, _)| i == id)).map(|(_, p)| p.as_str()).collect();
+                    let label = |name: &str| -> String { if translated { tr_any(name).to_string() } else { name.to_string() } };
+                    shown.sort_by(|a, b| unnamed.contains(a.1.as_str()).cmp(&unnamed.contains(b.1.as_str())).then_with(|| natural_cmp(&label(&a.0), &label(&b.0))));
                     // In columns where the window is wide, so a long list doesn't leave most of the panel empty;
                     // a long one scrolls in a box of steady size, as the other screens' lists do.
                     crate::widgets::ListBox::show_list(egui::ScrollArea::vertical(), ui, ("simple_list_box", i, li), 420.0, |ui| super::row_columns(ui, 380.0, shown.len(), |ui, range, col| {

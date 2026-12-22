@@ -2458,6 +2458,8 @@ mod tests {
 
     #[test]
     fn friendly_words() {
+        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
+        crate::i18n::set(Some("en"));
         assert_eq!(words("MetaCardPointsCommon"), "Meta card points common");
         assert_eq!(words("current_health"), "Current health");
         assert_eq!(fmt_num(1234567.0), "1,234,567");
@@ -2519,7 +2521,17 @@ fn levels_as_saved<'a>(cur: &Value, levels: &[(&'a str, Value)]) -> Vec<(&'a str
 /// Only when even one column is too narrow (a phone) is a name shortened, and its full text shows
 /// on hover.
 pub(super) fn fit_rows(ui: &mut Ui, cx: &mut GameCtx, id: impl std::hash::Hash + Copy, rows: &[(String, String)], width: f32, extra: f32) {
-    let translated = crate::i18n::mostly_known(rows.iter().map(|(l, _)| l.as_str()));
+    // Decided on the longest list shown here, so typing in a filter doesn't change the language of
+    // the rows that stay.
+    let memo = ui.id().with((id, "translated", crate::i18n::current_index()));
+    let translated = match ui.data(|d| d.get_temp::<(usize, bool)>(memo)) {
+        Some((longest, t)) if longest > rows.len() => t,
+        _ => {
+            let t = crate::i18n::mostly_known(rows.iter().map(|(l, _)| l.as_str()));
+            ui.data_mut(|d| d.insert_temp(memo, (rows.len(), t)));
+            t
+        }
+    };
     let rows: Vec<(&str, &str)> = rows.iter().filter(|(_, p)| cx.get(p).is_some()).map(|(l, p)| (if translated { tr_any(l) } else { l.as_str() }, p.as_str())).collect();
     if rows.is_empty() {
         return;
