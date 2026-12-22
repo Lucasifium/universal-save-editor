@@ -29367,9 +29367,6 @@ Game screen: money (in copper), the crafting room, tavern floor and cellar upgra
 e.g. grape
 = p. ej. grape
 
-Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone.
-= Solo aparecen los objetos que ya llevas, hasta 99 de cada uno. Los objetos de valor y los conocimientos no se tocan.
-
 Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place. Read from sample saves
 = Pantalla del juego: dinero (hojas), nivel, EXP, JP y PV/PH actuales de los ocho viajeros, equipo, habilidades de apoyo, habilidades de oficio aprendidas y cantidades de objetos por nombre, cambiados en su sitio.
 
@@ -30970,14 +30967,8 @@ e.g. ribbon
 e.g. First Steps
 = p. ej. First Steps
 
-Gil, items, party records and each character's level, experience, HP/MP and base stats, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
-= Gil, objetos, registros del grupo y el nivel, la experiencia, los PV/PM y las estadísticas base de cada personaje, de todas las partidas guardadas del archivo. La pantalla de carga guarda su propio resumen, que se actualiza la próxima vez que guardes en el juego.
-
 e.g. potion
 = p. ej. potion
-
-Only items you already carry are listed, up to 99 of each. Key items and cards are left alone.
-= Solo aparecen los objetos que ya llevas, hasta 99 de cada uno. Los objetos clave y las cartas no se tocan.
 
 Frogs caught
 = Ranas capturadas
@@ -41031,6 +41022,15 @@ Magic and abilities
 
 Learn all magic
 = Aprender toda la magia
+
+Gil, items, party records and each character's level, experience, HP/MP, base stats and abilities, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
+= Gil, objetos, registros del grupo y el nivel, la experiencia, los PV/PM, las estadísticas base y las habilidades de cada personaje, de todas las partidas guardadas del archivo. La pantalla de carga guarda su propio resumen, que se actualiza la próxima vez que guardes en el juego.
+
+Up to 99 of each, including ones you don't have yet. Key items and cards are left alone.
+= Hasta 99 de cada uno, incluidos los que aún no tienes. Los objetos clave y las cartas no se tocan.
+
+Up to 99 of each. Valuables, knowledge and things a side story may ask for can't be added.
+= Hasta 99 de cada uno. No se pueden añadir objetos de valor, conocimientos ni cosas que pueda pedir una historia secundaria.
 
 AP earned toward each ability. It is learned once the number is full.
 = AP acumulados para cada habilidad. Se aprende cuando el número está completo.

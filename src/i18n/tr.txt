@@ -29356,9 +29356,6 @@ Game screen: money (in copper), the crafting room, tavern floor and cellar upgra
 e.g. grape
 = örn. grape
 
-Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone.
-= Yalnızca hâlihazırda taşıdığınız eşyalar listelenir, her birinden en çok 99. Değerli eşyalar ve bilgiler olduğu gibi kalır.
-
 Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place. Read from sample saves
 = Oyun ekranı: para (yaprak), sekiz gezginin seviyesi, EXP, JP ve mevcut HP/SP değerleri, ekipman, destek yetenekleri, öğrenilmiş meslek yetenekleri ve ada göre eşya sayıları, yerinde değiştirilir.
 
@@ -30962,14 +30959,8 @@ e.g. ribbon
 e.g. First Steps
 = örn. First Steps
 
-Gil, items, party records and each character's level, experience, HP/MP and base stats, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
-= Gil, eşyalar, grup rekorları ile dosyadaki her kayıtlı oyun için her karakterin seviyesi, deneyimi, HP/MP'si ve temel istatistikleri. Yükleme ekranı kendi özetini tutar; bu özet oyunda bir sonraki kaydetmenizde güncellenir.
-
 e.g. potion
 = örn. potion
-
-Only items you already carry are listed, up to 99 of each. Key items and cards are left alone.
-= Yalnızca hâlihazırda taşıdığınız eşyalar listelenir, her birinden en çok 99. Anahtar eşyalar ve kartlar olduğu gibi kalır.
 
 Frogs caught
 = Yakalanan kurbağalar
@@ -41030,6 +41021,15 @@ Magic and abilities
 
 Learn all magic
 = Tüm büyüleri öğren
+
+Gil, items, party records and each character's level, experience, HP/MP, base stats and abilities, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
+= Gil, eşyalar, grup rekorları ile dosyadaki her kayıtlı oyun için her karakterin seviyesi, deneyimi, HP/MP'si, temel istatistikleri ve yetenekleri. Yükleme ekranı kendi özetini tutar; bu özet oyunda bir sonraki kaydetmenizde güncellenir.
+
+Up to 99 of each, including ones you don't have yet. Key items and cards are left alone.
+= Henüz sahip olmadıklarınız dahil her birinden en çok 99. Anahtar eşyalar ve kartlar olduğu gibi kalır.
+
+Up to 99 of each. Valuables, knowledge and things a side story may ask for can't be added.
+= Her birinden en çok 99. Değerli eşyalar, bilgiler ve bir yan hikâyenin isteyebileceği şeyler eklenemez.
 
 AP earned toward each ability. It is learned once the number is full.
 = Her yetenek için kazanılan AP. Sayı dolduğunda yetenek öğrenilir.
