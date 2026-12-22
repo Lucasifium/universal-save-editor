@@ -3,7 +3,7 @@ tab = "Jesse"
 accent = [190, 60, 40]
 kind = "Unreal Engine save (HMPlayerSaveGame)"
 markers = ["/SaveGame/AccumulatedXP", "/SaveGame/AvailablePerkPoints", "/SaveGame/CurrentLevel"]
-subtitle = 'PlayerStateSave.sav from AppData\Local\HighMoon\Saved\SaveGames. Experience, level and perk points. Close the game first.'
+subtitle = 'PlayerStateSave.sav from AppData\Local\HighMoon\Saved\SaveGames. Experience, level, perk points and money. Close the game first.'
 tiles = [
     ["Perk points", "/SaveGame/AvailablePerkPoints"],
     ["Level", "/SaveGame/CurrentLevel"],

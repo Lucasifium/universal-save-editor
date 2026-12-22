@@ -1,0 +1,28 @@
+name = "TransOcean: The Shipping Company"
+tab = "Company"
+accent = [50, 120, 170]
+kind = "TransOcean save"
+markers = ["/Finances/credits", "/Company/reputation"]
+subtitle = '''<name>.sav from Documents\TransOcean\Savegames. The company's money and reputation, and every ship's fuel and condition. Close the game first.'''
+tiles = [
+    ["Money", "/Finances/credits"],
+    ["Reputation", "/Company/reputation"],
+]
+
+[[sections]]
+title = "Company"
+rows = [
+    ["Company name", "/Company/companyName"],
+    ["Money", "/Finances/credits"],
+    ["Reputation", "/Company/reputation"],
+    ["Contracts completed", "/Company/fulfilledCompanyContracts"],
+]
+
+[[tables]]
+title = "Ships"
+path = "/Ships"
+name = ["/shipName"]
+cols = [
+    ["Fuel", "/fuelLoaded_float"],
+    ["Condition (0 to 1)", "/floatCondition"],
+]

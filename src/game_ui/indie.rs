@@ -107,6 +107,7 @@ pub fn silksong(ui: &mut Ui, cx: &mut GameCtx) {
             cx.tile(ui, cap, &k(key), accent);
         }
     });
+    super::crafting::offer(super::Game::Silksong, ui, cx);
     if let (Some(h), Some(m)) = (cx.num(&k("health")), cx.num(&k("maxHealth"))) {
         meter(ui, "Masks", h, m, accent);
     }

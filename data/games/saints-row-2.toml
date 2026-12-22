@@ -1,0 +1,17 @@
+name = "Saints Row 2"
+tab = "Boss"
+accent = [130, 70, 190]
+kind = "Saints Row 2 save"
+markers = ["/Player/Cash"]
+subtitle = '''A .bbsave file from AppData\Local\THQ\Saints Row 2. Your cash, in dollars. Keep the file name as it is, the game reads it for the list of saves. Close the game first.'''
+tiles = [
+    ["Cash", "/Player/Cash"],
+    ["Completed (%)", "/Player/Completed (%)"],
+]
+
+[[sections]]
+title = "Boss"
+rows = [
+    ["Cash", "/Player/Cash"],
+    ["Completed (%)", "/Player/Completed (%)"],
+]

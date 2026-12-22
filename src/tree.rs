@@ -611,13 +611,12 @@ impl TreeDoc {
         std::mem::take(&mut self.derived_log)
     }
 
-    /// Allowed values for a field shown as a drop-down, if it has a fixed list.
     /// Would this value be taken?
-    #[cfg(test)]
     pub fn check(&self, ptr: &str, v: &Value) -> Result<(), String> {
         self.editable.get(ptr).map_or(Ok(()), |&leaf| self.backend.check_with(leaf, v, &self.view))
     }
 
+    /// Allowed values for a field shown as a drop-down, if it has a fixed list.
     pub fn choices(&self, ptr: &str) -> Option<Arc<Vec<String>>> {
         let leaf = *self.editable.get(ptr)?;
         self.backend.choices(leaf, &self.view)

@@ -1,4 +1,5 @@
 use super::super::{List, Max, Section, Shape, Spec, Table};
+use crate::i18n::tx;
 
 // ------------------------------------------------------------------ Dave the Diver
 
@@ -631,6 +632,22 @@ pub(super) const MOONLIGHTER: Spec = Spec {
     ],
 };
 
+/// The backpack's crafting materials with their stack sizes, from the Crafting Materials page of
+/// the Moonlighter wiki and each item's own page ("Flamable Dust" is the game's own spelling).
+pub(in crate::game_ui::simple) const MOONLIGHTER_BACKPACK: List = List {
+    title: "Backpack",
+    path: "/gameSlot/willInventory",
+    shape: Shape::Array { id_key: "name", qty_keys: &["quantity"], empty: &[""] },
+    names: &[],
+    max: Some(Max {
+        ids: &["Broken Sword", "Rune Tool", "Fabric", "Foundry Rests", "Whetstone", "Root", "Teethstone", "Vine", "Water Sphere", "Rich Jelly", "Golem Chisel", "Hardened Steel", "Iron Bar", "Ancient Wood", "Desert Rope", "Desert Steel Ingot", "Fire Gem", "Fireproof Cloth", "Flammable Dust", "Flamable Dust", "Insulating Dust", "Magnetite", "Thermo Magnetic Engine", "Magic Wood", "Old Bulb", "Preserved Root", "Pure Acid", "Straw", "Conductor Metal", "Copper Reel", "Strong Leaves", "Electric Jelly", "Fire Jelly", "Gold Strands", "Welding Gun", "Wires", "Treated Wood", "Triple Cell Battery", "Venom Jelly", "Wolfram Rock", "Small Spectral Flame", "Ancient Sacred Volume", "Dimensional Resistant Glass", "Jewels", "Dimensional Garbage", "Dimensional Res. Mineral Ore", "Fossil Bone", "Dimensional Resistant Metal", "Carbon Fiber Plate", "Heavy Metal Plates"],
+        cap: 5,
+        caps: &[("Whetstone", 10), ("Root", 10), ("Teethstone", 10), ("Vine", 10), ("Water Sphere", 10), ("Rich Jelly", 10), ("Iron Bar", 10), ("Fire Gem", 10), ("Fireproof Cloth", 10), ("Flammable Dust", 10), ("Flamable Dust", 10), ("Insulating Dust", 10), ("Magnetite", 10), ("Magic Wood", 10), ("Pure Acid", 10), ("Conductor Metal", 10), ("Strong Leaves", 10), ("Electric Jelly", 10), ("Fire Jelly", 10), ("Gold Strands", 10), ("Wires", 10), ("Venom Jelly", 10), ("Dimensional Resistant Metal", 10), ("Heavy Metal Plates", 10)],
+        estimate: false,
+        label: "", about: tx("Raises the crafting materials in the backpack (metals, cloth, wood, plants, jellies and machine parts) to one full stack, which is 5 or 10 depending on the item. Potions, artifacts, notes, gear and New Game+ materials are left alone."),
+    }),
+};
+
 // ------------------------------------------------------------------ Wasteland 2
 
 pub(super) const WASTELAND2: Spec = Spec {
@@ -639,14 +656,14 @@ pub(super) const WASTELAND2: Spec = Spec {
     accent: (196, 120, 48),
     kind: Some(crate::fmt::wasteland2::KIND),
     markers: &["/save/pcs/pc/0/xp"],
-    subtitle: "<save name>.xml in a folder under Save Games (the .bin beside it is not needed). Character names are shown but not edited. Skills are in the Tree under each ranger's skillXps.",
+    subtitle: "<save name>.xml in a folder under Save Games (the .bin beside it is not needed). Your rangers' levels, points, attributes, skills and the items they carry. Close the game first.",
     tiles: &[],
     sections: &[],
     lists: &[],
     tables: &[Table {
         title: "Rangers",
         path: "/save/pcs/pc",
-        name: &["/portraitName"],
+        name: &["/displayName"],
         only: &[],
         cols: &[
             ("Level", "/level"), ("XP", "/xp"), ("Health", "/curHp"), ("Attribute points", "/availableAttributePoints"),
@@ -1731,7 +1748,19 @@ pub(super) const HZD: Spec = Spec {
         title: "Aloy",
         rows: &[("Metal shards", "/Aloy/Metal shards"), ("Skill points", "/Aloy/Skill points"), ("Level", "/Aloy/Level"), ("Experience", "/Aloy/Experience")],
     }],
-    lists: &[List { title: "Resources", path: "/Materials", shape: Shape::Map, names: &[], max: None }],
+    lists: &[List {
+        title: "Resources",
+        path: "/Materials",
+        shape: Shape::Map,
+        names: &[],
+        max: Some(Max {
+            ids: crate::fmt::hzd_items::HZD_MAX_IDS,
+            cap: 5,
+            caps: crate::fmt::hzd_items::HZD_CAPS,
+            estimate: false,
+            label: "", about: tx("Raises each material you have to one full stack: 250 Ridge-Wood, 100 Wire and Sparker, 50 Chillwater, Metalburn and Metal Vessels, 25 of each root and Processed Metal Blocks, and 5 machine hearts, lenses, animal bones and skins. Blaze, Echo Shells, ammunition, treasure boxes, trade goods and collectibles are left alone."),
+        }),
+    }],
     tables: &[],
 };
 

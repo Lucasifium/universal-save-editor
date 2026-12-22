@@ -6,7 +6,8 @@
 //! Numbers, flags and text are shown as values and edited in place: the stream has no sizes or
 //! offsets, so a changed number keeps its width and a changed text only changes its own length
 //! prefix. Everything else is copied back byte for byte. Back-references and the few types with
-//! no useful editor (decimals, GUIDs, characters) are shown as text and stay read-only.
+//! no useful editor (decimals, GUIDs, characters) are shown as text and stay read-only. Two lists
+//! of Peglin's may also gain or lose entries; each carries its own count, and nothing else does.
 
 use crate::tree::{child, f32_value, int_in, num, round_f32, unique_key, Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
@@ -45,6 +46,9 @@ enum Kind {
     Bool,
     /// Text; true when it is stored as UTF-16.
     Str(bool),
+    /// A whole `System.String[]` or `System.Int32[]`, which may gain or lose entries.
+    Texts,
+    Ints,
 }
 
 #[derive(Clone, Copy, Debug)]
@@ -54,10 +58,18 @@ struct Target {
     kind: Kind,
 }
 
+impl Target {
+    fn is_list(&self) -> bool {
+        matches!(self.kind, Kind::Texts | Kind::Ints)
+    }
+}
+
 #[derive(Clone, Debug)]
 struct OdinBackend {
     raw: Vec<u8>,
     targets: Vec<Target>,
+    /// Where each list that may grow is shown, and its target.
+    lists: Vec<(String, usize)>,
 }
 
 fn encode(kind: Kind, v: &Value) -> Result<Vec<u8>, String> {
@@ -98,17 +110,46 @@ fn encode(kind: Kind, v: &Value) -> Result<Vec<u8>, String> {
                 out
             }
         }
+        Kind::Texts | Kind::Ints => {
+            let items = v.as_array().filter(|a| a.len() <= SMALL_ARRAY).ok_or("must be a list of at most 256 entries")?;
+            let texts = kind == Kind::Texts;
+            let mut out = vec![];
+            if texts {
+                out.push(6);
+                out.extend((items.len() as i64).to_le_bytes());
+            } else {
+                out.push(8);
+                out.extend((items.len() as i32).to_le_bytes());
+                out.extend(4i32.to_le_bytes());
+            }
+            for item in items {
+                if texts {
+                    out.push(40);
+                }
+                out.extend(encode(if texts { Kind::Str(true) } else { Kind::I32 }, item)?);
+            }
+            if texts {
+                out.push(7);
+            }
+            out
+        }
     })
 }
 
 impl Backend for OdinBackend {
-    fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
+    fn write(&self, view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         if changes.is_empty() {
             return Ok(self.raw.clone());
         }
         let mut p = Patches::default();
+        // A list that is written whole already holds the edits of its entries.
+        let whole: Vec<&Target> = changes.iter().filter_map(|(id, _)| self.targets.get(*id)).filter(|t| t.is_list()).collect();
         for (id, v) in changes {
             let t = self.targets.get(*id).ok_or("couldn't locate an edited value")?;
+            if !t.is_list() && whole.iter().any(|w| (w.start..w.end).contains(&t.start)) {
+                continue;
+            }
+            let v = self.lists.iter().find(|(_, l)| l == id).and_then(|(p, _)| view.pointer(p)).unwrap_or(v);
             p.add(t.start, t.end, encode(t.kind, v)?);
         }
         p.apply(&self.raw)
@@ -124,6 +165,14 @@ impl Backend for OdinBackend {
             Some(Target { kind: Kind::F32, .. }) => round_f32(v),
             _ => v,
         }
+    }
+
+    fn reshapes(&self, leaf: usize) -> bool {
+        self.targets.get(leaf).is_some_and(Target::is_list)
+    }
+
+    fn agrees(&self, view: &Value, changes: &[(usize, Value)], other: &Value) -> Option<bool> {
+        changes.iter().any(|(leaf, _)| self.reshapes(*leaf)).then(|| view == other)
     }
 
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -144,6 +193,8 @@ struct Walk<'a> {
     pos: usize,
     types: HashMap<i32, String>,
     targets: Vec<Target>,
+    /// The fields of Peglin's that may gain or lose entries, by name, with their targets.
+    lists: Vec<(String, usize)>,
     depth: usize,
     entries: usize,
     /// The type named first, which is the save's own.
@@ -156,7 +207,7 @@ const SMALL_ARRAY: usize = 256;
 
 impl<'a> Walk<'a> {
     fn new(d: &'a [u8]) -> Self {
-        Walk { d, pos: 0, types: HashMap::new(), targets: vec![], depth: 0, entries: 0, first_type: None }
+        Walk { d, pos: 0, types: HashMap::new(), targets: vec![], lists: vec![], depth: 0, entries: 0, first_type: None }
     }
 
     fn take(&mut self, n: usize) -> Result<&[u8], String> {
@@ -317,7 +368,20 @@ impl<'a> Walk<'a> {
                 if code <= 2 {
                     self.i32()?;
                 }
+                let start = self.pos;
                 let kids = self.node_body_typed(ty.as_deref())?;
+                if let Some(name) = name.as_deref().filter(|n| PEGLIN_LISTS.contains(n)) {
+                    let kind = match (ty.as_deref().and_then(|t| t.split(',').next()), &kids[..]) {
+                        (Some("System.String[]"), [(None, N::Array(_))]) => Some(Kind::Texts),
+                        (Some("System.Int32[]"), [(None, N::Array(_))]) => Some(Kind::Ints),
+                        _ => None,
+                    };
+                    if let Some(kind) = kind {
+                        // Up to the end mark of the node.
+                        self.targets.push(Target { start, end: self.pos - 1, kind });
+                        self.lists.push((name.to_string(), self.targets.len() - 1));
+                    }
+                }
                 (name, N::Node(kids))
             }
             6 => {
@@ -439,7 +503,7 @@ impl<'a> Walk<'a> {
                 Kind::I64 => Value::from(i64::from_le_bytes(b.try_into().unwrap_or([0; 8]))),
                 Kind::U64 => Value::from(u64::from_le_bytes(b.try_into().unwrap_or([0; 8]))),
                 Kind::F64 => num(f64::from_le_bytes(b.try_into().unwrap_or([0; 8]))),
-                Kind::Str(_) => Value::Null,
+                Kind::Str(_) | Kind::Texts | Kind::Ints => Value::Null,
             };
             self.targets.push(Target { start: at, end: at + w, kind });
             items.push(N::Leaf(v, self.targets.len() - 1));
@@ -514,6 +578,10 @@ fn build(n: N, ptr: &str, editable: &mut HashMap<String, usize>, by_key: bool) -
 /// The save types of the games with a screen of their own, which counts on the lists as they are.
 const OWN_SCREEN: [&str; 3] = ["GameInstance", "SaveGame", "MetaSaveData"];
 
+/// The orbs and relics Peglin has unlocked.
+const PEGLIN_LISTS: [&str; 2] = ["_unlockedOrbs", "_unlockedRelics"];
+const PEGLIN_DATA: &str = "/items/PersistentPlayerSaveData/Value";
+
 /// The root type decides which game's name the kind carries.
 fn kind_name(root_type: &str, view: &Value) -> &'static str {
     let head = root_type.split(',').map(str::trim).collect::<Vec<_>>();
@@ -521,15 +589,23 @@ fn kind_name(root_type: &str, view: &Value) -> &'static str {
         (Some("GameInstance"), Some("BigAmbitions")) => "Big Ambitions save",
         (Some("SaveGame"), Some("Assembly-CSharp")) if view.get("_currency").is_some() => "Spiritfarer save",
         (Some("MetaSaveData"), Some("Assembly-CSharp")) if view.get("NumResources").is_some() => "BALL x PIT save",
+        (Some("DataCentral"), Some("Assembly-CSharp")) if view.pointer("/Player/UnspentSkillPoints").is_some() => super::disciples_liberation::KIND,
+        _ if view.pointer(&format!("{PEGLIN_DATA}/_cruciballLevels")).is_some() => "Peglin save",
         _ => "Odin Serializer data",
     }
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    if !looks(d) {
+    parse_after(d, 0)
+}
+
+/// Reads a save with a header of `head` bytes in front.
+pub fn parse_after(d: &[u8], head: usize) -> Result<TreeDoc, String> {
+    if !d.get(head..).is_some_and(looks) {
         return Err("not an Odin Serializer save".into());
     }
     let mut w = Walk::new(d);
+    w.pos = head;
     // Usually one node; a game that writes its values one by one has several, each with a name.
     let mut roots = vec![];
     while w.pos < d.len() && !(w.pos + 1 == d.len() && d[w.pos] == 0x31) {
@@ -544,8 +620,24 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("not an Odin Serializer save".into());
     }
     let kind = kind_name(&root_type, &view);
-    let backend = OdinBackend { raw: d.to_vec(), targets: w.targets };
-    Ok(TreeDoc::new(view, editable, kind, Box::new(backend)))
+    let mut lists = vec![];
+    if kind == "Peglin save" {
+        for (name, id) in w.lists {
+            let ptr = format!("{PEGLIN_DATA}/{name}");
+            if view.pointer(&ptr).is_some_and(Value::is_array) && !editable.contains_key(&ptr) {
+                editable.insert(ptr.clone(), id);
+                lists.push((ptr, id));
+            }
+        }
+    }
+    let backend = OdinBackend { raw: d.to_vec(), targets: w.targets, lists };
+    let mut doc = TreeDoc::new(view, editable, kind, Box::new(backend));
+    if kind == "Peglin save" {
+        // -1: that class has not beaten a run yet.
+        let levels: Vec<String> = ["_cruciballLevels", "_selectedCruciballLevels"].iter().flat_map(|f| (0..4).map(move |n| format!("{PEGLIN_DATA}/{f}/{n}"))).collect();
+        doc.limit(&levels, -1, 20);
+    }
+    Ok(doc)
 }
 
 #[cfg(test)]
@@ -707,6 +799,59 @@ pub(crate) mod tests {
             d.push(5);
         }
         assert_eq!(*parse(&d).unwrap().view, serde_json::json!({"first": {"value": 0}, "second": {"value": 1}}));
+    }
+
+    #[test]
+    fn peglin_unlocks_grow_and_shrink() {
+        let mut d = vec![2, 0x2F, 0, 0, 0, 0];
+        s16(&mut d, "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[ToolBox.Serialization.ISerializable, Assembly-CSharp]], mscorlib");
+        d.extend(0i32.to_le_bytes());
+        named_int(&mut d, "comparer", 0);
+        d.push(6);
+        d.extend(1i64.to_le_bytes());
+        d.extend([4, 0x2E]);
+        named_str(&mut d, "$k", "PersistentPlayerSaveData");
+        d.push(1);
+        s16(&mut d, "$v");
+        d.push(0x2E);
+        d.extend(1i32.to_le_bytes());
+        d.push(1);
+        s16(&mut d, "Value");
+        d.push(0x2E);
+        d.extend(2i32.to_le_bytes());
+        named_prim_array(&mut d, "_cruciballLevels", "System.Int32[], mscorlib", 1, 3, 4, &[1, 0, 0, 0, 0xFF, 0xFF, 0xFF, 0xFF]);
+        d.push(1);
+        s16(&mut d, "_unlockedOrbs");
+        d.push(0x2F);
+        d.extend(2i32.to_le_bytes());
+        s16(&mut d, "System.String[], mscorlib");
+        d.extend(4i32.to_le_bytes());
+        d.push(6);
+        d.extend(1i64.to_le_bytes());
+        d.push(40);
+        s16(&mut d, "stone");
+        d.extend([7, 5]);
+        named_prim_array(&mut d, "_unlockedRelics", "System.Int32[], mscorlib", 3, 5, 4, &[97, 0, 0, 0]);
+        named_int(&mut d, "after", 7);
+        d.extend([5, 5, 5, 7, 5]);
+
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.kind_name, "Peglin save");
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        let (orbs, relics) = (format!("{PEGLIN_DATA}/_unlockedOrbs"), format!("{PEGLIN_DATA}/_unlockedRelics"));
+        for (o, r) in [(serde_json::json!(["stone", "egg"]), serde_json::json!([97, 1, 3])), (serde_json::json!([]), serde_json::json!([]))] {
+            doc.set(&orbs, o).unwrap();
+            doc.set(&relics, r).unwrap();
+            let back = parse(&doc.to_bytes().unwrap()).unwrap();
+            assert_eq!(back.view, doc.view);
+            assert!(doc.agrees_with(&back));
+        }
+        // Back to what the file held.
+        doc.set(&orbs, serde_json::json!(["stone"])).unwrap();
+        doc.set(&relics, serde_json::json!([97])).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        assert!(doc.set(&relics, serde_json::json!(["egg"])).is_err());
+        assert!(doc.set(&format!("{PEGLIN_DATA}/_cruciballLevels/0"), Value::from(21)).is_err());
     }
 
     #[test]
