@@ -121,6 +121,10 @@
 - Super Mario Sunshine location names no longer show stray formatting codes.
 - More names are translated, RimWorld needs show as percentages, and Tears of the Kingdom lists more materials by name.
 - Final Fantasy XII The Zodiac Age: new game screen. Edit gil, levels, stats, jobs, licenses, gambits and gear, and set how many of every item and piece of loot you own.
+- Animal Crossing: New Horizons: new screens for Bells, Nook Miles, items, recipes, turnip prices, villagers and house loans.
+- The Legend of Zelda: Breath of the Wild: change the durability and bonuses of weapons, bows and shields, upgrade and dye armour, and raise the bond with your horses.
+- Fire Emblem Engage: new screen for money, characters, classes, skills, equipment, the convoy, bonds, supports and bond rings.
+- Super Mario Sunshine, Luigi's Mansion and The Wind Waker: collectibles that share a description are numbered, so every blue coin, money spot and decoration can be changed.
 - Noita: every spell in your wands and bag shows by name. Swap it for another, make it always cast or give it unlimited uses, and change what your flasks and pouches hold.
 - Rogue Legacy 2: new screen for gold, ore, aether, the Living Safe, the heir's class, weapon, talent, spell and traits, New Game Plus and the house rules.
 
