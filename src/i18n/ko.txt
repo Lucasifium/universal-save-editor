@@ -747,6 +747,278 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# data/games, indies 7
+
+0SGP.save from Documents\\Alawar\\WallWorld\\Saves. Dust and keys. Close the game first.
+= Documents\Alawar\WallWorld\Saves의 0SGP.save. 먼지와 열쇠. 먼저 게임을 종료하세요.
+
+<name>.sav (one file per slot) from Documents\\Fort Zombie Saved Games. Survivor stats and health, supplies and generators. Close the game first.
+= Documents\Fort Zombie Saved Games의 <name>.sav(슬롯마다 파일 하나). 생존자 능력치와 체력, 비축품, 발전기. 먼저 게임을 종료하세요.
+
+Bank account
+= 은행 계좌
+
+Boars
+= 수퇘지
+
+Bulls
+= 황소
+
+Calves
+= 송아지
+
+Careers
+= 커리어 목록
+
+Chicks
+= 병아리
+
+Clan members
+= 부족원
+
+Clutch
+= 클러치
+
+Cows
+= 암소
+
+Crashes
+= 충돌
+
+Crowbar
+= 쇠지렛대
+
+Cryptocurrency
+= 암호화폐
+
+DakarSaveSlot.sav from AppData\\Local\\Dakar18Game\\Saved\\SaveGames. Career experience, fuel, vehicle damage and totals. Close the game first.
+= AppData\Local\Dakar18Game\Saved\SaveGames의 DakarSaveSlot.sav. 커리어 경험치, 연료, 차량 손상, 합계. 먼저 게임을 종료하세요.
+
+Debt to Eddie
+= 에디에게 진 빚
+
+EffieGame.sav from AppData\\Local\\Effie\\Saved\\SaveGames. Level, experience and powers. Close the game first.
+= AppData\Local\Effie\Saved\SaveGames의 EffieGame.sav. 레벨, 경험치, 능력. 먼저 게임을 종료하세요.
+
+Exposure
+= 노출도
+
+Fuel a day
+= 하루 연료
+
+Game screen: career experience, fuel, vehicle damage and totals
+= 게임 화면: 커리어 경험치, 연료, 차량 손상, 합계
+
+Game screen: dust and keys
+= 게임 화면: 먼지와 열쇠
+
+Game screen: extra hearts, weapon levels and resources
+= 게임 화면: 추가 하트, 무기 레벨, 자원
+
+Game screen: level, experience and powers
+= 게임 화면: 레벨, 경험치, 능력
+
+Game screen: level, lives, soul shards and powers
+= 게임 화면: 레벨, 목숨, 영혼 조각, 능력
+
+Game screen: money, bullets and tools
+= 게임 화면: 돈, 총알, 도구
+
+Game screen: money, cash stacks, debt, level and skills
+= 게임 화면: 돈, 돈다발, 빚, 레벨, 기술
+
+Game screen: neuronal energy and the health of your clan
+= 게임 화면: 신경 에너지와 부족의 체력
+
+Game screen: sea shards
+= 게임 화면: 바다 조각
+
+Game screen: skill points and totals
+= 게임 화면: 기술 점수와 합계
+
+Game screen: survivor stats and health, supplies and generators
+= 게임 화면: 생존자 능력치와 체력, 비축품, 발전기
+
+Game screen: the rounds in every ammo box and magazine
+= 게임 화면: 모든 탄약 상자와 탄창의 탄환 수
+
+Gang satisfaction
+= 갱단 만족도
+
+Gearbox
+= 기어박스
+
+Generators
+= 발전기
+
+Heavy charged attack
+= 강한 모아치기
+
+Hens
+= 암탉
+
+Highest output
+= 최대 출력
+
+Illusionist
+= 마술사
+
+Liev
+= Liev
+
+Light charged attack
+= 약한 모아치기
+
+Money being laundered
+= 세탁 중인 돈
+
+Neuronal energy
+= 신경 에너지
+
+Output
+= 출력
+
+Overall rank
+= 종합 순위
+
+Paint brush
+= 페인트 붓
+
+People
+= 사람들
+
+Piglets
+= 새끼 돼지
+
+Power upgrades
+= 능력 강화
+
+Primal
+= 원시의 힘
+
+Profile.json from AppData\\LocalLow\\5 Lives Studios\\Windbound\\Saves. Sea shards. Close the game first.
+= AppData\LocalLow\5 Lives Studios\Windbound\Saves의 Profile.json. 바다 조각. 먼저 게임을 종료하세요.
+
+Quick learner
+= 빠른 학습
+
+Radiator
+= 라디에이터
+
+Raven
+= Raven
+
+Raven's storage
+= Raven의 보관함
+
+Risk
+= 위험도
+
+Rooms visited
+= 방문한 방
+
+Roosters
+= 수탉
+
+Runner
+= 달리기
+
+SUV
+= SUV
+
+Salesman
+= 판매원
+
+Samuel
+= Samuel
+
+Samuel's storage
+= Samuel의 보관함
+
+Save0.sav (one file per slot) from Documents\\SavedGames\\AxiomVerge2\\Saves\\Player1. Skill points and totals. Close the game first.
+= Documents\SavedGames\AxiomVerge2\Saves\Player1의 Save0.sav(슬롯마다 파일 하나). 기술 점수와 합계. 먼저 게임을 종료하세요.
+
+SaveSlot.sav from AppData\\Roaming\\DDeception\\Saved\\SaveGames. Level, lives, soul shards and powers. Close the game first.
+= AppData\Roaming\DDeception\Saved\SaveGames의 SaveSlot.sav. 레벨, 목숨, 영혼 조각, 능력. 먼저 게임을 종료하세요.
+
+Savegame0.sav (one file per slot) from AppData\\Local\\Ancestors\\Saved\\SaveGames. Neuronal energy and the health of your clan. Close the game first.
+= AppData\Local\Ancestors\Saved\SaveGames의 Savegame0.sav(슬롯마다 파일 하나). 신경 에너지와 부족의 체력. 먼저 게임을 종료하세요.
+
+Sea shards
+= 바다 조각
+
+Slot0InventoryObjects.sav (one file per slot) from AppData\\Local\\Daymare_MASTER\\Saved. The rounds in every ammo box and magazine. Close the game first.
+= AppData\Local\Daymare_MASTER\Saved의 Slot0InventoryObjects.sav(슬롯마다 파일 하나). 모든 탄약 상자와 탄창의 탄환 수. 먼저 게임을 종료하세요.
+
+Smarts
+= 지능
+
+Sows
+= 암퇘지
+
+Speed Boost
+= 속도 증가
+
+Stacks of cash
+= 돈다발
+
+Stages finished
+= 완주한 스테이지
+
+Stages won
+= 우승한 스테이지
+
+Stores
+= 비축품
+
+Suspension
+= 서스펜션
+
+Telekinesis
+= 염동력
+
+Telepathy
+= 텔레파시
+
+Teleport
+= 순간이동
+
+Transmission
+= 동력 전달 장치
+
+UTV
+= UTV
+
+Unreal save: unpacked for you and packed again on save.
+= Unreal 세이브: 자동으로 압축을 풀고 저장할 때 다시 압축합니다.
+
+Vanish
+= 은신
+
+Waypoints passed
+= 통과한 웨이포인트
+
+Weeds cut
+= 베어낸 잡초
+
+Your character
+= 내 캐릭터
+
+ranchsave_1.sav (one file per slot) from AppData\\Local\\Ranch_Simulator\\Saved\\SaveGames. Money, bullets and tools. Close the game first.
+= AppData\Local\Ranch_Simulator\Saved\SaveGames의 ranchsave_1.sav(슬롯마다 파일 하나). 돈, 총알, 도구. 먼저 게임을 종료하세요.
+
+saveSlot-0.save (one file per slot) from AppData\\Local\\DrugDealerSimulator\\Saved\\Serialized. Money, cash stacks, debt, level and skills. Close the game first.
+= AppData\Local\DrugDealerSimulator\Saved\Serialized의 saveSlot-0.save(슬롯마다 파일 하나). 돈, 돈다발, 빚, 레벨, 기술. 먼저 게임을 종료하세요.
+
+Unlocked powers
+= 해금한 능력
+
+storageslot0.dat (one file per slot) from AppData\\LocalLow\\Outright Games Ltd\\Dragons Dawn Of New Riders. Extra hearts, weapon levels and resources. Close the game first.
+= AppData\LocalLow\Outright Games Ltd\Dragons Dawn Of New Riders의 storageslot0.dat(슬롯마다 파일 하나). 추가 하트, 무기 레벨, 자원. 먼저 게임을 종료하세요.
+
+Extra hearts
+= 추가 하트
+
 # data/games, indies 5
 
 <id>.company.sav (one file per slot) from AppData\\Local\\BusSimulator18\\Saved\\SaveGames. Money, experience, totals, employees and buses. Close the game first.

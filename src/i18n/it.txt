@@ -747,6 +747,278 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Cerca di nuovo nei dischi
 
+# data/games, indies 7
+
+0SGP.save from Documents\\Alawar\\WallWorld\\Saves. Dust and keys. Close the game first.
+= 0SGP.save da Documents\Alawar\WallWorld\Saves. Polvere e chiavi. Chiudi prima il gioco.
+
+<name>.sav (one file per slot) from Documents\\Fort Zombie Saved Games. Survivor stats and health, supplies and generators. Close the game first.
+= <name>.sav (un file per slot) da Documents\Fort Zombie Saved Games. Statistiche e salute dei superstiti, provviste e generatori. Chiudi prima il gioco.
+
+Bank account
+= Conto bancario
+
+Boars
+= Verri
+
+Bulls
+= Tori
+
+Calves
+= Vitelli
+
+Careers
+= Carriere
+
+Chicks
+= Pulcini
+
+Clan members
+= Membri del clan
+
+Clutch
+= Frizione
+
+Cows
+= Mucche
+
+Crashes
+= Scontri
+
+Crowbar
+= Piede di porco
+
+Cryptocurrency
+= Criptovaluta
+
+DakarSaveSlot.sav from AppData\\Local\\Dakar18Game\\Saved\\SaveGames. Career experience, fuel, vehicle damage and totals. Close the game first.
+= DakarSaveSlot.sav da AppData\Local\Dakar18Game\Saved\SaveGames. Esperienza carriera, carburante, danni al veicolo e totali. Chiudi prima il gioco.
+
+Debt to Eddie
+= Debito con Eddie
+
+EffieGame.sav from AppData\\Local\\Effie\\Saved\\SaveGames. Level, experience and powers. Close the game first.
+= EffieGame.sav da AppData\Local\Effie\Saved\SaveGames. Livello, esperienza e poteri. Chiudi prima il gioco.
+
+Exposure
+= Esposizione
+
+Fuel a day
+= Carburante al giorno
+
+Game screen: career experience, fuel, vehicle damage and totals
+= Schermata di gioco: esperienza carriera, carburante, danni al veicolo e totali
+
+Game screen: dust and keys
+= Schermata di gioco: polvere e chiavi
+
+Game screen: extra hearts, weapon levels and resources
+= Schermata di gioco: cuori extra, livelli delle armi e risorse
+
+Game screen: level, experience and powers
+= Schermata di gioco: livello, esperienza e poteri
+
+Game screen: level, lives, soul shards and powers
+= Schermata di gioco: livello, vite, frammenti d'anima e poteri
+
+Game screen: money, bullets and tools
+= Schermata di gioco: denaro, proiettili e attrezzi
+
+Game screen: money, cash stacks, debt, level and skills
+= Schermata di gioco: denaro, contanti, debito, livello e abilità
+
+Game screen: neuronal energy and the health of your clan
+= Schermata di gioco: energia neuronale e la salute del tuo clan
+
+Game screen: sea shards
+= Schermata di gioco: frammenti marini
+
+Game screen: skill points and totals
+= Schermata di gioco: punti abilità e totali
+
+Game screen: survivor stats and health, supplies and generators
+= Schermata di gioco: statistiche e salute dei superstiti, provviste e generatori
+
+Game screen: the rounds in every ammo box and magazine
+= Schermata di gioco: i colpi in ogni scatola di munizioni e caricatore
+
+Gang satisfaction
+= Soddisfazione della banda
+
+Gearbox
+= Cambio
+
+Generators
+= Generatori
+
+Heavy charged attack
+= Attacco pesante caricato
+
+Hens
+= Galline
+
+Highest output
+= Produzione massima
+
+Illusionist
+= Illusionista
+
+Liev
+= Liev
+
+Light charged attack
+= Attacco leggero caricato
+
+Money being laundered
+= Denaro in riciclaggio
+
+Neuronal energy
+= Energia neuronale
+
+Output
+= Produzione
+
+Overall rank
+= Classifica generale
+
+Paint brush
+= Pennello
+
+People
+= Persone
+
+Piglets
+= Maialini
+
+Power upgrades
+= Potenziamenti dei poteri
+
+Primal
+= Primordiale
+
+Profile.json from AppData\\LocalLow\\5 Lives Studios\\Windbound\\Saves. Sea shards. Close the game first.
+= Profile.json da AppData\LocalLow\5 Lives Studios\Windbound\Saves. Frammenti marini. Chiudi prima il gioco.
+
+Quick learner
+= Apprendimento rapido
+
+Radiator
+= Radiatore
+
+Raven
+= Raven
+
+Raven's storage
+= Deposito di Raven
+
+Risk
+= Rischio
+
+Rooms visited
+= Stanze visitate
+
+Roosters
+= Galli
+
+Runner
+= Corridore
+
+SUV
+= SUV
+
+Salesman
+= Venditore
+
+Samuel
+= Samuel
+
+Samuel's storage
+= Deposito di Samuel
+
+Save0.sav (one file per slot) from Documents\\SavedGames\\AxiomVerge2\\Saves\\Player1. Skill points and totals. Close the game first.
+= Save0.sav (un file per slot) da Documents\SavedGames\AxiomVerge2\Saves\Player1. Punti abilità e totali. Chiudi prima il gioco.
+
+SaveSlot.sav from AppData\\Roaming\\DDeception\\Saved\\SaveGames. Level, lives, soul shards and powers. Close the game first.
+= SaveSlot.sav da AppData\Roaming\DDeception\Saved\SaveGames. Livello, vite, frammenti d'anima e poteri. Chiudi prima il gioco.
+
+Savegame0.sav (one file per slot) from AppData\\Local\\Ancestors\\Saved\\SaveGames. Neuronal energy and the health of your clan. Close the game first.
+= Savegame0.sav (un file per slot) da AppData\Local\Ancestors\Saved\SaveGames. Energia neuronale e la salute del tuo clan. Chiudi prima il gioco.
+
+Sea shards
+= Frammenti marini
+
+Slot0InventoryObjects.sav (one file per slot) from AppData\\Local\\Daymare_MASTER\\Saved. The rounds in every ammo box and magazine. Close the game first.
+= Slot0InventoryObjects.sav (un file per slot) da AppData\Local\Daymare_MASTER\Saved. I colpi in ogni scatola di munizioni e caricatore. Chiudi prima il gioco.
+
+Smarts
+= Astuzia
+
+Sows
+= Scrofe
+
+Speed Boost
+= Scatto di velocità
+
+Stacks of cash
+= Mazzette di contanti
+
+Stages finished
+= Tappe completate
+
+Stages won
+= Tappe vinte
+
+Stores
+= Provviste
+
+Suspension
+= Sospensioni
+
+Telekinesis
+= Telecinesi
+
+Telepathy
+= Telepatia
+
+Teleport
+= Teletrasporto
+
+Transmission
+= Trasmissione
+
+UTV
+= UTV
+
+Unreal save: unpacked for you and packed again on save.
+= Salvataggio Unreal: decompresso per te e ricompresso al salvataggio.
+
+Vanish
+= Svanire
+
+Waypoints passed
+= Punti di passaggio superati
+
+Weeds cut
+= Erbacce tagliate
+
+Your character
+= Il tuo personaggio
+
+ranchsave_1.sav (one file per slot) from AppData\\Local\\Ranch_Simulator\\Saved\\SaveGames. Money, bullets and tools. Close the game first.
+= ranchsave_1.sav (un file per slot) da AppData\Local\Ranch_Simulator\Saved\SaveGames. Denaro, proiettili e attrezzi. Chiudi prima il gioco.
+
+saveSlot-0.save (one file per slot) from AppData\\Local\\DrugDealerSimulator\\Saved\\Serialized. Money, cash stacks, debt, level and skills. Close the game first.
+= saveSlot-0.save (un file per slot) da AppData\Local\DrugDealerSimulator\Saved\Serialized. Denaro, contanti, debito, livello e abilità. Chiudi prima il gioco.
+
+Unlocked powers
+= Poteri sbloccati
+
+storageslot0.dat (one file per slot) from AppData\\LocalLow\\Outright Games Ltd\\Dragons Dawn Of New Riders. Extra hearts, weapon levels and resources. Close the game first.
+= storageslot0.dat (un file per slot) da AppData\LocalLow\Outright Games Ltd\Dragons Dawn Of New Riders. Cuori extra, livelli delle armi e risorse. Chiudi prima il gioco.
+
+Extra hearts
+= Cuori extra
+
 # data/games, indies 5
 
 <id>.company.sav (one file per slot) from AppData\\Local\\BusSimulator18\\Saved\\SaveGames. Money, experience, totals, employees and buses. Close the game first.

@@ -747,6 +747,278 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# data/games, indies 7
+
+0SGP.save from Documents\\Alawar\\WallWorld\\Saves. Dust and keys. Close the game first.
+= Documents\Alawar\WallWorld\Saves の 0SGP.save。ダストと鍵。先にゲームを終了してください。
+
+<name>.sav (one file per slot) from Documents\\Fort Zombie Saved Games. Survivor stats and health, supplies and generators. Close the game first.
+= Documents\Fort Zombie Saved Games の <name>.sav（スロットごとに1ファイル）。生存者の能力値と体力、備蓄品、発電機。先にゲームを終了してください。
+
+Bank account
+= 銀行口座
+
+Boars
+= 雄豚
+
+Bulls
+= 雄牛
+
+Calves
+= 子牛
+
+Careers
+= キャリア一覧
+
+Chicks
+= ひよこ
+
+Clan members
+= 一族の仲間
+
+Clutch
+= クラッチ
+
+Cows
+= 雌牛
+
+Crashes
+= クラッシュ
+
+Crowbar
+= バール
+
+Cryptocurrency
+= 暗号通貨
+
+DakarSaveSlot.sav from AppData\\Local\\Dakar18Game\\Saved\\SaveGames. Career experience, fuel, vehicle damage and totals. Close the game first.
+= AppData\Local\Dakar18Game\Saved\SaveGames の DakarSaveSlot.sav。キャリア経験値、燃料、車両ダメージ、合計。先にゲームを終了してください。
+
+Debt to Eddie
+= エディへの借金
+
+EffieGame.sav from AppData\\Local\\Effie\\Saved\\SaveGames. Level, experience and powers. Close the game first.
+= AppData\Local\Effie\Saved\SaveGames の EffieGame.sav。レベル、経験値、能力。先にゲームを終了してください。
+
+Exposure
+= 注目度
+
+Fuel a day
+= 1日の燃料
+
+Game screen: career experience, fuel, vehicle damage and totals
+= ゲーム画面：キャリア経験値、燃料、車両ダメージ、合計
+
+Game screen: dust and keys
+= ゲーム画面：ダストと鍵
+
+Game screen: extra hearts, weapon levels and resources
+= ゲーム画面：追加ハート、武器レベル、資源
+
+Game screen: level, experience and powers
+= ゲーム画面：レベル、経験値、能力
+
+Game screen: level, lives, soul shards and powers
+= ゲーム画面：レベル、残機、ソウルシャード、能力
+
+Game screen: money, bullets and tools
+= ゲーム画面：所持金、弾薬、道具
+
+Game screen: money, cash stacks, debt, level and skills
+= ゲーム画面：所持金、札束、借金、レベル、スキル
+
+Game screen: neuronal energy and the health of your clan
+= ゲーム画面：神経エネルギーと一族の体力
+
+Game screen: sea shards
+= ゲーム画面：海のかけら
+
+Game screen: skill points and totals
+= ゲーム画面：スキルポイントと合計
+
+Game screen: survivor stats and health, supplies and generators
+= ゲーム画面：生存者の能力値と体力、備蓄品、発電機
+
+Game screen: the rounds in every ammo box and magazine
+= ゲーム画面：すべての弾薬箱とマガジンの弾数
+
+Gang satisfaction
+= ギャングの満足度
+
+Gearbox
+= ギアボックス
+
+Generators
+= 発電機
+
+Heavy charged attack
+= 強溜め攻撃
+
+Hens
+= 雌鶏
+
+Highest output
+= 最大出力
+
+Illusionist
+= イリュージョニスト
+
+Liev
+= Liev
+
+Light charged attack
+= 弱溜め攻撃
+
+Money being laundered
+= 洗浄中の資金
+
+Neuronal energy
+= 神経エネルギー
+
+Output
+= 出力
+
+Overall rank
+= 総合順位
+
+Paint brush
+= ペイントブラシ
+
+People
+= 人々
+
+Piglets
+= 子豚
+
+Power upgrades
+= 能力の強化
+
+Primal
+= 原始の力
+
+Profile.json from AppData\\LocalLow\\5 Lives Studios\\Windbound\\Saves. Sea shards. Close the game first.
+= AppData\LocalLow\5 Lives Studios\Windbound\Saves の Profile.json。海のかけら。先にゲームを終了してください。
+
+Quick learner
+= 飲み込みの速さ
+
+Radiator
+= ラジエーター
+
+Raven
+= Raven
+
+Raven's storage
+= Ravenの保管庫
+
+Risk
+= リスク
+
+Rooms visited
+= 訪れた部屋
+
+Roosters
+= 雄鶏
+
+Runner
+= ランナー
+
+SUV
+= SUV
+
+Salesman
+= セールスマン
+
+Samuel
+= Samuel
+
+Samuel's storage
+= Samuelの保管庫
+
+Save0.sav (one file per slot) from Documents\\SavedGames\\AxiomVerge2\\Saves\\Player1. Skill points and totals. Close the game first.
+= Documents\SavedGames\AxiomVerge2\Saves\Player1 の Save0.sav（スロットごとに1ファイル）。スキルポイントと合計。先にゲームを終了してください。
+
+SaveSlot.sav from AppData\\Roaming\\DDeception\\Saved\\SaveGames. Level, lives, soul shards and powers. Close the game first.
+= AppData\Roaming\DDeception\Saved\SaveGames の SaveSlot.sav。レベル、残機、ソウルシャード、能力。先にゲームを終了してください。
+
+Savegame0.sav (one file per slot) from AppData\\Local\\Ancestors\\Saved\\SaveGames. Neuronal energy and the health of your clan. Close the game first.
+= AppData\Local\Ancestors\Saved\SaveGames の Savegame0.sav（スロットごとに1ファイル）。神経エネルギーと一族の体力。先にゲームを終了してください。
+
+Sea shards
+= 海のかけら
+
+Slot0InventoryObjects.sav (one file per slot) from AppData\\Local\\Daymare_MASTER\\Saved. The rounds in every ammo box and magazine. Close the game first.
+= AppData\Local\Daymare_MASTER\Saved の Slot0InventoryObjects.sav（スロットごとに1ファイル）。すべての弾薬箱とマガジンの弾数。先にゲームを終了してください。
+
+Smarts
+= 知力
+
+Sows
+= 雌豚
+
+Speed Boost
+= スピードブースト
+
+Stacks of cash
+= 札束
+
+Stages finished
+= 完走したステージ
+
+Stages won
+= 優勝したステージ
+
+Stores
+= 備蓄品
+
+Suspension
+= サスペンション
+
+Telekinesis
+= テレキネシス
+
+Telepathy
+= テレパシー
+
+Teleport
+= テレポート
+
+Transmission
+= トランスミッション
+
+UTV
+= UTV
+
+Unreal save: unpacked for you and packed again on save.
+= Unrealのセーブ：自動で展開し、保存時に再び圧縮します。
+
+Vanish
+= 消失
+
+Waypoints passed
+= 通過したウェイポイント
+
+Weeds cut
+= 刈った雑草
+
+Your character
+= 自分のキャラクター
+
+ranchsave_1.sav (one file per slot) from AppData\\Local\\Ranch_Simulator\\Saved\\SaveGames. Money, bullets and tools. Close the game first.
+= AppData\Local\Ranch_Simulator\Saved\SaveGames の ranchsave_1.sav（スロットごとに1ファイル）。所持金、弾薬、道具。先にゲームを終了してください。
+
+saveSlot-0.save (one file per slot) from AppData\\Local\\DrugDealerSimulator\\Saved\\Serialized. Money, cash stacks, debt, level and skills. Close the game first.
+= AppData\Local\DrugDealerSimulator\Saved\Serialized の saveSlot-0.save（スロットごとに1ファイル）。所持金、札束、借金、レベル、スキル。先にゲームを終了してください。
+
+Unlocked powers
+= 解放した能力
+
+storageslot0.dat (one file per slot) from AppData\\LocalLow\\Outright Games Ltd\\Dragons Dawn Of New Riders. Extra hearts, weapon levels and resources. Close the game first.
+= AppData\LocalLow\Outright Games Ltd\Dragons Dawn Of New Riders の storageslot0.dat（スロットごとに1ファイル）。追加ハート、武器レベル、資源。先にゲームを終了してください。
+
+Extra hearts
+= 追加ハート
+
 # data/games, indies 5
 
 <id>.company.sav (one file per slot) from AppData\\Local\\BusSimulator18\\Saved\\SaveGames. Money, experience, totals, employees and buses. Close the game first.

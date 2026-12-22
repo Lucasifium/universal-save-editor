@@ -1,0 +1,27 @@
+name = "Ancestors: The Humankind Odyssey"
+tab = "Clan"
+accent = [170, 110, 60]
+kind = "Unreal Engine save (AncestorsSaveGame)"
+markers = ["/PlayerClanData/CharacterDataList", "/PlayerControllerData/CharacterData/VitalityData", "/EvolutionData"]
+subtitle = 'Savegame0.sav (one file per slot) from AppData\Local\Ancestors\Saved\SaveGames. Neuronal energy and the health of your clan. Close the game first.'
+tiles = [
+    ["Neuronal energy", "/RPGData/AvailableNeuronalEnergy"],
+]
+
+[[sections]]
+title = "Your character"
+rows = [
+    ["Health", "/PlayerControllerData/CharacterData/HealthData/Health"],
+    ["Energy", "/PlayerControllerData/CharacterData/VitalityData/Energy"],
+    ["Stamina", "/PlayerControllerData/CharacterData/VitalityData/Stamina"],
+]
+
+[[tables]]
+title = "Clan members"
+path = "/PlayerClanData/CharacterDataList"
+name = ["/ClanData/Name/Name"]
+cols = [
+    ["Health", "/CharacterData/HealthData/Health"],
+    ["Energy", "/CharacterData/VitalityData/Energy"],
+    ["Stamina", "/CharacterData/VitalityData/Stamina"],
+]

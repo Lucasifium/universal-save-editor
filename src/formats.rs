@@ -126,6 +126,8 @@ pub enum Layer {
     Zstd,
     Lz4,
     Snappy,
+    /// gzip in a file kept at one size, filled up with zeros (Windbound); the number is that size.
+    PaddedGzip(usize),
     /// A 12-byte header (12, unpacked size, packed size) and one zlib stream (Wandering Sword).
     SizedZlib,
     /// Bravely Default II: `SAVE`, 1, the unpacked size, then a zlib stream around a GVAS save.
@@ -510,6 +512,7 @@ impl Layer {
                 format!("UTF-16 {}{}", if *big_endian { "BE" } else { "LE" }, if *bom { "" } else { " (no BOM)" })
             }
             Layer::Gzip => "gzip".into(),
+            Layer::PaddedGzip(_) => "gzip, filled up with zeros".into(),
             Layer::Zlib => "zlib".into(),
             Layer::Deflate => "deflate".into(),
             Layer::Zstd => "zstd".into(),
@@ -644,6 +647,7 @@ impl Layer {
             Layer::Stoneshard { .. } => "Stoneshard save (zlib and MD5)".into(),
             Layer::Astroneer => "Astroneer save (zlib)".into(),
             Layer::SizePrefixedGvas => "Length-prefixed Unreal save".into(),
+            Layer::Satisfactory { info } if info.header.is_empty() => "Unreal save (zlib chunks)".into(),
             Layer::Satisfactory { info } => if info.r2 { "Remnant 2 save (zlib chunks)".into() } else { "Satisfactory save (zlib chunks)".into() },
             Layer::Civ7 { .. } => "Civilization VII save (zlib chunks)".into(),
             Layer::Tld { .. } => "The Long Dark save (nested LZF)".into(),
@@ -1408,6 +1412,14 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
             }
             out
         }
+        Layer::PaddedGzip(size) => {
+            let mut out = compress(GzEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?;
+            if out.len() > *size {
+                return Err("The save no longer fits in the file's fixed size".into());
+            }
+            out.resize(*size, 0);
+            out
+        }
         Layer::Gzip => compress(GzEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?,
         Layer::Zlib => compress(ZlibEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?,
         Layer::Deflate => compress(flate2::write::DeflateEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?,
@@ -2128,6 +2140,8 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         if let Some((info, body)) = fmt::uepack::sat_open(data) {
             ctx.hint = Some(if info.r2 {
                 tx("Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.").into()
+            } else if info.header.is_empty() {
+                tx("Unreal save: unpacked for you and packed again on save.").into()
             } else {
                 tx("Satisfactory save: unpacked for you and packed again on save. Use Value search to find a number you know, then change it.").into()
             });
@@ -2489,6 +2503,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if data.starts_with(&[0x1F, 0x8B]) {
         if let Ok(v) = gunzip(data) {
             return Some((Layer::Gzip, v));
+        }
+        if let Some(v) = gunzip_padded(data) {
+            return Some((Layer::PaddedGzip(data.len()), v));
         }
         if let Some(v) = fmt::heroes3::gunzip_lax(data) {
             return Some((Layer::Gzip, v));
@@ -3921,6 +3938,17 @@ fn gunzip(d: &[u8]) -> std::io::Result<Vec<u8>> {
     Ok(out)
 }
 
+/// Decompress gzip when nothing but zeros follow it.
+fn gunzip_padded(d: &[u8]) -> Option<Vec<u8>> {
+    if d.last() != Some(&0) {
+        return None;
+    }
+    let mut out = Vec::new();
+    let mut dec = flate2::bufread::GzDecoder::new(d);
+    dec.read_to_end(&mut out).ok()?;
+    dec.into_inner().iter().all(|&b| b == 0).then_some(out)
+}
+
 /// Decompress zlib, requiring the stream to cover the whole input (see `gunzip`).
 fn inflate(d: &[u8]) -> std::io::Result<Vec<u8>> {
     match inflate_with_rest(d)? {
@@ -4132,6 +4160,12 @@ mod tests {
     fn rpg_maker_mz() { roundtrip(&[Layer::RpgMzZlib]); }
     #[test]
     fn gzip() { roundtrip(&[Layer::Gzip]); }
+    #[test]
+    fn padded_gzip() {
+        roundtrip(&[Layer::PaddedGzip(4096)]);
+        let big = Content::Json { value: serde_json::json!({ "gold": 5 }).into(), layout: Layout::Compact };
+        assert!(encode(&[Layer::PaddedGzip(8)], &big).is_err());
+    }
     #[test]
     fn zlib() { roundtrip(&[Layer::Zlib]); }
 

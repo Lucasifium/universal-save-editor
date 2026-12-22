@@ -747,6 +747,278 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# data/games, indies 7
+
+0SGP.save from Documents\\Alawar\\WallWorld\\Saves. Dust and keys. Close the game first.
+= Documents\Alawar\WallWorld\Saves içindeki 0SGP.save. Toz ve anahtarlar. Önce oyunu kapat.
+
+<name>.sav (one file per slot) from Documents\\Fort Zombie Saved Games. Survivor stats and health, supplies and generators. Close the game first.
+= Documents\Fort Zombie Saved Games içindeki <name>.sav (slot başına bir dosya). Hayatta kalanların özellikleri ve sağlığı, erzak ve jeneratörler. Önce oyunu kapat.
+
+Bank account
+= Banka hesabı
+
+Boars
+= Erkek domuzlar
+
+Bulls
+= Boğalar
+
+Calves
+= Buzağılar
+
+Careers
+= Kariyerler
+
+Chicks
+= Civcivler
+
+Clan members
+= Klan üyeleri
+
+Clutch
+= Debriyaj
+
+Cows
+= İnekler
+
+Crashes
+= Çarpışmalar
+
+Crowbar
+= Levye
+
+Cryptocurrency
+= Kripto para
+
+DakarSaveSlot.sav from AppData\\Local\\Dakar18Game\\Saved\\SaveGames. Career experience, fuel, vehicle damage and totals. Close the game first.
+= AppData\Local\Dakar18Game\Saved\SaveGames içindeki DakarSaveSlot.sav. Kariyer deneyimi, yakıt, araç hasarı ve toplamlar. Önce oyunu kapat.
+
+Debt to Eddie
+= Eddie'ye borç
+
+EffieGame.sav from AppData\\Local\\Effie\\Saved\\SaveGames. Level, experience and powers. Close the game first.
+= AppData\Local\Effie\Saved\SaveGames içindeki EffieGame.sav. Seviye, deneyim ve güçler. Önce oyunu kapat.
+
+Exposure
+= Dikkat çekme
+
+Fuel a day
+= Günlük yakıt
+
+Game screen: career experience, fuel, vehicle damage and totals
+= Oyun ekranı: kariyer deneyimi, yakıt, araç hasarı ve toplamlar
+
+Game screen: dust and keys
+= Oyun ekranı: toz ve anahtarlar
+
+Game screen: extra hearts, weapon levels and resources
+= Oyun ekranı: ek kalpler, silah seviyeleri ve kaynaklar
+
+Game screen: level, experience and powers
+= Oyun ekranı: seviye, deneyim ve güçler
+
+Game screen: level, lives, soul shards and powers
+= Oyun ekranı: seviye, can, ruh parçaları ve güçler
+
+Game screen: money, bullets and tools
+= Oyun ekranı: para, mermi ve aletler
+
+Game screen: money, cash stacks, debt, level and skills
+= Oyun ekranı: para, nakit desteleri, borç, seviye ve yetenekler
+
+Game screen: neuronal energy and the health of your clan
+= Oyun ekranı: nöronal enerji ve klanının sağlığı
+
+Game screen: sea shards
+= Oyun ekranı: deniz parçaları
+
+Game screen: skill points and totals
+= Oyun ekranı: yetenek puanları ve toplamlar
+
+Game screen: survivor stats and health, supplies and generators
+= Oyun ekranı: hayatta kalanların özellikleri ve sağlığı, erzak ve jeneratörler
+
+Game screen: the rounds in every ammo box and magazine
+= Oyun ekranı: her mühimmat kutusu ve şarjördeki mermiler
+
+Gang satisfaction
+= Çete memnuniyeti
+
+Gearbox
+= Vites kutusu
+
+Generators
+= Jeneratörler
+
+Heavy charged attack
+= Ağır yüklü saldırı
+
+Hens
+= Tavuklar
+
+Highest output
+= En yüksek çıkış
+
+Illusionist
+= İllüzyonist
+
+Liev
+= Liev
+
+Light charged attack
+= Hafif yüklü saldırı
+
+Money being laundered
+= Aklanan para
+
+Neuronal energy
+= Nöronal enerji
+
+Output
+= Çıkış
+
+Overall rank
+= Genel sıralama
+
+Paint brush
+= Boya fırçası
+
+People
+= Kişiler
+
+Piglets
+= Domuz yavruları
+
+Power upgrades
+= Güç yükseltmeleri
+
+Primal
+= İlkel güç
+
+Profile.json from AppData\\LocalLow\\5 Lives Studios\\Windbound\\Saves. Sea shards. Close the game first.
+= AppData\LocalLow\5 Lives Studios\Windbound\Saves içindeki Profile.json. Deniz parçaları. Önce oyunu kapat.
+
+Quick learner
+= Hızlı öğrenme
+
+Radiator
+= Radyatör
+
+Raven
+= Raven
+
+Raven's storage
+= Raven'ın deposu
+
+Risk
+= Risk
+
+Rooms visited
+= Ziyaret edilen odalar
+
+Roosters
+= Horozlar
+
+Runner
+= Koşucu
+
+SUV
+= SUV
+
+Salesman
+= Satıcı
+
+Samuel
+= Samuel
+
+Samuel's storage
+= Samuel'in deposu
+
+Save0.sav (one file per slot) from Documents\\SavedGames\\AxiomVerge2\\Saves\\Player1. Skill points and totals. Close the game first.
+= Documents\SavedGames\AxiomVerge2\Saves\Player1 içindeki Save0.sav (slot başına bir dosya). Yetenek puanları ve toplamlar. Önce oyunu kapat.
+
+SaveSlot.sav from AppData\\Roaming\\DDeception\\Saved\\SaveGames. Level, lives, soul shards and powers. Close the game first.
+= AppData\Roaming\DDeception\Saved\SaveGames içindeki SaveSlot.sav. Seviye, can, ruh parçaları ve güçler. Önce oyunu kapat.
+
+Savegame0.sav (one file per slot) from AppData\\Local\\Ancestors\\Saved\\SaveGames. Neuronal energy and the health of your clan. Close the game first.
+= AppData\Local\Ancestors\Saved\SaveGames içindeki Savegame0.sav (slot başına bir dosya). Nöronal enerji ve klanının sağlığı. Önce oyunu kapat.
+
+Sea shards
+= Deniz parçaları
+
+Slot0InventoryObjects.sav (one file per slot) from AppData\\Local\\Daymare_MASTER\\Saved. The rounds in every ammo box and magazine. Close the game first.
+= AppData\Local\Daymare_MASTER\Saved içindeki Slot0InventoryObjects.sav (slot başına bir dosya). Her mühimmat kutusu ve şarjördeki mermiler. Önce oyunu kapat.
+
+Smarts
+= Zekâ
+
+Sows
+= Dişi domuzlar
+
+Speed Boost
+= Hız artışı
+
+Stacks of cash
+= Para desteleri
+
+Stages finished
+= Bitirilen etaplar
+
+Stages won
+= Kazanılan etaplar
+
+Stores
+= Erzak
+
+Suspension
+= Süspansiyon
+
+Telekinesis
+= Telekinezi
+
+Telepathy
+= Telepati
+
+Teleport
+= Işınlanma
+
+Transmission
+= Aktarma organları
+
+UTV
+= UTV
+
+Unreal save: unpacked for you and packed again on save.
+= Unreal kaydı: sizin için açılır ve kaydederken yeniden paketlenir.
+
+Vanish
+= Kaybolma
+
+Waypoints passed
+= Geçilen yol noktaları
+
+Weeds cut
+= Biçilen otlar
+
+Your character
+= Karakterin
+
+ranchsave_1.sav (one file per slot) from AppData\\Local\\Ranch_Simulator\\Saved\\SaveGames. Money, bullets and tools. Close the game first.
+= AppData\Local\Ranch_Simulator\Saved\SaveGames içindeki ranchsave_1.sav (slot başına bir dosya). Para, mermi ve aletler. Önce oyunu kapat.
+
+saveSlot-0.save (one file per slot) from AppData\\Local\\DrugDealerSimulator\\Saved\\Serialized. Money, cash stacks, debt, level and skills. Close the game first.
+= AppData\Local\DrugDealerSimulator\Saved\Serialized içindeki saveSlot-0.save (slot başına bir dosya). Para, nakit desteleri, borç, seviye ve yetenekler. Önce oyunu kapat.
+
+Unlocked powers
+= Açılan güçler
+
+storageslot0.dat (one file per slot) from AppData\\LocalLow\\Outright Games Ltd\\Dragons Dawn Of New Riders. Extra hearts, weapon levels and resources. Close the game first.
+= AppData\LocalLow\Outright Games Ltd\Dragons Dawn Of New Riders içindeki storageslot0.dat (slot başına bir dosya). Ek kalpler, silah seviyeleri ve kaynaklar. Önce oyunu kapat.
+
+Extra hearts
+= Ek kalpler
+
 # data/games, indies 5
 
 <id>.company.sav (one file per slot) from AppData\\Local\\BusSimulator18\\Saved\\SaveGames. Money, experience, totals, employees and buses. Close the game first.

@@ -747,6 +747,278 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜索驱动器
 
+# data/games, indies 7
+
+0SGP.save from Documents\\Alawar\\WallWorld\\Saves. Dust and keys. Close the game first.
+= Documents\Alawar\WallWorld\Saves 中的 0SGP.save。尘埃和钥匙。请先关闭游戏。
+
+<name>.sav (one file per slot) from Documents\\Fort Zombie Saved Games. Survivor stats and health, supplies and generators. Close the game first.
+= Documents\Fort Zombie Saved Games 中的 <name>.sav（每个存档位一个文件）。幸存者的属性和生命、储备物资和发电机。请先关闭游戏。
+
+Bank account
+= 银行账户
+
+Boars
+= 公猪
+
+Bulls
+= 公牛
+
+Calves
+= 小牛
+
+Careers
+= 生涯列表
+
+Chicks
+= 小鸡
+
+Clan members
+= 族群成员
+
+Clutch
+= 离合器
+
+Cows
+= 母牛
+
+Crashes
+= 碰撞次数
+
+Crowbar
+= 撬棍
+
+Cryptocurrency
+= 加密货币
+
+DakarSaveSlot.sav from AppData\\Local\\Dakar18Game\\Saved\\SaveGames. Career experience, fuel, vehicle damage and totals. Close the game first.
+= AppData\Local\Dakar18Game\Saved\SaveGames 中的 DakarSaveSlot.sav。生涯经验、燃料、车辆损伤和总计。请先关闭游戏。
+
+Debt to Eddie
+= 欠埃迪的债
+
+EffieGame.sav from AppData\\Local\\Effie\\Saved\\SaveGames. Level, experience and powers. Close the game first.
+= AppData\Local\Effie\Saved\SaveGames 中的 EffieGame.sav。等级、经验和能力。请先关闭游戏。
+
+Exposure
+= 暴露度
+
+Fuel a day
+= 每日燃料
+
+Game screen: career experience, fuel, vehicle damage and totals
+= 游戏界面：生涯经验、燃料、车辆损伤和总计
+
+Game screen: dust and keys
+= 游戏界面：尘埃和钥匙
+
+Game screen: extra hearts, weapon levels and resources
+= 游戏界面：额外红心、武器等级和资源
+
+Game screen: level, experience and powers
+= 游戏界面：等级、经验和能力
+
+Game screen: level, lives, soul shards and powers
+= 游戏界面：等级、生命、灵魂碎片和能力
+
+Game screen: money, bullets and tools
+= 游戏界面：金钱、子弹和工具
+
+Game screen: money, cash stacks, debt, level and skills
+= 游戏界面：金钱、成叠现金、债务、等级和技能
+
+Game screen: neuronal energy and the health of your clan
+= 游戏界面：神经能量和族群的生命
+
+Game screen: sea shards
+= 游戏界面：海之碎片
+
+Game screen: skill points and totals
+= 游戏界面：技能点和总计
+
+Game screen: survivor stats and health, supplies and generators
+= 游戏界面：幸存者的属性和生命、储备物资和发电机
+
+Game screen: the rounds in every ammo box and magazine
+= 游戏界面：每个弹药盒和弹匣里的子弹
+
+Gang satisfaction
+= 帮派满意度
+
+Gearbox
+= 变速箱
+
+Generators
+= 发电机
+
+Heavy charged attack
+= 重蓄力攻击
+
+Hens
+= 母鸡
+
+Highest output
+= 最大输出
+
+Illusionist
+= 魔术师
+
+Liev
+= Liev
+
+Light charged attack
+= 轻蓄力攻击
+
+Money being laundered
+= 正在洗的钱
+
+Neuronal energy
+= 神经能量
+
+Output
+= 输出
+
+Overall rank
+= 总排名
+
+Paint brush
+= 油漆刷
+
+People
+= 人员
+
+Piglets
+= 小猪
+
+Power upgrades
+= 能力升级
+
+Primal
+= 原始之力
+
+Profile.json from AppData\\LocalLow\\5 Lives Studios\\Windbound\\Saves. Sea shards. Close the game first.
+= AppData\LocalLow\5 Lives Studios\Windbound\Saves 中的 Profile.json。海之碎片。请先关闭游戏。
+
+Quick learner
+= 快速学习
+
+Radiator
+= 散热器
+
+Raven
+= Raven
+
+Raven's storage
+= Raven的仓库
+
+Risk
+= 风险
+
+Rooms visited
+= 到访房间
+
+Roosters
+= 公鸡
+
+Runner
+= 奔跑
+
+SUV
+= SUV
+
+Salesman
+= 推销
+
+Samuel
+= Samuel
+
+Samuel's storage
+= Samuel的仓库
+
+Save0.sav (one file per slot) from Documents\\SavedGames\\AxiomVerge2\\Saves\\Player1. Skill points and totals. Close the game first.
+= Documents\SavedGames\AxiomVerge2\Saves\Player1 中的 Save0.sav（每个存档位一个文件）。技能点和总计。请先关闭游戏。
+
+SaveSlot.sav from AppData\\Roaming\\DDeception\\Saved\\SaveGames. Level, lives, soul shards and powers. Close the game first.
+= AppData\Roaming\DDeception\Saved\SaveGames 中的 SaveSlot.sav。等级、生命、灵魂碎片和能力。请先关闭游戏。
+
+Savegame0.sav (one file per slot) from AppData\\Local\\Ancestors\\Saved\\SaveGames. Neuronal energy and the health of your clan. Close the game first.
+= AppData\Local\Ancestors\Saved\SaveGames 中的 Savegame0.sav（每个存档位一个文件）。神经能量和族群的生命。请先关闭游戏。
+
+Sea shards
+= 海之碎片
+
+Slot0InventoryObjects.sav (one file per slot) from AppData\\Local\\Daymare_MASTER\\Saved. The rounds in every ammo box and magazine. Close the game first.
+= AppData\Local\Daymare_MASTER\Saved 中的 Slot0InventoryObjects.sav（每个存档位一个文件）。每个弹药盒和弹匣里的子弹。请先关闭游戏。
+
+Smarts
+= 智慧
+
+Sows
+= 母猪
+
+Speed Boost
+= 加速
+
+Stacks of cash
+= 成叠现金
+
+Stages finished
+= 完成赛段
+
+Stages won
+= 获胜赛段
+
+Stores
+= 储备物资
+
+Suspension
+= 悬挂
+
+Telekinesis
+= 念力
+
+Telepathy
+= 心灵感应
+
+Teleport
+= 传送
+
+Transmission
+= 传动系统
+
+UTV
+= UTV
+
+Unreal save: unpacked for you and packed again on save.
+= Unreal 存档：已为你解包，保存时会重新打包。
+
+Vanish
+= 消失
+
+Waypoints passed
+= 通过的航点
+
+Weeds cut
+= 割除的杂草
+
+Your character
+= 你的角色
+
+ranchsave_1.sav (one file per slot) from AppData\\Local\\Ranch_Simulator\\Saved\\SaveGames. Money, bullets and tools. Close the game first.
+= AppData\Local\Ranch_Simulator\Saved\SaveGames 中的 ranchsave_1.sav（每个存档位一个文件）。金钱、子弹和工具。请先关闭游戏。
+
+saveSlot-0.save (one file per slot) from AppData\\Local\\DrugDealerSimulator\\Saved\\Serialized. Money, cash stacks, debt, level and skills. Close the game first.
+= AppData\Local\DrugDealerSimulator\Saved\Serialized 中的 saveSlot-0.save（每个存档位一个文件）。金钱、成叠现金、债务、等级和技能。请先关闭游戏。
+
+Unlocked powers
+= 已解锁能力
+
+storageslot0.dat (one file per slot) from AppData\\LocalLow\\Outright Games Ltd\\Dragons Dawn Of New Riders. Extra hearts, weapon levels and resources. Close the game first.
+= AppData\LocalLow\Outright Games Ltd\Dragons Dawn Of New Riders 中的 storageslot0.dat（每个存档位一个文件）。额外红心、武器等级和资源。请先关闭游戏。
+
+Extra hearts
+= 额外红心
+
 # data/games, indies 5
 
 <id>.company.sav (one file per slot) from AppData\\Local\\BusSimulator18\\Saved\\SaveGames. Money, experience, totals, employees and buses. Close the game first.

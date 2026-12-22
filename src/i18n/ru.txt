@@ -747,6 +747,278 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# data/games, indies 7
+
+0SGP.save from Documents\\Alawar\\WallWorld\\Saves. Dust and keys. Close the game first.
+= 0SGP.save из Documents\Alawar\WallWorld\Saves. Пыль и ключи. Сначала закройте игру.
+
+<name>.sav (one file per slot) from Documents\\Fort Zombie Saved Games. Survivor stats and health, supplies and generators. Close the game first.
+= <name>.sav (по файлу на слот) из Documents\Fort Zombie Saved Games. Характеристики и здоровье выживших, припасы и генераторы. Сначала закройте игру.
+
+Bank account
+= Банковский счёт
+
+Boars
+= Хряки
+
+Bulls
+= Быки
+
+Calves
+= Телята
+
+Careers
+= Карьеры
+
+Chicks
+= Цыплята
+
+Clan members
+= Члены клана
+
+Clutch
+= Сцепление
+
+Cows
+= Коровы
+
+Crashes
+= Столкновения
+
+Crowbar
+= Лом
+
+Cryptocurrency
+= Криптовалюта
+
+DakarSaveSlot.sav from AppData\\Local\\Dakar18Game\\Saved\\SaveGames. Career experience, fuel, vehicle damage and totals. Close the game first.
+= DakarSaveSlot.sav из AppData\Local\Dakar18Game\Saved\SaveGames. Опыт карьеры, топливо, повреждения машины и итоги. Сначала закройте игру.
+
+Debt to Eddie
+= Долг Эдди
+
+EffieGame.sav from AppData\\Local\\Effie\\Saved\\SaveGames. Level, experience and powers. Close the game first.
+= EffieGame.sav из AppData\Local\Effie\Saved\SaveGames. Уровень, опыт и способности. Сначала закройте игру.
+
+Exposure
+= Заметность
+
+Fuel a day
+= Топливо в день
+
+Game screen: career experience, fuel, vehicle damage and totals
+= Экран игры: опыт карьеры, топливо, повреждения машины и итоги
+
+Game screen: dust and keys
+= Экран игры: пыль и ключи
+
+Game screen: extra hearts, weapon levels and resources
+= Экран игры: дополнительные сердца, уровни оружия и ресурсы
+
+Game screen: level, experience and powers
+= Экран игры: уровень, опыт и способности
+
+Game screen: level, lives, soul shards and powers
+= Экран игры: уровень, жизни, осколки душ и способности
+
+Game screen: money, bullets and tools
+= Экран игры: деньги, патроны и инструменты
+
+Game screen: money, cash stacks, debt, level and skills
+= Экран игры: деньги, пачки наличных, долг, уровень и навыки
+
+Game screen: neuronal energy and the health of your clan
+= Экран игры: нейронная энергия и здоровье вашего клана
+
+Game screen: sea shards
+= Экран игры: морские осколки
+
+Game screen: skill points and totals
+= Экран игры: очки навыков и итоги
+
+Game screen: survivor stats and health, supplies and generators
+= Экран игры: характеристики и здоровье выживших, припасы и генераторы
+
+Game screen: the rounds in every ammo box and magazine
+= Экран игры: патроны в каждой коробке и магазине
+
+Gang satisfaction
+= Довольство банды
+
+Gearbox
+= Коробка передач
+
+Generators
+= Генераторы
+
+Heavy charged attack
+= Сильная заряженная атака
+
+Hens
+= Куры
+
+Highest output
+= Максимальная мощность
+
+Illusionist
+= Иллюзионист
+
+Liev
+= Liev
+
+Light charged attack
+= Слабая заряженная атака
+
+Money being laundered
+= Отмываемые деньги
+
+Neuronal energy
+= Нейронная энергия
+
+Output
+= Мощность
+
+Overall rank
+= Общее место
+
+Paint brush
+= Кисть
+
+People
+= Люди
+
+Piglets
+= Поросята
+
+Power upgrades
+= Улучшения способностей
+
+Primal
+= Первобытная сила
+
+Profile.json from AppData\\LocalLow\\5 Lives Studios\\Windbound\\Saves. Sea shards. Close the game first.
+= Profile.json из AppData\LocalLow\5 Lives Studios\Windbound\Saves. Морские осколки. Сначала закройте игру.
+
+Quick learner
+= Быстрое обучение
+
+Radiator
+= Радиатор
+
+Raven
+= Raven
+
+Raven's storage
+= Хранилище Raven
+
+Risk
+= Риск
+
+Rooms visited
+= Посещённые комнаты
+
+Roosters
+= Петухи
+
+Runner
+= Бегун
+
+SUV
+= SUV
+
+Salesman
+= Продавец
+
+Samuel
+= Samuel
+
+Samuel's storage
+= Хранилище Samuel
+
+Save0.sav (one file per slot) from Documents\\SavedGames\\AxiomVerge2\\Saves\\Player1. Skill points and totals. Close the game first.
+= Save0.sav (по файлу на слот) из Documents\SavedGames\AxiomVerge2\Saves\Player1. Очки навыков и итоги. Сначала закройте игру.
+
+SaveSlot.sav from AppData\\Roaming\\DDeception\\Saved\\SaveGames. Level, lives, soul shards and powers. Close the game first.
+= SaveSlot.sav из AppData\Roaming\DDeception\Saved\SaveGames. Уровень, жизни, осколки душ и способности. Сначала закройте игру.
+
+Savegame0.sav (one file per slot) from AppData\\Local\\Ancestors\\Saved\\SaveGames. Neuronal energy and the health of your clan. Close the game first.
+= Savegame0.sav (по файлу на слот) из AppData\Local\Ancestors\Saved\SaveGames. Нейронная энергия и здоровье вашего клана. Сначала закройте игру.
+
+Sea shards
+= Морские осколки
+
+Slot0InventoryObjects.sav (one file per slot) from AppData\\Local\\Daymare_MASTER\\Saved. The rounds in every ammo box and magazine. Close the game first.
+= Slot0InventoryObjects.sav (по файлу на слот) из AppData\Local\Daymare_MASTER\Saved. Патроны в каждой коробке и магазине. Сначала закройте игру.
+
+Smarts
+= Смекалка
+
+Sows
+= Свиноматки
+
+Speed Boost
+= Ускорение
+
+Stacks of cash
+= Пачки денег
+
+Stages finished
+= Завершённые этапы
+
+Stages won
+= Выигранные этапы
+
+Stores
+= Припасы
+
+Suspension
+= Подвеска
+
+Telekinesis
+= Телекинез
+
+Telepathy
+= Телепатия
+
+Teleport
+= Телепортация
+
+Transmission
+= Трансмиссия
+
+UTV
+= UTV
+
+Unreal save: unpacked for you and packed again on save.
+= Сохранение Unreal: распаковывается автоматически и снова упаковывается при записи.
+
+Vanish
+= Исчезновение
+
+Waypoints passed
+= Пройденные точки маршрута
+
+Weeds cut
+= Скошенные сорняки
+
+Your character
+= Ваш персонаж
+
+ranchsave_1.sav (one file per slot) from AppData\\Local\\Ranch_Simulator\\Saved\\SaveGames. Money, bullets and tools. Close the game first.
+= ranchsave_1.sav (по файлу на слот) из AppData\Local\Ranch_Simulator\Saved\SaveGames. Деньги, патроны и инструменты. Сначала закройте игру.
+
+saveSlot-0.save (one file per slot) from AppData\\Local\\DrugDealerSimulator\\Saved\\Serialized. Money, cash stacks, debt, level and skills. Close the game first.
+= saveSlot-0.save (по файлу на слот) из AppData\Local\DrugDealerSimulator\Saved\Serialized. Деньги, пачки наличных, долг, уровень и навыки. Сначала закройте игру.
+
+Unlocked powers
+= Открытые способности
+
+storageslot0.dat (one file per slot) from AppData\\LocalLow\\Outright Games Ltd\\Dragons Dawn Of New Riders. Extra hearts, weapon levels and resources. Close the game first.
+= storageslot0.dat (по файлу на слот) из AppData\LocalLow\Outright Games Ltd\Dragons Dawn Of New Riders. Дополнительные сердца, уровни оружия и ресурсы. Сначала закройте игру.
+
+Extra hearts
+= Дополнительные сердца
+
 # data/games, indies 5
 
 <id>.company.sav (one file per slot) from AppData\\Local\\BusSimulator18\\Saved\\SaveGames. Money, experience, totals, employees and buses. Close the game first.

@@ -249,6 +249,18 @@
 - Car Mechanic Simulator 2015: new screen for money, experience and totals.
 - POSTAL Redux: new screen for health and ammo.
 - The Dark Occult: new screen for talismans, voodoo dolls and crow eyes.
+- Drug Dealer Simulator: new screen for money, cash stacks, debt, level and skills.
+- Ranch Simulator: new screen for money, bullets and tools.
+- Daymare: 1998: new screen for the rounds in every ammo box and magazine.
+- Dark Deception: new screen for level, lives, soul shards and powers.
+- Axiom Verge 2: new screen for skill points and totals.
+- Dakar 18: new screen for career experience, fuel and vehicle damage.
+- Effie: new screen for level, experience and powers.
+- Fort Zombie: new screen for survivor stats, supplies and generators.
+- DreamWorks Dragons Dawn of New Riders: new screen for extra hearts, weapon levels and resources.
+- Ancestors: The Humankind Odyssey: new screen for neuronal energy and the health of your clan.
+- Windbound: new screen for sea shards.
+- Wall World: new screen for dust and keys.
 
 ## 0.9.15
 

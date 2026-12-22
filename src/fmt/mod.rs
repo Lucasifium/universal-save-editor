@@ -422,6 +422,7 @@ pub mod wukong;
 pub mod zero_company;
 pub mod uprops;
 pub mod samson;
+pub mod rama;
 pub mod the_ascent;
 pub mod olden_era;
 pub mod nine_kings;
@@ -2066,6 +2067,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if zero_company::looks(d) {
         if let Ok(t) = zero_company::parse(d) {
+            return Some(t);
+        }
+    }
+    if rama::looks(d) {
+        if let Ok(t) = rama::parse(d) {
             return Some(t);
         }
     }
