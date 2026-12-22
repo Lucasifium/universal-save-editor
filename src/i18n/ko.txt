@@ -747,6 +747,68 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# src/game_ui/darkest.rs
+
+A trinket added here is a new one; the estate keeps its own. Some can only be worn by one class.
+= 여기서 추가한 장신구는 새것이며 영지의 장신구는 그대로 남습니다. 일부는 한 직업만 착용할 수 있습니다.
+
+Add a disease
+= 질병 추가
+
+Add a negative quirk
+= 부정적 특성 추가
+
+Add a positive quirk
+= 긍정적 특성 추가
+
+Add a trinket
+= 장신구 추가
+
+Clear all stress
+= 스트레스 모두 없애기
+
+Cure all diseases
+= 모든 질병 치료
+
+Diseases
+= 질병
+
+Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards), trinkets added and removed by name, and the roster: each hero's name, level, resolve XP, stress, HP, weapon and armour rank, quirks and diseases (add, remove, lock in) and worn trinkets. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
+= 게임 화면: 영지(골드, 흉상, 초상화, 증서, 문장, 설계도, 조각), 이름으로 추가하고 제거하는 장신구, 그리고 영웅 명단: 이름, 레벨, 결의 경험치, 스트레스, HP, 무기와 방어구 등급, 특성과 질병(추가, 제거, 고정), 착용한 장신구. persist.estate.json 또는 persist.roster.json을 여세요. 프로필의 다른 파일은 값에 표시됩니다
+
+Hero details
+= 영웅 상세
+
+Hero {0}
+= 영웅 {0}
+
+Negative
+= 부정적
+
+Positive
+= 긍정적
+
+Remove all negative quirks
+= 부정적 특성 모두 제거
+
+Removes every disease from every hero, bar the Crimson Curse.
+= 모든 영웅의 질병을 없앱니다. 진홍의 저주는 남습니다.
+
+Removes every negative quirk from every hero, locked in or not.
+= 고정 여부와 관계없이 모든 영웅의 부정적 특성을 없앱니다.
+
+Sets the stress of every hero in the roster to 0.
+= 명단에 있는 모든 영웅의 스트레스를 0으로 만듭니다.
+
+Trinket
+= 장신구
+
+Trinkets worn by heroes are kept with the heroes, in the roster file. Some can only be worn by one class.
+= 영웅이 착용한 장신구는 명단 파일(persist.roster.json)에 있습니다. 일부는 한 직업만 착용할 수 있습니다.
+
+{0} in the estate's keeping
+= 영지에 {0}개 보관 중
+
 # # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
 
 Unlock every blueprint found
@@ -3305,9 +3367,6 @@ None match.
 
 None of these codes name “{0}”; they may be for another file in the save folder.
 = 이 코드 중 “{0}”을(를) 가리키는 것이 없습니다. 세이브 폴더의 다른 파일용일 수 있습니다.
-
-None.
-= 없음.
 
 Note: {0}
 = 참고: {0}
@@ -18699,9 +18758,6 @@ yes
 {0} (start)
 = {0} (시작)
 
-{0} (upgrade level)
-= {0} (강화 레벨)
-
 {0} ({1} tiles)
 = {0} (타일 {1}개)
 
@@ -29435,9 +29491,6 @@ Game screen: the difficulty, each officer's playable flag, life, Musou, attack, 
 
 Game screen: the driver's health, food, water and sleep, the distance driven and the world time, from the .tlds save (a .NET BinaryFormatter file, read and written in place). Checked on a public save
 = 게임 화면: 운전자의 체력, 음식, 물, 수면, 주행 거리, 월드 시간. .tlds 세이브(.NET BinaryFormatter 파일, 제자리에서 읽고 씀) 기준입니다. 공개 세이브로 확인했으며
-
-Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards) how many of each trinket and estate item it holds, and the roster (each hero's resolve XP, stress, HP, weapon and armour rank, skill upgrade levels), changed in place. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
-= 게임 화면: 영지(골드, 흉상, 초상화, 증서, 문장, 설계도, 파편), 장신구와 영지 아이템별 보유 수, 로스터(각 영웅의 결의 XP, 스트레스, HP, 무기 및 방어구 랭크, 스킬 강화 레벨). 제자리에서 변경됩니다. persist.estate.json 또는 persist.roster.json을 여세요. 프로필의 다른 파일은 값에 표시됩니다
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not. Checked on public saves
 = 게임 화면: 모든 것 해금 스위치, VS 및 사운드 옵션, 각 컵의 그랑프리 진행도, 모든 클래스에서 서른 대의 머신 전부로 획득한 컵, 스물네 개 코스 전체의 타임 어택 기록(5위까지와 최고 랩), 데스 레이스 기록. 각 블록의 합계는 저장할 때 다시 만들어지며, 에뮬레이터의 .sra 및 .srm 세이브는 워드 순서 교환 여부와 관계없이 열립니다. 공개 세이브로 확인했으며

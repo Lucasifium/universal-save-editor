@@ -364,6 +364,7 @@ pub(crate) fn samples() -> Vec<(Vec<u8>, &'static str)> {
         (borderlands3::tests::wl_character(), "1.sav"),
         (nwn::tests::save(), "savegame.sav"),
         (darkest::tests::estate(), "persist.estate.json"),
+        (darkest::tests::roster(), "persist.roster.json"),
         (marshal::tests::essentials_sample(), "Game.rxdata"),
         (marshal::tests::xp_sample(), "Save1.rxdata"),
         (lcf::tests::sample(), "Save01.lsd"),
