@@ -1,0 +1,1016 @@
+adminAssassinQualityArmorBundle	x	1	Dev: Assassin Quality Armor Bundle
+adminAthleticQualityArmorBundle	x	1	Dev: Athletic Quality Armor Bundle
+adminBikerQualityArmorBundle	x	1	Dev: Biker Quality Armor Bundle
+adminCommandoQualityArmorBundle	x	1	Dev: Commando Quality Armor Bundle
+adminEnforcerQualityArmorBundle	x	1	Dev: Enforcer Quality Armor Bundle
+adminFarmerQualityArmorBundle	x	1	Dev: Farmer Quality Armor Bundle
+adminGiveBuffAbrasion	x	1	Dev: Buff Abrasion 600
+adminGiveBuffAbrasion1800	x	1	Dev: Buff Abrasion 1800
+adminGiveBuffAbrasion2400	x	1	Dev: Buff Abrasion 2400
+adminGiveBuffAbrasion3200	x	1	Dev: Buff Abrasion 3200
+adminGiveBuffBrokenArm	x	1	Dev: Buff Broken Arm
+adminGiveBuffBrokenLeg	x	1	Dev: Buff Broken Leg
+adminGiveBuffConcussion	x	1	Dev: Buff Concussion
+adminGiveBuffDysentery	x	1	Dev: Buff Dysentery
+adminGiveBuffFatigued	x	1	Dev: Buff Fatigued
+adminGiveBuffInfection	x	1	Dev: Buff Infection
+adminGiveBuffLaceration	x	1	Dev: Buff Laceration
+adminGiveBuffSprainedArm	x	1	Dev: Buff Sprained Arm
+adminGiveBuffSprainedLeg	x	1	Dev: Buff Sprained Leg
+adminLumberjackQualityArmorBundle	x	1	Dev: Lumberjack Quality Armor Bundle
+adminMinerQualityArmorBundle	x	1	Dev: Miner Quality Armor Bundle
+adminModSchematic	x	1	Dev: All Mods Schematic
+adminNerdQualityArmorBundle	x	1	Dev: Nerd Quality Armor Bundle
+adminNomadQualityArmorBundle	x	1	Dev: Nomad Quality Armor Bundle
+adminPerkBook	x	1	Dev: All Perks Book
+adminPreacherQualityArmorBundle	x	1	Dev: Preacher Quality Armor Bundle
+adminPrimitiveQualityArmorBundle	x	1	Dev: Primitive Quality Armor Bundle
+adminRaiderQualityArmorBundle	x	1	Dev: Raider Quality Armor Bundle
+adminRangerQualityArmorBundle	x	1	Dev: Ranger Quality Armor Bundle
+adminRogueQualityArmorBundle	x	1	Dev: Rogue Quality Armor Bundle
+adminScavengerQualityArmorBundle	x	1	Dev: Scavenger Quality Armor Bundle
+adminSkillMagazine	x	1	Dev: All Crafting Skills Magazine
+adminT1QuestTicket	x	1	Dev: T1 Quest Ticket
+adminT2QuestTicket	x	1	Dev: T2 Quest Ticket
+adminT3QuestTicket	x	1	Dev: T3 Quest Ticket
+adminT4QuestTicket	x	1	Dev: T4 Quest Ticket
+adminT5QuestTicket	x	1	Dev: T5 Quest Ticket
+adminT6QuestTicket	x	1	Dev: T6 Quest Ticket
+ammo44MagnumBulletAP	a	300	AP .44 Magnum Ammo
+ammo44MagnumBulletBall	a	300	.44 Magnum Ammo
+ammo44MagnumBulletHP	a	300	HiPower .44 Magnum Ammo
+ammo762mmBulletAP	a	150	AP 7.62mm Ammo
+ammo762mmBulletBall	a	150	7.62mm Ammo
+ammo762mmBulletHP	a	150	HiPower 7.62mm Ammo
+ammo9mmBulletAP	a	300	AP 9mm Ammo
+ammo9mmBulletBall	a	300	9mm Ammo
+ammo9mmBulletHP	a	300	HiPower 9mm Ammo
+ammoArrowExploding	a	75	Exploding Arrow
+ammoArrowFlaming	a	150	Flaming Arrow
+ammoArrowIron	a	150	Iron Arrow
+ammoArrowSteelAP	a	150	Steel Arrow
+ammoArrowStone	a	150	Stone Arrow
+ammoBundle44MagnumBulletAP	x	1	Box of AP .44 Magnum Ammo (100)
+ammoBundle44MagnumBulletBall	x	1	Box of .44 Magnum Ammo (100)
+ammoBundle44MagnumBulletHP	x	1	Box of HP .44 Magnum Ammo (100)
+ammoBundle762mmBulletAP	x	1	Box of AP 7.62mm Ammo (100)
+ammoBundle762mmBulletBall	x	1	Box of 7.62mm Ammo (100)
+ammoBundle762mmBulletHP	x	1	Box of HP 7.62mm Ammo (100)
+ammoBundle9mmBulletAP	x	1	Box of AP 9mm Ammo (100)
+ammoBundle9mmBulletBall	x	1	Box of 9mm Ammo (100)
+ammoBundle9mmBulletHP	x	1	Box of HP 9mm Ammo (100)
+ammoBundleArrowExploding	x	1	Box of Exploding Arrows (75)
+ammoBundleArrowFlaming	x	1	Box of Flaming Arrows (100)
+ammoBundleArrowIron	x	1	Box of Iron Arrows (100)
+ammoBundleArrowSteelAP	x	1	Box of Steel Arrows (100)
+ammoBundleArrowStone	x	1	Box of Stone Arrows (100)
+ammoBundleCrossbowBoltExploding	x	1	Box of Exploding Crossbow Bolts (75)
+ammoBundleCrossbowBoltFlaming	x	1	Box of Flaming Crossbow Bolts (100)
+ammoBundleCrossbowBoltIron	x	1	Box of Iron Crossbow Bolts (100)
+ammoBundleCrossbowBoltSteelAP	x	1	Box of Steel Crossbow Bolts (100)
+ammoBundleCrossbowBoltStone	x	1	Box of Stone Crossbow Bolts (100)
+ammoBundleJunkTurretAP	x	1	Box of AP Robotic Turret Ammo (1000)
+ammoBundleJunkTurretRegular	x	1	Box of Robotic Turret Ammo (1000)
+ammoBundleJunkTurretShell	x	1	Box of Robotic Turret Shell Ammo (1000)
+ammoBundleShotgunBreachingSlug	x	1	Box of Shotgun Breaching Slugs (100)
+ammoBundleShotgunShell	x	1	Box of Shotgun Shells (100)
+ammoBundleShotgunSlug	x	1	Box of Shotgun AP Slugs (100)
+ammoCrossbowBoltExploding	a	75	Exploding Crossbow Bolts
+ammoCrossbowBoltFlaming	a	150	Flaming Crossbow Bolt
+ammoCrossbowBoltIron	a	150	Iron Crossbow Bolt
+ammoCrossbowBoltSteelAP	a	150	Steel Crossbow Bolt
+ammoCrossbowBoltStone	a	150	Stone Crossbow Bolt
+ammoDartIron	a	500	Iron Dart
+ammoGasCan	a	10000	Gas Can
+ammoGasCanBundle	a	5	Stack of Gas Cans (5000)
+ammoJunkTurretAP	a	1000	AP Robotic Turret Ammo
+ammoJunkTurretRegular	a	1000	Robotic Turret Ammo
+ammoJunkTurretShell	a	1000	Robotic Turret Shells
+ammoRocketFrag	a	20	Rocket Frag
+ammoRocketHE	a	20	Rocket HE
+ammoShotgunBreachingSlug	a	150	Shotgun Breaching Slug
+ammoShotgunShell	a	150	Shotgun Shell
+ammoShotgunSlug	a	150	Shotgun AP Slug
+armorAssassinBoots	x	1	Assassin Boots
+armorAssassinGloves	x	1	Assassin Gloves
+armorAssassinHelmet	x	1	Assassin Hood
+armorAssassinOutfit	x	1	Assassin Outfit
+armorAthleticBoots	x	1	Athletic Shoes
+armorAthleticGloves	x	1	Athletic Gloves
+armorAthleticHelmet	x	1	Athletic Hat
+armorAthleticOutfit	x	1	Athletic Outfit
+armorBikerBoots	x	1	Biker Boots
+armorBikerGloves	x	1	Biker Gloves
+armorBikerHelmet	x	1	Biker Helmet
+armorBikerOutfit	x	1	Biker Outfit
+armorButcherBoots	x	1	Butcher Boots
+armorButcherGloves	x	1	Butcher Gloves
+armorButcherHelmet	x	1	Butcher Helmet
+armorButcherOutfit	x	1	Butcher Outfit
+armorClassicSurvivorBoots	x	1	Classic Survivor Boots
+armorClassicSurvivorHelmet	x	1	Classic Survivor Helmet
+armorClassicSurvivorOutfit	x	1	Classic Survivor Outfit
+armorCommandoBoots	x	1	Commando Boots
+armorCommandoGloves	x	1	Commando Gloves
+armorCommandoHelmet	x	1	Commando Helmet
+armorCommandoOutfit	x	1	Commando Outfit
+armorCrackABookHelmet	x	1	Crack-A-Book Hat
+armorCrackABookOutfit	x	1	Crack-A-Book Outfit
+armorCrimsonWarlordBoots	x	1	Crimson Warlord Boots
+armorCrimsonWarlordGloves	x	1	Crimson Warlord Gloves
+armorCrimsonWarlordHelmet	x	1	Crimson Warlord Helmet
+armorCrimsonWarlordOutfit	x	1	Crimson Warlord Outfit
+armorDesertBoots	x	1	Desert Boots
+armorDesertGloves	x	1	Desert Gloves
+armorDesertHelmet	x	1	Desert Hat
+armorDesertOutfit	x	1	Desert Outfit
+armorElfHatHelmet	x	1	Elf Hat
+armorEnforcerBoots	x	1	Enforcer Shoes
+armorEnforcerGloves	x	1	Enforcer Gloves
+armorEnforcerHelmet	x	1	Enforcer Sunglasses
+armorEnforcerOutfit	x	1	Enforcer Outfit
+armorFarmerBoots	x	1	Farmer Boots
+armorFarmerGloves	x	1	Farmer Gloves
+armorFarmerHelmet	x	1	Farmer Hat
+armorFarmerOutfit	x	1	Farmer Outfit
+armorHellreaverBoots	x	1	Hellreaver Boots
+armorHellreaverGloves	x	1	Hellreaver Gloves
+armorHellreaverHelmet	x	1	Hellreaver Helmet
+armorHellreaverOutfit	x	1	Hellreaver Outfit
+armorHoarderBoots	x	1	Hoarder Boots
+armorHoarderGloves	x	1	Hoarder Gloves
+armorHoarderHelmet	x	1	Hoarder Helmet
+armorHoarderOutfit	x	1	Hoarder Outfit
+armorInspectorMaskHelmet	x	1	Inspector Mask
+armorLumberjackBoots	x	1	Lumberjack Boots
+armorLumberjackGloves	x	1	Lumberjack Gloves
+armorLumberjackHelmet	x	1	Lumberjack Hat
+armorLumberjackHelmetDemo	x	1	Lumberjack Hat
+armorLumberjackOutfit	x	1	Lumberjack Outfit
+armorMarauderBoots	x	1	Marauder Boots
+armorMarauderGloves	x	1	Marauder Gloves
+armorMarauderHelmet	x	1	Marauder Helmet
+armorMarauderOutfit	x	1	Marauder Outfit
+armorMinerBoots	x	1	Miner Boots
+armorMinerGloves	x	1	Miner Gloves
+armorMinerHelmet	x	1	Miner Helmet
+armorMinerOutfit	x	1	Miner Outfit
+armorMoPowerHelmet	x	1	Mo Power Hat
+armorMoPowerOutfit	x	1	Mo Power Outfit
+armorMonsterMaskHelmet	x	1	Monster Mask
+armorNerdBoots	x	1	Nerd Boots
+armorNerdGloves	x	1	Nerd Gloves
+armorNerdHelmet	x	1	Nerd Goggles
+armorNerdOutfit	x	1	Nerd Outfit
+armorNobleThiefMaskHelmet	x	1	Noble Thief Mask
+armorNomadBoots	x	1	Nomad Boots
+armorNomadGloves	x	1	Nomad Gloves
+armorNomadHelmet	x	1	Nomad Headgear
+armorNomadOutfit	x	1	Nomad Outfit
+armorParts	m	50	Armor Parts
+armorPassNGasHelmet	x	1	Pass-N-Gas Hat
+armorPassNGasOutfit	x	1	Pass-N-Gas Outfit
+armorPennyPincherMaskHelmet	x	1	Penny Pincher Mask
+armorPimpHatBlueHelmet	x	1	Blue Pimp Hat
+armorPimpHatPurpleHelmet	x	1	Purple Pimp Hat
+armorPirateBoots	x	1	Pirate Boots
+armorPirateGloves	x	1	Pirate Gloves
+armorPirateHelmet	x	1	Pirate Helmet
+armorPirateOutfit	x	1	Pirate Outfit
+armorPopNPillsHelmet	x	1	Pop-N-Pills Hat
+armorPopNPillsOutfit	x	1	Pop-N-Pills Outfit
+armorPreacherBoots	x	1	Preacher Boots
+armorPreacherGloves	x	1	Preacher Gloves
+armorPreacherHelmet	x	1	Preacher Hat
+armorPreacherOutfit	x	1	Preacher Outfit
+armorPrimitiveBoots	x	1	Primitive Shoes
+armorPrimitiveGloves	x	1	Primitive Gloves
+armorPrimitiveHelmet	x	1	Primitive Hood
+armorPrimitiveOutfit	x	1	Primitive Outfit
+armorRaiderBoots	x	1	Raider Boots
+armorRaiderGloves	x	1	Raider Gloves
+armorRaiderHelmet	x	1	Raider Helmet
+armorRaiderOutfit	x	1	Raider Outfit
+armorRangerBoots	x	1	Ranger Boots
+armorRangerGloves	x	1	Ranger Gloves
+armorRangerHelmet	x	1	Ranger Hat
+armorRangerOutfit	x	1	Ranger Outfit
+armorReindeerHatHelmet	x	1	Reindeer Hat
+armorRogueBoots	x	1	Rogue Boots
+armorRogueGloves	x	1	Rogue Gloves
+armorRogueHelmet	x	1	Rogue Hood
+armorRogueOutfit	x	1	Rogue Outfit
+armorSamuraiBoots	x	1	Samurai Boots
+armorSamuraiGloves	x	1	Samurai Gloves
+armorSamuraiHelmet	x	1	Samurai Helmet
+armorSamuraiOutfit	x	1	Samurai Outfit
+armorSantaHatHelmet	x	1	Santa Hat
+armorSavageCountryHelmet	x	1	Savage Country Hat
+armorSavageCountryOutfit	x	1	Savage Country Outfit
+armorScavengerBoots	x	1	Scavenger Boots
+armorScavengerGloves	x	1	Scavenger Gloves
+armorScavengerHelmet	x	1	Scavenger Hat
+armorScavengerOutfit	x	1	Scavenger Outfit
+armorShamwayHelmet	x	1	Shamway Hat
+armorShamwayOutfit	x	1	Shamway Outfit
+armorShotgunMessiahHelmet	x	1	Shotgun Messiah Hat
+armorShotgunMessiahOutfit	x	1	Shotgun Messiah Outfit
+armorSkillMagazine	x	1	Armored Up
+armorSnowmanHatHelmet	x	1	Snowman Hat
+armorTheHatterMaskHelmet	x	1	The Hatter Mask
+armorTreeHatHelmet	x	1	Tree Hat
+armorVampireMaskHelmet	x	1	Vampire Mask
+armorWatcherBoots	x	1	Watcher Boots
+armorWatcherGloves	x	1	Watcher Gloves
+armorWatcherHelmet	x	1	Watcher Helmet
+armorWatcherOutfit	x	1	Watcher Outfit
+armorWerewolfMaskHelmet	x	1	Werewolf Mask
+armorWorkingStiffsHelmet	x	1	Working Stiffs Hat
+armorWorkingStiffsOutfit	x	1	Working Stiffs Outfit
+armorZombieMaskHelmet	x	1	Zombie Mask
+biomeBadge1	x	1	Biome Badge 1
+biomeBadge2	x	1	Biome Badge 2
+biomeBadge3	x	1	Biome Badge 3
+biomeBadge4	x	1	Biome Badge 4
+biomeWeatherItem1	x	1	Smoke Gear
+biomeWeatherItem2	x	1	Desert Gear
+biomeWeatherItem3	x	1	Snow Gear
+biomeWeatherItem4	x	1	Radiation Gear
+bladesSkillMagazine	x	1	Knife Guy
+bookArtOfMiningAvalanche	x	1	Art of Mining Vol 6
+bookArtOfMiningBlackStrap	x	1	Art of Mining Vol 4
+bookArtOfMiningCoffee	x	1	Art of Mining Vol 3
+bookArtOfMiningDamage	x	1	Art of Mining Vol 7
+bookArtOfMiningDiamondTools	x	1	Art of Mining Vol 2
+bookArtOfMiningLuckyStrike	x	1	Art of Mining Vol 1
+bookArtOfMiningPallets	x	1	Art of Mining Vol 5
+bookAutoWeaponsDamage	x	1	Automatic Weapons Handbook Vol 1
+bookAutoWeaponsDrumMag	x	1	Automatic Weapons Handbook Vol 4
+bookAutoWeaponsMachineGuns	x	1	Automatic Weapons Handbook Vol 7
+bookAutoWeaponsMaintenance	x	1	Automatic Weapons Handbook Vol 3
+bookAutoWeaponsRagdoll	x	1	Automatic Weapons Handbook Vol 6
+bookAutoWeaponsRecoil	x	1	Automatic Weapons Handbook Vol 5
+bookAutoWeaponsUncontrolledBurst	x	1	Automatic Weapons Handbook Vol 2
+bookBarBrawling1BasicMoves	x	1	Bar Brawling Vol 1
+bookBarBrawling2DropABomb	x	1	Bar Brawling Vol 2
+bookBarBrawling3KillerInstinct	x	1	Bar Brawling Vol 3
+bookBarBrawling4FinishingMoves	x	1	Bar Brawling Vol 4
+bookBarBrawling5AdrenalineHealing	x	1	Bar Brawling Vol 5
+bookBarBrawling6RageMode	x	1	Bar Brawling Vol 6
+bookBarBrawling7BoozedUp	x	1	Bar Brawling Vol 7
+bookBatterUpBigHits	x	1	Batter Up Vol 1
+bookBatterUpFoulBalls	x	1	Batter Up Vol 6
+bookBatterUpKnockdown	x	1	Batter Up Vol 4
+bookBatterUpMaintenance	x	1	Batter Up Vol 5
+bookBatterUpMetalChain	x	1	Batter Up Vol 7
+bookBatterUpSlowPitch	x	1	Batter Up Vol 3
+bookBatterUpStealingBases	x	1	Batter Up Vol 2
+bookEnforcerAPAmmo	x	1	Magnum Enforcer Vol 5
+bookEnforcerApparel	x	1	Magnum Enforcer Vol 2
+bookEnforcerCriminalPursuit	x	1	Magnum Enforcer Vol 7
+bookEnforcerDamage	x	1	Magnum Enforcer Vol 1
+bookEnforcerHPAmmo	x	1	Magnum Enforcer Vol 6
+bookEnforcerIntimidation	x	1	Magnum Enforcer Vol 4
+bookEnforcerPunks	x	1	Magnum Enforcer Vol 3
+bookFiremansAlmanacAxes	x	1	The Fireman's Almanac Vol 2
+bookFiremansAlmanacEquipment	x	1	The Fireman's Almanac Vol 7
+bookFiremansAlmanacHarvest	x	1	The Fireman's Almanac Vol 6
+bookFiremansAlmanacHeat	x	1	The Fireman's Almanac Vol 1
+bookFiremansAlmanacMolotov	x	1	The Fireman's Almanac Vol 4
+bookFiremansAlmanacPrevention	x	1	The Fireman's Almanac Vol 5
+bookFiremansAlmanacSpeed	x	1	The Fireman's Almanac Vol 3
+bookGreatHeistAdrenalineFall	x	1	The Great Heist Vol 5
+bookGreatHeistClaimed	x	1	The Great Heist Vol 4
+bookGreatHeistGems	x	1	The Great Heist Vol 2
+bookGreatHeistGoldRush	x	1	The Great Heist Vol 3
+bookGreatHeistMotionDetection	x	1	The Great Heist Vol 7
+bookGreatHeistSafes	x	1	The Great Heist Vol 1
+bookGreatHeistSprintSneak	x	1	The Great Heist Vol 6
+bookHuntingJournalBears	x	1	The Hunter's Journal Vol 1
+bookHuntingJournalCoyotes	x	1	The Hunter's Journal Vol 3
+bookHuntingJournalDeer	x	1	The Hunter's Journal Vol 5
+bookHuntingJournalMountainLions	x	1	The Hunter's Journal Vol 4
+bookHuntingJournalSelfDefense	x	1	The Hunter's Journal Vol 7
+bookHuntingJournalVultures	x	1	The Hunter's Journal Vol 6
+bookHuntingJournalWolves	x	1	The Hunter's Journal Vol 2
+bookLuckyLooterAmmunition	x	1	Lucky Looter Vol 2
+bookLuckyLooterBooks	x	1	Lucky Looter Vol 5
+bookLuckyLooterBrass	x	1	Lucky Looter Vol 3
+bookLuckyLooterDukes	x	1	Lucky Looter Vol 1
+bookLuckyLooterFood	x	1	Lucky Looter Vol 6
+bookLuckyLooterLead	x	1	Lucky Looter Vol 4
+bookLuckyLooterMedical	x	1	Lucky Looter Vol 7
+bookNightStalkerArchery	x	1	Night Stalker Vol 5
+bookNightStalkerBlades	x	1	Night Stalker Vol 3
+bookNightStalkerSilentNight	x	1	Night Stalker Vol 2
+bookNightStalkerSlumberParty	x	1	Night Stalker Vol 7
+bookNightStalkerStealthDamage	x	1	Night Stalker Vol 1
+bookNightStalkerThiefAdrenaline	x	1	Night Stalker Vol 4
+bookNightStalkerTwilightThief	x	1	Night Stalker Vol 6
+bookPistolPeteAPAmmo	x	1	Pistol Pete Vol 6
+bookPistolPeteDamage	x	1	Pistol Pete Vol 7
+bookPistolPeteHPAmmo	x	1	Pistol Pete Vol 5
+bookPistolPeteMaintenance	x	1	Pistol Pete Vol 4
+bookPistolPeteSteadyHand	x	1	Pistol Pete Vol 3
+bookPistolPeteSwissKnees	x	1	Pistol Pete Vol 2
+bookPistolPeteTakeAim	x	1	Pistol Pete Vol 1
+bookRangersAPAmmo	x	1	Ranger's Guide to Archery Vol 4
+bookRangersArrowRecovery	x	1	Ranger's Guide to Archery Vol 1
+bookRangersCripplingShot	x	1	Ranger's Guide to Archery Vol 3
+bookRangersExplodingBolts	x	1	Ranger's Guide to Archery Vol 2
+bookRangersFlamingArrows	x	1	Ranger's Guide to Archery Vol 5
+bookRangersForestGuide	x	1	Ranger's Guide to Archery Vol 6
+bookRangersKnockdown	x	1	Ranger's Guide to Archery Vol 7
+bookShotgunMessiahBreachingSlugs	x	1	Shotgun Messiah Vol 2
+bookShotgunMessiahDamage	x	1	Shotgun Messiah Vol 1
+bookShotgunMessiahLimbShot	x	1	Shotgun Messiah Vol 3
+bookShotgunMessiahMagazine	x	1	Shotgun Messiah Vol 6
+bookShotgunMessiahMaintenance	x	1	Shotgun Messiah Vol 5
+bookShotgunMessiahPartyStarter	x	1	Shotgun Messiah Vol 7
+bookShotgunMessiahSlugs	x	1	Shotgun Messiah Vol 4
+bookSledgeSagaArmorCrusher	x	1	Sledge Saga Vol 7
+bookSledgeSagaConcussiveStrike	x	1	Sledge Saga Vol 6
+bookSledgeSagaCrippledMorale	x	1	Sledge Saga Vol 3
+bookSledgeSagaDegradation	x	1	Sledge Saga Vol 2
+bookSledgeSagaKnockdown	x	1	Sledge Saga Vol 1
+bookSledgeSagaPulverizingFinishers	x	1	Sledge Saga Vol 4
+bookSledgeSagaSavageReaper	x	1	Sledge Saga Vol 5
+bookSniperAPAmmo	x	1	Sniper Vol 6
+bookSniperControlledBreathing	x	1	Sniper Vol 5
+bookSniperCripplingShot	x	1	Sniper Vol 2
+bookSniperDamage	x	1	Sniper Vol 1
+bookSniperHPAmmo	x	1	Sniper Vol 7
+bookSniperHeadShot	x	1	Sniper Vol 3
+bookSniperReload	x	1	Sniper Vol 4
+bookSpearHunter1Damage	x	1	Spear Hunter Vol 1
+bookSpearHunter2Maintenance	x	1	Spear Hunter Vol 2
+bookSpearHunter3Bleed	x	1	Spear Hunter Vol 3
+bookSpearHunter4KillMove	x	1	Spear Hunter Vol 4
+bookSpearHunter5RapidStrike	x	1	Spear Hunter Vol 5
+bookSpearHunter6PenetratingShaft	x	1	Spear Hunter Vol 6
+bookSpearHunter7QuickStrike	x	1	Spear Hunter Vol 7
+bookTechJunkie1Damage	x	1	Tech Junkie Vol 1
+bookTechJunkie2Maintenance	x	1	Tech Junkie Vol 2
+bookTechJunkie3APAmmo	x	1	Tech Junkie Vol 3
+bookTechJunkie4Shells	x	1	Tech Junkie Vol 4
+bookTechJunkie5Repulsor	x	1	Tech Junkie Vol 5
+bookTechJunkie6BatonCharge	x	1	Tech Junkie Vol 6
+bookTechJunkie7Hydraulics	x	1	Tech Junkie Vol 7
+bookUrbanCombatAdrenalineRush	x	1	Urban Combat Vol 6
+bookUrbanCombatCigar	x	1	Urban Combat Vol 2
+bookUrbanCombatJumping	x	1	Urban Combat Vol 4
+bookUrbanCombatLandMines	x	1	Urban Combat Vol 5
+bookUrbanCombatLanding	x	1	Urban Combat Vol 1
+bookUrbanCombatRoomClearing	x	1	Urban Combat Vol 7
+bookUrbanCombatSneaking	x	1	Urban Combat Vol 3
+bookWasteTreasuresAcid	x	1	Wasteland Treasures Vol 3
+bookWasteTreasuresCloth	x	1	Wasteland Treasures Vol 6
+bookWasteTreasuresCoffins	x	1	Wasteland Treasures Vol 2
+bookWasteTreasuresDoors	x	1	Wasteland Treasures Vol 5
+bookWasteTreasuresHoney	x	1	Wasteland Treasures Vol 1
+bookWasteTreasuresSinks	x	1	Wasteland Treasures Vol 7
+bookWasteTreasuresWater	x	1	Wasteland Treasures Vol 4
+bowsSkillMagazine	x	1	Bow Hunters
+bucketEmpty	x	1	Bucket
+bucketRiverWater	x	1	Bucket of Water
+candle	x	1	Candle
+carBattery	x	1	Lead Car Battery
+casinoCoin	a	20000	Duke's Casino Token
+clothingFeetT1	x	1	Tattered Socks
+clothingFeetT2	x	1	Patchwork Socks
+clothingFeetT3	x	1	ThermaCore Socks
+clothingHandsT1	x	1	Tattered Glove Liners
+clothingHandsT2	x	1	Patchwork Glove Liners
+clothingHandsT3	x	1	ThermaCore Glove Liners
+clothingHeadT1	x	1	Tattered Cap Liner
+clothingHeadT2	x	1	Patchwork Cap Liner
+clothingHeadT3	x	1	ThermaCore Cap Liner
+clothingOutfitT1	x	1	Tattered Undergarments
+clothingOutfitT2	x	1	Patchwork Long Underwear
+clothingOutfitT3	x	1	ThermaCore Combat Layer
+clubsSkillMagazine	x	1	Big Hitters
+craftingResourcesPackAdmin	x	1	Dev: Crafting Resources Pack
+drinkCanMegaCrush	a	10	Mega Crush
+drinkJarBeer	a	10	Beer
+drinkJarBlackStrapCoffee	a	10	Blackstrap Coffee
+drinkJarBoiledWater	a	10	Water
+drinkJarCoffee	a	10	Coffee
+drinkJarEmpty	a	10	Empty Water Jar
+drinkJarFullRespecAdmin	x	1	Dev: Full Respec
+drinkJarGoldenRodTea	a	10	Goldenrod Tea
+drinkJarGrandpasAwesomeSauce	a	10	Grandpa's Awesome Sauce
+drinkJarGrandpasForgettingElixir	a	10	Grandpa's Fergit'n Elixir
+drinkJarGrandpasLearningElixir	a	10	Grandpa's Learnin' Elixir
+drinkJarGrandpasMoonshine	a	10	Grandpa's Moonshine
+drinkJarHoneyTea	a	10	Honey Tea
+drinkJarPureMineralWater	a	10	Pure Mineral Water
+drinkJarRedTea	a	10	Red Tea
+drinkJarRiverWater	a	10	Murky Water
+drinkJarYuccaJuice	a	10	Yucca Juice
+drinkYuccaJuiceSmoothie	a	10	Yucca Juice Smoothie
+drugAntibiotics	a	10	Antibiotics
+drugAtomJunkies	a	10	Atom Junkies
+drugCovertCats	a	10	Covert Cats
+drugEyeKandy	a	10	Eye Candy
+drugFortBites	a	10	Fort Bites
+drugHackers	a	10	Hackers
+drugHealthBar	a	10	Health Bar
+drugHerbalAntibiotics	a	10	Herbal Antibiotics
+drugJailBreakers	a	10	Jail Breakers
+drugNerdTats	a	10	Nerd Tats
+drugOhShitzDrops	a	10	Oh Shitz Drops
+drugPainkillers	a	10	Painkillers
+drugRecog	a	10	Recog
+drugRockBusters	a	10	Rock Busters
+drugSkullCrushers	a	10	Skull Crushers
+drugSteroids	a	10	Steroids
+drugSugarButts	a	10	Sugar Butts
+drugVitamins	a	10	Vitamins
+electricianSkillMagazine	x	1	Wiring 101
+explosivesSkillMagazine	x	1	Explosive Magazine
+foodAtomicSmoothie	a	10	Fallout Flush
+foodBaconAndEggs	a	10	Bacon and Eggs
+foodBakedPotato	a	10	Baked Potato
+foodBlueberryPie	a	10	Blueberry Pie
+foodBoiledMeat	a	10	Boiled Meat
+foodBurntSmoothie	a	10	Black Lung Serum
+foodCanBeef	a	10	Large Beef Ration
+foodCanCatfood	a	10	Can of Cat Food
+foodCanChicken	a	10	Chicken Ration
+foodCanChili	a	10	Can of Chili
+foodCanDogfood	a	10	Can of Dog Food
+foodCanLamb	a	10	Lamb Rations
+foodCanMiso	a	10	Can of Miso
+foodCanPasta	a	10	Can of Pasta
+foodCanPears	a	10	Can of Pears
+foodCanPeas	a	10	Can of Peas
+foodCanSalmon	a	10	Can of Salmon
+foodCanSham	a	10	Can of Sham
+foodCanShamSchematic	x	1	Shamway Secret Recipe
+foodCanSoup	a	10	Chicken Soup
+foodCanStock	a	10	Can of Stock
+foodCanTuna	a	10	Can of Tuna
+foodCharredMeat	a	10	Charred Meat
+foodChiliDog	a	10	Chili Dog
+foodCornBread	a	10	Corn Bread
+foodCornMeal	a	125	Cornmeal
+foodCornOnTheCob	a	10	Grilled Corn
+foodCropBlueberries	a	125	Blueberries
+foodCropCorn	a	125	Ear of Corn
+foodCropGraceCorn	a	125	Ear of Super Corn
+foodCropMushrooms	a	125	Mushrooms
+foodCropMushroomsRadiated	a	125	Radiated Mushrooms
+foodCropPotato	a	125	Potato
+foodCropPumpkin	a	125	Pumpkin
+foodCropYuccaFruit	a	125	Yucca Fruit
+foodEgg	a	125	Egg
+foodEggBoiled	a	10	Boiled Egg
+foodFishTacos	a	10	Fish Tacos
+foodFrostbiteSmoothie	a	10	Scorcher Stew
+foodGrilledMeat	a	10	Grilled Meat
+foodGumboStew	a	10	Gumbo Stew
+foodHoboStew	a	10	Hobo Stew
+foodHoney	a	10	Jar of Honey
+foodHoneyBrisket	a	10	Honey Brisket
+foodHoneyGlazedSham	a	10	Honey Glazed Sham
+foodMeatStew	a	10	Meat Stew
+foodOasisSmoothie	a	10	Sunstroke Tonic
+foodPumpkinBread	a	10	Pumpkin Bread
+foodPumpkinCheesecake	a	10	Pumpkin Cheesecake
+foodPumpkinPie	a	10	Pumpkin Pie
+foodRawMeat	a	125	Raw Meat
+foodRawMeatBundle	a	10	Raw Meat Bundle
+foodRottingFlesh	a	125	Rotting Flesh
+foodShamChowder	a	10	Sham Chowder
+foodShamSandwich	a	10	Old Sham Sandwich
+foodShepardsPie	a	10	Shepherd's Pie
+foodSkillMagazine	x	1	Home Cooking Weekly
+foodSpaghetti	a	10	Spaghetti
+foodSteakAndPotato	a	10	Steak and Potato Meal
+foodTunaFishGravyToast	a	10	Tuna Fish Gravy Toast
+foodVegetableStew	a	10	Vegetable Stew
+giveXP_T1_admin	x	1	Dev: Give XP - T1
+giveXP_T2_admin	x	1	Dev: Give XP - T2
+giveXP_T3_admin	x	1	Dev: Give XP - T3
+giveXP_T4_admin	x	1	Dev: Give XP - T4
+giveXP_T5_admin	x	1	Dev: Give XP - T5
+giveXP_T6_admin	x	1	Dev: Give XP - T6
+gunBotRoboticsParts	m	50	Robotics Parts
+gunBotT1JunkSledge	x	1	Robotic Sledge
+gunBotT2JunkTurret	x	1	Robotic Turret
+gunBotT3JunkDrone	x	1	Robotic Drone
+gunBowT0PrimitiveBow	x	1	Primitive Bow
+gunBowT1IronCrossbow	x	1	Iron Crossbow
+gunBowT1WoodenBow	x	1	Wooden Bow
+gunBowT1WoodenBowParts	m	50	Bow / Crossbow Parts
+gunBowT3CompoundBow	x	1	Compound Bow
+gunBowT3CompoundCrossbow	x	1	Compound Crossbow
+gunExplosivesT3RocketLauncher	x	1	Rocket Launcher
+gunExplosivesT3RocketLauncherParts	m	50	Rocket Launcher Parts
+gunHandgunPistolAdmin	x	1	Dev: Instant Death Pistol
+gunHandgunT0PipePistol	x	1	Pipe Pistol
+gunHandgunT1Pistol	x	1	Pistol
+gunHandgunT1PistolParts	m	50	Handgun Parts
+gunHandgunT2Magnum44	x	1	.44 Magnum
+gunHandgunT3DesertVulture	x	1	.44 Desert Vulture
+gunHandgunT3SMG5	x	1	SMG-5
+gunMGT0PipeMachineGun	x	1	Pipe Machine Gun
+gunMGT1AK47	x	1	AK-47 Machine Gun
+gunMGT1AK47Parts	m	50	Machine Gun Parts
+gunMGT2TacticalAR	x	1	Tactical Assault Rifle
+gunMGT3M60	x	1	M60 Machine Gun
+gunRifleT0PipeRifle	x	1	Pipe Rifle
+gunRifleT1HuntingRifle	x	1	Hunting Rifle
+gunRifleT1HuntingRifleParts	m	50	Rifle Parts
+gunRifleT2LeverActionRifle	x	1	Lever Action Rifle
+gunRifleT3SniperRifle	x	1	Sniper Rifle
+gunShotgunT0PipeShotgun	x	1	Pipe Shotgun
+gunShotgunT1DoubleBarrel	x	1	Double Barrel Shotgun
+gunShotgunT1DoubleBarrelParts	m	50	Shotgun Parts
+gunShotgunT2PumpShotgun	x	1	Pump Shotgun
+gunShotgunT3AutoShotgun	x	1	Auto Shotgun
+gunToolDiggerAdmin	x	1	Dev: Super Digger
+handgunsSkillMagazine	x	1	Handgun Magazine
+harvestingToolsSkillMagazine	x	1	Tools Digest
+knucklesSkillMagazine	x	1	Furious Fists
+levelDesignToolsAdmin	x	1	Dev: Level Design Tools
+machineGunsSkillMagazine	x	1	Tactical Warfare
+medicalAloeCream	a	15	Aloe Cream
+medicalBandage	a	10	Bandage
+medicalBloodBag	a	15	Blood Bag
+medicalFirstAidBandage	a	5	First Aid Bandage
+medicalFirstAidKit	a	5	First Aid Kit
+medicalPlasterCast	a	5	Plaster Cast
+medicalSkillMagazine	x	1	Medical Journal
+medicalSplint	a	5	Splint
+meleeToolAllSteelParts	m	50	Steel Tool Parts
+meleeToolAxeT1IronFireaxe	x	1	Iron Fireaxe
+meleeToolAxeT2SteelAxe	x	1	Steel Axe
+meleeToolAxeT3Chainsaw	x	1	Chainsaw
+meleeToolAxeT3ChainsawParts	m	50	Motor Tool Parts
+meleeToolBlockReplaceTool	x	1	Dev: Admin Block Replace Tool
+meleeToolFlashlight02	x	1	Flashlight
+meleeToolHammerOfGodAdmin	x	1	Dev: Hammer Of God
+meleeToolPaintTool	x	1	Paint Brush
+meleeToolPaintToolAdmin	x	1	Dev: Paint Brush
+meleeToolPickT1IronPickaxe	x	1	Iron Pickaxe
+meleeToolPickT2SteelPickaxe	x	1	Steel Pickaxe
+meleeToolPickT3Auger	x	1	Auger
+meleeToolRepairT0StoneAxe	x	1	Stone Axe
+meleeToolRepairT0TazasStoneAxe	x	1	Taza's Stone Axe
+meleeToolRepairT1ClawHammer	x	1	Claw Hammer
+meleeToolRepairT3Nailgun	x	1	Nailgun
+meleeToolSalvageT1Wrench	x	1	Wrench
+meleeToolSalvageT2Ratchet	x	1	Ratchet
+meleeToolSalvageT3ImpactDriver	x	1	Impact Driver
+meleeToolSalvageWrenchAdmin	x	1	Dev: Super Wrench
+meleeToolShovelT0StoneShovel	x	1	Stone Shovel
+meleeToolShovelT1IronShovel	x	1	Iron Shovel
+meleeToolShovelT2SteelShovel	x	1	Steel Shovel
+meleeToolTorch	x	1	Torch
+meleeToolWireTool	x	1	Wire Tool
+meleeWpnBatonT0PipeBaton	x	1	Pipe Baton
+meleeWpnBatonT2StunBaton	x	1	Stun Baton
+meleeWpnBatonT2StunBatonParts	m	50	Baton Parts
+meleeWpnBladeT0BoneKnife	x	1	Bone Knife
+meleeWpnBladeT1CandyKnife	x	1	Candy Cane Knife
+meleeWpnBladeT1HuntingKnife	x	1	Hunting Knife
+meleeWpnBladeT3Machete	x	1	Machete
+meleeWpnBladeT3MacheteParts	m	50	Machete Parts
+meleeWpnClubT0WoodenClub	x	1	Wooden Club
+meleeWpnClubT1BaseballBat	x	1	Baseball Bat
+meleeWpnClubT1CandyClub	x	1	Candy Cane Club
+meleeWpnClubT3SteelClub	x	1	Steel Club
+meleeWpnClubT3SteelClubParts	m	50	Steel Club Parts
+meleeWpnKnucklesT0LeatherKnuckles	x	1	Knuckle Wraps
+meleeWpnKnucklesT1IronKnuckles	x	1	Iron Knuckles
+meleeWpnKnucklesT3SteelKnuckles	x	1	Steel Knuckles
+meleeWpnKnucklesT3SteelKnucklesParts	m	50	Steel Knuckles Parts
+meleeWpnSledgeT0StoneSledgehammer	x	1	Stone Sledgehammer
+meleeWpnSledgeT1IronSledgehammer	x	1	Iron Sledgehammer
+meleeWpnSledgeT3SteelSledgehammer	x	1	Steel Sledgehammer
+meleeWpnSledgeT3SteelSledgehammerParts	m	50	Steel Sledgehammer Parts
+meleeWpnSpearT0StoneSpear	x	1	Stone Spear
+meleeWpnSpearT1IronSpear	x	1	Iron Spear
+meleeWpnSpearT3SteelSpear	x	1	Steel Spear
+meleeWpnSpearT3SteelSpearParts	m	50	Steel Spear Parts
+missingItem	x	1	Missing Item
+modArmorAdminToughGuyShirt	d	1	Dev: Tough Guy Mod
+modArmorAdvancedMuffledConnectors	d	1	Advanced Muffled Connectors Mod
+modArmorAdvancedMuffledConnectorsSchematic	x	1	Adv. Muffled Connectors Mod Schematic
+modArmorAgility	d	1	Agility Mod
+modArmorBandolier	d	1	Bandolier Mod
+modArmorBandolierSchematic	x	1	Bandolier Mod Schematic
+modArmorCigar	d	1	Cigar
+modArmorCoolingMesh	d	1	Cooling Mesh Mod
+modArmorCoolingMeshSchematic	x	1	Cooling Mesh Mod Schematic
+modArmorCustomizedFittings	d	1	Advanced Armor Fittings Mod
+modArmorCustomizedFittingsSchematic	x	1	Advanced Armor Fittings Mod Schematic
+modArmorDoubleStoragePocket	d	1	Armor Double Pocket Mod
+modArmorDoubleStoragePocketSchematic	x	1	Armor Double Pocket Mod Schematic
+modArmorFortitude	d	1	Fortitude Mod
+modArmorHelmetLight	d	1	Helmet Light Mod
+modArmorHelmetLightSchematic	x	1	Helmet Light Mod Schematic
+modArmorImpactBracing	d	1	Impact Bracing Mod
+modArmorImpactBracingSchematic	x	1	Impact Bracing Mod Schematic
+modArmorImprovedFittings	d	1	Armor Fittings Mod
+modArmorImprovedFittingsSchematic	x	1	Armor Fittings Mod Schematic
+modArmorInsulatedLiner	d	1	Insulated Liner Mod
+modArmorInsulatedLinerSchematic	x	1	Insulated Liner Mod Schematic
+modArmorInsulatedLinerT1	d	1	Cloth Insulated Armor Mod
+modArmorInsulatedLinerT2	d	1	Padded Insulated Armor Mod
+modArmorInsulatedLinerT3	d	1	Advanced Insulated Armor Mod
+modArmorIntellect	d	1	Intellect Mod
+modArmorJumpJets	d	1	Jump Jets Mod
+modArmorMuffledConnectors	d	1	Muffled Connectors Mod
+modArmorMuffledConnectorsSchematic	x	1	Muffled Connectors Mod Schematic
+modArmorNightVision	d	1	Night Vision Mod
+modArmorPerception	d	1	Perception Mod
+modArmorPlatingBasic	d	1	Armor Plating Mod
+modArmorPlatingBasicSchematic	x	1	Armor Plating Mod Schematic
+modArmorPlatingReinforced	d	1	Advanced Armor Plating Mod
+modArmorPlatingReinforcedSchematic	x	1	Advanced Armor Plating Mod Schematic
+modArmorQuadStoragePocket	d	1	Armor Quad Pocket Mod
+modArmorQuadStoragePocketSchematic	x	1	Armor Quad Pocket Mod Schematic
+modArmorStealthBoots	d	1	Stealth Boots Mod
+modArmorStoragePocket	d	1	Armor Pocket Mod
+modArmorStoragePocketSchematic	x	1	Armor Pocket Mod Schematic
+modArmorStrength	d	1	Strength Mod
+modArmorTreasureHunter	d	1	Treasure Hunter's Mod
+modArmorTripleStoragePocket	d	1	Armor Triple Pocket Mod
+modArmorTripleStoragePocketSchematic	x	1	Armor Triple Pocket Mod Schematic
+modArmorWaterPurifier	d	1	Water Purifier Mod
+modArmorWaterPurifierSchematic	x	1	Water Purifier Mod Schematic
+modDyeBlack	d	1	Dye: Black
+modDyeBlue	d	1	Dye: Blue
+modDyeBrown	d	1	Dye: Brown
+modDyeGreen	d	1	Dye: Green
+modDyeOrange	d	1	Dye: Orange
+modDyePink	d	1	Dye: Pink
+modDyePurple	d	1	Dye: Purple
+modDyeRed	d	1	Dye: Red
+modDyeWhite	d	1	Dye: Solvent
+modDyeYellow	d	1	Dye: Yellow
+modFuelTankLarge	d	1	Motor Tool Large Tank Mod
+modFuelTankLargeSchematic	x	1	Motor Tool Large Tank Mod Schematic
+modFuelTankSmall	d	1	Motor Tool Small Tank Mod
+modFuelTankSmallSchematic	x	1	Motor Tool Small Tank Mod Schematic
+modGeneralMaster	d	1	modGeneralMaster
+modGunBarrelExtender	d	1	Barrel Extender Mod
+modGunBarrelExtenderSchematic	x	1	Barrel Extender Mod Schematic
+modGunBipod	d	1	Bipod Mod
+modGunBipodSchematic	x	1	Bipod Mod Schematic
+modGunBowAdminArcheryReloadRecovery	d	1	Dev: Archery Reload & Recovery Mod
+modGunBowArrowRest	d	1	Arrow Rest Mod
+modGunBowArrowRestSchematic	x	1	Arrow Rest Mod Schematic
+modGunBowPolymerString	d	1	Polymer String Mod
+modGunBowPolymerStringSchematic	x	1	Polymer String Mod Schematic
+modGunButtkick3000	d	1	Buttkick 3000 Mod
+modGunButtkick4000	d	1	Buttkick 4000 Mod - Perks
+modGunChoke	d	1	Shotgun Choke Mod
+modGunChokeSchematic	x	1	Shotgun Choke Mod Schematic
+modGunCrippleEm	d	1	Cripple 'Em Mod
+modGunCrippleEmSchematic	x	1	Cripple 'Em Mod Schematic
+modGunDrumMagazineExtender	d	1	Drum Magazine Mod
+modGunDuckbill	d	1	Shotgun Duckbill Mod
+modGunDuckbillSchematic	x	1	Shotgun Duckbill Mod Schematic
+modGunFlashlight	d	1	Weapon Flashlight Mod
+modGunFlashlightSchematic	x	1	Weapon Flashlight Mod Schematic
+modGunFoldingStock	d	1	modGunFoldingStock
+modGunForegrip	d	1	Fore Grip Mod
+modGunForegripSchematic	x	1	Fore Grip Mod Schematic
+modGunLaserSight	d	1	Laser Sight Mod
+modGunLaserSightSchematic	x	1	Laser Sight Mod Schematic
+modGunMagazineExtender	d	1	Magazine Extender Mod
+modGunMagazineExtenderSchematic	x	1	Magazine Extender Mod Schematic
+modGunMeleeRadRemover	d	1	Rad Remover Mod
+modGunMeleeRadRemoverSchematic	x	1	Rad Remover Mod Schematic
+modGunMeleeTheHunter	d	1	The Hunter Mod
+modGunMeleeTheHunterSchematic	x	1	The Hunter Mod Schematic
+modGunMuzzleBrake	d	1	Muzzle Brake Mod
+modGunMuzzleBrakeSchematic	x	1	Muzzle Brake Mod Schematic
+modGunReflexSight	d	1	Reflex Sight Mod
+modGunReflexSightSchematic	x	1	Reflex Sight Mod Schematic
+modGunRetractingStock	d	1	Retracting Stock Mod
+modGunRetractingStockSchematic	x	1	Retracting Stock Mod Schematic
+modGunScopeLarge	d	1	Scope 8x Mod
+modGunScopeLargeSchematic	x	1	Scope 8x Mod Schematic
+modGunScopeMedium	d	1	Scope 4x Mod
+modGunScopeMediumSchematic	x	1	Scope 4x Mod Schematic
+modGunScopeSmall	d	1	Scope 2x Mod
+modGunScopeSmallSchematic	x	1	Scope 2x Mod Schematic
+modGunShotgunTubeExtenderMagazine	d	1	Shotgun Tube Extender Mod
+modGunSoundSuppressorSilencer	d	1	Silencer Mod
+modGunSoundSuppressorSilencerSchematic	x	1	Silencer Mod Schematic
+modGunTriggerGroupAutomatic	d	1	Trigger Group: Full Auto Mod
+modGunTriggerGroupAutomaticSchematic	x	1	Trigger Group: Full Auto Mod Schematic
+modGunTriggerGroupBurst3	d	1	Trigger Group: Burst Mod
+modGunTriggerGroupBurst3Schematic	x	1	Trigger Group: Burst Mod Schematic
+modGunTriggerGroupSemi	d	1	Trigger Group: Semi Mod
+modGunTriggerGroupSemiSchematic	x	1	Trigger Group: Semi Mod Schematic
+modMeleeBunkerBuster	d	1	Bunker Buster Mod
+modMeleeBunkerBusterSchematic	x	1	Bunker Buster Mod Schematic
+modMeleeClubBarbedWire	d	1	Barbed Wire Mod
+modMeleeClubBarbedWireSchematic	x	1	Barbed Wire Mod Schematic
+modMeleeClubBurningShaft	d	1	Burning Shaft Mod
+modMeleeClubBurningShaftSchematic	x	1	Burning Shaft Mod Schematic
+modMeleeClubMetalChain	d	1	Metal Chain Mod
+modMeleeClubMetalSpikes	d	1	Metal Spikes Mod
+modMeleeClubMetalSpikesSchematic	x	1	Metal Spikes Mod Schematic
+modMeleeDiamondTip	d	1	Diamond Blade Tip Mod
+modMeleeErgonomicGrip	d	1	Ergonomic Grip Mod
+modMeleeErgonomicGripSchematic	x	1	Ergonomic Grip Mod Schematic
+modMeleeFiremansAxeMod	d	1	Fireman's Axe Mod
+modMeleeFortifyingGrip	d	1	Fortifying Grip Mod
+modMeleeFortifyingGripSchematic	x	1	Fortifying Grip Mod Schematic
+modMeleeGraveDigger	d	1	Grave Digger Mod
+modMeleeGraveDiggerSchematic	x	1	Grave Digger Mod Schematic
+modMeleeGunToolDecapitizer	d	1	The Decapitizer
+modMeleeIronBreaker	d	1	Iron Breaker Mod
+modMeleeIronBreakerSchematic	x	1	Iron Breaker Mod Schematic
+modMeleeSerratedBlade	d	1	Serrated Blade Mod
+modMeleeSerratedBladeSchematic	x	1	Serrated Blade Mod Schematic
+modMeleeStructuralBrace	d	1	Structural Brace Mod
+modMeleeStructuralBraceSchematic	x	1	Structural Brace Mod Schematic
+modMeleeStunBatonRepulsor	d	1	Stun Baton Repulsor Mod
+modMeleeTemperedBlade	d	1	Tempered Blade Mod
+modMeleeTemperedBladeSchematic	x	1	Tempered Blade Schematic
+modMeleeWeightedHead	d	1	Weighted Head Mod
+modMeleeWeightedHeadSchematic	x	1	Weighted Head Mod Schematic
+modMeleeWoodSplitter	d	1	Wood Splitter Mod
+modMeleeWoodSplitterSchematic	x	1	Wood Splitter Mod Schematic
+modRadiationReady	d	1	Radiation Ready Mod
+modRoboticDroneArmorPlatingMod	d	1	Robotic Drone Armor Plating Mod
+modRoboticDroneArmorPlatingModSchematic	x	1	Robotic Drone Armor Plating Mod Schematic
+modRoboticDroneCargoMod	d	1	Robotic Drone Cargo Mod
+modRoboticDroneCargoModSchematic	x	1	Robotic Drone Cargo Mod Schematic
+modRoboticDroneHeadlampMod	d	1	Robotic Headlamp Mod
+modRoboticDroneHeadlampModSchematic	x	1	Robotic Headlamp Mod Schematic
+modRoboticDroneMedicMod	d	1	Robotic Drone Medic Mod
+modRoboticDroneMedicModSchematic	x	1	Robotic Drone Medic Mod Schematic
+modRoboticDroneMoraleBoosterMod	d	1	Robotic Drone Morale Booster Mod
+modRoboticDroneMoraleBoosterModSchematic	x	1	Robotic Drone Morale Booster Mod Schematic
+modRoboticDroneStunWeaponMod	d	1	modRoboticDroneStunWeaponMod
+modRoboticDroneWeaponMod	d	1	Robotic Drone Weapon Mod
+modShotgunSawedOffBarrel	d	1	Sawed-Off Shotgun Mod
+modShotgunSawedOffBarrelSchematic	x	1	Sawed-off Shotgun Mod Schematic
+modVehicleArmor	d	1	Vehicle Armor Mod
+modVehicleArmorSchematic	x	1	Vehicle Armor Mod Schematic
+modVehicleExpandedSeat	d	1	Vehicle Expanded Seating Mod
+modVehicleExpandedSeatSchematic	x	1	Vehicle Expanded Seating Mod Schematic
+modVehicleFuelSaver	d	1	Vehicle Fuel Saver Mod
+modVehicleFuelSaverSchematic	x	1	Vehicle Fuel Saver Mod Schematic
+modVehicleMega	d	1	Vehicle Mega Mod
+modVehicleOffRoadHeadlights	d	1	Vehicle Off Road Headlights Mod
+modVehicleOffRoadHeadlightsSchematic	x	1	Vehicle Off Road Headlights Mod Schematic
+modVehiclePlow	d	1	Vehicle Plow Mod
+modVehiclePlowSchematic	x	1	Vehicle Plow Mod Schematic
+modVehicleReserveFuelTank	d	1	Vehicle Reserve Fuel Tank Mod
+modVehicleReserveFuelTankSchematic	x	1	Vehicle Reserve Fuel Tank Mod Schematic
+modVehicleStorage	d	1	Vehicle Storage Mod
+modVehicleStorageSchematic	x	1	Vehicle Storage Mod Schematic
+modVehicleSuperCharger	d	1	Vehicle Super Charger Mod
+modVehicleSuperChargerSchematic	x	1	Vehicle Super Charger Mod Schematic
+noteDuke01	x	1	Note from The Duke of Navezgane
+noteTestersDelightAdmin	x	1	Dev: Note to Testers
+noteTestersElectricityAdmin	x	1	Dev: Electricity Test Note
+oldCash	a	10000	Old Cash
+pimpMiningHelmetAdmin	x	1	Dev: Pimp Mining Helmet
+plantedGraceCorn1Schematic	x	1	Super Corn (Seed) Recipe
+q_basicSurvival	x	1	Basic Survival Quest Note
+qt_claude	x	1	Claude's Treasure Map
+qt_jennifer	x	1	Jennifer's Treasure Map
+qt_nickole	x	1	Nickole's Treasure Map
+qt_raphael	x	1	Raphael's Treasure Map
+qt_sarah	x	1	Sarah's Treasure Map
+qt_stephan	x	1	Stephan's Treasure Map
+qt_taylor	x	1	Taylor's Treasure Map
+qtest_nextTraderAdmin	x	1	Dev: Find Trader Quest
+questCassadoreSupplies	d	1	Cassadore Supplies
+questReward4x4PartsBundle	x	1	4x4 Parts Bundle
+questRewardAmmoCraftingBundle	x	1	Ammo Crafting Bundle
+questRewardAutoTurretBundle	x	1	Auto Turret Bundle
+questRewardBatonCraftingBundle	x	1	Baton Crafting Bundle
+questRewardBatteryBankBundle	x	1	Battery Bank Bundle
+questRewardBladeTrapBundle	x	1	Blade Trap Bundle
+questRewardBowCraftingBundle	x	1	Bow Crafting Bundle
+questRewardDartTrapBundle	x	1	Dart Trap Bundle
+questRewardFarmT1Bundle	x	1	Farm Bundle 01
+questRewardFarmT2Bundle	x	1	Farm Bundle 02
+questRewardFarmT3Bundle	x	1	Farm Bundle 03
+questRewardGeneratorBankBundle	x	1	Generator Bank Bundle
+questRewardGyrocopterPartsBundle	x	1	Gyrocopter Parts Bundle
+questRewardHandgunCraftingBundle	x	1	Pistol Crafting Bundle
+questRewardLegendaryBatonCraftingBundle	x	1	Legendary Baton Crafting Bundle
+questRewardLegendaryBowCraftingBundle	x	1	Legendary Bow Crafting Bundle
+questRewardLegendaryHandgunCraftingBundle	x	1	Legendary Pistol Crafting Bundle
+questRewardLegendaryMacheteCraftingBundle	x	1	Legendary Machete Crafting Bundle
+questRewardLegendaryMachineGunCraftingBundle	x	1	Legendary Machine Gun Crafting Bundle
+questRewardLegendaryMotorToolsCraftingBundle	x	1	Legendary Motor Tools Crafting Bundle
+questRewardLegendaryRifleCraftingBundle	x	1	Legendary Rifle Crafting Bundle
+questRewardLegendaryRoboticsCraftingBundle	x	1	Legendary Robotics Crafting Bundle
+questRewardLegendaryRocketLauncherCraftingBundle	x	1	Legendary Rocket Launcher Crafting Bundle
+questRewardLegendaryShotgunCraftingBundle	x	1	Legendary Shotgun Crafting Bundle
+questRewardLegendarySteelClubCraftingBundle	x	1	Legendary Steel Club Crafting Bundle
+questRewardLegendarySteelKnuckleCraftingBundle	x	1	Legendary Steel Knuckle Crafting Bundle
+questRewardLegendarySteelSledgehammerCraftingBundle	x	1	Legendary Steel Sledgehammer Crafting Bundle
+questRewardLegendarySteelSpearCraftingBundle	x	1	Legendary Steel Spear Crafting Bundle
+questRewardLegendarySteelToolsCraftingBundle	x	1	Legendary Steel Tools Crafting Bundle
+questRewardMacheteCraftingBundle	x	1	Machete Crafting Bundle
+questRewardMachineGunCraftingBundle	x	1	Machine Gun Crafting Bundle
+questRewardMinibikePartsBundle	x	1	Minibike Parts Bundle
+questRewardMotorToolsCraftingBundle	x	1	Motor Tools Crafting Bundle
+questRewardMotorcyclePartsBundle	x	1	Motorcycle Parts Bundle
+questRewardPipeBatonBundle	x	1	Pipe Baton Bundle
+questRewardPipeMachineGunBundle	x	1	Pipe Machine Gun Bundle
+questRewardPipePistolBundle	x	1	Pipe Pistol Bundle
+questRewardPipeRifleBundle	x	1	Pipe Rifle Bundle
+questRewardPipeShotgunBundle	x	1	Pipe Shotgun Bundle
+questRewardRifleCraftingBundle	x	1	Rifle Crafting Bundle
+questRewardRoboticsCraftingBundle	x	1	Robotics Crafting Bundle
+questRewardRocketLauncherCraftingBundle	x	1	Rocket Launcher Crafting Bundle
+questRewardSecuritySystemBundle	x	1	Security Camera Bundle
+questRewardShotgunCraftingBundle	x	1	Shotgun Crafting Bundle
+questRewardShotgunTurretBundle	x	1	Shotgun Turret Bundle
+questRewardSolarBankBundle	x	1	Solar Bank Bundle
+questRewardSteelClubCraftingBundle	x	1	Steel Club Crafting Bundle
+questRewardSteelKnuckleCraftingBundle	x	1	Steel Knuckle Crafting Bundle
+questRewardSteelSledgehammerCraftingBundle	x	1	Steel Sledgehammer Crafting Bundle
+questRewardSteelSpearCraftingBundle	x	1	Steel Spear Crafting Bundle
+questRewardSteelToolsCraftingBundle	x	1	Steel Tools Crafting Bundle
+questRewardT0HandgunBundle	x	1	Pipe Pistol Bundle
+questRewardT0MachineGunBundle	x	1	Pipe Machine Gun Bundle
+questRewardT0RifleBundle	x	1	Pipe Rifle Bundle
+questRewardT0ShotgunBundle	x	1	Pipe Shotgun Bundle
+questRewardT1BookBundle	x	1	3 Book Bundle
+questRewardT1HandgunBundle	x	1	Pistol Bundle
+questRewardT1MachineGunBundle	x	1	AK-47 Bundle
+questRewardT1MeleeModsBundle	x	1	Melee Mods Bundle 01
+questRewardT1RangedModsBundle	x	1	Ranged Mods Bundle 01
+questRewardT1RifleBundle	x	1	Hunting Rifle Bundle
+questRewardT1ShotgunBundle	x	1	Double Barrel Shotgun Bundle
+questRewardT1SkillMagazineBundle	x	1	Crafting Skill Magazine Bundle
+questRewardT1TrapsBundle	x	1	Traps Bundle 01
+questRewardT2BookBundle	x	1	4 Book Bundle
+questRewardT2FoodBundle	x	1	Food Bundle 01
+questRewardT2HandgunBundle	x	1	.44 Magnum Bundle
+questRewardT2MachineGunBundle	x	1	Tactical Assault Rifle Bundle
+questRewardT2MeleeModsBundle	x	1	Melee Mods Bundle 02
+questRewardT2RangedModsBundle	x	1	Ranged Mods Bundle 02
+questRewardT2RifleBundle	x	1	Lever Action Rifle Bundle
+questRewardT2ShotgunBundle	x	1	Pump Shotgun Bundle
+questRewardT2TrapsBundle	x	1	Traps Bundle 02
+questRewardT3BookBundle	x	1	5 Book Bundle
+questRewardT3FoodBundle	x	1	Food Bundle 02
+questRewardT3HandgunBundle	x	1	.44 Desert Vulture Bundle
+questRewardT3HandgunLegendaryBundle	x	1	.44 Desert Vulture Legendary Bundle
+questRewardT3MachineGunBundle	x	1	M60 Machine Gun Bundle
+questRewardT3MachineGunLegendaryBundle	x	1	M60 Machine Gun Legendary Bundle
+questRewardT3MeleeModsBundle	x	1	Melee Mods Bundle 03
+questRewardT3RangedModsBundle	x	1	Ranged Mods Bundle 03
+questRewardT3RifleBundle	x	1	Sniper Rifle Bundle
+questRewardT3RifleLegendaryBundle	x	1	Sniper Rifle Legendary Bundle
+questRewardT3SMGBundle	x	1	SMG-5 Bundle
+questRewardT3SMGLegendaryBundle	x	1	SMG-5 Legendary Bundle
+questRewardT3ShotgunBundle	x	1	Auto Shotgun Bundle
+questRewardT3ShotgunLegendaryBundle	x	1	Auto Shotgun Legendary Bundle
+questRewardT4BookBundle	x	1	6 Book Bundle
+questRewardT4FoodBundle	x	1	Food Bundle 03
+questRewardT5BookBundle	x	1	7 Book Bundle
+questRewardVehiclePartsBundle	x	1	Vehicle Parts Bundle
+questWhiteRiverSupplies	d	1	White River Supplies
+repairToolsSkillMagazine	x	1	Handy Land
+resourceAcid	m	100	Bottle of Acid
+resourceAnimalFat	m	500	Animal Fat
+resourceArmorCraftingKit	m	25	Armor Crafting Kit
+resourceArrowHeadIron	m	500	Iron Arrowhead
+resourceArrowHeadSteelAP	m	500	Steel Arrowhead
+resourceBeeswax	m	10	Beeswax
+resourceBone	m	1200	Bone
+resourceBrokenGlass	m	6000	Broken Glass
+resourceBuckshot	m	1000	Buckshot
+resourceBulletCasing	m	1000	Bullet Casing
+resourceBulletTip	m	1000	Bullet Tip
+resourceCandleStick	x	1	Brass Candlestick
+resourceCement	m	1000	Cement
+resourceClayLump	m	6000	Clay Soil
+resourceCloth	m	250	Cloth Fragment
+resourceCoal	m	6000	Coal
+resourceCoalBundle	a	5	Stack of Coal (6000)
+resourceCobblestones	m	1000	Cobblestone Rocks
+resourceConcreteMix	m	1000	Concrete Mix
+resourceCropAloeLeaf	m	500	Aloe Vera Leaf
+resourceCropChrysanthemumPlant	m	500	Chrysanthemum
+resourceCropCoffeeBeans	m	500	Coffee Beans
+resourceCropCottonPlant	m	500	Cotton
+resourceCropGoldenrodPlant	m	500	Goldenrod Flower
+resourceCropHopsFlower	m	500	Hops Flower
+resourceCrushedSand	m	6000	Crushed Sand
+resourceDoorKnob	x	1	Brass Door Knob
+resourceDuctTape	m	500	Duct Tape
+resourceElectricParts	m	1000	Electrical Parts
+resourceFeather	m	250	Feather
+resourceFishingWeight	x	1	Lead Fishing Weight
+resourceForgedIron	m	500	Forged Iron
+resourceForgedSteel	m	500	Forged Steel
+resourceGlue	m	500	Glue
+resourceGoldNugget	m	250	Gold Nugget
+resourceGunPowder	m	1000	Gunpowder
+resourceGunPowderBundle	a	5	Stack of Gunpowder (1000)
+resourceHeadlight	m	50	Headlight
+resourceLeadBundle	a	5	Stack of Lead (6000)
+resourceLeather	m	250	Leather
+resourceLegendaryParts	m	25	Legendary Parts
+resourceLockPick	m	50	Lockpick
+resourceLockPickBundle	a	5	Stack of Lockpicks (50)
+resourceMechanicalParts	m	1000	Mechanical Parts
+resourceMetalPipe	m	500	Short Iron Pipe
+resourceNail	m	1000	Nails
+resourceOil	m	50	Oil
+resourceOilShale	m	6000	Oil Shale
+resourceOilShaleBundle	a	5	Stack of Oil Shale (6000)
+resourcePaint	m	1000	Paint
+resourcePaper	m	500	Paper
+resourcePotassiumNitratePowder	m	6000	Nitrate Powder
+resourcePotassiumNitratePowderBundle	a	5	Stack of Nitrate Powder (6000)
+resourceQueenBee	x	1	Queen Bee
+resourceRadiator	m	5	Brass Radiator
+resourceRawDiamond	m	250	Raw Diamond
+resourceRepairKit	m	25	Repair Kit
+resourceRockSmall	m	6000	Small Stone
+resourceRockSmallBundle	a	5	Stack of Small Stone (6000)
+resourceRocketCasing	m	50	Rocket Casing
+resourceRocketTip	m	500	Rocket Tip
+resourceScopeLens	m	10	Lens
+resourceScrapBrass	m	6000	Brass
+resourceScrapBrassBundle	a	5	Stack of Brass (6000)
+resourceScrapIron	m	6000	Iron
+resourceScrapIronBundle	a	5	Stack of Iron (6000)
+resourceScrapLead	m	6000	Lead
+resourceScrapPolymers	m	1000	Scrap Polymers
+resourceSewingKit	m	50	Sewing Kit
+resourceSilverNugget	m	250	Silver Nugget
+resourceSnowBall	m	6000	Snowball
+resourceSpring	m	500	Spring
+resourceTestosteroneExtract	m	10	Testosterone Extract
+resourceTrophy1	x	1	Brass Trophy
+resourceTrophy2	x	1	Lead Trophy
+resourceWaterFilter	x	1	Water Filter
+resourceWood	m	6000	Wood
+resourceWoodBundle	a	5	Stack of Wood (6000)
+resourceYuccaFibers	m	6000	Plant Fibers
+riflesSkillMagazine	x	1	Rifle World
+ringOfFireAdmin	x	1	Dev: Ring of Fire
+roboticsSkillMagazine	x	1	Tech Planet
+rocketBootsAdmin	x	1	Dev: Rocket Boots
+salvageToolsSkillMagazine	x	1	Scrapping 4 Fun
+seedSkillMagazine	x	1	Southern Farming
+shotgunsSkillMagazine	x	1	Shotgun Weekly
+sledgehammersSkillMagazine	x	1	Get Hammered
+smallEngine	x	1	Engine
+solarCell	x	1	Solar Cell
+spearsSkillMagazine	x	1	Sharp Sticks
+staminaBootsAdmin	x	1	Dev: Stamina Boots
+thrownAmmoMolotovCocktail	a	20	Molotov Cocktail
+thrownAmmoPipeBomb	a	20	Pipe Bomb
+thrownDynamite	a	10	Stick of Dynamite
+thrownGrenade	a	25	Grenade
+thrownGrenadeContact	a	25	Contact Grenade
+thrownGrenadeNukeAdmin	x	1	Dev: Nuke Grenade
+thrownTimedCharge	a	10	Timed Charge
+toolAnvil	x	1	Anvil
+toolApiaryBroodBox	x	1	Brood Box
+toolApiaryExtractor	x	1	Honey Extractor
+toolApiarySmoker	x	1	Smoker
+toolBeaker	x	1	Beaker
+toolBellows	x	1	Advanced Bellows
+toolCookingGrill	x	1	Cooking Grill
+toolCookingPot	x	1	Cooking Pot
+toolDewFilter	x	1	Water Filter
+toolDewGatherer	x	1	Gatherer
+toolDewTarp	x	1	Tarp
+toolForgeCrucible	x	1	Crucible
+toolTerrainModelerAdmin	x	1	Dev: Terrain Modeling Tool
+toughGuyShirtAdmin	x	1	Dev: Tough Guy Shirt
+trapsSkillMagazine	x	1	Electrical Traps
+twitchTurd	x	1	Poop
+upgradeResourcesPackAdmin	x	1	Dev: Upgrade Resources Pack
+vehicleBicycleChassis	x	1	Bicycle Chassis
+vehicleBicycleHandlebars	x	1	Bicycle Handlebars
+vehicleBicyclePlaceable	x	1	Bicycle
+vehicleGyroCopterAccessories	x	1	Gyrocopter Accessories
+vehicleGyroCopterChassis	x	1	Gyrocopter Chassis
+vehicleGyrocopterPlaceable	x	1	Gyrocopter
+vehicleMinibikeChassis	x	1	Minibike Chassis
+vehicleMinibikeHandlebars	x	1	Minibike Handlebars
+vehicleMinibikePlaceable	x	1	Minibike
+vehicleMotorcycleChassis	x	1	Motorcycle Chassis
+vehicleMotorcycleHandlebars	x	1	Motorcycle Handlebars
+vehicleMotorcyclePlaceable	x	1	Motorcycle
+vehicleTruck4x4Accessories	x	1	4x4 Truck Accessories
+vehicleTruck4x4Chassis	x	1	4x4 Truck Chassis
+vehicleTruck4x4Placeable	x	1	4x4 Truck
+vehicleWheels	x	1	Wheel
+vehiclesSkillMagazine	x	1	Vehicle Adventures
+workstationSkillMagazine	x	1	Forge Ahead
+workstationsPackAdmin	x	1	Dev: Workstations and Tools Pack
