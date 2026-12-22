@@ -470,6 +470,10 @@ The MIT, Apache-2.0 and zlib licence texts are included below with the crates th
 
 Item, tile and element names and ids are facts about each game, used only so the editor can show what's in a save. All game names, item names and trademarks belong to their owners. This project isn't affiliated with or endorsed by any game developer or publisher.
 
+## Fonts
+
+The interface is set in [Nunito Sans](https://github.com/googlefonts/NunitoSans), copyright 2016 The Nunito Sans Project Authors, under the SIL Open Font License 1.1. The licence text is in `assets/fonts/OFL.txt`.
+
 ## Rust crates compiled into the program
 
 | Crate | Version | Licence |

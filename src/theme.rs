@@ -3,9 +3,11 @@
 
 use eframe::egui::{self, Color32, FontData, FontDefinitions, FontFamily, FontId, Rounding, Stroke, TextStyle};
 
-/// Also the fill of the main buttons, under white text (4.6:1).
-pub const ACCENT: Color32 = Color32::from_rgb(90, 102, 235);
-pub const MODIFIED: Color32 = Color32::from_rgb(240, 170, 60);
+/// The gold of headings, the selected tab and the main buttons (under `ON_ACCENT` text).
+pub const ACCENT: Color32 = Color32::from_rgb(232, 195, 106);
+/// Text on a button filled with `ACCENT`.
+pub const ON_ACCENT: Color32 = Color32::from_rgb(11, 18, 32);
+pub const MODIFIED: Color32 = Color32::from_rgb(255, 146, 72);
 pub const OK: Color32 = Color32::from_rgb(90, 200, 120);
 pub const WARN: Color32 = Color32::from_rgb(235, 190, 80);
 pub const ERR: Color32 = Color32::from_rgb(240, 110, 110);
@@ -190,7 +192,10 @@ fn definitions(cjk: bool) -> (FontDefinitions, bool) {
     let win = std::env::var("WINDIR").unwrap_or_else(|_| "C:\\Windows".into());
     let f = |name: &str| format!("{win}\\Fonts\\{name}");
 
-    let mut prop_front = Vec::new();
+    // The program's own typeface comes first; the system's fonts fill in what it lacks.
+    fonts.font_data.insert("nunito".into(), FontData::from_static(include_bytes!("../assets/fonts/NunitoSans-Regular.ttf")));
+    fonts.font_data.insert("nunito_bold".into(), FontData::from_static(include_bytes!("../assets/fonts/NunitoSans-Bold.ttf")));
+    let mut prop_front = vec!["nunito".to_string()];
     if let Some(d) = load(&f("segoeui.ttf")) {
         fonts.font_data.insert("segoe".into(), d);
         prop_front.push("segoe".to_string());
@@ -227,7 +232,7 @@ fn definitions(cjk: bool) -> (FontDefinitions, bool) {
         }
     }
 
-    let mut semibold = Vec::new();
+    let mut semibold = vec!["nunito_bold".to_string()];
     if let Some(d) = load(&f("seguisb.ttf")) {
         fonts.font_data.insert("segoe_sb".into(), d);
         semibold.push("segoe_sb".to_string());
@@ -294,39 +299,64 @@ fn set_style(ctx: &egui::Context, dark: bool) {
 /// is drawn on, and the edges of controls and the focus ring 3:1 (the tests below check).
 pub fn visuals(dark: bool) -> egui::Visuals {
     let mut v = if dark { egui::Visuals::dark() } else { egui::Visuals::light() };
-    let rounding = Rounding::same(6.0);
-    v.window_rounding = Rounding::same(10.0);
+    // Square corners everywhere: windows, menus and controls.
+    let rounding = Rounding::ZERO;
+    v.window_rounding = rounding;
     v.menu_rounding = rounding;
     for w in [&mut v.widgets.noninteractive, &mut v.widgets.inactive, &mut v.widgets.hovered, &mut v.widgets.active, &mut v.widgets.open] {
         w.rounding = rounding;
     }
-    v.selection.bg_fill = if dark { Color32::from_rgb(62, 70, 170) } else { Color32::from_rgb(190, 198, 255) };
-    v.selection.stroke = Stroke::new(1.0_f32, if dark { Color32::WHITE } else { Color32::from_rgb(30, 40, 120) });
     v.hyperlink_color = focus_color(dark);
     // The edge of text boxes, check boxes, drop-downs and buttons: without it a text box is
     // hard to tell from the panel around it.
     v.widgets.inactive.bg_stroke = Stroke::new(1.0_f32, edge_color(dark));
+    v.widgets.hovered.bg_stroke = Stroke::new(1.0_f32, focus_color(dark));
+    v.widgets.active.bg_stroke = Stroke::new(1.5_f32, focus_color(dark));
+    v.widgets.open.bg_stroke = Stroke::new(1.0_f32, focus_color(dark));
+    v.window_stroke = Stroke::new(1.0_f32, edge_color(dark));
     if dark {
-        v.panel_fill = Color32::from_rgb(24, 25, 30);
-        v.window_fill = Color32::from_rgb(32, 33, 40);
-        v.extreme_bg_color = Color32::from_rgb(16, 17, 21);
-        v.faint_bg_color = Color32::from_rgb(30, 31, 38);
-        v.widgets.inactive.weak_bg_fill = Color32::from_rgb(44, 46, 56);
-        v.widgets.inactive.bg_fill = Color32::from_rgb(44, 46, 56);
-        v.widgets.hovered.weak_bg_fill = Color32::from_rgb(58, 61, 76);
+        v.panel_fill = Color32::from_rgb(11, 18, 32);
+        v.window_fill = Color32::from_rgb(18, 27, 48);
+        v.extreme_bg_color = Color32::from_rgb(7, 12, 23);
+        v.faint_bg_color = Color32::from_rgb(18, 27, 48);
+        v.selection.bg_fill = Color32::from_rgb(38, 52, 94);
+        v.selection.stroke = Stroke::new(1.0_f32, ACCENT);
+        for w in [&mut v.widgets.inactive, &mut v.widgets.open] {
+            w.weak_bg_fill = Color32::from_rgb(24, 35, 62);
+            w.bg_fill = Color32::from_rgb(24, 35, 62);
+        }
+        v.widgets.hovered.weak_bg_fill = Color32::from_rgb(34, 48, 86);
+        v.widgets.hovered.bg_fill = Color32::from_rgb(34, 48, 86);
+        v.widgets.active.weak_bg_fill = Color32::from_rgb(44, 60, 104);
+        v.widgets.active.bg_fill = Color32::from_rgb(44, 60, 104);
+        v.widgets.noninteractive.bg_stroke.color = Color32::from_rgb(51, 66, 107);
         // Faint ("weak") text is half-way between the text colour and this one, as are disabled
         // controls: these two keep faint text readable.
-        v.widgets.noninteractive.fg_stroke.color = Color32::from_gray(200);
+        v.widgets.noninteractive.fg_stroke.color = Color32::from_rgb(214, 220, 236);
         // Button text, and the text in text boxes (also where it is selected, on the selection fill).
-        v.widgets.inactive.fg_stroke.color = Color32::from_gray(200);
-        v.widgets.noninteractive.weak_bg_fill = Color32::from_gray(76);
+        v.widgets.inactive.fg_stroke.color = Color32::from_rgb(214, 220, 236);
+        v.widgets.noninteractive.weak_bg_fill = Color32::from_rgb(96, 108, 140);
     } else {
-        v.panel_fill = Color32::from_rgb(246, 247, 251);
-        v.window_fill = Color32::WHITE;
+        v.panel_fill = Color32::from_rgb(230, 235, 244);
+        v.window_fill = Color32::from_rgb(246, 248, 252);
         v.extreme_bg_color = Color32::WHITE;
-        v.faint_bg_color = Color32::from_rgb(236, 238, 246);
-        v.widgets.noninteractive.fg_stroke.color = Color32::from_gray(40);
-        v.widgets.noninteractive.weak_bg_fill = Color32::from_gray(172);
+        v.faint_bg_color = Color32::from_rgb(246, 248, 252);
+        v.selection.bg_fill = Color32::from_rgb(200, 211, 240);
+        v.selection.stroke = Stroke::new(1.0_f32, Color32::from_rgb(24, 34, 60));
+        for w in [&mut v.widgets.inactive, &mut v.widgets.open] {
+            w.weak_bg_fill = Color32::from_rgb(218, 225, 238);
+            w.bg_fill = Color32::from_rgb(218, 225, 238);
+        }
+        v.widgets.hovered.weak_bg_fill = Color32::from_rgb(204, 214, 234);
+        v.widgets.hovered.bg_fill = Color32::from_rgb(204, 214, 234);
+        v.widgets.active.weak_bg_fill = Color32::from_rgb(190, 202, 228);
+        v.widgets.active.bg_fill = Color32::from_rgb(190, 202, 228);
+        v.widgets.noninteractive.bg_stroke.color = Color32::from_rgb(178, 189, 214);
+        v.widgets.noninteractive.fg_stroke.color = Color32::from_rgb(24, 34, 60);
+        v.widgets.inactive.fg_stroke.color = Color32::from_rgb(24, 34, 60);
+        v.widgets.hovered.fg_stroke.color = Color32::from_rgb(12, 20, 40);
+        v.widgets.active.fg_stroke.color = Color32::from_rgb(12, 20, 40);
+        v.widgets.noninteractive.weak_bg_fill = Color32::from_rgb(150, 160, 184);
     }
     // egui's own error and warning text (pure red and orange are too faint on these backgrounds).
     v.error_fg_color = readable_on(ERR, dark, &v);
@@ -346,18 +376,27 @@ pub fn fit_window_margin(ctx: &egui::Context) {
 /// Links and the keyboard focus ring.
 pub fn focus_color(dark: bool) -> Color32 {
     if dark {
-        Color32::from_rgb(150, 165, 255)
+        ACCENT
     } else {
-        Color32::from_rgb(60, 70, 200)
+        Color32::from_rgb(40, 60, 140)
     }
 }
 
 /// The edge of a control (a text box, a switch that is off).
 pub fn edge_color(dark: bool) -> Color32 {
     if dark {
-        Color32::from_rgb(112, 115, 128)
+        Color32::from_rgb(91, 111, 166)
     } else {
-        Color32::from_rgb(128, 131, 142)
+        Color32::from_rgb(90, 106, 150)
+    }
+}
+
+/// The text colour for a control filled with `fill`: white or `ON_ACCENT`, whichever reads better.
+pub fn text_on(fill: Color32) -> Color32 {
+    if contrast(Color32::WHITE, fill) >= contrast(ON_ACCENT, fill) {
+        Color32::WHITE
+    } else {
+        ON_ACCENT
     }
 }
 
@@ -426,7 +465,7 @@ fn readable_on(c: Color32, dark: bool, v: &egui::Visuals) -> Color32 {
 pub fn mark_selected(ui: &egui::Ui, r: &egui::Response, selected: bool) {
     if selected {
         let y = r.rect.bottom() - 1.0;
-        ui.painter().hline(r.rect.x_range(), y, egui::Stroke::new(2.0_f32, ui.visuals().strong_text_color()));
+        ui.painter().hline(r.rect.x_range(), y, egui::Stroke::new(2.0_f32, fg(ui, ACCENT)));
     }
 }
 
@@ -460,27 +499,55 @@ pub fn focus_ring(ctx: &egui::Context) {
         return;
     }
     let color = focus_color(ctx.style().visuals.dark_mode);
-    ctx.layer_painter(r.layer_id).rect_stroke(r.interact_rect.expand(2.0), Rounding::same(5.0), Stroke::new(2.0_f32, color));
+    ctx.layer_painter(r.layer_id).rect_stroke(r.interact_rect.expand(2.0), Rounding::ZERO, Stroke::new(2.0_f32, color));
 }
 
-/// A rounded "card" container for grouping related controls.
+/// A "window" container for grouping related controls: a panel with a double-line edge.
 pub fn card<R>(ui: &mut egui::Ui, add: impl FnOnce(&mut egui::Ui) -> R) -> R {
     let fill = ui.visuals().faint_bg_color;
-    egui::Frame::none()
-        .fill(fill)
-        .rounding(Rounding::same(8.0_f32))
-        .inner_margin(egui::Margin::same(12.0))
-        .show(ui, |ui| {
-            ui.set_width(ui.available_width());
-            // Not justified, even inside `ui.columns` (whose columns are): a justified label
-            // spreads its wrapped lines across the width.
-            ui.with_layout(egui::Layout::top_down(egui::Align::Min), add).inner
-        })
-        .inner
+    let out = egui::Frame::none().fill(fill).inner_margin(egui::Margin::same(14.0)).show(ui, |ui| {
+        ui.set_width(ui.available_width());
+        // Not justified, even inside `ui.columns` (whose columns are): a justified label
+        // spreads its wrapped lines across the width.
+        ui.with_layout(egui::Layout::top_down(egui::Align::Min), add).inner
+    });
+    double_edge(ui, out.response.rect, edge_color(ui.visuals().dark_mode));
+    out.inner
+}
+
+/// The double-line edge of a card: a line in `color` around `rect` and a fainter one just inside it.
+pub fn double_edge(ui: &egui::Ui, rect: egui::Rect, color: Color32) {
+    if !ui.is_rect_visible(rect) {
+        return;
+    }
+    let p = ui.painter();
+    p.rect_stroke(rect.shrink(0.5), Rounding::ZERO, Stroke::new(1.0_f32, color));
+    p.rect_stroke(rect.shrink(3.5), Rounding::ZERO, Stroke::new(1.0_f32, ui.visuals().widgets.noninteractive.bg_stroke.color));
+}
+
+/// A card heading: small capitals in the accent colour.
+pub fn heading(ui: &egui::Ui, text: &str) -> egui::RichText {
+    egui::RichText::new(upper(text)).family(semibold_family()).size(size::CAPTION).extra_letter_spacing(1.2).color(fg(ui, ACCENT))
+}
+
+/// `text` in capitals. Turkish keeps its dotted and dotless i apart.
+pub fn upper(text: &str) -> String {
+    if crate::i18n::current().code == "tr" {
+        return text.replace('i', "\u{0130}").replace('\u{0131}', "I").to_uppercase();
+    }
+    text.to_uppercase()
+}
+
+/// The small diamond drawn before a card heading.
+pub fn diamond(ui: &mut egui::Ui) {
+    let (rect, _) = ui.allocate_exact_size(egui::vec2(8.0, size::CAPTION), egui::Sense::hover());
+    let (c, r) = (rect.center(), 3.5);
+    let points = vec![egui::pos2(c.x, c.y - r), egui::pos2(c.x + r, c.y), egui::pos2(c.x, c.y + r), egui::pos2(c.x - r, c.y)];
+    ui.painter().add(egui::Shape::convex_polygon(points, fg(ui, ACCENT), Stroke::NONE));
 }
 
 /// Backgrounds of bytes in the hex view (selected, named by a label, part of a search hit), under white text.
-pub const HEX_SELECTED: Color32 = Color32::from_rgb(70, 80, 190);
+pub const HEX_SELECTED: Color32 = Color32::from_rgb(56, 76, 150);
 pub const HEX_LABELED: Color32 = Color32::from_rgb(30, 110, 60);
 pub const HEX_FOUND: Color32 = Color32::from_rgb(120, 90, 20);
 
@@ -600,7 +667,7 @@ mod tests {
             check(&format!("{t} focused edge"), v.widgets.active.bg_stroke.color, &surfaces, EDGE, &mut fails);
             check(&format!("{t} text box focus"), v.selection.stroke.color, &[("text box", v.extreme_bg_color), ("panel", v.panel_fill), ("window", v.window_fill)], EDGE, &mut fails);
             check(&format!("{t} focus ring"), focus_color(dark), &surfaces, EDGE, &mut fails);
-            check(&format!("{t} switch on"), ACCENT, &surfaces[..3], EDGE, &mut fails);
+            check(&format!("{t} switch on"), readable(ACCENT, dark), &surfaces[..3], EDGE, &mut fails);
             // Status colours as text, on plain backgrounds and on chips and strips tinted with them.
             for (what, c) in [("ACCENT", ACCENT), ("MODIFIED", MODIFIED), ("OK", OK), ("WARN", WARN), ("ERR", ERR), ("raw key", RAW_KEY)] {
                 let fg = readable(c, dark);
@@ -612,7 +679,8 @@ mod tests {
             }
         }
         // White text on filled buttons and highlighted hex bytes (the same in both themes).
-        for (what, bg) in [("main button", ACCENT), ("selected byte", HEX_SELECTED), ("labelled byte", HEX_LABELED), ("found byte", HEX_FOUND)] {
+        check("main button text", ON_ACCENT, &[("main button", ACCENT)], TEXT, &mut fails);
+        for (what, bg) in [("selected byte", HEX_SELECTED), ("labelled byte", HEX_LABELED), ("found byte", HEX_FOUND)] {
             check("white text", Color32::WHITE, &[(what, bg)], TEXT, &mut fails);
         }
         assert!(fails.is_empty(), "contrast below the minimum:\n{}", fails.join("\n"));

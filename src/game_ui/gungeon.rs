@@ -65,7 +65,7 @@ fn nice(flag: &str) -> String {
 fn chip(ui: &mut Ui, label: &str, on: bool) -> bool {
     let color = accent_of(ui, ACCENT);
     let fill = if on { color.gamma_multiply(0.85) } else { ui.visuals().widgets.inactive.bg_fill };
-    let text_c = if on { Color32::WHITE } else { ui.visuals().weak_text_color() };
+    let text_c = if on { theme::text_on(fill) } else { ui.visuals().weak_text_color() };
     let btn = egui::Button::new(RichText::new(label).color(text_c).size(theme::size::CAPTION)).fill(fill).rounding(12.0);
     ui.add(btn).clicked()
 }

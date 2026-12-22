@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- New look: dark navy panels with gold headings, square corners and the Nunito Sans typeface. The light theme follows the same style.
 - Donkey Kong Country: Tropical Freeze: new screen for Banana Coins, balloons and the items from Funky's shop.
 - Kirby and the Forgotten Land: new screen for Star Coins, Rare Stones, stages, Copy Abilities and figures.
 - Kirby Star Allies: new screen for lives, Point Stars, stages and Dream Friends in all three files.
