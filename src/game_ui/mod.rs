@@ -18,6 +18,8 @@ mod vampire;
 mod isaac;
 mod spire;
 mod gungeon;
+mod hades;
+mod team_cherry;
 mod re_box;
 mod cairn;
 mod coop;
@@ -168,6 +170,19 @@ mod trucks;
 mod x4;
 mod mgsv;
 mod mhrise;
+mod tunic;
+mod crosscode;
+mod hyper_light;
+mod messenger;
+mod monster_train;
+mod hellpoint;
+mod minecraft_dungeons;
+mod minecraft_dungeons_2;
+mod momodora;
+mod wizard_of_legend;
+mod dave;
+mod mortal_shell_2;
+mod schedule1;
 mod mhwilds;
 mod ffpr;
 pub mod rpgmaker;
@@ -886,6 +901,13 @@ fn set_section_depth(ctx: &egui::Context, depth: usize) {
 }
 
 /// A changed field was drawn: the section around it gets the "edited" mark.
+/// Whether a changed number box was only left: on the way out it reads its rounded text back,
+/// which isn't an edit by the player.
+fn only_left(r: &egui::Response, was: f64, now: f64, most: f64, decimals: i32) -> bool {
+    let by = 10f64.powi(decimals);
+    r.lost_focus() && (now - ((was * by).round() / by).min(most)).abs() < 1e-9
+}
+
 fn note_edited(ui: &Ui) {
     ui.ctx().data_mut(|d| *d.get_temp_mut_or_default::<usize>(egui::Id::new(SEC_EDITS)) += 1);
 }
