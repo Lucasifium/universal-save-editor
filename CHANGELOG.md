@@ -69,6 +69,8 @@
 - Ys VIII: Lacrimosa of DANA: new screen for the whole party's levels, stats and equipment, and every item by name. You can add ones you don't have yet, and Max crafting materials fills up everything used in forging.
 - Xenoblade Chronicles 2: new screen for gold, bonus experience, SP, ideas, weapon points, collectibles, accessories and most other items, with a Max crafting materials button.
 - Xenoblade Chronicles 3: items and characters show by name. Add collectibles and accessories, set Nopon Coins, gem levels and class ranks, and unlock classes for the whole party.
+- Kingdom Hearts Birth by Sleep Final Mix (PC): new screen for munny, level, commands, items and abilities.
+- Kingdom Hearts II: change the drive gauge, summon level and max HP.
 - Kingdom Hearts III: add Keyblades, staves, shields, armor, accessories and cooking ingredients, teach Sora abilities, and change the difficulty.
 - Party Hard: new screen for level scores and times and the unlocked characters.
 - River City Girls: new screen for money, level, experience and stat points of every fighter.
@@ -132,6 +134,9 @@
 - Monster Hunter Wilds: add items and decorations, and edit the item pouch.
 - Monster Hunter: World (saves from before Iceborne): edit the item and ammo pouches.
 - Pokémon Infinite Fusion: change a Pokémon's species or fusion, moves, Ability, held item, Poké Ball and nickname, and add or remove bag items.
+- Pokémon: Brilliant Diamond, Shining Pearl and Legends: Arceus saves open.
+- Pokémon Diamond to Violet: change species, form, gender, ability, moves and Tera Type with the choices each game allows, add bag items by name, and fill in the Pokédex. Some X, Y, Omega Ruby, Alpha Sapphire, Sun, Moon, Scarlet and Violet saves that were refused before now open.
+- Pokémon Red to LeafGreen: fill in the Pokédex and make Pokémon shiny (from Gold and Silver on). In Ruby to LeafGreen, change natures and PP Ups too.
 - Pokémon: Let's Go, Pikachu! and Let's Go, Eevee! saves open: change species, Alolan forms, levels, IVs, AVs, moves and the bag. Stats and CP follow.
 - Pokémon fan games made with Pokémon Essentials have a screen of their own: money, badges, party, PC boxes and bag.
 - Browser version: Minecraft Bedrock worlds now open. Before, they stopped the page.

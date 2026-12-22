@@ -42666,6 +42666,51 @@ Magic and abilities
 Learn all magic
 = Apprendre toute la magie
 
+A save slot of KHBbSFM_WW.png (PC).
+= Un emplacement de KHBbSFM_WW.png (PC).
+
+Pick a level for a command you don't have to add it to the command list, ready for a deck. A command that carries an ability can't be raised here, because reaching its top level in the game is what teaches the ability. If you have several of one command, the best one is shown.
+= Choisissez un niveau pour une commande que vous n'avez pas : elle rejoint la liste des commandes, prête pour un deck. Une commande qui porte une capacité ne peut pas être augmentée ici, car c'est en atteignant son niveau maximal dans le jeu que la capacité s'apprend. Si vous en avez plusieurs, la meilleure est affichée.
+
+KHBbSFM_WW.png (every slot in one file)
+= KHBbSFM_WW.png (tous les emplacements dans un seul fichier)
+
+Played as
+= Personnage joué
+
+Arena level
+= Niveau d'arène
+
+Arena medals
+= Médailles d'arène
+
+Attack commands
+= Commandes d'attaque
+
+Magic commands
+= Commandes de magie
+
+Movement commands
+= Commandes de déplacement
+
+Defense and reprisal commands
+= Commandes de défense et de riposte
+
+Shotlocks
+= Tirs multiples
+
+Drive gauge bars
+= Barres de la jauge Drive
+
+Summon level
+= Niveau d'invocation
+
+Kingdom Hearts HD 1.5+2.5 ReMIX (PC): one save slot of the file. Close the game first; pick another slot from the archive's list.
+= Kingdom Hearts HD 1.5+2.5 ReMIX (PC) : un emplacement du fichier. Ferme d'abord le jeu ; choisis un autre emplacement dans la liste de l'archive.
+
+Close the game first. Strength, magic and defense follow the level.
+= Fermez d'abord le jeu. La force, la magie et la défense suivent le niveau.
+
 A PC save (savedata.dat in one of the data folders).
 = Une sauvegarde PC (savedata.dat dans l'un des dossiers data).
 
@@ -44573,8 +44618,6 @@ Big sections show their first few thousand values; your own country is shown in 
 Binary (ironman) save: values are changed in place and the file stays a binary save. The game is likely to notice the edit and stop awarding achievements for this campaign.
 = Sauvegarde binaire (ironman) : les valeurs sont modifiées sur place et le fichier reste une sauvegarde binaire. Le jeu remarquera probablement la modification et n'attribuera plus de succès pour cette campagne.
 
-Block checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. This works on saves you extract from your console (Checkpoint, JKSM) or from Citra-family emulators; Sun/Moon and Ultra Sun/Moon saves written back to a real 3DS may also need the game's signature block redone, which is only needed on hardware.
-= Les sommes de contrôle des blocs sont corrigées automatiquement. Changer le niveau d'un Pokémon règle aussi son expérience et ses statistiques. Cela fonctionne avec les sauvegardes extraites de votre console (Checkpoint, JKSM) ou d'émulateurs de la famille Citra ; les sauvegardes Soleil/Lune et Ultra-Soleil/Ultra-Lune remises sur une vraie 3DS peuvent aussi nécessiter de refaire le bloc de signature, ce qui ne sert que sur la console.
 
 Characters above the game's level cap, or with impossible XP, can fail to load or be rejected in online co-op.
 = Les personnages au-delà du niveau maximal du jeu, ou avec une XP impossible, peuvent ne pas se charger ou être refusés en coopération en ligne.
@@ -44669,8 +44712,6 @@ The game reads this to decide how to load the save. A wrong value can make it re
 The inventory could be read in more than one way, so its counts are shown but can't be changed.
 = L'inventaire pouvait se lire de plusieurs façons, les quantités sont donc affichées mais non modifiables.
 
-The save's seal is rebuilt automatically. Changing a Pokémon's level also sets its experience and stats. Use the `main` file from your console (JKSV, Checkpoint) or from an emulator. Only items you already own are listed in the Scarlet / Violet bag.
-= Le sceau de la sauvegarde est refait automatiquement. Changer le niveau d'un Pokémon règle aussi son expérience et ses statistiques. Utilisez le fichier `main` de votre console (JKSV, Checkpoint) ou d'un émulateur. Seuls les objets que vous possédez déjà sont listés dans le sac d'Écarlate / Violet.
 
 The world seed only matters for terrain the game hasn't made yet. Changing it won't redo explored areas, so new areas may not line up with them.
 = La graine du monde ne compte que pour le terrain que le jeu n'a pas encore créé. La changer ne refait pas les zones explorées, les nouvelles peuvent donc ne pas s'y raccorder.
@@ -44733,8 +44774,6 @@ Big sections show their first few thousand values; your own country is shown in 
 Binary (ironman) save: values are changed in place and the file stays a binary save. The game is likely to notice the edit and stop awarding achievements for this campaign.
 = Sauvegarde binaire (ironman) : les valeurs sont modifiées sur place et le fichier reste une sauvegarde binaire. Le jeu remarquera probablement la modification et n'attribuera plus de succès pour cette campagne.
 
-Block checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. This works on saves you extract from your console (Checkpoint, JKSM) or from Citra-family emulators; Sun/Moon and Ultra Sun/Moon saves written back to a real 3DS may also need the game's signature block redone, which is only needed on hardware.
-= Les sommes de contrôle des blocs sont corrigées automatiquement. Changer le niveau d'un Pokémon règle aussi son expérience et ses statistiques. Cela fonctionne avec les sauvegardes extraites de votre console (Checkpoint, JKSM) ou d'émulateurs de la famille Citra ; les sauvegardes Soleil/Lune et Ultra-Soleil/Ultra-Lune remises sur une vraie 3DS peuvent aussi nécessiter de refaire le bloc de signature, ce qui ne sert que sur la console.
 
 Characters above the game's level cap, or with impossible XP, can fail to load or be rejected in online co-op.
 = Les personnages au-delà du niveau maximal du jeu, ou avec une XP impossible, peuvent ne pas se charger ou être refusés en coopération en ligne.
@@ -44829,8 +44868,6 @@ The game reads this to decide how to load the save. A wrong value can make it re
 The inventory could be read in more than one way, so its counts are shown but can't be changed.
 = L'inventaire pouvait se lire de plusieurs façons, les quantités sont donc affichées mais non modifiables.
 
-The save's seal is rebuilt automatically. Changing a Pokémon's level also sets its experience and stats. Use the `main` file from your console (JKSV, Checkpoint) or from an emulator. Only items you already own are listed in the Scarlet / Violet bag.
-= Le sceau de la sauvegarde est refait automatiquement. Changer le niveau d'un Pokémon règle aussi son expérience et ses statistiques. Utilisez le fichier `main` de votre console (JKSV, Checkpoint) ou d'un émulateur. Seuls les objets que vous possédez déjà sont listés dans le sac d'Écarlate / Violet.
 
 The world seed only matters for terrain the game hasn't made yet. Changing it won't redo explored areas, so new areas may not line up with them.
 = La graine du monde ne compte que pour le terrain que le jeu n'a pas encore créé. La changer ne refait pas les zones explorées, les nouvelles peuvent donc ne pas s'y raccorder.
@@ -45151,3 +45188,72 @@ Naninovel
 
 Twine
 = Twine
+
+Checksums and the signature are redone automatically. Changing a Pokémon's level also sets its experience and stats. Use the file you export from your console (Checkpoint, JKSM, JKSV) or from an emulator.
+= Les sommes de contrôle et la signature sont refaites automatiquement. Changer le niveau d'un Pokémon ajuste aussi son expérience et ses stats. Utilisez le fichier exporté de votre console (Checkpoint, JKSM, JKSV) ou d'un émulateur.
+
+Not seen
+= Jamais vu
+
+Effort levels
+= Niveaux d'effort
+
+Dynamax Level
+= Niveau Dynamax
+
+Gigantamax
+= Gigamax
+
+Tera Type
+= Type Téracristal
+
+Alpha
+= Baron
+
+Hyper Training
+= Entraînement ultime
+
+Satchel
+= Sacoche
+
+Picnic ingredients
+= Ingrédients de pique-nique
+
+All badges
+= Tous les badges
+
+Gives you every gym badge you don't have yet.
+= Vous donne tous les badges d'arène qui vous manquent.
+
+Heal the party
+= Soigner l'équipe
+
+Restores the HP of every Pokémon in the party.
+= Rend tous leurs PV aux Pokémon de l'équipe.
+
+Raises every IV of the Pokémon in the party to its limit.
+= Porte tous les IV des Pokémon de l'équipe à leur maximum.
+
+Pokédex: see all
+= Pokédex : tout voir
+
+Marks every Pokémon in the Pokédex you haven't met as seen.
+= Marque comme vus tous les Pokémon du Pokédex que vous n'avez pas rencontrés.
+
+Pokédex: catch all
+= Pokédex : tout attraper
+
+Marks every Pokémon in the Pokédex as caught.
+= Marque comme attrapés tous les Pokémon du Pokédex.
+
+{0} of {2} seen, {1} caught
+= {0} vus sur {2}, {1} attrapés
+
+You have caught them all.
+= Vous les avez tous attrapés.
+
+To add an item you don't have, type its name in the filter and set how many you want.
+= Pour ajouter un objet que vous n'avez pas, tapez son nom dans le filtre et indiquez la quantité voulue.
+
+Pokédex
+= Pokédex
