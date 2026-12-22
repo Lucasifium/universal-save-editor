@@ -548,14 +548,19 @@ pub fn number_shown(n: &serde_json::Number) -> String {
     }
 }
 
+/// Whether [`number_shown`] leaves out decimals the number has.
+fn rounds(n: &serde_json::Number) -> bool {
+    let group = crate::number_input::locale().group;
+    n.is_f64() && number_shown(n).replace(group, "") != display_shown(&Value::Number(n.clone())).replace(group, "")
+}
+
 /// Hover text for a value: the range the save file accepts (numbers) and a risk note.
 fn hover_extra(opts: &EditOpts, ptr: &str, v: &Value) -> Option<String> {
     let mut lines: Vec<String> = vec![];
     if let Value::Number(n) = v {
         // A rounded decimal in full.
-        let full = display_shown(v);
-        if n.is_f64() && full.len() > number_shown(n).len() {
-            lines.push(full);
+        if rounds(n) {
+            lines.push(display_shown(v));
         }
         // Only a real limit: a storage type's range is noise ("-2147483648 to 2147483647").
         if let Some((lo, hi)) = real_cap(opts, ptr) {
@@ -599,7 +604,7 @@ fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32,
         let (text, why) = match v {
             Value::Number(n) if n.is_f64() => {
                 let (short, full) = (number_shown(n), display_shown(v));
-                let why = if full.len() > short.len() { format!("{full}\n{why}") } else { why };
+                let why = if rounds(n) { format!("{full}\n{why}") } else { why };
                 (short, why)
             }
             _ => (display_shown(v), why),
@@ -788,6 +793,8 @@ mod tests {
         }
         // Too small for four decimals: never shown as nothing.
         assert!(shown(0.00001).ends_with(|c: char| c != '0') && shown(-0.00001).starts_with('-'));
+        let cut = |x: f64| rounds(serde_json::json!(x).as_number().unwrap());
+        assert!(cut(12345.678) && cut(1234567.125) && !cut(12345.5) && !cut(20000.0));
         // Before and after an edit read differently however small the step.
         assert_ne!(display_shown(&Value::from(1.00001)), display_shown(&Value::from(1.00002)));
     }

@@ -20,8 +20,12 @@ impl App {
         self.settings.hidden_notes.contains(&Settings::note_key(&self.doc_note))
     }
 
-    /// The note only says to close the game, and the game screen's header says that too.
-    pub(super) fn note_repeats_header(&self) -> bool {
+    /// The note only says to close the game, and the header of the game screen on view says that
+    /// too. A narrow window may cut the header's text short, so the note stays there.
+    pub(super) fn note_repeats_header(&self, ctx: &egui::Context) -> bool {
+        if self.tab != Tab::Game || ctx.screen_rect().width() < 640.0 {
+            return false;
+        }
         const CLOSE: &str = "Close the game first.";
         let Some(Doc { game: Some(crate::game_ui::Game::Simple(i)), .. }) = &self.doc else { return false };
         (self.doc_note == CLOSE || self.doc_note == tr("Close the game first.")) && crate::game_ui::simple::subtitle(*i).contains(CLOSE)

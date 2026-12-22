@@ -854,6 +854,8 @@ struct TableGrid<'a> {
     used: &'a [usize],
     mixed: &'a [bool],
     widths: &'a [f32],
+    /// The letters of the longest row name, also when the search leaves that row out.
+    longest: usize,
 }
 
 impl TableGrid<'_> {
@@ -861,7 +863,9 @@ impl TableGrid<'_> {
         let avail = ui.available_width();
         // The width of the table in one piece, known once it has been drawn that way twice (a grid
         // finds its column widths in its first frame).
-        let id = self.id.with((crate::i18n::current().code, avail.round() as i32));
+        // Another save of the same game can have longer names or more columns, so they count too.
+        let widths: Vec<i32> = self.widths.iter().map(|w| w.round() as i32).collect();
+        let id = self.id.with((crate::i18n::current().code, avail.round() as i32, self.used, widths, self.longest));
         let (w, frames) = ui.data(|d| d.get_temp::<(f32, u8)>(id)).unwrap_or((avail, 0));
         let desktop = ui.ctx().screen_rect().width() >= 640.0;
         let shape = if frames < 2 || !desktop { TableShape::Blocks(1) } else { table_shape(w, avail, rows.len(), self.used.len()) };
@@ -1117,6 +1121,7 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                             choices.unwrap_or_else(|| cx.box_width(ui, paths.iter().map(String::as_str))).max(64.0)
                         })
                         .collect();
+                    let mut longest = 0;
                     let shown: Vec<TableRow> = rows
                         .iter()
                         .filter_map(|(r, key, key_name)| {
@@ -1125,6 +1130,7 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                             let name = table_row_name(t, name);
                             // A name from the table is shown whole: "S.T.A.R.S. Badge" is no class path.
                             let short = if t.names.iter().any(|(_, n)| *n == name) { name.clone() } else { short_item_name(&name) };
+                            longest = longest.max(short.chars().count());
                             // The search finds a row by the name it is shown with or by its id.
                             if !q.is_empty() && !name.to_lowercase().contains(&q) && !raw.to_lowercase().contains(&q) {
                                 return None;
@@ -1133,7 +1139,7 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                             Some(TableRow { key: key.clone(), label, name })
                         })
                         .collect();
-                    let grid = TableGrid { id: egui::Id::new(("simple_table", i, ti)), path: t_path, cols: t.cols, used: &used, mixed: &mixed, widths: &widths };
+                    let grid = TableGrid { id: egui::Id::new(("simple_table", i, ti)), path: t_path, cols: t.cols, used: &used, mixed: &mixed, widths: &widths, longest };
                     egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt(("simple_table_scroll", i, ti)).show_locked(ui, |ui| grid.show(ui, cx, &shown, q.is_empty()));
                 });
             }
