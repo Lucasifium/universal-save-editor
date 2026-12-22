@@ -30730,8 +30730,8 @@ Close the world in Terraria (go back to the title screen) before saving, or the 
 Coins. Tried in the game on a save from the end of a mission. Back up the save first: runes, rewire tools and elixirs aren't located yet.
 = コイン。ミッション終了時のセーブでゲーム内で試しました。先にセーブのバックアップを取ってください。ルーン、リワイヤツール、エリクサーはまだ場所が特定されていません。
 
-Colonists' skills and passions and every silver stack can be changed. The rest of this (very large) save is kept as it is.
-= 入植者のスキルと情熱、およびすべての銀のスタックを変更できます。この（非常に大きな）セーブの残りはそのまま保持されます。
+Colonists' skills and passions, research and every silver stack can be changed. The rest of this (very large) save is kept as it is.
+= 入植者のスキルと情熱、研究、およびすべての銀のスタックを変更できます。この（非常に大きな）セーブの残りはそのまま保持されます。
 
 Decrypted for you; the save's MD5 is worked out again and it is encrypted again on save. Edit values with Value search.
 = 復号済みです。セーブの MD5 は再計算され、保存時に再び暗号化されます。値は「値の検索」で編集してください。
@@ -40703,6 +40703,15 @@ e.g. scroll, potion
 = エディターのリストに名前のないものがあと {0} 件。
 
 # src/game_ui/dashboards.rs (RimWorld traits, needs, health)
+
+Project
+= プロジェクト
+
+Now researching: {0}
+= 研究中: {0}
+
+A project is finished when its points reach its cost, shown in the game's Research tab.
+= プロジェクトは、ポイントがゲームの研究タブに表示されるコストに達すると完了します。
 No traits.
 = 特性はありません。
 
