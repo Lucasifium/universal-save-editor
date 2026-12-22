@@ -1,0 +1,14 @@
+name = "Garfield Kart"
+tab = "Garage"
+accent = [240, 140, 30]
+markers = ["/Save/coins", "/Save/col_coins", "/Save/pp_E1C1_0"]
+subtitle = '''The save file from %USERPROFILE%\AppData\LocalLow\Anuman Interactive\Garfield Kart. The coins to spend on karts, hats and spoilers. Close the game first.'''
+tiles = [
+    ["Coins", "/Save/coins"],
+]
+
+[[sections]]
+title = "Garage"
+rows = [
+    ["Coins", "/Save/coins"],
+]

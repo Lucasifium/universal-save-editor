@@ -122,6 +122,28 @@ pub const SOTN: Spec = Spec {
     tables: &[],
 };
 
+/// The bag, for its Max button: what the junk shop asks for when it remodels a weapon.
+pub const FF8_BAG: List = List {
+    title: tx("Items in the bag"),
+    path: "/Inventory",
+    shape: Shape::Slots { id_key: "Item", qty_key: "Quantity" },
+    names: &[],
+    max: Some(Max {
+        ids: &[
+            "Adamantine", "Betrayal Sword", "Bomb Fragment", "Chef's Knife", "Cockatrice Pinion", "Curse Spike", "Dino Bone", "Dragon Fang",
+            "Dragon Fin", "Dragon Skin", "Dynamo Stone", "Energy Crystal", "Fish Fin", "Force Armlet", "Fury Fragment", "Inferno Fang",
+            "Life Ring", "M-Stone Piece", "Magic Stone", "Malboro Tentacle", "Mesmerize Blade", "Moon Stone", "Ochu Tentacle", "Pulse Ammo",
+            "Red Fang", "Regen Ring", "Saw Blade", "Screw", "Sharp Spike", "Shear Feather", "Spider Web", "Star Fragment",
+            "Steel Orb", "Steel Pipe", "Turtle Shell", "Windmill",
+        ],
+        cap: 100,
+        caps: &[],
+        estimate: false,
+        label: "",
+        about: tx("Raises the parts the junk shop uses to remodel weapons (screws, steel pipes, stones, fangs, fins and the rest), where you already have some, to 100, the most the bag holds of one item. Everything else in the bag is left alone."),
+    }),
+};
+
 pub const FF8: Spec = Spec {
     name: "Final Fantasy VIII",
     tab: "Squall",

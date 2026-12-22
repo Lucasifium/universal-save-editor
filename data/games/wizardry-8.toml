@@ -1,0 +1,49 @@
+name = "Wizardry 8"
+tab = "Party"
+accent = [110, 90, 190]
+kind = "Wizardry 8 save"
+markers = ["/Characters", "/Party/Gold"]
+subtitle = '''A .SAV from the Saves folder of the game. Experience goes up to the next level, which you then gain in the game. Close the game first.'''
+tiles = [
+    ["Gold", "/Party/Gold"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [
+    ["Profession", "/Profession"],
+    ["Race", "/Race"],
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["Health", "/Health"],
+    ["Stamina", "/Stamina"],
+    ["Strength", "/Strength"],
+    ["Intelligence", "/Intelligence"],
+    ["Piety", "/Piety"],
+    ["Vitality", "/Vitality"],
+    ["Dexterity", "/Dexterity"],
+    ["Speed", "/Speed"],
+    ["Senses", "/Senses"],
+]
+
+[[lists]]
+title = "Skills"
+path = "/Skills"
+shape = "map"
+
+[[tables]]
+title = "Spells"
+path = "/Spells"
+cols = [
+    ["Known", "/Known"],
+]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+cols = [
+    ["Count", "/Count"],
+    ["Charges", "/Charges"],
+    ["Identified", "/Identified"],
+]

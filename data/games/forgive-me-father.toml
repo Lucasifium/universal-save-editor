@@ -1,0 +1,26 @@
+name = "Forgive Me Father"
+tab = "Player"
+accent = [120, 60, 130]
+kind = "Forgive Me Father save"
+markers = ["/Player/Skill points"]
+subtitle = '''The file of a slot that ends in _Player.sav. Skill points, health, armor and ammo. Close the game first.'''
+tiles = [
+    ["Level", "/Player/Level"],
+    ["Skill points", "/Player/Skill points"],
+    ["Health", "/Player/Health"],
+    ["Armor", "/Player/Armor"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Skill points", "/Player/Skill points"],
+    ["Skill resets", "/Player/Skill resets"],
+    ["Health", "/Player/Health"],
+    ["Armor", "/Player/Armor"],
+]
+
+[[lists]]
+title = "Ammunition"
+path = "/Ammunition"
+shape = "map"

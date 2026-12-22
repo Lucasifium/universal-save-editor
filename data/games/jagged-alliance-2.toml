@@ -1,0 +1,18 @@
+name = "Jagged Alliance 2"
+tab = "Team"
+accent = [90, 100, 60]
+kind = "Jagged Alliance 2 save"
+markers = ["/Team/Money"]
+subtitle = '''A .sav file from the SavedGames folder. The money in your account. Close the game first.'''
+tiles = [
+    ["Name", "/Save/Name"],
+    ["Day", "/Save/Day"],
+    ["Time", "/Save/Time"],
+    ["Mercenaries", "/Team/Mercenaries"],
+]
+
+[[sections]]
+title = "Team"
+rows = [
+    ["Money", "/Team/Money"],
+]

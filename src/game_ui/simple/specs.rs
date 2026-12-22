@@ -24,6 +24,7 @@ use self::castlevania::*;
 use self::classics::*;
 use self::part_01::*;
 use self::part_02::*;
+pub(super) use self::part_02::MOONLIGHTER_BACKPACK;
 use self::part_03::*;
 use self::part_04::*;
 use self::part_05::*;

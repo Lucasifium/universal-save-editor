@@ -1,0 +1,18 @@
+name = "Pro Fishing Simulator"
+tab = "Career"
+accent = [60, 140, 120]
+kind = "YAML"
+markers = ["/money", "/star", "/playerEquipment", "/rigPresets"]
+subtitle = '''player<number>.yaml from %USERPROFILE%\AppData\LocalLow\Bigben Interactive\Pro Fishing Simulator\Save\save. The money for rods, boats and trips, and the stars. Close the game first.'''
+tiles = [
+    ["Money", "/money"],
+    ["Stars", "/star"],
+]
+
+[[sections]]
+title = "Career"
+rows = [
+    ["Name", "/playerName"],
+    ["Money", "/money"],
+    ["Stars", "/star"],
+]

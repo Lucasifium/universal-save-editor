@@ -10,7 +10,7 @@ use super::{columns, hero, panel, GameCtx};
 use eframe::egui::{self, Color32, Ui};
 use serde_json::Value;
 
-mod choices;
+pub mod choices;
 mod classic_specs;
 pub mod cuphead_ids;
 pub mod gungeon_flags;
@@ -80,6 +80,8 @@ pub enum Shape {
     /// An object of records keyed by id, each holding its count under `qty_key`; or an array with
     /// a fixed place for every item, where the ids in `names` are the places.
     Records { qty_key: &'static str },
+    /// An object of numbered slots, each naming its item under `id_key` with the count under `qty_key`.
+    Slots { id_key: &'static str, qty_key: &'static str },
     /// An array of text ids, one per thing owned (`["RB01", "RB04"]`), shown as ticks by name
     /// (see `owned.rs`). `free` are the ids the screen may add or take out; any other owned id
     /// (a story or quest item) is shown only. `keep` are pointers of arrays (what is worn) whose
@@ -89,7 +91,8 @@ pub enum Shape {
 
 /// The "Max crafting materials" button of a list.
 pub struct Max {
-    /// Ids (or names, for a map) of the plain crafting materials the button may raise.
+    /// Ids (or names, for a map) of the plain crafting materials the button may raise;
+    /// "*" when the reader puts nothing else in the list.
     pub ids: &'static [&'static str],
     pub cap: i64,
     /// Caps of single ids that differ from `cap`.
@@ -102,6 +105,12 @@ pub struct Max {
     pub about: &'static str,
 }
 
+impl Max {
+    fn takes(&self, id: &str) -> bool {
+        self.ids.contains(&"*") || self.ids.contains(&id)
+    }
+}
+
 pub struct List {
     pub title: &'static str,
     pub path: &'static str,
@@ -110,6 +119,9 @@ pub struct List {
     pub names: &'static [(&'static str, &'static str)],
     pub max: Option<Max>,
 }
+
+/// Max buttons of tables: `(game screen, table title, the table's rows read as a list)`.
+const TABLE_MAX: &[(&str, &str, List)] = &[("Moonlighter", "Backpack", specs::MOONLIGHTER_BACKPACK), ("Final Fantasy VIII", "Items in the bag", ps_specs::FF8_BAG)];
 
 /// An array of objects shown as a table, one row each (dwellers, party members…).
 pub struct Table {
@@ -179,6 +191,7 @@ static HASH_KEYS: [&str; 2] = ["_Hash", "Hash"];
 ///   saves, whose lists change order between saves), the entry whose hash is that number.
 /// - `=name`: the entry whose `key` (or XML `key` / `identifier` attribute, or RE Engine
 ///   `SaveGuid`) is that name or number; `=?name=value` looks at the field `name` instead.
+///   On an object `=?name=value` stays where it is, and leads nowhere when the field differs.
 /// - `$`: the last entry (a save that keeps every finished day). An XML list of one reads as
 ///   the entry itself, so on an object the step is skipped.
 /// - `+1`: the entry after the one just found (`/=?key=gold/+1` in a list that puts a name and
@@ -233,6 +246,15 @@ fn resolve_steps(root: &Value, p: &str) -> String {
             out.push_str(&format!("/{values}/{at}"));
             cur = cur.and_then(|c| c.get(*values)).and_then(|a| a.get(at));
             i += 2;
+            continue;
+        }
+        // `=?name=value` on a record rather than a list: go on only if the record holds that value.
+        if let (Some(rest), Some(v)) = (seg.strip_prefix("=?"), cur.filter(|c| c.is_object() && c.get(seg).is_none())) {
+            let (k, want) = rest.split_once('=').unwrap_or((rest, ""));
+            if !holds(v, k, want) {
+                return "/\u{0}no such entry".to_string();
+            }
+            i += 1;
             continue;
         }
         // `+1`: the entry after the one just found, for a list of a name and then its number.
@@ -520,6 +542,11 @@ fn entries(cx: &GameCtx, l: &List) -> Vec<(String, String)> {
             .filter(|(_, v)| v.get(*qty_key).is_some_and(|n| n.is_number()))
             .map(|(k, _)| (k.clone(), format!("{}/{}/{}", l_path, crate::json_view::pointer_escape(k), crate::json_view::pointer_escape(qty_key))))
             .collect(),
+        (Shape::Slots { id_key, qty_key }, Value::Object(m)) => m
+            .iter()
+            .filter(|(_, v)| v.get(*qty_key).is_some_and(|n| n.is_number()))
+            .filter_map(|(k, v)| Some((v.get(*id_key)?.as_str()?.to_string(), format!("{}/{}/{}", l_path, crate::json_view::pointer_escape(k), crate::json_view::pointer_escape(qty_key)))))
+            .collect(),
         _ => vec![],
     }
 }
@@ -686,12 +713,38 @@ fn max_gear_upgrades(ui: &Ui, cx: &mut GameCtx) {
     }
 }
 
+/// The Max button of one list, with the list's title in its label where the screen has several.
+fn max_button(ui: &Ui, cx: &mut GameCtx, l: &List, many: bool) {
+    let Some(m) = &l.max else { return };
+    let tip = format!("{}{}", crate::i18n::tr_any(m.about), if m.estimate { format!(" {}", crate::i18n::tr("The cap is an estimate from community guides.")) } else { String::new() });
+    let mut label = if m.label.is_empty() { tr("Max crafting materials") } else { crate::i18n::tr_any(m.label) }.to_string();
+    if many {
+        label = format!("{label}: {}", crate::i18n::tr_any(l.title));
+    }
+    // The number only where every material goes to it.
+    if m.cap != 0 && m.caps.is_empty() {
+        label = format!("{label} ({})", m.cap);
+    }
+    if super::quick_button(ui, label, tip) {
+        apply_max(cx, l);
+    }
+}
+
+/// The item of an entry keyed by its place too ("bag 2 slot 1: ingot-copper", Vintage Story).
+fn item_part(id: &str) -> &str {
+    match id.split_once(": ") {
+        Some((place, item)) if place.starts_with("slot ") || place.starts_with("bag ") => item,
+        _ => id,
+    }
+}
+
 /// What "Max crafting materials" does on one list; returns the stacks raised.
 pub fn apply_max(cx: &mut GameCtx, l: &List) -> usize {
     let Some(m) = &l.max else { return 0 };
     let mut n = 0;
     for (id, p) in entries(cx, l) {
-        if !m.ids.contains(&id.as_str()) {
+        let id = item_part(&id);
+        if !m.takes(id) {
             continue;
         }
         let mut cap = m.caps.iter().find(|(c, _)| *c == id).map_or(m.cap, |(_, c)| *c);
@@ -755,9 +808,9 @@ fn tr_text(s: &str) -> String {
 }
 
 /// The second places where the game of screen `i` keeps the value at `ptr`.
-pub fn copies(i: u16, ptr: &str) -> Vec<&'static str> {
+pub fn copies(i: u16, root: &Value, ptr: &str) -> Vec<String> {
     let name = &all()[i as usize].name;
-    choices::MIRRORS.iter().filter(|(spec, from, _)| spec == name && *from == ptr).map(|(_, _, to)| *to).collect()
+    choices::MIRRORS.iter().filter(|(spec, from, _)| spec == name && resolve(root, from) == ptr).map(|(_, _, to)| resolve(root, to)).collect()
 }
 
 pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
@@ -880,6 +933,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     if lists_first && t.path == "/Camaraderie unlock" {
                         unlock_all_soldiers(ui, cx, t_path, &rows.iter().map(|(_, k, _)| k.clone()).collect::<Vec<_>>());
                     }
+                    for l in TABLE_MAX.iter().filter(|(spec, title, _)| *spec == s.name && *title == t.title).map(|(_, _, l)| l) {
+                        max_button(ui, cx, l, false);
+                    }
                     if lists_first && t.path == "/Blades" {
                         max_gear_upgrades(ui, cx);
                     }
@@ -994,20 +1050,10 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     continue;
                 }
                 panel(ui, crate::i18n::tr_any(l.title), |ui| {
-                    if let Some(m) = &l.max {
-                        let tip = format!("{}{}", crate::i18n::tr_any(m.about), if m.estimate { format!(" {}", crate::i18n::tr("The cap is an estimate from community guides.")) } else { String::new() });
+                    if l.max.is_some() {
                         // With several lists, the label names which one the action is for.
                         let many = s.lists.iter().filter(|x| x.max.is_some()).count() > 1;
-                        let base = if m.label.is_empty() { tr("Max crafting materials") } else { crate::i18n::tr_any(m.label) };
-                        let label = match (many, m.cap) {
-                            (true, 0) => format!("{}: {}", base, crate::i18n::tr_any(l.title)),
-                            (false, 0) => base.to_string(),
-                            (true, c) => format!("{}: {} ({})", base, crate::i18n::tr_any(l.title), c),
-                            (false, c) => format!("{} ({})", base, c),
-                        };
-                        if super::quick_button(ui, label, tip) {
-                            apply_max(cx, l);
-                        }
+                        max_button(ui, cx, l, many);
                     }
                     if s.name == "Monster Hunter Rise" {
                         super::mhrise::add_item(ui, cx, l);
@@ -1327,7 +1373,7 @@ pub(crate) mod tests {
                         .map(|id| {
                             let mut o = serde_json::Map::new();
                             put_field(&mut o, id_key, id.parse::<i64>().map_or_else(|_| json!(id), |n| json!(n)));
-                            let low = l.max.as_ref().is_some_and(|m| m.ids.contains(id));
+                            let low = l.max.as_ref().is_some_and(|m| m.takes(id));
                             for k in *qty_keys {
                                 put_field(&mut o, k, json!(if low { 0 } else { 3 }));
                             }
@@ -1343,13 +1389,14 @@ pub(crate) mod tests {
                 }
                 Shape::Map => {
                     let o: serde_json::Map<String, Value> =
-                        ids.iter().map(|id| (id.to_string(), json!(if l.max.as_ref().is_some_and(|m| m.ids.contains(id)) { 0 } else { 3 }))).collect();
+                        ids.iter().map(|id| (id.to_string(), json!(if l.max.as_ref().is_some_and(|m| m.takes(id)) { 0 } else { 3 }))).collect();
                     set_path(&mut root, l.path, Value::Object(o));
                 }
+                Shape::Slots { .. } => unreachable!("only tables have slots"),
                 Shape::Records { qty_key } => {
                     let rows: serde_json::Map<String, Value> = ids
                         .iter()
-                        .map(|id| (id.to_string(), json!({ *qty_key: if l.max.as_ref().is_some_and(|m| m.ids.contains(id)) { 0 } else { 3 } })))
+                        .map(|id| (id.to_string(), json!({ *qty_key: if l.max.as_ref().is_some_and(|m| m.takes(id)) { 0 } else { 3 }, "MaxAmount": 9999 })))
                         .collect();
                     // Several lists can show parts of the same records.
                     let mut o = root.pointer(l.path).and_then(Value::as_object).cloned().unwrap_or_default();
@@ -1560,6 +1607,15 @@ pub(crate) mod tests {
     }
 
     #[test]
+    fn last_and_guard_steps() {
+        let root = json!({"game": "two", "history": [{"gold": 1}, {"gold": 7}], "empty": []});
+        assert_eq!(resolve(&root, "/history/$/gold"), "/history/1/gold");
+        assert!(root.pointer(&resolve(&root, "/empty/$/gold")).is_none());
+        assert_eq!(resolve(&root, "/=?game=two/history/0"), "/history/0");
+        assert!(root.pointer(&resolve(&root, "/=?game=one/history/0")).is_none());
+    }
+
+    #[test]
     fn deep_steps_find_a_field_wherever_it_sits() {
         let a = json!({"S": {"Managers": [{"_Hash": 1, "Other": 3}, {"_Hash": 2, "MoneySave": {"_Gold": 50}}]}});
         let b = json!({"S": {"MoneySave": {"_Gold": 70}, "x/y": [{"Deep": {"MoneySave": {"_Gold": 1}}}]}});
@@ -1666,6 +1722,23 @@ pub(crate) mod tests {
     }
 
     #[test]
+    fn max_reaches_table_rows_and_items_named_by_slot() {
+        let run = |root: &Value, l: &List| -> Vec<(String, i64)> {
+            let mut cx = GameCtx { root, baseline: root, tree: None, edits: vec![], archive: None, open_entry: None };
+            apply_max(&mut cx, l);
+            cx.edits.iter().map(|(p, v)| (p.clone(), v.as_i64().unwrap())).collect()
+        };
+        let slot = |name: &str, n: i64| json!({"prefabName": "ItemStack", "name": name, "quantity": n, "enchantmentLevel": 0});
+        let will = json!({"gameSlot": {"willInventory": [slot("Iron Bar", 3), slot("Hardened Steel", 1), slot("HP Potion I", 2), slot("", 0), slot("Wires", 10)]}});
+        assert_eq!(run(&will, &TABLE_MAX[0].2), vec![("/gameSlot/willInventory/0/quantity".to_string(), 10), ("/gameSlot/willInventory/1/quantity".to_string(), 5)]);
+        let bag = json!({"Inventory": {"Slot 1": {"Item": "Screw", "Quantity": 7}, "Slot 2": {"Item": "Potion", "Quantity": 3}, "Slot 3": {"Item": "Steel Pipe", "Quantity": 100}}});
+        assert_eq!(run(&bag, &TABLE_MAX[1].2), vec![("/Inventory/Slot 1/Quantity".to_string(), 100)]);
+        let vs = json!({"Backpack": {"slot 1: gearbag": 1, "bag 1 slot 2: ingot-copper": 3, "bag 1 slot 3: stick": 57, "bag 2 slot 1: bread-flax-perfect": 2}});
+        let l = all().iter().find(|s| s.name == "Vintage Story").unwrap().lists.iter().find(|l| l.title == "Backpack").unwrap();
+        assert_eq!(run(&vs, l), vec![("/Backpack/bag 1 slot 2: ingot-copper".to_string(), 16), ("/Backpack/bag 1 slot 3: stick".to_string(), 64)]);
+    }
+
+    #[test]
     fn every_spec_detects_draws_and_maxes() {
         for (i, s) in all().iter().enumerate() {
             let root = synthetic(s);
@@ -1687,7 +1760,9 @@ pub(crate) mod tests {
                 let Some(m) = &l.max else { continue };
                 let mut cx = GameCtx { root: &root, baseline: &root, tree: None, edits: vec![], archive: None, open_entry: None };
                 let n = apply_max(&mut cx, l);
-                assert_eq!(n, m.ids.len(), "{}: {}", s.name, l.title);
+                // "*" also takes the row that stands for other items.
+                let want = m.ids.len() + usize::from(m.ids.contains(&"*"));
+                assert_eq!(n, want, "{}: {}", s.name, l.title);
                 let mut after = root.clone();
                 for (p, v) in &cx.edits {
                     *after.pointer_mut(p).unwrap() = v.clone();
@@ -1699,7 +1774,7 @@ pub(crate) mod tests {
                             let id = match field(e, id_key).unwrap() { Value::String(s) => s.clone(), n => n.to_string() };
                             let cap = m.caps.iter().find(|(c, _)| *c == id).map_or(m.cap, |(_, c)| *c);
                             let cap = if cap == 0 { 9999 } else { cap };
-                            let want = if m.ids.contains(&id.as_str()) { cap } else { 3 };
+                            let want = if m.takes(&id) { cap } else { 3 };
                             for k in *qty_keys {
                                 assert_eq!(field(e, k).unwrap().as_i64(), Some(want), "{} {id} {k}", s.name);
                             }
@@ -1708,14 +1783,16 @@ pub(crate) mod tests {
                     Shape::Map => {
                         for (id, v) in arr.as_object().unwrap() {
                             let cap = m.caps.iter().find(|(c, _)| *c == id.as_str()).map_or(m.cap, |(_, c)| *c);
-                            let want = if m.ids.contains(&id.as_str()) { cap } else { 3 };
+                            let want = if m.takes(id) { cap } else { 3 };
                             assert_eq!(v.as_i64(), Some(want), "{} {id}", s.name);
                         }
                     }
+                    Shape::Slots { .. } => unreachable!("only tables have slots"),
                     Shape::Records { qty_key } => {
                         for (id, v) in arr.as_object().unwrap() {
                             let cap = m.caps.iter().find(|(c, _)| *c == id.as_str()).map_or(m.cap, |(_, c)| *c);
-                            let want = if m.ids.contains(&id.as_str()) { cap } else { 3 };
+                            let cap = if cap == 0 { 9999 } else { cap };
+                            let want = if m.takes(id) { cap } else { 3 };
                             assert_eq!(v[*qty_key].as_i64(), Some(want), "{} {id}", s.name);
                         }
                     }
@@ -1893,6 +1970,7 @@ pub fn texts() -> Vec<&'static str> {
             out.extend(whole.iter().flat_map(|t| t.split(": ")).filter(|t| !t.contains(" of ") || t.contains('.')));
         }
     }
+    out.extend(TABLE_MAX.iter().filter_map(|(_, _, l)| l.max.as_ref()).map(|m| m.about));
     out.retain(|t| !t.is_empty());
     out
 }

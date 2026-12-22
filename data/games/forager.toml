@@ -1,0 +1,37 @@
+name = "Forager"
+tab = "Forager"
+accent = [230, 160, 60]
+kind = "Forager save"
+markers = ["/Money/Coins", "/Player/Health"]
+subtitle = '''Data.cin from AppData\Local\Forager\saveData<n>. Coins, the bank, health, energy, skill points and the items you carry. Close the game first.'''
+tiles = [
+    ["Coins", "/Money/Coins"],
+    ["Coins in the bank", "/Money/Coins in the bank"],
+    ["Level", "/Player/Level"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Coins", "/Money/Coins"],
+    ["Coins in the bank", "/Money/Coins in the bank"],
+    ["Health", "/Player/Health"],
+    ["Energy", "/Player/Energy"],
+    ["Skill points", "/Player/Skill points"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Level", "/Player/Level"],
+    ["Skills learned", "/Player/Skills learned"],
+    ["Feats done", "/Player/Feats done"],
+    ["Chests opened", "/Player/Chests opened"],
+    ["Deaths", "/Player/Deaths"],
+]
+
+[[tables]]
+title = "Inventory"
+path = "/Inventory"
+name = ["/Item"]
+cols = [["Count", "/Count"]]

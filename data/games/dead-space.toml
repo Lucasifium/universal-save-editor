@@ -1,0 +1,30 @@
+name = "Dead Space (2008)"
+tab = "Isaac"
+accent = [160, 70, 50]
+kind = "Dead Space save"
+markers = ["/Isaac/Credits"]
+subtitle = '''ds_slot_NN.deadspacesaved from Documents\Electronic Arts\Dead Space (the number is the slot). Health, air and stasis go no higher than the fully upgraded RIG holds. The number beside a weapon is the ammunition loaded in it. The game's checksums are made again when you save. Close the game first.'''
+tiles = [
+    ["Credits", "/Isaac/Credits"],
+    ["Power nodes", "/Isaac/Power nodes"],
+]
+
+[[sections]]
+title = "Isaac"
+rows = [
+    ["Credits", "/Isaac/Credits"],
+    ["Power nodes", "/Isaac/Power nodes"],
+    ["Health", "/Isaac/Health"],
+    ["Air", "/Isaac/Air"],
+    ["Stasis", "/Isaac/Stasis"],
+]
+
+[[lists]]
+title = "Inventory"
+path = "/Inventory"
+shape = "map"
+
+[[lists]]
+title = "Safe"
+path = "/Safe"
+shape = "map"

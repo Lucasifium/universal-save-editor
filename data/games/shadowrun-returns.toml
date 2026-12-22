@@ -1,0 +1,44 @@
+name = "Shadowrun Returns"
+tab = "Runner"
+accent = [60, 140, 150]
+kind = "Shadowrun Returns save"
+markers = ["/Latest/Nuyen", "/Campaign"]
+subtitle = '''<save id>.sav from %LOCALAPPDATA%\Harebrained Schemes\Shadowrun Returns\Saves (the newest file is your last save). Attributes are the points put into them, without what the metatype and cyberware add. The save also holds every earlier point the game can go back to. Close the game first.'''
+tiles = [
+    ["Nuyen", "/Latest/Nuyen"],
+    ["Scene", "/Latest/Scene"],
+]
+
+[[sections]]
+title = "Latest point"
+rows = [
+    ["Campaign", "/Campaign"],
+    ["Scene", "/Latest/Scene"],
+    ["Runner", "/Latest/Runner"],
+    ["Nuyen", "/Latest/Nuyen"],
+]
+
+[[sections]]
+title = "Attribute points"
+rows = [
+    ["Body", "/Latest/Body"],
+    ["Quickness", "/Latest/Quickness"],
+    ["Strength", "/Latest/Strength"],
+    ["Charisma", "/Latest/Charisma"],
+    ["Intelligence", "/Latest/Intelligence"],
+    ["Willpower", "/Latest/Willpower"],
+]
+
+[[tables]]
+title = "Earlier points"
+path = "/Earlier points"
+name = ["/Scene"]
+cols = [
+    ["Nuyen", "/Nuyen"],
+    ["Body", "/Body"],
+    ["Quickness", "/Quickness"],
+    ["Strength", "/Strength"],
+    ["Charisma", "/Charisma"],
+    ["Intelligence", "/Intelligence"],
+    ["Willpower", "/Willpower"],
+]

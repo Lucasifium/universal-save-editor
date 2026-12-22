@@ -1,0 +1,20 @@
+name = "Call of Juarez: Gunslinger"
+tab = "Silas"
+accent = [170, 100, 50]
+kind = "Call of Juarez: Gunslinger save"
+markers = ["/Silas/Experience"]
+subtitle = '''An autosave.sav or plussave.sav file from the save folder. Experience and ammo. Close the game first.'''
+tiles = [
+    ["Level", "/Silas/Level"],
+    ["Experience", "/Silas/Experience"],
+    ["Next level at", "/Silas/Next level at"],
+]
+
+[[sections]]
+title = "Silas"
+rows = [["Experience", "/Silas/Experience"]]
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"

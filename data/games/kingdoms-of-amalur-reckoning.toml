@@ -1,0 +1,72 @@
+name = "Kingdoms of Amalur: Reckoning"
+tab = "Hero"
+accent = [70, 130, 200]
+kind = "Kingdoms of Amalur: Reckoning save"
+markers = ["/Hero/Backpack slots"]
+subtitle = '''<number>saveN.sav files from Steam\userdata\<id>\102500\remote. Potions, reagents and components go by what they do, so a few read differently in the game. Durability can't pass an item's highest durability. Close the game first.'''
+tiles = [
+    ["Name", "/Hero/Name"],
+    ["Level", "/Hero/Level"],
+    ["Place", "/Hero/Place"],
+    ["Quest", "/Hero/Quest"],
+]
+
+[[sections]]
+title = "Hero"
+rows = [
+    ["Backpack slots", "/Hero/Backpack slots"],
+]
+
+[[sections]]
+title = "Skills"
+rows = [
+    ["Alchemy", "/Skills/Alchemy"],
+    ["Blacksmithing", "/Skills/Blacksmithing"],
+    ["Detect Hidden", "/Skills/Detect Hidden"],
+    ["Dispelling", "/Skills/Dispelling"],
+    ["Lockpicking", "/Skills/Lockpicking"],
+    ["Mercantile", "/Skills/Mercantile"],
+    ["Persuasion", "/Skills/Persuasion"],
+    ["Sagecraft", "/Skills/Sagecraft"],
+    ["Stealth", "/Skills/Stealth"],
+]
+
+[[tables]]
+title = "Gear"
+path = "/Gear"
+cols = [
+    ["Level", "/Level"],
+    ["Durability", "/Durability"],
+    ["Highest durability", "/Highest durability"],
+    ["Stolen", "/Stolen"],
+]
+
+[[lists]]
+title = "Potions"
+path = "/Potions"
+shape = "map"
+
+[[lists]]
+title = "Supplies"
+path = "/Supplies"
+shape = "map"
+
+[[lists]]
+title = "Reagents"
+path = "/Reagents"
+shape = "map"
+
+[lists.max]
+ids = ["*"]
+cap = 99
+about = "Raises every reagent you carry to a full stack of 99."
+
+[[lists]]
+title = "Shards"
+path = "/Shards"
+shape = "map"
+
+[[lists]]
+title = "Components"
+path = "/Components"
+shape = "map"

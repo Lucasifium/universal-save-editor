@@ -1,0 +1,30 @@
+name = "Pillars of Eternity II: Deadfire"
+tab = "Party"
+accent = [40, 130, 170]
+kind = "Pillars of Eternity II save"
+markers = ["/Party"]
+subtitle = '''A .savegame from Saved Games\Pillars of Eternity II (a zip; its crosssceneobjects.lvl is edited and the rest is kept). Money, and the experience and attributes of everyone in your party. Levels go up in the game once the experience is there. Close the game first.'''
+tiles = [
+    ["Money", "/Player/Money"],
+]
+
+[[sections]]
+title = "Game"
+rows = [
+    ["Money", "/Player/Money"],
+]
+
+[[tables]]
+title = "Party"
+path = "/Party"
+name = ["/Name"]
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["Might", "/Might"],
+    ["Constitution", "/Constitution"],
+    ["Dexterity", "/Dexterity"],
+    ["Perception", "/Perception"],
+    ["Intellect", "/Intellect"],
+    ["Resolve", "/Resolve"],
+]

@@ -1,0 +1,29 @@
+name = "Sacred 2: Fallen Angel"
+tab = "Hero"
+accent = [200, 160, 70]
+kind = "Sacred 2 save"
+markers = ["/Hero/Class", "/Hero/Level"]
+subtitle = '''A .sacred2save file from the Sacred 2 folder. Gold, attributes and skills. Close the game first.'''
+tiles = [
+    ["Class", "/Hero/Class"],
+    ["Level", "/Hero/Level"],
+    ["Gold", "/Hero/Gold"],
+    ["Skill points", "/Hero/Skill points"],
+    ["Attribute points", "/Hero/Attribute points"],
+]
+
+[[sections]]
+title = "Attributes"
+rows = [
+    ["Strength", "/Attributes/Strength"],
+    ["Dexterity", "/Attributes/Dexterity"],
+    ["Intelligence", "/Attributes/Intelligence"],
+    ["Stamina", "/Attributes/Stamina"],
+    ["Vitality", "/Attributes/Vitality"],
+    ["Willpower", "/Attributes/Willpower"],
+]
+
+[[lists]]
+title = "Skills"
+path = "/Skills"
+shape = "map"

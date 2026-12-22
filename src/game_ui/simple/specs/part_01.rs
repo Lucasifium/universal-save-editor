@@ -1,4 +1,5 @@
 use super::super::{List, Max, Section, Shape, Spec, Table};
+use crate::i18n::tx;
 
 // ------------------------------------------------------------------ Cult of the Lamb
 
@@ -1502,6 +1503,11 @@ pub(super) const SNOWRUNNER: Spec = Spec {
 
 // ------------------------------------------------------------------ Graveyard Keeper
 
+/// Stack sizes from the item pages of the Graveyard Keeper wiki, by the game's own item ids. Body
+/// parts, food, seeds, crops, church items and quest items are left out.
+const GK_MAX_IDS: &[&str] = &["ore_metal", "coal", "clay", "sand_river", "lifestone", "sulfur", "graphite", "nugget_silver", "nugget_gold", "ingot_metal", "ingot_steel", "ingot_silver", "ingot_gold", "detail_1", "detail_2", "detail_3", "nails", "stone_plate_1", "stone_plate_2", "stone_plate_3", "marble_plate_1", "marble_plate_2", "wood1", "firewood", "flitch", "stick", "wood_balk_1", "wooden_plank", "jointing", "spike_1", "glass_0", "glass_1", "glass_2", "lense", "ceramic_1", "hemp_rope", "polishing_paste", "water", "ash", "powder_graphite", "black_paint", "white_paint", "acid", "alkali", "paper_clean", "skroll_skin_pig", "pail_paper", "ink_jar_0", "cover_soft", "cover_hard", "alchemy_1_brown", "alchemy_1_d_blue", "alchemy_1_d_green", "alchemy_1_green", "alchemy_1_red", "alchemy_1_violet", "alchemy_2_brown", "alchemy_2_d_blue", "alchemy_2_d_green", "alchemy_2_d_violet", "alchemy_2_green", "alchemy_2_red", "alchemy_2_violet", "alchemy_2_yellow", "alchemy_3_brown", "alchemy_3_yellow"];
+const GK_CAPS: &[(&str, i64)] = &[("coal", 100), ("sand_river", 50), ("nugget_silver", 10), ("nugget_gold", 10), ("detail_1", 50), ("detail_2", 50), ("detail_3", 50), ("nails", 100), ("firewood", 50), ("wood_balk_1", 10), ("jointing", 10), ("spike_1", 50), ("water", 50), ("ash", 100), ("acid", 20), ("alkali", 20), ("paper_clean", 50), ("skroll_skin_pig", 50), ("pail_paper", 10), ("cover_soft", 10), ("cover_hard", 10), ("alchemy_1_brown", 50), ("alchemy_1_d_blue", 50), ("alchemy_1_d_green", 50), ("alchemy_1_green", 50), ("alchemy_1_red", 50), ("alchemy_1_violet", 50), ("alchemy_2_brown", 50), ("alchemy_2_d_blue", 50), ("alchemy_2_d_green", 50), ("alchemy_2_d_violet", 50), ("alchemy_2_green", 50), ("alchemy_2_red", 50), ("alchemy_2_violet", 50), ("alchemy_2_yellow", 50), ("alchemy_3_brown", 50), ("alchemy_3_yellow", 50)];
+
 pub(super) const GRAVEYARD_KEEPER: Spec = Spec {
     name: "Graveyard Keeper",
     tab: "Keeper",
@@ -1527,7 +1533,13 @@ pub(super) const GRAVEYARD_KEEPER: Spec = Spec {
         ],
     }],
     lists: &[
-        List { title: "Inventory", path: "/_inventory/inventory", shape: Shape::Array { id_key: "id", qty_keys: &["value"], empty: &[""] }, names: &[], max: None },
+        List { title: "Inventory", path: "/_inventory/inventory", shape: Shape::Array { id_key: "id", qty_keys: &["value"], empty: &[""] }, names: &[], max: Some(Max {
+            ids: GK_MAX_IDS,
+            cap: 30,
+            caps: GK_CAPS,
+            estimate: false,
+            label: "", about: tx("Raises the ores, ingots, metal parts, stone, wood, glass, paper, paint, alchemy powders and solutions and other crafting materials you carry to one full stack each (30 for most, 10 to 100 for the rest). Body parts, food, seeds, crops, church items and quest items are left alone."),
+        }) },
         List { title: "Tools and gear", path: "/_inventory/secondary_inventory", shape: Shape::Array { id_key: "id", qty_keys: &["value"], empty: &[""] }, names: &[], max: None },
     ],
     tables: &[],

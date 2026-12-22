@@ -1,0 +1,20 @@
+name = "Age of Empires III"
+tab = "Home city"
+accent = [170, 120, 60]
+kind = "XML"
+markers = ["/savedhomecity/skillpoints", "/savedhomecity/hctype", "/savedhomecity/civ"]
+subtitle = '''sp_<city>_homecity.xml from Documents\My Games\Age of Empires 3\Savegame. The home city's name, level, experience and the points for new shipment cards. Close the game first.'''
+tiles = [
+    ["Level", "/savedhomecity/level"],
+    ["Shipment points", "/savedhomecity/skillpoints"],
+]
+
+[[sections]]
+title = "Home city"
+rows = [
+    ["City name", "/savedhomecity/name"],
+    ["Explorer", "/savedhomecity/heroname"],
+    ["Level", "/savedhomecity/level"],
+    ["Experience", "/savedhomecity/xp"],
+    ["Shipment points", "/savedhomecity/skillpoints"],
+]

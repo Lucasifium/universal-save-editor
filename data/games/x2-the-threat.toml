@@ -1,0 +1,19 @@
+name = "X2: The Threat"
+tab = "Pilot"
+accent = [90, 130, 190]
+kind = "X2: The Threat save"
+markers = ["/Player/Ship", "/Player/Money"]
+subtitle = '''X<number>.sav from Steam\steamapps\common\x2 the threat\save. The credits on your account. Close the game first.'''
+tiles = [
+    ["Credits", "/Player/Money"],
+]
+
+[[sections]]
+title = "Pilot"
+rows = [
+    ["Name", "/Player/Name"],
+    ["Credits", "/Player/Money"],
+    ["Ship", "/Player/Ship"],
+    ["Station", "/Player/Station"],
+    ["Sector", "/Player/Sector"],
+]
