@@ -2,6 +2,31 @@
 
 ## Unreleased
 
+- Donkey Kong Country: Tropical Freeze: new screen for Banana Coins, balloons and the items from Funky's shop.
+- Kirby and the Forgotten Land: new screen for Star Coins, Rare Stones, stages, Copy Abilities and figures.
+- Kirby Star Allies: new screen for lives, Point Stars, stages and Dream Friends in all three files.
+- Mario Kart 8 Deluxe: new screen for total coins, drifts and turbos.
+- Metroid Dread: new screen for energy, missiles, Power Bombs, suits, beams and abilities.
+- Super Mario Bros. Wonder: new screen for coins, Flower Coins and lives.
+- Super Mario Odyssey: new screen for coins, Power Moons, outfits, caps, souvenirs and stickers.
+- Monster Hunter Generations Ultimate: new screen for hunters, the item box, talismans and Palicoes, with a Max crafting materials button.
+- Castlevania Advance Collection and Castlevania Dominus Collection: new screens for the six GBA and DS games inside, in every region.
+- Castlevania: new screens for Circle of the Moon, Harmony of Dissonance, Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia. Aria of Sorrow gains souls, items, equipment, abilities and warp rooms.
+- Super Smash Bros. Ultimate: unlock fighters.
+- Skies of Arcadia Legends: new screen for the party, spells, equipment, ship, crew, discoveries and every item.
+- Resident Evil Zero: new screen for health, items, ammo, outfits, unlocked extras, maps and files.
+- The Legend of Zelda: Link's Awakening: new screen for items, instruments, dungeons and photos, in the original and DX.
+- New screens for Donkey Kong Country 1 to 3, Wario Land 1 to 4, Sonic Advance 1 to 3 and Kirby's Adventure, with their levels, treasures and unlocks.
+- New screens for Super Smash Bros. Brawl, Mario Party 1 and 2, Shining Force, Diddy Kong Racing and the Pokémon Trading Card Game.
+- Bloodborne: set the level of each weapon, and add items and materials you don't have yet.
+- Advance Wars: unlock single maps and the Advance Campaign, and edit campaign ranks and War Room records.
+- DS saves in Action Replay `.duc` files open.
+- Final Fantasy VII: add items to the bag, learn limit breaks, and edit GP and your chocobos. PlayStation saves open too.
+- Final Fantasy IX: PlayStation saves from every region now open and can be edited like the Steam ones.
+- Final Fantasy X: saves from the first Japanese PlayStation 2 release open.
+- Persona 3 and Persona 3 FES (PlayStation 2): new screen for yen, levels, the party, Personas and their skills, items, equipment and Social Links.
+- Fire Emblem: Path of Radiance: new screen for funds, characters, stat gains, weapon experience, equipment and the convoy.
+- Fire Emblem: The Blazing Blade: edit weapon experience, equipment and Merlinus's stock.
 - Dragon Quest Builders 2: item changes in the pockets and the bag save again.
 - Dynasty Warriors 7 and Inscryption: some edits that were refused when saving now go through.
 - Castlevania saves from the Game Boy Advance no longer open as Hitman: Blood Money.
@@ -15,6 +40,28 @@
 - Project Zomboid: add or remove traits by name, heal wounds, cure the zombie infection, raise any skill, and bring dead characters back.
 - Core Keeper: click a slot to add, swap or remove any item by name. Skill levels, talents, worn gear, and buttons to repair everything and max your materials.
 - ARK: Survival Evolved: new screen for worlds and characters. Set stat levels, tamed creatures' levels and imprint, item stacks in every box, add items by name, and learn engrams.
+- FANTASIAN Neo Dimension: new screen for money, experience, skill points and items, with adding items you don't have.
+- Stranger of Paradise: Final Fantasy Origin: new screen for materials, job crests, job experience and points, and the Rift Labyrinth's money and items.
+- Dragon Quest Builders 2: items are shown by name, new ones can be added, and materials can be set to never run out. Mini medals now work in saves from the first game version.
+- The Legend of Heroes: Trails into Reverie: new screen for mira, sepith and every item by name, with adding items you don't have.
+- Tokyo Xanadu eX+: new screen for yen and items by name, with adding items you don't have.
+- The Legend of Heroes: Trails in the Sky and Trails in the Sky SC (the original releases): new screens for mira, sepith, levels and items by name.
+- The Legend of Heroes: Trails in the Sky the 3rd: you can add items you don't have, and change HP, EP and CP.
+- The Legend of Heroes: Trails of Cold Steel II: new screen for mira, sepith, levels and items by name.
+- The Legend of Heroes: Trails of Cold Steel I, III and IV: items now have names, and you can add ones you don't have. III and IV also show mira, sepith and levels.
+- Trails from Zero: new screen for mira, DP, medals, sepith, difficulty, bonds and the party.
+- Trails to Azure: every item by name, with adding items you don't have, bonds, and levels above 99.
+- The Legend of Heroes: Trails through Daybreak: new screen for mira, sepith, alignment, the party and every item by name, with adding items you don't have.
+- The Legend of Heroes: Trails through Daybreak II and Trails beyond the Horizon: new screens for mira, tokens, sepith, the party and every item by name, with adding items you don't have.
+- Trails in the Sky 2nd Chapter: new screen for mira, medals, sepith, the party and every item by name, with adding items you don't have.
+- Trails in the Sky 1st Chapter: characters are shown by name, and you can set or add every item. Edited saves are now packed the way the game expects.
+- Secret of Mana (2018): new screen for money, the party, healing items, and weapon and magic skills.
+- Final Fantasy III (3D Remake): new screen for gil, the party's experience, HP and job levels, and every item, weapon, piece of armor and spell by name.
+- Final Fantasy IV: The After Years: new screen for gil, the party's experience, HP, MP and attributes, and every item by name.
+- The Last Remnant: set how many of each item you carry and add consumables, materials, monsters and recipes by name, with a Max crafting materials button.
+- Suikoden I & II HD Remaster: new screens for potch, every fighter's level, stats and runes, and the warehouse, with adding items you don't have. Suikoden II also has gear, carried items and the bag.
+- Trials of Mana: items are shown by name, and you can add ones you don't have.
+- Triangle Strategy: new screen for money, convictions, levels and every item by name, with adding items you don't have.
 - Drug Dealer Simulator: new screen for money, cash stacks, debt, level and skills.
 - Ranch Simulator: new screen for money, bullets and tools.
 - Daymare: 1998: new screen for the rounds in every ammo box and magazine.

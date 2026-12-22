@@ -70,6 +70,13 @@ mod tests {
     }
 
     #[test]
+    fn game_boy_advance_saves_are_left_alone() {
+        let mut d = vec![0u8; 0x8000];
+        d[..16].copy_from_slice(b"CASTLEVANIA2-010");
+        assert!(!looks(&d));
+    }
+
+    #[test]
     fn money_of_each_slot_is_edited_in_place() {
         let d = made();
         assert!(looks(&d));

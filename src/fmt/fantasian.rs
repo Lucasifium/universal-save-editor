@@ -6,7 +6,8 @@
 //! indents. Each value is itself a JSON string (`GameSystemInfo`, `PlayerInfo` …).
 //!
 //! One record is open at a time. It is shown as one object (`{key: value}`) when writing it
-//! back gives exactly the text the game wrote; otherwise it is shown as the game wrote it. On
+//! back gives exactly the text the game wrote; otherwise it is shown as the game wrote it. A
+//! value that is itself a JSON object or list is shown as one under the same condition. On
 //! save, only that record's base64 is replaced in the file; everything else stays as it was.
 //!
 //! Format, key and IV from FantasianND-Save-Editor (mathcodergamer) and
@@ -117,6 +118,18 @@ fn pairs(plain: &[u8]) -> Option<(Vec<String>, Vec<String>)> {
     (k.len() == vals.len()).then_some((k, vals))
 }
 
+/// A value's text as the JSON object or list it holds, when that is written back the same way.
+fn unpack(text: String) -> Value {
+    if text.starts_with(['{', '[']) {
+        if let Ok(v) = serde_json::from_str::<Value>(&text) {
+            if v.to_string() == text {
+                return v;
+            }
+        }
+    }
+    Value::String(text)
+}
+
 pub fn looks(d: &[u8]) -> bool {
     d.first() == Some(&b'{') && d.len() < 64 << 20 && memchr(d, b"encryptedString") && memchr(d, b"dataString")
 }
@@ -160,7 +173,7 @@ pub fn open(d: &[u8], mut r: Record) -> Option<(Record, Vec<u8>)> {
         if py_dump(&k, &v).as_bytes() == plain {
             let mut obj = serde_json::Map::new();
             for (k, v) in k.into_iter().zip(v) {
-                obj.insert(k, Value::String(v));
+                obj.insert(k, unpack(v));
             }
             if obj.len() == pairs(&plain)?.0.len() {
                 r.merged = true;
@@ -180,7 +193,11 @@ pub fn close(d: &[u8], r: &Record, shown: &[u8]) -> Result<Vec<u8>, String> {
         let mut values = vec![];
         for (k, v) in obj {
             keys.push(k.clone());
-            values.push(v.as_str().map(String::from).ok_or_else(|| format!("{k} must stay text (a JSON string)"))?);
+            values.push(match v {
+                Value::String(s) => s.clone(),
+                Value::Object(_) | Value::Array(_) => v.to_string(),
+                _ => return Err(format!("{k} must stay text (a JSON string)")),
+            });
         }
         py_dump(&keys, &values).into_bytes()
     } else {
@@ -205,7 +222,7 @@ mod tests {
 
     #[test]
     fn records_open_and_write_back() {
-        let r0 = record_text(&["GameSystemInfo", "Name"], &[r#"{"_money":120,"_playTimeSec":5}"#, "Kina é"]);
+        let r0 = record_text(&["GameSystemInfo", "Name"], &[r#"{"_money":120,"_playTimeSec":152566.2119585453,"_x":0.0}"#, "Kina é"]);
         let r1 = record_text(&["GameSystemInfo"], &[r#"{"_money":7}"#]);
         let inner = serde_json::json!({"records": [
             {"path": "Data/GameData0.json", "encryptedString": r0},
@@ -220,6 +237,7 @@ mod tests {
         assert!(r.merged);
         let v: Value = serde_json::from_slice(&shown).unwrap();
         assert_eq!(v["Name"], "Kina é");
+        assert_eq!(v["GameSystemInfo"]["_money"], 120);
         // Unchanged: the same file.
         assert_eq!(close(d, &r, &shown).unwrap(), d);
         // Changed: only this record changes, and it reads back.
@@ -228,6 +246,8 @@ mod tests {
         let recs2 = records(&out).unwrap();
         let (_, again) = open(&out, recs2[0].clone()).unwrap();
         assert!(String::from_utf8(again).unwrap().contains("999999"));
+        // A value the game wrote in a way of its own stays text.
+        assert_eq!(unpack(r#"{"a": 1}"#.into()), Value::String(r#"{"a": 1}"#.into()));
         assert_eq!(open(&out, recs2[1].clone()).unwrap().1, open(d, recs[1].clone()).unwrap().1);
     }
 

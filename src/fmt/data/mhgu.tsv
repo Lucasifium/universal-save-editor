@@ -1,0 +1,3720 @@
+I	1	Book of Combos 1	a
+I	2	Book of Combos 2	a
+I	3	Book of Combos 3	a
+I	4	Book of Combos 4	a
+I	5	Book of Combos 5	a
+I	6	Organizer Guide	a
+I	7	Pack Rat Guide	a
+I	8	Binoculars	a
+I	9	Potion	a
+I	10	Mega Potion	a
+I	11	Nutrients	a
+I	12	Mega Nutrients	a
+I	13	Antidote	a
+I	14	Immunizer	a
+I	15	Dash Juice	a
+I	16	Mega Dash Juice	a
+I	17	Demondrug	a
+I	18	Mega Demondrug	a
+I	19	Might Pill	a
+I	20	Armorskin	a
+I	21	Mega Armorskin	a
+I	22	Adamant Pill	a
+I	23	Cool Drink	a
+I	24	Hot Drink	a
+I	25	Cleanser	a
+I	26	Psychoserum	a
+I	27	Herbal Medicine	a
+I	28	Max Potion	a
+I	29	Ancient Potion	a
+I	30	Energy Drink	a
+I	31	Lifepowder	a
+I	32	Dust of Life	a
+I	33	Hunter's Drink	a
+I	34	Catalyst	a
+I	35	Gunpowder	a
+I	36	Lifecrystals	a
+I	37	Tranquilizer	a
+I	38	Yukumo Egg	a
+I	39	Tanzia Chips	a
+I	40	Powercharm	a
+I	41	Powertalon	m
+I	42	Armorcharm	a
+I	43	Armortalon	m
+I	44	BBQ Spit	a
+I	45	Raw Meat	a
+I	46	Poisoned Meat	a
+I	47	Tinged Meat	a
+I	48	Drugged Meat	a
+I	49	Rare Steak	a
+I	50	Well-done Steak	a
+I	51	Burnt Meat	a
+I	52	Chilled Meat	a
+I	53	Hot Meat	a
+I	54	Mosswine Jerky	a
+I	55	Kingmeat	a
+I	56	Whetstone	a
+I	57	Old Pickaxe	a
+I	58	Iron Pickaxe	a
+I	59	Mega Pickaxe	a
+I	60	Old Bug Net	a
+I	61	Bug Net	a
+I	62	Mega Bug Net	a
+I	63	Boomerang	a
+I	64	Throwing Knife	-
+I	65	Poison Knife	-
+I	66	Sleep Knife	-
+I	67	Paralysis Knife	-
+I	68	Tranq Knife	-
+I	69	Bomb Casing	a
+I	70	Paintball	a
+I	71	Flash Bomb	a
+I	72	Sonic Bomb	a
+I	73	Tranq Bomb	a
+I	74	Deodorant	a
+I	75	Smoke Bomb	a
+I	76	Poison Smoke Bomb	a
+I	77	Farcaster	a
+I	78	Dung Bomb	a
+I	79	Dung	a
+I	80	Trap Tool	a
+I	81	Spider Web	a
+I	82	Net	a
+I	83	Pitfall Trap	a
+I	84	Shock Trap	a
+I	85	Barrel Lid	a
+I	86	Small Barrel	a
+I	87	Large Barrel	a
+I	88	Barrel Bomb S	a
+I	89	Barrel Bomb L	a
+I	90	Barrel Bomb L+	a
+I	91	Bounce Bomb	a
+I	92	Bounce Bomb+	a
+I	93	(No Item)	-
+I	94	Affinity Oil	a
+I	95	Destroyer Oil	a
+I	96	Stamina Oil	a
+I	97	Mind's Eye Oil	a
+I	98	Huskberry	a
+I	99	Bone Husk	a
+I	100	Normal S Lv1	a
+I	101	Normal S Lv2	a
+I	102	Normal S Lv3	a
+I	103	Pierce S Lv1	a
+I	104	Pierce S Lv2	a
+I	105	Pierce S Lv3	a
+I	106	Pellet S Lv1	a
+I	107	Pellet S Lv2	a
+I	108	Pellet S Lv3	a
+I	109	Crag S Lv1	a
+I	110	Crag S Lv2	a
+I	111	Crag S Lv3	a
+I	112	Clust S Lv1	a
+I	113	Clust S Lv2	a
+I	114	Clust S Lv3	a
+I	115	Flaming S Lv1	a
+I	116	Water S Lv1	a
+I	117	Thunder S Lv1	a
+I	118	Freeze S Lv1	a
+I	119	Dragon S Lv1	a
+I	120	Poison S Lv1	a
+I	121	Poison S Lv2	a
+I	122	Para S Lv1	a
+I	123	Para S Lv2	a
+I	124	Sleep S Lv1	a
+I	125	Sleep S Lv2	a
+I	126	Exhaust S Lv1	a
+I	127	Exhaust S Lv2	a
+I	128	Recover S Lv1	a
+I	129	Recover S Lv2	a
+I	130	Paint S	a
+I	131	Tranq S	a
+I	132	Normal S Lv1 (2)	a
+I	133	Normal S Lv2 (2)	a
+I	134	Normal S Lv3 (2)	a
+I	135	Pierce S Lv1 (2)	a
+I	136	Pierce S Lv2 (2)	a
+I	137	Pierce S Lv3 (2)	a
+I	138	Pellet S Lv1 (2)	a
+I	139	Pellet S Lv2 (2)	a
+I	140	Pellet S Lv3 (2)	a
+I	141	Crag S Lv1 (2)	a
+I	142	Crag S Lv2 (2)	a
+I	143	Crag S Lv3 (2)	a
+I	144	Clust S Lv1 (2)	a
+I	145	Clust S Lv2 (2)	a
+I	146	Clust S Lv3 (2)	a
+I	147	Flaming S Lv1 (2)	a
+I	148	Water S Lv1 (2)	a
+I	149	Thunder S Lv1 (2)	a
+I	150	Freeze S Lv1 (2)	a
+I	151	Dragon S Lv1 (2)	a
+I	152	Poison S Lv1 (2)	a
+I	153	Poison S Lv2 (2)	a
+I	154	Para S Lv1 (2)	a
+I	155	Para S Lv2 (2)	a
+I	156	Sleep S Lv1 (2)	a
+I	157	Sleep S Lv2 (2)	a
+I	158	Exhaust S Lv1 (2)	a
+I	159	Exhaust S Lv2 (2)	a
+I	160	Recover S Lv1 (2)	a
+I	161	Recover S Lv2 (2)	a
+I	162	Paint S (2)	a
+I	163	Tranq S (2)	a
+I	164	Stone S	a
+I	165	Wyvern S	a
+I	166	Slicing S Lv1	a
+I	167	Slicing S Lv2	a
+I	168	Blast S Lv1	a
+I	169	Blast S Lv2	a
+I	170	Demon S	a
+I	171	Demon Aff S	a
+I	172	Armor S	a
+I	173	Super Armor S	a
+I	174	Force S Lv1	a
+I	175	Force S Lv2	a
+I	176	Heavy S Lv1	a
+I	177	Heavy S Lv2	a
+I	178	Sting S	a
+I	179	Flaming S Lv2	a
+I	180	Water S Lv2	a
+I	181	Thunder S Lv2	a
+I	182	Freeze S Lv2	a
+I	183	Dragon S Lv2	a
+I	184	P.Flaming S Lv1	a
+I	185	P.Flaming S Lv2	a
+I	186	P.Water S Lv1	a
+I	187	P.Water S Lv2	a
+I	188	P.Thunder S Lv1	a
+I	189	P.Thunder S Lv2	a
+I	190	P.Freeze S Lv1	a
+I	191	P.Freeze S Lv2	a
+I	192	Cannon S Lv1	a
+I	193	Cannon S Lv2	a
+I	194	Long S Lv1	a
+I	195	Long S Lv2	a
+I	196	Triblast S	a
+I	197	Shrapnel S	a
+I	198	Dazzling S	a
+I	199	Poison Smoke S	a
+I	200	Flash S	a
+I	201	Dung S	a
+I	202	Remedy S	a
+I	203	Group Recover S	a
+I	204	Demon Armor S	a
+I	205	Rapid S	a
+I	206	(None)	-
+I	207	Empty Phial	a
+I	208	Power Coating Lv1	a
+I	209	Power Coating Lv2	a
+I	210	Elem Coating Lv1	a
+I	211	Elem Coating Lv2	a
+I	212	C.Range Coating	a
+I	213	Poison Coating	a
+I	214	Para Coating	a
+I	215	Sleep Coating	a
+I	216	Exhaust Coating	a
+I	217	Blast Coating	a
+I	218	Paint Coating	a
+I	219	Larval Extract	a
+I	220	Paralarval Extract	a
+I	221	Power Jelly	a
+I	222	Heavy Jelly	a
+I	223	Speed Jelly	a
+I	224	Fire Ambrosia	a
+I	225	Water Ambrosia	a
+I	226	Thunder Ambrosia	a
+I	227	Ice Ambrosia	a
+I	228	Dragon Ambrosia	a
+I	229	Power Jelly+	a
+I	230	Heavy Jelly+	a
+I	231	Speed Jelly+	a
+I	232	Power Jelly++	a
+I	233	Heavy Jelly++	a
+I	234	Speed Jelly++	a
+I	235	Fire Ambrosia+	a
+I	236	Water Ambrosia+	a
+I	237	Thunder Ambrosia+	a
+I	238	Ice Ambrosia+	a
+I	239	Dragon Ambrosia+	a
+I	240	Douse Ambrosia	a
+I	241	Drought Ambrosia	a
+I	242	Resistor Ambrosia	a
+I	243	Melt Ambrosia	a
+I	244	De-wyrm Ambrosia	a
+I	245	Reverse Ambrosia	a
+I	246	Alchemy Barrel	a
+I	247	Alchemy Food	a
+I	248	Alchemy Immunizer	a
+I	249	Alchemy Earplugs	a
+I	250	Alchemy Slick	a
+I	251	Alchemy Cheer	a
+I	252	Alchemy Whetstone	a
+I	253	Alchemy Bullet	a
+I	254	Alchemy Coating	a
+I	255	Alchemy Sonic Bomb	a
+I	256	Alchemy Booster	a
+I	257	Alchemy Fireball	a
+I	258	Alchemy Remedy	a
+I	259	Worm	a
+I	260	Mega Fishing Fly	a
+I	261	Frog	a
+I	262	Sushifish Bait	a
+I	263	Burst Bait	a
+I	264	Goldenfish Bait	a
+I	265	Field Horn	a
+I	266	Health Flute	a
+I	267	Antidote Flute	a
+I	268	Demon Flute	a
+I	269	Armor Flute	a
+I	270	Garbage	a
+I	271	Honey	m
+I	272	Herb	a
+I	273	Antidote Herb	a
+I	274	Fire Herb	a
+I	275	Ivy	a
+I	276	Sleep Herb	a
+I	277	Sap Plant	a
+I	278	Felvine	a
+I	279	Gloamgrass Root	a
+I	280	Hot Pepper	a
+I	281	Snow Herb	a
+I	282	Spicy Mushroom	a
+I	283	Frozen Berry	a
+I	284	King Cactus	a
+I	285	Dosbiscus	a
+I	286	Heftcorn	a
+I	287	Stargazer Flower	a
+I	288	Prismatic Dandelion	a
+I	289	Immaculate Ore	m
+I	290	Dragonvine	a
+I	291	Tough Dragonvine	a
+I	292	Blue Mushroom	a
+I	293	Nitroshroom	a
+I	294	Parashroom	a
+I	295	Toadstool	a
+I	296	Mopeshroom	a
+I	297	Exciteshroom	a
+I	298	Dragon Toadstool	a
+I	299	Chaos Mushroom	a
+I	300	Bindshroom	a
+I	301	Reststool	a
+I	302	Paintberry	a
+I	303	Might Seed	a
+I	304	Adamant Seed	a
+I	305	Nulberry	a
+I	306	Dragonfell Berry	a
+I	307	Scatternut	a
+I	308	Needleberry	a
+I	309	Latchberry	a
+I	310	Bomberry	a
+I	311	Bumblepumpkin	a
+I	312	Giant Acorn	a
+I	313	Spiky Acorn	a
+I	314	Yukumo Wood	a
+I	315	Yukumo Hardwood	a
+I	316	Yukumo Stoutwood	a
+I	317	Stone	m
+I	318	Iron Ore	m
+I	319	Earth Crystal	m
+I	320	Machalite Ore	m
+I	321	Disc Stone	m
+I	322	Ice Crystal	m
+I	323	Bealite Ore	m
+I	324	Lightcrystal	m
+I	325	Dragonite Ore	m
+I	326	Firestone	m
+I	327	Allfire Stone	m
+I	328	Lava Nugget	m
+I	329	Carbalite Ore	m
+I	330	Eltalite Ore	m
+I	331	Meldspar Ore	m
+I	332	Novacrystal	m
+I	333	Purecrystal	m
+I	334	Fucium Ore	m
+I	335	Firecell Stone	m
+I	336	Rainbow Ore	m
+I	337	Pristine Ore	m
+I	338	Ultimas Crystal	m
+I	339	Aquaglow Jewel	a
+I	340	Sunspire Jewel	a
+I	341	Bloodrun Jewel	a
+I	342	Lazurite Jewel	a
+I	343	Adamant Orb	a
+I	344	Sovereign Orb	a
+I	345	Armor Stone	m
+I	346	Armor Sphere	a
+I	347	Armor Sphere+	a
+I	348	Adv Armor Sphere	a
+I	349	Hard Armor Sphere	a
+I	350	Heavy Armor Sphere	a
+I	351	King Armor Sphere	a
+I	352	True Armor Sphere	a
+I	353	Mystery Charm	-
+I	354	Shining Charm	-
+I	355	Timeworn Charm	-
+I	356	Enduring Charm	-
+I	357	Rustshard	-
+I	358	Ancient Shard	-
+I	359	Rare Fish	a
+I	360	Burnt Fish	a
+I	361	Gourmet Fish	a
+I	362	Whetfish	a
+I	363	Sushifish	a
+I	364	Sleepyfish	a
+I	365	Pin Tuna	a
+I	366	Speartuna	a
+I	367	Popfish	a
+I	368	Scatterfish	a
+I	369	Burst Arowana	a
+I	370	Bomb Arowana	a
+I	371	Glutton Tuna	a
+I	372	Gastronome Tuna	a
+I	373	Ancient Fish	a
+I	374	Small Goldenfish	a
+I	375	Wanchovy	a
+I	376	Blue Cutthroat	a
+I	377	Humspun Conch	m
+I	378	Armored Bream	a
+I	379	Sharqskin	m
+I	380	Springnight Carp	a
+I	381	Tailed Frog	m
+I	382	Guardfish	a
+I	383	Insect Husk	m
+I	384	Godbug	m
+I	385	Bitterbug	m
+I	386	Flashbug	m
+I	387	Thunderbug	m
+I	388	Stinkhopper	m
+I	389	Snakebee Larva	m
+I	390	Stygian Worm	m
+I	391	Carpenterbug	m
+I	392	Shiny Beetle	m
+I	393	Hercudrome	m
+I	394	Fulgurbug	m
+I	395	King Scarab	m
+I	396	Rare Scarab	m
+I	397	Blossom Cricket	m
+I	398	Great Hornfly	m
+I	399	Butterfly Beetle	m
+I	400	Great Ladybug	m
+I	401	Emperor Hopper	m
+I	402	Flutterfly	m
+I	403	Toxic Kumori	m
+I	404	Large Toxic Kumori	m
+I	405	Lethal Kumori	m
+I	406	Dracophage Bug	m
+I	407	Monster Bone S	m
+I	408	Monster Bone M	m
+I	409	Monster Bone L	m
+I	410	Mystery Bone	m
+I	411	Unknown Skull	m
+I	412	Huge Unknown Skull	m
+I	413	Monster Bone+	m
+I	414	Monster Keenbone	m
+I	415	Monster Hardbone	m
+I	416	Monster Toughbone	m
+I	417	Monster Slogbone	m
+I	418	Elder Dragon Bone	m
+I	419	Lrg ElderDragon Bone	m
+I	420	Avian Finebone	m
+I	421	Avian Stoutbone	m
+I	422	Large Herbivore Bone	m
+I	423	Brute Bone	m
+I	424	Jumbo Bone	m
+I	425	Stoutbone	m
+I	426	Massive Bone	m
+I	427	Dragonbone Relic	m
+I	428	Dragonbone Artifact	m
+I	429	Irregular Bone	m
+I	430	Irregular Stoutbone	m
+I	431	Irregular Slogbone	m
+I	432	Wyvern Fang	m
+I	433	Wyvern Claw	m
+I	434	Sharp Claw	m
+I	435	Piercing Claw	m
+I	436	Sharp Fang	m
+I	437	Crushing Fang	m
+I	438	Bird Wyvern Gem	a
+I	439	Fey Wyvern Gem	a
+I	440	Wyvern Gem	a
+I	441	Lrg Wyvern Gem	a
+I	442	Elder Dragon Blood	a
+I	443	Pure Dragon Blood	a
+I	444	Viscous Dragon Blood	a
+I	445	Steel Egg	a
+I	446	Silver Egg	a
+I	447	Golden Egg	a
+I	448	Platinum Egg	a
+I	449	Slickaxe	a
+I	450	Screamer Sac	a
+I	451	Poison Sac	a
+I	452	Toxin Sac	a
+I	453	Deadly Poison Sac	a
+I	454	Paralysis Sac	a
+I	455	Omniplegia Sac	a
+I	456	Ultraplegia Sac	a
+I	457	Sleep Sac	a
+I	458	Coma Sac	a
+I	459	Torpor Sac	a
+I	460	Flame Sac	a
+I	461	Inferno Sac	a
+I	462	Conflagrant Sac	a
+I	463	Electro Sac	a
+I	464	Thunder Sac	a
+I	465	Lightning Sac	a
+I	466	Freezer Sac	a
+I	467	Cryo Sac	a
+I	468	Aqua Sac	a
+I	469	Torrent Sac	a
+I	470	Flood Sac	a
+I	471	Dash Extract	a
+I	472	Pale Extract	a
+I	473	Hyper Extract	a
+I	474	Potent Hyper Extract	a
+I	475	Hyper Fang	m
+I	476	Hyper Fang+	m
+I	477	Hyper Hardfang	m
+I	478	Hyper Keenfang	m
+I	479	Hyper Solidfang	m
+I	480	Hyper Claw	m
+I	481	Hyper Claw+	m
+I	482	Hyper Heavyclaw	m
+I	483	Hyper Keenclaw	m
+I	484	Hyper Solidclaw	m
+I	485	Hyper Monster Bone	m
+I	486	Hyper MnstrToughbone	m
+I	487	Hyper MnstrSlogbone	m
+I	488	Hyper Horn+	m
+I	489	Hyper Hardhorn	m
+I	490	Hyper Flame Sac	a
+I	491	Hyper Conflagrant Sac	a
+I	492	Hyper Pyroscale	m
+I	493	Hyper Flarescale	m
+I	494	Hyper Aqua Sac	a
+I	495	Hyper Flood Sac	a
+I	496	Hyper Fluid	a
+I	497	Hyper Viscous Fluid	a
+I	498	Hyper Electro Sac	a
+I	499	Hyper Lightning Sac	a
+I	500	Hyper Charged Shell	m
+I	501	Hyper Amped Shell	m
+I	502	Hyper Shockfur	m
+I	503	Hyper Fluxfur	m
+I	504	Hyper Ice Block	m
+I	505	Hyper Ice Chunk	m
+I	506	Hyper Draco. Scale	m
+I	507	Hyper Draco. Scale+	m
+I	508	Hyper Toxin	a
+I	509	Hyper Potent Toxin	a
+I	510	Hyper Paratoxin	a
+I	511	Hyper Potent Paratoxin	a
+I	512	Hyper Sleep Sac	a
+I	513	Hyper Coma Sac	a
+I	514	Hyper Narcotoxin	a
+I	515	Hyper Potent Narcotoxin	a
+I	516	Hyper Catalyst	a
+I	517	Hyper Catalyst+	a
+I	518	Felyne Fur Ruby	a
+I	519	Larinoth Hide	m
+I	520	Larinoth Finehide	m
+I	521	Gargwa Feather	m
+I	522	Gargwa Finefeather	m
+I	523	Moofah Horn	m
+I	524	Moofah Fleeceball	m
+I	525	Moofah Heavyhorn	m
+I	526	Kelbi Horn	m
+I	527	Warm Pelt	m
+I	528	High-quality Pelt	m
+I	529	Prized Pelt	m
+I	530	Anteka Antler	m
+I	531	Anteka Proud Antler	m
+I	532	Rhenoplos Shell	m
+I	533	Rhenoplos Carapace	m
+I	534	Rhenoplos Scalp	m
+I	535	Slagtoth Hide+	m
+I	536	Supple Piel	m
+I	537	Monster Fluid	a
+I	538	Monster Broth	a
+I	539	Monster Essence	a
+I	540	Bnahabra Shell	m
+I	541	Bnahabra Carapace	m
+I	542	Bnahabra Wing	m
+I	543	Bnahabra Razorwing	m
+I	544	Altaroth Jaw	m
+I	545	Altaroth Stomach	a
+I	546	Quality Stomach	a
+I	547	Premium Stomach	a
+I	548	Vespoid Shell	m
+I	549	Vespoid Carapace	m
+I	550	Vespoid Wing	m
+I	551	Vespoid Innerwing	m
+I	552	Vespoid Razorwing	m
+I	553	Hornetaur Shell	m
+I	554	Hornetaur Carapace	m
+I	555	Hornetaur Wing	m
+I	556	Hornetaur Innerwing	m
+I	557	Hornetaur Razorwing	m
+I	558	Hornetaur Head	m
+I	559	Konchu Shell	m
+I	560	Konchu Carapace	m
+I	561	Konchu Cortex	m
+I	562	Shocking Extract	a
+I	563	Shocking Jelly	a
+I	564	Remobra Hide	m
+I	565	Remobra Hide+	m
+I	566	Remobra Finehide	m
+I	567	Striped Skin	m
+I	568	Striped Finehide	m
+I	569	Remobra Head	m
+I	570	Mighty Remobra Head	m
+I	571	Bird Wyvern Fang	m
+I	572	Maccao Scale	m
+I	573	Maccao Scale+	m
+I	574	Maccao Shard	m
+I	575	Maccao Hide	m
+I	576	Great Maccao Scale	m
+I	577	Great Maccao Scale+	m
+I	578	Great Maccao Shard	m
+I	579	Great Maccao Hide	m
+I	580	Great Maccao Hide+	m
+I	581	Great Maccao Piel	m
+I	582	Champion's Crest	m
+I	583	Glorious Crest	m
+I	584	Maccao Tailspike	m
+I	585	Maccao Tailspear	m
+I	586	Jaggi Scale	m
+I	587	Jaggi Scale+	m
+I	588	Jaggi Shard	m
+I	589	Jaggi Hide	m
+I	590	Jaggi Piel	m
+I	591	Velociprey Scale	m
+I	592	Velociprey Scale+	m
+I	593	Velociprey Shard	m
+I	594	Velociprey Hide	m
+I	595	Velociprey Hide+	m
+I	596	Velocidrome Hide	m
+I	597	Velocidrome Hide+	m
+I	598	Velocidrome Piel	m
+I	599	Velocidrome Claw	m
+I	600	Velocidrome Claw+	m
+I	601	Velocidrome Talon	m
+I	602	Velocidrome Head	m
+I	603	Genprey Fang	m
+I	604	Genprey Scale	m
+I	605	Genprey Scale+	m
+I	606	Genprey Shard	m
+I	607	Genprey Hide	m
+I	608	Genprey Hide+	m
+I	609	Gendrome Hide	m
+I	610	Gendrome Hide+	m
+I	611	Gendrome Piel	m
+I	612	Gendrome Fang	m
+I	613	Gendrome Fang+	m
+I	614	Gendrome Hardfang	m
+I	615	Gendrome Head	m
+I	616	Ioprey Fang	m
+I	617	Ioprey Scale	m
+I	618	Ioprey Scale+	m
+I	619	Ioprey Shard	m
+I	620	Ioprey Hide	m
+I	621	Ioprey Hide+	m
+I	622	Iodrome Hide	m
+I	623	Iodrome Hide+	m
+I	624	Iodrome Piel	m
+I	625	Iodrome Violet Scale	m
+I	626	Iodrome Violet Scale+	m
+I	627	Iodrome Violet Shard	m
+I	628	Iodrome Head	m
+I	629	Giaprey Scale	m
+I	630	Giaprey Scale+	m
+I	631	Giaprey Shard	m
+I	632	Giaprey Hide	m
+I	633	Giaprey Hide+	m
+I	634	Giadrome Hide+	m
+I	635	Giadrome Piel	m
+I	636	Giadrome Claw+	m
+I	637	Giadrome Talon	m
+I	638	Giadrome Head	m
+I	639	Arzuros Pelt	m
+I	640	Arzuros Pelt+	m
+I	641	Arzuros Fur	m
+I	642	Arzuros Shell	m
+I	643	Arzuros Carapace	m
+I	644	Arzuros Cortex	m
+I	645	Arzuros Brace	m
+I	646	Arzuros Brace+	m
+I	647	Arzuros Allbrace	m
+I	648	Redhelm Pelt	m
+I	649	Redhelm Pelt+	m
+I	650	Redhelm Fur	m
+I	651	Redhelm Shell	m
+I	652	Redhelm Carapace	m
+I	653	Redhelm Cortex	m
+I	654	Redhelm Ragehair	m
+I	655	Redhelm Furyhair	m
+I	656	Redhelm Zenith Furyhair	m
+I	657	Lagombi Pelt	m
+I	658	Lagombi Pelt+	m
+I	659	Lagombi Fur	m
+I	660	Lagombi Ear	m
+I	661	Lagombi Ear+	m
+I	662	Lagombi Plastron	m
+I	663	Lagombi Plastron+	m
+I	664	Lagombi Cuirass	m
+I	665	Lagombi Iceclaw	m
+I	666	Lagombi Frozenclaw	m
+I	667	Lagombi Frigidclaw	m
+I	668	Snowbaron Pelt	m
+I	669	Snowbaron Pelt+	m
+I	670	Snowbaron Fur	m
+I	671	Snowbaron Plastron	m
+I	672	Snowbaron Plastron+	m
+I	673	Snowbaron Cuirass	m
+I	674	Volvidon Shell	m
+I	675	Volvidon Carapace	m
+I	676	Volvidon Cortex	m
+I	677	Volvidon Claw	m
+I	678	Volvidon Claw+	m
+I	679	Volvidon Talon	m
+I	680	Volvi Rickrack	m
+I	681	Large Volvi Rickrack	m
+I	682	Kut-Ku Scale	m
+I	683	Kut-Ku Scale+	m
+I	684	Kut-Ku Shard	m
+I	685	Kut-Ku Shell	m
+I	686	Kut-Ku Carapace	m
+I	687	Kut-Ku Cortex	m
+I	688	Kut-Ku Ear	m
+I	689	Kut-Ku Auricle	m
+I	690	Kut-Ku Luckear	m
+I	691	Giant Beak	m
+I	692	Splendid Beak	m
+I	693	Kut-Ku Webbing	m
+I	694	Kut-Ku Weave	m
+I	695	Hyper Kut-Ku Scale	m
+I	696	Hyper Kut-Ku Shard	m
+I	697	Rubbery Hide	m
+I	698	Rubbery Hide+	m
+I	699	Rubbery Finehide	m
+I	700	Gypceros Webbing	m
+I	701	Gypceros Weave	m
+I	702	Gypceros Wing	m
+I	703	Gypceros Head	m
+I	704	Gypceros Hardhead	m
+I	705	Hyper Gypceros Hide	m
+I	706	Hyper Gypceros Piel	m
+I	707	Azurefeather	m
+I	708	Azurefeather+	m
+I	709	Azure Plume	m
+I	710	Malfestio Webbing	m
+I	711	Malfestio Wing	m
+I	712	Malfestio Grandwing	m
+I	713	Malfestio Wingtalon	m
+I	714	Malfestio Wingtalon+	m
+I	715	Malfestio Hrd Wingtalon	m
+I	716	Malfestio Ear	m
+I	717	Malfestio Luckear	m
+I	718	Malfestio Tailfeather	m
+I	719	Malfestio Tailblade	m
+I	720	Malfestio Goldfeather	m
+I	721	Malfestio Goldfeather+	m
+I	722	Hyper Azurefeather	m
+I	723	Hyper Azurefeather+	m
+I	724	Nightcloak Plume	m
+I	725	Nightcloak Grandwing	m
+I	726	Nightcloak Clearscale	a
+I	727	Garuga Scale	m
+I	728	Garuga Scale+	m
+I	729	Garuga Shard	m
+I	730	Garuga Shell	m
+I	731	Garuga Carapace	m
+I	732	Garuga Cortex	m
+I	733	Garuga Ear	m
+I	734	Garuga Auricle	m
+I	735	Sharpened Beak	m
+I	736	Rejuvenated Beak	m
+I	737	Garuga Wing	m
+I	738	Garuga Fellwing	m
+I	739	Garuga Tail	m
+I	740	Garuga Lash	m
+I	741	Garuga Mane	m
+I	742	Garuga Silverpelt	m
+I	743	Hyper Garuga Scale	m
+I	744	Hyper Garuga Shard	m
+I	745	Deadeye Scale	m
+I	746	Deadeye Scale+	m
+I	747	Deadeye Shard	m
+I	748	Deadeye Shell	m
+I	749	Deadeye Carapace	m
+I	750	Deadeye Cortex	m
+I	751	Mosswine Hide	m
+I	752	Mosswine Thick Hide	m
+I	753	Bullfango Pelt	m
+I	754	Bullfango Pelt+	m
+I	755	Bullfango Thickfur	m
+I	756	Bullfango Head	m
+I	757	Bulldrome Hide	m
+I	758	Bulldrome Hide+	m
+I	759	Bulldrome Thickhide	m
+I	760	Bulldrome Tusk	m
+I	761	Bulldrome Tusk+	m
+I	762	Bulldrome Hardtusk	m
+I	763	Conga Pelt+	m
+I	764	Conga Fur	m
+I	765	Beastly Fang	m
+I	766	Congalala Pelt+	m
+I	767	Congalala Fur	m
+I	768	Congalala Fang	m
+I	769	Congalala Claw+	m
+I	770	Vibrant Pelt	m
+I	771	Vibrant Fur	m
+I	772	Congalala Hardclaw	m
+I	773	Hyper Congalala Pelt+	m
+I	774	Blango Pelt	m
+I	775	Blango Pelt+	m
+I	776	Blango Fur	m
+I	777	Blangonga Pelt	m
+I	778	Blangonga Pelt+	m
+I	779	Blangonga Fur	m
+I	780	Blangonga Fang	m
+I	781	Blangonga Fang+	m
+I	782	Blangonga Hardfang	m
+I	783	Blangonga Whisker	m
+I	784	Leather Beast Pelt	m
+I	785	Blangonga Tail	m
+I	786	Blangonga Lash	m
+I	787	Hyper Blangonga Pelt	m
+I	788	Hyper Blangonga Pelt+	m
+I	789	Kecha Pelt+	m
+I	790	Kecha Fur	m
+I	791	Kecha Grandbone	m
+I	792	Kecha Leadbone	m
+I	793	Kecha Talon	m
+I	794	Kecha Ripper	m
+I	795	Kecha Ear+	m
+I	796	Kecha Auricle	m
+I	797	Kecha Tail	m
+I	798	Kecha Lash	m
+I	799	Hyper Kecha Pelt	m
+I	800	Hyper Kecha Pelt+	m
+I	801	Small Lobstershell	m
+I	802	Large Lobstershell	a
+I	803	Giant Lobstershell	a
+I	804	Cephalos Scale	m
+I	805	Cephalos Scale+	m
+I	806	Cephalos Shard	m
+I	807	Cephalos Fin	m
+I	808	Cephalos Fin+	m
+I	809	Cephalos Grandfin	m
+I	810	Cephalos Fang	m
+I	811	Cephalos Fang+	m
+I	812	Cephalos Hardfang	m
+I	813	Plesioth Scale+	m
+I	814	Plesioth Shard	m
+I	815	Plesioth Fin+	m
+I	816	Plesioth Grandfin	m
+I	817	Plesioth Fang+	m
+I	818	Plesioth Hardfang	m
+I	819	Plesioth Webbing	m
+I	820	Hrd Ples Webbing	m
+I	821	Plesioth Head	m
+I	822	Uber Plesio Head	m
+I	823	Hyper Plesioth Scale	m
+I	824	Hyper Plesioth Shard	m
+I	825	Lavasioth Scale+	m
+I	826	Lavasioth Shard	m
+I	827	Lavasioth Carapace	m
+I	828	Lavasioth Cortex	m
+I	829	Lavasioth Fang+	m
+I	830	Lavasioth Hardfang	m
+I	831	Lavasioth Fin+	m
+I	832	Lavasioth Grandfin	m
+I	833	Hyper Lavasioth Scale	m
+I	834	Hyper Lavasioth Shard	m
+I	835	Hydro Hide	m
+I	836	Hydro Hide+	m
+I	837	Hydro Piel	m
+I	838	Immature Sponge	m
+I	839	Spongy Hide	m
+I	840	Spongy Hide+	m
+I	841	Spongy Piel	m
+I	842	R.Ludroth Scale	m
+I	843	R.Ludroth Scale+	m
+I	844	R.Ludroth Shard	m
+I	845	R.Ludroth Claw	m
+I	846	R.Ludroth Claw+	m
+I	847	R.Ludroth Talon	m
+I	848	R.Ludroth Crest	m
+I	849	R.Ludroth Crest+	m
+I	850	Chic Crest	m
+I	851	R.Ludroth Tail	m
+I	852	R.Ludroth Lash	m
+I	853	Hyper R.Ludroth Scale	m
+I	854	Hyper R.Ludroth Shard	m
+I	855	Nibelsnarf Shell	m
+I	856	Nibel Carapace	m
+I	857	Nibelsnarf Cortex	m
+I	858	Nibelsnarf Hide	m
+I	859	Nibelsnarf Hide+	m
+I	860	Nibelsnarf Piel	m
+I	861	Nibelsnarf Claw	m
+I	862	Nibelsnarf Claw+	m
+I	863	Nibelsnarf Talon	m
+I	864	Nibelsnarf Scalp	m
+I	865	Nibelsnarf Crown	m
+I	866	Vivid Fluid	a
+I	867	Brilliant Fluid	a
+I	868	Dazzling Fluid	a
+I	869	Hyper Nibelsnarf Shell	m
+I	870	Hyper Nibelsnarf Cortex	m
+I	871	Lagiacrus Hide	m
+I	872	Lagiacrus Hide+	m
+I	873	Lagiacrus Piel	m
+I	874	Lagiacrus Scale	m
+I	875	Lagiacrus Scale+	m
+I	876	Lagiacrus Shard	m
+I	877	Shell Shocker	m
+I	878	Shell Shocker+	m
+I	879	Deathly Shocker	m
+I	880	Lagiacrus Horn	m
+I	881	Lagiacrus Horn+	m
+I	882	Lagia Hardhorn	m
+I	883	Lagiacrus Tail	m
+I	884	Lagiacrus Flail	m
+I	885	Lagiacrus Claw	m
+I	886	Lagiacrus Claw+	m
+I	887	Lagiacrus Talon	m
+I	888	Lagiacrus Plate	m
+I	889	Lagiacrus Sapphire	a
+I	890	Lagiacrus Mantle	m
+I	891	Hyper Lagiacrus Hide	m
+I	892	Hyper Lagiacrus Piel	m
+I	893	Uroktor Scale	m
+I	894	Uroktor Scale+	m
+I	895	Uroktor Shard	m
+I	896	Agnaktor Scale	m
+I	897	Agnaktor Carapace	m
+I	898	Agnaktor Cortex	m
+I	899	Agnaktor Hide+	m
+I	900	Agnaktor Piel	m
+I	901	Agnaktor Claw+	m
+I	902	Agnaktor Talon	m
+I	903	Agnaktor Fin+	m
+I	904	Agnaktor Grandfin	m
+I	905	Agnaktor Beak	m
+I	906	Agnaktor Tail	m
+I	907	Scalding Pleura+	m
+I	908	Scorching Pleura	m
+I	909	Hyper Agnaktor Shell	m
+I	910	Hyper Agnaktor Cortex	m
+I	911	Tetsucabra Scale	m
+I	912	Tetsucabra Scale+	m
+I	913	Tetsucabra Shard	m
+I	914	Tetsucabra Shell	m
+I	915	Tetsucabra Carapace	m
+I	916	Tetsucabra Cortex	m
+I	917	Tetsucabra Claw	m
+I	918	Tetsucabra Claw+	m
+I	919	Tetsucabra Hardclaw	m
+I	920	Tetsucabra Tusks	m
+I	921	Tetsucabra Tusks+	m
+I	922	Tetsucabra Gnawrl	m
+I	923	Dignified Skull	m
+I	924	Vicious Visage	m
+I	925	Paddock Oil	a
+I	926	Paddock Oil+	a
+I	927	Paddock Cream	a
+I	928	Hyper Tetsu. Scale	m
+I	929	Hyper Tetsu. Shard	m
+I	930	Drilltusk Scale	m
+I	931	Drilltusk Scale+	m
+I	932	Drilltusk Shard	m
+I	933	Drilltusk Shell	m
+I	934	Drilltusk Carapace	m
+I	935	Drilltusk Cortex	m
+I	936	Drilltusk Tusk	m
+I	937	Drilltusk Tusk+	m
+I	938	Drilltusk Gnawrl	m
+I	939	Sharqskin Scale	m
+I	940	Meaty Hide+	m
+I	941	Zamtrios Hide+	m
+I	942	Zamtrios Piel	m
+I	943	Zamtrios Scale+	m
+I	944	Zamtrios Shard	m
+I	945	Zamtrios Fin+	m
+I	946	Zamtrios Grandfin	m
+I	947	Zamtrios Sawtooth	m
+I	948	Zamtrios Sawtooth+	m
+I	949	Zamtrios Tailblade	m
+I	950	Zamtrios Tailbrand	m
+I	951	Hyper Zamtrios Hide	m
+I	952	Hyper Zamtrios Piel	m
+I	953	Najarala Shell	m
+I	954	Najarala Ampsounder	m
+I	955	Najarala Carapace	m
+I	956	Najarala Cortex	m
+I	957	Najarala Hide	m
+I	958	Najarala Hide+	m
+I	959	Najarala Piel	m
+I	960	Najarala Marrow	m
+I	961	Najarala Medulla	m
+I	962	Najarala Sounder	m
+I	963	Najarala Sounder+	m
+I	964	Najarala Fang	m
+I	965	Chilling Beak	m
+I	966	Heart-stopping Beak	m
+I	967	Hyper Najarala Shell	m
+I	968	Hyper Najarala Cortex	m
+I	969	Black Pearl	m
+I	970	Fine Black Pearl	m
+I	971	Wyvern Scalp	m
+I	972	Heavy Wyvern Scalp	m
+I	973	Decayed Crimson Horn	m
+I	974	Timeworn Crimson Horn	m
+I	975	Sm. Hermitaur Shell	a
+I	976	Tiny Hermitaur Shell	a
+I	977	Hermitaur Shell	a
+I	978	Hermitaur Carapace	a
+I	979	Hermitaur Cortex	a
+I	980	Hermitaur Claw	m
+I	981	Hermitaur Claw+	m
+I	982	Hermitaur Hardclaw	m
+I	983	Hyper Hermitaur Scale	a
+I	984	Hyper Hermitaur Cortex	a
+I	985	Stonefist Shell	a
+I	986	Stonefist Carapace	a
+I	987	Stonefist Cortex	a
+I	988	Stonefist Claw	m
+I	989	Stonefist Claw+	m
+I	990	Stonefist Talon	m
+I	991	Small Ceanataur Shell	a
+I	992	Ceanataur Shell	a
+I	993	Ceanataur Carapace	a
+I	994	Ceanataur Cortex	a
+I	995	Ceanataur Leg	a
+I	996	Ceanataur Leg+	a
+I	997	Heavy Ceanataur Leg	a
+I	998	Ceanataur Claw	m
+I	999	Ceanataur Claw+	m
+I	1000	Ceanataur Hardclaw	m
+I	1001	Hyper Ceanataur Shell	a
+I	1002	Hyper Ceanataur Crtx	a
+I	1003	Heavy Rustrazor Scalp	m
+I	1004	Rustrazor Cortex	a
+I	1005	Rustrazor Hardclaw	m
+I	1006	Nerscylla Carapace	m
+I	1007	Nerscylla Cortex	m
+I	1008	Nerscylla Shear	m
+I	1009	Nerscylla Scishorn	m
+I	1010	Nerscylla Sharpclaw	m
+I	1011	Nerscylla Hardclaw	m
+I	1012	Nerscylla Spike+	m
+I	1013	Nerscylla Surspike	m
+I	1014	Hyper Nerscylla Cortex	m
+I	1015	Seltas Carapace	m
+I	1016	Seltas Cortex	m
+I	1017	Seltas Innerwing	m
+I	1018	Seltas Razorwing	m
+I	1019	Seltas Horn+	m
+I	1020	Seltas Hardhorn	m
+I	1021	S.Queen Carapace	m
+I	1022	S.Queen Cortex	m
+I	1023	S.Queen Hardpectus	m
+I	1024	S.Queen Pectus+	m
+I	1025	S.Queen Sharpclaw	m
+I	1026	S.Queen Hardclaw	m
+I	1027	S.Queen Jaw	m
+I	1028	S.Queen Maw	m
+I	1029	S.Queen Crescent	m
+I	1030	S.Queen Moonlash	m
+I	1031	S.Queen Extract	a
+I	1032	D.S.QueenConcentrate	a
+I	1033	Hyper S.Queen Shell	m
+I	1034	Hyper S.Queen Cortex	m
+I	1035	Barroth Carapace	m
+I	1036	Barroth Cortex	m
+I	1037	Barroth Ridge+	m
+I	1038	Barroth Chine	m
+I	1039	Barroth Claw+	m
+I	1040	Barroth Talon	m
+I	1041	Barroth Scalp	m
+I	1042	Barroth Crown	m
+I	1043	Barroth Tail	m
+I	1044	Barroth Lash	m
+I	1045	Fertile Mud	a
+I	1046	Hyper Barroth Cortex	m
+I	1047	Uragaan Scale	m
+I	1048	Uragaan Scale+	m
+I	1049	Uragaan Shard	m
+I	1050	Uragaan Shell	m
+I	1051	Uragaan Carapace	m
+I	1052	Uragaan Cortex	m
+I	1053	Uragaan Jaw	m
+I	1054	Uragaan Jaw+	m
+I	1055	Uragaan Scute	m
+I	1056	Uragaan Scute+	m
+I	1057	Uragaan Marrow	m
+I	1058	Uragaan Ruby	a
+I	1059	Uragaan Pallium	m
+I	1060	Hyper Uragaan Scale	m
+I	1061	Hyper Uragaan Shard	m
+I	1062	Crystalbeard Scale	m
+I	1063	Crystalbeard Scale+	m
+I	1064	Crystalbeard Shard	m
+I	1065	Crystalbeard Jaw	m
+I	1066	Crystalbeard Maw	m
+I	1067	Crystalbeard Mandible	m
+I	1068	Treasure Nugget	m
+I	1069	Large Treasure Nugget	m
+I	1070	Brach Shell	m
+I	1071	Brach Carapace	m
+I	1072	Brach Cortex	m
+I	1073	Brach Ebonshell	m
+I	1074	Brach Ebonshell+	m
+I	1075	Fine Brach Ebonshell	m
+I	1076	Brach Scalp	m
+I	1077	Brach Scalp+	m
+I	1078	Brach Crown	m
+I	1079	Brach Warhead	m
+I	1080	Mystery Slime	a
+I	1081	Glowing Slime	a
+I	1082	Flashpoint Slime	a
+I	1083	Brach Hammer	m
+I	1084	Brach Pounder	m
+I	1085	Brach Pounder+	m
+I	1086	Brach Obliterator	m
+I	1087	Brach Tail	m
+I	1088	Brach Lash	m
+I	1089	Brach Marrow	m
+I	1090	Brach Gem	a
+I	1091	Brach Pallium	m
+I	1092	Immortal Reactor	m
+I	1093	Hyper Brach Shell	m
+I	1094	Hyper Brach Cortex	m
+I	1095	Duram Carapace	m
+I	1096	Duramboros Cortex	m
+I	1097	Hard Mossplate	m
+I	1098	Heavy Mossplate	m
+I	1099	Duramboros Hump	m
+I	1100	Marbled Hump	m
+I	1101	Duram Tailcase+	m
+I	1102	Duram Hardtail	m
+I	1103	Duramboros Horn+	m
+I	1104	Duramboros Hardhorn	m
+I	1105	Duram Sacrum	m
+I	1106	Durambolite	m
+I	1107	Hyper Duram Shell	m
+I	1108	Hyper Duram Cortex	m
+I	1109	Flabby Hide	m
+I	1110	Pearl Hide	m
+I	1111	Pearl Glosshide	m
+I	1112	Pale Bone	m
+I	1113	Pale Steak	m
+I	1114	Khezu Special Cut	m
+I	1115	Hyper Khezu Hide	m
+I	1116	Hyper Khezu Glosshide	m
+I	1117	Nargacuga Scale	m
+I	1118	Nargacuga Scale+	m
+I	1119	Nargacuga Shard	m
+I	1120	Nargacuga Blackfur	m
+I	1121	Nargacuga Pelt+	m
+I	1122	Nargacuga Blackfur+	m
+I	1123	Nargacuga Tail	m
+I	1124	Nargacuga Lash	m
+I	1125	Narga Tailspike	m
+I	1126	Narga Tailspear	m
+I	1127	Nargacuga Cutwing	m
+I	1128	Narga Razor	m
+I	1129	Nargacuga Cutwing+	m
+I	1130	Nargacuga Fang	m
+I	1131	Nargacuga Fang+	m
+I	1132	Nargacuga Hardfang	m
+I	1133	Nargacuga Marrow	m
+I	1134	Narga Medulla	m
+I	1135	Nargacuga Mantle	m
+I	1136	Hyper Narga Scale	m
+I	1137	Hyper Narga Shard	m
+I	1138	Silverwind Scale	m
+I	1139	Silverwind Scale+	m
+I	1140	Silverwind Shard	m
+I	1141	Silverwind Blackfur	m
+I	1142	Silverwind Blackfur+	m
+I	1143	Silverwind Blackpelage	m
+I	1144	Barioth Carapace	m
+I	1145	Barioth Cortex	m
+I	1146	Barioth Pelt+	m
+I	1147	Barioth Thickfur	m
+I	1148	Barioth Claw+	m
+I	1149	Barioth Talon	m
+I	1150	Amber Fang+	m
+I	1151	Amber Hardfang	m
+I	1152	Barioth Spike	m
+I	1153	Barioth Tail	m
+I	1154	Barioth Lash	m
+I	1155	Hyper Barioth Piel	m
+I	1156	Basarios Carapace	m
+I	1157	Basarios Wing	m
+I	1158	Basarios Tears	m
+I	1159	Basarios Cortex	m
+I	1160	Basarios Fellwing	m
+I	1161	Basarios Pallium	m
+I	1162	Hyper Basarios Cortex	m
+I	1163	Gravios Carapace	m
+I	1164	Gravios Cortex	m
+I	1165	Gravios Scalp	m
+I	1166	Gravios Crown	m
+I	1167	Gravios Wing	m
+I	1168	Gravios Fellwing	m
+I	1169	Gravios Medulla	m
+I	1170	Gravios Pallium	m
+I	1171	Hyper Gravios Cortex	m
+I	1172	Rathian Scale	m
+I	1173	Rathian Scale+	m
+I	1174	Rathian Shard	m
+I	1175	Rathian Shell	m
+I	1176	Rathian Carapace	m
+I	1177	Rathian Cortex	m
+I	1178	Rathian Webbing	m
+I	1179	Rathian Weave	m
+I	1180	Rathian Spike	m
+I	1181	Rathian Spike+	m
+I	1182	Rathian Surspike	m
+I	1183	Rathian Plate	m
+I	1184	Rathian Ruby	a
+I	1185	Rathian Mantle	m
+I	1186	Hyper Rathian Scale	m
+I	1187	Hyper Rathian Shard	m
+I	1188	Dreadqueen Scale	m
+I	1189	Dreadqueen Scale+	m
+I	1190	Dreadqueen Shard	m
+I	1191	Dreadqueen Shell	m
+I	1192	Dreadqueen Carapace	m
+I	1193	Dreadqueen Cortex	m
+I	1194	G.Rathian Scale+	m
+I	1195	G.Rathian Shard	m
+I	1196	G.Rathian Carapace	m
+I	1197	G.Rathian Cortex	m
+I	1198	G.Rathian Spike+	m
+I	1199	G.Rath Surspike	m
+I	1200	Hyper G.Rathian Scale	m
+I	1201	Hyper G.Rathian Shard	m
+I	1202	Rathalos Scale	m
+I	1203	Rathalos Scale+	m
+I	1204	Rathalos Shard	m
+I	1205	Rathalos Shell	m
+I	1206	Rathalos Carapace	m
+I	1207	Rathalos Cortex	m
+I	1208	Rathalos Webbing	m
+I	1209	Rathalos Wing	m
+I	1210	Rathalos Fellwing	m
+I	1211	Rathalos Tail	m
+I	1212	Rathalos Lash	m
+I	1213	Rathalos Plate	m
+I	1214	Rathalos Ruby	a
+I	1215	Rathalos Mantle	m
+I	1216	Hyper Rathalos Scale	m
+I	1217	Hyper Rathalos Shard	m
+I	1218	Dreadking Scale	m
+I	1219	Dreadking Scale+	m
+I	1220	Dreadking Shard	m
+I	1221	Dreadking Shell	m
+I	1222	Dreadking Carapace	m
+I	1223	Dreadking Cortex	m
+I	1224	S.Rathalos Scale+	m
+I	1225	S.Rathalos Shard	m
+I	1226	S.Rathalos Carapace	m
+I	1227	S.Rath Cortex	m
+I	1228	S.Rathalos Tail	m
+I	1229	S.Rath Lash	m
+I	1230	Hyper S.Rath. Scale	m
+I	1231	Hyper S.Rath. Shard	m
+I	1232	Rath Wingtalon	m
+I	1233	Rath Wingtalon+	m
+I	1234	Rath Marrow	m
+I	1235	Rath Medulla	m
+I	1236	Rath Gleam	a
+I	1237	Firegleam Dollop	a
+I	1238	Zinogre Shell	m
+I	1239	Zinogre Carapace	m
+I	1240	Zinogre Cortex	m
+I	1241	Zinogre Shockfur	m
+I	1242	Zinogre Electrofur	m
+I	1243	Zinogre Electrofur+	m
+I	1244	Zinogre Horn	m
+I	1245	Zinogre Horn+	m
+I	1246	Zinogre Hardhorn	m
+I	1247	Zinogre Claw	m
+I	1248	Zinogre Claw+	m
+I	1249	Zinogre Hardclaw	m
+I	1250	Zinogre Tail	m
+I	1251	Zinogre Lash	m
+I	1252	Zinogre Shocker	m
+I	1253	Zinogre Shocker+	m
+I	1254	Zinogre D-Shocker	m
+I	1255	Zinogre Plate	m
+I	1256	Zinogre Jasper	a
+I	1257	Zinogre Skymerald	m
+I	1258	Hyper Zinogre Shell	m
+I	1259	Hyper Zinogre Cortex	m
+I	1260	Thunderlord Shell	m
+I	1261	Thunderlord Carapace	m
+I	1262	Thunderlord Cortex	m
+I	1263	Thunderlord Shockfur	m
+I	1264	Thunderlord Electrofur	m
+I	1265	Thunderlord Boltfur	m
+I	1266	Thunderlord Horn	m
+I	1267	Thunderlord Horn+	m
+I	1268	Thunderlord Gleamhorn	m
+I	1269	Astalos Scale	m
+I	1270	Astalos Scale+	m
+I	1271	Astalos Shard	m
+I	1272	Astalos Shell	m
+I	1273	Astalos Shell+	m
+I	1274	Heavy Astalos Shell	m
+I	1275	Astalos Membrane	m
+I	1276	Astalos Membrane+	m
+I	1277	Astalos Wingmembrane	m
+I	1278	Astalos Wingtalon	m
+I	1279	Astalos Wingtalon+	m
+I	1280	Astalos Wingripper	m
+I	1281	Astalos Crest	m
+I	1282	Astalos Crest+	m
+I	1283	Heavy Astalos Crest+	m
+I	1284	Astalos Scissortail	m
+I	1285	Astalos Scissortailblade	m
+I	1286	Electroscale	m
+I	1287	Electroscale+	m
+I	1288	Boltscale	m
+I	1289	Astalos Plate	m
+I	1290	Astalos Electrogem	a
+I	1291	Astalos Mantle	m
+I	1292	Hyper Astalos Scale	m
+I	1293	Hyper Astalos Shard	m
+I	1294	Boltreaver Shard	m
+I	1295	Heavy Boltreaver Shell	m
+I	1296	Boltreaver Electric Barb	m
+I	1297	Gammoth Pelt	m
+I	1298	Gammoth Pelt+	m
+I	1299	Gammoth Fur	m
+I	1300	Gammoth Shell	m
+I	1301	Gammoth Carapace	m
+I	1302	Gammoth Cortex	m
+I	1303	Gammoth Fang	m
+I	1304	Gammoth Fang+	m
+I	1305	Gammoth Hardfang	m
+I	1306	Trunkspine	m
+I	1307	Trunkspine+	m
+I	1308	Gammoth Redfur	m
+I	1309	Snowclod	m
+I	1310	Large Snowclod	m
+I	1311	Giant Snowclod	m
+I	1312	Gammoth Scalp	m
+I	1313	Gammoth Ice Orb	a
+I	1314	Gammoth Pallium	m
+I	1315	Hyper Gammoth Fur	m
+I	1316	Hyper Gammoth Fur X	m
+I	1317	Elderfrost Pelt	m
+I	1318	Elderfrost Cortex	m
+I	1319	Elderfrost Trunkspine	m
+I	1320	Mizutsune Scale	m
+I	1321	Mizutsune Scale+	m
+I	1322	Mizutsune Shard	m
+I	1323	Mizutsune Purplefur	m
+I	1324	Mizutsune Purplefur+	m
+I	1325	Mizutsune Purplefell	m
+I	1326	Mizutsune Claw	m
+I	1327	Mizutsune Claw+	m
+I	1328	Mizutsune Hardclaw	m
+I	1329	Mizutsune Fin	m
+I	1330	Mizutsune Fin+	m
+I	1331	Mizutsune Silkfin	m
+I	1332	Mizutsune Tail	m
+I	1333	Purple Mizutsune Tail	m
+I	1334	Bubblefoam	a
+I	1335	Bubblefoam+	a
+I	1336	Distilled Bubblefoam	a
+I	1337	Mizutsune Plate	m
+I	1338	Mizutsune Water Orb	a
+I	1339	Mizutsune Pallium	m
+I	1340	Hyper Mizutsune Scale	m
+I	1341	Hyper Mizutsune Scale X	m
+I	1342	Soulseer Shard	m
+I	1343	Soulseer Purplehide	m
+I	1344	Soulseer Tail	m
+I	1345	Glavenus Scale	m
+I	1346	Glavenus Scale+	m
+I	1347	Glavenus Shard	m
+I	1348	Glavenus Shell	m
+I	1349	Glavenus Carapace	m
+I	1350	Glavenus Cortex	m
+I	1351	Glavenus Fang	m
+I	1352	Glavenus Fang+	m
+I	1353	Glavenus Hardfang	m
+I	1354	Glavenus Pyroshell	m
+I	1355	Glavenus Pyroshell+	m
+I	1356	Glavenus Hellshell	m
+I	1357	Glavenus Tail	m
+I	1358	Glavenus Tailedge	m
+I	1359	Glavenus Tailpiece	m
+I	1360	Flaming Bursa	a
+I	1361	Solar Bursa	a
+I	1362	Molten Bursa	a
+I	1363	Glavenus Plate	m
+I	1364	Glavenus Fire Orb	a
+I	1365	Glavenus Pallium	m
+I	1366	Hyper Glavenus Scale	m
+I	1367	Hyper Glavenus Scale X	m
+I	1368	Hellblade Scale	m
+I	1369	Hellblade Scale+	m
+I	1370	Hellblade Shard	m
+I	1371	Hellblade Shell	m
+I	1372	Hellblade Carapace	m
+I	1373	Hellblade Cortex	m
+I	1374	Hellblade Powder	a
+I	1375	Tigrex Scale	m
+I	1376	Tigrex Scale+	m
+I	1377	Tigrex Shard	m
+I	1378	Tigrex Shell	m
+I	1379	Tigrex Carapace	m
+I	1380	Tigrex Cortex	m
+I	1381	Tigrex Tail	m
+I	1382	Tigrex Lash	m
+I	1383	Tigrex Claw	m
+I	1384	Tigrex Claw+	m
+I	1385	Tigrex Hardclaw	m
+I	1386	Tigrex Fang	m
+I	1387	Tigrex Fang+	m
+I	1388	Tigrex Hardfang	m
+I	1389	Tigrex Scalp	m
+I	1390	Tigrex Maw	m
+I	1391	Tigrex Mantle	m
+I	1392	Hyper Tigrex Scale	m
+I	1393	Hyper Tigrex Scale X	m
+I	1394	Grimclaw Scale	m
+I	1395	Grimclaw Scale+	m
+I	1396	Grimclaw Shard	m
+I	1397	Grimclaw Shell	m
+I	1398	Grimclaw Carapace	m
+I	1399	Grimclaw Cortex	m
+I	1400	Grimclaw Talon	m
+I	1401	Grimclaw Talon+	m
+I	1402	Grimclaw Hardclaw	m
+I	1403	Seregios Bladescale	m
+I	1404	Seregios Slavescale	m
+I	1405	Seregios Slavescale+	m
+I	1406	Airblade Shard	m
+I	1407	Seregios Airblade	m
+I	1408	Seregios Airblade+	m
+I	1409	Seregios Talon	m
+I	1410	Seregios Carver	m
+I	1411	Seregios Carver+	m
+I	1412	Seregios Impaler	m
+I	1413	Seregios Impaler+	m
+I	1414	Seregios Sunderer	m
+I	1415	Seregios Breacher	m
+I	1416	Seregios Breacher+	m
+I	1417	Seregios Wingtalon	m
+I	1418	Seregios Scraper	m
+I	1419	Seregios Scraper+	m
+I	1420	Seregios Dissenter	m
+I	1421	Seregios Lens	m
+I	1422	Hyper Seregios Scale	m
+I	1423	Hyper Seregios Scale X	m
+I	1424	Diablos Carapace	m
+I	1425	Diablos Cortex	m
+I	1426	Diablos Ridge+	m
+I	1427	Diablos Chine	m
+I	1428	Twisted Horn	m
+I	1429	Majestic Horn	m
+I	1430	Diablos Hardhorn	m
+I	1431	Diablos Fang	m
+I	1432	Diablos Tailcase	m
+I	1433	Diablos Tailcase+	m
+I	1434	Blos Medulla	m
+I	1435	Hyper Diablos Cortex	m
+I	1436	Bloodbath Cortex	m
+I	1437	Bloodbath Chine	m
+I	1438	Bloodbath Grimhorn	m
+I	1439	Gore Magala Scale	m
+I	1440	Gore Magala Scale+	m
+I	1441	Gore Magala Shard	m
+I	1442	Gore Magala Shell	m
+I	1443	Gore Magala Carapace	m
+I	1444	Gore Magala Cortex	m
+I	1445	Gore Magala Wing	m
+I	1446	Gore Magala Wing+	m
+I	1447	Gore Magala Eclipse	m
+I	1448	Antinomic Wing	m
+I	1449	Gore Magala Ripclaw	m
+I	1450	Gore Magala Ripclaw+	m
+I	1451	Gore Magala Shredder	m
+I	1452	Gore Magala Tail	m
+I	1453	Gore Magala Lash	m
+I	1454	Gore Magala Plate	m
+I	1455	Contrary Scale	m
+I	1456	Gore Magala Nyctgem	a
+I	1457	Gore Magala Mantle	m
+I	1458	Gore Magala Feeler	m
+I	1459	Gore Magala Feeler+	m
+I	1460	Gore Magala Sensor	m
+I	1461	Diametrical Horn	m
+I	1462	Defiled Scale	m
+I	1463	Chaos Scale	m
+I	1464	Hyper G.Magala Scale	m
+I	1465	Hyper G.Magala Scale X	m
+I	1466	S.Magala Scale	m
+I	1467	S.Magala Scale+	m
+I	1468	S.Magala Shard	m
+I	1469	S.Magala Shell	m
+I	1470	S.Magala Carapace	m
+I	1471	S.Magala Cortex	m
+I	1472	S.Magala Prismwing	m
+I	1473	S.Magala Prismwing+	m
+I	1474	S.Magala Lightwing	m
+I	1475	S.Magala Caress	m
+I	1476	S.Magala Caress+	m
+I	1477	S.Magala Purifier	m
+I	1478	S.Magala Tail	m
+I	1479	S.Magala Lash	m
+I	1480	S.Magala Plate	m
+I	1481	S.Magala Phosgem	a
+I	1482	S.Magala Mantle	m
+I	1483	S.Magala Horn	m
+I	1484	S.Magala Horn+	m
+I	1485	S.Magala Hardhorn	m
+I	1486	Pure Scale	m
+I	1487	Rajang Horn+	m
+I	1488	Rajang Hardhorn	m
+I	1489	Rajang Fang+	m
+I	1490	Rajang Hardfang	m
+I	1491	Rajang Blackfur	m
+I	1492	Rajang Wildpelt	m
+I	1493	Rajang Claw+	m
+I	1494	Rajang Hardclaw	m
+I	1495	Rajang Tail	m
+I	1496	Gold Rajang Pelt	m
+I	1497	Gold Rajang Pelt+	m
+I	1498	Rajang Ragehair	m
+I	1499	Rajang Apoplexy	m
+I	1500	Rajang Nerve	a
+I	1501	Rajang Heart	m
+I	1502	Ghoulish Gold Horn	m
+I	1503	Ghoulish Gold Gorer	m
+I	1504	Hyper Rajang Fur	m
+I	1505	Hyper Rajang Fur X	m
+I	1506	Deviljho Scale	m
+I	1507	Deviljho Shard	m
+I	1508	Deviljho Crook	m
+I	1509	Deviljho Hide	m
+I	1510	Deviljho Blackpiel	m
+I	1511	Bloodied Ebonhide	m
+I	1512	Deviljho Tallfang	m
+I	1513	Deviljho Hardfang	m
+I	1514	Vile Fang	m
+I	1515	Deviljho Talon	m
+I	1516	Deviljho Ripper	m
+I	1517	Deviljho Scalp	m
+I	1518	Deviljho Tail	m
+I	1519	Deviljho Flail	m
+I	1520	Deviljho Saliva	a
+I	1521	Black Blood	a
+I	1522	Spattered Hide	m
+I	1523	Deviljho Gem	a
+I	1524	Hyper Deviljho Scale	m
+I	1525	Hyper Deviljho Scale X	m
+I	1526	Kirin Thunderhorn	m
+I	1527	Kirin Hide	m
+I	1528	Kirin Hide+	m
+I	1529	Kirin Finehide	m
+I	1530	Kirin Mane	m
+I	1531	Platinum Mane	m
+I	1532	Kirin Thundertail	m
+I	1533	Kirin Thunderlash	m
+I	1534	Kirin Azure Horn	m
+I	1535	Kirin Azure Peak	m
+I	1536	Daora Shell	m
+I	1537	Daora Carapace	m
+I	1538	Daora Cortex	m
+I	1539	Daora Scale	m
+I	1540	Daora Dragon Scale+	m
+I	1541	Daora Shard	m
+I	1542	Daora Webbing	m
+I	1543	Daora Fellwing	m
+I	1544	Daora Horn	m
+I	1545	Daora Hardhorn	m
+I	1546	Daora Horn+	m
+I	1547	Daora Tail	m
+I	1548	Daora Lash	m
+I	1549	Daora Claw	m
+I	1550	Daora Claw+	m
+I	1551	Daora Hardclaw	m
+I	1552	Daora Gem	a
+I	1553	Lrg Elder Dragon Gem	a
+I	1554	Chameleos Hide	m
+I	1555	Chameleos Hide+	m
+I	1556	Chameleos Finehide	m
+I	1557	Chameleos Horn	m
+I	1558	Chameleos Spike	m
+I	1559	Chameleos Hardhorn	m
+I	1560	Chameleos Claw	m
+I	1561	Chameleos Claw+	m
+I	1562	Chameleos Hardclaw	m
+I	1563	Chameleos Webbing	m
+I	1564	Chameleos Fellwing	m
+I	1565	Chameleos Tail	m
+I	1566	Chameleos Lash	m
+I	1567	Chameleos Gem	a
+I	1568	Teostra Shell	m
+I	1569	Teostra Carapace	m
+I	1570	Teostra Cortex	m
+I	1571	Teostra Mane	m
+I	1572	Teostra Tail	m
+I	1573	Teostra Lash	m
+I	1574	Teostra Horn	m
+I	1575	Teostra Horn+	m
+I	1576	Teostra Hardhorn	m
+I	1577	Fire Dragon Scale	m
+I	1578	Fire Dragon Scale+	m
+I	1579	Flame Shard	m
+I	1580	Fire Dragon Claw	m
+I	1581	Teostra Claw+	m
+I	1582	Fire Dragon Hardclaw	m
+I	1583	Teostra Webbing	m
+I	1584	Teostra Powder	a
+I	1585	Teostra Gem	a
+I	1586	Wyvern Crystal	m
+I	1587	Great Wyvern Crystal	m
+I	1588	Akantor Scale+	m
+I	1589	Akantor Shard	m
+I	1590	Akantor Carapace	m
+I	1591	Akantor Cortex	m
+I	1592	Akantor Tail	m
+I	1593	Akantor Flail	m
+I	1594	Akantor Hardclaw	m
+I	1595	Akantor Shredtalon	m
+I	1596	Akantor Tallfang	m
+I	1597	Akantor Greatfang	m
+I	1598	Akantor Spike	m
+I	1599	Akantor Thickspike	m
+I	1600	Akantor Gem	a
+I	1601	Conquest Sphere	m
+I	1602	Ukanlos Carapace	m
+I	1603	Ukanlos Cortex	m
+I	1604	Ukanlos Underscale	m
+I	1605	Ukanlos Underscale+	m
+I	1606	Ukanlos Tail	m
+I	1607	Ukanlos Flail	m
+I	1608	Ukanlos Digger	m
+I	1609	Ukanlos Digger+	m
+I	1610	Ukanlos Shoveljaw	m
+I	1611	Ukanlos Shoveljaw+	m
+I	1612	Ukanlos Fin+	m
+I	1613	Ukanlos Strongfin	m
+I	1614	Ukanlos Gem	a
+I	1615	Ukanlos Stone	m
+I	1616	Alatreon Scute	m
+I	1617	Alatreon Pallium	m
+I	1618	Alatreon Plate	m
+I	1619	Alatreon Mantle	m
+I	1620	Alatreon Talon	m
+I	1621	Alatreon Riptalon	m
+I	1622	Alatreon Webbing	m
+I	1623	Alatreo Direwing	m
+I	1624	Alatreon Tail	m
+I	1625	Alatreo Diretail	m
+I	1626	Broken Skypiercer	m
+I	1627	Skypiercer	m
+I	1628	Skyswayer	m
+I	1629	Azure Dragongem	m
+I	1630	Azure Dragonsphire	m
+I	1631	Amatsu Carapace	m
+I	1632	Amatsu Cortex	m
+I	1633	Amatsu Webbing	m
+I	1634	Amatsu Membrane	m
+I	1635	Amatsu Horn	m
+I	1636	Amatsu Hardhorn	m
+I	1637	Amatsu Claw+	m
+I	1638	Amatsu Hardclaw	m
+I	1639	Amatsu Tail	m
+I	1640	Amatsu Stormtail	m
+I	1641	Amatsu Pleura	m
+I	1642	Amatsu Heavypleura	m
+I	1643	Storm Vesicle	a
+I	1644	Storm Vesicle Clump	a
+I	1645	Heavenly Dragongem	m
+I	1646	Heavenly Dragonsphire	m
+I	1647	Dragon Healing Crystal	-
+I	1648	Lao-Shan Shard	m
+I	1649	Lao-Shan Cortex	m
+I	1650	Lao-Shan Hardhorn	m
+I	1651	Lao-Shan Megaclaw	m
+I	1652	Lao-Shan Mantle	m
+I	1653	Fatalis Shard	m
+I	1654	Fatalis Cortex	m
+I	1655	Fatalis Hardhorn	m
+I	1656	Fatalis Evil Eye	m
+I	1657	Fatalis Fellwing	m
+I	1658	Crimson Fatalis Scale	m
+I	1659	Crimson Fatalis Shell	m
+I	1660	Crimson Fatalis Horn	m
+I	1661	Crimson Fatalis Wing	m
+I	1662	Fatalis Devileye+	m
+I	1663	Old Fatalis Shard	m
+I	1664	Old Fatalis Cortex	m
+I	1665	Old Fatalis Hardhorn	m
+I	1666	Old Fatalis Fellwing	m
+I	1667	Old Fatalis Souleye	m
+I	1668	Nakarkos Husk	m
+I	1669	Nakarkos Husk+	m
+I	1670	Heavy Nakarkos Husk	m
+I	1671	Nakarkos Shell	m
+I	1672	Nakarkos Shell+	m
+I	1673	Nakarkos Hardshell	m
+I	1674	Nakarkos Skull	m
+I	1675	Nakarkos Hardskull	m
+I	1676	Nakarkos Vertebra	m
+I	1677	Nakarkos Hardvertebra	m
+I	1678	Nakarkos Hide	m
+I	1679	Nakarkos Azurehide	m
+I	1680	Nakarkos Arm Brace	m
+I	1681	Scary Nakarkos ArmBrce	m
+I	1682	Nakarkos Fang	m
+I	1683	Nakarkos Cuttlebone	m
+I	1684	Lrg Nakarkos Cuttlebone	m
+I	1685	Nakarkos Soul Orb	a
+I	1686	Nakarkos SecretSoulOrb	m
+I	1687	Radiant Mucus	a
+I	1688	Radiant Mucus+	a
+I	1689	Viscous Radiant Mucus	a
+I	1690	Valstrax Scale+	m
+I	1691	Valstrax Shard	m
+I	1692	Valstrax Carapace	m
+I	1693	Valstrax Cortex	m
+I	1694	Valstrax Claw+	m
+I	1695	Valstrax Hardclaw	m
+I	1696	Valstrax Tail	m
+I	1697	Valstrax Helixtail	m
+I	1698	Valstrax Lancewing	m
+I	1699	Valstrax Lancewing+	m
+I	1700	Valstrax Spineshell	m
+I	1701	Valstrax Spineshell+	m
+I	1702	Red Dragon Mindstone	a
+I	1703	Ruby Dragon Mindstone	m
+I	1704	Burned Husk	m
+I	1705	Shimmering Dragonfluid	a
+I	1706	Golden Silk	a
+I	1707	Ahtal-Ka Gold Cocoon	m
+I	1708	Ahtal-Ka Purple Cocoon	m
+I	1709	Ahtal-Ka Foreblade	m
+I	1710	Iridescent Carapace	m
+I	1711	Ahtal-Ka Pheromone	a
+I	1712	Ahtal-Ka Fine Silk	m
+I	1713	Ahtal-Ka Alluring Gem	m
+I	1714	Royal Pyroxene	m
+I	1715	Map	-
+I	1716	First-aid Med	-
+I	1717	First-aid Med+	-
+I	1718	Ration	-
+I	1719	Portable Spit	-
+I	1720	Mini Whetstone	-
+I	1721	EZ Shock Trap	-
+I	1722	EZ Flash Bomb	-
+I	1723	EZ Sonic Bomb	-
+I	1724	EZ Max Potion	-
+I	1725	EZ Lifepowder	-
+I	1726	EZ Dust of Life	-
+I	1727	EZ Pitfall Trap	-
+I	1728	EZ Barrel Bomb L	-
+I	1729	EZ Hunter's Drink	-
+I	1730	Ballista Ammo	-
+I	1731	One-shot Binder	-
+I	1732	Anti-dragon Bomb	-
+I	1733	Dense Marcoal	-
+I	1734	Paw Pass Ticket	-
+I	1735	EZ Farcaster	-
+I	1736	Rusted Fragment	a
+I	1737	Ancient Fragment	a
+I	1738	Mythical Fragment	a
+I	1739	Sinister Cloth	a
+I	1740	Sinister Darkcloth	a
+I	1741	Sinister Gloomcloth	a
+I	1742	Extravagant Artifact	a
+I	1743	Opulent Artifact	a
+I	1744	Decadent Artifact	a
+I	1745	Broken Statue	a
+I	1746	Large Broken Statue	a
+I	1747	Broken Cat God Statue	a
+I	1748	Dark Piece	m
+I	1749	Dark Stone	a
+I	1750	Felyne Kettle	a
+I	1751	Yukumo Riceflour	a
+I	1752	Doll Parts	a
+I	1753	Weapon Codex	a
+I	1754	Bowgun Codex	a
+I	1755	Deluxe Barrel Timber	a
+I	1756	Ancient Talisman	m
+I	1757	Damaged Amber	a
+I	1758	Cloudy Fragment	m
+I	1759	Strange Mask	a
+I	1760	Sunmarge Crystal	a
+I	1761	Ocean Pyroxene	m
+I	1762	Fluffy White Ball	m
+I	1763	Fluffy Black Ball	m
+I	1764	Fusion Material - Head	m
+I	1765	Fusion Material - Chest	m
+I	1766	Fusion Material - Arms	m
+I	1767	Fusion Material - Waist	m
+I	1768	Fusion Material - Legs	m
+I	1769	F Fusion Material - Head	m
+I	1770	F Fusion Material - Chest	m
+I	1771	Voucher	a
+I	1772	Gourmet Voucher	a
+I	1773	Commendation	a
+I	1774	Commendation G	a
+I	1775	Commendation XX	a
+I	1776	Accolade	a
+I	1777	Accolade G	a
+I	1778	Accolade XX	a
+I	1779	Distinction	a
+I	1780	Privilege	a
+I	1781	Privilege G	a
+I	1782	Triumph	a
+I	1783	Pawprint Stamp	a
+I	1784	Pawprint Ticket	a
+I	1785	Bherna Ticket	a
+I	1786	Bherna Ticket G	a
+I	1787	Kokoto Ticket	a
+I	1788	Kokoto Ticket G	a
+I	1789	Pokke Ticket	a
+I	1790	Pokke Ticket G	a
+I	1791	Yukumo Ticket	a
+I	1792	Yukumo Ticket G	a
+I	1793	Wycademy Ticket	a
+I	1794	Wycademy Ticket G	a
+I	1795	Soaratorium Ticket	a
+I	1796	Pub Ticket	a
+I	1797	Palico Ticket	a
+I	1798	Palico Ticket G	a
+I	1799	Airship Ticket	a
+I	1800	Airship Ticket G	a
+I	1801	Bistro Ticket	a
+I	1802	Bistro Ticket G	a
+I	1803	Trade Ticket	a
+I	1804	Footbath Ticket	a
+I	1805	Bronze Guild Ticket	a
+I	1806	Gold Guild Ticket	a
+I	1807	Blackbelt Ticket	a
+I	1808	Expert Ticket	a
+I	1809	Expert Ticket G	a
+I	1810	Legend Ticket	a
+I	1811	Legend Ticket G	a
+I	1812	VE Ticket	a
+I	1813	VE Deluxe Ticket	a
+I	1814	VE Bronze Ticket	a
+I	1815	VE Silver Ticket	a
+I	1816	VE Golden Ticket	a
+I	1817	VE Cosmic Ticket	a
+I	1818	EX Rathalos Ticket	a
+I	1819	EX Rathalos Ticket S	a
+I	1820	EX Lavasioth Ticket	a
+I	1821	EX Tigrex Ticket	a
+I	1822	EX Tigrex Ticket S	a
+I	1823	EX Zinogre Ticket	a
+I	1824	EX Brachydios Ticket	a
+I	1825	EX Gore Magala Ticket	a
+I	1826	EX S.Magala Ticket	a
+I	1827	EX Daora Ticket	a
+I	1828	EX Chameleos Ticket	a
+I	1829	EX Teostra Ticket	a
+I	1830	EX G.Rathian Ticket	a
+I	1831	EX S.Rathalos Ticket	a
+I	1832	EX Congalala Ticket	a
+I	1833	EX Lao-Shan Lung Ticket	a
+I	1834	EX C.Fatalis Ticket	a
+I	1835	EX Old Fatalis Ticket	a
+I	1836	EX Lao-Shan Ticket S	a
+I	1837	Hyper Hunter I	a
+I	1838	Hyper Hunter II	a
+I	1839	Hyper Hunter III	a
+I	1840	Hyper Hunter IV	a
+I	1841	Hyper Hunter V	a
+I	1842	Hyper Hunter VI	a
+I	1843	Redhelm Hunter I	a
+I	1844	Redhelm Hunter II	a
+I	1845	Redhelm Hunter III	a
+I	1846	Redhelm Hunter IV	a
+I	1847	Redhelm Hunter V	a
+I	1848	Redhelm Hunter VI	a
+I	1849	Redhelm Hunter VII	a
+I	1850	Redhelm Hunter VIII	a
+I	1851	Redhelm Hunter IX	a
+I	1852	Redhelm Hunter X	a
+I	1853	Redhelm Hunter XI	a
+I	1854	Redhelm Hunter XII	a
+I	1855	Redhelm Hunter XIII	a
+I	1856	Redhelm Hunter XIV	a
+I	1857	Redhelm Hunter XV	a
+I	1858	Snowbaron Hunter I	a
+I	1859	Snowbaron Hunter II	a
+I	1860	Snowbaron Hunter III	a
+I	1861	Snowbaron Hunter IV	a
+I	1862	Snowbaron Hunter V	a
+I	1863	Snowbaron Hunter VI	a
+I	1864	Snowbaron Hunter VII	a
+I	1865	Snowbaron Hunter VIII	a
+I	1866	Snowbaron Hunter IX	a
+I	1867	Snowbaron Hunter X	a
+I	1868	Snowbaron Hunter XI	a
+I	1869	Snowbaron Hunter XII	a
+I	1870	Snowbaron Hunter XIII	a
+I	1871	Snowbaron Hunter XIV	a
+I	1872	Snowbaron Hunter XV	a
+I	1873	Stonefist Hunter I	a
+I	1874	Stonefist Hunter II	a
+I	1875	Stonefist Hunter III	a
+I	1876	Stonefist Hunter IV	a
+I	1877	Stonefist Hunter V	a
+I	1878	Stonefist Hunter VI	a
+I	1879	Stonefist Hunter VII	a
+I	1880	Stonefist Hunter VIII	a
+I	1881	Stonefist Hunter IX	a
+I	1882	Stonefist Hunter X	a
+I	1883	Stonefist Hunter XI	a
+I	1884	Stonefist Hunter XII	a
+I	1885	Stonefist Hunter XIII	a
+I	1886	Stonefist Hunter XIV	a
+I	1887	Stonefist Hunter XV	a
+I	1888	Dreadqueen Hunter I	a
+I	1889	Dreadqueen Hunter II	a
+I	1890	Dreadqueen Hunter III	a
+I	1891	Dreadqueen Hunter IV	a
+I	1892	Dreadqueen Hunter V	a
+I	1893	Dreadqueen Hunter VI	a
+I	1894	Dreadqueen Hunter VII	a
+I	1895	Dreadqueen Hunter VIII	a
+I	1896	Dreadqueen Hunter IX	a
+I	1897	Dreadqueen Hunter X	a
+I	1898	Dreadqueen Hunter XI	a
+I	1899	Dreadqueen Hunter XII	a
+I	1900	Dreadqueen Hunter XIII	a
+I	1901	Dreadqueen Hunter XIV	a
+I	1902	Dreadqueen Hunter XV	a
+I	1903	Drilltusk Hunter I	a
+I	1904	Drilltusk Hunter II	a
+I	1905	Drilltusk Hunter III	a
+I	1906	Drilltusk Hunter IV	a
+I	1907	Drilltusk Hunter V	a
+I	1908	Drilltusk Hunter VI	a
+I	1909	Drilltusk Hunter VII	a
+I	1910	Drilltusk Hunter VIII	a
+I	1911	Drilltusk Hunter IX	a
+I	1912	Drilltusk Hunter X	a
+I	1913	Drilltusk Hunter XI	a
+I	1914	Drilltusk Hunter XII	a
+I	1915	Drilltusk Hunter XIII	a
+I	1916	Drilltusk Hunter XIV	a
+I	1917	Drilltusk Hunter XV	a
+I	1918	Silverwind Hunter I	a
+I	1919	Silverwind Hunter II	a
+I	1920	Silverwind Hunter III	a
+I	1921	Silverwind Hunter IV	a
+I	1922	Silverwind Hunter V	a
+I	1923	Silverwind Hunter VI	a
+I	1924	Silverwind Hunter VII	a
+I	1925	Silverwind Hunter VIII	a
+I	1926	Silverwind Hunter IX	a
+I	1927	Silverwind Hunter X	a
+I	1928	Silverwind Hunter XI	a
+I	1929	Silverwind Hunter XII	a
+I	1930	Silverwind Hunter XIII	a
+I	1931	Silverwind Hunter XIV	a
+I	1932	Silverwind Hunter XV	a
+I	1933	Crystalbeard Hunter I	a
+I	1934	Crystalbeard Hunter II	a
+I	1935	Crystalbeard Hunter III	a
+I	1936	Crystalbeard Hunter IV	a
+I	1937	Crystalbeard Hunter V	a
+I	1938	Crystalbeard Hunter VI	a
+I	1939	Crystalbeard Hunter VII	a
+I	1940	Crystalbeard Hunter VIII	a
+I	1941	Crystalbeard Hunter IX	a
+I	1942	Crystalbeard Hunter X	a
+I	1943	Crystalbeard Hunter XI	a
+I	1944	Crystalbeard Hunter XII	a
+I	1945	Crystalbeard Hunter XIII	a
+I	1946	Crystalbeard Hunter XIV	a
+I	1947	Crystalbeard Hunter XV	a
+I	1948	Deadeye Hunter I	a
+I	1949	Deadeye Hunter II	a
+I	1950	Deadeye Hunter III	a
+I	1951	Deadeye Hunter IV	a
+I	1952	Deadeye Hunter V	a
+I	1953	Deadeye Hunter VI	a
+I	1954	Deadeye Hunter VII	a
+I	1955	Deadeye Hunter VIII	a
+I	1956	Deadeye Hunter IX	a
+I	1957	Deadeye Hunter X	a
+I	1958	Deadeye Hunter XI	a
+I	1959	Deadeye Hunter XII	a
+I	1960	Deadeye Hunter XIII	a
+I	1961	Deadeye Hunter XIV	a
+I	1962	Deadeye Hunter XV	a
+I	1963	Dreadking Hunter I	a
+I	1964	Dreadking Hunter II	a
+I	1965	Dreadking Hunter III	a
+I	1966	Dreadking Hunter IV	a
+I	1967	Dreadking Hunter V	a
+I	1968	Dreadking Hunter VI	a
+I	1969	Dreadking Hunter VII	a
+I	1970	Dreadking Hunter VIII	a
+I	1971	Dreadking Hunter IX	a
+I	1972	Dreadking Hunter X	a
+I	1973	Dreadking Hunter XI	a
+I	1974	Dreadking Hunter XII	a
+I	1975	Dreadking Hunter XIII	a
+I	1976	Dreadking Hunter XIV	a
+I	1977	Dreadking Hunter XV	a
+I	1978	Thunderlord Hunter I	a
+I	1979	Thunderlord Hunter II	a
+I	1980	Thunderlord Hunter III	a
+I	1981	Thunderlord Hunter IV	a
+I	1982	Thunderlord Hunter V	a
+I	1983	Thunderlord Hunter VI	a
+I	1984	Thunderlord Hunter VII	a
+I	1985	Thunderlord Hunter VIII	a
+I	1986	Thunderlord Hunter IX	a
+I	1987	Thunderlord Hunter X	a
+I	1988	Thunderlord Hunter XI	a
+I	1989	Thunderlord Hunter XII	a
+I	1990	Thunderlord Hunter XIII	a
+I	1991	Thunderlord Hunter XIV	a
+I	1992	Thunderlord Hunter XV	a
+I	1993	Grimclaw Hunter I	a
+I	1994	Grimclaw Hunter II	a
+I	1995	Grimclaw Hunter III	a
+I	1996	Grimclaw Hunter IV	a
+I	1997	Grimclaw Hunter V	a
+I	1998	Grimclaw Hunter VI	a
+I	1999	Grimclaw Hunter VII	a
+I	2000	Grimclaw Hunter VIII	a
+I	2001	Grimclaw Hunter IX	a
+I	2002	Grimclaw Hunter X	a
+I	2003	Grimclaw Hunter XI	a
+I	2004	Grimclaw Hunter XII	a
+I	2005	Grimclaw Hunter XIII	a
+I	2006	Grimclaw Hunter XIV	a
+I	2007	Grimclaw Hunter XV	a
+I	2008	Hellblade Hunter I	a
+I	2009	Hellblade Hunter II	a
+I	2010	Hellblade Hunter III	a
+I	2011	Hellblade Hunter IV	a
+I	2012	Hellblade Hunter V	a
+I	2013	Hellblade Hunter VI	a
+I	2014	Hellblade Hunter VII	a
+I	2015	Hellblade Hunter VIII	a
+I	2016	Hellblade Hunter IX	a
+I	2017	Hellblade Hunter X	a
+I	2018	Hellblade Hunter XI	a
+I	2019	Hellblade Hunter XII	a
+I	2020	Hellblade Hunter XIII	a
+I	2021	Hellblade Hunter XIV	a
+I	2022	Hellblade Hunter XV	a
+I	2023	Nightcloak Hunter I	a
+I	2024	Nightcloak Hunter II	a
+I	2025	Nightcloak Hunter III	a
+I	2026	Nightcloak Hunter IV	a
+I	2027	Nightcloak Hunter V	a
+I	2028	Rustrazor Hunter I	a
+I	2029	Rustrazor Hunter II	a
+I	2030	Rustrazor Hunter III	a
+I	2031	Rustrazor Hunter IV	a
+I	2032	Rustrazor Hunter V	a
+I	2033	Soulseer Hunter I	a
+I	2034	Soulseer Hunter II	a
+I	2035	Soulseer Hunter III	a
+I	2036	Soulseer Hunter IV	a
+I	2037	Soulseer Hunter V	a
+I	2038	Boltreaver Hunter I	a
+I	2039	Boltreaver Hunter II	a
+I	2040	Boltreaver Hunter III	a
+I	2041	Boltreaver Hunter IV	a
+I	2042	Boltreaver Hunter V	a
+I	2043	Elderfrost Hunter I	a
+I	2044	Elderfrost Hunter II	a
+I	2045	Elderfrost Hunter III	a
+I	2046	Elderfrost Hunter IV	a
+I	2047	Elderfrost Hunter V	a
+I	2048	Bloodbath Hunter I	a
+I	2049	Bloodbath Hunter II	a
+I	2050	Bloodbath Hunter III	a
+I	2051	Bloodbath Hunter IV	a
+I	2052	Bloodbath Hunter V	a
+I	2053	Royal Honey	-
+I	2054	Unique Mushroom	-
+I	2055	Choice Mushroom	-
+I	2056	Ripened Mushroom	-
+I	2057	Great Shroom	-
+I	2058	Abyssal Mushroom	-
+I	2059	Super Sprout	-
+I	2060	Tropical Berry	-
+I	2061	Mountain Herbs	-
+I	2062	Unique Fern	-
+I	2063	Choice Fern	-
+I	2064	Goldenfish	-
+I	2065	Silverfish	-
+I	2066	Brocadefish	-
+I	2067	King Brocadefish	-
+I	2068	Premium Sashimi	-
+I	2069	Royal Rhino	-
+I	2070	Divine Rhino	-
+I	2071	Silver Cricket	-
+I	2072	Gold Cricket	-
+I	2073	Immortal Moth	-
+I	2074	Large Immortal Moth	-
+I	2075	Auristone Piece	-
+I	2076	Auristone Chunk	-
+I	2077	Balmstone Piece	-
+I	2078	Balmstone Chunk	-
+I	2079	Dragon Amber Piece	-
+I	2080	Dragon Amber Chunk	-
+I	2081	Crystal Bone	-
+I	2082	Bloodstone	-
+I	2083	Deep Bloodstone	-
+I	2084	Coal	-
+I	2085	Volatile Coal	-
+I	2086	Fossilized Bone	-
+I	2087	Decayed Scale	-
+I	2088	White Liver	-
+I	2089	Slagtoth Oil	-
+I	2090	Secret Stash	-
+I	2091	Round Acorn	-
+I	2092	Fine Stomach	-
+I	2093	Luminous Stomach	-
+I	2094	Monster Guts	-
+I	2095	Piscine Liver	-
+I	2096	Popo Tongue	-
+I	2097	Apceros Liver	-
+I	2098	Ancient Berry	-
+I	2099	Water Lily Root	-
+I	2100	Water Lily Tuber	-
+I	2101	Moofah Fur	-
+I	2102	Beautiful Shell	-
+I	2103	Comet Rock	-
+I	2104	Tall Mushroom	-
+I	2105	Gargwa Egg	-
+I	2106	Gold Gargwa Egg	-
+I	2107	Wyvern Egg	-
+I	2108	Sootstone Ore	-
+I	2109	Quartz Ore	-
+I	2110	Powderstone	-
+I	2111	Carnivore Egg	-
+I	2112	Meteor Chunk	-
+I	2113	Eternal Fossil	-
+I	2114	Herbivore Egg	-
+I	2115	Cannon Ammo	-
+I	2116	Guild Flag	-
+I	2117	Gargwa Guano	-
+I	2118	Territorial Dung	-
+I	2119	Territorial Dung+	-
+I	2120	Drone Substance	-
+I	2121	Queen Substance	-
+I	2122	Toad Tear	-
+I	2123	Large Toad Tear	-
+I	2124	Carapaceon Brains	-
+I	2125	Carapaceon Brains+	-
+I	2126	Crab Pearl	-
+I	2127	Crab Pearl+	-
+I	2128	Wyvern Tear	-
+I	2129	Large Wyvern Tear	-
+I	2130	Beast Tear	-
+I	2131	Large Beast Tear	-
+I	2132	Dragon Treasure	-
+I	2133	Old Dragon Treasure	-
+I	2134	Frenzy Shard	-
+I	2135	Frenzy Crystal	-
+I	2136	Vile Frenzy Crystal	-
+I	2137	Khezu Whelp	-
+I	2138	Khezu Coin	a
+I	2139	Najarala Coin	a
+I	2140	Rathalos Coin	a
+I	2141	Kecha Coin	a
+I	2142	Plesioth Coin	a
+I	2143	Brachydios Coin	a
+I	2144	Gypceros Coin	a
+I	2145	Drome Coin	a
+I	2146	Garuga Coin	a
+I	2147	Uragaan Coin	a
+I	2148	Seregios Coin	a
+I	2149	Tetsucabra Coin	a
+I	2150	Congalala Coin	a
+I	2151	Horns Coin	a
+I	2152	Humble Scrap	m
+I	2153	Humble Scrap+	m
+I	2154	Heavy Humble Scrap	m
+I	2155	Handsome Scrap	m
+I	2156	Handsome Scrap+	m
+I	2157	Heavy Handsome Scrap	m
+I	2158	Ore Scrap	m
+I	2159	Ore Scrap+	m
+I	2160	Heavy Ore Scrap	m
+I	2161	Insect Scrap	m
+I	2162	Insect Scrap+	m
+I	2163	Heavy Insect Scrap	m
+I	2164	Bone Scrap	m
+I	2165	Bone Scrap+	m
+I	2166	Heavy Bone Scrap	m
+I	2167	Wood Scrap	m
+I	2168	Wood Scrap+	m
+I	2169	Heavy Wood Scrap	m
+I	2170	Fur Scrap	m
+I	2171	Fur Scrap+	m
+I	2172	Heavy Fur Scrap	m
+I	2173	Rhenoplos Scrap	m
+I	2174	Rhenoplos Scrap+	m
+I	2175	Heavy Rhenoplos Scrap	m
+I	2176	Slagtoth Scrap+	m
+I	2177	Bnahabra Scrap	m
+I	2178	Bnahabra Scrap+	m
+I	2179	Heavy Bnahabra Scrap	m
+I	2180	Great Jaggi Scrap	m
+I	2181	Great Jaggi Scrap+	m
+I	2182	Hvy Great Jaggi Scrap	m
+I	2183	Maccao Scrap	m
+I	2184	Maccao Scrap+	m
+I	2185	Heavy Maccao Scrap	m
+I	2186	Velociprey Scrap	m
+I	2187	Velociprey Scrap+	m
+I	2188	Heavy Velociprey Scrap	m
+I	2189	Giaprey Scrap+	m
+I	2190	Heavy Giaprey Scrap	m
+I	2191	Genprey Scrap	m
+I	2192	Genprey Scrap+	m
+I	2193	Heavy Genprey Scrap	m
+I	2194	Ioprey Scrap	m
+I	2195	Ioprey Scrap+	m
+I	2196	Heavy Ioprey Scrap	m
+I	2197	Arzuros Scrap	m
+I	2198	Arzuros Scrap+	m
+I	2199	Heavy Arzuros Scrap	m
+I	2200	Redhelm Scrap	m
+I	2201	Prime Redhelm Scrap	m
+I	2202	Elite Redhelm Scrap	m
+I	2203	Perfect Redhelm Scrap	m
+I	2204	Lagombi Scrap	m
+I	2205	Lagombi Scrap+	m
+I	2206	Heavy Lagombi Scrap	m
+I	2207	Snowbaron Scrap	m
+I	2208	Prime Snowbaron Scrap	m
+I	2209	Elite Snowbaron Scrap	m
+I	2210	Perfect Snowbaron Scrap	m
+I	2211	Volvidon Scrap	m
+I	2212	Volvidon Scrap+	m
+I	2213	Heavy Volvidon Scrap	m
+I	2214	Yian Kut-Ku Scrap	m
+I	2215	Yian Kut-Ku Scrap+	m
+I	2216	Heavy Yian Kut-Ku Scrap	m
+I	2217	Hyper Kut-Ku Scrap	m
+I	2218	Hyper Kut-Ku Scrap X	m
+I	2219	Gypceros Scrap	m
+I	2220	Gypceros Scrap+	m
+I	2221	Heavy Gypceros Scrap	m
+I	2222	Hyper Gypceros Scrap	m
+I	2223	Hyper Gypceros Scrap X	m
+I	2224	Malfestio Scrap	m
+I	2225	Malfestio Scrap+	m
+I	2226	Heavy Malfestio Scrap	m
+I	2227	Hyper Malfestio Scrap	m
+I	2228	Hyper Malfestio Scrap X	m
+I	2229	Elite Nightcloak Scrap	m
+I	2230	Perf. Nightcloak Scrap	m
+I	2231	Yian Garuga Scrap	m
+I	2232	Yian Garuga Scrap+	m
+I	2233	Hvy Yian Garuga Scrap	m
+I	2234	Hyper Garuga Scrap	m
+I	2235	Hyper Garuga Scrap X	m
+I	2236	Deadeye Scrap	m
+I	2237	Prime Deadeye Scrap	m
+I	2238	Elite Deadeye Scrap	m
+I	2239	Perfect Deadeye Scrap	m
+I	2240	Bulldrome Scrap	m
+I	2241	Bulldrome Scrap+	m
+I	2242	Heavy Bulldrome Scrap	m
+I	2243	Congalala Scrap+	m
+I	2244	Heavy Congalala Scrap	m
+I	2245	Hyper Congalala Scrap	m
+I	2246	Blangonga Scrap	m
+I	2247	Blangonga Scrap+	m
+I	2248	Heavy Blangonga Scrap	m
+I	2249	Hyper Blangonga Scrap	m
+I	2250	Hypr Blangonga Scrap X	m
+I	2251	Kecha Wacha Scrap+	m
+I	2252	Hvy Kecha Wacha Scrap	m
+I	2253	Hyper Kecha Scrap	m
+I	2254	Hyper Kecha Scrap X	m
+I	2255	Cephalos Scrap	m
+I	2256	Cephalos Scrap+	m
+I	2257	Heavy Cephalos Scrap	m
+I	2258	Plesioth Scrap+	m
+I	2259	Heavy Plesioth Scrap	m
+I	2260	Hyper Plesioth Scrap	m
+I	2261	Hyper Plesioth Scrap X	m
+I	2262	Lavasioth Scrap+	m
+I	2263	Heavy Lavasioth Scrap	m
+I	2264	Hyper Lavasioth Scrap	m
+I	2265	Hyper Lavasioth Scrap X	m
+I	2266	Royal Ludroth Scrap	m
+I	2267	Royal Ludroth Scrap+	m
+I	2268	Heavy R.Ludroth Scrap	m
+I	2269	Hyper R.Ludroth Scrap	m
+I	2270	Hyper R.Ludroth Scrap X	m
+I	2271	Nibelsnarf Scrap	m
+I	2272	Nibelsnarf Scrap+	m
+I	2273	Heavy Nibelsnarf Scrap	m
+I	2274	Hyper Nibelsnarf Scrap	m
+I	2275	Hypr Nibelsnarf Scrap X	m
+I	2276	Lagiacrus Scrap	m
+I	2277	Lagiacrus Scrap+	m
+I	2278	Heavy Lagiacrus Scrap	m
+I	2279	Hyper Lagiacrus Scrap	m
+I	2280	Hyper Lagiacrus Scrap X	m
+I	2281	Agnaktor Scrap+	m
+I	2282	Heavy Agnaktor Scrap	m
+I	2283	Hyper Agnaktor Scrap	m
+I	2284	Hyper Agnaktor Scrap X	m
+I	2285	Tetsucabra Scrap	m
+I	2286	Tetsucabra Scrap+	m
+I	2287	Heavy Tetsucabra Scrap	m
+I	2288	Hyper Tetsu. Scrap	m
+I	2289	Hyper Tetsu. Scrap X	m
+I	2290	Drilltusk Scrap	m
+I	2291	Prime Drilltusk Scrap	m
+I	2292	Elite Drilltusk Scrap	m
+I	2293	Perfect Drilltusk Scrap	m
+I	2294	Zamtrios Scrap+	m
+I	2295	Heavy Zamtrios Scrap	m
+I	2296	Hyper Zamtrios Scrap	m
+I	2297	Hyper Zamtrios Scrap X	m
+I	2298	Najarala Scrap	m
+I	2299	Najarala Scrap+	m
+I	2300	Heavy Najarala Scrap	m
+I	2301	Hyper Najarala Scrap	m
+I	2302	Hyper Najarala Scrap X	m
+I	2303	Hermitaur Scrap	m
+I	2304	Hermitaur Scrap+	m
+I	2305	Heavy Hermitaur Scrap	m
+I	2306	Hyper Hermitaur Scrap	m
+I	2307	Hypr Hermitaur Scrap X	m
+I	2308	Stonefist Scrap	m
+I	2309	Prime Stonefist Scrap	m
+I	2310	Elite Stonefist Scrap	m
+I	2311	Perfect Stonefist Scrap	m
+I	2312	Shogun Scrap	m
+I	2313	Shogun Scrap+	m
+I	2314	Heavy Shogun Scrap	m
+I	2315	Hyper Shogun Scrap	m
+I	2316	Hyper Shogun Scrap X	m
+I	2317	Elite Rustrazor Scrap	m
+I	2318	Perfect Rustrazor Scrap	m
+I	2319	Nerscylla Scrap+	m
+I	2320	Heavy Nerscylla Scrap	m
+I	2321	Hyper Nerscylla Scrap X	m
+I	2322	Seltas Queen Scrap+	m
+I	2323	Heavy S.Queen Scrap	m
+I	2324	Hyper S.Queen Scrap	m
+I	2325	Hyper S.Queen Scrap X	m
+I	2326	Barroth Scrap+	m
+I	2327	Heavy Barroth Scrap	m
+I	2328	Hyper Barroth Scrap X	m
+I	2329	Uragaan Scrap	m
+I	2330	Uragaan Scrap+	m
+I	2331	Heavy Uragaan Scrap	m
+I	2332	Hyper Uragaan Scrap	m
+I	2333	Hyper Uragaan Scrap X	m
+I	2334	Crystalbeard Scrap	m
+I	2335	Prime C.beard Scrap	m
+I	2336	Elite C.beard Scrap	m
+I	2337	Perfect C.beard Scrap	m
+I	2338	Brach Scrap	m
+I	2339	Brach Scrap+	m
+I	2340	Heavy Brach Scrap	m
+I	2341	Hyper Brach Scrap	m
+I	2342	Hyper Brach Scrap X	m
+I	2343	Duramboros Scrap+	m
+I	2344	Heavy Duram Scrap	m
+I	2345	Hyper Duram Scrap	m
+I	2346	Hyper Duram Scrap X	m
+I	2347	Khezu Scrap	m
+I	2348	Khezu Scrap+	m
+I	2349	Heavy Khezu Scrap	m
+I	2350	Hyper Khezu Scrap	m
+I	2351	Hyper Khezu Scrap X	m
+I	2352	Nargacuga Scrap	m
+I	2353	Nargacuga Scrap+	m
+I	2354	Heavy Nargacuga Scrap	m
+I	2355	Hyper Nargacuga Scrap	m
+I	2356	Hyper Narga Scrap X	m
+I	2357	Silverwind Scrap	m
+I	2358	Prime Silverwind Scrap	m
+I	2359	Elite Silverwind Scrap	m
+I	2360	Perfect Silverwind Scrap	m
+I	2361	Barioth Scrap+	m
+I	2362	Heavy Barioth Scrap	m
+I	2363	Hyper Barioth Scrap X	m
+I	2364	Basarios Scrap+	m
+I	2365	Heavy Basarios Scrap	m
+I	2366	Hyper Basarios Scrap X	m
+I	2367	Gravios Scrap+	m
+I	2368	Heavy Gravios Scrap	m
+I	2369	Hyper Gravios Scrap X	m
+I	2370	Rathian Scrap	m
+I	2371	Rathian Scrap+	m
+I	2372	Heavy Rathian Scrap	m
+I	2373	Hyper Rathian Scrap	m
+I	2374	Hyper Rathian Scrap X	m
+I	2375	Dreadqueen Scrap	m
+I	2376	Prime Dreadqueen Scrap	m
+I	2377	Elite Dreadqueen Scrap	m
+I	2378	Perfect Drdqueen Scrap	m
+I	2379	Rathalos Scrap	m
+I	2380	Rathalos Scrap+	m
+I	2381	Heavy Rathalos Scrap	m
+I	2382	Hyper Rathalos Scrap	m
+I	2383	Hyper Rathalos Scrap X	m
+I	2384	Dreadking Scrap	m
+I	2385	Prime Dreadking Scrap	m
+I	2386	Elite Dreadking Scrap	m
+I	2387	Perfect Dreadking Scrap	m
+I	2388	Zinogre Scrap	m
+I	2389	Zinogre Scrap+	m
+I	2390	Heavy Zinogre Scrap	m
+I	2391	Hyper Zinogre Scrap	m
+I	2392	Hyper Zinogre Scrap X	m
+I	2393	Thunderlord Scrap	m
+I	2394	Prime Thunderlord Scrap	m
+I	2395	Elite Thunderlord Scrap	m
+I	2396	Perf. Thunderlord Scrap	m
+I	2397	Astalos Scrap	m
+I	2398	Astalos Scrap+	m
+I	2399	Heavy Astalos Scrap	m
+I	2400	Hyper Astalos Scrap	m
+I	2401	Hyper Astalos Scrap X	m
+I	2402	Elite Boltreaver Scrap	m
+I	2403	Perfect Boltreaver Scrap	m
+I	2404	Gammoth Scrap	m
+I	2405	Gammoth Scrap+	m
+I	2406	Heavy Gammoth Scrap	m
+I	2407	Hyper Gammoth Scrap	m
+I	2408	Hypr Gammoth Scrap X	m
+I	2409	Elite Elderfrost Scrap	m
+I	2410	Perfect Elderfrost Scrap	m
+I	2411	Mizutsune Scrap	m
+I	2412	Mizutsune Scrap+	m
+I	2413	Heavy Mizutsune Scrap	m
+I	2414	Hyper Mizutsune Scrap	m
+I	2415	Hyper Mizutsune Scrap X	m
+I	2416	Elite Soulseer Scrap	m
+I	2417	Perfect Soulseer Scrap	m
+I	2418	Glavenus Scrap	m
+I	2419	Glavenus Scrap+	m
+I	2420	Heavy Glavenus Scrap	m
+I	2421	Hyper Glavenus Scrap	m
+I	2422	Hyper Glavenus Scrap X	m
+I	2423	Hellblade Scrap	m
+I	2424	Prime Hellblade Scrap	m
+I	2425	Elite Hellblade Scrap	m
+I	2426	Perfect Hellblade Scrap	m
+I	2427	Tigrex Scrap	m
+I	2428	Tigrex Scrap+	m
+I	2429	Heavy Tigrex Scrap	m
+I	2430	Hyper Tigrex Scrap	m
+I	2431	Hyper Tigrex Scrap X	m
+I	2432	Grimclaw Scrap	m
+I	2433	Prime Grimclaw Scrap	m
+I	2434	Elite Grimclaw Scrap	m
+I	2435	Perfect Grimclaw Scrap	m
+I	2436	Seregios Scrap	m
+I	2437	Seregios Scrap+	m
+I	2438	Heavy Seregios Scrap	m
+I	2439	Hyper Seregios Scrap	m
+I	2440	Hyper Seregios Scrap X	m
+I	2441	Diablos Scrap+	m
+I	2442	Heavy Diablos Scrap	m
+I	2443	Hyper Diablos Scrap X	m
+I	2444	Elite Bloodbath Scrap	m
+I	2445	Perfect Bloodbath Scrap	m
+I	2446	Gore Magala Scrap	m
+I	2447	Gore Magala Scrap+	m
+I	2448	Heavy G.Magala Scrap	m
+I	2449	Hyper G.Magala Scrap	m
+I	2450	Hyper G.Magala Scrap X	m
+I	2451	Heavy Chaotic Scrap	m
+I	2452	Shagaru Magala Scrap	m
+I	2453	S.Magala Scrap+	m
+I	2454	Heavy S.Magala Scrap	m
+I	2455	Rajang Scrap+	m
+I	2456	Heavy Rajang Scrap	m
+I	2457	Hyper Rajang Scrap	m
+I	2458	Hyper Rajang Scrap X	m
+I	2459	Deviljho Scrap+	m
+I	2460	Heavy Deviljho Scrap	m
+I	2461	Hyper Deviljho Scrap	m
+I	2462	Hyper Deviljho Scrap X	m
+I	2463	Kirin Scrap	m
+I	2464	Kirin Scrap+	m
+I	2465	Heavy Kirin Scrap	m
+I	2466	Kushala Daora Scrap	m
+I	2467	Kushala Daora Scrap+	m
+I	2468	Heavy K.Daora Scrap	m
+I	2469	Chameleos Scrap	m
+I	2470	Chameleos Scrap+	m
+I	2471	Heavy Chameleos Scrap	m
+I	2472	Teostra Scrap	m
+I	2473	Teostra Scrap+	m
+I	2474	Heavy Teostra Scrap	m
+I	2475	Akantor Scrap+	m
+I	2476	Heavy Akantor Scrap	m
+I	2477	Ukanlos Scrap+	m
+I	2478	Heavy Ukanlos Scrap	m
+I	2479	Alatreon Scrap+	m
+I	2480	Heavy Alatreon Scrap	m
+I	2481	Amatsu Scrap+	m
+I	2482	Heavy Amatsu Scrap	m
+I	2483	Heavy Lao Shan Scrap	m
+I	2484	Heavy Fatalis Scrap	m
+I	2485	Heavy C.Fatalis Scrap	m
+I	2486	Heavy O.Fatalis Scrap	m
+I	2487	Husk Scrap	m
+I	2488	Husk Scrap+	m
+I	2489	Heavy Husk Scrap	m
+I	2490	Nakarkos Scrap+	m
+I	2491	Heavy Narkakos Scrap	m
+I	2492	Valstrax Scrap+	m
+I	2493	Heavy Valstrax Scrap	m
+I	2494	Heavy Ahtal-Ka Scrap	m
+I	2495	Hyper Scrap	m
+I	2496	Hyper Scrap+	m
+I	2497	Hyper Scrap X	m
+I	2498	Hyper Scrap XX	m
+I	2499	Irregular Scrap	m
+I	2500	Prime Irregular Scrap	m
+I	2501	Elite Irregular Scrap	m
+I	2502	Rathian Item	-
+I	2503	Gold Rathian Item	-
+I	2504	Dreadqueen Item	-
+I	2505	Rathalos Item	-
+I	2506	Silver Rathalos Item	-
+I	2507	Dreadking Item	-
+I	2508	Khezu Item	-
+I	2509	Yian Kut-Ku Item	-
+I	2510	Gypceros Item	-
+I	2511	Plesioth Item	-
+I	2512	Kirin Item	-
+I	2513	Velocidrome Item	-
+I	2514	Gendrome Item	-
+I	2515	Iodrome Item	-
+I	2516	Cephadrome Item	-
+I	2517	Yian Garuga Item	-
+I	2518	Deadeye Item	-
+I	2519	Daimyo Hermitaur Item	-
+I	2520	Stonefist Item	-
+I	2521	Shogun Ceanataur Item	-
+I	2522	Blangonga Item	-
+I	2523	Rajang Item	-
+I	2524	Furious Rajang Item	-
+I	2525	Kushala Daora Item	-
+I	2526	Chameleos Item	-
+I	2527	Teostra Item	-
+I	2528	Bulldrome Item	-
+I	2529	Tigrex Item	-
+I	2530	Grimclaw Item	-
+I	2531	Akantor Item	-
+I	2532	Lavasioth Item	-
+I	2533	Nargacuga Item	-
+I	2534	Silverwind Item	-
+I	2535	Ukanlos Item	-
+I	2536	Deviljho Item	-
+I	2537	Savage Deviljho Item	-
+I	2538	Uragaan Item	-
+I	2539	Crystalbeard Item	-
+I	2540	Lagiacrus Item	-
+I	2541	Royal Ludroth Item	-
+I	2542	Agnaktor Item	-
+I	2543	Alatreon Item	-
+I	2544	Duramboros Item	-
+I	2545	Nibelsnarf Item	-
+I	2546	Zinogre Item	-
+I	2547	Thunderlord Item	-
+I	2548	Amatsu Item	-
+I	2549	Arzuros Item	-
+I	2550	Redhelm Item	-
+I	2551	Lagombi Item	-
+I	2552	Snowbaron Item	-
+I	2553	Volvidon Item	-
+I	2554	Brachydios Item	-
+I	2555	Kecha Wacha Item	-
+I	2556	Tetsucabra Item	-
+I	2557	Drilltusk Item	-
+I	2558	Zamtrios Item	-
+I	2559	Najarala Item	-
+I	2560	Seltas Queen Item	-
+I	2561	Gore Magala Item	-
+I	2562	Shagaru Magala Item	-
+I	2563	Seltas Item	-
+I	2564	Seregios Item	-
+I	2565	Malfestio Item	-
+I	2566	Glavenus Item	-
+I	2567	Hellblade Item	-
+I	2568	Astalos Item	-
+I	2569	Mizutsune Item	-
+I	2570	Gammoth Item	-
+I	2571	Nakarkos Item	-
+I	2572	Great Maccao Item	-
+I	2573	Aptonoth Item	-
+I	2574	Apceros Item	-
+I	2575	Kelbi Item	-
+I	2576	Mosswine Item	-
+I	2577	Hornetaur Item	-
+I	2578	Vespoid Item	-
+I	2579	Velociprey Item	-
+I	2580	Genprey Item	-
+I	2581	Ioprey Item	-
+I	2582	Cephalos Item	-
+I	2583	Bullfango Item	-
+I	2584	Popo Item	-
+I	2585	Giaprey Item	-
+I	2586	Anteka Item	-
+I	2587	Remobra Item	-
+I	2588	Hermitaur Item	-
+I	2589	Ceanataur Item	-
+I	2590	Blango Item	-
+I	2591	Rhenoplos Item	-
+I	2592	Bnahabra Item	-
+I	2593	Altaroth Item	-
+I	2594	Jaggi Item	-
+I	2595	Jaggia Item	-
+I	2596	Ludroth Item	-
+I	2597	Uroktor Item	-
+I	2598	Slagtoth Item	-
+I	2599	Gargwa Item	-
+I	2600	Zamite Item	-
+I	2601	Konchu Item	-
+I	2602	Maccao Item	-
+I	2603	Larinoth Item	-
+I	2604	Moofah Item	-
+I	2605	Basarios Item	-
+I	2606	Gravios Item	-
+I	2607	Diablos Item	-
+I	2608	Bloodbath Item	-
+I	2609	Lao-Shan Lung Item	-
+I	2610	Fatalis Item	-
+I	2611	Crimson Fatalis Item	-
+I	2612	Old Fatalis Item	-
+I	2613	Rustrazor Item	-
+I	2614	Congalala Item	-
+I	2615	Giadrome Item	-
+I	2616	Barioth Item	-
+I	2617	Barroth Item	-
+I	2618	Nerscylla Item	-
+I	2619	Chaotic G.Magala Item	-
+I	2620	Raging Brachydios Item	-
+I	2621	Nightcloak Item	-
+I	2622	Boltreaver Item	-
+I	2623	Soulseer Item	-
+I	2624	Elderfrost Item	-
+I	2625	Valstrax Item	-
+I	2626	Ruin Item	-
+I	2627	Empress Item	-
+I	2628	Conga Item	-
+I	2629	Great Thunderbug Item	-
+I	2630	Lagniapple	a
+I	2631	Big Lagniapple	a
+I	2632	Huge Lagniapple	a
+I	2633	Training Guide	a
+I	2634	Training Codex	a
+I	2635	Training Compendium	a
+I	2636	Felyne Codex	a
+I	2637	Timeworn Ballista Shot	-
+I	2638	Antidote Jwl 1	a
+I	2639	Antidote Jwl 2	a
+I	2640	Paralysis Jwl 1	a
+I	2641	Paralysis Jwl 2	a
+I	2642	Pep Jwl 1	a
+I	2643	Pep Jwl 2	a
+I	2644	Steadfast Jwl 1	a
+I	2645	Standfast Jwl 1	a
+I	2646	Earplug Jwl 1	a
+I	2647	Earplug Jwl 3	a
+I	2648	Wind Res Jwl 1	a
+I	2649	Wind Res Jwl 2	a
+I	2650	Footing Jwl 1	a
+I	2651	Tectonic Jwl 1	a
+I	2652	Bind Jwl 1	a
+I	2653	Shackle Jwl 1	a
+I	2654	Heat Res Jwl 1	a
+I	2655	Cold Res Jwl 1	a
+I	2656	Polar Jwl 1	a
+I	2657	Polar Jwl 3	a
+I	2658	Solar Jwl 1	a
+I	2659	Solar Jwl 3	a
+I	2660	Safe Jwl 1	a
+I	2661	Def Lock Jwl 1	a
+I	2662	Sane Jwl 1	a
+I	2663	Sane Jwl 3	a
+I	2664	Biology Jwl 1	a
+I	2665	Microbio Jwl 1	a
+I	2666	Staunch Jwl 1	a
+I	2667	Attack Jwl 1	a
+I	2668	Attack Jwl 2	a
+I	2669	Attack Jwl 3	a
+I	2670	Defense Jwl 1	a
+I	2671	Defense Jwl 2	a
+I	2672	Vitality Jwl 1	a
+I	2673	Fire Res Jwl 1	a
+I	2674	Nul-Fire Jwl 1	a
+I	2675	Water Res Jwl 1	a
+I	2676	Nul-Water Jwl 1	a
+I	2677	ThunderRes Jwl 1	a
+I	2678	Nul-Thundr Jwl 1	a
+I	2679	Ice Res Jwl 1	a
+I	2680	Nul-Ice Jwl 1	a
+I	2681	Dragon Res Jwl 1	a
+I	2682	Nul-Dragon Jwl 1	a
+I	2683	Resistor Jwl 1	a
+I	2684	Resistor Jwl 3	a
+I	2685	Blaze Jwl 1	a
+I	2686	Blaze Jwl 2	a
+I	2687	Stream Jwl 1	a
+I	2688	Stream Jwl 2	a
+I	2689	Bolt Jwl 1	a
+I	2690	Bolt Jwl 2	a
+I	2691	Frost Jwl 1	a
+I	2692	Frost Jwl 2	a
+I	2693	Dragon Jwl 1	a
+I	2694	Dragon Jwl 2	a
+I	2695	Element Jwl 1	a
+I	2696	Element Jwl 3	a
+I	2697	Disabler Jwl 1	a
+I	2698	Disabler Jwl 2	a
+I	2699	Grinder Jwl 1	a
+I	2700	Handicraft Jwl 1	a
+I	2701	Handicraft Jwl 3	a
+I	2702	Razor Jwl 1	a
+I	2703	Razor Jwl 3	a
+I	2704	Fencer Jwl 1	a
+I	2705	Fencer Jwl 3	a
+I	2706	Sharp Jwl 1	a
+I	2707	Sharp Jwl 3	a
+I	2708	Blunt Jwl 1	a
+I	2709	Blunt Jwl 2	a
+I	2710	Draw Jwl 1	a
+I	2711	Draw Jwl 2	a
+I	2712	Gambit Jwl 1	a
+I	2713	Gambit Jwl 3	a
+I	2714	Sheath Jwl 1	a
+I	2715	Sheath Jwl 2	a
+I	2716	Razor Sheath Jwl 1	a
+I	2717	Dummy Jwl 1	-
+I	2718	Dummy Jwl 2	-
+I	2719	Bladescale Jwl 1	a
+I	2720	Dummy Jwl 3	-
+I	2721	Bladescale Jwl 3	a
+I	2722	Quickload Jwl 1	a
+I	2723	Quickload Jwl 2	a
+I	2724	Absorber Jwl 1	a
+I	2725	Absorber Jwl 3	a
+I	2726	Sniper Jwl 1	a
+I	2727	Forceshot Jwl 1	a
+I	2728	Forceshot Jwl 3	a
+I	2729	Pierce Jwl 1	a
+I	2730	Pierce Jwl 3	a
+I	2731	Pellet Jwl 1	a
+I	2732	Pellet Jwl 3	a
+I	2733	Heavyshot Jwl 1	a
+I	2734	Heavyshot Jwl 3	a
+I	2735	ShotPlus Jwl 1	a
+I	2736	ShotPlus Jwl 2	a
+I	2737	PiercePlus Jwl 1	a
+I	2738	PelletPlus Jwl 1	a
+I	2739	CragPlus Jwl 1	a
+I	2740	ClustPlus Jwl 1	a
+I	2741	ClustPlus Jwl 3	a
+I	2742	Poisoncoat Jwl 1	a
+I	2743	Paracoat Jwl 1	a
+I	2744	Paracoat Jwl 2	a
+I	2745	Sleep Jwl 1	a
+I	2746	Powercoat Jwl 1	a
+I	2747	Powercoat Jwl 2	a
+I	2748	Elemcoat Jwl 1	a
+I	2749	Elemcoat Jwl 2	a
+I	2750	Rangecoat Jwl 1	a
+I	2751	Draincoat Jwl 1	a
+I	2752	Blastcoat Jwl 1	a
+I	2753	Salvo Jwl 1	a
+I	2754	Salvo Jwl 3	a
+I	2755	Precise Jwl 1	a
+I	2756	Precise Jwl 2	a
+I	2757	Capacity Jwl 1	a
+I	2758	Capacity Jwl 3	a
+I	2759	Irregular Jwl 1	a
+I	2760	Thrift Jwl 1	a
+I	2761	Thrift Jwl 2	a
+I	2762	Expert Jwl 1	a
+I	2763	Expert Jwl 2	a
+I	2764	Expert Jwl 3	a
+I	2765	Tenderizer Jwl 1	a
+I	2766	Tenderizer Jwl 3	a
+I	2767	Chain Jwl 1	a
+I	2768	Chain Jwl 3	a
+I	2769	Crit Status Jwl 1	a
+I	2770	Crit Status Jwl 2	a
+I	2771	CritElementJwl 1	a
+I	2772	CritElementJwl 2	a
+I	2773	Critical Jwl 1	a
+I	2774	Critical Jwl 3	a
+I	2775	Negative Crit Jwl 1	a
+I	2776	Dummy Jwl 4	-
+I	2777	Negative Crit Jwl 3	a
+I	2778	Charger Jwl 1	a
+I	2779	Charger Jwl 3	a
+I	2780	Sprinter Jwl 1	a
+I	2781	Sprinter Jwl 3	a
+I	2782	Physique Jwl 1	a
+I	2783	Physique Jwl 2	a
+I	2784	Refresh Jwl 1	a
+I	2785	Refresh Jwl 2	a
+I	2786	Distance Runner Jwl 1	a
+I	2787	Distance Runner Jwl 2	a
+I	2788	Dummy Jwl 5	-
+I	2789	Evasion Jwl 1	a
+I	2790	Evasion Jwl 2	a
+I	2791	Jumping Jwl 1	a
+I	2792	Jumping Jwl 3	a
+I	2793	Bubble Jwl 1	a
+I	2794	Bubble Jwl 3	a
+I	2795	Ironwall Jwl 1	a
+I	2796	Ironwall Jwl 2	a
+I	2797	Shield Jwl 1	a
+I	2798	Shield Jwl 2	a
+I	2799	KO Jwl 1	a
+I	2800	KO Jwl 2	a
+I	2801	Drain Jwl 1	a
+I	2802	Drain Jwl 2	a
+I	2803	Sonorous Jwl 1	a
+I	2804	Artillery Jwl 1	a
+I	2805	Destroyer Jwl 1	a
+I	2806	Destroyer Jwl 3	a
+I	2807	Bombardier Jwl 1	a
+I	2808	Throttle Jwl 1	a
+I	2809	Throttle Jwl 2	a
+I	2810	Spirit Jwl 1	a
+I	2811	Spirit Jwl 2	a
+I	2812	Flawless Jwl 1	a
+I	2813	Flawless Jwl 2	a
+I	2814	Favor Jwl 1	a
+I	2815	Favor Jwl 3	a
+I	2816	Dragon Spirit Jwl 1	a
+I	2817	Dummy Jwl 6	-
+I	2818	Dragon Spirit Jwl 3	a
+I	2819	Potential Jwl 1	a
+I	2820	Potential Jwl 2	a
+I	2821	Fortitude Jwl 1	a
+I	2822	Fortitude Jwl 2	a
+I	2823	Furor Jwl 1	a
+I	2824	Furor Jwl 2	a
+I	2825	Crisis Jwl 1	a
+I	2826	Crisis Jwl 2	a
+I	2827	Guts Jwl 1	a
+I	2828	Guts Jwl 2	a
+I	2829	Ninja Jwl 1	a
+I	2830	Player Jwl 1	a
+I	2831	Morale Jwl 1	a
+I	2832	Leader Jwl 1	a
+I	2833	Leader Jwl 2	a
+I	2834	Rodeo Jwl 1	a
+I	2835	Flight Jwl 1	a
+I	2836	Insight Jwl 1	a
+I	2837	Insight Jwl 3	a
+I	2838	Endurance Jwl 1	a
+I	2839	Dummy Jwl 7	-
+I	2840	Dummy Jwl 8	-
+I	2841	Extender Jwl 1	a
+I	2842	Extender Jwl 2	a
+I	2843	Dummy Jwl 9	-
+I	2844	Psychic Jwl 1	a
+I	2845	Perception Jwl 1	a
+I	2846	Ranger Jwl 1	a
+I	2847	Transportr Jwl 1	a
+I	2848	Protection Jwl 1	a
+I	2849	Asylum Jwl 1	a
+I	2850	Hero Jwl 1	a
+I	2851	Hero Jwl 3	a
+I	2852	Medicine Jwl 1	a
+I	2853	Medicine Jwl 2	a
+I	2854	Recovery Jwl 1	a
+I	2855	Recovery Jwl 2	a
+I	2856	Enduring Jwl 1	a
+I	2857	Friendship Jwl 1	a
+I	2858	Friendship Jwl 2	a
+I	2859	Hungerless Jwl 1	a
+I	2860	Metabolism Jwl 1	a
+I	2861	Gobbler Jwl 1	a
+I	2862	Gobbler Jwl 3	a
+I	2863	Satiated Jwl 1	a
+I	2864	Meateater Jwl 1	a
+I	2865	Meatlover Jwl 1	a
+I	2866	Fungiform Jwl 1	a
+I	2867	Grass Jwl 1	a
+I	2868	Professor Jwl 1	a
+I	2869	Factory Jwl 1	a
+I	2870	Trapmaster Jwl 1	a
+I	2871	Gathering Jwl 1	a
+I	2872	Honeybee Jwl 1	a
+I	2873	Queenbee Jwl 1	a
+I	2874	Charmer Jwl 1	a
+I	2875	Charmer Jwl 3	a
+I	2876	Blessing Jwl 1	a
+I	2877	Fate Jwl 1	a
+I	2878	Fate Jwl 3	a
+I	2879	Carver Jwl 1	a
+I	2880	Carver Jwl 3	a
+I	2881	Capture Jwl 1	a
+I	2882	Capture Jwl 3	a
+I	2883	Bell Jwl 1	a
+I	2884	Novice Jwl 1	a
+I	2885	Snowflake Jwl 1	a
+I	2886	Springs Jwl 1	a
+I	2887	Study Jwl 1	a
+I	2888	Skyfeast Jwl 1	a
+I	2889	Dummy Jwl 10	-
+I	2890	Dummy Jwl 11	-
+I	2891	Dummy Jwl 12	-
+I	2892	Dummy Jwl 13	-
+I	2893	Dummy Jwl 14	-
+I	2894	Dummy Jwl 15	-
+I	2895	Dummy Jwl 16	-
+I	2896	Dummy Jwl 17	-
+I	2897	Dummy Jwl 18	-
+I	2898	Dummy Jwl 19	-
+I	2899	Dummy Jwl 20	-
+I	2900	Tomato Juice	a
+I	2901	Fairy Tail Mark	a
+I	2902	F Pirate Coin J	a
+I	2903	Cardboard	a
+I	2904	Uniqlo Coin	a
+I	2905	Studio Pass	-
+I	2906	Happy egg	-
+I	2907	Soulstone	a
+I	2908	Crows Coin	a
+I	2909	Bicycle Club Application	a
+I	2910	Arena Ticket	a
+I	2911	Grandpaw Coin	a
+I	2912	CoroCoro Ticket	a
+I	2913	Ushio Coin	a
+I	2914	Magi Coin	a
+I	2915	Pluto Stardust	m
+I	2916	Roll of Fate	a
+I	2917	Pirate Ticket J	a
+I	2918	Famitsu Ticket	a
+I	2919	Dengeki Ticket	a
+I	2920	Uniqlo Coin S	a
+I	2921	Extraordinary Pass	-
+I	2922	Gold Studio Pass	-
+I	2923	Wonderful Pass	-
+I	2924	Salmon Fillet	-
+I	2925	Macross Delta Coin	-
+I	2926	Wind Waker	a
+I	2927	Arwing Boarding Pass	a
+I	2928	Super Mushroom	a
+I	2929	Design Pattern	a
+I	2930	Triforce	a
+I	2931	Samus Coin	a
+I	2932	Goddess's Grace	a
+I	2933	Goddess's Embrace	m
+I	2934	SF Coin	a
+I	2935	Red Orb	a
+I	2936	Ceratanium	m
+I	2937	Hero's Seal	a
+I	2938	Baby Journal	a
+I	2939	Sunsnug Journal	a
+I	2940	Fan Club Newsletter	a
+I	2941	Fan Club Application	a
+I	2942	Fan Club Invite	a
+I	2943	Puppet Ticket	a
+I	2944	Great Stone	m
+I	2945	Courier's Letter	a
+I	2946	Kaioh Certificate	a
+I	2947	WORST Coin	a
+I	2948	Evidence	a
+I	2949	Salaryman Coin	a
+I	2950	Taisha-ryu Codex	a
+I	2951	Famitsu Coupon	a
+I	2952	Dengeki Ticket XX	a
+I	2953	Flying Xin Mark	a
+I	2954	Buccaneer Ticket J	a
+I	2955	Magic Realm Key	a
+I	2956	Studio Pass U	-
+I	2957	Zaruba Fragment	m
+I	2958	Crowded Egg	-
+I	2959	Turnabout Ticket	a
+I	2960	Navirou Ticket	a
+I	2961	F Spirit Stone	a
+I	2962	Club Promotion	a
+I	2963	JDL Badge	a
+I	2964	Hunter Cert	-
+I	2965	Silver Crystal	m
+I	2966	Zelda Ticket	a
+I	2967	Zelda Ticket G	a
+I	2968	Live Ticket	-
+I	2969	Studio Pass O	-
+I	2970	Studio Pass XX	-
+I	2971	Studio Pass N	-
+I	2972	Sealing Shield	a
+I	2973	Option	a
+I	2974	Celestial Scroll	a
+I	2975	Arthur's Armor	a
+I	2976	Zelda Ticket P	a
+I	2977	Dummy 7	-
+I	2978	Dummy 8	-
+I	2979	Dummy 9	-
+I	2980	Dummy 10	-
+I	2981	Dummy 11	-
+I	2982	Dummy 12	-
+I	2983	Dummy 13	-
+I	2984	Dummy 14	-
+I	2985	Dummy 15	-
+I	2986	Dummy 16	-
+I	2987	Dummy 17	-
+I	2988	Dummy 18	-
+I	2989	Dummy 19	-
+I	2990	Dummy 20	-
+S	1	Poison
+S	2	Paralysis
+S	3	Sleep
+S	4	Stun
+S	5	Hearing
+S	6	Wind Res
+S	7	Tremor Res
+S	8	Bind Res
+S	9	Heat Res
+S	10	Cold Res
+S	11	ColdBlooded
+S	12	HotBlooded
+S	13	Anti-Theft
+S	14	Def Lock
+S	15	Frenzy Res
+S	16	Biology
+S	17	Bleeding
+S	18	Attack
+S	19	Defense
+S	20	Health
+S	21	Fire Res
+S	22	Water Res
+S	23	Thunder Res
+S	24	Ice Res
+S	25	Dragon Res
+S	26	Blight Res
+S	27	Fire Atk
+S	28	Water Atk
+S	29	Thunder Atk
+S	30	Ice Atk
+S	31	Dragon Atk
+S	32	Elemental
+S	33	Status
+S	34	Sharpener
+S	35	Handicraft
+S	36	Sharpness
+S	37	Fencing
+S	38	Grinder
+S	39	Blunt
+S	40	Crit Draw
+S	41	Punish Draw
+S	42	Sheathing
+S	43	Sheathe Sharpen
+S	44	Bladescale
+S	45	Reload Spd
+S	46	Recoil
+S	47	Precision
+S	48	Normal Up
+S	49	Pierce Up
+S	50	Pellet Up
+S	51	Heavy Up
+S	52	Normal S+
+S	53	Pierce S+
+S	54	Pellet S+
+S	55	Crag S+
+S	56	Clust S+
+S	57	Poison C+
+S	58	Para C+
+S	59	Sleep C+
+S	60	Power C+
+S	61	Elem C+
+S	62	C.Range C+
+S	63	Exhaust C+
+S	64	Blast C+
+S	65	Rapid Fire
+S	66	Dead Eye
+S	67	Loading
+S	68	Haphazard
+S	69	Ammo Saver
+S	70	Expert
+S	71	Tenderizer
+S	72	Chain Crit
+S	73	Crit Status
+S	74	Crit Element
+S	75	Critical Up
+S	76	Negative Crit
+S	77	FastCharge
+S	78	Stamina
+S	79	Constitution
+S	80	Stam Recov
+S	81	Distance Runner
+S	82	Evasion
+S	83	Evade Dist
+S	84	Bubble
+S	85	Guard
+S	86	Guard Up
+S	87	KO
+S	88	Stam Drain
+S	89	Maestro
+S	90	Artillery
+S	91	Destroyer
+S	92	Bomb Boost
+S	93	Gloves Off
+S	94	Spirit
+S	95	Unscathed
+S	96	Chance
+S	97	Dragon Spirit
+S	98	Potential
+S	99	Survivor
+S	100	Furor
+S	101	Crisis
+S	102	Guts
+S	103	Sense
+S	104	Team Player
+S	105	TeamLeader
+S	106	Mounting
+S	107	Vault
+S	108	Insight
+S	109	Endurance
+S	110	Prolong SP
+S	111	Psychic
+S	112	Perception
+S	113	Ranger
+S	114	Transporter
+S	115	Protection
+S	116	Hero Shield
+S	117	Rec Level
+S	118	Rec Speed
+S	119	Lasting Pwr
+S	120	Wide-Range
+S	121	Hunger
+S	122	Gluttony
+S	123	Eating
+S	124	Light Eater
+S	125	Carnivore
+S	126	Mycology
+S	127	Botany
+S	128	Combo Rate
+S	129	Combo Plus
+S	130	Speed Setup
+S	131	Gathering
+S	132	Honey
+S	133	Charmer
+S	134	Whim
+S	135	Fate
+S	136	Carving
+S	137	Capturer
+S	138	Bherna
+S	139	Kokoto
+S	140	Pokke
+S	141	Yukumo
+S	142	Soaratorium
+S	143	Flying Pub
+S	144	Redhelm
+S	145	Snowbaron
+S	146	Stonefist
+S	147	Drilltusk
+S	148	Dreadqueen
+S	149	C.beard
+S	150	Silverwind
+S	151	Deadeye
+S	152	Dreadking
+S	153	Thunderlord
+S	154	Grimclaw
+S	155	Hellblade
+S	156	Nightcloak
+S	157	Rustrazor
+S	158	Soulseer
+S	159	Boltreaver
+S	160	Elderfrost
+S	161	Bloodbath
+S	162	Redhelm X
+S	163	Snowbaron X
+S	164	Stonefist X
+S	165	Drilltusk X
+S	166	Dreadqueen X
+S	167	Crystalbeard X
+S	168	Silverwind X
+S	169	Deadeye X
+S	170	Dreadking X
+S	171	Thunderlord X
+S	172	Grimclaw X
+S	173	Hellblade X
+S	174	Nightcloak X
+S	175	Rustrazor X
+S	176	Soulseer X
+S	177	Boltreaver X
+S	178	Elderfrost X
+S	179	Bloodbath X
+S	180	D. Fencing
+S	181	Edge Lore
+S	182	PowerEater
+S	183	Mechanic
+S	184	Brawn
+S	185	Prayer
+S	186	Covert
+S	187	Edgemaster
+S	188	SteadyHand
+S	189	Status Res
+S	190	Fury
+S	191	Nimbleness
+S	192	Readiness
+S	193	Resilience
+S	194	Brutality
+S	195	Stalwart
+S	196	Prudence
+S	197	Amplify
+S	198	Hoarding
+S	199	Avarice
+S	200	Anti-Kushala
+S	201	Anti-Chameleos
+S	202	Anti-Teostra
+S	203	Torso Up
+S	204	Secret Arts
+S	205	Talisman Boost
+A	0	1	1	5
+A	0	2	1	5
+A	0	3	1	5
+A	0	4	1	8
+A	0	7	1	7
+A	0	8	1	7
+A	0	9	1	10
+A	0	10	1	10
+A	0	13	1	10
+A	0	14	1	7
+A	0	15	1	3
+A	0	17	1	5
+A	0	18	1	4
+A	0	19	1	4
+A	0	20	1	8
+A	0	21	1	6
+A	0	22	1	6
+A	0	23	1	6
+A	0	24	1	6
+A	0	25	1	6
+A	0	47	1	6
+A	0	52	1	8
+A	0	53	1	8
+A	0	54	1	8
+A	0	55	1	8
+A	0	56	1	8
+A	0	57	1	8
+A	0	58	1	8
+A	0	59	1	8
+A	0	60	1	8
+A	0	61	1	8
+A	0	62	1	8
+A	0	63	1	8
+A	0	64	1	8
+A	0	68	1	5
+A	0	70	1	4
+A	0	89	1	6
+A	0	90	1	6
+A	0	92	1	6
+A	0	99	1	4
+A	0	103	1	8
+A	0	104	1	3
+A	0	105	1	3
+A	0	106	1	10
+A	0	111	1	8
+A	0	112	1	8
+A	0	113	1	8
+A	0	114	1	8
+A	0	119	1	8
+A	0	120	1	8
+A	0	121	1	8
+A	0	122	1	10
+A	0	127	1	8
+A	0	128	1	10
+A	0	129	1	8
+A	0	130	1	8
+A	0	131	1	10
+A	0	132	1	8
+A	0	134	1	10
+N	0	0	0	1
+A	1	1	1	5
+A	1	2	1	5
+A	1	3	1	5
+A	1	4	1	8
+A	1	6	1	4
+A	1	7	1	7
+A	1	8	1	7
+A	1	14	1	7
+A	1	18	1	4
+A	1	19	1	4
+A	1	20	1	8
+A	1	21	1	6
+A	1	22	1	6
+A	1	23	1	6
+A	1	24	1	6
+A	1	25	1	6
+A	1	27	1	7
+A	1	28	1	7
+A	1	29	1	7
+A	1	30	1	7
+A	1	31	1	7
+A	1	33	1	4
+A	1	34	1	4
+A	1	39	1	4
+A	1	42	1	6
+A	1	45	1	4
+A	1	47	1	6
+A	1	52	1	6
+A	1	53	1	10
+A	1	54	1	10
+A	1	55	1	10
+A	1	56	1	10
+A	1	63	1	10
+A	1	64	1	10
+A	1	69	1	3
+A	1	70	1	4
+A	1	73	1	3
+A	1	74	1	3
+A	1	79	1	6
+A	1	80	1	6
+A	1	82	1	6
+A	1	85	1	6
+A	1	86	1	4
+A	1	87	1	6
+A	1	88	1	6
+A	1	89	1	6
+A	1	90	1	6
+A	1	92	1	6
+A	1	98	1	6
+A	1	99	1	5
+A	1	100	1	3
+A	1	101	1	3
+A	1	104	1	5
+A	1	105	1	5
+A	1	107	1	3
+A	1	109	1	3
+A	1	110	1	6
+A	1	111	1	8
+A	1	114	1	8
+A	1	115	1	7
+A	1	117	1	6
+A	1	118	1	7
+A	1	120	1	8
+A	1	121	1	8
+A	1	123	1	4
+A	1	124	1	3
+A	1	125	1	3
+A	1	127	1	8
+A	1	130	1	8
+A	1	132	1	8
+A	1	133	1	3
+B	1	1	-10	7
+B	1	2	-10	7
+B	1	3	-10	7
+B	1	4	-10	10
+B	1	7	-10	8
+B	1	8	-10	8
+B	1	9	-10	10
+B	1	10	-10	10
+B	1	13	-10	10
+B	1	14	-10	8
+B	1	15	-5	5
+B	1	16	-5	5
+B	1	17	-10	10
+B	1	18	-7	7
+B	1	19	-7	7
+B	1	20	-10	10
+B	1	21	-10	10
+B	1	22	-10	10
+B	1	23	-10	10
+B	1	24	-10	10
+B	1	25	-10	10
+B	1	33	-4	4
+B	1	41	-5	5
+B	1	47	-10	10
+B	1	52	-8	8
+B	1	53	-10	10
+B	1	54	-10	10
+B	1	55	-10	10
+B	1	56	-10	10
+B	1	57	-10	10
+B	1	58	-10	10
+B	1	59	-10	10
+B	1	60	-10	12
+B	1	61	-10	12
+B	1	62	-10	10
+B	1	63	-10	10
+B	1	64	-10	10
+B	1	66	-3	3
+B	1	68	-10	10
+B	1	69	-5	5
+B	1	70	-7	7
+B	1	73	-5	5
+B	1	74	-5	5
+B	1	89	-8	8
+B	1	90	-8	8
+B	1	92	-8	8
+B	1	99	-5	5
+B	1	100	-5	5
+B	1	101	-5	5
+B	1	103	-10	10
+B	1	104	-7	7
+B	1	105	-7	7
+B	1	106	-8	8
+B	1	107	-5	5
+B	1	109	-5	5
+B	1	111	-10	10
+B	1	112	-10	10
+B	1	113	-10	10
+B	1	114	-10	10
+B	1	118	-4	4
+B	1	119	-10	10
+B	1	120	-10	10
+B	1	121	-10	10
+B	1	122	-10	13
+B	1	124	-5	5
+B	1	125	-5	5
+B	1	127	-10	10
+B	1	128	-10	13
+B	1	129	-10	10
+B	1	130	-10	10
+B	1	131	-10	13
+B	1	132	-10	10
+B	1	133	-5	5
+B	1	134	-10	13
+N	1	0	0	2
+A	2	5	1	5
+A	2	6	1	5
+A	2	11	1	5
+A	2	12	1	5
+A	2	15	1	5
+A	2	16	1	8
+A	2	26	1	5
+A	2	27	1	7
+A	2	28	1	7
+A	2	29	1	7
+A	2	30	1	7
+A	2	31	1	7
+A	2	32	1	5
+A	2	33	1	6
+A	2	36	1	5
+A	2	37	1	5
+A	2	39	1	6
+A	2	42	1	6
+A	2	43	1	6
+A	2	45	1	6
+A	2	46	1	5
+A	2	48	1	5
+A	2	49	1	5
+A	2	50	1	5
+A	2	51	1	5
+A	2	66	1	3
+A	2	69	1	5
+A	2	71	1	5
+A	2	73	1	5
+A	2	74	1	5
+A	2	77	1	5
+A	2	78	1	5
+A	2	79	1	6
+A	2	80	1	6
+A	2	82	1	6
+A	2	83	1	6
+A	2	85	1	6
+A	2	86	1	6
+A	2	87	1	6
+A	2	88	1	6
+A	2	91	1	5
+A	2	93	1	6
+A	2	98	1	6
+A	2	100	1	5
+A	2	101	1	5
+A	2	104	1	7
+A	2	105	1	7
+A	2	107	1	5
+A	2	109	1	5
+A	2	110	1	6
+A	2	115	1	7
+A	2	117	1	6
+A	2	123	1	5
+A	2	124	1	5
+A	2	125	1	5
+A	2	133	1	7
+B	2	4	-10	13
+B	2	5	-3	3
+B	2	6	-10	3
+B	2	18	-10	10
+B	2	19	-10	10
+B	2	20	-10	13
+B	2	21	-10	13
+B	2	22	-10	13
+B	2	23	-10	13
+B	2	24	-10	13
+B	2	25	-10	13
+B	2	26	-3	3
+B	2	27	-10	13
+B	2	28	-10	13
+B	2	29	-10	13
+B	2	30	-10	13
+B	2	31	-10	13
+B	2	33	-10	4
+B	2	34	-10	8
+B	2	35	-5	5
+B	2	36	-3	3
+B	2	37	-3	3
+B	2	38	-3	3
+B	2	40	-3	3
+B	2	41	-5	8
+B	2	42	-10	4
+B	2	43	-3	3
+B	2	45	-3	4
+B	2	46	-3	3
+B	2	48	-3	3
+B	2	49	-3	3
+B	2	50	-3	3
+B	2	51	-3	3
+B	2	65	-3	3
+B	2	66	-5	5
+B	2	67	-3	3
+B	2	69	-5	5
+B	2	70	-10	10
+B	2	71	-3	3
+B	2	72	-3	3
+B	2	75	-3	3
+B	2	77	-3	3
+B	2	78	-3	3
+B	2	79	-3	4
+B	2	80	-3	4
+B	2	81	-5	5
+B	2	82	-3	4
+B	2	83	-3	4
+B	2	84	-3	3
+B	2	85	-3	4
+B	2	86	-3	4
+B	2	87	-3	4
+B	2	88	-3	4
+B	2	89	-10	10
+B	2	90	-10	10
+B	2	91	-3	3
+B	2	92	-10	10
+B	2	93	-3	4
+B	2	94	-3	3
+B	2	95	-3	3
+B	2	96	-3	3
+B	2	98	-3	4
+B	2	100	-5	5
+B	2	101	-5	5
+B	2	102	-3	3
+B	2	104	-10	10
+B	2	105	-10	10
+B	2	106	-5	5
+B	2	107	-5	5
+B	2	108	-3	3
+B	2	109	-5	5
+B	2	110	-3	3
+B	2	111	-10	12
+B	2	115	-10	9
+B	2	116	-3	3
+B	2	117	-3	4
+B	2	118	-10	12
+B	2	120	-10	12
+B	2	121	-10	10
+B	2	123	-3	3
+B	2	124	-5	5
+B	2	125	-5	5
+B	2	126	-3	3
+B	2	133	-8	10
+B	2	135	-3	3
+B	2	136	-3	3
+B	2	137	-3	3
+B	2	144	-3	3
+B	2	145	-3	3
+B	2	146	-3	3
+B	2	147	-3	3
+B	2	148	-3	3
+B	2	149	-3	3
+B	2	150	-3	3
+B	2	151	-3	3
+B	2	152	-3	3
+B	2	153	-3	3
+B	2	154	-3	3
+B	2	155	-3	3
+B	2	156	-3	3
+B	2	157	-3	3
+B	2	158	-3	3
+B	2	159	-3	3
+B	2	160	-3	3
+B	2	161	-3	3
+N	2	0	0	3
+A	3	5	3	7
+A	3	6	5	10
+A	3	11	3	7
+A	3	12	3	7
+A	3	15	3	7
+A	3	16	5	10
+A	3	26	3	7
+A	3	32	3	7
+A	3	33	3	7
+A	3	36	3	7
+A	3	37	3	7
+A	3	38	1	5
+A	3	39	2	6
+A	3	40	1	5
+A	3	41	1	5
+A	3	42	5	10
+A	3	43	5	10
+A	3	45	3	7
+A	3	46	2	6
+A	3	48	2	6
+A	3	49	2	6
+A	3	50	2	6
+A	3	51	2	6
+A	3	65	1	5
+A	3	66	1	5
+A	3	67	1	5
+A	3	69	3	7
+A	3	71	2	6
+A	3	72	1	5
+A	3	73	2	6
+A	3	74	2	6
+A	3	77	2	6
+A	3	78	2	6
+A	3	79	3	7
+A	3	80	3	7
+A	3	81	2	6
+A	3	82	2	6
+A	3	83	2	6
+A	3	84	1	5
+A	3	85	3	7
+A	3	86	3	7
+A	3	87	5	10
+A	3	88	5	10
+A	3	91	2	6
+A	3	93	2	6
+A	3	94	1	5
+A	3	95	1	5
+A	3	96	1	5
+A	3	98	2	6
+A	3	100	2	6
+A	3	101	2	6
+A	3	102	1	5
+A	3	107	2	6
+A	3	108	1	5
+A	3	109	3	7
+A	3	110	3	7
+A	3	115	3	7
+A	3	116	1	5
+A	3	117	3	7
+A	3	123	2	6
+A	3	124	3	7
+A	3	133	3	7
+B	3	5	-3	5
+B	3	6	-5	7
+B	3	18	-7	10
+B	3	19	-5	13
+B	3	26	-5	7
+B	3	27	-5	13
+B	3	28	-5	13
+B	3	29	-5	13
+B	3	30	-5	13
+B	3	31	-5	13
+B	3	33	-5	7
+B	3	34	-7	10
+B	3	35	-3	5
+B	3	36	-5	7
+B	3	37	-5	7
+B	3	38	-3	5
+B	3	40	-5	5
+B	3	41	-2	8
+B	3	42	-5	7
+B	3	44	-3	3
+B	3	45	-5	7
+B	3	46	-5	7
+B	3	48	-3	5
+B	3	49	-3	5
+B	3	50	-3	5
+B	3	51	-3	5
+B	3	65	-3	5
+B	3	66	-3	5
+B	3	67	-3	5
+B	3	69	-5	7
+B	3	70	-7	10
+B	3	71	-3	5
+B	3	72	-1	3
+B	3	75	-3	5
+B	3	76	-3	3
+B	3	77	-3	5
+B	3	78	-3	5
+B	3	79	-3	5
+B	3	80	-3	5
+B	3	81	-3	5
+B	3	82	-3	5
+B	3	83	-3	5
+B	3	84	-1	3
+B	3	85	-3	5
+B	3	86	-3	5
+B	3	87	-7	10
+B	3	88	-7	10
+B	3	89	-5	10
+B	3	90	-5	10
+B	3	91	-3	5
+B	3	92	-5	10
+B	3	93	-3	5
+B	3	94	-1	3
+B	3	95	-1	3
+B	3	96	-1	3
+B	3	97	-3	3
+B	3	98	-3	5
+B	3	100	-3	5
+B	3	101	-3	5
+B	3	102	-1	3
+B	3	106	-7	10
+B	3	107	-3	5
+B	3	108	-1	3
+B	3	109	-5	7
+B	3	110	-5	7
+B	3	115	-7	10
+B	3	116	-1	3
+B	3	117	-3	5
+B	3	120	-5	12
+B	3	123	-3	5
+B	3	124	-5	7
+B	3	126	-3	5
+B	3	133	-7	10
+B	3	135	-5	7
+B	3	136	-3	5
+B	3	137	-5	7
+B	3	162	-3	3
+B	3	163	-3	3
+B	3	164	-3	3
+B	3	165	-3	3
+B	3	166	-3	3
+B	3	167	-3	3
+B	3	168	-3	3
+B	3	169	-3	3
+B	3	170	-3	3
+B	3	171	-3	3
+B	3	172	-3	3
+B	3	173	-3	3
+B	3	174	-3	3
+B	3	175	-3	3
+B	3	176	-3	3
+B	3	177	-3	3
+B	3	178	-3	3
+B	3	179	-3	3
+N	3	0	0	3
