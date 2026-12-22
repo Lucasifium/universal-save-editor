@@ -34,8 +34,10 @@
 - Torment: Tides of Numenera: new screen for shins, XP, health and stat pools of the whole party, and supplies.
 - Vampyr: new screen for shillings, XP, health, blood, ammunition, serums and crafting materials.
 - Might and Magic VII: new screen for gold, food, classes, attributes, resistances, skills and spells.
+- Yakuza: Like a Dragon: change or add 269 items by name, see the party by name, and fill up your crafting materials with one button.
 - Dragon Quest XI S: new screen for gold, mini medals, casino tokens, party stats and every item and piece of equipment by name. You can add ones you don't have yet, and Max crafting materials fills up everything used in forging.
 - NieR:Automata: add any recovery item, material or weapon, and add plug-in chips or change their level and storage cost.
+- NieR Replicant: add or upgrade any weapon, and change your seeds, crops, bait and fish.
 - Xenoblade Chronicles 2: new screen for gold, bonus experience, SP, ideas, weapon points, collectibles, accessories and most other items, with a Max crafting materials button.
 - Xenoblade Chronicles 3: items and characters show by name. Add collectibles and accessories, set Nopon Coins, gem levels and class ranks, and unlock classes for the whole party.
 - Kingdom Hearts III: add Keyblades, staves, shields, armor, accessories and cooking ingredients, teach Sora abilities, and change the difficulty.
@@ -63,6 +65,9 @@
 - Balatro: change the rank, suit, enhancement, edition and seal of any card in your deck, and the edition of your jokers. Runs played with Steamodded and big-number mods open too.
 - Slay the Spire: pick cards, relics and potions by name, upgrade the whole deck at once, and set energy, cards drawn and orb slots.
 - The Binding of Isaac: Rebirth: achievements, collectibles and challenges are listed by name, and completion marks can be set for each character. Several counters were showing the wrong number, and the first Rebirth's saves did not open. Both are fixed.
+- Dead Cells: a new screen for runes, Boss Stem Cells, blueprints by name, the Legendary Forge and Boss Rush. It opens saves from 2018 up to the current version.
+- Brotato: a new screen to unlock characters, items, weapons and Danger levels, and to change the run in progress.
+- Vampire Survivors: characters, stages, weapons, Arcanas and relics can be unlocked by name, and golden eggs set for each character.
 - Salt and Sanctuary: change your creed, and your standing and devotion with each one.
 - Skyrim: raise the perks of all 18 skill trees, without perk points.
 - XCOM 2: move a soldier's weapon or armour to another tier.
@@ -103,6 +108,8 @@
 - Super Mario Sunshine location names no longer show stray formatting codes.
 - More names are translated, RimWorld needs show as percentages, and Tears of the Kingdom lists more materials by name.
 - Final Fantasy XII The Zodiac Age: new game screen. Edit gil, levels, stats, jobs, licenses, gambits and gear, and set how many of every item and piece of loot you own.
+- Noita: every spell in your wands and bag shows by name. Swap it for another, make it always cast or give it unlimited uses, and change what your flasks and pouches hold.
+- Rogue Legacy 2: new screen for gold, ore, aether, the Living Safe, the heir's class, weapon, talent, spell and traits, New Game Plus and the house rules.
 
 ## 0.9.15
 

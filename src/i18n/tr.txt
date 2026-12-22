@@ -747,6 +747,421 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
+
+Unlock every blueprint found
+= Bulunan tüm planların kilidini aç
+
+Pays off the blueprints already handed to the Collector, and adds no others.
+= Koleksiyoncu'ya verilmiş planların bedelini öder, başka plan eklemez.
+
+Unlock every blueprint
+= Tüm planların kilidini aç
+
+Every weapon, skill, mutation, aspect, outfit, head and upgrade. Those from an expansion need that expansion installed.
+= Tüm silahlar, beceriler, mutasyonlar, özellikler, kıyafetler, başlar ve geliştirmeler. Genişleme paketinden olanlar için o paketin kurulu olması gerekir.
+
+Handed in. Cells put in so far: {0}
+= Teslim edildi. Şimdiye kadar yatırılan hücre: {0}
+
+A ticked blueprint is paid off, so the item turns up in runs. Outfits and heads can be worn at the Tailor.
+= İşaretli planın bedeli ödenmiştir, yani eşya oyunlarda çıkar. Kıyafetler ve başlar Terzi'de giyilir.
+
+Finish the Legendary Forge
+= Efsanevi Demirhane'yi tamamla
+
+Puts in the cells for all three qualities: 500, 3,000 and 10,000.
+= Üç kalitenin hücrelerini de yatırır: 500, 3.000 ve 10.000.
+
+Legendary Forge
+= Efsanevi Demirhane
+
+Cells for quality {0}
+= {0} kalitesi için hücre
+
+Each quality has to be full before the next one can be raised.
+= Bir kalite dolmadan sonraki yükseltilemez.
+
+Unlock all of Boss Rush
+= Boss Rush'ın tamamını aç
+
+Opens every Boss Rush stage and every part of its statue.
+= Tüm Boss Rush aşamalarını ve heykelin tüm parçalarını açar.
+
+Boss Rush
+= Boss Rush
+
+Stages unlocked: {0} of {1}
+= Açılan aşamalar: {0}/{1}
+
+Statue parts unlocked: {0} of {1}
+= Açılan heykel parçaları: {0}/{1}
+
+Stage {0}
+= Aşama {0}
+
+Gold for the next run
+= Sonraki oyun için altın
+
+Boss Stem Cells active
+= Etkin Boss Kök Hücreleri
+
+Runs won
+= Kazanılan oyunlar
+
+Next run
+= Sonraki oyun
+
+Runs won in a row
+= Art arda kazanılan oyunlar
+
+Outfit
+= Kıyafet
+
+Gold is what the Gold Reserves upgrade carried over from the last run. Boss Stem Cells set the difficulty, so activate only as many as you own.
+= Altın, Gold Reserves geliştirmesinin son oyundan aktardığı miktardır. Boss Kök Hücreleri zorluğu belirler, bu yüzden yalnızca sahip olduğun kadarını etkinleştir.
+
+Runes and Boss Stem Cells
+= Rünler ve Boss Kök Hücreleri
+
+Boss Stem Cells
+= Boss Kök Hücreleri
+
+Runes open new paths between biomes. Each Boss Stem Cell makes one more difficulty available.
+= Rünler biyomlar arasında yeni yollar açar. Her Boss Kök Hücresi bir zorluk daha sunar.
+
+Get every rune
+= Tüm rünleri al
+
+All the runes and the Training Room key. Boss Stem Cells are left as they are.
+= Tüm rünler ve Eğitim Odası anahtarı. Boss Kök Hücreleri olduğu gibi kalır.
+
+Most gold in a run
+= Bir oyunda en çok altın
+
+Most cells in a run
+= Bir oyunda en çok hücre
+
+Cells earned
+= Kazanılan hücreler
+
+Cells spent
+= Harcanan hücreler
+
+Cells lost
+= Kaybedilen hücreler
+
+Flasks used
+= Kullanılan şişeler
+
+Curses survived
+= Atlatılan lanetler
+
+Teleports used
+= Kullanılan ışınlanmalar
+
+Cursed chests opened
+= Açılan lanetli sandıklar
+
+Daily runs won
+= Kazanılan günlük oyunlar
+
+Timed doors reached
+= Zamanında ulaşılan süreli kapılar
+
+No-hit doors reached
+= Hasarsız ulaşılan kapılar
+
+HP Regeneration
+= Can Yenilenmesi
+
+Life Steal
+= Can Çalma
+
+Melee Damage
+= Yakın Dövüş Hasarı
+
+Ranged Damage
+= Menzilli Hasar
+
+Elemental Damage
+= Element Hasarı
+
+Attack Speed
+= Saldırı Hızı
+
+Crit Chance
+= Kritik Şansı
+
+Engineering
+= Mühendislik
+
+Range
+= Menzil
+
+Bagged materials
+= Çuvaldaki malzemeler
+
+These are the stats before the bonuses a weapon class or an item works out during a wave.
+= Bunlar, bir silah sınıfının veya eşyanın dalga sırasında eklediği bonuslardan önceki değerlerdir.
+
+Danger levels
+= Tehlike seviyeleri
+
+Unlock Danger 5 for every character
+= Tüm karakterler için Tehlike 5'i aç
+
+Every character in the save can be played on any Danger level, on every map listed for them.
+= Kayıttaki her karakter, listelenen tüm haritalarda her tehlike seviyesinde oynanabilir.
+
+The highest Danger level each character can be started on. The game goes up to Danger 5.
+= Her karakterin başlayabileceği en yüksek tehlike seviyesi. Oyun Tehlike 5'e kadar gider.
+
+Covers the base game and every expansion this save already has something from.
+= Temel oyunu ve bu kayıtta zaten içeriği bulunan her genişleme paketini kapsar.
+
+A ticked character can be picked for a run.
+= İşaretli karakter oyun için seçilebilir.
+
+Unlock every character
+= Tüm karakterleri aç
+
+A ticked item can turn up in the shop and in crates.
+= İşaretli eşya dükkânda ve kasalarda çıkabilir.
+
+Unlock every item
+= Tüm eşyaları aç
+
+A ticked weapon can turn up in the shop.
+= İşaretli silah dükkânda çıkabilir.
+
+Unlock every weapon
+= Tüm silahları aç
+
+Enemies killed from afar
+= Uzaktan öldürülen düşmanlar
+
+Materials collected
+= Toplanan malzemeler
+
+Trees killed
+= Yok edilen ağaçlar
+
+Steps taken
+= Atılan adımlar
+
+Runs started
+= Başlatılan oyunlar
+
+Dig sites dug up
+= Kazılan kazı alanları
+
+{0}: {1} golden eggs
+= {0}: {1} altın yumurta
+
+Each number is how many eggs went into that stat. The character's total and the save's total follow.
+= Her sayı, o özelliğe kaç yumurta gittiğini gösterir. Karakterin ve kaydın toplamı da güncellenir.
+
+A ticked character can be played. Characters from an expansion need that expansion installed.
+= İşaretli karakter oynanabilir. Genişleme paketi karakterleri için o paketin kurulu olması gerekir.
+
+Stages
+= Bölümler
+
+Stages from an expansion need that expansion installed.
+= Genişleme paketi bölümleri için o paketin kurulu olması gerekir.
+
+Unlock every stage
+= Tüm bölümleri aç
+
+Hyper mode can be turned on for a ticked stage.
+= İşaretli bölümde Hyper modu açılabilir.
+
+Unlock every Hyper mode
+= Tüm Hyper modlarını aç
+
+Weapons and passive items
+= Silahlar ve pasif eşyalar
+
+A ticked one can be offered when you level up. Evolutions need no unlocking, so they aren't listed.
+= İşaretli olanlar seviye atlarken sunulabilir. Evrimlerin kilidi açılmaz, bu yüzden listede yoklar.
+
+Arcanas also need the Randomazzo relic, and Darkanas the Darkasso.
+= Arkanalar ayrıca Randomazzo kutsal emanetini, Darkanalar Darkasso'yu gerektirir.
+
+Unlock every Arcana
+= Tüm Arkanaları aç
+
+Relics open up parts of the game such as Arcanas, Limit Break and new stages, so tick only what you want to skip ahead to.
+= Kutsal emanetler Arkanalar, Limit Break ve yeni bölümler gibi oyun kısımlarını açar; yalnızca öne almak istediklerini işaretle.
+
+Every save starts with this one.
+= Her kayıt bununla başlar.
+
+Dead Cells save: its checksum and compression are handled for you. A run in progress is kept as it is, so change things between runs.
+= Dead Cells kaydı: sağlama toplamı ve sıkıştırma senin için halledilir. Süren oyun olduğu gibi kalır, bu yüzden değişiklikleri oyunlar arasında yap.
+
+Game screen: characters, items and weapons unlocked by name, the highest Danger level of every character, and the materials, level and stats of the run in progress
+= Oyun ekranı: açılan karakterler, eşyalar ve silahlar adlarıyla, her karakterin en yüksek tehlike seviyesi ve süren oyunun malzemeleri, seviyesi ve özellikleri
+
+Game screen: runes, Boss Stem Cells, every blueprint by name, the Legendary Forge, Boss Rush, outfits and statistics. The checksum is worked out again on save
+= Oyun ekranı: rünler, Boss Kök Hücreleri, adlarıyla tüm planlar, Efsanevi Demirhane, Boss Rush, kıyafetler ve istatistikler. Sağlama toplamı kaydederken yeniden hesaplanır
+
+Game screen: coins, power-up ranks, golden eggs, and every character, stage, weapon, Arcana and relic by name. The checksum is worked out again on save.
+= Oyun ekranı: altınlar, güçlendirme kademeleri, altın yumurtalar ve adlarıyla tüm karakterler, bölümler, silahlar, Arkanalar ve kutsal emanetler. Sağlama toplamı kaydederken yeniden hesaplanır.
+
+# # src/game_ui/brotato.rs
+
+Brotato
+= Brotato
+
+Dead Cells
+= Dead Cells
+
+Crash Zone
+= Crash Zone
+
+The Abyss
+= The Abyss
+
+The Jungle
+= The Jungle
+
+# # src/game_ui/dead_cells.rs
+
+Weapons and skills
+= Silahlar ve beceriler
+
+Mutations
+= Mutasyonlar
+
+Aspects
+= Özellikler
+
+Newer additions
+= Daha yeni eklenenler
+
+# src/game_ui/noita.rs
+
+A full flask or pouch holds 1000.
+= Dolu bir şişe ya da kese 1000 alır.
+
+Always cast
+= Her zaman kullanılır
+
+Container
+= Kap
+
+Every spell already has unlimited uses.
+= Tüm büyülerin kullanımı zaten sınırsız.
+
+Every spell in your wands and your bag can be cast without running out.
+= Asalarındaki ve çantandaki her büyü tükenmeden kullanılabilir.
+
+Flasks and pouches
+= Şişeler ve keseler
+
+Heal fully
+= Tamamen iyileştir
+
+Health and gold
+= Can ve altın
+
+Health is already full.
+= Can zaten dolu.
+
+Keep the capacity at least as high as the last slot in use. A spell set to always cast goes off with every shot.
+= Kapasiteyi en az kullanılan son yuva kadar tut. "Her zaman kullanılır" olarak işaretlenen büyü her atışta çalışır.
+
+Noita
+= Noita
+
+Powder pouch
+= Toz kesesi
+
+Sets health to the maximum.
+= Canı en yükseğe ayarlar.
+
+Spells in the bag
+= Çantadaki büyüler
+
+The game shows health as 25 times the number stored here.
+= Oyun canı burada kayıtlı sayının 25 katı olarak gösterir.
+
+This wand has no spells.
+= Bu asada büyü yok.
+
+Unlimited uses for every spell
+= Tüm büyüler için sınırsız kullanım
+
+Uses left
+= Kalan kullanım
+
+player.xml from the save00 folder. Close the game first.
+= save00 klasöründeki player.xml. Önce oyunu kapatın.
+
+Game screen: gold and health, each wand's statistics, every spell in your wands and bag by name (swap it for another, set its uses or make it always cast), and what the flasks and powder pouches hold (player.xml)
+= Oyun ekranı: altın ve can, her asanın değerleri, asalardaki ve çantadaki tüm büyüler adıyla (başkasıyla değiştir, kullanım sayısını ayarla ya da her zaman kullanılır yap) ve şişelerle toz keselerinin içeriği (player.xml)
+
+# src/game_ui/simple: Rogue Legacy 2
+
+Aether
+= Eter
+
+Burdens needed (1 = normal)
+= Gereken yükler (1 = normal)
+
+Enemy damage (1 = normal)
+= Düşman hasarı (1 = normal)
+
+Enemy health (1 = normal)
+= Düşman canı (1 = normal)
+
+First trait
+= Birinci özellik
+
+Second trait
+= İkinci özellik
+
+Game screen: gold, ore, aether and the Living Safe, the heir's name, class, weapon, talent, spell and traits, New Game Plus and the house rules (Player.rc2dat). The other files open as .NET data with every value by name
+= Oyun ekranı: altın, cevher, eter ve yaşayan kasa, varisin adı, sınıfı, silahı, yeteneği, büyüsü ve özellikleri, New Game Plus ve ev kuralları (Player.rc2dat). Diğer dosyalar her değeri adıyla gösteren .NET verisi olarak açılır
+
+Gold given to Charon
+= Kharon'a verilen altın
+
+Gold in the Living Safe
+= Yaşayan kasadaki altın
+
+Heir's name
+= Varisin adı
+
+Highest New Game Plus beaten
+= Bitirilen en yüksek New Game Plus
+
+House rules
+= Ev kuralları
+
+House rules on
+= Ev kuralları açık
+
+No contact damage
+= Temas hasarı yok
+
+No trait
+= Özellik yok
+
+No traits
+= Özellikler kapalı
+
+Speed while aiming (1 = normal)
+= Nişan alırken hız (1 = normal)
+
+Talent
+= Yetenek
+
+Player.rc2dat from AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves (.NET BinaryFormatter, changed in place). Gold, ore and aether, the current heir and the house rules. Close the game first.
+= Player.rc2dat, AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves (.NET BinaryFormatter, yerinde değiştirilir). Altın, cevher ve eter, şimdiki varis ve ev kuralları. Önce oyunu kapatın.
+
 # src/formats.rs
 
 Civilization VII save: unpacked for you and packed again on save. Each civilization's gold and influence are on the game screen; any other number can be found with Value search.
@@ -3565,9 +3980,6 @@ First village: stored resources
 Food
 = Yemek
 
-GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>: health, level, experience, money, recovery items and materials of each used slot. Slot checksums are written again on save.
-= Documents\My Games\NieR Replicant ver.1.22474487139...\Steam\<hesap> içinden GAMEDATA: kullanılan her slotun sağlığı, seviyesi, deneyimi, parası, iyileştirici eşyaları ve malzemeleri. Slot sağlama toplamları kaydederken yeniden yazılır.
-
 Gadgets unlocked
 = Açılan aletler
 
@@ -3997,20 +4409,11 @@ Item limit
 Kaine 1: materials
 = Kaine 1: malzemeler
 
-Kaine 1: recovery items
-= Kaine 1: iyileştirme eşyaları
-
 Kaine 2: materials
 = Kaine 2: malzemeler
 
-Kaine 2: recovery items
-= Kaine 2: iyileştirme eşyaları
-
 Kaine 3: materials
 = Kaine 3: malzemeler
-
-Kaine 3: recovery items
-= Kaine 3: iyileştirme eşyaları
 
 Karma
 = Karma
@@ -4084,26 +4487,14 @@ Money gain
 NieR (after ending D): materials
 = NieR (D sonundan sonra): malzemeler
 
-NieR (after ending D): recovery items
-= NieR (D sonundan sonra): iyileştirme eşyaları
-
 NieR 1: materials
 = NieR 1: malzemeler
-
-NieR 1: recovery items
-= NieR 1: iyileştirme eşyaları
 
 NieR 2: materials
 = NieR 2: malzemeler
 
-NieR 2: recovery items
-= NieR 2: iyileştirme eşyaları
-
 NieR 3: materials
 = NieR 3: malzemeler
-
-NieR 3: recovery items
-= NieR 3: iyileştirme eşyaları
 
 Pickup range
 = Toplama menzili
@@ -4326,9 +4717,6 @@ Each custom character's level, experience, attribute points and the six attribut
 
 RQProfile.sav from %LOCALAPPDATA%\\RoboQuest\\Saved\\SaveGames. Wrenches, difficulty, class and statistics.
 = %LOCALAPPDATA%\RoboQuest\Saved\SaveGames içindeki RQProfile.sav. Anahtarlar, zorluk, sınıf ve istatistikler.
-
-Raises every material this slot already holds (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries.
-= Bu slotun zaten sahip olduğu her malzemeyi (bitkiler, madenler, hayvan parçaları, makine parçaları, hurda) oyunun taşıdığı en yüksek değer olan 99'a yükseltir.
 
 Red orbs
 = Kırmızı küreler
@@ -8133,9 +8521,6 @@ Health (Endurance pool)
 
 Health (maximum)
 = Sağlık (azami)
-
-Health (shown value = stored x 25)
-= Sağlık (gösterilen değer = kayıtlı x 25)
 
 Health (stored)
 = Sağlık (kayıtlı)
@@ -12239,9 +12624,6 @@ The large key
 The level follows from experience; points not yet spent can be spent in the game. Vitality is the current value.
 = Seviye deneyimden gelir; harcanmamış puanlar oyunda harcanabilir. Canlılık mevcut değerdir.
 
-The lists themselves are in the Tree tab.
-= Listelerin kendisi Ağaç sekmesindedir.
-
 The load menu shows the name, LV and time from undertale.ini in the same folder; the game itself loads file0.
 = Yükleme menüsü adı, LV'yi ve zamanı aynı klasördeki undertale.ini dosyasından gösterir; oyunun kendisi file0'ı yükler.
 
@@ -14162,12 +14544,6 @@ Chapter 1
 Character & ship
 = Karakter ve gemi
 
-Characters bought
-= Satın alınan karakterler
-
-Characters unlocked
-= Açılan karakterler
-
 Charm notches
 = Tılsım yuvaları
 
@@ -15037,9 +15413,6 @@ Hyper modes
 INT
 = INT
 
-Ichiban
-= Ichiban
-
 In the party
 = Grupta
 
@@ -15099,9 +15472,6 @@ Item
 
 Item upgrades
 = Eşya yükseltmeleri
-
-Items found
-= Bulunan eşyalar
 
 JSON
 = JSON
@@ -16186,9 +16556,6 @@ Stagecoach armour
 Stagecoach wheels
 = Posta arabası tekerlekleri
 
-Stages unlocked
-= Açılan bölümler
-
 Stalwart Shell
 = Stalwart Shell
 
@@ -16533,12 +16900,6 @@ Weapon AT
 
 Weapon Modding
 = Silah modlama
-
-Weapons found
-= Bulunan silahlar
-
-Weapons unlocked
-= Açılan silahlar
 
 Weaversong
 = Weaversong
@@ -28433,9 +28794,6 @@ Game screen: coins, each brother's level, experience, HP, BP, Power, Defense, Sp
 Game screen: coins, extra prestige, landing permissions, and the health, food, water, oxygen, sleep and morale of every colonist and the condition of every bot. Checked on public saves
 = Oyun ekranı: jetonlar, ekstra prestij, iniş izinleri ile her kolonistin sağlığı, yiyeceği, suyu, oksijeni, uykusu ve morali ve her botun durumu. Herkese açık kayıtlarda denetlendi
 
-Game screen: coins, power-up ranks and what's unlocked; the checksum is worked out again on save.
-= Oyun ekranı: jetonlar, güçlendirme dereceleri ve açılanlar; sağlama toplamı kaydederken yeniden hesaplanır.
-
 Game screen: coins, removal and reroll tokens, spins, the floor, the rent due and the run's progress. The save's JSON lines are opened as one object keyed by each node's path and written back line by line. Checked on a public save
 = Oyun ekranı: jetonlar, kaldırma ve yeniden çevirme jetonları, çevirmeler, kat, ödenmesi gereken kira ve turun ilerlemesi. Kaydın JSON satırları, her düğümün yoluyla anahtarlanmış tek bir nesne olarak açılır ve satır satır geri yazılır. Herkese açık bir kayıtta denetlendi
 
@@ -28697,9 +29055,6 @@ Game screen: gold, experience, ability scores, hit points, alignment, skills and
 Game screen: gold, gems, facility and weapon materials, and each officer's attack, defence, health and weapon-compatibility stars. The encrypted save is opened and both checksums kept right. Checked on a public save
 = Oyun ekranı: altın, mücevherler, tesis ve silah malzemeleri ile her subayın saldırısı, savunması, sağlığı ve silah uyumluluk yıldızları. Şifreli kayıt açılır ve her iki sağlama toplamı doğru tutulur. Herkese açık bir kayıtta denetlendi
 
-Game screen: gold, health, each wand's statistics (mana, capacity, recharge, cast delay, spread) and its spells' uses left from player.xml. Checked on a public save
-= Oyun ekranı: altın, can, her asanın değerleri (mana, kapasite, yeniden dolum, atış gecikmesi, saçılma) ve büyülerinin kalan kullanımları, player.xml'den. Herkese açık bir kayıtta denendi
-
 Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secrets found and finished runs. Plain JSON; checked on a public save
 = Oyun ekranı: altın, demir, çelik, kan, jotunjarn, cevherler ve kan taşı, bulunan sırlar ve biten turlar. Düz JSON; herkese açık bir kayıtta denetlendi
 
@@ -28753,9 +29108,6 @@ Game screen: health, food, water, sleep, the five skills and the day count. Chec
 
 Game screen: health, hunger, sanity, temperature, time alive and the day count. The base64 and zlib wrapper is removed and put back, and the Lua text inside is edited by name (the whole world opens for Tree editing; profile opens as JSON). Checked on a public save
 = Oyun ekranı: sağlık, açlık, akıl sağlığı, sıcaklık, hayatta kalma süresi ve gün sayısı. base64 ve zlib sarmalı kaldırılır ve geri konur, içindeki Lua metni adlarıyla düzenlenir (tüm dünya Ağaç düzenlemesi için açılır; profil JSON olarak açılır). Herkese açık bir kayıtta denetlendi
-
-Game screen: health, level, experience and money of each used slot, plus recovery items and materials with a Max crafting materials button (99 each). Slot checksums are written again on save. Checked on a public save
-= Oyun ekranı: kullanılan her slotun sağlığı, seviyesi, deneyimi ve parası, ayrıca iyileştirme eşyaları ve malzemeler, Üretim malzemelerini en üste çıkar düğmesiyle (her biri 99). Slot sağlama toplamları kaydederken yeniden yazılır. Herkese açık bir kayıtta denetlendi
 
 Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (checked on a real early-access save; needs the compression library of any installed game, the same way the game reads it)
 = Oyun ekranı: sağlık, oksijen, yiyecek ve su azami değerleriyle, oyuncu envanteri ve her dolap, araç ve depolama kabı, kayıtta yerinde değiştirilir (gerçek bir erken erişim kaydında denetlendi; oyunun okuduğu gibi, kurulu herhangi bir oyunun sıkıştırma kitaplığını gerektirir)
@@ -29288,9 +29640,6 @@ Neighborhood.iff (one per neighbourhood: UserData, UserData2 …)
 OKAMI (all 30 save slots in one file)
 = OKAMI (30 kayıt yuvasının tamamı tek dosyada)
 
-Opens as .NET data: gold (GoldCollected), ore (EquipmentOreCollected) and aether (RuneOreCollected) in Player.rc2dat, with every other value by name. Values are changed in place; there is no checksum
-= .NET verisi olarak açılır: Player.rc2dat içinde altın (GoldCollected), cevher (EquipmentOreCollected) ve eter (RuneOreCollected), diğer tüm değerler adıyla. Değerler yerinde değiştirilir; sağlama toplamı yoktur
-
 Opens as JSON (with its byte-order mark kept): the session in each slot, every value by name. Most numbers are stored as text ("4355"), so keep them in quotes
 = JSON olarak açılır (bayt sırası işareti korunur): her yuvadaki oturum, her değer adıyla. Çoğu sayı metin olarak saklanır ("4355"), bu yüzden tırnak içinde bırakın
 
@@ -29323,9 +29672,6 @@ Opens as JSON: party, recruited stars, items, runes and story flags, every value
 
 Opens as JSON: the hex header and base64 wrapper are removed and put back, so every value is shown by name (health and special upgrades, keys, deaths, play time and the packed room, boss and item lists). Checked on a public save
 = JSON olarak açılır: onaltılık başlık ve base64 kabuğu çıkarılıp geri konur, böylece her değer adıyla gösterilir (can ve özel yükseltmeler, anahtarlar, ölümler, oynama süresi ve paketlenmiş oda, patron ve eşya listeleri). Herkese açık bir kayıtta denetlendi
-
-Opens as JSON: the run in progress and the progress file, every value by name
-= JSON olarak açılır: devam eden koşu ve ilerleme dosyası, her değer adıyla
 
 Opens as JSON: unlocks, progression and stats, every value by name. The save's AES encryption is removed and put back on save (saves up to version 1.0.17)
 = JSON olarak açılır: kilitler, ilerleme ve istatistikler, her değer adıyla. Kaydın AES şifrelemesi çıkarılır ve kaydederken geri konur
@@ -29431,9 +29777,6 @@ The emulator's save folder: Snes9x keeps <ROM name>.srm in Saves\\, bsnes and hi
 
 The emulator's save folder: mGBA and VisualBoyAdvance-M keep <ROM name>.sav next to the ROM (or in the save folder set in their options)
 = Emülatörün kayıt klasörü: mGBA ve VisualBoyAdvance-M <ROM name>.sav dosyasını ROM'un yanında (veya seçeneklerinde ayarlanan kayıt klasöründe) tutar
-
-The save's SHA-1 checksum and zlib packing are handled, so the unpacked data can be changed in the hex view or found with the value search (cells, gold) and saved back for the game to accept
-= Kaydın SHA-1 sağlama toplamı ve zlib paketlemesi işlenir, böylece açılmış veri hex görünümünde değiştirilebilir ya da değer aramasıyla (hücreler, altın) bulunabilir ve oyunun kabul edeceği şekilde geri kaydedilebilir.
 
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = Değer arama için açılır (bildiğiniz bir sayıyı bulun, sonra değiştirin); kaydederken yeniden paketlenir
@@ -39562,9 +39905,6 @@ This looks like an encrypted Kingdom Hearts III save, but the Steam account that
 FANTASIAN Neo Dimension save: one save slot is open, decrypted (Tools › Open another file in this archive lists the others). It is encrypted again on save and the other slots are left as they were.
 = FANTASIAN Neo Dimension kaydı: bir kayıt yuvası şifresi çözülmüş olarak açık (Araçlar › Bu arşivdeki başka bir dosyayı aç diğerlerini listeler). Kaydederken yeniden şifrelenir, diğer yuvalar olduğu gibi kalır.
 
-Dead Cells save: its checksum and compression are handled for you. The values inside are hxbit binary data, so use the value search to find gold or cells.
-= Dead Cells kaydı: sağlama toplamı ve sıkıştırma sizin için halledilir. İçindeki değerler hxbit ikili verisidir; altın veya hücreleri Değer araması ile bulun.
-
 DOOM Eternal save: decrypted with your Steam account and encrypted again on save. game.details carries a checksum the editor doesn't work out, so change values in profile.bin. Close the game first and turn Steam Cloud off for it.
 = DOOM Eternal kaydı: Steam hesabınızla şifresi çözüldü ve kaydederken yeniden şifrelenir. game.details düzenleyicinin hesaplamadığı bir sağlama toplamı taşır, bu yüzden değerleri profile.bin'de değiştirin. Önce oyunu kapatın ve onun için Steam Cloud'u kapatın.
 
@@ -40533,6 +40873,30 @@ Magic and abilities
 Learn all magic
 = Tüm büyüleri öğren
 
+Raises every material (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries. Ones this slot doesn't have yet are added too.
+= Her malzemeyi (bitkiler, madenler, hayvan parçaları, makine parçaları, hurda) oyundaki en yüksek değer olan 99'a yükseltir. Bu slotta henüz olmayanlar da eklenir.
+
+Seeds and crops
+= Tohumlar ve ürünler
+
+Bait and fish
+= Yemler ve balıklar
+
+Pick a level for a weapon you don't have to add it. Weapons you own can't be taken away.
+= Sahip olmadığın bir silahı eklemek için ona bir seviye seç. Sahip olduğun silahlar kaldırılamaz.
+
+Game screen: health, level, experience and money of each used slot, every weapon and its level, recovery items, seeds, crops, bait, fish and materials, with a Max crafting materials button (99 each)
+= Oyun ekranı: kullanılan her slotun sağlığı, seviyesi, deneyimi ve parası, bütün silahlar ve seviyeleri, iyileştirici eşyalar, tohumlar, ürünler, yemler, balıklar ve malzemeler; malzemeleri en üst sınıra (99'ar) çıkaran düğmeyle
+
+GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>: health, level, experience, money, weapons, items, seeds, crops, bait and fish of each used slot.
+= Documents\My Games\NieR Replicant ver.1.22474487139...\Steam\<hesap> içinden GAMEDATA: kullanılan her slotun sağlığı, seviyesi, deneyimi, parası, silahları, eşyaları, tohumları, ürünleri, yemleri ve balıkları.
+
+Raises the lumber, cloth, metals, glass, plastics, hides, stones, nails and wire in the bag to 500, the most it holds of each. High-density Metal, gems, ingots, insects and key items are left alone.
+= Çantadaki kereste, kumaş, metal, cam, plastik, deri, taş, çivi ve teli her biri için üst sınır olan 500'e çıkarır. High-density Metal'a, değerli taşlara, külçelere, böceklere ve anahtar eşyalara dokunulmaz.
+
+What the party carries, up to the most the bag holds of each. Items in the item box, gear and key items aren't in this list.
+= Grubun taşıdıkları, her eşya için çantanın üst sınırına kadar. Eşya kutusundakiler, ekipman ve anahtar eşyalar bu listede yok.
+
 A PC save (data000.sav and the other slots).
 = Bir PC kaydı (data000.sav ve diğer yuvalar).
 
@@ -40825,33 +41189,6 @@ Shuffle
 
 Uses left (-1: unlimited)
 = Kalan kullanım (-1: sınırsız)
-
-player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells (by its slot among the carried items; slots holding flasks stay empty) can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
-= save00 klasöründeki player.xml (önce oyunu kapatın). Altın ve can (oyun kayıtlı değerin 25 katını gösterir), her asanın değerleri ve her büyünün kalan kullanımı. Bir asanın büyüleri (taşınan eşyalar arasındaki yuvasına göre; şişe olan yuvalar boş kalır) burada eklenemez veya çıkarılamaz ve kapasitesi en az büyü sayısı kadar kalmalıdır. Yetenekler dosyanın içindeki varlıklardır, Ağaç'ta bulunur.
-
-Slot 1 spells
-= 1. yuvanın büyüleri
-
-Slot 2 spells
-= 2. yuvanın büyüleri
-
-Slot 3 spells
-= 3. yuvanın büyüleri
-
-Slot 4 spells
-= 4. yuvanın büyüleri
-
-Slot 5 spells
-= 5. yuvanın büyüleri
-
-Slot 6 spells
-= 6. yuvanın büyüleri
-
-Slot 7 spells
-= 7. yuvanın büyüleri
-
-Slot 8 spells
-= 8. yuvanın büyüleri
 
 # src/game_ui/last_epoch.rs
 
