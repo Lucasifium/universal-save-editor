@@ -124,7 +124,7 @@ Dead Rising Deluxe Remaster, Kunitsu-Gami) decrypt and open with their values, a
 older ones with the game's own key ("Autostrong": Resident Evil 2 and 3 from 2019 and 2020, Resident Evil 7 and Village, Devil May Cry 5), whose checksum is made again on save.
 
 **JSON saves with a key built into the game**: Megabonk (AES), Eiyuden Chronicle: Hundred Heroes
-(Triple-DES), Suikoden I & II HD Remaster (AES with a salt, which is kept), Bounty of One, Idle Slayer
+(Triple-DES), Bounty of One, Idle Slayer
 and CloverPit (XOR) open already decrypted, show every value by name, and are encrypted again on save.
 A key is only used when it gives back JSON.
 
@@ -266,7 +266,8 @@ The games with a screen of their own are listed under *Game screens* above.
 | Dragon Ball Xenoverse 2 | `DBXV2.sav` (AES-256-CTR with a second key inside, MD5 and header sums; zeni, TP medals and custom characters patched in place) | public samples |
 | Disgaea PC | `SAVE<n>.DAT` (XOR with a per-file key, `YKCMP_V1` byte compression; characters patched, then packed again) | public samples |
 | Hyperdimension Neptunia Re;Birth1 | `dataNNNN.sav` (plain data; credits and party stats patched, the MD5 in `dataNNNN.savslot` redone) | public samples |
-| Trials of Mana | `SDAT<nn>.sav` (Unreal GVAS; Lucre, item counts, level and total experience patched) | public samples |
+| Trials of Mana | `SDAT<nn>.sav` (Unreal GVAS; Lucre, level and total experience patched; the bag has a fixed place for every item, and an added one gets its type and its ring menu number) | public samples |
+| Triangle Strategy | `TRIANGLE_STRATEGY-SaveData_N.sav` (Unreal GVAS around one block, scrambled with a byte table made from its own SHA-1; read in order up to the edited values, and the SHA-1 is made again) | public saves |
 | Kingdom Hearts: Chain of Memories | `.sav` (GBA, four slots with a word-sum check; the checks are made again for each edited slot) | public sample |
 | Fire Emblem: The Blazing Blade | `.sav` (GBA, three slots with a 32-bit sum-and-xor check; the check is made again for each edited slot) | public sample |
 | Kingdom Come: Deliverance II | `.whs` (description XML, 32 KiB zlib pieces, an MD5 trailer; a tree of `[u16 id][u32 length]` records holding each soul and its inventory; the player's groschen and the counts of his item stacks patched in place; item names from the community item-id list) | public samples |
@@ -275,7 +276,21 @@ The games with a screen of their own are listed under *Game screens* above.
 | Paper Mario: The Thousand-Year Door | `.gci` (GameCube, four slots with a byte-sum check and its complement; both are made again for each edited slot) | public sample |
 | Super Mario RPG: Legend of the Seven Stars | `.srm` / `.sav` (SNES, four slots with a byte-sum check; the sum is made again for each edited slot) | public sample |
 | Grand Theft Auto IV | `SGTA400` … `SGTA414` (32 `BLOCK` sections and a byte sum; money, health, armor, ammo and statistics patched in place, the sum moved by the change) | a public save |
-| The Last Remnant | plain `savegame00`… (1,719,936 bytes, `SAVE`; gold, Battle Rank, play time and kills patched in place, the SHA-1 at 0x0C rewritten) | a public save |
+| Dragon Quest Builders 2 | `CMNDAT.BIN` (`aerC` header, zlib; numbers patched in place, new items go to free bag slots, the file keeps its size) | public saves of both layouts |
+| Trails through Daybreak I and II, Trails beyond the Horizon, Trails in the Sky 1st and 2nd Chapter | `user.dat` (one zstd frame with its length in the header, or plain) or `savedata` of the 2nd Chapter (that frame with the picture and text of the slot); numbers patched in place, the CRC-32 at 0x08 rewritten | public saves of all five games |
+| Suikoden I & II HD Remaster | `DataN` in `gsd1` and `gsd2` (AES-256-CBC JSON; the salt is kept, and only the numbers that changed are written into the text) | public saves |
+| Trails into Reverie | `saveNNN.dat` (plain or one zstd frame; five bags of 16-byte records, the first is the one in use; the CRC-32 at 0x0C rewritten). Files of the Clouded Leopard release add a signature and aren't opened | public saves |
+| Tokyo Xanadu eX+ | `saveNNN.dat` (1,408,880 bytes, no checksum; two copies of the game, of which the first is edited; bags of 16-byte records as in Trails into Reverie, the first is the one in use) | public saves |
+| Trails of Cold Steel (PC) | `saveNNN.dat` (460,992 bytes, no checksum; a bag of 36-byte records ended by item number 9999) | public saves |
+| Trails in the Sky, SC and the 3rd (original releases) | `SVDATnnn.SAV` (212,160, 177,184 and 184,176 bytes, no checksum; a bag of item and count pairs ended by zeros; in SC and the 3rd the experience follows a changed level) | public saves |
+| Trails of Cold Steel II, III and IV (PC) | `saveNNN.dat`, `autosaveNN.dat` (493,976, 1,311,424 and 1,463,976 bytes; three bags of 32-byte records, the first is the one in use; the experience follows a changed level; the CRC-32 at 0x0C of IV rewritten) | public saves |
+| Trails from Zero, Zero no Kiseki KAI | the containers of Trails to Azure; in the KAI release the party is 4 bytes earlier and the rest 0x1008 later | public saves of the KAI release |
+| Trails to Azure, Ao no Kiseki KAI | `savedata.dat` (one zstd frame, or plain) and `NNN_save.bin` (AES-128-CBC); the bag is one list of item numbers and counts, rewritten when an item is added or removed; both checksums at the end rewritten | public save of the NISA release |
+| Stranger of Paradise: Final Fantasy Origin | `SAVEDATA.BIN` (AES-128-CBC over the whole file; fixed offsets, numbers patched in place) | public save |
+| Secret of Mana (2018) | `slot_NN.sav`, `slot_auto.sav` (`MRDA`, named records without a checksum; numbers patched in place) | public saves |
+| Final Fantasy III (3D Remake) | `SAVE.BIN` (three slots 0x3B40 bytes apart and the quicksave at 0xB1C0; gil, character records and bag entries patched in place, new items put in the first free bag entry, each slot's word sum made again) | a public save |
+| Final Fantasy IV: The After Years | `SAVE.BIN` (33 slots of 0x42F0 bytes; gil, character records and bag entries patched in place, new items put behind the last bag entry, each slot's word sum made again) | a public save |
+| The Last Remnant | plain `savegame00`… (1,719,936 bytes, `SAVE`; gold, Battle Rank, play time, kills and the 12-byte item records at 0x209EC patched in place, the SHA-1 at 0x0C rewritten) | a public save |
 | Mount & Blade: Warband | `sg00.sav` … `sg08.sav` (`WRDR` record stream, read to its end; numbers patched in place) | public samples |
 | Palworld (older) | `.sav` with `PlZ` header | round-trip tests (newer `PlM` saves are covered by the Palworld row) |
 
