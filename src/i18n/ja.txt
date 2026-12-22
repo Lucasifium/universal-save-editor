@@ -2666,9 +2666,6 @@ Bring it back from Value search
 Watches the file and refines with the test chosen in Value search as soon as the game writes it again
 = ファイルを監視し、ゲームが再び書き込んだらすぐに「値の検索」で選んだテストで絞り込みます
 
-No luck? Try another number type, or
-= うまくいかない場合は、別の数値型を試すか、
-
 The game saved, but you have unsaved changes here, so refining stopped. Revert or save them, then refine.
 = ゲームは保存されましたが、こちらに未保存の変更があるため、絞り込みを停止しました。変更を破棄または保存してから絞り込んでください。
 
@@ -30126,9 +30123,6 @@ type a name for the backup
 {0} other files (routes, tutorials, run info) are in the pack too: Tools › Open another file in this archive.
 = パックには他に {0} 個のファイル（ルート、チュートリアル、プレイ情報）も入っています：ツール › このアーカイブ内の別のファイルを開く
 
-{0} places hold that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left.
-= その数値を持つ位置が {0} か所あります。ゲーム内で数値を変えて（使うか稼ぐかして）保存し、新しい数値を入力して「絞り込み」を押してください。数か所になるまで繰り返します。
-
 {0} s. Big saves take a moment.
 = {0} 秒。大きなセーブデータは少し時間がかかります。
 
@@ -42856,6 +42850,96 @@ These are the game's own variable names; values inside characters or other objec
 Ren'Py persistent data
 = Ren'Pyの共有データ
 
+All differences
+= すべての違い
+
+Another save of this game has {0} named values, but it isn't the same size, so they may sit elsewhere in this one.
+= このゲームの別のセーブデータに名前付きの値が {0} 個ありますが、サイズが違うため、このデータでは別の位置にある可能性があります。
+
+Any number
+= すべての数値型
+
+Check against which save?
+= どのセーブデータで確認しますか？
+
+Checked against {0}: {1} › {2} possible locations.
+= {0} で確認しました: 候補 {1} › {2} か所。
+
+Don't know the name? Tools › Compare with another save lists what changed between an older save and this one.
+= 名前が分からない場合は、ツール › 別のセーブデータと比較 で、以前のセーブデータとこのデータの違いを一覧できます。
+
+Don't use them here
+= ここでは使わない
+
+Every place in the file is still possible. Change the value in the game, save, then refine with Increased, Decreased or Changed.
+= まだファイル内のすべての位置が候補です。ゲーム内で値を変えて保存し、「増加」「減少」「変化」で絞り込んでください。
+
+Higher in the other save
+= もう一方のほうが大きい
+
+Looks for the number in every size and as a decimal number, so you don't have to know how the game stores it
+= あらゆるサイズの整数と小数で数値を探します。ゲームでの保存形式を知らなくても使えます
+
+Lower in the other save
+= もう一方のほうが小さい
+
+No luck? Untick Aligned or try Big-endian. A game can also keep its number multiplied or hidden: start with Unknown starting value instead, or
+= うまくいかない場合は、「アラインあり」を外すか「ビッグエンディアン」を試してください。数値が何倍かにされていたり、隠されていたりすることもあります。その場合は「不明な開始値」から始めるか、
+
+Nothing holds that number. Untick Aligned, try Big-endian below, or start with Unknown starting value. Some games keep a number multiplied (12.50 as 1250) or as text.
+= その数値は見つかりません。「アラインあり」を外すか、下の「ビッグエンディアン」を試すか、「不明な開始値」から始めてください。数値を何倍かにして（12.50 を 1250 として）、または文字として保存するゲームもあります。
+
+Part of a name or a value. For numbers: =250 finds exactly 250, >100 and <5 more or less, 10..20 a range. Put a name in front to look only there: gold >100
+= 名前または値の一部。数値の場合、=250 はちょうど 250、>100 と <5 はより大きい・より小さい、10..20 は範囲を探します。前に名前を付けるとそこだけを探します: gold >100
+
+Pick an older or newer save of the same game. The test above is applied to that save, and only the places that pass it are kept; this save stays open.
+= 同じゲームの以前または以後のセーブデータを選んでください。上の条件をそのデータに当てはめ、合う位置だけを残します。このセーブデータは開いたままです。
+
+Refine with another save…
+= 別のセーブデータで絞り込む…
+
+The editor doesn't know this format, so the names are places in the file and the numbers are its best guess. Click a place to see it in the grid and name it.
+= この形式には対応していないため、名前はファイル内の位置、数値は推定です。位置をクリックすると、グリッドで確認して名前を付けられます。
+
+The packed data in this file can be read, but not changed: the file has a checksum or layout of its own that the editor can't write to match, so the game would refuse it.
+= このファイルの圧縮データは読めますが、変更はできません。独自のチェックサムか構造があり、エディターでは合わせて書き込めないため、ゲームに拒否されます。
+
+The two saves differ in size, so a value may sit in another place in each.
+= 2 つのセーブデータはサイズが違うため、値の位置がそれぞれ違う可能性があります。
+
+These names come from another save of this game. Check that the numbers look right before you change one: some games move their data around.
+= これらの名前は、このゲームの別のセーブデータのものです。データの位置が変わるゲームもあるので、変更する前に数値が正しいか確認してください。
+
+This is a picture ({0}), not a save. Games often keep one next to the save it was taken for: look for a file with a similar name.
+= これは画像（{0}）で、セーブデータではありません。対応するセーブデータの隣に置かれていることが多いので、似た名前のファイルを探してください。
+
+This is a program or one of its libraries, not a save.
+= これはプログラムかそのライブラリで、セーブデータではありません。
+
+This is a {0} archive. Unpack it first, then open the files inside.
+= これは {0} アーカイブです。先に展開してから、中のファイルを開いてください。
+
+This save is plain text. Find a number or a name you know, change it here and save; leave the lines and punctuation around it as they are.
+= このセーブデータはテキスト形式です。知っている数値や名前を探し、ここで変更して保存してください。前後の行や記号はそのままにしてください。
+
+Try them here
+= ここで試す
+
+there is more data after this part and nothing the editor knows says where it starts, so a changed file wouldn't load
+= この部分の後にもデータがあり、その開始位置がどこに記録されているか分からないため、変更したファイルは読み込めなくなります
+
+this file has a checksum or signature the editor can't work out, so the game would refuse a changed file
+= このファイルにはエディターで計算できないチェックサムか署名があるため、変更したファイルはゲームに拒否されます
+
+{0} places hold that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left. Have an older save with another number? Type that number and press Refine with another save.
+= その数値を持つ位置が {0} か所あります。ゲーム内で数値を変えて（使うか稼ぐかして）保存し、新しい数値を入力して「絞り込み」を押してください。数か所になるまで繰り返します。数値が違う以前のセーブデータがあれば、その数値を入力して「別のセーブデータで絞り込む」を押してください。
+
+{0} possible locations
+= 候補 {0} か所
+
+The start of this file holds a number the editor doesn't know. If the game refuses the changed save, that number is probably a checksum: restore the backup.
+= このファイルの先頭に、エディターの知らない数値があります。変更したセーブデータをゲームが受け付けない場合、それはおそらくチェックサムです。バックアップを復元してください。
+
 Minor
 = 小
 
@@ -42909,4 +42993,3 @@ Naninovel
 
 Twine
 = Twine
-
