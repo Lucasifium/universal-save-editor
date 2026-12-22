@@ -1,0 +1,28 @@
+name = "Darksiders"
+tab = "Hero"
+accent = [170, 60, 50]
+kind = "Darksiders save"
+markers = ["/Saves"]
+subtitle = '''Warmastered Edition: one file holds every slot. Original game: dssave*.dsav, one file for each slot. Health and wrath go up to what the stones you found allow. Close the game first.'''
+tiles = []
+
+[[tables]]
+title = "Saves"
+path = "/Saves"
+cols = [
+    ["Souls", "/Souls"],
+    ["Health", "/Health"],
+    ["Wrath", "/Wrath"],
+    ["Difficulty", "/Difficulty"],
+    ["Hours played", "/Hours played"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [["Level", "/Level"]]
+
+[[tables]]
+title = "Wrath powers"
+path = "/Wrath powers"
+cols = [["Level", "/Level"]]

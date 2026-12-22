@@ -637,4 +637,10 @@ mod tests {
         assert_eq!(d.to_bytes().unwrap(), raw);
         println!("{}", doc.view.pointer("/_inventory/_params/_money").map(|v| v.to_string()).unwrap_or_default());
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }

@@ -10,6 +10,7 @@
 use super::fields::{Builder, Checksum};
 use super::n64data::{add, mm, swap32};
 use crate::tree::TreeDoc;
+use serde_json::Value;
 
 pub const KIND: &str = "Majora's Mask save";
 const FLA: usize = 0x20000;
@@ -154,7 +155,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("no Majora's Mask slot has been started".into());
     }
     let fix = if at == SUM_JAPAN { fix_japan } else { fix_west };
-    Ok(b.finish(KIND, Checksum::Touched(fix)).with_note(crate::i18n::tr("Close the emulator first. Health is in sixteenths of a heart. When a slot has an owl-statue save, that is the save the game loads, so it is the one shown and edited. Each edited save's sum is made again and its backup copy is updated.")))
+    let mut doc = b.finish(KIND, Checksum::Touched(fix));
+    doc.rule(std::sync::Arc::new(super::zelda64::MagicMeter));
+    doc.rule(std::sync::Arc::new(Holders));
+    Ok(doc.with_note(crate::i18n::tr("Close the emulator first. Health is in sixteenths of a heart. When a slot has an owl-statue save, that is the save the game loads, so it is the one shown and edited. Each edited save's sum is made again and its backup copy is updated.")))
 }
 
 fn fix_west(d: &mut Vec<u8>, touched: &[usize]) {
@@ -163,6 +167,35 @@ fn fix_west(d: &mut Vec<u8>, touched: &[usize]) {
 
 fn fix_japan(d: &mut Vec<u8>, touched: &[usize]) {
     fix(d, touched, SUM_JAPAN)
+}
+
+/// Rupees, bombs and arrows stay within what the wallet, the bag and the quiver hold: what holds
+/// them, what is held, and how many each holds.
+const HOLDERS: [(&str, &str, [(&str, i64); 4]); 3] = [
+    ("/Inventory/Equipment/Wallet", "/General/Rupees", [("Wallet", 99), ("Adult Wallet", 200), ("Giant Wallet", 500), ("", 500)]),
+    ("/Inventory/Equipment/Bomb Bag", "/Inventory/Quantities/Bombs", [("-", 0), ("Bomb Bag", 20), ("Big Bomb Bag", 30), ("Biggest Bomb Bag", 40)]),
+    ("/Inventory/Equipment/Quiver", "/Inventory/Quantities/Arrows", [("-", 0), ("Quiver", 30), ("Large Quiver", 40), ("Largest Quiver", 50)]),
+];
+
+#[derive(Debug)]
+struct Holders;
+
+impl crate::tree::Rules for Holders {
+    fn derived(&self, ptr: &str, view: &Value) -> Vec<(String, Value)> {
+        HOLDERS
+            .iter()
+            .filter_map(|(holder, held, sizes)| {
+                let slot = ptr.strip_suffix(holder).or_else(|| ptr.strip_suffix(held))?;
+                let size = view.pointer(&format!("{slot}{holder}"))?.as_str()?;
+                let most = sizes.iter().find(|s| s.0 == size)?.1;
+                let at = format!("{slot}{held}");
+                (view.pointer(&at)?.as_i64()? > most).then(|| (at, most.into()))
+            })
+            .collect()
+    }
+    fn check(&self, _ptr: &str, _v: &Value, _view: &Value) -> Result<(), String> {
+        Ok(())
+    }
 }
 
 /// Keeps the values the game derives from others in step, then the sum and the backup copy.
@@ -175,31 +208,12 @@ fn fix(d: &mut Vec<u8>, touched: &[usize], at: usize) {
         }
         let has = |o: usize| touched.contains(&(base + o));
         let u16_at = |d: &[u8], o: usize| u16::from_be_bytes([d[base + o], d[base + o + 1]]);
-        if has(0x38) {
-            let level = d[base + 0x38];
-            d[base + 0x40] = u8::from(level > 0);
-            d[base + 0x41] = u8::from(level == 2);
-        }
         if has(0x38) || has(0x39) {
             let cap = match d[base + 0x38] { 0 => 0, 1 => 48, _ => 96 };
             d[base + 0x39] = d[base + 0x39].min(cap);
         }
         if has(0x34) || has(0x42) {
             d[base + 0xd3] = if d[base + 0x42] != 0 { (u16_at(d, 0x34) / 16) as u8 } else { 0 };
-        }
-        // Rupees, bombs and arrows above what the wallet, bag and quiver hold.
-        let wallet = [99u16, 200, 500][((d[base + 0xba] >> 4) & 3).min(2) as usize];
-        if has(0x3a) || has(0x3b) || has(0xba) {
-            let rupees = u16_at(d, 0x3a).min(wallet);
-            d[base + 0x3a..base + 0x3c].copy_from_slice(&rupees.to_be_bytes());
-        }
-        let bag = [0u8, 20, 30, 40][((d[base + 0xbb] >> 3) & 3) as usize];
-        let quiver = [0u8, 30, 40, 50][(d[base + 0xbb] & 3) as usize];
-        if has(0xa6) || has(0xbb) {
-            d[base + 0xa6] = d[base + 0xa6].min(bag);
-        }
-        if has(0xa1) || has(0xbb) {
-            d[base + 0xa1] = d[base + 0xa1].min(quiver);
         }
         let sum = sum_of(d, base, len, at).to_be_bytes();
         d[base + at..base + at + 2].copy_from_slice(&sum);
@@ -281,5 +295,11 @@ mod tests {
             n += 1;
         }
         println!("{n} saves");
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
     }
 }

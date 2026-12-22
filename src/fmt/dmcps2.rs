@@ -95,4 +95,10 @@ mod tests {
         assert_eq!(u32::from_le_bytes(out[0x634..0x638].try_into().unwrap()), 123456);
         assert!(looks(&out));
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("slot", &slot(), 30);
+    }
 }

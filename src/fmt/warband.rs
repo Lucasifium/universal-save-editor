@@ -1029,4 +1029,12 @@ pub(crate) mod tests {
         println!("{} -> {}; {changed} bytes changed", before.pointer("/Player/Gold").unwrap(), again.view.pointer("/Player/Gold").unwrap());
         assert!(changed <= 40 && out.len() == raw.len());
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+        crate::edit_fuzz::edits_hold("made_up", &made_up(true), 30);
+        crate::edit_fuzz::edits_hold("made_up", &made_up(false), 30);
+    }
 }

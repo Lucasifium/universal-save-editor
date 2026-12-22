@@ -2,7 +2,7 @@ name = "Dead Age 2"
 tab = "Camp"
 accent = [140, 160, 60]
 markers = ["/camp/playerResorces", "/persistentManager/medals"]
-subtitle = 'Save1.json (one file per slot) from AppData\LocalLow\SilentDreams\DeadAge2. Level, experience, talent and attribute points, health and stamina of the party and the people in your camp, and the medals kept between runs. Close the game first.'
+subtitle = 'Save1.json (one file per slot) from AppData\LocalLow\SilentDreams\DeadAge2. Level, experience, talent and attribute points, health and stamina of the party and the people in your camp, the ammo, crafting parts and consumables in storage, and the medals kept between runs. Close the game first.'
 tiles = [
     ["Medals", "/persistentManager/medals"],
 ]
@@ -31,4 +31,31 @@ cols = [
     ["Attribute points", "/attributePoints"],
     ["Health", "/healthPoints"],
     ["Stamina", "/stamina"],
+]
+
+[[tables]]
+title = "Storage"
+path = "/camp/partyStorage"
+name = ["/itemType"]
+cols = [
+    ["Count", "/currentStack"],
+]
+only = ["AmmoPistol", "AmmoRifle", "AmmoShotgun", "AmmoHunter", "AmmoGrenadier", "CraftingAmmoParts", "CraftingSpecialAmmoParts", "CraftingArmorParts", "CraftingWeaponParts", "CraftingMedicalParts", "ConsumableFood", "ConsumableDrink", "ConsumableHerb", "ConsumableMedipack", "ConsumableCombatSyringe", "ConsumableSpecial"]
+names = [
+    ["AmmoPistol", "Pistol ammo"],
+    ["AmmoRifle", "Rifle ammo"],
+    ["AmmoShotgun", "Shotgun ammo"],
+    ["AmmoHunter", "Hunting ammo"],
+    ["AmmoGrenadier", "Grenades"],
+    ["CraftingAmmoParts", "Ammo parts"],
+    ["CraftingSpecialAmmoParts", "Special ammo parts"],
+    ["CraftingArmorParts", "Armor parts"],
+    ["CraftingWeaponParts", "Weapon parts"],
+    ["CraftingMedicalParts", "Medical parts"],
+    ["ConsumableFood", "Food"],
+    ["ConsumableDrink", "Drink"],
+    ["ConsumableHerb", "Herb"],
+    ["ConsumableMedipack", "Medipack"],
+    ["ConsumableCombatSyringe", "Combat syringe"],
+    ["ConsumableSpecial", "Special consumable"],
 ]

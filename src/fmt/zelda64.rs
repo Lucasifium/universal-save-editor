@@ -8,6 +8,7 @@
 use super::fields::{Builder, Checksum};
 use super::n64data::{add, oot};
 use crate::tree::TreeDoc;
+use serde_json::Value;
 
 pub const KIND: &str = "Ocarina of Time save";
 const SRAM: usize = 0x8000;
@@ -112,7 +113,49 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if used == 0 {
         return Err("no Ocarina of Time file has been started".into());
     }
-    Ok(b.finish(KIND, Checksum::Touched(fix)).with_note(crate::i18n::tx("Close the emulator first. Health is in sixteenths of a heart. Each edited file's sum is made again and its backup copy is updated.")))
+    let mut doc = b.finish(KIND, Checksum::Touched(fix));
+    doc.rule(std::sync::Arc::new(MagicMeter));
+    Ok(doc.with_note(crate::i18n::tx("Close the emulator first. Health is in sixteenths of a heart. Each edited file's sum is made again and its backup copy is updated.")))
+}
+
+/// The magic meter holds nothing, 48 or 96 depending on its level, and the level comes with the
+/// marks of having been given it.
+#[derive(Debug)]
+pub(super) struct MagicMeter;
+
+impl MagicMeter {
+    fn most(ptr: &str, view: &Value) -> Option<i64> {
+        view.pointer(&format!("{ptr} Level")).and_then(Value::as_str).map(|l| match l {
+            "Double" => 96,
+            "Normal" => 48,
+            _ => 0,
+        })
+    }
+}
+
+impl crate::tree::Rules for MagicMeter {
+    fn derived(&self, ptr: &str, view: &Value) -> Vec<(String, Value)> {
+        let Some(meter) = ptr.strip_suffix(" Level").filter(|p| p.ends_with("/General/Magic")) else { return vec![] };
+        let (Some(most), Some(now)) = (Self::most(meter, view), view.pointer(meter).and_then(Value::as_i64)) else { return vec![] };
+        let mut out = vec![];
+        if now > most {
+            out.push((meter.to_string(), most.into()));
+        }
+        let general = meter.trim_end_matches("/Magic");
+        for (mark, on) in [("Magic acquired", most > 0), ("Double Magic acquired", most == 96)] {
+            let at = format!("{general}/{mark}");
+            if view.pointer(&at).is_some() {
+                out.push((at, if on { "Yes" } else { "No" }.into()));
+            }
+        }
+        out
+    }
+    fn check(&self, ptr: &str, v: &Value, view: &Value) -> Result<(), String> {
+        match Self::most(ptr, view).filter(|_| ptr.ends_with("/General/Magic")) {
+            Some(most) if v.as_i64() > Some(most) => Err(format!("must be between 0 and {most}")),
+            _ => Ok(()),
+        }
+    }
 }
 
 fn fix(d: &mut Vec<u8>, touched: &[usize]) {
@@ -205,5 +248,11 @@ mod tests {
             n += 1;
         }
         println!("{n} saves checked");
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
     }
 }

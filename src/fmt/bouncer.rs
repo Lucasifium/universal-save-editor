@@ -109,7 +109,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.bits(&[n, &name, "Life Up"], o + 0x120 + c * 2, Kind::U8, 0, 4, 0, 0, 7);
             b.bits(&[n, &name, "Power Up"], o + 0x120 + c * 2, Kind::U8, 4, 4, 0, 0, 7);
             b.bits(&[n, &name, "Defence Up"], o + 0x121 + c * 2, Kind::U8, 0, 4, 0, 0, 7);
-            b.pick_bits(&[n, &name, "Rank"], o + 0x121 + c * 2, Kind::U8, 4, 4, &ranks);
+            // Worked out by `fix`.
+            if let Some(rank) = RANKS.get(usize::from(slot[0x121 + c * 2] >> 4)) {
+                b.info(&[n, &name, "Rank"], *rank);
+            }
             for (bit, sk) in SKILLS[c].iter().enumerate() {
                 if !sk.is_empty() {
                     flag(&mut b, &[n, &name, sk], o + 0x126 + c * 2, bit as u32);
@@ -205,5 +208,11 @@ mod tests {
         assert_eq!(u32::from_le_bytes([out[0x14c], out[0x14d], out[0x14e], out[0x14f]]), 1300);
         assert_eq!(out[0x121] >> 4, 1);
         assert!(valid(&out[..SLOT]));
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
     }
 }

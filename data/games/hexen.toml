@@ -1,0 +1,36 @@
+name = "Hexen"
+tab = "Hero"
+accent = [110, 80, 50]
+kind = "Hexen save"
+markers = ["/Hero/Blue mana"]
+subtitle = '''The .hxs file of a save. Mana, weapons and carried items. Close the game first.'''
+tiles = [
+    ["Class", "/Hero/Class"],
+    ["Health", "/Hero/Health"],
+]
+
+[[sections]]
+title = "Hero"
+rows = [
+    ["Class", "/Hero/Class"],
+    ["Health", "/Hero/Health"],
+    ["Blue mana", "/Hero/Blue mana"],
+    ["Green mana", "/Hero/Green mana"],
+    ["Weapon pieces", "/Hero/Weapon pieces"],
+]
+
+[[sections]]
+title = "Save"
+rows = [
+    ["Title", "/Save/Title"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [["Owned", "/Owned"]]
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"

@@ -1,0 +1,42 @@
+name = "Psychonauts"
+tab = "Raz"
+accent = [150, 90, 50]
+kind = "Psychonauts save"
+markers = ["/Raz/Arrowheads"]
+subtitle = '''SavedGame0 and up, in the Profiles folder. Mental health, ammo, arrowheads and what Raz carries. Close the game first.'''
+tiles = [
+    ["Rank", "/Raz/Rank"],
+    ["Arrowheads", "/Raz/Arrowheads"],
+    ["Mental health", "/Raz/Mental health"],
+]
+
+[[sections]]
+title = "Raz"
+rows = [
+    ["Mental health", "/Raz/Mental health"],
+    ["Maximum mental health", "/Raz/Maximum mental health"],
+    ["Lives", "/Raz/Lives"],
+    ["Psi Blast ammo", "/Raz/Psi Blast ammo"],
+    ["Maximum Psi Blast ammo", "/Raz/Maximum Psi Blast ammo"],
+    ["Confusion ammo", "/Raz/Confusion ammo"],
+]
+
+[[sections]]
+title = "Carried"
+rows = [
+    ["Arrowheads", "/Raz/Arrowheads"],
+    ["PSI Cards", "/Raz/PSI Cards"],
+    ["PSI Challenge Cores", "/Raz/PSI Challenge Cores"],
+    ["Mental cobwebs", "/Raz/Mental cobwebs"],
+    ["Brains carried", "/Raz/Brains carried"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Rank", "/Raz/Rank"],
+    ["Vaults opened", "/Raz/Vaults opened"],
+    ["Emotional baggage sorted", "/Raz/Emotional baggage sorted"],
+    ["Brains returned", "/Raz/Brains returned"],
+    ["Place and time", "/Save/Place and time"],
+]

@@ -125,4 +125,10 @@ mod tests {
         assert_eq!(scrap_spots(&p2).len(), 2);
         assert_eq!(u32_at(&p2, 0).unwrap() ^ crc(&p2[4..]), 0x1234_5678);
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }

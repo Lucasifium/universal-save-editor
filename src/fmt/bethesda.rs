@@ -99,7 +99,7 @@ fn reads_as_cp1251(b: &[u8]) -> bool {
     high >= 2 && !mixed && b.iter().filter(|&&c| c >= 0x80).all(|&c| cyrillic(c)) && b.windows(2).any(|w| w[0] >= 0x80 && w[1] >= 0x80)
 }
 
-fn cp1251(b: u8) -> char {
+pub(super) fn cp1251(b: u8) -> char {
     let c = match b {
         0xC0..=0xFF => 0x0410 + (b as u32 - 0xC0),
         0xA8 => 0x0401,
@@ -2204,5 +2204,13 @@ mod tests {
                 o += h + l1;
             }
         }
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("synthetic_save", &synthetic_save(b"Player"), 30);
+        crate::edit_fuzz::edits_hold("synthetic_save_with_items", &synthetic_save_with_items(true), 30);
+        crate::edit_fuzz::edits_hold("synthetic_save_with_items", &synthetic_save_with_items(false), 30);
     }
 }

@@ -1,0 +1,24 @@
+name = "Darksiders II"
+tab = "Hero"
+accent = [120, 80, 170]
+kind = "Darksiders II save"
+markers = ["/Hero/Gilt"]
+subtitle = '''dssave*.dsav, one file for each slot, from the original game or the Deathinitive Edition. Skills you have learned can hold up to three points. Close the game first.'''
+tiles = [
+    ["Level", "/Hero/Level"],
+    ["Hours played", "/Hero/Hours played"],
+]
+
+[[sections]]
+title = "Inventory"
+rows = [
+    ["Gilt", "/Hero/Gilt"],
+    ["Boatman coins", "/Hero/Boatman coins"],
+    ["Health potions", "/Hero/Health potions"],
+    ["Wrath potions", "/Hero/Wrath potions"],
+]
+
+[[lists]]
+title = "Skills"
+path = "/Skills"
+shape = "map"

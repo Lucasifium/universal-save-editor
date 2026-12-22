@@ -1,0 +1,50 @@
+name = "Shadowgrounds: Survivor"
+tab = "Survivors"
+accent = [120, 60, 50]
+kind = "Shadowgrounds: Survivor save"
+markers = ["/Marine/Weapon parts"]
+subtitle = '''A .dhs file from the Save folder of your profile. Weapons, ammo, medikits and parts for all three survivors. Close the game first.'''
+tiles = [
+    ["Time played", "/Save/Time played"],
+    ["Kills", "/Save/Kills"],
+    ["Secrets", "/Save/Secrets"],
+]
+
+[[sections]]
+title = "Marine supplies"
+rows = [
+    ["Medikits", "/Marine/Medikits"],
+    ["Weapon parts", "/Marine/Weapon parts"],
+    ["Character parts", "/Marine/Character parts"],
+]
+
+[[sections]]
+title = "Napalm supplies"
+rows = [
+    ["Medikits", "/Napalm/Medikits"],
+    ["Weapon parts", "/Napalm/Weapon parts"],
+    ["Character parts", "/Napalm/Character parts"],
+]
+
+[[sections]]
+title = "Sniper supplies"
+rows = [
+    ["Medikits", "/Sniper/Medikits"],
+    ["Weapon parts", "/Sniper/Weapon parts"],
+    ["Character parts", "/Sniper/Character parts"],
+]
+
+[[tables]]
+title = "Marine weapons"
+path = "/Weapons/Marine"
+cols = [["Owned", "/Owned"], ["Ammo", "/Ammo"]]
+
+[[tables]]
+title = "Napalm weapons"
+path = "/Weapons/Napalm"
+cols = [["Owned", "/Owned"], ["Ammo", "/Ammo"]]
+
+[[tables]]
+title = "Sniper weapons"
+path = "/Weapons/Sniper"
+cols = [["Owned", "/Owned"], ["Ammo", "/Ammo"]]

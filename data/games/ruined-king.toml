@@ -1,0 +1,37 @@
+name = "Ruined King: A League of Legends Story"
+tab = "Party"
+accent = [40, 130, 130]
+kind = "Ruined King save"
+markers = ["/Party/Gold"]
+subtitle = '''Save01 or an autosave from a profile folder. Gold, shadow coins, materials, consumables and fish. Close the game first.'''
+tiles = [
+    ["Gold", "/Party/Gold"],
+    ["Shadow coins", "/Party/Shadow coins"],
+]
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Gold", "/Party/Gold"],
+    ["Shadow coins", "/Party/Shadow coins"],
+]
+
+[[lists]]
+title = "Levels"
+path = "/Heroes"
+shape = "map"
+
+[[lists]]
+title = "Materials"
+path = "/Materials"
+shape = "map"
+
+[[lists]]
+title = "Consumables"
+path = "/Consumables"
+shape = "map"
+
+[[lists]]
+title = "Fish"
+path = "/Fish"
+shape = "map"

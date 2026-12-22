@@ -1,0 +1,33 @@
+name = "Gun"
+tab = "Colton"
+accent = [170, 110, 50]
+kind = "Gun save"
+markers = ["/Colton/Cash"]
+subtitle = '''A save from the saves folder. Cash, skills and ammo. Close the game first.'''
+tiles = [
+    ["Cash", "/Colton/Cash"],
+    ["Health", "/Skills/Health"],
+    ["Enemies killed", "/Colton/Enemies killed"],
+    ["Horses lost", "/Colton/Horses lost"],
+]
+
+[[sections]]
+title = "Colton"
+rows = [
+    ["Cash", "/Colton/Cash"],
+]
+
+[[sections]]
+title = "Skills"
+rows = [
+    ["Health", "/Skills/Health"],
+    ["Guns", "/Skills/Guns"],
+    ["Melee", "/Skills/Melee"],
+    ["Quickdraw", "/Skills/Quickdraw"],
+    ["Horse", "/Skills/Horse"],
+]
+
+[[lists]]
+title = "Ammunition"
+path = "/Ammunition"
+shape = "map"

@@ -203,4 +203,10 @@ mod tests {
         assert_eq!(current_level(&p), Some(5));
         assert_eq!(parse(&out).unwrap().view.pointer("/Difficulty/Now").unwrap(), "Inferno");
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }

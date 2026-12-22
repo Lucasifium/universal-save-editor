@@ -1,10 +1,7 @@
 //! Deus Ex (2000) saves: each `Save\SaveNNNN` folder holds `SaveInfo.dxs` (description,
 //! date and the map the player was on) and one `<map>.dxs` per map visited in the current
 //! mission. Every `.dxs` is a plain Unreal Engine 1 package (little-endian, no packing, no
-//! checksum): a name table, imports, and exports whose data is a list of tagged properties
-//! (compact name index, an info byte with the type, size code and "array index follows"
-//! bit, then the value), ending at the name `None`. Only values that differ from the
-//! class defaults are written.
+//! checksum); see `unreal_package`.
 //!
 //! JC Denton is a `JCDentonMale` export. Every map file keeps a copy of him from when he
 //! last left that map; only the map named in SaveInfo.dxs holds the one the game loads, and
@@ -12,247 +9,13 @@
 //! system. So a map file whose JC has those links is edited; other copies are shown
 //! read-only with a pointer to the right file.
 //!
-//! The package layout follows UELib (EliotVU; facts only); property and class names
-//! come from the save itself. Values are changed in place: properties the game left out
+//! Property and class names come from the save itself. Values are changed in place: properties the game left out
 //! (at their defaults) can't be set.
 
 use super::fields::{Builder, Checksum, Kind};
+use super::unreal_package::{float, get, int, u32_at, Pkg, Prop, MAGIC};
 use crate::tree::TreeDoc;
 use serde_json::Value;
-
-const MAGIC: u32 = 0x9E2A_83C1;
-/// Object flag: a state frame comes before the properties.
-const HAS_STACK: u32 = 0x0200_0000;
-
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
-    Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
-}
-
-/// UE1 compact index: sign bit, "more" bit and 6 bits, then 7 bits per byte.
-fn cidx(d: &[u8], at: usize) -> Option<(i32, usize)> {
-    let b0 = *d.get(at)?;
-    let mut v = i64::from(b0 & 0x3F);
-    let mut p = at + 1;
-    if b0 & 0x40 != 0 {
-        let mut shift = 6;
-        loop {
-            let b = *d.get(p)?;
-            p += 1;
-            v |= i64::from(b & 0x7F) << shift;
-            shift += 7;
-            if b & 0x80 == 0 || shift > 34 {
-                break;
-            }
-        }
-    }
-    let v = if b0 & 0x80 != 0 { -v } else { v };
-    Some((i32::try_from(v).ok()?, p))
-}
-
-struct Export {
-    class: i32,
-    name: String,
-    flags: u32,
-    off: usize,
-    size: usize,
-}
-
-struct Pkg<'a> {
-    d: &'a [u8],
-    names: Vec<String>,
-    /// Object name of each import.
-    imports: Vec<String>,
-    exports: Vec<Export>,
-}
-
-#[derive(Clone, Debug)]
-struct Prop {
-    name: String,
-    index: u32,
-    ty: u8,
-    /// Where the value starts (for a bool: the info byte, which holds it).
-    at: usize,
-    size: usize,
-    flag: bool,
-}
-
-impl<'a> Pkg<'a> {
-    fn open(d: &'a [u8]) -> Option<Self> {
-        if u32_at(d, 0)? != MAGIC {
-            return None;
-        }
-        let ver = u16::from_le_bytes(d.get(4..6)?.try_into().ok()?);
-        if !(61..=69).contains(&ver) {
-            return None;
-        }
-        let f = |i: usize| u32_at(d, 12 + 4 * i).map(|v| v as usize);
-        let (nn, no, ne, eo, ni, io) = (f(0)?, f(1)?, f(2)?, f(3)?, f(4)?, f(5)?);
-        if nn > 200_000 || ne > 200_000 || ni > 200_000 {
-            return None;
-        }
-        let mut names = Vec::with_capacity(nn);
-        let mut p = no;
-        for _ in 0..nn {
-            let (len, q) = cidx(d, p)?;
-            let len = usize::try_from(len).ok()?;
-            let s = d.get(q..q + len)?;
-            names.push(s.iter().take_while(|&&c| c != 0).map(|&c| super::bethesda_cp1252(c)).collect());
-            p = q + len + 4;
-        }
-        let name = |i: i32| names.get(usize::try_from(i).ok()?).cloned();
-        let mut imports = Vec::with_capacity(ni);
-        let mut p = io;
-        for _ in 0..ni {
-            let (_, q) = cidx(d, p)?;
-            let (_, q) = cidx(d, q)?;
-            let (on, q) = cidx(d, q + 4)?;
-            imports.push(name(on)?);
-            p = q;
-        }
-        let mut exports = Vec::with_capacity(ne);
-        let mut p = eo;
-        for _ in 0..ne {
-            let (class, q) = cidx(d, p)?;
-            let (_, q) = cidx(d, q)?;
-            let (on, q) = cidx(d, q + 4)?;
-            let flags = u32_at(d, q)?;
-            let (size, mut q) = cidx(d, q + 4)?;
-            let mut off = 0;
-            if size > 0 {
-                let (o, r) = cidx(d, q)?;
-                off = usize::try_from(o).ok()?;
-                q = r;
-            }
-            let size = usize::try_from(size).ok()?;
-            if off.saturating_add(size) > d.len() {
-                return None;
-            }
-            exports.push(Export { class, name: name(on)?, flags, off, size });
-            p = q;
-        }
-        Some(Pkg { d, names, imports, exports })
-    }
-
-    fn class(&self, e: &Export) -> &str {
-        match e.class {
-            c if c < 0 => self.imports.get((-c - 1) as usize).map_or("", String::as_str),
-            c if c > 0 => self.exports.get((c - 1) as usize).map_or("", |x| x.name.as_str()),
-            _ => "Class",
-        }
-    }
-
-    fn has_name(&self, n: &str) -> bool {
-        self.names.iter().any(|x| x == n)
-    }
-
-    /// The tagged properties of export `i` (0-based).
-    fn props(&self, i: usize) -> Option<Vec<Prop>> {
-        let e = self.exports.get(i)?;
-        let d = self.d;
-        let end = e.off + e.size;
-        let mut p = e.off;
-        if e.flags & HAS_STACK != 0 {
-            let (node, q) = cidx(d, p)?;
-            let (_, q) = cidx(d, q)?;
-            p = q + 12;
-            if node != 0 {
-                p = cidx(d, p)?.1;
-            }
-        }
-        let mut out = vec![];
-        while p < end {
-            let (ni, q) = cidx(d, p)?;
-            let name = self.names.get(usize::try_from(ni).ok()?)?.clone();
-            if name == "None" {
-                return Some(out);
-            }
-            let info_at = q;
-            let info = *d.get(q)?;
-            let mut q = q + 1;
-            let ty = info & 0x0F;
-            if ty == 10 {
-                q = cidx(d, q)?.1; // struct name
-            }
-            let size = match (info >> 4) & 7 {
-                0 => 1,
-                1 => 2,
-                2 => 4,
-                3 => 12,
-                4 => 16,
-                5 => {
-                    q += 1;
-                    usize::from(*d.get(q - 1)?)
-                }
-                6 => {
-                    q += 2;
-                    usize::from(u16::from_le_bytes(d.get(q - 2..q)?.try_into().ok()?))
-                }
-                _ => {
-                    q += 4;
-                    u32_at(d, q - 4)? as usize
-                }
-            };
-            let mut index = 0;
-            if info & 0x80 != 0 && ty != 3 {
-                let b = *d.get(q)?;
-                if b < 0x80 {
-                    index = u32::from(b);
-                    q += 1;
-                } else if b < 0xC0 {
-                    index = u32::from(u16::from_be_bytes(d.get(q..q + 2)?.try_into().ok()?)) & 0x3FFF;
-                    q += 2;
-                } else {
-                    index = u32::from_be_bytes(d.get(q..q + 4)?.try_into().ok()?) & 0x3FFF_FFFF;
-                    q += 4;
-                }
-            }
-            if ty == 3 {
-                out.push(Prop { name, index: 0, ty, at: info_at, size: 0, flag: info & 0x80 != 0 });
-                p = q;
-                continue;
-            }
-            if q.saturating_add(size) > end {
-                return None;
-            }
-            out.push(Prop { name, index, ty, at: q, size, flag: false });
-            p = q + size;
-        }
-        None
-    }
-
-    /// Export index (0-based) an object property points at.
-    fn target(&self, p: &Prop) -> Option<usize> {
-        if p.ty != 5 {
-            return None;
-        }
-        let (r, _) = cidx(self.d, p.at)?;
-        (r > 0).then(|| r as usize - 1).filter(|&i| i < self.exports.len())
-    }
-
-    fn string(&self, p: &Prop) -> Option<String> {
-        match p.ty {
-            13 | 7 => {
-                let (len, q) = cidx(self.d, p.at)?;
-                let s = self.d.get(q..q + usize::try_from(len).ok()?)?;
-                Some(s.iter().take_while(|&&c| c != 0).map(|&c| super::bethesda_cp1252(c)).collect())
-            }
-            6 => self.names.get(usize::try_from(cidx(self.d, p.at)?.0).ok()?).cloned(),
-            _ => None,
-        }
-    }
-}
-
-fn get<'p>(props: &'p [Prop], name: &str) -> Option<&'p Prop> {
-    props.iter().find(|p| p.index == 0 && p.name.eq_ignore_ascii_case(name))
-}
-
-fn int(p: Option<&Prop>) -> Option<&Prop> {
-    p.filter(|p| p.ty == 2 && p.size == 4)
-}
-
-fn float(p: Option<&Prop>) -> Option<&Prop> {
-    p.filter(|p| p.ty == 4 && p.size == 4)
-}
 
 pub fn looks(d: &[u8]) -> bool {
     u32_at(d, 0) == Some(MAGIC) && Pkg::open(d).is_some_and(|p| p.has_name("JCDentonMale") || p.has_name("DeusExSaveInfo"))
@@ -528,6 +291,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
 #[cfg(test)]
 pub(crate) mod tests {
+    use super::super::unreal_package::cidx;
     use super::*;
 
     fn ci(v: i32) -> Vec<u8> {

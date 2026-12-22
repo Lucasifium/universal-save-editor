@@ -423,6 +423,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !head.is_object() || serde_json::to_string(&head).map_err(|e| e.to_string())? != text {
         return Err("the slot summary doesn't read back as the same text".into());
     }
+    // The game picks how to read the file by it.
+    w.editable.remove("/version");
     let flags = w.value("/flags")?;
     if w.pos != d.len() || !flags.is_object() {
         return Err("not a Nine Sols save".into());
@@ -526,5 +528,11 @@ mod tests {
     fn rejects_other_data() {
         assert!(!looks(b"\x93\x01\x02\x03\x04\x05\x06\x07\x08"));
         assert!(parse(b"{\"gold\":1}").is_err());
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
     }
 }
