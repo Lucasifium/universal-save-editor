@@ -130,7 +130,10 @@ pub(super) const LUIGI: Spec = Spec {
         ("Inside a ceiling light", "/Slot 1/Mansion/1F Foyer/Money/Inside a ceiling light"),
     ] },
     Section { title: "Slot 1: Mansion: 1F Hallway: Money", rows: &[
-        ("Inside a vase", "/Slot 1/Mansion/1F Hallway/Money/Inside a vase"),
+        ("Inside a vase (1)", "/Slot 1/Mansion/1F Hallway/Money/Inside a vase (1)"),
+        ("Inside a vase (2)", "/Slot 1/Mansion/1F Hallway/Money/Inside a vase (2)"),
+        ("Inside a vase (3)", "/Slot 1/Mansion/1F Hallway/Money/Inside a vase (3)"),
+        ("Inside a vase (4)", "/Slot 1/Mansion/1F Hallway/Money/Inside a vase (4)"),
         ("Gold Mouse captured", "/Slot 1/Mansion/1F Hallway/Money/Gold Mouse captured"),
     ] },
     Section { title: "Slot 1: Mansion: 1F Ball Room: Events", rows: &[
@@ -143,7 +146,8 @@ pub(super) const LUIGI: Spec = Spec {
         ("Boo: Boo La La", "/Slot 1/Mansion/1F Ball Room/Events/Boo: Boo La La"),
     ] },
     Section { title: "Slot 1: Mansion: 1F Ball Room: Money", rows: &[
-        ("Inside a chandelier", "/Slot 1/Mansion/1F Ball Room/Money/Inside a chandelier"),
+        ("Inside a chandelier (1)", "/Slot 1/Mansion/1F Ball Room/Money/Inside a chandelier (1)"),
+        ("Inside a chandelier (2)", "/Slot 1/Mansion/1F Ball Room/Money/Inside a chandelier (2)"),
     ] },
     Section { title: "Slot 1: Mansion: 1F Ball Room: The Floating Whirlindas", rows: &[
         ("Health", "/Slot 1/Mansion/1F Ball Room/The Floating Whirlindas/Health"),
@@ -186,7 +190,8 @@ pub(super) const LUIGI: Spec = Spec {
         ("Boo: Booigi", "/Slot 1/Mansion/1F Fortune-teller's Room/Events/Boo: Booigi"),
     ] },
     Section { title: "Slot 1: Mansion: 1F Fortune-teller's Room: Money", rows: &[
-        ("Inside a drawer", "/Slot 1/Mansion/1F Fortune-teller's Room/Money/Inside a drawer"),
+        ("Inside a drawer (1)", "/Slot 1/Mansion/1F Fortune-teller's Room/Money/Inside a drawer (1)"),
+        ("Inside a drawer (2)", "/Slot 1/Mansion/1F Fortune-teller's Room/Money/Inside a drawer (2)"),
         ("Gold Mouse captured", "/Slot 1/Mansion/1F Fortune-teller's Room/Money/Gold Mouse captured"),
     ] },
     Section { title: "Slot 1: Mansion: 1F Fortune-teller's Room: Madame Clairvoya", rows: &[
@@ -234,8 +239,10 @@ pub(super) const LUIGI: Spec = Spec {
         ("Boo: GumBoo", "/Slot 1/Mansion/1F Hidden Room/Events/Boo: GumBoo"),
     ] },
     Section { title: "Slot 1: Mansion: 1F Hidden Room: Money", rows: &[
-        ("Inside a cup", "/Slot 1/Mansion/1F Hidden Room/Money/Inside a cup"),
-        ("Inside a chest", "/Slot 1/Mansion/1F Hidden Room/Money/Inside a chest"),
+        ("Inside a cup (1)", "/Slot 1/Mansion/1F Hidden Room/Money/Inside a cup (1)"),
+        ("Inside a cup (2)", "/Slot 1/Mansion/1F Hidden Room/Money/Inside a cup (2)"),
+        ("Inside a chest (1)", "/Slot 1/Mansion/1F Hidden Room/Money/Inside a chest (1)"),
+        ("Inside a chest (2)", "/Slot 1/Mansion/1F Hidden Room/Money/Inside a chest (2)"),
         ("Inside a chandelier", "/Slot 1/Mansion/1F Hidden Room/Money/Inside a chandelier"),
         ("Speedy Spirit captured / escaped", "/Slot 1/Mansion/1F Hidden Room/Money/Speedy Spirit captured ~1 escaped"),
     ] },
@@ -315,7 +322,9 @@ pub(super) const LUIGI: Spec = Spec {
         ("Club door to 1F Hallway unlocked", "/Slot 1/Mansion/1F Courtyard/Events/Club door to 1F Hallway unlocked"),
     ] },
     Section { title: "Slot 1: Mansion: 1F Courtyard: Money", rows: &[
-        ("By watering a plant", "/Slot 1/Mansion/1F Courtyard/Money/By watering a plant"),
+        ("By watering a plant (1)", "/Slot 1/Mansion/1F Courtyard/Money/By watering a plant (1)"),
+        ("By watering a plant (2)", "/Slot 1/Mansion/1F Courtyard/Money/By watering a plant (2)"),
+        ("By watering a plant (3)", "/Slot 1/Mansion/1F Courtyard/Money/By watering a plant (3)"),
         ("Inside a statue", "/Slot 1/Mansion/1F Courtyard/Money/Inside a statue"),
     ] },
     Section { title: "Slot 1: Mansion: 1F Rec Room: Events", rows: &[
@@ -342,7 +351,8 @@ pub(super) const LUIGI: Spec = Spec {
     ] },
     Section { title: "Slot 1: Mansion: 1F Billiards Room: Money", rows: &[
         ("Inside a ceiling fan", "/Slot 1/Mansion/1F Billiards Room/Money/Inside a ceiling fan"),
-        ("Inside a drawer", "/Slot 1/Mansion/1F Billiards Room/Money/Inside a drawer"),
+        ("Inside a drawer (1)", "/Slot 1/Mansion/1F Billiards Room/Money/Inside a drawer (1)"),
+        ("Inside a drawer (2)", "/Slot 1/Mansion/1F Billiards Room/Money/Inside a drawer (2)"),
         ("Speedy Spirit captured / escaped", "/Slot 1/Mansion/1F Billiards Room/Money/Speedy Spirit captured ~1 escaped"),
     ] },
     Section { title: "Slot 1: Mansion: 1F Billiards Room: Slim Bankshot", rows: &[
@@ -405,7 +415,8 @@ pub(super) const LUIGI: Spec = Spec {
     Section { title: "Slot 1: Mansion: 2F Anteroom: Money", rows: &[
         ("Inside a ceiling fan", "/Slot 1/Mansion/2F Anteroom/Money/Inside a ceiling fan"),
         ("Inside a chandelier", "/Slot 1/Mansion/2F Anteroom/Money/Inside a chandelier"),
-        ("Inside a drawer", "/Slot 1/Mansion/2F Anteroom/Money/Inside a drawer"),
+        ("Inside a drawer (1)", "/Slot 1/Mansion/2F Anteroom/Money/Inside a drawer (1)"),
+        ("Inside a drawer (2)", "/Slot 1/Mansion/2F Anteroom/Money/Inside a drawer (2)"),
     ] },
     Section { title: "Slot 1: Mansion: 2F Wardrobe Room: Events", rows: &[
         ("Visited", "/Slot 1/Mansion/2F Wardrobe Room/Events/Visited"),
@@ -428,7 +439,10 @@ pub(super) const LUIGI: Spec = Spec {
         ("Cleared", "/Slot 1/Mansion/2F Balcony/Events/Cleared"),
     ] },
     Section { title: "Slot 1: Mansion: 2F Balcony: Money", rows: &[
-        ("By watering a plant", "/Slot 1/Mansion/2F Balcony/Money/By watering a plant"),
+        ("By watering a plant (1)", "/Slot 1/Mansion/2F Balcony/Money/By watering a plant (1)"),
+        ("By watering a plant (2)", "/Slot 1/Mansion/2F Balcony/Money/By watering a plant (2)"),
+        ("By watering a plant (3)", "/Slot 1/Mansion/2F Balcony/Money/By watering a plant (3)"),
+        ("By watering a plant (4)", "/Slot 1/Mansion/2F Balcony/Money/By watering a plant (4)"),
     ] },
     Section { title: "Slot 1: Mansion: 2F West Hallway: Events", rows: &[
         ("Visited", "/Slot 1/Mansion/2F West Hallway/Events/Visited"),
@@ -450,7 +464,8 @@ pub(super) const LUIGI: Spec = Spec {
     ] },
     Section { title: "Slot 1: Mansion: 2F Study: Money", rows: &[
         ("Inside a ceiling light", "/Slot 1/Mansion/2F Study/Money/Inside a ceiling light"),
-        ("Inside a book", "/Slot 1/Mansion/2F Study/Money/Inside a book"),
+        ("Inside a book (1)", "/Slot 1/Mansion/2F Study/Money/Inside a book (1)"),
+        ("Inside a book (2)", "/Slot 1/Mansion/2F Study/Money/Inside a book (2)"),
         ("Gold Mouse captured", "/Slot 1/Mansion/2F Study/Money/Gold Mouse captured"),
         ("Speedy Spirit captured / escaped", "/Slot 1/Mansion/2F Study/Money/Speedy Spirit captured ~1 escaped"),
     ] },
@@ -459,7 +474,8 @@ pub(super) const LUIGI: Spec = Spec {
     ] },
     Section { title: "Slot 1: Mansion: 2F Master Bedroom: Money", rows: &[
         ("Inside a ceiling fan", "/Slot 1/Mansion/2F Master Bedroom/Money/Inside a ceiling fan"),
-        ("Inside a drawer", "/Slot 1/Mansion/2F Master Bedroom/Money/Inside a drawer"),
+        ("Inside a drawer (1)", "/Slot 1/Mansion/2F Master Bedroom/Money/Inside a drawer (1)"),
+        ("Inside a drawer (2)", "/Slot 1/Mansion/2F Master Bedroom/Money/Inside a drawer (2)"),
         ("By watering a plant", "/Slot 1/Mansion/2F Master Bedroom/Money/By watering a plant"),
     ] },
     Section { title: "Slot 1: Mansion: 2F Master Bedroom: Lydia", rows: &[
@@ -488,10 +504,14 @@ pub(super) const LUIGI: Spec = Spec {
     Section { title: "Slot 1: Mansion: 2F Tea Room: Money", rows: &[
         ("Inside a chandelier", "/Slot 1/Mansion/2F Tea Room/Money/Inside a chandelier"),
         ("Inside a drawer", "/Slot 1/Mansion/2F Tea Room/Money/Inside a drawer"),
-        ("Gold Mouse captured", "/Slot 1/Mansion/2F Tea Room/Money/Gold Mouse captured"),
+        ("Gold Mouse captured (1)", "/Slot 1/Mansion/2F Tea Room/Money/Gold Mouse captured (1)"),
+        ("Gold Mouse captured (2)", "/Slot 1/Mansion/2F Tea Room/Money/Gold Mouse captured (2)"),
     ] },
     Section { title: "Slot 1: Mansion: 2F Hallway: Money", rows: &[
-        ("Inside a vase", "/Slot 1/Mansion/2F Hallway/Money/Inside a vase"),
+        ("Inside a vase (1)", "/Slot 1/Mansion/2F Hallway/Money/Inside a vase (1)"),
+        ("Inside a vase (2)", "/Slot 1/Mansion/2F Hallway/Money/Inside a vase (2)"),
+        ("Inside a vase (3)", "/Slot 1/Mansion/2F Hallway/Money/Inside a vase (3)"),
+        ("Inside a vase (4)", "/Slot 1/Mansion/2F Hallway/Money/Inside a vase (4)"),
         ("Gold Mouse captured", "/Slot 1/Mansion/2F Hallway/Money/Gold Mouse captured"),
     ] },
     Section { title: "Slot 1: Mansion: 2F Bathroom: Events", rows: &[
@@ -569,9 +589,17 @@ pub(super) const LUIGI: Spec = Spec {
         ("Key to 2F Sitting Room obtained", "/Slot 1/Mansion/2F Sealed Room/Events/Key to 2F Sitting Room obtained"),
     ] },
     Section { title: "Slot 1: Mansion: 2F Sealed Room: Money", rows: &[
-        ("Inside a trophy", "/Slot 1/Mansion/2F Sealed Room/Money/Inside a trophy"),
+        ("Inside a trophy (1)", "/Slot 1/Mansion/2F Sealed Room/Money/Inside a trophy (1)"),
+        ("Inside a trophy (2)", "/Slot 1/Mansion/2F Sealed Room/Money/Inside a trophy (2)"),
+        ("Inside a trophy (3)", "/Slot 1/Mansion/2F Sealed Room/Money/Inside a trophy (3)"),
         ("Inside a chandelier", "/Slot 1/Mansion/2F Sealed Room/Money/Inside a chandelier"),
-        ("Inside a chest", "/Slot 1/Mansion/2F Sealed Room/Money/Inside a chest"),
+        ("Inside a chest (1)", "/Slot 1/Mansion/2F Sealed Room/Money/Inside a chest (1)"),
+        ("Inside a chest (2)", "/Slot 1/Mansion/2F Sealed Room/Money/Inside a chest (2)"),
+        ("Inside a chest (3)", "/Slot 1/Mansion/2F Sealed Room/Money/Inside a chest (3)"),
+        ("Inside a chest (4)", "/Slot 1/Mansion/2F Sealed Room/Money/Inside a chest (4)"),
+        ("Inside a chest (5)", "/Slot 1/Mansion/2F Sealed Room/Money/Inside a chest (5)"),
+        ("Inside a chest (6)", "/Slot 1/Mansion/2F Sealed Room/Money/Inside a chest (6)"),
+        ("Inside a chest (7)", "/Slot 1/Mansion/2F Sealed Room/Money/Inside a chest (7)"),
         ("Gold Mouse captured", "/Slot 1/Mansion/2F Sealed Room/Money/Gold Mouse captured"),
         ("Speedy Spirit captured / escaped", "/Slot 1/Mansion/2F Sealed Room/Money/Speedy Spirit captured ~1 escaped"),
     ] },
@@ -611,7 +639,8 @@ pub(super) const LUIGI: Spec = Spec {
         ("Boo: Little Boo Peep", "/Slot 1/Mansion/3F Safari Room/Events/Boo: Little Boo Peep"),
     ] },
     Section { title: "Slot 1: Mansion: 3F Safari Room: Money", rows: &[
-        ("Inside a ceiling light", "/Slot 1/Mansion/3F Safari Room/Money/Inside a ceiling light"),
+        ("Inside a ceiling light (1)", "/Slot 1/Mansion/3F Safari Room/Money/Inside a ceiling light (1)"),
+        ("Inside a ceiling light (2)", "/Slot 1/Mansion/3F Safari Room/Money/Inside a ceiling light (2)"),
         ("Gold Mouse captured", "/Slot 1/Mansion/3F Safari Room/Money/Gold Mouse captured"),
     ] },
     Section { title: "Slot 1: Mansion: 3F Balcony: Events", rows: &[
@@ -624,7 +653,19 @@ pub(super) const LUIGI: Spec = Spec {
         ("Door to 3F East Hallway unlocked", "/Slot 1/Mansion/3F Balcony/Events/Door to 3F East Hallway unlocked"),
     ] },
     Section { title: "Slot 1: Mansion: 3F Balcony: Money", rows: &[
-        ("By watering a plant", "/Slot 1/Mansion/3F Balcony/Money/By watering a plant"),
+        ("By watering a plant (1)", "/Slot 1/Mansion/3F Balcony/Money/By watering a plant (1)"),
+        ("By watering a plant (2)", "/Slot 1/Mansion/3F Balcony/Money/By watering a plant (2)"),
+        ("By watering a plant (3)", "/Slot 1/Mansion/3F Balcony/Money/By watering a plant (3)"),
+        ("By watering a plant (4)", "/Slot 1/Mansion/3F Balcony/Money/By watering a plant (4)"),
+        ("By watering a plant (5)", "/Slot 1/Mansion/3F Balcony/Money/By watering a plant (5)"),
+        ("By watering a plant (6)", "/Slot 1/Mansion/3F Balcony/Money/By watering a plant (6)"),
+        ("By watering a plant (7)", "/Slot 1/Mansion/3F Balcony/Money/By watering a plant (7)"),
+        ("By watering a plant (8)", "/Slot 1/Mansion/3F Balcony/Money/By watering a plant (8)"),
+        ("By watering a plant (9)", "/Slot 1/Mansion/3F Balcony/Money/By watering a plant (9)"),
+        ("By watering a plant (10)", "/Slot 1/Mansion/3F Balcony/Money/By watering a plant (10)"),
+        ("By watering a plant (11)", "/Slot 1/Mansion/3F Balcony/Money/By watering a plant (11)"),
+        ("By watering a plant (12)", "/Slot 1/Mansion/3F Balcony/Money/By watering a plant (12)"),
+        ("By watering a plant (13)", "/Slot 1/Mansion/3F Balcony/Money/By watering a plant (13)"),
     ] },
     Section { title: "Slot 1: Mansion: 3F Telephone Room: Events", rows: &[
         ("Visited", "/Slot 1/Mansion/3F Telephone Room/Events/Visited"),
@@ -648,7 +689,8 @@ pub(super) const LUIGI: Spec = Spec {
         ("Green Clockwork Soldier captured", "/Slot 1/Mansion/3F Clockwork Room/Events/Green Clockwork Soldier captured"),
     ] },
     Section { title: "Slot 1: Mansion: 3F Clockwork Room: Money", rows: &[
-        ("Inside a ceiling light", "/Slot 1/Mansion/3F Clockwork Room/Money/Inside a ceiling light"),
+        ("Inside a ceiling light (1)", "/Slot 1/Mansion/3F Clockwork Room/Money/Inside a ceiling light (1)"),
+        ("Inside a ceiling light (2)", "/Slot 1/Mansion/3F Clockwork Room/Money/Inside a ceiling light (2)"),
     ] },
     Section { title: "Slot 1: Mansion: 3F Clockwork Room: Clockwork Soldiers", rows: &[
         ("Health", "/Slot 1/Mansion/3F Clockwork Room/Clockwork Soldiers/Health"),
@@ -662,7 +704,9 @@ pub(super) const LUIGI: Spec = Spec {
         ("Boo: UnderBoo", "/Slot 1/Mansion/3F Armory/Events/Boo: UnderBoo"),
     ] },
     Section { title: "Slot 1: Mansion: 3F Armory: Money", rows: &[
-        ("Inside a chest", "/Slot 1/Mansion/3F Armory/Money/Inside a chest"),
+        ("Inside a chest (1)", "/Slot 1/Mansion/3F Armory/Money/Inside a chest (1)"),
+        ("Inside a chest (2)", "/Slot 1/Mansion/3F Armory/Money/Inside a chest (2)"),
+        ("Inside a chest (3)", "/Slot 1/Mansion/3F Armory/Money/Inside a chest (3)"),
     ] },
     Section { title: "Slot 1: Mansion: 3F Ceramics Studio: Events", rows: &[
         ("Visited", "/Slot 1/Mansion/3F Ceramics Studio/Events/Visited"),
@@ -672,7 +716,12 @@ pub(super) const LUIGI: Spec = Spec {
     ] },
     Section { title: "Slot 1: Mansion: 3F Ceramics Studio: Money", rows: &[
         ("Inside a ceiling light", "/Slot 1/Mansion/3F Ceramics Studio/Money/Inside a ceiling light"),
-        ("Inside a jar", "/Slot 1/Mansion/3F Ceramics Studio/Money/Inside a jar"),
+        ("Inside a jar (1)", "/Slot 1/Mansion/3F Ceramics Studio/Money/Inside a jar (1)"),
+        ("Inside a jar (2)", "/Slot 1/Mansion/3F Ceramics Studio/Money/Inside a jar (2)"),
+        ("Inside a jar (3)", "/Slot 1/Mansion/3F Ceramics Studio/Money/Inside a jar (3)"),
+        ("Inside a jar (4)", "/Slot 1/Mansion/3F Ceramics Studio/Money/Inside a jar (4)"),
+        ("Inside a jar (5)", "/Slot 1/Mansion/3F Ceramics Studio/Money/Inside a jar (5)"),
+        ("Inside a jar (6)", "/Slot 1/Mansion/3F Ceramics Studio/Money/Inside a jar (6)"),
     ] },
     Section { title: "Slot 1: Mansion: 3F The Artist's Studio: Events", rows: &[
         ("Visited", "/Slot 1/Mansion/3F The Artist's Studio/Events/Visited"),
@@ -719,7 +768,12 @@ pub(super) const LUIGI: Spec = Spec {
         ("Boo: Booripedes", "/Slot 1/Mansion/BF Cellar/Events/Boo: Booripedes"),
     ] },
     Section { title: "Slot 1: Mansion: BF Cellar: Money", rows: &[
-        ("On a shelf", "/Slot 1/Mansion/BF Cellar/Money/On a shelf"),
+        ("On a shelf (1)", "/Slot 1/Mansion/BF Cellar/Money/On a shelf (1)"),
+        ("On a shelf (2)", "/Slot 1/Mansion/BF Cellar/Money/On a shelf (2)"),
+        ("On a shelf (3)", "/Slot 1/Mansion/BF Cellar/Money/On a shelf (3)"),
+        ("On a shelf (4)", "/Slot 1/Mansion/BF Cellar/Money/On a shelf (4)"),
+        ("On a shelf (5)", "/Slot 1/Mansion/BF Cellar/Money/On a shelf (5)"),
+        ("On a shelf (6)", "/Slot 1/Mansion/BF Cellar/Money/On a shelf (6)"),
         ("Speedy Spirit captured / escaped", "/Slot 1/Mansion/BF Cellar/Money/Speedy Spirit captured ~1 escaped"),
     ] },
     Section { title: "Slot 1: Mansion: BF Pipe Room: Events", rows: &[
@@ -755,7 +809,8 @@ pub(super) const LUIGI: Spec = Spec {
         ("Spade door to BF North Hallway unlocked", "/Slot 1/Mansion/BF Secret Altar/Events/Spade door to BF North Hallway unlocked"),
     ] },
     Section { title: "Slot 1: Mansion: BF Secret Altar: Money", rows: &[
-        ("Inside a torch", "/Slot 1/Mansion/BF Secret Altar/Money/Inside a torch"),
+        ("Inside a torch (1)", "/Slot 1/Mansion/BF Secret Altar/Money/Inside a torch (1)"),
+        ("Inside a torch (2)", "/Slot 1/Mansion/BF Secret Altar/Money/Inside a torch (2)"),
         ("Inside a chandelier", "/Slot 1/Mansion/BF Secret Altar/Money/Inside a chandelier"),
     ] },
     Section { title: "Slot 1: Mansion: Roof: Events", rows: &[
@@ -909,7 +964,10 @@ pub(super) const LUIGI: Spec = Spec {
         ("Inside a ceiling light", "/Slot 2/Mansion/1F Foyer/Money/Inside a ceiling light"),
     ] },
     Section { title: "Slot 2: Mansion: 1F Hallway: Money", rows: &[
-        ("Inside a vase", "/Slot 2/Mansion/1F Hallway/Money/Inside a vase"),
+        ("Inside a vase (1)", "/Slot 2/Mansion/1F Hallway/Money/Inside a vase (1)"),
+        ("Inside a vase (2)", "/Slot 2/Mansion/1F Hallway/Money/Inside a vase (2)"),
+        ("Inside a vase (3)", "/Slot 2/Mansion/1F Hallway/Money/Inside a vase (3)"),
+        ("Inside a vase (4)", "/Slot 2/Mansion/1F Hallway/Money/Inside a vase (4)"),
         ("Gold Mouse captured", "/Slot 2/Mansion/1F Hallway/Money/Gold Mouse captured"),
     ] },
     Section { title: "Slot 2: Mansion: 1F Ball Room: Events", rows: &[
@@ -922,7 +980,8 @@ pub(super) const LUIGI: Spec = Spec {
         ("Boo: Boo La La", "/Slot 2/Mansion/1F Ball Room/Events/Boo: Boo La La"),
     ] },
     Section { title: "Slot 2: Mansion: 1F Ball Room: Money", rows: &[
-        ("Inside a chandelier", "/Slot 2/Mansion/1F Ball Room/Money/Inside a chandelier"),
+        ("Inside a chandelier (1)", "/Slot 2/Mansion/1F Ball Room/Money/Inside a chandelier (1)"),
+        ("Inside a chandelier (2)", "/Slot 2/Mansion/1F Ball Room/Money/Inside a chandelier (2)"),
     ] },
     Section { title: "Slot 2: Mansion: 1F Ball Room: The Floating Whirlindas", rows: &[
         ("Health", "/Slot 2/Mansion/1F Ball Room/The Floating Whirlindas/Health"),
@@ -965,7 +1024,8 @@ pub(super) const LUIGI: Spec = Spec {
         ("Boo: Booigi", "/Slot 2/Mansion/1F Fortune-teller's Room/Events/Boo: Booigi"),
     ] },
     Section { title: "Slot 2: Mansion: 1F Fortune-teller's Room: Money", rows: &[
-        ("Inside a drawer", "/Slot 2/Mansion/1F Fortune-teller's Room/Money/Inside a drawer"),
+        ("Inside a drawer (1)", "/Slot 2/Mansion/1F Fortune-teller's Room/Money/Inside a drawer (1)"),
+        ("Inside a drawer (2)", "/Slot 2/Mansion/1F Fortune-teller's Room/Money/Inside a drawer (2)"),
         ("Gold Mouse captured", "/Slot 2/Mansion/1F Fortune-teller's Room/Money/Gold Mouse captured"),
     ] },
     Section { title: "Slot 2: Mansion: 1F Fortune-teller's Room: Madame Clairvoya", rows: &[
@@ -1013,8 +1073,10 @@ pub(super) const LUIGI: Spec = Spec {
         ("Boo: GumBoo", "/Slot 2/Mansion/1F Hidden Room/Events/Boo: GumBoo"),
     ] },
     Section { title: "Slot 2: Mansion: 1F Hidden Room: Money", rows: &[
-        ("Inside a cup", "/Slot 2/Mansion/1F Hidden Room/Money/Inside a cup"),
-        ("Inside a chest", "/Slot 2/Mansion/1F Hidden Room/Money/Inside a chest"),
+        ("Inside a cup (1)", "/Slot 2/Mansion/1F Hidden Room/Money/Inside a cup (1)"),
+        ("Inside a cup (2)", "/Slot 2/Mansion/1F Hidden Room/Money/Inside a cup (2)"),
+        ("Inside a chest (1)", "/Slot 2/Mansion/1F Hidden Room/Money/Inside a chest (1)"),
+        ("Inside a chest (2)", "/Slot 2/Mansion/1F Hidden Room/Money/Inside a chest (2)"),
         ("Inside a chandelier", "/Slot 2/Mansion/1F Hidden Room/Money/Inside a chandelier"),
         ("Speedy Spirit captured / escaped", "/Slot 2/Mansion/1F Hidden Room/Money/Speedy Spirit captured ~1 escaped"),
     ] },
@@ -1094,7 +1156,9 @@ pub(super) const LUIGI: Spec = Spec {
         ("Club door to 1F Hallway unlocked", "/Slot 2/Mansion/1F Courtyard/Events/Club door to 1F Hallway unlocked"),
     ] },
     Section { title: "Slot 2: Mansion: 1F Courtyard: Money", rows: &[
-        ("By watering a plant", "/Slot 2/Mansion/1F Courtyard/Money/By watering a plant"),
+        ("By watering a plant (1)", "/Slot 2/Mansion/1F Courtyard/Money/By watering a plant (1)"),
+        ("By watering a plant (2)", "/Slot 2/Mansion/1F Courtyard/Money/By watering a plant (2)"),
+        ("By watering a plant (3)", "/Slot 2/Mansion/1F Courtyard/Money/By watering a plant (3)"),
         ("Inside a statue", "/Slot 2/Mansion/1F Courtyard/Money/Inside a statue"),
     ] },
     Section { title: "Slot 2: Mansion: 1F Rec Room: Events", rows: &[
@@ -1121,7 +1185,8 @@ pub(super) const LUIGI: Spec = Spec {
     ] },
     Section { title: "Slot 2: Mansion: 1F Billiards Room: Money", rows: &[
         ("Inside a ceiling fan", "/Slot 2/Mansion/1F Billiards Room/Money/Inside a ceiling fan"),
-        ("Inside a drawer", "/Slot 2/Mansion/1F Billiards Room/Money/Inside a drawer"),
+        ("Inside a drawer (1)", "/Slot 2/Mansion/1F Billiards Room/Money/Inside a drawer (1)"),
+        ("Inside a drawer (2)", "/Slot 2/Mansion/1F Billiards Room/Money/Inside a drawer (2)"),
         ("Speedy Spirit captured / escaped", "/Slot 2/Mansion/1F Billiards Room/Money/Speedy Spirit captured ~1 escaped"),
     ] },
     Section { title: "Slot 2: Mansion: 1F Billiards Room: Slim Bankshot", rows: &[
@@ -1184,7 +1249,8 @@ pub(super) const LUIGI: Spec = Spec {
     Section { title: "Slot 2: Mansion: 2F Anteroom: Money", rows: &[
         ("Inside a ceiling fan", "/Slot 2/Mansion/2F Anteroom/Money/Inside a ceiling fan"),
         ("Inside a chandelier", "/Slot 2/Mansion/2F Anteroom/Money/Inside a chandelier"),
-        ("Inside a drawer", "/Slot 2/Mansion/2F Anteroom/Money/Inside a drawer"),
+        ("Inside a drawer (1)", "/Slot 2/Mansion/2F Anteroom/Money/Inside a drawer (1)"),
+        ("Inside a drawer (2)", "/Slot 2/Mansion/2F Anteroom/Money/Inside a drawer (2)"),
     ] },
     Section { title: "Slot 2: Mansion: 2F Wardrobe Room: Events", rows: &[
         ("Visited", "/Slot 2/Mansion/2F Wardrobe Room/Events/Visited"),
@@ -1207,7 +1273,10 @@ pub(super) const LUIGI: Spec = Spec {
         ("Cleared", "/Slot 2/Mansion/2F Balcony/Events/Cleared"),
     ] },
     Section { title: "Slot 2: Mansion: 2F Balcony: Money", rows: &[
-        ("By watering a plant", "/Slot 2/Mansion/2F Balcony/Money/By watering a plant"),
+        ("By watering a plant (1)", "/Slot 2/Mansion/2F Balcony/Money/By watering a plant (1)"),
+        ("By watering a plant (2)", "/Slot 2/Mansion/2F Balcony/Money/By watering a plant (2)"),
+        ("By watering a plant (3)", "/Slot 2/Mansion/2F Balcony/Money/By watering a plant (3)"),
+        ("By watering a plant (4)", "/Slot 2/Mansion/2F Balcony/Money/By watering a plant (4)"),
     ] },
     Section { title: "Slot 2: Mansion: 2F West Hallway: Events", rows: &[
         ("Visited", "/Slot 2/Mansion/2F West Hallway/Events/Visited"),
@@ -1229,7 +1298,8 @@ pub(super) const LUIGI: Spec = Spec {
     ] },
     Section { title: "Slot 2: Mansion: 2F Study: Money", rows: &[
         ("Inside a ceiling light", "/Slot 2/Mansion/2F Study/Money/Inside a ceiling light"),
-        ("Inside a book", "/Slot 2/Mansion/2F Study/Money/Inside a book"),
+        ("Inside a book (1)", "/Slot 2/Mansion/2F Study/Money/Inside a book (1)"),
+        ("Inside a book (2)", "/Slot 2/Mansion/2F Study/Money/Inside a book (2)"),
         ("Gold Mouse captured", "/Slot 2/Mansion/2F Study/Money/Gold Mouse captured"),
         ("Speedy Spirit captured / escaped", "/Slot 2/Mansion/2F Study/Money/Speedy Spirit captured ~1 escaped"),
     ] },
@@ -1238,7 +1308,8 @@ pub(super) const LUIGI: Spec = Spec {
     ] },
     Section { title: "Slot 2: Mansion: 2F Master Bedroom: Money", rows: &[
         ("Inside a ceiling fan", "/Slot 2/Mansion/2F Master Bedroom/Money/Inside a ceiling fan"),
-        ("Inside a drawer", "/Slot 2/Mansion/2F Master Bedroom/Money/Inside a drawer"),
+        ("Inside a drawer (1)", "/Slot 2/Mansion/2F Master Bedroom/Money/Inside a drawer (1)"),
+        ("Inside a drawer (2)", "/Slot 2/Mansion/2F Master Bedroom/Money/Inside a drawer (2)"),
         ("By watering a plant", "/Slot 2/Mansion/2F Master Bedroom/Money/By watering a plant"),
     ] },
     Section { title: "Slot 2: Mansion: 2F Master Bedroom: Lydia", rows: &[
@@ -1267,10 +1338,14 @@ pub(super) const LUIGI: Spec = Spec {
     Section { title: "Slot 2: Mansion: 2F Tea Room: Money", rows: &[
         ("Inside a chandelier", "/Slot 2/Mansion/2F Tea Room/Money/Inside a chandelier"),
         ("Inside a drawer", "/Slot 2/Mansion/2F Tea Room/Money/Inside a drawer"),
-        ("Gold Mouse captured", "/Slot 2/Mansion/2F Tea Room/Money/Gold Mouse captured"),
+        ("Gold Mouse captured (1)", "/Slot 2/Mansion/2F Tea Room/Money/Gold Mouse captured (1)"),
+        ("Gold Mouse captured (2)", "/Slot 2/Mansion/2F Tea Room/Money/Gold Mouse captured (2)"),
     ] },
     Section { title: "Slot 2: Mansion: 2F Hallway: Money", rows: &[
-        ("Inside a vase", "/Slot 2/Mansion/2F Hallway/Money/Inside a vase"),
+        ("Inside a vase (1)", "/Slot 2/Mansion/2F Hallway/Money/Inside a vase (1)"),
+        ("Inside a vase (2)", "/Slot 2/Mansion/2F Hallway/Money/Inside a vase (2)"),
+        ("Inside a vase (3)", "/Slot 2/Mansion/2F Hallway/Money/Inside a vase (3)"),
+        ("Inside a vase (4)", "/Slot 2/Mansion/2F Hallway/Money/Inside a vase (4)"),
         ("Gold Mouse captured", "/Slot 2/Mansion/2F Hallway/Money/Gold Mouse captured"),
     ] },
     Section { title: "Slot 2: Mansion: 2F Bathroom: Events", rows: &[
@@ -1348,9 +1423,17 @@ pub(super) const LUIGI: Spec = Spec {
         ("Key to 2F Sitting Room obtained", "/Slot 2/Mansion/2F Sealed Room/Events/Key to 2F Sitting Room obtained"),
     ] },
     Section { title: "Slot 2: Mansion: 2F Sealed Room: Money", rows: &[
-        ("Inside a trophy", "/Slot 2/Mansion/2F Sealed Room/Money/Inside a trophy"),
+        ("Inside a trophy (1)", "/Slot 2/Mansion/2F Sealed Room/Money/Inside a trophy (1)"),
+        ("Inside a trophy (2)", "/Slot 2/Mansion/2F Sealed Room/Money/Inside a trophy (2)"),
+        ("Inside a trophy (3)", "/Slot 2/Mansion/2F Sealed Room/Money/Inside a trophy (3)"),
         ("Inside a chandelier", "/Slot 2/Mansion/2F Sealed Room/Money/Inside a chandelier"),
-        ("Inside a chest", "/Slot 2/Mansion/2F Sealed Room/Money/Inside a chest"),
+        ("Inside a chest (1)", "/Slot 2/Mansion/2F Sealed Room/Money/Inside a chest (1)"),
+        ("Inside a chest (2)", "/Slot 2/Mansion/2F Sealed Room/Money/Inside a chest (2)"),
+        ("Inside a chest (3)", "/Slot 2/Mansion/2F Sealed Room/Money/Inside a chest (3)"),
+        ("Inside a chest (4)", "/Slot 2/Mansion/2F Sealed Room/Money/Inside a chest (4)"),
+        ("Inside a chest (5)", "/Slot 2/Mansion/2F Sealed Room/Money/Inside a chest (5)"),
+        ("Inside a chest (6)", "/Slot 2/Mansion/2F Sealed Room/Money/Inside a chest (6)"),
+        ("Inside a chest (7)", "/Slot 2/Mansion/2F Sealed Room/Money/Inside a chest (7)"),
         ("Gold Mouse captured", "/Slot 2/Mansion/2F Sealed Room/Money/Gold Mouse captured"),
         ("Speedy Spirit captured / escaped", "/Slot 2/Mansion/2F Sealed Room/Money/Speedy Spirit captured ~1 escaped"),
     ] },
@@ -1390,7 +1473,8 @@ pub(super) const LUIGI: Spec = Spec {
         ("Boo: Little Boo Peep", "/Slot 2/Mansion/3F Safari Room/Events/Boo: Little Boo Peep"),
     ] },
     Section { title: "Slot 2: Mansion: 3F Safari Room: Money", rows: &[
-        ("Inside a ceiling light", "/Slot 2/Mansion/3F Safari Room/Money/Inside a ceiling light"),
+        ("Inside a ceiling light (1)", "/Slot 2/Mansion/3F Safari Room/Money/Inside a ceiling light (1)"),
+        ("Inside a ceiling light (2)", "/Slot 2/Mansion/3F Safari Room/Money/Inside a ceiling light (2)"),
         ("Gold Mouse captured", "/Slot 2/Mansion/3F Safari Room/Money/Gold Mouse captured"),
     ] },
     Section { title: "Slot 2: Mansion: 3F Balcony: Events", rows: &[
@@ -1403,7 +1487,19 @@ pub(super) const LUIGI: Spec = Spec {
         ("Door to 3F East Hallway unlocked", "/Slot 2/Mansion/3F Balcony/Events/Door to 3F East Hallway unlocked"),
     ] },
     Section { title: "Slot 2: Mansion: 3F Balcony: Money", rows: &[
-        ("By watering a plant", "/Slot 2/Mansion/3F Balcony/Money/By watering a plant"),
+        ("By watering a plant (1)", "/Slot 2/Mansion/3F Balcony/Money/By watering a plant (1)"),
+        ("By watering a plant (2)", "/Slot 2/Mansion/3F Balcony/Money/By watering a plant (2)"),
+        ("By watering a plant (3)", "/Slot 2/Mansion/3F Balcony/Money/By watering a plant (3)"),
+        ("By watering a plant (4)", "/Slot 2/Mansion/3F Balcony/Money/By watering a plant (4)"),
+        ("By watering a plant (5)", "/Slot 2/Mansion/3F Balcony/Money/By watering a plant (5)"),
+        ("By watering a plant (6)", "/Slot 2/Mansion/3F Balcony/Money/By watering a plant (6)"),
+        ("By watering a plant (7)", "/Slot 2/Mansion/3F Balcony/Money/By watering a plant (7)"),
+        ("By watering a plant (8)", "/Slot 2/Mansion/3F Balcony/Money/By watering a plant (8)"),
+        ("By watering a plant (9)", "/Slot 2/Mansion/3F Balcony/Money/By watering a plant (9)"),
+        ("By watering a plant (10)", "/Slot 2/Mansion/3F Balcony/Money/By watering a plant (10)"),
+        ("By watering a plant (11)", "/Slot 2/Mansion/3F Balcony/Money/By watering a plant (11)"),
+        ("By watering a plant (12)", "/Slot 2/Mansion/3F Balcony/Money/By watering a plant (12)"),
+        ("By watering a plant (13)", "/Slot 2/Mansion/3F Balcony/Money/By watering a plant (13)"),
     ] },
     Section { title: "Slot 2: Mansion: 3F Telephone Room: Events", rows: &[
         ("Visited", "/Slot 2/Mansion/3F Telephone Room/Events/Visited"),
@@ -1427,7 +1523,8 @@ pub(super) const LUIGI: Spec = Spec {
         ("Green Clockwork Soldier captured", "/Slot 2/Mansion/3F Clockwork Room/Events/Green Clockwork Soldier captured"),
     ] },
     Section { title: "Slot 2: Mansion: 3F Clockwork Room: Money", rows: &[
-        ("Inside a ceiling light", "/Slot 2/Mansion/3F Clockwork Room/Money/Inside a ceiling light"),
+        ("Inside a ceiling light (1)", "/Slot 2/Mansion/3F Clockwork Room/Money/Inside a ceiling light (1)"),
+        ("Inside a ceiling light (2)", "/Slot 2/Mansion/3F Clockwork Room/Money/Inside a ceiling light (2)"),
     ] },
     Section { title: "Slot 2: Mansion: 3F Clockwork Room: Clockwork Soldiers", rows: &[
         ("Health", "/Slot 2/Mansion/3F Clockwork Room/Clockwork Soldiers/Health"),
@@ -1441,7 +1538,9 @@ pub(super) const LUIGI: Spec = Spec {
         ("Boo: UnderBoo", "/Slot 2/Mansion/3F Armory/Events/Boo: UnderBoo"),
     ] },
     Section { title: "Slot 2: Mansion: 3F Armory: Money", rows: &[
-        ("Inside a chest", "/Slot 2/Mansion/3F Armory/Money/Inside a chest"),
+        ("Inside a chest (1)", "/Slot 2/Mansion/3F Armory/Money/Inside a chest (1)"),
+        ("Inside a chest (2)", "/Slot 2/Mansion/3F Armory/Money/Inside a chest (2)"),
+        ("Inside a chest (3)", "/Slot 2/Mansion/3F Armory/Money/Inside a chest (3)"),
     ] },
     Section { title: "Slot 2: Mansion: 3F Ceramics Studio: Events", rows: &[
         ("Visited", "/Slot 2/Mansion/3F Ceramics Studio/Events/Visited"),
@@ -1451,7 +1550,12 @@ pub(super) const LUIGI: Spec = Spec {
     ] },
     Section { title: "Slot 2: Mansion: 3F Ceramics Studio: Money", rows: &[
         ("Inside a ceiling light", "/Slot 2/Mansion/3F Ceramics Studio/Money/Inside a ceiling light"),
-        ("Inside a jar", "/Slot 2/Mansion/3F Ceramics Studio/Money/Inside a jar"),
+        ("Inside a jar (1)", "/Slot 2/Mansion/3F Ceramics Studio/Money/Inside a jar (1)"),
+        ("Inside a jar (2)", "/Slot 2/Mansion/3F Ceramics Studio/Money/Inside a jar (2)"),
+        ("Inside a jar (3)", "/Slot 2/Mansion/3F Ceramics Studio/Money/Inside a jar (3)"),
+        ("Inside a jar (4)", "/Slot 2/Mansion/3F Ceramics Studio/Money/Inside a jar (4)"),
+        ("Inside a jar (5)", "/Slot 2/Mansion/3F Ceramics Studio/Money/Inside a jar (5)"),
+        ("Inside a jar (6)", "/Slot 2/Mansion/3F Ceramics Studio/Money/Inside a jar (6)"),
     ] },
     Section { title: "Slot 2: Mansion: 3F The Artist's Studio: Events", rows: &[
         ("Visited", "/Slot 2/Mansion/3F The Artist's Studio/Events/Visited"),
@@ -1498,7 +1602,12 @@ pub(super) const LUIGI: Spec = Spec {
         ("Boo: Booripedes", "/Slot 2/Mansion/BF Cellar/Events/Boo: Booripedes"),
     ] },
     Section { title: "Slot 2: Mansion: BF Cellar: Money", rows: &[
-        ("On a shelf", "/Slot 2/Mansion/BF Cellar/Money/On a shelf"),
+        ("On a shelf (1)", "/Slot 2/Mansion/BF Cellar/Money/On a shelf (1)"),
+        ("On a shelf (2)", "/Slot 2/Mansion/BF Cellar/Money/On a shelf (2)"),
+        ("On a shelf (3)", "/Slot 2/Mansion/BF Cellar/Money/On a shelf (3)"),
+        ("On a shelf (4)", "/Slot 2/Mansion/BF Cellar/Money/On a shelf (4)"),
+        ("On a shelf (5)", "/Slot 2/Mansion/BF Cellar/Money/On a shelf (5)"),
+        ("On a shelf (6)", "/Slot 2/Mansion/BF Cellar/Money/On a shelf (6)"),
         ("Speedy Spirit captured / escaped", "/Slot 2/Mansion/BF Cellar/Money/Speedy Spirit captured ~1 escaped"),
     ] },
     Section { title: "Slot 2: Mansion: BF Pipe Room: Events", rows: &[
@@ -1534,7 +1643,8 @@ pub(super) const LUIGI: Spec = Spec {
         ("Spade door to BF North Hallway unlocked", "/Slot 2/Mansion/BF Secret Altar/Events/Spade door to BF North Hallway unlocked"),
     ] },
     Section { title: "Slot 2: Mansion: BF Secret Altar: Money", rows: &[
-        ("Inside a torch", "/Slot 2/Mansion/BF Secret Altar/Money/Inside a torch"),
+        ("Inside a torch (1)", "/Slot 2/Mansion/BF Secret Altar/Money/Inside a torch (1)"),
+        ("Inside a torch (2)", "/Slot 2/Mansion/BF Secret Altar/Money/Inside a torch (2)"),
         ("Inside a chandelier", "/Slot 2/Mansion/BF Secret Altar/Money/Inside a chandelier"),
     ] },
     Section { title: "Slot 2: Mansion: Roof: Events", rows: &[
@@ -1688,7 +1798,10 @@ pub(super) const LUIGI: Spec = Spec {
         ("Inside a ceiling light", "/Slot 3/Mansion/1F Foyer/Money/Inside a ceiling light"),
     ] },
     Section { title: "Slot 3: Mansion: 1F Hallway: Money", rows: &[
-        ("Inside a vase", "/Slot 3/Mansion/1F Hallway/Money/Inside a vase"),
+        ("Inside a vase (1)", "/Slot 3/Mansion/1F Hallway/Money/Inside a vase (1)"),
+        ("Inside a vase (2)", "/Slot 3/Mansion/1F Hallway/Money/Inside a vase (2)"),
+        ("Inside a vase (3)", "/Slot 3/Mansion/1F Hallway/Money/Inside a vase (3)"),
+        ("Inside a vase (4)", "/Slot 3/Mansion/1F Hallway/Money/Inside a vase (4)"),
         ("Gold Mouse captured", "/Slot 3/Mansion/1F Hallway/Money/Gold Mouse captured"),
     ] },
     Section { title: "Slot 3: Mansion: 1F Ball Room: Events", rows: &[
@@ -1701,7 +1814,8 @@ pub(super) const LUIGI: Spec = Spec {
         ("Boo: Boo La La", "/Slot 3/Mansion/1F Ball Room/Events/Boo: Boo La La"),
     ] },
     Section { title: "Slot 3: Mansion: 1F Ball Room: Money", rows: &[
-        ("Inside a chandelier", "/Slot 3/Mansion/1F Ball Room/Money/Inside a chandelier"),
+        ("Inside a chandelier (1)", "/Slot 3/Mansion/1F Ball Room/Money/Inside a chandelier (1)"),
+        ("Inside a chandelier (2)", "/Slot 3/Mansion/1F Ball Room/Money/Inside a chandelier (2)"),
     ] },
     Section { title: "Slot 3: Mansion: 1F Ball Room: The Floating Whirlindas", rows: &[
         ("Health", "/Slot 3/Mansion/1F Ball Room/The Floating Whirlindas/Health"),
@@ -1744,7 +1858,8 @@ pub(super) const LUIGI: Spec = Spec {
         ("Boo: Booigi", "/Slot 3/Mansion/1F Fortune-teller's Room/Events/Boo: Booigi"),
     ] },
     Section { title: "Slot 3: Mansion: 1F Fortune-teller's Room: Money", rows: &[
-        ("Inside a drawer", "/Slot 3/Mansion/1F Fortune-teller's Room/Money/Inside a drawer"),
+        ("Inside a drawer (1)", "/Slot 3/Mansion/1F Fortune-teller's Room/Money/Inside a drawer (1)"),
+        ("Inside a drawer (2)", "/Slot 3/Mansion/1F Fortune-teller's Room/Money/Inside a drawer (2)"),
         ("Gold Mouse captured", "/Slot 3/Mansion/1F Fortune-teller's Room/Money/Gold Mouse captured"),
     ] },
     Section { title: "Slot 3: Mansion: 1F Fortune-teller's Room: Madame Clairvoya", rows: &[
@@ -1792,8 +1907,10 @@ pub(super) const LUIGI: Spec = Spec {
         ("Boo: GumBoo", "/Slot 3/Mansion/1F Hidden Room/Events/Boo: GumBoo"),
     ] },
     Section { title: "Slot 3: Mansion: 1F Hidden Room: Money", rows: &[
-        ("Inside a cup", "/Slot 3/Mansion/1F Hidden Room/Money/Inside a cup"),
-        ("Inside a chest", "/Slot 3/Mansion/1F Hidden Room/Money/Inside a chest"),
+        ("Inside a cup (1)", "/Slot 3/Mansion/1F Hidden Room/Money/Inside a cup (1)"),
+        ("Inside a cup (2)", "/Slot 3/Mansion/1F Hidden Room/Money/Inside a cup (2)"),
+        ("Inside a chest (1)", "/Slot 3/Mansion/1F Hidden Room/Money/Inside a chest (1)"),
+        ("Inside a chest (2)", "/Slot 3/Mansion/1F Hidden Room/Money/Inside a chest (2)"),
         ("Inside a chandelier", "/Slot 3/Mansion/1F Hidden Room/Money/Inside a chandelier"),
         ("Speedy Spirit captured / escaped", "/Slot 3/Mansion/1F Hidden Room/Money/Speedy Spirit captured ~1 escaped"),
     ] },
@@ -1873,7 +1990,9 @@ pub(super) const LUIGI: Spec = Spec {
         ("Club door to 1F Hallway unlocked", "/Slot 3/Mansion/1F Courtyard/Events/Club door to 1F Hallway unlocked"),
     ] },
     Section { title: "Slot 3: Mansion: 1F Courtyard: Money", rows: &[
-        ("By watering a plant", "/Slot 3/Mansion/1F Courtyard/Money/By watering a plant"),
+        ("By watering a plant (1)", "/Slot 3/Mansion/1F Courtyard/Money/By watering a plant (1)"),
+        ("By watering a plant (2)", "/Slot 3/Mansion/1F Courtyard/Money/By watering a plant (2)"),
+        ("By watering a plant (3)", "/Slot 3/Mansion/1F Courtyard/Money/By watering a plant (3)"),
         ("Inside a statue", "/Slot 3/Mansion/1F Courtyard/Money/Inside a statue"),
     ] },
     Section { title: "Slot 3: Mansion: 1F Rec Room: Events", rows: &[
@@ -1900,7 +2019,8 @@ pub(super) const LUIGI: Spec = Spec {
     ] },
     Section { title: "Slot 3: Mansion: 1F Billiards Room: Money", rows: &[
         ("Inside a ceiling fan", "/Slot 3/Mansion/1F Billiards Room/Money/Inside a ceiling fan"),
-        ("Inside a drawer", "/Slot 3/Mansion/1F Billiards Room/Money/Inside a drawer"),
+        ("Inside a drawer (1)", "/Slot 3/Mansion/1F Billiards Room/Money/Inside a drawer (1)"),
+        ("Inside a drawer (2)", "/Slot 3/Mansion/1F Billiards Room/Money/Inside a drawer (2)"),
         ("Speedy Spirit captured / escaped", "/Slot 3/Mansion/1F Billiards Room/Money/Speedy Spirit captured ~1 escaped"),
     ] },
     Section { title: "Slot 3: Mansion: 1F Billiards Room: Slim Bankshot", rows: &[
@@ -1963,7 +2083,8 @@ pub(super) const LUIGI: Spec = Spec {
     Section { title: "Slot 3: Mansion: 2F Anteroom: Money", rows: &[
         ("Inside a ceiling fan", "/Slot 3/Mansion/2F Anteroom/Money/Inside a ceiling fan"),
         ("Inside a chandelier", "/Slot 3/Mansion/2F Anteroom/Money/Inside a chandelier"),
-        ("Inside a drawer", "/Slot 3/Mansion/2F Anteroom/Money/Inside a drawer"),
+        ("Inside a drawer (1)", "/Slot 3/Mansion/2F Anteroom/Money/Inside a drawer (1)"),
+        ("Inside a drawer (2)", "/Slot 3/Mansion/2F Anteroom/Money/Inside a drawer (2)"),
     ] },
     Section { title: "Slot 3: Mansion: 2F Wardrobe Room: Events", rows: &[
         ("Visited", "/Slot 3/Mansion/2F Wardrobe Room/Events/Visited"),
@@ -1986,7 +2107,10 @@ pub(super) const LUIGI: Spec = Spec {
         ("Cleared", "/Slot 3/Mansion/2F Balcony/Events/Cleared"),
     ] },
     Section { title: "Slot 3: Mansion: 2F Balcony: Money", rows: &[
-        ("By watering a plant", "/Slot 3/Mansion/2F Balcony/Money/By watering a plant"),
+        ("By watering a plant (1)", "/Slot 3/Mansion/2F Balcony/Money/By watering a plant (1)"),
+        ("By watering a plant (2)", "/Slot 3/Mansion/2F Balcony/Money/By watering a plant (2)"),
+        ("By watering a plant (3)", "/Slot 3/Mansion/2F Balcony/Money/By watering a plant (3)"),
+        ("By watering a plant (4)", "/Slot 3/Mansion/2F Balcony/Money/By watering a plant (4)"),
     ] },
     Section { title: "Slot 3: Mansion: 2F West Hallway: Events", rows: &[
         ("Visited", "/Slot 3/Mansion/2F West Hallway/Events/Visited"),
@@ -2008,7 +2132,8 @@ pub(super) const LUIGI: Spec = Spec {
     ] },
     Section { title: "Slot 3: Mansion: 2F Study: Money", rows: &[
         ("Inside a ceiling light", "/Slot 3/Mansion/2F Study/Money/Inside a ceiling light"),
-        ("Inside a book", "/Slot 3/Mansion/2F Study/Money/Inside a book"),
+        ("Inside a book (1)", "/Slot 3/Mansion/2F Study/Money/Inside a book (1)"),
+        ("Inside a book (2)", "/Slot 3/Mansion/2F Study/Money/Inside a book (2)"),
         ("Gold Mouse captured", "/Slot 3/Mansion/2F Study/Money/Gold Mouse captured"),
         ("Speedy Spirit captured / escaped", "/Slot 3/Mansion/2F Study/Money/Speedy Spirit captured ~1 escaped"),
     ] },
@@ -2017,7 +2142,8 @@ pub(super) const LUIGI: Spec = Spec {
     ] },
     Section { title: "Slot 3: Mansion: 2F Master Bedroom: Money", rows: &[
         ("Inside a ceiling fan", "/Slot 3/Mansion/2F Master Bedroom/Money/Inside a ceiling fan"),
-        ("Inside a drawer", "/Slot 3/Mansion/2F Master Bedroom/Money/Inside a drawer"),
+        ("Inside a drawer (1)", "/Slot 3/Mansion/2F Master Bedroom/Money/Inside a drawer (1)"),
+        ("Inside a drawer (2)", "/Slot 3/Mansion/2F Master Bedroom/Money/Inside a drawer (2)"),
         ("By watering a plant", "/Slot 3/Mansion/2F Master Bedroom/Money/By watering a plant"),
     ] },
     Section { title: "Slot 3: Mansion: 2F Master Bedroom: Lydia", rows: &[
@@ -2046,10 +2172,14 @@ pub(super) const LUIGI: Spec = Spec {
     Section { title: "Slot 3: Mansion: 2F Tea Room: Money", rows: &[
         ("Inside a chandelier", "/Slot 3/Mansion/2F Tea Room/Money/Inside a chandelier"),
         ("Inside a drawer", "/Slot 3/Mansion/2F Tea Room/Money/Inside a drawer"),
-        ("Gold Mouse captured", "/Slot 3/Mansion/2F Tea Room/Money/Gold Mouse captured"),
+        ("Gold Mouse captured (1)", "/Slot 3/Mansion/2F Tea Room/Money/Gold Mouse captured (1)"),
+        ("Gold Mouse captured (2)", "/Slot 3/Mansion/2F Tea Room/Money/Gold Mouse captured (2)"),
     ] },
     Section { title: "Slot 3: Mansion: 2F Hallway: Money", rows: &[
-        ("Inside a vase", "/Slot 3/Mansion/2F Hallway/Money/Inside a vase"),
+        ("Inside a vase (1)", "/Slot 3/Mansion/2F Hallway/Money/Inside a vase (1)"),
+        ("Inside a vase (2)", "/Slot 3/Mansion/2F Hallway/Money/Inside a vase (2)"),
+        ("Inside a vase (3)", "/Slot 3/Mansion/2F Hallway/Money/Inside a vase (3)"),
+        ("Inside a vase (4)", "/Slot 3/Mansion/2F Hallway/Money/Inside a vase (4)"),
         ("Gold Mouse captured", "/Slot 3/Mansion/2F Hallway/Money/Gold Mouse captured"),
     ] },
     Section { title: "Slot 3: Mansion: 2F Bathroom: Events", rows: &[
@@ -2127,9 +2257,17 @@ pub(super) const LUIGI: Spec = Spec {
         ("Key to 2F Sitting Room obtained", "/Slot 3/Mansion/2F Sealed Room/Events/Key to 2F Sitting Room obtained"),
     ] },
     Section { title: "Slot 3: Mansion: 2F Sealed Room: Money", rows: &[
-        ("Inside a trophy", "/Slot 3/Mansion/2F Sealed Room/Money/Inside a trophy"),
+        ("Inside a trophy (1)", "/Slot 3/Mansion/2F Sealed Room/Money/Inside a trophy (1)"),
+        ("Inside a trophy (2)", "/Slot 3/Mansion/2F Sealed Room/Money/Inside a trophy (2)"),
+        ("Inside a trophy (3)", "/Slot 3/Mansion/2F Sealed Room/Money/Inside a trophy (3)"),
         ("Inside a chandelier", "/Slot 3/Mansion/2F Sealed Room/Money/Inside a chandelier"),
-        ("Inside a chest", "/Slot 3/Mansion/2F Sealed Room/Money/Inside a chest"),
+        ("Inside a chest (1)", "/Slot 3/Mansion/2F Sealed Room/Money/Inside a chest (1)"),
+        ("Inside a chest (2)", "/Slot 3/Mansion/2F Sealed Room/Money/Inside a chest (2)"),
+        ("Inside a chest (3)", "/Slot 3/Mansion/2F Sealed Room/Money/Inside a chest (3)"),
+        ("Inside a chest (4)", "/Slot 3/Mansion/2F Sealed Room/Money/Inside a chest (4)"),
+        ("Inside a chest (5)", "/Slot 3/Mansion/2F Sealed Room/Money/Inside a chest (5)"),
+        ("Inside a chest (6)", "/Slot 3/Mansion/2F Sealed Room/Money/Inside a chest (6)"),
+        ("Inside a chest (7)", "/Slot 3/Mansion/2F Sealed Room/Money/Inside a chest (7)"),
         ("Gold Mouse captured", "/Slot 3/Mansion/2F Sealed Room/Money/Gold Mouse captured"),
         ("Speedy Spirit captured / escaped", "/Slot 3/Mansion/2F Sealed Room/Money/Speedy Spirit captured ~1 escaped"),
     ] },
@@ -2169,7 +2307,8 @@ pub(super) const LUIGI: Spec = Spec {
         ("Boo: Little Boo Peep", "/Slot 3/Mansion/3F Safari Room/Events/Boo: Little Boo Peep"),
     ] },
     Section { title: "Slot 3: Mansion: 3F Safari Room: Money", rows: &[
-        ("Inside a ceiling light", "/Slot 3/Mansion/3F Safari Room/Money/Inside a ceiling light"),
+        ("Inside a ceiling light (1)", "/Slot 3/Mansion/3F Safari Room/Money/Inside a ceiling light (1)"),
+        ("Inside a ceiling light (2)", "/Slot 3/Mansion/3F Safari Room/Money/Inside a ceiling light (2)"),
         ("Gold Mouse captured", "/Slot 3/Mansion/3F Safari Room/Money/Gold Mouse captured"),
     ] },
     Section { title: "Slot 3: Mansion: 3F Balcony: Events", rows: &[
@@ -2182,7 +2321,19 @@ pub(super) const LUIGI: Spec = Spec {
         ("Door to 3F East Hallway unlocked", "/Slot 3/Mansion/3F Balcony/Events/Door to 3F East Hallway unlocked"),
     ] },
     Section { title: "Slot 3: Mansion: 3F Balcony: Money", rows: &[
-        ("By watering a plant", "/Slot 3/Mansion/3F Balcony/Money/By watering a plant"),
+        ("By watering a plant (1)", "/Slot 3/Mansion/3F Balcony/Money/By watering a plant (1)"),
+        ("By watering a plant (2)", "/Slot 3/Mansion/3F Balcony/Money/By watering a plant (2)"),
+        ("By watering a plant (3)", "/Slot 3/Mansion/3F Balcony/Money/By watering a plant (3)"),
+        ("By watering a plant (4)", "/Slot 3/Mansion/3F Balcony/Money/By watering a plant (4)"),
+        ("By watering a plant (5)", "/Slot 3/Mansion/3F Balcony/Money/By watering a plant (5)"),
+        ("By watering a plant (6)", "/Slot 3/Mansion/3F Balcony/Money/By watering a plant (6)"),
+        ("By watering a plant (7)", "/Slot 3/Mansion/3F Balcony/Money/By watering a plant (7)"),
+        ("By watering a plant (8)", "/Slot 3/Mansion/3F Balcony/Money/By watering a plant (8)"),
+        ("By watering a plant (9)", "/Slot 3/Mansion/3F Balcony/Money/By watering a plant (9)"),
+        ("By watering a plant (10)", "/Slot 3/Mansion/3F Balcony/Money/By watering a plant (10)"),
+        ("By watering a plant (11)", "/Slot 3/Mansion/3F Balcony/Money/By watering a plant (11)"),
+        ("By watering a plant (12)", "/Slot 3/Mansion/3F Balcony/Money/By watering a plant (12)"),
+        ("By watering a plant (13)", "/Slot 3/Mansion/3F Balcony/Money/By watering a plant (13)"),
     ] },
     Section { title: "Slot 3: Mansion: 3F Telephone Room: Events", rows: &[
         ("Visited", "/Slot 3/Mansion/3F Telephone Room/Events/Visited"),
@@ -2206,7 +2357,8 @@ pub(super) const LUIGI: Spec = Spec {
         ("Green Clockwork Soldier captured", "/Slot 3/Mansion/3F Clockwork Room/Events/Green Clockwork Soldier captured"),
     ] },
     Section { title: "Slot 3: Mansion: 3F Clockwork Room: Money", rows: &[
-        ("Inside a ceiling light", "/Slot 3/Mansion/3F Clockwork Room/Money/Inside a ceiling light"),
+        ("Inside a ceiling light (1)", "/Slot 3/Mansion/3F Clockwork Room/Money/Inside a ceiling light (1)"),
+        ("Inside a ceiling light (2)", "/Slot 3/Mansion/3F Clockwork Room/Money/Inside a ceiling light (2)"),
     ] },
     Section { title: "Slot 3: Mansion: 3F Clockwork Room: Clockwork Soldiers", rows: &[
         ("Health", "/Slot 3/Mansion/3F Clockwork Room/Clockwork Soldiers/Health"),
@@ -2220,7 +2372,9 @@ pub(super) const LUIGI: Spec = Spec {
         ("Boo: UnderBoo", "/Slot 3/Mansion/3F Armory/Events/Boo: UnderBoo"),
     ] },
     Section { title: "Slot 3: Mansion: 3F Armory: Money", rows: &[
-        ("Inside a chest", "/Slot 3/Mansion/3F Armory/Money/Inside a chest"),
+        ("Inside a chest (1)", "/Slot 3/Mansion/3F Armory/Money/Inside a chest (1)"),
+        ("Inside a chest (2)", "/Slot 3/Mansion/3F Armory/Money/Inside a chest (2)"),
+        ("Inside a chest (3)", "/Slot 3/Mansion/3F Armory/Money/Inside a chest (3)"),
     ] },
     Section { title: "Slot 3: Mansion: 3F Ceramics Studio: Events", rows: &[
         ("Visited", "/Slot 3/Mansion/3F Ceramics Studio/Events/Visited"),
@@ -2230,7 +2384,12 @@ pub(super) const LUIGI: Spec = Spec {
     ] },
     Section { title: "Slot 3: Mansion: 3F Ceramics Studio: Money", rows: &[
         ("Inside a ceiling light", "/Slot 3/Mansion/3F Ceramics Studio/Money/Inside a ceiling light"),
-        ("Inside a jar", "/Slot 3/Mansion/3F Ceramics Studio/Money/Inside a jar"),
+        ("Inside a jar (1)", "/Slot 3/Mansion/3F Ceramics Studio/Money/Inside a jar (1)"),
+        ("Inside a jar (2)", "/Slot 3/Mansion/3F Ceramics Studio/Money/Inside a jar (2)"),
+        ("Inside a jar (3)", "/Slot 3/Mansion/3F Ceramics Studio/Money/Inside a jar (3)"),
+        ("Inside a jar (4)", "/Slot 3/Mansion/3F Ceramics Studio/Money/Inside a jar (4)"),
+        ("Inside a jar (5)", "/Slot 3/Mansion/3F Ceramics Studio/Money/Inside a jar (5)"),
+        ("Inside a jar (6)", "/Slot 3/Mansion/3F Ceramics Studio/Money/Inside a jar (6)"),
     ] },
     Section { title: "Slot 3: Mansion: 3F The Artist's Studio: Events", rows: &[
         ("Visited", "/Slot 3/Mansion/3F The Artist's Studio/Events/Visited"),
@@ -2277,7 +2436,12 @@ pub(super) const LUIGI: Spec = Spec {
         ("Boo: Booripedes", "/Slot 3/Mansion/BF Cellar/Events/Boo: Booripedes"),
     ] },
     Section { title: "Slot 3: Mansion: BF Cellar: Money", rows: &[
-        ("On a shelf", "/Slot 3/Mansion/BF Cellar/Money/On a shelf"),
+        ("On a shelf (1)", "/Slot 3/Mansion/BF Cellar/Money/On a shelf (1)"),
+        ("On a shelf (2)", "/Slot 3/Mansion/BF Cellar/Money/On a shelf (2)"),
+        ("On a shelf (3)", "/Slot 3/Mansion/BF Cellar/Money/On a shelf (3)"),
+        ("On a shelf (4)", "/Slot 3/Mansion/BF Cellar/Money/On a shelf (4)"),
+        ("On a shelf (5)", "/Slot 3/Mansion/BF Cellar/Money/On a shelf (5)"),
+        ("On a shelf (6)", "/Slot 3/Mansion/BF Cellar/Money/On a shelf (6)"),
         ("Speedy Spirit captured / escaped", "/Slot 3/Mansion/BF Cellar/Money/Speedy Spirit captured ~1 escaped"),
     ] },
     Section { title: "Slot 3: Mansion: BF Pipe Room: Events", rows: &[
@@ -2313,7 +2477,8 @@ pub(super) const LUIGI: Spec = Spec {
         ("Spade door to BF North Hallway unlocked", "/Slot 3/Mansion/BF Secret Altar/Events/Spade door to BF North Hallway unlocked"),
     ] },
     Section { title: "Slot 3: Mansion: BF Secret Altar: Money", rows: &[
-        ("Inside a torch", "/Slot 3/Mansion/BF Secret Altar/Money/Inside a torch"),
+        ("Inside a torch (1)", "/Slot 3/Mansion/BF Secret Altar/Money/Inside a torch (1)"),
+        ("Inside a torch (2)", "/Slot 3/Mansion/BF Secret Altar/Money/Inside a torch (2)"),
         ("Inside a chandelier", "/Slot 3/Mansion/BF Secret Altar/Money/Inside a chandelier"),
     ] },
     Section { title: "Slot 3: Mansion: Roof: Events", rows: &[

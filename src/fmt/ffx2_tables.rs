@@ -294,3 +294,140 @@ pub const DRESSPHERES: [(usize, &str); 19] = [
     (27, "Psychic"),
     (28, "Festivalist"),
 ];
+
+/// What each dressphere teaches: (dressphere, 0 for all three or 1 to 3 for Yuna, Rikku or Paine,
+/// abilities as (place in the character's list, name, AP to master it)). A Blue Bullet is 0 or 1.
+pub const ABILITIES: &[(&str, u8, &[(usize, &str, u16)])] = &[
+    ("Gunner", 0, &[
+        (0x066, "Potshot", 20), (0x068, "Cheap Shot", 30), (0x06A, "Enchanted Ammo", 30), (0x06C, "Target MP", 30), (0x06E, "Quarter Pounder", 40),
+        (0x070, "On the Level", 40), (0x072, "Burst Shot", 60), (0x074, "Table-Turner", 60), (0x076, "Scattershot", 80), (0x078, "Scatterburst", 120),
+        (0x544, "Darkproof", 30), (0x53C, "Sleepproof", 30), (0x4D0, "Trigger Happy Lv.2", 80), (0x4D2, "Trigger Happy Lv.3", 150),
+    ]),
+    ("Gun Mage: Blue Bullets", 0, &[
+        (0x090, "Fire Breath", 1), (0x092, "Seed Cannon", 1), (0x094, "Stone Breath", 1), (0x096, "Absorb", 1), (0x098, "White Wind", 1),
+        (0x09A, "Bad Breath", 1), (0x09C, "Mighty Guard", 1), (0x09E, "Supernova", 1), (0x0A0, "Cry in the Night", 1), (0x0A2, "Drill Shot", 1),
+        (0x0A4, "Mortar", 1), (0x0A6, "Annihilator", 1), (0x0A8, "Heaven's Cataract", 1), (0x0AA, "1000 Needles", 1), (0x0AC, "Storm Cannon", 1),
+        (0x0AE, "Blaster", 1),
+    ]),
+    ("Gun Mage", 0, &[
+        (0x07C, "Shell Cracker", 20), (0x07E, "Anti-Aircraft", 20), (0x080, "Silver Bullet", 20), (0x082, "Flan Eater", 20),
+        (0x084, "Elementillery", 20), (0x086, "Killasaurus", 20), (0x088, "Drake Slayer", 20), (0x08A, "Dismantler", 20),
+        (0x08C, "Mech Destroyer", 20), (0x08E, "Demon Muzzle", 20), (0x4DC, "Fiend Hunter Lv.2", 30), (0x4D4, "Scan Lv.2", 20),
+        (0x4D6, "Scan Lv.3", 100),
+    ]),
+    ("Warrior", 0, &[
+        (0x0D2, "Flametongue", 20), (0x0D4, "Ice Brand", 20), (0x0D6, "Thunder Blade", 20), (0x0D8, "Liquid Steel", 20), (0x0DA, "Demi Sword", 60),
+        (0x0DC, "Excalibur", 120), (0x0CC, "Armor Break", 30), (0x0CE, "Magic Break", 30), (0x0D0, "Mental Break", 30), (0x0DE, "Delay Attack", 100),
+        (0x0E0, "Delay Buster", 120), (0x0C6, "Assault", 100), (0x58A, "SOS Protect", 20),
+    ]),
+    ("Songstress", 0, &[
+        (0x128, "Samba of Silence", 20), (0x12A, "MP Mambo", 20), (0x12C, "Magical Masque", 20), (0x12E, "Sleepy Shuffle", 80),
+        (0x130, "Carnival Cancan", 80), (0x132, "Slow Dance", 60), (0x134, "Brake-dance", 120), (0x136, "Jitterbug", 120),
+        (0x138, "Dirty Dancing", 160), (0x13A, "Battle Cry", 10), (0x13C, "Cantus Firmus", 10), (0x13E, "Esoteric Melody", 10),
+        (0x140, "Disenchant", 10), (0x142, "Perfect Pitch", 10), (0x144, "Matador's Song", 10),
+    ]),
+    ("Black Mage", 0, &[
+        (0x152, "Fira", 40), (0x154, "Blizzara", 40), (0x156, "Thundara", 40), (0x158, "Watera", 40), (0x15A, "Firaga", 100),
+        (0x15C, "Blizzaga", 100), (0x15E, "Thundaga", 100), (0x160, "Waterga", 100), (0x146, "Focus", 10), (0x148, "MP Absorb", 10),
+        (0x4E0, "Black Magic Lv.2", 40), (0x4E2, "Black Magic Lv.3", 60),
+    ]),
+    ("White Mage", 0, &[
+        (0x164, "Vigor", 20), (0x168, "Cura", 40), (0x16A, "Curaga", 80), (0x16C, "Regen", 80), (0x16E, "Esuna", 20), (0x170, "Dispel", 30),
+        (0x172, "Life", 30), (0x174, "Full-Life", 160), (0x176, "Shell", 30), (0x178, "Protect", 30), (0x17A, "Reflect", 30),
+        (0x17C, "Full-Cure", 80), (0x4E4, "White Magic Lv.2", 40), (0x4E6, "White Magic Lv.3", 60),
+    ]),
+    ("Thief", 0, &[
+        (0x180, "Pilfer Gil", 30), (0x182, "Borrowed Time", 100), (0x184, "Pilfer HP", 60), (0x186, "Pilfer MP", 60), (0x188, "Sticky Fingers", 120),
+        (0x18A, "Master Thief", 140), (0x18C, "Soul Swipe", 160), (0x18E, "Steal Will", 160), (0x190, "Flee", 10), (0x4C4, "Item Hunter", 60),
+        (0x4A0, "First Strike", 40), (0x4A2, "Initiative", 60), (0x55E, "Slowproof", 20), (0x562, "Stopproof", 40),
+    ]),
+    ("Festivalist", 1, &[
+        (0x3F4, "Twinkler", 30), (0x3E8, "Spinner", 30), (0x3EE, "Popper", 30), (0x3FA, "Fountain", 40), (0x402, "Ice Sandals", 30),
+        (0x404, "Lightning Sandals", 30), (0x406, "Water Sandals", 30), (0x408, "Flare Sandals", 60), (0x400, "Flame Sandals", 30),
+        (0x40A, "Ultima Sandals", 100), (0x4C6, "Piercing Magic", 30), (0x540, "Silenceproof", 30),
+    ]),
+    ("Festivalist", 2, &[
+        (0x3F6, "Twinkler", 30), (0x3EA, "Spinner", 30), (0x3F0, "Popper", 30), (0x3FC, "Fountain", 40), (0x40E, "Ice Fish", 30),
+        (0x410, "Lightning Fish", 30), (0x412, "Water Fish", 30), (0x414, "Gravity Fish", 60), (0x416, "Holy Fish", 100), (0x40C, "Slowproof", 30),
+    ]),
+    ("Festivalist", 3, &[
+        (0x3F8, "Twinkler", 30), (0x3EC, "Spinner", 30), (0x3F2, "Popper", 30), (0x3FE, "Fountain", 40), (0x418, "Silence Mask", 30),
+        (0x41E, "Sleep Mask", 30), (0x41C, "Poison Mask", 30), (0x420, "Stop Mask", 60), (0x422, "Petro Mask", 80), (0x590, "SOS Haste", 50),
+        (0x558, "Pointlessproof", 30), (0x58E, "SOS Regen", 30), (0x5D6, "SOS Wall", 100),
+    ]),
+    ("Psychic", 0, &[
+        (0x3D0, "Maser Eye", 30), (0x3CE, "Telekinesis", 30), (0x3D2, "Brainstorm", 30), (0x3D6, "Express", 40), (0x3DC, "Teleport", 30),
+        (0x3D4, "Time Trip", 100), (0x3D8, "Magic Guard", 80), (0x3DA, "Physics Guard", 80), (0x3DE, "Excellence", 120), (0x4FA, "Fire Eater", 40),
+        (0x502, "Ice Eater", 40), (0x50A, "Lightning Eater", 40), (0x512, "Water Eater", 40), (0x51A, "Gravity Eater", 60),
+    ]),
+    ("Alchemist", 0, &[
+        (0x0B2, "Potion", 10), (0x0B4, "Hi-Potion", 50), (0x0B6, "Mega-Potion", 120), (0x0B8, "X-Potion", 160), (0x0BA, "Remedy", 20),
+        (0x0BC, "Dispel Tonic", 20), (0x0BE, "Phoenix Down", 30), (0x0C0, "Mega Phoenix", 200), (0x0C2, "Ether", 400), (0x0C4, "Elixir", 999),
+        (0x4DE, "Items Lv.2", 30), (0x4AC, "Chemist", 40), (0x4AE, "Elementalist", 80), (0x4B0, "Physicist", 100),
+    ]),
+    ("Dark Knight", 0, &[
+        (0x102, "Drain", 20), (0x104, "Demi", 20), (0x106, "Confuse", 30), (0x108, "Break", 40), (0x10A, "Bio", 30), (0x10C, "Doom", 20),
+        (0x10E, "Death", 50), (0x110, "Black Sky", 100), (0x100, "Charon", 20), (0x548, "Poisonproof", 30), (0x538, "Stoneproof", 30),
+        (0x54C, "Confuseproof", 30), (0x556, "Curseproof", 30), (0x534, "Deathproof", 40),
+    ]),
+    ("Berserker", 0, &[
+        (0x116, "Cripple", 20), (0x118, "Mad Rush", 30), (0x11A, "Crackdown", 30), (0x11C, "Eject", 40), (0x11E, "Unhinge", 40),
+        (0x120, "Intimidate", 50), (0x122, "Envenom", 30), (0x124, "Hurt", 60), (0x114, "Howl", 80), (0x55A, "Itchproof", 20),
+        (0x4A4, "Counterattack", 180), (0x4A8, "Magic Counter", 300), (0x4A6, "Evade & Counter", 400), (0x57C, "Auto-Regen", 80),
+    ]),
+    ("Lady Luck", 0, &[
+        (0x1E0, "Bribe", 40), (0x1D6, "Two Dice", 20), (0x1D8, "Four Dice", 100), (0x1D0, "Magic Reels", 70), (0x1D2, "Item Reels", 80),
+        (0x1D4, "Random Reels", 120), (0x1DA, "Luck", 30), (0x1DC, "Felicity", 40), (0x1DE, "Tantalize", 60), (0x580, "Critical", 160),
+        (0x4C2, "Double EXP", 80), (0x592, "SOS Spellspring", 30), (0x4BE, "Gillionaire", 100), (0x4C0, "Double Items", 100),
+    ]),
+    ("Samurai", 0, &[
+        (0x0FA, "Spare Change", 20), (0x0E4, "Magicide", 30), (0x0E6, "Dismissal", 30), (0x0E8, "Fingersnap", 40), (0x0EA, "Sparkler", 40),
+        (0x0EC, "Fireworks", 60), (0x0EE, "Momentum", 60), (0x0F0, "Shin-Zantetsu", 100), (0x0F2, "Nonpareil", 20), (0x0F4, "No Fear", 30),
+        (0x0F6, "Clean Slate", 40), (0x0F8, "Hayate", 60), (0x0FC, "Zantetsu", 140), (0x596, "SOS Critical", 80),
+    ]),
+    ("Trainer", 1, &[
+        (0x194, "Kogoro Freeze", 40), (0x196, "Kogoro Shock", 40), (0x198, "Kogoro Deluge", 40), (0x19A, "Kogoro Strike", 80),
+        (0x19C, "Doom Kogoro", 80), (0x19E, "Kogoro Cure", 40), (0x1A0, "Kogoro Remedy", 40), (0x1A4, "Pound!", 100), (0x4E8, "Kogoro Lv.2", 80),
+        (0x4EA, "Kogoro Lv.3", 100),
+    ]),
+    ("Trainer", 2, &[
+        (0x1A8, "Ghiki Gag", 80), (0x1AC, "Pesky Ghiki", 100), (0x1AE, "Bully Ghiki", 100), (0x1B2, "Ghiki Meds", 40), (0x1B0, "Ghiki Pep", 30),
+        (0x1B8, "Swarm, Swarm!", 100), (0x4EC, "Ghiki Lv.2", 80), (0x4EE, "Ghiki Lv.3", 100),
+    ]),
+    ("Trainer", 3, &[
+        (0x1BA, "Poison Flurry", 40), (0x1BC, "Stone Flurry", 60), (0x1BE, "Death Flurry", 60), (0x1C0, "Flurry Guard", 60),
+        (0x1C2, "Flurry Speed", 60), (0x1C4, "Flurry Shield", 60), (0x1C8, "Recovery Flurry", 40), (0x1CC, "Maulwings!", 100),
+        (0x4F0, "Flurry Lv.2", 80), (0x4F2, "Flurry Lv.3", 100), (0x4D8, "Half MP Cost", 200), (0x4C8, "HP Stroll", 20), (0x4CA, "MP Stroll", 20),
+    ]),
+    ("Mascot", 1, &[
+        (0x1F2, "Moogle Jolt", 40), (0x1EA, "Moogle Cureja", 40), (0x1EC, "Moogle Regenja", 40), (0x1EE, "Moogle Wallja", 40),
+        (0x1F0, "Moogle Lifeja", 40), (0x1F4, "Moogle Beam", 80), (0x03E, "Swordplay", 80), (0x042, "Arcana", 80),
+    ]),
+    ("Mascot", 2, &[
+        (0x1FE, "Power Eraser", 40), (0x200, "Armor Eraser", 40), (0x202, "Magic Eraser", 40), (0x204, "Mental Eraser", 40),
+        (0x206, "Speed Eraser", 40), (0x208, "PuPu Platter", 80), (0x044, "Instinct", 80), (0x048, "White Magic", 80),
+    ]),
+    ("Mascot", 3, &[
+        (0x21C, "Cactling Gun", 80), (0x040, "Bushido", 80), (0x046, "Black Magic", 80), (0x56E, "Ribbon", 999), (0x574, "Auto-Shell", 80),
+        (0x576, "Auto-Protect", 80),
+    ]),
+    ("Floral Fallal", 1, &[
+        (0x22A, "Libra", 4), (0x228, "Barrier", 20), (0x226, "Shield", 20), (0x22C, "Flare Whirl", 24), (0x230, "Great Whirl", 30),
+        (0x22E, "All-Life", 8), (0x234, "White Honey", 10), (0x23C, "Floral Rush", 20), (0x240, "Fallal Bomb", 10), (0x242, "Floral Magisol", 10),
+        (0x244, "Fallal Magisol", 10), (0x246, "Right Stigma", 20), (0x250, "Poison Leaves", 10), (0x252, "Death Petals", 10),
+        (0x258, "Congealed Honey", 20), (0x256, "Panic Floralysis", 10), (0x254, "Ash Floralysis", 10), (0x25C, "Left Stigma", 20),
+    ]),
+    ("Machina Maw", 2, &[
+        (0x270, "Revival", 10), (0x266, "Berserk Missile", 10), (0x268, "Stop Missile", 10), (0x26A, "Confuse Missile", 10), (0x26C, "Shockwave", 20),
+        (0x26E, "Shockstorm", 20), (0x272, "Vajra", 30), (0x27C, "Sleep Shell", 10), (0x27E, "Slow Shell", 10), (0x280, "Anti-Power Shell", 10),
+        (0x282, "Anti-Armor Shell", 10), (0x284, "Scan", 10), (0x286, "Shelter", 20), (0x288, "Protector", 20), (0x292, "Blind Shell", 10),
+        (0x294, "Silence Shell", 10), (0x296, "Anti-Magic Shell", 10), (0x298, "Anti-Mental Shell", 10), (0x29A, "Booster", 20),
+        (0x29C, "Offense", 20), (0x29E, "Defense", 20),
+    ]),
+    ("Full Throttle", 3, &[
+        (0x2B0, "Fright", 20), (0x2A8, "Wisenen", 10), (0x2AA, "Fiers", 20), (0x2AC, "Deeth", 20), (0x2AE, "Assoil", 20), (0x2B2, "Sword Dance", 30),
+        (0x2BA, "Rock Wing", 10), (0x2BE, "Violent Wing", 10), (0x2C0, "Still Wing", 10), (0x2C2, "Crazy Wing", 10), (0x2C8, "Reboot (Dextral Wing)", 10),
+        (0x2D6, "Cloudy Feather", 10), (0x2D8, "Pointed Feather", 10), (0x2CE, "Pumice Feather", 10), (0x2D0, "Ma'at's Feather", 10),
+        (0x2DE, "Reboot (Sinistral Wing)", 10), (0x584, "Double HP", 20), (0x586, "Triple HP", 30), (0x4B6, "Break HP Limit", 20), (0x4BA, "Break Damage Limit", 20),
+    ]),
+];
