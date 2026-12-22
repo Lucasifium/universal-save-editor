@@ -7,7 +7,7 @@ subtitle = '''A GAME file of the Atomic Edition. Health, armor, ammo, weapons an
 tiles = [
     ["Name", "/Save/Name"],
     ["Episode", "/Save/Episode"],
-    ["Level", "/Save/Level"],
+    ["Map", "/Save/Level"],
     ["Health", "/Player/Health"],
 ]
 

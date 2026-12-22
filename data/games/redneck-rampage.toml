@@ -7,7 +7,7 @@ subtitle = '''A GAME file from the game folder. Health, ammo, weapons and items.
 tiles = [
     ["Name", "/Save/Name"],
     ["Episode", "/Save/Episode"],
-    ["Level", "/Save/Level"],
+    ["Map", "/Save/Level"],
 ]
 
 [[lists]]

@@ -1019,4 +1019,5 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Descent 3", "shooter"),
     ("Duke Nukem 3D", "shooter"),
     ("Redneck Rampage", "shooter"),
+    ("Shadow Warrior (1997)", "shooter"),
 ];

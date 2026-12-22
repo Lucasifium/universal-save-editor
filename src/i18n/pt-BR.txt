@@ -55204,3 +55204,34 @@ Snorkel
 = Snorkel
 Hip Waders
 = Botas de pesca
+
+# Shadow Warrior (1997)
+
+A GAME file from the game folder. Health, armor, ammo, weapons and items. Close the game first.
+= Um arquivo GAME da pasta do jogo. Vida, armadura, munição, armas e itens. Feche o jogo antes.
+Riot Gun
+= Escopeta de choque
+Sticky Bombs
+= Bombas adesivas
+Guardian Head
+= Cabeça de guardião
+Ripper Heart
+= Coração de estripador
+Gas Bombs
+= Bombas de gás
+Flash Bombs
+= Bombas de clarão
+Uzi
+= Uzi
+Missile Launcher
+= Lança-mísseis
+Grenade Launcher
+= Lança-granadas
+Rail Gun
+= Canhão elétrico
+Smoke Bomb
+= Bomba de fumaça
+Night Vision
+= Visão noturna
+Caltrops
+= Estrepes

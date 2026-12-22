@@ -55202,3 +55202,34 @@ Snorkel
 = Дыхательная трубка
 Hip Waders
 = Болотные сапоги
+
+# Shadow Warrior (1997)
+
+A GAME file from the game folder. Health, armor, ammo, weapons and items. Close the game first.
+= Файл GAME из папки игры. Здоровье, броня, боеприпасы, оружие и предметы. Сначала закройте игру.
+Riot Gun
+= Штурмовой дробовик
+Sticky Bombs
+= Липкие бомбы
+Guardian Head
+= Голова стража
+Ripper Heart
+= Сердце потрошителя
+Gas Bombs
+= Газовые бомбы
+Flash Bombs
+= Световые бомбы
+Uzi
+= Узи
+Missile Launcher
+= Ракетомёт
+Grenade Launcher
+= Гранатомёт
+Rail Gun
+= Рельсотрон
+Smoke Bomb
+= Дымовая бомба
+Night Vision
+= Ночное видение
+Caltrops
+= Чеснок

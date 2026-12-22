@@ -55196,3 +55196,34 @@ Snorkel
 = 呼吸管
 Hip Waders
 = 涉水长靴
+
+# Shadow Warrior (1997)
+
+A GAME file from the game folder. Health, armor, ammo, weapons and items. Close the game first.
+= 游戏文件夹中的 GAME 文件。生命值、护甲、弹药、武器和物品。请先关闭游戏。
+Riot Gun
+= 防暴枪
+Sticky Bombs
+= 粘性炸弹
+Guardian Head
+= 守护者之头
+Ripper Heart
+= 撕裂者之心
+Gas Bombs
+= 毒气弹
+Flash Bombs
+= 闪光弹
+Uzi
+= 乌兹冲锋枪
+Missile Launcher
+= 导弹发射器
+Grenade Launcher
+= 榴弹发射器
+Rail Gun
+= 轨道炮
+Smoke Bomb
+= 烟雾弹
+Night Vision
+= 夜视仪
+Caltrops
+= 铁蒺藜

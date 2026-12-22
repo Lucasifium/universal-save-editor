@@ -80,7 +80,8 @@ fn ship(d: &[u8]) -> Option<usize> {
 
 /// The player's record: its size, a rotation, one of the few ships and an energy the game allows.
 fn player(d: &[u8], from: usize) -> Option<usize> {
-    let mut found = memchr::memmem::find_iter(&d[from..], &(PLAYER as u16).to_le_bytes()).map(|i| from + i + 2).filter(|&p| {
+    let size = (PLAYER as u16).to_le_bytes();
+    let mut found = memchr::memmem::find_iter(&d[from..], &size).map(|i| from + i + 2).filter(|&p| {
         p + PLAYER <= d.len()
             && u32_at(d, p + SHIP) < 8
             && (0.0..=1000.0).contains(&f32_at(d, p + ENERGY))

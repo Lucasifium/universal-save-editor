@@ -55346,3 +55346,34 @@ Snorkel
 = シュノーケル
 Hip Waders
 = 胴長靴
+
+# Shadow Warrior (1997)
+
+A GAME file from the game folder. Health, armor, ammo, weapons and items. Close the game first.
+= ゲームフォルダーの GAME ファイル。体力、アーマー、弾薬、武器、アイテム。先にゲームを閉じてください。
+Riot Gun
+= ライオットガン
+Sticky Bombs
+= 粘着爆弾
+Guardian Head
+= ガーディアンの頭
+Ripper Heart
+= リッパーの心臓
+Gas Bombs
+= ガス爆弾
+Flash Bombs
+= 閃光爆弾
+Uzi
+= ウージー
+Missile Launcher
+= ミサイルランチャー
+Grenade Launcher
+= グレネードランチャー
+Rail Gun
+= レールガン
+Smoke Bomb
+= 煙幕弾
+Night Vision
+= 暗視装置
+Caltrops
+= 撒菱

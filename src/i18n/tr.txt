@@ -55202,3 +55202,34 @@ Snorkel
 = Şnorkel
 Hip Waders
 = Kasık Çizmesi
+
+# Shadow Warrior (1997)
+
+A GAME file from the game folder. Health, armor, ammo, weapons and items. Close the game first.
+= Oyun klasöründeki bir GAME dosyası. Sağlık, zırh, mühimmat, silahlar ve eşyalar. Önce oyunu kapat.
+Riot Gun
+= Ayaklanma Tüfeği
+Sticky Bombs
+= Yapışkan Bombalar
+Guardian Head
+= Muhafız Kafası
+Ripper Heart
+= Deşici Kalbi
+Gas Bombs
+= Gaz Bombaları
+Flash Bombs
+= Flaş Bombaları
+Uzi
+= Uzi
+Missile Launcher
+= Füze Fırlatıcı
+Grenade Launcher
+= Bomba Atar
+Rail Gun
+= Ray Topu
+Smoke Bomb
+= Sis Bombası
+Night Vision
+= Gece Görüşü
+Caltrops
+= Kaltroplar

@@ -55361,3 +55361,34 @@ Snorkel
 = 스노클
 Hip Waders
 = 낚시 장화
+
+# Shadow Warrior (1997)
+
+A GAME file from the game folder. Health, armor, ammo, weapons and items. Close the game first.
+= 게임 폴더의 GAME 파일. 체력, 방어구, 탄약, 무기, 아이템. 먼저 게임을 종료하세요.
+Riot Gun
+= 라이엇 건
+Sticky Bombs
+= 점착 폭탄
+Guardian Head
+= 가디언의 머리
+Ripper Heart
+= 리퍼의 심장
+Gas Bombs
+= 가스 폭탄
+Flash Bombs
+= 섬광탄
+Uzi
+= 우지
+Missile Launcher
+= 미사일 발사기
+Grenade Launcher
+= 유탄 발사기
+Rail Gun
+= 레일건
+Smoke Bomb
+= 연막탄
+Night Vision
+= 야간 투시
+Caltrops
+= 마름쇠

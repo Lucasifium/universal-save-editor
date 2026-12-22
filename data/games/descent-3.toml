@@ -5,7 +5,7 @@ kind = "Descent 3 save"
 markers = ["/Ship/Shields"]
 subtitle = '''A saveg file from the savegame folder. Shields, energy, weapons and ammo. Close the game first.'''
 tiles = [
-    ["Level", "/Save/Level"],
+    ["Map", "/Save/Level"],
     ["Shields", "/Ship/Shields"],
     ["Energy", "/Ship/Energy"],
 ]

@@ -113,12 +113,12 @@ const GAMES: [Game; 2] = [
     },
 ];
 
-fn u16_at(d: &[u8], at: usize) -> Option<usize> {
+pub(super) fn u16_at(d: &[u8], at: usize) -> Option<usize> {
     Some(u16::from_le_bytes(d.get(at..at + 2)?.try_into().ok()?).into())
 }
 
 /// Unpacks one block: LZW codes that grow from eight bits, after the size and the last code.
-fn unpack(b: &[u8]) -> Option<Vec<u8>> {
+pub(super) fn unpack(b: &[u8]) -> Option<Vec<u8>> {
     let (size, last) = (u16_at(b, 0)?, u16_at(b, 2)?);
     if last == 0 {
         return Some(b.get(4..4 + size)?.to_vec());
@@ -157,6 +157,10 @@ fn unpack(b: &[u8]) -> Option<Vec<u8>> {
         letter[code] = now as u8;
         out.push(now as u8);
         out[start..].reverse();
+        // Nothing after this is kept, and a damaged block could grow without end.
+        if out.len() >= size {
+            break;
+        }
         if code + 1 > 1 << width {
             width += 1;
         }
@@ -168,11 +172,11 @@ fn unpack(b: &[u8]) -> Option<Vec<u8>> {
 }
 
 /// Where each block's data starts, and its length.
-fn blocks(d: &[u8]) -> Option<Vec<(usize, usize)>> {
+pub(super) fn blocks(d: &[u8]) -> Option<Vec<(usize, usize)>> {
     let (mut at, mut found) = (0, Vec::new());
     while at < d.len() {
         let len = u16_at(d, at)?;
-        if len < 4 || at + 2 + len > d.len() || found.len() > 1_000 {
+        if len < 4 || at + 2 + len > d.len() || found.len() > 200_000 {
             return None;
         }
         found.push((at + 2, len));
@@ -275,8 +279,13 @@ fn put(file: &[u8], new: &[u8]) -> Vec<u8> {
             changed.push((SPRITES.start + next.0, s.sprites[next.0].clone()));
         }
     }
+    store(file, &s.blocks, &changed)
+}
+
+/// The file with some of its blocks replaced, written as they are.
+pub(super) fn store(file: &[u8], blocks: &[(usize, usize)], changed: &[(usize, Vec<u8>)]) -> Vec<u8> {
     let mut out = Vec::with_capacity(file.len() + 32_768);
-    for (i, &(at, len)) in s.blocks.iter().enumerate() {
+    for (i, &(at, len)) in blocks.iter().enumerate() {
         match changed.iter().find(|(b, _)| *b == i) {
             Some((_, data)) => {
                 out.extend((data.len() as u16 + 4).to_le_bytes());
@@ -432,6 +441,10 @@ mod tests {
         b.extend(bits.chunks(8).map(|c| c.iter().rev().fold(0u8, |n, bit| n << 1 | u8::from(*bit))));
         assert_eq!(unpack(&b).unwrap(), b"abababab");
         assert!(unpack(&b[..6]).is_none());
+        // Words that each repeat the one before stop at the size the block gives.
+        let mut b = vec![8, 0, 0, 0x7f, 97];
+        b.resize(30_000, 0xff);
+        assert!(unpack(&b).is_none_or(|o| o.len() == 8 && o.capacity() < 100_000));
         assert!(unpack(&[4, 0, 0, 0, 1]).is_none());
     }
 
