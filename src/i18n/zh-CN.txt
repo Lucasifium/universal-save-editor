@@ -49092,3 +49092,240 @@ Igor
 
 Silas
 = 塞拉斯
+
+# AMID EVIL and more
+
+A .save or .AESAVE file from the AE_Savegames folder. Health, souls and mana. Close the game first.
+= AE_Savegames 文件夹中的 .save 或 .AESAVE 文件。生命值、灵魂和法力。请先关闭游戏。
+Game screen: health, souls and mana
+= 游戏界面：生命值、灵魂和法力
+A .sacred2save file from the Sacred 2 folder. Gold, attributes and skills. Close the game first.
+= Sacred 2 文件夹中的 .sacred2save 文件。金币、属性和技能。请先关闭游戏。
+Game screen: gold, attributes and skills
+= 游戏界面：金币、属性和技能
+Champion
+= 勇士
+Orange mana
+= 橙色法力
+Purple mana
+= 紫色法力
+A save from the SinglePlayer folder. Upgrade parts, health packs, grenades, mines and drones. Close the game first.
+= SinglePlayer 文件夹中的存档。升级零件、医疗包、手雷、地雷和无人机。请先关闭游戏。
+Game screen: upgrade parts, health packs, grenades, mines and drones
+= 游戏界面：升级零件、医疗包、手雷、地雷和无人机
+Health packs
+= 医疗包
+Plasma grenades
+= 等离子手雷
+Fire mines
+= 火焰地雷
+Gravity mines
+= 重力地雷
+Stun gadgets
+= 眩晕装置
+Kamikaze drones
+= 自爆无人机
+Melee drones
+= 近战无人机
+Ranged drones
+= 远程无人机
+Sentries
+= 哨戒炮
+
+# Might and Magic VI and more
+
+Game screen: gold, food, skill points, attributes, resistances, skills and spells
+= 游戏界面：金币、食物、技能点、属性、抗性、技能和法术
+A .LBA file from the SAVE folder. Kashes, zlitos, health, magic and clovers. Close the game first.
+= SAVE 文件夹中的 .LBA 文件。卡什币、兹利托币、生命值、魔法和四叶草。请先关闭游戏。
+Game screen: kashes, zlitos, health, magic and clovers
+= 游戏界面：卡什币、兹利托币、生命值、魔法和四叶草
+A ManualSave, AutoSave or CheckpointSave file from the SaveGames folder. Skill points, crafting resources, ammo and first aid. Close the game first.
+= SaveGames 文件夹中的 ManualSave、AutoSave 或 CheckpointSave 文件。技能点、制作资源、弹药和急救用品。请先关闭游戏。
+Game screen: skill points, crafting resources, ammo and first aid
+= 游戏界面：技能点、制作资源、弹药和急救用品
+A .sav file from the SaveGames folder. Scrip, skill points, ammo, equipment and resources. Close the game first.
+= SaveGames 文件夹中的 .sav 文件。代金券、技能点、弹药、装备和资源。请先关闭游戏。
+Game screen: scrip, skill points, ammo, equipment and resources
+= 游戏界面：代金券、技能点、弹药、装备和资源
+<save name>.mm6 from the game's Saves folder. Attributes and resistances are the base values, before items and spells. A skill at level 0 hasn't been learned. Close the game first.
+= 游戏 Saves 文件夹中的 <名称>.mm6。属性和抗性为基础值，不含物品和法术加成。等级为 0 的技能尚未学会。请先关闭游戏。
+<save name>.dod from the game's Saves folder. Attributes and resistances are the base values, before items and spells. A skill at level 0 hasn't been learned. Close the game first.
+= 游戏 Saves 文件夹中的 <名称>.dod。属性和抗性为基础值，不含物品和法术加成。等级为 0 的技能尚未学会。请先关闭游戏。
+Twinsen
+= 特文森
+Kashes
+= 卡什币
+Zlitos
+= 兹利托币
+Clovers
+= 四叶草
+Clover boxes
+= 四叶草盒
+Rivers
+= 里弗斯
+Scrip
+= 代金券
+Free skill points
+= 可用技能点
+Reed
+= 里德
+Raises every crafting resource you have found to 20, as much as the bag holds of each before any skill.
+= 将已找到的每种制作资源提升到 20，即没有技能时背包的上限。
+Coil springs
+= 螺旋弹簧
+Casings
+= 弹壳
+Gunpowder
+= 火药
+Metal scrap
+= 废金属
+Cordite
+= 无烟火药
+Rags
+= 破布
+Pistol rounds
+= 手枪子弹
+Revolver rounds
+= 左轮手枪子弹
+Rifle rounds
+= 步枪子弹
+Submachine gun rounds
+= 冲锋枪子弹
+First aid kits
+= 急救包
+Antipsychotics
+= 抗精神病药
+Bricks
+= 砖块
+Small-calibre rounds
+= 小口径子弹
+Medium-calibre rounds
+= 中口径子弹
+Red plasma cells
+= 红色等离子电池
+Violet plasma cells
+= 紫色等离子电池
+Laser-guided rockets
+= 激光制导火箭弹
+Heat-seeking rockets
+= 热追踪火箭弹
+Pipe bombs
+= 土制炸弹
+Can grenades
+= 罐装手雷
+Sticky bombs
+= 粘性炸弹
+Laser mines
+= 激光地雷
+Sound decoys
+= 声音诱饵
+Small medkits
+= 小型医疗包
+Large medkits
+= 大型医疗包
+Adrenaline shots
+= 肾上腺素针
+Speed boosters
+= 速度增强剂
+Fabric
+= 布料
+Electrical parts
+= 电气零件
+A save from the saves folder. Cash, skills and ammo. Close the game first.
+= saves 文件夹中的存档。现金、技能和弹药。请先关闭游戏。
+Game screen: cash, skills and ammo
+= 游戏界面：现金、技能和弹药
+A save from the Save folder. Cash. Close the game first.
+= Save 文件夹中的存档。现金。请先关闭游戏。
+A .sav file from the game folder. Treasury, personal savings, taxes and ratings. Close the game first.
+= 游戏文件夹中的 .sav 文件。国库、个人积蓄、税率和评价。请先关闭游戏。
+Game screen: treasury, personal savings, taxes and ratings
+= 游戏界面：国库、个人积蓄、税率和评价
+Colton
+= 科尔顿
+Quickdraw
+= 快速拔枪
+Horses lost
+= 失去的马匹
+Personal savings
+= 个人积蓄
+Tax rate
+= 税率
+Ratings
+= 评价
+Favor
+= 恩宠
+Prosperity
+= 繁荣
+Culture
+= 文化
+Peace
+= 和平
+City sentiment
+= 城市民心
+City health
+= 城市卫生
+
+# Painkiller and more
+
+Save.dat from the numbered folder of a save. Gold, health, armor and ammo. Close the game first.
+= 存档编号文件夹中的 Save.dat。金币、生命值、护甲和弹药。请先关闭游戏。
+Game screen: gold, health, armor and ammo
+= 游戏界面：金币、生命值、护甲和弹药
+A .sav file from the SaveGames folder. Money, relics, ammo and supplies. Close the game first.
+= SaveGames 文件夹中的 .sav 文件。金钱、圣物、弹药和补给。请先关闭游戏。
+Game screen: money, relics, ammo and supplies
+= 游戏界面：金钱、圣物、弹药和补给
+A .RPG file from the Characters folder. Experience, skill points, attributes and skills. Close the game first.
+= Characters 文件夹中的 .RPG 文件。经验、技能点、属性和技能。请先关闭游戏。
+Game screen: experience, skill points, attributes and skills
+= 游戏界面：经验、技能点、属性和技能
+A .SAV file from the Dark Sector folder. Rubles and ammo. Close the game first.
+= Dark Sector 文件夹中的 .SAV 文件。卢布和弹药。请先关闭游戏。
+Game screen: rubles and ammo
+= 游戏界面：卢布和弹药
+The file of a slot that ends in _Player.sav. Skill points, health, armor and ammo. Close the game first.
+= 存档位中以 _Player.sav 结尾的文件。技能点、生命值、护甲和弹药。请先关闭游戏。
+Game screen: skill points, health, armor and ammo
+= 游戏界面：技能点、生命值、护甲和弹药
+Nimp relics
+= 宁普圣物
+Golden aces of spades
+= 黄金黑桃A
+Posse
+= 同伴
+First companion
+= 第一位同伴
+Second companion
+= 第二位同伴
+Thieving
+= 盗窃
+Divine magic
+= 神圣魔法
+Thought magic
+= 思维魔法
+Tribal magic
+= 部落魔法
+Hayden
+= 海登
+Rubles
+= 卢布
+Weapon upgrades to fit
+= 未安装的武器升级
+Weapon upgrades found
+= 已找到的武器升级
+Light ammo
+= 轻型弹药
+Heavy ammo
+= 重型弹药
+Harpoons
+= 鱼叉
+Stakes
+= 木桩
+Grenades and rockets
+= 榴弹和火箭弹
+Chaingun rounds
+= 链炮弹药
+Shurikens
+= 手里剑

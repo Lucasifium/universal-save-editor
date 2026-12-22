@@ -49098,3 +49098,240 @@ Igor
 
 Silas
 = Сайлас
+
+# AMID EVIL and more
+
+A .save or .AESAVE file from the AE_Savegames folder. Health, souls and mana. Close the game first.
+= Файл .save или .AESAVE из папки AE_Savegames. Здоровье, души и мана. Сначала закройте игру.
+Game screen: health, souls and mana
+= Экран игры: здоровье, души и мана
+A .sacred2save file from the Sacred 2 folder. Gold, attributes and skills. Close the game first.
+= Файл .sacred2save из папки Sacred 2. Золото, характеристики и навыки. Сначала закройте игру.
+Game screen: gold, attributes and skills
+= Экран игры: золото, характеристики и навыки
+Champion
+= Чемпион
+Orange mana
+= Оранжевая мана
+Purple mana
+= Фиолетовая мана
+A save from the SinglePlayer folder. Upgrade parts, health packs, grenades, mines and drones. Close the game first.
+= Сохранение из папки SinglePlayer. Детали для улучшений, аптечки, гранаты, мины и дроны. Сначала закройте игру.
+Game screen: upgrade parts, health packs, grenades, mines and drones
+= Экран игры: детали для улучшений, аптечки, гранаты, мины и дроны
+Health packs
+= Аптечки
+Plasma grenades
+= Плазменные гранаты
+Fire mines
+= Огненные мины
+Gravity mines
+= Гравитационные мины
+Stun gadgets
+= Оглушающие устройства
+Kamikaze drones
+= Дроны-камикадзе
+Melee drones
+= Дроны ближнего боя
+Ranged drones
+= Дроны дальнего боя
+Sentries
+= Турели
+
+# Might and Magic VI and more
+
+Game screen: gold, food, skill points, attributes, resistances, skills and spells
+= Экран игры: золото, еда, очки навыков, характеристики, сопротивления, навыки и заклинания
+A .LBA file from the SAVE folder. Kashes, zlitos, health, magic and clovers. Close the game first.
+= Файл .LBA из папки SAVE. Каши, злиты, здоровье, магия и клеверы. Сначала закройте игру.
+Game screen: kashes, zlitos, health, magic and clovers
+= Экран игры: каши, злиты, здоровье, магия и клеверы
+A ManualSave, AutoSave or CheckpointSave file from the SaveGames folder. Skill points, crafting resources, ammo and first aid. Close the game first.
+= Файл ManualSave, AutoSave или CheckpointSave из папки SaveGames. Очки навыков, ресурсы для крафта, боеприпасы и аптечки. Сначала закройте игру.
+Game screen: skill points, crafting resources, ammo and first aid
+= Экран игры: очки навыков, ресурсы для крафта, боеприпасы и аптечки
+A .sav file from the SaveGames folder. Scrip, skill points, ammo, equipment and resources. Close the game first.
+= Файл .sav из папки SaveGames. Талоны, очки навыков, боеприпасы, снаряжение и ресурсы. Сначала закройте игру.
+Game screen: scrip, skill points, ammo, equipment and resources
+= Экран игры: талоны, очки навыков, боеприпасы, снаряжение и ресурсы
+<save name>.mm6 from the game's Saves folder. Attributes and resistances are the base values, before items and spells. A skill at level 0 hasn't been learned. Close the game first.
+= <имя>.mm6 из папки Saves игры. Характеристики и сопротивления — базовые значения, без предметов и заклинаний. Навык уровня 0 ещё не изучен. Сначала закройте игру.
+<save name>.dod from the game's Saves folder. Attributes and resistances are the base values, before items and spells. A skill at level 0 hasn't been learned. Close the game first.
+= <имя>.dod из папки Saves игры. Характеристики и сопротивления — базовые значения, без предметов и заклинаний. Навык уровня 0 ещё не изучен. Сначала закройте игру.
+Twinsen
+= Твинсен
+Kashes
+= Каши
+Zlitos
+= Злиты
+Clovers
+= Клеверы
+Clover boxes
+= Коробки для клевера
+Rivers
+= Риверс
+Scrip
+= Талоны
+Free skill points
+= Свободные очки навыков
+Reed
+= Рид
+Raises every crafting resource you have found to 20, as much as the bag holds of each before any skill.
+= Поднимает каждый найденный ресурс для крафта до 20: столько помещается в сумку без навыков.
+Coil springs
+= Пружины
+Casings
+= Гильзы
+Gunpowder
+= Порох
+Metal scrap
+= Металлолом
+Cordite
+= Кордит
+Rags
+= Тряпки
+Pistol rounds
+= Пистолетные патроны
+Revolver rounds
+= Патроны для револьвера
+Rifle rounds
+= Винтовочные патроны
+Submachine gun rounds
+= Патроны для пистолета-пулемёта
+First aid kits
+= Аптечки
+Antipsychotics
+= Антипсихотики
+Bricks
+= Кирпичи
+Small-calibre rounds
+= Патроны малого калибра
+Medium-calibre rounds
+= Патроны среднего калибра
+Red plasma cells
+= Красные плазменные ячейки
+Violet plasma cells
+= Фиолетовые плазменные ячейки
+Laser-guided rockets
+= Ракеты с лазерным наведением
+Heat-seeking rockets
+= Ракеты с тепловым наведением
+Pipe bombs
+= Самодельные бомбы
+Can grenades
+= Гранаты из банок
+Sticky bombs
+= Липкие бомбы
+Laser mines
+= Лазерные мины
+Sound decoys
+= Звуковые приманки
+Small medkits
+= Малые аптечки
+Large medkits
+= Большие аптечки
+Adrenaline shots
+= Уколы адреналина
+Speed boosters
+= Ускорители
+Fabric
+= Ткань
+Electrical parts
+= Электродетали
+A save from the saves folder. Cash, skills and ammo. Close the game first.
+= Сохранение из папки saves. Деньги, навыки и боеприпасы. Сначала закройте игру.
+Game screen: cash, skills and ammo
+= Экран игры: деньги, навыки и боеприпасы
+A save from the Save folder. Cash. Close the game first.
+= Сохранение из папки Save. Деньги. Сначала закройте игру.
+A .sav file from the game folder. Treasury, personal savings, taxes and ratings. Close the game first.
+= Файл .sav из папки игры. Казна, личные сбережения, налоги и рейтинги. Сначала закройте игру.
+Game screen: treasury, personal savings, taxes and ratings
+= Экран игры: казна, личные сбережения, налоги и рейтинги
+Colton
+= Колтон
+Quickdraw
+= Быстрая стрельба
+Horses lost
+= Потеряно лошадей
+Personal savings
+= Личные сбережения
+Tax rate
+= Ставка налога
+Ratings
+= Рейтинги
+Favor
+= Благосклонность
+Prosperity
+= Процветание
+Culture
+= Культура
+Peace
+= Мир
+City sentiment
+= Настроение города
+City health
+= Здоровье города
+
+# Painkiller and more
+
+Save.dat from the numbered folder of a save. Gold, health, armor and ammo. Close the game first.
+= Save.dat из пронумерованной папки сохранения. Золото, здоровье, броня и боеприпасы. Сначала закройте игру.
+Game screen: gold, health, armor and ammo
+= Экран игры: золото, здоровье, броня и боеприпасы
+A .sav file from the SaveGames folder. Money, relics, ammo and supplies. Close the game first.
+= Файл .sav из папки SaveGames. Деньги, реликвии, боеприпасы и припасы. Сначала закройте игру.
+Game screen: money, relics, ammo and supplies
+= Экран игры: деньги, реликвии, боеприпасы и припасы
+A .RPG file from the Characters folder. Experience, skill points, attributes and skills. Close the game first.
+= Файл .RPG из папки Characters. Опыт, очки навыков, характеристики и навыки. Сначала закройте игру.
+Game screen: experience, skill points, attributes and skills
+= Экран игры: опыт, очки навыков, характеристики и навыки
+A .SAV file from the Dark Sector folder. Rubles and ammo. Close the game first.
+= Файл .SAV из папки Dark Sector. Рубли и боеприпасы. Сначала закройте игру.
+Game screen: rubles and ammo
+= Экран игры: рубли и боеприпасы
+The file of a slot that ends in _Player.sav. Skill points, health, armor and ammo. Close the game first.
+= Файл слота, имя которого оканчивается на _Player.sav. Очки навыков, здоровье, броня и боеприпасы. Сначала закройте игру.
+Game screen: skill points, health, armor and ammo
+= Экран игры: очки навыков, здоровье, броня и боеприпасы
+Nimp relics
+= Реликвии нимпов
+Golden aces of spades
+= Золотые тузы пик
+Posse
+= Отряд
+First companion
+= Первый спутник
+Second companion
+= Второй спутник
+Thieving
+= Воровство
+Divine magic
+= Божественная магия
+Thought magic
+= Магия мысли
+Tribal magic
+= Племенная магия
+Hayden
+= Хейден
+Rubles
+= Рубли
+Weapon upgrades to fit
+= Неустановленные улучшения оружия
+Weapon upgrades found
+= Найденные улучшения оружия
+Light ammo
+= Лёгкие боеприпасы
+Heavy ammo
+= Тяжёлые боеприпасы
+Harpoons
+= Гарпуны
+Stakes
+= Колья
+Grenades and rockets
+= Гранаты и ракеты
+Chaingun rounds
+= Патроны для пулемёта
+Shurikens
+= Сюрикены

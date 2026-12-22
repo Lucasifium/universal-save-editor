@@ -1,0 +1,30 @@
+name = "Caesar III"
+tab = "City"
+accent = [170, 60, 60]
+kind = "Caesar III save"
+markers = ["/City/Treasury"]
+subtitle = '''A .sav file from the game folder. Treasury, personal savings, taxes and ratings. Close the game first.'''
+tiles = [
+    ["Treasury", "/City/Treasury"],
+    ["Personal savings", "/City/Personal savings"],
+    ["Population", "/City/Population"],
+]
+
+[[sections]]
+title = "City"
+rows = [
+    ["Treasury", "/City/Treasury"],
+    ["Personal savings", "/City/Personal savings"],
+    ["Tax rate", "/City/Tax rate"],
+]
+
+[[sections]]
+title = "Ratings"
+rows = [
+    ["Favor", "/Ratings/Favor"],
+    ["Prosperity", "/Ratings/Prosperity"],
+    ["Peace", "/Ratings/Peace"],
+    ["Culture", "/Ratings/Culture"],
+    ["City sentiment", "/Ratings/City sentiment"],
+    ["City health", "/Ratings/City health"],
+]

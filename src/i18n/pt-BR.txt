@@ -49100,3 +49100,240 @@ Igor
 
 Silas
 = Silas
+
+# AMID EVIL and more
+
+A .save or .AESAVE file from the AE_Savegames folder. Health, souls and mana. Close the game first.
+= Um arquivo .save ou .AESAVE da pasta AE_Savegames. Vida, almas e mana. Feche o jogo antes.
+Game screen: health, souls and mana
+= Tela do jogo: vida, almas e mana
+A .sacred2save file from the Sacred 2 folder. Gold, attributes and skills. Close the game first.
+= Um arquivo .sacred2save da pasta Sacred 2. Ouro, atributos e habilidades. Feche o jogo antes.
+Game screen: gold, attributes and skills
+= Tela do jogo: ouro, atributos e habilidades
+Champion
+= Campeão
+Orange mana
+= Mana laranja
+Purple mana
+= Mana roxa
+A save from the SinglePlayer folder. Upgrade parts, health packs, grenades, mines and drones. Close the game first.
+= Um save da pasta SinglePlayer. Peças de melhoria, kits médicos, granadas, minas e drones. Feche o jogo antes.
+Game screen: upgrade parts, health packs, grenades, mines and drones
+= Tela do jogo: peças de melhoria, kits médicos, granadas, minas e drones
+Health packs
+= Kits médicos
+Plasma grenades
+= Granadas de plasma
+Fire mines
+= Minas de fogo
+Gravity mines
+= Minas de gravidade
+Stun gadgets
+= Aparelhos de atordoamento
+Kamikaze drones
+= Drones kamikaze
+Melee drones
+= Drones corpo a corpo
+Ranged drones
+= Drones de longo alcance
+Sentries
+= Sentinelas
+
+# Might and Magic VI and more
+
+Game screen: gold, food, skill points, attributes, resistances, skills and spells
+= Tela do jogo: ouro, comida, pontos de habilidade, atributos, resistências, habilidades e feitiços
+A .LBA file from the SAVE folder. Kashes, zlitos, health, magic and clovers. Close the game first.
+= Um arquivo .LBA da pasta SAVE. Kashes, zlitos, vida, magia e trevos. Feche o jogo antes.
+Game screen: kashes, zlitos, health, magic and clovers
+= Tela do jogo: kashes, zlitos, vida, magia e trevos
+A ManualSave, AutoSave or CheckpointSave file from the SaveGames folder. Skill points, crafting resources, ammo and first aid. Close the game first.
+= Um arquivo ManualSave, AutoSave ou CheckpointSave da pasta SaveGames. Pontos de habilidade, recursos de criação, munição e primeiros socorros. Feche o jogo antes.
+Game screen: skill points, crafting resources, ammo and first aid
+= Tela do jogo: pontos de habilidade, recursos de criação, munição e primeiros socorros
+A .sav file from the SaveGames folder. Scrip, skill points, ammo, equipment and resources. Close the game first.
+= Um arquivo .sav da pasta SaveGames. Vales, pontos de habilidade, munição, equipamento e recursos. Feche o jogo antes.
+Game screen: scrip, skill points, ammo, equipment and resources
+= Tela do jogo: vales, pontos de habilidade, munição, equipamento e recursos
+<save name>.mm6 from the game's Saves folder. Attributes and resistances are the base values, before items and spells. A skill at level 0 hasn't been learned. Close the game first.
+= <nome>.mm6 da pasta Saves do jogo. Atributos e resistências são os valores base, sem itens nem magias. Uma habilidade no nível 0 não foi aprendida. Feche o jogo antes.
+<save name>.dod from the game's Saves folder. Attributes and resistances are the base values, before items and spells. A skill at level 0 hasn't been learned. Close the game first.
+= <nome>.dod da pasta Saves do jogo. Atributos e resistências são os valores base, sem itens nem magias. Uma habilidade no nível 0 não foi aprendida. Feche o jogo antes.
+Twinsen
+= Twinsen
+Kashes
+= Kashes
+Zlitos
+= Zlitos
+Clovers
+= Trevos
+Clover boxes
+= Caixas de trevos
+Rivers
+= Rivers
+Scrip
+= Vales
+Free skill points
+= Pontos de habilidade livres
+Reed
+= Reed
+Raises every crafting resource you have found to 20, as much as the bag holds of each before any skill.
+= Aumenta cada recurso de criação encontrado para 20, o que a bolsa comporta de cada um sem habilidades.
+Coil springs
+= Molas
+Casings
+= Cartuchos vazios
+Gunpowder
+= Pólvora
+Metal scrap
+= Sucata de metal
+Cordite
+= Cordite
+Rags
+= Trapos
+Pistol rounds
+= Balas de pistola
+Revolver rounds
+= Balas de revólver
+Rifle rounds
+= Balas de rifle
+Submachine gun rounds
+= Balas de submetralhadora
+First aid kits
+= Kits de primeiros socorros
+Antipsychotics
+= Antipsicóticos
+Bricks
+= Tijolos
+Small-calibre rounds
+= Balas de calibre pequeno
+Medium-calibre rounds
+= Balas de calibre médio
+Red plasma cells
+= Células de plasma vermelhas
+Violet plasma cells
+= Células de plasma violeta
+Laser-guided rockets
+= Foguetes guiados a laser
+Heat-seeking rockets
+= Foguetes teleguiados por calor
+Pipe bombs
+= Bombas caseiras
+Can grenades
+= Granadas de lata
+Sticky bombs
+= Bombas adesivas
+Laser mines
+= Minas a laser
+Sound decoys
+= Iscas sonoras
+Small medkits
+= Kits médicos pequenos
+Large medkits
+= Kits médicos grandes
+Adrenaline shots
+= Injeções de adrenalina
+Speed boosters
+= Estimulantes de velocidade
+Fabric
+= Tecido
+Electrical parts
+= Peças elétricas
+A save from the saves folder. Cash, skills and ammo. Close the game first.
+= Um save da pasta saves. Dinheiro, habilidades e munição. Feche o jogo antes.
+Game screen: cash, skills and ammo
+= Tela do jogo: dinheiro, habilidades e munição
+A save from the Save folder. Cash. Close the game first.
+= Um save da pasta Save. Dinheiro. Feche o jogo antes.
+A .sav file from the game folder. Treasury, personal savings, taxes and ratings. Close the game first.
+= Um arquivo .sav da pasta do jogo. Tesouro, economias pessoais, impostos e avaliações. Feche o jogo antes.
+Game screen: treasury, personal savings, taxes and ratings
+= Tela do jogo: tesouro, economias pessoais, impostos e avaliações
+Colton
+= Colton
+Quickdraw
+= Saque rápido
+Horses lost
+= Cavalos perdidos
+Personal savings
+= Economias pessoais
+Tax rate
+= Taxa de imposto
+Ratings
+= Avaliações
+Favor
+= Favor
+Prosperity
+= Prosperidade
+Culture
+= Cultura
+Peace
+= Paz
+City sentiment
+= Humor da cidade
+City health
+= Saúde da cidade
+
+# Painkiller and more
+
+Save.dat from the numbered folder of a save. Gold, health, armor and ammo. Close the game first.
+= Save.dat da pasta numerada de um jogo salvo. Ouro, vida, armadura e munição. Feche o jogo antes.
+Game screen: gold, health, armor and ammo
+= Tela do jogo: ouro, vida, armadura e munição
+A .sav file from the SaveGames folder. Money, relics, ammo and supplies. Close the game first.
+= Um arquivo .sav da pasta SaveGames. Dinheiro, relíquias, munição e suprimentos. Feche o jogo antes.
+Game screen: money, relics, ammo and supplies
+= Tela do jogo: dinheiro, relíquias, munição e suprimentos
+A .RPG file from the Characters folder. Experience, skill points, attributes and skills. Close the game first.
+= Um arquivo .RPG da pasta Characters. Experiência, pontos de habilidade, atributos e habilidades. Feche o jogo antes.
+Game screen: experience, skill points, attributes and skills
+= Tela do jogo: experiência, pontos de habilidade, atributos e habilidades
+A .SAV file from the Dark Sector folder. Rubles and ammo. Close the game first.
+= Um arquivo .SAV da pasta Dark Sector. Rublos e munição. Feche o jogo antes.
+Game screen: rubles and ammo
+= Tela do jogo: rublos e munição
+The file of a slot that ends in _Player.sav. Skill points, health, armor and ammo. Close the game first.
+= O arquivo de um espaço que termina em _Player.sav. Pontos de habilidade, vida, armadura e munição. Feche o jogo antes.
+Game screen: skill points, health, armor and ammo
+= Tela do jogo: pontos de habilidade, vida, armadura e munição
+Nimp relics
+= Relíquias nimp
+Golden aces of spades
+= Ases de espadas dourados
+Posse
+= Bando
+First companion
+= Primeiro companheiro
+Second companion
+= Segundo companheiro
+Thieving
+= Ladinagem
+Divine magic
+= Magia divina
+Thought magic
+= Magia do pensamento
+Tribal magic
+= Magia tribal
+Hayden
+= Hayden
+Rubles
+= Rublos
+Weapon upgrades to fit
+= Melhorias de armas por instalar
+Weapon upgrades found
+= Melhorias de armas encontradas
+Light ammo
+= Munição leve
+Heavy ammo
+= Munição pesada
+Harpoons
+= Arpões
+Stakes
+= Estacas
+Grenades and rockets
+= Granadas e foguetes
+Chaingun rounds
+= Balas de metralhadora
+Shurikens
+= Shurikens

@@ -2138,14 +2138,16 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         ctx.hint = Some(tx("Astroneer save: unpacked for you and packed again on save.").into());
         return Some((Layer::Astroneer, body));
     }
-    // Midnight Suns saves use the same chunks but have a screen of their own.
-    if data.len() > 400 && (ctx.opts.ext.eq_ignore_ascii_case("sav") || ctx.opts.ext.eq_ignore_ascii_case("save")) && !fmt::midnight_suns::looks(data) {
+    // These two use the same chunks but have readers of their own.
+    if data.len() > 400 && (ctx.opts.ext.eq_ignore_ascii_case("sav") || ctx.opts.ext.eq_ignore_ascii_case("save") || ctx.opts.ext.eq_ignore_ascii_case("aesave")) && !fmt::midnight_suns::looks(data) && !fmt::forgive_me_father::looks(data) {
         if let Some((info, body)) = fmt::uepack::sat_open(data) {
-            ctx.hint = Some(if info.r2 {
-                tx("Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.").into()
+            ctx.hint = if fmt::amid_evil::looks(&body) {
+                None
+            } else if info.r2 {
+                Some(tx("Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.").into())
             } else {
-                tx("Satisfactory save: unpacked for you and packed again on save. Use Value search to find a number you know, then change it.").into()
-            });
+                Some(tx("Satisfactory save: unpacked for you and packed again on save. Use Value search to find a number you know, then change it.").into())
+            };
             return Some((Layer::Satisfactory { info }, body));
         }
     }

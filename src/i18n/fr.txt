@@ -49255,3 +49255,240 @@ Igor
 
 Silas
 = Silas
+
+# AMID EVIL and more
+
+A .save or .AESAVE file from the AE_Savegames folder. Health, souls and mana. Close the game first.
+= Un fichier .save ou .AESAVE du dossier AE_Savegames. Santé, âmes et mana. Fermez d'abord le jeu.
+Game screen: health, souls and mana
+= Écran de jeu : santé, âmes et mana
+A .sacred2save file from the Sacred 2 folder. Gold, attributes and skills. Close the game first.
+= Un fichier .sacred2save du dossier Sacred 2. Or, attributs et compétences. Fermez d'abord le jeu.
+Game screen: gold, attributes and skills
+= Écran de jeu : or, attributs et compétences
+Champion
+= Champion
+Orange mana
+= Mana orange
+Purple mana
+= Mana violet
+A save from the SinglePlayer folder. Upgrade parts, health packs, grenades, mines and drones. Close the game first.
+= Une sauvegarde du dossier SinglePlayer. Pièces d'amélioration, trousses de soins, grenades, mines et drones. Fermez d'abord le jeu.
+Game screen: upgrade parts, health packs, grenades, mines and drones
+= Écran de jeu : pièces d'amélioration, trousses de soins, grenades, mines et drones
+Health packs
+= Trousses de soins
+Plasma grenades
+= Grenades à plasma
+Fire mines
+= Mines incendiaires
+Gravity mines
+= Mines gravitationnelles
+Stun gadgets
+= Gadgets étourdissants
+Kamikaze drones
+= Drones kamikazes
+Melee drones
+= Drones de mêlée
+Ranged drones
+= Drones à distance
+Sentries
+= Sentinelles
+
+# Might and Magic VI and more
+
+Game screen: gold, food, skill points, attributes, resistances, skills and spells
+= Écran de jeu : or, nourriture, points de compétence, attributs, résistances, compétences et sorts
+A .LBA file from the SAVE folder. Kashes, zlitos, health, magic and clovers. Close the game first.
+= Un fichier .LBA du dossier SAVE. Kashes, zlitos, santé, magie et trèfles. Fermez d'abord le jeu.
+Game screen: kashes, zlitos, health, magic and clovers
+= Écran de jeu : kashes, zlitos, santé, magie et trèfles
+A ManualSave, AutoSave or CheckpointSave file from the SaveGames folder. Skill points, crafting resources, ammo and first aid. Close the game first.
+= Un fichier ManualSave, AutoSave ou CheckpointSave du dossier SaveGames. Points de compétence, ressources d'artisanat, munitions et premiers secours. Fermez d'abord le jeu.
+Game screen: skill points, crafting resources, ammo and first aid
+= Écran de jeu : points de compétence, ressources d'artisanat, munitions et premiers secours
+A .sav file from the SaveGames folder. Scrip, skill points, ammo, equipment and resources. Close the game first.
+= Un fichier .sav du dossier SaveGames. Bons, points de compétence, munitions, équipement et ressources. Fermez d'abord le jeu.
+Game screen: scrip, skill points, ammo, equipment and resources
+= Écran de jeu : bons, points de compétence, munitions, équipement et ressources
+<save name>.mm6 from the game's Saves folder. Attributes and resistances are the base values, before items and spells. A skill at level 0 hasn't been learned. Close the game first.
+= <nom>.mm6 du dossier Saves du jeu. Les attributs et résistances sont les valeurs de base, sans objets ni sorts. Une compétence au niveau 0 n'est pas apprise. Ferme d'abord le jeu.
+<save name>.dod from the game's Saves folder. Attributes and resistances are the base values, before items and spells. A skill at level 0 hasn't been learned. Close the game first.
+= <nom>.dod du dossier Saves du jeu. Les attributs et résistances sont les valeurs de base, sans objets ni sorts. Une compétence au niveau 0 n'est pas apprise. Ferme d'abord le jeu.
+Twinsen
+= Twinsen
+Kashes
+= Kashes
+Zlitos
+= Zlitos
+Clovers
+= Trèfles
+Clover boxes
+= Boîtes à trèfles
+Rivers
+= Rivers
+Scrip
+= Bons
+Free skill points
+= Points de compétence libres
+Reed
+= Reed
+Raises every crafting resource you have found to 20, as much as the bag holds of each before any skill.
+= Porte chaque ressource d'artisanat trouvée à 20, ce que le sac contient de chacune sans compétence.
+Coil springs
+= Ressorts
+Casings
+= Douilles
+Gunpowder
+= Poudre à canon
+Metal scrap
+= Ferraille
+Cordite
+= Cordite
+Rags
+= Chiffons
+Pistol rounds
+= Balles de pistolet
+Revolver rounds
+= Balles de revolver
+Rifle rounds
+= Balles de fusil
+Submachine gun rounds
+= Balles de mitraillette
+First aid kits
+= Trousses de secours
+Antipsychotics
+= Antipsychotiques
+Bricks
+= Briques
+Small-calibre rounds
+= Balles de petit calibre
+Medium-calibre rounds
+= Balles de moyen calibre
+Red plasma cells
+= Cellules à plasma rouges
+Violet plasma cells
+= Cellules à plasma violettes
+Laser-guided rockets
+= Roquettes à guidage laser
+Heat-seeking rockets
+= Roquettes à tête chercheuse
+Pipe bombs
+= Bombes artisanales
+Can grenades
+= Grenades en boîte
+Sticky bombs
+= Bombes collantes
+Laser mines
+= Mines laser
+Sound decoys
+= Leurres sonores
+Small medkits
+= Petites trousses de soins
+Large medkits
+= Grandes trousses de soins
+Adrenaline shots
+= Injections d'adrénaline
+Speed boosters
+= Stimulants de vitesse
+Fabric
+= Tissu
+Electrical parts
+= Pièces électriques
+A save from the saves folder. Cash, skills and ammo. Close the game first.
+= Une sauvegarde du dossier saves. Argent, compétences et munitions. Fermez d'abord le jeu.
+Game screen: cash, skills and ammo
+= Écran de jeu : argent, compétences et munitions
+A save from the Save folder. Cash. Close the game first.
+= Une sauvegarde du dossier Save. Argent. Fermez d'abord le jeu.
+A .sav file from the game folder. Treasury, personal savings, taxes and ratings. Close the game first.
+= Un fichier .sav du dossier du jeu. Trésorerie, économies personnelles, impôts et évaluations. Fermez d'abord le jeu.
+Game screen: treasury, personal savings, taxes and ratings
+= Écran de jeu : trésorerie, économies personnelles, impôts et évaluations
+Colton
+= Colton
+Quickdraw
+= Tir rapide
+Horses lost
+= Chevaux perdus
+Personal savings
+= Économies personnelles
+Tax rate
+= Taux d'imposition
+Ratings
+= Évaluations
+Favor
+= Faveur
+Prosperity
+= Prospérité
+Culture
+= Culture
+Peace
+= Paix
+City sentiment
+= Moral de la ville
+City health
+= Santé de la ville
+
+# Painkiller and more
+
+Save.dat from the numbered folder of a save. Gold, health, armor and ammo. Close the game first.
+= Save.dat du dossier numéroté d'une sauvegarde. Or, santé, armure et munitions. Fermez d'abord le jeu.
+Game screen: gold, health, armor and ammo
+= Écran de jeu : or, santé, armure et munitions
+A .sav file from the SaveGames folder. Money, relics, ammo and supplies. Close the game first.
+= Un fichier .sav du dossier SaveGames. Argent, reliques, munitions et provisions. Fermez d'abord le jeu.
+Game screen: money, relics, ammo and supplies
+= Écran de jeu : argent, reliques, munitions et provisions
+A .RPG file from the Characters folder. Experience, skill points, attributes and skills. Close the game first.
+= Un fichier .RPG du dossier Characters. Expérience, points de compétence, attributs et compétences. Fermez d'abord le jeu.
+Game screen: experience, skill points, attributes and skills
+= Écran de jeu : expérience, points de compétence, attributs et compétences
+A .SAV file from the Dark Sector folder. Rubles and ammo. Close the game first.
+= Un fichier .SAV du dossier Dark Sector. Roubles et munitions. Fermez d'abord le jeu.
+Game screen: rubles and ammo
+= Écran de jeu : roubles et munitions
+The file of a slot that ends in _Player.sav. Skill points, health, armor and ammo. Close the game first.
+= Le fichier d'un emplacement qui se termine par _Player.sav. Points de compétence, santé, armure et munitions. Fermez d'abord le jeu.
+Game screen: skill points, health, armor and ammo
+= Écran de jeu : points de compétence, santé, armure et munitions
+Nimp relics
+= Reliques nimp
+Golden aces of spades
+= As de pique dorés
+Posse
+= Bande
+First companion
+= Premier compagnon
+Second companion
+= Deuxième compagnon
+Thieving
+= Larcin
+Divine magic
+= Magie divine
+Thought magic
+= Magie de la pensée
+Tribal magic
+= Magie tribale
+Hayden
+= Hayden
+Rubles
+= Roubles
+Weapon upgrades to fit
+= Améliorations d'armes à monter
+Weapon upgrades found
+= Améliorations d'armes trouvées
+Light ammo
+= Munitions légères
+Heavy ammo
+= Munitions lourdes
+Harpoons
+= Harpons
+Stakes
+= Pieux
+Grenades and rockets
+= Grenades et roquettes
+Chaingun rounds
+= Balles de mitrailleuse
+Shurikens
+= Shurikens

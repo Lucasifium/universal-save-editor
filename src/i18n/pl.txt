@@ -49101,3 +49101,240 @@ Igor
 
 Silas
 = Silas
+
+# AMID EVIL and more
+
+A .save or .AESAVE file from the AE_Savegames folder. Health, souls and mana. Close the game first.
+= Plik .save lub .AESAVE z folderu AE_Savegames. Zdrowie, dusze i mana. Najpierw zamknij grę.
+Game screen: health, souls and mana
+= Ekran gry: zdrowie, dusze i mana
+A .sacred2save file from the Sacred 2 folder. Gold, attributes and skills. Close the game first.
+= Plik .sacred2save z folderu Sacred 2. Złoto, atrybuty i umiejętności. Najpierw zamknij grę.
+Game screen: gold, attributes and skills
+= Ekran gry: złoto, atrybuty i umiejętności
+Champion
+= Czempion
+Orange mana
+= Pomarańczowa mana
+Purple mana
+= Fioletowa mana
+A save from the SinglePlayer folder. Upgrade parts, health packs, grenades, mines and drones. Close the game first.
+= Zapis z folderu SinglePlayer. Części do ulepszeń, apteczki, granaty, miny i drony. Najpierw zamknij grę.
+Game screen: upgrade parts, health packs, grenades, mines and drones
+= Ekran gry: części do ulepszeń, apteczki, granaty, miny i drony
+Health packs
+= Apteczki
+Plasma grenades
+= Granaty plazmowe
+Fire mines
+= Miny ogniowe
+Gravity mines
+= Miny grawitacyjne
+Stun gadgets
+= Urządzenia ogłuszające
+Kamikaze drones
+= Drony kamikadze
+Melee drones
+= Drony do walki wręcz
+Ranged drones
+= Drony dystansowe
+Sentries
+= Wieżyczki
+
+# Might and Magic VI and more
+
+Game screen: gold, food, skill points, attributes, resistances, skills and spells
+= Ekran gry: złoto, żywność, punkty umiejętności, atrybuty, odporności, umiejętności i zaklęcia
+A .LBA file from the SAVE folder. Kashes, zlitos, health, magic and clovers. Close the game first.
+= Plik .LBA z folderu SAVE. Kashes, zlitos, zdrowie, magia i koniczyny. Najpierw zamknij grę.
+Game screen: kashes, zlitos, health, magic and clovers
+= Ekran gry: kashes, zlitos, zdrowie, magia i koniczyny
+A ManualSave, AutoSave or CheckpointSave file from the SaveGames folder. Skill points, crafting resources, ammo and first aid. Close the game first.
+= Plik ManualSave, AutoSave lub CheckpointSave z folderu SaveGames. Punkty umiejętności, surowce rzemieślnicze, amunicja i pierwsza pomoc. Najpierw zamknij grę.
+Game screen: skill points, crafting resources, ammo and first aid
+= Ekran gry: punkty umiejętności, surowce rzemieślnicze, amunicja i pierwsza pomoc
+A .sav file from the SaveGames folder. Scrip, skill points, ammo, equipment and resources. Close the game first.
+= Plik .sav z folderu SaveGames. Talony, punkty umiejętności, amunicja, wyposażenie i surowce. Najpierw zamknij grę.
+Game screen: scrip, skill points, ammo, equipment and resources
+= Ekran gry: talony, punkty umiejętności, amunicja, wyposażenie i surowce
+<save name>.mm6 from the game's Saves folder. Attributes and resistances are the base values, before items and spells. A skill at level 0 hasn't been learned. Close the game first.
+= <nazwa>.mm6 z folderu Saves gry. Atrybuty i odporności to wartości bazowe, bez przedmiotów i zaklęć. Umiejętność na poziomie 0 nie jest jeszcze poznana. Najpierw zamknij grę.
+<save name>.dod from the game's Saves folder. Attributes and resistances are the base values, before items and spells. A skill at level 0 hasn't been learned. Close the game first.
+= <nazwa>.dod z folderu Saves gry. Atrybuty i odporności to wartości bazowe, bez przedmiotów i zaklęć. Umiejętność na poziomie 0 nie jest jeszcze poznana. Najpierw zamknij grę.
+Twinsen
+= Twinsen
+Kashes
+= Kashes
+Zlitos
+= Zlitos
+Clovers
+= Koniczyny
+Clover boxes
+= Pudełka na koniczyny
+Rivers
+= Rivers
+Scrip
+= Talony
+Free skill points
+= Wolne punkty umiejętności
+Reed
+= Reed
+Raises every crafting resource you have found to 20, as much as the bag holds of each before any skill.
+= Podnosi każdy znaleziony surowiec rzemieślniczy do 20, czyli tyle, ile mieści torba bez umiejętności.
+Coil springs
+= Sprężyny
+Casings
+= Łuski
+Gunpowder
+= Proch strzelniczy
+Metal scrap
+= Złom
+Cordite
+= Kordyt
+Rags
+= Szmaty
+Pistol rounds
+= Naboje do pistoletu
+Revolver rounds
+= Naboje do rewolweru
+Rifle rounds
+= Naboje do karabinu
+Submachine gun rounds
+= Naboje do pistoletu maszynowego
+First aid kits
+= Apteczki
+Antipsychotics
+= Leki przeciwpsychotyczne
+Bricks
+= Cegły
+Small-calibre rounds
+= Naboje małego kalibru
+Medium-calibre rounds
+= Naboje średniego kalibru
+Red plasma cells
+= Czerwone ogniwa plazmowe
+Violet plasma cells
+= Fioletowe ogniwa plazmowe
+Laser-guided rockets
+= Rakiety naprowadzane laserem
+Heat-seeking rockets
+= Rakiety termolokacyjne
+Pipe bombs
+= Bomby rurowe
+Can grenades
+= Granaty z puszki
+Sticky bombs
+= Bomby przylepne
+Laser mines
+= Miny laserowe
+Sound decoys
+= Wabiki dźwiękowe
+Small medkits
+= Małe apteczki
+Large medkits
+= Duże apteczki
+Adrenaline shots
+= Zastrzyki adrenaliny
+Speed boosters
+= Stymulatory szybkości
+Fabric
+= Tkanina
+Electrical parts
+= Części elektryczne
+A save from the saves folder. Cash, skills and ammo. Close the game first.
+= Zapis z folderu saves. Gotówka, umiejętności i amunicja. Najpierw zamknij grę.
+Game screen: cash, skills and ammo
+= Ekran gry: gotówka, umiejętności i amunicja
+A save from the Save folder. Cash. Close the game first.
+= Zapis z folderu Save. Gotówka. Najpierw zamknij grę.
+A .sav file from the game folder. Treasury, personal savings, taxes and ratings. Close the game first.
+= Plik .sav z folderu gry. Skarbiec, osobiste oszczędności, podatki i oceny. Najpierw zamknij grę.
+Game screen: treasury, personal savings, taxes and ratings
+= Ekran gry: skarbiec, osobiste oszczędności, podatki i oceny
+Colton
+= Colton
+Quickdraw
+= Szybkie dobycie
+Horses lost
+= Stracone konie
+Personal savings
+= Osobiste oszczędności
+Tax rate
+= Stawka podatkowa
+Ratings
+= Oceny
+Favor
+= Przychylność
+Prosperity
+= Dobrobyt
+Culture
+= Kultura
+Peace
+= Pokój
+City sentiment
+= Nastroje w mieście
+City health
+= Zdrowie miasta
+
+# Painkiller and more
+
+Save.dat from the numbered folder of a save. Gold, health, armor and ammo. Close the game first.
+= Save.dat z numerowanego folderu zapisu. Złoto, zdrowie, pancerz i amunicja. Najpierw zamknij grę.
+Game screen: gold, health, armor and ammo
+= Ekran gry: złoto, zdrowie, pancerz i amunicja
+A .sav file from the SaveGames folder. Money, relics, ammo and supplies. Close the game first.
+= Plik .sav z folderu SaveGames. Pieniądze, relikty, amunicja i zapasy. Najpierw zamknij grę.
+Game screen: money, relics, ammo and supplies
+= Ekran gry: pieniądze, relikty, amunicja i zapasy
+A .RPG file from the Characters folder. Experience, skill points, attributes and skills. Close the game first.
+= Plik .RPG z folderu Characters. Doświadczenie, punkty umiejętności, atrybuty i umiejętności. Najpierw zamknij grę.
+Game screen: experience, skill points, attributes and skills
+= Ekran gry: doświadczenie, punkty umiejętności, atrybuty i umiejętności
+A .SAV file from the Dark Sector folder. Rubles and ammo. Close the game first.
+= Plik .SAV z folderu Dark Sector. Ruble i amunicja. Najpierw zamknij grę.
+Game screen: rubles and ammo
+= Ekran gry: ruble i amunicja
+The file of a slot that ends in _Player.sav. Skill points, health, armor and ammo. Close the game first.
+= Plik gniazda kończący się na _Player.sav. Punkty umiejętności, zdrowie, pancerz i amunicja. Najpierw zamknij grę.
+Game screen: skill points, health, armor and ammo
+= Ekran gry: punkty umiejętności, zdrowie, pancerz i amunicja
+Nimp relics
+= Relikty nimpów
+Golden aces of spades
+= Złote asy pik
+Posse
+= Kompania
+First companion
+= Pierwszy towarzysz
+Second companion
+= Drugi towarzysz
+Thieving
+= Złodziejstwo
+Divine magic
+= Magia boska
+Thought magic
+= Magia myśli
+Tribal magic
+= Magia plemienna
+Hayden
+= Hayden
+Rubles
+= Ruble
+Weapon upgrades to fit
+= Ulepszenia broni do zamontowania
+Weapon upgrades found
+= Znalezione ulepszenia broni
+Light ammo
+= Lekka amunicja
+Heavy ammo
+= Ciężka amunicja
+Harpoons
+= Harpuny
+Stakes
+= Kołki
+Grenades and rockets
+= Granaty i rakiety
+Chaingun rounds
+= Amunicja do działka
+Shurikens
+= Shurikeny

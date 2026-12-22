@@ -49244,3 +49244,240 @@ Igor
 
 Silas
 = サイラス
+
+# AMID EVIL and more
+
+A .save or .AESAVE file from the AE_Savegames folder. Health, souls and mana. Close the game first.
+= AE_Savegames フォルダーの .save または .AESAVE ファイル。体力、ソウル、マナ。先にゲームを閉じてください。
+Game screen: health, souls and mana
+= ゲーム画面: 体力、ソウル、マナ
+A .sacred2save file from the Sacred 2 folder. Gold, attributes and skills. Close the game first.
+= Sacred 2 フォルダーの .sacred2save ファイル。ゴールド、能力値、スキル。先にゲームを閉じてください。
+Game screen: gold, attributes and skills
+= ゲーム画面: ゴールド、能力値、スキル
+Champion
+= チャンピオン
+Orange mana
+= オレンジのマナ
+Purple mana
+= 紫のマナ
+A save from the SinglePlayer folder. Upgrade parts, health packs, grenades, mines and drones. Close the game first.
+= SinglePlayer フォルダーのセーブ。強化パーツ、ヘルスパック、グレネード、地雷、ドローン。先にゲームを閉じてください。
+Game screen: upgrade parts, health packs, grenades, mines and drones
+= ゲーム画面: 強化パーツ、ヘルスパック、グレネード、地雷、ドローン
+Health packs
+= ヘルスパック
+Plasma grenades
+= プラズマグレネード
+Fire mines
+= 火炎地雷
+Gravity mines
+= 重力地雷
+Stun gadgets
+= スタン装置
+Kamikaze drones
+= 自爆ドローン
+Melee drones
+= 近接ドローン
+Ranged drones
+= 遠距離ドローン
+Sentries
+= セントリー
+
+# Might and Magic VI and more
+
+Game screen: gold, food, skill points, attributes, resistances, skills and spells
+= ゲーム画面: ゴールド、食料、スキルポイント、能力値、耐性、スキル、呪文
+A .LBA file from the SAVE folder. Kashes, zlitos, health, magic and clovers. Close the game first.
+= SAVE フォルダーの .LBA ファイル。カッシュ、ズリトス、体力、魔力、クローバー。先にゲームを閉じてください。
+Game screen: kashes, zlitos, health, magic and clovers
+= ゲーム画面: カッシュ、ズリトス、体力、魔力、クローバー
+A ManualSave, AutoSave or CheckpointSave file from the SaveGames folder. Skill points, crafting resources, ammo and first aid. Close the game first.
+= SaveGames フォルダーの ManualSave、AutoSave、CheckpointSave のいずれかのファイル。スキルポイント、クラフト資源、弾薬、救急キット。先にゲームを閉じてください。
+Game screen: skill points, crafting resources, ammo and first aid
+= ゲーム画面: スキルポイント、クラフト資源、弾薬、救急キット
+A .sav file from the SaveGames folder. Scrip, skill points, ammo, equipment and resources. Close the game first.
+= SaveGames フォルダーの .sav ファイル。配給券、スキルポイント、弾薬、装備品、資源。先にゲームを閉じてください。
+Game screen: scrip, skill points, ammo, equipment and resources
+= ゲーム画面: 配給券、スキルポイント、弾薬、装備品、資源
+<save name>.mm6 from the game's Saves folder. Attributes and resistances are the base values, before items and spells. A skill at level 0 hasn't been learned. Close the game first.
+= ゲームの Saves フォルダーの <名前>.mm6。能力値と耐性は、アイテムや呪文を除いた基本値です。レベル 0 のスキルは未習得です。先にゲームを閉じてください。
+<save name>.dod from the game's Saves folder. Attributes and resistances are the base values, before items and spells. A skill at level 0 hasn't been learned. Close the game first.
+= ゲームの Saves フォルダーの <名前>.dod。能力値と耐性は、アイテムや呪文を除いた基本値です。レベル 0 のスキルは未習得です。先にゲームを閉じてください。
+Twinsen
+= トゥインセン
+Kashes
+= カッシュ
+Zlitos
+= ズリトス
+Clovers
+= クローバー
+Clover boxes
+= クローバーボックス
+Rivers
+= リバース
+Scrip
+= 配給券
+Free skill points
+= 未使用のスキルポイント
+Reed
+= リード
+Raises every crafting resource you have found to 20, as much as the bag holds of each before any skill.
+= 見つけたクラフト資源をすべて 20 にします。スキルなしでバッグに入る上限です。
+Coil springs
+= コイルばね
+Casings
+= 薬莢
+Gunpowder
+= 火薬
+Metal scrap
+= 金属スクラップ
+Cordite
+= コルダイト
+Rags
+= ぼろ布
+Pistol rounds
+= ピストルの弾
+Revolver rounds
+= リボルバーの弾
+Rifle rounds
+= ライフルの弾
+Submachine gun rounds
+= サブマシンガンの弾
+First aid kits
+= 救急キット
+Antipsychotics
+= 抗精神病薬
+Bricks
+= レンガ
+Small-calibre rounds
+= 小口径弾
+Medium-calibre rounds
+= 中口径弾
+Red plasma cells
+= 赤いプラズマセル
+Violet plasma cells
+= 紫のプラズマセル
+Laser-guided rockets
+= レーザー誘導ロケット弾
+Heat-seeking rockets
+= 熱追尾ロケット弾
+Pipe bombs
+= パイプ爆弾
+Can grenades
+= 缶グレネード
+Sticky bombs
+= 粘着爆弾
+Laser mines
+= レーザー地雷
+Sound decoys
+= 音響デコイ
+Small medkits
+= 小型医療キット
+Large medkits
+= 大型医療キット
+Adrenaline shots
+= アドレナリン注射
+Speed boosters
+= スピードブースター
+Fabric
+= 布
+Electrical parts
+= 電気部品
+A save from the saves folder. Cash, skills and ammo. Close the game first.
+= saves フォルダーのセーブ。現金、スキル、弾薬。先にゲームを閉じてください。
+Game screen: cash, skills and ammo
+= ゲーム画面: 現金、スキル、弾薬
+A save from the Save folder. Cash. Close the game first.
+= Save フォルダーのセーブ。現金。先にゲームを閉じてください。
+A .sav file from the game folder. Treasury, personal savings, taxes and ratings. Close the game first.
+= ゲームフォルダーの .sav ファイル。金庫、個人の蓄え、税、評価。先にゲームを閉じてください。
+Game screen: treasury, personal savings, taxes and ratings
+= ゲーム画面: 金庫、個人の蓄え、税、評価
+Colton
+= コルトン
+Quickdraw
+= 早撃ち
+Horses lost
+= 失った馬
+Personal savings
+= 個人の蓄え
+Tax rate
+= 税率
+Ratings
+= 評価
+Favor
+= 寵愛
+Prosperity
+= 繁栄
+Culture
+= 文化
+Peace
+= 平和
+City sentiment
+= 市民感情
+City health
+= 都市の衛生
+
+# Painkiller and more
+
+Save.dat from the numbered folder of a save. Gold, health, armor and ammo. Close the game first.
+= 番号付きセーブフォルダーの Save.dat。ゴールド、体力、アーマー、弾薬。先にゲームを閉じてください。
+Game screen: gold, health, armor and ammo
+= ゲーム画面: ゴールド、体力、アーマー、弾薬
+A .sav file from the SaveGames folder. Money, relics, ammo and supplies. Close the game first.
+= SaveGames フォルダーの .sav ファイル。お金、レリック、弾薬、補給品。先にゲームを閉じてください。
+Game screen: money, relics, ammo and supplies
+= ゲーム画面: お金、レリック、弾薬、補給品
+A .RPG file from the Characters folder. Experience, skill points, attributes and skills. Close the game first.
+= Characters フォルダーの .RPG ファイル。経験値、スキルポイント、能力値、スキル。先にゲームを閉じてください。
+Game screen: experience, skill points, attributes and skills
+= ゲーム画面: 経験値、スキルポイント、能力値、スキル
+A .SAV file from the Dark Sector folder. Rubles and ammo. Close the game first.
+= Dark Sector フォルダーの .SAV ファイル。ルーブル、弾薬。先にゲームを閉じてください。
+Game screen: rubles and ammo
+= ゲーム画面: ルーブル、弾薬
+The file of a slot that ends in _Player.sav. Skill points, health, armor and ammo. Close the game first.
+= スロットの _Player.sav で終わるファイル。スキルポイント、体力、アーマー、弾薬。先にゲームを閉じてください。
+Game screen: skill points, health, armor and ammo
+= ゲーム画面: スキルポイント、体力、アーマー、弾薬
+Nimp relics
+= ニンプのレリック
+Golden aces of spades
+= 黄金のスペードのエース
+Posse
+= 仲間
+First companion
+= 1人目の仲間
+Second companion
+= 2人目の仲間
+Thieving
+= 盗賊技能
+Divine magic
+= 神聖魔法
+Thought magic
+= 思念魔法
+Tribal magic
+= 部族魔法
+Hayden
+= ヘイデン
+Rubles
+= ルーブル
+Weapon upgrades to fit
+= 未装着の武器アップグレード
+Weapon upgrades found
+= 見つけた武器アップグレード
+Light ammo
+= 軽弾薬
+Heavy ammo
+= 重弾薬
+Harpoons
+= 銛
+Stakes
+= 杭
+Grenades and rockets
+= グレネードとロケット
+Chaingun rounds
+= チェーンガン弾
+Shurikens
+= 手裏剣

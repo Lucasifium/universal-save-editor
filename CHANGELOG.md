@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Painkiller, Weird West, Lionheart, Dark Sector and Forgive Me Father: new screens.
+- Might and Magic VI and VIII, Little Big Adventure 2, Caesar III, The Sinking City, Terminator: Resistance, Gun and Tony Hawk's American Wasteland: new screens.
+- AMID EVIL, Sacred 2: Fallen Angel and Space Siege: new screens.
 - Chernobylite, Call of Juarez: Gunslinger and Destroy All Humans! 2 - Reprobed: new screens.
 - Serious Sam: The First Encounter and The Second Encounter, Crysis and Crysis Warhead: new screens for health, energy, armor, weapons and ammo.
 - Unreal Gold, Unreal II, Rune Classic, Postal 2, Clive Barker's Undying and Star Wars: Republic Commando: new screens for health, ammo and what you carry.

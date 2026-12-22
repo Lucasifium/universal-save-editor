@@ -49098,3 +49098,240 @@ Igor
 
 Silas
 = Silas
+
+# AMID EVIL and more
+
+A .save or .AESAVE file from the AE_Savegames folder. Health, souls and mana. Close the game first.
+= AE_Savegames klasöründeki .save veya .AESAVE dosyası. Sağlık, ruhlar ve mana. Önce oyunu kapat.
+Game screen: health, souls and mana
+= Oyun ekranı: sağlık, ruhlar ve mana
+A .sacred2save file from the Sacred 2 folder. Gold, attributes and skills. Close the game first.
+= Sacred 2 klasöründeki bir .sacred2save dosyası. Altın, nitelikler ve yetenekler. Önce oyunu kapat.
+Game screen: gold, attributes and skills
+= Oyun ekranı: altın, nitelikler ve yetenekler
+Champion
+= Şampiyon
+Orange mana
+= Turuncu mana
+Purple mana
+= Mor mana
+A save from the SinglePlayer folder. Upgrade parts, health packs, grenades, mines and drones. Close the game first.
+= SinglePlayer klasöründeki bir kayıt. Yükseltme parçaları, sağlık paketleri, el bombaları, mayınlar ve dronlar. Önce oyunu kapat.
+Game screen: upgrade parts, health packs, grenades, mines and drones
+= Oyun ekranı: yükseltme parçaları, sağlık paketleri, el bombaları, mayınlar ve dronlar
+Health packs
+= Sağlık paketleri
+Plasma grenades
+= Plazma bombaları
+Fire mines
+= Ateş mayınları
+Gravity mines
+= Yerçekimi mayınları
+Stun gadgets
+= Sersemletme aygıtları
+Kamikaze drones
+= Kamikaze dronlar
+Melee drones
+= Yakın dövüş dronları
+Ranged drones
+= Menzilli dronlar
+Sentries
+= Nöbetçi taretler
+
+# Might and Magic VI and more
+
+Game screen: gold, food, skill points, attributes, resistances, skills and spells
+= Oyun ekranı: altın, yiyecek, yetenek puanları, nitelikler, dirençler, yetenekler ve büyüler
+A .LBA file from the SAVE folder. Kashes, zlitos, health, magic and clovers. Close the game first.
+= SAVE klasöründeki bir .LBA dosyası. Kashes, zlitos, sağlık, büyü ve yoncalar. Önce oyunu kapat.
+Game screen: kashes, zlitos, health, magic and clovers
+= Oyun ekranı: kashes, zlitos, sağlık, büyü ve yoncalar
+A ManualSave, AutoSave or CheckpointSave file from the SaveGames folder. Skill points, crafting resources, ammo and first aid. Close the game first.
+= SaveGames klasöründeki bir ManualSave, AutoSave veya CheckpointSave dosyası. Yetenek puanları, üretim kaynakları, cephane ve ilk yardım. Önce oyunu kapat.
+Game screen: skill points, crafting resources, ammo and first aid
+= Oyun ekranı: yetenek puanları, üretim kaynakları, cephane ve ilk yardım
+A .sav file from the SaveGames folder. Scrip, skill points, ammo, equipment and resources. Close the game first.
+= SaveGames klasöründeki bir .sav dosyası. Karne, yetenek puanları, cephane, donanım ve kaynaklar. Önce oyunu kapat.
+Game screen: scrip, skill points, ammo, equipment and resources
+= Oyun ekranı: karne, yetenek puanları, cephane, donanım ve kaynaklar
+<save name>.mm6 from the game's Saves folder. Attributes and resistances are the base values, before items and spells. A skill at level 0 hasn't been learned. Close the game first.
+= Oyunun Saves klasöründeki <ad>.mm6. Nitelikler ve dirençler, eşyalar ve büyüler olmadan temel değerlerdir. 0. seviyedeki beceri öğrenilmemiştir. Önce oyunu kapatın.
+<save name>.dod from the game's Saves folder. Attributes and resistances are the base values, before items and spells. A skill at level 0 hasn't been learned. Close the game first.
+= Oyunun Saves klasöründeki <ad>.dod. Nitelikler ve dirençler, eşyalar ve büyüler olmadan temel değerlerdir. 0. seviyedeki beceri öğrenilmemiştir. Önce oyunu kapatın.
+Twinsen
+= Twinsen
+Kashes
+= Kashes
+Zlitos
+= Zlitos
+Clovers
+= Yoncalar
+Clover boxes
+= Yonca kutuları
+Rivers
+= Rivers
+Scrip
+= Karne
+Free skill points
+= Boş yetenek puanları
+Reed
+= Reed
+Raises every crafting resource you have found to 20, as much as the bag holds of each before any skill.
+= Bulduğun her üretim kaynağını 20'ye çıkarır; çanta yetenekler olmadan her birinden bu kadar alır.
+Coil springs
+= Yaylar
+Casings
+= Boş kovanlar
+Gunpowder
+= Barut
+Metal scrap
+= Hurda metal
+Cordite
+= Kordit
+Rags
+= Paçavralar
+Pistol rounds
+= Tabanca mermileri
+Revolver rounds
+= Altıpatlar mermileri
+Rifle rounds
+= Tüfek mermileri
+Submachine gun rounds
+= Hafif makineli mermileri
+First aid kits
+= İlk yardım çantaları
+Antipsychotics
+= Antipsikotikler
+Bricks
+= Tuğlalar
+Small-calibre rounds
+= Küçük kalibre mermiler
+Medium-calibre rounds
+= Orta kalibre mermiler
+Red plasma cells
+= Kırmızı plazma hücreleri
+Violet plasma cells
+= Mor plazma hücreleri
+Laser-guided rockets
+= Lazer güdümlü roketler
+Heat-seeking rockets
+= Isı güdümlü roketler
+Pipe bombs
+= Boru bombaları
+Can grenades
+= Teneke el bombaları
+Sticky bombs
+= Yapışkan bombalar
+Laser mines
+= Lazer mayınları
+Sound decoys
+= Sesli tuzaklar
+Small medkits
+= Küçük sağlık kitleri
+Large medkits
+= Büyük sağlık kitleri
+Adrenaline shots
+= Adrenalin iğneleri
+Speed boosters
+= Hız artırıcılar
+Fabric
+= Kumaş
+Electrical parts
+= Elektrik parçaları
+A save from the saves folder. Cash, skills and ammo. Close the game first.
+= saves klasöründeki bir kayıt. Nakit, yetenekler ve cephane. Önce oyunu kapat.
+Game screen: cash, skills and ammo
+= Oyun ekranı: nakit, yetenekler ve cephane
+A save from the Save folder. Cash. Close the game first.
+= Save klasöründeki bir kayıt. Nakit. Önce oyunu kapat.
+A .sav file from the game folder. Treasury, personal savings, taxes and ratings. Close the game first.
+= Oyun klasöründeki bir .sav dosyası. Hazine, kişisel birikim, vergiler ve puanlar. Önce oyunu kapat.
+Game screen: treasury, personal savings, taxes and ratings
+= Oyun ekranı: hazine, kişisel birikim, vergiler ve puanlar
+Colton
+= Colton
+Quickdraw
+= Hızlı çekme
+Horses lost
+= Kaybedilen atlar
+Personal savings
+= Kişisel birikim
+Tax rate
+= Vergi oranı
+Ratings
+= Puanlar
+Favor
+= İltimas
+Prosperity
+= Refah
+Culture
+= Kültür
+Peace
+= Barış
+City sentiment
+= Şehrin hissiyatı
+City health
+= Şehir sağlığı
+
+# Painkiller and more
+
+Save.dat from the numbered folder of a save. Gold, health, armor and ammo. Close the game first.
+= Bir kaydın numaralı klasöründeki Save.dat. Altın, sağlık, zırh ve cephane. Önce oyunu kapat.
+Game screen: gold, health, armor and ammo
+= Oyun ekranı: altın, sağlık, zırh ve cephane
+A .sav file from the SaveGames folder. Money, relics, ammo and supplies. Close the game first.
+= SaveGames klasöründeki bir .sav dosyası. Para, kalıntılar, cephane ve erzak. Önce oyunu kapat.
+Game screen: money, relics, ammo and supplies
+= Oyun ekranı: para, kalıntılar, cephane ve erzak
+A .RPG file from the Characters folder. Experience, skill points, attributes and skills. Close the game first.
+= Characters klasöründeki bir .RPG dosyası. Deneyim, yetenek puanları, nitelikler ve yetenekler. Önce oyunu kapat.
+Game screen: experience, skill points, attributes and skills
+= Oyun ekranı: deneyim, yetenek puanları, nitelikler ve yetenekler
+A .SAV file from the Dark Sector folder. Rubles and ammo. Close the game first.
+= Dark Sector klasöründeki bir .SAV dosyası. Ruble ve cephane. Önce oyunu kapat.
+Game screen: rubles and ammo
+= Oyun ekranı: ruble ve cephane
+The file of a slot that ends in _Player.sav. Skill points, health, armor and ammo. Close the game first.
+= Bir kayıt yuvasının _Player.sav ile biten dosyası. Yetenek puanları, sağlık, zırh ve cephane. Önce oyunu kapat.
+Game screen: skill points, health, armor and ammo
+= Oyun ekranı: yetenek puanları, sağlık, zırh ve cephane
+Nimp relics
+= Nimp kalıntıları
+Golden aces of spades
+= Altın maça asları
+Posse
+= Çete
+First companion
+= Birinci yoldaş
+Second companion
+= İkinci yoldaş
+Thieving
+= Hırsızlık
+Divine magic
+= İlahi büyü
+Thought magic
+= Düşünce büyüsü
+Tribal magic
+= Kabile büyüsü
+Hayden
+= Hayden
+Rubles
+= Ruble
+Weapon upgrades to fit
+= Takılmamış silah geliştirmeleri
+Weapon upgrades found
+= Bulunan silah geliştirmeleri
+Light ammo
+= Hafif cephane
+Heavy ammo
+= Ağır cephane
+Harpoons
+= Zıpkınlar
+Stakes
+= Kazıklar
+Grenades and rockets
+= El bombaları ve roketler
+Chaingun rounds
+= Makineli tüfek mermisi
+Shurikens
+= Şurikenler
