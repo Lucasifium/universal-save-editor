@@ -1864,8 +1864,8 @@ Adoption experience
 Adoption rank
 = 입양 등급
 
-Autosave_Classic.sav from AppData\\Local\\PostalREDUX\\Saved\\SaveGames. Health and the ammo of every weapon. Close the game first.
-= AppData\Local\PostalREDUX\Saved\SaveGames의 Autosave_Classic.sav. 체력과 모든 무기의 탄약. 먼저 게임을 종료하세요.
+Autosave_Classic.sav from AppData\\Local\\PostalREDUX\\Saved\\SaveGames. Health, armor and the ammo of every weapon. Close the game first.
+= AppData\Local\PostalREDUX\Saved\SaveGames의 Autosave_Classic.sav. 체력, 방어구와 모든 무기의 탄약. 먼저 게임을 종료하세요.
 
 Badge points
 = 배지 포인트
@@ -1984,8 +1984,8 @@ Game screen: the bike upgrades of every rider and challenge stars
 Game screen: the day, the time, strength, hunger, hydration, proteins and vegetables
 = 게임 화면: 일수, 시각, 힘, 허기, 수분, 단백질, 채소
 
-Game_0.sav (one file per slot) from AppData\\Local\\MR4\\Saved\\SaveGames. The bike upgrades of every rider and challenge stars. Close the game first.
-= AppData\Local\MR4\Saved\SaveGames의 Game_0.sav(슬롯마다 파일 하나). 모든 라이더의 바이크 업그레이드와 도전 과제 별. 먼저 게임을 종료하세요.
+Game_0.sav (one file per slot) from AppData\\Local\\MR4\\Saved\\SaveGames. The bike upgrades of every rider, challenge stars, skills, tricks and tracks. Close the game first.
+= AppData\Local\MR4\Saved\SaveGames의 Game_0.sav(슬롯마다 파일 하나). 모든 라이더의 바이크 업그레이드, 도전 과제 별, 스킬, 트릭과 트랙. 먼저 게임을 종료하세요.
 
 Gears
 = 기어
@@ -2032,8 +2032,8 @@ PlayerProfile.sav from AppData\\Local\\motogp20\\Saved\\SaveGames. Historic mode
 PlayerProfile.sav from AppData\\Local\\ride3\\Saved\\SaveGames. Credits, experience and events won. Close the game first.
 = AppData\Local\ride3\Saved\SaveGames의 PlayerProfile.sav. 크레딧, 경험치, 우승한 이벤트. 먼저 게임을 종료하세요.
 
-PlayerProfile.sav from AppData\\Local\\ride4\\Saved\\SaveGames. Credits and experience. Close the game first.
-= AppData\Local\ride4\Saved\SaveGames의 PlayerProfile.sav. 크레딧과 경험치. 먼저 게임을 종료하세요.
+PlayerProfile.sav from AppData\\Local\\ride4\\Saved\\SaveGames. Credits, experience and manufacturer affinity. Close the game first.
+= AppData\Local\ride4\Saved\SaveGames의 PlayerProfile.sav. 크레딧, 경험치와 제조사 친밀도. 먼저 게임을 종료하세요.
 
 PlayerProfile.sav from AppData\\Local\\supercross2\\Saved\\SaveGames. Credits and prestige. Close the game first.
 = AppData\Local\supercross2\Saved\SaveGames의 PlayerProfile.sav. 크레딧과 명성. 먼저 게임을 종료하세요.
@@ -2083,8 +2083,8 @@ Secret areas
 Shift
 = 근무
 
-SixInchesSave1.sav (one file per slot) from AppData\\Local\\SupralandSIU\\Saved\\SaveGames. Coins, health, sword stats, jumps and totals. Close the game first.
-= AppData\Local\SupralandSIU\Saved\SaveGames의 SixInchesSave1.sav(슬롯마다 파일 하나). 동전, 체력, 검 능력치, 점프, 합계. 먼저 게임을 종료하세요.
+SixInchesSave1.sav (one file per slot) from AppData\\Local\\SupralandSIU\\Saved\\SaveGames. Coins, health, sword stats, jumps, abilities and totals. Close the game first.
+= AppData\Local\SupralandSIU\Saved\SaveGames의 SixInchesSave1.sav(슬롯마다 파일 하나). 동전, 체력, 검 능력치, 점프, 능력, 합계. 먼저 게임을 종료하세요.
 
 Speeding tickets
 = 과속 딱지
@@ -2107,8 +2107,8 @@ Voodoo dolls
 Weapons picked up
 = 주운 무기
 
-gamesaveslot_01.sav (one file per slot) from AppData\\Local\\The_Dark_Occult\\Saved\\SaveGames. Talismans, voodoo dolls and crow eyes. Close the game first.
-= AppData\Local\The_Dark_Occult\Saved\SaveGames의 gamesaveslot_01.sav(슬롯마다 파일 하나). 부적, 부두 인형, 까마귀 눈. 먼저 게임을 종료하세요.
+gamesaveslot_01.sav (one file per slot) from AppData\\Local\\The_Dark_Occult\\Saved\\SaveGames. Talismans, voodoo dolls, crow eyes and the flashlight battery. Close the game first.
+= AppData\Local\The_Dark_Occult\Saved\SaveGames의 gamesaveslot_01.sav(슬롯마다 파일 하나). 부적, 부두 인형, 까마귀 눈, 손전등 배터리. 먼저 게임을 종료하세요.
 
 global (one file per profile) from AppData\\LocalLow\\Red Dot Games\\Car Mechanic Simulator 2015\\profile1. Money, experience and totals. Close the game first.
 = AppData\LocalLow\Red Dot Games\Car Mechanic Simulator 2015\profile1의 global(프로필마다 파일 하나). 돈, 경험치, 합계. 먼저 게임을 종료하세요.
@@ -2116,8 +2116,8 @@ global (one file per profile) from AppData\\LocalLow\\Red Dot Games\\Car Mechani
 profiles2.json from AppData\\Local\\Quadriga Games\\Police Force 2. Score, shift and approval of every profile. Close the game first.
 = AppData\Local\Quadriga Games\Police Force 2의 profiles2.json. 각 프로필의 점수, 근무, 지지도. 먼저 게임을 종료하세요.
 
-saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, strength, hunger, hydration, proteins and vegetables. Close the game first.
-= <게임 설치 폴더>\Binaries\Win32의 saveGame1.sav(슬롯마다 파일 하나). 일수, 시각, 힘, 허기, 수분, 단백질, 채소. 먼저 게임을 종료하세요.
+saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, health, strength, hunger, hydration, proteins and vegetables. Close the game first.
+= <게임 설치 폴더>\Binaries\Win32의 saveGame1.sav(슬롯마다 파일 하나). 일수, 시각, 체력, 힘, 허기, 수분, 단백질, 채소. 먼저 게임을 종료하세요.
 
 savedata.json from AppData\\LocalLow\\Outright Games Ltd\\DC League of Super Pets\\saves. Ability points, ability levels and pet adoption. Close the game first.
 = AppData\LocalLow\Outright Games Ltd\DC League of Super Pets\saves의 savedata.json. 능력 포인트, 능력 레벨, 반려동물 입양. 먼저 게임을 종료하세요.
@@ -2379,8 +2379,8 @@ pfSaveData from AppData\\LocalLow\\titolovesyou\\PIGFACE. Money, parts, kills an
 Game screen: shiny objects, golden spatulas, socks and health
 = 게임 화면: 반짝이는 물건, 황금 뒤집개, 양말과 체력
 
-Slot1.sav (one file per slot) from AppData\\Local\\Pineapple\\Saved\\SaveGames. Shiny objects, golden spatulas, socks and health. Close the game first.
-= AppData\Local\Pineapple\Saved\SaveGames의 Slot1.sav(슬롯마다 파일 하나). 반짝이는 물건, 황금 뒤집개, 양말과 체력. 먼저 게임을 종료하세요.
+Slot1.sav (one file per slot) from AppData\\Local\\Pineapple\\Saved\\SaveGames. Shiny objects, golden spatulas, socks, health and which worlds are open. Close the game first.
+= AppData\Local\Pineapple\Saved\SaveGames의 Slot1.sav(슬롯마다 파일 하나). 반짝이는 물건, 황금 뒤집개, 양말, 체력과 열린 월드. 먼저 게임을 종료하세요.
 
 Game screen: jelly, gold doubloons and maximum health
 = 게임 화면: 젤리, 금화 더블룬과 최대 체력
@@ -2415,8 +2415,8 @@ saveslot_<id>.dat (one file per slot) from AppData\\LocalLow\\Breadcrumbs\\Yaga\
 Game screen: carrots, radishes and power cells
 = 게임 화면: 당근, 무와 파워 셀
 
-Slot 1 - Gold.sav (one file per slot) from AppData\\Local\\MailMole\\Saved\\SaveGames. Carrots, radishes and power cells. Close the game first.
-= AppData\Local\MailMole\Saved\SaveGames의 Slot 1 - Gold.sav(슬롯마다 파일 하나). 당근, 무와 파워 셀. 먼저 게임을 종료하세요.
+Slot 1 - Gold.sav (one file per slot) from AppData\\Local\\MailMole\\Saved\\SaveGames. Carrots, radishes, power cells, the worlds, race times and the outfits you own. Close the game first.
+= AppData\Local\MailMole\Saved\SaveGames의 Slot 1 - Gold.sav(슬롯마다 파일 하나). 당근, 무, 파워 셀, 월드, 레이스 기록과 보유한 의상. 먼저 게임을 종료하세요.
 
 Game screen: lives, campaign score and every statistic
 = 게임 화면: 목숨, 캠페인 점수와 모든 통계
@@ -2672,8 +2672,8 @@ SaveGame.sav from AppData\\LocalLow\\Awesome Games Studio\\Fury Unleashed. Hero 
 SaveGame1.sav (one file per slot) from AppData\\Local\\Blue Fire\\Saved\\SaveGames. Ore, health, stamina and spirit slots. Close the game first.
 = AppData\Local\Blue Fire\Saved\SaveGames의 SaveGame1.sav(슬롯마다 파일 하나). 광석, 체력, 지구력, 정령 슬롯. 먼저 게임을 종료하세요.
 
-SaveGame1_EE.sav (one file per slot) from AppData\\Local\\NoStraightRoads\\Saved\\SaveGames. Fans and Mini-Qwasas. Close the game first.
-= AppData\Local\NoStraightRoads\Saved\SaveGames의 SaveGame1_EE.sav(슬롯마다 파일 하나). 팬과 미니 콰사. 먼저 게임을 종료하세요.
+SaveGame1_EE.sav (one file per slot) from AppData\\Local\\NoStraightRoads\\Saved\\SaveGames. Fans, Mini-Qwasas, stickers and high scores. Close the game first.
+= AppData\Local\NoStraightRoads\Saved\SaveGames의 SaveGame1_EE.sav(슬롯마다 파일 하나). 팬, 미니 콰사, 스티커와 최고 점수. 먼저 게임을 종료하세요.
 
 SaveSlotIndex1.sav (one file per slot) from AppData\\Local\\SW3\\Saved\\SaveGames. Health and the ammunition of every weapon. Close the game first.
 = AppData\Local\SW3\Saved\SaveGames의 SaveSlotIndex1.sav(슬롯마다 파일 하나). 체력과 모든 무기의 탄약. 먼저 게임을 종료하세요.
@@ -2720,8 +2720,8 @@ autosave.sav from AppData\\LocalLow\\Antab Studio\\Foreclosed. Upgrade points, l
 profile_1.sav (one file per profile) from AppData\\Local\\DevilsHuntUnreal\\Saved\\SaveGames. Souls and fury. Close the game first.
 = AppData\Local\DevilsHuntUnreal\Saved\SaveGames의 profile_1.sav(프로필마다 파일 하나). 영혼과 분노. 먼저 게임을 종료하세요.
 
-save1.json (one file per slot) from AppData\\LocalLow\\SpiffyBit\\Scrapnaut\\Saves. Health, hunger, oxygen and the points to spend. Close the game first.
-= AppData\LocalLow\SpiffyBit\Scrapnaut\Saves의 save1.json(슬롯마다 파일 하나). 체력, 허기, 산소, 쓸 수 있는 포인트. 먼저 게임을 종료하세요.
+save1.json (one file per slot) from AppData\\LocalLow\\SpiffyBit\\Scrapnaut\\Saves. Health, hunger, oxygen, the day and the points to spend. Close the game first.
+= AppData\LocalLow\SpiffyBit\Scrapnaut\Saves의 save1.json(슬롯마다 파일 하나). 체력, 허기, 산소, 날짜, 쓸 수 있는 포인트. 먼저 게임을 종료하세요.
 
 saveA.sav (one file per slot) from <install folder>\\CastleOnTheCoast\\Saved\\SaveGames. Flower points and the star keys in the bag and found so far. Close the game first.
 = <install folder>\CastleOnTheCoast\Saved\SaveGames의 saveA.sav(슬롯마다 파일 하나). 꽃 포인트, 가지고 있는 별 열쇠와 지금까지 찾은 별 열쇠. 먼저 게임을 종료하세요.
@@ -3588,8 +3588,8 @@ Officers and detectives
 Open houses completed
 = 완료한 오픈 하우스
 
-PROFILE_0 (one file per profile) from AppData\\LocalLow\\PlayWay\\UltimateFishing. Money, level, experience, score and skill points. Rods, reels and bait stay in the Tree. Close the game first.
-= AppData\LocalLow\PlayWay\UltimateFishing의 PROFILE_0(프로필마다 파일 하나). 돈, 레벨, 경험치, 점수, 스킬 포인트. 낚싯대, 릴, 미끼는 트리에 남아 있습니다. 먼저 게임을 종료하세요.
+PROFILE_0 (one file per profile) from AppData\\LocalLow\\PlayWay\\UltimateFishing. Money, level, experience, score, skill points and bait. Rods and reels stay in the Tree. Close the game first.
+= AppData\LocalLow\PlayWay\UltimateFishing의 PROFILE_0(프로필마다 파일 하나). 돈, 레벨, 경험치, 점수, 스킬 포인트와 미끼. 낚싯대와 릴은 트리에 남아 있습니다. 먼저 게임을 종료하세요.
 
 Paper Pals
 = Paper Pals
@@ -16812,6 +16812,9 @@ Fighters
 Varl
 = Varl
 
+Battles won
+= 승리한 전투
+
 Willpower
 = 의지력
 
@@ -22436,9 +22439,6 @@ Rank 0 is Rookie … 7 is Colonel (8 Brigadier with some classes). A stat sets t
 
 Characters are numbered in the order the save keeps them (Cloud is usually first). The game can recalculate max HP and MP from level and equipment, so raise the level and experience together for lasting changes.
 = 캐릭터는 세이브에 저장된 순서대로 번호가 매겨집니다(Cloud가 보통 첫 번째). 게임은 레벨과 장비로 최대 HP와 MP를 다시 계산할 수 있으므로, 변경을 유지하려면 레벨과 경험치를 함께 올리세요.
-
-Each materia is listed with its slot number, since a save often has several of one kind. Materia someone has equipped can't be removed. In Rebirth, level and AP can be changed up to the materia's top level.
-= 세이브에 같은 종류가 여러 개 있는 경우가 많아 각 마테리아는 슬롯 번호와 함께 나열됩니다. 누군가 장착한 마테리아는 제거할 수 없습니다. Rebirth에서는 레벨과 AP를 마테리아의 최고 레벨까지 변경할 수 있습니다.
 
 Items and materials go up to 99. Removing frees the slot when you save. Key items, currencies, outfits, folios and trophies are shown but can't be removed. Armor and accessories someone is wearing can't be removed (in Rebirth they can't be removed at all, only changed in number).
 = 아이템과 재료는 99개까지입니다. 제거하면 저장할 때 슬롯이 비워집니다. 핵심 아이템, 화폐, 의상, 폴리오, 트로피는 표시되지만 제거할 수 없습니다. 누군가 착용 중인 방어구와 액세서리는 제거할 수 없습니다(Rebirth에서는 전혀 제거할 수 없으며 수량만 변경할 수 있습니다).
@@ -43943,6 +43943,33 @@ Magic and abilities
 Learn all magic
 = 모든 마법 습득
 
+Transmuter chips
+= 변환 칩
+
+Folios and manuscripts
+= 폴리오와 비전서
+
+Chocobo gear
+= 초코보 장비
+
+Queen's Blood cards
+= 퀸즈 블러드 카드
+
+Treasure Trove
+= 보물 모음
+
+The game can recalculate max HP and MP from level and equipment, so raise the level and experience together for lasting changes.
+= 게임은 레벨과 장비로 최대 HP와 MP를 다시 계산할 수 있으므로, 변경을 유지하려면 레벨과 경험치를 함께 올리세요.
+
+Each materia is listed with its slot number, since a save often has several of one kind. Materia someone has equipped can't be removed. Level and AP go up to the materia's top level. In Remake, AP counts from the last level, so it stays below what the next level takes.
+= 세이브에 같은 종류가 여러 개 있는 경우가 많아 각 마테리아는 슬롯 번호와 함께 나열됩니다. 누군가 장착한 마테리아는 제거할 수 없습니다. 레벨과 AP는 마테리아의 최고 레벨까지 올릴 수 있습니다. 리메이크에서는 AP가 지난 레벨부터 계산되므로 다음 레벨에 필요한 양까지입니다.
+
+Gil, the inventory and materia (add, remove and change amounts), weapons, party levels, HP, MP and experience. The game may recalculate max HP and MP from level and equipment when it loads.
+= 길, 소지품과 마테리아(추가, 삭제, 수량 변경), 무기, 파티의 레벨, HP, MP, 경험치입니다. 게임을 불러올 때 레벨과 장비에 따라 최대 HP와 MP가 다시 계산될 수 있습니다.
+
+An added weapon has no upgrades and empty materia slots, like one you just found.
+= 추가한 무기는 막 얻은 무기처럼 강화가 없고 마테리아 슬롯이 비어 있습니다.
+
 Convictions
 = 신념
 
@@ -48878,6 +48905,102 @@ Bosses and T.T.
 Game screen: races, silver coins, bosses, trophies and keys of all three slots, plus Drumstick, T.T. and Adventure Two
 = 게임 화면: 세 슬롯의 레이스, 은화, 보스, 트로피, 열쇠와 드럼스틱, T.T., 어드벤처 투
 
+Worlds
+= 월드
+
+Tracks
+= 트랙
+
+Crazy
+= 크레이지
+
+Manufacturer affinity
+= 제조사 친밀도
+
+Double speed
+= 두 배 속도
+
+Force Cube
+= 포스 큐브
+
+Grapple
+= 갈고리
+
+Translocator
+= 트랜스로케이터
+
+Fire gun
+= 화염총
+
+Electricity gun
+= 전기총
+
+Crouching
+= 웅크리기
+
+Higher jumps
+= 더 높은 점프
+
+Chest detector
+= 상자 탐지기
+
+Maggots
+= 구더기
+
+Red worms
+= 붉은 지렁이
+
+Wax worms
+= 꿀벌부채명나방 애벌레
+
+Flies
+= 파리
+
+Dragonflies
+= 잠자리
+
+Grasshoppers
+= 메뚜기
+
+Bread
+= 빵
+
+Corn
+= 옥수수
+
+Peas
+= 완두콩
+
+Cheese
+= 치즈
+
+Dough balls
+= 떡밥
+
+Semolina balls
+= 세몰리나 볼
+
+Artificial eggs
+= 인공 알
+
+Natural eggs
+= 천연 알
+
+Cut bait 1
+= 토막 미끼 1
+
+Cut bait 2
+= 토막 미끼 2
+
+Small young fish
+= 작은 치어
+
+Medium young fish
+= 중간 치어
+
+Large young fish
+= 큰 치어
+
 resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.
 = resume.save.json 또는 sav_*.save.json: %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1. 각 캐러밴의 명성, 보급품, 사기, 인원과 각 영웅의 등급, 처치 수, 능력치 보너스. 먼저 게임을 종료하세요.
 
@@ -49054,9 +49177,6 @@ Salad
 
 Bread basket
 = 빵 바구니
-
-Bread
-= 빵
 
 Potato
 = 감자
@@ -49525,6 +49645,3 @@ Hats
 
 Turns taken
 = 진행한 턴
-
-Battles won
-= 승리한 전투

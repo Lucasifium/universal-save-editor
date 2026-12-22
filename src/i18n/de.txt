@@ -1864,8 +1864,8 @@ Adoption experience
 Adoption rank
 = Vermittlungsrang
 
-Autosave_Classic.sav from AppData\\Local\\PostalREDUX\\Saved\\SaveGames. Health and the ammo of every weapon. Close the game first.
-= Autosave_Classic.sav aus AppData\Local\PostalREDUX\Saved\SaveGames. Gesundheit und die Munition jeder Waffe. Schließe zuerst das Spiel.
+Autosave_Classic.sav from AppData\\Local\\PostalREDUX\\Saved\\SaveGames. Health, armor and the ammo of every weapon. Close the game first.
+= Autosave_Classic.sav aus AppData\Local\PostalREDUX\Saved\SaveGames. Gesundheit, Rüstung und die Munition jeder Waffe. Schließe zuerst das Spiel.
 
 Badge points
 = Abzeichenpunkte
@@ -1984,8 +1984,8 @@ Game screen: the bike upgrades of every rider and challenge stars
 Game screen: the day, the time, strength, hunger, hydration, proteins and vegetables
 = Spielansicht: Tag, Uhrzeit, Kraft, Hunger, Flüssigkeit, Proteine und Gemüse
 
-Game_0.sav (one file per slot) from AppData\\Local\\MR4\\Saved\\SaveGames. The bike upgrades of every rider and challenge stars. Close the game first.
-= Game_0.sav (eine Datei pro Spielstand) aus AppData\Local\MR4\Saved\SaveGames. Die Motorrad-Verbesserungen aller Fahrer und die Sterne der Herausforderungen. Schließe zuerst das Spiel.
+Game_0.sav (one file per slot) from AppData\\Local\\MR4\\Saved\\SaveGames. The bike upgrades of every rider, challenge stars, skills, tricks and tracks. Close the game first.
+= Game_0.sav (eine Datei pro Spielstand) aus AppData\Local\MR4\Saved\SaveGames. Die Motorrad-Verbesserungen aller Fahrer, Sterne der Herausforderungen, Fähigkeiten, Tricks und Strecken. Schließe zuerst das Spiel.
 
 Gears
 = Zahnräder
@@ -2032,8 +2032,8 @@ PlayerProfile.sav from AppData\\Local\\motogp20\\Saved\\SaveGames. Historic mode
 PlayerProfile.sav from AppData\\Local\\ride3\\Saved\\SaveGames. Credits, experience and events won. Close the game first.
 = PlayerProfile.sav aus AppData\Local\ride3\Saved\SaveGames. Credits, Erfahrung und gewonnene Events. Schließe zuerst das Spiel.
 
-PlayerProfile.sav from AppData\\Local\\ride4\\Saved\\SaveGames. Credits and experience. Close the game first.
-= PlayerProfile.sav aus AppData\Local\ride4\Saved\SaveGames. Credits und Erfahrung. Schließe zuerst das Spiel.
+PlayerProfile.sav from AppData\\Local\\ride4\\Saved\\SaveGames. Credits, experience and manufacturer affinity. Close the game first.
+= PlayerProfile.sav aus AppData\Local\ride4\Saved\SaveGames. Credits, Erfahrung und Herstelleraffinität. Schließe zuerst das Spiel.
 
 PlayerProfile.sav from AppData\\Local\\supercross2\\Saved\\SaveGames. Credits and prestige. Close the game first.
 = PlayerProfile.sav aus AppData\Local\supercross2\Saved\SaveGames. Credits und Prestige. Schließe zuerst das Spiel.
@@ -2083,8 +2083,8 @@ Secret areas
 Shift
 = Schicht
 
-SixInchesSave1.sav (one file per slot) from AppData\\Local\\SupralandSIU\\Saved\\SaveGames. Coins, health, sword stats, jumps and totals. Close the game first.
-= SixInchesSave1.sav (eine Datei pro Spielstand) aus AppData\Local\SupralandSIU\Saved\SaveGames. Münzen, Gesundheit, Schwertwerte, Sprünge und Gesamtwerte. Schließe zuerst das Spiel.
+SixInchesSave1.sav (one file per slot) from AppData\\Local\\SupralandSIU\\Saved\\SaveGames. Coins, health, sword stats, jumps, abilities and totals. Close the game first.
+= SixInchesSave1.sav (eine Datei pro Spielstand) aus AppData\Local\SupralandSIU\Saved\SaveGames. Münzen, Gesundheit, Schwertwerte, Sprünge, Fähigkeiten und Gesamtwerte. Schließe zuerst das Spiel.
 
 Speeding tickets
 = Strafzettel für zu schnelles Fahren
@@ -2107,8 +2107,8 @@ Voodoo dolls
 Weapons picked up
 = Aufgehobene Waffen
 
-gamesaveslot_01.sav (one file per slot) from AppData\\Local\\The_Dark_Occult\\Saved\\SaveGames. Talismans, voodoo dolls and crow eyes. Close the game first.
-= gamesaveslot_01.sav (eine Datei pro Spielstand) aus AppData\Local\The_Dark_Occult\Saved\SaveGames. Talismane, Voodoo-Puppen und Krähenaugen. Schließe zuerst das Spiel.
+gamesaveslot_01.sav (one file per slot) from AppData\\Local\\The_Dark_Occult\\Saved\\SaveGames. Talismans, voodoo dolls, crow eyes and the flashlight battery. Close the game first.
+= gamesaveslot_01.sav (eine Datei pro Spielstand) aus AppData\Local\The_Dark_Occult\Saved\SaveGames. Talismane, Voodoo-Puppen, Krähenaugen und die Batterie der Taschenlampe. Schließe zuerst das Spiel.
 
 global (one file per profile) from AppData\\LocalLow\\Red Dot Games\\Car Mechanic Simulator 2015\\profile1. Money, experience and totals. Close the game first.
 = global (eine Datei pro Profil) aus AppData\LocalLow\Red Dot Games\Car Mechanic Simulator 2015\profile1. Geld, Erfahrung und Gesamtwerte. Schließe zuerst das Spiel.
@@ -2116,8 +2116,8 @@ global (one file per profile) from AppData\\LocalLow\\Red Dot Games\\Car Mechani
 profiles2.json from AppData\\Local\\Quadriga Games\\Police Force 2. Score, shift and approval of every profile. Close the game first.
 = profiles2.json aus AppData\Local\Quadriga Games\Police Force 2. Punktzahl, Schicht und Zustimmung jedes Profils. Schließe zuerst das Spiel.
 
-saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, strength, hunger, hydration, proteins and vegetables. Close the game first.
-= saveGame1.sav (eine Datei pro Spielstand) aus <Spielordner>\Binaries\Win32. Tag, Uhrzeit, Kraft, Hunger, Flüssigkeit, Proteine und Gemüse. Schließe zuerst das Spiel.
+saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, health, strength, hunger, hydration, proteins and vegetables. Close the game first.
+= saveGame1.sav (eine Datei pro Spielstand) aus <Spielordner>\Binaries\Win32. Tag, Uhrzeit, Gesundheit, Kraft, Hunger, Flüssigkeit, Proteine und Gemüse. Schließe zuerst das Spiel.
 
 savedata.json from AppData\\LocalLow\\Outright Games Ltd\\DC League of Super Pets\\saves. Ability points, ability levels and pet adoption. Close the game first.
 = savedata.json aus AppData\LocalLow\Outright Games Ltd\DC League of Super Pets\saves. Fähigkeitspunkte, Fähigkeitsstufen und Tiervermittlung. Schließe zuerst das Spiel.
@@ -2379,8 +2379,8 @@ pfSaveData from AppData\\LocalLow\\titolovesyou\\PIGFACE. Money, parts, kills an
 Game screen: shiny objects, golden spatulas, socks and health
 = Spielansicht: glänzende Objekte, goldene Pfannenwender, Socken und Gesundheit
 
-Slot1.sav (one file per slot) from AppData\\Local\\Pineapple\\Saved\\SaveGames. Shiny objects, golden spatulas, socks and health. Close the game first.
-= Slot1.sav (eine Datei pro Spielstand) aus AppData\Local\Pineapple\Saved\SaveGames. Glänzende Objekte, goldene Pfannenwender, Socken und Gesundheit. Schließe zuerst das Spiel.
+Slot1.sav (one file per slot) from AppData\\Local\\Pineapple\\Saved\\SaveGames. Shiny objects, golden spatulas, socks, health and which worlds are open. Close the game first.
+= Slot1.sav (eine Datei pro Spielstand) aus AppData\Local\Pineapple\Saved\SaveGames. Glänzende Objekte, goldene Pfannenwender, Socken, Gesundheit und offene Welten. Schließe zuerst das Spiel.
 
 Game screen: jelly, gold doubloons and maximum health
 = Spielansicht: Gelee, Golddublonen und maximale Gesundheit
@@ -2415,8 +2415,8 @@ saveslot_<id>.dat (one file per slot) from AppData\\LocalLow\\Breadcrumbs\\Yaga\
 Game screen: carrots, radishes and power cells
 = Spielansicht: Karotten, Radieschen und Energiezellen
 
-Slot 1 - Gold.sav (one file per slot) from AppData\\Local\\MailMole\\Saved\\SaveGames. Carrots, radishes and power cells. Close the game first.
-= Slot 1 - Gold.sav (eine Datei pro Spielstand) aus AppData\Local\MailMole\Saved\SaveGames. Karotten, Radieschen und Energiezellen. Schließe zuerst das Spiel.
+Slot 1 - Gold.sav (one file per slot) from AppData\\Local\\MailMole\\Saved\\SaveGames. Carrots, radishes, power cells, the worlds, race times and the outfits you own. Close the game first.
+= Slot 1 - Gold.sav (eine Datei pro Spielstand) aus AppData\Local\MailMole\Saved\SaveGames. Karotten, Radieschen, Energiezellen, Welten, Rennzeiten und deine Outfits. Schließe zuerst das Spiel.
 
 Game screen: lives, campaign score and every statistic
 = Spielansicht: Leben, Kampagnenpunkte und alle Statistiken
@@ -2672,8 +2672,8 @@ SaveGame.sav from AppData\\LocalLow\\Awesome Games Studio\\Fury Unleashed. Hero 
 SaveGame1.sav (one file per slot) from AppData\\Local\\Blue Fire\\Saved\\SaveGames. Ore, health, stamina and spirit slots. Close the game first.
 = SaveGame1.sav (eine Datei pro Spielstand) aus AppData\Local\Blue Fire\Saved\SaveGames. Erz, Gesundheit, Ausdauer und Geisterplätze. Schließe zuerst das Spiel.
 
-SaveGame1_EE.sav (one file per slot) from AppData\\Local\\NoStraightRoads\\Saved\\SaveGames. Fans and Mini-Qwasas. Close the game first.
-= SaveGame1_EE.sav (eine Datei pro Spielstand) aus AppData\Local\NoStraightRoads\Saved\SaveGames. Fans und Mini-Qwasas. Schließe zuerst das Spiel.
+SaveGame1_EE.sav (one file per slot) from AppData\\Local\\NoStraightRoads\\Saved\\SaveGames. Fans, Mini-Qwasas, stickers and high scores. Close the game first.
+= SaveGame1_EE.sav (eine Datei pro Spielstand) aus AppData\Local\NoStraightRoads\Saved\SaveGames. Fans, Mini-Qwasas, Sticker und Bestleistungen. Schließe zuerst das Spiel.
 
 SaveSlotIndex1.sav (one file per slot) from AppData\\Local\\SW3\\Saved\\SaveGames. Health and the ammunition of every weapon. Close the game first.
 = SaveSlotIndex1.sav (eine Datei pro Spielstand) aus AppData\Local\SW3\Saved\SaveGames. Gesundheit und die Munition jeder Waffe. Schließe zuerst das Spiel.
@@ -2720,8 +2720,8 @@ autosave.sav from AppData\\LocalLow\\Antab Studio\\Foreclosed. Upgrade points, l
 profile_1.sav (one file per profile) from AppData\\Local\\DevilsHuntUnreal\\Saved\\SaveGames. Souls and fury. Close the game first.
 = profile_1.sav (eine Datei pro Profil) aus AppData\Local\DevilsHuntUnreal\Saved\SaveGames. Seelen und Wut. Schließe zuerst das Spiel.
 
-save1.json (one file per slot) from AppData\\LocalLow\\SpiffyBit\\Scrapnaut\\Saves. Health, hunger, oxygen and the points to spend. Close the game first.
-= save1.json (eine Datei pro Spielstand) aus AppData\LocalLow\SpiffyBit\Scrapnaut\Saves. Gesundheit, Hunger, Sauerstoff und verfügbare Punkte. Schließe zuerst das Spiel.
+save1.json (one file per slot) from AppData\\LocalLow\\SpiffyBit\\Scrapnaut\\Saves. Health, hunger, oxygen, the day and the points to spend. Close the game first.
+= save1.json (eine Datei pro Spielstand) aus AppData\LocalLow\SpiffyBit\Scrapnaut\Saves. Gesundheit, Hunger, Sauerstoff, der Tag und verfügbare Punkte. Schließe zuerst das Spiel.
 
 saveA.sav (one file per slot) from <install folder>\\CastleOnTheCoast\\Saved\\SaveGames. Flower points and the star keys in the bag and found so far. Close the game first.
 = saveA.sav (eine Datei pro Spielstand) aus <install folder>\CastleOnTheCoast\Saved\SaveGames. Blumenpunkte sowie die Sternschlüssel im Gepäck und die bisher gefundenen. Schließe zuerst das Spiel.
@@ -3588,8 +3588,8 @@ Officers and detectives
 Open houses completed
 = Abgeschlossene Besichtigungen
 
-PROFILE_0 (one file per profile) from AppData\\LocalLow\\PlayWay\\UltimateFishing. Money, level, experience, score and skill points. Rods, reels and bait stay in the Tree. Close the game first.
-= PROFILE_0 (eine Datei pro Profil) aus AppData\LocalLow\PlayWay\UltimateFishing. Geld, Stufe, Erfahrung, Punktestand und Fertigkeitspunkte. Ruten, Rollen und Köder bleiben im Baum. Schließe zuerst das Spiel.
+PROFILE_0 (one file per profile) from AppData\\LocalLow\\PlayWay\\UltimateFishing. Money, level, experience, score, skill points and bait. Rods and reels stay in the Tree. Close the game first.
+= PROFILE_0 (eine Datei pro Profil) aus AppData\LocalLow\PlayWay\UltimateFishing. Geld, Stufe, Erfahrung, Punktestand, Fertigkeitspunkte und Köder. Ruten und Rollen bleiben im Baum. Schließe zuerst das Spiel.
 
 Paper Pals
 = Paper Pals
@@ -16815,6 +16815,9 @@ Fighters
 Varl
 = Varl
 
+Battles won
+= Gewonnene Schlachten
+
 Willpower
 = Willenskraft
 
@@ -22442,9 +22445,6 @@ Rank 0 is Rookie … 7 is Colonel (8 Brigadier with some classes). A stat sets t
 
 Characters are numbered in the order the save keeps them (Cloud is usually first). The game can recalculate max HP and MP from level and equipment, so raise the level and experience together for lasting changes.
 = Die Charaktere sind in der Reihenfolge nummeriert, in der der Spielstand sie speichert (Cloud ist meist der erste). Das Spiel kann max. HP und MP aus Stufe und Ausrüstung neu berechnen, daher Stufe und Erfahrung gemeinsam erhöhen, damit die Änderung bleibt.
-
-Each materia is listed with its slot number, since a save often has several of one kind. Materia someone has equipped can't be removed. In Rebirth, level and AP can be changed up to the materia's top level.
-= Jede Materia wird mit ihrer Slot-Nummer aufgeführt, da ein Spielstand oft mehrere derselben Art enthält. Von jemandem ausgerüstete Materia kann nicht entfernt werden. In Rebirth lassen sich Stufe und AP bis zur Höchststufe der Materia ändern.
 
 Items and materials go up to 99. Removing frees the slot when you save. Key items, currencies, outfits, folios and trophies are shown but can't be removed. Armor and accessories someone is wearing can't be removed (in Rebirth they can't be removed at all, only changed in number).
 = Gegenstände und Materialien gehen bis 99. Entfernen gibt den Slot beim Speichern frei. Schlüsselgegenstände, Währungen, Outfits, Folios und Trophäen werden angezeigt, können aber nicht entfernt werden. Getragene Rüstungen und Accessoires können nicht entfernt werden (in Rebirth gar nicht, nur die Anzahl lässt sich ändern).
@@ -43940,6 +43940,33 @@ Magic and abilities
 Learn all magic
 = Alle Zauber lernen
 
+Transmuter chips
+= Umwandler-Chips
+
+Folios and manuscripts
+= Folianten und Manuskripte
+
+Chocobo gear
+= Chocobo-Ausrüstung
+
+Queen's Blood cards
+= Queen's-Blood-Karten
+
+Treasure Trove
+= Schatzkammer
+
+The game can recalculate max HP and MP from level and equipment, so raise the level and experience together for lasting changes.
+= Das Spiel kann max. HP und MP aus Stufe und Ausrüstung neu berechnen, daher Stufe und Erfahrung gemeinsam erhöhen, damit die Änderung bleibt.
+
+Each materia is listed with its slot number, since a save often has several of one kind. Materia someone has equipped can't be removed. Level and AP go up to the materia's top level. In Remake, AP counts from the last level, so it stays below what the next level takes.
+= Jede Materia wird mit ihrer Slot-Nummer aufgeführt, da ein Spielstand oft mehrere derselben Art enthält. Von jemandem ausgerüstete Materia kann nicht entfernt werden. Stufe und AP gehen bis zur Höchststufe der Materia. In Remake zählen die AP ab der letzten Stufe und bleiben daher unter dem, was die nächste Stufe braucht.
+
+Gil, the inventory and materia (add, remove and change amounts), weapons, party levels, HP, MP and experience. The game may recalculate max HP and MP from level and equipment when it loads.
+= Gil, Inventar und Materia (hinzufügen, entfernen und Mengen ändern), Waffen, Stufen, TP, MP und Erfahrung der Gruppe. Das Spiel kann max. TP und MP beim Laden aus Stufe und Ausrüstung neu berechnen.
+
+An added weapon has no upgrades and empty materia slots, like one you just found.
+= Eine hinzugefügte Waffe hat keine Verbesserungen und leere Materia-Plätze, wie eine frisch gefundene.
+
 Convictions
 = Überzeugungen
 
@@ -48875,6 +48902,102 @@ Bosses and T.T.
 Game screen: races, silver coins, bosses, trophies and keys of all three slots, plus Drumstick, T.T. and Adventure Two
 = Spielseite: Rennen, Silbermünzen, Bosse, Pokale und Schlüssel aller drei Slots, dazu Drumstick, T.T. und Adventure Two
 
+Worlds
+= Welten
+
+Tracks
+= Strecken
+
+Crazy
+= Verrückt
+
+Manufacturer affinity
+= Herstelleraffinität
+
+Double speed
+= Doppelte Geschwindigkeit
+
+Force Cube
+= Kraftwürfel
+
+Grapple
+= Greifhaken
+
+Translocator
+= Translokator
+
+Fire gun
+= Flammenwaffe
+
+Electricity gun
+= Elektrowaffe
+
+Crouching
+= Ducken
+
+Higher jumps
+= Höhere Sprünge
+
+Chest detector
+= Truhendetektor
+
+Maggots
+= Maden
+
+Red worms
+= Rotwürmer
+
+Wax worms
+= Wachsmaden
+
+Flies
+= Fliegen
+
+Dragonflies
+= Libellen
+
+Grasshoppers
+= Heuschrecken
+
+Bread
+= Brot
+
+Corn
+= Mais
+
+Peas
+= Erbsen
+
+Cheese
+= Käse
+
+Dough balls
+= Teigkugeln
+
+Semolina balls
+= Grießkugeln
+
+Artificial eggs
+= Künstliche Eier
+
+Natural eggs
+= Natürliche Eier
+
+Cut bait 1
+= Fischstücke 1
+
+Cut bait 2
+= Fischstücke 2
+
+Small young fish
+= Kleine Jungfische
+
+Medium young fish
+= Mittlere Jungfische
+
+Large young fish
+= Große Jungfische
+
 resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.
 = resume.save.json oder eine sav_*.save.json aus %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1. Ansehen, Vorräte, Moral und Leute jeder Karawane sowie Rang, Abschüsse und Wertboni jedes Helden. Schließen Sie das Spiel vorher.
 
@@ -49051,9 +49174,6 @@ Salad
 
 Bread basket
 = Brotkorb
-
-Bread
-= Brot
 
 Potato
 = Kartoffel
@@ -49522,6 +49642,3 @@ Hats
 
 Turns taken
 = Gespielte Züge
-
-Battles won
-= Gewonnene Schlachten

@@ -10,7 +10,7 @@ use super::{columns, hero, panel, GameCtx};
 use eframe::egui::{self, Color32, Ui};
 use serde_json::Value;
 
-mod choices;
+pub mod choices;
 mod classic_specs;
 pub mod cuphead_ids;
 pub mod gungeon_flags;
@@ -736,6 +736,12 @@ fn tr_text(s: &str) -> String {
     s.to_string()
 }
 
+/// The second places where the game of screen `i` keeps the value at `ptr`.
+pub fn copies(i: u16, root: &Value, ptr: &str) -> Vec<String> {
+    let name = &all()[i as usize].name;
+    choices::MIRRORS.iter().filter(|(spec, from, _)| spec == name && resolve(root, from) == ptr).map(|(_, _, to)| resolve(root, to)).collect()
+}
+
 pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     let s = &all()[i as usize];
     let accent = Color32::from_rgb(s.accent.0, s.accent.1, s.accent.2);
@@ -752,19 +758,6 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
             }
         }
     });
-    for (_, from, to) in choices::MIRRORS.iter().filter(|(spec, _, _)| *spec == s.name) {
-        let from = resolve(cx.root, from);
-        if !cx.modified(&from) {
-            continue;
-        }
-        let to = resolve(cx.root, to);
-        if let (Some(v), Some(old)) = (cx.get(&from), cx.get(&to)) {
-            let v = choices::same_kind(v, old);
-            if *old != v {
-                cx.set(&to, v);
-            }
-        }
-    }
     let picks: Vec<&choices::Choice> = choices::CHOICES.iter().filter(|c| c.spec == s.name && cx.get(&resolve(cx.root, c.ptr)).is_some()).collect();
     if !picks.is_empty() {
         panel(ui, &tr("Difficulty"), |ui| {
