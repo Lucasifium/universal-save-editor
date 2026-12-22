@@ -485,6 +485,30 @@ pub mod state_of_decay2;
 pub mod darksiders2;
 pub mod darksiders;
 pub mod bastion;
+pub mod simpsons;
+pub mod wizardry8;
+pub mod pirates;
+pub mod penumbra;
+pub mod hat_in_time;
+pub mod fable3;
+pub mod outer_worlds;
+pub mod ruined_king;
+pub mod sandrock;
+pub mod sudeki;
+pub mod arkham_asylum;
+pub mod aquaria;
+pub mod far_cry2;
+pub mod galaxy_on_fire2;
+pub mod hard_truck;
+pub mod scrapland;
+pub mod shadowgrounds;
+pub mod spaceforce;
+mod text_values;
+pub mod anachronox;
+pub mod psychonauts;
+pub mod silverfall;
+pub mod risen;
+pub mod risen2;
 pub mod spelunky;
 pub mod spelunky2;
 pub mod system_shock;
@@ -1358,7 +1382,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
-    for (looks, parse) in [(arx::looks as fn(&[u8]) -> bool, arx::parse as fn(&[u8]) -> Result<TreeDoc, String>), (dungeon_siege::looks, dungeon_siege::parse), (darksiders2::looks, darksiders2::parse), (darksiders::looks, darksiders::parse), (bastion::looks, bastion::parse), (spelunky::looks, spelunky::parse), (spelunky2::looks, spelunky2::parse), (system_shock::looks, system_shock::parse), (tomb_raider::looks, tomb_raider::parse), (gunfire::looks as fn(&[u8]) -> bool, gunfire::parse as fn(&[u8]) -> Result<TreeDoc, String>), (phoenix_point::looks, phoenix_point::parse), (pyre::looks as fn(&[u8]) -> bool, pyre::parse as fn(&[u8]) -> Result<TreeDoc, String>), (state_of_decay2::looks, state_of_decay2::parse)] {
+    for (looks, parse) in [(arx::looks as fn(&[u8]) -> bool, arx::parse as fn(&[u8]) -> Result<TreeDoc, String>), (dungeon_siege::looks, dungeon_siege::parse), (darksiders2::looks, darksiders2::parse), (darksiders::looks, darksiders::parse), (bastion::looks, bastion::parse), (simpsons::looks, simpsons::parse), (wizardry8::looks, wizardry8::parse), (pirates::looks, pirates::parse), (hat_in_time::looks, hat_in_time::parse), (risen::looks, risen::parse), (risen2::looks, risen2::parse), (outer_worlds::looks, outer_worlds::parse), (fable3::looks, fable3::parse), (ruined_king::looks, ruined_king::parse), (sandrock::looks, sandrock::parse), (sudeki::looks, sudeki::parse), (arkham_asylum::looks, arkham_asylum::parse), (psychonauts::looks, psychonauts::parse), (silverfall::looks, silverfall::parse), (anachronox::looks, anachronox::parse), (far_cry2::looks, far_cry2::parse), (aquaria::looks, aquaria::parse), (galaxy_on_fire2::looks, galaxy_on_fire2::parse), (hard_truck::looks, hard_truck::parse), (scrapland::looks, scrapland::parse), (shadowgrounds::looks, shadowgrounds::parse), (spaceforce::looks, spaceforce::parse), (spelunky::looks, spelunky::parse), (spelunky2::looks, spelunky2::parse), (system_shock::looks, system_shock::parse), (tomb_raider::looks, tomb_raider::parse), (gunfire::looks as fn(&[u8]) -> bool, gunfire::parse as fn(&[u8]) -> Result<TreeDoc, String>), (phoenix_point::looks, phoenix_point::parse), (pyre::looks as fn(&[u8]) -> bool, pyre::parse as fn(&[u8]) -> Result<TreeDoc, String>), (state_of_decay2::looks, state_of_decay2::parse)] {
         if looks(d) {
             if let Ok(t) = parse(d) {
                 return Some(t);
@@ -2396,6 +2420,11 @@ pub fn parse_text(text: &str, ext: &str) -> Option<TreeDoc> {
     // Noita's player.xml: every nested `Entity` is a list even when it holds one (a lone quick-slot item or a one-spell wand), so the screen's pointers stay the same.
     if t.starts_with("<Entity") && t.get(..400).is_some_and(|h| h.contains("name=\"DEBUG_NAME:player\"")) {
         if let Ok(doc) = xml::parse_with(text, text.as_bytes(), &["Entity"]) {
+            return Some(doc);
+        }
+    }
+    if penumbra::looks(t) {
+        if let Ok(doc) = penumbra::parse(text) {
             return Some(doc);
         }
     }

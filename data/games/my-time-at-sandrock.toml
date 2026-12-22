@@ -1,0 +1,30 @@
+name = "My Time at Sandrock"
+tab = "Builder"
+accent = [205, 140, 70]
+kind = "My Time at Sandrock save"
+markers = ["/Builder/Gols"]
+subtitle = '''A .save file. Gols and the counts of materials, food and ammo in the bag. Close the game first.'''
+tiles = [
+    ["Gols", "/Builder/Gols"],
+]
+
+[[sections]]
+title = "Builder"
+rows = [
+    ["Gols", "/Builder/Gols"],
+]
+
+[[lists]]
+title = "Materials"
+path = "/Materials"
+shape = "map"
+
+[[lists]]
+title = "Food and ingredients"
+path = "/Food and ingredients"
+shape = "map"
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"

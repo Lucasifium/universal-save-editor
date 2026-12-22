@@ -1,0 +1,22 @@
+name = "Hard Truck Apocalypse"
+tab = "Truck"
+accent = [165, 110, 50]
+kind = "Hard Truck Apocalypse save"
+markers = ["/Driver/Money"]
+subtitle = '''The currentmap.xml in the maps folder of a save. Money, and repairs for the cab and cargo bed. Close the game first.'''
+tiles = [
+    ["Money", "/Driver/Money"],
+]
+
+[[sections]]
+title = "Driver"
+rows = [
+    ["Money", "/Driver/Money"],
+]
+
+[[sections]]
+title = "Truck"
+rows = [
+    ["Driver's cab", "/Truck/Driver's cab"],
+    ["Cargo bed", "/Truck/Cargo bed"],
+]

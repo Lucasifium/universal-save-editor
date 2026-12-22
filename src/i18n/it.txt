@@ -945,14 +945,8 @@ Adoption rank
 Autosave_Classic.sav from AppData\\Local\\PostalREDUX\\Saved\\SaveGames. Health and the ammo of every weapon. Close the game first.
 = Autosave_Classic.sav da AppData\Local\PostalREDUX\Saved\SaveGames. Salute e munizioni di ogni arma. Chiudi prima il gioco.
 
-Badge points
-= Punti spilla
 
-Badge points collected
-= Punti spilla raccolti
 
-Badge slots
-= Spazi per le spille
 
 Balance in cents
 = Saldo in centesimi
@@ -1014,8 +1008,6 @@ Finished
 Fruit and vegetables
 = Frutta e verdura
 
-Game screen: Pons, badge points and badge slots
-= Schermata di gioco: Pon, punti spilla e spazi per le spille
 
 Game screen: ability points, ability levels and pet adoption
 = Schermata di gioco: punti abilità, livelli abilità e adozione degli animali
@@ -1146,8 +1138,6 @@ Races completed
 Red lights jumped
 = Semafori rossi ignorati
 
-Reloads
-= Ricaricamenti
 
 Riders
 = Piloti
@@ -1200,8 +1190,6 @@ saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win3
 savedata.json from AppData\\LocalLow\\Outright Games Ltd\\DC League of Super Pets\\saves. Ability points, ability levels and pet adoption. Close the game first.
 = savedata.json da AppData\LocalLow\Outright Games Ltd\DC League of Super Pets\saves. Punti abilità, livelli abilità e adozione degli animali. Chiudi prima il gioco.
 
-slot1.hat (one file per slot) from the game's install folder\\HatinTimeGame\\SaveData. Pons, badge points and badge slots. Close the game first.
-= slot1.hat (un file per slot) da <cartella del gioco>\HatinTimeGame\SaveData. Pon, punti spilla e spazi per le spille. Chiudi prima il gioco.
 
 # data/games, indies 4
 
@@ -47359,3 +47347,328 @@ Winning streak
 = Serie di vittorie
 Sol
 = Sol
+
+# The Simpsons: Hit & Run and Wizardry 8
+
+Game screen: coins, collector cards and outfits, with what you have finished in each level
+= Schermata di gioco: monete, carte da collezione e costumi, con ciò che hai completato in ogni livello
+Save1 to Save8 in the game's own folder. Tick collector cards and outfits. Close the game first.
+= Da Save1 a Save8 nella cartella del gioco. Spunta carte e costumi. Chiudi prima il gioco.
+Game screen: gold, and every character's experience, attributes, skills and known spells, with the party's items
+= Schermata di gioco: oro, esperienza, attributi, abilità e incantesimi conosciuti di ogni personaggio, con gli oggetti del gruppo
+A .SAV from the Saves folder of the game. Experience goes up to the next level, which you then gain in the game. Close the game first.
+= Un .SAV dalla cartella Saves del gioco. L'esperienza arriva al livello successivo, che poi ottieni nel gioco. Chiudi prima il gioco.
+Furthest level
+= Livello più avanzato
+Street races
+= Corse in strada
+Bonus mission
+= Missione bonus
+Wasps
+= Vespe
+Gags
+= Gag
+Collector cards
+= Carte da collezione
+Profession
+= Professione
+Senses
+= Sensi
+Charges
+= Cariche
+Identified
+= Identificato
+
+# Pirates and Penumbra
+
+Game screen: gold, ranks with each nation, specialists, and the condition and upgrades of the ships in your fleet
+= Schermata di gioco: oro, gradi presso ogni nazione, specialisti, condizioni e miglioramenti delle navi della tua flotta
+A .pirates_savegame file. Gold, ranks, specialists and the ships of your fleet. Close the game first.
+= Un file .pirates_savegame. Oro, gradi, specialisti e le navi della tua flotta. Chiudi prima il gioco.
+Game screen: health, flashlight battery, flare time and how many of each supply you carry
+= Schermata di gioco: salute, batteria della torcia, durata del razzo e quante scorte di ogni tipo porti
+A .sav from the save folder. Health, flashlight battery and how many of each supply you carry. Close the game first.
+= Un .sav dalla cartella dei salvataggi. Salute, batteria della torcia e quante scorte di ogni tipo porti. Chiudi prima il gioco.
+Months at sea
+= Mesi in mare
+Luxuries
+= Beni di lusso
+Goods
+= Merci
+Spice
+= Spezie
+Sugar
+= Zucchero
+Cannon
+= Cannoni
+Nations
+= Nazioni
+Nation
+= Nazione
+Specialists
+= Specialisti
+On board
+= A bordo
+Fleet
+= Flotta
+Hull damage
+= Danni allo scafo
+Sail damage
+= Danni alle vele
+Ship upgrades
+= Miglioramenti delle navi
+Copper plating
+= Rivestimento in rame
+Cotton sails
+= Vele di cotone
+Triple hammocks
+= Amache triple
+Iron scantlings
+= Rinforzi in ferro
+Chain shot
+= Palle incatenate
+Grape shot
+= Mitraglia
+Fine grain powder
+= Polvere fine
+Bronze cannon
+= Cannoni di bronzo
+Cities
+= Città
+Relatives found
+= Parenti ritrovati
+Lost cities found
+= Città perdute trovate
+Flare time left
+= Tempo del razzo rimasto
+
+# A Hat in Time and Risen
+
+Game screen: Pons, yarn, Rift tokens and extra badge pins, with the hats and decorations you own
+= Schermata di gioco: pon, lana, gettoni della fenditura e spille extra per i distintivi, con i cappelli e le decorazioni che hai
+A .hat from the SaveData folder. Pons, yarn, Rift tokens and extra badge pins. Close the game first.
+= Un .hat dalla cartella SaveData. Pon, lana, gettoni della fenditura e spille extra. Chiudi prima il gioco.
+Game screen: gold, learning points, attributes, every skill and the items in your bag
+= Schermata di gioco: oro, punti apprendimento, attributi, tutte le abilità e gli oggetti nella borsa
+A .save from the SaveGames folder. Gold, learning points, attributes, skills and the counts of what is in your bag. Close the game first.
+= Un .save dalla cartella SaveGames. Oro, punti apprendimento, attributi, abilità e quantità di ciò che hai nella borsa. Chiudi prima il gioco.
+Learning points
+= Punti apprendimento
+Seal magic
+= Magia dei sigilli
+Fireball
+= Palla di fuoco
+Magic bullet
+= Dardo magico
+Other skills
+= Altre abilità
+Prospecting
+= Estrazione
+Open locks
+= Scasso
+Sneaking
+= Muoversi furtivamente
+Scribing
+= Scrittura di pergamene
+Gut animals
+= Scuoiare animali
+Yarn
+= Lana
+Yarn found in all
+= Lana trovata in tutto
+Rift tokens
+= Gettoni della fenditura
+Extra badge pins
+= Spille extra
+Time pieces and tasks
+= Clessidre e compiti
+Hats
+= Cappelli
+Decorations
+= Decorazioni
+
+# Risen 2
+
+Game screen: gold, glory and the five talents
+= Schermata di gioco: oro, gloria e i cinque talenti
+A .save from the SaveGames folder. Gold, glory and the five talents. Close the game first.
+= Un .save dalla cartella SaveGames. Oro, gloria e i cinque talenti. Chiudi prima il gioco.
+Voodoo
+= Vudù
+
+# The Outer Worlds
+
+Game screen: Bits, skill points, item counts and reputations
+= Schermata di gioco: bit, punti abilità, quantità di oggetti e reputazioni
+SaveGame.dat from a save's own folder. Bits, unspent skill points, item counts and reputations. Close the game first.
+= SaveGame.dat dalla cartella di un salvataggio. Bit, punti abilità non spesi, quantità di oggetti e reputazioni. Chiudi prima il gioco.
+Bits
+= Bit
+Ammo and parts
+= Munizioni e parti
+Liked
+= Apprezzato
+Disliked
+= Disprezzato
+
+# Fable III
+
+Game screen: gold, the royal treasury, guild seals and morality
+= Schermata di gioco: oro, tesoro reale, sigilli della gilda e moralità
+A _herosave.bin file. Leave it in its folder: the size kept beside it is updated too. A save locked to a Games for Windows - Live account can only be viewed. Close the game first.
+= Un file _herosave.bin. Lascialo nella sua cartella: viene aggiornata anche la dimensione salvata accanto. Un salvataggio legato a un account Games for Windows - Live si può solo guardare. Chiudi prima il gioco.
+Guild seals
+= Sigilli della gilda
+Guild seals (renown)
+= Sigilli della gilda (fama)
+Royal treasury
+= Tesoro reale
+Locked to an account
+= Legato a un account
+
+# Ruined King
+
+Game screen: gold, shadow coins, crafting materials, consumables and fish
+= Schermata di gioco: oro, monete d'ombra, materiali di creazione, consumabili e pesci
+Save01 or an autosave from a profile folder. Gold, shadow coins, materials, consumables and fish. Close the game first.
+= Save01 o un salvataggio automatico da una cartella profilo. Oro, monete d'ombra, materiali, consumabili e pesci. Chiudi prima il gioco.
+Shadow coins
+= Monete d'ombra
+
+# My Time at Sandrock
+
+Game screen: gols and the counts of materials, food and ammo in the bag
+= Schermata di gioco: gol e quantità di materiali, cibo e munizioni nella borsa
+A .save file. Gols and the counts of materials, food and ammo in the bag. Close the game first.
+= Un file .save. Gol e quantità di materiali, cibo e munizioni nella borsa. Chiudi prima il gioco.
+Gols
+= Gol
+Food and ingredients
+= Cibo e ingredienti
+
+# Sudeki
+
+Game screen: money, and each character's HP and SP
+= Schermata di gioco: denaro, PV e PS di ogni personaggio
+sudeki.fish from a SAVESLOT folder. Money, and each character's HP and SP. Close the game first.
+= sudeki.fish da una cartella SAVESLOT. Denaro, PV e PS di ogni personaggio. Chiudi prima il gioco.
+
+# Batman: Arkham Asylum
+
+Game screen: Batman's health and experience
+= Schermata di gioco: salute ed esperienza di Batman
+Save0.sgd to Save3.sgd. Health and experience; the next upgrade comes when experience reaches the next level. Close the game first and let Steam Cloud finish.
+= Da Save0.sgd a Save3.sgd. Salute ed esperienza; il potenziamento successivo arriva quando l'esperienza raggiunge il livello successivo. Chiudi prima il gioco e lascia finire Steam Cloud.
+Batman
+= Batman
+
+# Psychonauts
+
+Game screen: Raz's mental health, ammo, arrowheads, cards and cores
+= Schermata di gioco: salute mentale, munizioni, punte di freccia, carte e nuclei di Raz
+SavedGame0 and up, in the Profiles folder. Mental health, ammo, arrowheads and what Raz carries. Close the game first.
+= SavedGame0 e successivi, nella cartella Profiles. Salute mentale, munizioni, punte di freccia e ciò che Raz porta con sé. Chiudi prima il gioco.
+Mental health
+= Salute mentale
+Maximum mental health
+= Salute mentale massima
+Arrowheads
+= Punte di freccia
+Psi Blast ammo
+= Munizioni colpo psi
+Maximum Psi Blast ammo
+= Munizioni massime colpo psi
+Confusion ammo
+= Munizioni confusione
+Mental cobwebs
+= Ragnatele mentali
+Brains carried
+= Cervelli trasportati
+Vaults opened
+= Casseforti aperte
+Emotional baggage sorted
+= Bagagli emotivi sistemati
+Brains returned
+= Cervelli restituiti
+Place and time
+= Luogo e tempo
+
+# Silverfall
+
+Game screen: gold, points to spend, attributes and experience
+= Schermata di gioco: oro, punti da spendere, attributi ed esperienza
+A character's .plr file, in the save folder of the game. Gold, points to spend, attributes and experience. Close the game first.
+= Il file .plr di un personaggio, nella cartella save del gioco. Oro, punti da spendere, attributi ed esperienza. Chiudi prima il gioco.
+
+# Anachronox
+
+Game screen: money and healing supplies, with everything else you carry
+= Schermata di gioco: denaro e oggetti curativi, con tutto il resto che porti
+An anoxsave file from the save folder. Money and healing supplies. Close the game first.
+= Un file anoxsave dalla cartella dei salvataggi. Denaro e oggetti curativi. Chiudi prima il gioco.
+
+# Far Cry 2
+
+Game screen: diamonds, with your kills by weapon
+= Schermata di gioco: diamanti, con le tue uccisioni per arma
+A .sav file from the Saved Games folder. Diamonds, with your kills by weapon. Close the game first.
+= Un file .sav dalla cartella Saved Games. Diamanti, con le tue uccisioni per arma. Chiudi prima il gioco.
+
+# Scrapland
+
+Game screen: money and lives
+= Schermata di gioco: denaro e vite
+A Save file from the Save folder. Money and lives. Close the game first.
+= Un file Save dalla cartella Save. Denaro e vite. Chiudi prima il gioco.
+Game screen: weapons, ammo, medikits and upgrade parts for all three survivors
+= Schermata di gioco: armi, munizioni, medikit e parti di potenziamento per tutti e tre i sopravvissuti
+A .dhs file from the Save folder of your profile. Weapons, ammo, medikits and parts for all three survivors. Close the game first.
+= Un file .dhs dalla cartella Save del tuo profilo. Armi, munizioni, medikit e parti per tutti e tre i sopravvissuti. Chiudi prima il gioco.
+Game screen: credits, with your level, kills and missions
+= Schermata di gioco: crediti, con livello, uccisioni e missioni
+A GOF2_save_game file. Credits, with your level and kills. Close the game first.
+= Un file GOF2_save_game. Crediti, con livello e uccisioni. Chiudi prima il gioco.
+Game screen: maximum health and cooking ingredients
+= Schermata di gioco: salute massima e ingredienti da cucina
+A save-0000.aqs file. Maximum health and your cooking ingredients. Close the game first.
+= Un file save-0000.aqs. Salute massima e i tuoi ingredienti da cucina. Chiudi prima il gioco.
+Game screen: money, and repairs for the cab and cargo bed
+= Schermata di gioco: denaro e riparazioni per la cabina e il cassone
+The currentmap.xml in the maps folder of a save. Money, and repairs for the cab and cargo bed. Close the game first.
+= Il file currentmap.xml nella cartella maps di un salvataggio. Denaro e riparazioni per la cabina e il cassone. Chiudi prima il gioco.
+Game screen: money, with your experience and quests
+= Schermata di gioco: denaro, con esperienza e missioni
+A .profile from the Save folder of your pilot. Money. Close the game first.
+= Un file .profile dalla cartella Save del tuo pilota. Denaro. Chiudi prima il gioco.
+Medikits
+= Medikit
+Character parts
+= Parti personaggio
+Driver's cab
+= Cabina
+Cargo bed
+= Cassone
+
+D-Tritus
+= D-Tritus
+
+Naija
+= Naija
+
+Marine supplies
+= Provviste del marine
+
+Napalm supplies
+= Provviste di Napalm
+
+Sniper supplies
+= Provviste del cecchino
+
+Marine weapons
+= Armi del marine
+
+Napalm weapons
+= Armi di Napalm
+
+Sniper weapons
+= Armi del cecchino

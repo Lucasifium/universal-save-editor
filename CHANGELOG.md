@@ -2,6 +2,30 @@
 
 ## Unreleased
 
+- Scrapland: new screen for money and lives.
+- Shadowgrounds: Survivor: new screen for weapons, ammo, medikits and upgrade parts.
+- Galaxy on Fire 2: new screen for credits.
+- Aquaria: new screen for maximum health and ingredients.
+- Hard Truck Apocalypse: new screen for money and truck repairs.
+- Spaceforce: Rogue Universe: new screen for money.
+- Penumbra: Black Plague and Requiem: new screens for health, battery and supplies.
+- Far Cry 2: new screen for diamonds.
+- Anachronox: new screen for money and healing supplies.
+- Silverfall: new screen for a character's gold, points to spend, attributes and experience.
+- Psychonauts: new screen for Raz's health, ammo, arrowheads, PSI Cards and cores.
+- Batman: Arkham Asylum: new screen for health and experience.
+- Sudeki: new screen for money and the party's HP and SP.
+- My Time at Sandrock: new screen for gols and the items in the bag.
+- Ruined King: new screen for gold, shadow coins and item counts.
+- Fable III: new screen for gold, the treasury, guild seals and morality.
+- The Outer Worlds: new screen for Bits, skill points, item counts and reputations.
+- Risen 2: Dark Waters: new screen for gold, glory and talents.
+- A Hat in Time: Rift tokens can be changed, and the hats and decorations you own are listed.
+- Risen: new screen for gold, attributes, skills and items.
+- Sid Meier's Pirates!: new screen for gold, ranks, specialists and your fleet.
+- Penumbra: Overture: new screen for health, battery and supplies.
+- Wizardry 8: new screen for gold, attributes, skills and spells.
+- The Simpsons: Hit & Run: new screen for coins, collector cards and outfits.
 - Pyre: new screen for Sol and each exile's enlightenment and mastery points.
 - State of Decay 2: new screen for resources, survivors, storage and vehicles, and for the Legacy Pool.
 - Bastion: new screen for fragments and weapon upgrade items.

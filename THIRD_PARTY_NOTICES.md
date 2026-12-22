@@ -362,6 +362,12 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [TRR-SaveMaster (Tomb Raider I-V Remastered slot layout, read for facts)](https://github.com/JulianOzelRose/TRR-SaveMaster) | JulianOzelRose | no licence, facts only |
 | [System Shock source (save layout)](https://github.com/Interrupt/systemshock) | Night Dive Studios and contributors | GPL-3.0-or-later |
 | [Overlunky (Spelunky 2 save layout and names)](https://github.com/spelunky-fyi/overlunky) | iojon and contributors | MIT |
+| [JS Wizardry Keeper (Wizardry 8 record layout, item and spell names)](https://github.com/bitumin/jswizardry) | bitumin and contributors | GPL-3.0 |
+| [share (The Simpsons: Hit & Run save header, read for facts)](https://github.com/occanowey/share) | occanowey | no licence, facts only |
+| [SHARChecklistChecker (The Simpsons: Hit & Run level records, read for facts)](https://github.com/mja00/SHARChecklistChecker) | mja00 | no licence, facts only |
+| [pirates_savegame_editor (Sid Meier's Pirates! save tables, read for facts)](https://github.com/jlangsdo/pirates_savegame_editor) | Langsdorf | no licence, facts only |
+| [Penumbra: Overture source (limits of health and battery, read for facts)](https://github.com/FrictionalGames/PenumbraOverture) | Frictional Games | GPL-3.0 |
+| [GenomeSDK-R (Risen skill order and stack kinds, read for facts)](https://github.com/AdanosGotoman/GenomeSDK-R) | AdanosGotoman | no licence, facts only |
 
 Copyright notices of the projects above whose code or tables were used:
 
