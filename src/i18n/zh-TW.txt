@@ -889,6 +889,77 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}：已用 {1}/{2} 點
 
+# src/game_ui/dont_starve.rs
+
+Uses left: {0}
+= 剩餘使用次數：{0}
+
+Armor left: {0}
+= 剩餘護甲：{0}
+
+Seconds of use left: {0}
+= 剩餘使用秒數：{0}
+
+Autumn
+= 秋季
+
+Winter
+= 冬季
+
+Spring
+= 春季
+
+Summer
+= 夏季
+
+Click a slot to add, swap or remove an item.
+= 點選格子即可新增、更換或移除物品。
+
+Every material here is at its maximum.
+= 這裡的材料都已達到上限。
+
+Fills health, hunger and sanity.
+= 將生命值、飢餓值和理智值補滿。
+
+Freshen
+= 恢復新鮮
+
+Freshen all food
+= 恢復所有食物的新鮮度
+
+Goes off in {0} days
+= {0} 天後腐壞
+
+Learns every recipe the science and magic stations can teach. Character recipes and those from blueprints or ruins are left out.
+= 學會科學和魔法工作站能教的所有配方。角色專屬配方以及來自藍圖或遺跡的配方除外。
+
+Makes the food you carry as fresh as when it was made.
+= 讓攜帶的食物恢復到剛做好時的新鮮度。
+
+Makes the tools, weapons, armor and clothes you carry or wear as good as new.
+= 讓攜帶或穿戴的工具、武器、護甲和衣物煥然一新。
+
+Only some items fit in here, so new ones can't be added.
+= 這裡只能放部分物品，因此無法新增新物品。
+
+Repair
+= 修復
+
+Up to {0} in one slot.
+= 每格最多 {0} 個。
+
+The newest numbered file in a player's folder inside Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves when the player is in the caves). Health, hunger, sanity, the inventory and backpack, and the recipes learned. Stop the server or the game first.
+= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 中玩家資料夾裡編號最新的檔案（玩家在洞穴中時為 Caves）。生命值、飢餓值、理智值、物品欄和背包，以及已學會的配方。請先關閉伺服器或遊戲。
+
+survival_1 (2, 3) from Documents\\Klei\\DoNotStarve\\save. Health, hunger, sanity, the inventory, backpack and chests, the recipes learned, the season and the day count. Close the game first.
+= Documents\Klei\DoNotStarve\save 中的 survival_1（2、3）。生命值、飢餓值、理智值、物品欄、背包和箱子、已學會的配方、季節和天數。請先關閉遊戲。
+
+Health, hunger, sanity and temperature, the inventory, worn backpack and every chest (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials), the recipes learned, the season and the day count
+= 生命值、飢餓值、理智值和體溫，物品欄、穿戴的背包和所有箱子（新增、更換或移除物品，修復裝備，恢復食物新鮮度，材料堆滿），已學會的配方、季節和天數
+
+A player's own file: health, hunger, sanity, temperature and wetness, the inventory and worn backpack (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials) and the recipes learned. The world file: days passed and the days into and left in the season
+= 玩家檔案：生命值、飢餓值、理智值、體溫和潮濕度，物品欄和穿戴的背包（新增、更換或移除物品，修復裝備，恢復食物新鮮度，材料堆滿），以及已學會的配方。世界檔案：已過天數，目前季節已過和剩餘的天數
+
 # src/game_ui/raft.rs
 
 Learn every recipe
@@ -25670,9 +25741,6 @@ Watcher
 save_N.dat from the game's save folder under AppData\\LocalLow (the save's own copy of each room is left alone). Level, experience, level points, health, energy and the attributes of Aletheia and Thirty-Four. Close the game first.
 = AppData\\LocalLow 下游戲存檔資料夾中的 save_N.dat(存檔中每個房間的副本保持不變)。阿勒忒亞和三十四的等級、經驗、等級點數、生命值、能量和屬性。請先關閉遊戲。
 
-survival_1 (2, 3) from Documents\\Klei\\DoNotStarve\\save (base64 and zlib are removed and put back; the Lua text inside is edited by name). Health, hunger, sanity, temperature and the day count. Close the game first.
-= Documents\Klei\DoNotStarve\save 中的 survival_1(2、3)(去除並還原 base64 與 zlib,按名稱編輯其中的 Lua 文字)。生命值、飢餓、理智、溫度和天數。請先關閉遊戲。
-
 Phase of the day
 = 晝夜階段
 
@@ -30079,9 +30147,6 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 
 Game screen: health, food, water, sleep, the five skills and the day count. Checked on a public save
 = 遊戲畫面：生命值、食物、水、睡眠、五項技能和天數。已在公開存檔上檢查
-
-Game screen: health, hunger, sanity, temperature, time alive and the day count. The base64 and zlib wrapper is removed and put back, and the Lua text inside is edited by name (the whole world opens for Tree editing; profile opens as JSON). Checked on a public save
-= 遊戲畫面：生命值、飢餓值、理智、體溫、存活時間和天數。base64 和 zlib 外層會被去除並重新套上，其中的 Lua 文字按名稱編輯（整個世界可在樹狀檢視中編輯；profile 以 JSON 開啟）。已在公開存檔上檢查
 
 Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (checked on a real early-access save; needs the compression library of any installed game, the same way the game reads it)
 = 遊戲畫面：生命值、氧氣、食物和水及其上限、玩家物品欄以及每個儲物櫃、載具和儲存容器，在存檔中就地修改（已在真實的搶先體驗存檔上檢查；需要任一已安裝遊戲自帶的 壓縮庫，與遊戲讀取它的方式相同）
@@ -34977,9 +35042,6 @@ Days into the season
 
 Days left in the season
 = 本季剩餘天數
-
-Game screen (world session file): days passed and the days into and left in the season; a player's own file: health, hunger, sanity, temperature, wetness and the count of each stack carried. The plain Lua text is edited in place. Checked on public saves
-= 遊戲畫面（世界工作階段檔案）：已過天數，以及本季已過和剩餘天數；玩家自己的檔案：生命值、飢餓、理智、體溫、潮濕度以及攜帶的每一堆的數量。Lua 文字就地編輯。已用公開存檔檢查
 
 The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
 = Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 中編號最新的檔案（洞穴分片為 Caves）。世界的已過天數，以及本季已過和剩餘天數。玩家自己的檔案（生命值、物品欄）會在單獨的畫面中開啟，存檔旁的 .meta 檔案會在遊戲再次儲存前為伺服器清單保留舊的天數。請先停止伺服器（或遊戲）。
@@ -41066,9 +41128,6 @@ Unique jumps found
 
 Unique jumps in the world
 = 世界中的特技跳躍
-
-The newest numbered file in a player's folder inside Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves when the player is in the caves). Health, hunger, sanity, temperature and wetness, and the count of every stack in the pockets and in a worn backpack. The text is changed in place and the file's length field is written again. Stop the server (or the game) first.
-= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 中某個玩家資料夾裡編號最新的檔案（玩家在洞穴時為 Caves）。生命值、飢餓、理智、體溫和潮濕度，以及口袋和所背背包中每一堆的數量。文字會原地修改，並重新寫入檔案的長度欄位。請先停止伺服器（或遊戲）。
 
 This Terraria player was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the character in the current game and let the game save it once; it then opens on the game screen.
 = 這個 Terraria 玩家由 1.4 之前的版本儲存（檔案版本 {0}），因此以十六進位顯示。請在目前版本的遊戲中載入該角色，讓遊戲儲存一次；之後它就會在遊戲畫面中開啟。

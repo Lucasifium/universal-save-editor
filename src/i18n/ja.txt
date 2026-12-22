@@ -889,6 +889,77 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: {2}ポイント中{1}使用
 
+# src/game_ui/dont_starve.rs
+
+Uses left: {0}
+= 残り使用回数：{0}
+
+Armor left: {0}
+= 残り耐久（防具）：{0}
+
+Seconds of use left: {0}
+= 残り使用時間（秒）：{0}
+
+Autumn
+= 秋
+
+Winter
+= 冬
+
+Spring
+= 春
+
+Summer
+= 夏
+
+Click a slot to add, swap or remove an item.
+= スロットをクリックすると、アイテムの追加、入れ替え、削除ができます。
+
+Every material here is at its maximum.
+= 素材はすべて最大数です。
+
+Fills health, hunger and sanity.
+= 体力、空腹度、正気度を満タンにします。
+
+Freshen
+= 新鮮にする
+
+Freshen all food
+= 食べ物をすべて新鮮にする
+
+Goes off in {0} days
+= あと{0}日で腐ります
+
+Learns every recipe the science and magic stations can teach. Character recipes and those from blueprints or ruins are left out.
+= 科学と魔法の装置で学べるレシピをすべて習得します。キャラクター専用のものと、設計図や遺跡のものは含みません。
+
+Makes the food you carry as fresh as when it was made.
+= 持っている食べ物を作りたての新鮮さに戻します。
+
+Makes the tools, weapons, armor and clothes you carry or wear as good as new.
+= 持っている、または身につけている道具、武器、防具、衣服を新品同様にします。
+
+Only some items fit in here, so new ones can't be added.
+= ここには一部のアイテムしか入らないため、新しく追加することはできません。
+
+Repair
+= 修理
+
+Up to {0} in one slot.
+= 1スロットに{0}個まで。
+
+The newest numbered file in a player's folder inside Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves when the player is in the caves). Health, hunger, sanity, the inventory and backpack, and the recipes learned. Stop the server or the game first.
+= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 内のプレイヤーフォルダーにある、番号が最も新しいファイルです（洞窟にいる場合は Caves）。体力、空腹度、正気度、持ち物とバックパック、習得したレシピ。先にサーバーかゲームを止めてください。
+
+survival_1 (2, 3) from Documents\\Klei\\DoNotStarve\\save. Health, hunger, sanity, the inventory, backpack and chests, the recipes learned, the season and the day count. Close the game first.
+= Documents\Klei\DoNotStarve\save の survival_1（2、3）。体力、空腹度、正気度、持ち物、バックパック、チェスト、習得したレシピ、季節、日数。先にゲームを閉じてください。
+
+Health, hunger, sanity and temperature, the inventory, worn backpack and every chest (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials), the recipes learned, the season and the day count
+= 体力、空腹度、正気度、体温、持ち物、装備中のバックパック、すべてのチェスト（アイテムの追加・入れ替え・削除、装備の修理、食べ物の鮮度回復、素材を最大数に）、習得したレシピ、季節、日数
+
+A player's own file: health, hunger, sanity, temperature and wetness, the inventory and worn backpack (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials) and the recipes learned. The world file: days passed and the days into and left in the season
+= プレイヤーのファイル：体力、空腹度、正気度、体温、濡れ具合、持ち物と装備中のバックパック（アイテムの追加・入れ替え・削除、装備の修理、食べ物の鮮度回復、素材を最大数に）、習得したレシピ。ワールドのファイル：経過日数、季節の経過日数と残り日数
+
 # src/game_ui/raft.rs
 
 Learn every recipe
@@ -25670,9 +25741,6 @@ Watcher
 save_N.dat from the game's save folder under AppData\\LocalLow (the save's own copy of each room is left alone). Level, experience, level points, health, energy and the attributes of Aletheia and Thirty-Four. Close the game first.
 = AppData\\LocalLow 内のゲームのセーブフォルダにある save_N.dat(各部屋のコピーはそのままです)。アレーテイアとサーティフォーのレベル、経験値、レベルポイント、体力、エネルギー、能力値。先にゲームを閉じてください。
 
-survival_1 (2, 3) from Documents\\Klei\\DoNotStarve\\save (base64 and zlib are removed and put back; the Lua text inside is edited by name). Health, hunger, sanity, temperature and the day count. Close the game first.
-= Documents\Klei\DoNotStarve\save の survival_1(2、3)(base64 と zlib を外して元に戻し、中の Lua テキストを名前で編集します)。体力、空腹、正気度、気温、経過日数。先にゲームを閉じてください。
-
 Phase of the day
 = 一日の時間帯
 
@@ -30079,9 +30147,6 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 
 Game screen: health, food, water, sleep, the five skills and the day count. Checked on a public save
 = ゲーム画面: 体力、食料、水、睡眠、5 つのスキル、日数。公開セーブで確認済みですが
-
-Game screen: health, hunger, sanity, temperature, time alive and the day count. The base64 and zlib wrapper is removed and put back, and the Lua text inside is edited by name (the whole world opens for Tree editing; profile opens as JSON). Checked on a public save
-= ゲーム画面: 体力、空腹度、正気度、気温、生存時間、日数。base64 と zlib のラップは取り除かれ、保存時に元に戻されます。中の Lua テキストは名前で編集します (ワールド全体はツリー編集で開き、profile は JSON として開きます)。公開セーブで確認済みですが
 
 Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (checked on a real early-access save; needs the compression library of any installed game, the same way the game reads it)
 = ゲーム画面: 体力、酸素、食料、水とそれぞれの最大値、プレイヤーのインベントリとすべてのロッカー、ビークル、収納コンテナー。セーブ内でその場で変更します (実際のアーリーアクセスのセーブで確認済み。ゲームが読み込むのと同じ方法で、インストール済みの任意のゲームの 圧縮ライブラリが必要です)
@@ -34970,9 +35035,6 @@ Days into the season
 
 Days left in the season
 = 季節の残り日数
-
-Game screen (world session file): days passed and the days into and left in the season; a player's own file: health, hunger, sanity, temperature, wetness and the count of each stack carried. The plain Lua text is edited in place. Checked on public saves
-= ゲーム画面(ワールドのセッションファイル): 経過日数と、季節の経過日数・残り日数。プレイヤー自身のファイル：体力、空腹、正気度、体温、濡れ具合、持っている各スタックの数。Lua テキストはその場で編集します。公開セーブで確認済み
 
 The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
 = Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 内の番号が最も新しいファイル(洞窟のシャードは Caves)。ワールドの経過日数と、季節の経過日数・残り日数。プレイヤー自身のファイル(体力、インベントリ)は専用の画面で開きます。セーブ横の .meta ファイルは、ゲームが再び保存するまでサーバー一覧用に古い日数を保持します。先にサーバー(またはゲーム)を止めてください。
@@ -41059,9 +41121,6 @@ Unique jumps found
 
 Unique jumps in the world
 = 世界のユニークジャンプ数
-
-The newest numbered file in a player's folder inside Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves when the player is in the caves). Health, hunger, sanity, temperature and wetness, and the count of every stack in the pockets and in a worn backpack. The text is changed in place and the file's length field is written again. Stop the server (or the game) first.
-= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 内のプレイヤーのフォルダーで番号が最も新しいファイル(洞窟にいるときは Caves)。体力、空腹、正気度、体温、濡れ具合と、ポケットと身に着けたバックパックの各スタックの数。テキストはその場で変更され、ファイルの長さの欄が書き直されます。先にサーバー(またはゲーム)を止めてください。
 
 This Terraria player was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the character in the current game and let the game save it once; it then opens on the game screen.
 = この Terraria のプレイヤーは 1.4 より前のバージョンで保存されています(ファイルバージョン {0})。そのため 16 進表示になります。現在のゲームでキャラクターを読み込み、一度ゲームに保存させると、ゲーム画面で開けるようになります。

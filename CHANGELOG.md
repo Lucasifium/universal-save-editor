@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Don't Starve and Don't Starve Together: add, swap and remove items in the inventory, backpack and chests, repair gear, freshen food, fill every stack of crafting materials and learn recipes. The season can be changed too.
 - Raft: add items to storage boxes by name, and learn the research table's recipes.
 - Project Zomboid: add or remove traits by name, heal wounds, cure the zombie infection, raise any skill, and bring dead characters back.
 - Core Keeper: click a slot to add, swap or remove any item by name. Skill levels, talents, worn gear, and buttons to repair everything and max your materials.

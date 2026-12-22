@@ -889,6 +889,77 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: {2}포인트 중 {1} 사용
 
+# src/game_ui/dont_starve.rs
+
+Uses left: {0}
+= 남은 사용 횟수: {0}
+
+Armor left: {0}
+= 남은 방어구 내구도: {0}
+
+Seconds of use left: {0}
+= 남은 사용 시간(초): {0}
+
+Autumn
+= 가을
+
+Winter
+= 겨울
+
+Spring
+= 봄
+
+Summer
+= 여름
+
+Click a slot to add, swap or remove an item.
+= 칸을 클릭하면 아이템을 추가하거나 바꾸거나 제거할 수 있습니다.
+
+Every material here is at its maximum.
+= 모든 재료가 이미 최대치입니다.
+
+Fills health, hunger and sanity.
+= 체력, 허기, 정신력을 가득 채웁니다.
+
+Freshen
+= 신선하게
+
+Freshen all food
+= 모든 음식 신선하게
+
+Goes off in {0} days
+= {0}일 후 상함
+
+Learns every recipe the science and magic stations can teach. Character recipes and those from blueprints or ruins are left out.
+= 과학 및 마법 제작소에서 배울 수 있는 제작법을 모두 배웁니다. 캐릭터 전용 제작법과 설계도나 유적의 제작법은 제외됩니다.
+
+Makes the food you carry as fresh as when it was made.
+= 가지고 있는 음식을 갓 만든 것처럼 신선하게 만듭니다.
+
+Makes the tools, weapons, armor and clothes you carry or wear as good as new.
+= 가지고 있거나 착용한 도구, 무기, 방어구, 옷을 새것처럼 만듭니다.
+
+Only some items fit in here, so new ones can't be added.
+= 여기에는 일부 아이템만 들어가므로 새로 추가할 수 없습니다.
+
+Repair
+= 수리
+
+Up to {0} in one slot.
+= 한 칸에 최대 {0}개.
+
+The newest numbered file in a player's folder inside Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves when the player is in the caves). Health, hunger, sanity, the inventory and backpack, and the recipes learned. Stop the server or the game first.
+= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 안의 플레이어 폴더에서 번호가 가장 최신인 파일입니다(플레이어가 동굴에 있으면 Caves). 체력, 허기, 정신력, 인벤토리와 배낭, 배운 제작법. 먼저 서버나 게임을 종료하세요.
+
+survival_1 (2, 3) from Documents\\Klei\\DoNotStarve\\save. Health, hunger, sanity, the inventory, backpack and chests, the recipes learned, the season and the day count. Close the game first.
+= Documents\Klei\DoNotStarve\save의 survival_1(2, 3). 체력, 허기, 정신력, 인벤토리, 배낭과 상자, 배운 제작법, 계절, 일수. 먼저 게임을 종료하세요.
+
+Health, hunger, sanity and temperature, the inventory, worn backpack and every chest (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials), the recipes learned, the season and the day count
+= 체력, 허기, 정신력, 체온, 인벤토리와 착용한 배낭, 모든 상자(아이템 추가·교체·제거, 장비 수리, 음식 신선도 회복, 재료 묶음 최대치), 배운 제작법, 계절, 일수
+
+A player's own file: health, hunger, sanity, temperature and wetness, the inventory and worn backpack (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials) and the recipes learned. The world file: days passed and the days into and left in the season
+= 플레이어 파일: 체력, 허기, 정신력, 체온과 젖음, 인벤토리와 착용한 배낭(아이템 추가·교체·제거, 장비 수리, 음식 신선도 회복, 재료 묶음 최대치), 배운 제작법. 월드 파일: 지난 일수, 계절의 경과 일수와 남은 일수
+
 # src/game_ui/raft.rs
 
 Learn every recipe
@@ -25675,9 +25746,6 @@ Watcher
 save_N.dat from the game's save folder under AppData\\LocalLow (the save's own copy of each room is left alone). Level, experience, level points, health, energy and the attributes of Aletheia and Thirty-Four. Close the game first.
 = AppData\LocalLow 아래 게임 세이브 폴더의 save_N.dat입니다(세이브에 있는 각 방의 자체 사본은 그대로 둠). Aletheia와 Thirty-Four의 레벨, 경험치, 레벨 포인트, 체력, 에너지, 능력치를 편집합니다. 먼저 게임을 종료하세요.
 
-survival_1 (2, 3) from Documents\\Klei\\DoNotStarve\\save (base64 and zlib are removed and put back; the Lua text inside is edited by name). Health, hunger, sanity, temperature and the day count. Close the game first.
-= Documents\Klei\DoNotStarve\save의 survival_1(2, 3)입니다(base64와 zlib을 제거했다가 다시 적용하며, 내부의 Lua 텍스트는 이름으로 편집함). 체력, 허기, 정신력, 온도, 일수를 편집합니다. 먼저 게임을 종료하세요.
-
 Phase of the day
 = 하루 중 단계
 
@@ -30081,9 +30149,6 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 
 Game screen: health, food, water, sleep, the five skills and the day count. Checked on a public save
 = 게임 화면: 체력, 음식, 물, 수면, 다섯 가지 스킬, 일수. 공개 세이브로 확인했습니다
-
-Game screen: health, hunger, sanity, temperature, time alive and the day count. The base64 and zlib wrapper is removed and put back, and the Lua text inside is edited by name (the whole world opens for Tree editing; profile opens as JSON). Checked on a public save
-= 게임 화면: 체력, 허기, 정신력, 온도, 생존 시간, 일수. base64 및 zlib 래퍼는 제거했다가 다시 씌우며 내부의 Lua 텍스트는 이름으로 편집합니다(월드 전체가 트리 편집용으로 열리며 프로필은 JSON으로 열림). 공개 세이브로 확인했습니다
 
 Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (checked on a real early-access save; needs the compression library of any installed game, the same way the game reads it)
 = 게임 화면: 최대치가 있는 체력, 산소, 음식, 물, 플레이어 인벤토리와 모든 사물함, 차량, 보관 컨테이너를 세이브에서 그 자리에서 변경합니다(실제 얼리 액세스 세이브로 확인, 게임이 읽는 방식과 같이 설치된 아무 게임의 압축 라이브러리가 필요함)
@@ -34985,9 +35050,6 @@ Days into the season
 
 Days left in the season
 = 계절 남은 일수
-
-Game screen (world session file): days passed and the days into and left in the season; a player's own file: health, hunger, sanity, temperature, wetness and the count of each stack carried. The plain Lua text is edited in place. Checked on public saves
-= 게임 화면(월드 세션 파일): 지난 일수와 계절의 경과 일수 및 남은 일수; 플레이어 자신의 파일: 체력, 허기, 정신력, 체온, 젖은 정도와 지닌 각 스택의 개수. Lua 텍스트를 그 자리에서 편집합니다. 공개 세이브로 확인했습니다
 
 The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
 = Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 안의 가장 최신 번호 파일(동굴 샤드는 Caves). 월드의 지난 일수와 계절의 경과 일수 및 남은 일수. 플레이어 자신의 파일(체력, 인벤토리)은 별도 화면에서 열리며, 세이브 옆의 .meta 파일은 게임이 다시 저장할 때까지 서버 목록용으로 이전 날짜를 유지합니다. 먼저 서버(또는 게임)를 멈추세요.
@@ -41074,9 +41136,6 @@ Unique jumps found
 
 Unique jumps in the world
 = 월드의 유니크 점프
-
-The newest numbered file in a player's folder inside Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves when the player is in the caves). Health, hunger, sanity, temperature and wetness, and the count of every stack in the pockets and in a worn backpack. The text is changed in place and the file's length field is written again. Stop the server (or the game) first.
-= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 안의 플레이어 폴더에서 가장 최신 번호 파일(동굴에 있으면 Caves). 체력, 허기, 정신력, 체온, 젖은 정도와 주머니 및 착용한 배낭의 각 스택 개수. 텍스트는 그 자리에서 바뀌고 파일의 길이 필드가 다시 기록됩니다. 먼저 서버(또는 게임)를 멈추세요.
 
 This Terraria player was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the character in the current game and let the game save it once; it then opens on the game screen.
 = 이 Terraria 플레이어는 1.4 이전 버전으로 저장되어(파일 버전 {0}) 16진수로 표시됩니다. 현재 게임에서 캐릭터를 불러와 게임이 한 번 저장하게 하면 게임 화면에서 열립니다.

@@ -27,6 +27,7 @@ mod darkest;
 mod dead_cells;
 mod dead_rising;
 mod dashboards;
+pub(crate) mod dont_starve;
 pub mod stardew;
 mod deus_ex;
 mod dragon_age;

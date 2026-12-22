@@ -889,6 +889,77 @@ Up to 9,999 in one slot.
 {0}: {1} of {2} points used
 = {0}: użyto {1} z {2} punktów
 
+# src/game_ui/dont_starve.rs
+
+Uses left: {0}
+= Pozostałe użycia: {0}
+
+Armor left: {0}
+= Pozostały pancerz: {0}
+
+Seconds of use left: {0}
+= Pozostałe sekundy używania: {0}
+
+Autumn
+= Jesień
+
+Winter
+= Zima
+
+Spring
+= Wiosna
+
+Summer
+= Lato
+
+Click a slot to add, swap or remove an item.
+= Kliknij miejsce, aby dodać, zamienić lub usunąć przedmiot.
+
+Every material here is at its maximum.
+= Wszystkie materiały mają już maksymalną ilość.
+
+Fills health, hunger and sanity.
+= Uzupełnia zdrowie, głód i poczytalność.
+
+Freshen
+= Odśwież
+
+Freshen all food
+= Odśwież całe jedzenie
+
+Goes off in {0} days
+= Zepsuje się za {0} dni
+
+Learns every recipe the science and magic stations can teach. Character recipes and those from blueprints or ruins are left out.
+= Uczy wszystkich receptur ze stacji naukowych i magicznych. Receptury postaci oraz te z planów i ruin są pomijane.
+
+Makes the food you carry as fresh as when it was made.
+= Niesione jedzenie znów będzie świeże jak tuż po zrobieniu.
+
+Makes the tools, weapons, armor and clothes you carry or wear as good as new.
+= Niesione i noszone narzędzia, broń, pancerze i ubrania znów będą jak nowe.
+
+Only some items fit in here, so new ones can't be added.
+= Mieszczą się tu tylko niektóre przedmioty, więc nie można dodać nowych.
+
+Repair
+= Napraw
+
+Up to {0} in one slot.
+= Do {0} w jednym miejscu.
+
+The newest numbered file in a player's folder inside Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves when the player is in the caves). Health, hunger, sanity, the inventory and backpack, and the recipes learned. Stop the server or the game first.
+= Najnowszy numerowany plik w folderze gracza w Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves, gdy gracz jest w jaskiniach). Zdrowie, głód, poczytalność, ekwipunek i plecak oraz poznane receptury. Najpierw zatrzymaj serwer lub grę.
+
+survival_1 (2, 3) from Documents\\Klei\\DoNotStarve\\save. Health, hunger, sanity, the inventory, backpack and chests, the recipes learned, the season and the day count. Close the game first.
+= survival_1 (2, 3) z Documents\Klei\DoNotStarve\save. Zdrowie, głód, poczytalność, ekwipunek, plecak i skrzynie, poznane receptury, pora roku i liczba dni. Najpierw zamknij grę.
+
+Health, hunger, sanity and temperature, the inventory, worn backpack and every chest (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials), the recipes learned, the season and the day count
+= Zdrowie, głód, poczytalność i temperatura, ekwipunek, noszony plecak i wszystkie skrzynie (dodawanie, zamiana i usuwanie przedmiotów, naprawa sprzętu, odświeżanie jedzenia, pełne stosy materiałów), poznane receptury, pora roku i liczba dni
+
+A player's own file: health, hunger, sanity, temperature and wetness, the inventory and worn backpack (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials) and the recipes learned. The world file: days passed and the days into and left in the season
+= Plik gracza: zdrowie, głód, poczytalność, temperatura i wilgotność, ekwipunek i noszony plecak (dodawanie, zamiana i usuwanie przedmiotów, naprawa sprzętu, odświeżanie jedzenia, pełne stosy materiałów) oraz poznane receptury. Plik świata: liczba dni oraz minione i pozostałe dni pory roku
+
 # src/game_ui/raft.rs
 
 Learn every recipe
@@ -25675,9 +25746,6 @@ Watcher
 save_N.dat from the game's save folder under AppData\\LocalLow (the save's own copy of each room is left alone). Level, experience, level points, health, energy and the attributes of Aletheia and Thirty-Four. Close the game first.
 = save_N.dat z folderu zapisów gry w AppData\LocalLow (własna kopia każdego pokoju w zapisie pozostaje bez zmian). Poziom, doświadczenie, punkty poziomu, zdrowie, energia i atrybuty Aletheii i Thirty-Four. Najpierw zamknij grę.
 
-survival_1 (2, 3) from Documents\\Klei\\DoNotStarve\\save (base64 and zlib are removed and put back; the Lua text inside is edited by name). Health, hunger, sanity, temperature and the day count. Close the game first.
-= survival_1 (2, 3) z Documents\Klei\DoNotStarve\save (base64 i zlib są usuwane i przywracane; tekst Lua w środku jest edytowany według nazw). Zdrowie, głód, poczytalność, temperatura i liczba dni. Najpierw zamknij grę.
-
 Phase of the day
 = Pora dnia
 
@@ -30081,9 +30149,6 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 
 Game screen: health, food, water, sleep, the five skills and the day count. Checked on a public save
 = Ekran gry: zdrowie, jedzenie, woda, sen, pięć umiejętności i liczba dni. Sprawdzono na publicznym zapisie
-
-Game screen: health, hunger, sanity, temperature, time alive and the day count. The base64 and zlib wrapper is removed and put back, and the Lua text inside is edited by name (the whole world opens for Tree editing; profile opens as JSON). Checked on a public save
-= Ekran gry: zdrowie, głód, poczytalność, temperatura, czas przeżycia i liczba dni. Opakowanie base64 i zlib jest usuwane i przywracane, a tekst Lua w środku jest edytowany według nazw (cały świat otwiera się do edycji w Drzewie; profil otwiera się jako JSON). Sprawdzono na publicznym zapisie
 
 Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (checked on a real early-access save; needs the compression library of any installed game, the same way the game reads it)
 = Ekran gry: zdrowie, tlen, jedzenie i woda z ich maksimami, ekwipunek gracza oraz każda szafka, pojazd i pojemnik magazynowy, zmieniane w miejscu w zapisie (sprawdzono na prawdziwym zapisie z wczesnego dostępu; wymaga biblioteki kompresji dowolnej zainstalowanej gry, tak samo, jak odczytuje ją gra)
@@ -34985,9 +35050,6 @@ Days into the season
 
 Days left in the season
 = Dni do końca pory roku
-
-Game screen (world session file): days passed and the days into and left in the season; a player's own file: health, hunger, sanity, temperature, wetness and the count of each stack carried. The plain Lua text is edited in place. Checked on public saves
-= Ekran gry (plik sesji świata): minione dni oraz dni za tobą i do końca pory roku; własny plik gracza: zdrowie, głód, poczytalność, temperatura, przemoczenie i liczba każdego noszonego stosu. Tekst Lua jest edytowany w miejscu. Sprawdzono na publicznych zapisach
 
 The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
 = Najnowszy numerowany plik w Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves dla sharda jaskiń). Minione dni świata oraz dni za tobą i do końca pory roku. Własny plik gracza (zdrowie, ekwipunek) otwiera się na osobnym ekranie, a plik .meta obok zapisu zachowuje stary dzień na liście serwerów, dopóki gra znów nie zapisze. Najpierw zatrzymaj serwer (lub grę).
@@ -41074,9 +41136,6 @@ Unique jumps found
 
 Unique jumps in the world
 = Skoki na świecie
-
-The newest numbered file in a player's folder inside Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves when the player is in the caves). Health, hunger, sanity, temperature and wetness, and the count of every stack in the pockets and in a worn backpack. The text is changed in place and the file's length field is written again. Stop the server (or the game) first.
-= Najnowszy numerowany plik w folderze gracza w Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves, gdy gracz jest w jaskiniach). Zdrowie, głód, poczytalność, temperatura i przemoczenie oraz liczba każdego stosu w kieszeniach i w noszonym plecaku. Tekst jest zmieniany na miejscu, a pole długości pliku zapisywane ponownie. Najpierw zatrzymaj serwer (lub grę).
 
 This Terraria player was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the character in the current game and let the game save it once; it then opens on the game screen.
 = Ten gracz Terrarii został zapisany przez wersję starszą niż 1.4 (wersja pliku {0}), dlatego jest pokazany jako hex. Wczytaj postać w obecnej wersji gry i pozwól grze raz ją zapisać; potem otworzy się na ekranie gry.

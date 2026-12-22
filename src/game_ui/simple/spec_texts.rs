@@ -428,7 +428,7 @@ pub fn all() -> Vec<&'static str> {
         tr("Save slot 2"),
         tr("Save slot 3"),
         tr("New Game Plus count"),
-        tr("survival_1 (2, 3) from Documents\\Klei\\DoNotStarve\\save (base64 and zlib are removed and put back; the Lua text inside is edited by name). Health, hunger, sanity, temperature and the day count. Close the game first."),
+        tr("survival_1 (2, 3) from Documents\\Klei\\DoNotStarve\\save. Health, hunger, sanity, the inventory, backpack and chests, the recipes learned, the season and the day count. Close the game first."),
         tr("Phase of the day"),
         tr("marguerite.txt from a save's folder in AppData\\LocalLow\\<company>\\Mon Bazou (.NET BinaryFormatter, read and written in place). Cash, the player's meters and the game mode. Close the game first."),
         tr("Anxiety"),
