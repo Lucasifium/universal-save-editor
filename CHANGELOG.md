@@ -3,7 +3,7 @@
 ## Unreleased
 
 - Painkiller, Weird West, Lionheart, Dark Sector and Forgive Me Father: new screens.
-- Might and Magic VI and VIII, Little Big Adventure 2, Caesar III, The Sinking City, Terminator: Resistance, Gun and Tony Hawk's American Wasteland: new screens.
+- Might and Magic VI and VIII, Little Big Adventure 2, The Sinking City, Terminator: Resistance, Gun and Tony Hawk's American Wasteland: new screens.
 - AMID EVIL, Sacred 2: Fallen Angel and Space Siege: new screens.
 - Serious Sam: The First Encounter and The Second Encounter, Crysis and Crysis Warhead: new screens for health, energy, armor, weapons and ammo.
 - Unreal Gold, Unreal II, Rune Classic, Postal 2, Clive Barker's Undying and Star Wars: Republic Commando: new screens for health, ammo and what you carry.
@@ -48,7 +48,6 @@
 - Darksiders II: new screen for gilt, boatman coins, potions and skill points spent on each skill.
 - Darksiders and Darksiders Warmastered Edition: new screen for souls, health, wrath, weapon levels and Wrath powers.
 - System Shock (1994): new screen for health, energy, difficulty, ammo, patches and explosives.
-- The Banner Saga and The Banner Saga 2: new screens for each caravan's renown, supplies and people, and each hero's rank and stats.
 - Tomb Raider I-III and IV-VI Remastered: new screens for medipacks, flares, guns and ammo of every save in the file.
 - Arx Fatalis: new screen for attributes, skills, runes, gold and what you carry, for the original game and Arx Libertatis.
 - Phoenix Point: new screen for resources, faction standing and soldiers.
