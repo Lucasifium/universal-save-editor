@@ -47302,3 +47302,21 @@ Stores
 
 Reputation level
 = İtibar seviyesi
+
+savegame_<slot>.dat from Documents\\My Games\\SteamWorld Heist. Water, room in the inventory and each crew member's experience. New abilities arrive after the next mission. Close the game first.
+= savegame_<slot>.dat, Documents\\My Games\\SteamWorld Heist. Su, envanterdeki yer ve her mürettebat üyesinin deneyimi. Yeni yetenekler bir sonraki görevden sonra gelir. Önce oyunu kapatın.
+
+Game screen: water, inventory size and each crew member's experience
+= Oyun ekranı: su, envanter boyutu ve her mürettebat üyesinin deneyimi
+
+Inventory size
+= Envanter boyutu
+
+Items held
+= Eldeki eşyalar
+
+Hats
+= Şapkalar
+
+Turns taken
+= Oynanan turlar

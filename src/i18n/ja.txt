@@ -47446,3 +47446,21 @@ Stores
 
 Reputation level
 = 評判レベル
+
+savegame_<slot>.dat from Documents\\My Games\\SteamWorld Heist. Water, room in the inventory and each crew member's experience. New abilities arrive after the next mission. Close the game first.
+= Documents\\My Games\\SteamWorld Heist の savegame_<slot>.dat。水、インベントリの広さ、各クルーの経験値。新しいアビリティは次のミッションの後に覚えます。先にゲームを終了してください。
+
+Game screen: water, inventory size and each crew member's experience
+= ゲーム画面: 水、インベントリの広さ、各クルーの経験値
+
+Inventory size
+= インベントリの広さ
+
+Items held
+= 所持アイテム数
+
+Hats
+= 帽子
+
+Turns taken
+= 経過ターン数

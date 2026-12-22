@@ -47297,3 +47297,21 @@ Stores
 
 Reputation level
 = 聲望等級
+
+savegame_<slot>.dat from Documents\\My Games\\SteamWorld Heist. Water, room in the inventory and each crew member's experience. New abilities arrive after the next mission. Close the game first.
+= savegame_<slot>.dat，位於 Documents\\My Games\\SteamWorld Heist。水、物品欄空間和每名船員的經驗。新能力會在下一次任務後獲得。請先關閉遊戲。
+
+Game screen: water, inventory size and each crew member's experience
+= 遊戲介面：水、物品欄大小和每名船員的經驗
+
+Inventory size
+= 物品欄大小
+
+Items held
+= 持有物品
+
+Hats
+= 帽子
+
+Turns taken
+= 已用回合

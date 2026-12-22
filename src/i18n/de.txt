@@ -47458,3 +47458,21 @@ Stores
 
 Reputation level
 = Rufstufe
+
+savegame_<slot>.dat from Documents\\My Games\\SteamWorld Heist. Water, room in the inventory and each crew member's experience. New abilities arrive after the next mission. Close the game first.
+= savegame_<slot>.dat aus Documents\\My Games\\SteamWorld Heist. Wasser, Platz im Inventar und die Erfahrung jedes Crewmitglieds. Neue Fähigkeiten kommen nach der nächsten Mission. Schließe zuerst das Spiel.
+
+Game screen: water, inventory size and each crew member's experience
+= Spielansicht: Wasser, Inventargröße und die Erfahrung jedes Crewmitglieds
+
+Inventory size
+= Inventargröße
+
+Items held
+= Gegenstände im Inventar
+
+Hats
+= Hüte
+
+Turns taken
+= Gespielte Züge

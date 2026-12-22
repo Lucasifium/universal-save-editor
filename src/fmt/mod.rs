@@ -25,6 +25,7 @@ pub mod totalwar;
 pub mod totalwar1;
 pub mod xgames;
 pub mod ufoet;
+pub mod swheist;
 pub mod bussim16;
 pub mod disciples_liberation;
 pub mod mgsv;
@@ -1350,6 +1351,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         (totalwar1::looks, totalwar1::parse),
         (xgames::looks, xgames::parse),
         (ufoet::looks, ufoet::parse),
+        (swheist::looks, swheist::parse),
         (bussim16::looks, bussim16::parse),
         (disciples_liberation::looks, disciples_liberation::parse),
         (stream_parts::looks, stream_parts::parse),

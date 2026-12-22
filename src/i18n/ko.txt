@@ -47461,3 +47461,21 @@ Stores
 
 Reputation level
 = 평판 레벨
+
+savegame_<slot>.dat from Documents\\My Games\\SteamWorld Heist. Water, room in the inventory and each crew member's experience. New abilities arrive after the next mission. Close the game first.
+= Documents\\My Games\\SteamWorld Heist의 savegame_<slot>.dat. 물, 인벤토리 크기, 각 승무원의 경험치입니다. 새 능력은 다음 임무가 끝난 뒤에 생깁니다. 먼저 게임을 종료하세요.
+
+Game screen: water, inventory size and each crew member's experience
+= 게임 화면: 물, 인벤토리 크기, 각 승무원의 경험치
+
+Inventory size
+= 인벤토리 크기
+
+Items held
+= 보유 아이템
+
+Hats
+= 모자
+
+Turns taken
+= 진행한 턴

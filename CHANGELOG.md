@@ -37,6 +37,7 @@
 - Voidtrain: new screen for research points, ammo and the backpack.
 - Content Warning: new screen for money, the day and the quota.
 - The Ascent: new screen for credits, skill points, components and skills.
+- SteamWorld Heist: new screen for water, inventory size and experience.
 - Bus Simulator 16: new screen for money.
 - UFO: Extraterrestrials: new screen for money, staff, soldiers' attributes and stores.
 - Disciples: Liberation: new screen for levels, experience, skill points and gold.

@@ -47304,3 +47304,21 @@ Stores
 
 Reputation level
 = Nível de reputação
+
+savegame_<slot>.dat from Documents\\My Games\\SteamWorld Heist. Water, room in the inventory and each crew member's experience. New abilities arrive after the next mission. Close the game first.
+= savegame_<slot>.dat de Documents\\My Games\\SteamWorld Heist. A água, o espaço no inventário e a experiência de cada tripulante. As novas habilidades chegam depois da próxima missão. Feche o jogo antes.
+
+Game screen: water, inventory size and each crew member's experience
+= Tela do jogo: água, tamanho do inventário e a experiência de cada tripulante
+
+Inventory size
+= Tamanho do inventário
+
+Items held
+= Itens guardados
+
+Hats
+= Chapéus
+
+Turns taken
+= Turnos jogados

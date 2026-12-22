@@ -299,6 +299,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("SpongeBob SquarePants: The Cosmic Shake", "action"),
     ("Startup Company", "simulation"),
     ("Startup Panic", "simulation"),
+    ("SteamWorld Heist", "strategy"),
     ("Steven Universe: Unleash the Light", "rpg"),
     ("Subsistence", "survival"),
     ("Supraland Six Inches Under", "action"),
