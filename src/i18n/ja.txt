@@ -47053,3 +47053,279 @@ A decrypted Switch system_data.bin. Fighters, gold, tickets, hammers, snacks, SP
 
 Game screen: fighters, gold, tickets, hammers, snacks, SP and spirit board items
 = ゲーム画面: ファイター、ゴールド、チケット、ハンマー、おかし、SP、スピリッツボードのアイテム
+
+A GameCube memory card save (.gci). An amount of 65535 never runs out.
+= ゲームキューブのメモリーカードのセーブ (.gci)。数を65535にするとなくなりません。
+
+A GameCube memory card save (.gci). An item set to 0 leaves the bag, and any other item can be added.
+= ゲームキューブのメモリーカードのセーブ (.gci)。0にしたアイテムは袋から消え、ほかのアイテムはどれでも追加できます。
+
+Abirik Chams given
+= あげたアビリク・チャム
+
+Aika
+= アイカ
+
+Amy
+= エミー
+
+An emulator's save file.
+= エミュレーターのセーブファイルです。
+
+An emulator's save file. Every slot in use has its own column.
+= エミュレーターのセーブファイルです。使用中のスロットごとに列があります。
+
+An emulator's save file. Every slot in use has its own panel, and its own column in the lists.
+= エミュレーターのセーブファイルです。使用中のスロットごとにパネルがあり、一覧には列があります。
+
+Bear Coins
+= ベアーコイン
+
+Billy: health
+= ビリー：体力
+
+Billy: outfit
+= ビリー：衣装
+
+Bonus Coins
+= ボーナスコイン
+
+Bonus rooms
+= ボーナスステージ
+
+Cannon 1
+= 主砲1
+
+Cannon 2
+= 主砲2
+
+Cannon 3
+= 主砲3
+
+Cannon 4
+= 主砲4
+
+Cannon 5
+= 主砲5
+
+Chams given
+= あげたチャム
+
+Chao
+= チャオ
+
+Chao garden rings
+= チャオガーデンのリング
+
+Chaos Angel
+= カオスエンジェル
+
+Chaos Emeralds
+= カオスエメラルド
+
+Checkpoint course
+= チェックポイントのコース
+
+Cleared levels
+= クリアしたステージ
+
+Cupil's form
+= キュピルの形
+
+Current course
+= 現在のコース
+
+Cyber Track
+= サイバートラック
+
+DK Coins
+= DKコイン
+
+Drachma
+= ドラクマ
+
+Enrique
+= エンリケ
+
+Fina
+= ファイナ
+
+Final boss defeated
+= ラスボス撃破
+
+Final boss seen
+= ラスボスに遭遇
+
+Flagman D.D high score
+= Flagman D.D ハイスコア
+
+Game screen: DK Coins, Bear Coins and Bonus Coins for every slot
+= ゲーム画面：各スロットのDKコイン、ベアーコイン、ボーナスコイン
+
+Game screen: Kremkoins, bonus rooms and Hero's Coins for every slot, with the completion rate counted again
+= ゲーム画面：各スロットのクレムコイン、ボーナスステージ、DKコイン。達成率は数え直します
+
+Game screen: cleared acts and medals, Chao, special keys, unlocks and versus records
+= ゲーム画面：クリアしたアクトとメダル、チャオ、スペシャルキー、解放、対戦記録
+
+Game screen: coins, power-ups, all 100 treasures and the musical coins
+= ゲーム画面：コイン、パワーアップ、100個のお宝、おんぷコイン
+
+Game screen: each character's zone, the Chaos Emeralds, versus records and Chao garden rings
+= ゲーム画面：各キャラクターのゾーン、カオスエメラルド、対戦記録、チャオガーデンのリング
+
+Game screen: every door, switch and cleared level of all three slots
+= ゲーム画面：3つのスロットのドア、スイッチ、クリアしたレベル
+
+Game screen: finished levels, bonus rooms and the place on the map for every slot and player, with the completion rate counted again
+= ゲーム画面：各スロットと各プレイヤーのクリアしたステージ、ボーナスステージ、マップ上の場所。達成率は数え直します
+
+Game screen: gold, all six characters with their stats, spells, super moves and equipment, the ship, the crew, discoveries, and every item, weapon and ship part you carry
+= ゲーム画面：ゴールド、6人の能力値・魔法・必殺技・装備、船、乗組員、発見物、持っているアイテム・武器・船のパーツ
+
+Game screen: health, outfits, items and ammo of both characters, difficulty, unlocked extras, maps and files
+= ゲーム画面：2人の体力、衣装、アイテム、弾薬、難易度、解放した特典、地図、ファイル
+
+Game screen: health, rupees, items and their levels, key items, instruments, dungeon items and photos of every save slot, in the original and DX
+= ゲーム画面：各スロットのハート、ルピー、アイテムとそのレベル、だいじなもの、楽器、ダンジョンアイテム、写真。初代とDXに対応
+
+Game screen: lives, hearts, hats, courses and treasures of all three slots
+= ゲーム画面：3つのスロットの残機、ハート、帽子、コース、お宝
+
+Game screen: money, medals, minigame scores, difficulty, and the jewel pieces, CDs and Keyzers of both slots
+= ゲーム画面：お金、メダル、ミニゲームのスコア、難易度、2つのスロットの宝石のかけら、CD、カギバード
+
+Game screen: stage coins, opened and cleared levels, treasures and picture panels
+= ゲーム画面：ステージのコイン、開いたステージとクリアしたステージ、お宝、絵のパネル
+
+Game screen: unlocked characters and modes, each character's Chaos Emeralds, versus records and Chao garden rings
+= ゲーム画面：解放したキャラクターとモード、各キャラクターのカオスエメラルド、対戦記録、チャオガーデンのリング
+
+Gilder
+= ギルダー
+
+Hero's Coins
+= DKコイン
+
+Knuckles
+= ナックルズ
+
+Kremkoins
+= クレムコイン
+
+Musical coins
+= おんぷコイン
+
+Newest power-up
+= 最新のパワーアップ
+
+Ocean Base
+= オーシャンベース
+
+Photos
+= 写真
+
+Picture panels
+= 絵のパネル
+
+Power-up
+= パワーアップ
+
+Rebecca: health
+= レベッカ：体力
+
+Rebecca: outfit
+= レベッカ：衣装
+
+Recruited
+= 仲間
+
+Rewards
+= 報酬
+
+Route 99
+= ルート99
+
+Ship accessories
+= 船のアクセサリー
+
+Ship items
+= 船のアイテム
+
+Ship weapons
+= 船の武器
+
+Slot 1: Player 2
+= スロット1：プレイヤー2
+
+Slot 2: Player 2
+= スロット2：プレイヤー2
+
+Slot 3: Player 2
+= スロット3：プレイヤー2
+
+Sonic
+= ソニック
+
+Special keys
+= スペシャルキー
+
+Stage coins
+= ステージのコイン
+
+Sunset Hill
+= サンセットヒル
+
+Super Hard Mode
+= スーパーハードモード
+
+Super moves
+= 必殺技
+
+Tails
+= テイルス
+
+The Wario Hop
+= ワリオホッパー
+
+The emulator's save folder: Mesen keeps <ROM name>.sav in Saves\\, FCEUX in sav\\, RetroArch in saves\\
+= エミュレーターのセーブフォルダー：Mesenは<ROM名>.savをSaves\\に、FCEUXはsav\\に、RetroArchはsaves\\に保存します
+
+Thefts
+= どろぼうの回数
+
+Time Attack enabled
+= タイムアタック解放
+
+Total draws
+= 引き分け数
+
+Total losses
+= 負け数
+
+Total wins
+= 勝ち数
+
+Toy Kingdom
+= トイキングダム
+
+Twinkle Snow
+= トゥインクルスノー
+
+Unlocked levels
+= 開いたステージ
+
+VS records
+= 対戦記録
+
+Value of fish caught
+= 釣った魚の価値
+
+Vyse
+= ヴァイス
+
+Wario's Homerun Derby
+= ワリオのホームラン競争
+
+Wario's Roulette
+= ワリオのルーレット

@@ -47065,3 +47065,279 @@ A decrypted Switch system_data.bin. Fighters, gold, tickets, hammers, snacks, SP
 
 Game screen: fighters, gold, tickets, hammers, snacks, SP and spirit board items
 = Spielbildschirm: Kämpfer, Gold, Tickets, Hämmer, Snacks, SP und Gegenstände der Geistertafel
+
+A GameCube memory card save (.gci). An amount of 65535 never runs out.
+= Ein GameCube-Speicherkartenstand (.gci). Eine Menge von 65535 geht nie aus.
+
+A GameCube memory card save (.gci). An item set to 0 leaves the bag, and any other item can be added.
+= Ein GameCube-Speicherkartenstand (.gci). Ein Gegenstand mit 0 verschwindet aus dem Beutel, und jeder andere lässt sich hinzufügen.
+
+Abirik Chams given
+= Abirik-Chams gegeben
+
+Aika
+= Aika
+
+Amy
+= Amy
+
+An emulator's save file.
+= Ein Emulator-Speicherstand.
+
+An emulator's save file. Every slot in use has its own column.
+= Ein Emulator-Speicherstand. Jeder benutzte Platz hat eine eigene Spalte.
+
+An emulator's save file. Every slot in use has its own panel, and its own column in the lists.
+= Ein Emulator-Speicherstand. Jeder benutzte Platz hat ein eigenes Feld und eine eigene Spalte in den Listen.
+
+Bear Coins
+= Bärenmünzen
+
+Billy: health
+= Billy: Gesundheit
+
+Billy: outfit
+= Billy: Kleidung
+
+Bonus Coins
+= Bonusmünzen
+
+Bonus rooms
+= Bonusräume
+
+Cannon 1
+= Kanone 1
+
+Cannon 2
+= Kanone 2
+
+Cannon 3
+= Kanone 3
+
+Cannon 4
+= Kanone 4
+
+Cannon 5
+= Kanone 5
+
+Chams given
+= Gegebene Chams
+
+Chao
+= Chao
+
+Chao garden rings
+= Ringe für den Chao-Garten
+
+Chaos Angel
+= Chaos Angel
+
+Chaos Emeralds
+= Chaos Emeralds
+
+Checkpoint course
+= Kurs des Kontrollpunkts
+
+Cleared levels
+= Geschaffte Level
+
+Cupil's form
+= Cupils Form
+
+Current course
+= Aktueller Kurs
+
+Cyber Track
+= Cyber Track
+
+DK Coins
+= DK-Münzen
+
+Drachma
+= Drachma
+
+Enrique
+= Enrique
+
+Fina
+= Fina
+
+Final boss defeated
+= Endgegner besiegt
+
+Final boss seen
+= Endgegner getroffen
+
+Flagman D.D high score
+= Flagman-D.D-Highscore
+
+Game screen: DK Coins, Bear Coins and Bonus Coins for every slot
+= Spielbildschirm: DK-, Bären- und Bonusmünzen für jeden Platz
+
+Game screen: Kremkoins, bonus rooms and Hero's Coins for every slot, with the completion rate counted again
+= Spielbildschirm: Kremkoins, Bonusräume und Heldenmünzen für jeden Platz, der Fortschritt wird neu gezählt
+
+Game screen: cleared acts and medals, Chao, special keys, unlocks and versus records
+= Spielbildschirm: geschaffte Akte und Medaillen, Chao, Spezialschlüssel, Freischaltungen und Versus-Rekorde
+
+Game screen: coins, power-ups, all 100 treasures and the musical coins
+= Spielbildschirm: Münzen, Power-ups, alle 100 Schätze und die Musikmünzen
+
+Game screen: each character's zone, the Chaos Emeralds, versus records and Chao garden rings
+= Spielbildschirm: die Zone jeder Figur, die Chaos Emeralds, Versus-Rekorde und Ringe für den Chao-Garten
+
+Game screen: every door, switch and cleared level of all three slots
+= Spielbildschirm: jede Tür, jeder Schalter und jedes geschaffte Level aller drei Plätze
+
+Game screen: finished levels, bonus rooms and the place on the map for every slot and player, with the completion rate counted again
+= Spielbildschirm: geschaffte Level, Bonusräume und der Ort auf der Karte für jeden Platz und Spieler, der Fortschritt wird neu gezählt
+
+Game screen: gold, all six characters with their stats, spells, super moves and equipment, the ship, the crew, discoveries, and every item, weapon and ship part you carry
+= Spielbildschirm: Gold, alle sechs Figuren mit Werten, Zaubern, Spezialattacken und Ausrüstung, das Schiff, die Crew, Entdeckungen und jeder Gegenstand, jede Waffe und jedes Schiffsteil im Besitz
+
+Game screen: health, outfits, items and ammo of both characters, difficulty, unlocked extras, maps and files
+= Spielbildschirm: Gesundheit, Kleidung, Gegenstände und Munition beider Figuren, Schwierigkeit, freigeschaltete Extras, Karten und Akten
+
+Game screen: health, rupees, items and their levels, key items, instruments, dungeon items and photos of every save slot, in the original and DX
+= Spielbildschirm: Energie, Rubine, Gegenstände und ihre Stufen, wichtige Gegenstände, Instrumente, Dungeon-Gegenstände und Fotos jedes Platzes, im Original und in DX
+
+Game screen: lives, hearts, hats, courses and treasures of all three slots
+= Spielbildschirm: Leben, Herzen, Hüte, Kurse und Schätze aller drei Plätze
+
+Game screen: money, medals, minigame scores, difficulty, and the jewel pieces, CDs and Keyzers of both slots
+= Spielbildschirm: Geld, Medaillen, Minispielrekorde, Schwierigkeit sowie Juwelenteile, CDs und Keyzer beider Plätze
+
+Game screen: stage coins, opened and cleared levels, treasures and picture panels
+= Spielbildschirm: Levelmünzen, offene und geschaffte Level, Schätze und Bildteile
+
+Game screen: unlocked characters and modes, each character's Chaos Emeralds, versus records and Chao garden rings
+= Spielbildschirm: freigeschaltete Figuren und Modi, die Chaos Emeralds jeder Figur, Versus-Rekorde und Ringe für den Chao-Garten
+
+Gilder
+= Gilder
+
+Hero's Coins
+= Heldenmünzen
+
+Knuckles
+= Knuckles
+
+Kremkoins
+= Kremkoins
+
+Musical coins
+= Musikmünzen
+
+Newest power-up
+= Neuestes Power-up
+
+Ocean Base
+= Ocean Base
+
+Photos
+= Fotos
+
+Picture panels
+= Bildteile
+
+Power-up
+= Power-up
+
+Rebecca: health
+= Rebecca: Gesundheit
+
+Rebecca: outfit
+= Rebecca: Kleidung
+
+Recruited
+= Angeheuert
+
+Rewards
+= Belohnungen
+
+Route 99
+= Route 99
+
+Ship accessories
+= Schiffszubehör
+
+Ship items
+= Schiffsgegenstände
+
+Ship weapons
+= Schiffswaffen
+
+Slot 1: Player 2
+= Platz 1: Spieler 2
+
+Slot 2: Player 2
+= Platz 2: Spieler 2
+
+Slot 3: Player 2
+= Platz 3: Spieler 2
+
+Sonic
+= Sonic
+
+Special keys
+= Spezialschlüssel
+
+Stage coins
+= Levelmünzen
+
+Sunset Hill
+= Sunset Hill
+
+Super Hard Mode
+= Super-Schwer-Modus
+
+Super moves
+= Spezialattacken
+
+Tails
+= Tails
+
+The Wario Hop
+= The Wario Hop
+
+The emulator's save folder: Mesen keeps <ROM name>.sav in Saves\\, FCEUX in sav\\, RetroArch in saves\\
+= Der Speicherordner des Emulators: Mesen legt <ROM-Name>.sav in Saves\\ ab, FCEUX in sav\\, RetroArch in saves\\
+
+Thefts
+= Diebstähle
+
+Time Attack enabled
+= Time Attack freigeschaltet
+
+Total draws
+= Unentschieden gesamt
+
+Total losses
+= Niederlagen gesamt
+
+Total wins
+= Siege gesamt
+
+Toy Kingdom
+= Toy Kingdom
+
+Twinkle Snow
+= Twinkle Snow
+
+Unlocked levels
+= Offene Level
+
+VS records
+= Versus-Rekorde
+
+Value of fish caught
+= Wert der gefangenen Fische
+
+Vyse
+= Vyse
+
+Wario's Homerun Derby
+= Wario's Homerun Derby
+
+Wario's Roulette
+= Wario's Roulette

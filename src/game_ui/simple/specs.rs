@@ -10,6 +10,7 @@ use super::n64_specs::*;
 use super::Spec;
 
 mod castlevania;
+mod classics;
 mod part_01;
 mod part_02;
 mod part_03;
@@ -19,6 +20,7 @@ mod part_06;
 mod part_07;
 mod part_08;
 use self::castlevania::*;
+use self::classics::*;
 use self::part_01::*;
 use self::part_02::*;
 use self::part_03::*;
@@ -165,6 +167,20 @@ pub static SPECS: &[Spec] = &[
     MDREAD,
     SMBW,
     MHGU,
+    LINKS_AWAKENING,
+    DKC,
+    DKC2,
+    DKC3,
+    WARIO1,
+    WARIO2,
+    WARIO3,
+    WARIO4,
+    SONIC1,
+    SONIC2,
+    SONIC3,
+    KIRBY,
+    SKIES,
+    RE0,
     COTM,
     HOD,
     AOS,

@@ -46902,3 +46902,279 @@ A decrypted Switch system_data.bin. Fighters, gold, tickets, hammers, snacks, SP
 
 Game screen: fighters, gold, tickets, hammers, snacks, SP and spirit board items
 = 遊戲畫面：鬥士、金幣、門票、鎚子、點心、SP 和命魂板道具
+
+A GameCube memory card save (.gci). An amount of 65535 never runs out.
+= GameCube 記憶卡存檔 (.gci)。數量為 65535 時永遠用不完。
+
+A GameCube memory card save (.gci). An item set to 0 leaves the bag, and any other item can be added.
+= GameCube 記憶卡存檔 (.gci)。設為 0 的物品會離開背包，其他任何物品都可以加入。
+
+Abirik Chams given
+= 已給予的阿比里克查姆
+
+Aika
+= 愛卡
+
+Amy
+= 艾米
+
+An emulator's save file.
+= 模擬器的存檔檔案。
+
+An emulator's save file. Every slot in use has its own column.
+= 模擬器的存檔檔案。每個使用中的欄位各占一欄。
+
+An emulator's save file. Every slot in use has its own panel, and its own column in the lists.
+= 模擬器的存檔檔案。每個使用中的欄位都有自己的面板，在清單中各占一欄。
+
+Bear Coins
+= 熊幣
+
+Billy: health
+= 比利：體力
+
+Billy: outfit
+= 比利：服裝
+
+Bonus Coins
+= 獎勵幣
+
+Bonus rooms
+= 獎勵房間
+
+Cannon 1
+= 火砲 1
+
+Cannon 2
+= 火砲 2
+
+Cannon 3
+= 火砲 3
+
+Cannon 4
+= 火砲 4
+
+Cannon 5
+= 火砲 5
+
+Chams given
+= 已給予的查姆
+
+Chao
+= 查奧
+
+Chao garden rings
+= 查奧花園的金環
+
+Chaos Angel
+= 混沌天使
+
+Chaos Emeralds
+= 混沌翡翠
+
+Checkpoint course
+= 檢查點關卡
+
+Cleared levels
+= 已通關關卡
+
+Cupil's form
+= 丘比爾的形態
+
+Current course
+= 目前關卡
+
+Cyber Track
+= 電子賽道
+
+DK Coins
+= DK 幣
+
+Drachma
+= 德拉克馬
+
+Enrique
+= 恩里克
+
+Fina
+= 法娜
+
+Final boss defeated
+= 已擊敗最終頭目
+
+Final boss seen
+= 已遇到最終頭目
+
+Flagman D.D high score
+= Flagman D.D 最高分
+
+Game screen: DK Coins, Bear Coins and Bonus Coins for every slot
+= 遊戲畫面：每個欄位的 DK 幣、熊幣和獎勵幣
+
+Game screen: Kremkoins, bonus rooms and Hero's Coins for every slot, with the completion rate counted again
+= 遊戲畫面：每個欄位的克雷姆幣、獎勵房間和英雄幣，並重新計算完成率
+
+Game screen: cleared acts and medals, Chao, special keys, unlocks and versus records
+= 遊戲畫面：已通關的關卡和獎牌、查奧、特殊鑰匙、解鎖內容和對戰紀錄
+
+Game screen: coins, power-ups, all 100 treasures and the musical coins
+= 遊戲畫面：硬幣、強化能力、全部 100 件寶物和音樂硬幣
+
+Game screen: each character's zone, the Chaos Emeralds, versus records and Chao garden rings
+= 遊戲畫面：每個角色的區域、混沌翡翠、對戰紀錄和查奧花園的金環
+
+Game screen: every door, switch and cleared level of all three slots
+= 遊戲畫面：三個欄位的每扇門、每個開關和已通關關卡
+
+Game screen: finished levels, bonus rooms and the place on the map for every slot and player, with the completion rate counted again
+= 遊戲畫面：每個欄位和玩家的已完成關卡、獎勵房間和地圖位置，並重新計算完成率
+
+Game screen: gold, all six characters with their stats, spells, super moves and equipment, the ship, the crew, discoveries, and every item, weapon and ship part you carry
+= 遊戲畫面：金幣，六名角色的能力值、魔法、必殺技和裝備，飛船、船員、發現物，以及攜帶的所有物品、武器和飛船零件
+
+Game screen: health, outfits, items and ammo of both characters, difficulty, unlocked extras, maps and files
+= 遊戲畫面：兩名角色的體力、服裝、物品和彈藥，難度，解鎖的特典、地圖和文件
+
+Game screen: health, rupees, items and their levels, key items, instruments, dungeon items and photos of every save slot, in the original and DX
+= 遊戲畫面：每個欄位的體力、盧比、物品及其等級、關鍵物品、樂器、迷宮物品和照片，支援原版和 DX
+
+Game screen: lives, hearts, hats, courses and treasures of all three slots
+= 遊戲畫面：三個欄位的生命、心、帽子、關卡和寶物
+
+Game screen: money, medals, minigame scores, difficulty, and the jewel pieces, CDs and Keyzers of both slots
+= 遊戲畫面：金錢、獎牌、小遊戲分數、難度，以及兩個欄位的寶石碎片、CD 和鑰匙鳥
+
+Game screen: stage coins, opened and cleared levels, treasures and picture panels
+= 遊戲畫面：關卡硬幣、已開啟和已通關的關卡、寶物和拼圖
+
+Game screen: unlocked characters and modes, each character's Chaos Emeralds, versus records and Chao garden rings
+= 遊戲畫面：解鎖的角色和模式、每個角色的混沌翡翠、對戰紀錄和查奧花園的金環
+
+Gilder
+= 吉爾德
+
+Hero's Coins
+= 英雄幣
+
+Knuckles
+= 納克魯斯
+
+Kremkoins
+= 克雷姆幣
+
+Musical coins
+= 音樂硬幣
+
+Newest power-up
+= 最新的強化能力
+
+Ocean Base
+= 海洋基地
+
+Photos
+= 照片
+
+Picture panels
+= 拼圖
+
+Power-up
+= 強化
+
+Rebecca: health
+= 蕾貝卡：體力
+
+Rebecca: outfit
+= 蕾貝卡：服裝
+
+Recruited
+= 已招募
+
+Rewards
+= 獎勵
+
+Route 99
+= 99 號公路
+
+Ship accessories
+= 飛船飾品
+
+Ship items
+= 飛船物品
+
+Ship weapons
+= 飛船武器
+
+Slot 1: Player 2
+= 欄位 1：玩家 2
+
+Slot 2: Player 2
+= 欄位 2：玩家 2
+
+Slot 3: Player 2
+= 欄位 3：玩家 2
+
+Sonic
+= 索尼克
+
+Special keys
+= 特殊鑰匙
+
+Stage coins
+= 關卡硬幣
+
+Sunset Hill
+= 日落山丘
+
+Super Hard Mode
+= 超級困難模式
+
+Super moves
+= 必殺技
+
+Tails
+= 塔爾斯
+
+The Wario Hop
+= 瓦利歐跳躍
+
+The emulator's save folder: Mesen keeps <ROM name>.sav in Saves\\, FCEUX in sav\\, RetroArch in saves\\
+= 模擬器的存檔資料夾：Mesen 將 <ROM 名稱>.sav 放在 Saves\\，FCEUX 放在 sav\\，RetroArch 放在 saves\\
+
+Thefts
+= 偷竊次數
+
+Time Attack enabled
+= 計時賽已解鎖
+
+Total draws
+= 總平手
+
+Total losses
+= 總敗場
+
+Total wins
+= 總勝場
+
+Toy Kingdom
+= 玩具王國
+
+Twinkle Snow
+= 閃爍雪原
+
+Unlocked levels
+= 已開啟關卡
+
+VS records
+= 對戰紀錄
+
+Value of fish caught
+= 捕獲魚的總價值
+
+Vyse
+= 瓦伊斯
+
+Wario's Homerun Derby
+= 瓦利歐全壘打大賽
+
+Wario's Roulette
+= 瓦利歐輪盤

@@ -1,0 +1,1947 @@
+# Console classics: game, group, row, offset and step between slots (hex), kind, lowest, highest, list.
+# Offsets and names after RyudoSynbios/game-tools-collection (MIT).
+=ll.items	0:Nothing	1:Sword	2:Bombs	3:Power Bracelet	4:Shield	5:Bow	6:Hookshot	7:Magic Rod	8:Pegasus Boots	9:Ocarina	10:Roc's Feather	11:Shovel	12:Magic Powder	13:Boomerang
+=ll.tunics	0:Green	1:Red	2:Blue
+=ll.songs	0:Ballad of the Wind Fish	1:Manbo's Mambo	2:Frog's Song of Soul
+=ll.tradableItems	0:Nothing	1:Yoshi Doll	2:Ribbon	3:Dog Food	4:Bananas	5:Stick	6:Honeycomb	7:Pineapple	8:Hibiscus	9:Goat's Letter	10:Broom	11:Fishing Hook	12:Necklace	13:Scale	14:Magnifying Lens
+=ll.goldenLeavesSlimeKey	0:Nothing	1:1x Golden Leaves	2:2x Golden Leaves	3:3x Golden Leaves	4:4x Golden Leaves	5:5x Golden Leaves	6:Slime Key
+=ll.instruments	0:Not found	3:Found
+=dkc.locations	22:Jungle Hijinxs	250:Kongo Jungle	251:Monkey Mines	252:Gorilla Glacier	253:Kremkroc Industries Inc.	254:Chimp Caverns	255:Vine Valley
+=dkc.progressions	1:Donkey Kong	129:Diddy Kong
+=dkc2.finished	3:1	12:1	4:1	21:1	11:1	9:2	7:1	37:1	20:1	8:1	36:1	33:2	40:1	1:1	41:1	5:1	10:1	45:1	99:2	17:1	14:1	46:1	15:1	44:1	2:1	96:2	25:1	16:1	24:1	19:1	23:1	13:2	108:1	35:1	98:1	143:1	109:1	110:1	185:2	47:1	97:5	153:1	150:1	128:1	22:1	154:1	107:5
+=wl4.difficulties	0:Normal	1:Hard	2:S-Hard
+=wl3.power	0:None	1:Ground Pound	2:Swim	3:Head Smash	4:Throw	5:Super Charge	6:Super Ground Pound	7:Super Jump	8:Super Swim	9:Super Throw
+=sa1.sonicProgressions	0:Zone 1-1	1:Zone 1-2	2:Zone 2-1	3:Zone 2-2	4:Zone 3-1	5:Zone 3-2	6:Zone 4-1	7:Zone 4-2	8:Zone 5-1	9:Zone 5-2	10:Zone 6-1	11:Zone 6-2	12:Final Zone	13:Final Zone Clear	14:Moon Zone	15:Moon Zone Clear
+=sa1.othersProgressions	0:Zone 1-1	1:Zone 1-2	2:Zone 2-1	3:Zone 2-2	4:Zone 3-1	5:Zone 3-2	6:Zone 4-1	7:Zone 4-2	8:Zone 5-1	9:Zone 5-2	10:Zone 6-1	11:Zone 6-2	12:Final Zone	13:Final Zone Clear
+=soa.weapons	65535:Nothing	0:Cutlass	1:Pirate Cutlass	2:Sky Cutlass	3:Admiral Cutlass	4:Assassin Blade	5:Thunder Cutlass	6:Iron-cutter	7:Nasr Cutlass	8:Sword of Daccat	9:Hunter's Sword	10:Stonecutter	11:Dream Cutlass	12:Windslicer	13:Vorlik Blade	14:Suiran Blade	15:Soul Sword	16:Boomerang	17:Skywing	18:Scout Wing	19:Ice Splitter	20:Leather Crescent	21:Throwing Blade	22:Hunting Arc	23:Valuarang	24:Yin Wing	25:Dancing Arc	26:Wing of Hope	27:Storm Wing	28:Moon Wing	29:Hydra Wing	30:Grendel Wing	31:Flutter Blade	32:Cupil	33:Cupil Lance	34:Cupil Star	35:Cupicone	36:Cupil Spear	37:Cupil Blade	38:Cupil Sword	39:Cupil Cutlass	40:Cupil Claymore	41:Cupil Cannon	42:Cupil Spike	43:Cupil Weight	44:Cupil Pan	45:Cupil Club	46:Cupil Hammer	47:Final Cupil	48:Artificial Arm	49:Hook Hand	50:Mace Hand	51:Mining Arm	52:Dragon Arm	53:Beak Hand	54:De Loco Drill	55:Excavation Arm	56:Ruin Arm	57:Silver Arm	58:Rapier	59:Stoneblade	60:Imperial Blade	61:Serpent Strike	62:Frostblade	63:Blade of Slumber	64:Gilder's Own	65:Nasr Pistol	66:Warrior's Pistol	67:Valuan Pistol	68:Marksman Gun	69:Daccat Custom	70:Gilder Special	71:Tuna Cutlass	72:Swirlmerang	73:Sky Fang
+=soa.armors	65535:Nothing	80:Vyse's Uniform	81:Aika's Shorts	82:Fina's Robe	83:Drachma's Shirt	84:Enrique's Coat	85:Gilder's Mail	86:Light Robe	87:Valuan Uniform	88:Sailor Uniform	89:Mystic Dress	90:Valuan Armor	91:Elastamor	92:Raincoat	93:Nasrean Mail	94:Ceramic Armor	95:Agile Robe	96:Miner's Overalls	97:Fiber Robe	98:Golden Armor	99:Ixa'takan Armor	100:Naval Uniform	101:Nasr Uniform	102:Caravan Armor	103:Holy Robe	104:Daccat's Tunic	105:Battleworn Armor	106:Miracle Robe	107:Scale Mail	108:Soranchu Robe	109:Long Robe	110:Captain's Cloak	111:Blessed Robe	112:Insulated Mail	113:Vengeance Armor	114:Swift Dress	115:Gaia Cape	116:Robe of Faith	117:Plated Armor	118:Robe of Truth	119:Berzerker Mail	120:Light Dress	121:Focus Robe	122:Nasr Combat Mail	123:De Loco Armor	124:Maiden's Armor	125:Heavy Armor	126:Ancient Robe	127:De Loco Mail	128:Daccat's Armor	129:Moss Armor	130:Moonlight Robe	131:Silver Armor	132:Victory Mail	133:Flame Mantle	134:Female Armor	135:Ghost Mail	136:Light Coat	137:Fiber Mail	138:Moon Robe
+=soa.accessories	65535:Nothing	160:Gemstone Ring	161:Prophet's Sand	162:Meditation Ring	163:Moondust Ring	164:Lover's Ring	165:Jade Swirl Ring	166:Cupil Ring	167:Warrior's Heart	168:Throkryn's Scale	169:Thryllak's Scale	170:Marocca's Shell	171:Burocca's Shell	172:Crylhound's Claw	173:Hunter's Hand	174:Thief's Aura	175:Quetya Feather	176:Vigoro's Chain	177:Sailor's Buckler	178:Warrior's Rune	179:Ancient Bracer	180:Counter Bracer	181:Defensive Aura	182:Ivy Band	183:Silvite Ring	184:Gem of Fluidity	185:Wind Gem Ring	186:Eye of Truth	187:Revered Voice	188:Everlasting Gem	189:Behemoth's Ring	190:Constitution Gem	191:Nomadic Veil	192:Radiant Fur	193:Sand Storm Ring	194:Skull Cap	195:Mage's Bane	196:Blue Rogue Patch	197:Assassin Ring	198:Stealth Ring	199:Dhabu Hide	200:Ominous Mask	201:Flash Ribbon	202:The Unseen Hand	203:Crescent Amulet	204:Skyseer Goggles	205:Nocturnal Sight	206:Critical Vision	207:Gem of Purity	208:Shard of Purity	209:Fortune Ring	210:Black Map	211:White Map	212:Captain's Hat	213:Mesh Tights	214:Black Eyepatch	215:Silver Veil	216:Imperial Crest	217:Gilder's Amulet	218:Valuan Medallion	219:Immunity Ring	220:Thermo Ring	221:Slayer Ring	222:Chance Ring
+=soa.moonStones	0:Green	1:Red	2:Purple	3:Blue	4:Yellow	5:Silver
+=soa.shipWeapons	65535:Nothing	400:Main Cannon	401:Standard Cannon	402:Heavy Cannon	403:G-Type Cannon	404:B-Type Cannon	405:Prototype Cannon	406:Advanced Cannon	407:Yamato Spirit	408:Ancient Cannon	409:X Cannon	410:3" Cannon	411:3" Blaster	412:5" Cannon	413:8" Cannon	414:12" Cannon	415:10" Cannon	416:10" Cannon Coil	417:12" Blaster	418:3'Cannon	419:5'Cannon	420:Light Torpedo	421:Guided Torpedo	422:Shock Torpedo	423:Hunter Torpedo	424:Valuan Torpedo	425:Heavy Torpedo	426:Serpent Torpedo	427:Flash Torpedo	428:Arcwhale Torpedo	429:Dragon Torpedo	430:Harpoon Cannon	431:MoonStone Cannon	432:Moon Cannon	433:Moon Gun	434:Moon Torpedo	435:Pyril Cannon	436:Wevl Cannon	437:Electril Torpedo	438:Crystil Cannon	439:Kazai Gun
+=soa.shipAccessories	65535:Nothing	440:Rogue Figure	441:Pryn Figure	442:Pyrynn Figure	443:Arcwhale Figure	444:Quetya Figure	445:Giant Figure	446:Bluheim Figure	447:Goddess Figure	448:Vyse Figure	449:Spherical Figure	450:Engine Cover	451:Turbo Kit	452:Bore-up Kit	453:Twin Propellers	454:Air Intake	455:Twin Turbo	456:Timing Valve	457:Triple Turbo	458:High Torque Kit	459:Double Shaft	460:Armored Deck	461:Steel Deck	462:Slanted Deck	463:Compound Deck	464:Heavy Armor Deck	465:Alloy Deck	466:Dragon Deck	467:Ancient Deck	468:Silver Deck	469:Sparkling Deck	470:Intercom	471:Enhanced Kitchen	472:Floor Heater	473:Air Purifier	474:Yafutoman Alcove	475:Soundproofing	476:Expensive Wheel	477:Chandelier	478:Wooden Doll	479:Indoor Plant
+=soa.cupilTypes	32:Cupil	33:Cupil Lance	34:Cupil Star	35:Cupicone	36:Cupil Spear	37:Cupil Blade	38:Cupil Sword	39:Cupil Cutlass	40:Cupil Claymore	41:Cupil Cannon	42:Cupil Spike	43:Cupil Weight	44:Cupil Pan	45:Cupil Club	46:Cupil Hammer	47:Final Cupil
+=re0.difficulties	0:Easy	1:Normal	2:Hard
+=re0.rebeccaOutfits	0:Normal	1:Leather	2:Cowgirl
+=re0.items	0:Nothing	2:Knife	4:Handgun (Rebecca)	3:Handgun (Billy)	19:Custom Handgun (Rebecca)	17:Custom Handgun (Billy)	10:Magnum	22:Magnum Revolver	5:Hunting Gun	6:Shotgun	11:Sub-Machinegun	7:Grenade Launcher (Grenades)	8:Grenade Launcher (Napalm Grenades)	9:Grenade Launcher (Acid Grenades)	23:Rocket Launcher	14:Molotov Cocktail	26:Handgun Parts	32:Handgun Ammo	34:Magnum Ammo	33:Shotgun Ammo	40:Machinegun Ammo	35:Grenades	36:Acid Grenades	37:Napalm Grenades	43:Green Herb	44:Blue Herb	45:Red Herb	46:Herbal Mix (Green + Green)	47:Herbal Mix (Green + Green + Green)	48:Herbal Mix (Green + Red)	49:Herbal Mix (Green + Blue)	50:Herbal Mix (Green + Green + Blue)	51:Herbal Mix (Green + Red + Blue)	53:First-Aid Spray	123:Mixing Set	134:Red Chemical	135:Blue Chemical	136:Green Chemical	137:Stripping Agent	139:Sulfuric Acid	140:Battery Fluid	105:Lighter (Empty)	106:Lighter (Filled)	55:Ink Ribbon	38:Empty Bottle	39:Gas Tank	103:Train Key (Dining Car Key)	113:Dining Car Key	65:Train Key (Conductor's Key)	107:Conductor's Key	125:Ice Pick	122:Jewelry Box	58:Silver Ring	57:Gold Ring	59:Briefcase	60:Briefcase (Gold Ring)	61:Briefcase (Silver Ring)	62:Briefcase (S. Ring + G. Ring)	82:Panel Opener	75:Blue Keycard	104:Hookshot	77:Magnetic Card	63:Lighter Fluid	86:Crank Handle	126:Iron Needle	68:Facility Key (Fire Key)	70:Facility Key (Water Key)	108:Fire Key	110:Water Key	99:Microfilm A	100:Microfilm B	124:MO Disk	88:Book of Good	130:Angel Wings	132:White Statue	120:Statue of Evil	89:Book of Evil	131:Black Wing	133:Black Statue	121:Statue of Good	119:Duralumin Case	78:Locker Key	83:Vise Handle	94:Battery	79:Unity Tablet	80:Obedience Tablet	81:Discipline Tablet	66:Breeding Rm. Key	96:Sterilizing Agent	117:Leech Capsule	71:Blue Leech Charm	72:Green Leech Charm	118:Dial	92:Input Regulator Coil	93:Output Regulator Coil	67:Elevator Key	73:Factor Key (Up Key)	111:Up Key	74:Factor Key (Down Key)	112:Down Key	87:Handle	97:Motherboard	129:Empty Battery	128:Industrial Water	95:Hi-Power Battery	76:Keycard	102:Shaft Key (Left)	127:Shaft Key (Right)	141:Closet Key	180:Reserved Slot
+=re0.billyOutfits	0:Normal	1:Jacket
+=wl2.progressions	0:Not cleared	1:Game Clear	2:100% Game Clear
+=wl1.progressions	0:Not cleared	1:Game Cleared
+=wl1.courses	0:Course 26	1:Course 33	2:Course 15	3:Course 20	4:Course 16	5:Course 10	6:Course 07	7:Course 01	8:Course 17	9:Course 12	10:Course 13	11:Course 29	12:Course 04	13:Course 09	14:Course 03	15:Course 02	16:Course 08	17:Course 11	18:Course 35	19:Course 34	20:Course 30	21:Course 21	22:Course 22	23:Course 01 (after boss)	24:Course 19	25:Course 05	26:Course 36	27:Course 24	28:Course 25	29:Course 32	30:Course 27	31:Course 28	32:Course 18	33:Course 14	34:Course 38	35:Course 39	36:Course 03 (after boss)	37:Course 37	39:Course 23	40:Course 40	41:Course 06	42:Course 31
+=wl1.hats	0:Small Wario	1:Wario	2:Bull Wario	3:Jet Wario	4:Dragon Wario
+ll	Status	Deaths	45c	385	c16	0	999	
+ll	Status	Thefts	473	385	u8	0	255	
+ll	Status	Hearts	460	385	u8	1	14	
+ll	Status	Heart pieces	461	385	u8	0	3	
+ll	Status	Rupees	462	385	C16	0	999	
+ll	Photos	Photo 1	4ab	385	b0	0	0	
+ll	Photos	Photo 2	4ab	385	b1	0	0	
+ll	Photos	Photo 3	4ab	385	b2	0	0	
+ll	Photos	Photo 4	4ab	385	b3	0	0	
+ll	Photos	Photo 5	4ab	385	b4	0	0	
+ll	Photos	Photo 6	4ab	385	b5	0	0	
+ll	Photos	Photo 7	4ab	385	b6	0	0	
+ll	Photos	Photo 8	4ab	385	b7	0	0	
+ll	Photos	Photo 9	4ac	385	b0	0	0	
+ll	Photos	Photo 10	4ac	385	b1	0	0	
+ll	Photos	Photo 11	4ac	385	b2	0	0	
+ll	Photos	Photo 12	4ac	385	b3	0	0	
+ll	Items	Button B	405	385	u8	0	255	ll.items
+ll	Items	Button A	406	385	u8	0	255	ll.items
+ll	Items	Tunic	4aa	385	u8	0	255	ll.tunics
+ll	Items	Item 1	407	385	u8	0	255	ll.items
+ll	Items	Item 2	408	385	u8	0	255	ll.items
+ll	Items	Item 3	409	385	u8	0	255	ll.items
+ll	Items	Item 4	40a	385	u8	0	255	ll.items
+ll	Items	Item 5	40b	385	u8	0	255	ll.items
+ll	Items	Item 6	40c	385	u8	0	255	ll.items
+ll	Items	Item 7	40d	385	u8	0	255	ll.items
+ll	Items	Item 8	40e	385	u8	0	255	ll.items
+ll	Items	Item 9	40f	385	u8	0	255	ll.items
+ll	Items	Item 10	410	385	u8	0	255	ll.items
+ll	Items	Sword Level	453	385	u8	0	2	
+ll	Items	Shield Level	449	385	u8	0	2	
+ll	Items	Bracelet Level	448	385	u8	0	2	
+ll	Items	Magic Powder	451	385	c8	0	99	
+ll	Items	Most Magic Powder	47b	385	c8	0	99	
+ll	Items	Bombs	452	385	c8	0	99	
+ll	Items	Most Bombs	47c	385	c8	0	99	
+ll	Items	Arrows	44a	385	c8	0	99	
+ll	Items	Most Arrows	47d	385	c8	0	99	
+ll	Items	Selected Song	44f	385	u8	0	255	ll.songs
+ll	Items	Ballad of the Wind Fish	44e	385	b2	0	0	
+ll	Items	Manbo's Mambo	44e	385	b1	0	0	
+ll	Items	Frog's Song of Soul	44e	385	b0	0	0	
+ll	Key items	Tradable Item	413	385	u8	0	255	ll.tradableItems
+ll	Key items	Secret Seashells	414	385	c8	0	26	
+ll	Key items	Golden Leaves or Slime Key	41a	385	u8	0	255	ll.goldenLeavesSlimeKey
+ll	Key items	Flippers	411	385	b0	0	0	
+ll	Key items	Secret Medicine	412	385	b0	0	0	
+ll	Key items	Tail Key	415	385	b0	0	0	
+ll	Key items	Angler Key	416	385	b0	0	0	
+ll	Key items	Face Key	417	385	b0	0	0	
+ll	Key items	Bird Key	418	385	b0	0	0	
+ll	Key items	Full Moon Cello	46a	385	u8	0	255	ll.instruments
+ll	Key items	Conch Horn	46b	385	u8	0	255	ll.instruments
+ll	Key items	Sea Lily's Belly	46c	385	u8	0	255	ll.instruments
+ll	Key items	Surf Harp	46d	385	u8	0	255	ll.instruments
+ll	Key items	Wind Marimba	46e	385	u8	0	255	ll.instruments
+ll	Key items	Coral Triangle	46f	385	u8	0	255	ll.instruments
+ll	Key items	Organ of Evening Calm	470	385	u8	0	255	ll.instruments
+ll	Key items	Thunder Drum	471	385	u8	0	255	ll.instruments
+ll	Dungeons	Tail Cave: Map	41b	385	b0	0	0	
+ll	Dungeons	Tail Cave: Compass	41c	385	b0	0	0	
+ll	Dungeons	Tail Cave: Stone Beak	41d	385	b0	0	0	
+ll	Dungeons	Tail Cave: Boss Key	41e	385	b0	0	0	
+ll	Dungeons	Tail Cave: Keys	41f	385	u8	0	9	
+ll	Dungeons	Bottle Grotto: Map	420	385	b0	0	0	
+ll	Dungeons	Bottle Grotto: Compass	421	385	b0	0	0	
+ll	Dungeons	Bottle Grotto: Stone Beak	422	385	b0	0	0	
+ll	Dungeons	Bottle Grotto: Boss Key	423	385	b0	0	0	
+ll	Dungeons	Bottle Grotto: Keys	424	385	u8	0	9	
+ll	Dungeons	Key Cavern: Map	425	385	b0	0	0	
+ll	Dungeons	Key Cavern: Compass	426	385	b0	0	0	
+ll	Dungeons	Key Cavern: Stone Beak	427	385	b0	0	0	
+ll	Dungeons	Key Cavern: Boss Key	428	385	b0	0	0	
+ll	Dungeons	Key Cavern: Keys	429	385	u8	0	9	
+ll	Dungeons	Angler's Tunnel: Map	42a	385	b0	0	0	
+ll	Dungeons	Angler's Tunnel: Compass	42b	385	b0	0	0	
+ll	Dungeons	Angler's Tunnel: Stone Beak	42c	385	b0	0	0	
+ll	Dungeons	Angler's Tunnel: Boss Key	42d	385	b0	0	0	
+ll	Dungeons	Angler's Tunnel: Keys	42e	385	u8	0	9	
+ll	Dungeons	Catfish's Maw: Map	42f	385	b0	0	0	
+ll	Dungeons	Catfish's Maw: Compass	430	385	b0	0	0	
+ll	Dungeons	Catfish's Maw: Stone Beak	431	385	b0	0	0	
+ll	Dungeons	Catfish's Maw: Boss Key	432	385	b0	0	0	
+ll	Dungeons	Catfish's Maw: Keys	433	385	u8	0	9	
+ll	Dungeons	Face Shrine: Map	434	385	b0	0	0	
+ll	Dungeons	Face Shrine: Compass	435	385	b0	0	0	
+ll	Dungeons	Face Shrine: Stone Beak	436	385	b0	0	0	
+ll	Dungeons	Face Shrine: Boss Key	437	385	b0	0	0	
+ll	Dungeons	Face Shrine: Keys	438	385	u8	0	9	
+ll	Dungeons	Eagle's Tower: Map	439	385	b0	0	0	
+ll	Dungeons	Eagle's Tower: Compass	43a	385	b0	0	0	
+ll	Dungeons	Eagle's Tower: Stone Beak	43b	385	b0	0	0	
+ll	Dungeons	Eagle's Tower: Boss Key	43c	385	b0	0	0	
+ll	Dungeons	Eagle's Tower: Keys	43d	385	u8	0	9	
+ll	Dungeons	Turtle Rock: Map	43e	385	b0	0	0	
+ll	Dungeons	Turtle Rock: Compass	43f	385	b0	0	0	
+ll	Dungeons	Turtle Rock: Stone Beak	440	385	b0	0	0	
+ll	Dungeons	Turtle Rock: Boss Key	441	385	b0	0	0	
+ll	Dungeons	Turtle Rock: Keys	442	385	u8	0	9	
+ll	Heart pieces	Mabe Village: Inside the well	3a9	385	b4	0	0	
+ll	Heart pieces	Mabe Village: Fishing Pond	3b6	385	b4	0	0	
+ll	Heart pieces	Kokolint Prairie: Surrounded by pits	149	385	b4	0	0	
+ll	Heart pieces	Mysterious Woods Cave: In a cave	3b0	385	b4	0	0	
+ll	Heart pieces	Ukuku Prairie: In a cave	3ea	385	b4	0	0	
+ll	Heart pieces	Yarna Desert Cave: Inside the quicksand	2ed	385	b4	0	0	
+ll	Heart pieces	Cemetery: In a cave	3e4	385	b4	0	0	
+ll	Heart pieces	Kanalet Castle: Underwater	17d	385	b4	0	0	
+ll	Heart pieces	Animal Village: In a cave	3eb	385	b4	0	0	
+ll	Heart pieces	Tal Tal Mountain Range: In a flooded cave	2f7	385	b4	0	0	
+ll	Heart pieces	Tal Tal Mountain Range: In a cave	3bf	385	b4	0	0	
+ll	Heart pieces	Tal Tal Mountain Range: Outside Turtle Rock	105	385	b4	0	0	
+ll	Status	Health (8 per heart)	45f	385	u8	1	112	
+dkc	Status	Location	15	154	u8	0	255	dkc.locations
+dkc	Levels	Jungle Hijinxs	2e	154	dkc	0	255	dkc.progressions
+dkc	Bonus rooms	Jungle Hijinxs: Bonus Room 1	2e	154	b1	0	0	
+dkc	Bonus rooms	Jungle Hijinxs: Bonus Room 2	2e	154	b2	0	0	
+dkc	Levels	Ropey Rampage	24	154	dkc	0	255	dkc.progressions
+dkc	Bonus rooms	Ropey Rampage: Bonus Room 1	24	154	b1	0	0	
+dkc	Bonus rooms	Ropey Rampage: Bonus Room 2	24	154	b2	0	0	
+dkc	Levels	Reptile Rumble	19	154	dkc	0	255	dkc.progressions
+dkc	Bonus rooms	Reptile Rumble: Bonus Room 1	19	154	b1	0	0	
+dkc	Bonus rooms	Reptile Rumble: Bonus Room 2	19	154	b2	0	0	
+dkc	Bonus rooms	Reptile Rumble: Bonus Room 3	19	154	b3	0	0	
+dkc	Levels	Coral Capers	d7	154	dkc	0	255	dkc.progressions
+dkc	Levels	Barrel Cannon Canyon	2f	154	dkc	0	255	dkc.progressions
+dkc	Bonus rooms	Barrel Cannon Canyon: Bonus Room 1	2f	154	b1	0	0	
+dkc	Bonus rooms	Barrel Cannon Canyon: Bonus Room 2	2f	154	b2	0	0	
+dkc	Levels	Very Gnawty's Lair	f8	154	dkc	0	255	dkc.progressions
+dkc	Levels	Winky's Walkway	f1	154	dkc	0	255	dkc.progressions
+dkc	Bonus rooms	Winky's Walkway: Bonus Room 1	f1	154	b1	0	0	
+dkc	Levels	Mine Cart Carnage	46	154	dkc	0	255	dkc.progressions
+dkc	Levels	Bouncy Bonanza	1f	154	dkc	0	255	dkc.progressions
+dkc	Bonus rooms	Bouncy Bonanza: Bonus Room 1	1f	154	b1	0	0	
+dkc	Bonus rooms	Bouncy Bonanza: Bonus Room 2	1f	154	b2	0	0	
+dkc	Levels	Stop & Go Station	49	154	dkc	0	255	dkc.progressions
+dkc	Bonus rooms	Stop & Go Station: Bonus Room 1	49	154	b1	0	0	
+dkc	Bonus rooms	Stop & Go Station: Bonus Room 2	49	154	b2	0	0	
+dkc	Levels	Millstone Mayhem	5a	154	dkc	0	255	dkc.progressions
+dkc	Bonus rooms	Millstone Mayhem: Bonus Room 1	5a	154	b1	0	0	
+dkc	Bonus rooms	Millstone Mayhem: Bonus Room 2	5a	154	b2	0	0	
+dkc	Bonus rooms	Millstone Mayhem: Bonus Room 3	5a	154	b3	0	0	
+dkc	Levels	Necky's Nuts	f9	154	dkc	0	255	dkc.progressions
+dkc	Levels	Vulture Culture	bd	154	dkc	0	255	dkc.progressions
+dkc	Bonus rooms	Vulture Culture: Bonus Room 1	bd	154	b1	0	0	
+dkc	Bonus rooms	Vulture Culture: Bonus Room 2	bd	154	b2	0	0	
+dkc	Bonus rooms	Vulture Culture: Bonus Room 3	bd	154	b3	0	0	
+dkc	Levels	Tree Top Town	bc	154	dkc	0	255	dkc.progressions
+dkc	Bonus rooms	Tree Top Town: Bonus Room 1	bc	154	b1	0	0	
+dkc	Bonus rooms	Tree Top Town: Bonus Room 2	bc	154	b2	0	0	
+dkc	Levels	Forest Frenzy	e8	154	dkc	0	255	dkc.progressions
+dkc	Bonus rooms	Forest Frenzy: Bonus Room 1	e8	154	b1	0	0	
+dkc	Bonus rooms	Forest Frenzy: Bonus Room 2	e8	154	b2	0	0	
+dkc	Levels	Temple Tempest	5b	154	dkc	0	255	dkc.progressions
+dkc	Bonus rooms	Temple Tempest: Bonus Room 1	5b	154	b1	0	0	
+dkc	Bonus rooms	Temple Tempest: Bonus Room 2	5b	154	b2	0	0	
+dkc	Levels	Orang-utan Gang	25	154	dkc	0	255	dkc.progressions
+dkc	Bonus rooms	Orang-utan Gang: Bonus Room 1	25	154	b1	0	0	
+dkc	Bonus rooms	Orang-utan Gang: Bonus Room 2	25	154	b2	0	0	
+dkc	Bonus rooms	Orang-utan Gang: Bonus Room 3	25	154	b3	0	0	
+dkc	Bonus rooms	Orang-utan Gang: Bonus Room 4	25	154	b4	0	0	
+dkc	Bonus rooms	Orang-utan Gang: Bonus Room 5	25	154	b5	0	0	
+dkc	Levels	Clam City	f6	154	dkc	0	255	dkc.progressions
+dkc	Levels	Bumble B Rumble	fd	154	dkc	0	255	dkc.progressions
+dkc	Levels	Snow Barrel Blast	3c	154	dkc	0	255	dkc.progressions
+dkc	Bonus rooms	Snow Barrel Blast: Bonus Room 1	3c	154	b1	0	0	
+dkc	Bonus rooms	Snow Barrel Blast: Bonus Room 2	3c	154	b2	0	0	
+dkc	Bonus rooms	Snow Barrel Blast: Bonus Room 3	3c	154	b3	0	0	
+dkc	Levels	Slipslide Ride	85	154	dkc	0	255	dkc.progressions
+dkc	Bonus rooms	Slipslide Ride: Bonus Room 1	85	154	b1	0	0	
+dkc	Bonus rooms	Slipslide Ride: Bonus Room 2	85	154	b2	0	0	
+dkc	Bonus rooms	Slipslide Ride: Bonus Room 3	85	154	b3	0	0	
+dkc	Levels	Ice Age Alley	bf	154	dkc	0	255	dkc.progressions
+dkc	Bonus rooms	Ice Age Alley: Bonus Room 1	bf	154	b1	0	0	
+dkc	Bonus rooms	Ice Age Alley: Bonus Room 2	bf	154	b2	0	0	
+dkc	Levels	Croctopus Chase	56	154	dkc	0	255	dkc.progressions
+dkc	Levels	Torchlight Trouble	2c	154	dkc	0	255	dkc.progressions
+dkc	Bonus rooms	Torchlight Trouble: Bonus Room 1	2c	154	b1	0	0	
+dkc	Bonus rooms	Torchlight Trouble: Bonus Room 2	2c	154	b2	0	0	
+dkc	Levels	Rope Bridge Rumble	e6	154	dkc	0	255	dkc.progressions
+dkc	Bonus rooms	Rope Bridge Rumble: Bonus Room 1	e6	154	b1	0	0	
+dkc	Bonus rooms	Rope Bridge Rumble: Bonus Room 2	e6	154	b2	0	0	
+dkc	Levels	Really Gnawty Rampage	fa	154	dkc	0	255	dkc.progressions
+dkc	Levels	Oil Drum Alley	58	154	dkc	0	255	dkc.progressions
+dkc	Bonus rooms	Oil Drum Alley: Bonus Room 1	58	154	b1	0	0	
+dkc	Bonus rooms	Oil Drum Alley: Bonus Room 2	58	154	b2	0	0	
+dkc	Bonus rooms	Oil Drum Alley: Bonus Room 3	58	154	b3	0	0	
+dkc	Bonus rooms	Oil Drum Alley: Bonus Room 4	58	154	b4	0	0	
+dkc	Levels	Trick Track Trek	47	154	dkc	0	255	dkc.progressions
+dkc	Bonus rooms	Trick Track Trek: Bonus Room 1	47	154	b1	0	0	
+dkc	Bonus rooms	Trick Track Trek: Bonus Room 2	47	154	b2	0	0	
+dkc	Bonus rooms	Trick Track Trek: Bonus Room 3	47	154	b3	0	0	
+dkc	Levels	Elevator Antics	30	154	dkc	0	255	dkc.progressions
+dkc	Bonus rooms	Elevator Antics: Bonus Room 1	30	154	b1	0	0	
+dkc	Bonus rooms	Elevator Antics: Bonus Room 2	30	154	b2	0	0	
+dkc	Bonus rooms	Elevator Antics: Bonus Room 3	30	154	b3	0	0	
+dkc	Levels	Poison Pond	3a	154	dkc	0	255	dkc.progressions
+dkc	Levels	Mine Cart Madness	3f	154	dkc	0	255	dkc.progressions
+dkc	Bonus rooms	Mine Cart Madness: Bonus Room 1	3f	154	b1	0	0	
+dkc	Bonus rooms	Mine Cart Madness: Bonus Room 2	3f	154	b2	0	0	
+dkc	Bonus rooms	Mine Cart Madness: Bonus Room 3	3f	154	b3	0	0	
+dkc	Levels	Blackout Basement	59	154	dkc	0	255	dkc.progressions
+dkc	Bonus rooms	Blackout Basement: Bonus Room 1	59	154	b1	0	0	
+dkc	Bonus rooms	Blackout Basement: Bonus Room 2	59	154	b2	0	0	
+dkc	Levels	Boss Dumb Drum	fb	154	dkc	0	255	dkc.progressions
+dkc	Levels	Tanked Up Trouble	48	154	dkc	0	255	dkc.progressions
+dkc	Bonus rooms	Tanked Up Trouble: Bonus Room 1	48	154	b1	0	0	
+dkc	Levels	Manic Mincers	2a	154	dkc	0	255	dkc.progressions
+dkc	Bonus rooms	Manic Mincers: Bonus Room 1	2a	154	b1	0	0	
+dkc	Bonus rooms	Manic Mincers: Bonus Room 2	2a	154	b2	0	0	
+dkc	Levels	Misty Mine	22	154	dkc	0	255	dkc.progressions
+dkc	Bonus rooms	Misty Mine: Bonus Room 1	22	154	b1	0	0	
+dkc	Bonus rooms	Misty Mine: Bonus Room 2	22	154	b2	0	0	
+dkc	Levels	Loppy Lights	4e	154	dkc	0	255	dkc.progressions
+dkc	Bonus rooms	Loppy Lights: Bonus Room 1	4e	154	b1	0	0	
+dkc	Bonus rooms	Loppy Lights: Bonus Room 2	4e	154	b2	0	0	
+dkc	Levels	Platform Perils	43	154	dkc	0	255	dkc.progressions
+dkc	Bonus rooms	Platform Perils: Bonus Room 1	43	154	b1	0	0	
+dkc	Bonus rooms	Platform Perils: Bonus Room 2	43	154	b2	0	0	
+dkc	Levels	Necky's Revenge	fc	154	dkc	0	255	dkc.progressions
+dkc	Levels	Gang-Plank Galleon	76	154	dkc	0	255	dkc.progressions
+dkc2	Status	Kremkoins	13	14e	u8	0	75	
+dkc2	Bonus rooms	Pirate Panic: Bonus Room 1	68	14e	b7	0	0	
+dkc2	Bonus rooms	Pirate Panic: Bonus Room 2	69	14e	b0	0	0	
+dkc2	Bonus rooms	Mainbrace Mayhem: Bonus Room 1	6a	14e	b0	0	0	
+dkc2	Bonus rooms	Mainbrace Mayhem: Bonus Room 2	6a	14e	b1	0	0	
+dkc2	Bonus rooms	Mainbrace Mayhem: Bonus Room 3	6a	14e	b5	0	0	
+dkc2	Bonus rooms	Gangplank Galley: Bonus Room 1	69	14e	b1	0	0	
+dkc2	Bonus rooms	Gangplank Galley: Bonus Room 2	70	14e	b0	0	0	
+dkc2	Bonus rooms	Lockjaw's Locker: Bonus Room 1	6b	14e	b1	0	0	
+dkc2	Bonus rooms	Topsail Trouble: Bonus Room 1	6a	14e	b3	0	0	
+dkc2	Bonus rooms	Topsail Trouble: Bonus Room 2	6a	14e	b4	0	0	
+dkc2	Bonus rooms	Hot-Head Hop: Bonus Room 1	5e	14e	b4	0	0	
+dkc2	Bonus rooms	Hot-Head Hop: Bonus Room 2	69	14e	b4	0	0	
+dkc2	Bonus rooms	Hot-Head Hop: Bonus Room 3	69	14e	b5	0	0	
+dkc2	Bonus rooms	Kannon's Klaim: Bonus Room 1	70	14e	b2	0	0	
+dkc2	Bonus rooms	Kannon's Klaim: Bonus Room 2	70	14e	b3	0	0	
+dkc2	Bonus rooms	Kannon's Klaim: Bonus Room 3	70	14e	b5	0	0	
+dkc2	Bonus rooms	Lava Lagoon: Bonus Room 1	6b	14e	b3	0	0	
+dkc2	Bonus rooms	Red-Hot Ride: Bonus Room 1	69	14e	b6	0	0	
+dkc2	Bonus rooms	Red-Hot Ride: Bonus Room 2	69	14e	b7	0	0	
+dkc2	Bonus rooms	Squawks's Shaft: Bonus Room 1	70	14e	b1	0	0	
+dkc2	Bonus rooms	Squawks's Shaft: Bonus Room 2	70	14e	b4	0	0	
+dkc2	Bonus rooms	Squawks's Shaft: Bonus Room 3	72	14e	b2	0	0	
+dkc2	Bonus rooms	Barrel Bayou: Bonus Room 1	6c	14e	b1	0	0	
+dkc2	Bonus rooms	Barrel Bayou: Bonus Room 2	6c	14e	b2	0	0	
+dkc2	Bonus rooms	Glimmer's Galleon: Bonus Room 1	6b	14e	b2	0	0	
+dkc2	Bonus rooms	Glimmer's Galleon: Bonus Room 2	6b	14e	b4	0	0	
+dkc2	Bonus rooms	Krockhead Klamber: Bonus Room 1	6c	14e	b3	0	0	
+dkc2	Bonus rooms	Rattle Battle: Bonus Room 1	69	14e	b2	0	0	
+dkc2	Bonus rooms	Rattle Battle: Bonus Room 2	69	14e	b3	0	0	
+dkc2	Bonus rooms	Rattle Battle: Bonus Room 3	6a	14e	b7	0	0	
+dkc2	Bonus rooms	Slime Climb: Bonus Room 1	6a	14e	b2	0	0	
+dkc2	Bonus rooms	Slime Climb: Bonus Room 2	6a	14e	b6	0	0	
+dkc2	Bonus rooms	Bramble Blast: Bonus Room 1	6f	14e	b0	0	0	
+dkc2	Bonus rooms	Bramble Blast: Bonus Room 2	6f	14e	b6	0	0	
+dkc2	Bonus rooms	Hornet Hole: Bonus Room 1	70	14e	b6	0	0	
+dkc2	Bonus rooms	Hornet Hole: Bonus Room 2	71	14e	b0	0	0	
+dkc2	Bonus rooms	Hornet Hole: Bonus Room 3	71	14e	b3	0	0	
+dkc2	Bonus rooms	Target Terror: Bonus Room 1	6f	14e	b1	0	0	
+dkc2	Bonus rooms	Target Terror: Bonus Room 2	73	14e	b1	0	0	
+dkc2	Bonus rooms	Bramble Scramble: Bonus Room 1	6f	14e	b2	0	0	
+dkc2	Bonus rooms	Rickety Race: Bonus Room 1	73	14e	b3	0	0	
+dkc2	Bonus rooms	Mudhole Marsh: Bonus Room 1	6c	14e	b4	0	0	
+dkc2	Bonus rooms	Mudhole Marsh: Bonus Room 2	6c	14e	b5	0	0	
+dkc2	Bonus rooms	Rambi Rumble: Bonus Room 1	71	14e	b2	0	0	
+dkc2	Bonus rooms	Rambi Rumble: Bonus Room 2	71	14e	b4	0	0	
+dkc2	Bonus rooms	Ghostly Grove: Bonus Room 1	6b	14e	b5	0	0	
+dkc2	Bonus rooms	Ghostly Grove: Bonus Room 2	6c	14e	b0	0	0	
+dkc2	Bonus rooms	Haunted Hall: Bonus Room 1	72	14e	b5	0	0	
+dkc2	Bonus rooms	Haunted Hall: Bonus Room 2	73	14e	b0	0	0	
+dkc2	Bonus rooms	Haunted Hall: Bonus Room 3	73	14e	b2	0	0	
+dkc2	Bonus rooms	Gusty Glade: Bonus Room 1	6b	14e	b6	0	0	
+dkc2	Bonus rooms	Gusty Glade: Bonus Room 2	6b	14e	b7	0	0	
+dkc2	Bonus rooms	Parrot Chute Panic: Bonus Room 1	70	14e	b7	0	0	
+dkc2	Bonus rooms	Parrot Chute Panic: Bonus Room 2	71	14e	b1	0	0	
+dkc2	Bonus rooms	Web Woods: Bonus Room 1	6f	14e	b4	0	0	
+dkc2	Bonus rooms	Web Woods: Bonus Room 2	72	14e	b4	0	0	
+dkc2	Bonus rooms	Arctic Abyss: Bonus Room 1	6d	14e	b3	0	0	
+dkc2	Bonus rooms	Arctic Abyss: Bonus Room 2	6d	14e	b5	0	0	
+dkc2	Bonus rooms	Windy Well: Bonus Room 1	6f	14e	b3	0	0	
+dkc2	Bonus rooms	Windy Well: Bonus Room 2	72	14e	b3	0	0	
+dkc2	Bonus rooms	Castle Crush: Bonus Room 1	71	14e	b7	0	0	
+dkc2	Bonus rooms	Castle Crush: Bonus Room 2	72	14e	b0	0	0	
+dkc2	Bonus rooms	Clapper's Cavern: Bonus Room 1	6d	14e	b1	0	0	
+dkc2	Bonus rooms	Clapper's Cavern: Bonus Room 2	6d	14e	b2	0	0	
+dkc2	Bonus rooms	Chain Link Chamber: Bonus Room 1	71	14e	b5	0	0	
+dkc2	Bonus rooms	Chain Link Chamber: Bonus Room 2	71	14e	b6	0	0	
+dkc2	Bonus rooms	Toxic Tower: Bonus Room 1	6f	14e	b5	0	0	
+dkc2	Bonus rooms	Screech's Sprint: Bonus Room 1	6f	14e	b7	0	0	
+dkc2	Bonus rooms	Jungle Jinx: Bonus Room 1	6e	14e	b0	0	0	
+dkc2	Bonus rooms	Black Ice Battle: Bonus Room 1	6d	14e	b4	0	0	
+dkc2	Bonus rooms	Klobber Karnage: Bonus Room 1	6d	14e	b7	0	0	
+dkc2	Bonus rooms	Fiery Furnace: Bonus Room 1	6e	14e	b6	0	0	
+dkc2	Bonus rooms	Animal Antics: Bonus Room 1	6e	14e	b5	0	0	
+dkc2	Hero's Coins	Pirate Panic	7b	14e	b3	0	0	
+dkc2	Hero's Coins	Mainbrace Mayhem	7c	14e	b4	0	0	
+dkc2	Hero's Coins	Gangplank Galley	7b	14e	b4	0	0	
+dkc2	Hero's Coins	Lockjaw's Locker	7d	14e	b5	0	0	
+dkc2	Hero's Coins	Topsail Trouble	7c	14e	b3	0	0	
+dkc2	Hero's Coins	Hot-Head Hop	7b	14e	b7	0	0	
+dkc2	Hero's Coins	Kannon's Klaim	7f	14e	b5	0	0	
+dkc2	Hero's Coins	Lava Lagoon	7d	14e	b4	0	0	
+dkc2	Hero's Coins	Red-Hot Ride	7c	14e	b0	0	0	
+dkc2	Hero's Coins	Squawks's Shaft	7f	14e	b4	0	0	
+dkc2	Hero's Coins	Barrel Bayou	80	14e	b0	0	0	
+dkc2	Hero's Coins	Glimmer's Galleon	7b	14e	b1	0	0	
+dkc2	Hero's Coins	Krockhead Klamber	80	14e	b1	0	0	
+dkc2	Hero's Coins	Rattle Battle	7b	14e	b5	0	0	
+dkc2	Hero's Coins	Slime Climb	7c	14e	b2	0	0	
+dkc2	Hero's Coins	Bramble Blast	80	14e	b5	0	0	
+dkc2	Hero's Coins	Hornet Hole	7d	14e	b1	0	0	
+dkc2	Hero's Coins	Target Terror	7c	14e	b6	0	0	
+dkc2	Hero's Coins	Bramble Scramble	80	14e	b6	0	0	
+dkc2	Hero's Coins	Rickety Race	7c	14e	b7	0	0	
+dkc2	Hero's Coins	Mudhole Marsh	80	14e	b4	0	0	
+dkc2	Hero's Coins	Rambi Rumble	7b	14e	b2	0	0	
+dkc2	Hero's Coins	Ghostly Grove	7e	14e	b1	0	0	
+dkc2	Hero's Coins	Haunted Hall	7d	14e	b0	0	0	
+dkc2	Hero's Coins	Gusty Glade	7e	14e	b0	0	0	
+dkc2	Hero's Coins	Parrot Chute Panic	7d	14e	b3	0	0	
+dkc2	Hero's Coins	Web Woods	7d	14e	b7	0	0	
+dkc2	Hero's Coins	Arctic Abyss	88	14e	b4	0	0	
+dkc2	Hero's Coins	Windy Well	7f	14e	b3	0	0	
+dkc2	Hero's Coins	Castle Crush	87	14e	b2	0	0	
+dkc2	Hero's Coins	Clapper's Cavern	8c	14e	b7	0	0	
+dkc2	Hero's Coins	Chain Link Chamber	88	14e	b5	0	0	
+dkc2	Hero's Coins	Toxic Tower	88	14e	b6	0	0	
+dkc2	Hero's Coins	Screech's Sprint	80	14e	b7	0	0	
+dkc2	Hero's Coins	Jungle Jinx	8e	14e	b1	0	0	
+dkc2	Hero's Coins	Black Ice Battle	8d	14e	b6	0	0	
+dkc2	Hero's Coins	Klobber Karnage	8b	14e	b0	0	0	
+dkc2	Hero's Coins	Fiery Furnace	7d	14e	b6	0	0	
+dkc2	Hero's Coins	Animal Antics	8e	14e	b2	0	0	
+dkc2	Hero's Coins	Krocodile Kore	88	14e	b3	0	0	
+wl4	Status	Money	120	400	x10u32	0	999990	
+wl4	Status	Difficulty	118	400	u8	0	255	wl4.difficulties
+wl4	Status	Medals	11c	400	u16	0	999	
+wl4	Status	Wario's Homerun Derby	23c	400	u16	0	999	
+wl4	Status	The Wario Hop	23e	400	u16	0	999	
+wl4	Status	Wario's Roulette	240	400	u16	0	999	
+wl4	Status	Super Hard Mode	a	400	b0	0	0	
+wl4	Levels	Hall of Hieroglyphs: Jewel Piece 1	124	400	b0	0	0	
+wl4	Levels	Hall of Hieroglyphs: Jewel Piece 2	124	400	b1	0	0	
+wl4	Levels	Hall of Hieroglyphs: Jewel Piece 3	124	400	b2	0	0	
+wl4	Levels	Hall of Hieroglyphs: Jewel Piece 4	124	400	b3	0	0	
+wl4	Levels	Hall of Hieroglyphs: Keyzer	124	400	b5	0	0	
+wl4	Levels	Spoiled Rotten: Defeated	134	400	b5	0	0	
+wl4	Levels	Palm Tree Paradise: Jewel Piece 1	13c	400	b0	0	0	
+wl4	Levels	Palm Tree Paradise: Jewel Piece 2	13c	400	b1	0	0	
+wl4	Levels	Palm Tree Paradise: Jewel Piece 3	13c	400	b2	0	0	
+wl4	Levels	Palm Tree Paradise: Jewel Piece 4	13c	400	b3	0	0	
+wl4	Levels	Palm Tree Paradise: CD	13c	400	b4	0	0	
+wl4	Levels	Palm Tree Paradise: Keyzer	13c	400	b5	0	0	
+wl4	Levels	Wildflower Fields: Jewel Piece 1	140	400	b0	0	0	
+wl4	Levels	Wildflower Fields: Jewel Piece 2	140	400	b1	0	0	
+wl4	Levels	Wildflower Fields: Jewel Piece 3	140	400	b2	0	0	
+wl4	Levels	Wildflower Fields: Jewel Piece 4	140	400	b3	0	0	
+wl4	Levels	Wildflower Fields: CD	140	400	b4	0	0	
+wl4	Levels	Wildflower Fields: Keyzer	140	400	b5	0	0	
+wl4	Levels	Mystic Lake: Jewel Piece 1	144	400	b0	0	0	
+wl4	Levels	Mystic Lake: Jewel Piece 2	144	400	b1	0	0	
+wl4	Levels	Mystic Lake: Jewel Piece 3	144	400	b2	0	0	
+wl4	Levels	Mystic Lake: Jewel Piece 4	144	400	b3	0	0	
+wl4	Levels	Mystic Lake: CD	144	400	b4	0	0	
+wl4	Levels	Mystic Lake: Keyzer	144	400	b5	0	0	
+wl4	Levels	Monsoon Jungle: Jewel Piece 1	148	400	b0	0	0	
+wl4	Levels	Monsoon Jungle: Jewel Piece 2	148	400	b1	0	0	
+wl4	Levels	Monsoon Jungle: Jewel Piece 3	148	400	b2	0	0	
+wl4	Levels	Monsoon Jungle: Jewel Piece 4	148	400	b3	0	0	
+wl4	Levels	Monsoon Jungle: CD	148	400	b4	0	0	
+wl4	Levels	Monsoon Jungle: Keyzer	148	400	b5	0	0	
+wl4	Levels	Cractus: Chest 1	14c	400	b0	0	0	
+wl4	Levels	Cractus: Chest 2	14c	400	b1	0	0	
+wl4	Levels	Cractus: Chest 3	14c	400	b2	0	0	
+wl4	Levels	Cractus: Defeated	14c	400	b5	0	0	
+wl4	Levels	The Curious Factory: Jewel Piece 1	154	400	b0	0	0	
+wl4	Levels	The Curious Factory: Jewel Piece 2	154	400	b1	0	0	
+wl4	Levels	The Curious Factory: Jewel Piece 3	154	400	b2	0	0	
+wl4	Levels	The Curious Factory: Jewel Piece 4	154	400	b3	0	0	
+wl4	Levels	The Curious Factory: CD	154	400	b4	0	0	
+wl4	Levels	The Curious Factory: Keyzer	154	400	b5	0	0	
+wl4	Levels	The Toxic Landfill: Jewel Piece 1	158	400	b0	0	0	
+wl4	Levels	The Toxic Landfill: Jewel Piece 2	158	400	b1	0	0	
+wl4	Levels	The Toxic Landfill: Jewel Piece 3	158	400	b2	0	0	
+wl4	Levels	The Toxic Landfill: Jewel Piece 4	158	400	b3	0	0	
+wl4	Levels	The Toxic Landfill: CD	158	400	b4	0	0	
+wl4	Levels	The Toxic Landfill: Keyzer	158	400	b5	0	0	
+wl4	Levels	40 Below Fridge: Jewel Piece 1	15c	400	b0	0	0	
+wl4	Levels	40 Below Fridge: Jewel Piece 2	15c	400	b1	0	0	
+wl4	Levels	40 Below Fridge: Jewel Piece 3	15c	400	b2	0	0	
+wl4	Levels	40 Below Fridge: Jewel Piece 4	15c	400	b3	0	0	
+wl4	Levels	40 Below Fridge: CD	15c	400	b4	0	0	
+wl4	Levels	40 Below Fridge: Keyzer	15c	400	b5	0	0	
+wl4	Levels	Pinball Zone: Jewel Piece 1	160	400	b0	0	0	
+wl4	Levels	Pinball Zone: Jewel Piece 2	160	400	b1	0	0	
+wl4	Levels	Pinball Zone: Jewel Piece 3	160	400	b2	0	0	
+wl4	Levels	Pinball Zone: Jewel Piece 4	160	400	b3	0	0	
+wl4	Levels	Pinball Zone: CD	160	400	b4	0	0	
+wl4	Levels	Pinball Zone: Keyzer	160	400	b5	0	0	
+wl4	Levels	Cuckoo Condor: Chest 1	164	400	b0	0	0	
+wl4	Levels	Cuckoo Condor: Chest 2	164	400	b1	0	0	
+wl4	Levels	Cuckoo Condor: Chest 3	164	400	b2	0	0	
+wl4	Levels	Cuckoo Condor: Defeated	164	400	b5	0	0	
+wl4	Levels	Toy Block Tower: Jewel Piece 1	16c	400	b0	0	0	
+wl4	Levels	Toy Block Tower: Jewel Piece 2	16c	400	b1	0	0	
+wl4	Levels	Toy Block Tower: Jewel Piece 3	16c	400	b2	0	0	
+wl4	Levels	Toy Block Tower: Jewel Piece 4	16c	400	b3	0	0	
+wl4	Levels	Toy Block Tower: CD	16c	400	b4	0	0	
+wl4	Levels	Toy Block Tower: Keyzer	16c	400	b5	0	0	
+wl4	Levels	The Big Board: Jewel Piece 1	170	400	b0	0	0	
+wl4	Levels	The Big Board: Jewel Piece 2	170	400	b1	0	0	
+wl4	Levels	The Big Board: Jewel Piece 3	170	400	b2	0	0	
+wl4	Levels	The Big Board: Jewel Piece 4	170	400	b3	0	0	
+wl4	Levels	The Big Board: CD	170	400	b4	0	0	
+wl4	Levels	The Big Board: Keyzer	170	400	b5	0	0	
+wl4	Levels	Doodle Woods: Jewel Piece 1	174	400	b0	0	0	
+wl4	Levels	Doodle Woods: Jewel Piece 2	174	400	b1	0	0	
+wl4	Levels	Doodle Woods: Jewel Piece 3	174	400	b2	0	0	
+wl4	Levels	Doodle Woods: Jewel Piece 4	174	400	b3	0	0	
+wl4	Levels	Doodle Woods: CD	174	400	b4	0	0	
+wl4	Levels	Doodle Woods: Keyzer	174	400	b5	0	0	
+wl4	Levels	Domino Row: Jewel Piece 1	178	400	b0	0	0	
+wl4	Levels	Domino Row: Jewel Piece 2	178	400	b1	0	0	
+wl4	Levels	Domino Row: Jewel Piece 3	178	400	b2	0	0	
+wl4	Levels	Domino Row: Jewel Piece 4	178	400	b3	0	0	
+wl4	Levels	Domino Row: CD	178	400	b4	0	0	
+wl4	Levels	Domino Row: Keyzer	178	400	b5	0	0	
+wl4	Levels	Aerodent: Chest 1	17c	400	b0	0	0	
+wl4	Levels	Aerodent: Chest 2	17c	400	b1	0	0	
+wl4	Levels	Aerodent: Chest 3	17c	400	b2	0	0	
+wl4	Levels	Aerodent: Defeated	17c	400	b5	0	0	
+wl4	Levels	Crescent Moon Village: Jewel Piece 1	184	400	b0	0	0	
+wl4	Levels	Crescent Moon Village: Jewel Piece 2	184	400	b1	0	0	
+wl4	Levels	Crescent Moon Village: Jewel Piece 3	184	400	b2	0	0	
+wl4	Levels	Crescent Moon Village: Jewel Piece 4	184	400	b3	0	0	
+wl4	Levels	Crescent Moon Village: CD	184	400	b4	0	0	
+wl4	Levels	Crescent Moon Village: Keyzer	184	400	b5	0	0	
+wl4	Levels	Arabian Night: Jewel Piece 1	188	400	b0	0	0	
+wl4	Levels	Arabian Night: Jewel Piece 2	188	400	b1	0	0	
+wl4	Levels	Arabian Night: Jewel Piece 3	188	400	b2	0	0	
+wl4	Levels	Arabian Night: Jewel Piece 4	188	400	b3	0	0	
+wl4	Levels	Arabian Night: CD	188	400	b4	0	0	
+wl4	Levels	Arabian Night: Keyzer	188	400	b5	0	0	
+wl4	Levels	Fiery Cavern: Jewel Piece 1	18c	400	b0	0	0	
+wl4	Levels	Fiery Cavern: Jewel Piece 2	18c	400	b1	0	0	
+wl4	Levels	Fiery Cavern: Jewel Piece 3	18c	400	b2	0	0	
+wl4	Levels	Fiery Cavern: Jewel Piece 4	18c	400	b3	0	0	
+wl4	Levels	Fiery Cavern: CD	18c	400	b4	0	0	
+wl4	Levels	Fiery Cavern: Keyzer	18c	400	b5	0	0	
+wl4	Levels	Hotel Horror: Jewel Piece 1	190	400	b0	0	0	
+wl4	Levels	Hotel Horror: Jewel Piece 2	190	400	b1	0	0	
+wl4	Levels	Hotel Horror: Jewel Piece 3	190	400	b2	0	0	
+wl4	Levels	Hotel Horror: Jewel Piece 4	190	400	b3	0	0	
+wl4	Levels	Hotel Horror: CD	190	400	b4	0	0	
+wl4	Levels	Hotel Horror: Keyzer	190	400	b5	0	0	
+wl4	Levels	Catbat: Chest 1	194	400	b0	0	0	
+wl4	Levels	Catbat: Chest 2	194	400	b1	0	0	
+wl4	Levels	Catbat: Chest 3	194	400	b2	0	0	
+wl4	Levels	Catbat: Defeated	194	400	b5	0	0	
+wl4	Levels	Golden Passage: Jewel Piece 1	19c	400	b0	0	0	
+wl4	Levels	Golden Passage: Jewel Piece 2	19c	400	b1	0	0	
+wl4	Levels	Golden Passage: Jewel Piece 3	19c	400	b2	0	0	
+wl4	Levels	Golden Passage: Jewel Piece 4	19c	400	b3	0	0	
+wl4	Levels	Golden Passage: Keyzer	19c	400	b5	0	0	
+wl4	Levels	Golden Diva: Defeated	1ac	400	b5	0	0	
+dkc3	Status	DK Coins	81	142	u16	0	41	
+dkc3	Status	Bear Coins	7b	142	u16	0	99	
+dkc3	Status	Bonus Coins	7d	142	u16	0	85	
+wl3	Status	Coins	388	0	C16	0	999	
+wl3	Status	Final boss seen	3c1	0	b2	0	0	
+wl3	Status	Final boss defeated	3c1	0	b0	0	0	
+wl3	Status	Time Attack enabled	3c1	0	b1	0	0	
+wl3	Treasures	N1 Out of the Woods: Axe	3e2	0	b3	0	0	
+wl3	Treasures	N1 Out of the Woods: Rain Jar	3e1	0	b5	0	0	
+wl3	Treasures	N1 Out of the Woods: Super Flippers	3df	0	b6	0	0	
+wl3	Treasures	N1 Out of the Woods: Music Box 5	3df	0	b5	0	0	
+wl3	Musical coins	N1 Out of the Woods	3c2	0	b0	0	0	
+wl3	Treasures	N2 The Peaceful Village: Half of Tablet (Blue)	3e2	0	b7	0	0	
+wl3	Treasures	N2 The Peaceful Village: Ice Spellbook	3e1	0	b7	0	0	
+wl3	Treasures	N2 The Peaceful Village: Chalice	3e9	0	b7	0	0	
+wl3	Treasures	N2 The Peaceful Village: Day or Night Tablet	3e8	0	b5	0	0	
+wl3	Musical coins	N2 The Peaceful Village	3c2	0	b1	0	0	
+wl3	Treasures	N3 The Vast Plain: Half of Tablet (Green)	3e3	0	b0	0	0	
+wl3	Treasures	N3 The Vast Plain: Crayon (Blue)	3eb	0	b3	0	0	
+wl3	Treasures	N3 The Vast Plain: Red Skull	3e2	0	b6	0	0	
+wl3	Treasures	N3 The Vast Plain: Bracelet (Red)	3e8	0	b6	0	0	
+wl3	Musical coins	N3 The Vast Plain	3c2	0	b2	0	0	
+wl3	Treasures	N4 Bank of the Wild River: Trident	3e2	0	b2	0	0	
+wl3	Treasures	N4 Bank of the Wild River: Magnifying Glass	3ea	0	b1	0	0	
+wl3	Treasures	N4 Bank of the Wild River: Statue	3e4	0	b6	0	0	
+wl3	Treasures	N4 Bank of the Wild River: Rocket	3e5	0	b7	0	0	
+wl3	Musical coins	N4 Bank of the Wild River	3c2	0	b3	0	0	
+wl3	Treasures	N5 The Tidal Coast: Lightning Spellbook	3e2	0	b1	0	0	
+wl3	Treasures	N5 The Tidal Coast: Foot of Stone	3e6	0	b7	0	0	
+wl3	Treasures	N5 The Tidal Coast: Electric Fan Propeller	3e4	0	b4	0	0	
+wl3	Treasures	N5 The Tidal Coast: Bracelet (Green)	3e8	0	b7	0	0	
+wl3	Musical coins	N5 The Tidal Coast	3c2	0	b4	0	0	
+wl3	Treasures	N6 Sea Turtle Rocks: Music Box 3	3df	0	b3	0	0	
+wl3	Treasures	N6 Sea Turtle Rocks: Golden Snake Eye (Left)	3e7	0	b0	0	0	
+wl3	Treasures	N6 Sea Turtle Rocks: Half of Sun Stone (Left)	3e7	0	b5	0	0	
+wl3	Treasures	N6 Sea Turtle Rocks: Gong	3e8	0	b2	0	0	
+wl3	Musical coins	N6 Sea Turtle Rocks	3c2	0	b5	0	0	
+wl3	Treasures	W1 Desert Ruins: Half of Scroll (Top)	3e3	0	b2	0	0	
+wl3	Treasures	W1 Desert Ruins: Half of Scroll (Bottom)	3e3	0	b3	0	0	
+wl3	Treasures	W1 Desert Ruins: Crayon (Pink)	3eb	0	b4	0	0	
+wl3	Treasures	W1 Desert Ruins: Half of Sun Stone (Right)	3e7	0	b6	0	0	
+wl3	Musical coins	W1 Desert Ruins	3c2	0	b6	0	0	
+wl3	Treasures	W2 The Volcano's Base: Blue Overalls	3e0	0	b4	0	0	
+wl3	Treasures	W2 The Volcano's Base: Bracelet (Blue)	3e9	0	b0	0	0	
+wl3	Treasures	W2 The Volcano's Base: Crown	3e8	0	b4	0	0	
+wl3	Treasures	W2 The Volcano's Base: Leaf	3e3	0	b4	0	0	
+wl3	Musical coins	W2 The Volcano's Base	3c2	0	b7	0	0	
+wl3	Treasures	W3 The Pool of Rain: Screw	3e1	0	b2	0	0	
+wl3	Treasures	W3 The Pool of Rain: Blue Skull	3e2	0	b5	0	0	
+wl3	Treasures	W3 The Pool of Rain: Ornamental Fan	3e3	0	b1	0	0	
+wl3	Treasures	W3 The Pool of Rain: Crayon (Yellow)	3eb	0	b0	0	0	
+wl3	Musical coins	W3 The Pool of Rain	3c3	0	b0	0	0	
+wl3	Treasures	W4 A Town in Chaos: Cog	3e1	0	b3	0	0	
+wl3	Treasures	W4 A Town in Chaos: Music Box 2	3df	0	b2	0	0	
+wl3	Treasures	W4 A Town in Chaos: Golden Snake Eye (Right)	3e7	0	b1	0	0	
+wl3	Treasures	W4 A Town in Chaos: Fruit	3e4	0	b2	0	0	
+wl3	Musical coins	W4 A Town in Chaos	3c3	0	b1	0	0	
+wl3	Treasures	W5 Beneath the Waves: Detonator	3e4	0	b7	0	0	
+wl3	Treasures	W5 Beneath the Waves: Crayon (Red)	3ea	0	b6	0	0	
+wl3	Treasures	W5 Beneath the Waves: Red Chemical	3e4	0	b0	0	0	
+wl3	Treasures	W5 Beneath the Waves: Crest (Club)	3e9	0	b1	0	0	
+wl3	Musical coins	W5 Beneath the Waves	3c3	0	b2	0	0	
+wl3	Treasures	W6 The West Crater: Blue Snake Eye (Left)	3e7	0	b2	0	0	
+wl3	Treasures	W6 The West Crater: Saber	3e9	0	b6	0	0	
+wl3	Treasures	W6 The West Crater: Box	3e5	0	b1	0	0	
+wl3	Treasures	W6 The West Crater: Crest (Spade)	3e9	0	b2	0	0	
+wl3	Musical coins	W6 The West Crater	3c3	0	b3	0	0	
+wl3	Treasures	S1 The Grasslands: Music Box 1	3df	0	b1	0	0	
+wl3	Treasures	S1 The Grasslands: Wheels	3e6	0	b5	0	0	
+wl3	Treasures	S1 The Grasslands: Lightning Wand	3e2	0	b4	0	0	
+wl3	Treasures	S1 The Grasslands: Doll	3e6	0	b4	0	0	
+wl3	Musical coins	S1 The Grasslands	3c3	0	b4	0	0	
+wl3	Treasures	S2 The Big Bridge: Seed	3e8	0	b0	0	0	
+wl3	Treasures	S2 The Big Bridge: Crayon (Cyan)	3eb	0	b2	0	0	
+wl3	Treasures	S2 The Big Bridge: Pokémon Pikachu	3e6	0	b0	0	0	
+wl3	Treasures	S2 The Big Bridge: Lantern	3e0	0	b7	0	0	
+wl3	Musical coins	S2 The Big Bridge	3c3	0	b5	0	0	
+wl3	Treasures	S3 Tower of Revival: Flippers	3df	0	b7	0	0	
+wl3	Treasures	S3 Tower of Revival: Garlic	3e0	0	b2	0	0	
+wl3	Treasures	S3 Tower of Revival: Treasure Map	3e1	0	b6	0	0	
+wl3	Treasures	S3 Tower of Revival: Key	3e2	0	b0	0	0	
+wl3	Musical coins	S3 Tower of Revival	3c3	0	b6	0	0	
+wl3	Treasures	S4 The Steep Canyon: Red Glove	3e0	0	b3	0	0	
+wl3	Treasures	S4 The Steep Canyon: Conch	3e3	0	b5	0	0	
+wl3	Treasures	S4 The Steep Canyon: Telephone	3e8	0	b3	0	0	
+wl3	Treasures	S4 The Steep Canyon: Blue Chemical	3e3	0	b7	0	0	
+wl3	Musical coins	S4 The Steep Canyon	3c3	0	b7	0	0	
+wl3	Treasures	S5 Cave of Flames: Water Wand	3e7	0	b4	0	0	
+wl3	Treasures	S5 Cave of Flames: Toy Car	3ea	0	b3	0	0	
+wl3	Treasures	S5 Cave of Flames: Sack	3e8	0	b1	0	0	
+wl3	Treasures	S5 Cave of Flames: Scissors	3e5	0	b0	0	0	
+wl3	Musical coins	S5 Cave of Flames	3c4	0	b0	0	0	
+wl3	Treasures	S6 Above the Clouds: Crayon (Green)	3eb	0	b1	0	0	
+wl3	Treasures	S6 Above the Clouds: Fire Extinguisher	3ea	0	b5	0	0	
+wl3	Treasures	S6 Above the Clouds: Drill	3e5	0	b5	0	0	
+wl3	Treasures	S6 Above the Clouds: Pickaxe	3e5	0	b6	0	0	
+wl3	Musical coins	S6 Above the Clouds	3c4	0	b1	0	0	
+wl3	Treasures	E1 The Stagnant Swamp: Flute	3e6	0	b6	0	0	
+wl3	Treasures	E1 The Stagnant Swamp: Pinecone	3e3	0	b6	0	0	
+wl3	Treasures	E1 The Stagnant Swamp: Music Box 4	3df	0	b4	0	0	
+wl3	Treasures	E1 The Stagnant Swamp: Whirlwind	3e7	0	b7	0	0	
+wl3	Musical coins	E1 The Stagnant Swamp	3c4	0	b2	0	0	
+wl3	Treasures	E2 The Frigid Sea: Spike Helmet	3e0	0	b6	0	0	
+wl3	Treasures	E2 The Frigid Sea: Teapot	3ea	0	b0	0	0	
+wl3	Treasures	E2 The Frigid Sea: Campfire	3e1	0	b0	0	0	
+wl3	Treasures	E2 The Frigid Sea: UFO	3ea	0	b2	0	0	
+wl3	Musical coins	E2 The Frigid Sea	3c4	0	b3	0	0	
+wl3	Treasures	E3 Castle of Illusions: Red Overalls	3e0	0	b5	0	0	
+wl3	Treasures	E3 Castle of Illusions: Torch	3e1	0	b1	0	0	
+wl3	Treasures	E3 Castle of Illusions: Sand	3e6	0	b3	0	0	
+wl3	Treasures	E3 Castle of Illusions: Rust Spray	3e4	0	b5	0	0	
+wl3	Musical coins	E3 Castle of Illusions	3c4	0	b4	0	0	
+wl3	Treasures	E4 The Colossal Hole: Blue Snake Eye (Right)	3e7	0	b3	0	0	
+wl3	Treasures	E4 The Colossal Hole: Pump	3e4	0	b1	0	0	
+wl3	Treasures	E4 The Colossal Hole: Winged Boots	3e0	0	b0	0	0	
+wl3	Treasures	E4 The Colossal Hole: Toy Train	3ea	0	b4	0	0	
+wl3	Musical coins	E4 The Colossal Hole	3c4	0	b5	0	0	
+wl3	Treasures	E5 The Warped Void: Valve	3e6	0	b1	0	0	
+wl3	Treasures	E5 The Warped Void: Crayon (Brown)	3ea	0	b7	0	0	
+wl3	Treasures	E5 The Warped Void: Blood	3e6	0	b2	0	0	
+wl3	Treasures	E5 The Warped Void: Crest (Heart)	3e9	0	b3	0	0	
+wl3	Musical coins	E5 The Warped Void	3c4	0	b6	0	0	
+wl3	Treasures	E6 The East Crater: Brown Glove	3e0	0	b1	0	0	
+wl3	Treasures	E6 The East Crater: Crest (Diamond)	3e9	0	b4	0	0	
+wl3	Treasures	E6 The East Crater: Night Vision Scope	3e4	0	b3	0	0	
+wl3	Treasures	E6 The East Crater: Gloom	3e9	0	b5	0	0	
+wl3	Musical coins	E6 The East Crater	3c4	0	b7	0	0	
+wl3	Treasures	E7 Forest of Fear: Pocket Mirror	3e1	0	b4	0	0	
+wl3	Treasures	E7 Forest of Fear: Key Card (Red)	3e5	0	b3	0	0	
+wl3	Treasures	E7 Forest of Fear: Remote Control	3e5	0	b2	0	0	
+wl3	Treasures	E7 Forest of Fear: Key Card (Blue)	3e5	0	b4	0	0	
+wl3	Musical coins	E7 Forest of Fear	3c5	0	b0	0	0	
+wl3	Status	Newest power-up	3c0	0	u8	0	0	wl3.power
+sa1	Story	Sonic	8	0	u16	0	65535	sa1.sonicProgressions
+sa1	Story	Tails	a	0	u16	0	65535	sa1.othersProgressions
+sa1	Story	Knuckles	c	0	u16	0	65535	sa1.othersProgressions
+sa1	Story	Amy	e	0	u16	0	65535	sa1.othersProgressions
+sa1	Chaos Emeralds	Red	1d	0	b0	0	0	
+sa1	Chaos Emeralds	Blue	1d	0	b1	0	0	
+sa1	Chaos Emeralds	Yellow	1d	0	b2	0	0	
+sa1	Chaos Emeralds	Green	1d	0	b3	0	0	
+sa1	Chaos Emeralds	White	1d	0	b4	0	0	
+sa1	Chaos Emeralds	Cyan	1d	0	b5	0	0	
+sa1	Chaos Emeralds	Purple	1d	0	b6	0	0	
+sa1	VS records	Total wins	425	0	u8	0	99	
+sa1	VS records	Total losses	426	0	u8	0	99	
+sa1	Status	Chao garden rings	428	0	u32	0	99999	
+sa2	Unlocks	Cream	1b	0	b0	0	0	
+sa2	Unlocks	Tails	1b	0	b1	0	0	
+sa2	Unlocks	Knuckles	1b	0	b2	0	0	
+sa2	Unlocks	Amy	1b	0	b3	0	0	
+sa2	Unlocks	Tiny Chao Garden	1b	0	b6	0	0	
+sa2	Unlocks	Sound Test	1b	0	b5	0	0	
+sa2	Unlocks	Time Attack Boss	1b	0	b4	0	0	
+sa2	Chaos Emeralds	Sonic: Red	24	0	b0	0	0	
+sa2	Chaos Emeralds	Sonic: Blue	24	0	b1	0	0	
+sa2	Chaos Emeralds	Sonic: Yellow	24	0	b2	0	0	
+sa2	Chaos Emeralds	Sonic: Green	24	0	b3	0	0	
+sa2	Chaos Emeralds	Sonic: White	24	0	b4	0	0	
+sa2	Chaos Emeralds	Sonic: Cyan	24	0	b5	0	0	
+sa2	Chaos Emeralds	Sonic: Purple	24	0	b6	0	0	
+sa2	Chaos Emeralds	Cream: Red	25	0	b0	0	0	
+sa2	Chaos Emeralds	Cream: Blue	25	0	b1	0	0	
+sa2	Chaos Emeralds	Cream: Yellow	25	0	b2	0	0	
+sa2	Chaos Emeralds	Cream: Green	25	0	b3	0	0	
+sa2	Chaos Emeralds	Cream: White	25	0	b4	0	0	
+sa2	Chaos Emeralds	Cream: Cyan	25	0	b5	0	0	
+sa2	Chaos Emeralds	Cream: Purple	25	0	b6	0	0	
+sa2	Chaos Emeralds	Tails: Red	26	0	b0	0	0	
+sa2	Chaos Emeralds	Tails: Blue	26	0	b1	0	0	
+sa2	Chaos Emeralds	Tails: Yellow	26	0	b2	0	0	
+sa2	Chaos Emeralds	Tails: Green	26	0	b3	0	0	
+sa2	Chaos Emeralds	Tails: White	26	0	b4	0	0	
+sa2	Chaos Emeralds	Tails: Cyan	26	0	b5	0	0	
+sa2	Chaos Emeralds	Tails: Purple	26	0	b6	0	0	
+sa2	Chaos Emeralds	Knuckles: Red	27	0	b0	0	0	
+sa2	Chaos Emeralds	Knuckles: Blue	27	0	b1	0	0	
+sa2	Chaos Emeralds	Knuckles: Yellow	27	0	b2	0	0	
+sa2	Chaos Emeralds	Knuckles: Green	27	0	b3	0	0	
+sa2	Chaos Emeralds	Knuckles: White	27	0	b4	0	0	
+sa2	Chaos Emeralds	Knuckles: Cyan	27	0	b5	0	0	
+sa2	Chaos Emeralds	Knuckles: Purple	27	0	b6	0	0	
+sa2	Chaos Emeralds	Amy: Red	28	0	b0	0	0	
+sa2	Chaos Emeralds	Amy: Blue	28	0	b1	0	0	
+sa2	Chaos Emeralds	Amy: Yellow	28	0	b2	0	0	
+sa2	Chaos Emeralds	Amy: Green	28	0	b3	0	0	
+sa2	Chaos Emeralds	Amy: White	28	0	b4	0	0	
+sa2	Chaos Emeralds	Amy: Cyan	28	0	b5	0	0	
+sa2	Chaos Emeralds	Amy: Purple	28	0	b6	0	0	
+sa2	VS records	Total wins	29	0	u8	0	99	
+sa2	VS records	Total losses	2a	0	u8	0	99	
+sa2	VS records	Total draws	2b	0	u8	0	99	
+sa2	Status	Chao garden rings	370	0	u32	0	99999	
+sa3	Unlocks	Sonic	19	0	b0	0	0	
+sa3	Unlocks	Tails	19	0	b2	0	0	
+sa3	Unlocks	Knuckles	19	0	b3	0	0	
+sa3	Unlocks	Cream	19	0	b1	0	0	
+sa3	Unlocks	Amy	19	0	b4	0	0	
+sa3	Unlocks	Sound Test	3d	0	b0	0	0	
+sa3	Unlocks	Time Attack Boss	3d	0	b1	0	0	
+sa3	Unlocks	Secret Hint	3d	0	b2	0	0	
+sa3	Levels	Route 99: Act 1 Clear	33	0	b0	0	0	
+sa3	Levels	Route 99: Act 1 Bronze Medal	3e	0	b0	0	0	
+sa3	Levels	Route 99: Act 1 Silver Medal	3e	0	b1	0	0	
+sa3	Levels	Route 99: Act 1 Gold Medal	3e	0	b2	0	0	
+sa3	Levels	Route 99: Act 2 Clear	33	0	b1	0	0	
+sa3	Levels	Route 99: Act 2 Bronze Medal	3f	0	b0	0	0	
+sa3	Levels	Route 99: Act 2 Silver Medal	3f	0	b1	0	0	
+sa3	Levels	Route 99: Act 2 Gold Medal	3f	0	b2	0	0	
+sa3	Levels	Route 99: Act 3 Clear	33	0	b2	0	0	
+sa3	Levels	Route 99: Act 3 Bronze Medal	40	0	b0	0	0	
+sa3	Levels	Route 99: Act 3 Silver Medal	40	0	b1	0	0	
+sa3	Levels	Route 99: Act 3 Gold Medal	40	0	b2	0	0	
+sa3	Levels	Route 99: Boss Clear	33	0	b3	0	0	
+sa3	Levels	Route 99: Boss Bronze Medal	41	0	b0	0	0	
+sa3	Levels	Route 99: Boss Silver Medal	41	0	b1	0	0	
+sa3	Levels	Route 99: Boss Gold Medal	41	0	b2	0	0	
+sa3	Chao	Route 99: Chao 1	1e	0	b0	0	0	
+sa3	Chao	Route 99: Chao 2	1e	0	b1	0	0	
+sa3	Chao	Route 99: Chao 3	1e	0	b2	0	0	
+sa3	Chao	Route 99: Chao 4	1e	0	b3	0	0	
+sa3	Chao	Route 99: Chao 5	1e	0	b4	0	0	
+sa3	Chao	Route 99: Chao 6	1e	0	b5	0	0	
+sa3	Chao	Route 99: Chao 7	1e	0	b6	0	0	
+sa3	Chao	Route 99: Chao 8	1e	0	b7	0	0	
+sa3	Chao	Route 99: Chao 9	1f	0	b0	0	0	
+sa3	Chao	Route 99: Chao 10	1f	0	b1	0	0	
+sa3	Special keys	Route 99	2c	0	u8	0	9	
+sa3	Levels	Sunset Hill: Act 1 Clear	34	0	b0	0	0	
+sa3	Levels	Sunset Hill: Act 2 Clear	34	0	b1	0	0	
+sa3	Levels	Sunset Hill: Act 3 Clear	34	0	b2	0	0	
+sa3	Levels	Sunset Hill: Boss Clear	34	0	b3	0	0	
+sa3	Levels	Sunset Hill: Boss Bronze Medal	45	0	b0	0	0	
+sa3	Levels	Sunset Hill: Boss Silver Medal	45	0	b1	0	0	
+sa3	Levels	Sunset Hill: Boss Gold Medal	45	0	b2	0	0	
+sa3	Chao	Sunset Hill: Chao 3	1f	0	b2	0	0	
+sa3	Chao	Sunset Hill: Chao 4	1f	0	b3	0	0	
+sa3	Chao	Sunset Hill: Chao 5	1f	0	b4	0	0	
+sa3	Chao	Sunset Hill: Chao 6	1f	0	b5	0	0	
+sa3	Chao	Sunset Hill: Chao 7	1f	0	b6	0	0	
+sa3	Chao	Sunset Hill: Chao 8	1f	0	b7	0	0	
+sa3	Chao	Sunset Hill: Chao 9	20	0	b0	0	0	
+sa3	Chao	Sunset Hill: Chao 10	20	0	b1	0	0	
+sa3	Special keys	Sunset Hill	2d	0	u8	0	9	
+sa3	Levels	Ocean Base: Act 1 Clear	35	0	b0	0	0	
+sa3	Levels	Ocean Base: Act 2 Clear	35	0	b1	0	0	
+sa3	Levels	Ocean Base: Act 3 Clear	35	0	b2	0	0	
+sa3	Levels	Ocean Base: Boss Clear	35	0	b3	0	0	
+sa3	Levels	Ocean Base: Boss Bronze Medal	49	0	b0	0	0	
+sa3	Levels	Ocean Base: Boss Silver Medal	49	0	b1	0	0	
+sa3	Levels	Ocean Base: Boss Gold Medal	49	0	b2	0	0	
+sa3	Chao	Ocean Base: Chao 3	20	0	b2	0	0	
+sa3	Chao	Ocean Base: Chao 4	20	0	b3	0	0	
+sa3	Chao	Ocean Base: Chao 5	20	0	b4	0	0	
+sa3	Chao	Ocean Base: Chao 6	20	0	b5	0	0	
+sa3	Chao	Ocean Base: Chao 7	20	0	b6	0	0	
+sa3	Chao	Ocean Base: Chao 8	20	0	b7	0	0	
+sa3	Chao	Ocean Base: Chao 9	21	0	b0	0	0	
+sa3	Chao	Ocean Base: Chao 10	21	0	b1	0	0	
+sa3	Special keys	Ocean Base	2e	0	u8	0	9	
+sa3	Levels	Toy Kingdom: Act 1 Clear	36	0	b0	0	0	
+sa3	Levels	Toy Kingdom: Act 2 Clear	36	0	b1	0	0	
+sa3	Levels	Toy Kingdom: Act 3 Clear	36	0	b2	0	0	
+sa3	Levels	Toy Kingdom: Boss Clear	36	0	b3	0	0	
+sa3	Levels	Toy Kingdom: Boss Bronze Medal	4d	0	b0	0	0	
+sa3	Levels	Toy Kingdom: Boss Silver Medal	4d	0	b1	0	0	
+sa3	Levels	Toy Kingdom: Boss Gold Medal	4d	0	b2	0	0	
+sa3	Chao	Toy Kingdom: Chao 3	21	0	b2	0	0	
+sa3	Chao	Toy Kingdom: Chao 4	21	0	b3	0	0	
+sa3	Chao	Toy Kingdom: Chao 5	21	0	b4	0	0	
+sa3	Chao	Toy Kingdom: Chao 6	21	0	b5	0	0	
+sa3	Chao	Toy Kingdom: Chao 7	21	0	b6	0	0	
+sa3	Chao	Toy Kingdom: Chao 8	21	0	b7	0	0	
+sa3	Chao	Toy Kingdom: Chao 9	22	0	b0	0	0	
+sa3	Chao	Toy Kingdom: Chao 10	22	0	b1	0	0	
+sa3	Special keys	Toy Kingdom	2f	0	u8	0	9	
+sa3	Levels	Twinkle Snow: Act 1 Clear	37	0	b0	0	0	
+sa3	Levels	Twinkle Snow: Act 2 Clear	37	0	b1	0	0	
+sa3	Levels	Twinkle Snow: Act 3 Clear	37	0	b2	0	0	
+sa3	Levels	Twinkle Snow: Boss Clear	37	0	b3	0	0	
+sa3	Levels	Twinkle Snow: Boss Bronze Medal	51	0	b0	0	0	
+sa3	Levels	Twinkle Snow: Boss Silver Medal	51	0	b1	0	0	
+sa3	Levels	Twinkle Snow: Boss Gold Medal	51	0	b2	0	0	
+sa3	Chao	Twinkle Snow: Chao 3	22	0	b2	0	0	
+sa3	Chao	Twinkle Snow: Chao 4	22	0	b3	0	0	
+sa3	Chao	Twinkle Snow: Chao 5	22	0	b4	0	0	
+sa3	Chao	Twinkle Snow: Chao 6	22	0	b5	0	0	
+sa3	Chao	Twinkle Snow: Chao 7	22	0	b6	0	0	
+sa3	Chao	Twinkle Snow: Chao 8	22	0	b7	0	0	
+sa3	Chao	Twinkle Snow: Chao 9	23	0	b0	0	0	
+sa3	Chao	Twinkle Snow: Chao 10	23	0	b1	0	0	
+sa3	Special keys	Twinkle Snow	30	0	u8	0	9	
+sa3	Levels	Cyber Track: Act 1 Clear	38	0	b0	0	0	
+sa3	Levels	Cyber Track: Act 2 Clear	38	0	b1	0	0	
+sa3	Levels	Cyber Track: Act 3 Clear	38	0	b2	0	0	
+sa3	Levels	Cyber Track: Boss Clear	38	0	b3	0	0	
+sa3	Levels	Cyber Track: Boss Bronze Medal	55	0	b0	0	0	
+sa3	Levels	Cyber Track: Boss Silver Medal	55	0	b1	0	0	
+sa3	Levels	Cyber Track: Boss Gold Medal	55	0	b2	0	0	
+sa3	Chao	Cyber Track: Chao 3	23	0	b2	0	0	
+sa3	Chao	Cyber Track: Chao 4	23	0	b3	0	0	
+sa3	Chao	Cyber Track: Chao 5	23	0	b4	0	0	
+sa3	Chao	Cyber Track: Chao 6	23	0	b5	0	0	
+sa3	Chao	Cyber Track: Chao 7	23	0	b6	0	0	
+sa3	Chao	Cyber Track: Chao 8	23	0	b7	0	0	
+sa3	Chao	Cyber Track: Chao 9	24	0	b0	0	0	
+sa3	Chao	Cyber Track: Chao 10	24	0	b1	0	0	
+sa3	Special keys	Cyber Track	31	0	u8	0	9	
+sa3	Levels	Chaos Angel: Act 1 Clear	39	0	b0	0	0	
+sa3	Levels	Chaos Angel: Act 2 Clear	39	0	b1	0	0	
+sa3	Levels	Chaos Angel: Act 3 Clear	39	0	b2	0	0	
+sa3	Levels	Chaos Angel: Boss Clear	39	0	b3	0	0	
+sa3	Levels	Chaos Angel: Boss Bronze Medal	59	0	b0	0	0	
+sa3	Levels	Chaos Angel: Boss Silver Medal	59	0	b1	0	0	
+sa3	Levels	Chaos Angel: Boss Gold Medal	59	0	b2	0	0	
+sa3	Chao	Chaos Angel: Chao 3	24	0	b2	0	0	
+sa3	Chao	Chaos Angel: Chao 4	24	0	b3	0	0	
+sa3	Chao	Chaos Angel: Chao 5	24	0	b4	0	0	
+sa3	Chao	Chaos Angel: Chao 6	24	0	b5	0	0	
+sa3	Chao	Chaos Angel: Chao 7	24	0	b6	0	0	
+sa3	Chao	Chaos Angel: Chao 8	24	0	b7	0	0	
+sa3	Chao	Chaos Angel: Chao 9	25	0	b0	0	0	
+sa3	Chao	Chaos Angel: Chao 10	25	0	b1	0	0	
+sa3	Special keys	Chaos Angel	32	0	u8	0	9	
+sa3	VS records	Total wins	64	0	u8	0	99	
+sa3	VS records	Total losses	66	0	u8	0	99	
+sa3	VS records	Total draws	65	0	u8	0	99	
+kirby	Levels	Door 1-1	190d	4c	b0	0	0	
+kirby	Levels	Door 1-2	190d	4c	b1	0	0	
+kirby	Levels	Door 1-3	190d	4c	b2	0	0	
+kirby	Levels	Door 1-4	190d	4c	b3	0	0	
+kirby	Levels	Level 1: Completed	191d	4c	b7	0	0	
+kirby	Levels	Door 2-1	190c	4c	b0	0	0	
+kirby	Levels	Door 2-2	190c	4c	b1	0	0	
+kirby	Levels	Door 2-3	190c	4c	b2	0	0	
+kirby	Levels	Door 2-4	190c	4c	b3	0	0	
+kirby	Levels	Door 2-5	190c	4c	b4	0	0	
+kirby	Levels	Level 2: Completed	191c	4c	b7	0	0	
+kirby	Levels	Door 3-1	190b	4c	b0	0	0	
+kirby	Levels	Door 3-2	190b	4c	b1	0	0	
+kirby	Levels	Door 3-3	190b	4c	b2	0	0	
+kirby	Levels	Door 3-4	190b	4c	b3	0	0	
+kirby	Levels	Door 3-5	190b	4c	b4	0	0	
+kirby	Levels	Door 3-6	190b	4c	b5	0	0	
+kirby	Levels	Level 3: Completed	191b	4c	b7	0	0	
+kirby	Levels	Switch 3-1	1913	4c	b0	0	0	
+kirby	Levels	Switch 3-6	1913	4c	b5	0	0	
+kirby	Levels	Door 4-1	190a	4c	b0	0	0	
+kirby	Levels	Door 4-2	190a	4c	b1	0	0	
+kirby	Levels	Door 4-3	190a	4c	b2	0	0	
+kirby	Levels	Door 4-4	190a	4c	b3	0	0	
+kirby	Levels	Door 4-5	190a	4c	b4	0	0	
+kirby	Levels	Door 4-6	190a	4c	b5	0	0	
+kirby	Levels	Level 4: Completed	191a	4c	b7	0	0	
+kirby	Levels	Switch 4-1	1912	4c	b0	0	0	
+kirby	Levels	Switch 4-3	1912	4c	b2	0	0	
+kirby	Levels	Switch 4-6	1912	4c	b5	0	0	
+kirby	Levels	Door 5-1	1909	4c	b0	0	0	
+kirby	Levels	Door 5-2	1909	4c	b1	0	0	
+kirby	Levels	Door 5-3	1909	4c	b2	0	0	
+kirby	Levels	Door 5-4	1909	4c	b3	0	0	
+kirby	Levels	Door 5-5	1909	4c	b4	0	0	
+kirby	Levels	Door 5-6	1909	4c	b5	0	0	
+kirby	Levels	Level 5: Completed	1919	4c	b7	0	0	
+kirby	Levels	Switch 5-1	1911	4c	b0	0	0	
+kirby	Levels	Switch 5-4	1911	4c	b3	0	0	
+kirby	Levels	Switch 5-5	1911	4c	b4	0	0	
+kirby	Levels	Switch 5-6	1911	4c	b5	0	0	
+kirby	Levels	Door 6-1	1908	4c	b0	0	0	
+kirby	Levels	Door 6-2	1908	4c	b1	0	0	
+kirby	Levels	Door 6-3	1908	4c	b2	0	0	
+kirby	Levels	Door 6-4	1908	4c	b3	0	0	
+kirby	Levels	Door 6-5	1908	4c	b4	0	0	
+kirby	Levels	Door 6-6	1908	4c	b5	0	0	
+kirby	Levels	Level 6: Completed	1918	4c	b7	0	0	
+kirby	Levels	Switch 6-1	1910	4c	b0	0	0	
+kirby	Levels	Switch 6-2	1910	4c	b1	0	0	
+kirby	Levels	Switch 6-3	1910	4c	b2	0	0	
+kirby	Levels	Switch 6-4	1910	4c	b3	0	0	
+kirby	Levels	Switch 6-5	1910	4c	b4	0	0	
+kirby	Levels	Switch 6-6	1910	4c	b5	0	0	
+kirby	Levels	Door 7-1	1907	4c	b0	0	0	
+kirby	Levels	Door 7-2	1907	4c	b1	0	0	
+kirby	Levels	Door 7-3	1907	4c	b2	0	0	
+kirby	Levels	Door 7-4	1907	4c	b3	0	0	
+kirby	Levels	Door 7-5	1907	4c	b4	0	0	
+kirby	Levels	Door 7-6	1907	4c	b5	0	0	
+kirby	Levels	Level 7: Completed	1906	4c	b3	0	0	
+kirby	Levels	Switch 7-1	190f	4c	b0	0	0	
+kirby	Levels	Switch 7-6	190f	4c	b5	0	0	
+soa	Status	Gold	17dc	0	U32	0	99999999	
+soa	Characters	Level	149b	0	u8	1	99	
+soa	Characters	Experience	14b4	0	U32	0	99999999	
+soa	Characters	KOs	149c	0	u8	0	255	
+soa	Characters	HP	14a8	0	U16	0	9999	
+soa	Characters	Max HP	14aa	0	U16	1	9999	
+soa	Characters	MP	149d	0	u8	0	99	
+soa	Characters	Max MP	149e	0	u8	0	99	
+soa	Characters	Spirit	14ac	0	U16	0	99	
+soa	Characters	Max spirit	14ae	0	U16	0	99	
+soa	Characters	Power	14ca	0	U16	0	999	
+soa	Characters	Will	14cc	0	U16	0	999	
+soa	Characters	Vigor	14ce	0	U16	0	999	
+soa	Characters	Agile	14d0	0	U16	0	999	
+soa	Characters	Quick	14d2	0	U16	0	999	
+soa	Super moves	Vyse: Cutlass Fury	14c0	0	b4	0	0	
+soa	Super moves	Vyse: Counterstrike	14c2	0	b2	0	0	
+soa	Super moves	Vyse: Rain of Swords	14c0	0	b5	0	0	
+soa	Super moves	Vyse: Skull Shield	14c2	0	b3	0	0	
+soa	Super moves	Vyse: Pirates' Wrath	14c0	0	b6	0	0	
+soa	Magic	Green rank	14c4	0	u8	0	6	
+soa	Magic	Green experience	14d4	0	U32	0	9999	
+soa	Magic	Sacri	14bc	0	b6	0	0	
+soa	Magic	Sacres	14bc	0	b7	0	0	
+soa	Magic	Sacrum	14bd	0	b0	0	0	
+soa	Magic	Sacrulen	14bd	0	b1	0	0	
+soa	Magic	Noxi	14bd	0	b2	0	0	
+soa	Magic	Noxus	14bd	0	b3	0	0	
+soa	Magic	Red rank	14c5	0	u8	0	6	
+soa	Magic	Red experience	14d8	0	U32	0	9999	
+soa	Magic	Pyri	14be	0	b7	0	0	
+soa	Magic	Pyres	14bf	0	b0	0	0	
+soa	Magic	Pyrum	14bf	0	b1	0	0	
+soa	Magic	Pyrulen	14bf	0	b6	0	0	
+soa	Magic	Increm	14bc	0	b0	0	0	
+soa	Magic	Incremus	14bc	0	b1	0	0	
+soa	Magic	Purple rank	14c6	0	u8	0	6	
+soa	Magic	Purple experience	14dc	0	U32	0	9999	
+soa	Magic	Crystali	14bf	0	b2	0	0	
+soa	Magic	Crystales	14bf	0	b3	0	0	
+soa	Magic	Crystalum	14bf	0	b4	0	0	
+soa	Magic	Crystalen	14bf	0	b5	0	0	
+soa	Magic	Sylenis	14bc	0	b2	0	0	
+soa	Magic	Panika	14bc	0	b3	0	0	
+soa	Magic	Blue rank	14c7	0	u8	0	6	
+soa	Magic	Blue experience	14e0	0	U32	0	9999	
+soa	Magic	Wevli	14be	0	b4	0	0	
+soa	Magic	Wevles	14be	0	b5	0	0	
+soa	Magic	Wevlum	14bf	0	b7	0	0	
+soa	Magic	Wevlen	14be	0	b6	0	0	
+soa	Magic	Quika	14bd	0	b5	0	0	
+soa	Magic	Slipara	14bd	0	b4	0	0	
+soa	Magic	Yellow rank	14c8	0	u8	0	6	
+soa	Magic	Yellow experience	14e4	0	U32	0	9999	
+soa	Magic	Electri	14c0	0	b0	0	0	
+soa	Magic	Electres	14c0	0	b1	0	0	
+soa	Magic	Electrum	14c0	0	b2	0	0	
+soa	Magic	Electrulen	14c0	0	b3	0	0	
+soa	Magic	Driln	14bc	0	b4	0	0	
+soa	Magic	Drilnos	14bc	0	b5	0	0	
+soa	Magic	Silver rank	14c9	0	u8	0	6	
+soa	Magic	Silver experience	14e8	0	U32	0	9999	
+soa	Magic	Curia	14bd	0	b6	0	0	
+soa	Magic	Risan	14bd	0	b7	0	0	
+soa	Magic	Riselem	14be	0	b0	0	0	
+soa	Magic	Eterni	14be	0	b1	0	0	
+soa	Magic	Eternes	14be	0	b2	0	0	
+soa	Magic	Eternum	14be	0	b3	0	0	
+soa	Equipment	Weapon	14a0	0	U16	0	65535	soa.weapons
+soa	Equipment	Armor	14a2	0	U16	0	65535	soa.armors
+soa	Equipment	Accessory	14a4	0	U16	0	65535	soa.accessories
+soa	Equipment	Moon stone	149f	0	u8	0	255	soa.moonStones
+soa	Super moves	Aika: Alpha Storm	151d	0	b0	0	0	
+soa	Super moves	Aika: Delta Shield	151e	0	b4	0	0	
+soa	Super moves	Aika: Lambda Burst	151d	0	b1	0	0	
+soa	Super moves	Aika: Epsilon Mirror	151e	0	b5	0	0	
+soa	Super moves	Aika: Omega Psyclone	151c	0	b7	0	0	
+soa	Super moves	Fina: Lunar Blessing	157a	0	b6	0	0	
+soa	Super moves	Fina: Lunar Glyph	1579	0	b2	0	0	
+soa	Super moves	Fina: Lunar Cleansing	157a	0	b7	0	0	
+soa	Super moves	Fina: Lunar Winds	1579	0	b3	0	0	
+soa	Super moves	Fina: Lunar Light	157b	0	b0	0	0	
+soa	Super moves	Drachma: Tackle	15d5	0	b4	0	0	
+soa	Super moves	Drachma: Spirit Charge	15d7	0	b1	0	0	
+soa	Super moves	Drachma: Hand of Fate	15d5	0	b5	0	0	
+soa	Super moves	Enrique: Royal Blade	1631	0	b6	0	0	
+soa	Super moves	Enrique: Justice Shield	1633	0	b2	0	0	
+soa	Super moves	Enrique: The Judgement	1631	0	b7	0	0	
+soa	Super moves	Gilder: Gunslinger	168e	0	b0	0	0	
+soa	Super moves	Gilder: Aura of Denial	168f	0	b3	0	0	
+soa	Super moves	Gilder: The Claudia	168e	0	b1	0	0	
+soa	Ship	Cannon 1	2a10	0	U16	0	65535	soa.shipWeapons
+soa	Ship	Cannon 2	2a12	0	U16	0	65535	soa.shipWeapons
+soa	Ship	Cannon 3	2a14	0	U16	0	65535	soa.shipWeapons
+soa	Ship	Cannon 4	2a16	0	U16	0	65535	soa.shipWeapons
+soa	Ship	Cannon 5	2a18	0	U16	0	65535	soa.shipWeapons
+soa	Ship	Accessory 1	2a1a	0	U16	0	65535	soa.shipAccessories
+soa	Ship	Accessory 2	2a1c	0	U16	0	65535	soa.shipAccessories
+soa	Ship	Accessory 3	2a1e	0	U16	0	65535	soa.shipAccessories
+soa	Crew	Helmsman: Lawrence	3872	0	b7	0	0	
+soa	Crew	Helmsman: Don	3871	0	b0	0	0	
+soa	Crew	Engineer: Brabham	3871	0	b1	0	0	
+soa	Crew	Engineer: Hans	3871	0	b2	0	0	
+soa	Crew	Gunner: Belle	3871	0	b3	0	0	
+soa	Crew	Gunner: Khazim	3871	0	b4	0	0	
+soa	Crew	Lookout: Tikatika	3871	0	b5	0	0	
+soa	Crew	Lookout: Domingo	3871	0	b6	0	0	
+soa	Crew	Merchant: Osman	3871	0	b7	0	0	
+soa	Crew	Merchant: Kalifa	3870	0	b0	0	0	
+soa	Crew	Builder: Izmael	3870	0	b1	0	0	
+soa	Crew	Builder: Kirala	3870	0	b2	0	0	
+soa	Crew	Cook: Polly	3870	0	b3	0	0	
+soa	Crew	Cook: Urala	3870	0	b4	0	0	
+soa	Crew	Artisan: Ryu-kan	3870	0	b5	0	0	
+soa	Crew	Artisan: Ilchymis	3870	0	b6	0	0	
+soa	Crew	Sailor: Marco	3870	0	b7	0	0	
+soa	Crew	Sailor: Robinson	3877	0	b0	0	0	
+soa	Crew	Jester: Pow	3877	0	b1	0	0	
+soa	Crew	Jester: Merida	3877	0	b2	0	0	
+soa	Crew	Delegate: Moegi	3877	0	b3	0	0	
+soa	Crew	Delegate: Pinta	3877	0	b4	0	0	
+soa	Discoveries	Pirate's Grave	395f	0	b5	0	0	
+soa	Discoveries	Guidestones	395e	0	b5	0	0	
+soa	Discoveries	Sky Coral	395e	0	b0	0	0	
+soa	Discoveries	Silver Moon Pit	395e	0	b7	0	0	
+soa	Discoveries	Topple Rock	3963	0	b5	0	0	
+soa	Discoveries	Wandering Lake	395d	0	b6	0	0	
+soa	Discoveries	Oasis	395c	0	b0	0	0	
+soa	Discoveries	Sandfalls	395d	0	b7	0	0	
+soa	Discoveries	Temple of Pyrynn	3962	0	b4	0	0	
+soa	Discoveries	Beak Rock	395c	0	b6	0	0	
+soa	Discoveries	Sky Anemone	3963	0	b4	0	0	
+soa	Discoveries	Ixa'taka	395f	0	b1	0	0	
+soa	Discoveries	Garpa Fruits	3958	0	b1	0	0	
+soa	Discoveries	The Great Bird	3958	0	b2	0	0	
+soa	Discoveries	Golden Man	395f	0	b4	0	0	
+soa	Discoveries	Gates of Rixis	3958	0	b7	0	0	
+soa	Discoveries	Ixa'takan Palace	395f	0	b0	0	0	
+soa	Discoveries	Ixa'ness Village	3958	0	b6	0	0	
+soa	Discoveries	Mysterious Rings	3958	0	b4	0	0	
+soa	Discoveries	Will o' Wisps	3958	0	b5	0	0	
+soa	Discoveries	Roc's Nest	395e	0	b2	0	0	
+soa	Discoveries	The Giant Throne	3958	0	b3	0	0	
+soa	Discoveries	Lighthouse Ruins	395f	0	b3	0	0	
+soa	Discoveries	Ancient Palace	395e	0	b4	0	0	
+soa	Discoveries	Skull Rock	395d	0	b2	0	0	
+soa	Discoveries	Stone City	395e	0	b3	0	0	
+soa	Discoveries	Ship Graveyard	395d	0	b4	0	0	
+soa	Discoveries	Philosophy Stone	395d	0	b1	0	0	
+soa	Discoveries	Balloon Flower	395c	0	b3	0	0	
+soa	Discoveries	The Lands of Ice	3962	0	b0	0	0	
+soa	Discoveries	Icebird	395f	0	b2	0	0	
+soa	Discoveries	The Frozen Giant	3962	0	b2	0	0	
+soa	Discoveries	Aurora	395e	0	b1	0	0	
+soa	Discoveries	Blimp Wreck	395c	0	b2	0	0	
+soa	Discoveries	Giant Squid Nest	395d	0	b0	0	0	
+soa	Discoveries	Black Moon Stone	3963	0	b0	0	0	
+soa	Discoveries	Yafutoma	3962	0	b1	0	0	
+soa	Discoveries	Uguisu's Nest	3961	0	b0	0	0	
+soa	Discoveries	Guardian Walls	3961	0	b1	0	0	
+soa	Discoveries	Wanderbirds	3959	0	b5	0	0	
+soa	Discoveries	Dheerse	3963	0	b1	0	0	
+soa	Discoveries	Grieveing Prince	395f	0	b7	0	0	
+soa	Discoveries	Spice Island	395c	0	b1	0	0	
+soa	Discoveries	Mystic Orchard	3963	0	b2	0	0	
+soa	Discoveries	Inverse Isle	3963	0	b3	0	0	
+soa	Discoveries	World is Round	3963	0	b7	0	0	
+soa	Discoveries	Ruins of Rolana	395c	0	b4	0	0	
+soa	Discoveries	Southern Cross	3961	0	b2	0	0	
+soa	Discoveries	Rainbow Island	395d	0	b3	0	0	
+soa	Discoveries	Moon Stone Lake	395f	0	b6	0	0	
+soa	Discoveries	Iron Star	3961	0	b3	0	0	
+soa	Discoveries	Alupas	3958	0	b0	0	0	
+soa	Discoveries	Observatory	3959	0	b7	0	0	
+soa	Discoveries	Dancing Lights	3959	0	b4	0	0	
+soa	Discoveries	The Mother Tree	3962	0	b7	0	0	
+soa	Discoveries	The Ghost Ship	3962	0	b3	0	0	
+soa	Discoveries	Flutterflies	395c	0	b5	0	0	
+soa	Discoveries	Eclipse Point	3962	0	b6	0	0	
+soa	Discoveries	Loopers' Nest	395e	0	b6	0	0	
+soa	Discoveries	Flying Machine	3962	0	b5	0	0	
+soa	Discoveries	Valuan Wreckage	395d	0	b5	0	0	
+soa	Discoveries	Rabbats	3959	0	b6	0	0	
+soa	Discoveries	Bottomless Pit	3963	0	b6	0	0	
+soa	Discoveries	Ancient Fish	395c	0	b7	0	0	
+soa	Discoveries	Star Sand	3961	0	b4	0	0	
+soa	Discoveries	Maroon Isle	3961	0	b5	0	0	
+soa	Discoveries	Comma Stone	3961	0	b6	0	0	
+soa	Discoveries	Turtala Pole	3961	0	b7	0	0	
+soa	Discoveries	Wings of Gold	3960	0	b0	0	0	
+soa	Discoveries	Giant's Hammer	3960	0	b1	0	0	
+soa	Discoveries	Tricyclone	3960	0	b2	0	0	
+soa	Discoveries	Map of Ages	3960	0	b3	0	0	
+soa	Discoveries	Balloon Seed	3960	0	b4	0	0	
+soa	Discoveries	Ice Lens	3960	0	b5	0	0	
+soa	Discoveries	Paper Airship	3960	0	b6	0	0	
+soa	Discoveries	Mirage Island	3960	0	b7	0	0	
+soa	Discoveries	Ryuguu Turtle	3967	0	b0	0	0	
+soa	Discoveries	Sky Ladder	3967	0	b1	0	0	
+soa	Discoveries	Ryuguu Island	3967	0	b2	0	0	
+soa	Discoveries	Tomb of Ice	3967	0	b3	0	0	
+soa	Discoveries	Stone Lovers	3967	0	b4	0	0	
+soa	Discoveries	Deep Iron Star	3967	0	b5	0	0	
+soa	Discoveries	Sky Train	3967	0	b6	0	0	
+soa	Discoveries	Flying Flail	3967	0	b7	0	0	
+soa	Discoveries	Rolling Stone	3966	0	b0	0	0	
+soa	Discoveries	Deep Snow	3966	0	b1	0	0	
+soa	Discoveries	Longline	3966	0	b2	0	0	
+soa	Discoveries	Moon Hamachou	3966	0	b3	0	0	
+soa	Status	Cupil's form	17bd	0	U16	0	65535	soa.cupilTypes
+soa	Status	Chams given	17c0	0	u8	0	30	
+soa	Status	Abirik Chams given	17bf	0	u8	0	3	
+soa	Status	Battles won	17d4	0	I16	0	30000	
+soa	Status	Times fled	17d6	0	I16	0	30000	
+soa	Status	Enemies defeated	17e0	0	I32	0	32767	
+soa	Status	Fish caught	4596	0	i32	0	99999999	
+soa	Status	Value of fish caught	459a	0	i32	0	99999999	
+soa	Weapons	Cutlass	17e4	50	inv	0	99	
+soa	Weapons	Pirate Cutlass	17e4	50	inv	1	99	
+soa	Weapons	Sky Cutlass	17e4	50	inv	2	99	
+soa	Weapons	Admiral Cutlass	17e4	50	inv	3	99	
+soa	Weapons	Assassin Blade	17e4	50	inv	4	99	
+soa	Weapons	Thunder Cutlass	17e4	50	inv	5	99	
+soa	Weapons	Iron-cutter	17e4	50	inv	6	99	
+soa	Weapons	Nasr Cutlass	17e4	50	inv	7	99	
+soa	Weapons	Sword of Daccat	17e4	50	inv	8	99	
+soa	Weapons	Hunter's Sword	17e4	50	inv	9	99	
+soa	Weapons	Stonecutter	17e4	50	inv	10	99	
+soa	Weapons	Dream Cutlass	17e4	50	inv	11	99	
+soa	Weapons	Windslicer	17e4	50	inv	12	99	
+soa	Weapons	Vorlik Blade	17e4	50	inv	13	99	
+soa	Weapons	Suiran Blade	17e4	50	inv	14	99	
+soa	Weapons	Soul Sword	17e4	50	inv	15	99	
+soa	Weapons	Boomerang	17e4	50	inv	16	99	
+soa	Weapons	Skywing	17e4	50	inv	17	99	
+soa	Weapons	Scout Wing	17e4	50	inv	18	99	
+soa	Weapons	Ice Splitter	17e4	50	inv	19	99	
+soa	Weapons	Leather Crescent	17e4	50	inv	20	99	
+soa	Weapons	Throwing Blade	17e4	50	inv	21	99	
+soa	Weapons	Hunting Arc	17e4	50	inv	22	99	
+soa	Weapons	Valuarang	17e4	50	inv	23	99	
+soa	Weapons	Yin Wing	17e4	50	inv	24	99	
+soa	Weapons	Dancing Arc	17e4	50	inv	25	99	
+soa	Weapons	Wing of Hope	17e4	50	inv	26	99	
+soa	Weapons	Storm Wing	17e4	50	inv	27	99	
+soa	Weapons	Moon Wing	17e4	50	inv	28	99	
+soa	Weapons	Hydra Wing	17e4	50	inv	29	99	
+soa	Weapons	Grendel Wing	17e4	50	inv	30	99	
+soa	Weapons	Flutter Blade	17e4	50	inv	31	99	
+soa	Weapons	Cupil	17e4	50	inv	32	99	
+soa	Weapons	Cupil Lance	17e4	50	inv	33	99	
+soa	Weapons	Cupil Star	17e4	50	inv	34	99	
+soa	Weapons	Cupicone	17e4	50	inv	35	99	
+soa	Weapons	Cupil Spear	17e4	50	inv	36	99	
+soa	Weapons	Cupil Blade	17e4	50	inv	37	99	
+soa	Weapons	Cupil Sword	17e4	50	inv	38	99	
+soa	Weapons	Cupil Cutlass	17e4	50	inv	39	99	
+soa	Weapons	Cupil Claymore	17e4	50	inv	40	99	
+soa	Weapons	Cupil Cannon	17e4	50	inv	41	99	
+soa	Weapons	Cupil Spike	17e4	50	inv	42	99	
+soa	Weapons	Cupil Weight	17e4	50	inv	43	99	
+soa	Weapons	Cupil Pan	17e4	50	inv	44	99	
+soa	Weapons	Cupil Club	17e4	50	inv	45	99	
+soa	Weapons	Cupil Hammer	17e4	50	inv	46	99	
+soa	Weapons	Final Cupil	17e4	50	inv	47	99	
+soa	Weapons	Artificial Arm	17e4	50	inv	48	99	
+soa	Weapons	Hook Hand	17e4	50	inv	49	99	
+soa	Weapons	Mace Hand	17e4	50	inv	50	99	
+soa	Weapons	Mining Arm	17e4	50	inv	51	99	
+soa	Weapons	Dragon Arm	17e4	50	inv	52	99	
+soa	Weapons	Beak Hand	17e4	50	inv	53	99	
+soa	Weapons	De Loco Drill	17e4	50	inv	54	99	
+soa	Weapons	Excavation Arm	17e4	50	inv	55	99	
+soa	Weapons	Ruin Arm	17e4	50	inv	56	99	
+soa	Weapons	Silver Arm	17e4	50	inv	57	99	
+soa	Weapons	Rapier	17e4	50	inv	58	99	
+soa	Weapons	Stoneblade	17e4	50	inv	59	99	
+soa	Weapons	Imperial Blade	17e4	50	inv	60	99	
+soa	Weapons	Serpent Strike	17e4	50	inv	61	99	
+soa	Weapons	Frostblade	17e4	50	inv	62	99	
+soa	Weapons	Blade of Slumber	17e4	50	inv	63	99	
+soa	Weapons	Gilder's Own	17e4	50	inv	64	99	
+soa	Weapons	Nasr Pistol	17e4	50	inv	65	99	
+soa	Weapons	Warrior's Pistol	17e4	50	inv	66	99	
+soa	Weapons	Valuan Pistol	17e4	50	inv	67	99	
+soa	Weapons	Marksman Gun	17e4	50	inv	68	99	
+soa	Weapons	Daccat Custom	17e4	50	inv	69	99	
+soa	Weapons	Gilder Special	17e4	50	inv	70	99	
+soa	Weapons	Tuna Cutlass	17e4	50	inv	71	99	
+soa	Weapons	Swirlmerang	17e4	50	inv	72	99	
+soa	Weapons	Sky Fang	17e4	50	inv	73	99	
+soa	Weapons	DUMMYBUKI [74]	17e4	50	inv	74	99	
+soa	Weapons	DUMMYBUKI [75]	17e4	50	inv	75	99	
+soa	Weapons	DUMMYBUKI [76]	17e4	50	inv	76	99	
+soa	Weapons	DUMMYBUKI [77]	17e4	50	inv	77	99	
+soa	Weapons	DUMMYBUKI [78]	17e4	50	inv	78	99	
+soa	Weapons	DUMMYBUKI [79]	17e4	50	inv	79	99	
+soa	Armor	Vyse's Uniform	1924	50	inv	80	99	
+soa	Armor	Aika's Shorts	1924	50	inv	81	99	
+soa	Armor	Fina's Robe	1924	50	inv	82	99	
+soa	Armor	Drachma's Shirt	1924	50	inv	83	99	
+soa	Armor	Enrique's Coat	1924	50	inv	84	99	
+soa	Armor	Gilder's Mail	1924	50	inv	85	99	
+soa	Armor	Light Robe	1924	50	inv	86	99	
+soa	Armor	Valuan Uniform	1924	50	inv	87	99	
+soa	Armor	Sailor Uniform	1924	50	inv	88	99	
+soa	Armor	Mystic Dress	1924	50	inv	89	99	
+soa	Armor	Valuan Armor	1924	50	inv	90	99	
+soa	Armor	Elastamor	1924	50	inv	91	99	
+soa	Armor	Raincoat	1924	50	inv	92	99	
+soa	Armor	Nasrean Mail	1924	50	inv	93	99	
+soa	Armor	Ceramic Armor	1924	50	inv	94	99	
+soa	Armor	Agile Robe	1924	50	inv	95	99	
+soa	Armor	Miner's Overalls	1924	50	inv	96	99	
+soa	Armor	Fiber Robe	1924	50	inv	97	99	
+soa	Armor	Golden Armor	1924	50	inv	98	99	
+soa	Armor	Ixa'takan Armor	1924	50	inv	99	99	
+soa	Armor	Naval Uniform	1924	50	inv	100	99	
+soa	Armor	Nasr Uniform	1924	50	inv	101	99	
+soa	Armor	Caravan Armor	1924	50	inv	102	99	
+soa	Armor	Holy Robe	1924	50	inv	103	99	
+soa	Armor	Daccat's Tunic	1924	50	inv	104	99	
+soa	Armor	Battleworn Armor	1924	50	inv	105	99	
+soa	Armor	Miracle Robe	1924	50	inv	106	99	
+soa	Armor	Scale Mail	1924	50	inv	107	99	
+soa	Armor	Soranchu Robe	1924	50	inv	108	99	
+soa	Armor	Long Robe	1924	50	inv	109	99	
+soa	Armor	Captain's Cloak	1924	50	inv	110	99	
+soa	Armor	Blessed Robe	1924	50	inv	111	99	
+soa	Armor	Insulated Mail	1924	50	inv	112	99	
+soa	Armor	Vengeance Armor	1924	50	inv	113	99	
+soa	Armor	Swift Dress	1924	50	inv	114	99	
+soa	Armor	Gaia Cape	1924	50	inv	115	99	
+soa	Armor	Robe of Faith	1924	50	inv	116	99	
+soa	Armor	Plated Armor	1924	50	inv	117	99	
+soa	Armor	Robe of Truth	1924	50	inv	118	99	
+soa	Armor	Berzerker Mail	1924	50	inv	119	99	
+soa	Armor	Light Dress	1924	50	inv	120	99	
+soa	Armor	Focus Robe	1924	50	inv	121	99	
+soa	Armor	Nasr Combat Mail	1924	50	inv	122	99	
+soa	Armor	De Loco Armor	1924	50	inv	123	99	
+soa	Armor	Maiden's Armor	1924	50	inv	124	99	
+soa	Armor	Heavy Armor	1924	50	inv	125	99	
+soa	Armor	Ancient Robe	1924	50	inv	126	99	
+soa	Armor	De Loco Mail	1924	50	inv	127	99	
+soa	Armor	Daccat's Armor	1924	50	inv	128	99	
+soa	Armor	Moss Armor	1924	50	inv	129	99	
+soa	Armor	Moonlight Robe	1924	50	inv	130	99	
+soa	Armor	Silver Armor	1924	50	inv	131	99	
+soa	Armor	Victory Mail	1924	50	inv	132	99	
+soa	Armor	Flame Mantle	1924	50	inv	133	99	
+soa	Armor	Female Armor	1924	50	inv	134	99	
+soa	Armor	Ghost Mail	1924	50	inv	135	99	
+soa	Armor	Light Coat	1924	50	inv	136	99	
+soa	Armor	Fiber Mail	1924	50	inv	137	99	
+soa	Armor	Moon Robe	1924	50	inv	138	99	
+soa	Armor	DUMMYBOUGU [139]	1924	50	inv	139	99	
+soa	Armor	DUMMYBOUGU [140]	1924	50	inv	140	99	
+soa	Armor	DUMMYBOUGU [141]	1924	50	inv	141	99	
+soa	Armor	DUMMYBOUGU [142]	1924	50	inv	142	99	
+soa	Armor	DUMMYBOUGU [143]	1924	50	inv	143	99	
+soa	Armor	DUMMYBOUGU [144]	1924	50	inv	144	99	
+soa	Armor	DUMMYBOUGU [145]	1924	50	inv	145	99	
+soa	Armor	DUMMYBOUGU [146]	1924	50	inv	146	99	
+soa	Armor	DUMMYBOUGU [147]	1924	50	inv	147	99	
+soa	Armor	DUMMYBOUGU [148]	1924	50	inv	148	99	
+soa	Armor	DUMMYBOUGU [149]	1924	50	inv	149	99	
+soa	Armor	DUMMYBOUGU [150]	1924	50	inv	150	99	
+soa	Armor	DUMMYBOUGU [151]	1924	50	inv	151	99	
+soa	Armor	DUMMYBOUGU [152]	1924	50	inv	152	99	
+soa	Armor	DUMMYBOUGU [153]	1924	50	inv	153	99	
+soa	Armor	DUMMYBOUGU [154]	1924	50	inv	154	99	
+soa	Armor	DUMMYBOUGU [155]	1924	50	inv	155	99	
+soa	Armor	DUMMYBOUGU [156]	1924	50	inv	156	99	
+soa	Armor	DUMMYBOUGU [157]	1924	50	inv	157	99	
+soa	Armor	DUMMYBOUGU [158]	1924	50	inv	158	99	
+soa	Armor	DUMMYBOUGU [159]	1924	50	inv	159	99	
+soa	Accessories	Gemstone Ring	1a64	50	inv	160	99	
+soa	Accessories	Prophet's Sand	1a64	50	inv	161	99	
+soa	Accessories	Meditation Ring	1a64	50	inv	162	99	
+soa	Accessories	Moondust Ring	1a64	50	inv	163	99	
+soa	Accessories	Lover's Ring	1a64	50	inv	164	99	
+soa	Accessories	Jade Swirl Ring	1a64	50	inv	165	99	
+soa	Accessories	Cupil Ring	1a64	50	inv	166	99	
+soa	Accessories	Warrior's Heart	1a64	50	inv	167	99	
+soa	Accessories	Throkryn's Scale	1a64	50	inv	168	99	
+soa	Accessories	Thryllak's Scale	1a64	50	inv	169	99	
+soa	Accessories	Marocca's Shell	1a64	50	inv	170	99	
+soa	Accessories	Burocca's Shell	1a64	50	inv	171	99	
+soa	Accessories	Crylhound's Claw	1a64	50	inv	172	99	
+soa	Accessories	Hunter's Hand	1a64	50	inv	173	99	
+soa	Accessories	Thief's Aura	1a64	50	inv	174	99	
+soa	Accessories	Quetya Feather	1a64	50	inv	175	99	
+soa	Accessories	Vigoro's Chain	1a64	50	inv	176	99	
+soa	Accessories	Sailor's Buckler	1a64	50	inv	177	99	
+soa	Accessories	Warrior's Rune	1a64	50	inv	178	99	
+soa	Accessories	Ancient Bracer	1a64	50	inv	179	99	
+soa	Accessories	Counter Bracer	1a64	50	inv	180	99	
+soa	Accessories	Defensive Aura	1a64	50	inv	181	99	
+soa	Accessories	Ivy Band	1a64	50	inv	182	99	
+soa	Accessories	Silvite Ring	1a64	50	inv	183	99	
+soa	Accessories	Gem of Fluidity	1a64	50	inv	184	99	
+soa	Accessories	Wind Gem Ring	1a64	50	inv	185	99	
+soa	Accessories	Eye of Truth	1a64	50	inv	186	99	
+soa	Accessories	Revered Voice	1a64	50	inv	187	99	
+soa	Accessories	Everlasting Gem	1a64	50	inv	188	99	
+soa	Accessories	Behemoth's Ring	1a64	50	inv	189	99	
+soa	Accessories	Constitution Gem	1a64	50	inv	190	99	
+soa	Accessories	Nomadic Veil	1a64	50	inv	191	99	
+soa	Accessories	Radiant Fur	1a64	50	inv	192	99	
+soa	Accessories	Sand Storm Ring	1a64	50	inv	193	99	
+soa	Accessories	Skull Cap	1a64	50	inv	194	99	
+soa	Accessories	Mage's Bane	1a64	50	inv	195	99	
+soa	Accessories	Blue Rogue Patch	1a64	50	inv	196	99	
+soa	Accessories	Assassin Ring	1a64	50	inv	197	99	
+soa	Accessories	Stealth Ring	1a64	50	inv	198	99	
+soa	Accessories	Dhabu Hide	1a64	50	inv	199	99	
+soa	Accessories	Ominous Mask	1a64	50	inv	200	99	
+soa	Accessories	Flash Ribbon	1a64	50	inv	201	99	
+soa	Accessories	The Unseen Hand	1a64	50	inv	202	99	
+soa	Accessories	Crescent Amulet	1a64	50	inv	203	99	
+soa	Accessories	Skyseer Goggles	1a64	50	inv	204	99	
+soa	Accessories	Nocturnal Sight	1a64	50	inv	205	99	
+soa	Accessories	Critical Vision	1a64	50	inv	206	99	
+soa	Accessories	Gem of Purity	1a64	50	inv	207	99	
+soa	Accessories	Shard of Purity	1a64	50	inv	208	99	
+soa	Accessories	Fortune Ring	1a64	50	inv	209	99	
+soa	Accessories	Black Map	1a64	50	inv	210	99	
+soa	Accessories	White Map	1a64	50	inv	211	99	
+soa	Accessories	Captain's Hat	1a64	50	inv	212	99	
+soa	Accessories	Mesh Tights	1a64	50	inv	213	99	
+soa	Accessories	Black Eyepatch	1a64	50	inv	214	99	
+soa	Accessories	Silver Veil	1a64	50	inv	215	99	
+soa	Accessories	Imperial Crest	1a64	50	inv	216	99	
+soa	Accessories	Gilder's Amulet	1a64	50	inv	217	99	
+soa	Accessories	Valuan Medallion	1a64	50	inv	218	99	
+soa	Accessories	Immunity Ring	1a64	50	inv	219	99	
+soa	Accessories	Thermo Ring	1a64	50	inv	220	99	
+soa	Accessories	Slayer Ring	1a64	50	inv	221	99	
+soa	Accessories	Chance Ring	1a64	50	inv	222	99	
+soa	Accessories	DUMMYACCESARRY [223]	1a64	50	inv	223	99	
+soa	Accessories	DUMMYACCESARRY [224]	1a64	50	inv	224	99	
+soa	Accessories	DUMMYACCESARRY [225]	1a64	50	inv	225	99	
+soa	Accessories	DUMMYACCESARRY [226]	1a64	50	inv	226	99	
+soa	Accessories	DUMMYACCESARRY [227]	1a64	50	inv	227	99	
+soa	Accessories	DUMMYACCESARRY [228]	1a64	50	inv	228	99	
+soa	Accessories	DUMMYACCESARRY [229]	1a64	50	inv	229	99	
+soa	Accessories	DUMMYACCESARRY [230]	1a64	50	inv	230	99	
+soa	Accessories	DUMMYACCESARRY [231]	1a64	50	inv	231	99	
+soa	Accessories	DUMMYACCESARRY [232]	1a64	50	inv	232	99	
+soa	Accessories	DUMMYACCESARRY [233]	1a64	50	inv	233	99	
+soa	Accessories	DUMMYACCESARRY [234]	1a64	50	inv	234	99	
+soa	Accessories	DUMMYACCESARRY [235]	1a64	50	inv	235	99	
+soa	Accessories	DUMMYACCESARRY [236]	1a64	50	inv	236	99	
+soa	Accessories	DUMMYACCESARRY [237]	1a64	50	inv	237	99	
+soa	Accessories	DUMMYACCESARRY [238]	1a64	50	inv	238	99	
+soa	Accessories	DUMMYACCESARRY [239]	1a64	50	inv	239	99	
+soa	Items	Sacri Crystal	1ba4	50	inv	240	99	
+soa	Items	Sacres Crystal	1ba4	50	inv	241	99	
+soa	Items	Sacrum Crystal	1ba4	50	inv	242	99	
+soa	Items	Sacrulen Crystal	1ba4	50	inv	243	99	
+soa	Items	Magic Droplet	1ba4	50	inv	244	99	
+soa	Items	Magic Dew	1ba4	50	inv	245	99	
+soa	Items	Aura of Valor	1ba4	50	inv	246	99	
+soa	Items	Soul Crystal	1ba4	50	inv	247	99	
+soa	Items	Unholy Dagger	1ba4	50	inv	248	99	
+soa	Items	Curia Crystal	1ba4	50	inv	249	99	
+soa	Items	Risan Crystal	1ba4	50	inv	250	99	
+soa	Items	Riselem Crystal	1ba4	50	inv	251	99	
+soa	Items	Glyph of Might	1ba4	50	inv	252	99	
+soa	Items	Glyph of Speed	1ba4	50	inv	253	99	
+soa	Items	Healing Salve	1ba4	50	inv	254	99	
+soa	Items	Chalice of Blood	1ba4	50	inv	255	99	
+soa	Items	Windsong Orb	1ba4	50	inv	256	99	
+soa	Items	Winter Orb	1ba4	50	inv	257	99	
+soa	Items	Moonberry	1ba4	50	inv	258	99	
+soa	Items	Cham	1ba4	50	inv	259	99	
+soa	Items	Paranta Seed	1ba4	50	inv	260	99	
+soa	Items	Icyl Seed	1ba4	50	inv	261	99	
+soa	Items	Zaal Seed	1ba4	50	inv	262	99	
+soa	Items	Dexus Seed	1ba4	50	inv	263	99	
+soa	Items	Sylph Seed	1ba4	50	inv	264	99	
+soa	Items	Vidal Seed	1ba4	50	inv	265	99	
+soa	Items	Magus Seed	1ba4	50	inv	266	99	
+soa	Items	Pyri Box	1ba4	50	inv	267	99	
+soa	Items	Pyrum Box	1ba4	50	inv	268	99	
+soa	Items	Crystales Box	1ba4	50	inv	269	99	
+soa	Items	Crystalen Box	1ba4	50	inv	270	99	
+soa	Items	Wevles Box	1ba4	50	inv	271	99	
+soa	Items	Wevlen Box	1ba4	50	inv	272	99	
+soa	Items	Electri Box	1ba4	50	inv	273	99	
+soa	Items	Electrum Box	1ba4	50	inv	274	99	
+soa	Items	Sacri Box	1ba4	50	inv	275	99	
+soa	Items	Sacrum Box	1ba4	50	inv	276	99	
+soa	Items	Riselem Box	1ba4	50	inv	277	99	
+soa	Items	Sylenis Box	1ba4	50	inv	278	99	
+soa	Items	Panika Box	1ba4	50	inv	279	99	
+soa	Items	Driln Box	1ba4	50	inv	280	99	
+soa	Items	Slipara Box	1ba4	50	inv	281	99	
+soa	Items	Eternum Box	1ba4	50	inv	282	99	
+soa	Items	Rune of Ill Omen	1ba4	50	inv	283	99	
+soa	Items	Golden Mask	1ba4	50	inv	284	99	
+soa	Items	Sky Sardis	1ba4	50	inv	285	99	
+soa	Items	Red Sardis	1ba4	50	inv	286	99	
+soa	Items	Flying Fish	1ba4	50	inv	287	99	
+soa	Items	Spiked Sunfish	1ba4	50	inv	288	99	
+soa	Items	Abirik Cham	1ba4	50	inv	289	99	
+soa	Items	Chom	1ba4	50	inv	290	99	
+soa	Items	Gold Pollen	1ba4	50	inv	291	99	
+soa	Items	Ilchymix	1ba4	50	inv	292	99	
+soa	Items	Orb of Serenity	1ba4	50	inv	293	99	
+soa	Items	Kabal Skewer	1ba4	50	inv	294	99	
+soa	Items	Mom's Skewer	1ba4	50	inv	295	99	
+soa	Items	Tropica	1ba4	50	inv	296	99	
+soa	Items	Urala's Lunch	1ba4	50	inv	297	99	
+soa	Items	Polly Special	1ba4	50	inv	298	99	
+soa	Items	Magillex Idol	1ba4	50	inv	299	99	
+soa	Items	Pharax Idol	1ba4	50	inv	300	99	
+soa	Items	Euconyx Idol	1ba4	50	inv	301	99	
+soa	Items	DUMMY [302]	1ba4	50	inv	302	99	
+soa	Items	DUMMY [303]	1ba4	50	inv	303	99	
+soa	Items	DUMMY [304]	1ba4	50	inv	304	99	
+soa	Items	Drajik Fish	1ba4	50	inv	305	99	
+soa	Items	Kite Ray	1ba4	50	inv	306	99	
+soa	Items	Stealth Ray	1ba4	50	inv	307	99	
+soa	Items	Spear Squid	1ba4	50	inv	308	99	
+soa	Items	Drill Squid	1ba4	50	inv	309	99	
+soa	Items	Grule	1ba4	50	inv	310	99	
+soa	Items	Rainbow Grule	1ba4	50	inv	311	99	
+soa	Items	Sky Jellyfish	1ba4	50	inv	312	99	
+soa	Items	Silverfish	1ba4	50	inv	313	99	
+soa	Items	Romuhai Fish	1ba4	50	inv	314	99	
+soa	Items	Hamahai Fish	1ba4	50	inv	315	99	
+soa	Items	Nerath Eel	1ba4	50	inv	316	99	
+soa	Items	Great Nerath Eel	1ba4	50	inv	317	99	
+soa	Items	Red Dragon	1ba4	50	inv	318	99	
+soa	Items	Gold Dragon	1ba4	50	inv	319	99	
+soa	Key items	Green Crystal	1ce4	50	inv	320	99	
+soa	Key items	Red Crystal	1ce4	50	inv	321	99	
+soa	Key items	Purple Crystal	1ce4	50	inv	322	99	
+soa	Key items	Blue Crystal	1ce4	50	inv	323	99	
+soa	Key items	Yellow Crystal	1ce4	50	inv	324	99	
+soa	Key items	GINGESSHO	1ce4	50	inv	325	99	
+soa	Key items	Green Moon Stone	1ce4	50	inv	326	99	
+soa	Key items	Red Moon Stone	1ce4	50	inv	327	99	
+soa	Key items	Purple MoonStone	1ce4	50	inv	328	99	
+soa	Key items	Blue Moon Stone	1ce4	50	inv	329	99	
+soa	Key items	Yellow MoonStone	1ce4	50	inv	330	99	
+soa	Key items	Silver MoonStone	1ce4	50	inv	331	99	
+soa	Key items	Underwater Suit	1ce4	50	inv	332	99	
+soa	Key items	Note in a Bottle	1ce4	50	inv	333	99	
+soa	Key items	Cannon Room Key	1ce4	50	inv	334	99	
+soa	Key items	Ship Schematics	1ce4	50	inv	335	99	
+soa	Key items	Gonzales' Map	1ce4	50	inv	336	99	
+soa	Key items	Pedro's Map	1ce4	50	inv	337	99	
+soa	Key items	ALFONSO'S KEY	1ce4	50	inv	338	99	
+soa	Key items	Golden Man's Eye	1ce4	50	inv	339	99	
+soa	Key items	Great Bird's Eye	1ce4	50	inv	340	99	
+soa	Key items	Raw Moon Stone	1ce4	50	inv	341	99	
+soa	Key items	Daccat's Coin	1ce4	50	inv	342	99	
+soa	Key items	SISIKABAB	1ce4	50	inv	343	99	
+soa	Key items	Kabal	1ce4	50	inv	344	99	
+soa	Key items	Gentum	1ce4	50	inv	345	99	
+soa	Key items	Khale	1ce4	50	inv	346	99	
+soa	Key items	CHO SISIKABAB	1ce4	50	inv	347	99	
+soa	Key items	Valuan Passport	1ce4	50	inv	348	99	
+soa	Key items	Moon Stone Fuel	1ce4	50	inv	349	99	
+soa	Key items	Clara's Purse	1ce4	50	inv	350	99	
+soa	Key items	Book of Polarity	1ce4	50	inv	351	99	
+soa	Key items	Velorium [352]	1ce4	50	inv	352	99	
+soa	Key items	Velorium [353]	1ce4	50	inv	353	99	
+soa	Key items	SAISYUHEIKI3	1ce4	50	inv	354	99	
+soa	Key items	Harbor Key	1ce4	50	inv	355	99	
+soa	Key items	Magic Cannon	1ce4	50	inv	356	99	
+soa	Key items	Wages	1ce4	50	inv	357	99	
+soa	Key items	Grapor Meat	1ce4	50	inv	358	99	
+soa	Key items	Domingo's Title	1ce4	50	inv	359	99	
+soa	Key items	Moonfish	1ce4	50	inv	360	99	
+soa	Key items	Black Spot [361]	1ce4	50	inv	361	99	
+soa	Key items	Black Spot [362]	1ce4	50	inv	362	99	
+soa	Key items	Black Spot [363]	1ce4	50	inv	363	99	
+soa	Key items	Black Spot [364]	1ce4	50	inv	364	99	
+soa	Key items	DUMMYCLEAR [365]	1ce4	50	inv	365	99	
+soa	Key items	DUMMYCLEAR [366]	1ce4	50	inv	366	99	
+soa	Key items	DUMMYCLEAR [367]	1ce4	50	inv	367	99	
+soa	Key items	DUMMYCLEAR [368]	1ce4	50	inv	368	99	
+soa	Key items	DUMMYCLEAR [369]	1ce4	50	inv	369	99	
+soa	Key items	DUMMYCLEAR [370]	1ce4	50	inv	370	99	
+soa	Key items	DUMMYCLEAR [371]	1ce4	50	inv	371	99	
+soa	Key items	DUMMYCLEAR [372]	1ce4	50	inv	372	99	
+soa	Key items	DUMMYCLEAR [373]	1ce4	50	inv	373	99	
+soa	Key items	DUMMYCLEAR [374]	1ce4	50	inv	374	99	
+soa	Key items	DUMMYCLEAR [375]	1ce4	50	inv	375	99	
+soa	Key items	DUMMYCLEAR [376]	1ce4	50	inv	376	99	
+soa	Key items	DUMMYCLEAR [377]	1ce4	50	inv	377	99	
+soa	Key items	DUMMYCLEAR [378]	1ce4	50	inv	378	99	
+soa	Key items	DUMMYCLEAR [379]	1ce4	50	inv	379	99	
+soa	Key items	DUMMYCLEAR [380]	1ce4	50	inv	380	99	
+soa	Key items	DUMMYCLEAR [381]	1ce4	50	inv	381	99	
+soa	Key items	DUMMYCLEAR [382]	1ce4	50	inv	382	99	
+soa	Key items	DUMMYCLEAR [383]	1ce4	50	inv	383	99	
+soa	Key items	DUMMYCLEAR [384]	1ce4	50	inv	384	99	
+soa	Key items	DUMMYCLEAR [385]	1ce4	50	inv	385	99	
+soa	Key items	DUMMYCLEAR [386]	1ce4	50	inv	386	99	
+soa	Key items	DUMMYCLEAR [387]	1ce4	50	inv	387	99	
+soa	Key items	DUMMYCLEAR [388]	1ce4	50	inv	388	99	
+soa	Key items	DUMMYCLEAR [389]	1ce4	50	inv	389	99	
+soa	Key items	DUMMYCLEAR [390]	1ce4	50	inv	390	99	
+soa	Key items	DUMMYCLEAR [391]	1ce4	50	inv	391	99	
+soa	Key items	DUMMYCLEAR [392]	1ce4	50	inv	392	99	
+soa	Key items	DUMMYCLEAR [393]	1ce4	50	inv	393	99	
+soa	Key items	DUMMYCLEAR [394]	1ce4	50	inv	394	99	
+soa	Key items	DUMMYCLEAR [395]	1ce4	50	inv	395	99	
+soa	Key items	DUMMYCLEAR [396]	1ce4	50	inv	396	99	
+soa	Key items	DUMMYCLEAR [397]	1ce4	50	inv	397	99	
+soa	Key items	DUMMYCLEAR [398]	1ce4	50	inv	398	99	
+soa	Key items	DUMMYCLEAR [399]	1ce4	50	inv	399	99	
+soa	Ship items	Bomb	1e24	1e	inv	480	99	
+soa	Ship items	Big Bomb	1e24	1e	inv	481	99	
+soa	Ship items	Concussion Bomb	1e24	1e	inv	482	99	
+soa	Ship items	Shredder Bomb	1e24	1e	inv	483	99	
+soa	Ship items	Pyro Bomb	1e24	1e	inv	484	99	
+soa	Ship items	Frost Bomb	1e24	1e	inv	485	99	
+soa	Ship items	Silencer Bomb	1e24	1e	inv	486	99	
+soa	Ship items	Thunder Bomb	1e24	1e	inv	487	99	
+soa	Ship items	Electro Bomb	1e24	1e	inv	488	99	
+soa	Ship items	Wave Bomb	1e24	1e	inv	489	99	
+soa	Ship items	Repair Kit	1e24	1e	inv	490	99	
+soa	Ship items	Deluxe Kit	1e24	1e	inv	491	99	
+soa	Ship items	Magic Kit	1e24	1e	inv	492	99	
+soa	Ship items	Complete Kit	1e24	1e	inv	493	99	
+soa	Ship items	Gear Grease	1e24	1e	inv	494	99	
+soa	Ship items	Thermal Grease	1e24	1e	inv	495	99	
+soa	Ship items	Captain's Stripe	1e24	1e	inv	496	99	
+soa	Ship items	Apa Wax	1e24	1e	inv	497	99	
+soa	Ship items	Apo Wax	1e24	1e	inv	498	99	
+soa	Ship items	Speed Wax	1e24	1e	inv	499	99	
+soa	Ship items	Hybrid Wax	1e24	1e	inv	500	99	
+soa	Ship items	Heat Sensor	1e24	1e	inv	501	99	
+soa	Ship items	Rudder Grease	1e24	1e	inv	502	99	
+soa	Ship items	Machine Oil	1e24	1e	inv	503	99	
+soa	Ship items	Light Alloy	1e24	1e	inv	504	99	
+soa	Ship items	Hex Shell	1e24	1e	inv	505	99	
+soa	Ship items	Magic Shell	1e24	1e	inv	506	99	
+soa	Ship items	Gold Bullion	1e24	1e	inv	507	99	
+soa	Ship items	Crystal Ball	1e24	1e	inv	508	99	
+soa	Ship items	Magic Cannon	1e24	1e	inv	509	99	
+soa	Ship weapons	Main Cannon	1e9c	28	inv	400	99	
+soa	Ship weapons	Standard Cannon	1e9c	28	inv	401	99	
+soa	Ship weapons	Heavy Cannon	1e9c	28	inv	402	99	
+soa	Ship weapons	G-Type Cannon	1e9c	28	inv	403	99	
+soa	Ship weapons	B-Type Cannon	1e9c	28	inv	404	99	
+soa	Ship weapons	Prototype Cannon	1e9c	28	inv	405	99	
+soa	Ship weapons	Advanced Cannon	1e9c	28	inv	406	99	
+soa	Ship weapons	Yamato Spirit	1e9c	28	inv	407	99	
+soa	Ship weapons	Ancient Cannon	1e9c	28	inv	408	99	
+soa	Ship weapons	X Cannon	1e9c	28	inv	409	99	
+soa	Ship weapons	3'Cannon	1e9c	28	inv	418	99	
+soa	Ship weapons	5'Cannon	1e9c	28	inv	419	99	
+soa	Ship weapons	Light Torpedo	1e9c	28	inv	420	99	
+soa	Ship weapons	Guided Torpedo	1e9c	28	inv	421	99	
+soa	Ship weapons	Shock Torpedo	1e9c	28	inv	422	99	
+soa	Ship weapons	Hunter Torpedo	1e9c	28	inv	423	99	
+soa	Ship weapons	Valuan Torpedo	1e9c	28	inv	424	99	
+soa	Ship weapons	Heavy Torpedo	1e9c	28	inv	425	99	
+soa	Ship weapons	Serpent Torpedo	1e9c	28	inv	426	99	
+soa	Ship weapons	Flash Torpedo	1e9c	28	inv	427	99	
+soa	Ship weapons	Arcwhale Torpedo	1e9c	28	inv	428	99	
+soa	Ship weapons	Dragon Torpedo	1e9c	28	inv	429	99	
+soa	Ship weapons	Harpoon Cannon	1e9c	28	inv	430	99	
+soa	Ship weapons	MoonStone Cannon	1e9c	28	inv	431	99	
+soa	Ship weapons	Moon Cannon	1e9c	28	inv	432	99	
+soa	Ship weapons	Moon Gun	1e9c	28	inv	433	99	
+soa	Ship weapons	Moon Torpedo	1e9c	28	inv	434	99	
+soa	Ship weapons	Pyril Cannon	1e9c	28	inv	435	99	
+soa	Ship weapons	Wevl Cannon	1e9c	28	inv	436	99	
+soa	Ship weapons	Electril Torpedo	1e9c	28	inv	437	99	
+soa	Ship weapons	Crystil Cannon	1e9c	28	inv	438	99	
+soa	Ship weapons	Kazai Gun	1e9c	28	inv	439	99	
+soa	Ship accessories	Rogue Figure	1f3c	28	inv	440	99	
+soa	Ship accessories	Pryn Figure	1f3c	28	inv	441	99	
+soa	Ship accessories	Pyrynn Figure	1f3c	28	inv	442	99	
+soa	Ship accessories	Arcwhale Figure	1f3c	28	inv	443	99	
+soa	Ship accessories	Quetya Figure	1f3c	28	inv	444	99	
+soa	Ship accessories	Giant Figure	1f3c	28	inv	445	99	
+soa	Ship accessories	Bluheim Figure	1f3c	28	inv	446	99	
+soa	Ship accessories	Goddess Figure	1f3c	28	inv	447	99	
+soa	Ship accessories	Vyse Figure	1f3c	28	inv	448	99	
+soa	Ship accessories	Spherical Figure	1f3c	28	inv	449	99	
+soa	Ship accessories	Engine Cover	1f3c	28	inv	450	99	
+soa	Ship accessories	Turbo Kit	1f3c	28	inv	451	99	
+soa	Ship accessories	Bore-up Kit	1f3c	28	inv	452	99	
+soa	Ship accessories	Twin Propellers	1f3c	28	inv	453	99	
+soa	Ship accessories	Air Intake	1f3c	28	inv	454	99	
+soa	Ship accessories	Twin Turbo	1f3c	28	inv	455	99	
+soa	Ship accessories	Timing Valve	1f3c	28	inv	456	99	
+soa	Ship accessories	Triple Turbo	1f3c	28	inv	457	99	
+soa	Ship accessories	High Torque Kit	1f3c	28	inv	458	99	
+soa	Ship accessories	Double Shaft	1f3c	28	inv	459	99	
+soa	Ship accessories	Armored Deck	1f3c	28	inv	460	99	
+soa	Ship accessories	Steel Deck	1f3c	28	inv	461	99	
+soa	Ship accessories	Slanted Deck	1f3c	28	inv	462	99	
+soa	Ship accessories	Compound Deck	1f3c	28	inv	463	99	
+soa	Ship accessories	Heavy Armor Deck	1f3c	28	inv	464	99	
+soa	Ship accessories	Alloy Deck	1f3c	28	inv	465	99	
+soa	Ship accessories	Dragon Deck	1f3c	28	inv	466	99	
+soa	Ship accessories	Ancient Deck	1f3c	28	inv	467	99	
+soa	Ship accessories	Silver Deck	1f3c	28	inv	468	99	
+soa	Ship accessories	Sparkling Deck	1f3c	28	inv	469	99	
+soa	Ship accessories	Intercom	1f3c	28	inv	470	99	
+soa	Ship accessories	Enhanced Kitchen	1f3c	28	inv	471	99	
+soa	Ship accessories	Floor Heater	1f3c	28	inv	472	99	
+soa	Ship accessories	Air Purifier	1f3c	28	inv	473	99	
+soa	Ship accessories	Yafutoman Alcove	1f3c	28	inv	474	99	
+soa	Ship accessories	Soundproofing	1f3c	28	inv	475	99	
+soa	Ship accessories	Expensive Wheel	1f3c	28	inv	476	99	
+soa	Ship accessories	Chandelier	1f3c	28	inv	477	99	
+soa	Ship accessories	Wooden Doll	1f3c	28	inv	478	99	
+soa	Ship accessories	Indoor Plant	1f3c	28	inv	479	99	
+re0	Status	Difficulty	16af	0	u8	0	255	re0.difficulties
+re0	Rewards	Leech Hunter	16ab	0	b0	0	0	
+re0	Rewards	Closet Key	16ab	0	b1	0	0	
+re0	Rewards	Sub-Machinegun	16ab	0	b2	0	0	
+re0	Rewards	Rocket Launcher	16ab	0	b3	0	0	
+re0	Rewards	Sub-Machinegun Ammo	16aa	0	b0	0	0	
+re0	Rewards	Infinite Handgun Ammo	16ab	0	b7	0	0	
+re0	Rewards	Infinite Hunting Gun Ammo	16ab	0	b6	0	0	
+re0	Rewards	Magnum Revolver	16ab	0	b5	0	0	
+re0	Rewards	Infinite Ammo	16ab	0	b4	0	0	
+re0	Status	Rebecca: health	22c8	0	U32	0	150	
+re0	Status	Rebecca: outfit	16c0	0	u8	0	255	re0.rebeccaOutfits
+re0	Items	Rebecca 1	114b8	0	U16	0	65535	re0.items
+re0	Amounts	Rebecca 1	114ba	0	U16	0	65535	
+re0	Items	Rebecca 2	114bc	0	U16	0	65535	re0.items
+re0	Amounts	Rebecca 2	114be	0	U16	0	65535	
+re0	Items	Rebecca 3	114c0	0	U16	0	65535	re0.items
+re0	Amounts	Rebecca 3	114c2	0	U16	0	65535	
+re0	Items	Rebecca 4	114c4	0	U16	0	65535	re0.items
+re0	Amounts	Rebecca 4	114c6	0	U16	0	65535	
+re0	Items	Rebecca 5	114c8	0	U16	0	65535	re0.items
+re0	Amounts	Rebecca 5	114ca	0	U16	0	65535	
+re0	Items	Rebecca 6	114cc	0	U16	0	65535	re0.items
+re0	Amounts	Rebecca 6	114ce	0	U16	0	65535	
+re0	Status	Billy: health	2388	0	U32	0	250	
+re0	Status	Billy: outfit	16c1	0	u8	0	255	re0.billyOutfits
+re0	Items	Billy 1	114d8	0	U16	0	65535	re0.items
+re0	Amounts	Billy 1	114da	0	U16	0	65535	
+re0	Items	Billy 2	114dc	0	U16	0	65535	re0.items
+re0	Amounts	Billy 2	114de	0	U16	0	65535	
+re0	Items	Billy 3	114e0	0	U16	0	65535	re0.items
+re0	Amounts	Billy 3	114e2	0	U16	0	65535	
+re0	Items	Billy 4	114e4	0	U16	0	65535	re0.items
+re0	Amounts	Billy 4	114e6	0	U16	0	65535	
+re0	Items	Billy 5	114e8	0	U16	0	65535	re0.items
+re0	Amounts	Billy 5	114ea	0	U16	0	65535	
+re0	Items	Billy 6	114ec	0	U16	0	65535	re0.items
+re0	Amounts	Billy 6	114ee	0	U16	0	65535	
+re0	Maps	Train	1726	0	b0	0	0	
+re0	Maps	Training Facility	1726	0	b1	0	0	
+re0	Maps	Facility Basement	1726	0	b2	0	0	
+re0	Maps	Laboratory	1726	0	b3	0	0	
+re0	Maps	Factory	1726	0	b4	0	0	
+re0	Maps	Treatment Plant	1726	0	b5	0	0	
+re0	Files	Player's Manual 1	1725	0	b3	0	0	
+re0	Files	Player's Manual 2	1725	0	b4	0	0	
+re0	Files	Court Order for Transportation	1725	0	b5	0	0	
+re0	Files	Hookshot Operator's Manual	1729	0	b0	0	0	
+re0	Files	Investigation Orders	1725	0	b6	0	0	
+re0	Files	Notice to Supervisors	1725	0	b7	0	0	
+re0	Files	Passenger's Diary	1724	0	b0	0	0	
+re0	Files	Brake Operation Manual	1724	0	b1	0	0	
+re0	Files	Note from Conductor	1724	0	b2	0	0	
+re0	Files	Regulations for Trainees	1724	0	b3	0	0	
+re0	Files	Notice to All Staff	1724	0	b4	0	0	
+re0	Files	Marcus' Diary 1	1724	0	b5	0	0	
+re0	Files	Assistant Director's Diary	1724	0	b6	0	0	
+re0	Files	About the Power Regulator	1724	0	b7	0	0	
+re0	Files	A Verse of Poetry	172b	0	b0	0	0	
+re0	Files	Management Trainee's Diary	172b	0	b1	0	0	
+re0	Files	Microfilm Image	172a	0	b3	0	0	
+re0	Files	Inmates List	172b	0	b3	0	0	
+re0	Files	1st Investigation Unit Notes	172b	0	b4	0	0	
+re0	Files	Marcus' Diary 2	172b	0	b5	0	0	
+re0	Files	Old Photograph	172b	0	b6	0	0	
+re0	Files	Investigator's Report	172b	0	b7	0	0	
+re0	Files	Leech Growth Records	172a	0	b0	0	0	
+re0	Files	Laboratory Manager's Diary	172a	0	b1	0	0	
+re0	Files	B.O.W. Report	172a	0	b2	0	0	
+re0	Files	About Battery Fluid	172a	0	b7	0	0	
+re0	Files	Investigator's Report 2	172a	0	b4	0	0	
+re0	Files	Treatment Plant Manager's Diary	172a	0	b5	0	0	
+re0	Files	Gate Operation Manual	172a	0	b6	0	0	
+wl2	Status	Progression	416	0	u8	0	255	wl2.progressions
+wl2	Status	Stage coins	412	0	C16	0	999	
+wl2	Status	Flagman D.D high score	435	0	C16	0	9999	
+wl2	Unlocked levels	Chapter 1: One Noisy Morning: Story 1	41e	0	b0	0	0	
+wl2	Unlocked levels	Chapter 1: One Noisy Morning: Story 2	41e	0	b1	0	0	
+wl2	Unlocked levels	Chapter 1: One Noisy Morning: Story 3	41e	0	b2	0	0	
+wl2	Unlocked levels	Chapter 1: One Noisy Morning: Story 4	41e	0	b3	0	0	
+wl2	Unlocked levels	Chapter 1: One Noisy Morning: Story 5	41e	0	b4	0	0	
+wl2	Cleared levels	Chapter 1: One Noisy Morning: Story 1	426	0	b0	0	0	
+wl2	Cleared levels	Chapter 1: One Noisy Morning: Story 2	426	0	b1	0	0	
+wl2	Cleared levels	Chapter 1: One Noisy Morning: Story 3	426	0	b2	0	0	
+wl2	Cleared levels	Chapter 1: One Noisy Morning: Story 4	426	0	b3	0	0	
+wl2	Cleared levels	Chapter 1: One Noisy Morning: Story 5	426	0	b4	0	0	
+wl2	Treasures	Chapter 1: One Noisy Morning: Viking Helmet	408	0	b0	0	0	
+wl2	Treasures	Chapter 1: One Noisy Morning: Bed	408	0	b1	0	0	
+wl2	Treasures	Chapter 1: One Noisy Morning: Purple Thing	408	0	b2	0	0	
+wl2	Treasures	Chapter 1: One Noisy Morning: Red Jar	408	0	b3	0	0	
+wl2	Treasures	Chapter 1: One Noisy Morning: Glove	408	0	b4	0	0	
+wl2	Picture panels	Chapter 1: One Noisy Morning: A1	417	0	b0	0	0	
+wl2	Picture panels	Chapter 1: One Noisy Morning: A2	417	0	b1	0	0	
+wl2	Picture panels	Chapter 1: One Noisy Morning: A3	417	0	b2	0	0	
+wl2	Picture panels	Chapter 1: One Noisy Morning: A4	417	0	b3	0	0	
+wl2	Picture panels	Chapter 1: One Noisy Morning: A5	417	0	b4	0	0	
+wl2	Unlocked levels	Chapter 2: SS Tea Cup: Story 1	41e	0	b5	0	0	
+wl2	Unlocked levels	Chapter 2: SS Tea Cup: Story 2	41e	0	b6	0	0	
+wl2	Unlocked levels	Chapter 2: SS Tea Cup: Story 3	41e	0	b7	0	0	
+wl2	Unlocked levels	Chapter 2: SS Tea Cup: Story 4	41f	0	b0	0	0	
+wl2	Unlocked levels	Chapter 2: SS Tea Cup: Story 5	41f	0	b1	0	0	
+wl2	Cleared levels	Chapter 2: SS Tea Cup: Story 1	426	0	b5	0	0	
+wl2	Cleared levels	Chapter 2: SS Tea Cup: Story 2	426	0	b6	0	0	
+wl2	Cleared levels	Chapter 2: SS Tea Cup: Story 3	426	0	b7	0	0	
+wl2	Cleared levels	Chapter 2: SS Tea Cup: Story 4	427	0	b0	0	0	
+wl2	Cleared levels	Chapter 2: SS Tea Cup: Story 5	427	0	b1	0	0	
+wl2	Treasures	Chapter 2: SS Tea Cup: Winged Boot	408	0	b5	0	0	
+wl2	Treasures	Chapter 2: SS Tea Cup: Sword	408	0	b6	0	0	
+wl2	Treasures	Chapter 2: SS Tea Cup: Gem	408	0	b7	0	0	
+wl2	Treasures	Chapter 2: SS Tea Cup: Wing	409	0	b0	0	0	
+wl2	Treasures	Chapter 2: SS Tea Cup: Scroll	409	0	b1	0	0	
+wl2	Picture panels	Chapter 2: SS Tea Cup: A6	417	0	b5	0	0	
+wl2	Picture panels	Chapter 2: SS Tea Cup: A7	417	0	b6	0	0	
+wl2	Picture panels	Chapter 2: SS Tea Cup: A8	417	0	b7	0	0	
+wl2	Picture panels	Chapter 2: SS Tea Cup: A9	418	0	b0	0	0	
+wl2	Picture panels	Chapter 2: SS Tea Cup: A10	418	0	b1	0	0	
+wl2	Unlocked levels	Chapter 3: Maze Woods: Story 1	41f	0	b2	0	0	
+wl2	Unlocked levels	Chapter 3: Maze Woods: Story 2	41f	0	b3	0	0	
+wl2	Unlocked levels	Chapter 3: Maze Woods: Story 3	41f	0	b4	0	0	
+wl2	Unlocked levels	Chapter 3: Maze Woods: Story 4	41f	0	b5	0	0	
+wl2	Unlocked levels	Chapter 3: Maze Woods: Story 5	41f	0	b6	0	0	
+wl2	Cleared levels	Chapter 3: Maze Woods: Story 1	427	0	b2	0	0	
+wl2	Cleared levels	Chapter 3: Maze Woods: Story 2	427	0	b3	0	0	
+wl2	Cleared levels	Chapter 3: Maze Woods: Story 3	427	0	b4	0	0	
+wl2	Cleared levels	Chapter 3: Maze Woods: Story 4	427	0	b5	0	0	
+wl2	Cleared levels	Chapter 3: Maze Woods: Story 5	427	0	b6	0	0	
+wl2	Treasures	Chapter 3: Maze Woods: Seed	409	0	b2	0	0	
+wl2	Treasures	Chapter 3: Maze Woods: Bow	409	0	b3	0	0	
+wl2	Treasures	Chapter 3: Maze Woods: Apple	409	0	b4	0	0	
+wl2	Treasures	Chapter 3: Maze Woods: Mask	409	0	b5	0	0	
+wl2	Treasures	Chapter 3: Maze Woods: Bananas	409	0	b6	0	0	
+wl2	Picture panels	Chapter 3: Maze Woods: B1	418	0	b2	0	0	
+wl2	Picture panels	Chapter 3: Maze Woods: B2	418	0	b3	0	0	
+wl2	Picture panels	Chapter 3: Maze Woods: B3	418	0	b4	0	0	
+wl2	Picture panels	Chapter 3: Maze Woods: B4	418	0	b5	0	0	
+wl2	Picture panels	Chapter 3: Maze Woods: B5	418	0	b6	0	0	
+wl2	Unlocked levels	Chapter 4: In Town: Story 1	41f	0	b7	0	0	
+wl2	Unlocked levels	Chapter 4: In Town: Story 2	420	0	b0	0	0	
+wl2	Unlocked levels	Chapter 4: In Town: Story 3	420	0	b1	0	0	
+wl2	Unlocked levels	Chapter 4: In Town: Story 4	420	0	b2	0	0	
+wl2	Unlocked levels	Chapter 4: In Town: Story 5	420	0	b3	0	0	
+wl2	Cleared levels	Chapter 4: In Town: Story 1	427	0	b7	0	0	
+wl2	Cleared levels	Chapter 4: In Town: Story 2	428	0	b0	0	0	
+wl2	Cleared levels	Chapter 4: In Town: Story 3	428	0	b1	0	0	
+wl2	Cleared levels	Chapter 4: In Town: Story 4	428	0	b2	0	0	
+wl2	Cleared levels	Chapter 4: In Town: Story 5	428	0	b3	0	0	
+wl2	Treasures	Chapter 4: In Town: Ocarina	409	0	b7	0	0	
+wl2	Treasures	Chapter 4: In Town: CD	40a	0	b0	0	0	
+wl2	Treasures	Chapter 4: In Town: Yo-yo	40a	0	b1	0	0	
+wl2	Treasures	Chapter 4: In Town: Pipe	40a	0	b2	0	0	
+wl2	Treasures	Chapter 4: In Town: Moped	40a	0	b3	0	0	
+wl2	Picture panels	Chapter 4: In Town: B6	418	0	b7	0	0	
+wl2	Picture panels	Chapter 4: In Town: B7	419	0	b0	0	0	
+wl2	Picture panels	Chapter 4: In Town: B8	419	0	b1	0	0	
+wl2	Picture panels	Chapter 4: In Town: B9	419	0	b2	0	0	
+wl2	Picture panels	Chapter 4: In Town: B10	419	0	b3	0	0	
+wl2	Unlocked levels	Final Chapter: Syrup Castle: Story 1	420	0	b4	0	0	
+wl2	Unlocked levels	Final Chapter: Syrup Castle: Story 2	420	0	b5	0	0	
+wl2	Unlocked levels	Final Chapter: Syrup Castle: Story 3	420	0	b6	0	0	
+wl2	Unlocked levels	Final Chapter: Syrup Castle: Story 4	420	0	b7	0	0	
+wl2	Unlocked levels	Final Chapter: Syrup Castle: Final Story	421	0	b0	0	0	
+wl2	Cleared levels	Final Chapter: Syrup Castle: Story 1	428	0	b4	0	0	
+wl2	Cleared levels	Final Chapter: Syrup Castle: Story 2	428	0	b5	0	0	
+wl2	Cleared levels	Final Chapter: Syrup Castle: Story 3	428	0	b6	0	0	
+wl2	Cleared levels	Final Chapter: Syrup Castle: Story 4	428	0	b7	0	0	
+wl2	Cleared levels	Final Chapter: Syrup Castle: Final Story	429	0	b0	0	0	
+wl2	Treasures	Final Chapter: Syrup Castle: Cane	40a	0	b4	0	0	
+wl2	Treasures	Final Chapter: Syrup Castle: Cloak	40a	0	b5	0	0	
+wl2	Treasures	Final Chapter: Syrup Castle: Crystal Ball	40a	0	b6	0	0	
+wl2	Treasures	Final Chapter: Syrup Castle: Pendant	40a	0	b7	0	0	
+wl2	Treasures	Final Chapter: Syrup Castle: Crown	40b	0	b0	0	0	
+wl2	Picture panels	Final Chapter: Syrup Castle: C1	419	0	b4	0	0	
+wl2	Picture panels	Final Chapter: Syrup Castle: C2	419	0	b5	0	0	
+wl2	Picture panels	Final Chapter: Syrup Castle: C3	419	0	b6	0	0	
+wl2	Picture panels	Final Chapter: Syrup Castle: C4	419	0	b7	0	0	
+wl2	Picture panels	Final Chapter: Syrup Castle: C5	41a	0	b0	0	0	
+wl2	Unlocked levels	Chapter 2: Invade Wario Castle: Story 1	421	0	b1	0	0	
+wl2	Unlocked levels	Chapter 2: Invade Wario Castle: Story 2	421	0	b2	0	0	
+wl2	Unlocked levels	Chapter 2: Invade Wario Castle: Story 3	421	0	b3	0	0	
+wl2	Unlocked levels	Chapter 2: Invade Wario Castle: Story 4	421	0	b4	0	0	
+wl2	Unlocked levels	Chapter 2: Invade Wario Castle: Final Story	421	0	b5	0	0	
+wl2	Cleared levels	Chapter 2: Invade Wario Castle: Story 1	429	0	b1	0	0	
+wl2	Cleared levels	Chapter 2: Invade Wario Castle: Story 2	429	0	b2	0	0	
+wl2	Cleared levels	Chapter 2: Invade Wario Castle: Story 3	429	0	b3	0	0	
+wl2	Cleared levels	Chapter 2: Invade Wario Castle: Story 4	429	0	b4	0	0	
+wl2	Cleared levels	Chapter 2: Invade Wario Castle: Final Story	429	0	b5	0	0	
+wl2	Treasures	Chapter 2: Invade Wario Castle: Pill	40b	0	b1	0	0	
+wl2	Treasures	Chapter 2: Invade Wario Castle: Lens	40b	0	b2	0	0	
+wl2	Treasures	Chapter 2: Invade Wario Castle: Egg	40b	0	b3	0	0	
+wl2	Treasures	Chapter 2: Invade Wario Castle: Brush	40b	0	b4	0	0	
+wl2	Treasures	Chapter 2: Invade Wario Castle: Daruma	40b	0	b5	0	0	
+wl2	Picture panels	Chapter 2: Invade Wario Castle: C6	41a	0	b1	0	0	
+wl2	Picture panels	Chapter 2: Invade Wario Castle: C7	41a	0	b2	0	0	
+wl2	Picture panels	Chapter 2: Invade Wario Castle: C8	41a	0	b3	0	0	
+wl2	Picture panels	Chapter 2: Invade Wario Castle: C9	41a	0	b4	0	0	
+wl2	Picture panels	Chapter 2: Invade Wario Castle: C10	41a	0	b5	0	0	
+wl2	Unlocked levels	Chapter 2: Go to the cellar: Story 1	421	0	b6	0	0	
+wl2	Unlocked levels	Chapter 2: Go to the cellar: Story 2	421	0	b7	0	0	
+wl2	Unlocked levels	Chapter 2: Go to the cellar: Story 3	422	0	b0	0	0	
+wl2	Unlocked levels	Chapter 2: Go to the cellar: Story 4	422	0	b1	0	0	
+wl2	Unlocked levels	Chapter 2: Go to the cellar: Story 5	422	0	b2	0	0	
+wl2	Cleared levels	Chapter 2: Go to the cellar: Story 1	429	0	b6	0	0	
+wl2	Cleared levels	Chapter 2: Go to the cellar: Story 2	429	0	b7	0	0	
+wl2	Cleared levels	Chapter 2: Go to the cellar: Story 3	42a	0	b0	0	0	
+wl2	Cleared levels	Chapter 2: Go to the cellar: Story 4	42a	0	b1	0	0	
+wl2	Cleared levels	Chapter 2: Go to the cellar: Story 5	42a	0	b2	0	0	
+wl2	Treasures	Chapter 2: Go to the cellar: Torch	40b	0	b6	0	0	
+wl2	Treasures	Chapter 2: Go to the cellar: Green Star	40b	0	b7	0	0	
+wl2	Treasures	Chapter 2: Go to the cellar: Crescent	40c	0	b0	0	0	
+wl2	Treasures	Chapter 2: Go to the cellar: Amulet	40c	0	b1	0	0	
+wl2	Treasures	Chapter 2: Go to the cellar: Horn	40c	0	b2	0	0	
+wl2	Picture panels	Chapter 2: Go to the cellar: D1	41a	0	b6	0	0	
+wl2	Picture panels	Chapter 2: Go to the cellar: D2	41a	0	b7	0	0	
+wl2	Picture panels	Chapter 2: Go to the cellar: D3	41b	0	b0	0	0	
+wl2	Picture panels	Chapter 2: Go to the cellar: D4	41b	0	b1	0	0	
+wl2	Picture panels	Chapter 2: Go to the cellar: D5	41b	0	b2	0	0	
+wl2	Unlocked levels	Chapter 3: Ruins at the Bottom...: Story 1	422	0	b3	0	0	
+wl2	Unlocked levels	Chapter 3: Ruins at the Bottom...: Story 2	422	0	b4	0	0	
+wl2	Unlocked levels	Chapter 3: Ruins at the Bottom...: Story 3	422	0	b5	0	0	
+wl2	Unlocked levels	Chapter 3: Ruins at the Bottom...: Story 4	422	0	b6	0	0	
+wl2	Unlocked levels	Chapter 3: Ruins at the Bottom...: Final Story	422	0	b7	0	0	
+wl2	Cleared levels	Chapter 3: Ruins at the Bottom...: Story 1	42a	0	b3	0	0	
+wl2	Cleared levels	Chapter 3: Ruins at the Bottom...: Story 2	42a	0	b4	0	0	
+wl2	Cleared levels	Chapter 3: Ruins at the Bottom...: Story 3	42a	0	b5	0	0	
+wl2	Cleared levels	Chapter 3: Ruins at the Bottom...: Story 4	42a	0	b6	0	0	
+wl2	Cleared levels	Chapter 3: Ruins at the Bottom...: Final Story	42a	0	b7	0	0	
+wl2	Treasures	Chapter 3: Ruins at the Bottom...: Relic	40c	0	b3	0	0	
+wl2	Treasures	Chapter 3: Ruins at the Bottom...: Trident	40c	0	b4	0	0	
+wl2	Treasures	Chapter 3: Ruins at the Bottom...: Coral	40c	0	b5	0	0	
+wl2	Treasures	Chapter 3: Ruins at the Bottom...: Lightning Bolt	40c	0	b6	0	0	
+wl2	Treasures	Chapter 3: Ruins at the Bottom...: Whale	40c	0	b7	0	0	
+wl2	Picture panels	Chapter 3: Ruins at the Bottom...: D6	41b	0	b3	0	0	
+wl2	Picture panels	Chapter 3: Ruins at the Bottom...: D7	41b	0	b4	0	0	
+wl2	Picture panels	Chapter 3: Ruins at the Bottom...: D8	41b	0	b5	0	0	
+wl2	Picture panels	Chapter 3: Ruins at the Bottom...: D9	41b	0	b6	0	0	
+wl2	Picture panels	Chapter 3: Ruins at the Bottom...: D10	41b	0	b7	0	0	
+wl2	Unlocked levels	Final Chapter: Uncanny Mansion: Story 1	423	0	b0	0	0	
+wl2	Unlocked levels	Final Chapter: Uncanny Mansion: Story 2	423	0	b1	0	0	
+wl2	Unlocked levels	Final Chapter: Uncanny Mansion: Story 3	423	0	b2	0	0	
+wl2	Unlocked levels	Final Chapter: Uncanny Mansion: Story 4	423	0	b3	0	0	
+wl2	Unlocked levels	Final Chapter: Uncanny Mansion: Final Story	423	0	b4	0	0	
+wl2	Cleared levels	Final Chapter: Uncanny Mansion: Story 1	42b	0	b0	0	0	
+wl2	Cleared levels	Final Chapter: Uncanny Mansion: Story 2	42b	0	b1	0	0	
+wl2	Cleared levels	Final Chapter: Uncanny Mansion: Story 3	42b	0	b2	0	0	
+wl2	Cleared levels	Final Chapter: Uncanny Mansion: Story 4	42b	0	b3	0	0	
+wl2	Cleared levels	Final Chapter: Uncanny Mansion: Final Story	42b	0	b4	0	0	
+wl2	Treasures	Final Chapter: Uncanny Mansion: Clock	40d	0	b0	0	0	
+wl2	Treasures	Final Chapter: Uncanny Mansion: Book	40d	0	b1	0	0	
+wl2	Treasures	Final Chapter: Uncanny Mansion: Wine Glass	40d	0	b2	0	0	
+wl2	Treasures	Final Chapter: Uncanny Mansion: Wine Bottle	40d	0	b3	0	0	
+wl2	Treasures	Final Chapter: Uncanny Mansion: Skull	40d	0	b4	0	0	
+wl2	Picture panels	Final Chapter: Uncanny Mansion: E1	41c	0	b0	0	0	
+wl2	Picture panels	Final Chapter: Uncanny Mansion: E2	41c	0	b1	0	0	
+wl2	Picture panels	Final Chapter: Uncanny Mansion: E3	41c	0	b2	0	0	
+wl2	Picture panels	Final Chapter: Uncanny Mansion: E4	41c	0	b3	0	0	
+wl2	Picture panels	Final Chapter: Uncanny Mansion: E5	41c	0	b4	0	0	
+wl2	Unlocked levels	Final Chapter: Mysterious Factory!: Story 1	423	0	b5	0	0	
+wl2	Unlocked levels	Final Chapter: Mysterious Factory!: Story 2	423	0	b6	0	0	
+wl2	Unlocked levels	Final Chapter: Mysterious Factory!: Story 3	423	0	b7	0	0	
+wl2	Unlocked levels	Final Chapter: Mysterious Factory!: Story 4	424	0	b0	0	0	
+wl2	Unlocked levels	Final Chapter: Mysterious Factory!: Final Story	424	0	b1	0	0	
+wl2	Cleared levels	Final Chapter: Mysterious Factory!: Story 1	42b	0	b5	0	0	
+wl2	Cleared levels	Final Chapter: Mysterious Factory!: Story 2	42b	0	b6	0	0	
+wl2	Cleared levels	Final Chapter: Mysterious Factory!: Story 3	42b	0	b7	0	0	
+wl2	Cleared levels	Final Chapter: Mysterious Factory!: Story 4	42c	0	b0	0	0	
+wl2	Cleared levels	Final Chapter: Mysterious Factory!: Final Story	42c	0	b1	0	0	
+wl2	Treasures	Final Chapter: Mysterious Factory!: Computer	40d	0	b5	0	0	
+wl2	Treasures	Final Chapter: Mysterious Factory!: Gear	40d	0	b6	0	0	
+wl2	Treasures	Final Chapter: Mysterious Factory!: Hourglass	40d	0	b7	0	0	
+wl2	Treasures	Final Chapter: Mysterious Factory!: Snow Globe	40e	0	b0	0	0	
+wl2	Treasures	Final Chapter: Mysterious Factory!: Game Boy	40e	0	b1	0	0	
+wl2	Picture panels	Final Chapter: Mysterious Factory!: E6	41c	0	b5	0	0	
+wl2	Picture panels	Final Chapter: Mysterious Factory!: E7	41c	0	b6	0	0	
+wl2	Picture panels	Final Chapter: Mysterious Factory!: E8	41c	0	b7	0	0	
+wl2	Picture panels	Final Chapter: Mysterious Factory!: E9	41d	0	b0	0	0	
+wl2	Picture panels	Final Chapter: Mysterious Factory!: E10	41d	0	b1	0	0	
+wl2	Unlocked levels	The Really Final Chapter: Time Attack	424	0	b2	0	0	
+wl1	Status	Progression	17	40	u8	0	255	wl1.progressions
+wl1	Status	Current course	4	40	u8	0	255	wl1.courses
+wl1	Status	Lives	9	40	c8	0	99	
+wl1	Status	Hearts	8	40	c8	0	99	
+wl1	Status	Power-up	a	40	u8	0	255	wl1.hats
+wl1	Treasures	Treasure A: Golden Horn	e	40	b5	0	0	
+wl1	Treasures	Treasure B: Harp	f	40	b3	0	0	
+wl1	Treasures	Treasure C: Crown	e	40	b1	0	0	
+wl1	Treasures	Treasure D: Shield	f	40	b4	0	0	
+wl1	Treasures	Treasure E: Bell	f	40	b7	0	0	
+wl1	Treasures	Treasure F: Lamp	e	40	b3	0	0	
+wl1	Treasures	Treasure G: Crystal Ball	f	40	b5	0	0	
+wl1	Treasures	Treasure H: Chalice	e	40	b7	0	0	
+wl1	Treasures	Treasure I: Dagger	e	40	b2	0	0	
+wl1	Treasures	Treasure J: Axe	f	40	b6	0	0	
+wl1	Treasures	Treasure K: Football	f	40	b2	0	0	
+wl1	Treasures	Treasure L: Idol	f	40	b1	0	0	
+wl1	Treasures	Treasure M: Golden Glove	f	40	b0	0	0	
+wl1	Treasures	Treasure N: Whale	e	40	b6	0	0	
+wl1	Treasures	Treasure O: Diamond Ring	e	40	b4	0	0	
+wl1	Status	Checkpoint course	16	40	u8	0	255	wl1.courses
+wl1	Levels	Rice Beach: Course 01	b	40	b0	0	0	
+wl1	Levels	Rice Beach: Course 02	b	40	b1	0	0	
+wl1	Levels	Rice Beach: Course 03	b	40	b2	0	0	
+wl1	Levels	Rice Beach: Course 03'	b	40	b3	0	0	
+wl1	Levels	Rice Beach: Course 04	b	40	b4	0	0	
+wl1	Levels	Rice Beach: Course 05	b	40	b5	0	0	
+wl1	Levels	Rice Beach: Course 06	b	40	b6	0	0	
+wl1	Levels	Mt. Teapot: Course 07	c	40	b0	0	0	
+wl1	Levels	Mt. Teapot: Course 08	c	40	b1	0	0	
+wl1	Levels	Mt. Teapot: Course 08'	c	40	b2	0	0	
+wl1	Levels	Mt. Teapot: Course 09	c	40	b3	0	0	
+wl1	Levels	Mt. Teapot: Course 10	c	40	b4	0	0	
+wl1	Levels	Mt. Teapot: Course 11	c	40	b5	0	0	
+wl1	Levels	Mt. Teapot: Course 12	c	40	b6	0	0	
+wl1	Levels	Mt. Teapot: Course 13	c	40	b7	0	0	
+wl1	Levels	Sherbet Island: Course 14	13	40	b0	0	0	
+wl1	Levels	Sherbet Island: Course 15	13	40	b1	0	0	
+wl1	Levels	Sherbet Island: Course 15'	13	40	b2	0	0	
+wl1	Levels	Sherbet Island: Course 16	13	40	b3	0	0	
+wl1	Levels	Sherbet Island: Course 16'	13	40	b4	0	0	
+wl1	Levels	Sherbet Island: Course 17	13	40	b5	0	0	
+wl1	Levels	Sherbet Island: Course 18	13	40	b6	0	0	
+wl1	Levels	Sherbet Island: Course 19	13	40	b7	0	0	
+wl1	Levels	Stove Canyon: Course 20	10	40	b0	0	0	
+wl1	Levels	Stove Canyon: Course 21	10	40	b1	0	0	
+wl1	Levels	Stove Canyon: Course 22	10	40	b2	0	0	
+wl1	Levels	Stove Canyon: Course 23	10	40	b3	0	0	
+wl1	Levels	Stove Canyon: Course 23'	10	40	b4	0	0	
+wl1	Levels	Stove Canyon: Course 24	10	40	b5	0	0	
+wl1	Levels	Stove Canyon: Course 25	10	40	b6	0	0	
+wl1	Levels	SS Tea Cup: Course 26	11	40	b0	0	0	
+wl1	Levels	SS Tea Cup: Course 27	11	40	b1	0	0	
+wl1	Levels	SS Tea Cup: Course 28	11	40	b2	0	0	
+wl1	Levels	SS Tea Cup: Course 29	11	40	b3	0	0	
+wl1	Levels	SS Tea Cup: Course 20	11	40	b4	0	0	
+wl1	Levels	Parsley Woods: Course 31	12	40	b0	0	0	
+wl1	Levels	Parsley Woods: Course 32	12	40	b1	0	0	
+wl1	Levels	Parsley Woods: Course 33	12	40	b2	0	0	
+wl1	Levels	Parsley Woods: Course 34	12	40	b3	0	0	
+wl1	Levels	Parsley Woods: Course 35	12	40	b4	0	0	
+wl1	Levels	Parsley Woods: Course 36	12	40	b5	0	0	
+wl1	Levels	Syrup Castle: Course 37	14	40	b0	0	0	
+wl1	Levels	Syrup Castle: Course 38	14	40	b1	0	0	
+wl1	Levels	Syrup Castle: Course 39	14	40	b2	0	0	

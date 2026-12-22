@@ -46907,3 +46907,279 @@ A decrypted Switch system_data.bin. Fighters, gold, tickets, hammers, snacks, SP
 
 Game screen: fighters, gold, tickets, hammers, snacks, SP and spirit board items
 = Экран игры: бойцы, золото, билеты, молотки, лакомства, SP и предметы доски духов
+
+A GameCube memory card save (.gci). An amount of 65535 never runs out.
+= Сохранение с карты памяти GameCube (.gci). Количество 65535 никогда не заканчивается.
+
+A GameCube memory card save (.gci). An item set to 0 leaves the bag, and any other item can be added.
+= Сохранение с карты памяти GameCube (.gci). Предмет с количеством 0 исчезает из сумки, а любой другой можно добавить.
+
+Abirik Chams given
+= Отдано чамов Абирик
+
+Aika
+= Аика
+
+Amy
+= Эми
+
+An emulator's save file.
+= Файл сохранения эмулятора.
+
+An emulator's save file. Every slot in use has its own column.
+= Файл сохранения эмулятора. У каждого занятого слота свой столбец.
+
+An emulator's save file. Every slot in use has its own panel, and its own column in the lists.
+= Файл сохранения эмулятора. У каждого занятого слота своя панель и свой столбец в списках.
+
+Bear Coins
+= Медвежьи монеты
+
+Billy: health
+= Билли: здоровье
+
+Billy: outfit
+= Билли: костюм
+
+Bonus Coins
+= Бонусные монеты
+
+Bonus rooms
+= Бонусные комнаты
+
+Cannon 1
+= Пушка 1
+
+Cannon 2
+= Пушка 2
+
+Cannon 3
+= Пушка 3
+
+Cannon 4
+= Пушка 4
+
+Cannon 5
+= Пушка 5
+
+Chams given
+= Отдано чамов
+
+Chao
+= Чао
+
+Chao garden rings
+= Кольца для сада чао
+
+Chaos Angel
+= Chaos Angel
+
+Chaos Emeralds
+= Изумруды Хаоса
+
+Checkpoint course
+= Уровень контрольной точки
+
+Cleared levels
+= Пройденные уровни
+
+Cupil's form
+= Форма Купила
+
+Current course
+= Текущий уровень
+
+Cyber Track
+= Cyber Track
+
+DK Coins
+= Монеты DK
+
+Drachma
+= Драхма
+
+Enrique
+= Энрике
+
+Fina
+= Фина
+
+Final boss defeated
+= Последний босс побеждён
+
+Final boss seen
+= Последний босс встречен
+
+Flagman D.D high score
+= Рекорд Flagman D.D
+
+Game screen: DK Coins, Bear Coins and Bonus Coins for every slot
+= Экран игры: монеты DK, медвежьи и бонусные монеты в каждом слоте
+
+Game screen: Kremkoins, bonus rooms and Hero's Coins for every slot, with the completion rate counted again
+= Экран игры: кремкойны, бонусные комнаты и монеты героя в каждом слоте с пересчётом процента прохождения
+
+Game screen: cleared acts and medals, Chao, special keys, unlocks and versus records
+= Экран игры: пройденные акты и медали, чао, особые ключи, открытия и рекорды в режиме VS
+
+Game screen: coins, power-ups, all 100 treasures and the musical coins
+= Экран игры: монеты, усиления, все 100 сокровищ и музыкальные монеты
+
+Game screen: each character's zone, the Chaos Emeralds, versus records and Chao garden rings
+= Экран игры: зона каждого персонажа, Изумруды Хаоса, рекорды в режиме VS и кольца для сада чао
+
+Game screen: every door, switch and cleared level of all three slots
+= Экран игры: все двери, переключатели и пройденные уровни трёх слотов
+
+Game screen: finished levels, bonus rooms and the place on the map for every slot and player, with the completion rate counted again
+= Экран игры: пройденные уровни, бонусные комнаты и место на карте для каждого слота и игрока с пересчётом процента прохождения
+
+Game screen: gold, all six characters with their stats, spells, super moves and equipment, the ship, the crew, discoveries, and every item, weapon and ship part you carry
+= Экран игры: золото, шесть персонажей с характеристиками, заклинаниями, суперприёмами и снаряжением, корабль, экипаж, открытия и все предметы, оружие и части корабля, что у вас есть
+
+Game screen: health, outfits, items and ammo of both characters, difficulty, unlocked extras, maps and files
+= Экран игры: здоровье, костюмы, предметы и патроны обоих персонажей, сложность, открытые бонусы, карты и документы
+
+Game screen: health, rupees, items and their levels, key items, instruments, dungeon items and photos of every save slot, in the original and DX
+= Экран игры: здоровье, рупии, предметы и их уровни, ключевые предметы, инструменты, предметы подземелий и фотографии каждого слота, в оригинале и DX
+
+Game screen: lives, hearts, hats, courses and treasures of all three slots
+= Экран игры: жизни, сердца, шляпы, уровни и сокровища трёх слотов
+
+Game screen: money, medals, minigame scores, difficulty, and the jewel pieces, CDs and Keyzers of both slots
+= Экран игры: деньги, медали, очки мини-игр, сложность, а также части самоцветов, диски и Кейзеры обоих слотов
+
+Game screen: stage coins, opened and cleared levels, treasures and picture panels
+= Экран игры: монеты уровня, открытые и пройденные уровни, сокровища и части картины
+
+Game screen: unlocked characters and modes, each character's Chaos Emeralds, versus records and Chao garden rings
+= Экран игры: открытые персонажи и режимы, Изумруды Хаоса каждого персонажа, рекорды в режиме VS и кольца для сада чао
+
+Gilder
+= Гилдер
+
+Hero's Coins
+= Монеты героя
+
+Knuckles
+= Наклз
+
+Kremkoins
+= Кремкойны
+
+Musical coins
+= Музыкальные монеты
+
+Newest power-up
+= Последнее усиление
+
+Ocean Base
+= Ocean Base
+
+Photos
+= Фотографии
+
+Picture panels
+= Части картины
+
+Power-up
+= Усиление
+
+Rebecca: health
+= Ребекка: здоровье
+
+Rebecca: outfit
+= Ребекка: костюм
+
+Recruited
+= Нанят
+
+Rewards
+= Награды
+
+Route 99
+= Route 99
+
+Ship accessories
+= Аксессуары корабля
+
+Ship items
+= Предметы корабля
+
+Ship weapons
+= Оружие корабля
+
+Slot 1: Player 2
+= Слот 1: игрок 2
+
+Slot 2: Player 2
+= Слот 2: игрок 2
+
+Slot 3: Player 2
+= Слот 3: игрок 2
+
+Sonic
+= Соник
+
+Special keys
+= Особые ключи
+
+Stage coins
+= Монеты уровня
+
+Sunset Hill
+= Sunset Hill
+
+Super Hard Mode
+= Сверхсложный режим
+
+Super moves
+= Суперприёмы
+
+Tails
+= Тейлз
+
+The Wario Hop
+= The Wario Hop
+
+The emulator's save folder: Mesen keeps <ROM name>.sav in Saves\\, FCEUX in sav\\, RetroArch in saves\\
+= Папка сохранений эмулятора: Mesen хранит <имя ROM>.sav в Saves\\, FCEUX в sav\\, RetroArch в saves\\
+
+Thefts
+= Кражи
+
+Time Attack enabled
+= Гонка на время открыта
+
+Total draws
+= Всего ничьих
+
+Total losses
+= Всего поражений
+
+Total wins
+= Всего побед
+
+Toy Kingdom
+= Toy Kingdom
+
+Twinkle Snow
+= Twinkle Snow
+
+Unlocked levels
+= Открытые уровни
+
+VS records
+= Рекорды VS
+
+Value of fish caught
+= Стоимость пойманной рыбы
+
+Vyse
+= Вайс
+
+Wario's Homerun Derby
+= Wario's Homerun Derby
+
+Wario's Roulette
+= Wario's Roulette

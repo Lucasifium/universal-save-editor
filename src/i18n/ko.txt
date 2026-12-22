@@ -47068,3 +47068,279 @@ A decrypted Switch system_data.bin. Fighters, gold, tickets, hammers, snacks, SP
 
 Game screen: fighters, gold, tickets, hammers, snacks, SP and spirit board items
 = 게임 화면: 파이터, 골드, 티켓, 해머, 과자, SP, 스피릿 보드 아이템
+
+A GameCube memory card save (.gci). An amount of 65535 never runs out.
+= 게임큐브 메모리 카드 세이브(.gci)입니다. 수량이 65535이면 줄지 않습니다.
+
+A GameCube memory card save (.gci). An item set to 0 leaves the bag, and any other item can be added.
+= 게임큐브 메모리 카드 세이브(.gci)입니다. 0으로 설정한 아이템은 가방에서 사라지고, 다른 아이템은 무엇이든 추가할 수 있습니다.
+
+Abirik Chams given
+= 준 아비릭 참
+
+Aika
+= 아이카
+
+Amy
+= 에이미
+
+An emulator's save file.
+= 에뮬레이터 세이브 파일입니다.
+
+An emulator's save file. Every slot in use has its own column.
+= 에뮬레이터 세이브 파일입니다. 사용 중인 슬롯마다 열이 하나씩 있습니다.
+
+An emulator's save file. Every slot in use has its own panel, and its own column in the lists.
+= 에뮬레이터 세이브 파일입니다. 사용 중인 슬롯마다 패널이 있고 목록에 열이 있습니다.
+
+Bear Coins
+= 베어 코인
+
+Billy: health
+= 빌리: 체력
+
+Billy: outfit
+= 빌리: 의상
+
+Bonus Coins
+= 보너스 코인
+
+Bonus rooms
+= 보너스 방
+
+Cannon 1
+= 대포 1
+
+Cannon 2
+= 대포 2
+
+Cannon 3
+= 대포 3
+
+Cannon 4
+= 대포 4
+
+Cannon 5
+= 대포 5
+
+Chams given
+= 준 참
+
+Chao
+= 차오
+
+Chao garden rings
+= 차오 가든 링
+
+Chaos Angel
+= 카오스 엔젤
+
+Chaos Emeralds
+= 카오스 에메랄드
+
+Checkpoint course
+= 체크포인트 코스
+
+Cleared levels
+= 클리어한 레벨
+
+Cupil's form
+= 큐필의 형태
+
+Current course
+= 현재 코스
+
+Cyber Track
+= 사이버 트랙
+
+DK Coins
+= DK 코인
+
+Drachma
+= 드라크마
+
+Enrique
+= 엔리케
+
+Fina
+= 파이나
+
+Final boss defeated
+= 최종 보스 처치
+
+Final boss seen
+= 최종 보스 만남
+
+Flagman D.D high score
+= Flagman D.D 최고 점수
+
+Game screen: DK Coins, Bear Coins and Bonus Coins for every slot
+= 게임 화면: 슬롯별 DK 코인, 베어 코인, 보너스 코인
+
+Game screen: Kremkoins, bonus rooms and Hero's Coins for every slot, with the completion rate counted again
+= 게임 화면: 슬롯별 크렘코인, 보너스 방, 영웅의 코인. 달성률은 다시 계산합니다
+
+Game screen: cleared acts and medals, Chao, special keys, unlocks and versus records
+= 게임 화면: 클리어한 액트와 메달, 차오, 스페셜 키, 해금, 대전 기록
+
+Game screen: coins, power-ups, all 100 treasures and the musical coins
+= 게임 화면: 코인, 파워업, 보물 100개, 음악 코인
+
+Game screen: each character's zone, the Chaos Emeralds, versus records and Chao garden rings
+= 게임 화면: 캐릭터별 존, 카오스 에메랄드, 대전 기록, 차오 가든 링
+
+Game screen: every door, switch and cleared level of all three slots
+= 게임 화면: 세 슬롯의 모든 문, 스위치, 클리어한 레벨
+
+Game screen: finished levels, bonus rooms and the place on the map for every slot and player, with the completion rate counted again
+= 게임 화면: 슬롯과 플레이어별로 끝낸 레벨, 보너스 방, 지도 위치. 달성률은 다시 계산합니다
+
+Game screen: gold, all six characters with their stats, spells, super moves and equipment, the ship, the crew, discoveries, and every item, weapon and ship part you carry
+= 게임 화면: 골드, 여섯 캐릭터의 능력치와 마법, 필살기, 장비, 배, 선원, 발견물, 지닌 모든 아이템과 무기, 배 부품
+
+Game screen: health, outfits, items and ammo of both characters, difficulty, unlocked extras, maps and files
+= 게임 화면: 두 캐릭터의 체력, 의상, 아이템, 탄약, 난이도, 해금한 특전, 지도, 파일
+
+Game screen: health, rupees, items and their levels, key items, instruments, dungeon items and photos of every save slot, in the original and DX
+= 게임 화면: 슬롯별 하트, 루피, 아이템과 레벨, 중요 아이템, 악기, 던전 아이템, 사진. 오리지널과 DX
+
+Game screen: lives, hearts, hats, courses and treasures of all three slots
+= 게임 화면: 세 슬롯의 목숨, 하트, 모자, 코스, 보물
+
+Game screen: money, medals, minigame scores, difficulty, and the jewel pieces, CDs and Keyzers of both slots
+= 게임 화면: 돈, 메달, 미니게임 점수, 난이도, 두 슬롯의 보석 조각, CD, 키저
+
+Game screen: stage coins, opened and cleared levels, treasures and picture panels
+= 게임 화면: 스테이지 코인, 열린 레벨과 클리어한 레벨, 보물, 그림 패널
+
+Game screen: unlocked characters and modes, each character's Chaos Emeralds, versus records and Chao garden rings
+= 게임 화면: 해금한 캐릭터와 모드, 캐릭터별 카오스 에메랄드, 대전 기록, 차오 가든 링
+
+Gilder
+= 길더
+
+Hero's Coins
+= 영웅의 코인
+
+Knuckles
+= 너클즈
+
+Kremkoins
+= 크렘코인
+
+Musical coins
+= 음악 코인
+
+Newest power-up
+= 최신 파워업
+
+Ocean Base
+= 오션 베이스
+
+Photos
+= 사진
+
+Picture panels
+= 그림 패널
+
+Power-up
+= 파워업
+
+Rebecca: health
+= 레베카: 체력
+
+Rebecca: outfit
+= 레베카: 의상
+
+Recruited
+= 영입함
+
+Rewards
+= 보상
+
+Route 99
+= 루트 99
+
+Ship accessories
+= 배 액세서리
+
+Ship items
+= 배 아이템
+
+Ship weapons
+= 배 무기
+
+Slot 1: Player 2
+= 슬롯 1: 플레이어 2
+
+Slot 2: Player 2
+= 슬롯 2: 플레이어 2
+
+Slot 3: Player 2
+= 슬롯 3: 플레이어 2
+
+Sonic
+= 소닉
+
+Special keys
+= 스페셜 키
+
+Stage coins
+= 스테이지 코인
+
+Sunset Hill
+= 선셋 힐
+
+Super Hard Mode
+= 슈퍼 하드 모드
+
+Super moves
+= 필살기
+
+Tails
+= 테일즈
+
+The Wario Hop
+= 와리오 호퍼
+
+The emulator's save folder: Mesen keeps <ROM name>.sav in Saves\\, FCEUX in sav\\, RetroArch in saves\\
+= 에뮬레이터의 세이브 폴더: Mesen은 <ROM 이름>.sav를 Saves\\에, FCEUX는 sav\\에, RetroArch는 saves\\에 저장합니다
+
+Thefts
+= 절도 횟수
+
+Time Attack enabled
+= 타임 어택 해금
+
+Total draws
+= 총 무승부
+
+Total losses
+= 총 패배
+
+Total wins
+= 총 승리
+
+Toy Kingdom
+= 토이 킹덤
+
+Twinkle Snow
+= 트윙클 스노우
+
+Unlocked levels
+= 열린 레벨
+
+VS records
+= 대전 기록
+
+Value of fish caught
+= 잡은 물고기 가치
+
+Vyse
+= 바이스
+
+Wario's Homerun Derby
+= 와리오의 홈런 더비
+
+Wario's Roulette
+= 와리오의 룰렛

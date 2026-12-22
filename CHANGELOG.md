@@ -245,6 +245,10 @@
 - Castlevania Advance Collection and Castlevania Dominus Collection: new screens for the six GBA and DS games inside, in every region.
 - Castlevania: new screens for Circle of the Moon, Harmony of Dissonance, Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia. Aria of Sorrow gains souls, items, equipment, abilities and warp rooms.
 - Super Smash Bros. Ultimate: unlock fighters.
+- Skies of Arcadia Legends: new screen for the party, spells, equipment, ship, crew, discoveries and every item.
+- Resident Evil Zero: new screen for health, items, ammo, outfits, unlocked extras, maps and files.
+- The Legend of Zelda: Link's Awakening: new screen for items, instruments, dungeons and photos, in the original and DX.
+- New screens for Donkey Kong Country 1 to 3, Wario Land 1 to 4, Sonic Advance 1 to 3 and Kirby's Adventure, with their levels, treasures and unlocks.
 - Bloodborne: set the level of each weapon, and add items and materials you don't have yet.
 - Advance Wars: unlock single maps and the Advance Campaign, and edit campaign ranks and War Room records.
 - DS saves in Action Replay `.duc` files open.

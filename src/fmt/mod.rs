@@ -257,6 +257,7 @@ pub mod fe7;
 pub mod fe9;
 pub mod advancewars;
 pub mod castlevania;
+pub mod classics;
 pub mod ttyd;
 pub mod smrpg;
 mod console_b_samples;
@@ -1132,6 +1133,9 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         if let Ok(t) = ttyd::parse(d) {
             return Some(t);
         }
+    }
+    if let Some(t) = classics::parse(d) {
+        return Some(t);
     }
     if castlevania::looks(d) {
         if let Ok(t) = castlevania::parse(d) {

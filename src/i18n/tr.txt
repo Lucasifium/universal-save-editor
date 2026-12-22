@@ -46907,3 +46907,279 @@ A decrypted Switch system_data.bin. Fighters, gold, tickets, hammers, snacks, SP
 
 Game screen: fighters, gold, tickets, hammers, snacks, SP and spirit board items
 = Oyun ekranı: dövüşçüler, altın, biletler, çekiçler, atıştırmalıklar, SP ve ruh panosu eşyaları
+
+A GameCube memory card save (.gci). An amount of 65535 never runs out.
+= GameCube hafıza kartı kaydı (.gci). 65535 olan miktar hiç bitmez.
+
+A GameCube memory card save (.gci). An item set to 0 leaves the bag, and any other item can be added.
+= GameCube hafıza kartı kaydı (.gci). 0 yapılan eşya çantadan çıkar, başka her eşya eklenebilir.
+
+Abirik Chams given
+= Verilen Abirik Cham'leri
+
+Aika
+= Aika
+
+Amy
+= Amy
+
+An emulator's save file.
+= Bir emülatör kayıt dosyası.
+
+An emulator's save file. Every slot in use has its own column.
+= Bir emülatör kayıt dosyası. Kullanılan her yuvanın kendi sütunu vardır.
+
+An emulator's save file. Every slot in use has its own panel, and its own column in the lists.
+= Bir emülatör kayıt dosyası. Kullanılan her yuvanın kendi paneli ve listelerde kendi sütunu vardır.
+
+Bear Coins
+= Ayı Paraları
+
+Billy: health
+= Billy: can
+
+Billy: outfit
+= Billy: kıyafet
+
+Bonus Coins
+= Bonus Paralar
+
+Bonus rooms
+= Bonus odaları
+
+Cannon 1
+= Top 1
+
+Cannon 2
+= Top 2
+
+Cannon 3
+= Top 3
+
+Cannon 4
+= Top 4
+
+Cannon 5
+= Top 5
+
+Chams given
+= Verilen Cham'ler
+
+Chao
+= Chao
+
+Chao garden rings
+= Chao bahçesi halkaları
+
+Chaos Angel
+= Chaos Angel
+
+Chaos Emeralds
+= Kaos Zümrütleri
+
+Checkpoint course
+= Kontrol noktası bölümü
+
+Cleared levels
+= Tamamlanan bölümler
+
+Cupil's form
+= Cupil'in biçimi
+
+Current course
+= Geçerli bölüm
+
+Cyber Track
+= Cyber Track
+
+DK Coins
+= DK Paraları
+
+Drachma
+= Drachma
+
+Enrique
+= Enrique
+
+Fina
+= Fina
+
+Final boss defeated
+= Son patron yenildi
+
+Final boss seen
+= Son patronla karşılaşıldı
+
+Flagman D.D high score
+= Flagman D.D rekoru
+
+Game screen: DK Coins, Bear Coins and Bonus Coins for every slot
+= Oyun ekranı: her yuvanın DK, Ayı ve Bonus Paraları
+
+Game screen: Kremkoins, bonus rooms and Hero's Coins for every slot, with the completion rate counted again
+= Oyun ekranı: her yuvanın Kremkoin'leri, bonus odaları ve Kahraman Paraları, tamamlanma oranı yeniden sayılır
+
+Game screen: cleared acts and medals, Chao, special keys, unlocks and versus records
+= Oyun ekranı: tamamlanan bölümler ve madalyalar, Chao, özel anahtarlar, açılanlar ve karşılaşma kayıtları
+
+Game screen: coins, power-ups, all 100 treasures and the musical coins
+= Oyun ekranı: paralar, güçlendirmeler, 100 hazinenin tümü ve müzik paraları
+
+Game screen: each character's zone, the Chaos Emeralds, versus records and Chao garden rings
+= Oyun ekranı: her karakterin bölgesi, Kaos Zümrütleri, karşılaşma kayıtları ve Chao bahçesi halkaları
+
+Game screen: every door, switch and cleared level of all three slots
+= Oyun ekranı: üç yuvanın her kapısı, düğmesi ve tamamlanan bölümü
+
+Game screen: finished levels, bonus rooms and the place on the map for every slot and player, with the completion rate counted again
+= Oyun ekranı: her yuva ve oyuncu için biten bölümler, bonus odaları ve haritadaki yer, tamamlanma oranı yeniden sayılır
+
+Game screen: gold, all six characters with their stats, spells, super moves and equipment, the ship, the crew, discoveries, and every item, weapon and ship part you carry
+= Oyun ekranı: altın, altı karakterin özellikleri, büyüleri, süper hareketleri ve ekipmanı, gemi, mürettebat, keşifler ve taşıdığın her eşya, silah ve gemi parçası
+
+Game screen: health, outfits, items and ammo of both characters, difficulty, unlocked extras, maps and files
+= Oyun ekranı: iki karakterin canı, kıyafetleri, eşyaları ve cephanesi, zorluk, açılan ekstralar, haritalar ve belgeler
+
+Game screen: health, rupees, items and their levels, key items, instruments, dungeon items and photos of every save slot, in the original and DX
+= Oyun ekranı: her yuvanın canı, rupileri, eşyaları ve seviyeleri, önemli eşyaları, enstrümanları, zindan eşyaları ve fotoğrafları, orijinal ve DX
+
+Game screen: lives, hearts, hats, courses and treasures of all three slots
+= Oyun ekranı: üç yuvanın canları, kalpleri, şapkaları, bölümleri ve hazineleri
+
+Game screen: money, medals, minigame scores, difficulty, and the jewel pieces, CDs and Keyzers of both slots
+= Oyun ekranı: para, madalyalar, mini oyun skorları, zorluk ve iki yuvanın mücevher parçaları, CD'leri ve Keyzer'ları
+
+Game screen: stage coins, opened and cleared levels, treasures and picture panels
+= Oyun ekranı: bölüm paraları, açılan ve tamamlanan bölümler, hazineler ve resim panelleri
+
+Game screen: unlocked characters and modes, each character's Chaos Emeralds, versus records and Chao garden rings
+= Oyun ekranı: açılan karakterler ve modlar, her karakterin Kaos Zümrütleri, karşılaşma kayıtları ve Chao bahçesi halkaları
+
+Gilder
+= Gilder
+
+Hero's Coins
+= Kahraman Paraları
+
+Knuckles
+= Knuckles
+
+Kremkoins
+= Kremkoin'ler
+
+Musical coins
+= Müzik paraları
+
+Newest power-up
+= En yeni güçlendirme
+
+Ocean Base
+= Ocean Base
+
+Photos
+= Fotoğraflar
+
+Picture panels
+= Resim panelleri
+
+Power-up
+= Güçlendirme
+
+Rebecca: health
+= Rebecca: can
+
+Rebecca: outfit
+= Rebecca: kıyafet
+
+Recruited
+= Katıldı
+
+Rewards
+= Ödüller
+
+Route 99
+= Route 99
+
+Ship accessories
+= Gemi aksesuarları
+
+Ship items
+= Gemi eşyaları
+
+Ship weapons
+= Gemi silahları
+
+Slot 1: Player 2
+= Yuva 1: 2. oyuncu
+
+Slot 2: Player 2
+= Yuva 2: 2. oyuncu
+
+Slot 3: Player 2
+= Yuva 3: 2. oyuncu
+
+Sonic
+= Sonic
+
+Special keys
+= Özel anahtarlar
+
+Stage coins
+= Bölüm paraları
+
+Sunset Hill
+= Sunset Hill
+
+Super Hard Mode
+= Süper Zor Mod
+
+Super moves
+= Süper hareketler
+
+Tails
+= Tails
+
+The Wario Hop
+= The Wario Hop
+
+The emulator's save folder: Mesen keeps <ROM name>.sav in Saves\\, FCEUX in sav\\, RetroArch in saves\\
+= Emülatörün kayıt klasörü: Mesen <ROM adı>.sav dosyasını Saves\\ içinde, FCEUX sav\\ içinde, RetroArch saves\\ içinde tutar
+
+Thefts
+= Hırsızlıklar
+
+Time Attack enabled
+= Zamana Karşı açık
+
+Total draws
+= Toplam beraberlik
+
+Total losses
+= Toplam yenilgi
+
+Total wins
+= Toplam galibiyet
+
+Toy Kingdom
+= Toy Kingdom
+
+Twinkle Snow
+= Twinkle Snow
+
+Unlocked levels
+= Açılan bölümler
+
+VS records
+= Karşılaşma kayıtları
+
+Value of fish caught
+= Yakalanan balıkların değeri
+
+Vyse
+= Vyse
+
+Wario's Homerun Derby
+= Wario's Homerun Derby
+
+Wario's Roulette
+= Wario's Roulette
