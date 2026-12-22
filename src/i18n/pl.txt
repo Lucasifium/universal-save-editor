@@ -55100,3 +55100,87 @@ Windows: the registry; Linux: ~/.config/unity3d
 
 Ironhide - Iron Marines.reg (exported for you)
 = Ironhide - Iron Marines.reg (eksportowany za ciebie)
+
+# Descent 3
+
+A saveg file from the savegame folder. Shields, energy, weapons and ammo. Close the game first.
+= Plik saveg z folderu savegame. Osłony, energia, bronie i amunicja. Najpierw zamknij grę.
+Game screen: shields, energy, weapons and ammo
+= Ekran gry: osłony, energia, bronie i amunicja
+Laser
+= Laser
+Vauss Cannon
+= Działko Vauss
+Microwave Cannon
+= Działo mikrofalowe
+Plasma Cannon
+= Działo plazmowe
+Fusion Cannon
+= Działo fuzyjne
+Super Laser
+= Superlaser
+Mass Driver
+= Akcelerator masy
+Napalm Cannon
+= Miotacz napalmu
+EMD Gun
+= Działo EMD
+Omega Cannon
+= Działo Omega
+Concussion missiles
+= Rakiety wstrząsowe
+Homing missiles
+= Rakiety samonaprowadzające
+Impact Mortars
+= Moździerze uderzeniowe
+Smart missiles
+= Inteligentne rakiety
+Mega missiles
+= Megarakiety
+Frag missiles
+= Rakiety odłamkowe
+Guided missiles
+= Rakiety kierowane
+Napalm rockets
+= Rakiety napalmowe
+Cyclone missiles
+= Rakiety Cyclone
+Black Shark missiles
+= Rakiety Black Shark
+
+# Duke Nukem 3D
+
+A GAME file of the Atomic Edition. Health, armor, ammo, weapons and items. Close the game first.
+= Plik GAME z Atomic Edition. Zdrowie, pancerz, amunicja, bronie i przedmioty. Najpierw zamknij grę.
+Game screen: health, armor, ammo, weapons and items
+= Ekran gry: zdrowie, pancerz, amunicja, bronie i przedmioty
+Duke
+= Duke
+Episode
+= Epizod
+Chaingun Cannon
+= Działko obrotowe
+Pipebombs
+= Bomby rurowe
+Shrinker
+= Zmniejszacz
+Devastator
+= Dewastator
+Laser Tripbombs
+= Miny laserowe
+Freezethrower
+= Zamrażacz
+Expander
+= Powiększacz
+Portable Medkit
+= Przenośna apteczka
+Steroids
+= Sterydy
+Holoduke
+= Holoduke
+Night Vision Goggles
+= Gogle noktowizyjne
+Scuba Gear
+= Sprzęt do nurkowania
+Protective Boots
+= Buty ochronne

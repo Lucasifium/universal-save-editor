@@ -182,7 +182,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>D</strong> (83)</summary>
+<summary><strong>D</strong> (85)</summary>
 
 | Game | Screen |
 |---|---|
@@ -225,6 +225,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Deltarune | Party stats, gear and spells, and the Dark World items, key items, weapons, armor and storage by name, in Chapters 1 to 5. Dark dollars, the Light World stats, items and phone numbers too. Every line of the file can be edited. |
 | Deltatraveler | *Party*: name, gold, experience, play time, party members and the item, weapon and armor ids. |
 | Depth Hunter 2: Deep Dive | *Diver*: coins, gold coins and experience. |
+| Descent 3 | *Ship*: shields, energy, score, weapons and ammo, with the level shown |
 | Destroy All Humans! (2020) | Crypto's DNA, the currency for weapon, saucer and ability upgrades. |
 | Destroy All Humans! 2 - Reprobed | *Crypto*: DNA and FuroTech Cells, both spent on upgrades |
 | Deus Ex (2000) | JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, and skill and augmentation levels. Values the game left out can't be set. |
@@ -261,6 +262,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | DreamWorks Dragons Dawn of New Riders | *Scribbler*: extra hearts, resources, and the axe, hammer and sword levels. |
 | DREDGE | *Angler*: funds, hull tier, sanity and the catch counts (rod, nets, crabs, aberrations, relics), from `dredge-save0.bin`. |
 | Drug Dealer Simulator | *Dealer*: bank account, cryptocurrency, stacks of cash, debt to Eddie, level, experience, skill points, reputation, exposure and all eight skills. |
+| Duke Nukem 3D | *Duke*: health, armor, ammo, weapons and items in saves of the Atomic Edition, with the episode and level shown |
 | Dungeon Siege | *Party*: gold, and each hero's Melee, Ranged, Nature magic, Combat magic, Strength, Dexterity and Intelligence up to 150, with experience and the character level kept in step. `*.dssave`, `*.dsasave` and `*.dsqsave` |
 | Dying Light | *Survivor*: the skill tree levels. |
 | Dying Light 2 / The Beast | *Survivor*: money, health, the Traversal / Combat / Inhibitor levels and points, and every skill's level. Every saved number is in *Values*. |

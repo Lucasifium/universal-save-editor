@@ -55097,3 +55097,87 @@ Windows: the registry; Linux: ~/.config/unity3d
 
 Ironhide - Iron Marines.reg (exported for you)
 = Ironhide - Iron Marines.reg (sizin için dışa aktarılır)
+
+# Descent 3
+
+A saveg file from the savegame folder. Shields, energy, weapons and ammo. Close the game first.
+= savegame klasöründeki bir saveg dosyası. Kalkanlar, enerji, silahlar ve mühimmat. Önce oyunu kapat.
+Game screen: shields, energy, weapons and ammo
+= Oyun ekranı: kalkanlar, enerji, silahlar ve mühimmat
+Laser
+= Lazer
+Vauss Cannon
+= Vauss Topu
+Microwave Cannon
+= Mikrodalga Topu
+Plasma Cannon
+= Plazma Topu
+Fusion Cannon
+= Füzyon Topu
+Super Laser
+= Süper Lazer
+Mass Driver
+= Kütle Sürücü
+Napalm Cannon
+= Napalm Topu
+EMD Gun
+= EMD Topu
+Omega Cannon
+= Omega Topu
+Concussion missiles
+= Sarsıntı füzeleri
+Homing missiles
+= Güdümlü füzeler
+Impact Mortars
+= Darbe havanları
+Smart missiles
+= Akıllı füzeler
+Mega missiles
+= Mega füzeler
+Frag missiles
+= Parçacıklı füzeler
+Guided missiles
+= Yönlendirmeli füzeler
+Napalm rockets
+= Napalm roketleri
+Cyclone missiles
+= Siklon füzeleri
+Black Shark missiles
+= Black Shark füzeleri
+
+# Duke Nukem 3D
+
+A GAME file of the Atomic Edition. Health, armor, ammo, weapons and items. Close the game first.
+= Atomic Edition'ın bir GAME dosyası. Sağlık, zırh, mühimmat, silahlar ve eşyalar. Önce oyunu kapat.
+Game screen: health, armor, ammo, weapons and items
+= Oyun ekranı: sağlık, zırh, mühimmat, silahlar ve eşyalar
+Duke
+= Duke
+Episode
+= Bölüm
+Chaingun Cannon
+= Zincirli Top
+Pipebombs
+= Boru bombaları
+Shrinker
+= Küçültücü
+Devastator
+= Yıkıcı
+Laser Tripbombs
+= Lazer Mayınları
+Freezethrower
+= Dondurucu
+Expander
+= Genişletici
+Portable Medkit
+= Taşınabilir Sağlık Kiti
+Steroids
+= Steroidler
+Holoduke
+= Holoduke
+Night Vision Goggles
+= Gece Görüş Gözlüğü
+Scuba Gear
+= Dalış Takımı
+Protective Boots
+= Koruyucu Botlar

@@ -55256,3 +55256,87 @@ Windows: the registry; Linux: ~/.config/unity3d
 
 Ironhide - Iron Marines.reg (exported for you)
 = Ironhide - Iron Marines.reg (자동으로 내보냄)
+
+# Descent 3
+
+A saveg file from the savegame folder. Shields, energy, weapons and ammo. Close the game first.
+= savegame 폴더의 saveg 파일. 실드, 에너지, 무기, 탄약. 먼저 게임을 종료하세요.
+Game screen: shields, energy, weapons and ammo
+= 게임 화면: 실드, 에너지, 무기, 탄약
+Laser
+= 레이저
+Vauss Cannon
+= 바우스 캐논
+Microwave Cannon
+= 마이크로웨이브 캐논
+Plasma Cannon
+= 플라스마 캐논
+Fusion Cannon
+= 퓨전 캐논
+Super Laser
+= 슈퍼 레이저
+Mass Driver
+= 매스 드라이버
+Napalm Cannon
+= 네이팜 캐논
+EMD Gun
+= EMD 건
+Omega Cannon
+= 오메가 캐논
+Concussion missiles
+= 컨커션 미사일
+Homing missiles
+= 호밍 미사일
+Impact Mortars
+= 임팩트 모타르
+Smart missiles
+= 스마트 미사일
+Mega missiles
+= 메가 미사일
+Frag missiles
+= 프래그 미사일
+Guided missiles
+= 유도 미사일
+Napalm rockets
+= 네이팜 로켓
+Cyclone missiles
+= 사이클론 미사일
+Black Shark missiles
+= 블랙 샤크 미사일
+
+# Duke Nukem 3D
+
+A GAME file of the Atomic Edition. Health, armor, ammo, weapons and items. Close the game first.
+= Atomic Edition의 GAME 파일. 체력, 방어구, 탄약, 무기, 아이템. 먼저 게임을 종료하세요.
+Game screen: health, armor, ammo, weapons and items
+= 게임 화면: 체력, 방어구, 탄약, 무기, 아이템
+Duke
+= 듀크
+Episode
+= 에피소드
+Chaingun Cannon
+= 체인건 캐논
+Pipebombs
+= 파이프 폭탄
+Shrinker
+= 슈링커
+Devastator
+= 데바스테이터
+Laser Tripbombs
+= 레이저 트립 폭탄
+Freezethrower
+= 프리즈스로어
+Expander
+= 익스팬더
+Portable Medkit
+= 휴대용 구급상자
+Steroids
+= 스테로이드
+Holoduke
+= 홀로듀크
+Night Vision Goggles
+= 야간 투시경
+Scuba Gear
+= 스쿠버 장비
+Protective Boots
+= 보호 부츠

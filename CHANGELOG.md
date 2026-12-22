@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Duke Nukem 3D: new screen for health, armor, ammo, weapons and items.
+- Descent 3: new screen for shields, energy, weapons and ammo.
 - Miasmata: new screen for needs, medicine and the canteen.
 - Gothic and Gothic II: attributes, experience, learning points and item counts can now be edited in the world file of a save.
 - Kingpin: Life of Crime, Heretic II and Land of the Dead: Road to Fiddler's Green: new screens for ammo and what you carry.

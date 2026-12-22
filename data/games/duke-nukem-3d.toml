@@ -1,0 +1,32 @@
+name = "Duke Nukem 3D"
+tab = "Duke"
+accent = [190, 40, 30]
+kind = "Duke Nukem 3D save"
+markers = ["/Player/Armor"]
+subtitle = '''A GAME file of the Atomic Edition. Health, armor, ammo, weapons and items. Close the game first.'''
+tiles = [
+    ["Name", "/Save/Name"],
+    ["Episode", "/Save/Episode"],
+    ["Level", "/Save/Level"],
+    ["Health", "/Player/Health"],
+]
+
+[[lists]]
+title = "Duke"
+path = "/Player"
+shape = "map"
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [["Owned", "/Owned"]]
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"

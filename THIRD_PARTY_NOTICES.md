@@ -432,6 +432,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [GenomeSDK-R (Risen skill order and stack kinds, read for facts)](https://github.com/AdanosGotoman/GenomeSDK-R) | AdanosGotoman | no licence, facts only |
 | [TR-SaveMaster (save layout of the first five Tomb Raider games, read for facts)](https://github.com/JulianOzelRose/TR-SaveMaster) | JulianOzelRose | no licence, facts only |
 | [dethrace (layout and checksum of the Carmageddon save, read for facts)](https://github.com/dethrace-labs/dethrace) | dethrace-labs | GPL-3.0 |
+| [Descent 3 (save file layout)](https://github.com/DescentDevelopers/Descent3) | Parallax Software and the Descent 3 contributors | GPL-3.0 |
 
 Copyright notices of the projects above whose code or tables were used:
 

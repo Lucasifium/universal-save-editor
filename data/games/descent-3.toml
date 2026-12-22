@@ -1,0 +1,29 @@
+name = "Descent 3"
+tab = "Ship"
+accent = [180, 80, 40]
+kind = "Descent 3 save"
+markers = ["/Ship/Shields"]
+subtitle = '''A saveg file from the savegame folder. Shields, energy, weapons and ammo. Close the game first.'''
+tiles = [
+    ["Level", "/Save/Level"],
+    ["Shields", "/Ship/Shields"],
+    ["Energy", "/Ship/Energy"],
+]
+
+[[sections]]
+title = "Ship"
+rows = [
+    ["Shields", "/Ship/Shields"],
+    ["Energy", "/Ship/Energy"],
+    ["Score", "/Ship/Score"],
+]
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [["Owned", "/Owned"]]

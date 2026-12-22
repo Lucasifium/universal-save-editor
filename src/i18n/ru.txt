@@ -55097,3 +55097,87 @@ Windows: the registry; Linux: ~/.config/unity3d
 
 Ironhide - Iron Marines.reg (exported for you)
 = Ironhide - Iron Marines.reg (экспортируется за вас)
+
+# Descent 3
+
+A saveg file from the savegame folder. Shields, energy, weapons and ammo. Close the game first.
+= Файл saveg из папки savegame. Щиты, энергия, оружие и боеприпасы. Сначала закройте игру.
+Game screen: shields, energy, weapons and ammo
+= Экран игры: щиты, энергия, оружие и боеприпасы
+Laser
+= Лазер
+Vauss Cannon
+= Пушка Vauss
+Microwave Cannon
+= Микроволновая пушка
+Plasma Cannon
+= Плазменная пушка
+Fusion Cannon
+= Термоядерная пушка
+Super Laser
+= Суперлазер
+Mass Driver
+= Масс-драйвер
+Napalm Cannon
+= Напалмовая пушка
+EMD Gun
+= Пушка EMD
+Omega Cannon
+= Пушка «Омега»
+Concussion missiles
+= Ударные ракеты
+Homing missiles
+= Самонаводящиеся ракеты
+Impact Mortars
+= Ударные мины
+Smart missiles
+= Умные ракеты
+Mega missiles
+= Мегаракеты
+Frag missiles
+= Осколочные ракеты
+Guided missiles
+= Управляемые ракеты
+Napalm rockets
+= Напалмовые ракеты
+Cyclone missiles
+= Ракеты «Циклон»
+Black Shark missiles
+= Ракеты Black Shark
+
+# Duke Nukem 3D
+
+A GAME file of the Atomic Edition. Health, armor, ammo, weapons and items. Close the game first.
+= Файл GAME из Atomic Edition. Здоровье, броня, боеприпасы, оружие и предметы. Сначала закройте игру.
+Game screen: health, armor, ammo, weapons and items
+= Экран игры: здоровье, броня, боеприпасы, оружие и предметы
+Duke
+= Дюк
+Episode
+= Эпизод
+Chaingun Cannon
+= Цепная пушка
+Pipebombs
+= Трубные бомбы
+Shrinker
+= Уменьшитель
+Devastator
+= Опустошитель
+Laser Tripbombs
+= Лазерные мины
+Freezethrower
+= Замораживатель
+Expander
+= Расширитель
+Portable Medkit
+= Переносная аптечка
+Steroids
+= Стероиды
+Holoduke
+= Голодюк
+Night Vision Goggles
+= Очки ночного видения
+Scuba Gear
+= Акваланг
+Protective Boots
+= Защитные ботинки
