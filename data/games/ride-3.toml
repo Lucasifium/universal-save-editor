@@ -1,0 +1,17 @@
+name = "RIDE 3"
+tab = "Rider"
+accent = [210, 50, 50]
+kind = "Unreal Engine save (GameSpecificPlayerProfileSaveGame)"
+markers = ["/PlayerProfile/PlayerProgress/AllProgressData/PlayerCredits", "/PlayerProfile/PlayerProgress/AllProgressData/PlayerExperience"]
+subtitle = 'PlayerProfile.sav from AppData\Local\ride3\Saved\SaveGames. Credits, experience and events won. Close the game first.'
+tiles = [
+    ["Credits", "/PlayerProfile/PlayerProgress/AllProgressData/PlayerCredits"],
+    ["Experience", "/PlayerProfile/PlayerProgress/AllProgressData/PlayerExperience"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Events won", "/PlayerProfile/PlayerProgress/AllProgressData/GameIDData/EventsWon"],
+    ["Races completed", "/PlayerProfile/PlayerProgress/AllProgressData/GameIDData/TotalRacesCompleted"],
+]

@@ -1,0 +1,20 @@
+name = "Blue Fire"
+tab = "Umbra"
+accent = [70, 140, 220]
+kind = "Unreal Engine save (BlueFireSaveGame_C)"
+markers = ["/PlayerStats/Currency_10_C5BEBFCD4803BE8A33ADC7BB805F1659", "/PlayerStats/SpiritSlots_55_CB306EB747E6D8A63CE10DBF4E9B69B5"]
+subtitle = 'SaveGame1.sav (one file per slot) from AppData\Local\Blue Fire\Saved\SaveGames. Ore, health, stamina and spirit slots. Close the game first.'
+tiles = [
+    ["Ore", "/PlayerStats/Currency_10_C5BEBFCD4803BE8A33ADC7BB805F1659"],
+    ["Health", "/PlayerStats/Health_16_5DB2D7FD41AA549885E1BF84BAE4BA12"],
+    ["Stamina", "/PlayerStats/Stamina_13_63486BD942500C84BEF7BDB51839CDCF"],
+]
+
+[[sections]]
+title = "Umbra"
+rows = [
+    ["Maximum health", "/PlayerStats/MaxHealth_9_9ACF69B4474D76AACA0E349806254782"],
+    ["Maximum stamina", "/PlayerStats/MaxStamina_8_A0DAE7564A0F01238D8F6BBC0D00D733"],
+    ["Spirit slots", "/PlayerStats/SpiritSlots_55_CB306EB747E6D8A63CE10DBF4E9B69B5"],
+    ["Ore collected in total", "/PlayerStats/TotalCurrencyCollected_70_D7E181AC47F7D24E2A6216AF1D81EE79"],
+]

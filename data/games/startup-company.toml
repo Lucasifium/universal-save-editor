@@ -1,0 +1,76 @@
+name = "Startup Company"
+tab = "Company"
+accent = [60, 150, 210]
+markers = ["/balance", "/researchPoints", "/office/workstations", "/inventory"]
+subtitle = 'sg_<company>.json from Saved Games\Startup Company. Cash, experience, research points and the components and modules in stock. Close the game first.'
+tiles = [
+    ["Cash", "/balance"],
+    ["Experience", "/xp"],
+    ["Research points", "/researchPoints"],
+]
+
+[[lists]]
+title = "Components and modules"
+path = "/inventory"
+shape = "map"
+names = [
+    ["UiComponent", "UI Component"],
+    ["BackendComponent", "Backend Component"],
+    ["DatabaseComponent", "Database Component"],
+    ["NetworkComponent", "Network Component"],
+    ["VideoComponent", "Video Component"],
+    ["BlueprintComponent", "Blueprint Component"],
+    ["WireframeComponent", "Wireframe Component"],
+    ["GraphicsComponent", "Graphics Component"],
+    ["UiElement", "UI Element"],
+    ["VirtualHardware", "Virtual Hardware"],
+    ["OperatingSystem", "Operating System"],
+    ["Firewall", "Firewall"],
+    ["Copywriting", "Copywriting"],
+    ["TextFormat", "Text Format"],
+    ["Survey", "Survey"],
+    ["ImageFormat", "Image Format"],
+    ["PhoneInterview", "Phone Interview"],
+    ["VideoFormat", "Video Format"],
+    ["UserFeedback", "User Feedback"],
+    ["AudioFormat", "Audio Format"],
+    ["ResponsiveUi", "Responsive UI"],
+    ["DocumentationComponent", "Documentation Component"],
+    ["DesignGuidelines", "Design Guidelines"],
+    ["UiSet", "UI Set"],
+    ["InterfaceModule", "Interface Module"],
+    ["FrontendModule", "Frontend Module"],
+    ["BackendModule", "Backend Module"],
+    ["VideoPlaybackModule", "Video Playback Module"],
+    ["InputModule", "Input Module"],
+    ["ContentManagementModule", "Content Management Module"],
+    ["EncryptionComponent", "Encryption Component"],
+    ["SemanticComponent", "Semantic Component"],
+    ["SearchAlgorithmComponent", "Search Algorithm Component"],
+    ["SmtpComponent", "SMTP Component"],
+    ["FilesystemComponent", "Filesystem Component"],
+    ["CompressionComponent", "Compression Component"],
+    ["ProcessManagement", "Process Management"],
+    ["ContinuousIntegration", "Continuous Integration"],
+    ["CronJob", "Cron Job"],
+    ["ContractAgreement", "Contract Agreement"],
+    ["AnalyticsResearch", "Analytics Research"],
+    ["BehaviorObservation", "Behavior Observation"],
+    ["AbTesting", "A/B Testing"],
+    ["ResearchPoint", "Research Point"],
+    ["SeoModule", "SEO Module"],
+    ["AuthenticationModule", "Authentication Module"],
+    ["ApiClientModule", "API Client Module"],
+    ["PaymentGatewayModule", "Payment Gateway Module"],
+    ["StorageModule", "Storage Module"],
+    ["EmailModule", "Email Module"],
+    ["LocalizationModule", "Localization Module"],
+    ["SearchModule", "Search Module"],
+    ["BandwidthCompressionModule", "Bandwidth Compression Module"],
+    ["DatabaseLayer", "Database Layer"],
+    ["NotificationModule", "Notification Module"],
+    ["CodeOptimizationModule", "Code Optimization Module"],
+    ["VirtualContainer", "Virtual Container"],
+    ["Cluster", "Cluster"],
+    ["SwarmManagement", "Swarm Management"],
+]

@@ -1,0 +1,33 @@
+name = "POSTAL Redux"
+tab = "Postal Dude"
+accent = [170, 30, 30]
+kind = "Unreal Engine save (BP_POSTALReduxSaveGameInfo_C)"
+markers = ["/AmmoItems", "/DifficultyLevel", "/InventoryItems"]
+subtitle = 'Autosave_Classic.sav from AppData\Local\PostalREDUX\Saved\SaveGames. Health and the ammo of every weapon. Close the game first.'
+tiles = [
+    ["Health", "/Health"],
+]
+
+[[tables]]
+title = "Ammo"
+path = "/AmmoItems"
+name = ["/AmmoType"]
+cols = [
+    ["Amount", "/AmmoAmount"],
+]
+names = [
+    ["/Game/Blueprints/Ammo/Ammo_SMG.Ammo_SMG_C", "Submachine gun"],
+    ["/Game/Blueprints/Ammo/Ammo_Buckshot.Ammo_Buckshot_C", "Buckshot"],
+    ["/Game/Blueprints/Ammo/Ammo_Revolver.Ammo_Revolver_C", "Revolver"],
+    ["/Game/Blueprints/Ammo/Ammo_SprayCannon.Ammo_SprayCannon_C", "Spray cannon"],
+    ["/Game/Blueprints/Ammo/Ammo_Napalm.Ammo_Napalm_C", "Napalm"],
+    ["/Game/Blueprints/Ammo/Ammo_Fuel.Ammo_Fuel_C", "Fuel"],
+    ["/Game/Blueprints/Ammo/Ammo_Rocket.Ammo_Rocket_C", "Rocket"],
+    ["/Game/Blueprints/Ammo/Ammo_Seeker.Ammo_Seeker_C", "Seeker"],
+    ["/Game/Blueprints/Ammo/Ammo_Grenade.Ammo_Grenade_C", "Grenade"],
+    ["/Game/Blueprints/Ammo/Ammo_Molotov.Ammo_Molotov_C", "Molotov"],
+    ["/Game/Blueprints/Ammo/Ammo_ProximityMine.Ammo_ProximityMine_C", "Proximity mine"],
+    ["/Game/Blueprints/Ammo/Ammo_TimeBomb.Ammo_TimeBomb_C", "Time bomb"],
+    ["/Game/Blueprints/Ammo/Ammo_BouncingBetty.Ammo_BouncingBetty_C", "Bouncing betty"],
+    ["/Game/Blueprints/Ammo/Ammo_MinePool.Ammo_MinePool_C", "Mine pool"],
+]

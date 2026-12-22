@@ -1,0 +1,56 @@
+name = "Yaga"
+tab = "Ivan"
+accent = [200, 120, 40]
+kind = ".NET BinaryFormatter (GameSaveData)"
+markers = ["/CharacterData/Inventory/Kopeks", "/CharacterData/Inventory/BodyParts", "/CharacterData/Stats/BadLuck"]
+subtitle = 'saveslot_<id>.dat (one file per slot) from AppData\LocalLow\Breadcrumbs\Yaga\save_data. Kopeks, body parts, bad luck, bonuses, reputation and items. Close the game first.'
+tiles = [
+    ["Kopeks", "/CharacterData/Inventory/Kopeks"],
+    ["Body parts", "/CharacterData/Inventory/BodyParts"],
+    ["Bad luck", "/CharacterData/Stats/BadLuck"],
+]
+
+[[sections]]
+title = "Ivan"
+rows = [
+    ["Experience", "/CharacterData/Stats/Experience"],
+    ["Body bonus", "/CharacterData/Stats/BodyBonus"],
+    ["Mind bonus", "/CharacterData/Stats/MindBonus"],
+    ["Fate bonus", "/CharacterData/Stats/FateBonus"],
+]
+
+[[tables]]
+title = "Reputation"
+path = "/CharacterData/Reputation/ReputationScores"
+name = ["/Id"]
+cols = [
+    ["Value", "/Value"],
+]
+names = [
+    ["righteous", "Righteous"],
+    ["selfish", "Selfish"],
+    ["aggressive", "Aggressive"],
+    ["foolish", "Foolish"],
+    ["neutral", "Neutral"],
+]
+
+[[tables]]
+title = "Items"
+path = "/CharacterData/Inventory/Items"
+name = ["/ItemId"]
+only = ["!objective*"]
+cols = [
+    ["Count", "/Count"],
+]
+names = [
+    ["ore_copper", "Copper ore"],
+    ["magic_wine", "Magic wine"],
+    ["magic_tuica", "Magic tuica"],
+    ["magic_spring_water", "Magic spring water"],
+    ["enhancement_hide_scraps", "Hide scraps"],
+    ["ore_gold", "Gold ore"],
+    ["enhancement_iron_nails", "Iron nails"],
+    ["artifact_golden_apple", "Golden apple"],
+    ["magic_bread", "Magic bread"],
+    ["magic_cross", "Magic cross"],
+]

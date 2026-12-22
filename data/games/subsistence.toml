@@ -1,0 +1,20 @@
+name = "Subsistence"
+tab = "Survivor"
+accent = [90, 140, 170]
+kind = "Unreal Engine 3 save"
+markers = ["/SerializedWorldData/0/DayNum", "/PersistentMapFileName"]
+subtitle = '''saveGame1.sav (one file per slot) from the game's install folder\Binaries\Win32. The day, the time, strength, hunger, hydration, proteins and vegetables. Close the game first.'''
+tiles = [
+    ["Day", "/SerializedWorldData/0/DayNum"],
+    ["Time of day", "/SerializedWorldData/0/TimeOfDay/CurrentTime"],
+]
+
+[[sections]]
+title = "Needs"
+rows = [
+    ["Strength", "/SerializedWorldData/=?ObjectArchetype=ColdGame.Default__ColdPlayerPawn/HealthManager/Strength"],
+    ["Hunger", "/SerializedWorldData/=?ObjectArchetype=ColdGame.Default__ColdPlayerPawn/HealthManager/Hunger"],
+    ["Hydration", "/SerializedWorldData/=?ObjectArchetype=ColdGame.Default__ColdPlayerPawn/HealthManager/Hydration"],
+    ["Proteins", "/SerializedWorldData/=?ObjectArchetype=ColdGame.Default__ColdPlayerPawn/HealthManager/Proteins"],
+    ["Fruit and vegetables", "/SerializedWorldData/=?ObjectArchetype=ColdGame.Default__ColdPlayerPawn/HealthManager/FruitVeg"],
+]

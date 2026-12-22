@@ -1,0 +1,201 @@
+name = "River City Girls"
+tab = "Fighters"
+accent = [240, 90, 140]
+kind = ".NET BinaryFormatter (Hashtable)"
+markers = ["/^Keys=Slot_0_saveKeyGlobalDifficulty/Values", "/Keys", "/Values"]
+subtitle = 'savefile.sav from AppData\LocalLow\WayForward Technologies\River City Girls\_savedata. Money, level, experience and stat points of Misako, Kyoko, Kunio and Riki for each save slot. Close the game first.'
+
+[[sections]]
+title = "Save slot 1"
+rows = [
+    ["Bucks spent", "/^Keys=Slot_0_saveKeySlotBucksSpent/Values"],
+    ["Enemies beaten", "/^Keys=Slot_0_saveKeySlotBaddiesBeaten/Values"],
+    ["Bosses beaten", "/^Keys=Slot_0_saveKeySlotBossesClobbered/Values"],
+    ["New Game+", "/^Keys=Slot_0_saveKeySlotNewGamePlus/Values"],
+]
+
+[[sections]]
+title = "Misako"
+rows = [
+    ["Money", "/^Keys=Slot_0_saveKeySlotMoney/Values/0"],
+    ["Level", "/^Keys=Slot_0_saveKeySlotLevel/Values/0"],
+    ["Total experience", "/^Keys=Slot_0_saveKeySlotTotalExperience/Values/0"],
+    ["Attack points added", "/^Keys=Slot_0_saveKeySlotAddedAttack/Values/0"],
+    ["Agility points added", "/^Keys=Slot_0_saveKeySlotAddedAgility/Values/0"],
+    ["Luck points added", "/^Keys=Slot_0_saveKeySlotAddedLuck/Values/0"],
+    ["Special points added", "/^Keys=Slot_0_saveKeySlotAddedSpecial/Values/0"],
+    ["Stamina points added", "/^Keys=Slot_0_saveKeySlotAddedStamina/Values/0"],
+    ["Weapon points added", "/^Keys=Slot_0_saveKeySlotAddedWeapons/Values/0"],
+]
+
+[[sections]]
+title = "Kyoko"
+rows = [
+    ["Money", "/^Keys=Slot_0_saveKeySlotMoney/Values/1"],
+    ["Level", "/^Keys=Slot_0_saveKeySlotLevel/Values/1"],
+    ["Total experience", "/^Keys=Slot_0_saveKeySlotTotalExperience/Values/1"],
+    ["Attack points added", "/^Keys=Slot_0_saveKeySlotAddedAttack/Values/1"],
+    ["Agility points added", "/^Keys=Slot_0_saveKeySlotAddedAgility/Values/1"],
+    ["Luck points added", "/^Keys=Slot_0_saveKeySlotAddedLuck/Values/1"],
+    ["Special points added", "/^Keys=Slot_0_saveKeySlotAddedSpecial/Values/1"],
+    ["Stamina points added", "/^Keys=Slot_0_saveKeySlotAddedStamina/Values/1"],
+    ["Weapon points added", "/^Keys=Slot_0_saveKeySlotAddedWeapons/Values/1"],
+]
+
+[[sections]]
+title = "Kunio"
+rows = [
+    ["Money", "/^Keys=Slot_0_saveKeySlotMoney/Values/2"],
+    ["Level", "/^Keys=Slot_0_saveKeySlotLevel/Values/2"],
+    ["Total experience", "/^Keys=Slot_0_saveKeySlotTotalExperience/Values/2"],
+    ["Attack points added", "/^Keys=Slot_0_saveKeySlotAddedAttack/Values/2"],
+    ["Agility points added", "/^Keys=Slot_0_saveKeySlotAddedAgility/Values/2"],
+    ["Luck points added", "/^Keys=Slot_0_saveKeySlotAddedLuck/Values/2"],
+    ["Special points added", "/^Keys=Slot_0_saveKeySlotAddedSpecial/Values/2"],
+    ["Stamina points added", "/^Keys=Slot_0_saveKeySlotAddedStamina/Values/2"],
+    ["Weapon points added", "/^Keys=Slot_0_saveKeySlotAddedWeapons/Values/2"],
+]
+
+[[sections]]
+title = "Riki"
+rows = [
+    ["Money", "/^Keys=Slot_0_saveKeySlotMoney/Values/3"],
+    ["Level", "/^Keys=Slot_0_saveKeySlotLevel/Values/3"],
+    ["Total experience", "/^Keys=Slot_0_saveKeySlotTotalExperience/Values/3"],
+    ["Attack points added", "/^Keys=Slot_0_saveKeySlotAddedAttack/Values/3"],
+    ["Agility points added", "/^Keys=Slot_0_saveKeySlotAddedAgility/Values/3"],
+    ["Luck points added", "/^Keys=Slot_0_saveKeySlotAddedLuck/Values/3"],
+    ["Special points added", "/^Keys=Slot_0_saveKeySlotAddedSpecial/Values/3"],
+    ["Stamina points added", "/^Keys=Slot_0_saveKeySlotAddedStamina/Values/3"],
+    ["Weapon points added", "/^Keys=Slot_0_saveKeySlotAddedWeapons/Values/3"],
+]
+
+[[sections]]
+title = "Save slot 2"
+rows = [
+    ["Bucks spent", "/^Keys=Slot_1_saveKeySlotBucksSpent/Values"],
+    ["Enemies beaten", "/^Keys=Slot_1_saveKeySlotBaddiesBeaten/Values"],
+    ["Bosses beaten", "/^Keys=Slot_1_saveKeySlotBossesClobbered/Values"],
+    ["New Game+", "/^Keys=Slot_1_saveKeySlotNewGamePlus/Values"],
+]
+
+[[sections]]
+title = "Misako, save slot 2"
+rows = [
+    ["Money", "/^Keys=Slot_1_saveKeySlotMoney/Values/0"],
+    ["Level", "/^Keys=Slot_1_saveKeySlotLevel/Values/0"],
+    ["Total experience", "/^Keys=Slot_1_saveKeySlotTotalExperience/Values/0"],
+    ["Attack points added", "/^Keys=Slot_1_saveKeySlotAddedAttack/Values/0"],
+    ["Agility points added", "/^Keys=Slot_1_saveKeySlotAddedAgility/Values/0"],
+    ["Luck points added", "/^Keys=Slot_1_saveKeySlotAddedLuck/Values/0"],
+    ["Special points added", "/^Keys=Slot_1_saveKeySlotAddedSpecial/Values/0"],
+    ["Stamina points added", "/^Keys=Slot_1_saveKeySlotAddedStamina/Values/0"],
+    ["Weapon points added", "/^Keys=Slot_1_saveKeySlotAddedWeapons/Values/0"],
+]
+
+[[sections]]
+title = "Kyoko, save slot 2"
+rows = [
+    ["Money", "/^Keys=Slot_1_saveKeySlotMoney/Values/1"],
+    ["Level", "/^Keys=Slot_1_saveKeySlotLevel/Values/1"],
+    ["Total experience", "/^Keys=Slot_1_saveKeySlotTotalExperience/Values/1"],
+    ["Attack points added", "/^Keys=Slot_1_saveKeySlotAddedAttack/Values/1"],
+    ["Agility points added", "/^Keys=Slot_1_saveKeySlotAddedAgility/Values/1"],
+    ["Luck points added", "/^Keys=Slot_1_saveKeySlotAddedLuck/Values/1"],
+    ["Special points added", "/^Keys=Slot_1_saveKeySlotAddedSpecial/Values/1"],
+    ["Stamina points added", "/^Keys=Slot_1_saveKeySlotAddedStamina/Values/1"],
+    ["Weapon points added", "/^Keys=Slot_1_saveKeySlotAddedWeapons/Values/1"],
+]
+
+[[sections]]
+title = "Kunio, save slot 2"
+rows = [
+    ["Money", "/^Keys=Slot_1_saveKeySlotMoney/Values/2"],
+    ["Level", "/^Keys=Slot_1_saveKeySlotLevel/Values/2"],
+    ["Total experience", "/^Keys=Slot_1_saveKeySlotTotalExperience/Values/2"],
+    ["Attack points added", "/^Keys=Slot_1_saveKeySlotAddedAttack/Values/2"],
+    ["Agility points added", "/^Keys=Slot_1_saveKeySlotAddedAgility/Values/2"],
+    ["Luck points added", "/^Keys=Slot_1_saveKeySlotAddedLuck/Values/2"],
+    ["Special points added", "/^Keys=Slot_1_saveKeySlotAddedSpecial/Values/2"],
+    ["Stamina points added", "/^Keys=Slot_1_saveKeySlotAddedStamina/Values/2"],
+    ["Weapon points added", "/^Keys=Slot_1_saveKeySlotAddedWeapons/Values/2"],
+]
+
+[[sections]]
+title = "Riki, save slot 2"
+rows = [
+    ["Money", "/^Keys=Slot_1_saveKeySlotMoney/Values/3"],
+    ["Level", "/^Keys=Slot_1_saveKeySlotLevel/Values/3"],
+    ["Total experience", "/^Keys=Slot_1_saveKeySlotTotalExperience/Values/3"],
+    ["Attack points added", "/^Keys=Slot_1_saveKeySlotAddedAttack/Values/3"],
+    ["Agility points added", "/^Keys=Slot_1_saveKeySlotAddedAgility/Values/3"],
+    ["Luck points added", "/^Keys=Slot_1_saveKeySlotAddedLuck/Values/3"],
+    ["Special points added", "/^Keys=Slot_1_saveKeySlotAddedSpecial/Values/3"],
+    ["Stamina points added", "/^Keys=Slot_1_saveKeySlotAddedStamina/Values/3"],
+    ["Weapon points added", "/^Keys=Slot_1_saveKeySlotAddedWeapons/Values/3"],
+]
+
+[[sections]]
+title = "Save slot 3"
+rows = [
+    ["Bucks spent", "/^Keys=Slot_2_saveKeySlotBucksSpent/Values"],
+    ["Enemies beaten", "/^Keys=Slot_2_saveKeySlotBaddiesBeaten/Values"],
+    ["Bosses beaten", "/^Keys=Slot_2_saveKeySlotBossesClobbered/Values"],
+    ["New Game+", "/^Keys=Slot_2_saveKeySlotNewGamePlus/Values"],
+]
+
+[[sections]]
+title = "Misako, save slot 3"
+rows = [
+    ["Money", "/^Keys=Slot_2_saveKeySlotMoney/Values/0"],
+    ["Level", "/^Keys=Slot_2_saveKeySlotLevel/Values/0"],
+    ["Total experience", "/^Keys=Slot_2_saveKeySlotTotalExperience/Values/0"],
+    ["Attack points added", "/^Keys=Slot_2_saveKeySlotAddedAttack/Values/0"],
+    ["Agility points added", "/^Keys=Slot_2_saveKeySlotAddedAgility/Values/0"],
+    ["Luck points added", "/^Keys=Slot_2_saveKeySlotAddedLuck/Values/0"],
+    ["Special points added", "/^Keys=Slot_2_saveKeySlotAddedSpecial/Values/0"],
+    ["Stamina points added", "/^Keys=Slot_2_saveKeySlotAddedStamina/Values/0"],
+    ["Weapon points added", "/^Keys=Slot_2_saveKeySlotAddedWeapons/Values/0"],
+]
+
+[[sections]]
+title = "Kyoko, save slot 3"
+rows = [
+    ["Money", "/^Keys=Slot_2_saveKeySlotMoney/Values/1"],
+    ["Level", "/^Keys=Slot_2_saveKeySlotLevel/Values/1"],
+    ["Total experience", "/^Keys=Slot_2_saveKeySlotTotalExperience/Values/1"],
+    ["Attack points added", "/^Keys=Slot_2_saveKeySlotAddedAttack/Values/1"],
+    ["Agility points added", "/^Keys=Slot_2_saveKeySlotAddedAgility/Values/1"],
+    ["Luck points added", "/^Keys=Slot_2_saveKeySlotAddedLuck/Values/1"],
+    ["Special points added", "/^Keys=Slot_2_saveKeySlotAddedSpecial/Values/1"],
+    ["Stamina points added", "/^Keys=Slot_2_saveKeySlotAddedStamina/Values/1"],
+    ["Weapon points added", "/^Keys=Slot_2_saveKeySlotAddedWeapons/Values/1"],
+]
+
+[[sections]]
+title = "Kunio, save slot 3"
+rows = [
+    ["Money", "/^Keys=Slot_2_saveKeySlotMoney/Values/2"],
+    ["Level", "/^Keys=Slot_2_saveKeySlotLevel/Values/2"],
+    ["Total experience", "/^Keys=Slot_2_saveKeySlotTotalExperience/Values/2"],
+    ["Attack points added", "/^Keys=Slot_2_saveKeySlotAddedAttack/Values/2"],
+    ["Agility points added", "/^Keys=Slot_2_saveKeySlotAddedAgility/Values/2"],
+    ["Luck points added", "/^Keys=Slot_2_saveKeySlotAddedLuck/Values/2"],
+    ["Special points added", "/^Keys=Slot_2_saveKeySlotAddedSpecial/Values/2"],
+    ["Stamina points added", "/^Keys=Slot_2_saveKeySlotAddedStamina/Values/2"],
+    ["Weapon points added", "/^Keys=Slot_2_saveKeySlotAddedWeapons/Values/2"],
+]
+
+[[sections]]
+title = "Riki, save slot 3"
+rows = [
+    ["Money", "/^Keys=Slot_2_saveKeySlotMoney/Values/3"],
+    ["Level", "/^Keys=Slot_2_saveKeySlotLevel/Values/3"],
+    ["Total experience", "/^Keys=Slot_2_saveKeySlotTotalExperience/Values/3"],
+    ["Attack points added", "/^Keys=Slot_2_saveKeySlotAddedAttack/Values/3"],
+    ["Agility points added", "/^Keys=Slot_2_saveKeySlotAddedAgility/Values/3"],
+    ["Luck points added", "/^Keys=Slot_2_saveKeySlotAddedLuck/Values/3"],
+    ["Special points added", "/^Keys=Slot_2_saveKeySlotAddedSpecial/Values/3"],
+    ["Stamina points added", "/^Keys=Slot_2_saveKeySlotAddedStamina/Values/3"],
+    ["Weapon points added", "/^Keys=Slot_2_saveKeySlotAddedWeapons/Values/3"],
+]
