@@ -26,11 +26,21 @@ pub fn open(d: &[u8]) -> Option<Vec<u8>> {
     }
     let json = serde_json::to_vec(&json!({"Header": header, "Parts": parts})).ok()?;
     // Only a save that is written back letter for letter is opened.
-    (pack(&json).ok()? == d).then_some(json)
+    (join(&json).ok()? == d).then_some(json)
 }
 
 pub fn pack(json: &[u8]) -> Result<Vec<u8>, String> {
-    const GONE: &str = "The save's parts are no longer in place";
+    let out = join(json)?;
+    // A changed header or part name can leave a file that no longer reads as a save.
+    if open(&out).is_none() {
+        return Err(GONE.into());
+    }
+    Ok(out)
+}
+
+const GONE: &str = "The save's parts are no longer in place";
+
+fn join(json: &[u8]) -> Result<Vec<u8>, String> {
     let root: Value = serde_json::from_slice(json).map_err(|e| format!("The save is no longer valid JSON: {e}"))?;
     let header = root["Header"].as_str().filter(|h| !h.contains('\n')).ok_or(GONE)?;
     let parts = root["Parts"].as_array().filter(|p| !p.is_empty()).ok_or(GONE)?;
@@ -57,5 +67,11 @@ mod tests {
         assert!(open(b"version:2\nOther, x|{}").is_none());
         v["Parts"][0]["Type"] = Value::from("a|b");
         assert!(pack(&serde_json::to_vec(&v).unwrap()).is_err(), "a type name can't hold the separator");
+        v["Parts"][0]["Type"] = Value::from("SerializedSave, Assembly-CSharp");
+        assert!(pack(&serde_json::to_vec(&v).unwrap()).is_ok());
+        for header in ["", "Version 2", "version:2\nx"] {
+            v["Header"] = Value::from(header);
+            assert!(pack(&serde_json::to_vec(&v).unwrap()).is_err(), "{header}");
+        }
     }
 }
