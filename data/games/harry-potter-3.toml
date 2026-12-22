@@ -1,0 +1,17 @@
+name = "Harry Potter and the Prisoner of Azkaban"
+tab = "Player"
+accent = [60, 80, 130]
+kind = "Harry Potter and the Prisoner of Azkaban save"
+markers = ["/Save/Level"]
+subtitle = '''A .usa file from the Save folder. Beans and sweets. Close the game first.'''
+tiles = [
+    ["Bertie Bott's Beans", "/Player/Bertie Bott's Beans"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Bertie Bott's Beans", "/Player/Bertie Bott's Beans"],
+    ["Pumpkin Pasties", "/Player/Pumpkin Pasties"],
+    ["Cauldron Cakes", "/Player/Cauldron Cakes"],
+]

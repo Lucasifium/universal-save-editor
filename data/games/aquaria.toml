@@ -1,0 +1,21 @@
+name = "Aquaria"
+tab = "Naija"
+accent = [40, 130, 160]
+kind = "Aquaria save"
+markers = ["/Naija/Maximum health"]
+subtitle = '''A save-0000.aqs file. Maximum health and your cooking ingredients. Close the game first.'''
+tiles = [
+    ["Maximum health", "/Naija/Maximum health"],
+    ["Hours played", "/Naija/Hours played"],
+]
+
+[[sections]]
+title = "Naija"
+rows = [
+    ["Maximum health", "/Naija/Maximum health"],
+]
+
+[[lists]]
+title = "Ingredients"
+path = "/Ingredients"
+shape = "map"

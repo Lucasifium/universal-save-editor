@@ -1,0 +1,38 @@
+name = "Star Wars Jedi Knight: Jedi Academy"
+tab = "Player"
+accent = [80, 90, 160]
+kind = "Jedi Academy save"
+markers = ["/Player/Health"]
+subtitle = '''A .sav file from the saves folder. Health, armor, ammo, items, weapons and Force powers. Close the game first.'''
+tiles = [
+    ["Map", "/Save/Map"],
+    ["Health", "/Player/Health"],
+    ["Armor", "/Player/Armor"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Player/Health"],
+    ["Armor", "/Player/Armor"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [["Owned", "/Owned"]]
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"
+
+[[lists]]
+title = "Force powers"
+path = "/Force"
+shape = "map"

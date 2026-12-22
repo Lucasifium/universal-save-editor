@@ -1,0 +1,26 @@
+name = "Majesty 2"
+tab = "Kingdom"
+accent = [200, 160, 60]
+kind = "Majesty 2 save"
+markers = ["/File"]
+subtitle = '''mission.sav from Documents\majesty2\profiles\<number>\saves\campaigns\<save> for the gold in the treasury, or <number>.profile for the lords of the campaign. Close the game first.'''
+tiles = [
+    ["Gold", "/Kingdom/Gold"],
+]
+
+[[sections]]
+title = "Kingdom"
+rows = [
+    ["Gold", "/Kingdom/Gold"],
+]
+
+[[tables]]
+title = "Lords"
+path = "/Lords"
+name = ["/Hero"]
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["Health", "/Health"],
+    ["Gold", "/Gold"],
+]

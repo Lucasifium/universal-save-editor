@@ -231,6 +231,7 @@ impl Def {
                         Shape::Array { id_key, qty_keys, empty } => ("array", Some(id_key.to_string()), strs(qty_keys), strs(empty), None),
                         Shape::Map => ("map", None, vec![], vec![], None),
                         Shape::Records { qty_key } => ("records", None, vec![], vec![], Some(qty_key.to_string())),
+                        Shape::Slots { id_key, qty_key } => ("slots", Some(id_key.to_string()), vec![], vec![], Some(qty_key.to_string())),
                         Shape::Ids { .. } => ("ids", None, vec![], vec![], None),
                     };
                     let (free, keep) = match &l.shape {

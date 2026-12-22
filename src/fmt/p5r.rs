@@ -71,8 +71,9 @@ pub fn unpack(d: &[u8]) -> Option<(Vec<u8>, Vec<u8>)> {
     }
     let data = if flags & 2 != 0 {
         let raw = p.get(at..at + dsc)?;
-        let mut out = Vec::with_capacity(ds);
-        std::io::Read::read_to_end(&mut flate2::read::ZlibDecoder::new(raw), &mut out).ok()?;
+        let mut out = Vec::new();
+        // One byte more than it says is enough to tell that it's wrong.
+        std::io::Read::read_to_end(&mut std::io::Read::take(flate2::read::ZlibDecoder::new(raw), ds as u64 + 1), &mut out).ok()?;
         out
     } else {
         p.get(at..at + ds)?.to_vec()
@@ -202,7 +203,13 @@ const ITEM_LISTS: [(&str, usize, usize, u16, Items); 9] = [
 ];
 pub const ITEM_COPY: usize = 0x18510;
 /// The most of one item the game lets you carry.
-const MAX_ITEM: i64 = 99;
+pub const MAX_ITEM: i64 = 99;
+
+/// What infiltration tools are made of.
+pub const TOOL_MATERIALS: [&str; 11] = [
+    "Silk Yarn", "Thick Parchment", "Tin Clasp", "Plant Balm", "Cork Bark", "Iron Sand", "Condenser Lens", "Aluminum Sheet",
+    "Tanned Leather", "Red Phosphorus", "Liquid Mercury",
+];
 
 #[derive(Clone, Copy, PartialEq)]
 enum Items {

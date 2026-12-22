@@ -57,7 +57,7 @@ fn lay_out(d: &[u8]) -> Option<(Vec<u8>, Vec<(usize, usize)>)> {
         let block = d.get(at..at.checked_add(size)?)?;
         // The names take more room on PC.
         let room = if id & !OLDER == 0x1001C { 0x190 } else { size.next_multiple_of(16) };
-        if out.len() + 16 + room > DATA_LEN {
+        if size > room || out.len() + 16 + room > DATA_LEN {
             return None;
         }
         for v in [id, room as u32, 0, 0] {
@@ -170,6 +170,12 @@ pub mod tests {
         // Cut short or with another number of blocks: not opened.
         assert!(unpack(&d[..d.len() / 2]).is_none());
         assert!(unpack(&d[..3]).is_none());
+        // A names block bigger than its room on PC.
+        let mut names = d[..HEAD].to_vec();
+        names.extend(0x1_001Cu32.to_be_bytes());
+        names.extend(0x191u32.to_be_bytes());
+        names.resize(names.len() + 0x191, 1);
+        assert!(unpack(&names).is_none());
         let mut short = d.clone();
         short[HEAD..HEAD + 4].copy_from_slice(&END.to_be_bytes());
         assert!(unpack(&short).is_none());

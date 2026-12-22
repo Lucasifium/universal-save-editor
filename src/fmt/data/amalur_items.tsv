@@ -1,0 +1,4465 @@
+p	Alchemy 1	501361
+p	Alchemy 2	501706
+p	Alchemy 3	501707
+p	All damage 1	501357
+p	All damage 2	501480
+p	All damage resistance 1	501377
+p	All damage resistance 2	501483
+p	All damage resistance 3	501484
+p	Armor 1	501376
+p	Armor 2	501486
+p	Armor 3	501487
+p	Blacksmithing 1	501362
+p	Blacksmithing 2	501713
+p	Blacksmithing 3	501714
+p	Bleeding damage 1	501349
+p	Bleeding damage 2	501350
+p	Bleeding damage 3	501351
+p	Bleeding resistance 1	501345
+p	Bleeding resistance 2	501346
+p	Bleeding resistance 3	501347
+p	Bring the reckoning 1	1375247
+p	Chaos defensive 1	2691512
+p	Chaos defensive 2	2691513
+p	Chaos epic 1	2691516
+p	Chaos epic 2	2691517
+p	Chaos offensive 1	2691502
+p	Chaos offensive 2	2691511
+p	Chaos utility 1	2691514
+p	Chaos utility 2	2691515
+p	Critical chance 1	357251
+p	Critical chance 2	501497
+p	Critical chance 3	501498
+p	Detect 1	501363
+p	Detect 2	501716
+p	Detect 3	501717
+p	Dispelling 1	501364
+p	Dispelling 2	501719
+p	Dispelling 3	501721
+p	Eliminateeffects 1	501378
+p	Experience 1	501360
+p	Experience 2	501641
+p	Experience 3	501642
+p	Fire damage 1	357213
+p	Fire damage 2	501339
+p	Fire damage 3	501340
+p	Fire resistance 1	364623
+p	Fire resistance 2	501342
+p	Fire resistance 3	501343
+p	Health regeneration 1	501319
+p	Health regeneration 2	501320
+p	Health regeneration 3	501321
+p	Health restoration 1	357255
+p	Health restoration 2	501312
+p	Health restoration 3	501313
+p	Health steal 1	501358
+p	Health steal 2	501517
+p	Health steal 3	501519
+p	Ice damage 1	501354
+p	Ice damage 2	501526
+p	Ice damage 3	501529
+p	Ice resistance 1	501371
+p	Ice resistance 2	501535
+p	Ice resistance 3	501536
+p	Invincibility 1	501379
+p	Invincibility 2	505022
+p	Invisibility 1	501382
+p	Invisibility 2	501543
+p	Invisibility 3	501544
+p	Lifesteal 1	501380
+p	Lifesteal 2	501545
+p	Lifesteal 3	501546
+p	Lightning damage 1	505147
+p	Lightning damage 2	505178
+p	Lightning damage 3	505180
+p	Lightning resistance 1	501373
+p	Lightning resistance 2	501556
+p	Lightning resistance 3	501557
+p	Lockpicking 1	501365
+p	Lockpicking 2	501722
+p	Lockpicking 3	501724
+p	Magic critical chance 1	1815245
+p	Magic critical chance 2	1815246
+p	Magic critical chance 3	1815247
+p	Magic damage 1	505686
+p	Magic damage 2	505694
+p	Magic damage 3	505695
+p	Magic resistance 1	501375
+p	Magic resistance 2	501563
+p	Magic resistance 3	501565
+p	Mana regeneration 1	501322
+p	Mana regeneration 2	501323
+p	Mana regeneration 3	501324
+p	Mana restoration 1	357256
+p	Mana restoration 2	501316
+p	Mana restoration 3	501317
+p	Mana steal 1	501359
+p	Mana steal 2	501568
+p	Mana steal 3	501570
+p	Maximum health 1	501325
+p	Maximum health 2	501326
+p	Maximum health 3	501327
+p	Maximum mana 1	501329
+p	Maximum mana 2	501330
+p	Maximum mana 3	501331
+p	Mercantile 1	501366
+p	Mercantile 2	501727
+p	Mercantile 3	501729
+p	Persuasion 1	501367 501399
+p	Persuasion 2	501730
+p	Persuasion 3	501732
+p	Physical damage 1	364585
+p	Physical damage 2	501333
+p	Physical damage 3	501334
+p	Physical resistance 1	364588
+p	Physical resistance 2	501336
+p	Physical resistance 3	501337
+p	Pierce damage 1	1817523
+p	Pierce damage 2	1817524
+p	Pierce damage 3	1817525
+p	Poison damage 1	501353
+p	Poison damage 2	501601
+p	Poison damage 3	501603
+p	Poison resistance 1	501370
+p	Poison resistance 2	501608
+p	Poison resistance 3	501610
+p	Retaliatory fire 1	1912829
+p	Retaliatory fire 2	1912832
+p	Retaliatory fire 3	1912835
+p	Retaliatory ice 1	1912830
+p	Retaliatory ice 2	1912833
+p	Retaliatory ice 3	1912836
+p	Retaliatory lightning 1	1912831
+p	Retaliatory lightning 2	1912834
+p	Retaliatory lightning 3	1912837
+p	Sagecraft 1	501368
+p	Sagecraft 2	501733
+p	Sagecraft 3	501734
+p	Stealth 1	501369
+p	Stealth 2	501735
+p	Stealth 3	501737
+c	Bindings: critical chance 1	667572
+c	Bindings: critical chance 2	667573
+c	Bindings: critical chance 3	667574
+c	Bindings: critical chance 4	1852108
+c	Bindings: critical chance 5	1852109
+c	Bindings: critical chance 6	2690686
+c	Bindings: critical chance magic 1	667575
+c	Bindings: critical chance magic 2	667576
+c	Bindings: critical chance magic 3	667577
+c	Bindings: critical chance magic 4	1852110
+c	Bindings: critical chance magic 5	1852111
+c	Bindings: critical chance magic 6	2690687
+c	Bindings: critical chance magic 7	2690688
+c	Bindings: critical chance physical 1	667578
+c	Bindings: critical chance physical 2	667579
+c	Bindings: critical chance physical 3	667580
+c	Bindings: critical chance physical 4	1852112
+c	Bindings: critical chance physical 5	1852113
+c	Bindings: critical chance physical 6	2690689
+c	Bindings: critical chance physical 7	2690690
+c	Bindings: critical damage magic 1	667581
+c	Bindings: critical damage magic 2	667582
+c	Bindings: critical damage magic 3	667583
+c	Bindings: critical damage magic 4	1852114
+c	Bindings: critical damage magic 5	1852115
+c	Bindings: critical damage magic 6	2690691
+c	Bindings: critical damage physical 1	667584
+c	Bindings: critical damage physical 2	667585
+c	Bindings: critical damage physical 3	667586
+c	Bindings: critical damage physical 4	1852116
+c	Bindings: critical damage physical 5	1852117
+c	Bindings: critical damage physical 6	2690692
+c	Bindings: damage 1	667587
+c	Bindings: damage 2	667588
+c	Bindings: damage 3	667589
+c	Bindings: damage 4	1852118
+c	Bindings: damage 5	1852119
+c	Bindings: damage 6	2690693
+c	Bindings: damage bleeding 1	667590
+c	Bindings: damage bleeding 2	667591
+c	Bindings: damage bleeding 3	667592
+c	Bindings: damage bleeding 4	1852120
+c	Bindings: damage bleeding 5	1852121
+c	Bindings: damage bleeding 6	2690694
+c	Bindings: damage day 1	667593
+c	Bindings: damage day 2	667594
+c	Bindings: damage day 3	667595
+c	Bindings: damage day 4	1852122
+c	Bindings: damage day 5	1852123
+c	Bindings: damage day 6	2690695
+c	Bindings: damage fire 1	667596
+c	Bindings: damage fire 2	667597
+c	Bindings: damage fire 3	667598
+c	Bindings: damage fire 4	1852124
+c	Bindings: damage fire 5	1852125
+c	Bindings: damage fire 6	2690696
+c	Bindings: damage high life 1	667599
+c	Bindings: damage high life 2	667600
+c	Bindings: damage high life 3	667601
+c	Bindings: damage high life 4	1852126
+c	Bindings: damage high life 5	1852127
+c	Bindings: damage high life 6	2690697
+c	Bindings: damage ice 1	667602
+c	Bindings: damage ice 2	667603
+c	Bindings: damage ice 3	667604
+c	Bindings: damage ice 4	1852128
+c	Bindings: damage ice 5	1852129
+c	Bindings: damage ice 6	2690698
+c	Bindings: damage lightning 1	667605
+c	Bindings: damage lightning 2	667606
+c	Bindings: damage lightning 3	667607
+c	Bindings: damage lightning 4	1852130
+c	Bindings: damage lightning 5	1852131
+c	Bindings: damage lightning 6	2690699
+c	Bindings: damage low life 1	667608
+c	Bindings: damage low life 2	667609
+c	Bindings: damage low life 3	667610
+c	Bindings: damage low life 4	1852132
+c	Bindings: damage low life 5	1852133
+c	Bindings: damage low life 6	2690700
+c	Bindings: damage magic 1	667611
+c	Bindings: damage magic 2	667612
+c	Bindings: damage magic 3	667613
+c	Bindings: damage magic 4	1852134
+c	Bindings: damage magic 5	1852135
+c	Bindings: damage magic 6	2690701
+c	Bindings: damage night 1	667614
+c	Bindings: damage night 2	667615
+c	Bindings: damage night 3	667616
+c	Bindings: damage night 4	1852136
+c	Bindings: damage night 5	1852137
+c	Bindings: damage night 6	2690702
+c	Bindings: damage physical 1	667618
+c	Bindings: damage physical 2	667619
+c	Bindings: damage physical 3	667620
+c	Bindings: damage physical 4	1852138
+c	Bindings: damage physical 5	1852139
+c	Bindings: damage physical 6	2690703
+c	Bindings: damage pierce 1	667621
+c	Bindings: damage pierce 2	667622
+c	Bindings: damage pierce 3	667623
+c	Bindings: damage pierce 4	1852140
+c	Bindings: damage pierce 5	1852141
+c	Bindings: damage pierce 6	2690704
+c	Bindings: damage poison 1	667624
+c	Bindings: damage poison 2	667625
+c	Bindings: damage poison 3	667626
+c	Bindings: damage poison 4	1852143
+c	Bindings: damage poison 5	1852144
+c	Bindings: damage poison 6	2690705
+c	Bindings: health increase 1	667627
+c	Bindings: health increase 2	667628
+c	Bindings: health increase 3	667629
+c	Bindings: health increase 4	667630
+c	Bindings: health increase 5	667631
+c	Bindings: health increase 6	2690706
+c	Bindings: health modifier 1	667632
+c	Bindings: health modifier 2	667633
+c	Bindings: health modifier 3	667634
+c	Bindings: health modifier 4	1852147
+c	Bindings: health modifier 5	1852148
+c	Bindings: health modifier 6	2690707
+c	Bindings: health plus mana 1	667635
+c	Bindings: health plus mana 2	667636
+c	Bindings: health plus mana 3	667637
+c	Bindings: health plus mana 4	1852149
+c	Bindings: health plus mana 5	1852150
+c	Bindings: health plus mana 6	2690708
+c	Bindings: health plus mana regen 1	667638
+c	Bindings: health plus mana regen 2	667639
+c	Bindings: health plus mana regen 3	667640
+c	Bindings: health plus mana regen 4	1852151
+c	Bindings: health plus mana regen 5	1852152
+c	Bindings: health plus mana regen 6	2690709
+c	Bindings: health plus mana regen 7	2690710
+c	Bindings: health regen 1	667641
+c	Bindings: health regen 2	667642
+c	Bindings: health regen 3	667643
+c	Bindings: health regen 4	667644
+c	Bindings: health regen 5	667645
+c	Bindings: health regen 6	2690711
+c	Bindings: mana increase 1	667646
+c	Bindings: mana increase 2	667647
+c	Bindings: mana increase 3	667648
+c	Bindings: mana increase 4	667649
+c	Bindings: mana increase 5	667650
+c	Bindings: mana increase 6	2690712
+c	Bindings: mana modifier 1	667651
+c	Bindings: mana modifier 2	667652
+c	Bindings: mana modifier 3	667653
+c	Bindings: mana modifier 4	1852153
+c	Bindings: mana modifier 5	1852154
+c	Bindings: mana modifier 6	2690713
+c	Bindings: mana regen 1	667654
+c	Bindings: mana regen 2	667655
+c	Bindings: mana regen 3	667656
+c	Bindings: mana regen 4	667657
+c	Bindings: mana regen 5	667658
+c	Bindings: mana regen 6	2690714
+c	Blade 1	534516
+c	Blade 2	534533
+c	Blade 3	534534
+c	Blade 4	534535
+c	Blade 5	534536
+c	Blade 6	2690987
+c	Buckler 1	534816
+c	Buckler 2	534817
+c	Buckler 3	534818
+c	Buckler 4	534819
+c	Buckler 5	534820
+c	Chakrams chaos fire 1a	2691200
+c	Chakrams chaos fire 1b	2691201
+c	Chakrams chaos fire 1c	2691202
+c	Chakrams chaos fire 1d	2691203
+c	Chakrams chaos fire 1e	2691204
+c	Chakrams chaos fire 1f	2690590
+c	Chakrams chaos fire 2a	2691205
+c	Chakrams chaos fire 2b	2691206
+c	Chakrams chaos fire 2c	2691207
+c	Chakrams chaos fire 2d	2691208
+c	Chakrams chaos fire 2e	2691209
+c	Chakrams chaos fire 2f	2690591
+c	Chakrams chaos fire 3a	2691210
+c	Chakrams chaos fire 3b	2691211
+c	Chakrams chaos fire 3c	2691212
+c	Chakrams chaos fire 3d	2691213
+c	Chakrams chaos fire 3e	2691214
+c	Chakrams chaos fire 3f	2690592
+c	Chakrams chaos fire 4a	2691215
+c	Chakrams chaos fire 4b	2691216
+c	Chakrams chaos fire 4c	2691217
+c	Chakrams chaos fire 4d	2691218
+c	Chakrams chaos fire 4e	2691219
+c	Chakrams chaos fire 4f	2690593
+c	Chakrams chaos fire 5a	2691220
+c	Chakrams chaos fire 5b	2691221
+c	Chakrams chaos fire 5c	2691222
+c	Chakrams chaos fire 5d	2691223
+c	Chakrams chaos fire 5e	2691224
+c	Chakrams chaos fire 5f	2690594
+c	Chakrams chaos fire 6a	2691225
+c	Chakrams chaos fire 6b	2691226
+c	Chakrams chaos fire 6c	2691227
+c	Chakrams chaos fire 6d	2691228
+c	Chakrams chaos fire 6e	2691229
+c	Chakrams chaos fire 6f	2690595
+c	Chakrams chaos fire shop	2600393
+c	Chakrams chaos ice 1a	2691230
+c	Chakrams chaos ice 1b	2691231
+c	Chakrams chaos ice 1c	2691232
+c	Chakrams chaos ice 1d	2691233
+c	Chakrams chaos ice 1e	2691234
+c	Chakrams chaos ice 1f	2690596
+c	Chakrams chaos ice 2a	2691235
+c	Chakrams chaos ice 2b	2691236
+c	Chakrams chaos ice 2c	2691237
+c	Chakrams chaos ice 2d	2691238
+c	Chakrams chaos ice 2e	2691239
+c	Chakrams chaos ice 2f	2690597
+c	Chakrams chaos ice 3a	2691240
+c	Chakrams chaos ice 3b	2691241
+c	Chakrams chaos ice 3c	2691242
+c	Chakrams chaos ice 3d	2691243
+c	Chakrams chaos ice 3e	2691244
+c	Chakrams chaos ice 3f	2690598
+c	Chakrams chaos ice 4a	2691245
+c	Chakrams chaos ice 4b	2691246
+c	Chakrams chaos ice 4c	2691247
+c	Chakrams chaos ice 4d	2691248
+c	Chakrams chaos ice 4e	2691249
+c	Chakrams chaos ice 4f	2690599
+c	Chakrams chaos ice 5a	2691250
+c	Chakrams chaos ice 5b	2691251
+c	Chakrams chaos ice 5c	2691252
+c	Chakrams chaos ice 5d	2691253
+c	Chakrams chaos ice 5e	2691254
+c	Chakrams chaos ice 5f	2690600
+c	Chakrams chaos ice 6a	2691255
+c	Chakrams chaos ice 6b	2691256
+c	Chakrams chaos ice 6c	2691257
+c	Chakrams chaos ice 6d	2691258
+c	Chakrams chaos ice 6e	2691259
+c	Chakrams chaos ice 6f	2690601
+c	Chakrams chaos ice shop	2600394
+c	Chakrams chaos lightning 1a	2691260
+c	Chakrams chaos lightning 1b	2691261
+c	Chakrams chaos lightning 1c	2691262
+c	Chakrams chaos lightning 1d	2691263
+c	Chakrams chaos lightning 1e	2691264
+c	Chakrams chaos lightning 1f	2690602
+c	Chakrams chaos lightning 2a	2691265
+c	Chakrams chaos lightning 2b	2691266
+c	Chakrams chaos lightning 2c	2691267
+c	Chakrams chaos lightning 2d	2691268
+c	Chakrams chaos lightning 2e	2691269
+c	Chakrams chaos lightning 2f	2690603
+c	Chakrams chaos lightning 3a	2691270
+c	Chakrams chaos lightning 3b	2691271
+c	Chakrams chaos lightning 3c	2691272
+c	Chakrams chaos lightning 3d	2691273
+c	Chakrams chaos lightning 3e	2691274
+c	Chakrams chaos lightning 3f	2690604
+c	Chakrams chaos lightning 4a	2691275
+c	Chakrams chaos lightning 4b	2691276
+c	Chakrams chaos lightning 4c	2691277
+c	Chakrams chaos lightning 4d	2691278
+c	Chakrams chaos lightning 4e	2691279
+c	Chakrams chaos lightning 4f	2690605
+c	Chakrams chaos lightning 5a	2691280
+c	Chakrams chaos lightning 5b	2691281
+c	Chakrams chaos lightning 5c	2691282
+c	Chakrams chaos lightning 5d	2691283
+c	Chakrams chaos lightning 5e	2691284
+c	Chakrams chaos lightning 5f	2690606
+c	Chakrams chaos lightning 6a	2691285
+c	Chakrams chaos lightning 6b	2691286
+c	Chakrams chaos lightning 6c	2691287
+c	Chakrams chaos lightning 6d	2691288
+c	Chakrams chaos lightning 6e	2691289
+c	Chakrams chaos lightning 6f	2690607
+c	Chakrams chaos lightning shop	2600395
+c	Chakrams unique 1d	2671214
+c	Critter: bindings 1	1589952
+c	Critter: bindings 2	1589953
+c	Critter: bindings 3	1589954
+c	Critter: hilt 1	1590179
+c	Critter: hilt 2	1590180
+c	Critter: hilt 3	1590181
+c	Critter: lining 1	1590132
+c	Critter: lining 2	1590133
+c	Critter: lining 3	1590134
+c	Critter: rivets 1	1589942
+c	Critter: rivets 2	1589943
+c	Critter: rivets 3	1589944
+c	Critter: shaft 1	1590056
+c	Critter: shaft 2	1590057
+c	Critter: shaft 3	1590058
+c	Critter: strings 1	1590008
+c	Critter: strings 2	1590009
+c	Critter: strings 3	1590010
+c	Critter: trim 1	1589913
+c	Critter: trim 2	1589914
+c	Critter: trim 3	1589916
+c	Curvedblade 1	534626
+c	Curvedblade 2	534627
+c	Curvedblade 3	534628
+c	Curvedblade 4	534629
+c	Curvedblade 5	534630
+c	Curvedblade 6	2690988
+c	Daggers chaos 1a	2691110
+c	Daggers chaos 1b	2691111
+c	Daggers chaos 1c	2691112
+c	Daggers chaos 1d	2691113
+c	Daggers chaos 1e	2691114
+c	Daggers chaos 1f	2690608
+c	Daggers chaos 2a	2691115
+c	Daggers chaos 2b	2691116
+c	Daggers chaos 2c	2691117
+c	Daggers chaos 2d	2691118
+c	Daggers chaos 2e	2691119
+c	Daggers chaos 2f	2690609
+c	Daggers chaos 3a	2691120
+c	Daggers chaos 3b	2691121
+c	Daggers chaos 3c	2691122
+c	Daggers chaos 3d	2691123
+c	Daggers chaos 3e	2691124
+c	Daggers chaos 3f	2690610
+c	Daggers chaos 4a	2691125
+c	Daggers chaos 4b	2691126
+c	Daggers chaos 4c	2691127
+c	Daggers chaos 4d	2691128
+c	Daggers chaos 4e	2691129
+c	Daggers chaos 4f	2690611
+c	Daggers chaos 5a	2691130
+c	Daggers chaos 5b	2691131
+c	Daggers chaos 5c	2691132
+c	Daggers chaos 5d	2691133
+c	Daggers chaos 5e	2691134
+c	Daggers chaos 5f	2690612
+c	Daggers chaos 6a	2691135
+c	Daggers chaos 6b	2691136
+c	Daggers chaos 6c	2691137
+c	Daggers chaos 6d	2691138
+c	Daggers chaos 6e	2691139
+c	Daggers chaos 6f	2690613
+c	Daggers chaos shop	2600396
+c	Daggers unique 1d	2671211
+c	Disc 01 fire	534631
+c	Disc 01 ice	1727633
+c	Disc 01 lightning	1727643
+c	Disc 02 fire	534636
+c	Disc 02 ice	1727644
+c	Disc 02 lightning	1727645
+c	Disc 03 fire	534637
+c	Disc 03 ice	1727650
+c	Disc 03 lightning	1727651
+c	Disc 04 fire	534638
+c	Disc 04 ice	1727652
+c	Disc 04 lightning	1727653
+c	Disc 05 fire	534639
+c	Disc 05 ice	1727654
+c	Disc 05 lightning	1727655
+c	Disc 06 fire	2690989
+c	Disc 06 ice	2690990
+c	Disc 06 lightning	2690991
+c	Dowel 01 fire	1727751
+c	Dowel 01 ice	534650
+c	Dowel 01 lightning	1727752
+c	Dowel 02 fire	1727753
+c	Dowel 02 ice	534651
+c	Dowel 02 lightning	1727754
+c	Dowel 03 fire	1727755
+c	Dowel 03 ice	534652
+c	Dowel 03 lightning	1727756
+c	Dowel 04 fire	1727757
+c	Dowel 04 ice	534653
+c	Dowel 04 lightning	1727758
+c	Dowel 05 fire	1727759
+c	Dowel 05 ice	534654
+c	Dowel 05 lightning	1727760
+c	Dowel 06 fire	2690992
+c	Dowel 06 ice	2690993
+c	Dowel 06 lightning	2690994
+c	Feet 0	534795
+c	Feet 1	534796
+c	Feet 10	534805
+c	Feet 11	534806
+c	Feet 12	534807
+c	Feet 13	534808
+c	Feet 14	534809
+c	Feet 15	534810
+c	Feet 2	534797
+c	Feet 3	534798
+c	Feet 4	534799
+c	Feet 5	534800
+c	Feet 6	534801
+c	Feet 7	534802
+c	Feet 8	534803
+c	Feet 9	534804
+c	Fulcrum: critical chance 1	667789
+c	Fulcrum: critical chance 2	667790
+c	Fulcrum: critical chance 3	667791
+c	Fulcrum: critical chance 4	1850807
+c	Fulcrum: critical chance 5	1850808
+c	Fulcrum: critical chance 6	2690715
+c	Fulcrum: critical damage 1	667792
+c	Fulcrum: critical damage 2	667793
+c	Fulcrum: critical damage 3	667794
+c	Fulcrum: critical damage 4	667795
+c	Fulcrum: critical damage 5	667796
+c	Fulcrum: critical damage 6	2690716
+c	Fulcrum: damage bleeding 1	667797
+c	Fulcrum: damage bleeding 2	667798
+c	Fulcrum: damage bleeding 3	667799
+c	Fulcrum: damage bleeding 4	1850809
+c	Fulcrum: damage bleeding 5	1850810
+c	Fulcrum: damage bleeding 6	2690717
+c	Fulcrum: damage fire 1	667805
+c	Fulcrum: damage fire 2	667806
+c	Fulcrum: damage fire 3	667807
+c	Fulcrum: damage fire 4	667808
+c	Fulcrum: damage fire 5	667809
+c	Fulcrum: damage fire 6	2690718
+c	Fulcrum: damage ice 1	667810
+c	Fulcrum: damage ice 2	667811
+c	Fulcrum: damage ice 3	667812
+c	Fulcrum: damage ice 4	667813
+c	Fulcrum: damage ice 5	667814
+c	Fulcrum: damage ice 6	2690719
+c	Fulcrum: damage lightning 1	667815
+c	Fulcrum: damage lightning 2	667816
+c	Fulcrum: damage lightning 3	667817
+c	Fulcrum: damage lightning 4	667818
+c	Fulcrum: damage lightning 5	667819
+c	Fulcrum: damage lightning 6	2690720
+c	Fulcrum: damage physical 1	667820
+c	Fulcrum: damage physical 2	667821
+c	Fulcrum: damage physical 3	667822
+c	Fulcrum: damage physical 4	667823
+c	Fulcrum: damage physical 5	667824
+c	Fulcrum: damage physical 6	2690721
+c	Fulcrum: damage pierce 1	667825
+c	Fulcrum: damage pierce 2	667826
+c	Fulcrum: damage pierce 3	667827
+c	Fulcrum: damage pierce 4	667828
+c	Fulcrum: damage pierce 5	667829
+c	Fulcrum: damage pierce 6	2690722
+c	Fulcrum: damage poison 1	667830
+c	Fulcrum: damage poison 2	667831
+c	Fulcrum: damage poison 3	667832
+c	Fulcrum: damage poison 4	1850811
+c	Fulcrum: damage poison 5	1850812
+c	Fulcrum: damage poison 6	2690723
+c	Fulcrum: lifesteal 1	1850821
+c	Fulcrum: lifesteal 2	1850822
+c	Fulcrum: lifesteal 3	1850823
+c	Fulcrum: lifesteal 4	1850824
+c	Fulcrum: lifesteal 5	1850825
+c	Fulcrum: lifesteal 6	2690724
+c	Fulcrum: mana steal 1	1850826
+c	Fulcrum: mana steal 2	1850827
+c	Fulcrum: mana steal 3	1850828
+c	Fulcrum: mana steal 4	1850829
+c	Fulcrum: mana steal 5	1850830
+c	Fulcrum: mana steal 6	2690725
+c	Fulcrum: racial beastmen 1	667833
+c	Fulcrum: racial beastmen 2	667834
+c	Fulcrum: racial beastmen 3	667835
+c	Fulcrum: racial beastmen 4	1850813
+c	Fulcrum: racial beastmen 5	1850814
+c	Fulcrum: racial beastmen 6	2690726
+c	Fulcrum: racial demons 1	667836
+c	Fulcrum: racial demons 2	667837
+c	Fulcrum: racial demons 3	667838
+c	Fulcrum: racial demons 4	1850815
+c	Fulcrum: racial demons 5	1850816
+c	Fulcrum: racial demons 6	2690727
+c	Fulcrum: racial humanoids 1	667842
+c	Fulcrum: racial humanoids 2	667843
+c	Fulcrum: racial humanoids 3	667844
+c	Fulcrum: racial humanoids 4	1850817
+c	Fulcrum: racial humanoids 5	1850818
+c	Fulcrum: racial humanoids 6	2690728
+c	Fulcrum: racial nature 1	667845
+c	Fulcrum: racial nature 2	667846
+c	Fulcrum: racial nature 3	667847
+c	Fulcrum: racial nature 4	1850819
+c	Fulcrum: racial nature 5	1850820
+c	Fulcrum: racial nature 6	2690729
+c	Greathammer chaos 1a	2691020
+c	Greathammer chaos 1b	2691021
+c	Greathammer chaos 1c	2691022
+c	Greathammer chaos 1d	2691023
+c	Greathammer chaos 1e	2691024
+c	Greathammer chaos 1f	2690614
+c	Greathammer chaos 2a	2691025
+c	Greathammer chaos 2b	2691026
+c	Greathammer chaos 2c	2691027
+c	Greathammer chaos 2d	2691028
+c	Greathammer chaos 2e	2691029
+c	Greathammer chaos 2f	2690615
+c	Greathammer chaos 3a	2691030
+c	Greathammer chaos 3b	2691031
+c	Greathammer chaos 3c	2691032
+c	Greathammer chaos 3d	2691033
+c	Greathammer chaos 3e	2691034
+c	Greathammer chaos 3f	2690616
+c	Greathammer chaos 4a	2691035
+c	Greathammer chaos 4b	2691036
+c	Greathammer chaos 4c	2691037
+c	Greathammer chaos 4d	2691038
+c	Greathammer chaos 4e	2691039
+c	Greathammer chaos 4f	2690617
+c	Greathammer chaos 5a	2691040
+c	Greathammer chaos 5b	2691041
+c	Greathammer chaos 5c	2691042
+c	Greathammer chaos 5d	2691043
+c	Greathammer chaos 5e	2691044
+c	Greathammer chaos 5f	2690618
+c	Greathammer chaos 6a	2691045
+c	Greathammer chaos 6b	2691046
+c	Greathammer chaos 6c	2691047
+c	Greathammer chaos 6d	2691048
+c	Greathammer chaos 6e	2691049
+c	Greathammer chaos 6f	2690619
+c	Greathammer chaos shop	2600397
+c	Greathammer unique 1d	2671208
+c	Grip: critical chance 1	663031
+c	Grip: critical chance 2	663032
+c	Grip: critical chance 3	663033
+c	Grip: critical chance 4	1852155
+c	Grip: critical chance 5	1852156
+c	Grip: critical chance 6	2690730
+c	Grip: critical chance magic 1	663034
+c	Grip: critical chance magic 2	663035
+c	Grip: critical chance magic 3	663036
+c	Grip: critical chance magic 4	1852157
+c	Grip: critical chance magic 5	1852158
+c	Grip: critical chance magic 6	2690731
+c	Grip: critical chance magic 7	2690732
+c	Grip: critical chance physical 1	663037
+c	Grip: critical chance physical 2	663038
+c	Grip: critical chance physical 3	663039
+c	Grip: critical chance physical 4	1852159
+c	Grip: critical chance physical 5	1852160
+c	Grip: critical chance physical 6	2690733
+c	Grip: critical chance physical 7	2690734
+c	Grip: critical damage magic 1	663040
+c	Grip: critical damage magic 2	663041
+c	Grip: critical damage magic 3	663042
+c	Grip: critical damage magic 4	1852161
+c	Grip: critical damage magic 5	1852162
+c	Grip: critical damage magic 6	2690735
+c	Grip: critical damage physical 1	663043
+c	Grip: critical damage physical 2	663044
+c	Grip: critical damage physical 3	663045
+c	Grip: critical damage physical 4	1852163
+c	Grip: critical damage physical 5	1852164
+c	Grip: critical damage physical 6	2690736
+c	Grip: damage 1	663046
+c	Grip: damage 2	663047
+c	Grip: damage 3	663048
+c	Grip: damage 4	1852165
+c	Grip: damage 5	1852166
+c	Grip: damage 6	2690737
+c	Grip: damage bleeding 1	663049
+c	Grip: damage bleeding 2	663050
+c	Grip: damage bleeding 3	663051
+c	Grip: damage bleeding 4	1852167
+c	Grip: damage bleeding 5	1852168
+c	Grip: damage bleeding 6	2690738
+c	Grip: damage day 1	663052
+c	Grip: damage day 2	663053
+c	Grip: damage day 3	663054
+c	Grip: damage day 4	1852179
+c	Grip: damage day 5	1852180
+c	Grip: damage day 6	2690739
+c	Grip: damage fire 1	663055
+c	Grip: damage fire 2	663056
+c	Grip: damage fire 3	663057
+c	Grip: damage fire 4	1852171
+c	Grip: damage fire 5	1852172
+c	Grip: damage fire 6	2690740
+c	Grip: damage high life 1	663058
+c	Grip: damage high life 2	663059
+c	Grip: damage high life 3	663060
+c	Grip: damage high life 4	1852183
+c	Grip: damage high life 5	1852184
+c	Grip: damage high life 6	2690741
+c	Grip: damage ice 1	663061
+c	Grip: damage ice 2	663062
+c	Grip: damage ice 3	663063
+c	Grip: damage ice 4	1852169
+c	Grip: damage ice 5	1852170
+c	Grip: damage ice 6	2690742
+c	Grip: damage lightning 1	663064
+c	Grip: damage lightning 2	663065
+c	Grip: damage lightning 3	663066
+c	Grip: damage lightning 4	1852177
+c	Grip: damage lightning 5	1852178
+c	Grip: damage lightning 6	2690743
+c	Grip: damage low life 1	663067
+c	Grip: damage low life 2	663068
+c	Grip: damage low life 3	663069
+c	Grip: damage low life 4	1852185
+c	Grip: damage low life 5	1852186
+c	Grip: damage low life 6	2690744
+c	Grip: damage magic 1	663070
+c	Grip: damage magic 2	663071
+c	Grip: damage magic 3	663072
+c	Grip: damage magic 4	1852187
+c	Grip: damage magic 5	1852188
+c	Grip: damage magic 6	2690745
+c	Grip: damage night 1	663073
+c	Grip: damage night 2	663074
+c	Grip: damage night 3	663075
+c	Grip: damage night 4	1852181
+c	Grip: damage night 5	1852182
+c	Grip: damage night 6	2690746
+c	Grip: damage physical 1	663094
+c	Grip: damage physical 2	663095
+c	Grip: damage physical 3	663096
+c	Grip: damage physical 4	1852173
+c	Grip: damage physical 5	1852174
+c	Grip: damage physical 6	2690747
+c	Grip: damage pierce 1	663097
+c	Grip: damage pierce 2	663098
+c	Grip: damage pierce 3	663099
+c	Grip: damage pierce 4	1852175
+c	Grip: damage pierce 5	1852176
+c	Grip: damage pierce 6	2690748
+c	Grip: damage poison 1	663100
+c	Grip: damage poison 2	663101
+c	Grip: damage poison 3	663102
+c	Grip: damage poison 4	1852189
+c	Grip: damage poison 5	1852190
+c	Grip: damage poison 6	2690749
+c	Grip: health increase 1	663103
+c	Grip: health increase 2	663104
+c	Grip: health increase 3	663105
+c	Grip: health increase 4	663106
+c	Grip: health increase 5	663107
+c	Grip: health increase 6	2690750
+c	Grip: health modifier 1	663108
+c	Grip: health modifier 2	663109
+c	Grip: health modifier 3	663110
+c	Grip: health modifier 4	1852191
+c	Grip: health modifier 5	1852192
+c	Grip: health modifier 6	2690751
+c	Grip: health plus mana 1	663111
+c	Grip: health plus mana 2	663112
+c	Grip: health plus mana 3	663113
+c	Grip: health plus mana 4	1852193
+c	Grip: health plus mana 5	1852194
+c	Grip: health plus mana 6	2690752
+c	Grip: health plus mana regen 1	663114
+c	Grip: health plus mana regen 2	663115
+c	Grip: health plus mana regen 3	663116
+c	Grip: health plus mana regen 4	1852195
+c	Grip: health plus mana regen 5	1852196
+c	Grip: health plus mana regen 6	2690753
+c	Grip: health plus mana regen 7	2690754
+c	Grip: health regen 1	663117
+c	Grip: health regen 2	663118
+c	Grip: health regen 3	663119
+c	Grip: health regen 4	663120
+c	Grip: health regen 5	663121
+c	Grip: health regen 6	2690755
+c	Grip: mana increase 1	663122
+c	Grip: mana increase 2	663123
+c	Grip: mana increase 3	663124
+c	Grip: mana increase 4	663125
+c	Grip: mana increase 5	663126
+c	Grip: mana increase 6	2690756
+c	Grip: mana modifier 1	663127
+c	Grip: mana modifier 2	663128
+c	Grip: mana modifier 3	663129
+c	Grip: mana modifier 4	1852197
+c	Grip: mana modifier 5	1852198
+c	Grip: mana modifier 6	2690757
+c	Grip: mana regen 1	663130
+c	Grip: mana regen 2	663131
+c	Grip: mana regen 3	663132
+c	Grip: mana regen 4	663133
+c	Grip: mana regen 5	663134
+c	Grip: mana regen 6	2690758
+c	Handle: critical chance 1	667944
+c	Handle: critical chance 2	667945
+c	Handle: critical chance 3	667946
+c	Handle: critical chance 4	1850860
+c	Handle: critical chance 5	1850861
+c	Handle: critical chance 6	2690759
+c	Handle: critical damage 1	667939
+c	Handle: critical damage 2	667940
+c	Handle: critical damage 3	667941
+c	Handle: critical damage 4	667942
+c	Handle: critical damage 5	667943
+c	Handle: critical damage 6	2690760
+c	Handle: damage bleeding 1	667930
+c	Handle: damage bleeding 2	667931
+c	Handle: damage bleeding 3	667932
+c	Handle: damage bleeding 4	1850862
+c	Handle: damage bleeding 5	1850863
+c	Handle: damage bleeding 6	2690761
+c	Handle: damage fire 1	667905
+c	Handle: damage fire 2	667906
+c	Handle: damage fire 3	667907
+c	Handle: damage fire 4	667908
+c	Handle: damage fire 5	667909
+c	Handle: damage fire 6	2690762
+c	Handle: damage ice 1	667910
+c	Handle: damage ice 2	667911
+c	Handle: damage ice 3	667912
+c	Handle: damage ice 4	667913
+c	Handle: damage ice 5	667914
+c	Handle: damage ice 6	2690763
+c	Handle: damage lightning 1	667915
+c	Handle: damage lightning 2	667916
+c	Handle: damage lightning 3	667917
+c	Handle: damage lightning 4	667918
+c	Handle: damage lightning 5	667919
+c	Handle: damage lightning 6	2690764
+c	Handle: damage physical 1	667920
+c	Handle: damage physical 2	667921
+c	Handle: damage physical 3	667922
+c	Handle: damage physical 4	667923
+c	Handle: damage physical 5	667924
+c	Handle: damage physical 6	2690765
+c	Handle: damage pierce 1	667925
+c	Handle: damage pierce 2	667926
+c	Handle: damage pierce 3	667927
+c	Handle: damage pierce 4	667928
+c	Handle: damage pierce 5	667929
+c	Handle: damage pierce 6	2690766
+c	Handle: damage poison 1	667933
+c	Handle: damage poison 2	667934
+c	Handle: damage poison 3	667935
+c	Handle: damage poison 4	1850882
+c	Handle: damage poison 5	1850883
+c	Handle: damage poison 6	2690767
+c	Handle: lifesteal 1	1850872
+c	Handle: lifesteal 2	1850873
+c	Handle: lifesteal 3	1850874
+c	Handle: lifesteal 4	1850875
+c	Handle: lifesteal 5	1850876
+c	Handle: lifesteal 6	2690768
+c	Handle: mana steal 1	1850877
+c	Handle: mana steal 2	1850878
+c	Handle: mana steal 3	1850879
+c	Handle: mana steal 4	1850880
+c	Handle: mana steal 5	1850881
+c	Handle: mana steal 6	2690769
+c	Handle: racial beastmen 1	667947
+c	Handle: racial beastmen 2	667948
+c	Handle: racial beastmen 3	667949
+c	Handle: racial beastmen 4	1850864
+c	Handle: racial beastmen 5	1850865
+c	Handle: racial beastmen 6	2690770
+c	Handle: racial demons 1	667950
+c	Handle: racial demons 2	667951
+c	Handle: racial demons 3	667952
+c	Handle: racial demons 4	1850866
+c	Handle: racial demons 5	1850867
+c	Handle: racial demons 6	2690771
+c	Handle: racial humanoids 1	667956
+c	Handle: racial humanoids 2	667957
+c	Handle: racial humanoids 3	667958
+c	Handle: racial humanoids 4	1850868
+c	Handle: racial humanoids 5	1850869
+c	Handle: racial humanoids 6	2690772
+c	Handle: racial nature 1	667959
+c	Handle: racial nature 2	667960
+c	Handle: racial nature 3	667961
+c	Handle: racial nature 4	1850870
+c	Handle: racial nature 5	1850871
+c	Handle: racial nature 6	2690773
+c	Hands 0	534763
+c	Hands 1	534764
+c	Hands 10	534773
+c	Hands 11	534774
+c	Hands 12	534775
+c	Hands 13	534776
+c	Hands 14	534777
+c	Hands 15	534778
+c	Hands 2	534765
+c	Hands 3	534766
+c	Hands 4	534768
+c	Hands 5	534767
+c	Hands 6	534769
+c	Hands 7	534770
+c	Hands 8	534771
+c	Hands 9	534772
+c	Head 0	2006427
+c	Head 1	534670
+c	Head 10	534685
+c	Head 11	534688
+c	Head 12	534689
+c	Head 13	534690
+c	Head 14	534731
+c	Head 15	534733
+c	Head 2	534671
+c	Head 3	534672
+c	Head 4	534673
+c	Head 5	534674
+c	Head 6	534675
+c	Head 7	534681
+c	Head 8	534682
+c	Head 9	534683
+c	Hilt: critical chance 1	661190
+c	Hilt: critical chance 2	661191
+c	Hilt: critical chance 3	661192
+c	Hilt: critical chance 4	1850786
+c	Hilt: critical chance 5	1850787
+c	Hilt: critical chance 6	2690774
+c	Hilt: critical damage 1	661201
+c	Hilt: critical damage 2	661202
+c	Hilt: critical damage 3	661203
+c	Hilt: critical damage 4	661205
+c	Hilt: critical damage 5	661206
+c	Hilt: critical damage 6	2690775
+c	Hilt: damage bleeding 1	663028
+c	Hilt: damage bleeding 2	663029
+c	Hilt: damage bleeding 3	663030
+c	Hilt: damage bleeding 4	1850782
+c	Hilt: damage bleeding 5	1850783
+c	Hilt: damage bleeding 6	2690776
+c	Hilt: damage fire 1	653164
+c	Hilt: damage fire 2	653165
+c	Hilt: damage fire 3	653166
+c	Hilt: damage fire 4	653167
+c	Hilt: damage fire 5	653168
+c	Hilt: damage fire 6	2690777
+c	Hilt: damage ice 1	653169
+c	Hilt: damage ice 2	653170
+c	Hilt: damage ice 3	653171
+c	Hilt: damage ice 4	653172
+c	Hilt: damage ice 5	653173
+c	Hilt: damage ice 6	2690778
+c	Hilt: damage lightning 1	653174
+c	Hilt: damage lightning 2	653175
+c	Hilt: damage lightning 3	653176
+c	Hilt: damage lightning 4	653177
+c	Hilt: damage lightning 5	653178
+c	Hilt: damage lightning 6	2690779
+c	Hilt: damage physical 1	653179
+c	Hilt: damage physical 2	653180
+c	Hilt: damage physical 3	653181
+c	Hilt: damage physical 4	653182
+c	Hilt: damage physical 5	653183
+c	Hilt: damage physical 6	2690780
+c	Hilt: damage pierce 1	653184
+c	Hilt: damage pierce 2	653186
+c	Hilt: damage pierce 3	653187
+c	Hilt: damage pierce 4	653188
+c	Hilt: damage pierce 5	653189
+c	Hilt: damage pierce 6	2690781
+c	Hilt: damage poison 1	663022
+c	Hilt: damage poison 2	663023
+c	Hilt: damage poison 3	663024
+c	Hilt: damage poison 4	1850765
+c	Hilt: damage poison 5	1850766
+c	Hilt: damage poison 6	2690782
+c	Hilt: lifesteal 1	1850771
+c	Hilt: lifesteal 2	1850772
+c	Hilt: lifesteal 3	1850773
+c	Hilt: lifesteal 4	1850774
+c	Hilt: lifesteal 5	1850775
+c	Hilt: lifesteal 6	2690783
+c	Hilt: mana steal 1	1850776
+c	Hilt: mana steal 2	1850777
+c	Hilt: mana steal 3	1850778
+c	Hilt: mana steal 4	1850779
+c	Hilt: mana steal 5	1850780
+c	Hilt: mana steal 6	2690784
+c	Hilt: racial beastmen 1	664778
+c	Hilt: racial beastmen 2	664779
+c	Hilt: racial beastmen 3	664780
+c	Hilt: racial beastmen 4	1850796
+c	Hilt: racial beastmen 5	1850797
+c	Hilt: racial beastmen 6	2690785
+c	Hilt: racial demons 1	664775
+c	Hilt: racial demons 2	664776
+c	Hilt: racial demons 3	664777
+c	Hilt: racial demons 4	1850798
+c	Hilt: racial demons 5	1850799
+c	Hilt: racial demons 6	2690786
+c	Hilt: racial humanoids 1	664784
+c	Hilt: racial humanoids 2	664785
+c	Hilt: racial humanoids 3	664786
+c	Hilt: racial humanoids 4	1850802
+c	Hilt: racial humanoids 5	1850803
+c	Hilt: racial humanoids 6	2690787
+c	Hilt: racial nature 1	664787
+c	Hilt: racial nature 2	664788
+c	Hilt: racial nature 3	664789
+c	Hilt: racial nature 4	1850804
+c	Hilt: racial nature 5	1850805
+c	Hilt: racial nature 6	2690788
+c	Hp02 dowel	546386
+c	Hp02 dowel 2	1684119
+c	Hp02 dowel 3	1684121
+c	Large blade 1	534550
+c	Large blade 2	534551
+c	Large blade 3	534552
+c	Large blade 4	534560
+c	Large blade 5	534559
+c	Large blade 6	2690995
+c	Legs 0	534779
+c	Legs 1	534780
+c	Legs 10	534789
+c	Legs 2	534781
+c	Legs 3	534782
+c	Legs 4	534783
+c	Legs 5	534784
+c	Legs 6	534785
+c	Legs 7	534786
+c	Legs 8	534787
+c	Legs 9	534788
+c	Limb 1	534640
+c	Limb 2	534641
+c	Limb 3	534642
+c	Limb 4	534643
+c	Limb 5	534644
+c	Limb 6	2690996
+c	Lining: armor 1	667962
+c	Lining: armor 2	667963
+c	Lining: armor 3	667964
+c	Lining: armor 4	667965
+c	Lining: armor 5	667966
+c	Lining: armor 6	2690789
+c	Lining: armor modifier 1	667967
+c	Lining: armor modifier 2	667968
+c	Lining: armor modifier 3	667969
+c	Lining: armor modifier 4	1850890
+c	Lining: armor modifier 5	1850891
+c	Lining: armor modifier 6	2690790
+c	Lining: block 1	667973
+c	Lining: block 2	667974
+c	Lining: block 3	667975
+c	Lining: block 4	667976
+c	Lining: block 5	667977
+c	Lining: block 6	2690791
+c	Lining: block modifier 1	667970
+c	Lining: block modifier 2	667971
+c	Lining: block modifier 3	667972
+c	Lining: block modifier 4	1850894
+c	Lining: block modifier 5	1850895
+c	Lining: block modifier 6	2690792
+c	Lining: defense modifier 1	667999
+c	Lining: defense modifier 2	668000
+c	Lining: defense modifier 3	668001
+c	Lining: defense modifier 4	1850897
+c	Lining: defense modifier 5	1850898
+c	Lining: gold 1	668002
+c	Lining: gold 2	668003
+c	Lining: gold 3	668004
+c	Lining: gold 4	1850901
+c	Lining: gold 5	1850902
+c	Lining: gold 6	2690793
+c	Lining: resistance bleeding 1	667990
+c	Lining: resistance bleeding 2	667991
+c	Lining: resistance bleeding 3	667992
+c	Lining: resistance bleeding 4	1850905
+c	Lining: resistance bleeding 5	1850906
+c	Lining: resistance bleeding 6	2690794
+c	Lining: resistance fire 1	667978
+c	Lining: resistance fire 2	667979
+c	Lining: resistance fire 3	667980
+c	Lining: resistance fire 4	1850921
+c	Lining: resistance fire 5	1850922
+c	Lining: resistance ice 1	667981
+c	Lining: resistance ice 2	667982
+c	Lining: resistance ice 3	667983
+c	Lining: resistance ice 4	1850923
+c	Lining: resistance ice 5	1850924
+c	Lining: resistance lightning 1	667984
+c	Lining: resistance lightning 2	667985
+c	Lining: resistance lightning 3	667986
+c	Lining: resistance lightning 4	1850925
+c	Lining: resistance lightning 5	1850926
+c	Lining: resistance magic 1	668054
+c	Lining: resistance magic 2	668055
+c	Lining: resistance magic 3	668056
+c	Lining: resistance magic 4	1850927
+c	Lining: resistance magic 5	1850928
+c	Lining: resistance physical 1	667993
+c	Lining: resistance physical 2	667994
+c	Lining: resistance physical 3	667995
+c	Lining: resistance physical 4	1850929
+c	Lining: resistance physical 5	1850930
+c	Lining: resistance poison 1	667987
+c	Lining: resistance poison 2	667988
+c	Lining: resistance poison 3	667989
+c	Lining: resistance poison 4	1850933
+c	Lining: resistance poison 5	1850934
+c	Lining: resistance poison 6	2690795
+c	Lining: resistance poison 7	2690796
+c	Lining: xp 1	668005
+c	Lining: xp 2	668006
+c	Lining: xp 3	668007
+c	Lining: xp 4	1850935
+c	Lining: xp 5	1850936
+c	Lining: xp 6	2690797
+c	Longbow chaos 1a	2691140
+c	Longbow chaos 1b	2691141
+c	Longbow chaos 1c	2691142
+c	Longbow chaos 1d	2691143
+c	Longbow chaos 1e	2691144
+c	Longbow chaos 1f	2690620
+c	Longbow chaos 2a	2691145
+c	Longbow chaos 2b	2691146
+c	Longbow chaos 2c	2691147
+c	Longbow chaos 2d	2691148
+c	Longbow chaos 2e	2691149
+c	Longbow chaos 2f	2690621
+c	Longbow chaos 3a	2691150
+c	Longbow chaos 3b	2691151
+c	Longbow chaos 3c	2691152
+c	Longbow chaos 3d	2691153
+c	Longbow chaos 3e	2691154
+c	Longbow chaos 3f	2690622
+c	Longbow chaos 4a	2691155
+c	Longbow chaos 4b	2691156
+c	Longbow chaos 4c	2691157
+c	Longbow chaos 4d	2691158
+c	Longbow chaos 4e	2691159
+c	Longbow chaos 4f	2690623
+c	Longbow chaos 5a	2691160
+c	Longbow chaos 5b	2691161
+c	Longbow chaos 5c	2691162
+c	Longbow chaos 5d	2691163
+c	Longbow chaos 5e	2691164
+c	Longbow chaos 5f	2690624
+c	Longbow chaos 6a	2691165
+c	Longbow chaos 6b	2691166
+c	Longbow chaos 6c	2691167
+c	Longbow chaos 6d	2691168
+c	Longbow chaos 6e	2691169
+c	Longbow chaos 6f	2690625
+c	Longbow chaos shop	2600398
+c	Longbow unique 1d	2671212
+c	Mage feet 1	2690997
+c	Mage hands 1	2690998
+c	Mage head 1	2690965
+c	Mage set01d feet	2671180
+c	Mage set01d hands	2671181
+c	Mage set01d head	2671182
+c	Mage set01d torso	2671183
+c	Mage set02d feet	2671184
+c	Mage set02d hands	2671185
+c	Mage set02d head	2671186
+c	Mage set02d torso	2671187
+c	Mage shield fire 1	2690966
+c	Mage shield ice 1	2690967
+c	Mage shield lightning 1	2690968
+c	Mage torso 1	2690969
+c	Mage unique01d shield	2671221
+c	Mage unique02d shield	2671222
+c	Mirrorblades chaos 1a	2691170
+c	Mirrorblades chaos 1b	2691171
+c	Mirrorblades chaos 1c	2691172
+c	Mirrorblades chaos 1d	2691173
+c	Mirrorblades chaos 1e	2691174
+c	Mirrorblades chaos 1f	2690626
+c	Mirrorblades chaos 2a	2691175
+c	Mirrorblades chaos 2b	2691176
+c	Mirrorblades chaos 2c	2691177
+c	Mirrorblades chaos 2d	2691178
+c	Mirrorblades chaos 2e	2691179
+c	Mirrorblades chaos 2f	2690627
+c	Mirrorblades chaos 3a	2691180
+c	Mirrorblades chaos 3b	2691181
+c	Mirrorblades chaos 3c	2691182
+c	Mirrorblades chaos 3d	2691183
+c	Mirrorblades chaos 3e	2691184
+c	Mirrorblades chaos 3f	2690628
+c	Mirrorblades chaos 4a	2691185
+c	Mirrorblades chaos 4b	2691186
+c	Mirrorblades chaos 4c	2691187
+c	Mirrorblades chaos 4d	2691188
+c	Mirrorblades chaos 4e	2691189
+c	Mirrorblades chaos 4f	2690629
+c	Mirrorblades chaos 5a	2691190
+c	Mirrorblades chaos 5b	2691191
+c	Mirrorblades chaos 5c	2691192
+c	Mirrorblades chaos 5d	2691193
+c	Mirrorblades chaos 5e	2691194
+c	Mirrorblades chaos 5f	2690630
+c	Mirrorblades chaos 6a	2691195
+c	Mirrorblades chaos 6b	2691196
+c	Mirrorblades chaos 6c	2691197
+c	Mirrorblades chaos 6d	2691198
+c	Mirrorblades chaos 6e	2691199
+c	Mirrorblades chaos 6f	2690631
+c	Mirrorblades chaos shop	2600399
+c	Mirrorblades unique 1d	2671213
+c	Plain bindings 1	534859
+c	Plain fulcrum 1	534856
+c	Plain grip 1	534836
+c	Plain handle 1	534852
+c	Plain hilt 1	534839
+c	Plain lining 1	535029
+c	Plain rivets 1	534851
+c	Plain shaft 1	534858
+c	Plain sq55 ampulla	603282
+c	Plain strings 1	534855
+c	Plain trim 1	535027
+c	Plumb 1	534567
+c	Plumb 2	534568
+c	Plumb 3	534569
+c	Plumb 4	534570
+c	Plumb 5	534571
+c	Plumb 6	2690970
+c	Rivets: critical chance 1	662010
+c	Rivets: critical chance 2	662011
+c	Rivets: critical chance 3	662012
+c	Rivets: critical chance 4	1851479
+c	Rivets: critical chance 5	1851480
+c	Rivets: critical chance 6	2690798
+c	Rivets: critical chance magic 1	662014
+c	Rivets: critical chance magic 2	662015
+c	Rivets: critical chance magic 3	662016
+c	Rivets: critical chance magic 4	1851481
+c	Rivets: critical chance magic 5	1851482
+c	Rivets: critical chance magic 6	2690799
+c	Rivets: critical chance magic 7	2690800
+c	Rivets: critical chance physical 1	662017
+c	Rivets: critical chance physical 2	662018
+c	Rivets: critical chance physical 3	662019
+c	Rivets: critical chance physical 4	1851483
+c	Rivets: critical chance physical 5	1851484
+c	Rivets: critical chance physical 6	2690801
+c	Rivets: critical chance physical 7	2690802
+c	Rivets: critical damage magic 1	662949
+c	Rivets: critical damage magic 2	662950
+c	Rivets: critical damage magic 3	662951
+c	Rivets: critical damage magic 4	1851485
+c	Rivets: critical damage magic 5	1851486
+c	Rivets: critical damage magic 6	2690803
+c	Rivets: critical damage physical 1	662952
+c	Rivets: critical damage physical 2	662953
+c	Rivets: critical damage physical 3	662954
+c	Rivets: critical damage physical 4	1851488
+c	Rivets: critical damage physical 5	1851489
+c	Rivets: critical damage physical 6	2690804
+c	Rivets: damage 1	662982
+c	Rivets: damage 2	662983
+c	Rivets: damage 3	662984
+c	Rivets: damage 4	1851538
+c	Rivets: damage 5	1851539
+c	Rivets: damage 6	2690805
+c	Rivets: damage bleeding 1	662973
+c	Rivets: damage bleeding 2	662974
+c	Rivets: damage bleeding 3	662975
+c	Rivets: damage bleeding 4	1851542
+c	Rivets: damage bleeding 5	1851543
+c	Rivets: damage bleeding 6	2690806
+c	Rivets: damage day 1	661661
+c	Rivets: damage day 2	661662
+c	Rivets: damage day 3	661663
+c	Rivets: damage day 4	1851982
+c	Rivets: damage day 5	1851983
+c	Rivets: damage day 6	2690807
+c	Rivets: damage fire 1	662961
+c	Rivets: damage fire 2	662962
+c	Rivets: damage fire 3	662963
+c	Rivets: damage fire 4	1851556
+c	Rivets: damage fire 5	1851557
+c	Rivets: damage fire 6	2690808
+c	Rivets: damage high life 1	662955
+c	Rivets: damage high life 2	662956
+c	Rivets: damage high life 3	662957
+c	Rivets: damage high life 4	1851939
+c	Rivets: damage high life 5	1851940
+c	Rivets: damage high life 6	2690809
+c	Rivets: damage ice 1	662964
+c	Rivets: damage ice 2	662965
+c	Rivets: damage ice 3	662966
+c	Rivets: damage ice 4	1851559
+c	Rivets: damage ice 5	1851560
+c	Rivets: damage ice 6	2690810
+c	Rivets: damage lightning 1	662967
+c	Rivets: damage lightning 2	662968
+c	Rivets: damage lightning 3	662969
+c	Rivets: damage lightning 4	1851577
+c	Rivets: damage lightning 5	1851578
+c	Rivets: damage lightning 6	2690811
+c	Rivets: damage low life 1	662958
+c	Rivets: damage low life 2	662959
+c	Rivets: damage low life 3	662960
+c	Rivets: damage low life 4	1851941
+c	Rivets: damage low life 5	1851942
+c	Rivets: damage low life 6	2690812
+c	Rivets: damage magic 1	661671
+c	Rivets: damage magic 2	661672
+c	Rivets: damage magic 3	661673
+c	Rivets: damage magic 4	1851931
+c	Rivets: damage magic 5	1851932
+c	Rivets: damage magic 6	2690813
+c	Rivets: damage night 1	661664
+c	Rivets: damage night 2	661665
+c	Rivets: damage night 3	661666
+c	Rivets: damage night 4	1852007
+c	Rivets: damage night 5	1852009
+c	Rivets: damage night 6	2690814
+c	Rivets: damage physical 1	662976
+c	Rivets: damage physical 2	662977
+c	Rivets: damage physical 3	662978
+c	Rivets: damage physical 4	1851581
+c	Rivets: damage physical 5	1851583
+c	Rivets: damage physical 6	2690815
+c	Rivets: damage pierce 1	662979
+c	Rivets: damage pierce 2	662980
+c	Rivets: damage pierce 3	662981
+c	Rivets: damage pierce 4	1851704
+c	Rivets: damage pierce 5	1851705
+c	Rivets: damage pierce 6	2690816
+c	Rivets: damage poison 1	662970
+c	Rivets: damage poison 2	662971
+c	Rivets: damage poison 3	662972
+c	Rivets: damage poison 4	1851783
+c	Rivets: damage poison 5	1851784
+c	Rivets: damage poison 6	2690817
+c	Rivets: health increase 1	662985
+c	Rivets: health increase 2	662986
+c	Rivets: health increase 3	662987
+c	Rivets: health increase 4	662988
+c	Rivets: health increase 5	662989
+c	Rivets: health increase 6	2690818
+c	Rivets: health modifier 1	662990
+c	Rivets: health modifier 2	662991
+c	Rivets: health modifier 3	662992
+c	Rivets: health modifier 4	1852027
+c	Rivets: health modifier 5	1852029
+c	Rivets: health modifier 6	2690819
+c	Rivets: health plus mana 1	663001
+c	Rivets: health plus mana 2	663002
+c	Rivets: health plus mana 3	663003
+c	Rivets: health plus mana 4	1852032
+c	Rivets: health plus mana 5	1852033
+c	Rivets: health plus mana 6	2690820
+c	Rivets: health plus mana regen 1	663014
+c	Rivets: health plus mana regen 2	663015
+c	Rivets: health plus mana regen 3	663016
+c	Rivets: health plus mana regen 4	1852034
+c	Rivets: health plus mana regen 5	1852035
+c	Rivets: health plus mana regen 6	2690821
+c	Rivets: health plus mana regen 7	2690822
+c	Rivets: health regen 1	663004
+c	Rivets: health regen 2	663005
+c	Rivets: health regen 3	663006
+c	Rivets: health regen 4	663007
+c	Rivets: health regen 5	663008
+c	Rivets: health regen 6	2690823
+c	Rivets: mana increase 1	662993
+c	Rivets: mana increase 2	662994
+c	Rivets: mana increase 3	662995
+c	Rivets: mana increase 4	662996
+c	Rivets: mana increase 5	662997
+c	Rivets: mana increase 6	2690824
+c	Rivets: mana modifier 1	662998
+c	Rivets: mana modifier 2	662999
+c	Rivets: mana modifier 3	663000
+c	Rivets: mana modifier 4	1852046
+c	Rivets: mana modifier 5	1852047
+c	Rivets: mana modifier 6	2690825
+c	Rivets: mana regen 1	663009
+c	Rivets: mana regen 2	663010
+c	Rivets: mana regen 3	663011
+c	Rivets: mana regen 4	663012
+c	Rivets: mana regen 5	663013
+c	Rivets: mana regen 6	2690826
+c	Rod 01 fire	1727763
+c	Rod 01 ice	534645
+c	Rod 01 lightning	1727764
+c	Rod 02 fire	1727765
+c	Rod 02 ice	534646
+c	Rod 02 lightning	1727766
+c	Rod 03 fire	1727767
+c	Rod 03 ice	534647
+c	Rod 03 lightning	1727768
+c	Rod 04 fire	1727769
+c	Rod 04 ice	534648
+c	Rod 04 lightning	1727770
+c	Rod 05 fire	1727771
+c	Rod 05 ice	534649
+c	Rod 05 lightning	1727772
+c	Rod 06 fire	2690971
+c	Rod 06 ice	2690972
+c	Rod 06 lightning	2690973
+c	Rogue feet 1	2690974
+c	Rogue hands 1	2690975
+c	Rogue head 1	2690976
+c	Rogue legs 1	2690977
+c	Rogue set01d feet	2671188
+c	Rogue set01d hands	2671189
+c	Rogue set01d head	2671190
+c	Rogue set01d legs	2671191
+c	Rogue set01d torso	2671192
+c	Rogue set02d feet	2671193
+c	Rogue set02d hands	2671194
+c	Rogue set02d head	2671195
+c	Rogue set02d legs	2671196
+c	Rogue set02d torso	2671197
+c	Rogue shield 1	2690978
+c	Rogue torso 1	2690979
+c	Rogue unique01d shield	2671219
+c	Rogue unique02d shield	2671220
+c	Sceptre chaos fire 1a	2691290
+c	Sceptre chaos fire 1b	2691291
+c	Sceptre chaos fire 1c	2691292
+c	Sceptre chaos fire 1d	2691293
+c	Sceptre chaos fire 1e	2691294
+c	Sceptre chaos fire 1f	2690632
+c	Sceptre chaos fire 2a	2691295
+c	Sceptre chaos fire 2b	2691296
+c	Sceptre chaos fire 2c	2691297
+c	Sceptre chaos fire 2d	2691298
+c	Sceptre chaos fire 2e	2691299
+c	Sceptre chaos fire 2f	2690633
+c	Sceptre chaos fire 3a	2691300
+c	Sceptre chaos fire 3b	2691301
+c	Sceptre chaos fire 3c	2691302
+c	Sceptre chaos fire 3d	2691303
+c	Sceptre chaos fire 3e	2691304
+c	Sceptre chaos fire 3f	2690634
+c	Sceptre chaos fire 4a	2691305
+c	Sceptre chaos fire 4b	2691306
+c	Sceptre chaos fire 4c	2691307
+c	Sceptre chaos fire 4d	2691308
+c	Sceptre chaos fire 4e	2691309
+c	Sceptre chaos fire 4f	2690635
+c	Sceptre chaos fire 5a	2691310
+c	Sceptre chaos fire 5b	2691311
+c	Sceptre chaos fire 5c	2691312
+c	Sceptre chaos fire 5d	2691313
+c	Sceptre chaos fire 5e	2691314
+c	Sceptre chaos fire 5f	2690636
+c	Sceptre chaos fire 6a	2691315
+c	Sceptre chaos fire 6b	2691316
+c	Sceptre chaos fire 6c	2691317
+c	Sceptre chaos fire 6d	2691318
+c	Sceptre chaos fire 6e	2691319
+c	Sceptre chaos fire 6f	2690637
+c	Sceptre chaos fire shop	2600400
+c	Sceptre chaos ice 1a	2691320
+c	Sceptre chaos ice 1b	2691321
+c	Sceptre chaos ice 1c	2691322
+c	Sceptre chaos ice 1d	2691323
+c	Sceptre chaos ice 1e	2691324
+c	Sceptre chaos ice 1f	2690638
+c	Sceptre chaos ice 2a	2691325
+c	Sceptre chaos ice 2b	2691326
+c	Sceptre chaos ice 2c	2691327
+c	Sceptre chaos ice 2d	2691328
+c	Sceptre chaos ice 2e	2691329
+c	Sceptre chaos ice 2f	2690639
+c	Sceptre chaos ice 3a	2691330
+c	Sceptre chaos ice 3b	2691331
+c	Sceptre chaos ice 3c	2691332
+c	Sceptre chaos ice 3d	2691333
+c	Sceptre chaos ice 3e	2691334
+c	Sceptre chaos ice 3f	2690640
+c	Sceptre chaos ice 4a	2691335
+c	Sceptre chaos ice 4b	2691336
+c	Sceptre chaos ice 4c	2691337
+c	Sceptre chaos ice 4d	2691338
+c	Sceptre chaos ice 4e	2691339
+c	Sceptre chaos ice 4f	2690641
+c	Sceptre chaos ice 5a	2691340
+c	Sceptre chaos ice 5b	2691341
+c	Sceptre chaos ice 5c	2691342
+c	Sceptre chaos ice 5d	2691343
+c	Sceptre chaos ice 5e	2691344
+c	Sceptre chaos ice 5f	2690642
+c	Sceptre chaos ice 6a	2691345
+c	Sceptre chaos ice 6b	2691346
+c	Sceptre chaos ice 6c	2691347
+c	Sceptre chaos ice 6d	2691348
+c	Sceptre chaos ice 6e	2691349
+c	Sceptre chaos ice 6f	2690643
+c	Sceptre chaos ice shop	2600401
+c	Sceptre chaos lightning 1a	2691350
+c	Sceptre chaos lightning 1b	2691351
+c	Sceptre chaos lightning 1c	2691352
+c	Sceptre chaos lightning 1d	2691353
+c	Sceptre chaos lightning 1e	2691354
+c	Sceptre chaos lightning 1f	2690644
+c	Sceptre chaos lightning 2a	2691355
+c	Sceptre chaos lightning 2b	2691356
+c	Sceptre chaos lightning 2c	2691357
+c	Sceptre chaos lightning 2d	2691358
+c	Sceptre chaos lightning 2e	2691359
+c	Sceptre chaos lightning 2f	2690645
+c	Sceptre chaos lightning 3a	2691360
+c	Sceptre chaos lightning 3b	2691361
+c	Sceptre chaos lightning 3c	2691362
+c	Sceptre chaos lightning 3d	2691363
+c	Sceptre chaos lightning 3e	2691364
+c	Sceptre chaos lightning 3f	2690646
+c	Sceptre chaos lightning 4a	2691365
+c	Sceptre chaos lightning 4b	2691366
+c	Sceptre chaos lightning 4c	2691367
+c	Sceptre chaos lightning 4d	2691368
+c	Sceptre chaos lightning 4e	2691369
+c	Sceptre chaos lightning 4f	2690647
+c	Sceptre chaos lightning 5a	2691370
+c	Sceptre chaos lightning 5b	2691371
+c	Sceptre chaos lightning 5c	2691372
+c	Sceptre chaos lightning 5d	2691373
+c	Sceptre chaos lightning 5e	2691374
+c	Sceptre chaos lightning 5f	2690648
+c	Sceptre chaos lightning 6a	2691375
+c	Sceptre chaos lightning 6b	2691376
+c	Sceptre chaos lightning 6c	2691377
+c	Sceptre chaos lightning 6d	2691378
+c	Sceptre chaos lightning 6e	2691379
+c	Sceptre chaos lightning 6f	2690649
+c	Sceptre chaos lightning shop	2600402
+c	Sceptre unique 1d	2671215
+c	Shaft: critical chance 1	667863
+c	Shaft: critical chance 2	667864
+c	Shaft: critical chance 3	667865
+c	Shaft: critical chance 4	1850831
+c	Shaft: critical chance 5	1850832
+c	Shaft: critical chance 6	2690827
+c	Shaft: critical damage 1	667866
+c	Shaft: critical damage 2	667867
+c	Shaft: critical damage 3	667868
+c	Shaft: critical damage 4	667869
+c	Shaft: critical damage 5	667870
+c	Shaft: critical damage 6	2690828
+c	Shaft: damage bleeding 1	667871
+c	Shaft: damage bleeding 2	667872
+c	Shaft: damage bleeding 3	667873
+c	Shaft: damage bleeding 4	1850833
+c	Shaft: damage bleeding 5	1850834
+c	Shaft: damage bleeding 6	2690829
+c	Shaft: damage fire 1	667877
+c	Shaft: damage fire 2	667878
+c	Shaft: damage fire 3	667879
+c	Shaft: damage fire 4	667880
+c	Shaft: damage fire 5	667881
+c	Shaft: damage fire 6	2690830
+c	Shaft: damage ice 1	667882
+c	Shaft: damage ice 2	667883
+c	Shaft: damage ice 3	667884
+c	Shaft: damage ice 4	667885
+c	Shaft: damage ice 5	667886
+c	Shaft: damage ice 6	2690831
+c	Shaft: damage lightning 1	667887
+c	Shaft: damage lightning 2	667888
+c	Shaft: damage lightning 3	667889
+c	Shaft: damage lightning 4	667890
+c	Shaft: damage lightning 5	667891
+c	Shaft: damage lightning 6	2690832
+c	Shaft: damage physical 1	667892
+c	Shaft: damage physical 2	667893
+c	Shaft: damage physical 3	667894
+c	Shaft: damage physical 4	667895
+c	Shaft: damage physical 5	667896
+c	Shaft: damage physical 6	2690833
+c	Shaft: damage pierce 1	667897
+c	Shaft: damage pierce 2	667898
+c	Shaft: damage pierce 3	667899
+c	Shaft: damage pierce 4	667900
+c	Shaft: damage pierce 5	667901
+c	Shaft: damage pierce 6	2690834
+c	Shaft: damage poison 1	667902
+c	Shaft: damage poison 2	667903
+c	Shaft: damage poison 3	667904
+c	Shaft: damage poison 4	1850835
+c	Shaft: damage poison 5	1850836
+c	Shaft: damage poison 6	2690835
+c	Shaft: lifesteal 1	1850845
+c	Shaft: lifesteal 2	1850846
+c	Shaft: lifesteal 3	1850847
+c	Shaft: lifesteal 4	1850848
+c	Shaft: lifesteal 5	1850849
+c	Shaft: lifesteal 6	2690836
+c	Shaft: mana steal 1	1850850
+c	Shaft: mana steal 2	1850851
+c	Shaft: mana steal 3	1850852
+c	Shaft: mana steal 4	1850853
+c	Shaft: mana steal 5	1850854
+c	Shaft: mana steal 6	2690837
+c	Shaft: racial beastmen 1	667848
+c	Shaft: racial beastmen 2	667849
+c	Shaft: racial beastmen 3	667850
+c	Shaft: racial beastmen 4	1850837
+c	Shaft: racial beastmen 5	1850838
+c	Shaft: racial beastmen 6	2690838
+c	Shaft: racial demons 1	667851
+c	Shaft: racial demons 2	667852
+c	Shaft: racial demons 3	667853
+c	Shaft: racial demons 4	1850839
+c	Shaft: racial demons 5	1850840
+c	Shaft: racial demons 6	2690839
+c	Shaft: racial humanoids 1	667857
+c	Shaft: racial humanoids 2	667858
+c	Shaft: racial humanoids 3	667859
+c	Shaft: racial humanoids 4	1850841
+c	Shaft: racial humanoids 5	1850842
+c	Shaft: racial humanoids 6	2690840
+c	Shaft: racial nature 1	667860
+c	Shaft: racial nature 2	667861
+c	Shaft: racial nature 3	667862
+c	Shaft: racial nature 4	1850843
+c	Shaft: racial nature 5	1850844
+c	Shaft: racial nature 6	2690841
+c	Shield 1	534811
+c	Shield 2	534812
+c	Shield 3	534813
+c	Shield 4	534814
+c	Shield 5	534815
+c	Small blade 1	534607
+c	Small blade 2	534612
+c	Small blade 3	534616
+c	Small blade 4	534624
+c	Small blade 5	534625
+c	Small blade 6	2690980
+c	Sq46 hildebiersblade	578490
+c	Sq55 headdress	603303
+c	Staff chaos fire 1a	2691380
+c	Staff chaos fire 1b	2691381
+c	Staff chaos fire 1c	2691382
+c	Staff chaos fire 1d	2691383
+c	Staff chaos fire 1e	2691384
+c	Staff chaos fire 1f	2690650
+c	Staff chaos fire 2a	2691385
+c	Staff chaos fire 2b	2691386
+c	Staff chaos fire 2c	2691387
+c	Staff chaos fire 2d	2691388
+c	Staff chaos fire 2e	2691389
+c	Staff chaos fire 2f	2690651
+c	Staff chaos fire 3a	2691390
+c	Staff chaos fire 3b	2691391
+c	Staff chaos fire 3c	2691392
+c	Staff chaos fire 3d	2691393
+c	Staff chaos fire 3e	2691394
+c	Staff chaos fire 3f	2690652
+c	Staff chaos fire 4a	2691395
+c	Staff chaos fire 4b	2691396
+c	Staff chaos fire 4c	2691397
+c	Staff chaos fire 4d	2691398
+c	Staff chaos fire 4e	2691399
+c	Staff chaos fire 4f	2690653
+c	Staff chaos fire 5a	2691400
+c	Staff chaos fire 5b	2691401
+c	Staff chaos fire 5c	2691402
+c	Staff chaos fire 5d	2691403
+c	Staff chaos fire 5e	2691404
+c	Staff chaos fire 5f	2690654
+c	Staff chaos fire 6a	2691405
+c	Staff chaos fire 6b	2691406
+c	Staff chaos fire 6c	2691407
+c	Staff chaos fire 6d	2691408
+c	Staff chaos fire 6e	2691409
+c	Staff chaos fire 6f	2690655
+c	Staff chaos fire shop	2600403
+c	Staff chaos ice 1a	2691410
+c	Staff chaos ice 1b	2691411
+c	Staff chaos ice 1c	2691412
+c	Staff chaos ice 1d	2691413
+c	Staff chaos ice 1e	2691414
+c	Staff chaos ice 1f	2690656
+c	Staff chaos ice 2a	2691415
+c	Staff chaos ice 2b	2691416
+c	Staff chaos ice 2c	2691417
+c	Staff chaos ice 2d	2691418
+c	Staff chaos ice 2e	2691419
+c	Staff chaos ice 2f	2690657
+c	Staff chaos ice 3a	2691420
+c	Staff chaos ice 3b	2691421
+c	Staff chaos ice 3c	2691422
+c	Staff chaos ice 3d	2691423
+c	Staff chaos ice 3e	2691424
+c	Staff chaos ice 3f	2690658
+c	Staff chaos ice 4a	2691425
+c	Staff chaos ice 4b	2691426
+c	Staff chaos ice 4c	2691427
+c	Staff chaos ice 4d	2691428
+c	Staff chaos ice 4e	2691429
+c	Staff chaos ice 4f	2690659
+c	Staff chaos ice 5a	2691430
+c	Staff chaos ice 5b	2691431
+c	Staff chaos ice 5c	2691432
+c	Staff chaos ice 5d	2691433
+c	Staff chaos ice 5e	2691434
+c	Staff chaos ice 5f	2690660
+c	Staff chaos ice 6a	2691435
+c	Staff chaos ice 6b	2691436
+c	Staff chaos ice 6c	2691437
+c	Staff chaos ice 6d	2691438
+c	Staff chaos ice 6e	2691439
+c	Staff chaos ice 6f	2690661
+c	Staff chaos ice shop	2600404
+c	Staff chaos lightning 1a	2691440
+c	Staff chaos lightning 1b	2691441
+c	Staff chaos lightning 1c	2691442
+c	Staff chaos lightning 1d	2691443
+c	Staff chaos lightning 1e	2691444
+c	Staff chaos lightning 1f	2690662
+c	Staff chaos lightning 2a	2691445
+c	Staff chaos lightning 2b	2691446
+c	Staff chaos lightning 2c	2691447
+c	Staff chaos lightning 2d	2691448
+c	Staff chaos lightning 2e	2691449
+c	Staff chaos lightning 2f	2690663
+c	Staff chaos lightning 3a	2691450
+c	Staff chaos lightning 3b	2691451
+c	Staff chaos lightning 3c	2691452
+c	Staff chaos lightning 3d	2691453
+c	Staff chaos lightning 3e	2691454
+c	Staff chaos lightning 3f	2690664
+c	Staff chaos lightning 4a	2691455
+c	Staff chaos lightning 4b	2691456
+c	Staff chaos lightning 4c	2691457
+c	Staff chaos lightning 4d	2691458
+c	Staff chaos lightning 4e	2691459
+c	Staff chaos lightning 4f	2690665
+c	Staff chaos lightning 5a	2691460
+c	Staff chaos lightning 5b	2691461
+c	Staff chaos lightning 5c	2691462
+c	Staff chaos lightning 5d	2691463
+c	Staff chaos lightning 5e	2691464
+c	Staff chaos lightning 5f	2690666
+c	Staff chaos lightning 6a	2691465
+c	Staff chaos lightning 6b	2691466
+c	Staff chaos lightning 6c	2691467
+c	Staff chaos lightning 6d	2691468
+c	Staff chaos lightning 6e	2691469
+c	Staff chaos lightning 6f	2690667
+c	Staff chaos lightning shop	2600405
+c	Staff unique 1d	2671216
+c	Strings: armor 1	668029
+c	Strings: armor 2	668030
+c	Strings: armor 3	668031
+c	Strings: armor 4	668032
+c	Strings: armor 5	668033
+c	Strings: armor 6	2690842
+c	Strings: armor modifier 1	668034
+c	Strings: armor modifier 2	668035
+c	Strings: armor modifier 3	668036
+c	Strings: armor modifier 4	1850944
+c	Strings: armor modifier 5	1850945
+c	Strings: armor modifier 6	2690843
+c	Strings: block 1	668037
+c	Strings: block 2	668038
+c	Strings: block 3	668039
+c	Strings: block 4	668040
+c	Strings: block 5	668041
+c	Strings: block 6	2690844
+c	Strings: block modifier 1	668042
+c	Strings: block modifier 2	668043
+c	Strings: block modifier 3	668044
+c	Strings: block modifier 4	1850946
+c	Strings: block modifier 5	1850947
+c	Strings: block modifier 6	2690845
+c	Strings: defense modifier 1	668045
+c	Strings: defense modifier 2	668046
+c	Strings: defense modifier 3	668047
+c	Strings: defense modifier 4	1850948
+c	Strings: defense modifier 5	1850949
+c	Strings: gold 1	668048
+c	Strings: gold 2	668049
+c	Strings: gold 3	668050
+c	Strings: gold 4	1850950
+c	Strings: gold 5	1850951
+c	Strings: gold 6	2690846
+c	Strings: resistance bleeding 1	668011
+c	Strings: resistance bleeding 2	668012
+c	Strings: resistance bleeding 3	668013
+c	Strings: resistance bleeding 4	1850952
+c	Strings: resistance bleeding 5	1850953
+c	Strings: resistance bleeding 6	2690847
+c	Strings: resistance fire 1	668014
+c	Strings: resistance fire 2	668015
+c	Strings: resistance fire 3	668016
+c	Strings: resistance fire 4	1850954
+c	Strings: resistance fire 5	1850955
+c	Strings: resistance ice 1	668017
+c	Strings: resistance ice 2	668018
+c	Strings: resistance ice 3	668019
+c	Strings: resistance ice 4	1850956
+c	Strings: resistance ice 5	1850957
+c	Strings: resistance lightning 1	668008
+c	Strings: resistance lightning 2	668009
+c	Strings: resistance lightning 3	668010
+c	Strings: resistance lightning 4	1850958
+c	Strings: resistance lightning 5	1850959
+c	Strings: resistance magic 1	668057
+c	Strings: resistance magic 2	668058
+c	Strings: resistance magic 3	668059
+c	Strings: resistance magic 4	1850966
+c	Strings: resistance magic 5	1850967
+c	Strings: resistance physical 1	668020
+c	Strings: resistance physical 2	668021
+c	Strings: resistance physical 3	668022
+c	Strings: resistance physical 4	1850960
+c	Strings: resistance physical 5	1850961
+c	Strings: resistance poison 1	668026
+c	Strings: resistance poison 2	668027
+c	Strings: resistance poison 3	668028
+c	Strings: resistance poison 4	1850962
+c	Strings: resistance poison 5	1850963
+c	Strings: resistance poison 6	2690848
+c	Strings: resistance poison 7	2690849
+c	Strings: xp 1	668051
+c	Strings: xp 2	668052
+c	Strings: xp 3	668053
+c	Strings: xp 4	1850968
+c	Strings: xp 5	1850969
+c	Strings: xp 6	2690850
+c	Sword1h chaos 1a	2691050
+c	Sword1h chaos 1b	2691051
+c	Sword1h chaos 1c	2691052
+c	Sword1h chaos 1d	2691053
+c	Sword1h chaos 1e	2691054
+c	Sword1h chaos 1f	2690668
+c	Sword1h chaos 2a	2691055
+c	Sword1h chaos 2b	2691056
+c	Sword1h chaos 2c	2691057
+c	Sword1h chaos 2d	2691058
+c	Sword1h chaos 2e	2691059
+c	Sword1h chaos 2f	2690669
+c	Sword1h chaos 3a	2691060
+c	Sword1h chaos 3b	2691061
+c	Sword1h chaos 3c	2691062
+c	Sword1h chaos 3d	2691063
+c	Sword1h chaos 3e	2691064
+c	Sword1h chaos 3f	2690670
+c	Sword1h chaos 4a	2691065
+c	Sword1h chaos 4b	2691066
+c	Sword1h chaos 4c	2691067
+c	Sword1h chaos 4d	2691068
+c	Sword1h chaos 4e	2691069
+c	Sword1h chaos 4f	2690671
+c	Sword1h chaos 5a	2691070
+c	Sword1h chaos 5b	2691071
+c	Sword1h chaos 5c	2691072
+c	Sword1h chaos 5d	2691073
+c	Sword1h chaos 5e	2691074
+c	Sword1h chaos 5f	2690672
+c	Sword1h chaos 6a	2691075
+c	Sword1h chaos 6b	2691076
+c	Sword1h chaos 6c	2691077
+c	Sword1h chaos 6d	2691078
+c	Sword1h chaos 6e	2691079
+c	Sword1h chaos 6f	2690673
+c	Sword1h chaos shop	2600406
+c	Sword1h unique 1d	2671210
+c	Sword2h chaos 1a	2691080
+c	Sword2h chaos 1b	2691081
+c	Sword2h chaos 1c	2691082
+c	Sword2h chaos 1d	2691083
+c	Sword2h chaos 1e	2691084
+c	Sword2h chaos 1f	2690674
+c	Sword2h chaos 2a	2691085
+c	Sword2h chaos 2b	2691086
+c	Sword2h chaos 2c	2691087
+c	Sword2h chaos 2d	2691088
+c	Sword2h chaos 2e	2691089
+c	Sword2h chaos 2f	2690675
+c	Sword2h chaos 3a	2691090
+c	Sword2h chaos 3b	2691091
+c	Sword2h chaos 3c	2691092
+c	Sword2h chaos 3d	2691093
+c	Sword2h chaos 3e	2691094
+c	Sword2h chaos 3f	2690676
+c	Sword2h chaos 4a	2691095
+c	Sword2h chaos 4b	2691096
+c	Sword2h chaos 4c	2691097
+c	Sword2h chaos 4d	2691098
+c	Sword2h chaos 4e	2691099
+c	Sword2h chaos 4f	2690677
+c	Sword2h chaos 5a	2691100
+c	Sword2h chaos 5b	2691101
+c	Sword2h chaos 5c	2691102
+c	Sword2h chaos 5d	2691103
+c	Sword2h chaos 5e	2691104
+c	Sword2h chaos 5f	2690678
+c	Sword2h chaos 6a	2691105
+c	Sword2h chaos 6b	2691106
+c	Sword2h chaos 6c	2691107
+c	Sword2h chaos 6d	2691108
+c	Sword2h chaos 6e	2691109
+c	Sword2h chaos 6f	2690679
+c	Sword2h chaos shop	2600407
+c	Sword2h unique 1d	2671209
+c	Talisman 01 fire	1918112
+c	Talisman 01 ice	1933149
+c	Talisman 01 lightning	1933150
+c	Talisman 02 fire	1918113
+c	Talisman 02 ice	1933154
+c	Talisman 02 lightning	1933153
+c	Talisman 03 fire	1918114
+c	Talisman 03 ice	1933156
+c	Talisman 03 lightning	1933155
+c	Talisman 04 fire	1918115
+c	Talisman 04 ice	1933160
+c	Talisman 04 lightning	1933159
+c	Talisman 05 fire	1918116
+c	Talisman 05 ice	1933162
+c	Talisman 05 lightning	1933161
+c	Torso 0	534735
+c	Torso 1	534739
+c	Torso 10	534750
+c	Torso 11	534751
+c	Torso 12	534752
+c	Torso 13	534753
+c	Torso 14	534754
+c	Torso 15	534755
+c	Torso 2	534740
+c	Torso 3	534741
+c	Torso 4	534743
+c	Torso 5	534745
+c	Torso 6	534746
+c	Torso 7	534747
+c	Torso 8	534748
+c	Torso 9	534749
+c	Trim: armor 1	1850970
+c	Trim: armor 2	1850971
+c	Trim: armor 3	1850972
+c	Trim: armor 4	1850973
+c	Trim: armor 5	1850974
+c	Trim: armor 6	2690851
+c	Trim: armor modifier 1	1850975
+c	Trim: armor modifier 2	1850976
+c	Trim: armor modifier 3	1850977
+c	Trim: armor modifier 4	1850978
+c	Trim: armor modifier 5	1850979
+c	Trim: armor modifier 6	2690852
+c	Trim: block 1	1850980
+c	Trim: block 2	1850981
+c	Trim: block 3	1850982
+c	Trim: block 4	1850983
+c	Trim: block 5	1850984
+c	Trim: block 6	2690853
+c	Trim: block modifier 1	1850985
+c	Trim: block modifier 2	1850986
+c	Trim: block modifier 3	1850987
+c	Trim: block modifier 4	1850988
+c	Trim: block modifier 5	1850989
+c	Trim: block modifier 6	2690854
+c	Trim: defense modifier 1	1850990
+c	Trim: defense modifier 2	1850991
+c	Trim: defense modifier 3	1850992
+c	Trim: defense modifier 4	1850993
+c	Trim: defense modifier 5	1850994
+c	Trim: gold 1	1850995
+c	Trim: gold 2	1850996
+c	Trim: gold 3	1850997
+c	Trim: gold 4	1850998
+c	Trim: gold 5	1850999
+c	Trim: gold 6	2690855
+c	Trim: resistance bleeding 1	1851000
+c	Trim: resistance bleeding 2	1851001
+c	Trim: resistance bleeding 3	1851002
+c	Trim: resistance bleeding 4	1851003
+c	Trim: resistance bleeding 5	1851004
+c	Trim: resistance bleeding 6	2690856
+c	Trim: resistance fire 1	1851005
+c	Trim: resistance fire 2	1851006
+c	Trim: resistance fire 3	1851007
+c	Trim: resistance fire 4	1851008
+c	Trim: resistance fire 5	1851009
+c	Trim: resistance ice 1	1851010
+c	Trim: resistance ice 2	1851011
+c	Trim: resistance ice 3	1851012
+c	Trim: resistance ice 4	1851013
+c	Trim: resistance ice 5	1851014
+c	Trim: resistance lightning 1	1851015
+c	Trim: resistance lightning 2	1851016
+c	Trim: resistance lightning 3	1851017
+c	Trim: resistance lightning 4	1851018
+c	Trim: resistance lightning 5	1851019
+c	Trim: resistance magic 1	1851031
+c	Trim: resistance magic 2	1851032
+c	Trim: resistance magic 3	1851033
+c	Trim: resistance magic 4	1851035
+c	Trim: resistance magic 5	1851036
+c	Trim: resistance physical 1	1851020
+c	Trim: resistance physical 2	1851021
+c	Trim: resistance physical 3	1851022
+c	Trim: resistance physical 4	1851023
+c	Trim: resistance physical 5	1851024
+c	Trim: resistance poison 1	1851037
+c	Trim: resistance poison 2	1851038
+c	Trim: resistance poison 3	1851039
+c	Trim: resistance poison 4	1851040
+c	Trim: resistance poison 5	1851041
+c	Trim: resistance poison 6	2690857
+c	Trim: resistance poison 7	2690858
+c	Trim: xp 1	1851043
+c	Trim: xp 2	1851045
+c	Trim: xp 3	1851046
+c	Trim: xp 4	1851047
+c	Trim: xp 5	1851048
+c	Trim: xp 6	2690685
+c	Warrior feet 1	2690981
+c	Warrior hands 1	2690982
+c	Warrior head 1	2690983
+c	Warrior legs 1	2690984
+c	Warrior set01d feet	2671198
+c	Warrior set01d hands	2671199
+c	Warrior set01d head	2671200
+c	Warrior set01d legs	2671201
+c	Warrior set01d torso	2671202
+c	Warrior set02d feet	2671203
+c	Warrior set02d hands	2671204
+c	Warrior set02d head	2671205
+c	Warrior set02d legs	2671206
+c	Warrior set02d torso	2671207
+c	Warrior shield 1	2690985
+c	Warrior torso 1	2690986
+c	Warrior unique01d shield	2671217
+c	Warrior unique02d shield	2671218
+g	A Maiden' s Ring	1332646
+g	Abyss Cowl	2671354 2671495 2671499 2671503
+g	Abyss Handwraps	2671356 2671494 2671498 2671502
+g	Abyss Ring	2671710
+g	Abyss Robes	2671355 2671496 2671500 2671504
+g	Abyss Shoes	2671357 2671493 2671497 2671501
+g	Acheron	2671052 2671099 2671100 2671101
+g	Adept Handwraps of the Hardy	1907874
+g	Adept's Ring	476672 1509135
+g	Adroit Shoes	1843588
+g	Aegis of Ahn'Vas	595454
+g	Aggressor's Greatsword of Bloodshed	1837017
+g	Aggressor's Longsword of Balance	1836970
+g	Aggressor's Sceptre	1843064
+g	Akara's Heart	1994222
+g	Akara's Visage	1995063 1995064 1995065 1995066 1995067 1995068 1995069 1995070 1995071 1995072 1995073 1995074 1995075 1995076 1995077 1995078 1995079 1995080
+g	Alfar-Wrought Gauntlets	711985 1757810 1757811 1757812 1757813 1757814
+g	Allender's Edge	586003
+g	Almain Cutlass	585916
+g	Almain Great Helm	711992
+g	Alyn Shir's Armor	2700283 2700295 2700297 2700299
+g	Alyn Shir's Boots	2700287 2700316 2700319 2700322
+g	Alyn Shir's Daggers	2700288 2700328 2700329 2700330
+g	Alyn Shir's Gloves	2700286 2700301 2700304 2700307
+g	Alyn Shir's Hood	2700285 2700289 2700291 2700293
+g	Alyn Shir's Leggings	2700284 2700310 2700312 2700314
+g	Ambusher's Daggers of Craft	1836161
+g	Amluet of Novarre	2671755 2671766 2671767 2671768
+g	Amulet of Dismantling	1917854
+g	Amulet of Mending	667552
+g	Amulet of Rithen	1783849
+g	Amulet of Shifting	1917853
+g	Amulet of the Elixir	2672285
+g	Ancient Phylactery	1358209
+g	Ander's Brogans	711493
+g	Apprentice	585991
+g	Apprentice's Chausses of Conservation	1908097
+g	Apprentice's Cowl of Ice Aversion	1907987
+g	Apprentice's Greaves of the Antivenin	1908138
+g	Apprentice's Handwraps of the Antivenin	1907862
+g	Apprentice's Robes of the Soothsayer	1908044
+g	Apprentice's Talisman of the Soothsayer	1908191
+g	Arcanist's Cowl	551176
+g	Arcanist's Handwraps	551160
+g	Arcanist's Robe	551208
+g	Arcanist's Shoes	551144
+g	Archer's Leggings	712201
+g	Archmagus' Chakrams of the Avalanche	1846004 1906569
+g	Archmagus' Sceptre of the Wildfire	1843058
+g	Archmagus' Staff of Ice Aversion	1843041
+g	Archmagus' Staff of the Avalanche	1906719
+g	Archmagus' Talisman	1908225
+g	Archmagus' Talisman of Accuracy	1843818
+g	Archsage's Light	585988
+g	Archsage's Ring	1509133
+g	Arctic Chakrams of Gluttony	1906581
+g	Arctic Daggers of Wealth	1906430
+g	Arctic Faeblades	1906513
+g	Arctic Hammer of Bloodletting	1906380
+g	Arctic Longbow of the Blizzard	1906472
+g	Arctic Longsword of Gluttony	1904989
+g	Arctic Sceptre of Gluttony	1906645
+g	Arctic Staff of Gluttony	1906731
+g	Arctic Staff of Lyria	2672252
+g	Ardent Greaves	711495
+g	Ardra's Greaves	711500 1757765 1757767 1757768 1757769 1757770 1757771 1757772 1757773 1757774 1757775 1757776 1757777 1757778 1757779 1757783 1757835 1757836 1757837
+g	Argent	595471 1714902
+g	Armguard Chausses	2025371 2072473 2072474 2072475 2072476 2072477 2072478 2072479 2072480 2072481 2072482 2072484 2072486 2072488
+g	Armor	536414
+g	Armor of Fury	2025444 2076878 2076879 2076880 2076881 2076882 2076883 2076884 2076885 2076886 2076887 2076888 2076889 2076890
+g	Armor of Ice Shield	1908039
+g	Armor of Justice	551126
+g	Armor of Lightning Warding	2672191
+g	Armor of Storm's Rage	1908075
+g	Armor of the Ascendant	551128
+g	Armor of the Elixir	1908071
+g	Armor of the Fallen	712013 1887211 1887212 1887213 1887214 1887215 1887216 1887217 1887218 1887219 1887220 1887221 1887222 1887223 1887224 1887225 1887226 1887227 1887228
+g	Armor of the Poisonlord	2672186
+g	Armor of the Tsunami	2672196
+g	Armor of the Wanderer	551123
+g	Aryllia's Cowl	551179
+g	Aryllia's Handwraps	551163
+g	Aryllia's Robe	551211
+g	Aryllia's Shoes	551147
+g	Ash Buckler	563341 1579760 1691336 1691337 1691338 1908247 1908250 1908251
+g	Ash Guide's Bow	564663
+g	Ash Longbow	264961 543332 543333 543334 1906455 1906458 1906459
+g	Ash Ring	1360022
+g	Ash Sceptre	618973 619055 619078 1609000 1609001 1609002 1609003 1609004 1609005 1906621 1906626 1906628
+g	Ash Staff	472642 472848 472867 543368 543369 543380 543381 543392 543393 1906709 1906713 1906714
+g	Aspis	2080536 2080537 2080538 2080539 2080540 2080541 2080542 2080543 2080544 2080545 2080546 2080547 2080548 2080549
+g	Assassin's Aegis	263742
+g	Assassin's Boots	712186
+g	Assaulter's Faeblades of Precision	2672244
+g	Assaulter's Greatsword of Devouring	1906339
+g	Assaulter's Hammer of the Precisionist	2672218
+g	Assaulter's Ring of Precision	2672270
+g	Assaulter's Staff of the Precisionist	2672256
+g	Atropos and Veshani	585977
+g	Augur's Robes of the Sage	1908056
+g	Auspice Gauntlets	551003 1932493 1932494 1932495 1932496 1932497 2017956 2017957
+g	Azurite Blades of Song	467984
+g	Azurite Chakrams	1268281 1289872 1289889 1608843 1608844 1608845 1608926 1608927 1608928 1906551 1906555
+g	Azurite Chausses	261747 547226 547227 547228 1908105 1908108
+g	Azurite Cuirass	255452 547229 547230 547231
+g	Azurite Daggers	489727 543305 543306 543307 1906409
+g	Azurite Faeblades	366745 543341 543342 543343 1906492
+g	Azurite Gauntlets	261062 547220 547221 547222
+g	Azurite Greatsword	559474 559475 559476 559477 1906318
+g	Azurite Greaves	262018 547217 547218 547219
+g	Azurite Hammer	265105 543317 543318 543319 1906360
+g	Azurite Helm	256390 547223 547224 547225
+g	Azurite Kite Shield	563288 1691399 1691400 1691401 1908280
+g	Azurite Longsword	264003 518272 543296 543297 1572341 1904938
+g	Azurite Purendal	570043
+g	Ballads Signet Ring	1783980
+g	Band of Lightning Shield	667548
+g	Band of Refuge	667545
+g	Band of Wealth	2672272
+g	Barbed Buckler of Diminishing	1843824
+g	Barbed Daggers	1906408
+g	Barbed Faeblades	1906489
+g	Barbed Gloves	1907869
+g	Barbed Greatsword	1836993
+g	Barbed Longsword of Ravaging	1904936
+g	Barbed Necklace	2005594 2005595 2005596 2005597 2005598 2005599 2005600 2005601 2005602 2005603 2005604 2005605 2005606 2005607 2005608 2005609 2005610 2005611
+g	Barbed Robes of Inceneration	1843644
+g	Barbed Tortoise Shell	1994042 1994043 1994044 1994045 1994046 1994047 1994048 1994049 1994050 1994051 1994052 1994053 1994054 1994055 1994056 1994057 1994058 1994059
+g	Baronett's Blades	1993910 1993911 1993912 1993913 1993914 1993915 1993916 1993917 1993918 1993919 1993920 1993921 1993922 1993923 1993924 1993925 1993926 1993927
+g	Bastion	585918 1821423
+g	Battered Armor	1381826 1394261
+g	Battle Gauntlets	711979
+g	Battlerage	711988
+g	Beak and Talon	1992593 1992594 1992595 1992596 1992597 1992598 1992599 1992600 1992601 1992602 1992603 1992604 1992605 1992606 1992607 1992608 1992609 1992610
+g	Belen's Chausses	551020
+g	Belen's Cuirass	551038
+g	Belen's Gauntlets	550990
+g	Belen's Greaves	550975
+g	Belen's Helm	551005
+g	Belne's Daggers of Ire	1806826 1806827 1806828 1806829 1806830 1806831 1806833 1806834
+g	Belne's Staff of Ire	1806797 1806798 1806799 1806800 1806801 1806802 1806803 1806804
+g	Belne's Sword of Ire	1806710 1806711 1806712 1806713 1806714 1806715 1806716 1806717
+g	Benign Amulet	1509126
+g	Berserker's Kite Shield	1843810
+g	Berserker's Longsword of Sundering	1904937
+g	Berserker's Ring	1908311
+g	Berserker's Talisman	1843803 1843808
+g	Bewildering Hammer	1906358
+g	Birch Buckler	563332 1691332 1908230 1908231 1908232
+g	Birch Longbow	264952 543326 1906438 1906440
+g	Birch Sceptre	618964 619064 619087 1608985 1608986 1608987 1906598 1906599 1906600 1906601
+g	Birch Staff	472501 472857 472876 543362 543374 543386 1906686 1906687 1906688 1906689
+g	Birkita Chausses	712003 1757816 1757817 1757818 1757819 1757820 1757821 1757822 1757823 1757824 1757825 1757826 1757827 1757828 1757829 1757830 1757831 1757832 1757833
+g	Black Water Stone	2006543 2006545 2006546 2006547 2006548 2006549 2006550 2006551 2006552 2006553 2006554 2006555 2006556 2006558 2006560 2006561 2006562 2006563
+g	Blackstone Token	1358191
+g	Blade of the Pariah	1718578
+g	Bladedancer's Leggings	712205
+g	Blasting Longsword of Craft	1836954
+g	Blazing Chakrams	1906577
+g	Blazing Daggers of the Precisionist	1906429
+g	Blazing Faeblades of Slaughter	1906515
+g	Blazing Hammer <Invalid Loc Key>	1906379
+g	Blazing Longbow of the Inferno	1906471
+g	Blazing Longsword	1904987
+g	Blazing Sceptre	1906641 2672263
+g	Blazing Staff	1906727
+g	Blazoned Boots	550988 1932510 1932511 1932512 1932513 1932514 2017959 2017960
+g	Blistering Chakrams	1845997
+g	Blistering Daggers	1836153
+g	Blistering Faeblades	1836904
+g	Blistering Hammer	1836821
+g	Blistering Longbow	1836861
+g	Blistering Longsword	1836934
+g	Blistering Staff	1843027
+g	Blood Star	2671051 2671096 2671097 2671098
+g	Bloodhunter	585915
+g	Bloodstone	1360016
+g	Bloodthirsters	711983
+g	Boggart-Mask Buckler	595465
+g	Boiled Leather Armor	530679 547107 547108 1908041
+g	Boiled Leather Boots	530683 547087 547088
+g	Boiled Leather Gloves	530682 547101 547102
+g	Boiled Leather Hood	530681 547103 547104
+g	Boiled Leather Leggings	530680 547105 547106
+g	Bolstering Chakrams of the Wave	1846006
+g	Bolstering Hammer	1906373
+g	Bolstering Longsword	1904983
+g	Boltrsledge	585937
+g	Bone Greaves	711497
+g	Boning Knives	1992712 1992713 1992714 1992715 1992716 1992717 1992718 1992719 1992720 1992721 1992722 1992723 1992724 1992725 1992726 1992727 1992728 1992729
+g	Booming Chakrams	1845999
+g	Booming Chakrams of the Soothsayer	1906546
+g	Booming Staff of the Soothsayer	1906696
+g	Boots	536410
+g	Boots of Clotting	1908161
+g	Boots of Coagulation	1908167
+g	Boots of Fury	2025460 2077253 2077254 2077255 2077256 2077257 2077258 2077259 2077260 2077261 2077262 2077263 2077264 2077265
+g	Boots of Ice Hindrance	1908147
+g	Boots of Ice Shield	1908135
+g	Boots of Justice	551062
+g	Boots of Lightning Speed	712215
+g	Boots of the Ascendant	551064
+g	Boots of the Dark Empyrean	1550765 1933069 1933070 1933071 1933072 1933073 1933074 1933075 1933076 1933077 1933078
+g	Boots of the Elixir	1908155 1908173
+g	Boots of the Remedy	1908143
+g	Boots of the Wanderer	551059
+g	Boots of the Zodiac	551061
+g	Bound Tempest	2005409 2005410 2005411 2005412 2005413 2005414 2005415 2005416 2005417 2005418 2005419 2005420 2005421 2005422 2005424 2005426 2005428 2005430
+g	Bound Titan	2671707 2671730 2671731 2671732
+g	Boundless Talisman of Haven	1908215
+g	Bow of D'nargel	585959
+g	Bowie's Leggings	712203
+g	Braced Kite Shield of Ice Aversion	1908272
+g	Bran Manan's Shield	595469
+g	Breath of Vraekor	585954
+g	Brewmaster's Harness	551125
+g	Brilliance	1360031
+g	Brimstone Barrier	595457 1821416
+g	Brimstone Cuirass	712007
+g	Bronze Amulet	419980
+g	Bronze Band	439140
+g	Bronze Medallion	419979
+g	Bronze Necklace	419978
+g	Bronze Ring	439141
+g	Bronze Signet	439139
+g	Bronze Talisman	563351 1381692 1381722 1691564 1691565 1691566 1691567 1691568 1691569 1908189 1908193
+g	Brutal Buckler	1843804
+g	Buckler of Cold	1908239
+g	Buckler of Displacing	1908249
+g	Buckler of Fire Hindrance	1908243
+g	Buckler of Flammability	1908241
+g	Buckler of Inceneration	1908261
+g	Buckler of Mending	1908234
+g	Buckler of Storm's Bite	1908253
+g	Buckler of the Hammerlord	2672300
+g	Buckler of the Indomitable	1908257
+g	Burial Torc	1358203
+g	Burning Daggers of Prophecy	1906401
+g	Burning Grasp	712224 1756222 1756223 1756224 1756225 1756226
+g	Burning Greatsword	1836988 1906310 1906315
+g	Burning Longbow of Puncturing	1906445
+g	Burning Longsword of Flensing	1836950
+g	Burning Longsword of the Soothsayer	1904891
+g	Burning Sceptre	1843054
+g	Buru's Boots	662464 712188 1754856 1756375 1756376 1756377 1756378 1756379
+g	Canny Chakrams	1845994 1906542
+g	Canny Gauntlets	1843581
+g	Canny Sceptre	1843051
+g	Canny Shoes	1843574
+g	Canny Staff	1906692
+g	Canny Talisman	1908186
+g	Cap of Justice	551094
+g	Cap of Proletary	551093
+g	Cap of the Ascendant	551096
+g	Cap of the Wanderer	551091
+g	Captain's Armor	551121
+g	Captain's Boots	551057
+g	Captain's Fine Cap	551089
+g	Captain's Gloves	551073
+g	Captain's Leggings	551105
+g	Castaway's Chausses	1985506 1985507 1985509 1985510 1985511 1985512 1985513 1985514 1985515 1985516 1985518 1985519 1985520 1985521 1985522 1985523 1985524 1985525
+g	Castaway's Gauntlets	1985488 1985489 1985490 1985491 1985492 1985493 1985494 1985495 1985496 1985497 1985498 1985499 1985500 1985501 1985502 1985503 1985504 1985505
+g	Castaway's Greaves	1985526 1985527 1985528 1985529 1985530 1985531 1985532 1985533 1985535 1985536 1985537 1985538 1985539 1985540 1985541 1985542 1985543 1985544
+g	Castaway's Helm	1985430 1985431 1985432 1985433 1985434 1985435 1985436 1985437 1985438 1985439 1985440 1985441 1985442 1985443 1985444 1985445 1985446 1985447
+g	Castaway's Plate	1985470 1985471 1985472 1985473 1985474 1985475 1985476 1985477 1985478 1985479 1985480 1985481 1985482 1985483 1985484 1985485 1985486 1985487
+g	Cavalier's Cuirass of the Hammerlord	1843609
+g	Cavalier's Helm of Maiming	1907997
+g	Cavalier's Hood of the Warlord	1843624
+g	Cavalier's Necklace	1917860
+g	Cavalier's Robes of Lightning Hindrance	1843607
+g	Celestial Cowl	712229
+g	Celestial Fury	712239
+g	Ceremonial Chausses	551019
+g	Ceremonial Cuirass	551037
+g	Ceremonial Gauntlets	550989
+g	Ceremonial Greaves	550974
+g	Ceremonial Helm	551004
+g	Cessblade	585922
+g	Chain of Kreios	2080629 2080736 2080737 2080738 2080739 2080740 2080741 2080742 2080743 2080744 2080745 2080746 2080747 2080748
+g	Chainmail Chausses	261740 547205 1908096
+g	Chainmail Cuirass	255446 547206
+g	Chainmail Gauntlets	261047 547202
+g	Chainmail Greaves	262011 547201
+g	Chainmail Helm	256383 547204 1907984
+g	Chakrams	1288659 1288660 1288661 2068978
+g	Chakrams <Invalid Loc Key>	1906573
+g	Chakrams of Flurry	1906541
+g	Chakrams of Gluttony	2672265
+g	Chakrams of Mysticism	1906552
+g	Chakrams of Night	2672269
+g	Chakrams of Starvation	1906554
+g	Chakrams of the Avalanche	1906561
+g	Chakrams of the Blizzard	1906578
+g	Chakrams of the Deluge	1906550
+g	Chakrams of the Flame	1906548
+g	Chakrams of the Tempest	2672264
+g	Chakrams of the Wildfire	1906565
+g	Chaos Buckler	2671617 2671633 2671634 2671635
+g	Chaos Chakrams	2690006 2690007 2690008 2690200 2690201 2690202 2690203 2690204 2690205 2690206 2690207 2690208 2690209 2690210 2690211 2690212 2690213 2690214 2690215 2690216 2690217 2690218 2690219 2690220 2690221 2690222 2690223 2690224 2690225 2690226 2690227 2690228 2690229 2690230 2690231 2690232 2690233 2690234 2690235 2690236 2690237 2690238 2690239 2690240 2690241 2690242 2690243 2690244 2690245 2690246 2690247 2690248 2690249 2690250 2690251 2690252 2690253 2690254 2690255 2690256 2690257 2690258 2690259 2690260 2690261 2690262 2690263 2690264 2690265 2690266 2690267 2690268 2690269 2690270 2690271 2690272 2690273 2690274 2690275 2690276 2690277 2690278 2690279 2690280 2690281 2690282 2690283 2690284 2690285 2690286 2690287 2690288 2690289 2690500 2690501 2690502 2690503 2690504 2690505 2690506 2690507 2690508 2690509 2690510 2690511 2690512 2690513 2690514 2690515 2690516 2690517
+g	Chaos Daggers	2690003 2690110 2690111 2690112 2690113 2690114 2690115 2690116 2690117 2690118 2690119 2690120 2690121 2690122 2690123 2690124 2690125 2690126 2690127 2690128 2690129 2690130 2690131 2690132 2690133 2690134 2690135 2690136 2690137 2690138 2690139 2690518 2690519 2690520 2690521 2690522 2690523
+g	Chaos Faeblades	2690005 2690170 2690171 2690172 2690173 2690174 2690175 2690176 2690177 2690178 2690179 2690180 2690181 2690182 2690183 2690184 2690185 2690186 2690187 2690188 2690189 2690190 2690191 2690192 2690193 2690194 2690195 2690196 2690197 2690198 2690199 2690536 2690537 2690538 2690539 2690540 2690541
+g	Chaos Greatsword	2690002 2690080 2690081 2690082 2690083 2690084 2690085 2690086 2690087 2690088 2690089 2690090 2690091 2690092 2690093 2690094 2690095 2690096 2690097 2690098 2690099 2690100 2690101 2690102 2690103 2690104 2690105 2690106 2690107 2690108 2690109 2690584 2690585 2690586 2690587 2690588 2690589
+g	Chaos Hammer	2690000 2690020 2690021 2690022 2690023 2690024 2690025 2690026 2690027 2690028 2690029 2690030 2690031 2690032 2690033 2690034 2690035 2690036 2690037 2690038 2690039 2690040 2690041 2690042 2690043 2690044 2690045 2690046 2690047 2690048 2690049 2690524 2690525 2690526 2690527 2690528 2690529
+g	Chaos Kite Shield	2671619 2671639 2671640 2671641
+g	Chaos Longbow	2690004 2690140 2690141 2690142 2690143 2690144 2690145 2690146 2690147 2690148 2690149 2690150 2690151 2690152 2690153 2690154 2690155 2690156 2690157 2690158 2690159 2690160 2690161 2690162 2690163 2690164 2690165 2690166 2690167 2690168 2690169 2690530 2690531 2690532 2690533 2690534 2690535
+g	Chaos Longsword	2690001 2690050 2690051 2690052 2690053 2690054 2690055 2690056 2690057 2690058 2690059 2690060 2690061 2690062 2690063 2690064 2690065 2690066 2690067 2690068 2690069 2690070 2690071 2690072 2690073 2690074 2690075 2690076 2690077 2690078 2690079 2690578 2690579 2690580 2690581 2690582 2690583
+g	Chaos Sceptre	2690009 2690010 2690011 2690290 2690291 2690292 2690293 2690294 2690295 2690296 2690297 2690298 2690299 2690300 2690301 2690302 2690303 2690304 2690305 2690306 2690307 2690308 2690309 2690310 2690311 2690312 2690313 2690314 2690315 2690316 2690317 2690318 2690319 2690320 2690321 2690322 2690323 2690324 2690325 2690326 2690327 2690328 2690329 2690330 2690331 2690332 2690333 2690334 2690335 2690336 2690337 2690338 2690339 2690340 2690341 2690342 2690343 2690344 2690345 2690346 2690347 2690348 2690349 2690350 2690351 2690352 2690353 2690354 2690355 2690356 2690357 2690358 2690359 2690360 2690361 2690362 2690363 2690364 2690365 2690366 2690367 2690368 2690369 2690370 2690371 2690372 2690373 2690374 2690375 2690376 2690377 2690378 2690379 2690542 2690543 2690544 2690545 2690546 2690547 2690548 2690549 2690550 2690551 2690552 2690553 2690554 2690555 2690556 2690557 2690558 2690559
+g	Chaos Staff	2690012 2690013 2690014 2690380 2690381 2690382 2690383 2690384 2690385 2690386 2690387 2690388 2690389 2690390 2690391 2690392 2690393 2690394 2690395 2690396 2690397 2690398 2690399 2690400 2690401 2690402 2690403 2690404 2690405 2690406 2690407 2690408 2690409 2690410 2690411 2690412 2690413 2690414 2690415 2690416 2690417 2690418 2690419 2690420 2690421 2690422 2690423 2690424 2690425 2690426 2690427 2690428 2690429 2690430 2690431 2690432 2690433 2690434 2690435 2690436 2690437 2690438 2690439 2690440 2690441 2690442 2690443 2690444 2690445 2690446 2690447 2690448 2690449 2690450 2690451 2690452 2690453 2690454 2690455 2690456 2690457 2690458 2690459 2690460 2690461 2690462 2690463 2690464 2690465 2690466 2690467 2690468 2690469 2690560 2690561 2690562 2690563 2690564 2690565 2690566 2690567 2690568 2690569 2690570 2690571 2690572 2690573 2690574 2690575 2690576 2690577
+g	Chaos Stem	585983
+g	Charged Daggers	1836156
+g	Charged Faeblades	1836910
+g	Charged Greatsword	1836983
+g	Charged Hammer	1836817
+g	Charged Longsword of Puncturing	1904885
+g	Charged Sceptre	1843053
+g	Charged Staff	1843030
+g	Chausses	536408
+g	Chausses of Bolgans' Bane	531581 1933317 1933318 1933319 1933320 1933321 1933322 1933323 1933324 1933325
+g	Chausses of Courage	711997
+g	Chausses of Fire Hindrance	1908102
+g	Chausses of Helius	551027 1821419
+g	Chausses of Ice Hindrance	1908103
+g	Chausses of Ice Warding	1908117
+g	Chausses of Lightning Warding	1908123
+g	Chausses of Lyria	2672168
+g	Chausses of Rell-Suggs	551028
+g	Chausses of the Crucible	551031
+g	Chausses of the Faehunter	551030
+g	Chausses of the Hammerlord	2672163
+g	Chausses of the Legion	551023
+g	Chausses of the Martyr	551025
+g	Children of Erathell Boots	1987830 1987831 1987832 1987833 1987834 1987835 1987836 1987837 1987838 1987839 1987840 1987841 1987842 1987843 1987844 1987845 1987846 1987847
+g	Children of Erathell Gloves	1987812 1987813 1987814 1987815 1987816 1987817 1987818 1987819 1987820 1987821 1987822 1987823 1987824 1987825 1987826 1987827 1987828 1987829
+g	Children of Erathell Hood	1987774 1987775 1987776 1987777 1987778 1987779 1987780 1987781 1987782 1987783 1987784 1987785 1987786 1987787 1987788 1987789 1987790 1987791
+g	Children of Erathell Robes	1987792 1987793 1987794 1987795 1987796 1987797 1987798 1987799 1987800 1987801 1987802 1987803 1987805 1987806 1987807 1987808 1987809 1987811
+g	Chilled Daggers of Omen	1906400
+g	Chilled Faeblades of Puncturing	1906486
+g	Chilled Longbow	1836865
+g	Chilled Longbow of Skill	1906444
+g	Chilled Sceptre	1906611
+g	Chilled Staff	1843034
+g	Chivalric Chausses	712000
+g	Claws of Astyl	585973 1821417
+g	Coldspike	585984
+g	Compassion	712237
+g	Conqueror's Longsword of Eviscerating	1836974
+g	Conqueror's Plate	712011
+g	Copper Amulet	419977
+g	Copper Band	439143
+g	Copper Medallion	419974
+g	Copper Necklace	419975
+g	Copper Ring	439144
+g	Copper Signet	439142
+g	Copper Talisman	563348 1381695 1381725 1691561 1691562 1691563 1908182 1908183 1908184 1908185
+g	Coral Necklace	1358204
+g	Corroding Daggers	1906417
+g	Corroding Faeblades of the Viper	1906503
+g	Corroding Greatsword	1906337
+g	Corroding Longbow of the Viper	1906463
+g	Corsair's Shirt	1981643 1981644 1981645 1981646 1981647 1981648 1981649 1981650 1981651 1981652 1981653 1981654 1981655 1981656 1981657 1981658 1981659 1981660
+g	Corthian Chausses	551029
+g	Corthian Cuirass	551044
+g	Corthian Gauntlets	550996
+g	Corthian Greaves	550981
+g	Corthian Helm	551011
+g	Corthian Mallet	585939
+g	Cotton Cowl	256405 520167 1907979
+g	Cotton Handwraps	261092 520166 1907854 1907855
+g	Cotton Robes	256184 520183 1908036
+g	Cotton Shoes	262033 520165 1908132 1908133
+g	Cowl	536417
+g	Cowl of Ice Aversion	1907991
+g	Cowl of Ophanim	712225
+g	Cowl of Seasons	551178
+g	Cowl of Sorrows	551183 1933958 1933960 1933962 1933964 1933966 1933968 1933970 1933972 1933974
+g	Cowl of the Blizzard	2672208
+g	Cowl of the Cobra	1908019
+g	Cowl of the Dark Empyrean	1550763 1933089 1933090 1933091 1933092 1933093 1933094 1933095 1933096 1933097 1933098
+g	Cowl of the Divine Grasp	551181
+g	Cowl of the Maiden	1632750
+g	Cowl of the Precisionist	2672212
+g	Crack of Dawn	553174
+g	Crackling Daggers of Bloodletting	1906402
+g	Crackling Faeblades of Skill	1906484
+g	Crackling Hammer of the Squall	1906352
+g	Crackling Longbow	1836869
+g	Crackling Longbow of Bloodletting	1906446
+g	Crackling Longsword	1836942
+g	Crackling Staff	1843035
+g	Crafter's Hands	586002
+g	Crag	711989
+g	Crested Helm	2025368 2072231 2072232 2072233 2072234 2072235 2072237 2072238 2072239 2072240 2072241 2072242 2072243 2072244
+g	Crippling Medallion	1917857
+g	Crown of Glory	712228
+g	Crown of Kreios	2025378 2074142 2074143 2074144 2074145 2074146 2074147 2074149 2074150 2074151 2074152 2074153 2074154 2074155
+g	Crown of the Dverga	1982031 1982032 1982033 1982034 1982035 1982037 1982038 1982039 1982040 1982041 1982042 1982043 1982044 1982045 1982046 1982047 1982048 1982049
+g	Crown of the Weeping King	712230 1773554 1773555 1773556 1773557 1773558
+g	Crowning Buckler of Sanctuary	1908255
+g	Crowning Kite Shield of the Indomitable	1908290
+g	Crude Ash Buckler	563340
+g	Crude Ash Longbow	264960
+g	Crude Ash Sceptre	618972 619056 619079
+g	Crude Ash Staff	472643 472849 472868 1576880
+g	Crude Azurite Chakrams	1268282 1289873 1289888
+g	Crude Azurite Chausses	261745
+g	Crude Azurite Cuirass	255451
+g	Crude Azurite Daggers	489728
+g	Crude Azurite Faeblades	366746
+g	Crude Azurite Gauntlets	261059
+g	Crude Azurite Greatsword	559478
+g	Crude Azurite Greaves	262016
+g	Crude Azurite Hammer	265104
+g	Crude Azurite Helm	256388
+g	Crude Azurite Kite Shield	563287 1576781
+g	Crude Azurite Longsword	264002
+g	Crude Birch Breath of Arba	1568558
+g	Crude Birch Buckler	563331
+g	Crude Birch Firey Dev Bow	602195
+g	Crude Birch Icey Dev Bow	602194
+g	Crude Birch Lightning Dev Bow	602197
+g	Crude Birch Longbow	264929 1363290
+g	Crude Birch Poisony Dev Bow	602196
+g	Crude Birch Sceptre	618963 619065 619088
+g	Crude Birch Staff	472499 472858 472877 1808137
+g	Crude Birch Wintergale	533497
+g	Crude Boiled Leather Armor	530684
+g	Crude Boiled Leather Boots	530688
+g	Crude Boiled Leather Gloves	530687
+g	Crude Boiled Leather Hood	530686
+g	Crude Boiled Leather Leggings	530685 1908095
+g	Crude Bronze Talisman	563350 1381693 1381723
+g	Crude Chainmail Chausses	261739
+g	Crude Chainmail Cuirass	255445
+g	Crude Chainmail Gauntlets	261046
+g	Crude Chainmail Greaves	262010
+g	Crude Chainmail Helm	256382
+g	Crude Copper Talisman	563347 1381696 1381726
+g	Crude Cotton Cowl	256404
+g	Crude Cotton Handwraps	261091 1576802
+g	Crude Cotton Robes	256089 1576804
+g	Crude Cotton Shoes	262032 1576806
+g	Crude Dreadscale Armor	530639
+g	Crude Dreadscale Boots	530643
+g	Crude Dreadscale Gloves	530642
+g	Crude Dreadscale Hood	530641
+g	Crude Dreadscale Leggings	530640
+g	Crude Ebony Buckler	563344
+g	Crude Ebony Longbow	264963
+g	Crude Ebony Sceptre	618975 619053 619076
+g	Crude Ebony Staff	472646 472846 472865
+g	Crude Elm Buckler	563334
+g	Crude Elm Longbow	264954
+g	Crude Elm Sceptre	618966 619062 619085
+g	Crude Elm Staff	472637 472855 472874
+g	Crude Gold Talisman	563357 1381687 1381717
+g	Crude Hexweave Cowl	256413
+g	Crude Hexweave Guide's Hood	564666
+g	Crude Hexweave Handwraps	261110
+g	Crude Hexweave Robes	256192
+g	Crude Hexweave Shoes	262041
+g	Crude Iron Chakrams	1268288 1289879 1289882 1576871
+g	Crude Iron Chausses	125875
+g	Crude Iron Cuirass	125871
+g	Crude Iron Daggers	489720 1374996
+g	Crude Iron Faeblades	252855
+g	Crude Iron Gauntlets	125873
+g	Crude Iron Greatsword	559487
+g	Crude Iron Greaves	125870
+g	Crude Iron Hammer	252856
+g	Crude Iron Helm	572904
+g	Crude Iron Kite Shield	563281 1363273
+g	Crude Iron Longsword	252852 612905
+g	Crude Iron Slithersting	533490
+g	Crude Iron Ysa Honor Brand	1492545
+g	Crude Leather Armor	530699
+g	Crude Leather Boots	530703
+g	Crude Leather Gloves	530702
+g	Crude Leather Hood	530701
+g	Crude Leather Leggings	530700
+g	Crude Linen Cowl	256407
+g	Crude Linen Handwraps	261094
+g	Crude Linen Robes	256186
+g	Crude Linen Shoes	262035
+g	Crude Mitharan Dreadscale Armor	2671324
+g	Crude Mitharan Dreadscale Boots	2671312
+g	Crude Mitharan Dreadscale Gloves	2671315
+g	Crude Mitharan Dreadscale Hood	2671318
+g	Crude Mitharan Dreadscale Leggings	2671321
+g	Crude Mitharan Ebony Buckler	2671609
+g	Crude Mitharan Ebony Longbow	2671012
+g	Crude Mitharan Ebony Sceptre	2671027 2671028 2671029
+g	Crude Mitharan Ebony Staff	2671036 2671037 2671038
+g	Crude Mitharan Platinum Talisman	2671600 2671601 2671602
+g	Crude Mitharan Prismere Chakrams	2671018 2671019 2671020
+g	Crude Mitharan Prismere Chausses	2671336
+g	Crude Mitharan Prismere Cuirass	2671339
+g	Crude Mitharan Prismere Daggers	2671009
+g	Crude Mitharan Prismere Faeblades	2671015
+g	Crude Mitharan Prismere Gauntlets	2671330
+g	Crude Mitharan Prismere Greatsword	2671006
+g	Crude Mitharan Prismere Greaves	2671327
+g	Crude Mitharan Prismere Hammer	2671000
+g	Crude Mitharan Prismere Helm	2671333
+g	Crude Mitharan Prismere Kite Shield	2671612
+g	Crude Mitharan Prismere Longsword	2671003
+g	Crude Mitharan Spiritweave Cowl	2671306
+g	Crude Mitharan Spiritweave Handwraps	2671303
+g	Crude Mitharan Spiritweave Robes	2671309
+g	Crude Mitharan Spiritweave Shoes	2671300
+g	Crude Oak Buckler	563337
+g	Crude Oak Longbow	264957
+g	Crude Oak Sceptre	618969 619059 619082
+g	Crude Oak Staff	472640 472852 472871
+g	Crude Platinum Talisman	563360 1381684 1381714
+g	Crude Prismere Chakrams	1268276 1289867 1289894
+g	Crude Prismere Chausses	261752
+g	Crude Prismere Cuirass	255457
+g	Crude Prismere Daggers	489734
+g	Crude Prismere Faeblades	366752
+g	Crude Prismere Gauntlets	261071
+g	Crude Prismere Greatsword	559465
+g	Crude Prismere Greaves	262023
+g	Crude Prismere Hammer	265109
+g	Crude Prismere Helm	256395
+g	Crude Prismere Kite Shield	563328
+g	Crude Prismere Longsword	264008
+g	Crude Silk Cowl	256410
+g	Crude Silk Handwraps	261100
+g	Crude Silk Robes	256189
+g	Crude Silk Shoes	262038
+g	Crude Silver Talisman	563353 1381690 1381720
+g	Crude Spiritweave Cowl	529708
+g	Crude Spiritweave Handwraps	529709
+g	Crude Spiritweave Robes	529706
+g	Crude Spiritweave Shoes	529710
+g	Crude Steel Blades of Yolvan	710210
+g	Crude Steel Chakrams	1268285 1289876 1289885 1608923
+g	Crude Steel Chausses	261742
+g	Crude Steel Cuirass	255448
+g	Crude Steel Daggers	489725
+g	Crude Steel Faeblades	366743
+g	Crude Steel Gauntlets	261051
+g	Crude Steel Greatsword	559483
+g	Crude Steel Greaves	262013
+g	Crude Steel Hammer	265100
+g	Crude Steel Helm	256385
+g	Crude Steel Kite Shield	563286
+g	Crude Steel Longsword	263998
+g	Crude Studded Leather Armor	530669
+g	Crude Studded Leather Boots	530673
+g	Crude Studded Leather Gloves	530672
+g	Crude Studded Leather Hood	530671
+g	Crude Studded Leather Leggings	530670
+g	Crude Sylvanite Chakrams	1268279 1289870 1289891 1778147
+g	Crude Sylvanite Chausses	261749
+g	Crude Sylvanite Cuirass	255454
+g	Crude Sylvanite Daggers	489731
+g	Crude Sylvanite Faeblades	366749
+g	Crude Sylvanite Gauntlets	261067
+g	Crude Sylvanite Greatsword	559471
+g	Crude Sylvanite Greaves	262020
+g	Crude Sylvanite Hammer	265106
+g	Crude Sylvanite Helm	256392
+g	Crude Sylvanite Kite Shield	563327
+g	Crude Sylvanite Longsword	264005
+g	Crude Trollhide Armor	530654
+g	Crude Trollhide Boots	530658
+g	Crude Trollhide Gloves	530657
+g	Crude Trollhide Hood	530656
+g	Crude Trollhide Leggings	530655
+g	Cruel Chakrams of the Precisionist	1846001
+g	Cruel Faeblades	1836915
+g	Cruel Gloves	1907877
+g	Cruel Gloves of Balance	1843617
+g	Cruel Sceptre of the Wildfire	1906618
+g	Crusader's Buckler of Phasing	1908238
+g	Crusader's Gloves of the Hale	1907861
+g	Crusader's Necklace	1917851
+g	Crusader's Ring of the Antivenin	667549
+g	Cruscendant Seal	1360025
+g	Crushing Chakrams of Conservation	1846008
+g	Crypsis Boots	1988052 1988054 1988055 1988056 1988057 1988058 1988059 1988060 1988061 1988062 1988063 1988064 1988065 1988066 1988067 1988068 1988069 1988070
+g	Crystal War Keepsake	2671753 2671760 2671761 2671762
+g	Crystalline Band	1360029
+g	Crystalline Barrier	595459
+g	Crystallis	2671056 2671120 2671121 2671122
+g	Cuirass	536409
+g	Cuirass of Bolgans' Bane	531563 1933344 1933345 1933346 1933347 1933348 1933349 1933350 1933351 1933352
+g	Cuirass of Crucible	551046
+g	Cuirass of Dismantling	1908038
+g	Cuirass of Helius	551042 1821418
+g	Cuirass of Lightning Shield	1908046
+g	Cuirass of N'gatan	551043
+g	Cuirass of Sundering	1908050
+g	Cuirass of the Faehunter	551045
+g	Cuirass of the Legion	551040
+g	Cuirass of the Martyr	551041
+g	Cunning Chakrams of the Blizzard	1846010
+g	Cunning Talisman	1843823
+g	Cydan's Faeblades	1509100 1756311 1756312 1756313 1756314 1756315
+g	DEV Sword With Slots	511225
+g	DLC2 DEV Bow Primal	2063800
+g	DLC2 DEV Chakram Primal	2063803
+g	DLC2 DEV Daggers Primal	2063798
+g	DLC2 DEV Faeblades Primal	2063799
+g	DLC2 DEV Greathammer Primal	2063797
+g	DLC2 DEV Greatsword Primal	2063796
+g	DLC2 DEV Sceptre Primal	2063802
+g	DLC2 DEV Staff Primal	2063801
+g	DLC2 DEV Sword Primal	2041087
+g	Daggers of Bloodthirst	1906418
+g	Daggers of Breadth	1906413
+g	Daggers of Carnage	1906404
+g	Daggers of Clarity	1906423
+g	Daggers of Puncturing	1906398
+g	Daggers of Skill	1906395
+g	Daggers of Slaughter	1906426
+g	Daggers of the Precisionist	2672239
+g	Dark Sliver	553173
+g	Darkaegis	712212
+g	Dauntless Chausses	551036 1932425 1932426 1932427 1932428 1932429 2017942 2017943
+g	Daybreaker	585927
+g	Dazing Greathammer	663511
+g	Dazing Hammer	1906355
+g	Dazzling Handwraps	712220
+g	Death's Touch	712192
+g	Death's Vestments	712242 1756227 1756228 1756229 1756230 1756231
+g	Deathless Band	2672280
+g	Deathless Cuirass of the Indomitable	2672161
+g	Deathless Gloves of Precision	2672192
+g	Decaying Faeblades	1906481
+g	Deckhand Boots	1981264 1981265 1981266 1981267 1981268 1981269 1981270 1981271 1981272 1981274 1981275 1981277 1981278 1981280 1981281 1981282 1981283 1981284
+g	Deinir Leggings	2025376 2073254 2073255 2073256 2073257 2073258 2073259 2073260 2073261 2073262 2073263 2073264 2073265 2073266
+g	Deinir Pendant	2080631 2080963 2080964 2080965 2080966 2080967 2080968 2080969 2080970 2080971 2080972 2080974 2080976 2080978
+g	Deinir Shackle	2081158 2081522 2081523 2081524 2081525 2081526 2081527 2081528 2081529 2081530 2081531 2081532 2081533 2081534
+g	Demon Horns	1756398 1896170 1896171 1896172 1896173 1896174
+g	Dented Cuirass	1807267
+g	Desire	585992
+g	Despoiler's Armor	2671364 2671524 2671529 2671534
+g	Despoiler's Boots	2671366 2671520 2671525 2671530
+g	Despoiler's Cap	2671363 2671522 2671527 2671532
+g	Despoiler's Gloves	2671365 2671521 2671526 2671531
+g	Despoiler's Leggings	2671367 2671523 2671528 2671533
+g	Despoiler's Ring	2671712
+g	Destiny's Distress	2070612
+g	Destiny's Spiral	2070611
+g	Destroyer's Greaves	711499
+g	Dilettante's Chakrams of the Perfectionist	1846005
+g	Dilettante's Gauntlets	1907872
+g	Dirge's Dancing Shoes	712185
+g	Dirgesinger Gloves	712193
+g	Disciple's Band	1908309
+g	Disciple's Cowl of Fire Hindrance	1843635
+g	Disciple's Cowl of Ice Attenuation	1907999
+g	Disciple's Gloves of the Poisonlord	1843642
+g	Disciple's Sandals	712214
+g	Divine Shell	595481
+g	Divine Signet	1360037
+g	Diviner's Necklace	1917852
+g	Diviner's Sceptre of Voracity	1906607
+g	Docent's Ring	476669 1509136
+g	Doctor's Medallion	1509127
+g	Dokkalfar Brooch	1358207
+g	Dokkalfar Shadowgrips	712190
+g	Double-Plated Chausses	712004 1896386 1896387 1896388 1896389 1896390
+g	Dragon Eyes	586000
+g	Dragonfang	585925
+g	Draug's Toothpicks	1621199
+g	Dreadscale Armor	530634 547188 547189 547190 547191 1908069 1908081
+g	Dreadscale Boots	530638 547172 547173 547174
+g	Dreadscale Gloves	530637 547176 547177 547178
+g	Dreadscale Hood	530636 547180 547181 547182 1908012 1908024
+g	Dreadscale Leggings	530635 547184 547185 547186 1908122
+g	Driftwood Sandals	1984966 1984967 1984968 1984969 1984970 1984971 1984972 1984973 1984974 1984975 1984976 1984977 1984978 1984979 1984980 1984981 1984982 1984983
+g	Dverga Ornamental Chain	2005772 2005773 2005774 2005775 2005776 2005777 2005778 2005779 2005780 2005781 2005782 2005783 2005784 2005785 2005786 2005787 2005788 2005789
+g	Dvergan Ceremonial Helm	1985778 1985779 1985780 1985781 1985782 1985783 1985784 1985785 1985787 1985789 1985790 1985791 1985792 1985793 1985794 1985795 1985796 1985797
+g	Dvergan Chausses	1985834 1985835 1985836 1985837 1985838 1985839 1985840 1985842 1985843 1985844 1985845 1985846 1985847 1985848 1985849 1985850 1985851 1985853
+g	Dvergan Cuirass	1985798 1985799 1985800 1985801 1985802 1985803 1985804 1985805 1985806 1985807 1985808 1985809 1985810 1985811 1985812 1985813 1985814 1985815
+g	Dvergan Emerald	2006362 2006364 2006365 2006367 2006368 2006369 2006370 2006371 2006372 2006373 2006374 2006375 2006377 2006378 2006379 2006380 2006381 2006382
+g	Dvergan Gauntlets	1985816 1985817 1985818 1985819 1985820 1985821 1985822 1985823 1985824 1985825 1985826 1985827 1985828 1985829 1985830 1985831 1985832 1985833
+g	Dvergan Greaves	1985854 1985855 1985856 1985857 1985858 1985859 1985860 1985861 1985862 1985863 1985864 1985865 1985866 1985867 1985868 1985869 1985870 1985871
+g	Dvergan Kite Shield	1994204 1994205 1994206 1994207 1994208 1994209 1994210 1994211 1994212 1994213 1994214 1994215 1994216 1994217 1994218 1994219 1994220 1994221
+g	Dvergan Swords	1992742 1992743 1992744 1992745 1992746 1992747 1992748 1992749 1992750 1992751 1992752 1992753 1992754 1992755 1992756 1992757 1992758 1992759
+g	Eagonn's Chausses	551034
+g	Eagonn's Crested Helm	551016
+g	Eagonn's Cuirass	551049
+g	Eagonn's Gauntlets	551001
+g	Eagonn's Greaves	550986
+g	Earthcrushers	711501 1896364 1896365 1896366 1896367 1896368
+g	Earthgavel	421956 1572322
+g	Ebony Buckler	563345 1691339 1691340 1691341 1908256 1908259 1908260
+g	Ebony Longbow	264964 543335 543336 543337 1906464 1906467 1906468
+g	Ebony Sceptre	618976 619052 619075 1609006 1609007 1609008 1609009 1609010 1609011 1906635 1906639 1906640
+g	Ebony Staff	472645 472845 472864 543371 543372 543383 543384 543395 543396 1906721 1906725 1906726
+g	Electric Band	1360015
+g	Electrifying Chakrams of Bloodletting	1906582
+g	Electrifying Daggers of Precision	1906428
+g	Electrifying Faeblades of Impaling	1906516
+g	Electrifying Greatsword of the Mystic	1906338
+g	Electrifying Hammer	1906377
+g	Electrifying Longbow	1906469
+g	Electrifying Longsword of Impaling	1904990
+g	Electrifying Sceptre of Bloodletting	1906646
+g	Electrifying Staff of Bloodletting	1906732
+g	Electrifying Staff of the Perfectionist	2672253
+g	Elite Tuatha Chausses	1523714
+g	Elite Tuatha Cuirass	1523715
+g	Elite Tuatha Gauntlets	1523712
+g	Elite Tuatha Greaves	1523711
+g	Elite Tuatha Helm	1523713
+g	Ellisan Boots	712184
+g	Elm Buckler	563335 1691333 1691334 1908235
+g	Elm Longbow	264956 543327 543328 1906443
+g	Elm Sceptre	618967 619061 619084 1608988 1608989 1608990 1608991 1608992 1608993 1906605 1906609
+g	Elm Staff	472636 472854 472873 543363 543364 543375 543376 543387 543388 1906693 1906697
+g	Elund's Ring	1541238
+g	Emboldening Chakrams of Maiming	1846002
+g	Emboldening Greatsword	1836997
+g	Emboldening Hammer of Daybreak	1906353
+g	Emboldening Longsword of Craft	1904887
+g	Emperor's Cowl	2672204
+g	Emperor's Gloves of Tempering	2672187
+g	Emperor's Kite Shield of the Tsunami	2672296
+g	Emperor's Talisman of Inceneration	1908226
+g	Enconeg's Ring	534301
+g	Ender's Fire	1684122
+g	Enduring Boots of Ice Warding	1908163
+g	Enduring Cuirass of Annihilating	1908078
+g	Enduring Cuirass of Eradicating	1908066
+g	Enduring Gloves	1907889
+g	Enduring Greaves	1908166
+g	Enduring Greaves of Ice Warding	1908174
+g	Enduring Handwraps of the Indomitable	1907886
+g	Enduring Helm	1908013
+g	Enduring Hood	1908006 1908020
+g	Enduring Hood of Ice Warding	1908010
+g	Energizing Signet	667547
+g	Enforcerer's Sceptre	1906632
+g	Engraved Varani Daggers	1485791
+g	Enke's Cowl	551180
+g	Enke's Handwraps	551164
+g	Enke's Robe	551212
+g	Enke's Shoes	551148
+g	Enkindler	712198
+g	Ergel's Luxurious Legwear	1747543
+g	Erosive Daggers	1906394
+g	Erosive Longbow	1906439
+g	Esharra's Song	585986
+g	Ethene's Tear	2081159 2081697 2081698 2081699 2081700 2081701 2081702 2081703 2081704 2081705 2081706 2081707 2081709 2081711
+g	Ethenian Knot	2080586 2080587 2080588 2080589 2080590 2080592 2080593 2080595 2080596 2080598 2080599 2080600 2080601 2080602
+g	Evalyne's Ring	1729923
+g	Everlasting Greaves of Fire Aversion	1843603
+g	Exceptional Buckler of the Poisoner	1843814
+g	Eye	1992296 1992297 1992298 1992300 1992301 1992302 1992303 1992304 1992305 1992306 1992307 1992308 1992309 1992310 1992311 1992312 1992313 1992314
+g	Eye of Flame	1358205
+g	Eye of Lupoku	2025581 2079474 2079475 2079476 2079477 2079478 2079479 2079480 2079481 2079482 2079483 2079484 2079485 2079486
+g	Eye of the Storm	1360019
+g	Eyes of Tirnoch	1751475
+g	Fae Clasp	1358198
+g	Fae Summer Shield	595464
+g	Faeblades of Annihilating	1906508
+g	Faeblades of Eradicating	1906496
+g	Faeblades of Hemorrhaging	1906491
+g	Faeblades of Impaling	1906514
+g	Faeblades of Luck	1906482
+g	Faeblades of Perforation	1906488
+g	Faeblades of Puncturing	1906479
+g	Faeblades of Ravening	1906500
+g	Faeblades of Song	585971 721134 721137 721138 721141 1756399 1756400
+g	Faecrafted Ring	1360024
+g	Fallenstar	2023828 2062413 2062414 2062416 2062418 2062420 2062422 2062425 2062426 2062428 2062430 2062432 2062434 2062436
+g	Family Ring	1992137
+g	Fangs of Aodh	585974
+g	Farak's Pummelers	711980
+g	Farmer's Shirt	681340
+g	Farmer's Shoes	681342 2038517
+g	Farmer's Trousers	681341
+g	Fate's Arbor	1911305
+g	Fate's Brand	1911300
+g	Fate's Curve	1911302
+g	Fate's Edge	1911299
+g	Fate's Eyes	1911307
+g	Fate's Hand	712223
+g	Fate's Mallet	1911301
+g	Fate's Needles	1911304
+g	Fate's Scours	1911303
+g	Fate's Stem	1911306
+g	Ferox	585920
+g	Fervent Cowl of Winter	1843647
+g	Fervent Cuirass of Ice Hindrance	1843634
+g	Fervent Gauntlets of the Indomitable	1843631
+g	Fervor	585924
+g	Fierol	2671705 2671724 2671725 2671726
+g	Fine A Cursed Helm	521151
+g	Fine Ash Buckler	563343
+g	Fine Ash Longbow	264962
+g	Fine Ash Sceptre	618974 619054 619077
+g	Fine Ash Staff	472641 472847 472866
+g	Fine Azurite Chakrams	1268280 1289871 1289890
+g	Fine Azurite Chausses	261748
+g	Fine Azurite Cuirass	255453
+g	Fine Azurite Daggers	489726
+g	Fine Azurite Faeblades	366744
+g	Fine Azurite Gauntlets	261065
+g	Fine Azurite Greatsword	559472
+g	Fine Azurite Greaves	262019
+g	Fine Azurite Hammer	265102
+g	Fine Azurite Helm	256391
+g	Fine Azurite Kite Shield	563289
+g	Fine Azurite Longsword	264004
+g	Fine Birch Buckler	563333
+g	Fine Birch Longbow	264953
+g	Fine Birch Sceptre	618965 619063 619086
+g	Fine Birch Staff	472502 472856 472875
+g	Fine Boiled Leather Armor	530674
+g	Fine Boiled Leather Boots	530678
+g	Fine Boiled Leather Gloves	530677
+g	Fine Boiled Leather Hood	530676
+g	Fine Boiled Leather Leggings	530675
+g	Fine Bronze Talisman	563352 1381691 1381721
+g	Fine Chainmail Chausses	261741
+g	Fine Chainmail Cuirass	255447
+g	Fine Chainmail Gauntlets	261050
+g	Fine Chainmail Greaves	262012
+g	Fine Chainmail Helm	256384
+g	Fine Copper Talisman	563349 1381694 1381724
+g	Fine Cotton Cowl	256406
+g	Fine Cotton Handwraps	261093
+g	Fine Cotton Robes	256185
+g	Fine Cotton Shoes	262034
+g	Fine Crown of Sorrow	546548
+g	Fine Dreadscale Armor	530629
+g	Fine Dreadscale Boots	530633
+g	Fine Dreadscale Gloves	530632
+g	Fine Dreadscale Hood	530631
+g	Fine Dreadscale Leggings	530630 1908125
+g	Fine Ebony Buckler	563346
+g	Fine Ebony Longbow	264965
+g	Fine Ebony Sceptre	618977 619051 619074
+g	Fine Ebony Staff	472644 472844 472863
+g	Fine Elm Buckler	563336
+g	Fine Elm Longbow	264955
+g	Fine Elm Sceptre	618968 619060 619083
+g	Fine Elm Staff	472635 472853 472872
+g	Fine Gold Talisman	563359 1381685 1381715
+g	Fine Hexweave Cowl	256415
+g	Fine Hexweave Handwraps	261113
+g	Fine Hexweave Robes	256195
+g	Fine Hexweave Shoes	262043
+g	Fine Iron Chakrams	1268286 1289877 1289884
+g	Fine Iron Chausses	261738
+g	Fine Iron Cuirass	255443
+g	Fine Iron Daggers	489722
+g	Fine Iron Faeblades	366740
+g	Fine Iron Gauntlets	260589
+g	Fine Iron Greatsword	559484
+g	Fine Iron Greaves	262009
+g	Fine Iron Hammer	265099
+g	Fine Iron Helm	572902
+g	Fine Iron Kite Shield	563283
+g	Fine Iron Longsword	263997
+g	Fine Leather Armor	530689
+g	Fine Leather Boots	530693
+g	Fine Leather Gloves	530692
+g	Fine Leather Hood	530691
+g	Fine Leather Leggings	530690
+g	Fine Linen Cowl	256409
+g	Fine Linen Handwraps	261096
+g	Fine Linen Robes	256188
+g	Fine Linen Shoes	262037
+g	Fine Mitharan Dreadscale Armor	2671582 2672088 2672089 2672090 2672091
+g	Fine Mitharan Dreadscale Boots	2671586 2672076 2672077 2672078
+g	Fine Mitharan Dreadscale Gloves	2671585 2672079 2672080 2672081
+g	Fine Mitharan Dreadscale Hood	2671584 2672082 2672083 2672084
+g	Fine Mitharan Dreadscale Leggings	2671583 2672085 2672086 2672087
+g	Fine Mitharan Ebony Buckler	2671611
+g	Fine Mitharan Ebony Longbow	2671086 2672110 2672111 2672112
+g	Fine Mitharan Ebony Sceptre	2671088 2671089 2671090 2672092 2672093 2672094 2672095 2672096 2672097
+g	Fine Mitharan Ebony Staff	2671091 2671092 2671093 2672125 2672126 2672127 2672128 2672129 2672130
+g	Fine Mitharan Platinum Talisman	2671606 2671607 2671608
+g	Fine Mitharan Prismere Chakrams	2671081 2671082 2671083 2672098 2672099 2672100 2672101 2672102 2672103
+g	Fine Mitharan Prismere Chausses	2671578 2672146 2672147 2672148
+g	Fine Mitharan Prismere Cuirass	2671577 2672149 2672150 2672151 2672152
+g	Fine Mitharan Prismere Daggers	2671084 2672104 2672105 2672106
+g	Fine Mitharan Prismere Faeblades	2671087 2672073 2672074 2672075
+g	Fine Mitharan Prismere Gauntlets	2671580 2672140 2672141 2672142
+g	Fine Mitharan Prismere Greatsword	2671095 2672134 2672135 2672136
+g	Fine Mitharan Prismere Greaves	2671581 2672137 2672138 2672139
+g	Fine Mitharan Prismere Hammer	2671085 2672107 2672108 2672109
+g	Fine Mitharan Prismere Helm	2671579 2672143 2672144 2672145
+g	Fine Mitharan Prismere Kite Shield	2671614
+g	Fine Mitharan Prismere Longsword	2671094 2672131 2672132 2672133
+g	Fine Mitharan Spiritweave Cowl	2671588 2672119 2672120 2672121
+g	Fine Mitharan Spiritweave Handwraps	2671589 2672116 2672117 2672118
+g	Fine Mitharan Spiritweave Robes	2671587 2672072 2672122 2672123 2672124
+g	Fine Mitharan Spiritweave Shoes	2671590 2672113 2672114 2672115
+g	Fine Oak Buckler	563339
+g	Fine Oak Longbow	264959
+g	Fine Oak Sceptre	618971 619057 619080
+g	Fine Oak Staff	472638 472850 472869
+g	Fine Platinum Talisman	563362 1381682 1381712
+g	Fine Prismere Chakrams	1268274 1289865 1289896
+g	Fine Prismere Chausses	261755
+g	Fine Prismere Cuirass	255459
+g	Fine Prismere DEV Fancy Foam Daggers	1413287
+g	Fine Prismere Daggers	489732
+g	Fine Prismere Faeblades	366750
+g	Fine Prismere Gauntlets	261074
+g	Fine Prismere Greatsword	559460
+g	Fine Prismere Greaves	262025
+g	Fine Prismere Hammer	265111
+g	Fine Prismere Helm	256397
+g	Fine Prismere Kite Shield	563330
+g	Fine Prismere Longsword	264010
+g	Fine Silk Cowl	256412
+g	Fine Silk Handwraps	261108
+g	Fine Silk Robes	256191
+g	Fine Silk Shoes	262040
+g	Fine Silver Talisman	563356 1381688 1381718
+g	Fine Spiritweave Cowl	529698
+g	Fine Spiritweave Handwraps	529699
+g	Fine Spiritweave Robes	529696
+g	Fine Spiritweave Shoes	529700
+g	Fine Steel Chakrams	1268283 1289874 1289887
+g	Fine Steel Chausses	261744
+g	Fine Steel Cuirass	255450
+g	Fine Steel Daggers	489723
+g	Fine Steel Faeblades	366741
+g	Fine Steel Gauntlets	261056
+g	Fine Steel Greatsword	559479
+g	Fine Steel Greaves	262015
+g	Fine Steel Hammer	265103
+g	Fine Steel Helm	256387
+g	Fine Steel Kite Shield	563284
+g	Fine Steel Longsword	264001
+g	Fine Studded Leather Armor	530659
+g	Fine Studded Leather Boots	530663
+g	Fine Studded Leather Gloves	530662
+g	Fine Studded Leather Hood	530661
+g	Fine Studded Leather Leggings	530660 1908104 1908107
+g	Fine Sylvanite Chakrams	1268277 1289868 1289893
+g	Fine Sylvanite Chausses	261751
+g	Fine Sylvanite Cuirass	255456
+g	Fine Sylvanite Daggers	489729
+g	Fine Sylvanite Dauntless Greaves	505512
+g	Fine Sylvanite Faeblades	366747
+g	Fine Sylvanite Gauntlets	261070
+g	Fine Sylvanite Greatsword	559466
+g	Fine Sylvanite Greaves	262022
+g	Fine Sylvanite Hammer	265108
+g	Fine Sylvanite Helm	256394
+g	Fine Sylvanite Kite Shield	563325
+g	Fine Sylvanite Longsword	264007
+g	Fine Sylvanite Seeker's Hauberk	505521
+g	Fine Trollhide Armor	530644
+g	Fine Trollhide Boots	530648
+g	Fine Trollhide Gloves	530647
+g	Fine Trollhide Hood	530646
+g	Fine Trollhide Leggings	530645 1908113 1908116
+g	Fist of Kreios	585943
+g	Fjarell	585938
+g	Flameblade	585917
+g	Flametongue	533492
+g	Flameward Gauntlets	711978
+g	Flawless Armor of Bloodthirst	1843621
+g	Flawless Boots	2672199
+g	Flawless Cuirass of the Precisionist	2672166
+g	Flawless Gauntlets of Coagulation	1907884
+g	Flawless Helm of Fire Warding	1908009
+g	Flawless Helm of the Indomitable	1908021
+g	Flawless Robes	2672201
+g	Flawless Shoes of Mysticism	1843638
+g	Flimsy Greaves	1807271
+g	Flint's Hunting Gloves	712191
+g	Flotsam Chakrams	1993965 1993966 1993967 1993968 1993969 1993971 1993973 1993974 1993975 1993976 1993977 1993978 1993979 1993980 1993981 1993982 1993983 1993984
+g	Fortune	585929
+g	Fostering Sceptre of the Deluge	1906608
+g	Frigid Chakrams	1845998
+g	Frigid Daggers	1836151
+g	Frigid Faeblades	1836907
+g	Frigid Hammer	1836825
+g	Frigid Longsword	1836936
+g	Frissel Band	1360021
+g	Frost Hammer	1758023
+g	Frostbite	559505
+g	Frostblade	585914
+g	Frosted Hammer	1906349
+g	Frosted Sceptre	1906603
+g	Frostmoon	1358201
+g	Frostreaver Gauntlets	711982
+g	Frostrobes	712238
+g	Frostwatcher	443492
+g	Frostweave Cowl	551172
+g	Frostweave Handwraps	551156
+g	Frostweave Robes	551204
+g	Frostweave Shoes	551140
+g	Frozen Faeblades of the Blizzard	1836926
+g	Frozen Hammer of the Avalanche	1836839
+g	Frozen Longbow	1906461
+g	Frozen Longsword of Ravening	1904958
+g	Frozen Sceptre of the Blizzard	1843065
+g	Fulmin Ring	1360032
+g	Fury	1995103 1995104 1995105 1995106 1995107 1995108 1995109 1995110 1995111 1995112 1995113 1995114 1995115 1995116 1995117 1995118 1995119 1995120
+g	Gabriel's Shield	595458
+g	Gaea's Chausses	551032
+g	Gaea's Cuirass	551047
+g	Gaea's Gauntlets	550999
+g	Gaea's Greaves	550984
+g	Gaea's Helm	551014
+g	Galen's Mitt	711984
+g	Galvanizing Hammer of Bloodletting	2672217
+g	Galvanizing Longbow	2672247
+g	Gauntlets	536407
+g	Gauntlets of Arland	711986 1757874 1757875 1757876 1757877 1757878 1757879 1757880 1757881 1757882 1757883 1757884 1757885 1757886 1757887 1757888 1757889 1757890 1757891
+g	Gauntlets of Bolgans' Bane	531517 1933326 1933327 1933328 1933329 1933330 1933331 1933332 1933333 1933334
+g	Gauntlets of Helius	550994 1821421
+g	Gauntlets of Ice Warding	1907888
+g	Gauntlets of Jottun Strength	711981
+g	Gauntlets of Precision	2672172
+g	Gauntlets of Preservation	1907868
+g	Gauntlets of the Crucible	550998
+g	Gauntlets of the Elixir	1907876
+g	Gauntlets of the Faehunter	550997
+g	Gauntlets of the Legion	550992
+g	Gauntlets of the Martyr	550993
+g	Gem Cutting Handwraps	476376
+g	Gentleman's Courtesy	712012 1757838 1757839 1757840 1757841 1757842 1757843 1757844 1757845 1757846 1757847 1757848 1757849 1757850 1757851 1757852 1757853 1757854 1757855
+g	Gentleman's Favor	1328416 1757856 1757857 1757858 1757859 1757860 1757861 1757862 1757863 1757864 1757865 1757866 1757867 1757868 1757869 1757870 1757871 1757872
+g	Gerstotad	585933
+g	Glacial Chakrams	1906566
+g	Glacial Chakrams of the Blizzard	1846007
+g	Glacial Daggers of Bloodshed	1906420
+g	Glacial Faeblades of Devouring	1906505
+g	Glacial Greatsword	1906327 1906336
+g	Glacial Hammer of Gloom	1906371
+g	Glacial Sceptre	1906623
+g	Glacial Sceptre of the Avalanche	1906633
+g	Glacial Staff	1843047 1906716
+g	Gloamfrost	1684120
+g	Gloves	536411
+g	Gloves of Efficiency	1907881
+g	Gloves of Fire Aversion	1907865
+g	Gloves of Fury	2025450 2077193 2077194 2077195 2077196 2077198 2077199 2077200 2077201 2077202 2077203 2077204 2077205 2077206
+g	Gloves of Justice	551078
+g	Gloves of Ozzie	551077
+g	Gloves of Sorrow	551167 1933944 1933945 1933946 1933947 1933948 1933950 1933952 1933954 1933956
+g	Gloves of the Ascendant	551080
+g	Gloves of the Wanderer	551075
+g	Gnomish Energy Band	1360017
+g	Gold Amulet	419986
+g	Gold Band	439133
+g	Gold Medallion	419985
+g	Gold Necklace	419984
+g	Gold Ring	439134
+g	Gold Signet	439132
+g	Gold Talisman	563358 1381686 1381716 1691583 1691584 1691585 1691586 1691587 1691588 1691589 1691590 1691591 1908205 1908206 1908209 1908210
+g	Gorgra	2671620 2671642 2671643 2671644
+g	Grasp of the Dark Empyrean	1550764 1933079 1933080 1933081 1933082 1933083 1933084 1933085 1933086 1933087 1933088
+g	Greatsword	684690
+g	Greatsword of Amplitude	1906332
+g	Greatsword of Eradicating	1906324
+g	Greatsword of Intensity	1906328
+g	Greatsword of Lyria	2672229 2672230
+g	Greatsword of Madness	2672228
+g	Greatsword of Puncturing	1906307
+g	Greatsword of Ravaging	1906317
+g	Greatsword of Voracity	1906314
+g	Greaves	536406
+g	Greaves of Bolgans' Bane	531599 1933335 1933336 1933337 1933338 1933339 1933340 1933341 1933342 1933343
+g	Greaves of Fire Hindrance	1908146
+g	Greaves of Fire Shield	1908134
+g	Greaves of Har'bah	550980
+g	Greaves of Helius	550979 1821422
+g	Greaves of the Crucible	550983
+g	Greaves of the Faehunter	550982
+g	Greaves of the Legion	550977
+g	Greaves of the Martyr	550978
+g	Grounded Boots	711494
+g	Hailstorm	585957
+g	Haldebier's Blade	578491 585928 1757622 1757623 1757624 1757625 1757626
+g	Hammer of Breadth	1906356
+g	Hammer of Eradicating	1906365
+g	Hammer of Execution	1906369
+g	Hammer of Ferocity	1906374
+g	Hammer of Luck	1906350
+g	Hands of the Mimic	1988034 1988035 1988036 1988037 1988038 1988039 1988040 1988041 1988042 1988043 1988044 1988045 1988046 1988047 1988048 1988049 1988050 1988051
+g	Handwraps	536416
+g	Handwraps of Clotting	1907878
+g	Handwraps of Fire Warding	2672206
+g	Handwraps of Ice Shield	1907858
+g	Handwraps of Lightning Warding	1907890
+g	Handwraps of Madness	2672214
+g	Handwraps of Seasons	551162
+g	Handwraps of the Deep	1984936 1984937 1984938 1984940 1984941 1984942 1984943 1984944 1984945 1984946 1984947 1984948 1984949 1984950 1984951 1984952 1984953 1984954
+g	Handwraps of the Divine Grasp	551165
+g	Handwraps of the Elixir	1907894 2672210
+g	Handwraps of the Hardy	1907870
+g	Harbinger's Cowl	551175
+g	Harbinger's Handwraps	551159
+g	Harbinger's Shoes	551143
+g	Harbinger's Talisman	1908195
+g	Harbinger's Vestments	551207
+g	Hardened Greaves	1843590
+g	Hardened Helm of Flaying	1907985
+g	Hardened Kite Shield of the Antivenin	1908273
+g	Hardened Leggings of the Hale	1908098
+g	Hardened Shoes of the Hale	1908140
+g	Hauberk of the Tormentor	421871
+g	Havoc	1509098 1757639 1757640 1757641 1757642 1757643 1757645
+g	Heart of Ember	585940
+g	Heartpins	585975 1605878
+g	Heartstone	603345 1307630 1509124
+g	Heartstring	1718569
+g	Hearty Ring	1908302
+g	Hearty Talisman	1908188
+g	Helius' Aim	585961
+g	Hellbane	585926 1756390 1756391 1756392 1756393 1756394 1799102
+g	Helm	536427 688461 688462
+g	Helm of Bolgans' Bane	531499 1933353 1933354 1933355 1933356 1933357 1933358 1933359 1933360 1933361
+g	Helm of Helius	551009 1821420
+g	Helm of Hideous Visage	541389 711995 1757892 1757893 1757894 1757895 1757896
+g	Helm of Ice Warding	2672160
+g	Helm of Ward Rede	551010
+g	Helm of the Coast	711994 1773822 1773823 1773824 1773826 1773827 1773828
+g	Helm of the Copperhead	1907989
+g	Helm of the Crucible	551013
+g	Helm of the Durek	711987
+g	Helm of the Faehunter	551012
+g	Helm of the Legion	551007
+g	Helm of the Martyr	551008
+g	Hengerings	2023840 2069942 2069944 2069946 2069949 2069951 2069952 2069954 2069957 2069959 2069960 2069963 2069964 2069967
+g	Hero's Amulet of Tempering	1917865
+g	Hero's Helm of Fire Warding	2672175
+g	Hero's Leggings	2672183
+g	Hexweave Cowl	256414 547017 547018 547019 1908005
+g	Hexweave Handwraps	261111 547002 547003 547004 1907875 1907879
+g	Hexweave Robes	256193 547029 547030 547031 547032 1908061 1908080
+g	Hexweave Shoes	262042 546998 546999 547000 1908153 1908157
+g	High Priest's Seal	1360028
+g	Hironar Pendant	1358197
+g	Hode's Jerkin	712207
+g	Honor	712005
+g	Hood	536412
+g	Hood of Amplitude	2672185
+g	Hood of Fire Attenuation	1908002
+g	Hood of Fire Hindrance	1907994
+g	Hood of Fury	2025438 2077152 2077153 2077154 2077155 2077156 2077157 2077158 2077159 2077160 2077161 2077162 2077163 2077164
+g	Hood of Lightning Aversion	1907990
+g	Hood of Luck	1907982
+g	Hood of Madness	2672190
+g	Hood of the Elixir	1908014
+g	Hood of the Viper	1908008
+g	Hope of the Fatesworn Chausses	2671372 2671538 2671543 2671548
+g	Hope of the Fatesworn Cuirass	2671369 2671539 2671544 2671549
+g	Hope of the Fatesworn Gauntlets	2671370 2671536 2671541 2671546
+g	Hope of the Fatesworn Greaves	2671371 2671535 2671540 2671545
+g	Hope of the Fatesworn Helm	2671368 2671537 2671542 2671547
+g	Hope of the Fatesworn Ring	2671713
+g	Hopestone	1358193
+g	Hoplon	2025580 2079209 2079210 2079211 2079212 2079213 2079215 2079216 2079217 2079218 2079219 2079220 2079221 2079222
+g	House of Ballads Gloves	551166 1933410 1933413 1933414 1933415 1933416 1933417 1933418
+g	House of Ballads Hood	551182 1933419 1933420 1933421 1933422 1933423 1933424 1933425
+g	House of Ballads Robes	551214 1933426 1933427 1933428 1933429 1933430 1933431 1933432
+g	House of Ballads Shield	595462 687359 687365 687371 687377 687383
+g	House of Ballads Slippers	551150 1933401 1933402 1933403 1933404 1933405 1933406 1933407
+g	Humble Staff	585979
+g	Hunter's Faeblades	1836901
+g	Hunter's Longbow	1836855
+g	Huntsmaster's Regalia	712211
+g	Hypnotic Shock	443714
+g	Imminent Boots	1911450
+g	Imminent Cap	1911446
+g	Imminent Gloves	1911448
+g	Imminent Leggings	1911449
+g	Imminent Vest	1911447
+g	Impenetrable Buckler of Tempering	1908254
+g	Impenetrable Kite Shield of Tempering	1908291
+g	Impenetrable Talisman of the Indomitable	1908216
+g	Impregnable Talisman of Winter	1908227
+g	Incinerating Daggers	1836174
+g	Incinerating Faeblades of the Inferno	1836929
+g	Incinerating Greatsword	1906323
+g	Incinerating Hammer of Ravening	1906362
+g	Incinerating Hammer of the Inferno	1836845
+g	Incinerating Longsword	1904963
+g	Incinerating Sceptre of the Inferno	1843063
+g	Indestructible Armor of Putrefaction	1843608
+g	Indestructible Cowl of the Precisionist	1843623
+g	Indestructible Gauntlets	1907864
+g	Indestructible Greaves	1908142
+g	Indestructible Helm of Shelter	1843625
+g	Indomitable	712009
+g	Infected Daggers	1906407
+g	Infernal Helm	1933021
+g	Infusing Chakrams	1906579
+g	Infusing Handwraps of Lightning Warding	1907898
+g	Infusing Sceptre	1906643
+g	Infusing Sceptre of Gloom	1843068
+g	Infusing Sceptre of the Storm	1906620
+g	Infusing Shoes	1908172
+g	Infusing Staff	1906729
+g	Ingenious Amulet of Sanctuary	1917866
+g	Ingenious Boots of Preservation	1843639
+g	Ingenious Buckler	1908262
+g	Ingenious Buckler of Winter	1908263
+g	Ingenious Cowl of Lightning Warding	1908011
+g	Ingenious Cowl of Mysticism	1843610
+g	Ingenious Daggers of Clarity	2672236
+g	Ingenious Hammer	2672221
+g	Ingenious Helm of Ice Hindrance	1843612
+g	Ingenious Helm of the Hammerlord	1843637
+g	Ingenious Hood of the Precisionist	1843611
+g	Ingenious Kite Shield of the Elixir	1908300
+g	Ingenious Robes of Shelter	1843632
+g	Ingenious Sceptre of Bloodletting	2672260
+g	Ingenious Sceptre of the Storm	1843062
+g	Ingenious Talisman	1908219
+g	Ingenious Talisman of the Precisionist	1843826
+g	Innervating Armor	1908077
+g	Innervating Boots	2672194
+g	Innervating Buckler of Obliterating	2672298
+g	Innervating Gauntlets	2672167
+g	Innervating Helm	2672165
+g	Innervating Shoes of the Perfectionist	2672207
+g	Innervating Talisman of the Blizzard	2672303
+g	Invader's Chakrams of Ravaging	1846003
+g	Invader's Staff	1843032
+g	Invigorating Daggers	1836165
+g	Invisible Ken's Ring	2671706 2671727 2671728 2671729
+g	Irion's Wedding Band	1663179
+g	Iron Chakrams	1268287 1289878 1289883 1608837 1608838 1608839 1906536 1906537 1906538 1906539
+g	Iron Chausses	261737 547199 1908091 1908093
+g	Iron Cuirass	255442 547200 1908034 1908037
+g	Iron Daggers	489721 543302 1906396
+g	Iron Faeblades	366739 543338 1605836 1906478 1906480
+g	Iron Gauntlets	260578 547198 1907852
+g	Iron Greatsword	559485 559486 1906304 1906306
+g	Iron Greaves	262008 547197 1908130
+g	Iron Hammer	264728 543314 1906346 1906348
+g	Iron Helm	572903 572915 1907977
+g	Iron Kite Shield	563282 1691395 1908266 1908267 1908268
+g	Iron Longsword	263996 518196 1904863 1904876
+g	Ivory Staff	585990 1756233 1756234 1756235 1756236 1756238
+g	Jade Band	1360026
+g	Jade Totem	1358195
+g	Jolting Daggers of Expansion	1836171
+g	Jolting Daggers of Wizadry	1906411
+g	Jolting Faeblades of the Storm	1906494
+g	Jolting Faeblades of the Tempest	1836932
+g	Jolting Hammer	1906364
+g	Jolting Hammer of the Gale	1906361
+g	Jolting Hammer of the Tempest	1836851
+g	Jolting Longbow of Eradicating	1906453
+g	Jolting Longsword of Bloodshed	1904957
+g	Jolting Longsword of Gloom	1904976
+g	Jolting Sceptre	1843061
+g	Jolting Sceptre of the Tempest	1843067
+g	Jottun War Beads	419229
+g	Judgment	1718571
+g	Juggernaut Chausses	712002
+g	Juggernaut's Buckler	2672299
+g	Juggernaut's Chausses	2672173
+g	Juggernaut's Gauntlets	1843606
+g	Juggernaut's Greatsword of Horror	1837003
+g	Juggernaut's Helm of Diminishing	1843649
+g	Juggernaut's Kite Shield	1908297
+g	Juggernaut's Kite Shield of the Indomitable	1843820
+g	Juggernaut's Talisman of Craft	1843812
+g	Juggernaut's Talisman of Fire Hindrance	1843816
+g	Katalepsis	586004
+g	Kellerac's Sword	1509099 1757646 1757647 1757648 1757649 1757650 1773399 1773400 1773401 1773402 1773403 1773404
+g	Keloren's Messenger	585956
+g	Kentigan's Respite	712206 1756348 1756349 1756350 1756351 1756352 1756353 1756354 1756355 1756356 1756357 1756358 1756359 1756360 1756361 1756362 1756363 1756364
+g	Kentigan's Shadow	712200 1756316 1756317 1756318 1756319 1756320 1756321 1756322 1756323 1756324 1756325 1756326 1756327 1756328 1756329 1756330 1756331 1756332
+g	Kerrod's Chausses	551033
+g	Kerrod's Cuirass	551048
+g	Kerrod's Gauntlets	551000
+g	Kerrod's Greaves	550985
+g	Kerrod's Helm	551015
+g	Kestrel	2671054 2671108 2671109 2671110
+g	Kezar's Vice	573814
+g	Khas-ti's Helm	711990
+g	Khleran's Sceptre	585998 1761940 1761941 1761942 1761943 1761944
+g	King's Armor of Rancidness	1908067
+g	King's Boots of Fire Warding	1908175
+g	King's Chausses	1908119
+g	King's Gloves	1907893
+g	King's Hood	1908018
+g	King's Hood of Coagulation	1908022
+g	King's Kite Shield	1908293
+g	Kingly Shield	595460
+g	Kite Shield of Clotting	1908284
+g	Kite Shield of Dismay	1908276
+g	Kite Shield of Fire Shield	1908270
+g	Kite Shield of Freezing	1908288
+g	Kite Shield of Lightning Warding	1908294
+g	Kite Shield of Protection	1908278
+g	Kite Shield of the Indomitable	1908298
+g	Knight's Armor	1908051
+g	Knight's Boots of Craft	1843602
+g	Knight's Buckler of Preservation	1843819
+g	Knight's Helm	1907993
+g	Knight's Kite Shield of Phasing	1843815
+g	Kollossae Mantle	2025375 2073150 2073151 2073152 2073153 2073154 2073155 2073156 2073157 2073158 2073159 2073160 2073161 2073162
+g	Kollossae Medallion	2080632 2081108 2081109 2081110 2081111 2081112 2081114 2081115 2081116 2081117 2081119 2081120 2081121 2081122
+g	Kollossae Sandals	2025381 2074423 2074424 2074425 2074426 2074427 2074428 2074429 2074430 2074431 2074432 2074433 2074434 2074436
+g	Kollossae's Blessing	1358202
+g	Labyrinthine	2025582 2079288 2079289 2079290 2079291 2079292 2079293 2079294 2079295 2079296 2079297 2079298 2079299 2079300
+g	Lachlan's Cowl	551177
+g	Lachlan's Handwraps	551161
+g	Lachlan's Robe	551209
+g	Lachlan's Shoes	551145
+g	Last Breath Armor	2671359 2671509 2671514 2671519
+g	Last Breath Boots	2671361 2671505 2671510 2671515
+g	Last Breath Gloves	2671360 2671506 2671511 2671516
+g	Last Breath Hood	2671358 2671507 2671512 2671517
+g	Last Breath Leggings	2671362 2671508 2671513 2671518
+g	Last Breath Ring	2671711
+g	Last Light	595455
+g	Leather Armor	530694 547079 1908035
+g	Leather Boots	530698 547074 1908131
+g	Leather Gloves	530697 547076 1907853
+g	Leather Hood	530696 547077 1907978 1907980
+g	Leather Leggings	530695 547078 1908092
+g	Legacy's End	585944
+g	Leggings	536413
+g	Leggings of Ascendance	2672193
+g	Leggings of Beacons	551109
+g	Leggings of Coagulation	2672198
+g	Leggings of Fury	2025456 2077099 2077101 2077102 2077103 2077104 2077105 2077106 2077107 2077109 2077111 2077112 2077113 2077114
+g	Leggings of Justice	551110
+g	Leggings of the Ascendant	551112
+g	Leggings of the Cobra	2672188
+g	Leggings of the High Seas	1981719 1981720 1981721 1981722 1981723 1981724 1981725 1981726 1981727 1981728 1981729 1981730 1981731 1981732 1981733 1981734 1981735 1981736
+g	Leggings of the Wanderer	551107
+g	Legplates of Kronash	421870
+g	Lewys Tun's Gauntlets	550995
+g	Lifedrinker	585932
+g	Light of the Morning	2671057 2671114 2671115 2671116
+g	Lightning Cage	2023826 2060056 2060060 2060063 2060067 2060071 2060074 2060078 2060081 2060084 2060088 2060092 2060096 2060100
+g	Lightning Rod	2023836 2066632 2066633 2066634 2066635 2066636 2066638 2066639 2066640 2066641 2066642 2066644 2066645 2066647
+g	Linen Cowl	256408 546966 546967 1907988
+g	Linen Handwraps	261095 546964 546965 1907859 1907863
+g	Linen Robes	256187 546970 546971 1908045
+g	Linen Shoes	262036 546962 546963 1908137 1908141
+g	Living Cowl	1987998 1987999 1988000 1988001 1988002 1988003 1988004 1988005 1988006 1988007 1988008 1988009 1988010 1988011 1988012 1988013 1988014 1988015
+g	Ljosalfar Necklace	1358206
+g	Loathsome Chakrams of Flensing	1846009
+g	Loathsome Daggers of the Hammerlord	2672235
+g	Loathsome Faeblades	1906507
+g	Logos	2025584 2079510 2079511 2079512 2079513 2079514 2079515 2079516 2079517 2079518 2079519 2079520 2079521 2079522
+g	Longbow of Annihilating	1906466
+g	Longbow of Bloodletting	1906442
+g	Longbow of Bloodshed	1906456
+g	Longbow of Carnage	1906448
+g	Longbow of Clarity	1906470
+g	Longbow of Lyria	2672249
+g	Longbow of Obliterating	2672250
+g	Longbow of Sundering	1906451
+g	Longbow of the Sage	1906460
+g	Longsword of Bloodletting	1904988
+g	Longsword of Clarity	2672225
+g	Longsword of Cold	682464
+g	Longsword of Eviscerating	2672226
+g	Longsword of Impaling	1904984
+g	Longsword of Perforation	1904890
+g	Longsword of Puncturing	1904879
+g	Longsword of the Sage	1904964
+g	Loop of Meditation	1360034
+g	Lunala's Armor	551130
+g	Lunala's Boots	551066
+g	Lunala's Cap	551098
+g	Lunala's Crescents	2023834 2063389 2063390 2063391 2063392 2063393 2063394 2063395 2063396 2063397 2063398 2063399 2063400 2063401
+g	Lunala's Gloves	551082
+g	Lunala's Leggings	551114
+g	Lunala's Sight	585962
+g	Lunala's Tear	1358210
+g	Luxuria	585931
+g	Lyria's Cowl	551173
+g	Lyria's Handwraps	551157
+g	Lyria's Robes	551205
+g	Lyria's Shoes	551141
+g	Maelstrom	2006214 2006215 2006216 2006217 2006218 2006219 2006220 2006221 2006222 2006223 2006224 2006225 2006226 2006227 2006228 2006229 2006230 2006231
+g	Mage's Chakrams of the Inferno	1906580
+g	Mage's Chausses of Fire Warding	1908124
+g	Mage's Robes	1908072
+g	Mage's Sceptre of the Inferno	1906644
+g	Mage's Staff of the Inferno	1906730
+g	Mage's Talisman of Combustion	1908214
+g	Magnon's Armor	551127
+g	Magnon's Boots	551063
+g	Magnon's Cap	551095
+g	Magnon's Gloves	551079
+g	Magnon's Leggings	551111
+g	Magus' Ring	1908310
+g	Magus' Sceptre	1906616
+g	Magus' Talisman	1843801 1843807
+g	Magus' Talisman of Shelter	1843811
+g	Maiden's Ring	1784385
+g	Main Sword of Primality	2040986
+g	Maisie's Luck	2671708 2671733 2671734 2671735
+g	Major Buckler of Ice Attenuation	1908245
+g	Major Handwraps of the Perfectionist	1843629
+g	Major Kite Shield of Fire Attenuation	1908281
+g	Major Talisman of Shelter	1908203
+g	Makhaira	2023824 2059695 2059696 2059697 2059698 2059699 2059700 2059701 2059702 2059703 2059704 2059705 2059706 2059707
+g	Mala'chim Talisman	595477
+g	Malach's Vest	712209
+g	Malice	2671050 2671102 2671103 2671104
+g	Master's Band of Fortune	1908313
+g	Master's Buckler	1908252
+g	Master's Chakrams	1906562
+g	Master's Chausses	1908110
+g	Master's Kite Shield	1908289
+g	Master's Sceptre of the Avalanche	1906619
+g	Master's Shoes	1908160
+g	Master's Shoes of Lightning Attenuation	1908152
+g	Master's Staff	1906712
+g	Mastercrafted Daggers	1714886
+g	Maze Ring	1360012
+g	Medallion Everlasting	1917858
+g	Medallion of Fire Shield	667553
+g	Medallion of the Blizzard	2672292
+g	Medallion of the Elixir	2672287
+g	Medium's Pendant	564692
+g	Medusa's Grudge	443497
+g	Mercenary's Armor	551120
+g	Mercenary's Boots	551056
+g	Mercenary's Cap	551088
+g	Mercenary's Gloves	551072
+g	Mercenary's Leggings	551104
+g	Merchant's Cap	709010
+g	Merciless	585955
+g	Merciless Faeblades of Eviscerating	2672240
+g	Merciless Longsword	2672227
+g	Merciless Sceptre of Madness	2672258
+g	Merciless Staff of Accuracy	1843046
+g	Mik'hail's Resplendant Gloves	712221
+g	Mindshield	595474
+g	Miraculous Robes	1843582
+g	Mirrorknives	585976
+g	Mitharan Dreadscale Armor	2671325 2671326 2671843 2671844 2671845 2671846
+g	Mitharan Dreadscale Boots	2671313 2671314 2671831 2671832 2671833
+g	Mitharan Dreadscale Gloves	2671316 2671317 2671834 2671835 2671836
+g	Mitharan Dreadscale Hood	2671319 2671320 2671837 2671838 2671839
+g	Mitharan Dreadscale Leggings	2671322 2671323 2671840 2671841 2671842
+g	Mitharan Ebony Buckler	2671610 2671862 2671863 2671864
+g	Mitharan Ebony Longbow	2671013 2671014 2671812 2671813 2671814
+g	Mitharan Ebony Sceptre	2671030 2671031 2671032 2671033 2671034 2671035 2671847 2671848 2671849 2671850 2671851 2671852
+g	Mitharan Ebony Staff	2671039 2671040 2671041 2671042 2671043 2671044 2671868 2671869 2671870 2671871 2671872 2671873
+g	Mitharan Platinum Amulet	2671759
+g	Mitharan Platinum Band	2671701 2671702
+g	Mitharan Platinum Medallion	2671751 2671752
+g	Mitharan Platinum Necklace	2671750
+g	Mitharan Platinum Ring	2671700
+g	Mitharan Platinum Signet	2671723
+g	Mitharan Platinum Talisman	2671603 2671604 2671605 2671853 2671854 2671855 2671856 2671857 2671858 2671859 2671860 2671861
+g	Mitharan Prismere Chakrams	2671021 2671022 2671023 2671024 2671025 2671026 2671800 2671801 2671802 2671803 2671804 2671805
+g	Mitharan Prismere Chausses	2671337 2671338 2671889 2671890 2671891
+g	Mitharan Prismere Cuirass	2671340 2671341 2671892 2671893 2671894 2671895
+g	Mitharan Prismere Daggers	2671010 2671011 2671806 2671807 2671808
+g	Mitharan Prismere Faeblades	2671016 2671017 2671828 2671829 2671830
+g	Mitharan Prismere Gauntlets	2671331 2671332 2671883 2671884 2671885
+g	Mitharan Prismere Greatsword	2671007 2671008 2671877 2671878 2671879
+g	Mitharan Prismere Greaves	2671328 2671329 2671880 2671881 2671882
+g	Mitharan Prismere Hammer	2671001 2671002 2671809 2671810 2671811
+g	Mitharan Prismere Helm	2671334 2671335 2671886 2671887 2671888
+g	Mitharan Prismere Kite Shield	2671613 2671865 2671866 2671867
+g	Mitharan Prismere Longsword	2671004 2671005 2671874 2671875 2671876
+g	Mitharan Spiritweave Cowl	2671307 2671308 2671821 2671822 2671823
+g	Mitharan Spiritweave Handwraps	2671304 2671305 2671818 2671819 2671820
+g	Mitharan Spiritweave Robes	2671310 2671311 2671824 2671825 2671826 2671827
+g	Mitharan Spiritweave Shoes	2671301 2671302 2671815 2671816 2671817
+g	Mortrost	761311 1886113 1886114 1886115 1886116 1886117 1903434 1903435 1903436 1903437 1903438 1903439 1903440 1903441 1903442 1903443 1903444 1903445 1903446
+g	Mysrik's Demise	585996
+g	Mysterious Targa	1994071 1994073 1994074 1994075 1994076 1994077 1994078 1994080 1994081 1994082 1994083 1994084 1994085 1994086 1994087 1994088 1994089 1994090
+g	Mystic Chausses	712001
+g	Mystic Hammer	585946 1602050 1757752 1757753 1757754 1757755 1757756 1757758 1757759 1757760
+g	Nai'mee'an Cowl	712226
+g	Naros Splinter Charm	2080630 2080917 2080918 2080919 2080920 2080921 2080922 2080923 2080924 2080925 2080926 2080927 2080928 2080929
+g	Nature's Gift	1360020
+g	Nature's Kiss	585960
+g	Nearth's Hammer	585945 1896394 1896395 1896396 1896397 1896398
+g	Necklace	536420
+g	Necklace of Eradicating	1917863
+g	Necklace of Fire Hindrance	667551 1917855 1917856
+g	Necklace of Precision	2672290
+g	Necklace of the Perfectionist	2672286
+g	Necklace of the Sage	1917859
+g	Neophyte's Ring	1509137
+g	Nightstone Chausses	2025455 2076580 2076581 2076582 2076583 2076584 2076585 2076586 2076587 2076588 2076589 2076590 2076591 2076592
+g	Nightstone Cuirass	2025443 2076201 2076202 2076203 2076204 2076205 2076206 2076207 2076208 2076209 2076211 2076212 2076213 2076214
+g	Nightstone Gauntlets	2025449 2076656 2076657 2076659 2076660 2076662 2076663 2076664 2076665 2076666 2076669 2076671 2076672 2076673
+g	Nightstone Greaves	2025459 2076825 2076826 2076827 2076828 2076829 2076830 2076831 2076832 2076833 2076834 2076835 2076836 2076837
+g	Nightstone Helm	2025437 2076125 2076126 2076127 2076128 2076129 2076130 2076131 2076132 2076133 2076134 2076136 2076137 2076138
+g	Nightwind Leggings	712202
+g	Niskaru Blade	1989966 1989967 1989968 1989969 1989970 1989971 1989972 1989973 1989974 1989976 1989977 1989978 1989981 1989984 1989986 1989988 1989989 1989990
+g	Noble's Armor of the Indomitable	1843645
+g	Noble's Band of Growth	1908312
+g	Noble's Buckler	1908248
+g	Noble's Chausses	1908109
+g	Noble's Gloves of Lightning Warding	1907885
+g	Noble's Greaves of Fire Attenuation	1908150
+g	Noble's Greaves of Preservation	1843628
+g	Noble's Handwraps of Lightning Hindrance	1843641
+g	Noble's Kite Shield of Displacing	1908282
+g	Noble's Talisman	1908212
+g	Noble's Talisman of Ice Attenuation	1908202
+g	North Wind	2671058 2671117 2671118 2671119
+g	Noxious Armor	1908063
+g	Noxious Longbow	1906450
+g	Noxious Longbow of the Copperhead	1836874
+g	Numbing Greatsword	1906305
+g	Numbing Longsword	1904864
+g	Nyralim's Grace	1509125
+g	Oak Buckler	563338 1691335 1691355 1691356 1908244
+g	Oak Longbow	264958 543329 543330 543331 1906452
+g	Oak Sceptre	618970 619058 619081 1608994 1608995 1608996 1608997 1608998 1608999 1906613 1906617
+g	Oak Staff	472639 472851 472870 543365 543366 543377 543378 543389 543390 1906701 1906705
+g	Obliterating Band of Madness	2672279
+g	Obliterating Chakrams	2672267
+g	Obliterating Hammer	2672220
+g	Obsidian Blades	1992547 1992548 1992549 1992550 1992551 1992552 1992553 1992554 1992555 1992556 1992557 1992558 1992559 1992560 1992561 1992562 1992563 1992564
+g	Obsidian Chausses	711998
+g	Obsidian Sceptre	585997
+g	Ocean's Gift	1981878 1981879 1981880 1981881 1981882 1981883 1981884 1981885 1981886 1981887 1981888 1981889 1981890 1981891 1981892 1981893 1981894 1981895
+g	Officer's Cap	1981945 1981946 1981947 1981948 1981949 1981950 1981951 1981952 1981953 1981954 1981955 1981956 1981957 1981958 1981959 1981960 1981961 1981962
+g	Old Boots	1394265
+g	Old Shoes	1807276
+g	Omniblades	1911341
+g	Oracle's Kite Shield of Night	2672295
+g	Oracle's Medallion of the Warlord	2672283
+g	Order and Chaos	2671053 2671105 2671106 2671107
+g	Orieator's Shield	595473 1756365 1756366 1756367 1756368 1756369
+g	Oristhimos	586005
+g	Outlaw's Faeblades of Radiance	2672241
+g	Outlaw's Hammer	2672216
+g	Outlaw's Longbow of Madness	2672251
+g	Outlaw's Sceptre of the Seer	2672259
+g	Overwhelming Medallion of Shelter	1917862
+g	Paladin's Chakrams	1906567
+g	Paladin's Chausses	1908112
+g	Paladin's Cuirass	1908058
+g	Paladin's Helm	1908001
+g	Paladin's Staff	1906717
+g	Paling Wand	1253121
+g	Paragon's Chakrams of Precision	2672266
+g	Paragon's Daggers of the Seer	2672234
+g	Paragon's Greatsword of Impaling	2672233
+g	Pathfinder's Hood	712195
+g	Peacemaker	1360036
+g	Peasant's Head	681375
+g	Peasant's Shoes	681345 681349
+g	Peasant's Trousers	681344 681348
+g	Peasant's Tunic	681343 681347
+g	Pendant of Lyria	1509123
+g	Pendant of Unbridled Rage	1358212
+g	Pendant of Warmth	472439 1257554
+g	Peniel's Boots	2025372 2072934 2072935 2072936 2072937 2072938 2072939 2072940 2072941 2072942 2072943 2072944 2072945 2072946
+g	Pensive Cowl	1911451
+g	Pensive Handwraps	1911453
+g	Pensive Robes	1911452
+g	Pensive Shoes	1911454
+g	Perfidious Armor	551119
+g	Perfidious Boots	551055
+g	Perfidious Cap	551087
+g	Perfidious Gloves	551071
+g	Perfidious Leggings	551103
+g	Perpetual Kite Shield	1908275
+g	Pestilent Pall	1988016 1988017 1988018 1988019 1988020 1988021 1988022 1988023 1988024 1988025 1988026 1988027 1988028 1988029 1988030 1988031 1988032 1988033
+g	Peza	2081153 2081164 2081165 2081166 2081167 2081168 2081169 2081171 2081172 2081173 2081174 2081175 2081176 2081177
+g	Piercing Rapier	585923
+g	Pilgrim's Handwraps	2025379 2074214 2074215 2074216 2074217 2074218 2074219 2074220 2074221 2074222 2074223 2074224 2074225 2074226
+g	Platinum Amulet	419989
+g	Platinum Band	439130
+g	Platinum Medallion	419988
+g	Platinum Necklace	419987
+g	Platinum Ring	439131
+g	Platinum Signet	439129
+g	Platinum Talisman	563361 1381683 1381713 1579759 1691592 1691593 1691594 1691595 1691596 1691597 1691598 1691599 1691600 1908217 1908218 1908221 1908222
+g	Pointed Boots	1843589
+g	Pointed Buckler	1843809
+g	Pointed Cuirass	1843596
+g	Pointed Longbow of Breadth	1836879
+g	Poisoner's Gift	1360035
+g	Porthole Buckler	1994183 1994184 1994185 1994186 1994187 1994188 1994189 1994190 1994191 1994192 1994193 1994194 1994195 1994196 1994197 1994198 1994199 1994200
+g	Potent Armor of Rancidness	1843595
+g	Potent Band	1908308
+g	Potent Buckler	1908240
+g	Potent Kite Shield	1908277
+g	Potent Staff	1843028
+g	Prescient Band	1360023
+g	Primal Bow	2104832 2104833 2104834 2104835 2104836 2104837 2104838 2104839 2104840 2104841 2104842 2104843 2104844 2104845
+g	Primal Chakrams	2104789 2104790 2104791 2104792 2104793 2104794 2104795 2104796 2104797 2104798 2104799 2104800 2104802 2104803
+g	Primal Cowl	2025440 2077732 2077733 2077734 2077735 2077736 2077737 2077738 2077739 2077740 2077741 2077742 2077743 2077744
+g	Primal Daggers	2104804 2104805 2104806 2104807 2104808 2104809 2104810 2104811 2104812 2104813 2104814 2104815 2104816 2104817
+g	Primal Faeblades	2104846 2104847 2104848 2104849 2104850 2104851 2104852 2104853 2104854 2104855 2104856 2104857 2104858 2104859
+g	Primal Greathammer	2104818 2104819 2104820 2104821 2104822 2104823 2104824 2104825 2104826 2104827 2104828 2104829 2104830 2104831
+g	Primal Greatsword	2104904 2104905 2104906 2104907 2104908 2104909 2104910 2104911 2104912 2104913 2104914 2104915 2104916 2104917
+g	Primal Handwraps	2025452 2077770 2077771 2077772 2077773 2077774 2077775 2077776 2077777 2077778 2077779 2077780 2077781 2077782
+g	Primal Longsword	2104890 2104891 2104892 2104893 2104894 2104895 2104896 2104897 2104898 2104899 2104900 2104901 2104902 2104903
+g	Primal Mirror	2023835 2064586 2064587 2064588 2064589 2064590 2064591 2064592 2064594 2064595 2064596 2064597 2064598 2064599
+g	Primal Robes	2025446 2077669 2077670 2077671 2077672 2077673 2077674 2077675 2077676 2077677 2077678 2077679 2077680 2077681
+g	Primal Sceptre	2104860 2104861 2104862 2104863 2104864 2104866 2104867 2104868 2104869 2104870 2104871 2104872 2104873 2104874
+g	Primal Shoes	2025462 2077937 2077938 2077939 2077940 2077941 2077942 2077943 2077944 2077945 2077946 2077947 2077948 2077949
+g	Primal Staff	2104875 2104876 2104877 2104878 2104879 2104880 2104882 2104883 2104884 2104885 2104886 2104887 2104888 2104889
+g	Primos' Talisman	2025583 2079610 2079611 2079612 2079613 2079614 2079615 2079616 2079617 2079618 2079619 2079620 2079621 2079622
+g	Prismere Chakrams	1268275 1289866 1289895 1608849 1608850 1608851 1608932 1608933 1608934 1906571 1906575 1906576
+g	Prismere Chausses	261753 547269 547270 547271 1908120 1908121
+g	Prismere Cuirass	255458 547273 547274 547275 547276 1908074
+g	Prismere Daggers	489733 543311 543312 543313 1906421 1906424 1906425
+g	Prismere Faeblades	366751 543347 543348 543349 1906506 1906509 1906511
+g	Prismere Gauntlets	261072 547261 547262 547263 1907887 1907892 1907899
+g	Prismere Greatsword	559461 559462 559463 559464 1906331 1906334 1906335
+g	Prismere Greaves	262024 547257 547258 547259 1908165 1908170 1908177
+g	Prismere Hammer	265110 543323 543324 543325 1906372 1906375 1906376
+g	Prismere Helm	256396 547265 547266 547267 1908016
+g	Prismere Kite Shield	563329 1691405 1691406 1691407 1908292 1908295 1908296
+g	Prismere Longsword	264009 518280 543300 543301 1904979 1904985 1904986
+g	Privateer's Boots	1987512 1987513 1987514 1987515 1987516 1987517 1987518 1987519 1987520 1987521 1987522 1987523 1987524 1987525 1987526 1987527 1987528 1987529
+g	Privateer's Gloves	1987466 1987467 1987468 1987469 1987470 1987471 1987472 1987473 1987474 1987475 1987476 1987478 1987480 1987481 1987483 1987484 1987486 1987487
+g	Privateer's Hood	1986009 1986010 1986011 1986012 1986013 1986014 1986015 1986016 1986017 1986018 1986019 1986020 1986021 1986022 1986023 1986024 1986025 1986026
+g	Privateer's Leggings	1987489 1987491 1987492 1987493 1987495 1987496 1987497 1987498 1987499 1987500 1987501 1987502 1987503 1987505 1987507 1987508 1987510 1987511
+g	Privateer's Vest	1987448 1987449 1987450 1987451 1987452 1987453 1987454 1987455 1987456 1987457 1987458 1987459 1987460 1987461 1987462 1987463 1987464 1987465
+g	Prodigy's Chakrams	1906549
+g	Prodigy's Hammer of Eradicating	1836832
+g	Prodigy's Handwraps	1907866
+g	Prodigy's Longbow	1836889
+g	Prodigy's Robes	1843594
+g	Prodigy's Sceptre	1843052
+g	Prodigy's Shoes	1908144
+g	Prodigy's Staff	1906699
+g	Protector	584317
+g	Pteryx Armor	2025445 2077325 2077326 2077327 2077328 2077329 2077330 2077331 2077332 2077333 2077334 2077335 2077337 2077338
+g	Pteryx Boots	2025461 2077522 2077523 2077524 2077525 2077526 2077527 2077528 2077529 2077530 2077531 2077533 2077534 2077535
+g	Pteryx Eye Ring	2081156 2081400 2081401 2081402 2081403 2081404 2081405 2081406 2081407 2081408 2081409 2081410 2081411 2081412
+g	Pteryx Gloves	2025451 2077474 2077475 2077476 2077477 2077478 2077479 2077480 2077481 2077482 2077483 2077484 2077485 2077486
+g	Pteryx Hood	2025439 2077433 2077434 2077435 2077436 2077437 2077438 2077439 2077440 2077441 2077442 2077443 2077444 2077445
+g	Pteryx Leggings	2025457 2077383 2077384 2077385 2077386 2077387 2077388 2077389 2077391 2077392 2077393 2077394 2077395 2077396
+g	Pteryx Talon	2023838 2066814 2066815 2066816 2066817 2066818 2066819 2066820 2066821 2066822 2066823 2066824 2066825 2066826
+g	Pteryx Talons	2025374 2073721 2073722 2073723 2073724 2073725 2073726 2073727 2073728 2073729 2073730 2073731 2073732 2073733
+g	Putrefied Faeblades of Skewering	1906493
+g	Putrefied Greatsword of the Sage	1906319
+g	Putrefied Longbow of Bloodthirst	1906454
+g	Pyromancer	585985
+g	Pyromancer's Handwraps	712222
+g	Ragged Leggings	1321543
+g	Ragpicker's Ring	1509131
+g	Raider's Daggers of Skewering	1906410
+g	Raider's Longbow	1906457
+g	Raider's Sceptre	1906622
+g	Rallying Armor of the Elixir	1908055
+g	Rallying Cuirass	1908065
+g	Rallying Daggers of Madness	1836177
+g	Rallying Faeblades of Ravaging	1836922
+g	Rallying Greatsword of Ravening	1906320
+g	Rallying Longsword	1836959 1904975
+g	Rapael's Heart	711996
+g	Ratofer's Daggers	543264
+g	Ratofer's Ring	734559
+g	Ravenclaw	1358192
+g	Reaper's Boots	712187
+g	Red Sky Ring	2006105 2006106 2006107 2006108 2006109 2006110 2006111 2006112 2006113 2006114 2006115 2006116 2006117 2006118 2006119 2006120 2006121 2006122
+g	Redemption	1509140 1784681 1784682 1784683 1784684 1784685
+g	Regenerating Armor	2672181
+g	Regenerating Cuirass of Horror	1843646
+g	Regenerating Greaves of the Cobra	2672179
+g	Regenerating Hood of the Elixir	1843648
+g	Rei'zarf's Guidance	585995
+g	Reinforced Buckler of the Antivenin	1908237
+g	Reinforced Chausses	711999
+g	Rejuvanating Chausses of Clarity	2672178
+g	Rejuvanating Robes	2672205
+g	Remnant Chausses	2025454 2075441 2075442 2075443 2075444 2075445 2075446 2075447 2075448 2075449 2075450 2075451 2075452 2075453
+g	Remnant Cuirass	2025442 2075120 2075121 2075122 2075123 2075124 2075125 2075126 2075127 2075128 2075129 2075130 2075131 2075132
+g	Remnant Gauntlets	2025448 2075941 2075942 2075943 2075944 2075945 2075946 2075947 2075948 2075949 2075950 2075951 2075952 2075953
+g	Remnant Greaves	2025458 2076023 2076024 2076025 2076026 2076027 2076028 2076029 2076030 2076031 2076032 2076033 2076034 2076035
+g	Remnant Helm	2025436 2075807 2075808 2075809 2075810 2075811 2075812 2075813 2075814 2075815 2075816 2075817 2075818 2075819
+g	Renascent Band	2672275
+g	Renascent Buckler of Wealth	2672301
+g	Renascent Cuirass of Distress	1843622
+g	Renascent Gauntlets	2672177
+g	Renascent Hood of Ice Warding	2672180
+g	Renascent Kite Shield of Shelter	1843825
+g	Renascent Shoes of the Elixir	2672203
+g	Renascent Talisman of Accuracy	1843822
+g	Rend and Carver	2023831 2063949 2063950 2063951 2063952 2063953 2063954 2063955 2063956 2063958 2063959 2063960 2063961 2063962
+g	Renewing Armor of Winter	1908079
+g	Renewing Boots	1908159 1908171
+g	Renewing Cuirass of Eradicating	1908054
+g	Renewing Gloves of the Indomitable	1907897
+g	Reprisal	595467
+g	Reprisal's Gauntlets	551002 1932668 1932669 1932670 1932671 1932672 1932673 1932674
+g	Resonant Pendant	1358194
+g	Resplendant Helm	711993
+g	Restoring Sceptre	1843056
+g	Retribution's Greaves	550987 1932661 1932662 1932663 1932664 1932665 1932666 1932667
+g	Revitalizing Boots of Ice Attenuation	1908151
+g	Reviving Medallion of Eradicating	1917861
+g	Rhyderk	1707668
+g	Righteous	569029
+g	Rigid Gloves	1843580 1907857
+g	Rigid Greaves	1843577
+g	Rimescathe	1358208
+g	Rimescythe	585999
+g	Rimeward Coat	712006
+g	Rimy Chakrams of Ravening	1906557
+g	Rimy Daggers	1906403
+g	Rimy Daggers of Ice Aversion	1836168
+g	Rimy Faeblades	1906490
+g	Rimy Greatsword	1906316
+g	Rimy Greatsword of the Blizzard	1837009
+g	Rimy Hammer	1906359
+g	Rimy Longbow	1906449
+g	Rimy Sceptre of Horror	1843059
+g	Rimy Staff of Ravening	1906707
+g	Rimy Staff of Starvation	1843042
+g	Ring	536421
+g	Ring of Achievement	1908303
+g	Ring of Coagulation	2672278
+g	Ring of Expansion	1908307
+g	Ring of Fyragnos	1598193
+g	Ring of Ice Aversion	667546
+g	Ring of Judgment	1360038
+g	Ring of Light	1908315
+g	Ring of Ludicrous Speed	2700104
+g	Ring of the Thespian	1509132
+g	Ring of the Wanderer	1360018
+g	Rithen Amulet	649916 658454
+g	Rivener Tarsus	553149
+g	Robe of Seasons	551210
+g	Robe of the Divine Grasp	551213
+g	Robes	536419
+g	Robes of Fire Attenuation	1908060
+g	Robes of Fire Shield	1908040
+g	Robes of Lyria	2672213
+g	Robes of Sorrow	551215 1933975 1933976 1933977 1933978 1933979 1933980 1933981 1933982 1933983
+g	Robes of Storm's Bite	1908064
+g	Robes of Storm's Cry	1908052
+g	Robes of the Dark Empyrean	1550762 1933099 1933100 1933101 1933102 1933103 1933104 1933105 1933106 1933107 1933108
+g	Robes of the Mystic	1908076
+g	Robes of the Oracle	712240
+g	Robust Talisman	1843828
+g	Roc'omarev	595480
+g	Rotting Daggers	1906427
+g	Rotting Daggers of Gluttony	2672237
+g	Rotting Faeblades of Execution	1906517
+g	Rotting Hammer of Precision	1906381
+g	Rotting Hammer of the Tsunami	2672219
+g	Rotting Longbow of the Cobra	1906473
+g	Rotting Longsword of Bloodletting	1904991
+g	Rousing Armor of Lightning Aversion	1908043
+g	Rousing Daggers	1836158
+g	Rousing Greatsword	1836979 1906311
+g	Rousing Hammer	1836813
+g	Royal Seal of Ansilla	1388396
+g	Royal Signet	1360030
+g	Rugged Leather Gloves	712189
+g	Rusaril	595476
+g	Rusty Chaos Sword	2671059
+g	Rusty Gauntlets	1807270
+g	Rusty Legplates	1807268
+g	Rusty Longsword	1360571
+g	Ruthless Daggers	1906397
+g	Ruthless Longsword	1904889
+g	Saboteur's Band	2672276
+g	Saboteur's Faeblades	2672245
+g	Saboteur's Greatsword of the Seer	2672232
+g	Saboteur's Signet of Night	2672273
+g	Sacred Talisman	595479
+g	Sage Gauntlets of Lightning Hindrance	1843643
+g	Sage Medallion	667550
+g	Sage Sceptre of the Soothsayer	1906606
+g	Sage's Gloves of Ice Warding	2672197
+g	Sage's Talisman of Storm's Rage	1908228
+g	Sanctuary	595475
+g	Sandals of Hama'verk	712213
+g	Sandals of Sorrow	551151 1933934 1933935 1933936 1933937 1933939 1933940 1933941 1933942 1933943
+g	Sandals of the Archmage	712217
+g	Sativa Road Amulet	2671754 2671763 2671764 2671765
+g	Savage Hammer of Craft	1836829
+g	Savage Ring of Craft	1778289
+g	Savage Staff of the Wildfire	1843039
+g	Savant's Buckler of Sanctuary	1908264
+g	Savant's Chausses	1908118
+g	Savant's Cowl	1908007
+g	Savant's Kite Shield of Storm's Rage	1908299
+g	Savant's Ring	1509134
+g	Savant's Robes of Haven	1908068
+g	Savant's Shoes	1908168
+g	Savant's Shoes of Lightning Warding	1908176
+g	Savant's Talisman	1908223
+g	Scathe	585935
+g	Sceptre	624217 624218 624219 2064128
+g	Sceptre <Invalid Loc Key>	1906637
+g	Sceptre of Gloom	1906630
+g	Sceptre of Hail	1906615
+g	Sceptre of Prophecy	1906610
+g	Sceptre of the Blizzard	1906642
+g	Sceptre of the Squall	1906604
+g	Sceptre of the Storm	1906624
+g	Sceptre of the Wave	1906612
+g	Scholar's Cowl	1907995
+g	Scholar's Gauntlets of Fire Hindrance	1843618
+g	Scholar's Greaves of Diminishing	1843640
+g	Scholar's Robes	1908048
+g	Scholar's Sceptre of the Avalanche	1843060
+g	Scholar's Shoes of Fire Hindrance	1843613
+g	Scholar's Staff of Gloom	1843044
+g	Scholar's Talisman	1908198
+g	Scorching Chakrams of Devouring	1906568
+g	Scorching Faeblades	1906497
+g	Scorching Greatsword	1906333
+g	Scorching Hammer of the Gladiator	1906370
+g	Scorching Longbow of Eviscerating	1836898
+g	Scorching Longbow of Ferocity	1906462
+g	Scorching Longsword of the Mystic	1904978
+g	Scorching Staff	1843045
+g	Scorching Staff of Devouring	1906718
+g	Scourge's Greatsword	1837023
+g	Scourge's Sceptre of Mysticism	1843066
+g	Scourgebane	585934
+g	Scuttler	1993206 1993207 1993208 1993209 1993210 1993211 1993212 1993213 1993214 1993215 1993216 1993217 1993218 1993219 1993220 1993221 1993222 1993223
+g	Sea Serpent Totem	2005711 2005712 2005713 2005714 2005715 2005716 2005717 2005718 2005719 2005720 2005721 2005722 2005723 2005724 2005725 2005726 2005727 2005728
+g	Seaglass	1993030 1993031 1993032 1993033 1993034 1993035 1993037 1993038 1993039 1993041 1993042 1993043 1993044 1993045 1993046 1993047 1993048 1993049
+g	Searing Chakrams of Bloodthirst	1906556
+g	Searing Daggers	1906406
+g	Searing Faeblades	1906487
+g	Searing Hammer of the Wildfire	1836835
+g	Searing Longbow	1906447
+g	Searing Sceptre	1906614
+g	Searing Sceptre of Mysticism	1843057
+g	Searing Staff of Bloodthirst	1906706
+g	Searing Staff of Prophecy	1843037
+g	Seeker's Plate	551051 1932388 1932389 1932390 1932392 1932395 1932397 2017950
+g	Seer's Sandals	712216
+g	Selkie Veil	679000 1756168 1756182 1756183 1756184 1756185 1756186 1756187 1756188
+g	Sentinel Kite Shield	1908279
+g	Serenity	585994
+g	Serpentskin Leggings	712204
+g	Serpentskin Tunic	712210
+g	Serrated Chakrams	1906572
+g	Serrated Longbow of the Cobra	2672246
+g	Serrated Longsword	2672223
+g	Serrated Medallion of the Tsunami	2672288
+g	Serrated Sceptre	1906636
+g	Serrated Staff	1906722
+g	Setting Sun	595472 1784584 1784585 1784586 1784587 1784588
+g	Shadow Stalker	585964
+g	Shadow of the Ariad	712196
+g	Shadowreach	1360013
+g	Shadowskin Boots	551060 687364 687370 687376 687382 687388 1714891
+g	Shadowskin Cowl	551092 687362 687368 687374 687380 687386 1714889
+g	Shadowskin Gloves	551076 687363 687369 687375 687381 687387 1714890
+g	Shadowskin Leggings	551108 687361 687367 687373 687379 687385 1714888
+g	Shadowskin Vest	551124 687360 687366 687372 687378 687384 1714887
+g	Shepard's Chausses	1911458
+g	Shepard's Cuirass	1911456
+g	Shepard's Gauntlets	1911457
+g	Shepard's Greaves	1911459
+g	Shepard's Helm	1911455
+g	Shield of Ambient	1646184 1756370 1756371 1756372 1756373 1756374
+g	Shield of Balance	595468
+g	Shielded Armor	1908047
+g	Shielded Boots of Refuge	1843614
+g	Shielded Chausses	1908101
+g	Shielded Handwraps of Refuge	1843604
+g	Shillelagh	585982
+g	Shimmering Robes	712241
+g	Shine and Shadow	760354 771662 771663 771664 771665 771666
+g	Shipbuilder's Mate	1990580 1990581 1990582 1990583 1990584 1990585 1990586 1990587 1990588 1990589 1990590 1990591 1990592 1990593 1990594 1990595 1990596 1990597
+g	Shocking Chakrams of Ferocity	1906570
+g	Shocking Daggers of the Mystic	1906419
+g	Shocking Faeblades	1906501
+g	Shocking Greatsword	1906329
+g	Shocking Longbow	1906465
+g	Shocking Sceptre	1906631
+g	Shocking Sceptre of the Storm	1906634
+g	Shocking Staff	1843049
+g	Shocking Staff of Ferocity	1906720
+g	Shoddy Helm	1807269
+g	Shoes	536415
+g	Shoes of Lightning Hindrance	1908148
+g	Shoes of Lightning Shield	1908136
+g	Shoes of Seasons	551146
+g	Shoes of Wealth	2672211
+g	Shoes of the Divine Grasp	551149
+g	Shoes of the Elixir	1908156
+g	Shredskin Gloves	1981683 1981684 1981685 1981686 1981687 1981688 1981689 1981690 1981691 1981692 1981693 1981694 1981695 1981696 1981697 1981698 1981699 1981700
+g	Shrewd Chakrams	1906553
+g	Shrewd Chakrams of Craft	1846000
+g	Shrewd Cowl	1843597 1908003 1908015
+g	Shrewd Faeblades of Plenty	1836918
+g	Shrewd Gloves	1843592
+g	Shrewd Helm	1843599
+g	Shrewd Sceptre	1843055
+g	Shrewd Staff	1906703
+g	Shrewd Talisman	1908200
+g	Shrouded Amulet	2672293
+g	Shrouded Buckler of Shelter	1843829
+g	Shrouded Longbow of Accuracy	1836896
+g	Shrouded Ring of Precision	2672274
+g	Shrouded Talisman	1843827
+g	Signet of Adronikos	2081154 2081250 2081251 2081252 2081253 2081254 2081255 2081256 2081257 2081258 2081259 2081260 2081261 2081262
+g	Signet of Bounty	1908305
+g	Signet of the Erathi	2006697 2006698 2006699 2006700 2006701 2006702 2006703 2006704 2006705 2006706 2006707 2006708 2006709 2006710 2006711 2006712 2006713 2006714
+g	Signet of the Tempest	2672281
+g	Silentstep Boots	712183
+g	Silk Cowl	256411 546978 546979 546980 1907992
+g	Silk Handwraps	261103 546975 546976 546977 1907867 1907871
+g	Silk Robes	256190 546984 546985 546986 1908049
+g	Silk Shoes	262039 546972 546973 546974 1908145 1908149
+g	Silkfarmer Gloves	712194 1756380 1756381 1756382 1756383 1756384
+g	Silver Amulet	419983
+g	Silver Band	439136
+g	Silver Faitir Scaith's Talisman	1371689
+g	Silver Medallion	419982
+g	Silver Necklace	419981
+g	Silver Ring	439137
+g	Silver Signet	439135
+g	Silver Stag	1991998 1991999 1992000 1992001 1992002 1992003 1992005 1992006 1992007 1992008 1992009 1992010 1992011 1992012 1992013 1992014 1992015 1992016
+g	Silver Talisman	563355 1381689 1381719 1691571 1691573 1691575 1691577 1691578 1691579 1691580 1691581 1691582 1908197 1908201
+g	Sin	585963 1756206 1756207 1756208 1756209 1756210 1756211 1756212 1756213
+g	Sinister	569030
+g	Skoria Family Ring	815199
+g	Skull of Varalin	1976802 1976803 1976804 1976805 1976806 1976808 1976809 1976810 1976811 1976812 1976813 1976814 1976815 1976816 1976817 1978031 1978032 1978033
+g	Skymason's Cowl	2025441 2078575 2078576 2078577 2078578 2078579 2078581 2078584 2078585 2078588 2078590 2078593 2078596 2078599
+g	Skymason's Handwraps	2025453 2078816 2078818 2078819 2078820 2078821 2078822 2078823 2078824 2078825 2078826 2078827 2078828 2078829
+g	Skymason's Robes	2025447 2078228 2078229 2078230 2078231 2078232 2078233 2078234 2078235 2078236 2078237 2078238 2078239 2078240
+g	Skymason's Shoes	2025463 2078903 2078904 2078905 2078906 2078907 2078908 2078909 2078910 2078911 2078912 2078913 2078914 2078915
+g	Skymason's Sigil	2080628 2080685 2080686 2080687 2080688 2080690 2080691 2080693 2080694 2080696 2080697 2080699 2080700 2080702
+g	Slayer's Daggers	2672238
+g	Slayer's Staff	2672257
+g	Smith's Hardened Gloves	421868
+g	Smoldering Hammer	1906347
+g	Smoldering Longsword	1894926 1904880
+g	Soldier's Gauntlets	1843593
+g	Soldier's Handwraps	1843591
+g	Solstice	586006 1756190 1756191 1756192 1756193 1756194
+g	Sorcerous Cowl of Lyria	2672200
+g	Sorcerous Staff of the Precisionist	1843048
+g	Sorcerous Talisman	2672302
+g	Sorcerous Talisman of Mysticism	1843821
+g	Sorrow	585989 1756385 1756386 1756387 1756388 1756389
+g	Sorrows Talisman	595482 1756263 1756264 1756265 1756266 1756267 1756268
+g	Soul Lens	595483 1756289 1756290 1756291 1756292 1756293
+g	Soulstone	1358211
+g	Spellguard	1358199
+g	Spiked Handwraps	1907882
+g	Spiked Sceptre	1906629
+g	Spinning Tom's Anvil	1933055
+g	Spinning Tom's Blades	585972
+g	Spiritweave Cowl	529703 547041 547042 547043 1908017
+g	Spiritweave Handwraps	529704 547037 547038 547039 1907891
+g	Spiritweave Robes	529701 547047 547050 547051 547052 1908073
+g	Spiritweave Shoes	529705 547033 547034 547035 1908169
+g	Spy's Band	2672271
+g	Spy's Boots of the Indomitable	2672184
+g	Spy's Buckler	1908258
+g	Spy's Daggers	1906422
+g	Spy's Gloves	1843630
+g	Spy's Gloves of Accuracy	1843605
+g	Spy's Necklace of the Indomitable	2672282
+g	Spy's Ring	1908314
+g	Spy's Talisman of Phasing	1843817
+g	Spy's Talisman of Shelter	1843813
+g	Squire's Buckler	1908233
+g	Squire's Chakrams	1906540
+g	Squire's Chausses	1908094
+g	Squire's Helm	1843587 1907981
+g	Squire's Kite Shield	1908269
+g	Squire's Necklace	667554
+g	Squire's Ring	1974357
+g	Squire's Staff	1906690
+g	St. Hadwyn's Beads	1509130 1773910 1773911 1773912 1773913 1773914 1773915 1773916 1773917 1773918 1773919 1773920 1773921 1773922 1773923 1773924 1773925 1773926 1773927
+g	Staff	624179 624180 624181 688720 2067917
+g	Staff <Invalid Loc Key>	1906723
+g	Staff of Arne	1509110 1775938 1775939 1775941 1775942 1775944
+g	Staff of Flurry	1906691
+g	Staff of Mysticism	1906702
+g	Staff of Ruin	443480
+g	Staff of Starvation	1906704
+g	Staff of the Ashen Prophet	585987
+g	Staff of the Avalanche	1906711
+g	Staff of the Blizzard	1906728
+g	Staff of the Deluge	1906700
+g	Staff of the Flame	1906698
+g	Staff of the Geyser	1894927
+g	Staff of the Wildfire	1906715
+g	Staggering Gloves of Wealth	2672182
+g	Staggering Greatsword of Annihilating	1906340
+g	Staggering Greaves	2672174
+g	Staggering Hammer	1906378
+g	Staggering Shoes	2672215
+g	Stalker's Armor	1908059
+g	Stalker's Daggers	1906414
+g	Starched Cotton Robes	1293599
+g	Starry-Eye Pearl Necklace	2005294 2005295 2005296 2005297 2005298 2005299 2005300 2005301 2005302 2005303 2005304 2005305 2005306 2005309 2005311 2005312 2005314 2005316
+g	Starstone Ring	1360033
+g	Static Greatsword	1906308
+g	Staunch Talisman	1908208
+g	Steel Chakrams	1268284 1289875 1289886 1608840 1608841 1608842 1608924 1608925 1906543 1906547
+g	Steel Chausses	261743 547213 547214 1908099 1908100
+g	Steel Cuirass	255449 547215 547216
+g	Steel Daggers	489724 543303 543304 1906399
+g	Steel Faeblades	366742 543339 543340 1906483
+g	Steel Gauntlets	261052 547209 547210
+g	Steel Greatsword	559480 559481 559482 1906309 1906312
+g	Steel Greaves	262014 547207 547208
+g	Steel Hammer	265101 543315 543316 1906351
+g	Steel Helm	256386 547211 547212
+g	Steel Kite Shield	563285 1691397 1691398 1908271
+g	Steel Longsword	263999 518269 543290 1904881
+g	Steel Pura's Helm	603294
+g	Steeling Chakrams	1845995
+g	Stern Helm	551018 1932451 1932452 1932453 1932455 1932456
+g	Stonehand Gauntlets	1978118 1978119 1978120 1978121 1978122 1978123 1978124 1978125 1978126 1978127 1978128 1978129 1978130 1978131 1978132 1978133 1978134 1978135
+g	Stonewall	595456
+g	Stoneworker's Gloves	2025369 2072398 2072399 2072400 2072401 2072402 2072403 2072404 2072405 2072406 2072407 2072408 2072409 2072410
+g	Storm-Serpent	595466
+g	Stormblade	585919
+g	Stormbrand	585930
+g	Stormcaller	585958
+g	Stormscythe	586001 1714875
+g	Stormseeker	712208
+g	Stormspirit	585993
+g	Strand of the Shifting Seas	2005462 2005463 2005464 2005465 2005466 2005467 2005468 2005469 2005470 2005471 2005472 2005473 2005474 2005475 2005476 2005477 2005478 2005479
+g	Strengthening Daggers of Bloodletting	688676
+g	Studded Leather Armor	530664 547148 547149 547150 1908053
+g	Studded Leather Boots	530668 547136 547137 547138
+g	Studded Leather Gloves	530667 547139 547141 547142
+g	Studded Leather Hood	530666 547140 547143 547144 1907996
+g	Studded Leather Leggings	530665 547145 547146 547147
+g	Student's Chakrams of Dusk	1906545
+g	Student's Cowl	1907983
+g	Student's Handwraps	1843579
+g	Student's Ring of Achievement	1894931
+g	Student's Sceptre	1906602
+g	Student's Staff of Dusk	1906695
+g	Stupefying Greatsword of the Mystic	1906330
+g	Stupefying Longsword	1836965
+g	Stupefying Staff of the Tempest	1843050
+g	Sturdy Sword	1758024
+g	Sunstone Ring	1360027
+g	Superior Armor	1843583
+g	Superior Buckler of the Hale	1908236
+g	Superior Cuirass	1843584
+g	Superior Gauntlets	1907856
+g	Superior Kite Shield	1843805
+g	Superior Kite Shield of Phasing	1908274
+g	Superior Talisman of Lightning Shield	1908192
+g	Surging Chakrams of Execution	1906558
+g	Surging Greatsword	1906313
+g	Surging Hammer	1906357
+g	Surging Staff of Execution	1906708
+g	Surging Staff of the Perfectionist	1843043
+g	Survivor's Boots	1987646 1987649 1987651 1987653 1987654 1987656 1987658 1987660 1987661 1987663 1987664 1987666 1987668 1987671 1987674 1987676 1987679 1987682
+g	Survivor's Gloves	1987584 1987585 1987586 1987587 1987588 1987589 1987590 1987591 1987592 1987595 1987596 1987599 1987601 1987603 1987606 1987608 1987610 1987612
+g	Survivor's Hood	1987548 1987549 1987550 1987551 1987552 1987553 1987554 1987555 1987556 1987557 1987558 1987559 1987560 1987561 1987562 1987563 1987564 1987565
+g	Survivor's Jacket	1987566 1987567 1987568 1987569 1987570 1987571 1987572 1987573 1987574 1987575 1987576 1987577 1987578 1987579 1987580 1987581 1987582 1987583
+g	Survivor's Leggings	1987613 1987615 1987616 1987618 1987620 1987622 1987623 1987625 1987627 1987629 1987631 1987632 1987634 1987636 1987638 1987640 1987641 1987643
+g	Swashbuckler Band	2006285 2006286 2006287 2006288 2006289 2006290 2006291 2006292 2006293 2006294 2006295 2006296 2006297 2006298 2006299 2006300 2006302 2006303
+g	Sword of Eternal Frost	474179
+g	Sword of the Bolgan King	732729
+g	Sword of the Fallen	1710274 1716331 1716334 1716335 1716338
+g	Sylvan Order	421957
+g	Sylvanite Chakrams	1268278 1289869 1289892 1608846 1608847 1608848 1608929 1608930 1608931 1906559 1906563 1906564
+g	Sylvanite Chausses	261750 547249 547250 547251 1908111 1908114 1908115
+g	Sylvanite Cuirass	255455 547253 547254 547255 547256 1908057 1908062
+g	Sylvanite Daggers	489730 543308 543309 543310 1906412 1906415 1906416
+g	Sylvanite Faeblades	366748 543344 543345 543346 1906495 1906498 1906499
+g	Sylvanite Gauntlets	261069 547241 547242 547243 1907880
+g	Sylvanite Greatsword	559467 559468 559469 559470 1906321 1906325 1906326
+g	Sylvanite Greaves	262021 547237 547238 547239 1908158
+g	Sylvanite Hammer	265107 543320 543321 543322 1906363 1906366 1906367
+g	Sylvanite Helm	256393 547245 547246 547247 1908000 1908004
+g	Sylvanite Kite Shield	563326 1691402 1691403 1691404 1908283 1908286 1908287
+g	Sylvanite Longsword	264006 518275 543298 543299 1904959 1904965 1904974
+g	Talisman Lattice	2025380 2073979 2073981 2073983 2073986 2073989 2073993 2073996 2073999 2074001 2074003 2074005 2074006 2074007
+g	Talisman of Arne	1509139 1776047 1776049 1776050 1776051 1776052
+g	Talisman of Chaos	2671615 2671627 2671628 2671629
+g	Talisman of Distress	1908213
+g	Talisman of Fire Attenuation	1908207
+g	Talisman of Fire Hindrance	1908199
+g	Talisman of Fire Shield	1908187
+g	Talisman of Fire Warding	2672305
+g	Talisman of Flammability	1908194
+g	Talisman of Lightning Warding	1908220
+g	Talisman of Order	2671616 2671630 2671631 2671632
+g	Talisman of Protection	1908196
+g	Talisman of the Avalanche	1908211
+g	Talisman of the Elixir	1908224
+g	Talisman of the Sun	595478
+g	Tattered Cowl	1807274
+g	Tattered Hood	1394263
+g	Tattered Shirt	1321542
+g	Tempered Boots of Mysticism	1843627
+g	Tempered Buckler of Shelter	1908246
+g	Tempered Chausses	1908106
+g	Tempered Gloves	1907883
+g	Tempered Greaves	1908154
+g	Tempered Kite Shield	1908285
+g	Tempered Shoes	1843626
+g	Tempered Talisman of Lightning Attenuation	1908204
+g	Tempest	585980
+g	Templar's Cuirass	1908070
+g	Templar's Gauntlets of Tempering	1907896
+g	The Beast	2067099 2086460 2086461 2086462 2086463 2086464 2086465 2086466 2086467 2086468 2086469 2086470 2086471 2086472 2086473 2086474 2086475 2086476 2088803 2088804 2088805 2088806
+g	The Crafted Sun	1993076 1993077 1993078 1993079 1993080 1993081 1993082 1993083 1993084 1993085 1993086 1993087 1993088 1993089 1993090 1993091 1993092 1993093
+g	The Deadshot	1718570 2023829 2062614 2062615 2062616 2062617 2062618 2062620 2062622 2062624 2062625 2062627 2062629 2062631 2062633
+g	The Dove's Wings	585969
+g	The Dragon's Spurs	585966
+g	The Emergence	2671618 2671636 2671637 2671638
+g	The Field	2067109 2086704 2086705 2086707 2086708 2086709 2086710 2086711 2086712 2086714 2086715 2086717 2086719 2086721 2086723 2086724 2086725 2086727 2089003 2089004 2089005 2089006
+g	The Flame	2067108 2086687 2086688 2086689 2086690 2086691 2086692 2086693 2086694 2086695 2086696 2086697 2086698 2086699 2086700 2086701 2086702 2086703 2088971 2088972 2088973 2088974
+g	The Forge	2067100 2086477 2086478 2086480 2086481 2086482 2086483 2086484 2086485 2086486 2086487 2086488 2086489 2086490 2086491 2086492 2086493 2086494 2088809 2088810 2088811 2088812
+g	The God Fang	553175
+g	The Goliath Chausses	2671377 2671553 2671558 2671563
+g	The Goliath Cuirass	2671374 2671554 2671559 2671564
+g	The Goliath Gauntlets	2671375 2671551 2671556 2671561
+g	The Goliath Greaves	2671376 2671550 2671555 2671560
+g	The Goliath Helm	2671373 2671552 2671557 2671562
+g	The Goliath Ring	2671714
+g	The Guardian Chausses	2084674 2086130 2086131 2086132 2086133 2086134 2086135 2086136 2086137 2086138 2086139 2086140 2086141 2086142 2086143 2086144 2086145 2086146 2088921 2088922 2088923 2088924
+g	The Guardian Cuirass	2084672 2086080 2086081 2086082 2086083 2086084 2086085 2086086 2086087 2086088 2086089 2086090 2086091 2086092 2086093 2086094 2086095 2086096 2088929 2088930 2088931 2088932
+g	The Guardian Gauntlets	2084673 2086113 2086114 2086115 2086116 2086117 2086118 2086119 2086120 2086121 2086122 2086123 2086124 2086125 2086126 2086127 2086128 2086129 2088903 2088904 2088905 2088906
+g	The Guardian Greaves	2084675 2086147 2086148 2086149 2086150 2086151 2086152 2086153 2086154 2086155 2086156 2086157 2086158 2086159 2086160 2086161 2086162 2086163 2088895 2088896 2088897 2088898
+g	The Guardian Helm	2084671 2086097 2086098 2086099 2086100 2086101 2086102 2086103 2086104 2086105 2086106 2086107 2086108 2086109 2086110 2086111 2086112 2087274 2088899 2088900 2088901 2088902
+g	The Harpy	1990221 1990222 1990223 1990224 1990225 1990226 1990227 1990228 1990229 1990230 1990231 1990232 1990233 1990234 1990235 1990236 1990237 1990238
+g	The Heavens' Gift	2023837 2069011 2069013 2069015 2069017 2069019 2069021 2069023 2069026 2069030 2069032 2069034 2069037 2069038
+g	The Hunter	2067097 2086261 2086262 2086263 2086264 2086265 2086266 2086267 2086268 2086269 2086270 2086271 2086272 2086273 2086274 2086275 2086276 2086277 2088732 2088733 2088734 2088735
+g	The Hunter's Friend	1427130
+g	The Leviathan's Shell	1978034 1978035 1978036 1978037 1978038 1978039 1978040 1978041 1978042 1978043 1978044 1978045 1978046 1978047 1978048 1978049 1978050 1978051
+g	The Linothorax	2025370 2072317 2072318 2072319 2072320 2072321 2072322 2072323 2072324 2072325 2072326 2072327 2072328 2072329
+g	The Lion's Claws	585970
+g	The Magister's Boatcloak	1984883 1984884 1984885 1984886 1984887 1984888 1984889 1984890 1984891 1984892 1984893 1984894 1984895 1984896 1984897 1984898 1984899 1984900
+g	The Mantis' Legs	585968
+g	The Mermain's Scales	1978225 1978226 1978227 1978228 1978229 1978230 1978231 1978232 1978233 1978234 1978235 1978236 1978237 1978238 1978239 1978240 1978241 1978242
+g	The Moon	2071806 2086210 2086211 2086212 2086213 2086214 2086215 2086216 2086217 2086218 2086219 2086220 2086221 2086222 2086223 2086224 2086225 2086226 2088711 2088712 2088713 2088714
+g	The Mountain	2067101 2086418 2086419 2086420 2086422 2086424 2086426 2086428 2086429 2086431 2086433 2086434 2086435 2086436 2086437 2086438 2086439 2086440 2088798 2088799 2088800 2088801
+g	The Naros Fang	2023827 2062265 2062266 2062267 2062268 2062269 2062270 2062271 2062272 2062273 2062274 2062275 2062276 2062277
+g	The Night	2067096 2086244 2086245 2086246 2086247 2086248 2086249 2086250 2086251 2086252 2086253 2086254 2086255 2086256 2086257 2086258 2086259 2086260 2088728 2088729 2088730 2088731
+g	The Ouranos Maul	585941
+g	The Ouroboros	1314719
+g	The Rift Keepers	2671055 2671111 2671112 2671113
+g	The Running Man Armor	2084720 2085982 2085983 2085984 2085985 2085986 2085987 2085988 2085989 2085990 2085992 2085994 2085995 2085997 2085999 2086001 2086003 2086005 2088794 2088795 2088796 2088797
+g	The Running Man Boots	2084722 2086062 2086063 2086064 2086065 2086066 2086067 2086068 2086069 2086070 2086071 2086072 2086074 2086075 2086076 2086077 2086078 2086079 2088745 2088746 2088747 2088748
+g	The Running Man Gloves	2084719 2086028 2086029 2086030 2086031 2086032 2086033 2086034 2086035 2086036 2086037 2086038 2086039 2086040 2086041 2086042 2086043 2086044 2088754 2088755 2088757 2088759
+g	The Running Man Hood	2084718 2086007 2086009 2086011 2086013 2086015 2086016 2086017 2086018 2086019 2086020 2086021 2086022 2086023 2086024 2086025 2086026 2086027 2088761 2088762 2088763 2088764
+g	The Running Man Leggings	2084721 2086045 2086046 2086047 2086048 2086049 2086050 2086051 2086052 2086053 2086054 2086055 2086056 2086057 2086058 2086059 2086060 2086061 2088773 2088774 2088775 2088777
+g	The Salamander's Tail	585967
+g	The Shark's Fins	585965
+g	The Song	2067110 2086728 2086730 2086732 2086733 2086734 2086735 2086736 2086737 2086738 2086739 2086740 2086741 2086742 2086743 2086744 2086745 2086746 2088934 2088935 2088936 2088937
+g	The Spine	1990888 1990889 1990890 1990891 1990892 1990893 1990894 1990895 1990896 1990897 1990898 1990899 1990900 1990901 1990902 1990903 1990904 1990905
+g	The Swords of Sea and Storm	1275071 1756306 1756307 1756308 1756309 1756310
+g	The Titan Spear	2023825 2059825 2059826 2059827 2059828 2059829 2059830 2059831 2059832 2059833 2059834 2059835 2059836 2059837
+g	The Tower	2071797 2086441 2086442 2086443 2086445 2086446 2086448 2086449 2086450 2086451 2086452 2086453 2086454 2086455 2086456 2086457 2086458 2086459 2088814 2088815 2088816 2088817
+g	The Truth	2071830 2086670 2086671 2086672 2086673 2086674 2086675 2086676 2086677 2086678 2086679 2086680 2086681 2086682 2086683 2086684 2086685 2086686 2089121 2089122 2089123 2089124
+g	The Valley Cowl	2084748 2086512 2086513 2086514 2086516 2086518 2086519 2086520 2086521 2086522 2086523 2086524 2086525 2086526 2086527 2086528 2086529 2086530 2089206 2089207 2089208 2089209
+g	The Valley Handwraps	2084749 2086531 2086532 2086533 2086534 2086535 2086536 2086537 2086538 2086539 2086540 2086541 2086542 2086543 2086544 2086545 2086546 2086547 2089210 2089211 2089212 2089213
+g	The Valley Robes	2084750 2086495 2086496 2086497 2086498 2086499 2086500 2086501 2086502 2086503 2086504 2086505 2086506 2086507 2086508 2086509 2086510 2086511 2089217 2089218 2089219 2089220
+g	The Valley Shoes	2084751 2086548 2086549 2086550 2086551 2086552 2086553 2086554 2086555 2086556 2086557 2086558 2086559 2086560 2086561 2086562 2086563 2086564 2089201 2089202 2089203 2089204
+g	The Viper's Fangs	421958
+g	The Wary Hood	2025373 2073468 2073470 2073472 2073473 2073475 2073476 2073477 2073478 2073479 2073480 2073481 2073482 2073483
+g	The Wavemaker	1993161 1993162 1993163 1993164 1993165 1993166 1993168 1993169 1993170 1993171 1993172 1993173 1993174 1993175 1993176 1993177 1993178 1993179
+g	The Wind	2067098 2086227 2086228 2086229 2086230 2086231 2086232 2086233 2086234 2086235 2086236 2086237 2086238 2086239 2086240 2086241 2086242 2086243 2088736 2088737 2088738 2088739
+g	Thintri's Malus	585936
+g	Thresh's Seal	1257574
+g	Thrydon's Greaves of War	550976 1571880
+g	Thunderous Chakrams of the Tempest	1846011
+g	Thunderous Greatsword of the Tempest	1837012
+g	Thunderous Sceptre of the Inferno	2672261
+g	Thyrdon's Chausses of War	551022 1571876
+g	Thyrdon's Cuirass of War	551039 1571875
+g	Thyrdon's Gauntlets of War	550991 1571879
+g	Thyrdon's Helm of War	551006 1571878
+g	Tiberian Helm	711991
+g	Timeless Handwraps of the Wave	1843616
+g	Timeless Kite Shield of the Hammerlord	1843830
+g	Timeless Robes of Storm's Rage	1843619
+g	Timios	2081155 2081346 2081347 2081348 2081349 2081350 2081351 2081352 2081354 2081355 2081356 2081357 2081358 2081359
+g	Tinniat's Hauberk	712008
+g	Titan Shield	595461
+g	Titan's Cuff	2023839 2069910 2069912 2069914 2069916 2069918 2069920 2069922 2069925 2069926 2069928 2069931 2069932 2069935
+g	Tooth of Naros	2025579 2079061 2079062 2079063 2079064 2079065 2079066 2079067 2079068 2079069 2079070 2079071 2079072 2079073
+g	Toothed Chakrams	1845996
+g	Toothed Chakrams of the Geyser	1906544
+g	Toothed Daggers	1894928
+g	Toothed Staff of the Geyser	1906694
+g	Torment	1989865 1989866 1989867 1989869 1989870 1989871 1989872 1989873 1989874 1989875 1989876 1989877 1989878 1989879 1989880 1989881 1989882 1989883
+g	Tormentor's Chakrams	2672268
+g	Tormentor's Greatsword of Gluttony	2672231
+g	Tormentor's Longbow of Lyria	2672248
+g	Tormentor's Sceptre of Lyria	2672262
+g	Torn Gloves	1394264
+g	Torn Robes	1807272
+g	Totem of the Wild	585981
+g	Traveler's Band	439153
+g	Trencher	1990402 1990403 1990404 1990405 1990406 1990407 1990408 1990409 1990410 1990411 1990412 1990413 1990414 1990415 1990416 1990417 1990418 1990419
+g	Tribal Necklace	1358200
+g	Trickster's Boots	1843575
+g	Trickster's Buckler	1908242
+g	Trickster's Gloves of the Elixir	1907873
+g	Trickster's Hood of the Viper	1907998
+g	Trickster's Longbow of Plenty	1836885
+g	Trickster's Talisman	1843802 1843806
+g	Trollhide Armor	530649 547168 547169 547170 547171
+g	Trollhide Boots	530653 547151 547152 547153
+g	Trollhide Gloves	530652 547155 547156 547157
+g	Trollhide Hood	530651 547159 547160 547161
+g	Trollhide Leggings	530650 547164 547165 547166
+g	Tuatha Armor	1403002
+g	Tuatha Boots	1402997
+g	Tuatha Cap	1403000
+g	Tuatha Chausses	1352134
+g	Tuatha Cowl	1352198
+g	Tuatha Cuirass	1352135
+g	Tuatha Gauntlets	1352132
+g	Tuatha Gloves	1402998
+g	Tuatha Greaves	1352131
+g	Tuatha Handwraps	1352199
+g	Tuatha Helm	1352133
+g	Tuatha Leggings	1403001
+g	Tuatha Robes	1352196
+g	Tuatha Shoes	1352197
+g	Twinned Souls	1933032
+g	Tyrant's Chakrams	1906560
+g	Tyrant's Hammer	1906368
+g	Tyrant's Longsword of Skewering	1904977
+g	Tyrant's Staff	1906710
+g	Unassailable Armor of Diminishing	1843633
+g	Unassailable Gauntlets	2672162
+g	Unbreakable Cuirass of Clarity	2672171
+g	Unbreakable Kite Shield	2672297
+g	Uniting Shoes of Lightning Hindrance	1843600
+g	Uniting Signet	1908304
+g	Universalist's Faeblades of Bloodletting	2672243
+g	Universalist's Gloves	1907895
+g	Universalist's Hood	2672195
+g	Universalist's Hood of Fire Hindrance	1843636
+g	Universalist's Longsword of the Warlord	2672222
+g	Universalist's Signet of Wealth	1908317
+g	Universalist's Staff of Radiance	2672254
+g	Unwavering Greaves	711496
+g	Uriel's Vision	712227
+g	Varani Frosthelm	421869
+g	Vasil's War Boots	421867
+g	Vekreth's Armor	551122
+g	Vekreth's Boots	551058
+g	Vekreth's Cap	551090
+g	Vekreth's Gloves	551074
+g	Vekreth's Leggings	551106
+g	Vengal's Vengeance	421960
+g	Vengeance	595470
+g	Vengeance's Cuirass	551050 1932689 1932690 1932691 1932692 1932693 1932694 1932695
+g	Venomous Faeblades of Bloodletting	1906485
+g	Venomous Hammer of Leeching	1906354
+g	Venomous Longsword of Bloodletting	1904886
+g	Venomstrike	2023830 2062782 2062783 2062784 2062785 2062786 2062787 2062788 2062789 2062790 2062791 2062792 2062793 2062794
+g	Verdant Blades	1388394
+g	Vernt Sword	1164976
+g	Vigilant Chausses	1911445
+g	Vigilant Cuirass	1911443
+g	Vigilant Gauntlets	1911444
+g	Vigilant Greaves	1911460
+g	Vigilant Helm	1911442
+g	Vigorous Amulet of the Indomitable	2672289
+g	Vigorous Buckler of Horror	1908265
+g	Vigorous Cowl of Impaling	1908023
+g	Vigorous Kite Shield of Sanctuary	1908301
+g	Vigorous Signet of Gloom	1908316
+g	Vile Longbow	1906441
+g	Vile Longsword	662070 1836945
+g	Vindication's Chausses	551035 1932682 1932683 1932684 1932685 1932686 1932687 1932688
+g	Vindicator's Cap	712197
+g	Vindicator's Greaves of Conservation	1843615
+g	Vindicator's Necklace	1778295
+g	Vindicator's Ring	1908306
+g	Vitalis	1360014
+g	Volcanic Glass Ring	2005897 2005898 2005899 2005900 2005901 2005902 2005903 2005904 2005905 2005906 2005907 2005908 2005909 2005910 2005911 2005912 2005913 2005914
+g	Vraekor's Cowl	551174
+g	Vraekor's Handwraps	551158
+g	Vraekor's Robes	551206
+g	Vraekor's Shoes	551142
+g	Ward of the North	585942
+g	Warnir's Reward	585921
+g	Warrior's Boots of Mending	1908139
+g	Warrior's Cuirass of Dismantling	1908042
+g	Warrior's Gauntlets of Conservation	1907860
+g	Warrior's Hood	1843586
+g	Warrior's Hood of Fire Aversion	1907986
+g	Warrior's Lament	1358196
+g	Warrior's Medallion	2038515
+g	Warrior's Ring	2038513
+g	Warrior's Robes	2038516
+g	Warrior's Talisman of Ice Shield	1908190
+g	Watcher's Hood	712199
+g	Wayfarer's Cowl	1843585
+g	Wayfarer's Hood	1843598
+g	Wedding Ring	645853
+g	Whale Tooth Pendant	2005232 2005233 2005234 2005235 2005236 2005237 2005238 2005239 2005240 2005241 2005242 2005243 2005244 2005245 2005246 2005247 2005248 2005249
+g	Whirlwind Breastplate	712010
+g	Whisperskin Sandals	712218 1756215 1756216 1756217 1756218 1756219 1756220 1756221
+g	White Palm Armor	551129
+g	White Palm Boots	551065
+g	White Palm Gloves	551081
+g	White Palm Hood	551097
+g	White Palm Leggings	551113
+g	Wicked Sabatons	711498
+g	Widowmaker's Faeblades of Amplitude	2672242
+g	Widowmaker's Longsword	2672224
+g	Widowmaker's Staff of the Tsunami	2672255
+g	Windcarver	2023823 2059549 2059550 2059551 2059552 2059553 2059554 2059555 2059556 2059557 2059558 2059559 2059560 2059561
+g	Windswept Band	2081157 2081464 2081465 2081467 2081468 2081469 2081471 2081472 2081473 2081474 2081475 2081476 2081477 2081478
+g	Winter Elf Handwraps	712219
+g	Winter's Respite	595463 1757903 1757904 1757905 1757906 1757907 1757908 1757909 1757910 1757911
+g	Winter's Shade	410493
+g	Wise Boots	2672189
+g	Wise Chakrams	1906574
+g	Wise Cuirass of Radiance	2672176
+g	Wise Helm of Tempering	2672170
+g	Wise Kite Shield of Ice Warding	2672294
+g	Wise Medallion of the Cobra	2672284
+g	Wise Sceptre	1906638
+g	Wise Shoes of Fire Warding	1908164
+g	Wise Staff	1906724
+g	Wise Talisman of Night	2672304
+g	Worn Boots	1397802
+g	Worn Handwraps	1807275
+g	Worn Leggings	1381830 1394262
+g	Woven Footpads	2025377 2073778 2073779 2073780 2073781 2073782 2073783 2073784 2073785 2073787 2073788 2073789 2073790 2073791
+g	Wrath's Helm	551017 1932675 1932676 1932677 1932678 1932679 1932680 1932681
+g	Wrathful	584313
+g	Wyvyrn-Gifre Signet	1632575
+g	Xiphos	2023832 2064011 2064012 2064013 2064014 2064015 2064016 2064017 2064018 2064019 2064020 2064021 2064022 2064023
+g	Zealous Greaves of Madness	2672164
+g	Zealous Greaves of Sanctuary	2672169
+g	Zealous Greaves of the Indomitable	1908162
+g	Zealous Handwraps of Fire Warding	2672202
+g	Zealous Medallion of Lyria	2672291
+g	Zealous Necklace	1917864
+g	Zealous Robes of the Warlord	2672209
+g	Zealous Signet	2672277
+g	Zelus & Bia	2023833 2063372 2063373 2063374 2063375 2063376 2063377 2063378 2063379 2063380 2063381 2063382 2063383 2063384
+g	Zyddie's Cowl	2671350 2671483 2671487 2671491
+g	Zyddie's Handwraps	2671352 2671482 2671486 2671490
+g	Zyddie's Ring	2671709
+g	Zyddie's Robes	2671351 2671484 2671488 2671492
+g	Zyddie's Shoes	2671353 2671481 2671485 2671489
+g	[PARENT] Flame Talisman	1381676
+k	Diversion items	570183
+k	Gravehal bugs	1944944
+k	Gravehal clay	1942015
+k	Gravehal cloth	1942014
+k	Gravehal fish	1944921
+k	Gravehal leather	1942016
+k	Gravehal meat	1944931
+k	Gravehal metal	1942003
+k	Gravehal wood	1941985
+k	Repair kits	229408
+l	Lockpicks	536422
+r	Amplitude reagent	504794
+r	Armor reagent	504800
+r	Bleeding reagent	226905
+r	Chaos essence reagent	2691497
+r	Chaos reagent 1	2602262
+r	Damage reagent	357159
+r	Experience reagent	226901
+r	Extraction reagent	504780
+r	Fate reagent	733139
+r	Fire reagent	504770
+r	Health reagent	226899
+r	Ice reagent	226897
+r	Lightning reagent	226894
+r	Luck reagent	504772
+r	Magic reagent	504773
+r	Mana reagent	628966
+r	Physical reagent	504774
+r	Poison reagent	226917
+r	Reflection reagent	226908
+r	Resistance reagent	357249
+r	Restoration reagent	504767
+r	Sap reagent	504782
+s	Chaos shard 1	2691470
+s	Chaos shard 2	2691471
+s	Chaos shard 3	2691472
+s	Fire shard 1	534419
+s	Fire shard 2	534453
+s	Fire shard 3	534489
+s	Ice shard 1	534420
+s	Ice shard 2	534452
+s	Ice shard 3	534488
+s	Lightning shard 1	534423
+s	Lightning shard 2	534451
+s	Lightning shard 3	534487
+s	Magic shard 1	534424
+s	Magic shard 2	534450
+s	Magic shard 3	534486
+s	Physical shard 1	534426
+s	Physical shard 2	534448
+s	Physical shard 3	534485
+s	Poison shard 1	534425
+s	Poison shard 2	534449
+s	Poison shard 3	534484
+s	Protection shard 1	534427
+s	Protection shard 2	534447
+s	Protection shard 3	534483

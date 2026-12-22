@@ -124,19 +124,20 @@ impl App {
     /// returns what changed as (path, before, after). Back at the file's value, they go back too.
     fn set_copies(&mut self, ptr: &str, v: &Value) -> Vec<(String, Value, Value)> {
         let Some(Doc { game: Some(crate::game_ui::Game::Simple(i)), .. }) = &self.doc else { return vec![] };
+        let copies = self.doc.as_ref().and_then(|d| root(&d.content)).map_or_else(Vec::new, |r| crate::game_ui::simple::copies(*i, r, ptr));
         let mut out = vec![];
-        for to in crate::game_ui::simple::copies(*i, ptr) {
+        for to in copies {
             let Some(d) = &self.doc else { break };
-            let Some(old) = root(&d.content).and_then(|r| r.pointer(to)) else { continue };
-            let saved = root(&d.baseline).filter(|b| b.pointer(ptr) == Some(v)).and_then(|b| b.pointer(to));
+            let Some(old) = root(&d.content).and_then(|r| r.pointer(&to)) else { continue };
+            let saved = root(&d.baseline).filter(|b| b.pointer(ptr) == Some(v)).and_then(|b| b.pointer(&to));
             let new = match saved {
                 Some(s) => s.clone(),
                 None if old.is_boolean() => Value::Bool(v.as_f64().is_some_and(|n| n > 0.0)),
-                None => v.clone(),
+                None => crate::game_ui::simple::choices::same_kind(v, old),
             };
             if *old != new {
-                if let Ok(Some((before, _))) = self.set_value(to, new.clone()) {
-                    out.push((to.to_string(), before, new));
+                if let Ok(Some((before, _))) = self.set_value(&to, new.clone()) {
+                    out.push((to, before, new));
                 }
             }
         }

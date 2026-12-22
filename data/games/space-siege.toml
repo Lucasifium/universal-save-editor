@@ -1,0 +1,15 @@
+name = "Space Siege"
+tab = "Seth"
+accent = [90, 150, 190]
+kind = "Space Siege save"
+markers = ["/Supplies/Upgrade parts", "/Supplies/Health packs"]
+subtitle = '''A save from the SinglePlayer folder. Upgrade parts, health packs, grenades, mines and drones. Close the game first.'''
+tiles = [
+    ["Upgrade parts", "/Supplies/Upgrade parts"],
+    ["Health packs", "/Supplies/Health packs"],
+]
+
+[[lists]]
+title = "Supplies"
+path = "/Supplies"
+shape = "map"

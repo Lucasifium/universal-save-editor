@@ -1,0 +1,44 @@
+name = "Car For Sale Simulator 2023"
+tab = "Dealership"
+accent = [70, 140, 200]
+markers = ["/gameManagerSave/cash", "/skillSave/skillPoint", "/officeData/officeUpgradeLevel"]
+subtitle = '''gamesaves.cfs23 from %USERPROFILE%\AppData\LocalLow\Red Axe Games\Car For Sale Simulator 2023\Data. Cash, level, skill points, tools and what you owe in taxes and loans. Close the game first.'''
+tiles = [
+    ["Cash", "/gameManagerSave/cash"],
+    ["Level", "/skillSave/level"],
+    ["Skill points", "/skillSave/skillPoint"],
+]
+
+[[sections]]
+title = "Dealer"
+rows = [
+    ["Cash", "/gameManagerSave/cash"],
+    ["Level", "/skillSave/level"],
+    ["Experience", "/skillSave/exp"],
+    ["Skill points", "/skillSave/skillPoint"],
+    ["Office name", "/officeData/officeName"],
+    ["Days played", "/timeSave/totalDay"],
+]
+
+[[sections]]
+title = "Items"
+rows = [
+    ["Tablets", "/inventorySave/tabletCount"],
+    ["Hammers", "/inventorySave/hammerCount"],
+    ["Lockpicks", "/inventorySave/lockPickCount"],
+    ["Metal", "/inventorySave/metalCount"],
+    ["Beer", "/inventorySave/beerCount"],
+    ["Auction tickets", "/inventorySave/auctionTicket"],
+]
+
+[[sections]]
+title = "Taxes and loan"
+rows = [
+    ["Office tax", "/taxSave/officeTax"],
+    ["Car tax", "/taxSave/carTax"],
+    ["Car tax not billed yet", "/taxSave/noAddedCarTax"],
+    ["Bank tax", "/taxSave/bankTax"],
+    ["Employee tax", "/taxSave/employeeTax"],
+    ["Loan left to pay", "/bankSave/totalPayment"],
+    ["Next payment", "/bankSave/nextPayment"],
+]

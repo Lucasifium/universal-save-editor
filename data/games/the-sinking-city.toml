@@ -1,0 +1,31 @@
+name = "The Sinking City"
+tab = "Reed"
+accent = [90, 140, 130]
+kind = "The Sinking City save"
+markers = ["/Resources", "/Reed/Free skill points"]
+subtitle = '''A ManualSave, AutoSave or CheckpointSave file from the SaveGames folder. Skill points, crafting resources, ammo and first aid. Close the game first.'''
+tiles = [
+    ["Free skill points", "/Reed/Free skill points"],
+    ["Experience", "/Reed/Experience"],
+]
+
+[[sections]]
+title = "Reed"
+rows = [
+    ["Free skill points", "/Reed/Free skill points"],
+]
+
+[[lists]]
+title = "Resources"
+path = "/Resources"
+shape = "map"
+
+[lists.max]
+ids = ["*"]
+cap = 20
+about = "Raises every crafting resource you have found to 20, as much as the bag holds of each before any skill."
+
+[[lists]]
+title = "Supplies"
+path = "/Supplies"
+shape = "map"

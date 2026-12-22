@@ -1,0 +1,41 @@
+name = "Freelancer"
+tab = "Pilot"
+accent = [70, 120, 180]
+kind = "Freelancer save"
+markers = ["/Pilot/Credits", "/Standing"]
+subtitle = '''<save name>.fl from Documents\My Games\Freelancer\Accts\SinglePlayer. Standing with a faction runs from -0.91 (hostile) through 0 (neutral) to 0.91 (friendly). Close the game first.'''
+tiles = [
+    ["Credits", "/Pilot/Credits"],
+    ["Level", "/Pilot/Level"],
+]
+
+[[sections]]
+title = "Pilot"
+rows = [
+    ["Name", "/Pilot/Name"],
+    ["Credits", "/Pilot/Credits"],
+    ["Level", "/Pilot/Level"],
+    ["Ships destroyed", "/Pilot/Ships destroyed"],
+    ["Missions completed", "/Pilot/Missions completed"],
+    ["Missions failed", "/Pilot/Missions failed"],
+]
+
+[[lists]]
+title = "Navies and police"
+path = "/Standing/Navies and police"
+shape = "map"
+
+[[lists]]
+title = "Companies"
+path = "/Standing/Companies"
+shape = "map"
+
+[[lists]]
+title = "Guilds and independents"
+path = "/Standing/Guilds and independents"
+shape = "map"
+
+[[lists]]
+title = "Outlaws"
+path = "/Standing/Outlaws"
+shape = "map"

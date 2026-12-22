@@ -1,0 +1,21 @@
+name = "SimCity 4"
+tab = "City"
+accent = [60, 150, 110]
+kind = "SimCity 4 city"
+markers = ["/City/Funds"]
+subtitle = '''City - <name>.sc4 from Documents\SimCity 4\Regions\<region>. The city's funds, with its mayor and population shown. Close the game first.'''
+tiles = [
+    ["Funds", "/City/Funds"],
+    ["Residents", "/City/Residents"],
+]
+
+[[sections]]
+title = "City"
+rows = [
+    ["Funds", "/City/Funds"],
+    ["Name", "/City/Name"],
+    ["Mayor", "/City/Mayor"],
+    ["Residents", "/City/Residents"],
+    ["Commercial jobs", "/City/Commercial jobs"],
+    ["Industrial jobs", "/City/Industrial jobs"],
+]

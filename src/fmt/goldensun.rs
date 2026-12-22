@@ -202,6 +202,9 @@ pub fn item_name(g: Game, id: u16) -> String {
     }
 }
 
+/// What the blacksmith of The Lost Age forges.
+pub const FORGEABLE: [&str; 9] = ["Tear Stone", "Star Dust", "Sylph Feather", "Dragon Skin", "Salamander Tail", "Golem Core", "Mythril Silver", "Dark Matter", "Orihalcon"];
+
 pub fn is_stackable(g: Game, id: u16) -> bool {
     tables().stackable[gi(g)].contains(&id)
 }
