@@ -40891,6 +40891,51 @@ Magic and abilities
 Learn all magic
 = Aprender toda la magia
 
+bfsgame00.sav (title id 0100FF500E34A000)
+= bfsgame00.sav (id de título 0100FF500E34A000)
+
+Game screen: money, Noponstones, every character's level, AP, Affinity Coins, arts and skills, affinity, and materials, collectables, art manuals, weapons and armor by name, with Max crafting materials (99 each)
+= Pantalla del juego: dinero, noponitas, nivel, PA, monedas de afinidad, artes y habilidades de cada personaje, afinidad, y materiales, coleccionables, manuales de artes, armas y armaduras por nombre, con materiales de fabricación al máximo (99 de cada uno)
+
+Art manuals
+= Manuales de artes
+
+Arts
+= Artes
+
+Region affinity
+= Afinidad por región
+
+Affinity coins
+= Monedas de afinidad
+
+Reserve experience
+= Experiencia en reserva
+
+Noponstones
+= Noponitas
+
+A Switch save of the main story from an emulator or a dump (bfsgame00.sav).
+= Una partida de Switch de la historia principal, de un emulador o un volcado (bfsgame00.sav).
+
+Sets every material you carry to 99, the most the game holds.
+= Pone a 99, el máximo del juego, todos los materiales que llevas.
+
+Learn all arts
+= Aprender todas las artes
+
+Learns every art of the characters in your party and raises it to its top level. Monado arts you don't have yet stay with the story.
+= Enseña todas las artes a los personajes de tu grupo y las sube al nivel máximo. Las artes de Monado que aún no tienes llegan con la historia.
+
+Learns every skill in the branches your characters have opened.
+= Aprende todas las habilidades de las ramas que tus personajes han abierto.
+
+Arts at 0 aren't learned yet. The books a higher level needs count as read.
+= Las artes a 0 aún no se han aprendido. Los libros que pide un nivel superior cuentan como leídos.
+
+How many skills of each branch are learned, up to 5. The fourth and fifth branches show once their quest is done.
+= Cuántas habilidades de cada rama se han aprendido, hasta 5. La cuarta y la quinta rama aparecen al completar su misión.
+
 Pictos
 = Pictos
 

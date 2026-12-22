@@ -40890,6 +40890,51 @@ Magic and abilities
 Learn all magic
 = Выучить всю магию
 
+bfsgame00.sav (title id 0100FF500E34A000)
+= bfsgame00.sav (title id 0100FF500E34A000)
+
+Game screen: money, Noponstones, every character's level, AP, Affinity Coins, arts and skills, affinity, and materials, collectables, art manuals, weapons and armor by name, with Max crafting materials (99 each)
+= Экран игры: деньги, камни нопонов, уровень, ОП, монеты дружбы, приёмы и навыки каждого персонажа, родство, а также материалы, коллекционные предметы, учебники приёмов, оружие и броня по названиям и максимум материалов для крафта (по 99)
+
+Art manuals
+= Учебники приёмов
+
+Arts
+= Приёмы
+
+Region affinity
+= Отношения в регионах
+
+Affinity coins
+= Монеты дружбы
+
+Reserve experience
+= Запас опыта
+
+Noponstones
+= Камни нопонов
+
+A Switch save of the main story from an emulator or a dump (bfsgame00.sav).
+= Сохранение основной истории со Switch, из эмулятора или дампа (bfsgame00.sav).
+
+Sets every material you carry to 99, the most the game holds.
+= Ставит 99, наибольшее в игре, для каждого имеющегося материала.
+
+Learn all arts
+= Изучить все приёмы
+
+Learns every art of the characters in your party and raises it to its top level. Monado arts you don't have yet stay with the story.
+= Изучает все приёмы персонажей вашего отряда и поднимает их до высшего уровня. Недостающие приёмы Монадо открывает сюжет.
+
+Learns every skill in the branches your characters have opened.
+= Изучает все навыки в ветках, которые открыли ваши персонажи.
+
+Arts at 0 aren't learned yet. The books a higher level needs count as read.
+= Приёмы на уровне 0 ещё не изучены. Книги, нужные для высоких уровней, считаются прочитанными.
+
+How many skills of each branch are learned, up to 5. The fourth and fifth branches show once their quest is done.
+= Сколько навыков изучено в каждой ветке, не больше 5. Четвёртая и пятая ветки появляются после их задания.
+
 Pictos
 = Пиктос
 
