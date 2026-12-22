@@ -239,7 +239,16 @@ fn worn(ui: &mut Ui, cx: &mut GameCtx) {
         egui::Grid::new("mcd2_worn").num_columns(2).striped(true).spacing([14.0, 5.0]).show(ui, |ui| {
             for (i, (slot, kind, opens)) in SLOTS.into_iter().enumerate() {
                 let label = slot_name(i);
-                let now = have.iter().find(|(n, _)| in_slot(cx, *n) == slot).copied();
+                let holder = cx.get(BAG).and_then(Value::as_array).and_then(|b| b.iter().position(|e| e["EquippedSlot"] == slot));
+                let now = have.iter().find(|(n, _)| Some(*n) == holder).copied();
+                if let (Some(n), None) = (holder, now) {
+                    // An item this list doesn't know stays where it is.
+                    cx.label_as_is(ui, &label, &format!("{BAG}/{n}/EquippedSlot"));
+                    let id = cx.text(&format!("{BAG}/{n}/ItemData/TypeTag")).unwrap_or_default();
+                    ui.weak(id); // i18n-ok: an id from the save
+                    ui.end_row();
+                    continue;
+                }
                 match &now {
                     Some((n, _)) => cx.label_as_is(ui, &label, &format!("{BAG}/{n}/EquippedSlot")),
                     None => drop(ui.label(&label)), // i18n-ok: translated above
