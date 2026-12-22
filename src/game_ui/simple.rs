@@ -14,6 +14,19 @@ pub mod choices;
 mod classic_specs;
 pub mod cuphead_ids;
 pub mod gungeon_flags;
+pub mod crosscode_ids;
+pub mod hyper_light_ids;
+pub mod messenger_ids;
+pub mod monster_train_ids;
+pub mod hellpoint_ids;
+pub mod minecraft_dungeons_2_ids;
+pub mod minecraft_dungeons_ids;
+pub mod momodora_ids;
+pub mod wizard_ids;
+pub mod dave_ids;
+pub mod mortal_shell_2_ids;
+pub mod schedule1_ids;
+pub mod team_cherry_ids;
 pub mod families;
 mod defs;
 #[cfg(test)]
@@ -1055,6 +1068,69 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     }
     if s.name == "Enter the Gungeon" {
         super::gungeon::show(ui, cx);
+    }
+    if s.name.starts_with("Schedule I: ") {
+        super::schedule1::show(ui, cx, s);
+    }
+    if s.name == hyper_light_ids::NAME {
+        super::hyper_light::show(ui, cx);
+    }
+    if [monster_train_ids::RUN, monster_train_ids::RUN_2].contains(&s.name) {
+        super::monster_train::show(ui, cx, s.name == monster_train_ids::RUN_2);
+    }
+    if s.name == "The Messenger" {
+        super::messenger::show(ui, cx);
+    }
+    if s.name == "Wizard of Legend" {
+        super::wizard_of_legend::show(ui, cx);
+    }
+    if s.name == "Momodora: Reverie Under the Moonlight" {
+        super::momodora::show(ui, cx);
+    }
+    if s.name == "Minecraft Dungeons" {
+        super::minecraft_dungeons::show(ui, cx);
+    }
+    if s.name == "Minecraft Dungeons II" {
+        super::minecraft_dungeons_2::show(ui, cx);
+    }
+    if s.name == "Hellpoint" {
+        super::hellpoint::show(ui, cx);
+    }
+    if s.name == "TUNIC" {
+        super::tunic::show(ui, cx);
+    }
+    if s.name == "CrossCode" {
+        super::crosscode::show(ui, cx);
+    }
+    if s.name == "Dave the Diver" {
+        super::dave::show(ui, cx);
+    }
+    if s.name == "Mortal Shell II" {
+        super::mortal_shell_2::show(ui, cx);
+    }
+    if s.name == "Stellar Blade" {
+        super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick an item and save; it joins Eve's inventory. Only items you don't have yet are listed. Story items and add-on content are left out."));
+    }
+    if s.name == "ENDER LILIES: Quietus of the Knights" {
+        super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick a spirit, relic or ability and save; Lily has it from then on. Only ones you don't have yet are listed. A new spirit starts at level 1."));
+    }
+    if s.name == "Death's Door" {
+        super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick something and save; the crow has it from then on, and it no longer lies in the world. Only what you don't have yet is listed. Story items are left out."));
+    }
+    if s.name == "Monster Sanctuary" {
+        super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick an item and save; it joins your inventory. Only items you don't have yet are listed, and each starts with one. Weapons, accessories, keys and story items are left out."));
+    }
+    if s.name == "Ghostrunner" {
+        super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick a sword, artifact or audio log and save; it counts as found from then on. Only ones you don't have yet are listed."));
+    }
+    if s.name == "Blue Fire" {
+        super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick something and save; Umbra has it from then on. Only what you don't have yet is listed."));
+    }
+    if s.name == "Timespinner" {
+        super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out."));
+    }
+    if s.name == "Lies of P" {
+        super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick an item or set a count and save; it joins your bag. Only items you don't have yet are listed. Weapons, keys and story items are left out."));
     }
     if s.name.starts_with("Resident Evil 2 (") || s.name.starts_with("Resident Evil 3 (") {
         super::re_box::show(ui, cx, s);

@@ -21,6 +21,8 @@ pub mod borderlands3;
 pub mod bsii;
 pub mod dat1;
 pub mod sii;
+pub mod trucks;
+mod timespinner;
 pub mod totalwar;
 pub mod totalwar1;
 pub mod xgames;
@@ -230,6 +232,7 @@ mod rimworld;
 pub(crate) mod oni;
 pub mod oni_map;
 pub mod owlcat;
+pub mod re_requiem;
 pub(crate) mod ree;
 pub mod mhrise_names;
 pub mod mhwilds_names;
@@ -238,6 +241,8 @@ mod ree_names_more;
 pub(crate) mod er_items;
 mod sekiro_items;
 pub mod gvas;
+pub mod gvas_add;
+pub mod gvas_items;
 pub mod gvas_pal;
 pub mod satisfactory;
 pub mod gff;
@@ -261,6 +266,8 @@ pub mod nested;
 pub mod lua;
 pub mod moai;
 pub mod hades_data;
+pub mod hades_unlock_ids;
+pub mod hades_unlocks;
 pub mod luabins;
 pub mod essentials;
 pub mod essentials_classic;
@@ -281,6 +288,7 @@ pub mod sdtd;
 pub mod pbz;
 pub mod veilguard;
 pub mod tunic;
+pub mod tunic_names;
 pub mod xenonauts;
 pub mod khcom;
 pub mod fe7;
@@ -324,6 +332,8 @@ pub mod sn2;
 pub mod ff16;
 pub mod atomic_heart;
 pub mod deathloop;
+pub mod deaths_door;
+pub mod monster_sanctuary;
 pub mod gta5;
 mod gta5_names;
 pub mod jade;
@@ -2337,7 +2347,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if nrbf::looks(d) {
         if let Ok(t) = nrbf::parse(d) {
-            return Some(t);
+            return Some(monster_sanctuary::offer(deaths_door::offer(t)));
         }
     }
     if let Ok(t) = nbt::parse(d) {
@@ -2499,6 +2509,11 @@ pub fn parse_text(text: &str, ext: &str) -> Option<TreeDoc> {
     if t.starts_with('<') {
         if geometrydash::looks(t) {
             if let Ok(doc) = geometrydash::parse(text) {
+                return Some(doc);
+            }
+        }
+        if timespinner::looks(t) {
+            if let Ok(doc) = timespinner::parse(text) {
                 return Some(doc);
             }
         }

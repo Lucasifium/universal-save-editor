@@ -3,7 +3,7 @@ tab = "Lunais"
 accent = [120, 80, 190]
 kind = "XML"
 markers = ["/TimespinnerSave/Stats/@MaxSand", "/TimespinnerSave/@Money"]
-subtitle = 'TSSave.sav from Saved Games\Timespinner\Timespinner\AllPlayers. Money, experience, kills and the health, aura and sand upgrades you found. Items are kept as numbers and stay in the Tree. Close the game first.'
+subtitle = 'TSSave.sav from Saved Games\Timespinner\Timespinner\AllPlayers. Money, experience, the health, aura and sand upgrades you found, your items and gear, and what your orbs have learned. Close the game first.'
 tiles = [
     ["Money", "/TimespinnerSave/@Money"],
     ["Experience", "/TimespinnerSave/Stats/@Exp"],
@@ -22,4 +22,159 @@ title = "Totals"
 rows = [
     ["Enemies killed", "/TimespinnerSave/@Kills"],
     ["Play time (seconds)", "/TimespinnerSave/@Time"],
+]
+
+[[lists]]
+title = "Items"
+path = "/TimespinnerSave/Inventory/UseItems/Item"
+shape = "array"
+id_key = "@Key"
+qty_keys = ["@Count"]
+names = [
+    ["1", "Potion"],
+    ["2", "Ether"],
+    ["3", "Sand Vial"],
+    ["4", "Hi-Potion"],
+    ["5", "Hi-Ether"],
+    ["6", "Sand Bottle"],
+    ["7", "Berry Pick-Mi-Up"],
+    ["8", "Berry Pick-Mi-Up+"],
+    ["9", "Mind Refresh"],
+    ["10", "Mind Refresh ULTRA"],
+    ["11", "Antidote"],
+    ["12", "Chaos Rose"],
+    ["13", "Warp Shard"],
+    ["14", "Dream Wisp"],
+    ["16", "Lachiemi Sun"],
+    ["17", "Jerky"],
+    ["18", "Biscuit"],
+    ["19", "Fried Cheveur"],
+    ["20", "Sautéed Wyvern Tail"],
+    ["21", "Unagi Roll"],
+    ["22", "Cheveur au Vin"],
+    ["23", "Royal Casserole"],
+    ["24", "Spaghetti"],
+    ["25", "Plump Maggot"],
+    ["26", "Orange Juice"],
+    ["27", "Filigree Tea"],
+    ["28", "Empress Cake"],
+    ["29", "Rotten Tail"],
+    ["30", "Alchemy Tools"],
+    ["31", "Galaxy Stone"],
+    ["32", "Magic Marbles"],
+    ["33", "Essence Crystal"],
+    ["34", "Gold Ring"],
+    ["35", "Gold Necklace"],
+    ["36", "Herb"],
+    ["37", "Mushroom"],
+    ["38", "Plasma Crystal"],
+    ["39", "Plasma IV Bag"],
+    ["40", "Cheveur Drumstick"],
+    ["41", "Wyvern Tail"],
+    ["42", "Eel Meat"],
+    ["43", "Cheveur Breast"],
+    ["44", "Food Synthesizer"],
+    ["45", "Cheveur Feather"],
+    ["46", "Siren Ink"],
+    ["47", "Plasma Core"],
+    ["48", "Silver Ore"],
+    ["49", "Historical Documents"],
+]
+
+[[lists]]
+title = "Equipment"
+path = "/TimespinnerSave/Inventory/Equipment/Item"
+shape = "array"
+id_key = "@Key"
+qty_keys = ["@Count"]
+names = [
+    ["1", "Sunglasses"],
+    ["2", "Security Visor"],
+    ["3", "Engineer Goggles"],
+    ["4", "Leather Helmet"],
+    ["5", "Copper Helmet"],
+    ["6", "Pointy Hat"],
+    ["7", "Dragoon Helmet"],
+    ["8", "Buckle Hat"],
+    ["9", "Advisor Hat"],
+    ["10", "Librarian Hat"],
+    ["11", "Combat Helmet"],
+    ["12", "Captain's Cap"],
+    ["13", "Lab Glasses"],
+    ["14", "Empire Crown"],
+    ["15", "Viletian Crown"],
+    ["16", "Eternal Crown"],
+    ["33", "Old Coat"],
+    ["34", "Trendy Jacket"],
+    ["35", "Security Vest"],
+    ["36", "Leather Jerkin"],
+    ["37", "Copper Breastplate"],
+    ["38", "Traveler's Cloak"],
+    ["39", "Dragoon Armor"],
+    ["40", "Midnight Cloak"],
+    ["41", "Advisor Robe"],
+    ["42", "Librarian Robe"],
+    ["43", "Military Armor"],
+    ["44", "Captain's Uniform"],
+    ["45", "Lab Coat"],
+    ["46", "Empress Robe"],
+    ["47", "Princess Dress"],
+    ["48", "Eternal Coat"],
+    ["65", "Synthetic Plume"],
+    ["66", "Cheveur Plume"],
+    ["67", "Metal Wristband"],
+    ["68", "Nymph Hairband"],
+    ["69", "Mother o' Pearl"],
+    ["70", "Bird Statue"],
+    ["71", "Chaos Stole"],
+    ["72", "Pendulum"],
+    ["73", "Chaos Horn"],
+    ["74", "Filigree Clasp"],
+    ["75", "Azure Stole"],
+    ["76", "Ancient Coin"],
+    ["77", "Shiny Rock"],
+    ["78", "Galaxy Earrings"],
+    ["79", "Selen's Bangle"],
+    ["80", "Glass Pumpkin"],
+    ["81", "Gilded Egg"],
+]
+
+[[lists]]
+title = "Orb experience"
+path = "/TimespinnerSave/Inventory/Orbs/Item"
+shape = "array"
+id_key = "@Key"
+qty_keys = ["@Exp"]
+names = [
+    ["1", "Blue Orb"],
+    ["2", "Blade Orb"],
+    ["3", "Fire Orb"],
+    ["4", "Plasma Orb"],
+    ["5", "Iron Orb"],
+    ["6", "Ice Orb"],
+    ["7", "Wind Orb"],
+    ["8", "Gun Orb"],
+    ["9", "Umbra Orb"],
+    ["10", "Empire Orb"],
+    ["11", "Eye Orb"],
+    ["12", "Blood Orb"],
+    ["13", "Forbidden Tome"],
+    ["14", "Shattered Orb"],
+    ["15", "Nether Orb"],
+    ["16", "Radiant Orb"],
+]
+
+[[lists]]
+title = "Familiar experience"
+path = "/TimespinnerSave/Inventory/Familiars/Item"
+shape = "array"
+id_key = "@Key"
+qty_keys = ["@Exp"]
+names = [
+    ["1", "Meyef"],
+    ["2", "Griffin"],
+    ["3", "Merchant Crow"],
+    ["4", "Kobo"],
+    ["5", "Sprite"],
+    ["6", "Demon"],
 ]

@@ -37,6 +37,38 @@
 - Ash of Gods: Redemption: new screen for gold, strix, morale, and companions' loyalty and injuries.
 - The Banner Saga 2: new screen for each caravan's renown, supplies, morale and people, and every hero's stats.
 - The Banner Saga: new screen for each caravan's renown, supplies, morale and people, and every hero's stats.
+- Farming Simulator: repair, wash and renew every machine, buy land, and change animals and storage. Works on the other files of the savegame folder.
+- Euro Truck Simulator 2 and American Truck Simulator: buy, enlarge and sell garages, and mark cities as visited.
+- Euro Truck Simulator 2 and American Truck Simulator: packed saves are now written as plain text, so there is no signature for the game to turn down.
+- Stellar Blade: add Nano Suits, hairstyles, glasses, earrings, drone packs, gear and Exospines you don't have yet. Every item now shows by its name in the game.
+- Lies of P: add amulets, defense parts, clothing, consumables and upgrade materials. Every item now shows by name.
+- Resident Evil Requiem: weapons, parts, ammo and key items now show by name.
+- Monster Sanctuary: items by name, and items and eggs you can add.
+- Hellpoint: change stats and equipment, see items by name, and add weapons, armor, modules, conductors and materials.
+- Minecraft Dungeons: level, gear, and items by name with rarity, power, enchantments and gilding to change and items to add.
+- Minecraft Dungeons II: new screen for emeralds, level, the town merchants, gear and items, with rarity, power, effects and enchantments to change and items to add.
+- Momodora: Reverie Under the Moonlight: change equipped items, and tick every active and passive item you want to have.
+- Death's Door: add weapons, spells, shiny things and doors.
+- Timespinner: items, gear and orb experience by name, and orbs, spells, rings, relics, familiars and gear you can add.
+- Ghostrunner: change the equipped sword and add swords, artifacts and audio logs.
+- ENDER LILIES: add any spirit, relic or ability, and see spirits by name.
+- Hades: set the rank of every weapon aspect, hidden ones included, and unlock the House Contractor's work.
+- Mortal Shell II: set weapon and tarstone levels, and see weapons, shells, tarstones and treasures under their names in the game.
+- Hades II: unlock weapons, aspects, tools, familiars, incantations, Arcana cards and keepsakes, and add resources you haven't found yet.
+- TUNIC: tick weapons, tools, cards, hero relics, golden trophies and manual pages, and set upgrade levels. Saves written on Windows now open on the game screen.
+- Monster Train: new screen for Covenant levels, clans, cards and artifacts, and for the gold, Pyre health and deck of a run.
+- Monster Train 2: clan levels, Pyre Hearts, souls, cards and artifacts by name, and the gold, Pyre health and deck of a run.
+- The Messenger: set your Time Shards and tick the Climbing Claws, Wingsuit, Rope Dart and Lightfoot Tabi.
+- Wizard of Legend: unlock any arcana, signature or relic by name.
+- Megabonk: new screen for silver, shop upgrades, characters, unlocks and run totals.
+- Hyper Light Drifter: new screen for gearbits, keys, guns and their upgrades, outfits, skills, modules and warp points.
+- CrossCode: every item by name in the auto save and each save slot, and change what Lea wears.
+- Dave the Diver: ingredients and materials by name, materials you can add, Max crafting materials, and your staff's levels and skills.
+- Schedule I: edit the items and cash you carry, storage racks, product prices, relationships and your dealers' cash.
+- Saves with JSON inside JSON keep the game's exact spacing around the values you change.
+- Hollow Knight: give every map and pin, complete the Hunter's Journal, unlock the Hall of Gods statues, and edit key items, unbreakable charms, mask shards and vessel fragments.
+- Hollow Knight: Silksong: add any tool or silk skill, maps, pins and stations, complete the Hunter's Journal, and see items by name.
+- Blue Fire: items by name, and weapons, tunics, spirits and emotes you can add.
 - Donkey Kong Country: Tropical Freeze: new screen for Banana Coins, balloons and the items from Funky's shop.
 - Kirby and the Forgotten Land: new screen for Star Coins, Rare Stones, stages, Copy Abilities and figures.
 - Kirby Star Allies: new screen for lives, Point Stars, stages and Dream Friends in all three files.
