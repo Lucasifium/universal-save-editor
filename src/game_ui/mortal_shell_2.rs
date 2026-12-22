@@ -40,7 +40,7 @@ fn level(ui: &mut Ui, cx: &mut GameCtx, p: &str, name: &str, from: i64, max: i64
     if cx.modified(p) {
         super::note_edited(ui);
     }
-    let r = ui.add_enabled_ui(cx.can_edit(p), |ui| ui.add_sized([60.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut v).range(from..=max).clamp_existing_to_range(false).speed(0.1))).inner;
+    let r = ui.add_enabled_ui(cx.can_edit(p), |ui| crate::widgets::drag_sized(ui, [60.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut v).range(from..=max).clamp_existing_to_range(false).speed(0.1))).inner;
     r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, name));
     if v != have + from && !super::only_left(&r, (have + from) as f64, v as f64, max as f64, 0) {
         cx.set(p, Value::from(v - from));

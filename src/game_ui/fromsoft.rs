@@ -358,7 +358,7 @@ fn item_lists(g: Game, ui: &mut Ui, cx: &mut GameCtx, accent: Color32) {
             if let Some(serde_json::Value::Array(a)) = cx.get("/Learned/Skills & prosthetic tools").cloned() {
                 ui.horizontal_wrapped(|ui| {
                     for n in a.iter().filter_map(|v| v.as_str()) {
-                        egui::Frame::none().fill(inset_fill(ui, accent)).rounding(10.0).inner_margin(egui::Margin::symmetric(8.0, 3.0)).show(ui, |ui| {
+                        egui::Frame::none().fill(inset_fill(ui, accent)).inner_margin(egui::Margin::symmetric(8.0, 3.0)).show(ui, |ui| {
                             ui.label(RichText::new(n).size(crate::theme::size::CAPTION));
                         });
                     }
@@ -457,7 +457,7 @@ fn item_lists(g: Game, ui: &mut Ui, cx: &mut GameCtx, accent: Color32) {
         };
         let (l, k) = &slots[i];
         let p = format!("/{}/{}", pointer_escape(l), pointer_escape(k));
-        egui::Frame::none().fill(inset_fill(ui, accent)).rounding(8.0).inner_margin(10.0).show(ui, |ui| {
+        egui::Frame::none().fill(inset_fill(ui, accent)).inner_margin(10.0).show(ui, |ui| {
             ui.set_width(ui.available_width());
             ui.horizontal(|ui| {
                 ui.label(RichText::new(if query.is_empty() { k.clone() } else { format!("{l} \u{203A} {k}") }).strong());

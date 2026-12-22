@@ -91,7 +91,7 @@ fn golden_eggs(ui: &mut Ui, cx: &mut GameCtx) {
                     let was = eggs(bonus, step);
                     let mut n = was;
                     ui.label(stat); // i18n-ok: the game's own name
-                    let r = ui.add(egui::DragValue::new(&mut n).range(0..=MANY_EGGS).clamp_existing_to_range(false).speed(0.2));
+                    let r = crate::widgets::drag(ui, egui::DragValue::new(&mut n).range(0..=MANY_EGGS).clamp_existing_to_range(false).speed(0.2));
                     r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, stat));
                     if n != was {
                         new = Some(with_eggs(&data, id, key, step, n));

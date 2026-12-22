@@ -112,7 +112,7 @@ fn hero(ui: &mut Ui, cx: &mut GameCtx) {
 fn number_box(ui: &mut Ui, id: &str, name: &str, now: i64, most: i64) -> Option<i64> {
     let mut to = now;
     let size = [100.0, ui.spacing().interact_size.y];
-    let r = ui.push_id(id, |ui| ui.add_sized(size, egui::DragValue::new(&mut to).range(1..=most).clamp_existing_to_range(false).speed(0.2))).inner;
+    let r = ui.push_id(id, |ui| crate::widgets::drag_sized(ui, size, egui::DragValue::new(&mut to).range(1..=most).clamp_existing_to_range(false).speed(0.2))).inner;
     r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, name));
     (to != now && !super::only_left(&r, now as f64, to as f64, most as f64, 0)).then_some(to)
 }
