@@ -2055,6 +2055,16 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         }
         return Some(t);
     }
+    if d.starts_with(gvas::MILESTONE) {
+        if let Ok(t) = gvas::parse_milestone(d) {
+            return Some(t);
+        }
+    }
+    if d.starts_with(&[1, 0, 0, 0]) {
+        if let Ok(t) = gvas::parse_bare(d) {
+            return Some(t);
+        }
+    }
     if autostrong::is_plain(d) {
         if let Ok(t) = ree::parse_at(d, 0x20) {
             return Some(t);

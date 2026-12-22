@@ -747,6 +747,281 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Laufwerke erneut durchsuchen
 
+# data/games, indies 5
+
+<id>.company.sav (one file per slot) from AppData\\Local\\BusSimulator18\\Saved\\SaveGames. Money, experience, totals, employees and buses. Close the game first.
+= <id>.company.sav (eine Datei pro Spielstand) aus AppData\Local\BusSimulator18\Saved\SaveGames. Geld, Erfahrung, Gesamtwerte, Mitarbeiter und Busse. Schließe zuerst das Spiel.
+
+Accidents
+= Unfälle
+
+Adoption experience
+= Vermittlungserfahrung
+
+Adoption rank
+= Vermittlungsrang
+
+Autosave_Classic.sav from AppData\\Local\\PostalREDUX\\Saved\\SaveGames. Health and the ammo of every weapon. Close the game first.
+= Autosave_Classic.sav aus AppData\Local\PostalREDUX\Saved\SaveGames. Gesundheit und die Munition jeder Waffe. Schließe zuerst das Spiel.
+
+Badge points
+= Abzeichenpunkte
+
+Badge points collected
+= Gesammelte Abzeichenpunkte
+
+Badge slots
+= Abzeichenplätze
+
+Balance in cents
+= Kontostand in Cent
+
+Blind boxes
+= Überraschungsboxen
+
+Blind boxes opened
+= Geöffnete Überraschungsboxen
+
+Bolts turned
+= Gedrehte Schrauben
+
+Buses
+= Busse
+
+CAREER.sav from AppData\\Local\\motogp20\\Saved\\SaveGames. Credits, reputation and development points. Close the game first.
+= CAREER.sav aus AppData\Local\motogp20\Saved\SaveGames. Credits, Ansehen und Entwicklungspunkte. Schließe zuerst das Spiel.
+
+Career.sav from AppData\\Local\\supercross2\\Saved\\SaveGames. Reputation and experience. Close the game first.
+= Career.sav aus AppData\Local\supercross2\Saved\SaveGames. Ansehen und Erfahrung. Schließe zuerst das Spiel.
+
+Cars owned
+= Eigene Autos
+
+Cars sold
+= Verkaufte Autos
+
+Chassis
+= Chassis
+
+Crow eyes
+= Krähenaugen
+
+Cubes made
+= Erzeugte Würfel
+
+Development points
+= Entwicklungspunkte
+
+Dirt bikes
+= Geländemotorräder
+
+Dusty slams
+= Dusty-Schläge
+
+DustysMemories.sav from AppData\\Local\\Rad\\Saved\\SaveGames. Ammo, extra lives, gems and level progress. Close the game first.
+= DustysMemories.sav aus AppData\Local\Rad\Saved\SaveGames. Munition, Extraleben, Edelsteine und Levelfortschritt. Schließe zuerst das Spiel.
+
+Events won
+= Gewonnene Events
+
+Fare dodgers caught
+= Erwischte Schwarzfahrer
+
+Finished
+= Abgeschlossen
+
+Fruit and vegetables
+= Obst und Gemüse
+
+Game screen: Pons, badge points and badge slots
+= Spielansicht: Pons, Abzeichenpunkte und Abzeichenplätze
+
+Game screen: ability points, ability levels and pet adoption
+= Spielansicht: Fähigkeitspunkte, Fähigkeitsstufen und Tiervermittlung
+
+Game screen: ammo, extra lives, gems and level progress
+= Spielansicht: Munition, Extraleben, Edelsteine und Levelfortschritt
+
+Game screen: coins, gears and blind boxes
+= Spielansicht: Münzen, Zahnräder und Überraschungsboxen
+
+Game screen: coins, health, sword stats, jumps and totals
+= Spielansicht: Münzen, Gesundheit, Schwertwerte, Sprünge und Gesamtwerte
+
+Game screen: credits and experience
+= Spielansicht: Credits und Erfahrung
+
+Game screen: credits, experience and events won
+= Spielansicht: Credits, Erfahrung und gewonnene Events
+
+Game screen: credits, prestige, and career reputation and experience
+= Spielansicht: Credits, Prestige sowie Ansehen und Erfahrung in der Karriere
+
+Game screen: credits, reputation, development points and historic mode money
+= Spielansicht: Credits, Ansehen, Entwicklungspunkte und Geld im historischen Modus
+
+Game screen: health and the ammo of every weapon
+= Spielansicht: Gesundheit und die Munition jeder Waffe
+
+Game screen: money, experience and totals
+= Spielansicht: Geld, Erfahrung und Gesamtwerte
+
+Game screen: money, experience, totals, employees and buses
+= Spielansicht: Geld, Erfahrung, Gesamtwerte, Mitarbeiter und Busse
+
+Game screen: score, shift and approval of every profile
+= Spielansicht: Punktzahl, Schicht und Zustimmung jedes Profils
+
+Game screen: talismans, voodoo dolls and crow eyes
+= Spielansicht: Talismane, Voodoo-Puppen und Krähenaugen
+
+Game screen: the bike upgrades of every rider and challenge stars
+= Spielansicht: die Motorrad-Verbesserungen aller Fahrer und die Sterne der Herausforderungen
+
+Game screen: the day, the time, strength, hunger, hydration, proteins and vegetables
+= Spielansicht: Tag, Uhrzeit, Kraft, Hunger, Flüssigkeit, Proteine und Gemüse
+
+Game_0.sav (one file per slot) from AppData\\Local\\MR4\\Saved\\SaveGames. The bike upgrades of every rider and challenge stars. Close the game first.
+= Game_0.sav (eine Datei pro Spielstand) aus AppData\Local\MR4\Saved\SaveGames. Die Motorrad-Verbesserungen aller Fahrer und die Sterne der Herausforderungen. Schließe zuerst das Spiel.
+
+Gears
+= Zahnräder
+
+Gears collected
+= Gesammelte Zahnräder
+
+Historic mode
+= Historischer Modus
+
+Historic mode money
+= Geld im historischen Modus
+
+Jobs completed
+= Erledigte Aufträge
+
+Jumps in a row
+= Sprünge hintereinander
+
+Kilometers driven
+= Gefahrene Kilometer
+
+Main abilities
+= Hauptfähigkeiten
+
+Parts removed
+= Ausgebaute Teile
+
+Parts repaired
+= Reparierte Teile
+
+Passengers
+= Fahrgäste
+
+Pets waiting for a home
+= Tiere ohne Zuhause
+
+PlayerProfile.sav from AppData\\Local\\hotwheels\\Saved\\SaveGames. Coins, gears and blind boxes. Close the game first.
+= PlayerProfile.sav aus AppData\Local\hotwheels\Saved\SaveGames. Münzen, Zahnräder und Überraschungsboxen. Schließe zuerst das Spiel.
+
+PlayerProfile.sav from AppData\\Local\\motogp20\\Saved\\SaveGames. Historic mode money and races won. Close the game first.
+= PlayerProfile.sav aus AppData\Local\motogp20\Saved\SaveGames. Geld und gewonnene Rennen im historischen Modus. Schließe zuerst das Spiel.
+
+PlayerProfile.sav from AppData\\Local\\ride3\\Saved\\SaveGames. Credits, experience and events won. Close the game first.
+= PlayerProfile.sav aus AppData\Local\ride3\Saved\SaveGames. Credits, Erfahrung und gewonnene Events. Schließe zuerst das Spiel.
+
+PlayerProfile.sav from AppData\\Local\\ride4\\Saved\\SaveGames. Credits and experience. Close the game first.
+= PlayerProfile.sav aus AppData\Local\ride4\Saved\SaveGames. Credits und Erfahrung. Schließe zuerst das Spiel.
+
+PlayerProfile.sav from AppData\\Local\\supercross2\\Saved\\SaveGames. Credits and prestige. Close the game first.
+= PlayerProfile.sav aus AppData\Local\supercross2\Saved\SaveGames. Credits und Prestige. Schließe zuerst das Spiel.
+
+Podiums
+= Podestplätze
+
+Pole positions
+= Pole-Positions
+
+Pons
+= Pons
+
+Profile 1
+= Profil 1
+
+Profile 2
+= Profil 2
+
+Profile 3
+= Profil 3
+
+Profile 4
+= Profil 4
+
+Quads
+= Quads
+
+Races completed
+= Beendete Rennen
+
+Red lights jumped
+= Überfahrene rote Ampeln
+
+Reloads
+= Neuladungen
+
+Riders
+= Fahrer
+
+Routes driven
+= Gefahrene Linien
+
+Secret areas
+= Geheime Bereiche
+
+Shift
+= Schicht
+
+SixInchesSave1.sav (one file per slot) from AppData\\Local\\SupralandSIU\\Saved\\SaveGames. Coins, health, sword stats, jumps and totals. Close the game first.
+= SixInchesSave1.sav (eine Datei pro Spielstand) aus AppData\Local\SupralandSIU\Saved\SaveGames. Münzen, Gesundheit, Schwertwerte, Sprünge und Gesamtwerte. Schließe zuerst das Spiel.
+
+Speeding tickets
+= Strafzettel für zu schnelles Fahren
+
+Street bikes
+= Straßenmotorräder
+
+Super abilities
+= Superfähigkeiten
+
+Trips started
+= Begonnene Fahrten
+
+Turbo
+= Turbo
+
+Voodoo dolls
+= Voodoo-Puppen
+
+Weapons picked up
+= Aufgehobene Waffen
+
+gamesaveslot_01.sav (one file per slot) from AppData\\Local\\The_Dark_Occult\\Saved\\SaveGames. Talismans, voodoo dolls and crow eyes. Close the game first.
+= gamesaveslot_01.sav (eine Datei pro Spielstand) aus AppData\Local\The_Dark_Occult\Saved\SaveGames. Talismane, Voodoo-Puppen und Krähenaugen. Schließe zuerst das Spiel.
+
+global (one file per profile) from AppData\\LocalLow\\Red Dot Games\\Car Mechanic Simulator 2015\\profile1. Money, experience and totals. Close the game first.
+= global (eine Datei pro Profil) aus AppData\LocalLow\Red Dot Games\Car Mechanic Simulator 2015\profile1. Geld, Erfahrung und Gesamtwerte. Schließe zuerst das Spiel.
+
+profiles2.json from AppData\\Local\\Quadriga Games\\Police Force 2. Score, shift and approval of every profile. Close the game first.
+= profiles2.json aus AppData\Local\Quadriga Games\Police Force 2. Punktzahl, Schicht und Zustimmung jedes Profils. Schließe zuerst das Spiel.
+
+saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, strength, hunger, hydration, proteins and vegetables. Close the game first.
+= saveGame1.sav (eine Datei pro Spielstand) aus <Spielordner>\Binaries\Win32. Tag, Uhrzeit, Kraft, Hunger, Flüssigkeit, Proteine und Gemüse. Schließe zuerst das Spiel.
+
+savedata.json from AppData\\LocalLow\\Outright Games Ltd\\DC League of Super Pets\\saves. Ability points, ability levels and pet adoption. Close the game first.
+= savedata.json aus AppData\LocalLow\Outright Games Ltd\DC League of Super Pets\saves. Fähigkeitspunkte, Fähigkeitsstufen und Tiervermittlung. Schließe zuerst das Spiel.
+
+slot1.hat (one file per slot) from the game's install folder\\HatinTimeGame\\SaveData. Pons, badge points and badge slots. Close the game first.
+= slot1.hat (eine Datei pro Spielstand) aus <Spielordner>\HatinTimeGame\SaveData. Pons, Abzeichenpunkte und Abzeichenplätze. Schließe zuerst das Spiel.
+
 # data/games, indies 4
 
 Armor shards

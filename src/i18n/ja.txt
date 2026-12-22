@@ -747,6 +747,281 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# data/games, indies 5
+
+<id>.company.sav (one file per slot) from AppData\\Local\\BusSimulator18\\Saved\\SaveGames. Money, experience, totals, employees and buses. Close the game first.
+= AppData\Local\BusSimulator18\Saved\SaveGames の <id>.company.sav（スロットごとに1ファイル）。お金、経験値、合計、従業員、バス。先にゲームを終了してください。
+
+Accidents
+= 事故
+
+Adoption experience
+= 里親探し経験値
+
+Adoption rank
+= 里親探しランク
+
+Autosave_Classic.sav from AppData\\Local\\PostalREDUX\\Saved\\SaveGames. Health and the ammo of every weapon. Close the game first.
+= AppData\Local\PostalREDUX\Saved\SaveGames の Autosave_Classic.sav。体力と各武器の弾薬。先にゲームを終了してください。
+
+Badge points
+= バッジポイント
+
+Badge points collected
+= 集めたバッジポイント
+
+Badge slots
+= バッジスロット
+
+Balance in cents
+= 残高（セント）
+
+Blind boxes
+= ブラインドボックス
+
+Blind boxes opened
+= 開けたブラインドボックス
+
+Bolts turned
+= 回したボルト
+
+Buses
+= バス
+
+CAREER.sav from AppData\\Local\\motogp20\\Saved\\SaveGames. Credits, reputation and development points. Close the game first.
+= AppData\Local\motogp20\Saved\SaveGames の CAREER.sav。クレジット、評判、開発ポイント。先にゲームを終了してください。
+
+Career.sav from AppData\\Local\\supercross2\\Saved\\SaveGames. Reputation and experience. Close the game first.
+= AppData\Local\supercross2\Saved\SaveGames の Career.sav。評判と経験値。先にゲームを終了してください。
+
+Cars owned
+= 所有している車
+
+Cars sold
+= 売った車
+
+Chassis
+= シャシー
+
+Crow eyes
+= カラスの目
+
+Cubes made
+= 作ったキューブ
+
+Development points
+= 開発ポイント
+
+Dirt bikes
+= ダートバイク
+
+Dusty slams
+= ダスティの叩きつけ
+
+DustysMemories.sav from AppData\\Local\\Rad\\Saved\\SaveGames. Ammo, extra lives, gems and level progress. Close the game first.
+= AppData\Local\Rad\Saved\SaveGames の DustysMemories.sav。弾薬、残機、ジェム、レベルの進行。先にゲームを終了してください。
+
+Events won
+= 勝利イベント数
+
+Fare dodgers caught
+= 見つけた無賃乗車
+
+Finished
+= クリア済み
+
+Fruit and vegetables
+= 果物と野菜
+
+Game screen: Pons, badge points and badge slots
+= ゲーム画面：ポン、バッジポイント、バッジスロット
+
+Game screen: ability points, ability levels and pet adoption
+= ゲーム画面：アビリティポイント、アビリティレベル、ペットの里親探し
+
+Game screen: ammo, extra lives, gems and level progress
+= ゲーム画面：弾薬、残機、ジェム、レベルの進行
+
+Game screen: coins, gears and blind boxes
+= ゲーム画面：コイン、ギア、ブラインドボックス
+
+Game screen: coins, health, sword stats, jumps and totals
+= ゲーム画面：コイン、体力、剣の性能、ジャンプ、合計
+
+Game screen: credits and experience
+= ゲーム画面：クレジットと経験値
+
+Game screen: credits, experience and events won
+= ゲーム画面：クレジット、経験値、勝利イベント数
+
+Game screen: credits, prestige, and career reputation and experience
+= ゲーム画面：クレジット、プレステージ、キャリアの評判と経験値
+
+Game screen: credits, reputation, development points and historic mode money
+= ゲーム画面：クレジット、評判、開発ポイント、ヒストリックモードのお金
+
+Game screen: health and the ammo of every weapon
+= ゲーム画面：体力と各武器の弾薬
+
+Game screen: money, experience and totals
+= ゲーム画面：お金、経験値、合計
+
+Game screen: money, experience, totals, employees and buses
+= ゲーム画面：お金、経験値、合計、従業員、バス
+
+Game screen: score, shift and approval of every profile
+= ゲーム画面：各プロフィールのスコア、シフト、支持率
+
+Game screen: talismans, voodoo dolls and crow eyes
+= ゲーム画面：タリスマン、ブードゥー人形、カラスの目
+
+Game screen: the bike upgrades of every rider and challenge stars
+= ゲーム画面：各ライダーのバイク強化とチャレンジの星
+
+Game screen: the day, the time, strength, hunger, hydration, proteins and vegetables
+= ゲーム画面：日数、時刻、体力、空腹、水分、たんぱく質、野菜
+
+Game_0.sav (one file per slot) from AppData\\Local\\MR4\\Saved\\SaveGames. The bike upgrades of every rider and challenge stars. Close the game first.
+= AppData\Local\MR4\Saved\SaveGames の Game_0.sav（スロットごとに1ファイル）。各ライダーのバイク強化とチャレンジの星。先にゲームを終了してください。
+
+Gears
+= ギア
+
+Gears collected
+= 集めたギア
+
+Historic mode
+= ヒストリックモード
+
+Historic mode money
+= ヒストリックモードのお金
+
+Jobs completed
+= 完了した仕事
+
+Jumps in a row
+= 連続ジャンプ回数
+
+Kilometers driven
+= 走行キロ数
+
+Main abilities
+= メインアビリティ
+
+Parts removed
+= 外した部品
+
+Parts repaired
+= 修理した部品
+
+Passengers
+= 乗客
+
+Pets waiting for a home
+= 里親を待つペット
+
+PlayerProfile.sav from AppData\\Local\\hotwheels\\Saved\\SaveGames. Coins, gears and blind boxes. Close the game first.
+= AppData\Local\hotwheels\Saved\SaveGames の PlayerProfile.sav。コイン、ギア、ブラインドボックス。先にゲームを終了してください。
+
+PlayerProfile.sav from AppData\\Local\\motogp20\\Saved\\SaveGames. Historic mode money and races won. Close the game first.
+= AppData\Local\motogp20\Saved\SaveGames の PlayerProfile.sav。ヒストリックモードのお金と勝利レース数。先にゲームを終了してください。
+
+PlayerProfile.sav from AppData\\Local\\ride3\\Saved\\SaveGames. Credits, experience and events won. Close the game first.
+= AppData\Local\ride3\Saved\SaveGames の PlayerProfile.sav。クレジット、経験値、勝利イベント数。先にゲームを終了してください。
+
+PlayerProfile.sav from AppData\\Local\\ride4\\Saved\\SaveGames. Credits and experience. Close the game first.
+= AppData\Local\ride4\Saved\SaveGames の PlayerProfile.sav。クレジットと経験値。先にゲームを終了してください。
+
+PlayerProfile.sav from AppData\\Local\\supercross2\\Saved\\SaveGames. Credits and prestige. Close the game first.
+= AppData\Local\supercross2\Saved\SaveGames の PlayerProfile.sav。クレジットとプレステージ。先にゲームを終了してください。
+
+Podiums
+= 表彰台
+
+Pole positions
+= ポールポジション
+
+Pons
+= ポン
+
+Profile 1
+= プロフィール1
+
+Profile 2
+= プロフィール2
+
+Profile 3
+= プロフィール3
+
+Profile 4
+= プロフィール4
+
+Quads
+= クワッドバイク
+
+Races completed
+= 完走したレース
+
+Red lights jumped
+= 信号無視
+
+Reloads
+= ロード回数
+
+Riders
+= ライダー
+
+Routes driven
+= 運転した路線
+
+Secret areas
+= 隠しエリア
+
+Shift
+= シフト
+
+SixInchesSave1.sav (one file per slot) from AppData\\Local\\SupralandSIU\\Saved\\SaveGames. Coins, health, sword stats, jumps and totals. Close the game first.
+= AppData\Local\SupralandSIU\Saved\SaveGames の SixInchesSave1.sav（スロットごとに1ファイル）。コイン、体力、剣の性能、ジャンプ、合計。先にゲームを終了してください。
+
+Speeding tickets
+= スピード違反
+
+Street bikes
+= ロードバイク
+
+Super abilities
+= スーパーアビリティ
+
+Trips started
+= 開始した運行
+
+Turbo
+= ターボ
+
+Voodoo dolls
+= ブードゥー人形
+
+Weapons picked up
+= 拾った武器
+
+gamesaveslot_01.sav (one file per slot) from AppData\\Local\\The_Dark_Occult\\Saved\\SaveGames. Talismans, voodoo dolls and crow eyes. Close the game first.
+= AppData\Local\The_Dark_Occult\Saved\SaveGames の gamesaveslot_01.sav（スロットごとに1ファイル）。タリスマン、ブードゥー人形、カラスの目。先にゲームを終了してください。
+
+global (one file per profile) from AppData\\LocalLow\\Red Dot Games\\Car Mechanic Simulator 2015\\profile1. Money, experience and totals. Close the game first.
+= AppData\LocalLow\Red Dot Games\Car Mechanic Simulator 2015\profile1 の global（プロフィールごとに1ファイル）。お金、経験値、合計。先にゲームを終了してください。
+
+profiles2.json from AppData\\Local\\Quadriga Games\\Police Force 2. Score, shift and approval of every profile. Close the game first.
+= AppData\Local\Quadriga Games\Police Force 2 の profiles2.json。各プロフィールのスコア、シフト、支持率。先にゲームを終了してください。
+
+saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, strength, hunger, hydration, proteins and vegetables. Close the game first.
+= <ゲームのインストールフォルダー>\Binaries\Win32 の saveGame1.sav（スロットごとに1ファイル）。日数、時刻、体力、空腹、水分、たんぱく質、野菜。先にゲームを終了してください。
+
+savedata.json from AppData\\LocalLow\\Outright Games Ltd\\DC League of Super Pets\\saves. Ability points, ability levels and pet adoption. Close the game first.
+= AppData\LocalLow\Outright Games Ltd\DC League of Super Pets\saves の savedata.json。アビリティポイント、アビリティレベル、ペットの里親探し。先にゲームを終了してください。
+
+slot1.hat (one file per slot) from the game's install folder\\HatinTimeGame\\SaveData. Pons, badge points and badge slots. Close the game first.
+= <ゲームのインストールフォルダー>\HatinTimeGame\SaveData の slot1.hat（スロットごとに1ファイル）。ポン、バッジポイント、バッジスロット。先にゲームを終了してください。
+
 # data/games, indies 4
 
 Armor shards

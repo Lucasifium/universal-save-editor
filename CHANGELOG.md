@@ -201,6 +201,22 @@
 - Final Fantasy XII The Zodiac Age: new game screen. Edit gil, levels, stats, jobs, licenses, gambits and gear, and set how many of every item and piece of loot you own.
 - Noita: every spell in your wands and bag shows by name. Swap it for another, make it always cast or give it unlimited uses, and change what your flasks and pouches hold.
 - Rogue Legacy 2: new screen for gold, ore, aether, the Living Safe, the heir's class, weapon, talent, spell and traits, New Game Plus and the house rules.
+- RIDE 3: new screen for credits, experience and events won.
+- RIDE 4: new screen for credits and experience.
+- MotoGP 20: new screen for credits, reputation, development points and historic mode money.
+- Monster Energy Supercross - The Official Videogame 2: new screen for credits, prestige, reputation and experience.
+- Bus Simulator 18: new screen for money, experience, totals and employees.
+- A Hat in Time: new screen for Pons, badge points and badge slots.
+- Subsistence: new screen for the day, the time and the needs of your character.
+- Hot Wheels Unleashed: new screen for coins, gears and blind boxes.
+- Supraland Six Inches Under: new screen for coins, health, sword stats and jumps.
+- Rad Rodgers: new screen for ammo, extra lives, gems and level progress.
+- Moto Racer 4: new screen for bike upgrades, riders and challenge stars.
+- DC League of Super-Pets: The Adventures of Krypto and Ace: new screen for ability points, ability levels and pet adoption.
+- Police Force 2: new screen for score, shift and approval.
+- Car Mechanic Simulator 2015: new screen for money, experience and totals.
+- POSTAL Redux: new screen for health and ammo.
+- The Dark Occult: new screen for talismans, voodoo dolls and crow eyes.
 
 ## 0.9.15
 

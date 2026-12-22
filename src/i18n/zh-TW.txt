@@ -747,6 +747,281 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜尋驅動器
 
+# data/games, indies 5
+
+<id>.company.sav (one file per slot) from AppData\\Local\\BusSimulator18\\Saved\\SaveGames. Money, experience, totals, employees and buses. Close the game first.
+= AppData\Local\BusSimulator18\Saved\SaveGames 中的 <id>.company.sav（每個存檔位一個檔案）。資金、經驗、統計、員工和巴士。請先關閉遊戲。
+
+Accidents
+= 事故
+
+Adoption experience
+= 領養經驗
+
+Adoption rank
+= 領養等級
+
+Autosave_Classic.sav from AppData\\Local\\PostalREDUX\\Saved\\SaveGames. Health and the ammo of every weapon. Close the game first.
+= AppData\Local\PostalREDUX\Saved\SaveGames 中的 Autosave_Classic.sav。生命值和每種武器的彈藥。請先關閉遊戲。
+
+Badge points
+= 徽章點數
+
+Badge points collected
+= 累計徽章點數
+
+Badge slots
+= 徽章欄位
+
+Balance in cents
+= 餘額（分）
+
+Blind boxes
+= 盲盒
+
+Blind boxes opened
+= 已打開的盲盒
+
+Bolts turned
+= 擰過的螺栓
+
+Buses
+= 巴士
+
+CAREER.sav from AppData\\Local\\motogp20\\Saved\\SaveGames. Credits, reputation and development points. Close the game first.
+= AppData\Local\motogp20\Saved\SaveGames 中的 CAREER.sav。點數、聲望和研發點數。請先關閉遊戲。
+
+Career.sav from AppData\\Local\\supercross2\\Saved\\SaveGames. Reputation and experience. Close the game first.
+= AppData\Local\supercross2\Saved\SaveGames 中的 Career.sav。聲望和經驗。請先關閉遊戲。
+
+Cars owned
+= 擁有的汽車
+
+Cars sold
+= 售出的汽車
+
+Chassis
+= 底盤
+
+Crow eyes
+= 烏鴉之眼
+
+Cubes made
+= 建立的方塊
+
+Development points
+= 研發點數
+
+Dirt bikes
+= 越野機車
+
+Dusty slams
+= 達斯蒂重擊次數
+
+DustysMemories.sav from AppData\\Local\\Rad\\Saved\\SaveGames. Ammo, extra lives, gems and level progress. Close the game first.
+= AppData\Local\Rad\Saved\SaveGames 中的 DustysMemories.sav。彈藥、額外生命、寶石和關卡進度。請先關閉遊戲。
+
+Events won
+= 獲勝賽事
+
+Fare dodgers caught
+= 抓到的逃票者
+
+Finished
+= 已完成
+
+Fruit and vegetables
+= 水果和蔬菜
+
+Game screen: Pons, badge points and badge slots
+= 遊戲畫面：Pon、徽章點數和徽章欄位
+
+Game screen: ability points, ability levels and pet adoption
+= 遊戲畫面：能力點、能力等級和寵物領養
+
+Game screen: ammo, extra lives, gems and level progress
+= 遊戲畫面：彈藥、額外生命、寶石和關卡進度
+
+Game screen: coins, gears and blind boxes
+= 遊戲畫面：金幣、齒輪和盲盒
+
+Game screen: coins, health, sword stats, jumps and totals
+= 遊戲畫面：金幣、生命值、劍屬性、跳躍和統計
+
+Game screen: credits and experience
+= 遊戲畫面：點數和經驗
+
+Game screen: credits, experience and events won
+= 遊戲畫面：點數、經驗和獲勝賽事
+
+Game screen: credits, prestige, and career reputation and experience
+= 遊戲畫面：點數、威望、生涯聲望和經驗
+
+Game screen: credits, reputation, development points and historic mode money
+= 遊戲畫面：點數、聲望、研發點數和歷史模式資金
+
+Game screen: health and the ammo of every weapon
+= 遊戲畫面：生命值和每種武器的彈藥
+
+Game screen: money, experience and totals
+= 遊戲畫面：資金、經驗和統計
+
+Game screen: money, experience, totals, employees and buses
+= 遊戲畫面：資金、經驗、統計、員工和巴士
+
+Game screen: score, shift and approval of every profile
+= 遊戲畫面：每個檔案的分數、班次和支持度
+
+Game screen: talismans, voodoo dolls and crow eyes
+= 遊戲畫面：護符、巫毒娃娃和烏鴉之眼
+
+Game screen: the bike upgrades of every rider and challenge stars
+= 遊戲畫面：每位車手的機車升級和挑戰星數
+
+Game screen: the day, the time, strength, hunger, hydration, proteins and vegetables
+= 遊戲畫面：天數、時間、力量、飢餓、水分、蛋白質和蔬菜
+
+Game_0.sav (one file per slot) from AppData\\Local\\MR4\\Saved\\SaveGames. The bike upgrades of every rider and challenge stars. Close the game first.
+= AppData\Local\MR4\Saved\SaveGames 中的 Game_0.sav（每個存檔位一個檔案）。每位車手的機車升級和挑戰星數。請先關閉遊戲。
+
+Gears
+= 齒輪
+
+Gears collected
+= 累計齒輪
+
+Historic mode
+= 歷史模式
+
+Historic mode money
+= 歷史模式資金
+
+Jobs completed
+= 完成的工作
+
+Jumps in a row
+= 連續跳躍次數
+
+Kilometers driven
+= 行駛公里數
+
+Main abilities
+= 主要能力
+
+Parts removed
+= 拆下的零件
+
+Parts repaired
+= 修好的零件
+
+Passengers
+= 乘客
+
+Pets waiting for a home
+= 等待領養的寵物
+
+PlayerProfile.sav from AppData\\Local\\hotwheels\\Saved\\SaveGames. Coins, gears and blind boxes. Close the game first.
+= AppData\Local\hotwheels\Saved\SaveGames 中的 PlayerProfile.sav。金幣、齒輪和盲盒。請先關閉遊戲。
+
+PlayerProfile.sav from AppData\\Local\\motogp20\\Saved\\SaveGames. Historic mode money and races won. Close the game first.
+= AppData\Local\motogp20\Saved\SaveGames 中的 PlayerProfile.sav。歷史模式資金和獲勝場次。請先關閉遊戲。
+
+PlayerProfile.sav from AppData\\Local\\ride3\\Saved\\SaveGames. Credits, experience and events won. Close the game first.
+= AppData\Local\ride3\Saved\SaveGames 中的 PlayerProfile.sav。點數、經驗和獲勝賽事。請先關閉遊戲。
+
+PlayerProfile.sav from AppData\\Local\\ride4\\Saved\\SaveGames. Credits and experience. Close the game first.
+= AppData\Local\ride4\Saved\SaveGames 中的 PlayerProfile.sav。點數和經驗。請先關閉遊戲。
+
+PlayerProfile.sav from AppData\\Local\\supercross2\\Saved\\SaveGames. Credits and prestige. Close the game first.
+= AppData\Local\supercross2\Saved\SaveGames 中的 PlayerProfile.sav。點數和威望。請先關閉遊戲。
+
+Podiums
+= 登台次數
+
+Pole positions
+= 桿位次數
+
+Pons
+= Pon
+
+Profile 1
+= 檔案 1
+
+Profile 2
+= 檔案 2
+
+Profile 3
+= 檔案 3
+
+Profile 4
+= 檔案 4
+
+Quads
+= 四輪機車
+
+Races completed
+= 完成的比賽
+
+Red lights jumped
+= 闖紅燈次數
+
+Reloads
+= 重新載入次數
+
+Riders
+= 車手
+
+Routes driven
+= 駕駛的路線
+
+Secret areas
+= 祕密區域
+
+Shift
+= 班次
+
+SixInchesSave1.sav (one file per slot) from AppData\\Local\\SupralandSIU\\Saved\\SaveGames. Coins, health, sword stats, jumps and totals. Close the game first.
+= AppData\Local\SupralandSIU\Saved\SaveGames 中的 SixInchesSave1.sav（每個存檔位一個檔案）。金幣、生命值、劍屬性、跳躍和統計。請先關閉遊戲。
+
+Speeding tickets
+= 超速罰單
+
+Street bikes
+= 公路機車
+
+Super abilities
+= 超級能力
+
+Trips started
+= 開始的班次
+
+Turbo
+= 渦輪
+
+Voodoo dolls
+= 巫毒娃娃
+
+Weapons picked up
+= 拾取的武器
+
+gamesaveslot_01.sav (one file per slot) from AppData\\Local\\The_Dark_Occult\\Saved\\SaveGames. Talismans, voodoo dolls and crow eyes. Close the game first.
+= AppData\Local\The_Dark_Occult\Saved\SaveGames 中的 gamesaveslot_01.sav（每個存檔位一個檔案）。護符、巫毒娃娃和烏鴉之眼。請先關閉遊戲。
+
+global (one file per profile) from AppData\\LocalLow\\Red Dot Games\\Car Mechanic Simulator 2015\\profile1. Money, experience and totals. Close the game first.
+= AppData\LocalLow\Red Dot Games\Car Mechanic Simulator 2015\profile1 中的 global（每個檔案一個檔案）。資金、經驗和統計。請先關閉遊戲。
+
+profiles2.json from AppData\\Local\\Quadriga Games\\Police Force 2. Score, shift and approval of every profile. Close the game first.
+= AppData\Local\Quadriga Games\Police Force 2 中的 profiles2.json。每個檔案的分數、班次和支持度。請先關閉遊戲。
+
+saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, strength, hunger, hydration, proteins and vegetables. Close the game first.
+= <遊戲安裝資料夾>\Binaries\Win32 中的 saveGame1.sav（每個存檔位一個檔案）。天數、時間、力量、飢餓、水分、蛋白質和蔬菜。請先關閉遊戲。
+
+savedata.json from AppData\\LocalLow\\Outright Games Ltd\\DC League of Super Pets\\saves. Ability points, ability levels and pet adoption. Close the game first.
+= AppData\LocalLow\Outright Games Ltd\DC League of Super Pets\saves 中的 savedata.json。能力點、能力等級和寵物領養。請先關閉遊戲。
+
+slot1.hat (one file per slot) from the game's install folder\\HatinTimeGame\\SaveData. Pons, badge points and badge slots. Close the game first.
+= <遊戲安裝資料夾>\HatinTimeGame\SaveData 中的 slot1.hat（每個存檔位一個檔案）。Pon、徽章點數和徽章欄位。請先關閉遊戲。
+
 # data/games, indies 4
 
 Armor shards

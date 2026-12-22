@@ -8,6 +8,7 @@
 //! - Void Bastards: XML filled up with NUL bytes to a fixed file size.
 //! - TerraTech: several JSON documents, one to a line, opened as one JSON array.
 //! - Farm Together: JSON whose keys have no quotes.
+//! - Bus Simulator 18: an Unreal property list with its CRC-32 at the end.
 //! - Punch Club 2: XOR with a key text over a tree of values (see `gk`).
 
 use super::wasteland3::{lzf_compress, lzf_inflate};
@@ -31,6 +32,8 @@ pub enum Frame {
     JsonLines { newline_at_end: bool },
     BareKeys,
     PunchClub2,
+    /// The CRC-32 of everything before it, at the end.
+    CrcAtEnd,
 }
 
 impl Frame {
@@ -42,6 +45,7 @@ impl Frame {
             Frame::JsonLines { .. } => "One JSON document per line",
             Frame::BareKeys => "JSON with unquoted keys",
             Frame::PunchClub2 => "Punch Club 2 save encryption (XOR)",
+            Frame::CrcAtEnd => "CRC-32 at the end (written again)",
         }
     }
 }
@@ -53,6 +57,10 @@ pub fn open(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
         [b'<', b'?', b'x', b'm', b'l', ..] if d.ends_with(&[0; 16]) => {
             let end = text_end(d);
             Some((Frame::PaddedXml(d.len()), d[..end].to_vec()))
+        }
+        [1, 0, 0, 0, 5, 0, 0, 0, b'G', b'u', b'i', b'd', 0, ..] => {
+            let (body, crc) = d.split_last_chunk::<4>()?;
+            (crc32(body) == *crc).then(|| (Frame::CrcAtEnd, body.to_vec()))
         }
         [b'{', ..] => json_lines(d).or_else(|| bare_keys(d)),
         _ if d.len() > PC2_KEY.len() * 4 && d[4..16] == PC2_KEY[4..16] => {
@@ -103,7 +111,14 @@ pub fn pack(f: &Frame, d: &[u8]) -> Result<Vec<u8>, String> {
         }
         Frame::BareKeys => Ok(drop_key_quotes(d)),
         Frame::PunchClub2 => Ok(xor(d)),
+        Frame::CrcAtEnd => Ok([d, &crc32(d)].concat()),
     }
+}
+
+fn crc32(d: &[u8]) -> [u8; 4] {
+    let mut c = flate2::Crc::new();
+    c.update(d);
+    c.sum().to_le_bytes()
 }
 
 fn xor(d: &[u8]) -> Vec<u8> {
@@ -350,6 +365,18 @@ mod tests {
         assert_eq!(pack(&f, &inner).unwrap(), xml);
         assert_eq!(pack(&f, b"<?xml version=\"1.0\"?><a>12</a>").unwrap().len(), 64);
         assert!(pack(&f, &[b'x'; 65]).is_err());
+    }
+
+    #[test]
+    fn a_sum_at_the_end_is_written_again() {
+        let list = [&[1u8, 0, 0, 0, 5, 0, 0, 0][..], b"Guid\0", &[7; 40]].concat();
+        let file = [&list[..], &crc32(&list)].concat();
+        let (f, inner) = round(&file);
+        assert_eq!(inner, list);
+        assert_eq!(pack(&f, &inner).unwrap(), file);
+        let mut bad = file;
+        bad[20] ^= 1;
+        assert!(open(&bad).is_none());
     }
 
     #[test]

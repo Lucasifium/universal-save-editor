@@ -1,5 +1,5 @@
 name = "Rescue 2013: Everyday Heroes"
-tab = "Station"
+tab = "Crew"
 accent = [220, 50, 40]
 kind = ".NET BinaryFormatter (SaveGame)"
 markers = ["/_data/=?type=funds/funds", "/_data/=?type=character/fitnesslevel"]
