@@ -1014,13 +1014,15 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>GameCube</strong> (11)</summary>
+<summary><strong>GameCube</strong> (13)</summary>
 
 | Game | Screen |
 |---|---|
 | Fire Emblem: Path of Radiance | *Army* (GameCube `.gci` saves): each slot's funds, bonus experience and fixed level-ups, every character's level, experience, battle record, stat gains, weapon experience and equipment, and the convoy. |
 | Luigi's Mansion | *Luigi* (GameCube `.gci` saves): per slot the treasures, medals, Mario's items, gallery, boos, portrait ghosts and every mansion room's flags, plus the options. |
 | Paper Mario: The Thousand-Year Door | *Slots* (GameCube `.gci` saves of the NTSC and PAL discs): coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power. |
+| Pokémon Colosseum | *Trainer* (GameCube `.gci` saves): money, Poké Coupons, the bag, and every Pokémon in the party and the PC: level, moves, held item, friendship, IVs, EVs and a Shadow Pokémon's heart gauge. |
+| Pokémon XD: Gale of Darkness | *Trainer* (GameCube `.gci` saves): money, Poké Coupons, the bag, Battle CDs, and every Pokémon in the party and the PC: level, moves, held item, friendship, IVs, EVs and a Shadow Pokémon's heart gauge. |
 | Resident Evil Zero | Rebecca's and Billy's health, outfits, items and ammo, the difficulty, unlocked extras, maps and files. |
 | Skies of Arcadia Legends | Gold, the level, stats, spells, magic ranks, super moves and equipment of all six characters, the ship's cannons and accessories, the crew, discoveries, Cupil, and how many you carry of every item, weapon and ship part. Items you don't have can be added. |
 | Super Mario Sunshine | *Mario* (GameCube `.gci` saves): per file lives, nozzles, Yoshi and, for each area, shine sprites, blue coins, events and scores. The shine sprite total follows your edits. |
@@ -1112,10 +1114,11 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>3DS</strong> (5)</summary>
+<summary><strong>3DS</strong> (6)</summary>
 
 | Game | Screen |
 |---|---|
+| Animal Crossing: New Leaf | *Town* (`garden.dat`, or `garden_plus.dat` after the Welcome amiibo update): each resident's Bells, medals, MEOW Coupons and every item in their pockets, island box, dressers and secret storage, turnip prices, native fruit and the villagers. From a decrypted 3DS save. |
 | Kid Icarus: Uprising | *Hearts*: hearts, hearts offered to Palutena and Viridi, and the play statistics, from a decrypted 3DS `0x.sav`. |
 | Mario & Luigi: Dream Team | *Brothers*: coins, each brother's level, experience, HP, BP, Power, Defense, Speed and Stache, and the counts of recovery items, battle items and beans, from a decrypted 3DS save. |
 | Mario Kart 7 | *Player*: coins, StreetPass count, online wins and losses and VR points, from a decrypted 3DS `system0.dat`. |

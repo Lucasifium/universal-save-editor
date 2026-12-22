@@ -49887,3 +49887,81 @@ Raises every material to 999, the most the game stores. Recipes, trade goods and
 
 Game screen: the rider's experience, Bronze, Silver and Gold Points, battle items, materials and trade goods by name, and every Monstie's experience and friendship
 = Oyun ekranı: binicinin deneyimi, Bronz, Gümüş ve Altın Puan, adlarıyla savaş eşyaları, malzemeler ve takas malları, her Monstie'nin deneyimi ve dostluğu
+
+Days played
+= Oynanan gün
+
+Residents
+= Oyuncular
+
+MEOW Coupons
+= MEOW kuponları
+
+Island box
+= Ada kutusu
+
+Dressers
+= Dolaplar
+
+Secret storage
+= Gizli depo
+
+garden.dat, or garden_plus.dat after the Welcome amiibo update. Each resident's Bells, medals and items, turnip prices and the villagers.
+= garden.dat ya da Welcome amiibo güncellemesinden sonra garden_plus.dat. Her oyuncunun Bells parası, madalyaları ve eşyaları, şalgam fiyatları ve köylüler.
+
+Close the game first. Wrapped presents and event items are shown but not changed.
+= Önce oyunu kapat. Paketli hediyeler ve etkinlik eşyaları gösterilir ama değiştirilmez.
+
+Game screen: each resident's Bells, medals, MEOW Coupons, pockets, island box, dressers and secret storage, turnip prices, native fruit and the villagers
+= Oyun ekranı: her oyuncunun Bells parası, madalyaları, MEOW kuponları, cepleri, ada kutusu, dolapları ve gizli deposu, şalgam fiyatları, yerel meyve ve köylüler
+
+Poké Coupons
+= Poké Kuponları
+
+Heart gauge
+= Kalp göstergesi
+
+Scents
+= Kokular
+
+Battle CDs
+= Savaş CD'leri
+
+Shadow move
+= Gölge hamlesi
+
+IVs
+= IV'ler
+
+EVs
+= EV'ler
+
+Move 1
+= Hamle 1
+
+Move 2
+= Hamle 2
+
+Move 3
+= Hamle 3
+
+Move 4
+= Hamle 4
+
+{0}: this pocket has room for {1} different items
+= {0}: bu cepte {1} farklı eşyalık yer var
+
+{0}: all EVs together can be at most 510
+= {0}: tüm EV'lerin toplamı en fazla 510 olabilir
+
+A .gci file from Dolphin or a memory card. Money, the bag and every Pokémon in the party and the PC, from the newest save in the file.
+= Dolphin'den ya da bir hafıza kartından .gci dosyası. Para, çanta, ekipteki ve PC'deki her Pokémon, dosyadaki en yeni kayıttan alınır.
+
+A .gci file from Dolphin or a memory card. Money, the bag, Battle CDs and every Pokémon in the party and the PC, from the newest save in the file.
+= Dolphin'den ya da bir hafıza kartından .gci dosyası. Para, çanta, Savaş CD'leri, ekipteki ve PC'deki her Pokémon, dosyadaki en yeni kayıttan alınır.
+
+Game screen: money, Poké Coupons, the bag, and every Pokémon in the party and the PC: level, moves, held item, friendship, IVs, EVs and a Shadow Pokémon's heart gauge
+= Oyun ekranı: para, Poké Kuponları, çanta, ekipteki ve PC'deki her Pokémon: seviye, hamleler, taşınan eşya, dostluk, IV'ler, EV'ler ve Gölge Pokémon'ların kalp göstergesi
+
+Pokémon
+= Pokémon

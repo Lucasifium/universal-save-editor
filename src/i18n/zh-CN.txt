@@ -49881,3 +49881,81 @@ Raises every material to 999, the most the game stores. Recipes, trade goods and
 
 Game screen: the rider's experience, Bronze, Silver and Gold Points, battle items, materials and trade goods by name, and every Monstie's experience and friendship
 = 游戏界面：骑士的经验值，铜、银、金点数，按名称列出的战斗道具、素材和交换品，以及每只随从兽的经验值和友好度
+
+Days played
+= 游玩天数
+
+Residents
+= 玩家居民
+
+MEOW Coupons
+= MEOW 券
+
+Island box
+= 岛屿收纳箱
+
+Dressers
+= 衣柜
+
+Secret storage
+= 秘密仓库
+
+garden.dat, or garden_plus.dat after the Welcome amiibo update. Each resident's Bells, medals and items, turnip prices and the villagers.
+= garden.dat，Welcome amiibo 更新后为 garden_plus.dat。每位玩家的铃钱、奖章和物品，大头菜价格以及动物居民。
+
+Close the game first. Wrapped presents and event items are shown but not changed.
+= 请先关闭游戏。包装好的礼物和活动物品只显示，不能修改。
+
+Game screen: each resident's Bells, medals, MEOW Coupons, pockets, island box, dressers and secret storage, turnip prices, native fruit and the villagers
+= 游戏界面：每位玩家的铃钱、奖章、MEOW 券、口袋、岛屿收纳箱、衣柜和秘密仓库，大头菜价格，本地水果和动物居民
+
+Poké Coupons
+= 宝可梦礼券
+
+Heart gauge
+= 心灵槽
+
+Scents
+= 香水
+
+Battle CDs
+= 对战光盘
+
+Shadow move
+= 黑暗招式
+
+IVs
+= 个体值
+
+EVs
+= 努力值
+
+Move 1
+= 招式 1
+
+Move 2
+= 招式 2
+
+Move 3
+= 招式 3
+
+Move 4
+= 招式 4
+
+{0}: this pocket has room for {1} different items
+= {0}：这个口袋最多放 {1} 种道具
+
+{0}: all EVs together can be at most 510
+= {0}：所有努力值合计最多 510
+
+A .gci file from Dolphin or a memory card. Money, the bag and every Pokémon in the party and the PC, from the newest save in the file.
+= 来自 Dolphin 或记忆卡的 .gci 文件。金钱、包包以及同行和电脑里的每只宝可梦，取自文件中最新的存档。
+
+A .gci file from Dolphin or a memory card. Money, the bag, Battle CDs and every Pokémon in the party and the PC, from the newest save in the file.
+= 来自 Dolphin 或记忆卡的 .gci 文件。金钱、包包、对战光盘以及同行和电脑里的每只宝可梦，取自文件中最新的存档。
+
+Game screen: money, Poké Coupons, the bag, and every Pokémon in the party and the PC: level, moves, held item, friendship, IVs, EVs and a Shadow Pokémon's heart gauge
+= 游戏界面：金钱、宝可梦礼券、包包，以及同行和电脑里的每只宝可梦：等级、招式、携带物品、亲密度、个体值、努力值和黑暗宝可梦的心灵槽
+
+Pokémon
+= 宝可梦

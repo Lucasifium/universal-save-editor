@@ -50048,3 +50048,81 @@ Raises every material to 999, the most the game stores. Recipes, trade goods and
 
 Game screen: the rider's experience, Bronze, Silver and Gold Points, battle items, materials and trade goods by name, and every Monstie's experience and friendship
 = 게임 화면: 라이더의 경험치, 브론즈·실버·골드 포인트, 이름별 전투 아이템, 소재, 교환품, 모든 동료몬의 경험치와 우정도
+
+Days played
+= 플레이 일수
+
+Residents
+= 플레이어 주민
+
+MEOW Coupons
+= MEOW 쿠폰
+
+Island box
+= 섬 상자
+
+Dressers
+= 옷장
+
+Secret storage
+= 비밀 창고
+
+garden.dat, or garden_plus.dat after the Welcome amiibo update. Each resident's Bells, medals and items, turnip prices and the villagers.
+= garden.dat, 또는 Welcome amiibo 업데이트 이후의 garden_plus.dat. 각 플레이어의 벨, 메달, 아이템과 무 가격, 동물 주민.
+
+Close the game first. Wrapped presents and event items are shown but not changed.
+= 먼저 게임을 종료하세요. 포장된 선물과 이벤트 아이템은 표시만 되고 바꿀 수 없습니다.
+
+Game screen: each resident's Bells, medals, MEOW Coupons, pockets, island box, dressers and secret storage, turnip prices, native fruit and the villagers
+= 게임 화면: 각 플레이어의 벨, 메달, MEOW 쿠폰, 주머니, 섬 상자, 옷장, 비밀 창고, 무 가격, 특산 과일, 동물 주민
+
+Poké Coupons
+= 포켓쿠폰
+
+Heart gauge
+= 마음 게이지
+
+Scents
+= 향수
+
+Battle CDs
+= 배틀 CD
+
+Shadow move
+= 다크 기술
+
+IVs
+= 개체값
+
+EVs
+= 노력치
+
+Move 1
+= 기술 1
+
+Move 2
+= 기술 2
+
+Move 3
+= 기술 3
+
+Move 4
+= 기술 4
+
+{0}: this pocket has room for {1} different items
+= {0}: 이 주머니에는 서로 다른 도구를 {1}개까지 넣을 수 있습니다
+
+{0}: all EVs together can be at most 510
+= {0}: 노력치 합계는 최대 510입니다
+
+A .gci file from Dolphin or a memory card. Money, the bag and every Pokémon in the party and the PC, from the newest save in the file.
+= Dolphin이나 메모리 카드의 .gci 파일. 돈, 가방, 지닌 포켓몬과 PC의 모든 포켓몬을 파일의 최신 세이브에서 보여 줍니다.
+
+A .gci file from Dolphin or a memory card. Money, the bag, Battle CDs and every Pokémon in the party and the PC, from the newest save in the file.
+= Dolphin이나 메모리 카드의 .gci 파일. 돈, 가방, 배틀 CD, 지닌 포켓몬과 PC의 모든 포켓몬을 파일의 최신 세이브에서 보여 줍니다.
+
+Game screen: money, Poké Coupons, the bag, and every Pokémon in the party and the PC: level, moves, held item, friendship, IVs, EVs and a Shadow Pokémon's heart gauge
+= 게임 화면: 돈, 포켓쿠폰, 가방, 지닌 포켓몬과 PC의 모든 포켓몬: 레벨, 기술, 지닌 도구, 친밀도, 개체값, 노력치, 다크 포켓몬의 마음 게이지
+
+Pokémon
+= 포켓몬

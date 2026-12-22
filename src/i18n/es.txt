@@ -50044,3 +50044,81 @@ Raises every material to 999, the most the game stores. Recipes, trade goods and
 
 Game screen: the rider's experience, Bronze, Silver and Gold Points, battle items, materials and trade goods by name, and every Monstie's experience and friendship
 = Pantalla del juego: experiencia del rider, puntos de bronce, plata y oro, objetos de combate, materiales y bienes de intercambio por su nombre, y la experiencia y amistad de cada Monstie
+
+Days played
+= Días jugados
+
+Residents
+= Residentes
+
+MEOW Coupons
+= Cupones MEOW
+
+Island box
+= Caja de la isla
+
+Dressers
+= Armarios
+
+Secret storage
+= Almacén secreto
+
+garden.dat, or garden_plus.dat after the Welcome amiibo update. Each resident's Bells, medals and items, turnip prices and the villagers.
+= garden.dat, o garden_plus.dat tras la actualización Welcome amiibo. Bayas, medallas y objetos de cada residente, precios de los nabos y los vecinos.
+
+Close the game first. Wrapped presents and event items are shown but not changed.
+= Cierra antes el juego. Los regalos envueltos y los objetos de eventos se muestran, pero no se cambian.
+
+Game screen: each resident's Bells, medals, MEOW Coupons, pockets, island box, dressers and secret storage, turnip prices, native fruit and the villagers
+= Pantalla del juego: bayas, medallas, cupones MEOW, bolsillos, caja de la isla, armarios y almacén secreto de cada residente, precios de los nabos, fruta autóctona y los vecinos
+
+Poké Coupons
+= Poké Cupones
+
+Heart gauge
+= Barra del corazón
+
+Scents
+= Esencias
+
+Battle CDs
+= CD de combate
+
+Shadow move
+= Movimiento oscuro
+
+IVs
+= IV
+
+EVs
+= EV
+
+Move 1
+= Movimiento 1
+
+Move 2
+= Movimiento 2
+
+Move 3
+= Movimiento 3
+
+Move 4
+= Movimiento 4
+
+{0}: this pocket has room for {1} different items
+= {0}: en este bolsillo caben {1} objetos distintos
+
+{0}: all EVs together can be at most 510
+= {0}: todos los EV juntos pueden sumar 510 como máximo
+
+A .gci file from Dolphin or a memory card. Money, the bag and every Pokémon in the party and the PC, from the newest save in the file.
+= Un archivo .gci de Dolphin o de una tarjeta de memoria. Dinero, bolsa y todos los Pokémon del equipo y del PC, de la partida más reciente del archivo.
+
+A .gci file from Dolphin or a memory card. Money, the bag, Battle CDs and every Pokémon in the party and the PC, from the newest save in the file.
+= Un archivo .gci de Dolphin o de una tarjeta de memoria. Dinero, bolsa, CD de combate y todos los Pokémon del equipo y del PC, de la partida más reciente del archivo.
+
+Game screen: money, Poké Coupons, the bag, and every Pokémon in the party and the PC: level, moves, held item, friendship, IVs, EVs and a Shadow Pokémon's heart gauge
+= Pantalla del juego: dinero, Poké Cupones, la bolsa y todos los Pokémon del equipo y del PC: nivel, movimientos, objeto equipado, amistad, IV, EV y la barra del corazón de los Pokémon oscuros
+
+Pokémon
+= Pokémon

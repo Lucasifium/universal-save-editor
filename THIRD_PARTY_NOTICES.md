@@ -12,7 +12,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [CyberCAT-SimpleGUI (Cyberpunk 2077 item names and item classes) and CyberCAT (inventory layout)](https://github.com/Deweh/CyberCAT-SimpleGUI) | DeweySalt, Mathies Föls | MIT |
 | [WolvenKit (Cyberpunk 2077 save item layout, read for facts)](https://github.com/WolvenKit/WolvenKit) | WolvenKit contributors | GPL-3.0 |
 | [cp2077-save-editor (Cyberpunk 2077 object package reader, ported; where V's level, street cred, attributes and points are kept)](https://github.com/niposch/cp2077-save-editor) | niposch | MIT |
-| [PKHeX (Pokémon Generation IV–IX save layouts, Pokémon encryption, checksums, stat tables and name lists, ported)](https://github.com/kwsch/PKHeX) | Kurt (kwsch) and contributors | GPL-3.0 |
+| [PKHeX (Pokémon Generation IV–IX, Colosseum and XD save layouts, Pokémon encryption, checksums, stat tables and name lists, ported)](https://github.com/kwsch/PKHeX) | Kurt (kwsch) and contributors | GPL-3.0 |
+| [ACNL Editor (Animal Crossing: New Leaf save layout, item and villager names)](https://github.com/marcrobledo/acnl-editor) | Marc Robledo | MIT |
+| [NLTK (Animal Crossing: New Leaf Welcome amiibo offsets and checksums)](https://github.com/Slattz/NLTK) | Slattz, Cuyler | MIT |
 | [NHSE (Animal Crossing: New Horizons save encryption, hashes, offsets, item stack sizes and English names, ported)](https://github.com/kwsch/NHSE) | Kurt (kwsch) and contributors | GPL-3.0 |
 | [IdolRecomp-Saints-Row-The-Third save format notes (Saints Row: The Third save offsets and checksum)](https://github.com/PurrsianMilkman/IdolRecomp-Saints-Row-The-Third) | Purrsian | MIT |
 | [Elden Ring, Dark Souls III, Dark Souls II save editors (item, weapon and flag tables)](https://github.com/alfizari/Elden-Ring-Save-Editor) | alfizari | MIT |
@@ -501,6 +503,8 @@ Copyright notices of the projects above whose code or tables were used:
 - jomini (Paradox binary save layout): Nick Babcock. Licensed under MIT.
 - CEParser (Paradox field ids): Copyright (c) 2015-2019 Witold Budziszewski. Licensed under MIT.
 - GtaVEditor (Grand Theft Auto V save fields, weapon slots, checklist rules and collectible flags, ported): Copyright 2026 Nikan (nikankad). Licensed under Apache-2.0. Altered: rewritten in Rust.
+- ACNL Editor (Animal Crossing: New Leaf save layout, item and villager names): Copyright (c) 2015-2026 Marc Robledo. Licensed under MIT.
+- NLTK (Animal Crossing: New Leaf offsets and checksums): Copyright (c) 2018-2019 Slattz, Cuyler. Licensed under MIT.
 - NHSE (Animal Crossing: New Horizons encryption, hashes, offsets and names): Copyright (c) Kurt (kwsch) and NHSE contributors. Licensed under GPL-3.0.
 - GTA DE Save Editor (GTA Trilogy save layout, offsets and mission counters): Copyright (c) 2025 GTA DE Save Editor contributors. Licensed under MIT.
 - JadeForge (Jade Empire save layout, limits and names): Copyright (c) 2026 Nils Feierabend. Licensed under MIT.

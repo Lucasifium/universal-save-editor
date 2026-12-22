@@ -459,6 +459,11 @@ impl Choices {
     pub fn has(&self, v: u64) -> bool {
         self.values.contains(&v)
     }
+
+    /// The raw value behind a name.
+    pub fn value(&self, name: &str) -> Option<u64> {
+        self.names.iter().position(|n| n == name).map(|i| self.values[i])
+    }
 }
 
 /// Builds the view as nested objects while recording where each editable value lives.

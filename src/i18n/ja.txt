@@ -50033,3 +50033,81 @@ Raises every material to 999, the most the game stores. Recipes, trade goods and
 
 Game screen: the rider's experience, Bronze, Silver and Gold Points, battle items, materials and trade goods by name, and every Monstie's experience and friendship
 = ゲーム画面：ライダーの経験値、ブロンズ・シルバー・ゴールドポイント、名前付きのバトルアイテム、素材、交換品、各オトモンの経験値と絆
+
+Days played
+= プレイ日数
+
+Residents
+= プレイヤー住民
+
+MEOW Coupons
+= ニャンコポン
+
+Island box
+= 島のボックス
+
+Dressers
+= タンス
+
+Secret storage
+= 隠し倉庫
+
+garden.dat, or garden_plus.dat after the Welcome amiibo update. Each resident's Bells, medals and items, turnip prices and the villagers.
+= garden.dat、または amiibo+ の更新後の garden_plus.dat。各プレイヤーのベル、メダル、持ち物、カブの値段、どうぶつの住民。
+
+Close the game first. Wrapped presents and event items are shown but not changed.
+= 先にゲームを終了してください。ラッピングされたプレゼントとイベント用の持ち物は表示だけで、変更はできません。
+
+Game screen: each resident's Bells, medals, MEOW Coupons, pockets, island box, dressers and secret storage, turnip prices, native fruit and the villagers
+= ゲーム画面: 各プレイヤーのベル、メダル、ニャンコポン、ポケット、島のボックス、タンス、隠し倉庫、カブの値段、特産フルーツ、どうぶつの住民
+
+Poké Coupons
+= ポケクーポン
+
+Heart gauge
+= リライブゲージ
+
+Scents
+= コロン
+
+Battle CDs
+= バトルディスク
+
+Shadow move
+= ダーク技
+
+IVs
+= 個体値
+
+EVs
+= 努力値
+
+Move 1
+= わざ1
+
+Move 2
+= わざ2
+
+Move 3
+= わざ3
+
+Move 4
+= わざ4
+
+{0}: this pocket has room for {1} different items
+= {0}: このポケットに入る道具は {1} 種類までです
+
+{0}: all EVs together can be at most 510
+= {0}: 努力値の合計は 510 までです
+
+A .gci file from Dolphin or a memory card. Money, the bag and every Pokémon in the party and the PC, from the newest save in the file.
+= Dolphin またはメモリーカードの .gci ファイル。所持金、バッグ、手持ちとパソコンのすべてのポケモン。ファイル内の最新のセーブを使います。
+
+A .gci file from Dolphin or a memory card. Money, the bag, Battle CDs and every Pokémon in the party and the PC, from the newest save in the file.
+= Dolphin またはメモリーカードの .gci ファイル。所持金、バッグ、バトルディスク、手持ちとパソコンのすべてのポケモン。ファイル内の最新のセーブを使います。
+
+Game screen: money, Poké Coupons, the bag, and every Pokémon in the party and the PC: level, moves, held item, friendship, IVs, EVs and a Shadow Pokémon's heart gauge
+= ゲーム画面: 所持金、ポケクーポン、バッグ、手持ちとパソコンのすべてのポケモン（レベル、わざ、持ち物、なつき度、個体値、努力値、ダークポケモンのリライブゲージ）
+
+Pokémon
+= ポケモン

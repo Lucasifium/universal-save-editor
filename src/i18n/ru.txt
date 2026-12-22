@@ -49887,3 +49887,81 @@ Raises every material to 999, the most the game stores. Recipes, trade goods and
 
 Game screen: the rider's experience, Bronze, Silver and Gold Points, battle items, materials and trade goods by name, and every Monstie's experience and friendship
 = Экран игры: опыт наездника, бронзовые, серебряные и золотые очки, боевые предметы, материалы и товары для обмена по названиям, а также опыт и дружба каждого монсти
+
+Days played
+= Дней в игре
+
+Residents
+= Игроки города
+
+MEOW Coupons
+= Купоны MEOW
+
+Island box
+= Ящик на острове
+
+Dressers
+= Шкафы
+
+Secret storage
+= Тайная кладовая
+
+garden.dat, or garden_plus.dat after the Welcome amiibo update. Each resident's Bells, medals and items, turnip prices and the villagers.
+= garden.dat или garden_plus.dat после обновления Welcome amiibo. Колокольчики, медали и вещи каждого игрока, цены на репу и жители.
+
+Close the game first. Wrapped presents and event items are shown but not changed.
+= Сначала закройте игру. Завёрнутые подарки и предметы событий показаны, но не меняются.
+
+Game screen: each resident's Bells, medals, MEOW Coupons, pockets, island box, dressers and secret storage, turnip prices, native fruit and the villagers
+= Экран игры: колокольчики, медали, купоны MEOW, карманы, ящик на острове, шкафы и тайная кладовая каждого игрока, цены на репу, местный фрукт и жители
+
+Poké Coupons
+= Покекупоны
+
+Heart gauge
+= Шкала сердца
+
+Scents
+= Ароматы
+
+Battle CDs
+= Боевые диски
+
+Shadow move
+= Тёмный приём
+
+IVs
+= IV
+
+EVs
+= EV
+
+Move 1
+= Приём 1
+
+Move 2
+= Приём 2
+
+Move 3
+= Приём 3
+
+Move 4
+= Приём 4
+
+{0}: this pocket has room for {1} different items
+= {0}: в этом кармане помещается {1} разных предметов
+
+{0}: all EVs together can be at most 510
+= {0}: сумма всех EV не может быть больше 510
+
+A .gci file from Dolphin or a memory card. Money, the bag and every Pokémon in the party and the PC, from the newest save in the file.
+= Файл .gci из Dolphin или с карты памяти. Деньги, сумка и все покемоны в команде и на ПК из самого нового сохранения в файле.
+
+A .gci file from Dolphin or a memory card. Money, the bag, Battle CDs and every Pokémon in the party and the PC, from the newest save in the file.
+= Файл .gci из Dolphin или с карты памяти. Деньги, сумка, боевые диски и все покемоны в команде и на ПК из самого нового сохранения в файле.
+
+Game screen: money, Poké Coupons, the bag, and every Pokémon in the party and the PC: level, moves, held item, friendship, IVs, EVs and a Shadow Pokémon's heart gauge
+= Экран игры: деньги, покекупоны, сумка и все покемоны в команде и на ПК: уровень, приёмы, предмет, дружба, IV, EV и шкала сердца тёмных покемонов
+
+Pokémon
+= Покемоны

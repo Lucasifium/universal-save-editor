@@ -262,7 +262,7 @@ Magicraft	none	no public save found
 Maneater	sample	public save from savegameworld.com (pc-maneater-savegame)
 Mario & Luigi: Dream Team	sample	public save from a save-editor repository (MIT)
 Mario Kart 64	sample	public fixture from the game-tools-collection repository
-Mario Kart 7	none	no public save found
+Mario Kart 7	sample	public system6.dat and system7.dat saves from the Internet Archive
 Mario Kart 8 Deluxe	sample	public save from a Switch save repository
 Mario Party	sample	public fixtures from the game-tools-collection repository
 Mario Party 2	sample	public fixtures from the game-tools-collection repository
@@ -399,7 +399,7 @@ Shin Megami Tensei: Lucifer's Call	sample	public fixture from the game-tools-col
 Shining Force	sample	public fixtures from the game-tools-collection repository
 Silent Hill	sample	public fixture from the game-tools-collection repository
 Silksong	sample	public fixture from the savefiles repository
-Sims1	none	no public save found
+Sims1	sample	public neighbourhood save from the Internet Archive
 Sims2	sample	public neighbourhood packages of the base game and its expansions
 Sims3	sample	public practice/speedrun save pack
 Sims4	sample	public world and blank save files from a modding site (game versions 1.112 to 1.124)
@@ -713,6 +713,7 @@ Scrapnaut	sample	public PC save from savegame.pro
 Shadow Warrior 3	sample	public PC save from savegame.pro
 Startup Panic	sample	public PC save from savegame.pro
 Animal Crossing: New Horizons	sample	public early saves (1.0.0 and 1.1) from two public save repositories
+Animal Crossing: New Leaf	sample	public garden.dat towns from the Internet Archive (game versions before the Welcome amiibo update)
 Dragon Quest Builders 2	sample	public PC saves of both layouts from a save-sharing site
 Dragon Quest XI S	sample	public PC saves from two save-sharing sites
 Evil West	sample	public PC save from savegame.pro
@@ -766,3 +767,5 @@ The Legend of Heroes: Trails of Cold Steel II	sample	public saves from Trails Se
 The Legend of Heroes: Trails in the Sky	sample	public save from Trails Series Cafe
 The Legend of Heroes: Trails in the Sky SC	sample	public saves from Trails Series Cafe
 Triangle Strategy	sample	public saves from the TriangleStrategySaves repository
+Pokémon Colosseum	sample	public GameFAQs saves from the Internet Archive (US, European and Japanese)
+Pokémon XD: Gale of Darkness	sample	public GameFAQs saves from the Internet Archive (US, European and Japanese)
