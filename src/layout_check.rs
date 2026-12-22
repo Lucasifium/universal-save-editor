@@ -82,7 +82,7 @@ const HAND: &[Game] = &[
     Game::Kiwami, Game::Ffxv, Game::DeathStranding2, Game::DeathStranding1, Game::Andromeda, Game::Gow2018, Game::GowRagnarok, Game::Cairn,
     Game::Borderlands, Game::Borderlands3, Game::Wonderlands, Game::TruckSim, Game::X4, Game::Mgsv, Game::TotalWar, Game::GrimDawn,
     Game::TitanQuest, Game::Torchlight2, Game::Fallout12, Game::DeusEx, Game::Kotor, Game::Nwn, Game::Infinity, Game::DragonAge,
-    Game::HalfLife, Game::HalfLife2, Game::Silksong, Game::Undertale, Game::Deltarune, Game::VampireSurvivors, Game::DarkestDungeon,
+    Game::HalfLife, Game::HalfLife2, Game::Silksong, Game::Undertale, Game::Deltarune, Game::VampireSurvivors, Game::Brotato, Game::Noita, Game::DeadCells, Game::DarkestDungeon,
     Game::DarkestDungeon2, Game::Octopath, Game::LastEpoch, Game::Dos2, Game::Bg3, Game::Wasteland3, Game::Valheim, Game::GoldenSun, Game::Torment,
     Game::Starbound, Game::Expedition33, Game::Phasmophobia, Game::LethalCompany, Game::Repo, Game::Fallout3Nv, Game::Nier,
     Game::WorldOfHorror, Game::Sims1, Game::Sims2, Game::Sims4, Game::Sims3, Game::DeadRising, Game::DeadRising2, Game::LegoBatman,
@@ -100,7 +100,7 @@ fn listed(g: Game) -> bool {
         | DyingLight | Witcher3 | Cyberpunk | Kenshi | KenshiSquad | Palworld | PalworldWorld | P3r | P4g | Ffx2 | P5r | P5s | Ffx | Metro | Yakuza0 | YakuzaDe | Kiwami
         | Ffxv | DeathStranding2 | DeathStranding1 | Andromeda | Gow2018 | GowRagnarok | Cairn | Borderlands | Borderlands3 | Wonderlands
         | TruckSim | X4 | Mgsv | TotalWar | GrimDawn | TitanQuest | Torchlight2 | Fallout12 | DeusEx | Kotor | Nwn | Infinity | DragonAge
-        | HalfLife | HalfLife2 | Silksong | Undertale | Deltarune | VampireSurvivors | DarkestDungeon | DarkestDungeon2 | Octopath | LastEpoch | Dos2 | Bg3
+        | HalfLife | HalfLife2 | Silksong | Undertale | Deltarune | VampireSurvivors | Brotato | Noita | DeadCells | DarkestDungeon | DarkestDungeon2 | Octopath | LastEpoch | Dos2 | Bg3
         | Wasteland3 | Valheim | GoldenSun | Torment | Starbound | Expedition33 | Phasmophobia | LethalCompany | Repo | Fallout3Nv | Nier
         | WorldOfHorror | Sims1 | Sims2 | Sims4 | Sims3 | DeadRising | DeadRising2 | LegoBatman | PlanetCrafter | FfResonance | Ff16 | Satisfactory => true,
         Simple(_) => false,
@@ -454,6 +454,10 @@ fn made_up(ctx: &egui::Context, g: Game, seed: Value) -> Value {
         let mut grew = false;
         for (i, p) in reads.iter().enumerate() {
             if p.is_empty() || !p.starts_with('/') || root.pointer(p).is_some() {
+                continue;
+            }
+            // A number this large is an id used as a key, not a place in a list.
+            if p.split('/').any(|k| k.parse::<usize>().is_ok_and(|n| n >= 100_000)) {
                 continue;
             }
             // Under a value that is already there as a plain value: leave it, or the screen loses it.
