@@ -54895,3 +54895,54 @@ AGI
 
 LUK
 = LUK
+
+OmegaQuintet<NN>.SAV (one file per slot) from Documents\\My Games\\Ghostlight Ltd\\Omega Quintet. Money, each character's level, experience, HP and SP, and the count of the items, materials, weapons and equipment you carry. Close the game first.
+= Documents\My Games\Ghostlight Ltd\Omega Quintet의 OmegaQuintet<NN>.SAV(슬롯마다 파일 하나). 돈, 각 캐릭터의 레벨, 경험치, HP, SP, 가지고 있는 아이템, 재료, 무기, 장비의 개수. 먼저 게임을 종료하세요.
+
+Game screen: money, each character's level, experience, HP and SP, and the count of the items, materials, weapons and equipment you carry
+= 게임 화면: 돈, 각 캐릭터의 레벨, 경험치, HP, SP, 가지고 있는 아이템, 재료, 무기, 장비의 개수
+
+_<NNNN>.dat (one file per slot) from the Save folder in the game's folder. Gold, potions and orbs, and each fairy's level and experience. Close the game first.
+= 게임 폴더 안 Save 폴더의 _<NNNN>.dat(슬롯마다 파일 하나). 골드, 물약과 보주, 각 요정의 레벨과 경험치. 먼저 게임을 종료하세요.
+
+Game screen: gold, potions and orbs, and each fairy's level and experience
+= 게임 화면: 골드, 물약과 보주, 각 요정의 레벨과 경험치
+
+The .sav files from Documents\\My Games\\Dawn of War 2\\Saved Games. The experience and the four traits (stamina, strength, ranged and will) of the Force Commander and every squad. Close the game first.
+= Documents\My Games\Dawn of War 2\Saved Games의 .sav 파일. Force Commander와 각 분대의 경험치와 네 가지 특성(체력, 힘, 원거리, 의지). 먼저 게임을 종료하세요.
+
+Game screen: the experience and the four traits (stamina, strength, ranged and will) of the Force Commander and every squad
+= 게임 화면: Force Commander와 각 분대의 경험치와 네 가지 특성(체력, 힘, 원거리, 의지)
+
+The .sav files from Documents\\My Games\\Dawn of War 2\\Saved Games. The experience and the four traits (stamina, strength, ranged and will) of the Force Commander and every squad, and their corruption. Close the game first.
+= Documents\My Games\Dawn of War 2\Saved Games의 .sav 파일. Force Commander와 각 분대의 경험치와 네 가지 특성(체력, 힘, 원거리, 의지), 그리고 타락도. 먼저 게임을 종료하세요.
+
+Game screen: the experience and the four traits (stamina, strength, ranged and will) of the Force Commander and every squad, and their corruption
+= 게임 화면: Force Commander와 각 분대의 경험치와 네 가지 특성(체력, 힘, 원거리, 의지), 그리고 타락도
+
+ArgoSave_<N>.sav and ArgoSave_Auto.sav from Documents\\My Games\\Rise of the Argonauts. Every power of Ares, Hermes, Apollo and Athena, and the weapons, shields and armour you own. Close the game first.
+= Documents\My Games\Rise of the Argonauts의 ArgoSave_<N>.sav 및 ArgoSave_Auto.sav. 아레스, 헤르메스, 아폴론, 아테나의 모든 힘과 가지고 있는 무기, 방패, 갑옷. 먼저 게임을 종료하세요.
+
+Game screen: every power of Ares, Hermes, Apollo and Athena, and the weapons, shields and armour you own
+= 게임 화면: 아레스, 헤르메스, 아폴론, 아테나의 모든 힘과 가지고 있는 무기, 방패, 갑옷
+
+Sets every material you carry to 99, the most the game lets you have.
+= 가지고 있는 모든 재료를 게임이 허용하는 최대치인 99로 맞춥니다.
+
+Fairies
+= 요정
+
+Ares
+= 아레스
+
+Hermes
+= 헤르메스
+
+Apollo
+= 아폴론
+
+Athena
+= 아테나
+
+Documents\\My Games\\Rise of the Argonauts
+= Documents\\My Games\\Rise of the Argonauts

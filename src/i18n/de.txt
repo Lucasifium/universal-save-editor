@@ -54892,3 +54892,54 @@ AGI
 
 LUK
 = LUK
+
+OmegaQuintet<NN>.SAV (one file per slot) from Documents\\My Games\\Ghostlight Ltd\\Omega Quintet. Money, each character's level, experience, HP and SP, and the count of the items, materials, weapons and equipment you carry. Close the game first.
+= OmegaQuintet<NN>.SAV (eine Datei je Speicherplatz) aus Documents\My Games\Ghostlight Ltd\Omega Quintet. Geld, Stufe, Erfahrung, HP und SP jeder Figur sowie die Anzahl der getragenen Gegenstände, Materialien, Waffen und Ausrüstung. Schließe zuerst das Spiel.
+
+Game screen: money, each character's level, experience, HP and SP, and the count of the items, materials, weapons and equipment you carry
+= Spielansicht: Geld, Stufe, Erfahrung, HP und SP jeder Figur sowie die Anzahl der getragenen Gegenstände, Materialien, Waffen und Ausrüstung
+
+_<NNNN>.dat (one file per slot) from the Save folder in the game's folder. Gold, potions and orbs, and each fairy's level and experience. Close the game first.
+= _<NNNN>.dat (eine Datei je Speicherplatz) aus dem Ordner Save im Spielordner. Gold, Tränke und Kugeln sowie Stufe und Erfahrung jeder Fee. Schließe zuerst das Spiel.
+
+Game screen: gold, potions and orbs, and each fairy's level and experience
+= Spielansicht: Gold, Tränke und Kugeln sowie Stufe und Erfahrung jeder Fee
+
+The .sav files from Documents\\My Games\\Dawn of War 2\\Saved Games. The experience and the four traits (stamina, strength, ranged and will) of the Force Commander and every squad. Close the game first.
+= Die .sav-Dateien aus Documents\My Games\Dawn of War 2\Saved Games. Erfahrung und die vier Eigenschaften (Ausdauer, Stärke, Fernkampf und Willenskraft) des Force Commander und jedes Trupps. Schließe zuerst das Spiel.
+
+Game screen: the experience and the four traits (stamina, strength, ranged and will) of the Force Commander and every squad
+= Spielansicht: Erfahrung und die vier Eigenschaften (Ausdauer, Stärke, Fernkampf und Willenskraft) des Force Commander und jedes Trupps
+
+The .sav files from Documents\\My Games\\Dawn of War 2\\Saved Games. The experience and the four traits (stamina, strength, ranged and will) of the Force Commander and every squad, and their corruption. Close the game first.
+= Die .sav-Dateien aus Documents\My Games\Dawn of War 2\Saved Games. Erfahrung und die vier Eigenschaften (Ausdauer, Stärke, Fernkampf und Willenskraft) des Force Commander und jedes Trupps, dazu ihre Verderbnis. Schließe zuerst das Spiel.
+
+Game screen: the experience and the four traits (stamina, strength, ranged and will) of the Force Commander and every squad, and their corruption
+= Spielansicht: Erfahrung und die vier Eigenschaften (Ausdauer, Stärke, Fernkampf und Willenskraft) des Force Commander und jedes Trupps, dazu ihre Verderbnis
+
+ArgoSave_<N>.sav and ArgoSave_Auto.sav from Documents\\My Games\\Rise of the Argonauts. Every power of Ares, Hermes, Apollo and Athena, and the weapons, shields and armour you own. Close the game first.
+= ArgoSave_<N>.sav und ArgoSave_Auto.sav aus Documents\My Games\Rise of the Argonauts. Jede Kraft von Ares, Hermes, Apollo und Athena sowie die Waffen, Schilde und Rüstungen, die du besitzt. Schließe zuerst das Spiel.
+
+Game screen: every power of Ares, Hermes, Apollo and Athena, and the weapons, shields and armour you own
+= Spielansicht: jede Kraft von Ares, Hermes, Apollo und Athena sowie die Waffen, Schilde und Rüstungen, die du besitzt
+
+Sets every material you carry to 99, the most the game lets you have.
+= Setzt jedes getragene Material auf 99, das Höchste, was das Spiel erlaubt.
+
+Fairies
+= Feen
+
+Ares
+= Ares
+
+Hermes
+= Hermes
+
+Apollo
+= Apollo
+
+Athena
+= Athena
+
+Documents\\My Games\\Rise of the Argonauts
+= Documents\\My Games\\Rise of the Argonauts

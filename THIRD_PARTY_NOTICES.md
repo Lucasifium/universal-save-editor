@@ -433,6 +433,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [bof4-save-editor (Breath of Fire IV save layout, item and character names)](https://github.com/glitch-in-the-herring/bof4-save-editor) | Red Herring | MIT |
 | [dlse (Dungeon Lords save layout and skill names)](https://github.com/stolenlan/dlse) | Tyler Anderson | MIT |
 | [shining-editor (Shining Resonance Refrain save layout, item and character names)](https://github.com/type0dev/shining-editor) | CriminalMuppet | GPL-3.0 |
+| [zzio (Zanzarah save layout and item ids)](https://github.com/Helco/zzio) | Helco | MIT |
 
 Copyright notices of the projects above whose code or tables were used:
 

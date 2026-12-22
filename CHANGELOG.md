@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Omega Quintet: new screen for money, each character's level, experience, HP and SP, and the count of the items, materials, weapons and equipment you carry.
+- ZanZarah: The Hidden Portal: new screen for gold, potions and orbs, and each fairy's level and experience.
+- Warhammer 40,000: Dawn of War II: new screen for the experience and the four traits (stamina, strength, ranged and will) of the Force Commander and every squad.
+- Warhammer 40,000: Dawn of War II - Chaos Rising: new screen for the experience and the four traits (stamina, strength, ranged and will) of the Force Commander and every squad, and their corruption.
+- Rise of the Argonauts: new screen for every power of Ares, Hermes, Apollo and Athena, and the weapons, shields and armour you own.
 - Agarest: Generations of War: new screen for gold, TP, EP, and each character's level, experience, HP and stats.
 - Dungeon Rats: new screen for level, health, skill points, stats and skills of yourself, your companions and the other living fighters.
 - Gothic 3: new screen for gold, level, experience, learning points, life energy, endurance, mana and attributes, also for Forsaken Gods.
