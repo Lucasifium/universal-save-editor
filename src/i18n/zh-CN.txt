@@ -54144,3 +54144,90 @@ Chaingun rounds
 
 Shurikens
 = 手里剑
+
+BOF4-<NN>.DAT (one file per slot) from the game's folder. Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag. Close the game first.
+= 游戏文件夹中的 BOF4-<NN>.DAT（每个存档位一个文件）。Zenny，每个角色的等级、经验、HP、AP 和属性，以及包里的物品、武器、防具和饰品。请先关闭游戏。
+
+Game screen: Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag
+= 游戏界面：Zenny，每个角色的等级、经验、HP、AP 和属性，以及包里的物品、武器、防具和饰品
+
+game<NN>.sav from the save folder in the game's folder, for the first release, the Collector's Edition and the Steam Edition. Gold, experience, advancement points, attributes, protections and all 43 skills. Close the game first.
+= 游戏文件夹内 save 文件夹中的 game<NN>.sav，适用于首发版、Collector's Edition 和 Steam Edition。金币、经验、进阶点数、属性、防护和全部43项技能。请先关闭游戏。
+
+Game screen: gold, experience, advancement points, attributes, protections and all 43 skills
+= 游戏界面：金币、经验、进阶点数、属性、防护和全部43项技能
+
+PLAYDATA<N>.DAT (one file per slot) from Steam\\userdata\\<account>\\809890\\remote. Money, each character's experience, HP, MP and affection, every item and material, and a Max crafting materials button. Turn Steam Cloud off for the game first.
+= Steam\userdata\<账号>\809890\remote 中的 PLAYDATA<N>.DAT（每个存档位一个文件）。金钱，每个角色的经验、HP、MP 和好感度，所有物品和材料，以及制作材料全满按钮。请先关闭该游戏的 Steam 云。
+
+Game screen: money, each character's experience, HP, MP and affection, every item and material, and a Max crafting materials button
+= 游戏界面：金钱，每个角色的经验、HP、MP 和好感度，所有物品和材料，以及制作材料全满按钮
+
+.sav files from Documents\\SpellForce\\SAVE, and exported heroes from SAVE\\CHAR. Level, experience, free points, money, attributes and schools, also for The Breath of Winter and Shadow of the Phoenix. Close the game first.
+= Documents\SpellForce\SAVE 中的 .sav 文件，以及 SAVE\CHAR 中导出的英雄。等级、经验、剩余点数、金钱、属性和学派，也适用于 The Breath of Winter 和 Shadow of the Phoenix。请先关闭游戏。
+
+Game screen: level, experience, free points, money, attributes and schools, also for The Breath of Winter and Shadow of the Phoenix
+= 游戏界面：等级、经验、剩余点数、金钱、属性和学派，也适用于 The Breath of Winter 和 Shadow of the Phoenix
+
+S4-DATA_<NN> (one file per slot) from Documents\\My Games\\Ghostlight Ltd\\Way of the Samurai 4. Money, samurai points, health and vitality, items, and every weapon's attack, durability and quality. Close the game first.
+= Documents\My Games\Ghostlight Ltd\Way of the Samurai 4 中的 S4-DATA_<NN>（每个存档位一个文件）。金钱、武士点数、生命和活力、物品，以及每把武器的攻击、耐久和品质。请先关闭游戏。
+
+Game screen: money, samurai points, health and vitality, items, and every weapon's attack, durability and quality
+= 游戏界面：金钱、武士点数、生命和活力、物品，以及每把武器的攻击、耐久和品质
+
+Sets every plain material to 99, the most the game lets you carry. Scores and notes are left alone.
+= 把每种普通材料设为99，也就是游戏允许携带的上限。乐谱和音符保持不变。
+
+Samurai points
+= 武士点数
+
+Money box
+= 钱箱
+
+Item cabinet
+= 物品柜
+
+Weapons carried
+= 携带的武器
+
+Top durability
+= 最大耐久
+
+Top quality
+= 最高品质
+
+Weapon bag
+= 武器袋
+
+Weapon cabinet
+= 武器柜
+
+Advancement points
+= 进阶点数
+
+Petrification
+= 石化
+
+Ice
+= 冰
+
+Gas
+= 毒气
+
+Free ability points
+= 剩余能力点
+
+Free attribute points
+= 剩余属性点
+
+Black Magic
+= 黑魔法
+
+Mind Magic
+= 心灵魔法
+
+Schools
+= 学派
+
+Documents\\My Games\\Ghostlight Ltd\\Way of the Samurai 4
+= Documents\My Games\Ghostlight Ltd\Way of the Samurai 4

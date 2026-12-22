@@ -54150,3 +54150,90 @@ Chaingun rounds
 
 Shurikens
 = Сюрикены
+
+BOF4-<NN>.DAT (one file per slot) from the game's folder. Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag. Close the game first.
+= BOF4-<NN>.DAT (один файл на слот) из папки игры. Зенни, уровень, опыт, HP, AP и характеристики каждого персонажа, а также предметы, оружие, броня и аксессуары в сумке. Сначала закройте игру.
+
+Game screen: Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag
+= Экран игры: зенни, уровень, опыт, HP, AP и характеристики каждого персонажа, а также предметы, оружие, броня и аксессуары в сумке
+
+game<NN>.sav from the save folder in the game's folder, for the first release, the Collector's Edition and the Steam Edition. Gold, experience, advancement points, attributes, protections and all 43 skills. Close the game first.
+= game<NN>.sav из папки save в папке игры, для первого издания, Collector's Edition и Steam Edition. Золото, опыт, очки развития, атрибуты, защита и все 43 навыка. Сначала закройте игру.
+
+Game screen: gold, experience, advancement points, attributes, protections and all 43 skills
+= Экран игры: золото, опыт, очки развития, атрибуты, защита и все 43 навыка
+
+PLAYDATA<N>.DAT (one file per slot) from Steam\\userdata\\<account>\\809890\\remote. Money, each character's experience, HP, MP and affection, every item and material, and a Max crafting materials button. Turn Steam Cloud off for the game first.
+= PLAYDATA<N>.DAT (один файл на слот) из Steam\userdata\<аккаунт>\809890\remote. Деньги, опыт, HP, MP и привязанность каждого персонажа, все предметы и материалы и кнопка максимума материалов для создания. Сначала отключите Steam Cloud для этой игры.
+
+Game screen: money, each character's experience, HP, MP and affection, every item and material, and a Max crafting materials button
+= Экран игры: деньги, опыт, HP, MP и привязанность каждого персонажа, все предметы и материалы и кнопка максимума материалов для создания
+
+.sav files from Documents\\SpellForce\\SAVE, and exported heroes from SAVE\\CHAR. Level, experience, free points, money, attributes and schools, also for The Breath of Winter and Shadow of the Phoenix. Close the game first.
+= Файлы .sav из Documents\SpellForce\SAVE и экспортированные герои из SAVE\CHAR. Уровень, опыт, свободные очки, деньги, атрибуты и школы, также для The Breath of Winter и Shadow of the Phoenix. Сначала закройте игру.
+
+Game screen: level, experience, free points, money, attributes and schools, also for The Breath of Winter and Shadow of the Phoenix
+= Экран игры: уровень, опыт, свободные очки, деньги, атрибуты и школы, также для The Breath of Winter и Shadow of the Phoenix
+
+S4-DATA_<NN> (one file per slot) from Documents\\My Games\\Ghostlight Ltd\\Way of the Samurai 4. Money, samurai points, health and vitality, items, and every weapon's attack, durability and quality. Close the game first.
+= S4-DATA_<NN> (один файл на слот) из Documents\My Games\Ghostlight Ltd\Way of the Samurai 4. Деньги, очки самурая, здоровье и живучесть, предметы, а также атака, прочность и качество каждого оружия. Сначала закройте игру.
+
+Game screen: money, samurai points, health and vitality, items, and every weapon's attack, durability and quality
+= Экран игры: деньги, очки самурая, здоровье и живучесть, предметы, а также атака, прочность и качество каждого оружия
+
+Sets every plain material to 99, the most the game lets you carry. Scores and notes are left alone.
+= Ставит каждому обычному материалу 99, больше игра носить не даёт. Партитуры и ноты не меняются.
+
+Samurai points
+= Очки самурая
+
+Money box
+= Денежный ящик
+
+Item cabinet
+= Шкаф для предметов
+
+Weapons carried
+= Оружие при себе
+
+Top durability
+= Предел прочности
+
+Top quality
+= Предел качества
+
+Weapon bag
+= Сумка для оружия
+
+Weapon cabinet
+= Шкаф для оружия
+
+Advancement points
+= Очки развития
+
+Petrification
+= Окаменение
+
+Ice
+= Лёд
+
+Gas
+= Газ
+
+Free ability points
+= Свободные очки умений
+
+Free attribute points
+= Свободные очки атрибутов
+
+Black Magic
+= Чёрная магия
+
+Mind Magic
+= Магия разума
+
+Schools
+= Школы
+
+Documents\\My Games\\Ghostlight Ltd\\Way of the Samurai 4
+= Documents\My Games\Ghostlight Ltd\Way of the Samurai 4

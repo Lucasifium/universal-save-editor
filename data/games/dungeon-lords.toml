@@ -3,7 +3,7 @@ tab = "Hero"
 accent = [150, 110, 60]
 kind = "Dungeon Lords save"
 markers = ["/Hero/Gold", "/Hero/Advancement points"]
-subtitle = '''game00.sav and the other slots from the save folder inside the game's folder. Gold, experience, advancement points, attributes, protections and all 43 skills, for the first release, the Collector's Edition and the Steam Edition. Close the game first.'''
+subtitle = '''game<NN>.sav from the save folder in the game's folder, for the first release, the Collector's Edition and the Steam Edition. Gold, experience, advancement points, attributes, protections and all 43 skills. Close the game first.'''
 tiles = [
     ["Gold", "/Hero/Gold"],
     ["Advancement points", "/Hero/Advancement points"],
@@ -40,75 +40,7 @@ rows = [
     ["Gas", "/Protection/Gas"],
 ]
 
-[[sections]]
-title = "Weapon skills"
-rows = [
-    ["Light Weapons", "/Skills/Weapons/Light Weapons"],
-    ["Medium Weapons", "/Skills/Weapons/Medium Weapons"],
-    ["Heavy Weapons", "/Skills/Weapons/Heavy Weapons"],
-    ["Light Polearms", "/Skills/Weapons/Light Polearms"],
-    ["Heavy Polearms", "/Skills/Weapons/Heavy Polearms"],
-    ["Light Dual Wield", "/Skills/Weapons/Light Dual Wield"],
-    ["Medium Dual Wield", "/Skills/Weapons/Medium Dual Wield"],
-    ["Thrown Weapons", "/Skills/Weapons/Thrown Weapons"],
-    ["Archery", "/Skills/Weapons/Archery"],
-]
-
-[[sections]]
-title = "Defense skills"
-rows = [
-    ["Parry", "/Skills/Defense/Parry"],
-    ["Light Armor", "/Skills/Defense/Light Armor"],
-    ["Medium Armor", "/Skills/Defense/Medium Armor"],
-    ["Heavy Armor", "/Skills/Defense/Heavy Armor"],
-    ["Light Shields", "/Skills/Defense/Light Shields"],
-    ["Medium Shields", "/Skills/Defense/Medium Shields"],
-    ["Heavy Shields", "/Skills/Defense/Heavy Shields"],
-]
-
-[[sections]]
-title = "General skills"
-rows = [
-    ["Athletics", "/Skills/General/Athletics"],
-    ["Scout", "/Skills/General/Scout"],
-    ["Bargain", "/Skills/General/Bargain"],
-    ["Repair", "/Skills/General/Repair"],
-]
-
-[[sections]]
-title = "Thief skills"
-rows = [
-    ["Pick Locks", "/Skills/Thief/Pick Locks"],
-    ["Inspect", "/Skills/Thief/Inspect"],
-    ["Disarm Traps", "/Skills/Thief/Disarm Traps"],
-    ["Sneak", "/Skills/Thief/Sneak"],
-    ["Steal", "/Skills/Thief/Steal"],
-]
-
-[[sections]]
-title = "Magic skills"
-rows = [
-    ["Identify Items", "/Skills/Magic/Identify Items"],
-    ["Arcane Magic", "/Skills/Magic/Arcane Magic"],
-    ["Celestial Magic", "/Skills/Magic/Celestial Magic"],
-    ["Nether Magic", "/Skills/Magic/Nether Magic"],
-    ["Rune Magic", "/Skills/Magic/Rune Magic"],
-    ["Magic Weapons", "/Skills/Magic/Magic Weapons"],
-    ["Magic Scribe", "/Skills/Magic/Magic Scribe"],
-    ["Magic Channel", "/Skills/Magic/Magic Channel"],
-    ["Alchemy", "/Skills/Magic/Alchemy"],
-]
-
-[[sections]]
-title = "Special skills"
-rows = [
-    ["Ninjutsu", "/Skills/Special/Ninjutsu"],
-    ["Iron Will", "/Skills/Special/Iron Will"],
-    ["Backstab", "/Skills/Special/Backstab"],
-    ["Inflict Wounds", "/Skills/Special/Inflict Wounds"],
-    ["Crushing Blow", "/Skills/Special/Crushing Blow"],
-    ["Critical Strike", "/Skills/Special/Critical Strike"],
-    ["Hawkeye", "/Skills/Special/Hawkeye"],
-    ["Spellfire", "/Skills/Special/Spellfire"],
-    ["Drain Life", "/Skills/Special/Drain Life"],
-]
+[[lists]]
+title = "Skills"
+path = "/Skills"
+shape = "map"

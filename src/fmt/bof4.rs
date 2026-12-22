@@ -144,7 +144,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Party", "Zenny"], ZENNY, Kind::U32, 0, 9_999_999);
     for i in 0..7 {
         let at = PEOPLE.0 + i * PEOPLE.1;
-        let Some(who) = name(d, i) else { continue };
+        let Some(mut who) = name(d, i) else { continue };
+        if (0..i).any(|k| name(d, k).as_ref() == Some(&who)) {
+            who = format!("{who} ({})", i + 1);
+        }
         let mut put = |label: &str, off: usize, kind: Kind, lo: i64, hi: i64, also: &[usize]| {
             let path = ["Characters", who.as_str(), label];
             b.ranged(&path, at + off, kind, lo, hi);
@@ -172,10 +175,15 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let bags: [(&str, &[&str]); 4] = [("Items", &ITEMS), ("Weapons", &WEAPONS), ("Armor", &ARMOR), ("Accessories", &ACCESSORIES)];
     for (n, (bag, names)) in bags.into_iter().enumerate() {
+        let mut seen: Vec<u8> = vec![];
         for p in 0..PLACES {
             let at = BAGS + 2 * (n * PLACES + p);
             let Some(name) = names.get(usize::from(d[at])).filter(|_| u16_at(d, at) > 0xFF && d[at] != 0) else { continue };
-            b.ranged(&["Bag", bag, name], at + 1, Kind::U8, 1, 99);
+            // Two stacks of one item are told apart by a number.
+            let stacks = seen.iter().filter(|&&s| s == d[at]).count();
+            seen.push(d[at]);
+            let row = if stacks == 0 { (*name).to_string() } else { format!("{name} ({})", stacks + 1) };
+            b.ranged(&["Bag", bag, &row], at + 1, Kind::U8, 1, 99);
         }
     }
     Ok(b.finish("Breath of Fire IV save", Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the game first.")))

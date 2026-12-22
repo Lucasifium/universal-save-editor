@@ -59,8 +59,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Samurai", "Money"], 8, Kind::U32, 0, 99_999);
     b.ranged(&["Samurai", "Money box"], 12, Kind::U32, 0, 999_999);
     b.ranged(&["Samurai", "Samurai points"], 0xB3C, Kind::U32, 0, 999_999);
-    b.field(&["Samurai", "Vitality"], 0x35A4, Kind::F32);
-    b.field(&["Samurai", "Health"], 0x35A8, Kind::F32);
+    b.ranged(&["Samurai", "Vitality"], 0x35A4, Kind::F32, 0, 99_999);
+    b.ranged(&["Samurai", "Health"], 0x35A8, Kind::F32, 0, 99_999);
     for (group, first, places) in ITEMS {
         for i in 0..places {
             let at = first + 8 * i;

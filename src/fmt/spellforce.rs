@@ -83,7 +83,7 @@ impl Part {
 
 /// Rewrites the parts `change` gives new contents for.
 fn rebuild(d: &[u8], mut change: impl FnMut(&Part) -> Option<Vec<u8>>) -> Option<Vec<u8>> {
-    let mut out = d[..HEAD].to_vec();
+    let mut out = d.get(..HEAD)?.to_vec();
     for p in parts(d)? {
         match change(&p) {
             Some(data) => out.extend(p.write(d, &data)),
@@ -214,6 +214,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     for i in 0..10 {
         let s = at + 129 + 3 * i;
+        if (0..i).any(|k| data[at + 129 + 3 * k..at + 131 + 3 * k] == data[s..s + 2]) {
+            continue;
+        }
         if let Some(name) = school(data[s], data[s + 1]) {
             b.ranged(&["Schools", &name], s + 2, Kind::U8, 1, 20);
         }
@@ -264,7 +267,7 @@ mod tests {
         let news = [vec![1, 2, 3], told(&h), vec![4, 5]].concat();
         let db = [b"DB.sav\0".to_vec(), list(&[part(9, true, b"other"), part(HERO, true, &h)])].concat();
         let map = [b"000_Map.sav\0".to_vec(), list(&[part(TOLD, true, &news)])].concat();
-        let d = list(&[part(28, false, b"title"), part(FILE, false, &map), part(FILE, false, &db)]);
+        let d = list(&[part(28, false, b"title"), part(FILE, false, &[b"x\0".as_slice(), &MAGIC].concat()), part(FILE, false, &map), part(FILE, false, &db)]);
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view.pointer("/Hero/Name").unwrap(), "Player");
@@ -276,7 +279,7 @@ mod tests {
         let (_, now) = find(&out).unwrap();
         assert_eq!(i32_at(&now, 169), Some(70_000));
         assert_eq!(now[111], 200);
-        let file = parts(&out).unwrap()[1].data(&out).unwrap();
+        let file = parts(&out).unwrap()[2].data(&out).unwrap();
         let inner = &file[file_at(&file).unwrap()..];
         let sent = parts(inner).unwrap()[0].data(inner).unwrap();
         assert_eq!(sent, [vec![1, 2, 3], told(&now), vec![4, 5]].concat());

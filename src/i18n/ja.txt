@@ -54294,3 +54294,90 @@ Chaingun rounds
 
 Shurikens
 = 手裏剣
+
+BOF4-<NN>.DAT (one file per slot) from the game's folder. Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag. Close the game first.
+= ゲームフォルダーの BOF4-<NN>.DAT（スロットごとに1ファイル）。ゼニー、各キャラクターのレベル、経験値、HP、AP、能力値、バッグのアイテム、武器、防具、アクセサリー。先にゲームを終了してください。
+
+Game screen: Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag
+= ゲーム画面：ゼニー、各キャラクターのレベル、経験値、HP、AP、能力値、バッグのアイテム、武器、防具、アクセサリー
+
+game<NN>.sav from the save folder in the game's folder, for the first release, the Collector's Edition and the Steam Edition. Gold, experience, advancement points, attributes, protections and all 43 skills. Close the game first.
+= ゲームフォルダー内の save フォルダーの game<NN>.sav（初回版、Collector's Edition、Steam Edition）。ゴールド、経験値、成長ポイント、能力値、防護、43個のスキルすべて。先にゲームを終了してください。
+
+Game screen: gold, experience, advancement points, attributes, protections and all 43 skills
+= ゲーム画面：ゴールド、経験値、成長ポイント、能力値、防護、43個のスキルすべて
+
+PLAYDATA<N>.DAT (one file per slot) from Steam\\userdata\\<account>\\809890\\remote. Money, each character's experience, HP, MP and affection, every item and material, and a Max crafting materials button. Turn Steam Cloud off for the game first.
+= Steam\userdata\<アカウント>\809890\remote の PLAYDATA<N>.DAT（スロットごとに1ファイル）。お金、各キャラクターの経験値、HP、MP、好感度、すべてのアイテムと素材、素材を最大にするボタン。先にこのゲームのSteamクラウドをオフにしてください。
+
+Game screen: money, each character's experience, HP, MP and affection, every item and material, and a Max crafting materials button
+= ゲーム画面：お金、各キャラクターの経験値、HP、MP、好感度、すべてのアイテムと素材、素材を最大にするボタン
+
+.sav files from Documents\\SpellForce\\SAVE, and exported heroes from SAVE\\CHAR. Level, experience, free points, money, attributes and schools, also for The Breath of Winter and Shadow of the Phoenix. Close the game first.
+= Documents\SpellForce\SAVE の .sav ファイルと、SAVE\CHAR の書き出したヒーロー。レベル、経験値、未使用ポイント、お金、能力値、流派（The Breath of Winter と Shadow of the Phoenix にも対応）。先にゲームを終了してください。
+
+Game screen: level, experience, free points, money, attributes and schools, also for The Breath of Winter and Shadow of the Phoenix
+= ゲーム画面：レベル、経験値、未使用ポイント、お金、能力値、流派（The Breath of Winter と Shadow of the Phoenix にも対応）
+
+S4-DATA_<NN> (one file per slot) from Documents\\My Games\\Ghostlight Ltd\\Way of the Samurai 4. Money, samurai points, health and vitality, items, and every weapon's attack, durability and quality. Close the game first.
+= Documents\My Games\Ghostlight Ltd\Way of the Samurai 4 の S4-DATA_<NN>（スロットごとに1ファイル）。お金、侍ポイント、体力と活力、アイテム、すべての武器の攻撃力、耐久度、品質。先にゲームを終了してください。
+
+Game screen: money, samurai points, health and vitality, items, and every weapon's attack, durability and quality
+= ゲーム画面：お金、侍ポイント、体力と活力、アイテム、すべての武器の攻撃力、耐久度、品質
+
+Sets every plain material to 99, the most the game lets you carry. Scores and notes are left alone.
+= 通常の素材をすべて、ゲームで持てる上限の99にします。楽譜と音符は変えません。
+
+Samurai points
+= 侍ポイント
+
+Money box
+= 銭箱
+
+Item cabinet
+= アイテム棚
+
+Weapons carried
+= 所持している武器
+
+Top durability
+= 最大耐久度
+
+Top quality
+= 最高品質
+
+Weapon bag
+= 武器袋
+
+Weapon cabinet
+= 武器棚
+
+Advancement points
+= 成長ポイント
+
+Petrification
+= 石化
+
+Ice
+= 氷
+
+Gas
+= ガス
+
+Free ability points
+= 未使用のアビリティポイント
+
+Free attribute points
+= 未使用の能力値ポイント
+
+Black Magic
+= 黒魔法
+
+Mind Magic
+= 精神魔法
+
+Schools
+= 流派
+
+Documents\\My Games\\Ghostlight Ltd\\Way of the Samurai 4
+= Documents\My Games\Ghostlight Ltd\Way of the Samurai 4

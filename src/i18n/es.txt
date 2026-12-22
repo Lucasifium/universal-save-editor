@@ -54305,3 +54305,90 @@ Chaingun rounds
 
 Shurikens
 = Shuriken
+
+BOF4-<NN>.DAT (one file per slot) from the game's folder. Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag. Close the game first.
+= BOF4-<NN>.DAT (un archivo por ranura) de la carpeta del juego. Zenny, el nivel, la experiencia, los PV, los PH y las características de cada personaje, y los objetos, armas, armaduras y accesorios de la bolsa. Cierra primero el juego.
+
+Game screen: Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag
+= Pantalla del juego: zenny, el nivel, la experiencia, los PV, los PH y las características de cada personaje, y los objetos, armas, armaduras y accesorios de la bolsa
+
+game<NN>.sav from the save folder in the game's folder, for the first release, the Collector's Edition and the Steam Edition. Gold, experience, advancement points, attributes, protections and all 43 skills. Close the game first.
+= game<NN>.sav de la carpeta save dentro de la carpeta del juego, para la primera edición, la Collector's Edition y la Steam Edition. Oro, experiencia, puntos de avance, atributos, protecciones y las 43 habilidades. Cierra primero el juego.
+
+Game screen: gold, experience, advancement points, attributes, protections and all 43 skills
+= Pantalla del juego: oro, experiencia, puntos de avance, atributos, protecciones y las 43 habilidades
+
+PLAYDATA<N>.DAT (one file per slot) from Steam\\userdata\\<account>\\809890\\remote. Money, each character's experience, HP, MP and affection, every item and material, and a Max crafting materials button. Turn Steam Cloud off for the game first.
+= PLAYDATA<N>.DAT (un archivo por ranura) de Steam\userdata\<cuenta>\809890\remote. Dinero, la experiencia, los PV, los PM y el afecto de cada personaje, todos los objetos y materiales, y un botón para llevar al máximo los materiales de fabricación. Desactiva primero Steam Cloud para el juego.
+
+Game screen: money, each character's experience, HP, MP and affection, every item and material, and a Max crafting materials button
+= Pantalla del juego: dinero, la experiencia, los PV, los PM y el afecto de cada personaje, todos los objetos y materiales, y un botón para llevar al máximo los materiales de fabricación
+
+.sav files from Documents\\SpellForce\\SAVE, and exported heroes from SAVE\\CHAR. Level, experience, free points, money, attributes and schools, also for The Breath of Winter and Shadow of the Phoenix. Close the game first.
+= Archivos .sav de Documents\SpellForce\SAVE y héroes exportados de SAVE\CHAR. Nivel, experiencia, puntos libres, dinero, atributos y escuelas, también para The Breath of Winter y Shadow of the Phoenix. Cierra primero el juego.
+
+Game screen: level, experience, free points, money, attributes and schools, also for The Breath of Winter and Shadow of the Phoenix
+= Pantalla del juego: nivel, experiencia, puntos libres, dinero, atributos y escuelas, también para The Breath of Winter y Shadow of the Phoenix
+
+S4-DATA_<NN> (one file per slot) from Documents\\My Games\\Ghostlight Ltd\\Way of the Samurai 4. Money, samurai points, health and vitality, items, and every weapon's attack, durability and quality. Close the game first.
+= S4-DATA_<NN> (un archivo por ranura) de Documents\My Games\Ghostlight Ltd\Way of the Samurai 4. Dinero, puntos de samurái, salud y vitalidad, objetos, y el ataque, la durabilidad y la calidad de cada arma. Cierra primero el juego.
+
+Game screen: money, samurai points, health and vitality, items, and every weapon's attack, durability and quality
+= Pantalla del juego: dinero, puntos de samurái, salud y vitalidad, objetos, y el ataque, la durabilidad y la calidad de cada arma
+
+Sets every plain material to 99, the most the game lets you carry. Scores and notes are left alone.
+= Pone cada material corriente en 99, lo máximo que el juego deja llevar. Las partituras y las notas no se tocan.
+
+Samurai points
+= Puntos de samurái
+
+Money box
+= Caja de dinero
+
+Item cabinet
+= Armario de objetos
+
+Weapons carried
+= Armas equipadas
+
+Top durability
+= Durabilidad máxima
+
+Top quality
+= Calidad máxima
+
+Weapon bag
+= Bolsa de armas
+
+Weapon cabinet
+= Armario de armas
+
+Advancement points
+= Puntos de avance
+
+Petrification
+= Petrificación
+
+Ice
+= Hielo
+
+Gas
+= Gas
+
+Free ability points
+= Puntos de habilidad libres
+
+Free attribute points
+= Puntos de atributo libres
+
+Black Magic
+= Magia negra
+
+Mind Magic
+= Magia mental
+
+Schools
+= Escuelas
+
+Documents\\My Games\\Ghostlight Ltd\\Way of the Samurai 4
+= Documents\My Games\Ghostlight Ltd\Way of the Samurai 4

@@ -3,7 +3,7 @@ tab = "Hero"
 accent = [120, 90, 180]
 kind = "SpellForce save"
 markers = ["/Hero/Free ability points", "/Hero/Free attribute points"]
-subtitle = '''.sav files from Documents\SpellForce\SAVE, and exported heroes from SAVE\CHAR. Level, experience, free points, money, attributes and magic and combat schools, for The Order of Dawn, The Breath of Winter and Shadow of the Phoenix. Close the game first.'''
+subtitle = '''.sav files from Documents\SpellForce\SAVE, and exported heroes from SAVE\CHAR. Level, experience, free points, money, attributes and schools, also for The Breath of Winter and Shadow of the Phoenix. Close the game first.'''
 tiles = [
     ["Level", "/Hero/Level"],
     ["Gold", "/Money/Gold"],

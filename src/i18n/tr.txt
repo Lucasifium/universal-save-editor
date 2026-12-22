@@ -54150,3 +54150,90 @@ Chaingun rounds
 
 Shurikens
 = Şurikenler
+
+BOF4-<NN>.DAT (one file per slot) from the game's folder. Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag. Close the game first.
+= Oyun klasöründeki BOF4-<NN>.DAT (her yuva için bir dosya). Zenny, her karakterin seviyesi, deneyimi, HP, AP ve özellikleri ile çantadaki eşyalar, silahlar, zırhlar ve aksesuarlar. Önce oyunu kapat.
+
+Game screen: Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag
+= Oyun ekranı: zenny, her karakterin seviyesi, deneyimi, HP, AP ve özellikleri ile çantadaki eşyalar, silahlar, zırhlar ve aksesuarlar
+
+game<NN>.sav from the save folder in the game's folder, for the first release, the Collector's Edition and the Steam Edition. Gold, experience, advancement points, attributes, protections and all 43 skills. Close the game first.
+= Oyun klasöründeki save klasöründen game<NN>.sav; ilk sürüm, Collector's Edition ve Steam Edition için. Altın, deneyim, gelişim puanları, nitelikler, korumalar ve 43 becerinin tümü. Önce oyunu kapat.
+
+Game screen: gold, experience, advancement points, attributes, protections and all 43 skills
+= Oyun ekranı: altın, deneyim, gelişim puanları, nitelikler, korumalar ve 43 becerinin tümü
+
+PLAYDATA<N>.DAT (one file per slot) from Steam\\userdata\\<account>\\809890\\remote. Money, each character's experience, HP, MP and affection, every item and material, and a Max crafting materials button. Turn Steam Cloud off for the game first.
+= Steam\userdata\<hesap>\809890\remote içindeki PLAYDATA<N>.DAT (her yuva için bir dosya). Para, her karakterin deneyimi, HP, MP ve yakınlığı, tüm eşyalar ve malzemeler ile üretim malzemelerini en üste çıkaran bir düğme. Önce oyun için Steam Cloud'u kapat.
+
+Game screen: money, each character's experience, HP, MP and affection, every item and material, and a Max crafting materials button
+= Oyun ekranı: para, her karakterin deneyimi, HP, MP ve yakınlığı, tüm eşyalar ve malzemeler ile üretim malzemelerini en üste çıkaran bir düğme
+
+.sav files from Documents\\SpellForce\\SAVE, and exported heroes from SAVE\\CHAR. Level, experience, free points, money, attributes and schools, also for The Breath of Winter and Shadow of the Phoenix. Close the game first.
+= Documents\SpellForce\SAVE içindeki .sav dosyaları ve SAVE\CHAR içindeki dışa aktarılmış kahramanlar. Seviye, deneyim, boştaki puanlar, para, nitelikler ve okullar; The Breath of Winter ve Shadow of the Phoenix için de. Önce oyunu kapat.
+
+Game screen: level, experience, free points, money, attributes and schools, also for The Breath of Winter and Shadow of the Phoenix
+= Oyun ekranı: seviye, deneyim, boştaki puanlar, para, nitelikler ve okullar; The Breath of Winter ve Shadow of the Phoenix için de
+
+S4-DATA_<NN> (one file per slot) from Documents\\My Games\\Ghostlight Ltd\\Way of the Samurai 4. Money, samurai points, health and vitality, items, and every weapon's attack, durability and quality. Close the game first.
+= Documents\My Games\Ghostlight Ltd\Way of the Samurai 4 içindeki S4-DATA_<NN> (her yuva için bir dosya). Para, samuray puanları, sağlık ve canlılık, eşyalar ve her silahın saldırısı, dayanıklılığı ve kalitesi. Önce oyunu kapat.
+
+Game screen: money, samurai points, health and vitality, items, and every weapon's attack, durability and quality
+= Oyun ekranı: para, samuray puanları, sağlık ve canlılık, eşyalar ve her silahın saldırısı, dayanıklılığı ve kalitesi
+
+Sets every plain material to 99, the most the game lets you carry. Scores and notes are left alone.
+= Her sıradan malzemeyi 99 yapar, oyunda taşınabilecek en fazla miktar budur. Partisyonlara ve notalara dokunulmaz.
+
+Samurai points
+= Samuray puanları
+
+Money box
+= Para kutusu
+
+Item cabinet
+= Eşya dolabı
+
+Weapons carried
+= Taşınan silahlar
+
+Top durability
+= En yüksek dayanıklılık
+
+Top quality
+= En yüksek kalite
+
+Weapon bag
+= Silah çantası
+
+Weapon cabinet
+= Silah dolabı
+
+Advancement points
+= Gelişim puanları
+
+Petrification
+= Taşlaşma
+
+Ice
+= Buz
+
+Gas
+= Gaz
+
+Free ability points
+= Boştaki yetenek puanları
+
+Free attribute points
+= Boştaki nitelik puanları
+
+Black Magic
+= Kara büyü
+
+Mind Magic
+= Zihin büyüsü
+
+Schools
+= Okullar
+
+Documents\\My Games\\Ghostlight Ltd\\Way of the Samurai 4
+= Documents\My Games\Ghostlight Ltd\Way of the Samurai 4

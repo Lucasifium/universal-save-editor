@@ -54309,3 +54309,90 @@ Chaingun rounds
 
 Shurikens
 = 수리검
+
+BOF4-<NN>.DAT (one file per slot) from the game's folder. Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag. Close the game first.
+= 게임 폴더의 BOF4-<NN>.DAT(슬롯마다 파일 하나). 제니, 각 캐릭터의 레벨, 경험치, HP, AP, 능력치, 가방의 아이템, 무기, 방어구, 액세서리. 먼저 게임을 종료하세요.
+
+Game screen: Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag
+= 게임 화면: 제니, 각 캐릭터의 레벨, 경험치, HP, AP, 능력치, 가방의 아이템, 무기, 방어구, 액세서리
+
+game<NN>.sav from the save folder in the game's folder, for the first release, the Collector's Edition and the Steam Edition. Gold, experience, advancement points, attributes, protections and all 43 skills. Close the game first.
+= 게임 폴더 안 save 폴더의 game<NN>.sav(최초 출시판, Collector's Edition, Steam Edition). 골드, 경험치, 성장 포인트, 능력치, 보호 수치, 43개 기술 전부. 먼저 게임을 종료하세요.
+
+Game screen: gold, experience, advancement points, attributes, protections and all 43 skills
+= 게임 화면: 골드, 경험치, 성장 포인트, 능력치, 보호 수치, 43개 기술 전부
+
+PLAYDATA<N>.DAT (one file per slot) from Steam\\userdata\\<account>\\809890\\remote. Money, each character's experience, HP, MP and affection, every item and material, and a Max crafting materials button. Turn Steam Cloud off for the game first.
+= Steam\userdata\<계정>\809890\remote의 PLAYDATA<N>.DAT(슬롯마다 파일 하나). 돈, 각 캐릭터의 경험치, HP, MP, 호감도, 모든 아이템과 재료, 제작 재료를 최대로 채우는 버튼. 먼저 이 게임의 Steam 클라우드를 끄세요.
+
+Game screen: money, each character's experience, HP, MP and affection, every item and material, and a Max crafting materials button
+= 게임 화면: 돈, 각 캐릭터의 경험치, HP, MP, 호감도, 모든 아이템과 재료, 제작 재료를 최대로 채우는 버튼
+
+.sav files from Documents\\SpellForce\\SAVE, and exported heroes from SAVE\\CHAR. Level, experience, free points, money, attributes and schools, also for The Breath of Winter and Shadow of the Phoenix. Close the game first.
+= Documents\SpellForce\SAVE의 .sav 파일과 SAVE\CHAR의 내보낸 영웅. 레벨, 경험치, 남은 포인트, 돈, 능력치, 유파(The Breath of Winter와 Shadow of the Phoenix 포함). 먼저 게임을 종료하세요.
+
+Game screen: level, experience, free points, money, attributes and schools, also for The Breath of Winter and Shadow of the Phoenix
+= 게임 화면: 레벨, 경험치, 남은 포인트, 돈, 능력치, 유파(The Breath of Winter와 Shadow of the Phoenix 포함)
+
+S4-DATA_<NN> (one file per slot) from Documents\\My Games\\Ghostlight Ltd\\Way of the Samurai 4. Money, samurai points, health and vitality, items, and every weapon's attack, durability and quality. Close the game first.
+= Documents\My Games\Ghostlight Ltd\Way of the Samurai 4의 S4-DATA_<NN>(슬롯마다 파일 하나). 돈, 사무라이 포인트, 체력과 활력, 아이템, 모든 무기의 공격력, 내구도, 품질. 먼저 게임을 종료하세요.
+
+Game screen: money, samurai points, health and vitality, items, and every weapon's attack, durability and quality
+= 게임 화면: 돈, 사무라이 포인트, 체력과 활력, 아이템, 모든 무기의 공격력, 내구도, 품질
+
+Sets every plain material to 99, the most the game lets you carry. Scores and notes are left alone.
+= 일반 재료를 모두 게임에서 가질 수 있는 최대치인 99로 맞춥니다. 악보와 음표는 그대로 둡니다.
+
+Samurai points
+= 사무라이 포인트
+
+Money box
+= 돈궤
+
+Item cabinet
+= 아이템 보관함
+
+Weapons carried
+= 소지한 무기
+
+Top durability
+= 최대 내구도
+
+Top quality
+= 최고 품질
+
+Weapon bag
+= 무기 가방
+
+Weapon cabinet
+= 무기 보관함
+
+Advancement points
+= 성장 포인트
+
+Petrification
+= 석화
+
+Ice
+= 얼음
+
+Gas
+= 가스
+
+Free ability points
+= 남은 능력 포인트
+
+Free attribute points
+= 남은 능력치 포인트
+
+Black Magic
+= 흑마법
+
+Mind Magic
+= 정신 마법
+
+Schools
+= 유파
+
+Documents\\My Games\\Ghostlight Ltd\\Way of the Samurai 4
+= Documents\My Games\Ghostlight Ltd\Way of the Samurai 4

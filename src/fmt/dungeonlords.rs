@@ -6,7 +6,7 @@
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
-/// (version at the start of the file, how far everything after the protections moved)
+/// (version at the start of the file, how far the protections and everything after them moved)
 const VERSIONS: [(u32, usize); 3] = [(140, 0), (150, 0), (201, 18)];
 const HERO_NAME: usize = 0xFC;
 /// The record is always this close to the end.
@@ -17,22 +17,18 @@ const ATTRIBUTES: [&str; 6] = ["Strength", "Intelligence", "Dexterity", "Agility
 const PROTECTIONS: [&str; 6] = ["Magic", "Fire", "Petrification", "Poison", "Ice", "Gas"];
 
 #[rustfmt::skip]
-const SKILLS: [(&str, &str, usize); 43] = [
-    ("Weapons", "Light Weapons", 247), ("Weapons", "Medium Weapons", 255), ("Weapons", "Heavy Weapons", 263),
-    ("Weapons", "Light Polearms", 271), ("Weapons", "Heavy Polearms", 279), ("Weapons", "Light Dual Wield", 287),
-    ("Weapons", "Medium Dual Wield", 295), ("Weapons", "Thrown Weapons", 303), ("Weapons", "Archery", 311),
-    ("Defense", "Parry", 319), ("Defense", "Light Armor", 327), ("Defense", "Medium Armor", 335),
-    ("Defense", "Heavy Armor", 343), ("Defense", "Light Shields", 351), ("Defense", "Medium Shields", 359),
-    ("Defense", "Heavy Shields", 367),
-    ("General", "Athletics", 375), ("General", "Scout", 383), ("General", "Bargain", 391), ("General", "Repair", 399),
-    ("Thief", "Pick Locks", 415), ("Thief", "Inspect", 423), ("Thief", "Disarm Traps", 431), ("Thief", "Sneak", 439),
-    ("Thief", "Steal", 447),
-    ("Magic", "Identify Items", 455), ("Magic", "Arcane Magic", 471), ("Magic", "Celestial Magic", 479),
-    ("Magic", "Nether Magic", 487), ("Magic", "Rune Magic", 495), ("Magic", "Magic Weapons", 503),
-    ("Magic", "Magic Scribe", 511), ("Magic", "Magic Channel", 519), ("Magic", "Alchemy", 527),
-    ("Special", "Ninjutsu", 239), ("Special", "Iron Will", 407), ("Special", "Backstab", 463), ("Special", "Inflict Wounds", 535),
-    ("Special", "Crushing Blow", 543), ("Special", "Critical Strike", 551), ("Special", "Hawkeye", 559),
-    ("Special", "Spellfire", 567), ("Special", "Drain Life", 575),
+const SKILLS: [(&str, usize); 43] = [
+    ("Light Weapons", 247), ("Medium Weapons", 255), ("Heavy Weapons", 263), ("Light Polearms", 271),
+    ("Heavy Polearms", 279), ("Light Dual Wield", 287), ("Medium Dual Wield", 295), ("Thrown Weapons", 303),
+    ("Archery", 311), ("Parry", 319), ("Light Armor", 327), ("Medium Armor", 335),
+    ("Heavy Armor", 343), ("Light Shields", 351), ("Medium Shields", 359), ("Heavy Shields", 367),
+    ("Athletics", 375), ("Scout", 383), ("Bargain", 391), ("Repair", 399),
+    ("Pick Locks", 415), ("Inspect", 423), ("Disarm Traps", 431), ("Sneak", 439),
+    ("Steal", 447), ("Identify Items", 455), ("Arcane Magic", 471), ("Celestial Magic", 479),
+    ("Nether Magic", 487), ("Rune Magic", 495), ("Magic Weapons", 503), ("Magic Scribe", 511),
+    ("Magic Channel", 519), ("Alchemy", 527), ("Ninjutsu", 239), ("Iron Will", 407),
+    ("Backstab", 463), ("Inflict Wounds", 535), ("Crushing Blow", 543), ("Critical Strike", 551),
+    ("Hawkeye", 559), ("Spellfire", 567), ("Drain Life", 575),
 ];
 
 fn u16_at(d: &[u8], at: usize) -> u16 {
@@ -84,8 +80,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (i, name) in PROTECTIONS.iter().enumerate() {
         b.ranged(&["Protection", name], at + 137 + shift + 4 * i, Kind::U16, 0, 255);
     }
-    for (group, name, off) in SKILLS {
-        b.ranged(&["Skills", group, name], at + off + shift, Kind::U16, 0, 100);
+    for (name, off) in SKILLS {
+        b.ranged(&["Skills", name], at + off + shift, Kind::U16, 0, 100);
     }
     Ok(b.finish("Dungeon Lords save", Checksum::None).with_note(crate::i18n::tx("Close the game first.")))
 }
@@ -117,12 +113,12 @@ mod tests {
             let mut doc = parse(&d).unwrap();
             assert_eq!(doc.to_bytes().unwrap(), d);
             assert_eq!(doc.view.pointer("/Hero/Gold").unwrap(), 50);
-            assert_eq!(doc.view.pointer("/Skills/Thief/Pick Locks").unwrap(), 3);
+            assert_eq!(doc.view.pointer("/Skills/Pick Locks").unwrap(), 3);
             doc.set("/Attributes/Strength", 200.into()).unwrap();
             let out = doc.to_bytes().unwrap();
             assert_eq!((out[at + 59], out[at + 61], out[at - 20_000 + 59]), (200, 200, 15));
         }
         assert!(!looks(&made(7).0));
-        assert!(!looks(&made(150).0[..70_000]));
+        assert!(!looks(&made(150).0[..50_000]));
     }
 }

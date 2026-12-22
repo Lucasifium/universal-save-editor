@@ -3,7 +3,7 @@ tab = "Party"
 accent = [70, 130, 210]
 kind = "Shining Resonance Refrain save"
 markers = ["/Party/Money", "/Materials"]
-subtitle = '''PLAYDATA0.DAT to PLAYDATA9.DAT (one file per slot) from Steam\userdata\<account>\809890\remote. Money, each character's experience, HP, MP and affection, and up to 99 of every item and material. Turn Steam Cloud off for the game first.'''
+subtitle = '''PLAYDATA<N>.DAT (one file per slot) from Steam\userdata\<account>\809890\remote. Money, each character's experience, HP, MP and affection, every item and material, and a Max crafting materials button. Turn Steam Cloud off for the game first.'''
 tiles = [
     ["Money", "/Party/Money"],
 ]
