@@ -576,6 +576,8 @@ pub fn mass_effect(ui: &mut Ui, cx: &mut GameCtx) {
         cx.tile(ui, "Experience", "/Shepard/Experience", accent);
         cx.tile(ui, "Talent points", "/Shepard/Talent points", accent);
         cx.tile(ui, "Difficulty", "/Save/Difficulty", accent);
+        cx.tile(ui, "Origin", "/Shepard/Origin", accent);
+        cx.tile(ui, "Reputation", "/Shepard/Reputation", accent);
         cx.tile(ui, "Paragon", "/Shepard/Paragon", accent);
         cx.tile(ui, "Renegade", "/Shepard/Renegade", accent);
         cx.tile(ui, "Reputation points", "/Shepard/Reputation points", accent);
@@ -591,6 +593,7 @@ pub fn mass_effect(ui: &mut Ui, cx: &mut GameCtx) {
         }
     });
     power_list(ui, cx, "/Powers", "me_pow", accent);
+    power_upgrades(ui, cx, "", "me_upg");
     let weapons: Vec<String> = match cx.get("/Weapons") {
         Some(Value::Object(m)) => m.keys().cloned().collect(),
         _ => vec![],
@@ -638,6 +641,7 @@ pub fn mass_effect(ui: &mut Ui, cx: &mut GameCtx) {
                 }
             });
             power_list(ui, cx, &format!("{base}/Powers"), &format!("me_sq{t}"), accent);
+            power_upgrades(ui, cx, &base, &format!("me_squ{t}"));
             power_list(ui, cx, &format!("{base}/Talents"), &format!("me_sqt{t}"), accent);
         });
     }
@@ -686,6 +690,48 @@ pub(super) fn story(ui: &mut Ui, cx: &mut GameCtx, accent: Color32) {
         }
         ui.weak(tr("Click a flag to turn it on or off. These are the game's own story records: changing one doesn't replay the scene behind it, and flags that contradict each other (alive and dead, two romances) can confuse later scenes, so change few at a time and keep the backup."));
     }));
+}
+
+/// Mass Effect 3: which of the two upgrades a power has at ranks 4, 5 and 6, for the powers
+/// that have reached rank 4.
+fn power_upgrades(ui: &mut Ui, cx: &mut GameCtx, base: &str, id: &str) {
+    let all = format!("{base}/Power upgrades");
+    let powers: Vec<(String, f64)> = keys_of(cx, &all)
+        .into_iter()
+        .filter_map(|k| {
+            let rank = cx.get(&join(&format!("{base}/Powers"), &k))?.as_f64()?;
+            (rank >= 4.0).then_some((k, rank))
+        })
+        .collect();
+    if powers.is_empty() {
+        return;
+    }
+    ui.push_id(id, |ui| {
+        panel(ui, "Power upgrades", |ui| {
+            egui::ScrollArea::horizontal().id_salt("table").show(ui, |ui| {
+                egui::Grid::new("upgrades").striped(true).spacing([16.0, 4.0]).show(ui, |ui| {
+                    ui.strong(tr("Power"));
+                    for n in 4..=6 {
+                        ui.strong(trf("Rank {0}", &[&n]));
+                    }
+                    ui.end_row();
+                    for (k, rank) in &powers {
+                        ui.label(words(k));
+                        for n in 4..=6 {
+                            let p = format!("{}/Rank {n}", join(&all, k));
+                            if *rank >= f64::from(n) && cx.get(&p).is_some() {
+                                cx.compact(ui, &p, 150.0);
+                            } else {
+                                ui.weak("\u{2013}");
+                            }
+                        }
+                        ui.end_row();
+                    }
+                });
+            });
+            ui.weak(tr("A power gains one of two upgrades at ranks 4, 5 and 6. Pick one for every rank it has reached. The save only numbers them, so look at the power in the game to see which is which."));
+        });
+    });
 }
 
 fn power_list(ui: &mut Ui, cx: &mut GameCtx, base: &str, id: &str, accent: Color32) {

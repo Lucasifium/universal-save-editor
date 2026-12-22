@@ -28531,9 +28531,6 @@ Game screen: each household's funds and every Sim's lifetime reward points, life
 Game screen: each of the four playable characters' money, experience and skill orbs, and the eco points. The save has no checksum. Checked on a public save
 = Oyun ekranı: dört oynanabilir karakterin her birinin parası, deneyimi ve yetenek küreleri ile eko puanları. Kaydın sağlama toplamı yoktur. Herkese açık bir kayıtta denetlendi
 
-Game screen: each party member's experience, vitality, gold and item stack sizes, on the same screen as Original Sin 2; the save package is unpacked and packed again. Checked on a public save
-= Oyun ekranı: her parti üyesinin deneyimi, canlılığı, altını ve eşya yığın boyutları, Original Sin 2 ile aynı ekranda; kayıt paketi açılır ve yeniden paketlenir. Herkese açık bir kayıtta denetlendi
-
 Game screen: each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to each item's maximum). The encrypted save is opened and its CRC kept right. Checked on a public save
 = Oyun ekranı: her parti üyesinin seviyesi, HP'si, MP'si, istatistikleri ve deneyimi ile her çantadaki eşya sayıları (her eşyanın azami değerine kadar). Şifreli kayıt açılır ve CRC'si doğru tutulur. Herkese açık bir kayıtta denetlendi
 
@@ -42836,3 +42833,61 @@ Skill points bought back
 
 The game allows two masteries, the second from level 8. Each skill point bought back makes the next one cost more, so 0 brings the price back to the start.
 = Oyun iki ustalığa izin verir, ikincisi 8. seviyeden itibaren açılır. Geri alınan her yetenek puanı sonrakini pahalılaştırır, 0 yapmak fiyatı başa döndürür.
+
+# Torchlight
+Torchlight character
+= Torchlight karakteri
+
+Very Hard
+= Çok Zor
+
+Level, experience, gold, unspent points, the four stats, health, mana, and the potions and scrolls carried. This file has no checksum; values are changed in place.
+= Seviye, deneyim, altın, harcanmamış puanlar, dört nitelik, can, mana ve taşınan iksirler ile parşömenler. Bu dosyanın sağlama toplamı yoktur; değerler yerinde değiştirilir.
+
+How many potions and scrolls are in each stack, up to 20, by the name the save keeps for them.
+= Her yığında kaç iksir ve parşömen olduğu, en fazla 20, kayıttaki adıyla.
+
+Game screen: level, experience, gold, difficulty, unspent points, the four stats, health, mana, and the potions and scrolls carried.
+= Oyun ekranı: seviye, deneyim, altın, zorluk, harcanmamış puanlar, dört nitelik, can, mana ve taşınan iksirler ile parşömenler.
+
+Torchlight
+= Torchlight
+
+# Mass Effect 3
+Power upgrades
+= Güç yükseltmeleri
+
+Rank {0}
+= Kademe {0}
+
+Not picked
+= Seçilmedi
+
+First upgrade
+= Birinci yükseltme
+
+Second upgrade
+= İkinci yükseltme
+
+A power gains one of two upgrades at ranks 4, 5 and 6. Pick one for every rank it has reached. The save only numbers them, so look at the power in the game to see which is which.
+= Bir güç 4, 5 ve 6. kademelerde iki yükseltmeden birini alır. Ulaştığı her kademe için birini seç. Kayıt bunları yalnızca numaralandırır; hangisinin hangisi olduğunu görmek için oyunda güce bak.
+
+# Mass Effect 3
+Spacer
+= Uzaylı
+
+Colonist
+= Kolonici
+
+Earthborn
+= Dünyalı
+
+War Hero
+= Savaş kahramanı
+
+Ruthless
+= Acımasız
+
+# Divinity: Original Sin
+Game screen: each party member's attributes, unspent points, experience, vitality, gold and item stack sizes; the save package is unpacked and packed again
+= Oyun ekranı: her parti üyesinin nitelikleri, harcanmamış puanları, deneyimi, canlılığı, altını ve eşya yığın boyutları; kayıt paketi açılır ve yeniden paketlenir

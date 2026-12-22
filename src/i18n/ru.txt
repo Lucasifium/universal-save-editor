@@ -28531,9 +28531,6 @@ Game screen: each household's funds and every Sim's lifetime reward points, life
 Game screen: each of the four playable characters' money, experience and skill orbs, and the eco points. The save has no checksum. Checked on a public save
 = Экран игры: деньги, опыт и сферы навыков каждого из четырёх играбельных персонажей, а также очки эко. У сохранения нет контрольной суммы. Проверено на публичном сохранении
 
-Game screen: each party member's experience, vitality, gold and item stack sizes, on the same screen as Original Sin 2; the save package is unpacked and packed again. Checked on a public save
-= Экран игры: опыт, жизненная сила, золото и размеры стопок предметов каждого члена отряда на том же экране, что и в Original Sin 2; пакет сохранения распаковывается и снова упаковывается. Проверено на публичном сохранении
-
 Game screen: each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to each item's maximum). The encrypted save is opened and its CRC kept right. Checked on a public save
 = Экран игры: уровень, HP, MP, характеристики и опыт каждого члена отряда, а также количество предметов в каждой сумке (до максимума для каждого предмета). Зашифрованное сохранение открывается, а CRC остаётся верным. Проверено на публичном сохранении
 
@@ -42836,3 +42833,61 @@ Skill points bought back
 
 The game allows two masteries, the second from level 8. Each skill point bought back makes the next one cost more, so 0 brings the price back to the start.
 = В игре можно выбрать два мастерства, второе — с 8-го уровня. Каждое выкупленное очко умений делает следующее дороже, поэтому 0 возвращает начальную цену.
+
+# Torchlight
+Torchlight character
+= Персонаж Torchlight
+
+Very Hard
+= Очень сложно
+
+Level, experience, gold, unspent points, the four stats, health, mana, and the potions and scrolls carried. This file has no checksum; values are changed in place.
+= Уровень, опыт, золото, нераспределённые очки, четыре характеристики, здоровье, мана, а также зелья и свитки при себе. В этом файле нет контрольной суммы, значения меняются на месте.
+
+How many potions and scrolls are in each stack, up to 20, by the name the save keeps for them.
+= Сколько зелий и свитков в каждой стопке, не больше 20; названия взяты из сохранения.
+
+Game screen: level, experience, gold, difficulty, unspent points, the four stats, health, mana, and the potions and scrolls carried.
+= Экран игры: уровень, опыт, золото, сложность, нераспределённые очки, четыре характеристики, здоровье, мана, а также зелья и свитки при себе.
+
+Torchlight
+= Torchlight
+
+# Mass Effect 3
+Power upgrades
+= Улучшения способностей
+
+Rank {0}
+= Ранг {0}
+
+Not picked
+= Не выбрано
+
+First upgrade
+= Первое улучшение
+
+Second upgrade
+= Второе улучшение
+
+A power gains one of two upgrades at ranks 4, 5 and 6. Pick one for every rank it has reached. The save only numbers them, so look at the power in the game to see which is which.
+= На рангах 4, 5 и 6 способность получает одно из двух улучшений. Выберите по одному для каждого достигнутого ранга. В сохранении они только пронумерованы, поэтому посмотрите способность в игре, чтобы понять, где какое.
+
+# Mass Effect 3
+Spacer
+= Космос
+
+Colonist
+= Колонист
+
+Earthborn
+= Землянин
+
+War Hero
+= Герой войны
+
+Ruthless
+= Безжалостный
+
+# Divinity: Original Sin
+Game screen: each party member's attributes, unspent points, experience, vitality, gold and item stack sizes; the save package is unpacked and packed again
+= Экран игры: характеристики, нераспределённые очки, опыт, жизненная сила, золото и размеры стопок предметов каждого члена отряда; пакет сохранения распаковывается и снова упаковывается

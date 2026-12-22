@@ -74,6 +74,10 @@
 - Blasphemous: add or take out prayers and relics.
 - Final Fantasy I, III and IV Pixel Remaster: characters can learn and forget spells.
 - Titan Quest: change the kill and death counters, how many masteries a character may pick, and what buying skill points back costs. The masteries show by name.
+- Torchlight: new screen for level, experience, gold, difficulty, unspent points, the four stats, health, mana, and the potions and scrolls you carry.
+- Mass Effect 3: pick the upgrades of every power at ranks 4, 5 and 6, for Shepard and the squad.
+- Divinity: Original Sin Enhanced Edition: edit the six attributes and the unspent attribute, ability and talent points.
+- Mass Effect 2 and 3: change Shepard's origin and reputation.
 - Grim Dawn: factions, classes and masteries show by name.
 - Deltarune: items, gear, storage and spells are listed by name, including in Chapter 2 and later.
 - Minecraft Java and Bedrock: fill empty slots, swap or remove items, and add or remove enchantments in the inventory, armour slots and ender chest. The player's position, the game rules and a Repair all items button are new too.

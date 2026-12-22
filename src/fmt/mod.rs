@@ -106,6 +106,7 @@ pub mod prey;
 pub mod rf4s;
 pub mod sky1st;
 pub mod titanquest;
+pub mod torchlight1;
 pub mod torchlight2;
 pub mod dragonage;
 pub mod gff4;
@@ -1712,6 +1713,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if titanquest::looks(d) {
         if let Ok(t) = titanquest::parse(d) {
+            return Some(t);
+        }
+    }
+    if torchlight1::looks(d) {
+        if let Ok(t) = torchlight1::parse(d) {
             return Some(t);
         }
     }

@@ -28529,9 +28529,6 @@ Game screen: each household's funds and every Sim's lifetime reward points, life
 Game screen: each of the four playable characters' money, experience and skill orbs, and the eco points. The save has no checksum. Checked on a public save
 = 遊戲畫面：四位可玩角色各自的金錢、經驗和技能寶珠，以及生態點數。該存檔沒有總和檢查碼。已在公開存檔上檢查
 
-Game screen: each party member's experience, vitality, gold and item stack sizes, on the same screen as Original Sin 2; the save package is unpacked and packed again. Checked on a public save
-= 遊戲畫面：每位隊伍成員的經驗、體力、金幣和物品堆疊數量，與 Original Sin 2 使用同一介面；存檔包會被解包並重新打包。已在公開存檔上檢查
-
 Game screen: each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to each item's maximum). The encrypted save is opened and its CRC kept right. Checked on a public save
 = 遊戲畫面：每位隊伍成員的等級、HP、MP、屬性和經驗，以及每個背包中的物品數量（不超過各物品的上限）。加密的存檔會被開啟，並保持其 CRC 正確。已在公開存檔上檢查
 
@@ -42831,3 +42828,61 @@ Skill points bought back
 
 The game allows two masteries, the second from level 8. Each skill point bought back makes the next one cost more, so 0 brings the price back to the start.
 = 遊戲允許選擇兩個專精，第二個從 8 級開始。每贖回一個技能點，下一個就更貴，設為 0 可恢復最初的價格。
+
+# Torchlight
+Torchlight character
+= 火炬之光角色
+
+Very Hard
+= 非常困難
+
+Level, experience, gold, unspent points, the four stats, health, mana, and the potions and scrolls carried. This file has no checksum; values are changed in place.
+= 等級、經驗、金幣、未使用的點數、四項屬性、生命、法力，以及攜帶的藥水和卷軸。此檔案沒有校驗和，數值會原位修改。
+
+How many potions and scrolls are in each stack, up to 20, by the name the save keeps for them.
+= 每組藥水和卷軸的數量，最多 20，名稱取自存檔。
+
+Game screen: level, experience, gold, difficulty, unspent points, the four stats, health, mana, and the potions and scrolls carried.
+= 遊戲介面：等級、經驗、金幣、難度、未使用的點數、四項屬性、生命、法力，以及攜帶的藥水和卷軸。
+
+Torchlight
+= Torchlight
+
+# Mass Effect 3
+Power upgrades
+= 能力升級
+
+Rank {0}
+= 等級 {0}
+
+Not picked
+= 未選擇
+
+First upgrade
+= 第一項升級
+
+Second upgrade
+= 第二項升級
+
+A power gains one of two upgrades at ranks 4, 5 and 6. Pick one for every rank it has reached. The save only numbers them, so look at the power in the game to see which is which.
+= 能力在等級 4、5、6 時會從兩項升級中獲得一項。請為已達到的每個等級選擇一項。存檔只記錄編號，請在遊戲中查看該能力以確認各項內容。
+
+# Mass Effect 3
+Spacer
+= 太空之子
+
+Colonist
+= 殖民者
+
+Earthborn
+= 地球出生
+
+War Hero
+= 戰爭英雄
+
+Ruthless
+= 冷酷無情
+
+# Divinity: Original Sin
+Game screen: each party member's attributes, unspent points, experience, vitality, gold and item stack sizes; the save package is unpacked and packed again
+= 遊戲畫面：每位隊伍成員的屬性、未使用點數、經驗、體力、金幣和物品堆疊數量；存檔包會被解包並重新打包

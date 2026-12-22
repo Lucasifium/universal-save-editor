@@ -92,7 +92,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let toks = tokens(d)?;
     let mut b = Builder::new(d);
     let text = |t: &Tok| -> String {
-        let s = &d[t.at + 4..t.at + t.len];
+        let s = d.get(t.at + 4..t.at + t.len).unwrap_or_default();
         match t.ty {
             Ty::Text => s.iter().map(|&c| c as char).collect(),
             Ty::Wide => String::from_utf16_lossy(&s.chunks(2).map(|c| u16::from_le_bytes([c[0], c[1]])).collect::<Vec<_>>()),
@@ -237,6 +237,16 @@ pub(crate) mod tests {
         d.extend([0x99; 16]);
         word(&mut d, "temp", 1);
         d
+    }
+
+    #[test]
+    fn a_name_cut_short_is_not_read() {
+        let d = sample();
+        let key = b"myPlayerName";
+        let end = d.windows(key.len()).position(|w| w == key).unwrap() + key.len();
+        for n in 0..8 {
+            let _ = parse(&d[..end + n]);
+        }
     }
 
     #[test]

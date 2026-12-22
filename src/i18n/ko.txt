@@ -28531,9 +28531,6 @@ Game screen: each household's funds and every Sim's lifetime reward points, life
 Game screen: each of the four playable characters' money, experience and skill orbs, and the eco points. The save has no checksum. Checked on a public save
 = 게임 화면: 플레이 가능한 네 캐릭터 각각의 돈, 경험치, 스킬 오브, 그리고 에코 포인트. 세이브에 체크섬이 없습니다. 공개 세이브로 확인했습니다
 
-Game screen: each party member's experience, vitality, gold and item stack sizes, on the same screen as Original Sin 2; the save package is unpacked and packed again. Checked on a public save
-= 게임 화면: Original Sin 2와 같은 화면에서 각 파티원의 경험치, 활력, 골드, 아이템 스택 크기. 세이브 패키지는 압축 해제 후 다시 압축합니다. 공개 세이브로 확인했습니다
-
 Game screen: each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to each item's maximum). The encrypted save is opened and its CRC kept right. Checked on a public save
 = 게임 화면: 각 파티원의 레벨, HP, MP, 능력치, 경험치와 모든 가방 속 아이템 개수(각 아이템의 최대치까지). 암호화된 세이브를 열고 CRC는 올바르게 유지합니다. 공개 세이브로 확인했습니다
 
@@ -43001,3 +42998,61 @@ Skill points bought back
 
 The game allows two masteries, the second from level 8. Each skill point bought back makes the next one cost more, so 0 brings the price back to the start.
 = 마스터리는 두 개까지 고를 수 있으며 두 번째는 레벨 8부터입니다. 기술 점수를 되살 때마다 다음 비용이 오르므로 0으로 하면 처음 가격으로 돌아갑니다.
+
+# Torchlight
+Torchlight character
+= Torchlight 캐릭터
+
+Very Hard
+= 매우 어려움
+
+Level, experience, gold, unspent points, the four stats, health, mana, and the potions and scrolls carried. This file has no checksum; values are changed in place.
+= 레벨, 경험치, 골드, 남은 포인트, 네 가지 능력치, 체력, 마나, 소지한 물약과 두루마리입니다. 이 파일에는 체크섬이 없으며 값은 그 자리에서 바뀝니다.
+
+How many potions and scrolls are in each stack, up to 20, by the name the save keeps for them.
+= 각 묶음에 든 물약과 두루마리의 수(최대 20)이며, 이름은 세이브에 적힌 그대로입니다.
+
+Game screen: level, experience, gold, difficulty, unspent points, the four stats, health, mana, and the potions and scrolls carried.
+= 게임 화면: 레벨, 경험치, 골드, 난이도, 남은 포인트, 네 가지 능력치, 체력, 마나, 소지한 물약과 두루마리.
+
+Torchlight
+= Torchlight
+
+# Mass Effect 3
+Power upgrades
+= 파워 업그레이드
+
+Rank {0}
+= 랭크 {0}
+
+Not picked
+= 선택 안 함
+
+First upgrade
+= 첫 번째 업그레이드
+
+Second upgrade
+= 두 번째 업그레이드
+
+A power gains one of two upgrades at ranks 4, 5 and 6. Pick one for every rank it has reached. The save only numbers them, so look at the power in the game to see which is which.
+= 파워는 랭크 4, 5, 6에서 두 업그레이드 중 하나를 얻습니다. 도달한 랭크마다 하나를 고르세요. 세이브에는 번호만 있으므로 어느 것이 무엇인지는 게임의 파워 화면에서 확인하세요.
+
+# Mass Effect 3
+Spacer
+= 우주 출신
+
+Colonist
+= 개척지 출신
+
+Earthborn
+= 지구 출신
+
+War Hero
+= 전쟁 영웅
+
+Ruthless
+= 무자비
+
+# Divinity: Original Sin
+Game screen: each party member's attributes, unspent points, experience, vitality, gold and item stack sizes; the save package is unpacked and packed again
+= 게임 화면: 각 파티원의 능력치, 미사용 포인트, 경험치, 활력, 골드, 아이템 스택 크기. 세이브 패키지는 압축 해제 후 다시 압축합니다

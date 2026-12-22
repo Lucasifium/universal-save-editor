@@ -28531,9 +28531,6 @@ Game screen: each household's funds and every Sim's lifetime reward points, life
 Game screen: each of the four playable characters' money, experience and skill orbs, and the eco points. The save has no checksum. Checked on a public save
 = Ekran gry: pieniądze, doświadczenie i kule umiejętności każdej z czterech grywalnych postaci oraz punkty eko. Zapis nie ma sumy kontrolnej. Sprawdzono na publicznym zapisie
 
-Game screen: each party member's experience, vitality, gold and item stack sizes, on the same screen as Original Sin 2; the save package is unpacked and packed again. Checked on a public save
-= Ekran gry: doświadczenie, witalność, złoto i rozmiary stosów przedmiotów każdego członka drużyny, na tym samym ekranie co Original Sin 2; pakiet zapisu jest rozpakowywany i pakowany ponownie. Sprawdzono na publicznym zapisie
-
 Game screen: each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to each item's maximum). The encrypted save is opened and its CRC kept right. Checked on a public save
 = Ekran gry: poziom, HP, MP, statystyki i doświadczenie każdego członka drużyny oraz liczby przedmiotów w każdej torbie (do maksimum każdego przedmiotu). Zaszyfrowany zapis jest otwierany, a jego CRC pozostaje poprawne. Sprawdzono na publicznym zapisie
 
@@ -42839,3 +42836,61 @@ Skill points bought back
 
 The game allows two masteries, the second from level 8. Each skill point bought back makes the next one cost more, so 0 brings the price back to the start.
 = Gra pozwala na dwie specjalizacje, drugą od 8. poziomu. Każdy odkupiony punkt umiejętności podnosi cenę następnego, więc 0 przywraca cenę początkową.
+
+# Torchlight
+Torchlight character
+= Postać z Torchlight
+
+Very Hard
+= Bardzo trudny
+
+Level, experience, gold, unspent points, the four stats, health, mana, and the potions and scrolls carried. This file has no checksum; values are changed in place.
+= Poziom, doświadczenie, złoto, niewydane punkty, cztery atrybuty, zdrowie, mana oraz noszone mikstury i zwoje. Ten plik nie ma sumy kontrolnej; wartości są zmieniane w miejscu.
+
+How many potions and scrolls are in each stack, up to 20, by the name the save keeps for them.
+= Ile mikstur i zwojów jest w każdym stosie, najwyżej 20, pod nazwą zapisaną w pliku.
+
+Game screen: level, experience, gold, difficulty, unspent points, the four stats, health, mana, and the potions and scrolls carried.
+= Ekran gry: poziom, doświadczenie, złoto, poziom trudności, niewydane punkty, cztery atrybuty, zdrowie, mana oraz noszone mikstury i zwoje.
+
+Torchlight
+= Torchlight
+
+# Mass Effect 3
+Power upgrades
+= Ulepszenia mocy
+
+Rank {0}
+= Ranga {0}
+
+Not picked
+= Nie wybrano
+
+First upgrade
+= Pierwsze ulepszenie
+
+Second upgrade
+= Drugie ulepszenie
+
+A power gains one of two upgrades at ranks 4, 5 and 6. Pick one for every rank it has reached. The save only numbers them, so look at the power in the game to see which is which.
+= Na rangach 4, 5 i 6 moc zyskuje jedno z dwóch ulepszeń. Wybierz po jednym dla każdej osiągniętej rangi. Zapis tylko je numeruje, więc sprawdź moc w grze, aby zobaczyć, które jest które.
+
+# Mass Effect 3
+Spacer
+= Kosmos
+
+Colonist
+= Kolonista
+
+Earthborn
+= Ziemianin
+
+War Hero
+= Bohater wojenny
+
+Ruthless
+= Bezwzględny
+
+# Divinity: Original Sin
+Game screen: each party member's attributes, unspent points, experience, vitality, gold and item stack sizes; the save package is unpacked and packed again
+= Ekran gry: atrybuty, niewydane punkty, doświadczenie, witalność, złoto i rozmiary stosów przedmiotów każdego członka drużyny; pakiet zapisu jest rozpakowywany i pakowany ponownie

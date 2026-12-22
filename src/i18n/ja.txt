@@ -28527,9 +28527,6 @@ Game screen: each household's funds and every Sim's lifetime reward points, life
 Game screen: each of the four playable characters' money, experience and skill orbs, and the eco points. The save has no checksum. Checked on a public save
 = ゲーム画面: 4 人の操作キャラクターそれぞれの所持金、経験値、スキルオーブ、エコポイント。このセーブにはチェックサムがありません。公開セーブで確認済みですが
 
-Game screen: each party member's experience, vitality, gold and item stack sizes, on the same screen as Original Sin 2; the save package is unpacked and packed again. Checked on a public save
-= ゲーム画面: 各パーティメンバーの経験値、バイタリティ、ゴールド、アイテムのスタック数。Original Sin 2 と同じ画面です。セーブパッケージは展開し、再び圧縮します。公開セーブで確認済みですが
-
 Game screen: each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to each item's maximum). The encrypted save is opened and its CRC kept right. Checked on a public save
 = ゲーム画面: 各パーティメンバーのレベル、HP、MP、ステータス、経験値と、すべてのバッグのアイテム数 (各アイテムの上限まで)。暗号化されたセーブを開き、CRC を正しく保ちます。公開セーブで確認済みですが
 
@@ -42981,3 +42978,61 @@ Skill points bought back
 
 The game allows two masteries, the second from level 8. Each skill point bought back makes the next one cost more, so 0 brings the price back to the start.
 = マスタリーは2つまで選べ、2つ目はレベル8からです。スキルポイントを買い戻すたびに次の費用が上がるので、0にすると最初の価格に戻ります。
+
+# Torchlight
+Torchlight character
+= Torchlightのキャラクター
+
+Very Hard
+= ベリーハード
+
+Level, experience, gold, unspent points, the four stats, health, mana, and the potions and scrolls carried. This file has no checksum; values are changed in place.
+= レベル、経験値、ゴールド、未使用ポイント、4つの能力値、ヘルス、マナ、所持しているポーションと巻物。このファイルにチェックサムはなく、値はその場で書き換えられます。
+
+How many potions and scrolls are in each stack, up to 20, by the name the save keeps for them.
+= 各スタックのポーションと巻物の数です(最大20)。名前はセーブに書かれているものです。
+
+Game screen: level, experience, gold, difficulty, unspent points, the four stats, health, mana, and the potions and scrolls carried.
+= ゲーム画面: レベル、経験値、ゴールド、難易度、未使用ポイント、4つの能力値、ヘルス、マナ、所持しているポーションと巻物。
+
+Torchlight
+= Torchlight
+
+# Mass Effect 3
+Power upgrades
+= パワーのアップグレード
+
+Rank {0}
+= ランク{0}
+
+Not picked
+= 未選択
+
+First upgrade
+= 1つ目のアップグレード
+
+Second upgrade
+= 2つ目のアップグレード
+
+A power gains one of two upgrades at ranks 4, 5 and 6. Pick one for every rank it has reached. The save only numbers them, so look at the power in the game to see which is which.
+= パワーはランク4、5、6で2つのアップグレードのうち1つを得ます。到達した各ランクで1つ選んでください。セーブには番号しか入っていないため、どちらがどれかはゲーム内のパワー画面で確認してください。
+
+# Mass Effect 3
+Spacer
+= 宇宙生まれ
+
+Colonist
+= コロニー出身
+
+Earthborn
+= 地球出身
+
+War Hero
+= 戦争の英雄
+
+Ruthless
+= 冷酷
+
+# Divinity: Original Sin
+Game screen: each party member's attributes, unspent points, experience, vitality, gold and item stack sizes; the save package is unpacked and packed again
+= ゲーム画面: 各パーティメンバーの能力値、未使用ポイント、経験値、バイタリティ、ゴールド、アイテムのスタック数。セーブパッケージは展開し、再び圧縮します

@@ -534,6 +534,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Tokyo Xtreme Racer (2025)", "simulation"),
     ("Tomb Raider (2013)", "action"),
     ("Tooth and Tail", "strategy"),
+    ("Torchlight", "rpg"),
     ("Torchlight II", "rpg"),
     ("Torchlight III", "rpg"),
     ("Total War Saga: Troy", "strategy"),
