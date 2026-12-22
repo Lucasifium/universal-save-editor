@@ -467,7 +467,10 @@ fn go(cmd: &str, args: &[String]) -> Result<(), String> {
             }
             let (path, opts, mut d) = open(f, &a)?;
             for e in edits {
-                let (ptr, text) = e.split_once('=').ok_or_else(|| format!("usage: {e}: write pointer=value"))?;
+                // A pointer may hold a `=` itself: the first one with a value before it counts.
+                let parts = || e.match_indices('=').map(|(i, _)| (&e[..i], &e[i + 1..]));
+                let known = parts().find(|(p, _)| root(&d.content).is_some_and(|r| r.pointer(p).is_some()));
+                let (ptr, text) = known.or_else(|| parts().next()).ok_or_else(|| format!("usage: {e}: write pointer=value"))?;
                 let old = root(&d.content).and_then(|r| r.pointer(ptr)).cloned().ok_or_else(|| format!("{ptr}: not in this save"))?;
                 // Bare words are taken as text, so `/name=Ann` works without quotes; but only
                 // for a value that is text. A typo (`/gold=1,000`, `/gold=99O`) must not turn a
@@ -830,6 +833,16 @@ mod tests {
         let v: Value = serde_json::from_slice(&std::fs::read(&save).unwrap()).unwrap();
         assert_eq!(v, json!({"gold": 1000, "name": "Bo Bo", "hard": true}));
         assert_eq!(run(&args(&["set", &p, "/gold=\"lots\"", "--no-backup"])), Some(0), "quoted text is taken as asked");
+    }
+
+    #[test]
+    fn a_value_whose_name_holds_an_equals_sign_can_be_set() {
+        let s = Scratch::new("equals");
+        let save = s.0.join("save.json");
+        std::fs::write(&save, br#"{"HP >= 70%": 1, "name": "Ann"}"#).unwrap();
+        let p = save.to_string_lossy().to_string();
+        assert_eq!(run(&args(&["set", &p, "/HP >= 70%=5", "/name=a=b", "--no-backup"])), Some(0));
+        assert_eq!(std::fs::read(&save).unwrap(), br#"{"HP >= 70%": 5, "name": "a=b"}"#);
     }
 
     #[test]
