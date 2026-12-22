@@ -244,6 +244,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Ys8SaveEditor (Ys VIII item ids, names and kinds, used for `src/fmt/ys8_items.rs`)](https://github.com/hsuanpai/Ys8SaveEditor) | hsuanpai | facts only (ids and names), credited |
 | [Yggdrasil modding resource (Dragon Quest XI S item ids and names, used for `src/fmt/dq11_items.rs`)](https://sites.google.com/view/dqxi-commands) | Yggdrasil contributors | facts only (ids and names), credited |
 | [Yakuza-Like-A-Dragon-Save-Editor (Yakuza: Like a Dragon item numbers and names, party order)](https://github.com/zXIJz999/Yakuza-Like-A-Dragon-Save-Editor) | zXIJz999 | facts only (ids and names), credited |
+| [XBDE Save Editor (Xenoblade Chronicles: Definitive Edition layout, limits, ids and names)](https://github.com/jinghaihan/xbde-save-editor) | Jing Haihan | MIT |
 | [XC2SaveNETThingy (Xenoblade Chronicles 2 save layout: gold, drivers, item box)](https://github.com/damysteryman/XC2SaveNETThingy) | damysteryman | facts only (offsets), credited |
 | [Xenoblade Data (Xenoblade Chronicles 2 item names, limits and idea levels)](https://xenobladedata.github.io/) | xenobladedata contributors | facts only (names and numbers), credited |
 | [Xenoblade Data (Xenoblade Chronicles 3 item, gem, class and character names, class points)](https://xenobladedata.github.io/) | xenobladedata contributors | facts only (names and numbers), credited |
@@ -354,6 +355,7 @@ Copyright notices of the projects above whose code or tables were used:
 - Elden Ring Nightreign save editor (relic, effect and effect pool tables): Copyright (c) 2024 Ahmed. Licensed under MIT.
 - er-save-manager 1.7.0 (Dark Souls and Dark Souls III carry limits, durabilities and event flags): Copyright (c) 2026 Hapfel. Licensed under MIT.
 - Dark Souls Remastered and Sekiro save editors (item tables): alfizari. Licensed under Apache-2.0.
+- XBDE Save Editor (Xenoblade Chronicles: Definitive Edition layout, limits, ids and names): Copyright (c) 2026 Jing Haihan. Licensed under MIT.
 - y0-cli-save (Yakuza 0 item ids, names, limits and places in the save, and the hostess list): Copyright (c) 2021 CJ Kucera. Licensed under BSD-3-Clause.
 - Nioh 2 save editor (item and effect names): alfizari. Licensed under Apache-2.0.
 - EldenRing-SaveForge (Elden Ring carry and storage limits, weapon and Ash of War data, bell bearing flags): oisis. Licensed under GPL-3.0.

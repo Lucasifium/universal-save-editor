@@ -43055,6 +43055,51 @@ Magic and abilities
 Learn all magic
 = 魔法をすべて習得
 
+Art manuals
+= アーツ教本
+
+Arts
+= アーツ
+
+Region affinity
+= 地域のキズナ
+
+Affinity coins
+= キズナコイン
+
+Reserve experience
+= ためた経験値
+
+Noponstones
+= ノポンストーン
+
+A Switch save of the main story from an emulator or a dump (bfsgame00.sav).
+= エミュレーターや吸い出しによるSwitch版本編のセーブ（bfsgame00.sav）。
+
+Sets every material you carry to 99, the most the game holds.
+= 持っている素材をすべて、ゲームの上限の99個にします。
+
+Learn all arts
+= すべてのアーツを習得
+
+Learns every art of the characters in your party and raises it to its top level. Monado arts you don't have yet stay with the story.
+= パーティーのキャラクターのアーツをすべて習得し、最大レベルにします。まだ持っていないモナドアーツは物語で手に入ります。
+
+Learns every skill in the branches your characters have opened.
+= キャラクターが開いている系統のスキルをすべて習得します。
+
+Arts at 0 aren't learned yet. The books a higher level needs count as read.
+= 0のアーツはまだ習得していません。高いレベルに必要な教本は読んだことになります。
+
+How many skills of each branch are learned, up to 5. The fourth and fifth branches show once their quest is done.
+= 各系統で習得したスキルの数です（最大5）。4番目と5番目の系統はクエストを終えると表示されます。
+
+Game screen: money, Noponstones, every character's level, AP, Affinity Coins, arts and skills, affinity, and materials, collectables, art manuals, weapons and armor by name, with Max crafting materials (99 each)
+= ゲーム画面: お金、ノポンストーン、各キャラクターのレベル・AP・キズナコイン・アーツ・スキル、親和性、素材・収集品・アーツ教本・武器・防具（名前つき）、製作素材を最大に（各99個）
+
+bfsgame00.sav (title id 0100FF500E34A000)
+= bfsgame00.sav (title id 0100FF500E34A000)
+
 Pictos
 = ピクトス
 

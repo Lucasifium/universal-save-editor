@@ -48,6 +48,43 @@ fn group(ui: &mut Ui, cx: &mut GameCtx, id: &str, base: &str, about: &str) {
     }
 }
 
+/// Xenoblade Chronicles: Definitive Edition: arts and skills with a tab for each character, and
+/// buttons for all of them.
+pub fn xenoblade1(ui: &mut Ui, cx: &mut GameCtx) {
+    // Every value under `group` (and its characters) that is below `most`, or its own limit.
+    let below = |cx: &GameCtx, group: &str, held: bool, most: i64| {
+        let mut out = vec![];
+        let mut walk = vec![(group.to_string(), cx.get(group))];
+        while let Some((path, v)) = walk.pop() {
+            match v {
+                Some(Value::Object(m)) => walk.extend(m.iter().map(|(k, v)| (format!("{path}/{}", pointer_escape(k)), Some(v)))),
+                Some(Value::Number(n)) => {
+                    let most = cx.tree.and_then(|t| t.range(&path)).and_then(|r| r.1.as_i64()).map_or(most, |hi| hi.min(most));
+                    if n.as_i64().is_some_and(|n| n < most && (n > 0 || !held)) {
+                        out.push((path, most));
+                    }
+                }
+                _ => {}
+            }
+        }
+        out
+    };
+    for (group, held, most, label, tip) in [
+        ("/Materials", true, crate::fmt::xc1::STACK, tr("Max crafting materials"), tr("Sets every material you carry to 99, the most the game holds.")),
+        ("/Arts", false, 12, tr("Learn all arts"), tr("Learns every art of the characters in your party and raises it to its top level. Monado arts you don't have yet stay with the story.")),
+        ("/Skills", false, 5, tr("Learn all skills"), tr("Learns every skill in the branches your characters have opened.")),
+    ] {
+        let rows = below(cx, group, held, most);
+        if !rows.is_empty() && super::quick_button(ui, label, tip) {
+            for (p, n) in rows {
+                cx.set(&p, n.into());
+            }
+        }
+    }
+    per_character(ui, cx, "/Arts", tr("Arts"), tr("Arts at 0 aren't learned yet. The books a higher level needs count as read."));
+    per_character(ui, cx, "/Skills", tr("Skills"), tr("How many skills of each branch are learned, up to 5. The fourth and fifth branches show once their quest is done."));
+}
+
 /// Kingdom Hearts Birth by Sleep: the commands, with a tab for each kind.
 pub fn birth_by_sleep(ui: &mut Ui, cx: &mut GameCtx) {
     let about = tr("Pick a level for a command you don't have to add it to the command list, ready for a deck. A command that carries an ability can't be raised here, because reaching its top level in the game is what teaches the ability. If you have several of one command, the best one is shown.");

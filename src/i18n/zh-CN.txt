@@ -43059,6 +43059,51 @@ Magic and abilities
 Learn all magic
 = 学会全部魔法
 
+Art manuals
+= 招式教本
+
+Arts
+= 招式
+
+Region affinity
+= 地区羁绊
+
+Affinity coins
+= 羁绊硬币
+
+Reserve experience
+= 储备经验值
+
+Noponstones
+= 诺彭石
+
+A Switch save of the main story from an emulator or a dump (bfsgame00.sav).
+= 来自模拟器或转储的Switch主线存档（bfsgame00.sav）。
+
+Sets every material you carry to 99, the most the game holds.
+= 将携带的每种材料设为游戏上限99。
+
+Learn all arts
+= 习得全部招式
+
+Learns every art of the characters in your party and raises it to its top level. Monado arts you don't have yet stay with the story.
+= 让队伍中的角色学会全部招式并升到最高级。尚未拥有的神剑招式随剧情获得。
+
+Learns every skill in the branches your characters have opened.
+= 学会角色已开启的分支中的全部技能。
+
+Arts at 0 aren't learned yet. The books a higher level needs count as read.
+= 等级为0的招式尚未习得。更高等级所需的教本视为已读。
+
+How many skills of each branch are learned, up to 5. The fourth and fifth branches show once their quest is done.
+= 每个分支已习得的技能数，最多5个。第四和第五分支在完成对应任务后显示。
+
+Game screen: money, Noponstones, every character's level, AP, Affinity Coins, arts and skills, affinity, and materials, collectables, art manuals, weapons and armor by name, with Max crafting materials (99 each)
+= 游戏界面：金钱、诺彭石、每名角色的等级、AP、羁绊硬币、招式和技能、亲和度，以及按名称列出的材料、收集品、招式教本、武器和防具，并可将制作材料加满（各99个）
+
+bfsgame00.sav (title id 0100FF500E34A000)
+= bfsgame00.sav（title id 0100FF500E34A000）
+
 Pictos
 = 符文
 

@@ -43070,6 +43070,51 @@ Magic and abilities
 Learn all magic
 = 모든 마법 습득
 
+Art manuals
+= 아츠 교본
+
+Arts
+= 아츠
+
+Region affinity
+= 지역 인연
+
+Affinity coins
+= 인연 코인
+
+Reserve experience
+= 비축 경험치
+
+Noponstones
+= 노폰 스톤
+
+A Switch save of the main story from an emulator or a dump (bfsgame00.sav).
+= 에뮬레이터나 덤프에서 가져온 Switch 본편 세이브(bfsgame00.sav)입니다.
+
+Sets every material you carry to 99, the most the game holds.
+= 가진 재료를 모두 게임 최대치인 99개로 맞춥니다.
+
+Learn all arts
+= 모든 아츠 습득
+
+Learns every art of the characters in your party and raises it to its top level. Monado arts you don't have yet stay with the story.
+= 파티에 있는 캐릭터의 아츠를 모두 습득하고 최고 레벨로 올립니다. 아직 없는 모나드 아츠는 이야기에서 얻습니다.
+
+Learns every skill in the branches your characters have opened.
+= 캐릭터가 연 계통의 스킬을 모두 습득합니다.
+
+Arts at 0 aren't learned yet. The books a higher level needs count as read.
+= 0인 아츠는 아직 습득하지 않은 것입니다. 높은 레벨에 필요한 교본은 읽은 것으로 처리됩니다.
+
+How many skills of each branch are learned, up to 5. The fourth and fifth branches show once their quest is done.
+= 계통마다 습득한 스킬 수이며 최대 5입니다. 네 번째와 다섯 번째 계통은 해당 퀘스트를 마치면 나타납니다.
+
+Game screen: money, Noponstones, every character's level, AP, Affinity Coins, arts and skills, affinity, and materials, collectables, art manuals, weapons and armor by name, with Max crafting materials (99 each)
+= 게임 화면: 돈, 노폰 스톤, 캐릭터별 레벨·AP·인연 코인·아츠·스킬, 친화도, 재료·수집품·아츠 교본·무기·방어구(이름 표시), 제작 재료 최대(각 99개)
+
+bfsgame00.sav (title id 0100FF500E34A000)
+= bfsgame00.sav (title id 0100FF500E34A000)
+
 Pictos
 = 픽토스
 

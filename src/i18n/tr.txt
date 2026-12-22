@@ -43065,6 +43065,51 @@ Magic and abilities
 Learn all magic
 = Tüm büyüleri öğren
 
+Art manuals
+= Sanat kitapları
+
+Arts
+= Sanatlar
+
+Region affinity
+= Bölge yakınlığı
+
+Affinity coins
+= Yakınlık paraları
+
+Reserve experience
+= Yedek deneyim
+
+Noponstones
+= Nopon taşları
+
+A Switch save of the main story from an emulator or a dump (bfsgame00.sav).
+= Emülatörden veya dökümden alınan ana hikâye Switch kaydı (bfsgame00.sav).
+
+Sets every material you carry to 99, the most the game holds.
+= Taşıdığın her malzemeyi oyunun üst sınırı olan 99'a ayarlar.
+
+Learn all arts
+= Tüm sanatları öğren
+
+Learns every art of the characters in your party and raises it to its top level. Monado arts you don't have yet stay with the story.
+= Grubundaki karakterlerin tüm sanatlarını öğretir ve en üst seviyeye çıkarır. Henüz sahip olmadığın Monado sanatları hikâyeyle gelir.
+
+Learns every skill in the branches your characters have opened.
+= Karakterlerinin açtığı dallardaki tüm yetenekleri öğretir.
+
+Arts at 0 aren't learned yet. The books a higher level needs count as read.
+= 0'daki sanatlar henüz öğrenilmedi. Yüksek seviyelerin gerektirdiği kitaplar okunmuş sayılır.
+
+How many skills of each branch are learned, up to 5. The fourth and fifth branches show once their quest is done.
+= Her dalda kaç yeteneğin öğrenildiği, en fazla 5. Dördüncü ve beşinci dal görevleri bitince görünür.
+
+Game screen: money, Noponstones, every character's level, AP, Affinity Coins, arts and skills, affinity, and materials, collectables, art manuals, weapons and armor by name, with Max crafting materials (99 each)
+= Oyun ekranı: para, Nopon taşları, her karakterin seviyesi, AP'si, yakınlık paraları, sanatları ve yetenekleri, yakınlık, ayrıca adlarıyla malzemeler, koleksiyon eşyaları, sanat kitapları, silahlar ve zırhlar, en fazla üretim malzemesiyle (her biri 99)
+
+bfsgame00.sav (title id 0100FF500E34A000)
+= bfsgame00.sav (title id 0100FF500E34A000)
+
 Pictos
 = Piktolar
 
