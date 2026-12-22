@@ -20,6 +20,29 @@ pub const CHOICES: &[Choice] = &[
     Choice { spec: "Kingdom Rush 5: Alliance TD", caption: "Difficulty", ptr: "/difficulty", levels: &[("Casual", 1), ("Normal", 2), ("Veteran", 3), ("Impossible", 4)] },
 ];
 
+/// A value picked by name from a long list, such as a class or a weapon.
+pub struct Pick {
+    /// The game screen (`Spec::name`) it belongs to.
+    pub spec: &'static str,
+    pub caption: &'static str,
+    pub ptr: &'static str,
+    /// What 0 means, when the value may be empty.
+    pub none: Option<&'static str>,
+    /// `(stored value, the game's own name)`.
+    pub names: &'static [(i64, &'static str)],
+}
+
+use crate::fmt::rogue2_names as rl2;
+
+pub const PICKS: &[Pick] = &[
+    Pick { spec: "Rogue Legacy 2", caption: "Class", ptr: "/CurrentCharacter/ClassType/value__", none: None, names: rl2::CLASSES },
+    Pick { spec: "Rogue Legacy 2", caption: "Weapon", ptr: "/CurrentCharacter/Weapon/value__", none: None, names: rl2::WEAPONS },
+    Pick { spec: "Rogue Legacy 2", caption: "Talent", ptr: "/CurrentCharacter/Talent/value__", none: None, names: rl2::TALENTS },
+    Pick { spec: "Rogue Legacy 2", caption: "Spell", ptr: "/CurrentCharacter/Spell/value__", none: None, names: rl2::SPELLS },
+    Pick { spec: "Rogue Legacy 2", caption: "First trait", ptr: "/CurrentCharacter/TraitOne/value__", none: Some("No trait"), names: rl2::TRAITS },
+    Pick { spec: "Rogue Legacy 2", caption: "Second trait", ptr: "/CurrentCharacter/TraitTwo/value__", none: Some("No trait"), names: rl2::TRAITS },
+];
+
 /// Values the game keeps twice: `(screen, edited value, copy)`. When the first is changed the copy
 /// is set to the same number, so the two never disagree.
 pub const MIRRORS: &[(&str, &str, &str)] = &[

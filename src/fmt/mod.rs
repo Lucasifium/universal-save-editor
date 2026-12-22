@@ -3,6 +3,12 @@
 pub mod adventure_creator;
 pub mod bedrock_db;
 pub mod balatro_cards;
+pub mod brotato_names;
+pub mod noita_names;
+pub mod deadcells_names;
+pub mod hxbit;
+pub mod rogue2_names;
+pub mod vampire_names;
 pub mod spire_ids;
 pub mod bethesda;
 pub mod borderlands;
@@ -821,6 +827,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if es2::looks(d) {
         if let Some(t) = es2::parse(d) {
+            return Some(t);
+        }
+    }
+    if deadcells::looks_chunks(d) {
+        if let Some(t) = deadcells::parse(d) {
             return Some(t);
         }
     }

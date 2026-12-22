@@ -747,6 +747,421 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Przeszukaj dyski ponownie
 
+# # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
+
+Unlock every blueprint found
+= Odblokuj wszystkie znalezione plany
+
+Pays off the blueprints already handed to the Collector, and adds no others.
+= Opłaca plany już oddane Kolekcjonerowi i nie dodaje żadnych innych.
+
+Unlock every blueprint
+= Odblokuj wszystkie plany
+
+Every weapon, skill, mutation, aspect, outfit, head and upgrade. Those from an expansion need that expansion installed.
+= Wszystkie bronie, umiejętności, mutacje, aspekty, stroje, głowy i ulepszenia. Te z dodatku wymagają jego zainstalowania.
+
+Handed in. Cells put in so far: {0}
+= Oddany. Wpłacone dotąd komórki: {0}
+
+A ticked blueprint is paid off, so the item turns up in runs. Outfits and heads can be worn at the Tailor.
+= Zaznaczony plan jest opłacony, więc przedmiot pojawia się w rozgrywce. Stroje i głowy zakłada się u Krawca.
+
+Finish the Legendary Forge
+= Ukończ Legendarną Kuźnię
+
+Puts in the cells for all three qualities: 500, 3,000 and 10,000.
+= Wpłaca komórki na wszystkie trzy jakości: 500, 3000 i 10 000.
+
+Legendary Forge
+= Legendarna Kuźnia
+
+Cells for quality {0}
+= Komórki na jakość {0}
+
+Each quality has to be full before the next one can be raised.
+= Każda jakość musi być pełna, zanim można podnieść następną.
+
+Unlock all of Boss Rush
+= Odblokuj cały Boss Rush
+
+Opens every Boss Rush stage and every part of its statue.
+= Otwiera wszystkie etapy Boss Rush i wszystkie części posągu.
+
+Boss Rush
+= Boss Rush
+
+Stages unlocked: {0} of {1}
+= Odblokowane etapy: {0} z {1}
+
+Statue parts unlocked: {0} of {1}
+= Odblokowane części posągu: {0} z {1}
+
+Stage {0}
+= Etap {0}
+
+Gold for the next run
+= Złoto na następną rozgrywkę
+
+Boss Stem Cells active
+= Aktywne komórki macierzyste bossów
+
+Runs won
+= Wygrane rozgrywki
+
+Next run
+= Następna rozgrywka
+
+Runs won in a row
+= Wygrane z rzędu
+
+Outfit
+= Strój
+
+Gold is what the Gold Reserves upgrade carried over from the last run. Boss Stem Cells set the difficulty, so activate only as many as you own.
+= Złoto to kwota zachowana z ostatniej rozgrywki dzięki ulepszeniu Gold Reserves. Komórki macierzyste bossów ustalają poziom trudności, więc aktywuj tylko tyle, ile masz.
+
+Runes and Boss Stem Cells
+= Runy i komórki macierzyste bossów
+
+Boss Stem Cells
+= Komórki macierzyste bossów
+
+Runes open new paths between biomes. Each Boss Stem Cell makes one more difficulty available.
+= Runy otwierają nowe przejścia między biomami. Każda komórka macierzysta bossa udostępnia kolejny poziom trudności.
+
+Get every rune
+= Zdobądź wszystkie runy
+
+All the runes and the Training Room key. Boss Stem Cells are left as they are.
+= Wszystkie runy i klucz do sali treningowej. Komórki macierzyste bossów pozostają bez zmian.
+
+Most gold in a run
+= Najwięcej złota w rozgrywce
+
+Most cells in a run
+= Najwięcej komórek w rozgrywce
+
+Cells earned
+= Zdobyte komórki
+
+Cells spent
+= Wydane komórki
+
+Cells lost
+= Utracone komórki
+
+Flasks used
+= Użyte flaszki
+
+Curses survived
+= Przetrwane klątwy
+
+Teleports used
+= Użyte teleporty
+
+Cursed chests opened
+= Otwarte przeklęte skrzynie
+
+Daily runs won
+= Wygrane wyzwania dnia
+
+Timed doors reached
+= Drzwi czasowe otwarte na czas
+
+No-hit doors reached
+= Drzwi bez obrażeń
+
+HP Regeneration
+= Regeneracja PŻ
+
+Life Steal
+= Kradzież życia
+
+Melee Damage
+= Obrażenia wręcz
+
+Ranged Damage
+= Obrażenia dystansowe
+
+Elemental Damage
+= Obrażenia od żywiołów
+
+Attack Speed
+= Szybkość ataku
+
+Crit Chance
+= Szansa na krytyk
+
+Engineering
+= Inżynieria
+
+Range
+= Zasięg
+
+Bagged materials
+= Materiały w worku
+
+These are the stats before the bonuses a weapon class or an item works out during a wave.
+= To statystyki przed premiami, które klasa broni lub przedmiot dolicza w trakcie fali.
+
+Danger levels
+= Poziomy zagrożenia
+
+Unlock Danger 5 for every character
+= Odblokuj Zagrożenie 5 dla wszystkich postaci
+
+Every character in the save can be played on any Danger level, on every map listed for them.
+= Każdą postacią z zapisu można grać na dowolnym poziomie zagrożenia, na wszystkich wymienionych przy niej mapach.
+
+The highest Danger level each character can be started on. The game goes up to Danger 5.
+= Najwyższy poziom zagrożenia, na którym można zacząć daną postacią. Gra kończy się na Zagrożeniu 5.
+
+Covers the base game and every expansion this save already has something from.
+= Obejmuje podstawową grę i każdy dodatek, z którego ten zapis już coś ma.
+
+A ticked character can be picked for a run.
+= Zaznaczoną postać można wybrać do rozgrywki.
+
+Unlock every character
+= Odblokuj wszystkie postacie
+
+A ticked item can turn up in the shop and in crates.
+= Zaznaczony przedmiot może pojawić się w sklepie i w skrzyniach.
+
+Unlock every item
+= Odblokuj wszystkie przedmioty
+
+A ticked weapon can turn up in the shop.
+= Zaznaczona broń może pojawić się w sklepie.
+
+Unlock every weapon
+= Odblokuj wszystkie bronie
+
+Enemies killed from afar
+= Wrogowie zabici z daleka
+
+Materials collected
+= Zebrane materiały
+
+Trees killed
+= Zniszczone drzewa
+
+Steps taken
+= Wykonane kroki
+
+Runs started
+= Rozpoczęte rozgrywki
+
+Dig sites dug up
+= Odkopane wykopaliska
+
+{0}: {1} golden eggs
+= {0}: złote jajka: {1}
+
+Each number is how many eggs went into that stat. The character's total and the save's total follow.
+= Każda liczba to jajka przeznaczone na daną statystykę. Suma postaci i suma w zapisie zmieniają się razem z nią.
+
+A ticked character can be played. Characters from an expansion need that expansion installed.
+= Zaznaczoną postacią można grać. Postacie z dodatku wymagają jego zainstalowania.
+
+Stages
+= Etapy
+
+Stages from an expansion need that expansion installed.
+= Etapy z dodatku wymagają jego zainstalowania.
+
+Unlock every stage
+= Odblokuj wszystkie etapy
+
+Hyper mode can be turned on for a ticked stage.
+= Na zaznaczonym etapie można włączyć tryb Hyper.
+
+Unlock every Hyper mode
+= Odblokuj wszystkie tryby Hyper
+
+Weapons and passive items
+= Bronie i przedmioty pasywne
+
+A ticked one can be offered when you level up. Evolutions need no unlocking, so they aren't listed.
+= Zaznaczone mogą pojawić się przy awansie na poziom. Ewolucji nie trzeba odblokowywać, więc ich tu nie ma.
+
+Arcanas also need the Randomazzo relic, and Darkanas the Darkasso.
+= Arkana wymagają też reliktu Randomazzo, a Darkany reliktu Darkasso.
+
+Unlock every Arcana
+= Odblokuj wszystkie arkana
+
+Relics open up parts of the game such as Arcanas, Limit Break and new stages, so tick only what you want to skip ahead to.
+= Relikty otwierają części gry, takie jak arkana, Limit Break i nowe etapy, więc zaznacz tylko to, co chcesz mieć wcześniej.
+
+Every save starts with this one.
+= Każdy zapis zaczyna się z tym elementem.
+
+Dead Cells save: its checksum and compression are handled for you. A run in progress is kept as it is, so change things between runs.
+= Zapis Dead Cells: suma kontrolna i kompresja są obsługiwane automatycznie. Trwająca rozgrywka pozostaje bez zmian, więc wprowadzaj zmiany między rozgrywkami.
+
+Game screen: characters, items and weapons unlocked by name, the highest Danger level of every character, and the materials, level and stats of the run in progress
+= Ekran gry: odblokowane postacie, przedmioty i bronie z nazwami, najwyższy poziom zagrożenia każdej postaci oraz materiały, poziom i statystyki trwającej rozgrywki
+
+Game screen: runes, Boss Stem Cells, every blueprint by name, the Legendary Forge, Boss Rush, outfits and statistics. The checksum is worked out again on save
+= Ekran gry: runy, komórki macierzyste bossów, wszystkie plany z nazwami, Legendarna Kuźnia, Boss Rush, stroje i statystyki. Suma kontrolna jest obliczana ponownie przy zapisie
+
+Game screen: coins, power-up ranks, golden eggs, and every character, stage, weapon, Arcana and relic by name. The checksum is worked out again on save.
+= Ekran gry: monety, rangi ulepszeń, złote jajka oraz wszystkie postacie, etapy, bronie, arkana i relikty z nazwami. Suma kontrolna jest obliczana ponownie przy zapisie.
+
+# # src/game_ui/brotato.rs
+
+Brotato
+= Brotato
+
+Dead Cells
+= Dead Cells
+
+Crash Zone
+= Crash Zone
+
+The Abyss
+= The Abyss
+
+The Jungle
+= The Jungle
+
+# # src/game_ui/dead_cells.rs
+
+Weapons and skills
+= Bronie i umiejętności
+
+Mutations
+= Mutacje
+
+Aspects
+= Aspekty
+
+Newer additions
+= Nowsze dodatki
+
+# src/game_ui/noita.rs
+
+A full flask or pouch holds 1000.
+= Pełna fiolka lub sakiewka mieści 1000.
+
+Always cast
+= Zawsze rzucane
+
+Container
+= Pojemnik
+
+Every spell already has unlimited uses.
+= Wszystkie zaklęcia mają już nieograniczone użycia.
+
+Every spell in your wands and your bag can be cast without running out.
+= Wszystkie zaklęcia w różdżkach i torbie można rzucać bez końca.
+
+Flasks and pouches
+= Fiolki i sakiewki
+
+Heal fully
+= Ulecz całkowicie
+
+Health and gold
+= Zdrowie i złoto
+
+Health is already full.
+= Zdrowie jest już pełne.
+
+Keep the capacity at least as high as the last slot in use. A spell set to always cast goes off with every shot.
+= Pojemność musi być co najmniej równa ostatniemu zajętemu miejscu. Zaklęcie oznaczone jako „Zawsze rzucane” działa przy każdym strzale.
+
+Noita
+= Noita
+
+Powder pouch
+= Sakiewka z proszkiem
+
+Sets health to the maximum.
+= Ustawia zdrowie na maksimum.
+
+Spells in the bag
+= Zaklęcia w torbie
+
+The game shows health as 25 times the number stored here.
+= Gra pokazuje zdrowie jako 25-krotność zapisanej tu liczby.
+
+This wand has no spells.
+= Ta różdżka nie ma zaklęć.
+
+Unlimited uses for every spell
+= Nieograniczone użycia wszystkich zaklęć
+
+Uses left
+= Pozostałe użycia
+
+player.xml from the save00 folder. Close the game first.
+= player.xml z folderu save00. Najpierw zamknij grę.
+
+Game screen: gold and health, each wand's statistics, every spell in your wands and bag by name (swap it for another, set its uses or make it always cast), and what the flasks and powder pouches hold (player.xml)
+= Ekran gry: złoto i zdrowie, statystyki każdej różdżki, wszystkie zaklęcia w różdżkach i torbie po nazwie (zamiana na inne, liczba użyć lub rzucanie zawsze) oraz zawartość fiolek i sakiewek z proszkiem (player.xml)
+
+# src/game_ui/simple: Rogue Legacy 2
+
+Aether
+= Eter
+
+Burdens needed (1 = normal)
+= Wymagane brzemiona (1 = normalnie)
+
+Enemy damage (1 = normal)
+= Obrażenia wrogów (1 = normalnie)
+
+Enemy health (1 = normal)
+= Zdrowie wrogów (1 = normalnie)
+
+First trait
+= Pierwsza cecha
+
+Second trait
+= Druga cecha
+
+Game screen: gold, ore, aether and the Living Safe, the heir's name, class, weapon, talent, spell and traits, New Game Plus and the house rules (Player.rc2dat). The other files open as .NET data with every value by name
+= Ekran gry: złoto, ruda, eter i żywy sejf, imię, klasa, broń, talent, zaklęcie i cechy dziedzica, New Game Plus oraz zasady domowe (Player.rc2dat). Pozostałe pliki otwierają się jako dane .NET z każdą wartością po nazwie
+
+Gold given to Charon
+= Złoto oddane Charonowi
+
+Gold in the Living Safe
+= Złoto w żywym sejfie
+
+Heir's name
+= Imię dziedzica
+
+Highest New Game Plus beaten
+= Najwyższe ukończone New Game Plus
+
+House rules
+= Zasady domowe
+
+House rules on
+= Zasady domowe włączone
+
+No contact damage
+= Brak obrażeń od dotyku
+
+No trait
+= Bez cechy
+
+No traits
+= Bez cech
+
+Speed while aiming (1 = normal)
+= Prędkość podczas celowania (1 = normalnie)
+
+Talent
+= Talent
+
+Player.rc2dat from AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves (.NET BinaryFormatter, changed in place). Gold, ore and aether, the current heir and the house rules. Close the game first.
+= Player.rc2dat z AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves (.NET BinaryFormatter, zmieniany w miejscu). Złoto, ruda i eter, obecny dziedzic oraz zasady domowe. Najpierw zamknij grę.
+
 # src/formats.rs
 
 Civilization VII save: unpacked for you and packed again on save. Each civilization's gold and influence are on the game screen; any other number can be found with Value search.
@@ -8107,9 +8522,6 @@ Health (Endurance pool)
 Health (maximum)
 = Zdrowie (maksymalne)
 
-Health (shown value = stored x 25)
-= Zdrowie (pokazana wartość = zapisana x 25)
-
 Health (stored)
 = Zdrowie (zapisane)
 
@@ -12212,9 +12624,6 @@ The large key
 The level follows from experience; points not yet spent can be spent in the game. Vitality is the current value.
 = Poziom wynika z doświadczenia; nieprzydzielone punkty można wydać w grze. Witalność to wartość bieżąca.
 
-The lists themselves are in the Tree tab.
-= Same listy znajdują się w karcie Drzewo.
-
 The load menu shows the name, LV and time from undertale.ini in the same folder; the game itself loads file0.
 = Menu wczytywania pokazuje nazwę, LV i czas z undertale.ini w tym samym folderze; sama gra wczytuje file0.
 
@@ -14135,12 +14544,6 @@ Chapter 1
 Character & ship
 = Postać i statek
 
-Characters bought
-= Kupione postacie
-
-Characters unlocked
-= Odblokowane postacie
-
 Charm notches
 = Miejsca na amulety
 
@@ -15069,9 +15472,6 @@ Item
 
 Item upgrades
 = Ulepszenia przedmiotów
-
-Items found
-= Znalezione przedmioty
 
 JSON
 = JSON
@@ -16156,9 +16556,6 @@ Stagecoach armour
 Stagecoach wheels
 = Koła dyliżansu
 
-Stages unlocked
-= Odblokowane etapy
-
 Stalwart Shell
 = Stalwart Shell
 
@@ -16503,12 +16900,6 @@ Weapon AT
 
 Weapon Modding
 = Modyfikacja broni
-
-Weapons found
-= Znalezione bronie
-
-Weapons unlocked
-= Odblokowane bronie
 
 Weaversong
 = Weaversong
@@ -28403,9 +28794,6 @@ Game screen: coins, each brother's level, experience, HP, BP, Power, Defense, Sp
 Game screen: coins, extra prestige, landing permissions, and the health, food, water, oxygen, sleep and morale of every colonist and the condition of every bot. Checked on public saves
 = Ekran gry: monety, dodatkowy prestiż, pozwolenia na lądowanie oraz zdrowie, jedzenie, woda, tlen, sen i morale każdego kolonisty oraz stan każdego bota. Sprawdzono na publicznych zapisach
 
-Game screen: coins, power-up ranks and what's unlocked; the checksum is worked out again on save.
-= Ekran gry: monety, rangi wzmocnień i to, co jest odblokowane; suma kontrolna jest wyliczana ponownie przy zapisie.
-
 Game screen: coins, removal and reroll tokens, spins, the floor, the rent due and the run's progress. The save's JSON lines are opened as one object keyed by each node's path and written back line by line. Checked on a public save
 = Ekran gry: monety, żetony usuwania i ponownego losowania, obroty, piętro, należny czynsz i postęp rozgrywki. Linie JSON zapisu są otwierane jako jeden obiekt z kluczami będącymi ścieżkami węzłów i zapisywane z powrotem linia po linii. Sprawdzono na publicznym zapisie
 
@@ -28666,9 +29054,6 @@ Game screen: gold, experience, ability scores, hit points, alignment, skills and
 
 Game screen: gold, gems, facility and weapon materials, and each officer's attack, defence, health and weapon-compatibility stars. The encrypted save is opened and both checksums kept right. Checked on a public save
 = Ekran gry: złoto, klejnoty, materiały obiektów i broni oraz atak, obrona, zdrowie i gwiazdki zgodności z bronią każdego oficera. Zaszyfrowany zapis jest otwierany, a obie sumy kontrolne pozostają poprawne. Sprawdzono na publicznym zapisie
-
-Game screen: gold, health, each wand's statistics (mana, capacity, recharge, cast delay, spread) and its spells' uses left from player.xml. Checked on a public save
-= Ekran gry: złoto, zdrowie, statystyki każdej różdżki (mana, pojemność, przeładowanie, opóźnienie rzutu, rozrzut) i pozostałe użycia jej zaklęć z player.xml. Sprawdzone na publicznym zapisie
 
 Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secrets found and finished runs. Plain JSON; checked on a public save
 = Ekran gry: złoto, żelazo, stal, krew, jotunjarn, rudy i kamień krwi, znalezione sekrety i ukończone rozgrywki. Zwykły JSON; sprawdzono na publicznym zapisie
@@ -29255,9 +29640,6 @@ Neighborhood.iff (one per neighbourhood: UserData, UserData2 …)
 OKAMI (all 30 save slots in one file)
 = OKAMI (wszystkie 30 slotów zapisu w jednym pliku)
 
-Opens as .NET data: gold (GoldCollected), ore (EquipmentOreCollected) and aether (RuneOreCollected) in Player.rc2dat, with every other value by name. Values are changed in place; there is no checksum
-= Otwiera się jako dane .NET: złoto (GoldCollected), ruda (EquipmentOreCollected) i eter (RuneOreCollected) w Player.rc2dat, a każda inna wartość według nazwy. Wartości są zmieniane w miejscu; nie ma sumy kontrolnej
-
 Opens as JSON (with its byte-order mark kept): the session in each slot, every value by name. Most numbers are stored as text ("4355"), so keep them in quotes
 = Otwiera się jako JSON (z zachowanym znacznikiem kolejności bajtów): sesja w każdym slocie, każda wartość według nazwy. Większość liczb jest zapisana jako tekst ("4355"), więc zachowaj je w cudzysłowach
 
@@ -29290,9 +29672,6 @@ Opens as JSON: party, recruited stars, items, runes and story flags, every value
 
 Opens as JSON: the hex header and base64 wrapper are removed and put back, so every value is shown by name (health and special upgrades, keys, deaths, play time and the packed room, boss and item lists). Checked on a public save
 = Otwiera się jako JSON: nagłówek szesnastkowy i otoczka base64 są zdejmowane i zakładane z powrotem, dzięki czemu każda wartość jest pokazana według nazwy (ulepszenia zdrowia i specjalne, klucze, śmierci, czas gry oraz spakowane listy pokoi, bossów i przedmiotów). Sprawdzono na publicznym zapisie
-
-Opens as JSON: the run in progress and the progress file, every value by name
-= Otwiera się jako JSON: trwające przejście i plik postępu, każda wartość według nazwy
 
 Opens as JSON: unlocks, progression and stats, every value by name. The save's AES encryption is removed and put back on save (saves up to version 1.0.17)
 = Otwiera się jako JSON: odblokowania, progresja i statystyki, każda wartość według nazwy. Szyfrowanie AES zapisu jest zdejmowane i zakładane z powrotem przy zapisie
@@ -29398,9 +29777,6 @@ The emulator's save folder: Snes9x keeps <ROM name>.srm in Saves\\, bsnes and hi
 
 The emulator's save folder: mGBA and VisualBoyAdvance-M keep <ROM name>.sav next to the ROM (or in the save folder set in their options)
 = Folder zapisów emulatora: mGBA i VisualBoyAdvance-M przechowują <ROM name>.sav obok ROM-u (lub w folderze zapisów ustawionym w ich opcjach)
-
-The save's SHA-1 checksum and zlib packing are handled, so the unpacked data can be changed in the hex view or found with the value search (cells, gold) and saved back for the game to accept
-= Suma kontrolna SHA-1 i pakowanie zlib zapisu są obsługiwane, więc rozpakowane dane można zmieniać w widoku szesnastkowym lub znajdować za pomocą wyszukiwania wartości (komórki, złoto) i zapisywać z powrotem tak, by gra je zaakceptowała.
 
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = Rozpakowane do Wyszukiwania wartości (znajdź znaną liczbę, a potem ją zmień); pakowane ponownie przy zapisie
@@ -39532,9 +39908,6 @@ This looks like an encrypted Kingdom Hearts III save, but the Steam account that
 FANTASIAN Neo Dimension save: one save slot is open, decrypted (Tools › Open another file in this archive lists the others). It is encrypted again on save and the other slots are left as they were.
 = Zapis FANTASIAN Neo Dimension: otwarty jest jeden slot, odszyfrowany (Narzędzia › Otwórz inny plik z tego archiwum pokazuje pozostałe). Przy zapisie jest szyfrowany z powrotem, a pozostałe sloty zostają bez zmian.
 
-Dead Cells save: its checksum and compression are handled for you. The values inside are hxbit binary data, so use the value search to find gold or cells.
-= Zapis Dead Cells: suma kontrolna i kompresja są obsługiwane za ciebie. Wartości w środku to dane binarne hxbit, więc złoto lub komórki znajdź wyszukiwaniem wartości.
-
 DOOM Eternal save: decrypted with your Steam account and encrypted again on save. game.details carries a checksum the editor doesn't work out, so change values in profile.bin. Close the game first and turn Steam Cloud off for it.
 = Zapis DOOM Eternal: odszyfrowany twoim kontem Steam i szyfrowany z powrotem przy zapisie. game.details ma sumę kontrolną, której edytor nie liczy, więc zmieniaj wartości w profile.bin. Najpierw zamknij grę i wyłącz dla niej Steam Cloud.
 
@@ -40810,33 +41183,6 @@ Shuffle
 
 Uses left (-1: unlimited)
 = Pozostałe użycia (-1: bez limitu)
-
-player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells (by its slot among the carried items; slots holding flasks stay empty) can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
-= player.xml z folderu save00 (najpierw zamknij grę). Złoto i zdrowie (gra pokazuje 25 razy zapisaną wartość), statystyki każdej różdżki i pozostałe użycia każdego zaklęcia. Zaklęć różdżki (według jej miejsca wśród noszonych przedmiotów; miejsca z fiolkami pozostają puste) nie można tu dodawać ani usuwać, a jej pojemność musi pozostać co najmniej równa liczbie zaklęć. Dary to byty w pliku, w Drzewie.
-
-Slot 1 spells
-= Zaklęcia z miejsca 1
-
-Slot 2 spells
-= Zaklęcia z miejsca 2
-
-Slot 3 spells
-= Zaklęcia z miejsca 3
-
-Slot 4 spells
-= Zaklęcia z miejsca 4
-
-Slot 5 spells
-= Zaklęcia z miejsca 5
-
-Slot 6 spells
-= Zaklęcia z miejsca 6
-
-Slot 7 spells
-= Zaklęcia z miejsca 7
-
-Slot 8 spells
-= Zaklęcia z miejsca 8
 
 # src/game_ui/last_epoch.rs
 
