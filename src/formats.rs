@@ -760,7 +760,12 @@ fn same_json(a: &Value, b: &Value) -> bool {
     match (a, b) {
         (Value::Object(x), Value::Object(y)) => x.len() == y.len() && x.iter().all(|(k, v)| y.get(k).is_some_and(|w| same_json(v, w))),
         (Value::Array(x), Value::Array(y)) => x.len() == y.len() && x.iter().zip(y).all(|(v, w)| same_json(v, w)),
-        (Value::Number(x), Value::Number(y)) if x.is_f64() != y.is_f64() => x.as_f64() == y.as_f64(),
+        (Value::Number(x), Value::Number(y)) if x.is_f64() != y.is_f64() => {
+            let (whole, decimal) = if x.is_f64() { (y, x) } else { (x, y) };
+            // Exactly: a rounded number isn't the one that was asked for.
+            let whole = whole.to_string().parse::<i128>().ok();
+            whole.is_some() && decimal.as_f64().filter(|f| f.fract() == 0.0 && f.abs() < 1e38).map(|f| f as i128) == whole
+        }
         _ => a == b,
     }
 }
@@ -3971,6 +3976,16 @@ fn inflate_with_rest(d: &[u8]) -> std::io::Result<(Vec<u8>, &[u8])> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn whole_numbers_may_read_back_as_decimal_ones() {
+        let v = |t: &str| serde_json::from_str::<Value>(t).unwrap();
+        assert!(same_json(&v(r#"{"a":[1000000000000000000]}"#), &v(r#"{"a":[1e18]}"#)));
+        assert!(same_json(&v("-5.0"), &v("-5")));
+        assert!(!same_json(&v("5"), &v("5.5")));
+        assert!(!same_json(&v("9007199254740993"), &v("9007199254740992.0")));
+        assert!(!same_json(&v(r#"{"a":1}"#), &v(r#"{"a":1.0,"b":2}"#)));
+    }
 
     #[test]
     fn witcher3_chunks_follow_the_data_size() {
