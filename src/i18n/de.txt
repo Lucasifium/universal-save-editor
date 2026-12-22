@@ -802,6 +802,31 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Hak etwas an und speichere; Lunais hat es ab dann. Aufgeführt ist nur, was dir noch fehlt, und ein Zauber oder Ring braucht zuerst seinen Orb. Gegenstände und Ausrüstung beginnen mit einem Stück. Schlüsselkarten und Storygegenstände fehlen hier.
 
+# src/games.rs
+
+Game screen: gold, items by name, items and eggs you can add, and the level, experience and skill points of every monster you keep
+= Spielansicht: Gold, Gegenstände mit Namen, Gegenstände und Eier zum Hinzufügen sowie Stufe, Erfahrung und Fertigkeitspunkte aller deiner Monster
+
+# src/fmt/monster_sanctuary.rs
+
+Savegame1.dat (one file per slot) from Documents\\My Games\\Monster Sanctuary\\<user id>. Gold, the items you carry by name, food, potions, materials, catalysts and eggs you can add, and the level, experience and skill points of every monster in your party, in storage and on the farm. Close the game first.
+= Savegame1.dat (eine Datei pro Spielstand) aus Documents\My Games\Monster Sanctuary\<user id>. Gold, deine Gegenstände mit Namen, Essen, Tränke, Materialien, Katalysatoren und Eier zum Hinzufügen sowie Stufe, Erfahrung und Fertigkeitspunkte aller deiner Monster. Schließe zuerst das Spiel.
+
+Tick an item and save; it joins your inventory. Only items you don't have yet are listed, and each starts with one. Weapons, accessories, keys and story items are left out.
+= Hak einen Gegenstand an und speichere; er kommt in dein Inventar. Aufgeführt ist nur, was dir noch fehlt, und du erhältst je ein Stück. Waffen, Accessoires, Schlüssel und Story-Gegenstände fehlen hier.
+
+Catalysts
+= Katalysatoren
+
+Reward boxes
+= Belohnungskisten
+
+Level badges
+= Stufenabzeichen
+
+Skill potions
+= Fertigkeitstränke
+
 # src/fmt/gvas_add.rs
 
 Tunics
@@ -3203,9 +3228,6 @@ Game screen: fruit and the collected totals
 Game screen: gold and the health and magic upgrades of the first ten save slots, and the Showdown gems
 = Spielansicht: Gold und die Gesundheits- und Magieverbesserungen der ersten zehn Spielstände sowie die Showdown-Edelsteine
 
-Game screen: gold, and the level, experience and skill points of every monster you keep
-= Spielansicht: Gold sowie Stufe, Erfahrung und Fertigkeitspunkte aller deiner Monster
-
 Game screen: health, ammunition and the unlocked weapon types
 = Spielansicht: Gesundheit, Munition und die freigeschalteten Waffentypen
 
@@ -3463,9 +3485,6 @@ Save1.json (one file per slot) from AppData\\LocalLow\\SilentDreams\\DeadAge2. L
 
 SaveGame_0_0.sav (the host's save) from AppData\\Local\\Helden\\Saved\\SaveGames. The scraps, gold and artifacts in the stash, the day and the dungeon record. Close the game first.
 = SaveGame_0_0.sav (der Spielstand des Hosts) aus AppData\Local\Helden\Saved\SaveGames. Schrottteile, Gold und Artefakte im Lager, der Tag und die Dungeon-Bilanz. Schließe zuerst das Spiel.
-
-Savegame1.dat (one file per slot) from Documents\\My Games\\Monster Sanctuary\\<user id>. Gold, and the level, experience and skill points of every monster in your party, storage and on the farm. Items are kept as numbers and stay in the Tree. Close the game first.
-= Savegame1.dat (eine Datei pro Spielstand) aus Documents\My Games\Monster Sanctuary\<user id>. Gold sowie Stufe, Erfahrung und Fertigkeitspunkte aller deiner Monster. Gegenstände sind als Nummern gespeichert und bleiben im Baum. Schließe zuerst das Spiel.
 
 Scraps
 = Schrottteile

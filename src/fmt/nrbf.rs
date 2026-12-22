@@ -57,6 +57,9 @@ struct ClassMeta {
     names: Vec<String>,
     /// (binary type, primitive type for Primitive/PrimitiveArray) per member; None = untyped.
     types: Option<Vec<(u8, u8)>>,
+    /// The object that spells the class out, and the library it is from; others name that object.
+    from: i32,
+    library: i32,
 }
 
 struct P<'a> {
@@ -314,6 +317,19 @@ impl P<'_> {
         self.depth -= 1;
         r
     }
+    /// The number and class of an object record of type `t`, up to its values.
+    #[inline(never)]
+    fn class_of(&mut self, t: u8) -> Result<(i32, ClassMeta), String> {
+        if t == 1 {
+            let id = self.id()?;
+            let meta_id = self.i32()?;
+            return Ok((id, self.metas.get(&meta_id).cloned().ok_or("unknown class reference")?));
+        }
+        let (id, name, names) = self.class_info()?;
+        let types = if t >= 4 { Some(self.member_types(names.len())?) } else { None };
+        let library = if t % 2 == 1 { self.i32()? } else { 0 };
+        Ok((id, ClassMeta { name, names, types, from: id, library }))
+    }
     fn one_record(&mut self) -> Result<Rec, String> {
         let at = self.pos;
         let t = self.u8()?;
@@ -328,26 +344,9 @@ impl P<'_> {
                 self.lps()?;
                 Rec::Skip
             }
-            1 => {
-                let id = self.id()?;
-                let meta_id = self.i32()?;
-                let meta = self.metas.get(&meta_id).cloned().ok_or("unknown class reference")?;
+            1..=5 => {
+                let (id, meta) = self.class_of(t)?;
                 self.class_record(id, meta)?
-            }
-            2 | 3 => {
-                let (id, name, names) = self.class_info()?;
-                if t == 3 {
-                    self.i32()?;
-                }
-                self.class_record(id, ClassMeta { name, names, types: None })?
-            }
-            4 | 5 => {
-                let (id, name, names) = self.class_info()?;
-                let types = self.member_types(names.len())?;
-                if t == 5 {
-                    self.i32()?;
-                }
-                self.class_record(id, ClassMeta { name, names, types: Some(types) })?
             }
             6 => {
                 let id = self.id()?;
@@ -717,6 +716,23 @@ pub enum New {
     Text(String),
     /// A text and a whole number, in a list of objects that hold just those two.
     Pair(String, i32),
+    /// A thing and how many there are of it, in a list of objects that hold an object of the
+    /// given class (with just a number), a count and a second number.
+    Stack { class: &'static str, id: i32, count: i32 },
+}
+
+/// The record of an object with its class spelled out: the members' names, the binary and extra
+/// type information, and the values, all but the names as the file writes them.
+fn spelled_out(id: i32, class: &str, names: &[&str], types: &[u8], library: i32, values: &[u8]) -> Vec<u8> {
+    let mut b = vec![5];
+    b.extend(id.to_le_bytes());
+    b.extend(lps_bytes(class));
+    b.extend((names.len() as i32).to_le_bytes());
+    names.iter().for_each(|n| b.extend(lps_bytes(n)));
+    b.extend(types);
+    b.extend(library.to_le_bytes());
+    b.extend(values);
+    b
 }
 
 /// The file with entries added to the ends of lists the root object holds: `lists` names each
@@ -731,6 +747,9 @@ pub fn append(d: &[u8], lists: &[(&str, Vec<New>)]) -> Result<Vec<u8>, String> {
     let mut top = p.top_id;
     let mut low = p.metas.keys().chain(p.objects.keys()).copied().min().unwrap_or(0).min(0);
     let mut out = Patches::default();
+    // Whole objects that go before the end mark, after everything they refer to.
+    let mut tail = vec![];
+    let end = p.pos - 1;
     for (name, new) in lists.iter().filter(|l| !l.1.is_empty()) {
         let Some(Val::Ref(list) | Val::Back(list, _)) = V::member(root, name) else { return Err(ODD.into()) };
         let Some(Obj::Class { name: class, members }) = p.objects.get(list) else { return Err(ODD.into()) };
@@ -756,7 +775,7 @@ pub fn append(d: &[u8], lists: &[(&str, Vec<New>)]) -> Result<Vec<u8>, String> {
         }
         // Every new object is described like the first one in the list.
         let first = match have.first() {
-            Some(Val::Ref(id)) => *id,
+            Some(Val::Ref(id) | Val::Back(id, _)) => *id,
             _ => return Err(ODD.into()),
         };
         let mut bytes = vec![];
@@ -773,9 +792,25 @@ pub fn append(d: &[u8], lists: &[(&str, Vec<New>)]) -> Result<Vec<u8>, String> {
                     low = low.checked_sub(1).ok_or("the file has no object numbers left")?;
                     bytes.push(1);
                     bytes.extend(low.to_le_bytes());
-                    bytes.extend(first.to_le_bytes());
+                    bytes.extend(meta.from.to_le_bytes());
                     bytes.extend(string_record(top, t));
                     bytes.extend(n.to_le_bytes());
+                }
+                (New::Stack { class, id, count }, Some(Obj::Class { .. })) => {
+                    // An object and two Int32s.
+                    let meta = p.metas.get(&first).ok_or(ODD)?;
+                    if meta.library == 0 || meta.types.as_deref().is_none_or(|t| t.len() != 3 || t[0].0 != 4 || t[1..] != [(0, 8), (0, 8)]) {
+                        return Err(ODD.into());
+                    }
+                    let thing = top.checked_add(1).ok_or("the file has no object numbers left")?;
+                    bytes.push(9);
+                    bytes.extend(top.to_le_bytes());
+                    let names: Vec<&str> = meta.names.iter().map(String::as_str).collect();
+                    let types = [&[4, 0, 0][..], &lps_bytes(class), &meta.library.to_le_bytes(), &[8, 8]].concat();
+                    let values = [&[9][..], &thing.to_le_bytes(), &count.to_le_bytes(), &[0; 4]].concat();
+                    tail.extend(spelled_out(top, &meta.name, &names, &types, meta.library, &values));
+                    tail.extend(spelled_out(thing, class, &["ID"], &[0, 8], meta.library, &id.to_le_bytes()));
+                    top = thing;
                 }
                 _ => return Err(ODD.into()),
             }
@@ -803,6 +838,9 @@ pub fn append(d: &[u8], lists: &[(&str, Vec<New>)]) -> Result<Vec<u8>, String> {
             return Err(ODD.into());
         }
         out.add(l.start, l.end, int(size + new.len())?);
+    }
+    if !tail.is_empty() {
+        out.add(end, end, tail);
     }
     out.apply(d)
 }

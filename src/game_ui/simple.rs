@@ -1084,6 +1084,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     if s.name == "Death's Door" {
         super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick something and save; the crow has it from then on, and it no longer lies in the world. Only what you don't have yet is listed. Story items are left out."));
     }
+    if s.name == "Monster Sanctuary" {
+        super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick an item and save; it joins your inventory. Only items you don't have yet are listed, and each starts with one. Weapons, accessories, keys and story items are left out."));
+    }
     if s.name == "Ghostrunner" {
         super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick a sword, artifact or audio log and save; it counts as found from then on. Only ones you don't have yet are listed."));
     }

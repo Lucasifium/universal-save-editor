@@ -55,7 +55,7 @@
 - Resident Evil Requiem: weapons, parts, ammo and key items now show by name.
 - Cat Quest II: new screen for level, experience, gold and the levels of equipped gear and spells.
 - Death's Door: new screen for soul energy, stats, life seeds and shrine shards.
-- Monster Sanctuary: new screen for gold and the level, experience and skill points of every monster.
+- Monster Sanctuary: new screen for gold, items by name, items and eggs you can add, and the level, experience and skill points of every monster.
 - Wobbly Life: new screen for money.
 - Infernax: new screen for money, experience, levels, lives, keys and morality.
 - Tails of Iron: new screen for health, ammunition and unlocked weapon types.

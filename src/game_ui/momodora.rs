@@ -41,6 +41,12 @@ fn worn(ui: &mut Ui, cx: &mut GameCtx) {
                 let label = format!("{label} {}", if i < 3 { i + 1 } else { i - 2 });
                 cx.label_as_is(ui, &label, &at);
                 let name = |id: i64| items.iter().find(|x| x.0 == id).map(|x| x.1.to_string());
+                // An item this list doesn't know stays where it is.
+                if now > 0 && name(now).is_none() {
+                    ui.weak(now.to_string());
+                    ui.end_row();
+                    continue;
+                }
                 let was = name(now).unwrap_or_else(|| tr("Empty").to_string());
                 let mut list: Vec<String> = items.iter().filter(|x| x.0 == now || bag.contains(&x.0)).map(|x| x.1.to_string()).collect();
                 if name(now).is_none() {

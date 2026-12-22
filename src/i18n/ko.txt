@@ -802,6 +802,31 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 체크하고 저장하면 루나이스가 그것을 갖게 됩니다. 아직 없는 것만 표시되며, 주문과 반지는 해당 오브가 먼저 있어야 합니다. 아이템과 장비는 1개로 시작합니다. 키카드와 스토리 아이템은 제외됩니다.
 
+# src/games.rs
+
+Game screen: gold, items by name, items and eggs you can add, and the level, experience and skill points of every monster you keep
+= 게임 화면: 골드, 이름으로 표시되는 아이템, 추가할 수 있는 아이템과 알, 보유한 모든 몬스터의 레벨, 경험치, 스킬 포인트
+
+# src/fmt/monster_sanctuary.rs
+
+Savegame1.dat (one file per slot) from Documents\\My Games\\Monster Sanctuary\\<user id>. Gold, the items you carry by name, food, potions, materials, catalysts and eggs you can add, and the level, experience and skill points of every monster in your party, in storage and on the farm. Close the game first.
+= Documents\My Games\Monster Sanctuary\<user id>의 Savegame1.dat(슬롯마다 파일 하나). 골드, 이름으로 표시되는 소지품, 추가할 수 있는 음식, 물약, 재료, 촉매와 알, 그리고 보유한 모든 몬스터의 레벨, 경험치, 스킬 포인트. 먼저 게임을 종료하세요.
+
+Tick an item and save; it joins your inventory. Only items you don't have yet are listed, and each starts with one. Weapons, accessories, keys and story items are left out.
+= 아이템을 체크하고 저장하면 인벤토리에 추가됩니다. 아직 없는 아이템만 표시되며 각각 1개씩 들어갑니다. 무기, 장신구, 열쇠, 스토리 아이템은 제외됩니다.
+
+Catalysts
+= 촉매
+
+Reward boxes
+= 보상 상자
+
+Level badges
+= 레벨 배지
+
+Skill potions
+= 스킬 물약
+
 # src/fmt/gvas_add.rs
 
 Tunics
@@ -3203,9 +3228,6 @@ Game screen: fruit and the collected totals
 Game screen: gold and the health and magic upgrades of the first ten save slots, and the Showdown gems
 = 게임 화면: 처음 열 개 세이브 슬롯의 골드와 체력·마법 강화, 그리고 Showdown 보석
 
-Game screen: gold, and the level, experience and skill points of every monster you keep
-= 게임 화면: 골드, 그리고 보유한 모든 몬스터의 레벨, 경험치, 스킬 포인트
-
 Game screen: health, ammunition and the unlocked weapon types
 = 게임 화면: 체력, 탄약, 잠금 해제된 무기 종류
 
@@ -3463,9 +3485,6 @@ Save1.json (one file per slot) from AppData\\LocalLow\\SilentDreams\\DeadAge2. L
 
 SaveGame_0_0.sav (the host's save) from AppData\\Local\\Helden\\Saved\\SaveGames. The scraps, gold and artifacts in the stash, the day and the dungeon record. Close the game first.
 = AppData\Local\Helden\Saved\SaveGames의 SaveGame_0_0.sav(호스트의 세이브). 보관함의 고철, 골드, 유물, 날짜, 던전 기록. 먼저 게임을 종료하세요.
-
-Savegame1.dat (one file per slot) from Documents\\My Games\\Monster Sanctuary\\<user id>. Gold, and the level, experience and skill points of every monster in your party, storage and on the farm. Items are kept as numbers and stay in the Tree. Close the game first.
-= Documents\My Games\Monster Sanctuary\<user id>의 Savegame1.dat(슬롯마다 파일 하나). 골드, 그리고 보유한 모든 몬스터의 레벨, 경험치, 스킬 포인트. 아이템은 번호로 저장되어 트리에 남아 있습니다. 먼저 게임을 종료하세요.
 
 Scraps
 = 고철

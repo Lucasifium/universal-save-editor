@@ -802,6 +802,31 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 勾選後儲存，露娜伊斯便會擁有它。只列出你還沒有的東西，法術和戒指需要先有對應的法球。物品和裝備從一件開始。門禁卡和劇情物品不在此列。
 
+# src/games.rs
+
+Game screen: gold, items by name, items and eggs you can add, and the level, experience and skill points of every monster you keep
+= 遊戲畫面：金幣、按名稱顯示的物品、可新增的物品和蛋，以及你擁有的所有怪物的等級、經驗和技能點
+
+# src/fmt/monster_sanctuary.rs
+
+Savegame1.dat (one file per slot) from Documents\\My Games\\Monster Sanctuary\\<user id>. Gold, the items you carry by name, food, potions, materials, catalysts and eggs you can add, and the level, experience and skill points of every monster in your party, in storage and on the farm. Close the game first.
+= Documents\My Games\Monster Sanctuary\<user id> 中的 Savegame1.dat（每個存檔位一個檔案）。金幣、按名稱顯示的攜帶物品、可新增的食物、藥水、材料、催化劑和蛋，以及你擁有的所有怪物的等級、經驗和技能點。請先關閉遊戲。
+
+Tick an item and save; it joins your inventory. Only items you don't have yet are listed, and each starts with one. Weapons, accessories, keys and story items are left out.
+= 勾選物品後儲存，它便會加入你的物品欄。只列出你還沒有的物品，每種加入一個。武器、飾品、鑰匙和劇情物品不在此列。
+
+Catalysts
+= 催化劑
+
+Reward boxes
+= 獎勵箱
+
+Level badges
+= 等級徽章
+
+Skill potions
+= 技能藥水
+
 # src/fmt/gvas_add.rs
 
 Tunics
@@ -3203,9 +3228,6 @@ Game screen: fruit and the collected totals
 Game screen: gold and the health and magic upgrades of the first ten save slots, and the Showdown gems
 = 遊戲畫面：前十個存檔位的金幣、生命和魔力升級，以及 Showdown 寶石
 
-Game screen: gold, and the level, experience and skill points of every monster you keep
-= 遊戲畫面：金幣，以及你擁有的所有怪物的等級、經驗和技能點
-
 Game screen: health, ammunition and the unlocked weapon types
 = 遊戲畫面：生命值、彈藥和已解鎖的武器類型
 
@@ -3463,9 +3485,6 @@ Save1.json (one file per slot) from AppData\\LocalLow\\SilentDreams\\DeadAge2. L
 
 SaveGame_0_0.sav (the host's save) from AppData\\Local\\Helden\\Saved\\SaveGames. The scraps, gold and artifacts in the stash, the day and the dungeon record. Close the game first.
 = AppData\Local\Helden\Saved\SaveGames 中的 SaveGame_0_0.sav（房主的存檔）。倉庫中的廢料、金幣和神器，天數以及地城戰績。請先關閉遊戲。
-
-Savegame1.dat (one file per slot) from Documents\\My Games\\Monster Sanctuary\\<user id>. Gold, and the level, experience and skill points of every monster in your party, storage and on the farm. Items are kept as numbers and stay in the Tree. Close the game first.
-= Documents\My Games\Monster Sanctuary\<user id> 中的 Savegame1.dat（每個存檔位一個檔案）。金幣，以及你擁有的所有怪物的等級、經驗和技能點。物品以編號儲存，留在「樹狀」中。請先關閉遊戲。
 
 Scraps
 = 廢料

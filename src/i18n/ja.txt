@@ -802,6 +802,31 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 選んで保存すると、ルナイスが持った状態になります。まだ持っていないものだけが並び、スペルと指輪は先にそのオーブが必要です。アイテムと装備は1個から始まります。キーカードと物語のアイテムは含まれません。
 
+# src/games.rs
+
+Game screen: gold, items by name, items and eggs you can add, and the level, experience and skill points of every monster you keep
+= ゲーム画面: ゴールド、名前付きのアイテム、追加できるアイテムと卵、所持する全モンスターのレベル・経験値・スキルポイント
+
+# src/fmt/monster_sanctuary.rs
+
+Savegame1.dat (one file per slot) from Documents\\My Games\\Monster Sanctuary\\<user id>. Gold, the items you carry by name, food, potions, materials, catalysts and eggs you can add, and the level, experience and skill points of every monster in your party, in storage and on the farm. Close the game first.
+= Documents\My Games\Monster Sanctuary\<user id> の Savegame1.dat（スロットごとに1ファイル）。ゴールド、名前付きの所持アイテム、追加できる食べ物・ポーション・素材・触媒・卵、所持する全モンスターのレベル・経験値・スキルポイント。先にゲームを終了してください。
+
+Tick an item and save; it joins your inventory. Only items you don't have yet are listed, and each starts with one. Weapons, accessories, keys and story items are left out.
+= アイテムを選んで保存すると、所持品に加わります。まだ持っていないものだけが並び、それぞれ1個ずつ入ります。武器、アクセサリー、鍵、ストーリーアイテムは含みません。
+
+Catalysts
+= 触媒
+
+Reward boxes
+= 報酬ボックス
+
+Level badges
+= レベルバッジ
+
+Skill potions
+= スキルポーション
+
 # src/fmt/gvas_add.rs
 
 Tunics
@@ -3203,9 +3228,6 @@ Game screen: fruit and the collected totals
 Game screen: gold and the health and magic upgrades of the first ten save slots, and the Showdown gems
 = ゲーム画面：最初の10個のセーブスロットのゴールドと体力・魔法の強化、Showdown のジェム
 
-Game screen: gold, and the level, experience and skill points of every monster you keep
-= ゲーム画面：ゴールドと、所持する全モンスターのレベル・経験値・スキルポイント
-
 Game screen: health, ammunition and the unlocked weapon types
 = ゲーム画面：体力、弾薬、解放済みの武器種
 
@@ -3463,9 +3485,6 @@ Save1.json (one file per slot) from AppData\\LocalLow\\SilentDreams\\DeadAge2. L
 
 SaveGame_0_0.sav (the host's save) from AppData\\Local\\Helden\\Saved\\SaveGames. The scraps, gold and artifacts in the stash, the day and the dungeon record. Close the game first.
 = AppData\Local\Helden\Saved\SaveGames の SaveGame_0_0.sav（ホストのセーブ）。保管中のスクラップ・ゴールド・アーティファクト、日数、ダンジョンの戦績。先にゲームを終了してください。
-
-Savegame1.dat (one file per slot) from Documents\\My Games\\Monster Sanctuary\\<user id>. Gold, and the level, experience and skill points of every monster in your party, storage and on the farm. Items are kept as numbers and stay in the Tree. Close the game first.
-= Documents\My Games\Monster Sanctuary\<user id> の Savegame1.dat（スロットごとに1ファイル）。ゴールドと、所持する全モンスターのレベル・経験値・スキルポイント。アイテムは番号で保存されているため、「ツリー」に残ります。先にゲームを終了してください。
 
 Scraps
 = スクラップ
