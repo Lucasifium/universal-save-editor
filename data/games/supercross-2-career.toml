@@ -3,7 +3,7 @@ tab = "Career"
 accent = [90, 190, 70]
 kind = "Unreal Engine save (CareerSaveGame)"
 markers = ["/CareerManager/Reputation", "/CareerManager/Experience"]
-subtitle = ""
+subtitle = 'Career.sav from AppData\Local\supercross2\Saved\SaveGames. Reputation and experience. Close the game first.'
 tiles = [
     ["Reputation", "/CareerManager/Reputation"],
     ["Experience", "/CareerManager/Experience"],

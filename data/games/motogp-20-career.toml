@@ -3,7 +3,7 @@ tab = "Career"
 accent = [200, 40, 60]
 kind = "Unreal Engine save (SaveCareer_BP_C)"
 markers = ["/MCareer/EconomicDepartment/CurrentCredits", "/MCareer/PlayerTeam/ResearchDepartment"]
-subtitle = ""
+subtitle = 'CAREER.sav from AppData\Local\motogp20\Saved\SaveGames. Credits, reputation and development points. Close the game first.'
 tiles = [
     ["Credits", "/MCareer/EconomicDepartment/CurrentCredits"],
     ["Reputation", "/MCareer/PlayerTeam/Riders/0/Statistics/Reputation"],

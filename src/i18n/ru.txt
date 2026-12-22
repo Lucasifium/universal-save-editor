@@ -747,6 +747,281 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# data/games, indies 5
+
+<id>.company.sav (one file per slot) from AppData\\Local\\BusSimulator18\\Saved\\SaveGames. Money, experience, totals, employees and buses. Close the game first.
+= <id>.company.sav (по файлу на слот) из AppData\Local\BusSimulator18\Saved\SaveGames. Деньги, опыт, итоги, сотрудники и автобусы. Сначала закройте игру.
+
+Accidents
+= Аварии
+
+Adoption experience
+= Опыт пристройства
+
+Adoption rank
+= Ранг пристройства
+
+Autosave_Classic.sav from AppData\\Local\\PostalREDUX\\Saved\\SaveGames. Health and the ammo of every weapon. Close the game first.
+= Autosave_Classic.sav из AppData\Local\PostalREDUX\Saved\SaveGames. Здоровье и патроны каждого оружия. Сначала закройте игру.
+
+Badge points
+= Очки значков
+
+Badge points collected
+= Собрано очков значков
+
+Badge slots
+= Ячейки значков
+
+Balance in cents
+= Баланс в центах
+
+Blind boxes
+= Коробки с сюрпризом
+
+Blind boxes opened
+= Открыто коробок с сюрпризом
+
+Bolts turned
+= Закручено и откручено болтов
+
+Buses
+= Автобусы
+
+CAREER.sav from AppData\\Local\\motogp20\\Saved\\SaveGames. Credits, reputation and development points. Close the game first.
+= CAREER.sav из AppData\Local\motogp20\Saved\SaveGames. Кредиты, репутация и очки разработки. Сначала закройте игру.
+
+Career.sav from AppData\\Local\\supercross2\\Saved\\SaveGames. Reputation and experience. Close the game first.
+= Career.sav из AppData\Local\supercross2\Saved\SaveGames. Репутация и опыт. Сначала закройте игру.
+
+Cars owned
+= Машин в собственности
+
+Cars sold
+= Продано машин
+
+Chassis
+= Шасси
+
+Crow eyes
+= Вороньи глаза
+
+Cubes made
+= Создано кубов
+
+Development points
+= Очки разработки
+
+Dirt bikes
+= Внедорожные мотоциклы
+
+Dusty slams
+= Удары Дасти
+
+DustysMemories.sav from AppData\\Local\\Rad\\Saved\\SaveGames. Ammo, extra lives, gems and level progress. Close the game first.
+= DustysMemories.sav из AppData\Local\Rad\Saved\SaveGames. Патроны, дополнительные жизни, самоцветы и прогресс уровней. Сначала закройте игру.
+
+Events won
+= Выиграно событий
+
+Fare dodgers caught
+= Поймано безбилетников
+
+Finished
+= Пройдено
+
+Fruit and vegetables
+= Фрукты и овощи
+
+Game screen: Pons, badge points and badge slots
+= Экран игры: поны, очки значков и ячейки значков
+
+Game screen: ability points, ability levels and pet adoption
+= Экран игры: очки способностей, уровни способностей и пристройство питомцев
+
+Game screen: ammo, extra lives, gems and level progress
+= Экран игры: патроны, дополнительные жизни, самоцветы и прогресс уровней
+
+Game screen: coins, gears and blind boxes
+= Экран игры: монеты, шестерни и коробки с сюрпризом
+
+Game screen: coins, health, sword stats, jumps and totals
+= Экран игры: монеты, здоровье, характеристики меча, прыжки и итоги
+
+Game screen: credits and experience
+= Экран игры: кредиты и опыт
+
+Game screen: credits, experience and events won
+= Экран игры: кредиты, опыт и выигранные события
+
+Game screen: credits, prestige, and career reputation and experience
+= Экран игры: кредиты, престиж, репутация и опыт карьеры
+
+Game screen: credits, reputation, development points and historic mode money
+= Экран игры: кредиты, репутация, очки разработки и деньги исторического режима
+
+Game screen: health and the ammo of every weapon
+= Экран игры: здоровье и патроны каждого оружия
+
+Game screen: money, experience and totals
+= Экран игры: деньги, опыт и итоги
+
+Game screen: money, experience, totals, employees and buses
+= Экран игры: деньги, опыт, итоги, сотрудники и автобусы
+
+Game screen: score, shift and approval of every profile
+= Экран игры: счёт, смена и одобрение каждого профиля
+
+Game screen: talismans, voodoo dolls and crow eyes
+= Экран игры: талисманы, куклы вуду и вороньи глаза
+
+Game screen: the bike upgrades of every rider and challenge stars
+= Экран игры: улучшения мотоциклов каждого гонщика и звёзды испытаний
+
+Game screen: the day, the time, strength, hunger, hydration, proteins and vegetables
+= Экран игры: день, время, сила, голод, вода, белки и овощи
+
+Game_0.sav (one file per slot) from AppData\\Local\\MR4\\Saved\\SaveGames. The bike upgrades of every rider and challenge stars. Close the game first.
+= Game_0.sav (по файлу на слот) из AppData\Local\MR4\Saved\SaveGames. Улучшения мотоциклов каждого гонщика и звёзды испытаний. Сначала закройте игру.
+
+Gears
+= Шестерни
+
+Gears collected
+= Собрано шестерён
+
+Historic mode
+= Исторический режим
+
+Historic mode money
+= Деньги исторического режима
+
+Jobs completed
+= Выполнено заказов
+
+Jumps in a row
+= Прыжков подряд
+
+Kilometers driven
+= Пройдено километров
+
+Main abilities
+= Основные способности
+
+Parts removed
+= Снято деталей
+
+Parts repaired
+= Отремонтировано деталей
+
+Passengers
+= Пассажиры
+
+Pets waiting for a home
+= Питомцы, ждущие дом
+
+PlayerProfile.sav from AppData\\Local\\hotwheels\\Saved\\SaveGames. Coins, gears and blind boxes. Close the game first.
+= PlayerProfile.sav из AppData\Local\hotwheels\Saved\SaveGames. Монеты, шестерни и коробки с сюрпризом. Сначала закройте игру.
+
+PlayerProfile.sav from AppData\\Local\\motogp20\\Saved\\SaveGames. Historic mode money and races won. Close the game first.
+= PlayerProfile.sav из AppData\Local\motogp20\Saved\SaveGames. Деньги и выигранные гонки исторического режима. Сначала закройте игру.
+
+PlayerProfile.sav from AppData\\Local\\ride3\\Saved\\SaveGames. Credits, experience and events won. Close the game first.
+= PlayerProfile.sav из AppData\Local\ride3\Saved\SaveGames. Кредиты, опыт и выигранные события. Сначала закройте игру.
+
+PlayerProfile.sav from AppData\\Local\\ride4\\Saved\\SaveGames. Credits and experience. Close the game first.
+= PlayerProfile.sav из AppData\Local\ride4\Saved\SaveGames. Кредиты и опыт. Сначала закройте игру.
+
+PlayerProfile.sav from AppData\\Local\\supercross2\\Saved\\SaveGames. Credits and prestige. Close the game first.
+= PlayerProfile.sav из AppData\Local\supercross2\Saved\SaveGames. Кредиты и престиж. Сначала закройте игру.
+
+Podiums
+= Подиумы
+
+Pole positions
+= Поул-позиции
+
+Pons
+= Поны
+
+Profile 1
+= Профиль 1
+
+Profile 2
+= Профиль 2
+
+Profile 3
+= Профиль 3
+
+Profile 4
+= Профиль 4
+
+Quads
+= Квадроциклы
+
+Races completed
+= Завершено гонок
+
+Red lights jumped
+= Проездов на красный
+
+Reloads
+= Загрузки
+
+Riders
+= Гонщики
+
+Routes driven
+= Пройдено маршрутов
+
+Secret areas
+= Секретные места
+
+Shift
+= Смена
+
+SixInchesSave1.sav (one file per slot) from AppData\\Local\\SupralandSIU\\Saved\\SaveGames. Coins, health, sword stats, jumps and totals. Close the game first.
+= SixInchesSave1.sav (по файлу на слот) из AppData\Local\SupralandSIU\Saved\SaveGames. Монеты, здоровье, характеристики меча, прыжки и итоги. Сначала закройте игру.
+
+Speeding tickets
+= Штрафы за скорость
+
+Street bikes
+= Дорожные мотоциклы
+
+Super abilities
+= Суперспособности
+
+Trips started
+= Начато рейсов
+
+Turbo
+= Турбо
+
+Voodoo dolls
+= Куклы вуду
+
+Weapons picked up
+= Подобрано оружия
+
+gamesaveslot_01.sav (one file per slot) from AppData\\Local\\The_Dark_Occult\\Saved\\SaveGames. Talismans, voodoo dolls and crow eyes. Close the game first.
+= gamesaveslot_01.sav (по файлу на слот) из AppData\Local\The_Dark_Occult\Saved\SaveGames. Талисманы, куклы вуду и вороньи глаза. Сначала закройте игру.
+
+global (one file per profile) from AppData\\LocalLow\\Red Dot Games\\Car Mechanic Simulator 2015\\profile1. Money, experience and totals. Close the game first.
+= global (по файлу на профиль) из AppData\LocalLow\Red Dot Games\Car Mechanic Simulator 2015\profile1. Деньги, опыт и итоги. Сначала закройте игру.
+
+profiles2.json from AppData\\Local\\Quadriga Games\\Police Force 2. Score, shift and approval of every profile. Close the game first.
+= profiles2.json из AppData\Local\Quadriga Games\Police Force 2. Счёт, смена и одобрение каждого профиля. Сначала закройте игру.
+
+saveGame1.sav (one file per slot) from the game's install folder\\Binaries\\Win32. The day, the time, strength, hunger, hydration, proteins and vegetables. Close the game first.
+= saveGame1.sav (по файлу на слот) из <папка игры>\Binaries\Win32. День, время, сила, голод, вода, белки и овощи. Сначала закройте игру.
+
+savedata.json from AppData\\LocalLow\\Outright Games Ltd\\DC League of Super Pets\\saves. Ability points, ability levels and pet adoption. Close the game first.
+= savedata.json из AppData\LocalLow\Outright Games Ltd\DC League of Super Pets\saves. Очки способностей, уровни способностей и пристройство питомцев. Сначала закройте игру.
+
+slot1.hat (one file per slot) from the game's install folder\\HatinTimeGame\\SaveData. Pons, badge points and badge slots. Close the game first.
+= slot1.hat (по файлу на слот) из <папка игры>\HatinTimeGame\SaveData. Поны, очки значков и ячейки значков. Сначала закройте игру.
+
 # data/games, indies 4
 
 Armor shards

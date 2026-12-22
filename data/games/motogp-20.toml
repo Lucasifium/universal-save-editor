@@ -3,7 +3,7 @@ tab = "Rider"
 accent = [200, 40, 60]
 kind = "Unreal Engine save (SavePlayerProfile_BP_C)"
 markers = ["/PlayerProfile/PlayerProgress/HistoricalChallengesData/Money"]
-subtitle = 'CAREER.sav from AppData\Local\motogp20\Saved\SaveGames. Credits, reputation, development points and historic mode money. Close the game first.'
+subtitle = 'PlayerProfile.sav from AppData\Local\motogp20\Saved\SaveGames. Historic mode money and races won. Close the game first.'
 tiles = [
     ["Historic mode money", "/PlayerProfile/PlayerProgress/HistoricalChallengesData/Money"],
 ]

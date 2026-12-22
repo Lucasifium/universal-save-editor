@@ -3,7 +3,7 @@ tab = "Hat Kid"
 accent = [130, 80, 190]
 kind = "Unreal Engine 3 save"
 markers = ["/MyEnergyBits", "/MyBadgePoints"]
-subtitle = 'slot1.hat (one file per slot) from <install folder>\HatinTimeGame\SaveData. Pons, badge points and badge slots. Close the game first.'
+subtitle = '''slot1.hat (one file per slot) from the game's install folder\HatinTimeGame\SaveData. Pons, badge points and badge slots. Close the game first.'''
 tiles = [
     ["Pons", "/MyEnergyBits"],
     ["Badge points", "/MyBadgePoints"],

@@ -2140,7 +2140,7 @@ pub(crate) mod tests {
             ("/Acts/1/HighScore", Value::from(77)),
             ("/Acts/0/Id", Value::from("a longer name")),
             ("/World/0/Day", Value::from(1000)),
-            ("/World/0/Time", Value::from(7.5)),
+            ("/World/0/Time", Value::from(7.2515)),
             ("/World/0/Rain", Value::Bool(false)),
             ("/World/0/Items/0/count", Value::from(12345)),
         ];
@@ -2148,7 +2148,7 @@ pub(crate) mod tests {
         assert_eq!(again.view.pointer("/World/0/Name").unwrap(), "a \"b\"");
         assert_eq!(again.view.pointer("/World/1").unwrap(), "{not json");
         let text = String::from_utf8_lossy(&again.to_bytes().unwrap()).into_owned();
-        assert!(text.contains("\"Day\":1000,\"Time\":7.5000,\"Rain\":false"));
+        assert!(text.contains("\"Day\":1000,\"Time\":7.2515,\"Rain\":false"));
         let mut doc = again;
         assert!(doc.set("/World/0/Day", Value::from(1.5)).is_err());
         assert!(doc.set("/World/0/Rain", Value::from(1)).is_err());
