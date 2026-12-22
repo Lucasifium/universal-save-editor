@@ -1,6 +1,7 @@
 # screen	status	note
 # status: `sample` = a public save of the game was opened on this screen and checked; `none` = no public save found yet.
 .hack	sample	public fixture from the game-tools-collection repository
+Diddy Kong Racing	sample	public fixtures from the game-tools-collection repository
 Pokémon Trading Card Game	sample	public fixtures from the game-tools-collection repository
 SevenDays	sample	public player files of game versions 1.0 to 2.x from server backup repositories (file versions 55 and 57)
 9 Kings	sample	public starter save from its author's site

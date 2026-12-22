@@ -31,6 +31,7 @@ pub const GAMES: &[(&str, &str)] = &[
     ("mp1", PARTY1),
     ("mp2", PARTY2),
     ("ptcg", PTCG),
+    ("dkr", DKR),
 ];
 pub const LINKS_AWAKENING: &str = "The Legend of Zelda: Link's Awakening save";
 pub const DKC: &str = "Donkey Kong Country save";
@@ -50,6 +51,7 @@ pub const BRAWL: &str = "Super Smash Bros. Brawl save";
 pub const PARTY1: &str = "Mario Party save";
 pub const PARTY2: &str = "Mario Party 2 save";
 pub const PTCG: &str = "Pokémon Trading Card Game save";
+pub const DKR: &str = "Diddy Kong Racing save";
 
 struct Row {
     group: &'static str,
@@ -61,6 +63,8 @@ struct Row {
     lo: i64,
     hi: i64,
     list: Option<Choices>,
+    /// The same names, as `pick_bits` takes them.
+    options: &'static str,
 }
 
 struct Tables {
@@ -86,8 +90,9 @@ fn tables() -> &'static Tables {
             let [game, group, name, at, step, kind, lo, hi, list] = p[..] else { continue };
             let hex = |n| usize::from_str_radix(n, 16).unwrap_or(0);
             let at = hex(at);
+            let options = list;
             let list = lists.get(list).map(|o| Choices::new(o));
-            rows.entry(game).or_default().push(Row { group, name, at, step: hex(step), kind, lo: lo.parse().unwrap_or(0), hi: hi.parse().unwrap_or(0), list });
+            rows.entry(game).or_default().push(Row { group, name, at, step: hex(step), kind, lo: lo.parse().unwrap_or(0), hi: hi.parse().unwrap_or(0), list, options });
         }
         Tables { rows, lists }
     })
@@ -135,6 +140,44 @@ fn kirby_sum(d: &[u8], slot: usize) -> [u8; 2] {
 
 fn byte_sum(d: &[u8], from: usize, to: usize) -> u16 {
     d[from..to].iter().fold(0, |s: u16, b| s.wrapping_add(u16::from(*b)))
+}
+
+/// Diddy Kong Racing starts counting from five.
+fn racing_sum(d: &[u8], from: usize, to: usize) -> u16 {
+    byte_sum(d, from, to).wrapping_add(5)
+}
+
+/// What Diddy Kong Racing works out from the races of a slot: the balloons of each world and of
+/// all of them, the bosses beaten and the pieces of both amulets.
+fn racing_counts(d: &mut [u8], at: usize) {
+    const WORLDS: [&str; 5] = ["Dino Domain", "Sherbet Island", "Snowflake Mountain", "Dragon Forest", "Future Fun Land"];
+    // The word and the bit each world's count starts at.
+    const COUNTS: [(usize, u32); 5] = [(0xE, 2), (0xF, 3), (0x10, 4), (0x11, 5), (0x12, 6)];
+    let rows = &tables().rows["dkr"];
+    let state = |d: &[u8], r: &Row| u32::from(d[at + r.at] >> r.kind[1..2].parse::<u32>().unwrap_or(0) & 3);
+    let mut all = (d[at + 0x14] & 0x5C).count_ones() + (d[at + 0x15] & 0x4C).count_ones();
+    for (world, (word, shift)) in WORLDS.iter().zip(COUNTS) {
+        let races = rows.iter().filter(|r| r.group == "Races" && r.name.starts_with(world));
+        let n: u32 = races.map(|r| state(d, r).saturating_sub(1)).sum();
+        let old = u16::from_be_bytes([d[at + word], d[at + word + 1]]);
+        put(d, at + word, &(old & !(15 << shift) | (n as u16) << shift).to_be_bytes());
+        all += n;
+    }
+    d[at + 0xE] = d[at + 0xE] & 1 | (all as u8) << 1;
+    let mut pieces = [0; 2];
+    for r in rows.iter().filter(|r| r.group == "Bosses and T.T.") {
+        let won = state(d, r) == 2;
+        let world = WORLDS.iter().position(|w| r.name.starts_with(w)).map_or(0, |w| w + 1);
+        match r.name.rsplit(' ').next() {
+            Some("2") => {
+                pieces[0] += u8::from(won);
+                if world == 1 { flag(d, at + 0xD, 7, won) } else { flag(d, at + 0xC, world - 2, won) }
+            }
+            Some("1" | "Wizpig") => flag(d, at + 0xD, world, won),
+            _ => pieces[1] += u8::from(won),
+        }
+    }
+    d[at + 0x13] = d[at + 0x13] & 0xC0 | pieces[1] << 3 | pieces[0];
 }
 
 /// Where Wario Land II keeps the sum of one of its six copies, and how long that copy is.
@@ -201,6 +244,16 @@ fn slots(key: &str, d: &[u8]) -> Vec<(String, usize)> {
         "soa" => one((has(d, 0, b"GEA") && has(d, 4, b"8P") && d.len() == 0x6040).then_some(0)),
         "re0" => one([(b"GBZP08", 0), (b"GBZE08", 4), (b"GBZJ08", 0x204)].into_iter().find(|r| has(d, 0, r.0) && d.len() == 0x12040).map(|r| 0usize.wrapping_sub(r.1))),
         "ssbb" => one((d.len() == 0xC680 && has(d, 4, &[0, 0, 0xC6, 0x60]) && has(d, 0xC67C, &super::borderlands::crc32(&d[..0xC67C]).to_be_bytes())).then_some(0)),
+        "dkr" if [0x200, 0x800, 0x48800].contains(&d.len()) => {
+            // What was never written is all FF, and everything else has a sum.
+            let state = |from: usize, to: usize| {
+                let used = d[from..to].iter().any(|b| *b != 0xFF);
+                (used, !used || has(d, from, &racing_sum(d, from + 2, to).to_be_bytes()))
+            };
+            let used: Vec<_> = (0..3).map(|s| s * 0x28).map(|at| state(at, at + 0x28)).collect();
+            let good = used.iter().chain(&[state(0x80, 0x140), state(0x140, 0x200)]).all(|s| s.1);
+            (0..3).filter(|&s| good && used[s].0).map(|s| (name(s), s * 0x28)).collect()
+        }
         "ptcg" => one((d.len() == 0x8000 && has(d, 0, &[4, 0x21, 5]) && has(d, 0x5800, &[8, 0, 0xB3, 0]) && u16_at(d, 0x5804) == byte_sum(d, 0x5808, 0x58BB)).then_some(0)),
         "mp1" | "mp2" => {
             let version = if key == "mp1" { 0x12 } else { 5 };
@@ -240,6 +293,9 @@ fn columns(key: &str, group: &str, slots: &[(String, usize)]) -> Vec<(String, us
     if key == "soa" && ["Characters", "Magic", "Equipment"].contains(&group) {
         return CREW.iter().enumerate().map(|(i, name)| (name.to_string(), slots[0].1 + i * 0x5C)).collect();
     }
+    if key == "dkr" && group == "Unlocks" {
+        return vec![("Value".to_string(), 0)];
+    }
     if key == "mp2" && group == "Wins" {
         return ["Mario", "Luigi", "Peach", "Yoshi", "Wario", "DK"].iter().enumerate().map(|(i, name)| (name.to_string(), i)).collect();
     }
@@ -262,6 +318,10 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     let (key, kind, slots) = game(d)?;
     let mut b = Builder::new(d);
     for r in tables().rows.get(key)? {
+        if key == "dkr" && r.group == "Unlocks" && d[0x78] == 0xFF {
+            // The options were never written.
+            continue;
+        }
         for (column, base) in &columns(key, r.group, &slots) {
             // Resident Evil Zero's items and their amounts share a list.
             let path = match (key, r.group) {
@@ -313,7 +373,14 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
                 }
                 k if k.starts_with('n') => {
                     let (shift, width) = k[1..].split_once('.').and_then(|(s, w)| Some((s.parse().ok()?, w.parse().ok()?))).unwrap_or((0, 8));
-                    b.bits(&path, at, Kind::U8, shift, width, 0, r.lo, r.hi);
+                    match tables().lists.get(r.options) {
+                        Some(options) => {
+                            b.pick_bits(&path, at, Kind::U8, shift, width, options);
+                        }
+                        None => {
+                            b.bits(&path, at, Kind::U8, shift, width, 0, r.lo, r.hi);
+                        }
+                    }
                 }
                 k if k.starts_with('b') && k != "bool" => {
                     b.tick(&path, at, Kind::U8, k[1..].parse().unwrap_or(0));
@@ -358,6 +425,21 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
                 d[t] = d[t] & 0x7F | u8::from(owned) << 7;
             }
             seal(d, "ssbb", &[0]);
+        }),
+        "dkr" => Checksum::Touched(|d, at| {
+            for slot in (0..3).map(|s| s * 0x28).filter(|s| at.iter().any(|t| (*s..s + 0x28).contains(t))) {
+                racing_counts(d, slot);
+                seal(d, "dkr", &[slot]);
+            }
+            if at.iter().any(|t| (0x79..0x80).contains(t)) {
+                if at.contains(&0x7D) {
+                    // T.T. comes with a beaten time on every track.
+                    let on = d[0x7D] & 1 == 1;
+                    d[0x7D..0x7F].fill(if on { 0xFF } else { 0 });
+                    d[0x7F] = d[0x7F] & 15 | if on { 0xF0 } else { 0 };
+                }
+                d[0x78] = d[0x79..0x80].iter().fold(5, |s: u8, b| s.wrapping_add((b >> 4) + (b & 15)));
+            }
         }),
         "ptcg" => Checksum::Touched(|d, at| {
             // The highest bit is for a card that was never owned; the others make the album's count.
@@ -551,6 +633,10 @@ fn seal(d: &mut [u8], key: &str, bases: &[usize]) {
                 let sum = super::borderlands::crc32(&d[..0xC67C]);
                 put(d, 0xC67C, &sum.to_be_bytes());
             }
+            "dkr" => {
+                let sum = racing_sum(d, at + 2, at + 0x28).to_be_bytes();
+                put(d, at, &sum);
+            }
             "ptcg" => {
                 let sum = byte_sum(d, 0x5808, 0x58BB).to_le_bytes();
                 put(d, 0x5804, &sum);
@@ -649,6 +735,13 @@ mod tests {
                 let sum = crate::fmt::borderlands::crc32(&d[..0xC67C]);
                 put(&mut d, 0xC67C, &sum.to_be_bytes());
             }
+            "dkr" => {
+                d.resize(0x800, 0);
+                d[..0x200].fill(0xFF);
+                d[0x28..0x50].fill(0);
+                d[0x29] = 5;
+                put(&mut d, 0x78, &[8, 0, 0, 0, 3, 0, 0, 0]);
+            }
             "ptcg" => {
                 d.resize(0x8000, 0x80);
                 d[0x2000..0x5808].fill(0x80);
@@ -738,6 +831,25 @@ mod tests {
             assert_eq!(game(&d).map(|g| g.1), Some(*kind), "{key}");
             edits(&d, key);
         }
+    }
+
+    #[test]
+    fn diddy_kong_racing_counts_its_balloons() {
+        let mut doc = parse(&sample("dkr")).unwrap();
+        for (p, v) in [
+            ("Races/Dino Domain: Ancient Lake", "Silver coins too"),
+            ("Races/Future Fun Land: Star City", "Won"),
+            ("Bosses and T.T./Sherbet Island: Boss race 2", "Won"),
+            ("Bosses and T.T./Dino Domain: Fire Mountain", "Won"),
+        ] {
+            doc.set(&format!("/{p}/Slot 2"), v.into()).unwrap();
+        }
+        let d = doc.to_bytes().unwrap();
+        let s = &d[0x28..0x50];
+        // Three balloons, two in the first world and one in the last, and a piece of each amulet.
+        assert_eq!((s[0xE], s[0xF], s[0x13] & 0x3F), (3 << 1, 2 << 2, 1 << 3 | 1));
+        assert_eq!(u16::from_be_bytes([s[0x12], s[0x13]]) >> 6 & 15, 1);
+        assert_eq!((s[0xC] & 7, s[0xD]), (1, 0));
     }
 
     /// A file that ends right after the marks of a game's slots.

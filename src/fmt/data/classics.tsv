@@ -32,6 +32,10 @@
 =mp1.boardStatus	1:Unlocked
 =mp2.booleanUnlocked	1:Unlocked
 =ptcg.booleanUnlocked	1:Unlocked
+=dkr.races	0:-	1:Played	2:Won	3:Silver coins too
+=dkr.bosses	0:-	1:Played	2:Won
+=dkr.keys	1:Obtained
+=dkr.trophies	0:-	1:Bronze	2:Silver	3:Gold
 ll	Status	Deaths	45c	385	c16	0	999	
 ll	Status	Thefts	473	385	u8	0	255	
 ll	Status	Hearts	460	385	u8	1	14	
@@ -4084,3 +4088,60 @@ ptcg	Cards	Lightning Energy	4104	0	n0.7	0	99
 ptcg	Cards	Fighting Energy	4105	0	n0.7	0	99	
 ptcg	Cards	Psychic Energy	4106	0	n0.7	0	99	
 ptcg	Cards	Double Colorless Energy	4107	0	n0.7	0	99	
+dkr	Races	Dino Domain: Ancient Lake	2	28	n0.2	0	3	dkr.races
+dkr	Races	Dino Domain: Fossil Canyon	2	28	n4.2	0	3	dkr.races
+dkr	Races	Dino Domain: Jungle Falls	7	28	n6.2	0	3	dkr.races
+dkr	Races	Dino Domain: Hot Top Volcano	3	28	n4.2	0	3	dkr.races
+dkr	Races	Sherbet Island: Whale Bay	3	28	n2.2	0	3	dkr.races
+dkr	Races	Sherbet Island: Pirate Lagoon	2	28	n2.2	0	3	dkr.races
+dkr	Races	Sherbet Island: Crescent Island	4	28	n6.2	0	3	dkr.races
+dkr	Races	Sherbet Island: Treasure Caves	7	28	n4.2	0	3	dkr.races
+dkr	Races	Snowflake Mountain: Everfrost Peak	4	28	n2.2	0	3	dkr.races
+dkr	Races	Snowflake Mountain: Walrus Cove	3	28	n6.2	0	3	dkr.races
+dkr	Races	Snowflake Mountain: Snowball Valley	3	28	n0.2	0	3	dkr.races
+dkr	Races	Snowflake Mountain: Frosty Village	6	28	n0.2	0	3	dkr.races
+dkr	Races	Dragon Forest: Boulder Canyon	5	28	n2.2	0	3	dkr.races
+dkr	Races	Dragon Forest: Greenwood Village	5	28	n4.2	0	3	dkr.races
+dkr	Races	Dragon Forest: Windmill Plains	5	28	n0.2	0	3	dkr.races
+dkr	Races	Dragon Forest: Haunted Woods	7	28	n2.2	0	3	dkr.races
+dkr	Races	Future Fun Land: Spacedust Alley	5	28	n6.2	0	3	dkr.races
+dkr	Races	Future Fun Land: Darkmoon Caverns	7	28	n0.2	0	3	dkr.races
+dkr	Races	Future Fun Land: Star City	8	28	n6.2	0	3	dkr.races
+dkr	Races	Future Fun Land: Spaceport Alpha	4	28	n0.2	0	3	dkr.races
+dkr	Bosses and T.T.	Lighthouse: Wizpig	8	28	n4.2	0	2	dkr.bosses
+dkr	Bosses and T.T.	Dino Domain: Boss race 1	8	28	n2.2	0	2	dkr.bosses
+dkr	Bosses and T.T.	Dino Domain: Boss race 2	9	28	n4.2	0	2	dkr.bosses
+dkr	Bosses and T.T.	Dino Domain: Fire Mountain	4	28	n4.2	0	2	dkr.bosses
+dkr	Bosses and T.T.	Sherbet Island: Boss race 1	8	28	n0.2	0	2	dkr.bosses
+dkr	Bosses and T.T.	Sherbet Island: Boss race 2	9	28	n0.2	0	2	dkr.bosses
+dkr	Bosses and T.T.	Sherbet Island: Darkwater Beach	6	28	n4.2	0	2	dkr.bosses
+dkr	Bosses and T.T.	Snowflake Mountain: Boss race 1	2	28	n6.2	0	2	dkr.bosses
+dkr	Bosses and T.T.	Snowflake Mountain: Boss race 2	9	28	n2.2	0	2	dkr.bosses
+dkr	Bosses and T.T.	Snowflake Mountain: Icicle Pyramid	6	28	n2.2	0	2	dkr.bosses
+dkr	Bosses and T.T.	Dragon Forest: Boss race 1	9	28	n6.2	0	2	dkr.bosses
+dkr	Bosses and T.T.	Dragon Forest: Boss race 2	a	28	n6.2	0	2	dkr.bosses
+dkr	Bosses and T.T.	Dragon Forest: Smokey Castle	6	28	n6.2	0	2	dkr.bosses
+dkr	Bosses and T.T.	Future Fun Land: Wizpig	a	28	n4.2	0	2	dkr.bosses
+dkr	Unlocks	Adventure Two	7f	0	b0	0	0	
+dkr	Unlocks	Drumstick	7f	0	b1	0	0	
+dkr	Unlocks	T.T.	7d	0	b0	0	0	
+dkr	Found	Future Fun Land open	24	28	b0	0	0	
+dkr	Found	Balloon near Dino Domain	14	28	b2	0	0	
+dkr	Found	Balloon near Wizpig head	14	28	b6	0	0	
+dkr	Found	Balloon above water near Sherbet Island	15	28	b2	0	0	
+dkr	Found	Balloon among trees near Sherbet Island	15	28	b6	0	0	
+dkr	Found	Taj: car challenge won	a	28	b1	0	0	
+dkr	Found	Taj: hover challenge won	a	28	b2	0	0	
+dkr	Found	Taj: plane challenge won	a	28	b3	0	0	
+dkr	Found	Taj: car challenge balloon	15	28	b3	0	0	
+dkr	Found	Taj: hover challenge balloon	14	28	b3	0	0	
+dkr	Found	Taj: plane challenge balloon	14	28	b4	0	0	
+dkr	Keys	Dino Domain	20	28	b1	0	0	dkr.keys
+dkr	Trophies	Dino Domain	c	28	n4.2	0	3	dkr.trophies
+dkr	Keys	Sherbet Island	20	28	b2	0	0	dkr.keys
+dkr	Trophies	Sherbet Island	c	28	n6.2	0	3	dkr.trophies
+dkr	Keys	Snowflake Mountain	20	28	b3	0	0	dkr.keys
+dkr	Trophies	Snowflake Mountain	b	28	n0.2	0	3	dkr.trophies
+dkr	Keys	Dragon Forest	20	28	b4	0	0	dkr.keys
+dkr	Trophies	Dragon Forest	b	28	n2.2	0	3	dkr.trophies
+dkr	Trophies	Future Fun Land	b	28	n4.2	0	3	dkr.trophies

@@ -188,6 +188,7 @@ pub static SPECS: &[Spec] = &[
     PARTY1,
     PARTY2,
     PTCG,
+    DKR,
     COTM,
     HOD,
     AOS,

@@ -380,3 +380,24 @@ pub const PTCG: Spec = Spec {
         Table { title: "Cards", path: "/Cards", name: &[], only: &[], names: &[], cols: &[("Owned", "/Value")] },
     ],
 };
+
+pub const DKR: Spec = Spec {
+    name: "Diddy Kong Racing",
+    tab: "Adventure",
+    accent: (200, 110, 40),
+    kind: Some(crate::fmt::classics::DKR),
+    markers: &[],
+    subtitle: "An emulator's save file. Every slot in use has its own panel, and its own column in the lists.",
+    tiles: &[],
+    sections: &[
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: "Races", path: "/Races", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3")] },
+        Table { title: "Bosses and T.T.", path: "/Bosses and T.T.", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3")] },
+        Table { title: "Unlocks", path: "/Unlocks", name: &[], only: &[], names: &[], cols: &[("Unlocked", "/Value")] },
+        Table { title: "Found", path: "/Found", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3")] },
+        Table { title: "Keys", path: "/Keys", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3")] },
+        Table { title: "Trophies", path: "/Trophies", name: &[], only: &[], names: &[], cols: &[("Slot 1", "/Slot 1"), ("Slot 2", "/Slot 2"), ("Slot 3", "/Slot 3")] },
+    ],
+};
