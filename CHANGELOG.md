@@ -27,7 +27,10 @@
 - Persona 3 and Persona 3 FES (PlayStation 2): new screen for yen, levels, the party, Personas and their skills, items, equipment and Social Links.
 - Fire Emblem: Path of Radiance: new screen for funds, characters, stat gains, weapon experience, equipment and the convoy.
 - Fire Emblem: The Blazing Blade: edit weapon experience, equipment and Merlinus's stock.
-- Game Boy Advance saves of Castlevania: Aria of Sorrow and Harmony of Dissonance no longer open on the Hitman: Blood Money screen.
+- Dragon Quest Builders 2: item changes in the pockets and the bag save again.
+- Dynasty Warriors 7 and Inscryption: some edits that were refused when saving now go through.
+- Castlevania saves from the Game Boy Advance no longer open as Hitman: Blood Money.
+- Zipped saves and large saves such as King's Bounty II open faster.
 - Starbound: add any item to your bags by name, learn techs and recipes, and pick which techs to use.
 - Kenshi: change faction relations, learn research, set weapon and armour grades, and put items into backpacks.
 - Oxygen Not Included: the map now opens for colonies where it said it couldn't be read.

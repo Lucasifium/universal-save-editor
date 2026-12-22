@@ -331,8 +331,28 @@ impl std::fmt::Debug for PtrMap {
 impl<P: AsRef<str>> FromIterator<(P, usize)> for PtrMap {
     fn from_iter<I: IntoIterator<Item = (P, usize)>>(iter: I) -> Self {
         let mut m = Self::new();
+        // Readers list the pointers of one container after another: the steps a pointer shares
+        // with the one before it are taken from there, each as (where its text ends, step).
+        let mut before = String::new();
+        let mut steps: Vec<(usize, u32)> = vec![];
         for (p, v) in iter {
-            m.insert_str(p.as_ref(), v);
+            let p = p.as_ref();
+            if !p.is_empty() && !p.starts_with('/') {
+                continue;
+            }
+            let same = p.bytes().zip(before.bytes()).take_while(|(a, b)| a == b).count();
+            let shared = steps.iter().take_while(|s| s.0 <= same && matches!(p.as_bytes().get(s.0), None | Some(b'/'))).count();
+            steps.truncate(shared);
+            let (mut at, mut node) = steps.last().copied().unwrap_or((0, ROOT));
+            while at < p.len() {
+                let end = p[at + 1..].find('/').map_or(p.len(), |n| at + 1 + n);
+                node = m.child_or_add(node, &p[at + 1..end]);
+                steps.push((end, node));
+                at = end;
+            }
+            m.set(node, v);
+            before.clear();
+            before.push_str(p);
         }
         m
     }
@@ -371,6 +391,11 @@ mod tests {
             assert_eq!(m.get(p), None, "{p}");
         }
         assert_eq!(m.iter().collect::<HashMap<_, _>>(), text);
+        // In whatever order they come, and the last number given to a pointer stays.
+        let mut list: Vec<(&str, usize)> = PTRS.iter().map(|p| (*p, 100)).chain(PTRS.iter().copied().zip(0..)).chain([("not a pointer", 7)]).collect();
+        assert_eq!(list.iter().copied().collect::<PtrMap>(), m);
+        list[PTRS.len()..].reverse();
+        assert_eq!(list.into_iter().collect::<PtrMap>(), m);
         // Changing a copy leaves the first as it was.
         let mut copy = m.clone();
         assert_eq!(copy, m);
