@@ -4039,9 +4039,6 @@ First village: stored resources
 Food
 = 食物
 
-GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>: health, level, experience, money, recovery items and materials of each used slot. Slot checksums are written again on save.
-= 來自 Documents\My Games\NieR Replicant ver.1.22474487139...\Steam\<account> 的 GAMEDATA：每個已使用存檔位的生命值、等級、經驗、金錢、恢復道具和素材。儲存時會重新寫入存檔位的總和檢查碼。
-
 Gadgets unlocked
 = 已解鎖的裝置
 
@@ -4471,20 +4468,11 @@ Item limit
 Kaine 1: materials
 = Kaine 1: 素材
 
-Kaine 1: recovery items
-= Kaine 1: 恢復道具
-
 Kaine 2: materials
 = Kaine 2: 素材
 
-Kaine 2: recovery items
-= Kaine 2: 恢復道具
-
 Kaine 3: materials
 = Kaine 3: 素材
-
-Kaine 3: recovery items
-= Kaine 3: 恢復道具
 
 Karma
 = 業力
@@ -4558,26 +4546,14 @@ Money gain
 NieR (after ending D): materials
 = NieR (結局D之後): 素材
 
-NieR (after ending D): recovery items
-= NieR (結局D之後): 恢復道具
-
 NieR 1: materials
 = NieR 1: 素材
-
-NieR 1: recovery items
-= NieR 1: 恢復道具
 
 NieR 2: materials
 = NieR 2: 素材
 
-NieR 2: recovery items
-= NieR 2: 恢復道具
-
 NieR 3: materials
 = NieR 3: 素材
-
-NieR 3: recovery items
-= NieR 3: 恢復道具
 
 Pickup range
 = 拾取範圍
@@ -4800,9 +4776,6 @@ Each custom character's level, experience, attribute points and the six attribut
 
 RQProfile.sav from %LOCALAPPDATA%\\RoboQuest\\Saved\\SaveGames. Wrenches, difficulty, class and statistics.
 = 來自 %LOCALAPPDATA%\RoboQuest\Saved\SaveGames 的 RQProfile.sav。扳手、難度、職業和統計。
-
-Raises every material this slot already holds (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries.
-= 將此存檔位已有的所有素材（植物、礦石、動物部位、機械零件、廢料）提高到 99，即遊戲的攜帶上限。
 
 Red orbs
 = 紅色寶珠
@@ -15496,9 +15469,6 @@ Hyper modes
 
 INT
 = INT
-
-Ichiban
-= Ichiban
 
 In the party
 = 在隊伍中
@@ -29193,9 +29163,6 @@ Game screen: health, food, water, sleep, the five skills and the day count. Chec
 Game screen: health, hunger, sanity, temperature, time alive and the day count. The base64 and zlib wrapper is removed and put back, and the Lua text inside is edited by name (the whole world opens for Tree editing; profile opens as JSON). Checked on a public save
 = 遊戲畫面：生命值、飢餓值、理智、體溫、存活時間和天數。base64 和 zlib 外層會被去除並重新套上，其中的 Lua 文字按名稱編輯（整個世界可在樹狀檢視中編輯；profile 以 JSON 開啟）。已在公開存檔上檢查
 
-Game screen: health, level, experience and money of each used slot, plus recovery items and materials with a Max crafting materials button (99 each). Slot checksums are written again on save. Checked on a public save
-= 遊戲畫面：每個已使用存檔位的生命值、等級、經驗和金錢，以及恢復道具和材料（帶有「製作材料拉滿」按鈕，每種 99）。儲存時會重新寫入存檔位的總和檢查碼。已在公開存檔上檢查
-
 Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (checked on a real early-access save; needs the compression library of any installed game, the same way the game reads it)
 = 遊戲畫面：生命值、氧氣、食物和水及其上限、玩家物品欄以及每個儲物櫃、載具和儲存容器，在存檔中就地修改（已在真實的搶先體驗存檔上檢查；需要任一已安裝遊戲自帶的 壓縮庫，與遊戲讀取它的方式相同）
 
@@ -30822,8 +30789,8 @@ Close the world in Terraria (go back to the title screen) before saving, or the 
 Coins. Tried in the game on a save from the end of a mission. Back up the save first: runes, rewire tools and elixirs aren't located yet.
 = 金幣。已在遊戲中用任務結束時的存檔試過。請先備份存檔：符文、重連工具和靈藥尚未定位。
 
-Colonists' skills and passions and every silver stack can be changed. The rest of this (very large) save is kept as it is.
-= 可以更改殖民者的技能和熱情以及每一堆白銀。此（非常大的）存檔的其餘部分保持原樣。
+Colonists' skills and passions, research and every silver stack can be changed. The rest of this (very large) save is kept as it is.
+= 可以更改殖民者的技能和熱情、研究以及每一堆白銀。此（非常大的）存檔的其餘部分保持原樣。
 
 Decrypted for you; the save's MD5 is worked out again and it is encrypted again on save. Edit values with Value search.
 = 已為你解密；儲存時會重新計算存檔的 MD5 並再次加密。請用「數值搜尋」編輯數值。
@@ -40800,6 +40767,15 @@ e.g. scroll, potion
 = 還有 {0} 個在編輯器的清單中沒有名稱。
 
 # src/game_ui/dashboards.rs (RimWorld traits, needs, health)
+
+Project
+= 專案
+
+Now researching: {0}
+= 正在研究：{0}
+
+A project is finished when its points reach its cost, shown in the game's Research tab.
+= 點數達到遊戲研究頁面中顯示的所需點數時，專案即完成。
 No traits.
 = 沒有特質。
 
@@ -40944,6 +40920,30 @@ Magic and abilities
 
 Learn all magic
 = 學會全部魔法
+
+Raises every material (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries. Ones this slot doesn't have yet are added too.
+= 將所有素材（植物、礦石、動物部位、機械零件、廢料）提高到 99，即遊戲的上限。此存檔位尚未擁有的素材也會新增。
+
+Seeds and crops
+= 種子和作物
+
+Bait and fish
+= 魚餌和魚
+
+Pick a level for a weapon you don't have to add it. Weapons you own can't be taken away.
+= 為你沒有的武器選擇等級即可新增。已擁有的武器無法移除。
+
+Game screen: health, level, experience and money of each used slot, every weapon and its level, recovery items, seeds, crops, bait, fish and materials, with a Max crafting materials button (99 each)
+= 遊戲畫面：每個已使用存檔位的生命值、等級、經驗和金錢，所有武器及其等級，恢復道具、種子、作物、魚餌、魚和素材，並有將素材提升到上限（各 99）的按鈕
+
+GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>: health, level, experience, money, weapons, items, seeds, crops, bait and fish of each used slot.
+= 來自 Documents\My Games\NieR Replicant ver.1.22474487139...\Steam\<account> 的 GAMEDATA：每個已使用存檔位的生命值、等級、經驗、金錢、武器、道具、種子、作物、魚餌和魚。
+
+Raises the lumber, cloth, metals, glass, plastics, hides, stones, nails and wire in the bag to 500, the most it holds of each. High-density Metal, gems, ingots, insects and key items are left alone.
+= 將背包中的木材、布料、金屬、玻璃、塑膠、皮革、石頭、釘子和鐵絲提升到 500，即每種的上限。High-density Metal、寶石、金屬錠、昆蟲和關鍵物品不變。
+
+What the party carries, up to the most the bag holds of each. Items in the item box, gear and key items aren't in this list.
+= 隊伍隨身攜帶的物品，每種可設到背包上限。道具箱裡的物品、裝備和關鍵物品不在此清單中。
 
 A PC save (data000.sav and the other slots).
 = PC 存檔（data000.sav 及其他欄位）。

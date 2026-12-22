@@ -4039,9 +4039,6 @@ First village: stored resources
 Food
 = 食料
 
-GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>: health, level, experience, money, recovery items and materials of each used slot. Slot checksums are written again on save.
-= Documents\My Games\NieR Replicant ver.1.22474487139...\Steam\<account> の GAMEDATA：使用中の各スロットの体力、レベル、経験値、お金、回復アイテム、素材。スロットのチェックサムは保存時に書き直されます。
-
 Gadgets unlocked
 = 解放したガジェット
 
@@ -4471,20 +4468,11 @@ Item limit
 Kaine 1: materials
 = Kaine 1: 素材
 
-Kaine 1: recovery items
-= Kaine 1: 回復アイテム
-
 Kaine 2: materials
 = Kaine 2: 素材
 
-Kaine 2: recovery items
-= Kaine 2: 回復アイテム
-
 Kaine 3: materials
 = Kaine 3: 素材
-
-Kaine 3: recovery items
-= Kaine 3: 回復アイテム
 
 Karma
 = カルマ
@@ -4558,26 +4546,14 @@ Money gain
 NieR (after ending D): materials
 = NieR (エンディングD後): 素材
 
-NieR (after ending D): recovery items
-= NieR (エンディングD後): 回復アイテム
-
 NieR 1: materials
 = NieR 1: 素材
-
-NieR 1: recovery items
-= NieR 1: 回復アイテム
 
 NieR 2: materials
 = NieR 2: 素材
 
-NieR 2: recovery items
-= NieR 2: 回復アイテム
-
 NieR 3: materials
 = NieR 3: 素材
-
-NieR 3: recovery items
-= NieR 3: 回復アイテム
 
 Pickup range
 = 取得範囲
@@ -4800,9 +4776,6 @@ Each custom character's level, experience, attribute points and the six attribut
 
 RQProfile.sav from %LOCALAPPDATA%\\RoboQuest\\Saved\\SaveGames. Wrenches, difficulty, class and statistics.
 = %LOCALAPPDATA%\RoboQuest\Saved\SaveGames の RQProfile.sav。レンチ、難易度、クラス、統計。
-
-Raises every material this slot already holds (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries.
-= このスロットが既に持つ素材（植物、鉱石、動物の部位、機械部品、がらくた）をすべてゲームの上限である99にします。
 
 Red orbs
 = 赤オーブ
@@ -15488,9 +15461,6 @@ Hyper modes
 
 INT
 = INT
-
-Ichiban
-= Ichiban
 
 In the party
 = パーティ内
@@ -29193,9 +29163,6 @@ Game screen: health, food, water, sleep, the five skills and the day count. Chec
 Game screen: health, hunger, sanity, temperature, time alive and the day count. The base64 and zlib wrapper is removed and put back, and the Lua text inside is edited by name (the whole world opens for Tree editing; profile opens as JSON). Checked on a public save
 = ゲーム画面: 体力、空腹度、正気度、気温、生存時間、日数。base64 と zlib のラップは取り除かれ、保存時に元に戻されます。中の Lua テキストは名前で編集します (ワールド全体はツリー編集で開き、profile は JSON として開きます)。公開セーブで確認済みですが
 
-Game screen: health, level, experience and money of each used slot, plus recovery items and materials with a Max crafting materials button (99 each). Slot checksums are written again on save. Checked on a public save
-= ゲーム画面: 使用中の各スロットの体力、レベル、経験値、所持金、さらに回復アイテムと素材 (各 99 まで増やす「クラフト素材を最大に」ボタン付き)。スロットのチェックサムは保存時に書き直されます。公開セーブで確認済みですが
-
 Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (checked on a real early-access save; needs the compression library of any installed game, the same way the game reads it)
 = ゲーム画面: 体力、酸素、食料、水とそれぞれの最大値、プレイヤーのインベントリとすべてのロッカー、ビークル、収納コンテナー。セーブ内でその場で変更します (実際のアーリーアクセスのセーブで確認済み。ゲームが読み込むのと同じ方法で、インストール済みの任意のゲームの 圧縮ライブラリが必要です)
 
@@ -30822,8 +30789,8 @@ Close the world in Terraria (go back to the title screen) before saving, or the 
 Coins. Tried in the game on a save from the end of a mission. Back up the save first: runes, rewire tools and elixirs aren't located yet.
 = コイン。ミッション終了時のセーブでゲーム内で試しました。先にセーブのバックアップを取ってください。ルーン、リワイヤツール、エリクサーはまだ場所が特定されていません。
 
-Colonists' skills and passions and every silver stack can be changed. The rest of this (very large) save is kept as it is.
-= 入植者のスキルと情熱、およびすべての銀のスタックを変更できます。この（非常に大きな）セーブの残りはそのまま保持されます。
+Colonists' skills and passions, research and every silver stack can be changed. The rest of this (very large) save is kept as it is.
+= 入植者のスキルと情熱、研究、およびすべての銀のスタックを変更できます。この（非常に大きな）セーブの残りはそのまま保持されます。
 
 Decrypted for you; the save's MD5 is worked out again and it is encrypted again on save. Edit values with Value search.
 = 復号済みです。セーブの MD5 は再計算され、保存時に再び暗号化されます。値は「値の検索」で編集してください。
@@ -40795,6 +40762,15 @@ e.g. scroll, potion
 = エディターのリストに名前のないものがあと {0} 件。
 
 # src/game_ui/dashboards.rs (RimWorld traits, needs, health)
+
+Project
+= プロジェクト
+
+Now researching: {0}
+= 研究中: {0}
+
+A project is finished when its points reach its cost, shown in the game's Research tab.
+= プロジェクトは、ポイントがゲームの研究タブに表示されるコストに達すると完了します。
 No traits.
 = 特性はありません。
 
@@ -40939,6 +40915,30 @@ Magic and abilities
 
 Learn all magic
 = 魔法をすべて習得
+
+Raises every material (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries. Ones this slot doesn't have yet are added too.
+= すべての素材（植物、鉱石、動物の部位、機械部品、がらくた）をゲームの上限である99にします。このスロットがまだ持っていない素材も追加されます。
+
+Seeds and crops
+= 種と作物
+
+Bait and fish
+= エサと魚
+
+Pick a level for a weapon you don't have to add it. Weapons you own can't be taken away.
+= 持っていない武器はレベルを選ぶと追加されます。持っている武器を外すことはできません。
+
+Game screen: health, level, experience and money of each used slot, every weapon and its level, recovery items, seeds, crops, bait, fish and materials, with a Max crafting materials button (99 each)
+= ゲーム画面：使用中の各スロットの体力、レベル、経験値、お金、すべての武器とそのレベル、回復アイテム、種、作物、エサ、魚、素材。素材を最大（各99）にするボタンつき
+
+GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>: health, level, experience, money, weapons, items, seeds, crops, bait and fish of each used slot.
+= Documents\My Games\NieR Replicant ver.1.22474487139...\Steam\<account> の GAMEDATA：使用中の各スロットの体力、レベル、経験値、お金、武器、アイテム、種、作物、エサ、魚。
+
+Raises the lumber, cloth, metals, glass, plastics, hides, stones, nails and wire in the bag to 500, the most it holds of each. High-density Metal, gems, ingots, insects and key items are left alone.
+= 持ち物の木材、布、金属、ガラス、プラスチック、皮、石、釘、針金をそれぞれ上限の500にします。High-density Metal、宝石、インゴット、虫、大事なものは変更しません。
+
+What the party carries, up to the most the bag holds of each. Items in the item box, gear and key items aren't in this list.
+= パーティーの持ち物です。それぞれ所持上限まで設定できます。アイテムボックスの中身、装備、大事なものはこの一覧にありません。
 
 A PC save (data000.sav and the other slots).
 = PC版のセーブ（data000.sav とほかのスロット）。

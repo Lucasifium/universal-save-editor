@@ -4039,9 +4039,6 @@ First village: stored resources
 Food
 = Comida
 
-GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>: health, level, experience, money, recovery items and materials of each used slot. Slot checksums are written again on save.
-= GAMEDATA de Documents\My Games\NieR Replicant ver.1.22474487139...\Steam\<account>: saúde, nível, experiência, dinheiro, itens de recuperação e materiais de cada slot usado. As somas de verificação dos slots são gravadas de novo ao salvar.
-
 Gadgets unlocked
 = Gadgets desbloqueados
 
@@ -4471,20 +4468,11 @@ Item limit
 Kaine 1: materials
 = Kaine 1: Materiais
 
-Kaine 1: recovery items
-= Kaine 1: Itens de recuperação
-
 Kaine 2: materials
 = Kaine 2: Materiais
 
-Kaine 2: recovery items
-= Kaine 2: Itens de recuperação
-
 Kaine 3: materials
 = Kaine 3: Materiais
-
-Kaine 3: recovery items
-= Kaine 3: Itens de recuperação
 
 Karma
 = Carma
@@ -4558,26 +4546,14 @@ Money gain
 NieR (after ending D): materials
 = NieR (após o final D): Materiais
 
-NieR (after ending D): recovery items
-= NieR (após o final D): Itens de recuperação
-
 NieR 1: materials
 = NieR 1: Materiais
-
-NieR 1: recovery items
-= NieR 1: Itens de recuperação
 
 NieR 2: materials
 = NieR 2: Materiais
 
-NieR 2: recovery items
-= NieR 2: Itens de recuperação
-
 NieR 3: materials
 = NieR 3: Materiais
-
-NieR 3: recovery items
-= NieR 3: Itens de recuperação
 
 Pickup range
 = Alcance de coleta
@@ -4800,9 +4776,6 @@ Each custom character's level, experience, attribute points and the six attribut
 
 RQProfile.sav from %LOCALAPPDATA%\\RoboQuest\\Saved\\SaveGames. Wrenches, difficulty, class and statistics.
 = RQProfile.sav de %LOCALAPPDATA%\RoboQuest\Saved\SaveGames. Chaves inglesas, dificuldade, classe e estatísticas.
-
-Raises every material this slot already holds (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries.
-= Aumenta para 99, o máximo do jogo, todos os materiais que este slot já tem (plantas, minérios, partes de animais, peças de máquinas, sucata).
 
 Red orbs
 = Orbes vermelhos
@@ -15570,9 +15543,6 @@ Hyper modes
 
 INT
 = INT
-
-Ichiban
-= Ichiban
 
 In the party
 = No grupo
@@ -29204,9 +29174,6 @@ Game screen: health, food, water, sleep, the five skills and the day count. Chec
 Game screen: health, hunger, sanity, temperature, time alive and the day count. The base64 and zlib wrapper is removed and put back, and the Lua text inside is edited by name (the whole world opens for Tree editing; profile opens as JSON). Checked on a public save
 = Tela do jogo: saúde, fome, sanidade, temperatura, tempo de vida e a contagem de dias. O invólucro base64 e zlib é removido e recolocado, e o texto Lua dentro dele é editado por nome (o mundo inteiro abre para edição na Árvore; profile abre como JSON). Verificado em um save público
 
-Game screen: health, level, experience and money of each used slot, plus recovery items and materials with a Max crafting materials button (99 each). Slot checksums are written again on save. Checked on a public save
-= Tela do jogo: saúde, nível, experiência e dinheiro de cada slot usado, além de itens de recuperação e materiais com um botão Materiais de criação no máximo (99 de cada). Os checksums dos slots são gravados de novo ao salvar. Verificado em um save público
-
 Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (checked on a real early-access save; needs the compression library of any installed game, the same way the game reads it)
 = Tela do jogo: saúde, oxigênio, comida e água com seus máximos, o inventário do jogador e cada armário, veículo e contêiner de armazenamento, alterados no próprio arquivo do save (verificado em um save real de acesso antecipado; precisa da biblioteca de compressão de qualquer jogo instalado, do mesmo modo que o jogo a lê)
 
@@ -30836,8 +30803,8 @@ Close the world in Terraria (go back to the title screen) before saving, or the 
 Coins. Tried in the game on a save from the end of a mission. Back up the save first: runes, rewire tools and elixirs aren't located yet.
 = Moedas. Testado no jogo com um save do fim de uma missão. Faça um backup do save antes: runas, ferramentas de rewire e elixires ainda não foram localizados.
 
-Colonists' skills and passions and every silver stack can be changed. The rest of this (very large) save is kept as it is.
-= As habilidades e paixões dos colonos e cada pilha de prata podem ser alteradas. O resto deste save (muito grande) é mantido como está.
+Colonists' skills and passions, research and every silver stack can be changed. The rest of this (very large) save is kept as it is.
+= As habilidades e paixões dos colonos, a pesquisa e cada pilha de prata podem ser alteradas. O resto deste save (muito grande) é mantido como está.
 
 Decrypted for you; the save's MD5 is worked out again and it is encrypted again on save. Edit values with Value search.
 = Descriptografado para você; o MD5 do save é calculado de novo e ele é criptografado de novo ao salvar. Edite valores com a Busca de valores.
@@ -40807,6 +40774,15 @@ e.g. scroll, potion
 = Mais {0} sem nome na lista do editor.
 
 # src/game_ui/dashboards.rs (RimWorld traits, needs, health)
+
+Project
+= Projeto
+
+Now researching: {0}
+= Pesquisa atual: {0}
+
+A project is finished when its points reach its cost, shown in the game's Research tab.
+= Um projeto termina quando seus pontos atingem o custo mostrado na aba de pesquisa do jogo.
 No traits.
 = Sem traços.
 
@@ -40951,6 +40927,30 @@ Magic and abilities
 
 Learn all magic
 = Aprender todas as magias
+
+Raises every material (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries. Ones this slot doesn't have yet are added too.
+= Aumenta para 99, o máximo do jogo, todos os materiais (plantas, minérios, partes de animais, peças de máquinas, sucata). Os que este slot ainda não tem também são adicionados.
+
+Seeds and crops
+= Sementes e colheitas
+
+Bait and fish
+= Iscas e peixes
+
+Pick a level for a weapon you don't have to add it. Weapons you own can't be taken away.
+= Escolha um nível para uma arma que você não tem para adicioná-la. As armas que você possui não podem ser retiradas.
+
+Game screen: health, level, experience and money of each used slot, every weapon and its level, recovery items, seeds, crops, bait, fish and materials, with a Max crafting materials button (99 each)
+= Tela do jogo: saúde, nível, experiência e dinheiro de cada slot usado, todas as armas e seus níveis, itens de recuperação, sementes, colheitas, iscas, peixes e materiais, com um botão que põe os materiais no máximo (99 de cada)
+
+GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>: health, level, experience, money, weapons, items, seeds, crops, bait and fish of each used slot.
+= GAMEDATA de Documents\My Games\NieR Replicant ver.1.22474487139...\Steam\<account>: saúde, nível, experiência, dinheiro, armas, itens, sementes, colheitas, iscas e peixes de cada slot usado.
+
+Raises the lumber, cloth, metals, glass, plastics, hides, stones, nails and wire in the bag to 500, the most it holds of each. High-density Metal, gems, ingots, insects and key items are left alone.
+= Aumenta para 500, o máximo da bolsa, a madeira, o tecido, os metais, o vidro, os plásticos, os couros, as pedras, os pregos e o arame. High-density Metal, gemas, lingotes, insetos e itens-chave não são alterados.
+
+What the party carries, up to the most the bag holds of each. Items in the item box, gear and key items aren't in this list.
+= O que o grupo carrega, até o máximo de cada item na bolsa. Itens do baú, equipamentos e itens-chave não estão nesta lista.
 
 A PC save (data000.sav and the other slots).
 = Um save de PC (data000.sav e os outros espaços).

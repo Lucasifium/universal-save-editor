@@ -476,6 +476,7 @@ pub mod cairn;
 pub mod rgg;
 pub mod yakuza0;
 pub mod kiwami;
+pub mod yakuza7_items;
 pub mod yakuza_old;
 pub mod ishin;
 pub mod ffxv;
