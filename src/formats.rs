@@ -755,28 +755,32 @@ pub fn describe(layers: &[Layer], content: &Content) -> String {
 }
 
 /// Same encoding stack? Compares layer kinds only — a rebuilt zip never matches the
-/// original archive byte-for-byte, and that's expected.
+/// original archive byte-for-byte, and that's expected. JSON whose last `Infinity` was edited
+/// away is plain JSON.
 pub fn same_layers(a: &[Layer], b: &[Layer]) -> bool {
     // A packed truck simulator save is written back without its packing.
-    let kinds = |l: &'_ [Layer]| l.iter().filter(|l| !matches!(l, Layer::Scsc)).map(std::mem::discriminant).collect::<Vec<_>>();
+    let kinds = |l: &[Layer]| l.iter().filter(|l| !matches!(l, Layer::Scsc | Layer::NonFinite)).map(std::mem::discriminant).collect::<Vec<_>>();
     kinds(a) == kinds(b)
 }
 
 /// Does the file read back (`check`) hold what was edited (`edited`)? Usually the same data;
 /// after an edit that changes the layout (adding items), the same values wherever both have them;
+/// where the rest is worked out from the editable values, the same editable values;
 /// and after a count is set to 0, everything but the entry that is now empty.
 pub fn verified(check: &Content, edited: &Content) -> bool {
     same_data(check, edited)
-        || matches!((check, edited), (Content::Tree(c), Content::Tree(e)) if e.reshaped() && e.agrees_with(c) || e.emptied_in(c))
+        || matches!((check, edited), (Content::Tree(c), Content::Tree(e)) if e.compared_by_values() && e.agrees_with(c) || e.emptied_in(c))
 }
 
 /// Do two decoded contents carry the same data? Used to verify a save before writing it.
 pub fn same_data(a: &Content, b: &Content) -> bool {
     match (a, b) {
         (Content::Json { value: x, .. }, Content::Json { value: y, .. }) => x == y || same_json(x, y),
-        (Content::Tree(x), Content::Tree(y)) => x.view == y.view,
+        (Content::Tree(x), Content::Tree(y)) => x.view == y.view || same_json(&x.view, &y.view),
         (Content::Text(x), Content::Text(y)) => x == y,
         (Content::Binary(x), Content::Binary(y)) => x == y,
+        // Relaxed JSON is read as plain JSON once an edit took away what made it relaxed.
+        (Content::Tree(t), Content::Json { value, .. }) | (Content::Json { value, .. }, Content::Tree(t)) if t.kind_name == fmt::laxjson::KIND => same_json(&t.view, value),
         // An edit can change how the data is detected (e.g. text that is now valid
         // JSON). That's fine as long as the bytes are identical.
         _ => matches!((a.to_bytes(), b.to_bytes()), (Ok(x), Ok(y)) if x == y),
@@ -4081,6 +4085,26 @@ fn inflate_with_rest(d: &[u8]) -> std::io::Result<(Vec<u8>, &[u8])> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn json_that_stops_being_special_after_an_edit_still_counts_as_the_same() {
+        // The only `Infinity`, and the only comma too many, edited away with the value it's in.
+        let d = decode(br#"{"buff": {"duration": Infinity, "level": 2}}"#);
+        let Content::Json { mut value, layout } = d.content else { panic!() };
+        assert_eq!(d.layers, [Layer::NonFinite]);
+        value["buff"]["duration"] = 30.into();
+        let c = Content::Json { value, layout };
+        let back = decode(&encode(&d.layers, &c).unwrap());
+        assert!(back.layers.is_empty() && same_layers(&back.layers, &d.layers) && verified(&back.content, &c));
+
+        let mut d = decode(b"{\"name\": 'Ann', \"gold\": 5}");
+        let Content::Tree(t) = &mut d.content else { panic!() };
+        t.set("/gold", 7.into()).unwrap();
+        let plain = decode(br#"{"name": "Ann", "gold": 7}"#);
+        assert!(matches!(plain.content, Content::Json { .. }) && verified(&plain.content, &d.content));
+        let other = decode(br#"{"name": "Ann", "gold": 5}"#);
+        assert!(!verified(&other.content, &d.content));
+    }
 
     #[test]
     fn whole_numbers_may_read_back_as_decimal_ones() {

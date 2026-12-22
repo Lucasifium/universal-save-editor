@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- New look: dark navy panels with gold headings, square corners and the Nunito Sans typeface. The light theme follows the same style.
 - Painkiller, Weird West, Lionheart, Dark Sector and Forgive Me Father: new screens.
 - Might and Magic VI and VIII, Little Big Adventure 2, The Sinking City, Terminator: Resistance, Gun and Tony Hawk's American Wasteland: new screens.
 - AMID EVIL, Sacred 2: Fallen Angel and Space Siege: new screens.
@@ -308,6 +309,10 @@
 - Crimsonland: new screen for kills, shots and high scores.
 - Horizon Zero Dawn, RimWorld, Graveyard Keeper, Vintage Story, Moonlighter, Persona 5 Royal, Final Fantasy VIII, Golden Sun: The Lost Age, Hollow Knight: Silksong and Pokémon Scarlet, Violet and Legends: Arceus have a Max crafting materials button. It fills your materials up to the most the game lets you hold.
 - RimWorld: stacks of devilstrand, smokeleaf leaves and psychoid leaves now show under Other resources.
+- Fixed edits that were refused when saving in Super Mario 64, Donkey Kong 64, Ocarina of Time, Majora's Mask, Super Mario Galaxy 2, Paper Mario, The Bouncer, Golden Sun, Fallout 1 and 2, Attack on Titan 3, Persona 4 Golden, Divinity: Original Sin, NieR Replicant, Red Dead Redemption 2, Borderlands 4, Raft and other games. Values that belong together now change together on screen.
+- Dying Light: fixed a wrong number written into the save when a skill tree was at level 1.
+- Elden Ring Nightreign: a new effect on a relic that sits in a vessel can now be saved.
+- Baldur's Gate and other Infinity Engine games: reputation is one list, and an odd value can be changed to a round one.
 
 ## 0.9.16
 

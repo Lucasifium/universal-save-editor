@@ -259,7 +259,7 @@ impl App {
             ui.weak(tr("You can change this any time in Preferences."));
             ui.add_space(8.0);
             ui.horizontal_wrapped(|ui| {
-                let yes = safe_choice(ui.add(egui::Button::new(RichText::new(tr("Yes, tell me")).color(Color32::WHITE)).fill(theme::ACCENT)));
+                let yes = safe_choice(ui.add(egui::Button::new(RichText::new(tr("Yes, tell me")).color(theme::ON_ACCENT)).fill(theme::ACCENT)));
                 if yes.clicked() {
                     answer = Some(true);
                 }
@@ -444,7 +444,7 @@ impl App {
             ui.weak(tr("Either way, whatever is on disk now is backed up before anything is written."));
             ui.add_space(8.0);
             ui.horizontal_wrapped(|ui| {
-                let reload = path.exists().then(|| ui.add(egui::Button::new(RichText::new(tr("Reload the newer file")).color(Color32::WHITE)).fill(theme::ACCENT)).on_hover_text(tr("Open what's on disk now. Your unsaved changes are dropped.")));
+                let reload = path.exists().then(|| ui.add(egui::Button::new(RichText::new(tr("Reload the newer file")).color(theme::ON_ACCENT)).fill(theme::ACCENT)).on_hover_text(tr("Open what's on disk now. Your unsaved changes are dropped.")));
                 if reload.as_ref().is_some_and(|r| r.clicked()) {
                     choice = Some(0);
                 }
@@ -489,7 +489,6 @@ fn strip(ui: &mut egui::Ui, color: Color32, add: impl FnOnce(&mut egui::Ui)) {
     egui::Frame::none()
         .fill(color.gamma_multiply(0.16))
         .stroke(egui::Stroke::new(1.0_f32, color.gamma_multiply(0.6)))
-        .rounding(egui::Rounding::same(6.0))
         .inner_margin(egui::Margin::symmetric(10.0, 6.0))
         .show(ui, |ui| {
             ui.set_width(ui.available_width());

@@ -156,4 +156,10 @@ mod tests {
         assert_eq!(u32::from_le_bytes(out[5 + 0x40..5 + 0x44].try_into().unwrap()), 999_999);
         assert_eq!(out.len(), d.len());
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("profile", &profile(), 30);
+    }
 }

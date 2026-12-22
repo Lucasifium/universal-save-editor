@@ -221,10 +221,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let sh = lay.shift;
     let mut b = Builder::new(d);
     b.field(&["Party", "Gold"], 0x18, Kind::U32);
-    let reps: Vec<(String, u64)> = (1..=20).map(|r| (r.to_string(), r * 10)).collect();
-    if b.pick(&["Party", "Reputation"], 0x54, Kind::U32, &reps).is_none() {
-        b.ranged(&["Party", "Reputation (x10)"], 0x54, Kind::U32, 10, 200);
+    let mut reps: Vec<(String, u64)> = (1..=20).map(|r| (r.to_string(), r * 10)).collect();
+    // The save counts in tenths: one between two whole points is listed as it is.
+    if let Some(now) = u32_at(d, 0x54).filter(|n| n % 10 != 0 || !(10..=200).contains(n)) {
+        reps.push((format!("{}.{}", now / 10, now % 10), now.into()));
     }
+    b.pick(&["Party", "Reputation"], 0x54, Kind::U32, &reps);
     // (The chapter is the CHAPTER global below: a second copy here would go stale when it is edited.)
     // Every global variable: the game's own story counters (quest stages, flags, who has joined).
     if let Some((off, n)) = table(d, 0x38, VAR_SIZE) {
@@ -476,6 +478,19 @@ pub(crate) mod tests {
     }
 
     #[test]
+    fn an_odd_reputation_can_become_a_round_one() {
+        use crate::formats::{verified, Content};
+        let mut d = sample();
+        d[0x54] = 125;
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view.pointer("/Party/Reputation"), Some(&"12.5".into()));
+        doc.set("/Party/Reputation", "20".into()).unwrap();
+        let again = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!(again.view.pointer("/Party/Reputation"), Some(&"20".into()));
+        assert!(verified(&Content::Tree(Box::new(again)), &Content::Tree(Box::new(doc))));
+    }
+
+    #[test]
     fn an_edited_chapter_reads_back_as_edited() {
         let d = sample();
         let mut doc = parse(&d).unwrap();
@@ -492,7 +507,7 @@ pub(crate) mod tests {
         let v = &doc.view;
         assert_eq!(v.pointer("/Party/Gold"), Some(&1234.into()));
         assert_eq!(v.pointer("/Party/Reputation"), Some(&"12".into()));
-                assert_eq!(v.pointer("/Global variables/CHAPTER"), Some(&3.into()));
+        assert_eq!(v.pointer("/Global variables/CHAPTER"), Some(&3.into()));
         assert_eq!(v.pointer("/Party/Game hours"), Some(&10.into()));
         // Sorted by portrait slot: the protagonist first.
         let names: Vec<&String> = v["Party members"].as_object().unwrap().keys().collect();
@@ -581,5 +596,11 @@ pub(crate) mod tests {
             assert_eq!(again.view, doc.view);
             println!("{kind}: unchanged round trip, gold and Dexterity edits read back");
         }
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
     }
 }

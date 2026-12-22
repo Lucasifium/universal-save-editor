@@ -474,4 +474,10 @@ mod tests {
         let crate::formats::Content::Tree(t) = doc.content else { panic!("not opened as a tree") };
         assert_eq!(t.kind_name, KIND);
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("synthetic", &synthetic(), 30);
+    }
 }
