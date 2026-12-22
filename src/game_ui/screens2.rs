@@ -2007,6 +2007,13 @@ pub fn ff9(ui: &mut Ui, cx: &mut GameCtx) {
         });
         ui.weak(tr("Strength, Magic, Spirit and Speed are the base values before equipment and abilities. Level 99, HP 9999 and MP 999 are the game's limits."));
     });
+    let learners = keys_of(cx, &join(&base, "Abilities"));
+    if !learners.is_empty() {
+        panel(ui, tr("Abilities"), |ui| {
+            let who = &learners[super::name_tabs(ui, "ff9_ap_who", &learners).min(learners.len() - 1)];
+            ap_rows(ui, cx, "ff9_ap", &join(&join(&base, "Abilities"), who));
+        });
+    }
     let rows = |path: &str, cx: &GameCtx| -> Vec<(String, String)> {
         match cx.get(path) {
             Some(Value::Object(m)) => m.keys().map(|k| (k.clone(), join(path, k))).collect(),
@@ -2019,7 +2026,7 @@ pub fn ff9(ui: &mut Ui, cx: &mut GameCtx) {
             let q = filter_box(ui, "ff9_items_q", tr("e.g. potion"));
             let shown: Vec<(String, String)> = items.into_iter().filter(|(n, _)| q.is_empty() || n.to_lowercase().contains(&q)).collect();
             egui::ScrollArea::vertical().show_list(ui, ("ff9_items", t), 320.0, |ui| value_rows(ui, cx, "ff9_items_grid", &shown));
-            ui.weak(tr("Only items you already carry are listed, up to 99 of each. Key items and cards are left alone."));
+            ui.weak(tr("Up to 99 of each, including ones you don't have yet. Key items and cards are left alone."));
         });
     }
     let records: Vec<(String, String)> = [
@@ -2641,6 +2648,28 @@ fn p5s_levels(ui: &mut Ui, cx: &mut GameCtx, id: &str, rows: &[(String, String)]
 
 // ------------------------------------------------------------------ Final Fantasy X-2
 
+/// The AP rows of one ability list, with a button that fills them all.
+fn ap_rows(ui: &mut Ui, cx: &mut GameCtx, id: &str, all: &str) {
+    // The most a row accepts is what the ability costs.
+    let costs: Vec<(String, String, i64)> = keys_of(cx, all)
+        .into_iter()
+        .map(|k| {
+            let p = join(all, &k);
+            let cost = cx.tree.and_then(|t| t.range(&p)).and_then(|(_, hi)| hi.as_f64()).unwrap_or(0.0) as i64;
+            (k, p, cost)
+        })
+        .collect();
+    let left: Vec<&(String, String, i64)> = costs.iter().filter(|(_, p, cost)| cx.int(p).is_some_and(|v| v < *cost)).collect();
+    if !left.is_empty() && super::quick_button(ui, tr("Learn all abilities"), "") {
+        for (_, p, cost) in left {
+            cx.set(p, Value::from(*cost));
+        }
+    }
+    let rows: Vec<(String, String)> = costs.into_iter().map(|(k, p, _)| (k, p)).collect();
+    value_rows(ui, cx, id, &rows);
+    ui.weak(tr("AP earned toward each ability. It is learned once the number is full."));
+}
+
 pub fn ffx2(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(220, 80, 140);
     hero(ui, accent, "Final Fantasy X-2", "Gullwings", |ui| {
@@ -2675,24 +2704,7 @@ pub fn ffx2(ui: &mut Ui, cx: &mut GameCtx) {
             return;
         }
         let all = join(&base, &dresses[super::name_tabs(ui, "ffx2_ap_dress", &dresses)]);
-        // The most a row accepts is what the ability costs.
-        let costs: Vec<(String, String, i64)> = keys_of(cx, &all)
-            .into_iter()
-            .map(|k| {
-                let p = join(&all, &k);
-                let cost = cx.tree.and_then(|t| t.range(&p)).and_then(|(_, hi)| hi.as_f64()).unwrap_or(0.0) as i64;
-                (k, p, cost)
-            })
-            .collect();
-        let left: Vec<&(String, String, i64)> = costs.iter().filter(|(_, p, cost)| cx.int(p).is_some_and(|v| v < *cost)).collect();
-        if !left.is_empty() && super::quick_button(ui, tr("Learn all abilities"), "") {
-            for (_, p, cost) in left {
-                cx.set(p, Value::from(*cost));
-            }
-        }
-        let rows: Vec<(String, String)> = costs.into_iter().map(|(k, p, _)| (k, p)).collect();
-        value_rows(ui, cx, "ffx2_ap", &rows);
-        ui.weak(tr("AP earned toward each ability. It is learned once the number is full."));
+        ap_rows(ui, cx, "ffx2_ap", &all);
     });
     for (group, title, id, hint) in [("/Items", tr("Items"), "ffx2_items", tr("e.g. potion")), ("/Accessories", tr("Accessories"), "ffx2_accessories", tr("e.g. ribbon"))] {
         let rows: Vec<(String, String)> = keys_of(cx, group).into_iter().map(|k| (k.clone(), join(group, &k))).collect();

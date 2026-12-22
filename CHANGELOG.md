@@ -42,6 +42,7 @@
 - Final Fantasy X: change the slots and abilities on any weapon or armor, and add new pieces with four empty slots.
 - Final Fantasy X-2: edit the AP of every ability on every dressphere, or learn them all at once.
 - Octopath Traveler and Octopath Traveler II: add items, gear and concocting ingredients you don't have yet.
+- Final Fantasy IX: add items you don't have yet, and edit the AP of each character's abilities or learn them all at once.
 - Final Fantasy XIII: add any weapon, accessory, item or component, raise gear to its top level, and teach each character the abilities of the roles they have.
 - Xenoblade Chronicles 2: new screen for gold, bonus experience, SP, ideas, weapon points, collectibles, accessories and most other items, with a Max crafting materials button.
 - Xenoblade Chronicles 3: items and characters show by name. Add collectibles and accessories, set Nopon Coins, gem levels and class ranks, and unlock classes for the whole party.

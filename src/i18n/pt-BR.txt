@@ -30851,14 +30851,8 @@ e.g. ribbon
 e.g. First Steps
 = ex.: First Steps
 
-Gil, items, party records and each character's level, experience, HP/MP and base stats, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
-= Gil, itens, recordes do grupo e o nível, experiência, HP/MP e atributos base de cada personagem, para cada jogo salvo no arquivo. A tela de carregar mantém seu próprio resumo, que é atualizado na próxima vez que você salvar no jogo.
-
 e.g. potion
 = ex.: potion
-
-Only items you already carry are listed, up to 99 of each. Key items and cards are left alone.
-= Só aparecem os itens que você já carrega, até 99 de cada. Itens-chave e cartas não são alterados.
 
 Frogs caught
 = Sapos capturados
@@ -40909,6 +40903,12 @@ Magic and abilities
 
 Learn all magic
 = Aprender todas as magias
+
+Gil, items, party records and each character's level, experience, HP/MP, base stats and abilities, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
+= Gil, itens, recordes do grupo e o nível, experiência, HP/MP, atributos base e habilidades de cada personagem, para cada jogo salvo no arquivo. A tela de carregar mantém seu próprio resumo, que é atualizado na próxima vez que você salvar no jogo.
+
+Up to 99 of each, including ones you don't have yet. Key items and cards are left alone.
+= Até 99 de cada, incluindo os que você ainda não tem. Itens-chave e cartas não são alterados.
 
 Up to 99 of each. Valuables, knowledge and things a side story may ask for can't be added.
 = Até 99 de cada. Itens de valor, conhecimentos e coisas que uma história paralela possa pedir não podem ser adicionados.

@@ -30850,14 +30850,8 @@ e.g. ribbon
 e.g. First Steps
 = p. ex. First Steps
 
-Gil, items, party records and each character's level, experience, HP/MP and base stats, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
-= Gils, objets, records de l'équipe, et niveau, expérience, PV/PM et stats de base de chaque personnage, pour chaque partie enregistrée du fichier. L'écran de chargement garde son propre résumé, qui se met à jour au prochain enregistrement dans le jeu.
-
 e.g. potion
 = p. ex. potion
-
-Only items you already carry are listed, up to 99 of each. Key items and cards are left alone.
-= Seuls les objets que vous portez déjà sont listés, jusqu'à 99 de chaque. Les objets clés et les cartes ne sont pas touchés.
 
 Frogs caught
 = Grenouilles attrapées
@@ -40908,6 +40902,12 @@ Magic and abilities
 
 Learn all magic
 = Apprendre toute la magie
+
+Gil, items, party records and each character's level, experience, HP/MP, base stats and abilities, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
+= Gils, objets, records de l'équipe, et niveau, expérience, PV/PM, stats de base et capacités de chaque personnage, pour chaque partie enregistrée du fichier. L'écran de chargement garde son propre résumé, qui se met à jour au prochain enregistrement dans le jeu.
+
+Up to 99 of each, including ones you don't have yet. Key items and cards are left alone.
+= Jusqu'à 99 de chaque, y compris ceux que vous n'avez pas encore. Les objets clés et les cartes ne sont pas touchés.
 
 Up to 99 of each. Valuables, knowledge and things a side story may ask for can't be added.
 = Jusqu'à 99 de chaque. Les objets précieux, les connaissances et ce qu'une histoire annexe peut demander ne peuvent pas être ajoutés.

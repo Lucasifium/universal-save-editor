@@ -30837,14 +30837,8 @@ e.g. ribbon
 e.g. First Steps
 = 例: First Steps
 
-Gil, items, party records and each character's level, experience, HP/MP and base stats, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
-= ギル、アイテム、パーティの記録、各キャラクターのレベル、経験値、HP/MP、基本ステータス（ファイル内のすべてのセーブゲーム分）。ロード画面は独自のサマリーを保持しており、ゲームで次に保存したときに更新されます。
-
 e.g. potion
 = 例: potion
-
-Only items you already carry are listed, up to 99 of each. Key items and cards are left alone.
-= すでに持っているアイテムだけが表示されます（各 99 個まで）。大切なものとカードは変更しません。
 
 Frogs caught
 = 捕まえたカエルの数
@@ -40897,6 +40891,12 @@ Magic and abilities
 
 Learn all magic
 = 魔法をすべて習得
+
+Gil, items, party records and each character's level, experience, HP/MP, base stats and abilities, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
+= ギル、アイテム、パーティの記録、各キャラクターのレベル、経験値、HP/MP、基本ステータス、アビリティ（ファイル内のすべてのセーブゲーム分）。ロード画面は独自のサマリーを保持しており、ゲームで次に保存したときに更新されます。
+
+Up to 99 of each, including ones you don't have yet. Key items and cards are left alone.
+= まだ持っていないものも含め、各 99 個まで。大切なものとカードは変更しません。
 
 Up to 99 of each. Valuables, knowledge and things a side story may ask for can't be added.
 = 各 99 個まで。貴重品、知識、サブストーリーで求められることがある品は追加できません。

@@ -30845,14 +30845,8 @@ e.g. ribbon
 e.g. First Steps
 = 예: First Steps
 
-Gil, items, party records and each character's level, experience, HP/MP and base stats, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
-= 파일에 저장된 모든 게임의 Gil, 아이템, 파티 기록, 각 캐릭터의 레벨, 경험치, HP/MP, 기본 능력치입니다. 불러오기 화면은 자체 요약을 보관하며, 게임에서 다음에 저장할 때 갱신됩니다.
-
 e.g. potion
 = 예: potion
-
-Only items you already carry are listed, up to 99 of each. Key items and cards are left alone.
-= 이미 가지고 있는 아이템만 표시되며 각각 최대 99개입니다. 중요한 물건과 카드는 그대로 둡니다.
 
 Frogs caught
 = 잡은 개구리
@@ -40912,6 +40906,12 @@ Magic and abilities
 
 Learn all magic
 = 모든 마법 습득
+
+Gil, items, party records and each character's level, experience, HP/MP, base stats and abilities, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
+= 파일에 저장된 모든 게임의 Gil, 아이템, 파티 기록, 각 캐릭터의 레벨, 경험치, HP/MP, 기본 능력치, 어빌리티입니다. 불러오기 화면은 자체 요약을 보관하며, 게임에서 다음에 저장할 때 갱신됩니다.
+
+Up to 99 of each, including ones you don't have yet. Key items and cards are left alone.
+= 아직 없는 것도 포함해 각각 최대 99개입니다. 중요한 물건과 카드는 그대로 둡니다.
 
 Up to 99 of each. Valuables, knowledge and things a side story may ask for can't be added.
 = 각각 최대 99개입니다. 귀중품, 지식, 서브 스토리에서 요구할 수 있는 물건은 추가할 수 없습니다.

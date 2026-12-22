@@ -30842,14 +30842,8 @@ e.g. ribbon
 e.g. First Steps
 = напр. First Steps
 
-Gil, items, party records and each character's level, experience, HP/MP and base stats, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
-= Гил, предметы, рекорды отряда, а также уровень, опыт, HP/MP и базовые характеристики каждого персонажа для всех сохранённых игр в файле. Экран загрузки хранит собственную сводку, которая обновится при следующем сохранении в игре.
-
 e.g. potion
 = напр. potion
-
-Only items you already carry are listed, up to 99 of each. Key items and cards are left alone.
-= Показаны только предметы, которые уже есть у вас, до 99 каждого. Ключевые предметы и карты не меняются.
 
 Frogs caught
 = Поймано лягушек
@@ -40907,6 +40901,12 @@ Magic and abilities
 
 Learn all magic
 = Выучить всю магию
+
+Gil, items, party records and each character's level, experience, HP/MP, base stats and abilities, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
+= Гил, предметы, рекорды отряда, а также уровень, опыт, HP/MP, базовые характеристики и способности каждого персонажа для всех сохранённых игр в файле. Экран загрузки хранит собственную сводку, которая обновится при следующем сохранении в игре.
+
+Up to 99 of each, including ones you don't have yet. Key items and cards are left alone.
+= До 99 каждого, включая те, которых у вас ещё нет. Ключевые предметы и карты не меняются.
 
 Up to 99 of each. Valuables, knowledge and things a side story may ask for can't be added.
 = До 99 каждого. Нельзя добавить ценности, знания и вещи, которые могут понадобиться в побочной истории.
