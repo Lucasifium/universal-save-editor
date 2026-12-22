@@ -54681,9 +54681,6 @@ Memory
 Equip load
 = 裝備負重
 
-Trooper
-= 士兵
-
 Expertise
 = 專長
 
@@ -54710,3 +54707,27 @@ Hunting skill
 
 Ancient knowledge
 = 古代知識
+
+Saves (.sav) from Documents\\My Games\\Dungeon Rats. Level, health, skill points, stats and skills of yourself, your companions and the other living fighters. Close the game first.
+= Documents\My Games\Dungeon Rats 中的存檔（.sav）。你、同伴和其他存活戰鬥者的等級、生命值、技能點、屬性和技能。請先關閉遊戲。
+
+Game screen: level, health, skill points, stats and skills of yourself, your companions and the other living fighters
+= 遊戲畫面：你、同伴和其他存活戰鬥者的等級、生命值、技能點、屬性和技能
+
+Critical strike
+= 爆擊
+
+Agarest<NN>.sav (one file per slot) from Documents\\My Games\\Ghostlight Ltd\\Agarest - Generations of War. Gold, TP, EP, and each character's level, experience, HP and stats. Close the game first.
+= Documents\My Games\Ghostlight Ltd\Agarest - Generations of War 中的 Agarest<NN>.sav（每個存檔位一個檔案）。金幣、TP、EP，以及每個角色的等級、經驗、HP 和屬性。請先關閉遊戲。
+
+Game screen: gold, TP, EP, and each character's level, experience, HP and stats
+= 遊戲畫面：金幣、TP、EP，以及每個角色的等級、經驗、HP 和屬性
+
+VIT
+= VIT
+
+AGI
+= AGI
+
+LUK
+= LUK

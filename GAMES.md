@@ -23,13 +23,14 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>A</strong> (50)</summary>
+<summary><strong>A</strong> (51)</summary>
 
 | Game | Screen |
 |---|---|
 | A Hat in Time | *Player*: Pons, yarn, Rift tokens and extra badge pins, with the hats and decorations you own |
 | A Total War Saga: Thrones of Britannia | Every faction's treasury, yours first, with a button to fill it. The file grows when saved, since the whole campaign inside it is rewritten. |
 | Adrenalin: Extreme Show | *Driver*: money. |
+| Agarest: Generations of War | *Party*: gold, TP, EP, and each character's level, experience, HP and stats. |
 | Age of Empires III | *Home city*: each home city's name, explorer, level, experience and shipment points. |
 | Age of Pirates 2: City of Abandoned Ships | *Captain*: money, level, reputation, health, skills, attributes, the ship, its crew and cargo. |
 | Age of Pirates: Caribbean Tales | *Captain*: money, level, skill points, all eleven skills, the ship and its cargo. |
@@ -179,7 +180,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>D</strong> (83)</summary>
+<summary><strong>D</strong> (84)</summary>
 
 | Game | Screen |
 |---|---|
@@ -258,6 +259,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | DREDGE | *Angler*: funds, hull tier, sanity and the catch counts (rod, nets, crabs, aberrations, relics), from `dredge-save0.bin`. |
 | Drug Dealer Simulator | *Dealer*: bank account, cryptocurrency, stacks of cash, debt to Eddie, level, experience, skill points, reputation, exposure and all eight skills. |
 | Dungeon Lords | *Hero*: gold, experience, advancement points, attributes, protections and all 43 skills. |
+| Dungeon Rats | *Fighters*: level, health, skill points, stats and skills of yourself, your companions and the other living fighters. |
 | Dungeon Siege | *Party*: gold, and each hero's Melee, Ranged, Nature magic, Combat magic, Strength, Dexterity and Intelligence up to 150, with experience and the character level kept in step. `*.dssave`, `*.dsasave` and `*.dsqsave` |
 | Dying Light | *Survivor*: the skill tree levels. |
 | Dying Light 2 / The Beast | *Survivor*: money, health, the Traversal / Combat / Inhibitor levels and points, and every skill's level. Every saved number is in *Values*. |

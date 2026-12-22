@@ -19,6 +19,8 @@ const NEAR: [u8; 3] = [0xFC, 0x70, 0];
 const EXPERIENCE: usize = 55;
 /// The hero has twelve attributes and three stats.
 const OWN: u32 = 15;
+/// An attribute takes a few hundred bytes. Nothing longer is one.
+const LONGEST: usize = 4096;
 
 const ATTRIBUTES: [(&str, &str); 6] = [
     ("STR", "Strength"),
@@ -101,11 +103,15 @@ impl<'a> Genome<'a> {
         let tag = self.property("Tag", "bCString", 2)?;
         let one = |at: usize| {
             let from = at + start.len();
-            let part = from..from.checked_add(u32_at(self.d, from)? as usize + 4)?;
+            let len = u32_at(self.d, from)? as usize;
+            if len > LONGEST {
+                return None;
+            }
+            let part = from..from + len + 4;
             let name = memmem::find(self.d.get(part.clone())?, &tag)? + from + tag.len();
             Some((*self.texts.get(usize::from(u16_at(self.d, name)?))?, at..part.end))
         };
-        Some(memmem::find_iter(self.d, &start).filter_map(one).collect())
+        Some(memmem::find_iter(self.d, &start).filter_map(one).take(OWN as usize + 1).collect())
     }
 
     /// Where the value of a whole-number property is, inside `part`.

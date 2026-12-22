@@ -54830,9 +54830,6 @@ Memory
 Equip load
 = 装備重量
 
-Trooper
-= 兵士
-
 Expertise
 = 専門知識
 
@@ -54859,3 +54856,27 @@ Hunting skill
 
 Ancient knowledge
 = 古代の知識
+
+Saves (.sav) from Documents\\My Games\\Dungeon Rats. Level, health, skill points, stats and skills of yourself, your companions and the other living fighters. Close the game first.
+= Documents\My Games\Dungeon Rats のセーブ (.sav)。自分、仲間、そのほか生きている戦士のレベル、体力、スキルポイント、能力値、スキル。先にゲームを終了してください。
+
+Game screen: level, health, skill points, stats and skills of yourself, your companions and the other living fighters
+= ゲーム画面：自分、仲間、そのほか生きている戦士のレベル、体力、スキルポイント、能力値、スキル
+
+Critical strike
+= 会心の一撃
+
+Agarest<NN>.sav (one file per slot) from Documents\\My Games\\Ghostlight Ltd\\Agarest - Generations of War. Gold, TP, EP, and each character's level, experience, HP and stats. Close the game first.
+= Documents\My Games\Ghostlight Ltd\Agarest - Generations of War の Agarest<NN>.sav（スロットごとに1ファイル）。ゴールド、TP、EP、各キャラクターのレベル、経験値、HP、能力値。先にゲームを終了してください。
+
+Game screen: gold, TP, EP, and each character's level, experience, HP and stats
+= ゲーム画面：ゴールド、TP、EP、各キャラクターのレベル、経験値、HP、能力値
+
+VIT
+= VIT
+
+AGI
+= AGI
+
+LUK
+= LUK

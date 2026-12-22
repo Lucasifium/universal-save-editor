@@ -54845,9 +54845,6 @@ Memory
 Equip load
 = 장비 무게
 
-Trooper
-= 병사
-
 Expertise
 = 전문 지식
 
@@ -54874,3 +54871,27 @@ Hunting skill
 
 Ancient knowledge
 = 고대 지식
+
+Saves (.sav) from Documents\\My Games\\Dungeon Rats. Level, health, skill points, stats and skills of yourself, your companions and the other living fighters. Close the game first.
+= Documents\My Games\Dungeon Rats의 세이브(.sav). 자신과 동료, 그 밖에 살아 있는 전투원의 레벨, 체력, 기술 점수, 능력치, 기술. 먼저 게임을 종료하세요.
+
+Game screen: level, health, skill points, stats and skills of yourself, your companions and the other living fighters
+= 게임 화면: 자신과 동료, 그 밖에 살아 있는 전투원의 레벨, 체력, 기술 점수, 능력치, 기술
+
+Critical strike
+= 치명타
+
+Agarest<NN>.sav (one file per slot) from Documents\\My Games\\Ghostlight Ltd\\Agarest - Generations of War. Gold, TP, EP, and each character's level, experience, HP and stats. Close the game first.
+= Documents\My Games\Ghostlight Ltd\Agarest - Generations of War의 Agarest<NN>.sav(슬롯마다 파일 하나). 골드, TP, EP, 각 캐릭터의 레벨, 경험치, HP, 능력치. 먼저 게임을 종료하세요.
+
+Game screen: gold, TP, EP, and each character's level, experience, HP and stats
+= 게임 화면: 골드, TP, EP, 각 캐릭터의 레벨, 경험치, HP, 능력치
+
+VIT
+= VIT
+
+AGI
+= AGI
+
+LUK
+= LUK

@@ -54841,9 +54841,6 @@ Memory
 Equip load
 = Carga de equipo
 
-Trooper
-= Soldado
-
 Expertise
 = Pericia
 
@@ -54870,3 +54867,27 @@ Hunting skill
 
 Ancient knowledge
 = Saber antiguo
+
+Saves (.sav) from Documents\\My Games\\Dungeon Rats. Level, health, skill points, stats and skills of yourself, your companions and the other living fighters. Close the game first.
+= Partidas (.sav) de Documents\My Games\Dungeon Rats. Nivel, salud, puntos de habilidad, atributos y habilidades de tu personaje, tus compañeros y los demás combatientes vivos. Cierra primero el juego.
+
+Game screen: level, health, skill points, stats and skills of yourself, your companions and the other living fighters
+= Pantalla del juego: nivel, salud, puntos de habilidad, atributos y habilidades de tu personaje, tus compañeros y los demás combatientes vivos
+
+Critical strike
+= Golpe crítico
+
+Agarest<NN>.sav (one file per slot) from Documents\\My Games\\Ghostlight Ltd\\Agarest - Generations of War. Gold, TP, EP, and each character's level, experience, HP and stats. Close the game first.
+= Agarest<NN>.sav (un archivo por ranura) de Documents\My Games\Ghostlight Ltd\Agarest - Generations of War. Oro, TP, EP y el nivel, la experiencia, los PV y los atributos de cada personaje. Cierra primero el juego.
+
+Game screen: gold, TP, EP, and each character's level, experience, HP and stats
+= Pantalla del juego: oro, TP, EP y el nivel, la experiencia, los PV y los atributos de cada personaje
+
+VIT
+= VIT
+
+AGI
+= AGI
+
+LUK
+= LUK

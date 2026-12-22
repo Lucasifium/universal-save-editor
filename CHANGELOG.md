@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Agarest: Generations of War: new screen for gold, TP, EP, and each character's level, experience, HP and stats.
+- Dungeon Rats: new screen for level, health, skill points, stats and skills of yourself, your companions and the other living fighters.
 - Gothic 3: new screen for gold, level, experience, learning points, life energy, endurance, mana and attributes, also for Forsaken Gods.
 - The Fall: Last Days of Gaia: new screen for each party member's experience, attributes, skills and unspent points, rounds in ammo packs, and weapon and armor condition.
 - MechCommander 2: new screen for C-Bills, and each pilot's rank, gunnery, piloting and kills.
