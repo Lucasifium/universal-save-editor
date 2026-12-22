@@ -20065,8 +20065,8 @@ The game leaves out values that are zero, so there is nothing in the file to cha
 The game may recalculate level and stats from experience.
 = Il gioco potrebbe ricalcolare livello e statistiche in base all'esperienza.
 
-The game shows Owned = online + local (the number with the globe is the online part). Checked against the in-game vehicle, walker gear and placed-weapon screens.
-= Il gioco mostra Posseduti = online + locali (il numero con il globo è la parte online). Verificato con le schermate in gioco di veicoli, dotazione dei camminatori e armi piazzate.
+The game shows Owned = online + local (the number with the globe is the online part).
+= Il gioco mostra Posseduti = online + locali (il numero con il globo è la parte online).
 
 The game shows these counts as On Hand and In Storage. Key items (weapons, the bow) have no count.
 = Il gioco mostra questi conteggi come In mano e In deposito. Gli oggetti chiave (armi, l'arco) non hanno conteggio.
@@ -36097,8 +36097,8 @@ Game screen: every faction's money, influence, operations, research, boost, miss
 Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows). Read and round-tripped on Warhammer II and Troy campaign saves
 = Schermata del gioco: la tesoreria di ogni fazione, la tua per prima, con un pulsante per riempirla. La campagna all'interno del salvataggio viene decompressa, modificata con tutte le dimensioni sovrastanti ricalcolate, e compressa di nuovo (il file cresce). Letto e riscritto su salvataggi di campagna di Warhammer II e Troy
 
-Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows). Read on public campaign saves of the game
-= Schermata del gioco: la tesoreria di ogni fazione, la tua per prima, con un pulsante per riempirla. La campagna all'interno del salvataggio viene decompressa, modificata con tutte le dimensioni sovrastanti ricalcolate, e compressa di nuovo (il file cresce). Letto su salvataggi di campagna pubblici del gioco
+Game screen: every faction's treasury, yours first, with a button to fill it. The campaign inside the save is unpacked, edited with every size above it recomputed, and packed again (the file grows)
+= Schermata del gioco: la tesoreria di ogni fazione, la tua per prima, con un pulsante per riempirla. La campagna all'interno del salvataggio viene decompressa, modificata con tutte le dimensioni sovrastanti ricalcolate, e compressa di nuovo (il file cresce)
 
 Game screen: every file in the flash with its coins, each party member's level, experience, HP/PP, base stats and items, and the Djinn per element (give one to a character, set it or put it on standby, or take it away); in Golden Sun, the story choices the password carries into The Lost Age; checksums kept right.
 = Schermata del gioco: ogni file nella flash con le sue monete, livello, esperienza, PV/PP, statistiche di base e oggetti di ogni membro del gruppo, e i Djinn per elemento (assegnane uno a un personaggio, impostalo o mettilo in standby, o toglilo); in Golden Sun, le scelte della storia che la password porta in The Lost Age; checksum mantenuti corretti.
@@ -37801,8 +37801,8 @@ Close the game first. Weapons fill the slots from Weapon 1 with no gaps: to add 
 Close the world in Terraria (go back to the title screen) before saving, or the game will overwrite your edit. Keep a copy of the .wld until you've loaded it in the game.
 = Chiudi il mondo in Terraria (torna alla schermata del titolo) prima di salvare, altrimenti il gioco sovrascriverà la tua modifica. Conserva una copia del .wld finché non l'hai caricato nel gioco.
 
-Coins. Tried in the game on a save from the end of a mission. Back up the save first: runes, rewire tools and elixirs aren't located yet.
-= Monete. Provato nel gioco su un salvataggio di fine missione. Fai prima il backup del salvataggio: rune, strumenti di rewire ed elisir non sono ancora localizzati.
+Coins only. Back up the save first. Runes, rewire tools and elixirs can't be edited yet.
+= Solo monete. Fai prima una copia del salvataggio. Rune, attrezzi di ricablaggio ed elisir non si possono ancora modificare.
 
 Colonists' skills and passions, research and every silver stack can be changed. The rest of this (very large) save is kept as it is.
 = Le abilità e le passioni dei coloni, la ricerca e ogni pila di argento possono essere modificate. Il resto di questo salvataggio (molto grande) viene mantenuto così com'è.
@@ -41245,8 +41245,8 @@ Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research
 Game screen: each hunter's zenny, Guild Points and Hunter Rank points, the item box by name with items you can add, pouch counts, and the decorations each hunter owns, which you can also add. Encrypted saves open with your Steam account
 = Schermata del gioco: zenny, Punti Gilda e punti grado cacciatore di ogni cacciatore, la cassa oggetti per nome con oggetti da aggiungere, quantità della borsa e le decorazioni di ogni cacciatore, che puoi anche aggiungere. I salvataggi cifrati si aprono con il tuo account Steam
 
-Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file)
-= Schermata del gioco: pesetas, spinelli e le quantità di tutto ciò che c'è nella valigetta, per nome (armi, munizioni, erbe, tesori, oggetti chiave e portafortuna). Decifrato con il tuo account Steam e cifrato di nuovo al salvataggio (verificato byte per byte su un file di prova pubblico)
+Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save
+= Schermata del gioco: pesetas, spinelli e le quantità di tutto ciò che c'è nella valigetta, per nome (armi, munizioni, erbe, tesori, oggetti chiave e portafortuna). Decifrato con il tuo account Steam e cifrato di nuovo al salvataggio
 
 # Xenonauts
 %USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)

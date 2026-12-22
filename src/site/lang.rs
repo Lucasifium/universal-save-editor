@@ -294,8 +294,8 @@ fn home_body(l: &SiteLang, skip: &[String]) -> String {
 <li>{how4}</li>
 </ol>
 <h2>{features_h}</h2>
-{features}<h2>{checked_h}</h2>
-{checked}<h2 id="questions">{q_h}</h2>
+{features}<h2>{reports_h}</h2>
+{reports}<h2 id="questions">{q_h}</h2>
 {questions_html}<p>{more_q}</p>
 <h2 id="games">{games_h}</h2>
 <p>{games_p}</p>
@@ -326,8 +326,8 @@ fn home_body(l: &SiteLang, skip: &[String]) -> String {
         how4 = t(HOW_SAVE),
         features_h = t("What else it does"),
         features = features_html(&features),
-        checked_h = t(CHECKED[0]),
-        checked = checked_html(&|x: &str| tl(l, x)),
+        reports_h = t(REPORTS[0]),
+        reports = reports_html(&|x: &str| tl(l, x)),
         q_h = t("Questions about save editing"),
         more_q = tf(MORE_QUESTIONS, &["faq/"]),
         games_h = t("Popular games"),
