@@ -40914,6 +40914,51 @@ Magic and abilities
 Learn all magic
 = 学会全部魔法
 
+A save slot of KHBbSFM_WW.png (PC).
+= KHBbSFM_WW.png 中的一个存档位（PC）。
+
+Pick a level for a command you don't have to add it to the command list, ready for a deck. A command that carries an ability can't be raised here, because reaching its top level in the game is what teaches the ability. If you have several of one command, the best one is shown.
+= 为没有的指令选择等级，它就会加入指令列表，可以放进卡组。带有能力的指令不能在这里提升，因为在游戏中升到最高等级才会学会该能力。同一指令有多个时，显示最好的一个。
+
+KHBbSFM_WW.png (every slot in one file)
+= KHBbSFM_WW.png（所有存档位都在一个文件中）
+
+Played as
+= 使用角色
+
+Arena level
+= 竞技场等级
+
+Arena medals
+= 竞技场奖章
+
+Attack commands
+= 攻击指令
+
+Magic commands
+= 魔法指令
+
+Movement commands
+= 移动指令
+
+Defense and reprisal commands
+= 防御与反击指令
+
+Shotlocks
+= 射击锁定
+
+Drive gauge bars
+= 驱动槽格数
+
+Summon level
+= 召唤等级
+
+Kingdom Hearts HD 1.5+2.5 ReMIX (PC): one save slot of the file. Close the game first; pick another slot from the archive's list.
+= Kingdom Hearts HD 1.5+2.5 ReMIX（PC）：文件中的一个存档位。请先关闭游戏；从压缩包列表中选择其他存档位。
+
+Close the game first. Strength, magic and defense follow the level.
+= 请先关闭游戏。力量、魔法和防御由等级决定。
+
 A PC save (savedata.dat in one of the data folders).
 = PC 存档（某个 data 文件夹中的 savedata.dat）。
 

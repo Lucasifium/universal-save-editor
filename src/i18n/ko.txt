@@ -40925,6 +40925,51 @@ Magic and abilities
 Learn all magic
 = 모든 마법 습득
 
+A save slot of KHBbSFM_WW.png (PC).
+= KHBbSFM_WW.png의 세이브 슬롯 하나(PC).
+
+Pick a level for a command you don't have to add it to the command list, ready for a deck. A command that carries an ability can't be raised here, because reaching its top level in the game is what teaches the ability. If you have several of one command, the best one is shown.
+= 없는 커맨드의 레벨을 고르면 커맨드 목록에 추가되어 덱에 넣을 수 있습니다. 어빌리티가 붙은 커맨드는 여기서 올릴 수 없습니다. 게임에서 최고 레벨에 도달해야 어빌리티를 배우기 때문입니다. 같은 커맨드가 여러 개면 가장 좋은 것이 표시됩니다.
+
+KHBbSFM_WW.png (every slot in one file)
+= KHBbSFM_WW.png (모든 슬롯이 한 파일에 있음)
+
+Played as
+= 플레이한 캐릭터
+
+Arena level
+= 아레나 레벨
+
+Arena medals
+= 아레나 메달
+
+Attack commands
+= 공격 커맨드
+
+Magic commands
+= 마법 커맨드
+
+Movement commands
+= 이동 커맨드
+
+Defense and reprisal commands
+= 방어 및 반격 커맨드
+
+Shotlocks
+= 샷록
+
+Drive gauge bars
+= 드라이브 게이지 수
+
+Summon level
+= 소환 레벨
+
+Kingdom Hearts HD 1.5+2.5 ReMIX (PC): one save slot of the file. Close the game first; pick another slot from the archive's list.
+= Kingdom Hearts HD 1.5+2.5 ReMIX (PC): 파일의 세이브 슬롯 하나입니다. 먼저 게임을 닫으세요. 다른 슬롯은 아카이브 목록에서 고르세요.
+
+Close the game first. Strength, magic and defense follow the level.
+= 먼저 게임을 종료하세요. 힘, 마법, 방어는 레벨에 따라 정해집니다.
+
 A PC save (savedata.dat in one of the data folders).
 = PC 세이브(data 폴더 중 하나에 있는 savedata.dat).
 

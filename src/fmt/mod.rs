@@ -365,6 +365,8 @@ pub mod kh1;
 pub mod khpng;
 pub mod crash;
 pub mod kh2;
+pub mod khbbs;
+pub mod khbbs_commands;
 pub mod sm64;
 pub mod botw;
 pub mod totk;
@@ -623,6 +625,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if deadspace2::looks(d) {
         if let Ok(t) = deadspace2::parse(d) {
+            return Some(t);
+        }
+    }
+    if khbbs::looks(d) {
+        if let Ok(t) = khbbs::parse(d) {
             return Some(t);
         }
     }
