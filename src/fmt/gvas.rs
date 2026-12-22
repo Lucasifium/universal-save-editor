@@ -1288,10 +1288,15 @@ impl Backend for GvasBackend {
     }
 
     fn normalize(&self, leaf: usize, v: Value) -> Value {
-        if matches!(self.leaves[leaf].kind, Kind::F32) {
-            crate::tree::round_f32(v)
-        } else {
-            v
+        let l = &self.leaves[leaf];
+        match l.kind {
+            Kind::F32 => crate::tree::round_f32(v),
+            // The value as it will be written, or as the file has it when it's the same one.
+            Kind::JsonNumber(true) => {
+                let had = serde_json::from_slice(&self.raw[l.start..l.end]).ok().filter(|h: &Value| h.as_f64() == v.as_f64());
+                had.or_else(|| serde_json::from_slice(&encode(l.kind, &v).ok()?).ok()).unwrap_or(v)
+            }
+            _ => v,
         }
     }
 
@@ -2266,6 +2271,11 @@ pub(crate) mod tests {
         let text = String::from_utf8_lossy(&again.to_bytes().unwrap()).into_owned();
         assert!(text.contains("\"Day\":1000,\"Time\":7.2515,\"Rain\":false"));
         let mut doc = again;
+        // Decimals are kept with the four places the game writes, and shown that way.
+        doc.set("/World/0/Time", Value::from(0.123_45)).unwrap();
+        assert_eq!(parse_bare(&doc.to_bytes().unwrap()).unwrap().view, doc.view);
+        doc.set("/World/0/Time", Value::from(7.2515)).unwrap();
+        assert_eq!(doc.view, edited(parse_bare, &raw, &edits).view);
         assert!(doc.set("/World/0/Day", Value::from(1.5)).is_err());
         assert!(doc.set("/World/0/Rain", Value::from(1)).is_err());
     }
