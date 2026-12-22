@@ -3347,7 +3347,6 @@ Progress to next level
 A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction ranks, carried items and spells. Items and spells can be added.
 = Morrowind 的 .ess 存檔：等級、金幣、八項屬性、全部 27 項技能、生命、疲勞和魔法、派系階級、攜帶的物品和法術。可以新增物品和法術。
 
-
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = 來自 AppData\LocalLow\niceplay games\Potion Craft\SavesSteam 的 .pcsave（分為兩部分顯示：存檔名稱與天數，以及遊戲狀態）。編輯前請關閉遊戲。
 
@@ -4500,9 +4499,6 @@ save-<name>-<number>.json. Meat is the money; muscle, mysticality, moxie and eve
 Play time, Adol's and Laxia's equipment and every item you hold, by item id (up to 999 each). Both checksums are updated when you save.
 = 遊戲時間、阿道和拉克西的裝備以及你持有的所有物品（按物品 ID，每種最多 999）。儲存時會更新兩個總和檢查碼。
 
-Each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to the item's own maximum). The CRC is updated when you save.
-= 每位隊員的等級、HP、MP、屬性和經驗，以及每個背包中各物品的數量（最多為該物品自身的上限）。儲存時會更新 CRC。
-
 Gold, gems, facility and weapon materials, each officer's attack, defence and health, and the weapon-compatibility stars. The checksums are updated when you save.
 = 金幣、寶石、設施和武器材料，每位武將的攻擊、防禦和生命，以及武器適性星級。儲存時會更新總和檢查碼。
 
@@ -4740,7 +4736,6 @@ A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\
 # game screens (translation audit)
 An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added.
 = Oblivion 的 .ess 存檔：等級、金幣、八項屬性、全部 21 項技能、基礎生命、攜帶的物品和法術。可以新增物品和法術。
-
 
 (empty slot)
 = （空槽位）
@@ -28701,9 +28696,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 Game screen: each party member's experience, vitality, gold and item stack sizes, on the same screen as Original Sin 2; the save package is unpacked and packed again. Checked on a public save
 = 遊戲畫面：每位隊伍成員的經驗、體力、金幣和物品堆疊數量，與 Original Sin 2 使用同一介面；存檔包會被解包並重新打包。已在公開存檔上檢查
 
-Game screen: each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to each item's maximum). The encrypted save is opened and its CRC kept right. Checked on a public save
-= 遊戲畫面：每位隊伍成員的等級、HP、MP、屬性和經驗，以及每個背包中的物品數量（不超過各物品的上限）。加密的存檔會被開啟，並保持其 CRC 正確。已在公開存檔上檢查
-
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save.
 = 遊戲畫面：每個玩家角色的經驗、體力、屬性、技能、天賦、已學技能、未分配點數和金幣，以及每件攜帶物品的堆疊數量，並可向角色背包中新增物品（存檔中任一物品欄裡出現過的種類均可）；儲存時連同存檔包總和檢查碼重新打包。
 
@@ -30446,7 +30438,6 @@ YoRHa
 # src/fmt/*.rs file notes, Bonus stat, Broken
 Level, gold, attributes, skills, base health, carried items and spells of an Oblivion .ess save. Items and spells can be added.
 = Oblivion .ess 存檔的等級、金幣、屬性、技能、基礎生命、攜帶的物品和法術。可以新增物品和法術。
-
 
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = 這是角色檔案。在存檔資料夾中，遊戲會改為從 .sav 載入玩家：請開啟那個檔案（player.bic 會隨之更新）。
@@ -37666,7 +37657,6 @@ Tick a spell to learn it, as if the character had read its spell tome. Known spe
 The character's own values, before gear and perks. Health, magicka and stamina start at 100, and one of them grows by 10 at each level. The game adds 5 to the carry weight for every level put into stamina.
 = 角色自身的數值，不含裝備和技能加成。生命值、法力和耐力從 100 開始，每升一級其中一項增加 10。每次選擇耐力，遊戲會把負重增加 5。
 
-
 Text encoding
 = 文字編碼
 
@@ -39866,7 +39856,6 @@ Carry weight
 Dragon souls
 = 龍魂
 
-
 Arrows and bolts
 = 箭矢和弩箭
 
@@ -40701,6 +40690,30 @@ Magic and abilities
 
 Learn all magic
 = 學會全部魔法
+
+A PC save (data000.sav and the other slots).
+= PC 存檔（data000.sav 及其他欄位）。
+
+Deftness
+= 靈巧
+
+Magical might
+= 攻擊魔力
+
+Magical mending
+= 回復魔力
+
+Mini medals
+= 小獎章
+
+Perfectionist pearls
+= 重鑄寶珠
+
+Sets everything used in forging to 99, the most the bag holds. Key items are left alone.
+= 將鍛造所用的一切設為 99，即袋子的上限。關鍵物品不變。
+
+Game screen: gold, mini medals, Perfectionist's Pearls and casino tokens, every party member's level and stats, and items and equipment by name with ones you don't have yet. Max crafting materials fills up everything used in forging
+= 遊戲頁面：金幣、小獎章、重鑄寶珠和賭場代幣，每位隊員的等級和屬性，以及按名稱列出的道具和裝備（包括你還沒有的）。「製作材料拉滿」會補滿鍛造所用的一切
 
 bf2savefile.sav (title id 0100E95004038000)
 = bf2savefile.sav（標題 ID 0100E95004038000）
@@ -42898,9 +42911,60 @@ These are the game's own variable names; values inside characters or other objec
 
 # RPG Maker and Ren'Py
 
-Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
-= Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot（store_var、加密） · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
-
 Ren'Py persistent data
 = Ren'Py 共用資料
+
+Minor
+= 小
+
+Left arm
+= 左臂
+
+Right arm
+= 右臂
+
+Left leg
+= 左腿
+
+Right leg
+= 右腿
+
+This map file only holds the copy of JC Denton from when he last left this map; the game loads him from the map you were on when saving (its name is in SaveInfo.dxs in the same folder). Open that map's .dxs file to edit him; this copy is shown read-only.
+= 此地圖檔案只儲存著 JC Denton 上次離開該地圖時的副本；遊戲會從您存檔時所在的地圖載入他（地圖名稱在同一資料夾的 SaveInfo.dxs 中）。要編輯他，請開啟那張地圖的 .dxs 檔案；此副本為唯讀。
+
+# RPG Maker and Ren'Py
+
+Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · GameMaker · KiriKiri · WOLF RPG Editor · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+= Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot（store_var、加密） · GameMaker · KiriKiri · WOLF RPG Editor · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+
+# src/game_ui/story.rs
+
+at the passage {0}
+= 目前段落：{0}
+
+in the script {0}
+= 目前劇本：{0}
+
+# src/games.rs
+
+<game>-<date>.save, exported from the game's Saves menu
+= <game>-<date>.save，從遊戲的存檔選單匯出
+
+Game screen: the story's variables (numbers, on/off flags and texts) and what the game's own parts keep, with a filter; the file every save shares also unlocks the gallery and the endings
+= 遊戲介面：故事變數（數字、開關標記和文字）以及遊戲自身元件保存的資料，附篩選；所有存檔共用的檔案還能解鎖圖庫和結局
+
+Game screen: the story's variables as they are at the moment you saved (numbers, on/off flags, texts and lists), with money and the like up front and a filter. Works on saves exported to disk from the game's own menu
+= 遊戲介面：存檔那一刻的故事變數（數字、開關標記、文字和清單），金錢等顯示在最前面，附篩選。適用於從遊戲選單匯出到磁碟的存檔
+
+Game screen: the story's variables in every save slot (numbers, on/off flags, texts and lists), and the variables all slots share, with a button for the gallery and the endings
+= 遊戲介面：每個存檔位的故事變數（數字、開關標記、文字和清單），以及所有存檔位共用的變數，附有圖庫和結局按鈕
+
+the game's own folder
+= 遊戲本身的資料夾
+
+Naninovel
+= Naninovel
+
+Twine
+= Twine
 

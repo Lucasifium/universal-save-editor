@@ -7,7 +7,8 @@
 //!
 //! Unreal Engine 5.4 and later write each property's complete type (`MapProperty` of
 //! `NameProperty` to `IntProperty`, …) in the tag, so arrays, sets and maps are read
-//! element by element there; older saves still show maps and sets as skipped bytes.
+//! element by element there. Older saves name only `StructProperty`, not which struct, so the
+//! ways a struct can be written are tried until one fills the property exactly (`As`).
 
 use super::gvas_pal as pal;
 use crate::tree::{child, int_in, num, unique_key, Backend, Patches, TreeDoc};
@@ -31,6 +32,8 @@ enum Kind {
     /// A UE 5.4 boolean kept in its tag's flags byte (bit 0x10); holds the other bits.
     TagBool(u8),
     Str,
+    /// An enumerator, `EKind::Value`: it can become another one the save uses.
+    Enum,
     /// A Palworld character field the save leaves out (`gvas_pal::FIELDS[n]`): written as a
     /// whole new property when changed. The flag is the early (`IntProperty`) layout.
     NewField(u8, bool),
@@ -47,6 +50,21 @@ struct TypeName {
     name: String,
     inner: Vec<TypeName>,
 }
+
+/// How an entry of an older save's map or set may be written.
+#[derive(Clone, Copy, Debug)]
+enum As {
+    Scalar(Kind),
+    /// A name, an enumerator or a path.
+    Name,
+    Text,
+    Props,
+    /// A struct of so many bytes in its own form (a GUID, a vector).
+    Raw(usize),
+}
+
+/// The most names offered for editing: each is a value of its own, and a big save has too many.
+const MAX_NAMES: usize = 50_000;
 
 /// UE 5.4 property tag flags.
 /// The most numbers of one array that are listed one by one (the rest of a longer array is kept as it is).
@@ -78,6 +96,8 @@ struct P<'a> {
     /// Editable values as (pointer, leaf), in leaf order: a try that didn't fit takes its own
     /// off the end, with no walk over the whole list (a big world has over a million).
     editable: Vec<(String, usize)>,
+    /// The same for names and enumerators, which are only offered where no game screen shows them.
+    names: Vec<(String, usize)>,
     /// UE 5.4+ tags with complete type names.
     full_types: bool,
     /// UE5 large world coordinates (vectors of doubles).
@@ -124,7 +144,10 @@ const NATIVE: &[(&str, &str, usize)] = &[
     ("IntVector", "i32", 3),
 ];
 
-impl P<'_> {
+impl<'a> P<'a> {
+    fn new(d: &'a [u8], pos: usize, stopped: &'a std::cell::Cell<Option<Stop>>) -> Self {
+        P { d, pos, leaves: vec![], editable: Vec::new(), names: Vec::new(), full_types: false, lwc: false, stopped, pal: false, pal_early: None, passive_lists: HashMap::new(), pal_world: false, skip_next: false, drop_next: false, limit: d.len(), last_chain: Arc::new([]) }
+    }
     fn take(&mut self, n: usize) -> Result<&[u8], String> {
         if self.stopped.get().is_some() {
             return Err("stopped".into());
@@ -139,6 +162,10 @@ impl P<'_> {
     }
     fn u8(&mut self) -> Result<u8, String> {
         Ok(self.take(1)?[0])
+    }
+    fn text_at(d: &[u8], at: usize) -> Option<String> {
+        let stopped = std::cell::Cell::new(None);
+        P::new(d, at, &stopped).fstring().ok()
     }
     fn fstring(&mut self) -> Result<String, String> {
         let n = self.i32()?;
@@ -210,7 +237,7 @@ impl P<'_> {
             Kind::F64 => num(rd!(f64)),
             Kind::Bool => Value::Bool(rd!(u8) != 0),
             Kind::TagBool(_) => Value::Bool(rd!(u8) & TAG_BOOL_TRUE != 0),
-            Kind::Str => Value::String(self.fstring()?),
+            Kind::Str | Kind::Enum => Value::String(self.fstring()?),
             Kind::NewField(..) | Kind::Passive(_) | Kind::Stack(_) => return Err("not a value kind".into()),
         };
         Ok(self.leaf(ptr, start, kind, sizes, v))
@@ -230,50 +257,109 @@ impl P<'_> {
             _ => return None,
         })
     }
-    /// One key of a UE 4 map or element of a UE 4 set, as text (never editable). Struct keys
-    /// are taken to be GUIDs, which is what saves use.
-    fn legacy_key(&mut self, ty: &str, props_key: bool) -> Result<String, String> {
-        match ty {
-            // Palworld's character map: each key is a little property list of two GUIDs.
-            "StructProperty" if props_key => {
-                let leaves = self.leaves.len();
-                let m = self.props("\u{0}key", &[], None)?;
-                self.leaves.truncate(leaves);
-                Ok(key_text(&Value::Object(m)))
+    /// A name, an enumerator or a path. Names can be changed where no game screen counts on them.
+    fn name(&mut self, ptr: &str, sizes: &[usize]) -> Result<Value, String> {
+        let start = self.pos;
+        let s = self.fstring()?;
+        if !self.pal && self.names.len() < MAX_NAMES && !ptr.starts_with('\u{0}') && !s.starts_with('/') {
+            let kind = if s.contains("::") { Kind::Enum } else { Kind::Str };
+            self.names.push((ptr.to_string(), self.leaves.len()));
+            let sizes = self.chain(sizes);
+            self.leaves.push(Leaf { start, end: self.pos, kind, sizes, count: None });
+        }
+        Ok(Value::String(s))
+    }
+    /// A `TextProperty`: text the player typed is changed in place, a translated one is only shown.
+    fn text(&mut self, ptr: &str, sizes: &[usize]) -> Result<Value, String> {
+        self.take(4)?;
+        match self.u8()? {
+            0xFF if self.pos == self.limit => Ok(Value::String(String::new())),
+            0xFF => match self.i32()? {
+                0 => Ok(Value::String(String::new())),
+                1 => self.scalar(Kind::Str, ptr, sizes),
+                _ => Err("unknown text".into()),
+            },
+            0 => {
+                self.fstring()?;
+                self.fstring()?;
+                self.fstring().map(Value::String)
             }
-            "StructProperty" => Ok(self.take(16)?.iter().map(|b| format!("{b:02x}")).collect()),
-            "NameProperty" | "StrProperty" | "ObjectProperty" | "EnumProperty" | "SoftObjectProperty" => self.fstring(),
-            other => {
-                let k = Self::kind_of(other).ok_or("unsupported map key")?;
-                let leaves = self.leaves.len();
-                let v = self.scalar(k, "\u{0}key", &[])?;
-                self.leaves.truncate(leaves);
-                Ok(key_text(&v))
+            11 => {
+                self.fstring()?;
+                self.fstring().map(Value::String)
             }
+            _ => Err("unknown text".into()),
         }
     }
-    /// A UE 4 set or map (key type `kt`, value type `vt`, empty for a set): its scalar values
-    /// are editable in place; anything it can't read is left to the caller to skip.
+    /// The ways an entry of type `ty` can be written, likeliest first.
+    fn ways(ty: &str, key: bool) -> Result<Vec<As>, String> {
+        Ok(match ty {
+            // Keys are often places on a grid.
+            "StructProperty" if key => vec![As::Props, As::Raw(16), As::Raw(8), As::Raw(12), As::Raw(24)],
+            "StructProperty" => vec![As::Props, As::Raw(16), As::Raw(12), As::Raw(24), As::Raw(8), As::Raw(4), As::Raw(32)],
+            "ByteProperty" => vec![As::Name, As::Scalar(Kind::U8)],
+            "BoolProperty" => vec![As::Scalar(Kind::Bool)],
+            "NameProperty" | "ObjectProperty" | "EnumProperty" | "SoftObjectProperty" => vec![As::Name],
+            "TextProperty" => vec![As::Text],
+            other => vec![As::Scalar(Self::kind_of(other).ok_or("unsupported type in a list")?)],
+        })
+    }
+    fn entry(&mut self, way: As, ptr: &str, sizes: &[usize]) -> Result<Value, String> {
+        match way {
+            As::Scalar(kind) => self.scalar(kind, ptr, sizes),
+            As::Name => self.name(ptr, sizes),
+            As::Text => self.text(ptr, sizes),
+            As::Props => self.props(ptr, sizes, None).map(Value::Object),
+            As::Raw(n) => self.take(n).map(|b| Value::String(raw_text(b))),
+        }
+    }
+    /// A UE 4 set or map (key type `kt`, value type `vt`, empty for a set): its values are
+    /// editable in place; anything it can't read is left to the caller to skip.
     fn legacy_container(&mut self, kt: &str, vt: &str, ptr: &str, chain: &[usize]) -> Result<Value, String> {
         if self.i32()? != 0 {
             return Err("container with removed entries".into());
         }
         let n = self.count()?;
-        if vt.is_empty() {
-            return (0..n).map(|_| self.legacy_key(kt, false).map(Value::String)).collect::<Result<Vec<_>, _>>().map(Value::Array);
+        if self.pal_world && !self.pal && pal::struct_keyed_map(ptr) {
+            return Err("a Palworld world with too many characters to read".into());
         }
-        let props_key = self.pal && pal::struct_keyed_map(ptr);
+        let keys = match (self.pal, pal::struct_keyed_map(ptr)) {
+            // Palworld's character map: each key is a little property list of two GUIDs.
+            (true, true) => vec![As::Props],
+            (true, false) if kt == "StructProperty" => vec![As::Raw(16)],
+            _ => Self::ways(kt, true)?,
+        };
+        let values = if vt.is_empty() { vec![None] } else { Self::ways(vt, false)?.into_iter().map(Some).collect() };
+        let (start, leaves) = (self.pos, self.leaves.len());
+        let mut why = String::new();
+        for &v in &values {
+            for &k in &keys {
+                match self.entries(n, k, v, ptr, chain) {
+                    Ok(out) if self.pos == self.limit => return Ok(out),
+                    r => why = r.err().unwrap_or_else(|| "a list of another size".into()),
+                }
+                if self.stopped.get().is_some() {
+                    return Err("stopped".into());
+                }
+                self.drop_leaves_from(leaves);
+                self.pos = start;
+            }
+        }
+        Err(why)
+    }
+    /// `n` entries of a map, or of a set when it has no values.
+    fn entries(&mut self, n: usize, key: As, value: Option<As>, ptr: &str, chain: &[usize]) -> Result<Value, String> {
+        let Some(value) = value else {
+            return (0..n).map(|i| self.entry(key, &format!("{ptr}/{i}"), chain)).collect::<Result<Vec<_>, _>>().map(Value::Array);
+        };
         let mut m = Map::new();
         for _ in 0..n {
-            let key = self.legacy_key(kt, props_key)?;
-            let k = unique_key(&m, &key);
-            let at = child(ptr, &k);
-            let v = match Self::kind_of(vt) {
-                Some(kind) => self.scalar(kind, &at, chain)?,
-                None if vt == "StructProperty" => self.props(&at, chain, None).map(Value::Object)?,
-                None if vt == "BoolProperty" => self.scalar(Kind::Bool, &at, chain)?,
-                None => return Err("unsupported map value".into()),
-            };
+            // Keys are shown as the entry's name, not edited.
+            let leaves = self.leaves.len();
+            let k = key_text(&self.entry(key, "\u{0}key", &[])?);
+            self.forget_from(leaves);
+            let k = unique_key(&m, &k);
+            let v = self.entry(value, &child(ptr, &k), chain)?;
             m.insert(k, v);
         }
         Ok(Value::Object(m))
@@ -404,7 +490,7 @@ impl P<'_> {
                     if ty == "ByteProperty" && en == "None" && size == 1 {
                         p.scalar(Kind::U8, ptr, &chain)
                     } else {
-                        p.fstring().map(Value::String)
+                        p.name(ptr, &chain)
                     }
                 }))
             }
@@ -417,7 +503,12 @@ impl P<'_> {
             "NameProperty" | "ObjectProperty" | "SoftObjectProperty" | "InterfaceProperty" | "ClassProperty" => {
                 self.guid()?;
                 let start = self.pos;
-                Ok(self.value_or_skip(start, size, |p| p.fstring().map(Value::String)))
+                Ok(self.value_or_skip(start, size, |p| p.name(ptr, &chain)))
+            }
+            "TextProperty" => {
+                self.guid()?;
+                let start = self.pos;
+                Ok(self.value_or_skip(start, size, |p| p.text(ptr, &chain)))
             }
             "SetProperty" | "MapProperty" => {
                 let kt = self.fstring()?;
@@ -542,7 +633,7 @@ impl P<'_> {
                     // Keys are shown as the entry's name, not edited.
                     let leaves = self.leaves.len();
                     let key = key_text(&self.typed(kt, "\u{0}key", sizes, false)?);
-                    self.leaves.truncate(leaves);
+                    self.forget_from(leaves);
                     let k = unique_key(&m, &key);
                     let v = self.typed(vt, &child(ptr, &k), sizes, false)?;
                     m.insert(k, v);
@@ -551,9 +642,8 @@ impl P<'_> {
             }
             "BoolProperty" => self.scalar(Kind::Bool, ptr, sizes),
             "ByteProperty" if ty.inner.is_empty() => self.scalar(Kind::U8, ptr, sizes),
-            "ByteProperty" | "EnumProperty" | "NameProperty" | "ObjectProperty" | "ClassProperty" | "InterfaceProperty" => {
-                self.fstring().map(Value::String)
-            }
+            "ByteProperty" | "EnumProperty" | "NameProperty" | "ObjectProperty" | "ClassProperty" | "InterfaceProperty" => self.name(ptr, sizes),
+            "TextProperty" => self.text(ptr, sizes),
             "SoftObjectProperty" | "SoftClassProperty" => {
                 let parts = [self.fstring()?, self.fstring()?, self.fstring()?];
                 Ok(Value::String(parts.iter().filter(|s| !s.is_empty()).cloned().collect::<Vec<_>>().join(":")))
@@ -675,8 +765,10 @@ impl P<'_> {
     /// Takes the leaves from `from` on, and their pointers, off the end.
     fn forget_from(&mut self, from: usize) {
         self.leaves.truncate(from);
-        while self.editable.last().is_some_and(|e| e.1 >= from) {
-            self.editable.pop();
+        for list in [&mut self.editable, &mut self.names] {
+            while list.last().is_some_and(|e| e.1 >= from) {
+                list.pop();
+            }
         }
     }
     /// One passive skill slot: a name read at `start` (`present`), or an empty slot there.
@@ -841,11 +933,9 @@ impl P<'_> {
                     out.push(self.passive(&item(i), at, false, sizes, count_at, ptr, Value::String(String::new())));
                 }
             }
-            "NameProperty" | "EnumProperty" | "ObjectProperty" | "SoftObjectProperty" => {
-                for _ in 0..n {
-                    out.push(Value::String(self.fstring()?));
-                }
-            }
+            // A byte with an enum type is the enumerator's name.
+            "NameProperty" | "EnumProperty" | "ObjectProperty" | "SoftObjectProperty" | "ByteProperty" => (0..n).try_for_each(|i| self.name(&item(i), sizes).map(|v| out.push(v)))?,
+            "TextProperty" => (0..n).try_for_each(|i| self.text(&item(i), sizes).map(|v| out.push(v)))?,
             other => {
                 let k = Self::kind_of(other).ok_or("unsupported array type")?;
                 // Every listed number is an editable value of its own, about a hundred bytes of
@@ -870,6 +960,35 @@ struct GvasBackend {
     leaves: Vec<Leaf>,
     /// Palworld passive slots and the list each belongs to.
     passive_lists: HashMap<usize, String>,
+    /// The enumerators the save uses, by enum.
+    enums: Arc<HashMap<String, Arc<Vec<String>>>>,
+}
+
+/// The bytes of a struct that isn't named: whole numbers or decimals when that is what they
+/// look like, a GUID's digits otherwise.
+fn raw_text(b: &[u8]) -> String {
+    let hex = || b.iter().map(|b| format!("{b:02x}")).collect();
+    if b.len() == 16 {
+        return hex();
+    }
+    let ints: Vec<i32> = b.chunks_exact(4).map(|c| i32::from_le_bytes(c.try_into().unwrap())).collect();
+    if ints.iter().all(|n| n.unsigned_abs() < 1 << 20) {
+        return ints.iter().map(i32::to_string).collect::<Vec<_>>().join(", ");
+    }
+    let near = |f: &f64| *f == 0.0 || (1e-6..1e9).contains(&f.abs());
+    let floats: Vec<f64> = match b.len() {
+        24 | 32 => b.chunks_exact(8).map(|c| f64::from_le_bytes(c.try_into().unwrap())).collect(),
+        _ => b.chunks_exact(4).map(|c| f32::from_le_bytes(c.try_into().unwrap()).into()).collect(),
+    };
+    if floats.iter().all(near) {
+        return floats.iter().map(|f| format!("{f:.2}")).collect::<Vec<_>>().join(", ");
+    }
+    hex()
+}
+
+/// `EKind::Value` → `EKind`.
+fn enum_of(s: &str) -> &str {
+    s.split_once("::").map_or("", |(e, _)| e)
 }
 
 /// A map key as the entry's name: text as is, numbers written out, struct fields joined.
@@ -921,7 +1040,7 @@ fn encode(kind: Kind, v: &Value) -> Result<Vec<u8>, String> {
         Kind::F64 => v.as_f64().ok_or("must be a number")?.to_le_bytes().to_vec(),
         Kind::Bool => vec![v.as_bool().ok_or("must be on/off")? as u8],
         Kind::TagBool(rest) => vec![rest | if v.as_bool().ok_or("must be on/off")? { TAG_BOOL_TRUE } else { 0 }],
-        Kind::Str => fstring_bytes(v.as_str().ok_or("must be text")?),
+        Kind::Str | Kind::Enum => fstring_bytes(v.as_str().ok_or("must be text")?),
         Kind::Stack(cap) => (int_in(v, 1, cap as i128, "This number")? as i32).to_le_bytes().to_vec(),
         Kind::NewField(f, early) => new_field(f as usize, early, v)?,
         Kind::Passive(_) => match v.as_str().ok_or("must be text")? {
@@ -994,7 +1113,13 @@ impl Backend for GvasBackend {
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
-        encode(self.leaves[leaf].kind, v).map(|_| ())
+        let kind = self.leaves[leaf].kind;
+        if let (Kind::Enum, Some(s)) = (kind, v.as_str()) {
+            if !self.choices(leaf, &Value::Null).is_some_and(|l| l.iter().any(|x| x == s)) {
+                return Err("must be one of the values the save uses".into());
+            }
+        }
+        encode(kind, v).map(|_| ())
     }
 
     /// Passive skills stay packed at the front of their list: emptying one moves the ones after
@@ -1008,6 +1133,11 @@ impl Backend for GvasBackend {
     }
 
     fn choices(&self, leaf: usize, _view: &Value) -> Option<std::sync::Arc<Vec<String>>> {
+        if matches!(self.leaves[leaf].kind, Kind::Enum) {
+            let l = &self.leaves[leaf];
+            let was = P::text_at(&self.raw, l.start)?;
+            return self.enums.get(enum_of(&was)).cloned();
+        }
         static IDS: std::sync::OnceLock<std::sync::Arc<Vec<String>>> = std::sync::OnceLock::new();
         matches!(self.leaves[leaf].kind, Kind::Passive(_))
             .then(|| IDS.get_or_init(|| std::sync::Arc::new(std::iter::once(String::new()).chain(pal::passives().iter().map(|p| p.0.to_string())).collect())).clone())
@@ -1113,7 +1243,7 @@ fn parse_as_magic(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok:
 }
 
 fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: bool, stopped: &std::cell::Cell<Option<Stop>>, own: Option<&Arc<Vec<u8>>>) -> Result<TreeDoc, String> {
-    let mut p = P { d, pos: 0, leaves: vec![], editable: Vec::new(), full_types: false, lwc: false, stopped, pal: false, pal_early: None, passive_lists: HashMap::new(), pal_world: false, skip_next: false, drop_next: false, limit: d.len(), last_chain: Arc::new([]) };
+    let mut p = P::new(d, 0, stopped);
     if p.take(4)? != magic {
         return Err("not GVAS".into());
     }
@@ -1185,10 +1315,26 @@ fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: boo
         }
     }
     let raw = own.cloned().unwrap_or_else(|| Arc::new(d.to_vec()));
-    let backend = GvasBackend { raw, leaves: p.leaves, passive_lists: p.passive_lists };
     let name = if short.is_empty() { "Unreal Engine save".to_string() } else { format!("Unreal Engine save ({short})") };
+    let view = Value::Object(props);
+    let mut enums: HashMap<String, Vec<String>> = HashMap::new();
+    // A screen shows names as what they are; without one, the player may change them.
+    if !p.names.is_empty() && crate::game_ui::detect(&name, &view).is_none() {
+        for (ptr, id) in p.names {
+            if matches!(p.leaves[id].kind, Kind::Enum) {
+                let s = view.pointer(&ptr).and_then(Value::as_str).unwrap_or_default();
+                let known = enums.entry(enum_of(s).to_string()).or_default();
+                if let Err(at) = known.binary_search_by(|x| x.as_str().cmp(s)) {
+                    known.insert(at, s.to_string());
+                }
+            }
+            p.editable.push((ptr, id));
+        }
+    }
     let editable: HashMap<String, usize> = p.editable.into_iter().collect();
-    Ok(TreeDoc::new(Value::Object(props), editable, name, Box::new(backend)))
+    let enums = Arc::new(enums.into_iter().map(|(k, v)| (k, Arc::new(v))).collect());
+    let backend = GvasBackend { raw, leaves: p.leaves, passive_lists: p.passive_lists, enums };
+    Ok(TreeDoc::new(view, editable, name, Box::new(backend)))
 }
 
 #[cfg(test)]
@@ -1203,7 +1349,7 @@ pub(crate) mod tests {
         for n in [i32::MIN, i32::MIN + 1, -(1 << 30), i32::MAX] {
             d[..4].copy_from_slice(&n.to_le_bytes());
             let stopped = std::cell::Cell::new(None);
-            let mut p = P { d: &d, pos: 0, leaves: vec![], editable: Vec::new(), full_types: false, lwc: false, stopped: &stopped, pal: false, pal_early: None, passive_lists: HashMap::new(), pal_world: false, skip_next: false, drop_next: false, limit: d.len(), last_chain: Arc::new([]) };
+            let mut p = P::new(&d, 0, &stopped);
             assert!(p.fstring().is_err(), "{n}");
         }
     }
@@ -1891,6 +2037,60 @@ pub(crate) mod tests {
         let again = parse(&doc.to_bytes().unwrap()).unwrap();
         assert_eq!(again.view.pointer("/Owned/02020202020202020202020202020202").unwrap(), 9999.0);
         assert_eq!(again.view.pointer("/Chars/0/XP").unwrap(), 318093);
+    }
+
+    /// The tag of an older map or set doesn't say which struct it holds.
+    #[test]
+    fn older_maps_and_sets_of_structs_open_whichever_way_they_are_written() {
+        let slot = |id: &str, n: i32| [prop("Id", "NameProperty", &[], &fs(id), false), prop("Count", "IntProperty", &[], &n.to_le_bytes(), false), fs("None")].concat();
+        let place = |x: i32, y: i32| [x.to_le_bytes(), y.to_le_bytes()].concat();
+        let map = |k: &str, v: &str| [fs(k), fs(v)].concat();
+        let list = |items: &[Vec<u8>]| [&0i32.to_le_bytes()[..], &(items.len() as i32).to_le_bytes(), &items.concat()].concat();
+        let text = |t: &[u8]| [&0i32.to_le_bytes()[..], t].concat();
+        let mut raw = sample();
+        raw.truncate(raw.len() - 13);
+        for p in [
+            // Places on a grid, each with a property list.
+            prop("Grid", "MapProperty", &map("StructProperty", "StructProperty"), &list(&[[place(3, -2), slot("Oven", 1)].concat(), [place(4, 0), slot("Sink", 2)].concat()]), false),
+            // Property lists on both sides.
+            prop("Both", "MapProperty", &map("StructProperty", "StructProperty"), &list(&[[slot("Key", 1), slot("Bag", 5)].concat()]), false),
+            prop("Ids", "MapProperty", &map("NameProperty", "StructProperty"), &list(&[[fs("Hero"), vec![0xAB; 16]].concat()]), false),
+            prop("Tags", "SetProperty", &fs("StructProperty"), &list(&[slot("fire", 2), slot("ice", 3)]), false),
+            prop("Ranks", "MapProperty", &map("NameProperty", "EnumProperty"), &list(&[[fs("A"), fs("ERank::Gold")].concat(), [fs("B"), fs("ERank::Iron")].concat()]), false),
+            prop("Bits", "MapProperty", &map("IntProperty", "ByteProperty"), &list(&[[&7i32.to_le_bytes()[..], &[9]].concat()]), false),
+            prop("Typed", "TextProperty", &[], &text(&[&[0xFF][..], &1i32.to_le_bytes(), &fs("My farm")].concat()), false),
+            prop("Told", "TextProperty", &[], &text(&[&[0][..], &fs(""), &fs("K1"), &fs("Chapter one")].concat()), false),
+            prop("Broken", "MapProperty", &map("StructProperty", "IntProperty"), &list(&[vec![1; 3]]), false),
+        ] {
+            raw.extend(p);
+        }
+        raw.extend(fs("None"));
+        raw.extend(0i32.to_le_bytes());
+        let mut doc = parse(&raw).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), raw);
+        for (p, v) in [
+            ("/Grid/3, -2/Id", Value::from("Oven")),
+            ("/Both/Key|1/Count", 5.into()),
+            ("/Ids/Hero", "ab".repeat(16).into()),
+            ("/Tags/1/Count", 3.into()),
+            ("/Ranks/B", "ERank::Iron".into()),
+            ("/Bits/7", 9.into()),
+            ("/Typed", "My farm".into()),
+            ("/Told", "Chapter one".into()),
+            ("/Broken", "<MapProperty: 11 bytes>".into()),
+        ] {
+            assert_eq!(doc.view.pointer(p), Some(&v), "{p}");
+        }
+        assert!(!doc.editable.contains_key("/Told") && !doc.editable.contains_key("/Ids/Hero"));
+        doc.set("/Grid/4, 0/Id", "A longer name".into()).unwrap();
+        doc.set("/Tags/0/Count", 200.into()).unwrap();
+        doc.set("/Ranks/B", "ERank::Gold".into()).unwrap();
+        doc.set("/Typed", "Fazenda São".into()).unwrap();
+        doc.set("/Both/Key|1/Count", 6.into()).unwrap();
+        for bad in ["ERank::Platinum", "Gold", ""] {
+            assert!(doc.set("/Ranks/A", bad.into()).is_err(), "{bad}");
+        }
+        assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view, doc.view);
     }
 
     /// A UE 5.4 type name: name, parameter count, parameters.
