@@ -25059,8 +25059,8 @@ Charm {0}
 Cycle {0}  ·  {1} duplicants  ·  Oxygen Not Included
 = Cycle {0}  ·  {1} Duplicants  ·  Oxygen Not Included
 
-Each save slot is edited separately; the game keeps the slot you load. Item and equipment names aren't known yet — the Values tab lists everything.
-= Chaque emplacement de sauvegarde se modifie séparément ; le jeu conserve celui que vous chargez. Les noms des objets et équipements ne sont pas encore connus : l'onglet Valeurs liste tout.
+Each save slot is edited on its own.
+= Chaque emplacement de sauvegarde se modifie séparément.
 
 Floor {0}
 = Étage {0}
@@ -48460,9 +48460,6 @@ savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange poi
 
 Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported
 = Écran du jeu : argent, points d'échange et bonus achetés (costumes, filtres d'écran, munitions illimitées, dossiers de la bibliothèque) (édition Steam) ; la sauvegarde est déchiffrée et sa somme de contrôle refaite. L'ancienne sauvegarde Games for Windows Live n'est pas prise en charge
-
-Research (0 not started, 1 done)
-= Recherche (0 non commencée, 1 terminée)
 
 Finish all research
 = Terminer toutes les recherches

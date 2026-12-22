@@ -787,6 +787,13 @@ pub(super) fn filter(ui: &mut Ui, id: &str, rows: usize) -> String {
     q.to_lowercase()
 }
 
+/// Whether [`tr_text`] knows `s`: as it is written, or as a word and a number ("Jump 3").
+fn has_words(s: &str) -> bool {
+    use crate::i18n::known;
+    let numbered = |(word, n): (&str, &str)| n.bytes().all(|b| b.is_ascii_digit()) && known(&format!("{word} {{0}}"));
+    known(s) || s.rsplit_once(' ').is_some_and(numbered)
+}
+
 /// A title, heading or label of a table-driven screen in the language in use. Titles such as
 /// "Slot 2: options" or "Spiral Mountain jiggies" are put together from translated parts; names
 /// of games, items and moves stay as they are.
@@ -999,16 +1006,25 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                             (text, if tight { 84.0 } else { HEADING_W }.max(word))
                         })
                         .collect();
+                    // A row's name as stored, in full and as shown.
+                    let names_of = |cx: &GameCtx, key: &str, key_name: &String| {
+                        let raw = row_name(cx, key, key_name);
+                        let name = choices::lookup_name(cx.root, s.name, t.path, &raw).unwrap_or_else(|| raw.clone());
+                        let name = table_row_name(t, name);
+                        // A name from the table is shown whole: "S.T.A.R.S. Badge" is no class path.
+                        let short = if t.names.iter().any(|(_, n)| *n == name) { name.clone() } else { short_item_name(&name) };
+                        (raw, name, short)
+                    };
+                    // Plain words such as "Handgun" and "Rifle" are translated, but only when every
+                    // row is: names of items and people stay in one language.
+                    let in_words = crate::i18n::current_index() != 0 && rows.iter().all(|(_, key, key_name)| has_words(&names_of(cx, key, key_name).2));
                     let head_key = format!("simple_table/{i}/{ti}");
                     let area = crate::widgets::ListBox::show_list(egui::ScrollArea::both(), ui, ("simple_table_scroll", i, ti), 520.0, |ui| {
                         let grid = egui::Grid::new(("simple_table", i, ti)).num_columns(used.len() + 1).spacing([8.0, 4.0]).striped(true).show(ui, |ui| {
                             crate::widgets::header_row_wrapped(ui, &head_key, std::iter::once(("", 0.0)).chain(heads.iter().map(|(h, w)| (h.as_str(), *w))));
                             for (r, key, key_name) in rows.iter() {
-                                let (r, raw) = (*r, row_name(cx, key, key_name));
-                                let name = choices::lookup_name(cx.root, s.name, t.path, &raw).unwrap_or_else(|| raw.clone());
-                                let name = table_row_name(t, name);
-                                // A name from the table is shown whole: "S.T.A.R.S. Badge" is no class path.
-                                let short = if t.names.iter().any(|(_, n)| *n == name) { name.clone() } else { short_item_name(&name) };
+                                let (r, (raw, name, short)) = (*r, names_of(cx, key, key_name));
+                                let short = if in_words { tr_text(&short) } else { short };
                                 // The search finds a row by the name it is shown with or by its id.
                                 if !q.is_empty() && ![&short, &name, &raw].iter().any(|t| t.to_lowercase().contains(&q)) {
                                     continue;
@@ -1017,7 +1033,7 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                                     ui.label(format!("#{}", r + 1));
                                 } else {
                                     let resp = ui.label(short.clone());
-                                    if short != name {
+                                    if short != name && !in_words {
                                         resp.on_hover_text(name.as_str());
                                     }
                                 }

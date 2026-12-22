@@ -1772,7 +1772,7 @@ pub(super) const PRISON: Spec = Spec {
         ],
     }],
     lists: &[List {
-        title: "Research (0 not started, 1 done)",
+        title: "Research",
         path: "/Research",
         shape: Shape::Map,
         names: &[],

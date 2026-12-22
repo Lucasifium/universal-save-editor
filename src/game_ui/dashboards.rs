@@ -358,7 +358,8 @@ fn hades_resources(ui: &mut Ui, cx: &mut GameCtx, two: bool, all: &[String], pre
     let res = "/GameState/Resources";
     panel(ui, "Resources", |ui| {
         let labels: Vec<String> = present.iter().map(|&g| names[g].to_string()).collect();
-        let t = present[tabs(ui, "hades_res_tab", &labels)];
+        // A save with money alone needs no tabs.
+        let t = if labels.len() > 1 { present[tabs(ui, "hades_res_tab", &labels)] } else { present[0] };
         let mut ks: Vec<&String> = all.iter().filter(|k| group(k) == t).collect();
         ks.sort_by_key(|k| (hades_name(k, two).is_none(), hades_name(k, two).map(str::to_string).unwrap_or_else(|| words(k))));
         let cols = ((ui.available_width() / 400.0).floor() as usize).clamp(1, 3);
@@ -1167,7 +1168,7 @@ pub fn onimusha(ui: &mut Ui, cx: &mut GameCtx) {
         .unwrap_or_default();
     if !used.is_empty() {
         panel(ui, "Items", |ui| {
-            egui::Grid::new("oni_items").num_columns(3).striped(true).spacing([12.0, 4.0]).show(ui, |ui| {
+            egui::ScrollArea::vertical().show_list(ui, ("oni_items", i), 560.0, |ui| egui::Grid::new("oni_items").num_columns(3).striped(true).spacing([12.0, 4.0]).show(ui, |ui| {
                 ui.strong(tr("Item"));
                 ui.strong(tr("On hand"));
                 ui.strong(tr("In storage"));
@@ -1180,7 +1181,7 @@ pub fn onimusha(ui: &mut Ui, cx: &mut GameCtx) {
                     cx.cell(ui, &format!("{p}/BoxNum"), 70.0);
                     ui.end_row();
                 }
-            });
+            }));
             ui.weak(tr("The game shows these counts as On Hand and In Storage. Key items (weapons, the bow) have no count."));
             ui.add_space(4.0);
             onimusha_add_material(ui, cx, &items, i);
@@ -1202,16 +1203,16 @@ pub fn onimusha(ui: &mut Ui, cx: &mut GameCtx) {
         let (free, next) = super::crafting::onimusha_charm_free(cx, &charms);
         let mut add: Vec<i64> = vec![];
         panel(ui, "Charms", |ui| {
-            egui::Grid::new("oni_charms").num_columns(3).striped(true).spacing([12.0, 4.0]).show(ui, |ui| {
+            egui::ScrollArea::vertical().show_list(ui, ("oni_charms", i), 560.0, |ui| egui::Grid::new("oni_charms").num_columns(3).striped(true).spacing([12.0, 4.0]).show(ui, |ui| {
                 ui.strong(tr("Charm"));
                 ui.strong(tr("Level"));
                 ui.strong(tr("Worn"));
                 ui.end_row();
                 for (k, id) in &owned {
                     let p = format!("{charms}/{k}");
-                    ui.label(onimusha_charm(*id).map_or_else(|| trf("Charm {0}", &[&id]), str::to_string));
+                    ui.label(onimusha_charm(*id).map_or_else(|| trf("Charm {0}", &[&(k + 1)]), str::to_string));
                     cx.cell(ui, &format!("{p}/Level"), 50.0);
-                    ui.label(if cx.int(&format!("{p}/EquipSlot")).is_some_and(|n| n >= 0) { "Yes" } else { "No" });
+                    ui.label(if cx.int(&format!("{p}/EquipSlot")).is_some_and(|n| n >= 0) { tr("Yes") } else { "" });
                     ui.end_row();
                 }
                 for c in &missing {
@@ -1222,7 +1223,7 @@ pub fn onimusha(ui: &mut Ui, cx: &mut GameCtx) {
                     }
                     ui.end_row();
                 }
-            });
+            }));
             if !missing.is_empty() && ui.add_enabled(free.len() >= missing.len(), egui::Button::new(tr("Add all missing charms"))).clicked() {
                 add = missing.clone();
             }
@@ -1265,7 +1266,7 @@ pub fn onimusha(ui: &mut Ui, cx: &mut GameCtx) {
     });
     onimusha_appearances(ui, cx);
     ui.add_space(4.0);
-    ui.weak(tr("Each save slot is edited separately; the game keeps the slot you load. Item and equipment names aren't known yet \u{2014} the Values tab lists everything."));
+    ui.weak(tr("Each save slot is edited on its own."));
 }
 
 /// Stellaris, Hearts of Iron IV and other Paradox text saves.

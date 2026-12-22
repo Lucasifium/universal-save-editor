@@ -25055,8 +25055,8 @@ Charm {0}
 Cycle {0}  ·  {1} duplicants  ·  Oxygen Not Included
 = 第 {0} 周期  ·  {1} 名复制人  ·  Oxygen Not Included
 
-Each save slot is edited separately; the game keeps the slot you load. Item and equipment names aren't known yet — the Values tab lists everything.
-= 每个存档槽需单独编辑；游戏会保留你加载的存档槽。物品和装备名称暂时未知——“数值”标签页列出了全部内容。
+Each save slot is edited on its own.
+= 每个存档槽需单独编辑。
 
 Floor {0}
 = 第 {0} 层
@@ -48453,9 +48453,6 @@ savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange poi
 
 Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported
 = 游戏界面：金钱、交换点数和已购买的特典（服装、画面滤镜、无限弹药、资料库文件）（Steam 版）；存档会被解密并重新计算校验和。不支持旧的 Games for Windows Live 存档
-
-Research (0 not started, 1 done)
-= 研究（0 为未开始，1 为完成）
 
 Finish all research
 = 完成全部研究

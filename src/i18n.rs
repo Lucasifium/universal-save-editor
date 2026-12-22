@@ -147,6 +147,11 @@ pub fn tr_any(s: &str) -> &str {
     table(i).and_then(|t| t.get(s).copied()).unwrap_or(s)
 }
 
+/// Whether the catalog of the language in use has `s`, be it a text that stays the same there.
+pub fn known(s: &str) -> bool {
+    table(CURRENT.load(Ordering::Relaxed)).is_some_and(|t| t.contains_key(s))
+}
+
 /// Marks a text of a data-driven game screen as translatable (the screen shows it through `tr_any`).
 pub const fn tx(s: &'static str) -> &'static str {
     s

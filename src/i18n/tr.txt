@@ -25051,8 +25051,8 @@ Charm {0}
 Cycle {0}  ·  {1} duplicants  ·  Oxygen Not Included
 = Döngü {0}  ·  {1} duplicant  ·  Oxygen Not Included
 
-Each save slot is edited separately; the game keeps the slot you load. Item and equipment names aren't known yet — the Values tab lists everything.
-= Her kayıt slotu ayrı ayrı düzenlenir; oyun yüklediğiniz slotu korur. Eşya ve ekipman adları henüz bilinmiyor — Değerler sekmesi her şeyi listeler.
+Each save slot is edited on its own.
+= Her kayıt slotu ayrı ayrı düzenlenir.
 
 Floor {0}
 = Kat {0}
@@ -48459,9 +48459,6 @@ savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange poi
 
 Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported
 = Oyun ekranı: para, takas puanları ve satın alınan bonus içerikler (kostümler, ekran filtreleri, sınırsız cephane, kütüphane dosyaları) (Steam sürümü); kayıt çözülür ve sağlama toplamı yeniden hesaplanır. Eski Games for Windows Live kaydı desteklenmez
-
-Research (0 not started, 1 done)
-= Araştırma (0 başlanmadı, 1 tamamlandı)
 
 Finish all research
 = Tüm araştırmaları bitir

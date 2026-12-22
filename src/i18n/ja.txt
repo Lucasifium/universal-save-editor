@@ -25049,8 +25049,8 @@ Charm {0}
 Cycle {0}  ·  {1} duplicants  ·  Oxygen Not Included
 = サイクル {0}  ·  デュプリカント {1} 人  ·  Oxygen Not Included
 
-Each save slot is edited separately; the game keeps the slot you load. Item and equipment names aren't known yet — the Values tab lists everything.
-= 各セーブスロットは個別に編集します。ゲームは読み込んだスロットを保持します。アイテムや装備の名前はまだ不明です。「値」タブにすべて表示されます。
+Each save slot is edited on its own.
+= 各セーブスロットは個別に編集します。
 
 Floor {0}
 = {0} 階
@@ -48449,9 +48449,6 @@ savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange poi
 
 Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported
 = ゲーム画面：お金、交換ポイント、購入済みのボーナス特典（コスチューム、画面フィルター、弾数無限、ライブラリーのファイル）（Steam版）。セーブは復号され、チェックサムは作り直されます。旧Games for Windows Live版のセーブには対応していません
-
-Research (0 not started, 1 done)
-= 研究（0 は未着手、1 は完了）
 
 Finish all research
 = すべての研究を完了

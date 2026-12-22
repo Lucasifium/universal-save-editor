@@ -25051,8 +25051,8 @@ Charm {0}
 Cycle {0}  ·  {1} duplicants  ·  Oxygen Not Included
 = {0}주기  ·  듀플리컨트 {1}명  ·  Oxygen Not Included
 
-Each save slot is edited separately; the game keeps the slot you load. Item and equipment names aren't known yet — the Values tab lists everything.
-= 각 세이브 슬롯은 따로 편집하며, 게임은 불러오는 슬롯을 유지합니다. 아이템과 장비 이름은 아직 알려지지 않았습니다. 값 탭에 모든 항목이 나열됩니다.
+Each save slot is edited on its own.
+= 각 세이브 슬롯은 따로 편집합니다.
 
 Floor {0}
 = {0}층
@@ -48464,9 +48464,6 @@ savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange poi
 
 Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported
 = 게임 화면: 돈, 교환 포인트, 구매한 보너스 특전(의상, 화면 필터, 무한 탄약, 라이브러리 파일)(Steam판). 세이브는 복호화되고 체크섬이 다시 계산됩니다. 예전 Games for Windows Live 세이브는 지원하지 않습니다
-
-Research (0 not started, 1 done)
-= 연구 (0 시작 안 함, 1 완료)
 
 Finish all research
 = 모든 연구 완료
