@@ -656,7 +656,8 @@ impl<'a> Builder<'a> {
 
     /// True when no editable value was added.
     /// The screen offers other choices (see `option`) after the value at `path` (just added)
-    /// changes, so those are left out when the file read back is compared.
+    /// changes, or facts worked out from it, so those are left out when the file read back is
+    /// compared.
     pub fn moves(&mut self, path: &[&str]) {
         let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
         if let Some(&id) = self.editable.get(&ptr) {

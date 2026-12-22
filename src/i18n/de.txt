@@ -747,6 +747,68 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Laufwerke erneut durchsuchen
 
+# src/game_ui/darkest.rs
+
+A trinket added here is a new one; the estate keeps its own. Some can only be worn by one class.
+= Hier hinzugefügte Schmuckstücke sind neu; das Anwesen behält seine eigenen. Manche kann nur eine Klasse tragen.
+
+Add a disease
+= Krankheit hinzufügen
+
+Add a negative quirk
+= Negative Eigenheit hinzufügen
+
+Add a positive quirk
+= Positive Eigenheit hinzufügen
+
+Add a trinket
+= Schmuckstück hinzufügen
+
+Clear all stress
+= Allen Stress entfernen
+
+Cure all diseases
+= Alle Krankheiten heilen
+
+Diseases
+= Krankheiten
+
+Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards), trinkets added and removed by name, and the roster: each hero's name, level, resolve XP, stress, HP, weapon and armour rank, quirks and diseases (add, remove, lock in) and worn trinkets. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
+= Spielansicht: das Anwesen (Gold, Büsten, Porträts, Urkunden, Wappen, Baupläne, Splitter), Schmuckstücke nach Namen hinzufügen und entfernen, und die Heldenliste: Name, Stufe, Entschlossenheits-EP, Stress, LP, Waffen- und Rüstungsrang, Eigenheiten und Krankheiten (hinzufügen, entfernen, festigen) und getragene Schmuckstücke. persist.estate.json oder persist.roster.json öffnen; die anderen Dateien des Profils erscheinen unter Werte
+
+Hero details
+= Heldendetails
+
+Hero {0}
+= Held {0}
+
+Negative
+= Negativ
+
+Positive
+= Positiv
+
+Remove all negative quirks
+= Alle negativen Eigenheiten entfernen
+
+Removes every disease from every hero, bar the Crimson Curse.
+= Entfernt alle Krankheiten von allen Helden, außer dem Purpurnen Fluch.
+
+Removes every negative quirk from every hero, locked in or not.
+= Entfernt alle negativen Eigenheiten von allen Helden, auch gefestigte.
+
+Sets the stress of every hero in the roster to 0.
+= Setzt den Stress aller Helden der Liste auf 0.
+
+Trinket
+= Schmuckstück
+
+Trinkets worn by heroes are kept with the heroes, in the roster file. Some can only be worn by one class.
+= Von Helden getragene Schmuckstücke stehen bei den Helden in der Datei persist.roster.json. Manche kann nur eine Klasse tragen.
+
+{0} in the estate's keeping
+= {0} im Besitz des Anwesens
+
 # # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
 
 Unlock every blueprint found
@@ -1040,6 +1102,88 @@ Aspects
 
 Newer additions
 = Neuere Ergänzungen
+
+# src/game_ui/inscryption.rs: names
+
+Inscryption
+= Inscryption
+
+Special Dagger
+= Special Dagger
+
+# src/game_ui/inscryption.rs
+
+Kaycee's Mod
+= Kaycee's Mod
+
+Kaycee's Mod deck
+= Deck in Kaycee's Mod
+
+Act 1
+= Akt 1
+
+Act 1 deck
+= Deck aus Akt 1
+
+Act 2 collection
+= Sammlung aus Akt 2
+
+Act 2 deck
+= Deck aus Akt 2
+
+Act 3
+= Akt 3
+
+Act 3 currency
+= Währung in Akt 3
+
+Act 3 deck
+= Deck aus Akt 3
+
+Add a sigil
+= Siegel hinzufügen
+
+Add an item
+= Gegenstand hinzufügen
+
+Added health
+= Zusätzliche Gesundheit
+
+Added power
+= Zusätzliche Kraft
+
+Added power, health and sigils are what a card gained at campfires, sacrifice stones and the like.
+= Zusätzliche Kraft, Gesundheit und Siegel sind das, was eine Karte an Lagerfeuern, Opfersteinen und Ähnlichem bekommen hat.
+
+Added sigils
+= Zusätzliche Siegel
+
+Adds one of each card you don't have yet to the act 2 collection.
+= Fügt der Sammlung aus Akt 2 jede Karte, die noch fehlt, einmal hinzu.
+
+Bounty
+= Kopfgeld
+
+Cards
+= Karten
+
+Game screen: the decks of acts 1, 2 and 3 and of Kaycee's Mod, with every card picked by name; power, health and sigils added to a card; items, currency and lives; and the act 2 card collection
+= Spielansicht: die Decks aus Akt 1, 2 und 3 und aus Kaycee's Mod, jede Karte nach Namen wählbar; zusätzliche Kraft, Gesundheit und Siegel einer Karte; Gegenstände, Währung und Leben; und die Kartensammlung aus Akt 2
+
+Get every act 2 card
+= Alle Karten aus Akt 2 holen
+
+Pelts
+= Pelze
+
+The deck keeps its 20 cards. A card you swap in is added to the collection too.
+= Das Deck behält seine 20 Karten. Eine eingetauschte Karte kommt auch in die Sammlung.
+
+This card is in the act 2 deck.
+= Diese Karte ist im Deck aus Akt 2.
+
+{0} cards
+= {0} Karten
 
 # src/game_ui/noita.rs
 
@@ -3306,9 +3450,6 @@ None match.
 None of these codes name “{0}”; they may be for another file in the save folder.
 = Keiner dieser Codes nennt „{0}“; sie gehören vielleicht zu einer anderen Datei im Speicherordner.
 
-None.
-= Keine.
-
 Note: {0}
 = Hinweis: {0}
 
@@ -3980,9 +4121,6 @@ First village: stored resources
 Food
 = Nahrung
 
-GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>: health, level, experience, money, recovery items and materials of each used slot. Slot checksums are written again on save.
-= GAMEDATA aus Documents\My Games\NieR Replicant ver.1.22474487139...\Steam\<account>: Gesundheit, Stufe, Erfahrung, Geld, Heilgegenstände und Materialien jedes benutzten Slots. Die Prüfsummen der Slots werden beim Speichern neu geschrieben.
-
 Gadgets unlocked
 = Freigeschaltete Gadgets
 
@@ -4412,20 +4550,11 @@ Item limit
 Kaine 1: materials
 = Kaine 1: Materialien
 
-Kaine 1: recovery items
-= Kaine 1: Heilgegenstände
-
 Kaine 2: materials
 = Kaine 2: Materialien
 
-Kaine 2: recovery items
-= Kaine 2: Heilgegenstände
-
 Kaine 3: materials
 = Kaine 3: Materialien
-
-Kaine 3: recovery items
-= Kaine 3: Heilgegenstände
 
 Karma
 = Karma
@@ -4499,26 +4628,14 @@ Money gain
 NieR (after ending D): materials
 = NieR (nach Ende D): Materialien
 
-NieR (after ending D): recovery items
-= NieR (nach Ende D): Heilgegenstände
-
 NieR 1: materials
 = NieR 1: Materialien
-
-NieR 1: recovery items
-= NieR 1: Heilgegenstände
 
 NieR 2: materials
 = NieR 2: Materialien
 
-NieR 2: recovery items
-= NieR 2: Heilgegenstände
-
 NieR 3: materials
 = NieR 3: Materialien
-
-NieR 3: recovery items
-= NieR 3: Heilgegenstände
 
 Pickup range
 = Aufnahmereichweite
@@ -4724,9 +4841,6 @@ r_stats<id>.json in the QuickSave folder: mastery and the record of every travel
 save-<name>-<number>.json. Meat is the money; muscle, mysticality, moxie and every skill and perk are in the skills list below (skills are levels, perks are 1 or 0). The game stores most numbers as text, so type digits only.
 = save-<name>-<number>.json. Fleisch ist das Geld; Muskel, Mystik, Dreistigkeit und jede Fertigkeit und jedes Talent stehen in der Fertigkeitenliste unten (Fertigkeiten sind Stufen, Talente 1 oder 0). Das Spiel speichert die meisten Zahlen als Text, gib also nur Ziffern ein.
 
-Play time, Adol's and Laxia's equipment and every item you hold, by item id (up to 999 each). Both checksums are updated when you save.
-= Spielzeit, die Ausrüstung von Adol und Laxia und jeder Gegenstand, den du besitzt, nach Gegenstands-ID (je bis 999). Beide Prüfsummen werden beim Speichern aktualisiert.
-
 Gold, gems, facility and weapon materials, each officer's attack, defence and health, and the weapon-compatibility stars. The checksums are updated when you save.
 = Gold, Edelsteine, Anlagen- und Waffenmaterial, Angriff, Verteidigung und Gesundheit jedes Offiziers sowie die Waffenkompatibilitäts-Sterne. Die Prüfsummen werden beim Speichern aktualisiert.
 
@@ -4741,9 +4855,6 @@ Each custom character's level, experience, attribute points and the six attribut
 
 RQProfile.sav from %LOCALAPPDATA%\\RoboQuest\\Saved\\SaveGames. Wrenches, difficulty, class and statistics.
 = RQProfile.sav aus %LOCALAPPDATA%\RoboQuest\Saved\SaveGames. Schraubenschlüssel, Schwierigkeit, Klasse und Statistiken.
-
-Raises every material this slot already holds (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries.
-= Setzt jedes Material, das dieser Slot bereits besitzt (Pflanzen, Erze, Tierteile, Maschinenteile, Schrott), auf 99, das Maximum des Spiels.
 
 Red orbs
 = Rote Orbs
@@ -13638,9 +13749,6 @@ e.g. Smithing
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat. Der Spielstand wird zum Bearbeiten entschlüsselt und beim Speichern wieder verschlüsselt. Gil geht bis 9.999.999, Gegenstände und Komponenten bis 99. LP, Stärke und Magie sind die eigenen Werte der Figur, ohne Waffen und Accessoires.
 
-Raises every component and catalyst you already have to 99, the most the game holds. Items and key items are left alone.
-= Hebt jede Komponente und jeden Katalysator, die du schon hast, auf 99 an, das Höchste, was das Spiel zulässt. Gegenstände und Schlüsselgegenstände bleiben unberührt.
-
 generalprogress.bepis in the save slot folder. Each weapon variant is 1 when owned and 0 when not; the level files (lvlNprogress.bepis) hold ranks and secrets.
 = generalprogress.bepis im Ordner des Spielstand-Slots. Jede Waffenvariante ist 1, wenn vorhanden, und 0, wenn nicht; die Level-Dateien (lvlNprogress.bepis) enthalten Ränge und Geheimnisse.
 
@@ -15445,9 +15553,6 @@ Hyper modes
 
 INT
 = INT
-
-Ichiban
-= Ichiban
 
 In the party
 = In der Gruppe
@@ -18733,9 +18838,6 @@ yes
 
 {0} (start)
 = {0} (Start)
-
-{0} (upgrade level)
-= {0} (Verbesserungsstufe)
 
 {0} ({1} tiles)
 = {0} ({1} Kacheln)
@@ -25953,9 +26055,6 @@ Zeni
 Cabin
 = Hütte
 
-SaveFile.gwsave from %USERPROFILE%\\AppData\\LocalLow\\Daniel Mullins Games\\Inscryption. The save's bare values are shown with made-up names and written back as they were. Close the game first and keep a copy.
-= SaveFile.gwsave aus %USERPROFILE%\AppData\LocalLow\Daniel Mullins Games\Inscryption. Die nackten Werte des Spielstands werden unter erfundenen Namen gezeigt und so wieder zurückgeschrieben, wie sie waren. Schließe zuerst das Spiel und behalte eine Kopie.
-
 Act 1 currency
 = Akt-1-Währung
 
@@ -28655,9 +28754,6 @@ Game screen: Yagami's money and HP; decrypted with the game's key and the checks
 Game screen: account level and experience, rank, difficulty, and the level and experience of every class and weapon. The game writes every byte of the save one lower; that is undone and redone, and the rest (cosmetics, mods, challenge counters) opens for Tree editing. Checked on a public save
 = Spielansicht: Kontolevel und Erfahrung, Rang, Schwierigkeitsgrad sowie Level und Erfahrung jeder Klasse und Waffe. Das Spiel schreibt jedes Byte des Spielstands um eins niedriger; das wird rückgängig gemacht und wieder angewendet, und der Rest (Kosmetik, Mods, Herausforderungszähler) lässt sich im Baum bearbeiten. An einem öffentlichen Spielstand geprüft
 
-Game screen: act 1 currency and lives, act 2 gold and packs opened, play time. The save's bare values are shown with made-up names and written back as they were. Checked on a public save
-= Spielansicht: Währung und Leben von Akt 1, Gold und geöffnete Packs von Akt 2, Spielzeit. Die blanken Werte des Spielstands werden mit erfundenen Namen angezeigt und unverändert zurückgeschrieben. An einem öffentlichen Spielstand geprüft
-
 Game screen: antimatter, infinity points, eternity points, reality machines and the counters behind them (galaxies, boosts, replicanti, dilation, perk points). Opens the text from Options > Saving > Export save as file (PC and mobile formats). Checked on public sample saves
 = Spielansicht: Antimaterie, Infinity Points, Eternity Points, Reality Machines und die Zähler dahinter (Galaxien, Boosts, Replicanti, Dilation, Perk-Punkte). Öffnet den Text aus Options > Saving > Export save as file (PC- und Mobilformate). An öffentlichen Beispielspielständen geprüft
 
@@ -28958,9 +29054,6 @@ Game screen: gil, Ability Points, consumables and materials, and Max crafting ma
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again. Checked on public saves
 = Spielansicht: Gil, Story-Fortschritt und Triple-Triad-Rekord, Erfahrung, HP und Wertebonus der Gruppe, jede gespeicherte Magie, die Guardian Forces (Erfahrung, HP, erhalten), alle 198 Beutelplätze und die Menge jeder Triple-Triad-Karte. Die CRC des Spielstands wird neu geschrieben. An öffentlichen Spielständen geprüft
 
-Game screen: gil, each party member's CP, HP, strength and magic, and item and component counts with a Max crafting materials button. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves
-= Spielbildschirm: Gil, KP, LP, Stärke und Magie jedes Gruppenmitglieds sowie die Anzahl von Gegenständen und Komponenten mit der Schaltfläche „Handwerksmaterialien maximieren“. Der Spielstand wird entschlüsselt, bearbeitet und wieder verschlüsselt, die Prüfsumme neu geschrieben. An öffentlichen Spielständen geprüft
-
 Game screen: gold and coins, each party member's level, experience, HP, MP, SP, attributes, equipment and conditions, and the stock of every item, weapon, armor, accessory, mana egg and valuable. Checked on public saves
 = Spielansicht: Gold und Münzen, Level, Erfahrung, HP, MP, SP, Attribute, Ausrüstung und Zustände jedes Gruppenmitglieds sowie der Vorrat an jedem Gegenstand, jeder Waffe, Rüstung, jedem Accessoire, Mana-Ei und Wertgegenstand. An öffentlichen Spielständen geprüft
 
@@ -29047,9 +29140,6 @@ Game screen: health, food, water, sleep, the five skills and the day count. Chec
 
 Game screen: health, hunger, sanity, temperature, time alive and the day count. The base64 and zlib wrapper is removed and put back, and the Lua text inside is edited by name (the whole world opens for Tree editing; profile opens as JSON). Checked on a public save
 = Spielansicht: Gesundheit, Hunger, Verstand, Temperatur, Überlebenszeit und der Tageszähler. Die base64- und zlib-Hülle wird entfernt und wieder angebracht, und der Lua-Text darin wird nach Namen bearbeitet (die ganze Welt öffnet sich zur Bearbeitung im Baum; das Profil öffnet sich als JSON). An einem öffentlichen Spielstand geprüft
-
-Game screen: health, level, experience and money of each used slot, plus recovery items and materials with a Max crafting materials button (99 each). Slot checksums are written again on save. Checked on a public save
-= Spielansicht: Gesundheit, Level, Erfahrung und Geld jedes benutzten Slots sowie Heilgegenstände und Materialien mit einer Schaltfläche Max. Herstellungsmaterialien (je 99). Die Slot-Prüfsummen werden beim Speichern neu geschrieben. An einem öffentlichen Spielstand geprüft
 
 Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (checked on a real early-access save; needs the compression library of any installed game, the same way the game reads it)
 = Spielansicht: Gesundheit, Sauerstoff, Nahrung und Wasser mit ihren Maxima, das Spielerinventar und jeder Spind, jedes Fahrzeug und jeder Lagerbehälter, direkt im Spielstand geändert (an einem echten Early-Access-Spielstand geprüft; benötigt die Komprimierungsbibliothek eines beliebigen installierten Spiels, so wie das Spiel sie liest)
@@ -29273,9 +29363,6 @@ Game screen: pg (money), the difficulty, each party member's level, experience, 
 Game screen: pixels and other currencies, item counts in every bag with a Max crafting materials button (ores, bars, cloth and other base-game materials to 1000), health, energy and food, ship level, crew size and fuel tank, deaths and play time; each value is rewritten on its own and the rest of the file kept. Early-access characters (before 1.0) open with what their older layout has. Checked on a real character save
 = Spielansicht: Pixel und andere Währungen, Gegenstandsanzahlen in jeder Tasche mit einer Schaltfläche Max. Herstellungsmaterialien (Erze, Barren, Stoff und andere Materialien des Basisspiels auf 1000), Gesundheit, Energie und Nahrung, Schiffslevel, Crewgröße und Tank, Tode und Spielzeit; jeder Wert wird einzeln neu geschrieben und der Rest der Datei bleibt erhalten. Early-Access-Charaktere (vor 1.0) öffnen sich mit dem, was ihr älteres Layout bietet. An einem echten Charakterspielstand geprüft
 
-Game screen: play time, Adol's and Laxia's equipment and every item you hold (by item id). The two checksums are kept right. Checked on public saves
-= Spielansicht: Spielzeit, Ausrüstung von Adol und Laxia und jeder Gegenstand, den Sie besitzen (nach Gegenstands-ID). Die beiden Prüfsummen bleiben korrekt. An öffentlichen Spielständen geprüft
-
 Game screen: play time, shifts, encounters and each district's experience and duty stars. Plain Unreal GVAS; checked on a public save
 = Spielansicht: Spielzeit, Schichten, Begegnungen sowie Erfahrung und Dienststerne jedes Bezirks. Reines Unreal GVAS; an einem öffentlichen Spielstand geprüft
 
@@ -29381,9 +29468,6 @@ Game screen: the difficulty, each officer's playable flag, life, Musou, attack, 
 
 Game screen: the driver's health, food, water and sleep, the distance driven and the world time, from the .tlds save (a .NET BinaryFormatter file, read and written in place). Checked on a public save
 = Spielansicht: Gesundheit, Nahrung, Wasser und Schlaf des Fahrers, die gefahrene Strecke und die Weltzeit, aus dem .tlds-Spielstand (eine .NET-BinaryFormatter-Datei, direkt gelesen und geschrieben). An einem öffentlichen Spielstand geprüft
-
-Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards) how many of each trinket and estate item it holds, and the roster (each hero's resolve XP, stress, HP, weapon and armour rank, skill upgrade levels), changed in place. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
-= Spielansicht: das Anwesen (Gold, Büsten, Porträts, Urkunden, Wappen, Baupläne, Splitter), wie viele von jedem Schmuckstück und Anwesen-Gegenstand es enthält, und das Roster (Resolve-XP, Stress, HP, Waffen- und Rüstungsrang und Fertigkeits-Upgrade-Stufen jedes Helden), direkt geändert. persist.estate.json oder persist.roster.json öffnen; die übrigen Dateien des Profils erscheinen unter Werte
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not. Checked on public saves
 = Spielansicht: der Alles-freigeschaltet-Schalter, die VS- und Sound-Optionen, der Grand-Prix-Fortschritt jedes Pokals, die mit allen dreißig Maschinen in jeder Klasse gewonnenen Pokale, die Time-Attack-Zeiten (fünf Plätze und die beste Runde) aller vierundzwanzig Strecken und die Death-Race-Zeit. Die Summe jedes Blocks wird beim Speichern neu berechnet; die .sra- und .srm-Spielstände des Emulators öffnen sich mit oder ohne vertauschte Wörter. An öffentlichen Spielständen geprüft
@@ -30684,8 +30768,8 @@ Close the world in Terraria (go back to the title screen) before saving, or the 
 Coins. Tried in the game on a save from the end of a mission. Back up the save first: runes, rewire tools and elixirs aren't located yet.
 = Münzen. Im Spiel an einem Spielstand vom Ende einer Mission getestet. Zuerst den Spielstand sichern: Runen, Rewire-Werkzeuge und Elixiere sind noch nicht lokalisiert.
 
-Colonists' skills and passions and every silver stack can be changed. The rest of this (very large) save is kept as it is.
-= Fertigkeiten und Leidenschaften der Kolonisten sowie jeder Silberstapel lassen sich ändern. Der Rest dieses (sehr großen) Spielstands bleibt unverändert.
+Colonists' skills and passions, research and every silver stack can be changed. The rest of this (very large) save is kept as it is.
+= Fertigkeiten und Leidenschaften der Kolonisten, die Forschung sowie jeder Silberstapel lassen sich ändern. Der Rest dieses (sehr großen) Spielstands bleibt unverändert.
 
 Decrypted for you; the save's MD5 is worked out again and it is encrypted again on save. Edit values with Value search.
 = Für Sie entschlüsselt; die MD5 des Spielstands wird neu berechnet und beim Speichern wieder verschlüsselt. Werte mit der Wertsuche bearbeiten.
@@ -40655,6 +40739,15 @@ e.g. scroll, potion
 = {0} weitere ohne Namen in der Liste des Editors.
 
 # src/game_ui/dashboards.rs (RimWorld traits, needs, health)
+
+Project
+= Projekt
+
+Now researching: {0}
+= Aktuelle Forschung: {0}
+
+A project is finished when its points reach its cost, shown in the game's Research tab.
+= Ein Projekt ist fertig, wenn seine Punkte die Kosten erreichen, die im Forschungsfenster des Spiels stehen.
 No traits.
 = Keine Eigenschaften.
 
@@ -40799,6 +40892,102 @@ Magic and abilities
 
 Learn all magic
 = Alle Zauber lernen
+
+Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
+= Wähle für ein Stück, das du nicht hast, eine Stufe, um es hinzuzufügen. Hast du mehrere der gleichen Art, wird das beste angezeigt.
+
+Abilities of roles this character doesn't have yet are left out.
+= Fähigkeiten von Rollen, die diese Figur noch nicht hat, werden nicht aufgeführt.
+
+Sets every component and catalyst to 99, the most the game holds, and adds the ones you don't have. Items and key items are left alone.
+= Setzt jede Komponente und jeden Katalysator auf 99, das Höchste, was das Spiel zulässt, und fügt fehlende hinzu. Gegenstände und Schlüsselgegenstände bleiben unberührt.
+
+A save slot of KHBbSFM_WW.png (PC).
+= Ein Speicherplatz aus KHBbSFM_WW.png (PC).
+
+Pick a level for a command you don't have to add it to the command list, ready for a deck. A command that carries an ability can't be raised here, because reaching its top level in the game is what teaches the ability. If you have several of one command, the best one is shown.
+= Wähle für ein Kommando, das du nicht hast, eine Stufe, um es in die Kommandoliste aufzunehmen; von dort kommt es in ein Deck. Ein Kommando mit einer Fähigkeit lässt sich hier nicht steigern, denn erst das Erreichen der höchsten Stufe im Spiel lehrt die Fähigkeit. Hast du ein Kommando mehrfach, wird das beste gezeigt.
+
+KHBbSFM_WW.png (every slot in one file)
+= KHBbSFM_WW.png (alle Slots in einer Datei)
+
+Played as
+= Gespielt als
+
+Arena level
+= Arenastufe
+
+Arena medals
+= Arenamedaillen
+
+Attack commands
+= Angriffskommandos
+
+Magic commands
+= Magiekommandos
+
+Movement commands
+= Bewegungskommandos
+
+Defense and reprisal commands
+= Abwehr- und Konterkommandos
+
+Shotlocks
+= Zielschüsse
+
+Drive gauge bars
+= Balken der Drive-Leiste
+
+Summon level
+= Beschwörungsstufe
+
+Kingdom Hearts HD 1.5+2.5 ReMIX (PC): one save slot of the file. Close the game first; pick another slot from the archive's list.
+= Kingdom Hearts HD 1.5+2.5 ReMIX (PC): ein Speicherplatz der Datei. Schließe zuerst das Spiel; wähle einen anderen Platz aus der Liste des Archivs.
+
+Close the game first. Strength, magic and defense follow the level.
+= Zuerst das Spiel schließen. Stärke, Magie und Verteidigung richten sich nach der Stufe.
+
+A PC save (savedata.dat in one of the data folders).
+= Ein PC-Spielstand (savedata.dat in einem der data-Ordner).
+
+Close the game first. The level, experience, strength and defense are saved apart, so change them together.
+= Zuerst das Spiel schließen. Stufe, Erfahrung, Stärke und Verteidigung werden getrennt gespeichert, also ändere sie zusammen.
+
+Fish and bait
+= Fische und Köder
+
+Medicine and food
+= Medizin und Essen
+
+Raises every crafting material to 999, the most the game holds of each. Ones you don't have yet are added too.
+= Setzt jedes Herstellungsmaterial auf 999, das Maximum im Spiel. Materialien, die du noch nicht hast, kommen dazu.
+
+Game screen: level, experience, strength, defense and equipment of all six party members, and every material, medicine, ingredient, fish, armor and accessory by name, with Max crafting materials
+= Spielansicht: Stufe, Erfahrung, Stärke, Verteidigung und Ausrüstung aller sechs Gruppenmitglieder sowie alle Materialien, Arzneien, Zutaten, Fische, Rüstungen und Accessoires nach Namen, mit einer Schaltfläche für maximale Materialien
+
+Raises every material (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries. Ones this slot doesn't have yet are added too.
+= Setzt jedes Material (Pflanzen, Erze, Tierteile, Maschinenteile, Schrott) auf 99, das Maximum des Spiels. Auch Materialien, die dieser Slot noch nicht hat, kommen dazu.
+
+Seeds and crops
+= Samen und Ernte
+
+Bait and fish
+= Köder und Fische
+
+Pick a level for a weapon you don't have to add it. Weapons you own can't be taken away.
+= Wähle für eine Waffe, die du nicht hast, eine Stufe, um sie hinzuzufügen. Waffen, die du besitzt, lassen sich nicht entfernen.
+
+Game screen: health, level, experience and money of each used slot, every weapon and its level, recovery items, seeds, crops, bait, fish and materials, with a Max crafting materials button (99 each)
+= Spielansicht: Gesundheit, Stufe, Erfahrung und Geld jedes benutzten Slots, jede Waffe und ihre Stufe, Heilgegenstände, Samen, Ernte, Köder, Fische und Materialien, mit einer Schaltfläche für maximale Materialien (je 99)
+
+GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>: health, level, experience, money, weapons, items, seeds, crops, bait and fish of each used slot.
+= GAMEDATA aus Documents\My Games\NieR Replicant ver.1.22474487139...\Steam\<account>: Gesundheit, Stufe, Erfahrung, Geld, Waffen, Gegenstände, Samen, Ernte, Köder und Fische jedes benutzten Slots.
+
+Raises the lumber, cloth, metals, glass, plastics, hides, stones, nails and wire in the bag to 500, the most it holds of each. High-density Metal, gems, ingots, insects and key items are left alone.
+= Füllt Holz, Stoff, Metalle, Glas, Kunststoff, Leder, Steine, Nägel und Draht in der Tasche auf 500 auf, das Maximum je Material. High-density Metal, Edelsteine, Barren, Insekten und wichtige Gegenstände bleiben unverändert.
+
+What the party carries, up to the most the bag holds of each. Items in the item box, gear and key items aren't in this list.
+= Was die Gruppe bei sich trägt, bis zum Höchstwert der Tasche. Gegenstände in der Lagerkiste, Ausrüstung und wichtige Gegenstände stehen nicht in dieser Liste.
 
 A PC save (data000.sav and the other slots).
 = Ein PC-Spielstand (data000.sav und die anderen Plätze).

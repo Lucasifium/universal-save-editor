@@ -747,6 +747,68 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# src/game_ui/darkest.rs
+
+A trinket added here is a new one; the estate keeps its own. Some can only be worn by one class.
+= ここで追加した小物は新しいもので、領地の小物は減りません。特定のクラスしか装備できないものもあります。
+
+Add a disease
+= 病気を追加
+
+Add a negative quirk
+= 悪いクセを追加
+
+Add a positive quirk
+= 良いクセを追加
+
+Add a trinket
+= 小物を追加
+
+Clear all stress
+= ストレスをすべて消す
+
+Cure all diseases
+= 病気をすべて治す
+
+Diseases
+= 病気
+
+Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards), trinkets added and removed by name, and the roster: each hero's name, level, resolve XP, stress, HP, weapon and armour rank, quirks and diseases (add, remove, lock in) and worn trinkets. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
+= ゲーム画面：領地（ゴールド、胸像、肖像画、権利書、紋章、設計図、欠片）、名前で追加・削除できる小物、名簿（各ヒーローの名前、レベル、決意経験値、ストレス、HP、武器と防具のランク、クセと病気の追加・削除・固定、装備中の小物）。persist.estate.json か persist.roster.json を開いてください。プロフィールのほかのファイルは「値」に表示されます
+
+Hero details
+= ヒーローの詳細
+
+Hero {0}
+= ヒーロー {0}
+
+Negative
+= 悪いクセ
+
+Positive
+= 良いクセ
+
+Remove all negative quirks
+= 悪いクセをすべて消す
+
+Removes every disease from every hero, bar the Crimson Curse.
+= 全ヒーローの病気をすべて消します。深紅の呪いは残ります。
+
+Removes every negative quirk from every hero, locked in or not.
+= 全ヒーローの悪いクセを、固定済みも含めてすべて消します。
+
+Sets the stress of every hero in the roster to 0.
+= 名簿の全ヒーローのストレスを0にします。
+
+Trinket
+= 小物
+
+Trinkets worn by heroes are kept with the heroes, in the roster file. Some can only be worn by one class.
+= ヒーローが装備中の小物は、名簿のファイル（persist.roster.json）にあります。特定のクラスしか装備できないものもあります。
+
+{0} in the estate's keeping
+= 領地に{0}個
+
 # # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
 
 Unlock every blueprint found
@@ -1040,6 +1102,88 @@ Aspects
 
 Newer additions
 = 新しめの追加分
+
+# src/game_ui/inscryption.rs: names
+
+Inscryption
+= Inscryption
+
+Special Dagger
+= Special Dagger
+
+# src/game_ui/inscryption.rs
+
+Kaycee's Mod
+= Kaycee's Mod
+
+Kaycee's Mod deck
+= Kaycee's Modのデッキ
+
+Act 1
+= 第1幕
+
+Act 1 deck
+= 第1幕のデッキ
+
+Act 2 collection
+= 第2幕のコレクション
+
+Act 2 deck
+= 第2幕のデッキ
+
+Act 3
+= 第3幕
+
+Act 3 currency
+= 第3幕の通貨
+
+Act 3 deck
+= 第3幕のデッキ
+
+Add a sigil
+= 印を追加
+
+Add an item
+= アイテムを追加
+
+Added health
+= 追加した体力
+
+Added power
+= 追加した攻撃力
+
+Added power, health and sigils are what a card gained at campfires, sacrifice stones and the like.
+= 追加した攻撃力、体力、印は、焚き火や生贄の石などでカードが得たものです。
+
+Added sigils
+= 追加した印
+
+Adds one of each card you don't have yet to the act 2 collection.
+= 第2幕のコレクションに、まだ持っていないカードを1枚ずつ追加します。
+
+Bounty
+= 賞金
+
+Cards
+= カード
+
+Game screen: the decks of acts 1, 2 and 3 and of Kaycee's Mod, with every card picked by name; power, health and sigils added to a card; items, currency and lives; and the act 2 card collection
+= ゲーム画面：第1～3幕とKaycee's Modのデッキ（カードは名前で選択）、カードに追加した攻撃力・体力・印、アイテム、通貨、ライフ、第2幕のカードコレクション
+
+Get every act 2 card
+= 第2幕のカードをすべて入手
+
+Pelts
+= 毛皮
+
+The deck keeps its 20 cards. A card you swap in is added to the collection too.
+= デッキは20枚のままです。入れ替えたカードはコレクションにも追加されます。
+
+This card is in the act 2 deck.
+= このカードは第2幕のデッキに入っています。
+
+{0} cards
+= {0}枚
 
 # src/game_ui/noita.rs
 
@@ -3306,9 +3450,6 @@ None match.
 None of these codes name “{0}”; they may be for another file in the save folder.
 = これらのコードに「{0}」を指すものはありません。セーブフォルダ内の別のファイル用かもしれません。
 
-None.
-= なし。
-
 Note: {0}
 = メモ: {0}
 
@@ -3980,9 +4121,6 @@ First village: stored resources
 Food
 = 食料
 
-GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>: health, level, experience, money, recovery items and materials of each used slot. Slot checksums are written again on save.
-= Documents\My Games\NieR Replicant ver.1.22474487139...\Steam\<account> の GAMEDATA：使用中の各スロットの体力、レベル、経験値、お金、回復アイテム、素材。スロットのチェックサムは保存時に書き直されます。
-
 Gadgets unlocked
 = 解放したガジェット
 
@@ -4412,20 +4550,11 @@ Item limit
 Kaine 1: materials
 = Kaine 1: 素材
 
-Kaine 1: recovery items
-= Kaine 1: 回復アイテム
-
 Kaine 2: materials
 = Kaine 2: 素材
 
-Kaine 2: recovery items
-= Kaine 2: 回復アイテム
-
 Kaine 3: materials
 = Kaine 3: 素材
-
-Kaine 3: recovery items
-= Kaine 3: 回復アイテム
 
 Karma
 = カルマ
@@ -4499,26 +4628,14 @@ Money gain
 NieR (after ending D): materials
 = NieR (エンディングD後): 素材
 
-NieR (after ending D): recovery items
-= NieR (エンディングD後): 回復アイテム
-
 NieR 1: materials
 = NieR 1: 素材
-
-NieR 1: recovery items
-= NieR 1: 回復アイテム
 
 NieR 2: materials
 = NieR 2: 素材
 
-NieR 2: recovery items
-= NieR 2: 回復アイテム
-
 NieR 3: materials
 = NieR 3: 素材
-
-NieR 3: recovery items
-= NieR 3: 回復アイテム
 
 Pickup range
 = 取得範囲
@@ -4724,9 +4841,6 @@ r_stats<id>.json in the QuickSave folder: mastery and the record of every travel
 save-<name>-<number>.json. Meat is the money; muscle, mysticality, moxie and every skill and perk are in the skills list below (skills are levels, perks are 1 or 0). The game stores most numbers as text, so type digits only.
 = save-<name>-<number>.json。お金は肉です。筋力・神秘・度胸と、すべてのスキルとパークは下のスキルリストにあります（スキルはレベル、パークは1または0）。ゲームは数値の多くをテキストで保存するため、数字のみ入力してください。
 
-Play time, Adol's and Laxia's equipment and every item you hold, by item id (up to 999 each). Both checksums are updated when you save.
-= プレイ時間、アドルとラクシャの装備、所持しているすべてのアイテム（アイテムID別、各999まで）。保存時に2つのチェックサムが更新されます。
-
 Gold, gems, facility and weapon materials, each officer's attack, defence and health, and the weapon-compatibility stars. The checksums are updated when you save.
 = ゴールド、宝石、施設・武器素材、各武将の攻撃・防御・体力、武器相性の星。保存時にチェックサムが更新されます。
 
@@ -4741,9 +4855,6 @@ Each custom character's level, experience, attribute points and the six attribut
 
 RQProfile.sav from %LOCALAPPDATA%\\RoboQuest\\Saved\\SaveGames. Wrenches, difficulty, class and statistics.
 = %LOCALAPPDATA%\RoboQuest\Saved\SaveGames の RQProfile.sav。レンチ、難易度、クラス、統計。
-
-Raises every material this slot already holds (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries.
-= このスロットが既に持つ素材（植物、鉱石、動物の部位、機械部品、がらくた）をすべてゲームの上限である99にします。
 
 Red orbs
 = 赤オーブ
@@ -13632,9 +13743,6 @@ e.g. Smithing
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat。セーブは編集のために復号され、保存時に再び暗号化されます。ギルは 9,999,999 まで、アイテムと素材は 99 まで。HP・物理・魔力は武器やアクセサリを除いたキャラクター自身の値です。
 
-Raises every component and catalyst you already have to 99, the most the game holds. Items and key items are left alone.
-= 所持している素材と触媒をすべて、ゲームの上限である 99 にします。アイテムと大切なものは変更しません。
-
 generalprogress.bepis in the save slot folder. Each weapon variant is 1 when owned and 0 when not; the level files (lvlNprogress.bepis) hold ranks and secrets.
 = セーブスロットフォルダ内の generalprogress.bepis。各武器バリアントは所持なら 1、未所持なら 0 です。レベルファイル（lvlNprogress.bepis）にはランクとシークレットが入っています。
 
@@ -15429,9 +15537,6 @@ Hyper modes
 
 INT
 = INT
-
-Ichiban
-= Ichiban
 
 In the party
 = パーティ内
@@ -18725,9 +18830,6 @@ yes
 
 {0} (start)
 = {0}（開始地点）
-
-{0} (upgrade level)
-= {0}（強化レベル）
 
 {0} ({1} tiles)
 = {0}（{1}タイル）
@@ -25942,9 +26044,6 @@ Zeni
 Cabin
 = 小屋
 
-SaveFile.gwsave from %USERPROFILE%\\AppData\\LocalLow\\Daniel Mullins Games\\Inscryption. The save's bare values are shown with made-up names and written back as they were. Close the game first and keep a copy.
-= %USERPROFILE%\AppData\LocalLow\Daniel Mullins Games\Inscryption の SaveFile.gwsave。セーブ内のキーなしの値は仮の名前で表示され、元のまま書き戻されます。先にゲームを閉じ、コピーを残してください。
-
 Act 1 currency
 = 第1幕の通貨
 
@@ -28647,9 +28746,6 @@ Game screen: Yagami's money and HP; decrypted with the game's key and the checks
 Game screen: account level and experience, rank, difficulty, and the level and experience of every class and weapon. The game writes every byte of the save one lower; that is undone and redone, and the rest (cosmetics, mods, challenge counters) opens for Tree editing. Checked on a public save
 = ゲーム画面: アカウントのレベルと経験値、ランク、難易度、すべてのクラスと武器のレベルと経験値。ゲームはセーブの全バイトを 1 小さい値で書き込みますが、これは元に戻して再度適用されます。残り (コスメティック、Mod、チャレンジのカウンター) はツリー編集で開きます。公開セーブで確認済みですが
 
-Game screen: act 1 currency and lives, act 2 gold and packs opened, play time. The save's bare values are shown with made-up names and written back as they were. Checked on a public save
-= ゲーム画面: 第 1 幕の通貨とライフ、第 2 幕のゴールドと開封したパック数、プレイ時間。セーブの名前のない値は仮の名前で表示され、元のまま書き戻されます。公開セーブで確認済みですが
-
 Game screen: antimatter, infinity points, eternity points, reality machines and the counters behind them (galaxies, boosts, replicanti, dilation, perk points). Opens the text from Options > Saving > Export save as file (PC and mobile formats). Checked on public sample saves
 = ゲーム画面: 反物質、無限ポイント、永遠ポイント、リアリティマシン、およびその背後にあるカウンター (銀河、ブースト、レプリカンティ、膨張、パークポイント)。Options > Saving > Export save as file (PC とモバイル形式) で出力されたテキストを開きます。公開サンプルのセーブで確認済みですが
 
@@ -28950,9 +29046,6 @@ Game screen: gil, Ability Points, consumables and materials, and Max crafting ma
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again. Checked on public saves
 = ゲーム画面: ギル、ストーリーの進行状況と Triple Triad の記録、パーティの経験値、HP、ステータスボーナス、ストックしているすべての魔法、ガーディアンフォース (経験値、HP、入手状況)、198 個すべてのバッグスロット、各 Triple Triad カードの枚数。セーブの CRC は書き直されます。公開セーブで確認済みですが
 
-Game screen: gil, each party member's CP, HP, strength and magic, and item and component counts with a Max crafting materials button. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves
-= ゲーム画面: ギル、各メンバーの CP・HP・物理・魔力、アイテムと素材の所持数（素材を最大にするボタン付き）。セーブは復号して編集し、チェックサムを書き直して再び暗号化します。公開セーブで確認済みですが
-
 Game screen: gold and coins, each party member's level, experience, HP, MP, SP, attributes, equipment and conditions, and the stock of every item, weapon, armor, accessory, mana egg and valuable. Checked on public saves
 = ゲーム画面: ゴールドとコイン、各パーティメンバーのレベル、経験値、HP、MP、SP、能力値、装備、状態異常、すべてのアイテム、武器、防具、アクセサリー、マナの卵、貴重品のストック。公開セーブで確認済みですが
 
@@ -29039,9 +29132,6 @@ Game screen: health, food, water, sleep, the five skills and the day count. Chec
 
 Game screen: health, hunger, sanity, temperature, time alive and the day count. The base64 and zlib wrapper is removed and put back, and the Lua text inside is edited by name (the whole world opens for Tree editing; profile opens as JSON). Checked on a public save
 = ゲーム画面: 体力、空腹度、正気度、気温、生存時間、日数。base64 と zlib のラップは取り除かれ、保存時に元に戻されます。中の Lua テキストは名前で編集します (ワールド全体はツリー編集で開き、profile は JSON として開きます)。公開セーブで確認済みですが
-
-Game screen: health, level, experience and money of each used slot, plus recovery items and materials with a Max crafting materials button (99 each). Slot checksums are written again on save. Checked on a public save
-= ゲーム画面: 使用中の各スロットの体力、レベル、経験値、所持金、さらに回復アイテムと素材 (各 99 まで増やす「クラフト素材を最大に」ボタン付き)。スロットのチェックサムは保存時に書き直されます。公開セーブで確認済みですが
 
 Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (checked on a real early-access save; needs the compression library of any installed game, the same way the game reads it)
 = ゲーム画面: 体力、酸素、食料、水とそれぞれの最大値、プレイヤーのインベントリとすべてのロッカー、ビークル、収納コンテナー。セーブ内でその場で変更します (実際のアーリーアクセスのセーブで確認済み。ゲームが読み込むのと同じ方法で、インストール済みの任意のゲームの 圧縮ライブラリが必要です)
@@ -29265,9 +29355,6 @@ Game screen: pg (money), the difficulty, each party member's level, experience, 
 Game screen: pixels and other currencies, item counts in every bag with a Max crafting materials button (ores, bars, cloth and other base-game materials to 1000), health, energy and food, ship level, crew size and fuel tank, deaths and play time; each value is rewritten on its own and the rest of the file kept. Early-access characters (before 1.0) open with what their older layout has. Checked on a real character save
 = ゲーム画面: ピクセルとその他の通貨、すべてのバッグのアイテム数 (鉱石、インゴット、布など基本ゲームの素材を 1000 まで増やす「クラフト素材を最大に」ボタン付き)、体力、エネルギー、食料、船のレベル、乗組員数、燃料タンク、死亡回数、プレイ時間。各値は個別に書き換えられ、ファイルの残りはそのまま保たれます。アーリーアクセスのキャラクター (1.0 より前) は、古いレイアウトが持つ範囲で開きます。実際のキャラクターセーブで確認済みですが
 
-Game screen: play time, Adol's and Laxia's equipment and every item you hold (by item id). The two checksums are kept right. Checked on public saves
-= ゲーム画面: プレイ時間、Adol と Laxia の装備、所持しているすべてのアイテム (アイテム ID 別)。2 つのチェックサムは正しく保たれます。公開セーブで確認済みですが
-
 Game screen: play time, shifts, encounters and each district's experience and duty stars. Plain Unreal GVAS; checked on a public save
 = ゲーム画面: プレイ時間、シフト、遭遇回数、各地区の経験値と任務の星。プレーンな Unreal GVAS です。公開セーブで確認済みですが
 
@@ -29373,9 +29460,6 @@ Game screen: the difficulty, each officer's playable flag, life, Musou, attack, 
 
 Game screen: the driver's health, food, water and sleep, the distance driven and the world time, from the .tlds save (a .NET BinaryFormatter file, read and written in place). Checked on a public save
 = ゲーム画面: .tlds セーブ (.NET BinaryFormatter のファイルで、その場で読み書き) のドライバーの体力、食料、水、睡眠、走行距離、ワールド時間。公開セーブで確認済みですが
-
-Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards) how many of each trinket and estate item it holds, and the roster (each hero's resolve XP, stress, HP, weapon and armour rank, skill upgrade levels), changed in place. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
-= ゲーム画面: 領地 (ゴールド、胸像、肖像画、権利書、紋章、設計図、破片) が持つ各トリンケットと領地アイテムの数と、ロスター (各ヒーローの決意 XP、ストレス、HP、武器と防具のランク、スキル強化レベル) をその場で変更します。persist.estate.json または persist.roster.json を開いてください。プロフィールのその他のファイルは「値」に表示されます
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not. Checked on public saves
 = ゲーム画面: 全アンロックのスイッチ、VS とサウンドのオプション、各カップのグランプリの進行状況、全クラスで 30 台すべてのマシンで獲得したカップ、全 24 コースのタイムアタックのタイム (5 位までとベストラップ)、デスレースのタイム。各ブロックの合計値は保存時に作り直されます。エミュレーターの .sra と .srm のセーブはワード入れ替えの有無にかかわらず開きます。公開セーブで確認済みですが
@@ -30670,8 +30754,8 @@ Close the world in Terraria (go back to the title screen) before saving, or the 
 Coins. Tried in the game on a save from the end of a mission. Back up the save first: runes, rewire tools and elixirs aren't located yet.
 = コイン。ミッション終了時のセーブでゲーム内で試しました。先にセーブのバックアップを取ってください。ルーン、リワイヤツール、エリクサーはまだ場所が特定されていません。
 
-Colonists' skills and passions and every silver stack can be changed. The rest of this (very large) save is kept as it is.
-= 入植者のスキルと情熱、およびすべての銀のスタックを変更できます。この（非常に大きな）セーブの残りはそのまま保持されます。
+Colonists' skills and passions, research and every silver stack can be changed. The rest of this (very large) save is kept as it is.
+= 入植者のスキルと情熱、研究、およびすべての銀のスタックを変更できます。この（非常に大きな）セーブの残りはそのまま保持されます。
 
 Decrypted for you; the save's MD5 is worked out again and it is encrypted again on save. Edit values with Value search.
 = 復号済みです。セーブの MD5 は再計算され、保存時に再び暗号化されます。値は「値の検索」で編集してください。
@@ -40643,6 +40727,15 @@ e.g. scroll, potion
 = エディターのリストに名前のないものがあと {0} 件。
 
 # src/game_ui/dashboards.rs (RimWorld traits, needs, health)
+
+Project
+= プロジェクト
+
+Now researching: {0}
+= 研究中: {0}
+
+A project is finished when its points reach its cost, shown in the game's Research tab.
+= プロジェクトは、ポイントがゲームの研究タブに表示されるコストに達すると完了します。
 No traits.
 = 特性はありません。
 
@@ -40787,6 +40880,102 @@ Magic and abilities
 
 Learn all magic
 = 魔法をすべて習得
+
+Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
+= 持っていない装備はレベルを選ぶと追加されます。同じ種類を複数持っている場合は、一番良いものが表示されます。
+
+Abilities of roles this character doesn't have yet are left out.
+= このキャラクターがまだ持っていないロールのアビリティは表示されません。
+
+Sets every component and catalyst to 99, the most the game holds, and adds the ones you don't have. Items and key items are left alone.
+= すべての素材と触媒をゲームの上限である 99 にし、持っていないものは追加します。アイテムと大切なものは変更しません。
+
+A save slot of KHBbSFM_WW.png (PC).
+= KHBbSFM_WW.png のセーブスロット1つ（PC）。
+
+Pick a level for a command you don't have to add it to the command list, ready for a deck. A command that carries an ability can't be raised here, because reaching its top level in the game is what teaches the ability. If you have several of one command, the best one is shown.
+= 持っていないコマンドのレベルを選ぶと、コマンド一覧に加わり、デッキに組み込めます。アビリティ付きのコマンドはここでは上げられません。ゲーム内で最大レベルにするとアビリティを覚えるためです。同じコマンドが複数ある場合は、一番良いものを表示します。
+
+KHBbSFM_WW.png (every slot in one file)
+= KHBbSFM_WW.png (すべてのスロットが 1 ファイルに入っています)
+
+Played as
+= 使用キャラクター
+
+Arena level
+= アリーナレベル
+
+Arena medals
+= アリーナメダル
+
+Attack commands
+= アタックコマンド
+
+Magic commands
+= マジックコマンド
+
+Movement commands
+= 移動コマンド
+
+Defense and reprisal commands
+= 防御・反撃コマンド
+
+Shotlocks
+= シュートロック
+
+Drive gauge bars
+= ドライヴゲージの数
+
+Summon level
+= 召喚レベル
+
+Kingdom Hearts HD 1.5+2.5 ReMIX (PC): one save slot of the file. Close the game first; pick another slot from the archive's list.
+= Kingdom Hearts HD 1.5+2.5 ReMIX（PC）：ファイル内のセーブスロット1つです。先にゲームを閉じてください。別のスロットはアーカイブの一覧から選びます。
+
+Close the game first. Strength, magic and defense follow the level.
+= 先にゲームを閉じてください。攻撃力、魔力、防御力はレベルで決まります。
+
+A PC save (savedata.dat in one of the data folders).
+= PC版のセーブ（data フォルダー内の savedata.dat）。
+
+Close the game first. The level, experience, strength and defense are saved apart, so change them together.
+= 先にゲームを終了してください。レベル、経験値、攻撃力、防御力は別々に保存されているため、まとめて変更してください。
+
+Fish and bait
+= 魚とエサ
+
+Medicine and food
+= 薬と食べ物
+
+Raises every crafting material to 999, the most the game holds of each. Ones you don't have yet are added too.
+= すべての素材をゲームの上限である999にします。まだ持っていない素材も追加されます。
+
+Game screen: level, experience, strength, defense and equipment of all six party members, and every material, medicine, ingredient, fish, armor and accessory by name, with Max crafting materials
+= ゲーム画面：仲間6人全員のレベル、経験値、攻撃力、防御力、装備と、素材、薬、食材、魚、防具、アクセサリーを名前で表示。素材を最大にするボタンつき
+
+Raises every material (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries. Ones this slot doesn't have yet are added too.
+= すべての素材（植物、鉱石、動物の部位、機械部品、がらくた）をゲームの上限である99にします。このスロットがまだ持っていない素材も追加されます。
+
+Seeds and crops
+= 種と作物
+
+Bait and fish
+= エサと魚
+
+Pick a level for a weapon you don't have to add it. Weapons you own can't be taken away.
+= 持っていない武器はレベルを選ぶと追加されます。持っている武器を外すことはできません。
+
+Game screen: health, level, experience and money of each used slot, every weapon and its level, recovery items, seeds, crops, bait, fish and materials, with a Max crafting materials button (99 each)
+= ゲーム画面：使用中の各スロットの体力、レベル、経験値、お金、すべての武器とそのレベル、回復アイテム、種、作物、エサ、魚、素材。素材を最大（各99）にするボタンつき
+
+GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>: health, level, experience, money, weapons, items, seeds, crops, bait and fish of each used slot.
+= Documents\My Games\NieR Replicant ver.1.22474487139...\Steam\<account> の GAMEDATA：使用中の各スロットの体力、レベル、経験値、お金、武器、アイテム、種、作物、エサ、魚。
+
+Raises the lumber, cloth, metals, glass, plastics, hides, stones, nails and wire in the bag to 500, the most it holds of each. High-density Metal, gems, ingots, insects and key items are left alone.
+= 持ち物の木材、布、金属、ガラス、プラスチック、皮、石、釘、針金をそれぞれ上限の500にします。High-density Metal、宝石、インゴット、虫、大事なものは変更しません。
+
+What the party carries, up to the most the bag holds of each. Items in the item box, gear and key items aren't in this list.
+= パーティーの持ち物です。それぞれ所持上限まで設定できます。アイテムボックスの中身、装備、大事なものはこの一覧にありません。
 
 A PC save (data000.sav and the other slots).
 = PC版のセーブ（data000.sav とほかのスロット）。

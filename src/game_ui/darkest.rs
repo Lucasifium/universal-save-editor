@@ -2,13 +2,14 @@
 //! `fmt::darkest`) and Darkest Dungeon II (plain JSON: the profile, a run and its heroes).
 //! One file at a time, as the games keep them: the screen shows what the open file holds.
 
-use crate::i18n::tr;
-use crate::widgets::{ListBox, ScrollLock};
-use super::{columns, fact, fmt_num, hero, panel, words, GameCtx};
+use super::{columns, fact, fmt_num, hero, note_edited, panel, quick_button, words, GameCtx};
+use crate::fmt::darkest_names::{Kind, QUIRKS, TRINKETS};
+use crate::i18n::{tr, trf};
+use crate::widgets::{self, choice_editor_named, ListBox};
 use crate::json_view::pointer_escape;
 use crate::theme;
 use eframe::egui::{self, Color32, RichText, Ui};
-use serde_json::Value;
+use serde_json::{json, Map, Value};
 
 /// Old blood and candle light.
 const BLOOD: Color32 = Color32::from_rgb(140, 28, 24);
@@ -32,9 +33,6 @@ fn rule(ui: &mut Ui, accent: Color32) {
     p.add(egui::Shape::convex_polygon(vec![egui::pos2(c.x, c.y - d), egui::pos2(c.x + d, c.y), egui::pos2(c.x, c.y + d), egui::pos2(c.x - d, c.y)], accent, egui::Stroke::NONE));
 }
 
-fn title(ui: &mut Ui, text: &str, accent: Color32) {
-    ui.label(crate::theme::panel_title(text).color(theme::fg(ui, accent)));
-}
 
 fn object_keys(v: Option<&Value>) -> Vec<String> {
     match v {
@@ -98,53 +96,174 @@ fn estate(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("Busts, portraits, deeds and crests pay for the Hamlet's buildings; spend them in the game."));
         });
     }
-    rule(ui, BLOOD);
-    let lists = [("Trinkets", "/base_root/trinkets/items"), ("Estate items", "/base_root/estate_items/items")];
-    columns(ui, 340.0, lists.len(), |ui, i| {
-        let (name, base) = lists[i];
-        let items = object_keys(cx.get(base));
-        panel(ui, &format!("{name} ({})", items.len()), |ui| {
-            if items.is_empty() {
-                ui.weak(tr("None."));
-                return;
-            }
-            egui::ScrollArea::vertical().show_list(ui, base, 320.0, |ui| {
-                egui::Grid::new(("dd_items", base)).num_columns(2).spacing([16.0, 4.0]).striped(true).show(ui, |ui| {
-                    for k in &items {
-                        let at = join(base, k);
-                        let id = cx.text(&join(&at, "id")).unwrap_or_default();
-                        ui.label(words(&id));
-                        let ap = join(&at, "amount");
-                        if cx.can_edit(&ap) {
-                            cx.compact(ui, &ap, 52.0);
-                        } else {
-                            let n = cx.int(&ap).unwrap_or(0);
-                            ui.label(RichText::new(format!("\u{00D7}{n}")).color(ui.visuals().weak_text_color()));
-                        }
-                        ui.end_row();
-                    }
-                });
+    trinket_store(ui, cx);
+    let base = "/base_root/estate_items/items";
+    let items = object_keys(cx.get(base));
+    if !items.is_empty() {
+        panel(ui, "Estate items", |ui| {
+            columns(ui, 300.0, items.len(), |ui, i| {
+                let at = join(base, &items[i]);
+                let id = cx.text(&join(&at, "id")).unwrap_or_default();
+                cx.row_fixed(ui, &words(&id), &join(&at, "amount"), 180.0, 70.0);
             });
         });
-    });
+    }
     if cx.flag("/base_root/tampering/tampering_manager/foundLocalTamperedFile") || cx.flag("/base_root/tampering/tampering_manager/foundGlobalTamperedFile") {
         ui.colored_label(theme::fg(ui, BLOOD), crate::i18n::tr("The game has marked this profile as tampered with."));
     }
 }
 
+/// Resolve XP at which each resolve level starts, 0 to 6.
+const LEVELS: [i64; 7] = [0, 2, 8, 14, 24, 36, 48];
+
+fn level(xp: i64) -> usize {
+    LEVELS.iter().rposition(|&l| xp >= l).unwrap_or(0)
+}
+
+fn trinket_name(id: &str) -> String {
+    TRINKETS.iter().find(|t| t.0 == id).map_or_else(|| words(id), |t| t.1.to_string())
+}
+
+/// The trinkets on offer: those of an expansion only where the save already has one of its own.
+fn trinkets_for(held: &[String]) -> Vec<&'static (&'static str, &'static str)> {
+    let set = |id: &str| ["cc_", "flag_", "sb_", "com_"].into_iter().find(|s| id.starts_with(s));
+    TRINKETS.iter().filter(|t| set(t.0).is_none_or(|s| held.iter().any(|h| h.starts_with(s)))).collect()
+}
+
+/// The ids in a trinket list.
+fn ids_in(list: Option<&Value>) -> Vec<String> {
+    let entries = list.and_then(Value::as_object);
+    entries.into_iter().flat_map(Map::values).filter_map(|t| t.get("id")?.as_str().map(str::to_string)).collect()
+}
+
+/// `list` without the entry `key`; the ones after it move up, as the game keeps them.
+fn without(list: &Map<String, Value>, key: &str) -> Value {
+    Value::Object(list.iter().filter(|(k, _)| *k != key).enumerate().map(|(i, (_, v))| (i.to_string(), v.clone())).collect())
+}
+
+/// `list` with one more trinket at its end.
+fn with_trinket(list: &Map<String, Value>, id: &str) -> Value {
+    let mut out = list.clone();
+    let next = (list.len()..).find(|n| !list.contains_key(&n.to_string())).unwrap_or_default();
+    out.insert(next.to_string(), json!({"id": id, "type": "trinket", "amount": 1}));
+    Value::Object(out)
+}
+
+/// A drop-down that adds one of `list` (id and name).
+fn adder(ui: &mut Ui, id: &str, label: &str, list: &[(&'static str, &'static str)]) -> Option<&'static str> {
+    let names: Vec<String> = list.iter().map(|t| t.1.to_string()).collect();
+    let picked = choice_editor_named(ui, id, label, &names, 220.0, label)?;
+    list.iter().find(|t| Some(t.1) == picked.as_str()).map(|t| t.0)
+}
+
+/// The trinkets in the estate's keeping.
+fn trinket_store(ui: &mut Ui, cx: &mut GameCtx) {
+    let base = "/base_root/trinkets/items";
+    let Some(list) = cx.get(base).and_then(Value::as_object).cloned() else { return };
+    let change = cx.can_edit(base);
+    let mut next = None;
+    panel(ui, "Trinkets", |ui| {
+        ui.horizontal_wrapped(|ui| {
+            if cx.modified(base) {
+                note_edited(ui);
+            }
+            ui.label(trf("{0} in the estate's keeping", &[&list.len()]));
+        });
+        if change {
+            let held = ids_in(cx.get(base));
+            let offer: Vec<_> = trinkets_for(&held).into_iter().copied().collect();
+            if let Some(id) = adder(ui, "dd_add_trinket", tr("Add a trinket"), &offer) {
+                next = Some(with_trinket(&list, id));
+            }
+        }
+        let mut rows: Vec<(String, &String)> = list.iter().map(|(k, v)| (trinket_name(v["id"].as_str().unwrap_or_default()), k)).collect();
+        rows.sort();
+        egui::ScrollArea::vertical().show_list(ui, base, 420.0, |ui| {
+            columns(ui, 260.0, rows.len(), |ui, i| {
+                let (name, k) = &rows[i];
+                ui.horizontal(|ui| {
+                    if change && widgets::symbol_button(ui, "\u{00D7}", &trf("Remove {0}", &[name]), &trf("Remove {0}", &[name])).clicked() {
+                        next = Some(without(&list, k));
+                    }
+                    ui.label(name); // i18n-ok: the game's own name
+                });
+            });
+        });
+        ui.weak(tr("Trinkets worn by heroes are kept with the heroes, in the roster file. Some can only be worn by one class."));
+    });
+    if let Some(v) = next {
+        cx.set(base, v);
+    }
+}
+
+struct Hero {
+    /// Where the hero's own data is.
+    at: String,
+    name: String,
+    class: String,
+}
+
+fn heroes(cx: &GameCtx) -> Vec<Hero> {
+    let one = |id: String| {
+        let at = format!("{}/hero_file_data/raw_data/base_root", join("/base_root/heroes", &id));
+        cx.get(&at)?;
+        let name = cx.text(&format!("{at}/actor/name")).unwrap_or_else(|| trf("Hero {0}", &[&id]));
+        let class = cx.text(&format!("{at}/heroClass")).map(|c| words(&c)).unwrap_or_default();
+        Some(Hero { at, name, class })
+    };
+    object_keys(cx.get("/base_root/heroes")).into_iter().filter_map(one).collect()
+}
+
+fn quirk(id: &str) -> Option<&'static (&'static str, &'static str, Kind, bool)> {
+    QUIRKS.iter().find(|q| q.0 == id)
+}
+
+/// How many quirks of a kind a hero can have.
+/// cap: the game replaces an old quirk with the new one from here on.
+fn most(kind: Kind) -> usize {
+    match kind {
+        Kind::Positive | Kind::Negative => 5,
+        Kind::Disease => 3,
+    }
+}
+
+fn new_quirk() -> Value {
+    json!({"is_new": false, "is_locked": false, "mission_count": 0, "replaces_quirk": 0, "replaces_quirk_viewed": false, "evolution_duration_remaining": 0})
+}
+
+/// Quick actions over the whole roster.
+fn roster_actions(ui: &mut Ui, cx: &mut GameCtx, heroes: &[Hero]) {
+    let stressed: Vec<String> = heroes.iter().map(|h| format!("{}/m_Stress", h.at)).filter(|p| cx.num(p).is_some_and(|n| n > 0.0) && cx.can_edit(p)).collect();
+    if !stressed.is_empty() && quick_button(ui, tr("Clear all stress"), tr("Sets the stress of every hero in the roster to 0.")) {
+        for p in &stressed {
+            cx.set(p, json!(0.0));
+        }
+    }
+    let kinds = [
+        (Kind::Disease, tr("Cure all diseases"), tr("Removes every disease from every hero, bar the Crimson Curse.")),
+        (Kind::Negative, tr("Remove all negative quirks"), tr("Removes every negative quirk from every hero, locked in or not.")),
+    ];
+    for (kind, label, tip) in kinds {
+        // The Crimson Curse is followed by its own story, so it stays.
+        let goes = |id: &String| quirk(id).is_some_and(|q| q.2 == kind && !q.0.starts_with("disease_vampire"));
+        let mut changes = vec![];
+        for p in heroes.iter().map(|h| format!("{}/quirks", h.at)).filter(|p| cx.can_edit(p)) {
+            let Some(all) = cx.get(&p).and_then(Value::as_object) else { continue };
+            if all.keys().any(goes) {
+                let left: Map<String, Value> = all.iter().filter(|(k, _)| !goes(k)).map(|(k, v)| (k.clone(), v.clone())).collect();
+                changes.push((p, Value::Object(left)));
+            }
+        }
+        if !changes.is_empty() && quick_button(ui, label, tip) {
+            for (p, v) in changes {
+                cx.set(&p, v);
+            }
+        }
+    }
+}
+
 fn roster(ui: &mut Ui, cx: &mut GameCtx) {
-    let ids = object_keys(cx.get("/base_root/heroes"));
-    // (pointer of the hero's own data, name, class)
-    let heroes: Vec<(String, String, String)> = ids
-        .iter()
-        .filter_map(|id| {
-            let b = format!("{}/hero_file_data/raw_data/base_root", join("/base_root/heroes", id));
-            cx.get(&b)?;
-            let name = cx.text(&format!("{b}/actor/name")).unwrap_or_else(|| format!("Hero {id}"));
-            let class = cx.text(&format!("{b}/heroClass")).map(|c| words(&c)).unwrap_or_default();
-            Some((b, name, class))
-        })
-        .collect();
+    let heroes = heroes(cx);
     hero(ui, BLOOD, "Darkest Dungeon", "The Roster \u{2014} heroes of the Hamlet", |ui| {
         fact(ui, "Heroes", &heroes.len().to_string(), BLOOD);
         if let Some(x) = cx.int("/base_root/highest_resolve_xp") {
@@ -155,73 +274,189 @@ fn roster(ui: &mut Ui, cx: &mut GameCtx) {
         ui.weak(tr("No heroes in this roster."));
         return;
     }
+    roster_actions(ui, cx, &heroes);
     panel(ui, "Heroes", |ui| {
-        egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("dd_roster").show_locked(ui, |ui| {
-            egui::Grid::new("dd_roster_grid").num_columns(7).spacing([12.0, 5.0]).striped(true).show(ui, |ui| {
-                for h in ["Hero", "Class", "Resolve XP", "Stress", "HP", "Weapon", "Armour"] {
-                    ui.label(RichText::new(h).strong());
-                }
-                ui.end_row();
-                for (b, name, class) in &heroes {
-                    ui.label(RichText::new(name).color(ui.visuals().strong_text_color()));
-                    ui.label(class); // i18n-ok: a name or value from the save, or already translated
+        let out = egui::ScrollArea::both().show_list(ui, "dd_roster", 420.0, |ui| {
+            egui::Grid::new("dd_roster_grid").num_columns(8).spacing([12.0, 5.0]).striped(true).show(ui, |ui| {
+                widgets::header_row(ui, "dd_roster", [tr("Name"), tr("Class"), tr("Level"), tr("Resolve XP"), tr("Stress"), tr("HP"), tr("Weapon"), tr("Armour")]);
+                for h in &heroes {
+                    cx.compact(ui, &format!("{}/actor/name", h.at), 120.0);
+                    ui.label(&h.class); // i18n-ok: a name from the save
+                    level_pick(ui, cx, h);
                     for (k, w) in [("resolveXp", 56.0), ("m_Stress", 64.0), ("actor/current_hp", 64.0), ("weapon_rank", 40.0), ("armour_rank", 40.0)] {
-                        cx.compact(ui, &format!("{b}/{k}"), w);
+                        cx.compact(ui, &format!("{}/{k}", h.at), w);
                     }
                     ui.end_row();
                 }
             });
         });
+        widgets::sticky_headers(ui, "dd_roster", out.inner_rect);
         ui.weak(tr("Stress 0\u{2013}200 (100 brings an affliction or virtue). Weapon and armour ranks count from 0 (a recruit's gear) to 4 (fully upgraded). HP is the value stored for the hero now. The level follows resolve XP."));
     });
-    rule(ui, BLOOD);
-    // One hero in detail.
-    let id = egui::Id::new("dd_hero_pick");
-    let mut sel = ui.data(|d| d.get_temp::<usize>(id)).unwrap_or(0).min(heroes.len() - 1);
-    ui.horizontal(|ui| {
-        title(ui, "Hero", BLOOD);
-        egui::ComboBox::from_id_salt("dd_hero_combo").selected_text(format!("{} \u{2014} {}", heroes[sel].1, heroes[sel].2)).show_ui(ui, |ui| {
-            for (i, h) in heroes.iter().enumerate() {
-                ui.selectable_value(&mut sel, i, format!("{} \u{2014} {}", h.1, h.2));
+    panel(ui, "Hero details", |ui| {
+        let id = egui::Id::new("dd_hero_pick");
+        let mut sel = ui.data(|d| d.get_temp::<usize>(id)).unwrap_or(0).min(heroes.len() - 1);
+        let titles: Vec<String> = heroes.iter().map(|h| format!("{} \u{2014} {}", h.name, h.class)).collect();
+        ui.horizontal(|ui| {
+            ui.label(tr("Hero"));
+            let r = egui::ComboBox::from_id_salt("dd_hero_combo").width(240.0).selected_text(&titles[sel]).show_ui(ui, |ui| {
+                for (i, t) in titles.iter().enumerate() {
+                    ui.selectable_value(&mut sel, i, t);
+                }
+            });
+            widgets::named(r.response, egui::WidgetType::ComboBox, &format!("{}: {}", tr("Hero"), titles[sel]));
+        });
+        ui.data_mut(|d| d.insert_temp(id, sel));
+        let b = &heroes[sel].at;
+        let held: Vec<String> = heroes.iter().flat_map(|h| ids_in(cx.get(&format!("{}/trinkets/items", h.at)))).collect();
+        columns(ui, 340.0, 2, |ui, col| {
+            if col == 0 {
+                quirks(ui, cx, b);
+            } else {
+                worn(ui, cx, b, &held);
+                skills(ui, cx, b);
             }
         });
     });
-    ui.data_mut(|d| d.insert_temp(id, sel));
-    let b = heroes[sel].0.clone();
-    columns(ui, 340.0, 2, |ui, col| {
-        if col == 0 {
-            panel(ui, "Quirks", |ui| {
-                let quirks = object_keys(cx.get(&format!("{b}/quirks")));
-                if quirks.is_empty() {
-                    ui.weak(tr("None."));
-                }
-                for q in quirks {
-                    let p = join(&format!("{b}/quirks"), &q);
-                    ui.horizontal(|ui| {
-                        ui.label(words(&q));
-                        if cx.get(&join(&p, "is_locked")).is_some() {
-                            cx.chip(ui, "Locked in", &join(&p, "is_locked"), BLOOD);
-                        }
-                    });
-                }
-            });
-        } else {
-            panel(ui, "Skills", |ui| {
-                for (label, k) in [("Combat", "selected_combat_skills"), ("Camping", "selected_camping_skills")] {
-                    let base = format!("{b}/skills/{k}");
-                    let skills = object_keys(cx.get(&base));
-                    if skills.is_empty() {
-                        continue;
+}
+
+/// A hero's level, which is resolve XP under another name.
+fn level_pick(ui: &mut Ui, cx: &mut GameCtx, h: &Hero) {
+    let p = format!("{}/resolveXp", h.at);
+    let now = level(cx.int(&p).unwrap_or(0));
+    let mut pick = now;
+    ui.add_enabled_ui(cx.can_edit(&p), |ui| {
+        let r = egui::ComboBox::from_id_salt(&p).width(50.0).selected_text(now.to_string()).show_ui(ui, |ui| {
+            for i in 0..LEVELS.len() {
+                ui.selectable_value(&mut pick, i, i.to_string());
+            }
+        });
+        widgets::named(r.response, egui::WidgetType::ComboBox, &format!("{}, {}: {now}", h.name, tr("Level")));
+    });
+    if pick != now {
+        cx.set(&p, Value::from(LEVELS[pick]));
+    }
+}
+
+fn quirks(ui: &mut Ui, cx: &mut GameCtx, b: &str) {
+    let base = format!("{b}/quirks");
+    let Some(all) = cx.get(&base).and_then(Value::as_object).cloned() else { return };
+    let change = cx.can_edit(&base);
+    let mut next = None;
+    panel(ui, "Quirks", |ui| {
+        if cx.modified(&base) {
+            note_edited(ui);
+        }
+        let groups = [(Some(Kind::Positive), tr("Positive"), tr("Add a positive quirk")), (Some(Kind::Negative), tr("Negative"), tr("Add a negative quirk")), (Some(Kind::Disease), tr("Diseases"), tr("Add a disease")), (None, tr("Others"), "")];
+        for (kind, name, add) in groups {
+            let of: Vec<&String> = all.keys().filter(|k| quirk(k).map(|q| q.2) == kind).collect();
+            let Some(kind) = kind else {
+                if !of.is_empty() {
+                    ui.strong(name); // i18n-ok: translated above
+                    for k in of {
+                        quirk_row(ui, k, &all, change, &mut next);
                     }
-                    ui.label(RichText::new(crate::i18n::trf("{0} (upgrade level)", &[&label])).strong());
-                    egui::Grid::new(("dd_skills", &base)).num_columns(2).spacing([16.0, 3.0]).show(ui, |ui| {
-                        for s in skills {
-                            cx.grid_row(ui, &words(&s), &join(&base, &s), 44.0);
-                        }
-                    });
-                    ui.add_space(4.0);
+                }
+                continue;
+            };
+            ui.horizontal(|ui| {
+                ui.strong(trf("{0} ({1} of {2})", &[&name, &of.len(), &most(kind)]));
+                if change && of.len() < most(kind) {
+                    let offer: Vec<_> = QUIRKS.iter().filter(|q| q.2 == kind && !q.3 && !all.contains_key(q.0)).map(|q| (q.0, q.1)).collect();
+                    if let Some(id) = adder(ui, add, add, &offer) {
+                        let mut v = all.clone();
+                        v.insert(id.to_string(), new_quirk());
+                        next = Some(Value::Object(v));
+                    }
                 }
             });
+            for k in of {
+                quirk_row(ui, k, &all, change, &mut next);
+            }
+            ui.add_space(6.0);
+        }
+    });
+    if let Some(v) = next {
+        cx.set(&base, v);
+    }
+}
+
+fn quirk_row(ui: &mut Ui, id: &str, all: &Map<String, Value>, change: bool, next: &mut Option<Value>) {
+    let name = quirk(id).map_or_else(|| words(id), |q| q.1.to_string());
+    ui.horizontal(|ui| {
+        if change && widgets::symbol_button(ui, "\u{00D7}", &trf("Remove {0}", &[&name]), &trf("Remove {0}", &[&name])).clicked() {
+            let mut v = all.clone();
+            v.remove(id);
+            *next = Some(Value::Object(v));
+        }
+        ui.label(&name); // i18n-ok: the game's own name
+        // Set through the whole group: an entry that was just added has no place of its own yet.
+        if let Some(was) = all[id].get("is_locked").and_then(Value::as_bool) {
+            let mut on = was;
+            if ui.add_enabled_ui(change, |ui| widgets::checkbox(ui, &mut on, tr("Locked in"))).inner.changed() {
+                let mut v = all.clone();
+                v[id]["is_locked"] = Value::from(on);
+                *next = Some(Value::Object(v));
+            }
+        }
+    });
+}
+
+/// The two trinkets a hero wears. `held` is every trinket worn in this roster.
+fn worn(ui: &mut Ui, cx: &mut GameCtx, b: &str, held: &[String]) {
+    let base = format!("{b}/trinkets/items");
+    let Some(list) = cx.get(&base).and_then(Value::as_object).cloned() else { return };
+    let change = cx.can_edit(&base);
+    let mut next = None;
+    panel(ui, "Trinkets", |ui| {
+        if cx.modified(&base) {
+            note_edited(ui);
+        }
+        let offer: Vec<_> = trinkets_for(held).into_iter().copied().collect();
+        let names: Vec<String> = offer.iter().map(|t| t.1.to_string()).collect();
+        for (k, v) in &list {
+            let name = trinket_name(v["id"].as_str().unwrap_or_default());
+            ui.horizontal(|ui| {
+                if !change {
+                    ui.label(&name); // i18n-ok: the game's own name
+                    return;
+                }
+                if widgets::symbol_button(ui, "\u{00D7}", &trf("Remove {0}", &[&name]), &trf("Remove {0}", &[&name])).clicked() {
+                    next = Some(without(&list, k));
+                }
+                let picked = choice_editor_named(ui, &join(&base, k), &name, &names, 220.0, tr("Trinket"));
+                if let Some(t) = picked.and_then(|n| offer.iter().find(|t| Some(t.1) == n.as_str())) {
+                    let mut to = list.clone();
+                    if let Some(entry) = to.get_mut(k).and_then(Value::as_object_mut) {
+                        entry.insert("id".into(), Value::from(t.0));
+                        next = Some(Value::Object(to));
+                    }
+                }
+            });
+        }
+        // cap: a hero has two trinket slots.
+        if change && list.len() < 2 {
+            if let Some(id) = adder(ui, &base, tr("Add a trinket"), &offer) {
+                next = Some(with_trinket(&list, id));
+            }
+        }
+        ui.weak(tr("A trinket added here is a new one; the estate keeps its own. Some can only be worn by one class."));
+    });
+    if let Some(v) = next {
+        cx.set(&base, v);
+    }
+}
+
+/// The skills chosen for the next expedition. How far each is upgraded is in another file.
+fn skills(ui: &mut Ui, cx: &GameCtx, b: &str) {
+    panel(ui, "Skills", |ui| {
+        for (label, k) in [(tr("Combat"), "selected_combat_skills"), (tr("Camping"), "selected_camping_skills")] {
+            let names: Vec<String> = object_keys(cx.get(&format!("{b}/skills/{k}"))).iter().map(|s| words(s)).collect();
+            if !names.is_empty() {
+                ui.strong(label); // i18n-ok: translated above
+                ui.label(names.join(", "));
+                ui.add_space(4.0);
+            }
         }
     });
 }
@@ -407,6 +642,24 @@ fn dd2_heroes(ui: &mut Ui, cx: &mut GameCtx) {
 mod tests {
     use super::*;
     use serde_json::json;
+
+    #[test]
+    fn trinket_lists_stay_numbered_from_0() {
+        let list = |ids: &[&str]| ids.iter().enumerate().map(|(i, id)| (i.to_string(), json!({"id": id, "type": "trinket", "amount": 1}))).collect::<Map<_, _>>();
+        let l = list(&["a", "b", "c"]);
+        assert_eq!(without(&l, "1"), Value::Object(list(&["a", "c"])));
+        assert_eq!(with_trinket(&l, "d"), Value::Object(list(&["a", "b", "c", "d"])));
+        let all = |held: &[&str]| trinkets_for(&held.iter().map(|h| h.to_string()).collect::<Vec<_>>()).iter().any(|t| t.0.starts_with("sb_"));
+        assert!(!all(&["focus_ring"]) && all(&["sb_1"]), "an expansion's trinkets only where it is owned");
+    }
+
+    #[test]
+    fn levels_and_names() {
+        assert_eq!([0, 1, 2, 13, 14, 48, 999].map(level), [0, 0, 1, 2, 3, 6, 6]);
+        let one = |ids: Vec<&str>| (1..ids.len()).all(|i| !ids[..i].contains(&ids[i]));
+        assert!(one(QUIRKS.iter().map(|q| q.0).collect()) && one(QUIRKS.iter().map(|q| q.1).collect()));
+        assert!(one(TRINKETS.iter().map(|t| t.0).collect()) && one(TRINKETS.iter().map(|t| t.1).collect()));
+    }
 
     #[test]
     fn tells_darkest_dungeon_2_files_apart() {

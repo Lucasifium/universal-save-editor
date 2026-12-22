@@ -747,6 +747,68 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# src/game_ui/darkest.rs
+
+A trinket added here is a new one; the estate keeps its own. Some can only be worn by one class.
+= 여기서 추가한 장신구는 새것이며 영지의 장신구는 그대로 남습니다. 일부는 한 직업만 착용할 수 있습니다.
+
+Add a disease
+= 질병 추가
+
+Add a negative quirk
+= 부정적 특성 추가
+
+Add a positive quirk
+= 긍정적 특성 추가
+
+Add a trinket
+= 장신구 추가
+
+Clear all stress
+= 스트레스 모두 없애기
+
+Cure all diseases
+= 모든 질병 치료
+
+Diseases
+= 질병
+
+Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards), trinkets added and removed by name, and the roster: each hero's name, level, resolve XP, stress, HP, weapon and armour rank, quirks and diseases (add, remove, lock in) and worn trinkets. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
+= 게임 화면: 영지(골드, 흉상, 초상화, 증서, 문장, 설계도, 조각), 이름으로 추가하고 제거하는 장신구, 그리고 영웅 명단: 이름, 레벨, 결의 경험치, 스트레스, HP, 무기와 방어구 등급, 특성과 질병(추가, 제거, 고정), 착용한 장신구. persist.estate.json 또는 persist.roster.json을 여세요. 프로필의 다른 파일은 값에 표시됩니다
+
+Hero details
+= 영웅 상세
+
+Hero {0}
+= 영웅 {0}
+
+Negative
+= 부정적
+
+Positive
+= 긍정적
+
+Remove all negative quirks
+= 부정적 특성 모두 제거
+
+Removes every disease from every hero, bar the Crimson Curse.
+= 모든 영웅의 질병을 없앱니다. 진홍의 저주는 남습니다.
+
+Removes every negative quirk from every hero, locked in or not.
+= 고정 여부와 관계없이 모든 영웅의 부정적 특성을 없앱니다.
+
+Sets the stress of every hero in the roster to 0.
+= 명단에 있는 모든 영웅의 스트레스를 0으로 만듭니다.
+
+Trinket
+= 장신구
+
+Trinkets worn by heroes are kept with the heroes, in the roster file. Some can only be worn by one class.
+= 영웅이 착용한 장신구는 명단 파일(persist.roster.json)에 있습니다. 일부는 한 직업만 착용할 수 있습니다.
+
+{0} in the estate's keeping
+= 영지에 {0}개 보관 중
+
 # # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
 
 Unlock every blueprint found
@@ -1040,6 +1102,88 @@ Aspects
 
 Newer additions
 = 최근 추가된 항목
+
+# src/game_ui/inscryption.rs: names
+
+Inscryption
+= Inscryption
+
+Special Dagger
+= Special Dagger
+
+# src/game_ui/inscryption.rs
+
+Kaycee's Mod
+= Kaycee's Mod
+
+Kaycee's Mod deck
+= Kaycee's Mod 덱
+
+Act 1
+= 1막
+
+Act 1 deck
+= 1막 덱
+
+Act 2 collection
+= 2막 수집품
+
+Act 2 deck
+= 2막 덱
+
+Act 3
+= 3막
+
+Act 3 currency
+= 3막 화폐
+
+Act 3 deck
+= 3막 덱
+
+Add a sigil
+= 인장 추가
+
+Add an item
+= 아이템 추가
+
+Added health
+= 추가 체력
+
+Added power
+= 추가 공격력
+
+Added power, health and sigils are what a card gained at campfires, sacrifice stones and the like.
+= 추가 공격력, 체력, 인장은 카드가 모닥불이나 희생의 돌 등에서 얻은 것입니다.
+
+Added sigils
+= 추가 인장
+
+Adds one of each card you don't have yet to the act 2 collection.
+= 아직 없는 카드를 한 장씩 2막 수집품에 추가합니다.
+
+Bounty
+= 현상금
+
+Cards
+= 카드
+
+Game screen: the decks of acts 1, 2 and 3 and of Kaycee's Mod, with every card picked by name; power, health and sigils added to a card; items, currency and lives; and the act 2 card collection
+= 게임 화면: 1, 2, 3막과 Kaycee's Mod의 덱(카드를 이름으로 선택), 카드에 추가한 공격력과 체력과 인장, 아이템, 화폐, 목숨, 2막 카드 수집품
+
+Get every act 2 card
+= 2막 카드 모두 얻기
+
+Pelts
+= 모피
+
+The deck keeps its 20 cards. A card you swap in is added to the collection too.
+= 덱은 20장을 유지합니다. 바꿔 넣은 카드는 수집품에도 추가됩니다.
+
+This card is in the act 2 deck.
+= 이 카드는 2막 덱에 들어 있습니다.
+
+{0} cards
+= 카드 {0}장
 
 # src/game_ui/noita.rs
 
@@ -3306,9 +3450,6 @@ None match.
 None of these codes name “{0}”; they may be for another file in the save folder.
 = 이 코드 중 “{0}”을(를) 가리키는 것이 없습니다. 세이브 폴더의 다른 파일용일 수 있습니다.
 
-None.
-= 없음.
-
 Note: {0}
 = 참고: {0}
 
@@ -3980,9 +4121,6 @@ First village: stored resources
 Food
 = 음식
 
-GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>: health, level, experience, money, recovery items and materials of each used slot. Slot checksums are written again on save.
-= Documents\My Games\NieR Replicant ver.1.22474487139...\Steam\<account>의 GAMEDATA 파일입니다. 사용 중인 각 슬롯의 체력, 레벨, 경험치, 돈, 회복 아이템, 재료를 편집합니다. 슬롯 체크섬은 저장할 때 다시 기록됩니다.
-
 Gadgets unlocked
 = 해금된 가젯
 
@@ -4412,20 +4550,11 @@ Item limit
 Kaine 1: materials
 = 케이네 1: 재료
 
-Kaine 1: recovery items
-= 케이네 1: 회복 아이템
-
 Kaine 2: materials
 = 케이네 2: 재료
 
-Kaine 2: recovery items
-= 케이네 2: 회복 아이템
-
 Kaine 3: materials
 = 케이네 3: 재료
-
-Kaine 3: recovery items
-= 케이네 3: 회복 아이템
 
 Karma
 = 카르마
@@ -4499,26 +4628,14 @@ Money gain
 NieR (after ending D): materials
 = NieR(엔딩 D 이후): 재료
 
-NieR (after ending D): recovery items
-= NieR(엔딩 D 이후): 회복 아이템
-
 NieR 1: materials
 = NieR 1: 재료
-
-NieR 1: recovery items
-= NieR 1: 회복 아이템
 
 NieR 2: materials
 = NieR 2: 재료
 
-NieR 2: recovery items
-= NieR 2: 회복 아이템
-
 NieR 3: materials
 = NieR 3: 재료
-
-NieR 3: recovery items
-= NieR 3: 회복 아이템
 
 Pickup range
 = 획득 범위
@@ -4724,9 +4841,6 @@ r_stats<id>.json in the QuickSave folder: mastery and the record of every travel
 save-<name>-<number>.json. Meat is the money; muscle, mysticality, moxie and every skill and perk are in the skills list below (skills are levels, perks are 1 or 0). The game stores most numbers as text, so type digits only.
 = save-<name>-<number>.json. 고기가 돈입니다. 근육, 신비, 재치, 그리고 모든 스킬과 퍽은 아래 스킬 목록에 있습니다(스킬은 레벨, 퍽은 1 또는 0). 게임은 대부분의 숫자를 텍스트로 저장하므로 숫자만 입력하세요.
 
-Play time, Adol's and Laxia's equipment and every item you hold, by item id (up to 999 each). Both checksums are updated when you save.
-= 플레이 시간, 아돌과 락시아의 장비, 보유한 모든 아이템(아이템 ID별, 각각 최대 999개). 저장할 때 두 체크섬이 모두 갱신됩니다.
-
 Gold, gems, facility and weapon materials, each officer's attack, defence and health, and the weapon-compatibility stars. The checksums are updated when you save.
 = 골드, 보석, 시설 및 무기 재료, 각 장교의 공격력, 방어력, 체력, 무기 호환 별. 저장할 때 체크섬이 갱신됩니다.
 
@@ -4741,9 +4855,6 @@ Each custom character's level, experience, attribute points and the six attribut
 
 RQProfile.sav from %LOCALAPPDATA%\\RoboQuest\\Saved\\SaveGames. Wrenches, difficulty, class and statistics.
 = %LOCALAPPDATA%\RoboQuest\Saved\SaveGames의 RQProfile.sav. 렌치, 난이도, 클래스, 통계를 편집합니다.
-
-Raises every material this slot already holds (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries.
-= 이 슬롯이 이미 보유한 모든 재료(식물, 광석, 동물 부위, 기계 부품, 폐품)를 게임이 소지할 수 있는 최대치인 99로 올립니다.
 
 Red orbs
 = 붉은 오브
@@ -13635,9 +13746,6 @@ e.g. Smithing
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat입니다. 세이브는 편집을 위해 복호화되고 저장할 때 다시 암호화됩니다. 길은 최대 9,999,999, 아이템과 소재는 최대 99까지 올릴 수 있습니다. HP, 힘, 마력은 무기와 액세서리를 뺀 캐릭터 자체 수치입니다.
 
-Raises every component and catalyst you already have to 99, the most the game holds. Items and key items are left alone.
-= 이미 가진 모든 소재와 촉매를 게임의 한도인 99로 올립니다. 아이템과 중요한 물건은 그대로 둡니다.
-
 generalprogress.bepis in the save slot folder. Each weapon variant is 1 when owned and 0 when not; the level files (lvlNprogress.bepis) hold ranks and secrets.
 = 세이브 슬롯 폴더의 generalprogress.bepis입니다. 각 무기 종류는 보유 시 1, 미보유 시 0이며, 레벨 파일(lvlNprogress.bepis)에 랭크와 비밀이 들어 있습니다.
 
@@ -15439,9 +15547,6 @@ Hyper modes
 
 INT
 = INT
-
-Ichiban
-= Ichiban
 
 In the party
 = 파티 내
@@ -18727,9 +18832,6 @@ yes
 
 {0} (start)
 = {0} (시작)
-
-{0} (upgrade level)
-= {0} (강화 레벨)
 
 {0} ({1} tiles)
 = {0} (타일 {1}개)
@@ -25947,9 +26049,6 @@ Zeni
 Cabin
 = 오두막
 
-SaveFile.gwsave from %USERPROFILE%\\AppData\\LocalLow\\Daniel Mullins Games\\Inscryption. The save's bare values are shown with made-up names and written back as they were. Close the game first and keep a copy.
-= %USERPROFILE%\AppData\LocalLow\Daniel Mullins Games\Inscryption의 SaveFile.gwsave입니다. 세이브의 원시 값이 임의로 붙인 이름과 함께 표시되며 원래 그대로 다시 기록됩니다. 먼저 게임을 종료하고 사본을 보관하십시오.
-
 Act 1 currency
 = Act 1 화폐
 
@@ -28649,9 +28748,6 @@ Game screen: Yagami's money and HP; decrypted with the game's key and the checks
 Game screen: account level and experience, rank, difficulty, and the level and experience of every class and weapon. The game writes every byte of the save one lower; that is undone and redone, and the rest (cosmetics, mods, challenge counters) opens for Tree editing. Checked on a public save
 = 게임 화면: 계정 레벨과 경험치, 계급, 난이도, 모든 클래스와 무기의 레벨 및 경험치. 게임은 세이브의 모든 바이트를 1씩 낮춰 기록하는데, 이를 되돌렸다가 다시 적용하며 나머지(치장품, 모드, 도전 카운터)는 트리 편집용으로 열립니다. 공개 세이브로 확인했습니다
 
-Game screen: act 1 currency and lives, act 2 gold and packs opened, play time. The save's bare values are shown with made-up names and written back as they were. Checked on a public save
-= 게임 화면: 1막 재화와 목숨, 2막 골드와 개봉한 팩, 플레이 시간. 세이브의 날것 값은 임의로 붙인 이름으로 표시되며 원래대로 다시 기록됩니다. 공개 세이브로 확인했습니다
-
 Game screen: antimatter, infinity points, eternity points, reality machines and the counters behind them (galaxies, boosts, replicanti, dilation, perk points). Opens the text from Options > Saving > Export save as file (PC and mobile formats). Checked on public sample saves
 = 게임 화면: 반물질, 무한 포인트, 영원 포인트, 현실 기계, 그리고 그 배후의 카운터(은하, 부스트, replicanti, 확장, 퍽 포인트). Options > Saving > Export save as file의 텍스트를 엽니다(PC 및 모바일 형식). 공개 샘플 세이브로 확인했습니다
 
@@ -28952,9 +29048,6 @@ Game screen: gil, Ability Points, consumables and materials, and Max crafting ma
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again. Checked on public saves
 = 게임 화면: gil, 스토리 진행도와 Triple Triad 기록, 파티의 경험치, HP, 능력치 보너스, 보유한 모든 마법, Guardian Forces(경험치, HP, 획득 여부), 198개 가방 슬롯 전체와 각 Triple Triad 카드의 수량. 세이브의 CRC는 다시 기록됩니다. 공개 세이브로 확인했습니다
 
-Game screen: gil, each party member's CP, HP, strength and magic, and item and component counts with a Max crafting materials button. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves
-= 게임 화면: 길, 파티원별 CP, HP, 힘, 마력, 아이템과 소재 개수(제작 재료 최대 버튼 포함). 세이브는 복호화, 편집 후 다시 암호화하며 체크섬을 다시 기록합니다. 공개 세이브로 확인했습니다
-
 Game screen: gold and coins, each party member's level, experience, HP, MP, SP, attributes, equipment and conditions, and the stock of every item, weapon, armor, accessory, mana egg and valuable. Checked on public saves
 = 게임 화면: 골드와 코인, 각 파티원의 레벨, 경험치, HP, MP, SP, 속성, 장비, 상태, 그리고 모든 아이템, 무기, 방어구, 액세서리, mana egg, 귀중품의 재고. 공개 세이브로 확인했습니다
 
@@ -29041,9 +29134,6 @@ Game screen: health, food, water, sleep, the five skills and the day count. Chec
 
 Game screen: health, hunger, sanity, temperature, time alive and the day count. The base64 and zlib wrapper is removed and put back, and the Lua text inside is edited by name (the whole world opens for Tree editing; profile opens as JSON). Checked on a public save
 = 게임 화면: 체력, 허기, 정신력, 온도, 생존 시간, 일수. base64 및 zlib 래퍼는 제거했다가 다시 씌우며 내부의 Lua 텍스트는 이름으로 편집합니다(월드 전체가 트리 편집용으로 열리며 프로필은 JSON으로 열림). 공개 세이브로 확인했습니다
-
-Game screen: health, level, experience and money of each used slot, plus recovery items and materials with a Max crafting materials button (99 each). Slot checksums are written again on save. Checked on a public save
-= 게임 화면: 사용 중인 각 슬롯의 체력, 레벨, 경험치, 돈, 그리고 제작 재료 최대로 버튼(각 99개)이 있는 회복 아이템과 재료. 슬롯 체크섬은 저장할 때 다시 기록됩니다. 공개 세이브로 확인했습니다
 
 Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (checked on a real early-access save; needs the compression library of any installed game, the same way the game reads it)
 = 게임 화면: 최대치가 있는 체력, 산소, 음식, 물, 플레이어 인벤토리와 모든 사물함, 차량, 보관 컨테이너를 세이브에서 그 자리에서 변경합니다(실제 얼리 액세스 세이브로 확인, 게임이 읽는 방식과 같이 설치된 아무 게임의 압축 라이브러리가 필요함)
@@ -29267,9 +29357,6 @@ Game screen: pg (money), the difficulty, each party member's level, experience, 
 Game screen: pixels and other currencies, item counts in every bag with a Max crafting materials button (ores, bars, cloth and other base-game materials to 1000), health, energy and food, ship level, crew size and fuel tank, deaths and play time; each value is rewritten on its own and the rest of the file kept. Early-access characters (before 1.0) open with what their older layout has. Checked on a real character save
 = 게임 화면: 픽셀과 기타 화폐, 모든 가방의 아이템 개수(제작 재료 최대로 버튼으로 광석, 주괴, 천 등 기본 게임 재료를 1000까지 채울 수 있음), 체력, 에너지, 음식, 우주선 레벨, 승무원 수, 연료 탱크, 사망 횟수, 플레이 시간. 각 값은 개별적으로 다시 기록되며 파일의 나머지는 유지됩니다. 얼리 액세스(1.0 이전) 캐릭터는 이전 구조에 있는 항목으로 열립니다. 실제 캐릭터 세이브로 확인했으며
 
-Game screen: play time, Adol's and Laxia's equipment and every item you hold (by item id). The two checksums are kept right. Checked on public saves
-= 게임 화면: 플레이 시간, 아돌과 락시아의 장비, 보유한 모든 아이템(아이템 ID 기준). 두 체크섬은 올바르게 유지됩니다. 공개 세이브로 확인했으며
-
 Game screen: play time, shifts, encounters and each district's experience and duty stars. Plain Unreal GVAS; checked on a public save
 = 게임 화면: 플레이 시간, 근무, 조우, 각 구역의 경험치와 근무 별. 일반 Unreal GVAS이며, 공개 세이브로 확인했습니다
 
@@ -29375,9 +29462,6 @@ Game screen: the difficulty, each officer's playable flag, life, Musou, attack, 
 
 Game screen: the driver's health, food, water and sleep, the distance driven and the world time, from the .tlds save (a .NET BinaryFormatter file, read and written in place). Checked on a public save
 = 게임 화면: 운전자의 체력, 음식, 물, 수면, 주행 거리, 월드 시간. .tlds 세이브(.NET BinaryFormatter 파일, 제자리에서 읽고 씀) 기준입니다. 공개 세이브로 확인했으며
-
-Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards) how many of each trinket and estate item it holds, and the roster (each hero's resolve XP, stress, HP, weapon and armour rank, skill upgrade levels), changed in place. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
-= 게임 화면: 영지(골드, 흉상, 초상화, 증서, 문장, 설계도, 파편), 장신구와 영지 아이템별 보유 수, 로스터(각 영웅의 결의 XP, 스트레스, HP, 무기 및 방어구 랭크, 스킬 강화 레벨). 제자리에서 변경됩니다. persist.estate.json 또는 persist.roster.json을 여세요. 프로필의 다른 파일은 값에 표시됩니다
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not. Checked on public saves
 = 게임 화면: 모든 것 해금 스위치, VS 및 사운드 옵션, 각 컵의 그랑프리 진행도, 모든 클래스에서 서른 대의 머신 전부로 획득한 컵, 스물네 개 코스 전체의 타임 어택 기록(5위까지와 최고 랩), 데스 레이스 기록. 각 블록의 합계는 저장할 때 다시 만들어지며, 에뮬레이터의 .sra 및 .srm 세이브는 워드 순서 교환 여부와 관계없이 열립니다. 공개 세이브로 확인했으며
@@ -30678,8 +30762,8 @@ Close the world in Terraria (go back to the title screen) before saving, or the 
 Coins. Tried in the game on a save from the end of a mission. Back up the save first: runes, rewire tools and elixirs aren't located yet.
 = 코인입니다. 미션 종료 시점의 세이브로 게임에서 시험했습니다. 먼저 세이브를 백업하세요. 룬, 재배선 도구, 엘릭서는 아직 위치를 찾지 못했습니다.
 
-Colonists' skills and passions and every silver stack can be changed. The rest of this (very large) save is kept as it is.
-= 정착민의 스킬과 열정, 모든 은화 더미를 변경할 수 있습니다. 이 (매우 큰) 세이브의 나머지는 그대로 유지됩니다.
+Colonists' skills and passions, research and every silver stack can be changed. The rest of this (very large) save is kept as it is.
+= 정착민의 스킬과 열정, 연구, 모든 은화 더미를 변경할 수 있습니다. 이 (매우 큰) 세이브의 나머지는 그대로 유지됩니다.
 
 Decrypted for you; the save's MD5 is worked out again and it is encrypted again on save. Edit values with Value search.
 = 자동으로 복호화되며, 세이브의 MD5가 다시 계산되고 저장할 때 다시 암호화됩니다. 값은 값 검색으로 편집하세요.
@@ -40658,6 +40742,15 @@ e.g. scroll, potion
 = 편집기 목록에 이름이 없는 것 {0}개 더.
 
 # src/game_ui/dashboards.rs (RimWorld traits, needs, health)
+
+Project
+= 프로젝트
+
+Now researching: {0}
+= 현재 연구: {0}
+
+A project is finished when its points reach its cost, shown in the game's Research tab.
+= 프로젝트는 포인트가 게임의 연구 탭에 표시된 비용에 도달하면 완료됩니다.
 No traits.
 = 특성이 없습니다.
 
@@ -40802,6 +40895,102 @@ Magic and abilities
 
 Learn all magic
 = 모든 마법 습득
+
+Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
+= 없는 장비는 레벨을 고르면 추가됩니다. 같은 종류가 여러 개 있으면 가장 좋은 것이 표시됩니다.
+
+Abilities of roles this character doesn't have yet are left out.
+= 이 캐릭터가 아직 갖지 않은 롤의 어빌리티는 표시되지 않습니다.
+
+Sets every component and catalyst to 99, the most the game holds, and adds the ones you don't have. Items and key items are left alone.
+= 모든 소재와 촉매를 게임의 한도인 99로 맞추고 없는 것은 추가합니다. 아이템과 중요한 물건은 그대로 둡니다.
+
+A save slot of KHBbSFM_WW.png (PC).
+= KHBbSFM_WW.png의 세이브 슬롯 하나(PC).
+
+Pick a level for a command you don't have to add it to the command list, ready for a deck. A command that carries an ability can't be raised here, because reaching its top level in the game is what teaches the ability. If you have several of one command, the best one is shown.
+= 없는 커맨드의 레벨을 고르면 커맨드 목록에 추가되어 덱에 넣을 수 있습니다. 어빌리티가 붙은 커맨드는 여기서 올릴 수 없습니다. 게임에서 최고 레벨에 도달해야 어빌리티를 배우기 때문입니다. 같은 커맨드가 여러 개면 가장 좋은 것이 표시됩니다.
+
+KHBbSFM_WW.png (every slot in one file)
+= KHBbSFM_WW.png (모든 슬롯이 한 파일에 있음)
+
+Played as
+= 플레이한 캐릭터
+
+Arena level
+= 아레나 레벨
+
+Arena medals
+= 아레나 메달
+
+Attack commands
+= 공격 커맨드
+
+Magic commands
+= 마법 커맨드
+
+Movement commands
+= 이동 커맨드
+
+Defense and reprisal commands
+= 방어 및 반격 커맨드
+
+Shotlocks
+= 샷록
+
+Drive gauge bars
+= 드라이브 게이지 수
+
+Summon level
+= 소환 레벨
+
+Kingdom Hearts HD 1.5+2.5 ReMIX (PC): one save slot of the file. Close the game first; pick another slot from the archive's list.
+= Kingdom Hearts HD 1.5+2.5 ReMIX (PC): 파일의 세이브 슬롯 하나입니다. 먼저 게임을 닫으세요. 다른 슬롯은 아카이브 목록에서 고르세요.
+
+Close the game first. Strength, magic and defense follow the level.
+= 먼저 게임을 종료하세요. 힘, 마법, 방어는 레벨에 따라 정해집니다.
+
+A PC save (savedata.dat in one of the data folders).
+= PC 세이브(data 폴더 중 하나에 있는 savedata.dat).
+
+Close the game first. The level, experience, strength and defense are saved apart, so change them together.
+= 먼저 게임을 종료하세요. 레벨, 경험치, 힘, 방어력은 따로 저장되므로 함께 바꾸세요.
+
+Fish and bait
+= 물고기와 미끼
+
+Medicine and food
+= 약과 음식
+
+Raises every crafting material to 999, the most the game holds of each. Ones you don't have yet are added too.
+= 모든 제작 재료를 게임의 최대치인 999로 올립니다. 아직 없는 재료도 추가됩니다.
+
+Game screen: level, experience, strength, defense and equipment of all six party members, and every material, medicine, ingredient, fish, armor and accessory by name, with Max crafting materials
+= 게임 화면: 파티원 여섯 명의 레벨, 경험치, 힘, 방어력, 장비와 모든 재료, 약, 식재료, 물고기, 방어구, 액세서리를 이름으로 표시. 재료를 최대로 채우는 버튼 포함
+
+Raises every material (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries. Ones this slot doesn't have yet are added too.
+= 모든 재료(식물, 광석, 동물 부위, 기계 부품, 폐품)를 게임의 최대치인 99로 올립니다. 이 슬롯에 아직 없는 재료도 추가됩니다.
+
+Seeds and crops
+= 씨앗과 작물
+
+Bait and fish
+= 미끼와 물고기
+
+Pick a level for a weapon you don't have to add it. Weapons you own can't be taken away.
+= 없는 무기의 레벨을 고르면 추가됩니다. 이미 가진 무기는 없앨 수 없습니다.
+
+Game screen: health, level, experience and money of each used slot, every weapon and its level, recovery items, seeds, crops, bait, fish and materials, with a Max crafting materials button (99 each)
+= 게임 화면: 사용 중인 각 슬롯의 체력, 레벨, 경험치, 돈, 모든 무기와 무기 레벨, 회복 아이템, 씨앗, 작물, 미끼, 물고기, 재료. 재료를 최대치(각 99)로 채우는 버튼 포함
+
+GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>: health, level, experience, money, weapons, items, seeds, crops, bait and fish of each used slot.
+= Documents\My Games\NieR Replicant ver.1.22474487139...\Steam\<account>의 GAMEDATA 파일입니다. 사용 중인 각 슬롯의 체력, 레벨, 경험치, 돈, 무기, 아이템, 씨앗, 작물, 미끼, 물고기를 편집합니다.
+
+Raises the lumber, cloth, metals, glass, plastics, hides, stones, nails and wire in the bag to 500, the most it holds of each. High-density Metal, gems, ingots, insects and key items are left alone.
+= 가방에 있는 목재, 천, 금속, 유리, 플라스틱, 가죽, 돌, 못, 철사를 각각 최대치인 500으로 올립니다. High-density Metal, 보석, 주괴, 곤충, 중요한 물건은 그대로 둡니다.
+
+What the party carries, up to the most the bag holds of each. Items in the item box, gear and key items aren't in this list.
+= 파티가 지니고 있는 물건이며 각각 소지 한도까지 설정할 수 있습니다. 아이템 박스의 물건, 장비, 중요한 물건은 이 목록에 없습니다.
 
 A PC save (data000.sav and the other slots).
 = PC 세이브 (data000.sav 및 다른 슬롯).

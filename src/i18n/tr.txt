@@ -747,6 +747,68 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# src/game_ui/darkest.rs
+
+A trinket added here is a new one; the estate keeps its own. Some can only be worn by one class.
+= Buradan eklenen biblo yenidir; malikâne kendi biblolarını korur. Bazılarını yalnızca bir sınıf takabilir.
+
+Add a disease
+= Hastalık ekle
+
+Add a negative quirk
+= Olumsuz tuhaflık ekle
+
+Add a positive quirk
+= Olumlu tuhaflık ekle
+
+Add a trinket
+= Biblo ekle
+
+Clear all stress
+= Tüm stresi sıfırla
+
+Cure all diseases
+= Tüm hastalıkları iyileştir
+
+Diseases
+= Hastalıklar
+
+Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards), trinkets added and removed by name, and the roster: each hero's name, level, resolve XP, stress, HP, weapon and armour rank, quirks and diseases (add, remove, lock in) and worn trinkets. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
+= Oyun ekranı: malikâne (altın, büstler, portreler, tapular, armalar, planlar, parçalar), adıyla eklenip çıkarılan biblolar ve kahraman listesi: ad, seviye, azim TP'si, stres, can, silah ve zırh rütbesi, tuhaflıklar ve hastalıklar (ekle, çıkar, sabitle) ve takılan biblolar. persist.estate.json veya persist.roster.json dosyasını açın; profilin diğer dosyaları Değerler'de görünür
+
+Hero details
+= Kahraman ayrıntıları
+
+Hero {0}
+= Kahraman {0}
+
+Negative
+= Olumsuz
+
+Positive
+= Olumlu
+
+Remove all negative quirks
+= Tüm olumsuz tuhaflıkları kaldır
+
+Removes every disease from every hero, bar the Crimson Curse.
+= Kızıl Lanet dışında her kahramanın tüm hastalıklarını kaldırır.
+
+Removes every negative quirk from every hero, locked in or not.
+= Sabit olsun olmasın, her kahramanın tüm olumsuz tuhaflıklarını kaldırır.
+
+Sets the stress of every hero in the roster to 0.
+= Listedeki her kahramanın stresini 0 yapar.
+
+Trinket
+= Biblo
+
+Trinkets worn by heroes are kept with the heroes, in the roster file. Some can only be worn by one class.
+= Kahramanların taktığı biblolar onlarla birlikte persist.roster.json dosyasındadır. Bazılarını yalnızca bir sınıf takabilir.
+
+{0} in the estate's keeping
+= Malikânede {0} adet
+
 # # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
 
 Unlock every blueprint found
@@ -1040,6 +1102,88 @@ Aspects
 
 Newer additions
 = Daha yeni eklenenler
+
+# src/game_ui/inscryption.rs: names
+
+Inscryption
+= Inscryption
+
+Special Dagger
+= Special Dagger
+
+# src/game_ui/inscryption.rs
+
+Kaycee's Mod
+= Kaycee's Mod
+
+Kaycee's Mod deck
+= Kaycee's Mod destesi
+
+Act 1
+= 1. Perde
+
+Act 1 deck
+= 1. Perde destesi
+
+Act 2 collection
+= 2. Perde koleksiyonu
+
+Act 2 deck
+= 2. Perde destesi
+
+Act 3
+= 3. Perde
+
+Act 3 currency
+= 3. Perde parası
+
+Act 3 deck
+= 3. Perde destesi
+
+Add a sigil
+= Mühür ekle
+
+Add an item
+= Eşya ekle
+
+Added health
+= Eklenen can
+
+Added power
+= Eklenen güç
+
+Added power, health and sigils are what a card gained at campfires, sacrifice stones and the like.
+= Eklenen güç, can ve mühürler, bir kartın kamp ateşlerinde, kurban taşlarında ve benzeri yerlerde kazandıklarıdır.
+
+Added sigils
+= Eklenen mühürler
+
+Adds one of each card you don't have yet to the act 2 collection.
+= 2. Perde koleksiyonuna henüz sahip olmadığın her karttan bir tane ekler.
+
+Bounty
+= Başa konan ödül
+
+Cards
+= Kartlar
+
+Game screen: the decks of acts 1, 2 and 3 and of Kaycee's Mod, with every card picked by name; power, health and sigils added to a card; items, currency and lives; and the act 2 card collection
+= Oyun ekranı: 1., 2. ve 3. perdelerin ve Kaycee's Mod'un desteleri, her kart adıyla seçilir; bir karta eklenen güç, can ve mühürler; eşyalar, para ve canlar; 2. perdenin kart koleksiyonu
+
+Get every act 2 card
+= Tüm 2. Perde kartlarını al
+
+Pelts
+= Postlar
+
+The deck keeps its 20 cards. A card you swap in is added to the collection too.
+= Deste 20 kartını korur. Koyduğun kart koleksiyona da eklenir.
+
+This card is in the act 2 deck.
+= Bu kart 2. Perde destesinde.
+
+{0} cards
+= {0} kart
 
 # src/game_ui/noita.rs
 
@@ -3306,9 +3450,6 @@ None match.
 None of these codes name “{0}”; they may be for another file in the save folder.
 = Bu kodların hiçbiri “{0}” adını taşımıyor; kayıt klasöründeki başka bir dosyaya ait olabilirler.
 
-None.
-= Yok.
-
 Note: {0}
 = Not: {0}
 
@@ -3980,9 +4121,6 @@ First village: stored resources
 Food
 = Yemek
 
-GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>: health, level, experience, money, recovery items and materials of each used slot. Slot checksums are written again on save.
-= Documents\My Games\NieR Replicant ver.1.22474487139...\Steam\<hesap> içinden GAMEDATA: kullanılan her slotun sağlığı, seviyesi, deneyimi, parası, iyileştirici eşyaları ve malzemeleri. Slot sağlama toplamları kaydederken yeniden yazılır.
-
 Gadgets unlocked
 = Açılan aletler
 
@@ -4412,20 +4550,11 @@ Item limit
 Kaine 1: materials
 = Kaine 1: malzemeler
 
-Kaine 1: recovery items
-= Kaine 1: iyileştirme eşyaları
-
 Kaine 2: materials
 = Kaine 2: malzemeler
 
-Kaine 2: recovery items
-= Kaine 2: iyileştirme eşyaları
-
 Kaine 3: materials
 = Kaine 3: malzemeler
-
-Kaine 3: recovery items
-= Kaine 3: iyileştirme eşyaları
 
 Karma
 = Karma
@@ -4499,26 +4628,14 @@ Money gain
 NieR (after ending D): materials
 = NieR (D sonundan sonra): malzemeler
 
-NieR (after ending D): recovery items
-= NieR (D sonundan sonra): iyileştirme eşyaları
-
 NieR 1: materials
 = NieR 1: malzemeler
-
-NieR 1: recovery items
-= NieR 1: iyileştirme eşyaları
 
 NieR 2: materials
 = NieR 2: malzemeler
 
-NieR 2: recovery items
-= NieR 2: iyileştirme eşyaları
-
 NieR 3: materials
 = NieR 3: malzemeler
-
-NieR 3: recovery items
-= NieR 3: iyileştirme eşyaları
 
 Pickup range
 = Toplama menzili
@@ -4724,9 +4841,6 @@ r_stats<id>.json in the QuickSave folder: mastery and the record of every travel
 save-<name>-<number>.json. Meat is the money; muscle, mysticality, moxie and every skill and perk are in the skills list below (skills are levels, perks are 1 or 0). The game stores most numbers as text, so type digits only.
 = save-<name>-<number>.json. Et paradır; kas, gizemcilik, moxie ile her yetenek ve avantaj aşağıdaki yetenekler listesindedir (yetenekler seviyedir, avantajlar 1 veya 0'dır). Oyun sayıların çoğunu metin olarak saklar, bu yüzden yalnızca rakam yazın.
 
-Play time, Adol's and Laxia's equipment and every item you hold, by item id (up to 999 each). Both checksums are updated when you save.
-= Oynama süresi, Adol ve Laxia'nın ekipmanı ve sahip olduğunuz her eşya, eşya kimliğine göre (her biri en fazla 999). Her iki sağlama toplamı da kaydederken güncellenir.
-
 Gold, gems, facility and weapon materials, each officer's attack, defence and health, and the weapon-compatibility stars. The checksums are updated when you save.
 = Altın, mücevherler, tesis ve silah malzemeleri, her subayın saldırı, savunma ve sağlığı ile silah uyumluluğu yıldızları. Sağlama toplamları kaydederken güncellenir.
 
@@ -4741,9 +4855,6 @@ Each custom character's level, experience, attribute points and the six attribut
 
 RQProfile.sav from %LOCALAPPDATA%\\RoboQuest\\Saved\\SaveGames. Wrenches, difficulty, class and statistics.
 = %LOCALAPPDATA%\RoboQuest\Saved\SaveGames içindeki RQProfile.sav. Anahtarlar, zorluk, sınıf ve istatistikler.
-
-Raises every material this slot already holds (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries.
-= Bu slotun zaten sahip olduğu her malzemeyi (bitkiler, madenler, hayvan parçaları, makine parçaları, hurda) oyunun taşıdığı en yüksek değer olan 99'a yükseltir.
 
 Red orbs
 = Kırmızı küreler
@@ -13635,9 +13746,6 @@ e.g. Smithing
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat. Kayıt düzenlemek için çözülür ve kaydederken yeniden şifrelenir. Gil 9.999.999'a, eşya ve bileşenler 99'a kadar çıkar. HP, güç ve büyü, silah ve aksesuarlar hariç karakterin kendi değerleridir.
 
-Raises every component and catalyst you already have to 99, the most the game holds. Items and key items are left alone.
-= Zaten sahip olduğunuz her bileşeni ve katalizörü oyunun sınırı olan 99'a yükseltir. Eşyalar ve anahtar eşyalar olduğu gibi kalır.
-
 generalprogress.bepis in the save slot folder. Each weapon variant is 1 when owned and 0 when not; the level files (lvlNprogress.bepis) hold ranks and secrets.
 = Kayıt slotu klasöründeki generalprogress.bepis. Her silah varyantı sahipken 1, değilken 0'dır; seviye dosyaları (lvlNprogress.bepis) rütbeleri ve sırları tutar.
 
@@ -15439,9 +15547,6 @@ Hyper modes
 
 INT
 = INT
-
-Ichiban
-= Ichiban
 
 In the party
 = Grupta
@@ -18727,9 +18832,6 @@ yes
 
 {0} (start)
 = {0} (başlangıç)
-
-{0} (upgrade level)
-= {0} (yükseltme seviyesi)
 
 {0} ({1} tiles)
 = {0} ({1} karo)
@@ -25947,9 +26049,6 @@ Zeni
 Cabin
 = Kabin
 
-SaveFile.gwsave from %USERPROFILE%\\AppData\\LocalLow\\Daniel Mullins Games\\Inscryption. The save's bare values are shown with made-up names and written back as they were. Close the game first and keep a copy.
-= %USERPROFILE%\AppData\LocalLow\Daniel Mullins Games\Inscryption içindeki SaveFile.gwsave. Kaydın ham değerleri uydurma adlarla gösterilir ve olduğu gibi geri yazılır. Önce oyunu kapatın ve bir kopya saklayın.
-
 Act 1 currency
 = Perde 1 para birimi
 
@@ -28649,9 +28748,6 @@ Game screen: Yagami's money and HP; decrypted with the game's key and the checks
 Game screen: account level and experience, rank, difficulty, and the level and experience of every class and weapon. The game writes every byte of the save one lower; that is undone and redone, and the rest (cosmetics, mods, challenge counters) opens for Tree editing. Checked on a public save
 = Oyun ekranı: hesap seviyesi ve deneyimi, rütbe, zorluk ile her sınıfın ve silahın seviyesi ve deneyimi. Oyun kaydın her baytını bir eksik yazar; bu geri alınır ve yeniden uygulanır, geri kalanı (kozmetikler, modlar, meydan okuma sayaçları) Ağaç düzenlemesi için açılır. Herkese açık bir kayıtta denetlendi
 
-Game screen: act 1 currency and lives, act 2 gold and packs opened, play time. The save's bare values are shown with made-up names and written back as they were. Checked on a public save
-= Oyun ekranı: 1. perdenin para birimi ve canları, 2. perdenin altını ve açılan paketler, oynama süresi. Kaydın ham değerleri uydurma adlarla gösterilir ve olduğu gibi geri yazılır. Herkese açık bir kayıtta denetlendi
-
 Game screen: antimatter, infinity points, eternity points, reality machines and the counters behind them (galaxies, boosts, replicanti, dilation, perk points). Opens the text from Options > Saving > Export save as file (PC and mobile formats). Checked on public sample saves
 = Oyun ekranı: antimadde, sonsuzluk puanları, ebediyet puanları, gerçeklik makineleri ve arkasındaki sayaçlar (galaksiler, güçlendirmeler, replicanti, genleşme, avantaj puanları). Seçenekler > Kaydetme > Kaydı dosya olarak dışa aktar'dan metni açar (PC ve mobil biçimleri). Herkese açık örnek kayıtlarda denetlendi
 
@@ -28952,9 +29048,6 @@ Game screen: gil, Ability Points, consumables and materials, and Max crafting ma
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again. Checked on public saves
 = Oyun ekranı: gil, hikâye ilerlemesi ve Triple Triad rekoru, partinin deneyimi, HP'si ve istatistik bonusları, stoktaki her büyü, Guardian Force'lar (deneyim, HP, edinilen), tüm 198 çanta slotu ve her Triple Triad kartının miktarı. Kaydın CRC'si yeniden yazılır. Herkese açık kayıtlarda denetlendi
 
-Game screen: gil, each party member's CP, HP, strength and magic, and item and component counts with a Max crafting materials button. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves
-= Oyun ekranı: gil, her grup üyesinin CP, HP, güç ve büyü değerleri, eşya ve bileşen sayıları ile üretim malzemelerini en üste çıkarma düğmesi. Kaydın şifresi çözülür, düzenlenir ve sağlama toplamı yeniden yazılarak yeniden şifrelenir. Herkese açık kayıtlarda denetlendi
-
 Game screen: gold and coins, each party member's level, experience, HP, MP, SP, attributes, equipment and conditions, and the stock of every item, weapon, armor, accessory, mana egg and valuable. Checked on public saves
 = Oyun ekranı: altın ve jetonlar, her parti üyesinin seviyesi, deneyimi, HP'si, MP'si, SP'si, nitelikleri, ekipmanı ve durumları ile her eşya, silah, zırh, aksesuar, mana yumurtası ve değerli eşyanın stoku. Herkese açık kayıtlarda denetlendi
 
@@ -29041,9 +29134,6 @@ Game screen: health, food, water, sleep, the five skills and the day count. Chec
 
 Game screen: health, hunger, sanity, temperature, time alive and the day count. The base64 and zlib wrapper is removed and put back, and the Lua text inside is edited by name (the whole world opens for Tree editing; profile opens as JSON). Checked on a public save
 = Oyun ekranı: sağlık, açlık, akıl sağlığı, sıcaklık, hayatta kalma süresi ve gün sayısı. base64 ve zlib sarmalı kaldırılır ve geri konur, içindeki Lua metni adlarıyla düzenlenir (tüm dünya Ağaç düzenlemesi için açılır; profil JSON olarak açılır). Herkese açık bir kayıtta denetlendi
-
-Game screen: health, level, experience and money of each used slot, plus recovery items and materials with a Max crafting materials button (99 each). Slot checksums are written again on save. Checked on a public save
-= Oyun ekranı: kullanılan her slotun sağlığı, seviyesi, deneyimi ve parası, ayrıca iyileştirme eşyaları ve malzemeler, Üretim malzemelerini en üste çıkar düğmesiyle (her biri 99). Slot sağlama toplamları kaydederken yeniden yazılır. Herkese açık bir kayıtta denetlendi
 
 Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (checked on a real early-access save; needs the compression library of any installed game, the same way the game reads it)
 = Oyun ekranı: sağlık, oksijen, yiyecek ve su azami değerleriyle, oyuncu envanteri ve her dolap, araç ve depolama kabı, kayıtta yerinde değiştirilir (gerçek bir erken erişim kaydında denetlendi; oyunun okuduğu gibi, kurulu herhangi bir oyunun sıkıştırma kitaplığını gerektirir)
@@ -29267,9 +29357,6 @@ Game screen: pg (money), the difficulty, each party member's level, experience, 
 Game screen: pixels and other currencies, item counts in every bag with a Max crafting materials button (ores, bars, cloth and other base-game materials to 1000), health, energy and food, ship level, crew size and fuel tank, deaths and play time; each value is rewritten on its own and the rest of the file kept. Early-access characters (before 1.0) open with what their older layout has. Checked on a real character save
 = Oyun ekranı: pikseller ve diğer para birimleri, her çantadaki eşya sayıları ve Üretim malzemelerini en üste çıkar düğmesi (cevherler, külçeler, kumaş ve diğer temel oyun malzemeleri 1000'e kadar), can, enerji ve yiyecek, gemi seviyesi, mürettebat sayısı ve yakıt deposu, ölümler ve oynama süresi; her değer tek başına yeniden yazılır ve dosyanın geri kalanı korunur. Erken erişim karakterleri (1.0 öncesi) eski düzenlerinin içerdikleriyle açılır. Gerçek bir karakter kaydında denetlendi
 
-Game screen: play time, Adol's and Laxia's equipment and every item you hold (by item id). The two checksums are kept right. Checked on public saves
-= Oyun ekranı: oynama süresi, Adol'un ve Laxia'nın teçhizatı ile sahip olduğunuz her eşya (eşya kimliğine göre). İki sağlama toplamı doğru tutulur. Herkese açık kayıtlarda denetlendi
-
 Game screen: play time, shifts, encounters and each district's experience and duty stars. Plain Unreal GVAS; checked on a public save
 = Oyun ekranı: oynama süresi, vardiyalar, karşılaşmalar ile her bölgenin deneyimi ve görev yıldızları. Düz Unreal GVAS; herkese açık bir kayıtta denetlendi
 
@@ -29375,9 +29462,6 @@ Game screen: the difficulty, each officer's playable flag, life, Musou, attack, 
 
 Game screen: the driver's health, food, water and sleep, the distance driven and the world time, from the .tlds save (a .NET BinaryFormatter file, read and written in place). Checked on a public save
 = Oyun ekranı: sürücünün canı, yiyeceği, suyu ve uykusu, katedilen mesafe ve dünya saati; .tlds kaydından (yerinde okunan ve yazılan bir .NET BinaryFormatter dosyası). Herkese açık bir kayıtta denetlendi
-
-Game screen: the estate (gold, busts, portraits, deeds, crests, blueprints, shards) how many of each trinket and estate item it holds, and the roster (each hero's resolve XP, stress, HP, weapon and armour rank, skill upgrade levels), changed in place. Open persist.estate.json or persist.roster.json; the profile's other files show in Values
-= Oyun ekranı: malikâne (altın, büstler, portreler, tapular, armalar, planlar, parçalar), her süs ve malikâne eşyasından kaç tane içerdiği ve kadro (her kahramanın azim XP'si, stresi, HP'si, silah ve zırh derecesi, yetenek yükseltme seviyeleri), yerinde değiştirilir. persist.estate.json veya persist.roster.json dosyasını açın; profilin diğer dosyaları Değerler'de görünür
 
 Game screen: the everything-unlocked switch, the VS and sound options, each cup's Grand Prix progress, the cups won with all thirty machines in every class, the Time Attack times (five places and the best lap) of all twenty-four courses and the Death Race time. Every block's sum is made again on save; the emulator's .sra and .srm saves open with their words swapped or not. Checked on public saves
 = Oyun ekranı: her şeyin kilidi açık anahtarı, VS ve ses seçenekleri, her kupanın Grand Prix ilerlemesi, her sınıfta otuz makinenin tümüyle kazanılan kupalar, yirmi dört pistin tamamının Time Attack süreleri (beş sıra ve en iyi tur) ve Death Race süresi. Her bloğun toplamı kaydederken yeniden oluşturulur; emülatörün .sra ve .srm kayıtları kelimeleri değiştirilmiş ya da değiştirilmemiş olarak açılır. Herkese açık kayıtlarda denetlendi
@@ -30675,8 +30759,8 @@ Close the world in Terraria (go back to the title screen) before saving, or the 
 Coins. Tried in the game on a save from the end of a mission. Back up the save first: runes, rewire tools and elixirs aren't located yet.
 = Madeni paralar. Bir görev sonundaki bir kayıtta oyunda denendi. Önce kaydı yedekleyin: rünler, yeniden bağlama araçları ve iksirlerin yeri henüz bulunmadı.
 
-Colonists' skills and passions and every silver stack can be changed. The rest of this (very large) save is kept as it is.
-= Kolonicilerin yetenekleri ve tutkuları ile her gümüş yığını değiştirilebilir. Bu (çok büyük) kaydın geri kalanı olduğu gibi korunur.
+Colonists' skills and passions, research and every silver stack can be changed. The rest of this (very large) save is kept as it is.
+= Kolonicilerin yetenekleri ve tutkuları, araştırmalar ve her gümüş yığını değiştirilebilir. Bu (çok büyük) kaydın geri kalanı olduğu gibi korunur.
 
 Decrypted for you; the save's MD5 is worked out again and it is encrypted again on save. Edit values with Value search.
 = Sizin için şifresi çözüldü; kaydın MD5'i yeniden hesaplanır ve kaydederken yeniden şifrelenir. Değerleri Değer arama ile düzenleyin.
@@ -40653,6 +40737,15 @@ e.g. scroll, potion
 = Düzenleyicinin listesinde adı olmayan {0} tane daha.
 
 # src/game_ui/dashboards.rs (RimWorld traits, needs, health)
+
+Project
+= Proje
+
+Now researching: {0}
+= Şu an araştırılan: {0}
+
+A project is finished when its points reach its cost, shown in the game's Research tab.
+= Bir proje, puanları oyunun Araştırma sekmesinde gösterilen maliyete ulaşınca tamamlanır.
 No traits.
 = Özellik yok.
 
@@ -40797,6 +40890,102 @@ Magic and abilities
 
 Learn all magic
 = Tüm büyüleri öğren
+
+Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
+= Sizde olmayan bir parçayı eklemek için ona bir seviye seçin. Aynı türden birkaç tane varsa en iyisi gösterilir.
+
+Abilities of roles this character doesn't have yet are left out.
+= Bu karakterin henüz sahip olmadığı rollerin yetenekleri listelenmez.
+
+Sets every component and catalyst to 99, the most the game holds, and adds the ones you don't have. Items and key items are left alone.
+= Her bileşeni ve katalizörü oyunun sınırı olan 99'a getirir ve sizde olmayanları ekler. Eşyalar ve anahtar eşyalar olduğu gibi kalır.
+
+A save slot of KHBbSFM_WW.png (PC).
+= KHBbSFM_WW.png dosyasının bir kayıt yuvası (PC).
+
+Pick a level for a command you don't have to add it to the command list, ready for a deck. A command that carries an ability can't be raised here, because reaching its top level in the game is what teaches the ability. If you have several of one command, the best one is shown.
+= Sahip olmadığınız bir komut için seviye seçin; komut listesine eklenir ve desteye konabilir. Yetenek taşıyan bir komut burada yükseltilemez, çünkü yetenek oyunda en yüksek seviyeye ulaşınca öğrenilir. Aynı komuttan birkaç tane varsa en iyisi gösterilir.
+
+KHBbSFM_WW.png (every slot in one file)
+= KHBbSFM_WW.png (tüm yuvalar tek dosyada)
+
+Played as
+= Oynanan karakter
+
+Arena level
+= Arena seviyesi
+
+Arena medals
+= Arena madalyaları
+
+Attack commands
+= Saldırı komutları
+
+Magic commands
+= Büyü komutları
+
+Movement commands
+= Hareket komutları
+
+Defense and reprisal commands
+= Savunma ve karşı saldırı komutları
+
+Shotlocks
+= Shotlock'lar
+
+Drive gauge bars
+= Drive göstergesi çubukları
+
+Summon level
+= Çağırma seviyesi
+
+Kingdom Hearts HD 1.5+2.5 ReMIX (PC): one save slot of the file. Close the game first; pick another slot from the archive's list.
+= Kingdom Hearts HD 1.5+2.5 ReMIX (PC): dosyanın bir kayıt yuvası. Önce oyunu kapatın; başka bir yuvayı arşivin listesinden seçin.
+
+Close the game first. Strength, magic and defense follow the level.
+= Önce oyunu kapatın. Güç, büyü ve savunma seviyeye bağlıdır.
+
+A PC save (savedata.dat in one of the data folders).
+= Bir PC kaydı (data klasörlerinden birindeki savedata.dat).
+
+Close the game first. The level, experience, strength and defense are saved apart, so change them together.
+= Önce oyunu kapat. Seviye, deneyim, güç ve savunma ayrı kaydedilir, bu yüzden birlikte değiştir.
+
+Fish and bait
+= Balıklar ve yemler
+
+Medicine and food
+= İlaçlar ve yiyecekler
+
+Raises every crafting material to 999, the most the game holds of each. Ones you don't have yet are added too.
+= Her üretim malzemesini oyundaki en yüksek değer olan 999'a yükseltir. Henüz sahip olmadıkların da eklenir.
+
+Game screen: level, experience, strength, defense and equipment of all six party members, and every material, medicine, ingredient, fish, armor and accessory by name, with Max crafting materials
+= Oyun ekranı: altı grup üyesinin seviyesi, deneyimi, gücü, savunması ve ekipmanı ile her malzeme, ilaç, yiyecek malzemesi, balık, zırh ve aksesuar adıyla; malzemeleri en üst sınıra çıkaran düğmeyle
+
+Raises every material (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries. Ones this slot doesn't have yet are added too.
+= Her malzemeyi (bitkiler, madenler, hayvan parçaları, makine parçaları, hurda) oyundaki en yüksek değer olan 99'a yükseltir. Bu slotta henüz olmayanlar da eklenir.
+
+Seeds and crops
+= Tohumlar ve ürünler
+
+Bait and fish
+= Yemler ve balıklar
+
+Pick a level for a weapon you don't have to add it. Weapons you own can't be taken away.
+= Sahip olmadığın bir silahı eklemek için ona bir seviye seç. Sahip olduğun silahlar kaldırılamaz.
+
+Game screen: health, level, experience and money of each used slot, every weapon and its level, recovery items, seeds, crops, bait, fish and materials, with a Max crafting materials button (99 each)
+= Oyun ekranı: kullanılan her slotun sağlığı, seviyesi, deneyimi ve parası, bütün silahlar ve seviyeleri, iyileştirici eşyalar, tohumlar, ürünler, yemler, balıklar ve malzemeler; malzemeleri en üst sınıra (99'ar) çıkaran düğmeyle
+
+GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>: health, level, experience, money, weapons, items, seeds, crops, bait and fish of each used slot.
+= Documents\My Games\NieR Replicant ver.1.22474487139...\Steam\<hesap> içinden GAMEDATA: kullanılan her slotun sağlığı, seviyesi, deneyimi, parası, silahları, eşyaları, tohumları, ürünleri, yemleri ve balıkları.
+
+Raises the lumber, cloth, metals, glass, plastics, hides, stones, nails and wire in the bag to 500, the most it holds of each. High-density Metal, gems, ingots, insects and key items are left alone.
+= Çantadaki kereste, kumaş, metal, cam, plastik, deri, taş, çivi ve teli her biri için üst sınır olan 500'e çıkarır. High-density Metal'a, değerli taşlara, külçelere, böceklere ve anahtar eşyalara dokunulmaz.
+
+What the party carries, up to the most the bag holds of each. Items in the item box, gear and key items aren't in this list.
+= Grubun taşıdıkları, her eşya için çantanın üst sınırına kadar. Eşya kutusundakiler, ekipman ve anahtar eşyalar bu listede yok.
 
 A PC save (data000.sav and the other slots).
 = Bir PC kaydı (data000.sav ve diğer yuvalar).

@@ -1073,6 +1073,7 @@ mod tests {
     #[test]
     fn field_ranges_are_found_by_probing() {
         let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
+        crate::i18n::set(Some("en"));
         let view = serde_json::json!({"level": 5, "gold": 7, "name": "x", "special": 3, "crc32": 1});
         let editable: HashMap<String, usize> = [("/level".to_string(), 0), ("/gold".to_string(), 1), ("/name".to_string(), 2)].into();
         let doc = TreeDoc::new(view, editable, "Test", Box::new(Capped));

@@ -108,12 +108,15 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Party", name, "Level"], s + r.sh(0x166f), Kind::U8, 1, 99);
         b.ranged(&["Party", name, "Experience"], s + r.sh(0x25e8), Kind::U32, 0, 9_999_999);
         b.ranged(&["Party", name, "HP"], s + r.sh(0x1664), Kind::U8, 1, 255);
+        b.ranged(&["Party", name, "Max HP"], s + r.sh(0x1665), Kind::U8, 1, 255);
         b.ranged(&["Party", name, "MP"], s + r.sh(0x1666), Kind::U8, 0, 255);
         b.ranged(&["Party", name, "Bonus Strength"], s + r.sh(0x1669), Kind::U8, 0, 100);
         b.ranged(&["Party", name, "Bonus Magic"], s + r.sh(0x166a), Kind::U8, 0, 100);
         b.ranged(&["Party", name, "Bonus Defense"], s + r.sh(0x166b), Kind::U8, 0, 100);
         b.ranged(&["Party", name, "Bonus AP"], s + r.sh(0x1668), Kind::U8, 0, 100);
     }
+    b.ranged(&["General", "Drive gauge bars"], r.sh(0x2432), Kind::U8, 3, 9);
+    b.ranged(&["General", "Summon level"], r.sh(0x242e), Kind::U8, 1, 7);
     let mut seen = std::collections::HashSet::new();
     let fm = r == Region::FinalMix;
     for (cat, items, extra) in [

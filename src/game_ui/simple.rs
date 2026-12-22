@@ -1009,7 +1009,13 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     if s.kind == Some(crate::fmt::ff12::KIND) {
         super::ff12::show(ui, cx);
     }
-    if s.kind == Some(crate::fmt::kh3::KIND) {
+    if s.kind == Some(crate::fmt::ff13::KIND) {
+        super::xc3::ff13(ui, cx);
+    }
+    if s.kind == Some(crate::fmt::khbbs::KIND) {
+        super::xc3::birth_by_sleep(ui, cx);
+    }
+    if [crate::fmt::kh3::KIND, crate::fmt::khbbs::KIND].map(Some).contains(&s.kind) {
         super::panel(ui, tr("Abilities"), |ui| super::ff12::ticks(ui, cx, "/Abilities", tr("Learn all abilities")));
     }
     if s.kind == Some(crate::fmt::xc3::KIND) {
@@ -1017,6 +1023,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     }
     if s.kind == Some(crate::fmt::xc2::KIND) {
         super::xc3::weapon_points(ui, cx);
+    }
+    if s.kind == Some(crate::fmt::nier_replicant::KIND) {
+        super::xc3::replicant(ui, cx);
     }
 }
 

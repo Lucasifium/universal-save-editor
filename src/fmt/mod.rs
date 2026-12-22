@@ -4,6 +4,8 @@ pub mod adventure_creator;
 pub mod bedrock_db;
 pub mod balatro_cards;
 pub mod brotato_names;
+pub mod inscryption;
+pub mod inscryption_names;
 pub mod noita_names;
 pub mod deadcells_names;
 pub mod hxbit;
@@ -52,6 +54,7 @@ pub mod saofb;
 pub mod torchlight;
 pub mod xenoverse1;
 pub mod ys8;
+pub mod ys8_items;
 pub mod tld;
 pub mod nfsmw;
 pub mod nfsu2;
@@ -128,6 +131,7 @@ pub mod gff4;
 pub mod greedfall;
 pub mod infinity;
 pub mod darkest;
+pub mod darkest_names;
 mod dos2_names;
 pub mod larian;
 pub mod larian_add;
@@ -321,6 +325,7 @@ pub mod dead_rising;
 pub mod ff12;
 mod ff12_tables;
 pub mod ff13;
+mod ff13_gear;
 pub mod ff13_tables;
 pub mod ffr;
 mod persona;
@@ -365,6 +370,8 @@ pub mod kh1;
 pub mod khpng;
 pub mod crash;
 pub mod kh2;
+pub mod khbbs;
+pub mod khbbs_commands;
 pub mod sm64;
 pub mod botw;
 pub mod totk;
@@ -483,6 +490,7 @@ pub mod cairn;
 pub mod rgg;
 pub mod yakuza0;
 pub mod kiwami;
+pub mod yakuza7_items;
 pub mod yakuza_old;
 pub mod ishin;
 pub mod ffxv;
@@ -628,6 +636,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if deadspace2::looks(d) {
         if let Ok(t) = deadspace2::parse(d) {
+            return Some(t);
+        }
+    }
+    if khbbs::looks(d) {
+        if let Ok(t) = khbbs::parse(d) {
             return Some(t);
         }
     }
