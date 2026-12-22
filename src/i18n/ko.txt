@@ -12088,10 +12088,10 @@ A dwarf reaches level 25 at 315,000 XP; each level before that takes a bit more 
 = 드워프는 경험치 315,000에서 레벨 25에 도달하며, 그 전의 각 레벨은 바로 이전보다 조금 더 필요합니다.
 
 A full clear
-= 완전 클리어
+= A 완전 클리어
 
 A heart
-= 하트
+= A 하트
 
 A level change is copied to the character's progression too; the load screen keeps showing the old level until the game saves again.
 = 레벨 변경은 캐릭터의 진행도에도 복사됩니다. 불러오기 화면에는 게임이 다시 저장될 때까지 이전 레벨이 계속 표시됩니다.
@@ -13194,8 +13194,6 @@ Buffs
 Bug spray
 = 살충 스프레이
 
-= Bowser im Himmel (rote Münzen)
-
 Bug-catching net
 = 곤충 채집망
 
@@ -13221,7 +13219,7 @@ C done
 = C 완료
 
 C full clear
-= C 풀 클리어
+= C 완전 클리어
 
 C heart
 = C 하트
@@ -14749,23 +14747,17 @@ File A
 File A courses
 = 파일 A 코스
 
-= Datei A: Kurse
-
 File B
 = 파일 B
 
 File B courses
 = 파일 B 코스
 
-= Datei B: Kurse
-
 File C
 = 파일 C
 
 File C courses
 = 파일 C 코스
-
-= Datei C: Kurse
 
 File D
 = 파일 D
@@ -15135,8 +15127,6 @@ Gloom earned in total
 
 Gloom-shroom
 = Gloom-shroom
-
-= Datei D: Kurse
 
 Gloves
 = 장갑
@@ -16310,8 +16300,6 @@ Max focus +
 
 Max gold
 = 최대 골드
-
-= Magischer Hammer
 
 Max health (8 per heart)
 = 최대 체력 (하트당 8)
@@ -18048,7 +18036,7 @@ Season
 = 계절
 
 Second
-= 두 번째
+= 초
 
 Second sled race against Boggy
 = Boggy와의 두 번째 썰매 경주
@@ -18165,7 +18153,7 @@ Shell game plays
 = 야바위 플레이 횟수
 
 Shells
-= 껍데기
+= 산탄
 
 Shield
 = 방패
@@ -20649,8 +20637,6 @@ Whole Dog key
 
 GameUnlocks.dat in Documents\\Streets of Rogue\\CloudData. Nuggets buy unlocks; every agent, item, trait and floor is listed with whether it is unlocked and what it costs. Close the game first.
 = Documents\Streets of Rogue\CloudData의 GameUnlocks.dat입니다. 너깃으로 해금을 구입하며, 모든 에이전트, 아이템, 특성, 층이 해금 여부와 비용과 함께 나열됩니다. 먼저 게임을 종료하세요.
-
-= Flügel-Mario über dem Regenbogen
 
 # src/game_ui/simple/specs.rs (Final Fantasy VI SNES)
 
@@ -25307,7 +25293,6 @@ yes
 = (작동됨)
 
 #
-= Nr.
 
 (open)
 = (열림)
@@ -46782,8 +46767,6 @@ e.g. blueprint, boss
 {0} ({1} of {2})
 = {0} ({1}/{2})
 
-= 보조무기
-
 Utility
 = 유틸리티
 
@@ -54715,3 +54698,6 @@ Movement Speed
 
 Crafting Skill
 = 제작 기술
+
+Playable shells
+= 사용할 수 있는 껍데기

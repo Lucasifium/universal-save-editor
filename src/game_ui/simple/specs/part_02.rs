@@ -91,7 +91,7 @@ pub(super) const RE5: Spec = Spec {
     subtitle: "savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange points buy the Bonus Features. The costumes, screen filters, infinite ammo and library files bought can be ticked here (figures are not).",
     tiles: &[("Money", "/Save/Money"), ("Exchange points", "/Save/Exchange points")],
     sections: &[
-        Section { title: "Save", rows: &[("Money", "/Save/Money"), ("Exchange points", "/Save/Exchange points"), ("Saved", "/Save/Saved")] },
+        Section { title: "Saved game", rows: &[("Money", "/Save/Money"), ("Exchange points", "/Save/Exchange points"), ("Saved", "/Save/Saved")] },
         Section {
             title: "Costumes",
             rows: &[

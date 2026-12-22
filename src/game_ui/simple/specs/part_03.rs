@@ -44,7 +44,7 @@ pub(super) const DISHONORED2: Spec = Spec {
     subtitle: "savegame\\SLOT<n>\\checkpoint.dat: Raw Whalebone, runes and ammo. Each ammo count goes up to what the save says the player can carry. The save is unpacked and packed again, with its check value, on save.",
     tiles: &[("Raw Whalebone", "/Crafting/Raw Whalebone"), ("Runes", "/Inventory/Runes")],
     sections: &[Section {
-        title: "Save",
+        title: "Saved game",
         rows: &[("Map", "/Save/Map"), ("Bonecharm traits learned", "/Save/Bonecharm traits learned")],
     }],
     lists: &[List {
@@ -127,7 +127,7 @@ pub(super) const RDR1: Spec = Spec {
     tiles: &[("Money ($)", "/John/Money ($)"), ("Honor", "/John/Honor"), ("Fame", "/John/Fame")],
     sections: &[
         Section { title: "John", rows: &[("Money ($)", "/John/Money ($)"), ("Honor", "/John/Honor"), ("Fame", "/John/Fame"), ("Dead Eye meter", "/John/Dead Eye meter")] },
-        Section { title: "Save", rows: &[("Title", "/Save/Title")] },
+        Section { title: "Saved game", rows: &[("Title", "/Save/Title")] },
     ],
     lists: &[
         List { title: "Consumables", path: "/Supplies", shape: Shape::Map, names: &[], max: None },
@@ -174,7 +174,7 @@ pub(super) const RDR2: Spec = Spec {
                 ("Guarma ($)", "/Bounties/Guarma ($)"),
             ],
         },
-        Section { title: "World", rows: &[("Hour", "/World/Hour"), ("Minute", "/World/Minute"), ("Second", "/World/Second"), ("Save", "/Save/Title")] },
+        Section { title: "World", rows: &[("Hour", "/World/Hour"), ("Minute", "/World/Minute"), ("Second", "/World/Second"), ("Saved game", "/Save/Title")] },
     ],
     lists: &[
         List { title: "Ammunition", path: "/Ammunition", shape: Shape::Map, names: &[], max: None },
@@ -1136,7 +1136,7 @@ pub(super) const DELTATRAVELER: Spec = Spec {
     tiles: &[("Gold", "/gold"), ("EXP", "/exp")],
     sections: &[
         Section {
-            title: "Save",
+            title: "Saved game",
             rows: &[
                 ("Name", "/name"),
                 ("Gold", "/gold"),

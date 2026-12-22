@@ -12080,16 +12080,16 @@ A decrypted 3DS system0.dat. Coins, StreetPass count, online wins and losses, an
 = 復号済みの3DSのsystem0.dat。コイン、すれ違い通信の回数、オンラインの勝敗数、VRポイント。
 
 A done
-= A 完了
+= Aクリア済み
 
 A dwarf reaches level 25 at 315,000 XP; each level before that takes a bit more than the last.
 = ドワーフは315,000 XPでレベル25に到達します。それ以前の各レベルは、前のレベルより少しずつ多く必要です。
 
 A full clear
-= 完全クリア
+= A完全クリア
 
 A heart
-= ハート
+= Aハート
 
 A level change is copied to the character's progression too; the load screen keeps showing the old level until the game saves again.
 = レベルの変更はキャラクターの進行状況にもコピーされます。ゲームが再度セーブするまで、ロード画面には古いレベルが表示され続けます。
@@ -15192,8 +15192,6 @@ Grade (x100)
 Grade points (x100)
 = グレードポイント(x100)
 
-= ギャラリーの鍵のドアが開いている
-
 Grappling beam
 = グラップリングビーム
 
@@ -17845,8 +17843,6 @@ Running
 Running allowed
 = 走行可
 
-= パワーボム(最大)
-
 Rupees in the fairy pond
 = 妖精の泉のルピー
 
@@ -18028,7 +18024,7 @@ Season
 = 季節
 
 Second
-= 2番目
+= 秒
 
 Second sled race against Boggy
 = ボギーとの2回目のそりレース
@@ -18145,7 +18141,7 @@ Shell game plays
 = シェルゲームのプレイ回数
 
 Shells
-= シェル
+= 散弾
 
 Shield
 = シールド
@@ -20122,8 +20118,6 @@ Worn
 
 Writes the game's own unlock code into every achievement, mystery ending, enemy, event and pantheon entry whose code is known. Characters, outfits and the other rewards that follow from achievements unlock with them.
 = コードが判明しているすべての実績、ミステリーエンディング、敵、イベント、パンテオン項目に、ゲーム固有の解放コードを書き込みます。実績に伴うキャラクター、衣装、その他の報酬も一緒に解放されます。
-
-= 虹の上のウイングマリオ
 
 X-ray scope
 = Xレイスコープ
@@ -46767,8 +46761,6 @@ e.g. blueprint, boss
 {0} ({1} of {2})
 = {0}（{1}/{2}）
 
-= サイドアーム
-
 Utility
 = ユーティリティ
 
@@ -54700,3 +54692,6 @@ Movement Speed
 
 Crafting Skill
 = クラフトスキル
+
+Playable shells
+= 操作できる殻

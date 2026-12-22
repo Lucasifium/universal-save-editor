@@ -12088,10 +12088,10 @@ A dwarf reaches level 25 at 315,000 XP; each level before that takes a bit more 
 = Un nain atteint le niveau 25 à 315 000 XP ; chaque niveau précédent demande un peu plus que le précédent.
 
 A full clear
-= Terminé à 100 %
+= A 100 %
 
 A heart
-= Un cœur
+= Cœur A
 
 A level change is copied to the character's progression too; the load screen keeps showing the old level until the game saves again.
 = Un changement de niveau est aussi copié dans la progression du personnage ; l'écran de chargement continue d'afficher l'ancien niveau jusqu'à la prochaine sauvegarde du jeu.
@@ -14715,15 +14715,11 @@ File A
 File A courses
 = Parcours du fichier A
 
-= Fichier A : parcours
-
 File B
 = Fichier B
 
 File B courses
 = Parcours du fichier B
-
-= Fichier B : parcours
 
 File C
 = Fichier C
@@ -14731,15 +14727,11 @@ File C
 File C courses
 = Parcours du fichier C
 
-= Fichier C : parcours
-
 File D
 = Fichier D
 
 File D courses
 = Parcours du fichier D
-
-= Fichier D : parcours
 
 Files in use
 = Fichiers utilisés
@@ -15103,8 +15095,6 @@ Gloom earned in total
 
 Gloom-shroom
 = Gloom-shroom
-
-= Porte de la clé de la galerie ouverte
 
 Gloves
 = Gants
@@ -16568,8 +16558,6 @@ Monsters defeated
 
 Months passed
 = Mois écoulés
-
-= Missiles (max.)
 
 Moon pearl
 = Perle de lune
@@ -18036,7 +18024,7 @@ Season
 = Saison
 
 Second
-= Deuxième
+= Seconde
 
 Second sled race against Boggy
 = Deuxième course de luge contre Boggy
@@ -18153,7 +18141,7 @@ Shell game plays
 = Parties du jeu des gobelets
 
 Shells
-= Enveloppes
+= Cartouches
 
 Shield
 = Bouclier
@@ -19081,8 +19069,6 @@ Suspension damage
 Swimming
 = Natation
 
-= Super missiles (max.)
-
 Sword
 = Épée
 
@@ -19531,7 +19517,7 @@ Times retired
 = Fois abandonné
 
 Times saved
-= Fois sauvé
+= Nombre de sauvegardes
 
 Tinted rocks broken
 = Rochers teintés brisés
@@ -19853,8 +19839,6 @@ Vanish Cap switch
 
 Vanity mastery XP
 = PX de maîtrise de Vanity
-
-= Interrupteur de la casquette invisible
 
 Varia suit
 = Combinaison Varia
@@ -25315,7 +25299,6 @@ yes
 = (activé)
 
 #
-= N°
 
 (open)
 = (ouvert)
@@ -54711,3 +54694,6 @@ Movement Speed
 
 Crafting Skill
 = Compétence d'artisanat
+
+Playable shells
+= Enveloppes jouables

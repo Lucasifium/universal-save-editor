@@ -12088,10 +12088,10 @@ A dwarf reaches level 25 at 315,000 XP; each level before that takes a bit more 
 = Bir cüce 315.000 XP'de 25. seviyeye ulaşır; ondan önceki her seviye bir öncekinden biraz daha fazla gerektirir.
 
 A full clear
-= Tam tamamlama
+= A tam tamamlama
 
 A heart
-= Bir kalp
+= A kalbi
 
 A level change is copied to the character's progression too; the load screen keeps showing the old level until the game saves again.
 = Seviye değişikliği karakterin ilerlemesine de kopyalanır; yükleme ekranı, oyun yeniden kaydedene kadar eski seviyeyi göstermeye devam eder.
@@ -12799,7 +12799,7 @@ B done
 = B tamamlandı
 
 B full clear
-= B tam temizlik
+= B tam tamamlama
 
 B heart
 = B kalbi
@@ -13194,8 +13194,6 @@ Buffs
 Bug spray
 = Böcek spreyi
 
-= Bowser im Himmel (rote Münzen)
-
 Bug-catching net
 = Böcek kepçesi
 
@@ -13224,7 +13222,7 @@ C full clear
 = C tam tamamlama
 
 C heart
-= C kalp
+= C kalbi
 
 C-Down
 = C-Aşağı
@@ -14749,23 +14747,17 @@ File A
 File A courses
 = Dosya A parkurları
 
-= Datei A: Kurse
-
 File B
 = Dosya B
 
 File B courses
 = Dosya B parkurları
 
-= Datei B: Kurse
-
 File C
 = Dosya C
 
 File C courses
 = Dosya C parkurları
-
-= Datei C: Kurse
 
 File D
 = Dosya D
@@ -15135,8 +15127,6 @@ Gloom earned in total
 
 Gloom-shroom
 = Gloom-shroom
-
-= Datei D: Kurse
 
 Gloves
 = Eldivenler
@@ -16310,8 +16300,6 @@ Max focus +
 
 Max gold
 = Azami altın
-
-= Magischer Hammer
 
 Max health (8 per heart)
 = Azami sağlık (kalp başına 8)
@@ -18165,7 +18153,7 @@ Shell game plays
 = Oynanan deniz kabuğu oyunları
 
 Shells
-= Kabuklar
+= Av tüfeği fişekleri
 
 Shield
 = Kalkan
@@ -20649,8 +20637,6 @@ Whole Dog key
 
 GameUnlocks.dat in Documents\\Streets of Rogue\\CloudData. Nuggets buy unlocks; every agent, item, trait and floor is listed with whether it is unlocked and what it costs. Close the game first.
 = Documents\Streets of Rogue\CloudData içindeki GameUnlocks.dat. Külçelerle kilitli içerikler açılır; her ajan, eşya, özellik ve kat, açık olup olmadığı ve fiyatıyla birlikte listelenir. Önce oyunu kapatın.
-
-= Flügel-Mario über dem Regenbogen
 
 # src/game_ui/simple/specs.rs (Final Fantasy VI SNES)
 
@@ -25307,7 +25293,6 @@ yes
 = (tetiklenmiş)
 
 #
-= Nr.
 
 (open)
 = (açık)
@@ -54556,3 +54541,6 @@ Movement Speed
 
 Crafting Skill
 = Zanaat becerisi
+
+Playable shells
+= Oynanabilir kabuklar

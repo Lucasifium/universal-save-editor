@@ -988,7 +988,7 @@ pub(super) const PVZ: Spec = Spec {
 
 pub(super) const CELESTE: Spec = Spec {
     name: "Celeste",
-    tab: "Save",
+    tab: "Saved game",
     accent: (232, 90, 120),
     kind: Some("XML"),
     markers: &["/SaveData/UnlockedAreas", "/SaveData/Assists/GameSpeed"],

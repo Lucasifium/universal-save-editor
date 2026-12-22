@@ -12088,10 +12088,10 @@ A dwarf reaches level 25 at 315,000 XP; each level before that takes a bit more 
 = Un nano raggiunge il livello 25 a 315.000 XP; ogni livello precedente richiede un po' più del precedente.
 
 A full clear
-= Completamento totale
+= A completato al 100%
 
 A heart
-= Un cuore
+= Cuore A
 
 A level change is copied to the character's progression too; the load screen keeps showing the old level until the game saves again.
 = Un cambio di livello viene copiato anche nella progressione del personaggio; la schermata di caricamento continua a mostrare il vecchio livello finché il gioco non salva di nuovo.
@@ -13194,8 +13194,6 @@ Buffs
 Bug spray
 = Spray antinsetti
 
-= Bowser im Himmel (rote Münzen)
-
 Bug-catching net
 = Retino
 
@@ -13224,7 +13222,7 @@ C full clear
 = C completato al 100%
 
 C heart
-= C cuore
+= Cuore C
 
 C-Down
 = C-Giù
@@ -14749,23 +14747,17 @@ File A
 File A courses
 = Percorsi del file A
 
-= Datei A: Kurse
-
 File B
 = File B
 
 File B courses
 = Percorsi del file B
 
-= Datei B: Kurse
-
 File C
 = File C
 
 File C courses
 = Percorsi del file C
-
-= Datei C: Kurse
 
 File D
 = File D
@@ -15135,8 +15127,6 @@ Gloom earned in total
 
 Gloom-shroom
 = Gloom-shroom
-
-= Datei D: Kurse
 
 Gloves
 = Guanti
@@ -16310,8 +16300,6 @@ Max focus +
 
 Max gold
 = Oro al massimo
-
-= Magischer Hammer
 
 Max health (8 per heart)
 = Salute max (8 per cuore)
@@ -18165,7 +18153,7 @@ Shell game plays
 = Partite al gioco delle tre campanelle
 
 Shells
-= Gusci
+= Cartucce
 
 Shield
 = Scudo
@@ -19526,7 +19514,7 @@ Times retired
 = Volte ritirato
 
 Times saved
-= Volte salvato
+= Numero di salvataggi
 
 Tinted rocks broken
 = Rocce colorate rotte
@@ -20649,8 +20637,6 @@ Whole Dog key
 
 GameUnlocks.dat in Documents\\Streets of Rogue\\CloudData. Nuggets buy unlocks; every agent, item, trait and floor is listed with whether it is unlocked and what it costs. Close the game first.
 = GameUnlocks.dat in Documents\Streets of Rogue\CloudData. Le pepite servono ad acquistare gli sblocchi; ogni agente, oggetto, tratto e piano è elencato con l'indicazione se è sbloccato e quanto costa. Chiudi prima il gioco.
-
-= Flügel-Mario über dem Regenbogen
 
 # src/game_ui/simple/specs.rs (Final Fantasy VI SNES)
 
@@ -25307,7 +25293,6 @@ yes
 = (attivato)
 
 #
-= Nr.
 
 (open)
 = (aperto)
@@ -54713,3 +54698,6 @@ Movement Speed
 
 Crafting Skill
 = Abilità di fabbricazione
+
+Playable shells
+= Gusci giocabili

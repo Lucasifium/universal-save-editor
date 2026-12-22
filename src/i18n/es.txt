@@ -12082,16 +12082,16 @@ A decrypted 3DS system0.dat. Coins, StreetPass count, online wins and losses, an
 = Un system0.dat de 3DS descifrado. Monedas, cantidad de StreetPass, victorias y derrotas en línea, y puntos VR.
 
 A done
-= A hecho
+= A completado
 
 A dwarf reaches level 25 at 315,000 XP; each level before that takes a bit more than the last.
 = Un enano alcanza el nivel 25 con 315 000 XP; cada nivel anterior requiere un poco más que el anterior.
 
 A full clear
-= Completado al 100 %
+= A 100 %
 
 A heart
-= Un corazón
+= Corazón A
 
 A level change is copied to the character's progression too; the load screen keeps showing the old level until the game saves again.
 = Un cambio de nivel también se copia a la progresión del personaje; la pantalla de carga sigue mostrando el nivel anterior hasta que el juego guarde de nuevo. Ambas sumas de verificación se reescriben al guardar.
@@ -13059,8 +13059,6 @@ Bomb damage
 Bombchu
 = Bombchu
 
-= Puerta de la llave del sótano abierta
-
 Bombos medallion
 = Medallón de Bombos
 
@@ -13153,8 +13151,6 @@ Bottle caps
 
 Bounties
 = Recompensas
-
-= Búmeran
 
 Bow
 = Arco
@@ -14719,15 +14715,11 @@ File A
 File A courses
 = Cursos del archivo A
 
-= Archivo A: cursos
-
 File B
 = Archivo B
 
 File B courses
 = Cursos del archivo B
-
-= Archivo B: cursos
 
 File C
 = Archivo C
@@ -14735,15 +14727,11 @@ File C
 File C courses
 = Cursos del archivo C
 
-= Archivo C: cursos
-
 File D
 = Archivo D
 
 File D courses
 = Cursos del archivo D
-
-= Archivo D: cursos
 
 Files in use
 = Archivos en uso
@@ -15107,8 +15095,6 @@ Gloom earned in total
 
 Gloom-shroom
 = Gloom-shroom
-
-= Puerta de la llave de la galería abierta
 
 Gloves
 = Guantes
@@ -18155,7 +18141,7 @@ Shell game plays
 = Partidas del juego de los cubiletes
 
 Shells
-= Cascarones
+= Cartuchos
 
 Shield
 = Escudo
@@ -19056,8 +19042,6 @@ Super Stache Bean
 Super Syrup Jar
 = Super Syrup Jar
 
-= Estrellas conseguidas
-
 Super missiles
 = Supermisiles
 
@@ -19533,7 +19517,7 @@ Times retired
 = Veces retirado
 
 Times saved
-= Veces salvado
+= Veces guardado
 
 Tinted rocks broken
 = Rocas teñidas rotas
@@ -25315,7 +25299,6 @@ yes
 = (accionado)
 
 #
-= N.º
 
 (open)
 = (abierto)
@@ -54711,3 +54694,6 @@ Movement Speed
 
 Crafting Skill
 = Habilidad de fabricación
+
+Playable shells
+= Cascarones jugables

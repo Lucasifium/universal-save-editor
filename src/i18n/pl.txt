@@ -12088,10 +12088,10 @@ A dwarf reaches level 25 at 315,000 XP; each level before that takes a bit more 
 = Krasnolud osiąga poziom 25 przy 315 000 PD; każdy wcześniejszy poziom wymaga nieco więcej niż poprzedni.
 
 A full clear
-= Pełne ukończenie
+= A w pełni ukończone
 
 A heart
-= Serce
+= Serce A
 
 A level change is copied to the character's progression too; the load screen keeps showing the old level until the game saves again.
 = Zmiana poziomu jest kopiowana także do progresji postaci; ekran wczytywania nadal pokazuje stary poziom, dopóki gra nie zapisze ponownie.
@@ -13194,8 +13194,6 @@ Buffs
 Bug spray
 = Spray na owady
 
-= Bowser im Himmel (rote Münzen)
-
 Bug-catching net
 = Siatka na owady
 
@@ -13221,10 +13219,10 @@ C done
 = C ukończone
 
 C full clear
-= C ukończone w 100%
+= C w pełni ukończone
 
 C heart
-= C serce
+= Serce C
 
 C-Down
 = C-Dół
@@ -14749,23 +14747,17 @@ File A
 File A courses
 = Trasy pliku A
 
-= Datei A: Kurse
-
 File B
 = Plik B
 
 File B courses
 = Trasy pliku B
 
-= Datei B: Kurse
-
 File C
 = Plik C
 
 File C courses
 = Trasy pliku C
-
-= Datei C: Kurse
 
 File D
 = Plik D
@@ -15135,8 +15127,6 @@ Gloom earned in total
 
 Gloom-shroom
 = Gloom-shroom
-
-= Datei D: Kurse
 
 Gloves
 = Rękawice
@@ -16310,8 +16300,6 @@ Max focus +
 
 Max gold
 = Maks. złota
-
-= Magischer Hammer
 
 Max health (8 per heart)
 = Maks. zdrowie (8 na serce)
@@ -18165,7 +18153,7 @@ Shell game plays
 = Rozegrane gry w trzy kubki
 
 Shells
-= Muszle
+= Naboje do strzelby
 
 Shield
 = Tarcza
@@ -20649,8 +20637,6 @@ Whole Dog key
 
 GameUnlocks.dat in Documents\\Streets of Rogue\\CloudData. Nuggets buy unlocks; every agent, item, trait and floor is listed with whether it is unlocked and what it costs. Close the game first.
 = GameUnlocks.dat w Documents\Streets of Rogue\CloudData. Za nuggety kupuje się odblokowania; lista zawiera każdego agenta, przedmiot, cechę i piętro wraz z informacją, czy są odblokowane i ile kosztują. Najpierw zamknij grę.
-
-= Flügel-Mario über dem Regenbogen
 
 # src/game_ui/simple/specs.rs (Final Fantasy VI SNES)
 
@@ -25307,7 +25293,6 @@ yes
 = (uruchomione)
 
 #
-= Nr.
 
 (open)
 = (otwarte)
@@ -54559,3 +54544,6 @@ Movement Speed
 
 Crafting Skill
 = Umiejętność wytwarzania
+
+Playable shells
+= Grywalne powłoki

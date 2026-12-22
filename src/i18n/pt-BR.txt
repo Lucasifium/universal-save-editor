@@ -12088,10 +12088,10 @@ A dwarf reaches level 25 at 315,000 XP; each level before that takes a bit more 
 = Um anão chega ao nível 25 com 315.000 XP; cada nível anterior exige um pouco mais que o anterior.
 
 A full clear
-= Conclusão total
+= A 100%
 
 A heart
-= Um coração
+= Coração A
 
 A level change is copied to the character's progression too; the load screen keeps showing the old level until the game saves again.
 = Uma mudança de nível também é copiada para a progressão do personagem; a tela de carregamento continua mostrando o nível antigo até o jogo salvar novamente.
@@ -13058,8 +13058,6 @@ Bomb damage
 
 Bombchu
 = Bombchu
-
-= Porta da chave do porão aberta
 
 Bombos medallion
 = Medalhão de Bombos
@@ -14717,15 +14715,11 @@ File A
 File A courses
 = Fases do arquivo A
 
-= Arquivo A: fases
-
 File B
 = Arquivo B
 
 File B courses
 = Fases do arquivo B
-
-= Arquivo B: fases
 
 File C
 = Arquivo C
@@ -14733,15 +14727,11 @@ File C
 File C courses
 = Fases do arquivo C
 
-= Arquivo C: fases
-
 File D
 = Arquivo D
 
 File D courses
 = Fases do arquivo D
-
-= Arquivo D: fases
 
 Files in use
 = Arquivos em uso
@@ -15105,8 +15095,6 @@ Gloom earned in total
 
 Gloom-shroom
 = Gloom-shroom
-
-= Porta da chave da galeria aberta
 
 Gloves
 = Luvas
@@ -18218,7 +18206,7 @@ Shell game plays
 = Jogadas do jogo da concha
 
 Shells
-= Cascas
+= Cartuchos
 
 Shield
 = Escudo
@@ -20145,8 +20133,6 @@ Worn
 
 Writes the game's own unlock code into every achievement, mystery ending, enemy, event and pantheon entry whose code is known. Characters, outfits and the other rewards that follow from achievements unlock with them.
 = Grava o código de desbloqueio do próprio jogo em cada conquista, final misterioso, inimigo, evento e entrada do panteão cujo código seja conhecido. Personagens, roupas e outras recompensas que vêm das conquistas são desbloqueados junto com elas.
-
-= Mario alado sobre o arco-íris
 
 X-ray scope
 = Mira de raios X
@@ -25313,7 +25299,6 @@ yes
 = (acionado)
 
 #
-= Nº
 
 (open)
 = (aberto)
@@ -54558,3 +54543,6 @@ Movement Speed
 
 Crafting Skill
 = Habilidade de criação
+
+Playable shells
+= Cascas jogáveis

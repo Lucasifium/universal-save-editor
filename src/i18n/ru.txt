@@ -12082,16 +12082,16 @@ A decrypted 3DS system0.dat. Coins, StreetPass count, online wins and losses, an
 = Расшифрованный файл 3DS system0.dat. Монеты, число StreetPass, онлайн-победы и поражения и очки VR.
 
 A done
-= A выполнено
+= A пройдено
 
 A dwarf reaches level 25 at 315,000 XP; each level before that takes a bit more than the last.
 = Гном достигает 25-го уровня при 315 000 опыта; каждый предыдущий уровень требует немного больше, чем предыдущий.
 
 A full clear
-= Полное прохождение
+= A полностью пройдено
 
 A heart
-= Сердце
+= Сердце A
 
 A level change is copied to the character's progression too; the load screen keeps showing the old level until the game saves again.
 = Изменение уровня копируется и в прогресс персонажа; экран загрузки продолжает показывать старый уровень, пока игра не сохранится снова.
@@ -12802,7 +12802,7 @@ B full clear
 = B полностью пройдено
 
 B heart
-= B сердце
+= Сердце B
 
 BC reserve
 = Резерв BC
@@ -13194,8 +13194,6 @@ Buffs
 Bug spray
 = Спрей от насекомых
 
-= Bowser im Himmel (rote Münzen)
-
 Bug-catching net
 = Сачок
 
@@ -13221,7 +13219,7 @@ C done
 = C пройдено
 
 C full clear
-= C: полное прохождение
+= C полностью пройдено
 
 C heart
 = Сердце C
@@ -14749,23 +14747,17 @@ File A
 File A courses
 = Трассы файла A
 
-= Datei A: Kurse
-
 File B
 = Файл B
 
 File B courses
 = Трассы файла B
 
-= Datei B: Kurse
-
 File C
 = Файл C
 
 File C courses
 = Трассы файла C
-
-= Datei C: Kurse
 
 File D
 = Файл D
@@ -15135,8 +15127,6 @@ Gloom earned in total
 
 Gloom-shroom
 = Gloom-shroom
-
-= Datei D: Kurse
 
 Gloves
 = Перчатки
@@ -16310,8 +16300,6 @@ Max focus +
 
 Max gold
 = Макс. золото
-
-= Magischer Hammer
 
 Max health (8 per heart)
 = Макс. здоровье (8 на сердце)
@@ -18048,7 +18036,7 @@ Season
 = Сезон
 
 Second
-= Второй
+= Секунда
 
 Second sled race against Boggy
 = Вторая гонка на санях против Boggy
@@ -18165,7 +18153,7 @@ Shell game plays
 = Сыграно в напёрстки
 
 Shells
-= Панцири
+= Патроны для дробовика
 
 Shield
 = Щит
@@ -20649,8 +20637,6 @@ Whole Dog key
 
 GameUnlocks.dat in Documents\\Streets of Rogue\\CloudData. Nuggets buy unlocks; every agent, item, trait and floor is listed with whether it is unlocked and what it costs. Close the game first.
 = GameUnlocks.dat в Documents\Streets of Rogue\CloudData. Самородки покупают разблокировки; каждый агент, предмет, черта и этаж указаны с отметкой, разблокированы ли они, и со стоимостью. Сначала закройте игру.
-
-= Flügel-Mario über dem Regenbogen
 
 # src/game_ui/simple/specs.rs (Final Fantasy VI SNES)
 
@@ -25307,7 +25293,6 @@ yes
 = (приведено в действие)
 
 #
-= Nr.
 
 (open)
 = (открыто)
@@ -54556,3 +54541,6 @@ Movement Speed
 
 Crafting Skill
 = Навык ремесла
+
+Playable shells
+= Доступные оболочки

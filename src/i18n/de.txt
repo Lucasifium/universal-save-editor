@@ -12088,10 +12088,10 @@ A dwarf reaches level 25 at 315,000 XP; each level before that takes a bit more 
 = Ein Zwerg erreicht Level 25 bei 315.000 EP; jedes Level davor braucht etwas mehr als das vorige.
 
 A full clear
-= Komplett abgeschlossen
+= A komplett abgeschlossen
 
 A heart
-= Ein Herz
+= A-Herz
 
 A level change is copied to the character's progression too; the load screen keeps showing the old level until the game saves again.
 = Eine Level-Änderung wird auch in die Charakterprogression übernommen; der Ladebildschirm zeigt weiter das alte Level, bis das Spiel erneut speichert.
@@ -13193,8 +13193,6 @@ Buffs
 
 Bug spray
 = Insektenspray
-
-= Bowser im Himmel (rote Münzen)
 
 Bug-catching net
 = Insektenfangnetz
@@ -14749,23 +14747,17 @@ File A
 File A courses
 = Datei-A-Kurse
 
-= Datei A: Kurse
-
 File B
 = Datei B
 
 File B courses
 = Datei-B-Kurse
 
-= Datei B: Kurse
-
 File C
 = Datei C
 
 File C courses
 = Datei-C-Kurse
-
-= Datei C: Kurse
 
 File D
 = Datei D
@@ -15135,8 +15127,6 @@ Gloom earned in total
 
 Gloom-shroom
 = Gloom-shroom
-
-= Datei D: Kurse
 
 Gloves
 = Handschuhe
@@ -16310,8 +16300,6 @@ Max focus +
 
 Max gold
 = Max. Gold
-
-= Magischer Hammer
 
 Max health (8 per heart)
 = Max. Gesundheit (8 pro Herz)
@@ -18048,7 +18036,7 @@ Season
 = Jahreszeit
 
 Second
-= Zweite
+= Sekunde
 
 Second sled race against Boggy
 = Zweites Schlittenrennen gegen Boggy
@@ -18165,7 +18153,7 @@ Shell game plays
 = Hütchenspiel-Partien
 
 Shells
-= Hüllen
+= Schrotpatronen
 
 Shield
 = Schild
@@ -19529,7 +19517,7 @@ Times retired
 = Aufgegeben (Anzahl)
 
 Times saved
-= Gerettet (Anzahl)
+= Gespeichert (Anzahl)
 
 Tinted rocks broken
 = Zerbrochene gefärbte Felsen
@@ -20655,8 +20643,6 @@ Whole Dog key
 
 GameUnlocks.dat in Documents\\Streets of Rogue\\CloudData. Nuggets buy unlocks; every agent, item, trait and floor is listed with whether it is unlocked and what it costs. Close the game first.
 = GameUnlocks.dat in Documents\Streets of Rogue\CloudData. Nuggets kaufen Freischaltungen; jeder Agent, jedes Item, jede Eigenschaft und jede Etage wird aufgeführt, samt Freischaltstatus und Kosten. Schließen Sie zuerst das Spiel.
-
-= Flügel-Mario über dem Regenbogen
 
 # src/game_ui/simple/specs.rs (Final Fantasy VI SNES)
 
@@ -25313,7 +25299,6 @@ yes
 = (aktiviert)
 
 #
-= Nr.
 
 (open)
 = (geöffnet)
@@ -30920,7 +30905,7 @@ Slot 8: materials
 = Spielstand 8: Materialien
 
 Slot 9
-= Spielstand 9
+= Slot 9
 
 Slot 9: materials
 = Spielstand 9: Materialien
@@ -54712,3 +54697,6 @@ Movement Speed
 
 Crafting Skill
 = Herstellungsfertigkeit
+
+Playable shells
+= Spielbare Hüllen

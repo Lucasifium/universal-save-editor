@@ -12086,10 +12086,10 @@ A dwarf reaches level 25 at 315,000 XP; each level before that takes a bit more 
 = 矮人在 315,000 XP 時達到 25 級；之前的每一級所需經驗都比上一級略多。
 
 A full clear
-= 完全通關
+= A 全清
 
 A heart
-= 一顆心
+= A 面之心
 
 A level change is copied to the character's progression too; the load screen keeps showing the old level until the game saves again.
 = 等級的更改也會複製到角色的進度中；在遊戲再次存檔之前，讀取畫面仍會顯示舊等級。
@@ -12802,7 +12802,7 @@ B full clear
 = B 全清
 
 B heart
-= B 之心
+= B 面之心
 
 BC reserve
 = BC 儲備
@@ -13062,8 +13062,6 @@ Bombchu
 Bombos medallion
 = Bombos 勳章
 
-= 地下室鑰匙門已開
-
 Bombs
 = 炸彈
 
@@ -13224,7 +13222,7 @@ C full clear
 = C 全清
 
 C heart
-= C 之心
+= C 面之心
 
 C-Down
 = C 下
@@ -15098,8 +15096,6 @@ Gloom earned in total
 Gloom-shroom
 = 憂鬱菇
 
-= 畫廊鑰匙門已開
-
 Gloves
 = 手套
 
@@ -16412,8 +16408,6 @@ Merman Statue
 
 Meta.sav of a save slot. Blackstone is the Ark's research currency; SaveState.sav (the game's checksum of this file) is updated when you save.
 = 存檔槽的 Meta.sav。Blackstone 是方舟的研究貨幣;SaveState.sav(遊戲對此檔案的總和檢查碼)會在儲存時更新。
-
-= 魔法鏡
 
 Metal Cap switch
 = 金屬帽開關
@@ -18030,7 +18024,7 @@ Season
 = 季節
 
 Second
-= 第二
+= 秒
 
 Second sled race against Boggy
 = 第二場對戰 Boggy 的雪橇賽
@@ -18147,7 +18141,7 @@ Shell game plays
 = 猜殼遊戲次數
 
 Shells
-= 軀殼
+= 霰彈
 
 Shield
 = 護盾
@@ -19045,8 +19039,6 @@ Super Stache Bean
 Super Syrup Jar
 = Super Syrup Jar
 
-= 已獲得的星星
-
 Super missiles
 = 超級導彈
 
@@ -19073,8 +19065,6 @@ Suspension damage
 
 Swimming
 = 游泳
-
-= 超級導彈(最大)
 
 Sword
 = 劍
@@ -20647,8 +20637,6 @@ Whole Dog key
 
 GameUnlocks.dat in Documents\\Streets of Rogue\\CloudData. Nuggets buy unlocks; every agent, item, trait and floor is listed with whether it is unlocked and what it costs. Close the game first.
 = 位於 Documents\Streets of Rogue\CloudData 的 GameUnlocks.dat。Nuggets 用於購買解鎖項；每個角色、道具、特質和樓層都會列出解鎖狀態和價格。請先關閉遊戲。
-
-= 彩虹上的飛翼馬里奧
 
 # src/game_ui/simple/specs.rs (Final Fantasy VI SNES)
 
@@ -54551,3 +54539,6 @@ Movement Speed
 
 Crafting Skill
 = 製作技能
+
+Playable shells
+= 可用軀殼
