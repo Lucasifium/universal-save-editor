@@ -1,8 +1,10 @@
-//! Maxis DBPF 1.x packages with a 7.2 index (The Sims 2 neighbourhoods and lots).
+//! Maxis DBPF 1.x packages with a 7.1 or 7.2 index (The Sims 2 neighbourhoods and lots).
 //!
 //! A 96-byte header, the resources, then the index: 24-byte entries (type, group, instance,
-//! second instance, offset, size). The `DIR` resource (type E86B1EEF) lists, as 20-byte
-//! entries, which resources are compressed; those are a 4-byte packed size followed by
+//! second instance, offset, size). A 7.1 index, which the base game writes and its three
+//! original neighbourhoods come with, has no second instance (20-byte entries). The `DIR`
+//! resource (type E86B1EEF) lists which resources are compressed, by the same key and their
+//! unpacked size (20 or 16 bytes each); those are a 4-byte packed size followed by
 //! QFS/RefPack (`10 FB`, a 3-byte unpacked size, then commands).
 //!
 //! Only the resources a game screen wants are unpacked into a flat form (`S2FL`, a count, then
@@ -25,18 +27,38 @@ fn u32_at(d: &[u8], o: usize) -> Option<u32> {
     Some(u32::from_le_bytes(d.get(o..o + 4)?.try_into().ok()?))
 }
 
-pub fn index(d: &[u8]) -> Option<Vec<Entry>> {
-    if d.len() < HEAD || &d[..4] != b"DBPF" || u32_at(d, 4)? != 1 || u32_at(d, 32)? != 7 || u32_at(d, 60)? != 2 {
+/// How many numbers a resource's key has in this package's index (`None`: another format).
+fn key_words(d: &[u8]) -> Option<usize> {
+    if d.len() < HEAD || &d[..4] != b"DBPF" || u32_at(d, 4)? != 1 || u32_at(d, 32)? != 7 {
         return None;
     }
+    match u32_at(d, 60)? {
+        1 => Some(3),
+        2 => Some(4),
+        _ => None,
+    }
+}
+
+/// The key at `at`; the second instance is 0 when the package keeps none.
+fn key_at(d: &[u8], at: usize, words: usize) -> Option<[u32; 4]> {
+    let mut key = [0; 4];
+    for (i, k) in key.iter_mut().take(words).enumerate() {
+        *k = u32_at(d, at + 4 * i)?;
+    }
+    Some(key)
+}
+
+pub fn index(d: &[u8]) -> Option<Vec<Entry>> {
+    let words = key_words(d)?;
+    let stride = 4 * words + 8;
     let (n, off, size) = (u32_at(d, 36)? as usize, u32_at(d, 40)? as usize, u32_at(d, 44)? as usize);
-    if size != n.checked_mul(24)? || off.checked_add(size)? > d.len() {
+    if size != n.checked_mul(stride)? || off.checked_add(size)? > d.len() {
         return None;
     }
     let mut out = Vec::with_capacity(n);
     for i in 0..n {
-        let b = off + 24 * i;
-        let e = Entry { key: [u32_at(d, b)?, u32_at(d, b + 4)?, u32_at(d, b + 8)?, u32_at(d, b + 12)?], offset: u32_at(d, b + 16)?, size: u32_at(d, b + 20)? };
+        let b = off + stride * i;
+        let e = Entry { key: key_at(d, b, words)?, offset: u32_at(d, b + 4 * words)?, size: u32_at(d, b + 4 * words + 4)? };
         if (e.offset as usize).checked_add(e.size as usize)? > off.max(d.len()) {
             return None;
         }
@@ -104,11 +126,12 @@ pub fn qfs(data: &[u8]) -> Option<Vec<u8>> {
     })
 }
 
-/// The 20-byte `DIR` entries: the keys of the compressed resources.
+/// The `DIR` entries: the keys of the compressed resources.
 fn dir_keys(d: &[u8], idx: &[Entry]) -> Vec<[u32; 4]> {
     let Some(e) = idx.iter().find(|e| e.key[0] == DIR_TYPE) else { return vec![] };
     let b = &d[e.offset as usize..(e.offset + e.size) as usize];
-    b.chunks_exact(20).map(|c| [0, 4, 8, 12].map(|o| u32::from_le_bytes(c[o..o + 4].try_into().unwrap()))).collect()
+    let Some(words) = key_words(d) else { return vec![] };
+    b.chunks_exact(4 * words + 4).filter_map(|c| key_at(c, 0, words)).collect()
 }
 
 pub fn resource(d: &[u8], e: &Entry, compressed: bool) -> Option<Vec<u8>> {
@@ -188,13 +211,14 @@ pub fn rebuild(original: &[u8], flat: &[u8], editable: impl Fn(&[u32; 4]) -> boo
     if changed.is_empty() {
         return Ok(original.to_vec());
     }
+    let words = key_words(original).ok_or("the package changed")?;
     let mut out = original[..HEAD].to_vec();
     let mut entries: Vec<([u32; 4], u32, u32)> = vec![];
     let dir_new: Vec<u8> = {
         let Some(e) = idx.iter().find(|e| e.key[0] == DIR_TYPE) else { return Err("this package has no directory resource".into()) };
         original[e.offset as usize..(e.offset + e.size) as usize]
-            .chunks_exact(20)
-            .filter(|c| !changed.contains_key(&[0, 4, 8, 12].map(|o| u32::from_le_bytes(c[o..o + 4].try_into().unwrap()))))
+            .chunks_exact(4 * words + 4)
+            .filter(|c| key_at(c, 0, words).is_none_or(|k| !changed.contains_key(&k)))
             .flatten()
             .copied()
             .collect()
@@ -212,14 +236,14 @@ pub fn rebuild(original: &[u8], flat: &[u8], editable: impl Fn(&[u32; 4]) -> boo
     }
     let at = out.len() as u32;
     for (k, off, size) in &entries {
-        for v in k {
+        for v in &k[..words] {
             out.extend(v.to_le_bytes());
         }
         out.extend(off.to_le_bytes());
         out.extend(size.to_le_bytes());
     }
     out[40..44].copy_from_slice(&at.to_le_bytes());
-    out[44..48].copy_from_slice(&((entries.len() * 24) as u32).to_le_bytes());
+    out[44..48].copy_from_slice(&((entries.len() * (4 * words + 8)) as u32).to_le_bytes());
     out[48..60].fill(0);
     Ok(out)
 }
