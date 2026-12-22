@@ -313,6 +313,9 @@
 - Dying Light: fixed a wrong number written into the save when a skill tree was at level 1.
 - Elden Ring Nightreign: a new effect on a relic that sits in a vessel can now be saved.
 - Baldur's Gate and other Infinity Engine games: reputation is one list, and an odd value can be changed to a round one.
+- Some text files and blank files no longer open as a Kirby, Smash Bros. or Final Fantasy save.
+- Donkey Kong 64: removed the Jetpac high score, which showed a wrong number.
+- Final Fantasy VI (SNES): an inventory place can be set to empty.
 - Anno 1404: new screen for gold, honour and the goods on each of your islands, with or without Venice.
 - Anno 2070: new screen for credits, licences and the goods on each of your islands.
 - Avatar Legends: The Fighting Game: new screen for coins and the experience of every fighter in story mode.
