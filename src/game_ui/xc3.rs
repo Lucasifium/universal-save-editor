@@ -1,4 +1,5 @@
 //! Xenoblade Chronicles 2 and 3: one list for each character (weapon points and class ranks),
+//! and the lists of each NieR Replicant slot,
 //! drawn below the screens in `simple/specs.rs`.
 
 use super::screens2::value_rows;
@@ -20,17 +21,39 @@ pub fn weapon_points(ui: &mut Ui, cx: &mut GameCtx) {
 /// A panel with a tab for each character in the group at `path`, and that character's values.
 fn per_character(ui: &mut Ui, cx: &mut GameCtx, path: &str, title: &str, about: &str) {
     let Some(Value::Object(m)) = cx.get(path) else { return };
-    let names: Vec<String> = m.keys().cloned().collect();
-    if names.is_empty() {
+    let groups: Vec<(String, String)> = m.keys().map(|k| (k.clone(), format!("{path}/{}", pointer_escape(k)))).collect();
+    grouped(ui, cx, path, title, about, &groups);
+}
+
+/// A panel with a tab for each `(name, pointer)` group, and that group's values A to Z.
+pub(super) fn grouped(ui: &mut Ui, cx: &mut GameCtx, id: &str, title: &str, about: &str, groups: &[(String, String)]) {
+    if groups.is_empty() {
         return;
     }
+    let names: Vec<String> = groups.iter().map(|g| g.0.clone()).collect();
     panel(ui, title, |ui| {
-        let who = &names[tabs(ui, path, &names).min(names.len() - 1)];
-        let base = format!("{path}/{}", pointer_escape(who));
-        let Some(Value::Object(m)) = cx.get(&base) else { return };
+        let base = &groups[tabs(ui, id, &names).min(names.len() - 1)].1;
+        let Some(Value::Object(m)) = cx.get(base) else { return };
         let mut rows: Vec<(String, String)> = m.keys().map(|k| (k.clone(), format!("{base}/{}", pointer_escape(k)))).collect();
         rows.sort();
-        value_rows(ui, cx, path, &rows);
-        ui.weak(about); // i18n-ok: translated by the callers
+        value_rows(ui, cx, id, &rows);
+        if !about.is_empty() {
+            ui.weak(about); // i18n-ok: translated by the callers
+        }
     });
+}
+
+/// NieR Replicant: a panel for each kind of thing carried, with a tab for each used slot.
+pub fn replicant(ui: &mut Ui, cx: &mut GameCtx) {
+    let Some(Value::Object(m)) = cx.get("") else { return };
+    let slots: Vec<String> = m.iter().filter(|(_, v)| v.get("Weapons").is_some()).map(|(k, _)| k.clone()).collect();
+    for (key, title, about) in [
+        ("Weapons", tr("Weapons"), tr("Pick a level for a weapon you don't have to add it. Weapons you own can't be taken away.")),
+        ("Recovery items", tr("Recovery items"), ""),
+        ("Seeds and crops", tr("Seeds and crops"), ""),
+        ("Bait and fish", tr("Bait and fish"), ""),
+    ] {
+        let groups: Vec<(String, String)> = slots.iter().map(|s| (s.clone(), format!("/{s}/{key}"))).collect();
+        grouped(ui, cx, &format!("replicant_{key}"), title, about, &groups);
+    }
 }

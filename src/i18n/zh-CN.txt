@@ -3980,9 +3980,6 @@ First village: stored resources
 Food
 = 食物
 
-GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>: health, level, experience, money, recovery items and materials of each used slot. Slot checksums are written again on save.
-= 来自 Documents\My Games\NieR Replicant ver.1.22474487139...\Steam\<account> 的 GAMEDATA：每个已使用存档位的生命值、等级、经验、金钱、恢复道具和素材。保存时会重新写入存档位的校验和。
-
 Gadgets unlocked
 = 已解锁的装置
 
@@ -4412,20 +4409,11 @@ Item limit
 Kaine 1: materials
 = Kaine 1: 素材
 
-Kaine 1: recovery items
-= Kaine 1: 恢复道具
-
 Kaine 2: materials
 = Kaine 2: 素材
 
-Kaine 2: recovery items
-= Kaine 2: 恢复道具
-
 Kaine 3: materials
 = Kaine 3: 素材
-
-Kaine 3: recovery items
-= Kaine 3: 恢复道具
 
 Karma
 = 业力
@@ -4499,26 +4487,14 @@ Money gain
 NieR (after ending D): materials
 = NieR (结局D之后): 素材
 
-NieR (after ending D): recovery items
-= NieR (结局D之后): 恢复道具
-
 NieR 1: materials
 = NieR 1: 素材
-
-NieR 1: recovery items
-= NieR 1: 恢复道具
 
 NieR 2: materials
 = NieR 2: 素材
 
-NieR 2: recovery items
-= NieR 2: 恢复道具
-
 NieR 3: materials
 = NieR 3: 素材
-
-NieR 3: recovery items
-= NieR 3: 恢复道具
 
 Pickup range
 = 拾取范围
@@ -4741,9 +4717,6 @@ Each custom character's level, experience, attribute points and the six attribut
 
 RQProfile.sav from %LOCALAPPDATA%\\RoboQuest\\Saved\\SaveGames. Wrenches, difficulty, class and statistics.
 = 来自 %LOCALAPPDATA%\RoboQuest\Saved\SaveGames 的 RQProfile.sav。扳手、难度、职业和统计。
-
-Raises every material this slot already holds (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries.
-= 将此存档位已有的所有素材（植物、矿石、动物部位、机械零件、废料）提高到 99，即游戏的携带上限。
 
 Red orbs
 = 红色宝珠
@@ -15443,9 +15416,6 @@ Hyper modes
 
 INT
 = INT
-
-Ichiban
-= Ichiban
 
 In the party
 = 在队伍中
@@ -29143,9 +29113,6 @@ Game screen: health, food, water, sleep, the five skills and the day count. Chec
 Game screen: health, hunger, sanity, temperature, time alive and the day count. The base64 and zlib wrapper is removed and put back, and the Lua text inside is edited by name (the whole world opens for Tree editing; profile opens as JSON). Checked on a public save
 = 游戏界面：生命值、饥饿值、理智、体温、存活时间和天数。base64 和 zlib 外层会被去除并重新套上，其中的 Lua 文本按名称编辑（整个世界可在树状视图中编辑；profile 以 JSON 打开）。已在公开存档上检查
 
-Game screen: health, level, experience and money of each used slot, plus recovery items and materials with a Max crafting materials button (99 each). Slot checksums are written again on save. Checked on a public save
-= 游戏界面：每个已使用存档位的生命值、等级、经验和金钱，以及恢复道具和材料（带有“制作材料拉满”按钮，每种 99）。保存时会重新写入存档位的校验和。已在公开存档上检查
-
 Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (checked on a real early-access save; needs the compression library of any installed game, the same way the game reads it)
 = 游戏界面：生命值、氧气、食物和水及其上限、玩家物品栏以及每个储物柜、载具和储存容器，在存档中就地修改（已在真实的抢先体验存档上检查；需要任一已安装游戏自带的 压缩库，与游戏读取它的方式相同）
 
@@ -40890,6 +40857,30 @@ Magic and abilities
 
 Learn all magic
 = 学会全部魔法
+
+Raises every material (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries. Ones this slot doesn't have yet are added too.
+= 将所有素材（植物、矿石、动物部位、机械零件、废料）提高到 99，即游戏的上限。此存档位尚未拥有的素材也会添加。
+
+Seeds and crops
+= 种子和作物
+
+Bait and fish
+= 鱼饵和鱼
+
+Pick a level for a weapon you don't have to add it. Weapons you own can't be taken away.
+= 为你没有的武器选择等级即可添加。已拥有的武器无法移除。
+
+Game screen: health, level, experience and money of each used slot, every weapon and its level, recovery items, seeds, crops, bait, fish and materials, with a Max crafting materials button (99 each)
+= 游戏界面：每个已使用存档位的生命值、等级、经验和金钱，所有武器及其等级，恢复道具、种子、作物、鱼饵、鱼和素材，并有将素材提升到上限（各 99）的按钮
+
+GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>: health, level, experience, money, weapons, items, seeds, crops, bait and fish of each used slot.
+= 来自 Documents\My Games\NieR Replicant ver.1.22474487139...\Steam\<account> 的 GAMEDATA：每个已使用存档位的生命值、等级、经验、金钱、武器、道具、种子、作物、鱼饵和鱼。
+
+Raises the lumber, cloth, metals, glass, plastics, hides, stones, nails and wire in the bag to 500, the most it holds of each. High-density Metal, gems, ingots, insects and key items are left alone.
+= 将背包中的木材、布料、金属、玻璃、塑料、皮革、石头、钉子和铁丝提升到 500，即每种的上限。High-density Metal、宝石、金属锭、昆虫和关键物品不变。
+
+What the party carries, up to the most the bag holds of each. Items in the item box, gear and key items aren't in this list.
+= 队伍随身携带的物品，每种可设到背包上限。道具箱里的物品、装备和关键物品不在此列表中。
 
 A PC save (data000.sav and the other slots).
 = PC 存档（data000.sav 及其他栏位）。

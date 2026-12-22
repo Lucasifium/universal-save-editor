@@ -3980,9 +3980,6 @@ First village: stored resources
 Food
 = 음식
 
-GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>: health, level, experience, money, recovery items and materials of each used slot. Slot checksums are written again on save.
-= Documents\My Games\NieR Replicant ver.1.22474487139...\Steam\<account>의 GAMEDATA 파일입니다. 사용 중인 각 슬롯의 체력, 레벨, 경험치, 돈, 회복 아이템, 재료를 편집합니다. 슬롯 체크섬은 저장할 때 다시 기록됩니다.
-
 Gadgets unlocked
 = 해금된 가젯
 
@@ -4412,20 +4409,11 @@ Item limit
 Kaine 1: materials
 = 케이네 1: 재료
 
-Kaine 1: recovery items
-= 케이네 1: 회복 아이템
-
 Kaine 2: materials
 = 케이네 2: 재료
 
-Kaine 2: recovery items
-= 케이네 2: 회복 아이템
-
 Kaine 3: materials
 = 케이네 3: 재료
-
-Kaine 3: recovery items
-= 케이네 3: 회복 아이템
 
 Karma
 = 카르마
@@ -4499,26 +4487,14 @@ Money gain
 NieR (after ending D): materials
 = NieR(엔딩 D 이후): 재료
 
-NieR (after ending D): recovery items
-= NieR(엔딩 D 이후): 회복 아이템
-
 NieR 1: materials
 = NieR 1: 재료
-
-NieR 1: recovery items
-= NieR 1: 회복 아이템
 
 NieR 2: materials
 = NieR 2: 재료
 
-NieR 2: recovery items
-= NieR 2: 회복 아이템
-
 NieR 3: materials
 = NieR 3: 재료
-
-NieR 3: recovery items
-= NieR 3: 회복 아이템
 
 Pickup range
 = 획득 범위
@@ -4741,9 +4717,6 @@ Each custom character's level, experience, attribute points and the six attribut
 
 RQProfile.sav from %LOCALAPPDATA%\\RoboQuest\\Saved\\SaveGames. Wrenches, difficulty, class and statistics.
 = %LOCALAPPDATA%\RoboQuest\Saved\SaveGames의 RQProfile.sav. 렌치, 난이도, 클래스, 통계를 편집합니다.
-
-Raises every material this slot already holds (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries.
-= 이 슬롯이 이미 보유한 모든 재료(식물, 광석, 동물 부위, 기계 부품, 폐품)를 게임이 소지할 수 있는 최대치인 99로 올립니다.
 
 Red orbs
 = 붉은 오브
@@ -15439,9 +15412,6 @@ Hyper modes
 
 INT
 = INT
-
-Ichiban
-= Ichiban
 
 In the party
 = 파티 내
@@ -29139,9 +29109,6 @@ Game screen: health, food, water, sleep, the five skills and the day count. Chec
 Game screen: health, hunger, sanity, temperature, time alive and the day count. The base64 and zlib wrapper is removed and put back, and the Lua text inside is edited by name (the whole world opens for Tree editing; profile opens as JSON). Checked on a public save
 = 게임 화면: 체력, 허기, 정신력, 온도, 생존 시간, 일수. base64 및 zlib 래퍼는 제거했다가 다시 씌우며 내부의 Lua 텍스트는 이름으로 편집합니다(월드 전체가 트리 편집용으로 열리며 프로필은 JSON으로 열림). 공개 세이브로 확인했습니다
 
-Game screen: health, level, experience and money of each used slot, plus recovery items and materials with a Max crafting materials button (99 each). Slot checksums are written again on save. Checked on a public save
-= 게임 화면: 사용 중인 각 슬롯의 체력, 레벨, 경험치, 돈, 그리고 제작 재료 최대로 버튼(각 99개)이 있는 회복 아이템과 재료. 슬롯 체크섬은 저장할 때 다시 기록됩니다. 공개 세이브로 확인했습니다
-
 Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (checked on a real early-access save; needs the compression library of any installed game, the same way the game reads it)
 = 게임 화면: 최대치가 있는 체력, 산소, 음식, 물, 플레이어 인벤토리와 모든 사물함, 차량, 보관 컨테이너를 세이브에서 그 자리에서 변경합니다(실제 얼리 액세스 세이브로 확인, 게임이 읽는 방식과 같이 설치된 아무 게임의 압축 라이브러리가 필요함)
 
@@ -40901,6 +40868,30 @@ Magic and abilities
 
 Learn all magic
 = 모든 마법 습득
+
+Raises every material (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries. Ones this slot doesn't have yet are added too.
+= 모든 재료(식물, 광석, 동물 부위, 기계 부품, 폐품)를 게임의 최대치인 99로 올립니다. 이 슬롯에 아직 없는 재료도 추가됩니다.
+
+Seeds and crops
+= 씨앗과 작물
+
+Bait and fish
+= 미끼와 물고기
+
+Pick a level for a weapon you don't have to add it. Weapons you own can't be taken away.
+= 없는 무기의 레벨을 고르면 추가됩니다. 이미 가진 무기는 없앨 수 없습니다.
+
+Game screen: health, level, experience and money of each used slot, every weapon and its level, recovery items, seeds, crops, bait, fish and materials, with a Max crafting materials button (99 each)
+= 게임 화면: 사용 중인 각 슬롯의 체력, 레벨, 경험치, 돈, 모든 무기와 무기 레벨, 회복 아이템, 씨앗, 작물, 미끼, 물고기, 재료. 재료를 최대치(각 99)로 채우는 버튼 포함
+
+GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>: health, level, experience, money, weapons, items, seeds, crops, bait and fish of each used slot.
+= Documents\My Games\NieR Replicant ver.1.22474487139...\Steam\<account>의 GAMEDATA 파일입니다. 사용 중인 각 슬롯의 체력, 레벨, 경험치, 돈, 무기, 아이템, 씨앗, 작물, 미끼, 물고기를 편집합니다.
+
+Raises the lumber, cloth, metals, glass, plastics, hides, stones, nails and wire in the bag to 500, the most it holds of each. High-density Metal, gems, ingots, insects and key items are left alone.
+= 가방에 있는 목재, 천, 금속, 유리, 플라스틱, 가죽, 돌, 못, 철사를 각각 최대치인 500으로 올립니다. High-density Metal, 보석, 주괴, 곤충, 중요한 물건은 그대로 둡니다.
+
+What the party carries, up to the most the bag holds of each. Items in the item box, gear and key items aren't in this list.
+= 파티가 지니고 있는 물건이며 각각 소지 한도까지 설정할 수 있습니다. 아이템 박스의 물건, 장비, 중요한 물건은 이 목록에 없습니다.
 
 A PC save (data000.sav and the other slots).
 = PC 세이브 (data000.sav 및 다른 슬롯).
