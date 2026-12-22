@@ -54222,3 +54222,93 @@ Schools
 
 Documents\\My Games\\Ghostlight Ltd\\Way of the Samurai 4
 = Documents\My Games\Ghostlight Ltd\Way of the Samurai 4
+
+savegame<NNNN> and quicksave from AppData\\Roaming\\Silver Style Entertainment\\The Fall - Last Days of Gaia\\savegames. Each party member's experience, attributes, skills and unspent points, rounds in ammo packs, and weapon and armor condition. Close the game first.
+= savegame<NNNN> и quicksave из AppData\Roaming\Silver Style Entertainment\The Fall - Last Days of Gaia\savegames. Опыт, характеристики, навыки и свободные очки каждого члена отряда, патроны в пачках, состояние оружия и брони. Сначала закройте игру.
+
+Game screen: each party member's experience, attributes, skills and unspent points, rounds in ammo packs, and weapon and armor condition
+= Экран игры: опыт, характеристики, навыки и свободные очки каждого члена отряда, патроны в пачках, состояние оружия и брони
+
+.fit saves from data\\savegame in the game's folder. Packed .sav files don't open here. C-Bills, and each pilot's rank, gunnery, piloting and kills. Close the game first.
+= Сохранения .fit из data\savegame в папке игры. Упакованные файлы .sav здесь не открываются. C-Bills, а также звание, стрельба, пилотирование и победы каждого пилота. Сначала закройте игру.
+
+Game screen: C-Bills, and each pilot's rank, gunnery, piloting and kills
+= Экран игры: C-Bills, а также звание, стрельба, пилотирование и победы каждого пилота
+
+SaveData.txt from AppData\\LocalLow\\OverTheMoon\\TLHON. Memory, stats, and the count of each item you carry. Close the game first.
+= SaveData.txt из AppData\LocalLow\OverTheMoon\TLHON. Память, характеристики и количество каждого предмета с собой. Сначала закройте игру.
+
+Game screen: Memory, stats, and the count of each item you carry
+= Экран игры: память, характеристики и количество каждого предмета с собой
+
+.rtk files from the Books folder in the game's folder. Each party member's level, experience, advancement points, health and spell points, and the items they carry. Close the game first.
+= Файлы .rtk из папки Books в папке игры. Уровень, опыт, очки развития, здоровье и очки заклинаний каждого члена отряда, а также их предметы. Сначала закройте игру.
+
+Game screen: each party member's level, experience, advancement points, health and spell points, and the items they carry
+= Экран игры: уровень, опыт, очки развития, здоровье и очки заклинаний каждого члена отряда, а также их предметы
+
+save_data_<N> from Steam\\userdata\\<account>\\369440\\remote. Bits, attributes, and the count of each item you carry. Turn Steam Cloud off for the game first.
+= save_data_<N> из Steam\userdata\<аккаунт>\369440\remote. Биты, характеристики и количество каждого предмета с собой. Сначала отключите Steam Cloud для этой игры.
+
+Game screen: Bits, attributes, and the count of each item you carry
+= Экран игры: биты, характеристики и количество каждого предмета с собой
+
+save<N> from Steam\\userdata\\<account>\\776490\\remote. Points, each character's level and experience, and Kogasa's upgrades. Turn Steam Cloud off for the game first.
+= save<N> из Steam\userdata\<аккаунт>\776490\remote. Очки, уровень и опыт каждого персонажа и улучшения Когасы. Сначала отключите Steam Cloud для этой игры.
+
+Game screen: points, each character's level and experience, and Kogasa's upgrades
+= Экран игры: очки, уровень и опыт каждого персонажа и улучшения Когасы
+
+Rounds in each ammo pack
+= Патронов в каждой пачке
+
+Condition of weapons and armor
+= Состояние оружия и брони
+
+Combat skills
+= Боевые навыки
+
+Lock picking
+= Взлом замков
+
+Driving
+= Вождение
+
+Gunnery
+= Стрельба
+
+Memory
+= Память
+
+Equip load
+= Вес снаряжения
+
+Trooper
+= Боец
+
+Expertise
+= Мастерство
+
+Kogasa's upgrades
+= Улучшения Когасы
+
+Saves (.g3savcpdat, .g3savcpxdat or .g3savdat) from Documents\\gothic3, or Documents\\Gothic3ForsakenGods for Forsaken Gods. The small file with the same name only holds the picture for the load menu. Gold, level, experience, learning points, life energy, endurance, mana and the six attributes, also for Forsaken Gods. Close the game first.
+= Сохранения (.g3savcpdat, .g3savcpxdat или .g3savdat) из Documents\gothic3, а для «Забытых богов» из Documents\Gothic3ForsakenGods. В маленьком файле с тем же именем только картинка для меню загрузки. Золото, уровень, опыт, очки обучения, жизненная энергия, выносливость, мана и шесть характеристик, также для «Забытых богов». Сначала закройте игру.
+
+Game screen: gold, level, experience, learning points, life energy, endurance, mana and the six attributes, also for Forsaken Gods
+= Экран игры: золото, уровень, опыт, очки обучения, жизненная энергия, выносливость, мана и шесть характеристик, также для «Забытых богов»
+
+Life energy
+= Жизненная энергия
+
+Max life energy
+= Макс. жизненная энергия
+
+Max endurance
+= Макс. выносливость
+
+Hunting skill
+= Охотничье мастерство
+
+Ancient knowledge
+= Древние знания

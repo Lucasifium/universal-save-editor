@@ -54366,3 +54366,93 @@ Schools
 
 Documents\\My Games\\Ghostlight Ltd\\Way of the Samurai 4
 = Documents\My Games\Ghostlight Ltd\Way of the Samurai 4
+
+savegame<NNNN> and quicksave from AppData\\Roaming\\Silver Style Entertainment\\The Fall - Last Days of Gaia\\savegames. Each party member's experience, attributes, skills and unspent points, rounds in ammo packs, and weapon and armor condition. Close the game first.
+= AppData\Roaming\Silver Style Entertainment\The Fall - Last Days of Gaia\savegames の savegame<NNNN> と quicksave。仲間それぞれの経験値、能力値、スキル、未使用ポイント、弾薬パックの弾数、武器と防具の状態。先にゲームを終了してください。
+
+Game screen: each party member's experience, attributes, skills and unspent points, rounds in ammo packs, and weapon and armor condition
+= ゲーム画面：仲間それぞれの経験値、能力値、スキル、未使用ポイント、弾薬パックの弾数、武器と防具の状態
+
+.fit saves from data\\savegame in the game's folder. Packed .sav files don't open here. C-Bills, and each pilot's rank, gunnery, piloting and kills. Close the game first.
+= ゲームフォルダーの data\savegame にある .fit セーブ。圧縮された .sav ファイルはここでは開けません。C-Bill と、各パイロットの階級、砲術、操縦、撃破数。先にゲームを終了してください。
+
+Game screen: C-Bills, and each pilot's rank, gunnery, piloting and kills
+= ゲーム画面：C-Bill と、各パイロットの階級、砲術、操縦、撃破数
+
+SaveData.txt from AppData\\LocalLow\\OverTheMoon\\TLHON. Memory, stats, and the count of each item you carry. Close the game first.
+= AppData\LocalLow\OverTheMoon\TLHON の SaveData.txt。メモリー、ステータス、持っているアイテムそれぞれの数。先にゲームを終了してください。
+
+Game screen: Memory, stats, and the count of each item you carry
+= ゲーム画面：メモリー、ステータス、持っているアイテムそれぞれの数
+
+.rtk files from the Books folder in the game's folder. Each party member's level, experience, advancement points, health and spell points, and the items they carry. Close the game first.
+= ゲームフォルダーの Books フォルダーにある .rtk ファイル。仲間それぞれのレベル、経験値、成長ポイント、体力、呪文ポイントと、持っているアイテム。先にゲームを終了してください。
+
+Game screen: each party member's level, experience, advancement points, health and spell points, and the items they carry
+= ゲーム画面：仲間それぞれのレベル、経験値、成長ポイント、体力、呪文ポイントと、持っているアイテム
+
+save_data_<N> from Steam\\userdata\\<account>\\369440\\remote. Bits, attributes, and the count of each item you carry. Turn Steam Cloud off for the game first.
+= Steam\userdata\<アカウント>\369440\remote の save_data_<N>。ビット、能力値、持っているアイテムそれぞれの数。先にこのゲームのSteamクラウドをオフにしてください。
+
+Game screen: Bits, attributes, and the count of each item you carry
+= ゲーム画面：ビット、能力値、持っているアイテムそれぞれの数
+
+save<N> from Steam\\userdata\\<account>\\776490\\remote. Points, each character's level and experience, and Kogasa's upgrades. Turn Steam Cloud off for the game first.
+= Steam\userdata\<アカウント>\776490\remote の save<N>。ポイント、各キャラクターのレベルと経験値、小傘の強化。先にこのゲームのSteamクラウドをオフにしてください。
+
+Game screen: points, each character's level and experience, and Kogasa's upgrades
+= ゲーム画面：ポイント、各キャラクターのレベルと経験値、小傘の強化
+
+Rounds in each ammo pack
+= 弾薬パックごとの弾数
+
+Condition of weapons and armor
+= 武器と防具の状態
+
+Combat skills
+= 戦闘スキル
+
+Lock picking
+= 鍵開け
+
+Driving
+= 運転
+
+Gunnery
+= 砲術
+
+Memory
+= メモリー
+
+Equip load
+= 装備重量
+
+Trooper
+= 兵士
+
+Expertise
+= 専門知識
+
+Kogasa's upgrades
+= 小傘の強化
+
+Saves (.g3savcpdat, .g3savcpxdat or .g3savdat) from Documents\\gothic3, or Documents\\Gothic3ForsakenGods for Forsaken Gods. The small file with the same name only holds the picture for the load menu. Gold, level, experience, learning points, life energy, endurance, mana and the six attributes, also for Forsaken Gods. Close the game first.
+= Documents\gothic3 のセーブ（.g3savcpdat、.g3savcpxdat、.g3savdat）。Forsaken Gods は Documents\Gothic3ForsakenGods。同じ名前の小さなファイルにはロード画面の画像しか入っていません。ゴールド、レベル、経験値、学習ポイント、生命力、持久力、マナ、6つの能力値。Forsaken Gods にも対応。先にゲームを終了してください。
+
+Game screen: gold, level, experience, learning points, life energy, endurance, mana and the six attributes, also for Forsaken Gods
+= ゲーム画面：ゴールド、レベル、経験値、学習ポイント、生命力、持久力、マナ、6つの能力値。Forsaken Gods にも対応
+
+Life energy
+= 生命力
+
+Max life energy
+= 最大生命力
+
+Max endurance
+= 最大持久力
+
+Hunting skill
+= 狩猟技能
+
+Ancient knowledge
+= 古代の知識

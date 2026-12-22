@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Gothic 3: new screen for gold, level, experience, learning points, life energy, endurance, mana and attributes, also for Forsaken Gods.
+- The Fall: Last Days of Gaia: new screen for each party member's experience, attributes, skills and unspent points, rounds in ammo packs, and weapon and armor condition.
+- MechCommander 2: new screen for C-Bills, and each pilot's rank, gunnery, piloting and kills.
+- The Last Hero of Nostalgaia: new screen for Memory, stats, and the count of each item you carry.
+- Return to Krondor: new screen for each party member's level, experience, advancement points, health and spell points, and the items they carry.
+- Immortal: Unchained: new screen for Bits, attributes, and the count of each item you carry.
+- The Disappearing of Gensokyo: new screen for points, each character's level and experience, and Kogasa's upgrades.
 - Breath of Fire IV: new screen for Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag.
 - Dungeon Lords: new screen for gold, experience, advancement points, attributes, protections and all 43 skills.
 - Shining Resonance Refrain: new screen for money, each character's experience, HP, MP and affection, every item and material, and a Max crafting materials button.

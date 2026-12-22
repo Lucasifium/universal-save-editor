@@ -54377,3 +54377,93 @@ Schools
 
 Documents\\My Games\\Ghostlight Ltd\\Way of the Samurai 4
 = Documents\My Games\Ghostlight Ltd\Way of the Samurai 4
+
+savegame<NNNN> and quicksave from AppData\\Roaming\\Silver Style Entertainment\\The Fall - Last Days of Gaia\\savegames. Each party member's experience, attributes, skills and unspent points, rounds in ammo packs, and weapon and armor condition. Close the game first.
+= savegame<NNNN> et quicksave dans AppData\Roaming\Silver Style Entertainment\The Fall - Last Days of Gaia\savegames. L'expérience, les attributs, les compétences et les points non dépensés de chaque membre du groupe, les balles des paquets de munitions et l'état des armes et armures. Fermez d'abord le jeu.
+
+Game screen: each party member's experience, attributes, skills and unspent points, rounds in ammo packs, and weapon and armor condition
+= Écran de jeu : l'expérience, les attributs, les compétences et les points non dépensés de chaque membre du groupe, les balles des paquets de munitions et l'état des armes et armures
+
+.fit saves from data\\savegame in the game's folder. Packed .sav files don't open here. C-Bills, and each pilot's rank, gunnery, piloting and kills. Close the game first.
+= Sauvegardes .fit de data\savegame dans le dossier du jeu. Les fichiers .sav compressés ne s'ouvrent pas ici. C-Bills, ainsi que le rang, le tir, le pilotage et les victoires de chaque pilote. Fermez d'abord le jeu.
+
+Game screen: C-Bills, and each pilot's rank, gunnery, piloting and kills
+= Écran de jeu : C-Bills, ainsi que le rang, le tir, le pilotage et les victoires de chaque pilote
+
+SaveData.txt from AppData\\LocalLow\\OverTheMoon\\TLHON. Memory, stats, and the count of each item you carry. Close the game first.
+= SaveData.txt dans AppData\LocalLow\OverTheMoon\TLHON. Mémoire, caractéristiques et quantité de chaque objet transporté. Fermez d'abord le jeu.
+
+Game screen: Memory, stats, and the count of each item you carry
+= Écran de jeu : mémoire, caractéristiques et quantité de chaque objet transporté
+
+.rtk files from the Books folder in the game's folder. Each party member's level, experience, advancement points, health and spell points, and the items they carry. Close the game first.
+= Fichiers .rtk du dossier Books dans le dossier du jeu. Le niveau, l'expérience, les points d'avancement, la santé et les points de sort de chaque membre du groupe, et les objets qu'ils portent. Fermez d'abord le jeu.
+
+Game screen: each party member's level, experience, advancement points, health and spell points, and the items they carry
+= Écran de jeu : le niveau, l'expérience, les points d'avancement, la santé et les points de sort de chaque membre du groupe, et les objets qu'ils portent
+
+save_data_<N> from Steam\\userdata\\<account>\\369440\\remote. Bits, attributes, and the count of each item you carry. Turn Steam Cloud off for the game first.
+= save_data_<N> dans Steam\userdata\<compte>\369440\remote. Bits, attributs et quantité de chaque objet transporté. Désactivez d'abord Steam Cloud pour le jeu.
+
+Game screen: Bits, attributes, and the count of each item you carry
+= Écran de jeu : Bits, attributs et quantité de chaque objet transporté
+
+save<N> from Steam\\userdata\\<account>\\776490\\remote. Points, each character's level and experience, and Kogasa's upgrades. Turn Steam Cloud off for the game first.
+= save<N> dans Steam\userdata\<compte>\776490\remote. Points, niveau et expérience de chaque personnage et améliorations de Kogasa. Désactivez d'abord Steam Cloud pour le jeu.
+
+Game screen: points, each character's level and experience, and Kogasa's upgrades
+= Écran de jeu : points, niveau et expérience de chaque personnage et améliorations de Kogasa
+
+Rounds in each ammo pack
+= Balles par paquet de munitions
+
+Condition of weapons and armor
+= État des armes et armures
+
+Combat skills
+= Compétences de combat
+
+Lock picking
+= Crochetage
+
+Driving
+= Conduite
+
+Gunnery
+= Tir
+
+Memory
+= Mémoire
+
+Equip load
+= Charge d'équipement
+
+Trooper
+= Soldat
+
+Expertise
+= Expertise
+
+Kogasa's upgrades
+= Améliorations de Kogasa
+
+Saves (.g3savcpdat, .g3savcpxdat or .g3savdat) from Documents\\gothic3, or Documents\\Gothic3ForsakenGods for Forsaken Gods. The small file with the same name only holds the picture for the load menu. Gold, level, experience, learning points, life energy, endurance, mana and the six attributes, also for Forsaken Gods. Close the game first.
+= Sauvegardes (.g3savcpdat, .g3savcpxdat ou .g3savdat) de Documents\gothic3, ou de Documents\Gothic3ForsakenGods pour Forsaken Gods. Le petit fichier du même nom ne contient que l'image du menu de chargement. Or, niveau, expérience, points d'apprentissage, énergie vitale, endurance, mana et les six attributs, aussi pour Forsaken Gods. Fermez d'abord le jeu.
+
+Game screen: gold, level, experience, learning points, life energy, endurance, mana and the six attributes, also for Forsaken Gods
+= Écran de jeu : or, niveau, expérience, points d'apprentissage, énergie vitale, endurance, mana et les six attributs, aussi pour Forsaken Gods
+
+Life energy
+= Énergie vitale
+
+Max life energy
+= Énergie vitale max.
+
+Max endurance
+= Endurance max.
+
+Hunting skill
+= Art de la chasse
+
+Ancient knowledge
+= Savoir ancien

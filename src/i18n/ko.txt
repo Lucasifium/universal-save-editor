@@ -54381,3 +54381,93 @@ Schools
 
 Documents\\My Games\\Ghostlight Ltd\\Way of the Samurai 4
 = Documents\My Games\Ghostlight Ltd\Way of the Samurai 4
+
+savegame<NNNN> and quicksave from AppData\\Roaming\\Silver Style Entertainment\\The Fall - Last Days of Gaia\\savegames. Each party member's experience, attributes, skills and unspent points, rounds in ammo packs, and weapon and armor condition. Close the game first.
+= AppData\Roaming\Silver Style Entertainment\The Fall - Last Days of Gaia\savegames의 savegame<NNNN> 및 quicksave. 각 파티원의 경험치, 능력치, 기술, 남은 포인트, 탄약 꾸러미의 탄 수, 무기와 방어구의 상태. 먼저 게임을 종료하세요.
+
+Game screen: each party member's experience, attributes, skills and unspent points, rounds in ammo packs, and weapon and armor condition
+= 게임 화면: 각 파티원의 경험치, 능력치, 기술, 남은 포인트, 탄약 꾸러미의 탄 수, 무기와 방어구의 상태
+
+.fit saves from data\\savegame in the game's folder. Packed .sav files don't open here. C-Bills, and each pilot's rank, gunnery, piloting and kills. Close the game first.
+= 게임 폴더의 data\savegame에 있는 .fit 세이브. 압축된 .sav 파일은 여기서 열리지 않습니다. C-Bill과 각 조종사의 계급, 포술, 조종, 격파 수. 먼저 게임을 종료하세요.
+
+Game screen: C-Bills, and each pilot's rank, gunnery, piloting and kills
+= 게임 화면: C-Bill과 각 조종사의 계급, 포술, 조종, 격파 수
+
+SaveData.txt from AppData\\LocalLow\\OverTheMoon\\TLHON. Memory, stats, and the count of each item you carry. Close the game first.
+= AppData\LocalLow\OverTheMoon\TLHON의 SaveData.txt. 메모리, 능력치, 가지고 있는 각 아이템의 수. 먼저 게임을 종료하세요.
+
+Game screen: Memory, stats, and the count of each item you carry
+= 게임 화면: 메모리, 능력치, 가지고 있는 각 아이템의 수
+
+.rtk files from the Books folder in the game's folder. Each party member's level, experience, advancement points, health and spell points, and the items they carry. Close the game first.
+= 게임 폴더의 Books 폴더에 있는 .rtk 파일. 각 파티원의 레벨, 경험치, 성장 포인트, 체력, 주문 포인트와 가지고 있는 아이템. 먼저 게임을 종료하세요.
+
+Game screen: each party member's level, experience, advancement points, health and spell points, and the items they carry
+= 게임 화면: 각 파티원의 레벨, 경험치, 성장 포인트, 체력, 주문 포인트와 가지고 있는 아이템
+
+save_data_<N> from Steam\\userdata\\<account>\\369440\\remote. Bits, attributes, and the count of each item you carry. Turn Steam Cloud off for the game first.
+= Steam\userdata\<계정>\369440\remote의 save_data_<N>. 비트, 능력치, 가지고 있는 각 아이템의 수. 먼저 이 게임의 Steam 클라우드를 끄세요.
+
+Game screen: Bits, attributes, and the count of each item you carry
+= 게임 화면: 비트, 능력치, 가지고 있는 각 아이템의 수
+
+save<N> from Steam\\userdata\\<account>\\776490\\remote. Points, each character's level and experience, and Kogasa's upgrades. Turn Steam Cloud off for the game first.
+= Steam\userdata\<계정>\776490\remote의 save<N>. 포인트, 각 캐릭터의 레벨과 경험치, 코가사의 강화. 먼저 이 게임의 Steam 클라우드를 끄세요.
+
+Game screen: points, each character's level and experience, and Kogasa's upgrades
+= 게임 화면: 포인트, 각 캐릭터의 레벨과 경험치, 코가사의 강화
+
+Rounds in each ammo pack
+= 탄약 꾸러미별 탄 수
+
+Condition of weapons and armor
+= 무기와 방어구의 상태
+
+Combat skills
+= 전투 기술
+
+Lock picking
+= 자물쇠 따기
+
+Driving
+= 운전
+
+Gunnery
+= 포술
+
+Memory
+= 메모리
+
+Equip load
+= 장비 무게
+
+Trooper
+= 병사
+
+Expertise
+= 전문 지식
+
+Kogasa's upgrades
+= 코가사의 강화
+
+Saves (.g3savcpdat, .g3savcpxdat or .g3savdat) from Documents\\gothic3, or Documents\\Gothic3ForsakenGods for Forsaken Gods. The small file with the same name only holds the picture for the load menu. Gold, level, experience, learning points, life energy, endurance, mana and the six attributes, also for Forsaken Gods. Close the game first.
+= Documents\gothic3의 세이브(.g3savcpdat, .g3savcpxdat, .g3savdat). Forsaken Gods는 Documents\Gothic3ForsakenGods. 이름이 같은 작은 파일에는 불러오기 화면의 그림만 들어 있습니다. 골드, 레벨, 경험치, 학습 포인트, 생명력, 지구력, 마나와 여섯 가지 능력치. Forsaken Gods도 지원. 먼저 게임을 종료하세요.
+
+Game screen: gold, level, experience, learning points, life energy, endurance, mana and the six attributes, also for Forsaken Gods
+= 게임 화면: 골드, 레벨, 경험치, 학습 포인트, 생명력, 지구력, 마나와 여섯 가지 능력치. Forsaken Gods도 지원
+
+Life energy
+= 생명력
+
+Max life energy
+= 최대 생명력
+
+Max endurance
+= 최대 지구력
+
+Hunting skill
+= 사냥 기술
+
+Ancient knowledge
+= 고대 지식

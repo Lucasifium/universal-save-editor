@@ -54216,3 +54216,93 @@ Schools
 
 Documents\\My Games\\Ghostlight Ltd\\Way of the Samurai 4
 = Documents\My Games\Ghostlight Ltd\Way of the Samurai 4
+
+savegame<NNNN> and quicksave from AppData\\Roaming\\Silver Style Entertainment\\The Fall - Last Days of Gaia\\savegames. Each party member's experience, attributes, skills and unspent points, rounds in ammo packs, and weapon and armor condition. Close the game first.
+= AppData\Roaming\Silver Style Entertainment\The Fall - Last Days of Gaia\savegames 中的 savegame<NNNN> 和 quicksave。每名队员的经验、属性、技能和未用点数，弹药包中的子弹数，以及武器和护甲的状况。请先关闭游戏。
+
+Game screen: each party member's experience, attributes, skills and unspent points, rounds in ammo packs, and weapon and armor condition
+= 游戏界面：每名队员的经验、属性、技能和未用点数，弹药包中的子弹数，以及武器和护甲的状况
+
+.fit saves from data\\savegame in the game's folder. Packed .sav files don't open here. C-Bills, and each pilot's rank, gunnery, piloting and kills. Close the game first.
+= 游戏文件夹 data\savegame 中的 .fit 存档。打包的 .sav 文件无法在此打开。C-Bill，以及每名驾驶员的军衔、炮术、驾驶和击毁数。请先关闭游戏。
+
+Game screen: C-Bills, and each pilot's rank, gunnery, piloting and kills
+= 游戏界面：C-Bill，以及每名驾驶员的军衔、炮术、驾驶和击毁数
+
+SaveData.txt from AppData\\LocalLow\\OverTheMoon\\TLHON. Memory, stats, and the count of each item you carry. Close the game first.
+= AppData\LocalLow\OverTheMoon\TLHON 中的 SaveData.txt。记忆、属性以及携带的每种物品数量。请先关闭游戏。
+
+Game screen: Memory, stats, and the count of each item you carry
+= 游戏界面：记忆、属性以及携带的每种物品数量
+
+.rtk files from the Books folder in the game's folder. Each party member's level, experience, advancement points, health and spell points, and the items they carry. Close the game first.
+= 游戏文件夹 Books 文件夹中的 .rtk 文件。每名队员的等级、经验、成长点数、生命和法术点数，以及携带的物品。请先关闭游戏。
+
+Game screen: each party member's level, experience, advancement points, health and spell points, and the items they carry
+= 游戏界面：每名队员的等级、经验、成长点数、生命和法术点数，以及携带的物品
+
+save_data_<N> from Steam\\userdata\\<account>\\369440\\remote. Bits, attributes, and the count of each item you carry. Turn Steam Cloud off for the game first.
+= Steam\userdata\<账户>\369440\remote 中的 save_data_<N>。比特、属性以及携带的每种物品数量。请先关闭该游戏的 Steam 云。
+
+Game screen: Bits, attributes, and the count of each item you carry
+= 游戏界面：比特、属性以及携带的每种物品数量
+
+save<N> from Steam\\userdata\\<account>\\776490\\remote. Points, each character's level and experience, and Kogasa's upgrades. Turn Steam Cloud off for the game first.
+= Steam\userdata\<账户>\776490\remote 中的 save<N>。点数、每个角色的等级和经验，以及小伞的强化。请先关闭该游戏的 Steam 云。
+
+Game screen: points, each character's level and experience, and Kogasa's upgrades
+= 游戏界面：点数、每个角色的等级和经验，以及小伞的强化
+
+Rounds in each ammo pack
+= 每个弹药包的子弹数
+
+Condition of weapons and armor
+= 武器和护甲的状况
+
+Combat skills
+= 战斗技能
+
+Lock picking
+= 开锁
+
+Driving
+= 驾驶
+
+Gunnery
+= 炮术
+
+Memory
+= 记忆
+
+Equip load
+= 装备负重
+
+Trooper
+= 士兵
+
+Expertise
+= 专长
+
+Kogasa's upgrades
+= 小伞的强化
+
+Saves (.g3savcpdat, .g3savcpxdat or .g3savdat) from Documents\\gothic3, or Documents\\Gothic3ForsakenGods for Forsaken Gods. The small file with the same name only holds the picture for the load menu. Gold, level, experience, learning points, life energy, endurance, mana and the six attributes, also for Forsaken Gods. Close the game first.
+= Documents\gothic3 中的存档（.g3savcpdat、.g3savcpxdat 或 .g3savdat），《Forsaken Gods》则在 Documents\Gothic3ForsakenGods。同名的小文件只含读取菜单的图片。金币、等级、经验、学习点数、生命能量、耐力、法力和六项属性，也支持 Forsaken Gods。请先关闭游戏。
+
+Game screen: gold, level, experience, learning points, life energy, endurance, mana and the six attributes, also for Forsaken Gods
+= 游戏界面：金币、等级、经验、学习点数、生命能量、耐力、法力和六项属性，也支持 Forsaken Gods
+
+Life energy
+= 生命能量
+
+Max life energy
+= 生命能量上限
+
+Max endurance
+= 耐力上限
+
+Hunting skill
+= 狩猎技能
+
+Ancient knowledge
+= 古代知识
