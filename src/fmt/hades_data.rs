@@ -2,23 +2,35 @@
 //!
 //! Names and limits from Dospacite/hades-save-editor (MIT), which reads them from the game.
 
-/// Hades keepsakes (key, name) for the ones whose key reads differently from the name. A
-/// keepsake not listed is shown by its spelled-out key.
-pub const KEEPSAKES1: [(&str, &str); 14] = [
-    ("MaxHealthKeepsake", "Old Spiked Collar"),
-    ("DirectionalArmorKeepsake", "Myrmidon Bracer"),
-    ("BackstabAlphaStrikeKeepsake", "Black Shawl"),
-    ("PerfectClearDamageBonusKeepsake", "Pierced Butterfly"),
-    ("ReincarnationKeepsake", "Lucky Tooth"),
-    ("ForceZeusBoonKeepsake", "Thunder Signet"),
-    ("ForcePoseidonBoonKeepsake", "Conch Shell"),
-    ("ForceAthenaBoonKeepsake", "Owl Pendant"),
-    ("ForceAphroditeBoonKeepsake", "Eternal Rose"),
-    ("ForceAresBoonKeepsake", "Blood-Filled Vial"),
-    ("ForceArtemisBoonKeepsake", "Adamant Arrowhead"),
-    ("ForceDionysusBoonKeepsake", "Overflowing Cup"),
-    ("ForceHermesBoonKeepsake", "Lambent Plume"),
-    ("ForceDemeterBoonKeepsake", "Frostbitten Horn"),
+/// Hades keepsakes (key, name). One not listed is shown by its spelled-out key.
+pub const KEEPSAKES1: [(&str, &str); 27] = [
+    ("BackstabAlphaStrikeTrait", "Black Shawl"),
+    ("BonusMoneyTrait", "Chthonic Coin Purse"),
+    ("ChamberStackTrait", "Pom Blossom"),
+    ("ChaosBoonTrait", "Cosmic Egg"),
+    ("DirectionalArmorTrait", "Myrmidon Bracer"),
+    ("DistanceDamageTrait", "Distant Memory"),
+    ("FastClearDodgeBonusTrait", "Lambent Plume"),
+    ("ForceAphroditeBoonTrait", "Eternal Rose"),
+    ("ForceAresBoonTrait", "Blood-filled Vial"),
+    ("ForceArtemisBoonTrait", "Adamant Arrowhead"),
+    ("ForceAthenaBoonTrait", "Owl Pendant"),
+    ("ForceDemeterBoonTrait", "Frostbitten Horn"),
+    ("ForceDionysusBoonTrait", "Overflowing Cup"),
+    ("ForcePoseidonBoonTrait", "Conch Shell"),
+    ("ForceZeusBoonTrait", "Thunder Signet"),
+    ("HadesShoutKeepsake", "Sigil of the Dead"),
+    ("LifeOnUrnTrait", "Harpy Feather Duster"),
+    ("LowHealthDamageTrait", "Skull Earring"),
+    ("MaxHealthKeepsakeTrait", "Old Spiked Collar"),
+    ("MegaRubbleTrait", "Abandoned Shackle"),
+    ("MetaPointHealTrait", "Abandoned Shawl"),
+    ("PerfectClearDamageBonusTrait", "Pierced Butterfly"),
+    ("ReincarnationTrait", "Lucky Tooth"),
+    ("ShieldAfterHitTrait", "Broken Spearpoint"),
+    ("ShieldBossTrait", "Evergreen Acorn"),
+    ("ShopDurationTrait", "Bone Hourglass"),
+    ("VanillaTrait", "Shattered Shackle"),
 ];
 
 /// Hades II keepsakes (key, name), in the order of the keepsake rack.

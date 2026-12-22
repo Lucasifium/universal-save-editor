@@ -59,6 +59,9 @@ struct ClassMeta {
     names: Vec<String>,
     /// (binary type, primitive type for Primitive/PrimitiveArray) per member; None = untyped.
     types: Option<Vec<(u8, u8)>>,
+    /// The object that spells the class out, and the library it is from; others name that object.
+    from: i32,
+    library: i32,
 }
 
 struct P<'a> {
@@ -77,10 +80,23 @@ struct P<'a> {
     backs: Vec<(usize, i32)>,
     /// The leaf where each string object is written out.
     own: HashMap<i32, usize>,
+    /// Where the lists of `append` are, when it reads the file.
+    spans: Option<HashMap<i32, Span>>,
+    /// The starts of the elements of the list being read, for `spans`.
+    starts: Vec<usize>,
     /// Where each one-dimensional array of objects or plain numbers keeps its length, and where it ends.
     arrays: HashMap<i32, (usize, usize)>,
     /// The first record of each class: where it starts and where its values do.
     heads: HashMap<String, (usize, usize)>,
+}
+
+/// One array in the file: where its length is, where each element starts (several empty places
+/// can share one record) and where the last one ends.
+#[derive(Clone, Debug)]
+struct Span {
+    len_at: usize,
+    starts: Vec<usize>,
+    end: usize,
 }
 
 /// Records nested deeper than this are a damaged file (the formatter writes most objects flat).
@@ -94,6 +110,9 @@ enum Rec {
 }
 
 impl P<'_> {
+    fn new(d: &[u8]) -> P<'_> {
+        P { d, pos: 0, leaves: vec![], objects: HashMap::new(), metas: HashMap::new(), root: 0, top_id: 0, depth: 0, entries: 0, backs: vec![], own: HashMap::new(), spans: None, starts: vec![], arrays: HashMap::new(), heads: HashMap::new() }
+    }
     fn take(&mut self, n: usize) -> Result<&[u8], String> {
         let end = self.pos.checked_add(n).filter(|&e| e <= self.d.len()).ok_or("unexpected end of data")?;
         let s = &self.d[self.pos..end];
@@ -256,10 +275,29 @@ impl P<'_> {
         }
         Ok(())
     }
+    /// The elements of a one-dimensional array whose length was read just now.
+    fn list(&mut self, id: i32, n: usize) -> Result<Vec<Val>, String> {
+        self.list_at(id, n, self.pos - 4)
+    }
+    fn list_at(&mut self, id: i32, n: usize, len_at: usize) -> Result<Vec<Val>, String> {
+        let outer = std::mem::take(&mut self.starts);
+        let items = self.elements(n)?;
+        let starts = std::mem::replace(&mut self.starts, outer);
+        if let Some(spans) = &mut self.spans {
+            spans.insert(id, Span { len_at, starts, end: self.pos });
+        }
+        Ok(items)
+    }
     fn elements(&mut self, n: usize) -> Result<Vec<Val>, String> {
         let mut out = Vec::with_capacity(n.min(4096));
         while out.len() < n {
-            match self.record()? {
+            let at = self.pos;
+            let rec = self.record()?;
+            if self.spans.is_some() {
+                let places = if let Rec::Nulls(k) = rec { k.min(n) } else { 1 };
+                self.starts.extend(std::iter::repeat_n(at, places));
+            }
+            match rec {
                 Rec::Val(v) => out.push(v),
                 Rec::Nulls(k) => {
                     if k > n - out.len() {
@@ -285,6 +323,19 @@ impl P<'_> {
         self.depth -= 1;
         r
     }
+    /// The number and class of an object record of type `t`, up to its values.
+    #[inline(never)]
+    fn class_of(&mut self, t: u8) -> Result<(i32, ClassMeta), String> {
+        if t == 1 {
+            let id = self.id()?;
+            let meta_id = self.i32()?;
+            return Ok((id, self.metas.get(&meta_id).cloned().ok_or("unknown class reference")?));
+        }
+        let (id, name, names) = self.class_info()?;
+        let types = if t >= 4 { Some(self.member_types(names.len())?) } else { None };
+        let library = if t % 2 == 1 { self.i32()? } else { 0 };
+        Ok((id, ClassMeta { name, names, types, from: id, library }))
+    }
     fn one_record(&mut self) -> Result<Rec, String> {
         let at = self.pos;
         let t = self.u8()?;
@@ -299,27 +350,12 @@ impl P<'_> {
                 self.lps()?;
                 Rec::Skip
             }
-            1 => {
-                let id = self.id()?;
-                let meta_id = self.i32()?;
-                let meta = self.metas.get(&meta_id).cloned().ok_or("unknown class reference")?;
+            1..=5 => {
+                let (id, meta) = self.class_of(t)?;
+                if t >= 4 {
+                    self.heads.entry(meta.name.clone()).or_insert((at, self.pos));
+                }
                 self.class_record(id, meta)?
-            }
-            2 | 3 => {
-                let (id, name, names) = self.class_info()?;
-                if t == 3 {
-                    self.i32()?;
-                }
-                self.class_record(id, ClassMeta { name, names, types: None })?
-            }
-            4 | 5 => {
-                let (id, name, names) = self.class_info()?;
-                let types = self.member_types(names.len())?;
-                if t == 5 {
-                    self.i32()?;
-                }
-                self.heads.entry(name.clone()).or_insert((at, self.pos));
-                self.class_record(id, ClassMeta { name, names, types: Some(types) })?
             }
             6 => {
                 let id = self.id()?;
@@ -344,7 +380,7 @@ impl P<'_> {
                 if bt == 0 {
                     self.room(n)?;
                 }
-                let items = if bt == 0 { (0..n).map(|_| self.prim(extra)).collect::<Result<_, _>>()? } else { self.elements(n)? };
+                let items = if bt == 0 { (0..n).map(|_| self.prim(extra)).collect::<Result<_, _>>()? } else if rank == 1 && kind == 0 { self.list_at(id, n, len_at)? } else { self.elements(n)? };
                 if rank == 1 && bt != 0 {
                     self.arrays.insert(id, (len_at, self.pos));
                 }
@@ -378,7 +414,7 @@ impl P<'_> {
             16 | 17 => {
                 let id = self.id()?;
                 let n = self.count()?;
-                let items = self.elements(n)?;
+                let items = self.list(id, n)?;
                 self.objects.insert(id, Obj::Array(items));
                 Rec::Val(Val::Ref(id))
             }
@@ -648,7 +684,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let mut p = P { d, pos: 0, leaves: vec![], objects: HashMap::new(), metas: HashMap::new(), root: 0, top_id: 0, depth: 0, entries: 0, backs: vec![], own: HashMap::new(), arrays: HashMap::new(), heads: HashMap::new() };
+    let mut p = P::new(d);
     let (mut starts, mut backs) = (vec![], vec![]);
     // One message, or (Green Hell) several written one after another, then zero padding.
     let mut messages: Vec<(String, Value)> = vec![];
@@ -696,6 +732,142 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let view = Value::Array(messages.into_iter().map(|(_, v)| v).collect());
     Ok(TreeDoc::new(view, editable, ".NET BinaryFormatter stream", Box::new(backend)))
+}
+
+/// What `append` puts at the end of a list.
+#[derive(Clone, Debug, PartialEq)]
+pub enum New {
+    /// A text, in a list of texts.
+    Text(String),
+    /// A text and a whole number, in a list of objects that hold just those two.
+    Pair(String, i32),
+    /// A thing and how many there are of it, in a list of objects that hold an object of the
+    /// given class (with just a number), a count and a second number.
+    Stack { class: &'static str, id: i32, count: i32 },
+}
+
+/// The record of an object with its class spelled out: the members' names, the binary and extra
+/// type information, and the values, all but the names as the file writes them.
+fn spelled_out(id: i32, class: &str, names: &[&str], types: &[u8], library: i32, values: &[u8]) -> Vec<u8> {
+    let mut b = vec![5];
+    b.extend(id.to_le_bytes());
+    b.extend(lps_bytes(class));
+    b.extend((names.len() as i32).to_le_bytes());
+    names.iter().for_each(|n| b.extend(lps_bytes(n)));
+    b.extend(types);
+    b.extend(library.to_le_bytes());
+    b.extend(values);
+    b
+}
+
+/// The file with entries added to the ends of lists the root object holds: `lists` names each
+/// member and what it gets. The rest of the file keeps its bytes.
+pub fn append(d: &[u8], lists: &[(&str, Vec<New>)]) -> Result<Vec<u8>, String> {
+    const ODD: &str = "a list in this save isn't laid out as expected";
+    let mut p = P::new(d);
+    p.spans = Some(HashMap::new());
+    while !matches!(p.record()?, Rec::End) {}
+    let Some(Obj::Class { members: root, .. }) = p.objects.get(&p.root) else { return Err(ODD.into()) };
+    let spans = p.spans.as_ref().ok_or(ODD)?;
+    let mut top = p.top_id;
+    let mut low = p.metas.keys().chain(p.objects.keys()).copied().min().unwrap_or(0).min(0);
+    let mut out = Patches::default();
+    // Whole objects that go before the end mark, after everything they refer to.
+    let mut tail = vec![];
+    let end = p.pos - 1;
+    for (name, new) in lists.iter().filter(|l| !l.1.is_empty()) {
+        let Some(Val::Ref(list) | Val::Back(list, _)) = V::member(root, name) else { return Err(ODD.into()) };
+        let Some(Obj::Class { name: class, members }) = p.objects.get(list) else { return Err(ODD.into()) };
+        let (Some(Val::Ref(items) | Val::Back(items, _)), Some(Val::Prim(size, Some(size_leaf)))) = (V::member(members, "_items"), V::member(members, "_size")) else { return Err(ODD.into()) };
+        let (Some(span), Some(Obj::Array(have))) = (spans.get(items), p.objects.get(items)) else { return Err(ODD.into()) };
+        let size = size.as_u64().unwrap_or(0) as usize;
+        if !class.starts_with("System.Collections.Generic.List`1") || size == 0 || size > have.len() || span.starts.len() != have.len() || matches!(have[size - 1], Val::Null) {
+            return Err(ODD.into());
+        }
+        // The places the list keeps free at its end: nothing, or an object with nothing in it.
+        let free = &have[size..];
+        let blank = |v: &Val| match v {
+            Val::Ref(id) => matches!(p.objects.get(id), Some(Obj::Class { members, .. }) if members.iter().all(|m| match &m.1 {
+                Val::Null => true,
+                Val::Prim(v, _) => *v == 0,
+                _ => false,
+            })),
+            _ => false,
+        };
+        let nulls = free.iter().all(|v| matches!(v, Val::Null));
+        if !nulls && !free.iter().all(blank) {
+            return Err(ODD.into());
+        }
+        // Every new object is described like the first one in the list.
+        let first = match have.first() {
+            Some(Val::Ref(id) | Val::Back(id, _)) => *id,
+            _ => return Err(ODD.into()),
+        };
+        let mut bytes = vec![];
+        for n in new {
+            top = top.checked_add(1).ok_or("the file has no object numbers left")?;
+            match (n, p.objects.get(&first)) {
+                (New::Text(t), Some(Obj::Str(_))) => bytes.extend(string_record(top, t)),
+                (New::Pair(t, n), Some(Obj::Class { .. })) => {
+                    // A text and an Int32 (types 1 and 0, 8).
+                    let meta = p.metas.get(&first).ok_or(ODD)?;
+                    if meta.types.as_deref().is_none_or(|t| t.len() != 2 || t[0].0 != 1 || t[1] != (0, 8)) {
+                        return Err(ODD.into());
+                    }
+                    low = low.checked_sub(1).ok_or("the file has no object numbers left")?;
+                    bytes.push(1);
+                    bytes.extend(low.to_le_bytes());
+                    bytes.extend(meta.from.to_le_bytes());
+                    bytes.extend(string_record(top, t));
+                    bytes.extend(n.to_le_bytes());
+                }
+                (New::Stack { class, id, count }, Some(Obj::Class { .. })) => {
+                    // An object and two Int32s.
+                    let meta = p.metas.get(&first).ok_or(ODD)?;
+                    if meta.library == 0 || meta.types.as_deref().is_none_or(|t| t.len() != 3 || t[0].0 != 4 || t[1..] != [(0, 8), (0, 8)]) {
+                        return Err(ODD.into());
+                    }
+                    let thing = top.checked_add(1).ok_or("the file has no object numbers left")?;
+                    bytes.push(9);
+                    bytes.extend(top.to_le_bytes());
+                    let names: Vec<&str> = meta.names.iter().map(String::as_str).collect();
+                    let types = [&[4, 0, 0][..], &lps_bytes(class), &meta.library.to_le_bytes(), &[8, 8]].concat();
+                    let values = [&[9][..], &thing.to_le_bytes(), &count.to_le_bytes(), &[0; 4]].concat();
+                    tail.extend(spelled_out(top, &meta.name, &names, &types, meta.library, &values));
+                    tail.extend(spelled_out(thing, class, &["ID"], &[0, 8], meta.library, &id.to_le_bytes()));
+                    top = thing;
+                }
+                _ => return Err(ODD.into()),
+            }
+        }
+        // The new entries take the free places, or make the list longer.
+        let left = free.len().saturating_sub(new.len());
+        let at = |i: usize| span.starts.get(i).copied().unwrap_or(span.end);
+        match left {
+            0 => {}
+            _ if !nulls => bytes.extend(&d[at(size + new.len())..span.end]),
+            1 => bytes.push(10),
+            2..=255 => bytes.extend([13, left as u8]),
+            _ => {
+                bytes.push(14);
+                bytes.extend((left as i32).to_le_bytes());
+            }
+        }
+        out.add(at(size), span.end, bytes);
+        let int = |n: usize| i32::try_from(n).map(|n| n.to_le_bytes().to_vec()).map_err(|_| "the list is too long".to_string());
+        if new.len() > free.len() {
+            out.add(span.len_at, span.len_at + 4, int(size + new.len())?);
+        }
+        let l = &p.leaves[*size_leaf];
+        if l.prim != Prim::I32 {
+            return Err(ODD.into());
+        }
+        out.add(l.start, l.end, int(size + new.len())?);
+    }
+    if !tail.is_empty() {
+        out.add(end, end, tail);
+    }
+    out.apply(d)
 }
 
 #[cfg(test)]

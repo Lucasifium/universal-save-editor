@@ -277,10 +277,14 @@ Might and Magic VII: For Blood and Honor	sample	public test saves of an open-sou
 Minecraft	sample	public worlds, player files and game_rules.dat files from public repositories (data versions 1976 to 5023) and a fixture from the hematite_nbt repository
 MinecraftBedrock	sample	public example worlds of Bedrock 1.16 to 1.21.123 (an R package's example data, a world converter's test fixtures and public repositories), level.dat and the player in the world's database
 Minecraft Dungeons	sample	public saves from savegame.pro and a public backup repository
+Minecraft Dungeons II	sample	public save from a public backup repository
 MISERY	sample	public world save from a save-sharing site
 Mon Bazou	sample	public saves from savegame.pro (pc-mon-bazou-savegame)
 Monster Hunter Generations Ultimate	sample	public save from a player's repository
 Monster Hunter: World	sample	public save-sharing site save from before Iceborne (saves since Iceborne are not supported)
+Monster Train	sample	public metagameSave.json from a GitHub repository
+Monster Train: run	sample	public save-singlePlayer.json from the same repository
+Monster Train 2: run	none	no public run save; the same number and deck layout as Monster Train
 Monster Train 2	sample	public metagameSave.json from a save-editor repository (MIT)
 Moonlighter	sample	public save from savegameworld.com (pc-moonlighter-savegame-100)
 Mortal Shell	sample	public saves from savegameworld.com (pc-mortal-shell-savegame)
@@ -378,6 +382,11 @@ Schedule I: game	sample	public save folders from two GitHub repositories (game v
 Schedule I: money	sample	public save folders from two GitHub repositories (game version 0.3.x)
 Schedule I: rank	sample	public save folders from two GitHub repositories (game version 0.3.x)
 Schedule I: time	sample	public save folders from two GitHub repositories (game version 0.3.x)
+Schedule I: inventory	sample	public save folder from a GitHub repository (game version 0.4.7)
+Schedule I: people	sample	public save folder from a GitHub repository (game version 0.4.7)
+Schedule I: products	sample	public save folder from a GitHub repository (game version 0.4.7)
+Schedule I: property	sample	public save folder from a GitHub repository (game version 0.4.7)
+Schedule I: storage	sample	public save folder from a GitHub repository (game version 0.4.7)
 Sea of Stars	sample	public fixture from the Game-Saves repository
 Secret of Mana (2018)	sample	public saves from the Game-Saves repository
 Secret of Mana (SNES)	sample	public fixture from the game-tools-collection repository
@@ -573,7 +582,9 @@ Voices of the Void	sample	public saves from save-sharing repositories (game 0.9.
 The Witcher 2: Assassins of Kings	sample	public save-sharing pack (Enhanced Edition autosaves)
 Stormworks: Build and Rescue	sample	public scene.xml from a save-sharing repository (survival career)
 Nine Sols	sample	public save from a save-sharing repository (one slot)
-TUNIC	sample	public saves from a save-sharing repository (two saves)
+TUNIC	sample	public saves from two save repositories (Windows and Unix line ends)
+Megabonk	sample	public progression.json from a GitHub repository
+Megabonk: stats	sample	public stats.json from the same repository
 Stacklands	sample	public save from a save-archive repository (one run)
 Ghostrunner	sample	public save from a save-sharing site
 Devil May Cry 5	sample	public save from savegame.pro (pc-devil-may-cry-5-savegame)
@@ -596,6 +607,7 @@ Atelier Ryza: Ever Darkness & the Secret Hideout	sample	public save from savegam
 Atelier Ryza 2: Lost Legends & the Secret Fairy	sample	public autosave from savegame.pro (pc-atelier-ryza-2-lost-legends-the-secret-fairy-savegame)
 Dragon Ball Xenoverse 2	sample	public save from savegame.pro (pc-dragon-ball-xenoverse-2-savegame)
 Disgaea PC	sample	public saves from a save-tools repository (four early-game saves with screenshots)
+Hyper Light Drifter	sample	public saves from two backup repositories (a new game and one near the end)
 Hyperdimension Neptunia Re;Birth1	sample	public saves from savegame.pro (pc-hyperdimension-neptunia-rebirth1-savegame)
 Trials of Mana	sample	public saves from savegame.pro (pc-trials-of-mana-savegame)
 Spiritfarer	sample	public save from savegame.pro
