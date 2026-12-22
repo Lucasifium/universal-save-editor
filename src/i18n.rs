@@ -237,6 +237,46 @@ mod tests {
         }
     }
 
+    /// Catches a catalogue holding the wrong language: a sentence left in English, one with
+    /// none of its language's own script, or a long one that another language has word for word.
+    #[test]
+    fn catalogues_hold_their_own_language() {
+        // A level name that reads like a sentence.
+        const NAMES: &[&str] = &["Power Star: Chompworks Galaxy - Where the Chomps are Made of Gold"];
+        let words = |k: &str| {
+            k.split_whitespace()
+                .map(|w| w.trim_end_matches([',', '.', ';', ':']))
+                .filter(|w| w.len() >= 2 && w.bytes().all(|b| b.is_ascii_lowercase()))
+                .count()
+        };
+        let in_script = |code: &str, c: char| match code {
+            "ja" => matches!(c, '\u{3040}'..='\u{30ff}' | '\u{3400}'..='\u{9fff}'),
+            "zh-CN" | "zh-TW" => matches!(c, '\u{3400}'..='\u{9fff}'),
+            "ko" => matches!(c, '\u{ac00}'..='\u{d7af}'),
+            "ru" => matches!(c, '\u{0400}'..='\u{04ff}'),
+            _ => true,
+        };
+        let mut seen: std::collections::HashMap<(String, &str), &str> = Default::default();
+        let mut bad = vec![];
+        for l in &LANGS[1..] {
+            let catalog: std::collections::HashMap<String, &str> = parse(l.catalog).into_iter().collect();
+            for (k, v) in catalog {
+                let n = words(&k);
+                if n < 3 || NAMES.contains(&k.as_str()) {
+                    continue;
+                }
+                if v == k || !v.chars().any(|c| in_script(l.code, c)) {
+                    bad.push(format!("{}: {k:?} is {v:?}", l.code));
+                } else if n >= 6 && !l.code.starts_with("zh") {
+                    if let Some(other) = seen.insert((k.clone(), v), l.code) {
+                        bad.push(format!("{} and {other}: {k:?} has the same text", l.code));
+                    }
+                }
+            }
+        }
+        assert!(bad.is_empty(), "{} text(s) in the wrong language, e.g. {:#?}", bad.len(), &bad[..bad.len().min(8)]);
+    }
+
     /// Game screens must not print English straight from a literal: a text shown through
     /// `ui.label`, `RichText::new`, `CollapsingHeader::new`, a hero subtitle push and the like
     /// has to be wrapped in `tr(..)`/`trf(..)` (or be a name/symbol). A line that really is not
@@ -264,7 +304,20 @@ mod tests {
                 }
                 let text = std::fs::read_to_string(&p).unwrap();
                 let text = text.split("#[cfg(test)]").next().unwrap_or("");
+                // A call whose text starts on a later line is read as one line.
+                let mut lines: Vec<(usize, String)> = vec![];
                 for (n, line) in text.lines().enumerate() {
+                    match lines.last_mut() {
+                        Some((_, open)) if !open.trim_start().starts_with("//") && (open.ends_with('(') || open.ends_with("(ui,")) => {
+                            if open.ends_with(',') {
+                                open.push(' ');
+                            }
+                            open.push_str(line.trim_start());
+                        }
+                        _ => lines.push((n, line.to_string())),
+                    }
+                }
+                for (n, line) in &lines {
                     let t = line.trim_start();
                     if t.starts_with("//") || line.contains("i18n-ok") {
                         continue;

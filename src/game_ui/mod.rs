@@ -9,11 +9,19 @@ mod arpg;
 mod borderlands;
 mod cult;
 mod cuphead;
+mod balatro;
+mod brotato;
+mod noita;
+mod unlocks;
+mod vampire;
+mod isaac;
+mod spire;
 mod gungeon;
 mod cairn;
 mod coop;
 pub mod crafting;
 mod darkest;
+mod dead_cells;
 mod dead_rising;
 mod dashboards;
 pub mod stardew;
@@ -34,6 +42,7 @@ mod nwn;
 mod lego;
 mod octopath;
 mod palworld;
+mod paradox;
 mod oni_map;
 mod pathfinder;
 mod planet_crafter;
@@ -136,6 +145,7 @@ mod survival;
 mod terraria;
 mod terraria_world;
 mod torment;
+mod story;
 mod totalwar;
 mod trucks;
 mod x4;
@@ -145,6 +155,7 @@ mod mhwilds;
 mod ffpr;
 pub mod rpgmaker;
 mod woh;
+mod xc3;
 
 use crate::i18n::{tr, tr_any, trf};
 use crate::theme;
@@ -175,6 +186,7 @@ pub enum Game {
     BalatroMeta,
     HollowKnight,
     SlayTheSpire,
+    Isaac,
     RpgMaker,
     Onimusha,
     Paradox,
@@ -185,10 +197,15 @@ pub enum Game {
     ReSlot,
     Hogwarts,
     RenPy,
+    SugarCube,
+    Tyrano,
+    Naninovel,
     MassEffect,
     Xcom,
     Xcom2,
+    Civ5,
     Civ6,
+    Civ7,
     Diablo2,
     Diablo2Stash,
     Pathfinder,
@@ -243,6 +260,9 @@ pub enum Game {
     Undertale,
     Deltarune,
     VampireSurvivors,
+    Brotato,
+    Noita,
+    DeadCells,
     DarkestDungeon,
     DarkestDungeon2,
     Octopath,
@@ -292,11 +312,17 @@ impl Game {
             Game::Silksong => "Hollow Knight: Silksong",
             Game::HollowKnight => "Hollow Knight",
             Game::SlayTheSpire => "Slay the Spire",
+            Game::Isaac => "The Binding of Isaac: Rebirth",
             Game::Pathfinder => "Pathfinder",
             Game::RenPy => "Ren'Py",
+            Game::SugarCube => "Twine",
+            Game::Tyrano => "TyranoScript",
+            Game::Naninovel => "Naninovel",
             Game::Phasmophobia => "Phasmophobia",
             Game::LethalCompany => "Lethal Company",
             Game::Repo => "R.E.P.O.",
+            Game::Brotato => "Brotato",
+            Game::Noita => "Noita",
             Game::Subnautica => "Subnautica",
             Game::DarkestDungeon2 => "Darkest Dungeon II",
             Game::GreenHell => "Green Hell",
@@ -314,19 +340,20 @@ impl Game {
             Game::Pokemon | Game::InfiniteFusion | Game::Essentials => crate::i18n::tx("Trainer"),
             Game::TerrariaWorld => crate::i18n::tx("World"),
             Game::Terraria | Game::Minecraft | Game::Stardew => crate::i18n::tx("Player"),
+            Game::Isaac => crate::i18n::tx("Basement"),
             Game::Balatro | Game::SlayTheSpire => crate::i18n::tx("Run"),
             Game::BalatroMeta => crate::i18n::tx("Collection"),
             Game::Hades => crate::i18n::tx("House"),
             Game::RpgMaker => crate::i18n::tx("Party"),
             Game::Paradox => crate::i18n::tx("Empire"),
-            Game::Civ6 => crate::i18n::tx("Civilizations"),
+            Game::Civ5 | Game::Civ6 | Game::Civ7 => crate::i18n::tx("Civilizations"),
             Game::Diablo2 => crate::i18n::tx("Character"),
             Game::Diablo2Stash => crate::i18n::tx("Stash"),
             Game::Pathfinder => crate::i18n::tx("Party"),
             Game::RimWorld | Game::OxygenNotIncluded => crate::i18n::tx("Colony"),
             Game::Subnautica | Game::ReSlot => crate::i18n::tx("Slot"),
             Game::GreenHell => crate::i18n::tx("Survivor"),
-            Game::RenPy => crate::i18n::tx("Story"),
+            Game::RenPy | Game::SugarCube | Game::Tyrano | Game::Naninovel => crate::i18n::tx("Story"),
             Game::MassEffect => crate::i18n::tx("Shepard"),
             Game::Xcom | Game::Xcom2 => crate::i18n::tx("HQ"),
             Game::Ff7 | Game::Ff7Remake | Game::Ff9 => crate::i18n::tx("Party"),
@@ -370,6 +397,9 @@ impl Game {
             Game::Silksong => crate::i18n::tx("Hornet"),
             Game::Deltarune => crate::i18n::tx("Party"),
             Game::VampireSurvivors => crate::i18n::tx("Collection"),
+            Game::Brotato => crate::i18n::tx("Run"),
+            Game::Noita => crate::i18n::tx("Player"),
+            Game::DeadCells => crate::i18n::tx("Progress"),
             Game::DarkestDungeon => crate::i18n::tx("Hamlet"),
             Game::DarkestDungeon2 => crate::i18n::tx("Expedition"),
             Game::Octopath => crate::i18n::tx("Travellers"),
@@ -423,6 +453,8 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         _ if has("/SaveGame/player/farmName") => Game::Stardew,
         _ if has("/Data/Player/Inventory") || minecraft::is_player_file(root) || minecraft::is_world_only(root) || minecraft::is_game_rules(root) => Game::Minecraft,
         _ if minecraft::is_bedrock_world(root) || minecraft::is_bedrock_player(root) => Game::MinecraftBedrock,
+        _ if brotato::looks(root) => Game::Brotato,
+        _ if noita::looks(root) => Game::Noita,
         _ if has("/GAME/dollars") && has("/cardAreas") => Game::Balatro,
         "Lua table" if has("/unlocked") && has("/discovered") && has("/alerted") => Game::BalatroMeta,
         _ if indie::is_silksong(root) => Game::Silksong,
@@ -438,14 +470,21 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         _ if screens2::is_hogwarts(root) => Game::Hogwarts,
         "SQLite database" if screens2::is_hogwarts_db(root) => Game::HogwartsDb,
         k if screens2::is_renpy(k, root) => Game::RenPy,
+        _ if story::is_sugarcube(root) => Game::SugarCube,
+        _ if story::is_naninovel(root) => Game::Naninovel,
+        _ if story::is_tyrano(root) => Game::Tyrano,
         k if k.starts_with("Mass Effect") && has("/Shepard") => Game::MassEffect,
         "XCOM: Enemy Unknown game data" => Game::Xcom,
         "XCOM 2 game data" => Game::Xcom2,
+        crate::fmt::civ5::KIND => Game::Civ5,
         "Civilization VI save" => Game::Civ6,
+        crate::fmt::civ7::KIND => Game::Civ7,
         "Diablo II character" => Game::Diablo2,
         "Diablo II shared stash" => Game::Diablo2Stash,
+        k if k == crate::fmt::isaac::KIND => Game::Isaac,
         "Undertale save" => Game::Undertale,
         k if k.starts_with("Deltarune save") => Game::Deltarune,
+        crate::fmt::deadcells::KIND => Game::DeadCells,
         "Vampire Survivors save" => Game::VampireSurvivors,
         "Final Fantasy VII save" => Game::Ff7,
         "Final Fantasy IX save" => Game::Ff9,
@@ -523,7 +562,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         "RimWorld save" => Game::RimWorld,
         "Oxygen Not Included save" => Game::OxygenNotIncluded,
         _ if has("/gameMode") && has("/changeSet") && has("/session") => Game::Subnautica,
-        "Stellaris save" | "Hearts of Iron IV save" | "Europa Universalis IV save" | "Europa Universalis III save" | "Crusader Kings II save" | "Crusader Kings III save" | "Paradox save" => Game::Paradox,
+        "Stellaris save" | "Hearts of Iron IV save" | "Europa Universalis IV save" | "Europa Universalis III save" | "Crusader Kings II save" | "Crusader Kings III save" | "Europa Universalis V save" | "Victoria 3 save" | "Imperator: Rome save" | "Paradox save" => Game::Paradox,
         k if k.ends_with(" save (binary)") && crate::fmt::pdxbin::is_kind(k) => Game::Paradox,
         "JSON" if crate::fmt::last_epoch::is_character(root) => Game::LastEpoch,
         _ => return simple::detect(kind, root).map(Game::Simple).or_else(|| crate::rpgmaker::locate(root).map(|_| Game::RpgMaker)),
@@ -871,7 +910,8 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::Balatro => dashboards::balatro(ui, cx),
         Game::BalatroMeta => dashboards::balatro_meta(ui, cx),
         Game::HollowKnight => dashboards::hollow_knight(ui, cx),
-        Game::SlayTheSpire => dashboards::slay_the_spire(ui, cx),
+        Game::SlayTheSpire => spire::show(ui, cx),
+        Game::Isaac => isaac::show(ui, cx),
         Game::RpgMaker => rpgmaker::show(ui, cx),
         Game::Onimusha => dashboards::onimusha(ui, cx),
         Game::RimWorld => dashboards::rimworld(ui, cx),
@@ -955,10 +995,15 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::Ff16 => ff16::show(ui, cx),
         Game::Simple(i) => simple::show(i, ui, cx),
         Game::RenPy => screens2::renpy(ui, cx),
+        Game::SugarCube => story::sugarcube(ui, cx),
+        Game::Tyrano => story::tyrano(ui, cx),
+        Game::Naninovel => story::naninovel(ui, cx),
         Game::MassEffect => screens2::mass_effect(ui, cx),
         Game::Xcom => screens2::xcom(ui, cx),
         Game::Xcom2 => screens2::xcom2(ui, cx),
+        Game::Civ5 => screens2::civ5(ui, cx),
         Game::Civ6 => screens2::civ6(ui, cx),
+        Game::Civ7 => screens2::civ7(ui, cx),
         Game::Diablo2 => screens2::diablo2(ui, cx),
         Game::Diablo2Stash => screens2::diablo2_stash(ui, cx),
         Game::Pathfinder => pathfinder::show(ui, cx),
@@ -966,6 +1011,9 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::Undertale => indie::undertale(ui, cx),
         Game::Deltarune => indie::deltarune(ui, cx),
         Game::VampireSurvivors => indie::vampire_survivors(ui, cx),
+        Game::Brotato => brotato::show(ui, cx),
+        Game::Noita => noita::show(ui, cx),
+        Game::DeadCells => dead_cells::show(ui, cx),
         Game::Ff7 => screens2::ff7(ui, cx),
         Game::Ff7Remake => screens2::ff7_remake(ui, cx),
         Game::Paradox => {
@@ -2056,6 +2104,7 @@ mod tests {
         assert_eq!(detect("Mass Effect 3 save", &json!({"Shepard": {"Level": 60}})), Some(Game::MassEffect));
         assert_eq!(detect("XCOM: Enemy Unknown game data", &json!({})), Some(Game::Xcom));
         assert_eq!(detect("XCOM 2 game data", &json!({})), Some(Game::Xcom2));
+        assert_eq!(detect(crate::fmt::civ5::KIND, &json!({})), Some(Game::Civ5));
         assert_eq!(detect("Civilization VI save", &json!({})), Some(Game::Civ6));
         assert_eq!(detect("Diablo II character", &json!({})), Some(Game::Diablo2));
         assert_eq!(detect("Divinity: Original Sin 2 save", &json!({})), Some(Game::Dos2));

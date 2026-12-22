@@ -189,6 +189,7 @@ it tries CRC-32, CRC-32C, Adler-32, Fletcher-32, FNV-1a, CRC-16, additive sums, 
 SHA-256 stored at the start or end of the file, over the bytes after it, before it, or the whole
 file. Earlier copies of the file (from *Backups › Quick restore*) weed out chance matches.
 Pick one and it is written again every time you save that file; it shows as zeros while editing.
+CRC-32, MD5 and SHA checksums at the start or end of a file are found when it opens.
 
 **Your own templates** (*Tools › Templates folder*, desktop only): for a game the editor doesn't
 know, write a small JSON file that says how to recognise its saves (size, magic bytes, extension)
@@ -232,11 +233,17 @@ The games with a screen of their own are listed under *Game screens* above.
 | Unreal Engine 4/5 | `.sav` (GVAS) | spec tests + a sample save |
 | Unity — .NET BinaryFormatter | `.dat`, `.sav`, … | .NET's own BinaryFormatter; ~20 sample saves |
 | Unity — Easy Save 3 | `.es3` (JSON, optionally AES + gzip) | .NET's AES/PBKDF2; default password tried automatically |
-| Godot | `store_var` binary saves; `open_encrypted_with_pass` files | spec-based tests (unsupported variants fall back to hex) |
+| Godot | `store_var` binary saves of Godot 3 and 4; `ConfigFile` and `.tres` text; binary `.res`; `open_compressed` and `open_encrypted_with_pass` files | sample files, spec-based tests (unsupported variants fall back to hex) |
+| GameMaker | text of `ds_map_write`, `ds_list_write` and `ds_grid_write`, as a whole file, as lines or as values of an INI file | sample files, round-trip tests |
+| KiriKiri / KAG | `.ksd`, `.kdt` (`saveStruct` text: plain, scrambled, packed or after a load-screen picture) | sample files, round-trip tests |
+| Adventure Creator (Unity) | save files in JSON, XML or binary form; global and scene variables one by one | sample files, round-trip tests |
+| Unity (Odin Serializer) | binary data of any game; dictionaries by key | sample files, round-trip tests |
+| WOLF RPG Editor | `SaveData<nn>.sav` (scrambled or plain, with its byte-sum check; the game's own database and its plain variables, up to version 3.279) | sample saves, round-trip tests |
 | Kagero: Deception II (PlayStation) | *Traps* (PlayStation memory card, `.mcs`, `.psx` or `.psv` save, USA and Europe): the Ark you hold and the total earned, clear count, slain enemies, endings seen, every trap unlocked and how often each was used, and the options; the check bytes are written again (checked on public saves) |
 | LÖVE / Lua games | `return { ... }` table saves (plain or deflated) | sample saves |
-| TyranoScript / TyranoBuilder | `.sav` (URL-escaped JSON) | JavaScript `escape()` test vectors |
-| Twine / SugarCube | exported saves (LZString) | round-trip tests |
+| TyranoScript / TyranoBuilder | *Story* (`.sav`, URL-escaped JSON): the variables of every save slot, and those all slots share | sample files, JavaScript `escape()` test vectors |
+| Twine / SugarCube | *Story* (exported saves, LZString): the variables of the moment you saved at | sample files, round-trip tests |
+| Naninovel (Unity) | *Story* (`GameSave001.nson` or `.json`, `GlobalSave`): variables, unlocked items and the state of the game's own services | sample files, round-trip tests |
 | BALL x PIT | `meta1.yankai` (Odin Serializer binary; numbers patched in place) | public sample, round-trip tests |
 | Barotrauma | `.save` (gzip file bundle) | sample saves |
 | Big Ambitions | `.hsg` (gzip around Odin Serializer binary; numbers patched in place) | public sample, round-trip tests |
@@ -277,8 +284,16 @@ YAML (`.yml`/`.yaml`), Apple plist (binary and XML), MessagePack, CBOR, BSON, SQ
 IDs and keys read-only, 0/1 check-constrained columns shown as switches), Python pickle.
 
 **Wrappers**: gzip, zlib, raw deflate, zstd, LZ4, Snappy (framed), xz, bzip2, zip (pick any entry), Base64 (plain or
-line-wrapped), UTF-8 BOM, UTF-16, XOR, Easy Save 3 AES, Godot AES, Terraria AES, Hollow Knight AES,
+line-wrapped), UTF-8 BOM, UTF-16, older code pages (Shift JIS, GBK, Big5, EUC-KR, Windows-1251 and 1252), XOR, Godot compression (FastLZ, zlib, zstd, gzip), Easy Save 3 AES, Godot AES, Terraria AES, Hollow Knight AES,
 FromSoftware BND4 (MD5 + AES), Minecraft region chunks, mGBA PNG save states, Final Fantasy XVI slot pictures (XOR and zlib with the game's own dictionary, read from your installed copy of the game), Supergiant (Adler-32 + LZ4), Stellar Blade's EVAS envelope (CRC-32 written again), Ace Combat 8's packed save data (checksum written again), Prey (2017) (RC4 and zlib chunks, MD5 written again).
+
+**Unknown wrappers** are worked out from the file itself when nothing above fits: compressed data after a
+game's own header (the sizes in the header are updated when the data grows), JSON or XML hidden behind a
+short repeating XOR key, Base64 text after a prefix, and CRC-32, MD5 or SHA checksums at the start or end
+of the file. If the header holds a value the editor can't recalculate, the save opens for reading only.
+
+**Text saves**: JSON, XML, INI, JSON lines, JSON with loose syntax (comments, trailing commas, unquoted
+names), Valve KeyValues, and settings files with one value per line.
 
 **Emulator save states** (mGBA `.ss0`–`.ss9`) open as emulator memory in the hex view with value search; GB and GBA `.sav`/`.srm` files of games without a screen open the same way.
 
@@ -291,7 +306,11 @@ Encrypted saves: *Tools › Decrypt with password* (Easy Save 3, Godot). Archive
 
 *Tools › Compare with another save* lists every value that differs between the open save and
 another one (e.g. before and after you earned gold), with how much each number changed, a filter box,
-**Copy as text**, and a one-click **Use theirs**.
+**Copy as text**, and a one-click **Use theirs**. It can show only the numbers that are higher or
+lower in the other save. Saves in the hex view are compared too, with the bytes that differ shown as numbers.
+
+In the *Values* tab, the search box also takes numbers: `=250` lists every value that is 250, `>100`,
+`<5` and `10..20` list a range, and `gold >100` looks only at values with *gold* in the name.
 
 ## Languages
 
@@ -394,13 +413,16 @@ compression, encryption and checksums.
   *Unknown starting value* when you can't see the number (a health bar, a hidden counter). Then
   change it in-game, save, and *Refine*: keep what is now a given value, what changed, stayed the
   same, increased, decreased, or went up or down by a given amount. *Aligned* tests only offsets
-  that are a multiple of the value size, which is how most games store numbers.
+  that are a multiple of the value size, which is how most games store numbers. *Any number* looks for
+  whole numbers and decimals of every size at once. *Refine with another save…* narrows the results
+  with a second file, such as an older save or another slot, so you don't have to play in between.
 - **Find a value, step by step**: the hex view opens with a short guide (search for a number you
   see in the game, change it in the game and refine, name it, change it) that follows where you
   are. *Refine by itself each time the game saves* watches the file and refines as soon as the
   game writes it again, so you can keep playing (desktop).
 - **Binary saves**: use *Value search* to find a value, click the result, then give it a name under
-  *Named values*. Names are stored in `<save>.labels.json` and come back next time. *Use for every
+  *Named values*. Names are stored in `<save>.labels.json` and come back next time. Another save of
+  the same game gets them as well if it has the same size; if not, the editor asks first. *Use for every
   save…* turns your names into a template, so every save of that game opens with those values
   listed by name; *Export…* and *Import…* share names with other players (a template's fields
   import too).

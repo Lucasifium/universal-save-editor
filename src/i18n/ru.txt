@@ -747,6 +747,1078 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
+
+Unlock every blueprint found
+= Открыть все найденные чертежи
+
+Pays off the blueprints already handed to the Collector, and adds no others.
+= Оплачивает чертежи, уже отданные Коллекционеру, и не добавляет новых.
+
+Unlock every blueprint
+= Открыть все чертежи
+
+Every weapon, skill, mutation, aspect, outfit, head and upgrade. Those from an expansion need that expansion installed.
+= Всё оружие, навыки, мутации, аспекты, костюмы, головы и улучшения. Для содержимого дополнения оно должно быть установлено.
+
+Handed in. Cells put in so far: {0}
+= Сдан. Вложено клеток: {0}
+
+A ticked blueprint is paid off, so the item turns up in runs. Outfits and heads can be worn at the Tailor.
+= Отмеченный чертёж оплачен, и предмет появляется в забегах. Костюмы и головы надеваются у Портного.
+
+Finish the Legendary Forge
+= Завершить Легендарную кузницу
+
+Puts in the cells for all three qualities: 500, 3,000 and 10,000.
+= Вкладывает клетки во все три уровня качества: 500, 3000 и 10 000.
+
+Legendary Forge
+= Легендарная кузница
+
+Cells for quality {0}
+= Клетки на качество {0}
+
+Each quality has to be full before the next one can be raised.
+= Следующее качество можно повышать, только когда заполнено предыдущее.
+
+Unlock all of Boss Rush
+= Открыть весь Boss Rush
+
+Opens every Boss Rush stage and every part of its statue.
+= Открывает все этапы Boss Rush и все части статуи.
+
+Boss Rush
+= Boss Rush
+
+Stages unlocked: {0} of {1}
+= Открыто этапов: {0} из {1}
+
+Statue parts unlocked: {0} of {1}
+= Открыто частей статуи: {0} из {1}
+
+Stage {0}
+= Этап {0}
+
+Gold for the next run
+= Золото на следующий забег
+
+Boss Stem Cells active
+= Активные стволовые клетки боссов
+
+Runs won
+= Выигранные забеги
+
+Next run
+= Следующий забег
+
+Runs won in a row
+= Побед подряд
+
+Outfit
+= Костюм
+
+Gold is what the Gold Reserves upgrade carried over from the last run. Boss Stem Cells set the difficulty, so activate only as many as you own.
+= Золото — это то, что улучшение Gold Reserves сохранило с прошлого забега. Стволовые клетки боссов задают сложность, поэтому включайте не больше, чем есть.
+
+Runes and Boss Stem Cells
+= Руны и стволовые клетки боссов
+
+Boss Stem Cells
+= Стволовые клетки боссов
+
+Runes open new paths between biomes. Each Boss Stem Cell makes one more difficulty available.
+= Руны открывают новые пути между биомами. Каждая стволовая клетка босса даёт ещё один уровень сложности.
+
+Get every rune
+= Получить все руны
+
+All the runes and the Training Room key. Boss Stem Cells are left as they are.
+= Все руны и ключ от тренировочного зала. Стволовые клетки боссов не меняются.
+
+Most gold in a run
+= Больше всего золота за забег
+
+Most cells in a run
+= Больше всего клеток за забег
+
+Cells earned
+= Получено клеток
+
+Cells spent
+= Потрачено клеток
+
+Cells lost
+= Потеряно клеток
+
+Flasks used
+= Использовано фляг
+
+Curses survived
+= Пережито проклятий
+
+Teleports used
+= Использовано телепортов
+
+Cursed chests opened
+= Открыто проклятых сундуков
+
+Daily runs won
+= Выигранные ежедневные забеги
+
+Timed doors reached
+= Успели к дверям на время
+
+No-hit doors reached
+= Двери без урона
+
+HP Regeneration
+= Восстановление ОЗ
+
+Life Steal
+= Вампиризм
+
+Melee Damage
+= Урон ближнего боя
+
+Ranged Damage
+= Урон дальнего боя
+
+Elemental Damage
+= Урон стихиями
+
+Attack Speed
+= Скорость атаки
+
+Crit Chance
+= Шанс крита
+
+Engineering
+= Инженерия
+
+Range
+= Дальность
+
+Bagged materials
+= Материалы в мешке
+
+These are the stats before the bonuses a weapon class or an item works out during a wave.
+= Это характеристики без бонусов, которые класс оружия или предмет добавляет во время волны.
+
+Danger levels
+= Уровни опасности
+
+Unlock Danger 5 for every character
+= Открыть опасность 5 всем персонажам
+
+Every character in the save can be played on any Danger level, on every map listed for them.
+= Каждым персонажем из сохранения можно играть на любом уровне опасности на всех указанных для него картах.
+
+The highest Danger level each character can be started on. The game goes up to Danger 5.
+= Наибольший уровень опасности, на котором можно начать каждым персонажем. В игре он доходит до 5.
+
+Covers the base game and every expansion this save already has something from.
+= Охватывает основную игру и каждое дополнение, из которого в сохранении уже что-то есть.
+
+A ticked character can be picked for a run.
+= Отмеченного персонажа можно выбрать для забега.
+
+Unlock every character
+= Открыть всех персонажей
+
+A ticked item can turn up in the shop and in crates.
+= Отмеченный предмет может появиться в магазине и в ящиках.
+
+Unlock every item
+= Открыть все предметы
+
+A ticked weapon can turn up in the shop.
+= Отмеченное оружие может появиться в магазине.
+
+Unlock every weapon
+= Открыть всё оружие
+
+Enemies killed from afar
+= Враги, убитые издалека
+
+Materials collected
+= Собрано материалов
+
+Trees killed
+= Уничтожено деревьев
+
+Steps taken
+= Сделано шагов
+
+Runs started
+= Начато забегов
+
+Dig sites dug up
+= Раскопано мест
+
+{0}: {1} golden eggs
+= {0}: золотых яиц: {1}
+
+Each number is how many eggs went into that stat. The character's total and the save's total follow.
+= Каждое число — сколько яиц ушло в эту характеристику. Итоги персонажа и сохранения обновляются сами.
+
+A ticked character can be played. Characters from an expansion need that expansion installed.
+= Отмеченным персонажем можно играть. Для персонажей дополнения оно должно быть установлено.
+
+Stages
+= Уровни
+
+Stages from an expansion need that expansion installed.
+= Для уровней дополнения оно должно быть установлено.
+
+Unlock every stage
+= Открыть все уровни
+
+Hyper mode can be turned on for a ticked stage.
+= На отмеченном уровне можно включить гиперрежим.
+
+Unlock every Hyper mode
+= Открыть все гиперрежимы
+
+Weapons and passive items
+= Оружие и пассивные предметы
+
+A ticked one can be offered when you level up. Evolutions need no unlocking, so they aren't listed.
+= Отмеченное может выпасть при повышении уровня. Эволюции открывать не нужно, поэтому их нет в списке.
+
+Arcanas also need the Randomazzo relic, and Darkanas the Darkasso.
+= Арканам также нужна реликвия Randomazzo, а Darkana — Darkasso.
+
+Unlock every Arcana
+= Открыть все арканы
+
+Relics open up parts of the game such as Arcanas, Limit Break and new stages, so tick only what you want to skip ahead to.
+= Реликвии открывают части игры: арканы, Limit Break, новые уровни. Отмечайте только то, что хотите получить раньше времени.
+
+Every save starts with this one.
+= С этого начинается любое сохранение.
+
+Dead Cells save: its checksum and compression are handled for you. A run in progress is kept as it is, so change things between runs.
+= Сохранение Dead Cells: контрольная сумма и сжатие обрабатываются автоматически. Текущий забег не меняется, поэтому вносите правки между забегами.
+
+Game screen: characters, items and weapons unlocked by name, the highest Danger level of every character, and the materials, level and stats of the run in progress
+= Экран игры: открытые персонажи, предметы и оружие по названиям, наибольший уровень опасности каждого персонажа, а также материалы, уровень и характеристики текущего забега
+
+Game screen: runes, Boss Stem Cells, every blueprint by name, the Legendary Forge, Boss Rush, outfits and statistics. The checksum is worked out again on save
+= Экран игры: руны, стволовые клетки боссов, все чертежи по названиям, Легендарная кузница, Boss Rush, костюмы и статистика. Контрольная сумма пересчитывается при сохранении
+
+Game screen: coins, power-up ranks, golden eggs, and every character, stage, weapon, Arcana and relic by name. The checksum is worked out again on save.
+= Экран игры: монеты, ранги усилений, золотые яйца, а также все персонажи, уровни, оружие, арканы и реликвии по названиям. Контрольная сумма пересчитывается при сохранении.
+
+# # src/game_ui/brotato.rs
+
+Brotato
+= Brotato
+
+Dead Cells
+= Dead Cells
+
+Crash Zone
+= Crash Zone
+
+The Abyss
+= The Abyss
+
+The Jungle
+= The Jungle
+
+# # src/game_ui/dead_cells.rs
+
+Weapons and skills
+= Оружие и навыки
+
+Mutations
+= Мутации
+
+Aspects
+= Аспекты
+
+Newer additions
+= Более новые добавления
+
+# src/game_ui/noita.rs
+
+A full flask or pouch holds 1000.
+= Полная фляга или мешочек вмещает 1000.
+
+Always cast
+= Всегда применяется
+
+Container
+= Ёмкость
+
+Every spell already has unlimited uses.
+= У всех заклинаний уже неограниченные применения.
+
+Every spell in your wands and your bag can be cast without running out.
+= Все заклинания в жезлах и сумке можно применять без ограничений.
+
+Flasks and pouches
+= Фляги и мешочки
+
+Heal fully
+= Полностью вылечить
+
+Health and gold
+= Здоровье и золото
+
+Health is already full.
+= Здоровье уже полное.
+
+Keep the capacity at least as high as the last slot in use. A spell set to always cast goes off with every shot.
+= Вместимость должна быть не меньше номера последней занятой ячейки. Заклинание с отметкой «Всегда применяется» срабатывает при каждом выстреле.
+
+Noita
+= Noita
+
+Powder pouch
+= Мешочек с порошком
+
+Sets health to the maximum.
+= Ставит здоровье на максимум.
+
+Spells in the bag
+= Заклинания в сумке
+
+The game shows health as 25 times the number stored here.
+= Игра показывает здоровье как сохранённое здесь число, умноженное на 25.
+
+This wand has no spells.
+= В этом жезле нет заклинаний.
+
+Unlimited uses for every spell
+= Неограниченные применения всех заклинаний
+
+Uses left
+= Осталось применений
+
+player.xml from the save00 folder. Close the game first.
+= player.xml из папки save00. Сначала закройте игру.
+
+Game screen: gold and health, each wand's statistics, every spell in your wands and bag by name (swap it for another, set its uses or make it always cast), and what the flasks and powder pouches hold (player.xml)
+= Экран игры: золото и здоровье, параметры каждого жезла, все заклинания в жезлах и сумке по именам (замена на другое, число применений, постоянное применение) и содержимое фляг и мешочков с порошком (player.xml)
+
+# src/game_ui/simple: Rogue Legacy 2
+
+Aether
+= Эфир
+
+Burdens needed (1 = normal)
+= Нужно бремён (1 = обычно)
+
+Enemy damage (1 = normal)
+= Урон врагов (1 = обычный)
+
+Enemy health (1 = normal)
+= Здоровье врагов (1 = обычное)
+
+First trait
+= Первая черта
+
+Second trait
+= Вторая черта
+
+Game screen: gold, ore, aether and the Living Safe, the heir's name, class, weapon, talent, spell and traits, New Game Plus and the house rules (Player.rc2dat). The other files open as .NET data with every value by name
+= Экран игры: золото, руда, эфир и живой сейф, имя, класс, оружие, талант, заклинание и черты наследника, New Game Plus и домашние правила (Player.rc2dat). Остальные файлы открываются как данные .NET, все значения по именам
+
+Gold given to Charon
+= Золото, отданное Харону
+
+Gold in the Living Safe
+= Золото в живом сейфе
+
+Heir's name
+= Имя наследника
+
+Highest New Game Plus beaten
+= Наивысший пройденный New Game Plus
+
+House rules
+= Домашние правила
+
+House rules on
+= Домашние правила включены
+
+No contact damage
+= Без урона от касания
+
+No trait
+= Нет черты
+
+No traits
+= Без черт
+
+Speed while aiming (1 = normal)
+= Скорость при прицеливании (1 = обычная)
+
+Talent
+= Талант
+
+Player.rc2dat from AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves (.NET BinaryFormatter, changed in place). Gold, ore and aether, the current heir and the house rules. Close the game first.
+= Player.rc2dat из AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves (.NET BinaryFormatter, меняется на месте). Золото, руда и эфир, нынешний наследник и домашние правила. Сначала закройте игру.
+
+# src/formats.rs
+
+Civilization VII save: unpacked for you and packed again on save. Each civilization's gold and influence are on the game screen; any other number can be found with Value search.
+= Сохранение Civilization VII: распаковано и снова упаковывается при сохранении. Золото и влияние каждой цивилизации — на экране игры; любое другое число можно найти поиском значений.
+
+# src/games.rs
+
+Game screen: every civilization's gold and influence, with its leader, who plays it, the turn, age, speed and map size. The packed game data is packed again on save
+= Экран игры: золото и влияние каждой цивилизации, её лидер, кто за неё играет, ход, эпоха, скорость и размер карты. Упакованные данные игры снова упаковываются при сохранении
+
+# src/fmt/civ5.rs
+
+Last turn
+= Последний ход
+
+Era
+= Эпоха
+
+Single player
+= Одиночная игра
+
+Multiplayer
+= Сетевая игра
+
+Hotseat
+= Игра на одном компьютере
+
+Domination
+= Завоевание
+
+Cultural
+= Культурная
+
+Victory conditions
+= Условия победы
+
+Game options
+= Параметры игры
+
+Quick combat
+= Быстрый бой
+
+Quick movement
+= Быстрое перемещение
+
+No barbarians
+= Без варваров
+
+Raging barbarians
+= Разъярённые варвары
+
+No ancient ruins
+= Без древних руин
+
+No city razing
+= Без разрушения городов
+
+One-city challenge
+= Игра с одним городом
+
+Allow policy saving
+= Разрешить откладывать общественные институты
+
+Allow promotion saving
+= Разрешить откладывать повышения
+
+Complete kills
+= Полное уничтожение
+
+Always war
+= Постоянная война
+
+Always peace
+= Постоянный мир
+
+No changing war or peace
+= Война и мир неизменны
+
+New random seed
+= Новое начальное случайное число
+
+Random personalities
+= Случайные характеры
+
+No science
+= Без науки
+
+No policies
+= Без общественных институтов
+
+No happiness
+= Без счастья
+
+No religion
+= Без религии
+
+No espionage
+= Без шпионажа
+
+No World Congress
+= Без Всемирного конгресса
+
+Simultaneous turns
+= Одновременные ходы
+
+Dynamic turns
+= Динамические ходы
+
+Pitboss server
+= Сервер Pitboss
+
+No start bias
+= Без предпочтений старта
+
+Turn timer
+= Таймер хода
+
+No tutorial
+= Без обучения
+
+Culture overview hidden
+= Обзор культуры скрыт
+
+Lock mods
+= Закрепить моды
+
+Gold shows from the fourth turn on, for games where every civilization's treasury can be told apart.
+= Золото показывается с четвёртого хода в играх, где можно различить казну каждой цивилизации.
+
+The game ends on its last turn only while the time victory is on. A last turn of 0 means there is no limit.
+= Игра заканчивается на последнем ходу, только если включена победа по времени. Последний ход 0 означает отсутствие ограничения.
+
+What already happened in the game stays when an option changes.
+= При смене параметра всё, что уже произошло в игре, остаётся.
+
+Game screen: every civilization's gold, the last turn, the victory conditions and the game options (barbarians, city razing, policy saving and the rest). The packed game data is packed again on save
+= Экран игры: золото каждой цивилизации, последний ход, условия победы и параметры игры (варвары, разрушение городов, откладывание институтов и прочее). Сжатые данные игры при сохранении сжимаются снова
+
+Game screen: your ruler's gold, prestige, piety, influence, renown, skills, health, stress, dread and lifestyle experience. Personality, education and inherited traits can be swapped or removed by name, for you, your spouses and your children. Ironman saves can be edited and stay ironman
+= Экран игры: золото, престиж, благочестие, влияние, известность, навыки, здоровье, стресс, страх и опыт образа жизни вашего правителя. Черты характера, образования и наследственные можно менять и убирать по названию у вас, ваших супругов и детей. Сохранения Ironman можно править, и они остаются Ironman
+
+Game screen: the treasury, investment pool, infamy and the progress of each technology. Ironman saves can be edited and stay ironman. Fields outside this screen show as numbers
+= Экран игры: казна, инвестиционный фонд, дурная слава и прогресс каждой технологии. Сохранения Ironman можно править, и они остаются Ironman. Поля вне этого экрана показаны номерами
+
+Game screen: gold, manpower, political influence, stability and the country's other values, technology levels, and the ruler's attributes. Ironman saves can be edited and stay ironman
+= Экран игры: золото, людские ресурсы, политическое влияние, стабильность и другие показатели страны, уровни технологий и характеристики правителя. Сохранения Ironman можно править, и они остаются Ironman
+
+Game screen: gold, manpower, stability, prestige, estate satisfaction, societal values, and the abilities of your ruler, heir and consort. Ironman saves can be edited and stay ironman. Debug-mode text saves open too
+= Экран игры: золото, людские ресурсы, стабильность, престиж, довольство сословий, общественные ценности и способности правителя, наследника и супруга. Сохранения Ironman можно править, и они остаются Ironman. Текстовые сохранения режима отладки тоже открываются
+
+# src/game_ui/screens2.rs
+
+Civilization VII
+= Civilization VII
+
+AI
+= ИИ
+
+Gold and influence are whole numbers up to 8,000,000. Civilizations you haven't met yet are listed too.
+= Золото и влияние — целые числа до 8 000 000. В списке есть и цивилизации, которые вы ещё не встретили.
+
+Calm every country
+= Успокоить все страны
+
+0 is calm. A country that has left the council shows −1 and stays out.
+= 0 — спокойно. Страна, покинувшая совет, показывает −1 и не возвращается.
+
+Avatar Project
+= Проект «Аватар»
+
+Fortress
+= Крепость
+
+Facility: {0}
+= Объект: {0}
+
+The progress bar is the sum of these. Set them to 0 to push the project back.
+= Шкала прогресса — это сумма этих значений. Поставьте 0, чтобы отбросить проект назад.
+
+# src/game_ui/paradox.rs
+
+Abilities run from 0 to 6.
+= Способности — от 0 до 6.
+
+Generals and admirals
+= Генералы и адмиралы
+
+Maneuver
+= Маневр
+
+Siege
+= Осада
+
+From 0 to 6. A skill that is 0 isn't in the save, so it is left blank.
+= От 0 до 6. Нулевого значения в сохранении нет, поэтому поле пустое.
+
+Technology levels run from 0 to 32.
+= Уровни технологий — от 0 до 32.
+
+Estate loyalty
+= Лояльность сословий
+
+In percent, from 0 to 100.
+= В процентах, от 0 до 100.
+
+Crusader Kings III
+= Crusader Kings III
+
+Europa Universalis V save
+= Сохранение Europa Universalis V
+
+Europa Universalis V
+= Europa Universalis V
+
+Victoria 3 save
+= Сохранение Victoria 3
+
+Victoria 3
+= Victoria 3
+
+Imperator: Rome save
+= Сохранение Imperator: Rome
+
+Imperator: Rome
+= Imperator: Rome
+
+Field marshal
+= Фельдмаршал
+
+Corps commander
+= Командир корпуса
+
+Admiral
+= Адмирал
+
+Commanders
+= Командующие
+
+Nuclear bombs
+= Ядерные бомбы
+
+Convoys
+= Конвои
+
+Party popularity
+= Популярность партий
+
+Planning or maneuvering
+= Планирование или маневрирование
+
+Logistics or coordination
+= Логистика или координация
+
+Fuel storage holds {0}.
+= Хранилище топлива вмещает {0}.
+
+In percent. Together they should make 100; now they make {0}.
+= В процентах. В сумме должно быть 100, сейчас {0}.
+
+The four skills are saved on their own, so raising the level doesn't raise them. Traits are shown, not edited.
+= Четыре навыка хранятся отдельно, поэтому повышение уровня их не увеличивает. Черты только показаны.
+
+These are the character's own points. Traits, perks, artifacts and the spouse add to them in the game.
+= Это собственные очки персонажа. В игре к ним прибавляются черты, навыки, артефакты и супруг.
+
+Every 100 stress is one stress level, up to level 3 at 300. A value that is 0 isn't in the save and isn't listed. Health and fertility go on changing with age and traits.
+= Каждые 100 стресса — один уровень, до 3-го уровня при 300. Значения, равного 0, в сохранении нет, и оно не показано. Здоровье и плодовитость продолжают меняться с возрастом и чертами.
+
+Nothing here yet in this save.
+= В этом сохранении здесь пока ничего нет.
+
+The totals decide your levels of fame, devotion and dynasty splendor. Dread and court grandeur go up to 100.
+= Итоговые значения определяют уровни славы, благочестия и великолепия династии. Страх и величие двора — до 100.
+
+Every 1,000 points give one perk point in that lifestyle.
+= Каждые 1000 очков дают одно очко навыка в этом образе жизни.
+
+Perks taken: {0}
+= Взято навыков: {0}
+
+This save doesn't name its traits, so they can't be edited.
+= В этом сохранении нет названий черт, поэтому изменить их нельзя.
+
+A character has three as a rule. Ticking one takes out its opposite.
+= Обычно у персонажа их три. Отметка одной убирает противоположную.
+
+These earn experience or belong to the story, so they are shown and not edited.
+= Они копят опыт или связаны с сюжетом, поэтому показаны без изменения.
+
+Family
+= Семья
+
+Spouse
+= Супруг(а)
+
+Concubine
+= Наложница
+
+Betrothed
+= Обручён
+
+Prowess
+= Доблесть
+
+Health and stress
+= Здоровье и стресс
+
+Fertility
+= Плодовитость
+
+Realm and dynasty
+= Держава и династия
+
+Dread
+= Страх
+
+Herd
+= Стадо
+
+Merit
+= Заслуги
+
+Court grandeur
+= Величие двора
+
+Prestige earned in total
+= Всего получено престижа
+
+Piety earned in total
+= Всего получено набожности
+
+Influence earned in total
+= Всего получено влияния
+
+Renown earned in total
+= Всего получено известности
+
+Lifestyle experience
+= Опыт образа жизни
+
+Inborn traits
+= Врождённые черты
+
+Lifestyle traits
+= Черты образа жизни
+
+Coping with stress
+= Борьба со стрессом
+
+Illnesses and wounds
+= Болезни и раны
+
+Combat training
+= Боевая подготовка
+
+Looks
+= Внешность
+
+Other traits
+= Другие черты
+
+Government power
+= Власть правительства
+
+War exhaustion
+= Военная усталость
+
+Religious influence
+= Религиозное влияние
+
+Purity
+= Чистота
+
+Righteousness
+= Праведность
+
+Estate satisfaction
+= Довольство сословий
+
+Consort
+= Консорт
+
+Ruler and family
+= Правитель и семья
+
+Societal values
+= Общественные ценности
+
+Investment pool
+= Инвестиционный фонд
+
+Infamy
+= Дурная слава
+
+Economy
+= Экономика
+
+Political influence
+= Политическое влияние
+
+Military experience
+= Военный опыт
+
+Tyranny
+= Тирания
+
+Aggressive expansion
+= Агрессивная экспансия
+
+Centralization
+= Централизация
+
+Martial level
+= Уровень военного дела
+
+Martial progress
+= Прогресс военного дела
+
+Civic level
+= Уровень гражданского дела
+
+Civic progress
+= Прогресс гражданского дела
+
+Oratory level
+= Уровень ораторского дела
+
+Oratory progress
+= Прогресс ораторского дела
+
+Religious level
+= Уровень религии
+
+Religious progress
+= Прогресс религии
+
+Zeal
+= Рвение
+
+Prominence
+= Известность
+
+Manpower and sailors count thousands: 0.3 is 300 men. Values the country doesn't have yet aren't in the save.
+= Людские ресурсы и моряки считаются тысячами: 0,3 — это 300 человек. Значений, которых у страны ещё нет, нет и в сохранении.
+
+From 0 to 1: 0.5 is 50%.
+= От 0 до 1: 0,5 — это 50 %.
+
+Abilities run from 0 to 100.
+= Способности — от 0 до 100.
+
+From −100 (fully the first of the two) to 100 (fully the second).
+= От −100 (полностью первое из двух) до 100 (полностью второе).
+
+Credit limit: {0}. A treasury below 0 is debt.
+= Кредитный лимит: {0}. Казна ниже 0 — это долг.
+
+Researching: {0}
+= Исследуется: {0}
+
+No technology has progress in this save yet.
+= В этом сохранении пока нет прогресса ни по одной технологии.
+
+Innovation already put into each technology.
+= Инновации, уже вложенные в каждую технологию.
+
+Researched technologies: {0}
+= Исследовано технологий: {0}
+
+Manpower counts thousands. Stability runs from 0 to 100.
+= Людские ресурсы считаются тысячами. Стабильность — от 0 до 100.
+# src/game_ui/isaac.rs, src/games.rs
+
+Game screen: Eden tokens, win streaks, deaths and the other counters, every achievement, seen collectible and challenge by name, and each character's completion marks, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again
+= Экран игры: жетоны Эдема, серии побед, смерти и другие счётчики, все достижения, найденные предметы и испытания по названиям, а также отметки прохождения каждого персонажа; для Rebirth, Afterbirth, Afterbirth+ и Repentance. Контрольная сумма записывается заново
+
+# src/game_ui/isaac.rs
+
+Basement
+= Подвал
+
+Complete every challenge
+= Завершить все испытания
+
+Completion marks
+= Отметки прохождения
+
+Fills the Collection page of the stats menu.
+= Заполняет страницу коллекции в меню статистики.
+
+Get every completion mark
+= Получить все отметки
+
+Gives every character every mark on hard, and Greedier for Greed mode. What the marks unlock is on the Achievements tab.
+= Даёт каждому персонажу все отметки на высокой сложности, а для режима Greed — Greedier. То, что они открывают, находится на вкладке достижений.
+
+Greedier
+= Greedier
+
+Mark every collectible as seen
+= Отметить все предметы как найденные
+
+Not done
+= Не пройдено
+
+The Binding of Isaac
+= The Binding of Isaac
+
+The Binding of Isaac: Rebirth
+= The Binding of Isaac: Rebirth
+
+Ticks every achievement in the save, so every character, item and floor they unlock is available.
+= Отмечает все достижения в сохранении: открываемые ими персонажи, предметы и этажи станут доступны.
+
+Ticks every challenge as done.
+= Отмечает все испытания как пройденные.
+
+Unlock every achievement
+= Открыть все достижения
+
+Mom's Heart kills
+= Побед над Mom's Heart
+
+Pills eaten
+= Съедено таблеток
+
+Arcades entered
+= Посещено аркад
+
+Blood donations
+= Сдачи крови
+
+Angel deals taken
+= Принято сделок с ангелом
+
+Devil deals taken
+= Принято сделок с дьяволом
+
+# src/game_ui/balatro.rs, src/game_ui/spire.rs
+
+Add a card
+= Добавить карту
+
+Add a card…
+= Добавить карту…
+
+Add a relic
+= Добавить реликвию
+
+Add a relic…
+= Добавить реликвию…
+
+All suits
+= Все масти
+
+Card suit
+= Масть
+
+Cards drawn each turn
+= Карт берётся за ход
+
+Cards: {0}
+= Карты: {0}
+
+Choose…
+= Выбрать…
+
+Counter
+= Счётчик
+
+Discard pile
+= Сброс
+
+Draw pile
+= Колода добора
+
+In play
+= В игре
+
+Edition
+= Издание
+
+Enhancement
+= Улучшение
+
+Seal
+= Печать
+
+No edition
+= Без издания
+
+No seal
+= Без печати
+
+Set all {0} cards shown to
+= Задать всем показанным картам ({0})
+
+Sells for
+= Цена продажи
+
+Stickers
+= Наклейки
+
+Eternal
+= Вечный
+
+Perishable
+= Скоропортящийся
+
+Rental
+= Арендованный
+
+Empty slot
+= Пустая ячейка
+
+Energy each turn
+= Энергии за ход
+
+Orb slots
+= Ячейки сфер
+
+Relics: {0}
+= Реликвии: {0}
+
+Upgrade the whole deck
+= Улучшить всю колоду
+
+Upgrades every card that isn't upgraded yet. Curses and statuses stay as they are.
+= Улучшает все ещё не улучшенные карты. Проклятия и состояния остаются как есть.
+
+Every card is already upgraded.
+= Все карты уже улучшены.
+
+Most cards take one upgrade. Searing Blow can be upgraded any number of times.
+= Большинство карт улучшается один раз. Searing Blow можно улучшать сколько угодно.
+
+What a relic gives when you pick it up (max HP, gold, extra energy) isn't added with it. Set those yourself on the other tabs.
+= То, что реликвия даёт при получении (макс. ОЗ, золото, доп. энергия), вместе с ней не добавляется. Задайте это сами на других вкладках.
+
+The three keys unlock the Heart; Final act lets the run go on to Act 4.
+= Три ключа открывают путь к Сердцу; «Последний акт» позволяет перейти в акт 4.
+
+Emerald key
+= Изумрудный ключ
+
+Ruby key
+= Рубиновый ключ
+
+Sapphire key
+= Сапфировый ключ
+
+Ascension mode
+= Режим восхождения
+
+Final act
+= Последний акт
+
 # data/games (2025 and 2026 games)
 
 Game screen: credits, skill points, upgrade components and skills of every character
@@ -2009,9 +3081,6 @@ Bring it back from Value search
 Watches the file and refines with the test chosen in Value search as soon as the game writes it again
 = Следит за файлом и уточняет по проверке, выбранной в «Поиске значения», как только игра снова его запишет
 
-No luck? Try another number type, or
-= Не получилось? Попробуйте другой числовой тип или
-
 The game saved, but you have unsaved changes here, so refining stopped. Revert or save them, then refine.
 = Игра сохранилась, но здесь есть несохранённые изменения, поэтому уточнение остановлено. Откатите или сохраните их, затем уточняйте.
 
@@ -2505,7 +3574,6 @@ Progress to next level
 
 A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction ranks, carried items and spells. Items and spells can be added.
 = Сохранение Morrowind (.ess): уровень, золото, восемь характеристик, все 27 навыков, здоровье, усталость и магия, ранги во фракциях, предметы в инвентаре и заклинания. Предметы и заклинания можно добавлять.
-
 
 A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.
 = Файл .pcsave из AppData\LocalLow\niceplay games\Potion Craft\SavesSteam (отображается из двух частей: имя и день сохранения, затем состояние игры). Закройте игру перед редактированием.
@@ -3659,9 +4727,6 @@ save-<name>-<number>.json. Meat is the money; muscle, mysticality, moxie and eve
 Play time, Adol's and Laxia's equipment and every item you hold, by item id (up to 999 each). Both checksums are updated when you save.
 = Время игры, снаряжение Адола и Лаксии и все ваши предметы по идентификатору предмета (до 999 каждого). Обе контрольные суммы обновляются при сохранении.
 
-Each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to the item's own maximum). The CRC is updated when you save.
-= Уровень, HP, MP, характеристики и опыт каждого члена отряда, а также количество предметов в каждой сумке (до собственного максимума предмета). CRC обновляется при сохранении.
-
 Gold, gems, facility and weapon materials, each officer's attack, defence and health, and the weapon-compatibility stars. The checksums are updated when you save.
 = Золото, самоцветы, материалы для построек и оружия, атака, защита и здоровье каждого офицера, а также звёзды совместимости оружия. Контрольные суммы обновляются при сохранении.
 
@@ -3932,7 +4997,6 @@ A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\
 An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added.
 = Сохранение Oblivion (.ess): уровень, золото, восемь характеристик, все 21 навык, базовое здоровье, предметы в инвентаре и заклинания. Предметы и заклинания можно добавлять.
 
-
 100 coins
 = 100 монет
 
@@ -4109,9 +5173,6 @@ A SAVEn.sav (a .NET BinaryFormatter file; it is unpacked and written back for yo
 
 A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; each squad member has their own level, health and mutation points.
 = Файл Slot или Autosave в папке SaveGames. Лом и детали оружия — общий запас Ковчега; у каждого члена отряда есть свой уровень, здоровье и очки мутаций.
-
-A Switch save from an emulator or a dump (bf3game*.sav). Gold, play time, each character's level and experience, and the cylinder, gem and collectible amounts.
-= Сохранение Switch из эмулятора или дампа (bf3game*.sav). Золото, время игры, уровень и опыт каждого персонажа, а также количества цилиндров, самоцветов и предметов коллекции.
 
 A Switch system_data.bin (decrypted). Gold, tickets, hammers, snacks, SP and the spirit board item counts.
 = Файл Switch system_data.bin (расшифрованный). Золото, билеты, молотки, закуски, SP и количества предметов духовной доски.
@@ -4950,9 +6011,6 @@ Basement key
 Basement key door open
 = Дверь подвала открыта ключом
 
-Basements cleared
-= Подвалов зачищено
-
 Bash
 = Удар щитом
 
@@ -5401,9 +6459,6 @@ Cave
 
 Cavern of the Metal Cap
 = Cavern of the Metal Cap
-
-Caves cleared
-= Пещер пройдено
 
 Centaurian
 = Центаврианин
@@ -6150,9 +7205,6 @@ Demon level
 
 Demon points
 = Очки демонов
-
-Depths cleared
-= Глубин пройдено
 
 Derived values (max hit points, action points, carry weight…) are stored as their own numbers: changing S.P.E.C.I.A.L. doesn't change them.
 = Производные значения (максимум очков здоровья, очки действий, грузоподъёмность…) хранятся как отдельные числа: изменение S.P.E.C.I.A.L. их не меняет.
@@ -7198,9 +8250,6 @@ Gear is shown with its slot, marks and serial check; its parts need the game's i
 Gearbox damage
 = Повреждение коробки передач
 
-Gem crystals
-= Кристаллы самоцветов
-
 Geralt of Rivia
 = Geralt of Rivia
 
@@ -7500,9 +8549,6 @@ Health (Endurance pool)
 Health (maximum)
 = Здоровье (максимум)
 
-Health (shown value = stored x 25)
-= Здоровье (показываемое значение = сохранённое x 25)
-
 Health (stored)
 = Здоровье (сохранённое)
 
@@ -7679,9 +8725,6 @@ How many of each item is in the stack, by the item's tag. The game may cut a sta
 
 How many of each item you own. The shop sells them one at a time; the save itself takes any number.
 = Сколько каждого предмета у вас есть. Магазин продаёт их по одному; в сам файл сохранения можно записать любое число.
-
-How many times the card was upgraded (0 = not upgraded; most cards take 1)
-= Сколько раз карта была улучшена (0 = не улучшена; большинство карт улучшаются 1 раз)
 
 Hub score
 = Счёт хаба
@@ -8689,9 +9732,6 @@ Modifier
 
 Mods and DLC
 = Моды и DLC
-
-Mom kills
-= Убийства мамы
 
 Monarch power
 = Власть монарха
@@ -11611,9 +12651,6 @@ The large key
 The level follows from experience; points not yet spent can be spent in the game. Vitality is the current value.
 = Уровень определяется опытом; нерастраченные очки можно потратить в игре. Vitality — текущее значение.
 
-The lists themselves are in the Tree tab.
-= Сами списки находятся на вкладке «Дерево».
-
 The load menu shows the name, LV and time from undertale.ini in the same folder; the game itself loads file0.
 = Меню загрузки показывает имя, LV и время из undertale.ini в той же папке; сама игра загружает file0.
 
@@ -11682,9 +12719,6 @@ The save's summary lists no party.
 
 The size of each bar. Prayer Beads and Gourd Seeds raise them in the game.
 = Размер каждой полосы. Prayer Beads и Gourd Seeds увеличивают их в игре.
-
-The three keys unlock the Heart; Final act lets the run go on to Act 4. Ids must be the game's own (a wrong one can stop the run loading); removing a relic also drops its counter.
-= Три ключа открывают Heart; Final act позволяет забегу продолжиться до Акта 4. Id должны быть собственными id игры (неверный может помешать загрузке забега); удаление реликвии также убирает её счётчик.
 
 The tier of each item in your loadout: 0, 1 or 2 for tiers I, II and III. A tier also has to be unlocked (next tab).
 = Ранг каждого предмета в вашем снаряжении: 0, 1 или 2 для рангов I, II и III. Ранг также должен быть открыт (следующая вкладка).
@@ -12132,9 +13166,6 @@ Item to add
 
 Up to 999 of each item.
 = До 999 каждого предмета.
-
-Upgrade count
-= Количество улучшений
 
 Ups
 = Ups
@@ -12601,9 +13632,6 @@ drgs.dat. Plain JSON; close the game before editing.
 e.g. Smithing
 = напр., Smithing
 
-edition
-= издание
-
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat. Для редактирования сохранение расшифровывается, а при сохранении шифруется снова. Гил достигает 9 999 999, предметы и компоненты — 99. ОЗ, сила и магия — собственные значения персонажа без оружия и аксессуаров.
 
@@ -12624,9 +13652,6 @@ max
 
 not met yet
 = ещё не выполнено
-
-persistentgamedata1.dat (Rebirth), ab_ / abp_ (Afterbirth, Afterbirth+) or rep_ / rep+ (Repentance), in the Steam remote folder. Counters, achievements, collectibles seen and challenges; each unlock is 0 (locked) or 1 (unlocked), numbered as in the game's own lists. The checksum is written again on save.
-= persistentgamedata1.dat (Rebirth), ab_ / abp_ (Afterbirth, Afterbirth+) или rep_ / rep+ (Repentance) в удалённой папке Steam. Счётчики, достижения, виденные предметы и испытания; каждая разблокировка равна 0 (закрыта) или 1 (открыта) и пронумерована так же, как в списках самой игры. Контрольная сумма записывается заново при сохранении.
 
 pg
 = pg
@@ -12661,9 +13686,6 @@ savegameN.sav in the Steam remote folder. Each of the four playable characters k
 savegameN.sav in the Steam remote folder. The save has no checksum; close the game first.
 = savegameN.sav в удалённой папке Steam. В сохранении нет контрольной суммы; сначала закройте игру.
 
-sells for
-= продаётся за
-
 sr3save_NN.sr3s_pc. Cash is kept in cents; the save's checksum is rewritten.
 = sr3save_NN.sr3s_pc. Наличные хранятся в центах; контрольная сумма сохранения записывается заново.
 
@@ -12690,9 +13712,6 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game an
 
 {0} blueprints known
 = Известно чертежей: {0}
-
-{0} cards in the deck (edit them in the Tree tab).
-= Карт в колоде: {0} (редактируйте их на вкладке «Дерево»).
 
 {0} codex entries
 = Записей кодекса: {0}
@@ -13551,12 +14570,6 @@ Chapter 1
 
 Character & ship
 = Персонаж и корабль
-
-Characters bought
-= Куплено персонажей
-
-Characters unlocked
-= Открыто персонажей
 
 Charm notches
 = Слоты оберегов
@@ -14489,9 +15502,6 @@ Item
 
 Item upgrades
 = Улучшения предметов
-
-Items found
-= Найдено предметов
 
 JSON
 = JSON
@@ -15576,9 +16586,6 @@ Stagecoach armour
 Stagecoach wheels
 = Колёса дилижанса
 
-Stages unlocked
-= Открытые этапы
-
 Stalwart Shell
 = Stalwart Shell
 
@@ -15924,12 +16931,6 @@ Weapon AT
 Weapon Modding
 = Модификация оружия
 
-Weapons found
-= Найдено оружия
-
-Weapons unlocked
-= Открыто оружия
-
 Weaversong
 = Weaversong
 
@@ -16041,8 +17042,6 @@ Close the emulator first. The save is the decrypted system0.dat.
 Close the emulator first. The save is the decrypted system_data.bin.
 = Сначала закройте эмулятор. Сохранение — это расшифрованный system_data.bin.
 
-Close the game first. Item names are not stored in the save, so items show by id; amounts above 99 are not allowed because the game caps stacks there.
-= Сначала закройте игру. Названия предметов не хранятся в сохранении, поэтому предметы показаны по id; количество больше 99 недопустимо, так как игра ограничивает стопки этим значением.
 
 Hinox defeated
 = Побеждено хайноксов
@@ -16067,6 +17066,7 @@ Raises every material you already have (fruit, mushrooms, plants, fish, insects,
 
 Talus defeated
 = Побеждено талусов
+
 
 Capacity
 = Вместимость
@@ -17350,9 +18350,6 @@ Change perk ranks
 Charm {0}
 = Амулет {0}
 
-Consumables, key items and cosmetics you carry; 99 at most of each.
-= Расходуемые предметы, ключевые предметы и косметика, которые у вас есть; не более 99 каждого.
-
 Cycle {0}  ·  {1} duplicants  ·  Oxygen Not Included
 = Цикл {0}  ·  дубликантов: {1}  ·  Oxygen Not Included
 
@@ -17409,9 +18406,6 @@ Upgrade and selling materials; 99 is the most of one the game holds.
 
 Vehicles ({0})
 = Транспорт ({0})
-
-Weapons you own and their level (1–4); upgrading needs no materials once set here.
-= Ваше оружие и его уровень (1–4); после установки здесь для улучшения материалы не нужны.
 
 age {0}
 = возраст {0}
@@ -19500,167 +20494,167 @@ In the sewer near the Corona Mountain entrance
 In the sewer near the Noki Bay entrance
 = В канализации рядом со входом в Noki Bay
 
-Inside a <span style='color: #768457;'>X</span> on a building near the fruit dispenser
-= Внутри <span style='color: #768457;'>X</span> на здании рядом с раздатчиком фруктов
+Inside a X on a building near the fruit dispenser
+= Внутри X на здании рядом с раздатчиком фруктов
 
-Inside a <span style='color: #768457;'>X</span> on the Ricco Tower
-= Внутри <span style='color: #768457;'>X</span> на Ricco Tower
+Inside a X on the Ricco Tower
+= Внутри X на Ricco Tower
 
-Inside a <span style='color: red;'>M</span> above the entrance of the casino
-= Внутри <span style='color: red;'>M</span> над входом в казино
+Inside a M above the entrance of the casino
+= Внутри M над входом в казино
 
-Inside a <span style='color: red;'>M</span> above the warehouse at the entrance
-= Внутри <span style='color: red;'>M</span> над складом у входа
+Inside a M above the warehouse at the entrance
+= Внутри M над складом у входа
 
-Inside a <span style='color: red;'>M</span> behind a crate near the Shine Gate
-= Внутри <span style='color: red;'>M</span> за ящиком рядом с Shine Gate
+Inside a M behind a crate near the Shine Gate
+= Внутри M за ящиком рядом с Shine Gate
 
-Inside a <span style='color: red;'>M</span> behind a crate on a roof
-= Внутри <span style='color: red;'>M</span> за ящиком на крыше
+Inside a M behind a crate on a roof
+= Внутри M за ящиком на крыше
 
-Inside a <span style='color: red;'>M</span> behind the starting point
-= Внутри <span style='color: red;'>M</span> позади начальной точки
+Inside a M behind the starting point
+= Внутри M позади начальной точки
 
-Inside a <span style='color: red;'>M</span> in the air duct
-= Внутри <span style='color: red;'>M</span> в воздуховоде
+Inside a M in the air duct
+= Внутри M в воздуховоде
 
-Inside a <span style='color: red;'>M</span> near a movable wall
-= Внутри <span style='color: red;'>M</span> рядом с подвижной стеной
+Inside a M near a movable wall
+= Внутри M рядом с подвижной стеной
 
-Inside a <span style='color: red;'>M</span> near the water wall
-= Внутри <span style='color: red;'>M</span> рядом со стеной воды
+Inside a M near the water wall
+= Внутри M рядом со стеной воды
 
-Inside a <span style='color: red;'>M</span> on a blue platform
-= Внутри <span style='color: red;'>M</span> на синей платформе
+Inside a M on a blue platform
+= Внутри M на синей платформе
 
-Inside a <span style='color: red;'>M</span> on a building near the Pinna Park cannon
-= Внутри <span style='color: red;'>M</span> на здании рядом с пушкой Pinna Park
+Inside a M on a building near the Pinna Park cannon
+= Внутри M на здании рядом с пушкой Pinna Park
 
-Inside a <span style='color: red;'>M</span> on a ledge near the Sand Cabana
-= Внутри <span style='color: red;'>M</span> на уступе рядом с Sand Cabana
+Inside a M on a ledge near the Sand Cabana
+= Внутри M на уступе рядом с Sand Cabana
 
-Inside a <span style='color: red;'>M</span> on a ledge with palm trees
-= Внутри <span style='color: red;'>M</span> на уступе с пальмами
+Inside a M on a ledge with palm trees
+= Внутри M на уступе с пальмами
 
-Inside a <span style='color: red;'>M</span> on a roof near the fruit dispenser
-= Внутри <span style='color: red;'>M</span> на крыше рядом с раздатчиком фруктов
+Inside a M on a roof near the fruit dispenser
+= Внутри M на крыше рядом с раздатчиком фруктов
 
-Inside a <span style='color: red;'>M</span> on a wall below the village
-= Внутри <span style='color: red;'>M</span> на стене под деревней
+Inside a M on a wall below the village
+= Внутри M на стене под деревней
 
-Inside a <span style='color: red;'>M</span> on a wall near the giant tree
-= Внутри <span style='color: red;'>M</span> на стене рядом с гигантским деревом
+Inside a M on a wall near the giant tree
+= Внутри M на стене рядом с гигантским деревом
 
-Inside a <span style='color: red;'>M</span> on the beach near the pool
-= Внутри <span style='color: red;'>M</span> на пляже рядом с бассейном
+Inside a M on the beach near the pool
+= Внутри M на пляже рядом с бассейном
 
-Inside a <span style='color: red;'>M</span> on the ceiling below the village
-= Внутри <span style='color: red;'>M</span> на потолке под деревней
+Inside a M on the ceiling below the village
+= Внутри M на потолке под деревней
 
-Inside a <span style='color: red;'>M</span> on the floor near the Ricco Tower
-= Внутри <span style='color: red;'>M</span> на полу рядом с Ricco Tower
+Inside a M on the floor near the Ricco Tower
+= Внутри M на полу рядом с Ricco Tower
 
-Inside a <span style='color: red;'>M</span> on the floor near the golden mushroom
-= Внутри <span style='color: red;'>M</span> на полу рядом с золотым грибом
+Inside a M on the floor near the golden mushroom
+= Внутри M на полу рядом с золотым грибом
 
-Inside a <span style='color: red;'>M</span> on the floor of a ship
-= Внутри <span style='color: red;'>M</span> на палубе корабля
+Inside a M on the floor of a ship
+= Внутри M на палубе корабля
 
-Inside a <span style='color: red;'>M</span> on the floor of the wall near the wooden wheel
-= Внутри <span style='color: red;'>M</span> на полу стены рядом с деревянным колесом
+Inside a M on the floor of the wall near the wooden wheel
+= Внутри M на полу стены рядом с деревянным колесом
 
-Inside a <span style='color: red;'>M</span> on the side of a ship
-= Внутри <span style='color: red;'>M</span> на борту корабля
+Inside a M on the side of a ship
+= Внутри M на борту корабля
 
-Inside a <span style='color: red;'>M</span> on the third floor
-= Внутри <span style='color: red;'>M</span> на третьем этаже
+Inside a M on the third floor
+= Внутри M на третьем этаже
 
-Inside a <span style='color: red;'>M</span> on the towers building
-= Внутри <span style='color: red;'>M</span> на здании с башнями
+Inside a M on the towers building
+= Внутри M на здании с башнями
 
-Inside a <span style='color: red;'>M</span> on the wall near the wooden wheel
-= Внутри <span style='color: red;'>M</span> на стене рядом с деревянным колесом
+Inside a M on the wall near the wooden wheel
+= Внутри M на стене рядом с деревянным колесом
 
-Inside a <span style='color: red;'>M</span> on the wall of a building near the fruit dispenser
-= Внутри <span style='color: red;'>M</span> на стене здания рядом с раздатчиком фруктов
+Inside a M on the wall of a building near the fruit dispenser
+= Внутри M на стене здания рядом с раздатчиком фруктов
 
-Inside a <span style='color: red;'>M</span> on the wall with the orange arch
-= Внутри <span style='color: red;'>M</span> на стене с оранжевой аркой
+Inside a M on the wall with the orange arch
+= Внутри M на стене с оранжевой аркой
 
-Inside a <span style='color: red;'>M</span> on the warehouse at the entrance
-= Внутри <span style='color: red;'>M</span> на складе у входа
+Inside a M on the warehouse at the entrance
+= Внутри M на складе у входа
 
-Inside a <span style='color: red;'>M</span> on the windmill
-= Внутри <span style='color: red;'>M</span> на мельнице
+Inside a M on the windmill
+= Внутри M на мельнице
 
-Inside a <span style='color: red;'>M</span> to the right of the hotel
-= Внутри <span style='color: red;'>M</span> справа от отеля
+Inside a M to the right of the hotel
+= Внутри M справа от отеля
 
-Inside a <span style='color: red;'>X</span> on a wall near the boathouse
-= Внутри <span style='color: red;'>X</span> на стене рядом с эллингом
+Inside a X on a wall near the boathouse
+= Внутри X на стене рядом с эллингом
 
-Inside a <span style='color: red;'>X</span> on the Bianco Hills statue
-= Внутри <span style='color: red;'>X</span> на статуе Bianco Hills
+Inside a X on the Bianco Hills statue
+= Внутри X на статуе Bianco Hills
 
-Inside a <span style='color: red;'>X</span> on the mouth of the Pianta tree
-= Внутри <span style='color: red;'>X</span> на рту дерева Pianta
+Inside a X on the mouth of the Pianta tree
+= Внутри X на рту дерева Pianta
 
-Inside a <span style='color: red;'>X</span> on the second floor
-= Внутри <span style='color: red;'>X</span> на втором этаже
+Inside a X on the second floor
+= Внутри X на втором этаже
 
-Inside a <span style='color: red;'>X</span> on the third floor
-= Внутри <span style='color: red;'>X</span> на третьем этаже
+Inside a X on the third floor
+= Внутри X на третьем этаже
 
-Inside a <span style='color: red;'>X</span> on the wall in the small alcove
-= Внутри <span style='color: red;'>X</span> на стене в маленькой нише
+Inside a X on the wall in the small alcove
+= Внутри X на стене в маленькой нише
 
-Inside a <span style='color: red;'>X</span> on the wall near the pool
-= Внутри <span style='color: red;'>X</span> на стене рядом с бассейном
+Inside a X on the wall near the pool
+= Внутри X на стене рядом с бассейном
 
-Inside a <span style='color: red;'>X</span> on the wall other side of the small alcove
-= Внутри <span style='color: red;'>X</span> на стене с другой стороны маленькой ниши
+Inside a X on the wall other side of the small alcove
+= Внутри X на стене с другой стороны маленькой ниши
 
-Inside a <span style='color: red;'>△</span> at the Ferris wheel
-= Внутри <span style='color: red;'>△</span> у чёртова колеса
+Inside a △ at the Ferris wheel
+= Внутри △ у чёртова колеса
 
-Inside a <span style='color: red;'>△</span> on a wall near a swing
-= Внутри <span style='color: red;'>△</span> на стене рядом с качелями
+Inside a △ on a wall near a swing
+= Внутри △ на стене рядом с качелями
 
-Inside a <span style='color: red;'>△</span> on a wall near the hot spring
-= Внутри <span style='color: red;'>△</span> на стене рядом с горячим источником
+Inside a △ on a wall near the hot spring
+= Внутри △ на стене рядом с горячим источником
 
-Inside a <span style='color: red;'>△</span> on the first floor
-= Внутри <span style='color: red;'>△</span> на первом этаже
+Inside a △ on the first floor
+= Внутри △ на первом этаже
 
-Inside a <span style='color: red;'>△</span> on the ledge with a banana
-= Внутри <span style='color: red;'>△</span> на уступе с бананом
+Inside a △ on the ledge with a banana
+= Внутри △ на уступе с бананом
 
-Inside a <span style='color: red;'>△</span> on the left side of the beach
-= Внутри <span style='color: red;'>△</span> на левой стороне пляжа
+Inside a △ on the left side of the beach
+= Внутри △ на левой стороне пляжа
 
-Inside a <span style='color: red;'>△</span> on the right side of the beach
-= Внутри <span style='color: red;'>△</span> на правой стороне пляжа
+Inside a △ on the right side of the beach
+= Внутри △ на правой стороне пляжа
 
-Inside a <span style='color: red;'>△</span> on the second floor
-= Внутри <span style='color: red;'>△</span> на втором этаже
+Inside a △ on the second floor
+= Внутри △ на втором этаже
 
-Inside a <span style='color: red;'>◯</span> near the mudboat rental
-= Внутри <span style='color: red;'>◯</span> рядом с прокатом грязевых лодок
+Inside a ◯ near the mudboat rental
+= Внутри ◯ рядом с прокатом грязевых лодок
 
-Inside a <span style='color: red;'>◯</span> near the starting point
-= Внутри <span style='color: red;'>◯</span> рядом с начальной точкой
+Inside a ◯ near the starting point
+= Внутри ◯ рядом с начальной точкой
 
-Inside a <span style='color: red;'>◯</span> on the floor of the Ferris wheel axe
-= Внутри <span style='color: red;'>◯</span> на полу оси чёртова колеса
+Inside a ◯ on the floor of the Ferris wheel axe
+= Внутри ◯ на полу оси чёртова колеса
 
-Inside a <span style='color: red;'>◯</span> on the house with the balcony
-= Внутри <span style='color: red;'>◯</span> на доме с балконом
+Inside a ◯ on the house with the balcony
+= Внутри ◯ на доме с балконом
 
-Inside a <span style='color: red;'>◯</span> on the side of the Ferris wheel axe
-= Внутри <span style='color: red;'>◯</span> сбоку от оси чёртова колеса
+Inside a ◯ on the side of the Ferris wheel axe
+= Внутри ◯ сбоку от оси чёртова колеса
 
-Inside a <span style='color: red;'>◯</span> on the towers building
-= Внутри <span style='color: red;'>◯</span> на здании с башнями
+Inside a ◯ on the towers building
+= Внутри ◯ на здании с башнями
 
 Inside a basket near the entrance
 = Внутри корзины рядом со входом
@@ -27511,12 +28505,6 @@ BALDUR.gam (BALDUR.SAV holds the areas)
 BISLPSP02124GRA-S00 (one file per save, in a numbered folder)
 = BISLPSP02124GRA-S00 (один файл на сохранение, в папке с номером)
 
-Binary saves (the game's default, and ironman) are edited in place and stay binary, with names read from the save's own string table. Debug-mode text saves open too
-= Двоичные сохранения (по умолчанию в игре, и режим ironman) редактируются на месте и остаются двоичными, а имена берутся из собственной таблицы строк сохранения. Текстовые сохранения режима отладки тоже открываются
-
-Binary saves (the game's default, and ironman) are edited in place and stay binary; the game doesn't publish its field names, so most fields show as numbers unless you add a token file. Debug-mode text saves open with every name
-= Двоичные сохранения (по умолчанию в игре, и режим ironman) редактируются на месте и остаются двоичными; игра не публикует названия своих полей, поэтому большинство полей отображаются как числа, пока вы не добавите файл токенов. Текстовые сохранения режима отладки открываются со всеми именами
-
 Campaign<n>\\<slot>\\save.CSF (the player), <level>.level (each area)
 = Campaign<n>\<slot>\save.CSF (игрок), <level>.level (каждая область)
 
@@ -27669,9 +28657,6 @@ Game screen: Clams, each friend's level, heart and juice in Headspace and Farawa
 
 Game screen: DNA fragments, the pilot's records and every perk with its level and lock, from CurrentPlayerSave.sav (the unlocked perks and blueprints stay in the Tree). Checked on a public save
 = Экран игры: фрагменты ДНК, рекорды пилота и каждая способность с её уровнем и блокировкой из CurrentPlayerSave.sav (открытые способности и чертежи остаются в дереве). Проверено на публичном сохранении
-
-Game screen: Eden tokens, win streaks, deaths and the other counters, and every achievement, seen collectible and challenge as an unlock flag, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again. Checked on public saves of all four versions
-= Экран игры: жетоны Эдема, серии побед, смерти и другие счётчики, а также каждое достижение, виденный предмет коллекции и испытание в виде флага открытия для Rebirth, Afterbirth, Afterbirth+ и Repentance. Контрольная сумма сохранения переписывается. Проверено на публичных сохранениях всех четырёх версий
 
 Game screen: Ergo, level, humanity, the six stats, and every item's count. Checked on a public save
 = Экран игры: Ergo, уровень, человечность, шесть характеристик и количество каждого предмета. Проверено на публичном сохранении
@@ -27835,9 +28820,6 @@ Game screen: coins, each brother's level, experience, HP, BP, Power, Defense, Sp
 Game screen: coins, extra prestige, landing permissions, and the health, food, water, oxygen, sleep and morale of every colonist and the condition of every bot. Checked on public saves
 = Экран игры: монеты, дополнительный престиж, разрешения на посадку, а также здоровье, еда, вода, кислород, сон и мораль каждого колониста и состояние каждого бота. Проверено на публичных сохранениях
 
-Game screen: coins, power-up ranks and what's unlocked; the checksum is worked out again on save.
-= Экран игры: монеты, ранги усилений и то, что открыто; контрольная сумма пересчитывается при сохранении.
-
 Game screen: coins, removal and reroll tokens, spins, the floor, the rent due and the run's progress. The save's JSON lines are opened as one object keyed by each node's path and written back line by line. Checked on a public save
 = Экран игры: монеты, жетоны удаления и переброса, прокрутки, этаж, предстоящая арендная плата и прогресс забега. Строки JSON сохранения открываются как один объект с ключом по пути каждого узла и записываются обратно построчно. Проверено на публичном сохранении
 
@@ -27927,9 +28909,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 
 Game screen: each party member's experience, vitality, gold and item stack sizes, on the same screen as Original Sin 2; the save package is unpacked and packed again. Checked on a public save
 = Экран игры: опыт, жизненная сила, золото и размеры стопок предметов каждого члена отряда на том же экране, что и в Original Sin 2; пакет сохранения распаковывается и снова упаковывается. Проверено на публичном сохранении
-
-Game screen: each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to each item's maximum). The encrypted save is opened and its CRC kept right. Checked on a public save
-= Экран игры: уровень, HP, MP, характеристики и опыт каждого члена отряда, а также количество предметов в каждой сумке (до максимума для каждого предмета). Зашифрованное сохранение открывается, а CRC остаётся верным. Проверено на публичном сохранении
 
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save.
 = Экран игры: опыт, жизненная сила, атрибуты, навыки, таланты, изученные умения, нераспределённые очки и золото каждого персонажа игрока, а также размер стопки каждого носимого предмета, и добавление предметов в сумку персонажа (любой вид, найденный в инвентаре сохранения); при сохранении упаковывается снова с контрольной суммой пакета.
@@ -28102,9 +29081,6 @@ Game screen: gold, experience, ability scores, hit points, alignment, skills and
 Game screen: gold, gems, facility and weapon materials, and each officer's attack, defence, health and weapon-compatibility stars. The encrypted save is opened and both checksums kept right. Checked on a public save
 = Экран игры: золото, самоцветы, материалы для сооружений и оружия, а также атака, защита, здоровье и звёзды совместимости с оружием каждого офицера. Зашифрованное сохранение открывается, обе контрольные суммы остаются верными. Проверено на публичном сохранении
 
-Game screen: gold, health, each wand's statistics (mana, capacity, recharge, cast delay, spread) and its spells' uses left from player.xml. Checked on a public save
-= Экран игры: золото, здоровье, характеристики каждого жезла (мана, вместимость, перезарядка, задержка выстрела, разброс) и оставшиеся использования его заклинаний из player.xml. Проверено на публичном сохранении
-
 Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secrets found and finished runs. Plain JSON; checked on a public save
 = Экран игры: золото, железо, сталь, кровь, jotunjarn, руды и bloodstone, найденные секреты и завершённые забеги. Обычный JSON; проверено на публичном сохранении
 
@@ -28113,9 +29089,6 @@ Game screen: gold, level, experience, HP, MP, knife and clock upgrades, the seve
 
 Game screen: gold, level, experience, the four attributes and the attribute and passive skill points to spend, difficulty and league, from a character file. Checked on a public save
 = Экран игры: золото, уровень, опыт, четыре атрибута и очки атрибутов и пассивных навыков для распределения, сложность и лига из файла персонажа. Проверено на публичном сохранении
-
-Game screen: gold, play time, every character's level, experience and bonus experience, and the amounts of ether cylinders, gem crystals and collectibles (by id, up to the game's stack size). Checked on a public save
-= Экран игры: золото, время игры, уровень, опыт и бонусный опыт каждого персонажа, а также количество эфирных цилиндров, кристаллов самоцветов и коллекционных предметов (по id, до размера стопки игры). Проверено на публичном сохранении
 
 Game screen: gold, popularity, karma, experience and the whole inventory (ingredients, crafted potions). The .pcsave is decoded to JSON and encoded again on save. Checked on a public save
 = Экран игры: золото, популярность, карма, опыт и весь инвентарь (ингредиенты, сваренные зелья). Файл .pcsave декодируется в JSON и снова кодируется при сохранении. Проверено на публичном сохранении
@@ -28273,9 +29246,6 @@ Game screen: money, coins, Battle Points, badges and the difficulty; every Poké
 Game screen: money, each ranger's level, XP, hit points, attributes, skills by name and unspent points, item quantities, fame and faction reputation; unpacked (LZF) and packed again on save.
 = Экран игры: деньги, а также уровень, XP, очки здоровья, атрибуты, навыки по названиям и нераспределённые очки каждого рейнджера, количества предметов, слава и репутация фракций; распаковывается (LZF) и снова упаковывается при сохранении.
 
-Game screen: money, experience (with the level it gives), item and material counts, weapon levels, and Max crafting materials. Checked on a real save
-= Экран игры: деньги, опыт (с уровнем, который он даёт), количество предметов и материалов, уровни оружия и «Максимум материалов для крафта». Проверено на настоящем сохранении
-
 Game screen: money, experience and skill orbs for each of the five playable characters. The save has no checksum. Checked on a public save
 = Экран игры: деньги, опыт и сферы навыков каждого из пяти играбельных персонажей. У сохранения нет контрольной суммы. Проверено на публичном сохранении
 
@@ -28413,6 +29383,7 @@ Game screen: reales, the Morrigan's wood, metal, cloth and stone (with a Max cra
 
 Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, tools and items; decrypted and encrypted again on save.
 = Экран игры: чётки, осколки раковин, маски, шёлк, игла, способности, гербы, инструменты и предметы; расшифровывается и снова шифруется при сохранении.
+
 
 Game screen: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition. Checked on a public save
 = Экран игры: счёт, жизни, уровень, здоровье, мана, четыре характеристики, очки для распределения и боезапас каждого оружия. Проверено на публичном сохранении
@@ -28696,9 +29667,6 @@ Neighborhood.iff (one per neighbourhood: UserData, UserData2 …)
 OKAMI (all 30 save slots in one file)
 = OKAMI (все 30 слотов сохранения в одном файле)
 
-Opens as .NET data: gold (GoldCollected), ore (EquipmentOreCollected) and aether (RuneOreCollected) in Player.rc2dat, with every other value by name. Values are changed in place; there is no checksum
-= Открывается как данные .NET: золото (GoldCollected), руда (EquipmentOreCollected) и эфир (RuneOreCollected) в Player.rc2dat, а остальные значения — по имени. Значения меняются на месте; контрольной суммы нет
-
 Opens as JSON (with its byte-order mark kept): the session in each slot, every value by name. Most numbers are stored as text ("4355"), so keep them in quotes
 = Открывается как JSON (с сохранением метки порядка байтов): сессия в каждом слоте, каждое значение по имени. Большинство чисел хранится как текст ("4355"), поэтому оставляйте их в кавычках
 
@@ -28731,9 +29699,6 @@ Opens as JSON: party, recruited stars, items, runes and story flags, every value
 
 Opens as JSON: the hex header and base64 wrapper are removed and put back, so every value is shown by name (health and special upgrades, keys, deaths, play time and the packed room, boss and item lists). Checked on a public save
 = Открывается как JSON: шестнадцатеричный заголовок и оболочка base64 снимаются и возвращаются обратно, поэтому каждое значение показано по имени (улучшения здоровья и особые улучшения, ключи, смерти, время игры и упакованные списки комнат, боссов и предметов). Проверено на публичном сохранении
-
-Opens as JSON: the run in progress and the progress file, every value by name
-= Открывается как JSON: текущий забег и файл прогресса, каждое значение по имени
 
 Opens as JSON: unlocks, progression and stats, every value by name. The save's AES encryption is removed and put back on save (saves up to version 1.0.17)
 = Открывается как JSON: разблокировки, прогресс и статистика, каждое значение по имени. Шифрование AES сохранения снимается и накладывается обратно при сохранении
@@ -28840,14 +29805,8 @@ The emulator's save folder: Snes9x keeps <ROM name>.srm in Saves\\, bsnes and hi
 The emulator's save folder: mGBA and VisualBoyAdvance-M keep <ROM name>.sav next to the ROM (or in the save folder set in their options)
 = Папка сохранений эмулятора: mGBA и VisualBoyAdvance-M хранят <ROM name>.sav рядом с ROM (или в папке сохранений, заданной в их параметрах)
 
-The save's SHA-1 checksum and zlib packing are handled, so the unpacked data can be changed in the hex view or found with the value search (cells, gold) and saved back for the game to accept
-= Контрольная сумма SHA-1 и упаковка zlib сохранения обрабатываются, поэтому распакованные данные можно изменить в шестнадцатеричном виде или найти через поиск значений (клетки, золото) и сохранить обратно так, чтобы игра их приняла.
-
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = Распаковывается для поиска значений (найдите известное вам число, затем измените его); при сохранении упаковывается снова
-
-Unpacked for Value search and packed again on save (the header, chunk layout and footer are kept). Players' gold and influence are on the Tree for the game versions that keep them in the known place. Checked on public sample saves for unpack and repack
-= Распаковывается для поиска значений и упаковывается снова при сохранении (заголовок, структура блоков и завершающая часть сохраняются). Золото и влияние игроков — в Дереве для версий игры, которые хранят их в известном месте. Распаковка и повторная упаковка проверены на публичных образцах сохранений
 
 Unpacked for Value search: the RC4 encryption and zlib chunks are removed and put back, with the save's MD5 written again
 = Распаковывается для поиска значений: шифрование RC4 и блоки zlib снимаются и возвращаются обратно, а MD5 сохранения записывается заново
@@ -29536,9 +30495,6 @@ type a name for the backup
 {0} other files (routes, tutorials, run info) are in the pack too: Tools › Open another file in this archive.
 = В пакете есть и другие файлы ({0}: маршруты, обучение, данные забега): Инструменты › Открыть другой файл в этом архиве.
 
-{0} places hold that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left.
-= Это число хранится в стольких местах: {0}. Измените его в игре (потратьте или заработайте немного), сохраните, введите новое число и нажмите «Уточнить». Повторяйте, пока не останется несколько вариантов.
-
 {0} s. Big saves take a moment.
 = {0} с. Большие сохранения обрабатываются некоторое время.
 
@@ -29695,7 +30651,6 @@ YoRHa
 Level, gold, attributes, skills, base health, carried items and spells of an Oblivion .ess save. Items and spells can be added.
 = Уровень, золото, характеристики, навыки, базовое здоровье, предметы и заклинания сохранения Oblivion (.ess). Предметы и заклинания можно добавлять.
 
-
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = Файл персонажа. В папке сохранений игра загружает игрока из .sav: откройте его (player.bic обновится вместе с ним).
 
@@ -29755,9 +30710,6 @@ Close the game first (and turn off Steam cloud saves).
 
 Close the game first.
 = Сначала закройте игру.
-
-Close the game first. Achievements, items seen and challenges are 0 (locked) or 1 (unlocked), numbered as in the game's own lists; the checksum is written again on save.
-= Сначала закройте игру. Достижения, увиденные предметы и испытания принимают значения 0 (закрыто) или 1 (открыто) и пронумерованы как в собственных списках игры; контрольная сумма записывается заново при сохранении.
 
 Close the game first. Cash is in cents (500000 is $5,000). The level is stored counting from 0, so 49 is the top level. Changing the level alone doesn't change the respect the game thinks you have earned, so set total respect with it. The save's checksum is rewritten.
 = Сначала закройте игру. Наличные указаны в центах (500000 — это $5 000). Уровень хранится со счётом от 0, поэтому 49 — максимальный уровень. Изменение одного только уровня не меняет уважение, которое, по мнению игры, вы заработали, поэтому задайте вместе с ним общее уважение. Контрольная сумма сохранения переписывается.
@@ -32561,7 +33513,7 @@ Survival and crafting
 = Выживание и крафт
 
 The badge beside each game says how far editing goes: Screen (a screen of its own), Values (every value by name) or Hex (find a number you know, then change it).
-= Значок рядом с каждой игрой показывает, насколько глубоко можно редактировать: Screen (отдельный экран), Values (все значения по именам) или Hex (найдите известное число, затем измените его).
+= Значок рядом с каждой игрой показывает, насколько глубоко можно редактировать: Экран (отдельный экран), Значения (все значения по именам) или Hex (найдите известное число, затем измените его).
 
 The most this field takes. Click to set it to {0}.
 = Максимум, который принимает это поле. Нажмите, чтобы установить {0}.
@@ -36908,7 +37860,6 @@ Tick a spell to learn it, as if the character had read its spell tome. Known spe
 The character's own values, before gear and perks. Health, magicka and stamina start at 100, and one of them grows by 10 at each level. The game adds 5 to the carry weight for every level put into stamina.
 = Собственные значения персонажа без снаряжения и способностей. Здоровье, магия и запас сил начинаются со 100, и с каждым уровнем одно из них растёт на 10. За каждый уровень, вложенный в запас сил, игра добавляет 5 к переносимому весу.
 
-
 Text encoding
 = Кодировка текста
 
@@ -38109,6 +39060,27 @@ Game screen: money, renown and the count of every item by name in the inventory'
 
 # src/game_ui/stellaris.rs
 
+This empire has no research in the save.
+= В сохранении нет исследований этой империи.
+
+Physics
+= Физика
+
+Society
+= Общество
+
+Engineering
+= Инженерия
+
+Nothing being researched
+= Ничего не исследуется
+
+Stored points
+= Накопленные очки
+
+A technology is finished when its progress reaches its cost. Stored points speed up research until they run out.
+= Технология готова, когда прогресс достигает её стоимости. Накопленные очки ускоряют исследования, пока не закончатся.
+
 A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems.
 = Колония может менять класс только между пригодными для жизни классами; звёзды, поселения, кольцевые миры и другие построенные или особые тела сохраняют свой. Пригодность, районы и рабочие места игра пересчитает сама. Смена месторождения заменяет его другим видом, который уже есть в галактике. Гиперпуть добавляется или обрывается с обоих концов; длина нового равна расстоянию между системами.
 
@@ -38882,9 +39854,6 @@ Baldur's Gate 3 save: the party summary is shown read-only.
 Larian save package: its game data is unpacked here and packed again, with the package checksum, when you save.
 = Пакет сохранения Larian: его игровые данные распаковываются здесь и при сохранении запаковываются обратно с контрольной суммой пакета.
 
-Civilization VII save: unpacked for you and packed again on save. Where the save keeps its players' gold and influence in a known place they are on the Tree; any other number can be found with Value search.
-= Сохранение Civilization VII: распаковано за вас и запаковывается обратно при сохранении. Где сохранение хранит золото и влияние игроков в известном месте, они есть в Дереве; любое другое число можно найти поиском значения.
-
 Unreal save with a length in front: unpacked for you and packed again on save.
 = Сохранение Unreal с длиной в начале: распаковано за вас и запаковывается обратно при сохранении.
 
@@ -38962,9 +39931,6 @@ This looks like an encrypted Kingdom Hearts III save, but the Steam account that
 
 FANTASIAN Neo Dimension save: one save slot is open, decrypted (Tools › Open another file in this archive lists the others). It is encrypted again on save and the other slots are left as they were.
 = Сохранение FANTASIAN Neo Dimension: открыт один слот, расшифрованный (Инструменты › Открыть другой файл в этом архиве показывает остальные). При сохранении он шифруется обратно, другие слоты остаются как были.
-
-Dead Cells save: its checksum and compression are handled for you. The values inside are hxbit binary data, so use the value search to find gold or cells.
-= Сохранение Dead Cells: контрольная сумма и сжатие обрабатываются за вас. Значения внутри — двоичные данные hxbit, поэтому ищите золото или клетки поиском значения.
 
 DOOM Eternal save: decrypted with your Steam account and encrypted again on save. game.details carries a checksum the editor doesn't work out, so change values in profile.bin. Close the game first and turn Steam Cloud off for it.
 = Сохранение DOOM Eternal: расшифровано вашей учётной записью Steam и шифруется обратно при сохранении. В game.details есть контрольная сумма, которую редактор не пересчитывает, поэтому меняйте значения в profile.bin. Сначала закройте игру и отключите для неё Steam Cloud.
@@ -39086,7 +40052,6 @@ Carry weight
 
 Dragon souls
 = Души драконов
-
 
 Arrows and bolts
 = Стрелы и болты
@@ -39926,6 +40891,156 @@ Magic and abilities
 Learn all magic
 = Выучить всю магию
 
+A PC save (data000.sav and the other slots).
+= Сохранение с ПК (data000.sav и другие ячейки).
+
+Deftness
+= Ловкость рук
+
+Magical might
+= Сила боевой магии
+
+Magical mending
+= Сила лечебной магии
+
+Mini medals
+= Мини-медали
+
+Perfectionist pearls
+= Жемчужины перфекциониста
+
+Sets everything used in forging to 99, the most the bag holds. Key items are left alone.
+= Устанавливает всё, что нужно для ковки, на 99, предел сумки. Ключевые предметы не меняются.
+
+Game screen: gold, mini medals, Perfectionist's Pearls and casino tokens, every party member's level and stats, and items and equipment by name with ones you don't have yet. Max crafting materials fills up everything used in forging
+= Экран игры: золото, мини-медали, жемчужины перфекциониста и жетоны казино, уровень и характеристики каждого члена отряда, предметы и снаряжение по названиям, включая те, которых у вас ещё нет. «Максимум материалов для крафта» пополняет всё, что нужно для ковки
+
+bf2savefile.sav (title id 0100E95004038000)
+= bf2savefile.sav (ID игры 0100E95004038000)
+
+Game screen: gold, every driver's bonus experience, SP, ideas and weapon points, and items by name (collectibles, core crystals, core chips, accessories, aux cores, pouch items, boosters, treasure), with Max crafting materials (99 each)
+= Экран игры: золото, бонусный опыт, SP, идеи и очки оружия каждого мастера и все предметы по названиям (коллекционные предметы, кристаллы ядра, чипы ядра, аксессуары, вспомогательные ядра, предметы для сумки, усилители, сокровища), с кнопкой максимума материалов (по 99)
+
+A Switch save from an emulator or a dump (bf2savefile.sav).
+= Сохранение Switch из эмулятора или дампа (bf2savefile.sav).
+
+Aux cores
+= Вспомогательные ядра
+
+Unrefined aux cores
+= Необработанные вспомогательные ядра
+
+Boosters
+= Усилители
+
+Truth
+= Истина
+
+Compassion
+= Сострадание
+
+Justice
+= Справедливость
+
+Core chips
+= Чипы ядра
+
+Core crystals
+= Кристаллы ядра
+
+Drivers
+= Мастера клинков
+
+Ether crystals
+= Кристаллы эфира
+
+Pouch items
+= Предметы для сумки
+
+Salvage cylinders
+= Баллоны для подъёма
+
+Treasure
+= Сокровища
+
+The points left to spend on arts. Only the weapons a driver has used are listed.
+= Очки, которые ещё можно потратить на приёмы. Показано только оружие, которым мастер уже пользовался.
+
+Sets everything used to refine aux cores to 99, the most the game holds. Quest items are left alone.
+= Устанавливает всё, что нужно для обработки вспомогательных ядер, на 99, предел игры. Предметы заданий не меняются.
+
+Learn all abilities
+= Выучить все способности
+
+Close the game first. Weapons, gear and abilities added here still have to be equipped in the game's menu.
+= Сначала закройте игру. Добавленное здесь оружие, снаряжение и способности нужно ещё надеть в меню игры.
+
+Game screen: gold, Nopon Coins, ether cylinders, every character's level and experience, class ranks and unlocks, gem levels, collectibles and accessories by name, and Max crafting materials (99 each)
+= Экран игры: золото, монеты нопонов, эфирные цилиндры, уровень и опыт каждого персонажа, ранги и открытие классов, уровни самоцветов, коллекционные предметы и аксессуары по названиям и максимум материалов для крафта (по 99)
+
+Game screen: money, experience (with the level it gives), every item and material by name, weapons and their levels, plug-in chips, and Max crafting materials
+= Экран игры: деньги, опыт (с уровнем, который он даёт), все предметы и материалы по названиям, оружие и его уровни, чипы и максимум материалов для крафта
+
+Class ranks
+= Ранги классов
+
+Nopon Coins (Silver)
+= Монеты нопонов (серебро)
+
+Nopon Coins (Gold)
+= Монеты нопонов (золото)
+
+A Switch save from an emulator or a dump (bf3game*.sav).
+= Сохранение Switch из эмулятора или дампа (bf3game*.sav).
+
+Sets everything gem recipes use to 99, the most the game holds. Quest items are left alone.
+= Ставит 99, максимум в игре, всему, что нужно для создания самоцветов. Предметы заданий не меняются.
+
+Set a class at 0 to 1 to unlock it. Ranks stop at 10 until the class is ascended in the game, then at 20. Classes nobody has yet come with their hero.
+= Поставьте 1 вместо 0, чтобы открыть класс. Ранг ограничен 10, пока класс не возвышен в игре, затем 20. Классы, которых ещё ни у кого нет, приходят со своим героем.
+
+Set A
+= Набор A
+
+Set B
+= Набор B
+
+Set C
+= Набор C
+
+Set a weapon you don't have to 1 to get it. The highest level is 4. Weapons the story hands out are listed once you have them.
+= Поставьте 1 у оружия, которого у вас нет, чтобы получить его. Высший уровень — 4. Сюжетное оружие появляется в списке, когда оно у вас есть.
+
+Recovery items and boosts go from 0 to 99. Key items and cosmetics show once you have them.
+= Лечащие и усиливающие предметы — от 0 до 99. Ключевые и косметические предметы появляются, когда они у вас есть.
+
+Lowest storage cost for all chips
+= Минимальный размер всех чипов
+
+Gives every chip the smallest storage cost its level can have, so more of them fit.
+= Даёт каждому чипу наименьший размер для его уровня, чтобы их поместилось больше.
+
+{0} of {1} chips
+= Чипов: {0} из {1}
+
+Add a chip
+= Добавить чип
+
+Chip
+= Чип
+
+Storage cost
+= Размер
+
+Installed in
+= Установлен в
+
+Plug-in chips
+= Чипы
+
+Levels go from 0 to 8. An installed chip can only grow into room the set already uses, so take it out in the game first.
+= Уровни — от 0 до 8. Установленный чип может вырасти только в пределах места, уже занятого набором, поэтому сначала снимите его в игре.
+
 Action
 = Действие
 
@@ -40068,33 +41183,6 @@ Shuffle
 
 Uses left (-1: unlimited)
 = Осталось использований (-1: без ограничений)
-
-player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells (by its slot among the carried items; slots holding flasks stay empty) can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
-= player.xml из папки save00 (сначала закройте игру). Золото и здоровье (игра показывает значение, умноженное на 25), характеристики каждого жезла и оставшиеся использования каждого заклинания. Заклинания жезла (по его слоту среди носимых предметов; слоты с флаконами остаются пустыми) здесь нельзя добавить или убрать, а его вместимость должна оставаться не меньше числа заклинаний. Перки — это сущности внутри файла, в Дереве.
-
-Slot 1 spells
-= Заклинания слота 1
-
-Slot 2 spells
-= Заклинания слота 2
-
-Slot 3 spells
-= Заклинания слота 3
-
-Slot 4 spells
-= Заклинания слота 4
-
-Slot 5 spells
-= Заклинания слота 5
-
-Slot 6 spells
-= Заклинания слота 6
-
-Slot 7 spells
-= Заклинания слота 7
-
-Slot 8 spells
-= Заклинания слота 8
 
 # src/game_ui/last_epoch.rs
 
@@ -40472,9 +41560,6 @@ Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ 
 
 Game screen: gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and the count of each usable item, food and synthesis material by name. Checked on public saves
 = Экран игры: гальды (также в списке сохранений), уровень, опыт, HP, TP и базовые характеристики всех девяти персонажей, а также количество каждого используемого предмета, еды и материала для синтеза по названию. Проверено на публичных сохранениях
-
-Munny, level and experience, each character's HP, MP and boosts, synthesis materials, the items already in the inventory and the consumables (which can be added). Munny earned is moved with munny so the two totals still agree.
-= Манни, уровень и опыт, HP, MP и бонусы каждого персонажа, материалы для синтеза, предметы, уже лежащие в инвентаре, и расходники (их можно добавить). Заработанные манни сдвигаются вместе с манни, чтобы обе суммы сходились.
 
 TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and how many of each usable item, food and synthesis material the party carries (0 to 99; an item set from 0 is added). Without the Grade Shop's Max 99 Items bonus the game holds only 15 of a usable item or food.
 = TLSaveData0_NN в папке remote Steam. Гальды (также в списке сохранений), уровень, опыт, HP, TP и базовые характеристики всех девяти персонажей, а также сколько у отряда каждого используемого предмета, еды и материала для синтеза (от 0 до 99; предмет, заданный с 0, добавляется). Без бонуса «Макс. 99 предметов» из магазина Grade игра хранит только 15 штук используемого предмета или еды.
@@ -41939,11 +43024,152 @@ These are the game's own variable names; values inside characters or other objec
 
 # RPG Maker and Ren'Py
 
-Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
-= Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, с шифрованием) · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
-
 Ren'Py persistent data
 = Общие данные Ren'Py
+
+All differences
+= Все различия
+
+Another save of this game has {0} named values, but it isn't the same size, so they may sit elsewhere in this one.
+= В другом сохранении этой игры есть именованные значения ({0}), но его размер другой, поэтому здесь они могут лежать в других местах.
+
+Any number
+= Любое число
+
+Check against which save?
+= С каким сохранением сверить?
+
+Checked against {0}: {1} › {2} possible locations.
+= Сверено с {0}: {1} › {2} возможных мест.
+
+Don't know the name? Tools › Compare with another save lists what changed between an older save and this one.
+= Не знаете название? Инструменты › Сравнить с другим сохранением покажет, что изменилось между более старым сохранением и этим.
+
+Don't use them here
+= Не использовать здесь
+
+Every place in the file is still possible. Change the value in the game, save, then refine with Increased, Decreased or Changed.
+= Пока подходит любое место в файле. Измените значение в игре, сохраните и уточните вариантом «Увеличилось», «Уменьшилось» или «Изменилось».
+
+Higher in the other save
+= Больше в другом сохранении
+
+Looks for the number in every size and as a decimal number, so you don't have to know how the game stores it
+= Ищет число любого размера, в том числе дробное, поэтому не нужно знать, как его хранит игра
+
+Lower in the other save
+= Меньше в другом сохранении
+
+No luck? Untick Aligned or try Big-endian. A game can also keep its number multiplied or hidden: start with Unknown starting value instead, or
+= Не получилось? Снимите «Выровнено» или попробуйте Big-endian. Игра также может хранить число умноженным или скрытым: тогда начните с варианта «Неизвестное начальное значение» или
+
+Nothing holds that number. Untick Aligned, try Big-endian below, or start with Unknown starting value. Some games keep a number multiplied (12.50 as 1250) or as text.
+= Этого числа нигде нет. Снимите «Выровнено», попробуйте Big-endian ниже или начните с варианта «Неизвестное начальное значение». Некоторые игры хранят число умноженным (12,50 как 1250) или текстом.
+
+Part of a name or a value. For numbers: =250 finds exactly 250, >100 and <5 more or less, 10..20 a range. Put a name in front to look only there: gold >100
+= Часть названия или значения. Для чисел: =250 находит ровно 250, >100 и <5 больше или меньше, 10..20 диапазон. Поставьте название впереди, чтобы искать только там: gold >100
+
+Pick an older or newer save of the same game. The test above is applied to that save, and only the places that pass it are kept; this save stays open.
+= Выберите более старое или более новое сохранение той же игры. Условие выше проверяется на нём, и остаются только подходящие места; это сохранение остаётся открытым.
+
+Refine with another save…
+= Уточнить другим сохранением…
+
+The editor doesn't know this format, so the names are places in the file and the numbers are its best guess. Click a place to see it in the grid and name it.
+= Редактор не знает этот формат, поэтому вместо названий указаны места в файле, а числа определены приблизительно. Щёлкните место, чтобы увидеть его в сетке и дать ему имя.
+
+The packed data in this file can be read, but not changed: the file has a checksum or layout of its own that the editor can't write to match, so the game would refuse it.
+= Сжатые данные в этом файле можно прочитать, но не изменить: у файла своя контрольная сумма или структура, которую редактор не может воспроизвести, и игра его отклонит.
+
+The two saves differ in size, so a value may sit in another place in each.
+= Размеры сохранений различаются, поэтому значение может лежать в них в разных местах.
+
+These names come from another save of this game. Check that the numbers look right before you change one: some games move their data around.
+= Эти имена взяты из другого сохранения этой игры. Прежде чем менять число, проверьте, что оно похоже на правду: некоторые игры перемещают свои данные.
+
+This is a picture ({0}), not a save. Games often keep one next to the save it was taken for: look for a file with a similar name.
+= Это изображение ({0}), а не сохранение. Игры часто хранят его рядом с сохранением, к которому оно относится: поищите файл с похожим именем.
+
+This is a program or one of its libraries, not a save.
+= Это программа или одна из её библиотек, а не сохранение.
+
+This is a {0} archive. Unpack it first, then open the files inside.
+= Это архив {0}. Сначала распакуйте его, затем откройте файлы внутри.
+
+This save is plain text. Find a number or a name you know, change it here and save; leave the lines and punctuation around it as they are.
+= Это сохранение в виде обычного текста. Найдите знакомое число или имя, измените его здесь и сохраните; строки и знаки вокруг оставьте как есть.
+
+Try them here
+= Попробовать здесь
+
+there is more data after this part and nothing the editor knows says where it starts, so a changed file wouldn't load
+= после этой части идут ещё данные, и редактор не знает, где указано их начало, поэтому изменённый файл не загрузится
+
+this file has a checksum or signature the editor can't work out, so the game would refuse a changed file
+= у этого файла контрольная сумма или подпись, которую редактор не может вычислить, поэтому игра отклонит изменённый файл
+
+{0} places hold that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left. Have an older save with another number? Type that number and press Refine with another save.
+= Это число хранится в стольких местах: {0}. Измените его в игре (потратьте или заработайте немного), сохраните, введите новое число и нажмите «Уточнить». Повторяйте, пока не останется несколько вариантов. Есть более старое сохранение с другим числом? Введите то число и нажмите «Уточнить другим сохранением».
+
+{0} possible locations
+= Возможных мест: {0}
+
+The start of this file holds a number the editor doesn't know. If the game refuses the changed save, that number is probably a checksum: restore the backup.
+= В начале этого файла есть число, которое редактор не знает. Если игра отклонит изменённое сохранение, скорее всего, это контрольная сумма: восстановите резервную копию.
+
+Minor
+= Малая
+
+Left arm
+= Левая рука
+
+Right arm
+= Правая рука
+
+Left leg
+= Левая нога
+
+Right leg
+= Правая нога
+
+This map file only holds the copy of JC Denton from when he last left this map; the game loads him from the map you were on when saving (its name is in SaveInfo.dxs in the same folder). Open that map's .dxs file to edit him; this copy is shown read-only.
+= В этом файле карты хранится только копия JC Denton на тот момент, когда он в последний раз покинул эту карту; игра загружает его из карты, на которой вы были при сохранении (её название указано в SaveInfo.dxs в той же папке). Откройте файл .dxs той карты, чтобы изменить персонажа; эта копия доступна только для чтения.
+
+# RPG Maker and Ren'Py
+
+Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, encrypted) · GameMaker · KiriKiri · WOLF RPG Editor · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+= Ren'Py · RPG Maker 2000/2003/XP/VX/VX Ace/MV/MZ · Unreal Engine (GVAS) · Unity (.NET BinaryFormatter, Easy Save 3, JSON, XML) · Godot (store_var, с шифрованием) · GameMaker · KiriKiri · WOLF RPG Editor · Minecraft NBT · TyranoScript · Twine/SugarCube · Barotrauma · Palworld (PlZ)
+
+# src/game_ui/story.rs
+
+at the passage {0}
+= отрывок: {0}
+
+in the script {0}
+= сценарий: {0}
+
+# src/games.rs
+
+<game>-<date>.save, exported from the game's Saves menu
+= <game>-<date>.save, выгруженный из меню сохранений игры
+
+Game screen: the story's variables (numbers, on/off flags and texts) and what the game's own parts keep, with a filter; the file every save shares also unlocks the gallery and the endings
+= Экран игры: переменные истории (числа, флаги и тексты) и данные собственных частей игры, с фильтром; общий файл всех сохранений также открывает галерею и концовки
+
+Game screen: the story's variables as they are at the moment you saved (numbers, on/off flags, texts and lists), with money and the like up front and a filter. Works on saves exported to disk from the game's own menu
+= Экран игры: переменные истории на момент сохранения (числа, флаги, тексты и списки), деньги и подобное вверху, есть фильтр. Для сохранений, выгруженных на диск из меню игры
+
+Game screen: the story's variables in every save slot (numbers, on/off flags, texts and lists), and the variables all slots share, with a button for the gallery and the endings
+= Экран игры: переменные истории в каждом слоте (числа, флаги, тексты и списки) и общие для всех слотов, с кнопкой для галереи и концовок
+
+the game's own folder
+= папка самой игры
+
+Naninovel
+= Naninovel
+
+Twine
+= Twine
 
 Checksums and the signature are redone automatically. Changing a Pokémon's level also sets its experience and stats. Use the file you export from your console (Checkpoint, JKSM, JKSV) or from an emulator.
 = Контрольные суммы и подпись пересчитываются автоматически. При смене уровня покемона меняются и его опыт, и характеристики. Используйте файл, выгруженный с консоли (Checkpoint, JKSM, JKSV) или из эмулятора.
