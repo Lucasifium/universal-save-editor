@@ -31410,9 +31410,6 @@ Game screen: each of the four playable characters' money, experience and skill o
 = 게임 화면: 플레이 가능한 네 캐릭터 각각의 돈, 경험치, 스킬 오브, 그리고 에코 포인트. 세이브에 체크섬이 없습니다. 공개 세이브로 확인했습니다
 
 
-Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save.
-= 게임 화면: 각 플레이어 캐릭터의 경험치, 활력, 속성, 능력, 재능, 배운 스킬, 미사용 포인트, 골드, 소지한 각 아이템의 스택 크기, 그리고 캐릭터의 가방에 아이템 추가(세이브의 인벤토리에서 발견되는 모든 종류). 저장할 때 패키지 체크섬과 함께 다시 압축합니다.
-
 Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. Checked on a public save
 = 게임 화면: 각 플레이어의 원소 자원과 남은 마나, 각 영웅의 레벨·경험치·기술 강화, 캠페인 점수와 일수. 공개 세이브로 확인했습니다
 
@@ -42605,9 +42602,6 @@ Tick a talent to give it, untick it to take it away; talent points aren't change
 Skills learned ({0})
 = 배운 스킬 ({0})
 
-The skills this character has learned, as the game names them. They are shown, not changed.
-= 이 캐릭터가 배운 스킬을 게임 속 이름으로 보여 줍니다. 보여 주기만 하고 바꾸지 않습니다.
-
 # src/fmt/gtasa.rs
 
 Garage cars
@@ -46836,3 +46830,22 @@ Next to a fireplace (2)
 
 Next to a fireplace (3)
 = 벽난로 옆 (3)
+
+# Divinity: Original Sin 2
+Learn skills
+= 스킬 배우기
+
+{0} to learn
+= 배울 스킬: {0}
+
+skill…
+= 스킬…
+
+Two schools
+= 두 계열
+
+The skills taught by skill books that this character doesn't know. A ticked skill is learned when you save. In the game it shows up in the skill list, and can be memorised once the character has the ability levels it needs.
+= 스킬북으로 배울 수 있지만 이 캐릭터가 아직 모르는 스킬입니다. 체크한 스킬은 저장할 때 배웁니다. 게임에서는 스킬 목록에 나타나며, 필요한 능력 레벨을 갖추면 기억할 수 있습니다.
+
+Game screen: each player character's experience, vitality, attributes, abilities, talents, unspent points, gold and item stack sizes. Skills can be learned by name, and any kind of item found in an inventory in the save can be added to a character's bag
+= 게임 화면: 각 플레이어 캐릭터의 경험치, 생명력, 능력치, 어빌리티, 특성, 남은 포인트, 골드, 아이템 묶음 수량. 스킬을 이름으로 배울 수 있고, 저장 파일의 소지품에 있는 종류의 아이템을 캐릭터의 가방에 추가할 수 있습니다
