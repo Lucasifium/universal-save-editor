@@ -38,7 +38,7 @@ const AMMO: &str = "AmmoAmount";
 /// The items beyond the first.
 const COPIES: &str = "NumCopies";
 
-const GAMES: [Game; 10] = [
+const GAMES: [Game; 12] = [
     Game {
         kind: "Unreal save",
         versions: 61..=69,
@@ -172,6 +172,25 @@ const GAMES: [Game; 10] = [
         carried: &[],
         owned: true,
     },
+    // The most of each is what a finished save holds.
+    Game {
+        kind: "Harry Potter and the Chamber of Secrets save",
+        versions: 70..=79,
+        player: &["harry"],
+        values: &[],
+        carried: &[
+            ("Player", "Health", "StatusItemHealth", "nCount", In("nCurrCountPotential", 200)),
+            ("Player", "Bertie Bott's Beans", "StatusItemJellybeans", "nCount", Is(1531)),
+            ("Player", "Wiggenweld potions", "StatusItemWiggenwell", "nCount", Is(14)),
+            ("Player", "Wiggentree bark", "StatusItemWiggenBark", "nCount", Is(9)),
+            ("Player", "Flobberworm mucus", "StatusItemFlobberMucus", "nCount", Is(2)),
+            ("House points", "Gryffindor", "StatusItemGryffindorPts", "nCount", Is(839)),
+            ("House points", "Slytherin", "StatusItemSlytherinPts", "nCount", Is(839)),
+            ("House points", "Hufflepuff", "StatusItemHufflePuffPts", "nCount", Is(839)),
+            ("House points", "Ravenclaw", "StatusItemRavenclawPts", "nCount", Is(839)),
+        ],
+        owned: false,
+    },
     Game {
         kind: "Harry Potter and the Prisoner of Azkaban save",
         versions: 120..=129,
@@ -199,6 +218,20 @@ const GAMES: [Game; 10] = [
         player: &["UT2K4GameProfile"],
         values: &[
             ("Credits", "Balance", 0, Is(999_999)),
+            (tx("Kills"), "Kills", 0, Is(99_999)),
+            (tx("Deaths"), "Deaths", 0, Is(99_999)),
+            (tx("Goals"), "Goals", 0, Is(99_999)),
+            (tx("Wins"), "Wins", 0, Is(99_999)),
+            (tx("Matches"), "Matches", 0, Is(99_999)),
+        ],
+        carried: &[],
+        owned: false,
+    },
+    Game {
+        kind: "Unreal Tournament 2003 save",
+        versions: 118..=122,
+        player: &["UT2003GameProfile"],
+        values: &[
             (tx("Kills"), "Kills", 0, Is(99_999)),
             (tx("Deaths"), "Deaths", 0, Is(99_999)),
             (tx("Goals"), "Goals", 0, Is(99_999)),

@@ -54460,3 +54460,81 @@ SMLE
 = SMLE
 Unlimited
 = 无限
+
+# Enslaved, Men of Valor and more
+
+The MAINSAVE file. Tech orbs and ammo. Close the game first.
+= MAINSAVE 文件。科技球和弹药。请先关闭游戏。
+Game screen: tech orbs and ammo
+= 游戏界面：科技球和弹药
+A .usa file from the Save folder. Health, ammo and mission stats. Close the game first.
+= Save 文件夹中的 .usa 文件。生命值、弹药和任务数据。请先关闭游戏。
+Game screen: health, ammo and mission stats
+= 游戏界面：生命值、弹药和任务数据
+A .uvx file from the Saves folder. Career stats. Close the game first.
+= Saves 文件夹中的 .uvx 文件。生涯数据。请先关闭游戏。
+Game screen: career stats
+= 游戏界面：生涯数据
+SteelRats.sav from the SaveGames folder. Junk and riders. Close the game first.
+= SaveGames 文件夹中的 SteelRats.sav。废料和车手。请先关闭游戏。
+Game screen: junk and riders
+= 游戏界面：废料和车手
+skill_manager.bin from the Epistory folder. Skill points. Close the game first.
+= Epistory 文件夹中的 skill_manager.bin。技能点。请先关闭游戏。
+Game screen: skill points
+= 游戏界面：技能点
+Monkey
+= 猴子
+Riders unlocked
+= 已解锁车手
+Lisa
+= 丽莎
+Jimmy
+= 吉米
+Randy
+= 兰迪
+Toshi
+= 托希
+Tech orbs
+= 科技球
+Combat upgrades
+= 战斗升级
+Staff upgrades
+= 战杖升级
+Shield upgrades
+= 护盾升级
+Plasma ammo
+= 等离子弹药
+Stun ammo
+= 眩晕弹药
+5.56 mm ammo
+= 5.56 毫米弹药
+7.62 mm NATO ammo
+= 7.62 毫米北约弹药
+7.62 mm belt ammo
+= 7.62 毫米弹链弹药
+7.62 mm Warsaw Pact ammo
+= 7.62 毫米华约弹药
+.45 ammo
+= .45 口径弹药
+M79 grenades
+= M79 榴弹
+M79 buckshot
+= M79 鹿弹
+RPG-7 rockets
+= RPG-7 火箭弹
+
+# Harry Potter and the Chamber of Secrets
+
+A .usa file from the Save folder. Health, beans, potions and house points. Close the game first.
+= Save 文件夹中的 .usa 文件。生命值、比比多味豆、药水和学院分。请先关闭游戏。
+Game screen: health, beans, potions and house points
+= 游戏界面：生命值、比比多味豆、药水和学院分
+Save0.usa in the folder of each slot
+= 每个存档位文件夹中的 Save0.usa
+Wiggenweld potions
+= 威根维尔德药水
+Wiggentree bark
+= 威根树皮
+Flobberworm mucus
+= 弗洛伯毛虫黏液

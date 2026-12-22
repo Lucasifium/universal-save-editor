@@ -54622,3 +54622,81 @@ SMLE
 = SMLE
 Unlimited
 = Unbegrenzt
+
+# Enslaved, Men of Valor and more
+
+The MAINSAVE file. Tech orbs and ammo. Close the game first.
+= Die Datei MAINSAVE. Tech-Orbs und Munition. Spiel vorher schließen.
+Game screen: tech orbs and ammo
+= Spielansicht: Tech-Orbs und Munition
+A .usa file from the Save folder. Health, ammo and mission stats. Close the game first.
+= Eine .usa-Datei aus dem Ordner Save. Gesundheit, Munition und Missionswerte. Spiel vorher schließen.
+Game screen: health, ammo and mission stats
+= Spielansicht: Gesundheit, Munition und Missionswerte
+A .uvx file from the Saves folder. Career stats. Close the game first.
+= Eine .uvx-Datei aus dem Ordner Saves. Karrierewerte. Spiel vorher schließen.
+Game screen: career stats
+= Spielansicht: Karrierewerte
+SteelRats.sav from the SaveGames folder. Junk and riders. Close the game first.
+= SteelRats.sav aus dem Ordner SaveGames. Schrott und Fahrer. Spiel vorher schließen.
+Game screen: junk and riders
+= Spielansicht: Schrott und Fahrer
+skill_manager.bin from the Epistory folder. Skill points. Close the game first.
+= skill_manager.bin aus dem Ordner Epistory. Fertigkeitspunkte. Spiel vorher schließen.
+Game screen: skill points
+= Spielansicht: Fertigkeitspunkte
+Monkey
+= Monkey
+Riders unlocked
+= Freigeschaltete Fahrer
+Lisa
+= Lisa
+Jimmy
+= Jimmy
+Randy
+= Randy
+Toshi
+= Toshi
+Tech orbs
+= Tech-Orbs
+Combat upgrades
+= Kampf-Upgrades
+Staff upgrades
+= Stab-Upgrades
+Shield upgrades
+= Schild-Upgrades
+Plasma ammo
+= Plasmamunition
+Stun ammo
+= Betäubungsmunition
+5.56 mm ammo
+= 5,56-mm-Munition
+7.62 mm NATO ammo
+= 7,62-mm-NATO-Munition
+7.62 mm belt ammo
+= 7,62-mm-Gurtmunition
+7.62 mm Warsaw Pact ammo
+= 7,62-mm-Munition (Warschauer Pakt)
+.45 ammo
+= .45-Munition
+M79 grenades
+= M79-Granaten
+M79 buckshot
+= M79-Schrot
+RPG-7 rockets
+= RPG-7-Raketen
+
+# Harry Potter and the Chamber of Secrets
+
+A .usa file from the Save folder. Health, beans, potions and house points. Close the game first.
+= Eine .usa-Datei aus dem Ordner Save. Gesundheit, Bohnen, Tränke und Hauspunkte. Spiel vorher schließen.
+Game screen: health, beans, potions and house points
+= Spielansicht: Gesundheit, Bohnen, Tränke und Hauspunkte
+Save0.usa in the folder of each slot
+= Save0.usa im Ordner jedes Speicherplatzes
+Wiggenweld potions
+= Wiggenweld-Tränke
+Wiggentree bark
+= Wiggenbaumrinde
+Flobberworm mucus
+= Flubberwurmschleim

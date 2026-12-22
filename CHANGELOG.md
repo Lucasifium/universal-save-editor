@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Harry Potter and the Chamber of Secrets: new screen for health, beans, potions and house points.
+- Enslaved: Odyssey to the West, Men of Valor, Unreal Tournament 2003, Steel Rats and Epistory: new screens.
 - NecroVision: Lost Company, Unreal Tournament 2004 and The LEGO NINJAGO Movie Video Game: new screens.
 - The first five Tomb Raider games, PAYDAY: The Heist, Terminator Salvation and Bionic Commando: new screens.
 - Sonic Adventure DX, Shrek 2, Worms 4 Mayhem and Worms Ultimate Mayhem: new screens.

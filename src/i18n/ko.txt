@@ -54625,3 +54625,81 @@ SMLE
 = SMLE
 Unlimited
 = 무제한
+
+# Enslaved, Men of Valor and more
+
+The MAINSAVE file. Tech orbs and ammo. Close the game first.
+= MAINSAVE 파일. 테크 오브, 탄약. 먼저 게임을 종료하세요.
+Game screen: tech orbs and ammo
+= 게임 화면: 테크 오브, 탄약
+A .usa file from the Save folder. Health, ammo and mission stats. Close the game first.
+= Save 폴더의 .usa 파일. 체력, 탄약, 임무 기록. 먼저 게임을 종료하세요.
+Game screen: health, ammo and mission stats
+= 게임 화면: 체력, 탄약, 임무 기록
+A .uvx file from the Saves folder. Career stats. Close the game first.
+= Saves 폴더의 .uvx 파일. 경력 기록. 먼저 게임을 종료하세요.
+Game screen: career stats
+= 게임 화면: 경력 기록
+SteelRats.sav from the SaveGames folder. Junk and riders. Close the game first.
+= SaveGames 폴더의 SteelRats.sav. 고철, 라이더. 먼저 게임을 종료하세요.
+Game screen: junk and riders
+= 게임 화면: 고철, 라이더
+skill_manager.bin from the Epistory folder. Skill points. Close the game first.
+= Epistory 폴더의 skill_manager.bin. 스킬 포인트. 먼저 게임을 종료하세요.
+Game screen: skill points
+= 게임 화면: 스킬 포인트
+Monkey
+= 몽키
+Riders unlocked
+= 해금한 라이더
+Lisa
+= 리사
+Jimmy
+= 지미
+Randy
+= 랜디
+Toshi
+= 토시
+Tech orbs
+= 테크 오브
+Combat upgrades
+= 전투 업그레이드
+Staff upgrades
+= 지팡이 업그레이드
+Shield upgrades
+= 방패 업그레이드
+Plasma ammo
+= 플라스마 탄약
+Stun ammo
+= 기절 탄약
+5.56 mm ammo
+= 5.56mm 탄약
+7.62 mm NATO ammo
+= 7.62mm NATO 탄약
+7.62 mm belt ammo
+= 7.62mm 벨트 탄약
+7.62 mm Warsaw Pact ammo
+= 7.62mm 바르샤바 조약 탄약
+.45 ammo
+= .45 탄약
+M79 grenades
+= M79 유탄
+M79 buckshot
+= M79 산탄
+RPG-7 rockets
+= RPG-7 로켓
+
+# Harry Potter and the Chamber of Secrets
+
+A .usa file from the Save folder. Health, beans, potions and house points. Close the game first.
+= Save 폴더의 .usa 파일. 체력, 강낭콩 젤리, 물약, 기숙사 점수. 먼저 게임을 종료하세요.
+Game screen: health, beans, potions and house points
+= 게임 화면: 체력, 강낭콩 젤리, 물약, 기숙사 점수
+Save0.usa in the folder of each slot
+= 각 슬롯 폴더의 Save0.usa
+Wiggenweld potions
+= 위젠웰드 물약
+Wiggentree bark
+= 위젠트리 껍질
+Flobberworm mucus
+= 플로버웜 점액

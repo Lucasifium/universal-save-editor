@@ -54466,3 +54466,81 @@ SMLE
 = SMLE
 Unlimited
 = Без ограничений
+
+# Enslaved, Men of Valor and more
+
+The MAINSAVE file. Tech orbs and ammo. Close the game first.
+= Файл MAINSAVE. Техносферы и боеприпасы. Сначала закройте игру.
+Game screen: tech orbs and ammo
+= Экран игры: техносферы и боеприпасы
+A .usa file from the Save folder. Health, ammo and mission stats. Close the game first.
+= Файл .usa из папки Save. Здоровье, боеприпасы и статистика задания. Сначала закройте игру.
+Game screen: health, ammo and mission stats
+= Экран игры: здоровье, боеприпасы и статистика задания
+A .uvx file from the Saves folder. Career stats. Close the game first.
+= Файл .uvx из папки Saves. Статистика карьеры. Сначала закройте игру.
+Game screen: career stats
+= Экран игры: статистика карьеры
+SteelRats.sav from the SaveGames folder. Junk and riders. Close the game first.
+= Файл SteelRats.sav из папки SaveGames. Хлам и байкеры. Сначала закройте игру.
+Game screen: junk and riders
+= Экран игры: хлам и байкеры
+skill_manager.bin from the Epistory folder. Skill points. Close the game first.
+= Файл skill_manager.bin из папки Epistory. Очки навыков. Сначала закройте игру.
+Game screen: skill points
+= Экран игры: очки навыков
+Monkey
+= Манки
+Riders unlocked
+= Открытые байкеры
+Lisa
+= Лиза
+Jimmy
+= Джимми
+Randy
+= Рэнди
+Toshi
+= Тоши
+Tech orbs
+= Техносферы
+Combat upgrades
+= Улучшения боя
+Staff upgrades
+= Улучшения посоха
+Shield upgrades
+= Улучшения щита
+Plasma ammo
+= Плазменные заряды
+Stun ammo
+= Оглушающие заряды
+5.56 mm ammo
+= Патроны 5,56 мм
+7.62 mm NATO ammo
+= Патроны 7,62 мм НАТО
+7.62 mm belt ammo
+= Патроны 7,62 мм в ленте
+7.62 mm Warsaw Pact ammo
+= Патроны 7,62 мм Варшавского договора
+.45 ammo
+= Патроны .45
+M79 grenades
+= Гранаты для M79
+M79 buckshot
+= Картечь для M79
+RPG-7 rockets
+= Ракеты для РПГ-7
+
+# Harry Potter and the Chamber of Secrets
+
+A .usa file from the Save folder. Health, beans, potions and house points. Close the game first.
+= Файл .usa из папки Save. Здоровье, бобы, зелья и баллы факультетов. Сначала закройте игру.
+Game screen: health, beans, potions and house points
+= Экран игры: здоровье, бобы, зелья и баллы факультетов
+Save0.usa in the folder of each slot
+= Save0.usa в папке каждого слота
+Wiggenweld potions
+= Зелья «Виггенвельд»
+Wiggentree bark
+= Кора рябины «Вигген»
+Flobberworm mucus
+= Слизь флоббер-червя

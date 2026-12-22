@@ -54466,3 +54466,81 @@ SMLE
 = SMLE
 Unlimited
 = Sınırsız
+
+# Enslaved, Men of Valor and more
+
+The MAINSAVE file. Tech orbs and ammo. Close the game first.
+= MAINSAVE dosyası. Teknoloji küreleri ve cephane. Önce oyunu kapat.
+Game screen: tech orbs and ammo
+= Oyun ekranı: teknoloji küreleri ve cephane
+A .usa file from the Save folder. Health, ammo and mission stats. Close the game first.
+= Save klasöründeki bir .usa dosyası. Sağlık, cephane ve görev istatistikleri. Önce oyunu kapat.
+Game screen: health, ammo and mission stats
+= Oyun ekranı: sağlık, cephane ve görev istatistikleri
+A .uvx file from the Saves folder. Career stats. Close the game first.
+= Saves klasöründeki bir .uvx dosyası. Kariyer istatistikleri. Önce oyunu kapat.
+Game screen: career stats
+= Oyun ekranı: kariyer istatistikleri
+SteelRats.sav from the SaveGames folder. Junk and riders. Close the game first.
+= SaveGames klasöründeki SteelRats.sav. Hurda ve sürücüler. Önce oyunu kapat.
+Game screen: junk and riders
+= Oyun ekranı: hurda ve sürücüler
+skill_manager.bin from the Epistory folder. Skill points. Close the game first.
+= Epistory klasöründeki skill_manager.bin. Yetenek puanları. Önce oyunu kapat.
+Game screen: skill points
+= Oyun ekranı: yetenek puanları
+Monkey
+= Monkey
+Riders unlocked
+= Açılan sürücüler
+Lisa
+= Lisa
+Jimmy
+= Jimmy
+Randy
+= Randy
+Toshi
+= Toshi
+Tech orbs
+= Teknoloji küreleri
+Combat upgrades
+= Dövüş geliştirmeleri
+Staff upgrades
+= Asa geliştirmeleri
+Shield upgrades
+= Kalkan geliştirmeleri
+Plasma ammo
+= Plazma cephanesi
+Stun ammo
+= Sersemletici cephane
+5.56 mm ammo
+= 5,56 mm cephane
+7.62 mm NATO ammo
+= 7,62 mm NATO cephanesi
+7.62 mm belt ammo
+= 7,62 mm şeritli cephane
+7.62 mm Warsaw Pact ammo
+= 7,62 mm Varşova Paktı cephanesi
+.45 ammo
+= .45 cephanesi
+M79 grenades
+= M79 bombaları
+M79 buckshot
+= M79 saçması
+RPG-7 rockets
+= RPG-7 roketleri
+
+# Harry Potter and the Chamber of Secrets
+
+A .usa file from the Save folder. Health, beans, potions and house points. Close the game first.
+= Save klasöründeki bir .usa dosyası. Sağlık, fasulyeler, iksirler ve bina puanları. Önce oyunu kapat.
+Game screen: health, beans, potions and house points
+= Oyun ekranı: sağlık, fasulyeler, iksirler ve bina puanları
+Save0.usa in the folder of each slot
+= Her yuvanın klasöründeki Save0.usa
+Wiggenweld potions
+= Wiggenweld iksirleri
+Wiggentree bark
+= Wiggentree kabuğu
+Flobberworm mucus
+= Flobberworm sümüğü

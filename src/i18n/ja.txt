@@ -54610,3 +54610,81 @@ SMLE
 = SMLE
 Unlimited
 = 無制限
+
+# Enslaved, Men of Valor and more
+
+The MAINSAVE file. Tech orbs and ammo. Close the game first.
+= MAINSAVE ファイル。テックオーブ、弾薬。先にゲームを閉じてください。
+Game screen: tech orbs and ammo
+= ゲーム画面: テックオーブ、弾薬
+A .usa file from the Save folder. Health, ammo and mission stats. Close the game first.
+= Save フォルダーの .usa ファイル。体力、弾薬、ミッション成績。先にゲームを閉じてください。
+Game screen: health, ammo and mission stats
+= ゲーム画面: 体力、弾薬、ミッション成績
+A .uvx file from the Saves folder. Career stats. Close the game first.
+= Saves フォルダーの .uvx ファイル。通算成績。先にゲームを閉じてください。
+Game screen: career stats
+= ゲーム画面: 通算成績
+SteelRats.sav from the SaveGames folder. Junk and riders. Close the game first.
+= SaveGames フォルダーの SteelRats.sav。ジャンク、ライダー。先にゲームを閉じてください。
+Game screen: junk and riders
+= ゲーム画面: ジャンク、ライダー
+skill_manager.bin from the Epistory folder. Skill points. Close the game first.
+= Epistory フォルダーの skill_manager.bin。スキルポイント。先にゲームを閉じてください。
+Game screen: skill points
+= ゲーム画面: スキルポイント
+Monkey
+= モンキー
+Riders unlocked
+= 解放済みのライダー
+Lisa
+= リサ
+Jimmy
+= ジミー
+Randy
+= ランディ
+Toshi
+= トシ
+Tech orbs
+= テックオーブ
+Combat upgrades
+= 戦闘の強化
+Staff upgrades
+= スタッフの強化
+Shield upgrades
+= シールドの強化
+Plasma ammo
+= プラズマ弾
+Stun ammo
+= スタン弾
+5.56 mm ammo
+= 5.56mm弾
+7.62 mm NATO ammo
+= 7.62mm NATO弾
+7.62 mm belt ammo
+= 7.62mmベルト弾
+7.62 mm Warsaw Pact ammo
+= 7.62mm ワルシャワ条約弾
+.45 ammo
+= .45口径弾
+M79 grenades
+= M79用グレネード
+M79 buckshot
+= M79用散弾
+RPG-7 rockets
+= RPG-7用ロケット弾
+
+# Harry Potter and the Chamber of Secrets
+
+A .usa file from the Save folder. Health, beans, potions and house points. Close the game first.
+= Save フォルダーの .usa ファイル。体力、ビーンズ、薬、寮の得点。先にゲームを閉じてください。
+Game screen: health, beans, potions and house points
+= ゲーム画面: 体力、ビーンズ、薬、寮の得点
+Save0.usa in the folder of each slot
+= 各スロットのフォルダーの Save0.usa
+Wiggenweld potions
+= ウィゲンウェルド薬
+Wiggentree bark
+= ウィゲンの木の皮
+Flobberworm mucus
+= レタス食い虫の粘液

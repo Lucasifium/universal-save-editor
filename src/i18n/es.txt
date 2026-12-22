@@ -54621,3 +54621,81 @@ SMLE
 = SMLE
 Unlimited
 = Ilimitado
+
+# Enslaved, Men of Valor and more
+
+The MAINSAVE file. Tech orbs and ammo. Close the game first.
+= El archivo MAINSAVE. Tecnoorbes y munición. Cierra el juego antes.
+Game screen: tech orbs and ammo
+= Pantalla del juego: tecnoorbes y munición
+A .usa file from the Save folder. Health, ammo and mission stats. Close the game first.
+= Un archivo .usa de la carpeta Save. Salud, munición y estadísticas de misión. Cierra el juego antes.
+Game screen: health, ammo and mission stats
+= Pantalla del juego: salud, munición y estadísticas de misión
+A .uvx file from the Saves folder. Career stats. Close the game first.
+= Un archivo .uvx de la carpeta Saves. Estadísticas de carrera. Cierra el juego antes.
+Game screen: career stats
+= Pantalla del juego: estadísticas de carrera
+SteelRats.sav from the SaveGames folder. Junk and riders. Close the game first.
+= SteelRats.sav de la carpeta SaveGames. Chatarra y motoristas. Cierra el juego antes.
+Game screen: junk and riders
+= Pantalla del juego: chatarra y motoristas
+skill_manager.bin from the Epistory folder. Skill points. Close the game first.
+= skill_manager.bin de la carpeta Epistory. Puntos de habilidad. Cierra el juego antes.
+Game screen: skill points
+= Pantalla del juego: puntos de habilidad
+Monkey
+= Monkey
+Riders unlocked
+= Motoristas desbloqueados
+Lisa
+= Lisa
+Jimmy
+= Jimmy
+Randy
+= Randy
+Toshi
+= Toshi
+Tech orbs
+= Tecnoorbes
+Combat upgrades
+= Mejoras de combate
+Staff upgrades
+= Mejoras del bastón
+Shield upgrades
+= Mejoras del escudo
+Plasma ammo
+= Munición de plasma
+Stun ammo
+= Munición aturdidora
+5.56 mm ammo
+= Munición de 5,56 mm
+7.62 mm NATO ammo
+= Munición de 7,62 mm OTAN
+7.62 mm belt ammo
+= Munición de 7,62 mm en cinta
+7.62 mm Warsaw Pact ammo
+= Munición de 7,62 mm del Pacto de Varsovia
+.45 ammo
+= Munición del .45
+M79 grenades
+= Granadas de M79
+M79 buckshot
+= Postas de M79
+RPG-7 rockets
+= Cohetes de RPG-7
+
+# Harry Potter and the Chamber of Secrets
+
+A .usa file from the Save folder. Health, beans, potions and house points. Close the game first.
+= Un archivo .usa de la carpeta Save. Salud, grageas, pociones y puntos de las casas. Cierra el juego antes.
+Game screen: health, beans, potions and house points
+= Pantalla del juego: salud, grageas, pociones y puntos de las casas
+Save0.usa in the folder of each slot
+= Save0.usa en la carpeta de cada ranura
+Wiggenweld potions
+= Pociones Wiggenweld
+Wiggentree bark
+= Corteza de Wiggentree
+Flobberworm mucus
+= Moco de gusarajo
