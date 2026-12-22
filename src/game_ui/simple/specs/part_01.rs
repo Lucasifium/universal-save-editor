@@ -1860,7 +1860,7 @@ pub(super) const SONIC_MANIA: Spec = Spec {
 
 pub(super) const CAVE_STORY_PLUS: Spec = Spec {
     name: "Cave Story+",
-    tab: "Quote",
+    tab: "Player",
     accent: (200, 60, 50),
     kind: Some(crate::fmt::cave_story::KIND),
     markers: &["/Slot 1/Health"],
@@ -1906,13 +1906,13 @@ pub(super) const CAVE_STORY_PLUS: Spec = Spec {
 
 pub(super) const CAVE_STORY: Spec = Spec {
     name: "Cave Story",
-    tab: "Quote",
+    tab: "Player",
     accent: (200, 60, 50),
     kind: Some(crate::fmt::cave_story::KIND),
     markers: &["/Profile/Health"],
     subtitle: "Profile.dat of the freeware release: one save.",
     tiles: &[("Health", "/Profile/Health"), ("Max health", "/Profile/Max health"), ("Whimsical stars", "/Profile/Whimsical stars")],
-    sections: &[Section { title: "Quote", rows: &[("Health", "/Profile/Health"), ("Max health", "/Profile/Max health"), ("Whimsical stars", "/Profile/Whimsical stars"), ("Stage number", "/Profile/Stage number"), ("Equipment", "/Profile/Equipment"), ("Items", "/Profile/Items")] }],
+    sections: &[Section { title: "Player", rows: &[("Health", "/Profile/Health"), ("Max health", "/Profile/Max health"), ("Whimsical stars", "/Profile/Whimsical stars"), ("Stage number", "/Profile/Stage number"), ("Equipment", "/Profile/Equipment"), ("Items", "/Profile/Items")] }],
     lists: &[],
     tables: &[
         Table {
