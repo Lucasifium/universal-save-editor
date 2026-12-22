@@ -134,7 +134,7 @@
 - TerraTech: new screen for money and corporation licenses.
 - American Fugitive: new screen for cash, upgrade points, health, ammunition and upgrades.
 - Aragami 2: new screen for money and experience of every slot.
-- Blue Fire: new screen for ore, health, stamina and spirit slots.
+- Blue Fire: new screen for ore, health, stamina, spirit slots and items, with weapons, tunics, spirits and emotes you can add.
 - Castle on the Coast: new screen for flower points and star keys.
 - Coffin Dodgers: new screen for coins, experience and kart upgrades.
 - Devil's Hunt: new screen for souls and fury.

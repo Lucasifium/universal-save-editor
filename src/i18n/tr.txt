@@ -804,6 +804,20 @@ Tick something and save; Lunais has it from then on. Only what you don't have ye
 
 # src/fmt/gvas_add.rs
 
+Tunics
+= Tunikler
+
+Game screen: ore, health, stamina, spirit slots and items, and weapons, tunics, spirits and emotes to add
+= Oyun ekranı: cevher, can, dayanıklılık, ruh yuvaları ve eşyalar ile eklenebilen silahlar, tunikler, ruhlar ve ifadeler
+
+SaveGame1.sav (one file per slot) from AppData\\Local\\Blue Fire\\Saved\\SaveGames. Ore, health, stamina, spirit slots, what Umbra carries, and the weapons, tunics, spirits and emotes you can add. Close the game first.
+= AppData\Local\Blue Fire\Saved\SaveGames içindeki SaveGame1.sav (her yuva için bir dosya). Cevher, can, dayanıklılık, ruh yuvaları, Umbra'nın taşıdıkları ve ekleyebileceğin silahlar, tunikler, ruhlar ve ifadeler. Önce oyunu kapat.
+
+Tick something and save; Umbra has it from then on. Only what you don't have yet is listed.
+= Bir şeyi işaretleyip kaydet; artık Umbra'da olur. Yalnızca henüz sende olmayanlar listelenir.
+
+# src/fmt/gvas_add.rs
+
 Equipped sword
 = Kuşanılan kılıç
 
@@ -2369,9 +2383,6 @@ Game screen: money, supplies, oil, building materials, reputation and every hero
 Game screen: money, the day and every ingredient
 = Oyun ekranı: para, gün ve her malzeme
 
-Game screen: ore, health, stamina and spirit slots
-= Oyun ekranı: cevher, can, dayanıklılık ve ruh yuvaları
-
 Game screen: souls and fury
 = Oyun ekranı: ruhlar ve öfke
 
@@ -2455,9 +2466,6 @@ Rounds loaded
 
 SaveGame.sav from AppData\\LocalLow\\Awesome Games Studio\\Fury Unleashed. Hero level, skill points, skill levels and totals. Close the game first.
 = AppData\LocalLow\Awesome Games Studio\Fury Unleashed içindeki SaveGame.sav. Kahraman seviyesi, beceri puanları, beceri seviyeleri ve toplamlar. Önce oyunu kapat.
-
-SaveGame1.sav (one file per slot) from AppData\\Local\\Blue Fire\\Saved\\SaveGames. Ore, health, stamina and spirit slots. Close the game first.
-= AppData\Local\Blue Fire\Saved\SaveGames içindeki SaveGame1.sav (slot başına bir dosya). Cevher, can, dayanıklılık ve ruh yuvaları. Önce oyunu kapat.
 
 SaveGame1_EE.sav (one file per slot) from AppData\\Local\\NoStraightRoads\\Saved\\SaveGames. Fans and Mini-Qwasas. Close the game first.
 = AppData\Local\NoStraightRoads\Saved\SaveGames içindeki SaveGame1_EE.sav (slot başına bir dosya). Hayranlar ve Mini-Qwasa. Önce oyunu kapat.

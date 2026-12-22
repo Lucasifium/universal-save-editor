@@ -804,6 +804,20 @@ Tick something and save; Lunais has it from then on. Only what you don't have ye
 
 # src/fmt/gvas_add.rs
 
+Tunics
+= 튜닉
+
+Game screen: ore, health, stamina, spirit slots and items, and weapons, tunics, spirits and emotes to add
+= 게임 화면: 광석, 체력, 스태미나, 정령 슬롯과 아이템, 추가할 수 있는 무기·튜닉·정령·감정 표현
+
+SaveGame1.sav (one file per slot) from AppData\\Local\\Blue Fire\\Saved\\SaveGames. Ore, health, stamina, spirit slots, what Umbra carries, and the weapons, tunics, spirits and emotes you can add. Close the game first.
+= AppData\Local\Blue Fire\Saved\SaveGames의 SaveGame1.sav(슬롯마다 파일 하나). 광석, 체력, 스태미나, 정령 슬롯, 움브라의 소지품, 추가할 수 있는 무기·튜닉·정령·감정 표현. 먼저 게임을 종료하세요.
+
+Tick something and save; Umbra has it from then on. Only what you don't have yet is listed.
+= 체크하고 저장하면 움브라가 그것을 갖게 됩니다. 아직 없는 것만 표시됩니다.
+
+# src/fmt/gvas_add.rs
+
 Equipped sword
 = 장착한 검
 
@@ -2369,9 +2383,6 @@ Game screen: money, supplies, oil, building materials, reputation and every hero
 Game screen: money, the day and every ingredient
 = 게임 화면: 돈, 일차, 모든 재료
 
-Game screen: ore, health, stamina and spirit slots
-= 게임 화면: 광석, 체력, 지구력, 정령 슬롯
-
 Game screen: souls and fury
 = 게임 화면: 영혼과 분노
 
@@ -2455,9 +2466,6 @@ Rounds loaded
 
 SaveGame.sav from AppData\\LocalLow\\Awesome Games Studio\\Fury Unleashed. Hero level, skill points, skill levels and totals. Close the game first.
 = AppData\LocalLow\Awesome Games Studio\Fury Unleashed의 SaveGame.sav. 영웅 레벨, 기술 포인트, 기술 레벨, 누적 합계. 먼저 게임을 종료하세요.
-
-SaveGame1.sav (one file per slot) from AppData\\Local\\Blue Fire\\Saved\\SaveGames. Ore, health, stamina and spirit slots. Close the game first.
-= AppData\Local\Blue Fire\Saved\SaveGames의 SaveGame1.sav(슬롯마다 파일 하나). 광석, 체력, 지구력, 정령 슬롯. 먼저 게임을 종료하세요.
 
 SaveGame1_EE.sav (one file per slot) from AppData\\Local\\NoStraightRoads\\Saved\\SaveGames. Fans and Mini-Qwasas. Close the game first.
 = AppData\Local\NoStraightRoads\Saved\SaveGames의 SaveGame1_EE.sav(슬롯마다 파일 하나). 팬과 미니 콰사. 먼저 게임을 종료하세요.

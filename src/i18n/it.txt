@@ -804,6 +804,20 @@ Tick something and save; Lunais has it from then on. Only what you don't have ye
 
 # src/fmt/gvas_add.rs
 
+Tunics
+= Tuniche
+
+Game screen: ore, health, stamina, spirit slots and items, and weapons, tunics, spirits and emotes to add
+= Schermata di gioco: minerale, salute, resistenza, slot spirito e oggetti, e armi, tuniche, spiriti ed emote da aggiungere
+
+SaveGame1.sav (one file per slot) from AppData\\Local\\Blue Fire\\Saved\\SaveGames. Ore, health, stamina, spirit slots, what Umbra carries, and the weapons, tunics, spirits and emotes you can add. Close the game first.
+= SaveGame1.sav (un file per slot) in AppData\Local\Blue Fire\Saved\SaveGames. Minerale, salute, resistenza, slot spirito, ciò che porta Umbra, e le armi, tuniche, spiriti ed emote che puoi aggiungere. Chiudi prima il gioco.
+
+Tick something and save; Umbra has it from then on. Only what you don't have yet is listed.
+= Spunta qualcosa e salva; da allora Umbra lo avrà. È elencato solo ciò che non hai ancora.
+
+# src/fmt/gvas_add.rs
+
 Equipped sword
 = Spada equipaggiata
 
@@ -2369,9 +2383,6 @@ Game screen: money, supplies, oil, building materials, reputation and every hero
 Game screen: money, the day and every ingredient
 = Schermata di gioco: denaro, il giorno e ogni ingrediente
 
-Game screen: ore, health, stamina and spirit slots
-= Schermata di gioco: minerale, salute, resistenza e slot spiriti
-
 Game screen: souls and fury
 = Schermata di gioco: anime e furia
 
@@ -2455,9 +2466,6 @@ Rounds loaded
 
 SaveGame.sav from AppData\\LocalLow\\Awesome Games Studio\\Fury Unleashed. Hero level, skill points, skill levels and totals. Close the game first.
 = SaveGame.sav da AppData\LocalLow\Awesome Games Studio\Fury Unleashed. Livello dell'eroe, punti abilità, livelli delle abilità e totali. Chiudi prima il gioco.
-
-SaveGame1.sav (one file per slot) from AppData\\Local\\Blue Fire\\Saved\\SaveGames. Ore, health, stamina and spirit slots. Close the game first.
-= SaveGame1.sav (un file per slot) da AppData\Local\Blue Fire\Saved\SaveGames. Minerale, salute, resistenza e slot spiriti. Chiudi prima il gioco.
 
 SaveGame1_EE.sav (one file per slot) from AppData\\Local\\NoStraightRoads\\Saved\\SaveGames. Fans and Mini-Qwasas. Close the game first.
 = SaveGame1_EE.sav (un file per slot) da AppData\Local\NoStraightRoads\Saved\SaveGames. Fan e Mini-Qwasa. Chiudi prima il gioco.

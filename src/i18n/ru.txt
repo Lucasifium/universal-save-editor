@@ -804,6 +804,20 @@ Tick something and save; Lunais has it from then on. Only what you don't have ye
 
 # src/fmt/gvas_add.rs
 
+Tunics
+= Туники
+
+Game screen: ore, health, stamina, spirit slots and items, and weapons, tunics, spirits and emotes to add
+= Экран игры: руда, здоровье, выносливость, ячейки духов и предметы, а также оружие, туники, духи и эмоции для добавления
+
+SaveGame1.sav (one file per slot) from AppData\\Local\\Blue Fire\\Saved\\SaveGames. Ore, health, stamina, spirit slots, what Umbra carries, and the weapons, tunics, spirits and emotes you can add. Close the game first.
+= SaveGame1.sav (по файлу на слот) из AppData\Local\Blue Fire\Saved\SaveGames. Руда, здоровье, выносливость, ячейки духов, вещи Умбры, а также оружие, туники, духи и эмоции, которые можно добавить. Сначала закройте игру.
+
+Tick something and save; Umbra has it from then on. Only what you don't have yet is listed.
+= Отметьте что-нибудь и сохраните: с этого момента оно есть у Умбры. Показано только то, чего у вас ещё нет.
+
+# src/fmt/gvas_add.rs
+
 Equipped sword
 = Используемый меч
 
@@ -2369,9 +2383,6 @@ Game screen: money, supplies, oil, building materials, reputation and every hero
 Game screen: money, the day and every ingredient
 = Экран игры: деньги, день и все ингредиенты
 
-Game screen: ore, health, stamina and spirit slots
-= Экран игры: руда, здоровье, выносливость и ячейки духов
-
 Game screen: souls and fury
 = Экран игры: души и ярость
 
@@ -2455,9 +2466,6 @@ Rounds loaded
 
 SaveGame.sav from AppData\\LocalLow\\Awesome Games Studio\\Fury Unleashed. Hero level, skill points, skill levels and totals. Close the game first.
 = SaveGame.sav из AppData\LocalLow\Awesome Games Studio\Fury Unleashed. Уровень героя, очки и уровни навыков и общие итоги. Сначала закройте игру.
-
-SaveGame1.sav (one file per slot) from AppData\\Local\\Blue Fire\\Saved\\SaveGames. Ore, health, stamina and spirit slots. Close the game first.
-= SaveGame1.sav (по файлу на слот) из AppData\Local\Blue Fire\Saved\SaveGames. Руда, здоровье, выносливость и ячейки духов. Сначала закройте игру.
 
 SaveGame1_EE.sav (one file per slot) from AppData\\Local\\NoStraightRoads\\Saved\\SaveGames. Fans and Mini-Qwasas. Close the game first.
 = SaveGame1_EE.sav (по файлу на слот) из AppData\Local\NoStraightRoads\Saved\SaveGames. Фанаты и мини-квасы. Сначала закройте игру.

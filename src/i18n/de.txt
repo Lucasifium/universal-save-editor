@@ -804,6 +804,20 @@ Tick something and save; Lunais has it from then on. Only what you don't have ye
 
 # src/fmt/gvas_add.rs
 
+Tunics
+= Tuniken
+
+Game screen: ore, health, stamina, spirit slots and items, and weapons, tunics, spirits and emotes to add
+= Spielansicht: Erz, Gesundheit, Ausdauer, Geisterplätze und Gegenstände sowie Waffen, Tuniken, Geister und Emotes zum Hinzufügen
+
+SaveGame1.sav (one file per slot) from AppData\\Local\\Blue Fire\\Saved\\SaveGames. Ore, health, stamina, spirit slots, what Umbra carries, and the weapons, tunics, spirits and emotes you can add. Close the game first.
+= SaveGame1.sav (eine Datei pro Speicherplatz) aus AppData\Local\Blue Fire\Saved\SaveGames. Erz, Gesundheit, Ausdauer, Geisterplätze, was Umbra trägt, und Waffen, Tuniken, Geister und Emotes zum Hinzufügen. Schließ das Spiel vorher.
+
+Tick something and save; Umbra has it from then on. Only what you don't have yet is listed.
+= Hak etwas an und speichere; Umbra hat es ab dann. Aufgeführt ist nur, was dir noch fehlt.
+
+# src/fmt/gvas_add.rs
+
 Equipped sword
 = Ausgerüstetes Schwert
 
@@ -2369,9 +2383,6 @@ Game screen: money, supplies, oil, building materials, reputation and every hero
 Game screen: money, the day and every ingredient
 = Spielansicht: Geld, der Tag und jede Zutat
 
-Game screen: ore, health, stamina and spirit slots
-= Spielansicht: Erz, Gesundheit, Ausdauer und Geisterplätze
-
 Game screen: souls and fury
 = Spielansicht: Seelen und Wut
 
@@ -2455,9 +2466,6 @@ Rounds loaded
 
 SaveGame.sav from AppData\\LocalLow\\Awesome Games Studio\\Fury Unleashed. Hero level, skill points, skill levels and totals. Close the game first.
 = SaveGame.sav aus AppData\LocalLow\Awesome Games Studio\Fury Unleashed. Heldenstufe, Fertigkeitspunkte, Fertigkeitsstufen und Gesamtwerte. Schließe zuerst das Spiel.
-
-SaveGame1.sav (one file per slot) from AppData\\Local\\Blue Fire\\Saved\\SaveGames. Ore, health, stamina and spirit slots. Close the game first.
-= SaveGame1.sav (eine Datei pro Spielstand) aus AppData\Local\Blue Fire\Saved\SaveGames. Erz, Gesundheit, Ausdauer und Geisterplätze. Schließe zuerst das Spiel.
 
 SaveGame1_EE.sav (one file per slot) from AppData\\Local\\NoStraightRoads\\Saved\\SaveGames. Fans and Mini-Qwasas. Close the game first.
 = SaveGame1_EE.sav (eine Datei pro Spielstand) aus AppData\Local\NoStraightRoads\Saved\SaveGames. Fans und Mini-Qwasas. Schließe zuerst das Spiel.

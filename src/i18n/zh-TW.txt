@@ -804,6 +804,20 @@ Tick something and save; Lunais has it from then on. Only what you don't have ye
 
 # src/fmt/gvas_add.rs
 
+Tunics
+= 外衣
+
+Game screen: ore, health, stamina, spirit slots and items, and weapons, tunics, spirits and emotes to add
+= 遊戲畫面：礦石、生命、耐力、靈魂槽和物品，以及可新增的武器、外衣、靈魂和表情
+
+SaveGame1.sav (one file per slot) from AppData\\Local\\Blue Fire\\Saved\\SaveGames. Ore, health, stamina, spirit slots, what Umbra carries, and the weapons, tunics, spirits and emotes you can add. Close the game first.
+= AppData\Local\Blue Fire\Saved\SaveGames 中的 SaveGame1.sav（每個存檔位一個檔案）。礦石、生命、耐力、靈魂槽、安布拉攜帶的物品，以及可新增的武器、外衣、靈魂和表情。請先關閉遊戲。
+
+Tick something and save; Umbra has it from then on. Only what you don't have yet is listed.
+= 勾選後儲存，安布拉便會擁有它。只列出你還沒有的東西。
+
+# src/fmt/gvas_add.rs
+
 Equipped sword
 = 已裝備的劍
 
@@ -2369,9 +2383,6 @@ Game screen: money, supplies, oil, building materials, reputation and every hero
 Game screen: money, the day and every ingredient
 = 遊戲畫面：金錢、天數和每種食材
 
-Game screen: ore, health, stamina and spirit slots
-= 遊戲畫面：礦石、生命值、耐力和靈魂欄位
-
 Game screen: souls and fury
 = 遊戲畫面：靈魂和狂怒
 
@@ -2455,9 +2466,6 @@ Rounds loaded
 
 SaveGame.sav from AppData\\LocalLow\\Awesome Games Studio\\Fury Unleashed. Hero level, skill points, skill levels and totals. Close the game first.
 = AppData\LocalLow\Awesome Games Studio\Fury Unleashed 中的 SaveGame.sav。英雄等級、技能點、技能等級和累計資料。請先關閉遊戲。
-
-SaveGame1.sav (one file per slot) from AppData\\Local\\Blue Fire\\Saved\\SaveGames. Ore, health, stamina and spirit slots. Close the game first.
-= AppData\Local\Blue Fire\Saved\SaveGames 中的 SaveGame1.sav（每個存檔位一個檔案）。礦石、生命值、耐力和靈魂欄位。請先關閉遊戲。
 
 SaveGame1_EE.sav (one file per slot) from AppData\\Local\\NoStraightRoads\\Saved\\SaveGames. Fans and Mini-Qwasas. Close the game first.
 = AppData\Local\NoStraightRoads\Saved\SaveGames 中的 SaveGame1_EE.sav（每個存檔位一個檔案）。粉絲和迷你 Qwasa。請先關閉遊戲。

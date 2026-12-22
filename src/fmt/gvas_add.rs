@@ -283,6 +283,15 @@ const NAME_RULES: &[NameRule] = &[
             ("/Collectibles/CollectedAudiologs", tx("Audio logs"), super::gvas_items::GHOSTRUNNER_AUDIO_LOGS),
         ],
     },
+    NameRule {
+        class: "BlueFireSaveGame_C",
+        lists: &[
+            ("/PlayerEquipment/Weapons_18_409D783242E4CBDA66AAB6A252C7A317", tx("Weapons"), super::gvas_items::BLUE_FIRE_WEAPONS),
+            ("/PlayerEquipment/Tunics_19_8878CF744AF2806994F2E48778F1CC2D", tx("Tunics"), super::gvas_items::BLUE_FIRE_TUNICS),
+            ("/PlayerEquipment/SpecialEffects_6_F506303E4AEAD142AFC632B92A252F0A", tx("Spirits"), super::gvas_items::BLUE_FIRE_SPIRITS),
+            ("/Emotes", tx("Emotes"), super::gvas_items::BLUE_FIRE_EMOTES),
+        ],
+    },
 ];
 
 /// An id as its list holds it.

@@ -804,6 +804,20 @@ Tick something and save; Lunais has it from then on. Only what you don't have ye
 
 # src/fmt/gvas_add.rs
 
+Tunics
+= チュニック
+
+Game screen: ore, health, stamina, spirit slots and items, and weapons, tunics, spirits and emotes to add
+= ゲーム画面: 鉱石、体力、スタミナ、スピリットスロット、アイテム、追加できる武器・チュニック・スピリット・エモート
+
+SaveGame1.sav (one file per slot) from AppData\\Local\\Blue Fire\\Saved\\SaveGames. Ore, health, stamina, spirit slots, what Umbra carries, and the weapons, tunics, spirits and emotes you can add. Close the game first.
+= AppData\Local\Blue Fire\Saved\SaveGames の SaveGame1.sav（スロットごとに1ファイル）。鉱石、体力、スタミナ、スピリットスロット、アンブラの所持品、追加できる武器・チュニック・スピリット・エモート。先にゲームを終了してください。
+
+Tick something and save; Umbra has it from then on. Only what you don't have yet is listed.
+= 選んで保存すると、アンブラが持った状態になります。まだ持っていないものだけが並びます。
+
+# src/fmt/gvas_add.rs
+
 Equipped sword
 = 装備中の刀
 
@@ -2369,9 +2383,6 @@ Game screen: money, supplies, oil, building materials, reputation and every hero
 Game screen: money, the day and every ingredient
 = ゲーム画面：お金、日数、全食材
 
-Game screen: ore, health, stamina and spirit slots
-= ゲーム画面：鉱石、体力、スタミナ、スピリット枠
-
 Game screen: souls and fury
 = ゲーム画面：ソウルとフューリー
 
@@ -2455,9 +2466,6 @@ Rounds loaded
 
 SaveGame.sav from AppData\\LocalLow\\Awesome Games Studio\\Fury Unleashed. Hero level, skill points, skill levels and totals. Close the game first.
 = AppData\LocalLow\Awesome Games Studio\Fury Unleashed の SaveGame.sav。ヒーローレベル、スキルポイント、スキルレベル、累計。先にゲームを終了してください。
-
-SaveGame1.sav (one file per slot) from AppData\\Local\\Blue Fire\\Saved\\SaveGames. Ore, health, stamina and spirit slots. Close the game first.
-= AppData\Local\Blue Fire\Saved\SaveGames の SaveGame1.sav（スロットごとに1ファイル）。鉱石、体力、スタミナ、スピリット枠。先にゲームを終了してください。
 
 SaveGame1_EE.sav (one file per slot) from AppData\\Local\\NoStraightRoads\\Saved\\SaveGames. Fans and Mini-Qwasas. Close the game first.
 = AppData\Local\NoStraightRoads\Saved\SaveGames の SaveGame1_EE.sav（スロットごとに1ファイル）。ファンとミニクワサ。先にゲームを終了してください。
