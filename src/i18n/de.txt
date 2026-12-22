@@ -13749,9 +13749,6 @@ e.g. Smithing
 ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
 = ff13-NN.dat. Der Spielstand wird zum Bearbeiten entschlüsselt und beim Speichern wieder verschlüsselt. Gil geht bis 9.999.999, Gegenstände und Komponenten bis 99. LP, Stärke und Magie sind die eigenen Werte der Figur, ohne Waffen und Accessoires.
 
-Raises every component and catalyst you already have to 99, the most the game holds. Items and key items are left alone.
-= Hebt jede Komponente und jeden Katalysator, die du schon hast, auf 99 an, das Höchste, was das Spiel zulässt. Gegenstände und Schlüsselgegenstände bleiben unberührt.
-
 generalprogress.bepis in the save slot folder. Each weapon variant is 1 when owned and 0 when not; the level files (lvlNprogress.bepis) hold ranks and secrets.
 = generalprogress.bepis im Ordner des Spielstand-Slots. Jede Waffenvariante ist 1, wenn vorhanden, und 0, wenn nicht; die Level-Dateien (lvlNprogress.bepis) enthalten Ränge und Geheimnisse.
 
@@ -29154,9 +29151,6 @@ Game screen: gil, Ability Points, consumables and materials, and Max crafting ma
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again. Checked on public saves
 = Spielansicht: Gil, Story-Fortschritt und Triple-Triad-Rekord, Erfahrung, HP und Wertebonus der Gruppe, jede gespeicherte Magie, die Guardian Forces (Erfahrung, HP, erhalten), alle 198 Beutelplätze und die Menge jeder Triple-Triad-Karte. Die CRC des Spielstands wird neu geschrieben. An öffentlichen Spielständen geprüft
 
-Game screen: gil, each party member's CP, HP, strength and magic, and item and component counts with a Max crafting materials button. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves
-= Spielbildschirm: Gil, KP, LP, Stärke und Magie jedes Gruppenmitglieds sowie die Anzahl von Gegenständen und Komponenten mit der Schaltfläche „Handwerksmaterialien maximieren“. Der Spielstand wird entschlüsselt, bearbeitet und wieder verschlüsselt, die Prüfsumme neu geschrieben. An öffentlichen Spielständen geprüft
-
 Game screen: gold and coins, each party member's level, experience, HP, MP, SP, attributes, equipment and conditions, and the stock of every item, weapon, armor, accessory, mana egg and valuable. Checked on public saves
 = Spielansicht: Gold und Münzen, Level, Erfahrung, HP, MP, SP, Attribute, Ausrüstung und Zustände jedes Gruppenmitglieds sowie der Vorrat an jedem Gegenstand, jeder Waffe, Rüstung, jedem Accessoire, Mana-Ei und Wertgegenstand. An öffentlichen Spielständen geprüft
 
@@ -40998,6 +40992,60 @@ Magic and abilities
 Learn all magic
 = Alle Zauber lernen
 
+Pick a level for one you don't have to add it. If you have several of the same kind, the best one is shown.
+= Wähle für ein Stück, das du nicht hast, eine Stufe, um es hinzuzufügen. Hast du mehrere der gleichen Art, wird das beste angezeigt.
+
+Abilities of roles this character doesn't have yet are left out.
+= Fähigkeiten von Rollen, die diese Figur noch nicht hat, werden nicht aufgeführt.
+
+Sets every component and catalyst to 99, the most the game holds, and adds the ones you don't have. Items and key items are left alone.
+= Setzt jede Komponente und jeden Katalysator auf 99, das Höchste, was das Spiel zulässt, und fügt fehlende hinzu. Gegenstände und Schlüsselgegenstände bleiben unberührt.
+
+A save slot of KHBbSFM_WW.png (PC).
+= Ein Speicherplatz aus KHBbSFM_WW.png (PC).
+
+Pick a level for a command you don't have to add it to the command list, ready for a deck. A command that carries an ability can't be raised here, because reaching its top level in the game is what teaches the ability. If you have several of one command, the best one is shown.
+= Wähle für ein Kommando, das du nicht hast, eine Stufe, um es in die Kommandoliste aufzunehmen; von dort kommt es in ein Deck. Ein Kommando mit einer Fähigkeit lässt sich hier nicht steigern, denn erst das Erreichen der höchsten Stufe im Spiel lehrt die Fähigkeit. Hast du ein Kommando mehrfach, wird das beste gezeigt.
+
+KHBbSFM_WW.png (every slot in one file)
+= KHBbSFM_WW.png (alle Slots in einer Datei)
+
+Played as
+= Gespielt als
+
+Arena level
+= Arenastufe
+
+Arena medals
+= Arenamedaillen
+
+Attack commands
+= Angriffskommandos
+
+Magic commands
+= Magiekommandos
+
+Movement commands
+= Bewegungskommandos
+
+Defense and reprisal commands
+= Abwehr- und Konterkommandos
+
+Shotlocks
+= Zielschüsse
+
+Drive gauge bars
+= Balken der Drive-Leiste
+
+Summon level
+= Beschwörungsstufe
+
+Kingdom Hearts HD 1.5+2.5 ReMIX (PC): one save slot of the file. Close the game first; pick another slot from the archive's list.
+= Kingdom Hearts HD 1.5+2.5 ReMIX (PC): ein Speicherplatz der Datei. Schließe zuerst das Spiel; wähle einen anderen Platz aus der Liste des Archivs.
+
+Close the game first. Strength, magic and defense follow the level.
+= Zuerst das Spiel schließen. Stärke, Magie und Verteidigung richten sich nach der Stufe.
+
 A PC save (savedata.dat in one of the data folders).
 = Ein PC-Spielstand (savedata.dat in einem der data-Ordner).
 
@@ -42905,8 +42953,6 @@ Big sections show their first few thousand values; your own country is shown in 
 Binary (ironman) save: values are changed in place and the file stays a binary save. The game is likely to notice the edit and stop awarding achievements for this campaign.
 = Binärer (Ironman-)Spielstand: Werte werden direkt geändert, und die Datei bleibt ein binärer Spielstand. Das Spiel wird die Änderung wahrscheinlich bemerken und für diese Kampagne keine Erfolge mehr vergeben.
 
-Block checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. This works on saves you extract from your console (Checkpoint, JKSM) or from Citra-family emulators; Sun/Moon and Ultra Sun/Moon saves written back to a real 3DS may also need the game's signature block redone, which is only needed on hardware.
-= Blockprüfsummen werden automatisch korrigiert. Wird die Stufe eines Pokémon geändert, werden auch Erfahrung und Werte angepasst. Das funktioniert mit Spielständen, die du von deiner Konsole extrahiert hast (Checkpoint, JKSM), oder aus Emulatoren der Citra-Familie; Sonne/Mond- und Ultrasonne/Ultramond-Spielstände, die auf einen echten 3DS zurückgeschrieben werden, brauchen eventuell auch einen neuen Signaturblock, was nur auf Hardware nötig ist.
 
 Characters above the game's level cap, or with impossible XP, can fail to load or be rejected in online co-op.
 = Charaktere über der Stufengrenze des Spiels oder mit unmöglichen EP können eventuell nicht geladen oder im Online-Koop abgelehnt werden.
@@ -43001,8 +43047,6 @@ The game reads this to decide how to load the save. A wrong value can make it re
 The inventory could be read in more than one way, so its counts are shown but can't be changed.
 = Das Inventar ließ sich auf mehr als eine Weise lesen, daher werden die Mengen angezeigt, aber nicht geändert.
 
-The save's seal is rebuilt automatically. Changing a Pokémon's level also sets its experience and stats. Use the `main` file from your console (JKSV, Checkpoint) or from an emulator. Only items you already own are listed in the Scarlet / Violet bag.
-= Das Siegel des Spielstands wird automatisch neu erstellt. Wird die Stufe eines Pokémon geändert, werden auch Erfahrung und Werte angepasst. Nutze die Datei `main` von deiner Konsole (JKSV, Checkpoint) oder aus einem Emulator. In der Tasche von Karmesin / Purpur werden nur Gegenstände gelistet, die du schon besitzt.
 
 The world seed only matters for terrain the game hasn't made yet. Changing it won't redo explored areas, so new areas may not line up with them.
 = Der Welt-Seed gilt nur für Gelände, das das Spiel noch nicht erzeugt hat. Eine Änderung baut erkundete Gebiete nicht neu auf, sodass neue Gebiete nicht dazu passen könnten.
@@ -43065,8 +43109,6 @@ Big sections show their first few thousand values; your own country is shown in 
 Binary (ironman) save: values are changed in place and the file stays a binary save. The game is likely to notice the edit and stop awarding achievements for this campaign.
 = Binärer (Ironman-)Spielstand: Werte werden direkt geändert, und die Datei bleibt ein binärer Spielstand. Das Spiel wird die Änderung wahrscheinlich bemerken und für diese Kampagne keine Erfolge mehr vergeben.
 
-Block checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. This works on saves you extract from your console (Checkpoint, JKSM) or from Citra-family emulators; Sun/Moon and Ultra Sun/Moon saves written back to a real 3DS may also need the game's signature block redone, which is only needed on hardware.
-= Blockprüfsummen werden automatisch korrigiert. Wird die Stufe eines Pokémon geändert, werden auch Erfahrung und Werte angepasst. Das funktioniert mit Spielständen, die du von deiner Konsole extrahiert hast (Checkpoint, JKSM), oder aus Emulatoren der Citra-Familie; Sonne/Mond- und Ultrasonne/Ultramond-Spielstände, die auf einen echten 3DS zurückgeschrieben werden, brauchen eventuell auch einen neuen Signaturblock, was nur auf Hardware nötig ist.
 
 Characters above the game's level cap, or with impossible XP, can fail to load or be rejected in online co-op.
 = Charaktere über der Stufengrenze des Spiels oder mit unmöglichen EP können eventuell nicht geladen oder im Online-Koop abgelehnt werden.
@@ -43161,8 +43203,6 @@ The game reads this to decide how to load the save. A wrong value can make it re
 The inventory could be read in more than one way, so its counts are shown but can't be changed.
 = Das Inventar ließ sich auf mehr als eine Weise lesen, daher werden die Mengen angezeigt, aber nicht geändert.
 
-The save's seal is rebuilt automatically. Changing a Pokémon's level also sets its experience and stats. Use the `main` file from your console (JKSV, Checkpoint) or from an emulator. Only items you already own are listed in the Scarlet / Violet bag.
-= Das Siegel des Spielstands wird automatisch neu erstellt. Wird die Stufe eines Pokémon geändert, werden auch Erfahrung und Werte angepasst. Nutze die Datei `main` von deiner Konsole (JKSV, Checkpoint) oder aus einem Emulator. In der Tasche von Karmesin / Purpur werden nur Gegenstände gelistet, die du schon besitzt.
 
 The world seed only matters for terrain the game hasn't made yet. Changing it won't redo explored areas, so new areas may not line up with them.
 = Der Welt-Seed gilt nur für Gelände, das das Spiel noch nicht erzeugt hat. Eine Änderung baut erkundete Gebiete nicht neu auf, sodass neue Gebiete nicht dazu passen könnten.
@@ -43483,3 +43523,72 @@ Naninovel
 
 Twine
 = Twine
+
+Checksums and the signature are redone automatically. Changing a Pokémon's level also sets its experience and stats. Use the file you export from your console (Checkpoint, JKSM, JKSV) or from an emulator.
+= Prüfsummen und Signatur werden automatisch neu berechnet. Wird das Level eines Pokémon geändert, passen sich auch Erfahrung und Statuswerte an. Nimm die Datei, die du von der Konsole (Checkpoint, JKSM, JKSV) oder aus einem Emulator exportierst.
+
+Not seen
+= Nicht gesehen
+
+Effort levels
+= Motivationslevel
+
+Dynamax Level
+= Dynamax-Level
+
+Gigantamax
+= Gigadynamax
+
+Tera Type
+= Tera-Typ
+
+Alpha
+= Elite
+
+Hyper Training
+= Spezialtraining
+
+Satchel
+= Beutel
+
+Picnic ingredients
+= Picknickzutaten
+
+All badges
+= Alle Orden
+
+Gives you every gym badge you don't have yet.
+= Gibt dir jeden Orden, der dir noch fehlt.
+
+Heal the party
+= Team heilen
+
+Restores the HP of every Pokémon in the party.
+= Füllt die KP aller Pokémon im Team auf.
+
+Raises every IV of the Pokémon in the party to its limit.
+= Erhöht alle DV der Pokémon im Team auf das Maximum.
+
+Pokédex: see all
+= Pokédex: alle gesehen
+
+Marks every Pokémon in the Pokédex you haven't met as seen.
+= Markiert jedes Pokémon im Pokédex, dem du noch nicht begegnet bist, als gesehen.
+
+Pokédex: catch all
+= Pokédex: alle gefangen
+
+Marks every Pokémon in the Pokédex as caught.
+= Markiert jedes Pokémon im Pokédex als gefangen.
+
+{0} of {2} seen, {1} caught
+= {0} von {2} gesehen, {1} gefangen
+
+You have caught them all.
+= Du hast alle gefangen.
+
+To add an item you don't have, type its name in the filter and set how many you want.
+= Um ein Item hinzuzufügen, das du nicht hast, gib seinen Namen in den Filter ein und lege die Anzahl fest.
+
+Pokédex
+= Pokédex

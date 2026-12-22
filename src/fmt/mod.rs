@@ -323,6 +323,7 @@ pub mod dead_rising;
 pub mod ff12;
 mod ff12_tables;
 pub mod ff13;
+mod ff13_gear;
 pub mod ff13_tables;
 pub mod ffr;
 mod persona;
@@ -367,6 +368,8 @@ pub mod kh1;
 pub mod khpng;
 pub mod crash;
 pub mod kh2;
+pub mod khbbs;
+pub mod khbbs_commands;
 pub mod sm64;
 pub mod botw;
 pub mod totk;
@@ -519,7 +522,10 @@ pub mod pokemon12;
 pub mod pkm;
 pub mod pkm_3ds;
 pub mod pkm_lgpe;
+pub mod pkm_bdsp;
+pub mod pkm_dex;
 pub mod pkm_nds;
+pub mod pkm_rules;
 pub mod pkm_switch;
 pub mod pokemon3;
 #[cfg(not(target_arch = "wasm32"))]
@@ -622,6 +628,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if deadspace2::looks(d) {
         if let Ok(t) = deadspace2::parse(d) {
+            return Some(t);
+        }
+    }
+    if khbbs::looks(d) {
+        if let Ok(t) = khbbs::parse(d) {
             return Some(t);
         }
     }
@@ -928,6 +939,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if pkm_switch::looks(d) {
         if let Ok(t) = pkm_switch::parse(d) {
+            return Some(t);
+        }
+    }
+    if pkm_bdsp::looks(d) {
+        if let Ok(t) = pkm_bdsp::parse(d) {
             return Some(t);
         }
     }
