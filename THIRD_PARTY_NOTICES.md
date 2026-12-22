@@ -227,6 +227,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [game-tools-collection (Paper Mario: The Thousand-Year Door save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [game-tools-collection (Super Mario RPG save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [DQ11_NS (Dragon Quest XI S save key and field positions)](https://github.com/turtle-insect/DQ11_NS) | turtle-insect | GPL-3.0 |
+| [KH-Save-Editor (Birth by Sleep save layout, command and ability names, used for `src/fmt/khbbs.rs` and `src/fmt/khbbs_commands.rs`)](https://github.com/kikeprime/KH-Save-Editor) | kikeprime | facts only (offsets, ids and names), credited |
 | [YS8 (Ys VIII save layout)](https://github.com/turtle-insect/YS8) | turtle-insect | GPL-3.0 |
 | [Ys8SaveEditor (Ys VIII item ids, names and kinds, used for `src/fmt/ys8_items.rs`)](https://github.com/hsuanpai/Ys8SaveEditor) | hsuanpai | facts only (ids and names), credited |
 | [Yggdrasil modding resource (Dragon Quest XI S item ids and names, used for `src/fmt/dq11_items.rs`)](https://sites.google.com/view/dqxi-commands) | Yggdrasil contributors | facts only (ids and names), credited |

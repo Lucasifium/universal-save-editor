@@ -40858,6 +40858,51 @@ Magic and abilities
 Learn all magic
 = Выучить всю магию
 
+A save slot of KHBbSFM_WW.png (PC).
+= Слот из KHBbSFM_WW.png (ПК).
+
+Pick a level for a command you don't have to add it to the command list, ready for a deck. A command that carries an ability can't be raised here, because reaching its top level in the game is what teaches the ability. If you have several of one command, the best one is shown.
+= Выберите уровень для команды, которой у вас нет, и она появится в списке команд; оттуда её можно положить в колоду. Команду со способностью здесь повысить нельзя: способность изучается, когда команда достигает высшего уровня в игре. Если одинаковых команд несколько, показана лучшая.
+
+KHBbSFM_WW.png (every slot in one file)
+= KHBbSFM_WW.png (все слоты в одном файле)
+
+Played as
+= Играет за
+
+Arena level
+= Уровень арены
+
+Arena medals
+= Медали арены
+
+Attack commands
+= Команды атаки
+
+Magic commands
+= Команды магии
+
+Movement commands
+= Команды движения
+
+Defense and reprisal commands
+= Команды защиты и контратаки
+
+Shotlocks
+= Шотлоки
+
+Drive gauge bars
+= Деления шкалы Drive
+
+Summon level
+= Уровень призыва
+
+Kingdom Hearts HD 1.5+2.5 ReMIX (PC): one save slot of the file. Close the game first; pick another slot from the archive's list.
+= Kingdom Hearts HD 1.5+2.5 ReMIX (PC): один слот файла. Сначала закройте игру; другой слот выберите в списке архива.
+
+Close the game first. Strength, magic and defense follow the level.
+= Сначала закройте игру. Сила, магия и защита зависят от уровня.
+
 A PC save (savedata.dat in one of the data folders).
 = Сохранение с ПК (savedata.dat в одной из папок data).
 

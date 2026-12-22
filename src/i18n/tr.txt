@@ -40858,6 +40858,51 @@ Magic and abilities
 Learn all magic
 = Tüm büyüleri öğren
 
+A save slot of KHBbSFM_WW.png (PC).
+= KHBbSFM_WW.png dosyasının bir kayıt yuvası (PC).
+
+Pick a level for a command you don't have to add it to the command list, ready for a deck. A command that carries an ability can't be raised here, because reaching its top level in the game is what teaches the ability. If you have several of one command, the best one is shown.
+= Sahip olmadığınız bir komut için seviye seçin; komut listesine eklenir ve desteye konabilir. Yetenek taşıyan bir komut burada yükseltilemez, çünkü yetenek oyunda en yüksek seviyeye ulaşınca öğrenilir. Aynı komuttan birkaç tane varsa en iyisi gösterilir.
+
+KHBbSFM_WW.png (every slot in one file)
+= KHBbSFM_WW.png (tüm yuvalar tek dosyada)
+
+Played as
+= Oynanan karakter
+
+Arena level
+= Arena seviyesi
+
+Arena medals
+= Arena madalyaları
+
+Attack commands
+= Saldırı komutları
+
+Magic commands
+= Büyü komutları
+
+Movement commands
+= Hareket komutları
+
+Defense and reprisal commands
+= Savunma ve karşı saldırı komutları
+
+Shotlocks
+= Shotlock'lar
+
+Drive gauge bars
+= Drive göstergesi çubukları
+
+Summon level
+= Çağırma seviyesi
+
+Kingdom Hearts HD 1.5+2.5 ReMIX (PC): one save slot of the file. Close the game first; pick another slot from the archive's list.
+= Kingdom Hearts HD 1.5+2.5 ReMIX (PC): dosyanın bir kayıt yuvası. Önce oyunu kapatın; başka bir yuvayı arşivin listesinden seçin.
+
+Close the game first. Strength, magic and defense follow the level.
+= Önce oyunu kapatın. Güç, büyü ve savunma seviyeye bağlıdır.
+
 A PC save (savedata.dat in one of the data folders).
 = Bir PC kaydı (data klasörlerinden birindeki savedata.dat).
 

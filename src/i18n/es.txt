@@ -40859,6 +40859,51 @@ Magic and abilities
 Learn all magic
 = Aprender toda la magia
 
+A save slot of KHBbSFM_WW.png (PC).
+= Una ranura de KHBbSFM_WW.png (PC).
+
+Pick a level for a command you don't have to add it to the command list, ready for a deck. A command that carries an ability can't be raised here, because reaching its top level in the game is what teaches the ability. If you have several of one command, the best one is shown.
+= Elige un nivel para un comando que no tengas y se añadirá a la lista de comandos, listo para un mazo. Un comando con una habilidad no se puede subir aquí, porque la habilidad se aprende al alcanzar su nivel máximo en el juego. Si tienes varios iguales, se muestra el mejor.
+
+KHBbSFM_WW.png (every slot in one file)
+= KHBbSFM_WW.png (todas las ranuras en un archivo)
+
+Played as
+= Personaje jugado
+
+Arena level
+= Nivel de arena
+
+Arena medals
+= Medallas de la arena
+
+Attack commands
+= Comandos de ataque
+
+Magic commands
+= Comandos de magia
+
+Movement commands
+= Comandos de movimiento
+
+Defense and reprisal commands
+= Comandos de defensa y contraataque
+
+Shotlocks
+= Disparos múltiples
+
+Drive gauge bars
+= Barras del indicador Drive
+
+Summon level
+= Nivel de invocación
+
+Kingdom Hearts HD 1.5+2.5 ReMIX (PC): one save slot of the file. Close the game first; pick another slot from the archive's list.
+= Kingdom Hearts HD 1.5+2.5 ReMIX (PC): una ranura del archivo. Cierra primero el juego; elige otra ranura en la lista del paquete.
+
+Close the game first. Strength, magic and defense follow the level.
+= Cierra primero el juego. La fuerza, la magia y la defensa dependen del nivel.
+
 A PC save (savedata.dat in one of the data folders).
 = Una partida de PC (savedata.dat en una de las carpetas data).
 

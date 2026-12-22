@@ -40848,6 +40848,51 @@ Magic and abilities
 Learn all magic
 = 魔法をすべて習得
 
+A save slot of KHBbSFM_WW.png (PC).
+= KHBbSFM_WW.png のセーブスロット1つ（PC）。
+
+Pick a level for a command you don't have to add it to the command list, ready for a deck. A command that carries an ability can't be raised here, because reaching its top level in the game is what teaches the ability. If you have several of one command, the best one is shown.
+= 持っていないコマンドのレベルを選ぶと、コマンド一覧に加わり、デッキに組み込めます。アビリティ付きのコマンドはここでは上げられません。ゲーム内で最大レベルにするとアビリティを覚えるためです。同じコマンドが複数ある場合は、一番良いものを表示します。
+
+KHBbSFM_WW.png (every slot in one file)
+= KHBbSFM_WW.png (すべてのスロットが 1 ファイルに入っています)
+
+Played as
+= 使用キャラクター
+
+Arena level
+= アリーナレベル
+
+Arena medals
+= アリーナメダル
+
+Attack commands
+= アタックコマンド
+
+Magic commands
+= マジックコマンド
+
+Movement commands
+= 移動コマンド
+
+Defense and reprisal commands
+= 防御・反撃コマンド
+
+Shotlocks
+= シュートロック
+
+Drive gauge bars
+= ドライヴゲージの数
+
+Summon level
+= 召喚レベル
+
+Kingdom Hearts HD 1.5+2.5 ReMIX (PC): one save slot of the file. Close the game first; pick another slot from the archive's list.
+= Kingdom Hearts HD 1.5+2.5 ReMIX（PC）：ファイル内のセーブスロット1つです。先にゲームを閉じてください。別のスロットはアーカイブの一覧から選びます。
+
+Close the game first. Strength, magic and defense follow the level.
+= 先にゲームを閉じてください。攻撃力、魔力、防御力はレベルで決まります。
+
 A PC save (savedata.dat in one of the data folders).
 = PC版のセーブ（data フォルダー内の savedata.dat）。
 
