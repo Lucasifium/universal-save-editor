@@ -622,7 +622,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (61)</summary>
+<summary><strong>S</strong> (62)</summary>
 
 | Game | Screen |
 |---|---|
@@ -639,6 +639,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Schedule I | One screen per save file: *Money* (bank balance, net worth, lifetime earnings, weekly deposits), *Rank* (rank, tier, XP), *Time* (days, time of day, play time) and *Game* (organisation name, seed, console). Cash you carry is in the player's own files and isn't covered. |
 | Scrapnaut | *Scrapnaut*: health, hunger, oxygen, and technology, alchemy, blacksmithing and management points. |
 | Sea of Stars | *Party*: the party's level, total experience, gold and deaths, from `SOS_SaveSlotN.sos`. |
+| Secret of Mana (2018) | *Party*: money, each hero's experience, HP and MP, the healing items, and weapon and magic skills, from `slot_01.sav` and the other slots. |
 | Sekiro | Sen, Attack Power, carried Spirit Emblems, skill points to spend, skill experience (points earned and total experience shown), Vitality and Posture. Items, key items and storage as grids with an item picker and quantity. A *Max upgrade materials* button sets the nine prosthetic materials to the 99 you can hold. Skills, prosthetic tools and the New Game+ cycle. |
 | Shadow Warrior 2 | *Lo Wang*: level, experience, money, crystal points, perk points, health, mana, rage and every kind of ammunition. Weapons and upgrades are in the Tree. |
 | Shadow Warrior 3 | *Lo Wang*: health, and the loaded and carried ammunition of every weapon. |

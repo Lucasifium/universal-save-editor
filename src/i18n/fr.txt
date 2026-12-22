@@ -43235,6 +43235,39 @@ Magic and abilities
 Learn all magic
 = Apprendre toute la magie
 
+Randi
+= Randi
+
+Primm
+= Primm
+
+Popoi
+= Popoi
+
+slot_01.sav and the other slots in Documents\\My Games\\Secret of Mana. Money, the party, items, and weapon and magic skills.
+= slot_01.sav et les autres sauvegardes dans Documents\My Games\Secret of Mana. Argent, équipe, objets, et maîtrise des armes et de la magie.
+
+Game screen: money, each hero's experience, HP and MP, the healing items, and the weapon and magic skills
+= Écran de jeu : argent, expérience, PV et PM de chaque héros, objets de soin, et maîtrise des armes et de la magie
+
+Weapon skills (100 per level)
+= Maîtrise des armes (100 par niveau)
+
+Magic (100 per level)
+= Magie (100 par niveau)
+
+Royal Jam
+= Gelée royale
+
+Faerie Walnut
+= Noix de fée
+
+Medical Herb
+= Herbe médicinale
+
+Cup of Wishes
+= Coupe des vœux
+
 SAVE.BIN from AppData\\Local\\FF4A (the 3D version on PC). It holds the saves of every tale; pick one to edit its gil, party and items.
 = SAVE.BIN dans AppData\Local\FF4A (la version 3D sur PC). Il contient les sauvegardes de tous les récits. Choisissez-en une pour modifier ses gils, son équipe et ses objets.
 

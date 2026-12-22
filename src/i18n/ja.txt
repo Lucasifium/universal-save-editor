@@ -43224,6 +43224,39 @@ Magic and abilities
 Learn all magic
 = 魔法をすべて習得
 
+Randi
+= ランディ
+
+Primm
+= プリム
+
+Popoi
+= ポポイ
+
+slot_01.sav and the other slots in Documents\\My Games\\Secret of Mana. Money, the party, items, and weapon and magic skills.
+= Documents\My Games\Secret of Mana の slot_01.sav などのセーブ。お金、パーティ、アイテム、武器と魔法の熟練度。
+
+Game screen: money, each hero's experience, HP and MP, the healing items, and the weapon and magic skills
+= ゲーム画面: お金、各キャラクターの経験値・HP・MP、回復アイテム、武器と魔法の熟練度
+
+Weapon skills (100 per level)
+= 武器の熟練度 (1レベル = 100)
+
+Magic (100 per level)
+= 魔法 (1レベル = 100)
+
+Royal Jam
+= ローヤルゼリー
+
+Faerie Walnut
+= ようせいのくるみ
+
+Medical Herb
+= 薬草
+
+Cup of Wishes
+= てんしのせいはい
+
 SAVE.BIN from AppData\\Local\\FF4A (the 3D version on PC). It holds the saves of every tale; pick one to edit its gil, party and items.
 = AppData\Local\FF4A の SAVE.BIN (PC の 3D 版)。各編のセーブがすべて入っています。1つ選ぶと、ギル、パーティ、アイテムを編集できます。
 

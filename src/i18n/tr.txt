@@ -43234,6 +43234,39 @@ Magic and abilities
 Learn all magic
 = Tüm büyüleri öğren
 
+Randi
+= Randi
+
+Primm
+= Primm
+
+Popoi
+= Popoi
+
+slot_01.sav and the other slots in Documents\\My Games\\Secret of Mana. Money, the party, items, and weapon and magic skills.
+= Belgeler\My Games\Secret of Mana içindeki slot_01.sav ve diğer kayıtlar. Para, grup, eşyalar ile silah ve büyü becerileri.
+
+Game screen: money, each hero's experience, HP and MP, the healing items, and the weapon and magic skills
+= Oyun ekranı: para, her kahramanın deneyimi, HP ve MP değerleri, iyileştirme eşyaları ile silah ve büyü becerileri
+
+Weapon skills (100 per level)
+= Silah becerileri (seviye başına 100)
+
+Magic (100 per level)
+= Büyü (seviye başına 100)
+
+Royal Jam
+= Arı sütü
+
+Faerie Walnut
+= Peri cevizi
+
+Medical Herb
+= Şifalı ot
+
+Cup of Wishes
+= Dilek kupası
+
 SAVE.BIN from AppData\\Local\\FF4A (the 3D version on PC). It holds the saves of every tale; pick one to edit its gil, party and items.
 = AppData\Local\FF4A içindeki SAVE.BIN (PC için 3B sürüm). Tüm hikâyelerin kayıtlarını içerir. Gil, grup ve eşyaları düzenlemek için birini seçin.
 

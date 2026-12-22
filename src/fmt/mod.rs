@@ -421,6 +421,7 @@ pub mod ff6snes;
 pub mod chronotrigger;
 pub mod secretofmana;
 pub mod ff4ay;
+pub mod som2018;
 pub mod ff4ay_items;
 pub mod mysticquest;
 pub mod oracle;
@@ -1589,6 +1590,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if saofb::looks(d) {
         if let Ok(t) = saofb::parse(d) {
+            return Some(t);
+        }
+    }
+    if som2018::looks(d) {
+        if let Ok(t) = som2018::parse(d) {
             return Some(t);
         }
     }

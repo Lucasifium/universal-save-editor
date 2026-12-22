@@ -127,6 +127,30 @@ pub const FF4AY: Spec = Spec {
     tables: &[],
 };
 
+// ------------------------------------------------------------------ Secret of Mana (2018)
+
+pub const SOM2018: Spec = Spec {
+    name: "Secret of Mana (2018)",
+    tab: "Party",
+    accent: (90, 170, 90),
+    kind: Some(crate::fmt::som2018::KIND),
+    markers: &["/Game/Money"],
+    subtitle: tx("slot_01.sav and the other slots in Documents\\My Games\\Secret of Mana. Money, the party, items, and weapon and magic skills."),
+    tiles: &[(tx("Money"), "/Game/Money")],
+    sections: &[
+    Section { title: tx("Items"), rows: &[
+        (tx("Candy"), "/Items/Candy"), (tx("Chocolate"), "/Items/Chocolate"), (tx("Royal Jam"), "/Items/Royal Jam"),
+        (tx("Faerie Walnut"), "/Items/Faerie Walnut"), (tx("Medical Herb"), "/Items/Medical Herb"), (tx("Cup of Wishes"), "/Items/Cup of Wishes"),
+    ] },
+    ],
+    lists: &[],
+    tables: &[
+    Table { title: tx("Party"), path: "/Party", name: &[], cols: &[(tx("Level"), "/Level"), (tx("Experience"), "/Experience"), (tx("HP"), "/HP"), (tx("MP"), "/MP")], only: &[], names: &[] },
+    Table { title: tx("Weapon skills (100 per level)"), path: "/Weapons", name: &[], cols: &[(tx("Weapon level"), "/Level"), ("Randi", "/Randi"), ("Primm", "/Primm"), ("Popoi", "/Popoi")], only: &[], names: &[] },
+    Table { title: tx("Magic (100 per level)"), path: "/Magic", name: &[], cols: &[("Primm", "/Primm"), ("Popoi", "/Popoi")], only: &[], names: &[] },
+    ],
+};
+
 // ------------------------------------------------------------------ Single Player Tarkov (SPT)
 
 pub const SPT: Spec = Spec {

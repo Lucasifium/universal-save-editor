@@ -43228,6 +43228,39 @@ Magic and abilities
 Learn all magic
 = 学会全部魔法
 
+Randi
+= 兰迪
+
+Primm
+= 普利姆
+
+Popoi
+= 波波伊
+
+slot_01.sav and the other slots in Documents\\My Games\\Secret of Mana. Money, the party, items, and weapon and magic skills.
+= Documents\My Games\Secret of Mana 中的 slot_01.sav 等存档。金钱、队伍、物品，以及武器和魔法熟练度。
+
+Game screen: money, each hero's experience, HP and MP, the healing items, and the weapon and magic skills
+= 游戏界面：金钱、每名主角的经验、HP和MP、恢复物品，以及武器和魔法熟练度
+
+Weapon skills (100 per level)
+= 武器熟练度（每级 100）
+
+Magic (100 per level)
+= 魔法（每级 100）
+
+Royal Jam
+= 蜂王浆
+
+Faerie Walnut
+= 妖精核桃
+
+Medical Herb
+= 药草
+
+Cup of Wishes
+= 天使圣杯
+
 SAVE.BIN from AppData\\Local\\FF4A (the 3D version on PC). It holds the saves of every tale; pick one to edit its gil, party and items.
 = AppData\Local\FF4A 中的 SAVE.BIN（PC 的 3D 版）。其中包含所有篇章的存档。选择一个即可编辑其金币、队伍和物品。
 

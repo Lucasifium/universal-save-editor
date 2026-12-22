@@ -43239,6 +43239,39 @@ Magic and abilities
 Learn all magic
 = 모든 마법 습득
 
+Randi
+= 랜디
+
+Primm
+= 프림
+
+Popoi
+= 포포이
+
+slot_01.sav and the other slots in Documents\\My Games\\Secret of Mana. Money, the party, items, and weapon and magic skills.
+= Documents\My Games\Secret of Mana의 slot_01.sav 등 세이브. 돈, 파티, 아이템, 무기와 마법 숙련도.
+
+Game screen: money, each hero's experience, HP and MP, the healing items, and the weapon and magic skills
+= 게임 화면: 돈, 영웅별 경험치·HP·MP, 회복 아이템, 무기와 마법 숙련도
+
+Weapon skills (100 per level)
+= 무기 숙련도 (레벨당 100)
+
+Magic (100 per level)
+= 마법 (레벨당 100)
+
+Royal Jam
+= 로열 젤리
+
+Faerie Walnut
+= 요정의 호두
+
+Medical Herb
+= 약초
+
+Cup of Wishes
+= 천사의 성배
+
 SAVE.BIN from AppData\\Local\\FF4A (the 3D version on PC). It holds the saves of every tale; pick one to edit its gil, party and items.
 = AppData\Local\FF4A의 SAVE.BIN(PC용 3D 버전). 모든 이야기의 세이브가 들어 있습니다. 하나를 골라 길, 파티, 아이템을 편집하세요.
 
