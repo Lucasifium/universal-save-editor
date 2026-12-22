@@ -270,11 +270,8 @@ Save, then load the save in your game. In the browser version, keep a copy of th
 What else it does
 = Qué más hace
 
-How games are checked
-= Cómo se comprueban los juegos
-
-{0} game screens have been tried on real saves from public collections: opened, changed, written and read back.
-= {0} pantallas de juegos se han probado con partidas reales de colecciones públicas: abiertas, modificadas, guardadas y vueltas a leer.
+Did it work for you?
+= ¿Te ha funcionado?
 
 When you try an edit in your game, the form at the end of that game's page lets you tell us whether it worked.
 = Cuando pruebes un cambio en tu juego, el formulario al final de la página de ese juego te permite decirnos si funcionó.
