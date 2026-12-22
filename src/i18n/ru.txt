@@ -747,6 +747,32 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# src/game_ui/dyson_sphere.rs
+
+Depot {0}
+= Склад {0}
+
+Depots
+= Склады
+
+Depots are in the order they were built, planet by planet. Empty depots and logistics stations aren't listed.
+= Склады идут в порядке постройки, планета за планетой. Пустые склады и логистические станции не показаны.
+
+Depots in use
+= Занятые склады
+
+Dyson Sphere Program
+= Dyson Sphere Program
+
+Raises the ores, ingots and components already in your inventory and in every depot to a full stack each, 100 or 200 for most. Buildings, fuel rods, ammo, matrices and Dark Fog drops are left alone.
+= Доводит руду, слитки и компоненты, которые уже есть в инвентаре и на складах, до полной стопки, обычно 100 или 200. Постройки, топливные стержни, боеприпасы, матрицы и добыча Тёмного тумана не меняются.
+
+Soil pile
+= Грунт
+
+Game screen: the soil pile and the amount of every stack in the inventory and in every depot. Any item can be added to a free inventory slot by name, and Max crafting materials fills the ores, ingots and components
+= Экран игры: грунт и количество в каждой стопке в инвентаре и на каждом складе. Любой предмет можно добавить по названию в свободную ячейку, а кнопка заполняет руду, слитки и компоненты
+
 # src/game_ui/enshrouded.rs
 
 Add a full stack

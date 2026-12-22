@@ -4310,6 +4310,7 @@ dependencies = [
  "lzma-rust2",
  "lzokay-native",
  "md-5",
+ "memchr",
  "num-bigint",
  "num-integer",
  "p256",

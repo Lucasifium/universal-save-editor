@@ -747,6 +747,32 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Procurar de novo nos discos
 
+# src/game_ui/dyson_sphere.rs
+
+Depot {0}
+= Depósito {0}
+
+Depots
+= Depósitos
+
+Depots are in the order they were built, planet by planet. Empty depots and logistics stations aren't listed.
+= Os depósitos estão na ordem em que foram construídos, planeta por planeta. Depósitos vazios e estações logísticas não aparecem.
+
+Depots in use
+= Depósitos em uso
+
+Dyson Sphere Program
+= Dyson Sphere Program
+
+Raises the ores, ingots and components already in your inventory and in every depot to a full stack each, 100 or 200 for most. Buildings, fuel rods, ammo, matrices and Dark Fog drops are left alone.
+= Aumenta os minérios, lingotes e componentes que já estão no inventário e em cada depósito para uma pilha cheia, 100 ou 200 na maioria. Construções, barras de combustível, munição, matrizes e itens da Névoa Negra ficam como estão.
+
+Soil pile
+= Terra
+
+Game screen: the soil pile and the amount of every stack in the inventory and in every depot. Any item can be added to a free inventory slot by name, and Max crafting materials fills the ores, ingots and components
+= Tela do jogo: a terra e a quantidade de cada pilha no inventário e em cada depósito. Qualquer item pode ser adicionado pelo nome a um espaço livre, e um botão enche minérios, lingotes e componentes
+
 # src/game_ui/enshrouded.rs
 
 Add a full stack

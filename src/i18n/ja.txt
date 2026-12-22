@@ -747,6 +747,32 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# src/game_ui/dyson_sphere.rs
+
+Depot {0}
+= 倉庫{0}
+
+Depots
+= 倉庫
+
+Depots are in the order they were built, planet by planet. Empty depots and logistics stations aren't listed.
+= 倉庫は惑星ごとに建てた順に並びます。空の倉庫と物流ステーションは表示されません。
+
+Depots in use
+= 使用中の倉庫
+
+Dyson Sphere Program
+= Dyson Sphere Program
+
+Raises the ores, ingots and components already in your inventory and in every depot to a full stack each, 100 or 200 for most. Buildings, fuel rods, ammo, matrices and Dark Fog drops are left alone.
+= 所持品とすべての倉庫にある鉱石、インゴット、部品をそれぞれ1スタックの上限（ほとんどは100か200）まで増やします。建物、燃料棒、弾薬、マトリックス、ダークフォグの戦利品は変わりません。
+
+Soil pile
+= 土砂
+
+Game screen: the soil pile and the amount of every stack in the inventory and in every depot. Any item can be added to a free inventory slot by name, and Max crafting materials fills the ores, ingots and components
+= ゲーム画面：土砂の量と、所持品とすべての倉庫にある各スタックの数。空きスロットに好きなアイテムを名前で追加でき、鉱石、インゴット、部品を最大にするボタンもあります
+
 # src/game_ui/enshrouded.rs
 
 Add a full stack

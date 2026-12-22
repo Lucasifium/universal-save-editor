@@ -747,6 +747,32 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# src/game_ui/dyson_sphere.rs
+
+Depot {0}
+= Depo {0}
+
+Depots
+= Depolar
+
+Depots are in the order they were built, planet by planet. Empty depots and logistics stations aren't listed.
+= Depolar gezegen gezegen yapılış sırasıyla listelenir. Boş depolar ve lojistik istasyonları gösterilmez.
+
+Depots in use
+= Kullanılan depolar
+
+Dyson Sphere Program
+= Dyson Sphere Program
+
+Raises the ores, ingots and components already in your inventory and in every depot to a full stack each, 100 or 200 for most. Buildings, fuel rods, ammo, matrices and Dark Fog drops are left alone.
+= Envanterindeki ve depolardaki cevherleri, külçeleri ve bileşenleri birer tam yığına çıkarır, çoğu için 100 veya 200. Binalara, yakıt çubuklarına, cephaneye, matrislere ve Kara Sis ganimetlerine dokunmaz.
+
+Soil pile
+= Toprak
+
+Game screen: the soil pile and the amount of every stack in the inventory and in every depot. Any item can be added to a free inventory slot by name, and Max crafting materials fills the ores, ingots and components
+= Oyun ekranı: toprak ve envanterdeki ve her depodaki yığınların miktarı. Boş bir envanter yuvasına adıyla herhangi bir eşya eklenebilir, bir düğme de cevherleri, külçeleri ve bileşenleri doldurur
+
 # src/game_ui/enshrouded.rs
 
 Add a full stack

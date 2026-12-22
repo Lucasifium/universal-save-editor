@@ -747,6 +747,32 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# src/game_ui/dyson_sphere.rs
+
+Depot {0}
+= 창고 {0}
+
+Depots
+= 창고
+
+Depots are in the order they were built, planet by planet. Empty depots and logistics stations aren't listed.
+= 창고는 행성별로 지은 순서대로 나옵니다. 빈 창고와 물류 스테이션은 나오지 않습니다.
+
+Depots in use
+= 사용 중인 창고
+
+Dyson Sphere Program
+= Dyson Sphere Program
+
+Raises the ores, ingots and components already in your inventory and in every depot to a full stack each, 100 or 200 for most. Buildings, fuel rods, ammo, matrices and Dark Fog drops are left alone.
+= 소지품과 모든 창고에 이미 있는 광석, 주괴, 부품을 각각 한 묶음 가득(대부분 100 또는 200) 채웁니다. 건물, 연료봉, 탄약, 매트릭스, 다크 포그 전리품은 그대로 둡니다.
+
+Soil pile
+= 토사
+
+Game screen: the soil pile and the amount of every stack in the inventory and in every depot. Any item can be added to a free inventory slot by name, and Max crafting materials fills the ores, ingots and components
+= 게임 화면: 토사와 소지품 및 모든 창고의 묶음 수량. 빈 칸에 원하는 아이템을 이름으로 추가할 수 있고, 광석, 주괴, 부품을 최대로 채우는 버튼도 있습니다
+
 # src/game_ui/enshrouded.rs
 
 Add a full stack

@@ -747,6 +747,32 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Przeszukaj dyski ponownie
 
+# src/game_ui/dyson_sphere.rs
+
+Depot {0}
+= Magazyn {0}
+
+Depots
+= Magazyny
+
+Depots are in the order they were built, planet by planet. Empty depots and logistics stations aren't listed.
+= Magazyny są w kolejności budowy, planeta po planecie. Puste magazyny i stacje logistyczne nie są wymienione.
+
+Depots in use
+= Używane magazyny
+
+Dyson Sphere Program
+= Dyson Sphere Program
+
+Raises the ores, ingots and components already in your inventory and in every depot to a full stack each, 100 or 200 for most. Buildings, fuel rods, ammo, matrices and Dark Fog drops are left alone.
+= Uzupełnia rudy, sztabki i komponenty, które są już w ekwipunku i w magazynach, do pełnego stosu, zwykle 100 lub 200. Budynki, pręty paliwowe, amunicja, matryce i łupy z Mrocznej Mgły pozostają bez zmian.
+
+Soil pile
+= Ziemia
+
+Game screen: the soil pile and the amount of every stack in the inventory and in every depot. Any item can be added to a free inventory slot by name, and Max crafting materials fills the ores, ingots and components
+= Ekran gry: ziemia oraz ilość każdego stosu w ekwipunku i w każdym magazynie. Do wolnego miejsca można dodać dowolny przedmiot po nazwie, a przycisk uzupełnia rudy, sztabki i komponenty
+
 # src/game_ui/enshrouded.rs
 
 Add a full stack

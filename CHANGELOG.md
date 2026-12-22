@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Dyson Sphere Program: new screen for the soil pile, your inventory and every depot. Any item can be added by name, with a Max crafting materials button.
 - Enshrouded: new screen for the character's level, gear upgrades and durability, and the items carried. Materials, food, potions and ammo can be added by name.
 - Palworld: edit gold, materials, food and ammo in every inventory and storage of a world, with a Max crafting materials button.
 - Satisfactory: add materials to empty slots of your inventory and storage containers.

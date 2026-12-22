@@ -21,6 +21,10 @@ const BLOCK_HEAD: usize = 14;
 /// Far more than any character block unpacks to.
 const LIMIT: u64 = 16 << 20;
 const LEVEL_AT: usize = 58;
+/// Far more blocks, bytes in a name and skills than the game writes.
+const MOST_BLOCKS: usize = 64;
+const MOST_NAME: usize = 64;
+const MOST_SKILLS: usize = 2000;
 
 struct Item {
     id: u32,
@@ -90,12 +94,16 @@ fn blocks(d: &[u8]) -> Option<Vec<Block<'_>>> {
     }
     let table = u32_at(d, 40)? as usize + 40;
     let n = u32_at(d, 44)? as usize;
+    if n > MOST_BLOCKS {
+        return None;
+    }
     let part = |at: usize, len: usize| d.get(at..at.checked_add(len)?);
     part(table, n.checked_mul(20)?)?;
     let (mut out, mut next) = (vec![], HEAD);
     for i in 0..n {
         let e = table + 20 * i;
-        let name = std::str::from_utf8(part(e.checked_add(u32_at(d, e)? as usize)?, u32_at(d, e + 4)? as usize)?).ok()?;
+        let len = Some(u32_at(d, e + 4)? as usize).filter(|n| *n <= MOST_NAME)?;
+        let name = std::str::from_utf8(part(e.checked_add(u32_at(d, e)? as usize)?, len)?).ok()?;
         let at = u32_at(d, e + 8)? as usize;
         let raw = part(at, u32_at(d, e + 12)? as usize)?;
         if at != next || raw.len() < BLOCK_HEAD || !raw.starts_with(b"S2BH") {
@@ -227,7 +235,7 @@ struct Character {
 
 fn character(d: &[u8]) -> Option<Character> {
     let mut at = LEVEL_AT + 8;
-    let n = u32_at(d, at)? as usize;
+    let n = Some(u32_at(d, at)? as usize).filter(|n| *n <= MOST_SKILLS)?;
     at += 4;
     let end = at.checked_add(n.checked_mul(5)?)?;
     let skills = d.get(at..end)?.chunks_exact(5).map(|s| u32::from_le_bytes([s[0], s[1], s[2], s[3]])).collect();
@@ -337,7 +345,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let level = i64::from(u32_at(&inner, LEVEL_AT).unwrap_or(0));
     b.ranged(&["Character", "Level"], LEVEL_AT, Kind::U32, 1, TOP_LEVEL.max(level));
     b.info(&["Character", "Experience"], u32_at(&inner, LEVEL_AT + 4).unwrap_or(0));
-    for (n, name) in c.skills.iter().filter_map(|id| skill(*id)).enumerate() {
+    // The same skill can sit on several nodes of the tree.
+    let skills: std::collections::BTreeSet<&str> = c.skills.iter().filter_map(|id| skill(*id)).collect();
+    for (n, name) in skills.into_iter().enumerate() {
         b.info(&["Skills", &(n + 1).to_string()], name);
     }
     for (n, e) in c.worn.iter().filter(|e| e.count > 0).enumerate() {

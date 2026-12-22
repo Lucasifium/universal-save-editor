@@ -38,6 +38,7 @@ mod lego;
 mod octopath;
 mod palworld;
 mod enshrouded;
+mod dyson_sphere;
 mod paradox;
 mod oni_map;
 mod pathfinder;
@@ -190,6 +191,7 @@ pub enum Game {
     RimWorld,
     Subnautica,
     Enshrouded,
+    DysonSphere,
     OxygenNotIncluded,
     GreenHell,
     ReSlot,
@@ -318,6 +320,7 @@ impl Game {
             Game::Repo => "R.E.P.O.",
             Game::Subnautica => "Subnautica",
             Game::Enshrouded => "Enshrouded",
+            Game::DysonSphere => "Dyson Sphere Program",
             Game::DarkestDungeon2 => "Darkest Dungeon II",
             Game::GreenHell => "Green Hell",
             Game::X4 => "X4: Foundations",
@@ -413,7 +416,7 @@ impl Game {
             Game::DeadRising | Game::DeadRising2 => crate::i18n::tx("Survivor"),
             Game::LegoBatman => crate::i18n::tx("Studs"),
             Game::PlanetCrafter => crate::i18n::tx("Terraformer"),
-            Game::Satisfactory => crate::i18n::tx("Factory"),
+            Game::Satisfactory | Game::DysonSphere => crate::i18n::tx("Factory"),
             Game::FfResonance => crate::i18n::tx("Party"),
             Game::Ff16 => crate::i18n::tx("Clive"),
             Game::Simple(i) => simple::tab_label(i),
@@ -523,6 +526,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         "Valheim character" => Game::Valheim,
         crate::fmt::subnautica::KIND => Game::Subnautica,
         crate::fmt::enshrouded::KIND => Game::Enshrouded,
+        crate::fmt::dyson_sphere::KIND => Game::DysonSphere,
         crate::fmt::starbound::KIND_PLAYER => Game::Starbound,
         crate::fmt::fos::KIND => Game::Fallout3Nv,
         crate::fmt::nier::KIND => Game::Nier,
@@ -906,6 +910,7 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::Onimusha => dashboards::onimusha(ui, cx),
         Game::RimWorld => dashboards::rimworld(ui, cx),
         Game::Enshrouded => enshrouded::show(ui, cx),
+        Game::DysonSphere => dyson_sphere::show(ui, cx),
         Game::Subnautica if cx.get("/Player").is_some() => survival::subnautica(ui, cx),
         Game::Subnautica => dashboards::subnautica(ui, cx),
         Game::OxygenNotIncluded => dashboards::oxygen_not_included(ui, cx),

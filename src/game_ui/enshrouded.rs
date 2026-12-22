@@ -76,10 +76,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
 }
 
 fn skills(ui: &mut Ui, cx: &mut GameCtx) {
-    // The same skill can sit on several nodes of the tree.
-    let mut list: Vec<String> = rows(cx, "/Skills").iter().filter_map(|p| cx.text(p)).collect();
-    list.sort();
-    list.dedup();
+    let list: Vec<String> = rows(cx, "/Skills").iter().filter_map(|p| cx.text(p)).collect();
     if list.is_empty() {
         return;
     }

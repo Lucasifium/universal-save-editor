@@ -747,6 +747,32 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜索驱动器
 
+# src/game_ui/dyson_sphere.rs
+
+Depot {0}
+= 储物仓 {0}
+
+Depots
+= 储物仓
+
+Depots are in the order they were built, planet by planet. Empty depots and logistics stations aren't listed.
+= 储物仓按星球和建造顺序排列。空储物仓和物流运输站不列出。
+
+Depots in use
+= 使用中的储物仓
+
+Dyson Sphere Program
+= Dyson Sphere Program
+
+Raises the ores, ingots and components already in your inventory and in every depot to a full stack each, 100 or 200 for most. Buildings, fuel rods, ammo, matrices and Dark Fog drops are left alone.
+= 将物品栏和所有储物仓中已有的矿石、金属块和组件各补满一组，大多数为 100 或 200。建筑、燃料棒、弹药、矩阵和黑雾掉落物保持不变。
+
+Soil pile
+= 沙土
+
+Game screen: the soil pile and the amount of every stack in the inventory and in every depot. Any item can be added to a free inventory slot by name, and Max crafting materials fills the ores, ingots and components
+= 游戏界面：沙土数量，以及物品栏和每个储物仓中每组物品的数量。可按名称向空格添加任意物品，并可一键补满矿石、金属块和组件
+
 # src/game_ui/enshrouded.rs
 
 Add a full stack

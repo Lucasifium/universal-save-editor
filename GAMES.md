@@ -124,7 +124,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>D</strong> (55)</summary>
+<summary><strong>D</strong> (56)</summary>
 
 | Game | Screen |
 |---|---|
@@ -183,6 +183,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Dynasty Warriors 4 Hyper | *Officers*: the difficulty, each officer's playable flag, life, Musou, attack, defense, experience and weapon experience, and the level of every item (or whether you own it). |
 | Dynasty Warriors 7: Xtreme Legends Definitive Edition | *Army*: gold and each officer's health, attack, defense, power, speed and skill points. |
 | Dynasty Warriors 8: Xtreme Legends Complete Edition | *Resources*: gold, gems, facility and weapon materials. *Officers*: each of the 82 officers' attack, defence and health, and the four weapon-compatibility star ratings. |
+| Dyson Sphere Program | *Factory*: soil pile, and the amount of every stack in your inventory and in every depot, up to a full stack. Add any item to a free inventory slot by name, and fill your ores, ingots and components with **Max crafting materials**. Opens `.dsv` saves from version 0.9.27 on. |
 
 </details>
 

@@ -514,6 +514,7 @@ pub mod gdt;
 pub mod starbound;
 pub mod subnautica;
 pub mod enshrouded;
+pub mod dyson_sphere;
 pub mod terraria;
 pub mod terraria_world;
 pub mod tomlf;
@@ -1941,6 +1942,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if subnautica::looks(d) {
         if let Ok(t) = subnautica::parse(d) {
+            return Some(t);
+        }
+    }
+    if dyson_sphere::looks(d) {
+        if let Ok(t) = dyson_sphere::parse(d) {
             return Some(t);
         }
     }

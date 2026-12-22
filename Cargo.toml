@@ -69,6 +69,7 @@ pbkdf2 = { version = "0.12", default-features = false, features = ["hmac"] }
 hmac = "0.12"
 md-5 = "0.10"
 # Valheim characters end with a SHA-512 of their data.
+memchr = "2"
 sha2 = "0.10"
 # Resident Evil 4 (2023) checks each block of its save with SHA3-256.
 sha3 = "0.10"
