@@ -62,6 +62,8 @@ pub enum Shape {
     Map,
     /// An object of records keyed by id, each holding its count under `qty_key`.
     Records { qty_key: &'static str },
+    /// An object of numbered slots, each naming its item under `id_key` with the count under `qty_key`.
+    Slots { id_key: &'static str, qty_key: &'static str },
     /// An array of text ids, one per thing owned (`["RB01", "RB04"]`), shown as ticks by name
     /// (see `owned.rs`). `free` are the ids the screen may add or take out; any other owned id
     /// (a story or quest item) is shown only. `keep` are pointers of arrays (what is worn) whose
@@ -94,7 +96,7 @@ pub struct List {
 }
 
 /// Max buttons of tables: `(game screen, table title, the table's rows read as a list)`.
-const TABLE_MAX: &[(&str, &str, List)] = &[("Moonlighter", "Backpack", specs::MOONLIGHTER_BACKPACK)];
+const TABLE_MAX: &[(&str, &str, List)] = &[("Moonlighter", "Backpack", specs::MOONLIGHTER_BACKPACK), ("Final Fantasy VIII", "Items in the bag", ps_specs::FF8_BAG)];
 
 /// An array of objects shown as a table, one row each (dwellers, party members…).
 pub struct Table {
@@ -459,6 +461,11 @@ fn entries(cx: &GameCtx, l: &List) -> Vec<(String, String)> {
             .iter()
             .filter(|(_, v)| v.get(*qty_key).is_some_and(|n| n.is_number()))
             .map(|(k, _)| (k.clone(), format!("{}/{}/{}", l_path, crate::json_view::pointer_escape(k), crate::json_view::pointer_escape(qty_key))))
+            .collect(),
+        (Shape::Slots { id_key, qty_key }, Value::Object(m)) => m
+            .iter()
+            .filter(|(_, v)| v.get(*qty_key).is_some_and(|n| n.is_number()))
+            .filter_map(|(k, v)| Some((v.get(*id_key)?.as_str()?.to_string(), format!("{}/{}/{}", l_path, crate::json_view::pointer_escape(k), crate::json_view::pointer_escape(qty_key)))))
             .collect(),
         _ => vec![],
     }
@@ -1454,6 +1461,8 @@ pub(crate) mod tests {
         let slot = |name: &str, n: i64| json!({"prefabName": "ItemStack", "name": name, "quantity": n, "enchantmentLevel": 0});
         let will = json!({"gameSlot": {"willInventory": [slot("Iron Bar", 3), slot("Hardened Steel", 1), slot("HP Potion I", 2), slot("", 0), slot("Wires", 10)]}});
         assert_eq!(run(&will, &TABLE_MAX[0].2), vec![("/gameSlot/willInventory/0/quantity".to_string(), 10), ("/gameSlot/willInventory/1/quantity".to_string(), 5)]);
+        let bag = json!({"Inventory": {"Slot 1": {"Item": "Screw", "Quantity": 7}, "Slot 2": {"Item": "Potion", "Quantity": 3}, "Slot 3": {"Item": "Steel Pipe", "Quantity": 100}}});
+        assert_eq!(run(&bag, &TABLE_MAX[1].2), vec![("/Inventory/Slot 1/Quantity".to_string(), 100)]);
         let vs = json!({"Backpack": {"slot 1: gearbag": 1, "bag 1 slot 2: ingot-copper": 3, "bag 1 slot 3: stick": 57, "bag 2 slot 1: bread-flax-perfect": 2}});
         let l = all().iter().find(|s| s.name == "Vintage Story").unwrap().lists.iter().find(|l| l.title == "Backpack").unwrap();
         assert_eq!(run(&vs, l), vec![("/Backpack/bag 1 slot 2: ingot-copper".to_string(), 16), ("/Backpack/bag 1 slot 3: stick".to_string(), 64)]);

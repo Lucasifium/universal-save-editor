@@ -126,6 +126,7 @@
 - Noita: every spell in your wands and bag shows by name. Swap it for another, make it always cast or give it unlimited uses, and change what your flasks and pouches hold.
 - Rogue Legacy 2: new screen for gold, ore, aether, the Living Safe, the heir's class, weapon, talent, spell and traits, New Game Plus and the house rules.
 - Horizon Zero Dawn, RimWorld, Core Keeper, Graveyard Keeper, Don't Starve Together, Vintage Story and Moonlighter have a Max crafting materials button. It fills the materials you already own to a full stack in that game.
+- Persona 5 Royal, Pokémon Scarlet, Violet and Legends: Arceus, Final Fantasy VIII, Golden Sun: The Lost Age and Hollow Knight: Silksong have the Max crafting materials button too.
 - RimWorld: stacks of devilstrand, smokeleaf leaves and psychoid leaves now show under Other resources.
 
 ## 0.9.15

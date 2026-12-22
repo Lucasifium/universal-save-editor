@@ -43932,3 +43932,30 @@ Next to a fireplace (2)
 
 Next to a fireplace (3)
 = Рядом с камином (3)
+
+Scarlet and Violet: raises every TM material from the base game, and the DLC ones you already hold, to 999. Gimmighoul Coins are left alone. Legends: Arceus: raises the Apricorns, Tumblestones, Iron Chunks, plants and other crafting materials in your satchel to 999. Berries, treasures and finished items are left alone.
+= Scarlet и Violet: поднимает до 999 все материалы для TM из основной игры и те материалы из DLC, которые у вас уже есть. Монеты Гиммигула не меняются. Legends: Arceus: поднимает до 999 априкорны, камни, куски железа, растения и другие материалы для крафта в вашей сумке. Ягоды, сокровища и готовые предметы не меняются.
+
+Raises the parts the junk shop uses to remodel weapons (screws, steel pipes, stones, fangs, fins and the rest), where you already have some, to 100, the most the bag holds of one item. Everything else in the bag is left alone.
+= Поднимает до 100 (больше одного предмета в сумку не помещается) детали, из которых в лавке старьёвщика переделывают оружие: винты, стальные трубы, камни, клыки, плавники и прочее, если они у вас уже есть. Остальное в сумке не меняется.
+
+Raises the metals, stones and hides the blacksmith in Yallam forges into gear, for everyone in this file's party, to 30, the most one character carries of an item. Only materials somebody already holds are raised. Rusty weapons, herbs and everything else are left alone.
+= Поднимает до 30 (больше одного предмета персонаж не носит) металлы, камни и шкуры, из которых кузнец в Яллами куёт снаряжение, для всего отряда из этого файла. Увеличиваются только материалы, которые у кого-то уже есть. Ржавое оружие, травы и всё остальное не меняются.
+
+Fills Hornet's shell shards, used to craft and repair tools, to the most she can carry: 400, plus 100 for each tool pouch upgrade (800 with all four). Rosaries, Craftmetal and quest items are left alone.
+= Пополняет Shell Shards Хорнет, из которых делают и чинят инструменты, до максимума: 400 и ещё по 100 за каждое улучшение сумки для инструментов (800 со всеми четырьмя). Rosaries, Craftmetal и предметы заданий не меняются.
+
+Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, tools and items; decrypted and encrypted again on save. Has a Max crafting materials button.
+= Экран игры: чётки, осколки раковин, маски, шёлк, игла, способности, гербы, инструменты и предметы; расшифровывается и снова шифруется при сохранении. Есть кнопка «Максимум материалов для крафта».
+
+Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again. Checked on public saves. Has a Max crafting materials button
+= Экран игры: gil, прогресс сюжета и рекорд Triple Triad, опыт, HP и бонусы к характеристикам отряда, каждая имеющаяся магия, Guardian Forces (опыт, HP, получены ли), все 198 слотов сумки и количество каждой карты Triple Triad. CRC сохранения переписывается. Проверено на публичных сохранениях. Есть кнопка «Максимум материалов для крафта»
+
+Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves. Has a Max crafting materials button
+= Экран игры: гил, прогресс сюжета и счёт Triple Triad, опыт, HP и бонусы к характеристикам группы, вся имеющаяся магия, Guardian Forces, сумка и карты Triple Triad (также сохранения PC-версии 2000 года). Сохранение распаковывается и запаковывается заново, а его CRC записывается снова. Проверено на публичных сохранениях. Есть кнопка «Максимум материалов для крафта»
+
+Raises the eleven materials infiltration tools are made of (Silk Yarn, Tin Clasp, Plant Balm, Liquid Mercury and the rest) to 99, the most you can carry of an item. Tools, treasures and key items are left alone.
+= Поднимает до 99 (больше одного предмета унести нельзя) одиннадцать материалов для инструментов проникновения (Silk Yarn, Tin Clasp, Plant Balm, Liquid Mercury и остальные). Инструменты, сокровища и ключевые предметы не меняются.
+
+Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium. Has a Max crafting materials button
+= Экран игры: деньги, социальные качества, ранги конфидантов и количество каждого предмета по названию, а также HP, SP, уровень, опыт, характеристики, черта и навыки Персон Джокера и каждого члена команды. Добавляйте Персон в пустые ячейки Джокера и записывайте любую в компендиум. Есть кнопка «Максимум материалов для крафта»

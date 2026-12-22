@@ -43932,3 +43932,30 @@ Next to a fireplace (2)
 
 Next to a fireplace (3)
 = Bir şöminenin yanında (3)
+
+Scarlet and Violet: raises every TM material from the base game, and the DLC ones you already hold, to 999. Gimmighoul Coins are left alone. Legends: Arceus: raises the Apricorns, Tumblestones, Iron Chunks, plants and other crafting materials in your satchel to 999. Berries, treasures and finished items are left alone.
+= Scarlet ve Violet: ana oyundaki tüm TM malzemelerini ve elinizde bulunan DLC malzemelerini 999'a çıkarır. Gimmighoul paraları olduğu gibi kalır. Legends: Arceus: çantanızdaki Apricorn'ları, taşları, demir parçalarını, bitkileri ve diğer üretim malzemelerini 999'a çıkarır. Meyveler, hazineler ve bitmiş eşyalar olduğu gibi kalır.
+
+Raises the parts the junk shop uses to remodel weapons (screws, steel pipes, stones, fangs, fins and the rest), where you already have some, to 100, the most the bag holds of one item. Everything else in the bag is left alone.
+= Hurdacının silahları yenilerken kullandığı parçalardan (vidalar, çelik borular, taşlar, dişler, yüzgeçler ve diğerleri) elinizde bulunanları, çantanın bir eşyadan alabildiği en yüksek sayı olan 100'e çıkarır. Çantadaki diğer her şey olduğu gibi kalır.
+
+Raises the metals, stones and hides the blacksmith in Yallam forges into gear, for everyone in this file's party, to 30, the most one character carries of an item. Only materials somebody already holds are raised. Rusty weapons, herbs and everything else are left alone.
+= Yallam'daki demircinin ekipmana dönüştürdüğü metalleri, taşları ve postları bu dosyadaki tüm grup için bir karakterin aynı eşyadan taşıyabildiği en yüksek sayı olan 30'a çıkarır. Yalnızca birinin zaten taşıdığı malzemeler artar. Paslı silahlar, otlar ve diğer her şey olduğu gibi kalır.
+
+Fills Hornet's shell shards, used to craft and repair tools, to the most she can carry: 400, plus 100 for each tool pouch upgrade (800 with all four). Rosaries, Craftmetal and quest items are left alone.
+= Hornet'in alet yapıp onarmakta kullandığı kabuk parçalarını taşıyabileceği en yüksek sayıya tamamlar: 400, her alet kesesi geliştirmesi için 100 daha (dördüyle 800). Tespihler, Craftmetal ve görev eşyaları olduğu gibi kalır.
+
+Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, tools and items; decrypted and encrypted again on save. Has a Max crafting materials button.
+= Oyun ekranı: tespihler, kabuk parçaları, maskeler, ipek, iğne, yetenekler, armalar, aletler ve eşyalar; kaydederken şifresi çözülür ve yeniden şifrelenir. "Üretim malzemelerini en üste çıkar" düğmesiyle.
+
+Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again. Checked on public saves. Has a Max crafting materials button
+= Oyun ekranı: gil, hikâye ilerlemesi ve Triple Triad rekoru, partinin deneyimi, HP'si ve istatistik bonusları, stoktaki her büyü, Guardian Force'lar (deneyim, HP, edinilen), tüm 198 çanta slotu ve her Triple Triad kartının miktarı. Kaydın CRC'si yeniden yazılır. Herkese açık kayıtlarda denetlendi. "Üretim malzemelerini en üste çıkar" düğmesiyle
+
+Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves. Has a Max crafting materials button
+= Oyun ekranı: gil, hikâye ilerlemesi ve Triple Triad kaydı, grubun deneyimi, HP'si ve istatistik bonusları, depolanmış tüm büyüler, Guardian Force'lar, çanta ve Triple Triad kartları (2000 PC sürümünün kayıtları da). Kayıt açılıp yeniden paketlenir ve CRC değeri yeniden yazılır. Herkese açık kayıtlarda denendi. "Üretim malzemelerini en üste çıkar" düğmesiyle
+
+Raises the eleven materials infiltration tools are made of (Silk Yarn, Tin Clasp, Plant Balm, Liquid Mercury and the rest) to 99, the most you can carry of an item. Tools, treasures and key items are left alone.
+= Sızma araçlarının yapıldığı on bir malzemeyi (Silk Yarn, Tin Clasp, Plant Balm, Liquid Mercury ve diğerleri) bir eşyadan taşıyabileceğiniz en yüksek sayı olan 99'a çıkarır. Araçlar, hazineler ve anahtar eşyalar olduğu gibi kalır.
+
+Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium. Has a Max crafting materials button
+= Oyun ekranı: para, sosyal nitelikler, sırdaş rütbeleri ve adıyla her eşyanın sayısı ile Joker'in ve her ekip üyesinin Persona'larının HP, SP, seviye, deneyim, istatistik, özellik ve yetenekleri. Joker'in boş yuvalarına Persona ekleyin ve dilediğinizi rehbere kaydedin. "Üretim malzemelerini en üste çıkar" düğmesiyle
