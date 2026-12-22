@@ -747,6 +747,194 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# data/games, indies 13
+
+*.vfs (one file per save, named after it) from <game folder>\\Profiles\\<profile>\\Saves. Resources, the items in storage and the experience of every soldier. Close the game first.
+= <게임 설치 폴더>\Profiles\<프로필>\Saves의 *.vfs(저장마다 파일 하나, 이름은 저장 이름과 같음). 자원, 창고의 아이템, 모든 병사의 경험치. 먼저 게임을 종료하세요.
+
+*.vfs (one file per save, named after it) from <game folder>\\Profiles\\<profile>\\Saves. Stats and experience of every soldier, and the items in storage. Close the game first.
+= <게임 설치 폴더>\Profiles\<프로필>\Saves의 *.vfs(저장마다 파일 하나, 이름은 저장 이름과 같음). 모든 병사의 능력치와 경험치, 창고의 아이템. 먼저 게임을 종료하세요.
+
+<save> (one file per save, named after it) from <game folder>\\SAVE. Money, doubloons, reputation, health, skills, attributes, the ship, its crew and cargo. Close the game first.
+= <게임 설치 폴더>\SAVE의 <저장이름>(저장마다 파일 하나, 이름은 저장 이름과 같음). 돈, 더블룬, 평판, 체력, 스킬, 능력치, 배와 선원과 화물. 먼저 게임을 종료하세요.
+
+<save> (one file per save, named after it) from <game folder>\\SAVE. Money, level, reputation, health, skills, attributes, the ship, its crew and cargo. Close the game first.
+= <게임 설치 폴더>\SAVE의 <저장이름>(저장마다 파일 하나, 이름은 저장 이름과 같음). 돈, 레벨, 평판, 체력, 스킬, 능력치, 배와 선원과 화물. 먼저 게임을 종료하세요.
+
+<save> (one file per save, named after it) from <game folder>\\SAVE. Money, level, reputation, skill points, all ten skills, the ship and its cargo. Close the game first.
+= <게임 설치 폴더>\SAVE의 <저장이름>(저장마다 파일 하나, 이름은 저장 이름과 같음). 돈, 레벨, 평판, 스킬 포인트, 스킬 10종, 배와 화물. 먼저 게임을 종료하세요.
+
+<save> (one file per save, named after it) from <game folder>\\SAVE. Money, level, skill points, all eleven skills, the ship and its cargo. Close the game first.
+= <게임 설치 폴더>\SAVE의 <저장이름>(저장마다 파일 하나, 이름은 저장 이름과 같음). 돈, 레벨, 스킬 포인트, 스킬 11종, 배와 화물. 먼저 게임을 종료하세요.
+
+Ale
+= 에일
+
+Bottles of rum
+= 럼주 병
+
+Bricks
+= 벽돌
+
+Cannonballs
+= 포탄
+
+Cannoneers' experience
+= 포수 경험치
+
+Cannons
+= 대포
+
+Chain shot
+= 사슬탄
+
+Cinnamon
+= 계피
+
+Clothes
+= 의류
+
+Commerce
+= 상술
+
+Copra
+= 코프라
+
+Cotton
+= 목화
+
+Crew morale
+= 선원 사기
+
+Ebony
+= 흑단
+
+Elixirs
+= 엘릭서
+
+Fencing
+= 검술
+
+Game screen: money and points
+= 게임 화면: 돈과 포인트
+
+Game screen: money, doubloons, reputation, health, skills, attributes, the ship, its crew and cargo
+= 게임 화면: 돈, 더블룬, 평판, 체력, 스킬, 능력치, 배와 선원과 화물
+
+Game screen: money, level, reputation, health, skills, attributes, the ship, its crew and cargo
+= 게임 화면: 돈, 레벨, 평판, 체력, 스킬, 능력치, 배와 선원과 화물
+
+Game screen: money, level, reputation, skill points, all ten skills, the ship and its cargo
+= 게임 화면: 돈, 레벨, 평판, 스킬 포인트, 스킬 10종, 배와 화물
+
+Game screen: money, level, skill points, all eleven skills, the ship and its cargo
+= 게임 화면: 돈, 레벨, 스킬 포인트, 스킬 11종, 배와 화물
+
+Game screen: money, skill points, level-ups and totals
+= 게임 화면: 돈, 스킬 포인트, 레벨 업 횟수, 누적 기록
+
+Game screen: resources, the items in storage and the experience of every soldier
+= 게임 화면: 자원, 창고의 아이템, 모든 병사의 경험치
+
+Game screen: stats and experience of every soldier, and the items in storage
+= 게임 화면: 모든 병사의 능력치와 경험치, 창고의 아이템
+
+Grapeshot
+= 산탄
+
+Grappling
+= 백병전
+
+Gunpowder
+= 화약
+
+Level-ups
+= 레벨 업 횟수
+
+Mahogany
+= 마호가니
+
+Medium weapons
+= 중형 무기
+
+Mixtures
+= 혼합 약
+
+Paprika
+= 파프리카
+
+Personal ability points
+= 개인 능력 포인트
+
+Planks
+= 널빤지
+
+Repair
+= 수리
+
+Resources (cyborgs)
+= 자원(사이보그)
+
+Resources (humans)
+= 자원(인간)
+
+Resources (psionics)
+= 자원(초능력자)
+
+Ropes
+= 밧줄
+
+Rum
+= 럼주
+
+Sailcloth
+= 돛천
+
+Sailing
+= 항해술
+
+Sailors' experience
+= 선원 경험치
+
+Sails
+= 돛
+
+Sandalwood
+= 백단향
+
+Ship ability points
+= 선박 능력 포인트
+
+Ship silk
+= 선박용 비단
+
+Ships boarded
+= 나포한 배
+
+Soldiers' experience
+= 병사 경험치
+
+Story stage
+= 이야기 단계
+
+Sugar
+= 설탕
+
+Tobacco
+= 담배
+
+Wheat
+= 밀
+
+Wine
+= 와인
+
+profile1.xml from <game folder>\\Profile. Money and points. Close the game first.
+= <게임 설치 폴더>\Profile의 profile1.xml. 돈과 포인트. 먼저 게임을 종료하세요.
+
+save0000 (one folder per slot) from <game folder>\\Save. Money, skill points, level-ups and totals. Close the game first.
+= <게임 설치 폴더>\Save의 save0000(슬롯마다 폴더 하나). 돈, 스킬 포인트, 레벨 업 횟수, 누적 기록. 먼저 게임을 종료하세요.
+
 # data/games, indies 12
 
 Game screen: condition, hunger, thirst, fatigue and cold, skill points, and the amounts of materials, ammo and medicine in the backpack

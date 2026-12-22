@@ -1,0 +1,24 @@
+name = "Swashbucklers: Blue vs. Grey"
+tab = "Captain"
+accent = [80, 110, 180]
+kind = "Swashbucklers: Blue vs. Grey save"
+markers = ["/Money"]
+subtitle = '''save0000 (one folder per slot) from <game folder>\Save. Money, skill points, level-ups and totals. Close the game first.'''
+tiles = [
+    ["Money", "/Money"],
+    ["Skill points", "/Skill points"],
+    ["Day", "/Day"],
+]
+
+[[sections]]
+title = "Captain"
+rows = [
+    ["Money", "/Money"],
+    ["Skill points", "/Skill points"],
+    ["Level-ups", "/Level-ups"],
+    ["Ships boarded", "/Ships boarded"],
+    ["Kills", "/Kills"],
+    ["Day", "/Day"],
+    ["Story stage", "/Story stage"],
+    ["Chapter", "/Chapter"],
+]

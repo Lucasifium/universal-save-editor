@@ -1,0 +1,100 @@
+name = "Age of Pirates: Caribbean Tales"
+tab = "Captain"
+accent = [70, 130, 190]
+kind = "Age of Pirates: Caribbean Tales save"
+markers = ["/Captain/Money"]
+subtitle = '''<save> (one file per save, named after it) from <game folder>\SAVE. Money, level, skill points, all eleven skills, the ship and its cargo. Close the game first.'''
+tiles = [
+    ["Money", "/Captain/Money"],
+    ["Level", "/Captain/Level"],
+    ["Health", "/Captain/Health"],
+]
+
+[[sections]]
+title = "Captain"
+rows = [
+    ["Money", "/Captain/Money"],
+    ["Level", "/Captain/Level"],
+    ["Experience", "/Captain/Experience"],
+    ["Reputation", "/Captain/Reputation"],
+    ["Health", "/Captain/Health"],
+    ["Skill points", "/Captain/Skill points"],
+    ["Ability points", "/Captain/Ability points"],
+]
+
+[[sections]]
+title = "Skills"
+rows = [
+    ["Leadership", "/Skills/Leadership"],
+    ["Fencing", "/Skills/Fencing"],
+    ["Pistols", "/Skills/Pistols"],
+    ["Sailing", "/Skills/Sailing"],
+    ["Accuracy", "/Skills/Accuracy"],
+    ["Cannons", "/Skills/Cannons"],
+    ["Grappling", "/Skills/Grappling"],
+    ["Repair", "/Skills/Repair"],
+    ["Defense", "/Skills/Defense"],
+    ["Commerce", "/Skills/Commerce"],
+    ["Luck", "/Skills/Luck"],
+]
+
+[[sections]]
+title = "Ship"
+rows = [
+    ["Hull", "/Ship/Hull"],
+    ["Sails", "/Ship/Sails"],
+    ["Crew", "/Ship/Crew"],
+    ["Crew morale", "/Ship/Crew morale"],
+]
+
+[[sections]]
+title = "Cargo"
+rows = [
+    ["Cannonballs", "/Cargo/Cannonballs"],
+    ["Grapeshot", "/Cargo/Grapeshot"],
+    ["Chain shot", "/Cargo/Chain shot"],
+    ["Bombs", "/Cargo/Bombs"],
+    ["Gunpowder", "/Cargo/Gunpowder"],
+    ["Weapons", "/Cargo/Weapons"],
+    ["Food", "/Cargo/Food"],
+    ["Medicine", "/Cargo/Medicine"],
+    ["Sailcloth", "/Cargo/Sailcloth"],
+    ["Planks", "/Cargo/Planks"],
+    ["Bricks", "/Cargo/Bricks"],
+    ["Ropes", "/Cargo/Ropes"],
+    ["Ship silk", "/Cargo/Ship silk"],
+    ["Chocolate", "/Cargo/Chocolate"],
+    ["Coffee", "/Cargo/Coffee"],
+    ["Tobacco", "/Cargo/Tobacco"],
+    ["Sugar", "/Cargo/Sugar"],
+    ["Wheat", "/Cargo/Wheat"],
+    ["Wine", "/Cargo/Wine"],
+    ["Rum", "/Cargo/Rum"],
+    ["Ale", "/Cargo/Ale"],
+    ["Cotton", "/Cargo/Cotton"],
+    ["Linen", "/Cargo/Linen"],
+    ["Leather", "/Cargo/Leather"],
+    ["Silk", "/Cargo/Silk"],
+    ["Clothes", "/Cargo/Clothes"],
+    ["Ebony", "/Cargo/Ebony"],
+    ["Mahogany", "/Cargo/Mahogany"],
+    ["Sandalwood", "/Cargo/Sandalwood"],
+    ["Cinnamon", "/Cargo/Cinnamon"],
+    ["Copra", "/Cargo/Copra"],
+    ["Paprika", "/Cargo/Paprika"],
+    ["Fruit", "/Cargo/Fruit"],
+    ["Gold", "/Cargo/Gold"],
+    ["Silver", "/Cargo/Silver"],
+]
+
+[[sections]]
+title = "Items"
+rows = [
+    ["Healing potions", "/Items/Healing potions"],
+    ["Elixirs", "/Items/Elixirs"],
+    ["Antidotes", "/Items/Antidotes"],
+    ["Mixtures", "/Items/Mixtures"],
+    ["Bottles of rum", "/Items/Bottles of rum"],
+    ["Bullets", "/Items/Bullets"],
+    ["Gunpowder", "/Items/Gunpowder"],
+]

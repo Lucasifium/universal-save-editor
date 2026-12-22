@@ -747,6 +747,194 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Procurar de novo nos discos
 
+# data/games, indies 13
+
+*.vfs (one file per save, named after it) from <game folder>\\Profiles\\<profile>\\Saves. Resources, the items in storage and the experience of every soldier. Close the game first.
+= *.vfs (um arquivo por jogo salvo, com o mesmo nome) de <pasta do jogo>\Profiles\<perfil>\Saves. Recursos, os itens no depósito e a experiência de cada soldado. Feche o jogo primeiro.
+
+*.vfs (one file per save, named after it) from <game folder>\\Profiles\\<profile>\\Saves. Stats and experience of every soldier, and the items in storage. Close the game first.
+= *.vfs (um arquivo por jogo salvo, com o mesmo nome) de <pasta do jogo>\Profiles\<perfil>\Saves. Atributos e experiência de cada soldado, e os itens no depósito. Feche o jogo primeiro.
+
+<save> (one file per save, named after it) from <game folder>\\SAVE. Money, doubloons, reputation, health, skills, attributes, the ship, its crew and cargo. Close the game first.
+= <jogo-salvo> (um arquivo por jogo salvo, com o mesmo nome) de <pasta do jogo>\SAVE. Dinheiro, dobrões, reputação, vida, perícias, atributos, o navio, sua tripulação e sua carga. Feche o jogo primeiro.
+
+<save> (one file per save, named after it) from <game folder>\\SAVE. Money, level, reputation, health, skills, attributes, the ship, its crew and cargo. Close the game first.
+= <jogo-salvo> (um arquivo por jogo salvo, com o mesmo nome) de <pasta do jogo>\SAVE. Dinheiro, nível, reputação, vida, perícias, atributos, o navio, sua tripulação e sua carga. Feche o jogo primeiro.
+
+<save> (one file per save, named after it) from <game folder>\\SAVE. Money, level, reputation, skill points, all ten skills, the ship and its cargo. Close the game first.
+= <jogo-salvo> (um arquivo por jogo salvo, com o mesmo nome) de <pasta do jogo>\SAVE. Dinheiro, nível, reputação, pontos de perícia, as dez perícias, o navio e sua carga. Feche o jogo primeiro.
+
+<save> (one file per save, named after it) from <game folder>\\SAVE. Money, level, skill points, all eleven skills, the ship and its cargo. Close the game first.
+= <jogo-salvo> (um arquivo por jogo salvo, com o mesmo nome) de <pasta do jogo>\SAVE. Dinheiro, nível, pontos de perícia, as onze perícias, o navio e sua carga. Feche o jogo primeiro.
+
+Ale
+= Cerveja ale
+
+Bottles of rum
+= Garrafas de rum
+
+Bricks
+= Tijolos
+
+Cannonballs
+= Balas de canhão
+
+Cannoneers' experience
+= Experiência dos artilheiros
+
+Cannons
+= Canhões
+
+Chain shot
+= Balas de corrente
+
+Cinnamon
+= Canela
+
+Clothes
+= Roupas
+
+Commerce
+= Comércio
+
+Copra
+= Copra
+
+Cotton
+= Algodão
+
+Crew morale
+= Moral da tripulação
+
+Ebony
+= Ébano
+
+Elixirs
+= Elixires
+
+Fencing
+= Esgrima
+
+Game screen: money and points
+= Tela do jogo: dinheiro e pontos
+
+Game screen: money, doubloons, reputation, health, skills, attributes, the ship, its crew and cargo
+= Tela do jogo: dinheiro, dobrões, reputação, vida, perícias, atributos, o navio, sua tripulação e sua carga
+
+Game screen: money, level, reputation, health, skills, attributes, the ship, its crew and cargo
+= Tela do jogo: dinheiro, nível, reputação, vida, perícias, atributos, o navio, sua tripulação e sua carga
+
+Game screen: money, level, reputation, skill points, all ten skills, the ship and its cargo
+= Tela do jogo: dinheiro, nível, reputação, pontos de perícia, as dez perícias, o navio e sua carga
+
+Game screen: money, level, skill points, all eleven skills, the ship and its cargo
+= Tela do jogo: dinheiro, nível, pontos de perícia, as onze perícias, o navio e sua carga
+
+Game screen: money, skill points, level-ups and totals
+= Tela do jogo: dinheiro, pontos de perícia, subidas de nível e totais
+
+Game screen: resources, the items in storage and the experience of every soldier
+= Tela do jogo: recursos, os itens no depósito e a experiência de cada soldado
+
+Game screen: stats and experience of every soldier, and the items in storage
+= Tela do jogo: atributos e experiência de cada soldado, e os itens no depósito
+
+Grapeshot
+= Metralha
+
+Grappling
+= Abordagem
+
+Gunpowder
+= Pólvora
+
+Level-ups
+= Subidas de nível
+
+Mahogany
+= Mogno
+
+Medium weapons
+= Armas médias
+
+Mixtures
+= Misturas
+
+Paprika
+= Páprica
+
+Personal ability points
+= Pontos de habilidade pessoais
+
+Planks
+= Tábuas
+
+Repair
+= Reparo
+
+Resources (cyborgs)
+= Recursos (ciborgues)
+
+Resources (humans)
+= Recursos (humanos)
+
+Resources (psionics)
+= Recursos (psiônicos)
+
+Ropes
+= Cordas
+
+Rum
+= Rum
+
+Sailcloth
+= Lona para velas
+
+Sailing
+= Navegação
+
+Sailors' experience
+= Experiência dos marinheiros
+
+Sails
+= Velas
+
+Sandalwood
+= Sândalo
+
+Ship ability points
+= Pontos de habilidade do navio
+
+Ship silk
+= Seda naval
+
+Ships boarded
+= Navios abordados
+
+Soldiers' experience
+= Experiência dos soldados
+
+Story stage
+= Etapa da história
+
+Sugar
+= Açúcar
+
+Tobacco
+= Tabaco
+
+Wheat
+= Trigo
+
+Wine
+= Vinho
+
+profile1.xml from <game folder>\\Profile. Money and points. Close the game first.
+= profile1.xml de <pasta do jogo>\Profile. Dinheiro e pontos. Feche o jogo primeiro.
+
+save0000 (one folder per slot) from <game folder>\\Save. Money, skill points, level-ups and totals. Close the game first.
+= save0000 (uma pasta por save) de <pasta do jogo>\Save. Dinheiro, pontos de perícia, subidas de nível e totais. Feche o jogo primeiro.
+
 # data/games, indies 12
 
 Game screen: condition, hunger, thirst, fatigue and cold, skill points, and the amounts of materials, ammo and medicine in the backpack

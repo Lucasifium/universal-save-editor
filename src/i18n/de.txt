@@ -747,6 +747,194 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Laufwerke erneut durchsuchen
 
+# data/games, indies 13
+
+*.vfs (one file per save, named after it) from <game folder>\\Profiles\\<profile>\\Saves. Resources, the items in storage and the experience of every soldier. Close the game first.
+= *.vfs (eine Datei pro Spielstand, nach ihm benannt) aus <Spielordner>\Profiles\<Profil>\Saves. Ressourcen, die Gegenstände im Lager und die Erfahrung aller Soldaten. Schließe zuerst das Spiel.
+
+*.vfs (one file per save, named after it) from <game folder>\\Profiles\\<profile>\\Saves. Stats and experience of every soldier, and the items in storage. Close the game first.
+= *.vfs (eine Datei pro Spielstand, nach ihm benannt) aus <Spielordner>\Profiles\<Profil>\Saves. Werte und Erfahrung aller Soldaten sowie die Gegenstände im Lager. Schließe zuerst das Spiel.
+
+<save> (one file per save, named after it) from <game folder>\\SAVE. Money, doubloons, reputation, health, skills, attributes, the ship, its crew and cargo. Close the game first.
+= <Spielstand> (eine Datei pro Spielstand, nach ihm benannt) aus <Spielordner>\SAVE. Geld, Dublonen, Ruf, Gesundheit, Fähigkeiten und Attribute sowie das Schiff, seine Mannschaft und Ladung. Schließe zuerst das Spiel.
+
+<save> (one file per save, named after it) from <game folder>\\SAVE. Money, level, reputation, health, skills, attributes, the ship, its crew and cargo. Close the game first.
+= <Spielstand> (eine Datei pro Spielstand, nach ihm benannt) aus <Spielordner>\SAVE. Geld, Stufe, Ruf, Gesundheit, Fähigkeiten und Attribute sowie das Schiff, seine Mannschaft und Ladung. Schließe zuerst das Spiel.
+
+<save> (one file per save, named after it) from <game folder>\\SAVE. Money, level, reputation, skill points, all ten skills, the ship and its cargo. Close the game first.
+= <Spielstand> (eine Datei pro Spielstand, nach ihm benannt) aus <Spielordner>\SAVE. Geld, Stufe, Ruf, Fähigkeitspunkte, alle zehn Fähigkeiten sowie das Schiff und seine Ladung. Schließe zuerst das Spiel.
+
+<save> (one file per save, named after it) from <game folder>\\SAVE. Money, level, skill points, all eleven skills, the ship and its cargo. Close the game first.
+= <Spielstand> (eine Datei pro Spielstand, nach ihm benannt) aus <Spielordner>\SAVE. Geld, Stufe, Fähigkeitspunkte, alle elf Fähigkeiten sowie das Schiff und seine Ladung. Schließe zuerst das Spiel.
+
+Ale
+= Ale
+
+Bottles of rum
+= Flaschen Rum
+
+Bricks
+= Ziegel
+
+Cannonballs
+= Kanonenkugeln
+
+Cannoneers' experience
+= Erfahrung der Kanoniere
+
+Cannons
+= Kanonen
+
+Chain shot
+= Kettenkugeln
+
+Cinnamon
+= Zimt
+
+Clothes
+= Kleidung
+
+Commerce
+= Handel
+
+Copra
+= Kopra
+
+Cotton
+= Baumwolle
+
+Crew morale
+= Moral der Mannschaft
+
+Ebony
+= Ebenholz
+
+Elixirs
+= Elixiere
+
+Fencing
+= Fechten
+
+Game screen: money and points
+= Spielansicht: Geld und Punkte
+
+Game screen: money, doubloons, reputation, health, skills, attributes, the ship, its crew and cargo
+= Spielansicht: Geld, Dublonen, Ruf, Gesundheit, Fähigkeiten und Attribute sowie das Schiff, seine Mannschaft und Ladung
+
+Game screen: money, level, reputation, health, skills, attributes, the ship, its crew and cargo
+= Spielansicht: Geld, Stufe, Ruf, Gesundheit, Fähigkeiten und Attribute sowie das Schiff, seine Mannschaft und Ladung
+
+Game screen: money, level, reputation, skill points, all ten skills, the ship and its cargo
+= Spielansicht: Geld, Stufe, Ruf, Fähigkeitspunkte, alle zehn Fähigkeiten sowie das Schiff und seine Ladung
+
+Game screen: money, level, skill points, all eleven skills, the ship and its cargo
+= Spielansicht: Geld, Stufe, Fähigkeitspunkte, alle elf Fähigkeiten sowie das Schiff und seine Ladung
+
+Game screen: money, skill points, level-ups and totals
+= Spielansicht: Geld, Fähigkeitspunkte, Stufenaufstiege und Gesamtwerte
+
+Game screen: resources, the items in storage and the experience of every soldier
+= Spielansicht: Ressourcen, die Gegenstände im Lager und die Erfahrung aller Soldaten
+
+Game screen: stats and experience of every soldier, and the items in storage
+= Spielansicht: Werte und Erfahrung aller Soldaten sowie die Gegenstände im Lager
+
+Grapeshot
+= Kartätschen
+
+Grappling
+= Entern
+
+Gunpowder
+= Schießpulver
+
+Level-ups
+= Stufenaufstiege
+
+Mahogany
+= Mahagoni
+
+Medium weapons
+= Mittlere Waffen
+
+Mixtures
+= Mixturen
+
+Paprika
+= Paprika
+
+Personal ability points
+= Punkte für persönliche Fähigkeiten
+
+Planks
+= Planken
+
+Repair
+= Reparatur
+
+Resources (cyborgs)
+= Ressourcen (Cyborgs)
+
+Resources (humans)
+= Ressourcen (Menschen)
+
+Resources (psionics)
+= Ressourcen (Psioniker)
+
+Ropes
+= Seile
+
+Rum
+= Rum
+
+Sailcloth
+= Segeltuch
+
+Sailing
+= Segeln
+
+Sailors' experience
+= Erfahrung der Matrosen
+
+Sails
+= Segel
+
+Sandalwood
+= Sandelholz
+
+Ship ability points
+= Punkte für Schiffsfähigkeiten
+
+Ship silk
+= Schiffsseide
+
+Ships boarded
+= Geenterte Schiffe
+
+Soldiers' experience
+= Erfahrung der Soldaten
+
+Story stage
+= Abschnitt der Geschichte
+
+Sugar
+= Zucker
+
+Tobacco
+= Tabak
+
+Wheat
+= Weizen
+
+Wine
+= Wein
+
+profile1.xml from <game folder>\\Profile. Money and points. Close the game first.
+= profile1.xml aus <Spielordner>\Profile. Geld und Punkte. Schließe zuerst das Spiel.
+
+save0000 (one folder per slot) from <game folder>\\Save. Money, skill points, level-ups and totals. Close the game first.
+= save0000 (ein Ordner pro Spielstand) aus <Spielordner>\Save. Geld, Fähigkeitspunkte, Stufenaufstiege und Gesamtwerte. Schließe zuerst das Spiel.
+
 # data/games, indies 12
 
 Game screen: condition, hunger, thirst, fatigue and cold, skill points, and the amounts of materials, ammo and medicine in the backpack

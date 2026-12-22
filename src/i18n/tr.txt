@@ -747,6 +747,194 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# data/games, indies 13
+
+*.vfs (one file per save, named after it) from <game folder>\\Profiles\\<profile>\\Saves. Resources, the items in storage and the experience of every soldier. Close the game first.
+= <oyun klasörü>\Profiles\<profil>\Saves içindeki *.vfs (her kayıt için, onun adını taşıyan bir dosya). Kaynaklar, depodaki eşyalar ve her askerin deneyimi. Önce oyunu kapat.
+
+*.vfs (one file per save, named after it) from <game folder>\\Profiles\\<profile>\\Saves. Stats and experience of every soldier, and the items in storage. Close the game first.
+= <oyun klasörü>\Profiles\<profil>\Saves içindeki *.vfs (her kayıt için, onun adını taşıyan bir dosya). Her askerin özellikleri ve deneyimi ile depodaki eşyalar. Önce oyunu kapat.
+
+<save> (one file per save, named after it) from <game folder>\\SAVE. Money, doubloons, reputation, health, skills, attributes, the ship, its crew and cargo. Close the game first.
+= <oyun klasörü>\SAVE içindeki <kayıt> (her kayıt için, onun adını taşıyan bir dosya). Para, dublonlar, itibar, can, beceriler, nitelikler, gemi, mürettebatı ve yükü. Önce oyunu kapat.
+
+<save> (one file per save, named after it) from <game folder>\\SAVE. Money, level, reputation, health, skills, attributes, the ship, its crew and cargo. Close the game first.
+= <oyun klasörü>\SAVE içindeki <kayıt> (her kayıt için, onun adını taşıyan bir dosya). Para, seviye, itibar, can, beceriler, nitelikler, gemi, mürettebatı ve yükü. Önce oyunu kapat.
+
+<save> (one file per save, named after it) from <game folder>\\SAVE. Money, level, reputation, skill points, all ten skills, the ship and its cargo. Close the game first.
+= <oyun klasörü>\SAVE içindeki <kayıt> (her kayıt için, onun adını taşıyan bir dosya). Para, seviye, itibar, beceri puanları, on becerinin tümü, gemi ve yükü. Önce oyunu kapat.
+
+<save> (one file per save, named after it) from <game folder>\\SAVE. Money, level, skill points, all eleven skills, the ship and its cargo. Close the game first.
+= <oyun klasörü>\SAVE içindeki <kayıt> (her kayıt için, onun adını taşıyan bir dosya). Para, seviye, beceri puanları, on bir becerinin tümü, gemi ve yükü. Önce oyunu kapat.
+
+Ale
+= Ale birası
+
+Bottles of rum
+= Rom şişeleri
+
+Bricks
+= Tuğla
+
+Cannonballs
+= Gülleler
+
+Cannoneers' experience
+= Topçuların deneyimi
+
+Cannons
+= Toplar
+
+Chain shot
+= Zincirli gülleler
+
+Cinnamon
+= Tarçın
+
+Clothes
+= Giysiler
+
+Commerce
+= Ticaret
+
+Copra
+= Kopra
+
+Cotton
+= Pamuk
+
+Crew morale
+= Mürettebat morali
+
+Ebony
+= Abanoz
+
+Elixirs
+= İksirler
+
+Fencing
+= Kılıç kullanma
+
+Game screen: money and points
+= Oyun ekranı: para ve puanlar
+
+Game screen: money, doubloons, reputation, health, skills, attributes, the ship, its crew and cargo
+= Oyun ekranı: para, dublonlar, itibar, can, beceriler, nitelikler, gemi, mürettebatı ve yükü
+
+Game screen: money, level, reputation, health, skills, attributes, the ship, its crew and cargo
+= Oyun ekranı: para, seviye, itibar, can, beceriler, nitelikler, gemi, mürettebatı ve yükü
+
+Game screen: money, level, reputation, skill points, all ten skills, the ship and its cargo
+= Oyun ekranı: para, seviye, itibar, beceri puanları, on becerinin tümü, gemi ve yükü
+
+Game screen: money, level, skill points, all eleven skills, the ship and its cargo
+= Oyun ekranı: para, seviye, beceri puanları, on bir becerinin tümü, gemi ve yükü
+
+Game screen: money, skill points, level-ups and totals
+= Oyun ekranı: para, beceri puanları, seviye atlamaları ve toplamlar
+
+Game screen: resources, the items in storage and the experience of every soldier
+= Oyun ekranı: kaynaklar, depodaki eşyalar ve her askerin deneyimi
+
+Game screen: stats and experience of every soldier, and the items in storage
+= Oyun ekranı: her askerin özellikleri ve deneyimi ile depodaki eşyalar
+
+Grapeshot
+= Saçma
+
+Grappling
+= Rampalama
+
+Gunpowder
+= Barut
+
+Level-ups
+= Seviye atlamaları
+
+Mahogany
+= Maun
+
+Medium weapons
+= Orta silahlar
+
+Mixtures
+= Karışımlar
+
+Paprika
+= Kırmızı biber
+
+Personal ability points
+= Kişisel yetenek puanları
+
+Planks
+= Kalaslar
+
+Repair
+= Onarım
+
+Resources (cyborgs)
+= Kaynaklar (siborglar)
+
+Resources (humans)
+= Kaynaklar (insanlar)
+
+Resources (psionics)
+= Kaynaklar (psiyonikler)
+
+Ropes
+= Halatlar
+
+Rum
+= Rom
+
+Sailcloth
+= Yelken bezi
+
+Sailing
+= Denizcilik
+
+Sailors' experience
+= Tayfaların deneyimi
+
+Sails
+= Yelkenler
+
+Sandalwood
+= Sandal ağacı
+
+Ship ability points
+= Gemi yetenek puanları
+
+Ship silk
+= Gemi ipeği
+
+Ships boarded
+= Rampalanan gemiler
+
+Soldiers' experience
+= Askerlerin deneyimi
+
+Story stage
+= Hikâye aşaması
+
+Sugar
+= Şeker
+
+Tobacco
+= Tütün
+
+Wheat
+= Buğday
+
+Wine
+= Şarap
+
+profile1.xml from <game folder>\\Profile. Money and points. Close the game first.
+= <oyun klasörü>\Profile içindeki profile1.xml. Para ve puanlar. Önce oyunu kapat.
+
+save0000 (one folder per slot) from <game folder>\\Save. Money, skill points, level-ups and totals. Close the game first.
+= <oyun klasörü>\Save içindeki save0000 (her kayıt için bir klasör). Para, beceri puanları, seviye atlamaları ve toplamlar. Önce oyunu kapat.
+
 # data/games, indies 12
 
 Game screen: condition, hunger, thirst, fatigue and cold, skill points, and the amounts of materials, ammo and medicine in the backpack

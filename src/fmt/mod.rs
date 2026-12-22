@@ -458,6 +458,9 @@ pub mod nine_years_of_shadows;
 pub mod zombotron;
 pub mod styx;
 pub mod headlander;
+pub mod storm;
+pub mod swashbucklers;
+pub mod altar;
 pub mod grimrock2;
 pub mod bloons;
 pub mod wo4;
@@ -1478,6 +1481,21 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if headlander::looks(d) {
         if let Ok(t) = headlander::parse(d) {
+            return Some(t);
+        }
+    }
+    if storm::looks(d) {
+        if let Ok(t) = storm::parse(d) {
+            return Some(t);
+        }
+    }
+    if swashbucklers::looks(d) {
+        if let Ok(t) = swashbucklers::parse(d) {
+            return Some(t);
+        }
+    }
+    if altar::looks(d) {
+        if let Ok(t) = altar::parse(d) {
             return Some(t);
         }
     }

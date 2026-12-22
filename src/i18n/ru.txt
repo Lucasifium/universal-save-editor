@@ -747,6 +747,194 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# data/games, indies 13
+
+*.vfs (one file per save, named after it) from <game folder>\\Profiles\\<profile>\\Saves. Resources, the items in storage and the experience of every soldier. Close the game first.
+= *.vfs (один файл на каждое сохранение с его именем) из <папка игры>\Profiles\<профиль>\Saves. Ресурсы, предметы на складе и опыт каждого солдата. Сначала закройте игру.
+
+*.vfs (one file per save, named after it) from <game folder>\\Profiles\\<profile>\\Saves. Stats and experience of every soldier, and the items in storage. Close the game first.
+= *.vfs (один файл на каждое сохранение с его именем) из <папка игры>\Profiles\<профиль>\Saves. Характеристики и опыт каждого солдата, а также предметы на складе. Сначала закройте игру.
+
+<save> (one file per save, named after it) from <game folder>\\SAVE. Money, doubloons, reputation, health, skills, attributes, the ship, its crew and cargo. Close the game first.
+= <сохранение> (один файл на каждое сохранение с его именем) из <папка игры>\SAVE. Деньги, дублоны, репутация, здоровье, навыки, характеристики, корабль, его команда и груз. Сначала закройте игру.
+
+<save> (one file per save, named after it) from <game folder>\\SAVE. Money, level, reputation, health, skills, attributes, the ship, its crew and cargo. Close the game first.
+= <сохранение> (один файл на каждое сохранение с его именем) из <папка игры>\SAVE. Деньги, уровень, репутация, здоровье, навыки, характеристики, корабль, его команда и груз. Сначала закройте игру.
+
+<save> (one file per save, named after it) from <game folder>\\SAVE. Money, level, reputation, skill points, all ten skills, the ship and its cargo. Close the game first.
+= <сохранение> (один файл на каждое сохранение с его именем) из <папка игры>\SAVE. Деньги, уровень, репутация, очки навыков, все десять навыков, корабль и его груз. Сначала закройте игру.
+
+<save> (one file per save, named after it) from <game folder>\\SAVE. Money, level, skill points, all eleven skills, the ship and its cargo. Close the game first.
+= <сохранение> (один файл на каждое сохранение с его именем) из <папка игры>\SAVE. Деньги, уровень, очки навыков, все одиннадцать навыков, корабль и его груз. Сначала закройте игру.
+
+Ale
+= Эль
+
+Bottles of rum
+= Бутылки рома
+
+Bricks
+= Кирпич
+
+Cannonballs
+= Ядра
+
+Cannoneers' experience
+= Опыт канониров
+
+Cannons
+= Орудия
+
+Chain shot
+= Книппели
+
+Cinnamon
+= Корица
+
+Clothes
+= Одежда
+
+Commerce
+= Торговля
+
+Copra
+= Копра
+
+Cotton
+= Хлопок
+
+Crew morale
+= Боевой дух команды
+
+Ebony
+= Чёрное дерево
+
+Elixirs
+= Эликсиры
+
+Fencing
+= Фехтование
+
+Game screen: money and points
+= Экран игры: деньги и очки
+
+Game screen: money, doubloons, reputation, health, skills, attributes, the ship, its crew and cargo
+= Экран игры: деньги, дублоны, репутация, здоровье, навыки, характеристики, корабль, его команда и груз
+
+Game screen: money, level, reputation, health, skills, attributes, the ship, its crew and cargo
+= Экран игры: деньги, уровень, репутация, здоровье, навыки, характеристики, корабль, его команда и груз
+
+Game screen: money, level, reputation, skill points, all ten skills, the ship and its cargo
+= Экран игры: деньги, уровень, репутация, очки навыков, все десять навыков, корабль и его груз
+
+Game screen: money, level, skill points, all eleven skills, the ship and its cargo
+= Экран игры: деньги, уровень, очки навыков, все одиннадцать навыков, корабль и его груз
+
+Game screen: money, skill points, level-ups and totals
+= Экран игры: деньги, очки навыков, повышения уровня и общие итоги
+
+Game screen: resources, the items in storage and the experience of every soldier
+= Экран игры: ресурсы, предметы на складе и опыт каждого солдата
+
+Game screen: stats and experience of every soldier, and the items in storage
+= Экран игры: характеристики и опыт каждого солдата, а также предметы на складе
+
+Grapeshot
+= Картечь
+
+Grappling
+= Абордаж
+
+Gunpowder
+= Порох
+
+Level-ups
+= Повышения уровня
+
+Mahogany
+= Красное дерево
+
+Medium weapons
+= Среднее оружие
+
+Mixtures
+= Микстуры
+
+Paprika
+= Паприка
+
+Personal ability points
+= Очки личных способностей
+
+Planks
+= Доски
+
+Repair
+= Починка
+
+Resources (cyborgs)
+= Ресурсы (киборги)
+
+Resources (humans)
+= Ресурсы (люди)
+
+Resources (psionics)
+= Ресурсы (псионики)
+
+Ropes
+= Канаты
+
+Rum
+= Ром
+
+Sailcloth
+= Парусина
+
+Sailing
+= Навигация
+
+Sailors' experience
+= Опыт матросов
+
+Sails
+= Паруса
+
+Sandalwood
+= Сандал
+
+Ship ability points
+= Очки корабельных способностей
+
+Ship silk
+= Корабельный шёлк
+
+Ships boarded
+= Взято на абордаж
+
+Soldiers' experience
+= Опыт солдат
+
+Story stage
+= Этап сюжета
+
+Sugar
+= Сахар
+
+Tobacco
+= Табак
+
+Wheat
+= Пшеница
+
+Wine
+= Вино
+
+profile1.xml from <game folder>\\Profile. Money and points. Close the game first.
+= profile1.xml из <папка игры>\Profile. Деньги и очки. Сначала закройте игру.
+
+save0000 (one folder per slot) from <game folder>\\Save. Money, skill points, level-ups and totals. Close the game first.
+= save0000 (одна папка на сохранение) из <папка игры>\Save. Деньги, очки навыков, повышения уровня и общие итоги. Сначала закройте игру.
+
 # data/games, indies 12
 
 Game screen: condition, hunger, thirst, fatigue and cold, skill points, and the amounts of materials, ammo and medicine in the backpack

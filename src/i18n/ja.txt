@@ -747,6 +747,194 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# data/games, indies 13
+
+*.vfs (one file per save, named after it) from <game folder>\\Profiles\\<profile>\\Saves. Resources, the items in storage and the experience of every soldier. Close the game first.
+= <ゲームのインストールフォルダー>\Profiles\<プロフィール>\Saves の *.vfs（セーブごとに1ファイル、名前はセーブ名と同じ）。資源、倉庫のアイテム、兵士全員の経験値。先にゲームを終了してください。
+
+*.vfs (one file per save, named after it) from <game folder>\\Profiles\\<profile>\\Saves. Stats and experience of every soldier, and the items in storage. Close the game first.
+= <ゲームのインストールフォルダー>\Profiles\<プロフィール>\Saves の *.vfs（セーブごとに1ファイル、名前はセーブ名と同じ）。兵士全員の能力値と経験値、倉庫のアイテム。先にゲームを終了してください。
+
+<save> (one file per save, named after it) from <game folder>\\SAVE. Money, doubloons, reputation, health, skills, attributes, the ship, its crew and cargo. Close the game first.
+= <ゲームのインストールフォルダー>\SAVE の <セーブ名>（セーブごとに1ファイル、名前はセーブ名と同じ）。お金、ダブロン金貨、評判、体力、スキル、能力値、船と船員と積み荷。先にゲームを終了してください。
+
+<save> (one file per save, named after it) from <game folder>\\SAVE. Money, level, reputation, health, skills, attributes, the ship, its crew and cargo. Close the game first.
+= <ゲームのインストールフォルダー>\SAVE の <セーブ名>（セーブごとに1ファイル、名前はセーブ名と同じ）。お金、レベル、評判、体力、スキル、能力値、船と船員と積み荷。先にゲームを終了してください。
+
+<save> (one file per save, named after it) from <game folder>\\SAVE. Money, level, reputation, skill points, all ten skills, the ship and its cargo. Close the game first.
+= <ゲームのインストールフォルダー>\SAVE の <セーブ名>（セーブごとに1ファイル、名前はセーブ名と同じ）。お金、レベル、評判、スキルポイント、10種類のスキル、船と積み荷。先にゲームを終了してください。
+
+<save> (one file per save, named after it) from <game folder>\\SAVE. Money, level, skill points, all eleven skills, the ship and its cargo. Close the game first.
+= <ゲームのインストールフォルダー>\SAVE の <セーブ名>（セーブごとに1ファイル、名前はセーブ名と同じ）。お金、レベル、スキルポイント、11種類のスキル、船と積み荷。先にゲームを終了してください。
+
+Ale
+= エール
+
+Bottles of rum
+= ラム酒の瓶
+
+Bricks
+= レンガ
+
+Cannonballs
+= 砲弾
+
+Cannoneers' experience
+= 砲手の経験
+
+Cannons
+= 大砲
+
+Chain shot
+= チェーン弾
+
+Cinnamon
+= シナモン
+
+Clothes
+= 衣類
+
+Commerce
+= 商才
+
+Copra
+= コプラ
+
+Cotton
+= 綿花
+
+Crew morale
+= 船員の士気
+
+Ebony
+= 黒檀
+
+Elixirs
+= エリクサー
+
+Fencing
+= 剣術
+
+Game screen: money and points
+= ゲーム画面：お金とポイント
+
+Game screen: money, doubloons, reputation, health, skills, attributes, the ship, its crew and cargo
+= ゲーム画面：お金、ダブロン金貨、評判、体力、スキル、能力値、船と船員と積み荷
+
+Game screen: money, level, reputation, health, skills, attributes, the ship, its crew and cargo
+= ゲーム画面：お金、レベル、評判、体力、スキル、能力値、船と船員と積み荷
+
+Game screen: money, level, reputation, skill points, all ten skills, the ship and its cargo
+= ゲーム画面：お金、レベル、評判、スキルポイント、10種類のスキル、船と積み荷
+
+Game screen: money, level, skill points, all eleven skills, the ship and its cargo
+= ゲーム画面：お金、レベル、スキルポイント、11種類のスキル、船と積み荷
+
+Game screen: money, skill points, level-ups and totals
+= ゲーム画面：お金、スキルポイント、レベルアップ回数、累計
+
+Game screen: resources, the items in storage and the experience of every soldier
+= ゲーム画面：資源、倉庫のアイテム、兵士全員の経験値
+
+Game screen: stats and experience of every soldier, and the items in storage
+= ゲーム画面：兵士全員の能力値と経験値、倉庫のアイテム
+
+Grapeshot
+= ぶどう弾
+
+Grappling
+= 接舷
+
+Gunpowder
+= 火薬
+
+Level-ups
+= レベルアップ回数
+
+Mahogany
+= マホガニー
+
+Medium weapons
+= 中型武器
+
+Mixtures
+= 調合薬
+
+Paprika
+= パプリカ
+
+Personal ability points
+= 個人アビリティポイント
+
+Planks
+= 板材
+
+Repair
+= 修理
+
+Resources (cyborgs)
+= 資源（サイボーグ）
+
+Resources (humans)
+= 資源（人間）
+
+Resources (psionics)
+= 資源（サイオニック）
+
+Ropes
+= ロープ
+
+Rum
+= ラム酒
+
+Sailcloth
+= 帆布
+
+Sailing
+= 航海術
+
+Sailors' experience
+= 水夫の経験
+
+Sails
+= 帆
+
+Sandalwood
+= 白檀
+
+Ship ability points
+= 船のアビリティポイント
+
+Ship silk
+= 船用絹
+
+Ships boarded
+= 乗り込んだ船
+
+Soldiers' experience
+= 兵士の経験
+
+Story stage
+= 物語の段階
+
+Sugar
+= 砂糖
+
+Tobacco
+= タバコ
+
+Wheat
+= 小麦
+
+Wine
+= ワイン
+
+profile1.xml from <game folder>\\Profile. Money and points. Close the game first.
+= <ゲームのインストールフォルダー>\Profile の profile1.xml。お金とポイント。先にゲームを終了してください。
+
+save0000 (one folder per slot) from <game folder>\\Save. Money, skill points, level-ups and totals. Close the game first.
+= <ゲームのインストールフォルダー>\Save の save0000（スロットごとに1フォルダー）。お金、スキルポイント、レベルアップ回数、累計。先にゲームを終了してください。
+
 # data/games, indies 12
 
 Game screen: condition, hunger, thirst, fatigue and cold, skill points, and the amounts of materials, ammo and medicine in the backpack

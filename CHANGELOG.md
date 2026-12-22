@@ -347,6 +347,14 @@
 - Euro Truck Simulator: new screen for money, career level, the truck's odometer and fuel, and totals.
 - 18 Wheels of Steel: Haulin' and American Long Haul: new screen for money, police attention and deliveries until the next hire.
 - 18 Wheels of Steel: Convoy: new screen for money, points and totals.
+- Pirates of the Caribbean: new screen for money, level, reputation, skill points, all ten skills, the ship and its cargo.
+- Age of Pirates: Caribbean Tales: new screen for money, level, skill points, all eleven skills, the ship and its cargo.
+- Age of Pirates 2: City of Abandoned Ships: new screen for money, level, reputation, health, skills, attributes, the ship, its crew and cargo.
+- Sea Dogs: To Each His Own: new screen for money, doubloons, reputation, health, skills, attributes, the ship, its crew and cargo.
+- Swashbucklers: Blue vs. Grey: new screen for money, skill points, level-ups and totals.
+- Motor Rock: new screen for money and points.
+- UFO: Aftermath: new screen for stats and experience of every soldier, and the items in storage.
+- UFO: Aftershock: new screen for resources, the items in storage and the experience of every soldier.
 
 ## 0.9.15
 

@@ -747,6 +747,194 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜尋驅動器
 
+# data/games, indies 13
+
+*.vfs (one file per save, named after it) from <game folder>\\Profiles\\<profile>\\Saves. Resources, the items in storage and the experience of every soldier. Close the game first.
+= <遊戲安裝資料夾>\Profiles\<設定檔>\Saves 中的 *.vfs（每個存檔一個檔案，以存檔名命名）。資源、倉庫中的物品以及每名士兵的經驗。請先關閉遊戲。
+
+*.vfs (one file per save, named after it) from <game folder>\\Profiles\\<profile>\\Saves. Stats and experience of every soldier, and the items in storage. Close the game first.
+= <遊戲安裝資料夾>\Profiles\<設定檔>\Saves 中的 *.vfs（每個存檔一個檔案，以存檔名命名）。每名士兵的屬性和經驗，以及倉庫中的物品。請先關閉遊戲。
+
+<save> (one file per save, named after it) from <game folder>\\SAVE. Money, doubloons, reputation, health, skills, attributes, the ship, its crew and cargo. Close the game first.
+= <遊戲安裝資料夾>\SAVE 中的 <存檔名>（每個存檔一個檔案，以存檔名命名）。金錢、達布隆金幣、聲望、生命、技能、屬性，以及船隻、船員和貨物。請先關閉遊戲。
+
+<save> (one file per save, named after it) from <game folder>\\SAVE. Money, level, reputation, health, skills, attributes, the ship, its crew and cargo. Close the game first.
+= <遊戲安裝資料夾>\SAVE 中的 <存檔名>（每個存檔一個檔案，以存檔名命名）。金錢、等級、聲望、生命、技能、屬性，以及船隻、船員和貨物。請先關閉遊戲。
+
+<save> (one file per save, named after it) from <game folder>\\SAVE. Money, level, reputation, skill points, all ten skills, the ship and its cargo. Close the game first.
+= <遊戲安裝資料夾>\SAVE 中的 <存檔名>（每個存檔一個檔案，以存檔名命名）。金錢、等級、聲望、技能點、全部十項技能、船隻和貨物。請先關閉遊戲。
+
+<save> (one file per save, named after it) from <game folder>\\SAVE. Money, level, skill points, all eleven skills, the ship and its cargo. Close the game first.
+= <遊戲安裝資料夾>\SAVE 中的 <存檔名>（每個存檔一個檔案，以存檔名命名）。金錢、等級、技能點、全部十一項技能、船隻和貨物。請先關閉遊戲。
+
+Ale
+= 麥酒
+
+Bottles of rum
+= 瓶裝蘭姆酒
+
+Bricks
+= 磚塊
+
+Cannonballs
+= 砲彈
+
+Cannoneers' experience
+= 砲手經驗
+
+Cannons
+= 火砲
+
+Chain shot
+= 鏈彈
+
+Cinnamon
+= 肉桂
+
+Clothes
+= 衣物
+
+Commerce
+= 貿易
+
+Copra
+= 椰乾
+
+Cotton
+= 棉花
+
+Crew morale
+= 船員士氣
+
+Ebony
+= 烏木
+
+Elixirs
+= 靈藥
+
+Fencing
+= 劍術
+
+Game screen: money and points
+= 遊戲畫面：金錢和點數
+
+Game screen: money, doubloons, reputation, health, skills, attributes, the ship, its crew and cargo
+= 遊戲畫面：金錢、達布隆金幣、聲望、生命、技能、屬性，以及船隻、船員和貨物
+
+Game screen: money, level, reputation, health, skills, attributes, the ship, its crew and cargo
+= 遊戲畫面：金錢、等級、聲望、生命、技能、屬性，以及船隻、船員和貨物
+
+Game screen: money, level, reputation, skill points, all ten skills, the ship and its cargo
+= 遊戲畫面：金錢、等級、聲望、技能點、全部十項技能、船隻和貨物
+
+Game screen: money, level, skill points, all eleven skills, the ship and its cargo
+= 遊戲畫面：金錢、等級、技能點、全部十一項技能、船隻和貨物
+
+Game screen: money, skill points, level-ups and totals
+= 遊戲畫面：金錢、技能點、升級次數和累計資料
+
+Game screen: resources, the items in storage and the experience of every soldier
+= 遊戲畫面：資源、倉庫中的物品以及每名士兵的經驗
+
+Game screen: stats and experience of every soldier, and the items in storage
+= 遊戲畫面：每名士兵的屬性和經驗，以及倉庫中的物品
+
+Grapeshot
+= 葡萄彈
+
+Grappling
+= 接舷戰
+
+Gunpowder
+= 火藥
+
+Level-ups
+= 升級次數
+
+Mahogany
+= 紅木
+
+Medium weapons
+= 中型武器
+
+Mixtures
+= 藥劑
+
+Paprika
+= 辣椒粉
+
+Personal ability points
+= 個人能力點
+
+Planks
+= 木板
+
+Repair
+= 修理
+
+Resources (cyborgs)
+= 資源（改造人）
+
+Resources (humans)
+= 資源（人類）
+
+Resources (psionics)
+= 資源（靈能者）
+
+Ropes
+= 繩索
+
+Rum
+= 蘭姆酒
+
+Sailcloth
+= 帆布
+
+Sailing
+= 航海
+
+Sailors' experience
+= 水手經驗
+
+Sails
+= 船帆
+
+Sandalwood
+= 檀香木
+
+Ship ability points
+= 船隻能力點
+
+Ship silk
+= 船用絲綢
+
+Ships boarded
+= 登上的敵船
+
+Soldiers' experience
+= 士兵經驗
+
+Story stage
+= 劇情階段
+
+Sugar
+= 糖
+
+Tobacco
+= 菸草
+
+Wheat
+= 小麥
+
+Wine
+= 葡萄酒
+
+profile1.xml from <game folder>\\Profile. Money and points. Close the game first.
+= <遊戲安裝資料夾>\Profile 中的 profile1.xml。金錢和點數。請先關閉遊戲。
+
+save0000 (one folder per slot) from <game folder>\\Save. Money, skill points, level-ups and totals. Close the game first.
+= <遊戲安裝資料夾>\Save 中的 save0000（每個存檔一個資料夾）。金錢、技能點、升級次數和累計資料。請先關閉遊戲。
+
 # data/games, indies 12
 
 Game screen: condition, hunger, thirst, fatigue and cold, skill points, and the amounts of materials, ammo and medicine in the backpack
