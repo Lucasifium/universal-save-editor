@@ -331,7 +331,7 @@ impl App {
                         _ => None,
                     },
                     edits: vec![],
-                    archive: d.layers.iter().find_map(|l| if let Layer::Copeck { name, .. } = l { Some(name.as_str()) } else { None }).map(|n| (n, d.zip_entries.as_slice(), newest.as_deref())),
+                    archive: d.layers.iter().find_map(|l| if let Layer::Copeck { name, .. } | Layer::Bnd4 { name, .. } = l { Some(name.as_str()) } else { None }).map(|n| (n, d.zip_entries.as_slice(), newest.as_deref())),
                     open_entry: None,
                 };
                 // Laid out to the window's width; a table or banner that is wider still (a phone)

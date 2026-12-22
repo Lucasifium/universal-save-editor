@@ -1536,6 +1536,64 @@ mod tests {
     }
 
     #[test]
+    fn dark_souls_1_spells_and_warps() {
+        use crate::fmt::ds1_inv::tests::{add, blank};
+        let mut d = vec![0u8; DS1_SLOT];
+        blank(&mut d);
+        for ((_, o), v) in DS1_ATTRS.iter().zip([14u8, 14, 10, 11, 11, 10, 9, 11]) {
+            d[*o] = v;
+        }
+        d[0x11E] = 1;
+        d[0xE0] = 9;
+        put_name(&mut d, 0xF8, "Oscar");
+        for (i, id) in [4010, 5040, 5500, 3000, 4510].into_iter().enumerate() {
+            add(&mut d, 64 + i, 4, id, 1);
+        }
+        let spells = 0xE364;
+        for i in 0..12 {
+            put32(&mut d, spells + i * 8, u32::MAX);
+        }
+        for (i, v) in [4010, 11, 5040, 6].into_iter().enumerate() {
+            put32(&mut d, spells + i * 4, v);
+        }
+        put32(&mut d, spells + 96, 1);
+        let flags = ds1_flags(&mut d);
+        // Flags 200 (Firelink Shrine) and 205 (Sunlight Altar): fifth word's bits 8 and 13.
+        d[flags + 26] = 0x80;
+        let doc = parse(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        let v = |doc: &TreeDoc, p: &str| doc.view.pointer(p).cloned().unwrap_or(Value::Null);
+        let slots = |d: &[u8]| (0..4).map(|i| u32_at(d, spells + i * 4)).collect::<Vec<u32>>();
+        assert_eq!(v(&doc, "/Attuned spells/Slot 2"), "Miracle: Replenishment");
+        assert_eq!([v(&doc, "/Bonfire warps/Firelink Shrine"), v(&doc, "/Bonfire warps/Undead Burg: Sunlight Altar")], [true, false]);
+
+        let mut doc = parse(&d).unwrap();
+        let pick = |doc: &mut TreeDoc, n: u8, s: &str| doc.set(&format!("/Attuned spells/Slot {n}"), Value::from(s));
+        assert!(pick(&mut doc, 1, "Miracle: Heal").is_err(), "not carried");
+        assert!(pick(&mut doc, 1, "Miracle: Replenishment").is_err(), "attuned already");
+        assert!(pick(&mut doc, 1, "Pyromancy: Chaos Storm").is_err(), "fills two slots");
+        assert!(!doc.choices("/Attuned spells/Slot 1").unwrap().contains(&"Pyromancy: Chaos Storm".to_string()));
+        pick(&mut doc, 3, "Miracle: Lightning Spear").unwrap();
+        assert!(pick(&mut doc, 4, "Sorcery: Soul Arrow").is_err(), "three slots at 14");
+        // Taking the first one out moves the others up, with the uses they have left.
+        pick(&mut doc, 1, "(empty)").unwrap();
+        doc.set("/Bonfire warps/Undead Burg: Sunlight Altar", Value::from(true)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(parse(&out).unwrap().view, doc.view);
+        assert_eq!(slots(&out), [5040, 6, 5500, 0]);
+        assert_eq!([u32_at(&out, spells + 16), u32_at(&out, spells + 96)], [u32::MAX, 1]);
+        assert_eq!(out[flags + 26], 0x84);
+        for _ in 0..2 {
+            pick(&mut doc, 1, "(empty)").unwrap();
+        }
+        assert_eq!(u32_at(&doc.to_bytes().unwrap(), spells + 96), u32::MAX, "none selected");
+
+        // An attuned spell has to stay among the items, and one that fills two slots locks the list.
+        put32(&mut d, spells + 8, 4510);
+        assert_eq!(v(&parse(&d).unwrap(), "/Attuned spells"), Value::Null);
+    }
+
+    #[test]
     fn prepare_to_die_items() {
         use crate::fmt::ds1_inv::tests::{add, blank};
         let mut d = vec![0u8; DS1_SLOT];
