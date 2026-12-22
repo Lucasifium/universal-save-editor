@@ -66,13 +66,26 @@ fn people(d: &[u8]) -> Option<usize> {
     })
 }
 
+/// The name, with a number behind it when someone before has the same.
+fn row_name(seen: &mut Vec<String>, e: &[u8]) -> String {
+    let who = name(e).unwrap_or_default();
+    let mut row = who.to_owned();
+    for n in 2.. {
+        if !seen.contains(&row) {
+            break;
+        }
+        row = format!("{who} ({n})");
+    }
+    seen.push(row.clone());
+    row
+}
+
 /// Someone alive in this place of the sector's list.
 fn in_play(e: &[u8], place: usize) -> bool {
     name(&e[..FULL_NAME]).is_some()
         && usize::from(e[12]) == place
         && e[20] == 1
-        && e[21] <= e[22]
-        && NOW[1..].iter().all(|(_, at)| e[*at] <= 100)
+        && NOW.iter().all(|(_, at)| e[*at] <= 100)
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -90,17 +103,19 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     // The guards have a name whether they are there or not.
     if let Some(first) = memchr::memmem::find(&d[..start], b"GUARD 8\0").and_then(|n| n.checked_sub(TEAM * IN_PLAY)) {
         let friends = d[first..start].chunks_exact(IN_PLAY).take(FRIENDS).enumerate().filter(|(i, e)| in_play(e, *i));
+        let mut seen = vec![];
         for (i, e) in friends {
-            let who = name(&e[..FULL_NAME]).unwrap_or_default();
+            let who = &row_name(&mut seen, &e[..FULL_NAME]);
             for (skill, at) in NOW {
                 let lo = i64::from(skill == "Max health" || skill == "Level");
                 b.ranged(&["In the sector", who, skill], first + i * IN_PLAY + at, Kind::U8, lo, if skill == "Level" { 10 } else { 100 });
             }
         }
     }
+    let mut seen = vec![];
     for i in 0..PEOPLE {
         let at = start + i * PERSON;
-        let who = name(&d[at + FULL_NAME..at + NAMES]).unwrap_or_default();
+        let who = &row_name(&mut seen, &d[at + FULL_NAME..at + NAMES]);
         b.ranged(&["Mercenaries", who, "Daily wage"], at + 40, Kind::U16, 0, 65_535);
         for (skill, n) in SKILLS {
             b.ranged(&["Mercenaries", who, skill], at + n, Kind::U8, i64::from(skill == "Level"), if skill == "Level" { 10 } else { 100 });
@@ -128,7 +143,7 @@ mod tests {
         let start = d.len();
         for i in 0..PEOPLE {
             let mut e = vec![0; PERSON];
-            let (nick, full) = if i == 0 { ("Needle".to_owned(), "Dr. Mark \"Needle\" K".to_owned()) } else { (format!("N{i}"), format!("Merc {i}")) };
+            let (nick, full) = if i == 0 { ("Needle".to_owned(), "Dr. Mark \"Needle\" K".to_owned()) } else { (format!("N{i}"), format!("Merc {}", i.min(58))) };
             e[..nick.len()].copy_from_slice(nick.as_bytes());
             e[FULL_NAME..FULL_NAME + full.len()].copy_from_slice(full.as_bytes());
             e[40..47].copy_from_slice(&[0x6c, 7, 92, 100, 80, 62, 88]);
@@ -150,6 +165,7 @@ mod tests {
             assert_eq!(doc.to_bytes().unwrap(), d);
             assert_eq!(doc.view["Island"]["Money"], 22_065);
             assert_eq!(doc.view["Mercenaries"].as_object().unwrap().len(), PEOPLE);
+            assert!(doc.view["Mercenaries"]["Merc 58 (2)"].is_object());
             assert_eq!(doc.view["Mercenaries"]["Merc 5"]["Daily wage"], 1900);
             assert_eq!(doc.view["Mercenaries"]["Merc 5"]["Dexterity"], 81);
             assert_eq!(doc.view.get("In the sector").map(|t| t.as_object().unwrap().len()), sector.then_some(3));
@@ -158,7 +174,7 @@ mod tests {
             assert!(doc.set("/Mercenaries/Merc 5/Medical", 101.into()).is_err());
             if sector {
                 assert_eq!(doc.view["In the sector"]["Bob"]["Mechanical"], 92);
-                doc.set("/In the sector/Bob/Health", 90.into()).unwrap();
+                doc.set("/In the sector/Bob/Health", 95.into()).unwrap();
             }
             let out = doc.to_bytes().unwrap();
             assert_eq!(out.len(), d.len());
