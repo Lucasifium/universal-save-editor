@@ -164,14 +164,39 @@ fn replace_key(map: &Map<String, Value>, from: &str, to: &str, value: Value) -> 
     out
 }
 
+/// Puts `key` back into `map` where it is in `before`.
+fn put_back(map: &mut Map<String, Value>, before: &Map<String, Value>, key: &str, value: Value) {
+    let mut out = Map::new();
+    let after: Vec<&String> = before.keys().skip_while(|k| *k != key).skip(1).collect();
+    let mut value = Some(value);
+    for (k, v) in std::mem::take(map) {
+        if after.contains(&&k) {
+            if let Some(v) = value.take() {
+                out.insert(key.to_string(), v);
+            }
+        }
+        out.insert(k, v);
+    }
+    if let Some(v) = value {
+        out.insert(key.to_string(), v);
+    }
+    *map = out;
+}
+
 /// The chunk's JSON text as the screen shows it: the item counts sorted into the inventory's tabs.
 pub fn open(d: &[u8]) -> Option<Vec<u8>> {
     let (_, mut v) = plain_json(d)?;
     let top = v.get_mut(0)?.as_object_mut()?;
+    // Which items were ever obtained: kept in step with the counts by `close`, so not listed.
+    let owned = top.get(ITEMS).is_some().then(|| top.shift_remove(OWNED)).flatten();
+    let had = |id: usize| owned.as_ref().and_then(|f| f.get(format!("flag{}", id / 32))).and_then(Value::as_u64).is_some_and(|f| f >> (id % 32) & 1 == 1);
     if let Some(Value::Object(items)) = top.get(ITEMS) {
         let mut tabs: Map<String, Value> = CATEGORIES.iter().map(|c| (c.to_string(), Value::Object(Map::new()))).collect();
-        for (k, n) in items.iter().filter(|(k, n)| shown(k, n)) {
+        for (k, n) in items.iter() {
             let Ok(id) = k.parse::<usize>() else { continue };
+            if !shown(k, n) && !had(id) {
+                continue;
+            }
             if let Some(Value::Object(t)) = tabs.get_mut(category(id)) {
                 t.insert(k.clone(), n.clone());
             }
@@ -229,6 +254,11 @@ pub fn close(original: &[u8], edited: &[u8]) -> Result<Vec<u8>, String> {
             }
         }
         *top = replace_key(top, VIEW_ITEMS, ITEMS, Value::Object(counts));
+        if let Some(Value::Object(before)) = full.get(0) {
+            if let Some(flags) = before.get(OWNED).filter(|_| !top.contains_key(OWNED)) {
+                put_back(top, before, OWNED, flags.clone());
+            }
+        }
         if let Some(Value::Object(flags)) = top.get_mut(OWNED) {
             for (id, bit) in bits {
                 let key = format!("flag{}", id / 32);
@@ -328,5 +358,11 @@ mod tests {
         d.extend(tail_encrypt(&0xFFFF_FFF8u32.to_le_bytes(), &IV[5]));
         d.extend([0u8; 32]);
         assert!(open(&d).is_none());
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
     }
 }

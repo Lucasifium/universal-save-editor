@@ -63,6 +63,16 @@ pub trait Backend: std::fmt::Debug + Send + Sync {
     fn follows(&self, _leaf: usize) -> bool {
         false
     }
+    /// What the editable values should read back as, where writing changes one that was edited (an
+    /// amount added on top of a count). `None` when that is what `view` says.
+    fn expected(&self, _view: &Value) -> Option<Value> {
+        None
+    }
+    /// Are the values that can't be edited worked out from the ones that can (a total, the name of
+    /// what is in a slot)? Then only the editable ones are compared with the file read back.
+    fn sums_up(&self) -> bool {
+        false
+    }
     /// After a layout-changing save: is `other` (the file read back) what `changes` should have
     /// made of it? `None` when the format leaves that to the comparison in `TreeDoc`.
     fn agrees(&self, _view: &Value, _changes: &[(usize, Value)], _other: &Value) -> Option<bool> {
@@ -141,6 +151,12 @@ impl Backend for Limited {
     fn follows(&self, leaf: usize) -> bool {
         self.inner.follows(leaf)
     }
+    fn sums_up(&self) -> bool {
+        self.inner.sums_up()
+    }
+    fn expected(&self, view: &Value) -> Option<Value> {
+        self.inner.expected(view)
+    }
     fn agrees(&self, view: &Value, changes: &[(usize, Value)], other: &Value) -> Option<bool> {
         self.inner.agrees(view, changes, other)
     }
@@ -205,6 +221,12 @@ impl Backend for Follows {
     fn follows(&self, leaf: usize) -> bool {
         self.inner.follows(leaf)
     }
+    fn sums_up(&self) -> bool {
+        self.inner.sums_up()
+    }
+    fn expected(&self, view: &Value) -> Option<Value> {
+        self.inner.expected(view)
+    }
     fn agrees(&self, view: &Value, changes: &[(usize, Value)], other: &Value) -> Option<bool> {
         self.inner.agrees(view, changes, other)
     }
@@ -225,6 +247,31 @@ pub trait Rules: std::fmt::Debug + Send + Sync {
     fn derived(&self, ptr: &str, view: &Value) -> Vec<(String, Value)>;
     /// Like `Backend::check_with`; the format's own check has already passed.
     fn check(&self, ptr: &str, v: &Value, view: &Value) -> Result<(), String>;
+}
+
+/// Values that can't pass another one (health and its maximum), as pointers: (value, most). A
+/// value past the most is refused, and lowering the most brings the value down with it.
+#[derive(Debug)]
+pub struct Within(pub Vec<(String, String)>);
+
+impl Rules for Within {
+    fn derived(&self, ptr: &str, view: &Value) -> Vec<(String, Value)> {
+        let n = |p: &str| view.pointer(p).and_then(Value::as_i64);
+        self.0.iter().filter(|(v, most)| most == ptr && n(v) > n(most)).filter_map(|(v, most)| Some((v.clone(), Value::from(n(most)?)))).collect()
+    }
+    fn check(&self, ptr: &str, v: &Value, view: &Value) -> Result<(), String> {
+        for most in self.0.iter().filter(|(p, _)| p == ptr).filter_map(|(_, most)| view.pointer(most).and_then(Value::as_i64)) {
+            if v.as_i64().is_some_and(|n| n > most) {
+                return Err(format!("must be between 0 and {most}"));
+            }
+        }
+        Ok(())
+    }
+}
+
+/// The same value, where 5 and 5.0 are one number.
+fn same_number(a: &Value, b: &Value) -> bool {
+    a == b || a.is_f64() != b.is_f64() && a.is_number() && a.as_f64() == b.as_f64()
 }
 
 /// A format's own backend, plus rules that link its values.
@@ -273,6 +320,12 @@ impl Backend for Ruled {
     }
     fn follows(&self, leaf: usize) -> bool {
         self.inner.follows(leaf)
+    }
+    fn sums_up(&self) -> bool {
+        self.inner.sums_up()
+    }
+    fn expected(&self, view: &Value) -> Option<Value> {
+        self.inner.expected(view)
     }
     fn agrees(&self, view: &Value, changes: &[(usize, Value)], other: &Value) -> Option<bool> {
         self.inner.agrees(view, changes, other)
@@ -347,6 +400,15 @@ impl Backend for Offers {
     }
     fn offers(&self, leaf: usize) -> bool {
         leaf < self.first && self.inner.offers(leaf)
+    }
+    fn follows(&self, leaf: usize) -> bool {
+        leaf < self.first && self.inner.follows(leaf)
+    }
+    fn sums_up(&self) -> bool {
+        self.inner.sums_up()
+    }
+    fn expected(&self, view: &Value) -> Option<Value> {
+        self.inner.expected(view)
     }
     fn agrees(&self, view: &Value, changes: &[(usize, Value)], other: &Value) -> Option<bool> {
         let (own, new) = self.split(changes);
@@ -730,6 +792,11 @@ impl TreeDoc {
         walk(&self.view, &self.original, &mut String::new(), &mut out).then_some(out)
     }
 
+    /// Can this be compared with the file read back by its editable values alone?
+    pub fn compared_by_values(&self) -> bool {
+        self.backend.sums_up() || self.reshaped()
+    }
+
     /// After a layout-changing save: every ordinary value that `other` (the file read back)
     /// still has must be what was edited here.
     pub fn agrees_with(&self, other: &TreeDoc) -> bool {
@@ -739,10 +806,12 @@ impl TreeDoc {
         let changes = self.changes();
         self.backend.agrees(&self.view, &changes, &other.view).unwrap_or_else(|| {
             let all_there = changes.iter().all(|&(l, _)| !self.backend.reshapes(l) || self.backend.offers(l));
+            let expected = self.backend.expected(&self.view);
+            let want: &Value = expected.as_ref().unwrap_or(&self.view);
             self.editable.nodes().all(|(n, leaf)| {
                 self.backend.reshapes(leaf) && !self.backend.offers(leaf)
                     || self.backend.follows(leaf) && self.editable.look_up(&self.view, n) == self.editable.look_up(&self.original, n)
-                    || self.editable.look_up(&other.view, n).map_or(!all_there, |v| Some(v) == self.editable.look_up(&self.view, n))
+                    || self.editable.look_up(&other.view, n).map_or(!all_there, |v| self.editable.look_up(want, n).is_some_and(|w| same_number(v, w)))
             })
         })
     }
@@ -753,23 +822,22 @@ impl TreeDoc {
         fn is_zero(v: &Value) -> bool {
             v.as_f64() == Some(0.0)
         }
-        // A count that was edited to 0, a list of only those, or the row of one such item, where
-        // the rest is what the screen says about it. Anything else that is gone was lost.
-        fn emptied(t: &TreeDoc, ptr: &str, cur: &Value, orig: Option<&Value>) -> bool {
+        // A count that was edited to 0, a list of only those and of ones that were 0 already, or
+        // the row of one such item, where the rest is what the screen says about it: was anything
+        // emptied here? `None` when something else would be gone, which was lost.
+        fn emptied(t: &TreeDoc, ptr: &str, cur: &Value, orig: Option<&Value>) -> Option<bool> {
             match (cur, orig) {
                 (Value::Object(c), Some(Value::Object(o))) => {
-                    let mut gone = 0;
-                    let all = c.iter().all(|(k, v)| {
-                        let (p, was) = (format!("{ptr}/{}", esc(k)), o.get(k));
-                        let empty = emptied(t, &p, v, was);
-                        gone += usize::from(empty);
-                        empty || !v.is_object() && !v.is_array() && was == Some(v) && !t.editable.contains_key(&p)
-                    });
-                    all && gone > 0
+                    let mut any = false;
+                    for (k, v) in c {
+                        any |= emptied(t, &format!("{ptr}/{}", esc(k)), v, o.get(k))?;
+                    }
+                    Some(any)
                 }
-                (Value::String(c), Some(Value::String(o))) => c.is_empty() && !o.is_empty(),
-                (c, Some(o)) => is_zero(c) && o.is_number() && !is_zero(o),
-                _ => false,
+                (Value::String(c), Some(Value::String(o))) if c.is_empty() && !o.is_empty() => Some(true),
+                (c, Some(o)) if is_zero(c) && o.is_number() => Some(!is_zero(o)),
+                (c, Some(o)) => (!c.is_array() && c == o && !t.editable.contains_key(ptr)).then_some(false),
+                _ => None,
             }
         }
         fn same(t: &TreeDoc, ptr: &str, cur: &Value, orig: Option<&Value>, read: &Value) -> bool {
@@ -781,8 +849,12 @@ impl TreeDoc {
                         && c.iter().all(|(k, v)| {
                             let was = o.and_then(|o| o.get(k));
                             let p = format!("{ptr}/{}", esc(k));
-                            r.get(k).map_or_else(|| emptied(t, &p, v, was), |r| same(t, &p, v, was, r))
+                            r.get(k).map_or_else(|| emptied(t, &p, v, was) == Some(true), |r| same(t, &p, v, was, r))
                         })
+                }
+                (Value::Array(c), Value::Array(r)) => {
+                    let o = orig.and_then(Value::as_array);
+                    c.len() == r.len() && c.iter().zip(r).enumerate().all(|(i, (v, r))| same(t, &format!("{ptr}/{i}"), v, o.and_then(|o| o.get(i)), r))
                 }
                 _ => false,
             }
@@ -1060,7 +1132,6 @@ impl Patches {
 mod tests {
     use super::*;
 
-    /// Every number a text format stores reads back as the same number.
     /// Only what was set to 0 may be missing from the file read back.
     #[test]
     fn an_emptied_entry_may_go_but_nothing_else() {
@@ -1085,6 +1156,7 @@ mod tests {
         assert!(edited.emptied_in(&doc(&[7, 0, 0], &[])));
     }
 
+    /// Every number a text format stores reads back as the same number.
     #[test]
     fn plain_decimals_read_back_from_text() {
         for f in [3e38, -3.5e38, 1e300, 1.5e-7, 5e-324, f64::MAX, 0.1, 1e16, 2.0, -0.0] {

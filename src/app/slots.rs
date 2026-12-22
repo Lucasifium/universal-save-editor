@@ -100,7 +100,7 @@ impl App {
             ui.add_space(8.0);
             ui.horizontal(|ui| {
                 let ok = c.to != c.from && c.slots[c.from].used;
-                if ui.add_enabled(ok, egui::Button::new(RichText::new(tr("Copy slot")).color(Color32::WHITE)).fill(theme::ACCENT)).clicked() {
+                if ui.add_enabled(ok, egui::Button::new(RichText::new(tr("Copy slot")).color(theme::ON_ACCENT)).fill(theme::ACCENT)).clicked() {
                     choice = Some(true);
                 }
                 if safe_choice(ui.button(tr("Cancel"))).clicked() {

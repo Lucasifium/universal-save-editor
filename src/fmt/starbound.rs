@@ -603,4 +603,10 @@ pub(crate) mod tests {
             println!("{path}: ok ({} values, {} bytes -> {})", t.editable.len(), raw.len(), out.len());
         }
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }

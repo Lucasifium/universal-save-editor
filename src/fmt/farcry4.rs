@@ -281,4 +281,11 @@ mod tests {
             assert_eq!(parse(&out).unwrap().view.pointer("/Ajay/Money"), Some(&Value::from(1_234_567)));
         }
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("made", &made(true), 30);
+        crate::edit_fuzz::edits_hold("made", &made(false), 30);
+    }
 }

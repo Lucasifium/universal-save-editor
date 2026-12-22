@@ -806,4 +806,10 @@ pub mod tests {
         assert!(doc.agrees_with(&parse(&out, Some(&file)).unwrap()));
         std::fs::write(std::env::var("SDTD_OUT").expect("SDTD_OUT"), out).unwrap();
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
 }

@@ -163,4 +163,10 @@ mod tests {
             assert_eq!(t2.view.pointer(&p).unwrap(), 123_456);
         }
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("fake", &fake(), 30);
+    }
 }

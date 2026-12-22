@@ -158,4 +158,10 @@ mod tests {
         assert_eq!(again.view.pointer("/Infusions/Health").unwrap(), 10);
         assert!(parse(b"nothing like a save here, not at all").is_err());
     }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("player", &player(10, 100), 30);
+    }
 }
