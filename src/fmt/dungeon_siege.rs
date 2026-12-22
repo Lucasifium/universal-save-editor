@@ -256,6 +256,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let path = ["Party", &name, label];
             if h.known {
                 b.ranged(&path, 4 + (n * SHOWN.len() + i) * 4, Kind::I32, h.bias[skill], MOST_LEVEL);
+                if skill >= 4 {
+                    // The character level shown follows from these.
+                    b.moves(&path);
+                }
             } else {
                 b.info(&path, shown_level(h, skill));
             }
@@ -397,6 +401,8 @@ mod tests {
             assert_eq!(party.gold_world.len(), if with_world { 2 } else { 0 });
             assert!(party.heroes.iter().all(|h| h.known && h.world.is_some() == with_world));
             let again = parse(&out).unwrap();
+            assert_ne!(again.view.pointer("/Party/Friend/Level"), doc.view.pointer("/Party/Friend/Level"));
+            assert!(doc.reshaped() && doc.agrees_with(&again));
             assert_eq!(again.view.pointer("/Party/Friend/Ranged").unwrap(), 30);
             assert_eq!(again.view.pointer("/Party/Friend/Melee").unwrap(), 21);
             assert!(again.editable.contains_key("/Overview/Gold"));

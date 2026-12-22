@@ -665,7 +665,8 @@ impl Layer {
             Layer::Stoneshard { .. } => "Stoneshard save (zlib and MD5)".into(),
             Layer::Astroneer => "Astroneer save (zlib)".into(),
             Layer::SizePrefixedGvas => "Length-prefixed Unreal save".into(),
-            Layer::Satisfactory { info } if info.header.is_empty() => "Unreal save (zlib chunks)".into(),
+            // Satisfactory's own header names the map and the session, so it is never this short.
+            Layer::Satisfactory { info } if !info.r2 && info.header.len() < 16 => "Unreal save (zlib chunks)".into(),
             Layer::Satisfactory { info } => if info.r2 { "Remnant 2 save (zlib chunks)".into() } else { "Satisfactory save (zlib chunks)".into() },
             Layer::Civ7 { .. } => "Civilization VII save (zlib chunks)".into(),
             Layer::Tld { .. } => "The Long Dark save (nested LZF)".into(),

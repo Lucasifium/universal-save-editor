@@ -53,8 +53,8 @@ is written.
 **Flash and AIR games**: `.sol` shared objects (AMF0 and AMF3) open with every value by name and
 are written back with each value's own type; anything the editor doesn't show (dates, byte arrays,
 class names, references) is kept as it was. *Flash and AIR games (.sol saves)* lists the Flash
-Player folders by site. Read and written with Ruffle's parser; checked on 66 public sample files,
-each written back byte for byte (the few the parser can't write back exactly open in the hex view).
+Player folders by site. Read and written with Ruffle's parser. A file the parser can't write back exactly opens in the hex
+view.
 
 **OpenFL and HaxeFlixel games**: their `.sol` files are Haxe serialization text, not Flash's AMF.
 They open with every value by name (objects, lists, maps, enums) and are written back with only the
@@ -84,9 +84,7 @@ the emulator.
 way, one file of the save folder at a time: `.mcs` and `.psx` (PlayStation), `.psu` (uLaunchELF),
 `.max` (Action Replay Max, LZARI-packed), `.cbs` (CodeBreaker, encrypted and zlib-packed),
 `.xps`/`.sps` (Xploder and SharkPort) and PS3 `.psv` (PlayStation and PlayStation 2 saves for the
-PS3, signed again on save). Each is packed back in its own format. Checked on real `.max` and
-`.psu` saves, whose Action Replay packing is reproduced byte for byte, and on `.psv` files signed by
-MemcardRex and Apollo, whose signatures come out the same.
+PS3, signed again on save). Each is packed back in its own format.
 
 **Unity PlayerPrefs**: many Unity games keep coins, unlocks and settings in PlayerPrefs instead of
 a save file. *Unity games (PlayerPrefs)* lists them: on Windows each Unity game's registry key
@@ -139,8 +137,7 @@ searched and its CRC-32 is made again on save), Astroneer (`.savegame`, written 
 Civilization VII (`.Civ7Save`, chunked zlib between a header and a footer; each player's gold and influence
 are on the Tree where the save keeps them in the known place). Craftopia's `.ocs` is gzip over JSON and opens
 by name. Avatar: Frontiers of Pandora and Okami HD are listed with their save
-folders and open in the Hex view for Value search. The Civilization VII container was checked on public sample saves (unpack, repack and
-read back).
+folders and open in the Hex view for Value search.
 
 **S.T.A.L.K.E.R. (Shadow of Chernobyl, Clear Sky, Call of Pripyat)**: the `.sav`/`.scop` LZO container is unpacked
 and packed again; the player's money, rank and reputation are on their own screen, with name, health and the
@@ -160,14 +157,12 @@ unpacked when the save's folder name carries the title ID, as a save exported fr
 emulator does (`BLUS31156-SAVE`, `CUSA12345`). The game's own patch file does the work: its decrypt
 and decompress codes run when the save opens, and its checksum, compress and encrypt codes run again
 on save. A save is only opened this way when packing it again gives back exactly what it read, and
-checksums stored inside the data show as zeros and are filled in on save. Checked byte for byte on 18
-real encrypted saves from the save-decrypters project.
+checksums stored inside the data show as zeros and are filled in on save.
 
 **Dreamcast saves**: VMU save files (`.vms`, with or without their `.vmi`) open with the header's
 CRC kept right: it shows as zeros and is worked out again on save. Nexus memory card `.dci` files
 open the same way, with their swapped byte order undone and put back. Saves whose header CRC is
-unused open as plain data. Checked on 300 real saves from the Apollo save database: every save with
-a CRC came back byte for byte.
+unused open as plain data.
 
 **Sega Saturn saves**: single saves from PC and flash-cart tools open without their header: `.bup`
 (Pseudo Saturn Kai), `.sro` (SAROO, CRC-32 worked out again on save), `.xml` (SS Backup RAM Parser),
@@ -175,8 +170,7 @@ a CRC came back byte for byte.
 time (Tools › Open another file in this archive lists the rest): the console's backup RAM as
 emulators store it (Mednafen and Beetle `.bkr`, Yabause and Kronos `bkram.bin`) and SAROO's
 `SS_SAVE.BIN` and `SS_MEMS.BIN`. A save in an image keeps its size and its bytes go back where they
-came from. Checked on 170 real saves from saturn-save-tools in both `.bup` and `.sro` form, and on
-Comms Link block dumps, which read the same as the matching `.bup` files.
+came from.
 </details>
 
 <details>
@@ -222,77 +216,77 @@ The games with a screen of their own are listed under *Game screens* above.
 
 **Game engines**
 
-| Format | Typical files | Verified against |
-|---|---|---|
-| Ren'Py saves + persistent | `1-1-LT1.save`, `persistent` | Ren'Py 8.5's own Python + signature code |
-| RPG Maker MV / MZ | `.rpgsave`, `.rmmzsave` | round-trip tests |
-| RPG Maker XP / VX / VX Ace | `.rxdata`, `.rvdata`, `.rvdata2` (Ruby Marshal) | Ruby's own `Marshal.load` |
-| RPG Maker 2000 / 2003 | `.lsd` | a separate reader of the format + a sample save |
-| Unreal Engine 4/5 | `.sav` (GVAS) | spec tests + a sample save |
-| Unity — .NET BinaryFormatter | `.dat`, `.sav`, … | .NET's own BinaryFormatter; ~20 sample saves |
-| Unity — Easy Save 3 | `.es3` (JSON, optionally AES + gzip) | .NET's AES/PBKDF2; default password tried automatically |
-| Godot | `store_var` binary saves of Godot 3 and 4; `ConfigFile` and `.tres` text; binary `.res`; `open_compressed` and `open_encrypted_with_pass` files | sample files, spec-based tests (unsupported variants fall back to hex) |
-| GameMaker | text of `ds_map_write`, `ds_list_write` and `ds_grid_write`, as a whole file, as lines or as values of an INI file | sample files, round-trip tests |
-| KiriKiri / KAG | `.ksd`, `.kdt` (`saveStruct` text: plain, scrambled, packed or after a load-screen picture) | sample files, round-trip tests |
-| Adventure Creator (Unity) | save files in JSON, XML or binary form; global and scene variables one by one | sample files, round-trip tests |
-| Unity (Odin Serializer) | binary data of any game; dictionaries by key | sample files, round-trip tests |
-| WOLF RPG Editor | `SaveData<nn>.sav` (scrambled or plain, with its byte-sum check; the game's own database and its plain variables, up to version 3.279), for viewing | sample saves, round-trip tests |
-| Kagero: Deception II (PlayStation) | *Traps* (PlayStation memory card, `.mcs`, `.psx` or `.psv` save, USA and Europe): the Ark you hold and the total earned, clear count, slain enemies, endings seen, every trap unlocked and how often each was used, and the options; the check bytes are written again (checked on public saves) |
-| LÖVE / Lua games | `return { ... }` table saves (plain or deflated) | sample saves |
-| TyranoScript / TyranoBuilder | *Story* (`.sav`, URL-escaped JSON): the variables of every save slot, and those all slots share | sample files, JavaScript `escape()` test vectors |
-| Twine / SugarCube | *Story* (exported saves, LZString): the variables of the moment you saved at | sample files, round-trip tests |
-| Naninovel (Unity) | *Story* (`GameSave001.nson` or `.json`, `GlobalSave`): variables, unlocked items and the state of the game's own services | sample files, round-trip tests |
-| BALL x PIT | `meta1.yankai` (Odin Serializer binary; numbers patched in place) | public sample, round-trip tests |
-| Barotrauma | `.save` (gzip file bundle) | sample saves |
-| Big Ambitions | `.hsg` (gzip around Odin Serializer binary; numbers patched in place) | public sample, round-trip tests |
-| Spiritfarer | `SF_SAVE_GAME<n>.sav` (Odin Serializer binary; numbers and text patched in place) | public sample, round-trip tests |
-| TUNIC | `.tunic` (plain text lines, a name and a value each) | sample saves, round-trip tests |
-| 7 Days to Die | `Player/<id>.ttp` (the progression block, found by structure and patched in place) | public player files (1.0 to 2.x), round-trip tests |
-| Monster Hunter: World | `SAVEDATA1000` last written before the Iceborne update (Blowfish with SHA-1 signature; every save written since, with or without the expansion, is not supported yet) | a public save (byte-identical re-encryption), round-trip tests |
-| Nine Sols | `flags.sav` (raw deflate over MessagePack with a JSON slot summary) | sample save, round-trip tests |
-| Gears Tactics | `geargamesavegame_slot_<n>` (old-layout Unreal GVAS) | public samples |
-| Euro Truck Simulator 2, American Truck Simulator | `game.sii`, `info.sii`, `profile.sii` (`SiiNunit` text or the binary form, plain or in the encrypted `ScsC` wrapper; edits written in place) | about 100 public saves, round-trip tests |
-| Marvel's Spider-Man Remastered, Miles Morales | `slot<n>-s.save`, `-userprefs.save` (DAT1 sections with named fields; numbers patched in place, text read-only; items by id) | public saves, round-trip tests |
-| Split Fiction | `SaveData.Split` (tab-indented text flags and counters) | public samples |
-| Marvel's Midnight Suns | `.sav` (`ADOC` header, zlib chunks inside zlib chunks, a game-state history of Unreal properties, FNV-1a checksums) | public sample, round-trip tests |
-| Axiom Verge | `Save<n>.sav` (AES-128-CBC XML, fixed key) | public sample |
-| Geometry Dash | `CCGameManager.dat` (XOR 11, base64, gzip, short-tag plist) | public sample |
-| CrossCode | `cc.save` (JSON with AES-256-CBC slots, OpenSSL passphrase key) | public samples |
-| Rain World | `sav` (DataContract XML, MD5 with a salt; the 2018 plain-text `sav.txt` is not read) | public samples |
-| Madden NFL 25 and 26 | `CAREER-<name>` franchise files (`FBCHUNKS` header, zlib, `FrTk` tables with bit-packed records) | public sample files, round-trip tests |
-| Don't Starve Together | world session files (plain Lua `savedata` statements); player files (a 3-byte head holding the Lua text's length in 15 bits, `return { ... }`, then a binary tail kept as it is) | public samples |
-| Xenonauts | `.sav` (`onex` binary stream; funds and soldier stats patched in place) | public samples |
-| Atelier Ryza and Ryza 2 | `GameData<n>\data.dat`, `AutoSave\data.dat` (shuffled, keyed and compressed tagged tree; Cole patched in place) | public samples |
-| Dragon Ball Xenoverse 2 | `DBXV2.sav` (AES-256-CTR with a second key inside, MD5 and header sums; zeni, TP medals and custom characters patched in place) | public samples |
-| Disgaea PC | `SAVE<n>.DAT` (XOR with a per-file key, `YKCMP_V1` byte compression; characters patched, then packed again) | public samples |
-| Hyperdimension Neptunia Re;Birth1 | `dataNNNN.sav` (plain data; credits and party stats patched, the MD5 in `dataNNNN.savslot` redone) | public samples |
-| Trials of Mana | `SDAT<nn>.sav` (Unreal GVAS; Lucre, level and total experience patched; the bag has a fixed place for every item, and an added one gets its type and its ring menu number) | public samples |
-| Triangle Strategy | `TRIANGLE_STRATEGY-SaveData_N.sav` (Unreal GVAS around one block, scrambled with a byte table made from its own SHA-1; read in order up to the edited values, and the SHA-1 is made again) | public saves |
-| Kingdom Hearts: Chain of Memories | `.sav` (GBA, four slots with a word-sum check; the checks are made again for each edited slot) | public sample |
-| Fire Emblem: The Blazing Blade | `.sav` (GBA, three slots with a 32-bit sum-and-xor check; the check is made again for each edited slot) | public sample |
-| Kingdom Come: Deliverance II | `.whs` (description XML, 32 KiB zlib pieces, an MD5 trailer; a tree of `[u16 id][u32 length]` records holding each soul and its inventory; the player's groschen and the counts of his item stacks patched in place; item names from the community item-id list) | public samples |
-| Advance Wars | `.sav` (GBA flash, 0x1000-byte sectors; the sector with the highest save count is edited and its check made again) | public sample |
-| Castlevania: Aria of Sorrow | `.sav` (GBA, three slots; plain values, no checksum known; the Castlevania Collection's packed saves are not read) | public sample |
-| Paper Mario: The Thousand-Year Door | `.gci` (GameCube, four slots with a byte-sum check and its complement; both are made again for each edited slot) | public sample |
-| Super Mario RPG: Legend of the Seven Stars | `.srm` / `.sav` (SNES, four slots with a byte-sum check; the sum is made again for each edited slot) | public sample |
-| Grand Theft Auto IV | `SGTA400` … `SGTA414` (32 `BLOCK` sections and a byte sum; money, health, armor, ammo and statistics patched in place, the sum moved by the change) | a public save |
-| Dragon Quest Builders 2 | `CMNDAT.BIN` (`aerC` header, zlib; numbers patched in place, new items go to free bag slots, the file keeps its size) | public saves of both layouts |
-| Trails through Daybreak I and II, Trails beyond the Horizon, Trails in the Sky 1st and 2nd Chapter | `user.dat` (one zstd frame with its length in the header, or plain) or `savedata` of the 2nd Chapter (that frame with the picture and text of the slot); numbers patched in place, the CRC-32 at 0x08 rewritten | public saves of all five games |
-| Suikoden I & II HD Remaster | `DataN` in `gsd1` and `gsd2` (AES-256-CBC JSON; the salt is kept, and only the numbers that changed are written into the text) | public saves |
-| Trails into Reverie | `saveNNN.dat` (plain or one zstd frame; five bags of 16-byte records, the first is the one in use; the CRC-32 at 0x0C rewritten). Files of the Clouded Leopard release add a signature and aren't opened | public saves |
-| Tokyo Xanadu eX+ | `saveNNN.dat` (1,408,880 bytes, no checksum; two copies of the game, of which the first is edited; bags of 16-byte records as in Trails into Reverie, the first is the one in use) | public saves |
-| Trails of Cold Steel (PC) | `saveNNN.dat` (460,992 bytes, no checksum; a bag of 36-byte records ended by item number 9999) | public saves |
-| Trails in the Sky, SC and the 3rd (original releases) | `SVDATnnn.SAV` (212,160, 177,184 and 184,176 bytes, no checksum; a bag of item and count pairs ended by zeros; in SC and the 3rd the experience follows a changed level) | public saves |
-| Trails of Cold Steel II, III and IV (PC) | `saveNNN.dat`, `autosaveNN.dat` (493,976, 1,311,424 and 1,463,976 bytes; three bags of 32-byte records, the first is the one in use; the experience follows a changed level; the CRC-32 at 0x0C of IV rewritten) | public saves |
-| Trails from Zero, Zero no Kiseki KAI | the containers of Trails to Azure; in the KAI release the party is 4 bytes earlier and the rest 0x1008 later | public saves of the KAI release |
-| Trails to Azure, Ao no Kiseki KAI | `savedata.dat` (one zstd frame, or plain) and `NNN_save.bin` (AES-128-CBC); the bag is one list of item numbers and counts, rewritten when an item is added or removed; both checksums at the end rewritten | public save of the NISA release |
-| Stranger of Paradise: Final Fantasy Origin | `SAVEDATA.BIN` (AES-128-CBC over the whole file; fixed offsets, numbers patched in place) | public save |
-| Secret of Mana (2018) | `slot_NN.sav`, `slot_auto.sav` (`MRDA`, named records without a checksum; numbers patched in place) | public saves |
-| Final Fantasy III (3D Remake) | `SAVE.BIN` (three slots 0x3B40 bytes apart and the quicksave at 0xB1C0; gil, character records and bag entries patched in place, new items put in the first free bag entry, each slot's word sum made again) | a public save |
-| Final Fantasy IV: The After Years | `SAVE.BIN` (33 slots of 0x42F0 bytes; gil, character records and bag entries patched in place, new items put behind the last bag entry, each slot's word sum made again) | a public save |
-| The Last Remnant | plain `savegame00`… (1,719,936 bytes, `SAVE`; gold, Battle Rank, play time, kills and the 12-byte item records at 0x209EC patched in place, the SHA-1 at 0x0C rewritten) | a public save |
-| Mount & Blade: Warband | `sg00.sav` … `sg08.sav` (`WRDR` record stream, read to its end; numbers patched in place) | public samples |
-| Palworld (older) | `.sav` with `PlZ` header | round-trip tests (newer `PlM` saves are covered by the Palworld row) |
+| Format | Typical files |
+|---|---|
+| Ren'Py saves + persistent | `1-1-LT1.save`, `persistent` |
+| RPG Maker MV / MZ | `.rpgsave`, `.rmmzsave` |
+| RPG Maker XP / VX / VX Ace | `.rxdata`, `.rvdata`, `.rvdata2` (Ruby Marshal) |
+| RPG Maker 2000 / 2003 | `.lsd` |
+| Unreal Engine 4/5 | `.sav` (GVAS) |
+| Unity — .NET BinaryFormatter | `.dat`, `.sav`, … |
+| Unity — Easy Save 3 | `.es3` (JSON, optionally AES + gzip) |
+| Godot | `store_var` binary saves of Godot 3 and 4; `ConfigFile` and `.tres` text; binary `.res`; `open_compressed` and `open_encrypted_with_pass` files |
+| GameMaker | text of `ds_map_write`, `ds_list_write` and `ds_grid_write`, as a whole file, as lines or as values of an INI file |
+| KiriKiri / KAG | `.ksd`, `.kdt` (`saveStruct` text: plain, scrambled, packed or after a load-screen picture) |
+| Adventure Creator (Unity) | save files in JSON, XML or binary form; global and scene variables one by one |
+| Unity (Odin Serializer) | binary data of any game; dictionaries by key |
+| WOLF RPG Editor | `SaveData<nn>.sav` (scrambled or plain, with its byte-sum check; the game's own database and its plain variables, up to version 3.279), for viewing |
+| Kagero: Deception II (PlayStation) | *Traps* (PlayStation memory card, `.mcs`, `.psx` or `.psv` save, USA and Europe): the Ark you hold and the total earned, clear count, slain enemies, endings seen, every trap unlocked and how often each was used, and the options; the check bytes are written again |
+| LÖVE / Lua games | `return { ... }` table saves (plain or deflated) |
+| TyranoScript / TyranoBuilder | *Story* (`.sav`, URL-escaped JSON): the variables of every save slot, and those all slots share |
+| Twine / SugarCube | *Story* (exported saves, LZString): the variables of the moment you saved at |
+| Naninovel (Unity) | *Story* (`GameSave001.nson` or `.json`, `GlobalSave`): variables, unlocked items and the state of the game's own services |
+| BALL x PIT | `meta1.yankai` (Odin Serializer binary; numbers patched in place) |
+| Barotrauma | `.save` (gzip file bundle) |
+| Big Ambitions | `.hsg` (gzip around Odin Serializer binary; numbers patched in place) |
+| Spiritfarer | `SF_SAVE_GAME<n>.sav` (Odin Serializer binary; numbers and text patched in place) |
+| TUNIC | `.tunic` (plain text lines, a name and a value each) |
+| 7 Days to Die | `Player/<id>.ttp` (the progression block, found by structure and patched in place) |
+| Monster Hunter: World | `SAVEDATA1000` last written before the Iceborne update (Blowfish with SHA-1 signature; every save written since, with or without the expansion, is not supported yet) |
+| Nine Sols | `flags.sav` (raw deflate over MessagePack with a JSON slot summary) |
+| Gears Tactics | `geargamesavegame_slot_<n>` (old-layout Unreal GVAS) |
+| Euro Truck Simulator 2, American Truck Simulator | `game.sii`, `info.sii`, `profile.sii` (`SiiNunit` text or the binary form, plain or in the encrypted `ScsC` wrapper; edits written in place) |
+| Marvel's Spider-Man Remastered, Miles Morales | `slot<n>-s.save`, `-userprefs.save` (DAT1 sections with named fields; numbers patched in place, text read-only; items by id) |
+| Split Fiction | `SaveData.Split` (tab-indented text flags and counters) |
+| Marvel's Midnight Suns | `.sav` (`ADOC` header, zlib chunks inside zlib chunks, a game-state history of Unreal properties, FNV-1a checksums) |
+| Axiom Verge | `Save<n>.sav` (AES-128-CBC XML, fixed key) |
+| Geometry Dash | `CCGameManager.dat` (XOR 11, base64, gzip, short-tag plist) |
+| CrossCode | `cc.save` (JSON with AES-256-CBC slots, OpenSSL passphrase key) |
+| Rain World | `sav` (DataContract XML, MD5 with a salt; the 2018 plain-text `sav.txt` is not read) |
+| Madden NFL 25 and 26 | `CAREER-<name>` franchise files (`FBCHUNKS` header, zlib, `FrTk` tables with bit-packed records) |
+| Don't Starve Together | world session files (plain Lua `savedata` statements); player files (a 3-byte head holding the Lua text's length in 15 bits, `return { ... }`, then a binary tail kept as it is) |
+| Xenonauts | `.sav` (`onex` binary stream; funds and soldier stats patched in place) |
+| Atelier Ryza and Ryza 2 | `GameData<n>\data.dat`, `AutoSave\data.dat` (shuffled, keyed and compressed tagged tree; Cole patched in place) |
+| Dragon Ball Xenoverse 2 | `DBXV2.sav` (AES-256-CTR with a second key inside, MD5 and header sums; zeni, TP medals and custom characters patched in place) |
+| Disgaea PC | `SAVE<n>.DAT` (XOR with a per-file key, `YKCMP_V1` byte compression; characters patched, then packed again) |
+| Hyperdimension Neptunia Re;Birth1 | `dataNNNN.sav` (plain data; credits and party stats patched, the MD5 in `dataNNNN.savslot` redone) |
+| Trials of Mana | `SDAT<nn>.sav` (Unreal GVAS; Lucre, level and total experience patched; the bag has a fixed place for every item, and an added one gets its type and its ring menu number) |
+| Triangle Strategy | `TRIANGLE_STRATEGY-SaveData_N.sav` (Unreal GVAS around one block, scrambled with a byte table made from its own SHA-1; read in order up to the edited values, and the SHA-1 is made again) |
+| Kingdom Hearts: Chain of Memories | `.sav` (GBA, four slots with a word-sum check; the checks are made again for each edited slot) |
+| Fire Emblem: The Blazing Blade | `.sav` (GBA, three slots with a 32-bit sum-and-xor check; the check is made again for each edited slot) |
+| Kingdom Come: Deliverance II | `.whs` (description XML, 32 KiB zlib pieces, an MD5 trailer; a tree of `[u16 id][u32 length]` records holding each soul and its inventory; the player's groschen and the counts of his item stacks patched in place; item names from the community item-id list) |
+| Advance Wars | `.sav` (GBA flash, 0x1000-byte sectors; the sector with the highest save count is edited and its check made again) |
+| Castlevania: Aria of Sorrow | `.sav` (GBA, three slots; plain values, no checksum known; the Castlevania Collection's packed saves are not read) |
+| Paper Mario: The Thousand-Year Door | `.gci` (GameCube, four slots with a byte-sum check and its complement; both are made again for each edited slot) |
+| Super Mario RPG: Legend of the Seven Stars | `.srm` / `.sav` (SNES, four slots with a byte-sum check; the sum is made again for each edited slot) |
+| Grand Theft Auto IV | `SGTA400` … `SGTA414` (32 `BLOCK` sections and a byte sum; money, health, armor, ammo and statistics patched in place, the sum moved by the change) |
+| Dragon Quest Builders 2 | `CMNDAT.BIN` (`aerC` header, zlib; numbers patched in place, new items go to free bag slots, the file keeps its size) |
+| Trails through Daybreak I and II, Trails beyond the Horizon, Trails in the Sky 1st and 2nd Chapter | `user.dat` (one zstd frame with its length in the header, or plain) or `savedata` of the 2nd Chapter (that frame with the picture and text of the slot); numbers patched in place, the CRC-32 at 0x08 rewritten |
+| Suikoden I & II HD Remaster | `DataN` in `gsd1` and `gsd2` (AES-256-CBC JSON; the salt is kept, and only the numbers that changed are written into the text) |
+| Trails into Reverie | `saveNNN.dat` (plain or one zstd frame; five bags of 16-byte records, the first is the one in use; the CRC-32 at 0x0C rewritten). Files of the Clouded Leopard release add a signature and aren't opened |
+| Tokyo Xanadu eX+ | `saveNNN.dat` (1,408,880 bytes, no checksum; two copies of the game, of which the first is edited; bags of 16-byte records as in Trails into Reverie, the first is the one in use) |
+| Trails of Cold Steel (PC) | `saveNNN.dat` (460,992 bytes, no checksum; a bag of 36-byte records ended by item number 9999) |
+| Trails in the Sky, SC and the 3rd (original releases) | `SVDATnnn.SAV` (212,160, 177,184 and 184,176 bytes, no checksum; a bag of item and count pairs ended by zeros; in SC and the 3rd the experience follows a changed level) |
+| Trails of Cold Steel II, III and IV (PC) | `saveNNN.dat`, `autosaveNN.dat` (493,976, 1,311,424 and 1,463,976 bytes; three bags of 32-byte records, the first is the one in use; the experience follows a changed level; the CRC-32 at 0x0C of IV rewritten) |
+| Trails from Zero, Zero no Kiseki KAI | the containers of Trails to Azure; in the KAI release the party is 4 bytes earlier and the rest 0x1008 later |
+| Trails to Azure, Ao no Kiseki KAI | `savedata.dat` (one zstd frame, or plain) and `NNN_save.bin` (AES-128-CBC); the bag is one list of item numbers and counts, rewritten when an item is added or removed; both checksums at the end rewritten |
+| Stranger of Paradise: Final Fantasy Origin | `SAVEDATA.BIN` (AES-128-CBC over the whole file; fixed offsets, numbers patched in place) |
+| Secret of Mana (2018) | `slot_NN.sav`, `slot_auto.sav` (`MRDA`, named records without a checksum; numbers patched in place) |
+| Final Fantasy III (3D Remake) | `SAVE.BIN` (three slots 0x3B40 bytes apart and the quicksave at 0xB1C0; gil, character records and bag entries patched in place, new items put in the first free bag entry, each slot's word sum made again) |
+| Final Fantasy IV: The After Years | `SAVE.BIN` (33 slots of 0x42F0 bytes; gil, character records and bag entries patched in place, new items put behind the last bag entry, each slot's word sum made again) |
+| The Last Remnant | plain `savegame00`… (1,719,936 bytes, `SAVE`; gold, Battle Rank, play time, kills and the 12-byte item records at 0x209EC patched in place, the SHA-1 at 0x0C rewritten) |
+| Mount & Blade: Warband | `sg00.sav` … `sg08.sav` (`WRDR` record stream, read to its end; numbers patched in place) |
+| Palworld (older) | `.sav` with `PlZ` header |
 
 **Data formats**: JSON, XML (span-patched, keeps formatting), INI/CFG, TOML (keeps comments),
 YAML (`.yml`/`.yaml`), Apple plist (binary and XML), MessagePack (also in a file filled up with zeros), CBOR, BSON, SQLite (real `UPDATE`s;
