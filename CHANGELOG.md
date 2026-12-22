@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Redneck Rampage: new screen for health, ammo, weapons and items.
 - Duke Nukem 3D: new screen for health, armor, ammo, weapons and items.
 - Descent 3: new screen for shields, energy, weapons and ammo.
 - Miasmata: new screen for needs, medicine and the canteen.

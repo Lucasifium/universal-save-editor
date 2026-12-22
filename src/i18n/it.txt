@@ -55338,3 +55338,24 @@ Scuba Gear
 = Attrezzatura subacquea
 Protective Boots
 = Stivali protettivi
+
+# Redneck Rampage
+
+A GAME file from the game folder. Health, ammo, weapons and items. Close the game first.
+= Un file GAME della cartella del gioco. Salute, munizioni, armi e oggetti. Chiudi prima il gioco.
+Game screen: health, ammo, weapons and items
+= Schermata di gioco: salute, munizioni, armi e oggetti
+Leonard
+= Leonard
+Alien Arm Gun
+= Cannone da braccio alieno
+Whiskey
+= Whisky
+Moonshine
+= Liquore di contrabbando
+Cow Pies
+= Sterco di mucca
+Snorkel
+= Boccaglio
+Hip Waders
+= Stivali da pesca

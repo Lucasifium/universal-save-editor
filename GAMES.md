@@ -777,7 +777,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>R</strong> (48)</summary>
+<summary><strong>R</strong> (49)</summary>
 
 | Game | Screen |
 |---|---|
@@ -792,6 +792,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Red Dead Redemption (PC; the PS4 and Switch release uses the same format) | *John*: money, honor, fame and the Dead Eye meter. *Consumables*: snake oil, moonshine, chewing tobacco, medicine, tonics, bait, apples and horse pills. Weapons, horses and kit are listed as owned. Works with Story, Hardcore and Undead Nightmare saves. |
 | Red Dead Redemption 2 (PC, story mode) | *Arthur*: cash, honor, the health, stamina and Dead Eye cores and XP, weight and saved health. *Camp*: camp funds. The satchel's ammunition, consumables, herbs and provisions (gold bars included, and they can be added). *Horses*: each horse's bonding XP, dirt and hunger. *Weapon condition*: each gun's wear, rust, soot and dirt. 17 statistics, the clock, and bounties shown. Supplies the satchel lacks can be added, which makes the save grow. *Challenges*: the rank (0 to 10) of the nine story challenges. *Compendium*: studied or discovered ticks for animals, plants, fish and horses, and owned ticks for weapons and equipment. |
 | Red Wings: American Aces | *Progress*: stars for the skill tree, skills, planes, and the stars and scores of every solo mission. |
+| Redneck Rampage | *Leonard*: health, ammo, weapons and items, with the episode and level shown |
 | Remnant: From the Ashes | *Traits* you have learnt up to 20, with the trait rank kept in step. *Materials*: scrap, iron, lumenite crystals, simulacrums and glowing fragments. *Consumables*, and *Gear* levels up to 20, or 10 for boss weapons. Reads every character in the profile. `profile.sav` |
 | Ren'Py visual novels | *Story*: the game's numbers, flags, text variables and lists with a filter, money and the like up front. *Shared file (`persistent`)*: gallery, ending and achievement flags one by one or all at once. |
 | Rescue 2013: Everyday Heroes | *Crew*: funds, and the fitness, skill, missions and morale of every crew member. |

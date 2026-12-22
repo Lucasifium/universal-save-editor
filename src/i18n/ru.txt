@@ -55181,3 +55181,24 @@ Scuba Gear
 = Акваланг
 Protective Boots
 = Защитные ботинки
+
+# Redneck Rampage
+
+A GAME file from the game folder. Health, ammo, weapons and items. Close the game first.
+= Файл GAME из папки игры. Здоровье, боеприпасы, оружие и предметы. Сначала закройте игру.
+Game screen: health, ammo, weapons and items
+= Экран игры: здоровье, боеприпасы, оружие и предметы
+Leonard
+= Леонард
+Alien Arm Gun
+= Наручная пушка пришельцев
+Whiskey
+= Виски
+Moonshine
+= Самогон
+Cow Pies
+= Коровьи лепёшки
+Snorkel
+= Дыхательная трубка
+Hip Waders
+= Болотные сапоги

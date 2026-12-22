@@ -55181,3 +55181,24 @@ Scuba Gear
 = Dalış Takımı
 Protective Boots
 = Koruyucu Botlar
+
+# Redneck Rampage
+
+A GAME file from the game folder. Health, ammo, weapons and items. Close the game first.
+= Oyun klasöründeki bir GAME dosyası. Sağlık, mühimmat, silahlar ve eşyalar. Önce oyunu kapat.
+Game screen: health, ammo, weapons and items
+= Oyun ekranı: sağlık, mühimmat, silahlar ve eşyalar
+Leonard
+= Leonard
+Alien Arm Gun
+= Uzaylı Kol Topu
+Whiskey
+= Viski
+Moonshine
+= Kaçak içki
+Cow Pies
+= İnek Tezekleri
+Snorkel
+= Şnorkel
+Hip Waders
+= Kasık Çizmesi

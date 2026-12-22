@@ -55340,3 +55340,24 @@ Scuba Gear
 = 스쿠버 장비
 Protective Boots
 = 보호 부츠
+
+# Redneck Rampage
+
+A GAME file from the game folder. Health, ammo, weapons and items. Close the game first.
+= 게임 폴더의 GAME 파일. 체력, 탄약, 무기, 아이템. 먼저 게임을 종료하세요.
+Game screen: health, ammo, weapons and items
+= 게임 화면: 체력, 탄약, 무기, 아이템
+Leonard
+= 레너드
+Alien Arm Gun
+= 에일리언 암 건
+Whiskey
+= 위스키
+Moonshine
+= 밀주
+Cow Pies
+= 쇠똥
+Snorkel
+= 스노클
+Hip Waders
+= 낚시 장화

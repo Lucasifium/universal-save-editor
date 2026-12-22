@@ -1018,4 +1018,5 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Miasmata", "survival"),
     ("Descent 3", "shooter"),
     ("Duke Nukem 3D", "shooter"),
+    ("Redneck Rampage", "shooter"),
 ];

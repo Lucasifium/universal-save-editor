@@ -55175,3 +55175,24 @@ Scuba Gear
 = 潜水装备
 Protective Boots
 = 防护靴
+
+# Redneck Rampage
+
+A GAME file from the game folder. Health, ammo, weapons and items. Close the game first.
+= 游戏文件夹中的 GAME 文件。生命值、弹药、武器和物品。请先关闭游戏。
+Game screen: health, ammo, weapons and items
+= 游戏界面：生命值、弹药、武器和物品
+Leonard
+= 伦纳德
+Alien Arm Gun
+= 外星臂炮
+Whiskey
+= 威士忌
+Moonshine
+= 私酿酒
+Cow Pies
+= 牛粪
+Snorkel
+= 呼吸管
+Hip Waders
+= 涉水长靴

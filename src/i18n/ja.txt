@@ -55325,3 +55325,24 @@ Scuba Gear
 = スキューバギア
 Protective Boots
 = 防護ブーツ
+
+# Redneck Rampage
+
+A GAME file from the game folder. Health, ammo, weapons and items. Close the game first.
+= ゲームフォルダーの GAME ファイル。体力、弾薬、武器、アイテム。先にゲームを閉じてください。
+Game screen: health, ammo, weapons and items
+= ゲーム画面: 体力、弾薬、武器、アイテム
+Leonard
+= レナード
+Alien Arm Gun
+= エイリアンアームガン
+Whiskey
+= ウイスキー
+Moonshine
+= 密造酒
+Cow Pies
+= 牛のフン
+Snorkel
+= シュノーケル
+Hip Waders
+= 胴長靴

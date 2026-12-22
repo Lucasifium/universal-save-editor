@@ -55336,3 +55336,24 @@ Scuba Gear
 = Equipo de buceo
 Protective Boots
 = Botas protectoras
+
+# Redneck Rampage
+
+A GAME file from the game folder. Health, ammo, weapons and items. Close the game first.
+= Un archivo GAME de la carpeta del juego. Salud, munición, armas y objetos. Cierra el juego antes.
+Game screen: health, ammo, weapons and items
+= Pantalla del juego: salud, munición, armas y objetos
+Leonard
+= Leonard
+Alien Arm Gun
+= Brazo cañón alienígena
+Whiskey
+= Whisky
+Moonshine
+= Aguardiente casero
+Cow Pies
+= Boñigas de vaca
+Snorkel
+= Tubo de buceo
+Hip Waders
+= Botas de vadeo
