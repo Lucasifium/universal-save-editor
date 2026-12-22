@@ -70,6 +70,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
 
     let party = keys(cx, "/Party");
     party_actions(ui, cx, &party);
+    super::crafting::offer(super::Game::Pokemon, ui, cx);
     panel(ui, "Party", |ui| {
         if party.is_empty() {
             ui.weak(tr("No Pokémon in the party."));

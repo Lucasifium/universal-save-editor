@@ -81,6 +81,7 @@ Cookie Clicker	sample	public exported save text from a web-page repository
 CoreKeeper	sample	three public characters from GitHub, from an early version to the current one
 Crash Bandicoot	sample	public fixture from the game-tools-collection repository
 Crash Team Racing	sample	public fixture from the game-tools-collection repository
+Crimsonland	sample	public PC save from savegame.pro
 CrossCode	sample	public saves from savegame.pro, decrypted with the game's fixed passphrase
 Cult of the Lamb	sample	public fixtures from the Cult-of-the-Lamb-Save-Editor (JSON) and cotl-save-editor (version 1.5 slot_0.mp) repositories
 Cuphead	sample	public fixture from the savefiles repository
@@ -179,6 +180,7 @@ Final Fantasy XIII	sample	public fixture from the Game-Saves repository
 Fire Emblem: Path of Radiance	sample	public fixtures from the game-tools-collection repository (all regions)
 Food Truck Simulator	sample	public saves from a save-sharing site
 For The King	sample	public fixture from the Game-Saves repository
+Forager	sample	public PC save from savegame.pro
 Game Dev Tycoon	sample	public saves from a save-sharing site
 Game Dev Tycoon (save slot)	none	no public cloud-slot file found; synthetic only
 Gas Station Simulator	sample	public saves from a save-sharing site
@@ -337,6 +339,7 @@ Persona 3 (PlayStation 2)	sample	public fixtures from the game-tools-collection 
 Phasmophobia	sample	public save from savegameworld.com (pc-phasmaphobia-savegame-180lvl; older file layout)
 Phoenix Wright: Ace Attorney Trilogy	sample	public fixture from the Game-Saves repository
 Pillars of Eternity	sample	public fixture saves from a GPL-3.0 editor repository (zipped .savegame and a Microsoft Store folder)
+Pillars of Eternity II: Deadfire	sample	public PC saves of one playthrough from savegameworld.com
 Pizza Tower	sample	public saveData1.ini from an open-source stats repository
 PlanetCrafter	none	no public save found
 Planetbase	sample	public save from savegameworld.com (pc-planetbase-savegame)
@@ -373,6 +376,7 @@ RollerCoaster Tycoon 2	sample	public .sv6 parks from the OpenRCT2 test data
 RpgMaker	sample	public fixture from the rpgmaker-save-editor repository
 Rune Factory 4 Special	none	no public save found
 S.T.A.L.K.E.R.	sample	public saves from savegameworld (Shadow of Chernobyl, Clear Sky, Call of Pripyat)
+Saints Row 2	sample	public PC save from savegame.pro
 Saints Row IV	sample	public practice/speedrun save pack
 Saints Row: The Third (and Remastered)	sample	public practice/speedrun save pack
 Salt and Sanctuary	sample	public 100% save from a save-sharing site (a level 549 character)
@@ -648,6 +652,7 @@ Balatro profile	sample	public profile.jkr from an open-source repository
 Nioh 3	sample	public decrypted PC save from alfizari/Nioh-3-Save-Editor (PC/decr_SAVEDATA.BIN, data part after the 0x158 header)
 Kingdom Come: Deliverance	sample	public saves from savegameworld.com (kingdom_come_deliverance_save_pack, 11 saves of one playthrough) and savegame.pro
 Trimps	sample	public exported saves from an open-source repository (MIT)
+Tropico 5	sample	public PC save from savegame.pro
 Grand Theft Auto V	sample	public PC story saves from savegameworld.com (5 downloads, most at 100%)
 Grand Theft Auto III - The Definitive Edition	sample	public test files of the GTA DE Save Editor (MIT)
 Grand Theft Auto: Vice City - The Definitive Edition	sample	public test files of the GTA DE Save Editor (MIT)
@@ -674,6 +679,7 @@ Grain Rot	sample	public PC save from savegameworld.com
 Fishing Sim World	sample	public PC saves from savegame.pro and savegameworld.com
 This Is the Police	sample	public PC saves from savegame.pro and savegameworld.com
 This Is the Police 2	sample	public PC save from savegame.pro
+This War of Mine	sample	public PC save from savegame.pro
 Shovel Knight: Treasure Trove	sample	public PC save from savegameworld.com
 FNaF World	sample	public PC saves from savegame.pro and savegameworld.com
 Dead Age 2	sample	public PC saves from savegame.pro and savegameworld.com
@@ -865,3 +871,37 @@ The Legend of Heroes: Trails of Cold Steel II	sample	public saves from Trails Se
 The Legend of Heroes: Trails in the Sky	sample	public save from Trails Series Cafe
 The Legend of Heroes: Trails in the Sky SC	sample	public saves from Trails Series Cafe
 Triangle Strategy	sample	public saves from the TriangleStrategySaves repository
+The Banner Saga	sample	public save from a save-sharing site
+The Banner Saga 2	sample	public save from a save-sharing site
+Ash of Gods: Redemption	sample	public save from a save-sharing site
+Car For Sale Simulator 2023	sample	public save from a save-sharing site
+Streamer Daily	sample	public save from a save-sharing site
+Silent Hunter 4: Wolves of the Pacific	sample	public save from a save-sharing site
+Little Big Workshop	sample	public save from a save-sharing site
+Parisian Brasserie Simulator	sample	public save from a save-sharing site
+Warhammer 40,000: Shootas, Blood & Teef	sample	public save from a save-sharing site
+Xenon Racer	sample	public save from a save-sharing site
+Ridge Racer Unbounded	sample	public save from a save-sharing site
+World of Goo	sample	public save from a save-sharing site
+PowerWash Simulator	sample	public save from a save-sharing site
+Nova Lands	sample	public save from a save-sharing site
+Garfield Kart	sample	public save from a save-sharing site
+Starpoint Gemini 2	sample	public save from a save-sharing site
+Caesar III	sample	public save from a save-sharing site
+SimCity 4	sample	public save from a save-sharing site
+Age of Empires III	sample	public save from a save-sharing site
+Blackguards	sample	public save from a save-sharing site
+TransOcean: The Shipping Company	sample	public save from a save-sharing site
+Homeworld: Deserts of Kharak	sample	public save from a save-sharing site
+Majesty 2	sample	public save from a save-sharing site
+Gear.Club Unlimited 2	sample	public save from a save-sharing site
+Pro Fishing Simulator	sample	public save from a save-sharing site
+Empire: Total War	sample	public save from a save-sharing site
+Napoleon: Total War	sample	public save from a save-sharing site
+X2: The Threat	sample	public save from a save-sharing site
+X3: Albion Prelude	sample	public save from a save-sharing site
+X3: Reunion	sample	public save from a save-sharing site
+Disciples: Liberation	sample	public save from a save-sharing site
+UFO: Extraterrestrials	sample	public save from a save-sharing site
+Bus Simulator 16	sample	public save from a save-sharing site
+SteamWorld Heist	sample	public save from a save-sharing site

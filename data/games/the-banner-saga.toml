@@ -1,0 +1,74 @@
+name = "The Banner Saga"
+tab = "Caravan"
+accent = [200, 160, 80]
+markers = ["/=?saga_id=saga1/caravans/0/legend/renown", "/cast_info"]
+subtitle = '''resume.save.json or a sav_*.save.json from %APPDATA%\TheBannerSaga\Local Store\save\saga1. Each caravan's renown, supplies, morale and people, and every hero's rank, kills and stat bonuses. Close the game first.'''
+tiles = [
+    ["Renown", "/caravans/=?name=rookcaravan/legend/renown"],
+    ["Supplies", "/caravans/=?name=rookcaravan/vars/supplies"],
+]
+
+[[sections]]
+title = "Rook's caravan"
+rows = [
+    ["Renown", "/caravans/=?name=rookcaravan/legend/renown"],
+    ["Supplies", "/caravans/=?name=rookcaravan/vars/supplies"],
+    ["Morale", "/caravans/=?name=rookcaravan/vars/morale"],
+    ["Fighters", "/caravans/=?name=rookcaravan/vars/num_fighters"],
+    ["Clansmen", "/caravans/=?name=rookcaravan/vars/num_peasants"],
+    ["Varl", "/caravans/=?name=rookcaravan/vars/num_varl"],
+]
+
+[[sections]]
+title = "Hakon's caravan"
+rows = [
+    ["Renown", "/caravans/=?name=hakoncaravan/legend/renown"],
+    ["Supplies", "/caravans/=?name=hakoncaravan/vars/supplies"],
+    ["Morale", "/caravans/=?name=hakoncaravan/vars/morale"],
+    ["Fighters", "/caravans/=?name=hakoncaravan/vars/num_fighters"],
+    ["Clansmen", "/caravans/=?name=hakoncaravan/vars/num_peasants"],
+    ["Varl", "/caravans/=?name=hakoncaravan/vars/num_varl"],
+]
+
+[[tables]]
+title = "Heroes"
+path = "/cast_info"
+cols = [
+    ["Rank", "/stat_ups/RANK"],
+    ["Kills", "/stat_ups/KILLS"],
+    ["Strength", "/stat_ups/STRENGTH"],
+    ["Armor", "/stat_ups/ARMOR"],
+    ["Willpower", "/stat_ups/WILLPOWER"],
+    ["Exertion", "/stat_ups/EXERTION"],
+    ["Armor break", "/stat_ups/ARMOR_BREAK"],
+    ["Days injured", "/stat_ups/INJURY"],
+]
+only = ["!narrator"]
+names = [
+    ["alette", "Alette"],
+    ["alette_hood", "Alette (hooded)"],
+    ["bersi", "Bersi"],
+    ["egil", "Egil"],
+    ["eirik", "Eirik"],
+    ["ekkill", "Ekkill"],
+    ["eyvind", "Eyvind"],
+    ["fasolt", "Fasolt"],
+    ["griss", "Griss"],
+    ["gunnulf", "Gunnulf"],
+    ["hakon", "Hakon"],
+    ["hogun", "Hogun"],
+    ["iver", "Iver"],
+    ["iver_armloss", "Iver (one arm)"],
+    ["iver_shield", "Iver (shield)"],
+    ["juno", "Juno"],
+    ["krumr", "Krumr"],
+    ["ludin", "Ludin"],
+    ["mogr", "Mogr"],
+    ["mogun", "Mogun"],
+    ["nid", "Nid"],
+    ["oddleif", "Oddleif"],
+    ["rook", "Rook"],
+    ["sigbjorn", "Sigbjorn"],
+    ["tryggvi", "Tryggvi"],
+    ["yrsa", "Yrsa"],
+]

@@ -1,0 +1,49 @@
+name = "Caesar III"
+tab = "City"
+accent = [180, 60, 50]
+kind = "Caesar III save"
+markers = ["/City/Treasury", "/Ratings/Favor", "/Gods/Ceres"]
+subtitle = '''A .sav file from the Caesar 3 game folder. The treasury, taxes, wages, city mood and health, the four ratings, how the gods feel and the governor's savings. Close the game first.'''
+tiles = [
+    ["Treasury", "/City/Treasury"],
+    ["Population", "/City/Population"],
+]
+
+[[sections]]
+title = "City"
+rows = [
+    ["Treasury", "/City/Treasury"],
+    ["Tax rate", "/City/Tax rate"],
+    ["Wages", "/City/Wages"],
+    ["Wages paid by Rome", "/City/Wages paid by Rome"],
+    ["City mood", "/City/City mood"],
+    ["City health", "/City/City health"],
+    ["Population", "/City/Population"],
+    ["Year", "/City/Year"],
+]
+
+[[sections]]
+title = "Ratings"
+rows = [
+    ["Culture", "/Ratings/Culture"],
+    ["Prosperity", "/Ratings/Prosperity"],
+    ["Peace", "/Ratings/Peace"],
+    ["Favor", "/Ratings/Favor"],
+]
+
+[[sections]]
+title = "Mood of the gods"
+rows = [
+    ["Ceres (farming)", "/Gods/Ceres"],
+    ["Neptune (sea)", "/Gods/Neptune"],
+    ["Mercury (trade)", "/Gods/Mercury"],
+    ["Mars (war)", "/Gods/Mars"],
+    ["Venus (love)", "/Gods/Venus"],
+]
+
+[[sections]]
+title = "Governor"
+rows = [
+    ["Rank", "/Governor/Rank"],
+    ["Savings", "/Governor/Savings"],
+]
