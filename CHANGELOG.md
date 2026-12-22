@@ -482,7 +482,7 @@ For the full list of games and what each screen edits, see GAMES.md.
 - New game screens include Kingdom Come: Deliverance II, Oblivion Remastered, Satisfactory, Monster Hunter Wilds, Rise and World, Dragon's Dogma 2, Resident Evil 4, Dragon Age: The Veilguard, Marvel's Midnight Suns, Hogwarts Legacy, Tears of the Kingdom, Bloodborne, Dragon Ball Xenoverse 2, Mafia III, Far Cry 4, Watch Dogs, Grand Theft Auto IV, Madden NFL 25 and 26, and many older and console games (Game Boy Advance, GameCube, Wii, SNES and PS2 memory-card saves)
 - Elden Ring: cookbooks, whetblades and map fragments as ticks, an editable character name and New Game+ cycle
 - Cyberpunk 2077: every stackable item in V's inventory and stash, plus level, street cred, attributes and points (from patch 2.1 on; older saves are shown only)
-- Palworld: a world screen with player levels, stat points and Pal level, rank, talents, souls and passives (checked on public sample files, not yet on current Oodle-packed saves)
+- Palworld: a world screen with player levels, stat points and Pal level, rank, talents, souls and passives
 - Borderlands 2 and 3: edit gear levels, remove gear, copy and add gear codes; rarity and parts are read-only. Borderlands 3 profile: keys, Guardian Rank tokens, SDUs and bank gear
 - Stardew Valley: professions, known recipes, Community Center bundles and mail flags
 - Minecraft: player files, item components and enchantment editing
