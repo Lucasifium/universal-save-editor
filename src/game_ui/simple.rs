@@ -939,6 +939,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
             if s.name == "Raft" {
                 super::raft::show(ui, cx);
             }
+            if s.name == "Sons of the Forest: companions" {
+                super::sotf::companions(ui, cx);
+            }
             if s.name == "No Man's Sky" {
                 super::nms::show(ui, cx);
             }
@@ -969,6 +972,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     }
                     if s.name == "Monster Hunter Rise" {
                         super::mhrise::add_item(ui, cx, l);
+                    }
+                    if s.name == "Sons of the Forest: inventory" {
+                        super::sotf::add_item(ui, cx, l.names);
                     }
                     if s.name == "Monster Hunter Wilds" {
                         super::mhwilds::add_item(ui, cx, l);
@@ -1160,6 +1166,7 @@ pub(crate) mod tests {
                         ids.iter().map(|id| (id.to_string(), json!(if l.max.as_ref().is_some_and(|m| m.ids.contains(id)) { 0 } else { 3 }))).collect();
                     set_path(&mut root, l.path, Value::Object(o));
                 }
+                Shape::Slots { .. } => unreachable!("only tables have slots"),
                 Shape::Records { qty_key } => {
                     let o: serde_json::Map<String, Value> = ids
                         .iter()
@@ -1515,6 +1522,7 @@ pub(crate) mod tests {
                             assert_eq!(v.as_i64(), Some(want), "{} {id}", s.name);
                         }
                     }
+                    Shape::Slots { .. } => unreachable!("only tables have slots"),
                     Shape::Records { qty_key } => {
                         for (id, v) in arr.as_object().unwrap() {
                             let cap = m.caps.iter().find(|(c, _)| *c == id.as_str()).map_or(m.cap, |(_, c)| *c);

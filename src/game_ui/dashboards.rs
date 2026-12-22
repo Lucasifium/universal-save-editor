@@ -633,7 +633,7 @@ pub fn stardew(ui: &mut Ui, cx: &mut GameCtx) {
         Some(Value::Array(a)) => a.len(),
         _ => 0,
     };
-    if slots > 0 {
+    if !super::stardew::backpack(ui, cx, accent) && slots > 0 {
         panel(ui, "Backpack", |ui| {
             egui::Grid::new("sdv_pack").num_columns(4).striped(true).spacing([12.0, 3.0]).show(ui, |ui| {
                 for n in 0..slots {
@@ -1550,7 +1550,7 @@ pub fn subnautica(ui: &mut Ui, cx: &mut GameCtx) {
                 }
             }
         });
-        ui.weak(tr("Inventory, health and blueprints are in global-objects.bin next to this file, which isn't editable yet."));
+        ui.weak(tr("Health, food, the inventory and blueprints are in scene-objects.bin next to this file."));
     });
 }
 

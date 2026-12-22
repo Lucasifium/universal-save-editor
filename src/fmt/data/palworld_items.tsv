@@ -1,0 +1,537 @@
+# Palworld items that stack: id<TAB>English name<TAB>most in one stack<TAB>m for a crafting material. Game data via palworld-save-pal (GPL-3.0).
+AIcore	AI Core	9999	m
+AffectionFruit_01	Kinship Peach	9999
+AffectionFruit_02	Little Kinship Peach	9999
+AncientParts2	Ancient Civilization Core	9999	m
+AncientParts3	Ancient Pal Manuscript	9999	m
+AncientTechnologyBook_G1	Ancient Technical Manual	9999
+AnimalSkin	Animal Skin	9999	m
+AnimalSkin2	Animal Skin	9999	m
+Antibiotic_Good	Antibiotic Good	9999
+Antibiotic_Normal	Antibiotic Normal	9999
+Antibiotic_Super	Antibiotic Super	9999
+Arrow	Arrow	9999
+Arrow_Fire	Fire Arrow	9999
+Arrow_Poison	Poison Arrow	9999
+AssaultRifleBullet	Assault Rifle Ammo	9999
+BLT	BLT	9999
+BaconEggs	Rushoar Bacon 'n' Eggs	9999
+BakedMeat_BerryGoat	Herb Roasted Caprity	9999
+BakedMeat_Boar	Roast Rushoar	9999
+BakedMeat_ChickenPal	Grilled Chikipi	9999
+BakedMeat_CowPal	Mozzarina Steak	9999
+BakedMeat_Deer	Roast Eikthyrdeer	9999
+BakedMeat_Eagle	Grilled Galeclaw	9999
+BakedMeat_GrassMammoth	Mammorest Steak	9999
+BakedMeat_IceCrocodile	Munchill Steak	9999
+BakedMeat_IceDeer	Roast Reindrix	9999
+BakedMeat_Kelpie	Grilled Kelpsea	9999
+BakedMeat_LazyCatfish	Broiled Dumud	9999
+BakedMeat_SakuraSaurus	Broncherry Rib Roast	9999
+BakedMeat_SheepBall	Lamball Kebab	9999
+BakedMushroom	Baked Mushroom	9999
+Baked_Berries	Baked Berries	9999
+BattleTicket	Battle Ticket	9999
+BeamLauncherBullet	Beam Launcher Ammo	9999
+BeastBone_Ancient	Ancient Bone	9999	m
+Beer	Beer	9999
+Berries	Red Berries	9999
+Berries2	Red Berries	9999
+BerrySeeds	Berry Seeds	9999	m
+Bio_Battery	Bio Battery	9999	m
+Bio_Coolant	Cryogenic Coolant	9999	m
+Bone	Bone	9999	m
+BountyProof_1	Successful Bounty Token	9999
+Cake	Cake	9999
+Cake02	Mushroom Cake	9999
+Cake03	Vegetable Cake	9999
+Cake04	Extravagant Vegetable Cake	9999
+Cake05	Special Cake	9999
+CarbonFiber	Carbon Fiber	9999	m
+Carbonara	Carbonara	9999
+Carrot	Carrot	9999
+CarrotSeeds	Carrot Seeds	9999	m
+CaveMushroom	Cavern Mushroom	9999
+Cement	Cement	9999	m
+Charcoal	Charcoal	9999	m
+ChargeLaserRifleBullet	Charge Rifle Ammo	9999
+CheeseBurger	Cheeseburger	9999
+Cheeseburger_2	Mozzarina Cheeseburger	9999
+ChickenSaute	Chikipi Sauté	9999
+Chowder	Dumud Chowder	9999
+Chromium	Chromite	9999	m
+Claws	Claw	9999	m
+Claws2	Claw	9999	m
+Cloth	Cloth	9999	m
+Cloth2	High Quality Cloth	9999	m
+Coal	Coal	9999	m
+Computer	Computer	9999	m
+CopperIngot	Ingot	9999	m
+CopperOre	Ore	9999	m
+CornSoup	Corn Soup	9999
+Corrosive_Solvent	Corrosive Solvent	9999	m
+CrudeOil	Crude Oil	9999	m
+Curry	Mammorest Curry	9999
+Curry_old	Curry	9999
+DeerLocoMoco	Eikthyrdeer Loco Moco	9999
+DeerStew	Eikthyrdeer Stew	9999
+Diamond	Diamond	9999
+DogCoin	Dog Coin	9999
+Eaglestew	Stewed Galeclaw	9999
+Eemerald	Emerald	9999
+Egg	Egg	9999
+Egg_Gold	Golden Egg	999
+ElectricArcAssaultRifleBullet	Plasma Rifle Ammo	9999
+ElectricOrgan	Electric Organ	9999	m
+Elixir_attack_01	Might Remedy	9999
+Elixir_attack_02	Might Elixir	9999
+Elixir_hp_01	Vital Remedy	9999
+Elixir_hp_02	Vital Elixir	9999
+Elixir_hp_Yakushima	Life Crystal	9999
+Elixir_stamina_01	Stamina Remedy	9999
+Elixir_stamina_02	Stamina Elixir	9999
+Elixir_weight_01	Burden Remedy	9999
+Elixir_weight_02	Burden Elixir	9999
+Elixir_workspeed_01	Speed Remedy	9999
+Elixir_workspeed_02	Speed Elixir	9999
+EnergyLauncherBullet	Plasma Cartridge	9999
+EnergyShotgunBullet	Energy Shotgun Ammo	9999
+ExpBoost_01	Training Manual (S)	9999
+ExpBoost_02	Training Manual (M)	9999
+ExpBoost_03	Training Manual (L)	9999
+ExpBoost_04	Training Manual (XL)	9999
+ExplosiveBullet	Rocket Ammo	9999
+Fang	Fang	9999	m
+Fang2	Fang	9999	m
+Fiber	Fiber	9999	m
+FireOrgan	Flame Organ	9999	m
+FishingBait_1	Simple Bait	9999
+FishingBait_1_A	Beginner Bait	9999
+FishingBait_1_B	Sweet Bait	9999
+FishingBait_2	High Quality Bait	9999
+FishingBait_2_A	Lucky Bait	9999
+FishingBait_2_B	Quick Bait	9999
+FishingBait_3	Deluxe Bait	9999
+FishingBait_3_A	Alluring Bait	9999
+FishingBait_3_B	Risky Bait	9999
+FlamethrowerBullet	Flamethrower Fuel	9999
+Flour	Flour	9999
+FragGrenade	Frag Grenade	9999
+FragGrenade_Dark	Dark Grenade	9999
+FragGrenade_Dragon	Dragon Grenade	9999
+FragGrenade_Elec	Shock Grenade	9999
+FragGrenade_Fire	Incendiary Grenade	9999
+FragGrenade_Ground	Ground Grenade	9999
+FragGrenade_Ice	Ice Grenade	9999
+FragGrenade_Leaf	Grass Grenade	9999
+FragGrenade_Super	Frag Grenade Mk2	9999
+FragGrenade_Water	Water Grenade	9999
+FriedChicken	Fried Chikipi	9999
+FriedEggs	Fried Egg	9999
+FriedKelpie	Fried Kelpsea	9999
+FriedVegetables	Stir-Fried Veggies	9999
+Fruit__defense_01	Stout Fruit	9999
+Fruit_attack_01	Power Fruit	9999
+Fruit_hp_01	Life Fruit	9999
+GatlingBullet	Gatling Gun Ammo	9999
+GenghisKhan	Grilled Lamball	9999
+Grape	Grape	9999
+Gratin	Gratin	9999
+GrenadeBullet	Grenade Ammo	9999
+GrilledFish	Grilled Fish	9999
+GrilledMeat	Grilled Meat	9999
+GrilledSheepHerbs	Herb Roasted Lamball	9999
+GrilledSwordCutlassFish	Salt-Grilled Skutlass	9999
+Gunpowder	Gunpowder	9999	m
+Gunpowder2	Gunpowder	9999	m
+Gyoza	Rushoar Gyoza	9999
+Hamburger	Hamburger	9999
+Hamburger_2	Mozzarina Hamburger	9999
+HandgunBullet	Handgun Ammo	9999
+Herbs	Low Grade Medical Supplies	9999
+HighGrade_Processed_Wood	High Quality Wooden Board	9999	m
+Homeward	Homeward Thundercloud	9999
+Honey	Honey	9999
+Hop	Hop	9999
+Horn	Horn	9999	m
+HotDog	Hot Dog	9999
+HotDog_2	Rushoar Hot Dog	9999
+HotMilk	Hot Milk	9999
+IceOrgan	Ice Organ	9999	m
+InkBullet	Decal Ink	9999
+IronIngot	Refined Ingot	9999	m
+JamBun	Jam-Filled Bun	9999
+JellyfishFairy_jelly	Jelliette's Jiggly Jelly	9999
+JellyfishGhost_jelly	Jellroy's Jolly Jelly	9999
+LargeBullet	Sniper Ammo	9999
+LaserBullet	Energy Cartridge	9999
+LaserGatlingBullet	Laser Gatling Cartridge	9999
+Lava_Ancient	Ancient Lava	9999	m
+Leather	Leather	9999	m
+Leather2	Leather	9999	m
+Lettuce	Lettuce	9999
+LettuceSeeds	Lettuce Seeds	9999	m
+Lotus_attack_01	Power Lotus (S)	9999	m
+Lotus_attack_02	Power Lotus (L)	9999	m
+Lotus_hp_01	Life Lotus (S)	9999	m
+Lotus_hp_02	Life Lotus (L)	9999	m
+Lotus_stamina_01	Stamina Lotus (S)	9999	m
+Lotus_stamina_02	Stamina Lotus (L)	9999	m
+Lotus_weight_01	Carrying Lotus (S)	9999	m
+Lotus_weight_02	Carrying Lotus (L)	9999	m
+Lotus_workspeed_01	Speed Lotus (S)	9999	m
+Lotus_workspeed_02	Speed Lotus (L)	9999	m
+LuxuryMedicines	High Grade Medical Supplies	9999
+LuxuryOmelette	LuxuryOmelette	9999
+LvUP_01	Training Crystal	9999
+MachineParts	Nail	9999	m
+MachineParts2	Circuit Board	9999	m
+MachingunBullet	Machine Gun Ammo	9999
+MagnumBullet	Magnum Ammo	9999
+ManganeseIngot	Coralum Ingot	9999	m
+ManganeseOre	Coralum Ore	9999	m
+MarinatedMushrooms	Marinated Mushrooms	9999
+MeaninglessItem_ButcheringImportPal	Scrapped Tissue Sample	99999999
+Meat	Meat	9999
+Meat2	Meat	9999
+MeatAndPotatoes	Galeclaw Nikujaga	9999
+MeatSauce	Bolognese Sauce	9999
+Meat_BerryGoat	Caprity Meat	9999
+Meat_Boar	Rushoar Pork	9999
+Meat_ChickenPal	Chikipi Poultry	9999
+Meat_CowPal	Mozzarina Meat	9999
+Meat_Deer	Eikthyrdeer Venison	9999
+Meat_Eagle	Galeclaw Poultry	9999
+Meat_GrassMammoth	Mammorest Meat	9999
+Meat_IceCrocodile	Munchill Meat	9999
+Meat_IceDeer	Reindrix Venison	9999
+Meat_JellyfishFairy	Jelliette Bell Flesh	9999
+Meat_JellyfishGhost	Jellroy Bell Flesh	9999
+Meat_Kelpie	Raw Kelpsea	9999
+Meat_LazyCatfish	Raw Dumud	9999
+Meat_OctopusGirl	Gloopie Tentacle	9999
+Meat_SakuraSaurus	Broncherry Meat	9999
+Meat_SheepBall	Lamball Mutton	9999
+Meat_SwordCutlassFish	Skutlass Fillet	9999
+Medicines	Medical Supplies	9999
+MeteorBullet	Meteorite Ammo	9999
+MeteorDrop	Meteorite Fragment	9999	m
+Milk	Milk	9999
+MindControlDrug	Mind Control Meds	9999
+Minestrone	Minestrone	9999
+MissileBullet	Missile Ammo	9999
+Money	Gold Coin	999999999
+Mushroom	Mushroom	9999
+MushroomJuice	Mysterious Mushroom Juice	9999
+MushroomSoup	Mushroom Soup	9999
+MushroomStew	Mushroom Stew	9999
+Narcotic	Strange Juice	9999
+NightStone	Nightstar Sand	9999	m
+OctopusGirl_Takoyaki	Fried Gloopie Balls	9999
+OctopusGirl_Takoyaki2	Seafood Pasta	9999
+Omelet	Omelet	9999
+Onion	Onion	9999
+OnionSeeds	Onion Seeds	9999	m
+Opium	Suspicious Juice	9999
+OverheatRifleBullet	Overheat Rifle Ammo	9999
+PalAwakening_Dark	Dark Awakening Crystal	9999
+PalAwakening_Dragon	Dragon Awakening Crystal	9999
+PalAwakening_Electric	Electric Awakening Crystal	9999
+PalAwakening_Fire	Fire Awakening Crystal	9999
+PalAwakening_Grass	Grass Awakening Crystal	9999
+PalAwakening_Ground	Ground Awakening Crystal	9999
+PalAwakening_Ice	Ice Awakening Crystal	9999
+PalAwakening_Material_Dark	Dark Radiant Gem	9999	m
+PalAwakening_Material_Dragon	Dragon Radiant Gem	9999	m
+PalAwakening_Material_Electric	Electric Radiant Gem	9999	m
+PalAwakening_Material_Fire	Fire Radiant Gem	9999	m
+PalAwakening_Material_Grass	Grass Radiant Gem	9999	m
+PalAwakening_Material_Ground	Ground Radiant Gem	9999	m
+PalAwakening_Material_Ice	Ice Radiant Gem	9999	m
+PalAwakening_Material_Neutral	Neutral Radiant Gem	9999	m
+PalAwakening_Material_Water	Water Radiant Gem	9999	m
+PalAwakening_Neutral	Neutral Awakening Crystal	9999
+PalAwakening_Water	Water Awakening Crystal	9999
+PalCrystal_Ex	Ancient Civilization Parts	9999	m
+PalDarkParts	Dark Fragment	9999	m
+PalDopingShotBullet	Boost Gun Ammo	9999
+PalFluid	Aquatic Pal Fluids	9999	m
+PalGenderReverse	Pal Reverser	9999
+PalHealingGrenade	Pal Recovery Grenade	9999
+PalItem_CaptainPenguin	Penking Plume	9999	m
+PalItem_CatMage	Katress Hair	9999	m
+PalItem_ColorfulBird	Tocotoco Feather	9999	m
+PalItem_LizardMan	Leezpunk Crest	9999	m
+PalItem_MopBaby	Swee Hair	9999	m
+PalItem_NegativeOctopus	Killamari Tentacle	9999	m
+PalItem_PinkRabbit	Ribbuny Ribbon	9999	m
+PalItem_PlantSlime	Gumoss Leaf	9999	m
+PalItem_RaijinDaughter	Dazzi Cloud	9999	m
+PalItem_ToSell_01	Precious Dragon Stone	9999	m
+PalItem_ToSell_02	Precious Plume	9999	m
+PalItem_ToSell_03	Precious Entrails	9999	m
+PalItem_ToSell_04	Precious Claw	9999	m
+PalItem_ToSell_05	Precious Pelt	9999	m
+PalOil	High Quality Pal Oil	9999	m
+PalPassiveSkillChange_Consumable_CraftSpeed_up3	Disposable Implant: Remarkable Craftsmanship	9999
+PalPassiveSkillChange_Consumable_Deffence_up3	Disposable Implant: Diamond Body	9999
+PalPassiveSkillChange_Consumable_EternalFlame	Disposable Implant: Eternal Flame	9999
+PalPassiveSkillChange_Consumable_Invader	Disposable Implant: Invader	9999
+PalPassiveSkillChange_Consumable_Legend	Disposable Implant: Legend	9999
+PalPassiveSkillChange_Consumable_MoveSpeed_up_3	Disposable Implant: Swift	9999
+PalPassiveSkillChange_Consumable_MutationPal_Babysitter	Disposable Implant: Babysitter	9999
+PalPassiveSkillChange_Consumable_MutationPal_ExplosionResist	Disposable Implant: Heavily Armored	9999
+PalPassiveSkillChange_Consumable_MutationPal_Immortal	Disposable Implant: Immortality	9999
+PalPassiveSkillChange_Consumable_MutationPal_Mutant	Disposable Implant: Idiosyncratic	9999
+PalPassiveSkillChange_Consumable_Nushi	Disposable Implant: Lunker	9999
+PalPassiveSkillChange_Consumable_PAL_ALLAttack_up3	Disposable Implant: Demon God	9999
+PalPassiveSkillChange_Consumable_PAL_FullStomach_Down_3	Disposable Implant: Mastery of Fasting	9999
+PalPassiveSkillChange_Consumable_PAL_Sanity_Down_3	Disposable Implant: Heart of the Immovable King	9999
+PalPassiveSkillChange_Consumable_Rare	Disposable Implant: Lucky	9999
+PalPassiveSkillChange_Consumable_RideJumpCount_Increase2	Disposable Implant: Sky Strider	9999
+PalPassiveSkillChange_Consumable_Salvation	Disposable Implant: Savior	9999
+PalPassiveSkillChange_Consumable_Stamina_Up_3	Disposable Implant: Eternal Engine	9999
+PalPassiveSkillChange_Consumable_SwimSpeed_up_3	Disposable Implant: King of the Waves	9999
+PalPassiveSkillChange_Consumable_Vampire	Disposable Implant: Vampiric	9999
+PalPassiveSkillChange_Consumable_Witch	Disposable Implant: Siren of the Void	9999
+PalPassiveSkillChange_Consumable_WorldTree_ATK	Disposable Implant: Twin-Edged Holy Blade	9999
+PalPassiveSkillChange_Consumable_WorldTree_ATK_DEF	Disposable Implant: God of Destruction	9999
+PalPassiveSkillChange_Consumable_WorldTree_CraftSpeed	Disposable Implant: Demon’s Hand	9999
+PalPassiveSkillChange_Consumable_WorldTree_DEF	Disposable Implant: Sanctified Meat Shield	9999
+PalPassiveSkillChange_Consumable_WorldTree_FullStomach	Disposable Implant: World Tree's Bounty	9999
+PalPassiveSkillChange_Consumable_WorldTree_MoveSpeed	Disposable Implant: Dimensional Leap	9999
+PalPassiveSkillChange_Consumable_WorldTree_Sanity	Disposable Implant: Hermit Sage	9999
+PalRevive	Revival Potion	9999
+PalSphere	Pal Sphere	9999
+PalSphere_Ancient_1	Sol Sphere	9999
+PalSphere_Ancient_2	Ancient Sphere	9999
+PalSphere_Exotic	Exotic Sphere	9999
+PalSphere_Giga	Giga Sphere	9999
+PalSphere_Legend	Legendary Sphere	9999
+PalSphere_Master	Ultra Sphere	9999
+PalSphere_Mega	Mega Sphere	9999
+PalSphere_Robbery	Radar Sphere	9999
+PalSphere_Tera	Hyper Sphere	9999
+PalSphere_Ultimate	Ultimate Sphere	9999
+PalSummon	Bellanoir's Slab	9999
+PalSummon_DarkMechaDragon	Xenolord Slab	9999
+PalSummon_DarkMechaDragon_2	Xenolord (Ultra) Slab	9999
+PalSummon_KingBahamut_Dragon	Blazamut Ryu Slab	9999
+PalSummon_KingBahamut_Dragon_2	Blazamut Ryu (Ultra) Slab	9999
+PalSummon_LegendDeer	Hartalis Slab	9999
+PalSummon_LegendDeer_2	Hartalis (Ultra) Slab	9999
+PalSummon_NightLady	Bellanoir's Slab	9999
+PalSummon_NightLady_Dark	Bellanoir Libero's Slab	9999
+PalSummon_NightLady_Dark_2	Bellanoir Libero (Ultra) Slab	9999
+PalSummon_YakushimaBoss002	Celestial Sigil	9999
+PalSummon_YakushimaBoss002_2	Celestial Sigil [Master]	9999
+PalUpgradeStone	Small Pal Soul	9999	m
+PalUpgradeStone2	Medium Pal Soul	9999	m
+PalUpgradeStone3	Large Pal Soul	9999	m
+PalUpgradeStone4	Giant Pal Soul	9999	m
+Pal_crystal_L	Paldium Chunk	9999	m
+Pal_crystal_S	Paldium Fragment	9999	m
+Pan	Bread	9999
+Pancake	Pancake	9999
+Pizza	Pizza	9999
+Plastic	Plasteel	9999	m
+PlayerDropItem	Champion's Emblem	9999
+PoisonMushroom	Mysterious Mushroom	9999
+Polymer	Polymer	9999	m
+Poppy	Beautiful Flower	9999
+Potato	Potato	9999
+PotatoChips	French Fries	9999
+PotatoSeedPotatoes	PotatoSeedPotatoes	9999	m
+PotatoSeeds	Potato Seeds	9999	m
+Potion	Recovery Meds	9999
+Potion_Extreme	Advanced Recovery Meds	9999
+Potion_High	High Quality Recovery Meds	9999
+Potion_Low	Low Quality Recovery Meds	9999
+PredatorCrystal	Predator Core	9999
+Processed_Wood	Wooden Board	9999	m
+Quartz	Pure Quartz	9999	m
+Quiche	Mushroom Quiche	9999
+RainbowCrystal	Hexolite Quartz	9999	m
+Rankup_1	Starfruit ☆1	9999
+Rankup_2	Starfruit ☆2	9999
+Rankup_3	Starfruit ☆3	9999
+Rankup_4	Starfruit ☆4	9999
+Rankup_Arbitrary	Ripe Starfruit	9999
+ReinforcedArrow	Reinforced Arrow	9999
+RepairKit	Building Repair Kit	9999
+RifleBullet	Rifle Ammo	9999
+RoughBullet	Coarse Ammo	9999
+Ruby	Ruby	9999
+SFArrow	Advanced Arrow	9999
+Salad	Salad	9999
+Salvage_TreasureBoxKey01	Fishing Magnet	9999
+Salvage_TreasureBoxKey02	Powerful Fishing Magnet	9999
+Sandwich	Sandwich	9999
+Sapphire	Sapphire	9999
+SeafoodSoup	Seafood Soup	9999
+Seafood_Salada	Seafood Salad	9999
+ShotgunBullet	Shotgun Shell	9999
+SkillCard_AcidRain	Water Skill Fruit: Acid Rain	9999
+SkillCard_AirBlade	Skill Fruit: Air Blade	9999
+SkillCard_AirCanon	Skill Fruit: Air Cannon	9999
+SkillCard_Apocalypse	Dark Skill Fruit: Apocalypse	9999
+SkillCard_AquaJet	Water Skill Fruit: Hydro Jet	9999
+SkillCard_BeamSlicer	Dragon Skill Fruit: Beam Slicer	9999
+SkillCard_BlastCanon	Dragon Skill Fruit: Blast Cannon	9999
+SkillCard_BlizzardLance	Ice Skill Fruit: Iceberg	9999
+SkillCard_BubbleShot	Water Skill Fruit: Bubble Blast	9999
+SkillCard_BubbleShower	Dark Skill Fruit: Poison Shower	9999
+SkillCard_ChargeCanon	Dragon Skill Fruit: Charge Cannon	9999
+SkillCard_Commet	Dragon Skill Fruit: Comet Strike	9999
+SkillCard_CrossWind	Grass Skill Fruit: Crosswind	9999
+SkillCard_DarkArrow	Dark Skill Fruit: Dark Arrow	9999
+SkillCard_DarkCanon	Dark Skill Fruit: Dark Cannon	9999
+SkillCard_DarkLaser	Dark Skill Fruit: Dark Laser	9999
+SkillCard_DarkLegion	Dark Skill Fruit: Dark Whisp	9999
+SkillCard_DarkPulse	Dark Skill Fruit: Umbral Surge	9999
+SkillCard_DarkWave	Dark Skill Fruit: Shadow Burst	9999
+SkillCard_DiamondFall	Ice Skill Fruit: Diamond Rain	9999
+SkillCard_DiversionLaser	Water Skill Fruit: Torrential Blast	9999
+SkillCard_DragonBreath	Dragon Skill Fruit: Dragon Breath	9999
+SkillCard_DragonCanon	Dragon Skill Fruit: Dragon Cannon	9999
+SkillCard_DragonMeteor	Dragon Skill Fruit: Dragon Meteor	9999
+SkillCard_DragonWave	Dragon Skill Fruit: Dragon Burst	9999
+SkillCard_ElecWave	Electric Skill Fruit: Shockwave	9999
+SkillCard_Eruption	Fire Skill Fruit: Volcanic Rain	9999
+SkillCard_FireBall	Fire Skill Fruit: Fire Ball	9999
+SkillCard_FireBlast	Fire Skill Fruit: Ignis Blast	9999
+SkillCard_FireSeed	Fire Skill Fruit: Spirit Fire	9999
+SkillCard_FlameFunnel	Fire Skill Fruit: Flame Funnel	9999
+SkillCard_FlameWall	Fire Skill Fruit: Flame Wall	9999
+SkillCard_Flamethrower	Fire Skill Fruit: Ignis Breath	9999
+SkillCard_FlareArrow	Fire Skill Fruit: Flare Arrow	9999
+SkillCard_FlareTornado	Fire Skill Fruit: Flare Storm	9999
+SkillCard_FrostBreath	Ice Skill Fruit: Crystal Breath	9999
+SkillCard_GhostFlame	Dark Skill Fruit: Spirit Flame	9999
+SkillCard_GrassTornado	Grass Skill Fruit: Grass Tornado	9999
+SkillCard_GravityShot	Dark Skill Fruit: Dark Shot	9999
+SkillCard_HolyBlast	Skill Fruit: Holy Burst	9999
+SkillCard_HydroPump	Water Skill Fruit: Hydro Laser	9999
+SkillCard_HydroSlicer	Water Skill Fruit: Hydro Slicer	9999
+SkillCard_HyperBeam	Skill Fruit: Pal Blast	9999
+SkillCard_IceAge	Ice Skill Fruit: Absolute Frost	9999
+SkillCard_IceBlade	Ice Skill Fruit: Icicle Cutter	9999
+SkillCard_IceMissile	Ice Skill Fruit: Ice Missile	9999
+SkillCard_IceWall	Ice Skill Fruit: Freeze Wall	9999
+SkillCard_IcicleLine	Ice Skill Fruit: Icicle Line	9999
+SkillCard_IciclePierce	Ice Skill Fruit: Icicle Bullet	9999
+SkillCard_IcicleThrow	Ice Skill Fruit: Blizzard Spike	9999
+SkillCard_Inferno	Fire Skill Fruit: Ignis Rage	9999
+SkillCard_LightningStrike	Electric Skill Fruit: Lightning Strike	9999
+SkillCard_LineGeyser	Water Skill Fruit: Splash	9999
+SkillCard_LineThunder	Electric Skill Fruit: Lightning Streak	9999
+SkillCard_LockonLaser	Electric Skill Fruit: Lock-on Laser	9999
+SkillCard_MudShot	Ground Skill Fruit: Bog Blast	9999
+SkillCard_PoisonShot	Dark Skill Fruit: Poison Blast	9999
+SkillCard_PowerBall	Skill Fruit: Power Bomb	9999
+SkillCard_PowerShot	Skill Fruit: Power Shot	9999
+SkillCard_Psychokinesis	Dark Skill Fruit: Psycho Gravity	9999
+SkillCard_RangeThunder	Thunder Skill Fruit: All Range Thunder	9999
+SkillCard_ReflectiveShuriken	Grass Skill Fruit: Reflect Leaf	9999
+SkillCard_RipTide	Water Skill Fruit: Aqua Surge	9999
+SkillCard_RockBeat	Ground Skill Fruit: Rocky Impact	9999
+SkillCard_RockLance	Ground Skill Fruit: Rock Lance	9999
+SkillCard_RootAttack	Grass Skill Fruit: Spine Vine	9999
+SkillCard_RootLance	Grass Skill Fruit: Circle Vine	9999
+SkillCard_SandTornado	Ground Skill Fruit: Sand Tornado	9999
+SkillCard_SandTwister	Ground Skill Fruit: Sand Twister	9999
+SkillCard_SeaGush	Water Skill Fruit: Geyser Gush	9999
+SkillCard_SeedMachinegun	Grass Skill Fruit: Seed Machine Gun	9999
+SkillCard_SeedMine	Grass Skill Fruit: Seed Mine	9999
+SkillCard_SelfDestruct	Skill Fruit: Implode	9999
+SkillCard_ShadowBall	Dark Skill Fruit: Nightmare Ball	9999
+SkillCard_SolarBeam	Grass Skill Fruit: Solar Blast	9999
+SkillCard_SpecialCutter	Grass Skill Fruit: Multicutter	9999
+SkillCard_SpreadPulse	Electric Skill Fruit: Spark Blast	9999
+SkillCard_StoneShotgun	Ground Skill Fruit: Stone Blast	9999
+SkillCard_ThreeThunder	Electric Skill Fruit: Tri-Lightning	9999
+SkillCard_ThrowRock	Ground Skill Fruit: Stone Cannon	9999
+SkillCard_ThunderBall	Electric Skill Fruit: Electric Ball	9999
+SkillCard_ThunderFunnel	Electric Skill Fruit: Plasma Funnel	9999
+SkillCard_ThunderRain	Electric Skill Fruit: Thunder Rain	9999
+SkillCard_ThunderSpear	Electric Skill Fruit: Thunder Spear	9999
+SkillCard_ThunderStorm	Electric Skill Fruit: Thunderstorm	9999
+SkillCard_Thunderbolt	Electric Skill Fruit: Lightning Bolt	9999
+SkillCard_Tremor	Ground Skill Fruit: Rockburst	9999
+SkillCard_TriSpark	Electric Skill Fruit: TriSpark	9999
+SkillCard_WallSplash	Water Skill Fruit: Curtain Splash	9999
+SkillCard_WaterBall	Water Skill Fruit: Aqua Burst	9999
+SkillCard_WaterGun	Water Skill Fruit: Aqua Gun	9999
+SkillCard_WindBurst	Grass Skill Fruit: Wind Burst	9999
+SkillCard_WindCutter	Grass Skill Fruit: Wind Cutter	9999
+SkyAssaultRifleBullet	Heavy Assault Rifle Ammo	9999
+SkyBowArrow	Mechanical Bow Ammo	9999
+SkyGrenadeLauncherBullet	Tactical Grenade Launcher Ammo	9999
+SkyIslandOre	Soralite	9999	m
+SkyShotgunBullet	Prototype Shotgun Ammo	9999
+SkySubmachineGunBullet	Combat SMG Ammo	9999
+SkyislandIngot	Soralite Ingot	9999	m
+SpringRolls	Spring Rolls	9999
+StainlessSteel	Hexolite	9999	m
+StatusPointResetSan	Memory Wiping Medicine	9999
+StealIngot	Pal Metal Ingot	9999	m
+Stew	Stew	9999
+StewedIceDeer	Reindrix Stew	9999
+StirFriedVegetables	Stir-Fried Vegetables	9999
+Stone	Stone	9999	m
+Sulfur	Sulfur	9999	m
+Supplement	Nutrient Tonic	9999
+Sweet	Cotton Candy	9999
+Sweet_Caramel	Caramel Cotton Candy	9999
+TechnologyBook_G1	Advanced Technical Manual	9999
+TechnologyBook_G2	Innovative Technical Manual	9999
+TechnologyBook_G3	Futuristic Technical Manual	9999
+Thermal_Core	Thermal Core	9999	m
+Tomato	Tomato	9999
+TomatoSeeds	Tomato Seeds	9999	m
+TreasureBoxKey01	Copper Key	9999
+TreasureBoxKey02	Silver Key	9999
+TreasureBoxKey03	Gold Key	9999
+TreasureMap01	Treasure Map	9999
+TreasureMap02	Treasure Map	9999
+TreasureMap03	Treasure Map	9999
+TreasureMap04	Treasure Map	9999
+TreasureMap05	Treasure Map	9999
+UniqueMaterial_FlowerPrince	Toxin Filtering Membrane	9999	m
+UniqueMaterial_Mothman	Explosion-Resistant Fiber	9999	m
+Unko_L	Huge Dung	9999
+Unko_S	Dung	9999
+Venom	Venom Gland	9999	m
+Wheat	Wheat	9999
+WheatSeeds	Wheat Seeds	9999	m
+WidePenetrateShotgunBullet	Beam Scatter Ammo	9999
+Wine	Wine	9999
+WingGlider_Fuel	Wing Cell	9999
+Wood	Wood	9999	m
+Wood_Ancient	Ancient Bark	9999	m
+Wood_Fine	Hardwood	9999	m
+Wood_WorldTree	Mythical Wood	9999	m
+Wool	Wool	9999	m
+WorkSuitability_AddTicket_Collection	Applied Gathering Handbook I	9999
+WorkSuitability_AddTicket_Cool	Applied Cooling Handbook I	9999
+WorkSuitability_AddTicket_Deforest	Applied Lumbering Handbook I	9999
+WorkSuitability_AddTicket_EmitFlame	Applied Kindling Handbook I	9999
+WorkSuitability_AddTicket_GenerateElectricity	Applied Generating Electricity Handbook I	9999
+WorkSuitability_AddTicket_Handcraft	Applied Handiwork Handbook I	9999
+WorkSuitability_AddTicket_Mining	Applied Mining Handbook I	9999
+WorkSuitability_AddTicket_MonsterFarm	Applied Ranching Handbook I	9999
+WorkSuitability_AddTicket_ProductMedicine	Applied Medicine Production Handbook I	9999
+WorkSuitability_AddTicket_Seeding	Applied Planting Handbook I	9999
+WorkSuitability_AddTicket_Transport	Applied Transporting Handbook I	9999
+WorkSuitability_AddTicket_Watering	Applied Watering Handbook I	9999
+WorldTreeHolyWater	World Tree Holy Water	9999
+WorldTreeIngot	Paloxite Ingot	9999	m
+WorldTreeOre	Paloxite	9999	m
+WorldTreeRelic_01	Decayed Ancient Relic	9999
+WorldTreeRelic_02	Dormant Ancient Relic	9999
+WorldTreeRelic_03	Gorgeous Ancient Relic	9999	m
+WorldTreeRelic_04	Glowing Ancient Relic	9999	m
+WorldTreeRelic_05	Glistening Ancient Relic	9999	m
+Yakisoba	Broncherry Fried Noodles	9999
+YakushimaIngot001	Hallowed Bar	9999	m
+YakushimaIngot002	Luminite Bar	9999	m

@@ -64,6 +64,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [OpenRCT2 (RollerCoaster Tycoon 2 .SV6 chunk coding, the scrambled cash and the park field positions; the packing is reimplemented, not copied)](https://github.com/OpenRCT2/OpenRCT2) | OpenRCT2 developers | GPL-3.0 |
 | [OpenXcom (save layout: funds, soldiers, base stores)](https://github.com/OpenXcom/OpenXcom) and [openxcom-save-editor (field names, checked on its sample)](https://github.com/aaronjacobs-chelt/openxcom-save-editor) | OpenXcom developers; OpenXCom Save Editor contributors | GPL-3.0; MIT |
 | [xcom2edi (X-COM saved game file layouts, funds in LIGLOB.DAT)](https://github.com/bovine/xcom2edi) | Jeff Lawson | BSD-3-Clause |
+| [Dragon-Age-Inquisition-Save-Format (Dragon Age: Inquisition save layout: file blocks, section order and the inventory, party and plot records, ported)](https://github.com/Jappi88/Dragon-Age-Inquisition-Save-Format) | Jappi88 | GPL-3.0 |
 | Assassin's Creed save layout (wrapper, key, block container, checksum, money and item ids; worked out on public sample saves, with ACSaveLib and apollo-patches quick codes as facts only, no code) | TpRedNinja (ACSaveLib), bucanero (apollo-patches) | facts only (file layouts, ids and names), credited |
 | [uty-save-editor (Undertale Yellow save layout and field names; sample saves used for checks only, not included)](https://github.com/KockaAdmiralac/uty-save-editor) | Luka Simić (KockaAdmiralac) | MIT |
 | [DeltatravelerSaveEditor (Deltatraveler save layout; its sample saves used for checks only, not included)](https://github.com/BenjaminUrquhart/DeltatravelerSaveEditor) | Benjamin Urquhart | GPL-3.0 |
@@ -153,6 +154,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [XGP-save-extractor (Xbox app / Game Pass container layout and Store package names)](https://github.com/Z1ni/XGP-save-extractor), after [NMSSaveEditor issue 306](https://github.com/goatfungus/NMSSaveEditor/issues/306) | Z1ni; snoozbuster | MIT |
 | [MBINCompiler / libMBIN (the table that turns No Man's Sky's three-character save keys back into field names, in `src/fmt/data/nms_keys.tsv`; scrambling worked out by AndASM)](https://github.com/monkeyman192/MBINCompiler), as bundled in [nms-copilot](https://github.com/oxur/nms-copilot) | monkeyman192 and the MBINCompiler contributors; AndASM | LGPL-3.0 |
 | [nmssavetool (No Man's Sky metadata file layout and key)](https://github.com/matthew-humphrey/nmssavetool) | Matthew Humphrey | MIT |
+| [NMSE (No Man's Sky item ids, English names and stack sizes; facts from its game data, no code or images)](https://github.com/vectorcmdr/NMSE) | vectorcmdr | AGPL-3.0 |
 | [nms-copilot (No Man's Sky metadata sizes by format; save structure)](https://github.com/oxur/nms-copilot) | the NMS Copilot contributors | MIT |
 | [PlayerPrefsEditor (how Unity stores PlayerPrefs on each platform)](https://github.com/sabresaurus/PlayerPrefsEditor) | Sabresaurus | MIT |
 | [flash-lso (Flash shared object reader and writer, used as a library; its test files used for checks only)](https://github.com/ruffle-rs/rust-flash-lso) | the Ruffle project | MIT |
@@ -285,12 +287,15 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [wasteland-3-save-editor (Wasteland 3 skill numbers)](https://github.com/consolelogreece/wasteland-3-save-editor) | R | MIT |
 | [CO-E33 Save Editor (Clair Obscur: Expedition 33 attribute order)](https://github.com/Infarctus/CO-E33_Save_editor) | Infarctus | GPL-3.0 |
 | [LibLZF (the LZF stream format; the editor has its own implementation)](http://software.schmorp.de/pkg/liblzf.html) | Marc Alexander Lehmann | facts only (format), credited |
+| [Nautilus (Subnautica item class ids)](https://github.com/SubnauticaModding/Nautilus) | Subnautica Modding | GPL-3.0; ids only |
+| [Subnautica_Autosplitter (Subnautica blueprint numbers)](https://github.com/Sprinter31/Subnautica_Autosplitter) | Sprinter31 | facts only (ids), credited |
+| [stardew-save-editor (Stardew Valley 1.6 item ids, names, prices and weapon values; facts, no code or texts)](https://github.com/colecrouter/stardew-save-editor) | Cole Crouter and contributors | MIT |
 | [valheim-fch-editor (Valheim character layout, skill ids)](https://github.com/cquaid/valheim-fch-editor) | cQuaid | MIT |
 | [Terraria Wiki (which items are crafting materials, and their stack sizes)](https://terraria.wiki.gg/) | Terraria Wiki contributors | facts only (item ids, types and stack sizes), credited |
 | [Valheim Wiki (material prefab names and stack sizes)](https://valheim.fandom.com/) | Valheim Wiki contributors | facts only (ids and stack sizes), credited |
 | [valheim-save-tools (Valheim character layout by version)](https://github.com/Kakoen/valheim-save-tools) | Kakoen | facts only (file layouts, ids and names), credited |
 | [valheim-character-editor (newer Valheim layouts, skill ids)](https://github.com/bkaznowski/valheim-character-editor) | bkaznowski | facts only (file layouts, ids and names), credited |
-| [Norn (Valheim character layout from profile 38 to 47: version gates, the packed item record, the list of item names that the item hashes are looked up in, and its recipe, item and text data for the unlock lists)](https://github.com/jensbrak/Norn) | jensbrak | GPL-3.0 (layout and item names ported with credit; its test characters used for checks only, not included) |
+| [Norn (Valheim character layout from profile 38 to 47: version gates, the packed item record, the list of item names that the item hashes are looked up in, each item's stack size, top quality and durability, and its recipe, item and text data for the unlock lists)](https://github.com/jensbrak/Norn) | jensbrak | GPL-3.0 (layout and item names ported with credit; its test characters used for checks only, not included) |
 | [hades-save-editor (Hades and Hades II names of Arcana cards, keepsakes, vows, fish and characters; the limits Hades II checks on every save)](https://github.com/Dospacite/hades-save-editor) | Dospacite | MIT; its example saves used for checks only, not included |
 | [obababot (Golden Sun save layout; item, class and Djinn name tables)](https://github.com/Dyrati/obababot) | Dyrati | MIT |
 | [Golden Sun Password Transfer (story event flag numbers)](https://github.com/Dyrati/Golden-Sun-Password-Transfer) | Dyrati | MIT |

@@ -1,12 +1,11 @@
 //! Borderlands 2, The Pre-Sequel and Borderlands 3: the vault hunter, currencies, ammo
-//! with its SDU upgrades, and the gear carried (level, removal and gear codes for
-//! Borderlands 2 and 3); the Borderlands 3 and Wonderlands profiles (keys, Guardian or
+//! with its SDU upgrades, and the gear carried (level, removal and gear codes); the Borderlands 3 and Wonderlands profiles (keys, Guardian or
 //! Myth Rank, bank, cosmetics).
 
 use crate::i18n::{tr, trf};
 use crate::widgets::ListBox;
 use super::{bar, blend, fmt_num, panel, tabs, GameCtx};
-use crate::fmt::borderlands::{ammo_capacity, MAX_AMMO_SDU};
+use crate::fmt::borderlands::{ammo_capacity, import_codes, BL2, MAX_AMMO_SDU, TPS};
 use crate::json_view::pointer_escape;
 use crate::theme;
 use eframe::egui::{self, Color32, RichText, Ui};
@@ -284,7 +283,7 @@ fn level_button_at(ui: &mut Ui, cx: &mut GameCtx, lists: &[&str], max: i64, char
 
 /// Paste gear codes; they are checked, then added to the save's list when it is saved.
 /// `check` reads and checks the codes in a text (from the game's file format).
-fn add_gear_panel(ui: &mut Ui, cx: &mut GameCtx, title: &str, hint: &str, check: fn(&str) -> Result<Vec<Vec<u8>>, String>, will_add: &'static str) {
+fn add_gear_panel(ui: &mut Ui, cx: &mut GameCtx, title: &str, hint: &str, check: impl Fn(&str) -> Result<Vec<Vec<u8>>, String>, will_add: &'static str) {
     let p = "/Add gear/Codes";
     if !cx.can_edit(p) {
         return;
@@ -374,29 +373,22 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         });
     }
     let tps = game.contains("Pre-Sequel");
+    let rules = if tps { TPS } else { BL2 };
     let nw = cx.get("/Weapons").and_then(Value::as_array).map_or(0, Vec::len);
     let ni = cx.get("/Items").and_then(Value::as_array).map_or(0, Vec::len);
     let nb = cx.get("/Bank items").and_then(Value::as_array).map_or(0, Vec::len);
     panel(ui, "Loot", |ui| {
         let t = tabs(ui, "bl2_loot", &[trf("Weapons ({0})", &[&nw]), trf("Items ({0})", &[&ni]), trf("Bank ({0})", &[&nb])]);
-        let code = if tps { None } else { Some("Code") };
-        let cols = |base: &[&'static str]| -> Vec<&'static str> { base.iter().copied().chain(code).chain((!tps).then_some("Remove")).collect() };
         match t {
-            0 => loot_table(ui, cx, "bl2_w", "/Weapons", &cols(&["Level", "Quick slot", "Serial check"])),
-            1 => loot_table(ui, cx, "bl2_i", "/Items", &cols(&["Level", "Equipped", "Quantity", "Serial check"])),
-            _ => loot_table(ui, cx, "bl2_b", "/Bank items", &cols(&["Level", "Weapon", "Serial check"])),
+            0 => loot_table(ui, cx, "bl2_w", "/Weapons", &["Level", "Quick slot", "Serial check", "Code", "Remove"]),
+            1 => loot_table(ui, cx, "bl2_i", "/Items", &["Level", "Equipped", "Quantity", "Serial check", "Code", "Remove"]),
+            _ => loot_table(ui, cx, "bl2_b", "/Bank items", &["Level", "Weapon", "Serial check", "Code", "Remove"]),
         }
-        if tps {
-            ui.weak(tr("Gear is read from each item's serial (level and its check); names need the game's part tables, so they aren't shown, and Pre-Sequel gear isn't edited."));
-        } else {
-            ui.horizontal_wrapped(|ui| level_button(ui, cx, &["/Weapons", "/Items", "/Bank items"], crate::fmt::borderlands::MAX_GEAR_LEVEL));
-            ui.weak(trf(
-                "Gear is read from each item's serial; names and parts need the game's own tables, so they aren't shown or changed. Level goes from 1 to {0} and changes the item's stats with it. Equipped gear can't be removed; Copy puts the item's BL2(…) code on the clipboard.",
-                &[&crate::fmt::borderlands::MAX_GEAR_LEVEL],
-            ));
-        }
+        ui.horizontal_wrapped(|ui| level_button(ui, cx, &["/Weapons", "/Items", "/Bank items"], rules.max_level));
+        ui.weak(trf("Gear is read from each item's serial; names and parts need the game's own tables, so they aren't shown or changed. Level goes from 1 to {0} and changes the item's stats with it. Equipped gear can't be removed; Copy puts the item's {1}(…) code on the clipboard.", &[&rules.max_level, &rules.code]));
     });
-    add_gear_panel(ui, cx, crate::i18n::tx("Add gear from codes"), tr("Paste one or more codes, such as BL2(BwAAAAD…)"), crate::fmt::borderlands::import_codes, crate::i18n::tx("{0} item(s) will be put in the backpack when you save."));
+    let hint = if tps { tr("Paste one or more codes, such as BLOZ(CgAAAAB…)") } else { tr("Paste one or more codes, such as BL2(BwAAAAD…)") };
+    add_gear_panel(ui, cx, crate::i18n::tx("Add gear from codes"), hint, |t| import_codes(rules, t), crate::i18n::tx("{0} item(s) will be put in the backpack when you save."));
 }
 
 /// Borderlands 3: a character, or the profile shared by all characters.

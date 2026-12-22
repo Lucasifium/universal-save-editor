@@ -1000,9 +1000,19 @@ pub(super) const FOREST: Spec = Spec {
     accent: (90, 140, 70),
     kind: Some(crate::fmt::forest::KIND),
     markers: &["/Inventory"],
-    subtitle: "The __RESUME__ file of a single-player or multiplayer slot. The inventory holds what the player carries; the game's own limit for each item is stored with it (Max amount, -1 for no limit).",
-    tiles: &[],
-    sections: &[],
+    subtitle: "The __RESUME__ file of a single-player or multiplayer slot. Set an amount under Add items to carry something new; story items aren't listed.",
+    tiles: &[("Health", "/Survivor/Health"), ("Stamina", "/Survivor/Stamina"), ("Energy", "/Survivor/Energy")],
+    sections: &[Section {
+        title: "Survivor",
+        rows: &[
+            ("Fullness (%)", "/Survivor/Fullness (%)"),
+            ("Thirst (%)", "/Survivor/Thirst (%)"),
+            ("Sanity", "/Survivor/Sanity"),
+            ("Strength", "/Survivor/Strength"),
+            ("Flashlight battery", "/Survivor/Flashlight battery"),
+            ("Chainsaw fuel", "/Survivor/Chainsaw fuel"),
+        ],
+    }],
     lists: &[List {
         title: "Inventory",
         path: "/Inventory",
@@ -1015,6 +1025,12 @@ pub(super) const FOREST: Spec = Spec {
             estimate: false,
             label: "", about: "Raises rocks, sticks, skulls, rope, bones, skins, rabbit fur and circuit boards to the limit the game stores for each in the save. Items with no limit (cloth, leaves, feathers, teeth, sap, tape), tools, weapons, food and story items are left alone.",
         }),
+    }, List {
+        title: "Add items",
+        path: "/Add items",
+        shape: Shape::Map,
+        names: &[],
+        max: None,
     }],
     tables: &[],
 };
