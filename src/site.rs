@@ -1401,6 +1401,102 @@ fn live_queue_names(skip: &[String], exists: &dyn Fn(&str) -> bool) -> Vec<Strin
         .collect()
 }
 
+/// The file a sitemap address is served from.
+fn page_file(out: &std::path::Path, url: &str) -> std::path::PathBuf {
+    out.join(url.strip_prefix(SITE).unwrap_or(url).trim_start_matches('/')).join("index.html")
+}
+
+/// What a page says, for telling a real change from a rebuild: its main content without digits,
+/// so a new version number or game count on every page doesn't count as a change.
+fn page_content(html: &str) -> String {
+    let main = html.find("<main").and_then(|a| html[a..].find("</main>").map(|b| &html[a..a + b])).unwrap_or(html);
+    main.chars().filter(|c| !c.is_ascii_digit()).collect()
+}
+
+/// The pages as they were before a rebuild: the date each last changed and what it said.
+#[derive(Default)]
+struct PagesBefore {
+    dates: std::collections::HashMap<String, String>,
+    content: std::collections::HashMap<String, String>,
+}
+
+impl PagesBefore {
+    fn read(out: &std::path::Path) -> Self {
+        let mut me = Self::default();
+        let sitemap = std::fs::read_to_string(out.join("sitemap.xml")).unwrap_or_default();
+        for entry in sitemap.split("<url>").skip(1) {
+            let field = |tag: &str| entry.split_once(&format!("<{tag}>")).and_then(|(_, r)| r.split_once(&format!("</{tag}>"))).map(|(v, _)| v.to_string());
+            let Some(url) = field("loc") else { continue };
+            if let Ok(html) = std::fs::read_to_string(page_file(out, &url)) {
+                me.content.insert(url.clone(), page_content(&html));
+            }
+            if let Some(date) = field("lastmod") {
+                me.dates.insert(url, date);
+            }
+        }
+        me
+    }
+
+    /// The sitemap date for a page: its old date while the content is the same, today when it is
+    /// new or changed. `committed` dates a page that was in the sitemap without one.
+    fn last_changed(&self, url: &str, html_now: &str, today: &str, committed: &dyn Fn() -> Option<String>) -> String {
+        match self.content.get(url) {
+            Some(old) if *old == page_content(html_now) => self.dates.get(url).cloned().or_else(committed).unwrap_or_else(|| today.to_string()),
+            _ => today.to_string(),
+        }
+    }
+}
+
+/// The day the page's file was last committed.
+fn committed_on(url: &str) -> Option<String> {
+    let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+    let file = page_file(&root.join("docs"), url);
+    let o = std::process::Command::new("git").arg("-C").arg(root).args(["log", "-1", "--format=%cs", "--"]).arg(file).output().ok()?;
+    let day = String::from_utf8_lossy(&o.stdout).trim().to_string();
+    (day.len() == 10).then_some(day)
+}
+
+/// Today's date in UTC as YYYY-MM-DD.
+fn today_utc() -> String {
+    let secs = std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).map(|d| d.as_secs()).unwrap_or(0);
+    ymd((secs / 86_400) as i64)
+}
+
+/// The calendar date of a day counted from 1970-01-01.
+fn ymd(days: i64) -> String {
+    let z = days + 719_468;
+    let era = z.div_euclid(146_097);
+    let doe = z.rem_euclid(146_097);
+    let yoe = (doe - doe / 1_460 + doe / 36_524 - doe / 146_096) / 365;
+    let doy = doe - (365 * yoe + yoe / 4 - yoe / 100);
+    let mp = (5 * doy + 2) / 153;
+    let (d, m) = (doy - (153 * mp + 2) / 5 + 1, if mp < 10 { mp + 3 } else { mp - 9 });
+    format!("{:04}-{m:02}-{d:02}", yoe + era * 400 + i64::from(m <= 2))
+}
+
+#[test]
+fn sitemap_dates_follow_the_page_content() {
+    assert_eq!(ymd(0), "1970-01-01");
+    assert_eq!(ymd(19_782), "2024-02-29");
+    assert_eq!(ymd(20_819), "2027-01-01");
+    let page = |text: &str| format!("<header>v1.2.3</header><main id=\"main\">{text}</main><footer>680+ games</footer>");
+    let url = format!("{SITE}/x-save-editor/");
+    let mut before = PagesBefore::default();
+    before.content.insert(url.clone(), page_content(&page("Edit gold. Version 0.9.1")));
+    before.dates.insert(url.clone(), "2026-11-02".into());
+    let none = || None;
+    // A new version number or a change outside the main content keeps the date.
+    assert_eq!(before.last_changed(&url, &page("Edit gold. Version 0.9.2").replace("680+", "700+"), "2026-12-01", &none), "2026-11-02");
+    // New wording, and a page that wasn't there before, get today's date.
+    assert_eq!(before.last_changed(&url, &page("Edit gold and gems. Version 0.9.2"), "2026-12-01", &none), "2026-12-01");
+    assert_eq!(before.last_changed("https://example.com/new/", &page("x"), "2026-12-01", &none), "2026-12-01");
+    // An unchanged page that had no date takes the day it was committed.
+    before.dates.clear();
+    assert_eq!(before.last_changed(&url, &page("Edit gold. Version 0.9.1"), "2026-12-01", &|| Some("2026-11-20".into())), "2026-11-20");
+    assert_eq!(page_file(std::path::Path::new("docs"), &url), std::path::Path::new("docs/x-save-editor/index.html"));
+    assert_eq!(page_file(std::path::Path::new("docs"), &format!("{SITE}/")), std::path::Path::new("docs/index.html"));
+}
+
 #[test]
 #[ignore]
 fn build_site() {
@@ -1428,6 +1524,8 @@ fn build_site() {
         println!("page queue names whose page is already live (remove them from the queue): {stale:?}");
         skip.retain(|n| !stale.contains(n));
     }
+    // Remember what each page said and when it last changed, for the sitemap dates.
+    let before = PagesBefore::read(&out);
     // Start over, except for the browser version (web/build.sh builds it separately) and the game pictures.
     for e in std::fs::read_dir(&out).into_iter().flatten().flatten() {
         if e.file_name() != "app" && e.file_name() != "shots" {
@@ -1799,8 +1897,11 @@ fn build_site() {
 
     // Every indexable page; the 404 page is the only one left out.
     let mut sm = String::from("<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n");
+    let today = today_utc();
     for u in &urls {
-        let _ = writeln!(sm, "<url><loc>{u}</loc></url>");
+        let now = std::fs::read_to_string(page_file(&out, u)).unwrap_or_default();
+        let date = before.last_changed(u, &now, &today, &|| committed_on(u));
+        let _ = writeln!(sm, "<url><loc>{u}</loc><lastmod>{date}</lastmod></url>");
     }
     sm.push_str("</urlset>\n");
     std::fs::write(out.join("sitemap.xml"), sm).unwrap();
