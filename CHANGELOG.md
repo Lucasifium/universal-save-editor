@@ -228,6 +228,7 @@
 - Several kinds of damaged file that could close the program are now refused with an error.
 - Setting an item count to 0 no longer stops the save from being written in some games.
 - Borderlands 2 and The Pre-Sequel: backpack and bank upgrades save on their own again.
+- Cookie Clicker: a bank bigger than the cookies baked so far saves. Clearing a story flag in Baldur's Gate 3 saves too.
 - Screen readers now read the name of more fields, and Preferences and the Save manager start with the keyboard on their first control.
 - Notes on many game screens, warnings about risky values and the reasons a value is read-only now follow your language.
 - Fixed text that showed in the wrong language: folder hints and game screen descriptions in Japanese, and many location and event names in German, Spanish, French, Portuguese, Japanese and Chinese.

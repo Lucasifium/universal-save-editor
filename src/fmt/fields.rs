@@ -109,6 +109,8 @@ pub struct Leaf {
     pub bits: Option<(u32, u32, i64)>,
     /// Which other fields the screen has depends on this one (see `Builder::moves`).
     pub moves: bool,
+    /// Writing keeps this value in step with others (see `Builder::follows`).
+    pub follows: bool,
 }
 
 /// Runs after the values are written, with the virtual choices that were changed
@@ -431,6 +433,10 @@ impl Backend for FieldsBackend {
         self.leaves[leaf].moves
     }
 
+    fn follows(&self, leaf: usize) -> bool {
+        self.leaves[leaf].follows
+    }
+
     fn clone_box(&self) -> Box<dyn Backend> {
         Box::new(self.clone())
     }
@@ -511,7 +517,7 @@ impl<'a> Builder<'a> {
         let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
         let id = self.leaves.len();
         let (names, values) = (options.names.clone(), options.values.clone());
-        self.leaves.push(Leaf { at, kind, big_endian: self.big_endian, range: None, names: Some(names), also: vec![], also_as: vec![], also_less: vec![], values: Some(values), tag: None, bits: None, moves: false });
+        self.leaves.push(Leaf { at, kind, big_endian: self.big_endian, range: None, names: Some(names), also: vec![], also_as: vec![], also_less: vec![], values: Some(values), tag: None, bits: None, moves: false, follows: false });
         self.editable.insert(ptr, id);
         let last = path[path.len() - 1].to_string();
         let shown = Value::String(options.names[i].clone());
@@ -536,7 +542,7 @@ impl<'a> Builder<'a> {
         let Some(first) = names.get(now).cloned() else { return };
         let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
         let id = self.leaves.len();
-        self.leaves.push(Leaf { at: 0, kind: Kind::U8, big_endian: false, range: None, names: Some(names), also: vec![], also_as: vec![], also_less: vec![], values: None, tag: Some(tag.into()), bits: None, moves: false });
+        self.leaves.push(Leaf { at: 0, kind: Kind::U8, big_endian: false, range: None, names: Some(names), also: vec![], also_as: vec![], also_less: vec![], values: None, tag: Some(tag.into()), bits: None, moves: false, follows: false });
         self.editable.insert(ptr, id);
         let last = path[path.len() - 1].to_string();
         if let Some(m) = self.slot(path) {
@@ -557,7 +563,7 @@ impl<'a> Builder<'a> {
     pub fn count(&mut self, path: &[&str], n: i64, lo: i64, hi: i64, tag: String) {
         let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
         let id = self.leaves.len();
-        self.leaves.push(Leaf { at: 0, kind: Kind::I32, big_endian: false, range: Some((lo, hi)), names: None, also: vec![], also_as: vec![], also_less: vec![], values: None, tag: Some(tag.into()), bits: None, moves: false });
+        self.leaves.push(Leaf { at: 0, kind: Kind::I32, big_endian: false, range: Some((lo, hi)), names: None, also: vec![], also_as: vec![], also_less: vec![], values: None, tag: Some(tag.into()), bits: None, moves: false, follows: false });
         self.editable.insert(ptr, id);
         self.info(path, n);
     }
@@ -572,7 +578,7 @@ impl<'a> Builder<'a> {
     pub fn choose_at(&mut self, path: &[&str], now: bool, tag: String) {
         let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
         let id = self.leaves.len();
-        self.leaves.push(Leaf { at: 0, kind: Kind::B8, big_endian: false, range: None, names: None, also: vec![], also_as: vec![], also_less: vec![], values: None, tag: Some(tag.into()), bits: None, moves: false });
+        self.leaves.push(Leaf { at: 0, kind: Kind::B8, big_endian: false, range: None, names: None, also: vec![], also_as: vec![], also_less: vec![], values: None, tag: Some(tag.into()), bits: None, moves: false, follows: false });
         self.editable.insert(ptr, id);
         self.info(path, now);
     }
@@ -590,7 +596,7 @@ impl<'a> Builder<'a> {
         };
         let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
         let id = self.leaves.len();
-        self.leaves.push(Leaf { at, kind, big_endian: self.big_endian, range, names, also: vec![], also_as: vec![], also_less: vec![], values: None, tag: None, bits: None, moves: false });
+        self.leaves.push(Leaf { at, kind, big_endian: self.big_endian, range, names, also: vec![], also_as: vec![], also_less: vec![], values: None, tag: None, bits: None, moves: false, follows: false });
         self.editable.insert(ptr, id);
         let last = path[path.len() - 1].to_string();
         self.slot(path)?.insert(last, shown);
@@ -605,7 +611,7 @@ impl<'a> Builder<'a> {
         let shown = Value::from(((raw >> shift) & ((1u64 << width) - 1)) as i64 + bias);
         let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
         let id = self.leaves.len();
-        self.leaves.push(Leaf { at, kind, big_endian: self.big_endian, range: Some((lo, hi)), names: None, also: vec![], also_as: vec![], also_less: vec![], values: None, tag: None, bits: Some((shift, width, bias)), moves: false });
+        self.leaves.push(Leaf { at, kind, big_endian: self.big_endian, range: Some((lo, hi)), names: None, also: vec![], also_as: vec![], also_less: vec![], values: None, tag: None, bits: Some((shift, width, bias)), moves: false, follows: false });
         self.editable.insert(ptr, id);
         let last = path[path.len() - 1].to_string();
         self.slot(path)?.insert(last, shown.clone());
@@ -618,7 +624,7 @@ impl<'a> Builder<'a> {
         let shown = Value::Bool(raw >> bit & 1 == 1);
         let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
         let id = self.leaves.len();
-        self.leaves.push(Leaf { at, kind, big_endian: self.big_endian, range: None, names: None, also: vec![], also_as: vec![], also_less: vec![], values: None, tag: None, bits: Some((bit, 1, 0)), moves: false });
+        self.leaves.push(Leaf { at, kind, big_endian: self.big_endian, range: None, names: None, also: vec![], also_as: vec![], also_less: vec![], values: None, tag: None, bits: Some((bit, 1, 0)), moves: false, follows: false });
         self.editable.insert(ptr, id);
         let last = path[path.len() - 1].to_string();
         self.slot(path)?.insert(last, shown.clone());
@@ -633,7 +639,7 @@ impl<'a> Builder<'a> {
         let values: Arc<Vec<u64>> = Arc::new(options.iter().map(|(_, v)| *v).collect());
         let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
         let id = self.leaves.len();
-        self.leaves.push(Leaf { at, kind, big_endian: self.big_endian, range: None, names: Some(names), also: vec![], also_as: vec![], also_less: vec![], values: Some(values), tag: None, bits: Some((shift, width, 0)), moves: false });
+        self.leaves.push(Leaf { at, kind, big_endian: self.big_endian, range: None, names: Some(names), also: vec![], also_as: vec![], also_less: vec![], values: Some(values), tag: None, bits: Some((shift, width, 0)), moves: false, follows: false });
         self.editable.insert(ptr, id);
         let last = path[path.len() - 1].to_string();
         let shown = Value::String(options[i].0.clone());
@@ -701,6 +707,14 @@ impl<'a> Builder<'a> {
         }
     }
 
+    /// Writing the file changes the value at `path` (just added) along with one that `moves`.
+    pub fn follows(&mut self, path: &[&str]) {
+        let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
+        if let Some(&id) = self.editable.get(&ptr) {
+            self.leaves[id].follows = true;
+        }
+    }
+
     pub fn is_empty(&self) -> bool {
         self.leaves.is_empty()
     }
@@ -728,6 +742,25 @@ impl<'a> Builder<'a> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn a_value_kept_in_step_may_differ_unless_edited() {
+        let doc = |d: &[u8]| {
+            let mut b = Builder::new(d);
+            b.field(&["Weapon"], 0, Kind::U8);
+            b.moves(&["Weapon"]);
+            b.field(&["Ammo"], 1, Kind::U8);
+            b.follows(&["Ammo"]);
+            b.field(&["Money"], 2, Kind::U8);
+            b.finish("test", Checksum::None)
+        };
+        let mut d = doc(&[1, 20, 5]);
+        d.set("/Weapon", Value::from(2)).unwrap();
+        assert!(d.agrees_with(&doc(&[2, 0, 5])));
+        assert!(!d.agrees_with(&doc(&[1, 20, 5])) && !d.agrees_with(&doc(&[2, 0, 6])));
+        d.set("/Ammo", Value::from(30)).unwrap();
+        assert!(!d.agrees_with(&doc(&[2, 0, 5])) && d.agrees_with(&doc(&[2, 30, 5])));
+    }
 
     #[test]
     fn edits_in_place_and_fixes_crc() {
