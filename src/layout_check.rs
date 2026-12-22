@@ -352,6 +352,7 @@ pub(crate) fn samples() -> Vec<(Vec<u8>, &'static str)> {
         (pokemon3::tests::synthetic(), "game.sav"),
         (pokemon12::tests::red_save(), "red.sav"),
         (pkm_lgpe::tests::sample(), "savedata.bin"),
+        (pkm_bdsp::tests::sample(), "SaveData.bin"),
         (larian::tests::dos2_save(), "save.lsv"),
         (kenshi::tests::sample(), "quick.save"),
         (cyberpunk::tests::synthetic(), "sav.dat"),

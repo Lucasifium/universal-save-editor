@@ -41086,6 +41086,51 @@ Magic and abilities
 Learn all magic
 = Tüm büyüleri öğren
 
+A save slot of KHBbSFM_WW.png (PC).
+= KHBbSFM_WW.png dosyasının bir kayıt yuvası (PC).
+
+Pick a level for a command you don't have to add it to the command list, ready for a deck. A command that carries an ability can't be raised here, because reaching its top level in the game is what teaches the ability. If you have several of one command, the best one is shown.
+= Sahip olmadığınız bir komut için seviye seçin; komut listesine eklenir ve desteye konabilir. Yetenek taşıyan bir komut burada yükseltilemez, çünkü yetenek oyunda en yüksek seviyeye ulaşınca öğrenilir. Aynı komuttan birkaç tane varsa en iyisi gösterilir.
+
+KHBbSFM_WW.png (every slot in one file)
+= KHBbSFM_WW.png (tüm yuvalar tek dosyada)
+
+Played as
+= Oynanan karakter
+
+Arena level
+= Arena seviyesi
+
+Arena medals
+= Arena madalyaları
+
+Attack commands
+= Saldırı komutları
+
+Magic commands
+= Büyü komutları
+
+Movement commands
+= Hareket komutları
+
+Defense and reprisal commands
+= Savunma ve karşı saldırı komutları
+
+Shotlocks
+= Shotlock'lar
+
+Drive gauge bars
+= Drive göstergesi çubukları
+
+Summon level
+= Çağırma seviyesi
+
+Kingdom Hearts HD 1.5+2.5 ReMIX (PC): one save slot of the file. Close the game first; pick another slot from the archive's list.
+= Kingdom Hearts HD 1.5+2.5 ReMIX (PC): dosyanın bir kayıt yuvası. Önce oyunu kapatın; başka bir yuvayı arşivin listesinden seçin.
+
+Close the game first. Strength, magic and defense follow the level.
+= Önce oyunu kapatın. Güç, büyü ve savunma seviyeye bağlıdır.
+
 A PC save (savedata.dat in one of the data folders).
 = Bir PC kaydı (data klasörlerinden birindeki savedata.dat).
 
@@ -43052,8 +43097,6 @@ Big sections show their first few thousand values; your own country is shown in 
 Binary (ironman) save: values are changed in place and the file stays a binary save. The game is likely to notice the edit and stop awarding achievements for this campaign.
 = İkili (ironman) kayıt: değerler yerinde değiştirilir ve dosya ikili kayıt olarak kalır. Oyun büyük olasılıkla değişikliği fark edip bu kampanya için başarım vermeyi bırakır.
 
-Block checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. This works on saves you extract from your console (Checkpoint, JKSM) or from Citra-family emulators; Sun/Moon and Ultra Sun/Moon saves written back to a real 3DS may also need the game's signature block redone, which is only needed on hardware.
-= Blok sağlama toplamları otomatik olarak düzeltilir. Bir Pokémon’un seviyesini değiştirmek deneyimini ve istatistiklerini de ayarlar. Konsolunuzdan çıkardığınız (Checkpoint, JKSM) veya Citra ailesi emülatörlerden gelen kayıtlarda çalışır; gerçek bir 3DS’e geri yazılan Sun/Moon ve Ultra Sun/Moon kayıtlarının imza bloğunun da yeniden yapılması gerekebilir, bu yalnızca donanımda gerekir.
 
 Characters above the game's level cap, or with impossible XP, can fail to load or be rejected in online co-op.
 = Oyunun seviye sınırını aşan veya imkânsız XP’li karakterler yüklenmeyebilir ya da çevrimiçi eşli oyunda reddedilebilir.
@@ -43148,8 +43191,6 @@ The game reads this to decide how to load the save. A wrong value can make it re
 The inventory could be read in more than one way, so its counts are shown but can't be changed.
 = Envanter birden fazla şekilde okunabildiği için adetler gösterilir ama değiştirilemez.
 
-The save's seal is rebuilt automatically. Changing a Pokémon's level also sets its experience and stats. Use the `main` file from your console (JKSV, Checkpoint) or from an emulator. Only items you already own are listed in the Scarlet / Violet bag.
-= Kaydın mührü otomatik olarak yeniden oluşturulur. Bir Pokémon’un seviyesini değiştirmek deneyimini ve istatistiklerini de ayarlar. Konsolunuzdaki (JKSV, Checkpoint) veya bir emülatördeki `main` dosyasını kullanın. Scarlet / Violet çantasında yalnızca zaten sahip olduğunuz eşyalar listelenir.
 
 The world seed only matters for terrain the game hasn't made yet. Changing it won't redo explored areas, so new areas may not line up with them.
 = Dünya tohumu yalnızca oyunun henüz oluşturmadığı araziyi etkiler. Değiştirmek keşfedilmiş alanları yeniden yapmaz, bu yüzden yeni alanlar onlarla uyuşmayabilir.
@@ -43467,3 +43508,72 @@ Naninovel
 
 Twine
 = Twine
+
+Checksums and the signature are redone automatically. Changing a Pokémon's level also sets its experience and stats. Use the file you export from your console (Checkpoint, JKSM, JKSV) or from an emulator.
+= Sağlama toplamları ve imza otomatik olarak yenilenir. Bir Pokémon'un seviyesini değiştirmek deneyimini ve istatistiklerini de ayarlar. Konsolundan (Checkpoint, JKSM, JKSV) veya bir emülatörden dışa aktardığın dosyayı kullan.
+
+Not seen
+= Görülmedi
+
+Effort levels
+= Çaba seviyeleri
+
+Dynamax Level
+= Dynamax Seviyesi
+
+Gigantamax
+= Gigantamax
+
+Tera Type
+= Tera Türü
+
+Alpha
+= Alfa
+
+Hyper Training
+= Hiper Antrenman
+
+Satchel
+= Heybe
+
+Picnic ingredients
+= Piknik malzemeleri
+
+All badges
+= Tüm rozetler
+
+Gives you every gym badge you don't have yet.
+= Henüz sahip olmadığın tüm salon rozetlerini verir.
+
+Heal the party
+= Takımı iyileştir
+
+Restores the HP of every Pokémon in the party.
+= Takımdaki tüm Pokémon'ların HP'sini yeniler.
+
+Raises every IV of the Pokémon in the party to its limit.
+= Takımdaki Pokémon'ların tüm IV değerlerini sınırına çıkarır.
+
+Pokédex: see all
+= Pokédex: hepsini gör
+
+Marks every Pokémon in the Pokédex you haven't met as seen.
+= Pokédex'te karşılaşmadığın tüm Pokémon'ları görüldü olarak işaretler.
+
+Pokédex: catch all
+= Pokédex: hepsini yakala
+
+Marks every Pokémon in the Pokédex as caught.
+= Pokédex'teki tüm Pokémon'ları yakalandı olarak işaretler.
+
+{0} of {2} seen, {1} caught
+= {2} Pokémon'dan {0} görüldü, {1} yakalandı
+
+You have caught them all.
+= Hepsini yakaladın.
+
+To add an item you don't have, type its name in the filter and set how many you want.
+= Sahip olmadığın bir eşyayı eklemek için filtreye adını yaz ve kaç tane istediğini belirle.
+
+Pokédex
+= Pokédex

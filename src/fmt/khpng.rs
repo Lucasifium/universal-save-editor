@@ -1,8 +1,9 @@
-//! Kingdom Hearts HD 1.5+2.5 ReMIX (PC) `KHFM_WW.png` and `KHIIFM_WW.png`: a PNG whose private
-//! `sqEX` chunk is an archive (a 0x158-byte directory record per entry, then the entries' data at a
-//! fixed stride: 200 entries 0x16C40 apart for Kingdom Hearts, 100 entries 0x10FC0 apart for
-//! Kingdom Hearts II). Every save slot is the PlayStation 2 Final Mix save (93,184 or 69,568
-//! bytes), so the PlayStation 2 readers open it. The PNG chunk CRC is written again on save.
+//! Kingdom Hearts HD 1.5+2.5 ReMIX (PC) `KHFM_WW.png`, `KHIIFM_WW.png` and `KHBbSFM_WW.png`: a PNG
+//! whose private `sqEX` chunk is an archive (a 0x158-byte directory record per entry, then the
+//! entries' data at a fixed stride: 200 entries 0x16C40 apart for Kingdom Hearts, 100 entries
+//! 0x10FC0 apart for Kingdom Hearts II, 100 entries 0x13C00 apart for Birth by Sleep). The slots
+//! of the first two are the PlayStation 2 Final Mix saves (93,184 or 69,568 bytes), so the
+//! PlayStation 2 readers open them. The PNG chunk CRC is written again on save.
 //!
 //! The archive layout follows Alba6rek/Kingdom-Hearts-1FM-Completion-Check (GPL-3.0; see
 //! THIRD_PARTY_NOTICES.md).
@@ -19,9 +20,11 @@ struct Layout {
     check: fn(&[u8]) -> bool,
 }
 
-const LAYOUTS: [Layout; 2] = [
+const LAYOUTS: [Layout; 3] = [
     Layout { count: 200, stride: 0x16C40, save: 93_184, check: |d| d.len() > 8 && (4..=5).contains(&d[0]) && d[1..4] == [0, 0, 0] },
     Layout { count: 100, stride: 0x10FC0, save: 69_568, check: |d| d.starts_with(b"KH2J") },
+    // The second entry is the system file, which has another length and is passed over.
+    Layout { count: 100, stride: 0x13C00, save: super::khbbs::SLOT, check: |d| d.starts_with(b"BBSD") },
 ];
 
 /// The `sqEX` chunk's data.

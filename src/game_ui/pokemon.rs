@@ -2,7 +2,8 @@
 //! LeafGreen: trainer card, badges, party, PC boxes and bag.
 
 use crate::i18n::{tr, trf};
-use super::{cell_grid, columns, fact, hero, meter, panel, select, selection, tabs, Cell, GameCtx};
+use super::{cell_grid, columns, fact, hero, meter, panel, quick_button, select, selection, tabs, Cell, GameCtx};
+use crate::widgets::ListBox;
 use crate::json_view::pointer_escape;
 use eframe::egui::{self, Color32, RichText, Ui};
 use serde_json::Value;
@@ -54,6 +55,10 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
 
     let badges = keys(cx, "/Badges");
     if !badges.is_empty() {
+        let missing: Vec<String> = badges.iter().map(|b| join("/Badges", b)).filter(|p| !cx.flag(p) && cx.can_edit(p)).collect();
+        if !missing.is_empty() && quick_button(ui, tr("All badges"), tr("Gives you every gym badge you don't have yet.")) {
+            missing.iter().for_each(|p| cx.set(p, Value::Bool(true)));
+        }
         panel(ui, "Badges", |ui| {
             ui.horizontal_wrapped(|ui| {
                 for b in &badges {
@@ -64,11 +69,14 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     }
 
     let party = keys(cx, "/Party");
+    party_actions(ui, cx, &party);
     panel(ui, "Party", |ui| {
         if party.is_empty() {
             ui.weak(tr("No Pokémon in the party."));
         }
-        columns(ui, 330.0, party.len(), |ui, i| {
+        // A card with PP Ups beside the PP needs more room.
+        let ups = party.first().is_some_and(|k| cx.get(&format!("{}/Moves/PP Ups 1", join("/Party", k))).is_some());
+        columns(ui, if ups { 530.0 } else { 330.0 }, party.len(), |ui, i| {
             mon_card(ui, cx, &join("/Party", &party[i]), &format!("party{i}")); // i18n-ok: id
         });
     });
@@ -121,6 +129,61 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             bag_pocket(ui, cx, &join("/Bag", &pockets[t]), t);
         });
     }
+    pokedex(ui, cx);
+}
+
+/// Buttons that change the whole party at once.
+fn party_actions(ui: &mut Ui, cx: &mut GameCtx, party: &[String]) {
+    let mut heal = vec![];
+    let mut ivs = vec![];
+    for p in party.iter().map(|m| join("/Party", m)) {
+        let hp = format!("{p}/Stats/Current HP");
+        if let (true, Some(now), Some(most)) = (cx.can_edit(&hp), cx.int(&hp), cx.int(&format!("{p}/Stats/Max HP"))) {
+            if now < most {
+                heal.push((hp, most));
+            }
+        }
+        for k in keys(cx, &format!("{p}/IVs")) {
+            let iv = join(&format!("{p}/IVs"), &k);
+            let most = cx.tree.and_then(|t| t.range(&iv)).and_then(|r| r.1.as_i64());
+            if let (Some(now), Some(most)) = (cx.int(&iv), most) {
+                if now < most {
+                    ivs.push((iv, most));
+                }
+            }
+        }
+    }
+    if !heal.is_empty() && quick_button(ui, tr("Heal the party"), tr("Restores the HP of every Pokémon in the party.")) {
+        heal.into_iter().for_each(|(p, v)| cx.set(&p, v.into()));
+    } else if !ivs.is_empty() && quick_button(ui, tr("Max IVs (party)"), tr("Raises every IV of the Pokémon in the party to its limit.")) {
+        ivs.into_iter().for_each(|(p, v)| cx.set(&p, v.into()));
+    }
+}
+
+/// How far each species is in the Pokédex. Nothing typed shows the ones still to catch.
+fn pokedex(ui: &mut Ui, cx: &mut GameCtx) {
+    let base = "/Pokédex";
+    let Some(Value::Object(all)) = cx.get(base) else { return };
+    let state = |v: &Value, s: &str| v == s;
+    let caught = all.values().filter(|v| state(v, "Caught")).count();
+    let seen = caught + all.values().filter(|v| state(v, "Seen")).count();
+    let total = all.len();
+    let all: Vec<(String, String, bool, bool)> = all.iter().map(|(k, v)| (k.clone(), join(base, k), state(v, "Caught"), state(v, "Not seen"))).collect();
+    if seen < total && quick_button(ui, tr("Pokédex: see all"), tr("Marks every Pokémon in the Pokédex you haven't met as seen.")) {
+        all.iter().filter(|e| e.3).for_each(|e| cx.set(&e.1, "Seen".into()));
+    } else if caught < total && quick_button(ui, tr("Pokédex: catch all"), tr("Marks every Pokémon in the Pokédex as caught.")) {
+        all.iter().filter(|e| !e.2).for_each(|e| cx.set(&e.1, "Caught".into()));
+    }
+    panel(ui, "Pokédex", |ui| {
+        ui.label(trf("{0} of {2} seen, {1} caught", &[&seen, &caught, &total]));
+        let q = super::screens2::filter_box(ui, "pk_dex", &tr("Type to filter…"));
+        let rows: Vec<(String, String)> = all.into_iter().filter(|(name, p, caught, _)| if q.is_empty() { !caught || cx.modified(p) } else { name.to_lowercase().contains(&q) }).map(|e| (e.0, e.1)).collect();
+        if rows.is_empty() {
+            let text = if q.is_empty() { tr("You have caught them all.").to_string() } else { trf("Nothing matches “{0}”.", &[&q]) };
+            ui.weak(text); // i18n-ok: translated above
+        }
+        egui::ScrollArea::vertical().show_list(ui, "pk_dex_list", 380.0, |ui| super::fit_rows(ui, cx, "pk_dex_rows", &rows, 110.0, 20.0));
+    });
 }
 
 fn mon_empty(cx: &GameCtx, p: &str) -> bool {
@@ -149,7 +212,7 @@ fn mon_card(ui: &mut Ui, cx: &mut GameCtx, p: &str, id: &str) {
             cx.editor_named(ui, &sub("Level"), 44.0, &tr("Level"));
         });
         ui.horizontal_wrapped(|ui| {
-            for (k, c) in [("Shiny", Color32::from_rgb(200, 160, 40)), ("Egg", Color32::from_rgb(120, 160, 120))] {
+            for (k, c) in [("Shiny", Color32::from_rgb(200, 160, 40)), ("Egg", Color32::from_rgb(120, 160, 120)), ("Alpha", ACCENT)] {
                 if cx.get(&sub(k)).is_some() {
                     cx.chip(ui, k, &sub(k), c);
                 }
@@ -205,14 +268,14 @@ fn mon_card(ui: &mut Ui, cx: &mut GameCtx, p: &str, id: &str) {
         egui::CollapsingHeader::new(crate::i18n::tr("Stats, IVs and more")).id_salt((id, "more")).show(ui, |ui| {
             let groups: Vec<String> = keys(cx, p).into_iter().filter(|k| matches!(cx.get(&sub(k)), Some(Value::Object(_))) && k != "Moves").collect();
             for g in groups {
-                ui.label(RichText::new(&g).strong());
+                ui.label(RichText::new(crate::i18n::tr_any(&g)).strong());
                 super::row_grid(ui, (id, g.as_str()), [10.0, 3.0], 90.0).show(ui, |ui| {
                     for k in keys(cx, &sub(&g)) {
                         cx.grid_row(ui, &k, &format!("{}/{}", sub(&g), pointer_escape(&k)), 90.0);
                     }
                 });
             }
-            let skip = ["Species", "Form", "Level", "Nickname", "Held item", "Shiny", "Egg", "Gender", "Type", "Nature", "Ability"];
+            let skip = ["Species", "Form", "Level", "Nickname", "Held item", "Shiny", "Egg", "Alpha", "Gender", "Type", "Nature", "Ability"];
             let other: Vec<String> = keys(cx, p).into_iter().filter(|k| !skip.contains(&k.as_str()) && !matches!(cx.get(&sub(k)), Some(Value::Object(_)))).collect();
             if !other.is_empty() {
                 ui.label(RichText::new(tr("Other")).strong());
@@ -231,6 +294,14 @@ fn mon_card(ui: &mut Ui, cx: &mut GameCtx, p: &str, id: &str) {
 fn bag_pocket(ui: &mut Ui, cx: &mut GameCtx, p: &str, t: usize) {
     let entries = keys(cx, p);
     let slots: Vec<&String> = entries.iter().filter(|k| matches!(cx.get(&join(p, k)), Some(Value::Object(_)))).collect();
+    if slots.is_empty() && entries.len() > 30 {
+        // Every item that goes in the pocket has a count, most of them 0.
+        let q = super::screens2::filter_box(ui, &format!("pk_bag{t}"), &tr("Type to filter…")); // i18n-ok: id
+        let rows: Vec<(String, String)> = entries.iter().map(|k| (k.clone(), join(p, k))).filter(|(k, p)| if q.is_empty() { cx.int(p) != Some(0) || cx.modified(p) } else { k.to_lowercase().contains(&q) }).collect();
+        egui::ScrollArea::vertical().show_list(ui, ("pk_bag_all", t), 380.0, |ui| super::fit_rows(ui, cx, ("pk_bag_rows", t), &rows, 60.0, 20.0));
+        ui.weak(tr("To add an item you don't have, type its name in the filter and set how many you want."));
+        return;
+    }
     if slots.is_empty() {
         // TMs & HMs and similar: a count per name.
         egui::Grid::new(("pk_bag_counts", t)).num_columns(4).spacing([10.0, 4.0]).show(ui, |ui| {
@@ -244,9 +315,11 @@ fn bag_pocket(ui: &mut Ui, cx: &mut GameCtx, p: &str, t: usize) {
         });
         return;
     }
-    // The games keep pockets gap-free, so show the filled slots and the first free one.
-    let filled = slots.iter().take_while(|k| cx.text(&format!("{}/Item", join(p, k))).is_some_and(|i| i != NONE)).count();
-    let shown: Vec<&&String> = slots.iter().take(filled + 1).collect();
+    // Show the filled slots and the first free one. Most games keep pockets without gaps.
+    let has_item = |k: &str| cx.text(&format!("{}/Item", join(p, k))).is_some_and(|i| i != NONE);
+    let filled = slots.iter().filter(|k| has_item(k)).count();
+    let free = slots.iter().position(|k| !has_item(k));
+    let shown: Vec<&&String> = slots.iter().enumerate().filter(|(i, k)| Some(*i) == free || has_item(k)).map(|s| s.1).collect();
     // In two columns where the window is wide; on a phone the item box gives up some width.
     super::row_columns(ui, 520.0, shown.len(), |ui, range, col| {
         let item_w = (ui.available_width() - 170.0).clamp(120.0, 200.0);

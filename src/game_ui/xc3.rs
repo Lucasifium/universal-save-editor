@@ -43,6 +43,12 @@ pub(super) fn grouped(ui: &mut Ui, cx: &mut GameCtx, id: &str, title: &str, abou
     });
 }
 
+/// Kingdom Hearts Birth by Sleep: the commands, with a tab for each kind.
+pub fn birth_by_sleep(ui: &mut Ui, cx: &mut GameCtx) {
+    let about = tr("Pick a level for a command you don't have to add it to the command list, ready for a deck. A command that carries an ability can't be raised here, because reaching its top level in the game is what teaches the ability. If you have several of one command, the best one is shown.");
+    per_character(ui, cx, "/Commands", tr("Commands"), about);
+}
+
 /// NieR Replicant: a panel for each kind of thing carried, with a tab for each used slot.
 pub fn replicant(ui: &mut Ui, cx: &mut GameCtx) {
     let Some(Value::Object(m)) = cx.get("") else { return };

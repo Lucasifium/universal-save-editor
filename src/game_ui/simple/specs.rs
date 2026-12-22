@@ -152,6 +152,7 @@ pub static SPECS: &[Spec] = &[
     XC2,
     DQ11,
     YS8,
+    KHBBS,
     XC3,
     MLDT,
     SMASH,
