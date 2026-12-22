@@ -95,6 +95,9 @@
 - Brotato: a new screen to unlock characters, items, weapons and Danger levels, and to change the run in progress.
 - Vampire Survivors: characters, stages, weapons, Arcanas and relics can be unlocked by name, and golden eggs set for each character.
 - Darkest Dungeon: add and remove quirks, diseases and trinkets by name, lock quirks in, rename heroes and set their level. One click clears everyone's stress or cures every disease.
+- Enter the Gungeon: unlock the Robot, the Bullet, the Paradox and the Gunslinger, see every shop item by its real name and unlock the lot in one click, and fill in the Ammonomicon.
+- Resident Evil 2 and 3 (the remakes): add herbs, ammo, gunpowder and weapon parts to the item box. Resident Evil 3 now shows every item and weapon by name.
+- Resident Evil Village: every item in the inventory is shown by name.
 - Salt and Sanctuary: change your creed, and your standing and devotion with each one.
 - Skyrim: raise the perks of all 18 skill trees, without perk points.
 - XCOM 2: move a soldier's weapon or armour to another tier.
