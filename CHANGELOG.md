@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Astroneer: new screen for research bytes, your backpack and the canisters in your base, with buttons to fill resources and refill tethers, filters and power cells.
+- 7 Days to Die: set needs, perks, crafting skills and books, and edit the toolbelt and backpack. Items can be added by name, with a Max crafting materials button.
+- Dyson Sphere Program: new screen for the soil pile, your inventory and every depot. Any item can be added by name, with a Max crafting materials button.
+- Enshrouded: new screen for the character's level, gear upgrades and durability, and the items carried. Materials, food, potions and ammo can be added by name.
 - Palworld: edit gold, materials, food and ammo in every inventory and storage of a world, with a Max crafting materials button.
 - Satisfactory: add materials to empty slots of your inventory and storage containers.
 - No Man's Sky: item names, stacks of crafted products and trade goods added to any inventory, ship, multi-tool and freighter classes, and an Unlock every slot button.

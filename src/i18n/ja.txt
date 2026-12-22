@@ -747,6 +747,187 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# src/game_ui/astroneer.rs
+
+Full stacks
+= 満タンのスタック
+
+Astroneer
+= Astroneer
+
+Astroneer save: unpacked for you and packed again on save.
+= Astroneerのセーブ：自動で展開され、保存時に再び圧縮されます。
+
+Everything lying in the world, in storage and in canisters.
+= ワールド、保管庫、キャニスターにあるものすべての合計です。
+
+Fills every part-used pack of tethers, extenders, oxygen filters, power cells and glowsticks.
+= 使いかけのテザー、延長ケーブル、酸素フィルター、パワーセル、グロースティックの束をすべて満タンにします。
+
+Fills every part-used resource you carry or left in the world, and every canister that already holds one. Empty canisters stay empty.
+= 持ち歩いている、またはワールドに置いた使いかけの資源と、すでに中身のあるキャニスターをすべて満タンにします。空のキャニスターは空のままです。
+
+Game screen: research bytes, the resources, canisters and packs in your backpack, and every part-used stack and big canister in the world. Max crafting materials fills the resources, and another button refills tethers, filters, extenders and power cells
+= ゲーム画面：研究バイト、バックパックの資源・キャニスター・束、ワールドにある使いかけのスタックと大型キャニスター。資源を満タンにするボタンと、テザー、フィルター、延長ケーブル、パワーセルを補充するボタンがあります
+
+Holds
+= 中身
+
+Part-used resources and packs, and every big canister that holds something.
+= 使いかけの資源と束、そして中身のある大型キャニスターです。
+
+Refill tethers and packs
+= テザーと束を補充
+
+Research bytes
+= 研究バイト
+
+Schematics unlocked
+= 解除した設計図
+
+# src/game_ui/seven_days.rs
+
+7 Days to Die
+= 7 Days to Die
+
+Already done.
+= すでに完了しています。
+
+Crafting skills
+= クラフトスキル
+
+Game screen: level and skill points, health, stamina, food and water, attributes, perks, crafting skills and every book, plus the toolbelt and backpack: stack amounts, gear quality and repairs, adding materials, food, medicine and ammo by name, and a Max crafting materials button
+= ゲーム画面: レベルとスキルポイント、体力、スタミナ、食料と水分、能力値、パーク、クラフトスキル、すべての本。ツールベルトとバックパックでは個数、装備の品質と修理、素材・食料・薬・弾薬の名前での追加、クラフト素材を最大にするボタン
+
+In the game a perk only works as far as its attribute allows, so raise the attribute too.
+= ゲーム内では、パークは対応する能力値が許す範囲でしか働きません。能力値も上げてください。
+
+Materials, food, medicine and ammo can be added. Gear, mods, schematics and building blocks can't.
+= 素材、食料、薬、弾薬を追加できます。装備、MOD、設計図、建築ブロックは追加できません。
+
+Max every crafting skill
+= クラフトスキルをすべて最大にする
+
+Raises the iron, wood, stone, cloth, parts and other crafting materials you carry to a full stack each. Food, medicine, ammo, coins and gear are left alone.
+= 持っている鉄、木材、石、布、部品などのクラフト素材を、それぞれ1スタック分の上限まで増やします。食料、薬、弾薬、コイン、装備は変わりません。
+
+Read every book
+= すべての本を読む
+
+Sets every crafting skill to its highest level, as if you had read all its magazines.
+= すべてのクラフトスキルを、雑誌を全部読んだときと同じ最高レベルにします。
+
+Sets every weapon, tool and armour piece in your toolbelt and backpack to full durability.
+= ツールベルトとバックパックにあるすべての武器、道具、防具の耐久度を最大にします。
+
+Sets health, stamina, food and water to the most they can be right now.
+= 体力、スタミナ、食料、水分を、現在の上限まで回復します。
+
+The highest level is {0}.
+= 最高レベルは{0}です。
+
+The number beside a weapon, tool or armour piece is its quality.
+= 武器、道具、防具の横の数字は品質です。
+
+The numbers are the volumes you have read. A series' bonus comes with all seven.
+= 数字は読んだ巻です。7巻すべて読むとシリーズのボーナスが付きます。
+
+These go up by 1 for each magazine you read.
+= 雑誌を1冊読むごとに1上がります。
+
+Ticks every volume of every book series, which also gives each series' bonus.
+= すべてのシリーズの全巻にチェックを入れます。各シリーズのボーナスも付きます。
+
+To edit what you carry, open the file from its own Player folder. The names come from itemmappings.nim in the folder above it. Works with versions 1.0 to 2.6.
+= 持ち物を編集するには、元の Player フォルダーからファイルを開いてください。名前は1つ上のフォルダーの itemmappings.nim から読み込みます。バージョン1.0～2.6に対応しています。
+
+Toolbelt
+= ツールベルト
+
+# src/game_ui/dyson_sphere.rs
+
+Depot {0}
+= 倉庫{0}
+
+Depots
+= 倉庫
+
+Depots are in the order they were built, planet by planet. Empty depots and logistics stations aren't listed.
+= 倉庫は惑星ごとに建てた順に並びます。空の倉庫と物流ステーションは表示されません。
+
+Depots in use
+= 使用中の倉庫
+
+Dyson Sphere Program
+= Dyson Sphere Program
+
+Raises the ores, ingots and components already in your inventory and in every depot to a full stack each, 100 or 200 for most. Buildings, fuel rods, ammo, matrices and Dark Fog drops are left alone.
+= 所持品とすべての倉庫にある鉱石、インゴット、部品をそれぞれ1スタックの上限（ほとんどは100か200）まで増やします。建物、燃料棒、弾薬、マトリックス、ダークフォグの戦利品は変わりません。
+
+Soil pile
+= 土砂
+
+Game screen: the soil pile and the amount of every stack in the inventory and in every depot. Any item can be added to a free inventory slot by name, and Max crafting materials fills the ores, ingots and components
+= ゲーム画面：土砂の量と、所持品とすべての倉庫にある各スタックの数。空きスロットに好きなアイテムを名前で追加でき、鉱石、インゴット、部品を最大にするボタンもあります
+
+# src/game_ui/enshrouded.rs
+
+Add a full stack
+= 1スタック分を追加
+
+Added
+= 追加済み
+
+All gear has every upgrade.
+= すべての装備が最大まで強化されています。
+
+Each upgrade raises the item's level by 1.
+= 強化するたびにアイテムのレベルが1上がります。
+
+Enshrouded
+= Enshrouded
+
+Experience counts from the start of the current level.
+= 経験値は現在のレベルになってからの分です。
+
+Full durability
+= 最大耐久値
+
+Full water
+= 水の最大量
+
+Most upgrades
+= 最大強化回数
+
+Game screen: the character's level, every weapon's and armour piece's upgrades and durability, and the amount of every stack carried. Materials, food, potions, spells and ammo can be added to the bag by name, with a Max crafting materials button
+= ゲーム画面：キャラクターのレベル、すべての武器と防具の強化回数と耐久値、所持品の数。素材、食べ物、ポーション、呪文、弾薬を名前で選んでバッグに追加でき、クラフト素材を最大にするボタンもあります
+
+Gives every weapon, tool and armour piece you wear or carry all its upgrades.
+= 装備中または所持中のすべての武器、道具、防具を最大まで強化します。
+
+Materials, food, potions, spells and ammo can be added. Gear and key items can't.
+= 素材、食べ物、ポーション、呪文、弾薬を追加できます。装備とキーアイテムは追加できません。
+
+Raises the ores, bars, wood, stone, plants, fabrics and other crafting materials you carry to a full stack each: 250 for most, 1,000 for stone and soil. Keys, trophies, food, potions and gear are left alone.
+= 所持している鉱石、インゴット、木材、石、植物、布などのクラフト素材をそれぞれ1スタックの上限まで増やします。ほとんどは250、石と土は1,000です。鍵、トロフィー、食べ物、ポーション、装備は変わりません。
+
+Repair all gear
+= すべての装備を修理
+
+Sets every weapon, tool and shield you carry to full durability.
+= 所持しているすべての武器、道具、盾の耐久値を最大にします。
+
+Skills ({0})
+= スキル（{0}）
+
+Skills can be reset at a Flame Altar in the game.
+= スキルはゲーム内の炎の祭壇でリセットできます。
+
+This character hasn't been played yet, so it has no inventory.
+= このキャラクターはまだプレイされていないため、持ち物がありません。
+
+{0} free slots
+= 空きスロット：{0}
 # data/games, indies 5
 
 <id>.company.sav (one file per slot) from AppData\\Local\\BusSimulator18\\Saved\\SaveGames. Money, experience, totals, employees and buses. Close the game first.
@@ -36409,12 +36590,6 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 = Steam\userdata\<account>\582010\remote の SAVEDATA1000（アイスボーン以前のセーブ。読み込み時に復号し、保存時に再び暗号化と署名を行います）。アイスボーン以後に書かれたセーブにはまだ対応していません。各ハンターのゼニーと調査ポイント、アイテム・弾薬・素材・装飾品ボックスの所持数（1〜9,999）と、アイテム・弾薬ポーチの所持数（持てる上限まで）。ランク、装備などはツリーにあります。先にゲームを閉じ、Steam クラウドの同期が終わるのを待ってください。そうしないと元のコピーに戻されることがあります。オンラインでは他のプレイヤーにハンターが見えるので、ゲームで得られる範囲の値にしてください。
 
 # 7 Days to Die
-<id>.ttp from %APPDATA%\\7DaysToDie\\Saves\\<world>\\<save>\\Player (on a server, in its Saves folder). The player level, unspent skill points and the five attributes (1 to 10), read from the progression block; checked on player files of versions 1.0 to 2.x (file versions 55 and 57). Perks, books, inventory and the rest stay in the Tree. Close the game or stop the server first; on servers that use EasyAntiCheat, change only your own worlds.
-= %APPDATA%\7DaysToDie\Saves\<world>\<save>\Player の <id>.ttp（サーバーではその Saves フォルダー）。プレイヤーレベル、未使用のスキルポイント、5 つの能力値（1〜10）を進行ブロックから読み取ります。バージョン 1.0〜2.x のプレイヤーファイル（ファイルバージョン 55 と 57）で確認済み。パーク、本、インベントリなどはツリーにあります。先にゲームを閉じるかサーバーを停止してください。EasyAntiCheat を使うサーバーでは自分のワールドだけを変更してください。
-
-Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x
-= ゲーム画面: プレイヤーの .ttp ファイルからプレイヤーレベル、未使用のスキルポイント、5 つの能力値（進行ブロックだけを読み取ってその場で書き換えるため、ファイルの他の部分はそのままです）。バージョン 1.0〜2.x の公開プレイヤーファイルで確認済み
-
 # Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
 Raises every crafting material in the item box to 9,999, the most the box holds of one item. Only materials already in the box are raised. Consumables, ammo, trade-in goods and collaboration items stay as they are.
 = アイテムボックス内の生産素材をすべて、1種類の上限である9,999個にします。増えるのは既にボックスにある素材だけです。消耗品、弾、換金アイテム、コラボアイテムは変わりません。
@@ -42021,9 +42196,6 @@ Larian save package: its game data is unpacked here and packed again, with the p
 
 Unreal save with a length in front: unpacked for you and packed again on save.
 = 先頭に長さがある Unreal のセーブ：自動で展開され、保存時に再パックされます。
-
-Astroneer save: unpacked for you and packed again on save. Use Value search to find a number you know (for example your Bytes), then change it.
-= Astroneer のセーブ：自動で展開され、保存時に再パックされます。値の検索で分かっている数値（Bytes など）を探して変更してください。
 
 Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.
 = Remnant 2 のセーブ：自動で展開されます。CRC-32 は再計算され、保存時に再パックされます。値の検索で分かっている数値（スクラップなど）を探して変更してください。

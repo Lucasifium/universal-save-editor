@@ -747,6 +747,187 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜尋驅動器
 
+# src/game_ui/astroneer.rs
+
+Full stacks
+= 滿的堆疊
+
+Astroneer
+= Astroneer
+
+Astroneer save: unpacked for you and packed again on save.
+= Astroneer 存檔：已自動解包，儲存時會重新打包。
+
+Everything lying in the world, in storage and in canisters.
+= 世界中、倉儲裡和罐子裡的全部資源。
+
+Fills every part-used pack of tethers, extenders, oxygen filters, power cells and glowsticks.
+= 把用過一部分的繫繩、延長線、氧氣過濾器、能量電池和螢光棒都補滿。
+
+Fills every part-used resource you carry or left in the world, and every canister that already holds one. Empty canisters stay empty.
+= 把你攜帶的和留在世界裡的、用過一部分的資源全部補滿，已裝有資源的罐子也會裝滿。空罐子保持為空。
+
+Game screen: research bytes, the resources, canisters and packs in your backpack, and every part-used stack and big canister in the world. Max crafting materials fills the resources, and another button refills tethers, filters, extenders and power cells
+= 遊戲介面：研究位元組，背包裡的資源、罐子和補給包，以及世界中每個用過一部分的堆疊和大型罐子。一個按鈕補滿資源，另一個補滿繫繩、過濾器、延長線和能量電池
+
+Holds
+= 內容物
+
+Part-used resources and packs, and every big canister that holds something.
+= 用過一部分的資源和補給包，以及所有裝有東西的大型罐子。
+
+Refill tethers and packs
+= 補滿繫繩和補給包
+
+Research bytes
+= 研究位元組
+
+Schematics unlocked
+= 已解鎖圖紙
+
+# src/game_ui/seven_days.rs
+
+7 Days to Die
+= 7 Days to Die
+
+Already done.
+= 已經完成。
+
+Crafting skills
+= 製作技能
+
+Game screen: level and skill points, health, stamina, food and water, attributes, perks, crafting skills and every book, plus the toolbelt and backpack: stack amounts, gear quality and repairs, adding materials, food, medicine and ammo by name, and a Max crafting materials button
+= 遊戲畫面：等級和技能點、生命、耐力、食物和水、屬性、技能專長、製作技能和所有書籍，以及工具腰帶和背包：堆疊數量、裝備品質與修理、按名稱新增材料、食物、藥品和彈藥，還有製作材料全滿按鈕
+
+In the game a perk only works as far as its attribute allows, so raise the attribute too.
+= 在遊戲中，專長只能發揮到對應屬性允許的程度，所以也要提高屬性。
+
+Materials, food, medicine and ammo can be added. Gear, mods, schematics and building blocks can't.
+= 可以新增材料、食物、藥品和彈藥，但不能新增裝備、改裝件、圖紙和建築方塊。
+
+Max every crafting skill
+= 所有製作技能滿級
+
+Raises the iron, wood, stone, cloth, parts and other crafting materials you carry to a full stack each. Food, medicine, ammo, coins and gear are left alone.
+= 把你攜帶的鐵、木頭、石頭、布料、零件等製作材料各補滿一組。食物、藥品、彈藥、代幣和裝備保持不變。
+
+Read every book
+= 讀完所有書籍
+
+Sets every crafting skill to its highest level, as if you had read all its magazines.
+= 把每項製作技能設為最高等級，就像讀完了它的所有雜誌。
+
+Sets every weapon, tool and armour piece in your toolbelt and backpack to full durability.
+= 把工具腰帶和背包中的所有武器、工具和護甲恢復到滿耐久。
+
+Sets health, stamina, food and water to the most they can be right now.
+= 把生命、耐力、食物和水設為目前可達到的最大值。
+
+The highest level is {0}.
+= 最高等級為 {0}。
+
+The number beside a weapon, tool or armour piece is its quality.
+= 武器、工具或護甲旁邊的數字是它的品質。
+
+The numbers are the volumes you have read. A series' bonus comes with all seven.
+= 數字表示你讀過的卷。讀完全部七卷即可獲得該系列的加成。
+
+These go up by 1 for each magazine you read.
+= 每讀一本雜誌提升 1 級。
+
+Ticks every volume of every book series, which also gives each series' bonus.
+= 勾選每個系列的所有卷，同時獲得各系列的加成。
+
+To edit what you carry, open the file from its own Player folder. The names come from itemmappings.nim in the folder above it. Works with versions 1.0 to 2.6.
+= 要編輯攜帶的物品，請從原本的 Player 資料夾開啟檔案。名稱來自上一層資料夾中的 itemmappings.nim。適用於 1.0 到 2.6 版本。
+
+Toolbelt
+= 工具腰帶
+
+# src/game_ui/dyson_sphere.rs
+
+Depot {0}
+= 儲物倉 {0}
+
+Depots
+= 儲物倉
+
+Depots are in the order they were built, planet by planet. Empty depots and logistics stations aren't listed.
+= 儲物倉按星球和建造順序排列。空儲物倉和物流運輸站不列出。
+
+Depots in use
+= 使用中的儲物倉
+
+Dyson Sphere Program
+= Dyson Sphere Program
+
+Raises the ores, ingots and components already in your inventory and in every depot to a full stack each, 100 or 200 for most. Buildings, fuel rods, ammo, matrices and Dark Fog drops are left alone.
+= 將物品欄和所有儲物倉中已有的礦石、金屬塊和元件各補滿一組，大多數為 100 或 200。建築、燃料棒、彈藥、矩陣和黑霧掉落物保持不變。
+
+Soil pile
+= 沙土
+
+Game screen: the soil pile and the amount of every stack in the inventory and in every depot. Any item can be added to a free inventory slot by name, and Max crafting materials fills the ores, ingots and components
+= 遊戲介面：沙土數量，以及物品欄和每個儲物倉中每組物品的數量。可按名稱向空格新增任意物品，並可一鍵補滿礦石、金屬塊和元件
+
+# src/game_ui/enshrouded.rs
+
+Add a full stack
+= 新增一整組
+
+Added
+= 已新增
+
+All gear has every upgrade.
+= 所有裝備都已完全升級。
+
+Each upgrade raises the item's level by 1.
+= 每次升級使物品等級提高 1。
+
+Enshrouded
+= Enshrouded
+
+Experience counts from the start of the current level.
+= 經驗值從目前等級開始時計算。
+
+Full durability
+= 最大耐久度
+
+Full water
+= 最大水量
+
+Most upgrades
+= 最大升級次數
+
+Game screen: the character's level, every weapon's and armour piece's upgrades and durability, and the amount of every stack carried. Materials, food, potions, spells and ammo can be added to the bag by name, with a Max crafting materials button
+= 遊戲介面：角色等級、每件武器和護甲的升級次數與耐久度，以及攜帶的每組物品數量。可按名稱向背包新增材料、食物、藥水、法術和彈藥，並有一鍵補滿製作材料的按鈕
+
+Gives every weapon, tool and armour piece you wear or carry all its upgrades.
+= 讓你穿戴或攜帶的每件武器、工具和護甲都獲得全部升級。
+
+Materials, food, potions, spells and ammo can be added. Gear and key items can't.
+= 可以新增材料、食物、藥水、法術和彈藥，不能新增裝備和關鍵物品。
+
+Raises the ores, bars, wood, stone, plants, fabrics and other crafting materials you carry to a full stack each: 250 for most, 1,000 for stone and soil. Keys, trophies, food, potions and gear are left alone.
+= 將你攜帶的礦石、金屬錠、木材、石頭、植物、布料等製作材料各補滿一組：大多數為 250，石頭和泥土為 1,000。鑰匙、戰利品、食物、藥水和裝備保持不變。
+
+Repair all gear
+= 修理所有裝備
+
+Sets every weapon, tool and shield you carry to full durability.
+= 將你攜帶的每件武器、工具和盾牌恢復到最大耐久度。
+
+Skills ({0})
+= 技能（{0}）
+
+Skills can be reset at a Flame Altar in the game.
+= 技能可以在遊戲中的靈火祭壇重置。
+
+This character hasn't been played yet, so it has no inventory.
+= 這個角色還沒有進入過遊戲，因此沒有物品欄。
+
+{0} free slots
+= {0} 個空位
 # data/games, indies 5
 
 <id>.company.sav (one file per slot) from AppData\\Local\\BusSimulator18\\Saved\\SaveGames. Money, experience, totals, employees and buses. Close the game first.
@@ -36416,12 +36597,6 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 = Steam\userdata\<account>\582010\remote 中的 SAVEDATA1000，冰原之前的存檔（讀取時解密，儲存時重新加密並簽章）；冰原之後寫入的存檔暫不支援。每位獵人的金幣和調查點數，以及道具、彈藥、素材和裝飾品箱中的數量（1 到 9,999），還有隨身道具袋和彈藥袋中的數量（不超過攜帶上限）。等級、裝備等留在樹中。請先關閉遊戲，並等 Steam 雲端同步完成，否則它可能放回自己的副本。線上時其他玩家能看到你的獵人，請使用遊戲中可能獲得的數值。
 
 # 7 Days to Die
-<id>.ttp from %APPDATA%\\7DaysToDie\\Saves\\<world>\\<save>\\Player (on a server, in its Saves folder). The player level, unspent skill points and the five attributes (1 to 10), read from the progression block; checked on player files of versions 1.0 to 2.x (file versions 55 and 57). Perks, books, inventory and the rest stay in the Tree. Close the game or stop the server first; on servers that use EasyAntiCheat, change only your own worlds.
-= %APPDATA%\7DaysToDie\Saves\<world>\<save>\Player 中的 <id>.ttp（伺服器上則在其 Saves 資料夾中）。玩家等級、未使用的技能點和五項屬性（1 到 10），從進度區塊讀取；已在 1.0 到 2.x 版本的玩家檔案（檔案版本 55 和 57）上檢查。天賦、書籍、物品欄等留在樹中。請先關閉遊戲或停止伺服器；在使用 EasyAntiCheat 的伺服器上只修改你自己的世界。
-
-Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x
-= 遊戲畫面：玩家 .ttp 檔案中的玩家等級、未使用的技能點和五項屬性（只讀取並原地修改進度區塊，檔案其餘部分保持不變）。已在 1.0 到 2.x 版本的公開玩家檔案上檢查
-
 # Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
 Raises every crafting material in the item box to 9,999, the most the box holds of one item. Only materials already in the box are raised. Consumables, ammo, trade-in goods and collaboration items stay as they are.
 = 將道具箱中的每種製作素材提高到9,999，即單種道具的上限。只提高箱中已有的素材，消耗品、彈藥、換金道具和聯動道具保持不變。
@@ -42028,9 +42203,6 @@ Larian save package: its game data is unpacked here and packed again, with the p
 
 Unreal save with a length in front: unpacked for you and packed again on save.
 = 開頭帶長度的 Unreal 存檔：已為你解包，儲存時重新打包。
-
-Astroneer save: unpacked for you and packed again on save. Use Value search to find a number you know (for example your Bytes), then change it.
-= Astroneer 存檔：已為你解包，儲存時重新打包。用數值搜尋找到一個你知道的數字（例如 Bytes），然後修改它。
 
 Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.
 = 遺蹟 2 存檔：已為你解包；重新計算 CRC-32，儲存時重新打包。用數值搜尋找到一個你知道的數字（例如廢料），然後修改它。

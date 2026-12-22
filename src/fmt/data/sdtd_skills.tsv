@@ -1,0 +1,233 @@
+craftingharvestingtools	c	100	100	-	Harvesting Tools
+craftingrepairtools	c	50	50	-	Repair Tools
+craftingsalvagetools	c	75	75	-	Salvage Tools
+craftingknuckles	c	75	75	-	Knuckles
+craftingblades	c	75	75	-	Blades
+craftingclubs	c	75	75	-	Clubs
+craftingsledgehammers	c	75	75	-	Sledgehammers
+craftingbows	c	75	75	-	Bows
+craftingspears	c	75	75	-	Spears
+craftinghandguns	c	100	100	-	Handguns
+craftingshotguns	c	100	100	-	Shotguns
+craftingrifles	c	100	100	-	Rifles
+craftingmachineguns	c	100	100	-	Machine Guns
+craftingexplosives	c	100	100	-	Explosives
+craftingrobotics	c	100	100	-	Robotics
+craftingarmor	c	100	100	-	Armor
+craftingmedical	c	75	75	-	Medical
+craftingfood	c	100	100	-	Food
+craftingseeds	c	20	20	-	Seeds
+craftingelectrician	c	100	100	-	Electrician
+craftingtraps	c	75	75	-	Traps
+craftingworkstations	c	75	75	-	Workstations
+craftingvehicles	c	100	100	-	Vehicles
+perkdeadeye	p	5	5	Perception	Dead Eye
+perkdemolitionsexpert	p	5	5	Perception	Demolitions Expert
+perkjavelinmaster	p	5	5	Perception	Spear Master
+perkflurryofperception	p	3	5	Perception	Quick and Perceptive
+perkinfiltrator	p	3	5	Perception	The Infiltrator
+perkanimaltracker	p	3	5	Perception	Animal Tracker
+perkpenetrator	p	4	5	Perception	The Penetrator
+perktreasurehunter	p	3	5	Perception	Treasure Hunter
+perksalvageoperations	p	5	5	Perception	Salvage Operations
+perkperceptionmastery	p	0	5	Perception	Perception Mastery
+perkboomstick	p	5	5	Strength	Boomstick
+perkpummelpete	p	5	5	Strength	Pummel Pete
+perkskullcrusher	p	5	5	Strength	Skull Crusher
+perkgrandslam	p	0	5	Strength	Grand Slam
+perkflurryofstrength	p	3	5	Strength	Big and Fast
+perkpackmule	p	5	5	Strength	Pack Mule
+perkstrengthmastery	p	0	5	Strength	Strength Mastery
+perkminer69r	p	5	5	Strength	Miner 69'er
+perkmotherlode	p	5	5	Strength	Mother Lode
+perkjunkminer	p	0	5	Strength	Junk Miner
+perkbrawler	p	5	5	Fortitude	The Brawler
+perkmachinegunner	p	5	5	Fortitude	Machine Gunner
+perkflurryoffortitude	p	3	5	Fortitude	Lightning Hands
+perkthehuntsman	p	5	5	Fortitude	The Huntsman
+perkpaintolerance	p	5	5	Fortitude	Pain Tolerance
+perkfortitudemastery	p	0	5	Fortitude	Fortitude Mastery
+perksiphoningstrikes	p	0	5	Fortitude	Siphoning Strikes
+perkhealingfactor	p	5	5	Fortitude	Healing Factor
+perkslowmetabolism	p	5	5	Fortitude	Iron Gut
+perkruleonecardio	p	3	5	Fortitude	Rule 1: Cardio
+perkarchery	p	5	5	Agility	Archery
+perkgunslinger	p	5	5	Agility	Gunslinger
+perkdeepcuts	p	5	5	Agility	Deep Cuts
+perkflurryofagility	p	3	5	Agility	Whirlwind
+perkrunandgun	p	3	5	Agility	Run and Gun
+perkhardtarget	p	0	5	Agility	Hard Target
+perkparkour	p	4	5	Agility	Parkour
+perkagilitymastery	p	0	5	Agility	Agility Mastery
+perkhiddenstrike	p	5	5	Agility	Hidden Strike
+perkfromtheshadows	p	5	5	Agility	From The Shadows
+perkelectrocutioner	p	5	5	Intellect	Electrocutioner
+perkturrets	p	5	5	Intellect	Robotics Inventor
+perkflurryofintellect	p	3	5	Intellect	Calculated Attack
+perkbetterbarter	p	5	5	Intellect	Better Barter
+perkdaringadventurer	p	4	5	Intellect	The Daring Adventurer
+perkcharismaticnature	p	5	5	Intellect	Charismatic Nature
+perkphysician	p	5	5	Intellect	Physician
+perkadvancedengineering	p	5	5	Intellect	Advanced Engineering
+perkgreasemonkey	p	5	5	Intellect	Grease Monkey
+perkintellectmastery	p	0	5	Intellect	Intellect Mastery
+perklightarmor	p	0	4	General	Light Armor
+perkmediumarmor	p	4	4	General	Medium Armor
+perkheavyarmor	p	4	4	General	Heavy Armor
+perkmasterchef	p	3	3	General	Master Chef
+perklivingofftheland	p	3	3	General	Living off the Land
+perklockpicking	p	3	3	General	Lock Picking
+perkluckylooter	p	5	5	General	Lucky Looter
+perkfiremansalmanacheat	b	1	1	The Fireman's Almanac	1
+perkfiremansalmanacaxes	b	1	1	The Fireman's Almanac	2
+perkfiremansalmanacspeed	b	1	1	The Fireman's Almanac	3
+perkfiremansalmanacmolotov	b	1	1	The Fireman's Almanac	4
+perkfiremansalmanacprevention	b	1	1	The Fireman's Almanac	5
+perkfiremansalmanacharvest	b	1	1	The Fireman's Almanac	6
+perkfiremansalmanacequipment	b	1	1	The Fireman's Almanac	7
+perkfiremansalmanaccomplete	b	1	1	The Fireman's Almanac	8
+perknightstalkerstealthdamage	b	1	1	The Night Stalker	1
+perknightstalkersilentnight	b	1	1	The Night Stalker	2
+perknightstalkerblades	b	1	1	The Night Stalker	3
+perknightstalkerthiefadrenaline	b	1	1	The Night Stalker	4
+perknightstalkerarchery	b	1	1	The Night Stalker	5
+perknightstalkertwilightthief	b	1	1	The Night Stalker	6
+perknightstalkerslumberparty	b	1	1	The Night Stalker	7
+perknightstalkercomplete	b	1	1	The Night Stalker	8
+perkluckylooterdukes	b	1	1	Lucky Looter	1
+perkluckylooterammunition	b	1	1	Lucky Looter	2
+perkluckylooterbrass	b	1	1	Lucky Looter	3
+perkluckylooterlead	b	1	1	Lucky Looter	4
+perkluckylooterbooks	b	1	1	Lucky Looter	5
+perkluckylooterfood	b	1	1	Lucky Looter	6
+perkluckylootermedical	b	1	1	Lucky Looter	7
+perkluckylootercomplete	b	1	1	Lucky Looter	8
+perkenforcerdamage	b	1	1	Magnum Enforcer	1
+perkenforcerapparel	b	1	1	Magnum Enforcer	2
+perkenforcerpunks	b	1	1	Magnum Enforcer	3
+perkenforcerintimidation	b	1	1	Magnum Enforcer	4
+perkenforcerapammo	b	1	1	Magnum Enforcer	5
+perkenforcerhpammo	b	1	1	Magnum Enforcer	6
+perkenforcercriminalpursuit	b	1	1	Magnum Enforcer	7
+perkenforcercomplete	b	1	1	Magnum Enforcer	8
+perkbatterupbighits	b	1	1	Batter Up!	1
+perkbatterupstealingbases	b	1	1	Batter Up!	2
+perkbatterupslowpitch	b	1	1	Batter Up!	3
+perkbatterupknockdown	b	1	1	Batter Up!	4
+perkbatterupmaintenance	b	1	1	Batter Up!	5
+perkbatterupfoulballs	b	1	1	Batter Up!	6
+perkbatterupmetalchain	b	1	1	Batter Up!	7
+perkbatterupcomplete	b	1	1	Batter Up!	8
+perkgreatheistsafes	b	1	1	The Great Heist	1
+perkgreatheistgems	b	1	1	The Great Heist	2
+perkgreatheistgoldrush	b	1	1	The Great Heist	3
+perkgreatheistclaimed	b	1	1	The Great Heist	4
+perkgreatheistadrenalinefall	b	1	1	The Great Heist	5
+perkgreatheistsprintsneak	b	1	1	The Great Heist	6
+perkgreatheistmotiondetection	b	1	1	The Great Heist	7
+perkgreatheistcomplete	b	1	1	The Great Heist	8
+perkwastetreasureshoney	b	1	1	Wasteland Treasures	1
+perkwastetreasurescoffins	b	1	1	Wasteland Treasures	2
+perkwastetreasuresacid	b	1	1	Wasteland Treasures	3
+perkwastetreasureswater	b	1	1	Wasteland Treasures	4
+perkwastetreasuresdoors	b	1	1	Wasteland Treasures	5
+perkwastetreasurescloth	b	1	1	Wasteland Treasures	6
+perkwastetreasuressinks	b	1	1	Wasteland Treasures	7
+perkwastetreasurescomplete	b	1	1	Wasteland Treasures	8
+perkhuntingjournalbears	b	1	1	The Hunter's Journal	1
+perkhuntingjournalwolves	b	1	1	The Hunter's Journal	2
+perkhuntingjournalcoyotes	b	1	1	The Hunter's Journal	3
+perkhuntingjournalmountainlions	b	1	1	The Hunter's Journal	4
+perkhuntingjournaldeer	b	1	1	The Hunter's Journal	5
+perkhuntingjournalvultures	b	1	1	The Hunter's Journal	6
+perkhuntingjournalselfdefense	b	1	1	The Hunter's Journal	7
+perkhuntingjournalcomplete	b	1	1	The Hunter's Journal	8
+perkartofminingluckystrike	b	1	1	The Art of Mining	1
+perkartofminingdiamondtools	b	1	1	The Art of Mining	2
+perkartofminingcoffee	b	1	1	The Art of Mining	3
+perkartofminingblackstrap	b	1	1	The Art of Mining	4
+perkartofminingpallets	b	1	1	The Art of Mining	5
+perkartofminingavalanche	b	1	1	The Art of Mining	6
+perkartofminingdamage	b	1	1	The Art of Mining	7
+perkartofminingcomplete	b	1	1	The Art of Mining	8
+perkrangersarrowrecovery	b	1	1	Ranger's Guide to Archery	1
+perkrangersexplodingbolts	b	1	1	Ranger's Guide to Archery	2
+perkrangerscripplingshot	b	1	1	Ranger's Guide to Archery	3
+perkrangersapammo	b	1	1	Ranger's Guide to Archery	4
+perkrangersflamingarrows	b	1	1	Ranger's Guide to Archery	5
+perkrangersforestguide	b	1	1	Ranger's Guide to Archery	6
+perkrangersknockdown	b	1	1	Ranger's Guide to Archery	7
+perkrangerscomplete	b	1	1	Ranger's Guide to Archery	8
+perkpistolpetetakeaim	b	1	1	Pistol Pete	1
+perkpistolpeteswissknees	b	1	1	Pistol Pete	2
+perkpistolpetesteadyhand	b	1	1	Pistol Pete	3
+perkpistolpetemaintenance	b	1	1	Pistol Pete	4
+perkpistolpetehpammo	b	1	1	Pistol Pete	5
+perkpistolpeteapammo	b	1	1	Pistol Pete	6
+perkpistolpetedamage	b	1	1	Pistol Pete	7
+perkpistolpetecomplete	b	1	1	Pistol Pete	8
+perkshotgunmessiahdamage	b	1	1	Shotgun Messiah	1
+perkshotgunmessiahbreachingslugs	b	1	1	Shotgun Messiah	2
+perkshotgunmessiahlimbshot	b	1	1	Shotgun Messiah	3
+perkshotgunmessiahslugs	b	1	1	Shotgun Messiah	4
+perkshotgunmessiahmaintenance	b	1	1	Shotgun Messiah	5
+perkshotgunmessiahmagazine	b	1	1	Shotgun Messiah	6
+perkshotgunmessiahpartystarter	b	1	1	Shotgun Messiah	7
+perkshotgunmessiahcomplete	b	1	1	Shotgun Messiah	8
+perksledgesagaknockdown	b	0	1	Sledge Saga	1
+perksledgesagadegradation	b	0	1	Sledge Saga	2
+perksledgesagacrippledmorale	b	0	1	Sledge Saga	3
+perksledgesagapulverizingfinishers	b	0	1	Sledge Saga	4
+perksledgesagasavagereaper	b	0	1	Sledge Saga	5
+perksledgesagaconcussivestrike	b	0	1	Sledge Saga	6
+perksledgesagaarmorcrusher	b	0	1	Sledge Saga	7
+perksledgesagacomplete	b	0	1	Sledge Saga	8
+perksniperdamage	b	1	1	Sniper	1
+perksnipercripplingshot	b	1	1	Sniper	2
+perksniperheadshot	b	1	1	Sniper	3
+perksniperreload	b	1	1	Sniper	4
+perksnipercontrolledbreathing	b	1	1	Sniper	5
+perksniperapammo	b	1	1	Sniper	6
+perksniperhpammo	b	1	1	Sniper	7
+perksnipercomplete	b	1	1	Sniper	8
+perkautoweaponsdamage	b	1	1	The Automatic Weapon Handbook	1
+perkautoweaponsuncontrolledburst	b	1	1	The Automatic Weapon Handbook	2
+perkautoweaponsmaintenance	b	1	1	The Automatic Weapon Handbook	3
+perkautoweaponsdrummag	b	1	1	The Automatic Weapon Handbook	4
+perkautoweaponsrecoil	b	1	1	The Automatic Weapon Handbook	5
+perkautoweaponsragdoll	b	1	1	The Automatic Weapon Handbook	6
+perkautoweaponsmachineguns	b	1	1	The Automatic Weapon Handbook	7
+perkautoweaponscomplete	b	1	1	The Automatic Weapon Handbook	8
+perkurbancombatlanding	b	1	1	Urban Combat	1
+perkurbancombatcigar	b	1	1	Urban Combat	2
+perkurbancombatsneaking	b	1	1	Urban Combat	3
+perkurbancombatjumping	b	1	1	Urban Combat	4
+perkurbancombatlandmines	b	1	1	Urban Combat	5
+perkurbancombatadrenalinerush	b	1	1	Urban Combat	6
+perkurbancombatroomclearing	b	1	1	Urban Combat	7
+perkurbancombatcomplete	b	1	1	Urban Combat	8
+perktechjunkie1damage	b	1	1	Tech Junkie	1
+perktechjunkie2maintenance	b	1	1	Tech Junkie	2
+perktechjunkie3apammo	b	1	1	Tech Junkie	3
+perktechjunkie4shells	b	1	1	Tech Junkie	4
+perktechjunkie5repulsor	b	1	1	Tech Junkie	5
+perktechjunkie6batoncharge	b	1	1	Tech Junkie	6
+perktechjunkie7hydraulics	b	1	1	Tech Junkie	7
+perktechjunkie8complete	b	1	1	Tech Junkie	8
+perkbarbrawling1basicmoves	b	1	1	Bar Brawling	1
+perkbarbrawling2dropabomb	b	1	1	Bar Brawling	2
+perkbarbrawling3killerinstinct	b	1	1	Bar Brawling	3
+perkbarbrawling4finishingmoves	b	1	1	Bar Brawling	4
+perkbarbrawling5adrenalinehealing	b	1	1	Bar Brawling	5
+perkbarbrawling6ragemode	b	1	1	Bar Brawling	6
+perkbarbrawling7boozedup	b	1	1	Bar Brawling	7
+perkbarbrawling8complete	b	1	1	Bar Brawling	8
+perkspearhunter1damage	b	1	1	Spear Hunter	1
+perkspearhunter2maintenance	b	1	1	Spear Hunter	2
+perkspearhunter3bleed	b	1	1	Spear Hunter	3
+perkspearhunter4killmove	b	1	1	Spear Hunter	4
+perkspearhunter5rapidstrike	b	1	1	Spear Hunter	5
+perkspearhunter6penetratingshaft	b	1	1	Spear Hunter	6
+perkspearhunter7quickstrike	b	1	1	Spear Hunter	7
+perkspearhunter8complete	b	1	1	Spear Hunter	8
+perkwellinsulated	p	3	0	Fortitude	Well Insulated
