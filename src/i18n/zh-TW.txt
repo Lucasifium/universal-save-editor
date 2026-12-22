@@ -747,6 +747,311 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜尋驅動器
 
+# data/games, indies 12
+
+Game screen: condition, hunger, thirst, fatigue and cold, skill points, and the amounts of materials, ammo and medicine in the backpack
+= 遊戲畫面：狀態、飢餓、口渴、疲勞和寒冷、技能點，以及背包中材料、彈藥和藥品的數量
+
+10.cfg (one file per mission; the highest number is the newest) from Documents\\AlienShooter2 Conscription Saves\\Saves\\Profile0 or <game folder>\\Saves\\Profile0. Money, experience, skill points and every skill, saved at the start of each mission. Close the game first.
+= Documents\AlienShooter2 Conscription Saves\Saves\Profile0或<遊戲安裝資料夾>\Saves\Profile0 中的 10.cfg（每個任務一個檔案，編號最大的是最新的）。每個任務開始時儲存的金錢、經驗、技能點和全部技能。請先關閉遊戲。
+
+Ability points to spend
+= 可用能力點
+
+Acid
+= 酸液
+
+Amber vials
+= 琥珀瓶
+
+Armor pieces
+= 護甲碎片
+
+AutoSave.sav from Documents\\My Games\\Styx\\Save. Skill points, vials, sand, acid and throwing knives, up to 9 of each. Close the game first.
+= Documents\My Games\Styx\Save 中的 AutoSave.sav。技能點、藥瓶、沙子、酸液和飛刀，每種最多 9 個。請先關閉遊戲。
+
+Backpack, save slot 2
+= 背包，存檔 2
+
+Backpack, save slot 3
+= 背包，存檔 3
+
+Baller Bucks
+= Baller Bucks
+
+Blue notes
+= 藍色音符
+
+Calories
+= 卡路里
+
+Carcass harvesting
+= 屍體採集
+
+Career level
+= 職業等級
+
+Charged attack
+= 蓄力攻擊
+
+Coins earned
+= 獲得的硬幣
+
+Coins spent
+= 花費的硬幣
+
+Crashes with other cars
+= 與其他車輛相撞次數
+
+Default.sav from AppData\\LocalLow\\WayForward Technologies\\River City Girls 2\\_savedata. Money and experience of all six fighters for each save slot, difficulty and New Game+. Close the game first.
+= AppData\LocalLow\WayForward Technologies\River City Girls 2\_savedata 中的 Default.sav。每個存檔中六名角色的金錢和經驗、難度和新遊戲+。請先關閉遊戲。
+
+Deliveries
+= 送貨次數
+
+Deliveries until the next hire
+= 距下次僱用所需送貨次數
+
+Deliveries without damage in a row
+= 連續無損送貨次數
+
+Distance in a convoy
+= 車隊行駛距離
+
+Distance with cargo
+= 載貨行駛距離
+
+Dive kick
+= 俯衝踢
+
+Double jump
+= 二段跳
+
+Earth armor
+= 大地護甲
+
+Earth armor upgraded
+= 大地護甲（已升級）
+
+Electric armor
+= 電擊護甲
+
+Electric armor upgraded
+= 電擊護甲（已升級）
+
+Emergency calls
+= 緊急呼叫次數
+
+Energy weapons
+= 能量武器
+
+Experience in this level
+= 本級經驗
+
+Fifth fighter
+= 第五名角色
+
+Fifth fighter, save slot 2
+= 第五名角色，存檔 2
+
+Fifth fighter, save slot 3
+= 第五名角色，存檔 3
+
+Fines paid
+= 已付罰款
+
+Fire armor
+= 火焰護甲
+
+Fire armor upgraded
+= 火焰護甲（已升級）
+
+Fire starting
+= 生火
+
+Friendly fire
+= 友軍傷害
+
+Fuel used (liters)
+= 已用燃料（公升）
+
+Game screen: Baller Bucks, Golden Bucks and experience
+= 遊戲畫面：Baller Bucks、Golden Bucks 和經驗
+
+Game screen: ability points and experience of all four heroes, and salvage
+= 遊戲畫面：四名英雄的能力點和經驗，以及回收材料
+
+Game screen: level, experience, stats, coins and ammo for each save slot
+= 遊戲畫面：每個存檔的等級、經驗、屬性、硬幣和彈藥
+
+Game screen: money and experience of all six fighters for each save slot, difficulty and New Game+
+= 遊戲畫面：每個存檔中六名角色的金錢和經驗、難度和新遊戲+
+
+Game screen: money, career level, the truck's odometer and fuel, and totals
+= 遊戲畫面：金錢、職業等級、卡車里程和燃料，以及總計
+
+Game screen: money, cows, difficulty and the farm's totals
+= 遊戲畫面：金錢、乳牛、難度和農場總計
+
+Game screen: money, experience, skill points and every skill, saved at the start of each mission
+= 遊戲畫面：每個任務開始時儲存的金錢、經驗、技能點和全部技能
+
+Game screen: money, health and magic upgrades, notes, armor and moves
+= 遊戲畫面：金錢、生命與魔法升級、音符、護甲和招式
+
+Game screen: money, loan, difficulty and the farm's totals
+= 遊戲畫面：金錢、貸款、難度和農場總計
+
+Game screen: money, points and totals
+= 遊戲畫面：金錢、點數和總計
+
+Game screen: money, police attention and deliveries until the next hire
+= 遊戲畫面：金錢、警方關注度和距下次僱用所需送貨次數
+
+Game screen: skill points, vials, sand, acid and throwing knives, up to 9 of each
+= 遊戲畫面：技能點、藥瓶、沙子、酸液和飛刀，每種最多 9 個
+
+Game screen: the coins you spend on characters, costumes and modes
+= 遊戲畫面：用於角色、服裝和模式的硬幣
+
+Game screen: upgrade points and experience
+= 遊戲畫面：升級點數和經驗
+
+Gas station visits
+= 加油次數
+
+Golden Bucks
+= Golden Bucks
+
+GothamKnights.sav from %LOCALAPPDATA%\\WB Games\\Gotham Knights\\Steam\\Saved\\SaveGames. Ability points and experience of all four heroes, and salvage. Close the game first.
+= %LOCALAPPDATA%\WB Games\Gotham Knights\Steam\Saved\SaveGames 中的 GothamKnights.sav。四名英雄的能力點和經驗，以及回收材料。請先關閉遊戲。
+
+Gunsmithing
+= 槍械製造
+
+Health vials
+= 生命瓶
+
+Hired drivers
+= 僱用的司機
+
+Ice fishing
+= 冰釣
+
+Income from deliveries
+= 送貨收入
+
+Light armor upgraded
+= 光明護甲（已升級）
+
+Light pieces
+= 光之碎片
+
+Liters
+= 公升
+
+Machine guns
+= 機槍
+
+Mending
+= 修補
+
+Money spent on fuel
+= 燃料花費
+
+NBA2KPlaygrounds2.sav from %LOCALAPPDATA%\\NBAPlaygrounds2\\Saved\\SaveGames. Baller Bucks, Golden Bucks and experience. Close the game first.
+= %LOCALAPPDATA%\NBAPlaygrounds2\Saved\SaveGames 中的 NBA2KPlaygrounds2.sav。Baller Bucks、Golden Bucks 和經驗。請先關閉遊戲。
+
+NineYearsSaveLog1.sf (one file per slot) from AppData\\LocalLow\\Halberd Studios\\9 Years of Shadows\\SaveData. Money, health and magic upgrades, notes, armor and moves. Close the game first.
+= AppData\LocalLow\Halberd Studios\9 Years of Shadows\SaveData 中的 NineYearsSaveLog1.sf（每個存檔位一個檔案）。金錢、生命與魔法升級、音符、護甲和招式。請先關閉遊戲。
+
+Odometer
+= 里程表
+
+Police attention
+= 警方關注度
+
+Quick heal
+= 快速治療
+
+Red light fines
+= 闖紅燈罰單
+
+Red notes
+= 紅色音符
+
+Revolver
+= 左輪手槍
+
+Rocket launchers
+= 火箭筒
+
+Salvage
+= 回收材料
+
+Sand
+= 沙子
+
+SaveData.zsav from AppData\\LocalLow\\AntKarlovGames\\Zombotron\\Saves. Level, experience, stats, coins and ammo for each save slot. Close the game first.
+= AppData\LocalLow\AntKarlovGames\Zombotron\Saves 中的 SaveData.zsav。每個存檔的等級、經驗、屬性、硬幣和彈藥。請先關閉遊戲。
+
+SaveFile from <game folder>\\nslt_Data\\SavesDir. Coins, lives and points. Close the game first.
+= <遊戲安裝資料夾>\nslt_Data\SavesDir 中的 SaveFile。硬幣、生命和分數。請先關閉遊戲。
+
+Service visits
+= 維修次數
+
+Sixth fighter
+= 第六名角色
+
+Sixth fighter, save slot 2
+= 第六名角色，存檔 2
+
+Sixth fighter, save slot 3
+= 第六名角色，存檔 3
+
+Throwing knives
+= 飛刀
+
+Total distance
+= 總行駛距離
+
+Upgraded shot
+= 強化射擊
+
+Uppercut
+= 上勾拳
+
+Water armor
+= 流水護甲
+
+Water armor upgraded
+= 流水護甲（已升級）
+
+careerSavegame.xml (one folder per slot) from Documents\\My Games\\FarmingSimulator2011. Money, cows, difficulty and the farm's totals. Close the game first.
+= Documents\My Games\FarmingSimulator2011 中的 careerSavegame.xml（每個存檔一個資料夾）。金錢、乳牛、難度和農場總計。請先關閉遊戲。
+
+careerSavegame.xml (one folder per slot) from Documents\\My Games\\FarmingSimulator2013. Money, loan, difficulty and the farm's totals. Close the game first.
+= Documents\My Games\FarmingSimulator2013 中的 careerSavegame.xml（每個存檔一個資料夾）。金錢、貸款、難度和農場總計。請先關閉遊戲。
+
+data.sav from AppData\\LocalLow\\sebagamesdev\\fightnrage\\savedata. The coins you spend on characters, costumes and modes. Close the game first.
+= AppData\LocalLow\sebagamesdev\fightnrage\savedata 中的 data.sav。用於角色、服裝和模式的硬幣。請先關閉遊戲。
+
+game.sii (one folder per slot) from Documents\\18 WoS Haulin\\save or Documents\\18 WoS American Long Haul\\save. Money, police attention and deliveries until the next hire. Close the game first.
+= Documents\18 WoS Haulin\save或Documents\18 WoS American Long Haul\save 中的 game.sii（每個存檔一個資料夾）。金錢、警方關注度和距下次僱用所需送貨次數。請先關閉遊戲。
+
+game.sii (one folder per slot) from Documents\\Euro Truck Simulator\\save. Money, career level, the truck's odometer and fuel, and totals. Close the game first.
+= Documents\Euro Truck Simulator\save 中的 game.sii（每個存檔一個資料夾）。金錢、職業等級、卡車里程和燃料，以及總計。請先關閉遊戲。
+
+progress.sav from %APPDATA%\\Doublefine\\Headlander. Upgrade points and experience. Close the game first.
+= %APPDATA%\Doublefine\Headlander 中的 progress.sav。升級點數和經驗。請先關閉遊戲。
+
+sandbox1 (one file per survival run; story runs are story1 and so on) from %LOCALAPPDATA%\\Hinterland\\TheLongDark. Condition, hunger, thirst, fatigue and cold, skill points, and the amounts of materials, ammo and medicine in the backpack. Close the game first.
+= %LOCALAPPDATA%\Hinterland\TheLongDark 中的 sandbox1（每次生存一個檔案，劇情為 story1 等）。狀態、飢餓、口渴、疲勞和寒冷、技能點，以及背包中材料、彈藥和藥品的數量。請先關閉遊戲。
+
+save1.sii (one file per slot) from Documents\\18 WoS Convoy\\save. Money, points and totals. Close the game first.
+= Documents\18 WoS Convoy\save 中的 save1.sii（每個存檔位一個檔案）。金錢、點數和總計。請先關閉遊戲。
+
 # data/games, indies 11
 
 Assault rifles
@@ -33292,9 +33597,6 @@ Opens as JSON, every value by name
 
 Opens as JSON, every value by name. The save's XOR encryption is removed and put back on save
 = 以 JSON 開啟，每個數值按名稱列出。存檔的 XOR 加密會被去除，並在儲存時重新套上
-
-Opens as JSON, every value by name: the save's LZF layers (the slot file, its boot and global entries, and the JSON kept inside strings) are unpacked and packed again on save. Condition, hunger, thirst, fatigue, skills, inventory and the player's position are in the Tree
-= 以 JSON 開啟，每個數值按名稱列出：存檔的 LZF 層（存檔位檔案、其 boot 和 global 條目，以及字串中包含的 JSON）會被解包，並在儲存時重新打包。狀態、飢餓、口渴、疲勞、技能、物品欄和玩家位置在樹狀檢視中
 
 Opens as JSON, one save slot at a time: money, play time, items and equipment inside each slot, every value by name. The slot is decrypted and encrypted again on save; the other slots are left as they were
 = 以 JSON 開啟，每次一個存檔位：每個存檔位內的金錢、遊戲時間、物品和裝備，每個數值按名稱列出。該存檔位會被解密，並在儲存時重新加密；其他存檔位保持原樣

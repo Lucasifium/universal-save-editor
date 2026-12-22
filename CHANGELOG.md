@@ -331,6 +331,22 @@
 - Depth Hunter 2: Deep Dive: new screen for coins, gold coins and experience.
 - Super Lucky's Tale: new screen for coins, lives and points.
 - River Tails: Stronger Together: new screen for the radishes you spend on outfits.
+- Gotham Knights: new screen for ability points and experience of all four heroes, and salvage.
+- NBA 2K Playgrounds 2: new screen for Baller Bucks, Golden Bucks and experience.
+- River City Girls 2: new screen for money and experience of all six fighters for each save slot, difficulty and New Game+.
+- New Super Lucky's Tale: new screen for coins, lives and points.
+- 9 Years of Shadows: new screen for money, health and magic upgrades, notes, armor and moves.
+- Styx: Master of Shadows: new screen for skill points, vials, sand, acid and throwing knives, up to 9 of each.
+- Zombotron: new screen for level, experience, stats, coins and ammo for each save slot.
+- Fight'N Rage: new screen for the coins you spend on characters, costumes and modes.
+- The Long Dark: new screen for condition, hunger, thirst, fatigue and cold, skill points, and the amounts of materials, ammo and medicine in the backpack.
+- Headlander: new screen for upgrade points and experience.
+- Farming Simulator 2011: new screen for money, cows, difficulty and the farm's totals.
+- Farming Simulator 2013: new screen for money, loan, difficulty and the farm's totals.
+- Alien Shooter 2: Conscription and Vengeance: new screen for money, experience, skill points and every skill, saved at the start of each mission.
+- Euro Truck Simulator: new screen for money, career level, the truck's odometer and fuel, and totals.
+- 18 Wheels of Steel: Haulin' and American Long Haul: new screen for money, police attention and deliveries until the next hire.
+- 18 Wheels of Steel: Convoy: new screen for money, points and totals.
 
 ## 0.9.15
 

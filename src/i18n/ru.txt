@@ -747,6 +747,311 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# data/games, indies 12
+
+Game screen: condition, hunger, thirst, fatigue and cold, skill points, and the amounts of materials, ammo and medicine in the backpack
+= Экран игры: состояние, голод, жажда, усталость и холод, очки навыков, а также количество материалов, патронов и лекарств в рюкзаке
+
+10.cfg (one file per mission; the highest number is the newest) from Documents\\AlienShooter2 Conscription Saves\\Saves\\Profile0 or <game folder>\\Saves\\Profile0. Money, experience, skill points and every skill, saved at the start of each mission. Close the game first.
+= 10.cfg (один файл на миссию; наибольший номер самый новый) из Documents\AlienShooter2 Conscription Saves\Saves\Profile0 или <папка игры>\Saves\Profile0. Деньги, опыт, очки навыков и все навыки, сохранённые в начале каждой миссии. Сначала закройте игру.
+
+Ability points to spend
+= Очки способностей для траты
+
+Acid
+= Кислота
+
+Amber vials
+= Флаконы янтаря
+
+Armor pieces
+= Части брони
+
+AutoSave.sav from Documents\\My Games\\Styx\\Save. Skill points, vials, sand, acid and throwing knives, up to 9 of each. Close the game first.
+= AutoSave.sav из Documents\My Games\Styx\Save. Очки навыков, флаконы, песок, кислота и метательные ножи, до 9 каждого. Сначала закройте игру.
+
+Backpack, save slot 2
+= Рюкзак, сохранение 2
+
+Backpack, save slot 3
+= Рюкзак, сохранение 3
+
+Baller Bucks
+= Baller Bucks
+
+Blue notes
+= Синие ноты
+
+Calories
+= Калории
+
+Carcass harvesting
+= Разделка туш
+
+Career level
+= Уровень карьеры
+
+Charged attack
+= Заряженная атака
+
+Coins earned
+= Заработано монет
+
+Coins spent
+= Потрачено монет
+
+Crashes with other cars
+= Столкновения с машинами
+
+Default.sav from AppData\\LocalLow\\WayForward Technologies\\River City Girls 2\\_savedata. Money and experience of all six fighters for each save slot, difficulty and New Game+. Close the game first.
+= Default.sav из AppData\LocalLow\WayForward Technologies\River City Girls 2\_savedata. Деньги и опыт всех шести бойцов в каждом сохранении, сложность и Новая игра+. Сначала закройте игру.
+
+Deliveries
+= Доставки
+
+Deliveries until the next hire
+= Доставок до следующего найма
+
+Deliveries without damage in a row
+= Доставок подряд без повреждений
+
+Distance in a convoy
+= Расстояние в колонне
+
+Distance with cargo
+= Расстояние с грузом
+
+Dive kick
+= Удар ногой в падении
+
+Double jump
+= Двойной прыжок
+
+Earth armor
+= Броня земли
+
+Earth armor upgraded
+= Броня земли, улучшена
+
+Electric armor
+= Электрическая броня
+
+Electric armor upgraded
+= Электрическая броня, улучшена
+
+Emergency calls
+= Экстренные вызовы
+
+Energy weapons
+= Энергетическое оружие
+
+Experience in this level
+= Опыт на этом уровне
+
+Fifth fighter
+= Пятый боец
+
+Fifth fighter, save slot 2
+= Пятый боец, сохранение 2
+
+Fifth fighter, save slot 3
+= Пятый боец, сохранение 3
+
+Fines paid
+= Уплачено штрафов
+
+Fire armor
+= Огненная броня
+
+Fire armor upgraded
+= Огненная броня, улучшена
+
+Fire starting
+= Разведение огня
+
+Friendly fire
+= Огонь по своим
+
+Fuel used (liters)
+= Израсходовано топлива (литры)
+
+Game screen: Baller Bucks, Golden Bucks and experience
+= Экран игры: Baller Bucks, Golden Bucks и опыт
+
+Game screen: ability points and experience of all four heroes, and salvage
+= Экран игры: очки способностей и опыт всех четырёх героев, а также трофейные материалы
+
+Game screen: level, experience, stats, coins and ammo for each save slot
+= Экран игры: уровень, опыт, характеристики, монеты и патроны в каждом сохранении
+
+Game screen: money and experience of all six fighters for each save slot, difficulty and New Game+
+= Экран игры: деньги и опыт всех шести бойцов в каждом сохранении, сложность и Новая игра+
+
+Game screen: money, career level, the truck's odometer and fuel, and totals
+= Экран игры: деньги, уровень карьеры, пробег и топливо грузовика и итоги
+
+Game screen: money, cows, difficulty and the farm's totals
+= Экран игры: деньги, коровы, сложность и итоги фермы
+
+Game screen: money, experience, skill points and every skill, saved at the start of each mission
+= Экран игры: деньги, опыт, очки навыков и все навыки, сохранённые в начале каждой миссии
+
+Game screen: money, health and magic upgrades, notes, armor and moves
+= Экран игры: деньги, улучшения здоровья и магии, ноты, броня и приёмы
+
+Game screen: money, loan, difficulty and the farm's totals
+= Экран игры: деньги, кредит, сложность и итоги фермы
+
+Game screen: money, points and totals
+= Экран игры: деньги, очки и итоги
+
+Game screen: money, police attention and deliveries until the next hire
+= Экран игры: деньги, внимание полиции и число доставок до следующего найма
+
+Game screen: skill points, vials, sand, acid and throwing knives, up to 9 of each
+= Экран игры: очки навыков, флаконы, песок, кислота и метательные ножи, до 9 каждого
+
+Game screen: the coins you spend on characters, costumes and modes
+= Экран игры: монеты, которые тратятся на персонажей, костюмы и режимы
+
+Game screen: upgrade points and experience
+= Экран игры: очки улучшений и опыт
+
+Gas station visits
+= Заездов на заправку
+
+Golden Bucks
+= Golden Bucks
+
+GothamKnights.sav from %LOCALAPPDATA%\\WB Games\\Gotham Knights\\Steam\\Saved\\SaveGames. Ability points and experience of all four heroes, and salvage. Close the game first.
+= GothamKnights.sav из %LOCALAPPDATA%\WB Games\Gotham Knights\Steam\Saved\SaveGames. Очки способностей и опыт всех четырёх героев, а также трофейные материалы. Сначала закройте игру.
+
+Gunsmithing
+= Оружейное дело
+
+Health vials
+= Флаконы здоровья
+
+Hired drivers
+= Нанято водителей
+
+Ice fishing
+= Подлёдная рыбалка
+
+Income from deliveries
+= Доход от доставок
+
+Light armor upgraded
+= Броня света, улучшена
+
+Light pieces
+= Части света
+
+Liters
+= Литры
+
+Machine guns
+= Пулемёты
+
+Mending
+= Починка
+
+Money spent on fuel
+= Потрачено на топливо
+
+NBA2KPlaygrounds2.sav from %LOCALAPPDATA%\\NBAPlaygrounds2\\Saved\\SaveGames. Baller Bucks, Golden Bucks and experience. Close the game first.
+= NBA2KPlaygrounds2.sav из %LOCALAPPDATA%\NBAPlaygrounds2\Saved\SaveGames. Baller Bucks, Golden Bucks и опыт. Сначала закройте игру.
+
+NineYearsSaveLog1.sf (one file per slot) from AppData\\LocalLow\\Halberd Studios\\9 Years of Shadows\\SaveData. Money, health and magic upgrades, notes, armor and moves. Close the game first.
+= NineYearsSaveLog1.sf (по файлу на слот) из AppData\LocalLow\Halberd Studios\9 Years of Shadows\SaveData. Деньги, улучшения здоровья и магии, ноты, броня и приёмы. Сначала закройте игру.
+
+Odometer
+= Одометр
+
+Police attention
+= Внимание полиции
+
+Quick heal
+= Быстрое лечение
+
+Red light fines
+= Штрафы за красный свет
+
+Red notes
+= Красные ноты
+
+Revolver
+= Револьвер
+
+Rocket launchers
+= Ракетомёты
+
+Salvage
+= Трофейные материалы
+
+Sand
+= Песок
+
+SaveData.zsav from AppData\\LocalLow\\AntKarlovGames\\Zombotron\\Saves. Level, experience, stats, coins and ammo for each save slot. Close the game first.
+= SaveData.zsav из AppData\LocalLow\AntKarlovGames\Zombotron\Saves. Уровень, опыт, характеристики, монеты и патроны в каждом сохранении. Сначала закройте игру.
+
+SaveFile from <game folder>\\nslt_Data\\SavesDir. Coins, lives and points. Close the game first.
+= SaveFile из <папка игры>\nslt_Data\SavesDir. Монеты, жизни и очки. Сначала закройте игру.
+
+Service visits
+= Заездов в сервис
+
+Sixth fighter
+= Шестой боец
+
+Sixth fighter, save slot 2
+= Шестой боец, сохранение 2
+
+Sixth fighter, save slot 3
+= Шестой боец, сохранение 3
+
+Throwing knives
+= Метательные ножи
+
+Total distance
+= Общее расстояние
+
+Upgraded shot
+= Улучшенный выстрел
+
+Uppercut
+= Апперкот
+
+Water armor
+= Водная броня
+
+Water armor upgraded
+= Водная броня, улучшена
+
+careerSavegame.xml (one folder per slot) from Documents\\My Games\\FarmingSimulator2011. Money, cows, difficulty and the farm's totals. Close the game first.
+= careerSavegame.xml (одна папка на сохранение) из Documents\My Games\FarmingSimulator2011. Деньги, коровы, сложность и итоги фермы. Сначала закройте игру.
+
+careerSavegame.xml (one folder per slot) from Documents\\My Games\\FarmingSimulator2013. Money, loan, difficulty and the farm's totals. Close the game first.
+= careerSavegame.xml (одна папка на сохранение) из Documents\My Games\FarmingSimulator2013. Деньги, кредит, сложность и итоги фермы. Сначала закройте игру.
+
+data.sav from AppData\\LocalLow\\sebagamesdev\\fightnrage\\savedata. The coins you spend on characters, costumes and modes. Close the game first.
+= data.sav из AppData\LocalLow\sebagamesdev\fightnrage\savedata. Монеты, которые тратятся на персонажей, костюмы и режимы. Сначала закройте игру.
+
+game.sii (one folder per slot) from Documents\\18 WoS Haulin\\save or Documents\\18 WoS American Long Haul\\save. Money, police attention and deliveries until the next hire. Close the game first.
+= game.sii (одна папка на сохранение) из Documents\18 WoS Haulin\save или Documents\18 WoS American Long Haul\save. Деньги, внимание полиции и число доставок до следующего найма. Сначала закройте игру.
+
+game.sii (one folder per slot) from Documents\\Euro Truck Simulator\\save. Money, career level, the truck's odometer and fuel, and totals. Close the game first.
+= game.sii (одна папка на сохранение) из Documents\Euro Truck Simulator\save. Деньги, уровень карьеры, пробег и топливо грузовика и итоги. Сначала закройте игру.
+
+progress.sav from %APPDATA%\\Doublefine\\Headlander. Upgrade points and experience. Close the game first.
+= progress.sav из %APPDATA%\Doublefine\Headlander. Очки улучшений и опыт. Сначала закройте игру.
+
+sandbox1 (one file per survival run; story runs are story1 and so on) from %LOCALAPPDATA%\\Hinterland\\TheLongDark. Condition, hunger, thirst, fatigue and cold, skill points, and the amounts of materials, ammo and medicine in the backpack. Close the game first.
+= sandbox1 (один файл на каждое выживание; сюжетные называются story1 и так далее) из %LOCALAPPDATA%\Hinterland\TheLongDark. Состояние, голод, жажда, усталость и холод, очки навыков, а также количество материалов, патронов и лекарств в рюкзаке. Сначала закройте игру.
+
+save1.sii (one file per slot) from Documents\\18 WoS Convoy\\save. Money, points and totals. Close the game first.
+= save1.sii (по файлу на слот) из Documents\18 WoS Convoy\save. Деньги, очки и итоги. Сначала закройте игру.
+
 # data/games, indies 11
 
 Assault rifles
@@ -33294,9 +33599,6 @@ Opens as JSON, every value by name
 
 Opens as JSON, every value by name. The save's XOR encryption is removed and put back on save
 = Открывается как JSON, каждое значение по имени. XOR-шифрование сохранения снимается и накладывается обратно при сохранении
-
-Opens as JSON, every value by name: the save's LZF layers (the slot file, its boot and global entries, and the JSON kept inside strings) are unpacked and packed again on save. Condition, hunger, thirst, fatigue, skills, inventory and the player's position are in the Tree
-= Открывается как JSON, каждое значение по имени: слои LZF сохранения (файл слота, его записи загрузки и глобальные записи, а также JSON внутри строк) распаковываются и упаковываются снова при сохранении. Состояние, голод, жажда, усталость, навыки, инвентарь и положение игрока — в Дереве
 
 Opens as JSON, one save slot at a time: money, play time, items and equipment inside each slot, every value by name. The slot is decrypted and encrypted again on save; the other slots are left as they were
 = Открывается как JSON, по одному слоту сохранения: деньги, время игры, предметы и снаряжение внутри каждого слота, каждое значение по имени. Слот расшифровывается и снова шифруется при сохранении; остальные слоты остаются как были

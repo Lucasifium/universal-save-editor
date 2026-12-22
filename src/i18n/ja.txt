@@ -747,6 +747,311 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# data/games, indies 12
+
+Game screen: condition, hunger, thirst, fatigue and cold, skill points, and the amounts of materials, ammo and medicine in the backpack
+= ゲーム画面：体調、空腹、のどの渇き、疲労、寒さ、スキルポイント、バックパックの素材・弾薬・薬の数
+
+10.cfg (one file per mission; the highest number is the newest) from Documents\\AlienShooter2 Conscription Saves\\Saves\\Profile0 or <game folder>\\Saves\\Profile0. Money, experience, skill points and every skill, saved at the start of each mission. Close the game first.
+= Documents\AlienShooter2 Conscription Saves\Saves\Profile0または<ゲームのインストールフォルダー>\Saves\Profile0 の 10.cfg（ミッションごとに1ファイル、番号が大きいほど新しい）。各ミッション開始時に保存されるお金、経験値、スキルポイント、すべてのスキル。先にゲームを終了してください。
+
+Ability points to spend
+= 使えるアビリティポイント
+
+Acid
+= 酸
+
+Amber vials
+= 琥珀の小瓶
+
+Armor pieces
+= アーマーのかけら
+
+AutoSave.sav from Documents\\My Games\\Styx\\Save. Skill points, vials, sand, acid and throwing knives, up to 9 of each. Close the game first.
+= Documents\My Games\Styx\Save の AutoSave.sav。スキルポイント、小瓶、砂、酸、投げナイフ（それぞれ9まで）。先にゲームを終了してください。
+
+Backpack, save slot 2
+= バックパック、スロット2
+
+Backpack, save slot 3
+= バックパック、スロット3
+
+Baller Bucks
+= Baller Bucks
+
+Blue notes
+= 青い音符
+
+Calories
+= カロリー
+
+Carcass harvesting
+= 死骸の解体
+
+Career level
+= キャリアレベル
+
+Charged attack
+= 溜め攻撃
+
+Coins earned
+= 獲得したコイン
+
+Coins spent
+= 使ったコイン
+
+Crashes with other cars
+= 他の車との衝突
+
+Default.sav from AppData\\LocalLow\\WayForward Technologies\\River City Girls 2\\_savedata. Money and experience of all six fighters for each save slot, difficulty and New Game+. Close the game first.
+= AppData\LocalLow\WayForward Technologies\River City Girls 2\_savedata の Default.sav。スロットごとのファイター6人のお金と経験値、難易度、ニューゲーム+。先にゲームを終了してください。
+
+Deliveries
+= 配達
+
+Deliveries until the next hire
+= 次の雇用までの配達
+
+Deliveries without damage in a row
+= 連続の無傷配達
+
+Distance in a convoy
+= コンボイでの走行距離
+
+Distance with cargo
+= 積荷ありの走行距離
+
+Dive kick
+= 急降下キック
+
+Double jump
+= 二段ジャンプ
+
+Earth armor
+= 大地のアーマー
+
+Earth armor upgraded
+= 大地のアーマー（強化済み）
+
+Electric armor
+= 電気のアーマー
+
+Electric armor upgraded
+= 電気のアーマー（強化済み）
+
+Emergency calls
+= 緊急通報
+
+Energy weapons
+= エネルギー兵器
+
+Experience in this level
+= このレベルでの経験値
+
+Fifth fighter
+= 5人目のファイター
+
+Fifth fighter, save slot 2
+= 5人目のファイター、スロット2
+
+Fifth fighter, save slot 3
+= 5人目のファイター、スロット3
+
+Fines paid
+= 支払った罰金
+
+Fire armor
+= 炎のアーマー
+
+Fire armor upgraded
+= 炎のアーマー（強化済み）
+
+Fire starting
+= 火おこし
+
+Friendly fire
+= 同士討ち
+
+Fuel used (liters)
+= 使った燃料（リットル）
+
+Game screen: Baller Bucks, Golden Bucks and experience
+= ゲーム画面：Baller Bucks、Golden Bucks、経験値
+
+Game screen: ability points and experience of all four heroes, and salvage
+= ゲーム画面：ヒーロー4人のアビリティポイントと経験値、サルベージ
+
+Game screen: level, experience, stats, coins and ammo for each save slot
+= ゲーム画面：スロットごとのレベル、経験値、能力値、コイン、弾薬
+
+Game screen: money and experience of all six fighters for each save slot, difficulty and New Game+
+= ゲーム画面：スロットごとのファイター6人のお金と経験値、難易度、ニューゲーム+
+
+Game screen: money, career level, the truck's odometer and fuel, and totals
+= ゲーム画面：お金、キャリアレベル、トラックの走行距離と燃料、各種合計
+
+Game screen: money, cows, difficulty and the farm's totals
+= ゲーム画面：お金、牛、難易度、農場の合計
+
+Game screen: money, experience, skill points and every skill, saved at the start of each mission
+= ゲーム画面：各ミッション開始時に保存されるお金、経験値、スキルポイント、すべてのスキル
+
+Game screen: money, health and magic upgrades, notes, armor and moves
+= ゲーム画面：お金、体力と魔力の強化、音符、アーマー、技
+
+Game screen: money, loan, difficulty and the farm's totals
+= ゲーム画面：お金、ローン、難易度、農場の合計
+
+Game screen: money, points and totals
+= ゲーム画面：お金、ポイント、各種合計
+
+Game screen: money, police attention and deliveries until the next hire
+= ゲーム画面：お金、警察の注目度、次の雇用までの配達
+
+Game screen: skill points, vials, sand, acid and throwing knives, up to 9 of each
+= ゲーム画面：スキルポイント、小瓶、砂、酸、投げナイフ（それぞれ9まで）
+
+Game screen: the coins you spend on characters, costumes and modes
+= ゲーム画面：キャラクターや衣装、モードに使うコイン
+
+Game screen: upgrade points and experience
+= ゲーム画面：強化ポイントと経験値
+
+Gas station visits
+= 給油所の利用回数
+
+Golden Bucks
+= Golden Bucks
+
+GothamKnights.sav from %LOCALAPPDATA%\\WB Games\\Gotham Knights\\Steam\\Saved\\SaveGames. Ability points and experience of all four heroes, and salvage. Close the game first.
+= %LOCALAPPDATA%\WB Games\Gotham Knights\Steam\Saved\SaveGames の GothamKnights.sav。ヒーロー4人のアビリティポイントと経験値、サルベージ。先にゲームを終了してください。
+
+Gunsmithing
+= 銃器製作
+
+Health vials
+= 回復の小瓶
+
+Hired drivers
+= 雇ったドライバー
+
+Ice fishing
+= 氷上釣り
+
+Income from deliveries
+= 配達の収入
+
+Light armor upgraded
+= 光のアーマー（強化済み）
+
+Light pieces
+= 光のかけら
+
+Liters
+= リットル
+
+Machine guns
+= マシンガン
+
+Mending
+= 修繕
+
+Money spent on fuel
+= 燃料に使ったお金
+
+NBA2KPlaygrounds2.sav from %LOCALAPPDATA%\\NBAPlaygrounds2\\Saved\\SaveGames. Baller Bucks, Golden Bucks and experience. Close the game first.
+= %LOCALAPPDATA%\NBAPlaygrounds2\Saved\SaveGames の NBA2KPlaygrounds2.sav。Baller Bucks、Golden Bucks、経験値。先にゲームを終了してください。
+
+NineYearsSaveLog1.sf (one file per slot) from AppData\\LocalLow\\Halberd Studios\\9 Years of Shadows\\SaveData. Money, health and magic upgrades, notes, armor and moves. Close the game first.
+= AppData\LocalLow\Halberd Studios\9 Years of Shadows\SaveData の NineYearsSaveLog1.sf（スロットごとに1ファイル）。お金、体力と魔力の強化、音符、アーマー、技。先にゲームを終了してください。
+
+Odometer
+= 走行距離計
+
+Police attention
+= 警察の注目度
+
+Quick heal
+= クイックヒール
+
+Red light fines
+= 信号無視の罰金
+
+Red notes
+= 赤い音符
+
+Revolver
+= リボルバー
+
+Rocket launchers
+= ロケットランチャー
+
+Salvage
+= サルベージ
+
+Sand
+= 砂
+
+SaveData.zsav from AppData\\LocalLow\\AntKarlovGames\\Zombotron\\Saves. Level, experience, stats, coins and ammo for each save slot. Close the game first.
+= AppData\LocalLow\AntKarlovGames\Zombotron\Saves の SaveData.zsav。スロットごとのレベル、経験値、能力値、コイン、弾薬。先にゲームを終了してください。
+
+SaveFile from <game folder>\\nslt_Data\\SavesDir. Coins, lives and points. Close the game first.
+= <ゲームのインストールフォルダー>\nslt_Data\SavesDir の SaveFile。コイン、残機、ポイント。先にゲームを終了してください。
+
+Service visits
+= 整備工場の利用回数
+
+Sixth fighter
+= 6人目のファイター
+
+Sixth fighter, save slot 2
+= 6人目のファイター、スロット2
+
+Sixth fighter, save slot 3
+= 6人目のファイター、スロット3
+
+Throwing knives
+= 投げナイフ
+
+Total distance
+= 総走行距離
+
+Upgraded shot
+= 強化ショット
+
+Uppercut
+= アッパーカット
+
+Water armor
+= 水のアーマー
+
+Water armor upgraded
+= 水のアーマー（強化済み）
+
+careerSavegame.xml (one folder per slot) from Documents\\My Games\\FarmingSimulator2011. Money, cows, difficulty and the farm's totals. Close the game first.
+= Documents\My Games\FarmingSimulator2011 の careerSavegame.xml（スロットごとに1フォルダー）。お金、牛、難易度、農場の合計。先にゲームを終了してください。
+
+careerSavegame.xml (one folder per slot) from Documents\\My Games\\FarmingSimulator2013. Money, loan, difficulty and the farm's totals. Close the game first.
+= Documents\My Games\FarmingSimulator2013 の careerSavegame.xml（スロットごとに1フォルダー）。お金、ローン、難易度、農場の合計。先にゲームを終了してください。
+
+data.sav from AppData\\LocalLow\\sebagamesdev\\fightnrage\\savedata. The coins you spend on characters, costumes and modes. Close the game first.
+= AppData\LocalLow\sebagamesdev\fightnrage\savedata の data.sav。キャラクターや衣装、モードに使うコイン。先にゲームを終了してください。
+
+game.sii (one folder per slot) from Documents\\18 WoS Haulin\\save or Documents\\18 WoS American Long Haul\\save. Money, police attention and deliveries until the next hire. Close the game first.
+= Documents\18 WoS Haulin\saveまたはDocuments\18 WoS American Long Haul\save の game.sii（スロットごとに1フォルダー）。お金、警察の注目度、次の雇用までの配達。先にゲームを終了してください。
+
+game.sii (one folder per slot) from Documents\\Euro Truck Simulator\\save. Money, career level, the truck's odometer and fuel, and totals. Close the game first.
+= Documents\Euro Truck Simulator\save の game.sii（スロットごとに1フォルダー）。お金、キャリアレベル、トラックの走行距離と燃料、各種合計。先にゲームを終了してください。
+
+progress.sav from %APPDATA%\\Doublefine\\Headlander. Upgrade points and experience. Close the game first.
+= %APPDATA%\Doublefine\Headlander の progress.sav。強化ポイントと経験値。先にゲームを終了してください。
+
+sandbox1 (one file per survival run; story runs are story1 and so on) from %LOCALAPPDATA%\\Hinterland\\TheLongDark. Condition, hunger, thirst, fatigue and cold, skill points, and the amounts of materials, ammo and medicine in the backpack. Close the game first.
+= %LOCALAPPDATA%\Hinterland\TheLongDark の sandbox1（サバイバル1回ごとに1ファイル、ストーリーは story1 など）。体調、空腹、のどの渇き、疲労、寒さ、スキルポイント、バックパックの素材・弾薬・薬の数。先にゲームを終了してください。
+
+save1.sii (one file per slot) from Documents\\18 WoS Convoy\\save. Money, points and totals. Close the game first.
+= Documents\18 WoS Convoy\save の save1.sii（スロットごとに1ファイル）。お金、ポイント、各種合計。先にゲームを終了してください。
+
 # data/games, indies 11
 
 Assault rifles
@@ -33292,9 +33597,6 @@ Opens as JSON, every value by name
 
 Opens as JSON, every value by name. The save's XOR encryption is removed and put back on save
 = JSON として開きます。すべての値が名前付きで表示されます。セーブの XOR 暗号化は取り除かれ、保存時に元に戻されます
-
-Opens as JSON, every value by name: the save's LZF layers (the slot file, its boot and global entries, and the JSON kept inside strings) are unpacked and packed again on save. Condition, hunger, thirst, fatigue, skills, inventory and the player's position are in the Tree
-= JSON として開きます。すべての値が名前付きで表示されます: セーブの LZF レイヤー (スロットファイル、そのブートとグローバルのエントリー、文字列に含まれる JSON) は展開され、保存時に再び圧縮されます。コンディション、空腹、渇き、疲労、スキル、インベントリ、プレイヤーの位置はツリーにあります
 
 Opens as JSON, one save slot at a time: money, play time, items and equipment inside each slot, every value by name. The slot is decrypted and encrypted again on save; the other slots are left as they were
 = JSON として、セーブスロットを 1 つずつ開きます: 各スロット内の所持金、プレイ時間、アイテム、装備。すべての値が名前付きで表示されます。スロットは復号して開き、保存時に再び暗号化されます。他のスロットはそのまま残ります

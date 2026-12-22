@@ -1,6 +1,7 @@
 //! Structured save formats. Each module turns bytes into an editable `TreeDoc`.
 
 pub mod adventure_creator;
+pub mod alien_shooter;
 pub mod bedrock_db;
 pub mod balatro_cards;
 pub mod brotato_names;
@@ -453,6 +454,10 @@ pub mod chernobylite;
 pub mod depth_hunter2;
 pub mod super_luckys_tale;
 pub mod named_values;
+pub mod nine_years_of_shadows;
+pub mod zombotron;
+pub mod styx;
+pub mod headlander;
 pub mod grimrock2;
 pub mod bloons;
 pub mod wo4;
@@ -1453,6 +1458,26 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if super_luckys_tale::looks(d) {
         if let Ok(t) = super_luckys_tale::parse(d) {
+            return Some(t);
+        }
+    }
+    if nine_years_of_shadows::looks(d) {
+        if let Ok(t) = nine_years_of_shadows::parse(d) {
+            return Some(t);
+        }
+    }
+    if zombotron::looks(d) {
+        if let Ok(t) = zombotron::parse(d) {
+            return Some(t);
+        }
+    }
+    if styx::looks(d) {
+        if let Ok(t) = styx::parse(d) {
+            return Some(t);
+        }
+    }
+    if headlander::looks(d) {
+        if let Ok(t) = headlander::parse(d) {
             return Some(t);
         }
     }

@@ -11,6 +11,11 @@
 //! - Bus Simulator 18: an Unreal property list with its CRC-32 at the end.
 //! - Adventures of Chris: a .NET BinaryFormatter message that is one text.
 //! - Black Skylands: a .NET dictionary whose texts are JSON, opened as one JSON object.
+//! - River City Girls 2: a .NET table with one key whose text is JSON.
+//! - Gotham Knights: `gKsG`, a CRC-32, then several Unreal property lists behind one header. The
+//!   heroes' list is opened as an Unreal save of its own.
+//! - NBA 2K Playgrounds 2: the SHA-1 and the size of the Unreal save that follows.
+//! - Fight'N Rage: gzip with old bytes left after its end.
 //! - Punch Club 2: XOR with a key text over a tree of values (see `gk`).
 
 use super::wasteland3::{lzf_compress, lzf_inflate};
@@ -36,10 +41,16 @@ pub enum Frame {
     PunchClub2,
     /// The CRC-32 of everything before it, at the end.
     CrcAtEnd,
-    /// The message's header and the text's object number.
-    NetText([u8; 22]),
+    /// Everything in front of the text's length.
+    NetText(Arc<Vec<u8>>),
     /// The whole message, so that texts nobody changed stay as they are.
     NetTexts(Arc<Vec<u8>>),
+    /// The whole file.
+    GothamKnights(Arc<Vec<u8>>),
+    /// The SHA-1 and the size in front.
+    Sha1Size,
+    /// The bytes after the end of the gzip stream.
+    GzipLeftover(Arc<Vec<u8>>),
 }
 
 impl Frame {
@@ -54,6 +65,9 @@ impl Frame {
             Frame::CrcAtEnd => "CRC-32 at the end (written again)",
             Frame::NetText(_) => "Text in a .NET message",
             Frame::NetTexts(_) => ".NET dictionary of JSON texts",
+            Frame::GothamKnights(_) => "Gotham Knights save (CRC-32, written again)",
+            Frame::Sha1Size => "SHA-1 and size in front (written again)",
+            Frame::GzipLeftover(_) => "gzip with old bytes after it",
         }
     }
 }
@@ -70,7 +84,10 @@ pub fn open(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
             let (body, crc) = d.split_last_chunk::<4>()?;
             (crc32(body) == *crc).then(|| (Frame::CrcAtEnd, body.to_vec()))
         }
-        [0, 1, 0, 0, 0, 0xFF, 0xFF, 0xFF, 0xFF, ..] => net_text(d).or_else(|| net_texts(d)),
+        [0, 1, 0, 0, 0, 0xFF, 0xFF, 0xFF, 0xFF, ..] => net_text(d).or_else(|| net_table(d)).or_else(|| net_texts(d)),
+        [b'g', b'K', b's', b'G', ..] => gotham(d),
+        [0x1F, 0x8B, 8, ..] => gzip_leftover(d),
+        _ if d.get(24..28) == Some(b"GVAS") => sha1_size(d),
         [b'{', ..] => json_lines(d).or_else(|| bare_keys(d)),
         _ if d.len() > PC2_KEY.len() * 4 && d[4..16] == PC2_KEY[4..16] => {
             let plain = xor(d);
@@ -122,9 +139,18 @@ pub fn pack(f: &Frame, d: &[u8]) -> Result<Vec<u8>, String> {
         Frame::PunchClub2 => Ok(xor(d)),
         Frame::CrcAtEnd => Ok([d, &crc32(d)].concat()),
         Frame::NetText(head) => {
-            let mut out = head.to_vec();
+            let mut out = (**head).clone();
             put_text(&mut out, d);
             out.push(NET_END);
+            Ok(out)
+        }
+        Frame::GothamKnights(old) => pack_gotham(old, d),
+        Frame::Sha1Size => pack_sha1_size(d),
+        Frame::GzipLeftover(left) => {
+            let mut z = flate2::write::GzEncoder::new(Vec::new(), Compression::default());
+            z.write_all(d).map_err(|e| e.to_string())?;
+            let mut out = z.finish().map_err(|e| e.to_string())?;
+            out.extend_from_slice(left);
             Ok(out)
         }
         Frame::NetTexts(old) => {
@@ -149,22 +175,112 @@ pub fn pack(f: &Frame, d: &[u8]) -> Result<Vec<u8>, String> {
     }
 }
 
+/// The heroes' part of a Gotham Knights save.
+const HEROES: &[u8] = b"\x10\0\0\0MHeroSaveClient\0";
+
+/// Where the table of the parts is, where the heroes' size is and where the heroes' part is.
+struct Parts {
+    table: usize,
+    size_at: usize,
+    part: std::ops::Range<usize>,
+}
+
+fn u32_at(d: &[u8], at: usize) -> Option<usize> {
+    super::spans::u32_at(d, at).map(|n| n as usize)
+}
+
+fn gotham_parts(d: &[u8]) -> Option<Parts> {
+    let first = memchr::memmem::find(d.get(..1 << 16).unwrap_or(d), HEROES)?;
+    let table = first.checked_sub(4).filter(|t| *t > 8)?;
+    let (mut at, mut heroes, mut sizes) = (first, None, vec![]);
+    for _ in 0..u32_at(d, table).filter(|n| (1..100).contains(n))? {
+        let end = at.checked_add(4 + u32_at(d, at)?)?;
+        if d.get(at..end)? == HEROES {
+            heroes = Some((sizes.len(), end));
+        }
+        sizes.push(u32_at(d, end).filter(|n| *n <= d.len())?);
+        at = end + 4;
+    }
+    let (nth, size_at) = heroes?;
+    let start = at + sizes[..nth].iter().sum::<usize>();
+    let all = at + sizes.iter().sum::<usize>();
+    let part = start..start + sizes[nth];
+    (all == d.len() && d[part.clone()].ends_with(&NO_MORE)).then_some(Parts { table, size_at, part })
+}
+
+/// The empty number after an Unreal property list.
+const NO_MORE: [u8; 4] = [0; 4];
+
+fn gotham(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
+    let p = gotham_parts(d)?;
+    if d[4..8] != crc32(&d[8..]) {
+        return None;
+    }
+    let save = [b"GVAS", &d[8..p.table], HEROES, &d[p.part]].concat();
+    Some((Frame::GothamKnights(Arc::new(d.to_vec())), save))
+}
+
+fn pack_gotham(old: &[u8], d: &[u8]) -> Result<Vec<u8>, String> {
+    let p = gotham_parts(old).ok_or("the parts of the save can't be read")?;
+    let front = [b"GVAS", &old[8..p.table], HEROES].concat();
+    let part = d.strip_prefix(&front[..]).ok_or("the header of the save can't be changed")?;
+    let size = u32::try_from(part.len()).map_err(|_| "The save is too big")?;
+    let rest = [&old[8..p.size_at], &size.to_le_bytes(), &old[p.size_at + 4..p.part.start], part, &old[p.part.end..]].concat();
+    Ok([b"gKsG", &crc32(&rest)[..], &rest].concat())
+}
+
+fn pack_sha1_size(d: &[u8]) -> Result<Vec<u8>, String> {
+    let size = u32::try_from(d.len()).map_err(|_| "The save is too big")?;
+    Ok([&sha1::Sha1::digest(d)[..], &size.to_le_bytes(), d].concat())
+}
+
+fn sha1_size(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
+    let save = &d[24..];
+    (pack_sha1_size(save).ok()? == d).then(|| (Frame::Sha1Size, save.to_vec()))
+}
+
+/// Games that write over an older, longer file leave its last bytes behind. Those are kept.
+fn gzip_leftover(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
+    let mut z = flate2::bufread::GzDecoder::new(d);
+    let mut text = vec![];
+    z.by_ref().take(MAX_SIZE as u64).read_to_end(&mut text).ok()?;
+    let left = z.into_inner();
+    // Two gzip streams in a row are one longer text, which is opened elsewhere.
+    let xml = text.starts_with(b"<") && text.trim_ascii_end().ends_with(b">");
+    (xml && !left.is_empty() && !left.starts_with(&[0x1F, 0x8B])).then(|| (Frame::GzipLeftover(Arc::new(left.to_vec())), text))
+}
+
 /// The record that closes a .NET message.
 const NET_END: u8 = 11;
 
-/// Only XML and JSON texts are opened: anything else is shown as the message it is.
 fn net_text(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
-    let (head, rest) = d.split_first_chunk::<22>()?;
-    if head[9..18] != [1, 0, 0, 0, 0, 0, 0, 0, 6] {
+    if d.get(9..18)? != [1, 0, 0, 0, 0, 0, 0, 0, 6] {
         return None;
     }
+    last_text(d, 22)
+}
+
+/// A `Hashtable` with the one key `Data`: a list of one key, then a list of one text.
+fn net_table(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
+    const KEY: &[u8] = b"\x04Data\x10\x03\0\0\0\x01\0\0\0\x06";
+    if !d.get(22..)?.starts_with(b"\x1CSystem.Collections.Hashtable") {
+        return None;
+    }
+    let at = memchr::memmem::find(d.get(..512)?, KEY)? + KEY.len();
+    last_text(d, at + 4)
+}
+
+/// The text whose length is at this place, when the message ends right after it. Only XML and
+/// JSON texts are opened: anything else is shown as the message it is.
+fn last_text(d: &[u8], len_at: usize) -> Option<(Frame, Vec<u8>)> {
+    let (head, rest) = d.split_at_checked(len_at)?;
     let (n, at) = text_len(rest)?;
     let (text, end) = rest[at..].split_at_checked(n)?;
     let open = text.trim_ascii_start();
     if end != [NET_END] || !(open.starts_with(b"<") || open.starts_with(b"{")) {
         return None;
     }
-    let frame = Frame::NetText(*head);
+    let frame = Frame::NetText(Arc::new(head.to_vec()));
     (pack(&frame, text).ok()? == d).then(|| (frame, text.to_vec()))
 }
 
@@ -556,13 +672,13 @@ mod tests {
         head[1] = 1;
         head[5..10].copy_from_slice(&[0xFF, 0xFF, 0xFF, 0xFF, 1]);
         head[17..19].copy_from_slice(&[6, 1]);
-        let d = pack(&Frame::NetText(head), text.as_bytes()).unwrap();
+        let d = pack(&Frame::NetText(Arc::new(head.to_vec())), text.as_bytes()).unwrap();
         let (frame, opened) = open(&d).unwrap();
         assert_eq!(opened, text.as_bytes());
         let edited = pack(&frame, b"{\"a\":1}").unwrap();
         assert_eq!(open(&edited).unwrap().1, b"{\"a\":1}");
         assert!(open(&d[..d.len() - 1]).is_none());
-        assert!(open(&pack(&Frame::NetText(head), b"plain words").unwrap()).is_none());
+        assert!(open(&pack(&Frame::NetText(Arc::new(head.to_vec())), b"plain words").unwrap()).is_none());
     }
 
     #[test]
@@ -591,5 +707,53 @@ mod tests {
         for end in 0..d.len() - 10 {
             assert!(open(&d[..end]).is_none());
         }
+    }
+
+    #[test]
+    fn json_in_a_net_table() {
+        let head = [&[0, 1, 0, 0, 0, 0xFF, 0xFF, 0xFF, 0xFF, 1, 0, 0, 0, 0, 0, 0, 0, 4, 1, 0, 0, 0][..], b"\x1CSystem.Collections.Hashtable", b"\x04Data\x10\x03\0\0\0\x01\0\0\0\x06\x05\0\0\0"].concat();
+        let text = format!("{{\"Money\":{}}}", "9".repeat(500));
+        let d = pack(&Frame::NetText(Arc::new(head.clone())), text.as_bytes()).unwrap();
+        let (f, open) = round(&d);
+        assert_eq!(open, text.as_bytes());
+        assert_eq!(pack(&f, b"{}").unwrap(), [&head[..], b"\x02{}\x0B"].concat());
+        assert!(super::open(&d[..d.len() - 1]).is_none());
+    }
+
+    #[test]
+    fn gotham_knights_part_gets_a_new_size_and_sum() {
+        let other = b"\x03\0\0\0Bs\0";
+        let rest = [b"\x03\0\0\0header", &2u32.to_le_bytes()[..], HEROES, &9u32.to_le_bytes(), other, &3u32.to_le_bytes(), b"None\0\0\0\0\0", b"end"].concat();
+        let d = [b"gKsG", &crc32(&rest)[..], &rest].concat();
+        let (f, save) = round(&d);
+        assert_eq!(save, [b"GVAS\x03\0\0\0header", HEROES, b"None\0\0\0\0\0"].concat());
+        let longer = [b"GVAS\x03\0\0\0header", HEROES, b"More\0None\0\0\0\0\0"].concat();
+        let new = pack(&f, &longer).unwrap();
+        assert_eq!(new.len(), d.len() + 5);
+        assert!(new.ends_with(b"end"));
+        assert_eq!(super::open(&new).unwrap().1, longer);
+        assert!(pack(&f, b"GVAS").is_err());
+        let mut broken = d.clone();
+        broken[4] ^= 1;
+        assert!(super::open(&broken).is_none());
+        for end in 0..d.len() {
+            assert!(super::open(&d[..end]).is_none());
+        }
+    }
+
+    #[test]
+    fn sha1_and_size_are_written_again() {
+        let d = pack(&Frame::Sha1Size, b"GVAS and the rest").unwrap();
+        assert_eq!(round(&d).1, b"GVAS and the rest");
+        assert!(super::open(&d[..d.len() - 1]).is_none());
+    }
+
+    #[test]
+    fn bytes_after_a_gzip_stream_are_kept() {
+        let f = Frame::GzipLeftover(Arc::new(b"old\" />".to_vec()));
+        let d = pack(&f, b"<SaveData coins=\"5\" />").unwrap();
+        assert_eq!(super::open(&d), Some((f, b"<SaveData coins=\"5\" />".to_vec())));
+        assert!(d.ends_with(b"old\" />"));
+        assert!(super::open(&d[..d.len() - 7]).is_none());
     }
 }

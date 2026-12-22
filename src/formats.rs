@@ -4991,6 +4991,8 @@ pub fn companion_files(path: &std::path::Path, bytes: &[u8]) -> Vec<(std::path::
     out.extend(fmt::lego_classic::companions(path, bytes));
     // Warhammer 40,000: Mechanicus: SaveState.sav holds the CRC-32 of Meta.sav.
     out.extend(fmt::mechanicus::companions(path, bytes));
+    // Alien Shooter: Vengeance: NN_hashcmpgn.cfg beside NN.cfg holds its CRC-32.
+    out.extend(fmt::alien_shooter::companions(path, bytes));
     // No Man's Sky: mf_saveN.hg beside saveN.hg holds the unpacked size.
     out.extend(fmt::nms::companions(path, bytes));
     // Stardew Valley: SaveGameInfo beside the farm save is the Load menu's summary.

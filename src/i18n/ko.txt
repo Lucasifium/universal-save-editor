@@ -747,6 +747,311 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# data/games, indies 12
+
+Game screen: condition, hunger, thirst, fatigue and cold, skill points, and the amounts of materials, ammo and medicine in the backpack
+= 게임 화면: 상태, 허기, 갈증, 피로, 추위, 스킬 포인트, 배낭 속 재료와 탄약, 약품의 수량
+
+10.cfg (one file per mission; the highest number is the newest) from Documents\\AlienShooter2 Conscription Saves\\Saves\\Profile0 or <game folder>\\Saves\\Profile0. Money, experience, skill points and every skill, saved at the start of each mission. Close the game first.
+= Documents\AlienShooter2 Conscription Saves\Saves\Profile0 또는 <게임 설치 폴더>\Saves\Profile0의 10.cfg(임무마다 파일 하나, 번호가 가장 큰 것이 최신). 각 임무 시작 시 저장되는 돈, 경험치, 스킬 포인트, 모든 스킬. 먼저 게임을 종료하세요.
+
+Ability points to spend
+= 쓸 수 있는 능력 포인트
+
+Acid
+= 산
+
+Amber vials
+= 호박 약병
+
+Armor pieces
+= 방어구 조각
+
+AutoSave.sav from Documents\\My Games\\Styx\\Save. Skill points, vials, sand, acid and throwing knives, up to 9 of each. Close the game first.
+= Documents\My Games\Styx\Save의 AutoSave.sav. 스킬 포인트, 약병, 모래, 산, 투척용 칼(각각 9까지). 먼저 게임을 종료하세요.
+
+Backpack, save slot 2
+= 배낭, 슬롯 2
+
+Backpack, save slot 3
+= 배낭, 슬롯 3
+
+Baller Bucks
+= Baller Bucks
+
+Blue notes
+= 파란 음표
+
+Calories
+= 칼로리
+
+Carcass harvesting
+= 사체 손질
+
+Career level
+= 경력 레벨
+
+Charged attack
+= 차지 공격
+
+Coins earned
+= 획득한 코인
+
+Coins spent
+= 사용한 코인
+
+Crashes with other cars
+= 다른 차와의 충돌
+
+Default.sav from AppData\\LocalLow\\WayForward Technologies\\River City Girls 2\\_savedata. Money and experience of all six fighters for each save slot, difficulty and New Game+. Close the game first.
+= AppData\LocalLow\WayForward Technologies\River City Girls 2\_savedata의 Default.sav. 슬롯별 파이터 여섯 명의 돈과 경험치, 난이도, 뉴 게임+. 먼저 게임을 종료하세요.
+
+Deliveries
+= 배송
+
+Deliveries until the next hire
+= 다음 고용까지 남은 배송
+
+Deliveries without damage in a row
+= 연속 무손상 배송
+
+Distance in a convoy
+= 호송대 주행 거리
+
+Distance with cargo
+= 화물 운송 거리
+
+Dive kick
+= 급강하 킥
+
+Double jump
+= 이단 점프
+
+Earth armor
+= 대지의 갑옷
+
+Earth armor upgraded
+= 대지의 갑옷 강화
+
+Electric armor
+= 전기 갑옷
+
+Electric armor upgraded
+= 전기 갑옷 강화
+
+Emergency calls
+= 긴급 전화
+
+Energy weapons
+= 에너지 무기
+
+Experience in this level
+= 이 레벨의 경험치
+
+Fifth fighter
+= 다섯 번째 파이터
+
+Fifth fighter, save slot 2
+= 다섯 번째 파이터, 슬롯 2
+
+Fifth fighter, save slot 3
+= 다섯 번째 파이터, 슬롯 3
+
+Fines paid
+= 낸 벌금
+
+Fire armor
+= 화염 갑옷
+
+Fire armor upgraded
+= 화염 갑옷 강화
+
+Fire starting
+= 불 피우기
+
+Friendly fire
+= 아군 공격
+
+Fuel used (liters)
+= 사용한 연료(리터)
+
+Game screen: Baller Bucks, Golden Bucks and experience
+= 게임 화면: Baller Bucks, Golden Bucks, 경험치
+
+Game screen: ability points and experience of all four heroes, and salvage
+= 게임 화면: 네 영웅의 능력 포인트와 경험치, 회수품
+
+Game screen: level, experience, stats, coins and ammo for each save slot
+= 게임 화면: 슬롯별 레벨, 경험치, 능력치, 코인, 탄약
+
+Game screen: money and experience of all six fighters for each save slot, difficulty and New Game+
+= 게임 화면: 슬롯별 파이터 여섯 명의 돈과 경험치, 난이도, 뉴 게임+
+
+Game screen: money, career level, the truck's odometer and fuel, and totals
+= 게임 화면: 돈, 경력 레벨, 트럭의 주행 거리와 연료, 합계
+
+Game screen: money, cows, difficulty and the farm's totals
+= 게임 화면: 돈, 소, 난이도, 농장 합계
+
+Game screen: money, experience, skill points and every skill, saved at the start of each mission
+= 게임 화면: 각 임무 시작 시 저장되는 돈, 경험치, 스킬 포인트, 모든 스킬
+
+Game screen: money, health and magic upgrades, notes, armor and moves
+= 게임 화면: 돈, 체력과 마법 강화, 음표, 갑옷, 기술
+
+Game screen: money, loan, difficulty and the farm's totals
+= 게임 화면: 돈, 대출, 난이도, 농장 합계
+
+Game screen: money, points and totals
+= 게임 화면: 돈, 점수, 합계
+
+Game screen: money, police attention and deliveries until the next hire
+= 게임 화면: 돈, 경찰의 주목도, 다음 고용까지 남은 배송
+
+Game screen: skill points, vials, sand, acid and throwing knives, up to 9 of each
+= 게임 화면: 스킬 포인트, 약병, 모래, 산, 투척용 칼(각각 9까지)
+
+Game screen: the coins you spend on characters, costumes and modes
+= 게임 화면: 캐릭터, 의상, 모드에 쓰는 코인
+
+Game screen: upgrade points and experience
+= 게임 화면: 업그레이드 포인트와 경험치
+
+Gas station visits
+= 주유소 방문
+
+Golden Bucks
+= Golden Bucks
+
+GothamKnights.sav from %LOCALAPPDATA%\\WB Games\\Gotham Knights\\Steam\\Saved\\SaveGames. Ability points and experience of all four heroes, and salvage. Close the game first.
+= %LOCALAPPDATA%\WB Games\Gotham Knights\Steam\Saved\SaveGames의 GothamKnights.sav. 네 영웅의 능력 포인트와 경험치, 회수품. 먼저 게임을 종료하세요.
+
+Gunsmithing
+= 총기 제작
+
+Health vials
+= 체력 약병
+
+Hired drivers
+= 고용한 운전사
+
+Ice fishing
+= 얼음낚시
+
+Income from deliveries
+= 배송 수입
+
+Light armor upgraded
+= 빛의 갑옷 강화
+
+Light pieces
+= 빛 조각
+
+Liters
+= 리터
+
+Machine guns
+= 기관총
+
+Mending
+= 수선
+
+Money spent on fuel
+= 연료에 쓴 돈
+
+NBA2KPlaygrounds2.sav from %LOCALAPPDATA%\\NBAPlaygrounds2\\Saved\\SaveGames. Baller Bucks, Golden Bucks and experience. Close the game first.
+= %LOCALAPPDATA%\NBAPlaygrounds2\Saved\SaveGames의 NBA2KPlaygrounds2.sav. Baller Bucks, Golden Bucks, 경험치. 먼저 게임을 종료하세요.
+
+NineYearsSaveLog1.sf (one file per slot) from AppData\\LocalLow\\Halberd Studios\\9 Years of Shadows\\SaveData. Money, health and magic upgrades, notes, armor and moves. Close the game first.
+= AppData\LocalLow\Halberd Studios\9 Years of Shadows\SaveData의 NineYearsSaveLog1.sf(슬롯마다 파일 하나). 돈, 체력과 마법 강화, 음표, 갑옷, 기술. 먼저 게임을 종료하세요.
+
+Odometer
+= 주행 거리계
+
+Police attention
+= 경찰의 주목도
+
+Quick heal
+= 빠른 회복
+
+Red light fines
+= 신호 위반 벌금
+
+Red notes
+= 빨간 음표
+
+Revolver
+= 리볼버
+
+Rocket launchers
+= 로켓 발사기
+
+Salvage
+= 회수품
+
+Sand
+= 모래
+
+SaveData.zsav from AppData\\LocalLow\\AntKarlovGames\\Zombotron\\Saves. Level, experience, stats, coins and ammo for each save slot. Close the game first.
+= AppData\LocalLow\AntKarlovGames\Zombotron\Saves의 SaveData.zsav. 슬롯별 레벨, 경험치, 능력치, 코인, 탄약. 먼저 게임을 종료하세요.
+
+SaveFile from <game folder>\\nslt_Data\\SavesDir. Coins, lives and points. Close the game first.
+= <게임 설치 폴더>\nslt_Data\SavesDir의 SaveFile. 코인, 목숨, 점수. 먼저 게임을 종료하세요.
+
+Service visits
+= 정비소 방문
+
+Sixth fighter
+= 여섯 번째 파이터
+
+Sixth fighter, save slot 2
+= 여섯 번째 파이터, 슬롯 2
+
+Sixth fighter, save slot 3
+= 여섯 번째 파이터, 슬롯 3
+
+Throwing knives
+= 투척용 칼
+
+Total distance
+= 총 주행 거리
+
+Upgraded shot
+= 강화된 사격
+
+Uppercut
+= 어퍼컷
+
+Water armor
+= 물의 갑옷
+
+Water armor upgraded
+= 물의 갑옷 강화
+
+careerSavegame.xml (one folder per slot) from Documents\\My Games\\FarmingSimulator2011. Money, cows, difficulty and the farm's totals. Close the game first.
+= Documents\My Games\FarmingSimulator2011의 careerSavegame.xml(슬롯마다 폴더 하나). 돈, 소, 난이도, 농장 합계. 먼저 게임을 종료하세요.
+
+careerSavegame.xml (one folder per slot) from Documents\\My Games\\FarmingSimulator2013. Money, loan, difficulty and the farm's totals. Close the game first.
+= Documents\My Games\FarmingSimulator2013의 careerSavegame.xml(슬롯마다 폴더 하나). 돈, 대출, 난이도, 농장 합계. 먼저 게임을 종료하세요.
+
+data.sav from AppData\\LocalLow\\sebagamesdev\\fightnrage\\savedata. The coins you spend on characters, costumes and modes. Close the game first.
+= AppData\LocalLow\sebagamesdev\fightnrage\savedata의 data.sav. 캐릭터, 의상, 모드에 쓰는 코인. 먼저 게임을 종료하세요.
+
+game.sii (one folder per slot) from Documents\\18 WoS Haulin\\save or Documents\\18 WoS American Long Haul\\save. Money, police attention and deliveries until the next hire. Close the game first.
+= Documents\18 WoS Haulin\save 또는 Documents\18 WoS American Long Haul\save의 game.sii(슬롯마다 폴더 하나). 돈, 경찰의 주목도, 다음 고용까지 남은 배송. 먼저 게임을 종료하세요.
+
+game.sii (one folder per slot) from Documents\\Euro Truck Simulator\\save. Money, career level, the truck's odometer and fuel, and totals. Close the game first.
+= Documents\Euro Truck Simulator\save의 game.sii(슬롯마다 폴더 하나). 돈, 경력 레벨, 트럭의 주행 거리와 연료, 합계. 먼저 게임을 종료하세요.
+
+progress.sav from %APPDATA%\\Doublefine\\Headlander. Upgrade points and experience. Close the game first.
+= %APPDATA%\Doublefine\Headlander의 progress.sav. 업그레이드 포인트와 경험치. 먼저 게임을 종료하세요.
+
+sandbox1 (one file per survival run; story runs are story1 and so on) from %LOCALAPPDATA%\\Hinterland\\TheLongDark. Condition, hunger, thirst, fatigue and cold, skill points, and the amounts of materials, ammo and medicine in the backpack. Close the game first.
+= %LOCALAPPDATA%\Hinterland\TheLongDark의 sandbox1(생존 플레이마다 파일 하나, 스토리는 story1 등). 상태, 허기, 갈증, 피로, 추위, 스킬 포인트, 배낭 속 재료와 탄약, 약품의 수량. 먼저 게임을 종료하세요.
+
+save1.sii (one file per slot) from Documents\\18 WoS Convoy\\save. Money, points and totals. Close the game first.
+= Documents\18 WoS Convoy\save의 save1.sii(슬롯마다 파일 하나). 돈, 점수, 합계. 먼저 게임을 종료하세요.
+
 # data/games, indies 11
 
 Assault rifles
@@ -33294,9 +33599,6 @@ Opens as JSON, every value by name
 
 Opens as JSON, every value by name. The save's XOR encryption is removed and put back on save
 = JSON으로 열림, 이름이 있는 모든 값. 세이브의 XOR 암호화는 제거했다가 저장할 때 다시 적용됩니다
-
-Opens as JSON, every value by name: the save's LZF layers (the slot file, its boot and global entries, and the JSON kept inside strings) are unpacked and packed again on save. Condition, hunger, thirst, fatigue, skills, inventory and the player's position are in the Tree
-= JSON으로 열림, 이름이 있는 모든 값: 세이브의 LZF 레이어(슬롯 파일, 부팅 및 전역 항목, 문자열 안에 있는 JSON)는 저장할 때 압축을 풀었다가 다시 압축됩니다. 컨디션, 허기, 갈증, 피로, 스킬, 인벤토리, 플레이어 위치는 트리에 있습니다
 
 Opens as JSON, one save slot at a time: money, play time, items and equipment inside each slot, every value by name. The slot is decrypted and encrypted again on save; the other slots are left as they were
 = 세이브 슬롯을 하나씩 JSON으로 엽니다. 각 슬롯의 돈, 플레이 시간, 아이템, 장비 등 모든 값을 이름으로 표시합니다. 열 때 슬롯을 복호화하고 저장할 때 다시 암호화하며, 다른 슬롯은 그대로 유지됩니다

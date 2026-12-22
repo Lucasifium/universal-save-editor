@@ -747,6 +747,311 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# data/games, indies 12
+
+Game screen: condition, hunger, thirst, fatigue and cold, skill points, and the amounts of materials, ammo and medicine in the backpack
+= Oyun ekranı: durum, açlık, susuzluk, yorgunluk ve soğuk, beceri puanları ve sırt çantasındaki malzeme, cephane ve ilaç miktarları
+
+10.cfg (one file per mission; the highest number is the newest) from Documents\\AlienShooter2 Conscription Saves\\Saves\\Profile0 or <game folder>\\Saves\\Profile0. Money, experience, skill points and every skill, saved at the start of each mission. Close the game first.
+= Documents\AlienShooter2 Conscription Saves\Saves\Profile0 ya da <oyun klasörü>\Saves\Profile0 içindeki 10.cfg (her görev için bir dosya; en yüksek numara en yenisi). Her görevin başında kaydedilen para, deneyim, beceri puanları ve tüm beceriler. Önce oyunu kapat.
+
+Ability points to spend
+= Harcanacak yetenek puanları
+
+Acid
+= Asit
+
+Amber vials
+= Kehribar şişeleri
+
+Armor pieces
+= Zırh parçaları
+
+AutoSave.sav from Documents\\My Games\\Styx\\Save. Skill points, vials, sand, acid and throwing knives, up to 9 of each. Close the game first.
+= Documents\My Games\Styx\Save içindeki AutoSave.sav. Beceri puanları, şişeler, kum, asit ve fırlatma bıçakları, her birinden en fazla 9. Önce oyunu kapat.
+
+Backpack, save slot 2
+= Sırt çantası, kayıt 2
+
+Backpack, save slot 3
+= Sırt çantası, kayıt 3
+
+Baller Bucks
+= Baller Bucks
+
+Blue notes
+= Mavi notalar
+
+Calories
+= Kalori
+
+Carcass harvesting
+= Hayvan yüzme
+
+Career level
+= Kariyer seviyesi
+
+Charged attack
+= Yüklü saldırı
+
+Coins earned
+= Kazanılan jeton
+
+Coins spent
+= Harcanan jeton
+
+Crashes with other cars
+= Diğer araçlarla kazalar
+
+Default.sav from AppData\\LocalLow\\WayForward Technologies\\River City Girls 2\\_savedata. Money and experience of all six fighters for each save slot, difficulty and New Game+. Close the game first.
+= AppData\LocalLow\WayForward Technologies\River City Girls 2\_savedata içindeki Default.sav. Her kayıtta altı dövüşçünün parası ve deneyimi, zorluk ve Yeni Oyun+. Önce oyunu kapat.
+
+Deliveries
+= Teslimatlar
+
+Deliveries until the next hire
+= Sonraki işe alıma kalan teslimat
+
+Deliveries without damage in a row
+= Art arda hasarsız teslimat
+
+Distance in a convoy
+= Konvoyda gidilen yol
+
+Distance with cargo
+= Yükle gidilen yol
+
+Dive kick
+= Dalış tekmesi
+
+Double jump
+= Çift zıplama
+
+Earth armor
+= Toprak zırhı
+
+Earth armor upgraded
+= Toprak zırhı geliştirildi
+
+Electric armor
+= Elektrik zırhı
+
+Electric armor upgraded
+= Elektrik zırhı geliştirildi
+
+Emergency calls
+= Acil çağrılar
+
+Energy weapons
+= Enerji silahları
+
+Experience in this level
+= Bu seviyedeki deneyim
+
+Fifth fighter
+= Beşinci dövüşçü
+
+Fifth fighter, save slot 2
+= Beşinci dövüşçü, kayıt 2
+
+Fifth fighter, save slot 3
+= Beşinci dövüşçü, kayıt 3
+
+Fines paid
+= Ödenen cezalar
+
+Fire armor
+= Ateş zırhı
+
+Fire armor upgraded
+= Ateş zırhı geliştirildi
+
+Fire starting
+= Ateş yakma
+
+Friendly fire
+= Dost ateşi
+
+Fuel used (liters)
+= Kullanılan yakıt (litre)
+
+Game screen: Baller Bucks, Golden Bucks and experience
+= Oyun ekranı: Baller Bucks, Golden Bucks ve deneyim
+
+Game screen: ability points and experience of all four heroes, and salvage
+= Oyun ekranı: dört kahramanın yetenek puanları ve deneyimi ile hurdalar
+
+Game screen: level, experience, stats, coins and ammo for each save slot
+= Oyun ekranı: her kayıt için seviye, deneyim, özellikler, jeton ve cephane
+
+Game screen: money and experience of all six fighters for each save slot, difficulty and New Game+
+= Oyun ekranı: her kayıtta altı dövüşçünün parası ve deneyimi, zorluk ve Yeni Oyun+
+
+Game screen: money, career level, the truck's odometer and fuel, and totals
+= Oyun ekranı: para, kariyer seviyesi, kamyonun kilometresi ve yakıtı ile toplamlar
+
+Game screen: money, cows, difficulty and the farm's totals
+= Oyun ekranı: para, inekler, zorluk ve çiftliğin toplamları
+
+Game screen: money, experience, skill points and every skill, saved at the start of each mission
+= Oyun ekranı: her görevin başında kaydedilen para, deneyim, beceri puanları ve tüm beceriler
+
+Game screen: money, health and magic upgrades, notes, armor and moves
+= Oyun ekranı: para, sağlık ve büyü geliştirmeleri, notalar, zırhlar ve hareketler
+
+Game screen: money, loan, difficulty and the farm's totals
+= Oyun ekranı: para, kredi, zorluk ve çiftliğin toplamları
+
+Game screen: money, points and totals
+= Oyun ekranı: para, puanlar ve toplamlar
+
+Game screen: money, police attention and deliveries until the next hire
+= Oyun ekranı: para, polisin dikkati ve sonraki işe alıma kalan teslimat
+
+Game screen: skill points, vials, sand, acid and throwing knives, up to 9 of each
+= Oyun ekranı: beceri puanları, şişeler, kum, asit ve fırlatma bıçakları, her birinden en fazla 9
+
+Game screen: the coins you spend on characters, costumes and modes
+= Oyun ekranı: karakterlere, kostümlere ve modlara harcanan jetonlar
+
+Game screen: upgrade points and experience
+= Oyun ekranı: geliştirme puanları ve deneyim
+
+Gas station visits
+= Benzinlik ziyaretleri
+
+Golden Bucks
+= Golden Bucks
+
+GothamKnights.sav from %LOCALAPPDATA%\\WB Games\\Gotham Knights\\Steam\\Saved\\SaveGames. Ability points and experience of all four heroes, and salvage. Close the game first.
+= %LOCALAPPDATA%\WB Games\Gotham Knights\Steam\Saved\SaveGames içindeki GothamKnights.sav. Dört kahramanın yetenek puanları ve deneyimi ile hurdalar. Önce oyunu kapat.
+
+Gunsmithing
+= Silah ustalığı
+
+Health vials
+= Sağlık şişeleri
+
+Hired drivers
+= İşe alınan sürücüler
+
+Ice fishing
+= Buzda balıkçılık
+
+Income from deliveries
+= Teslimat geliri
+
+Light armor upgraded
+= Işık zırhı geliştirildi
+
+Light pieces
+= Işık parçaları
+
+Liters
+= Litre
+
+Machine guns
+= Makineli tüfekler
+
+Mending
+= Onarma
+
+Money spent on fuel
+= Yakıta harcanan para
+
+NBA2KPlaygrounds2.sav from %LOCALAPPDATA%\\NBAPlaygrounds2\\Saved\\SaveGames. Baller Bucks, Golden Bucks and experience. Close the game first.
+= %LOCALAPPDATA%\NBAPlaygrounds2\Saved\SaveGames içindeki NBA2KPlaygrounds2.sav. Baller Bucks, Golden Bucks ve deneyim. Önce oyunu kapat.
+
+NineYearsSaveLog1.sf (one file per slot) from AppData\\LocalLow\\Halberd Studios\\9 Years of Shadows\\SaveData. Money, health and magic upgrades, notes, armor and moves. Close the game first.
+= AppData\LocalLow\Halberd Studios\9 Years of Shadows\SaveData içindeki NineYearsSaveLog1.sf (slot başına bir dosya). Para, sağlık ve büyü geliştirmeleri, notalar, zırhlar ve hareketler. Önce oyunu kapat.
+
+Odometer
+= Kilometre sayacı
+
+Police attention
+= Polisin dikkati
+
+Quick heal
+= Hızlı iyileşme
+
+Red light fines
+= Kırmızı ışık cezaları
+
+Red notes
+= Kırmızı notalar
+
+Revolver
+= Revolver
+
+Rocket launchers
+= Roketatarlar
+
+Salvage
+= Hurda
+
+Sand
+= Kum
+
+SaveData.zsav from AppData\\LocalLow\\AntKarlovGames\\Zombotron\\Saves. Level, experience, stats, coins and ammo for each save slot. Close the game first.
+= AppData\LocalLow\AntKarlovGames\Zombotron\Saves içindeki SaveData.zsav. Her kayıt için seviye, deneyim, özellikler, jeton ve cephane. Önce oyunu kapat.
+
+SaveFile from <game folder>\\nslt_Data\\SavesDir. Coins, lives and points. Close the game first.
+= <oyun klasörü>\nslt_Data\SavesDir içindeki SaveFile. Jetonlar, canlar ve puanlar. Önce oyunu kapat.
+
+Service visits
+= Servis ziyaretleri
+
+Sixth fighter
+= Altıncı dövüşçü
+
+Sixth fighter, save slot 2
+= Altıncı dövüşçü, kayıt 2
+
+Sixth fighter, save slot 3
+= Altıncı dövüşçü, kayıt 3
+
+Throwing knives
+= Fırlatma bıçakları
+
+Total distance
+= Toplam mesafe
+
+Upgraded shot
+= Geliştirilmiş atış
+
+Uppercut
+= Aparkat
+
+Water armor
+= Su zırhı
+
+Water armor upgraded
+= Su zırhı geliştirildi
+
+careerSavegame.xml (one folder per slot) from Documents\\My Games\\FarmingSimulator2011. Money, cows, difficulty and the farm's totals. Close the game first.
+= Documents\My Games\FarmingSimulator2011 içindeki careerSavegame.xml (her kayıt için bir klasör). Para, inekler, zorluk ve çiftliğin toplamları. Önce oyunu kapat.
+
+careerSavegame.xml (one folder per slot) from Documents\\My Games\\FarmingSimulator2013. Money, loan, difficulty and the farm's totals. Close the game first.
+= Documents\My Games\FarmingSimulator2013 içindeki careerSavegame.xml (her kayıt için bir klasör). Para, kredi, zorluk ve çiftliğin toplamları. Önce oyunu kapat.
+
+data.sav from AppData\\LocalLow\\sebagamesdev\\fightnrage\\savedata. The coins you spend on characters, costumes and modes. Close the game first.
+= AppData\LocalLow\sebagamesdev\fightnrage\savedata içindeki data.sav. Karakterlere, kostümlere ve modlara harcanan jetonlar. Önce oyunu kapat.
+
+game.sii (one folder per slot) from Documents\\18 WoS Haulin\\save or Documents\\18 WoS American Long Haul\\save. Money, police attention and deliveries until the next hire. Close the game first.
+= Documents\18 WoS Haulin\save ya da Documents\18 WoS American Long Haul\save içindeki game.sii (her kayıt için bir klasör). Para, polisin dikkati ve sonraki işe alıma kalan teslimat. Önce oyunu kapat.
+
+game.sii (one folder per slot) from Documents\\Euro Truck Simulator\\save. Money, career level, the truck's odometer and fuel, and totals. Close the game first.
+= Documents\Euro Truck Simulator\save içindeki game.sii (her kayıt için bir klasör). Para, kariyer seviyesi, kamyonun kilometresi ve yakıtı ile toplamlar. Önce oyunu kapat.
+
+progress.sav from %APPDATA%\\Doublefine\\Headlander. Upgrade points and experience. Close the game first.
+= %APPDATA%\Doublefine\Headlander içindeki progress.sav. Geliştirme puanları ve deneyim. Önce oyunu kapat.
+
+sandbox1 (one file per survival run; story runs are story1 and so on) from %LOCALAPPDATA%\\Hinterland\\TheLongDark. Condition, hunger, thirst, fatigue and cold, skill points, and the amounts of materials, ammo and medicine in the backpack. Close the game first.
+= %LOCALAPPDATA%\Hinterland\TheLongDark içindeki sandbox1 (her hayatta kalma oyunu için bir dosya; hikâye oyunları story1 ve devamı). Durum, açlık, susuzluk, yorgunluk ve soğuk, beceri puanları ve sırt çantasındaki malzeme, cephane ve ilaç miktarları. Önce oyunu kapat.
+
+save1.sii (one file per slot) from Documents\\18 WoS Convoy\\save. Money, points and totals. Close the game first.
+= Documents\18 WoS Convoy\save içindeki save1.sii (slot başına bir dosya). Para, puanlar ve toplamlar. Önce oyunu kapat.
+
 # data/games, indies 11
 
 Assault rifles
@@ -33294,9 +33599,6 @@ Opens as JSON, every value by name
 
 Opens as JSON, every value by name. The save's XOR encryption is removed and put back on save
 = JSON olarak açılır, her değer adıyla. Kaydın XOR şifrelemesi çıkarılır ve kaydederken geri konur
-
-Opens as JSON, every value by name: the save's LZF layers (the slot file, its boot and global entries, and the JSON kept inside strings) are unpacked and packed again on save. Condition, hunger, thirst, fatigue, skills, inventory and the player's position are in the Tree
-= JSON olarak açılır, her değer adıyla: kaydın LZF katmanları (yuva dosyası, önyükleme ve genel girdileri ve dizelerin içinde tutulan JSON) kaydederken açılır ve yeniden paketlenir. Durum, açlık, susuzluk, yorgunluk, yetenekler, envanter ve oyuncunun konumu Ağaç'ta
 
 Opens as JSON, one save slot at a time: money, play time, items and equipment inside each slot, every value by name. The slot is decrypted and encrypted again on save; the other slots are left as they were
 = JSON olarak açılır, her seferinde bir kayıt yuvası: her yuvanın içinde para, oynama süresi, eşyalar ve teçhizat, her değer adıyla. Yuvanın şifresi çözülür ve kaydederken yeniden şifrelenir; diğer yuvalar olduğu gibi bırakılır

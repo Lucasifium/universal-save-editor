@@ -747,6 +747,311 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Procurar de novo nos discos
 
+# data/games, indies 12
+
+Game screen: condition, hunger, thirst, fatigue and cold, skill points, and the amounts of materials, ammo and medicine in the backpack
+= Tela do jogo: condição, fome, sede, cansaço e frio, pontos de habilidade e as quantidades de materiais, munição e remédios na mochila
+
+10.cfg (one file per mission; the highest number is the newest) from Documents\\AlienShooter2 Conscription Saves\\Saves\\Profile0 or <game folder>\\Saves\\Profile0. Money, experience, skill points and every skill, saved at the start of each mission. Close the game first.
+= 10.cfg (um arquivo por missão; o número mais alto é o mais recente) de Documents\AlienShooter2 Conscription Saves\Saves\Profile0 ou <pasta do jogo>\Saves\Profile0. Dinheiro, experiência, pontos de habilidade e todas as habilidades, salvos no início de cada missão. Feche o jogo primeiro.
+
+Ability points to spend
+= Pontos de habilidade para gastar
+
+Acid
+= Ácido
+
+Amber vials
+= Frascos de âmbar
+
+Armor pieces
+= Peças de armadura
+
+AutoSave.sav from Documents\\My Games\\Styx\\Save. Skill points, vials, sand, acid and throwing knives, up to 9 of each. Close the game first.
+= AutoSave.sav de Documents\My Games\Styx\Save. Pontos de habilidade, frascos, areia, ácido e facas de arremesso, até 9 de cada. Feche o jogo primeiro.
+
+Backpack, save slot 2
+= Mochila, save 2
+
+Backpack, save slot 3
+= Mochila, save 3
+
+Baller Bucks
+= Baller Bucks
+
+Blue notes
+= Notas azuis
+
+Calories
+= Calorias
+
+Carcass harvesting
+= Coleta de carcaças
+
+Career level
+= Nível de carreira
+
+Charged attack
+= Ataque carregado
+
+Coins earned
+= Moedas ganhas
+
+Coins spent
+= Moedas gastas
+
+Crashes with other cars
+= Batidas em outros carros
+
+Default.sav from AppData\\LocalLow\\WayForward Technologies\\River City Girls 2\\_savedata. Money and experience of all six fighters for each save slot, difficulty and New Game+. Close the game first.
+= Default.sav de AppData\LocalLow\WayForward Technologies\River City Girls 2\_savedata. Dinheiro e experiência dos seis lutadores em cada save, dificuldade e Novo Jogo+. Feche o jogo primeiro.
+
+Deliveries
+= Entregas
+
+Deliveries until the next hire
+= Entregas até a próxima contratação
+
+Deliveries without damage in a row
+= Entregas seguidas sem danos
+
+Distance in a convoy
+= Distância em comboio
+
+Distance with cargo
+= Distância com carga
+
+Dive kick
+= Chute mergulhante
+
+Double jump
+= Pulo duplo
+
+Earth armor
+= Armadura de terra
+
+Earth armor upgraded
+= Armadura de terra melhorada
+
+Electric armor
+= Armadura elétrica
+
+Electric armor upgraded
+= Armadura elétrica melhorada
+
+Emergency calls
+= Chamadas de emergência
+
+Energy weapons
+= Armas de energia
+
+Experience in this level
+= Experiência neste nível
+
+Fifth fighter
+= Quinto lutador
+
+Fifth fighter, save slot 2
+= Quinto lutador, save 2
+
+Fifth fighter, save slot 3
+= Quinto lutador, save 3
+
+Fines paid
+= Multas pagas
+
+Fire armor
+= Armadura de fogo
+
+Fire armor upgraded
+= Armadura de fogo melhorada
+
+Fire starting
+= Acender fogo
+
+Friendly fire
+= Fogo amigo
+
+Fuel used (liters)
+= Combustível usado (litros)
+
+Game screen: Baller Bucks, Golden Bucks and experience
+= Tela do jogo: Baller Bucks, Golden Bucks e experiência
+
+Game screen: ability points and experience of all four heroes, and salvage
+= Tela do jogo: pontos de habilidade e experiência dos quatro heróis, e sucata
+
+Game screen: level, experience, stats, coins and ammo for each save slot
+= Tela do jogo: nível, experiência, atributos, moedas e munição de cada save
+
+Game screen: money and experience of all six fighters for each save slot, difficulty and New Game+
+= Tela do jogo: dinheiro e experiência dos seis lutadores em cada save, dificuldade e Novo Jogo+
+
+Game screen: money, career level, the truck's odometer and fuel, and totals
+= Tela do jogo: dinheiro, nível de carreira, hodômetro e combustível do caminhão, e totais
+
+Game screen: money, cows, difficulty and the farm's totals
+= Tela do jogo: dinheiro, vacas, dificuldade e os totais da fazenda
+
+Game screen: money, experience, skill points and every skill, saved at the start of each mission
+= Tela do jogo: dinheiro, experiência, pontos de habilidade e todas as habilidades, salvos no início de cada missão
+
+Game screen: money, health and magic upgrades, notes, armor and moves
+= Tela do jogo: dinheiro, melhorias de vida e magia, notas, armaduras e movimentos
+
+Game screen: money, loan, difficulty and the farm's totals
+= Tela do jogo: dinheiro, empréstimo, dificuldade e os totais da fazenda
+
+Game screen: money, points and totals
+= Tela do jogo: dinheiro, pontos e totais
+
+Game screen: money, police attention and deliveries until the next hire
+= Tela do jogo: dinheiro, atenção da polícia e entregas até a próxima contratação
+
+Game screen: skill points, vials, sand, acid and throwing knives, up to 9 of each
+= Tela do jogo: pontos de habilidade, frascos, areia, ácido e facas de arremesso, até 9 de cada
+
+Game screen: the coins you spend on characters, costumes and modes
+= Tela do jogo: as moedas para gastar em personagens, trajes e modos
+
+Game screen: upgrade points and experience
+= Tela do jogo: pontos de melhoria e experiência
+
+Gas station visits
+= Visitas a postos de combustível
+
+Golden Bucks
+= Golden Bucks
+
+GothamKnights.sav from %LOCALAPPDATA%\\WB Games\\Gotham Knights\\Steam\\Saved\\SaveGames. Ability points and experience of all four heroes, and salvage. Close the game first.
+= GothamKnights.sav de %LOCALAPPDATA%\WB Games\Gotham Knights\Steam\Saved\SaveGames. Pontos de habilidade e experiência dos quatro heróis, e sucata. Feche o jogo primeiro.
+
+Gunsmithing
+= Armeiro
+
+Health vials
+= Frascos de vida
+
+Hired drivers
+= Motoristas contratados
+
+Ice fishing
+= Pesca no gelo
+
+Income from deliveries
+= Renda das entregas
+
+Light armor upgraded
+= Armadura de luz melhorada
+
+Light pieces
+= Peças de luz
+
+Liters
+= Litros
+
+Machine guns
+= Metralhadoras
+
+Mending
+= Remendo
+
+Money spent on fuel
+= Dinheiro gasto em combustível
+
+NBA2KPlaygrounds2.sav from %LOCALAPPDATA%\\NBAPlaygrounds2\\Saved\\SaveGames. Baller Bucks, Golden Bucks and experience. Close the game first.
+= NBA2KPlaygrounds2.sav de %LOCALAPPDATA%\NBAPlaygrounds2\Saved\SaveGames. Baller Bucks, Golden Bucks e experiência. Feche o jogo primeiro.
+
+NineYearsSaveLog1.sf (one file per slot) from AppData\\LocalLow\\Halberd Studios\\9 Years of Shadows\\SaveData. Money, health and magic upgrades, notes, armor and moves. Close the game first.
+= NineYearsSaveLog1.sf (um arquivo por slot) de AppData\LocalLow\Halberd Studios\9 Years of Shadows\SaveData. Dinheiro, melhorias de vida e magia, notas, armaduras e movimentos. Feche o jogo primeiro.
+
+Odometer
+= Hodômetro
+
+Police attention
+= Atenção da polícia
+
+Quick heal
+= Cura rápida
+
+Red light fines
+= Multas por sinal vermelho
+
+Red notes
+= Notas vermelhas
+
+Revolver
+= Revólver
+
+Rocket launchers
+= Lança-foguetes
+
+Salvage
+= Sucata
+
+Sand
+= Areia
+
+SaveData.zsav from AppData\\LocalLow\\AntKarlovGames\\Zombotron\\Saves. Level, experience, stats, coins and ammo for each save slot. Close the game first.
+= SaveData.zsav de AppData\LocalLow\AntKarlovGames\Zombotron\Saves. Nível, experiência, atributos, moedas e munição de cada save. Feche o jogo primeiro.
+
+SaveFile from <game folder>\\nslt_Data\\SavesDir. Coins, lives and points. Close the game first.
+= SaveFile de <pasta do jogo>\nslt_Data\SavesDir. Moedas, vidas e pontos. Feche o jogo primeiro.
+
+Service visits
+= Visitas à oficina
+
+Sixth fighter
+= Sexto lutador
+
+Sixth fighter, save slot 2
+= Sexto lutador, save 2
+
+Sixth fighter, save slot 3
+= Sexto lutador, save 3
+
+Throwing knives
+= Facas de arremesso
+
+Total distance
+= Distância total
+
+Upgraded shot
+= Tiro melhorado
+
+Uppercut
+= Gancho
+
+Water armor
+= Armadura de água
+
+Water armor upgraded
+= Armadura de água melhorada
+
+careerSavegame.xml (one folder per slot) from Documents\\My Games\\FarmingSimulator2011. Money, cows, difficulty and the farm's totals. Close the game first.
+= careerSavegame.xml (uma pasta por save) de Documents\My Games\FarmingSimulator2011. Dinheiro, vacas, dificuldade e os totais da fazenda. Feche o jogo primeiro.
+
+careerSavegame.xml (one folder per slot) from Documents\\My Games\\FarmingSimulator2013. Money, loan, difficulty and the farm's totals. Close the game first.
+= careerSavegame.xml (uma pasta por save) de Documents\My Games\FarmingSimulator2013. Dinheiro, empréstimo, dificuldade e os totais da fazenda. Feche o jogo primeiro.
+
+data.sav from AppData\\LocalLow\\sebagamesdev\\fightnrage\\savedata. The coins you spend on characters, costumes and modes. Close the game first.
+= data.sav de AppData\LocalLow\sebagamesdev\fightnrage\savedata. As moedas para gastar em personagens, trajes e modos. Feche o jogo primeiro.
+
+game.sii (one folder per slot) from Documents\\18 WoS Haulin\\save or Documents\\18 WoS American Long Haul\\save. Money, police attention and deliveries until the next hire. Close the game first.
+= game.sii (uma pasta por save) de Documents\18 WoS Haulin\save ou Documents\18 WoS American Long Haul\save. Dinheiro, atenção da polícia e entregas até a próxima contratação. Feche o jogo primeiro.
+
+game.sii (one folder per slot) from Documents\\Euro Truck Simulator\\save. Money, career level, the truck's odometer and fuel, and totals. Close the game first.
+= game.sii (uma pasta por save) de Documents\Euro Truck Simulator\save. Dinheiro, nível de carreira, hodômetro e combustível do caminhão, e totais. Feche o jogo primeiro.
+
+progress.sav from %APPDATA%\\Doublefine\\Headlander. Upgrade points and experience. Close the game first.
+= progress.sav de %APPDATA%\Doublefine\Headlander. Pontos de melhoria e experiência. Feche o jogo primeiro.
+
+sandbox1 (one file per survival run; story runs are story1 and so on) from %LOCALAPPDATA%\\Hinterland\\TheLongDark. Condition, hunger, thirst, fatigue and cold, skill points, and the amounts of materials, ammo and medicine in the backpack. Close the game first.
+= sandbox1 (um arquivo por jogo de sobrevivência; os da história são story1 e assim por diante) de %LOCALAPPDATA%\Hinterland\TheLongDark. Condição, fome, sede, cansaço e frio, pontos de habilidade e as quantidades de materiais, munição e remédios na mochila. Feche o jogo primeiro.
+
+save1.sii (one file per slot) from Documents\\18 WoS Convoy\\save. Money, points and totals. Close the game first.
+= save1.sii (um arquivo por slot) de Documents\18 WoS Convoy\save. Dinheiro, pontos e totais. Feche o jogo primeiro.
+
 # data/games, indies 11
 
 Assault rifles
@@ -33303,9 +33608,6 @@ Opens as JSON, every value by name
 
 Opens as JSON, every value by name. The save's XOR encryption is removed and put back on save
 = Abre como JSON, cada valor por nome. A criptografia XOR do save é removida e recolocada ao salvar
-
-Opens as JSON, every value by name: the save's LZF layers (the slot file, its boot and global entries, and the JSON kept inside strings) are unpacked and packed again on save. Condition, hunger, thirst, fatigue, skills, inventory and the player's position are in the Tree
-= Abre como JSON, cada valor por nome: as camadas LZF do save (o arquivo do slot, suas entradas de boot e globais, e o JSON guardado dentro das strings) são descompactadas e compactadas de novo ao salvar. Condição, fome, sede, fadiga, habilidades, inventário e a posição do jogador estão na Árvore
 
 Opens as JSON, one save slot at a time: money, play time, items and equipment inside each slot, every value by name. The slot is decrypted and encrypted again on save; the other slots are left as they were
 = Abre como JSON, um slot de save por vez: dinheiro, tempo de jogo, itens e equipamento dentro de cada slot, cada valor por nome. O slot é descriptografado e criptografado de novo ao salvar; os outros slots ficam como estavam

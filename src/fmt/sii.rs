@@ -306,7 +306,10 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
         return Err("no units in this SII file".into());
     }
     let backend = SiiBackend { raw: text.as_bytes().to_vec(), leaves };
-    Ok(TreeDoc::new(Value::Object(root), editable, KIND, Box::new(backend)).with_note(note()))
+    // The games before Euro Truck Simulator 2 keep their values elsewhere than the note says.
+    let older = root.contains_key("game_actor") || root.get("economy").is_some_and(|e| e.get("difficulty_level").is_some());
+    let doc = TreeDoc::new(Value::Object(root), editable, KIND, Box::new(backend));
+    Ok(if older { doc } else { doc.with_note(note()) })
 }
 
 pub fn note() -> &'static str {
