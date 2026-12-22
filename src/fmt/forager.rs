@@ -124,6 +124,8 @@ fn u32_at(d: &[u8], at: usize) -> Option<usize> {
 fn parts(d: &[u8]) -> Option<Vec<([u8; 4], Part)>> {
     let n = u16::from_le_bytes(d.strip_prefix(b"cndr")?.get(2..4)?.try_into().ok()?);
     let mut end = 10 + 12 * usize::from(n);
+    // How much all the parts together may still unpack to.
+    let mut left = LIMIT;
     (0..usize::from(n))
         .map(|i| {
             let entry = 10 + 12 * i;
@@ -137,7 +139,8 @@ fn parts(d: &[u8]) -> Option<Vec<([u8; 4], Part)>> {
             let packed = raw.first() == Some(&0x78);
             let mut data = vec![];
             if packed {
-                ZlibDecoder::new(raw).take(LIMIT).read_to_end(&mut data).ok()?;
+                let n = ZlibDecoder::new(raw).take(left + 1).read_to_end(&mut data).ok()?;
+                left = left.checked_sub(n as u64)?;
             } else {
                 data = raw.to_vec();
             }
@@ -151,7 +154,7 @@ fn keys(d: &[u8]) -> Option<Vec<(String, u8)>> {
     let mut r = Reader { d, p: 4, keys: &[] };
     (0..u32_at(d, 0)?)
         .map(|_| match r.value(11, 0)?.value {
-            Kept::Text(name) => Some((name, r.u8()?)),
+            Kept::Text(name) if name.len() <= 256 => Some((name, r.u8()?)),
             _ => None,
         })
         .collect()
@@ -176,10 +179,11 @@ impl Leaf {
     fn encode(&self, v: &Value) -> Result<Vec<u8>, String> {
         let n = v.as_i64().ok_or("expected a whole number")?;
         Ok(match self.spot.kind {
-            1 => vec![n as u8],
-            3 => (n as u16).to_le_bytes().to_vec(),
-            5 => (n as u32).to_le_bytes().to_vec(),
+            1 | 2 | 10 => vec![n as u8],
+            3 | 4 => (n as u16).to_le_bytes().to_vec(),
+            5 | 6 => (n as u32).to_le_bytes().to_vec(),
             8 => (n as f32).to_le_bytes().to_vec(),
+            9 => (n as f64).to_le_bytes().to_vec(),
             _ => n.to_string().into_bytes(),
         })
     }
@@ -254,6 +258,19 @@ fn item_name(id: &str) -> String {
     ITEMS.split('|').find(|name| plain(name) == id).map_or_else(|| id.to_string(), String::from)
 }
 
+/// The most a kind of value can hold.
+fn most_of(kind: u8) -> i64 {
+    match kind {
+        1 | 10 => u8::MAX.into(),
+        2 => i8::MAX.into(),
+        3 => u16::MAX.into(),
+        4 => i16::MAX.into(),
+        5 => u32::MAX.into(),
+        6 => i32::MAX.into(),
+        _ => i64::MAX,
+    }
+}
+
 fn shown(n: f64) -> Value {
     if n.fract() == 0.0 && n.abs() < 1e15 {
         json!(n as i64)
@@ -289,7 +306,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
             _ => return None,
         };
         editable.insert(path, leaves.len());
-        leaves.push(Leaf { part, spot: node.spot.clone(), least, most });
+        leaves.push(Leaf { part, spot: node.spot.clone(), least, most: most.min(most_of(node.spot.kind)) });
         Some(shown(n))
     };
 
@@ -309,8 +326,8 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         player.insert(label.into(), shown(number(key)?));
     }
 
-    let (part, names) = all.get("InventoryData")?;
-    let (_, counts) = all.get("InventoryCounts")?;
+    let (_, names) = all.get("InventoryData")?;
+    let (part, counts) = all.get("InventoryCounts")?;
     let (Kept::List(names), Kept::List(counts)) = (&names.value, &counts.value) else { return None };
     let mut inventory = Map::new();
     for (i, (name, count)) in names.iter().zip(counts).enumerate() {

@@ -14,6 +14,8 @@ use std::sync::Arc;
 pub const KIND: &str = "Tropico 5 dynasty";
 const LIST_AT: usize = 0x1C;
 const ROW: usize = 64;
+/// A dynasty has a handful of files.
+const MOST_FILES: usize = 64;
 const KEY: &[u8] = b"\n\tswiss_account = ";
 const MOST: i64 = 999_999_999;
 
@@ -24,7 +26,7 @@ fn u32_at(d: &[u8], at: usize) -> Option<usize> {
 /// The files of the archive: where the row of each is and its bytes. The names come first.
 fn files(d: &[u8]) -> Option<Vec<(usize, Range<usize>)>> {
     let (list, size) = (u32_at(d, LIST_AT)?, u32_at(d, LIST_AT + 4)?);
-    if !d.starts_with(b"BPUL") || size % ROW != 0 || list.checked_add(size)? != d.len() {
+    if !d.starts_with(b"BPUL") || size % ROW != 0 || size > MOST_FILES * ROW || list.checked_add(size)? != d.len() {
         return None;
     }
     (list..d.len())
