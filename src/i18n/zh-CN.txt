@@ -43926,3 +43926,30 @@ Next to a fireplace (2)
 
 Next to a fireplace (3)
 = 壁炉旁 (3)
+
+Scarlet and Violet: raises every TM material from the base game, and the DLC ones you already hold, to 999. Gimmighoul Coins are left alone. Legends: Arceus: raises the Apricorns, Tumblestones, Iron Chunks, plants and other crafting materials in your satchel to 999. Berries, treasures and finished items are left alone.
+= 朱／紫：将本篇的所有招式学习器材料以及已持有的 DLC 材料提升到 999。索财灵的硬币不变。传说 阿尔宙斯：将背包中的球果、石块、铁块、植物等制作材料提升到 999。树果、宝物和成品道具不变。
+
+Raises the parts the junk shop uses to remodel weapons (screws, steel pipes, stones, fangs, fins and the rest), where you already have some, to 100, the most the bag holds of one item. Everything else in the bag is left alone.
+= 将废品店改造武器所用的零件（螺丝、钢管、石头、尖牙、鱼鳍等）中你已持有的提升到 100，即背包中同一物品的上限。背包中的其他物品不变。
+
+Raises the metals, stones and hides the blacksmith in Yallam forges into gear, for everyone in this file's party, to 30, the most one character carries of an item. Only materials somebody already holds are raised. Rusty weapons, herbs and everything else are left alone.
+= 将亚拉姆铁匠用来锻造装备的金属、石头和兽皮，为此文件中的全队提升到 30，即一名角色可携带同一物品的上限。只提升已有人持有的材料。生锈的武器、药草和其他物品不变。
+
+Fills Hornet's shell shards, used to craft and repair tools, to the most she can carry: 400, plus 100 for each tool pouch upgrade (800 with all four). Rosaries, Craftmetal and quest items are left alone.
+= 将 Hornet 用于制作和修理工具的 Shell Shards 补满到可携带的上限：400，工具袋每升级一次再加 100（四次全部升级后为 800）。念珠、Craftmetal 和任务物品不变。
+
+Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, tools and items; decrypted and encrypted again on save. Has a Max crafting materials button.
+= 游戏界面：念珠、壳片、面具、丝线、骨针、能力、纹章、工具和物品；会解密，并在保存时重新加密。带有“制作材料拉满”按钮。
+
+Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again. Checked on public saves. Has a Max crafting materials button
+= 游戏界面：gil、剧情进度和 Triple Triad 战绩、队伍的经验、HP 和属性加成、每种库存魔法、Guardian Force（经验、HP、是否已获得）、全部 198 个背包栏位以及每张 Triple Triad 卡牌的数量。存档的 CRC 会重新写入。已在公开存档上检查。带有“制作材料拉满”按钮
+
+Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves. Has a Max crafting materials button
+= 游戏界面：金币（Gil）、剧情进度和 Triple Triad 战绩、队伍的经验、HP 和属性加成、所有已储备的魔法、守护神（GF）、背包和 Triple Triad 卡牌（也支持 2000 年 PC 版的存档）。存档会先解压再重新压缩，并重新写入 CRC。已在公开存档上检查。带有“制作材料拉满”按钮
+
+Raises the eleven materials infiltration tools are made of (Silk Yarn, Tin Clasp, Plant Balm, Liquid Mercury and the rest) to 99, the most you can carry of an item. Tools, treasures and key items are left alone.
+= 将制作潜入道具的十一种材料（Silk Yarn、Tin Clasp、Plant Balm、Liquid Mercury 等）提升到 99，即每种物品可携带的上限。道具、宝物和关键物品不变。
+
+Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium. Has a Max crafting materials button
+= 游戏界面：金钱、社会能力、协力者等级、按名称列出的每种物品数量，以及 Joker 和每位队员的人格面具的 HP、SP、等级、经验、属性、特性和技能。可为 Joker 的空位添加人格面具，并将任意人格面具登记到全书。带有“制作材料拉满”按钮

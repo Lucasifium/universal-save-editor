@@ -2789,6 +2789,7 @@ fn p5r_bonds(ui: &mut Ui, cx: &mut GameCtx) {
 
 fn p5r_items(ui: &mut Ui, cx: &mut GameCtx) {
     const ORDER: [&str; 9] = ["Consumables", "Materials and treasures", "Skill cards", "Melee weapons", "Guns", "Armour", "Accessories", "Outfits", "Key items"];
+    crafting::offer(Game::P5r, ui, cx);
     persona_items(ui, cx, "", "p5r_items", &ORDER, tr("How many of each item you carry (up to 99; outfits 0 or 1). Key items are shown, not changed. Items the name list doesn't know show by their item number."));
 }
 

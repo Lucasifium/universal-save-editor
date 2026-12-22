@@ -43934,3 +43934,30 @@ Next to a fireplace (2)
 
 Next to a fireplace (3)
 = Ao lado de uma lareira (3)
+
+Scarlet and Violet: raises every TM material from the base game, and the DLC ones you already hold, to 999. Gimmighoul Coins are left alone. Legends: Arceus: raises the Apricorns, Tumblestones, Iron Chunks, plants and other crafting materials in your satchel to 999. Berries, treasures and finished items are left alone.
+= Scarlet e Violet: sobe para 999 todos os materiais de TM do jogo base e os das DLCs que você já tem. As moedas de Gimmighoul não mudam. Legends: Arceus: sobe para 999 os Apricorns, as pedras, os pedaços de ferro, as plantas e os outros materiais de criação da sua bolsa. Frutas, tesouros e itens prontos não mudam.
+
+Raises the parts the junk shop uses to remodel weapons (screws, steel pipes, stones, fangs, fins and the rest), where you already have some, to 100, the most the bag holds of one item. Everything else in the bag is left alone.
+= Sobe para 100, o máximo que a bolsa guarda de um mesmo item, as peças que o ferro-velho usa para remodelar armas (parafusos, canos de aço, pedras, presas, barbatanas e o resto) e que você já tem. O resto da bolsa não muda.
+
+Raises the metals, stones and hides the blacksmith in Yallam forges into gear, for everyone in this file's party, to 30, the most one character carries of an item. Only materials somebody already holds are raised. Rusty weapons, herbs and everything else are left alone.
+= Sobe para 30, o máximo que um personagem carrega de um mesmo item, os metais, pedras e peles que o ferreiro de Yallam transforma em equipamento, para todo o grupo deste arquivo. Só sobem os materiais que alguém já carrega. Armas enferrujadas, ervas e o resto não mudam.
+
+Fills Hornet's shell shards, used to craft and repair tools, to the most she can carry: 400, plus 100 for each tool pouch upgrade (800 with all four). Rosaries, Craftmetal and quest items are left alone.
+= Enche os shell shards da Hornet, usados para criar e consertar ferramentas, até o máximo que ela pode carregar: 400, mais 100 por melhoria da bolsa de ferramentas (800 com as quatro). Rosários, Craftmetal e itens de missão não mudam.
+
+Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, tools and items; decrypted and encrypted again on save. Has a Max crafting materials button.
+= Tela do jogo: rosários, fragmentos de concha, máscaras, seda, agulha, habilidades, brasões, ferramentas e itens; descriptografado e criptografado de novo ao salvar. Com o botão "Materiais de criação no máximo".
+
+Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again. Checked on public saves. Has a Max crafting materials button
+= Tela do jogo: gil, progresso da história e recorde de Triple Triad, a experiência, HP e bônus de atributos do grupo, cada magia estocada, as Guardian Forces (experiência, HP, obtida), todos os 198 slots da bolsa e a quantidade de cada carta de Triple Triad. O CRC do save é gravado de novo. Verificado em saves públicos. Com o botão "Materiais de criação no máximo"
+
+Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves. Has a Max crafting materials button
+= Tela do jogo: guis, progresso da história e histórico de Triple Triad, experiência, PV e bônus de atributos do grupo, toda a magia guardada, as Guardian Forces, a bolsa e as cartas de Triple Triad (também saves da versão de PC de 2000). O save é descompactado e compactado de novo, e o seu CRC é escrito outra vez. Verificado em saves públicos. Com o botão "Materiais de criação no máximo"
+
+Raises the eleven materials infiltration tools are made of (Silk Yarn, Tin Clasp, Plant Balm, Liquid Mercury and the rest) to 99, the most you can carry of an item. Tools, treasures and key items are left alone.
+= Sobe para 99, o máximo que você carrega de um item, os onze materiais das ferramentas de infiltração (Silk Yarn, Tin Clasp, Plant Balm, Liquid Mercury e o resto). Ferramentas, tesouros e itens-chave não mudam.
+
+Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium. Has a Max crafting materials button
+= Tela do jogo: dinheiro, atributos sociais, níveis de confidentes e a quantidade de cada item pelo nome, e HP, SP, nível, experiência, atributos, característica e habilidades das Personas do Joker e de cada membro do grupo. Adicione Personas aos espaços vazios do Joker e registre qualquer uma no compêndio. Com o botão "Materiais de criação no máximo"

@@ -44078,3 +44078,30 @@ Next to a fireplace (2)
 
 Next to a fireplace (3)
 = 暖炉の横 (3)
+
+Scarlet and Violet: raises every TM material from the base game, and the DLC ones you already hold, to 999. Gimmighoul Coins are left alone. Legends: Arceus: raises the Apricorns, Tumblestones, Iron Chunks, plants and other crafting materials in your satchel to 999. Berries, treasures and finished items are left alone.
+= スカーレット・バイオレット：本編のわざマシン素材すべてと、すでに持っているDLCの素材を999にします。コレクレーのコインはそのままです。LEGENDS アルセウス：かばんの中のぼんぐり、たまいし、てつのかけら、植物などのクラフト素材を999にします。きのみ、お宝、完成した道具はそのままです。
+
+Raises the parts the junk shop uses to remodel weapons (screws, steel pipes, stones, fangs, fins and the rest), where you already have some, to 100, the most the bag holds of one item. Everything else in the bag is left alone.
+= ジャンク屋が武器の改造に使う部品（ネジ、鉄パイプ、石、キバ、ヒレなど）のうち、すでに持っているものを100個にします。バッグに入る同じアイテムの上限です。バッグのほかのアイテムはそのままです。
+
+Raises the metals, stones and hides the blacksmith in Yallam forges into gear, for everyone in this file's party, to 30, the most one character carries of an item. Only materials somebody already holds are raised. Rusty weapons, herbs and everything else are left alone.
+= ヤラムの鍛冶屋が装備に鍛える金属、石、皮を、このファイルのパーティ全員について30個にします。1人が持てる同じアイテムの上限です。すでに誰かが持っている素材だけが増えます。さびた武器、薬草、そのほかのアイテムはそのままです。
+
+Fills Hornet's shell shards, used to craft and repair tools, to the most she can carry: 400, plus 100 for each tool pouch upgrade (800 with all four). Rosaries, Craftmetal and quest items are left alone.
+= ツールの作成と修理に使うHornetのShell Shardsを、持てる上限まで増やします。上限は400で、ツールポーチの強化1回ごとに100増えます（4回すべてで800）。ロザリオ、Craftmetal、クエストアイテムはそのままです。
+
+Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, tools and items; decrypted and encrypted again on save. Has a Max crafting materials button.
+= ゲーム画面: ロザリオ、殻の破片、マスク、絹、針、アビリティ、紋章、道具、アイテム。復号して開き、保存時に再び暗号化します。「クラフト素材を最大に」ボタン付き。
+
+Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again. Checked on public saves. Has a Max crafting materials button
+= ゲーム画面: ギル、ストーリーの進行状況と Triple Triad の記録、パーティの経験値、HP、ステータスボーナス、ストックしているすべての魔法、ガーディアンフォース (経験値、HP、入手状況)、198 個すべてのバッグスロット、各 Triple Triad カードの枚数。セーブの CRC は書き直されます。公開セーブで確認済みですが。「クラフト素材を最大に」ボタン付き
+
+Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves. Has a Max crafting materials button
+= ゲーム画面：ギル、ストーリーの進行とトリプルトライアドの戦績、パーティの経験値・HP・能力ボーナス、所持している全ての魔法、ガーディアンフォース、バッグ、トリプルトライアドのカード（2000年のPC版のセーブにも対応）。セーブは展開して再びパックされ、CRCも書き直されます。公開セーブで確認済みで。「クラフト素材を最大に」ボタン付き
+
+Raises the eleven materials infiltration tools are made of (Silk Yarn, Tin Clasp, Plant Balm, Liquid Mercury and the rest) to 99, the most you can carry of an item. Tools, treasures and key items are left alone.
+= 潜入道具の素材11種類（Silk Yarn、Tin Clasp、Plant Balm、Liquid Mercuryなど）を、1種類につき持てる上限の99個にします。道具、換金アイテム、大事なものはそのままです。
+
+Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium. Has a Max crafting materials button
+= ゲーム画面：所持金、パラメータ、コープのランク、すべてのアイテムの所持数、そしてジョーカーと仲間のペルソナの HP・SP・レベル・経験値・能力値・特性・スキル。ジョーカーの空き枠にペルソナを追加したり、好きなペルソナを全書に登録したりできます。「クラフト素材を最大に」ボタン付き

@@ -44093,3 +44093,30 @@ Next to a fireplace (2)
 
 Next to a fireplace (3)
 = 벽난로 옆 (3)
+
+Scarlet and Violet: raises every TM material from the base game, and the DLC ones you already hold, to 999. Gimmighoul Coins are left alone. Legends: Arceus: raises the Apricorns, Tumblestones, Iron Chunks, plants and other crafting materials in your satchel to 999. Berries, treasures and finished items are left alone.
+= 스칼렛·바이올렛: 본편의 모든 기술머신 재료와 이미 가지고 있는 DLC 재료를 999개로 올립니다. 모으령의 코인은 그대로 둡니다. 레전드 아르세우스: 가방에 있는 규토리, 돌, 철 조각, 식물 등 제작 재료를 999개로 올립니다. 나무열매, 보물, 완성된 도구는 그대로 둡니다.
+
+Raises the parts the junk shop uses to remodel weapons (screws, steel pipes, stones, fangs, fins and the rest), where you already have some, to 100, the most the bag holds of one item. Everything else in the bag is left alone.
+= 고물상이 무기를 개조할 때 쓰는 부품(나사, 강철 파이프, 돌, 송곳니, 지느러미 등) 중 이미 가지고 있는 것을 가방에 들어가는 최대치인 100개로 올립니다. 가방의 다른 아이템은 그대로 둡니다.
+
+Raises the metals, stones and hides the blacksmith in Yallam forges into gear, for everyone in this file's party, to 30, the most one character carries of an item. Only materials somebody already holds are raised. Rusty weapons, herbs and everything else are left alone.
+= 얄람의 대장장이가 장비로 벼리는 금속, 돌, 가죽을 이 파일의 파티 전원에 대해 한 캐릭터가 같은 아이템을 들 수 있는 최대치인 30개로 올립니다. 이미 누군가 가지고 있는 재료만 올립니다. 녹슨 무기, 약초와 그 밖의 아이템은 그대로 둡니다.
+
+Fills Hornet's shell shards, used to craft and repair tools, to the most she can carry: 400, plus 100 for each tool pouch upgrade (800 with all four). Rosaries, Craftmetal and quest items are left alone.
+= 도구를 만들고 수리하는 데 쓰는 Hornet의 Shell Shards를 가질 수 있는 최대치까지 채웁니다. 최대치는 400이며 도구 주머니를 강화할 때마다 100씩 늘어납니다(네 번 모두 강화하면 800). Rosaries, Craftmetal, 퀘스트 아이템은 그대로 둡니다.
+
+Game screen: rosaries, shell shards, masks, silk, needle, abilities, crests, tools and items; decrypted and encrypted again on save. Has a Max crafting materials button.
+= 게임 화면: 묵주, 조개 파편, 가면, 비단, 바늘, 능력, 문장, 도구, 아이템. 복호화하고 저장할 때 다시 암호화합니다. "제작 재료 최대로" 버튼 제공.
+
+Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again. Checked on public saves. Has a Max crafting materials button
+= 게임 화면: gil, 스토리 진행도와 Triple Triad 기록, 파티의 경험치, HP, 능력치 보너스, 보유한 모든 마법, Guardian Forces(경험치, HP, 획득 여부), 198개 가방 슬롯 전체와 각 Triple Triad 카드의 수량. 세이브의 CRC는 다시 기록됩니다. 공개 세이브로 확인했습니다. "제작 재료 최대로" 버튼 제공
+
+Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves. Has a Max crafting materials button
+= 게임 화면: 길, 스토리 진행도와 트리플 트라이어드 전적, 파티의 경험치·HP·능력치 보너스, 보유한 모든 마법, 가디언 포스, 가방, 트리플 트라이어드 카드(2000년 PC 버전의 저장 파일 포함). 저장 파일은 압축을 풀었다가 다시 압축하며 CRC도 다시 기록됩니다. 공개 저장 파일로 확인했습니다. "제작 재료 최대로" 버튼 제공
+
+Raises the eleven materials infiltration tools are made of (Silk Yarn, Tin Clasp, Plant Balm, Liquid Mercury and the rest) to 99, the most you can carry of an item. Tools, treasures and key items are left alone.
+= 잠입 도구의 재료 11종(Silk Yarn, Tin Clasp, Plant Balm, Liquid Mercury 등)을 한 아이템의 최대 소지 수인 99개로 올립니다. 도구, 보물, 중요 아이템은 그대로 둡니다.
+
+Game screen: money, social stats, Confidant ranks and the count of every item by name, and the HP, SP, level, experience, stats, trait and skills of Joker's Personas and each party member's. Add Personas to Joker's empty slots and register any of them in the compendium. Has a Max crafting materials button
+= 게임 화면: 돈, 소셜 스탯, 협력자 랭크, 모든 아이템의 개수, 그리고 조커와 각 동료의 페르소나 HP, SP, 레벨, 경험치, 능력치, 특성, 스킬. 조커의 빈 슬롯에 페르소나를 추가하고 어떤 페르소나든 전서에 등록할 수 있습니다. "제작 재료 최대로" 버튼 제공
