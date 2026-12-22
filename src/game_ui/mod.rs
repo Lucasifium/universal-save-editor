@@ -1691,7 +1691,7 @@ pub fn panel(ui: &mut Ui, title: &str, add: impl FnOnce(&mut Ui)) {
     tab_body(ui, title, |ui| {
         theme::card(ui, |ui| {
             let r = ui.add(egui::Label::new(theme::heading(ui, title)).truncate());
-            theme::diamond(ui, egui::pos2(r.rect.left() - 5.5, r.rect.center().y));
+            theme::diamond(ui, egui::pos2(r.rect.left() - 6.5, r.rect.center().y));
             find_mark(ui, r.rect, title);
             ui.add_space(4.0);
             add(ui);
