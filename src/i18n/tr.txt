@@ -802,6 +802,50 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Bir şeyi işaretleyip kaydet; artık Lunais'te olur. Yalnızca henüz sende olmayanlar listelenir; büyü veya yüzük için önce küresi gerekir. Eşyalar ve ekipman bir adetle başlar. Anahtar kartları ve hikâye eşyaları listede yoktur.
 
+# src/game_ui/hellpoint.rs
+
+Game screen: axions, health, energy, the eight stats, equipment, and items by name with the ones you can add
+= Oyun ekranı: aksiyonlar, can, enerji, sekiz özellik, ekipman ve ekleyebileceklerinle birlikte adlarıyla eşyalar
+
+The .hp file of your character from AppData\\LocalLow\\Cradle Games\\Hellpoint. Axions, stats, equipment, and every weapon, armor piece, module, conductor and material by name, with the ones you can add. Close the game first.
+= AppData\LocalLow\Cradle Games\Hellpoint içindeki karakterinin .hp dosyası. Aksiyonlar, özellikler, ekipman ve ekleyebileceklerinle birlikte tüm silahlar, zırh parçaları, modüller, iletkenler ve malzemeler adlarıyla. Önce oyunu kapat.
+
+Items you don't have yet are greyed out and can be added. Keys, blueprints and story items are listed only once you have them.
+= Henüz sende olmayan eşyalar gri görünür ve eklenebilir. Anahtarlar, planlar ve hikâye eşyaları yalnızca sende varsa listelenir.
+
+Only items you carry are listed.
+= Yalnızca taşıdığın eşyalar listelenir.
+
+Body module
+= Beden modülü
+
+Mind module
+= Zihin modülü
+
+Healing method
+= İyileşme yöntemi
+
+Chest
+= Gövde
+
+Main hand
+= Ana el
+
+Conductors
+= İletkenler
+
+Cognition
+= Biliş
+
+Foresight
+= Öngörü
+
+Reflex
+= Refleks
+
+Load
+= Yük
+
 # src/games.rs
 
 Game screen: gold, items by name, items and eggs you can add, and the level, experience and skill points of every monster you keep
@@ -3213,9 +3257,6 @@ Game screen: FAB chips, stem cells, Erebus tokens and DNA upgrade levels for eac
 Game screen: Faz Tokens and the level of every character
 = Oyun ekranı: Faz Tokens ve her karakterin seviyesi
 
-Game screen: axions, health, energy and the healing charge
-= Oyun ekranı: aksiyonlar, can, enerji ve iyileştirme yükü
-
 Game screen: cash, experience, research points and every component and module in stock
 = Oyun ekranı: para, deneyim, araştırma puanları ve stoktaki tüm bileşenler ile modüller
 
@@ -3551,9 +3592,6 @@ Tabs
 
 Tenants housed
 = Yerleştirilen kiracılar
-
-The .hp file of your character from AppData\\LocalLow\\Cradle Games\\Hellpoint. Axions, health and energy. Items are kept as ids and stay in the Tree. Close the game first.
-= AppData\LocalLow\Cradle Games\Hellpoint içindeki *.hp. Aksiyonlar, can, enerji ve iyileştirme yükü. Eşyalar numara olarak saklanır ve Ağaç sekmesinde kalır. Önce oyunu kapat.
 
 The .prp file of your game from the Saves folder in the game's install folder. The day, the workbench level and the count of every item you carry or keep in boxes, with money among them. Close the game first.
 = <oyun klasörü>\Saves içindeki *.prp. Gün, tezgâh seviyesi ve sırt çantası ile kutulardaki her eşyanın sayısı. Önce oyunu kapat.

@@ -802,6 +802,50 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = Cochez un élément et enregistrez ; Lunais l'aura dès lors. Seul ce qui vous manque encore est listé, et un sort ou un anneau exige d'abord son orbe. Objets et équipement commencent à un exemplaire. Les cartes d'accès et les objets d'histoire ne sont pas proposés.
 
+# src/game_ui/hellpoint.rs
+
+Game screen: axions, health, energy, the eight stats, equipment, and items by name with the ones you can add
+= Écran de jeu : axions, santé, énergie, les huit statistiques, équipement et objets par nom, avec ceux à ajouter
+
+The .hp file of your character from AppData\\LocalLow\\Cradle Games\\Hellpoint. Axions, stats, equipment, and every weapon, armor piece, module, conductor and material by name, with the ones you can add. Close the game first.
+= Le fichier .hp de votre personnage dans AppData\LocalLow\Cradle Games\Hellpoint. Axions, statistiques, équipement, et toutes les armes, pièces d'armure, modules, conducteurs et matériaux par nom, avec ceux à ajouter. Fermez d'abord le jeu.
+
+Items you don't have yet are greyed out and can be added. Keys, blueprints and story items are listed only once you have them.
+= Les objets qui vous manquent sont grisés et peuvent être ajoutés. Les clés, plans et objets d'histoire n'apparaissent que si vous les avez.
+
+Only items you carry are listed.
+= Seuls les objets que vous portez sont listés.
+
+Body module
+= Module corporel
+
+Mind module
+= Module mental
+
+Healing method
+= Méthode de soin
+
+Chest
+= Torse
+
+Main hand
+= Main principale
+
+Conductors
+= Conducteurs
+
+Cognition
+= Cognition
+
+Foresight
+= Prévoyance
+
+Reflex
+= Réflexe
+
+Load
+= Charge
+
 # src/games.rs
 
 Game screen: gold, items by name, items and eggs you can add, and the level, experience and skill points of every monster you keep
@@ -3213,9 +3257,6 @@ Game screen: FAB chips, stem cells, Erebus tokens and DNA upgrade levels for eac
 Game screen: Faz Tokens and the level of every character
 = Écran de jeu : Faz Tokens et niveau de chaque personnage
 
-Game screen: axions, health, energy and the healing charge
-= Écran de jeu : axions, santé, énergie et charge de soin
-
 Game screen: cash, experience, research points and every component and module in stock
 = Écran de jeu : argent, expérience, points de recherche et tous les composants et modules en stock
 
@@ -3551,9 +3592,6 @@ Tabs
 
 Tenants housed
 = Locataires logés
-
-The .hp file of your character from AppData\\LocalLow\\Cradle Games\\Hellpoint. Axions, health and energy. Items are kept as ids and stay in the Tree. Close the game first.
-= *.hp dans AppData\LocalLow\Cradle Games\Hellpoint. Axions, santé, énergie et charge de soin. Les objets sont enregistrés sous forme de numéros et restent dans l'Arbre. Fermez d'abord le jeu.
 
 The .prp file of your game from the Saves folder in the game's install folder. The day, the workbench level and the count of every item you carry or keep in boxes, with money among them. Close the game first.
 = *.prp dans <dossier du jeu>\Saves. Jour, niveau de l'établi et quantité de chaque objet du sac à dos et des caisses. Fermez d'abord le jeu.

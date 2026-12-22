@@ -63,7 +63,7 @@
 - Yooka-Laylee and the Impossible Lair: new screen for quills, T.W.I.T. Coins and tonic ingredients.
 - Timespinner: new screen for money, experience and the health, aura and sand upgrades.
 - Startup Company: new screen for cash, experience, research points and the components in stock.
-- Hellpoint: new screen for axions, health and energy.
+- Hellpoint: new screen for axions, stats, equipment and items by name, with weapons, armor, modules, conductors and materials you can add.
 - The Tenants: new screen for money, level, skill points and unlocks.
 - Minoria: new screen for money, level, health, attack and defense.
 - Momodora: Reverie Under the Moonlight: new screen for munny, health, equipped items, and every active and passive item with a tick.

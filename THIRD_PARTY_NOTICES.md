@@ -365,6 +365,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Archipelago (names of Timespinner items)](https://github.com/ArchipelagoMW/Archipelago) | LLCoolDave, Berserker66, CaitSith2 and contributors | MIT |
 | [monster-sanctuary-data (ids and names of Monster Sanctuary items)](https://github.com/southpawgeek/monster-sanctuary-data) | southpawgeek | CC0-1.0 |
 | [monster-sanctuary-exported-data (ids and kinds of Monster Sanctuary items)](https://github.com/lmmfranco/monster-sanctuary-exported-data) | lmmfranco | facts only (ids and names), credited |
+| [Hellpoint-Save-Editor (ids and names of Hellpoint items and stats)](https://github.com/Synthlight/Hellpoint-Save-Editor) | Synthlight | facts only (ids and names), credited |
 | [MomodoraRandomizer (item numbers of Momodora: Reverie Under the Moonlight)](https://github.com/axelkarlsson/MomodoraRandomizer) | axelkarlsson | facts only (ids and names), credited |
 | [GRUnlocker (sword numbers and names of Ghostrunner)](https://github.com/Dmgvol/GRUnlocker) | Dmgvol | facts only (ids and names), credited |
 | [blue-fire-rando (item, weapon, tunic, spirit and emote numbers of Blue Fire)](https://github.com/bananaturtlesandwich/blue-fire-rando) | bananaturtlesandwich | facts only (ids and names), credited |

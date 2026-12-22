@@ -802,6 +802,50 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 勾選後儲存，露娜伊斯便會擁有它。只列出你還沒有的東西，法術和戒指需要先有對應的法球。物品和裝備從一件開始。門禁卡和劇情物品不在此列。
 
+# src/game_ui/hellpoint.rs
+
+Game screen: axions, health, energy, the eight stats, equipment, and items by name with the ones you can add
+= 遊戲畫面：軸子、生命值、能量、八項屬性、裝備，以及按名稱顯示並可新增的物品
+
+The .hp file of your character from AppData\\LocalLow\\Cradle Games\\Hellpoint. Axions, stats, equipment, and every weapon, armor piece, module, conductor and material by name, with the ones you can add. Close the game first.
+= 角色的 .hp 檔案，位於 AppData\LocalLow\Cradle Games\Hellpoint。軸子、屬性、裝備，以及按名稱顯示並可新增的全部武器、護甲、模組、導體和材料。請先關閉遊戲。
+
+Items you don't have yet are greyed out and can be added. Keys, blueprints and story items are listed only once you have them.
+= 你還沒有的物品顯示為灰色，可以新增。鑰匙、藍圖和劇情物品只有在擁有後才會列出。
+
+Only items you carry are listed.
+= 只列出你攜帶的物品。
+
+Body module
+= 身體模組
+
+Mind module
+= 心智模組
+
+Healing method
+= 治療方式
+
+Chest
+= 胸部
+
+Main hand
+= 主手
+
+Conductors
+= 導體
+
+Cognition
+= 認知
+
+Foresight
+= 預見
+
+Reflex
+= 反應
+
+Load
+= 負重
+
 # src/games.rs
 
 Game screen: gold, items by name, items and eggs you can add, and the level, experience and skill points of every monster you keep
@@ -3213,9 +3257,6 @@ Game screen: FAB chips, stem cells, Erebus tokens and DNA upgrade levels for eac
 Game screen: Faz Tokens and the level of every character
 = 遊戲畫面：Faz Tokens 和每個角色的等級
 
-Game screen: axions, health, energy and the healing charge
-= 遊戲畫面：軸子、生命值、能量和治療充能
-
 Game screen: cash, experience, research points and every component and module in stock
 = 遊戲畫面：現金、經驗、研究點數以及庫存中的所有元件和模組
 
@@ -3551,9 +3592,6 @@ Tabs
 
 Tenants housed
 = 已安置的租客
-
-The .hp file of your character from AppData\\LocalLow\\Cradle Games\\Hellpoint. Axions, health and energy. Items are kept as ids and stay in the Tree. Close the game first.
-= AppData\LocalLow\Cradle Games\Hellpoint 中的 *.hp。軸子、生命值、能量和治療充能。物品以編號儲存，留在「樹狀」中。請先關閉遊戲。
 
 The .prp file of your game from the Saves folder in the game's install folder. The day, the workbench level and the count of every item you carry or keep in boxes, with money among them. Close the game first.
 = <遊戲安裝資料夾>\Saves 中的 *.prp。天數、工作台等級，以及背包和箱子中每件物品的數量。請先關閉遊戲。

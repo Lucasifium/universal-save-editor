@@ -802,6 +802,50 @@ TSSave.sav from Saved Games\\Timespinner\\Timespinner\\AllPlayers. Money, experi
 Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out.
 = 체크하고 저장하면 루나이스가 그것을 갖게 됩니다. 아직 없는 것만 표시되며, 주문과 반지는 해당 오브가 먼저 있어야 합니다. 아이템과 장비는 1개로 시작합니다. 키카드와 스토리 아이템은 제외됩니다.
 
+# src/game_ui/hellpoint.rs
+
+Game screen: axions, health, energy, the eight stats, equipment, and items by name with the ones you can add
+= 게임 화면: 액시온, 체력, 에너지, 여덟 가지 능력치, 장비, 이름으로 표시되는 아이템과 추가할 수 있는 아이템
+
+The .hp file of your character from AppData\\LocalLow\\Cradle Games\\Hellpoint. Axions, stats, equipment, and every weapon, armor piece, module, conductor and material by name, with the ones you can add. Close the game first.
+= AppData\LocalLow\Cradle Games\Hellpoint에 있는 캐릭터의 .hp 파일. 액시온, 능력치, 장비, 그리고 이름으로 표시되는 모든 무기, 방어구, 모듈, 전도체, 재료와 추가할 수 있는 것들. 먼저 게임을 종료하세요.
+
+Items you don't have yet are greyed out and can be added. Keys, blueprints and story items are listed only once you have them.
+= 아직 없는 아이템은 회색으로 표시되며 추가할 수 있습니다. 열쇠, 설계도, 스토리 아이템은 가지고 있을 때만 표시됩니다.
+
+Only items you carry are listed.
+= 가지고 있는 아이템만 표시됩니다.
+
+Body module
+= 신체 모듈
+
+Mind module
+= 정신 모듈
+
+Healing method
+= 치유 방식
+
+Chest
+= 가슴
+
+Main hand
+= 주 손
+
+Conductors
+= 전도체
+
+Cognition
+= 인지
+
+Foresight
+= 예지
+
+Reflex
+= 반사 신경
+
+Load
+= 적재량
+
 # src/games.rs
 
 Game screen: gold, items by name, items and eggs you can add, and the level, experience and skill points of every monster you keep
@@ -3213,9 +3257,6 @@ Game screen: FAB chips, stem cells, Erebus tokens and DNA upgrade levels for eac
 Game screen: Faz Tokens and the level of every character
 = 게임 화면: Faz Tokens와 모든 캐릭터의 레벨
 
-Game screen: axions, health, energy and the healing charge
-= 게임 화면: 액시온, 체력, 에너지, 치유 충전
-
 Game screen: cash, experience, research points and every component and module in stock
 = 게임 화면: 돈, 경험치, 연구 포인트, 재고에 있는 모든 부품과 모듈
 
@@ -3551,9 +3592,6 @@ Tabs
 
 Tenants housed
 = 입주시킨 세입자
-
-The .hp file of your character from AppData\\LocalLow\\Cradle Games\\Hellpoint. Axions, health and energy. Items are kept as ids and stay in the Tree. Close the game first.
-= AppData\LocalLow\Cradle Games\Hellpoint의 *.hp. 액시온, 체력, 에너지, 치유 충전. 아이템은 번호로 저장되어 트리에 남아 있습니다. 먼저 게임을 종료하세요.
 
 The .prp file of your game from the Saves folder in the game's install folder. The day, the workbench level and the count of every item you carry or keep in boxes, with money among them. Close the game first.
 = <게임 설치 폴더>\Saves의 *.prp. 날짜, 작업대 레벨, 배낭과 상자에 있는 모든 아이템의 개수. 먼저 게임을 종료하세요.
