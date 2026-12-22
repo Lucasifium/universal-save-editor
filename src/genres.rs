@@ -639,6 +639,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Total War: Warhammer II", "strategy"),
     ("Touhou Luna Nights", "action"),
     ("Touhou Mystia's Izakaya", "simulation"),
+    ("Trails from Zero / Zero no Kiseki KAI", "rpg"),
     ("Trails in the Sky 1st Chapter", "rpg"),
     ("Trails in the Sky 2nd Chapter", "rpg"),
     ("Trails to Azure / Ao no Kiseki KAI", "rpg"),

@@ -570,7 +570,7 @@ impl Layer {
             Layer::Rgmh { blocks, .. } => format!("BioShock Remastered save ({} zlib blocks)", blocks.len()),
             Layer::RemedyCrc { .. } => "Control save (CRC-32)".into(),
             Layer::Ffxv { .. } => "Final Fantasy XV save encryption".into(),
-            Layer::Ao { kai } => if kai.is_some() { "Ao no Kiseki KAI save encryption (AES)".into() } else { "Trails to Azure save (zstd)".into() },
+            Layer::Ao { kai } => if kai.is_some() { "Zero or Ao no Kiseki KAI save encryption (AES)".into() } else { "Trails from Zero or to Azure save (zstd)".into() },
             Layer::Forspoken { .. } => "Forspoken save encryption (AES, MD5)".into(),
             Layer::Torchlight(_) => "Torchlight III save (JSON in an Unreal string)".into(),
             Layer::Chronicon(_) => "Chronicon character (hex text)".into(),

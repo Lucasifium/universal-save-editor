@@ -304,6 +304,7 @@ pub static SPECS: &[Spec] = &[
     HORIZON,
     SKY1ST,
     SKY2ND,
+    ZERO,
     AZURE,
     SPT,
     ARKHAM_CITY,

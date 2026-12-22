@@ -43176,6 +43176,15 @@ Magic and abilities
 Learn all magic
 = Alle Zauber lernen
 
+%USERPROFILE%\\Saved Games\\FALCOM\\Zero\\data<nnnn> (KAI: its own Saved Games folder)
+= %USERPROFILE%\Saved Games\FALCOM\Zero\data<nnnn> (KAI: eigener Saved-Games-Ordner)
+
+savedata.dat or NNN_save.bin. The party, bonds and sepith.
+= savedata.dat oder NNN_save.bin. Gruppe, Bindungen und Sepith.
+
+Game screen: mira, DP, medals, sepith, difficulty, bonds, and the level, experience, HP, EP, CP and stats of the four in the party
+= Spielansicht: Mira, DP, Medaillen, Sepith, Schwierigkeit, Bindungen sowie Stufe, Erfahrung, HP, EP, CP und Werte der vier Gruppenmitglieder
+
 S-Tokens
 = S-Tokens
 
