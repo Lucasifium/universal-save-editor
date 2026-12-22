@@ -46875,3 +46875,328 @@ The skills taught by skill books that this character doesn't know. A ticked skil
 
 Game screen: each player character's experience, vitality, attributes, abilities, talents, unspent points, gold and item stack sizes. Skills can be learned by name, and any kind of item found in an inventory in the save can be added to a character's bag
 = Oyun ekranı: her oyuncu karakterinin deneyimi, canlılığı, nitelikleri, becerileri, hünerleri, harcanmamış puanları, altını ve eşya adetleri. Yetenekler adıyla öğretilebilir ve kayıttaki bir envanterde bulunan her tür eşya bir karakterin çantasına eklenebilir
+
+# Darksiders III and Remnant: From the Ashes
+
+Game screen: souls, Fury's five attributes, weapon levels and every item count. Level, experience and play time are shown
+= Oyun ekranı: ruhlar, Fury'nin beş niteliği, silah seviyeleri ve her eşyanın sayısı. Seviye, deneyim ve oynama süresi gösterilir
+Game screen: every character's traits, scrap, iron and other materials, consumables, and weapon and armor levels. Experience and trait rank are shown
+= Oyun ekranı: her karakterin özellikleri, hurdası, demiri ve diğer malzemeleri, sarf malzemeleri ile silah ve zırh seviyeleri. Deneyim ve özellik rütbesi gösterilir
+save_N.sav from %LOCALAPPDATA%\\Darksiders3\\Saved\\SaveGames. Raising an attribute uses the points left first. Close the game first.
+= %LOCALAPPDATA%\Darksiders3\Saved\SaveGames içindeki save_N.sav. Bir niteliği yükseltmek önce kalan puanları kullanır. Önce oyunu kapatın.
+profile.sav from %LOCALAPPDATA%\\Remnant\\Saved\\SaveGames. With more than one character, each entry starts with whose it is. Close the game first.
+= %LOCALAPPDATA%\Remnant\Saved\SaveGames içindeki profile.sav. Birden çok karakter varsa her kayıt sahibiyle başlar. Önce oyunu kapatın.
+Points left
+= Kalan puan
+Gear level
+= Donanım seviyesi
+Trait rank
+= Özellik rütbesi
+Trait points left
+= Kalan özellik puanı
+
+# Dungeon Siege
+
+Game screen: the party's gold, and every hero's melee, ranged, nature magic and combat magic with strength, dexterity and intelligence. Class, level, place and play time are shown
+= Oyun ekranı: grubun altını ve her kahramanın yakın dövüşü, menzilli saldırısı, doğa büyüsü, savaş büyüsü, gücü, çevikliği ve zekâsı. Sınıf, seviye, yer ve oynama süresi gösterilir
+A .dssave from Documents\\Dungeon Siege\\Save. Experience and the character level follow the skills you set. Close the game first.
+= Documents\Dungeon Siege\Save içindeki bir .dssave. Deneyim ve karakter seviyesi ayarladığın becerilere uyar. Önce oyunu kapatın.
+Ranged
+= Menzilli
+Nature magic
+= Doğa büyüsü
+Combat magic
+= Savaş büyüsü
+
+# Phoenix Point
+
+Game screen: food, materials, tech and mutagens, what each faction thinks of you, and every soldier's skill points, experience, attribute gains, health and stamina
+= Oyun ekranı: yiyecek, malzeme, teknoloji ve mutajenler, her grubun sana bakışı ve her askerin yetenek puanı, deneyimi, nitelik artışları, sağlığı ve dayanıklılığı
+Geoscape_*.zsav from %USERPROFILE%\\AppData\\LocalLow\\Snapshot Games Inc\\Phoenix Point. Saves made during a mission do not open here. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Snapshot Games Inc\Phoenix Point içindeki Geoscape_*.zsav. Görev sırasında alınan kayıtlarda bu ekran yoktur. Önce oyunu kapatın.
+Mutagens
+= Mutajenler
+Strength gained
+= Kazanılan güç
+Willpower gained
+= Kazanılan irade
+Speed gained
+= Kazanılan hız
+Disciples of Anu
+= Anu'nun Müritleri
+New Jericho
+= Yeni Eriha
+Synedrion
+= Synedrion
+
+# Arx Fatalis
+
+Game screen: attributes, skills, points to spend, experience, gold, life and mana, the runes you know, and the count and condition of what you carry. Arx Libertatis saves open too
+= Oyun ekranı: nitelikler, beceriler, harcanacak puanlar, deneyim, altın, can ve mana, bildiğin rünler ve taşıdıklarının sayısı ile durumu. Arx Libertatis kayıtlarını da açar
+Gsave.sav from a numbered folder in Save (Arx Libertatis: Saved Games\\Arx Libertatis\\save). Experience past the next level gives the level and its points when the save loads. Close the game first.
+= Save içindeki numaralı klasörden Gsave.sav (Arx Libertatis: Saved Games\\Arx Libertatis\\save). Deneyim sonraki seviyeye yeterse seviye ve puanları kayıt yüklenince gelir. Önce oyunu kapatın.
+Mental
+= Zihin
+Technical
+= Teknik
+Ethereal link
+= Eterik bağ
+Object knowledge
+= Eşya bilgisi
+Casting
+= Büyü yapma
+Projectile weapons
+= Menzilli silahlar
+Close combat
+= Yakın dövüş
+Best condition
+= En iyi durum
+
+# Tomb Raider Remastered
+
+Game screen: medipacks, flares, guns and ammo of every save of Tomb Raider I, II and III, with play time and kills
+= Oyun ekranı: Tomb Raider I, II ve III kayıtlarının her birindeki sağlık paketleri, işaret fişekleri, silahlar ve mermiler; oynama süresi ve öldürmelerle
+Game screen: medipacks, flares, ammo and guns of every save of Tomb Raider IV and V, with play time, kills and secrets
+= Oyun ekranı: Tomb Raider IV ve V kayıtlarının her birindeki sağlık paketleri, işaret fişekleri, mermiler ve silahlar; oynama süresi, öldürmeler ve sırlarla
+savegame.dat from the numbered folder in %APPDATA%\\TRX. Every save is a row, named by its number and level. Guns and ammo can be changed once Lara carries a gun with ammo besides the pistols. Close the game first.
+= %APPDATA%\\TRX içindeki numaralı klasörden savegame.dat. Her kayıt, numarası ve bölümüyle bir satırdır. Lara tabancalar dışında mermisi olan bir silah taşıyorsa silahlar ve mermiler değiştirilebilir. Önce oyunu kapatın.
+savegame.dat from the numbered folder in %APPDATA%\\TRX2. Every save is a row, named by its number and level; -1 means unlimited. Tomb Raider VI saves in the same file are kept as they are. Close the game first.
+= %APPDATA%\\TRX2 içindeki numaralı klasörden savegame.dat. Her kayıt, numarası ve bölümüyle bir satırdır; -1 sınırsız demektir. Aynı dosyadaki Tomb Raider VI kayıtları olduğu gibi kalır. Önce oyunu kapatın.
+Small medipacks
+= Küçük sağlık paketleri
+Large medipacks
+= Büyük sağlık paketleri
+Flares
+= İşaret fişekleri
+Secrets
+= Sırlar
+Pistols
+= Tabancalar
+Uzis
+= Uziler
+Magnums
+= Magnumlar
+Automatic pistols
+= Otomatik tabancalar
+M16
+= M16
+MP5
+= MP5
+Harpoon gun
+= Zıpkın tüfeği
+Grenade gun
+= Bombaatar
+Revolver
+= Revolver
+Grappling gun
+= Kancalı tabanca
+HK gun
+= HK tüfeği
+Shotgun, normal
+= Pompalı, normal
+Shotgun, wideshot
+= Pompalı, geniş
+Grenades, normal
+= Bombalar, normal
+Grenades, super
+= Bombalar, süper
+Grenades, flash
+= Bombalar, flaş
+Crossbow, normal
+= Arbalet, normal
+Crossbow, poison
+= Arbalet, zehirli
+Crossbow, explosive
+= Arbalet, patlayıcı
+Tomb Raider I: supplies
+= Tomb Raider I: malzemeler
+Tomb Raider I: guns
+= Tomb Raider I: silahlar
+Tomb Raider I: ammo
+= Tomb Raider I: mermi
+Tomb Raider II: supplies
+= Tomb Raider II: malzemeler
+Tomb Raider II: guns
+= Tomb Raider II: silahlar
+Tomb Raider II: ammo
+= Tomb Raider II: mermi
+Tomb Raider III: supplies
+= Tomb Raider III: malzemeler
+Tomb Raider III: guns
+= Tomb Raider III: silahlar
+Tomb Raider III: ammo
+= Tomb Raider III: mermi
+Tomb Raider IV: supplies
+= Tomb Raider IV: malzemeler
+Tomb Raider IV: guns
+= Tomb Raider IV: silahlar
+Tomb Raider IV: ammo
+= Tomb Raider IV: mermi
+Tomb Raider V: supplies
+= Tomb Raider V: malzemeler
+Tomb Raider V: guns
+= Tomb Raider V: silahlar
+Tomb Raider V: ammo
+= Tomb Raider V: mermi
+
+# The Banner Saga 1 and 2
+
+Game screen: each caravan's renown, supplies, morale, fighters, clansmen and varl, and each hero's rank, kills and stat bonuses
+= Oyun ekranı: her kervanın ünü, erzağı, morali, savaşçıları, halkı ve varl sayısı ile her kahramanın rütbesi, öldürmeleri ve nitelik artışları
+Caravans
+= Kervanlar
+Renown copy
+= Ün (kopya)
+Clansmen
+= Halk
+Armor break
+= Zırh kırma
+resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1. Each caravan's renown is stored twice: keep both numbers equal. Close the game first.
+= %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1 içindeki resume.save.json ya da bir sav_*.save.json. Her kervanın ünü iki kez kaydedilir: iki sayıyı eşit tutun. Önce oyunu kapatın.
+resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga2\\Local Store\\save\\saga2. Each caravan's renown is stored twice: keep both numbers equal. Close the game first.
+= %APPDATA%\\TheBannerSaga2\\Local Store\\save\\saga2 içindeki resume.save.json ya da bir sav_*.save.json. Her kervanın ünü iki kez kaydedilir: iki sayıyı eşit tutun. Önce oyunu kapatın.
+
+# System Shock
+
+Game screen: health, energy, cyberspace integrity, difficulty, and how many of each ammo type, patch and explosive you carry, with your hardware versions
+= Oyun ekranı: sağlık, enerji, siber uzay bütünlüğü, zorluk ve her mühimmat, yama ve patlayıcının sayısı ile donanım sürümlerin
+SAVGAM00.DAT to SAVGAM07.DAT from %APPDATA%\\Nightdive Studios\\System Shock EE, or the DATA folder of the original game. Mission difficulty 3 limits the time for the whole game, so it can't be chosen here. Close the game first.
+= %APPDATA%\\Nightdive Studios\\System Shock EE içindeki ya da orijinal oyunun DATA klasöründeki SAVGAM00.DAT - SAVGAM07.DAT. Görev zorluğu 3 tüm oyunu süreyle sınırlar, bu yüzden burada seçilemez. Önce oyunu kapatın.
+Cyberspace integrity
+= Siber uzay bütünlüğü
+Puzzles
+= Bulmacalar
+Cyberspace
+= Siber uzay
+Patches
+= Yamalar
+Hardware
+= Donanım
+
+# Darksiders
+
+Game screen: souls, health, wrath and difficulty of every save, and the level of each weapon and Wrath power
+= Oyun ekranı: her kaydın ruhları, sağlığı, öfkesi ve zorluğu ile her silahın ve öfke gücünün seviyesi
+Warmastered Edition: one file holds every slot. Original game: dssave*.dsav, one file for each slot. Health and wrath go up to what the stones you found allow. Close the game first.
+= Warmastered Edition: tüm kayıt yuvaları tek dosyadadır. Orijinal oyun: dssave*.dsav, her yuva için bir dosya. Sağlık ve öfke, bulduğun taşların izin verdiği kadar yükselir. Önce oyunu kapatın.
+Wrath powers
+= Öfke güçleri
+
+# Darksiders II
+
+Game screen: gilt, boatman coins, health and wrath potions, and the points in every skill Death has learned
+= Oyun ekranı: altın, kayıkçı paraları, sağlık ve öfke iksirleri ile Ölüm'ün öğrendiği her yeteneğin puanları
+dssave*.dsav, one file for each slot, from the original game or the Deathinitive Edition. Skills you have learned can hold up to three points. Close the game first.
+= dssave*.dsav, her yuva için bir dosya, orijinal oyundan ya da Deathinitive Edition'dan. Öğrenilen yetenekler en fazla üç puan alır. Önce oyunu kapatın.
+Gilt
+= Altın
+Boatman coins
+= Kayıkçı paraları
+Wrath potions
+= Öfke iksirleri
+
+# Spelunky
+
+Game screen: characters, journal entries and the Tunnel Man's shortcuts, with your totals
+= Oyun ekranı: karakterler, günlük kayıtları ve Tünelci'nin kestirmeleri ile toplamların
+Game screen: characters, every journal entry, Terra Tunnel's shortcuts and seeded runs, with your kill counts and totals
+= Oyun ekranı: karakterler, tüm günlük kayıtları, Terra Tunnel'ın kestirmeleri ve tohumlu oyunlar ile öldürme sayıların ve toplamların
+spelunky_save.sav in the Data folder of the game. The Tunnel Man opens one shortcut for every two deliveries. Close the game first.
+= Oyunun Data klasöründeki spelunky_save.sav. Tünelci her iki teslimatta bir kestirme açar. Önce oyunu kapatın.
+savegame.sav in the game's own folder. Tick characters, journal entries and Terra Tunnel's shortcuts. Close the game first.
+= Oyunun kendi klasöründeki savegame.sav. Karakterleri, günlük kayıtlarını ve Terra Tunnel'ın kestirmelerini işaretle. Önce oyunu kapatın.
+Places
+= Yerler
+Creatures
+= Yaratıklar
+People
+= İnsanlar
+Traps
+= Tuzaklar
+Killed
+= Öldürdüğün
+Killed you
+= Seni öldüren
+Plays
+= Oynama
+Normal wins
+= Normal galibiyet
+Hard wins
+= Zor galibiyet
+Special wins
+= Özel galibiyet
+Hell wins
+= Cehennem galibiyeti
+Dogs rescued
+= Kurtarılan köpek
+Cats rescued
+= Kurtarılan kedi
+Hamsters rescued
+= Kurtarılan hamster
+Terra's tunnels
+= Terra'nın tünelleri
+Tunnel Man deliveries
+= Tünelci teslimatları
+Seeded runs
+= Tohumlu oyunlar
+Finished the game
+= Oyun bitirildi
+Finished without shortcuts
+= Kestirmesiz bitirildi
+Finished the hard ending
+= Zor son bitirildi
+
+# Bastion
+
+Game screen: fragments and the upgrade items you hold for each weapon
+= Oyun ekranı: parçalar ve her silah için elindeki yükseltme eşyaları
+Profile1.sav from Documents\\Saved Games\\Bastion or Steam's own save folder. The Forge takes one upgrade item for each weapon upgrade. Close the game first.
+= Documents\\Saved Games\\Bastion içindeki ya da Steam kayıt klasöründeki Profile1.sav. Demirhane her silah yükseltmesi için bir eşya ister. Önce oyunu kapatın.
+Fragments spent
+= Harcanan parça
+Upgrade items
+= Yükseltme eşyaları
+
+# State of Decay 2
+
+SaveGameN.sav (a community) or SaveUser.sav (the Legacy Pool and prestige) from %LOCALAPPDATA%\\StateOfDecay2\\Saved\\SaveGames. Fatigue, sickness, trauma and injury can only go down. Close the game first.
+= %LOCALAPPDATA%\StateOfDecay2\Saved\SaveGames içindeki SaveGameN.sav (bir topluluk) veya SaveUser.sav (miras havuzu ve prestij). Yorgunluk, hastalık, travma ve yaralanma yalnızca düşürülebilir. Önce oyunu kapatın.
+Game screen: influence, prestige and the base's resources, every survivor's skills, fatigue, sickness, trauma and injury, the stacks in storage, and the fuel and condition of your vehicles
+= Oyun ekranı: nüfuz, prestij ve üssün kaynakları, her hayatta kalanın becerileri, yorgunluğu, hastalığı, travması ve yaralanması, depodaki yığınlar ve araçlarının yakıtı ile durumu
+Cardio
+= Kondisyon
+Fighting
+= Dövüş
+Trauma
+= Travma
+Injury
+= Yaralanma
+Zombies killed
+= Öldürülen zombi
+Specializations
+= Uzmanlıklar
+Vehicles
+= Araçlar
+Bodywork
+= Kaporta
+Survivors
+= Hayatta kalanlar
+
+# Pyre
+
+Game screen: Sol, and every exile's enlightenment and unspent mastery points. Levels, masteries, attributes and the team's record are shown
+= Oyun ekranı: Sol ve her sürgünün aydınlanması ile harcanmamış ustalık puanları. Seviyeler, ustalıklar, nitelikler ve takımın karnesi gösterilir
+ProfileN.sav from Documents\\Saved Games\\Pyre. Enlightenment stops one short of the next level, which the exile then gains in a rite. Close the game first.
+= Documents\Saved Games\Pyre içindeki ProfileN.sav. Aydınlanma bir sonraki seviyenin bir puan altında durur; sürgün o seviyeyi bir ayinde kazanır. Önce oyunu kapatın.
+Exiles
+= Sürgünler
+Glory
+= Şan
+Enlightenment
+= Aydınlanma
+Masteries
+= Ustalıklar
+Winning streak
+= Galibiyet serisi
+Sol
+= Sol

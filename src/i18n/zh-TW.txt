@@ -46870,3 +46870,328 @@ The skills taught by skill books that this character doesn't know. A ticked skil
 
 Game screen: each player character's experience, vitality, attributes, abilities, talents, unspent points, gold and item stack sizes. Skills can be learned by name, and any kind of item found in an inventory in the save can be added to a character's bag
 = 遊戲畫面：每個玩家角色的經驗、生命力、屬性、能力、天賦、未用點數、金幣和物品堆疊數量。可以按名稱學習技能，也可以把存檔物品欄中出現的任何種類物品加入角色的背包
+
+# Darksiders III and Remnant: From the Ashes
+
+Game screen: souls, Fury's five attributes, weapon levels and every item count. Level, experience and play time are shown
+= 遊戲畫面：靈魂、怒神的五項屬性、武器等級和每種物品的數量。等級、經驗和遊戲時間僅供查看
+Game screen: every character's traits, scrap, iron and other materials, consumables, and weapon and armor levels. Experience and trait rank are shown
+= 遊戲畫面：每個角色的特質、廢料、鐵和其他材料、消耗品，以及武器和護甲等級。經驗和特質等級僅供查看
+save_N.sav from %LOCALAPPDATA%\\Darksiders3\\Saved\\SaveGames. Raising an attribute uses the points left first. Close the game first.
+= %LOCALAPPDATA%\Darksiders3\Saved\SaveGames 中的 save_N.sav。提高屬性會先使用剩餘點數。請先關閉遊戲。
+profile.sav from %LOCALAPPDATA%\\Remnant\\Saved\\SaveGames. With more than one character, each entry starts with whose it is. Close the game first.
+= %LOCALAPPDATA%\Remnant\Saved\SaveGames 中的 profile.sav。有多個角色時，每個條目以所屬角色開頭。請先關閉遊戲。
+Points left
+= 剩餘點數
+Gear level
+= 裝備等級
+Trait rank
+= 特質等級
+Trait points left
+= 剩餘特質點數
+
+# Dungeon Siege
+
+Game screen: the party's gold, and every hero's melee, ranged, nature magic and combat magic with strength, dexterity and intelligence. Class, level, place and play time are shown
+= 遊戲畫面：隊伍的金幣，以及每位英雄的近戰、遠程、自然魔法、戰鬥魔法、力量、敏捷和智力。職業、等級、地點和遊戲時間僅供查看
+A .dssave from Documents\\Dungeon Siege\\Save. Experience and the character level follow the skills you set. Close the game first.
+= Documents\Dungeon Siege\Save 中的 .dssave。經驗和角色等級會隨你設定的技能變化。請先關閉遊戲。
+Ranged
+= 遠程
+Nature magic
+= 自然魔法
+Combat magic
+= 戰鬥魔法
+
+# Phoenix Point
+
+Game screen: food, materials, tech and mutagens, what each faction thinks of you, and every soldier's skill points, experience, attribute gains, health and stamina
+= 遊戲畫面：食物、材料、科技和誘變劑，各派系對你的態度，以及每名士兵的技能點、經驗、屬性增量、生命和耐力
+Geoscape_*.zsav from %USERPROFILE%\\AppData\\LocalLow\\Snapshot Games Inc\\Phoenix Point. Saves made during a mission do not open here. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Snapshot Games Inc\Phoenix Point 中的 Geoscape_*.zsav。任務途中的存檔沒有此畫面。請先關閉遊戲。
+Mutagens
+= 誘變劑
+Strength gained
+= 力量增量
+Willpower gained
+= 意志增量
+Speed gained
+= 速度增量
+Disciples of Anu
+= 安努信徒
+New Jericho
+= 新傑里科
+Synedrion
+= 辛迪里昂
+
+# Arx Fatalis
+
+Game screen: attributes, skills, points to spend, experience, gold, life and mana, the runes you know, and the count and condition of what you carry. Arx Libertatis saves open too
+= 遊戲畫面：屬性、技能、可用點數、經驗、金幣、生命和法力、已掌握的符文，以及隨身物品的數量和狀態。也能打開 Arx Libertatis 的存檔
+Gsave.sav from a numbered folder in Save (Arx Libertatis: Saved Games\\Arx Libertatis\\save). Experience past the next level gives the level and its points when the save loads. Close the game first.
+= Save 中帶編號資料夾裡的 Gsave.sav（Arx Libertatis:Saved Games\\Arx Libertatis\\save）。經驗達到下一級時，讀檔後會獲得等級和點數。請先關閉遊戲。
+Mental
+= 精神
+Technical
+= 技巧
+Ethereal link
+= 以太連接
+Object knowledge
+= 物品知識
+Casting
+= 施法
+Projectile weapons
+= 遠程武器
+Close combat
+= 近戰
+Best condition
+= 最佳狀態
+
+# Tomb Raider Remastered
+
+Game screen: medipacks, flares, guns and ammo of every save of Tomb Raider I, II and III, with play time and kills
+= 遊戲畫面：《古墓奇兵》I、II、III 每個存檔的醫療包、照明棒、槍械和彈藥，並顯示遊戲時間和擊殺數
+Game screen: medipacks, flares, ammo and guns of every save of Tomb Raider IV and V, with play time, kills and secrets
+= 遊戲畫面：《古墓奇兵》IV、V 每個存檔的醫療包、照明棒、彈藥和槍械，並顯示遊戲時間、擊殺數和祕密
+savegame.dat from the numbered folder in %APPDATA%\\TRX. Every save is a row, named by its number and level. Guns and ammo can be changed once Lara carries a gun with ammo besides the pistols. Close the game first.
+= %APPDATA%\\TRX 中帶編號資料夾裡的 savegame.dat。每個存檔一行，以編號和關卡命名。蘿拉除手槍外帶有其他有彈藥的槍時，才能更改槍械和彈藥。請先關閉遊戲。
+savegame.dat from the numbered folder in %APPDATA%\\TRX2. Every save is a row, named by its number and level; -1 means unlimited. Tomb Raider VI saves in the same file are kept as they are. Close the game first.
+= %APPDATA%\\TRX2 中帶編號資料夾裡的 savegame.dat。每個存檔一行，以編號和關卡命名；-1 表示無限。同一檔案中的《古墓奇兵》VI 存檔保持不變。請先關閉遊戲。
+Small medipacks
+= 小醫療包
+Large medipacks
+= 大醫療包
+Flares
+= 照明棒
+Secrets
+= 祕密
+Pistols
+= 手槍
+Uzis
+= 烏茲衝鋒槍
+Magnums
+= 麥格農手槍
+Automatic pistols
+= 自動手槍
+M16
+= M16
+MP5
+= MP5
+Harpoon gun
+= 魚叉槍
+Grenade gun
+= 榴彈槍
+Revolver
+= 左輪手槍
+Grappling gun
+= 抓鉤槍
+HK gun
+= HK 步槍
+Shotgun, normal
+= 霰彈槍，普通
+Shotgun, wideshot
+= 霰彈槍，散射
+Grenades, normal
+= 榴彈，普通
+Grenades, super
+= 榴彈，超級
+Grenades, flash
+= 榴彈，閃光
+Crossbow, normal
+= 弩，普通
+Crossbow, poison
+= 弩，毒
+Crossbow, explosive
+= 弩，爆炸
+Tomb Raider I: supplies
+= 古墓奇兵 I: 補給
+Tomb Raider I: guns
+= 古墓奇兵 I: 槍械
+Tomb Raider I: ammo
+= 古墓奇兵 I: 彈藥
+Tomb Raider II: supplies
+= 古墓奇兵 II: 補給
+Tomb Raider II: guns
+= 古墓奇兵 II: 槍械
+Tomb Raider II: ammo
+= 古墓奇兵 II: 彈藥
+Tomb Raider III: supplies
+= 古墓奇兵 III: 補給
+Tomb Raider III: guns
+= 古墓奇兵 III: 槍械
+Tomb Raider III: ammo
+= 古墓奇兵 III: 彈藥
+Tomb Raider IV: supplies
+= 古墓奇兵 IV: 補給
+Tomb Raider IV: guns
+= 古墓奇兵 IV: 槍械
+Tomb Raider IV: ammo
+= 古墓奇兵 IV: 彈藥
+Tomb Raider V: supplies
+= 古墓奇兵 V: 補給
+Tomb Raider V: guns
+= 古墓奇兵 V: 槍械
+Tomb Raider V: ammo
+= 古墓奇兵 V: 彈藥
+
+# The Banner Saga 1 and 2
+
+Game screen: each caravan's renown, supplies, morale, fighters, clansmen and varl, and each hero's rank, kills and stat bonuses
+= 遊戲畫面：每支商隊的聲望、補給、士氣、戰士、族人和瓦爾人數量，以及每位英雄的等級、擊殺數和屬性加成
+Caravans
+= 商隊列表
+Renown copy
+= 聲望（副本）
+Clansmen
+= 族人
+Armor break
+= 破甲
+resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1. Each caravan's renown is stored twice: keep both numbers equal. Close the game first.
+= %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1 中的 resume.save.json 或 sav_*.save.json。每支商隊的聲望存了兩份：請讓兩個數字保持一致。請先關閉遊戲。
+resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga2\\Local Store\\save\\saga2. Each caravan's renown is stored twice: keep both numbers equal. Close the game first.
+= %APPDATA%\\TheBannerSaga2\\Local Store\\save\\saga2 中的 resume.save.json 或 sav_*.save.json。每支商隊的聲望存了兩份：請讓兩個數字保持一致。請先關閉遊戲。
+
+# System Shock
+
+Game screen: health, energy, cyberspace integrity, difficulty, and how many of each ammo type, patch and explosive you carry, with your hardware versions
+= 遊戲畫面：生命值、能量、網路空間完整度、難度，以及每種彈藥、貼片和爆炸物的數量，還有硬體版本
+SAVGAM00.DAT to SAVGAM07.DAT from %APPDATA%\\Nightdive Studios\\System Shock EE, or the DATA folder of the original game. Mission difficulty 3 limits the time for the whole game, so it can't be chosen here. Close the game first.
+= %APPDATA%\\Nightdive Studios\\System Shock EE 或原版遊戲 DATA 資料夾中的 SAVGAM00.DAT 至 SAVGAM07.DAT。任務難度 3 會給整個遊戲加上時間限制，因此這裡不能選擇。請先關閉遊戲。
+Cyberspace integrity
+= 網路空間完整度
+Puzzles
+= 謎題
+Cyberspace
+= 網路空間
+Patches
+= 貼片
+Hardware
+= 硬體
+
+# Darksiders
+
+Game screen: souls, health, wrath and difficulty of every save, and the level of each weapon and Wrath power
+= 遊戲畫面：每個存檔的靈魂、生命值、怒氣和難度，以及每件武器和怒氣能力的等級
+Warmastered Edition: one file holds every slot. Original game: dssave*.dsav, one file for each slot. Health and wrath go up to what the stones you found allow. Close the game first.
+= Warmastered Edition：一個檔案包含所有存檔位。原版遊戲：dssave*.dsav，每個存檔位一個檔案。生命值和怒氣的上限取決於你找到的石頭。請先關閉遊戲。
+Wrath powers
+= 怒氣能力
+
+# Darksiders II
+
+Game screen: gilt, boatman coins, health and wrath potions, and the points in every skill Death has learned
+= 遊戲畫面：金幣、船夫硬幣、生命與怒氣藥水，以及死神已學會的每個技能的點數
+dssave*.dsav, one file for each slot, from the original game or the Deathinitive Edition. Skills you have learned can hold up to three points. Close the game first.
+= dssave*.dsav，每個存檔位一個檔案，來自原版遊戲或 Deathinitive Edition。已學會的技能最多可加三點。請先關閉遊戲。
+Gilt
+= 金幣
+Boatman coins
+= 船夫硬幣
+Wrath potions
+= 怒氣藥水
+
+# Spelunky
+
+Game screen: characters, journal entries and the Tunnel Man's shortcuts, with your totals
+= 遊戲畫面：角色、日誌條目和隧道工的捷徑，以及你的總計資料
+Game screen: characters, every journal entry, Terra Tunnel's shortcuts and seeded runs, with your kill counts and totals
+= 遊戲畫面：角色、所有日誌條目、泰拉·隧道的捷徑和種子模式，以及擊殺數和總計資料
+spelunky_save.sav in the Data folder of the game. The Tunnel Man opens one shortcut for every two deliveries. Close the game first.
+= 遊戲 Data 資料夾中的 spelunky_save.sav。隧道工每收到兩次物品就會打通一條捷徑。請先關閉遊戲。
+savegame.sav in the game's own folder. Tick characters, journal entries and Terra Tunnel's shortcuts. Close the game first.
+= 遊戲自身資料夾中的 savegame.sav。勾選角色、日誌條目和泰拉·隧道的捷徑。請先關閉遊戲。
+Places
+= 地點
+Creatures
+= 生物
+People
+= 人物
+Traps
+= 陷阱
+Killed
+= 擊殺
+Killed you
+= 被其殺死
+Plays
+= 遊玩次數
+Normal wins
+= 普通通關
+Hard wins
+= 困難通關
+Special wins
+= 特殊通關
+Hell wins
+= 地獄通關
+Dogs rescued
+= 救出的狗
+Cats rescued
+= 救出的貓
+Hamsters rescued
+= 救出的倉鼠
+Terra's tunnels
+= 泰拉的隧道
+Tunnel Man deliveries
+= 給隧道工的物品
+Seeded runs
+= 種子模式
+Finished the game
+= 已通關
+Finished without shortcuts
+= 不用捷徑通關
+Finished the hard ending
+= 已通關困難結局
+
+# Bastion
+
+Game screen: fragments and the upgrade items you hold for each weapon
+= 遊戲畫面：碎片，以及你為每件武器持有的升級物品
+Profile1.sav from Documents\\Saved Games\\Bastion or Steam's own save folder. The Forge takes one upgrade item for each weapon upgrade. Close the game first.
+= Documents\\Saved Games\\Bastion 或 Steam 存檔資料夾中的 Profile1.sav。鍛造坊每升級一次武器需要一個升級物品。請先關閉遊戲。
+Fragments spent
+= 已花費碎片
+Upgrade items
+= 升級物品
+
+# State of Decay 2
+
+SaveGameN.sav (a community) or SaveUser.sav (the Legacy Pool and prestige) from %LOCALAPPDATA%\\StateOfDecay2\\Saved\\SaveGames. Fatigue, sickness, trauma and injury can only go down. Close the game first.
+= %LOCALAPPDATA%\StateOfDecay2\Saved\SaveGames 中的 SaveGameN.sav（社區）或 SaveUser.sav（傳承池和聲望）。疲勞、疾病、創傷和傷勢只能降低。請先關閉遊戲。
+Game screen: influence, prestige and the base's resources, every survivor's skills, fatigue, sickness, trauma and injury, the stacks in storage, and the fuel and condition of your vehicles
+= 遊戲畫面：影響力、聲望和基地資源，每位倖存者的技能、疲勞、疾病、創傷和傷勢，倉庫中的物品數量，以及車輛的燃料和狀況
+Cardio
+= 體能
+Fighting
+= 格鬥
+Trauma
+= 創傷
+Injury
+= 傷勢
+Zombies killed
+= 擊殺殭屍
+Specializations
+= 專精
+Vehicles
+= 車輛
+Bodywork
+= 車身
+Survivors
+= 倖存者
+
+# Pyre
+
+Game screen: Sol, and every exile's enlightenment and unspent mastery points. Levels, masteries, attributes and the team's record are shown
+= 遊戲畫面：索爾幣，以及每位流放者的啟迪和未使用的精通點數。等級、精通、屬性和隊伍戰績僅供查看
+ProfileN.sav from Documents\\Saved Games\\Pyre. Enlightenment stops one short of the next level, which the exile then gains in a rite. Close the game first.
+= Documents\Saved Games\Pyre 中的 ProfileN.sav。啟迪最多到下一級前一點，流放者會在之後的儀式中升級。請先關閉遊戲。
+Exiles
+= 流放者
+Glory
+= 榮耀
+Enlightenment
+= 啟迪
+Masteries
+= 精通
+Winning streak
+= 連勝
+Sol
+= 索爾幣

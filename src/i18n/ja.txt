@@ -47021,3 +47021,328 @@ The skills taught by skill books that this character doesn't know. A ticked skil
 
 Game screen: each player character's experience, vitality, attributes, abilities, talents, unspent points, gold and item stack sizes. Skills can be learned by name, and any kind of item found in an inventory in the save can be added to a character's bag
 = ゲーム画面: 各プレイヤーキャラクターの経験値、体力、能力値、アビリティ、タレント、未使用ポイント、ゴールド、アイテムの所持数。スキルを名前で習得でき、セーブ内の所持品にある種類のアイテムをキャラクターのバッグに追加できます
+
+# Darksiders III and Remnant: From the Ashes
+
+Game screen: souls, Fury's five attributes, weapon levels and every item count. Level, experience and play time are shown
+= ゲーム画面: ソウル、フューリーの5つの能力値、武器レベル、アイテムの所持数。レベル、経験値、プレイ時間は表示のみ
+Game screen: every character's traits, scrap, iron and other materials, consumables, and weapon and armor levels. Experience and trait rank are shown
+= ゲーム画面: キャラクターごとの特性、スクラップ・鉄などの素材、消費アイテム、武器と防具のレベル。経験値と特性ランクは表示のみ
+save_N.sav from %LOCALAPPDATA%\\Darksiders3\\Saved\\SaveGames. Raising an attribute uses the points left first. Close the game first.
+= %LOCALAPPDATA%\Darksiders3\Saved\SaveGames の save_N.sav。能力値を上げると、残りポイントから先に使われます。先にゲームを終了してください。
+profile.sav from %LOCALAPPDATA%\\Remnant\\Saved\\SaveGames. With more than one character, each entry starts with whose it is. Close the game first.
+= %LOCALAPPDATA%\Remnant\Saved\SaveGames の profile.sav。キャラクターが複数いる場合、各項目の先頭に持ち主が付きます。先にゲームを終了してください。
+Points left
+= 残りポイント
+Gear level
+= 装備レベル
+Trait rank
+= 特性ランク
+Trait points left
+= 残り特性ポイント
+
+# Dungeon Siege
+
+Game screen: the party's gold, and every hero's melee, ranged, nature magic and combat magic with strength, dexterity and intelligence. Class, level, place and play time are shown
+= ゲーム画面: パーティの所持金と、仲間それぞれの近接・遠隔・自然魔法・戦闘魔法・筋力・敏捷・知力。クラス、レベル、場所、プレイ時間は表示のみ
+A .dssave from Documents\\Dungeon Siege\\Save. Experience and the character level follow the skills you set. Close the game first.
+= Documents\Dungeon Siege\Save の .dssave。経験値とキャラクターレベルは設定したスキルに合わせて変わります。先にゲームを終了してください。
+Ranged
+= 遠隔
+Nature magic
+= 自然魔法
+Combat magic
+= 戦闘魔法
+
+# Phoenix Point
+
+Game screen: food, materials, tech and mutagens, what each faction thinks of you, and every soldier's skill points, experience, attribute gains, health and stamina
+= ゲーム画面: 食料・資材・技術・ミュータジェン、各勢力からの評価、兵士ごとのスキルポイント・経験値・能力値の増加分・体力・スタミナ
+Geoscape_*.zsav from %USERPROFILE%\\AppData\\LocalLow\\Snapshot Games Inc\\Phoenix Point. Saves made during a mission do not open here. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Snapshot Games Inc\Phoenix Point の Geoscape_*.zsav。ミッション中のセーブにはこの画面はありません。先にゲームを終了してください。
+Mutagens
+= ミュータジェン
+Strength gained
+= 筋力の増加
+Willpower gained
+= 意志力の増加
+Speed gained
+= 速度の増加
+Disciples of Anu
+= アヌの使徒
+New Jericho
+= ニュージェリコ
+Synedrion
+= シネドリオン
+
+# Arx Fatalis
+
+Game screen: attributes, skills, points to spend, experience, gold, life and mana, the runes you know, and the count and condition of what you carry. Arx Libertatis saves open too
+= ゲーム画面: 能力値、スキル、未使用ポイント、経験値、ゴールド、ライフとマナ、習得済みのルーン、所持品の数と状態。Arx Libertatis のセーブも開けます
+Gsave.sav from a numbered folder in Save (Arx Libertatis: Saved Games\\Arx Libertatis\\save). Experience past the next level gives the level and its points when the save loads. Close the game first.
+= Save 内の番号付きフォルダーにある Gsave.sav(Arx Libertatis は Saved Games\\Arx Libertatis\\save)。経験値が次のレベルに届いていれば、ロード時にレベルとポイントが加わります。先にゲームを終了してください。
+Mental
+= 精神
+Technical
+= 技術
+Ethereal link
+= 霊的つながり
+Object knowledge
+= 物品知識
+Casting
+= 詠唱
+Projectile weapons
+= 飛び道具
+Close combat
+= 近接戦闘
+Best condition
+= 最良の状態
+
+# Tomb Raider Remastered
+
+Game screen: medipacks, flares, guns and ammo of every save of Tomb Raider I, II and III, with play time and kills
+= ゲーム画面: トゥームレイダー I・II・III の全セーブのメディパック、フレア、銃、弾薬。プレイ時間と撃破数も表示
+Game screen: medipacks, flares, ammo and guns of every save of Tomb Raider IV and V, with play time, kills and secrets
+= ゲーム画面: トゥームレイダー IV・V の全セーブのメディパック、フレア、弾薬、銃。プレイ時間、撃破数、シークレットも表示
+savegame.dat from the numbered folder in %APPDATA%\\TRX. Every save is a row, named by its number and level. Guns and ammo can be changed once Lara carries a gun with ammo besides the pistols. Close the game first.
+= %APPDATA%\\TRX の番号付きフォルダーにある savegame.dat。1行が1つのセーブで、番号とレベル名が付きます。銃と弾薬は、ピストル以外の弾の入った銃を持っているセーブで変更できます。先にゲームを終了してください。
+savegame.dat from the numbered folder in %APPDATA%\\TRX2. Every save is a row, named by its number and level; -1 means unlimited. Tomb Raider VI saves in the same file are kept as they are. Close the game first.
+= %APPDATA%\\TRX2 の番号付きフォルダーにある savegame.dat。1行が1つのセーブで、番号とレベル名が付きます。-1 は無限です。同じファイルにあるトゥームレイダー VI のセーブはそのまま残ります。先にゲームを終了してください。
+Small medipacks
+= 小メディパック
+Large medipacks
+= 大メディパック
+Flares
+= フレア
+Secrets
+= シークレット
+Pistols
+= ピストル
+Uzis
+= ウージー
+Magnums
+= マグナム
+Automatic pistols
+= オートマチックピストル
+M16
+= M16
+MP5
+= MP5
+Harpoon gun
+= 水中銃
+Grenade gun
+= グレネードガン
+Revolver
+= リボルバー
+Grappling gun
+= グラップリングガン
+HK gun
+= HKガン
+Shotgun, normal
+= ショットガン・通常弾
+Shotgun, wideshot
+= ショットガン・拡散弾
+Grenades, normal
+= グレネード・通常弾
+Grenades, super
+= グレネード・スーパー弾
+Grenades, flash
+= グレネード・閃光弾
+Crossbow, normal
+= クロスボウ・通常矢
+Crossbow, poison
+= クロスボウ・毒矢
+Crossbow, explosive
+= クロスボウ・爆発矢
+Tomb Raider I: supplies
+= トゥームレイダー I: 物資
+Tomb Raider I: guns
+= トゥームレイダー I: 銃
+Tomb Raider I: ammo
+= トゥームレイダー I: 弾薬
+Tomb Raider II: supplies
+= トゥームレイダー II: 物資
+Tomb Raider II: guns
+= トゥームレイダー II: 銃
+Tomb Raider II: ammo
+= トゥームレイダー II: 弾薬
+Tomb Raider III: supplies
+= トゥームレイダー III: 物資
+Tomb Raider III: guns
+= トゥームレイダー III: 銃
+Tomb Raider III: ammo
+= トゥームレイダー III: 弾薬
+Tomb Raider IV: supplies
+= トゥームレイダー IV: 物資
+Tomb Raider IV: guns
+= トゥームレイダー IV: 銃
+Tomb Raider IV: ammo
+= トゥームレイダー IV: 弾薬
+Tomb Raider V: supplies
+= トゥームレイダー V: 物資
+Tomb Raider V: guns
+= トゥームレイダー V: 銃
+Tomb Raider V: ammo
+= トゥームレイダー V: 弾薬
+
+# The Banner Saga 1 and 2
+
+Game screen: each caravan's renown, supplies, morale, fighters, clansmen and varl, and each hero's rank, kills and stat bonuses
+= ゲーム画面: 各キャラバンの名声、物資、士気、戦士、民、ヴァールの数と、各英雄のランク、撃破数、能力ボーナス
+Caravans
+= キャラバン一覧
+Renown copy
+= 名声(控え)
+Clansmen
+= 民
+Armor break
+= アーマーブレイク
+resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1. Each caravan's renown is stored twice: keep both numbers equal. Close the game first.
+= %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1 にある resume.save.json または sav_*.save.json。各キャラバンの名声は 2 か所に保存されるので、両方を同じ数にしてください。先にゲームを終了してください。
+resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga2\\Local Store\\save\\saga2. Each caravan's renown is stored twice: keep both numbers equal. Close the game first.
+= %APPDATA%\\TheBannerSaga2\\Local Store\\save\\saga2 にある resume.save.json または sav_*.save.json。各キャラバンの名声は 2 か所に保存されるので、両方を同じ数にしてください。先にゲームを終了してください。
+
+# System Shock
+
+Game screen: health, energy, cyberspace integrity, difficulty, and how many of each ammo type, patch and explosive you carry, with your hardware versions
+= ゲーム画面: 体力、エネルギー、サイバースペース耐久値、難易度、各種弾薬・パッチ・爆発物の所持数と、ハードウェアのバージョン
+SAVGAM00.DAT to SAVGAM07.DAT from %APPDATA%\\Nightdive Studios\\System Shock EE, or the DATA folder of the original game. Mission difficulty 3 limits the time for the whole game, so it can't be chosen here. Close the game first.
+= %APPDATA%\\Nightdive Studios\\System Shock EE、または元のゲームの DATA フォルダーにある SAVGAM00.DAT~SAVGAM07.DAT。ミッション難易度 3 はゲーム全体に時間制限が付くため、ここでは選べません。先にゲームを終了してください。
+Cyberspace integrity
+= サイバースペース耐久値
+Puzzles
+= パズル
+Cyberspace
+= サイバースペース
+Patches
+= パッチ
+Hardware
+= ハードウェア
+
+# Darksiders
+
+Game screen: souls, health, wrath and difficulty of every save, and the level of each weapon and Wrath power
+= ゲーム画面: 各セーブのソウル、体力、ラース、難易度と、武器・ラースパワーごとのレベル
+Warmastered Edition: one file holds every slot. Original game: dssave*.dsav, one file for each slot. Health and wrath go up to what the stones you found allow. Close the game first.
+= Warmastered Edition は全スロットが 1 つのファイルに入っています。元のゲームは dssave*.dsav で、スロットごとに 1 ファイルです。体力とラースの上限は、見つけた石の数で決まります。先にゲームを終了してください。
+Wrath powers
+= ラースパワー
+
+# Darksiders II
+
+Game screen: gilt, boatman coins, health and wrath potions, and the points in every skill Death has learned
+= ゲーム画面: ギルト、渡し守のコイン、体力とラースのポーション、デスが覚えた各スキルのポイント
+dssave*.dsav, one file for each slot, from the original game or the Deathinitive Edition. Skills you have learned can hold up to three points. Close the game first.
+= dssave*.dsav はスロットごとに 1 ファイルで、元のゲームと Deathinitive Edition のどちらにも対応します。覚えたスキルには 3 ポイントまで振れます。先にゲームを終了してください。
+Gilt
+= ギルト
+Boatman coins
+= 渡し守のコイン
+Wrath potions
+= ラースのポーション
+
+# Spelunky
+
+Game screen: characters, journal entries and the Tunnel Man's shortcuts, with your totals
+= ゲーム画面: キャラクター、日誌の項目、トンネルマンの近道と、合計の記録
+Game screen: characters, every journal entry, Terra Tunnel's shortcuts and seeded runs, with your kill counts and totals
+= ゲーム画面: キャラクター、日誌の全項目、テラ・タンネルの近道、シード指定プレイと、撃破数や合計の記録
+spelunky_save.sav in the Data folder of the game. The Tunnel Man opens one shortcut for every two deliveries. Close the game first.
+= ゲームの Data フォルダーにある spelunky_save.sav。トンネルマンは 2 回届けるごとに近道を 1 つ開きます。先にゲームを終了してください。
+savegame.sav in the game's own folder. Tick characters, journal entries and Terra Tunnel's shortcuts. Close the game first.
+= ゲーム本体のフォルダーにある savegame.sav。キャラクター、日誌の項目、テラ・タンネルの近道を選べます。先にゲームを終了してください。
+Places
+= 場所
+Creatures
+= 生き物
+People
+= 人物
+Traps
+= 罠
+Killed
+= 倒した数
+Killed you
+= 倒された数
+Plays
+= プレイ回数
+Normal wins
+= 通常クリア
+Hard wins
+= ハードクリア
+Special wins
+= 特別クリア
+Hell wins
+= 地獄クリア
+Dogs rescued
+= 助けた犬
+Cats rescued
+= 助けた猫
+Hamsters rescued
+= 助けたハムスター
+Terra's tunnels
+= テラのトンネル
+Tunnel Man deliveries
+= トンネルマンへの配達
+Seeded runs
+= シード指定プレイ
+Finished the game
+= ゲームをクリア
+Finished without shortcuts
+= 近道なしでクリア
+Finished the hard ending
+= ハードエンディングをクリア
+
+# Bastion
+
+Game screen: fragments and the upgrade items you hold for each weapon
+= ゲーム画面: フラグメントと、武器ごとに持っている強化アイテム
+Profile1.sav from Documents\\Saved Games\\Bastion or Steam's own save folder. The Forge takes one upgrade item for each weapon upgrade. Close the game first.
+= Documents\\Saved Games\\Bastion または Steam のセーブフォルダーにある Profile1.sav。鍛冶場では武器を 1 回強化するごとに強化アイテムを 1 つ使います。先にゲームを終了してください。
+Fragments spent
+= 使ったフラグメント
+Upgrade items
+= 強化アイテム
+
+# State of Decay 2
+
+SaveGameN.sav (a community) or SaveUser.sav (the Legacy Pool and prestige) from %LOCALAPPDATA%\\StateOfDecay2\\Saved\\SaveGames. Fatigue, sickness, trauma and injury can only go down. Close the game first.
+= %LOCALAPPDATA%\StateOfDecay2\Saved\SaveGames の SaveGameN.sav(コミュニティ)または SaveUser.sav(レガシープールと名声)。疲労、病気、トラウマ、負傷は下げることだけできます。先にゲームを終了してください。
+Game screen: influence, prestige and the base's resources, every survivor's skills, fatigue, sickness, trauma and injury, the stacks in storage, and the fuel and condition of your vehicles
+= ゲーム画面: 影響力、名声、拠点の資源、生存者それぞれのスキル・疲労・病気・トラウマ・負傷、保管庫の所持数、車両の燃料と状態
+Cardio
+= 持久力
+Fighting
+= 格闘
+Trauma
+= トラウマ
+Injury
+= 負傷
+Zombies killed
+= 倒したゾンビ
+Specializations
+= 専門スキル
+Vehicles
+= 車両
+Bodywork
+= 車体
+Survivors
+= 生存者
+
+# Pyre
+
+Game screen: Sol, and every exile's enlightenment and unspent mastery points. Levels, masteries, attributes and the team's record are shown
+= ゲーム画面: ソル、追放者それぞれの啓蒙と未使用のマスタリーポイント。レベル、マスタリー、能力値、チームの戦績は表示のみ
+ProfileN.sav from Documents\\Saved Games\\Pyre. Enlightenment stops one short of the next level, which the exile then gains in a rite. Close the game first.
+= Documents\Saved Games\Pyre の ProfileN.sav。啓蒙は次のレベルの1つ手前までで、レベルは次の儀式で上がります。先にゲームを終了してください。
+Exiles
+= 追放者
+Glory
+= 栄光
+Enlightenment
+= 啓蒙
+Masteries
+= マスタリー
+Winning streak
+= 連勝
+Sol
+= ソル

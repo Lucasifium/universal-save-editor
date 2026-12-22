@@ -1,0 +1,37 @@
+name = "Phoenix Point"
+tab = "Soldiers"
+accent = [200, 90, 60]
+kind = "Phoenix Point save"
+markers = ["/Resources/Food"]
+subtitle = '''Geoscape_*.zsav from %USERPROFILE%\AppData\LocalLow\Snapshot Games Inc\Phoenix Point. Saves made during a mission do not open here. Close the game first.'''
+
+[[sections]]
+title = "Resources"
+rows = [
+    ["Food", "/Resources/Food"],
+    ["Materials", "/Resources/Materials"],
+    ["Tech", "/Resources/Tech"],
+    ["Mutagens", "/Resources/Mutagens"],
+    ["Shared skill points", "/Resources/Shared skill points"],
+]
+
+[[sections]]
+title = "Standing"
+rows = [
+    ["Disciples of Anu", "/Standing/Disciples of Anu"],
+    ["New Jericho", "/Standing/New Jericho"],
+    ["Synedrion", "/Standing/Synedrion"],
+]
+
+[[tables]]
+title = "Soldiers"
+path = "/Soldiers"
+cols = [
+    ["Skill points", "/Skill points"],
+    ["Experience", "/Experience"],
+    ["Strength gained", "/Strength gained"],
+    ["Willpower gained", "/Willpower gained"],
+    ["Speed gained", "/Speed gained"],
+    ["Health", "/Health"],
+    ["Stamina", "/Stamina"],
+]

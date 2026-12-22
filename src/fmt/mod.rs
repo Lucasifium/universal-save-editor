@@ -1,6 +1,7 @@
 //! Structured save formats. Each module turns bytes into an editable `TreeDoc`.
 
 pub mod adventure_creator;
+pub mod arx;
 pub mod bedrock_db;
 pub mod balatro_cards;
 pub mod brotato_names;
@@ -475,6 +476,20 @@ pub mod mm7;
 pub mod kbii;
 pub mod mw5;
 pub mod psychonauts2;
+pub mod dungeon_siege;
+pub mod gunfire;
+pub mod implode;
+pub mod phoenix_point;
+pub mod pyre;
+pub mod state_of_decay2;
+pub mod darksiders2;
+pub mod darksiders;
+pub mod bastion;
+pub mod spelunky;
+pub mod spelunky2;
+pub mod system_shock;
+pub mod tank;
+pub mod tomb_raider;
 pub mod solasta;
 pub mod witcher1;
 pub mod freelancer;
@@ -1341,6 +1356,13 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     if kbii::looks(d) {
         if let Ok(t) = kbii::parse(d) {
             return Some(t);
+        }
+    }
+    for (looks, parse) in [(arx::looks as fn(&[u8]) -> bool, arx::parse as fn(&[u8]) -> Result<TreeDoc, String>), (dungeon_siege::looks, dungeon_siege::parse), (darksiders2::looks, darksiders2::parse), (darksiders::looks, darksiders::parse), (bastion::looks, bastion::parse), (spelunky::looks, spelunky::parse), (spelunky2::looks, spelunky2::parse), (system_shock::looks, system_shock::parse), (tomb_raider::looks, tomb_raider::parse), (gunfire::looks as fn(&[u8]) -> bool, gunfire::parse as fn(&[u8]) -> Result<TreeDoc, String>), (phoenix_point::looks, phoenix_point::parse), (pyre::looks as fn(&[u8]) -> bool, pyre::parse as fn(&[u8]) -> Result<TreeDoc, String>), (state_of_decay2::looks, state_of_decay2::parse)] {
+        if looks(d) {
+            if let Ok(t) = parse(d) {
+                return Some(t);
+            }
         }
     }
     if psychonauts2::looks(d) {

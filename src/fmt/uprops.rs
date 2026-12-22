@@ -84,8 +84,13 @@ pub fn props4(d: &[u8], mut at: usize) -> Option<(Props, usize)> {
         let size = u32_at(d, next)?;
         let mut from = match ty.as_str() {
             "StructProperty" => text(d, next + 8)?.1 + 16,
-            "ArrayProperty" | "ByteProperty" | "EnumProperty" | "SetProperty" => text(d, next + 8)?.1,
-            "MapProperty" => text(d, text(d, next + 8)?.1)?.1,
+            "ArrayProperty" | "ByteProperty" | "EnumProperty" => text(d, next + 8)?.1,
+            // Unreal 4.13 does not say what these two hold.
+            "SetProperty" | "MapProperty" => match text(d, next + 8).filter(|(of, _)| of.ends_with("Property")) {
+                Some((_, after)) if ty == "MapProperty" => text(d, after)?.1,
+                Some((_, after)) => after,
+                None => next + 8,
+            },
             "BoolProperty" => next + 9,
             _ => next + 8,
         };
@@ -129,4 +134,26 @@ pub fn int_at(p: &[Prop], name: &str) -> Option<usize> {
 
 pub fn int(d: &[u8], p: &[Prop], name: &str) -> Option<i32> {
     Some(u32_at(d, int_at(p, name)?)? as u32 as i32)
+}
+
+/// An asset's name in words: "GlowingFragment_Small" gives "Glowing Fragment Small".
+pub fn spaced(id: &str) -> String {
+    let mut out = String::new();
+    let mut last = '_';
+    for c in id.chars() {
+        let start = last == '_' || last == ' ';
+        if c == '_' {
+            out.push(' ');
+        } else if start {
+            out.extend(c.to_uppercase());
+        } else {
+            if c.is_uppercase() && last.is_lowercase() {
+                out.push(' ');
+            }
+            out.push(c);
+        }
+        last = c;
+    }
+    let out = ["Of", "The", "And"].iter().fold(out, |t, w| t.replace(&format!(" {w} "), &format!(" {} ", w.to_lowercase())));
+    out.trim().to_string()
 }

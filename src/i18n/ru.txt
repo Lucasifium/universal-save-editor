@@ -46875,3 +46875,328 @@ The skills taught by skill books that this character doesn't know. A ticked skil
 
 Game screen: each player character's experience, vitality, attributes, abilities, talents, unspent points, gold and item stack sizes. Skills can be learned by name, and any kind of item found in an inventory in the save can be added to a character's bag
 = Экран игры: опыт, живучесть, характеристики, способности, таланты, свободные очки, золото и количество предметов каждого персонажа игрока. Умения можно изучать по названию, а любой вид предмета из инвентаря в сохранении — добавить в сумку персонажа
+
+# Darksiders III and Remnant: From the Ashes
+
+Game screen: souls, Fury's five attributes, weapon levels and every item count. Level, experience and play time are shown
+= Экран игры: души, пять характеристик Ярости, уровни оружия и количество каждого предмета. Уровень, опыт и время игры показаны
+Game screen: every character's traits, scrap, iron and other materials, consumables, and weapon and armor levels. Experience and trait rank are shown
+= Экран игры: черты, металлолом, железо и другие материалы, расходники, уровни оружия и брони каждого персонажа. Опыт и ранг черт показаны
+save_N.sav from %LOCALAPPDATA%\\Darksiders3\\Saved\\SaveGames. Raising an attribute uses the points left first. Close the game first.
+= save_N.sav из %LOCALAPPDATA%\Darksiders3\Saved\SaveGames. При повышении характеристики сначала тратятся оставшиеся очки. Сначала закройте игру.
+profile.sav from %LOCALAPPDATA%\\Remnant\\Saved\\SaveGames. With more than one character, each entry starts with whose it is. Close the game first.
+= profile.sav из %LOCALAPPDATA%\Remnant\Saved\SaveGames. Если персонажей несколько, каждая строка начинается с владельца. Сначала закройте игру.
+Points left
+= Осталось очков
+Gear level
+= Уровень снаряжения
+Trait rank
+= Ранг черт
+Trait points left
+= Осталось очков черт
+
+# Dungeon Siege
+
+Game screen: the party's gold, and every hero's melee, ranged, nature magic and combat magic with strength, dexterity and intelligence. Class, level, place and play time are shown
+= Экран игры: золото отряда, а также ближний и дальний бой, магия природы, боевая магия, сила, ловкость и интеллект каждого героя. Класс, уровень, место и время игры показаны
+A .dssave from Documents\\Dungeon Siege\\Save. Experience and the character level follow the skills you set. Close the game first.
+= Файл .dssave из Documents\Dungeon Siege\Save. Опыт и уровень персонажа подстраиваются под заданные навыки. Сначала закройте игру.
+Ranged
+= Дальний бой
+Nature magic
+= Магия природы
+Combat magic
+= Боевая магия
+
+# Phoenix Point
+
+Game screen: food, materials, tech and mutagens, what each faction thinks of you, and every soldier's skill points, experience, attribute gains, health and stamina
+= Экран игры: еда, материалы, технологии и мутагены, отношение каждой фракции, а также очки навыков, опыт, прирост характеристик, здоровье и выносливость каждого солдата
+Geoscape_*.zsav from %USERPROFILE%\\AppData\\LocalLow\\Snapshot Games Inc\\Phoenix Point. Saves made during a mission do not open here. Close the game first.
+= Geoscape_*.zsav из %USERPROFILE%\AppData\LocalLow\Snapshot Games Inc\Phoenix Point. У сохранений, сделанных во время миссии, такого экрана нет. Сначала закройте игру.
+Mutagens
+= Мутагены
+Strength gained
+= Прирост силы
+Willpower gained
+= Прирост воли
+Speed gained
+= Прирост скорости
+Disciples of Anu
+= Ученики Ану
+New Jericho
+= Новый Иерихон
+Synedrion
+= Синедрион
+
+# Arx Fatalis
+
+Game screen: attributes, skills, points to spend, experience, gold, life and mana, the runes you know, and the count and condition of what you carry. Arx Libertatis saves open too
+= Экран игры: характеристики, навыки, свободные очки, опыт, золото, жизнь и мана, известные руны, а также количество и состояние вещей. Открывает и сохранения Arx Libertatis
+Gsave.sav from a numbered folder in Save (Arx Libertatis: Saved Games\\Arx Libertatis\\save). Experience past the next level gives the level and its points when the save loads. Close the game first.
+= Gsave.sav из папки с номером в Save (Arx Libertatis: Saved Games\\Arx Libertatis\\save). Если опыта хватает на следующий уровень, уровень и очки появятся при загрузке. Сначала закройте игру.
+Mental
+= Разум
+Technical
+= Техника
+Ethereal link
+= Эфирная связь
+Object knowledge
+= Знание предметов
+Casting
+= Колдовство
+Projectile weapons
+= Метательное оружие
+Close combat
+= Ближний бой
+Best condition
+= Лучшее состояние
+
+# Tomb Raider Remastered
+
+Game screen: medipacks, flares, guns and ammo of every save of Tomb Raider I, II and III, with play time and kills
+= Экран игры: аптечки, факелы, оружие и патроны каждого сохранения Tomb Raider I, II и III, со временем игры и числом убитых
+Game screen: medipacks, flares, ammo and guns of every save of Tomb Raider IV and V, with play time, kills and secrets
+= Экран игры: аптечки, факелы, патроны и оружие каждого сохранения Tomb Raider IV и V, со временем игры, числом убитых и секретами
+savegame.dat from the numbered folder in %APPDATA%\\TRX. Every save is a row, named by its number and level. Guns and ammo can be changed once Lara carries a gun with ammo besides the pistols. Close the game first.
+= savegame.dat из папки с номером в %APPDATA%\\TRX. Каждое сохранение — строка с номером и уровнем. Оружие и патроны можно менять, когда у Лары, кроме пистолетов, есть заряженное оружие. Сначала закройте игру.
+savegame.dat from the numbered folder in %APPDATA%\\TRX2. Every save is a row, named by its number and level; -1 means unlimited. Tomb Raider VI saves in the same file are kept as they are. Close the game first.
+= savegame.dat из папки с номером в %APPDATA%\\TRX2. Каждое сохранение — строка с номером и уровнем; -1 значит без ограничения. Сохранения Tomb Raider VI в том же файле не меняются. Сначала закройте игру.
+Small medipacks
+= Малые аптечки
+Large medipacks
+= Большие аптечки
+Flares
+= Факелы
+Secrets
+= Секреты
+Pistols
+= Пистолеты
+Uzis
+= Узи
+Magnums
+= Магнумы
+Automatic pistols
+= Автоматические пистолеты
+M16
+= M16
+MP5
+= MP5
+Harpoon gun
+= Гарпунное ружьё
+Grenade gun
+= Гранатомёт
+Revolver
+= Револьвер
+Grappling gun
+= Крюкомёт
+HK gun
+= Винтовка HK
+Shotgun, normal
+= Дробовик, обычные
+Shotgun, wideshot
+= Дробовик, широкие
+Grenades, normal
+= Гранаты, обычные
+Grenades, super
+= Гранаты, супер
+Grenades, flash
+= Гранаты, световые
+Crossbow, normal
+= Арбалет, обычные
+Crossbow, poison
+= Арбалет, отравленные
+Crossbow, explosive
+= Арбалет, взрывные
+Tomb Raider I: supplies
+= Tomb Raider I: припасы
+Tomb Raider I: guns
+= Tomb Raider I: оружие
+Tomb Raider I: ammo
+= Tomb Raider I: патроны
+Tomb Raider II: supplies
+= Tomb Raider II: припасы
+Tomb Raider II: guns
+= Tomb Raider II: оружие
+Tomb Raider II: ammo
+= Tomb Raider II: патроны
+Tomb Raider III: supplies
+= Tomb Raider III: припасы
+Tomb Raider III: guns
+= Tomb Raider III: оружие
+Tomb Raider III: ammo
+= Tomb Raider III: патроны
+Tomb Raider IV: supplies
+= Tomb Raider IV: припасы
+Tomb Raider IV: guns
+= Tomb Raider IV: оружие
+Tomb Raider IV: ammo
+= Tomb Raider IV: патроны
+Tomb Raider V: supplies
+= Tomb Raider V: припасы
+Tomb Raider V: guns
+= Tomb Raider V: оружие
+Tomb Raider V: ammo
+= Tomb Raider V: патроны
+
+# The Banner Saga 1 and 2
+
+Game screen: each caravan's renown, supplies, morale, fighters, clansmen and varl, and each hero's rank, kills and stat bonuses
+= Экран игры: слава, припасы, боевой дух, бойцы, жители и варлы каждого каравана, а также ранг, убийства и прибавки к характеристикам каждого героя
+Caravans
+= Караваны
+Renown copy
+= Слава (копия)
+Clansmen
+= Жители
+Armor break
+= Пробитие брони
+resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1. Each caravan's renown is stored twice: keep both numbers equal. Close the game first.
+= resume.save.json или sav_*.save.json из %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1. Слава каждого каравана записана дважды: держите оба числа равными. Сначала закройте игру.
+resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga2\\Local Store\\save\\saga2. Each caravan's renown is stored twice: keep both numbers equal. Close the game first.
+= resume.save.json или sav_*.save.json из %APPDATA%\\TheBannerSaga2\\Local Store\\save\\saga2. Слава каждого каравана записана дважды: держите оба числа равными. Сначала закройте игру.
+
+# System Shock
+
+Game screen: health, energy, cyberspace integrity, difficulty, and how many of each ammo type, patch and explosive you carry, with your hardware versions
+= Экран игры: здоровье, энергия, целостность в киберпространстве, сложность, количество каждого вида патронов, пластырей и взрывчатки, а также версии оборудования
+SAVGAM00.DAT to SAVGAM07.DAT from %APPDATA%\\Nightdive Studios\\System Shock EE, or the DATA folder of the original game. Mission difficulty 3 limits the time for the whole game, so it can't be chosen here. Close the game first.
+= Файлы от SAVGAM00.DAT до SAVGAM07.DAT из %APPDATA%\\Nightdive Studios\\System Shock EE или из папки DATA оригинальной игры. Сложность заданий 3 ограничивает время всей игры, поэтому здесь её выбрать нельзя. Сначала закройте игру.
+Cyberspace integrity
+= Целостность в киберпространстве
+Puzzles
+= Головоломки
+Cyberspace
+= Киберпространство
+Patches
+= Пластыри
+Hardware
+= Оборудование
+
+# Darksiders
+
+Game screen: souls, health, wrath and difficulty of every save, and the level of each weapon and Wrath power
+= Экран игры: души, здоровье, гнев и сложность каждого сохранения, а также уровень каждого оружия и силы гнева
+Warmastered Edition: one file holds every slot. Original game: dssave*.dsav, one file for each slot. Health and wrath go up to what the stones you found allow. Close the game first.
+= Warmastered Edition: все ячейки хранятся в одном файле. Оригинальная игра: dssave*.dsav, по файлу на ячейку. Здоровье и гнев ограничены найденными камнями. Сначала закройте игру.
+Wrath powers
+= Силы гнева
+
+# Darksiders II
+
+Game screen: gilt, boatman coins, health and wrath potions, and the points in every skill Death has learned
+= Экран игры: золото, монеты лодочника, зелья здоровья и гнева, а также очки каждого навыка, изученного Смертью
+dssave*.dsav, one file for each slot, from the original game or the Deathinitive Edition. Skills you have learned can hold up to three points. Close the game first.
+= dssave*.dsav, по файлу на ячейку, из оригинальной игры или Deathinitive Edition. В изученный навык можно вложить до трёх очков. Сначала закройте игру.
+Gilt
+= Золото
+Boatman coins
+= Монеты лодочника
+Wrath potions
+= Зелья гнева
+
+# Spelunky
+
+Game screen: characters, journal entries and the Tunnel Man's shortcuts, with your totals
+= Экран игры: персонажи, записи журнала и короткие пути Туннельщика, а также общая статистика
+Game screen: characters, every journal entry, Terra Tunnel's shortcuts and seeded runs, with your kill counts and totals
+= Экран игры: персонажи, все записи журнала, короткие пути Терры Туннель и игры по сиду, а также число убийств и общая статистика
+spelunky_save.sav in the Data folder of the game. The Tunnel Man opens one shortcut for every two deliveries. Close the game first.
+= spelunky_save.sav в папке Data игры. Туннельщик открывает один короткий путь за каждые две доставки. Сначала закройте игру.
+savegame.sav in the game's own folder. Tick characters, journal entries and Terra Tunnel's shortcuts. Close the game first.
+= savegame.sav в папке самой игры. Отметьте персонажей, записи журнала и короткие пути Терры Туннель. Сначала закройте игру.
+Places
+= Места
+Creatures
+= Существа
+People
+= Люди
+Traps
+= Ловушки
+Killed
+= Убито
+Killed you
+= Убили вас
+Plays
+= Игр сыграно
+Normal wins
+= Обычные победы
+Hard wins
+= Сложные победы
+Special wins
+= Особые победы
+Hell wins
+= Победы в аду
+Dogs rescued
+= Спасено собак
+Cats rescued
+= Спасено кошек
+Hamsters rescued
+= Спасено хомяков
+Terra's tunnels
+= Туннели Терры
+Tunnel Man deliveries
+= Доставки Туннельщику
+Seeded runs
+= Игры по сиду
+Finished the game
+= Игра пройдена
+Finished without shortcuts
+= Пройдено без коротких путей
+Finished the hard ending
+= Сложная концовка пройдена
+
+# Bastion
+
+Game screen: fragments and the upgrade items you hold for each weapon
+= Экран игры: фрагменты и предметы для улучшения каждого оружия
+Profile1.sav from Documents\\Saved Games\\Bastion or Steam's own save folder. The Forge takes one upgrade item for each weapon upgrade. Close the game first.
+= Profile1.sav из Documents\\Saved Games\\Bastion или из папки сохранений Steam. Кузница тратит один предмет на каждое улучшение оружия. Сначала закройте игру.
+Fragments spent
+= Потрачено фрагментов
+Upgrade items
+= Предметы улучшения
+
+# State of Decay 2
+
+SaveGameN.sav (a community) or SaveUser.sav (the Legacy Pool and prestige) from %LOCALAPPDATA%\\StateOfDecay2\\Saved\\SaveGames. Fatigue, sickness, trauma and injury can only go down. Close the game first.
+= SaveGameN.sav (община) или SaveUser.sav (запас наследия и престиж) из %LOCALAPPDATA%\StateOfDecay2\Saved\SaveGames. Усталость, болезнь, травму и ранения можно только уменьшить. Сначала закройте игру.
+Game screen: influence, prestige and the base's resources, every survivor's skills, fatigue, sickness, trauma and injury, the stacks in storage, and the fuel and condition of your vehicles
+= Экран игры: влияние, престиж и ресурсы базы, навыки, усталость, болезнь, травма и ранения каждого выжившего, запасы на складе, топливо и состояние машин
+Cardio
+= Выносливость
+Fighting
+= Ближний бой
+Trauma
+= Травма
+Injury
+= Ранения
+Zombies killed
+= Убито зомби
+Specializations
+= Специализации
+Vehicles
+= Машины
+Bodywork
+= Кузов
+Survivors
+= Выжившие
+
+# Pyre
+
+Game screen: Sol, and every exile's enlightenment and unspent mastery points. Levels, masteries, attributes and the team's record are shown
+= Экран игры: Sol, просветление и свободные очки мастерства каждого изгнанника. Уровни, умения, характеристики и счёт команды показаны
+ProfileN.sav from Documents\\Saved Games\\Pyre. Enlightenment stops one short of the next level, which the exile then gains in a rite. Close the game first.
+= ProfileN.sav из Documents\Saved Games\Pyre. Просветление не доходит одного очка до следующего уровня: его изгнанник получит в обряде. Сначала закройте игру.
+Exiles
+= Изгнанники
+Glory
+= Слава
+Enlightenment
+= Просветление
+Masteries
+= Умения
+Winning streak
+= Серия побед
+Sol
+= Sol

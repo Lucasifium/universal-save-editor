@@ -2,6 +2,20 @@
 
 ## Unreleased
 
+- Pyre: new screen for Sol and each exile's enlightenment and mastery points.
+- State of Decay 2: new screen for resources, survivors, storage and vehicles, and for the Legacy Pool.
+- Bastion: new screen for fragments and weapon upgrade items.
+- Spelunky and Spelunky 2: new screens for characters, journal entries and shortcuts.
+- Darksiders II: new screen for gilt, boatman coins, potions and skill points spent on each skill.
+- Darksiders and Darksiders Warmastered Edition: new screen for souls, health, wrath, weapon levels and Wrath powers.
+- System Shock (1994): new screen for health, energy, difficulty, ammo, patches and explosives.
+- The Banner Saga and The Banner Saga 2: new screens for each caravan's renown, supplies and people, and each hero's rank and stats.
+- Tomb Raider I-III and IV-VI Remastered: new screens for medipacks, flares, guns and ammo of every save in the file.
+- Arx Fatalis: new screen for attributes, skills, runes, gold and what you carry, for the original game and Arx Libertatis.
+- Phoenix Point: new screen for resources, faction standing and soldiers.
+- Dungeon Siege: new screen for gold and every hero's skills.
+- Darksiders III: new screen for souls, attributes, weapon levels and items.
+- Remnant: From the Ashes: new screen for traits, materials, consumables and gear levels of every character.
 - Kingdoms of Amalur: Reckoning and Re-Reckoning: new screens for backpack slots, skills, gear, potions, reagents and components.
 - South Park: The Stick of Truth: new screen for the consumables in your backpack.
 - Psychonauts 2: new screen for Psitanium, upgrade points, PSI Cards, keys, Dream Fluffs and pins.

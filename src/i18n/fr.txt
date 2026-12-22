@@ -47032,3 +47032,328 @@ The skills taught by skill books that this character doesn't know. A ticked skil
 
 Game screen: each player character's experience, vitality, attributes, abilities, talents, unspent points, gold and item stack sizes. Skills can be learned by name, and any kind of item found in an inventory in the save can be added to a character's bag
 = Écran du jeu : expérience, vitalité, attributs, capacités, talents, points non dépensés, or et quantités d'objets de chaque personnage joueur. Les compétences s'apprennent par leur nom, et tout type d'objet présent dans un inventaire de la sauvegarde peut être ajouté au sac d'un personnage
+
+# Darksiders III and Remnant: From the Ashes
+
+Game screen: souls, Fury's five attributes, weapon levels and every item count. Level, experience and play time are shown
+= Écran de jeu : âmes, les cinq attributs de Fury, niveaux des armes et quantité de chaque objet. Le niveau, l'expérience et le temps de jeu sont affichés
+Game screen: every character's traits, scrap, iron and other materials, consumables, and weapon and armor levels. Experience and trait rank are shown
+= Écran de jeu : traits, ferraille, fer et autres matériaux, consommables, et niveaux des armes et armures de chaque personnage. L'expérience et le rang de traits sont affichés
+save_N.sav from %LOCALAPPDATA%\\Darksiders3\\Saved\\SaveGames. Raising an attribute uses the points left first. Close the game first.
+= save_N.sav dans %LOCALAPPDATA%\Darksiders3\Saved\SaveGames. Augmenter un attribut utilise d'abord les points restants. Fermez d'abord le jeu.
+profile.sav from %LOCALAPPDATA%\\Remnant\\Saved\\SaveGames. With more than one character, each entry starts with whose it is. Close the game first.
+= profile.sav dans %LOCALAPPDATA%\Remnant\Saved\SaveGames. Avec plusieurs personnages, chaque ligne commence par son propriétaire. Fermez d'abord le jeu.
+Points left
+= Points restants
+Gear level
+= Niveau d'équipement
+Trait rank
+= Rang de traits
+Trait points left
+= Points de trait restants
+
+# Dungeon Siege
+
+Game screen: the party's gold, and every hero's melee, ranged, nature magic and combat magic with strength, dexterity and intelligence. Class, level, place and play time are shown
+= Écran de jeu : l'or du groupe, et la mêlée, le tir, la magie naturelle, la magie de combat, la force, la dextérité et l'intelligence de chaque héros. La classe, le niveau, le lieu et le temps de jeu sont affichés
+A .dssave from Documents\\Dungeon Siege\\Save. Experience and the character level follow the skills you set. Close the game first.
+= Un .dssave dans Documents\Dungeon Siege\Save. L'expérience et le niveau du personnage suivent les compétences choisies. Fermez d'abord le jeu.
+Ranged
+= Tir
+Nature magic
+= Magie naturelle
+Combat magic
+= Magie de combat
+
+# Phoenix Point
+
+Game screen: food, materials, tech and mutagens, what each faction thinks of you, and every soldier's skill points, experience, attribute gains, health and stamina
+= Écran de jeu : nourriture, matériaux, technologie et mutagènes, ce que chaque faction pense de vous, et les points de compétence, l'expérience, les gains d'attributs, la santé et l'endurance de chaque soldat
+Geoscape_*.zsav from %USERPROFILE%\\AppData\\LocalLow\\Snapshot Games Inc\\Phoenix Point. Saves made during a mission do not open here. Close the game first.
+= Geoscape_*.zsav dans %USERPROFILE%\AppData\LocalLow\Snapshot Games Inc\Phoenix Point. Les sauvegardes faites pendant une mission n'ont pas cet écran. Fermez d'abord le jeu.
+Mutagens
+= Mutagènes
+Strength gained
+= Force gagnée
+Willpower gained
+= Volonté gagnée
+Speed gained
+= Vitesse gagnée
+Disciples of Anu
+= Disciples d'Anu
+New Jericho
+= Nouvelle Jéricho
+Synedrion
+= Synédrion
+
+# Arx Fatalis
+
+Game screen: attributes, skills, points to spend, experience, gold, life and mana, the runes you know, and the count and condition of what you carry. Arx Libertatis saves open too
+= Écran de jeu : attributs, compétences, points à dépenser, expérience, or, vie et mana, les runes connues, ainsi que la quantité et l'état de ce que vous portez. Ouvre aussi les sauvegardes d'Arx Libertatis
+Gsave.sav from a numbered folder in Save (Arx Libertatis: Saved Games\\Arx Libertatis\\save). Experience past the next level gives the level and its points when the save loads. Close the game first.
+= Gsave.sav dans un dossier numéroté de Save (Arx Libertatis : Saved Games\\Arx Libertatis\\save). Si l'expérience atteint le niveau suivant, le niveau et ses points arrivent au chargement. Fermez d'abord le jeu.
+Mental
+= Mental
+Technical
+= Technique
+Ethereal link
+= Lien éthéré
+Object knowledge
+= Connaissance des objets
+Casting
+= Incantation
+Projectile weapons
+= Armes à projectiles
+Close combat
+= Combat rapproché
+Best condition
+= Meilleur état
+
+# Tomb Raider Remastered
+
+Game screen: medipacks, flares, guns and ammo of every save of Tomb Raider I, II and III, with play time and kills
+= Écran de jeu : trousses de soin, fusées, armes et munitions de chaque sauvegarde de Tomb Raider I, II et III, avec le temps de jeu et les ennemis tués
+Game screen: medipacks, flares, ammo and guns of every save of Tomb Raider IV and V, with play time, kills and secrets
+= Écran de jeu : trousses de soin, fusées, munitions et armes de chaque sauvegarde de Tomb Raider IV et V, avec le temps de jeu, les ennemis tués et les secrets
+savegame.dat from the numbered folder in %APPDATA%\\TRX. Every save is a row, named by its number and level. Guns and ammo can be changed once Lara carries a gun with ammo besides the pistols. Close the game first.
+= savegame.dat du dossier numéroté dans %APPDATA%\\TRX. Chaque sauvegarde est une ligne avec son numéro et son niveau. Armes et munitions sont modifiables dès que Lara porte une arme chargée en plus des pistolets. Fermez d'abord le jeu.
+savegame.dat from the numbered folder in %APPDATA%\\TRX2. Every save is a row, named by its number and level; -1 means unlimited. Tomb Raider VI saves in the same file are kept as they are. Close the game first.
+= savegame.dat du dossier numéroté dans %APPDATA%\\TRX2. Chaque sauvegarde est une ligne avec son numéro et son niveau ; -1 veut dire illimité. Les sauvegardes de Tomb Raider VI du même fichier restent telles quelles. Fermez d'abord le jeu.
+Small medipacks
+= Petites trousses de soin
+Large medipacks
+= Grandes trousses de soin
+Flares
+= Fusées éclairantes
+Secrets
+= Secrets
+Pistols
+= Pistolets
+Uzis
+= Uzis
+Magnums
+= Magnums
+Automatic pistols
+= Pistolets automatiques
+M16
+= M16
+MP5
+= MP5
+Harpoon gun
+= Fusil-harpon
+Grenade gun
+= Lance-grenades
+Revolver
+= Revolver
+Grappling gun
+= Lance-grappin
+HK gun
+= Fusil HK
+Shotgun, normal
+= Fusil à pompe, normales
+Shotgun, wideshot
+= Fusil à pompe, dispersion
+Grenades, normal
+= Grenades, normales
+Grenades, super
+= Grenades, super
+Grenades, flash
+= Grenades, aveuglantes
+Crossbow, normal
+= Arbalète, normaux
+Crossbow, poison
+= Arbalète, poison
+Crossbow, explosive
+= Arbalète, explosifs
+Tomb Raider I: supplies
+= Tomb Raider I : provisions
+Tomb Raider I: guns
+= Tomb Raider I : armes
+Tomb Raider I: ammo
+= Tomb Raider I : munitions
+Tomb Raider II: supplies
+= Tomb Raider II : provisions
+Tomb Raider II: guns
+= Tomb Raider II : armes
+Tomb Raider II: ammo
+= Tomb Raider II : munitions
+Tomb Raider III: supplies
+= Tomb Raider III : provisions
+Tomb Raider III: guns
+= Tomb Raider III : armes
+Tomb Raider III: ammo
+= Tomb Raider III : munitions
+Tomb Raider IV: supplies
+= Tomb Raider IV : provisions
+Tomb Raider IV: guns
+= Tomb Raider IV : armes
+Tomb Raider IV: ammo
+= Tomb Raider IV : munitions
+Tomb Raider V: supplies
+= Tomb Raider V : provisions
+Tomb Raider V: guns
+= Tomb Raider V : armes
+Tomb Raider V: ammo
+= Tomb Raider V : munitions
+
+# The Banner Saga 1 and 2
+
+Game screen: each caravan's renown, supplies, morale, fighters, clansmen and varl, and each hero's rank, kills and stat bonuses
+= Écran de jeu : renommée, provisions, moral, combattants, civils et varls de chaque caravane, ainsi que le rang, les victimes et les bonus de chaque héros
+Caravans
+= Caravanes
+Renown copy
+= Renommée (copie)
+Clansmen
+= Civils
+Armor break
+= Bris d'armure
+resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1. Each caravan's renown is stored twice: keep both numbers equal. Close the game first.
+= resume.save.json ou un sav_*.save.json de %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1. La renommée de chaque caravane est enregistrée deux fois : gardez les deux nombres égaux. Fermez d'abord le jeu.
+resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga2\\Local Store\\save\\saga2. Each caravan's renown is stored twice: keep both numbers equal. Close the game first.
+= resume.save.json ou un sav_*.save.json de %APPDATA%\\TheBannerSaga2\\Local Store\\save\\saga2. La renommée de chaque caravane est enregistrée deux fois : gardez les deux nombres égaux. Fermez d'abord le jeu.
+
+# System Shock
+
+Game screen: health, energy, cyberspace integrity, difficulty, and how many of each ammo type, patch and explosive you carry, with your hardware versions
+= Écran de jeu : santé, énergie, intégrité dans le cyberespace, difficulté et quantité de chaque munition, patch et explosif, avec les versions de votre matériel
+SAVGAM00.DAT to SAVGAM07.DAT from %APPDATA%\\Nightdive Studios\\System Shock EE, or the DATA folder of the original game. Mission difficulty 3 limits the time for the whole game, so it can't be chosen here. Close the game first.
+= SAVGAM00.DAT à SAVGAM07.DAT dans %APPDATA%\\Nightdive Studios\\System Shock EE, ou le dossier DATA du jeu d'origine. La difficulté de mission 3 limite la durée de toute la partie, elle n'est donc pas proposée ici. Fermez d'abord le jeu.
+Cyberspace integrity
+= Intégrité dans le cyberespace
+Puzzles
+= Énigmes
+Cyberspace
+= Cyberespace
+Patches
+= Patchs
+Hardware
+= Matériel
+
+# Darksiders
+
+Game screen: souls, health, wrath and difficulty of every save, and the level of each weapon and Wrath power
+= Écran de jeu : âmes, santé, colère et difficulté de chaque sauvegarde, et niveau de chaque arme et pouvoir de colère
+Warmastered Edition: one file holds every slot. Original game: dssave*.dsav, one file for each slot. Health and wrath go up to what the stones you found allow. Close the game first.
+= Warmastered Edition : un seul fichier contient tous les emplacements. Jeu d'origine : dssave*.dsav, un fichier par emplacement. La santé et la colère vont jusqu'à ce que permettent les pierres trouvées. Fermez d'abord le jeu.
+Wrath powers
+= Pouvoirs de colère
+
+# Darksiders II
+
+Game screen: gilt, boatman coins, health and wrath potions, and the points in every skill Death has learned
+= Écran de jeu : or, pièces du passeur, potions de santé et de colère, et points de chaque compétence apprise par la Mort
+dssave*.dsav, one file for each slot, from the original game or the Deathinitive Edition. Skills you have learned can hold up to three points. Close the game first.
+= dssave*.dsav, un fichier par emplacement, du jeu d'origine ou de la Deathinitive Edition. Les compétences apprises acceptent jusqu'à trois points. Fermez d'abord le jeu.
+Gilt
+= Or
+Boatman coins
+= Pièces du passeur
+Wrath potions
+= Potions de colère
+
+# Spelunky
+
+Game screen: characters, journal entries and the Tunnel Man's shortcuts, with your totals
+= Écran de jeu : personnages, entrées du journal et raccourcis de l'Homme du tunnel, avec vos totaux
+Game screen: characters, every journal entry, Terra Tunnel's shortcuts and seeded runs, with your kill counts and totals
+= Écran de jeu : personnages, chaque entrée du journal, raccourcis de Terra Tunnel et parties avec graine, avec vos victimes et vos totaux
+spelunky_save.sav in the Data folder of the game. The Tunnel Man opens one shortcut for every two deliveries. Close the game first.
+= spelunky_save.sav dans le dossier Data du jeu. L'Homme du tunnel ouvre un raccourci toutes les deux livraisons. Fermez d'abord le jeu.
+savegame.sav in the game's own folder. Tick characters, journal entries and Terra Tunnel's shortcuts. Close the game first.
+= savegame.sav dans le dossier du jeu. Cochez les personnages, les entrées du journal et les raccourcis de Terra Tunnel. Fermez d'abord le jeu.
+Places
+= Lieux
+Creatures
+= Créatures
+People
+= Gens
+Traps
+= Pièges
+Killed
+= Tués
+Killed you
+= Vous ont tué
+Plays
+= Parties
+Normal wins
+= Victoires normales
+Hard wins
+= Victoires difficiles
+Special wins
+= Victoires spéciales
+Hell wins
+= Victoires en enfer
+Dogs rescued
+= Chiens sauvés
+Cats rescued
+= Chats sauvés
+Hamsters rescued
+= Hamsters sauvés
+Terra's tunnels
+= Tunnels de Terra
+Tunnel Man deliveries
+= Livraisons à l'Homme du tunnel
+Seeded runs
+= Parties avec graine
+Finished the game
+= Jeu terminé
+Finished without shortcuts
+= Terminé sans raccourci
+Finished the hard ending
+= Fin difficile terminée
+
+# Bastion
+
+Game screen: fragments and the upgrade items you hold for each weapon
+= Écran de jeu : fragments et objets d'amélioration possédés pour chaque arme
+Profile1.sav from Documents\\Saved Games\\Bastion or Steam's own save folder. The Forge takes one upgrade item for each weapon upgrade. Close the game first.
+= Profile1.sav dans Documents\\Saved Games\\Bastion ou dans le dossier de sauvegarde de Steam. La forge demande un objet d'amélioration par amélioration d'arme. Fermez d'abord le jeu.
+Fragments spent
+= Fragments dépensés
+Upgrade items
+= Objets d'amélioration
+
+# State of Decay 2
+
+SaveGameN.sav (a community) or SaveUser.sav (the Legacy Pool and prestige) from %LOCALAPPDATA%\\StateOfDecay2\\Saved\\SaveGames. Fatigue, sickness, trauma and injury can only go down. Close the game first.
+= SaveGameN.sav (une communauté) ou SaveUser.sav (la réserve d'héritage et le prestige) dans %LOCALAPPDATA%\StateOfDecay2\Saved\SaveGames. La fatigue, la maladie, le trauma et les blessures ne peuvent que baisser. Fermez d'abord le jeu.
+Game screen: influence, prestige and the base's resources, every survivor's skills, fatigue, sickness, trauma and injury, the stacks in storage, and the fuel and condition of your vehicles
+= Écran de jeu : influence, prestige et ressources de la base, compétences, fatigue, maladie, trauma et blessures de chaque survivant, piles de la réserve, et carburant et état de vos véhicules
+Cardio
+= Endurance
+Fighting
+= Combat
+Trauma
+= Trauma
+Injury
+= Blessures
+Zombies killed
+= Zombies tués
+Specializations
+= Spécialisations
+Vehicles
+= Véhicules
+Bodywork
+= Carrosserie
+Survivors
+= Survivants
+
+# Pyre
+
+Game screen: Sol, and every exile's enlightenment and unspent mastery points. Levels, masteries, attributes and the team's record are shown
+= Écran de jeu : Sol, ainsi que l'illumination et les points de maîtrise non dépensés de chaque exilé. Les niveaux, les maîtrises, les attributs et le bilan de l'équipe sont affichés
+ProfileN.sav from Documents\\Saved Games\\Pyre. Enlightenment stops one short of the next level, which the exile then gains in a rite. Close the game first.
+= ProfileN.sav dans Documents\Saved Games\Pyre. L'illumination s'arrête un point avant le niveau suivant, que l'exilé gagne ensuite lors d'un rite. Fermez d'abord le jeu.
+Exiles
+= Exilés
+Glory
+= Gloire
+Enlightenment
+= Illumination
+Masteries
+= Maîtrises
+Winning streak
+= Série de victoires
+Sol
+= Sol

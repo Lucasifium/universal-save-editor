@@ -83,7 +83,7 @@ const BANNER_SAGA3: Spec = Spec {
     tab: "Caravan",
     accent: (200, 160, 80),
     kind: None,
-    markers: &["/caravans/0/legend/renown", "/cast_info"],
+    markers: &["/caravans/0/legend/renown", "/cast_info", "/caravans/=?name=alpha1_caravan"],
     subtitle: tx("resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga3\\Local Store\\save\\saga3. The caravan's renown and supplies and each hero's rank, kills and stat bonuses. Several figures are stored as text; keep them whole numbers."),
     tiles: &[(tx("Renown"), "/caravans/0/legend/renown"), (tx("Supplies"), "/caravans/0/vars/supplies")],
     sections: &[Section {

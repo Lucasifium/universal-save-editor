@@ -357,6 +357,11 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Freelancer-2D (Freelancer faction names, read as facts; no code or files copied)](https://github.com/flathack/Freelancer-2D) | flathack | MIT |
 | [Dead-Space-PC-Save-Editor (Dead Space item ids and block tags, read as facts; no code copied)](https://github.com/malkhal/Dead-Space-PC-Save-Editor) | malkhal | none stated |
 | [koar-item-editor (Kingdoms of Amalur save layout and item names)](https://github.com/mburbea/koar-item-editor) | Michael Burbea, Amir Burbea | MIT |
+| [Arx Libertatis (Arx Fatalis save layout, level and rune rules)](https://github.com/arx/ArxLibertatis) | Arx Libertatis Team, Arkane Studios | GPL-3.0-or-later |
+| [blast.c from zlib (code tables of the PKWARE implode format)](https://github.com/madler/zlib/tree/master/contrib/blast) | Mark Adler | zlib |
+| [TRR-SaveMaster (Tomb Raider I-V Remastered slot layout, read for facts)](https://github.com/JulianOzelRose/TRR-SaveMaster) | JulianOzelRose | no licence, facts only |
+| [System Shock source (save layout)](https://github.com/Interrupt/systemshock) | Night Dive Studios and contributors | GPL-3.0-or-later |
+| [Overlunky (Spelunky 2 save layout and names)](https://github.com/spelunky-fyi/overlunky) | iojon and contributors | MIT |
 
 Copyright notices of the projects above whose code or tables were used:
 

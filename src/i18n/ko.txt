@@ -47036,3 +47036,328 @@ The skills taught by skill books that this character doesn't know. A ticked skil
 
 Game screen: each player character's experience, vitality, attributes, abilities, talents, unspent points, gold and item stack sizes. Skills can be learned by name, and any kind of item found in an inventory in the save can be added to a character's bag
 = 게임 화면: 각 플레이어 캐릭터의 경험치, 생명력, 능력치, 어빌리티, 특성, 남은 포인트, 골드, 아이템 묶음 수량. 스킬을 이름으로 배울 수 있고, 저장 파일의 소지품에 있는 종류의 아이템을 캐릭터의 가방에 추가할 수 있습니다
+
+# Darksiders III and Remnant: From the Ashes
+
+Game screen: souls, Fury's five attributes, weapon levels and every item count. Level, experience and play time are shown
+= 게임 화면: 영혼, 퓨리의 다섯 능력치, 무기 레벨, 모든 아이템의 개수. 레벨, 경험치, 플레이 시간은 표시만 됩니다
+Game screen: every character's traits, scrap, iron and other materials, consumables, and weapon and armor levels. Experience and trait rank are shown
+= 게임 화면: 캐릭터마다의 특성, 고철과 철 등의 재료, 소모품, 무기와 방어구 레벨. 경험치와 특성 등급은 표시만 됩니다
+save_N.sav from %LOCALAPPDATA%\\Darksiders3\\Saved\\SaveGames. Raising an attribute uses the points left first. Close the game first.
+= %LOCALAPPDATA%\Darksiders3\Saved\SaveGames의 save_N.sav. 능력치를 올리면 남은 포인트부터 사용됩니다. 먼저 게임을 종료하세요.
+profile.sav from %LOCALAPPDATA%\\Remnant\\Saved\\SaveGames. With more than one character, each entry starts with whose it is. Close the game first.
+= %LOCALAPPDATA%\Remnant\Saved\SaveGames의 profile.sav. 캐릭터가 여럿이면 각 항목 앞에 주인이 표시됩니다. 먼저 게임을 종료하세요.
+Points left
+= 남은 포인트
+Gear level
+= 장비 레벨
+Trait rank
+= 특성 등급
+Trait points left
+= 남은 특성 포인트
+
+# Dungeon Siege
+
+Game screen: the party's gold, and every hero's melee, ranged, nature magic and combat magic with strength, dexterity and intelligence. Class, level, place and play time are shown
+= 게임 화면: 파티의 골드와 영웅마다의 근접, 원거리, 자연 마법, 전투 마법, 힘, 민첩, 지능. 직업, 레벨, 장소, 플레이 시간은 표시만 됩니다
+A .dssave from Documents\\Dungeon Siege\\Save. Experience and the character level follow the skills you set. Close the game first.
+= Documents\Dungeon Siege\Save의 .dssave. 경험치와 캐릭터 레벨은 설정한 기술에 맞춰집니다. 먼저 게임을 종료하세요.
+Ranged
+= 원거리
+Nature magic
+= 자연 마법
+Combat magic
+= 전투 마법
+
+# Phoenix Point
+
+Game screen: food, materials, tech and mutagens, what each faction thinks of you, and every soldier's skill points, experience, attribute gains, health and stamina
+= 게임 화면: 식량, 자재, 기술, 뮤타젠, 각 세력의 평판, 병사마다의 기술 포인트, 경험치, 능력치 증가량, 체력, 지구력
+Geoscape_*.zsav from %USERPROFILE%\\AppData\\LocalLow\\Snapshot Games Inc\\Phoenix Point. Saves made during a mission do not open here. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Snapshot Games Inc\Phoenix Point의 Geoscape_*.zsav. 임무 중에 저장한 파일에는 이 화면이 없습니다. 먼저 게임을 종료하세요.
+Mutagens
+= 뮤타젠
+Strength gained
+= 힘 증가
+Willpower gained
+= 의지력 증가
+Speed gained
+= 속도 증가
+Disciples of Anu
+= 아누의 사도
+New Jericho
+= 뉴 예리코
+Synedrion
+= 시네드리온
+
+# Arx Fatalis
+
+Game screen: attributes, skills, points to spend, experience, gold, life and mana, the runes you know, and the count and condition of what you carry. Arx Libertatis saves open too
+= 게임 화면: 능력치, 스킬, 남은 포인트, 경험치, 골드, 생명력과 마나, 알고 있는 룬, 소지품의 개수와 상태. Arx Libertatis 저장 파일도 열 수 있습니다
+Gsave.sav from a numbered folder in Save (Arx Libertatis: Saved Games\\Arx Libertatis\\save). Experience past the next level gives the level and its points when the save loads. Close the game first.
+= Save 안의 번호 폴더에 있는 Gsave.sav (Arx Libertatis: Saved Games\\Arx Libertatis\\save). 경험치가 다음 레벨에 닿으면 불러올 때 레벨과 포인트를 받습니다. 먼저 게임을 종료하세요.
+Mental
+= 정신
+Technical
+= 기술
+Ethereal link
+= 영적 연결
+Object knowledge
+= 물품 지식
+Casting
+= 주문 시전
+Projectile weapons
+= 투사 무기
+Close combat
+= 근접 전투
+Best condition
+= 최상 상태
+
+# Tomb Raider Remastered
+
+Game screen: medipacks, flares, guns and ammo of every save of Tomb Raider I, II and III, with play time and kills
+= 게임 화면: 툼 레이더 I, II, III 모든 저장의 구급상자, 조명탄, 총기, 탄약. 플레이 시간과 처치 수도 표시
+Game screen: medipacks, flares, ammo and guns of every save of Tomb Raider IV and V, with play time, kills and secrets
+= 게임 화면: 툼 레이더 IV, V 모든 저장의 구급상자, 조명탄, 탄약, 총기. 플레이 시간, 처치 수, 비밀도 표시
+savegame.dat from the numbered folder in %APPDATA%\\TRX. Every save is a row, named by its number and level. Guns and ammo can be changed once Lara carries a gun with ammo besides the pistols. Close the game first.
+= %APPDATA%\\TRX의 번호 폴더에 있는 savegame.dat. 저장마다 번호와 레벨이 붙은 한 줄로 나옵니다. 총기와 탄약은 권총 외에 탄약이 있는 총을 가진 저장에서 바꿀 수 있습니다. 먼저 게임을 종료하세요.
+savegame.dat from the numbered folder in %APPDATA%\\TRX2. Every save is a row, named by its number and level; -1 means unlimited. Tomb Raider VI saves in the same file are kept as they are. Close the game first.
+= %APPDATA%\\TRX2의 번호 폴더에 있는 savegame.dat. 저장마다 번호와 레벨이 붙은 한 줄로 나오며 -1은 무제한입니다. 같은 파일의 툼 레이더 VI 저장은 그대로 유지됩니다. 먼저 게임을 종료하세요.
+Small medipacks
+= 소형 구급상자
+Large medipacks
+= 대형 구급상자
+Flares
+= 조명탄
+Secrets
+= 비밀
+Pistols
+= 권총
+Uzis
+= 우지
+Magnums
+= 매그넘
+Automatic pistols
+= 자동 권총
+M16
+= M16
+MP5
+= MP5
+Harpoon gun
+= 작살총
+Grenade gun
+= 유탄발사기
+Revolver
+= 리볼버
+Grappling gun
+= 갈고리총
+HK gun
+= HK 소총
+Shotgun, normal
+= 산탄총, 일반
+Shotgun, wideshot
+= 산탄총, 확산
+Grenades, normal
+= 유탄, 일반
+Grenades, super
+= 유탄, 슈퍼
+Grenades, flash
+= 유탄, 섬광
+Crossbow, normal
+= 석궁, 일반
+Crossbow, poison
+= 석궁, 독
+Crossbow, explosive
+= 석궁, 폭발
+Tomb Raider I: supplies
+= 툼 레이더 I: 보급품
+Tomb Raider I: guns
+= 툼 레이더 I: 총기
+Tomb Raider I: ammo
+= 툼 레이더 I: 탄약
+Tomb Raider II: supplies
+= 툼 레이더 II: 보급품
+Tomb Raider II: guns
+= 툼 레이더 II: 총기
+Tomb Raider II: ammo
+= 툼 레이더 II: 탄약
+Tomb Raider III: supplies
+= 툼 레이더 III: 보급품
+Tomb Raider III: guns
+= 툼 레이더 III: 총기
+Tomb Raider III: ammo
+= 툼 레이더 III: 탄약
+Tomb Raider IV: supplies
+= 툼 레이더 IV: 보급품
+Tomb Raider IV: guns
+= 툼 레이더 IV: 총기
+Tomb Raider IV: ammo
+= 툼 레이더 IV: 탄약
+Tomb Raider V: supplies
+= 툼 레이더 V: 보급품
+Tomb Raider V: guns
+= 툼 레이더 V: 총기
+Tomb Raider V: ammo
+= 툼 레이더 V: 탄약
+
+# The Banner Saga 1 and 2
+
+Game screen: each caravan's renown, supplies, morale, fighters, clansmen and varl, and each hero's rank, kills and stat bonuses
+= 게임 화면: 각 대상의 명성, 보급품, 사기, 전사, 부족민, 바를 수와 각 영웅의 계급, 처치 수, 능력치 보너스
+Caravans
+= 대상 목록
+Renown copy
+= 명성 (사본)
+Clansmen
+= 부족민
+Armor break
+= 방어구 파괴
+resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1. Each caravan's renown is stored twice: keep both numbers equal. Close the game first.
+= %APPDATA%\\TheBannerSaga\\Local Store\\save\\saga1의 resume.save.json 또는 sav_*.save.json. 각 대상의 명성은 두 번 저장되므로 두 숫자를 같게 맞추세요. 먼저 게임을 종료하세요.
+resume.save.json or a sav_*.save.json from %APPDATA%\\TheBannerSaga2\\Local Store\\save\\saga2. Each caravan's renown is stored twice: keep both numbers equal. Close the game first.
+= %APPDATA%\\TheBannerSaga2\\Local Store\\save\\saga2의 resume.save.json 또는 sav_*.save.json. 각 대상의 명성은 두 번 저장되므로 두 숫자를 같게 맞추세요. 먼저 게임을 종료하세요.
+
+# System Shock
+
+Game screen: health, energy, cyberspace integrity, difficulty, and how many of each ammo type, patch and explosive you carry, with your hardware versions
+= 게임 화면: 체력, 에너지, 사이버스페이스 내구도, 난이도, 탄약·패치·폭발물의 개수와 하드웨어 버전
+SAVGAM00.DAT to SAVGAM07.DAT from %APPDATA%\\Nightdive Studios\\System Shock EE, or the DATA folder of the original game. Mission difficulty 3 limits the time for the whole game, so it can't be chosen here. Close the game first.
+= %APPDATA%\\Nightdive Studios\\System Shock EE 또는 원작의 DATA 폴더에 있는 SAVGAM00.DAT~SAVGAM07.DAT. 임무 난이도 3은 게임 전체에 시간 제한을 걸기 때문에 여기서 고를 수 없습니다. 먼저 게임을 종료하세요.
+Cyberspace integrity
+= 사이버스페이스 내구도
+Puzzles
+= 퍼즐
+Cyberspace
+= 사이버스페이스
+Patches
+= 패치
+Hardware
+= 하드웨어
+
+# Darksiders
+
+Game screen: souls, health, wrath and difficulty of every save, and the level of each weapon and Wrath power
+= 게임 화면: 세이브별 영혼, 체력, 분노, 난이도와 무기 및 분노 능력의 레벨
+Warmastered Edition: one file holds every slot. Original game: dssave*.dsav, one file for each slot. Health and wrath go up to what the stones you found allow. Close the game first.
+= Warmastered Edition은 파일 하나에 모든 슬롯이 들어 있습니다. 원작은 슬롯마다 dssave*.dsav 파일이 하나씩 있습니다. 체력과 분노는 찾은 돌이 허용하는 만큼만 올릴 수 있습니다. 먼저 게임을 종료하세요.
+Wrath powers
+= 분노 능력
+
+# Darksiders II
+
+Game screen: gilt, boatman coins, health and wrath potions, and the points in every skill Death has learned
+= 게임 화면: 금화, 뱃사공의 동전, 체력 및 분노 물약, 데스가 배운 각 기술의 포인트
+dssave*.dsav, one file for each slot, from the original game or the Deathinitive Edition. Skills you have learned can hold up to three points. Close the game first.
+= 원작 또는 Deathinitive Edition의 dssave*.dsav 파일로, 슬롯마다 하나씩 있습니다. 배운 기술에는 최대 3포인트까지 넣을 수 있습니다. 먼저 게임을 종료하세요.
+Gilt
+= 금화
+Boatman coins
+= 뱃사공의 동전
+Wrath potions
+= 분노 물약
+
+# Spelunky
+
+Game screen: characters, journal entries and the Tunnel Man's shortcuts, with your totals
+= 게임 화면: 캐릭터, 일지 항목, 터널맨의 지름길과 누적 기록
+Game screen: characters, every journal entry, Terra Tunnel's shortcuts and seeded runs, with your kill counts and totals
+= 게임 화면: 캐릭터, 모든 일지 항목, 테라 터널의 지름길, 시드 플레이와 처치 수 및 누적 기록
+spelunky_save.sav in the Data folder of the game. The Tunnel Man opens one shortcut for every two deliveries. Close the game first.
+= 게임의 Data 폴더에 있는 spelunky_save.sav. 터널맨은 두 번 배달할 때마다 지름길을 하나 엽니다. 먼저 게임을 종료하세요.
+savegame.sav in the game's own folder. Tick characters, journal entries and Terra Tunnel's shortcuts. Close the game first.
+= 게임 폴더에 있는 savegame.sav. 캐릭터, 일지 항목, 테라 터널의 지름길을 고를 수 있습니다. 먼저 게임을 종료하세요.
+Places
+= 장소
+Creatures
+= 생물
+People
+= 사람들
+Traps
+= 함정
+Killed
+= 처치함
+Killed you
+= 나를 죽임
+Plays
+= 플레이 횟수
+Normal wins
+= 일반 클리어
+Hard wins
+= 어려움 클리어
+Special wins
+= 특별 클리어
+Hell wins
+= 지옥 클리어
+Dogs rescued
+= 구한 개
+Cats rescued
+= 구한 고양이
+Hamsters rescued
+= 구한 햄스터
+Terra's tunnels
+= 테라의 터널
+Tunnel Man deliveries
+= 터널맨 배달
+Seeded runs
+= 시드 플레이
+Finished the game
+= 게임 완료
+Finished without shortcuts
+= 지름길 없이 완료
+Finished the hard ending
+= 어려운 엔딩 완료
+
+# Bastion
+
+Game screen: fragments and the upgrade items you hold for each weapon
+= 게임 화면: 파편과 무기마다 가진 강화 아이템
+Profile1.sav from Documents\\Saved Games\\Bastion or Steam's own save folder. The Forge takes one upgrade item for each weapon upgrade. Close the game first.
+= Documents\\Saved Games\\Bastion 또는 Steam 세이브 폴더에 있는 Profile1.sav. 대장간에서는 무기를 한 번 강화할 때마다 강화 아이템이 하나씩 듭니다. 먼저 게임을 종료하세요.
+Fragments spent
+= 사용한 파편
+Upgrade items
+= 강화 아이템
+
+# State of Decay 2
+
+SaveGameN.sav (a community) or SaveUser.sav (the Legacy Pool and prestige) from %LOCALAPPDATA%\\StateOfDecay2\\Saved\\SaveGames. Fatigue, sickness, trauma and injury can only go down. Close the game first.
+= %LOCALAPPDATA%\StateOfDecay2\Saved\SaveGames의 SaveGameN.sav(공동체) 또는 SaveUser.sav(유산 풀과 명망). 피로, 질병, 트라우마, 부상은 낮출 수만 있습니다. 먼저 게임을 종료하세요.
+Game screen: influence, prestige and the base's resources, every survivor's skills, fatigue, sickness, trauma and injury, the stacks in storage, and the fuel and condition of your vehicles
+= 게임 화면: 영향력, 명망, 기지의 자원, 생존자마다의 기술, 피로, 질병, 트라우마, 부상, 보관함의 물품 수, 차량의 연료와 상태
+Cardio
+= 심폐력
+Fighting
+= 격투
+Trauma
+= 트라우마
+Injury
+= 부상
+Zombies killed
+= 처치한 좀비
+Specializations
+= 전문 기술
+Vehicles
+= 차량
+Bodywork
+= 차체
+Survivors
+= 생존자
+
+# Pyre
+
+Game screen: Sol, and every exile's enlightenment and unspent mastery points. Levels, masteries, attributes and the team's record are shown
+= 게임 화면: 솔, 추방자마다의 깨달음과 남은 숙련 포인트. 레벨, 숙련, 능력치, 팀 전적은 표시만 됩니다
+ProfileN.sav from Documents\\Saved Games\\Pyre. Enlightenment stops one short of the next level, which the exile then gains in a rite. Close the game first.
+= Documents\Saved Games\Pyre의 ProfileN.sav. 깨달음은 다음 레벨 바로 앞까지만 올릴 수 있고, 레벨은 다음 의식에서 오릅니다. 먼저 게임을 종료하세요.
+Exiles
+= 추방자
+Glory
+= 영광
+Enlightenment
+= 깨달음
+Masteries
+= 숙련
+Winning streak
+= 연승
+Sol
+= 솔

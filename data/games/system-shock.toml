@@ -1,0 +1,48 @@
+name = "System Shock (1994)"
+tab = "Hacker"
+accent = [60, 160, 120]
+kind = "System Shock save"
+markers = ["/Hacker/Health", "/Ammo"]
+subtitle = '''SAVGAM00.DAT to SAVGAM07.DAT from %APPDATA%\Nightdive Studios\System Shock EE, or the DATA folder of the original game. Mission difficulty 3 limits the time for the whole game, so it can't be chosen here. Close the game first.'''
+tiles = [
+    ["Health", "/Hacker/Health"],
+    ["Energy", "/Hacker/Energy"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Name", "/Hacker/Name"],
+    ["Health", "/Hacker/Health"],
+    ["Energy", "/Hacker/Energy"],
+    ["Cyberspace integrity", "/Hacker/Cyberspace integrity"],
+]
+
+[[sections]]
+title = "Difficulty"
+rows = [
+    ["Combat", "/Difficulty/Combat"],
+    ["Mission", "/Difficulty/Mission"],
+    ["Puzzles", "/Difficulty/Puzzles"],
+    ["Cyberspace", "/Difficulty/Cyberspace"],
+]
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"
+
+[[lists]]
+title = "Patches"
+path = "/Patches"
+shape = "map"
+
+[[lists]]
+title = "Explosives"
+path = "/Explosives"
+shape = "map"
+
+[[lists]]
+title = "Hardware"
+path = "/Hardware"
+shape = "map"
